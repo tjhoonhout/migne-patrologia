@@ -1,17 +1,17 @@
 ---
-id: pl.162.8399
-sigla: pl.162.observations
+id: pl.162.8399.la
+work: pl.162.8399
 title: "Observations"
-work: "Observations"
 creator: "Jean-Baptiste Souchet"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 162"
+authority-type: father
+edition: "PL 162"
 columns: "162"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/8399.xml)"
 status: current
-anchors: "sigla.reference — {#pl.162.colN}"
+anchors: "migne-column — {#pl.162.colN}"
 ---
 
 # Observations
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.162.colN}"
 **Author**: Jean-Baptiste Souchet  
 **Series**: PL 162  
 **Columns**: 162  
-
 [162] {#pl.162.162}
 Observationes
 JOAN. BAPT. SOUCHETI D. THEOLOGI, ET CARNOTENSIS ECCLESIAE CANONICI IN IVONIS EPISTOLAS NOVAE OBSERVATIONES.
@@ -28,28 +27,28 @@ JOAN. BAPT. SOUCHETI D. THEOLOGI, ET CARNOTENSIS ECCLESIAE CANONICI IN IVONIS EP
 ### AD EPISTOLAM III.
 
 
-[0429] {#pl.162.0429}
+[429] {#pl.162.429}
 AD EPISTOLAM III.
 
 
-[0429A] {#pl.162.0429a}
+[429A] {#pl.162.429a}
 In praecedenti editione epistolam hanc ad calcem rejecerat Juretus, utpote sibi tardius transmissam, et maxima epistolarum parte jam excusa, ut ipse ad marginem annotaverat: sed quia vere est hujus loci, ideo eam hic inseruimus loco tertiae ep stolae, quae sane non est epistola sed oratio aut commonitorium papae ad episcopum quem consecravit, ut notat Baronius tomo undecimo Annal. et ut videre est in ordine Romano qui hunc habet titulum: « Qualiter episcopus debeat ordinari. » Sed fusius quam sit apud Ivonem. Praeclarae autem sunt ibi admonitiones ad episcopum qualiter se gerere debeat et lectu dignissimae, sed quia fusissimae sunt nec hujus loci, ideo ad ordinem Romanum lectorem remittimus. Quia vero haec oratio in omnibus tam mss. quam excusis codicibus sub nomine orationis vel commonitorii vel dictionis Urbani papae ad Ivonem, etc., habetur, eam consulto reliquimus mutato solum epistolae nomine in orationem: sicque nec Ivonis epistolarum numerum ac seriem, nec Jureti notarum ordinem ullo modo interturbavimus.
 
 ### AD EPIST. IV.
 
 
-[0429B] {#pl.162.0429b}
+[429B] {#pl.162.429b}
 AD EPIST. IV.
 Abbati Majoris Monasterii Bernardo. Electum fuisse illius coenobii abbatem post Bartholomaeum constat anno 1083 computando a Paschate more Gallico, ex textu, de dedicatione ecclesiae Majoris Monasterii (sic enim habet editus codex) in cujus initio haec leguntur: « Anno ab Incarnatione Domini 1095 sexto Idus Martii, luna XI, epacta XXIII concurrentibus 11, qui est annus Philippi Francorum regis 37 211 et Bernardi hujus Majoris nostri Monasterii abbatis ab ordinatione sua annus 13, Urbanus secundus papa gloriosus, etc., anno apostolicatus sui octavo, id est, in octavis festi hiemalis B. Martini, tandem pacis et concordiae gratia inter nos et Turonenses beati Mauricii canonicos, jam tunc decennio nos persequi non cessantes, faciendae, monasterio nostro ab eodem visitato, ipsoque ab exiguitate nostra pro tempore, competenter satis, ut decuit, excepto, et apud nos diebus septem non sine multis expensis repausato, sive refrigerato, octava demum adventus sui die, qui est terminus in prima fronte paginae annotatus, dedicavit Deo in honorem S. Crucis, et beatissimae Dei genitricis, perpetuaeque Virginis Mariae, ac SS. apostolorum Petri et Pauli: necnon et B. Martini, majorem basilicam nostri hujus Majoris Monasterii. » Quod confirmatur instrumento in cartulario illius asceterii folio centesimo octuagesimo descripto, quod est: « Notitia de rebus quas dederunt et vendiderunt Michael et Almarus pater ejus apud Castrum fractaevallis. » Ibi enim habetur: « Notum sit omnibus quod anno dedicationis basilicae Majoris Monasterii ab Urbano papa factae, etc., venerunt ipsimet ambo fratres Rotbertus Michael et Almarus ad Majus Monasterium, et in capitulo nostro acceperunt societatis nostrae beneficium, tempore domni abbatis Bernardi, anno ordinationis ejus decimo tertio, » etc. Cum autem illa epistola sit prima in ordine, primam aut secundam earum quas ad diversos scripsit Ivo fuisse arbitror circa 1090.
 
 
-[0430A] {#pl.162.0430a}
+[430A] {#pl.162.430a}
 Domnum Gauterium quondam monasterii Bonaevallis abbatem. Bernerii praedecessorem, quem recte ad suum monasterium revocandum censet, cum absque sui episcopi licentia illud deserere non licuerit. Conciliis namque Agathensi can. 52, Parisiensi VI, can. 34, Meldensi can. 50, et Venetico in Armorica celebrato c. 5, dirae intentantur in clericos et monachos absque litteris commendatitiis seu formatis episcopi sui evagantes: « Clericis aut monachis, habet canon, sine commendatitiis epistolis episcopi sui, licentia non pateat ambulandi, aut evagandi, et in omni loco ad quem sine epistolis episcopi sui (ut dictum est) venerint, a communione habeantur alieni. » Ita etiam conc. Aurelianense I, c. 19: « Abbates, inquit, pro humilitate religionis, in episcoporum potestate consistant. Et si quid extra regulam fecerint, ab episcopis corrigantur. » Quod totidem verbis Ansegisus lib. VI Capitular., c. 137, refert. Simile quid legitur in Aurel. II, c. 21, ubi dicitur quod « abbates qui episcoporum praecepta despiciunt, ad communionem nec penitus admittantur, nisi contumaciam, humilitate suscepta, deponant. » Formatarum autem seu commendatitiarum litterarum haec erat formula, ut in membranis antiquis reperio: « Reverentissimo, atque amantissimo N. praesuli, N. Ecclesiae, N. praesul, multimodas in Domino salutes. Vestrae, religiosissime Pater, noscat sanctitatis industria, praesentem N. nomine (nic qualitas inscribenda est, nempe diaconi, subdiaconi, etc.) apud dioecesim nostram detentum ibique sacris litteris imbutum, ac bona fama conversatum. Nunc autem postulavit nos, uti eidem commendatitias litteras fieri juberemus; cujus votis, et desideriis annuentes, secundum canonicae institutionis promulgatam auctoritatem, hos nostrae humilitatis apices ei concessimus. Humiliter igitur vestram obsecramus magnificentiam, uti praefatum N. in illa Ecclesia pro aeternae retributionis augmento ad sacri N. ordinem misericorditer promovere condignemini. Et ut nemo eum auctoritate canonica a vobis possit repetere, et ne huic epistolae, quam mos Latinus Formatam appellat, aliqua fraus falsitatis interesse videatur, secundum Nicaenum concilium annotavimus in supputatione prima Graeca elementa Patris et Filii et Spiritus sancti, hoc est π, υ, α, quae elementa octogenarium quadringentesimum et primum significant numerum. Petri quoque apostoli primam litteram II, quae octoginta significat, nostri quin etiam nominis primam; vestri quoque secundam, accipientis tertiam; civitatis etiam vestrae quartam, indictionis insuper praesentis numerum. Addidimus etiam et nonagenarium et nonum numerum, quod secundum suae idioma linguae significat ἀμήν. » Zosimus autem papa epistola 5, quae est 1, ad episcopos Galliae decrevit, ut si quis ex qualibet Galliarum parte sub quolibet ecclesiastico gradu Romam ire contenderet, vel alio terrarum ire disponeret, a metropolitano Arelatensi formatas acciperet, quibus sacerdotium suum, vel locum ecclesiasticum quem haberet, scriptorum ejus attestatione perdoceret, alioquin se sciret ab Ecclesiae communione esse discretum. Quod epist. 5 ac 9, vel etiam 6, alias 11, ad Patroclum Arelatensem episcopum confirmat: sicut et Vigilius papa ad Auxanium Arelatensem episc. epist. 2. Plures illarum formatarum formulae videri possunt apud Sirmundum tom. II Conc., pag. 663, et deinceps. Translationes vero monachorum ab uno in aliud monasterium. 2. Vernense conc. c. 10. solis episcopis tribuit, « Ut monachi, qui veraciter regulariter vivunt, fert concilii textus, ad Romanam sedem, vel aliubi vagari non permittantur, nisi obedientiam abbatis sui exerceant. Et si talis causa evenerit, quod absit, quod ille abbas sic remissus, vel negligens inveniatur, ut in manus laicorum ipsum monasterium veniat, et hoc episcopus emendare non potuerit, et aliqui tales monachi ibidem fuerint qui propter Deum de ipso monasterio in alterum migrare velint, propter eorum animas salvandas, hi per consensum episcopi licentiam habeant qualiter eorum animae possint salvari. »
 
 ### AD EPIST. V.
 
 
-[0431B] {#pl.162.0431b}
+[431B] {#pl.162.431b}
 AD EPIST. V.
 Adelae nobili comitissae. Henrici Stephani Carnotensis comitis uxori.
 Regius in excellentia vestra sanguis. Quod originem ipsa Adela duceret a Guillelmo primo Anglorum rege, et Mathilde Balduini Flandrensium comitis filia illius uxore, quae neptis erat ex sorore Henrici primi Gallorum regis. Quod ita Ordericus Vitalis lib. III eccles. Hist. exponit: « His temporibus (inquit) Willelmus Normanniae dux, probitate et potestate valde crescebat, cunctisque vicinis suis liberalitate et magnificentia supereminebat. Hic generosam Mathildem Balduini Ducis Flandrensium filiam, neptem scilicet, ex sorore Henrici regis Francorum conjugem accepit. » Et libro IV, de eadem Mathilde loquens, scribit: « Haec consanguinea Philippi Francorum regis erat, et ex regibus Galliae ac imperatoribus Germaniae originem ducebat, eximiaque tam generis quam morum nobilitate cluebat. Egregio marito edidit utriusque sexus optatam sobolem Robertum, et Ricardum, Willelmum Rufum, et Henricum, Agatham, et Constantiam, Adelizam, Adelam, et Ceciliam, » etc. 212 Quod autem Adela nupserit Henrico Stephano Carnutum comiti, idem auctor testatur lib. V: « Stephanus, inquit, Blesensis palatinus comes cum Guillelmo rege firmare volens amicitiam, requisivit ab eo in conjugium Adelam ejus filiam, quae consultu prudentum a patre illi concessa est, » etc. Idem habet Guill. Gemeticensis monachus lib. VIII hist. Norman., cap. 34. Quo vero anno haec scripta fuit epistola non satis apparet, hanc tamen anno 1090, in lucem editam puto.
@@ -57,58 +56,58 @@ Regius in excellentia vestra sanguis. Quod originem ipsa Adela duceret a Guillel
 ### AD EPIST. VI.
 
 
-[0431D] {#pl.162.0431d}
+[431D] {#pl.162.431d}
 AD EPIST. VI.
 Girarao dilecto sibi. Quis fuerit Girardus ille, scitu admodum difficile est, cum nudum nomen tantum habeamus. Si tamen conjectari licet, illum fuisse canonicum regularem San-Quintinianum Ivonis familiarem, et qui postea S. Lupi Trecensis abbas exstitit, existimarem, ad quem hanc epist. scripsit ipso pontificatus initio.
 Instrumentum etiam nivei candoris ad ordinandos capillos, etc. Pectinem eburneum intelligit, discriminando capillo aptum, non tantum ad domesticum et communem usum, sed etiam ad sacrum, ut enim observat Durandus lib. IV Rationalis diu. offle., c. 3, mos fuit antiquitus episcopis, ut, caligis et sandaliis impositis, caput pectinarent. « Tertio, inquit, pectinatur caput. Nam per capillos, superfluae cogitationes et curae terrenae sollicitudinis: per caput, mens et intentio, quae cunctis animae actibus, sicut caput caeteris membris supereminet, significantur. Congrue igitur pectine capilli complanantur et ordinantur, et evulsi separantur, ad notandum quod tunc specialiter mores componere et superfluas cogitationes a se repellere debet, juxta illud propheticum: « Auferte malum cogitationum vestrarum, » atque mens ipsius praevia discretione separari, quietari et purgari a terrenis sollicitudinibus, et virtutibus ordinari debet. Pecten enim propter ordinatam in incisionibus divisionem, discretionem significat, qua intentio animae adornatur, sicut capilli capitis pectine. » Eadem est mens Ivonis hac epistola cum scribit: « Credo prudentiam tuam munusculo hoc quasi quodam monitorio vigilantiam meam excitare, ut studeam inordinatos populorum mores diversis exhortationum modis componere, atque habito discretionis moderamine ad debitum ordinem revocare. » Artemidorus tamen lib. De somniorum explicatione, c. 6, pectini comparat tempus dura omnia dissolvens atque corrigens, quasi hoc munere Girardus Ivonis animum ad omnia mala, quae ei vel ex adversario Gaufrido episcopatu exuto, vel ab ejus avunculo Parisiensi antistite et regni cancellario, ipso rege, et metropolitano Senonensi, qui depositi praesulis partes tuebantur, aeque ferenda inflectere vellet.
 
 
-[0432B] {#pl.162.0432b}
+[432B] {#pl.162.432b}
 In Normannia praeposituram quamdam. Hanc praeposituram Ricardus Normanniae dux circa annum 1017 Ecclesiae Carnotensi contulerat, ut ex donationis instrumento planum est, cujus pars quae ad institutum spectat ea est: Regnante Domino Jesu Christo in perpetuum, anno Incarnationis ejus post mille decimo septimo, indictione XV, et Roberti regis Francorum anno 26, ego Ricardus marchio Normanniae, etc. Notum esse volo omnibus qualiter Ecclesiam S. Dei genitricis Mariae Carnotensis esse non tulerim meae largitatis expertem, tum opitulandi gratia, quam apud Deum prae omnibus habet: tum injuriae causa non modicae, quam in vicinia ejus graviter exercueram, etc. Dono itaque pari voto et communi favore filiorum, necnon affinium meorum, et de jure meo, in propriam ditionem, Dei cujus omnia sunt, et S. Mariae Carnotensis perpetualiter habenda transfundimus donatione directa; videlicet in Ebroacensi comitatu Ebrardi villam totam cum ecclesia, et decimam venationis de silva, quae dicitur Bortis; et in eodem pago ecclesiam solam de Hawilla: et in Lisiuno, ecclesiam solam de Bonavilla, et in eodem territorio Anglicam villam totam cum ecclesia; et ecclesiam de S. Juliano cum duobus membris. Haec itaque dona, etc., tradidimus omni consuetudine nostra, vel inquietatione penitus dimissa, » etc.
 
 
-[0432C] {#pl.162.0432c}
+[432C] {#pl.162.432c}
 Auxilio insulsi comitis terrae illius sibi usurpat et devastat. Expulso ab Ecclesia Carnotensi Gauffrido pontifice hujus nominis primo in Normanniam secessit, ubi Guillelmi Ebroicensis comitis patrocinio fretus, quae praepositurae erant facultates dilapidabat. De isto Guillelmo videndus Ordericus Vital. hist. Norm. lib. II, ad 1108. Ex quibus statim post initum Ivonis pontificatum scriptam epistolam censeo, cum Goffridus exepiscopus Carnotensis, quem caprum emissarium vocat Ivo, in Normanniam exauctoratus cesserit, ut ex epist. hac constat.
 
 ### AD EPIST. X.
 
 
-[0432D] {#pl.162.0432d}
+[432D] {#pl.162.432d}
 AD EPIST. X.
 Virginibus in Dunensi monasterio S. Aviti Deo dicatis. Hoc monasterium haud procul a Castroduno sanctimonialibus erectum est ante annum 1045, cum eodem Wanelo S. Martini Turonensis thesaurarius quasdam suae possessionis res de beneficio Carnotensis episcopi, ecclesiae S. Aviti in sanctimonialium ibidem Deo famulantium usus, cedat, ut ipse in tabulis cessionis ab illo factae agnoscit. Cujus autem ordinis ab initio fuerint, non liquet, cum id temporis quam sibi volebant abbates et abbatissae praefigebant regulam, vel saltem quae ab episcopo observabant dabatur. Alii enim S. Caesarii Arelatensis archiepiscopi, et S. Caesariae sororis ejus, S. Columbani, S. Benedicti et aliorum quae magis arridebat, amplectebantur. Nunc vero Benedictinam profitentur, deposito schemate antiquo, et novo induto. Circa 1092 hanc missam puto.
 
 ### AD EPIST. XII
 
 
-[0433A] {#pl.162.0433a}
+[433A] {#pl.162.433a}
 AD EPIST. XII
 Reverenaissimo Patri Patrum Urbano, hujus nominis secundo. Hic natione Gallus, ut habet Onufrius, oppido Castellionis, quod est in dioecesi Remensi, domnus Otho appellatus, ex canonico regulari Lateranensi monachus Cluniacensis factus, tum episcopus Ostiensis a Gregorio papa VII creatus, tandem, Victore III Romano pontifice fato functo, Terracinae in Campania IV Idus Martii anni Domini millesimi octuagesimi octavi, electus est et consecratus. Sedit annis XI, mensibus 4, diebus 18. Obiit autem Romae in aedibus Petri Leonis IV Kal. Aug. 1099, et ad S. Petrum situs est. Hanc vero misisse epistolam Urbano Ivonem contendit Baronius anno 1093, num. 8, quod non probo. Scripta enim videtur statim atque Roma rediit Ivo, quem in suum coetum nolentes admittere Richerius Senonensis metropolita suffraganeique ipsius, concilio Stampis coacto, dignitate exuere conati sunt, sed ad pontificem provocatione eorum impetus fregit, ut ex cartulario monasterii Vindocinensis carta 170, quae Ivonem testem producit anno 1091, indict. 14, feria 6 hebdomadae paschalis, ipsum 213 Roma rediisse saltem hoc anno probatur, quo synodus illa Stampensis congregata est, statimque posthac epistola scripta.
 
 
-[0433B] {#pl.162.0433b}
+[433B] {#pl.162.433b}
 Altaria a me redimere volunt, vel decimas addit Juretus in Notis, quas vulgo altaria nuncupabant, quod expungo. Non enim decimae, sed ecclesiae quibus decimae dabantur, altaria vocabantur. Cum autem Ivonis saeculo ecclesias vel a se conditas, vel sui juris, plerique congregationibus et monasteriis offerrent, vel etiam venderent libere possidendas, venditionem illam redemptionis nomine palliabant. Ita enim Chronicon Mauriniacense: « Mordebat autem (inquit) abbatis et aliorum quorumdam fratrum conscientiam quod antecessores nostri ecclesias, ac decimas quasdam, non solum donis, verumetiam pecuniis acquisierant. Neque enim tunc in initio scilicet constitutionis hujus ecclesiae quaestio de Simonia sic ventilata erat, sicut posterorum diligentia factum est. Sed si quid ecclesiasticum a saecularibus hominibus emeretur, non emptio, sed redemptio vocabatur, » etc. Huic malo, ne longius serperet, manum admovere cupientes episcopi ad quos jure communi omnium suae dioecesis ecclesiarum ordinatio et potestas spectat, ex synodo Aurelianens. I, cap. 19, Cabilonensi c. 10, et aliis passim, nonnunquam ipsas ecclesias monachis ea lege concedebant, ut quoties illarum vicarii (quos personas vocabant) mutarentur, certam pecuniae summam a synodatico et cathedratico quae praelatis debentur aliam et diversam penderent, quae redemptio altaris etiam dicebatur. Hanc vexationem quae Simoniam sapiebat, sustulit Arvernense concil. ut habetur 16, q. 7, can. 2 Congregato. Verum cum post synodum praelati pro redemptione illa, annui census pensitationem exigerent, quae tallia dicitur, Paschalis II, Urbani successor abusum illum omnino praescribere volens graviter Ivonem Carnotensem et Ranulfum Santonensem episcopos increpat quod ab exactione hac non abstinerent, ut ex ejus epistola ad ipsos directa quae in Vindocinensis monasterii cartulario asservatur, planum esse potest, quae cum ad institutum plurimum faciat, referre non abs re erit; sic autem se habet:
 
 
-[0433D] {#pl.162.0433d}
+[433D] {#pl.162.433d}
 « Paschalis episcopus, servus servorum Dei, Venerabilibus episcopis Ivoni Carnotensi, et Ranulfo Sanctonensi, salutem et apostolicam benedictionem. Juxta sanctorum canonum sanctiones, » etc. Vide in Paschali II ad an. 1118. Illud eo magis miror in Ivone, quod hac in epistola cum consuetudinem hanc tanquam pravam in antecessoribus reprehendat, et super illius exactione summum pontificem consulat, Videat meliora probetque, deteriora tamen sequatur, ut est apud Senecam in Medea. Renovatum est praeterea decretum in concilio Pictavensi, a Joanne et Benedicto S. R. E. cardinalibus, Paschalis legatis, can. 6, ut videre est tom. VII Concil. part. I, pag. 533, et altero ibidem concilio sub iisdem can. 9, pag. 540. » Ejusdem argumenti est epistola 12, lib. III Goffridi Vindocinensis abbatis ad Ulgerium Andegavensem episcopum. Cum tenues essent ecclesiarum facultates et redditus sicut ex concilio Nicaeno cap. 41 episcopi singulis annis patriarcham aliquo subsidio quod charitativum donum vocabant, juvare tenebantur, quo pro dignitate sustentaretur: ita et presbyteri episcopum. Quare Justinianus cod. De episc. et cleric. lib. XVI, meminit cujusdam capitationis a quibusdam clericis persolvendae ecclesiis quae erant in potestate episcopi. Unde cum in hanc rem non semel, seu ab episcopis, seu ab iis qui illibenter suum juvarent episcopum, peccatum esset, concordiae ac benevolentiae mutuae gratia factum est, ut in quibusdam dioecesibus episcopi vacantium parochialium ecclesiarum unius, seu primi anni fructus et oblationes quos « deportus » dicunt, sibi vindicarint, parte aliqua archidiaconis 214 concessa, cum ad eorum curam sollicitudo parochiarum et ordinatio pertineant, ut habet Isidorus epistola ad Ludifredum Cordubensem episcopum; atque ita ecclesiae totius dioeceseos prisca illa redemptione altarium solutae. Nam, ut est apud Chopinum lib. III De sacra politia, tit. 3, num. 3, sicut militaria ac profana beneficia quae militibus ob fidem et obsequium data sunt, in causam caducariam incidunt ultimi clientis obitu, patronique eo casu primi anni fructus suos pro clientelaris fundi renovatione, ac instauratione faciunt: ita sacri beneficii caducarium annum cedere commodo benefici collatoris debere dicunt, adeo ut, titulario morte absumpto, episcopus aut archidiaconus caducarios ejus anni proventus percipiat. Tota Neustria id exacte servatur, alibi non ita, sed pro variarum ecclesiarum consuetudine. Forte scripta haec epist. 1092.
 
 ### AD EPIST. XIII.
 
 
-[0434C] {#pl.162.0434c}
+[434C] {#pl.162.434c}
 AD EPIST. XIII.
 Rainaldo reverendo Remorum archiepiscopo. Rainaldum Contractum intelligit sancti Martini Turonensis olim thesaurarium, qui Manassi successit, et ab Hugone Diensi episcopo, Gregorii septimi legato in Lugdunensi synodo anno 1080 consecratus est. Hanc autem epistolam ab Ivone Rainaldo scriptam censet Baronius anno 1093, num. 13. Ego sequente, cum eo tantum anno Bertradam, de qua in textu agitur, Philippus Francorum rex uxorem duxerit, coronamque regiam imponi fecerit, ut recte observavit Juretus ad epist. 16, sub finem. Neque diu superstes fuit Rainaldus, cum anno 1095, Attrebati IX Kal. Februarii obierit, ut scribit Robertus in archiepiscopis Remensibus, num. 45.
 
 ### AD EPIST. XVI.
 
 
-[0434D] {#pl.162.0434d}
+[434D] {#pl.162.434d}
 AD EPIST. XVI.
 Walterio seu Gualterio Meldensium episcopo. Hic est Galterius hujus nominis secundus, qui a Richecherio Senonensi archipraesule, contra Robertum ab Hugone olim Diensi, tunc Lugdunensi primate, et apostolicae sedis legato ordinatum, promotus est, ut habet Odorannus Sancti Petri Vivi Senonensis monachus.
 Rogerius Romanae Ecclesiae legatus. Nullum eo tempore hujus nominis apostolicae sedis invenio legatum; Hugo siquidem Lugdunensis, de quo supra, Ivone postulante epistola 12, in Galliis legatione functus est, post quem Richardus Albanensis cardinalis, deinde Cono. Quando igitur hic Rogerius? Cardinalem tantum eum vocat Ivo epist. 18.
 
 
-[0435A] {#pl.162.0435a}
+[435A] {#pl.162.435a}
 Hoc vero vobis consulo. Ex his hanc epistolam post initum Philippi regis cum Bertrada conjugium, seu potius contubernium, scriptam esse, asseri potest, atque adeo anno 1094, aut 1095.
 
 ### AD EPIST. XVII.
@@ -122,7 +121,7 @@ Quod Simonem de Melfa. Perperam de Melfa, quod ex punctis male dispunctis accidi
 ### AD EPIST. XIX.
 
 
-[0435C] {#pl.162.0435c}
+[435C] {#pl.162.435c}
 AD EPIST. XIX.
 Quem absolvi a me postulatis. Non hic de absolutione sacramentali loquitur Ivo; sed de facultate, aut licentia abeundi a monasterio, aut loco: ut videre est epistola 78 sequente. Sic quando superior alicujus ordinis inferiorem suum dignitate exuit, verbo « absolvo, » utitur, quasi diceret: solvo te vinculo quo alligatus eras praefecturae tuae, et restituo te pristinae libertati. Quo anno scripta fuit epistola, incertum; sed si quid conjectura valet, eam 1094, vel 1095, ex his quae in ipsa leguntur, in lucem editam puto.
 
@@ -133,28 +132,28 @@ Adversus vicecomitem, Hugonem videlicet Puteacensem dominum et vicecomitem Carno
 ### AD EPIST. XXI.
 
 
-[0435D] {#pl.162.0435d}
+[435D] {#pl.162.435d}
 AD EPIST. XXI.
 Hoelo Cenomanensium episcopo, Hildeberti decessori, de cujus mira ad Cenomanensem episcopatum promotione, ita scribit Ordericus Vitalis lib. IV Historiae eccles.: « Defuncto Ernaldo Cenomanorum episcopo, Guillelmus rex (Anglorum) dixit Sansoni Baiocensi capellano suo: Cenomanensis episcopatus sedes suo viduata 215 est antistite, in qua, volente Deo, te nunc volo subrogare. Cenomanis a canina rabie dicta, urbs est antiqua, et plebs ejus finitimis procax et sanguinolenta; dominisque suis semper contumax et rebellionis avida. Pontificales igitur habenas tibi tradere decerno, quem a pueritia nutrivi, et amavi sedulo: et nunc inter maximos regni mei proceres sublimare desidero. Sanson respondit: Secundum apostolicam traditionem oportet episcopum irreprehensibilem esse. Ego autem in omni vita mea sum valde reprehensibilis; omnibusque mentis et corporis ante conspectum deitatis sum pollutus flagitiis, nec tantum decus contingere possum pro sceleribus meis miser et despicabilis. Rex dixit: Callidus es, et perspicaciter vides, quod tu rite peccatorem te confiteri debes; fixam tamen in te statui sententiam nec a te statutum convellam, quin episcopatum suscipias, aut alium qui pro te praesul fiat, porrigas. His auditis gavisus Sanson ait: Nunc, Domine, mi rex, optime locutus es, et ad hoc agendum adminiculante Deo me promptum invenies. Ecce in capella tua est quidam pauper clericus, sed nobilis et bene morigeratus: huic praesulatum commenda in Dei timore, quia dignus est (ut aestimo) tali honore. Regi autem percunctanti quis esset, Sanson respondit: Hoelus dicitur, et est genere Brito; sed humilis est et revera bonus homo. Mox jubente rege Hoelus accersitur ignarus adhuc ad quid vocaretur. Cumque rex juvenem in humili habitu macilentum vidisset, despexit; et conversus ad Sansonem dixit: Istene est quem tantopere praefers? Sanson respondit: Etiam, domine. Hunc sine dubio fideliter effero, hunc mihi, meique similibus jure praepono. Mitis est et benignus, unde magis praesulatu dignus. Pro macie corporis non sit contemptibilis. Habitus humilis gratiorem eum assignat sapientibus. Ad exteriora tantum non respicit Deus; sed intuetur ea quae latent intrinsecus. Rex igitur prudens sapientis verba intente percepit, et sagaciter examinare coepit. Diffusas autem cogitationes suas in se reversus rationis ligamine paulatim restrixit, nominatumque clericum statim ad se accersiit, eique curam et saeculare jus Cenomanensis episcopatus commisit. Decretum regis clero insinuatum est, et praefati clerici bonae vitae testimonium ab his qui noverunt, ventilatum est. Pro tam pura et simplici electione devota laus a fidelibus Deo reddita est, et electus pastor ad caulas ovium suarum ab episcopis et reliquis fidelibus, quibus hoc a rege jussum fuerat, honorifice perductus est. At ille non minus obstupuit in tam subita promotione ad praesulatum, quam David reprobatis a Samuele primogenitis fratribus in provectione ad regnum. Sic Hoelus Cenomanensium praesul factus est, et pontificali schemate per XV annos sancte perfunctus est. Episcopalem basilicam in qua corpus S. Juliani confessoris primi Cenomanorum praesulis requiescit, et alia bona opera Ecclesiae Dei necessaria condere coepit, et pro temporis opportunitate, quae coepta erant perficere studuit. » Hanc epistolam scriptam fuisse Hoelo contendit Baronius anno 1095, num. 23, quo Hoelus ipse sacrarum S. Juliani exuviarum elationem celebravit, et labente anno, aut vertente sequente obiit, ut ex Orderico ubi supra colligi potest.
 
 ### AD EPIST. XXIII.
 
 
-[0436D] {#pl.162.0436d}
+[436D] {#pl.162.436d}
 AD EPIST. XXIII.
 Widonni domini regis dapifero. Guillelmum vocat Baronius ad annum 1095, num. 13, quod et agnoscit Juretus dum antea Willelmo cusum fuisse scribit, qui error ex membranis contigisse potest, quae non expresso nomine, primam tantum ipsius litteram praeferunt W. quam alii Widonem, Willelmum alii interpretati sunt: sic quisque suo sensu in litteras lusit. Huic opinioni calculum adderem, cum Willelmus de Garlenda post Anselmum fratrem huic officio praefectus fuerit. Ita enim Chronicon Mauriniacensis monasterii lib. II: « Rex etiam Francorum Ludovicus et Adelais uxor ejus et Willermus dapifer qui senescallus appellatur. » (Hunc Ordericus lib. II Histor. ecclesiast. principem militiae Francorum vocat), ni pontificatus Ivonis reluctaretur tempus. Ab anno siquidem 1090, quo incoepit, ad 1115, quo desiit Ivo, nullum Guillelmum dapibus regiis praefectum lego. Willelmus enim ille de Garlanda, de quo supra, Anselli fratris dignitatem excepit tantum anno 1118, ab Ivonis funere tertio, et post eum Stephanus ipsorum quoque germanus, ut ad epist. 87 dicemus. Rectius igitur Widoni legendum censeo, cum Wido Rubeus dictus, Rupisfortis in Aquilina dominus, ea dignitate functus sit Philippo I et Ludovico Crasso Francorum regibus, usque ad annum 1110, quo in cartulario S. Martini Campensis, fol. 76, Ansellum de Garlanda in carta ejusdem Ludovici regis de servis B. Martini, dapiferum primum video. Widonem vero dapiferum tunc temporis fuisse nemo inficias ibit, qui Crassi gesta a Sugerio Sandionysiano abbate descripta vel minimum legerit: « Huc accessit, inquit ille, quod Guido de Rupeforti vir peritus, et miles emeritus, praefati Guidonis Trusselli patruus, cum ab itinere Hierosolymitano famose, copioseque rediisset, regi Philippo gratanter adhaesit: et quia antiqua familiaritate jam et alia vice ejus dapifer exstiterat, tam ipse quam filius ejus dominus Ludovicus agendis reipublicae dapiferum praefecerunt. » Et paulo infra: « Erat siquidem in eadem turri uxor praefati Guidonis, et filio domino Ludovico desponsata, quod cum auribus dapiferi Guidonis insonuisset, » etc. Dapiferum ergo Guidonem seu Widonem cum videamus (et Baronius ibid. num. 17, consentiat) et tempus congruat, ipsi Widoni Ivonem scripsisse planum est, sed quo anno magis incertum, nisi cum Baronio id anno 1095, sub anni finem post Claromontense concilium scriptam sentiamus, antequam Wido Hierosolymitanum iter aggrederetur.
 
 ### AD EPIST. XXIV.
 
 
-[0437B] {#pl.162.0437b}
+[437B] {#pl.162.437b}
 AD EPIST. XXIV.
 Nihil habeo quod dicere velim illustrandae huic epistolae, nisi quod me Baronius monuit scriptam fuisse anno 1094. Tu vide num. 5.
 
 ### AD EPIST. XXV.
 
 
-[0437C] {#pl.162.0437c}
+[437C] {#pl.162.437c}
 AD EPIST. XXV.
 Hanc scriptam fuisse contendit Baronius anno 1094, num. 23 et 24. Ego 1095. Nam si, ut ipsemet tradit, epistola 20 scripta est eodem anno, num. 21, cum in hac Ivo se proposuisse dicat ad relevandas quotidianas cruces adire Urbanum II summum pontificem, et se quotidie ad bestias pugnare, quibus verbis. quas passus fuit injurias ab Hugone Puteacensi cum in se, tum in rebus Ecclesiae quas depraedatus est, satis denotat ipsam nisi post acceptas illas vexationes scriptam fuisse, quis non videt?
 216
@@ -164,7 +163,7 @@ Gualterio abbati Fossatensis monasterii. Rectius Welferio, ut habent quidam codi
 ### AD EPIST. XXVII.
 
 
-[0437D] {#pl.162.0437d}
+[437D] {#pl.162.437d}
 AD EPIST. XXVII.
 Eudoni Northmanniae dapifero. Erat, ex Orderico Vitali, lib. III, Turstini, cognomento Halduc, filius, et in pago Constantino divitiis et potestate inter Northmanniae proceres, ut ejusdem verbis utar, eminebat.
 Neophytorum haeresim. Eadem est quae Nicolaitarum, quae maxime vigebat illo saeculo, ut ex Ivonis epistola 149 planum est. Nicolaitarum autem dogma hoc fuit, ut clericos cujuslibet ordinis nuptialibus foederantes esse conjugiis assererent, quemadmodum ex beati Petri Damiani S. R. E. cardinalis et episcopi Ostiensis epistola 6 libri primi, ad Nicolaum II pontificem, constat. Verum melius eam exprimit idem auctor apud Baronium tomo XI ad annum 1059, num. 46, cum scribit: « Nicolaitae, autem dicuntur clerici qui contra castitatis ecclesiasticae regulam feminis admiscentur. Qui plane tunc fornicatores fiunt, cum foedi commercii copulas ineunt; tunc Nicolaitae jure vocantur, cum hanc lethiferam pestem velut ex auctoritate defundunt. Vitium quippe in haeresim vertitur, cum perversi dogmatis assertione firmatur. » Quod autem iidem sint Nicolaitae cum neophytis, ex Orderico Vitali probo, qui lib. V suae Histor. ecclesiast. de his ita loquitur: « Tunc quippe in Neustria post adventum Northmannorum in tantum dissoluta erat castitas clericorum, ut non solum presbyteri, sed etiam praesules libere uterentur thoris concubinarum, et palam superbirent multiplici propagine filiorum ac filiarum. Hujusmodi mos inolevit tempore neophytorum qui cum Rollone baptizati sunt, et desolatam regionem non litteris, sed armis instructi, violenter invaserunt. Deinde presbyteri de stirpe Dacorum litteris tenuiter edocti parochias tenebant, et arma ferentes, laicalem feudum militari famulatu defendebant. Tandem Bruno Lotharingus, Tullensis episcopus, Romam ascitus est, Deoque dispensante Leo papa factus est, etc. In Gallias anno Dominicae Incarnationis 1049, venit, ecclesiam S. Remigii Remorum archiepiscopi Kal. Octobris dedicavit, etc. Tunc ibidem generale concilium tenuit, et inter reliqua Ecclesiae commoda quae instituit, presbyteris arma ferre, et conjuges habere prohibuit. Exinde consuetudo lethalis paulatim exinaniri coepit. Arma quidem ferre presbyteri jam gratanter desiere, sed a pellicibus adhuc nolunt abstinere. » Scribebat autem haec Vitalis Ivonis aevo. Nicolaitae vero dicebantur, sed improprie, a Nicolao, ex septem diaconis uno, cujus Apocalypseos liber meminit; et Neophyti, quod ipsorum haeresis incoepisset a neophytis et in fide adhuc rudibus. Epistolam autem hanc anno 1194 vel non longe post scriptam fuisse conjicio ex his quae sub finem ipsius continet, nempe quod mense Novembri cum Urbano summo pontifice, quem sane sub his verbis ( De ipso vero papa de quo quaesisti ) intelligit, et mense Januario ibidem eumdem dimiserit, ubi adhuc morabatur et adversariis Romanae Ecclesiae, quantum, Deo donante, praevalebat, obluctabatur; quae hoc anno contigisse ex his quae ex Bertholdo, rerum inspectore, Baronius refert num. 1, colligere licet.
@@ -172,26 +171,26 @@ Neophytorum haeresim. Eadem est quae Nicolaitarum, quae maxime vigebat illo saec
 ### AD EPIST. XXVIII.
 
 
-[0438C] {#pl.162.0438c}
+[438C] {#pl.162.438c}
 AD EPIST. XXVIII.
 Ut apud Pontesium vel Calvum-montem cum manu militum vobis die quam statueratis, occurrerem. Tota hujus collectionis militum causa legitur apud Order. Vital. Histor. eccles. lib. VIII, ad annum 1094: « Tunc nimia, inquit, guerra inter Guillelmum Bretoliensem et Ascelinum Goellum orta est, cujus occasio talis est: Guillelmus, frater Goelli juvenis, miles, cuidam apud Paceyum injuriam mulieri fecit. Unde conquerenti, Guillelmus Bretoliensis, ut justum principem decuit, de contumaci adolescente legitimam rectitudinem tenuit. Ascelinus igitur iratus est contra dominum suum quod publice placitare cogeret fratrem suum. Non multo post arcem de Ibreio ingeniosa fraude illi subripuit, et Roberto duci Northmannorum tradidit, a quo ille ingenti pondere argenti dato, redemit. Postmodum inter illos pro hujusmodi furto immanis simultas fervit, et uterque alteri nocere concupivit. Mense Februario, Ascelinus Ricardum de Monteforti, et familiam Philippi regis sibi ascivit, et Guillelmum dominum suum contra se ad pugnam venientem audacter excepit, vicit et comprehendit, et exercitum ejus, captis quibusdam militibus, fugavit, etc. Sequenti anno Guillelmus, inquietudine stimulante, guerram iteravit, et munitionem in coenobio monachorum, quos Rogerius de Ibreio in honore S. Mariae construxerat, militibus suis constituit. Porro Goellus, qui arcem tenebat, copiam militum conduxit ad coenobium, quod tunc spelunca latronum, proh dolor! effectum fuerat, appropinquavit, et aestivis ardoribus circa Pentecosten torrentibus acriter impugnavit, ignem injecit, et edacibus flammis basilicam et aedes monachorum cum supellectili sua comsumpsit, etc. Guillelmus autem Bretoliensis fugiendo vix evasit, ultionemque de tantis injuriis summo nisu concupivit. Dives herus, intrinsecus nimio dolore punctus, irascebatur quod homo suus contra se tanta vi grassabatur: et vires ejus per tres annos redemptionibus captivorum, spoliisque pagensium nimis augebantur. Tandem Philippo regi Francorum DCC. libras pepigit, et Roberto duci Northmannorum aliisque pluribus ingentem pecuniam promisit, si fideliter sibi adminicularentur, et hostiles copiae subigerentur. Igitur quadragesimali tempore rex Franciae et dux Northmanniae Brehervallum obsederunt, ibique fere duobus mensibus laboraverunt. Illuc presbyteri cum parochianis suis vexilla tulerunt, et abbates cum hominibus suis coacti convenerunt, » etc. Huc vocatus Ivo non adfuit propter quas allegat rationes. Tunc enim, et longe postea, episcopi et abbates regem ad bellum cum armata militium manu sequi tenebantur, ut ex allatis auctoritatibus a Jureto in notis ad hanc epistolam, et iis quae habet Sirmundus in Concil. Gall., patet. Ex his autem epistolam hanc Philippo 217 ab Ivone missam vertente anno 1096, puto.
 
 ### AD EPIST. XXX.
 
 
-[0439B] {#pl.162.0439b}
+[439B] {#pl.162.439b}
 AD EPIST. XXX.
 Fulconi Belvacensi episcopo. Hic fuit Lancelini Belvacensis filius qui ex Beccensi monacho ad episcopales infulas evectus est; repugnante licet Anselmo ejus abbate qui nona suarum Epistolarum, ei scribit 1994, cum esset ipse ad Cantuariensem Majoris Britanniae primatiam postulatus, et consecrationi proximus quae eodem anno, Dominica qua in Ecclesia cantatur Populus Sion, id est Adventus II, contigit ex ejus epist. ad Gauffridum Parisiensem episcopum. Quo etiam tempore Ivo Fulconi suam misit. Cum enim variis criminibus apud S. P. Urbanum Fulco insimularetur; ut patet ex epistola ab eodem Urbano illi directa quae apud Louvetum lib. IV Belvacensis Historiae, c. 21 legi potest, de ejurando beneficio cogitavit, et adnitente pontifice Anselmi precibus dimisit Rogero ipsi succedente.
 
 ### AD EPIST. XXXIII.
 
 
-[0439C] {#pl.162.0439c}
+[439C] {#pl.162.439c}
 AD EPIST. XXXIII.
 Lamberto Atrebatensi episcopo. Diu unitae fuerant Cameracensis et Atrebatensis Ecclesiae; hoc episcopo disjunctae fuerunt anno 1094, ut est apud Georgium Colvenerium in serie episcoporum Cameracensium Chronico Cameracensi et Atrebatensi praefixa vel 1095, ut scribit Jacobus a Meyero Annal. Flandr. lib. IV statim initio, ubi sic praefatur: « 1095, Urbanus secundus infensus Cameracensibus, quod Caesari Henrico Ecclesiae rebelli, coetuque piorum moto, favissent, Atrebates ab eorum civitate subtraxit, ac peculiarem illis praefecit episcopum Lantbertum Morinorum archidiaconum. » Ferreolus Locrius, in Chronico Belgico ad eumdem annum 1094, hanc Ecclesiarum discissionem amplius explicat dicens: « Anno 1094, Cameracensibus de episcopo post Gerardi II, obitum assumendo varie disceptantibus, Urbanus secundus Pont. Max. iisdem infensus, quod Henrico IV, imperatori Ecclesiae Romanae proscripto hosti, faverent, Atrebatibus peculiarem annuit episcopum, misso isto diplomate.
 
 
-[0439D] {#pl.162.0439d}
+[439D] {#pl.162.439d}
 « Urbanus episcopus, servus servorum Dei, clero et populo Ecclesiae Atrebatensis, salutem et apostolicam benedictionem.
 « Atrebatensis Ecclesia » etc. Vide in Urbano II, Patrol. t. CLI.
 Molanus in Natalib. SS. 5 Febr., Sigebertus, iperius, tabulae Ecclesiae Atrebatens., etc. Quibus statim addit: « Anno 1095, Lambertus patria Gisnensis, Lilae in D. Petri Cantor, et Tervanensis archidiaconus, vir spectatae eruditionis et virtutis, primus Atrebatensis Ecclesiae ab illo cum Cameracensi divortio, episcopus, invitus licet, assumitur, Romamque a summo pontifice advocatus, solemni admodum pompa consecratur, fitque totius Remensis provinciae legatus. Inde acceptis ab eodem pontifice variis privilegiis, ad ovilis sibi commissi regimen concedit, atque divisis urbis suae paroeciis, omnium cumulatissime satisfacit votis, » etc. Quae stylo prolixiore prosequitur, visu aut scitu non indigna. Ex superioribus tamen elicitur epistolam hanc post annum illum 1095 scriptam fuisse.
@@ -199,21 +198,21 @@ Molanus in Natalib. SS. 5 Febr., Sigebertus, iperius, tabulae Ecclesiae Atrebate
 ### AD EPIST. XXXV.
 
 
-[0440A] {#pl.162.0440a}
+[440A] {#pl.162.440a}
 AD EPIST. XXXV.
 Nihil ad hanc epistolam observo, nisi quod Baronius ad an. 1095, num. 14, scriptam esse scribit, quod non abnuo, cum hoc anno apud eumdem Locrium Dominica qua canitur Oculi mei, quae est quarta Quadragesimae, concilium Remis, cujus meminit Ivo in epistolae syngraphe, celebratum fuisse inveniam, Raynaldo metropolitano cum suffraganeis praesidente.
 
 ### AD EPIST. XXXVI.
 
 
-[0440B] {#pl.162.0440b}
+[440B] {#pl.162.440b}
 AD EPIST. XXXVI.
 Petro Pictavensi episcopo. Is est Petrus hujus nominis II electus 1086, quo Pictavis sedente, multae exstiterunt querelae adversus Cluniacenses ascetas, qui cunctis ferme beneficiis inhiabant, et opima quaeque sacerdotia sibi vindicare satagebant. Monachi S. Petri Carnotensis in ipsos quaestionem de Sancti Dionysii Nongentensi a Rotrodo Wellorum seu Perticensium comite recens fundato in concilio Augustodunensi (quod anno 1094, celebratum esse ab Hugone Lugdunensi Urbani legato tradit Bertholdus), moverunt, nec obtinuerunt, ut est in chartulario illius coenobii. Goffridus etiam Grossus in Vita beati Bernardi primi Tyronensis abbatis hujus Petri Pictavensis synchroni sect. 24 et 28, praefatum Bernardum scribit a Cluniacensibus in jus vocatum, pro Sancti Cypriani Pictavensis Ecclesia, cui ejusdem Petri nutu praesidebat, quam suae ditioni debere esse subditam asserebant; et quia hic auctor nondum in lucem integer prodiit, quid de ipso conflictu retulerit, subjiciam: « Bernardus igitur, inquit, ex integro resumens laborem, ne gravioris fortunae ictibus succumberet, metuens peccare, si propter desidiam, aut negligentiam suam Sancti Cypriani monasterium suam amitteret libertatem, iterum Romam veniens supra dictum papam (Paschalem II) rogavit, ut utriusque partis causas attente discuteret, et justum judicium faceret. Quod ille facere subterfugiens, imperavit ut aut Ecclesiam Cluniacensibus subderet, aut nunquam in illa abbatis officium exerceret. Porro vir Dei postquam pro certo cognovit, quod in Romana curia nihil proficeret, 218 nec apostolicum a suae voluntatis decreto flecteret, sublimioris curiae audientiam appellare compulsus est. Quae quamvis apud mortalium praetoria inveniri nequeat, unde tamen hanc expeti oporteret Bernardo non latebat. Zelo igitur justitiae accensus, illud Salomonis secutus: « Justus ut leo confidens absque terrore erit, » domnum papam, et omnes illius in hac re complices non praesumptuosa audacitate, sed libera magnanimitate in extremi judicii examine ante Judicem judicum nullis ignorantiae tenebris falli, aliquibus se muneribus corrumpi nescium, constanter intimavit. Papa autem tanta vocis audita libertate, prae indignatione virum Dei a se discedere jussit: dehinc consiliarios suos quid super hac re sibi foret agendum requisivit. Illi autem unanimiter responderunt quatenus cum tanta hominis sanctitate ante Judicem omnium de causae hujus controversia disceptare non esset securum, nec alicujus disceptationis contra ipsum se participes ullo modo fore concedunt: imo communi consideratione decreti, justum esse astruunt, ut sua illi dignitas restituatur, et de illato labore et injuria ab illo venia postuletur. Joannes vero atque Benedictus, duo cardinales, qui praesentes aderant, virtutum illius magnifica praeconia, quae in Aquitania noverant, audiente apostolico propalabant, talemque nunc illum Romanis praedicabant, qualem in Pictavensi concilio, ubi pro justitia paratus fuerat pati martyrium, ipsemet viderant. Apostolicus autem tanti viri perfectione cognita, animum ab indignatione compescuit, et ut in concilium remearet, mandavit. Quo ingresso, ut pro se loqueretur concessit, et ut licentius ab omnibus audiretur, silentium indixit. Vir autem Domini sic coepit: Vestrae sublimitatis excellentiam, reverendissime papa, deprecor, ut me pauca, nec a veritate discrepantia dicturum paulisper sustineat. Jam ab annis praecedentibus hoc vestra paternitas, et quamplures qui huic sacro conventui intersunt, vitae et sapientiae suae merito multo honorabiles viri, hoc etiam non nesciunt, quatenus S. Cypriani Ecclesia, quae nostrae parvitatis regimini commissa est, multorum annorum curriculis sua utens libertate, in magna religione floruit, antequam Cluniacense monasterium esse coeperit. Nunc vero Cluniacensis abbas, juxta Isaiae vaticinium, ad uxorem meam hinnire non desinit, et mihi qualicunque abbati, tamen velut archi-abbas superba tyrannide dominare appetit: et quod nostra Ecclesia, ut ancilla sibi famuletur, sua regnet et imperet efficere satagit. Quod genus ambitionis novum et inauditum (nam ab illo exordium accipit) nisi in suae stirpis radice amputetur, multam virulentae prolis propaginem emiserit, corruptionisque immensae seminarium, si oriri permittatur, pullulaverit, etc. His luculenter peroratis, vir sanctus tacuit. Apostolicus autem causae Cluniacensium monachorum assertoribus, ut dicerent, imperavit. Sed hi, quia veritatis non habentis angulos argumenta, quibus S. Cypriani Ecclesiam suis legibus debere esse subditam, invenire nequeunt, per ambages palliatas ambitiosis circuitionibus plenas, commenta quaedam fingere incipiunt, quae dum justitiae regulis penitus dissentire conventus qui aderat, intellexit, S. Cypriani monasterium liberum ab illis esse astruit. Hocque judicium apostolicus confirmans, sancto viro abbatis officium, quod interdixerat, reddidit, atque multis precibus hoc ab illo obtinere voluit, ut cardinalis sacerdotii dignitatem susciperet, et Romae secura ecclesiasticarum causarum negotia tractaturus, remaneret. » Haec ille, cui astipulatur Ord. Vit. lib. VIII suae Hist. eccl. his verbis: « Circa haec tempora Bernardus Quinciaci (id est S. Cypriani) abbas, Pictavense solum reliquit, quia praefatum monasterium, quod hactenus liberum exstiterat, Cluniaco subjugare noluit. Et quia sicut scriptum est: Justus ut leo confidit, in Romana synodo contra Paschalem papam pro libertate litigavit, ipsumque quia plenarium sibi rectum non fecerat, ad divinum examen provocavit, cujus formidandam animositatem papa reveritus est, ipsumque ut secum ad Romanae tutelam Ecclesiae commoraretur precatus est. » Quod vero ad Petrum attinet, apud praefatum Gofridum ejusmodi elogium ipsius reperio: « Quae dum agerentur, Pictavensis urbis episcopatum regebat venerabilis Petrus episcopus, qui postea exsilium pro justitia usque ad mortem sustinuit; cujus vitae sanctitas mirabilis exstitit, ut post ipsius obitum miraculorum attestatione patuit. » Scriptam epistolam anno 1094, quo in vivis degebat Petrus, censeo.
 
 ### AD EPIST. XXXVIII.
 
 
-[0441D] {#pl.162.0441d}
+[441D] {#pl.162.441d}
 AD EPIST. XXXVIII.
 Guacelino. Obiit ex Rogerio de Hoveden Dominica, Non. Januar. anno 1098. Quare hanc epistolam ante nunc annum scriptam fuisse asseri potest.
 
@@ -225,12 +224,12 @@ Monachis Beccensibus contra Molismenses. Quale fuerit illud dissidium prorsus ig
 ### AD EPIST. XL.
 
 
-[0442A] {#pl.162.0442a}
+[442A] {#pl.162.442a}
 AD EPIST. XL.
 Fratri Manegaldo. S. Jureti conjectura vera est. Epistola haec scribi potuit anno 1096, Manegaldo de Lutenbach Marbacensis congregationis praeposito. De quo sic Munsterus Germaniae suae lib. III: « Distantia medii milliarii a Murbacho, situm est Lutenbacense collegium, quod aliquando fuit Benedictinense monasterium tundatum a quodam comite Lentzburgensi, qui et monasterium Ergoiense fundavit circa annum Christi 998. Deinde anno 1090 fundatum est monasterium Marbacense a D. Burckhardo de Gebisvuyler, et magistro Mangoldo de Lutenbach. » Est autem asceterium illud Marbacense in abbatia inferiore situm.
 
 
-[0442B] {#pl.162.0442b}
+[442B] {#pl.162.442b}
 219
 AD EPIST. XLI.
 Gaufrido Vindocinensis monasterii abbati. Hunc suis notis ad ejus epistolas notum fecit Sirmundus, plures Ivoni misit epistolas, quae lib. II leguntur, quarum nullam quae ad institutum faciat reperi. Est autem Vindocinense monasterium dioecesis Carnotens. Goffridi Martelli Andium comitis Agnetisque ejus conjugis opus, anno 1040 editum, cujus abbates purpura, et S. Priscae titulo insignes habentur. De quo nos alibi. Quo autem anno haec epistola scribi potuit, vix sciri potest.
@@ -242,30 +241,30 @@ Hugoni D. G. episcopo. Ex Ecclesiae Suessionens. tabulis sedere coepit Hugo 1090
 ### AD EPIST. XLIII
 
 
-[0442C] {#pl.162.0442c}
+[442C] {#pl.162.442c}
 AD EPIST. XLIII
 Guillelmum. Sibi adversantur Baronius et C. Robertus in archiflaminum Parisiensium serie: ille dum scriptam epistolam anno 1093, num. 7, asserit; hic anno tantum 1097, quem sequor. Si enim Guillelmus ille posteriori hoc anno electus est, qui potuit epistola anno 1093 scribi? Fuit autem Guillelmus Carnotens. canonicus, Almarici Montisfortis comitis filius et Bertradae Philippi I, Francorum regis pellicis frater, ut ex epist. 54, sequente planum est; Robertus vero cum Humberti Mauriennae comitis prolem, Adelaidisque Ludovici Crassi uxoris germanum contendit, quod sane cum his quae habet Ivo epistola illa cohaerere non possunt, cum ibi Parisienses canonici se Guillelmum non elegisse expresse dicant: « Gratia contubernii quod habebat soror ejus cum rege, » etc. Hoc enim de Adelaide Crassi uxore intelligi nequit, cum contubernium non de legitimo matrimonio, sed concubinatu tantum dicatur. Addo Guillelmum electum tantum fuisse anno 1096 ut ex Chartulario S. Martini Campensis colligitur, fol. 37, charta 79 et fol. 87, charta De altaribus montis Martyrum. Ibi enim in data annus 1098 pontificatus Guillelmi legitur esse tertius. Denique Ludovicus Adelaidi nupsit anno tantum 1114, ut ex eodem chartulario probatur, folio quippe 78, annus 1116 reginae Adelaidis secundus dicitur, quo anno Guillelmus in vivis non erat: Fulconi enim Parisiens. decano moriens 1102, aut circirca, dignitatem reliquerat.
 
 ### AD EPIST. XLIV.
 
 
-[0442D] {#pl.162.0442d}
+[442D] {#pl.162.442d}
 AD EPIST. XLIV.
 Non epistola haec, sed potius edictum pontificale, quo dioecesanos ad pacem hortatur Ivo, dici potest. In concilio nempe Arvernensi, cui subscripsit praesul noster, statutum fuerat, can. 1: « Ut omni die et monachi et clerici et feminae, et quae cum eis essent in pace permanerent: tribus autem diebus, scilicet secunda, tertia et quarta, injuria ab aliquo alicui illata, non reputaretur pacis fractio: quatuor autem reliquis diebus, si quis alicui injuriam intulisset, fractionis sanctae pacis reus haberetur, et prout indicatum esset, puniretur. » Quod decretum factum fuit in gratiam eorum qui vel ad terram sanctam de infidelium jugo solvendam, proficiscerentur, vel saltem ad id facultatum suarum aliquid conferrent. De pace illa sic scribit Tyrius lib. I Hist c. 15, de Urbano II pontifice loquens: « His dictis finem dicendi fecit, praecipiens iis qui aderant Ecclesiarum praelatis, ut ad propria reversi, cum omni instantia, et debita sollicitudine plebes suas ad idem hortentur, et invitent diligentius. » Et paulo infra: « Ante omnia juxta statuta synodi, fideliter laborantes, ut pax quae verbo vulgari treuga dicitur, ab omnibus observaretur illibata, ne ire volentibus, et ad necessaria discurrere ullum objiceretur impedimentum. » Cui Alexandri III papae consonat decretum, quod habetur ext. De treuga et pace, c. Treugas et Innovamus, et can. Si quis Romipetas et illi qui peregrinos, 24, q. 3, qui Ivonis dictis conveniunt. Hoc autem statutum, aut pactum, ex Glabro Rodulfo lib. V Hist., primitus in partibus Aquitanicis anno Dom. 1041 editum est, et postea per universum Galliae territorium firmatum: ut infra ad epist. 168 dicemus. Ex quo decretum anno 1095 vel 1096, post Arvernense concilium publicatum arbitror.
 
 ### AD EPIST. XLV.
 
 
-[0443B] {#pl.162.0443b}
+[443B] {#pl.162.443b}
 AD EPIST. XLV.
 Mellentino comiti. Roberto scilicet Rogerii Bellimontis domini, et Adelinae Waleranni Mellentini comitis filiae, genito, qui post Hugonem avunculum Mellenti comitatum obtinuit. Hoc ex gestorum Guillelmi, Northmanniae ducis libro, et Gemeticensi lib. VII Hist. Northmann. c. 4, addisco, quorum alter his verbis ejus meminit: « Tyro quidam, inquit, Northmannus Rodbertus Rogerii de Bellomonte filius, Hugonis de Mellento comitis nepos et haeres, » etc. Alter vero de Rogerio scribens: « Adelinam, inquit, Waleranni comitis Mellenti filiam uxorem duxit, ex qua duos filios Rodbertum et Henricum magnae potentiae postea comites procreavit. Robertus quippe post Hugonem avunculum suum comes Mellentis plusquam 27 annis viguit. » Idem habet Ordericus Vital. lib. VIII Hist. eccles., pag. 709: « Robertus comitatum de Mellento in pago Wilcassino haereditario jure post Hugonem Adelinae matris suae fratrem possedit, et in Anglia comitatum Legecestriae cum aliis pluribus, et gazis Henrici regis dono feliciter obtinuit. » Hic autem Robertus Elizabetham Hugonis Magni Henrici primi Francorum regis tertio geniti, et Adelisiae Veromanduorum comitissae filiam tori consortem, reclamante licet Ivone ascivit. Ita enim de ipsorum matrimonio loquitur Ordericus qui supra lib. IX et XI Hist. suae, quorum postremo pag. 805: « Pulchram quoque, ait, Ysabel regis Franciae neptem uxorem habuit, quae geminam ei prolem Walerannum et Robertum peperit, ac Hugonem cognomento Pauperem, et filias quinque. » Cui astipulatur Gemeticensis lib. VIII, c. 40, his verbis: « Eodem anno (nempe 1096, quo scripta est haec epistola) Hugo Crispeii comes Radulpho et Henrico filiis suis terram suam commisit, et Ysabel filiam suam Rodberto de Mellento comiti dedit et peregre proficiscens (Hierosolymam scilicet), secum nobile agmen Francorum adduxit. »
 
 
-[0444B] {#pl.162.0444b}
+[444B] {#pl.162.444b}
 Horum autem consanguinitas. Gradum in hujusce genealogiae enumeratione obmisit Ivo, qui sponsos illos parentes a quarto ad quintum profert, cum ambo aequali a communi stirpe gradu nempe quinto, distarent. Sic enim distribuenda est illorum parentela:
 
 
-[0444C] {#pl.162.0444c}
+[444C] {#pl.162.444c}
 220 Galterius, Albus dictus, ex Adelitia Crispiacensi domina genuit:
 Radulphum Crispiaci comitem: qui ex Gilduini Bretoliensis comitis filia alterum suscepit
 Radulphum Crispiacensem comitem, ex quo et Alienorde prima ipsius uxore orta est
@@ -282,7 +281,7 @@ Robertum, et Henricum, quorum ille Elizabetham duxit.
 Et haec est vera illorum genealogia; ut apud Nicolaum d' Avanneum in Vita S. Nicatii c. 54 et 55, et Adrianum Morlerium in tabulis genealogicis post Ambianens. antiquitates positis, aliosque qui de Viromandius comitibus scripserunt, videre est.
 
 
-[0443D] {#pl.162.0443d}
+[443D] {#pl.162.443d}
 Septimum gradum excessisse. Loquitur Ivo secundum antiquos canones 35, q. 2 De affinitate, Nultum, Progeniem, Nulli, et q. 4 Consanguinitas, et q. 5 Ad sedem apostolicam, et sequentes.
 
 ### AD EPIST. XLVI.
@@ -296,7 +295,7 @@ Ebrardum nepotem tuum. Ebrardum Hugonis Puteacensis filium intelligit, Guidonis 
 ### AD EPIST. XLVIII.
 
 
-[0445A] {#pl.162.0445a}
+[445A] {#pl.162.445a}
 AD EPIST. XLVIII.
 Remensem metropolim quondam matrem vestram. Fuerat enim Urbanus II, antequam ad summum Ecclesiae eveheretur apicem, canonicus Remensis, ex Vita S. Brunonis in breviario Remensi.
 Manasses. Hujus nominis II, quem Robertus in Remensium serie praesulum Urbani gentilem asserit, utpote Castilloneorum familia prognatum. Electus vero fuit ex eodem Roberto anno 1096, quo et haec epistola scribi potuit, cum ipsa electionis illius confirmationem postulet Ivo.
@@ -306,14 +305,14 @@ AD EPIST. XLIX.
 Stephano palatino comiti. Qui Carnotensi quoque et Blesensi comitatu potiebatur. Comes autem palatinus, seu palatii dicebatur, quod in regis palatio, super regis commensales dignitate fungeretur, aut inter ipsos emineret. Hac autem epistola de claustri Carnotensis Ecclesiae immunitate agit Ivo, ratione cujus inter episcopum et aedis primariae sodales sacros, et Carnotenses comites lites et jurgia plura emerserunt. Scripta autem haec epistola, antequam prius Hierosolymitanum iter arriperet comes, quod anno 1096, contigit mense Septembri, ut est apud Fulcherium Carnotensem Balduini Goffridi Lotharingi fratris capellanum, qui in comitatu praesens aderat, libro quem De gestis peregrinorum Francorum, etc. edidit et alios hujus temporis scriptores.
 
 
-[0445B] {#pl.162.0445b}
+[445B] {#pl.162.445b}
 De securitate pro qua me invitastis. Securitatem vocat sacramentum seu juramentum, quod antistites Carnotenses in primo suo in urbem adventu, aut ingressu, ejusdem urbis comitibus ad altare S. Candidi, turris seu palatii comitum, praestare solent, quo se nihil acturos ut comitatum amittant, novi praesules profitentur.
 
 ### AD EPIST. L.
 AD EPIST. L.
 
 
-[0445C] {#pl.162.0445c}
+[445C] {#pl.162.445c}
 Picueris. Rectius Pitiveris, quod est Wastmensis agri, seu verius Belsiae superioris oppidum, vulgo, Pluviers, Piviers et Pitiviers appellatum.
 Guillelmum episcopum ibi elegisse. De eo supra in epist. 43, commentario dictum est, ex qua Carnotensis Ecclesiae aliquando sodalem fuisse constat. Fuit autem haec epistola circa 1097 aut 1098 scripta.
 
@@ -324,7 +323,7 @@ Sanctioni. Ex decano Aurelianens. factus est episcopus circa 1099, et Senonensis
 ### AD EPIST. LV.
 
 
-[0445D] {#pl.162.0445d}
+[445D] {#pl.162.445d}
 AD EPIST. LV.
 Belvacensis electi. Anselmi videlicet, qui ex Louveto Hist. Belvac. lib. IV, c. 2, et Roberto in Belvacens. antistitum serie, num. 49, hoc anno 1099 electus est, quo etiam hanc epistolam scriptam contestatur Baron., cui non reluctor.
 
@@ -335,18 +334,18 @@ Duo concilia. Nempe Claromontanum, seu Arvernense et Turonense, quae eodem anno 
 ### AD EPIST. LVII.
 
 
-[0446A] {#pl.162.0446a}
+[446A] {#pl.162.446a}
 AD EPIST. LVII.
 De fratre illo qui ter a vobis fugiens secundum constitutionem monasticae regulae ter susceptus fuerat. Non tantum in regula S. Benedicti, c. 29, sed etiam in aliis SS. Patrum; ut Pachomii art. 9, fructuosi Braccarensis episcopi c. 20, Magistri c. 64, et similium, monachos fugientes et redeuntes suscipiendos esse dicitur. Discordant tamen in numero S. enim Benedictus usque tertio tantum recipiendos censet, cum Magistro. Quibus astipulatur S. Bernardus Claraevallis abbas, ea quam ad Petrum Cluniacensem abbatem epistola scribit: « Frater, inquit, si exierit frequens de monasterio, usque in tertium reversus, resuscipiatur; amplius jam non suscipiatur; quia talis apud Deum ejus cognoscitur divini servitii fides, qualis apud homines pedum stabilitas. » Petrus vero Venerabilis lib. I, epist. 18, Ivoni nostro subscribit, dum fugitivum monachum toties in monasterium admittendum putat, quoties poenitens regreditur, juxta Christi Domini sententiam, qua parcendum inimicis septuagies septies jubet; hoc est quoties veniam deprecatur. Idem Petrus noster Blesensis astruit, epist. 88, quam Ricardi Cantuariensis primatis nomine, Theoderiensi abbati scripsit: « Quod devote, ait, et humiliter misericordiam petit, quod omni satisfactioni secundum regulam sancti Benedicti se offert; quod judicium a misericordia non excludit. Misericordiam quam monastici ordinis institutor ad ternarium numerum coarctavit, evangelicae mansuetudo gratiae septuagies septies ampliavit. » Societatis Jesu sodales nullum abeuntem, aut dimissum ex eorum congregatione et postea reductum, vel sponte redeuntem, nisi iterum admittunt; ut ex regulis Provincialis c. 5, num. 46, et ultimo exploratum est, quod illi homines raro ad instituti eorum disciplinam idonei inveniantur.
 
 
-[0446B] {#pl.162.0446b}
+[446B] {#pl.162.446b}
 Sed quia sacrilegium quod commiserat. Forte quasdam res monasterii sibi retinuerat propriasque fecerat, quod maxime monacho prohibetur propter peculiaritatis vitium ascetis omnibus interdictum. Ita enim S. Benedictus in regula c. 33: « Praecipue, inquit, hoc vitium radicitus amputandum est de monasterio: ne quis praesumat aliquid dare, aut accipere sine jussione abbatis; neque aliquid habere proprium, nullam omnino rem, etc. Quod si quisquam hoc nequissimo vitio deprehensus fuerit delectari, admonitus semel et iterum si non emendaverit, correptioni subjaceat. » In regula quoque S. Fructuosi cap. 8, peculiaritas abominatio dicitur: « Peculiaritas, ait, aut in utensilibus, aut in vestimentis, aut quibuslibet rebus vilissimis saltem, et abjectis omni modo vitetur, quia abominatio monachis est, et infamium quidquam possidere superfluum, aut reservare proprium, vel occultum, quod non longe ab Ananiae et Saphirae exemplo segregatur. » Quae est sententia S. Augustini serm. 27 De verbis apost., ubi de Anania loquens: « Dum ex eo, inquit, quod promiserat partem subtraxit, sacrilegii damnatur et fraudis. Sacrilegii, quod Deum in pollicitatione fefellerit: fraudis, quod integris muneribus portionem quamdam putaverit subtrahendam. » Hunc sequitur Chrysostomus in Acta apost. hom. 12: « Quare, inquit, hoc fecisti? (Ananiam alloquitur.) Voluisti habere? Oportebat initio habere, et non promittere: nunc autem postquam consecrasti, majus sacrilegium commisisti. » Oecumenius in eamdem currit sententiam dum Ananiae peccatum sacrilegium vocat. Quod faciunt Arator lib. I in Acta, Beda, Hugo, Lyranus in cap. V Actorum: Imo et Theodorus Beza cum in hoc caput scribit, num. 2: « Ananias et Saphira cum hoc praedium Domino consecrassent, postea per sacrilegium partem pretii seposuerunt, ne in Ecclesiae conspectum veniret: quod tamen dissimulabant; ita ut ad sacrilegium etiam accederet diffidentia et hypocrisis. » Quare vere sacrilegii sunt monachi, qui proprietatis vitio laborant, cum ex eo quod monasterii facultates, quae ad Deum spectant, qui usum tantum facti non juris, aut dominium utile, non absolutum, ipsorum praepositis reliquit: tum quod cum paupertatem monachi voverint, peculiaritate voti desertores fiant, Quae autem poena maneat monachos, seu coenobitas proprietati studentes, haec est, cum ex Ivone hac epistola: tum ex cap. Cum ad monasterium, et De statu monach. ut a caeteris in morte separentur, communeque sepulcrum non habeant cum aliis fratribus. Quod ita cavit concilium Anglicanum sub Lanfranco Dorobernensis, seu Cantuariensis Ecclesiae archiepiscopo Londini anno 1075, celebratum his verbis: « Ex regula B. Benedicti, Dialogo Gregorii et antiqua regularium locorum consuetudine, ut monachi ordinem debitum teneant, etc. Si quis vero aliquid proprii sine praefata licentia habere in morte fuerit deprehensus, nec ante mortem id reddiderit, cum poenitentia et dolore peccatum suum confessus, nec signa pro eo pulsentur, nec salutaris pro ejus absolutione hostia immoletur, nec in coemeterio sepeliatur. » Imo, si sepultura jam donatus fuerit, effodiendum canones jubent et in sterquilinium projiciendum asserunt. Ita cap. Cum ad monasterium supra citatum § 2: « Quod si proprietas apud quemquam inventa fuerit in morte, ipsa cum eo in signum perditionis extra monasterium in sterquilinium subterretur; secundum quod B. Gregorius narrat in Dialogo se fecisse, » lib. nimirum IV, c, 56. Idque dummodo sine scandalo fieri possit, ut habetur ex eod. tit. cap. Super quodam. Quare tantae nequitiae malum velut gehennae praecipitium, et quasi iter conducens ad infernum evitet monachus secundum B. Leandri lib. De institutione virginum, c. 18, consilium. Videndus Joannes de turre cremata in Regul. S. Bened. c. 97. Quo anno haec epist. scripta fuerit non constat,
 
 ### AD EPIST. LVIII.
 
 
-[0447C] {#pl.162.0447c}
+[447C] {#pl.162.447c}
 AD EPIST. LVIII.
 Congregationi Senonensi B. Stephani, id est canonicorum matricis Ecclesiae collegio, seu ut vulgus loquitur, Capitulo aedis primariae, quae sub S. Stephani nomine dicata est. De urbis vero Senonensis dignitate legendus est Claudius Robertus in Catalogo archiepiscoporum ipsius.
 222 Electum vestrum. Daimbertum intelligit, qui, Richerio vita functo VI Kal. Januari 1096, a clero Senonensis Ecclesiae in archipraesulem electus est ex archiclavi et vicedomino. De eo consecrando consulit Hugonem archiepiscopum Lugdunensem Ivo epistola 59 sequente, et epistola 60, ejus prohibitioni defert: ita ut manus ab ejus consecratione continuerit, ut loquitur ipse. Cum autem Daimbertum 1096 electum fuisse dixerimus, quo anno haec scripta sit epistola nemini dubium esse potest.
@@ -358,19 +357,19 @@ A versutia Turonensis archiepiscopi. Radulphi hujus nominis secundi, qui praepos
 ### AD EPIST. LX.
 
 
-[0447D] {#pl.162.0447d}
+[447D] {#pl.162.447d}
 AD EPIST. LX.
 A Puteacensibus. Hugone scilicet patre, Ebrardo, et altero Hugone, Guidone, et Waleranno ejusdem Hugonis prioris filiis qui ipsi Ivoni, nec non Ecclesiae Carnotensi cui plura subsunt in Beloia oppida et possessiones, damna intulerant multa, aedes campestres diruerant, fruges ipsarum igne et ferro consumpserant, jura episcopatus divertere, et sibi vindicare moliti fuerant, propter quas sibi, et Ecclesiae suae illatas injurias, tam ipse Ivo, quam alii episcopi, eos sacris interdixerant. Hugoni autem legato succenset Ivo, quod se inconsulto commumunioni Ecclesiae restituisset nulla damnorum, quae perpessus fuerat, facta satisfactione. In concilio quidem Vernense 1, can. 9 legitur. « Quod si aliquis se reclamaverit quod injuste sit excommunicatus, licentiam habeat, ad metropolitanum episcopum venire, et ibidem secundum canonicam institutionem dijudicetur, interim suam excommunicationem custodiat. Quod si aliquis ista omnia contempserit, et episcopus emendare minime potuerit, regis judicio exsilio condemnetur. » Ibi ne verbum quidem, quod a metropolitano, vel primate possit absolvi, imo potius quod excommunicationem suam custodiat; quare Ivo justam conquerendi de Hugone legato ansam nactus erat. Hanc vero epistolam anno 1099 scriptam contendit Baronius num. 4. Ego 1096 cum eodem Hugo et Ebrardus Puteacenses Hierosolymitanum iter aggressi sint, et inter proceres legantur apud Tyrium lib. I, c. 7; lib. II, c. 1 et lib. VI, c. 17. Order. Vital. lib. IX et Sugerium in Ludovico Crasso, qui de Hugone alterius Hugonis filio loquens: « Pater ejus, ait, mira superbia in primordio Hierosolymitanae viae arma assumpserat. » De Ebrardo vidimus supra ad epist, 47, etiam epist. 75 et 76 sequentem.
 
 ### AD EPIST. LXI.
 
 
-[0448B] {#pl.162.0448b}
+[448B] {#pl.162.448b}
 AD EPIST. LXI.
 Secundum consuetudinem Ecclesiae nostrae, synodum VII Kal. Novemb. celebrare debemus, Bis in anno synodos celebrare Nicaeno I, c. 8; Antiocheno I, can. 18. Regiensi can. 4, Arausicano I, can. 29, aliisque pluribus decretum fuit, ut est apud Grat. 18 dist. Habeatur et Propter. Kalendis nempe Martii et Octob. Et quamvis illud in octava synodo abrogatum fuerit, ead. 18 dist. Quoniam quidem, in Ecclesia tamen Carnotensi servatus est mos bis in anno synodos celebrandi, Martis, Mercurii, et Jovis intra octavas Pentecostes ab archidiaconis et capitulo Carnotensi, et Mercurii post festum S. Lucae evangelistae. Unde hanc epistolam 1099 scriptam colligo, quod eodem anno septimus Kal. Octob. in diem Mercurii inciderit, cum littera Dominicalis illius anni fuerit. B.
 
 
-[0448C] {#pl.162.0448c}
+[448C] {#pl.162.448c}
 Nivernensis electi. Guidonis scilicet, non Hervei, vel etiam, ut scribit Sausseius Hugonis, quorum ultimus cum esset ex Autissiodorensi canonico Nivernensis electus, 1103, velletque eum Hugo Lugdunensis primas apud Aeduos suae provinciae consecrare, obstitit Ivo, quod nullus episcopus extra provinciam consecrari debeat, dist. 64 et 65. Prior autem ex Severtio in Nivernensium episcoporum serie electus fuit anno 1097. De Guidonis igitur electione explicanda est tabella, cum anno 1099 electus fuerit Guido, cui hanc epistolam Baron. num. 22, ascribit, quod non inficior.
 
 ### AD EPIST. LXII.
@@ -378,7 +377,7 @@ AD EPIST. LXII.
 Adelitia Puteacensis castri domina. Hugonis Puteacens. uxor, Hugonisque alterius Ebrardi Guidonis et Humbergae mater, ut ex S. Petri in Valle Carnotens. aganone, fol. 103 et 109 colligo.
 
 
-[0448D] {#pl.162.0448d}
+[448D] {#pl.162.448d}
 Parochiam. Hic parochia pro integra dioecesi usurpatur, ut apud auctores saepe.
 De clericis autem vel monachis Puteacensibus. Intelligit Ivo monachos Majoris monasterii, ad quos Puteacensis cella seu prioratus pertinet, qui, cum ab episcoporum correctione sint immunes suo utebantur privilegio, et interdictum ab Aurelianensi episcopo Sanctione, in cujus dioecesi Puteacum situm est, indictum, observare recusabant.
 De Gervasio. Is Castrinovi Thimeriarum dominus fuit in dioecesi Carnutensi, ut ex epistola 261 sequente patet. Hanc autem Ivonem scripsisse anno 1099 planum est, cum Sanctio, cui eam mittit, eodem anno episcopatum Aurelianensem adeptus sit, et eodem privatus.
@@ -387,7 +386,7 @@ De Gervasio. Is Castrinovi Thimeriarum dominus fuit in dioecesi Carnutensi, ut e
 AD EPIST. LXIII.
 
 
-[0449A] {#pl.162.0449a}
+[449A] {#pl.162.449a}
 Nihil ad hanc epistolam dicere possum, nisi quod scitu certe digna est, et quae a sacerdotibus et novatoribus legatur, ut illi suum officium agnoscant: hi in alterius praejudicium, quod ad eos non spectat ministerium haud usurpare, addiscant.
 
 ### AD EPIST. LXIV.
@@ -401,21 +400,21 @@ Latiniacensem abbatem. Lagny, dioecesis Parisiensis in archidiaconatu Briae, ord
 ### AD EPIST. LXVI.
 
 
-[0449B] {#pl.162.0449b}
+[449B] {#pl.162.449b}
 AD EPIST. LXVI.
 Abbas Burguliensis. Baldricus scilicet Aurelianis oriundus, qui cum Burgoliensibus nomen dedisset, ejusdem monasterii abbas electus est anno 1083. Natalia Bercosoli cum praelationem ambiret, nec obtinuisset, Dolensi tandem potitus est anno 1108, ut ipsemet in Historiae suae Hierosolymitanae praefatione agnoscit; licet Argentreus Histor. suae Armor. lib. III, c. 44, post Rodlandi Dolensis episcopi obitum anno 1111, id accidisse narret. Cum tamen certum sit illum post Wlgrinum Carnotensis Ecclesiae cancellarium qui electionem de se factam acceptare recusavit, statim electum. Confer cum dictis ad epist. 176 sequentem. Hujus Order. Vital lib. IX Hist. suae eccles. sub finem his verbis meminit: « Hucusque venerabilis Baldrici prosecutus sum vestigia, etc. Praefatum seniorem, quem bene cognovi, veneranter honorare decrevi. Hic civis fuit Aurelianensis, monachus et abbas Burguliensis, liberalibus imbutus studiis, et religiosae meritis vitae venerabilis. Inde pro religione et sapientia ad gradum Dolensis archiepiscopatus delectione provectus est ecclesiastica. In episcopatu monachatum servavit, et cum monachis prout sors dabat, plerumque habitavit. Indomitis enim Britonibus praeerat, quorum perversitatem tolerare non poterat; unde protervos et ex leges frequenter deserebat, et in Northmanniam fugiebat, ubi Dolensis Ecclesia super Riselae fluvium a temporibus sancti Sansonis, regnante Hildeberto rege Francorum, fundos habebat, et quiete pacificeque possidebat. Ibi scriptis et dogmatibus suis auditores suos ad Dei cultum incitabat, et vicina coenobia, Fiscanum scilicet, ac Fontanellam, atque Gemmaticum, aliaque plura visitabat, et in timore Dei sacris sermonibus confortabat. Tandem in senectute bona defunctus est et Pratellis in basilica S. Petri apostoli ante crucifixum sepultus est. » Die nimirum 7 Januarii 1129, vel etiam 1131, apud Severt. in Dolens. episcop. serie. De eodem Petrus Maleacensis abbas epistola ad eumdem missa sic loquitur: « Felix revera, et Deo amabilis terra Britanniae tanti sideris illustrata coruscationibus. Exsultat Oriens apostolicorum Patrum doctrinis, ceu gloriosissima palma decorata; laetetur nihilominus et Occidens, primatis tanti titulis insignita. Deponat gens effera genuinam quodammodo feritatem, cursitans ad sui speculatoris mellifluam affabilitatem. Non imputetur ei ulterius fatuitas quaedam naturalis, tam sapientissimi antistitis documentis informata. » Quaedam scripta posteritati reliquit: Historiam videlicet Hierosolymitanam; Roberti de Arbressello, de quo pluries in his observationibus, Vitam et gesta; S. quoque Sansonis ejus decessoris acta, et alia quaedam quae vel temporum injuria, vel sequentium incuria exciderunt, aut in situ et pulvere pascendis blattis adhuc delitescunt. Quoad vero epistolam, ipsam lucem vidisse labente anno 1099, vel saltem vertente 1100, ex ipsa facile intelligere licet. Est autem Burgolium monasterium Benedictinum dioecesis Andegavensis tribus leucis Gallicis a Salmuro distans, ab Emma Theobaldi primi senioris dicti Carnotensis comitis filia Guillelmi Pictonum comitis conjuge conditum et opimis reditibus fundatum circa annum Domini 992. ut in ipso fundationis instrumento legi.
 
 ### AD EPIST. LXVII.
 
 
-[0450A] {#pl.162.0450a}
+[450A] {#pl.162.450a}
 AD EPIST. LXVII.
 Ecce jam transacto hoc septennio. Hanc epistolam anno 1098 et non 1099, ut est apud Baronium ad hunc annum num. 15 scriptam fuisse ex eo colligo, quod Ivo desinente 1090, inauguratus sit Carnotensis episcopus: ut alibi probo, et non 1092, ut Baronius et alii contendunt.
 
 ### AD EPIST. LXIX.
 
 
-[0450B] {#pl.162.0450b}
+[450B] {#pl.162.450b}
 AD EPIST. LXIX.
 Stirpensis Ecclesiae praeposito. Stirpense, sive S. Petri de Stirpo, vulgo l' Estreppe, coenobium est canonicorum regularium in dioecesi Lemovicensi.
 Lemovicensis episcopus. Forte Guillelmus, Humbaldi ab Urbano dignitate semoti successor, qui tertio sui pontificatus anno, Genevo exstinctus est circa 1099, quo forte haec epistola scripta.
@@ -428,17 +427,17 @@ Monasterio S. Farae. Pharae monasterium vulgo dicitur Farmoustier, quod est ordi
 AD EPIST. LXXI.
 
 
-[0450C] {#pl.162.0450c}
+[450C] {#pl.162.450c}
 Guillelmo glorioso rege Anglorum, Ruffo dicto, hujus nominis tertio Northmannorum duci, Anglorum regi secundo post Guillelmum patrem, qui, cum anno 1088 inauguratus sit, saltem ante illum hanc epistolam scriptum fuisse negari potest sicut et post 1100, et adeo anno 1099, missam arbitror. Hanc ad ipsum missam a Carnotensi capitulo epistolam in ms. codice qui penes me est, invenio, quae ne excidat hic apponam: « G. Dei gratia Anglorum regi A. decanus et Ecclesiae Carnotens. canonici, ei placere per quem reges regnant. Non modica tibi incumbit probitatis necessitas, si patris tui gloriosi atque magnifici regis virtutem, et matris tuae sanctissimae, atque excellentissimae reminisceris prudentiam, quorum mors sicut humano generi incredibiliter damnosa exstitit, ita omnibus in commune incredibilem moerorem attulit. Bene tamen est, Dei gratia, quod te superstitem habemus in quo paternae fortitudinis imago ita repraesentatur, ut parum distet, quin patris identitas magis quam similitudo exprimatur. Haec ad te scripsimus non mendicando; sed in notitiam tuam venire desiderando, obsecrantes ut nobis dilectionis vicem reddas, non enim erit amor tuus infructuosus, si eum Ecclesiae matris Dei impendas; quia, sicut apud auctorem suum et filium obtinere meruit specialem dilectionem, ita etiam habet pro quibuscunque voluerit praecipuam interveniendi postestatem. Vale. » Potuit vero haec epist. mitti 1088, statim post ipsius inaugurationem.
 
 
-[0450D] {#pl.162.0450d}
+[450D] {#pl.162.450d}
 Nivardum de Septolio. De hoc Ordericus Vitalis lib. X eccles. Hist. pag. 767, ad annum 1099 224 his verbis agit: « Guillelmus rex cum Guillelmo duce Pictaviensium ductu Almarici juvenis (de Monteforti) et Nivardi de Septolio, » etc. Est autem Septolium oppidum dioecesis Carnotensis et archidiaconatus Pisciacensis Septueil vulgo dictum; quare Nivardum illum Ivo suum paroecianum appellat, quod in sua dioecesi moraretur.
 
 ### AD EPIST. LXXII.
 
 
-[0451A] {#pl.162.0451a}
+[451A] {#pl.162.451a}
 AD EPIST. LXXII.
 G. abbati S. Guandregesili. Girardus is fuit, qui Lanfranco suffectus est 1091, et hujus monasterii curam usque ad annum 1125 gessit ex Cl. Roberto in abbatiis Galliae sub Fontanellae nomenclatura. Ex quo annus missionis epistolae hujus vix judicari potest. Quae de altarium reconsecratione hic scribit Ivo, jam exoleverunt, neque amplius servantur, sive ex consuetudine, sive ex ignorantia.
 
@@ -447,7 +446,7 @@ AD EPIST. LXXIII.
 Bernardo Majoris Monasterii abbati. Inter Majoris Monasterii abbates in lib. De gestis episcoporum Turonensium et abbatum Majoris Monasterii, citius reponitur. Ibi enim dicitur: « Hic rexit Ecclesiam istam usque ad annum 1036, tredecim videlicet annis et obiit VIII Idus Maii. » Quod cum vero stare non potest, Bernardus enim ille fuit tantum electus abbas post Bartholomaeum, qui VI Kal. Martii anni 1083, vel circa desiit, ut P. ad epistol. 4 annotavimus. Quod ex charta 180 chartularii ipsius monasterii « De beneficiis quae in Vindocinensi provincia, seu archidiaconatu sita sunt, » patet, cum ibi dicatur annum quo Urbanus papa II, ecclesiam Majoris Monasterii consecravit (qui fuit anno 1096), decimum tertium ejus administrationis fuisse. Hanc autem epistolam circa hunc annum, aut paulo post scriptam fuisse reor, quod de ejus benedictione in ipsa mentionem faciat tanquam de re recenti.
 
 
-[0451B] {#pl.162.0451b}
+[451B] {#pl.162.451b}
 Promotionem abbatis faciat episcopalis benedictio. V. Glossam in Clement. Attendentes, de statu regular. Joann. Andr. et Henricum Ostiens. ad cap. Tuam 10 de aetate et qualit. ordinand.
 
 ### AD EPIST. LXXIV.
@@ -457,18 +456,18 @@ Hildeberto Cenomanensi episcopo. De hoc ita Order. Vital. lib. X Hist. ecclesias
 ### AD EPIST. LXXV ET LXXVI.
 
 
-[0451D] {#pl.162.0451d}
+[451D] {#pl.162.451d}
 AD EPIST. LXXV ET LXXVI.
 Joanni Aurelianensium episcopo. Hujus nominis primo non secundo. Id enim quod supra ad epistolam 60 dixi, ut aliter sentiam non patitur, siquidem Puteacenses pater, mater et filii, ab Ivone diris devoti, anno 1095, ecclesiasticae communioni restituti sunt ab Hugone Lugdunensi anno 1096, antequam bello sacro nomen darent: imo Ivo ipse Sanctioni Aurelianensium episcopo epistola 6 scribit, se pacem fecisse cum Adelicia Puteacensis castri domina, et suam ei injuriam remisisse. At Sanctio Joanni illi primo suffectus est anno tantum 1099, quo adversus Hugonem Puteacensem Adeliciae maritum, qui tunc in Syria agebat, cum eo anno Hierusalem a Gofrido Bullonio et Francis capta fuerit, de injuriis sibi ab ipsis illatis conqueri non poterat, vigente maxime treuga Domini, qua cruce signatis et transmarina expeditione accinctis induciae impertiebantur, ut habetur epistola 168 sequente, nisi dicatur, illis Puteacensibus dominis, Hugone scilicet et Ebrardo, ad sua anno 1099 reversis, ad vomitum rediisse et novas injurias Ivoni intulisse, quod sane non inficior, cum eodem anno Daimbertus Senonensem sedem, Joannes II Aurelianensem occuparent, et Guido Nivernensis dicebatur electus, quod nondum esset confirmatus.
 
 
-[0452B] {#pl.162.0452b}
+[452B] {#pl.162.452b}
 In Arvernensi concilio. Desunt sane plures hujus concilii canones, cum inter eos qui a Baronio vulgati sunt cum ex Lamberto Atrebatensi episcopo, tum ex Franc. Belforesteo, qui eos ex Sandionysiana Bibliotheca descripsit, et aliis, nihil eorum de quibus agit Ivo hic, inveniatur. Canone siquidem 32 editionis Lambertinae tantum dicitur: « Si quis episcopum ceperit, et incarceraverit, perpetuae infamiae subjaceat, ulterius arma non exerceat; » et can. 9 posterioris editionis habetur: « Qui manus injecerit in episcopum, vel eum in vincula, aut carcerem duxerit, impius declaretur, et ut legis, cognitionisque Dei expers anathemate feriatur, atque ab ecclesiae communione rejiciatur. » Neverbum quidem de excommunicatione aliorum episcoporum. Fieri tamen potest ut ampliores fuerint concilii hujus canones, cum alii citentur a scriptoribus, qui tamen inter vulgatos non reperiuntur, imo non concordant qui in lucem prodierunt, et Ivonem, qui concilio aderat, imponere velle veritati, aestimandum non sit.
 
 ### AD EPIST. LXXVII
 
 
-[0452C] {#pl.162.0452c}
+[452C] {#pl.162.452c}
 AD EPIST. LXXVII
 Hugoni Belvacensis Ecclesiae decano. Cognominabatur 225 de Gerberoy ex Cl. Roberto in Belvacensium episcoporum serie num. 49, et Louveto hist. Belvac. lib. IV, c. 23.
 Adversus episcopum. Anselmum Belvacensem antistitem, qui sedem iniit 1099, et porrexit ad XII Kal. Decembris, quo desiit.
@@ -478,23 +477,23 @@ AD EPIST. LXXVIII
 Monachis Dolensis monasterii. Dolense illud monasterium in Bituricensi provincia ab Ebbone toparcha Caroli Simplicis Francorum regis tempore, conditum est, circa 913, ad Augerim vel Indrum fluviolum vulgo l' Indre, despicabilem visu, sed crebra in multiplices discursus alvei sectione, ac paludum aliquantis in locis ad transmeandum difficilem, ait Aimoinus Floriacensis, qui in Biturigum finibus supra Castram inter Rodulphi castellum et idem Dolense Asceterium oritur. Dolensis vero Ecclesia ab Urbano II S. P. dum in Galliis ageret 1095, dedicata est, quae cum a segregibus Hugonotis eversa fuisset, monachi illius celebris abbatiae et S. Gildasii vicinae saeculari toga donati sunt anno 1623 a Gregorio XV P. M., procurante Henrico Borbonio Condaeo principe, qui eo die quo haec scribebam ab humanis excessit, et annuente Ludovico XIII, Francorum rege, qui canonicorum in S. Martini Castri Rodulfi Ecclesia sodalitium institui permisit, quorum inspaternatus, seu nominationem eidem principi permisit V. CC. Robert. in abbatiis Galliarum L. D. V. Dolense.
 
 
-[0452D] {#pl.162.0452d}
+[452D] {#pl.162.452d}
 Bernerii quondam Bonaevallensis monachi. Bonaevallensis abbatis futuri, qui tunc Dolensis electus fuerat, de quo 1 ad epist. 147.
 
 
-[0453A] {#pl.162.0453a}
+[453A] {#pl.162.453a}
 De monasterio Crucis. Quod alias dicitur Crux Heltonis vel Madriacense coenobium, seu etiam Crux S. Leufredi dioecesis Ebroicensis ordinis Sancti Benedicti, quod ibi gloriosus confessor Christi Leudfredus tempore Hildeberti et Hilperici juniorum regum Domino feliciter 48 annis militasse legatur, ut habet Ordericus Vitalis lib. IV Histor. ecclesiast., pag. 524 et seq.
 Guimondo. De hoc idem Ordericus ubi supra, sic scribit: « Guitmondus venerabilis monachus coenobii quod Crux Heltonis dicitur, ubi gloriosus confessor Christi Leudfredus, ut S. regio jussu accersitus Pontum transfretavit, et oblatum sibi a rege et proceribus regni onus ecclesiastici regiminis, omnino repudiavit. Erat enim aevo maturus, et religiosus, ac scientia litterarum eruditissimus, cujus ingenii praeclarum specimen evidenter patet in libro de corpore et sanguine Domini contra Berengarium, et in aliis opusculis ipsius. Hic itaque cum a rege rogaretur ut in Anglia secum moraretur, et congruum tempus eum promovendi praestolaretur, secum subtiliter deliberavit, suique votum propositi aliud esse demonstrans, regi respondit. Multae causae me repellunt ab ecclesiastico regimine, etc. Admiratus rex cum proceribus suis insignis monachi constantiam supplex, ac devotus impendit ei decentem reverentiam et competenter honoratum, jussit eum remeare in Neustriam, ibique quo vellet suam praestolari praesentiam, etc. Non multo post defuncto Joanne Rothomagensium archiepiscopo, rex et alii plures Guitmundum ad archiepiscopatum elegerunt; sed aemuli ejus, quos idem vituperaverat, ne archipraesul fieret, quantum potuerunt, impedierunt. In tanto viro nihil objiciendum invenerunt, nisi quod filius esset presbyteri. Ille autem ab omni avaritia purgari volens, et inter exteros paupertate promi, quam inter suos dissensiones fovere malens, Odilonem monasterii sui abbatem, reverenter adiit, et humiliter ab illo licentiam peregrinandi petiit et accepit. Porro illitteratus abbas metiri nesciebat quantus sapientiae thesaurus in praefato doctore latebat, ideo desiderabilem philosophum de monasterio suo facile dimisit, quem Gregorius VII papa venientem ad se gaudens suscepit, cardinalem S. R. E. praefecit, et Urbanus papa jam probatum in multis metropolitanum Adversis urbis solemniter ordinavit. Haec urbs tempore Leonis IX papae a Northmannis qui primo Apuliam incoluerunt constructa est: et a Romanis, quia ab Adversis sibi caetibus aedificabatur, adversis dicta est. » Haud diu stetit, cum a Rogerio Siculo principe solo aequata fuerit 1135 ex Chronico Beneventano. De Roberto quaedam habeo in membranis, sed non ad manum: de uno sufficit, ut cui de alio dicitur, fides adhibeatur.
 
 ### AD EPIST. LXXIX.
 
 
-[0453C] {#pl.162.0453c}
+[453C] {#pl.162.453c}
 AD EPIST. LXXIX.
 Philippo Trecassino episcopo. Sedit ab anno 1080, vel 1082, ex Camusato in Prompt. antiquit. Trecen. ad 1114, et infra. Synodus autem de qua hic loquitur Ivo, habita est circa 1099, quo anno ad finem vergente, Guido, Nivernensis electus, consecratus est, et haec epistola scripta.
 
 
-[0453D] {#pl.162.0453d}
+[453D] {#pl.162.453d}
 Sed, quia ad concilium vocatus non venisti, etc. De poena episcopis ad synodum non venientibus infligenda, habetur 18 dist. cum pervenit et aliis, apud Ivonem lib. IV, tit. 2, c. 3 et 6. Panorm. et parte V, decr. c. 114, sed et apud Ant. Augustinum lib. VI juris vet. pontif. epit. tit. 65.
 
 ### AD EPIST, LXXX.
@@ -502,27 +501,27 @@ AD EPIST, LXXX.
 Willelmo Fiscanensis monasterii abbati. De eo sic Order. Vitalis lib. III, p. 495: « Willelmus autem de Ros Bajocensis clericus qui in eadem Ecclesia triplici erat honore praeditus, erat enim cantor, et decanus, et archidiaconus, etc., non multo post saeculi pompas sponte relinquens, Cadomensis monachus factus est, et inde priusquam unum annum in monachatu proficeret, ad Fiscanensis coenobii regimen assumptus est, » et lib. XI, pag. 832 de illo loquens: « Hic venerabilis vir, inquit, bonis moribus pollens laudabiliter vixit; et multarum nectare virtutum imbutus a pueritia viguit, et in clericatu, ac monachatu speculum bonorum operum mundo resplenduit. Praefatum vero coenobium adhuc in monachico schemate neophytus suscepit, fere 20 annis gubernavit, et in multis intus et extra emendavit. » Dicebatur quoque pro decore Puella, ut ipse Ordericus scribit, qui illum Lexoviis 661, Henricus I, Anglorum rex, conventum, seu comitia Northmanniae procerum indicarat, redeuntem, hominem exuisse asserit mense Martio 1107, atque ante aram gloriosae Virginis Mariae ecclesiae Fiscanensis recens ab ipso exstructae sepultum. Huic Hildebertus Cenomanensis episcopus Epicedium cecinit, quod tumulo afflixum adhuc legitur: Pauperibus locuples, et sacri nominis abbas Willelmus, solo corpore cultor humi. Liber ab Aegypto rediens, deserta reliquit, Jamque Jerosolymam victor, ovansque tenet. Cum vitiis odium, cum moribus ille perennem 226 Pactus amicitiam, firmus utroque fuit. Luce gravi nimium, quae sexta praeibat Aprilem, Redditus est patriae spiritus, ossa solo.
 
 
-[0454B] {#pl.162.0454b}
+[454B] {#pl.162.454b}
 De motione altaris, vel parietum ecclesiae, utrum iteranda sit consecratio. Ad primam partem quaestionis respondet Innocentius III papa in Epist. ad Nidrosiensem episcopum. « Altare, inquit, in quo tabula cui consecrationis benedictio pontificali ministerio adhibetur, si mota, vel enormiter fracta fuerit, debet non immerito consecrari, » quod sentiunt Sylvester in Summa verbo Altare, num, 6 et 7, et verbo Consecratio, II num. seu § 7 et 8, et DD. in c. Proposuit de consecrat.; ad secundam respondet Durand. lib. I Ration. diu. officii, rubrica de dedic. eccles. circa medium, quem lector videre poterit. Hanc vero scriptam existimo, antequam nova, quam exstruxerat Willelmus qui supra, apud Fiscanum basilica, a Willelmo Rothomagensi archiepiscopo, aliisque quatuor praesulibus XVII Kal. Julii consecraretur et dedicaretur, ut est apud Ordericum loco ultimo cit.: quo anno incertum, nisi is fuerit annus 1100, vel 1101, quo ex iis quae habent Orderic. lib. V, pag. 568, et Dadreus in historiali archiepisc. Rothomag. Chronolog. Willelmus Rothomagensis obiit, quamvis chronicon S. Stephani Cadomensis eum devixisse tantum anno 1110 scribat. Si enim ut habet Dadreus incoepit Willelmus anno 1079, et rexit secundum Ordericum 22 annis, vita cessisse anno 1101 verum est, atque ita hanc epistolam uno, vel altero ipsorum anno scriptam fuisse conjici potest.
 
 ### AD EPIST. LXXXI.
 
 
-[0454C] {#pl.162.0454c}
+[454C] {#pl.162.454c}
 AD EPIST. LXXXI.
 Paschalis summo pontifici. Urbani II successori, qui, eo sublato IV Kal. Aug. 1099, ut habent Onufrius et Baronius ad annum 1100, num. 1, a Gregorianae partis cardinalibus XVIII Kalend. Septembris ejusdem anni pontifex maximus Romae renuntiatus est, et sequenti die coronatus. Is erat natione Tuscus, oppido Blera in comitatu Galliatae, domnus Reginerius vocatus, professione canonicus regularis Lateranensis, mox Cluniacensis monachus, abbas SS. Stephani et Laurentii extra muros urbis, et presbyter cardinalis S. Clementis a Greg. VII papa creatus. Sedit contra [pseudo] Clementem 111, antipapam, an. 18, mens. 5, dieb. 8: scriptam hanc epistolam fuisse contendit Baronius an. 1100, num. 14, cui facile annuo. Gratulatoria est enim Paschali pro recenti ipsius ad summum Ecclesiae abicem evectione
 
 ### AD EPIST. LXXXII.
 
 
-[0454D] {#pl.162.0454d}
+[454D] {#pl.162.454d}
 AD EPIST. LXXXII.
 Daniel. Forte qui postea abbas Ebronensis (vulgo Euron ) anno 1123 fuit. Est autem Ebronium monasterium ordinis Benedicti in Cenomanis inferioribus Beatae Mariae Virgini dicatum ab Hadoindo Cenomannorum episcopo duodecimo, circa 650, regnante Clodoveo III, Francorum rege. Vide Gauffridum Vindocinensem lib. I, epist. 3, et Sirmundum ibi, et ad epist. 20, lib. V.
 
 ### AD EPIST. LXXXIII.
 
 
-[0455A] {#pl.162.0455a}
+[455A] {#pl.162.455a}
 AD EPIST. LXXXIII.
 A. metropolitano vestro. Manassae d' Affray, seu Castilloneo Urbani II, nuper e papae gentili Remensi archiepiscopo, de quo supra ad epist. 48.
 Suessionensi episcopo. Vocabatur Hugo Nivelonis de Petrafonte frater, qui Hierosolymitanum iter aggressus, Aquilae obiit 1103, de hoc ad epistolam 42 diximus.
@@ -534,12 +533,12 @@ Quod autem Pictavis, aut intra provinciam Aquitanicam concilium celebrare dispon
 ### AD EPIST. LXXXVI.
 
 
-[0455C] {#pl.162.0455c}
+[455C] {#pl.162.455c}
 AD EPIST. LXXXVI.
 Stephano palatino comiti. Hanc epistolam suspicor scriptam fuisse ab Ivone Stephano Carnotensi comiti, anno 1110, postquam a Palestina rediit. Bis quippe ad iter Hierosolymitanum se accinxit anno 1096 et 1101. De primo videndi sunt Fulcherius Carnot. De gest. peregr. Francorum c. 1, et Robertus S. Remigii Remensis monachus Historiae Hierosolymitanae, lib. VI. De secundo Albertus Aquensis lib. quoque Hist. Hierosol. VIII, c. 6, et lib. IX, c. 5 et 6; necnon Guill. Tyrius lib. X, c. 12 et 19, et Matth. Paris in Henrico I, p. 40. Ord. Vit. lib. X, p. 789, quibus locis Stephanum poenitentia ductum quod Christianis apud Antiochiam obsessis suppetias non tulisset: imo et in maximum famae suae dedecus aufugisset, Hierosolymam rediisse 1101 et in Ramae obsidione ab Azoparto Babyloniorum satrapa captum, Joppe capite luisse scribunt.
 
 
-[0455D] {#pl.162.0455d}
+[455D] {#pl.162.455d}
 227
 AD EPIST. LXXXVII.
 Stephanus de Garlanda. Anselli militiae Francorum principis frater et ipse regis cancellarius et dapifer post Ansellum et Guillelmum germanos. Ex Chronico monasterii Mauriniacensis hoc addisco, quod ita habet lib. II, de Stampensi canonicorum sodalitio scribens: « Fovebat, inquit, eorum partes Algrinus quidam palatinus, et regalis clericus, et Stephanus cancellarius Anselli dapiferi frater, et privatissimus regis consiliarius, cujus tunc temporis arbitrio, regnum Francorum disponebatur, qui ambo canonici Stampenses erant. » Et paulo post: « Willelmus dapifer, ait, qui senescallus appellatur, Stephanus quoque cancellarius frater cujus consilio tota Francia regebatur. » Quibus, post tres vel circiter paginas addit: « Interea defuncto Willelmo Anselli dapiferi germano, Stephanus cancellarius, de quo supervivente fecimus mentionem, frater amborum Major regiae domus effectus est. Hoc retroactis generationibus fuerat inauditum, ut homo qui diaconatus fungebatur officio, militiae simul post regem duceret principatum. Hic vir industrius, et saeculari praeditus sapientia, cum multis ecclesiasticorum honorum reditibus, tum familiaritate regis quam sic habebat, ut ei potius a quibusdam diceretur imperare, quam servire, temporali felicitate supra omnes mortales nostris temporibus efflorebat, etc. » Electus autem fuerat Belvacensis episcopus post Anselmi obitum Stephanus ille Garlandensis; a qua tamen electione, Ivone adversante excidit Walone ejusdem Ivonis suasu cum a melioris famae, et sanioris consilii clericis electus fuisset, suffecto a summo pontifice, Paschali II, verum repugnante Philippo, Francorum rege, et Crasso ejus filio, dignitatem Walo non obtinuit; sed ad Parisiensem Ecclesiam brevi translatus est; quare hanc epistolam eodem anno quo haec fiebant, nempe 1103 scriptam fuisse censeo, quamvis reluctetur Baron. ad an. 1101, num. 8. V. epistolas sequentes 89, 92, 95, 97 et 98.
@@ -547,39 +546,39 @@ Stephanus de Garlanda. Anselli militiae Francorum principis frater et ipse regis
 ### AD EPIST. LXXXVIII.
 
 
-[0456B] {#pl.162.0456b}
+[456B] {#pl.162.456b}
 AD EPIST. LXXXVIII.
 Domnum Hilgotum quondam Suessionensem episcopum. Ne nomen quidem inter Suessionenses praesules lego, forte quod electus tantum episcopatum respuerit et monachismum amplexatus est, Ivone nondum ad cathedram Carnotensem evecto, ut ipse hic significare videtur
 
 ### AD EPIST. XCI.
 
 
-[0456C] {#pl.162.0456c}
+[456C] {#pl.162.456c}
 AD EPIST. XCI.
 Adelae nobili comitissae. Carnotensi, de qua jam supra diximus, quam ex moerore amissi consortis in transmarinis, ut ex dietis ad 86 epistolam patet, interempti, lecto decumbentem solatur Ivo, et ei protectionem coenobii S. Joannis in valle propter Carnutum a se recens conditi deprecatur. Prima enim ipsius jecerat fundamenta anno 1099 et canonicis regularibus addixerat juxta illud vulgatum: Centum, mille minus uno, currentibus annis. Floruit hic primum locus ordine canonicali. Ea autem in Ecclesia habet munus orationum, ut ipse Ivo loquitur hac epistola, id est Anniversarium VIII Idus Martii, ut ex Necrologio S. Joannis in Valle patet his verbis: obiit Adela comitissa Blesensis.
 
 
-[0456D] {#pl.162.0456d}
+[456D] {#pl.162.456d}
 Domna Helisendis vicedomninae. De ea ita Necrologium Ecclesiae S. Joannis in Valle Carnotensi: « Sexto Id. Julii. Obiit Helisendis vicedomina, cujus consilio et auxilio habet ecclesia nostrae vicariae partem quae ad vicedominum pertinebat: villam etiam quae vocatur Moncelli, atque Ermantarvillam. » Et in cartulario ejusdem abbatiae legitur 1 p. c. 26, donum Ermantervillae assentientibus Gauffrido episcopo Carnotensi, et Elizabeth filia ipsius vicedominae sorore Hugonis vicedomini. Erat autem Helisendis uxor Guerrici vicedomini et mater Stephani etiam vicedomini, qui saecularibus curis renuntians, abbas S. Joannis in Valle factus est, et postmodum patriarcha Hierosolymitanus: de quo Tyrius lib. XIII, c. 25. Ipsius etiam Helisendis fit mentio in fundatione abbatiae Josaphatensis anno 1120, et in Chartulario S. Petri in Valle Carnotensis. Fuit autem altera Helisendis vicedomina Carnotensis Gauffridi de Mellego vicedomini uxor; sed saeculo integro posterior, ut est in eodem Josaphatensi Chartulario, quod moneo, ne quis in nomine decipiatur. Hanc vero epistolam scriptam puto 1101, vel 1102, postquam Henrici Stephani Carnotensis comitis mors innotuit. De qua Matth. Paris in Henrico I, p. 41.
 
 ### AD EPIST. XCIII.
 
 
-[0457A] {#pl.162.0457a}
+[457A] {#pl.162.457a}
 AD EPIST. XCIII.
 Daimberto Dei gratia Hierosolymitano patriarchae. Arnulfo deposito suffectus est, ex Guiberti abbatis Hist. Hierosolym. lib. VII, c. 13, cum esset archiepiscopus Pisanus et illuc legatus a S. P. missus, quod etiam astruit Willel. Tyrius lib. IX Hist. Hierosol. c. 14 et 15. Hanc epist. assignat Baronius an. 1100, n. 34, ego 1101, cum eo anno Hierusalem Stephanus Carnotensis et Blesensis comes cum pluribus dioecesis Carnotensis militibus (quos parochianos suos appellat Ivo) usque ad sexaginta equitum millia, peditum vero ampliorem numerum, redierit.
 
 ### AD EPIST. XCIV.
 
 
-[0457B] {#pl.162.0457b}
+[457B] {#pl.162.457b}
 AD EPIST. XCIV.
 Carnotensis comes pravas consuetudines quas habebant antecessores sui et ipse in domibus et rebus Carnotensis episcopi. Episcopis fato functis Carnotenses comites, seu eorum officiales, quaecunque in episcopis, aliisque domibus remanebant, sui juris asserebant. Ut autem hanc vexationem redimeret Ivo ab Henrico Stephano in Syriam redeunte, jus illud obtinuit, suisque successoribus transmisit. Diplomate sequente firmatur concessio, et quae essent pravae illae consuetudines demonstratur, fert enim: « Ego Henricus comes, cognomine Stephanus, necnon et Adela uxor mea, cum filiis nostris: Notum fieri volumus omnibus S. Dei Ecclesiae fidelibus, tam laicis quam clericis, praesentibus et futuris, quia Ivo humilis Dei servus, venerabilis Ecclesiae Carnotensis episcopus, praesentiam nostram adiit, et a nobis obnixe postulavit, quatenus domum pontificalem; domum scilicet, quam ex lignea lapideam, ex vili reddidit speciosam, ab illa prava consuetudine, quam praedecessores nostri, et nos habuimus in ea huc usque, liberam esse concederemus: ne scilicet episcopis ab hac vita demigrantibus, vel aliqua occasione decedentibus, praefata domus dissiparetur; ne quid ferri, vel plumbi, vel vitri, vel ligni, vel lapidis asportaretur, vel obrueretur, ne a qualibet sua supellectili spoliaretur: Annona quoque 228, vinum, fenum, oves et boves, et caetera animalia, et omnia mobilia, quae sunt in urbe, sive extra urbem congregata, vel collecta fuerint ante obitum, vel discessum episcoporum a nobis, et a nostris intacta dimitterentur, illis profutura, quibus episcopus reservare, vel donare, seu per se, seu per euchonomum [oeconomum] suum decreverit, vel majores Ecclesiae personae, si id episcopo aliqua occasione praevento, facere non licuerit. Addidit etiam petitioni suae, ut exactio quam vulgo talliam vocant, quae, defunctis episcopis vel decedentibus, fieri solet in servientes episcopi, vel rusticos, simili consideratione condonaretur. Nos igitur tanti viri petitionem dignam frustrari indignam esse judicantes, et ecclesiasticas res augmentari potius quam deteri [deteriorari] debere cogitantes, ob remedium animae patris mei, et meae, et uxoris meae, filiorumque meorum, rem prae taxatam a prava consuetudine liberam reddimus; domum scilicet, et domus ejusdem ferrum, plumbum, vitrum, lignum, lapides, caeteramque supellectilem; scilicet tabulas, scamna, scabella, vasa vinaria, lectos, necnon coquinas et horrea, granaria, cellaria, torcularia, furnos, furnorumque domos, sive in urbe, sive extra urbem; silvas, ut non vendantur, nec succidantur, nec dentur. Annonam quoque, vinum, tenum, boves et oves, et caetera animalia, omniaque reliqua mobilia, quae congregata, vel collecta fuerint sive in urbe, sive extra urbem, ante obitum vel discessum episcopi cujuslibet, intacta a nobis et a notris dimittimus, et nos, et filii nostri Will. profutura, quibus episcopus reservare, vel donare, seu per se, seu per euchonomum [oeconomum] suum decreverit, vel majores Ecclesiae personae, si id episcopo aliqua occasione praevento facere non licuerit. Concedimus etiam, ut praetaxata exactio, quae, defunctis episcopis vel discedentibus, fieri solet in servientes episcopi, vel rusticorum, de caetero nunquam fiat. Et quia tam benigne ista concessimus; concesserunt mihi et Adelae uxori meae episcopus et congregatio tota canonicorum B. Mariae, ut per singulos annos anniversaria nostra celebrarentur temporibus suis in Ecclesia B. Mariae. Si quis ergo praetaxatam pactionem annullare, vel debilitare conabitur, concedimus, quantum in nobis est, ut tam in urbe quam in suburbanis, divinum officium interdicatur, et tanti sacrilegii patratores admoniti, si non resipuerint, usque ad satisfactionem, anathematis gladio severissime puniantur. Si quis autem futurorum episcoporum in domo supradicta turrim, vel propugnacula aedificaverint, turris et propugnacula tantum destruentur, domus autem cum appenditiis suis inconcussa manebit. Ut autem pactum hoc firmum et inconcussum per succedentia tempora permaneat, placuit scripto mandari, et optimatum tam clericorum quam laicorum astipulatione roborari, et sigillorum nostrorum testimonio communiri. + S. Stephani comitis. + S. Adelae comitissae. + S. Guillelmi. + S. Stephani. + S. Odonis [ al., Hugonis]. + S. Theobaldi. Testes ex parte comitis et comitissae, Stephanus Meldensis vicecomes, Galcherius de Montemirabili, Radulfus de Balgensiaco, Guicherius de Castro Ragmaldo, Guermundus de Cassellione, Garnerius Mangoth, Rotrocus comes de Persico, Stephanus vicedominus, Herbertus de Castellione, Paganus de Verziaco, Herveus Belo, Hugo Berbellus, Ansoldus Berbellus, Robertus Bellini, Bernardus Foristerius, Ragmaldus Capellanus, Alexander Capellanus. » De bonis autem episcopi defuncti non subripiendis, V. Ant. Augustinens. lib. IV, tit. 83, et lib. XV, tit. 34, per totos titulos.
 
 ### AD EPIST. XCV.
 
 
-[0458C] {#pl.162.0458c}
+[458C] {#pl.162.458c}
 AD EPIST. XCV.
 Catalaunensis episcopus. Hugo, qui Philippo Theobaldi Carnotensis comitis et Aleidis filio successit. Hac enim epistola Philippum satis concessisse liquet. Fuit autem celebratum Pictavis, ex Chronico Turonensi, concilium, anno 1100, Henrici imperatoris 44 et Philippi regis 40.
 Quod autem praedictus clericus in duarum civitatum titulari non possit ecclesiis. Hoc statuto fuisse in Claromontano, seu Arvernensi concilio clericis prohibitum refert Mattheus Paris Hist. Angl. in Willielmo II pag. 15, col. 2, sed et longe ante Vitalianus papa ad Paulum Cretensem episc. epist. 3 id caverat. Renovatum est quoque decretum in conc. Pictavensi, anno 1100, ut ex eodem patet t. VII, Conc. parte I, can. 2, pag. 533.
@@ -587,7 +586,7 @@ Quod autem praedictus clericus in duarum civitatum titulari non possit ecclesiis
 ### AD EPIST. XCVII.
 
 
-[0458D] {#pl.162.0458d}
+[458D] {#pl.162.458d}
 AD EPIST. XCVII.
 Lamberto Atrebatensi et Joanni Tarvanensi. De Lamberto P. ad epist. 33 dictum est: De Joann. Tarvanensi, sive Morinorum episcopo, nihil habeo, nisi quod in sanctorum album relatus est, et sedem suam occupavit ab anno 1099 ad 1127, de quo Meyerus lib. VI Annal. Flandriae ad an. 1101. Fuit autem Teroana seu Tarvana Caroli V, imperatoris jussu, anno 1552, funditus deleta vigentibus inter illum et Henricum II, Gallorum regem, bellis, cujus episcopalis sedes trifariam divisa, partim Bononiam (ubi veteribus Gessoriacus portus), partim Audomaropolim et Ipras translata est. Quoad epistolam, scriptam 1101 vel circa puto.
 
@@ -595,7 +594,7 @@ Lamberto Atrebatensi et Joanni Tarvanensi. De Lamberto P. ad epist. 33 dictum es
 AD EPIST. XCIX.
 
 
-[0459A] {#pl.162.0459a}
+[459A] {#pl.162.459a}
 Gualoni. S. Quintini Belvacensis abbati, Ivonis; ut epist. 104 et 105, sequente habetur, discipulo et apud eum nutrito et erudito. De hoc autem quod de matrimonio inquirit, videndi sunt auctores qui de publicae honestatis impedimento scribunt. Confer epist. 144 et 145. Missae sunt vero hae tabulae Gualoni 1102, quo electus fuit, Belvacensis episcopus ex Baron. ad hunc an. num. 8, vel saltem sequente.
 
 ### AD EPIST. C.
@@ -606,7 +605,7 @@ Altare de Basilicis. Rectius forte de Bazocniis, quae in Aurelianensi dioecesi s
 ### AD EPIST. CII.
 
 
-[0459B] {#pl.162.0459b}
+[459B] {#pl.162.459b}
 AD EPIST. CII.
 Hanc Baronius anno 1101, num. 12, scriptam fuisse contendit, cui non reluctor.
 
@@ -622,21 +621,21 @@ Gualonem, nempe S. Quintini Belvacensis abbatem, quem refutato Stephano Garlande
 ### AD EPIST. CVI.
 
 
-[0459C] {#pl.162.0459c}
+[459C] {#pl.162.459c}
 AD EPIST. CVI.
 Henrico excellenti Anglorum regi. Henrico scilicet primo, Guillelmi Conquestoris filio, qui Willelmo Ruffo fratre Anglorum rege exstincto, adversus Robertum primogenitum Germanum regno potitus est; ut docet Gemeticensis lib. VIII histor. Northman., c. 10, de quo etiam infra epistolam 118. Hanc autem epistolam Baronius anno 1100, assignat numer. 29; quod verum esse potest, cum ex eodem Gemetic. illo anno Henricus regale diadema susceperit.
 
 ### AD EPIST. CVII.
 
 
-[0459D] {#pl.162.0459d}
+[459D] {#pl.162.459d}
 AD EPIST. CVII.
 Anglorum reginae Mathildi, cognomento Bovae, Malcolmi seu Milcolumbi Scotorum regis et Margaretae Edgari Anglorum principis sororis filiae natu majori; ut est apud Bucananum hist. Scoticae lib. VII, et in genealogia ducum Northm. pag. 213 Histor. Northman. De illa autem, et de conjuge Henrico, ita scribit Gemeticensis loco ultimo citato: « Ut autem idem rex legaliter viveret, duxit eodem anno Venerabilem Mathildem filiam Malcomi regis Scotiae et Margaretae, etc. Nec illud praetereundum, quod a S. recordationis Anselmo Cantuariensi archiepiscopo, eadem Mathildis in festivitate Sancti Martini apud Westmonasterium Henrico regi nobilissimo desponsata, et eodem die regali diademate insignita est. » De his vidend. Matth. Paris in Henrico I, Angl. rege ad an. 1101, pag. 40, col. 1. Huic autem eodem anno quo regi conjugi scriptam fuisse epistolam, asseri potest. Confer epist. 142.
 
 ### AD EPIST. CIX.
 
 
-[0460A] {#pl.162.0460a}
+[460A] {#pl.162.460a}
 AD EPIST. CIX.
 Scriptam fuisse epistolam censet Baronius an. 1100, num. 15. Cujus conjecturam firmat Hugonis Lugdunensis archiepiscopi in legatum assumptio, quae anno 1094 tantum contigit.
 
@@ -649,7 +648,7 @@ AD EPIST. CXI.
 Haec epistola adversus Hugonem Putcaci dominum scripta est Daimberto Senonensi archiepiscopo, ut eum a communione fidelium procul semoveret, terramque quam in sua possidebat dioecesi, interdicto submitteret, et Joannem episcopum Aurelianensem, ut idem faceret hortaretur, quod ad vomitum reversus, reditus cum episcopatus, tum Ecclesiae Carnotensis sibi arrogaret quae plurimorum quoque erat querimonia adversus praefatum Hugonem, ut in Cartulariis Ecclesiae Carnotensis folio 1 Bonaevallensis folio quoque 1 et Sancti Petri in Valle pluribus in locis legi potest.
 
 
-[0460B] {#pl.162.0460b}
+[460B] {#pl.162.460b}
 Merarivilla. Mervillam esse suspicor dioecesis Senonensis, haud procul a Stampis, quae tunc Puteacensibus Dominis parebat. In confirmatione tamen Ludovici Crassi Franciae regis monachis Bonaevallensibus eorum quae decessores Galliae reges ipsis concesserant Guidonem de Merevilla testem an. 1110, lego, qui illius vici poterat esse dominus.
 
 ### AD EPIST. CXII.
@@ -659,7 +658,7 @@ Sed est Carnotensis et aliarum Ecclesiarum. De aliis Ecclesiis non est quod dica
 ### AD EPIST. CXIII.
 
 
-[0460C] {#pl.162.0460c}
+[460C] {#pl.162.460c}
 AD EPIST. CXIII.
 Manasses. Is electus fuit Meldensis episcopus ex archidiacono an. 1103, quo forte haec epistola scripta.
 
@@ -670,7 +669,7 @@ Discordia seu controversia quae inter Ivonem, suosque canonicos, et Adelam Carno
 ### AD EPIST. CXX.
 
 
-[0460D] {#pl.162.0460d}
+[460D] {#pl.162.460d}
 AD EPIST. CXX.
 Roberto comiti Pontivensi. Robertum Talvatium 230 Bellismae dominum intelligit, cui Pontivensis comitatus cum Agnete uxore, Guidonis Pontivi comitis filiae, dotalitii nominis obtigerat. De quo Guill. Gemetic. lib. VIII, c. 35, et Ordericus Vitalis lib. VIII, p. 675 et 708.
 
@@ -679,7 +678,7 @@ AD EPIST. CXXVII.
 Ludovico Dei gratia Francorum regi designato. Vergebat ad extremum Philippus, effetumque corpus lasciviae dedita prior aetas reddiderat senectuti. Quare cum nec sibi, nec reipublicae proficeret, aliquot annis antequam hominem exueret, omnem regni sui curam in filium Ludovicum deposuit, ita enim Sancti Martini Campensis Chartularium fol. 82, in charta Godefridi Ambianensis episcopi de Ecclesia de Liniaco in fine: « Actum in Ecclesia Ambianensi anno 1104 Dominicae Incarnationis, indict. 12, rege Francorum Philippo, duce exercitus filio suo Ludovico, » etc. Sed apertioribus verbis id habet fol. 66 verso, in charta Huberti Sylvanectensis episcopi, qua ex consensu domini sui Ludovici jam in regem designati confirmat donum Ecclesiae Sancti Nicolai de Acy, factum a Roberto vicedomino ex consensu Letardi episcopi de cujus feodo erat Ecclesia Sancti Martini de Campis urbis Parisiensis anno 1106, sed et idem expresse scribit Sugerius in Crasso, ubi eum regem designatum (cum Boamundus Ludov. ejusdem Crassi sororem uxorem duxit) vocat, clarius praeterea Chronicon Mauriniacense lib. II, cum ait: « Dedit nob. rex Philippus et litteris regalibus donationem hanc confirmavit, et Ludovico regi designato filio suo ut idipsum concederet, praecepit, » etc. Ex quibus et Gillio rerum Francicarum scriptore, anno 1105, vel circa scriptam epistolam puto.
 
 
-[0461B] {#pl.162.0461b}
+[461B] {#pl.162.461b}
 Respectus. Hoc est quod idiomate vulgari dicimus respit. Ita etiam Goffridus Vindocin. ep. 24, lib. II: « Respectum usque ad festivitatem S. Beati accepistis, » et apud Sugerium Sandionys. Ab. pluries.
 
 ### AD EPIST. CXXVIII.
@@ -689,43 +688,43 @@ Odoni confratri et compresbytero. Canonico scilicet Fani Quintiniani Belvac. cuj
 ### AD EPIST. CXXIX et CXXX.
 
 
-[0462A] {#pl.162.0462a}
+[462A] {#pl.162.462a}
 AD EPIST. CXXIX et CXXX.
 Gaufrido Vindocinensi comiti, Grisagonella dicto, qui Mathildem Roberti relictam nonobstantibus ab Ivone propositis impedimentis uxorem duxit circa annum 1105. Charta enim 277 chartularii Vindocinensis sequentia lego: « Omnibus notum esse volumus quod Gaufridus filius Gaufredi comitis, qui Grisagonella vocabatur, calumniam nobis fecit de terra quadam in qua olim boscus fuerat prope villam Dei, quam pater ipsius Gofridus comes nobis dederat, rogatu Mathildis comitissae matris illius Gofridi, qui calumniam fecit, » etc. Unde Mathildem illam Grisagonellam duxisse indubium est. Quod autem de consanguinitate affert Ivo inter Grisagonellam et Mathildis priorem conjugem, non ita certum. Ex eodem quippe Vindocinensis monasterii chartulario ipsorum genealogiam aliter se habere cognosco, fol. siquidem 13 II partis invenio Burchardum veterem Vindocinensem et Corbolienzem comitem genuisse Reginaldum Parisinum episcopum, et N. Fulconis Neorae Andium comitis uxorem. E qua Adelitiam suscepit quae ab avunculo suo Reginaldo, Burchardo cuidam potenti longius manenti in conjugio tradita est. Huic quatuor filios peperit, quorum primogenitus Burchardus avunculo defuncto Vindocinensi honore et Vastinensi potitus est, verum cum adhuc illos administrare prae aetate non posset, Fulco matris pater tutelam ipsius, honoremque suscepit, quem adulto puero remisit. Ex secunda uxore Fulco Gofridum qui Martellus dictus est, genuerat. Huic ex Henrici I Francorum regis assensu Burchardus ipsiusque mater Wastinensem et Vindocinensem comitatus servandos commiserunt, usufructu tantum sibi 231 retento, Burchardo absque prole e vivis sublato, duplex ille honor Fulconi Anseri vel Anserulo (et Eufroniae, quam Nifranam vocat Ivo) fratri delatus est, qui ex Petronilla uxore Lancelini Balgenciacensis filia, Burchardum juniorem dictum charta 222, p. 1, genuit, quae Goffrido Jordano Pruliacensi dicto nupsit. Burchardo defuncto, Vindocinensis comitatus ad Eufroniam et maritum ejus Goffridum Pruliacensem devenit, ex quorum amplexu natus est Gofridus Grisagonella, qui Mathildem Hugonis Castridunensis vicecomitis filiam post obitum Roberti seu Radulphi Belgiacensis accepit uxorem, ut supra diximus et ex dicendis apparebit. Hic vero Radulphus Landrici de Balgentiaco dicitur filius, qui ab altero Lancelino, alias Landrico dicto, Landrici etiam alterius filio, originem ducebat. Qui in his perspicaciores sunt videant quae ex ipsis eligant. Haec autem epistola scripta fuit circa 1103, quo anno vel praecedente, Grisagonella comitatum Vindocinens. Hierosolymis defuncto Goffrido Pruliacensi patre 1104 iniit.
 
 ### AD EPIST. CXXXII.
 
 
-[0462D] {#pl.162.0462d}
+[462D] {#pl.162.462d}
 AD EPIST. CXXXII.
 Simoniacam haeresim me permittente in Ecclesia Carnotens. publice dominari. Simoniae crimen id temporis in ecclesiasticis maxime notabatur (et vix aliquem qui ea peste non inficeretur reperire erat) a sua Ecclesia eliminare, quoad ejus potuit Ivo, annisus est; sed irrito conatu: successor tamen Gofridus de Leugis eam Roberti Arbrescellensis hortatu omnino abegit. Quod ex Andraea Roberti Vitae scriptore, ejusque socio addisco. Ita enim rem refert: « Quia Simoniaca haeresis, quae Carnotensem canonicorum basilicam diutissime foedaverat, concedente Gaufrido episcopo, cujus vita nostra quoque aetate suavissime redolet, atque concedentibus de majore ad minimum ejusdem coenobii canonicis, in perpetua damnatione per Robertum nostrum exstincta est. Et ut haec pestis exsecrabilis in eadem ecclesia in sempiternum omnino damnaretur, votum quod fecerunt, juramento firmarunt. » Juramentum autem illud tale est, quod ab eo qui praebendae investituram exspectat, adhuc fit his verbis: « Ego N. canonizandus in ecclesia Carnotensi, juro super istas sanctas reliquias, quod pro ista praebenda, cujus investituram exspecto, non dedi, nec promisi; nec alius pro me dedit, aut promisit, me sciente, aurum, vel argentum, vel pecuniam aliquam, vel aliud quod per pecuniam aliquam debeat, aut valeat comparari: et si promissum fuerit, per me non solvetur, » etc.
 
 
-[0463A] {#pl.162.0463a}
+[463A] {#pl.162.463a}
 Si qua autem adhuc sunt quae pro consuetudine antiqua publice exigant decanus et cantor, et alii ministri ab his qui canonici fiunt. Intantum praevaluit usus (ne verius abusus dicam) ut ab Ecclesia Carnotens. nunquam eliminari potuerit illa exactio, quam juris, sive laudabilis appellatione consuetudinis palliant, quamque ab iis qui sacro cathedralis templi sodalitio inscribuntur, expetunt ratione examinis quatuor ipsius Ecclesiae priores dignitates, abusus enim tempore non firmatur, cum ut regula juris habet: Quod ab initio non valuit, successu temporis convalescere non possit. De reg. jur. in 6 nemini quippe pro beneficio aliquid, vel minimum, recipere licet, maxime cum sequente bulla caveatur, quae ita loquitur: « Calixtus episcopus, servus servorum Dei, venerabili fratri Gaufrido Carnotens. episcopo, salutem et apostolicam benedictionem. Quae religionis honestate perspecta in Dei Ecclesia statuuntur, inconcussa debent stabilitate servari. Siquidem, frater in Christo charissime, de commissa tibi ecclesia omnem Simoniacam expellere desiderantes pravitatem, assensu decani, praecentoris, subdecani, succentoris, et caeterorum praelatorum Ecclesiae statuisti, congregatione fratrum idipsum approbante, atque unanimiter postulante, ut nec decanus, nec praecentor, nec subdecanus, nec succentor, nec ulla alia ecclesiastica persona, vel canonicorum quisquam de honoribus ecclesiae, vel praebendis quidquam exigat, vel accipiat, vel per se, vel per suppositam manum. Nullus eorum, qui canonici fiunt pro praebenda quidquam det, vel promittat, aut per se similiter, aut per suppositam manum, neque post decessum praelatorum, qui nunc in ecclesia vestra vivunt, ullus vel decanus, vel praecentor, vel subdecanus, vel succentor in locum ipsum statuatur, quousque in communi capitulo, liquido juret pro officio suo se nihil dedisse, vel promisisse, quousque etiam juret se pro praebendis nihil exacturum, vel accepturum, aut per se, aut per suppositam manum. Similiter post decessum simplicium canonicorum, qui modo in Carnotens. ecclesia vivunt, nullus in locum eorum canonicus sufficiatur, nisi ante in communi capitulo juret, vel tutor suus pro eo, si ipse infra annos fuerit, se pro praebenda nihil dedisse, aut promisisse, nec per se, nec per suppositam manum. Hanc igitur constitutionem ad honorem Dei et animarum salutem, a fraternitate tua provisam, nos, praestante Deo, auctoritate sedis apostolicae confirmamus, et ratam in posterum permanere sancimus, etc. Datum Remis per manum Crysogoni S. R. E. cardinalis ac bibliothecarii, IV Non. Novemb., ind. 13, Incarn. Dom. an. 1119, pontificatus domini Calixti II anno I, » etc. Videant itaque quorum interest, qui post hanc bullam aliquid a canonizandis (ut loquuntur) exigere possunt.
 
 
-[0463D] {#pl.162.0463d}
+[463D] {#pl.162.463d}
 Statutum Ecclesiae Carnotensis de non admittendis ad clerum libertis, etc. Sacramento hoc statutum confirmabant canonici Carnotenses, et antequam e Gallia nostra, volente Ludovico XI Francorum rege, servitus exsularet, nullus ad sodalitium majus cathedralis assumebatur, nisi se liberae esse conditionis, non libertate donatum aut manumissum, non collibertum, id est, ex libero corpore aut ventre, et servo, aut e contra natum assereret. Cantor enim vel quivis alius ipsius vice, cum canonicorum, caeterorumque Ecclesiae clericorum, solo decano excepto, ad eum installatio spectet, inquirebat ab eo qui collegio nomen daturus erat, in haec verba: « Vos juratis super istas sacras reliquias, quod vos estis de legitimo matrimonio procreatus. Item quod istis liberae conditionis, nec istis collibertus, neque filius colliberti, » etc. Cui canonizandus se de, et in legitimo matrimonio natum et liberum hominem esse respondebat; quod rursum sedente capitulo iterabat, sequente sacramento addito. « Juro etiam bona fide me observaturum cum auxilio capituli consuetudinem hujus Ecclesiae quae est de non recipiendis in canonicos seu clericos de toro manumissis, seu manumissorum filiis (exceptis quos Ecclesia Carnotensis scienter recipere consuevit), et de non recipiendis in canonicos, seu clericos de choro, filiis concubinarum. » Et quia dissidia et contentiones pro libertatibus et privilegiis Ecclesiae tuendis inter Adelam comitissam et capitulum Carnotens. tunc vigebant, 232 huic addebant sacramento: « Item juro quod ego defendam bona fide; etiam contribuendo in expensis, si opus sit, cum consilio capituli, libertates Ecclesiae, statuta, consuetudines legitimas, approbatas, ac maxime privilegiatas, et privilegia quibus non est derogatum, et quibus ecclesia in suis negotiis utitur et causis. Item juro quod in negotiis quae habemus et habebimus contra comitem Carnotens. et Blesens. et suos baillivos, ministros et servientes, et contra alias quascunque personas, praestabo fidele consilium et auxilium bona fide secundum conscientiam meam pro ecclesia Carnotensi, et nunquam scienter contra Ecclesiam, consuetudines, statuta, privilegia, et libertates ipsius: et hoc, si praesens fuero in capitulo, vel absens, cum fuero requisitus. Item juro quod si aliquis canonicus, vel persona Carnotensis damnum, aut injuriam, sine evidenti culpa ipsius, per comitem, aut suos, occasione litis motae in eum, suos, et nos, consilium et auxilium praestabo, et in praedictis contribuam si necesse fuerit. » Ita vetus codex sacramentorum Ecclesiae Carnotensis quae ad hanc illustrandam epistolam, quam 1104, scriptam vult Baronius num. 9 referre non piguit.
 
 ### AD EPIST. XXXIV ET XXXVI.
 
 
-[0464C] {#pl.162.0464c}
+[464C] {#pl.162.464c}
 AD EPIST. XXXIV ET XXXVI.
 Guillelmus comitissae filius. Primogenitus videlicet de quo sic Order. Vital. Hist. suae lib. V, pag. 574, de Stephano Carnotensium comite et Adela ejus uxore loquens: « Filios quatuor (Stephanus) Guillelmum et Theobaldum, Stephanumque et Henricum ex praefata conjuge genuit. Quorum tres priores sunt potentes consules, et inter maximos Francorum computantur et Anglorum proceres. Primogenitus Guillelmus gener Gilonis de Soleio et haeres, vir bonus est, et pacificus, et sobole pollens atque facultatibus, » et lib. II, pag. 110, de Adela verba faciens: « Laudabilis hera, inquit, post peregrinationem mariti, consulatum illius honorifice gubernavit, tenerosque pueros ad tutamen Ecclesiae sanctae solerter educavit. Guillelmus enim qui major natu erat, filiam Gilonis de Soleio uxorem duxit, et soceri sui haereditatem possidens, diu pacifice vixit, laudabilemque sobolem, Odonem et Ranerium genuit, » etc. Ipsius meminimus supra in notis ad epist. 94. Praesens autem circa 1105 scribi potuit.
 
 ### AD EPIST. CXXXVIII ET CXXXIX.
 
 
-[0464D] {#pl.162.0464d}
+[464D] {#pl.162.464d}
 AD EPIST. CXXXVIII ET CXXXIX.
 Fulco decanus vester eligeretur. Quo anno fuerit electus Fulco in Parisiensem praesulem, exploratum omnino non est; tametsi Guillelmo suffectum fuisse non lateat. Si quid tamen conjectura valet, eum circa annum 1100 electum fuisse cum Severtio puto, cum anno 1099 in chartulario S. Martini Camporum fol. 26, charta 58, Guillelmum Parisiensem sedem occupasse legam. At hanc epistolam ante 1104 missam dico, propter subsequentem Walonem seu Gallonem, qui eodem anno finiente Parisiensem episcopatum adeptus est, de quo videndus idem Severtius in Parisiensium episcoporum serie num. 65.
 
 ### AD EPIST. CXLI.
 
 
-[0465A] {#pl.162.0465a}
+[465A] {#pl.162.465a}
 AD EPIST. CXLI.
 Ricardo Albanensium episcopo, qui tunc in Gallia legatione fungebatur, ut Paschalis summi pontificis vice, Philippum Francorum regem primum excommunicatione solveret, quam (ob turpem quam cum Bertrada adultera consuetudinem habuerat) contraxerat, et seu vere, seu ficte poenitentem sacris restitueret. Convenerant quidem Remensis et Senonensis provinciae cum suo metropolitano antistites legati mandato apud Balgenciacum; sed ipsis inter se dissidentibus, rege quoque secum male agi conquerente, negotium omne Parisios remissum est, ubi absolutio regis solemniter facta; ut ex Ivone ipso, et hist. Franciae a Roberto ad mortem Philippi regis fragmento patet.
 Trecas venire valeam. Duo concilia Trecis Paschale summo pontifice habita. Alterum sub Ricardo ipsius legato 1104; alterum Paschale praesidente 1107. Hanc autem epistolam prioris tempore scriptam ex dictis arbitror.
@@ -733,18 +732,18 @@ Trecas venire valeam. Duo concilia Trecis Paschale summo pontifice habita. Alter
 ### AD EPIST. CXLIII.
 
 
-[0465B] {#pl.162.0465b}
+[465B] {#pl.162.465b}
 AD EPIST. CXLIII.
 Ricardus Pratellensis abbas. De eo Ordericus Vitalis lib. VIII Hist. suae eccles., p. 709, ita loquitur: « Ricardus autem de Furnellis moderno tempore idem monasterium rexit, quem Robertus Tumbalienensis (is fuit Robertus de Monte Sigiberti continuator) ad monachatum Bajocis in Ecclesia Sancti Vigoris suscepit. Verum Odone Bajocensi praesule, qui novi coenobii (Sancti Vigoris) fundator erat, in carcere Guillelmi regis gemente, et Roberto sophista montem Sancti Michaelis de periculo maris; unde coenobita erat, repetente, seu potius in Latias partes, ut supra retuli, migrante, nova constructio et imperfecta celeriter dissipata est, et concio fidelium quae illuc confluxerat de diversis locis, rectore carens, cito dispersa est. Ricardus itaque unus ex illis, divinis litteris eruditissimus fuit, et in tanta devastatione teneri gregis religiosos sophistas quaesivit, in quorum contubernio dogmatibus almis inhaerens, reverenter habitavit. Ea namque tempestate in Northmannia florebant Anselmus Beccensis, Gerbertus Fontanellensis, Guntardus Gemmeticensis, aliique plures in templo Dei lucentes lucernae, a quibus insigniter illustratus, salubris hauriebat ubertatem doctrinae. Defuncto autem Goisfredo abbate, Ricardus ad regimen Pratellensis abbatiae electus est: quod Roberti ducis et Henrici regis tempore fere viginti quatuor annis tenuit, ibique defunctus est. Hic in divinis codicibus apprime studuit, in via Dei per antiquorum vestigia Patrum psallens ab adolescentia cucurrit, famelicisque pueris aenigmaticum panem in domo Domini benigniter fregit, manumque tendentibus alacriter et ubertim distribuit: torpentibus quoque et recusantibus, ut mandarent vim intulit. Commentarium super Genesim Mauritio Sancti Launomari Blesensium eruditissimo abbati edidit, et aliud domno Adelelmo eruditissimo presbytero conscripsit, Flaviacensi quidem monacho, qui cum Fiscanensibus sanctae Trinitati reverenter militans, consenuit. Egregio Cluniacensium abbati Pontio eximiam explanationem super Parabolas Salomonis contexuit: aliisque venerabilibus personis Ecclesiasten, et Cantica canticorum, ac Deuteronomium luculenter exposuit, multosque tractatus super obscura prophetarum problemata allegorice, seu tropologice, disseruit. » Est autem Pratellense monasterium, ut ipse Ordericus loco ultimo allato scribit, in Neustria optimo loco situm prope portum Maris et pontem Adimari, 233 ubi rapide pontum Ridela petit, et in illum mergitur, a Mellentinis comitibus Roberto et Henrico fratribus constructum. Quare nil mirum, si Roberto Mellentino comiti illud commendat Ivo, qui hanc epistolam circa 1104 scribere potuit.
 
 ### AD EPIST. CXLIV.
 
 
-[0465D] {#pl.162.0465d}
+[465D] {#pl.162.465d}
 AD EPIST. CXLIV.
 
 
-[0466A] {#pl.162.0466a}
+[466A] {#pl.162.466a}
 Balgentiacum. Quod lambit Liger oppidum decimo ab Aurelia milliario distans, ponte egregio quem nostri reges olim fieri curarunt, instructum: quo antistites Galli absolvendo rege Philippo et Bertrada pellice superinducta convenerant; ut ad epist. 141, supra notavimus. Ibi etiam Ludovici junioris Francorum regis et Leonorae, seu Alienordis, ipsius conjugis matrimonium diu contractum, et prole firmatum, mutuo consensu dissolutum est, quod bellorum, quae diuturna adversus Anglos, funesta et exitiosa fuere, initium fuit. Crebris praeterea, qui in eo acti sunt, conventibus episcoporum et principum aliis temporibus nobile exstitit.
 
 ### AD EPIST. CXLVI.
@@ -754,29 +753,29 @@ Clerus et populus Parisiensis Ecclesiae, voto et voce domnum Galonem Belvacensis
 ### AD EPIST. CXLVII.
 
 
-[0466B] {#pl.162.0466b}
+[466B] {#pl.162.466b}
 AD EPIST. CXLVII.
 Conditionarios. Praeter illa quae supra ad epist. CXXXII, de servis in clerum non admittendis diximus, quaedam hic ad majorem dictorum lucem subnectere possumus, servili conditioni obnoxios, etiam servis annumerandos pontificia rescripta volunt dist. 54 per totam. Ut enim ibi dicitur can. Si quis propter obligationem servilem, eos reprobabat clerus nec ordinari sinebat nisi prius libertate a suis dominis consecuta. Hoc expresse dicitur can. Nulli ead. dist.: « Nulli (habet canon) de servili conditione ad sacros ordines promoveantur, nisi prius a propriis dominis legitimam libertatem consequantur; cujus libertatis charta ante ordinationem in ambone publice legatur: et si nullus contradixerit, rite consecrabuntur. Porro servus non canonice consecratus, postquam de gradu ceciderit, ejus conditionis sit, cujus fuerat ante gradum. » Illi autem conditionarii dicebantur, quod alicui tributo servili, vel aliqua conditione, vel patrocinio cujuslibet domus obligabantur, ut eodem can. Si quis habetur. Sub hac appellatione comprehendebantur quoque ascriptitii qui nimirum per triginta annos fuerant in solo. Cod. de agri. et censi. lib. II, c. Cum satis, colonus, inquilinus et similes eod. tit. diffinimus. l. Originarii vel servus, l. Si coloni, qui, quemadmodum servus fugiens, non praescribunt sibi libertatem longo tempore; ut c. De ser. fugit. lib. L. Omnes originarii quoque qui ab ascriptitiis originem ducebant et nati erant in ipso solo, procuratores, actores et exsecutores seu curatores pupillorum, qui omnes ab ordinibus suscipiendis arcebantur, can. Magnus, ead. dist. cum non sui, sed alterius juris essent. Quare cum servos suos et manumissos Carnotensis comitissa in Ecclesiam Carnotensem intrudere vellet, restiterunt canonici, in suum collegium admittere neminem, nisi liberae et non servilis conditionis foret, allegantes. Quamvis enim manumissi dicerentur, non ideo liberi erant, quod, retento ipsius obsequio, servituti adhuc tenebantur obnoxii et ab ea quando vellet in pristinam servitutem reduci poterant, quod in cleri vergebat opprobrium. Si ex clericis fierent servi, id est in pristinum statum redigerentur. Probrosum quippe clero erat sui ordinis vires in servitutem relabi et vilibus officiis impediri. Quapropter, ne tanta injuria fieret ordini clericali, majoris templi seu matricis ecclesiae sodales statutum conceperunt de non admittendis in clerum libertis, vel collibertis; ut supra ad epistolam 32 et 116 retulimus, ut conditionarios illos omnino ab ordinibus, ecclesiasticisque beneficiis semoverent. Dure tulit decretum comitissae, et quoad ejus potuit, ut revocaretur, nullum non lapidem movit. Obstabat summi pontificis, illius confirmatio diplomate, seu bulla, quae adhuc inter Ecclesiae privilegia legitur; instabant familiae comitissae conditionarii qui, de legitimo matrimonio nati, fuerant et regii Fiscalini, id est ex familia dominica, ut est apud Marculphum in formulis vel servi fisco addicti, de quibus idem Marculphus de unaquaque villa fiscali, tres homines ex servientibus utroque sexu a servitio relaxentur. De ipsis etiam V. capitul. lib. III c. 16. Fiscalini, inquam, illi instabant fisco addicti, ut de privilegio Ecclesiae Carnotensi concesso, de non admittendis conditionariis exciperentur, et in eumdem statum in quo erant ante privilegium, redire a summo pontifice juberentur. Intercedebat Ivo apud Paschalem; nec statuti, aut sacramenti per eos nuncupati, quidam Carnotenses canonici solutionem aversabantur, quamvis repugnarent alii, cum illud se sub hac conditione fecisse faterentur, ut possent instituto suo et pro futura adjicere, et nocitura excipere, ut loquitur hic Ivo. Addebat minas comitissa, et nova quotidie repulsione exacerbata, damna, scandala, iras, rixas, perturbationes moliebatur. Vicit tandem Adelitiae improbitas, et suorum pervicacia, qui a summo pontifice Paschale II, hoc diploma potius extorserunt, quam obtinuerunt: « Paschalis episcopus servus servorum Dei Carnotensis Ecclesiae clericis, salutem et apostolicam benedictionem. Indubia veracium fratrum relatione comperimus, » etc. Vide in Paschali II, sub. num. 403. 234 Sed nec illud diploma et pontificii arbitrii decretum, motus qui inde exsurrexerant, compescuit, cum ex supremo dioecesis collegio quidam de statuto ab eis in conditionarios et vulgo natos condito, ne latum quidem unguem discedere voluerint. Quod ex supra allatis sacramentis ad epist. 132. Certum est, de solemni juramento quod contra comitem Carnotensem et Blesensem ejusque officiarios, canonici Carnotenses etiam postea faciebant. Perseverat adhuc juramentum de nuptiarum legitima prole in Ecclesia Carnotensi admittenda. De libertis autem et collibertis jam nulla mentio, cum servitutis jugum ab ipsorum capitibus ecclesiastica decreta, regumque et principum sanctiones solverint et excusserint.
 
 
-[0467C] {#pl.162.0467c}
+[467C] {#pl.162.467c}
 Bernerium monasterii Bonaevallensis abbatem. De quo supra ad epist. 78. Ex Dolensi autem in Biturigibus abbate, ad Bonaevallensis praelaturam evocatus est. Hujus monasterii, quod in Dunensi existit, ordinis Benedictini a Carolo Calvo imperatore, anno Domini 840, constructum est, monachus fuerat, et tandem abbas, cujus rogatu, et Theobaldi comitis Carnotensis et Blesensis; nec non Hugonis Dunensis vicecomitis hortatu, Ludovicus Crassus Francorum rex, omnia quae a decessoribus concessa fuerant monasterió confirmavit Stampis XVIII Kal. Octobris 1110, ut ex litteris constat. Quaedam simultates inter Ivonem et ipsum intervenerunt, quibus componendis multum insudavere Robertus Arbrescellensis et Bernardus Tyronensis anno 1115. Ad ipsum Bernerium exstant Gaufridi Vindocinensis abbatis epist. 14, 15, 16, 17, 18, et 19, libri IV. Quo autem anno scripta est epistola non satis apparet. Verum eam missam 1105 putarem.
 
 ### AD EPIST. CXLIX.
 
 
-[0467D] {#pl.162.0467d}
+[467D] {#pl.162.467d}
 AD EPIST. CXLIX.
 Guillelmo Rothomagensi archiepiscopo. De eo sic Guill. Gemetic. lib. VII. hist. Norm., c. 26: « Post ipsum, » inquit, Lanfrancum scilicet Cadomensem abbatem, postea vero Cantuariensem archipraesulem, « Willelmus monachus Radbodi Sagiensis episcopi filius Cadomensis Ecclesiae regimen tenuit, qui et ipse post Joannem metropolitam Rothomagensem archiepiscopatum suscepit. » Fuit autem Cadomensis monasterii recens a Guillelmo I Northmannorum duce et Anglorum rege fundati primus professus et abbas secundus, ac tandem Rothomagensis metropolita quae ex Order. Vital. lib. V hist. suae pag. 551, expresse scribit his verbis: « In Cadomensi Ecclesia Guillelmus Radbodi Sagiensis episcopi filius Lanfranco successit, quem post novem, ut reor, annos inde rex Guillelmus ad regendam Rothomagensem metropolim provexit. Hic consobrinus. Guillelmi praesulis Ebroicensium filii Girardi Fleitelli fuit, cujus potentia tempore Ricardorum in Neustria maxime viguit: canonicus et archidiaconus Rothomagensis Maurilio pontifici paruit, magisque amore Dei fervens, cum Theoderico Uticensi abbate peregre perrexit, et gloriosum Salvatoris sepulcrum in Hierusalem reverenter adiit. Inde reversus pristinos praecavens labores amittere, mundi lenociniis penitus subtraxit se, et in Beccensi coenobio divinae gratanter inhaesit militia: Dein cum Lanfranco ad instructionem neophytorum qui in Cadomense Castrum ad servitutem Christi confluebant, protractus est, quorum ipse paulo post Pater et magister laudabilis factus est. » Et lib. V, pag. 568, postquam de Joanne locutus est, addit: Post hunc Guillelmus, vir nobilis atque benignus, Catholico plebem tractavit Rothomagensem. Quibus haec subnectit: « Hic secundus Cadomensis abbas fuit, et inde tractus, in archiepiscopatu 22 annis tempore Gregorii, Victoris, Urbani et Paschalis paparum floruit. Ipse Guillelmum regem et Mathildem reginam Cadomi sepelivit. » Obiit vero 1110 ex Cadomensi chronico mense Januario, vel Februario; ex ejus epitaphio. Quo anno haec epistola scripta fuerit, ex eo quod infra de Flammardis refert, anno 1107, scriptam fuisse compertum est.
 
 
-[0468B] {#pl.162.0468b}
+[468B] {#pl.162.468b}
 Flammigeros pueros. Ad ipsorum alludit cognomen. Erant enim Radulfi Flammardi, qui Anglis dicitur Flamme, Dunelmensis episcopi filii, qui nova et inaudita praesumptione eos in Lexoviensem Ecclesiam pastore vacuam intruserat, duodennes licet, ipsosque, ut si prior deficeret, alter substitueretur, quasi haereditario jure sufficere nitebatur. Rem pluribus prosequitur Order. Vital. lib. VIII et X, ex quibus haec tantum quae ad illustrandam hanc epistolam faciunt, et cur Guillelmus ille, quem Lexoviensem electum scribit Ivo, praesulatum non fuerit adeptus, aperiunt, decerpsi. « Non multo post, inquit, Gislebertus senex cognomento Maminotus, Lexoviensis episcopus mense Augusto mortuus est: atque Fulcherius frater Flammardi ejusdem sedis praesul a Guillelmo archiepiscopo mense Junio consecratus est. Hic pene illitteratus ad episcopatum procuratione fratris sui de curia raptus est. Quo dapsilitate laudabilis 7 mensibus potitus, mense Januario defunctus est. Deinde Ranulphus Flambardus, qui in Northmannia exsulabat, et Dunelmensi praesulatu carebat pro inimicitia regis, cui restiterat, Luxoviensem pontificatum filio suo Thomae puero suscepit, et per triennium, non ut praesul, sed ut praeses gubernavit. Interea Guillelmus de Paccyo ingenti pretio comiti dato praesulatus praeoccupare sategit; sed pro Simoniaca lue prius Rothomagi, postea Romae condemnatus, temeritatem suam misere luit. Sic fere quinque annis Luxovium rectore caruit, et Dominicus grex pastore dicto carens, lupinis dentibus patuit, donec illi gratia Dei Joannem ad plebis suae consolationem episcopum designavit. »
 
 ### AD EPIST. CL.
 
 
-[0468D] {#pl.162.0468d}
+[468D] {#pl.162.468d}
 AD EPIST. CL.
 Concilium a sanctitate vestra celebrandum . . . Laterani, vel Trecis, quod postremum circa Ascensionis Domini festum celebratum est anno 1107, ex Abbate Urspergensi in chron. quo anno praesentem epistolam scriptam concludo.
 235
@@ -786,28 +785,28 @@ Gaufrido Belvacensium episcopo. Walonis seu Galonis ad Parisiensem cathedram tra
 ### AD EPIST. CLII.
 
 
-[0469A] {#pl.162.0469a}
+[469A] {#pl.162.469a}
 AD EPIST. CLII.
 Leodegario venerabili Bituriensi archiepiscopo. Sedem auspicatus est anno 1097, quam ad Martii 31, anni 1120, implevit. Hujus fit mentio in Roberti Arbrescellensis ordinis et monasterii Fontis Ebraldensis institutoris vita, cujus exsequiis cum ursani in sua dioecesi, ubi hominem exuit Robertus, tum Fonti Ebraldi, ubi sepulcrum nactus est, interfuit de illo quippe frater Andraeas Roberti actorum scriptor haec prodidit: « Eadem vero tempestate Leodegarius vir vita floridus et aetate, Bituricensis dioecesis archiepiscopatum tenebat, quem, nisi fallor, inseparabilis dilectio magistro Roberto conglutinabat. Tanto namque, ut reor, amore invicem conjungebantur, ut quod unus vellet, alius vix denegaret. » Cui ex chartulario Font-Ebraldensi fol. 49, addere possumus quae charta 159, continentur: « Antiquorum, inquit, patrum sancivit auctoritas, ut quidquid Ecclesiis tribueretur, litterarum memoriae traderetur, ne oblivionis caligine deleretur. Notum sit omnibus tum futuris quam praesentibus, quod eodem die quo magistri Roberti de Arbrescello corpus Dei gratia de longinquo allatum, in loco Fontis-Ebraldi quem Deo auxiliante fundavit, humatum fuerat, non minima religiosarum personarum ad tanti viri funeris obsequium illic congregata fuerat turba, quarum una fuit Leodegarius Bituricensis Ecclesiae archiepiscopus. » Tanta autem inter ipsos Leodegarium et Robertum intercessit dilectio, ut secundum cor dilecti sibi Roberti condi supremis tabulis voluerit Leodegarius Ursani, quod est dioecesis Bituricensis parthenonum virginum ejusdem ordinis Fontis Ebraldensis, ut quibus viventibus unum cor fuerat, post mortem concordes dormirent, et quomodo in vita sua dilexerant, in morte quoque non separarentur. Fuit vero praesens epistola ab Ivone missa circa annum 1105.
 
 ### AD EPIST. CLIII.
 
 
-[0469C] {#pl.162.0469c}
+[469C] {#pl.162.469c}
 AD EPIST. CLIII.
 Gilberto Ebroicensi episcopo. De eo ita Ordericus Vitalis lib. IV Hist. eccles., pag. 520: « Defuncto, inquit, Guillelmo Ebroicensi episcopo, Balduinus ducis capellanus successit, et praesulatum fere 7 annis regulariter rexit. Quo defuncto, Gislebertus Osberni filius canonicus, et archidiaconus Lexoviensis successit, et episcopatum plusquam 30 annis utiliter tenuit, et res Ecclesiae multis modis auxit, solertiaque sua emendavit. » Et libr. XII, pag. 840: « Anno ab Incarnatione Domini 1112, inquit, Gislebertus senex Ebroicensis episcopus, postquam in episcopatu 34 annis vixit, in senectute bona IV Kalendas Septembris obiit, et in basilica sanctae Dei genitricis Mariae sepultus est, quam ipse perfecit, dedicari fecit, possessionibus, et ornamentis ditavit, clerum ampliavit, et ecclesiastico cultui nocte dieque mancipavit, » etc. Hugonis Lugdunensis archiepiscopi ad Ivonem pro hoc Gisleberto scriptam epistolam in membranis habeo, cujus, quia nondum evulgata, tenorem hic promam: « H. Lugdunensis episcopus apostolicae sedis legatus, reverendo fratri J. Carnotensi episcopo, salutem. Noverit fraternitas vestra, » etc. Vide in Hugone archiep. Lugdun.; Patrol., t. CLVII. Quis autem fuerit ille Ursio, satis non novi, nisi forte Nivelonis de Fractavalle filius, de quibus saepe conquestus Gofridus Vindocinensis abbas, a Paschale secundo sacris abstinere jussi sunt. Videndae illius epistolae 8, 9, 13, 24, 30, lib. II. Hanc autem epistolam Iyoni scriptam anno 1096, fuisse patet, quod eodem Senonensis Ecclesia Richerii obitu vacaret.
 
 ### AD EPIST. CLIV.
 
 
-[0469D] {#pl.162.0469d}
+[469D] {#pl.162.469d}
 AD EPIST. CLIV.
 Ranulfus Dunelmensis. Quamvis de ipso quaedam supra ad epistolam 149, potaverimus, quoniam ejus, fere omnes illius saeculi scriptores meminerunt, haec addere placuit, quibus omnibus magis notus fiat et suis coloribus depingatur. Ex Orderico igitur Vitale lib. VIII et X Turstini cujusdam plebeii Bajocensis presbyteri filius fuit. Mater ejus sortilegiis debita cum daemone crebro loquebatur, et ex cujus nefaria consuetudine oculum amiserat. A puerilibus annis inter pedissequos curiales, cum vilibus parasitis educatus crevit, callidisque tergiversationibus, et argutis verborum machinationibus plusquam arti litteratoriae studuit. Unde a Roberto dispensatore regio Flambardus cognominatus est, quod vocabulum ei secundum mores ejus, et actus, quasi prophetice collatum est. Grandior factus, juvenis Guillelmi regis Angliae gratiam promeruit, eumque ut totius Angliae continentem describeret, illius partitionem denuo faceret, et incolis, sive indigenis, sive advenis quidquid praeter praescriptum possiderent, auferret, incitavit. Hinc mali labes. Nam juvenis 236 rex morientibus ecclesiarum praelatis ipsarum reditus inibat, et cuilibet suorum satellitum parce licet, partem concedebat; reliquum sibi retinens: ita ut uno et altero, verum et lustro aut amplius Ecclesiae pastoribus orbatae remanerent. Anselmus Beccensis abbas ad Dorobernensium seu Cantuariensium metropolim evectus, tanto malo mederi studuit, regem, proceresque saepe, ut ab ecclesiarum facultatibus abstinerent commonuit, nec obtinuit; imo exsilium et diras perpessus est, et regno diu abstinere jussus est. Interim Flambardus Dunelmensi episcopatu potitus, cum regiis satellitibus omnia vastabat in Anglia, et Ecclesiis suis praelatis viduatis inhians, thesauros defunctorum corradebat et fisco attribuebat. Quare summus regiarum procurator opum, et justiciarius factus, proceres quosque Henricum ipsum Anglici regni haeredem futurum aspernabatur, et contractis undique opibus, et ampliatis honoribus, cunctis ad stuporem eminebat. Hic nimirum de plebis fece ad supremas regni dignitates evectus, stomachum multis movebat, et omnibus exosus, qui de tanto rerum fastigio pessumdarent, superciliumque cohiberent plures cogitabant. Commodum accidit Ruffi interitus, quo defensore carens, de sublimi potestatis culmine dejectus, in arce Londinensi ab Henrico, Guillelmo de Magnavilla custodiendus traditur. Verum incluso lagena fune a suis immisso turre evasit, et cursorio equo tum celere in Northmanniam vectus, Robertum Henrici adversarium convenit, a quo benigne exceptus et Neustriae praefectus est. Ea in dignitate diu haud stetit; cum cadente Roberti fortuna, cecidit et sua. Ut erat tamen ingenio acer et callidus arte seu dolo Henricum sibi adversantem demeruit, et pace sibi a principe reddita relicto episcopatu Lexoviensi cui incubabat, et filiis suis servare satagebat ad Dunelmensem reversus est. Nicolaus Harpenfeldius quaedam addit quae scitu non sunt prorsus indigna, ideoque huc referenda. Saeculo nempe undecimo cap. 28, scribit quod « cum multis apud regem accusationibus impeteretur, nec illis aurem ille daret; Giraldus quidam cum aliis in necem ejus conspiravit. Callido itaque consilio usus, venit ad eum, simulans se missum a Mauritio Londinensi episcopo periculose aegrotante, quodque vehementer illius colloquium expeteret, et ne qua sit in veniendo mora, misisse Mauritium in ripa Tamesis commorantem cymbam suam, in quam Ranulfum ingressum, Giraldus in altum mare duxit, et in navim armatis hominibus oppletam imposuit: jamque de illius nece consultabatur. Quod negotium datum est duobus ex nautis, recepturis in sceleris mercedem pretiosas vestes, quibus induebatur. Sed cum illi forte de partitione illarum non convenirent, caedes in proximum diem dilata est. Exorta interim immani tempestate, omnes de vita periclitabantur: et sedata tempestate, cujusdam ope, qui post Giraldum praecipuus erat, Ranulfus tandem in terram expositus ad terram rediit. Giraldus in voluntarium exsilium abiit. Rex vero Ranulfum in deliciis magis quam antea habuit, et ingenium ejus suis usibus tam accommodum, licet ad summam reipublicae perniciem, et summam Ranulfi invidiam, atque odium laudabat, et Dunelmensi eum tandem episcopatu amplificabat. Mortuo Ruffo et Henrico succedente, in turrim Londinensem ab eo conjectus est. Unde postea noctu aufugit, et per litteras Robertum fratrem Henricum concitavit, a quo Lexoviensi episcopatu donatus est, qui postea cum exercitu Angliam invasit. Sed pacificatione deinde inita inter regem et Robertum, permansit in episcopatu, ad annum Christi 1128, utque regis gratiam firmius conciliaret, eorumque qui apud regem intimi erant, multa effudit, et gravi Ecclesiam suam exactione premebat: quam tamen nunquam potuit solide recuperare, etc. Triennio post reditum, castellum illud apud ripam Tuvedi fluminis inchoavit. Construxit et insignem pontem ad Uviri fluminis ripas, » etc. De illo etiam Matthaeus Paris in Henrico I; Polydorus Virgil. hist. Anglic., et alii. Scripta epistola 1107.
 
 ### AD EPIST. CLVII.
 
 
-[0471B] {#pl.162.0471b}
+[471B] {#pl.162.471b}
 AD EPIST. CLVII.
 Hanc scriptam esse Paschali ab Ivone 1107, contendit Baronius ad hunc annum num. 10. De eo autem quod in terra Northmannorum prostitutam esse ecclesiam scribit, confer hanc epistolam cum notis nostris ad epist. 27, et ad praecedentes 149 et 156.
 
@@ -816,41 +815,41 @@ AD EPIST. CLVIII.
 Comitem Trecassinum. Hugonem scilicet, ut recte monet Juretus ad hanc epistolam. Ille autem Hugo Theobaldi Carnotensis comitis, et Adelitiae Crespiensis filius, Henrici Stephani comitis quoque Carnotensis et Meldensis frater fuit. Comitatibus Trecensi et Barrensi super Albam ex parentum successione potitus est, unde Campaniae comitis aliquando sibi titulum usurpavit. Desponsavit sibi primum anno 1097, Constantiam Philippi I, Francorum regis filiam, ex qua Odonem et Philippum suscepit, ut ex chartulario monasterii Arvernarensis patet. Verum propter consanguinitatem divortio facto 1104, Boamundo Antiocheno principi Carnuti 1106, nupsit, ut est apud Suger, in Crasso, Order. Vital. lib. XI, p. 817, et alios. Hugo vero Lombardam quamdam super duxit, quam uterum gestantem reliquit et comitatu Theobaldo magno dicto Carnotensium comiti ex fratre nepoti vendito, in Syriam perrexit, ubi, conjuge vivente, militiam Fratrum templi professus est, ut est apud Bernardum epist. 31, et Ivonem epist. 245, sequente. Diu vixit et usque ad extremam senectutem.
 
 
-[0471C] {#pl.162.0471c}
+[471C] {#pl.162.471c}
 Genealogia. Quo affinitatis gradu sese attingebant Hugo et Constantia a communi stipite ex parte parentum, non est facile dicere. Variant siquidem auctores in ea exponenda, ne idem faciam, peritioribus relinquo discutiendum. Scripta autem est epistola 1104, post Trecense concilium.
 
 ### AD EPIST. CLIX.
 
 
-[0471D] {#pl.162.0471d}
+[471D] {#pl.162.471d}
 AD EPIST. CLIX.
 Hanc anno 1096 scriptam fuisse contendit Baronius numer. 10; sed qui id dicere possit non video, cum Paschalis tantum IV Kal. Aug. an. 1099, ex Onufrio fuerit electus, et ex iis quae dicuntur hac in epistola, clarum est non eo anno, sed posteriore missam. Quod autem ad Fossatenses monachos attinet « Beatus 237 Pater Benedictus (scribit Orderic. Vital. lib. VIII historiae suae, pag. 712), ut nobis omnibus evidenter patescit, beatum Maurum monasterii sui priorem, quem a pueritia nutrierat, in Galliam misit, et librum regulae quem ipse vir Dei propria manu conscripsit, et libram panis, heminamque vini per eum Francis destinavit. Hic a Theodeberto rege susceptus, usque ad obitum suum in Gallia permansit, atque Floro regis consiliario adjuvante, coenobium construxit, ibique 140 monachos, in loco qui Glannofolium dicitur, regulariter instruxit, » etc. « Post vero beati Mauri obitum (ut ait Glaber Rodulphus historiae suae lib. III, cap. 5) succedente tempore hostium infestationibus expulsi monachi a monasterio cognomento Glannofolio, quod ipse construxerat, sicut in ejus gestis habetur, in Andegavensi territorio, » haud procul a Salmuro ad Ligeris marginem beati viri corpus, seu sacras lipsanas ad Fossatense monasterium detulerunt ibidem asservandas. Quod anno Incarnationis Dominicae octingentesimo sexagesimo octavo, Carolo Calvo Francorum rege, et Arura Parisiorum pontifice, accidisse testatur Odo coenobii S. Mauri abbas praefatione in lib. Vitae ejusdem sancti. Anno siquidem 845, cum Rorigo comes Glanofolium a barbaris eversum restituisset, Ingelberto Fossatensi abbati submisit, qui assumptis suae congregationis fratribus, eos illuc direxit et Gauslino monasterio praefecto, Ursmari Turonensis archiepiscopi, Ebroini Pictavensis, Dodonis Andegavensis episcoporum saeculo, ibi substiterunt, donec Northmannis Gallias vastantibus, beati Mauri glebam circa 861; ne ab impiis hominibus pollueretur, e monasterio averterunt, et per sexennium huc illucque errabundi deferentes, tandem Idibus Novembris 868, ad Fossatense asceterium piam sarcinam deposuerunt, quod a Divi nomine Sancti Mauri Fossatensis abbatia dicta est et adhuc nuncupatur. Hanc vero Glannofolii unionem cum Fossatensi monasterio disjunxit Urbanus papa II, in concilio Turonensi 1096 et Cassinensi attribuit, ut Petrus Cassinensis chronici lib. IV cap, 18 scribit, cujus verba non adduximus, quod apud Juretum referantur. Quod graviter et iniquo animo ferentes Fossatenses monachi, ut sibi restitueretur Glannofolium, Ivonem erga summum pontificem Paschalem II, deprecatorem adhibent, ut ex hac epistola patet, quae Paschali anno 1106 aut 1107 in Galliis agenti scribi valuit.
 
 ### AD EPIST. CLX.
 
 
-[0472B] {#pl.162.0472b}
+[472B] {#pl.162.472b}
 AD EPIST. CLX.
 O. Gemeticensis monasterii abbati. Orsus sive Ursus nuncupabatur. Ita eum vocat Ordericus Vitalis Historiae suae Ecclesiae lib. X, p. 765: « Guntardus, inquit, Gemeticensium strenuus abbas apud Clarummontem, dum famosa synodus ibi celebraretur VI Kal. Decembris obiit. In cujus locum rex Tancardum Fiscanensem praepositum subrogavit, qui post aliquot annos orto inter ipsum et monachos probroso tumultu, cum infamia recessit, eique Rothomagensis Ursus ab infantia ejusdem ecclesiae monachus per annos 20 successit. » Sic quoque lib. XII, pag. 846, appellat, et in abbatum Gemeticensium serie hoc nomine designatur apud Robertum. Quod vero ad epistolam spectat, eam circa annum 1107 scriptam fuisse suspicor. Est autem Gemeticum monasterium ordinis Benedictini dioecesis Rothomagensis. De quo sic Willelmus Gemeticensis monachus lib. II, cap. 6: « Qui locus jure Gemeticus vocatur, quia pro suis offensis illic gemunt, qui in flammis ultricibus gemituri non erunt. Quidam vero a gemma illum vocatum arbitrantur, quia ut gemma in annulo, rutilat situ, et ubertate fructuum. Hic nempe Clodovei Francorum regis tempore a beato Philiberto, opitulante regina Balthilde constructus, in tanto incremento adolevit, ut in nongentorum monachorum numero ejus quantitas suppleretur. In quo quamplurima multitudo episcoporum, seu clericorum, vel nobilium laicorum spretis saecularibus pompis, collecta, Christo regi militatura, propria colla saluberrimo jugo subegit, » etc. Verum monasterio a Northmannis in prima irruptione ferro et flamma solo adaequato, Guillelmus II Northmannorum dux restituit, monachisque ad convivendum opima praedia contulit. De quibus idem auctor lib. I, cap. 6, lib. II, c. 9, et lib. III, c. 7, et 8.
 
 ### AD EPIST. CLXI.
 
 
-[0472D] {#pl.162.0472d}
+[472D] {#pl.162.472d}
 AD EPIST. CLXI.
 Obedientiam. Obedientiam dicebant veteres monachi, administrationem certi loci, in quem a monasterio quidam deputabantur, ut ipsius fruges, aliosque reditus colligerent, et ad monasterium referrent: has prioratus, seu capellas nunc vocant, quos etiam prius cellas appellabant. Sic Goffridus Vindocinens. lib. I, epist. 9: « Obedientiam quam me postea viginti quinque millia solidorum redimere oportuit. » Et lib. II, epist. 32: « Obedientiam nostram adeo depraedati sunt et devastaverunt, quod necesse est monachos qui eam habitant, et cultores ejus, discedere, eamque in solitudinem redigi. » Libro quoque V, epist. 18: « Rogastis itaque, inquit, ut Rainaldum Quartaldum in obedientiam, de qua eum amovimus, remitteremus, » etc. Eodem in eodem sensu verbo utitur Fulbertus noster epist. 1, et epistolae pontificum passim. Unde et obedientiarii illi dicuntur monachi, qui ad cellas, seu prioratus foraneos mittuntur. Cella autem parvum est monasterium quod alteri subest, et vulgo dicitur prioratus, seu praepositura. De qua sic Lupus Ferrariensis epist. 2: « Cellam sancti Jodoci, quam magnus Carolus quondam Alcuino ad eleemosynam exhibendam, peregrinis, commiserat, » etc. Et in additione I ad Capitular. Ludov. imp. tit. 44, scribitur, « ut abbatibus liceat habere cellas, in quibus aut monachi sint, aut canonici, et abbas provideat ne minus de monachis ibi habitare permittat, quam sex. » Deductum est autem nomen ἀπὸ τοῦ κελλίου, id est domo. Quare Moschopulus in schedis: Κέλλιον κοινῶς παρὰ Ἀττικοῖς δωμάτιον, id est, cella communiter apud Atticos domuncula.
 
 ### AD EPIST. CLXIV.
 
 
-[0473B] {#pl.162.0473b}
+[473B] {#pl.162.473b}
 AD EPIST. CLXIV.
 Mauritius. Abbas S. Launomari Blesensis, qui suffectus est Gaufrido dignitatem ejuranti, ut videre est apud Gaufridum Vindocinensem epist. 14, lib. II, quam refert Juretus. Hujus meminimus supra ex Order. Vital. ad epist. 143. Obiit autem VI Idus Julii ex Necrologio S. Petri in Valle Carnotensi. Quo anno mihi incertum. Vivebat tamen anno 1106 et 1107, quorum altero haec scribi potuit epistola.
 238
 AD EPIST. CCLXV.
 
 
-[0473C] {#pl.162.0473c}
+[473C] {#pl.162.473c}
 Sansoni Vigorniensi episcopo. Ex Bajocensi canonico ad Vigornienses infulas provectus est. Sic enim de eo scribit Nicolaus Harfeldius histor. eccles. Anglic. undecimo saeculo: « Ulstanno autem defuncto, successor per Ruffum regem datus est Sanson canonicus Bajocensis, qui noc doctrinae, nec eloquentiae, nec aliarum rerum laude caruit. Vitio ei tamen datum quibusdam, quod ubi Ulstanus monachos apud Westeberiam posuit, illam monachis abstulerit. » De eo quoque ita loquitur Ordericus Vitalis lib. VIII histor. suae Eccles., pag. 665: « De discipulis, quos ita nutriebat (Hugo Bajocensis episcopus) fuerunt Thomas archiepiscopus Eboracensis, atque Samson frater ejus episcopus Wigorniensis. »
 
 ### AD EPIST. CLXVI.
@@ -858,7 +857,7 @@ AD EPIST. CLXVI.
 Hanc epistolam scriptam retur Baronius 1104, num. 17. Ego vero 1105, cum Bruno Signinus antistes hoc anno 1104 tantum a summo pontifice in Gallias fuerit missus legatus. Quod ex ipso Ivone planum est, dum aestate praecedente Hugonem Album se coram legato stetisse scribit, nisi Gallicano more annos supputet. Imo notat Sirmundus ad epist. 14 lib. II epistolar. Gaufridi Vindocinensis, hanc Brunonis Signini in Campagnia Italica episcopi legationem incidisse tantum in annum Christi 1106, quod ex eo probare nititur, quod hoc anno in Gallias venisse Bramundum principem Antiochenum, Petrus Diaconus, et Sugerius Sandionysianus abbas scribant. Rectius tamen ex aliis in Gallias Bramundum anno 1105, venisse dicunt quo et Carnuti Constantiam Philippi regis filiam et Crassi sororem duxit uxorem supra ad epist. 158 notavimus: sed et Ord. Vit. lib. II, pag. 817, idem astruit cum ait eo anno mense Martio Bramundum ad Beati Leonardi tumulum qui in Lemovicensi agro celebris habetur, perrexisse et soluto voto post Pascha Constantiae praedictae nupsisse. Hugonis autem Albi meminit Sugerius in Crasso his verbis: « Quod videntes nobilissimi viri Engerannus de Bova, Ebalus de Russiaco comes Andraeas de Rameru, Hugo Albus de firmitate. »
 
 
-[0474A] {#pl.162.0474a}
+[474A] {#pl.162.474a}
 Waleranno camerario regis. Titulo 18. Magno Cambell. hujus fit mentio in acto, seu instrumento concessionis factae monasterio SS. Bartholomaei et Maglorii Parisiensis de ecclesiis SS. Petri apostolorum principis et Laurentii archidiaconi et martyris, oppidi Montisfortis a Symone ejusdem loci domino anno 1072, Judith. 10. Ibi enim inter testes legitur Walerannus camerarius, sicut et in Cartulario S. Martini Campensis fol. 75 in charta Philippi regis de Molendino in Magno-Ponte, Data Aurelianis 1075, in qua Walerannus quoque camerarius ut testis nominatur. Tillio dicitur Guido Valerandus de regibus Franç. eorum choro et domo.
 
 ### AD EPIST. CLXVIII.
@@ -866,19 +865,19 @@ AD EPIST. CLXVIII.
 Baronius hanc epistolam 1104 scriptam fuisse scribit; ego 1106, cum ipso, aut sequente Hierosolymam profectus sit Hugo Puteacensis, de quo hic agitur. Cum Bramundo enim iter Hierosolymitanum est aggressus anno 1106, ut facile ex fragm. histor. Francor. a Roberto ad mortem Philippi regis colligere licet. Ibi quippe legitur, « quod Bramundus, etc., transito mari in Gallias venit; innumerabilem tam equitum quam militum multitudinem ab eis eduxit, et non solum de Galliis, verum et de toto Occidente, Graecorum imperium perturbare conatus, ea videlicet occasione, quoniam imperator semper adversabatur omnibus Hierosolymam tendentibus, etc. Bramundus ergo filiam regis Philippi in conjugem duxit et commeatu tanto exercitui necessario apparato in Barri pertu angustum pelagus verno tempore permeans, in adversum littus illaesam navium traduxit classem. Hinc Graecorum pervadens imperium, urbes, municipia, villas et agros devastans, venit Dyrrachium, quam obsidione cingens, oppugnabat tempore multo, etc. Dux ergo audiens imperiales adversum se venire legiones, dirigit et ipse ex suis manum validam obviam illis itinere dierum sex. Sabbato igitur sancto pervenere ad radicem montis in quo situm est castrum Corbianum, etc., mane vero facto, quoniam sanctum Pascha erat, communicarunt omnes. Adversarii denique praelio disposito operiebantur illos. Itaque Franci cum alacritate sese exhortantes, adoriuntur eos. Principabant vero eis Hugo de Puteolo Rainerius Brunus, Philippus de Monte Aureo, Robertus de Veteri-Ponte cum aliis. » Ex quibus colligo, quod si Bramundus post Pascha anni 1105, aut 1106, desponsavit sibi Carnoti Constantiam, anno tantum sequente, qui erat 1106 aut 1107 obsedisse Dyrrachium, et pugnam cum imperatoris Graeci copiis ipso die Paschae anno revoluto commisisse, ex quo iterum eodem anno Hugonem Puteacensem in exercitu fuisse assero. Et ea quae de Hugone illo et Ivone Curvaevillae domino hic habentur, intra eumdem annum quo venit in Franciam Bramundus, et ex ea abiit, accidisse necesse est, cum Hugo et alii superius relati, cum ipso in Orientem perrexerint. Ergo anno 1106, vel 1107 non 1104, scriptam fuisse hanc epistolam, cum jam essent in procinctu Hugo et alii, clarum est. Controversiam autem quae erat inter Ivonem de Curvavilla, vicecomitem Hugonem, et Rotrocum Perticensem comitem diremit ipse Ivo. Cum enim se ab adversario potente premi videret, potentiorem ei objicere cogitavit; Theobaldum videlicet Carnotensem comitem, cui quae controversa erant vendidit, ut sequenti instrumento apparet ex Tyronensis monasterii chartulario descripto, cujus tenor sic est: « Ivo de Curvavilla abrenuntians saeculo, dimisit comiti Theobaldo Curvamvillam cum omnibus quae tenebat de feodo ipsius comitis, vel vicecomitis. Pro his dedit ei comes Theobaldus ducentas marchas argenti, et juravit ei se tenere eleemosynas se sciente. Juravit etiam terram tenere cum consuetudinibus illis, cum quibus Ivo eam tenebat, et quod in terris sanctorum nullas mittet, vel se sciente mitti permittet consuetudines a servientibus suis per castrum Curvaevillae, et quod Roberto de Veteri-Ponte terram reddet cum ipse Robertus praedictam pecuniam ei reddiderit. Et praedicta sacramenta juravit, nec aliis eam reddet a prima Domini Nativitate post hanc conventionem usque ad annum. Et si Robertus non venerit 239 usque ad illum terminum, reddet eam filio Guillermi de Tortaquercu quem habuit de sorore Roberti, secundum jam praedictas de Roberto conventiones. Et si filius defuerit, maritabit unam de filiabus Guillermi, quam habuit de sorore Roberti, uni de hominibus suis cum tota terra illa, cum jam praedictis conventionibus de Roberto. Harum conventionum obsides per fidem dedit comes Gofridum vicecomitem Castri-Duni, Guillelmum Gohietum juvenem, Guidonem de Galardone, Andraeam de Baldimento, Gohierium de Alneto, Girardum Boellum, Gauslinum de Leugis, Hugonem de Castro-Theoderici, homines quoque Everardivillae per fidem obsides dedit comes, ut si de supradictis conventionibus ipse exierit, cum recto haerede se tenebunt. »
 
 
-[0475B] {#pl.162.0475b}
+[475B] {#pl.162.475b}
 Ut justitia ei fieret quae debebatur Jerosolymitanis et paci. Glaber Rodulphus lib. IV Histor. suae, c. 5, de pace illa, sic scribit anno a Passione Domini millesimo, etc. Tunc primitus coepere in Aquitaniae partibus ab episcopis, et abbatibus, caeterisque viris sacrae religionis devotis, ex universa plebe coadunari conciliorum conventus, etc., per universos episcopatus indictum est, qualiter certis in locis a praesulibus, « magnatibusque totius patriae de reformanda pace et sacrae fidei institutione celebrarentur concilia. Quod etiam tota multitudo universae plebis audiens, laetanter adiere maximi, mediocres, ac minimi, parati cuncti obedire quidquid praeceptum fuisset a pastoribus Ecclesiae, non minus videlicet, quam si vox emissa de coelo hominibus in terra loqueretur. Terrebat enim universos clades praeteriti temporis, instabatque metus ne adipiscerentur opulentiam futurae ubertatis: erat quippe descriptio capitatim digesta, qua continebantur tam illa quae fieri prohibebantur, quam ea quae devota sponsione omnipotenti Domino offerre decreverant. In quibus potissimum erat de inviolabili pace conservanda; ut scilicet viri utriusque conditionis, cujuscunque antea fuissent rei obnoxii, absque formidine procederent armis vacui. Praedo namque, aut invasor alterius facultatis, legum districtione arctatus, vel donis facultatum, seu poenis corporis acerrime multaretur. Locis nihilminus sacris omnium ecclesiarum honor, et reverentia talis exhiberetur, ut si quis ad ea cujuscunque culpae obnoxius confugium faceret, illaesus evaderet, nisi solummodo ille qui pactum praedictae pacis violasset; hic tamen captus ad altare praestitutam vindictam lueret. Clericis similiter omnibus, monachis, et sanctimonialibus, ut si quis cum eis per regionem pergeret, nullam vim ab illo pateretur. » Et infra: « Quod utique in caeteris quae dubitare poterant, fidem praestabat, quibus universi tanto ardore accensi, ut per manus episcoporum baculum ad coelum elevarent, ipsique palmis extensis ad Deum Pax, pax, pax, unanimiter clamarent, ut esset videlicet signum perpetui pacti de hoc quod spoponderant inter se et Deum. » Haec de pace illa. Quidquid autem de ea dicant Sigebertus ad annum 1032 Baldericus Noviomensis episcopus in chron. Cameracensi et Atrebatensi lib. III, cap. 52, totidem ferme verbis et cap. 53 et 54 et Baronius ad an. 1034, num. 2, 3, et 4, tandem a pontifice Urbano secundo propalam fuisse in Claromontana synodo, ut ipsius canone I videre est et ex ipso Baronio ad an. 1095, num. 50 quae hunc canonem quem, tanquam corollarium praedictorum huc refero, recenset. « Item placuit omnia bona eorum qui Hierosolymas pergunt, semper et ubique esse salva in pace, et treuga, quousque redierint. » Imo et in concione illa quam ex Tyrio lib. I, c. 15, recitat quamque in Claromontensi concilio habuit Urbanus, illa leguntur: « Nos autem misericordia Dei, et beatorum apostolorum Petri et Pauli auctoritate confisi, fidelibus et Christianis qui contra eos arma susceperint, et onus sibi hujus peregrinationis assumpserint, immensas pro suis delictis poenitentias relaxamus. Qui autem in vera poenitentia decesserint, et peccatorum indulgentiam et fructum aeternae mercedis se non dubitent habituros. Interim vero eos, qui ardore fidei ad expugnandos illos laborem istum assumpserint, sub Ecclesiae defensione et beatorum Petri et Pauli protectione tanquam verae obedientiae filios recipimus, et ab universis inquietationibus tam in rebus alienis quam in propriis statuimus manere securos. Si vero quispiam molestare eos ausu temerario praesumpserit, per episcopum loci excommunicatione feriatur, et tandiu sententia ab omnibus observetur, donec et ablata reddantur, et de illatis damnis congrue satisfiat. Episcopi vero, et presbyteri, qui talibus forsitan non restiterint, officii suspensione multentur, donec misericordiam sedis apostolicae obtineant. » Et paulo post subjicit: « Ante omnia juxta statuta synodi fideliter laborantes, ut pax, quae verbo vulgari treuga dicitur, ab omnibus observetur illibata, ne ire volentibus, et ad necessaria discurrere, ullum objiceretur impedimentum. » Quare merito Ivo hanc pacem justitiam vocat, cum in jus transierit, et jure conqueruntur Hugo et Curvaevillanus Ivo, quod ad sacrum bellum ituris Rotrodus Perticensis, non Cenomanensis comes, ut scribit Baronius, pacem turbaret, et facultates quae in protectione Ecclesiae erant, sibi vindicaret. Confer epistolam 90, ubi de treuvis illa.
 
 
-[0476B] {#pl.162.0476b}
+[476B] {#pl.162.476b}
 Comes Rotrocus. Henrici primi Anglorum gener Mathildem quippe ejus naturalem filiam uxorem duxerat, quae anno 1120 cum fratre Guillelmo Adelino naufragio periit: ex Guill. Gemetic. lib. VIII cap. 29; Orderic Vital. lib. II, pag. 810, et lib. XII, p. 870. Iter Hierosolymitanum cum aliis multis, anno 1096 arripuerat. Unde anno 1100 rediit, ut scriptum reliquit Ordericus lib. XIII, pag. 890: « Anno, inquit, ab incarnatione Domini 1100 peractis rebus pro quibus Hierusalem ierant optimates, redierunt, et sua, ut justum erat, repetierunt. Tunc Rodbertus Northmannorum dux, et Robertus Flandrensis, atque Rotro Moritoniensis, aliique plures prospere reversi sunt, et affinibus merito congratulantibus sua quique possederunt. » In Chartulario quoque monasterii sancti Dionysii Nongentensis a Gauffrido ejus parente fundati in Charta Thebalde Moliscastri in fine haec reperiuntur: « Testes Rotrocus comes Mauritaniensis, qui de Hierusalem venit, Hugo vicecomes Castriduni, » etc.
 
 
-[0476C] {#pl.162.0476c}
+[476C] {#pl.162.476c}
 Haec causa sine monomachia terminari non posset, et judicium sanguinis nobis agitarc non dicebat. Ivonis saeculo, qui litigabant, si litis 240 argumenta, seu, quod dicunt controversiae capita probare non poterant, monomachia, seu duello, aut, ut dicebant, bello, ferri candentis: vel etiam frigidae seu ferventis aquae probatione, dirimebant. Quae quidem omnia in concilio Lateranensi sub Innocentio III, c. 18, prohibita sunt, Et extra ne clerici vel monachi, c. Sententiam. Decretum habetur ex quo subsequentia cum ad rem nostram faciant, referemus: « Nullus quoque clericus rotariis, aut balistariis, aut hujusmodi viris sanguinum, praeponatur, nec illam chirurgiae partem subdiaconus, diaconus, vel sacerdos exerceant, quae adustionem vel incisionem inducit. nec praecipue quisquam purgationi aquae ferventis, vel frigidae, seu ferri candentis ritum cujuslibet benedictionis aut consecrationis impendat, salvis nihilominus prohibitionibus de monomachia, sive duellis antea promulgatis, » De quibus 2, q. 4, Monomachia, et de judicio sanguinis Ivo part V, cap. 315, et part. VI, cap. 222, decretum. At vero cum pluribus Juretus in notationibus suis ad Ivonem de his agat, nihil nos amplius.
 
 
-[0477A] {#pl.162.0477a}
+[477A] {#pl.162.477a}
 Ivo dominus Curvaevillae. Plures fuerunt hujus nominis Curvaevillae (quod est municipium agri Carnotensis, a quo quatuor leucis Gallicis distat) domini. Ille autem de quo hic loquitur Ivo noster fuit secundus Georgii et Philippae filius; ut ex tabulis sancti Petri in Valle Carnotensis ad annum 1094 apparet. Virum pium et liberalem fuisse ex eo conjici potest, quod ecclesiam Sancti Nicolai Curvaevillae canonicis regularibus S. Joanni in Valle Carnoti concesserit, terram de Orgevilla haud procul a Pruveto Gilonis Tyronensibus monachis tribuerit, aliaque plura religiosis locis legaverit. De quibus videnda Chartularia illarum abbatiarum et Nota ad epistolam 267 et alias sequentes.
 
 ### AD EPIST. CLXIX.
@@ -886,28 +885,28 @@ AD EPIST. CLXIX.
 Galloni Parisiensi episcopo. Episcopatum Parisiensem auspicatus est 1104, sub anni finem; ut in chartulario Sancti Martini Campensis apud Lutetiam fol. 37, recto, et 70 verso videtur. In charta enim donationis Anneti factae a Waleranno de Villeperat, alias de Villepreux, assensu Guidonis de Puteaco fratris sui, et Hugonis filii Everardi Puteacensis, scribitur ipsam datam fuisse publice in Capitulo beatae Mariae Parisiensis, anno ab Incarnatione Domini 1108, indict. 15, epacta 17, concurrente 3 Ludovico rege regnante anno primo, episcopatus Gualonis anno 4. Et in Chartulario Columbensis monasterii, alia habetur charta ejusdem Galonis data Parisiis in Capitulo beatae Mariae anno ab Incarnationis Domini 1106, indict. 14, epacta 14 concurrente 7, Philippo rege regnante anno 48, episcopatus dicti Gualonis 2, coram Bernerio decano, Adamo praecentore, etc.
 
 
-[0477B] {#pl.162.0477b}
+[477B] {#pl.162.477b}
 Guido fraternarum rerum custos. Hic Guido frater erat Hugonis Puteacensis et vicecomitis Carnotensis, atque Everardi de Villaperat domini, ut supra ad hanc epistolam diximus. Quod ex chronico Mauriniacensis monasterii lib. II addisco, in quo haec leguntur: « Guido etiam vicecomes Stampensium, etc., illius magni Hugonis domini Puteoli, in cujus feodo ecclesia ista fundata est, filius fuit. » Et ex chartulario Sancti Martini Campensis. fol. 28, charta 60, confirmatur. Ibi enim scribitur: « Hujus autem concessionis testes fuerunt Hugo de Puteaco, et Wido frater ejus. » Et fol. 14 verso, charta 31, haec habentur: « Sciant omnes quod Walerannus de Villaperat dedit ecclesiae Sancti Martini de Campis, pro animae suae requie et parentum suorum defunctorum salute, terram quae Alnetum dicitur, apud Sanctum Clodoaldum existentem, etc. Hoc donum concessit Wido qui tunc tenebat castrum Puteoli, qui frater Waleranni erat, etc. His ita gestis aliquanto tempore elapso, Hugo filius Ebrardi, ad quem paterno jure praedictum castrum Puteoli pertinebat, quadam die ad S. Martinum venit, et rogatus a domno Theobaldo priore, et domno Gilduino fratre praedicti Waleranni, concessit donum quod patruus suus fecerat, et accedens ad altare posuit super illud coram positis his testibus Walterio scutario, etc. Et ut hoc donum firmius stare possit, et ecclesia Sancti Martini praedictam terram in pace, et sine calumnia per succedentia tempora possidere possit, Robertus comes Mellentinus donum quod Walerannus fecerat concessit, et sua illud auctoritate confirmavit. De feudo enim illius terra illa erat, et quando illis concessit, hi testes audierunt advocati, Willelmus de Burgo novo, Odo de Morenvillari, Walerannus. Factum est hoc anno incarnati Verbi 1108, indict. I, regnante Ludovico rege Francorum anno primo regni ejus. Walone Parisiacae urbis episcopo existente. » Ex quibus Hugonem, Walerannum, Widonem, et Gilduinum fratres fuisse, Hugonisque Puteacensis filios quivis intelligere potest.
 
 ### AD EPIST. CLXXII.
 
 
-[0477D] {#pl.162.0477d}
+[477D] {#pl.162.477d}
 AD EPIST. CLXXII.
 
 
-[0478A] {#pl.162.0478a}
+[478A] {#pl.162.478a}
 Ulcha, vulgo Oucques, archidiaconatus Dunensis et decanatus Belsiae-pagi, dioecesis Carnotensis.
 In municipio quod appellatur Montfauni. Illustrandae huic epistolae multum facit instrumentum, quod in Vindocinensis coenobii cartophylacio asservatur, cujus tenor hic est: « Quicunque mente provida saeculi hujus defectuum intuetur varietatem, debet summopere ad semper mansuram anhelare felicitatem, ad quam summa devotione totoque mentis nostrae conamine requirendam, cum multas posuerit multiformis gratia Dei vias, unusquisque secundum fidei suae mensuram, proprio eas frequentat modo, et alius quidem bona docendo, alius recta faciendo, alius alio quolibet virtutis genere, regni coelestis iter ingreditur. Inter quos ego Radulphus de Balgiacensi, licet piger viator; pro data tamen a Deo in bene faciendi facultate, eleemosynarum deportatus vehiculo, semitam vitae carpere disposui, de rebus itaque et possessionibus pro mea, meorumque salute praedecessorum, dono et concedo beato Launomaro et monachis ejus, terram ad construendum ecclesiam et burgam aedificandum infra oppidum meum, quod Monsfaunum dicitur, ubi hactenus parochialis ecclesia non fuit. Capella vero quae ibi habetur, matri adjacet ecclesia, quae in nomine Ulca in honore sancti Joannis fundata est, ubi ex dicto burgo, et toto oppido, omnia parochialia, et omnes 241 oblationes solemnes juxta morem ecclesiasticum deferuntur. Ex jure igitur hujus ecclesiae, quam beati Launomari et monachorum ejus esse constat, cum eadem capella in oppido meo sita, et ea quae praedicti monachi possident per manum bonae memoriae patris mei Lancelini, spoliatis inde Blesensibus monachis. Vindocinenses monachi praedictam non sine invasione subintraverunt capellam; Et exinde orta est controversia inter dictos monachos in Carnotensis ecclesiae curia, Ivone episcopo praesidente, habita judicii discussione, expulsis Vindocinensibus monachis, Blesensibus est eadem capella ab ipso episcopo cum assensu clericorum, canonico judicio restituta. Unde ego judicium rectum intelligens, et S. Launomari jus recognoscens, praecepto ejusdem episcopi quidquid in supradicta capella possideo, sine aliqua retentione praedicto sancto, et monachis ejus in perpetuum concedo. Quia vero in servitio esse non possumus, et caetera majora sanctae Ecclesiae sacramenta, vel officia, pro lege capellae ibidem celebrari nequeunt, et parochialis S. Joannis procul inde remota est ecclesia, impetrata a jam dictis Blesensibus monachis, accordato praefati pontificis ad aedificandum intra terminos ejusdem parochiae prope jam dictum oppidum, aliam opportuniorem ecclesiam, terram eis ad hanc, et burgum suum, sicut praedictum est, construendum secundum terminos metarum, tribuo. Omnes autem quoscunque potuerunt ibidem hospites retinere, praeter oppidi mei habitatores, retineant, sintque illi ab omni penitus consuetudine liberi et immunes, excepto quod me in Campale, si necesse fuit, praelium praecedente, sequentur. Quod si glandibus et pascuis porcorum, boscus quae ( sylva longa dicitur) abundaverit, omnes porci monachorum, et hominum suorum, et ibi habitantium, et aliorum ubicunque habitent, liberum habeant per eamdem silvam sine ulla pastinatici exactione. Haec omnia sicut hic descripta sunt, tali tenore concedo, quatenus insuper dicta nova ecclesia omnia sacramenta et officia, quae ad parochiam pertinent, de caetero celebrentur. Testium autem qui his interfuerunt ista sunt nomina. Ex parte mea Arraldus mala terra, Gajuldus, Garnerus Bisol, Baillivus praepositus, Thomas capellanus, Gaufridus cancellarius. Ex parte monachorum Bartholomaeus, Girardus de Doraco, Petrus cubicularius, Joannes de Luco, Leodericus Major. Signum Radulphi, Signum Macheldis uxoris suae. »
 
 ### AD EPIST. CLXXIII.
 
 
-[0478D] {#pl.162.0478d}
+[478D] {#pl.162.478d}
 AD EPIST. CLXXIII.
 
 
-[0479A] {#pl.162.0479a}
+[479A] {#pl.162.479a}
 Ejusdem argumenti est cum epist. 168 et 169 praecedentibus.
 
 ### AD EPIST. CLXXIV.
@@ -925,7 +924,7 @@ Wlgrinus Ecclesiae nostrae cancellarius. Nempe Carnotensis ecclesiae, qui cum a 
 ### AD EPIST. CLXXVII ET CLXXVIII.
 
 
-[0479B] {#pl.162.0479b}
+[479B] {#pl.162.479b}
 AD EPIST. CLXXVII ET CLXXVIII.
 Gaufrido Belvacensium episcopo. Hunc minus recte praefert Waloni Claud. Robertus in Belvacensium episcoporum serie, cum ex ipsomet Gaufridus hic coeperit tantum anno 1105, quo Walo jam ex Belvacensi ad Parisiensem episcopatum transierat. Baronius ad an. 1107, num. 4, epist. 178 eodem anno scriptam censet, quo et superiorem puto.
 
@@ -936,51 +935,51 @@ Truces Turci. Turcus et Turca apud id saeculi auctores indifferenter usurpantur.
 ### AD EPIST. CLXXX.
 
 
-[0479C] {#pl.162.0479c}
+[479C] {#pl.162.479c}
 AD EPIST. CLXXX.
 Radulfus de Balgenciaco. Lancelini ejusdem loci domini filius de quo nos superius ad epist. 172, et infra. De Lancelino autem haec in chartulario coenobii S. Trinitatis Vindocinensis, charta 227, reperio. « Lancelinus castri Balgentiaci dominus homo quantum quidem ad natalitium spectat, generositate, parentum nobilitate clarissimus: quantum vero ad propriae virtutis laudem, tam militaris strenuitatis potentia, quam rei familiaris honesta sollicitudine procurandis, industria famosissimus, Ecclesiam in suburbio castri sui, a quibusdam fidelibus inchoatam, perfecit, et a Rainerio Aurelianensi pontifice dedicare fecit, in memoriam S. Sepulcri, eamque S. T. [Sancti Trinitati] donavit. Hanc calumniati sunt canonici S. Lifardi de Balgenciaco, quod sita esset infra illorum coemeterium. Calumniam sedavit Lancelinus apud Magdunum praesente eodem episcopo; et inde perrexit Romam; cumque rediisset, obtinuit ab iisdem canonicis, ut particulam illam coemeterii S. T. concederent. S. Radulfi filii Lancelini de Balgentiaco Ancelinus de Bellomonte (qui erat Lancelini de Balgentiaco frater ex chart. 288). Actum apud Balgentiacum anno 1081, indict. IV, firmatum vero a canonicis IV Idus Junii prope Ecclesiam S. Firmini in platea publice. » Et circa finem dicti chartularii legitur: « Concessio Radulphi de Balgentiaco apud Pictavium urbem 1098. Symonis domini Balgentiaci, Adenordis uxoris ejus, Lancelini fratris Symonis, de nundinis S. Beati, et Lancelini apud Balgentiacum, in praesentia domni 242 Roberti abbatis, eo in palefrido suo sedente anno 1150. » Numeratur vero Radulphus inter proceres qui ad bellum sacrum profecti sunt anno 1096, apud Guill. Tyrium lib. I suae Historiae cap. 17, et inter eos qui partes Theobaldi Campaniae, et Carnoti comitis adversus Ludovicum Crassum sequebantur; ut est apud Suger. Sandionysianum abbatem, qui inter alia haec scribit: « Hac eadem causa Radulfum de Balgentiaco cum conjugem germanam cognatam regis, Hugonis magni filiam haberet, » illexit. Et paucis interjectis: « Carnotenses, Dunences, et Brienses, suffragio Rodulfi Balgentiacensis nullo opposito arcebantur. » E quibus viri praestantia et nobilitas assequi potest. Scriptam tabellam 1108 puto, vel circa.
 
 ### AD EPIST. CLXXXI.
 
 
-[0480A] {#pl.162.0480a}
+[480A] {#pl.162.480a}
 AD EPIST. CLXXXI.
 Vigeliacensis. Alias Vezeliacensis. Est autem Vizeliacum, seu Videliacum locus dioecesis Arduensis, in quo Ecclesia B. Mariae Magdalenae sacra, ipsius sanctae peccatricis cineribus celebris, quae a Joanne VIII papa, dum ad Trecense concilium pergeret, dedicata fuit. Ibidem aliquando sanctimonialium coenobium condiderat Girardus Russilionis dominus, quod Benedictini instituti ascetis postea cessit, et tandem canonicis; illis saeculari toga donatis.
 
 
-[0480B] {#pl.162.0480b}
+[480B] {#pl.162.480b}
 Belvacensis monasterii S. Luciani. Ordinis quoque Benedictini, quod a fundamentis erexit Childebertus, Francorum rex, sed cui ultimam manum imposuit Chilpericus successor ipsius.
 Buglensis ecclesia. Rectius Bullensis, seu de Bullis dioecesis Belvacensis, et decanatus Brithuliensis, cujus prioratus a Vizeliacensi ecclesia, seu collegio movet. Hujus epistolae elucidationi plurimum confert tabula restitutionis ecclesiarum et castri de Bullis abbatiae S. Luciani, apud Louvetum Historiae Belvacensis, lib. III, cap. 17, cujus tenor hic est: « In nomine sanctae et individuae Trinitatis: Ego Wido Belvacensis urbis Dei gratia praesul. Ad omnium incitamentum bonorum nostris acta temporibus, fidelium notitiae manifestare curavi. Unde eum domnus Hugo comes de Domno-Martino, pro Ecclesiis de Bubulis (quas injuste tenuisse fatebatur) nostram adiisset praesentiam, quam salubrius ejus animae consulere potuimus nos consuluisse credimus. Sanctus namque martyr Lucianus easdem ecclesias, cum omni ipsius castri integritate, et dono Childeberti regis, et Constantini Belvacensis episcopi sibi concessi, dudum possederat; sed postmodum barbarorum incursione, et impiorum, id est Hastengorum, pervasione, cuncta perdiderat. Quod ego pertractans, ut injuste ablata, et perverse retenta S. martyri redderet, illico consului, persuasi, qui nostri consilii jussis obtemperans, domnum Theobaldum, monasterii S. Luciani abbatem adiit, suam, suorumque injustitiam antecessorum, recognovit, et ipsas ecclesias laudantibus canonicis, quos ibi posuerat, jussu nostro et concessu clericorum nostrorum, cum omnibus appendentiis suis sancto Martyri reddidit. Idem autem abbas cum ex nostrae admonitionis jussu cum quibusdam monachorum suorum denominatum castrum adiisset, et praecepto nostro, et ipsius comitis redditione; ut dictum est, ecclesias recepisset, quomodo eas S. Lucianus possederat, volens habere, super hoc sibi fieri scriptum, et nostrae auctoritatis sigillo confirmari poposcit: cujus postulationi gratanter acquiescentes, hanc ei chartulam sigilli nostri impressione firmavimus. Ego Wido Belvacensis episcopus hanc chartulam fieri jussi, et manu propria subscripsi. Ego Theobaldus abbas subscripsi. Ego Hugo comes subscripsi. Actum in civitate Belvacens. an. Incarnationis Dominicae 1075, regnante rege Philippo, indict. XIII, epacta I. » Scripsit autem hanc epistolam Ivo anno 1108, vel circiter.
 
 
-[0480D] {#pl.162.0480d}
+[480D] {#pl.162.480d}
 Concilio Exoldunensi. Issouldun Gallice. Quo vero anno habitum sit illud concilium, apud auctores non inveni, nisi forte fuerit de quo in chartulario S. Dionysii Nongenti Rotroldi agitur. In notitia de concilio Augustodunensi ita inscribitur et Seldunense dicitur pro Exoldunense. Sic enim fert instrumentum: ad aliud concilium quod fuit Selduni (non Seldulium; ut legit Brius Hist. comit. Alenc. et Pertic. lib. III, cap. 4) perrexit. Chartularium quippe ejusdem coenobii, quod penes me est, ita scribit. Arcum concilium illud inter Senonense et Meldense, quae anno 1080 habita sunt, indictum sit, eo anno celebratum fuisse necesse est. Id ex tabulis ipsis apparet quae anno decimo quinto post, Augustodunense concilium coactum fuisse astruunt, quod ex Bertoldo et aliis, an. 1094, congregatum fuisse constat. Quod vero ad epistolam spectat, eam circa 1105 aut 1106 scriptam, reor, cum iis annis Richardus Albanensis episcopus (ad quem ipsam Ivo dirigit) legatam in Galliis agebat.
 
 ### AD EPIST. CLXXXII.
 
 
-[0481A] {#pl.162.0481a}
+[481A] {#pl.162.481a}
 AD EPIST. CLXXXII.
 
 
-[0481B] {#pl.162.0481b}
+[481B] {#pl.162.481b}
 Porrecto libro investituram subdecaniae facere vellem. Libello ut plurimum beneficiorum minorum id temporis, ut pedo aut baculo majorum investitura fiebat, atque ipsorum ejuratio. Sicut enim in accipiendis beneficiis libellum sumebant: in ipsis dimittendis, deponebant, seu libellum reddebant. Vide infra ad hanc notam et huc refert. Illius ceremoniae meminit Ivo in instrumento concessionis prioratus S. Nicasii de Mellento, quod inter epistolas annumeravit Juretus num. 285; et Goffridus Vindocinensis lib. I, epist. 6. Ibi enim de Pagano ex abbate S. Albini Andegavensis scribens: « Me praesente, inquit, in capitulo suo inter manus Andegavensis episcopi cum regula S. Benedicti abbatiam penitus ante dimiserat. » Cui lucem praefert Sirmundus in Notis eo, quo ex chartulario ejusdem monasterii S. Albini profert testimonio quod ita habet: « De hac igitur eleemosyna, ego ipse Samson cum regula S. Benedicti, cum qua Ecclesiae beneficium ab abbate, et fratribus memorans acceperam, memoratos investivi abbatem et conventum, et eamdem regulam super altare B. Albini detuli ob memoriam perpetuae firmitatis. » Aliquando etiam sola corporis inflexione, seu inclinatione beneficium patronis remittebant. Moris quoque temporis illius fuit, ut etiam cum profanam aliquam possessionem Ecclesiis conferrent, glebam illius terrae, cultellum, baculum, aut aliquid aliud in investiturae signum super illius ecclesiae altare deponerent, quod Scotulio, apud auctores dicebatur. Innocentius IV, sum. pont., docet 243 epist. ad archiep. et capitul. Lugdunens. et guberno, extra c. exsultatis de consuetudine. Hujusce caeremoniae exempla varia habentur in ecclesiarum tabulis, et in Chartophylacio Ecclesiae Carnotensis plures adhuc videntur cultelli quibus donationum instrumenta alligata sunt. Et in chartulario quod est in Camera compotorum ecclesiae supradictae charta 186 legitur: « Ego Robertus de Carnoto miles. Notum facio quod ego devotus Carnotensis ecclesiae filius concessi, et dedi in eleemosynam canonicis ejusdem ecclesiae redditus XX solidorum apud Rouas et X solid. apud Domnam Mariam, etc. Unde ad majorem hujus rei notitiam imposterum faciendam, ego in supradicta ecclesia ad altare B. Virginis Mariae humiliter accedens, donationem praedictam prius in Capitulo factam recognovi, et cultello super idem altare manu propria posito, et oblato, multis haec videntibus, et audientibus confirmavi, » etc. Quod in pluribus quoque chartis chartularii Vindocinensis monasterii habetur, ut fol. 195, 209, 222 et 282, et aliis. Sed et ligno investituram super altare posito fieri ex eodem chartulario patet, in Auctoramento Rainaldi Burgundi de Credonensi ecclesia et in concessione feriae Sancti Beati facta Roberto Vindocinensi abbati a Simone de Balgentiaco, in chartulario quoque S. Petri in Valle Carnotensis legitur fol. 59. De vanno Bermaeervillae, Odo comes palatinus et Carnotensis vannum illud eidem monasterio Savinae ramusculo super altare S. Petri apostoli posito, concessit. Est apud S. Martinum de Campis instrumentum quo Henricus Ludovici Crassi regis filius abbas beatae Mariae Stampensis praebendam monachis dicti loci in eadem Stampensi ecclesia assignat, eo ordine quo dominus Albertus Cantor in illa obtinebat. « Quam, inquit, in manibus meis per panem et librum reddidit, et ego consequenter similiter per panem et librum in manibus, Ven. Theobaldi prioris de campis eam seposui. » Caeremonia autem illa de investiendis canonicis Carnotensibus per libelli traditionem, adhuc eadem in Ecclesia perseverat.
 
 
-[0482A] {#pl.162.0482a}
+[482A] {#pl.162.482a}
 Hugo nepos decani. Ad hunc Richardus Albanensis in Galliis legatus sequentem scripsit, et ad Ernaldum ejus avunculum epistolam, quae in membranis apud me existentibus invenitur: « R. peccator Albanensis Ecclesiae qualiscunque minister apostolicae sedis licet indignus servus et legatus amicis suis charissimis E. decano Carnotensis ecclesiae, et Hu. nepoti ejus salutem. Quia multum de vobis confidimus, et in causis vestris si necesse fuerit libenter vobis adesse volumus, familiariter et fiducialiter preces vobis dirigimus, et de vestro, sicut de amicorum nostrorum, consilio et auxilio certi sumus. Ea itaque certitudine freti, rogamus fraternitatem vestram ut amico nostro charissimo domino Roberto ita de praebenda sua subveniatis, ut ex hoc cognoscat quantus sit inter nos, et vos fervor charitatis. Ad simile enim opus servitii vestri, paratos nos invenietis, si quando vobis necesse fuerit. »
 
 ### AD EPIST. CLXXXVI.
 
 
-[0482B] {#pl.162.0482b}
+[482B] {#pl.162.482b}
 AD EPIST. CLXXXVI.
 Monasterium Charitatis. Cluniacensis ordinis et dioecesis Antissiodorensis, cui ut ecclesiam, seu cellam in Carnotensi dioecesi obtineret eo in loco qui parvus Bellua locus dicitur, primo, vel altero ab urbe lapide, Ivo episcopus concessit, de quo monasterio videndus Coquilleus in Historia Nivernensium comitum.
 
 ### AD EPIST. CLXXXVIII.
 
 
-[0482C] {#pl.162.0482c}
+[482C] {#pl.162.482c}
 AD EPIST. CLXXXVIII.
 Radulpho venerabili Remensium archiepiscopo. Si ita est, hanc epistolam anno 1108 scriptam fuisse, vel post, certum est, cum eodem tantum Remensem sedem Radulphus adeptus sit.
 
@@ -992,12 +991,12 @@ In consecratione Ludovici, regis Francorum. Baronius hanc epistolam scriptam fui
 AD EPIST. CXC.
 
 
-[0482D] {#pl.162.0482d}
+[482D] {#pl.162.482d}
 Domnus Theobaldus Beati Martini Parisiensis prior. Ad eum Paschalis II, S. P. II Kal. Maii, indict. XV Incarnationis Dominicae, anno 1108, scribit Bulla data apud Sanctum Dionysium in Francia habeturque in collectione chartularum prioratus Sancti Martini Campensis.
 Expulso invasore Gervasio, pacem restitueret et domnum Radulphum ejusdem Ecclesiae metropolitanum in gratiam suam receptum, eidem Ecclesiae praeesse concederet. Radulphus qui Viridis dicebatur, Remensis archiepiscopus, Crassi gravissimas et periculosas, quod absque ejus assensu 1108 electus Remensis et inthronizatus fuisset, incurrerat inimicitias, pro quibus conciliandis ejusdem ecclesiae clerici legatos miserunt qui inaugurationi regi Aurelianis designatae sese vice illius ecclesiae opponerent. Primaeque regis coronae primitias ad jus Ecclesiae pertinere Remensis dicerent, ut est apud Sugerium in Crasso, et Aymoini continuatorem lib. V, cap. 45: « Et a primo Francorum rege quem baptizavit, Clodovaeus hanc praerogativam illibatam, et inconvulsam obtinere. » Quam qui ausu temerario violari tentaret, anathemati perpetuo subjicerent. Exsulabat tunc Radulphus ille, Gervasio Hugonis comitis Rethelii, et Melisendis de Monteleherico filio sedem ipsius interim occupante. Pro Radulpho summo pontifici Paschali scribunt Ivo, et Theobaldus Sancti Martini Campensis prior, qui tandem ejusdem in propriam cathedram restitutionem obtinuerunt, id docente Roberto de Monte supplemento ad Sigibertum anno 1114: « In Remensi quoque metropoli, inquit, post Manassem illustrem virum, exturbato invasore Gervasio, Radulphus successit, qui Viridis cognomen habuit. » De quo videndus etiam Order. Vital. lib. VIII, Historiae suae Eccles., pag. 699, qui eum non Manassi, sed Raynaldo successisse dicit. Certior tamen est Roberti sententia cum ad eumdem Manassem, qui immediate Raynaldo suffectus est, Ivonis epistola 185 exstet. Hanc autem non nisi ex iis quae in ipsa leguntur, scriptam esse 1114 praesumo.
 
 
-[0483B] {#pl.162.0483b}
+[483B] {#pl.162.483b}
 244
 AD EPIST. CXCII.
 Monachis Columbensibus. Columbae, sive Columba, monasterium est ordinis Benedictini in agro Carnotensi primo a Nogento Eramberti, seu regis lapide situm, quod a Rogerio Odonis secundi Carnotensis comitis ex conjuge prima, seu secunda filio, Franciae cancellario, et Belvacorum antistite inchoatum, et ab Olderico Aurelianensi episcopo ejus ex sorore nepote, perfectum est anno 1028, Roberto, Francorum rege secundo, regni habenas moderante; ut ex tabulis fundationis hujus asceterii; quas alibi retulimus, certum est. Quo anno scripta fuerit epistola, satis non liquet.
@@ -1007,7 +1006,7 @@ AD EPIST. CXCIII.
 Ecclesia S. Quintini. Belvacensis scilicet.
 
 
-[0483C] {#pl.162.0483c}
+[483C] {#pl.162.483c}
 Guido Belvacensis episcopus. De hoc videndus Louvetus in Hist. Belvac. lib. IV, c. 14.
 
 ### AD EPIST. CXCIV.
@@ -1019,7 +1018,7 @@ AD EPIST. CXCV.
 Carnotensis ecclesiae professionem refutasse. Professionem, seu Juramentum de obedientia episcopis Carnotensibus, et ecclesiae exhibenda, edebant quotquot in Carnotensi dioecesi degebant abbates; ut in antiquis episcopatus Carnotensis codicibus et ecclesiae monimentis legere est. Solus Vindocinensis ex speciali Romanae Ecclesiae privilegio hac lege eximebatur et adhuc exemptus est. Angebat Ivonem privilegium, illudque egerrime ferebat, quod ex chartulario monasterii Vindocinensis, ut cuique innotescat, promo:
 
 
-[0483D] {#pl.162.0483d}
+[483D] {#pl.162.483d}
 « Clemens episcopus, servus servorum Dei, Gaufrido Andegavorum comiti et Agneti comitissae, conjugi ejus, salutem et apostolicam benedictionem. Quotiens, filii, » etc. Vide in Clemente II, Patrol. t. CXLII. Hac autem epistola videtur respondere Ivo ei quam ad eum scripserat Goffridus Vindocinensis, quae secunda est lib. II epistolarum ipsius, ut ex ipsius lectione patet.
 
 ### AD EPIST. CXCVII
@@ -1030,7 +1029,7 @@ Guillelmo Majoris Monasterii abbati. Inter illius asceterii archimandritas non r
 AD EPIST. CXCVIII, CXCIX ET CCII.
 
 
-[0484A] {#pl.162.0484a}
+[484A] {#pl.162.484a}
 De Praepositura Sodobrii. Quae ad collegium Sancti Martini Turonensis spectat in agro Blesensi, et dicitur Prévoté de Syeure.
 
 ### AD EPIST. CCIII.
@@ -1041,14 +1040,14 @@ Lisiardo Suessionensi. De Crespeio de Crespy dicto, qui anno 1108, ad Suessionen
 ### AD EPISTOLAM CCIV.
 
 
-[0484B] {#pl.162.0484b}
+[484B] {#pl.162.484b}
 AD EPISTOLAM CCIV.
 In duos ecclesiae nostrae praelatos. Ernaldum scilicet decanum, et Fulconem subdecanum, cui postremo favebat rex Ludovicus; ut ex sequente tabula ad Ivonem scripta liquet, quam in membranis meis reperi, et sic habet: « L., Dei gratia Francorum rex, I. Carnotensium episcopo, totique sanctae Carnotensis ecclesiae capitulo, sal.. Audito quia Arnaudus decanus, atque F. subdecanus clericus noster, ac familiaris amicus invicem adversantur, procul dubio credat dilectio vestra, quia valde nobis displicet, et ultra quam credatis, moleste ferimus. Cognito namque per ordinem quomodo, vel quemadmodum res agatur, videtur nobis, et universis etiam sapientissimis personis, quibus nos ipsi suggessimus, patet, quoniam F. damnose tractatur, et injuriose. Quocirca rogamus dilectionem vestram: imo summopere precamur, quatenus querelam quae inter illos habetur ad honorem, et proficuum domni Fulconis gratia nostri studiose diffiniatis, quemadmodum de amore nostro curatis et honore. Quod si feceritis, ad quodcunque vobis placuerit, nos juxta voluntatem vestram paratos invenietis. Si vero nos in hoc tantillo audire neglexeritis, certum teneat discretio vestra, quia nos ad iracundiam provocantes, ultionis nostrae sententiam quoquomodo sustinebitis. Ad hoc siquidem vos esse sollicitos volumus, ne super hoc ulterius si placet vobis, quaerimoniam audiamus Quod si fieret, damnum ipsius in quadruplum redimere curaremus. Vale, alioquin praefatum Fulconem clericum nostrum in curia vestra vobis rectitudinem secuturum offerimus. » Ivo judicii invidiam a se repellere potens, summum pontificem consulit hac epistola, ut quid agere debeat, rescribat, dilationem sententiae non patitur Fulco, et ideo adversus Ivonem regi sequentem mittit: « L., Francorum regi, invictissimo domino suo charissimo Fulc. praepositus (non moretur lectorem quod praepositum vocet; plures si quidem eadem in ecclesia tunc obtinebant dignitates) sal.. Sciatis, domine mi charissime, quia quidquid episcopo nostro mandastis pro nobis, non pro nobis, sed contra nos est, et propter mandatum vestrum pejor nobis factus est, quam antea fuerat. Qui cum posuisset nobis diem juris agendi, infra diem positum litteris suis a cardinali quaesivit, et impetravit, ut eum cardinalis commoneret, et commonendo praeciperet, ne nobiscum causam ageret. Accusavit enim nos ei dicens, quod regem adiissemus, regem in rebus ecclesiae nostrae manum mittere fecissemus, itaque vos orasse, et ad vestrum auxilium, et consilium confugisse, nunc nobis nocere. Nunc enim nobis jus et negavit, et negat, et Romam invitos nos trahit, et invitat: Hoc autem sciatis, quia multa sunt in ecclesia nostra privilegia, quae assensu et auctoritate regis Francorum, et reginae facta, et confirmata sunt. In hoc autem novissimo privilegio, nec ulla mentio vestri facta est. In quo regni vestri, et coronae detrimentum, et dedecus intelligi potest. Val.. Quidquid autem vobis mandet, sciatis in rei veritate, quia nil nisi malum quaerit, et omnia pejora mavult quam emendari, et sedari. » Haec ex membranis, quibus abunde subdecanum illum secius de Ivone plurimum ab aliis laudato, sentire et ei male affectum fuisse patet. Hanc vero epistolam circa 1109 vel 1110 scriptam puto.
 
 ### AD EPIST. CCX.
 
 
-[0485A] {#pl.162.0485a}
+[485A] {#pl.162.485a}
 AD EPIST. CCX.
 Odo Cameracensis episcopus. Aliis dicitur Odoardus Aureliae natus, qui ex abbate Tornacensi, ad hanc sedem evectus est. De quo Molanus in Natal. SS. Belgii 9 Octobris.
 
@@ -1059,46 +1058,46 @@ Generatio autem sic est. Eam aliter refert Jacobus Meyerus lib. IV Annal. Flandr
 ### AD EPIST. CCXIV.
 
 
-[0486A] {#pl.162.0486a}
+[486A] {#pl.162.486a}
 AD EPIST. CCXIV.
 Brunoni primae sedis Belgicorum episcopo. Hic fuit Bruno Engilberti successor, qui Trevirensem cathedram ab anno 1101 ad 1123 occupavit. Ipsum autem vocat Ivo primae sedis Belgicorum episcopum, quod Augusta Trevirorum, quae Mosellae imminet, sit Belgicae prima metropolis: Imo et Galliarum S. Athanasio ad solitarios, aut ut Theofridus Epteonacensis abbas praefatione in florem Sanctorum scribit: Tripartitae Galliae prima metropolis. Dicitur quoque Ammiano lib. XV, domicilium principum clarum. In notitia Imperii: urbs Galliarum potentissima. Apud Salvianum lib. VI, de Provid: « Excellentissima, et opulentissima Galliarum urbs, aliis vetustissima » quod a Trebeta Babylonio, Abrahami tempore, duobus ferme annorum ante Christi nativitatem millibus, constructa fuerit. Ipse vero metropolitanus S. Romani imperii elector est, et in regno Arelatensi per Gallias archicancellarius. Bruno autem iste a Sugerio Sandionysiano abbate in Vita Crassi Francorum regis dicitur: « vir elegans et jucundus, eloquentiae et sapientiae copiosus, Gallicano cothurno exercitatus. » Coram Paschale II, S. P. oravit pro Henrico III, imperat. an. 1106, ut est apud Baron. ad hunc an. num. 10, quo etiam ab Uspergensi abbate nominatur.
 
 ### AD EPIST. CCCXV.
 
 
-[0486B] {#pl.162.0486b}
+[486B] {#pl.162.486b}
 AD EPIST. CCCXV.
 Thomae Eboracensi. Eboracum Majoris Britanniae oppidum Anglis York, cujus ecclesiae Thomas ille, de quo hic agitur, a Willelmo Ruffo, Anglorum rege, praefectus est 1070. Ut est apud Ordericum Vitalem lib. IV Histor. eccles., pag. 516 et lib. V, pag. 548. De eo Nicolaus Harspfeldius saeculo II, pag 271: « Post Aelredum, Thomas homo Northmannus et Bajocensis canonicus, a rege Guillelmo Eboracensis episcopus designatus est, » etc., quae ibi vide. Obiit autem Thomas eodem quo Henricus I, inauguratus est anno, ut habetur ibidem. Ex quo epist. hanc suspicor non ipsi, sed sequenti scriptam fuisse. Fuit namque alter Thomas ejusdem sedis antistes, apud eumdem Harspfeldium pag. 394, et de quo Juretus ad hanc epistolam, qui obiit anno 1114, suffecto Turstino Bajocensi clerico qui erat regi a sacris; ut scribit Order. Vital. lib. XII, pag. 858, cui Ivonem scripsisse vero similius est.
 
 ### AD EPIST. CCXVI ET CCXVII.
 
 
-[0486C] {#pl.162.0486c}
+[486C] {#pl.162.486c}
 AD EPIST. CCXVI ET CCXVII.
 Abbatem Blesensem et Bonaevallensem. Quorum prior Mauritius, posterior Bernerius vocabantur. De quibus supra ad epistolas 78 et 174. In titulo autem, seu argumento epistolae dicitur controversiam quae erat inter illos abbates, fuisse pro Ecclesia Verdensi, cujus nulla mentio in corpore epistolae, adde quod ecclesia illa ad archidiaconum Dunensem, non ad dictos abbates pertineat.
 
 ### AD EPIST. CCXIX ET CCXX.
 
 
-[0486D] {#pl.162.0486d}
+[486D] {#pl.162.486d}
 AD EPIST. CCXIX ET CCXX.
 De appellationis ordine. Stylus antiquus erat, ut appellans infra quinque, vel saltem decem dies apostolos peteret. Qui sint autem illi apostoli, paucis dicam. Sunt vero litterae, seu libellus dimissorius quos provocantibus concedit judex a quo provocatur, ut ad superiorem pro gravamine recepto recurrat qui causa cecidit. Praecipue vero in interlocutoriis quas vocant sententiis exiguntur, quarum judex voluit reparare gravamen, et sententiam reformare potest; cap. Cum cessante, de appellat. extra, ideoque litterae illae, seu apostoli repositorium, seu mavis reparatorium dicuntur, quod judex se provocantem gravasse, agnoscens, et in schedula provocatoria deductis, gravamen reparat, et provocantem eumdem in statum, quo ante litem erat, restituit, et super provocatione pronuntiabat, habita in forma, quibus verbis, sententiam sibi reformandam tradi significabat cum in forma probante forte redacta. In sententiis definitivis non ita progreditur, quibus non nisi provocatione damnum resarcitur l. quod jussit. ff. de re judicat; atque ideo frustra apostoli deposcuntur post finale judicium sicut edicto regio anni 1539, art. 117, cautum est. Haec tamen praxis in Curiis Ecclesiasticorum observabatur, ut in omnibus provocatoriis causis apostolus seu dimissorius libellus a judice a quo, exigerentur, quibus judex an provocationi deferret, an non, declarabat, primum diem prorogabat ad superiorem appellationis secundum locorum distantiam; ut cap. 1, et 7. De appellat. in 6, si secundum, se ulterius progressurum non obstante appellatione et absque ipsius praejudicio pronuntiabat.
 
 
-[0487A] {#pl.162.0487a}
+[487A] {#pl.162.487a}
 247
 AD EPIST. CCXXIII.
 Audoeno Ebroicensis Ecclesiae designato episcopo. De illo sic Order. Vital. lib. II Hist. suae, p. 840: « Anno ab Incarnatione Domini 1112. Gislebertus senex Ebroicens. episcopus, postquam in episcopatu XXXIV annis vixit, in senectute bona IV Kal. Septembr. obiit, et in basilica sanctae Dei genitricis Mariae sepultus est, etc. Sequenti autem anno Anduinus Bajocensis capellanus regis successit, qui eruditione litterarum imbutus, sibi commissis viam Dei regulariter monstravit, et lib. XIII, p. 919. Audinus Ebroicensis episcopus Paschali septimana in Angliam profectus est, ibique sexto Nonas Julii (anno 1139) Melitone in canonicali caenobio defunctus et sepultus est. Hic in Bajocensi pago ortus, studia litterarum inquisivit, peritiaque liberalium artium imbutus inter doctissimos coaluit, et regi Henrico familiaris effectus, inter praecipuos scribas complacuit. Denique de capella regis provectus XXVI, annis Ebroicensem dioecesim tenuit, clerum, subjectamque plebem ad servandam Dei legem erudivit, ecclesiaeque cultum solerter exercuit, et basilicam B. Dei genitricis Mariae, quae tempore illo combusta fuerat, et fundamentis reparavit. Rotrocus autem filius Henrici comitis de Warevico Rothomagensis archidiaconus, ad episcopatum ebroicensem assumptus est. Eodem, ut reor, anno Turstinus Eboracensis archiepiscopus praefati Audini frater defunctus est. » Ex quibus hanc epistolam scriptam fuisse non nisi post annum 1113, vel eo saltem facile colligitur.
 
 
-[0487C] {#pl.162.0487c}
+[487C] {#pl.162.487c}
 Guillelmum Carnotensis monasterii S. Petri abbatem. Eustachii successorem, et Vernis, sive Widonis decessorem, quem Ivonis pontificatu vixisse, ejusdem coenobii actus plures confirmant.
 Musivus Vicus. Haud procul a Drocis ad Aurae marginem in dioecesi Ebroicensi situs est et vulgari nuncupatione Musy dicitur. Aura autem est rivulus, Galliam a Northmannia separans. Unde versus ille: Aura, licet parva, Gallorum dividit arva. Cujus citerior ripa ad Carnotensem episcopatum spectat: ulterior ad Sagiensem et Ebroicensem.
 
 ### AD EPIST. CCXXIV.
 
 
-[0487D] {#pl.162.0487d}
+[487D] {#pl.162.487d}
 AD EPIST. CCXXIV.
 Guidoni Molismensis monasterii abbati. Tertio scilicet, Robertus enim illius Asceterii fundator primus abbas exstitit, post quem Annas, cui Guido iste circa 1114 successit, quo forte scripta tabella. De Molismo autem monasterio, et ejus fundatore Roberto, Legendus Order. Vit. lib. VIII, Hist. pag. 711 et seq.
 
@@ -1109,19 +1108,19 @@ A civibus Babyloniae. Videtur haec epistola scripta cum e vinculis Romanorum Pas
 ### AD EPIST. CCXXVIII.
 
 
-[0488A] {#pl.162.0488a}
+[488A] {#pl.162.488a}
 AD EPIST. CCXXVIII.
 In cinere et cilicio positos, ab introitu Ecclesiae statuto tempore excludit. Haec caeremonia adhuc observatur in Ecclesia Carnotensi, ut feria IV cinerum, poenitentes ab Ecclesia ejiciantur, et feria LI in coena Domini in ipsam revocentur. Quae consuetudo a ritu veteri publice poenitentium, quibus ipso die, et jejunii introitu satisfactiones pro admissis culpis imponebantur fluxisse indubium est. Canon siquidem in capite, qui est 62, dist. 50 (quem vir doctus perperam concilii Agathensis anno 566, celebrati novum esse scribit; cum tamen eo in concilio nusquam inveniatur), caeremoniam illam omnino explicat. « In capite, inquit, Quadragesimae, omnes poenitentes qui publicam suscipiunt, aut susceperunt poenitentiam, ante fores ecclesiae se repraesentent episcopo civitatis sacco induti, nudis pedibus, vultibus in terram demissis, reos se esse ipso habitu, et vultu protestantes. Ibi adesse debent decani, id est archipresbyteri, presbyteri parochiarum, et presbyteri poenitentium, qui eorum poenitentiam, et conversationem diligenter inspicere debent; et secundum modum culpae, poenitentiam, per praefatos gradus injungere; post haec eos in ecclesiam introducant, et cum omni clero septem poenitentiales psalmos in terra prostratus episcopus cum lacrymis pro eorum absolutione decantet. Tunc resurgens ab oratione, juxta quod canones jubent, manus eis imponat, benedictam aquam super eos spargat, cinerem prius mittat. Deinde cilicio capita eorum operiet, et cum gemitu crebris suspiriis denuntiet eis, quoniam sicut Adam projectus est de paradiso: ita ipsi pro peccatis ab ecclesia abjiciuntur. Postea jubeat ministris, ut eos extra januas ecclesiae expellant. Clerus vero prosequatur eos cum Responsorio scilicet. In sudore vultus tui vesceris pane tuo, ut videntes sanctam Ecclesiam pro facinoribus suis tremefactam, atque commotam, non parvipendant poenitentiam. In sacra autem Domini coena rursus ab eorum decanis, et eorum presbyteris ecclesiae liminibus repraesententur. » Poenitentis enim status, cinere, et sacco, seu cilicio repraesentatur, ut videre est Esther. c. IV, Thren. c. III et IV, Isaiae LVIII, Jonae c. III et psal. XXXV, Concilii 4 Tolet, c. 10, Agathensis c. 15, sed et ad haec non injucundum fore arbitror referre, quod post Aeneam Sylvium, qui Pius II, summus pontifex fuit, Europae c. 31 et Raphaelem Volaterranum lib. VII scribit Joannes Bohemus lib. III, 248 de Europa, nempe Alberstadii, quod Saxonum est oppidum, id quotannis agi. « Inducitur, inquit, unus aliquis e populo cineritio die, hominum opinione nequissimus. Hunc velato capite, pulla veste sacris admovent, quibus rite peractis, templo ejicitur: ejectus toto jejuniorum tempore nudis calcibus urbem pererrat, divorum templa visitabundus. Sacerdotes illi victum suggerunt, mox in Dominica coena iterum templo inductus, post olei consecrationem ab universo clero expiatus dimittitur, eleemosyna prius accepta, quam pie offert templo. Hunc Adam vulgo vocant, quia ut protoplastus ille omni vacet crimine, per eumque civitas creditur expiata. » Quod autem poenitentes toto illo tempore Ecclesiam non ingrediebantur, sed pro foribus prostrati humi jacerent, testis est Socrates Hist. eccles. lib. III, c. 11, de Ecebolo Constantin. sophista loquens, qui ad imperatorum ingenia suum accommodans, sub Constantio se ferventissimum finxit Christianum, sub Juliano factus est paganus. Post quem rursus simulavit se Christianum. Nam, inquit ille, « ante portam ecclesiae se pronum abjiciens, sic vociferatus est: Conculcate me pedibus quasi salem insipidum. » Plura V. apud Sozomenum Hist. eccl. lib. VII, c. 16.
 
 ### AD EPIST. CCXXXI.
 
 
-[0489A] {#pl.162.0489a}
+[489A] {#pl.162.489a}
 AD EPIST. CCXXXI.
 Pontio venerabili Cluniacensium abbati. Erat Merguliensis Phocensis provinciae comitis filius, qui anno 1109 monachorum illorum pater electus est, et a Guidone Viennensi archiepiscopo, postea Calixto II, pontifice supremo, VII Idus Maii ejusdem anni benedictus, a quo in purpuratorum societatem etiam allectum 1119 creatione prima, fuisse tradit Robertus in Cluniacensium abbatum serie. Quo fundamento suffultus, nescio, cum apud Onufrium desit, et longe aliter de eo sentiant Order. Vital. lib. XII, p. 871; Bar. ad an. 1109, 1114 et 1126; Petrus Cluniacensis et Petrus Pictaviensis. Obiit vero 1123, IV Kal. Januarii Cluniaci sepultus in potiore basilica secundum S. Martini altare. Ex quibus epistolam scriptam post ipsum 1109 annum colligo.
 
 
-[0489B] {#pl.162.0489b}
+[489B] {#pl.162.489b}
 De convenientia sacramentorum. Librum hunc non agnosco, ni sit qui sermonum titulo hoc volumine adnectitur. Sunt enim de Sacramentis.
 
 ### AD EPIST. CCXXXIII.
@@ -1131,12 +1130,12 @@ Henrico abbati Angeriacensis monasterii. Rectius Augeriacensis. Dicitur enim Aug
 ### AD EPIST. CCXXXVI ET CCXXXVII.
 
 
-[0489C] {#pl.162.0489c}
+[489C] {#pl.162.489c}
 AD EPIST. CCXXXVI ET CCXXXVII.
 Concilium apud Ansam celebrandum. Locus hic duorum celebratione conciliorum illustris exstat, primi quidem anno 1025, secundi 1111, de quo hic Ivo, et Baron. ad hunc annum. 36. Est autem Ansa oppidum in Lugdunensium ac Bellijocensium limite situm, quatuor leucis a metropoli distans, quod a Fluviolo illud irrigante nomen accepit, de quo Papir. Massonius in descript. Franciae per flumina pag. 13. Illud vero concilium, de quo hic agitur, sicut et praecedens, provinciale tantum fuit, cujus et prioris acta perierunt; aut saltem alicubi delitescunt, cum nondum lucem quod sciam, viderint. De his V. Severtium in archiepiscopis Lugdunensibus Buchardo et Joanne, pag. 200 et 231, et in Matisconensibus episcopis, pag. 87, 89 et 91, caetera apud Juretam habentur.
 
 
-[0489D] {#pl.162.0489d}
+[489D] {#pl.162.489d}
 Illum judicamus prorsus haereticum. Quia in concilio Viennensi an. D. 1112, celebrato can. 1. Investituram omnem rei Ecclesiasticae de manu laica, haeresim esse judicatum fuerat. Ex his autem quae hac in epist. leguntur, et quae S. diximus scriptam fuisse an 1113 censeo.
 
 ### AD EPIST. CCXXXVIII.
@@ -1144,7 +1143,7 @@ AD EPIST. CCXXXVIII.
 Tornacenses, qui alias Nervii dicuntur, ad Scaldim positi sub Noviomensi episcopo, a S. Medardi tempore permanserunt usque ad annum 1146 quo Eugenius III pont. max. S. Bernardi Claraevallensis abbatis suasione, proprium restituit ut habet Meyerus ad hunc annum.
 
 
-[0490A] {#pl.162.0490a}
+[490A] {#pl.162.490a}
 Causa Milonis et filiae comitis Stephani. Aliam divortii causam assignat Suger. in Crasso, quam ibi lege. Quo autem anno haec tabella scripta sit vix scitur, ni fuerit anno 1111.
 
 ### AD EPIST. CCXXXIX.
@@ -1154,7 +1153,7 @@ Neptem Flandrensis comitissae. Clementiam scilicet Roberti Frisonis Junioris Fla
 ### AD EPIST. CCXLIII.
 
 
-[0490B] {#pl.162.0490b}
+[490B] {#pl.162.490b}
 AD EPIST. CCXLIII.
 Domnus Stephanus cancellarius. Stephanus videlicet de Garlanda; ut semel explicat Ivo epist. 260 et ex pluribus chartis illius temporis et ad epist. 87 dictis patet.
 
@@ -1165,7 +1164,7 @@ Hugoni magnifico et spectabili Trecassinorum 249 comiti. De eo jam supra ad epis
 ### AD EPIST. CCLXVI.
 
 
-[0490D] {#pl.162.0490d}
+[490D] {#pl.162.490d}
 AD EPIST. CCLXVI.
 Waleranni Brituliensis. Hic e Vicecomitum Carnutensium, seu Puteacensium dominorum originem ducebat, vivebatque Guillelmi H, Anglorum regis tempore apud Order. Vit. lib. III, pag. 485, filius erat Hilduini, sive Gelduini Carnutensis vicecomitis, qui fundator Britoliensis monasterii exstitit dioecesis Belvacensis circa annum 1040 ex Louveto histor. Belvacensis lib. IV, c. 3.
 
@@ -1173,7 +1172,7 @@ Waleranni Brituliensis. Hic e Vicecomitum Carnutensium, seu Puteacensium dominor
 AD EPIST. CCXLVII ET CCXLVIII.
 
 
-[0491A] {#pl.162.0491a}
+[491A] {#pl.162.491a}
 Radulphi. De Balgentiaco, ut ex epistola sequente constat.
 
 ### AD EPIST. CCL.
@@ -1184,7 +1183,7 @@ Radulfum Roffensem episcopum. Praeter ea quae habet Juretus ex Harspfeldio haec 
 ### AD EPIST. CCLI.
 
 
-[0492C] {#pl.162.0492c}
+[492C] {#pl.162.492c}
 AD EPIST. CCLI.
 Iotrensis monasterii. Iotrum, monasterium est Virginum Benedictini ordinis in dioecesi Meldensi ad Matronam, quod condidit Ado S. Audoeni Rothomagensis praesulis frater, ex Aimoino lib. IV, c. 41, et Vincentio Belvacensi lib. XXIII, c. 91.
 
@@ -1195,7 +1194,7 @@ Domno Gaufrido Rothomagensi archiepiscopo. Electus seu nominatus fuit ab Henrico
 ### AD EPIST. CCLV.
 
 
-[0492D] {#pl.162.0492d}
+[492D] {#pl.162.492d}
 AD EPIST. CCLV.
 S. Fusciani. S. Fusciani abbatis est ordinis S. Benedicti dioecesis Ambianensis a Fredegonde Francorum regina condita et fundata, et ab Ingelranno Ambianorum comite restituta circa 1080.
 
@@ -1203,7 +1202,7 @@ S. Fusciani. S. Fusciani abbatis est ordinis S. Benedicti dioecesis Ambianensis 
 AD EPIST. CCLVII.
 
 
-[0493A] {#pl.162.0493a}
+[493A] {#pl.162.493a}
 Odonem sancti Georgii priorem. Haec Ecclesia S. Georgii de Gameyo dioecesis Trecensis S. Quintini Belvacensis coenobio addicta est a Philippo Trecarum episcopo, Ivo nis tempore; cujus donationis tabulas referunt, Louvet. in Hist. Belvac. lib. IV, c. 15, et Camuzatus in Prompt. antiq, Trecen. fol 117, sicut et concessionis praebendae in Trecensi Ecclesia fol. 118. Potuit autem haec epistola mitti anno 1114.
 
 ### AD EPIST. CCLVIII
@@ -1217,21 +1216,21 @@ Radulpho abbati S. Quintini Belvacensis. Ab Ivone scilicet quarto, qui gravem ex
 ### AD EPIST. CCLX.
 
 
-[0493B] {#pl.162.0493b}
+[493B] {#pl.162.493b}
 AD EPIST. CCLX.
 Gallone seu Wallone Parisiorum episcopo ut quidam scribunt Cardinalitia dignitate aucto, Stephanus de Garlanda regis cancellarius qui Ecclesiae Parisiensis cathedrae inhiabat, de eo ad Belvacensem transferendo cogitavit, ut ipse quem Gallo ejuraret praesulatum obtineret. Ea de re Stephanus PP. Paschali apud quem male audiebat, mentem aperuit, quo ad votum non respondente, quid sibi agendum foret consulit Ivonem, commisso Galtero Ecclesiae Carnotensis archidiacono toto negotio. Obtinuisse vero tandem Galonem ad Belvacensem sedem transferri seque ad Parisiensem evehi asserunt. Quod sane pace eorum non ita esse dixerim. Galonem enim nunquam inter supremi Ecclesiae senatus Patres allectum fuisse audacter assero, cum Ivo qui ad eum plures scripsit epistolas et Aimoinus seu ipsius continuator qui ejus lib. V, c. 50, meminit, nusquam ipsum nisi Parisiensem episcopum nuncuparunt, deinde Ivo qui Galoni supervixit (e vivis enim abiit Galo 1114, VII Kalend. Martii: Ivo X Kal. Jan. 1115) , dignitatem non reticuisset, quae ad ejus splendorem multum conferebat. At Galonis cardinalis in Gallia legati quem Lutetianum antistitem volunt constitutiones tomo VI Bibliothecae SS. Patrum Margarinus de la Vigne et Severinus Binius parte I, tom. VII. Concil. general. referunt pag. 539, sed nec ipsius sunt statuta: imo alterius cardinalis ejusdem nominis. Quod ex eo probari potest quod Ughellus et quidam alii Galonem Parisiensem episcopum, presbyterum cardinalem a Paschale II creatum contendant. Verum Galo cujus constitutiones hominum manibus teruntur, non cardinalis presbyter, sed tantum diaconus 251 Sanctae Mariae in Porticu enuntiatur. Ut prima fronte legentibus occurrit, et quod amplius est non Gallo ab Onuphrio, sed Jacobus Gualla appellatur. Utut sit Gallorum legatum in Gallias lego, sed anno 1216, quo ad Philippum Augustum Francorum, et Joannem Anglorum reges ut eos compesceret, pacemque cum ipsis componeret Innocentius III misit, ut apud Mattheum Parisiensem, videre est pag. 194, sed hic non est Galo Parisiensis. Dicis legatum fuisse a latere quae dignitas cardinalibus solis competit, legatum fuisse Galonem Parisinum nego: quodque legatio a latere solis Patribus purpuratis hoc tempore conveniret, inficior. Longinus quippe apud Baronium eum tantum apud Polones nuntium cum potestate legati de latere ad Boleslaum missum scribit; apud Gallos nemo. Qui enim legatus fuisset in Gallia cum e Polonia redeunti Lutetianus ei pontificatus obtigit, quo contentus inter suos vixit, nec unquam in actis publicis (quae plura legi), legatum se scripsit, aut cardinalem, quod certe non omisisset, cum ad personae decorem plurimum faceret. Rursus a latere legati dicuntur quicunque vivae vocis papae oraculo delegantur, sive sint episcopi, sive capellani (quod aiunt) aut officiales; ut speculator qui est Guillelmus Durandus olim decanus Carnotensis tit. de legato. Quot sint genera legatorum. § Lateran. et Hostiens. in Summa post princip. tradunt, propter reverentiam summi pontificis, cujus fimbriam vestimenti tetigerunt. Nec omnes legati etiam a latere ante Gallonis tempus et aut cardinales, 2, q. 6, c. Decretor., et: Si quis episcopus et Glossa in caput Excommunicatis extra de officio legat. et cap. Ad eminentiam de sententia excommun. Ut enim annotavit Platus Lib. de cardinalis dignit. et officio c. 32. Callisto secundo pontifice, id est anno circiter 1120, ingens illa et foeda contentio inter imperatores et pontifices, quae quinquaginta propemodum annis totam Ecclesiam continenter turbarat, tandem trium cardinalium legatorum egregia opera plane sublata est, et quidem cum magna Ecclesiae dignitate restituto ei jure conferendi beneficia, quod imperatores invaserant. Hi autem cardinales lectissimi fuere Saxo e comitibus presbyter, Lambertus Ostiensis episcopus, et Gregorius Paparescus diaconus, quorum quidem hi duo posteriores: Deinde etiam pontifices fuere, alter Honorius II, alter Innocentius II, quoque ejus nominis. Multo vero etiam magis ejusmodi legationes non multo post ab Alexandro tertio frequentari coeptae. Sed nec Galonem, etiamsi legatione functus fuisset, cardinalem ex eo asserere licet. De stylo et usu quidem Curiae Romanae ab eo tempore cardinales soli legati a latere dicuntur cum partem corporis papae efficiant, argum. can. Si quis cum militibus, 6, q. 1, § Verum. Subtilior enim est quam vetus glossator Vincentius affert distinctio, quod legati qui non sunt cardinales, dicuntur a latere: qui vero cardinales, de latere, propter quamdam conjunctionem et proximitatem quam habent cum papa. Verum haec distinctio destruitur per caput 20: Ad Eminentiam de sentent. excommunic. Ubi textus loquens de cardinali, ipsum appellat absque addito, a latere, quasi cardinalatus propria sit a latere legatio, quod tamen ad rem nostram nihil efficit, cum id post Ivonis et Gallonis aetatem contigerit. Non igitur Galo sicut nec legatus, ita nec cardinalis et episcopus Belvacensis, cum episcoporum Belvacens. non tantum series in qua non reperitur, sed ejus occasus qui anno 1114 accidit, repugnent. Potuit forte Stephan. Galardensis, qui apud regem ex Chronico Mauriniacensi omnia poterat, translationem Galonis ad Belvacensem sedem tentasse, sed ipsius mors superveniens omnes Gallandae conatus elusit, nec Belvacensi, nec Parisiensi episcopatibus donatus (hunc enim Gallebertus, illum Gaufridus obtinuerunt) inanis remansit, et non nisi Gilleberto vita anno 1123 functo, in Parisiensem ex archidiacono assumptus est. Hanc autem epistolam scriptam anno eodem 1114 existimo.
 
 ### AD EPIST. CCLXI.
 
 
-[0494D] {#pl.162.0494d}
+[494D] {#pl.162.494d}
 AD EPIST. CCLXI.
 Hugoni videlicet filio Gervasii. Gervasius hic erat castri novi in Thimeriaco dominus Carnotensis dioecesis et archidiaconatus Drocensis, quo jure-eum suum parochianum Ivo appellat.
 Genealogia autem, ut dicitur, sic se habet. Eadem ferme recitatur a Quercitano ad calcem Hist. Northmann. probatque locis citatis. Sed quia in aliquibus dissentit, eam, ut vere habenda est, hic apponam.
 252 Gonnor primo fuit concubina, deinde uxor Richardi I, Northmann. ducis: ex Gemeticen. lib. VIII, c. 36. Ex ea vero suscepi
 
 
-[0495] {#pl.162.0495}
+[495] {#pl.162.495}
 Richardum II, ut habet Quercetan. Hist. Northman. pag. 2 et 213, qui Juditham, comitis Britanniae Goffredi filiam, duxit uxorem, ut scribit Gemetic. lib. V, c. 13. Quae ei peperit
 Robertum ducem Northmanniae post Richardum III fratrem, ex eodem Gemetic. ibid. et c. 17, et lib. VI, c. 3. Qui ex concubina Harleva, aliis Herletta genuit
 Guillelmum Nothum, ex eodem Gemetic. lib. VI, c. 12, et lib. VII, c. 1. Hic vero ex Mathilde Balduini Flandrensis comitis filia uxore sustulit, ut refert Order. Vit. lib. IV, pag. 512, et lib. VII, pag. 638,
@@ -1240,7 +1239,7 @@ N. quae nupsit Hugoni de Castronovo, nescio an sit Maria quae in famoso illo nau
 1 Samfria soror Gonnoris, ex Gemetic. lib. VIII, cap 36, fuit uxor cujusdam forestarii e quibus prodiit
 
 
-[0496] {#pl.162.0496}
+[496] {#pl.162.496}
 2 Joscelina uxor Hugonis de Montegommerici, ex eodem Gemeticen. lib. VIII, cap. 38, quam matrem fecit
 3 Rogerii de Montegommerici, Roberti de Belismo patris: ex Mabilia vero Guillelmi Talvatii Belismensis domini filia, Rogerus ille filios et filias habuit, inter quas, ex eod. Gemet. l. VII, c. 16,
 4 Mabilia Hugonis de Novocastello uxor, ut est apud Order. Vital. lib. IV, pag. 546, e qua nata est
@@ -1251,7 +1250,7 @@ N. quae nupsit Hugoni de Castronovo, nescio an sit Maria quae in famoso illo nau
 AD EPIST. CCLXII.
 
 
-[0495A] {#pl.162.0495a}
+[495A] {#pl.162.495a}
 Haec epistola quae legatur digna est, et scripta videtur 1114.
 Ernaldum modo monachum vestrum: olim clericum nostrum. Decanum fuisse Carnotensem colligitur ex epist. 7, lib. II. Gaufridi Vindocinensis, et ex his quae ad eam annotavit Sirmundus.
 
@@ -1262,37 +1261,37 @@ us praepositorum. Gravabant Capitulum praepositi, et angariis ecclesiasticos inf
 ### AD EPIST. CCLXVI, CCLXVII, CCLXVIII et CCLXIX.
 
 
-[0495C] {#pl.162.0495c}
+[495C] {#pl.162.495c}
 AD EPIST. CCLXVI, CCLXVII, CCLXVIII et CCLXIX.
 Cononi Praenestino episcopo. S. S. A. legato de quo Robertus de Monte Sigiberti continuator ita scribit: « In civitate Belvacensi a Conone sedis apostolicae legato concilium celebratum est. Hic est Cono unus ex illis religiosis qui eremiticam vitam apud Truncum Berenger primo duxerunt, et Arroasiani ordinis auctores exstiterunt, qui ordo usque hodie floret et crescit. » Imo vero Ferreolus Locrius in chronico Belgico ad an. 1090, Aroasiense monasterium quod Gallice dicitur Erouaige, in finibus Artesiae ad Truncum Berengarii a Conone Teutonico apostolicae sedis legato et cardinale Praenestino (qui idem cum isto est) adhaerentur Haldemaro Tornacensi eremita presbytero exaedificatum scribit anno 1090, juxta hos versus, Anno milleno Domini, deciesque noveno Norma Berengarii trunco nova coepit haberi. Plura de isto monasterio, quod caput viginti sex monasteriorum, seu potius coenobiorum ordinis canonicorum regularium exstitit, scire cupienti, legendi sunt ipse Ferreolus Locrius ubi supra, Molanus 4 Maii, Gazaeus in catal. episcoporum Atrebatensium, Massaeus lib. XVI Chronici, et Jacobus de Vitriaco historiae suae Occidentalis, c. 23, et alii quos ibidem Locrius citat.
 
 
-[0496B] {#pl.162.0496b}
+[496B] {#pl.162.496b}
 De ecclesia S. Nicolai Curvaevillae. Cum ipsam ab Ivone illius municipii domino obtinuisset Ivo noster, eam canonicis regularibus S. Joannis in Valle Carnotensis, quos fundaverat, concessit. Patet ex litteris, seu instrumento donationis, quas ex chartulario ejusdem abbatiae parte 2, cap. 39, in publicum edo, quae ejusmodi tenoris sunt: « Ego Ivo Carnotensis ecclesiae minister, etc. Notum facio quod Dominus Ivo de Curvavilla nostram adiit praesentiam permotus virtute Spiritus sancti, recognovit humiliter tam se quam suos antecessores injuste, et contra legem Dei tenuisse ecclesiam S. Nicolai de Curvavilla. Post tam salubrem igitur recognitionem quam Spiritus sancti gratia cordi ipsius infuderat, eodem Spiritu inflammatus praedictam ecclesiam in manu nostra dimisit ut de caetero nec ipse, nec aliquis haeredum suorum quidquam inde reclamaret, et pro remissione peccatorum suorum, et animarum antecessorum suorum liberatione, arbitrio nostro ordinandam reliquit. Nos autem in capitulo nostro, omnibus praelatis ecclesiae nostrae praesentibus, necnon caeteris fratribus tam majoribus quam minoribus, cum assensu omnium, assentientibus etiam canonicis praedictae ecclesiae S. Nicolai, et idem fratribus devote postulantibus, concessimus ipsam ecclesiam fratribus de S. Joanne regulariter viventibus in usum eorum, et stipendia perpetualiter habendam, etc. Ut autem haec concessio a posteris nostris firmissime teneatur, verissimaque credatur, duplici sigillo B. Mariae scilicet et nostro ipsum firmavimus, et subscriptione nostri nominis roboravimus in manibus optimorum virorum roborandam et signandam tradidimus. S. Ivonis Carnotensis episcopi, S. Arnaudi decani, S. Gerogii cantoris, S. Hugonis subdecani, S. Gaucherii archidiac. S. Guarini succentoris, S. Gafleni archidiac. S. Odonis archidiac. S. Landrici archidiac. S. Aulgerii archidiac. S. Wigrini cancellarii, S. Radulphi camerarii, S. Hugonis praepositi, S. Gaufridi praepositi, S. Fecanni praepositi, S. Henrici praepositi, S. Ebrardi capicerii, S. Garini praepositi, S. Caraceni, S. Haymonis sacerdotis, etc. S. Hugonis, S. Andraeae decani, S. Huberti diaconi, etc. Data per manum Wlgrini cancellarii. Anno ab Incarnatione Domini 1115, indict. VIII. » Majoris autem monasterii ascetae donationis illius odio, adversus S. Joannis Valliacensis canonicos litem moverunt, sibi prius concessam ecclesiam causantes. Canonicorum quibus ecclesiam contulerat patrocinium suscepit Ivo, et pro eis contra Turonenses monachos summo pontifici hanc epistolam scribit eodem videlicet anno quo praecedentis donationis instrumentum factum est, cum lis illa sit eo posterior, quae tandem procurante Guillelmo Catalaunensi episcopo, et Pertici comite sopita est III Kal. Decembr. 1119, indict. 12, ut ex eodem S. Joann. chartulario apparet.
 
 
-[0497B] {#pl.162.0497b}
+[497B] {#pl.162.497b}
 Gerogius Curvaevillae dominus. Id ex chartulario S. Petri in Valle Carnotensis certum est, in quo haec leguntur: « In nomine Domini, Amen. Ego Philippa Curvavillentis, et Ivo filius meus, etc. Memoriae assignamus, quod bannum quod a praedecessoribus nostris, Ivone scilicet et Gerogio, in villa quae Pomeriaca dicitur, habebamus etc., concedente domino, et patrono nostro Nivelone, domno Eustachio abbati Carnotensis coenobii, ab omni inquietudine absolutum dedimus, etc. Haec ergo acta sunt anno ab Incarnatione Domini 1094, mense Martii, indict. II.-Philippo rege regnante, Ivone Carnotensis episcopo praesidente. » Sed ejus quoque meminit Order. Vital. lib. hist. suae IV, pag. 489, dum de Ernaldo de Escalfrio Willelmi Geroiani filio scribit, qui a Mabilia Talvacii filia, et Rogerii de Montegommerici uxore, de qua supra ad epist. 261 diximus, toxico appetitus, ni praesens antidotum adfuisset, cum morte commutasset vitam. « Deinde, inquit, pestiferas potiones haec praeparavit: ille autem Ernaldo domino suo, et Geroio de Corbevilla, 254 atque Willelmo cognomento Gouet de Montemiralio (unde Perticum Goueti) propinavit. Sic una tabe tres proceres apud Corbevillam simul infecti sunt. Sed Geroius, atque Willelmus, qui ad proprias domus delati sunt, ibique sui curam ad libitum suum exercere potuerunt, Deo effectum remediis medicorum praestante, convaluerunt, » etc. Quo loco mentio fit apparitionis S. Nicolai Ernaldo superius nominato ex veneno decumbenti, factae, ex qua forte devotio Geroio innata est, ut postea eidem sancto Ecclesiam, de qua hic quaestio, suo in oppido struxerit, fundarit, et dedicari procurarit.
 
 
-[0497D] {#pl.162.0497d}
+[497D] {#pl.162.497d}
 Monachi Majoris Monasterii, qui in vicina quadam cella morabantur. Apud Chuisuae cellam videlicet Ivonis primi Curvaevillae domini tempore fundatam, ut ex sequente instrumento patet: « Notum esse volumus S. Dei Ecclesiae filiis tam praesentibus quam futuris, quia cum Guilermus presbyter salutari animae suae sollicitudine permotus, in pago Carnoterio in loco qui dicitur Chouina, ecclesiam in memoria SS. martyrum Gervasii et Prothasii construxisset, et circa eam habitationes monachorum conversationi habiles disposuisset, ipsam ecclesiam, et cellas quas aedificaverat, cum omnibus quae ecclesiae illi condonaverat, Domino, et S. Martino Majoris Monasterii concessit, domnoque abbati Alberto, coenobio quod Majus Monasterium dicitur, praelato, in manus contulit, ut orationum et beneficii eorum particeps factus, aeternae sibi remunerationis praemium acquireret, fecit. Coepit autem idem Guilermus cognomento praedicator, cum praedicto abbate et fratribus Majoris Monasterii hujusmodi compositionem, ut abbas ipse, vel successores ejus, illam cellam pro voluntate sua ad Domini servitium delectos monachos illuc de suis juxta arbitrium suum, et loci facultatem mittant, qui inibi regulariter vivendo Domino deserviant: neque unquam cella illa, vel ecclesia proprios abbates habeat, sed semper abbati Majoris Monasterii subjaceat, qui de suis illis monachis, quos, et quot, et quandiu voluerit, habitare faciat. Horum omnium testes multi sunt, quorum aliqui huic notitiae ad testimonium, si necesse fuerit, subscripti sunt. Ivo de Curbavilla. Letherius Bursardus, » etc. Quod autem Chuisuae prioratus fundatus fuerit Ivonis Curvaevillae domini aetate, patet ex confirmatione donationis ipsius monachis Majoris Monasterii per Gelduinum de Bretullio, et filium ejus Harduinum vicecomitem Carnotensem factae, qui anno Domini 1049 vivebant; ut ex Louveti historia Belvacensi lib. IV, c. 8, constat, qua et ipse Ivo, qui in tabulis concessionis ut testis nuncupatur.
 
 
-[0498B] {#pl.162.0498b}
+[498B] {#pl.162.498b}
 In viginti quinque annis, quibus in episcopatu moratus sum. Ergo viginti quinque annorum Ivonis sedes apud Carnutes fuit. Ergo cum e vivis exierit X Kal. Januar. 1115, anno 1090 sedem ejus incepisse necesse est. Quod ex instrumento quodam quod penes me habeo pro ecclesia S. Nicolai, quae in claustro aedis praecipuae Carnotensis sita est, liquet, in cujus data haec leguntur: « Facta est autem haec chartula anno ab Incarnatione Domini 1114, ordinationis vero domini Paschalis papae 16 atque ordinationis domini Ivonis Carnotensis episcopi 15, Regnante rege Galliae Ludovico regis Philippi filio. » Ex quo et ex his quae retulimus supra annotatione secunda, hanc epistolam, ante Paschae anni 1125 festum more Romano, et nostro jam vulgari supputando, scriptam fuisse planum est, quamvis Baronius eam anno 1114 missam num. 11 scribat, qui tamen excusari posset, si supputatione Gallica, qua annus a resurrectione Domini incipiebat, suos annos numeraret.
 
 ### AD EPIST. CCLXX.
 
 
-[0498C] {#pl.162.0498c}
+[498C] {#pl.162.498c}
 AD EPIST. CCLXX.
 Turgedo Abrincensi episcopo. Ex Order. Vit. lib. IV hist. suae, pag. 507. Turgisus suffectus est in episcopatu Abrincatensi Michaeli Joannis ad Rothomagensem cathedram evecti, successori, praesulatumque ferme 30 annis tenuit. Et lib. XII, pag. 889, ad annum 1129, indict. VII: « Eodem anno, inquit, Henricus rex (Anglorum I) Jofredo Andegavorum comiti Mathildem filiam suam dedit, quos Turgisus senex Abrincarum praesul pontificali benedictione conjunxit. » Unde epistolam hanc, non, ut scribit Baronius, anno 1094, num. 15, scriptam censeo, cum ex his quae retulimus, nondum esset Abrincensis pontifex. Si enim Abrincensem occupavit sedem ferme 30 annis, et vixit anno 1129, certe hanc ei ut episc. Abrincatensi scribi non potuisse 1194 verum est, sed tantum sequente, quo Ivo e vivis excessit.
 
 ### AD EPIST. CCLXXI.
 
 
-[0498D] {#pl.162.0498d}
+[498D] {#pl.162.498d}
 AD EPIST. CCLXXI.
 Conferenda haec epistola cum 265 et his quae ad illam diximus. Potuit vero scribi eodem anno quo praecedens.
 
@@ -1303,7 +1302,7 @@ Reginaldo D. G. Andegavensium episcopo. Dictus fuit de Meduana, sive de Martinia
 ### AD EPIST. CCLXXIII.
 
 
-[0499B] {#pl.162.0499b}
+[499B] {#pl.162.499b}
 AD EPIST. CCLXXIII.
 Pro Bajocensi episcopo. Ricardo Samsonis filio, qui Turoldo successit circa 1109 ex Order. Vital. lib. X, pag. 765 et episcopatum 26 annis tenuit. Obiit vero ex eodem Order. lib XIII, pag. 897, anno 1133, ipsa hebdomada Paschae.
 255
@@ -1313,14 +1312,14 @@ Nivernensem comitem. Guillelmum videlicet, qui a Theobaldo Carnotensi comite det
 ### AD EPIST. CCLXXVI.
 
 
-[0499D] {#pl.162.0499d}
+[499D] {#pl.162.499d}
 AD EPIST. CCLXXVI.
 Turstinum. Eboracensem Archiepiscopum. De quo ad Jureti notas haec quae sequuntur licebit addere: Ordericus Vital. lib. XII, pag. 857, de concilio Remis congregato anno 1119, mense Octobri scribens: « In ecclesia, inquit, metropolitana synodus celebrata est. Ibi papa XIV Kal. Novembris die Dominico missam cantavit, et Bajocensem Turstinum Eboracensibus archiepiscopum consecravit: privilegioque ne Cantuariensis metropolitae veluti magistro, sed quasi coepiscopo subjiceretur, donavit. » Prolixiori vero stylo Nicolaus Harspsfeldius controversiam quae inter Cantuariensem et Eboracensem archiepiscopos movebatur, aperit his verbis quae lucem huic epistolae aliquam conferre possunt. « Turstino episcopatum adepto, recruduit vetus illa inter eum et Rodulphum Cantuariensem disceptatio. In qua adeo pertinax fuit, ut a dignitate se potius maluerit abdicare, urgente rege, ut vel abdicaret se, vel Cantuariensi pareret quam Cantuariensi sedi subjici. Postea tamen canonici Eboracenses, nuntiis clam Romam missis, rerum veritate suppressa, graviter apud pontificem Pascalem, quasi Turstinus injuste a sede ejectus fuisset, conquesti, tantum effecere, ut scripserit ad regem ut in sede, sine Cantuariensis ecclesiae tamen praejudicio, cujus dignitatem imminuere nollet, reponerctur. Quod si controversia aliqua inter Cantuariensem et Eboracensem ecclesias superesset, de ea se cogniturum. Ita ille post biennium quam cum rege Northmanniam transmisit, in Angliam rediit. Indicitur deinde synodus Remis in Gallia. Per Northmanniam properat ad synodum Turstinus, ut sua ibi negotia expediret. Cumque venisset ad regem Rothomagi, graviter rex adversus eum indignatus est, quod absque sua notitia et voluntate Angliam reliquisset. Mandat deinde ne prius ad synodum iret quam certius aliquid de pontifice Romano (duo enim eam ad se sedem nefario schismate rapiebant) cognosceretur. Tota Gallia et Anglia Calixto (qui verus et genuinus pontifex erat), imperator et alii Gregorio cuidam adhaerescebant. Confluebant jam ad Calixtum Remensem synodum frequentes episcopi, ad quam quosdam e Northmannia Henricus amandavit. Adfuere etiam ex Anglia Guillelmus Exoniensis, Ranulphus Dunelmensis, Bernardus Menevensis, Urbanus Londinensis. Litteras rex ad Calixtum misit, quibus rogavit ne Guilielmi Cantuariensis (quem secum e Northmannia, propter aegritudinem retinuit) a synodo absentiam aegre ferret: sed ante omnia ne Turstinum, vel ipse consecraret, vel ab alio consecrari pateretur, nisi prius majorum suorum in praestanda Cantuariensi ecclesiae obedientia, vestigia sequeretur. Quam Turstinus conditionem si praecise non servaret, sciret Angliam et Northmanniam sibi deinceps ad reditum interclusam. A qua se sententia nulla deinceps ratione inflecti velle constanter affirmat, etsi sibi de regno periclitandum foret, et totius septennii anathema incurrendum. Respondit pontifex Sifredo monacho Cantuariensi, et regis nuntio (quem pontifex jamdiu noverat, et cum quo Sifredus familiariter olim versatus esset) et regis voluntatem, et Cantuariensis ecclesiae dignitatem magnae sibi esse curae. Post haec rogat regem Turstinus, ut liceret sibi cum bona illius gratia, ad synodum pergere. Et tandem licet aegre, nec prius quam ex fide regi data promitteret, quod nihil contra dignitatem Cantuariensis ecclesiae, et in illius praejudicium admitteret. At ille fidem datam mox fefellit, et rescidit, tantumque per eos qui apud pontificem gratiosi erant, perfecit, ut ab eo, licet Joanne Cantuariensi archidiacono palam renitente, et injuriam Cantuariensi ecclesiae fieri clamitante (cui pontifex regerebat, se quod ageret, salva tamen illius ecclesiae dignitate, et sine ulla ejus injuria acturum) initiaretur. Necdum episcopi Angliae ad synodum advenerant, citissime enim iter Turstinus expedivit, nihilque sibi reliquum ad summam 256 itineris, totiusque adeo negotii celeritatem reliquit. Alii itaque ex exteris episcopis, qui ad synodum convenerant, summo pontifici initianti Turstinum inserviebant. At Hubaldus Lugdunensis archiepiscopus, etsi rogatus a pontifice, propter singularem qua dictam ecclesiam prosequebatur reverentiam, adesse detrectavit. Haec cum ita ut gesta erant, certa rex auditione accepisset, omnibus suis ditionibus Turstino interdicit: neque a Calixto in colloquio illo, quod apud Gisortium cum eo habuit, licet multis ejus postulationibus (et inter alias quod sine regis consensu, idque in rebus solum tam arduis et difficilibus, ut commode per episcopos expediri nequirent, legatum suum in Angliam deinceps non mitteret) Calixtus assenserit, emolliri potuit, ut eum in gratiam reciperet. Verum enimvero eum Calixtus Cantuariensi postea archiepiscopo sacerdotali officio interdiceret, et regi ipsi anathema (nisi ad sedem restitueretur) denuntiaret, ne cum principibus et episcopis prius deliberata, eorum consilio, et suam cessit, et Turstinus Eboracum rediit, etc. Vitam ad Stephani regis tempora, et ad quintum quo regnavit annum prorogavit, etc., et ante obitum pastorali onere excusso, in quietem et solitudinem, ut imperturbatus Deo vacaret, se contulit, et monachum se apud Pontis-fracti coenobium Cluniacensium, professus est. » Ex quibus Turstino tantum electo, hanc missam Paschali PP. epist. 1115 colligo.
 
 ### AD EPIST. CCLXXVIII.
 
 
-[0501B] {#pl.162.0501b}
+[501B] {#pl.162.501b}
 AD EPIST. CCLXXVIII.
 Roberto Dei gratia Lincolniensi. Ordericus Vital. lib. X, p. 765, eum Robertum Bloiet vocat. « Robertus, inquit, cognomento Bloiet, qui senioris Guillelmi capellanus fuerat, eoque defuncto de portu Tolochae cum juniore Guillelmo mare transfretaverat, et epistolam regis de coronanda prole Lanfranco archiepiscopo detulerat, post mortem Remigii Lincolniensem episcopatum recepit, quem plusquam viginti annis tenuit. » Harpsfoldius undecimo saeculo pag. 258, in Lincolniensibus episcopis, ipsum regis Guillelmi Ruffi cancellarium, et ad triginta annos episcopali dignitate functum, apoplexiaque correptum anno 1123 e vivis abiisse, scribit. Quo vero anno praesens epistola in lucem prodierit non video, et in ms. meo deest.
 
@@ -1328,7 +1327,7 @@ Roberto Dei gratia Lincolniensi. Ordericus Vital. lib. X, p. 765, eum Robertum B
 AD EPIST. CCLXXX.
 
 
-[0501C] {#pl.162.0501c}
+[501C] {#pl.162.501c}
 Domini Nivelonis Petrofungensis. Ejus mentio fit in Cartulario S. Martini de Campis Parisiensis fol. 73 et 109, ubi dicitur Nivelo de Petrafonte Drogonis de Petrafonte pater.
 Suessionensis comes. Quis fuerit ille, prorsus ignoro, ni fuerit Agathae de Petrafonte conjux Cono Suessionensium comes post Ivonem Nigellensem absque liberis defunctum qui et ipse absque prole decessit.
 
@@ -1339,7 +1338,7 @@ Canonici S. Petri Belvacensis inferunt calumniam canonicis B. Quintini. Conquest
 ### AD EPIST. CCLXXXII.
 
 
-[0501D] {#pl.162.0501d}
+[501D] {#pl.162.501d}
 AD EPIST. CCLXXXII.
 Non est epistola, ut recte animadvertit Juretus, qui ideo inter epistolas haud recensere, imo potius expungere debebat; sed privilegium datum Xenodochio Castri-Dunensi, quod ibidem secundum ecclesiam B. Mariae Magdalenes situm est.
 
@@ -1350,13 +1349,13 @@ Minus recte inter epistolas Ivonis annumeratur, cum sit benedictionis coemeterii
 ### AD EPIST. CCLXXXIV.
 
 
-[0502C] {#pl.162.0502c}
+[502C] {#pl.162.502c}
 AD EPIST. CCLXXXIV.
 Instrumentum est concessionis Ecclesiae S. Petri Castridunensis monasterio Bonavallensi, non epistola.
 Confirmamus etiam eis capellam S. Innocentii, Pessima lectio, melior et rectior est S. Vincentii, cujus titulus Carnuti adhuc exstat, et ejus mentio habetur in Carta Bonaevallensis monasterii a Ludovico Crasso Francorum rege, data Parisiis anno 1122 regni sui 15. De Hugone enim Puteoli domino Carnotensi vicecomite loquens: « Dictus vicecomes, inquit, gratanter accipiens, et monachorum terram pro posse suo defensaturum in fide sua se promittens, ut mala quae eis fecerat indulgerent affectu propter donum illud quod per manum venerabilis Ivonis Carnotensis episcopi de capella S. Vincentii et domibus suis apud Carnutum Bonaevallensi coenobio jamdudum devote contulerat, » etc.
 
 
-[0502D] {#pl.162.0502d}
+[502D] {#pl.162.502d}
 Juxta portam cinerosam. In acto restaurationis S. Petri Carnotensis ab Agavone episcopo Carnotensi haec lego: « Reddimus eis itaque terram quamdam a suis antecessoribus priscis temporibus possessam, postea malo ordine subtractam, quatenus illam pleniter possideant, veluti illorum praedecessores eam tenuisse multorum testimonio comprobatur. Ipsa vero terra conjacet infra et extra muros Carnoti civitatis, juxta portam cinerosam. Terminatur vero uno latere, via quae est exitus civitatis: altero vero latere terminatur terra S. Petri Pictaviensis et S. Amani, » etc. Cinerosa autem porta illa dicebatur quod in supplicatione publica, quae feria quarta cinerum fieri consuevit, populus illac transiens cinere signaretur.
 
 ### AD EPIST. CCLXXXV.
@@ -1366,18 +1365,18 @@ Non est quoque haec epistola, sed potius carta donationis cellae seu prioratus S
 ### AD EPIST. CCLXXXVI.
 
 
-[0503A] {#pl.162.0503a}
+[503A] {#pl.162.503a}
 AD EPIST. CCLXXXVI.
 
 
-[0503B] {#pl.162.0503b}
+[503B] {#pl.162.503b}
 Inter epistolas Ivonis non est hic actus censendus. Est enim charta, seu instrumentum fundationis abbatiae S. Joannis de Valle in Carnutensi suburbio ab Ivone 1099 factae, ut supra epist. 91, diximus.
 Minoratus. Male, sed Junioratus, ut ad vitae Ivonis calcem. Hi autem erant beneficia, seu praestimonia, quae junioribus clericis in officii solatium dabantur. Capitularium lib. V, cap. 21, eorum fit mentio: « Quicunque ibidem dicitur, judex, aut soecularis, adversus presbyterum, aut diaconum, aut quemlibet de clero, aut de junioribus absque audientia episcopi, vel archidiaconi, vel archipresbyteri, injuriam inferre praesumpserit, anathema ab omnium Christianorum consortio habeatur. » Quod quidem capitulare ex Autissiodorensi prima synodo, can. 43. (immutatis tamen quibusdam verbis) desumptum est. Unde inter clericos annumerari ipsos videri potest. Quod autem eorum esset officium ex sequentibus patet nempe lectiones in ecclesia legere, et alia quae ad divinum cultum spectant, exsequi, Quare in concil. Turon. 2, can. 12 et 19, eorum cura archipresbyteris committitur: imo et paroecis, seu curionibus in concilio Vasensi 2, c. 1. ubi haec leguntur: « Hoc enim placuit ut omnes presbyteri, qui sunt in parochiis constituti, secundum consuetudinem quam per totam Italiam satis salubriter teneri cognovimus, juniores lectores quantoscunque sine uxore habuerint, secum in domo, ubi ipsi habitare videntur, recipiant, et eos quomodo boni patres spiritualiter nutrientes, psalmos parare, divinis lectionibus insistere, et in lege Domini erudire contendant: ut et sibi dignos successores provideant, et a Domino praemia aeterna recipiant. Cum vero ad aetatem perfectam pervenerint, si aliquis eorum pro carnis fragilitate uxorem habere voluerit, potestas ei ducendi conjugium non negetur. » Quibus conforme est concilii Matisconensis primi decretum can. 8, quod habetur 11, q. 1. Nullus clericus, et caput 3. Ut quisque extr. de vita et honest. cleric. (quod ex eodem vel altero Matisconensi concilio male citatur, cum in utroque desit.) In ultimo quippe illorum dicitur: « Ut quisque presbyter qui plebem 258 regit, clericum habeat qui secum cantet, et epistolam, et lectionem legat, et qui possit tenere scholas, et admonere suos parochianos, ut filios suos ad fidem discendam mittant ad ecclesiam, quos ipse cum omni castitate erudiat. » Quare ecclesiae dos ad minus debebat esse pro duobus, ex Glossa in cap. Cum sicut extr. de consecr. eccles. vel altar. Atque ita in pluribus ecclesiis assignabatur redditus pro junioribus clericis, videlicet in minoribus constitutis ordinibus, ut in ipsis commodius ministrare possent, et victum saltem et vestitum haberent; cum qui altari servit, de altari vivere debeat. Quidam vero familiae suae illa affectabant praestimonia, seu beneficia, sicut qui in collegiis pro bursariis seu collegiatis quos vocant suae familiae, aut certi redditus addicunt loco, quibus exteri excluduntur. Ex multis quae producere possem exemplis, haec tantum proferam. In Chartulario Majoris Monasterii de beneficiis in Vindocin. agro sitis, notitia 4, haec leguntur: « Pateat successoribus nostris, etc., post concordiam quam de Junioratu ecclesiae de Navolio cum Tedbaldo filio Leterii de Vindocino habuimus, Hamelinum de Langiacis eumdem nobis Junioratum calumniatum fuisse, dicendo: scilicet nos sine auctoramento suo hunc habere non posse, cum ecclesia illa de casamento suo esset. Tedbaldus etiam si quid in ea reclamare poterat, id ab eo in suum habere. Nostrae autem ad haec referebant litterae, ita nos quondam cum parentibus ejus de ecclesia illa, et de rebus ad eam pertinentibus concordasse, ut de stirpe eorum nemo postea, in rebus his omnibus, aut in ecclesia quidquam debeat reclamare. At cum ei litterarum non sufficeret narratio, sacramento per unum nostrum hominem probavimus, nihil ibi, aut de genere suo alicui contingere de rebus supra dictis, juxta concordiam scilicet quam de his quondam habueramus cum parentibus suis. Ita tandem calumniam dimisit apud Vindocinum, » etc. Quod repetitur etiam ibidem notitia 7 in chartulario quoque S. Petri in Valle Carnotensi, fol. 83, Albertus Hugonis S. Ecclesiae Carnotensis vicedomini filius, dat S. Petro, ac monachis sibi famulantibus, cum consensu fratris sui Guerici tunc Vicedomini Junioratum ecclesiae S. Leobini de Braico castro super flumen Osanna fundatae, pro animabus parentum suorum, Arrardo episcopo Carnoti sedente. At clarius Gregorius Turonensis lib. V, cap. 26, historiae suae id explicat, cum scribit. « Post haec Chilpericus rex de pauperibus et junioribus ecclesiae, vel basilicae, bannos jussit exigi, pro eo quod in exercitu non ambulassent. Non enim erat consuetudo, ut hi ullam exsolverent publicam functionem. Quia nomen illud junioratus antiquatum est, et in usu esse desiit, ne rei penitus aboleretur memoria, prolixior in eo exponendo fui. »
 
 ### AD EPIST. CCLXXXVII.
 
 
-[0504C] {#pl.162.0504c}
+[504C] {#pl.162.504c}
 AD EPIST. CCLXXXVII.
 Digna sane quae a curiosis legatur haec epistola, et a rationes sacramentorum nostrorum sciscitantibus, quamvis sola fides Christiano sufficiat, et quare, vel quomodo in ore fidelis male sonet, ut scribit Cyprianus.
 
@@ -1385,9 +1384,9 @@ Digna sane quae a curiosis legatur haec epistola, et a rationes sacramentorum no
 AD EPIST. CCLXXXIX
 
 
-[0504D] {#pl.162.0504d}
+[504D] {#pl.162.504d}
 Quae sequitur charta, non epistola est, sed instrumentum concessionis Ecclesiae de Hanchiis et capellae, seu capellaniae de Gidulphi ponte in eadem parochia et dioecesi Carnotensis abbati et monasterio Majoris Monasterii, seu eorum prioratui S. Thomae de Sparvone.
 
 
-[162] {#pl.162.162}
+[162] {#pl.162.162.2}
 Ita vocatur in Cartul. Colomb.

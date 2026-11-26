@@ -1,17 +1,17 @@
 ---
-id: pg.002.29
-sigla: pg.2.epistle-to-diognetus-anonymi-epistola-ad-diognetum
+id: pg.002.29.grc
+work: pg.002.29
 title: "Epistle to Diognetus (Anonymi Epistola ad Diognetum)"
-work: "Epistle to Diognetus (Anonymi Epistola ad Diognetum)"
 creator: "Anonymous"
 language: grc
 original-language: yes
-authority-type: patristic
-volume: "PG 2"
+authority-type: father
+edition: "PG 2"
 columns: "1159–1167"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Graeca (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pg/29.xml)"
 status: current
-anchors: "sigla.reference — {#pg.2.colN}"
+anchors: "migne-column — {#pg.2.colN}"
 ---
 
 # Epistle to Diognetus (Anonymi Epistola ad Diognetum)
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pg.2.colN}"
 **Author**: Anonymous  
 **Series**: PG 2  
 **Columns**: 1159–1167  
-
 [1159] {#pg.2.1159}
 
 

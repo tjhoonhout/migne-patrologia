@@ -1,17 +1,17 @@
 ---
-id: pl.105.5775
-sigla: pl.105.metrical-letter
+id: pl.105.5775.la
+work: pl.105.5775
 title: "Metrical Letter"
-work: "Metrical Letter"
 creator: "Hilderic"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 105"
+authority-type: father
+edition: "PL 105"
 columns: "105"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5775.xml)"
 status: current
-anchors: "sigla.reference — {#pl.105.colN}"
+anchors: "migne-column — {#pl.105.colN}"
 ---
 
 # Metrical Letter
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.105.colN}"
 **Author**: Hilderic  
 **Series**: PL 105  
 **Columns**: 105  
-
 [105] {#pl.105.105}
 Epistola metrica
 HILDERICI EPISTOLA METRICA.(Apud Muratori, Rer. Italic. Script., tom. II, part. II, p. 266.)

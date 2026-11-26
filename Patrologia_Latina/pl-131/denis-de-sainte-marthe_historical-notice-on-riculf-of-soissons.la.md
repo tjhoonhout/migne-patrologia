@@ -1,17 +1,17 @@
 ---
-id: pl.131.8167
-sigla: pl.131.historical-notice-on-riculf-of-soissons
+id: pl.131.8167.la
+work: pl.131.8167
 title: "Historical notice on Riculf of Soissons"
-work: "Historical notice on Riculf of Soissons"
 creator: "Denis de Sainte-Marthe"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 131"
+authority-type: father
+edition: "PL 131"
 columns: "131"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/8167.xml)"
 status: current
-anchors: "sigla.reference — {#pl.131.colN}"
+anchors: "migne-column — {#pl.131.colN}"
 ---
 
 # Historical notice on Riculf of Soissons
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.131.colN}"
 **Author**: Denis de Sainte-Marthe  
 **Series**: PL 131  
 **Columns**: 131  
-
 [131] {#pl.131.131}
 Notitia historica
 NOTITIA HISTORICA(Ex Gallia Christiana.)

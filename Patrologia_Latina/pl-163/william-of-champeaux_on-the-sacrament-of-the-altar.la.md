@@ -1,17 +1,17 @@
 ---
-id: pl.163.5431
-sigla: pl.163.on-the-sacrament-of-the-altar
+id: pl.163.5431.la
+work: pl.163.5431
 title: "On the Sacrament of the Altar"
-work: "On the Sacrament of the Altar"
 creator: "William of Champeaux"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 163"
+authority-type: father
+edition: "PL 163"
 columns: "163"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5431.xml)"
 status: current
-anchors: "sigla.reference — {#pl.163.colN}"
+anchors: "migne-column — {#pl.163.colN}"
 ---
 
 # On the Sacrament of the Altar
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.163.colN}"
 **Author**: William of Champeaux  
 **Series**: PL 163  
 **Columns**: 163  
-
 [163] {#pl.163.163}
 De sacramento altaris
 DE SACRAMENTO ALTARIS. (FRAGMENTUM.)(Edidit dom. MABILLON. in Actis SS. ord. S. Bened., tom. III, praef., p. LIII, ex codice Cheminionensi.)
@@ -30,5 +29,5 @@ De perceptione Eucharistiae diversi quidem usus sunt secundum aliquas causas, se
 Et post quosdam versus: Quod ergo dicitur utramque speciem opportere accipi, haeresis plane est. Quamvis enim utraque sacramenta ibi sint secundum fractionem, et odorem, et calorem, et saporem, tamen in utraque specie totus est Christus, qui post resurrectionem quidem ex toto est invisibilis, impassibilis, indivisibilis: ita ut nec sanguis sine carne, nec caro sine sanguine, nec utrumque sine anima humana, nec tota humana natura sine Verbo Dei sibi personaliter counito. Et ideo licet in alterutra specie totus sumatur; tamen pro causa praedicta sacramentum utriusque speciei ab Ecclesia immutabiliter retinetur. Sunt enim in Ecclesia sacramenta quae mutari licet: ut de aqua baptismi, de his speciebus, de oleo consecrationis 1 .
 
 
-[163] {#pl.163.163}
+[163] {#pl.163.163.2}
 Haec fusius retuli, tum quod ea non cuivis obvia esse possint, tum quod inde manifestum sit communionem sub utraque specie duravisse ad saeculum usque duodecimum. Siquidem Guillelmus de Campellis obiit anno centesimo vicesimo primo supra millesimum; quo etiam tempore panis intinctus vulgo communicantibus porrigebatur. [MABILL].

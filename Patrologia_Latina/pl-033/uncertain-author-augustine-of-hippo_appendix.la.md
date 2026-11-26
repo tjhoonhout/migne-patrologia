@@ -1,17 +1,17 @@
 ---
-id: pl.033.2094
-sigla: pl.33.appendix
+id: pl.033.2094.la
+work: pl.033.2094
 title: "Appendix"
-work: "Appendix"
 creator: "Uncertain author (Augustine of Hippo?)"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 33"
+authority-type: father
+edition: "PL 33"
 columns: "33"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2094.xml)"
 status: current
-anchors: "sigla.reference — {#pl.33.colN}"
+anchors: "migne-column — {#pl.33.colN}"
 ---
 
 # Appendix
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.33.colN}"
 **Author**: Uncertain author (Augustine of Hippo?)  
 **Series**: PL 33  
 **Columns**: 33  
-
 [33] {#pl.33.33}
 Appendix
 Appendix TOMI SECUNDI OPERUM SANCTI AUGUSTINI, COMPLECTENS ALIQUOT EPISTOLAS IPSIUS NOMINE OLIM FALSO PRAENOTATAS.
@@ -546,5 +545,5 @@ ADMONITIO.
 Exstat in pervetusto codice Ms. Abbatiae S. Petri Carnutensis Epistola S. Augustini ad sanctum Dei Bibianum Santonicae civitatis antistitem, sub hac salutatione, Domino vere sancto palmae triumphatione decorato et pontificali officio coronato Bibiano orthodoxo, Augustinus Dei servorum servus, in Domino salutem; incipiens hunc in modum: Litteras Apostolatus vestri charissimo filio nostro Trojano vestro diacono deferente, ad nos scripsisse comperi te; et dum sospitas vestra nobis fuisset certificata per paginam, etc; qua in epistola agitur de ritu divini officii in Hipponensi ecclesia per totius anni curriculum persolvendi. Verum eam epistolam vel ipsa inscriptione Augustino abjudicandam esse, nemo in Augustini lectione tantisper versatus non existimabit. Quocirca editionem nostram noluimus indigno fetu onerare.
 
 
-[33] {#pl.33.33}
+[33] {#pl.33.33.2}
 Alias 182. Alias 183. Alias 184. Alias 185. Alias 186. Alias 187. Alias 188. Alias 189. Alias 190. Alias 191. Aliquot Cdd., edatium. Saraca est pallii genus. Alias 192. Alias 193. Alias 194. Alias 195. Alias 196. Alias 197. Alias 142. Alius Cod., nisi aeque etiam malum. Alius Cod., amor. Alius Cod., aufugit. Alius Cod., sinu vacuo. Alius Cod., electionis. Alius Cod., voluntates. Alius Cod., pudens. Alius Cod., pulchram. Alias 178. Bad. Am. et Er., in commune. Edd. non habent, id est circa Christi personam; quae verba restituit Ms. Corb. Bad. Am. Er., nec tuas intentiones . . . palpare. Sic etiam Mss. Arnulf. et Corb.; qui duo codices prosequuntur sic: Nec alio quod a justitia longe est cohibere. Edd. hic et per totam Altercationem, Pascentius, vir clarissimus. At Mss. constanter habent, vir spectabilis. Mss. concessit. Ms. Corb. altera manu emendatus habet, fides utriusque. Mss., nostrae tenorem non dubito. Sic Mss. At Edd.: Qui a nullo est genitus; sed hoc est ingenitus quod genitus. Minus bene. Bad. Am. Er. et Ms. Corb., quod manet. Lov., unum esse. At aliae Edd. et Ms. Corb., unum est. Ms. Corb., vel filio. Alias, unius. Sic Mss. At editi, retinuit. Absit ut tanta Augustino imperitia fuisse credatur. Ms. Corb., humiliatur Deo. Bad. Am. Er., humiliat se Deo. Ms. Arnulf., Shroia armen. Corb. vero, Kuroia armes, habetque ascriptum in margine, Kuroi eleimen. Denique vetus cod. Ms. quem vidit Nicolaus Rigaltius, praefert Rhroti armes. Consule Glossarium vulgatum a C. du Fresne et D. du Cange, ubi is observat Stephano Stephanio in Notis ad Saxonem Grammaticum, pag. 219, videri legendum esse, Hething forbarme, lingua Gothica, quae hic barbara dicitur Hanc enim linguam capta Roma didicit, ut Erasmus in or libri ad hunc locum annotavit. Alius cod., clara est. Cedatur.

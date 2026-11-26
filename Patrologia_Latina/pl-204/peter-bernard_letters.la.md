@@ -1,17 +1,17 @@
 ---
-id: pl.204.7476
-sigla: pl.204.letters
+id: pl.204.7476.la
+work: pl.204.7476
 title: "Letters"
-work: "Letters"
 creator: "Peter Bernard"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 204"
+authority-type: father
+edition: "PL 204"
 columns: "204"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7476.xml)"
 status: current
-anchors: "sigla.reference — {#pl.204.colN}"
+anchors: "migne-column — {#pl.204.colN}"
 ---
 
 # Letters
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.204.colN}"
 **Author**: Peter Bernard  
 **Series**: PL 204  
 **Columns**: 204  
-
 [204] {#pl.204.204}
 Epistolae
 PETRI BERNARDI EPISTOLAE.(MARTEN., Thesaur. Anecdot., I, 454 et seqq.)
@@ -127,5 +126,5 @@ Longius progredi et diutius tecum versari duo mihi prohibent, silentium imponend
 Erat Jerosolymis probatica piscina, ubi, mota aqua, qui prius descendebat in eam, sanabatur. Sunt et Romae natatoria Siloe, quod interpretatur Missus, seu Apostolus, quoniam ibi apostolica sedes, quae peccatores excipit ad poenitentiam. Vade itaque ad haec natatoria Siloe; quod si Frederici Augusti armis interclusum est iter, descende in Jordanem poenitentiae; aquae enim sane meliores sunt Abana et Pharphar fluviis Damasci. Festina, ne tardaveris, periculum in mora, lavare septies. Hoc repurgato et reparato, miseras et miserabiles animae tuae ruinas septena hacce lotione, confessione, lacrymis, jejuniis, satisfactione, disciplina, peregrinatione ad loca sancta, et eleemosynis, peccata tua redime. Adhibe quam viduasti Ecclesiam, ut pro te oret. Nos quidem non cessamus orantes pro vobis nocte ac die, ut praeveniendo faciem ejus in confessione revertaris ad Dominum, si forte audias nos et saneris ab eo. Hac sine lotione obliviscere nostri; nihil tibi et nobis; qui aves coeli pascit, nos curabit. Epistolas tuas non exspectamus, sed nec expetimus; non amplius rescribas, quia nomen tuum deletum est de libro viventium, neque te faciem tuorum excommunicationis fulmine combustam videamus, ne maledicto participes effecti tecum separemur ab usu gratiae Dei, sine quo nihil possumus facere. Si vis nos invenire, revertere, revertere ad Patrem nostrum coelestem, in quo et per quem vivimus, movemur et sumus (Act. XVII, 28) , et dicito ei in spiritu humilitatis et in animo contrito: Ego qui inique egi, Pater, in coelum et in tuos, nihil amplius a te exspecto. Sic miserere animae tuae placens Deo: exspectat quidem, donec veniat immutatio tua, Grandimontensis populus gemens et quaerens a Deo qui dat escam omni carni, pro te panem gratiae in cinere et sacco factus obediens Deo. In nostro priore generali haec tibi loquor et exhortor in Christo Jesu Domino meo districto judice, qui, licet sint omnia oculis ejus nuda et aperta, accuratam operum nostrorum inquisitionem scrutaturum se dicit in lucernis Jerusalem, quanquam dilectam. Quid faciet eis quos reprobavit? Malos male perdet; verba sunt sancti Evangelii: Qui ex Deo est, verba Dei audit (Joan. VIII, 47) .
 
 
-[204] {#pl.204.204}
+[204] {#pl.204.204.2}
 Correctores in ordine Grandimontensi dicebantur superiores monasteriorum ad distinctionem prioris Grandimontensis, qui solus prior dicebatur postquam vero abbatis titulo insignitus est, non amplius correctores, sed priores appellati sunt. Is est Thomas, qui postea archiepiscopus Cantuariensis, et martyr exstitit. Ex hoc loco et altero epistolae ejusdem Petri Bernardi ad Henricum regem patet auctores reconciliationis sancti Thomae Cantuariensis archiepiscopi cum rege Anglorum, fuisse Petrum Bernardi Grandimontensem et Simonem Carthusiae Montis-Dei priores. Quod auctores hactenus latuit. Hinc colliges quantum possint homines mundo mortui et in claustri tumulo sepulti, id nimirum quod nec summi pontifices, nec reges potuere; et quam immerito a saecularibus inutiles homines dicantur viri religiosi

@@ -1,17 +1,17 @@
 ---
-id: pl.146.8327
-sigla: pl.146.letters-to-alexander-ii
+id: pl.146.8327.la
+work: pl.146.8327
 title: "Letters to Alexander II"
-work: "Letters to Alexander II"
 creator: "Sigefrid of Mainz"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 146"
+authority-type: father
+edition: "PL 146"
 columns: "146"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/8327.xml)"
 status: current
-anchors: "sigla.reference — {#pl.146.colN}"
+anchors: "migne-column — {#pl.146.colN}"
 ---
 
 # Letters to Alexander II
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.146.colN}"
 **Author**: Sigefrid of Mainz  
 **Series**: PL 146  
 **Columns**: 146  
-
 [146] {#pl.146.146}
 Epistolae ad Alexander II
 EPISTOLAE SIGEFRIDI EPISCOPI MOGUNTINI AD ALEXANDRUM II.(Apud LABBE, Concil. tom. IX, pag. 1199, 1206, 1234.)
@@ -91,5 +90,5 @@ Quia vero maxima quaeque ecclesiasticae disciplinae negotia ab ipso praesulum ve
 Qua de re quam graviter unanimitas fratrum sit concussa, quam atrociter audax facinorosorum hominum violentia ad sacri ordinis injuriam sit crecta, vestrae sanctitatis est prudentor perpendere, et hoc nefarium scelus canonice ulciscendo, ne de caetero tale quid praesumatur, posteris exemplum relinquere. Orat ergo sanctitatem vestram socialis fratrum nostrorum concordia, et hoc a vestri culminis patrocinio tota implorat Ecclesia, ut tanti sceleris auctores diligentissime perquiratis, inventos districtissime puniatis. Qui si forte dissimulando latent, gladio Spiritus sancti, velut putrida membra, de corpore Christi abscindatis, et ut omnes, etiam sacerdotes nostri, eos perpetuae maledictionis anathemate feriant, firmissime praecipiatis.
 
 
-[146] {#pl.146.146}
+[146] {#pl.146.146.2}
 Quid responsi dederit Alexander ex eventu et actis ipsis concilii Moguntini discimus, jussisse nimirum ut congregaretur synodus quae de Caroli causa judicium ferret.

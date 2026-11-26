@@ -1,17 +1,17 @@
 ---
-id: pl.171.1260
-sigla: pl.171.analytical-index
+id: pl.171.1260.la
+work: pl.171.1260
 title: "Analytical index"
-work: "Analytical index"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 171"
+authority-type: father
+edition: "PL 171"
 columns: "171–1818"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1260.xml)"
 status: current
-anchors: "sigla.reference — {#pl.171.colN}"
+anchors: "migne-column — {#pl.171.colN}"
 ---
 
 # Analytical index
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.171.colN}"
 **Author**: Uncertain author  
 **Series**: PL 171  
 **Columns**: 171–1818  
-
 [171] {#pl.171.171}
 Index analyticus
 INDEX ANALYTICUS IN OPERA VEN. HILDEBERTI ET MARBODI REDONENSIS Revocatur lector ad numeros crassiori charactere textui insertos.

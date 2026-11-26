@@ -1,17 +1,17 @@
 ---
-id: pl.174.6413
-sigla: pl.174.history-of-jerusalem
+id: pl.174.6413.la
+work: pl.174.6413
 title: "History of Jerusalem"
-work: "History of Jerusalem"
 creator: "Lisiard of Tours"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 174"
+authority-type: father
+edition: "PL 174"
 columns: "174–1634B"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6413.xml)"
 status: current
-anchors: "sigla.reference — {#pl.174.colN}"
+anchors: "migne-column — {#pl.174.colN}"
 ---
 
 # History of Jerusalem
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.174.colN}"
 **Author**: Lisiard of Tours  
 **Series**: PL 174  
 **Columns**: 174–1634B  
-
 [174] {#pl.174.174}
 Historia Hierosolymitana
 HISTORIA HIEROSOLYMITANA. (PRIMA PARS PERIIT.) INCIPIT PARS SECUNDA.(BONGARS., Gesta Dei per Francos, Hanoviae, 1611, fol. p. 594.)

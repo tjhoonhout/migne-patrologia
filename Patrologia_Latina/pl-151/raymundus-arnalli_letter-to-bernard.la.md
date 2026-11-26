@@ -1,17 +1,17 @@
 ---
-id: pl.151.7906
-sigla: pl.151.letter-to-bernard
+id: pl.151.7906.la
+work: pl.151.7906
 title: "Letter to Bernard"
-work: "Letter to Bernard"
 creator: "Raymundus Arnalli"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 151"
+authority-type: father
+edition: "PL 151"
 columns: "151"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7906.xml)"
 status: current
-anchors: "sigla.reference — {#pl.151.colN}"
+anchors: "migne-column — {#pl.151.colN}"
 ---
 
 # Letter to Bernard
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.151.colN}"
 **Author**: Raymundus Arnalli  
 **Series**: PL 151  
 **Columns**: 151  
-
 [151] {#pl.151.151}
 Epistola ad Bernardum
 EPISTOLA R. MONACHI S. VICTORIS AD B. ABBATEM SUUM Excusat se quod nondum redierit ex Italia, oratque ut studio legum operam dare sibi liceat (Dom MARTENE, Amplissima Collectio. I, 469.)
@@ -33,17 +32,17 @@ Le but principal que s' y propose Raymond est d' obtenir la permission d' étudi
 EPISTOLA R. MONACHI AD B. ABBATEM SUUM.
 
 
-[0641] {#pl.151.0641}
+[641] {#pl.151.641}
 B. 1 Suo reverentissimo domino summaeque laudis dignissimo monasterii Massiliensis divinae largitatis munificentia dispensatori quam optimo, R. ejusdem servus omnium licet sibi famulantium humillimus, non in dilectione tamen minimus, debitae servitutis obsequium.
 
 
-[0641A] {#pl.151.0641a}
+[641A] {#pl.151.641a}
 Evangelista testante, liquet ab angelis fuisse declaratum quod in terra pax hominibus bonae voluntatis. Et alibi scriptum est: Sufficit bona voluntas. Jure igitur, sicut voluntas aliquod perficiendi bonum, etsi proficere nequeat, sufficiens esse perhibeatur, eadem quoque mihi quam erga vos semper habui, sufficere procul dubio credatur. Nam postquam vestrae magnitudinis fama, quae jam diu meis intonuerant auribus, corporeis oculis videre promerui, vestrae dilectionis immensitati, prout multis scire licuit, meae parvitatis ingenium inseparabiliter adhibere studui, sed ut probatio dilectionis quae infra pectoris septa aestuando latitabat, operis exhibitione quandoque redoleret, admodum optare solebam. Nec ideo quia Deus plebem suam visitavit, quoniam vos ad optimam, quam elegit sibi Maria, partem sublimavit, et monasterium Massiliense jam rectoris indigentia penitus offuscatum vestrarum illustratione virtutum mirifice decoravit. Quantum constat me gaudere, si omnes artus in linguas verterentur, impossibile est cuiquam explicare.
 
 
-[0641B] {#pl.151.0641b}
+[641B] {#pl.151.641b}
 Si autem vestrae solitae bonitati placeat, attende: ubi vos ad praedictum, Deo ducente, gradum provectum fuisse comperi, uti vestris obtemperarem jussibus, cur venire distuli, causam tamen etsi non sufficientem reddere sum paratus. Noscat itaque vestra, desiderantissime Pater, clementia, me quondam praedicti coenobii fratrum accepta licentia, pro quodam nobis imminenti et intolerabili negotio satis, ut credo, jam vobis notificato, Romam ire coepisse, ac usque Papiam sine collega proprio nimia paupertate dimisisse, Romam cum extraneis profectum fuisse; sed quia divinae voluntati me coeptum iter complere non libuit, animal cujus vehiculo Romam usque tendere satagebam, in itinere prius infirmatum prorsus ibidem mihi defuit. Quapropter ulterius incedere quia non valerem, infectoque negotio statim redire vehementer erubescerem, prius quidem titubare coepi, postremo tamen litterarum studiis operam dare disposui, ibique paucis Dei gratia interpositis moris, hactenus animum exercendo moratus fui. Haec est igitur causa, dulcissime domine, cur postquam illud quod anima mea diu optaverat, evenisse concepi, ad vos festinare distuli. Imo magis ac magis, ut melius vobis amodo vita comite deservire valeam, studere proposui. Nunc autem quia per totam fere Italiam scholares et maxime Provinciales, nec non ipsius ordinis de quo sum, quia plures legibus catervatim studium adhibentes incessanter conspicio, et monasterium nostrum a clericis et a laicis sine intermissione placitando lacessiri, atque justarum possessionum detrimentum pati considero, aliquantulam hujusmodi scientiam habere desidero. Nam si quid in hoc opere, divina largiente gratia, praevalerem, nec saecularibus placitis inhiarem, sed solam nostri monasterii justitiam, quantum possem, adjuvarem. Si vestrae igitur, summe Pater, dignitati placeat ut in hoc opere studium pro posse meo exerceam, quaeso et suppliciter obsecro, quatenus super hoc negotio charitativam mihi licentiam impendatis, et Pisano priori vestris litteris, ut mihi subveniat, mandare disponatis. Si enim quod exspecto apud vestram misericordiam impetravero, Pisas ad exercendum ibi studium, si Deus concesserit, adiero. Interim autem usque ad festivitatem sancti Michaelis vestrae consolationis praeceptum exspectavero. Valete.
 
 
-[151] {#pl.151.151}
+[151] {#pl.151.151.2}
 Forte Bernardo, qui ab anno 1065 ad 1079 Massiliense S. Victoris monasterium rexit.

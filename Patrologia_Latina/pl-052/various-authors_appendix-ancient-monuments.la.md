@@ -1,17 +1,17 @@
 ---
-id: pl.052.2472
-sigla: pl.52.appendix-ancient-monuments
+id: pl.052.2472.la
+work: pl.052.2472
 title: "Appendix: Ancient Monuments"
-work: "Appendix: Ancient Monuments"
 creator: "Various authors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 52"
+authority-type: father
+edition: "PL 52"
 columns: "52–1136A"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2472.xml)"
 status: current
-anchors: "sigla.reference — {#pl.52.colN}"
+anchors: "migne-column — {#pl.52.colN}"
 ---
 
 # Appendix: Ancient Monuments
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.52.colN}"
 **Author**: Various authors  
 **Series**: PL 52  
 **Columns**: 52–1136A  
-
 [52] {#pl.52.52}
 Appendicula: Vetera monumenta
 APPENDICULA. VETERA MONUMENTA DUO CAPITULI AQUILEIENSIS, Alterum duodecimi, alterum saeculi decimi tertii, de quibus in dissertatione mentio est capite sexto, parte prima, pag. 116 ( Col. 979).

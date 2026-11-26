@@ -1,17 +1,17 @@
 ---
-id: pl.169.1366
-sigla: pl.169.index-of-things-and-words
+id: pl.169.1366.la
+work: pl.169.1366
 title: "Index of things and words"
-work: "Index of things and words"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 169"
+authority-type: father
+edition: "PL 169"
 columns: "169"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1366.xml)"
 status: current
-anchors: "sigla.reference — {#pl.169.colN}"
+anchors: "migne-column — {#pl.169.colN}"
 ---
 
 # Index of things and words
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.169.colN}"
 **Author**: Uncertain author  
 **Series**: PL 169  
 **Columns**: 169  
-
 [169] {#pl.169.169}
 Index rerum et verborum
 INDEX RERUM AC VERBORUM QUAE IN HOC TERTIO OPERUM RUPERTI VOLUMINE CONTINENTUR. Revocatur lector ad numeros crassiores textui insertos.
@@ -101,5 +100,5 @@ V Veritas, 227. Veritas non est tacenda, 248. Veritas Domini, 469, Veritas Scrip
 Z Veritas et mendacium differunt, et quid sunt, 519. Vestimenta Christi non erant vilia, 333. Vestimentum Christi varie accipitur in Scripturis, 494. Vexatio dat intellectum, 544. Viae Domini duae, 469. Via prudentiae lata iis, quibus Deus per Spiritum suum revelavit, 37. Via prudentiae set in verbo crucis, 37. Via difficilis ad regnum Dei, 138. Via ad Patrem Christus est, 295. Victimae carnales cur ad tempus concessae, 157. Victor passionum humanarum quis sit, 377. Victoria Verbi Dei quid sit, 516. Victoria Christi in disputatione, 245. Vigilandum est omnibus, 378. Vinea Sodomorum Judaei, 334. Vinea Domini filii Israel, 493. Vinea Domini domus Israel, 493. Vinea a vite dicitur, qui Christus est, 394. Vinum quod moerentibus dat Lamuel, est Spiritus sanctus, 20. Vino Spiritus sancti abutuntur haeretici, 20. Vinum consecratione fit sanguis, 197. Vinum, de quo Lamuel: « Noli regibus dare vinum, » etc., quale, 620. Viri illustres tempore solutae captivitatis, qui, 589. « Vir obediens loquitur victorias, » de Christo dictum est, 638. Virga Aaron, 120. Virga ferrea est animi rectitudo, 377. Virga ferrea est inflexibilis justitia, 493. Virga Maria, Christus flos, et cur de radice Jesse, non de radice David dictum sit, 624. Sicut virga Aaron, ita et virga Jesse superbi certaminis finem fecit, 628. « Egredietur virga de radice Jesse, » quomodo sit intelligendum, 623. Virginitas conjugio praefertur, 119. Virginitate non est superbiendum, 381. Virginitas prima gratia, 379. Virginitas carnis, 461. Virgo. Virgines sacrae non debent interesse nuptiis, 120. Virgo Maria praecipue intelligitur per mulierem, inter quam et serpentem inimicitias se positurum dixit Deus, 533. Beata Virgo Maria mulieris in utero habentis, parturientis, et ut pariat clamantis non minima pars fuit, 629. Virtus modica quae sit, 366. Virtutem habere modicam quid sit, 379. Dei virtus, 439. Visio Isaiae de seraphim ad Christum et apostolos referenda, 88. Visio illa ascensionis Dominicae gloriam repraesentat, 88. Visio Isaiae, 284. Visionum modi sunt tres, 360. Visitavit Dominus in virga, et verberibus peccata domus Israel, misericordiam vero suam non dispersit ab eo, 565. Vita activa ordine prima, dignitate secunda est, 50. Vita duplex, 270. Vita animae Deus, 271. Vita activa et contemplativa in dilectione, 305 Vita activa in circuitu, intus contemplativa, 390. Vitae aeternae gaudium ineffabile, 410. Vitis quid significet, 302. Vitulus Hieroboam caput fuit idololatriae, 561. Vituli facies mitis, regnum tamen ejus magis perniciosum, 562. Vocatio ovium ad apostolorum vocationem, 495. Oves nominatim vocare, 257. Voluntatem propriam facere quid sit, 202. Voluntates duae in Christo, 634. Vox Christi dulcis, vox turturis, vox pietatis, 85. Vox exsultationis praedicatio est Evangelii, 87. Spiritus sancti vox, id est Christus, 138. Vox aquarum, sacrae Scripturae, 362. Vox aquarum multarum, 362. Vox admirationis Dei, 391. Vox alarum exaltatio superbiae, 420. Vox in Rama audita est, quid sit, 542. Vulnera Christi quare in eo permanserunt, 342. Christi vulnera quinque sunt signacula justitiae, 638. Zachariae duo fuisse videntur, 403. Zacharias Joiadae filius quare occisus, 572. Zelus Domini pro Mose in Judaeos, postquam de spiritu ejus dedit septuaginta viris, 55. Zelus Phinee sacerdotis, 374. Zelus bonus et zelus malus, 537, 571. Zelus Domini quare in Elia exarserit propter Baal, amplius quam propter vitulos, 565. Zelus in Elia quantae dignitatis fuerit, 566. Zonae quinque in coelo ex motu solis distinctae 32
 
 
-[169] {#pl.169.169}
+[169] {#pl.169.169.2}
 In this index, Arabic numbers refer to column numbers printed in the text in bold type.

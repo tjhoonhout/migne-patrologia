@@ -1,17 +1,17 @@
 ---
-id: pl.180.1586
-sigla: pl.180.notice-on-ulger-of-angers
+id: pl.180.1586.la
+work: pl.180.1586
 title: "Notice on Ulger of Angers"
-work: "Notice on Ulger of Angers"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 180"
+authority-type: father
+edition: "PL 180"
 columns: "180"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1586.xml)"
 status: current
-anchors: "sigla.reference — {#pl.180.colN}"
+anchors: "migne-column — {#pl.180.colN}"
 ---
 
 # Notice on Ulger of Angers
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.180.colN}"
 **Author**: Uncertain author  
 **Series**: PL 180  
 **Columns**: 180  
-
 [180] {#pl.180.180}
 Notitia
 NOTITIA( Histoire littéraire de la France, t. XII, p. 302)
@@ -58,5 +57,5 @@ On ne dira qu' un mot de ses poésies. On a vu sur Marbode 16 les deux epitaphes
 Enfin Ulger, suivant le témoignage de Jean de Sarisberi, avait fait un ouvrage intitulé: Venalitium disciplinarum, qui n' est point venu jusqu' à nous 18 . C' est le seul écrit connu de sa façon, dont la perte semble sur l' étiquette mériter nos regrets.
 
 
-[180] {#pl.180.180}
+[180] {#pl.180.180.2}
 Gall. Chr. vet. t. II, p. 132; Liron. Singularités hist. t. I, p. 387. Hist. univ. And. t. I, p. 88; Liron. ibid. Egas. Bul., Hist. Univ. Paris., t. II, p. 216. Lobineau, Hist. de Bret., t. II, p. 279. Hist. lit., t. XI, p. 204-206. Gauffr. Vindoc. ep. l. III, ep. 12. Liron. Sing. hist. t. I, p. 392. Cosnier. Exord. Fontis-Ebr., p. 192. Bern. ep. 340. Duches. t. IV, p. 767. Hist. Univ. And. p. 121. Act. ep. Cenom., p. 345; Order. Vit. Hist. Eccl. p. 882; Bern. ep. 340. Singularités hist., t. I, p. 401 Hist. Univ. Andegav. p. 116. Hist. lit., t. IX, p. 36. Hist. lit. t. X, p. 438 (Patrologiae t. CLXXI) . Table Crit. 13. Sept. n. 3. Metalog. l. II, c. 19 (Patrologiae t. CXCIX) .

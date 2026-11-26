@@ -1,17 +1,17 @@
 ---
-id: pl.158.1099
-sigla: pl.158.funeral-elegy-epicedion
+id: pl.158.1099.la
+work: pl.158.1099
 title: "Funeral Elegy (Epicedion)"
-work: "Funeral Elegy (Epicedion)"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 158"
+authority-type: father
+edition: "PL 158"
 columns: "158"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1099.xml)"
 status: current
-anchors: "sigla.reference — {#pl.158.colN}"
+anchors: "migne-column — {#pl.158.colN}"
 ---
 
 # Funeral Elegy (Epicedion)
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.158.colN}"
 **Author**: Uncertain author  
 **Series**: PL 158  
 **Columns**: 158  
-
 [158] {#pl.158.158}
 Epicedion
 EPICEDION IN OBITUM EJUSDEM.

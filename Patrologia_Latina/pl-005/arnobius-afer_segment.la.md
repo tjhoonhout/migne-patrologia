@@ -1,17 +1,17 @@
 ---
-id: pl.005.552
-sigla: pl.5.segment
+id: pl.005.552.la
+work: pl.005.552
 title: "Segment"
-work: "Segment"
 creator: "Arnobius Afer"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 5"
+authority-type: father
+edition: "PL 5"
 columns: "5"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/552.xml)"
 status: current
-anchors: "sigla.reference — {#pl.5.colN}"
+anchors: "migne-column — {#pl.5.colN}"
 ---
 
 # Segment
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.5.colN}"
 **Author**: Arnobius Afer  
 **Series**: PL 5  
 **Columns**: 5  
-
 [5] {#pl.5.5}
 Segmentum
 SEGMENTUM. Quod codex ms. Regius Arnobianus, ex eoque romana editio adtextum habet ad initium capitis 41, libri VII, nostrae editionis post verba: Fastidium ne immoderatione pariatur.

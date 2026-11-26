@@ -1,17 +1,17 @@
 ---
-id: pl.011.6738
-sigla: pl.11.preface
+id: pl.011.6738.la
+work: pl.011.6738
 title: "Preface"
-work: "Preface"
 creator: "Marcellus Memorialis"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 11"
+authority-type: father
+edition: "PL 11"
 columns: "11"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6738.xml)"
 status: current
-anchors: "sigla.reference — {#pl.11.colN}"
+anchors: "migne-column — {#pl.11.colN}"
 ---
 
 # Preface
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.11.colN}"
 **Author**: Marcellus Memorialis  
 **Series**: PL 11  
 **Columns**: 11  
-
 [11] {#pl.11.11}
 Praefatio
 230 PRAEFATIO MARCELLI MEMORIALIS AD SEVERIANUM ET JULIANUM.
@@ -35,5 +34,5 @@ Amplector alacriter jussionem qua mihi amanter atque in Domino fiducialiter impe
 Explicit epistola capitulorum.
 
 
-[11] {#pl.11.11}
+[11] {#pl.11.11.2}
 Hic observa hanc praefationem esse tantum capitulorum Collationis Carthaginensis, quod opus est Marcellini Memorialis: nam quod spectat ad acta, ea non sunt breviarium ab hoc auctore confectum, ut viris alioquin doctissimis visum est, sed ipsamet acta Notariorum publicorum, ut legenti patet.

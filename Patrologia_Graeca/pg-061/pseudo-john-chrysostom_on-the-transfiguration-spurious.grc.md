@@ -1,17 +1,17 @@
 ---
-id: pg.061.3375
-sigla: pg.61.on-the-transfiguration-spurious
+id: pg.061.3375.grc
+work: pg.061.3375
 title: "On the Transfiguration (spurious)"
-work: "On the Transfiguration (spurious)"
 creator: "Pseudo-John Chrysostom"
 language: grc
 original-language: yes
-authority-type: patristic
-volume: "PG 61"
+authority-type: father
+edition: "PG 61"
 columns: "721–723"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Graeca (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pg/3375.xml)"
 status: current
-anchors: "sigla.reference — {#pg.61.colN}"
+anchors: "migne-column — {#pg.61.colN}"
 ---
 
 # On the Transfiguration (spurious)
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pg.61.colN}"
 **Author**: Pseudo-John Chrysostom  
 **Series**: PG 61  
 **Columns**: 721–723  
-
 [721] {#pg.61.721}
 
 ### Εἰς τὴν μεταμόρφωσιν [774].
@@ -27,4 +26,4 @@ anchors: "sigla.reference — {#pg.61.colN}"
 
 
 [723] {#pg.61.723}
-τούτοις ἀπόκειται τοῖς ἀγωνίσμασι τὰ προνόμια· ὧν ταῖς πρεσβείαις καὶ ἡμεῖς διαφυλαχθείημεν, καὶ ὁ  καλὸς οὗτος ποιμὴν εἰς πολλὰς δεκάδας ἡμῖν ἐνιαυτῶν χαρισθείη ἐν Χριστῷ, ᾧ ἡ δόξα εἰς τοὺς αἰῶνας. Ἀμήν.
+τούτοις ἀπόκειται τοῖς ἀγωνίσμασι τὰ προνόμια· ὧν ταῖς πρεσβείαις καὶ ἡμεῖς διαφυλαχθείημεν, καὶ ὁ καλὸς οὗτος ποιμὴν εἰς πολλὰς δεκάδας ἡμῖν ἐνιαυτῶν χαρισθείη ἐν Χριστῷ, ᾧ ἡ δόξα εἰς τοὺς αἰῶνας. Ἀμήν.

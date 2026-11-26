@@ -1,17 +1,17 @@
 ---
-id: pl.188.4659
-sigla: pl.188.notice-on-atto-of-pistoia
+id: pl.188.4659.la
+work: pl.188.4659
 title: "Notice on Atto of Pistoia"
-work: "Notice on Atto of Pistoia"
 creator: "Johann Albert Fabricius"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 188"
+authority-type: father
+edition: "PL 188"
 columns: "188"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4659.xml)"
 status: current
-anchors: "sigla.reference — {#pl.188.colN}"
+anchors: "migne-column — {#pl.188.colN}"
 ---
 
 # Notice on Atto of Pistoia
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.188.colN}"
 **Author**: Johann Albert Fabricius  
 **Series**: PL 188  
 **Columns**: 188  
-
 [188] {#pl.188.188}
 Notitia
 NOTITIA(FABRIC., Biblioth. med. et inf. Lat., I, 146)

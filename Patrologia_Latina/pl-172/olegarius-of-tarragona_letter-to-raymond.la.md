@@ -1,17 +1,17 @@
 ---
-id: pl.172.7202
-sigla: pl.172.letter-to-raymond
+id: pl.172.7202.la
+work: pl.172.7202
 title: "Letter to Raymond"
-work: "Letter to Raymond"
 creator: "Olegarius of Tarragona"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 172"
+authority-type: father
+edition: "PL 172"
 columns: "172–1360B"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7202.xml)"
 status: current
-anchors: "sigla.reference — {#pl.172.colN}"
+anchors: "migne-column — {#pl.172.colN}"
 ---
 
 # Letter to Raymond
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.172.colN}"
 **Author**: Olegarius of Tarragona  
 **Series**: PL 172  
 **Columns**: 172–1360B  
-
 [172] {#pl.172.172}
 Epistola ad Raymundum
 S. OLDEGARII EPISTOLA AD RAYMUNDUM EPISCOPUM AUSONENSEM, SUFFRAGANEUM SUUM. (Circa annum Christi 1125.) Respondet consultationi circa puerum ludentem, qui alium impedivit, ita ut caput ejus frangeretur, etc., an irregularis habendus sit. Cardinalis d' AGUIRRE, Concil. Hispan., III, 340.

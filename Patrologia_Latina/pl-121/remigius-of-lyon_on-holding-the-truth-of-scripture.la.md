@@ -1,17 +1,17 @@
 ---
-id: pl.121.7949
-sigla: pl.121.on-holding-the-truth-of-scripture
+id: pl.121.7949.la
+work: pl.121.7949
 title: "On Holding the Truth of Scripture"
-work: "On Holding the Truth of Scripture"
 creator: "Remigius of Lyon"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 121"
+authority-type: father
+edition: "PL 121"
 columns: "121"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7949.xml)"
 status: current
-anchors: "sigla.reference — {#pl.121.colN}"
+anchors: "migne-column — {#pl.121.colN}"
 ---
 
 # On Holding the Truth of Scripture
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.121.colN}"
 **Author**: Remigius of Lyon  
 **Series**: PL 121  
 **Columns**: 121  
-
 [121] {#pl.121.121}
 De veritate tenenda scripturae
 SANCTI REMIGII LUGDUNENSIS EPISCOPI SUB NOMINE ECCLESIAE LUGDUNENSIS LIBELLUS DE TENENDA IMMOBILITER SCRIPTURAE VERITATE ET SS. ORTHODOXORUM PATRUM AUCTORITATE FIDELITER SECTANDA.
@@ -490,5 +489,5 @@ Item beatus Augustinus in libro de Natura et gratia: [ « Ea, inquit, fides just
 Beatus antistes et martyr Cyprianus in libro de Laude martyrii et martyrum, ostendens a mundi initio praedestinatos qui Christi sanguine aspergerentur et mundarentur: [O beati, inquit, quos a primordio mundi Domini sanguis infecit, et quos merito splendor iste nivei amictus induerit et candor stolae ambientis ornarit.] Item in libro ad Demetrianum: [Hanc, inquit, gratiam Christus impertit, hoc munus misericordiae suae tribuit, subigendo mortem tropaeo crucis, redimendo credentem pretio sui sanguinis, reconciliando hominem Deo Patri, vivificando mortalem regeneratione coelesti; hunc, si fieri potest, sequamur omnes, hujus sacramento, et signo censeamur. Hic nobis viam vitae aperit; hic ad paradisum reduces facit; hic ad coelorum regna perducit. Cum ipso semper vivemus facti per ipsum filii Dei: cum ipso exsultabimus semper ipsius cruore reparati.] Amen.
 
 
-[121] {#pl.121.121}
+[121] {#pl.121.121.2}
 Adverte Julianum illum, contra quem tot libris disseruit Augustinus, accusasse Moysem quasi existimarit Deum non esse creatorem angelorum, quia scilicet creationis ipsorum non meminerat. Huic respondit Augustinus et postea D. Thomas quaest. 61, artic. I partis, creationem angelorum insinuatam fuisse nomine coeli aut etiam lucis. Quae tamen responsio multis non placet, quia in Scriptura nomine coeli et terrae intelligitur coelum istud sensibile; et nomine pariter lucis lumen illud visibile, ita ut ea expositio Lugdunensis Ecclesiae mystica potius sit quam litteralis. Hanc dicit nos per peccatum Adae amisisse. Sicut et Coelestinus papa, cap. 4 Apologiae pro Prospero et Hilario. Sed per eam intelligit sanctam cogitationem, pium consilium omnemque bonae et rectae voluntatis motum, quae ante peccatum per justitiam originalem inerant homini, non quidem tanquam naturae proprietates, sed solum ab instanti creationis ipsius naturae: quo sensu ab Ecclesia Lugdunensi dicitur naturalis possibilitatis. Vel dicito nomine naturalis illius possibilitatis significari justitiam ipsam originalem, quia omnes facultates naturales tam animi quam corporis in debito quodam officio continebat, et hominem in statu naturae integrae et per peccatum minime sauciae constituebat. Sub finem videtur admittere praedestinationem respectu peccatorum. Sed hoc vel intellige de peccatis subsequentibus, quae ut plurimum poenae sunt praecedentium; tunc enim non in ratione peccati, sed in ratione poenae decerni et praedestinari posse a Deo affirmat Ecclesia Lugdunensis: hoc enim modo aliquam aequitatis et justitiae vindicativae rationem participant. Verum quia nunquam ad quodlibet peccatum, sive praecedens sive subsequens, nos Deus praeordinat (sequeretur enim Deum esse saltem subsequentium peccatorum auctorem), ideo satius est respondere Ecclesiam Lugdunensem accipere hoc loco praedestinationem pro providentia tantumque velle Deum habere providentiam peccatorum, quia ut aliquid sub providentia cadat satis est si haec tria concurrant: 1o ut a Deo fuerit ex omni aeternitate praevisum; 2o ut absque Dei voluntate saltem permissiva non eveniat; 3o ut cum evenerit, ordinet illud Deus ad finem aliquem bonum. Cum ergo peccata sint praevisa et permissa a Deo atque etiam ordinata ad bonum finem, nimirum ut per illa declaret Deus suam justitiam dum in illa animadvertit, aut misericordiam, dum quaedam benigne relaxat: negari non potest quin peccata divinae providentiae subjaceant seu praedestinationi.--August. in Enchiridio, cap. 11, et lib. I de Civit., cap. 17, 18 et 23; Ambros. l. I de Officiis, cap. 14 et 16; Euseb. lib. VIII Praeparationis evangelicae, cap. 5; et D. Thomas, quaest. 22, I part., artic. 2, ad 2. Affirmat pariter Ecclesia sacrificium pro catechumenis et parvulis non baptizatis non esse offerendum. Cui suffragari videtur quod habet Aug. I de Origine animae, cap. 8: « Quis offerat sacrificium corporis Christi, nisi pro his qui sunt membra Christi; » quod refertur a D. Thoma, quaest. 79, artic. 7 ad 2. Verum certum est eos tantum agere de publica et solemni oblatione; nam privatim nihil obstat quominus pro iis sacrificium offeratur: excipe tamen parvulos absque baptismo mortuos; cum enim sint ex genere valde malorum propter peccatum originale, de quibus agit Augustinus in Enchiridio, cap. 109, pro his non est offerendum sacrificium, ne quidem secreto in mente sacerdotis. Adde etiam, ut optime docet Suarius, in art. 1, quaest. 83, III partis D. Thomae, non posse pro catechumenis aut parvulis nondum baptizatis offerri sacrificium, quasi fructum aliquem ex eo reportent tanquam ex opere operato; quia opus operatum sacrificii supponit personam suscepisse baptismum, qui est omnium tum sacramentorum, tum fructus ipsius sacrificii janua. Potest tamen pro illis in ratione impetrationis offerri, quia per illud possumus a Deo impetrare ut ad baptismum perveniant, non minus quam pro peccatoribus et infidelibus, ut a peccato et infidelitate recedant.

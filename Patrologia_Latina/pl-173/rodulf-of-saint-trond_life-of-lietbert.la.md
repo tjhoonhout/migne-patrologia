@@ -1,17 +1,17 @@
 ---
-id: pl.173.8037
-sigla: pl.173.life-of-lietbert
+id: pl.173.8037.la
+work: pl.173.8037
 title: "Life of Lietbert"
-work: "Life of Lietbert"
 creator: "Rodulf of Saint-Trond"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 173"
+authority-type: father
+edition: "PL 173"
 columns: "173"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/8037.xml)"
 status: current
-anchors: "sigla.reference — {#pl.173.colN}"
+anchors: "migne-column — {#pl.173.colN}"
 ---
 
 # Life of Lietbert
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.173.colN}"
 **Author**: Rodulf of Saint-Trond  
 **Series**: PL 173  
 **Columns**: 173  
-
 [173] {#pl.173.173}
 Vita Lietberti
 VITA LIETBERI EPISCOPI CAMERACENSIS.

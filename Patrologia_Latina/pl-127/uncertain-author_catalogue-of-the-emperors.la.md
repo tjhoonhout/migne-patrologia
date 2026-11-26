@@ -1,17 +1,17 @@
 ---
-id: pl.127.868
-sigla: pl.127.catalogue-of-the-emperors
+id: pl.127.868.la
+work: pl.127.868
 title: "Catalogue of the Emperors"
-work: "Catalogue of the Emperors"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 127"
+authority-type: father
+edition: "PL 127"
 columns: "127"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/868.xml)"
 status: current
-anchors: "sigla.reference — {#pl.127.colN}"
+anchors: "migne-column — {#pl.127.colN}"
 ---
 
 # Catalogue of the Emperors
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.127.colN}"
 **Author**: Uncertain author  
 **Series**: PL 127  
 **Columns**: 127  
-
 [127] {#pl.127.127}
 Catalogus imperatorum
 CATALOGUS IMPERATORUM. A JULIO CAESARE AD HENRICUM III. Ubi etiam legitur series regum Gothorum et Langobardorum, cum ducibus Spoletanis ac Beneventanis necnon pluribus comitibus Sabinensis tractus. (Ex Chronico Farfensi.)

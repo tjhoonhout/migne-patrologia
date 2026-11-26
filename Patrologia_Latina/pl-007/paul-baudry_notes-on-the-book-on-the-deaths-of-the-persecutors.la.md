@@ -1,122 +1,121 @@
 ---
-id: pl.007.2995
-sigla: pl.7.notes-on-the-book-on-the-deaths-of-the-persecutors
+id: pl.007.2995.la
+work: pl.007.2995
 title: "Notes on the Book on the Deaths of the Persecutors"
-work: "Notes on the Book on the Deaths of the Persecutors"
 creator: "Paul Baudry"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 7"
-columns: "7–0829D"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 7"
+columns: "7–829D"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2995.xml)"
 status: current
-anchors: "sigla.reference — {#pl.7.colN}"
+anchors: "migne-column — {#pl.7.colN}"
 ---
 
 # Notes on the Book on the Deaths of the Persecutors
 
 **Author**: Paul Baudry  
 **Series**: PL 7  
-**Columns**: 7–0829D  
-
+**Columns**: 7–829D  
 [7] {#pl.7.7}
 Notae in Librum de mortibus persecutorum
 PAULI BAUDRI NOTAE
 Lucii Caecilii. Paulo aliter ms. codex Colbertinus. Neque enim ille Caecilii per ae, quod Columbus perperam ponebat, sed Cecilii cum e simplici, ut monuit disertis verbis clarissimus Baluzius, oculatus testis. Atque ita nos in prima hujus editionis pagina, et ab hac deinceps in istis notis, partim curiosae cujusdam simplicitatis gratia, partim quo melius possint, qui volent, hoc opus Lactantio abjudicare; partim denique, quod Cecilii scriptura per e simplex, quam vetus membrana suggerit, haud ea sit forsan, ex qua Caecilii per diphtongum debeat cudi.
 
 
-[0593B] {#pl.7.0593b}
+[593B] {#pl.7.593b}
 Longino certe rhetor ille, qui primus περὶ ὕψους scripsit, vocatur perpetuo Κεκίλιος, non Καικίλιος; et singulis locis, quae plurima sunt, latinus illorum interpres, quem clarissimus Tanaquillus Faber, vir olim, si quisquam alius, emunctae naris, caeteris tralatoribus praeferebat, diligenter Cecilium sine diphthongo reddidit, non Caecilium per primam diphthongum. Et, quo magis urgeam, apud Dionem Cassium, lib. XLII, Κεκίλιος ὁ Μάρκος illi quoque praetori Romano nomen est, qui primus omnium τοῖς τοῦ Καίσαρος, ut loquitur, resistere ausus, non autem, Καικίλιος; quamquam ibi loci, semperque alibi, Καίσαρος scripserit a Romanorum Caesare, non Κέσαρος; itemque haud semelΑἰμίλιος, ab eorumdem Aemilio, non Ἐμίλιος, et Αἴλιος, ab eorumdem Aelio, non Ἔλιος. Imo, quod praecipuum, Ceciliam Prognen, Cecilium Dexterum, Cecilium Saturum, Cecilium Felicem, Quintum Cecilium, in ipsis Romanorum lapidibus sine diphthongo reperies apud Gruterum in inscriptionibus. Utcumque sit, neutrum scribendi modum anonymus editor Cantabrigiensis secutus est: sed utrumque in Caelii, aliquanto, opinor, confidentius mutavit: quod ideo dico, quia e duobus mss. codicibus, iisque non vulgaribus, qui Baluzio pridem laudati fuerant, patet haud insolens esse, ut Lactantius Caecilius vocetur, non Coelius.
 
 
-[0593C] {#pl.7.0593c}
+[593C] {#pl.7.593c}
 Firmiani Lactantii. Ita editio Latina Paris., Oxon. et Aboensis, cum una atque altera tralatione. Sed omnes tandem, ni paulo liberius et incautius, saltem ex meris conjecturis. In veteri enim codice, inquit Baluzius, ita simpliciter conceptus est titulus istius operis: Lucii Cecilii incipit liber ad Donatum confessorem de Mortibus Persecutorum. Quam Lectionem si in fronte hujus quoque paginae non vides, scito nos jam primogenitam, ut sic loquar, Baluzii editionem summa fide repraesentare, aut quam utique in iis tantum quae ipse mutasset, cupiebat a nobis interpolari. At nulla nobis, quod ad titulum, mutatio a viro docto missa. Et veterem illum Colbertinae schedae quod spectat, habuisti superius a nobis, ubi licuit, ne in malas oras prorsus ablegaretur. Vide nunc Columbum, col. 389, sed multo magis Baluzium, col. 300, qui varia doctissime de Lactantio ipso, de ejus patria et similibus tradit.
 
 
-[0593D] {#pl.7.0593d}
+[593D] {#pl.7.593d}
 Ad Donatum confessorem. De quo plura cap. hujus libri XVI, ed. Oxon et Cant. Recte. Sed plura adhuc cap. 35 et 52. Vide quoque supra Baluzium, col. 301, et Columb., col. 389. Imo faciunt hujus Donati ante et post redditam Ecclesiae pacem pietas, simulque Columbi ad istam tituli particulam observatio, ne hinc etiamnum discedamus. Nam, Hodie sane, quod Columbus monebat, Pontifici romano addicti, confessores vocant nullis quidem persecutionum turbinibus agitatos, prae reliquis tamen mortalibus, ut isti autumant, vitae sanctitate conspicuos. Sed, quod tacuit vir doctus, vexatos illos veteris aevi confessores ejusdem aetatis Ecclesia non minore sanctitate cum in acie, tum in pace, volebat esse praeditos; ipsisque ea de causa coronas, vel ex opere candidas, vel ex passione virtutisque consummatione purpureas obtinendas proponebat. Sciunt qui Cyprianum legerunt, quo respiciam; et verba ipsa beati martyris suo deinceps commodiore loco describentur. Interim, fuisse Donatum nostrum, dum in fide Christi viveret, unum e sanctioribus Ecclesiae confessoribus, clamant ipsummet Opusculi initium et finis. Principium enim est: Audivit Dominus orationes tuas, Donate charissime, quas in conspectu ejus per omnes horas tota die fundis: clausula vero ferme extrema, Tu praecipue, Donate charissime, qui a Deo mereris audiri, Dominum deprecare.
 
 
-[0594B] {#pl.7.0594b}
+[594B] {#pl.7.594b}
 De caetero, confessores, si Beckius ad Ecclesiae Germanicae martyrologium esset audiendus, fuere proprie per ea tempora Christiani, qui interrogati a judice, Christum confessi erant; neque tamen vel carceres, vel tormenta, nedum ipsum supplicium mortis senserant, a sola sua igitur Jesu Christi confessione confessores vocati. Sed haec nimis καθόλου dicta; adeoque falli primo de carceribus virum doctum, manifeste ostendit caput 35 istius operis, ubi noster: Tunc apertis carceribus, Donate charissime, cum caeteris confessoribus e custodia liberatus es, cum tibi carcer sex annis pro domicilio fuerit. En enim palam, si nullae aliunde suppeterent auctoritates, confessores nonnunquam in custodiam conjectos. Deinde vero de tormentis quoque errasse pari de causa Beckium, apparet rursus ex istis hujus auctoris verbis: Verum quid opus est illa narrare? praecipue tibi, Donate charissime, qui praeter caeteros tempestatem turbidae persecutionis expertus es . . . Novies enim tormentis cruciatibusque variis subjectus, novies adversarium gloriosa confessione vicisti . . . Nihil adversus te verbera, nihil ungulae, nihil ignis, nihil ferrum, nihil varia tormentorum genera valuerunt. Cave igitur confessorem vel confessores, quando in veterum libris nominantur, aliter accipias, quam variae rerum, temporum et personarum περιστάσεις requirunt. Maxime cum praeter tria priscorum confessorum genera, quae ex antedictis colligere facile est, primum nempe simpliciter interrogatorum, secundum conjectorum in carceres, tertium tormentis vexatorum, duos insuper eorumdem ordines Cyprianicae epistolae nobis commodum in memoriam revocent. Unum illorum quibus, quod in Christi confessione perstarent, exilii poena solemniter indicta et inflicta fuerit a judicibus; uti nuperrime in nostra patria tot fortissimis fratribus nostris, seu Verbi divini praeconibus 2 , sive aliis. Exulto laetus et gratulor, fortissimi ac beatissimi fratres, cognita fide ac virtute vestra, in quibus mater Ecclesia gloriatur, gloriata et nuper quidem, cum confessione perstante suscepta poena est, quae confessores Christi fecit extorres, Cypr., ep. 9. Alterum vero eorum, qui non a judicibus quidem, sed a Deo tentati et probati, hoc est, ad id per divinam providentiam adducti, ut privatim et coram Deo deliberandum haberent, suane desererent, an Dominum, Dominum sequi et sua relinquere malebant. Saeculo renuntiaveramus, cum baptizati sumus: sed nunc vere renuntiavimus saeculo, quando tentati et probati a Deo, nostra omnia relinquentes, Dominum secuti sumus, et fide ac timore ejus stamus et vivimus, Cypr., ep. 7, e secessu data, quem ipse sibi, quo se simili pacto persecutioni subduceret, elegerat.
 
 
-[0595A] {#pl.7.0595a}
+[595A] {#pl.7.595a}
 De mortibus persecutorum. En summo cunctarum editionum cum ms. codice consensu quale sit hujus libri argumentum. Nisi quod in Aboensi, p. 78, Columbus ita ad suas notas descendat: Incipiunt notae in L. Coel. Lact. Firm. librum de Persecutione, seu de Mortibus Persecutorum, respiciens nempe ad illa Hieronymi, Freculphi et aliorum loca, ubi scriptum esse a Lactantio, De Persecutione librum unum legimus; unde statim Columbus caeteraque doctorum turba colligere non dubitavit, hujus titulum etiam pridem fuisse simpliciter De Persecutione, nec posse igitur hoc quoque argumento opus ipsum alii cuiquam legitime tribui, quam Lactantio; sed infirmum satis praesidium. Non omnis liber De Persecutione continuo liber est De Mortibus Persecutorum. Ille, v. gr. Tertuliani, quem idem et in eodem opere Hieronymus tanquam De Persecutione inscriptum laudabat ne γρὺ quidem de Persecutorum Mortibus disserit, sed ex professo De Fuga in persecutione, qui et hodiernus libri titulus, et unicus. Quare, stricte loquendo, nil prohibeat, quominus Lactantii liber de Persecutione paulo post ab eodem Hieronymo commemoratus, vel De Fuga quoque in persecutione cum Tertulliano tractaverit; vel De Causis persecutionum, aut si quae alia hujus generis in mentem venire possunt: minime autem de illorum obitu, qui Ecclesiam christianam ad Constantinum usque fuerint persecuti. Absit nihilominus, ut ex istis conjecturis ullam velim egregie asserendam suscipere, nedum ut de singulis cogitem. Disputo tantum, non esse in Hieronymi et aliorum verbis, Habemus (Lactantii) De Persecutione librum unum, unde liquido eruditi ostendant quod volunt de genuino hujus libri auctore. Alias enim, sicut eum fuisse Lactantium haud inviti concedimus: ita pariter duplicem fuisse apud Veteres libelli titulum, non ausimus negare. Unum scilicet, De Mortibus Persecutorum, quoniam qua ratione plerique ex primaevae Ecclesiae persecutoribus vitam finierint, tetigit. Alterum vero, De Persecutione, ob persecutionem illam, ut ita dicam κατ ἐξοχὴν, seu decennalem, de qua prae caeteris omnibus disserere studuit, quamque adeo a capite 20 usque ad 52, seu ultimum, narratam videre est; quin et postremo illo capite perstrictam his verbis: Victoriam Domini cum laudibus frequentemus, diurnis nocturnisque precibus celebremus, ut pacem post annos decem plebi suae datam confirmet in saeculum. Vel potius, De Persecutione, id est, de variis persecutionibus in priores Christianos usque ad auctoris tempora exortis: eo modo, quo de Consolatione apud Senecam plus semel, simili loco, pariterque de Consolatione philosophiae apud Severinum Boetium, et de Fuga in persecutione apud Tertullianum, aptissime De consolationibus, et De fuga in persecutionibus, exponi queunt.
 
 
-[0595D] {#pl.7.0595d}
+[595D] {#pl.7.595d}
 Quidquid sit, docent plurimis exemplis Baluzius, col. 301,, Cuperus, col. 471, et Columbus, col. 390 quam eleganter, et meliorum auctorum imitatione, noster in priore titulo posuerit De mortibus, numero multitudinis. Sed quod viri doctissimi observare, ni fallor, obliti sunt, dixere simili pacto Graeci εἴκοσι θανάτους, viginti mortes; θανάτους ἀλλοκότους, mortes absurdas; ἐν θανάτοις πολλάκις, in mortibus saepius: Hebraei autem ad verbum mortes aegrotationum, id est, aegerrimas. Plane ut alibi Graecos in contrariae significationis vocabulo βίους, Latinos vero vitas usurpasse certum est
 
 ### CAPUT PRIMUM.
 
 
-[0596A] {#pl.7.0596a}
+[596A] {#pl.7.596a}
 CAPUT PRIMUM.
 Audivit Dominus orationes tuas. Constans erat veterum Christianorum opinio, imo certissima persuasio, quidquid confessores et martyrii candidati a Deo petiissent, impetratum iri. Hinc noster extremo hoc libro, Tu praecipue, Donate charissime, qui a Deo mereris audiri. Ergo et Lapsi, aliique, iis deprecatoribus utebantur: qua de re inter epistolas Cypriani nonnullae extant notabiles, et in Historia Ecclesiastica complura occurrunt exempla. Quod ad phrasin, eodem modo incipit et Horatius ad Lycen: Audivere, Lyce, dii mea vota, dii Audivere, Lyce; estque ea inter animi exultantis characteres referenda, cujus gaudium plenissime exprimit. [TOLLIUS].-- Aud. Dom. orat. tuas. Loquendi genus haud dubie e medio petitum. Vel, si mavis, e tota veteri vulgata. Cur enim potius ex isto Machabaeorum commate, Exaudiat (Deus) orationes vestras, et reconcilietur vobis, quod Columbus suspicabatur, quam ex infinitis ejusmodi locutionibus, quibus sacri codices referti sunt? puta ex ista, Longe est Dominus ab impiis, et orationes justorum exaudiet, Prov. XV, 29. Imo, quam e Psalmo nominatim cv. comm. 44, ubi in fine, per omnia ferme uti hic, Audivit (Dominus) orationem eorum? Quod autem modo vir clarissimus de Lapsis ponebat, illos usos fuisse efficacissime confessoribus tanquam deprecatoribus apud Deum, et esse in eam rem notabiles aliquot epistolas inter Cyprianicas; favent ei admodum, non nego, vigesima secunda, decima tertia, et decima quarta editionis Pamelianae.
 
 
-[0596B] {#pl.7.0596b}
+[596B] {#pl.7.596b}
 Prima quidem, quoniam in ea confessor Lucianus de pace omnibus lapsis ex martyris Pauli praecepto data ad Celerinum scribens, Omnes, ait, quos Dominus in tanta tribulatione arcessire dignatus est, universi ex compacto universis pacem dimisimus.
 
 
-[0596C] {#pl.7.0596c}
+[596C] {#pl.7.596c}
 Altera autem, quoniam pariter in illa secundum meliores Cypriani editiones, Cyprianus ipse, post hunc titulum, Ad Clerum de lapsis et catechumenis, ne vacui communione exeant. Occurrendum puto, inquit, fratribus nostris, de lapsis loquens, ut qui libellos a martyribus acceperunt, et praerogativa eorum apud Deum adjuvari possunt . . . .
 Postrema vero, quatenus in ea quoque Cyprianus, quin et in totidem fere verba desinens, rescribensque ad Clerum de eis qui ad pacem festinabant, Quoniam significastis, ait, quosdam immoderatos esse, et communicationem accipiendam festinanter urgere, et desiderastis in hac re formam a me vobis dari, satis plene scripsisse me ad hanc rem proximis litteris ad vos factis credo; ut qui libellum a martyribus acceperunt, et auxilio eorum adjuvari apud Dominum in delictis suis possunt . . . . Sed ut brevis sim, videant tamen sedulo eruditi, astipulenturne reapse Tollio ultima duo Cypriani loca, an tantum in speciem. Multa enim sunt ob quae rectius, ni fallor, in utroque adjuvari poscunt legatur, quam adjuvari possunt, sicut paulo ante desiderastis dari, et infra, petierant dari, postulastis dari; quod mox patebit. Agit certe Cyprianus de quibusdam lapsis, qui non modo libellos a martyribus acceperant, sed immoderati erant, et communicationem festinanter urgebant, seu ad pacem festinabant, ut loquitur epistolae titulus; de quibusque adeo vix aliud quidquam statuendum videatur, quam quod suggerimus, hoc est, eos sibi epistolas a martyribus vel confessoribus post perfidiae suae facinora omni arte serius ocius comparasse, statimque flagitasse importune ab episcopis, aut aliis Ecclesiae et reconciliationis divinae ministris, ad quos illae dabantur epistolae, ut auxilio martyrum confessorumve, qui eas scripserant, juvarentur apud Dominum in delictis suis; id est, ut sibi eorum precibus abnegatio sua condonaretur, et ad sanctam simul eucharistiam fideliumque pacem admitterentur, venturi etiam cum ea pace suo tempore ad Dominum. Hoc ergo primum omnium dispiciat erudita doctorum cohors.
 
 
-[0597A] {#pl.7.0597a}
+[597A] {#pl.7.597a}
 Deinde vero, si nostras forte minus probaverit emendationes, caveant nihilo secius quibus Cypriani lectio non multum familiaris est, ne Tollii verba simpliciter intelligant ut sonant; hoc est, quasi lapsi quidem usi sint apud Deum confessoribus tanquam deprecatoribus, sed non pariter apud Ecclesiae praefectos. Nam lapsi ad confessores quoque recurrebant, ut apud hos juvarentur. Nec confessores Deum unice lapsorum causa deprecabantur, sed sacros etiam Ecclesiae et poenitentiaeπροεστῶτας. Hinc in Cypriani epistola ad martyres et confessores, qui lapsis petierant pacem dari (is enim titulus undecimae in editione Pameliana) Cum vos, inquit, ad me litteras direxeritis, quibus examinari desideria vestra, et quibusdam lapsis pacem dari postulastis. Et rursum in 13 quam modo, ut ad Clerum de lapsis et catechumenis, ne vacui communione exirent, conscriptam laudavimus, Quoniam, inquit, video facultatem veniendi ad vos nondum esse . . . occurrendum puto fratribus nostris . . . . ut manu eis in poenitentiam imposita, veniant ad Dominum cum pace, quam dari martyres litteris ad nos factis desideraverunt. Imo, memoratus supra Lucianus suam ad Celerinum epistolam claudens, Ideo, ait, frater, peto, ut sicut hic, cum Dominus coeperit ipsi Ecclesiae pacem dare, secundum praeceptum Pauli, et nostrum tractatum exposita causa apud episcopum, et facta exomologesi (Numeria et Candida), habeant pacem, nec tantum hae, sed et quas scis ad animum nostrum pertinere; non obscure orans, ut quam jam ipse pacem cum reliquo confessorum coetu Numeriae et Candidae dedisset, Celerinus ratam faceret; intercedentibus itaque quondam, quoties per tempus licebat, et ne in Ecclesiae jura viderentur ultro invadere, confessoribus apud episcopos, etiam cum pax lapsis a confessoribus fuerat dimissa; quod notandum.
 
 
-[0597B] {#pl.7.0597b}
+[597B] {#pl.7.597b}
 Donate charissime. Ita noster, quoties hunc Donatum compellat in hoc libro, quod quater facit. Confer cap. 16, 35 et 52. Nec obliviscere ita quoque compellari a Lactantio, capite 22 De Ira Dei, Donatum illum, cui id operis nuncupavit. Hoc enim Lactantium hujus auctorem esse, inter caetera suadere potest.
 
 
-[0597C] {#pl.7.0597c}
+[597C] {#pl.7.597c}
 Qui gloriosa confessione sempiternam sibi coronam pro fidei suae meritis quaesierunt. Huc pertinent ultima verba Lactantii Epitomes, ut possit Deo judice pro virtutis suae meritis, vel coronam fidei, vel praemium immortalitatis adipisci. [GALE].
 Gloriosa confessione. Non modo vera ad confessores gloria ex illa animi fortitudine, qua intentata labefactandae constantiae suae tormenta contemnebant, redibat: sed et inanis ac humana a nonnullis captabatur, quae in Proteo salse a Luciano deridetur. Eadem voce utitur noster capite 16: Novies adversarium gloriosa confessione vicisti. Opponitur autem gloriosa confessio illi, quae magno animi impetu et ardore, sed inconsulto ac temerario suscepta, postea in tormentis deficiebat. Unde lapsorum triste in Ecclesia prisca nomen, nec Origenis ignobile exemplum est. Sed et ideo gloriosa dicta videri possit, quod eaΘεὸς ἐδοξάζετο, uti est apud S. Joannem, Evang. cap. XXI, 19. [TOLLIUS].
 
 
-[0597D] {#pl.7.0597d}
+[597D] {#pl.7.597d}
 Firmat sane ultimam expositionem Tertullianica ista interrogatio: Quomodo martyria fieri possent in gloriam Domini, si tributo licentiam sectae compensaremus? Ne et hanc quoque novae prophetiae hortationem ex eodem Tertulliano adducam: Nolite in lectulis, nec in aborsibus, et febribus mollibus, optare exire, sed in martyriis, uti glorificetur qui est passus pro vobis. Sed, ut quod res est dicam, vereor valde ut Cecilii locutio, qui sempiternam sibi coronam quaesierunt, significet confessionem Deo gloriosam, ac non potius, ipsismet confessoribus. Mihi saltem posterior sensus magis probatur. Atque ita, meo iterum judicio, noster infra, cap. 16, quin et Sulpicius Severus lib. II Hist. Sacrae his verbis: Qua tempestate omnis fere sacro martyrum cruore orbis infectus est: quippe certatim gloriosa in certamina ruebatur, multoque avidius tum martyria gloriosis mortibus quaerebantur, quam nunc episcopatus pravis ambitionibus appetuntur. Quod et ideo exemplum prae sexcentis aliis afferre visum est, quia tempestas qua, secundum Sulpicium Severum, certatim in gloriosa certamina ruebatur, et martyria gloriosis mortibus quaerebantur, ea ipsa est de qua hic, Audivit Dominus orationes tuas, Donate charissime, caeterorumque fratrum nostrorum qui gloriosa confessione, et quae deinceps: cum ista vere ad decennalem Diocletiani persecutionem recens finitam pertineant, et ante allata Sulpitii verba, proxime apud auctorem legatur: Post (Valerianum) interjectis annis fere quinquaginta, Diocletiano et Maximiano imperantibus, acerbissima persecutio exorta, quae per 10 continuos annos plebem Dei depopulata est; ut sint palam ejusdem temporis simulque significationis, Cecilio nostro ac Sulpitio Severo, gloriosa confessio, gloriosae mortes, gloriosa certamina, de quibus hic, aut ille, suis locis.
 
 
-[0598B] {#pl.7.0598b}
+[598B] {#pl.7.598b}
 Pro fidei suae meritis. Columbus, col. 390, omnem plane meriti rationem conatur ab hujus loci sententia removere. Quam recte autem, discutiemus, Deo dante, alibi, et fuse; quandoquidem ad aliquot Veterum doctrinam de bonorum operum mercede et meritis bona fide intelligendam, verba haec, cum caeteris qui bus cum cohaerent, vere insignia sunt.
 Quaesierunt. Ed. Oxon. et Cant. quaesiverunt. Sed non opus fuit mutatione. Manuscripti codicis scriptura ipsa quoque recta est. Lactantius de Vita Beata, cap. 14: Non immortalitatem sibi, sed mortem peccatis ac libidinibus quaesierunt; et similiter quaesieris, quaesierat, quaesisse, apud idoneos auctores occurrunt, et noster infra, denuo cum ipsis quaesisset. Quoad sensum, Reverendi episcopi, Sarisheriensis versio est, who have acquired to themselves, ad verbum, qui sibi acquisiverunt. Optime. Non enim Cecilius, qui . . . sibi . . . quaerunt, tempore praesenti, ut de confessoribus adhuc quaerentibus in mentem nobis venire oporteat: sed, qui . . . sibi . . . quaesierunt, tempore praeterito, ut de iis solum deceat cogitare, qui olim quaesiverant, nec amplius quaerebant; hoc est, qui jam quod quaesierant, acquisiverant, quoad jus saltem. Et non esse praeter hujus auctoris morem, quaerendi verbum in acquirendi significatione adhibere, testatur caput 18, ubi de Diocletiano: Ille vero aiebat ei indecens (fore) si post tantam sublimis fastigii claritatem in humilis vitae tenebras decidisset, et minus tutum, quod in tam longo imperio multorum sibi odia quaesisset. Manifeste, pro acquisivisset, uti suo loco confirmabimus.
 
 
-[0598C] {#pl.7.0598c}
+[598C] {#pl.7.598c}
 Addetur. Legendum forte, arcetur. Vide sub finem, Impetus diaboli a populo suo arceat. Eodem modo hic, arcetur adversarius; id est, diabolus. Ita Boherellus noster, vir nullo non praeclaro elogio dignus, omniumque adeo cum doctorum, tum bonorum, quibus notus est, deliciae.
 Additur his omnibus adversarius. Non potest hoc de paganis dici, quorum nulla facta mentio: verum ad orationes referendum est Donati et aliorum fratrum, quibus auditis additur a Deo adversarius, id est, diabolus divina gratia coercetur, et ipsorum precibus devictus. Malim tamen hic legere, Ecce deditur, vel traditur, his omnibus adversarius. [TOLLIUS].
 
 
-[0598D] {#pl.7.0598d}
+[598D] {#pl.7.598d}
 Ecce addetur his omnibus adversarius. Credam legendum, Ecce deturbatis his omnibus adversariis. [ALLIX].
 Ecce addetur. Corrigo, Excidetur, id est, destruetur. Ea voce sic alibi utitur Lactantius. [GALE].
 Quod de paganis generatim observat vir doctus, nullam factam esse eorum mentionem in toto antecedente libri contextu, ita speciatim de Persecutoribus verum est, ut ne in libri quidem titulo, qualem apud Hieronymum reperiri putant, vel tantillum nominentur, quem supra nempe vidimus esse simpliciter, De Persecutione; quare nollem ad eos hoc loco respici ab eruditis. Agitur proculdubio de precibus Donati ejusque similium. Nec quidquam probabilius, quam hunc auctorem ab exauditis frequentissimis eorum orationibus semel exorsum, Audivit Dominus orationes tuas, etc., voluisse statim ostendere, quibus illae in rebus fuissent exauditae, Ecce his omnibus adversarius . . . Utinam solum exemplo aliquo Tolhus ostendisset,τὸ addi, seu addi adversarium, sumi posse pro coerceri et devinci! Nam quia nullum attulit, omnino non possumus, quin cum eo de ista interpretatione diffidamus.
 
 
-[0599A] {#pl.7.0599a}
+[599A] {#pl.7.599a}
 Addetur. Haec est ms. codicis lectio, quam secutae sunt editiones omnes Iatinae, excepta Aboensi, ubi, mutato seu de industria seu fortuitu tempore, additur, pro addetur, tam hic, quam in notis excusum reperimus. Sed utrumque haud dubie consulto factum. Nam Columbi explicatio congruit: Additur, inquit, id est, apponitur. Nec aliter modo Tollius et Boherellus, sua quisque ratione, per praesens, quamvis indicta quoque causa, legebant. Prior scilicet additur, vel deditur, vel traditur; posterior vero arcetur. Laudo, ipsasque etiam tralationes, quae per praeteritum converterunt. Nam cum libri initium sit, Audivit Dominus orationes tuas, eo ipso debuit multo potius afferri continenter ab auctore exemplum praesens vel praeteritum istius exauditionis, Ecce additur, aut aliquid tale, quam exemplum ejusdem rei futurum atque incertum, Ecce addetur. Et praeterea si ad ea quoque, quae proxime sequuntur, respicimus, proxime sequentia sunt, et Ecclesia rursum exurgit, non exurget; itemque, et majore gloria templum Dei fabricatur, non fabricabitur: quae ambo haud minori indicio sunt, adhibitum fuisse in principio periodi verbum quodpiam praesentis temporis, non futuri; praesentis igitur verbum libentissime praetulerimus. Tantum, dum his indubie de causis viri docti, quos honoris causa superius nominabam, supradictas correctiones velut vulgatae lectioni sufficiendas proponunt, aut sufficiunt, nos pro symbola nostra malumus legere abditur. Ecce abditur his omnibus adversarius; id est, ecce omnium illarum orationum efficacia diabolus, cui ex abysso contra Christianos prodire fuerat concessum, denuo in abyssi tenebras detruditur et abditur. Abdere, pro abscondere, retrudere, et abditus, pro absconditus, retrusus, Ciceroni, inter alios, quovis conjugationis et constructionis genere frequentissima sunt. Audisne haec, Amphiarae sub terram abdite? ait ille, v. gr. post Epigonem in Quaest. Tuscul. et orat. 2 in Verrem, Simulacra deorum jacent in tenebris, ab isto retrusa atque abdita, de Verre. Et, quod magis est, non solum ex Evangelio didicimus, rogatum quondam fuisse Dominum nostrum ab integra daemonum legione, ne in abyssum ire juberentur: sed Joannes sub finem Apocalypsis: Deinde, inquit, vidi angelum descendentem e coelo, habentem clavem abyssi, et catenam magnam in manu sua, qui apprehendit serpentem illum antiquum, qui est diabolus et satanas, et vinxit eum ad mille annos; conjecitque in abyssum, quam occlusit et obsignavit super eum, ut non seduceret amplius gentes, donec consummarentur anni illi mille, post quos oportet eum solvi ad exiguum tempus; qui ergo permittitur interdum terras et auras, carcere solutus, peragrare, interdum vero abditur denuo in abyssum invitus. Plane, ut apud Velleium Paterculum, lib. II: Neque hic prioribus in occultando felicior fuit; abditusque carceri, cum consciis facinoris mortem dignissimam vita sua obiit. Denique, potuisse hunc auctorem efficaciae orationum, de quibus loquitur, omnia ista tribuere: Ecce abditur his omnibus adversarius; et restituta per orbem tranquillitate, profligata nuper Ecclesia rursum exsurgit, et majore gloria templum Dei, quod ab impiis fuerat eversum, misericordia Domini fabricatur, ipse libri colophon probat, ubi non minori pompa, Tu praecipue, Donate charissime, qui a Deo mereris audiri, Dominum deprecare, ut misericordiam suam servet famulis suis propitius ac mitis, ut omnes insidias atque impetus diaboli a populo suo arceat, ut florescentes ecclesias perpetua quiete custodiat. Nec mirum, cum multo ante Jacobus viam praeivisset, testando, orationem fidei salvare infirmum, et Eliam, licet nostris affectibus similem, oratione oravisse, ut non plueret super terram, et non pluisse annos tres et menses sex; et rursum oravisse, et coelum dedisse pluviam.
 
 
-[0600A] {#pl.7.0600a}
+[600A] {#pl.7.600a}
 Adversarius. Quod contra Columbi sententiam adversarium hoc loco incunctanter de diabolo intelleximus, perpulere nos haud solum doctissimorum virorum exempla eodem modo accipientium, sed praecipue gravissimarum rationum momenta, quae in eam rem ex hujus scriptoris stylo suppetunt. Prima nempe e cap. 16 desumpta, et allata jam a perillustri Cupero, col. 471. Altera autem, quod alibi de Christianorum persecutoribus Cecilius noster disserens, illos quidem adversarios Dei numero multitudinis vocaverit, et Maximinum Dazam, cap. 43, unum de adversariis Dei: at nullum tandem uspiam humanum persecutorem vocaverit ἀπλῶς adversarium. Tertia denique, quod dum Columbus adversarium, non de ullo insigni fidelium persecutore intelligit, sed contra de aliquo singulari persecutorum adversario eos coercente et puniente, reclament valide paucis post versibus haec verba: Excitavit Deus principes, qui tyrannorum nefaria et cruenta imperia resciderunt, cum ibi non principem hunc, aut illum, sed principes, plurativo numero, habeamus; itemque, quod nec capite 48 litterae de restituenda Ecclesia simpliciter inchoent: Cum feliciter ego Constantinus Augustus, et quae postea, sed e contrario: Cum feliciter tam ego Constantinus Augustus quam ego Licinius Augustus apud Mediolanum convenissemus, etc.: adeo ut manifesto nullus humanus et singularis persecutorum ultor per adversarium hoc loco sit intelligendus. Non, inquam, Constantinus, vel Licinius: sed, ut dictum est, magnus fidelium persecutor, diabolus; quod infra optime confirmat Cuperus.
 
 
-[0600B] {#pl.7.0600b}
+[600B] {#pl.7.600b}
 Per orbem. Mirum quantum inter se differre queant, accuratius pensitando, per orbem, quod hic habes, et per omnem terram, quod capite proximo in alio argumenti genere occurrit; itemque per omnes provincias et civitates, quae altera ejusdem capitis locutio, in eadem materia.
 
 
-[0600C] {#pl.7.0600c}
+[600C] {#pl.7.600c}
 Ibi enim, quoniam de Evangelio Christi per omnes provincias et civitates cum fidei obedientia spatio 25 annorum praedicati agitur, non modo nil vetat, sed e contrario, sicut suo loco patebit, locus ipse, et plurimae Patrum auctoritates commonent, posse et debere, verbi gratia, per omnem terram, omnem terram habitabilem seu habitatam late intelligi; hoc est, non solum quidquid intra imperii Romani fines continebatur, tum cum amplissimum erat et in culmine suo, ut ab Augusto ad Trajanum: sed, exempli causa, totam insuper Scythiam, Indiamque, quarum, citra omne dubium, neutra, ne quid aliud dicam, imperii pars erat, cum Nero imperare exorsus est.
 Sed hic, cum de amissae per orbem tranquillitatis restitutione sermo sit, nec ea tandem publicae tranquillitatis amissio aliunde originem duxerit, quam ex imperatorum decretis contra Christianos, neque jam eorum decretorum ulla vis fuerit extra imperii Romani limites, idcirco sane orbis vocabulo orbem mere Romanum, id est, legibus imperatoriis parentem, intelligere oportet, nequaquam vero cunctas illius portiones imperatoribus non subjectas. Et eo modo totum orbem videre licet a Julio Firmico ad orbem Romanum restringi his verbis supra quam dici potest notabilibus, Dominus et Augustus noster totius orbis imperator . . . . Constantinus scilicet Maximus, . . . . Romanum orbem salubri gubernationis moderamine sustentat. Ne et adjiciam haud aliud ad summum sonareπᾶσαν τὴν οἰκουμένην hoc Lucae loco (Luc., II, 1) ,Ἐξῆλθε δόγμα παρὰ Καίσαρος Αὐγούστου, ἀπογράφεσθαι πᾶσαν τὴν οἰκουμένην. Imo, sicut egregie haud ita pridem observatum est, nulla olim alia de causa conciliis oecumenicis id nominis indebatur, quam quia qui ad illa vocabantur et conveniebant, veniebant et cogebantur e singulis illis partibus generalioribus orbis habitabilis, quae imperatorum potestati et jurisdictioni suberant.
 
 
-[0601A] {#pl.7.0601a}
+[601A] {#pl.7.601a}
 Profligata nuper. Vide Columb., col. 391.
 Templum Dei. Illud templum Nicomediae erat. [MAUCROIX].--Nicomediae scilicet, quod a Diocletiano et Maximiano eversum fuit. Editio Oxon. Eaque totidem fere verba Baluzii in prima editione, quamvis ad alium locum.--Nicomediae scil. (ubi tunc agebat Lactantius), quod a Diocletiano, etc., uti modo. Editio Cant.--Aliter, nec immerito, accipiunt ampliss. Cuperus, col. 472, et Baluzius, col. 302.
 Fabricatur. Verbum huic scriptori familiare. Sic, cap. 3: Cum multa mirabilia opera fabricasset; et cap. 7: Quaecumque fabricandis operibus necessaria; et cap. 36: Ut Christiani neque fabricarent . . .
@@ -124,73 +123,73 @@ Principes. Constantinum et Licinium. [MAUCROIX], Recte.--Confer infra caput 48.
 Humano generi providerunt. Pertinere huc egregie nummos, quos de imperatorum providentia laudat doctissimus Cuperus, col. 472, nemo qui locum adibit, negaverit. Quod hic vero insuper, sive ex iisdem, sive ex aliis, humanum genus de imperio Romano interpretatur, firmat quidem valide quae nos paulo ante ad restitutam per orbem tranquillitatem observavimus. Sed male, puto, ad vastationem terrae et humani generis eversionem, de quibus in fine capitis 2 accommodarentur.
 
 
-[0601B] {#pl.7.0601b}
+[601B] {#pl.7.601b}
 Humano generi providerunt. Videretur excidisse copula que, nisi saepe ita noster loqueretur. [TOLLIUS].--Gaudere illum asyndetis constabit infra ex dicendis ad caput 38. Sed hic, ni fallor, ellipsis copulae paulo durior est.
 Placidus aer. Lucretius in primo: Placatumque nitet diffuso lumine coelum.[TOLLIUS] .
 Nunc placatus servorum suorum Deus . . . . Deesse videtur precibus, vel patientia, seu verbum aliquod consimile. Ed. Ox. et Cant. Confer Columb., col. 391, et Cup., col. 472.-- Nunc placatus servorum suorum. Deest forsan vox gemitibus. [COLOMESIUS].--Locus de quo, mea sententia, non unice dispiciendum, quid ei cum majore verisimilitudine desit et suppleri debeat; sed ante omnia, desit ne ei revera aliquid? an una potius littera redundet? Si enim ex fine vocis placatus litteram s, veluti ex sequente vocabulo servorum importune, ut saepe fit, prognatum extriveris, restabit integro sensu: Nunc placatu servorum suorum Deus jacentes et afflictos coelesti auxilio sublevavit; id est, nunc servorum suorum placatione Deus, et quae postea, quomodo apud Ciceronem: Quae tam subito facta deorum tanta placatio; nisi quod placatum noster, pro placatione adhibuerit. Sed ita infra tractatu, cap. 48, non tractatione. Et Tertullianus conculcatu pro conculcatione usus est his verbis: Tunc erit Hierusalem conculcatui nationibus. Et apud meliores scriptores ejulatus et ejulatio, significatus et significatio, consolatus et consolatio, explicatus et explicatio, ne plura congeram, promiscua sunt: Quare possit forsitan hic locus meliori jure censeri inter redundantes, quam inter mutilos. Nil tamen affirmo.
 
 
-[0601D] {#pl.7.0601d}
+[601D] {#pl.7.601d}
 Addo tantum, si defectivis potius videbitur annumerandus, forte etiam deesse potius causa, vel gratia, quam precibus, vel gemitibus, aut aliquid tale, ut sensus sit: Nunc placatus servorum suorum gratia Deus. Nimirum, quod simillima ratione libro II Machabaeorum: Et meminerit (Deus) testamenti sui, quod locutus est ad Abraham, et Isaac, et Jacob servorum suorum fidelium, positum fuerit evidenter, pro et meminerit testamenti sui quod locutus est ad Abraham, et Isaac, et Jacob, servorum suorum fidelium gratia; uti et in Graecis, πρὸς Ἀβραὰμ, καὶ Ἰσαὰκ, καὶ Ἰακὼβ τῶν δούλων αὐτοῦ τῶν πιστῶν, pro, πρὸς Ἀβραὰμ, καὶ Ἰσαὰκ, καὶ Ἰακὼβ, τῶν δούλων αὐτοῦ τῶν πιστῶν χάριν. Neque aliud, opinor, volebat Columbus, cum ad nostri Cecilii locum his verbis exorsus: Excidisse videtur vox PRECIBUS, aut alia similis; quam si restituas, plenior sermo erit, multoque concinnior, paulo post breviter annotabat: Nonnihil dubitationis tamen injicit II Macchab. I, 2. Utcumque sit, habes quoque certo certius eadem ellipsi apud Tertullianum, libro de Fuga in persecutione: Qui mei confusus fuerit, pro: Qui mei causa confusus fuerit; moxque itidem: Et ego confundar ejus coram patre, pro: Et ego confundar ejus causa, coram patre meo: unde statim pleniore oratione exclamans: Felices, ait, qui persecutionem passi fuerint causa nominis mei. Adde ex Latinis auctoribus Horatium in de Arte poetica canentem: Serpit humi tutus nimium, timidusque procellae. Id est, inquiunt docti, timidus causa procellae; ex Graecis vero, Homerum de Junone narrantem, II. ά, v. 56: Κήδετο γὰρ Δαναῶν, ὅτι ῥα θνήσκοντας ὁρᾶτο, ad verbum: Sollicita enim erat Danaorum, quandoquidem eos morientes videbat; pro: Sollicita enim erat Danaorum gratia. Quid? quod recta et plana ratiocinandi methodus videtur omnino exigere, ut in difficillimo isto Pauli loco ad Galatas: Φοβοῦμαι ὑμᾶς, μήπως εἰκῆ κεκοπίακα εἰς ὑμᾶς. Γίνεσθε ὡς ἐγὼ, ὅτι κἀγὼ ὡς ὑμεῖς, ἀδελφοὶ, δέομαι ὑμῶν, Apostolus simili ellipsis genere δέομαι ὑμῶν scripserit, pro, δέομαι ὑμῶν ἕνεκα, seu χάριν; hoc sensu: « Omnino, fratres, propter vestras illas legis ceremonialis observationes ego vos mihi metuo: ne scilicet inveniar tandem frustra laborasse apud vos, seu erga vos. Estote vero sicut ego. Id ipsum, inquam, vos quoque mihi timete; quia ego ipse qui mea causa vereor, ne incassum apud vos evangelizaverim, illud etiam vobis, tanquam vos ipsi, metuo, non mea proinde causa tantummodo sollicitus, sed vestra quoque. Par pari igitur referte; et ne mei apostolatus mercedem quoad vos amittam, mea causa veremini » . Scio δεῖσθαι Graecis longe frequentius esse orare, quam vereri, sed apud Plutarchum utique non semel pro vereri reperitur; puta in hoc Apophthegmate, δεῖσθαι περὶ βίου, οὐ φοβεῖσθαι, De vita vereri, non metuere. Imo, quod magis ad rem, Hesychius aperte in vocibus δεῖσθαι etφοβεῖσθαι non distinxit inter δεῖσθαι, et ἕνεκα, sed ea, ut nunc nobis Paulus, pro iisdem habuit. Confer denique tot illa novi Foederis loca, ubi ἕνεκα vel χάριν, relicta sunt subaudienda, quae et quotidie supplentur ab interpretibus; exempli causa, Matth. XI, 1:Μετέβη τοῦ διδάσκειν, Digressus est docendi gratia; Luc. XXIV, 29, Ε ἰσῆλθε τοῦ μεῖναι σὺν αὐτοῖς, Intravit manendi causa cum eis; et sic de reliquis, quae infinita sunt.
 
 
-[0602C] {#pl.7.0602c}
+[602C] {#pl.7.602c}
 Qui adversati erant Deo jacent. Ita editores omnes post Baluzium, cum non levi, uti mox patebit, securitate.-- Adversati. Lege, insultati. Isaacus Vossius, ad marginem sui exemplaris. Quia nempe a Baluzio didicerat, antiquam lectionem esse illustrati; quodque eam quidem cum viro clarissimo mendosam existimans, aliter utique mutandam censeret, quam cum eodem in adversati. Recte sane. Nam etsi suam Baluzius emendationem certam nuncupaverit, liquet tamen, Vossii conjecturam multo magis ad priscum codicem accedere, quam Baluzianam, quae sic incerta evadere incipit.-- Qui adv. erant Deo jacent. Haec est editoris clarissimi conjectura. In ms. fuit, Qui illustrati erant Deo jacent. Propius aberit a vestigiis veteris codicis, si scribatur, Qui insultaverant Deo jacent. Dicuntur aliis insultare, qui eos omni afficiunt contumelia, et habent indignissime. Caesar apud Suetonium, cum gementibus adversariis adeptus esset quae concupiisset, dixit, ex eo insultaturum omnium capitibus. Nicolaus Heinsius ὁ μακαρίτης conjiciebat, Qui illusitaverant Deo, jacent. [GRAEVIUS].--Plurima profecto veterum loca celeberrimi et eruditissimi collegae suspicionem confirmant. Minucius Felix, Hoc insultare et illudere est, victis religionibus servire. Claudianus, insultant omnes profugo . . . Et similia insuper non pauca apud Vulgatum interpretem reperias. Sed quid, si nihilominus ad simplicem aliquot syllabarum trans positionem recurramus? ut, pro Qui illustrati erant Deo jacent, legatur, qui illuserant Deo, strati jacent. Certe sensus erit planissimus; et legendum esse alibi non dissimili methodo coepit, pro capite, itemque cogitationis, pro contagionis, vir ipse magnus, quem modo laudabam, admonebit infra cum Heinsio, vel pro Heinsio, ad cap. 27 et 29, quae vide sis. Addo, ne forsan, ut olim non nemini, sic tibi quoque nostra lectio ideo minus arrideat, quod aliquanto caeteris quae subsequuntur locutionibus debilior sit, posse facile in tota periodo geminam quamdam gradationem, tam quoad noxas persecutorum, quam quoad eorumdem poenas, isto pacto agnosci: Qui ILLUSERANT Deo . . . . strati JACENT. Qui templum sanctum EVERTERANT . . . . ruina majori CECIDERUNT. Qui justos EXCARNIFICAVERANT . . . . coelestibus PLAGIS et CRUCIATIBUS meritis nocentes animas profuderunt. Imo, facillime etiam fieri potest, ut initio periodi non alium magno illo et κατ ἐξοχὴν Dei nomine intellectum voluerit hic scriptor, quam Dominum nostrum Jesum Christum, de quo scilicet simillima prorsus ratione Tertullianus: Recita, inquit, Deum dixisse: Qui capit capiat, Christum citra omnem dubitationem hac voce indigitans, cum ex Matthaei Evangelio Jesum dixisse semel: Qui potest capere, capiat, sit certissimum, et locus etiam Tertulliani integer ferat, Serva Christo virginem sponsam. Nemo quaestum de ea faciat. Haec tibi, frater, dura forsitan et intolerabilia videntur. Sed recita Deum dixisse: Qui capit, capiat, id est, qui non capit discedat. Atqui, si rem ipsam spectemus Ethnicos et Ecclesiae christianae persecutores illusisse quondam in Christum, quoties impium quid lubebat jocari, vel haec ejusdem Tertulliani verba in Apologetico ostendunt: Sed nova jam Dei nostri in ista civitate proxime editio publicata est, ex quo quidam in frustrandis bestiis mercenarius noxius picturam proposuit cum ejusmodi inscriptione:
 
 
-[0603B] {#pl.7.0603b}
+[603B] {#pl.7.603b}
 DEUS CHRISTIANORUM ONONYCHITIS. Erat auribus asininis, altero pede ungulatus, librum gestans et togatus. Risimus et nomen, et formam. De phrasi autem, ne de re ipsa dicam amplius, habes, verbi gratia, Luc. XXII, 63: Et viri qui tenebant Jesum, illudebant ei, caedentes; et XXIII, 11: Sprevit autem illum Herodes cum exercitu suo, et illusit indutum veste alba. Quid? quod loquendi genus, quo hunc auctorem usum esse suspicamur, inde ipsi forte in mentem venerit, quod post Judae osculum, pharisaeorum sacerdotumque satellites, qui eo osculo in Jesum de compacto illuserant, unica ferme vocula in terram dejecti, aliquandiu humi strati jacuerint. Confer omnino Matth. XXVI, 28, et Luc. XXII, 47, 48, cum Joan. XVIII, 3, 4, 5, 6. Manifestum saltem est non repugnare sequentia ista, qui templum sanctum everterant, utpote quae per tacitam quoque, nec illepidam hujus Christi responsionis imitationem potuerint exarari, Destruite templum hoc, cum de templo sui corporis, ut a Joanne observatum est, loqueretur. Confer supra, col. 601. Nec nos denique quidquam cum nostra conjectura, Qui illuserant Deo, strati jacent, agimus vel proponimus, quod non pariter possibile sit cogitasse clarissimum Heinsium, cum legeret, Qui illusitaverant Deo, jacent. Tantum, si de tam vitiosae transpositionis origine et causis quaestio sit, forsan, dicimus non raro, quod Colbertinum codicem haud aliunde descriptum habeamus, quam ab exemplari, in quo unus aliquis versus desineret in Qui illus-, sequens vero inciperet per erant, vox autem strati continuo post omissa fuisset in contextu, dein paulo negligentius in margine adscripta, verbi gratia, e regione fere τοῦ illus-: adeo ut praeceps et ineruditus librarius, pro Qui illuserant Deo, strati jacent, perperam Qui illustrati erant Deo jacent exscrisperit.
 
 
-[0603D] {#pl.7.0603d}
+[603D] {#pl.7.603d}
 Qui templum sanctum, etc. Vide Cup., col. 472, et Bal., col. 302. Conf. quoque nostram notam, col. 601.
 Qui justos excarnificaverant. Ita Cicero l. III, De Nat. deor.: Anaxarcum Democriteum a Cyprio tyranno excarnificatum accepimus. Et noster rursus, cap. 14; Diocletianus . . . excarnificari omnes suos protinus praecepit.
 
 
-[0604A] {#pl.7.0604a}
+[604A] {#pl.7.604a}
 Nocentes animas profuderunt. Eorum, quibus id acciderit, nomina recenset Baluzius, col. 302. Et hic auctor porro simili locutione in fine capitis 49: nocentem, inquit, spiritum detestabili genere mortis efflavit; sup. Maximinus. Noli autem utroque loco per nocentes animas et nocentem spiritum leve quid intelligere, nam c. 2, execrabilis ac nocens de tyranno Nerone conjunguatur.
 Distulerat enim poenas eorum Deus. De ejusmodi poenis secundum theologiam, tam gentilem quam christianam, vide Columb., col. 391.
 Quibus et posteri discerent. Editio Aboensis, quibus posteri discerent, sine copula; quod melius.
 Mortem impiis ac persecutoribus inrogare. Columbi editio irrogare: quomodo apud Arnobium irrogare poenas capitis; et apud Ambrosium, irrogare injuriam, irrogare vim, irrogare arma suis principibus, irrogare sibi manus, et sic de aliis a viro summo J. Frid. Gronovio ante nos observatis: ubique, ut patet, pro inferre mortem inferre poenas capitis, inferre injuriam, manus, et quae reliqua sunt.
 
 
-[0604B] {#pl.7.0604b}
+[604B] {#pl.7.604b}
 De quo exitu . . . . . testificari placuit. Quod hic deest, eruditi hactenus in vulgatis editionibus varie suppleverunt; scilicet ed. Oxon. substituit eorum; Cantabr. nobis; Cuperus quondam, si Columbo credendum, imperiorum; Cuperus ipse, impiorum; Columbus, prima conjectura, crudelium principum; Columbi supplem., tyrannorum; Columbi ejusdem alterum supplementum, saevissimorum principum.
 De quo exitu . . . Lege, De quorum exitu (horrendo) testificari placuit. Superborum scilicet et impiorum principum, christiani nominis persecutorum; quibus appellationibus superbiam cum maxime notat Diocletiani et Maximiani, cum ob adscita cognomina Jovii et Herculii, tum ob indumenta aurata, coronam gemmatam, adorationem, etc. Sed et Galerii Maximiani ingens et intolerabilis fastus fuit post devictum Narsea, de quo noster infra, cap. 9. Impietas autem omnibus communis fuit: nisi quod Maxentius caeteros videtur superasse. [TOLLIUS].--Nos, primum cum nulla sit lacuna in manuscripto post de quo, sed tantum post exitu, nil necesse putamus ex de quo facere cum Tollio, de quorum.
 
 
-[0604C] {#pl.7.0604c}
+[604C] {#pl.7.604c}
 Deinde vero, quia illud Colbertini codicis vacuum non vidimus, nec scimus adeo quot litterarum sit capax, quaeve litterarum vestigia in eo remaneant, non audemus quidem ex tot eruditorum supplementis ullum tamquam indubitatum et genuinum prae caeteris eligere. Sed liceat interim animo nostro esse ad primum, aut simile, inclinatiori, sive quod sit simplicissimum, sive quia, cum vox proxime praecedens sit persecutoribus, et huic auctori exitus alibi pro morte usurpetur, dixerit ita expletus, De quo exitu eorum, pro De qua morte persecutorum, qui ipse ferme libri titulus, et ad quem proinde Cecilium nostrum voluisse respicere plusquam verisimile est; faciente praesertim mentionem Joanne Sarisberiensi opusculi a se de Exita tyrannorum inscripti. Et quod superest, exitum hoc loco mortem significare, abunde, ut caetera taceam, adstruit alter iste, capitis 50. Nihil tale metuens (Candidianus) occisus est; et (Valeria) exitu ejus audito, protinus fugit. Ubi exitu, id est indubie, obitu, morte.--De quo exitu testificari placuit. De quorum exitu pauca testific. [GALE].-- De quo exitu persecutorum, etc. [ALLIX].-- De quo exitu scripto hoc testif. Abbas a S. Hilario, Canonicus S. Petri Bellovacensis.
 
 
-[0604D] {#pl.7.0604d}
+[604D] {#pl.7.604d}
 Ut omnes qui procul moti fuerant. Ita ms. codex et universae simul editiones. Oxoniensis tantum et Cantabrigiensis, ima pagina, monent emendari posse, ut omnes qui procul (remoti) fuerunt. Aut si mavis (addit in sequentibus posterior) lege: ut omnes qui (persecuti) fuerunt; quod et in priori ad opusculi calcem reperias, licet minus aequa conditione propositum.-- Qui procul moti. Lectio turbata. Scribe, qui procella moti. [ALLIX].-- Moti. Lege, nati. [VOSSIUS].-- Nati, inquam, non noti, ut quidem accuratissimus αὐτόπτης Colomesius curavit nos pro suo in bonas litteras studio fieri certiores; quod et volebat curiosius observari. Sed fallor, an receptam lectionem viri docti sine causa sollicitant. Omnino, movere apud Plautum, Ciceronem, et alios, amovendi, vel removendi significatione occurrere, extra controversiam est, et esse debet. Plautus, v. gr. Move abs te moram, id est, Remove, vel Amove moram abs te. Ad haec, quod procul moveri, pro, longe a suis sedibus moveri, removeri, relegari, latinissime dicatur, vel soli sequentes Virgilii versus idonei testes sunt: Atque ideo tauros procul, atque in sola relegant Pascua,
 
 
-[0605A] {#pl.7.0605a}
+[605A] {#pl.7.605a}
 Confer eodem libro: Ipsa procul nebulis obscura recessit. Tertio, quod multo gravius est, post coeptam semel decimam persecutionem, magna pars fidelium proscripta et in exilium missa fuerat. Idque non testatur simpliciter epistola Maximini apud Eusebium rescribentis inter alia ad Tyrios: Quod si qui in detestando suae vanitatis errore adhuc perstant; ii quam longissime a vestra urbe et territorio seclusi, sicut petiistis, abigantur; ἐν πόλλω πόῤῥωθεν τῆς ὑμετέρας πόλεως καὶ περιχώρου, καθὼς ἢξιώσατε, ἀποχωρισθέντες ἐξελαθήτωσαν· sed firmat paulo post multo disertius Eusebius ipse his verbis: Hujusmodi igitur litterae in omnibus provinciis adversum nos propositae sunt; ταῦτα δὴ καθ ἡμῶν κατὰ πᾶσαν ἐπαρχίαν ἀνεστηλίτευτε. Praeterquam in De Vita Const. duas illius imperatoris leges memorat idem historicus, quibus, ab una parte, Omnes, qui Dei cultum ac fidem prodere noluissent, et ideo crudelibus judicum sententiis quocumque tempore damnati, patriam extraneo solo commutassent, patriis fundis restituerentur; ab altera vero, quotquot itidem in insulas fuissent relegati, ibique montium asperitatibus et circumfuso mari conclusi, seipsos suis propinquis et amicis redderent. Et infra denique noster ipse Cecilius: Ut omnia, inquit, terrore complerentur, provinciae quoque in frusta concisae, multi praesides et plura officia singulis regionibus ac pene jam civitatibus incubare; item rationales multi, et magistri, et vicarii praefectorum, quibus omnibus civiles actus admodum rari, sed condemnationes . . . et proscriptiones frequentes. Unde et cap. 52: Aeternae Dei pietati gratias, ait, agere debemus, qui tandem respexit in terram, quod gregem suum partim vastatum a lupis rapacibus, partim vero dispersum, reficere ac recolligere dignatus est; haud alia, ut liquet, de causa Ecclesiam Dei gregem partim dispersum et tandem recollectum vocans, quam ea, de qua mentionem injicere operae pretium putavimus. Quare non ad alios procul motos, si quid in me judicii, hic loci respexerit, quam ad fideles illos, primum proscriptos et relegatos, sed Constantini postea edictis revocatos, quos diximus; quorumque adeo in gratiam scribere De mortibus persecutorum fuerit aute omnia aggressus, ut quae Dei virtute et majestate, illis absentibus, contra persecutores edita fuerant, rescirent. Vide Columb., col. 392.
 
 
-[0605C] {#pl.7.0605c}
+[605C] {#pl.7.605c}
 Vel qui p. . . . . . . . . . . turi sunt. Nec uno modo docti secundam hanc lacunam compleverunt. Sequentes conjecturas citabimus: Cuperus ost nos fu. Primaeva Columbus conjectura, osthac aberra. Ed. Oxon. et Cantabr., primo supplemento, rocul i. Alterum earumdem supplemento, erseca. Vossius, osthac fu.--Vel qui p. . . . . . . . . . . turi sunt. Vel qui post nascituri sunt. [GALE].-- Vel qui postea futuri sunt. [ALLIX].-- Vel qui post nos venturi sunt. [ABBAS] a S. Hilario.--Nos ex istis supplementis, nonnisi primum et ultimum digna quae attendantur censemus. Sed possint forte alia, utrique non dissimilia, postliminio recipi; puta, vel qui p[ostea vic]turi sunt. Videant, quibus visendi ms. codicis potestas libera est. Pendet enim res tota ex superstitibus litterarum ductibus, si qui restant.
 
 
-[0605D] {#pl.7.0605d}
+[605D] {#pl.7.605d}
 Quatenus virtutem ac majestatem. Vide Bal., col. 302. Noster interim cap. 5, sub finem, Majestatem Dei singularis nominat, sine ulla divinae virtutis mentione.
 In . . . . dis. Reparandae hujus loci jacturae una tantum ratio hactenus prae manibus eruditorum erat, in [perden]dis. At jam ecce plures in posterum non deerunt.-- In . . . . dis delendisque. Forte in in [excinden]dis, ut cap. 2, ubi excindere ac delere simul junguntur a Lactantio. [COLOMESIUS].-- In . . . . dis. In [punien]dis. [GALE] .-- In [exscinden]dis. [ALLIX].-- In [plecten]dis. [ABBAS] a S. Hilario.--Haud displicet methodus viri docti, quae per se optima. Sed forte etiam igitur in [extinguen]dis delendisque legere oportebit. Nam noster cap. 46, ut si victoriam cepisset, Christianorum nomen extingueret funditusque deleret. Vel forte iterum, in [eraden]dis delendisque. Nam idem capite ultimo, delevit ea Dominus et erasit de terra. Aut forsitan denique, in [expugnan]dis delendisque, propter haec Lactantii verba in Epitome, ad expugnandam delendamque sanctorum gentem. Quidquid malueris, vel hinc obiter plus satis apparet, quam periculosae sit opus aleae, hiulcis et mutilis veterum locis addere quae meliori jure deesse videantur, cum optima demum methodus nequeat esse tutissima.
 
 
-[0606B] {#pl.7.0606b}
+[606B] {#pl.7.606b}
 Ostenderet. Multo praestaret, opinor, legere ostenderit. Totum locum relegito.-- Ostenderet . . . . . est, si. Quae hic in ms. codice desiderantur, editio Oxon. et Cantabrigiensis ita sufficiunt, ostenderet: [quod clarius futurum] est, si. Columbus vero in hunc modum: ostenderet [recte autem et ordine sermo meus processurus] est, si, et quae postea.--Videant, qui possunt, docti, annon scriptum fuerit a librario ostenderet. [Quod et melius succedere pot]est, si . . . . . aut aliquid tale.-- Ostenderet . . . . . est. Ostenderit . . . . . [GALE].-- Ostenderet. [Ad hoc operae pretium] est. [ALLIX].-- Ostendere [dignatus] est. [ABBAS] a S. Hilar.
 Si a principio ex quo est Ecclesia constituta qui . . . . . Distingue omnino cum Columbo, si a principio, ex quo est Ecclesia constituta est, qui fuerint auctores . . . . . Quasi plene scripserit noster Cecilius, si a principio, id est, ex quo Ecclesia constituta est, qui fuerint, etc. Voluit enim dicere, ut inferius patebit, se quidem usque a primordiis Ecclesiae, per apostolos tandem circa Neroniani principatus initia omnibus numeris constitutae, repetiturum, quae ad auctores persecutionum et illorum poenas facerent: sed non pariter usque a primordiis Ecclesiae constituendae, cujus fundamenta apostoli statim a Christi ascensu jacere coeperunt, et per annos 25, usque ad principium Neroniani imperii per omnes provincias et civitales miserunt, ut capite proxime sequenti locutus est.
 
 
-[0606C] {#pl.7.0606c}
+[606C] {#pl.7.606c}
 Qui fuerint. Haec est ms. codicis, cunctarumque simul editionum Aboensi anteriorum constantissima lectio. Quapropter quid sibi velit infra Columbus cum ista, qui fuerint, nullus capio. Nisi si, quod plusquam verisimile, suae ipsius editionis errorem typographicum per incogitantiam pro priscae schedae scriptura acceperit.
 Auctores . . . et. Post auctores, excidisse putat amplissimus Cuperus, tantorum scelerum, vel persecutionis. Assentitur suo loco de alterutra restitutioue Columbus. Sed praetulit tamen postea persecutionis. Supplent edit. Oxon. et Cantab., Ecclesiae persequendae. --Auctores . . . . . Auctores persecutionum. Allix: item Gale; et Abbas quoque a S. Hilario.--Supple, faciendarum persecutionum. Sic Lactantius lib. V, de Justitia, cap. 2, de Hierocle, tacito licet nomine: Hic auctor imprimis faciendae persecutionis fuit. [COLOMESIUS].
 
 
-[0606D] {#pl.7.0606d}
+[606D] {#pl.7.606d}
 In eos coelestis judicis, etc. Vide Columb., col. 393.
 Et quibus poenis in eos coelestis judicis severitas vindicaverit exponam. Imo, et quibus poenis in eos caelestis judicis se veritas vindicaverit, exponam. [GALE].
 
@@ -199,391 +198,391 @@ CAPUT II.
 Extremis temporibus Tiberii Caesaris. Late dictum. Nam ab eventu, quem hic auctor subjicit, ad obitum usque Tiberii Caesaris, anni octo integri, si pauculos dies exemerimus, effluxerunt; crucifixo scilicet, ex nostri scriptoris sententia, Jesu Christo duobus Geminis consulibus, mortuo autem Tiberio sub consulatu Cn. Proculi Acerronii, et C. Pontii Nigrini. Imo, eo multum inclinamus, ut hoc loco, per extrema tempora Tiberii Caesaris, intelligenda potius dicamus extrema vitae Tiberii tempora, quia ineunte duorum Geminorum consulatu, annos jam totos sexaginta novem et amplius vixerat, quam extrema tempora ejus imperii, quia ejusdem consulatus initio Tiberius annum imperii tantummodo decimum quintum fuerat ingressus, et imperavit adhuc postea annos octo, qua jam ratione dictum est. Aliter tamen rever. episcopus Sarisberiensis, et politissimae versionis Paris. auctor: quare nil pronuntiamus.
 
 
-[0607A] {#pl.7.0607a}
+[607A] {#pl.7.607a}
 Ut scriptum legimus. Num Cecilius noster innuere vult illa, quae narrare incipit, a se lecta apud Lactantium libro IV Institutionum, cap. 10 his verbis: Cujus Tiberii Caesaris anno quinto decimo, id est, duobus Geminis consulibus, ante diem decimum kalendarum Aprilium Judaei Christum cruxi affixerunt. Profecto, vel ad ea ipsa Lactantii verba respexerit necesse est, quod contendent indubie, qui hoc opus Lactantio abjudicabunt; vel ad alia cujusvis alius scriptoris aut plurium, quod pertendet quoque sine dubio clarissimus Baluzius. At si jam ad Lactantiana illa, ibi quidem lectum fuerit a nostro auctore, ante diem decimum, non ante diem septimam, quod non paucae editiones et codices manuscripti prae se ferunt. Sed Lucius ergo Caecilius Lactantius Firmianus non erit germanus hujus operis parens, sed quilibet alius solis Lucii Cecilii appellationibus indigitatus. Sin vero, quod mihi magis probabile, alia cujusvis scriptoris verba et loca noster potius ob oculos, quam superiora Lactantii, habuerit, tum sane potuerit facile Lactantius, et libros Institutionum, et hunc De mortibus persecutorum pariter composuisse, bisque adeo ejusdem rei in diversis operibus ex aliorum monumentis meminisse. Sed inde tamen, velimus nolimus, Baluzii argumentum ab utriusque loci συμφωνία desumptum manebit semper aequo infirmius, quod si maxime ante diem decimum kalendarum Aprilium, et post diem decimum kalendarum Aprilis synonyma sint, non omnia tandem exemplaria manuscripta typisve excusa in superiori Institutionum περιοχῆ habeant ante diem decimum, sed bona pars ante diem septimam; puta editio Basileensis, an. 1532, Autuerpiensis, an. 1587, Lugduno-Batavica, an 1652, Cantabrigiensis, an. 1685, manuscriptus codex Emmanuelensis, in ejus praefatione laudatus; et sic de reliquis.
 
 
-[0607C] {#pl.7.0607c}
+[607C] {#pl.7.607c}
 Cruciatus est. Accipe non repugnanter pro crucifixus est; et gravissimis auctoritatibus, quas in eam rem amplissimus Cuperus, col. 472, et Columbus, col. 393, attulerunt patere, non istam solum ex libro V Hegesippi, cap. 18, adjici: Eorum quoque qui abierant proximi, cruciabantur, aut cruci affixa plerorumque cadavera suis, qui elapsi fuerant, ostentabantur; sed hanc praecipue Plauti in milite glorioso, act. II, sc. 3, vss. 7, 8: SC. Metuo.--PA. Quid metuis?--SC. Ne hercle hodie quantum hic familiarum est. Maximum in malum cruciatum insiliamus. Ibi enim, sicut optime Taubmannus observavit, maximum in malum cruciatum, illud est quod Plauto alibi maximam in malam crucem dicitur. Ostenditque adeo iste locus, purioris etiam latinitatis fuisse dicere cruciari, pro cruci affigi, et cruciare, pro crucifigere. Alterum porro huic Planti geminum, si non etiam disertiorem, puto me olim vidisse in ejusdem comoediis. Sed nunc non occurrit ad manum.
 
 
-[0607D] {#pl.7.0607d}
+[607D] {#pl.7.607d}
 Post diem decimum kalendarum Aprilis. Libro vero Institut. IV, haec habet Lactantius: Ante diem decimum kalendarum Aprilium Judaei Christum cruci affixerunt; ita ut huic loco videatur e diametro adversari: quam tamen repugnantiam nullam esse, contendit Baluzius, citato e Pauli jurisconsulti libris testimonio. Aliam vero non addit rationem, nisi quod Romani nunquam a kalendis denominaverint dies, qui sequuntur post kalendas. Quae quidem ratio evoluta magis et exposita facile has conciliabit dividuas. Siquidem iidem dies pro naturali quo procedunt ordine dici possunt ante kalendas. Sin attendatur ad rationem illos numerandi, quae secundum Romanae designationis computum a kalendis auspicatur, nihil obstat, quominus inter posteriores recenseantur, gradum retro ferendo. Atque inde est, quod citra omne contradictionis periculum juxta haberi possit, utrumvis dixeris. Editio Oxon. et Cantabrigiensis ex ea.
 
 
-[0608A] {#pl.7.0608a}
+[608A] {#pl.7.608a}
 Baluzii locus, ad quem novissimae observationis auctores respexerunt, extat supra, col. 302. Et certum est quidem, adduci ibi a Baluzio testimonium e supradicti Pauli monumentis ad probandum, idem valere ante diem kalendarum aprilium, et post diem kalendarum aprilis. Sed nec agit recta et primario vir clarissimus de nostri Caecilii locutione, verum de illa jurisconsulti Pauli, cum asserit, Romanos nunquam a kalendis denominavisse dies, qui sequuntur post kalendas, sed eos tantum, qui antecedunt, ita nempe Marcellum Francolinum de industria refutans, qui contenderit, non posse in Pauli verbis per post diem decimum kalendarum (verbi gratia aprilium) intelligi aliquem dierum mensis Martii: sed diserte decimum diem post kalendas apriles, id est, nonum mensis aprilis. Nec praeterea illa sola ratio a Baluzio ad Francolini confutationem allata est: sed haec quoque de Baluzianis hypothesibus belle et sponte manans, quod cum secundum Baluzium Lactantius eamdem rem duobus in locis retulerit, et in uno quidem dixerit ante diem decimum kalendarum aprilium, in altero vero post diem decimum kalendarum aprilis, inde pateat, utriusque dicti sensum debere esse eumdem; nec differre igitur a se invicem apud Paulum ante diem decimum kalendarum, et post diem decimum kalendarum, quae contra toto coelo distare, Francolinus affirmavit. Hoc in gratiam veritatis putavimus non tacendum; simulque ne res per se controversiis implicata, intricatior adhuc evaderet ex superiori annotatione aliquanto minus, quam decuit, accurata. Vide iterum Baluz.
 
 
-[0608C] {#pl.7.0608c}
+[608C] {#pl.7.608c}
 De reliquo, quod ait, nec leviter probat Columbus, post diem decimum kalendarum aprilis locutionem esse ellipticam, quamque possimus supplere, post exortum sive incoeptum diem decimum kalendarum aprilium, in ea, de qua agitur, doctorum disputatione maximi momenti est; quia si revera quandoque post diem decimum kalendarum significare potest, et debet, post exortum diem decimum kalendarum, tum illud palam nullatenus intelligendum de die viginti quatuor horarum, seu civili, constante ex tenebris et luce, quique Romanis a media nocte incipiebat: sed stricte de ea parte diei civilis, quam Veteres a praecedente et consequente nocte distinguebant, et modo diem, modo lucem appellabant; ac diem quidem, v. g., Martialis, cum caneret: Phosphore, redde diem. Quid gaudia nostra moraris? Caesare venturo, Phosphore, redde diem.
 Lucem autem, exempli quoque causa, Cicero, cum scriberet ad Lentulum, Haec scripsi ad 16 kal. Febr. ante lucem. Sicque facili negotio habebimus, quomodo de uno et eodem die civili, puta decimo kalendas apriles, Romani proprie atque optime dicere potuerint, Ante diem decimum kalendarum aprilium, et post diem decimum kalendarum aprilis. Nimirum ante diem decimum kalendarum aprilium hoc sensu, die decimo civili ante diem integrum et civilem kalendarum aprilium, ipsomet die kalendarum annumerato: post diem vero decimum kalendarum aprilis hoc altero sensu, post exortam lucem diei civilis decimi, diem integrum et civilem kalendarum aprilium, ipso quoque kalendarum die putato, anteeuntis, si nempe de re post solis ortum facta loqui accuratius vellent, qualis fuit proculdubio huic auctori Domini nostri crucifixio, quam interdiu accidisse celebris ille, moriente Christo, solis defectus, aliaque tam multa Evangelii loca dubitare non sinunt.
 
 
-[0608D] {#pl.7.0608d}
+[608D] {#pl.7.608d}
 Sed an fuerit igitur Jesus Christus die olim decimo kalendarum aprilium, id est, vigesimo tertio Martii crucifixus? Respondeo, aliud esse scriptoris mentem aperire, vel saltem divinare quantum possis, aliud vero eadem cum ipso sentire; et nos quidem fuisse hactenus de priori sollicitos, sed velle nunc de posteriori hanc praecipue ob causam ἐπέχειν, quod licet in praesentia maxime cum iis Veterum Recentiorumque faciamus, qui Christum duobus Geminis consulibus crucifixum fuisse, existimant, tamen ipsissimi Patres, qui illius passionem duorum Geminorum consulatui allegarunt, haud eam omnes ad eumdem diem, vel eodem modo referant: sed noster, verbi gratia, ad post diem decimum kalendarum aprilis; Lactantius, pro editionum diversitate, interdum ad ante diem decimum kalendarum aprilium, interdum ad septimum; Victorius Aquitanus constanter ad septimum; Tertullianus autem et Augustinus suo quisque pacto ad octavum kalendas apriles. Ex quibus quis unquam, qui probe cunctas rei difficultates attenderit, visurum se liquido quid sit unice verum, sperare audeat? Nos saltem hactenus non vidimus. Et si Pagium ad annum Periodi suae Graeco-Romanae 5525, num. 6, adiveris, erit etiam, opinor, cur vel sciri unquam posse quid sit verisimilius, desperes.
 
 
-[0609B] {#pl.7.0609b}
+[609B] {#pl.7.609b}
 Kalendarum Aprilis. Malim Aprilium. Sic enim prisci loquebantur, et noster etiam alibi nomine plurali usus est. [TOLLIUS].--Vulgata lectio potest optime servari. Nam utcumque frequentius hic auctor, et caeteri forsan Veteres, kalendarum aprilium, et hujusmodi alia scripserint, quam kalendarum aprilis, maii, februarii, et sic de reliquis, Pompeius tamen olim in sua ad Domitium epistola kalendarum martii usurpavit, non Martiarum. Et Cicero ter ad Pompeium pari pacto in unis iisdemque litteris, kal. martii, et ad Atticum, id. Maii, id. Quintii; imo alibi ad eumdem, et in una similiter epistola, non. maiis, et kalend. maii promiscue, idque bis; et rursus denuo in alia, modo id. maias, modo idus maii; ut appareat utramque loquendi rationem fuisse ab Antiquis indiscriminatim adhibitam, nec esse hic adeo quidquam temere immutandum. Praecipue cum infra capite 44, kalendas novembris, non novembres legamus, obstentque haud leviter allata jam e Ciceronis operibus loca, quin et recepta nostri scriptura kalendarum aprilis, ne quis capite illo 44, novembris antiquum esse pluralem adjectivae formae accusativum, pro novembreis, vel novembres, in mentem inducat contendere, licet alioqui Sallustiani istius exordii inter alia meminerim: Omnis homines, qui sese student praestare caeteris animalibus, summa ope niti decet . . . Sed in re dispari dispar facile ratio esse potest.
 
 
-[0609C] {#pl.7.0609c}
+[609C] {#pl.7.609c}
 Duobus Geminis consulibus. Ita ex aliorum Veterum numero, quos quidem in eam rem disertos viderimus, Tertullianus adversus Judaeos, Lactantius lib. IV Institutionum, Sulpitius Severus lib. II Historiae sacrae. Augustinus de Civitate Dei, Prosper Aquitanus in Chronico ex usitatiore, uti loquitur, traditione, denique conterraneus ejus Victorius in canone paschali: quanquam jure merito, ut de Prospero taceam, Bucherius, Labbaeus, atque alii mirentur, « cur Victorius primum suae Periodi annum, id est, Julianum septuagesimum tertium, Christi vero vulgarem vigesimum octavum, cum Geminorum consulatu pariaverit, quem in sequentem primum incurrere satis constet. » Sed et Christum duobus Geminis passum esse, inter Recentiores asseruit clarissimus Pagius in dissertatione Hypatica, p. 199, et nuperrime in Critica Annalium Baronii, ad annum suae Periodi Graeco-Romanae 5525. Imo, ait ille ibi loci num. 3: « Veteres Patres, Augustinus, Hieronymus, aliique, cum consulatu duorum Geminorum anno aerae christianae 29 gesto illigarunt. Et Eusebius inter primos fuit, qui mortem Dominicam ab eo anno removerit, sed cui Epiphanius haeresi 51, aliique postea adhaesere; adeo ut, aperta semel, » ut pergit, « ea porta, alii passionem in annum aerae christianae trigesimum primum, alii in annum trigesimum secundum contulerint: » colligente etiam inferius totidem verbis Pagio, « ex eclipsi, quae Christo patiente visa, annum passionis determinari non posse alium, quam annum aerae christianae vigesimum nonum, » quo duo Gemini consulatum gesserunt. Nos quod attinet, jamdudum sane eamdem, quam Pagius, sententiam sequimur: sed nec propter laudatam ab illo Hieronymi auctoritatem, nec quod rursum ex iis, quas suae de illa eclipsi conclusioni praemisit, hypothesibus ratiocinationibusque adstrui posse credamus rem ita esse, ut ponit, de anno Christi emortuali.--Primo enim quoad Hieronymum, quomodo ei passionem sub duobus Geminis consulibus accidisse, potuit esse persuasum, qui in De Scriptoribus Ecclesiasticis, annum post passionem Domini vicesimum quintum explicat per secundum Neronis? Omnino si annus demum post passionem Domini vigesimus quintus fuit Hieronymo secundus imperii Neroniani, non ergo Christus sub duorum Geminorum consulatu mense Martio, vel Aprili, in crucem actus est, quia ab illo consularis ipsorum potestatis tempore usque ad annum imperantis Neronis secundum vel leviter initum, anni sunt toti viginti sex, cum quinque, aut sex amplius mensibus. Sed ei contra, cum suo Eusebio in Chronicis, Christus palam passus anno decimo octavo imperii Tiberii Caesaris a morte Augusti, consulibus Cn. Domitio Ahenobarbo et M. Furio Camillo Scriboniano; quandoquidem si quis ab illius anni paschate annos, qui proxime ad Neronis usque secundum fluxerunt, numeret, annus reapse vigesimus quintus post passionem Domini cum secundo Neronis, aliquantulum saltem provecto, decurrerit. Et inde est igitur, quod cum priscos opinionis, quam usque hodie cum Pagio in hac re tuemur, duces putemus, Hieronymum illis annumerare abstinemus. Quin nec eum modo, sed nominatim quoque Paulum Orosium, contra disertam Columbi sententiam, quia scilicet cum Orosius lib. VII, in ipso capitis 4 primordio scribat, « Tiberium Caesarem anno ab Urbe condita 767, imperium post mortem Augusti adeptum esse, » subjiciatque in sequentibus, « Christum anno (imperantis) Tiberii decimo septimo sese tradidisse passioni, et fuisse suffixum patibulo, » ea nunquam passio cadere possit in consulatum duorum Geminorum, hoc est, in annum vigesimum nonum aerae Dionysii, sed in illam tantummodo ὑπατείαν, qua, duobus post annis, Tiberius Caesar, collega Aelio Sejano, consul quintum processit; proindeque in annum ejusdem aerae trigesimum primum.
 
 
-[0610C] {#pl.7.0610c}
+[610C] {#pl.7.610c}
 De eclipsi vero, quae sub Christi mortem conspecta (nam Thallus, Phlegon, atque alii innumeri tenebras horribiles, quae tunc temporis terrae incubuerunt,ἔκλειψιν ἡλίου nominarunt, iique nos post se, reclamante licet Syncello, quoad loquendi genus rapient), quinam pariter, si vel tria Africani loca, qualia laudat Pagius, alicubi Graece apud Syncellum legantur, non poterit alius annus passionis determinari, quam aerae christianae vigesimus nonus. Certe Pagii in eo argumento magnus auctor, ne et unicus dicam, Julius Africanus est, qui cum apud Syncellum, affirmante Pagio, dixerit in uno loco, eam eclipsin anno 4 Olympiadis 202 accidisse, in altero autem, anno 2 Olympiadis 202, tum porro in tertio, anno 2 Olympiadis 202, eclipsin a Phlegonte numeratam contigisse; in primo, inquit Pagius, mendum est legendumque anno 4 Olympiadis 201, et communem Olympiadum dispositionem Africanus fuit secutus. In secundo vero et tertio nullus occurrit error, ait idem Pagius: sed Africano Olympiades annique Olympiadici biennio citius, quam aliis exordiuntur, ita ut annus 4 Olympiadis 201, ex vulgata methodo, et annus 2 Olympiadis 202, ex propriis Africano calculis, concurrerint, ac in mediam utriusque partem initium consulatus duorum Geminorum inciderit. Omnia plane, quo et ego, et res ipsa melius intelligamur, sicuti in diagrammate subjecto videre est:
 
 
-[0611A] {#pl.7.0611a}
+[611A] {#pl.7.611a}
 +++ Ex tribus istis crucibus, prima Christi mortem ad duorum Geminorum consulatu, altera ad annum secundum Olympiadis 202, tertia ad annum quartum Olympiadis 201, refert.
 
 
-[0611C] {#pl.7.0611c}
+[611C] {#pl.7.611c}
 At esto, inquio ego, futuros, qui nobis fortunatiores singula, de quibus agitur, Africani loca in Graeca Syncelli Chronographia reperiant. Nos enim hactenus nuspiam primum potuimus invenire, nisi in latina versione paginae 323, sed quae evidenter sit mendosa, cum pro Latinis istis, ad Tiberii Caesaris annum 16, qui olympiadis 202 anno quarto aequalis est, Graeca habeant,μέχρις ἕκτου καὶ δεκάτου Τιβερίου Καΐσαρος, ὅπερ ἦν Ὀλυμπιάδος σβ ἔτος δεύτερον, ad verbum, usque ad sextum et decimum Tiberii Caesaris, qui fuit Olympiadis 202 annus secundus. Quinimo futuri sint postea, quantum libet, qui Pagii judicia de repertis semel Africani locis prorsus approbent, tamen quid olim Epiphanius, nostroque saeculo Keplerus et Petavius de anno passionis senserint, nullus ignorat; Christum nempe morte affectum fuisse eo anno, qui in aera Dionysiana trigesimus primus est. Et quid, si igitur ex illorum sectatoribus aliquis id ipsum volens, illuc quoque eadem Africani loca eatenus pertinere affirmet, quod ex vulgatis hypothesibus annus secundus olympiadis ducentesimae secundae anno aerae Dionysianae trigesimo primo ex parte responderit, et idem tamen ex peculiaribus Africani supputationibus quartus ejusdem Olympiadis extiterit? Profecto ex illa tunc eclipsi annus aerae Dionysii alius, quam vigesimus nonus constitutus fuerit annus Dominicae crucifixionis; idque, quod magis est, sine ulla verborum Africani correctione, et ipsum alias Pagium sequendo. Rem, si necdum sat perspicua est, sequens diagramma claram et edissertatam dabit:
 
 
-[0611D] {#pl.7.0611d}
+[611D] {#pl.7.611d}
 + Christus ineunte hoc anno crucifixus, secundum Petavium et alios.
 
 
-[0612B] {#pl.7.0612b}
+[612B] {#pl.7.612b}
 Colligimus itaque ni alia in subsidium vocentur, maxime tria, et ut quae Pagius Africano tribuit loca, Africani sint, inefficax semper fore viri docti argumentum, quo ab extraordinaria illa solis defectione desumpto liquere credidit, passionem ad annum aerae Dionysii vigesimum nonum proprie atque unice pertinere.
 Sed euge, ecce opportune, si vel caetera, quae in eam rem diu ante editum recens Pagii in annales Baronianos volumen publice disserueramus, et per tabulas etiam Chronologicas, quo major nostris disputationibus fax alluceret, digesseramus, quaeque adeo fuisse ab ipso magnam partem confirmata gavisi sumus, et de quibus tamen ultimam nostram tamdiu sententiam ferre supersedimus, donec praeclaras aliquot eruditorum lucubrationes in contrarium plus minus facientes comparare et perpendere potuerimus, omnia et singula, quod non putamus, nihil forent, ecce, inquam, unde vel nunc obiter tota sua Pagii argumento efficacia postliminio sarta tectaque servetur.
 
 
-[0612C] {#pl.7.0612c}
+[612C] {#pl.7.612c}
 Apud Hieronymum, Julio Africano Christus non anno simpliciter secundo Olympiadis ducentesimae secundae passus est, sed anno simul quinto decimo Tiberii Caesaris.
 Et primum igitur, inquio ego, ex eo quod secundum Africanum, Christus anno quintodecimo Tiberii Caesaris fuit crucifixus, sequitur, velis nolis, Christum non anno aerae Dionysianae trigesimo primo, quod Keplerus ac Petavius volebant, et diagramma secundum in speciem evincebat, mortuum esse, sed vigesimo nono, quod Pagius posuit, et ex Pagio primum diagramma proponit ob oculos. Ratio est evidens, quia nempe nullus annus quintodecimus Tiberii Caesaris in annum aerae Dionysii trigesimum primum cadere potest: at cadit idem recta in vigesimum nonum ejusdem aerae, si a morte Augusti, ut vulgo solent, numeraveris.
 Et rursus ex eo quod, secundum Africanum, Christus anno simul quintodecimo Tiberii Caesaris, et secundo Olympiadis ducentesimae secundae passus est, consequitur pariter invictissime, pergo ego, Julium Africanum, ubicumque loci Christi mortem ad annum 2 Olympiadis 202 retulit, non putare, ut moris est, Olympiadas, sed modo sibi proprio et peculiari, eoque vere, quem primus orbi litterato indicavit Pagius, id est, quo Africanus receptum illius et cujuscumque alius Olympiadis initium biennio solet antevertere. Ratio itidem manifesta, nimirum, quod nullus denuo quintodecimus annus Tiberii Caesaris possit dici cum secundo Olympiadis 202 vulgariter numerando concurrisse. At contra quinto decimus Tiberii ab Augusti obitu totus fere concurrit cum anno 2 Olympiadis 202, ex ordinariis Africani anticipationibus Pagio observatis.
 
 
-[0612D] {#pl.7.0612d}
+[612D] {#pl.7.612d}
 Quae cum ita sint, maneat, ut patet, contra Petavii et sui similium sententiam, necesse est Christum ex genuinis Africani testimoniis inter se collatis passum esse anno aerae Christianae 29, duobus Geminis consulibus. Nec committendum adeo, sicubi revera inveniatur Africanus eadem apud Syncellum scripsisse, quae Phlegon apud Eusebium in Chronico latino, Solis scilicet defectionem magnam, et inter omnes excellentem anno 4 Olympiadis 202 factam esse, aut aliquid tale, ut non continuo recordemur corrigendum apud utrumque, Pagii imitatione, anno 4 Olympiadis 201. Alioqui nunquam secum concordaret Julius Africanus, nec unquam inter Julium Africanum et Phlegontem conveniret, aut, quod omnium pessimum foret, Africanus foret respuendus, dicereque haberemus ob Phlegontis, Josephi, Dionis, et aliorum loca, Christum anno aetatis 37 labente fuisse crucifixum; quae sententia semper erit absurdissima, uti alibi, Deo dante, ostendemus. Sequenda igitur indicata modo Pagii methodus, in Phlegontis, verbi gratia, loco apud Eusebium, itemque in cunctis Africani, quae aliorsum primo aspectu abeunt. Sed dum tu ea de causa criticam Annalium Baronii pag. 27, num. 10, et pag. 28, num. 13 et 14, quando voles, adibis, nos ad ampliorem iterum totius rei elucidationem, tertium tibi diagramma, quo melius licebit loco, excudi, e re tua esse, censemus.
 
 
-[0613B] {#pl.7.0613b}
+[613B] {#pl.7.613b}
 Et quod hic porro Caecilio nostro, ne de aliis loquar, concise duobus Geminis consulibus dictum est, id apud Tertullianum plenius extat his verbis: Quae passio perfecta est sub Tiberio Caesare, consulibus Rubellio Gemino et Rufio Gemino. Et bene sane, quod isto modo consulum cognominibus eorumdem nomina majoris perspicuitatis et accurationis ergo voluerit adjicere. Posteriorem tamen non Rufium, uti nec Fusium, sed Fufium fuisse appellatum, ex familia quippe Fufia, nos hodie viri doctiores commonefaciunt; nec aliter forsan scripserat Tertullianus. Pessime utique Epiphanius, qui in Haeresi 51, ex unico illo consulum pari duplex fecerit, hoc est, unum ex duobus Geminis, alterum autem ex Rufo et Rubellione. Imo nec simpliciter Tertullianus, Quae passio perfecta est sub Tiberio Caesare, consulibus Rubellio Gemino et Rufio Gemino: sed praeterea in sequentibus, die 8 kal. aprilium; ut jam ideo quod ita fert ejus locus, noster contra post diem decimum kalendarum aprilis, liqueat, totam nostri περιοχὴν non fuisse descriptam a Tertulliano, sed ex alio quovis saeculi primi, secundi, tertii, quartive ineuntis scriptore, seu pluribus. Ab amplissimo Cupero plurimi nominantur ex iis, qui de Christo sub duobus Geminis crucifixo non consentiunt, sed varie in contraria scinduntur; et Columbus, suo ordine, unam atque alteram e praecipuis eorumdem opinionibus inter alia affert et exponit.
 
 
-[0613C] {#pl.7.0613c}
+[613C] {#pl.7.613c}
 Duobus Geminis consulibus, cum resurrexisset . . . Longe melius editio Aboensis, τελεία στιγμῆ post consulibus posita, ibique adeo primam hujus capitis periodum claudens, et secundam inchoans: Extremis temporibus Tiberii Caesaris, ut scriptum legimus, Dominus noster Jesus Christus a Judaeis cruciatus est post diem decimum kalendarum aprilis, duobus Geminis consulibus. Cum resurrexisset die tertio, congregravit discipulos, quos, etc. Nam et post discipulos, distinguit; quod fecit quoque Cantabrigiensis. Utraque non male.
 
 
-[0613D] {#pl.7.0613d}
+[613D] {#pl.7.613d}
 Congregavit discipulos. Dato scilicet duabus Mariis praecepto, uti discipulis resurrectionem suam indicarent, monerentque, ut in Galilaeam abirent ipsum isthic visuri, Matth. c. XXVIII, 10-16. Marcus enim jam congregatis supervenisse Christum refert cap. XVI, 14, ut et Lucas cap. XXIV, 36. [TOLLIUS].--Habet aliquid tale Theodorus Metochita in libro Hist. Rom., ubi scilicet: Καὶ πρῶτα μὲν, inquit, ὤφθη δυσὶ γυναιξὶν ἡνίκα καὶ τοὺς πόδας αὐτοῦ κρατήσασαι κατησπάζοντο. ἔπειτα ῆ Μαγδαληνῆ μόνη ὀπτάζεται. μετὰ δὲ ταῦτα τῶ κορυφαίω Πέτρω. Ac primum quidem mulierculis (malim mulieribus) duabus visus est, cum pedibus illae comprehensum amplecterentur. Inde soli Magdalenae est conspectus, postea Petro illi summo: quae clarissimi editoris Joannis Meursii versio est. Sed cum ab una parte, secundum S. Joannis Evangelium (Cap. XX, 11 et seq.) , Maria Magdalena sola ad sepulchrum esset, quando suam illi Christus resurrectionem manifestam fecit, et Abi, ait, ad fratres meos; dic illis: Ascendo ad Patrem meum et Patrem vestrum, et ad Deum meum et Deum vestrum; ab altera vero, secundum Matthaeum (cap. XXVIII, 8) , mulieres, quibus Christus suos pedes amplexatis, Ite, inquit, ac fratribus meis renuntiate, ut in Galilaeam me istic visuri proficiscantur, a sepulchro jam longe, quando id ad discipulos mandati acceperunt, abessent; et denique secundum disertissimam Marci affirmationem (cap. XVI, 9) , Christus, cum resurrexisset mane, primo post Sabbatum die, apparuerit primum Mariae Magdalenae; his, inquam, de causis dicenda illa mihi plane videtur et vidisse prima omnium, dum sola sepulchro adesset, Dominum nostrum e mortuis redivivum, et habuisse quoque prima omnium tunc temporis mandatum ab illo de sua resurrectione discipulis indicanda. Ad phrasin quod attinet, Lactantianam esse, monet et probat Baluzius, col. 303.
 
 
-[0614A] {#pl.7.0614a}
+[614A] {#pl.7.614a}
 Quos metus comprehensionis. Videntur Apostoli, recollectis post primam illam fugam animis, postridie et tertio die convenisse in unum, et sollicitos tristesque tragoediae hujus expectasse catastrophen. Vide cap. XX Joannis, et Lucae XXIV, ubi Christus Hierosolymis, ipso resurrectionis die, cum Cleopas cum sodali apparitionem Christi discipulis undecim aliisque narrarent, ad ipsos in coenaculum accessisse narratur, in quod se metu Judaeorum contulerant, incluserantque, magna sane et tantum non inextricabili a Matthaei Marcique diversitate, quorum ille profectos in Galilaeam discipulos ad illum montem tradit, quem Jesus indicarat, hic postea Christum discipulis apparuisse tradit, quam hi duo, quid sibi accidisset, ad alios retulerant. [TOLLIUS].--Qui ea cuncta, quae antecedens viri clarissimi observatio complectitur, uno ut ipse intuitu, simulque tanquam eventa trium dierum Julianorum respexerint, hoc est, diei passionis, quo sub vesperam Jesus Christus sepulchro conditus est; posteri, quo toto jacuit sepultus; et resurrectionis, quo illucescente revixit; nae illi priorem Tollii difficultatem, haud magnam modo, et tantum non inextricabilem, ut eam vocavit, sed revera insolubilem reperient. Ita quippe, ex Matthaeo (cap. XXVIII, 1, 2, 5, 7) , Apostoli illo ipso die resurrectionis, quo prima luce angelus ad mulieres: Cito, inquit, euntes dicite discipulis ejus, quia resurrexit, et ecce praecedit vos in Galilaeam; dein Jesus ipse paulo post ad easdem (ibid. 10) : Abite, renuntiate fratribus meis, ut eant in Galilaeam; ibi me videbunt, profecti fuerint omnes in Galilaeam, in montem, quem eis condixerat Christus, ibique Dominum viderint et adoraverint. At contra, ex aliis evangelistis, jam vespera erat (Luc. XXIV, 29, 33; Joann. XX, 2, 5, 7), et coenabant Apostoli (Marc. XVI, 14) , ni jam etiam coenaverant (Luc. XXIV, 41, 42) , quando se Christus eorum collegio primum exhibuit. Quandonam igitur profecti eo die in Galilaeam, et Christum in condicto sibi monte conspicati et venerati? An post coenam denique, quia non ante? Sed ante coenam non alia ipsis eundi causa in Galilaeam per mulieres significata fuerat, quam ut ibi Christum conspicerent. Cur ergo post coenam, quo jam eum tempore viderant, in Galilaeam visendi gratia exivissent? Quorsum, dico, tam intempesta profectio? Operae pretium itaque, quoniam non ignobilis nodus est, ut eum, occasione data, pro virili solvamus.
 
 
-[0614D] {#pl.7.0614d}
+[614D] {#pl.7.614d}
 Christus, si quid cernimus, die resurrectionis semel (Matth. XXVIII, 2, 5, 7) atque iterum (Ibid. 10) per alios mandari apostolorum familiae jussit, utεἰς Γαλιλαίαν sui causa videndi proficiscerentur; qui quoniam de ejus a mortuis suscitatione dubitabant, per totum diem dare se eo versus in viam neglexerunt: quamobrem venit tandem ad ipsos Christus de nocte; neque illi amplius eo die, ullove e proxime sequentibus, ob dictum Christi jussum in Galilaeam ire cogitaverunt, multo minus contenderunt. Factum id ergo demum ab iis post octo ad minimum dies, idque sive ex casu mere fortuito, ut vulgo loquimur, sive potius ex novo Christi mandato. Confer Joannis XX, 19, 26, cum XXI, 1 et seq. Et Christus, dum id temporis in Galilaea versarentur, injunxit illis, non absens et aliorum opera, sed ipse et coram, ut ad se in certum Galilaeae montem certa die, sive etiam hora convenirent. Atque ea vice apostoli magistri sui dictis obtemperantes in montem Galilaeae profecti sunt, quem eis praescripserat, Matth. XXVIII, 16, et ad quem caeteroqui cum etiamnum e longinquo accederent, plerique quamprimum Jesum viderunt, adoraverunt, comm. 17, quidam vero abstinuerunt (ibidem), quod an is reapse foret, haesitarent, visu nimirum reliquis minus pollentes, nec ejus resurrectionem, quam tot certissimis testimoniis confirmatam vidissent, in dubium denuo vocantes, sed solam ejus praesentiam, de qua ni sibi planissime constaret, nolebant ei ipsi homini, quem strictim oculis observarent, et alii coram se ut Jesum et Deum venerarentur, religiosum ullum exhibere honorem. Confer Joan. XVI, 4 et seq. Adeo ut illud jam nobis, quod toties a chronologis sacris usurpatum est, inculcandum veniat, Distingue tempora, et conciliabis Scripturas. Aliquatenus utique in hocce argumento clariores futuras, fateor, si quemadmodum apud Lucam XXIV, 36, legimus: Ταῦτα δὲ αὐτῶν λαλούντων, αὐτὸς ὁ Ἰησοῦς ἔστη ἐν μέσω αὐτῶν; Haec autem ipsis loquentibus, stetit ipse Jesus in medio eorum; ita verba Matthaei forent: Οἱ δὲ ἕνδεκα μαθηταὶ ἐπορεύθησαν εἰς τὴν Γαλιλαίαν εἰς τὸ ὄρος οὗ ἐτάξατο αὐτοῖς αὐτὸς ὁ Ἰησοῦς. Undecim autem illi discipuli profecti sunt in Galilaeam, in montem, ubi Jesus ipse constituerat eis, ut adessent. Verum, ne quid aliud dicam, eodem quoque facere hodiernam lectionem, nemo vel mediocriter graece doctus negabit.
 
 
-[0615B] {#pl.7.0615b}
+[615B] {#pl.7.615b}
 De ista autem altera quaestione, qui verum sit, Christum Hierosolymis ipso resurrectionis die ad discipulos in coenaculum accessisse, dum Cleopas et sodalis, quo pacto sibi Christus apparuisset, undecim apostolis aliisque narrarent, tradente in contrarium Marco, Christum non ante discipulis apparuisse, quam illi duo quid sibi accidisset, ad alios retulissent, ecce istum etiam nodum, ne, cum opus est et possumus, Historiae sacrae desimus, sic extricamus. Ex Marco (cap. XVI, 12) , Christus duobus e fidelium coetu rus euntibus apparuit alia forma, quam ante mortem consueverat. Iidem autem, si ad Lucam nos conferimus (cap. XXIV) , vix Jesum ἐν τῆ κλάσει τοῦ ἄρτου cognoverant, et e suo conspectu evanuisse viderant, cum sine mora Hierosolymam rediere, ubi congregatos invenerunt apostolos, eorumque socios, qui dicerent: Vere surrexit Dominus, seque Simoni ostendit. Atque ibi tum Cleopas et sodalis, quae sibi quoque in via et in coena contigissent, narrarunt, loquendique finem eo temporis articulo fecerunt. Sed jam si ad Marcum revertimur (cap. XVI, 12, 13, 11) , plurimi ex iis, quibus ista recitabantur, quique similia prius ab aliis audiverant, nec crediderant, ne Cleopae quidem ejusque comiti fidem habuerunt; indeque de istis omnes denuo ac magis magisque disserere ac colloqui. Et dum ita illi, inquit Lucas (cap, XXIV, 36) , tam quos Cleopas ejusque socius convenerant, quam ipsummet cum itineris comite Cleopam intelligens, eadem loquebantur, stetit ipse Jesus in medio eorum; ut simul Christus sat diu post primam Cleopae et sodalis narrationem sese vivum conspiciendumque apostolis repraesentaverit, et dum una adhuc omnes de memoratis a Marco apparitionibus inter sese agerent et disceptarent. Quod si pluribus opus est, tria sunt, quae hanc totam solutionem comprobant. Unum, ταυτὰ, cum gravi accentu, non haec, sed eadem. haud raro apud idoneos auctores sonare, proτὰ αὐτὰ scilicet. Alterum vero, nullos in antiquioribus Novi Testamenti manuscriptis codicibus occurrere accentus; ut proinde si loci sensus, vel veritatis commoda requirant, tam facile in iis legere queas ταυτὰ cum gravi, quam ταῦτα cum circumflexo. Tertium denique, neutiquam verisimile esse, ut ad primam apostolorum aliorumve incredulitatis significationem Cleopas, et qui cum eo rure redibat, ibique Christum suis ipse quoque oculis conspexerat, frigide conticuerint, vel ad alia omnia, de sibi factae apparitionis veritate et gravitate parum solliciti, sermonem converterint. Potius itaque etiam pro rei merito institerint, itemque qui ipsis in coenaculum intrantibus, Christus vere resurrexit, et a Simone visus est, dixerant. Quamobrem vertere equidem, ut supra, non dubitaverim, Eadem autem illis loquentibus, id est, agitantibus et disputantibus, Christus ipse constitit in medio ipsorum.
 
 
-[0616A] {#pl.7.0616a}
+[616A] {#pl.7.616a}
 Verum ista nos longius abduxerunt: ad auctorem nostrum redimus, qui de Christi discipulis inquiens, quos metus comprehensionis ejus in fugam verterat, nullatenus apostolorum metum, ne Christus comprehenderetur, intellexit, nam eos nonnisi post ejus comprehensionem aufugisse, ex Evangelio certum est: sed metum sane iisdem ex ipso comprehensionis eventu obortum. Vide Matth. XXVI, 50, 56. Adde quoque, quae nos infra ad num. 36 notabimus.
 
 
-[0616B] {#pl.7.0616b}
+[616B] {#pl.7.616b}
 Fuerunt. Lege, fuerant. [BOHERELLUS].--Adeo in ea re doctissimo amico non repugno, ut ita ipse semper putaverim emendandum, inductus scilicet tam praecedentibus verbis, Congregavit discipulos quos metus comprehensionis ejus in fugam verterat, (tempore plusquam perfecto, non tempore perfecto vertit) quam istis maxime Lactantii, lib. IV Inst., cap. 20: Discipulis iterum congregatis, Scripturae sanctae litteras, id est, prophetarum arcana patefecit, quae antequam pateretur, perspici nullo modo poterant. Nam neque etiam ibi reperias potuerunt. Sed istam forte correctionem praeripuit utrique nostrum Columbus. Haud enim aliter excusum hoc loco in editione Aboensi, ac nostrae conjecturae legendum ferunt, licet rationem frustra quaeras in ejusdem notis.
 Ordinavitque eos. Ordinati jam erant a Christo Matthaei c. X, sed restricta missione ad Judaeos. Ut igitur et Gentibus verbum Dei praedicaretur, nova rursus ordinatione indigebant, quae se ad πάντα τὰ ἔθνη extenderet, Matth. XXVIII, 19; Lucae XXIII, 47.[TOLLIUS] .--Unice probo, totusque, ita me Deus amet, posse gaudeo hinc agnoscere virum celeberrimum, me, quidquid hactenus ab ipso dissentiens animadverterim, nulla vel malignitate, vel invidia fecisse, absit: sed ex solo summoque meo erga veritatem studio et candore, ut litteratis licet ac criticis. Caeterum, uti noster, ordinavit eos, indubie pro eo, quod Paulus, Christi ministros dispensatoresque mysteriorum Dei constituit, dixisset, aut aliquid tale (vide enim Epistolam priorem ad Corinth. cap. IV, comm. 1) , ita Suetonius in Vespasiano cap 23: Quemdam e caris ministris dispensationem cuidam, quasi fratri, petentem cum distulisset, ipsum candidatum ad se vocavit, exactaque pecunia, quantam is cum suffragatore suo pepigerat, sine mora ordinavit, hoc est, ut patet, dispensatorem instituit, vel creavit. Hugo Floriacensis narrat, Constantium ordinasse Licinium Caesarem Hispaniarum: quod etsi vir summus alienissimum pronuntiet a veritate, exemplum tamen est certissimum locutionis, quam hic habemus, licet in recentioris aevi scriptore. Tertium affert e Lactantio Baluzius.
 
 
-[0616D] {#pl.7.0616d}
+[616D] {#pl.7.616d}
 Testamenti Novi solemnem disciplinam. Id est, Baptismum. Hujus enim collatio in veteri Ecclesia solemnis erat tempore paschatis; qua de re nonnulla in notis ad Ausonii carmen paschale. [TOLLIUS].--Accepit de tota novi Testamenti disciplina clarissimus interpres Gallicus (Maucroix). Sed, ut opinor, male. Primo enim haud alia attingit hic scriptor in antecedentibus, quam quae a Christo post resurrectionem facta sunt. At nequaquam, verbi gratia, Eucharistiam post sui suscitationem a mortuis instituit (Id ante mortem praestiterat), sed baptismum, saltem quoad omnes gentes, Matt. XXVIII, 19. Et praeterea, cum in nostro auctore, post, Ordinavitque eos et instruxit ad praedicationem dogmatis ac doctrinae suae, rursumque post proximum disponens Testamenti Novi solemnem disciplinam, confestim sequatur, Quo officio repleto, circumvolvit eum procella nubis, et subtractum oculis rapuit in coelum. Et inde discipuli . . . dispersi sunt per omnem terram ad Evangelium praedicandum, sicut illis Magister Dominus imperaverat; quid primum omnium manifestius est quam τὸ Ordinavit eos, et instruxit ad praedicationem dogmatis ac doctrinae suae, illud ipsissimum esse quod apud Matthaeum legimus: Et accedens ad eos Jesus locutus est, dicens: Data est mihi omnis auctoritas in coelo et in terra; profecti ergo discipulas facite omnes gentes? Postea vero quid clarius quam τὸ dehinc disponens Testamenti Novi solemnem disciplinam, illud pariter esse quod apud eumdem Matthaeum proxime occurrit: Baptizantes eos in nomine Patris, et Filii, et Spiritus Sancti? Ac denique quid hoc evidentius quam τὸ Quo officio repleto, circumvolvit eum procella nubis, et subtractum oculis hominum rapuit in coelum, id ipsum quoque denuo esse, quod apud Marcum scriptum est (cap. XXVIII, 19) : Postquam haec locutus esset, assumptus est in coelum: apud Lucam autem in Actis: Et cum haec dixisset, adspicientibus illis, elevatus est, et nubes susceptum eum abstulit ab oculis eorum. Per illam itaque disciplinam, quae hoc loco solemnis et Novi Testamenti vocatur, haud videmus quid aliud melius, non quidem propter Christi institutionem, vel praxin primulorum Christianismi temporum, sed ex usu saeculi, verbi gratia, quarti, quo noster Cecilius scribebat, possit intelligi quam Baptismus.
 
 
-[0617B] {#pl.7.0617b}
+[617B] {#pl.7.617b}
 Cave modo, etsi Burdegalensis Ausonii versus Paschales incipiant: Sancta salutiferi redeunt solemnia Christi, et olim in Thessalia, teste Socrate, solis diebus Paschae baptizarent, et secundum Zonaram, soleret Ecclesia in magno sabbato baptismata celebrare, nec postremo aliorsum abeat Basilius, Homil. in S. Baptismum, ne ob ejusmodi loca baptismi collationem existimes non alio anni tempore usitatam fuisse solemniter in prisca Ecclesia, quam tempore Paschatis. Plerisque enim in locis, qui in Paschate baptizabant, baptizabant etiam in Pentecoste, et alicubi die quoque Epiphaniae, imo numeriosius in die Epiphaniae, quam in paschali tempore, ut ex Decretis Leonis I papae discimus, tit. 7. Tantum qui ita die Epiphaniae, seu, ut alias loquuntur, Epiphaniorum, vel interdum etiam Epiphaniarum, pro ritu sibi a praedecessoribus peculiari frequentius tingebant, a praedicto pontifice damnati sunt, utpote qui irrationabilem novitatem usurparent, ait ille, et confuso temporis utriusque mysterio nullam esse differentiam crederent inter diem quo adoratus est Christus a Magis, et diem quo resurrexit Christus a mortuis. Quin imo, inquit Petrus Blesensis, Ecclesia sub anathemate interdixit ne aliquis die Epiphaniarum baptizet, si articulus necessitatis non intercidat. Eorum vero superstitio, qui Thessalis illis, de quibus paulo ante e Socrate, similes, nolebant nisi ἐν τῶ Πάσχα accedere ad Baptismum, a nullo quidem, quod noverim, concilio, vel Ecclesiae Romanae episcopo insigniter condemnata est: sed praestricta est tamen a Joanne Chrysostomo, homil. 1 in Acta Apostolorum. Qui autem diebus simul Paschatis et Pentecostes baptizare solebant, ii diem Paschatis altero solemniorem existimabant: unde et forsan solemnis nostri loci disciplina κατ ἐζοχὴν. Tertullianus: Dein Baptismo solemniorem Pascha praestat, cum . . . passio Domini, in qua tingimur, adimpleta est . . . Exinde Pentecoste ordinandis lavacris laetissimum, seu, ut alii legunt, latissimum spatium est. Ac denique consuetudo qua uterque dies baptismo consecrabatur, nobis videtur fuisse omnium usitatissima, recepta quippe ab Ecclesiis Africanis, secundum Tertulliani testimonium ante allatum; et de qua diserte Siricius in epistola decretali ad Himerium episcopum Tarraconensem: Sequitur, inquit, de diversis baptizandorum temporibus, prout cuique libitum fuerit, improbabilis et emendanda confusio, cum hoc sibi privilegium, et apud nos, et apud omnes Ecclesias. Dominicum specialiter cum Pentecoste sua Pascha defendat, quibus solis per annum diebus ad fidem confluentibus generalia baptismatis tradi convenit sacramenta.
 
 
-[0618A] {#pl.7.0618a}
+[618A] {#pl.7.618a}
 Quo officio repleto. Malim impleto. Ideo Christus a Patre in terras missus fuerat. πίστος τῶ ποιήσαντι αὐτὸν, ad Hebr. XI, 2, ubi et ἀπόστολος καὶ ἀρχιερεὺς τῆς ὁμολογίας ἡμῶν appellatur. [TOLLIUS].--Habet lingua Gallica plurimas istiusmodi locutiones. Quapropter, et quia simul infinita dicendi genera Latinis accepta referre debemus, vix mendum equidem τῶ repleto subesse assentiri ausim; de officio vero, quid hic sonet, adi Columb., col. 393.
 Procella nubis. Ρητορικώτερον hoc Lactantii, qui hic artis, quam docebat, non oblitus est, respondetque aliquantulum τῶ ἀνεφέρετο, quod est apud Lucam, c. XXIV, 51. [TOLLIUS].
 Dispersi sunt per omnem terram, ad Evangelium praedicandum, sicut illis Magister Dominus imperaverat, etc. Locus, si quid auctor per omnem terram, moxque per omnes provincias et civitates intellexerit, curiosius, ut licet, et ob ante dicta necesse est, scire velimus, valde notabilis. Nam dispersi sunt discipuli per omnem terram, incipit ille, sicut eis Magister Dominus imperaverat. Atqui Dominus non injunxerat apostolis ut per solas gentes Romanis subjectas Evangelii causa dispergerentur, sed ut ad omnes sine ulla limitatione populos eo nomine abirent. Hinc apud Matthaeum, XXVIII, 19: Profecti, ait, docete omnes gentes: apud Marcum vero disertius (Cap. XVI, 15) : Euntes in mundum universum, praedicate Evangelium omni creaturae; Redemptor scilicet totius mundi, non illius unice portionis quae Romanis parebat. Et noster ergo, cum dicit apostolos jam inde ab assumptione Domini dispersos fuisse per omnem terram ad Evangelium praedicandum, sicut eis Magister imperaverat, tum de iisdem continuo post, et per annos 25, usque ad principium Neroniani imperii per omnes provincias et civitates Ecclesiae fundamenta miserunt, omnem totius orbis terram habitatam, omnesque pariter omnis terrae provincias et civitates lato sensu intellexit, non imperium stricte Romanum, omnesve provincias et civitates orbis simpliciter Romani. Atque ita prorsus in διαλέξει de Legibus Theodoretus: Nostri illi, inquit, piscatores ac publicani, sutorque ille noster (ὁ σκυτοτόμος, Paulo hac voce indigitato), cunctis nationibus legem evangelicam detulerunt. Neque solum Romanos, quique sub Romano vivunt imperio (καὶ τοὺς ὑπὸ τούτων τελοῦντας), sed Scythas quoque ac Sauromatas, Indos praeterea, Aethiopas, Persas, Seras, Hyrcanos, Britannos, Cimmerios et Germanos, utque semel dicatur, omne hominum genus, nationesque omnes induxerunt Crucifixi leges accipere.
 
 
-[0618C] {#pl.7.0618c}
+[618C] {#pl.7.618c}
 Adde, si paucis ad specialiora quaedam descendimus, Scythiam, verbi gratia, atque Indiam nunquam censas fuisse sub Neronis decessore Claudio inter imperii Romani provincias, et esse e caeteris Patribus qui, utcumque ex parte pseudonymi, non modo Philippum post ascensionem Salvatoris Evangelium per annos tantum viginti et unum Gentibus per Scythiam praedicasse scripserint, indeque per revelationem in Asiam reversum esse: de Thoma vero, Evangelium fuisse ab illo praedicatum Parthis et Medis, et Persis, Hircanisque, Bactrianis, et Indis, tenente scilicet Orientalem plagam, et interna Gentium penetrante (longe enim praeferenda Freculphi Freculpi lectio, quam sequimur, Isidorianae): sed quibus, quod magis est, Philippus anno 12 Claudii crucifixus fuerit et lapidibus obrutus; imo esse qui sub Melitonis Sardensis nomine tradiderint anno secundo ab ascensione Domini apostolos per orbem divisos in externis provinciis Evangelium promulgasse, quorumque proinde omnium sententia, si non plane eadem quae hujus scriptoris, saltem quam simillima fuerit necesse est, hoc est, Christi fidem fuisse ante principium Neroniani imperii longe ultra Romani fines annuntiatiam. Jure an injuria longum esset disquirere; et quousque tandem tum temporis pervenisset nemo unquam forsan paulo prudens definire audebit, ita res obscura est, et de illa sibi invicem adversantur, exempli causa, Cecilius noster, hic loci; Eusebius, lib. III Hist. Eccl., cap. 1, collato cum ultimo libri secundi; Origenes, tractatu 28, in Matthaeum; Tertullianus adversus Judaeos, sect. de nativitate Christi, sub finem; ac denique Augustinus in epistola ad Hesychium, quae octogesima est, haud procul quoque a calce. Jam satis sit ergo auctoris nostri mentem, capite tamen tertio melius adhuc declarandam, pro virili aperuisse.
 
 
-[0619A] {#pl.7.0619a}
+[619A] {#pl.7.619a}
 Magister Dominus. De Christo, citra controversiam. Quare maluit sine dubio Columbus utramque vocem littera majuscula inchoari. Sed id nihili. Alicujus vero momenti est, quod ita Magister Deus de eodem apud Lactantium occurrat his verbis: Discipuli per provincias dispersi fundamenta Ecclesiae ubique posuerunt, facientes et ipsi in nomine magistri Dei magna et pene incredibilia miracula. Sic enim firmantur quae a nobis supra, col. 603, ad hujus conjecturae fulcimentum allata sunt: Qui illuserant Deo strati jacent.
 
 
-[0619B] {#pl.7.0619b}
+[619B] {#pl.7.619b}
 Et per annos 25 usque ad principium Neroniani imperii. Constat ratio. Nam huic scriptori Jesus Christus post diem decimum kalendarum aprilis cruciatus est duobus Geminis consulibus; et sub iisdem, commoratus cum discipulis diebus duntaxat 40 post resurrectionem, fuit in coelum raptus. Et inde, secundum eumdem, apostoli per omnem terram dispersi, per annos 25 usque ad principium Neroniani imperii Ecclesiae fundamenta miserunt. Atqui, ab anni tempore quo sub duorum Geminorum consulatu Jesus Christus in coelum receptus est, usque ad primordia principatus Neronis, anni tantum sunt 25 cum mensibus 5 et aliquot diebus. Sed noster numerum, ut solet fieri, rotundavit. Distinguit porro non male post per annos 25 editio Aboensis, habetque complura Baluzius, nec parvi momenti, ad eadem verba, col. 303.
 Per omnes provincias et civitates. Id est, si vernacula Maucroixii tralatio audienda sit, per omnes provincias et civitates imperii Romani. Nec dubitandum quidem quin infra, cap. 23, Census in provincias et civitates semel missus de censu in provincias et civitates imperii Romani misso pari modo sit intelligendus, nec quin pariter, cap. 7, per concisas in frusta provincias, singulasque regiones, ac propemodum civitates multis praesidibus et pluribus officiis oppressas, intelligendae quoque veniant imperii Romani provinciae, regiones et civitates. Sed quoad nos, hic sane, ob ante dicta col. 618, non possumus non supplere potius ex praecedentibus omnis terrae, late loquendo, sicuti recens observabamus; ita ut denique, quemadmodum apud nostrum Ecclesia constituta uno modo, c. 1, sub finem, et altero, c. 12, circa medium, debet accipi, sic apud eumdem uno loco per omnes provincias et civitates, altero vero ubique in provincias et civitates, pro locorum natura res diversas connotent. Adde quae hoc ipso capite, col. 626, ad vocem justitiam, itemque col. 633 et 635, ad translatum (Neronem) et translatos (duos prophetas) dicemus.
 
 
-[0619D] {#pl.7.0619d}
+[619D] {#pl.7.619d}
 Ecclesiae fundamenta miserunt. Vide omnino et Lactantii verba, quae supra col. 618, exscripsimus, et Baluzium, col. 303, Columbum, col. 394,has voces.
 Cumque jam Nero impararet, Petrus Romam advenit. En tibi, Lector, locum quem contra Baronium caeterosque innumeros et acriores diuturnae S. Petri in urbe Roma cathedrae defensores vere pugnacem et invictum dicere possumus. Baronius enim, in Annalibus ad annum Christi 44, num. 13: Omnium, inquit, testimonio certum exploratumque habetur, jam anno secundo ejusdem (Claudii) Augusti Petrum, apostolorum principem, venisse Romam. At noster contra: Petrus Romam advenit, cum jam Nero imperaret. Hincque adeo, post repertum vulgatumve semel hoc opus, gravia illa doctorum tam protestantium, quam pontificiorum judicia, quae partim subjicere, partim indicare properamus.
 « Hujus Tractatus interventu, tandem aliquando ab inveterato errore liberamur, de S. Petri 25 annorum pontificatu. » (Praefatio editionis Oxoniensis, seu verius piissimi et reverendi, dum viveret, Oxoniensis episcopi, Joannis Felles, cujus, uti morum sanctitas excellens, et effusissima in pauperes beneficentia, mirusque animi in promovendis melioribus litteris ardor, justam semper a me venerationem habuerunt: ita memoria sit aeternum precor benedicta.)
 
 
-[0620A] {#pl.7.0620a}
+[620A] {#pl.7.620a}
 « The account that he gives of Saint Peter' s coming to Rome, cuts of the Fable of his being there for sive and twenty years. » ( Praefatio quam reverendus ipse quoque jure meritissimo episcopus Sarisburiensis, Burnetus, suae olim vernaculae tralationi, necdum praesul, praefigebat ). Quae ferme sonant: Quod Lactantius in hoc libro de B. Petri in urbem Romam adventu recitat, omnem serpendi amplius potestatem praecidit fabulae qua ipsum Romae 25 annis sedisse nugabantur.
 « Eusebius in Chronico Petri in urbem Romam adventum refert anno secundo Claudii, quam sententiam secutus est Baronius. Sed, ut inquit Valesius in notis ad Eusebium lib. II cap. 16, sententia haec refelli videtur ex Actibus Apostolorum; ex quibus constat Petrum in Judaea ac Syria semper mansisse usque ad ultimum annum Agrippae regis. Qui cum Hierosolymis Petrum in vincula conjecisset, paulo post divina eum insequente justitia, extinctus est Caesareae, ut refert Lucas. Cum igitur anno quarto Claudii mortuus sit Agrippa, ut inter omnes convenit, Petrus ante hunc annum Romam proficisci non potuit. Sed Auctor Chronici Alexandrini adventum Petri in urbem Romam adhuc tardius refert. Scribit enim Paulum venisse Hierosolymam ob controversiam de circumcisione anno sexto Claudii, eoque anno celebratum esse concilium Hierosolymitanum, apostolis nondum a se invicem disjunctis. Itaque ex ejus sententia, Petrus non ante annum 7 Claudii Romam profectus est. Denique Lactantius lib. de Mortibus Persecutorum, cap. 2, ait Petrum, cum jam Nero imperaret, Romam venisse, quae opinio verosimilior videtur. Neque enim in Chronologia pontificia Eusebio magna fides habenda, ut inferius ostendemus. Praestat hic Lactantii citati verba in medium afferre. Apostoli per annos 25, usque ad principium Neroniani imperii, etc . . . Cumque jam Nero imperaret, Petrus Romam advenit, etc . . . . Ex his viginti quinque annis, qui ad praedicationem omnium apostolorum ex aequo pertinent, orta videtur opinio de 25 annis qui vulgo tribuuntur S. Petro in sede Romana. Qui Claudio imperante Petrum Romam venisse volunt, coguntur duplicare profectionem ejus in Urbem, et duplex item ejus cum Simone Mago certamen comminisci, primo quidem temporibus Claudii, dein principatu Neronis: quod tamen a nullo Veterum proditum, ut ait Baluzius in notis ad Lactantium. Hanc etiam sententiam tuentur Papebrocius in Conatu chronico-historico ad Catalogum veterum pontificum, et Ludovicus Du Four in observationibus mss. ad Chronologiam pontificiam, quas mecum pro sua benevolentia communicavit. » (Pagius in Critica Annal. Baron. p. 39 et 40 ad ann. Per. Gr. Rom. 5536, num. 3 et 4) . Ubi utinam pari accuratione locum Papebrocii quem in animo habebat indicasset. Nos enim nullum hactenus in dicto conatu, nec in ejus appendicibus, potuimus reperire, in quo Papebrocius duplicem eam Petri in Urbem profectionem confutet, vel simpliciter neget. Et contra, « Dicam igitur, inquit ille pag. 12, num. 4, Petrum quidem Romam venisse 2 anno Claudii (quae res Eusebium deceperit), sed praevalente apud imperatorem gratia Simonis Magi . . . . . . . mox rediisse in Syriam, ibique mansisse quoad divino admonitu (si Metaphrasti credimus), vel sua propria sponte iterum Romam revertit . . . . . . . Itaque opinari volo sub initium anni 50 Romam advolasse apostolum, et mense Januario ibidem Cathedram sibi et successoribus suis constituisse; » duplicato proinde ibi loci a Papebrocio Petri in Urbem adventu, quemadmodum moris est, quin et utroque ad tempora Claudii relato; imo, priore usque ad annum illius secundum, posteriore antem non inferius quam ad decimum. Ubinam ergo Papebrocii consensus cum nostro scriptore et Pagio ponentibus Petrum Romam nonnisi Neronis principatu venisse? Sed in eo forsan ex mente Pagii agnosci debet, quod quidquid Papebrocius de gemina Petri sub Claudio in Urbem profectione statuerit, non ideo Petrum Romae 25 annis pontificem sedisse cum vulgo agnoverit, sed quindecim tantum, integrumque adeo, ut ipse locutus est, decennium exorbitanti numero viginti quinque annorum subtraxerit. At si ita est, locutus ergo fuisset paulo aliter quam fecit clarissimus Pagius. Notam porro Baluzii, ad quam respiciebat, extat nostrae editionis col. 303, ad haec verba: per annos 25. Et ob eamdem, longe ante Pagium editiones Oxoniensis et Cantabrigiensis:
 
 
-[0621A] {#pl.7.0621a}
+[621A] {#pl.7.621a}
 « Ex hoc loco eos redarguit Baluzius, qui viginti quinque annos Petro assignant quibus Ecclesiae Romanae praesideret, et cum excussa sibi viderint omnia fere subterfugia, eo redacti sunt ut duplicem Petri profectionem in Romam comminiscantur, unam Claudii temporibus, principatu Neronis alteram, contra omnium fidem, qui de ea aliquid litteris mandarunt. »
 
 
-[0621B] {#pl.7.0621b}
+[621B] {#pl.7.621b}
 Videantur nunc, si quid restat, Cuperus et Columbus suis locis: sed omnium maxime, quando in rei veritatem penitius inquirere libebit, docta mehercule et laboriosa clarissimi Frider. Spanhemii de temere credita Petri in urbem Romam profectione dissertatio, nec non illustris Salmasii tractatus de Primatu Petri.
 Petrus Romam advenit. Vide de eo Petri adventu Scaligerum ad Novum Testamentum. [TOLLIUS].--Scaligeri locus est ad istum Joh. XVIII, 31: Ἡμῖν οὐκ ἔξεστιν ἀποκτεῖναι οὐδένα. Ubi mirum quanta non dicam confidentia, sed εὐστοχία et sagacitate vir summus, cui nunquam noster innotuerat, id ipsum fere totidem verbis, quod noster olim dicturus erat, occupaverit sub finem in hunc modum: A Christi in coelum receptu ad quartum annum Neronis certo certius est Petrum Romam non venisse.
 
 
-[0621C] {#pl.7.0621c}
+[621C] {#pl.7.621c}
 Et editis quibusdam miraculis qua virtute ipsius Dei, data sibi ab eo potestate faciebat. Melius ante omnia cum Aboensi editione distinxeris, et editis quibusdam miraculis quae virtute ipsius Dei, data sibi ab eo potestate, faciebat . . . . Quae hic autem secundo loco debeant miracula intelligi, ingenue dicam, non mihi constat. Sive quia quidquid Arnobius, Sulpicius Severus, Georgius Metochita, atque alii, de Petri miraculis apud Romanos patratis speciatim recitent, noster ad nil tale descendat; sed de quibusdam tantum meminerit generatim, editis quibusdam miraculis . . . . . . Sive postea, quoniam dum Arnobius et Sulpicius Severus nonnisi Simonis Magi de coelo in terram, orante Deum Petro, vel etiam Paulo, praecipitati, mentionem faciunt, adjicit exerte Georgius Metochita fuisse in ejus praestigiatoris vestibulo canem catenae alligatum qui quosvis ad dominum injussu intrantes devoraret: voluisse autem aliquando Petrum ad Simonem Magum adire; tuncque jussisse cani, ut prior intraret, et voce humana Magistro de Petro pro foribus stante nunciaret: id vero confestim factum fuisse a cane, cunctis qui in aedibus erant obstupefactis. Sive tertio, quia cum ista miracula fabulam mere redoleant (unde et primum doctissimus Cuperus fabulam infra, tametsi altero probabilius, appellabit), Christus autem miracula longe alius naturae promisisset editum iri per apostolos, quaeque illi adeo ediderunt, imo quae et Patres edita esse ab apostolis crediderunt, sicut vel ex eorum homiliis et commentariis ad Acta apostolorum liquet: idcirco, inquam, admodum possibile sit, Cecilium nostrum respexisse potius ad aliqua melioris notae miracula tamquam Romae per Petrum facta, quam ad modo recitata quae mendacii suspicione non carent. Sive denique, quod etsi Patres solis variorum miraculorum narrationibus fidem habere debuerint, saepius tamen quam par fuit, etiam fabulosis accommodaverint, uti eadem exempla plus satis ostendunt.
 
 
-[0622A] {#pl.7.0622a}
+[622A] {#pl.7.622a}
 Verum enimvero, quaecumque demum miracula noster dicere voluerit, Patres certe, dum dubia, seu quis malit aperte fabulosa, pro veris sine malo dolo amplectebantur, eadem quoque, quod decuit, divinitus edita credebant. Nec aliter de vero miraculo Petrus in Actis, id est post celebrem illam pauperis cujusdam ab utero claudi sanationem: Viri Israelitae, quid miramini de hac re? aut quid intentos oculos in nos habetis, quasi propria potentia vel pietate effecerimus, ut hic ambulet? Per fidem in nomen Principis vitae hunc quem conspicitis ac nostis confirmavit nomen ipsius. Et Orosius similiter de cunctorum apostolorum miraculis: Pilatus . . . ad Tiberium imperatorem atque ad senatum retulit de passione et resurrectione Christi, consequentibusque virtutibus, quae vel per ipsum factae fuerant, vel per discipulos ipsius in nomine ejus fiebant. Imo, prae caeteris omnibus testimoniis, praefatio Julii, ut aiunt, Africani in Historiam Abdiae apostolicam: Verum utrum magna apostoli ostendissent prodigia in populis, an minora, non haec fragilitati humanae sunt adscribenda, sed a nobis fideliter confitendum, quia operatur ea unus atque idem Dominus Jesus Christus, qui in eis per bonam voluntatem et sensus puritatem habitat.
 
 
-[0622B] {#pl.7.0622b}
+[622B] {#pl.7.622b}
 Convertit multos ad justitiam. Locutio desumpta, ni fallor, ex ista Gabrielis ad Zachariam de Johanne Baptista, ut convertat . . . incredulos, vel, ut alii malunt, rebelles ad prudentiam justorum. Unde et erunt fortassis qui primo intuitu censeant justitiam nil hic esse aliud quam eam ipsam justorum prudentiam. Sed melius procul dubio quid nunc justitiae nomine intelligere oporteat, docet ex Lactantio et Sulpicio Severo Baluzius., col. 303.
 Deoque templum fidele, etc. Hoc est Christianorum corpus. Editio Oxon. et Cant. Optime.
 
 
-[0622C] {#pl.7.0622c}
+[622C] {#pl.7.622c}
 Qua re ad Neronem delata. Ita hic agit Lactantius, ut bonam in eo fidem desiderem. Longe enim alia ratio fuit quam quae hic affertur. Facta namque persecutio ut incensae urbis invidia in Christianos derivaretur. Sed nec tempora congruunt: imo, ut paucis dicam, manifeste haec falsa sunt. [TOLLIUS].--Recte sane, quibus Cornelius Tacitus et Sulpicius Severus lecti fuerint, visique magni, aut soli auctores, ad quos liceat attendere. Tacitus enim de Romae incendio ad annum U. C. 717, quo C. Lecanius et M. Licinius consules erant, disserens: Sed non ope humana, inquit, non largitionibus principis, aut Deum placamentis decedebat infamia, quin jussum incendium crederetur. Ergo abolendo rumori Nero subdidit reos, et quaesitissimis poenis affecit quos per flagitia invisos vulgus Christianos appellabat. Parique modo Sulpicius Severus: Abundante jam Christianorum multitudine, accidit ut Roma incendio conflagraret, Nerone apud Antium constituto. Sed opinio omnium invidiam incendii in principem retorquebat, credebaturque imperator gloriam innovandae urbis quaesisse. Neque ulla re efficiebat quin ab eo jussum incendium putaretur. Igitur vertit invidiam in Christianos, actaeque in innoxios crudelissimae quaestiones, quin et novae mortes excogitatae (ut ferarum tergis contecti, laniatu canum interirent. Multi crucibus affixi, aut flamma usti; plerique in id reservati, ut cum defecisset dies in usum nocturni luminis urerentur). Hoc initio in Christianos saeviri coeptum. Ita igitur ambo. Sed vel inde primo plus satis liquet Cornelium Tacitum et Sulpicium Severum non esse in hoc negotio nisi pro uno et eodem homine numerandos, quod quae in Sulpicii verbis uncinulis inclusimus, singula totidem fere syllabis apud Tacitum, post illa quae ex ejus Annalibus descripsimus, legantur; quod ideo ante omnia observatum volumus, ne quis nos nunc temporis propter utrumque gemina proprie credat auctoritate premi, non unica.
 
 
-[0623A] {#pl.7.0623a}
+[623A] {#pl.7.623a}
 Postea vero, si maxime gemina urgeremur, certe agnoscet, scio, ipse Tollius nunquam potuisse hunc auctorem in Historiam Sacram Sulpicii Severi incidere, eamque legere. Quid ita? Quia nempe ipsemet Tollius hoc quidquid est operis ubique Lactantio adscribit, nec ignorat quo tempore fuerit conscriptum, nimirum, cum nondum Licinius saevire coepisset in Christianos, id quod anno demum aere Dionysii 320 aggressus est: nec quousque pariter Lactantius aetatem ad summum produxerit, hoc est ad annum circiter 326: nec postremo, post quem definite annum Historiam suam Sulpicius Severus absolverit, id est non ante quadringentesimum, consulibus Stilicone et Aureliano, octoginta ferme annis post mortem Lactantii. Sicque nulla hactenus in nostro Scriptore mala fides.
 De Tacito autem, qui sub Adriano principe Annales suos exarabat, nae illum legere potuit noster Cecilius. Sed quid, si eum tamen nunquam viderit? aut legerit quidem, verum ejus, cum oportuit, non meminerit? aut etiam legerit, probeque illius meminerit, quando ea de quibus agitur scriberet, verum alios sequi maluerit auctores? An, quidquid ex istis tribus dicatur, jure tandem bona fides desiderabitur in nostro, aut manifeste falsa erunt quae hic loci leguntur? Profecto dixerit cum viro docto qui volet, mihi, ut res esse video, religio est. Primum enim Suetonius, scriptor aeque, ac quisquam alius, gravis et idoneus, ita incensam fuisse a Nerone urbem Romam, et Christianos sub eo persecutionem passos esse commemoravit, ut non modo non utriusque eventus mentionem fecerit conjunctim in uno eodemque capite, vel prioris utique eventi alicubi ante posterius, et tamquam ejus quod posteriori occasionem praebuerit, ut contra posterioris capite decimo sexto meminerit in hunc modum: Afficti suppliciis Christiani, genus hominum superstitionis novae ac maleficae; prioris vero capite demum tricesimo octavo, his verbis: Sed nec populo aut moenibus patriae perpercit. Dicente quodam in sermone communi. Ἐμοῦ θανὀντος γαῖα μιχθήτω πυρὶ. Imo, inquit, ἐμοῦ ζῶντος, planeque ita fecit: nam quasi offensus deformitate veterum aedificiorum, et angustiis flexurisque vicorum, incendit urbem tam palam, et quae deinceps, Suetonio, ut breviter dicam, ne tantillulum quidem innuente in alterutro loco, Christianorum persecutionem natam esse ex illa Romae conflagratione; sed tradente solum generaliter in primo, Christianos afflictos fuisse sub Nerone, ut hominum genus novae ac maleficae, si Diis placet, superstitionis.
 
 
-[0623C] {#pl.7.0623c}
+[623C] {#pl.7.623c}
 Deinde, quamquam in Latino Eusebii, vel potius Hieronymi Chronico, uterque casus diverso ordine recitetur, incendium tamen Hieronymus haud alio refert, quam ad annum 10 Neronis hac notula: Nero, ut similitudinem Trojae ardentis inspiceret, plurimam partem Romanae urbis incendit. Christianorum vero persecutionem quod spectat, illam ad annum demum ejusdem Neronis 14, hacque adeo simplicissima narratione posteritati traditam reperimus: Primus Nero super omnia scelera sua etiam persecutionem inter Christianos facit, in qua Petrus et Paulus gloriose Romae occubuerunt: ut manifesto Hieronymus incendium et persecutionem tamquam res plane disjunctas retulerit, quasque nullam habuisse ad se invicem causae et effectus σχέσιν existimaret. Quod melius tamen haud dubie intelligemus, si nos jam a Latino, ut ita pergam dicere, Hieronymi Chronico ad Graecum Eusebii Chronicon, vel ejusdem etiam Eusebii Historiam Ecclesiasticam, in qua fuisse eum accuratiorem, quam in Chronico, viri eximiae eruditionis non injuria pronunciant, contulerimus, solius quippe Neronianae persecutionis mentionem in Chronico primum his verbis reperturi: Νέρων ἐπὶ πᾶσι τοῖς ἀδικήμασιν αὐτοῦ τὸν πρῶτον κατὰ χριστιανῶν ἐνεδείξατο διωγμὸν, ἡνίκα Πέτρος καὶ Παῦλος οἱ θειότατοι ἀπόστολοι τῶ ὑπὲρ Χριστοῦ μαρτυρήσαντες ἐστέφθησαν ἀγῶνι. Quorum modo versionem sat idoneam ex Hieronymo describebamus. In Historia autem Ecclesiastica, Ἐνέδει δὲ ἄρα τοῖς πᾶσι . . . id est, interpretante Henrico Valesio, « Verum hoc unum adhuc illi deerat quod caeteris ejus in titulis adscriberetur, ut scilicet primus Romanorum imperatorum hostis christianae religionis diceretur fuisse . . . Sic igitur omnium divini Numinis hostium princeps et antesignanus Nero in ipsos apostolos saeviit » , absque ulla iterum incendii commemoratione, unde ista Neronis persecutio exarserit.
 
 
-[0624A] {#pl.7.0624a}
+[624A] {#pl.7.624a}
 Praeterea, quid Orosius, quem utriusque cladis cum Hieronymo, et eodem quoque, quo Hieronymus, ordine, mentionem fecisse, certum est? An ei Nero ad persequendos fideles, ut incensae Urbis invidia in Christianos retorqueretur, prorupit? Minime gentium, sicut omnibus, quibus vel semel caput septimum libri septimi fuerit lectum, constabit; ubi nempe Orosius post longam Neronianorum facinorum enumerationem (et in quorum extremo agmine urbis Romae incendium ante omnia, tum imperata senatui vis ingens sestertium ad expensas, mox plurimorum Senatorum spoliatio, dehinc omnium negotiatorum expilatio, proxime autem permultorum ex iisdem senatoribus caedes, dein porro integri fere equestris ordinis destitutio, ac denique matris, fratris, sororis, uxoris parricidia, caeterorumque omnium cognatorum et propinquorum jugulatio comparent et recensentur) statim subjungit: Auxit hanc molem facinorum ejus temeritas impietatis in Deum. Nam primus Romae Christianos suppliciis et mortibus affecit, ac per omnes provincias pari persecutione excruciari imperavit; ipsum quoque nomen extirpare conatus, beatissimos Christi apostolos, Petrum cruce, Paulum gladio occidit; Orosio proinde totam Christianorum persecutionis causam culpamque ita aperte soli Neronis in Deum impietati assignante, ut si quis ex rerum serie, quam post illum exhibuimus, conficere vellet, Christianos fuisse secundum Orosium ad vertendam in eos combustae Urbis invidiam a Nerone vexatos, posset idem simili, imo meliori jure, illuc quoque Neronis parricidia trahere; de quibus scilicet propior in dicta Orosii περικοπῆ mentio fit.
 
 
-[0624C] {#pl.7.0624c}
+[624C] {#pl.7.624c}
 Adhaec, dum de causa, propter quam Nero Christianos persecutus est, Tacitus et Orosius a se invicem tam diversi abeunt, alio etiam Pseudo-Hegesippus lectores suos ducit, Neronem quippe idcirco adversus Christianos insurrexisse, tradens quod Petrus et Paulus, Christianorum doctores, virtute suorum operum Neronem sibi adversum fecissent; hoc est, ut postea loquitur, Simonem Magum imperatori utilem et reipublicae necessarium, sustulissent.
 Postremo, quod magis est, e Theodoro Metochita, Nero longe etiam ante Romae incendium Christianos fuerat insectatus. Accidit enim ea clades C. Licanio et M. Licinio consulibus, ait Tacitus, quo tempore, monente Suetonio, Nero annum aetatis agebat 27. Atqui, secundum Theodorum Metochitam, post Claudium Nero . . . imperium 14 annos tenuit. Et hic impurissimus ἐτῶν ὡσει δέκα καὶ ἑπτὰ ὥν, πρῶτος τοῦ διωγμοῦ ἤρξατο, annos septemdecim natus, primus persecutionem inchoavit. Nec quisquam tamen hactenus, quod noverim, bonam horum omnium fidem (Suetonii dico, Eusebii, Hieronymi, Orosii, et sic de caeteris) desiderare se in hoc negotio testatus est.
 
 
-[0624D] {#pl.7.0624d}
+[624D] {#pl.7.624d}
 Quae cum ita sint, absit ut eam magis huic Auctori deesse suspicari velimus, multoque minus affirmare; quamquam fieri quidem facile queat ut non mala fide malas merces ab aliis acceperit, easdemque postea uti bonas in hoc ipso opere exposuerit. Quid plura? Deliros et deliramenta ipsemet strenue explodit sub finem hujus capitis. Et initio quinquagesimi secundi: Quae omnia, inquit, secundum fidem scientium loquor, (et) ita ut gesta sunt mandanda litteris credidi, ne aut memoria tantarum rerum interiret, aut si quis historiam scribere voluisset, non corrumperet veritatem, vel peccata illorum adversum Deum, vel judicium Dei adversus illos reticendo. Ecquis vero meliora bonae fidei indicia in ullo Auctore requirat?
 
 
-[0625A] {#pl.7.0625a}
+[625A] {#pl.7.625a}
 At enim tempora non congruunt, instat vir clarissimus. Esto vero, inquio ego. Num id perpetuo certum et indubitatum est argumentum malae fidei, nec quandoque etiam non voluntariae ἀνιστορησίας? Omnino, haud minus posterioris, quam prioris. Sed praeterea, non convenire tempora, cur dabimus? cum ne quidem quid ista sibi velit objectio divinemus, et inde alias videantur non male congruere, quod quae hic quatuor ad doctrinam temporum pertinentia a nostro Cecilio ponuntur (Petrum, quando jam Nero imperabat, Romam venisse; eumdem postea multos ibi ad justitiam convertisse; Neronem deinde primum omnium post Ecclesiam semel constitutam persecutum esse Dei Servos; denique servos Dei Petrum et Paulum fuisse Neronis jussu in ea persecutione interemptos), haud solum isto pacto inter se cohaereant quotquot sunt, verum singula insuper talia sint ut nullum ex iis ulli anno certo alligetur ab auctore, possintque adeo, servata dicti ordinis ratione, tam bene, si sit opus, cum hoc, quam cum illo anno connecti, id est, verbi gratia, Petri in urbem Romam adventus cum anno 4 imperii Neronis, si a Christi in coelum receptu ad quartum annum Neronis certo certius sit, Petrum Romam non venisse, quod olim ponebat Josephus Scaliger; tunc quippe Petrus belle huic Scriptori, cum jam Nero imperaret, Romam advenerit, vel cum primo utique Neroniani imperii, si secundum recentissimam Pagii sententiam, primus Petri in urbe Roma sedentis annus cum primo imperantis Neronis inchoandus est, quia tunc quoque egregie a nostro: Cum jam Nero imperaret, Petrus Romam advenit, scriptum fuerit. Uno igitur verbo, ni, exempli causa, luce meridiana clarius ostendatur, Petrum nunquam fuisse Romae, quod non videtur contendere Tollius, vel nullam unquam extitisse sub Nerone persecutionem, quod Tollius non negat, aut Petrum et Paulum nunquam esse sub illa martyrio affectos, quod a nemine, opinor, potest probari, tempora, meo judicio, congruent semper hic loci, quantum satis est.
 
 
-[0625C] {#pl.7.0625c}
+[625C] {#pl.7.625c}
 Damnata vetustate. Non ut vetustate simpliciter, et, quod aiunt, sine addito: sed ut vetustate erroris, quomodo locutus est alicubi S. Cyprianus. Atque ita superiori saeculo Majores nostri, damnata vetustate errorum Ecclesiae Romanae, ad eampse religionem novam, de qua modo noster Cecilius, transiverunt. Eant ergo, qui nos Majoresve nostros damnasse vetustatem clamitant. Habemus, quorum exemplo, plaudentibusque purioris Ecclesiae Patribus, gloriemur esse Novatores, Novatorumve filii 3 .
 Ut erat execrabilis . . . . . tyrannus. Sic cap. IV, execrabile animal Decius, de imperatore Decio.
 Ac nocens. Nil leve, nunc quidem, hoc epitheto significari jam monuimus; nec immerito, liceat dicere. Nam praeterquam tyrrano, et omniuam tyranno, et omnium forte tyrannorum maximo Neroni tribuitur, praecedit de eodem elogium alterum execrabilis, id est omnium elogiorum odiosissimum. Et denique: Nec tamen, ait Cicero, ut hoc fugiendum est (eloquentiam scilicet ad bonorum pestem perniciemque convertere), item habendum est religioni, nocentem aliquando, modo ne nefarium impiumque, defendere. Quo ex loco cum nocentem quandoque de nefario et impio apud Romanos dictum esse, nemo non videat, et apud nostrum toties impii, impiae manus, sacrilegi, et similia de Persecutoribus occurrant, quid clarius quam hic τὸ nocens idem esse atque nefarius, impius, sacrilegus? En tamen, quominus dubites, elegantissimum Martialis epigramma, ubi apertissime eadem vox impium et sacrilegum, quasi dicas insigniter nocentem, indigitat. Lege modo: DE PISCIBUS BAJANIS. Bajano procul a lacu monemus, Piscator, fuge, ne nocens recedas. Sacris piscibus hae natantur undae, Qui norunt dominum, manumque lambunt Illam, qua nihil est in orbe majus. Quid, quod nomen habent et ad magistri Vocem quisque sui venit citatus. Hoc quondam Lybis improbus profundo Dum praedam calamo tremente ducit, Raptis luminibus repente caecus Captum non potuit videre piscem, Et nunc sacrilegos perosus hamos, Bajanos sedet ad lacus rogator. At tu, dum potes, innocens recede, Jactis simplicibus cibis in undas, Et pisces venerare dedicatos. (Mart., Ep. lib. IV, ep. 30.) Quare sint igitur quoque, c. 1: Nocentes animae, quas, qui justos excarnificaverunt, coelestibus plagis et cruciatibus meritis profuderunt, animae impiae et nefariae quae, nec verum Deum, nec ejus servos veneratae sint; itemque, c. XLIX: Nocens spiritus quem Maximinus detestabili mortis genere efflavit, spiritus impius et sacrilegus.
 
 
-[0626B] {#pl.7.0626b}
+[626B] {#pl.7.626b}
 Excidendum. Editio Oxoniensis et Cant., excindendum. Sed stare manuscripti codicis lectio optime potest. Vide Columbum, col. 394.
 Delendamque justitiam. Quid jam noster proprie per justitiam intelligat interpretatur capite sequenti his verbis: Postquam vero ad persequendum justum populum, etc., quin et istis capitis IV: Extitit post annos plurimos execrabile animal Decius, qui vexaret Ecclesiam. Quis enim justitiam, nisi malus, persequatur? Justitia itaque hic loci Ecclesia est, seu justus populus, quem et mox, hoc ipso capite, populum Dei et servos Dei appellari videbis. Norunt rhetorum filii, qua orationis figura scelus pro scelesto homine, et similia sexcenta quotidie in quibusvis auctoribus offendantur. Sed hic quidem vix ullum, opinor, isto Petri exemplo aptius est: Coelos novos ac terram novam secundum promissum ejus expectamus, in quibus justitia habitat; quippe cum ibi quoque justitia, ut verba jacent, nil aliud sit quam justus Dei populus. At nunc ubinam, si non consummatam, tentatam saltem fuisse dicemus istiusmodi justitiae deletionem a Nerone? An Romae solum, cum doctissimo Dodwello in dissertationibus Cyprianicis? Aut num vero ubique per imperium romanum, cum eruditissimo pariter Pagio, in sua Annalium Baronianorum critica? Omnino, quin noster, ex Pagii sententia, ubique per omnes imperii romani provincias dicere voluerit non dubitamus; ob hanc scilicet orationis seriem: Qua re ad Neronem delata, cum animadverteret, non modo Romae, sed ubique quotidie magnam multitudinem deficere a cultu idolorum, et ad religionem novam, damnata vetustate, transire, ut erat execrabilis ac nocens tyrannus, prosilivit ad excidendum coeleste templum, delendamque justitiam. Ubi enim terrarum excidendum videri debuit Neroni templum coeleste, delendaque justitia, quam ubi magnam quotidie multitudinem a cultu idolorum deficere intelligebat, et ad religionem novam, damnata vetustate, transire? Atqui, secundum nostrum, Nero id non modo Romae, sed ubique quotidie accidere animadvertebat. Et ubique igitur, non Romae tantum Nero, secundum eumdem, prosilivit per sua edicta, et per praefectos ad delendam justitiam.
 
 
-[0626D] {#pl.7.0626d}
+[626D] {#pl.7.626d}
 « Sed enim, inquit Dodwellus, non aliorum certe christianorum illa potuit esse persecutio quam eorum qui Romae versarentur. Nam utcumque iniquos persecutores existimemus, qui Roma aberant, in illos nulla erat vel specie tenus verisimilis ratio cur intentaretur urbis incendium. Aliam itaque persecutionem comminiscantur necesse est quam illam, cujus meminit Tacitus, si quos alios praeter quam Romae christianos in ea passos comminiscuntur. At quo illam tandem idoneo testimonio fuisse confirmabunt. »
 
 
-[0627A] {#pl.7.0627a}
+[627A] {#pl.7.627a}
 Verum ecce, ut hinc merito exordiar, quae Pagius ad ista nuperrime responderit: « Dodwellus, inquit, num. 11, immo 13, Dissertationis Cyprianeae 11, agnoscit quidem ingentem multitudinem in persecutione Neroniana passam, sed eorum tantum christianorum qui Romae versabantur; cum qui Roma aberant in illos nulla esset vel specie tenus verisimilis ratio cur intentaretur urbis incendium. Sed levis haec ratio. Nero quippe, non vero christiani, auctor incendii; ideoque edictum non tantum ad christianos Romae agentes vexandos, sed ad universam sectam per imperium romanum abolendam emissum, ut ex his Lactantii, lib. de Mortibus persecutorum, c. 2, verbis intelligimus: Cum animadverteret (Nero) non modo Romae, sed ubique quotidie magnam multitudinem deficere a cultu idolorum . . . prosilivit ad excindendum coeleste templum, etc. Haec itaque persecutio non localis, sed universalis fuit. Nec refert, quod Tacitus de iis quae in provinciis adversus christianos gesta sermonem non habeat, cum Suetonius in Nerone, c. 16, persecutionem ad urbem Romam non restringat. Affecti suppliciis Christiani, genus hominum superstitionis novae ac maleficae, inquit, Suetonius. » Haec ergo et totidem verbis Pagius in dicta Critica, suo loco.
 
 
-[0627B] {#pl.7.0627b}
+[627B] {#pl.7.627b}
 Immo, cum subjectam inscriptionem Gruterus inter alios, et Josephus Scaliger, ipse tamen de ejus sinceritate dubitans, protulerint, eamdemque ille in ruinis pagi Marquesiae, in Lusitania, hic vero in Hispania, loco Pisvergae vocato, extare monuerint:
 NERONI CL. CAIS. AVG. PONT. MAX. OB. PROVINC. LATRONIB. ET. HIS. QUI NOVAM GENERI. HVM. SVPERSTITION. INCVLCAB. PVRGATAM;
 vel ut Scaliger edidit:
 
 
-[0627C] {#pl.7.0627c}
+[627C] {#pl.7.627c}
 NERONI CLAVDIO CAESARI AVG. PONT. MAX. OB PROVINCIAM LATRONIBVS ET HIS QUI NOVAM GENERI HVMANO SVPERSTITIONEM INCVLCARANT PVRGATAM.
 Pagius superioribus contra Dodwellum argumentis non contentus, haud simpliciter praeterea Scaligeri de dicta inscriptione dubitationem in eo vanitatis arguere, quod nullam plane Scaliger suae suspicionis rationem in medium attulerit; sed contendere simul nunquam etiam cum fundamento posse afferri. Quin et idem alibi observare, in illa sine dubio inscriptione generalem, quam posuit, Neronis in omnes ubique christianos crudelitatem idcirco tangi, quod ibi christiana religio, quemadodum et a Suetonio recens citato, et in antiqua inscriptione Diocletiano dicta, superstitio appelletur; et ex ea itaque deducendum non tantum in Hispaniis ejusmodi de prostrata Christi religione tropaea fuisse erecta; sed et in aliis provinciis similiter factitatum esse. Praesertim cum Orosius (libro, ait Pagius, IX, verum septimo dicendum erat, c. 7, videndumque alias cur subjecta ab ipso Orosii verba tantopere a vulgatis editionibus initio et in fine differant) de Nerone scripserit: Denique omnibus flagitiis suis hoc etiam addit, quod primus Romae Christianos suppliciis et mortibus affecit, ac per omnes provincias persecutione excruciari imperavit, ipsum quoque nomen extirpare conatus, beatissimos apostolos Petrum cruci affixit, Paulum capite gladio secuit. Ubi etiam denuo Pagius pro clausula: « Quod martyrium, ait, anno sequenti contigit; ideoque persecutio, quae hoc anno Romae coepit, intra illud tempus in alias provincias propagata: ni, quod verisimilius, edictum in omnes statim provincias missum fuerit. »
 
 
-[0628A] {#pl.7.0628a}
+[628A] {#pl.7.628a}
 Et nos jam, ut de nostro quoque aliquid cunctis istis addamus (quatenus nimirum valide confirmant, Neronem ad excidendum ubique Dei populum prorupisse), ideo minus habere Dodwellum, quae iis regerat, arbitramur, quod, dum pugnat, nullam vel specie tenus verisimilem fuisse rationem cur Christiani, qui Roma aberant, urbis incendio arguerentur, secure ille ob Taciti auctoritatem ponit, primo id incendii Neronianae Christianorum persecutioni praevisse, deinde autem eidem simul vexationi occasionem dedisse. At praeterquam hujus scriptoris hypotheses manifesto ab illis Taciti diversae sunt, multa paulo ante e Suetonio, Hieronymo, Orosio, atque aliis, adduximus, quae vel Neronis persecutionem incendio anteriorem faciunt, vel posteriorem quidem, sed quam ab illo ortam non dicunt. Et, ut maxime anteriorem fuisse non contendamus, haud videmus, fateor, quinam pulchre et perspicue ostendere quisquam valeat, impossibile esse, ut post Romae incensionem Nero fideles ubique per imperium romanum solo christianismi nomine fuerit persecutus; aut si non solo, Romae tandem ut incendii reos, propter Taciti testimonium, ubique vero, et re nata, tamquam homines malefice superstitioni addictos, propter alia aliorum loca, licet reapse utriusque culpae insontes. Prorsus uti Susis Mardochaeum ob neglectum salutationis officium, omnes autem Judaeos, occasione data, per centum et viginti septem provincias imperii Assueriani tamquam hominum nationem, qui leges ab omnium gentium legibus alienas haberent, neque regiis parerent edictis, Aman Assueri nomine decreverat interfici.
 
 
-[0628B] {#pl.7.0628b}
+[628B] {#pl.7.628b}
 Notandum sedulo, quod superest, nostrum quidem de Nerone, Prosilivit ad excidendum coeleste templum, delendamque justitiam, dicere; neutiquam vero, excidit, vel delevit. Voluit enim revera excidere et delere. Imo, ut cum Orosio loquar, ipsum quoque nomen extirpare conatus: sed frustra; quae et sors postea Diocletiani, nisi suum fortassis finem Nero in illa assecutus sit Provincia, de qua allatae superius inscriptiones meminerunt. Videant qui nuperrime numismatibus et similibus inscriptionibus de Haeresi, quam vocant, extincta gloriati sunt, annon incassum quoque ad excidendum coeleste templum prosiliverint.
 
 
-[0628C] {#pl.7.0628c}
+[628C] {#pl.7.628c}
 Et primus omnium (Nero) persecutus Dei servos. Rotunde dicam. Nil minus verum, si res ipsa spectetur, et ad singularia, qualia hic scriptor subjicit, exempla attendamus. Cur illi enim Nero primus omnium, non dico cum Eusebio imperatorum, nam id noster nuspiam addidit, vel innuit; sed primus omnium simpliciter, adeoque hominum, Dei servos persecutus est? Quia, ut habetur in sequentibus, Petrum cruci adfixit, et Paulum interfecit. Atqui longe antea, sub Tiberio, Herodes Antipas Joannem Baptistam iniquissime decollaverat; et sub eodem, vel, ut alii volunt, sub Caligula, Judaei Stephanum lapidibus obruerant: sub Caligula autem, vel, ut rursus aliis placet, sub Claudio, Jacobus, Joannis frater, ab Herode Agrippa fuerat interfectus, et Petrus conjectus in vincula. Imo, si a singularibus istis quorumdam fidelium martyriis, aut vexationibus ad generaliores Ecclesiae persecutiones transierimus, Tiberii, vel Caligulae certe, si quis cum vulgo malit, principatu, ipsoque die quo Stephanus ille protomartyr lapidatus est, Facta est, ait Lucas in Actis (cap. VIII, 1) , persecutio magna adversus Ecclesiam quae erat Hierosolymis, et omnes dispersi sunt per regiones Judaeae; et Samariae praeter apostolos: unde Georgius Syncellus ad annum mundi 5537, Divinae vero Incarnationis 37, imperantis autem Tiberii 20 aut 21: Hoc anno, inquit, persecutione in Ecclesiam excitata, fidelium plerique dispersi sunt, ad quos, fidelium in dispersione constitutorum praefixo titulo, Catholicam Epistolam Jacobus frater Domini scripsit. Quid quod perillustri Cupero, itemque Lipsio ad Taciti Annales, videntur non immerito Christiani, qui sub Claudio Romae degebant, Judaeis illis accensendi, qui a Claudio male habiti sunt, id est, quos Claudius, Luca (Act. Apost. XVIII, 2) et Suetonio testibus Roma coegit excedere. Cur ergo utrumque motum Cecilius noster non numeravit inter persecutiones, nec aliter tandem in speciem de Nerone locutus, quam cum de eodem Sulpicius Severus. « Qui, non dicam, inquit, regum, sed omnium hominum, et vel immanium bestiarum sordidissimus, dignus exstitit, qui persecutionem in Christianos primus inciperet. » Nempe quod hic auctor « nequaquam imperatorum aliorumve qualescumque persecutiones, eorumque poenas jam inde ab Ecclesia post Christi Assumptionem constituenda exponere fuerit aggressus: » sed tantum « a principio, ex quo est Ecclesia constituta. » Ex hoc autem secundo Ecclesia Christiana haud ante constituta fuisse censenda est quam postquam, apostoli per annos 25, usque ad principium Neroniani imperii per omnes provincias ac civitates fundamenta Ecclesiae miserunt. Et nostro igitur scriptori Nero optime, caeteris caeterorum persecutorum per illos 25 annos vexationibus de industria praetermissis, dicitur primus omnium Dei servos persecutus. Supple, post Ecclesiam semel constitutam. Vin' auctoritate, quae nostra sit major, urgeri? Extat apud Augustinum de Civitate Dei, libro XVIII, caput 52, cum hoc lemmate: « An credendum sit, quod quidam putant, impletis decem persecutionibus quae fuerunt, nullam superesse, praeter undecimam, quae in ipso Antichristi tempore sit futura. » Lege illud: et an aliud quam quod jam monuimus, opus sit facto, tecum cogita, cum ad haec veneris: « Primam (persecutionem) computant a Nerone . . . . Sed . . . quid . . . qui hoc sentiunt, dicturi sunt de persecutione, qua ipse Dominus crucifixus est? In quo eam sunt numero posituri? Si autem, hac excepta, existimant conputandum, tamquam illae numerandae sint, quae ad corpus pertinent, non qua ipsum caput est appetitum et occisum, quid agent de illa, quae postea quam Christus ascendit in coelum, Hierosolymis facta est, ubi beatus Stephanus lapidatus est, ubi Jacobus, frater Joannis, gladio trucidatus est, ubi Apostolus Petrus ut occideretur inclusus est, et per Angelum liberatus; ubi Saulus, qui postea Paulus factus, vastabat Ecclesiam; ubi ipse quoque jam fidem quam persequebatur evangelizans, qualia faciebat est passus, sive per Judaeam, sive per alias gentes, quacumque Christum ferventissime praedicabat? Cur ergo eis a Nerone videtur ordiendum, cum ad Neronis tempora inter atrocissimas persecutiones, de quibus nimis longum est cuncta dicere, Ecclesia crescendo pervenerit? Quod si a Regibus factas persecutiones in numero existimant esse debere, Rex fuit Herodes, qui etiam post ascensum Domini gravissimam fecit. » Hactenus ergo Augustinus.
 
 
-[0629C] {#pl.7.0629c}
+[629C] {#pl.7.629c}
 Et primus omnium (Nero) persecutus Dei servos, Neque enim illud verum est, quod illi Martyrologiorum Menologiorumque consarcinatores putant, tam multos imperatorum fuisse persecutores. Qui scripsit sub Constantino Lactantius, paucos ante Diocletianum in eo persecutorum albo recensuit: Nerorem duntaxat, Domitianum, Decium, Valerianum, atque Aurelianum. Convenitque, pro aetate sua, cum Lactantio Tertullianus; nec enim alios ille ante se quam quos Lactantius persecutores imperatores agnoscit, Neronem atque Domitianum. [DODWELLUS].
 
 
-[0629D] {#pl.7.0629d}
+[629D] {#pl.7.629d}
 Petrum cruci adfixit. Hoc in Petro supplicii genus Joannes, c. XXI, 19, confirmare videtur, respiciens ad Christi verba, ἐκτενεῖς τὰς χεῖράς σου. Alias enimἐκ τοῦ ζώννυσθαι καὶ τοῦ ἀπάγεσθαι ὄπου τις οὐ θέλει, genus mortis significari non poterat, sed quidem in carcerem et vincula conjectio; etiam absque capitali supplicio. [TOLLIUS].-- Et Paulum interfecit. Tria sunt, ob quae non injuria videri possit scriptum quondam fuisse, et Paulum gladio interfecit. Unum, quod Paulum gladio periisse, collo scilicet deciso, communis sit Veterum sententia. Alterum autem, quia cum noster oratorias leges calluerit, et in antecedentibus martyrium Petri memorans instrumentum simul martyrii nominaverit, Petrum cruci affixit vix potuerit non continenter, et Paulum gladio interfecit, subjicere. Praesertim, cum ex ejusmodi regulis apud Sulpitium Severum legamus: Paulus ac Petrus capitis damnati, quorum uni cervix gladio desecta, Petrus in crucem sublatus est; parique modo apud Orosium: ( Nero ) beatissimos Christi apostolos, Petrum cruce. Paulum gladio occidit; rursumque itidem apud Pseudo-Hegesippum: Alter cruce, alter gladio necatus est; Graece autem apud Theodorum Metochitam:Ὡ Νέρων τὸν Πέτρον ἐσταύρωσε, τὸν δὲ Παῦλον διὰ ξίφους ἐτελείωσεν. Tertium denique, quoniam tantum abest ut Latinis Patribus interficere, vel interfici, curta locutione specialiter et proprie decollare, vel decollari significent, ut ii contra quandoque, verbi gratia, interficere breviter, pro crucifigere posuerint, nonnunquam autem interfici, pro praecipitari in flumen, et mergendo necari. Tertullianus de Synagoga, quae Christum, quod omnes norunt, securi non feriit, sed crucifixit: Omnis, inquit, Synagoga filiorum Israel eum (Jesum) interfecit, dicentes ad Pilatum, et quae sequuntur. Latinum vero Eusebii Chronicon de Quirino martyre, quem totum, hoc est, non prius decollatum, ethnici in fluvium praecipitarunt, et hi postea vel illi mergendo interemerunt. « Quirinus, episcopus Sciscianus, pro Christo gloriose interficitur. Nam manuali mola ad collum ligata, e ponte praecipitatus in fluvium diutissime supernatavit, et cum spectantibus collocutus, ne suo terrerentur exemplo, vix orans, ut mergeretur obtinuit. » Cogitent interim eruditi, ni molestum est, an hoc ipso, quod ita interficere in crucifigendi et submergendi significatione, manante nimirum a generali, qua pro occidere et e medio tollere ponitur, usurpatum invenimus, non potuerit quoque hic auctor, neglectis rigidioribus oratorum praeceptis, interfecit, sine ulla gladii mentione, de Paulo securi caeso adhibere.
 
 
-[0630C] {#pl.7.0630c}
+[630C] {#pl.7.630c}
 Nec tamen abiit impune. Simili phrasi noster infra de sene Maximiano: Quia semel abiit impune, etc. initio cap. 33.
 Respexit enim Deus vexationem populi sui. Pauci, credo, alludi hoc loco ad istum Exodi cap. III, 7: Vidi, vidi afflictionem populi mei, si non jam ex sese intellexerunt, nunc a me admoniti negabunt. Eo magis quod, cum olim 70 Interpretes Hebraea verba reddiderint, Ἰδῶν εἶδον τὴν κάκωσιν τοῦ λαοῦ μοῦ, Beza superiori saeculo illorum tralationem (Act. VII, 34), expresserit in hunc modum: Vidi, vidi vexationem populi mei, quae et forsan veteris editionis Italae versio erat. Extare certe etiamnum pluribus locis vexationis vocem in Vulgata, durioreque sensu, quod magis est, hoc est, pro graviori afflictione et persecutione, nemo nisi injuria dubitaret. Nam apud Jeremiam, cap. XXIX, 18, v. c. de Sedecia ejusque principibus, Dabo eos, inquit Dominus, in vexationem afflictionemque omnibus regnis terrae. Sicque alibi apud nostrum, vel Sulpicium saltem Severum, ne de aliorum testimoniis sim sollicitus, vexatio et vexationes, pro persecutionibus; itemque vexare et vexari, pro persequi, aut. persecutionem pati. Sulpicius etenim ipse quoque, lib. I Hist. Sac.: « Visum est mihi, ait, non absurdum, cum usque ad Christi crucem apostolorumque actus per sacram Historiam cucurrissem, etiam . . . . . excidium Hierosolymae, vexationesque populi Christiani, » etc., decem, quas vocant, persecutiones intelligens. Unde postquam, libro II, de singulis dicere aggressus, et ad quartam usque progressus, Quarta, inquit, sub Hadriano persecutio numeratur, moxque similiter de quinta: Sub Aurelio, Antonini filio, persecutio quinta agitata; sextam deinde vexationis nomine, tamquam prorsus synonymo, indigitat his verbis: Sexta, Severo imperante, Christianorum vexatio fuit. Vexationis alias vocabulum in ista Tertulliani oratione morbum significare non ignoramus: « Plerosque hoc opus (exomologeseos) ut publicationem sui aut suffugere, aut de die in diem differre praesumo, pudoris magis memores quam salutis; velut illi qui in partibus verecundioribus corporis contracta vexatione, conscientiam medentium vitant. » Sed quid cuique loco conveniat attendendum. Et de caetero, quin in eo, qui nobis vere prae manibus, noster vexationem populi sui passivo sensu, pro vexatum suum populum, idque de Ecclesia Dei christiana dixerit, nullus ambigendi locus est, tam ob haec verba cap. 4: Extitit enim execrabile animal Decius qui vexaret Ecclesiam, et ista simul Jeremiae cap. XXXI, 33: Ero eis in Deum, et ipsi erunt mihi in populum, quae certissime ad novi foederis fideles pertinent, quam quod de alia quavis interpretatione, non dicam cogitare, sed vel somniare, foret absurdissimum. Et sic supra passive quoque: Quos metus comprehensionis ejus in fugam verterat, pro Quos, eo comprehenso, metus in fugam egerat.
 
 
-[0631B] {#pl.7.0631b}
+[631B] {#pl.7.631b}
 Dejectus itaque fastigio imperii. Cave, ne ob proxime sequentia, ac devolutus a summo tyrannus impotens. legendum hic pariter necessario credas, Dejectus itaque e fastigio imperii. Saepius enim post id verbi in melioribus Auctoribus latinis praepositio de, vel ex, eleganter relicta est subaudienda. Cicero in oratione pro Muraena: His hoedinis pelliculis praetura dejectus est; et 2 in Verr.: Pollicitus est quantum vellent pecuniae, si me aedilitate dejecissent. Ibidem alio loco, dejicere honore reperies, uti et apud Livium plus semel.
 Nusquam repente comparuit. Fabulae. Miror autem Christianos veteres tam splendide mentiri solitos, quorum mendaciorum si contexere catalogum luberet, tota iis plaustra impleri possent, atque una cum Sibyllinis carminibus ad anus vetulas mitti.[TOLLIUS] .--Licet quae hic et proxime quoque de Nerone, non a nostro solum Cecilio, sed a quibusdam praeterea Christianis, ejus, uti nil ponere vetat, aequalibus dicuntur, talia sint ut ea ego sine mora fabulosissima esse, viro docto concedam; vellem nihilominus acrem istam in nostrum caeterosque antiquiores ecclesiasticos Scriptores censuram non strinxisset, aut in aliam saltem occasionem magis opportunam distulisset. Nam nunc quidem, si non undique, haud parum tamen tam nostri, quam quorumvis insuper veterum Christianorum candorem honoremque tuetur insignis Taciti locus, quem Columbus ex libro II Histor. cap. 8 adduxit. Res tota, quoniam non indigna est quae paulo accuratius explicetur, sic habet.
 
 
-[0631C] {#pl.7.0631c}
+[631C] {#pl.7.631c}
 Ex hoc scriptore, Nero, seu, ut verius dicam, Neronis a sese interfecti cadaver nusquam repente comparuit, ut ne sepulturae quidem locus in terra tam malae bestiae apparerat. Eaque reapse et unice ipsius sententia. Contra autem, ex illis quibusdam, quos perstrinxit, Christianis, non Neronis cadaver jam extincti, sed Nero ipse vivus vidensque nusquam repente comparuit, et certum in locum translatus, vivus ibi reservatus est. Tacitus vero in laudata Pericope: Sub idem tempus, ait (facta non longe ante mentione sacramenti Othonis, quod uterque exercitus, hoc est, unus Vespasiani, alter Muciani, octavo circiter mense ab obitu Neronis acceperant), Achaia atque Asia falso metu exterritae, velut Nero adventaret, vario super exitu ejus rumore, eoque pluribus eum vivere fingentibus credentibusque. Quare primum omnium, ex Tacito, post Neronis mortem sparsi fuerunt varii super illa rumores, unusque aliquis inter caeteros hujusmodi, ut si cui ejus occasione vivere adhuc Neronem fingere liberet, posset facile apud multos fidem invenire. Deinde, qui id fingerent, octavo, plus, minus, mense, quam obierat, inventi sunt. Tertio, complures simul reperti, qui non modo fabulam non respuerent et confutarent, sed fide adeo bona admitterent, ut miserrime exterrerentur, velut Nero adventaret. Et denique, qui rem ita tum finxerunt et credere coeperunt, ii duplici de causa nequaquam Christiani, verum manifeste ethnici erant. Una, quoniam multorum quidem ex ethnicis interesse poterat fingere, Neronem fuisse adhuc superstitem, non vero pariter Christianorum. Altera autem, quia Tacitus in allato loco nullam plane Christianorum mentionem facit, sed Achaiae tantum et Asiae, in quibus plures Neronem post ejus exitum vixisse finxerint, crediderintque: unde palam nonnisi ethnicos debere intelligi colligendum est. Quae cum ita sint, ubi jam noster, oro, vel deliri, de quibus mox loquetur, Christiani tam splendide mentili sunt?
 
 
-[0632A] {#pl.7.0632a}
+[632A] {#pl.7.632a}
 Omnino si, ut decet, de fictionis auctoribus ante omnia quaestio est, nulla istius culpae portio vel in hunc, vel in illos conjicienda: sed, ut liquet, ethnicis imputanda tota quanta est. Sin autem postea de fide, quae fictioni habita, creditam certe; quin et cum insigni valde ἐπιμέτρω admissam fuisse eam fabulam a delirantibus nostri Cecilii Christianis agnoscimus. Sed primo, noster nec fictionem, nec ἐπίμετρον admittebat; credensque, uno verbo, Neronis semel defuncti cadaver nuspiam apparuisse, negabat alias, tam Neronem nunquam priore Christi saeculo obiisse, quam eum adhuc saeculo quarto alicubi terrarum superfuisse, adeo, dum utrumque negaret, ab omni splendido mendacio alienus, ut pro ipsissima veritate contra vanas naenias pugnaret. Secundo vero, quod ad ejus aequales utriusque fabulae defensores, eorum sane causa longe minus favorabilis. Sed tamen quod octo fere post Neronis obitum mensibus plures in Achaia et Asia ethnici, nimia quidem credulitate, sed nulla utique egregie mentiendi deliberatione, Neronem adhuc vivere, in animum inducebant, (id enim, puto, mentiri nullo pacto voluissent, ut falso dehinc metu exterrerentur) quidni ita quoque ejus aetatis Christiani, et inde alii, in animum induxerint? Per errorem, inquam, potius quam vera ipsorum culpa. Credulitas error est magis quam culpa, scribebat olim Plancus Ciceroni, et quidem in optimi cujusque mentem facillime irrepit; ut vel hic, ubi de Christianis sermo est, cavere sedulo oporteat, ne illos splendide mentitos esse dicamus. Et quanto igitur amplius, ubi de isto auctore agitur? Qui cum fictionem, fictionisque appendicem sannis exceperit, id unum evidenter peccavit quod ei prae caeteris rumori fidem super Neronis exitu putaverit adhibendam, qui olim Neronem nusquam subito comparuisse sparserat in vulgus, quemque de Neronis cadavere sine dubio intelligendum ethnici, quorum intererat aequivocatione abuti, ad Neronem ipsum paulo post ejus mortem quasi etiamnum vivum retulerant, et Christiani postea eorum exemplo aliis de causis. Adde quod, cum etiam Romae, e Suetonii loco plene mox describendo, non defuerint, qui vel post Neronis funera modo ejus imagines praetextatas in Rostris proferrent, modo edicta, quasi viventis et brevi magno inimicorum malo reversuri, haud possent illi aliter Neronem in vivis adhuc esse dicere, quam una affirmando, eum, dum more majorum puniendus quaereretur, derepente evanuisse, et justa, quae nativo Neronis corpori soluta fuisse putarentur, nonnisi supposititio facta esse: neque porro talia affirmare, quin viventibus victurisque postea Christianis plus aequo facilioribus tales de Nerone fabulas credendi asserendique occasionem darent, quales in hoc capite noster ponit, aut oppugnat.
 
 
-[0632D] {#pl.7.0632d}
+[632D] {#pl.7.632d}
 Ut ne sepulturae quidem locus in terra tam malae bestiae appareret. Contra Suetonium, qui docet eum funeratum fuisse impensa ducentorum millium. Ed. Ox. et Cant.
 Ita dictae editiones e Baluzio, ut videre est supra, col. 304. Neque vero negandum quin Suetonius in Nerone, sub finem capitis 49, et initio quinquagesimi disertissime habeat: « Nihil prius ac magis (Nero) a comitibus exegerat quam ne potestas cuiquam capitis sui fieret; sed ut quoquomodo totus cremaretur. Promisit hoc Seius, Galbae libertus . . . Funeratus est impensa ducentorum millium stragulis albis auro intextis, quibus usus kalendis Januarii fuerat. Reliquias Aegloge et Alexandra nutrices cum Acte concubina gentili Domitiorum monumento condiderunt, quod prospicitur e campo Martio impositum colle hortorum; » nec quin pariter initio quinquagesimi septimi legamus: « Obiit secundo et trigesimo aetatis anno, die quo quondam Octaviam interemerat. Tantumque gaudium publice praebuit ut plebs pileata tota urbe discurreret. Et tamen non defuerunt, qui per longum tempus vernis aestivisque floribus tumulum ejus ornarent. » Sed quid multa? Ista, quod quis forte opinetur, Cecilium nostrum cum suo ut ne sepulturae quidem locus in terra tam malae bestiae appareret, penitus non jugulant; quippe cum Suetonius uno tenore post haec ultima: « Et tamen non defuerunt qui per longum tempus vernis aestivisque floribus tumulum ejus ornarent, addiderit, ac modo imagines praetextatas in rostris proferrent, modo edicta, quasi viventis, et brevi magno inimicorum malo reversuri; » quos ergo Neronis tumulum pro mero Cenotaphio habuisse, perspicuum est. Unde ea nostri, qua de agitur, narratio non solum non perimitur, sed juvatur.
 
 
-[0633B] {#pl.7.0633b}
+[633B] {#pl.7.633b}
 Tam malae bestiae. Orosius simili modo de Tiberio Caesare: Ex mansuetissimo principe saevissima bestia exarsit. Et Paulus ipse, quod jamdudum a viris magni nominis dictum est, non alium innuebat leonem, quam Neronem, in hoc loco secundae Epistolae ad Timotheum (cap. IV, 7) , Ereptus fui ex ore leonis. Hinc, ut caeteros praetermittam, Eusebius . . . ἐῤῥύσθην, φησὶν, ἐκ στόματος λέοντος . . . τὸν Νέρωνα ταύτῆ ὡς ἔοικε διὰ τὸ ὠμόθυμον προσειπών; id est interpretante Valesio, Liberatus sum de ore leonis, Neronem scilicet ita designans propter animi crudelitatem. Plura addere vetant nos, quae supra a Baluzio, col. 312, et Cupero, col. 473 observata sunt; quos tu ergo suis locis consule.
 Translatum. Quo? Mira enim hic nostri breviloquentia, et ista se quaestio, velis, nolis, objicit attentis lectoribus. Respondeo in fines terrae, propter sequentia. Perge legere.
 
 
-[0633C] {#pl.7.0633c}
+[633C] {#pl.7.633c}
 Vivum reservatum. Vide Baluzium ad haec ipsa verba, Cuperum ad istam periochen, Adventum . . . nefas; Columbum denique ad hanc rursum, Nusquam repente comparuit.
 Sibylla dicente matricidam profugum. Nonnulli persuasum habuere, Neronem ipsum vel antichristum fore, vel iisdem temporibus per Occidentem saeviturum, quibus ille in Orientem grassaretur. Ex Casaubono Baluzius. Sibyllini versus ab eodem citati sic se habent: Ἥξει δ ἢκ περάτων γαίης μητροκτόνος ἀνὴρ Φεύγων ἢδὲ νόον (Credo rescr. νέων) ὀξὺ στόμα μερμηρίζων, Ὃς πᾶσαν γαῖαν καθελεῖ, καὶ πάντα κρατήσει.
 Sic editio Oxoniensis cum Cantabrigiensi; nisi quod vir doctus, qui posteriorem curavit, inclusam uncinulis conjecturam praetermisit prorsus, memorataque ejus loco alia, cujus auctorem non nominabat, nos vero jam indicabimus, et loquentem inducemus, eam sibi quoque displicuisse, testatus est. Ἡξει δ ἐκ περάτων γαίης μητροκτόνος ἀνὴρ. Φεύγων ῆδὲ νόον ὀξὺ στόμα μερμηρίζων, Ὃς . . . . . .
 
 
-[0633D] {#pl.7.0633d}
+[633D] {#pl.7.633d}
 Lego secundo versu: Φεύγων Ἢριδανοῦ ὀξὺ στὸμα μορμυρίζον. Padus oritur ex Alpibus. Hunc cum Eridano eumdem faciunt Aeschylus et Apollonius in Argon. et cum Rhodano quoque confundunt. Intelligoque oraculum de Julio Caesare, qui ex Gallia per Rhodanum et Alpes in Italiam descendebat: Μητροκτόνος, Caesar Julius.[GALE] .--Autumat vir reverendus hoc oraculo designari Julium Caesarem, quae ultima vox Matricidam notat, et sic putat legendum: Φεύγων Ἢριδανοῦ ὀξὺ στόμα μορμυρίζον. Rationem conjecturae suae hanc affert quod Eridanus ab Aeschylo et Apollonio in Argon. pro Pado, Padus itidem pro Rhodano usurpetur, quem Italiam petens Caesar trajecit. Sed quanquam haec conjectura oraculi sensum forte assequatur, cum Lactantii mente non congruit, qui diserte haec de Nerone intelligit. Anonymus Auctor editionis Cantabrigiensis. --Lactantii mentem miramur contra viri reverendi emendationem appellari et urgeri. Quippe quia non Lactantius, vel noster, uti solemus dicere, Cecilius, sed quos obiter castigavit deliri ii sunt, qui laudata Sibyllae carmina de Nerone intellexerunt. Quare non haec procul dubio fuerit praestantissimo Jamblichi commentatori sententia, debere eos versus ex Sibyllae nostrique simul Cecilii mente de Julio Caesare accipi: verum ista, Sibyllae oraculum recta ad Julium Caesarem pertinere, et fuisse tamen, secundum hujus Scriptoris narrationem, quosdam deliros, qui quod Sibylla de Julio Caesare vaticinata erat ad Neronem perperam retulerint; ut stare quidem possit optime eatenus conjectura, quam cum reliquis deinceps memorandis vir clarissimus e suo exemplari per doctissimum et communem simul utriusque nostri amicum Eliam Boherellum describi humanissime passus est: sed quas denique serius ex Anglia accepimus, quam ut hactenus nonnullarum ex iis mentionem in tempore et loco potuerimus facere, legendarum igitur, quando semel nobis invitissimis sua sede exciderunt, ad hujus tantum libelli calcem. Gaudemus interim, posse virum celeberrimum ex recens dictis intelligere, quam recte confiderit non futurum quin simus candidi, cum oportebit, ipsius cogitationum interpretes.
 
 
-[0634B] {#pl.7.0634b}
+[634B] {#pl.7.634b}
 A finibus. Excidit vox terrae. Est enim in Graeco,ἐκ περάτων γαίης. [TOLLIUS].-- A finibus terrae esse venturum. [GALE] .--Nec alia, ut liquet, de causa.--Plane assentior. Nam non semel modo, quod ob praecedentia videri possit, sed bis vocem γαίης Graeci Sibyllarum versus exhibent.
 Ut quia primus persecutus est. Malim Ut qui Ecclesiam persecutus est. [TOLLIUS].--Ego vulgatam lectionem haud mutandam censeo. Nam licet noster hoc ipso capite scripserit: Primus omnium persecutus Dei servos; et cap. 2: Postquam ad persequendum justum populum incitatus; et iterum paulo post: Senatus ita nomen ejus persecutus est; rursumque (cap. 4) : Quis justitiam, nisi malus, persequatur? et si qua sunt alia deinceps hujusmodi exempla, id est, in quibus τὸ persequi cum subsequente vel praeeunte proxime accusativo aliquo compareat: extat tandem in fine capitis noni locus alter ei, de quo nunc agitur, plane similis, hoc est, ubi idem verbum absolute, quod aiunt Grammatici, positum reperitur; nempe hic: Quam vero causam persequendi habuerit, exponam, ibique ne ipsi quidem Tollio aliud quidquam legere in mentem venit. Adde, huic Scriptori familiare fuisse, Ecclesiae persecutores simplici persecutorum vocabulo indigitare. Hinc, verbi gratia, in libri titulo nil, nisi De Mortibus Persecutorum; et cap. 1, mortem persecutoribus irrogare. Imo, ut videbitur in sequentibus, solet noster ea verba sine accusativis adhibere, quae sibi accusativos adjungi maximopere postulant, puta agere, facere.
 
 
-[0634D] {#pl.7.0634d}
+[634D] {#pl.7.634d}
 Adventum . . . nefas est credere. Adventum . . . nefas esse credere. Editio Cantabr. in verbis auctoris; sed menda procul dubio typographica.-- Adventum (quod nefas est credere. ). Editio Oxon. et Cant. in Notulis, cum ea quam repraesentamus parenthesi.-- Adventum: quod nefas est credere. Cuperus, sine parenthesi.-- Adventum non nefas est credere. [ABBAS] a S. Hilario. --Mallem equidem, ut libere dicam, adventum. Alii, quod nec fas est credere. Ita quippo duas delirorum classes hic auctor perstrinxerit. Unam eorum qui crassa et rudi Minerva posuerint, Neronem jam olim, ut cum nostro loquar, translatum, vivumque ab eo tempore in terrae finibus reservatum, indidem ἐν τῆ τοῦ αἰῶνος συντελεία venturum, ut Ecclesiam persequatur, et Antichristi praecedat adventum. Alteram vero illorum, qui rem totam praeclara, quod quidem putarent, observatione, sed revera futili, confirmatum iverint in hunc modum: duos quondam prophetas, hoc est, Enochum et Eliam translatos fuisse vivos in ea loca, unde die Judicii reversuri sint ad epinicium Christi sanctum ac sempiternum in ultima tuba, cum descendere coeperit, inchoandum; nec aliter diabolo, cum ad vastationem terrae et humani generis eversionem veniet, Neronem praeiturum, ejusque praecursorem fore. Agnosco, nos ita pluribus conjecturis necdum suo loco propositis niti, nedum ut jam illas extra controversiam pro virili statuerimus. Sed ad eas festinamus, et plenam interim cuique potestatem suas nostris symbolas praeferendi libentissime facimus.
 
 
-[0635A] {#pl.7.0635a}
+[635A] {#pl.7.635a}
 Sicut duos Prophetas vivos esse translatos in ultima . . . initium Christi sanctum ac sempiternum, cum descendere coeperit . . . . pronuntiant. Locus foede mutilus et obscurus, quemque adeo, ex aliorum et nostra quoque sententia expletum et illustratum subjicere operae pretium judicavimus, quo cujusque mentem de tota pericope semel et facilius, Lector, percipias, simulque melius eligere queas, quam sequaris. Ex editionibus Oxoniensi, et Cant., « Sicut duos prophetas vivos esse translatos in ultima saecula praecursuros initium Christi sanctum ac sempiternum cum descendere sanctis suis comitatus, pronuntiant. » --Ex amplissimo Cupero, « Sicut duos prophetas vivos esse translatos, et in ultimo saeculo initium Christi sanctum ac sempiternum, cum descendere coeperit, praecessuros pronuntiant. » --Ex Columbo, « Sicut duos prophetas vivos esse translatos, et in ultima aetate initium Christi sanctum ac sempiternum, cum descendere coeperit, praecursuros pronuntiant. » --Ex eodem Columbo, alia ratione, « Sicut duos prophetas vivos esse translatos, et in ultima saecula, initium Chriti sanctum ac sempiternum cum descendere coeperit, redituros pronuntiant. » --Ex nostra sententia, « Sicut duos prophetas vivos esse translatos, in ultima ut tuba ep ini c ium Christi sanctum ac sempiternum, cum descendere coeperit, inchoent vel praecinant, pronuntiant.
 
 
-[0635C] {#pl.7.0635c}
+[635C] {#pl.7.635c}
 Translatos. Non quidem in terrae fines, quomodo paulo ante translatum explicuimus: sed e mundo, sive in coelum, aut, quod etiam eodem debet redire, in Paradisum; vel si adhuc aliter mavis, πρὸς τὸ θεῖον. Quid enim de duobus, qui hic sine dubio intelliguntur, prophetis Enocho et Elia Thesbite scriptores sacri eorumve interpretes, aliique homines id genus? De Enocho: Translatus est in Paradisum, verterunt Interpres Arabs et Latinus, ille Hebr. XI, 5, hic Syriac. XLIV, 15: Translatus fuit in coelum, habet Vatablus (Gen., v. 24) . Ἀνεκώρησε πρὸς τὸ θεῖον, ὅθεν οὐδὲ τελευτὴν αὐτοῦ ἀναγεγράφασιν. Discessit ad Deum, unde nec ejus mortem, seu finem conscripserunt, inquit Josephus (lib. I Ant., c. 4) . Quod ad Eliam vero Thesbiten: Helias non ex decessione vitae, sed ex translatione venturus est, nec corpori restituendus, de quo non est exemptus: sed mundo reddendus, de quo est translatus, ait elegantissime Tertullianus in libro de Anima. Scriptura autem Sacra (II Reg., I, 11) : Ascendit Elias per turbinem in coelum: unde et I Macch., II, 58:Ἢλίας ἐν τῶ ζηλώσαι ζῆλον νόμου ἀνελήφθη ἕως εἰς τὸν οὐρανόν.
 
 
-[0635D] {#pl.7.0635d}
+[635D] {#pl.7.635d}
 In ultima . . . Quod hic neque saecula, neque aetate, cum doctis modo laudatis, sed ut tuba supplendum putaverimus, causa sunt tam quae proxime dicemus ad vocem initium, quam iste in primis apostoli locus:Πάντες μὲν οὐ κοιμηθησόμεθα, πάντες δὲ ἀλλαγησόμεθα ἐν ἀτόμω, ἐν ῥιπῆ ὀφθαλμοῦ, ἐν τῆ ἐσχάτη σάλπιγγι. σαλπίσει γὰρ, καὶ οἱ νεκροὶ ἐγερθήσονται ἄφθαρτοι, καὶ ἡμεῖς ἀλλαγησόμεθα. Non omnes quidem obdormiemus, sed omnes mutabimur in momento, in ictu oculi, in ultima, seu, ut vulgatus interpres, in novissima tuba. Canet enim tuba, et mortui resurgent incorrupti, et nos immutabimur (I Cor., XV, 51, 52) . Ne etiam dicam, non infrequens fuisse Patribus ad eamdem ultimam tubam respicere in scribendo. Tertullianus, verbi gratia, in de Anima: Quo ergo animam exhalabis? In coelum, Christo adhuc sedente ad dexteram Patris? Nondum Dei jussu per tubam archangeli audito? Nondum illis quos Domini adventus in saeculo invenerit obviam ei, ereptis (pot. raptis) in aerem, cum his qui mortui in Christo primi resurgent? Ita enim hunc locum legimus et distinguimus. At cur potius apud nostrum, in ultima ut tuba, quam ut in ultima tuba? Partim, propter lacunam, cujus nulla pars ante in ultima videtur, quaeque tota post occurrit: partim vero propter Latinae linguae indolem, cui ejusmodi metatheses usitatae sunt. Sic eleganter Cicero contra Verrem, vere ut dicam, pro ut vere dicam; et in epistolis ad Atticum, Quod vereor, tibi ipsi ut probem, similiter pro Quod vereor, ut tibi ipsi probem.
 
 
-[0636A] {#pl.7.0636a}
+[636A] {#pl.7.636a}
 In ultima initium Christi. In Ultima et Judicium Christi. [ABBAS] a S. Hilario.
 Initium Christi sanctum et sempiternum. Id est, ut hi boni viri putabant, regnum Christi millenarium. Cujus inanis persuasionis opinio, quae etiam apud plures Patrum obtinuit, ex his Pauli ad Corinth. XV, 23, 24, 25, fluxisse videtur: Ἀπαρχὴ (scilicetἐκ νεκρῶν ἀναστάσεως) Χριστὸς, ἔπειτα οἱ τοῦ Χριστοῦ, ἐν τῆ παρουσία αὐτοῦ. Ε ἶτα τὸ τέλος, ὅταν παραδῶ τὴν βασιλείαν τῶ Θεῶ καὶ Πατρὶ, ὅταν καταργήση πᾶσαν ἀρχὴν, καὶ πᾶσαν ἐξουσίαν, καὶ δύναμιν. Δεῖ γάρ αὐτὸν βασιλεύειν, ἄχρις οὖν ἂν θῆ πάντας τοὺς ἐχθροὺς ὑπὸ τοὺς πόδας αὐτοῦ. Precedit enim ἡ παρουσία Christi τὸ τέλος, seu finem mundi, cum traditurus est Deo et Patri regnum, atque ipse ei ὑποταγήσεται τῶ ὑποτάξαντι αὐτῶ τὰ πάντα, ut ait commate 28. Inter eam παρουσίαν τὸ τέλος intercedit ἡ βασιλεία, id est, regnum Christi, cujus regni tempore καταργήσει πᾶσαν ἀρχὴν, etc., καὶ θήσει πάντας τοὺς ἐχθροὺς ὑπὸ τοὺς πόδας αὐτοῦ, et erit adversarius ultimus ipsa mors: sic ut dein semper victuri sint electi, et mortem post victoriam Christi ignoraturi. Ex hoc igitur loco Veteres illud regnum Christi in terris expiscati sunt. Tempus vero millenarium ex Apocalypsi Joannis, XX, 3, ubi diabolus ab angelo vinctus dicitur χίλια ἔτη; et comm. 4, ubi sancti martyres, et qui signum bestiae non admisere, βασιλεῦσαι dicuntur μετὰ Χριστοῦ τὰ χίλια ἔτη, reliqui vero mortui minime revixisse. Illa vero resurrectio sanctorum prima ibidem dicitur; felixque et sanctus, qui ejus fuerit particeps: quippe in quos mors altera potestatem non sit habitura. Quod apprime convenit cum illis Pauli, ubi ultimo devictum subactumque iri mortem dicit. Duos illos prophetas quod attinet, Henochum et Eliam, praecursores Christi ad regnum millenarium de coelo descendentis, hi mihi e cap. XI Apocal. petiti videntur, ubi duo testes memorantur qui potestatem habebunt claudendi coelum (ne pluat quod Eliam praecipue respicit) et aquarum in sanguinem mutandarum; quae duo Lactantius noster (lib. VII, cap. 17, Div. Institut.) unitantum homini, seu prophetae magno tribuit. Sequitur tandem post devictum triumphatumque diabolum, principatus, imperia et potestates, de quibus Paulus, sive post Gog et Magog coelesti igne absumptos, ut est apud Joannem XX, 8, 9, judicium extremum, sive secunda resurrectio, cum terra, mare et infernum suos mortuos dabunt, iique dein qui damnati fuerint una cum morte et inferno in lacum ignis conjicientur, quae secunda mors est. Ex hoc Joannis viso tot enata sunt hominum vigilantium somnia (et unum legisse libro VII, cap. 16, 17, Lactantium sufficit) , ut non tam multa ex eburna inferorum porta Aeneidos scriptor emiserit, aut Hermetis nostri filii per omnes gentes ac populos disperserint. Sed de his alias uberius. [TOLLIUS].--Recte, inquio ego, modo duas simul meminerit vir doctissimus enodare difficultates, quibus sententia, quam sequitur, laborat, quasque hactenus intactas prorsus reliquit. Unam, qua ratione futurum illud regnum Christi millenarium, ad quod ipsi, viroque etiam amplissimo hic auctor respicere visus est, vocari queat commode initium Christi, cum jam per tot saecula Christus in coelo et terris ad dextram Patris semel elatus et considens regnaverit. Alteram vero, quinam vere pariter possit initii sempiterni appellatio bono sensu cidem regno congruere. Quid enim sempiternum initium in ea re, quae non aeternum initium habitura est: sed quales res reliquae, hoc est, fluxum ac evanidum, finemque adeo post mille annos! Ego certe, qui me aliter in summo utriusque viri clarissimi de utraque difficultate silentio extricare non possem, coepi jamdudum vitii aliquid in voce initium suspicari, et, quid si potius epinicium legatur, dicere; moxque quam multa eo faciant, sigillatim aspectare in hunc modum.
 
 
-[0637A] {#pl.7.0637a}
+[637A] {#pl.7.637a}
 Narrare primum omnium Joannem in Apocalypsi, VII, 9-12, vidisse se olim post alia multa, quae saeculorum lapsu eventura erant, turbam multam, quam numerare nemo posset, ex omnibus gentibus, et tribubus, et populis, et linguis, qui ante solium et Agnum starent, stolis amicti candidis, palmas gestantes in manibus, et magna voce clamantes; Salus Deo nostro, qui sedet in throno, et Agno. Omnes autem Angelos, qui ipsi quoque tum temporis in circuitu throni, et seniorum, et quatuor animalium starent, procubuisse ad ea verba ante solium in facies suas et adorasse Deum, dicentes: Amen. Benedictio, et gloria, et sapientia, et gratiarum actio et honor, et potentia, et robur Deo nostro in saecula saeculorum. Amen.
 
 
-[0637B] {#pl.7.0637b}
+[637B] {#pl.7.637b}
 Istas porro utrorumque acclamationes, cum palmae a prioribus gestarentur in manibus, non minus verum esse ἐπινίκιον, quam cantica illa palmaria et laureata, quae Veteres victoribus canebant, et ἐπινίκια vocabant.
 Deinde, fuisse illa quidem plerumque, ut vel e Suetonio in Julio Caesare constare potest, impurissima, et, si non semper singula unius tantum diei, ad summum certe paucissimorum: sed eas rursum, de quibus agitur, acclamationes sanctum ab omni parteἐπινίκιον esse, et vere eatenus sempiternum, quod hominum sint, qui, sicut patet ex sequentibus, Deum in omne aevum in ejus templo colent.
 
 
-[0637C] {#pl.7.0637c}
+[637C] {#pl.7.637c}
 Adhaec, inter caetera, quae Apostolus in priore ad Thessalonicenses cum ipso Christi de coelis descensu conjunxit, nominari disertissime, κέλευσμα. Αὐτὸς ὁ Κύριος ἐν κελεύσματι, ἐν φωνῆ ἀρχαγγέλου, καὶ ἐν σάλπιγγι Θεοῦ, καταβήσεται ἀπ οὐρανοῦ; ad verbum, Ipsemet Dominus cum celeusmate, cum voce Archangeli, et tuba Dei descendet e coelo.
 At allusisse sine dubio Apostolum, cum ita scriberet, ad genus illud celeusmatum, quod militare vocare est, quodque a victricibus quondam copiis cantabatur. « Super muros Babylonis levate signum, augete custodiam, levate custodes, praeparate insidias, quia cogitavit Dominus, et fecit quaecumque locutus est contra habitatores Babylonis. Qui habitas, super aquas multas, locuples in thesauris, venit finis tuus pedalis praecisionis tuae. Juravit Dominus exercituum per animam suam: Quoniam replebo te hominibus quasi brucho, et super te celeusma cantabitur. » (Vulgata capite LI Hieremiae, 12, 13, 14.) Quanquam si vel maxime Paulus ἀλληγορικῶς ad illa Veterum celeusmata, seu hortamenta, quae in uvarum calcatione, alias autem in remigatione adhibebantur, respexisset, certum sit legi alibi apud Vulgatum interpretem de prioribus, celeusma quasi calcantium concinetur adversus omnes habitatores terrae, Hier., XXV, 30; et iterum XLVIII, 33: Nequaquam calcator uvae solitum celeusma cantabit. Nautica vero, seu quae quondam remigibus dabantur, et speciali quodam usu κελεύσματα nuncupabantur, cani interdum solita fuisse per Symphoniacos pueros, et per assam vocem, id est, voce prolatam, testis est Paedianus in libros Ciceronis de Divinatione.
 
 
-[0637D] {#pl.7.0637d}
+[637D] {#pl.7.637d}
 Praeterea vocem epinicium, licet origine Graecam, usurpari quandoque latine a melioribus scriptoribus profanis, dicente, verbi gratia, Suetonio in Nerone: Affirmavit . . . se . . . sequenti die laetum inter laetos cantaturum epinicia quae jamnunc sibi componi oporteret. Ob quam indubie auctoritatem Laurentius Humfridus ad calcem disputationis Origenicae de resurrectione, quam e Graecis interpretatus est, Epinicion, seu triumphalis Eutropii aliorumque, ut apparet, auditorum acclamatio in Adamantii victoris laudem celebrata, o divine omnique sapientia et intelligentia ornate, etc.
 
 
-[0638A] {#pl.7.0638a}
+[638A] {#pl.7.638a}
 Tum autem, post initium Christi sanctum ac sempiternum, sequi proxime in nostro Cecilio, cum descendere coeperit. At haec ultima verba numquam posse idonee, nisi ad futurum Christi e coelo descensum toties in novo Foedere memoratum referri; nec quidquam jam melius cum gloriosa illa Christi descensione quadrare, quam hinc tubam ultimam, cujus modo e Pauli Epistolis meminimus, illinc vero vocabulum epinicium, cujus tot litterae in voce initium occurrant.
 Denique, negari sane ab Apostolo in priore ad Thessalonicenses (cap. IV, 15) , fore unquam ut ii quos Christus die judicii vivos deprehendet in terris, praeveniant illos, qui in Domino obdormierint; hoc est, obviam ei priores in coelum rapti, eant; sed negari nuspiam ab eodem, aut ab alio quovis scriptore sacro, Enochum et Eliam, qui vivi olim in coelos translati sunt, ex iisdem eodemque die in Christi comitatu descensuros, ut ejus sint praevii ac praecursores; et eo magis igitur deliris, quos hic auctor suggillat, licuisse asserere rem ita futuram, addereque insuper eosdem in ultima tuba laudatum Christi epinicium, aut aliquod tale, praecenturos. Sicque nostra tandem de hoc loco conflata sententia est, interim dum meliora doceamur.
 
 
-[0638B] {#pl.7.0638b}
+[638B] {#pl.7.638b}
 Cum descendere coeperit. Sic lib. VII, 19: Tunc aperietur coelum medium intempesta et tenebrosa nocte, ut in orbe toto lumen descendentis Dei tamquam fulgur appareat. Et mox: Cadet repente gladius e coelo, ut sciant justi ducem sanctae militiae descensurum, et descendet, comitantibus Angelis. in medium terrae. [TOLLIUS].-- Auctorem nostrum scilicet accipiens, quasi totidem verbis scripserit, cum Christus descendere coeperit. Nil magis probo. Nam quid ista, verbi gratia, constructio Columbi: Cum initium Christi sanctum ac sempiternum coeperit descendere? Praesertim, si per sanctum ac sempiternum Christi initium Columbus nil aliud, ut verisimile est, quam regnum Christi millenarium intelligebat. Non solent sane regna, regnorumve initia hominum ritu moveri, descendere et ascendere.-- Cum descendere coeperit . . . pronuntiant. Cum descendere coeperit, anteversuros pronuntiant. [ABBAS] a S. Hilario. --Qui quem sensum ex hoc loco cum illis supplementis elicitum cupiat, vellem indicasset. Non enim assequor.
 
 
-[0638C] {#pl.7.0638c}
+[638C] {#pl.7.638c}
 Venturum putant . . . . cursor diaboli ac praevius sit. En breviter, ut haec lacuna expleta fuerit hactenus a doctis viris: Venturum putant ut qui praecursor. Edit. Oxon et Cant.-- Venturum putant qui futurus praecursor. [CUPERUS].-- Venturum putant ut praecursor. [ALLIX].
 Humani generis. Non jam stricte et improprie, ut supra, pro imperio Romano accepti, id est, pro cunctis provinciis omnique Roma, quemadmodum definitur tacite imperium Romanum ab Aurelio Victore his verbis: Adeo cunctae provinciae omnisque Roma interitu ejus exultavit: sed sumpti citra controversiam latissime et proprie pro toto genere humano, uti Florus (lib. IV Historiae Rom.) : Ubique, ait, cuncta atque continua totius generis humani aut pax fuit, aut pactia; cum non omnes tantum gentes intelligeret, quas olim Augustus ad occasum et meridiem pacaverat, itemque ad septentrionem intra Rhenum atque Danubium, et ad Orientem intra Taurum et Euphratem, populique proinde Romani imperio subjectas, sed illas etiam reliquas quae, ut pergit, immunes erant imperii, Scythas, Sarmatas, Seras, Indos, Parthos, qui omnes inσχέσει ad imperium Romanum in pace erant. Vide locum, si vacat.
 
 ### CAPUT III.
 
 
-[0638D] {#pl.7.0638d}
+[638D] {#pl.7.638d}
 CAPUT III.
 
 
-[0639A] {#pl.7.0639a}
+[639A] {#pl.7.639a}
 Post hunc. Neronem nempe. Unde rotunde, majorisque perspicuitatis gratia, Anglica reverend. episcopi Saris. versio, After Nero, ad verbum, Post Neronem.
 Interjectis aliquot annis. Hoc est, tredecim. Anni enim totidem integri, quin et cum tribus insuper mensibus diebusque, a decima die Junii, qua Nero anno aerae Christi, vulgaris sexagesimo octavo misere periit, usque ad diem decimam quartam septembris, qua alter, de quo mox, tyrannus anno Christi Dionysiano octogesimo primo regnare exorsus est, lapsi sunt.
 Alter non minor tyrannus. Domitien. Gallica Maucroixii tralatio, in margine.-- Another Tyrant, Domitian, not much inferior to him. Anglica recens laudata, Domitiani nomine, commentarii vice, inserto auctoris verbis. Domitianus, calvum dixit quem Roma Neronem. Editiones Oxon. et Cant. ex subjectis, credo, Ausonii versibus: Et Titus imperii felix brevitate. Secutus Frater, quem Calvum dixit sua Roma Neronem.
 
 
-[0639B] {#pl.7.0639b}
+[639B] {#pl.7.639b}
 Favent omnibus historia ecclesiastica et profana, quippe cum e proximis Neronis post Galbam, Othonem et Vitellium successoribus, puta Vespasiano, Tito, Domitiano, Nerva, nullus sit praeter Domitianum, cui quae hoc capite narrantur, conveniant. Confer Baluzium, col. 304, et Columb., col. 395, praecipue vero Eusebii caput a Baluzio indicatum.
 Tyrannus. Domitianum eodem elogio Aurelius Victor sic infamavit: Igitur metu crudelitatis (Domitiani) et conscientiae suae conjuravere plerique . . . adscita etiam in consilium tyranni uxore Domitia.
 Ortus est. Pro imperare coepit, nostri scilicet scriptoris locutionem de natali die Domitianei imperii accipiendo, non de nativitate Domitiani proprie dicta. Atque ita facto opus esse, ex eo insigniter apparet, quod tantum abest, ut Domitianus post Neronis obitum fuerit in lucem susceptus, ut jam annum aetatis ageret decimum septimum, cum Nero morte occubuit. Confirmatque adeo egregie, si quid judico, hic locus, nescio quo fato ab amplissimo Cupero praetermissus, illius sententiam, qua de natalitio Constantini solo disputans contendit, voces ortus et oriri adhiberi non raro singulari elegantia de iis, qui reges fiunt, vel imperatores, aut Caesares.
 
 
-[0639C] {#pl.7.0639c}
+[639C] {#pl.7.639c}
 Qui cum exerceret invisam dominationem. Πολλήν nimirumεἰς πολλοὺς ἐπιδεικνύμενος ὠμότητα, οὐκ ὀλίγον τε τῶν ἐπὶ Ῥώμης ἐπατριδῶν καὶ ἐπισήμων ἀνδρῶν πλῆθος οὐ μετ εὐλόγου κρίσεως ἀποκτείνων, μυρίους τε ἄλλους ἐπιφανεῖς ἄνδρας ταῖς ὑπὴρ τὴν ἐνορίαν ζημιῶν φυγαῖς, καὶ ταῖς τῶν οὐσιῶν ἀποβολαῖς ἀναιτίως, ut loqui licet post Eusebium (lib. III Hist. Eccl., cap. 17) . Hoc est, si Valesii versionem imitemur: Multa in multos crudelitatis suae specimina edendo, nec paucos nobilium atque illustrium virorum urbis Romae injuste interimendo, alios praeterea innumerabiles summae dignitatis viros, tametsi insontes, exilio et bonorum proscriptione mulctando.--Exercere autem dominationem, ut id obiter moneam, una est ex locutionibus illis quas e Latinis majores nostri Gallicas fecerunt, et qualium infinitam esse apud nostrates multitudinem superius ponebamus, ne facile Tollio concederemus, debere quo officio repleto in quo officio impleto mutari.
 
 
-[0639D] {#pl.7.0639d}
+[639D] {#pl.7.639d}
 Cervicibus incubavit. Sic c. 7: Multi praesides et plura officia singulis regionibus ac pene jam civitatibus incubare; ad quae verba vide Tollium. Confer capite 15: In caeterum populum persecutio violenter incubuit.
 Quam diutissime. Annis videlicet 15 et mensibus 5, si graecus Eusebii canon Chronicus, latinusque Hieronymi, et utroque opere longe posterior Jornandes audiendi sunt. Ex priori quippe, verbi gratia, Ῥωμαίων ἐβασίλευσεν θ Δομετιανὸς ἔτη ιε, μῆνας ε; id est, vertente et commonente Hieronymo, Romanorum nonus regnavit Domitianus, Titi frater junior, ann. 15, mens. 5. Sed mirum, ni olim Eusebius pro ἔτη ιε, μῆνας ε, scripserit ἔτη ιε, ἡμέρας ε, annos quindecim, dies quinque. Xiphilinus enim e Dione in Domitiano,Ἐμονάρχησε δὲ (Δομιτιανός) ἔτη πέντε καὶ δέκα, καὶ ἡμὲρας πέντε; imperavit annos quindecim, et dies quinque. Ac praeterea, ab idibus Septemb. anni aerae Christi Dionysianae 81 quibus Titus, Domitiani decessor, vivere et imperare desiit, usque ad 14 kalend. Octob. anni ejusdem aerae 96, quibus Domitianus vitam et imperium cum morte commutavit, putandi tantum veniunt anni 15 et dies 5, sive ad summum, quod Petavio placebat, anni 15 dies 6. Imo, Domitianum annos quindecim imperasse Epitome Aurelii Victoris, anno imperii decimo quinto occisum fuisse Suetonius,πεντεκαίδεκα ἔτεσιν ἐπικρατῆσαι, ipse quoque Eusebius quodam loco, sine ulla mensium dierumve, qui excurrerint mentione, scripto reliquerunt. Sed numerum procul dubio rotundabant. Confer latinam Eusebiani Chronici editionem, in qua ad an. Dom. 97 cernitur decimus sextus Domitiani e regione notatus; quod is nempe iniverit, etsi permodice. Addo vel hinc numeri rotundationem in Aurelii Victoris loco, de quo agitur, patere, quod pro disertis istis illius verbis, Domitianus . . . imperavit annos quindecim, extet alibi apud eumdem in libello de Caesaribus: Poenas luit . . . anno . . . dominationis circiter quinto decimo quod non simpliciter pro plus, minus, quinto decimo, commode accipi potest, sed pro paulo plusquam quinto decimo, ob Xiphilini locum modo adductum.
 
 
-[0640B] {#pl.7.0640b}
+[640B] {#pl.7.640b}
 Donec impias manus adversus Dominum tenderet. De anno, quo Domitianus in Christianos saevire coepit, magna est inter Chronologos opinionum diversitas, quorum alii ad annum aerae Christi vulgaris nonagesimum, alii ad nonagesimum primum, alii ad nonagesimum tertium, alii ad nonagesimum quartum, atque alii denique ad nonagesimum quintum illius persecutionis primordia quocumque modo referunt. Et eam quidem controversiam non infirmis, ut videbatur, rationibus dirimere hoc loco in gratiam Dodwelli contra Pagium et caeteros proposueramus, resque jam diu erat confecta. Sed quis erit finis, inquiunt, si ita perrexerimus ut coepimus? Dandum igitur deinceps plurimis nostris ἐργοδιώκταις, ut quae in hunc auctorem fusius annotavimus, aut observare adhuc volebamus, in pauca quantum fieri poterit, contrahantur. Tractat infra hoc argumentum Cuperus in priore ad magnum elegantiorum Musarum cultorem Voetium, pag. 9 et seq. Dodwellus vero in dissertatione Cyprian., XI, num. 16, et post eum Pagius ad annos Christi 90, num. 5, 6, 91, num. 4, 93, num. 2, 94, num. 5, 95, num. 2. De phrasi autem, quam hic noster adhibet, Cuperum vide, col. 475.
 
 
-[0640C] {#pl.7.0640c}
+[640C] {#pl.7.640c}
 Tutusque regnavit, donec impias manus adversus Dominum tenderet. Proximus post Neronem Christianos persecutus est Domitianus . . . . At sane multi esse non poterant, qui in ea (persecutione) coronati sunt. Erat enim ea persecutio brevissima, ut vix unum annum implere potuerit. Statim extinctum, innuit Lactantius. Tutus, inquit, regnavit donec impias manus adversus Dominum tenderet. Postquam vero ad persequendum justum populum instinctu daemonum incitatus est, tunc traditus in manus inimicorum luit poenas. [DODWELLUS].
 
 
-[0640D] {#pl.7.0640d}
+[640D] {#pl.7.640d}
 Ad persequendum justum populum. Explicat quid supra per delendam justitiam intellexerit. Vertit illustris interpres Anglicus the holy seed, id est, Sanctum semen, quomodo sese olim Judaei appellitabant (V. I Esdr. IX, 2, et III Esdr. VIII, 71) .
 Luit poenas. Ita de eodem Domitiano, et in eodem argumento apud Aurelium Victorem: Poenas luit quinto et quadragesimo anno vitae. Neque aliter Lactantius de Antichristo: Et captus, tandem scelerum suorum luat poenas (De Vita beata c. 19) .
 Interfectus domi. Id est, in palatio. Vide dicta ad caput 14, Domitianum autem fuisse occisum in palatio, quod ei in urbe Roma pro domo erat, et ubi adeo inter caetera cubabat, non est, meo judicio, quod dubitetur: ita Eutropius, Jornandes, Suetonius et Xiphilini Dio rem unanimi consensu contra Alexandrini Chronici auctorem narrant, secundum quem, laudante ante nos Cupero, Domitianus ἐν τῶ ἱερῶ τοῦ Διὸς, in fano Jovis fuit trucidatus. E contrario enim interfectus est suorum conjuratione in palatio, ait, verbi gratia. Eutropius; nominantibus etiam specialius partim Suetonio, partim Zosimo, palatii locum, ubi caedes patrata, cubiculum Domitiani ad domum Palatinam (pertinens), in quo volebat interdiu, uti consueverat, requiescere, (et) ad cujus januam Parthenius (tamquam), cubiculo praepositus aderat.
 
 
-[0641A] {#pl.7.0641a}
+[641A] {#pl.7.641a}
 Etiam memoria nominis ejus erasa est. Aurelius Victor in Caesaribus: Senatus gladiatoris more funus (Domitiani) ferri, seu, ut in Epitome, efferri, radendumque nomen decrevit. Quod quomodo factum fuerit, si videre et probe nosse cupis, en tibi insigne exemplum e Critica Historico-Chronologica Pagii cum viri doctissimi Annotatione:
 A. P. R. C. DCCC. XLI. . . . . . . . . EX. S. C. LUDI SAECULARES FACTI.
 
 
-[0641B] {#pl.7.0641b}
+[641B] {#pl.7.641b}
 Eo in marmore Domitiani nomen non legitur, quia, ut inquit Suetonius in Domitiano (cap. 23) , senatus Domitiani eradendos ubique titulos abolendamque omnem memoriam decrevit. [PAGIUS].--Adde nostrum (cap. 52) , exclamantem: « Ubi sunt modo magnifica illa et clara per gentes Joviorum et Herculiorum cognomina, quae primum a Dioclete ac Maximiano insolenter assumpta, ac postmodum ad successores eorum translata viguerunt? Nempe delevit ea Dominus, et erasit de terra, » quamquam id quidem alio sensu, quam hoc loco.
 Cum multa mirabilia opera fabricasset, etc. Ecce, secundum Cassiodorum in Chronico, non accuratissimam tantum illorum operum recensionem post Eusebium, cujus similis catalogus laudatur Columbo, col. 395, sed sub quibus etiam consulibus singula facta fuerint; quod ab Eusebio praetermissum, seu, ut verius dicam, pessime conturbatum.
 
 
-[0641C] {#pl.7.0641c}
+[641C] {#pl.7.641c}
 Asprenas et Clemens.
 « His consulibus multa moenia et celeberrima Romae facta sunt; id est, Capitolium, Forum transitorium, Divorum porticus, Isium, Serapium, Stadium, Horrea piperatoria, Vespasiani templum, Minerva Chalcidica, Odion. »
 Domicianus IX, et Clemens II.
@@ -592,64 +591,64 @@ Nobilia monumenta fecisset. Velleius Paterculus de P. Scipione Aemiliano: Fecit 
 Ut neque imaginum, neque titulorum, etc. « Senanatus adeo laetatus est, ut repleta certatim curia non temperaret, quin mortuum contumeliosissimo atque acerbissimo acclamationum genere laceraret, scalas etiam inferri, clypeosque et imagines ejus coram detrahi et ibidem sol affligi juberet, novissime eradendos ubique titulos, abolendamque omnem memoriam decerneret. » Edit. Oxon. et Cant. e Suetonio, post Baluzium, apud quem plura vide, col. 305.
 
 
-[0641D] {#pl.7.0641d}
+[641D] {#pl.7.641d}
 Rescissis igitur actis tyranni. Quod sub Nerva contigit.Καὶ ὁ Νερούας τούς τε κρινομένους ἐπ ἀσεβεία, hoc est Christianos, ἀφῆκε καὶ τοὺς φεύγοντας κατήγαγε. Editiones Oxon. et Cant. ex Xiphilino scil. post Dionem in Nerva.-- « Rescissis igitur actis tyrrani, non modo in statum pristinum Ecclesia restituta est, sed etiam multo clarius ac floridius enituit . . . . . Sed enim postea longa pax rupta est. Extitit enim post annos plurimos execrabile animal Decius, qui vexaret Ecclesiam. » Si Lactantium audimus, a Domitiano ad Decium usque, nulla erit omnino persecutio. Ita enim ille: « Rescissis igitur actis tyranni (Domitiani) non modo in statum pristinum Ecclesia restituta est, sed, » etc. Ex quibus conterranei sui verbis intelligimus, longa Cypriani pax quibus sit limitibus includenda.[DODWELLUS] .-- Omne quod (Domitianus) constituerat, Romani irritum fecere. Jornandes, lib. I de Regn. Succ. Et quod hic porro noster de actis tyranni rescissis loquitur, id supra, capite 1, non dissimili locutione, vel sensu, tyrannorum imperia rescindere dixerat. In statum pristinum Ecclesia restituta est. Quam cito id post Domitianum contigerit, habuisti modo duobus verbis ex editionibus Oxon. et Cant. num. 17, initio: tradit vero fusius Baluzius col., 305.
 
 
-[0642A] {#pl.7.0642a}
+[642A] {#pl.7.642a}
 Multi ac boni principes. Nec hoc ex fide historiae. Sed mentiendum erat, ut persecutoribus omnibus tristem obtigisse mortem probaret; cum Trajanus et Antonini tranquillissime vita defunti sint. Vide sis Sarisberiensis Polycraticum (lib. VIII, pag. 646 et seq.) [TOLLIUS] .--Aliud virum doctum, cum haec scriberet, egisse, parum abfuit quin dicerem. Sive quia multos ac bonos principes proxime post Domitianum Romani imperii clavum tenuisse, Zosimus, praeter Eusebium et Lactantium, qui jam a Baluzio in eam rem laudati, testatus est his verbis: « Domitianus peremptus a Stephano liberto . . . Ab hoc tempore viri boni ((ἄνδρες ἀγαθοὶ),) principatum adepti, Nerva, Trajanus, et post eum Hadrianus, et Antoninus Pius, et par illud fratrum, Verus atque Lucius. » Sive deinde quoniam, ut ut maxime Trajanus et Antonini tranquilla morte defuncti sint, quod certe nollem negasse, haud id magis utique negavit noster Cecilius, qui neγρὺ quidem de illorum morte, seu bona, seu tristis fuerit, meminit; quique proinde nonnisi summa injuria videatur dici posse mentitus, ut persecutoribus omnibus tristem obtigisse mortem probaret. Praesertim, cum nec Trajanum, nec Antoninos, nec ullos alios a Domitiano usque ad Decium imperatores Romanos in numero persecutorum posuerit, sicut sequentia firmabunt. At ecce id ipsum Tollio displicuisse nunc cogito, quod noster, inquam, Trajanum et Antoninos, qui ab Eusebio et aliis inter Ecclesiae persecutores censentur, bonos contra principes vocaverit: haud inficiante nimirum viro clarissimo, fuisse illos Romanis, caeterisque ethnicis quibus imperarunt, bonos, sed negante fuisse tales Christianis; nec aliam sibi denique fingente praeclari illius elogii causam, quam malam hujus Scriptoris fidem, qui quod iis tristem contigisse obitum ostendere non posset, mentitus sit fuisse bonos. Quasi vero probandum sumpserit, magna semper edi a Domino exempla in persecutores, ac non potius, adversarios Dei saepe dignam scelere suo recipere Mercedem, ut suo ipse loco loquetur. Aut quasi iterum ex Eusebii scribendi methodo, apud quem Adrianus imperator Justini verbisμέγιστος καὶ ἐπιφανὲστατος, maximus et illustrissimus vocatur, quique alias eumdem Adrianum, non cum Sulpicio Severo. « Daemonum simulacra in templo ac loco Dominicae passionis, perimendae Christianorum fidei causa, constituentem » induxit, sed e contrario « Sereni Granii litteris in Christianorum gratiam datis commotum; » imo ita commotum, « ut statim proconsuli » Asiae scribere, « non esse Christianos sine objectu criminum condemnandos, » quique postremo nullam quartam, Sulpicii ritu, persecutionem sub Adriano numeravit, sed quartam suam usque ad M. Antonini et L. An. Commodi tempora memorare distulit, sequatur, mentitum esse in his omnibus Eusebium, nec nisi mala mente res Adriani tractasse. Fuerint ergo potius et Cecilius noster, et Eusebius, bonae in istis fidei Scriptores: sed quibus gravi aliqua de causa singulae Christianorum vexationes non visae sint in persecutionum catalogum referendae, nec singuli etiam imperatores, sub quibus et ex illorum quandoque imperio acciderunt, in persecutorum albo scribendi. Plane quemadmodum ipsemet Sulpicius (lib. II Historiae Sacrae) : « Sane tum, inquit, Licinius, quia adversum Constantinum de imperio certavit, milites suos litare praeceperat; abnuentes, militia rejiciebat. Sed id inter persecutiones non computatur; adeo res levioris negotii fuit quam ut ad Ecclesiarum vulnera perveniret. » Seu, ut melius dicam, quomodo, dum Hieronymus in Chronico decem Ecclesiae persecutiones usque ad Licinii tempora recenset, Sulpicius in Historia Sacra novem tantum numerat, quin nec singulas easdem cum Hieronymianis, imo, illam Aureliani inter alias praetermittens, quam huic auctori cruenta Aureliani scripta ab una parte, ab altera vero crudelia ejusdem facta insignem merito reddiderunt; haud ea propter tamen malae fidei accusatus, quod ad brevem et irritum Aureliani impetum sine dubio respexerit, « cui ne perficere quidem quae cogitaverat licuit, protinus inter initia sui furoris extincto » , ut noster brevi loquetur.
 
 
-[0643A] {#pl.7.0643a}
+[643A] {#pl.7.643a}
 Nullos inimicorum impetus passa. Non quod nil prorsus a Domitiani obitu ad Decium usque fuerit perpessa. Passa enim, v. gr., sub Trajano, sub Adriano, sub Severo, sub Philippis, ut videre est apud Eusebium atque alios: sed quod impetus in illam per ea tempora facti nulli fuerint, id est, inanes et levioris momenti; quique, ut cum nostro dicamus, non obstiterint, quominus « Ecclesia ambas simul in Orientem et Occidentem porrigere posset manus: » sicut omnino in Philipp. 5 Tullius, Nullae istae sunt, ait, excusationes; non quod nulli prorsus excusationi occurrendum sibi esse videret, sequuntur enim continuo tres, « meus amicus est. Sit patria prius. Meus cognatus: » sed quod ipsius judicio, tres illae vanae essent ac nauci; et sicut idem iterum Philipp. 13: « Quid est autem, scelerate, quod gemas, hostem Dolabellam judicatum a senatu, quem tu ordinem omnino esse nullum putas? » Non quod pariter Antonius nullum esse crederet Senatum in urbe, vel in orbe; eam enim, ut sequitur, « sibi causam belli gerendi proponebat, ut senatum funditus deleret: » sed quod nulla esset senatus auctoritas apud Antonium. De re ipsa vide Dodwelli dissert. Cyprian. XI, num. 17 et seq. usque ad 25. Quid? quod germana forte nostri scriptura fuerit, nonnullos inimicorum impetus passa; id est, pauculos, nec valde graves.
 
 
-[0643C] {#pl.7.0643c}
+[643C] {#pl.7.643c}
 Manus suas in Orientem et Occidentem porrexit. Eusebius (lib. IV Historiae Eccl. c. 2) , de rebus ad Trajani imperium pertinentibus disserens: Καὶ τὰ μὲν τῆς τοῦ Σωτήρος ἡμῶν διδασκαλίας τε καὶ ἐκκλησίας, ὁσημέραι ἀνθούντα ἐπιμεῖζον ἐχώρει προκοπῆς· « Ac Servatoris quidem nostri doctrina atque Ecclesia magis ac magis in dies efflorescens, continuis incrementis augebatur. » Idem rursus (eod. lib. c. VII) , sed jam de Adriani temporibus verba faciens: ἤδη δὲ λαμπροτάτων δίκην φωστέρων τῶν ἀνὰ τὴν οἰκουμένην ἀποστιλβουσῶν ἐκκλησιῶν, ἀκμαζούσης τε εἰς ἅπαν τὸ τῶν ἀνθρώπων γένος τῆς εἰς τὸν Σωτῆρα καὶ Κύριον ἡμῶν Ἰησοῦν Χριστὸν πίστεως . . . « Porro Ecclesiis jam per universum orbem instar clarissimorum siderum fulgentibus, et vigente apud totum hominum genus fide in Dominum ac Servatorem nostrum Jesum Christum, » et quae deinceps. Quod ad locutionem, adi sis Columbum, 396.
 
 
-[0643D] {#pl.7.0643d}
+[643D] {#pl.7.643d}
 Ut jam nullus esset terrarum angulus, etc. Nolebat ergo superius hic scriptor, cum de Christi discipulis statim post ejus in coelum ascensionem dispersis mentionem faceret, illosque, Nerone necdum regnante, Ecclesiam per omnes provincias ac civitates fundasse adderet, intelligi quasi de tota terra habitabili sine ulla limitatione loqueretur; sed aliquot, plus, minus, terrarum angulos in Oriente et Occidente excipiebat, ad quos ne quidem sub toto Neronis imperio religionem Christi penetrasse putabat, nonnullasque itidem ferissimas nationes, quae nonnisi diu post Neronem Dei cultum susceperint, et ad justitiae opera mansuefactae sint; unde et illae nostrae suis locis restrictiones, lato sensu, late, cum ad Auctoris verba de omni terra ante Neronemεὐηγγελισμένη dissereremus.
 Sed num saltem in America generaliter sumpta Apostoli ex nostri Cecilii hypothesibus Evangelium ante Neronis dominationem praedicaverunt? Affirmare debet Pagius, post illa, quae in Critica sua ad annum Domini 42, num. 2, tam in margine, quam alibi, observavit. Sed ego quidem negare non dubitaverim; et negare alias debet ipsemet Pagius, quoniam Lactantius, quem omnes, et Pagius ipse cum cunctis verum hujus libri parentem esse censent, et nos quoque credimus, libro tertio Institutionum, cap. 23, doctrinam Antipodum aspere exagitat, ut sint proinde inter Veteres, ne jam Augustini et aliorum auctoritatem congeram, qui Pagio negitent, Apostolos ad extrema mundi climata perrexisse. Ut meo utar instituto, habet aliquid in hunc locum Baluzius, col. 305.
 
 
-[0644A] {#pl.7.0644a}
+[644A] {#pl.7.644a}
 Nulla denique natio, etc. Ὑπερβολικῶς haec dicta sunt, et interpretatione lenienda. Caeterum, non aliter fere lib. V, cap. 13, loquitur, ubi: Cum vero, inquit, ab ortu solis usque ad occasum lex divina suscepta sit, et omnis sexus, omnis aetas, et gens, et regio unitis ac paribus animis Deo serviant. [TOLLIUS].-- Nulla denique natio. Praestaret, opinor, ex veteri codice legere, nulla denique Dei natio, ob hunc Apostoli locum ad Romanos, III, 29: An Judaeorum Deus tantum? Nonne et Gentium? Imo et Gentium. Inde quippe nulla in mundo natio, quae non sit Dei natio, Praeter quam quod cum perrexerit Paulus: Quoniam quidem unus est Deus, qui justificabit circumcisionem ex fide, et praeputium per fidem, eo ipso nulla natio potuit tam feris moribus vivere, quae non esset Evangelii praedicatione Deique cultu mitescenda ad justitiae opera.
 
 
-[0644B] {#pl.7.0644b}
+[644B] {#pl.7.644b}
 Suscepto Dei cultu. Tale est apud Lactantium, de Vita beata, c. 27: Suscipere sapientiam cum vera religione; et de Justitia, c. 13: Suscipere legem divinam; et in Epitome, cap. ultimo: Suscipere quem Deus misit.
 Sed enim postea longa pax rupta est. Postea, id est, sub Decio, sicut patet ex sequentibus. Longa autem proinde est annorum circiter centum et quinquaginta trium. Cave tantum, ut quae supra diximus sunt, ne hic pacem ἐν πάση ἐκκλησία βαθείαν intelligas, hoc est, altissimam in tota Ecclesia, qualis apud Eusebium ponitur ab Hegesippo sub Nerva extitisse. Nam noster contra de pace, quam leves aliquot persecutiones quandoque turbarunt, loquitur, et cujusmodi adeo habebat ob oculos Sulpitius Severus, cum scriberet: Interjectis deinde annis 8 et 30, pax Christianis fuit; nisi quod medio tempore Maximinus nonnullarum Ecclesiarum clericos vexavit: ubi pacem triginta et octo annorum haud meram ac continuam, sed aliqua vexatione interruptam vides, vocante etiam rotunde Hieronymi Chronico eam pacis sub Maximino interruptionem, sextam Ecclesiae persecutionem.
 
 ### CAPUT IV.
 
 
-[0644C] {#pl.7.0644c}
+[644C] {#pl.7.644c}
 CAPUT IV.
 Extitit enim post annos plurimos. Id est, post annos plurimos tranquillitatis. [MAUCROIXIUS],--ut sonat quidem Gallica ejus versio. Indubie ob longae pacis mentionem recens factam, quam hic aliquatenus ἀπὸ τοῦ κοινοῦ repetendam putavit. Sed integra igitur locutio repetenda foret hoc modo: post annos plurimos longae pacis, seu tranquillitatis; quae mera ταυτολογία, cum qui pacem dicit plurimorum annorum, longam eo ipso pacem extitisse ponat. Mallem itaque post annos plurimos simpliciter de elapsis plurimis annis accipere, quos jam porro centum et quinquaginta tres fuisse diximus.
 
 
-[0644D] {#pl.7.0644d}
+[644D] {#pl.7.644d}
 Execrabile animal Decius. Haud alia arte Neronem tractabat noster (col. 196) . Sed aliud plane diversum Cuperus habet de Decii proximis, col. 475.
 Quis enim justitiam, etc. Redit ad loquendi genus, quod ante explicuimus, cujusque simile apud Lactantium his verbis: Haec saepe causa praecipua justitiam persequendi malis regibus fuit. Videndus de reliquo Columbus, col. 396.
 Ad illud principale fastigium. An quo sensu principale interdum primum et praecipuum est? Seu quo, verbi gratia, Romanorum Imperatorum potestas vocata a Trebellio Pollione maximum in terris culmen, et infra a nostro sublime fastigium? Haud crediderim, sed quo potius principalis auctoritas et principalis notio in Zenonis lege de causis criminalibus, proprie principis auctoritatem et notionem significant secundo paragrapho: « Hoc solummodo in hujusmodi viros vice quoque principis auditori licebit, ut intentatum apud se crimen si patefactum fuerit, ad principalem referat notionem: ultionis autem tantis inferendae dignitatibus modus non nisi in principis residebit arbitrio; » et rursum paulo post: In hoc namque casu super coercenda hujusmodi accusatoris calumnia, non immerito consulenda erit principalis auctoritas.
 
 
-[0645A] {#pl.7.0645a}
+[645A] {#pl.7.645a}
 Furere protinus contra Deum coepit. Statim equidem a suscepto imperio incoeptam constat ab eo persecutionem. Quasi hujus rei gratia provectus esset ad illud principale fastigium, furere protinus contra Deum coepit, ut protinus caderet, inquit Lactantius. Et ad Alexandrinos unus idemque nuntius retulit, et successisse in imperio Decium, et edidisse persecutionis edicta, ut e Dionysii Alexandrini Epistola constat ad Fabium Antiochenum. Nempe Romae fuit ipse sub finem an. Dom. 249, quo circiter mensem Julium imperare exorsus; et primi omnium capti sunt cum sociis Moyses, et Maximus, et Celerinus, ipso adhuc Romae versante Decio.[DODWELLUS] , dissert. Cyprian. XI, num. 53, e quo et quinque proximis, caetera quae ad hanc Decii persecutionem spectant, peti possunt.
 
 
-[0645B] {#pl.7.0645b}
+[645B] {#pl.7.645b}
 Et quasi hujus rei gratia provectus esset ad illud principale fastigium, furere protinus. Ita, narrante Ammiano Marcellino, « Caesar Gallus ex squalore nimio miseriarum, in aetatis indultae (aut adultae ) primitiis, ad principale culmen insperato cultu provectus, ultra terminos potestatis deletae procurrens, asperitate nimia cuncta foedabat. »
 Nam profectus adversum Carpos. Constantinus in oratione ad Sanctorum coetum Getas sive Gothos, Zosimus Scythas. Quae res ita conciliari potest, ut quia Carporum Gothorumque eadem origo erat, et quia utrique propter Istrum fluvium sedes habebant, facile eorum nonrina permutarentur. Editiones Oxon. et Cant. e Baluzio, quem plura vide sis annotantem ineam rem. Adi quoque Cuperum, col. 475, et Columbum, col. 396.
 
 
-[0645C] {#pl.7.0645c}
+[645C] {#pl.7.645c}
 Statimque circumventus a barbaris, etc. Mortis modum ita narrat Zosimus: Τοῦ δὲ Γάλλου διὰ τοῦ τέλματος ἐπ αὐτοὺς, id est, Scythas, ὁρμῆσαι τῶ Δεκίω σημῆναντος, ἀγνοία τῶν τόπων ἀπερισκέπτως ἐπελθὼν, ἐμπαγείς τε ἅμα τῆ σὺν αὐτῶ δυνάμει τῶ πηλω, καὶ πανταχόθεν ὑπὸ τῶν βαρβάρων ἀκοντιζόμενος, μετὰ τῶνσυνόντων αὐτῶ διεφθάρη, διαφυγεῖν οὐδενὸς δυνηθέντος. Editiones Oxon. et Cant.
 Nec sepultura quidem potuit honorari. Malim, ne sepultura quidem, nam haec vulgata loquendi ratio; et sic cap. 6: Illi ne perficere quidem quae cogitaverat licuit. Fatendum tamen, c. 7, priori pacto occurrere: Cum disperderet omnia, nec a Deo quidem manus poluit abstinere; itemque apud Lactantium, de Vita beata, cap. 1: « Qui vero ambitione inflati, aut amore potentiae inflammati, omne studium suum ad honores acquirendos contulerunt, nec si solem quidem ipsum gestemus in manibus, fidem commodabunt; » quin et apud Plinium (lib. VIII, c. 36) , de ursis: « Procedunt vere, sed mares praepingues; cujus rei causa non prompta est, quippe nec somno quidem saginatis praeter 14 dies. » Sed consultus a me de his, inter alia, magnus Graevius sic respondit. Recte te vidisse puto, cum rescribendum censes, ne sepultura quidem; et sic quoque rescribendum in cap. 7 et Plinio, et Lactantio de Vita beata. Saepe librarii confuderunt ne et nec, cum tamen suus cuique locus sit proprius. Memini, Gronovium varia loca in Suetonio sic quoque correxisse. [GRAEVIUS].
 
 
-[0645D] {#pl.7.0645d}
+[645D] {#pl.7.645d}
 Ut hostem Dei oportebat. Supple, esse.
 Volucribus. Des vautours. --[MAUCROIX].--Perinde atque scriptum fuerit a nostro, vulturibus.
 
@@ -657,71 +656,71 @@ Volucribus. Des vautours. --[MAUCROIX].--Perinde atque scriptum fuerit a nostro,
 CAPUT V.
 
 
-[0646A] {#pl.7.0646a}
+[646A] {#pl.7.646a}
 Non multo post, etc. Id est, non multo post Decium imperatorem.-- Versio anglica. Anno aerae Christi communis 251, Decius Abruti, quae Moesiae civitas, periit; idque in fine Novembris, aut initio Decembris, ut e clarissimi Pagii observationibus constare potest. Anno autem ejusdem aerae 256, quod multi volunt, vel ad summum, uti Pagius maluit, 257, Valeriani persecutio coepta. Revera igitur non multo post Decii interitum Valerianus simili persequendi furore fuit correptus. Tantum persecutionem, quam anno Christi 252, Gallus et Volusianus sub finem mensis Junii commoverunt, noster, qui aliquot alias tacuit, silentio quoque, uti patet, praetermisit. Sed eam, ut hic merito Pagium exscribamus, neque Eusebius in Chronico, neque Divus Augustinus, lib. XVIII de Civitate Dei, cap. 51 (potius 52) , neque Sulpitius Severus numerarunt, localem quippe ac Romae solum excitatam; neque Eusebius in Historia martyres sub Gallo et Volusiano passos memoravit. Imo, pergente eodem, Orosius, qui lib. VII, decem persecutiones quibus Ecclesia afflicta, cum decem plagis quibus percussa est Aegyptus confert, septimam plagam sub Gallo et Volusiano deducit ex pestilentia quae omne propemodum genus hominum et pecudum neci dedit, non vero ex tormentis Fidelibus inflictis. Haec ergo [PAGIUS].
 
 
-[0646B] {#pl.7.0646b}
+[646B] {#pl.7.646b}
 Valerianus. Senior nempe, qui anno Christi 253, statim post Gallum et Volusianum interfectos, ab exercitibus Noricis ac Rhaeticis electus imperator, et mox Augustus factus. Idem alias non solum P. Licinii Valeriani pater, sed simul P. Cornelii Valeriani Salonini avus extitit. Vide Pagium ad annum Christi 259, num. 3, 4, et ad ann. 253, num. 8, 9.-- Valerianus. Qui initio principatus sui erga Christianos se benignissimum praestitit, dein vero cum hac indole fortunam etiam mutavit. Edit. Oxon. et Cant.
 Impias manus in Deum intentavit. Capite 3: Donec impias manus adversus Dominum tenderet. Estque prior locutio apud Virgilium et Tacitum aliosque perfrequens.
 
 
-[0646C] {#pl.7.0646c}
+[646C] {#pl.7.646c}
 Quamvis brevi tempore. Id est spatio duorum circiter annorum, ex Pagii calculo, quem bonum putamus. Non quod biennio tantum Valerianus imperaverit; inchoaverat enim annum imperii septimum, quando a Sapore captus est: sed quod cum reverendissimo episcopo Sarisb. breve, de quo agitur, tempus accipiendum credamus de duratione persecutionis, potius quam cum Maucroixio de duratione imperii. Confer Dodwellum, dissert. Cyprian. XI, num. 59 et 60.
 Justi sanguinis. Multum pro temporis brevitate, multum pro passorum qualitate intellexit. [DODWELLUS].--Alii aliter, ut ex eodem patet, qui tibi adeundus. Sed quem, verbi gratia, sanguinem vir doctissimus fusum fuisse contendit in Aegypto ultra edicti modum, quod Valerianus ad Senatum misit, et cujus summam Cyprianus nobis in epistola ad Successum conservavit, quidni potius et proprie fusus dicetur ex speciali rescripto ad Aegypti praefectum Aemilianum? Disputat enim ex solo Valeriani ad Senatum edicto Dodwellus: at praeter illud, imo et ante illud, quod urbi Romae, seu ad summum Italiae proprium fuit, quam plurima alia ad provinciarum praesides ab eodem Valeriano imperatore missa fuerant, ut ex dicta Cypriani epistola certum est; in qua, post descriptam Valerianei ad senatum edicti summam, sequitur; Subjecit etiam Valerianus imperator orationi suae, id est Legi, exemplum litterarum quas ad praesides provinciarum de nobis, hoc est, in genere de Christianis, fecit. Et, quod magis est, non modo apud Eusebium Aegypti praefectus Aemilianus τῆς τῶν Σεβαστῶν κελεύσεως, quasi ad verbum dicas, Augustorum jussionis, ad se missae meminit: sed id rescriptum diversum fuisse ab eo, quod ad Senatum Valerianus misit, duae res inter alias monent: una, quod illud ad Senatum solius Valeriani fuerit, si epistolam Cypriani non uno loco audiverimus; illud vero ad Aemilianum non solius Valeriani, sed Augustorum, id est, Valeriani et Gallieni: altera autem, quod ex Augustorum κελεύσει ad Aemilianum missa, debuerit ille ante omnia Christianos suae provinciae in quemdam Libyae locum nomine Cephro relegare, qua de re ne verbum quidem in Cyprianico Valeriani ad senatum rescripto; nec injuria sane, cum ea res ad Aegypti praefectum specialiter pertineret, non ad Senatum, et jam Valerianus de Christianis, qui in provinciis degebant, ad earum praesides scripsisset. Acta publica confessionis Dionysii et aliorum apud Eusebium: Aemilianus praefectus dixit: Video vos ingratos esse simul ac stupidos, qui clementiam Augustorum minime sentiatis. Quamobrem non manebitis in hac urbe: sed mittemini in partes Libyae ad locum qui dicitur Cephro. Hunc enim locum ἐκ τῆς κελεύσεως τῶν Σεβαστῶν ἡμῶν, jussu Augustorum nostrorum elegi; ad quem igitur singulare aliquod rescriptum allatum fuerat ab imperatoribus, et qui proinde sanguinem, quem fudit postea copiose in Aegypto, fudisse merito ex eodem Augustorum mandato censendus est. Plusque adeo sanguinis, ne nunc alia afferam, Valerianus fuderit, quam Dodwello visum.
 
 
-[0647B] {#pl.7.0647b}
+[647B] {#pl.7.647b}
 Ut esset posteris documentum, etc. Sic supra, cap. 1: Distulerat . . . poenas eorum Deus, ut ederet in eos magna et mirabilia exempla, quibus et posteri discerent . . . Deum . . . mortem digna ultione superbis, et impiis, ac persecutoribus irrogare.
 Adversarios Dei saepe, etc. Audin' ut, ex hujus auctoris hypothesibus, dignam suo scelere mercedem Dei hostes, non semper, sed saepe recipiant? Firmat ergo valide hic locus quae supra a nobis contra Tollium disputata sunt. Potuissetque adeo Trajanum et Antoninos noster, vel si maxime tranquilla morte obierint, Ecclesiae persecutoribus accensere, si quae sub illis persecutiones contigerunt, ab eorumdem edictis manassent: sed quoniam aliunde ortae sunt, idcirco illi per nostrum in bonorum principum catervam fuerunt relati. Quae cum ita sint, vellem τὸ saepe clarissimi interpretes non suppressissent.
 
 
-[0647C] {#pl.7.0647c}
+[647C] {#pl.7.647c}
 Hic captus a Persis. Quo anno Valerianus a Sapore captus fuerit, hactenus in controversiam vocatum . . . Certum est, currenti anno Christi 259, Valerianum ad mancipii fortunam, ut Zosimi verbis utar, redactum fuisse, inchoato septimo imperii anno . . . aestate circiter ineunte. [PAGIUS], qui omnino videndus.--Captus est sub finem anni 261. [DODWELLUS], Dissert. Cyp. 11, num. 59.--Valerianus, in Christianos persecutione commota, statim a Sapore, Persarum rege, capitur. HIERONYMUS, in Chronico, ad annum aerae suae Domini 268 secundum Scaligeri editionem. Sed non unico errore. Vide supra, num. 4, et Pagium suis locis.
 Si quando libuerit. Si quando libuerat. Editio Abo. seu casu, seu consilio. Nihil enim ea de re Columbus in suis notis.--Latinum magis, liberet, vel, quod propius ad veteris libri scripturam, libuerat. [TOLLIUS].--Posteriorem malim conjecturam. Nam nec aliter fere, cap. 21: Quotiens delectari libuerat. Cogitavi etiam, pleniorem forte nostri manum fuisse, non, si quando libuerat aut vehiculum ascendere, aut equum, cum gemino, aut, sed cum unico, si quando libuerat vehiculum, etc.
 
 
-[0647D] {#pl.7.0647d}
+[647D] {#pl.7.647d}
 Vehiculum ascendere, aut equum. Ita sine praepositione Terentius, ascendere navem; Caesar, ascendere jugum; et uti hic denique Livius ac Suetonius, ascendere equum: quamvis praepositio in talibus adhiberi soleat, et Livius ipse alibi ascendere in equum dixerit.
 Inclinare sibi, etc. Quam contumeliam ultro dissimulat Treb. Pollio, qui aliam non memorat contumeliam, nisi quod Sapores cum Romanorum rege ut vili et abjecto mancipio loqueretur, quasi intra verba solum stetisset hoc dedecus. Edit. Oxon. et Cant.-- Inclinare sibi . . . Eutropius, in Vita Pontii manuscripta, ex bibliotheca doctissimi P. Puteani: Valerianus scilicet imperator in captivitatem ductus a Sapore, rege Persarum, non gladio, sed ludibrio, omnibus vitae suae diebus merita pro factis percepit; ita ut quotiescumque rex Sapor equum conscendere vellet, non manibus suis, sed incurvato dorso, et in cervice ejus pede posito, equo membra levaret. [GALE] et [BALUZIUS] cum variantibus tamen aliquot lectionibus non spernendis.
 
 
-[0648A] {#pl.7.0648a}
+[648A] {#pl.7.648a}
 Romanum. The Roman Emperour. Id est, Romanum imperatorem. Versio Anglica.
 Romanum. Supple, Regem ἀπὸ τοῦ κοινοῦ. Quod ne dubitanter facias, vide ut jamdudum Trebellius Pollio praeiverit: Valerianus, inquit, victus est a Sapore, Rege Persarum . . . . quem cum gloriosae victoriae successu minus honorifice quam deceret, superbo et elato animo delineret, atque cum Romanorum rege ut vili et abjecto mancipio loqueretur, etc. Ut Graeci ergo tam Augustos seu imperatores, quam Caesares ab Augustis diversos sexenties βασιλέας vocarunt: ita Latini quoque non raro post primi et secundi saeculi imperatores, Augustis et imperatoribus regum nomen dederunt; quin et alterum in speciem multo minus nobile, uti mox videbimus.
 
 
-[0648B] {#pl.7.0648b}
+[648B] {#pl.7.648b}
 Imposito pede super dorsum ejus. Phrasis, cujus nulla nunc mihi occurrunt exempla, nisi apud Vulgatam, ubi, verbi gratia, II Reg. XII, 30: Et diadema impositum est super caput David; et Act. XV, 10: Quid tentatis Deum, imponere jugum super cervicem discipulorum.
 Illud esse verum dicebat. Loci sensum non assequor, nisi innuat Lactantius illud a Sapore exprobrati verum esse, Valerianum sibi esse, mancipii loco, utpote qui scalae vel stapedis vicem praestaret; non ea utique, quae Romani in tabellis depingunt, hoc est, devictos Persas triumphosque ab illis reportatos. Edit. Oxon. et Cant. a quibus diversus non abit elegantissimae versionis Parisiensis auctor.--Malim, Illud esse verum spectaculum dicebat; quomodo capite 16: Hic est verus triumphus cum, etc. [GALE].-- Illud esse verum dicebat. Nimirum, quod pedem dorso Valeriani imposuisset, atque illud etianum loquens premeret. Tota enim series orationis est, et imposito pede super dorsum ejus, illud esse verum dicebat . . . . . . non quod in tabulis aut parietibus Romani pingerent; ut ad eum tandem utriusque corporis situm, non fictitium, sed reipsa constantem, Cecilius noster post Saporem respexerit, quo Sapores Valeriani dorsum, inclinare se et terga praebere semel jussi, suo pede calcabat. Inclina te mihi, ac terga praebe, aiebat igitur imperiosius rex Persarum Romano. Quod cum dictum factum Valerianus praestaret, pedem illico Sapores ejus dorso imponebat, Hoc verum est, inquiens, non quod in tabulis aut parietibus Romani pingunt. Quasi dixisset: Ausi sunt aliquando Romani tui Persas sibi hoc pacto subjectos depingere. Sed illa ad libitum efficta erant, et mere imaginaria. At quod jam tibi, terga praebenti, pedem impono, id pura veritas, Valeriane. Sicque tota, meo judicio, hujus loci difficultas hinc orta, quod auctor non integra seu ipsissima Saporis verba, quae jam, credo, attulimus, repraesentaverit, verum interpolata, et quibus usus sit pro suis.
 
 
-[0648D] {#pl.7.0648d}
+[648D] {#pl.7.648d}
 Exprobrans ei cum risu. Multum, ni fallor, lucis et elegantiae afferri possit his verbis, si cum proxime praecedentibus ac sequentibus connectantur in hunc modum: Illud verum esse dicebat exprobrans, et cum risu, non quod in tabulis, etc. Neque adeo dubito quin ipsissima sit auctoris manus: ut haud, inquam, scripserit Saporem Valeriano exprobrasse cum risu; nam ista sane locutio obscura, et minus Latina; sed id quod Valeriano Sapores dicebat, dictum illi fuisse exprobrando, et ridendo simul.
 Dignissime triumphatus. Hoc est, ut meritus erat. Sic enim dignus et digne veteribus. Noster capite I: Deum mortem digna ultione persecutoribus irrogare; et hoc ipso adversarios Dei saepe dignam scelere suo recipere mercedem. Alias, indignissime foret legendum. Triumphatus autem, propter sequentia, ad memoriam clarissimi triumphi videtur omnino per triumphum ductus sonare. Nec alio, opinor, anglica versio referenda, Being thus led about in triumph.
 
 
-[0649A] {#pl.7.0649a}
+[649A] {#pl.7.649a}
 Aliquandiu vixit. Vixit in ea servitute Valerianus usque ad annum 269, auctore Chronici Alexandrini teste, cui hac in re fides habenda: His coss. (Claudio nempe et Paterno) Valerianus Augustus a Persis oppressus periit. [PAGIUS].--Nimirum, ad an. Chr. 259, quo Valerianum captum fuisse a Sapore, Pagio certum est. Fuitque adeo Valeriani servitus decem annorum.
 Cum filium haberet imperatorem. Seniorem scilicet Gallienum, quem jam ab anno Christi 251 consortem imperii fecerat, et qui, capto patre, summam rerum solus per multos annos administravit. Quo haec anglicae tralationis verba pertinent: Thot he had a Son, upon whom the Empire had devolved by his misfortune. Adde Baluz., col 306.
 Servitutis extremae. Eodem procul dubio sensu, quo extremi ingenii homo apud Livium, pro homine ingenii infimi, et extremi homines, pro infimis ac humillimis, occurrunt.
 
 
-[0649B] {#pl.7.0649b}
+[649B] {#pl.7.649b}
 Nec omnino repetitus est. Id verissimum. Et Bactriani tamen, atque Hiberi, et Albani, et Tauroscythae, ad Romanos duces scripserant, auxilia pollicentes ad Valerianum de captivitate liberandum, ut scripto reliquit Trebellius Pollio in Valeriano seniore.
 Direpta est cutis. Sententia Nicolai Heinsii fuit scribendum esse derepta est ei cutis. Aliud enim Latinis est diripere, ut diripere agros, urbes; aliud deripere, quod est detrahere, auferre, ut multis ostendit vir ille magnus in notis ad Ovidium, idque probat fide et auctoritate vetustissimorum librorum. [GRAEVIUS]. Confer Cuperum, col. 482, et Baluz., 306.
 Infecta rubro colore. Qu' ils peignirent de rouge. [MAUCROIX].--Tanquam noster, picta rubro colore scripserit.-- And both it and its being teinctuied mith a red colouring. Versio anglica.--Perinde jam ac si apud nostrum tincta rubro colore legatur, nec de sola Valeriani cute, verum de ejus intestinis quoque agatur. Quod posterius vereor, ut facile cum isto narrationis complexu conciliari possit, et exuta visceribus pellis, infecta rubro colore, ut poneretur . . . . De caeteris, vix ausim quid potius sequar eligere. Credo tamen secundam praestare interpretationem ob hunc Plinii locum: Mulieribus etiam palpebrae infectae quodammodo: tanta est decoris affectatio, ut tingantur oculi quoque.
 
 
-[0649C] {#pl.7.0649c}
+[649C] {#pl.7.649c}
 Infecta rubro colore. Uti donaria ἀγάλματα solebant minio obduci. Qua de re Servius ad Virgilium. Ruber enim color diis sacer, propter igneam eorum naturam.[TOLLIUS] .--Accederem libens viri docti sententiae, ni proxime sequeretur, ut in templo barbarorum deorum ad memoriam clarissimi triumphi poneretur. Sed ex verbis fateor, ad memoriam clarissimi triumphi, mihi ante omnia suspicio est indutum fuisse purpurea veste Valerianum ea die qua de illo triumphavit Sapores; quo nempe asperius Valeriano insultaret, et se de imperatore triumphum agere omnium oculis ostenderet. Nam nec aliter Christum purpurea veste Romani milites, cum ei impensius illudere vellent, induerunt. Deinde vero suspicor quoque non alia de causa placuisse Sapori, ut Valeriani, tandem mortui et corio exuti, cutis rubro colore inficeretur, quam ut clarissimae illius diei memoria in perpetuum duraret, qua Valerianum in triumpho eduxerat purpuratum. Confer Baluzium ad eadem verba. Col. 306.
 
 
-[0649D] {#pl.7.0649d}
+[649D] {#pl.7.649d}
 Cum exuvias capti principis. Non quo igitur sensu apud Virgilium, lib. II Aen., . . . . . . Exuvias indutus Achillei; sed quo proprie apud eumdem exuvias serpentis habemus in his versibus: Cum positis novus exuviis, nitidusque juventa Volvitur. Itemque apud Plautum exuvias bubulas, pro corio, vel pelle bubula; et rursus apud Actium in Bachiis: Tunc pecudum exuvias laevo pictas lateri accommodans. Qui locus an quod jam praecessit, infecta rubro colore, aliquatenus illustrare queat, judicent docti: mihi non videtur, sed pertinere potius ad pictas veterum vestes. Et de reliquo, quem noster paulo ante imperatorem tacite regis nomine donavit, exerte nunc principem appellat: quod prima, uti dixi, specie multo minus habet nobilitatis. Sed id nolito Valeriani captivitati tribuere. Latinis maxima feliciorum imperatorum dignitas et potestas nonnunquam principatus dicta, ipsique principes nuncupati. Hinc noster capite 3: Multi ac boni principes Romani imperii clavum regimenque tenuerunt. Indeque mox eidem, cap. 4, de illorum ὑπεροχῆ, fastigium illud principale. Sed et ita apud Plinium et alios, Claudii principatu, et Divi Augusti principatu pro Claudio et Divo Augusto imperantibus. Denique, de ipsissimo nostro Valeriano, cum jam captivus esset, Balerus rex Cadusiorum ad Saporem scribens: Captum, inquit, Valerianum princicipem principum non satis gratulor; ut vel inde pateat quid ex caeca et prava Ethnicorum adulatione princeps, cum de Romano imperatore dicitur, sonet, idem scilicet, quod de Dei Filio in Apocalypsi (cap. I, 5) , Princeps regum terrae. Apage sis.
 
 
-[0650B] {#pl.7.0650b}
+[650B] {#pl.7.650b}
 Apud deos suos cernerent. Sexcenta sunt in Latinorum libris exempla, ubi apud me, et in aedibus meis, unum et idem prorsus notant. Atque ita nunc apud deos suos, et in templo barbarorum deorum, quod recens praecessit, eodem mihi redeunt.
 Facere . . . adversus majestatem Dei. En quod supra diximus, facere, apud nostrum absolute, hoc est, sine accusativo, quem regat, reperiri. Neque aliter in fine capitis 6, contra Deum fecerunt. Quod ut minus mireris, sciendum τὸ facere in utroque exemplo nil aliud esse quam quod quotidie neutraliter dicimus agir, Graeci fere πολετεύεσθαι· quo et sensu hic auctor, cap. 9, de Maximiano loquens, exinde insolentissime agere coepit.
 Singularis Dei. Vid. Cup., col. 482.
@@ -730,38 +729,38 @@ Continentis, etc., ibid.
 ### CAPUT VI.
 
 
-[0650C] {#pl.7.0650c}
+[650C] {#pl.7.650c}
 CAPUT VI.
 Aurelianus. Quintilli, seu, secundum Hieronymi Chronicon, Quintilii Imperatoris, qui die imperii decimo septimo interfectus est, successor; idque anno Christi 270 mense novembri, aut insequenti. Eumdem aliquot locis L. Domitium Aurelianum Indiculi consulum nominant; modo etiam nonnullae inscriptiones, Valerium Aurelianum, a familia Valeria, qua ipsi erat gentilis. V. Hieronymum in Chronic. ad an. Dom 271, Criticam Pagii ad an. Chr. 270, num. 3, et 271, num. 1, Petavium denique De Doct. Temp. ad annos Chr. 274 et 275.
 Natura vesanus, etc. Aurelianus, quod negari non potest, severus, truculentus, sanguinarius fuit princeps. Edit. Oxon. et Cant. ex Fl. Vopisco. Adde Baluz., col. 307, et Columb., col. 397.
 Quamvis captivitatem Valeriani meminisset. Si quis, unde id noster sciverit, cogitet rogare, responsio in promptu. Potuit meminisse, quia res erat adeo recens et illustris, ut illius non posset non recordari; mortuo quippe novissime Valeriano apud Persas post annos decem captivitatis, seu, quod eodem redit, anno demum Christi 269. Vide supra, col. 448.
 
 
-[0650D] {#pl.7.0650d}
+[650D] {#pl.7.650d}
 Iram Dei crudelibus factis lacessivit. Non intentata igitur duntaxat persecutio ab Aureliano, quod clarissimo Dodwello visum est, sed executioni mandata, ut loquitur et multis probat Pagius in Critica Historico-Chron., ad annum Christi 272, num. 5 et 6. Conferantur insuper tertius, quartusque: quin et Baronius ad annum Christi 273, num. 9, 10, et 275, num. 4, 5 et seq. ubi, si non innumera illa martyrum millia recensentur, quos Leo Magnus in octava sub Aureliano persecutione passos esse posuit, nominantur saltem plurimi, eorumque poenae, ex fide Martyrologiorum et similium scriptorum auctoritatibus.
 Aurelianus . . . iram Dei crudelibus factis lacessivit, Verum illi ne perficere quidem quae cogitaverat licuit: sed protinus inter initia sui furoris extinctus est. Edictum itaque indulgentiae emiserit Gallienus Aegyptiis an. Dom. 272 accuratissime, instante solemnitate paschali . . . Inde nemo est de persecutione suspectus usque ad Aurelianum. Eum tamen ipsum praetermisit Sulpicius Severus, vir alioqui fabulis addictissimus. Et merito quidem ille. Intentata enim duntaxat erat ab Aureliano, non item executioni mandata. Id satis manifeste indicant scriptores illis temporibus proximi Lactantius et Eusebius. Ecquid illis Lactantii verbis clarius? Verum illi ne perficere quidem quae cogitaverat licuit: sed protinus, etc. Similiter Eusebius de eodem Aureliano . . . ἤδη τισὶ βουλαῖς ὡς ὢν διωγμὸν ἐγείρειεν ἀνεκινεῖτο· πολύς τε ἦν ὁ παρὰ πᾶσι περὶ τούτου λόγος. Μέλλοντα δὲ ἤδη, καὶ σχεδὸν εἰπεῖν τοῖς καθ ἡμῶν γράμμασιν ὑποσημειούμενον θεία μέτεισιν δίκη, μονονουχὶ ἐξ ἀγκώνων τῆς ἐγχειρήσεως αὐτὸν ἀποδεσμοῦσα . . . Impulsus itaque erat duntaxat Aurelianus, ut persecutionem adversus Christianos commoveret; et de ea rumor solum, quasi de re nondum ad exitum perducta ferebatur.Μέλλοντα etiam dixit, et edictis σχεδὸν εἰπεῖν ὑποσημειούμενον,a Deo esse occupatum. Nondum igitur persecutionem excitaverat: vixdum etiam subscripserat edictis, cum a Deo punitus est. Constricto cubito Deus conatum ejus repressit. Nondum igitur res erat ultra conatum perducta; nondum etiam plagam inflixerat, quam fuerat elevato brachio minatus.[DODWELLUS] .
 
 
-[0651B] {#pl.7.0651b}
+[651B] {#pl.7.651b}
 Verum illi ne perficere quidem, etc. Producit (hunc) Lactantii locum Dodwellus, aitque: Si (Aureliano) perficere quae cogitaverat non licuit, ut tradit Lactantius, nullos itaque ejus decreto factos martyres fuisse necesse est. Verum, ex hoc ipso loco, et sequentibus, Dodwelli sententia jugulatur. Lactantius enim, qui istis temporibus fuit proximus, dicit quidem Aurelianum, quae cogitaverat, perficere non potuisse, non vero ei illa inchoare non licuisse; persecutionem vero inchoasse statim subdit: sed protinus inter initia sui furoris extinctus est: non itaque ante ejus initium, sed antequam eam perficere et ad finem perducere posset, quod sequentibus verbis magis confirmat: Nondum ad provincias ulteriores cruenta ejus scripta pervenerant, et jam cruentus ipse humi jacebat. Pervenerant ergo ad provincias viciniores Thraciae, ubi interfectus est. Quibus etiam verbis Lactantius confirmat quod in Chronico Eusebii, et apud Orosium traditur, inter decretum persecutionis et Aureliani caedem aliquod temporis spatium intercessisse. [PAGIUS], apud quem plura in eam rem digna lectu.
 
 
-[0651C] {#pl.7.0651c}
+[651C] {#pl.7.651c}
 Sed protinus inter initia sui furoris extinctus est. Occisus Aurelianus uno aut altero mense, ut videtur, postquam persecutionis edictum emisit. [PAGIUS].--Brevissimae igitur eatenus, quo et illam nomine appellavit, duorumque ad summum mensium. Sed, pergente viro docto, eadem post Aureliani interitum per aliquot menses, id est, per sex mensium interregnum duravit; et quicumque Christiani martyrium tunc passi sunt, sub Aureliano in Martyrologiis passi dicuntur, quia videlicet virtute ejus decreti occisi. Ita ergo rursum. [PAGIUS].
 
 
-[0651D] {#pl.7.0651d}
+[651D] {#pl.7.651d}
 Ad provincias ulteriores. Id est, ultimas. Thracia enim nondum a nostro nominata est, ut possis cum Pagio provincias ultra Thraciam sitas intelligere. Maucroixius, Aux provinces les plus éloignées, eodem nobiscum sensu.
 Scripta. Hoc est, edicta, quae Maucroixii versio; vel, edicta contra Christianos, quae plenior episcopi Sarisber. interpretatio. Scito tantum videri ejusmodi scripta cap. 10, num. 22, alio nomine litteras vocari his verbis, datisque ad praepositos litteris, etiam milites cogi ad nefanda sacrificia praecepit; ubi lege quae notavimus.
 Coenofrurio. Sed cum iter faceret, apud Coenophrurium, mansionem quae est inter Heracliam et Byzantium, malitia notarii sui, et manu Mucaporis interfectus est. Editio Ox. et Cant. ex Vopisco. Adde Baluz., col. 307, et Columb., 397.
 Qui locus est Thraciae. Sed quis locus? Un bourg, ait Maucroixius, id est, pagus. Praeiverat Ferrarii Lexicon Geographicum: Caenophrurium, Castelnovo, ut ipsum nomen Graecum significat, pagus Thraciae, ad Propontidem, inter Byzantium . . . et Heracleam . . . ubi Aurelianus imperator interfectus est, teste Eutropio. Vopiscus mansionem vocavit in verbis modo allatis: de cujus vocis significatione dicetur suo loco in sequentibus.
 
 
-[0652A] {#pl.7.0652a}
+[652A] {#pl.7.652a}
 Ab amicis interemptus. Edit. Ox. et Cant. ex Vopisco: « Incidit autem, ut se res fataliter agunt, ut Mnestheum quem pro notario secretorum habuerat, libertum, ut quidam, suum, infensiorem sibi minando redderet, quod nescio quid de quodam suspicatus esset. Mnestheus qui sciret Aurelianum neque frustra minari solere, neque, si minaretur, ignoscere, breve nominum conscripsit, mixtis iis, quibus Aurelianus vere irascebatur, cum iis de quibus nihil asperum cogitabat, etc. » --Quem Vopiscus Mnestheum vocat, a Zozimo Ἤρος dicitur, τῶν ἔξωθεν φερομένων ἀποκρίσεων μηνυτὴς τεταγμὲνος, uti olim ad primum Zozimi librum annotavimus. Eaedem editiones. Adde Columb., col. 397.
 
 
-[0652B] {#pl.7.0652b}
+[652B] {#pl.7.652b}
 Contra Deum . . . fecerunt. Versio anglica: They acted againsi God. --Ad verbum, Egerunt contra Deum; quod illa quae a nobis, in fine capitis 5, dicta sunt firmat. Conferatur Columbus, col. 397, Sallustius non dissimili ratione de veteribus Romanis: Optimus quisque facere, quam dicere . . . malebat.
 
 ### CAPUT VII.
@@ -769,72 +768,72 @@ CAPUT VII.
 Diocletianus. Qui anno Christi 284, male enim Scaliger serius, imperator renuntiatus est; idque, non Palilibus, seu die 21 Aprilis, ut quamplurimis ante Petavii Doctrinam temporum persuasum fuit, sed die 17 septembris, si cum Pagio auctorem Chronici Alexandrini libeat sequi vel 12 kal. Decembres, id est, die 20 Novembris, si Diocletianeam Baluzii Chronologiam praetuleris. Petavium autem, lib. XI, de Doct. temp. c. 30; denique Pagii Criticam in Annales Baronii ad annum Christi 284, num. 3 et 4.
 
 
-[0652C] {#pl.7.0652c}
+[652C] {#pl.7.652c}
 Qui scelerum inventor et malorum machinator. [MAUCROIX]: Mauvais prince, et auteur de tous nos maux. --Quasi postrema hujus loci verba sint, et omnium nostrorum malorum machinator. Versio anglica: That was the Contriver of all our late miseries. --Perinde etiam atque recepta lectio sit, Inventor postremorum omnium nostrorum malorum. Occurrunt, opinor, ambae tralationes difficultati, quam ad caput 9, col. 666, tanget Tollius. Adde Col., col. 397. Lactantius in lib. de Mortibus Persecutorum cap. 7, quibus moribus Diocletianus imbutus fuerit, nos edocet . . . . Diocletianum tamen prioribus imperii annis Christianis favisse testatur Eusebius, lib. VIII, cap. 1, ubi quantam gloriam ante persecutionem anno 302 excitatam religio christiana consecuta esset indicans, ait: « Argumento esse possit imperatorum benignitas erga nostros, quibus regendas etiam provincias committebant, omni sacrificandi metu eos liberantes ob singularem, qua in religionem nostram affecti erant, benevolentiam. Quid opus est dicere de iis, qui in imperatorum palatiis versabantur? Quid de imperatoribus ipsis, etc. » quae huc referenda. [PAGIUS] ad annum Chr. 284, num. 9.
 
 
-[0652D] {#pl.7.0652d}
+[652D] {#pl.7.652d}
 Orbem terrae. Quem mox Diocletiani regnum appellari videbis, et qui proinde simpliciter de Imperio Romano intelligendus, uti et vox Orbis paulo post sine addito posita.
 Avaritia et timiditate. Avaritiae exemplar occurrit apud Vopiscum in Numeriano, cum apud Tungros diverteretur. Editio Ox. et Cant. --Affert Vopisci locum Baluzius, col. 307. Vin' hic vero insigne Diocletiani timiditatis argumentum? Perge quae noster dicit legere. Tres enim, inquit, participes regni sui fecit. Ratio, si quae ulla unquam, peremptoria. Confer Aurelii locum mox adducendum: Quoniam bellorum moles acrius urgebat, etc. Item clarissimum Graevium ad caput 8, num. 6. Postremo, quae ad nonum dicimus, col. 664, et ad 10, col. 668.
 
 
-[0653A] {#pl.7.0653a}
+[653A] {#pl.7.653a}
 Subvertit orbem terrae, Acta latina passionis SS. martyrum Tarachi, Probi, et Andronici, quos sub Diocletiano et Maximiano Herculio serius ocius passos esse certum est: « Maximus dixit, maledicis principes, o malum caput, qui diuturnam et almam pacem praestiterunt. Andronicus dixit, Ego maledixi et maledico potestates et sanguibibulos, qui saeculum everterunt. » Quod cum magno animo, viventibus iis principibus, et apud praesidem Romanum dictum fuerit, major sane huic scriptori, dum post utriusque mortem similia affirmat, fides est habenda.
 Tres enim participes regni sui fecit. Maximianum cognomento Herculium anno Ch. 285, Constantium cognomento Chlorum, et Galerium Maximianum cognomento Armentarium, anno 293. Editio Ox. et Cant.
 Adde Baluzium, col. 307, Cuperum, col. 482, Columbum, col. 398, et Pagii Criticam ad annum Ch. 292, quo videlicet, secundum Pagium, non sequente, Constantius Chlorus et Galerius Maximianus a Diocletiano Caesares facti.
 
 
-[0653B] {#pl.7.0653b}
+[653B] {#pl.7.653b}
 Regni sui. Tanquam de regis proprie dicti ditione et potestate agatur, non vero de imperatore, qui orbem terrae administrabat. Sed quia, ut jam vidimus, Romani imperatores, tertio saltem saeculo, reges vocati, idcirco etiam quandoque illorum ditio ac potestas regni nomen sortitae sunt. Aurelius Victor de ejusdem Diocletiani imperio: Celebrato regni vicesimo anno, valentior curam R. P. abjecit. Confer ex Hieronymiana Eusebiani Chronici versione, Tiberius Drusum consortem regni facit. Item, Philippus Philippum filium suum consortem regni fecit. Imperium sine circuitione interpretes nostro loco reddiderunt.
 In quatuor partes orbe diviso. En quo pacto, ex Aurelii Victoris pericope vere insigni: Quoniam bellorum moles . . . . . acrius urgebat, quasi partito imperio, cuncta quae trans Alpes Galliae sunt, Constantio commissa (haec prima pars); Africa, Italiaque Herculio (haec secunda); Illyricique ora ad usque Ponti fretum, Galerio (ecce tertiam). Caetera Valerius retentavit. Hic quartam habes. Vide an non itaque Hispania Valerio Diocletiano inter alia cesserit.
 
 
-[0653C] {#pl.7.0653c}
+[653C] {#pl.7.653c}
 Quam priores principes habuerant cum soli, etc. Tralatio anglica: The former emperours. Id est, priores imperatores. Optimus Commentarius. Promiscuae enim apud antiquos imperatoris ac principis appellationes, etiam cum de imperatorum maximis loquuntur. Confer dicta ad caput 14, num. 10.
 Accipientium. Anglica versio: Of those who received hispay. Hoc est, eorum qui stipendia ab eo accipiebant.
 Dantium. Eadem: Of those who payed his taxes. Id est, illorum qui imperata sibi tributa solvebant.
 Enormitate indictionum. Sic apud Spartianum in Caracalla, enormitas stipendii; et in Vita S. Cypriani per Pontium, enormitas spatii longioris; et in Theodosii Novellis. Palatinae exactionis enormitas; denique, apud Jul. Capitolinum in Gordiano tertio, de Philippo Arabe, qui se in novitate atque enormitate fortunae non tenuit.
 
 
-[0653D] {#pl.7.0653d}
+[653D] {#pl.7.653d}
 Indictionum. Tributorum. Edit. Ox. et Cant. Adde Baluz., col. 307.
 Desererentur agri. Vide Baluz., col. 307.
 Et culturae. Forte scriptum, et culta rura: quanquam nec vulgata lectio mala est. [TOLLIUS].
 Provinciae quoque in frusta concisae. Reliquit Augustus Senatui imperii Breviarium, quod quale fuerit ex Strabone, et Tacito, et Plinio intelligimus; nec ullus memoratur imperatorum, qui provinciarum distributionem innovarit usque ad Hadrianum. Mutata equidem nonnulla ab Hadriano discimus ex Appiano. Sed quamcumque tandem ille provinciarum distributionem reliquerit posteris, ea rursus permansisse videtur usque ad Diocletianum. Novam enim ille cum suis Caesaribus provinciarum partitionem fecit. Provincias, eo imperante, in frusta concisas tradit in aureolo de Persecutorum mortibus libello Lactantius. [DODWELLUS], in diss. Cypr. XI, num. 23.
 
 
-[0654A] {#pl.7.0654a}
+[654A] {#pl.7.654a}
 Multi praesides. Vide Cup., col. 482, et Columb., col. 378.
 Officia. Pro, officiarii. Edit. Ox. et Cant.--Confer Cangii Glossarium, v. Officium: et Graevium infra, capite 8. Sed omnino debere hic inferioris ordinis officia intelligi ostendit, cum sutecedens mentio praesidum, quibus scilicet officia illa suberant. tum collatus Pollionis locus in duobus Gallienis, ubi palatinorum officiorum praefecti et magistri sic commemorantur: « Cum iret ad hortos nominis sui, omnia palatina officia sequebantur. Ibant et praefecti; et magistri officiorum omnium adhibebantur. »
 Incubare. Sic et lib. VII de vita Beata, cap. 19: Si quidem capto mundo cum magnis latronum exercitibus incubabit, et supra, cap. III: Subjectorum tamen cervicibus incubavit quam diutissime. Florus l. II, c. 6, de Scipione: Sic factum est, ut inhaerentem, atque incubantem Italiae extorqueret Hannibalem. Sed plura video clarissimum Columbum jam ad caput tertium, col. 395, congessisse. [TOLLIUS].
 
 
-[0654B] {#pl.7.0654b}
+[654B] {#pl.7.654b}
 Rationales. Procuratores principum, quorum cura erat, ut in provinciis bona caduca et vacantia fisco vindicarent. Editio Ox. et Cant.-- Rationales eosdem revera esse atque principum procuratores perspicue ostendit Lampridius in Alex. Severo his verbis: Ubi aliquos voluisset vel rectores provinciis dare, vel praepositos facere, vel procuratores, id est, rationales ordinare, nomina eorum proponebat. De iisdem rationalibus reperio in codice « ad fiscum pertinentes causas rationalis decidat, omnibus concussionibus prohibendis; » et alio loco: « Rationalis noster, si res quae a fisco occupatae sunt Domini tui esse probaveris, jus publicum sequetur. »
 Magistri. Vide Columbum, col. 400, itemque dicenda ad caput 14, num. 18.
 Vicarii praefectorum. Non ea erat vicariorum praefectorum urbium regiarum potestas, ut his idem quod praefectis liceret quorum vicem tuebantur. Ergo amplior hic nunc potestas data est, quo voluntatem Principis exsequerentur. [TOLLIUS].
 
 
-[0654C] {#pl.7.0654c}
+[654C] {#pl.7.654c}
 Quibus omnibus. Legendum forte, sub quibus omnibus. [GALE] .
 Civiles actus. Id est, acta in civilibus cansis decretoria; et ita, mox condemnationes et proscriptiones, pro actis decretoriis condemnationum et proscriptionum. Qui ejusmodi acta faciebant, actuarii et actuales dicti a veteribus. Aurelius Victor: Tantum actuariorum . . . in exercitu factiones vigent. Glossae Philoxeni et aliorum, Actuarius, ὑπομνηματογράφος πρακτικός. Actualis scientia, πρακτική. Confer. Cup., col. 483, et Columb., col. 400.
 Sed condemnationes tantum, etc. Quomodo tantum condemnationes et proscriptiones? Id est. quomodo nil aliud, quam condemnabant et proscribebant, si, ut sequitur, proscriptiones frequentes solum erant? Et rursus, quomodo tantum condemnationes et proscriptiones, ubi civiles actus fuisse apparet, etsi admodum raros? An legendum, quibus omnibus civiles actus admodum rari, sed condemnationes et proscriptiones frequentes, sine tantum? Abesset certe tota loci difficultas. Sed erunt, credo quibus id adverbii videbitur potius παρέλκειν, ut in ista Justini Perioche: Ingrati civis officium existimano (Trogus). si, cum omnium gentium res gestas illustraverit, de sola tantum patria taceat; etsi loca haud perfecte similia sint.
 
 
-[0654D] {#pl.7.0654d}
+[654D] {#pl.7.654d}
 Proscriptiones. Ea vox tam de hominibus in exilium ejectis, quam de bonis eorum fisco addictis accipi potest. [TOLLIUS].
 Exactiones. Vide Columb., col. 400.
 Haec quoque. Legendum, Haud quoque. [ALLIX].--Imo potius, Nec quoque, quod a veteri codice minus recedit. Atque id jamdiu antequam viri doctissimi conjecturam vidissem, mirabar, ut amici norunt, nemini in mentem venisse, adeo emendatio facilis erat et necessaria. Quaenam enim ad Diocletianeam reipublicae gubernationem pertinentia nominantur et recensentur in antecedentibus? An res ullo pacto tolerabiles, ut noster catalogum pertexendo addere potuerit, Haec quoque tolerari possunt? Minime: sed res e contrario plane intolerabiles; puta « enormitas indictionum, perpetuae rerum innumerabilium exactiones, et in exactionibus injuriae non ferendae: » unde liquet, subjiciendum statim fuisse « nec quoque tolerari possunt. »
 
 
-[0655A] {#pl.7.0655a}
+[655A] {#pl.7.655a}
 Ad exhibendos milites. Id est, ad praestanda militibus stipendia. [PAGIUS].--Item Editiones Oxon. et Cant. e Baluzio, apud quem alia etiam in eam rem, col. 308.-- Ad exhib. mil. Exhibere Latinis posteriorum temporum est alere, sustentare. Justin. l. XI, 10: Misere vitam exhibentem; hoc est, misere se sustentantem. Graevius, qui et tibi videndus ea de re ad caput 11, num. 2.
 Variis iniquitatibus. Sic Salvianus, lib. V: « Quibus enim aliis rebus Bacaudae facti sunt, nisi iniquitatibus nostris, nisi improbitatibus judicum, etc. »
 Legem pretiis. Vide Baluz., col. 308, et Columb., col. 400.
 Donec lex. Vide eosdem, ibid.
 
 
-[0655B] {#pl.7.0655b}
+[655B] {#pl.7.655b}
 In exhibendis oper. et artif. et plaustris omnibus, quaecumque sint, etc. Copulam excidisse puto. Videtur enim Lactantius scripsisse: « In exhibendis operariis, et artificibus et plaustris, omnibusque, quaecumque sint fabricandis operibus necessaria. » Τὸ que absorpsit syllaba sequens in quaecumque. Non tantum coacti fuerunt operarios, artifices et plaustra exhibere, sed et omne aliud instrumentum, quod requirebatur ad opera condenda. [GRAEVIUS].
 Omnibus quaecumque. Et hic copula deest. Lege igitur, omnibusque. [TOLLIUS].
 Hic basilicae, hic circus, hic, etc. Pro hic, legendum ubique credam hinc. [GALE].
@@ -843,12 +842,12 @@ Hic armorum. Vide Cup., col. 483.
 Magna pars civitatis exceditur. Pro magna parte civitatis exceditur. Expulsi namque cives privatis aedificiis, quorum areae in aedificationes principis cessurae erant, tamquam urbe capta, excedere cogebantur, et alias sedes quaerere. [TOLLIUS].-- Magna pars civ. exced. Lege, magna parte civitatis exceditur; aut magna pars civitatis exciditur. [ALLIX].-- Exceditur. Exeditur. [GALE]. Itemque Allixius, alio loco.
 
 
-[0655C] {#pl.7.0655c}
+[655C] {#pl.7.655c}
 Civitatis. Nicomediae, quam Diocletianus Romae studuit aequare, ut infra. Edit. Oxon. et Cant. Adstipulantur doctissimi Translatores, qui ne vocis quidem civitatis meminerunt, sed ejus loco Nicomediam posuerunt. Conf. Baluz., col. 308.
 Ita semper dementabat. So madly expenceful was he. Versio anglica. Ad verbum, Adeo stulte impendiosus erat.--Dementabat. Insaniebat, infinita scilicet aedificandi cupiditate. [TOLLIUS].--Necaliter fere Maucroixius. Adde Cuperum, col. 401, in Columbi Nota ad hunc locum.-- Dementabat. An dementabatur? [ALLIX], quialibi tamen rotunde, legendum dementabatur. --Mihi, quin noster compositum demutabat, pro simplici mutabat, ob adhibitum recens mutari scripserit, non dubium est, in hunc sensum. « Quod ita autem Diocletianus plus semel opera jam perfecta diruebat ac mutabat, inde ortum, quod is Nicomediam studeret urbi Romae coaequare; » ut primo loco frequentes Diocletiani circa sua aedificia mutationes memoraverit, dein porro illarum causam attulerit, quam dixi, eamque valde planam et idoneam. Demutare idem, quod mutare. Plautus: . . . aut si demutant mores ingenium tuum: pro mutant, vel immutant, ut e praecedenti versu apparet: Sive immutare vis ingenium moribus. Sed et verbo demutare, ejusque verbali nomine demutatione, solutae orationis Auctores usi sunt. Apuleius, nisi quod sensu ab eo, quem hic sequimur, paulum diverso: Quamquam, ait, teterrimum os tuum minimum a Thiesta tragico demutet, hoc est, differat. Plinius vero demutationem in eadem prorsus significatione, qua mutatio a Latinis usurpari solet, adhibens: Nullum animal (camaeleone) pavidius esse existimatur, et ideo versicoloris esse demutationis, saltem secundum vetustiores editiones; fatendum enim excusum fuisse in recentioribus mutationis, propter insolentiam vocis forsitan inter alia. Mirum certe, editores nullam fecisse mentionem priscae lectionis.
 
 
-[0656A] {#pl.7.0656a}
+[656A] {#pl.7.656a}
 Licitum consuetudine. Vide Baluz., col. 308.
 
 ### CAPUT VIII.
@@ -857,55 +856,55 @@ Quid frater ejus. Nempe Diocletiani. [PAGIUS], ad ann. Chr. 291, num. 2.--Recte,
 Frater ejus Maximianus. Non natura, sed imperio; siquidem Diocletianus Dalmata, Maximianus Pannonia oriundus fuerit. Diversum sanguinem, inquit Mamertinus in Panegyrico, « affectibus miscuistis. Non fortuita in vobis germanitas est, sed electa. » Ed. Ox. et Cant.-- Maximien, son associé à l' Empire, [MAUCROIX].--Id est, Maximianus ejus in imperii administratione socius; quocum anglica concinit translatio: His Colleague in the Empire, ejus in imperio collega. Confer Baluz., col. 308, Cuper., 483, Columb., 401.
 
 
-[0656B] {#pl.7.0656b}
+[656B] {#pl.7.656b}
 Qui est dictus Herculius. Claudit hic primam hujus capitis periodum Maucroixii versio: Maximien, son associé à l' Empire, quel rapport n' avait-il pas avec lui? Claudit quoque editio Aboensis isto pacto: Quid frater ejus Maximianus, qui est dictus Herculius? Sed haec quidem ex optimo praemonstratore ampl. Cupero, quem videsis, col. 485.-- Qui est dictus Herculius. Compendium Historiae Romanae a Pomponio Laeto vulgatum, ubi et rem pluribus exequitur: « Cognomina sibi indidere (Diocletianus et Maximianus). Diocletianus Jovius, Maximianus Herculius appellati sunt, velut ille Jovis, hic Herculis haeres. » Sed aliter, et magis credibiliter Aurelius Victor in Caesaribus: « Huic (Maximiano) postea cultu numinis, Herculei cognomentum accessit, uti Valerio (Diocletiano) Jovium: unde etiam militaribus auxiliis longe in exercitum praestantibus nomen impositum. » Adde Cuperum, ad Qui est dictus, col. 485; et Columbum, V. Herculius, col. 401.
 Non dissimilis ab eo? Dele interrogationis notam. [GALE] .--Eamdem merito translatam hinc voluit Cuperus, loco recens laudato; ut postquam hic Scriptor ad Maximianum Herculium cum ista interrogatione transiverit: Quid frater ejus Maximianus, qui est dictus Herculius? sibi ipsi breviter responderit: Non dissimilis ab eo; hoc est, non dissimilis fuit a Diocletiano.
 
 
-[0656C] {#pl.7.0656c}
+[656C] {#pl.7.656c}
 Nec enim possent in amicitia tam fideli cohaerere, nisi esset, etc. Oratorie dictum, pro Nec enim potuissent in amicitia tam fideli cohaerere, nisi fuisset; et quae sequuntur. Illi enim non vivebant amplius; optimeque adeo versio anglica: Nor could thei ave been cemented into so entire a friendship, if thei had not been, etc. Eodem redit Maucroixiana. A moins que d' avoir les mêmes inclinations, les mêmes pensées, les mêmes désirs, auraient-ils vécu dans une si parfaite intelligence?
 Nec enim possent in amicitia. Notum illud Sallustii in Catilin.: Nam idem velle atque idem nolle, ea demum firma amicitia est. [TOLLIUS].
 In utroque, etc. Vide Bal., col. 310.
 Hoc solum differebant, quod avaritia minori, etc. Quod avaritiae minori. Editio Aboensis, cum Oxoniensi anni 1684 et Cantabr. anni sequentis. Legendum avaritiae. Vossius, cui mox adstipulabuntur alii.
 
 
-[0656D] {#pl.7.0656d}
+[656D] {#pl.7.656d}
 Hoc solum differebant, quod avaritia minori, etc. Subesse hic loci mendum cum Baluzio suspicor; luxata est enim verborum structura: sed assentiri non possum viro doctissimo, qui ideo corrupta haec censet ac depravata, quod alias secum pugnaret Lactantius, qui subinde scribit, non admodum diligentem fuisse Maximianum in conservandis opibus quas ei Africa et Hispania opulentissimae provinciae subministrabant. Quidni enim rapacior Maximianus, tenacior Diocletianus haberi possit? Praesertim cum Maximianus fuerit ferus animo, avaritia crudelis; atque hac saltem parte consortem imperii vicerit. Locum itaque ita restituo, donec de illius sensu melius constiterit: Hoc solum differebant, quod avaritiae minori, id est, Maximiano, altero fuit plus (majori vero minus, sed plus timiditatis), plus vero animi, non ad bene faciendum, sed ad male. Ita ut intermedia verba uncis inclusa, et a praecedentibus sejuncta, videantur mihi sensum illum suppeditare, quem hic locus postulat. Editio Oxon. anni 1680, a qua tralationem anglicam non nisi verbis discrepare dici potest.--Episcopus Asaphensis legit: Quod avaritiae minori altero fuit plus, sed plus timiditatis: majori vero minus, sed plus animi, etc. Quae quidem lectio distinctior est: sed si admittatur, sibi non constabit Lactantius, quippe qui Diocletianum infra describit tanquam in omni tumultu meticulosum animique disjectum. [SPARKIUS] in edit. Oxon. anni 1684, itemque in Cantabr. post illa, quae modo ex priore Oxoniensi repraesentavimus.--Locum hunc corruptum et luxatum esse, quicumque in hoc libello emaculando elaborarunt, videre, variisque usi sunt remediis. Forte scripsit Lactantius: Hoc solum differebant, quod avaritia major in altero fuit, sed plus timiditatis; in altero vero minor avaritia, sed plus animi, non ad benefaciendum, sed ad male. Non ausim praestare hanc manum esse Lactantii; non tamen longius aberrare ab ea hanc lectionem mihi persuasi, si praecedentia inspicias, et quae sequuntur. Diocletiani dicit fuisse majorem avaritiam, sed et majorem timiditatem. Inde in capite praecedenti dixit, illum orbem terrae simul et avaritia, et timiditate subvertisse. Propter illam timiditatem tres in consortium imperii adscivit, qui multiplicatis exercitibus exhauserunt imperium Romanum; dein subjicit avaritiae exempla. Maximianum autem minus avarum fuisse, sed prodigum: animosiorem autem in agendo male, nimirum in locupletissimis senatoribus interficiendis, et virginibus abducendis. Vidi postea in eadem fere sententia doctissimum Columbum esse.[GRAEVIUS] .--Lego: Hoc solum differebant, quod avaritiae minori altero fuit plus, sed et plus timiditatis: majori vero minus, plus vero animi, non ad bene faciendum, etc. [GALE].--Et nobis quoque liceat ad hujus loci intellectum ac restitutionem conjecturis indulgere. Quid si igitur minori et majori notulae antiquitus fuerint, quae ex ora libri, ubi primulum de more adscriptae essent, postea in auctoris verba malo fato irrepserint? auctor vero ab origine scripsisset: Hoc solum differebant, quod avaritiae in altero fuit plus, sed plus timiditatis; in altero minus, plus vero animi, non ad bene faciendum, sed ad male? Tunc certe pronum fuerit prius altero de minori, scilicet fratre, posterius autem de majori, pariter fratre, accipere; quod agat citra controversiam hic Scriptor de Diocletiano et Maximiano Herculio tanquam fratribus: pronum itidem posuisse confestim suis locis in margine minori et majori, modo certis Veterum fundamentis superstruens Annotator crederet, Diocletianum fuisse minorem natu, Herculium majorem. Fundamenta vero, quae nunc potissimum habeo ob oculos, duo sunt. Unum est, ex Cassiodori Chronico, Diocletianum et Maximianum Herculium eodem anno ob aetatis defectum purpuram deposuisse; postquam videlicet, narrante Eutropio, Diocletianus auctor fuisset Herculio, ut in privatam vitam concederent, et stationem tuendae Reipublicae viridioribus junioribusque mandarent. Alterum autem, quod ex Zozimo, non tantum Maximianus Herculius morte simplici obierit aeque ac Diocletianus, sed prior pluribus annis. Quam frequenter porro conquerantur docti, marginales notas in auctorum verba perperam irrepsisse, nemo nescit; et erit, credo, exemplum rei manifestissimum in proxime sequentibus. Scimus alias ex Victoris Epitome, Diocletianum vixisse annos sexaginta octo; Maximianum vero Herculium aetate tantum sexagenarium interiisse. Addantur Baluzius, col. 311, et Columbus, col. 401.
 
 
-[0657D] {#pl.7.0657d}
+[657D] {#pl.7.657d}
 Subjacerentque opulentissimae provinciae vel Africa, vel Hispania. Quid? si sola, verbi gratia, Africa subjacebat, subjacebantne plures ditissimae provinciae, ac non potius unica tantum? Ferret ergo manuscriptus codex: Subjacerentque opulentissimae provinciae Africa et Hispania, sicut clarissimis interpretibus contra illius, et Aurelii simul Victoris auctoritatem legere in mentem venit. Aut ferret saltem: Subjacerentque opulentissimae provinciae vel Africae, vel Hispaniae, in genitivo casu. Verum vulgata lectio ejusmodi est, ut postquam initio, non unius, sed plurium provinciarum mentionem injecit, illae subito in unicam Africam, vel Hispaniam recidant. Deinde, cum Aurelius Victor, qui de Caesaribus sub imperatore Juliano scribebat, probe noverit, quasi partito imperio, cuncta quae trans Alpes Galliae erant, fuisse Constantio commissa, Africam Italiamque Herculio, Illyricique oram ad usque Ponti fretum Galerio: caetera vero Valerium (Diocletianum) retentasse, (et inter quae igitur Hispaniam putare oportet) quis credat, nostrum Cecilium, qui Maximiani Herculii temporibus multo vicinior extitit, paria nescivisse; seu, quod idem est, non potuisse utrum Africa, vel Hispania Herculio praeter Italiam subjacuerit, invenire et dicere? Scripserat ergo simpliciter, ut res clamitat: Nam cum ipsam imperii sedem teneret, subjacerentque opulentissimae provinciae, (Africae scilicet generalis, in qua plures minores provinciae continebantur) non erat in custodiendis opibus tam diligens, etc. Sed ad voces opulentissimae provinciae, nescio quis longe post nostrum natus, et qui, quas praecise provincias noster intellexisset, ignorabat, aut non satis meminerat, et locum tamen sibi, vel aliis volebat obiter illustrare, notaverat per compendium ad marginem, vel Africa, vel Hispania, hoc est, velut Africa, vel Hispania; et inde postea confecta et exarata in libri contextu lectio, ad quam haec annotamus. Aliter tamen, quod fatendum, viri docti, ut sequentia ostendent.
 
 
-[0658B] {#pl.7.0658b}
+[658B] {#pl.7.658b}
 Dodwellus in dissertatione XI Cyprianica de Paucitate martyrum, num. 75, existimat, nullos martyres in Hispaniis hoc tempore fuisse, quod eas Constantius regeret. Victor enim de Caesaribus, qui scribit, Italiam et Africam Maximiano Herculio paruisse, de Constantio ait: Quasi partito imperio, cuncta, quae trans Alpes Galliae sunt, Constantio commissa. Quare cum Hispaniam aliis ditionibus Victor non accensuerit, putat Dodwellus vir eruditissimus, Hispanias, Britannias et Gallias Constantio Caesari creditas fuisse; indeque infert, nullos in Hispaniis martyres fuisse, cum nullum accesserit Constantii edictum, et Urbici magistratus, cum gladii potestate carerent, nullos martyrio coronare possent. Verum Victoris verba citata tantum ostendunt, Constantium Gallias rexisse: Hispanias autem Maximiano Herculio subditas fuisse, docet Lactantius lib. de Mortibus Persecutorum, cap. 8: « Nam cum ipsam Imperii sedem teneret Italiam (nempe Herculius), subjacerentque opulentissimae provinciae vel Africa, vel Hispania, non erat in custodiendis opibus tam diligens, quarum illi copia suppetebat. » Pagius ad annum Christi 303, num 10.
 
 
-[0658C] {#pl.7.0658c}
+[658C] {#pl.7.658c}
 Non erat in custodiendis opibus tam diligens. He was not so careful in the management of his Treasure as was necessary. Versio anglica.--Id est, non erat in custodiendis opibus tanta, quanta oportebat, diligentia. Possit simplicius tam diligens, pro valde diligens sumi. Haud raro enim idonei auctores eleganter tam, pro valde posuerunt. Plinius, l. VII Hist. Nat., c. 49: M. Caecilius Rufus et C. Licinius Calvus eadem die geniti sunt, oratores quidem ambo, sed tam dispari eventu; ubi ne aliud quidem umquam tam dispari queat esse, quam valde dispari. Plautus pariter in Mostell., act. IV, sc. 2, V. 9: Ferocem facis, quia te herus tam amat. Ad quem versum jure merito Taubmannus, tam, id est, valde: quod et confirmat laudato Plinii loco, atque aliis.
 
 
-[0658D] {#pl.7.0658d}
+[658D] {#pl.7.658d}
 Non deerant locupletissimi Senatores, etc. Artificium Aureliano satis notum, Vopisco referente. Dicitur praeterea hujus fuisse crudelitatis, ut plerisque senatoribus simulatam ingereret factionem conjurationis ac tyrannidis, quo facilius eos posset occidere. Edit. Oxon. et Cant. Confer Baluz., col. 311.
 Qui subornatis indiciis, etc. Haeserat mihi aqua hoc loco, quem eapropter ex isto inter alios Livii explicandum credideram: Ad invidiam (Marco Fulvio) faciendam, legatos ambracienses in senatum subornatos criminibus introduxit; hoc est ad criminandum, prout crimen frequenter Ciceroni ipsa criminatio est, sive criminum accusatio. Sed nodus aliunde multo melius solvi potest, ut jam videbis.-- Subornare indicia est subornare indices. Sic conjugia, pro conjugibus; servitia, pro servis; officia, pro iis, qui funguntur officiis, et mille talia, quae facile possunt congeri. Nihil certius. Suetonius, verbi gratia, in Augusto, consilia semestria, pro consiliariis semestribus. [GRAEVIUS].--Astipulatur versio anglica. Accused by some Witnesses, that were suborned to swear against them, etc., id est, accusati a subornatis aliquot testibus.
 
 
-[0659A] {#pl.7.0659a}
+[659A] {#pl.7.659a}
 Effoderentur assidue lumina senatus. Justinus de Athenis a Lacedaemoniis captis eadem fere phrasi utitur. Et noster, l. V, c. 12: Manus ei denique auferantur, effodiantur oculi. Infra, c. 36: Itaque confessoribus effodiebantur oculi. [TOLLIUS]. Adde Baluz., col. 311, et Cup., col. 485.
 
 
-[0659B] {#pl.7.0659b}
+[659B] {#pl.7.659b}
 Jam libido in homine pestifero. Recte Heinsius legendum vidit: Jam libido in homine pestifera, etc. [GRAEV].
 Non modo ad corrumpendos mores, etc. Sensus erit magis nitidus, si legeris mares. Et licet gradatio videatur minus congrua a crimine Sodomiae ad raptus virginum, apud Romanos tamen hoc crimen illo majus habebatur.[BURNETUS] .--Longe antequam Sarisberiensis esset episcopus, ac subjiciendam paulo post Colomesii notulam cum caeteris accepissemus. Confer Cup., col. 485.--Nihil certius conjectura pulcherrima doctissimi Burneti. GR.--Eo magis, liceat hoc addere, quia, si rem propius consideraverimus, auctoris gradatio non simpliciter a crimine Sodomiae ad raptus virginum procedit, quod aliquanto nimis innuit viri celeberrimi locutio, sed a crimine corruptorum marium ad crimen violatarum nobilium filiarum: ut his adeo Maximianus, rem cum eis habendo, vim inferret, maribus minime, quos nempe sibi prius vel prece, vel pretio, aliisve lenociniis conciliasset. Corrumpere certe eo sensu minus est quam violare; praesertim, quando de violatis primorum filiabus agitur, uti nunc. Neque aliter sine dubio distinguenda apud Aurelium Victorem, matrimonia nobilium corrupit, de Carino, qui militariam nuptas affectabat; et constupratis vi plerisque, de Victorino.--Pro mores, mares legendum esse sagacissime odoratus est amicus noster Joannes Battely, Suffolciensis archidiaconus, vir clarissimus, idemque reverendissimo archiepiscopo Cantuariensi a sacris domesticis. A quo diversus non abit reverendus doctor Burnetus in anglica sua libelli hujus translatione. [COLOMESIUS].
 
 
-[0659C] {#pl.7.0659c}
+[659C] {#pl.7.659c}
 Verum etiam ad violandas prim. fil. Vir ergo reapseτὰ εἴς ἀφρωδίτην παντοίως ἀσελγής, ut loquitur de illo Julianus imperator in Caesaribus.-- In the debauching daughters . . . Anglica versio.--Auribus, opinor, parcens, cum vox violandas hoc loco multo plus notet.
 Felicitatem imperii. Vide Cup., col. 485.
 Si libidini, et cupiditati malae nihil denegaret. Hi mores hominis, qui postea Ecclesiam persecutus est. [PAGIUS], ad annum Chr. 291, n. 2.-- Si libidini. Cic. apud Nonium: Graves enim dominae cogitationum libidines infinita quaedam cogunt, atque imperant; quae quia expleri, atque saliari nullo modo possunt, ad omne facinus impellunt eos, qui illecebris suis incenduntur. [TOLLIUS].
 
 
-[0659D] {#pl.7.0659d}
+[659D] {#pl.7.659d}
 Constantium. Intellige Constantium Chlorum, unum ex tribus illis, quos capite 7, num. 6, Diocletianus dicitur participes fecisse sui regni. Tres enim participes regni sui fecit. Ad quae verba, quo id anno singulis post Christum natum contigerit, notavimus. Confer Baluz., col. 312; et Columb., col. 402.
 Orbem. Eum nempe, quem capite 7, num. 8, Diocletianus narratur in quatuor partes divisisse; in quatuor partes orbe diviso. Vide notas. The whole empire. Versio anglica. Id est, totum imperium: sensu optime, si quid video, expresso. Accepit contra de toto seu universo terrarum orbe Maucroixius: Digne de commander à tout l' univers.
 
@@ -913,16 +912,16 @@ Orbem. Eum nempe, quem capite 7, num. 8, Diocletianus narratur in quatuor partes
 CAPUT IX.
 
 
-[0660A] {#pl.7.0660a}
+[660A] {#pl.7.660a}
 Alter vero Maximianus, etc. Pour ce qui est de Galerius, gendre de Dioclétien. [MAUCROIX].--Latine, de Galerio, genero Diocletiani. Non male, si ad alios historicos respexerimus: sed haud ita forsan, si ad nostrum. Quod ut explicem, fuit certe alter ille Maximianus, ad quem jam nostri properat narratio, vocatus saepissime Galerius ab historicis latinis, quo ipsum melius a Maximiano Herculio distinguerent; idque, sive nomen simul Maximiani adjunxerint, sive non. Priori modo, apud Eutropium libri IX, legimus: Diocletianus Maximianum Herculium ex Caesare fecit Augustum. Maximianus Galerius in Dacia haud longe a Sardica natus; et rursus apud Aurelium Victorem licet diverso ordine, Galerium Maximianum, cui cognomen Armentario erat, etc. Posteriori vero ratione, apud eumdem pauculis interjectis: Illyrici ora ad usque Ponti fretum Galerio commissa. Sed, quod videtur Maucroixius non observasse, accidit nescio quo pacto, ut a Galerii appellatione hic scriptor per totum librum abstinuerit; et vel alios distinctionis, de qua agitur, characteres adhibuerit, puta in proxime sequentibus, quem sibi generum Diocletianus asciverat, capite autem 10, Maximianus Caesar, et sic de caeteris: vel nullos, ut cum capite 19: Erat, inquit, locus altus . . . in cujus summo Maximianus ipse purpuram sumpserat, quod ad Galerianum Maximianum pertinet, ut ex reliqua libelli serie patebit. Atque hoc ultimo modo de duobus simul Maximianis Julianus imperator in Caesaribus: Deinde Diocletianus secum ducens Maximianos duos, et avum meum Constantium; ubi nulla alia vides utriusque Maximiani nomina. Adde Baluz., col. 312; et Cup., col. 486.
 
 
-[0660B] {#pl.7.0660b}
+[660B] {#pl.7.660b}
 Quo anno vero is, de quo nunc sermo, Maximianus, admotus fuerit reipublicae regimini a Diocletiano, et Caesar factus, dictum supra, quantum satis est, ad caput 7, num. 7.
 Quem sibi generum Diocletianus, etc. Eutropius, l. IX Hist. rom.: Diocletianus Maximianum Herculium ex Caesare fecit Augustum: Constantium et Maximianum Caesares . . . atque ut eos etiam affinitate conjungeret, Constantius privignam Herculii Theodoram accepit, Galerius, filiam Diocletiani Valeriam.
 
 
-[0660C] {#pl.7.0660c}
+[660C] {#pl.7.660c}
 Non his duodus tantum, etc. Ordo et sensus sunt: Pejor (fuit) non tantum his duobus malis (principibus) quos tempora nostra senserunt, sed omnibus qui fuerunt. Confer doctissimos translatores.-- His duobus. Id est, Maximiano et ejus socero, prout explicare studuit in sua versione Maucroixius.
 Huic bestiae. Vide Baluz., col, 312.
 Efferitas. Legendum, et feritas. Editio Ox. et Cant. Item Vossius, Boherellus, Gale. Adde etiam Columb., col. 402.
@@ -931,13 +930,13 @@ Transdanuviana. Caeterae editiones, Transdanubiana. Vid omnino Cuperum, ad haec 
 In Daciam novam. Id est, Daciam Aureliani; nimirum eam Moesiae partem, in quam Aurelianus populos transtulerat, quos ex Dacia Trajani abduxerat . . . Ed. Ox. et Cant.--E Baluzio scilicet, apud quem reliqua vide, col. 312. Videatur quoque Cuperus, col. 486.
 
 
-[0660D] {#pl.7.0660d}
+[660D] {#pl.7.660d}
 In Daciam novam. Adi Anonymi Excerpta de Constantino, p. 659, lib. I. [GALE].
 Amne. Legendum, Amne Danubio. Editio Oxon. anni 1680, p. 108, in Emendationibus quae serius occurrebant.
 Confugerat. Lege, confugerit. [TOLLIUS].--Nil necesse. Terentius: Percastor, scitu' puer natus est Pamphilo. Deos quaeso, ut sit superstes, quandoquidem ipse est ingenio bono, Cumque huic veritus est optumae adolescenti facere injuriam. Ubi post cum, a Lesbia ad reddendam sui voti rationem adhibitum, non veritus sit, sed, veritus est legis: quia nempe ibi loci cum pro quoniam usurpatum. Noster alibi simili pacto: Cum libertatem populi Romani ferre non poterat, prorupit: quo in loco frustra aliquis ex communi loquendi genere emendari vellet, non posset. Alibi rursum: Cum inde . . . sibi nihil praeter nomen videbat accedere, respondit, etc., non, videret. Adi loca.
 
 
-[0661A] {#pl.7.0661a}
+[661A] {#pl.7.661a}
 Statu. Ed. Aboens. Status. Conf. Columb., col. 402.--Rectius, Status celsus, ut et alii videre. [TOL].
 Caro ingens. Vide Baluz., col. 313.
 Actibus. Ses actions. [MAUCROIX].--Qui ita sine dubio illos corporis motus gestusque intelligebat, a quibus Donato in Terentium Scena actuosa dicta est, quae magis in gestu, quam in oratione constituta.
@@ -946,67 +945,67 @@ Narseus rex Persarum. Vide ampliss. Cuperi Epist. 1, ad ampliss. pariter Voetium
 Concitatus domesticis exemplis, etc. Being encouraged by the success that his Grand father Sapores had against Valerian, versio anglica.--Ad verbum fere: animatus prospero successu expeditionis avi sui Saporis contra Valerianum; optima paraphrasi et sententia.
 
 
-[0661B] {#pl.7.0661b}
+[661B] {#pl.7.661b}
 Avi sui Saporis. Vide Cup., col. 486.
 In omni tumultu meticulosus. Tumultus, ex Ciceronis Philippica VIII: « Perturbatio tanta est, ut major timor oriatur, unde etiam nomen ductum est tumultus. » Quae verba non mediocriter illustrare incipiunt hunc locum, ubi Diocletiani timiditas, atque, ut ita dicam, meticulositas, non tantum cum omni tumultu juncta, sed ex omni tumultu orta apparet. At potuitne Narsei expeditio, ad occupandum Orientem cum magnis copiis adventantis et inhiantis, in tumultuum numero poni? Probe, inquam, si non ex illo Romanorum usu, quo jam inde a Ciceronis temporibus tumultus vulgo aliquid minus quam bellum et praelium significabat (Florus enim l. III, 18: Sed hic tumultus magis fuit, quam bellum; Curtius, VI, 5: Tumultus magis quam praelium fuit; laudata Philippica: Belli nomen ponendum in sententia quidam non putatabant; tumultum appellare malebant) : saltem ex ea loquendi consuetudine, qua vetustiores Romani gravissima sua bella, Italica scilicet et Gallica, tumultus specialiter, ob majorem timorem qui ex iis populo Romano oriebatur, vocabant. Rationes sunt, quod primum Cicero in epistolis ad Atticum, maximum illud bellum Parthicum, quod in suo Ciliciae proconsulatu imminere reipublicae videbat, tumultus nomine, priscam Romanorum loquendi consuetudinem ad alia bella quam Italica et Gallica extendendo, appellaverit. Verba sunt: « Hodie (Parthi) hyemant in Cyrrhestica, maximumque bellum impendet. Nam et Orodes, regis Parthorum filius, in provincia nostra est; nec dubitat Dejotarus, cujus filio pacta est Artavasdis filia . . . quin cum omnibus copiis ipse prima aestate Euphratem transiturus sit. Quo autem die Cassii litterae victrices in Senatu recitatae sunt, eodem meae tumultum nuntiantes. » Deinde autem, si subjecta nostri et aliorum loca vel levissime conferantur, apparebit Persicum nostri tumultum, hoc est, illam Narsei sub Diocletiano expeditionem, quam videtur hic scriptor meris tumultibus annumerasse, ab Aurelio Victore modo Persarum impetus, modo Persarum gravem Orientis concussum, modo rotunde bellum nuncupari; et rursum id, quod Eutropius videtur simpliciter Persarum sub Caro tumultum nominasse, appellatum fuisse ab eodem Aurelio Persarum bellum, qui Mesopotamiam invasissent.
 
 
-[0661D] {#pl.7.0661d}
+[661D] {#pl.7.661d}
 Noster in loco quem prae manibus habemus: « Diocletianus, ut erat in omni tumultu meticulosus. »
 Aurelius Victor in Caesaribus: « Eodem tempore Orientem Persae, Africam Julianus et nationes Quinquegentanae graviter quatiebant . . . Et quoniam bellorum moles, de qua superius memoravimus, acrius urgebat . . . Illyrici ora ad usque Ponti fretum Galerio (commissa) . . . provinciaque credita Maximiano Caesari, uti, relictis finibus, in Mesopotamiam progrederetur, ad arcendos Persarum impetus. »
 Eutropius, lib. IX: Dum (Carus) bellum adversum Sarmatas gerit, nuntiato Persarum tumultu, ad Orientem profectus res contra Persas nobiles gessit.
 
 
-[0662A] {#pl.7.0662a}
+[662A] {#pl.7.662a}
 Aurelius Victor, denuo in Caesaribus: « Quoniam, cognita Probi morte, barbarorum quique opportune invaserant (Carus), misso ad munimentum Galliae majore filio, Numeriani comitatu in Mesopotamiam pergit protinus, quod ea Persarum quasi solemni bello subest. »
 Noster denique, cap. 23: « Census, ait, in provincias et civitates semel missus, censitoribus ubique diffusis et omnia exagitantibus, hostilis tumultus et captivitatis horrendae species erant; ubi, dum cum horrenda captivitate hostilem tumultum copulavit, vix aliud hostilis tumultus possit esse, quam hostile bellum. » Quare nec dubitandum credimus, quin hoc etiam capite Narsei expeditionem tumultus voce complectatur.
 Animique disjectus. Recte clarissimus Columbus, dejectus. Nam animi disjectus idem est, quod dissolutus animi, sine intentione animi, et cura rerum necessariarum.[TOLLIUS] .--Idem viderunt viri doctissimi Boherellus, Gale.
 
 
-[0662B] {#pl.7.0662b}
+[662B] {#pl.7.662b}
 Non ausus est obviam tendere: sed hunc, etc. Vellem, qui mox vix ullum unquam majoris animi principem Diocletiano extitisse, affirmabunt, probarent ex idoneis scriptoribus, ausum id fuisse Diocletianum, quod noster negat. Nam si illud nequeunt ostendere, et constat contra ex Aurelio Victore, rem, uti hic narratur, abiisse, quidni Diocletianum meticulosum fuisse credemus, et animi dejectum: « His tempestatibus, ait ergo Aurelius Victor, interim Jovio Alexandriam profecto, provincia credita Maximiano Caesari, uti, relictis finibus, in Mesopotamiam progrederetur, ad arcendos Persarum impetus; » et rursum paulo post, indicansque verum tempus susceptae a Galerio Persicae expeditionis: « Quae terrae, inquit, cum acrius reposcuntur, bellum recens susceptum est, grave admodum perniciosumque; » per terras, quas dicit « acrius repetitas fuisse, » Aegypti terras intelligens, quas Valerius Diocletianus haud aliter, post superatum semel Achilleum, repoposcit, quam Aegyptum totam proscriptionibus caedibusque foedando, ut infra ex Eutropio audiemus: per bellum autem grave admodum perniciosumque, quod, dum illae repetebantur, susceptum est, significans bellum Galerio contra Persas commissum, in eo grave admodum et perniciosum, quod a Persis prima vice Galerius graviter vexatus fuerit. Ubi si quis regerendum credat, ea ipsa de causa Galerium contra Persas missum fuisse a Diocletiano, quod ipse adversus Achilleum, qui Aegyptum invaserat, profectus esset: primo, insitum semper fuit a natura principibus majoris animi, ut sibi majores hostes propulsandos debellandosque sumerent. Carus, ut jam ex Eutropio audivimus, dum bellum adversum Sarmatas gerit, nuntiato Persarum tumultu, ad Orientem profectus, res contra Persas nobiles gessit. Et debuit omni tempore Diocletianus Aegyptiacam expeditionem ignobilem censere prae Persica. Ex Aurelio quippe Victore, bellum Persicum: « Quod interea dum acrius Aegypti terrae per Diocletianum reposcebantur, susceptum est, fuit bellum admodum grave. Sed in Aegypto Achilleus facili negotio fusus. » Deinde vero, si ad laudata Victoris verba, simulque cum Pagio ad Eumenii panegyricum Constantio Caesari post victoriam Britannicam dictum, itemque ad Idacium, et auctorem Chronici Alexandrini, Libaniumque, ut oportet, attenderimus, vel Aegyptus jam tum plane, posito furore, quieverat, et eam tantum Diocletianus, debellato Achilleo, proscriptionibus et caedibus polluebat, quando provinciam credidit Maximiano Caesari, ut, relictis finibus, in Mesopotamiam proficisceretur ad arcendos Persarum impetus: aut si necdum penitus quieverat, tota certe pacata fuerat longe antequam vere superati fuissent Persae a Galerio; et Diocletianus tamen in Oriente substitit, quo jam sensu dicemus.
 
 
-[0662D] {#pl.7.0662d}
+[662D] {#pl.7.662d}
 Per Armeniam misit. Persae Mesopotamiam imperii Romani provinciam, invaserant. Unde, narrante Eutropio, primum Galerii Maximiani praelium cum illis inter Callinicum Carrasque factum est. Jam autem, cum Diocletianus tam sibi et Constantio, quam duobus Maximianis quasi partiretur imperium, Galerio Illyrici oram ad usque Ponti fretum commiserat; ita ut Galerius non melius contra Persas exercitum movere posset, relinquendo fines, quam per Armeniam, cui contigua erat Mesopotamia, in quam ii irruperant. Alia vide apud Baluz., col. 313.
 
 
-[0663A] {#pl.7.0663a}
+[663A] {#pl.7.663a}
 Ipse in Oriente subsistens. Locutio haud dubie valde emphatica, sed qua, ni admodum fallor, huic Scriptori neutiquam propositum fuit vel Armeniam, per quam Diocletianus Galerium adversus Persas misit, vel Mesopotamiam, in quam illi irruptionem fecerant, ab Oriente distinguere. De ista quippe expeditione Aurelius Victor, Orientem Persae quatiebant; et Eutropius similiter: Narseus Orienti bellum inferebat. Nostro itaque propositum potius Diocletiani pusillanimitatem acriter arguere et ostendere, qui dum Orientem Persae graviter quatiebant (addidit enim id adverbii Aurelius), non moverit Alexandria, quo profectus erat, et quae ipsa quoque Orientis, aut, si quis malit, Orientalium provinciarum nomine comprehendebatur, legatum, uno verbo, contra Persas misisse contentus, cum debuisset ipse obviam ire hostibus: ut hoc denique loco ipse in Oriente subsistens idem sonet, quod ipse in ipsissima sede belli Oriente pedem procul et immensum quantum ab hostibus figens. Credo tamen, ut ingenue dicam, scriptum potius fuisse eo sensu, ipso in Oriente subsistens, quam ipse, ut hactenus editum: « Oriens autem in dispositione imperii Romani, ne nos nimis Orientem extendere videamur, eas provincias omnes complectitur ab ipsius Vespasiani temporibus, quae a Thracia per Aegyptum et Asiam minorem usque ad Euphratem et Tygrim pertinent, » inquit illustrissimus de Marca in Concordia, lib. I, cap. 4. Confer Notitiam imperii, in qua inter provincias subjectas olim praefecto Orientis, Aegyptus, et utraque Armenia, et Mesopotamia recensentur.
 
 
-[0663C] {#pl.7.0663c}
+[663C] {#pl.7.663c}
 Aucupans exitus rerum. Idem hic valet aucupari exitus rerum, quod initio capitis 10 scrutari (sacrificiis) res futuras, et ventura quaerere. Dodwellus dissertatione Cyprianica XI, num. 68. Malim τὸ aucupans simpliciter pro observans sumere, vel ob haec Ciceronis verba: Cum praesertim tam multi occupationem (L. Syllae) observent, tempusque aucupentur, ut, simul atque ille despexerit, aliquid hujusmodi moliantur. Quo in loco quin observent et aucupentur synonyma sint, vix ullus, credo, poterit dubitare.
 Ille insidiis. Praestare videtur, insidiis usus. [TOLLIUS].
 Quibus mos, etc. Nimirum uxore, pellicibus et familia regia. Mos hic antiquus Persarum, de quo vide Curt. in Vita Alexandri. Conf. Columb., col. 402. [TOLLIUS].
 Difficiliter. Rara sunt forsan hujus adverbii exempla. Non desunt tamen. Cicero, lib. IV Academic.: « Cur non etiam ut valde verisimile? Cur deinde non ut difficiliter a vero internoscatur? » Idem alibi, eodem libro: « Quomodo autem sumis, ut si quid cui simile esse possit, sequatur, ut etiam difficiliter internosci possit? » Difficile ergo et difficulter frequentiora tantum. Glossae, verbi gratia, Polixeni et aliorum, difficulter, δυσκόλως, δυσχερῶς.
 
 
-[0663D] {#pl.7.0663d}
+[663D] {#pl.7.663d}
 Fugatoque Narseo rege. Primus tamen conflictus Galerio non adeo feliciter cessit. « Interim, inquit Baptista Egnatius, adversus Narseum, Persarum regem, Galerius infeliciter primo, mox reparatis copiis, ira etiam animos illi faciente, quod ad Diocletiani carpentum post cladem acceptam per mille passus pedes currere coactus est, egregie vicit, Narseo fugato, et caesis magna ex parte Persis, pellicibusque cum gaza omni regia captis. » Edit. Oxon. et Cant.--Alii aliter. Nam Dodwello, verbi gratia, Jam duobus praeliis superatus fuerat a Narseo Galerius, cum Narseum Galerius vicissim superavit et fugavit. Caetera, quae huc pertinent, pete ex Cupero, col. 487, e Baluzio, col. 313, et e Pagio denique, ad annum Christi 297, quo Persas a Galerio Caesare victos fuisse, si nunc satis video, demonstrat.
 
 
-[0664A] {#pl.7.0664a}
+[664A] {#pl.7.664a}
 Reversus, etc. Anno Christi 302 ut ponit quidem vir clarissimus in dissertationibus Cyprianicis. Sed, dum hunc Galerii reditum ex expeditione Persica Dodwellus in dissertatione Cyprianica XI, num. 68 (imo 70), in annum trecentesimum secundum differt, a recto tramite deviat, ait Pagius in Critica sua Historico-Chronologica; rejicitque ipse ad annum Christi 297, num. 4, quem adisis.
 Cum praeda, etc. Vide Cuper., col. 488.
 Sibi attulit superbiam, Diocletiano timorem. Metuenti scilicet, ne successu nimio elatus Galerius contumeliam sibi ab ipso factam aliquando ulcisceretur, quod eum, re male contra Persas gesta, ad carpentum suum per mille passus currere coegisset; uti et post accidisse, noster inferius docebit. [TOLLIUS].
 Diocletiano timorem. Ab ea potius, ni fallor, superbia, quam, ut modo legebas, Maximianus sibi attulit. Namque illa, sicut proxime sequitur, Galerius in tantos fastus post hanc victoriam elevatus est, ut jam detrectaret Caesaris nomen; et inde Diocletiano misere timendum erat, ne brevi Galerius Augusti potestatem invaderet, eamque, propter memoratum Tollio curriculum, vel suo socero eriperet, quod postea factum. Aliter etiam Cuper., col. 489.
 
 
-[0664B] {#pl.7.0664b}
+[664B] {#pl.7.664b}
 Ut jam detractaret, etc. Ita quoque editio Aboensis, et noster iterum, capite 10, si detractassent. Reliquae omnes, detrectaret. Videndus, vel, si nolis, Columbus, col. 402.-- Ut jam detractaret Caesaris nomen. Qui hactenus igitur neque in epistolis ad ipsum missis, neque in aliis salutationibus, neque postremo in communi sermone imperator vocari consueverat, quod valde notandum. Nam ex Pagio, Caesares quidem anno Christi 197, nondum imperatores nuncupabantur . . . . sed ab anno insequenti, proindeque 198, quo Severus Quinquennalia exhibuit, Getam, aliosque deinceps Caesares, licet nec tribunitia potestate, nec imperio proconsulari exornati essent, imperatores appellatos fuisse, certum est, inquit καθόλου vir doctissimus. At hic contra Cecilius noster de Galerio, qui Narseum anno Christi, secundum Pagium, 297 superavit, ut jam detractaret Caesaris nomen, quo se nimirum Galerius ante eam victoriam per sex circiter annos non recusaverat appellari. Sed res aliunde ex hoc auctore multo certior. Is quippe in proxime sequentibus: Quod (nomen, inquit, Caesaris) cum (Maximianus) in litteris ad se datis audisset, truci vultu ac voce terribili exclamabat, Quousque Caesar? Et ex capite 18, Diocletianus Galerio socerum ad imperii abdicationem cogere volenti respondens, aiebat, indecens esse, si post tantam sublimis fastigii claritatem in humilis vitae tenebras decidisset . . . . . Verum si nomen imperatoris cuperet adipisci, qui illud itaque hactenus non obtinuerat, impedimento nihil esse, quominus omnes Augusti nuncuparentur. Imo, Galerium haud ante vocatum fuisse imperatorem, quam purpura socerum exuisset, disertissima hujus capitis affirmatio est sub finem his verbis: « Sed differo de factis ejus dicere, ne confundam tempora. Postea enim, quam nomen imperatoris accepit, exuto socero, tum demum furere coepit; » quorum indubie genuinus ordo: Postea enim, quam, exuto socero, nomen imperatoris accepit, tum demum, etc. Quid? quod si, ut operae pretium est, singula capita, in quibus noster ante Diocletiani abdicationem de Galerio Maximiano jam Caesare facto loquitur, cum illis, in quibus de eodem Galerio, post depositam a Diocletiano purpuram, mentionem facit, conferantur, patebit sane, Galerium Maximianum plus semel imperatorem nominatum fuisse a nostro post dictam Diocletiani abdicationem, uti capite, verbi gratia, 24: nunquam vero ante eamdem; sed vel alterum Maximianum, quem sibi generum Diocletianus asciverat, ut hujus capitis initio; vel Maximianum simpliciter, ut semel capite 20. Et in decimo nono bis; vel Maximianum Caesarem, ut in fine capitis 10; vel postremo simplicissime Caesarem, ut semel in singulis capitibus 9, 17 et 18 bis ad calcem undecimi, ter denique in decimo quarto. Quae cum ita sint, videat clarissimus Pagius, quo pacto undequaque certum sit quod illimitate posuit, Caesares ab anno Christi 198, licet nec tribunitia potestate, nec imperio proconsulari exornati essent, fuisse imperatores appellatos, cum tam multa in contrarium faciant apud nostrum de eo ipso Maximiano, qui, ex Pagii calculis, Caesar creatus ann. Ch. 292, et tribunitia simul potestate donatus. Nam nos quidem verba ista capitis 14 ad Diocletianum et Galerium Maximianum adhuc Caesarem pertinentia, duos imperatores domi suae pene vivos esse combustos, conciliabimus facile suo loco cum iis, quae huc usque ex nostri locutionibus observavimus. Vide ergo quae ad caput 14 dicentur.
 
 
-[0665A] {#pl.7.0665a}
+[665A] {#pl.7.665a}
 Caesaris nomen. César était le présomptif héritier de l' Empire. [MAUCROIX].--Quasi dicat: Qui Caesar erat, futurus imperii haeres censebatur. Adi, si plura cupis, clarissimum Baluzium, col. 313, et amplissimum Cuperum, ad Fugatoque Narseo; eumdem in praefatione, col. 301, doctissimi denique Norisii epistolam memoratae Praefationi subjectam.
 
 
-[0665B] {#pl.7.0665b}
+[665B] {#pl.7.665b}
 Insolentissime agere coepit. Dictum jam supra, quid hoc sit: id ipsum nempe, quod vulgo apud nostrates: Il commenca à agir très-insolemment. Nec aliter fere capite 21: Et quia id aperte jubere non poterat, sic agebat, ut et ipse libertatem hominibus auferret. Est tantum, ubi eodem sensu se superbissime agere reperias. Julius Capitol. in Gordiano 3: Suscepto igitur imperio, cum Philippus se contra Gordianum saperbissime ageret, etc. Nec ab eodem dicendi genere recedunt ejusdem verba de M. Antonino Philosopho. « Praefectus feriarum latinarum fuit. In quo honore praeclarissime se pro magistratibus agentem . . . ostendit. »
 Ut ex Marte, se procreatum. Paulo aliter, nisi quod de insolentia idem ferat, Victoris Epitome: « His insolenter affirmare ausus est, matrem, more Olympiadis Alexandri Magni creatricis, compressam dracone semet concepisse. » Edit. Ox. et Cant.--Magis igitur ad rem faciant, quae supra ab eruditissimo Cupero ad hunc locum notantur, col. 489.
 
 
-[0665C] {#pl.7.0665c}
+[665C] {#pl.7.665c}
 Romulam matrem. Ab ea Romula, tanquam a proavia materna nomen fuit, secundum Pagium, Romulo, alteri illi Maxentii filio, cujus nullibi, uti loquitur, mentio, et quem alias Constantini jussu occisum fuisse, existimat. Videsis ejus Criticam, ad annum Christi 312, num. 5. Adi quoque de eadem Romula Cuperum, col. 489.
 Exuto Socero. Adiri et hic debet Cup., col. 490.
 Et contemnere omnia. Uti consueverunt scilicet, qui insolentissime agunt; quod Galerii vitium fuisse, à nostro paulo ante ponebatur.
@@ -1014,32 +1013,32 @@ Omnia. Malim nomen. [GALE].
 Diocles enim ante imperium vocabatur. Cum rempublicam, etc. Locus male affectus. Maucroixii, ut ex ejus tralatione apparet, distinctio et emendatio est: « Diocles (ita enim Diocletianus ante imperium vocabatur) cum rempublicam: » et quae postea: Diocles (c' était le nom que portait Dioclétien, quand il n' était qu' une personne privée) se servit de tels conseils. Non damno. Sed potuit etiam auctoris manus esse: Diocletianus, Diocles enim ante imperium vocabatur, cum rempublicam, et quae deinceps. Vide Bal., col. 313.
 
 
-[0665D] {#pl.7.0665d}
+[665D] {#pl.7.665d}
 Contemnere omnia. Diocles enim, etc. Ista non cohaerere bene, viderunt docti viri; puto quoque recte correxisse Galeum, contemnere nomen. Sic autem locus videtur constituendus: Contemnere nomen Diocli. Sic enim ante imperium vocabatur. Diocli, pro Dioclis, est quoque apud Ciceronem, act. V in Verr., ut apud Cornelium nepotem, Themistocles Neocli filius. Sic et Aristoteli dixerunt pro Aristotelis, Ulyssi pro Ulyssis, et sexcenta talia. [GRAEVIUS].
 Rempublicam talibus consiliis et talibus sociis everteret. Et hoc falsum. Vix enim melior, reipublicaeve utilior, ac prudentior, et majoris animi princeps Diocletiano fuit, excepta illa motae crudeliterque exercitae persecutionis labe. [TOLLIUS].--Aliquid est sane, Lector, quod hic ultro vir doctissimus concedit. Sed quia, quando Diocletianum fuisse alias principem optimum, Republicae utilissimum, prudentissimum, ac maximi denique animi asseverat, id unice agit, ut omnem nostro fidem abroget, vide, oro, uter majorem mereatur Tollius, an hic scriptor.-- « Diocletianus » testante totidem verbis Eutropio « obsessum Alexandriae Achilleum octavo fere mense superavit, eumque interfecit. Victoria acerbe usus est: totam Aegyptum gravibus proscriptionibus caedisbusque foedavit. » Quibus quam simillima legas apud Suidam, voceΔιοκλετιανός, et inhumaniora etiam apud Baptistam Egnatium in Diocletiano et Maximiano Augustis. « Quid hoc esse dicam, » exclamat jam Vopiscus in Aureliano, « tam paucos bonos extitisse principes, cum jam tot Caesares fuerint? » Mox addens: « Nam ab Augusto in Diocletianum Maximianumque principes, quae series purpuratorum sit, index publicus tenet. Sed in his optimi, ipse Augustus, Flavius Vespasianus, Titus, Cocceius, Nerva, divus Trajanus, divus Adrianus, Pius et Marcus Antonini, Severus Afer, Alexander Mammaeae, divus Claudius, et divus Aurelianus. Valerianus enim, cum optimus fuerit, ab omnibus infelix apparuit. Vides, quaeso, Terentiane, quam pauci sint principes boni. » At ibi, quod valde notabile, non tantum Diocletianus inter bonos non numeratur: sed manifesta ejus rei causa est, quod ille, ut ex antecedentibus liquet, clementia, imperatorum dote primaria, fuerit destitutus. Nam Aurelianum quidem (pergit Vopiscus, ad divum suum Aurelianum, quem paulo ante inter optimos putaverat, rediens), « multi neque inter bonos, neque inter malos, principes ponunt, idcirco quod ei clementia, imperatorum dos primaria, defuerit, » ut jam aperte non ea extiterit in Diocletiano bonitas, quam innuit Tollius, cum solam motae crudeliterque exercitae persecutionis labem in Diocletiani vita excipit.
 
 
-[0666B] {#pl.7.0666b}
+[666B] {#pl.7.666b}
 Deinde, ex illa imperii partitione, qua supra vidimus Diocletianum Africam et Italiam Herculio commisisse, invectum parti Italiae tributorum ingens malum, inquit dissertissime Aurelius Victor in Caesaribus. « Nam cum omnis eadem functione, moderataque ageret, quo exercitus atque imperator, qui semper aut maxima parte aderant, ali possent, pensionibus inducta lex nova. Quae sane illorum temporum modestia tolerabilis in perniciem processit. » Et ex Eutropio « Herculius propalam ferus, et incivilis ingenii, asperitatem suam etiam vultus horrore significans, naturae suae indulgens, Diocletiano in omnibus est severioribus consiliis obsecutus. » Talibus igitur consiliis talibusque sociis, ut noster loquitur, Diocletianus rempublicam revera evertebat, perniciosus, inquam, reipublicae cum illis, si vel maxime futurus fuisset utilis reipublicae absque iisdem. Urgeri enim hic loci societatem, ad quam respicio, apertissimum est; quod non videtur attendisse vir clarissimus. Confer Andronici responsionem ad Aegypti praefectum superius allatam. « Ego maledixi, et maledico potestates et sanguibibulos, qui saeculum everterunt. »
 
 
-[0666C] {#pl.7.0666c}
+[666C] {#pl.7.666c}
 Praeterea, auctore rursum Eutropio: « Hic (Constantius) non modo amabilis, sed etiam venerabilis Gallis fuit; praecipue quod Diocletiani suspectam prudentiam et Maximiani sanguinariam temeritatem imperio ejus evaserant. » Nec erat itaque Diocletianus prudentia vere laudabili, cum eam Eutropius sanguinariae Maximiani temeritati conjunxerit, ac malo sensu suspectam prudentiam vocaverit, hoc est, suspiciosam, sive quae semper nescio quid misere suspicaretur et timeret; adeo ut qui eam evaderent, pro felicissimis haberentur.
 
 
-[0666D] {#pl.7.0666d}
+[666D] {#pl.7.666d}
 Postremo, quod Diocletianus tres regni sui participes fecit, id, si Aurelium Victorem consulimus, idcirco factum, quia bellorum moles acrius urgebat. Nec fuit igitur magno illo animo Diocletianus, quem laudabat V. gr. Horatius in Augusto: Cum tot sustineas et tanta negotia solus, Res Italas armis tuteris, moribus ornes, Legibus emendes . . . sed contra mente vere pusillanima, et quae impar esset oneri reipublicae ferendo. Alterum infra, quin et gravius, ad eam rem argumentum afferetur a nobis, capite 10.
 
 
-[0667A] {#pl.7.0667a}
+[667A] {#pl.7.667a}
 Cum pro sceleribus suis nihil non mereretur. Vide quid acerbitas odii, quid assentandi principibus libido possit. Quare in illis, quae sequuntur, plerisque ea nostro fides habenda est, quae Eusebio in Vita Constantini, atque illa parte Historiae Ecclesiasticae, quae Constantini tempora complectitur.[TOLLIUS] .--Imo vero, vide potius quo praeconcepta semel opinio ferat. Nam quod, narrantibus Aurelio Victore, Eutropio, atque aliis, Diocletianus, multo ante persecutionem, se primus omnium Caligulam post Domitianumque Dominum palam dici passus, et adorari se, appellarique uti Deum jussit, quod etiam, secundum Eutropium, debellato Achilleo, totam Aegyptum caedibus foedavit; quod illi praeterea, teste Aurelio Victore, parum honesta in amicos fides erat; denique, tot illa inhumana et aspera, ob quae Diocletianus, quando ea facere decreverat, et suam simul severitatem aliena invidia volebat explere, Herculium prae caeteris in consilium advocabat, quid cuncta, precor, esse possunt nisi scelera, et qualia hic perstringuntur, hoc est, Diocletiano propria, cum pro sceleribus suis nihil non mereretur.
 
 
-[0667B] {#pl.7.0667b}
+[667B] {#pl.7.667b}
 Adde quod, si vel noster planissime de Diocletiani sceleribus esset mentitus, non omnem eapropter fidem amittere deberet in reliquis. Aut nulla certe in posterum debebitur Livio, Sallustio, Cornelio Tacito, et similibus. Quid ita? Quoniam, monente Vopisco, nemo Scriptorum, quantum ad historiam pertinet, non aliquid fuerit mentitus. Me contra dicente, neminem scriptorum, quantum ad historiam pertinet, non aliquid esse mentitum; prodente quin etiam in quo Livius, in quo Sallustius, in quo Cornelius Tacitus, in quo denique Trogus manifestis testibus, convincerentur. Locus est in Aureliano, sub initium fere, isque, ut vides, non ad rem tantum, sed valde de notabilis.
 
 
-[0667C] {#pl.7.0667c}
+[667C] {#pl.7.667c}
 Summa felicitate regnavit. Baluzium vide, ad haec verba capitis 17, felicitas ab eo recessit, col. 324.
 Quam vero causam persequendi habuerit. Firmantur quae de conciso isto loquendi genere superius diximus, simili Tertulliani loco in libro ad Scapulam, cap. 4: Arrius Antoninus in Asia cum persequeretur instanter, omnes illius civitatis Christiani ante tribunalia ejus se manu facta obtulerunt.
 
@@ -1048,117 +1047,117 @@ CAPUT X.
 Cum ageret in partibus Orientis. Forte Alexandriae: sed et forte quoque alibi, seu in Aegypto, seu extra Aegyptum. Licet enim ex nostra sententia, Diocletianus Alexandriae, aut si minus forsan in ea Metropoli, alicubi saltem in Aegypto degeret, quando Galerium jussit per Armeniam exercitum ducere contra Persas, non perpetuo utique postea Alexandriae, vel in Aegypto commoratus est: quod patet, ut caetera omittam, primum ex eo quod postquam, narrante Eutropio, Galerius primo praelio pulsus esset a Persis, et ad Diocletianum profectus, Diocletiano iter facienti occurrerit. Pulsus igitur et ad Diocletianum profectus, cum ei occurrisset, etc. Tum ex eo etiam quod, pergente eodem, locus, in quo post illa Galerius, pulso vicissim Persarum rege, et in ultimas regni solitudines coacto, honore magno a Diocletiano exceptus est, fuerit in Mesopotamia situs. « Mox tamen . . . contractis copiis . . . rursus cum Narseo . . . in Armenia majori pugnavit successu ingenti . . . Pulso Narseo . . . ipsum in ultimas regni solitudines coegit: quare a Diocletiano, in Mesopotamia cum praesidiis tum morante, ovans regressus, ingenti honore susceptus est. » Sive jam ante alterum illud praelium Diocletimus in Mesopotamiam venisset; sive, quod magis crediderim, post auditam Galerii victoriam, et interea dum Narseum in ultimum regnum propelleret. Praestiterit itaque, opinor, hic loci in partibus Orientis cum clariss. interpretibus accipere generaliter de Oriente, quam ullam specialem Orientis partem divinare, ubi memoranda proxime sacrificia, poscente timido superstitiosoque Diocletiano, facta sint. Nam et ita in Saracenicis, pag. 102 editionis quam Sylburgius procuravit, ἓως Δαμασκοῦ, asque Damascum; et ἐπὶ τὰ μέρη Δαμασκοῦ, contra partes Damasci, idem prorsus, aut propemodum valent. Vide Cup., col. 491.
 
 
-[0668A] {#pl.7.0668a}
+[668A] {#pl.7.668a}
 Ut erat pro timore, etc. Nondum ergo Narseum superaverat Galerius, vel eapropter fuerat honorificentissime acceptus in Mesopotamia a Diocletiano, quando quae jam noster referet, in Orientis partibus contigerunt; id est, quando Diocletianus ad tot pecudum immolationes recurrit, ut ventura nosceret, --Omnino maximo erat in metu Diocletianus, cum jam duobus praeliis superatus fuisset a Narseo Galerius, ut proinde ad nativam sibi superstitionem duxerit esse confugiendum. DODWELL., dissert. Cyp. XI, num. 68.--Pro timore. Possit et prae timore legi. Mirifice vero Lactantius cuncta Diocletiani facta in sequiorem pravamque partem detorquet. Quod magnus Alexander, quod Caesar Julius, quod optimi et fortissimi principes ac duces ex more solemni fecerunt, id huic tanquam timoris argumentum vitio vertit. Mihi sane a timore alienissimus fuisse videtur Diocletianus, qui se virtute sua ad ipsum summi imperii fastigium admovit, eoque non invitus et coactus, quod vix vero simile licet hoc Lactantius ita tradat, sed sponte ac volens, contempta rerum humanarum vanitate, quod maximi animi est, abdicavit.[TOLLIUS] .--De viri docti emendatione, videndus supra Columb., col. 402. Videat vero Tollius ipse, quod ad reliqua attinet, quid occipiat. Contendit enim, Diocletianum solemni more, non metu, fuisse imminentium scrutatorem; eumdemque maximo animo, non timore, imperium abdicasse. At contra Aurelius Victor in Caesaribus, Diocletianeam illam imminentium scrutationem, et imperii simul abdicationem cum metu consocians: « Neque tamen, inquit, cum haec (Herculius et Valerius Diocletianus) agerent, extra vitia fuerunt: quippe Herculius . . . Valerio parum honesta in amicos fides erat, discordiarum sane metu, dum enuntiationibus posse agitari quietem consortii putat. Hinc etiam quasi truncatae vires urbis, imminuto praetoriarum cohortium atque in armis vulgi numero. Quo quidem plures volunt imperium posuisse. Namque imminentium scrutator, ubi fato intestinas clades, et quasi fragorem quemdam impendere comperit status Romani, celebrato regni vicesimo anno, valentior curam R. P. abjecit. » Quod quidquid dicere possit Tollius, vel Aurelius ipse in sequentibus, meticulosi fuit animi, nec illius denique, quem Horatius in viro suo magnanimo requirebat, cum caneret inter alia: Justum et tenacem propositi virum, Si fractus illabatur orbis, Impavidum ferient ruinae.
 
 
-[0668C] {#pl.7.0668c}
+[668C] {#pl.7.668c}
 Scrutator rerum futurarum. Vide Cup., col. 492, et Columb., col. 402.
 
 
-[0668D] {#pl.7.0668d}
+[668D] {#pl.7.668d}
 Et in jecoribus eorum. Lege, earum. [BOHERELLUS].--Recte cum praecesserit, immolabat pecudes; nec obstet per Ennii versum: Pecudi dare viva una marito, quin pecus, pecudis, ut nomen foeminini generis in usu fuerit apud omnes.
 Tum quidam ministrorum, etc. Ex hoc loco argumentum ducit Bal., col. 314, genuinum hunc esse Lactantii librum, eo quod similia occurrant libro Inst. IV, cap. 27, quae sic habent: « Nam cum diis suis immolant, si adsistat aliquis signatam frontem gerens, sacra nullo modo litant, nec responsa potest consultus reddere vates. Et haec saepe causa praecipua justitiam persequendi malis regibus fuit. Cum enim quidam ministrorum nostrorum sacrificantibus dominis assisterent, imposito frontibus signo, deos illorum fugaverunt, ne possent in visceribus bestiarum futura depingere. Quod cum intelligerent aruspices, instigantibus iisdem daemonibus, quibus prosecrant, conquerentes profanos homines sacris interesse, egerunt principes suos in furorem, ut expugnarent Dei templum. » Editio Oxon. an. 1680.
 
 
-[0669A] {#pl.7.0669a}
+[669A] {#pl.7.669a}
 Quod tamen argumentum non est tanti roboris, ut sua solum vi hunc librum Lactantio asserat, siquidem, ut recte monet vir doctus, alius quispiam haec potuerit Lactantio mutuari. Editio Oxon. an. 1684.
 Tum quidam ministrorum. Locus haud parum difficilis, si de supplemento, quo nunc opus est, cogitare attente voluerimus; necessario enim vel aliqui ex Diocletiani ministris intelligendi, quatenus tales; vel aliqui sacrificiorum ministri, proprie loquendo; et alterutri quidem, Dominum simul scientes, seu christiani. Tum quidam ministrorum scientes Dominum, etc.
 Si prius, hoc est, si potius quidam ex Diocletiani ministris, vel aulicis, ut interpretes acceperunt ( Quelques-uns de ses officiers, qui étaient chrétiens. [MAUCROIX].-- But some of his courtiers, that were christians. Tralatio anglica), quam quidam ex veris sacrificiorum ministris, non repugnant sane allata modo Lactantii verba, cum quidam ministrorum nostrorum sacrificantibus dominis assisterent. Sed vero sequentia ista in hoc capite videntur graviter adversari: Tunc ira furens sacrificare non eos tantum qui sacris ministrabant, sed universos qui erant in palatio jussit. Audis enim, qui sacris ministrabant; non, qui Diocletiano ministrabant: unde in superioribus, quidam ministrorum scientes Dominum, vix aliud quidquam esso queant, quam nonnulli e sacrificiorum ministris proprie dictis, eo magis quod ibidem cernuntur adsistentes immolanti; atque ea propter Comico illi Pseudo Sosiae similes, cui Jupiter apud Plautum in Amphitruone: Haec curata sint Fac sis, proinde adeo, ut me velle intelligis, Atque ut ministres mihi, mihi cum sacrificem.
 
 
-[0669B] {#pl.7.0669b}
+[669B] {#pl.7.669b}
 Sin vero jam de sacrificiorum ministris, eisque Christianis, hunc locum accipere oportet, quomodo impetrare a seipsis fideles potuerunt, ut ejusmodi sacris ministrarent? Sed de his rursum, col. seq.
 
 
-[0669C] {#pl.7.0669c}
+[669C] {#pl.7.669c}
 Scientes Dominum. Id est, qui quis esset Dominus Jesus sciebant, et in illum quoque credebant: Christiani, uno verbo, sicut recte interpretes. Atque ita apud Lactantium De Vita Beata, cap. 20: Judicabuntur ergo qui Deum scierunt: pro quo paulo ante, qui sunt in Dei religione versati; et contraria locutione, cap. 24: Qui Dominum mundi nescierunt. Neque aliter in novo Foedere, sive Graeci fontes, sive vulgatus interpres adeantur, act. XIX, 15, τὸν Παῦλον ἐπίσταμαι, Paulum scio; et Joan. I, 31, 33, Κἀγω οὐκ ἤδειν αὐτὸν. Vulgata denuo, Et ego nesciebam eum. Quae et fortassis causa, cur noster eo, quo fecit, modo fuerit locutus. Certum sane, quod hic clarissimus Graevius observabat, pro, Ego nesciebam eum, dixisse cultiores scriptores, Ignorabam eum. Cornelius Nepos in Aristide, Respondit, se ignorare Aristidem. Suetonius in Vitellio, Sciscitantes quisnam esset. Nam ignorabatur. Addo viri amicissimi exemplis Terentii locum ex Eunucho: Quid, isti te ignorabant. Postquam eis mores ostendi tuos. Et collaudavi secundum facta et virtutes tuas, Impetravi.
 
 
-[0669D] {#pl.7.0669d}
+[669D] {#pl.7.669d}
 Cum adsisterent immolanti. Facinus sane Christianis indignissimum: sed eo magis credibile, quod ad imperatoris aulam pertinerent, et odiosiora etiam adferre in promptu sit. Adriani epistola apud Vopiscum in Saturnino: « Adrianus Augustus. Serviano Cos. S. Aegyptum quam mihi laudabas . . . . totam didici; levem, pendulam, et ad omnia famae momenta volitantem. Illi, qui Serapin colunt, Christiani sunt; et devoti sunt Serapi, qui se Christi episcopos dicunt. Nemo illic archisynagogus Judaeorum: nemo Samarites, nemo Christianorum presbyter: non mathematicus: non aruspex: non aliptes (hoc est, qui non sit mathematicus, et aruspex, et aliptes). Ille ipse Patriarcha, cum Aegyptum venerit, ab aliis Serapidem adorare ab aliis cogitur Christum. » Origenes, hom. 7 in Josue: « Sed et illi, qui (verbi causa) cum Christiani sint, solemnitates Gentilium celebrant, anathemata in Ecclesias introducunt. Qui de astrorum cursibus vitas hominum et gesta perquirunt, qui volatus avium, et caetera hujusmodi, quae in saeculo prius observabantur, inquirunt, de Hiericho anathema inferunt in Ecclesiam, et polluunt castra Domini. » Vide nunc, oro, an qui de Christianorum grege licere sibi Diocletiani immolationibus adsistere arbitrati sunt, non licere sibi iisdem ministrare, in animum facile induxerint. Noster certe non contradicit.
 
 
-[0670A] {#pl.7.0670a}
+[670A] {#pl.7.670a}
 Imposuerunt frontibus suis, etc. Hoc est, interpretante Lactantio in Institutionibus, Signum sanguinis, id est, crucis, quae sanguinem fudit, in sua fronte conscripserunt; aut si planius, et cum Tertulliano maximam partem, mavis, frontem, imposito digito, signaculo crucis triverunt. Tertullianus enim in Corona militis: « Ad omnem, ait, progressum, atque promotum, ad omnem aditum et exitum, ad vestitum et calceatum, ad lavacra, ad mensas, ad lumina, ad cubilia, ad sedilia, quacumque ( seu, quod matim, quaecumque) nos conversatio exercet, frontem crucis signaculo terimus. » Ubi dum non ex una, sed multis, et antiquissimis, gravissimisque auctoritatibus hodiernam illam tot Christianorum consuetudinem, nemini non notam, jamdiu in Ecclesia obtinuisse vides, cave, lector, ne qui nostrum ab eo more abstinent, esse tibi eapropter penitus extra Ecclesiae sinum putentur, vel dicantur. « Hujus quippe disciplinae si legem expostules Scripturarum, nullam invenies, » pergit continenter Tertullianus. Et quod is porro ad dicti ritus defensionem denuo subjicit, « Traditio tibi praetendetur auctrix, consuetudo confirmatrix, et fides observatrix, » id, inquam, si nostros, qui sibi frontem signo crucis non terunt, fidei renuntiasse evinceret, adversarios quoque convinceret ejusdem rei; quippe qui plures alias veteris Ecclesiae disciplinas ibidem loci memoratas, atque eodem Tertulliani ratiocinio defensas non observent. Ubinam enim ii hodie « infantibus, vel adultis ter mergitatis, lactis et mellis concordiam praegustandam porrigunt? » vel « die Dominico de geniculis adorare nefas ducunt? » Et de his tamen ritibus Tertullianus non minus diserte: « Harum et aliarum ejusmodi disciplinarum si legem expostules Scripturarum, nullam invenies. Traditio tibi praetendetur auctrix, consuetudo confirmatrix, et fides observatrix. » Fateantur ergo vel ingratiis, qui se κατ ἐξοχήν Catholicos nominant, eos omnes non alienos esse necessario a Christi fide, qui singularum primitivae Ecclesiae disciplinarum traditionumve nolunt esse observatores. Sed haec obiter, et ut duobus verbis auctori Gallico sic satis recenti 4 responderemus 5 , qui Neophytos illos, quos vocant, caeterosque Protestantes haud aliter posse Catholicos dici, autumat, quam si crucis signum frontibus suis imponere didicerint. Utitur, quod superest, ea ipsa locutione Graecus auctor Theodoretus, lib. III Historiae Ecclesiasticae, cap. 4. Verba sunt: Ἐκείνων δὲ (supple δαιμόνων) μετὰ τῆς συνήθους φαντασίας ἐπιφανέντων, ἢνάγκασε τοῦτον (Ἰουλιανόν) τὸ δέος ἐπιθεῖναι τῶ μετώπω τοῦ σταυροῦ τὸ σημεῖον. « Cum isti vero Daemones solita specie apparuissent, coegit Julianum timor imponere fronti crucis signum. »
 
 
-[0670D] {#pl.7.0670d}
+[670D] {#pl.7.670d}
 Immortale signum. Hoc est, si Maucroixium adire voluerimus, adorandum signum crucis. Ita enim ejus versio: Quelques-uns de ses officiers, qui étaient chrétiens, et qui assistaient à ces cérémonies profanes, marquèrent leurs fronts du signe adorable de la croix. Sed quis ferat? « Immortale est, quod per se non est capax mortis, aut quod procuratione alterius a morte defenditur, » inquit Macrobius in Somnio Scipionis. Glossae autem Philoxeni et aliorum: Immortales, ἀθάνατοι; immortalia, ἀθανάσια; immortalis, ἀθάνατος; immortalitas, ἀθανασία. A nemine vero uspiam immortalis, vel immortale, per adorandum, seuπροσκυνητὸν exposita 6 . Deinde, Cruces 7 nec colimus, nec oramus, ait exerte Minucius Felix in suo Octavio; et Ambrosius pariter: « Habeat Helena, quae legat, unde crucem Domini recognoscat. Invenit ergo titulum: Regem adoravit, non lignum utique, quia hic gentilis est error, et vanitas impiorum. Sed adoravit illum, qui pependit in ligno, scriptus in titulo. » Quae si vere Ambrosius de ligno crucis, Minucius autem de omnibus sine exceptione crucibus, ut dubitare non licet, pronuntiarunt, quanto magis de signo crucis vera sunt. Abstinuisset ergo a sua tralatione Maucroixius, quam nemo paulo aequior infidam esse, et a nimio partium studio profectam diffitebitur, qui de motis jamdiu circa crucis adorationem controversiis vel per transennam audiverit. Sed ad rem propius. Ex Lactantio: « Futurum est in principio regni sancti, ut a Deo princeps daemonum vinciatur. Sed idem, cum mille anni regni, hoc est, septem millia coeperint terminari, solvetur denuo, et custodia emissus exibit; atque omnes gentes, quae tunc erunt sub ditione justorum, concitabit, ut inferant bellum sanctae civitati; et colligetur ex omni orbe terrae innumerabilis populus nationum, et obsidebit et circumdabit civitatem: tunc veniet novissima ira Dei super gentes, et debellabit eas usque ad unum; ac primum concutiet terram quam validissime, et a motu ejus scindentur montes Syriae, et subsident colles in abruptum, et muri omnium civitatum corruent, et statuet Deus solem, triduo ne occidat, et inflammabit eum, et descendet aestus nimius, et adustio magna supra perduelles, et impios populos, et imbres sulfuris, et grandines lapidum, et guttae ignis, et liquescent spiritus eorum in calore, et corpora conterentur in grandine, et ipsi se invicem gladio ferient; et replebuntur montes cadaveribus, et campi operientur ossibus. Populus autem Dei tribus illis diebus sub concavis terrae occultabitur, donec ira Dei adversus gentes extremum judicium terminet. Tunc exibunt justi de latebris suis, et invenient omnia cadaveribus, atque ossibus tecta. Qui ita vero in extrema totius orbis necessitate ac plaga tuti sunt futuri, tantum erunt, qui signum veri et divini sanguinis in summo corporis sui notaverint. » Quod jam signum Lactantius alibi immortale cum nostro Cecilio appellavit. « Sed quoniam neque (daemones) accedere ad eos possunt, in quibus coelestem notam viderint, nec iis nocere, quos signum immortale munierit, tanquam inexpugnabilis murus, lacessunt eos per homines. » Manifestum itaque, quid ambo, si non unus, sed duo sunt auctores, per immortale signum crucis intellexerint; rem nempe, per quam, bonorum Patrum judicio, Dei populus contra mortem temporalem et aeternam posset protegi. Id illis, fateor 8 , non credimus: sed cum sine controversia nec ipsimet adversarii Lactantio de omnibus, quae proxime e libro VII Institutionum studiose adduximus, fidem habeant, condonent nobis necesse est, si nec Lactantium, nec nostrum, nec similes de immortalis sui signi virtute audimus quantum cupiunt.
 
 
-[0671D] {#pl.7.0671d}
+[671D] {#pl.7.671d}
 Quo facto, fugatis daemonibus. De ejusmodi signi potentia videre possunt, qui talia amant, Theodoretum inter caeteros, libro III Historiae Ecclesiasticae, cap. 3, ubi Julianus ille Apostata dicitur simili pacto daemones fugasse, postquam a Divino quodam fuisset in idolorum templum perductus, atque ibi seductores daemones ad arioli invocationem terribili, ut solebant, specie apparuissent. Videndus quoque, ne nunc plures nominem, Lactantius, lib. IV Instit. cap. 27, cujus bona pars supra ab aliis est allata.
 
 
-[0672A] {#pl.7.0672a}
+[672A] {#pl.7.672a}
 Sacra turbata. Vide Cup., col. 492.
 Trepidabant aruspices. Hoc est, caput, manus, totum denique corpus circa victimam motitabant, et cum perturbata quadam festinatione agitabant, ut solitas in extis notas viderent, quod mire Galli dicerent una voce: Les Aruspices se trémoussoient; absque discursitatione tamen, sicut manifestum erit e sequentibus: quin nec necessario cum formidine, ut ibidem ostendemus; quanquam longe verisimilius sit, veritos fuisse aruspices, ne quas in extis notas quaerebant, non invenirent. Sed hic quidem ad nativam vocis significationem attendimus. Palmericus: Trepidare est festinare, et satis agere, ac . . . circumagi. Varro lib. III de Re rustica, cap. 16: Eximendorum favorum signum sumunt ex ipsis, cum plenas alvos habent, et cum illas geminaverint, ex apibus conjecturam faciunt, si intus faciant bombum, et cum eunt, ac foras trepidant; pro quo ultimo verbo cum sit apud Aristotelem κινεῖσθαι (κινεῖσθαι ἐξιούσας, καὶ εἰσιούσας), Graeca vox eleganter per vertiginosam agitationem a Theodoro Gaza reddita est, exeundi, ingrediendique vertiginosa agitatio. Accedat non levis confirmatio ex Festo, et etymologia. Trepit, vertit, inquit Festus: unde trepido, trepidatio, quia trepidatione mens vertitur. Trepit itaque a Graecorumτρέπω est, apud quos revera millies τὸ τρέπειν, pro Latinorum vertere offendimus. Quod cum ita sit, quidni inde quoque trepido et trepidatio tanquam totidem frequentativa, hoc est, tanquam trepito et trepitatio, et quasi latine dicas, versito et versitatio, orta sint? Ita ut, inquam, ab origine prima trepidare per d, pro trepitare per t exaratum, nil aliud fuerit, quam se huc et illuc frequentius τρέπειν; quod quia perpetuo fere meticulosi homines faciunt, itemque non raro qui aliquid festinantius agunt, hinc postea Romani trepidare, pro timere et festinare usurpaverint. Sic certe Varroni ex usu Linguae proprio optimoque sensu, foras trepidant dictum fuerit, pro sese in omnes partes convertunt, vel motitant, ut foras exeant. Pulchre etiam poterit apud nostrum τὸ trepidabant aruspices id, quod jam diximus, notare. Vide cap. 12 et 17.
 
 
-[0672C] {#pl.7.0672c}
+[672C] {#pl.7.672c}
 Ad Varronis locum de voce trepidare pertinet illud Phaedri, lib. IV, fab. 5: Cum victi mures mustellarum exercitu Fugerent et arctos circum trepidarent cavos; ubi male nuperrimus Interpres παραφράζει, paverent prope cavernas obscuras, cum sit angustos cavernarum introitus irrumpere festinantes. Sic et Sallust. Jug. 67: Trepidare ad arcem oppidi, ubi signa et scuta erant. [GRAEVIUS].--At quid erunt Aruspices? Maucroixii enim versio sic habet: Les Sacrificateurs étonnés, s' écrièrent; id est, Sacrifici attoniti exclamarunt. Paulo post vero in eadem, τὸ Magister ille aruspicum Tagis transfertur: Tagis un des Augures; Tagis unus ex Auguribus; et in anglica denique neutro loco similem alterutri tralationem legas, sed hanc in ambobus, The Diviners, Divini.--Harjuga, auctore Festo, dicebatur hostia, cujus adhaerentia inspiciebantur exta. Aruspices itaque, seu potius cum aspiratione, Haruspices, id proprie Divinorum genus fuerunt, qui ab harjugae, aut, ut alii scribunt, harugae, id est, hostiae conspectu futura praedicebant: quod prorsus cum iis, quae sequuntur, convenit. Sed quoniam jamdudum voces Haruspicum et Haruspicinae apud populos obsoletae sunt, maluerunt procul dubio clarissimi interpretes notiora vocabula, licet minus propria, adhibere, quam barbara, de verbo ad verbum vertendo. Cuperem tantum a vocabulo Augurum abstinuisset posteriore loco Maucroixius; quippe cum nunquam Augures, Haruspicum ritu, ex immolatarum avium extis futura praedixerint, sed ex illarum volatu, aut cantu, vel denique gustatu, quando pullis gallinaceis e cavea depromptis esca porrigebatur, ut inde tripudium solistimum foret. Cicero ad A. Cecinam: Non igitur ex alitis involatu, nec e cantu sinistro oscinis, ut in nostra disciplina est, nec e tripudiis solistimis . . . tibi auguror.
 
 
-[0673A] {#pl.7.0673a}
+[673A] {#pl.7.673a}
 Nec solitas in extis notas videbant. Id est, exempli gratia, exta cum capite. Colligo ex hoc loco Ciceronis: Cum enim tristissima exta sine capite fuerint, quibus nihil videtur esse dirius, proxima hostia litatur saepe pulcherrime. Eam vero notam prae pluribus, quas facile foret adducere, ideo attigi, quod idem Tullii locus, qui ejus meminit, tacite moneat, non litatum fuisse quoties illa nota desiderabatur in immolatis hostiis. De litatione autem et immolatione agendum mox in sequentibus.
 Quasi non litassent, saepius immolabant. Litare ergo et immolare, si accuratius loqui velimus, a se invicem differunt. Firmat Plautus in Poenulo, act. II. Di illum infelicent omnes, qui post hunc diem Leno ullam Veneri unquam immolarit hostiam Quive ullum thuris granum sacrificaverit. Nam ego hodie infelix dis meis iratissimis Sex immolavi agnos, nec potui tamen Propitiam Venerem facere uti esset mihi. Quoniam litare nequeo abii illinc illico Iratus . . . Idem paulo post, in eodem actu: Si hercle isthuc unquam factum est, tum me Jupiter Faciat, ut semper sacrificem, nec unquam litem. Cicero denique, lib. II de Divin.: Quid? cum pluribus diis immolatur, qui tandem evenit, ut litetur aliis, aliis non litetur? Et vero immolare, secundum Festum, est mola, id est, farre mollito, et sale hostiam perspersam sacrare: litare autem, propitium facere, uti recens Plautus explicuit; vel, facto sacrificio numen placare, quae Macrobii verba in Saturnalibus. Et tamen haud raro litare pro simplici sacrificare invenias apud Patres. Sulpitius Severus de libro Levitici, qui totus est in sacrificandi ritibus praescribendis: Exin, ait, Leviticus liber sequitur, in quo litandi praecepta traduntur. Idem alio loco, multoque disertius: Rursum (Hebraei) corrupti longae pacis malo, idolis litaverunt; quod ita vere pro sacrificaverunt, absque ulla propitiationis et impetrati voti notatione accipiendum, ut proxime sequatur, moxque aderat poena peccantibus, praecedat autem paulo ante synonyma phrasis, profano ritu populus idolis sacrificare occoepit.
 
 
-[0673C] {#pl.7.0673c}
+[673C] {#pl.7.673c}
 Magister ille aruspicum Tagis. Doctissimus Baluzius haec autumat oratorio more dicta esse, eo quod Tages olim apud Tuscos maxima inclaruerit aruspicii fama. Edit. Ox. et Cant.-- Tages that was set over the Diviners; Tages, qui praepositus erat Divinis. Versio anglica. Adde Baluz., col. 314, et Cup., col. 492.-- Tagis. Ita ambae editiones Parisienses; Latina, dico, Baluzii, et Gallica Maucroixii; quibus addenda Aboensis. Caeterae, Tages. Priorem lectionem tuetur Columbus, col. 403. Secundam autem, si, ut censeo, ad antiquum illum Tuscorum Haruspicem pertinet, sequentia loca defendunt. Fulgentius: « Labeo, qui disciplinas Hetruscas Tagetis et Bacchetidis quindecim voluminibus explicavit. » Cicero, lib. I de Divin.: « Sed quid plura? Ortum videamus haruspicinae . . . . Tages quidam dicitur in agro Tarquiniensi, cum terra araretur, et sulcus altius esset impressus, extitisse repente, et eum affatus esse, qui arabat. Is autem Tages, ut in libris est Etruscorum, » etc. Tum paucis interjectis: « Si autem homo ille Tages fuit, quonam modo potuit terra oppressus vivere? »
 
 
-[0673D] {#pl.7.0673d}
+[673D] {#pl.7.673d}
 Ait idcirco, non respondere sacra, quod, etc. Idem Juliano imperatori dixit Aruspex. [GALE].--Magicis operationibus Christiani adversissimi habebantur. Ideo Alexander pseudomantis Christianos a suis mysteriis summovendos curavit. Ideo Valerianum Macrianus Magus ad persecutionem adegit. Ideo Diocletianum suus quoque, quem appellat Lactantius, Tages. Ideo Julianus Babylam martyrem e Daphne tollendum curavit, quod Christianos invisos diis suis censuerit, ut proinde nulla sua sacra possent, nisi sublatis Christianis, rite procedere. [DODWELLUS], Diss. Cypr. XI, num. 30.
 
 
-[0674A] {#pl.7.0674a}
+[674A] {#pl.7.674a}
 Profani homines. Pervulgata illa sacra facientium formula: Procul hinc, procul ite, profani. [TOLLIUS]. Adde Cup., col. 492, et Columb., col. 403.
 Tunc ira furens. Diocletianus nempe; etsi de Haruspicum magistro agatur in proxime praecedentibus, et ne semel quidem hactenus nominatus sit Diocletianus in hoc capite, quod satis notandum. Sed quid facias? Ita poscunt necessario sequentia, uti nemo non fatebitur. Hincque merito Maucroixius quo omnem tolleret amphibologiam: Dioclétien en fureur; et post eum pariter versio anglica: Utpon which Diocletian being enraged.
 Sacrificare non eos tantum, qui sacris ministrabant, sed universos, etc. Maucroix: Commanda non-seulement à tous les assistants, mais encore à tous ceux qui se trouvèrent dans son palais, de sacrifier. Id est, haud cunctos duntaxat, qui aderant, verum etiam universos, qui in palatio reperti sunt, sacrificare jussit. At primo, cum olim non quicumque Gentilium sacris aderant, sacris ministrarent, neque etiam hujus loci initium de iis omnibus, qui sacris intererant, loquatur, sed de iis tantum, qui sacris ministrabant, jam hinc manifeste latius patet, quam debuit, viri docti versio. Deinde vero, cum, ex eadem, Diocletianus ira semel accensus non omnes solum, qui primo sacris adfuerant, sacrificare voluerit, sed, nemine dempto, universos, qui in palatio inventi sunt, appareat autem in contrarium e capite quindecimo Diocletiani furorem non in omnes, sed in solos domesticos saeviisse: « Furebat ergo imperator jam non in domesticos tantum, sed in omnes; et primam omnium filiam Valeriam, conjugemque Priscam sacrificio pollui coegit: » inde rursum perspicuum est, nostri loci sententiam extensam fuisse a Maucroixio longius, quam oporteat. Postremo, in universos illos, de quibus agitur, id est, qui Diocletianei sacrificii tempore in palatio erant, et a Diocletiano sacrificare jussi sunt; jussit idem, ut verberibus animadverteretur, si recusassent; sequitur enim: et in eos, si detractassent, verberibus animadverti. Atqui non omnes, seu non omnium ordinum homines flagris et verberibus excipi consueverant,. cum deliquerant; nec vel leviter verisimile, eam poenam in Diocletiani, verbi gratia, filiam Valeriam, conjugemve Priscam, aut illos etiam aulicorum, qui imperatoris aulam officii causa frequentabant, vel nobilioribus domesticorum turmis praeerant, fuisse decretam. Quare ob haec omnia, et quia quoque in principio fere hujus capitis mentio fit quorumdam ministrorum, qui immolanti Diocletiano adsistebant: « Tum quidam ministrorum, cum adsisterent immolanti; » nequimus, fateor, quin nunc sequentia ista: « sacrificare non eos tantum, qui sacris ministrabant, sed universos, qui erant in palatio jussit, » pertinere putemus ad omnes et solos Diocletiani ministros, hoc sensu: Tunc ira furens Diocletianus non eos solum e suis ministris, quorum alii Christum scientes, alii ignorantes adstiterant hactenus immolanti, sacrificare voluit et coegit: sed et reliquos omnes qui ad eamdem ministrorum familiam pertinentes hic illic in palatio variis rebus occupati reperiri possent. Vide vero quam recte, si haec ita sumantur, scriptum postea fuerit capite 15: « Furebat ergo imperator jam non in domesticos tantum, sed in omnes, primamque omnium filiam, » etc.
 
 
-[0674D] {#pl.7.0674d}
+[674D] {#pl.7.674d}
 Si detractassent. Eamdem exhibet lectionem editio Aboensis. Aliae, si detrectassent, legunt.
 Verberibus animadverti. Maucroix: Il condamna au fouet. --Tanquam auctoris verba essent, flagris, seu virgis caedi. Nec aliter tralatio anglica: and ordered those to be whipped who shoud refuse to do it. Idem prorsus sentio, vel ob locum capitis 21, ubi distensio cum verberatione conjuncta. Distensos enim de more fuisse servos, quando flagris, aut virgis caedendi erant, quis, qui vel unum Plautum legerit, ignorabit? Adde, apud Eusebium, lib. VIII Hist. Eccl., cap. 3, in quo de variis certaminum generibus, quibus martyres, saeviente Diocletiani persecutione, certarunt, disserit, mentionem fieri nonnullorum, qui flagellis concisi sint: ὁ μὲν μάστιξιν αἰκιζόμενος τὸ σῶμα, ὁ δὲ, etc.
 
 
-[0675A] {#pl.7.0675a}
+[675A] {#pl.7.675a}
 Datisque ad praepositos litteris. Non uni itaque homini, quod aperte posuit Dodwellus, curam persecutionis illius, quae in milites exercenda erat, commisit imperator, sed pluribus. Eo magis, quod cum Eusebii verba, quibus vir doctissimus innixus est, ista sint: Ὡς γὰρ ὁ στρατοπεδάρχης ὅ τίς ποτε ἦν ἐκεῖνος, ἄρτι πρῶτον ἐνεχείρει τῶ κατὰ τῶν στρατευμάτων διωγμῶ. Eusebius quidem in iis ad verbum dicat: « Stratopedarcham nescio quem, cum primulum coepisset milites persequi » et quae postea, at non pariter « eum Stratopedarcham solum fuisse praepositum, ad quem Diocletianus litteras ea de re miserit. »
 
 
-[0675B] {#pl.7.0675b}
+[675B] {#pl.7.675b}
 Praepositos. Nomen id quidem dignitatis militaris, et post tribunos, qui tamen praeerant cohorti perinde ac tribuni. Ed. Ox. et Cant.-- Aux généraux de ses armées. [MAUCROIX]. Vide Baluz., col. 315.
 Litteris. Hoc est, si quis velit, Edictis. Edicta enim, quae a Diocletiano post has ad militares praepositos litteras quaquaversum in Christianos missa sunt, et quorum primum plus semel in hoc opere edictum vocatum est, Eusebius, lib. VIII Hist. Eccl., cap. 2, nominavit simpliciter γραφὴν et γράμματα, vel ad summum βασιλικὰ γράμματα· quo fit, ut nec ultimo loco Valesius dubitaverit vertere: Sed non multo post aliae rursus litterae supervenerunt. Malim ipse aliquid discriminis ponere inter litteras ad praepositos, de quibus noster hoc loco, et edictum, de quo idem, capitibus 13 et 14.
 Etiam milites cogi, etc. Primum persecutionis gradum in milites fuisse tradit Eusebius in Historia, ex Chronico omnino intelligendus. Ad annum (enim) Diocletiani 17: num. Abrahami 2217: « Veturius, inquit, magister militiae, Christianos milites persequitur; paulatim ex illo jam tempore persecutione adversum nos incipientes, « Biennio anteriorem ponit editio Pontaci; triennio Prosper Aquitanus, et acta Marcelli centurionis, si tamen sinceri sint illius anni in actis Coss. Faustus et Gallus; quod negat Antonius Pagi. Sed recte omnino constituit editio Scaligeriana. Convenit enim Lactantius, qui omnia ordine temporis accuratissimo disposuit . . . . . Quae enim in contrarium profert ex actis Marcelli doctissimus Pagi, ea certe suspecta sunt, nec cum Lactantii fide ulla ex parte conferenda. [DODWELLUS].--Persecutio adversus Christianos a militibus coepit, ut non tantum Eusebius in Chronico de Veturio militiae magistro loquens, et in Historia, lib. VIII, capitibus 1 et 4, sed etiam Lactantius, lib. de Mortibus persec., capitibus 9 et 10, testantur . . . Cum vero Veturius milites anno 298, persequi coeperit, ea persecutio ante eum annum non contigit. [PAGIUS], ad an. Chr. 297, num. 3.
 
 
-[0675D] {#pl.7.0675d}
+[675D] {#pl.7.675d}
 Persecutio adversus milites anno 298 inchoata, ut recte Prosper in Chronico. Idem [PAGIUS], ad An. Chr. 298, n. 2, et 302, n. 3, quos videsis propter rationes, ob quas contra Dodwellum contendit, martyrium S. Marcelli centurionis non esse ab eo anno removendum.--Sed hic occurrit aliqua difficultas; utrum scilicet recte scribere potuerit inter alios Eusebius, Diocletiani persecutionem orsam primum fuisse ab iis qui militabant, ἐκ τῶν ἐν στρατείαις ἀδελφῶν καταρχομένου τοῦ διωγμοῦ, cum ex nostro Caecilio, inchoaverit verius ab illis ministris Dominum scientibus, quos Diocletianus sacrificare jussit et adegit. Respondere facile est, coepisse illam quidem ab iis Diocletiani ministris: sed Eusebium, quod ea res tumultuario et quasi intra privatos parietes, tum et in paucissimos forsitan Christianos fuisset suscepta, tantum enim quidam scientes Dominum Diocletiano sacrificare incipienti adstiterant, maluisse persecutionis initium arcessere a militum persecutione, quam vel solae Diocletiani litterae ad praepositos datae, et edictorum naturam referentes, tanto altera illa domestica persecutione notiorem et omnibus modis memorabiliorem reddebant, quanto publicata principum edicta privatis eorumdem mandatis notiora et notabiliora sunt. Adde Bal., col. 315, et Cup. 493.
 
 
-[0676A] {#pl.7.0676a}
+[676A] {#pl.7.676a}
 Ut qui non paruissent, militia solv. Ita, sicut ante e Sulpicio Severo in alia re laudavimus: Licinius, quia adversum Constantinum de imperio certavit, milites suos litare praeceperat; abnuentes, militia rejiciebat. Sed, quae nunc magna inter nostrum et Sulpicium Severum discrepantia, id inter persecutiones non computatur, pergit Sulpicius; adeo res levioris negotii fuit, quam ut ad Ecclesiarum vulnera perveniret; et e contrario, secundum nostrum, sicut mox videbimus, ideo inter alia Diocletianus persequendi Christianos principium fecisse dicendus est, quod datis ad praepositos litteris, milites ad nefanda sacrificia cogi praeceperit, ut qui non paruissent, exauctorarentur.
 
 
-[0676B] {#pl.7.0676b}
+[676B] {#pl.7.676b}
 Ut qui non, etc. Emissa itaque sunt adversus milites persecutionis edicta, nondum tamen sanguinaria. Ita enim sequitur: Hactenus furor ejus et ira processit, nec amplius contra legem aut religionem Dei fecit. Passos tamen aliquos, licet non pro Imperatoris edicto, at pro ministri propria saevitia, docet Eusebius: sed ita docet, ut innuat omnino fuisse paucissimos.[DODWELLUS] , in Diss. Cypr. XI, n. 69.
 Hactenus furor ejus et ira processit, etc. Tunc temporis nempe, et in dictis litteris. Postea enim longe graviora Diocletiani edicta, nec in solos militantes Christianos, sed in omnes fideles condita sunt, et ad provinciarum praefectos missa: ita ut, si quandoque ex optima doctissimi viri Jo. Frid. Gronoviii observatione,τὸ hactenus, non posthac valet, ea tandem significatio huic loco minime possit convenire, sicut sequentia demonstrabunt.
 
 
-[0676C] {#pl.7.0676c}
+[676C] {#pl.7.676c}
 Deinde. Post decretam scilicet militum persecutionem.[PAGIUS] , ad an. Ch. 302, n. 4.
 Interjecto aliquanto tempore. Annis nempe quatuor. Decepti enim viri doctissimi, qui autumarunt, Lactantium indicare, militum persecutionem anno 302 coeptam, sequentique adversus omnes Christianos decretam fuisse. Nam in hac Historia explicanda Eusebius et Lactantius inter se conferendi, alterque ex altero explicandus; in paucissimis quippe dissentiunt. Cum itaque Eusebius in Chronico militum persecutionem cum anno Ch. 218 diserte conjungat, et in Historia indicet etiam, inter initium persecutionis adversus milites et persecutionis universalis, aliquot annos fluxisse, non dubium, quin haec Lactantii de Diocletiano verba: deinde (hoc est, ut jam dictum, post decretam militum persecutionem), interjecto aliquanto tempore, in Bithyniam venit, de intervallo aliquot annorum, non vero de intervallo aliquot mensium interpretanda sint. [PAGIUS], ad annum Ch. 302, n. 3 et 4.
 
 
-[0676D] {#pl.7.0676d}
+[676D] {#pl.7.676d}
 In Bithyniam venit hyematum. Diocletianus nempe; idque in urbem Nicomediensem, quae sedes regia erat, quo sub hujus anni finem (intellige 302), se contulit, et ubi persecutio universalis adversus Christianos destinata fuit. Quod enim non tantum Baronius, sed et Petavius in lib. de Doct. Temp. aliique plures viri docti persecutionis Diocletianeae initium in hunc annum 302 contulere; liber Lactantii de Mortibus persecutorum controversiam tandem diremit, et Valesii sententiam certam esse ostendit. Is quippe in notis ad librum VIII Eusebii eam anno tantum 303 coeptam adeo solide demonstravit, ut mirum mihi acciderit, post ejus notas in lucem emissas, inventos fuisse qui contrarium senserint. [PAGIUS], ad an. Ch. 302, n. 3. Adde Baluz., col. 315.
 Maximianus quoque Caesar. Galerius Maximian. Anglica versio.
 Inflammatus scelere advenit. Sic Lactantius, lib. VII Inst., cap. 1: inflammati amore potentiae. Sic ibidem, cap. 17, et apud nostrum, cap. 14, inflammatus ira: sed sic praecipue Cicero de Verre: Ipse inflammatus scelere, et furore, in forum venit; et alio loco: Procedit iste repente e praetorio, inflammatus scelere, furore, crudelitate.
 
 
-[0677A] {#pl.7.0677a}
+[677A] {#pl.7.677a}
 Senem vanum. Id est, Diocletianum, ut antecedentia ostendunt: quem et deinceps modo inconsideratum senem, modo senem languidum, modo etiam simpliciter senem, appellari videbis.
 Principium fecerat. Livius simili phrasi: Principium conjurationis factum ab Harmoniae . . . nuptiis.
 
@@ -1168,79 +1167,79 @@ Erat mater ejus, etc. Lego: Erat mater ejus mulier admodum superstitiosa. Quae c
 Mater ejus. Id est, Maximiani Caesaris, de quo noster paulo ante. Nam ut ad senem vanum, de quo idem postea, referamus, obstat undique historiae ratio et veritas.-- La mère de ce prince. [MAUCROIX].--Hoc est, mater ejus principis, manente etiamnum rei obscuritate et ambiguitate. Adde Baluz. col. 315.
 
 
-[0677B] {#pl.7.0677b}
+[677B] {#pl.7.677b}
 Deorum montium, etc. Locus contaminatissimus. Scio quid viri docti afferant, sive ad illum emendandum, sive ad explicandum. Certum est, ut flumina, arbores, terram, sic et montes deos esse habitos et cultos. Notus est Deus Carmelus ex Tacito et Suetonio, de quo dissertationem pereruditam edidit illustrissimus vir Gaspar de Montoza, Marchio de Agropoli, qui inter summos Hispaniae proceres dignitate variaque et diffusa doctrina eminet. Notum promontorium in Syria, quod propter hanc causam dicebaturθεοῦ πρόσωπον. Valde tamen dubito sic scripsisse Lactantium; quis enim omnium montium deorum cultricem illam mulierem fuisse sibi persuadeat? itaque censeo, scripsisse Lactantium Deae montium cultrix. Sic Cybelen vocari a Mecoenate, jam ante vir Amplissimus Gisbertus Cuperus annotavit; aut deorum matris cultrix. Sequentia verba confusa sunt, ut multa alia hujus libelli. Sic vero mihi videntur refingenda, suoque restituenda ordini: « Erat mater ejus deae montium cultrix. Quae cum esset mulier admodum superstitiosa, sacrificabat pene quotidie, et dapibus ac epulis suis vicanos exhibebat. » Cum veteres gentiles sacra fecissent, ex parte, quam non adolebant, epulas instruebant, ad quas invitabant, quibus volebant bene: quod fecisse fere quotidie superstitiosam illam Cybeles cultricem, et ideo quasi his dapibus aluisse vicanos, cum quibus degebat, narrat Lactantius. Vicani sunt, qui in eodem vico habitant. Quae vox apud Livium et Ciceronem legitur. Exhibere est alere. Justin. IX, 2: « Atheas inclementiam coeli, terrae sterilitatem causatus, quae non patrimoniis dites Scythas, sed vix alimentis exhibeat . . . » Idem, lib. XXII: « Vitam stupri patientia exhibuit. » Sic et locuti sunt veteres jurisconsulti, ut exemplis ostendit ille dignitate et doctrina illustris Jacobus Bongarsius ad locum priorem Justini. [GRAEVIUS].
 
 
-[0677C] {#pl.7.0677c}
+[677C] {#pl.7.677c}
 Deorum montium cultrix. Avait une dévotion particulière pour les dieux des montagnes. Maucroixii versio.--Hoc est, specialiter colebat deos montium: in quem sensum tralatio quoque anglica, was particularly addicted to the devotion of the Gods of the mountains; neutra proinde hunc locum de diis montibus, sed de diis montium intelligente: qua de re atque aliis videndus supra Cuperus, col. 493, Bal., col. 317, et Columb., col. 403.
 
 
-[0677D] {#pl.7.0677d}
+[677D] {#pl.7.677d}
 Mulier admodum superstitiosa. Quae cum esset. Malim: Quae cum esset mulier admodum superstitiosa. [GALE].
 Quae cum esset. Excidit nomen urbis. Forte an ea Nicomedia fuerit. [TOLLIUS].
 Quae cum esset dapibus sacrificabat pene quotidie, ac vicariis suis epulis exhibebat. Locus est apud Julium Capitolinum in Antonino Pio, quem, quia forsan aliquid lucis afferre potest huic pericopae, describam: Convivia cum amicis et privata communicavit, et publica; nec ullum sacrificium per vicarium fecit, nisi cum aeger fuit.
 
 
-[0678A] {#pl.7.0678a}
+[678A] {#pl.7.678a}
 Dapibus. Legere malebat Daemonibus clarissimus[GALE] .--Quale quid etiam Maucroixio in animum venisse suspicandi locus est, cum verterit: Il se passait peu de jours qu' elle ne sacrifiât à ses divinités fabuleuses. Id est, fabulosis illis numinibus sacrificabat pene quotidie.
 Vicariis suis epulis exhibebat. Subesse mendum suspicor, licet illud vel dissimulaverit, vel utro praetermiserit Baluzius. Paula mutatione legi potest, vicariis suis epulas exhibebat, nisi si istud mavis, vicarios suos epulis adhibebat; alterutrum enim admittendum videtur. Edit. Ox. et Cant.
 Vicariis suis, etc. Lege, vicarios suos epulis exhibebat; id est, in eodem vico habitantes excipiebat. Sarisberiensis in Polycratico, l. VIII, cap. 22: « Quapropter doce etiam collationes facere paganos ad talia ministeria, paganorumque vicos offerre primitias frugum. » Vicani igitur, qui in istiusmodi vicis habitabant.[TOLLIUS] .
 
 
-[0678B] {#pl.7.0678b}
+[678B] {#pl.7.678b}
 Vicariis suis. A ses domestiques. Maucroix. Id est, suis domesticis. -- Her Officers. Anglica versio. Hoc est, si Salviani voce uti liceat, suis officialibus.--Vicariis suis. Rescribo, victimariis suis. [GALE].
 Epulis exhibebat. Legendum, epulas exhibebat. [GALE].,[ALLIX] .
 Christiani abstinebant. Les chrétiens évitaient sa table. Maucroix. Hoc est, christiani abstinebant ab ejus mensa. --Malim ego, ut antecedentia sunt, subaudire cum anglica versione, ab iis epulis. The christians would not assistat those entertainments. Sed cur, putas, abstinebant? An propter ipsamet idola, quae crederent esse aliquid, uti Paulus in priore ad Cor. X, 19, locutus est? Aut num vero quoniam eorum judicio observari adhuc deberet in Ecclesia celebre illud decretum apostolicum de idolothytis et similibus: Visum est Spiritui Sancto et nobis nihil ultra imponere vobis oneris quam haec necessaria, ut abstineatis vos ab immolatis simulacrorum, etc. Act. XV, 28, 29. Difficile proculdubio rem divinare. Sed si prius, causa certe abstinentiae necessaria fuit et aequissima. Nam si, ex Apostoli praeceptis (I Cor., X, 27 et seq.) , propter alterius conscientiam, cui non bene persuasum est Idola nihil esse, debet aliquis abstinere ab idolothytis, quanto magis propter suam propriam?
 
 
-[0678C] {#pl.7.0678c}
+[678C] {#pl.7.678c}
 Sin autem posterius, adeo non tenebantur saeculi quarti fideles ab omni idolothytorum esu propter apostolorum decretum temperare, ut quia jam per unum et alterum saeculum eversa fuerat Judaeorum respublica, neque amplius habuerat Moses, qui illum de more oppidatim singulis Sabbatis legerent et exponerent, cassum pridem eo ipso evasisset illud decretum, nec Christianis in reliquum observandum, haud alio quippe innixum fundamento ab origine prima, quam isto, quod Mosi ab aetatibus antiquisκατὰ πόλιν suppeterent, qui ipsum praedicarent, lectus nempe per singula Sabbata in Synagogis. Symeon exposuit, quomodo primum Deus respexerit Gentes, ut sumeret ex ipsis populum nomini suo; et huic rei consonant verba Prophetarum . . . Quamobrem ego censeo non esse obturbandos eos, qui ex Gentibus ad Deum se convertunt. Sed ad eos scribendum, ut abstineant a pollutis per simulacra, et scortatione et suffocatis rebus, et sanguine. Moses enim ab aetatibus antiquis oppidatim habet qui ipsum praedicent, cum in Synagogis per singula Sabbata legatur (Act. XV, 14, ac seq.) . Quare cum post istam Jacobi sententiam pateat numquam futurum fuisse, ut interdicerentur Christianis idolothyta, ni tot illae Mosis lectiones, sed expositiones quae a priscis temporibus uno quoque Sabbato per omnes urbes et synagogas usitatae fuerant, adhuc post ipsam Christi in coelum ascensionem sine ullo divinae providentiae obstaculo perseverassent, sequitur necessario, licuisse Christianis ab interdictionis observatione abstinere simul ac desiit Moses ita habere, qui ipsum legerent et explicarent in synagogis: quod longe ante Diocletiani persecutionem contigit. Sublata scilicet causa, tollitur effectus. Quae res utique, tam a Patribus, quam a Graecorum Ecclesiis minus animadversa, multiplices illos canones ususque produxit, de quibus breviter Suicerus in Thesauro Ecclesiastico voceαἷμα, et nos alibi forsan fusius, si vixerimus.
 
 
-[0679A] {#pl.7.0679a}
+[679A] {#pl.7.679a}
 Hinc concepit odium. Quia ei tacite vanam superstitionem exprobrabant. Vide quae nos ad Lucianum de Calumnia in hanc sententiam congessimus. [TOLLIUS].
 Ad tollendos homines. Brevis locutio, quales istae Justini, XXXVIII, 1: Mythridates parricidia nece uxoris auspicatus, sororis alterius Laudices filios cujus virum . . . insidiis occiderat, tollendos statuit, id est, occidendos, mutato verbo, ne idem saepius usurparet; et paucis interjectis, per eumdem, filium tolli posse, hoc est, interfici, per quem interfecerat patrem, posteriore verbo jam prius declarante. Plena phrasis fuisset, ad tollendos e medio homines, vel de medio, vel ex rerum natura. Livius enim, verbi gratia, lib. IV Belli Punici, Thrasone sublato e medio; Cicero autem pro Roscio: Demonstrant . . . . . perfacile hunc hominem de medio tolli posse; et rursus ibidem: Nonne videntur hunc hominem ex rerum natura sustulisse? Sed et alii quandoque simpliciter tollere, pro e medio tollere, seu occidere dixerunt. Vulgata, Joan. XIX, 15: Tolle, tolle, crucifige eum; et incertus auctor apud Suetonium Neronis impietatem, qui matrem interemit, et Aeneae pietatem qui patrem humeris Troja extulit, eodem verbo notans: Sustulit hic matrem, sustulit ille patrem.
 
 
-[0679B] {#pl.7.0679b}
+[679B] {#pl.7.679b}
 Quod hic scriptor quasi imitatus, scuta tollunt, inquit capite 46, pro attollunt seu e terra attollunt; et in nostro deinceps, hostes religionum publicarum tollendos esse censuerunt, id est, interimendos.
 Habito inter se, etc. Solos hic Diocletianum, et Galerium Diocletiani generum, merito intelligunt Baluzius, et ambo interpretes, cum, ut proxime de Romula, matre Maximiani Caesaris, habuerimus, illam e Christianorum a suis epulis abstinentia concepisse odium adversus eos, ac filium suum ad tollendos homines incitasse, certum sit tamen, ne Romulam quidem adhibitam fuisse ad id consilii capiendum, cujus nunc historia inchoatur: sed habitum esse revera tantummodo inter senem, seu imperatorem, ab una parte, id est, Diocletianum, et praecipitem hominem, Caesarem, ab altera, hoc est, Galerium Maximianum. Hinc paulo post, singulari numero: Diu senex furori ejus repugnavit, non eorum; et iterum in sequentibus: Nec tamen deflectere potuit praecipitis hominis insaniam, absque ulla matris mentione. Quod autem ita hic locus de consilio per totam hyemem inter Galerium et Diocletianum habito loquitur, indicio est, Maximianum Caesarem in Bithyniam quamprimum advolasse, cum eo Diocletianum scivit venisse hyematum: qua de re caput decimum sub finem.
 
 
-[0679C] {#pl.7.0679c}
+[679C] {#pl.7.679c}
 Per totam hyemem. Anni scilicet 302, secundum Pagium, cujus haec verba ad dictum annum, num. 3: Hoc anno per totam hyemem de Christianis persequendis actum.
 
 
-[0679D] {#pl.7.0679d}
+[679D] {#pl.7.679d}
 Senex. Id est, interpretante Maucroixio, Diocletiatianus: Dioclétien résista longtemps, etc.--Recte. Nam de Maximiano Herculio, altero sene ex imperatoribus, nulla hic loci quaestio esse potest. Erant enim per ea tempora in imperio Romano duo senes κατ ἐξολὴν, Valerius Diocletianus, et Herculius Maximianus, uterque Augustus et imperator. Hinc capite 12: Agentibus consulatum senibus ambobus octavum et septimum; et cap. 20: Maximianus (intellige, Galerius) postquam, senibus expulsis, quod voluit effecit. Sed quoniam hoc loco de solis Diocletiano et Galerio Maximiano, cujus potissimum ratione Diocletianus senex erat, sermo est, non dubitavit noster Diocletianum simpliciter senem vocare; quod et cap. 19, simili de causa iterabit.
 Ejus. Hoc est, Maximiani. Versio anglica.
 Ostendens quam, etc. Mirum non petiisse hoc loco; quibus hujus libri fides suspecta est, unde haec auctori nostro nota fuerint, cum nemo, quemadmodum praecedentia monent, admitteretur, et omnes de solo summo statu reipublicae tractari arbitrarentur, uti recentissime positum. Sed parata erat responsio, si quaesivissent. Nam, quamvis Diocletianus et Galerius Maximianus neminem diu ad sua consilia admiserint, admissi tandem judices pauci et pauci militares, quorum placuit sententiam experiri, sicut patebit e sequentibus. Quo facto, non modo plus quam probabile est Diocletianum, cujus animus a sanguinolenta Christianorum persecutione abhorrebat, et cui etiam severitatem suam aliena invidia explere velle solemne erat, coepisse ante omnia exponere in eo coetu, quibus, uti hic, argumentis tentasset per totam hyemem Galerium a persequendi proposito deflectere, et quae sibi constanter regessisset Galerius; dicerent ergo candide, utrius rationes potiores esse crederent: verum valde etiam verisimile, extitisse postea ex advocatis illis seu Judicibus, seu Militaribus, unum aliquem vel plures, qui erga Christi populum bene affecti (sentiebant enim nonnulli haud tollendos fuisse Christianos) rem totam nostro Caecilio, aut aliis suis denique familiaribus serius ocius retulerint, a quibus deinceps ad hujus Scriptoris notitiam pervenerit.
 
 
-[0680B] {#pl.7.0680b}
+[680B] {#pl.7.680b}
 Inquietari orbem terrae. Ut supra, capite 7: Hic orbem terrae subvertit: quod utrobique interpretes de imperio Romano accipere, uti decuit, non obliti sunt.
 Fundi. Pro, et fundi; uti saepe alibi copula deesse videtur. [TOLLIUS].
 Illos libenter mori solere. Hinc voces spontaneae: Christianus sum, mori volo. Qui furor pius eo usque incaluit, ut Mensurius episcopus Carthaginiensis iis negandum censeret martyrii honorem, qui inconsulto se morti obtulerint. Edit. Ox. et Cant.
 Illos libenter mori. Imo mortem, etiam non intentatam, appetere. Vide ea de re Tertullianum adversus Scapulam, aliosque illorum temporum Scriptores.[TOLLIUS] .--Sabinum Aegypti praefectum cum assessoribus, cum quidam (Christianus) cedere nonnihil cruciatibus sensimque remittere videretur de pristina animi firmitate, represserunt alii eodem tempore ad subsellium accurrentes, seseque Christianos, nemine interrogante, confessi. Idque ipsum Galerio ad persecutionem stimulanti opposuit Diocletianus, quod Christiani libenter mori solerent. [DODWELLUS] , diss. XI, num. 92.
 
 
-[0680C] {#pl.7.0680c}
+[680C] {#pl.7.680c}
 Si palatinos tantum ac milites ab ea religione prohiberet. Omnes qui in palatio militant, possunt appellari Palatini, inquit Scholiastes Juliani antecessoris apud Cangium in Glossario, voce Palatini. Sed cum hic Palatini a militibus distinguantur, patet de alia significatione cogitandum esse.
 Palatini, pergit Cangius, proceres optimates palatii, qui primores palatii in vita sancti Genulphi, palatini principes apud poetam Saxonicum, an. 782, palatinus senatus apud Claudianum, de quarto Honorii consulatu, proceres palatii in Charta Roberti regis Francorum an. 1029 appellantur; paulo post addens, Palatini dicti sub impp. Romanis, qui rei privatae et largitionales titulos exigebant, de quibus est titulus in utroque codice, De Palatinis sacrarum largitionum: quod et statim e Scholiaste Juliani antecessoris confirmat, apud quem palatini dicuntur, qui pertinent ad comitem rerum privatarum, vel ad comitem sacrarum largitionum. Verum jam, si hoc loco per palatinos nihil aliud quam palatii proceres, aut ejusmodi comites intellexerimus, quid illis fiet magistris et judicibus, quos infra videbimus in palatio Diocletiani? Cap. 14: omnes denique qui erant in palatio magistri, data potestate, torquebant; et cap. 17: Luctus repente in palatio, moestitia, lacrymae, judicum trepidatio et silentium. An, inquam, nolebat eos Diocletianus ullo pacto a Christiana religione prohiberi, sed magnos tantum palatinos et milites? At hoc absurdum. Et rursum, si hic loci palatinorum nomine solos palatii proceres vel utriusque ordinis comites intelligere debemus, ne minimum quidem igitur cogitaverit amplius Diocletianus de domesticis et ministris, a quibus persecutionem inchoaverat; quae non minor absurditas. In praesentia itaque per palatinos denotari putamus, et omnes Diocletiani domesticos, tanquam totidem palatii incolas, et quotquot insuper dignitate aliqua ad palatium pertinente ornati erant.
 
 
-[0681A] {#pl.7.0681a}
+[681A] {#pl.7.681a}
 Deflectere. Malim flectere. Sic mox: Nec siquidem flexus est Imperator ut accommodaret assensum; et capite XXV: Nisi eum amici ab illo furore flexissent, ubi contra deflexissent praetulerim. [TOLLIUS].
 Praecipitis hominis. Id est, inconsiderati; pro quo sine circuitione Maucroixius Galerium, qui hic certe perstringitur et intelligitur, interpretatus est: Toutes ces raisons ne pouvant fléchir l' opiniâtreté de Galérius: de quo interpretationis genere diximus paulo ante ad cap. 9.
 Nam erat hujus malitiae. Hinc apud Vopiscum in Numeriano vir audit callidus et consilii semper alti, nonnunquam effrontis. Edit. Oxon. et Cant.
 
 
-[0681B] {#pl.7.0681b}
+[681B] {#pl.7.681b}
 In consilium multos advocabat. Sed, si ita est, quare noster post sex septem verba: Admissi ergo Judices pauci et pauci militares? Putamus scriptum primitus fuisse: in consilium alios advocabat, id est, alios quam seipsum. Favent proxime sequentia, ut aliorum culpae ascriberetur quicquid ipse deliquerat; nec obstat purior latinae linguae genius. Cicero, lib. 1 Offic.: Nos autem quantum in utroque genere profecerimus aliorum esto judicium: hoc est, aliorum quam mei. Adde hujus locutionis elegantiam: in consilium alios advocabat, ut aliorum culpae, etc. Quid? quod in multos, si prima littera, tanquam ex fine praecedentis vocabuli consilium temere repetita, abjiciatur, non obscura apparent vestigia lectionis quam, ni fallor, restituimus, vel quam doctis saltem cum nostro scrupulo proponimus. Hactenus enim nemini, quod videam, haerere hic loci contigit.
 
 
-[0681C] {#pl.7.0681c}
+[681C] {#pl.7.681c}
 Admissi ergo judices pauci, et pauci militares. Ut hic merito judices a militaribus, ita, quod eodem recidit, judices a militibus capite 17 distinguuntur his verbis: Judicum vultus alacritate mutari. Non defuerunt qui suspicarentur celari mortem ejus donec Caesar veniret, ne quid forte a militibus novaretur. Et ecce tamen, e capite 22, Judices militares conjunctim et elegantissime de unis atque iisdem personis: Judices militares, humanitatis litterarum rudes, sine assessoribus in provincias immissi.
 Tollendos esse. Qu' il fallait exterminer. [MAUCROIX].
 Et qui aliter sentiebant. Ita omnes editiones, praeter primam, in qua, ex ms. codice, reperitur et qualiter sentiebant: sed mendose, uti primus vidit et monuit ipsemet Baluzius.
@@ -1249,74 +1248,74 @@ Imperator. Rotunde et clarius ambo interpretes, Diocletianus.
 Misitque aruspicem ad Apollinem Milesium. Hanc historiam narrat Eusebius in lib. II de vita Constantini, capite 1. [PAGIUS], ad An. Ch. 302, num. 3.
 
 
-[0681D] {#pl.7.0681d}
+[681D] {#pl.7.681d}
 Traductus est itaque a proposito. Nimis concise, ut optime viderunt interpretes, qui ambo, etsi non obscurum sit ad quem haec debeant referri, tamen quia ultimo loco mentio facta est Apollinis Milesii, et proxime ante aruspicis ad eum missi, supplendum idcirco in sua tralatione vel vocabulum Imperatoris, vel proprium Diocletiani nomen putarunt. Ainsi l' Empereur fut contraint de céder. [MAUCROIX].-- Upon this Diocletiani yelded. Tralatio anglica.
 Cum Caesar vivos cremari vellet, etc. Crudelissimus itaque Galerius, et de quo merito, licet aliis verbis Dodwellus: Nam si hic mali est quidquam, hem illic est huic rei caput. Doctissimi viri verba sunt: « Successerunt deinde anno 304, si Eusebio credimus, edicta saeviora, quibusπάντας πανδημεὶ τοὺς κατὰ πόλιν θύειν τε καὶ σπένδειν τοῖς εἰδώλοις ἐκελεύετο. Quo tempore Timotheum tradit Eusebius post innumera tormenta tandem tenui ac lento igni fuisse consumptum. Plane haec edicta Galerium sapiunt auctorem, quem Lactantius ait vivos illos cremari voluisse qui sacrificio repugnassent, etiamnum imperium administrante Diocletiano. »
 
 ### CAPUT XII.
 
 
-[0682A] {#pl.7.0682a}
+[682A] {#pl.7.682a}
 CAPUT XII.
 Felix. De bon augure. [MAUCROIX]. Id est, boni ominis: Auspicioux, Versio anglica; hoc est, auspicatus.
 Terminalia. Terminalia, inquit Varro, quod is dies anni extremus constitutus. Duodecimus enim mensis fuit Februarius; et cum intercalatur, inferiores quinque dies duodecimo demuntur mense. Festus. Terminus deus, secundum Varronem, a T. Tatio consecratus est, secundum alios a Numa Pompilio: ut Romani contenti propriis aliena non concupiscerent, Numa lege cavit de praediis terminandis. Edit. Oxon. et Cant.-- Terminalia. The Festivity of the God Terminus. Tralatio anglica. Id est, Festum dei Termini.
 
 
-[0682B] {#pl.7.0682b}
+[682B] {#pl.7.682b}
 Ad septimum kalendas Martias. 23 Janvier, Maucroixii versio: id est, die 23 Januarii, errore manifesto typothetarum, eoque prorsus intolerabili, pro 23 Février, ut vel e sequentibus doctorum observationibus constare potest.-- Within five days of the end of February. Interpretatio anglica; quasi dicas: sexto die ante finem Februarii.-- Ad septim. Kal. Mart. Coepit itaque persecutio die 23 Februarii, ut patet etiam ex cap. 48 ejusdem libri. Et certum hujus persecutionis non tantum annum, sed mensem ac diem Lactantius libro de Mort. Pers. post longam tot saeculorum ignorationem nos docuit. [PAGIUS], ad annum Ch. 302, num. 5.
 Ut quasi terminus imponeretur huic religioni. Mens auctoris apertissima. Sed quis cum eo terminum imponere, pro finem imponere usurpavit? Mihi enim exemplum deest. Quamvis terminum imponere forte nemo dixerit, ut finem imponere, patet tamen Lactantium hoc loquendi genere alludere ad vocem terminalia, quibus haec persecutio coepta est. Cum videret autem id loquendi genus esse durius, ideo illud emolliit vocula quasi. [GRAEVIUS].
 
 
-[0682C] {#pl.7.0682c}
+[682C] {#pl.7.682c}
 Ille dies primus, etc. Ex Virgil. IV Aeneid. [BALUZIUS], ad marginem primae editionis.
 Et ipsis et orbi terrarum. Id est, imperatoribus et omnibus nationibus, secundum Maucroixium; haec enim ejus versio: aux empereurs et à toutes les nations. Melius vero cum anglica tralatione acceperis, quasi auctoris verba forent, et ipsis et universo imperio: not enly on them, but on the wgole empire. Qua de re jam alibi satis diximus.
 Agentibus consulatum senibus ambobus octavum et septimum. Anno scilicet 303, quo Diocletianus VIII et Maximianus VII consules processere, quoque ideo persecutio certo coepit. [PAGIUS], ad An. Ch. 302, num. 5. En nonnihil lucis amplius e Maucroixii versione. Sous le huitième consulat de Diocletien, et le septième de Maximien Herculius. Hoc est, sub octavo consulatu Diocletiani, et septimo Maximiani Herculii, pro quibus tralatio anglica: in the seventh and eighth consulate of the two ancient emperors; hoc est, in septimo et octavo consulatu duorum seniorum imperatorum, mutato, nescio quam ob rem, ordine quo noster utrumque consulatum nominavit ac numeravit simul.
 
 
-[0682D] {#pl.7.0682d}
+[682D] {#pl.7.682d}
 Senibus ambobus. Recte, sed nondum tamen decrepitis. Utrumque probo ex Cassiodoro, qui ad decimum Diocletiani consulatum, id est, quem deinceps Diocletianus anno Ch. 307 inivit, haec habet: Dioclet. X. et Maximus VII. His coss. Diocletianus Nicomediae, Maxim anus Mediolani purpuram deposuerunt ob aetatis defectum. Probo iterum ex libro IX Eutropii, cujus verba sunt: « Cum . . . ingravescente aevo, parum se idoneum Diocletianus moderando imperio esse sentiret, auctor Herculio fuit, ut in privatam vitam concederent, et stationem tuendae reipublicae viridioribus junioribusque mandarent, cui aegre collega obtemperavit. » Quid? quod uterque non paucos annos post depositam purpuram vixerunt.
 
 
-[0683A] {#pl.7.0683a}
+[683A] {#pl.7.683a}
 Ad Ecclesiam. Fuit hic loquendi mos jam saeculo quarto post Christum natum inductus, ut Ecclesiae nomen Latini Graecique Patres de aede Christianorum sacris dicata usurparent. Noster paulo post: Ecclesia ex palatio videbatur. Eusebius, libro VII Hist. Eccl.: Θεότεκνος ὁ τῆδε Ἐπίσκοπος ἀφέλκει (Μαρῖνον) ποσελθῶν δὶ ὁμιλίας, καὶ τῆς χειρὸς λαβῶν ἐπὶ τὴν Ε ΚΚΛΗ ΣΙΑΝ προᾶγει. εἴσω τε πρὸς αὐτῶ στήσας τῶ ἁγιάσματι, etc. Hoc est, vertente Valesio: Theotecnus civitatis episcopus ad Marinum accedens, et sermocinando longius eum abstrahens, prehensa manu, ad ecclesiam perducit. Cumque interius ad ipsum altare eum stastuisset, et quae postea. Similia exempla in Eusebio, et saeculi quinti scriptoribus frequentissima sunt. Tantum, iisdem saeculis quarto et quinto, Christiani aedes suas sacras templa quoque vocabant. Lactantius, libro V Inst., cap. 2.: « Ego cum in Bithynia oratorias litteras accitus docerem, contigissetque ut eodem tempore Dei templum everteretur . . . Augustinus, Serm. 255 De temp. Quamvis sancta sint templa quae vidimus de lignis et lapidibus fabricari, tamen plus apud Deum pretiosa sunt templa cordis et corporis nostri . . . Templa de lignis et lapidibus humano ingenio componuntur; templa corporum ipsius coelestis artificis manu fabricantur. » Et promiscue imperatores Theodosius et Valentinianus Augusti Antiocho PP.: « Pateant summi Dei templa timentibus; nec sola altaria et oratorium templi circumjectum, qui ecclesias quadripartito intrinsecus parietum septu concludit, ad tuitionem confugientium sancimus esse proposita; » et sic saepius in sequentibus.
 
 
-[0683B] {#pl.7.0683b}
+[683B] {#pl.7.683b}
 Profectus cum ducibus. Ita editiones omnes, praeter Oxoniensem anni 1684, et Cantabrigiensem anni sequentis, in quibus, ad ecclesiam praefectus cum ducibus. Imo qui illarum primam procuravit Sparkius, optime ad hunc locum. Prius, inquit, legebatur profectus, cum qua voce nihil occurrit quod congruat.
 
 
-[0683C] {#pl.7.0683c}
+[683C] {#pl.7.683c}
 Profectus cum ducibus. Nullus est sensus. Legendum ergo est praefectus, etc. rever. episc. Sarisb. Burnetus, cujus adeo versio, the Prefect, et quae postea.-- Profectus. Lege praefectus. Sic cap. 16 mentio fit Flaccini Praefecti. [GALE].--Lego Praefectus. [ALLIX] .-- Ad ecclesiam praefectus. Vide Plinii epist. ad Trajanum, et Justinum Martyrem in Apol.[TOLLIUS] .
 Rationalibus. Les officiers du fisc. [MAUCROIX].-- The Receivers. Tralatio anglica.
 Simulacrum Dei quaeritur. Ut inter Paganos, qui putabant templa non posse sine simulacris esse. Editio Oxon. et Cant.--Uti a Romanis sub Pompeio, expugnatis Hierosolymis. [TOLLIUS].--Ex hoc indubie loco Taciti: Romanorum primus Cn. Pompeius Judaeos domuit, templumque jure victoriae ingressus est. Inde vulgatum, nulla intus Deum effigie, vacuam sedem et inania arcana.--Simulacrum Dei quaeritur. Episcopus Sarisberiensis: Nor that the Christians had any images in their temples, as Lactantius himself testifies, de Origine Erroris, lib. II, p, 65, 66, 67, 107, but the heathens having images in all their temples were ready to conceive the like of them. Id est, non quod Christiani ullas haberent imagines in suis templis; testatur enim contrarium Lactantius ipse de Origine erroris, lib. II, etc., sed, quia cum in cuncti Ethnicorum fanis imagines extarent, idem facile Ethnici in animum de Christianis induxerint.-- Simulacrum Dei quaeritur. Bene, sed non invenitur; quod valde notandum. Nullum enim nominatur proxime in catalogo rerum repertarum, sed solae scripturae. Scripturae repertae incenduntur. --Huc pertinent duae Pagii conclusiones, haud illaudabiles certe, nec inutiles nostris hominibus, quanquam necdum utraque fidei candidissimae. Una est: « Credibile itaque imagines parum a Christianis usurpatas fuisse primis fere quatuor saeculis, per quae nefanda daemonum in idolis religio, et Christiani nominis crudelissima vexatio cursum suum tenuit. » Aitera autem: « Quare in controversia de imaginibus, citerioris Ecclesiae potius exemplorum et institutorum, quam antiquioris duci rationem oportet. » Qui priorem locum adibunt videbunt cur in isto quidem argumento aliquanto plus bonae fidei voluissem in viro clarissimo repertum, qui gratis scilicet addiderit imagines tamen ante quintum saeculum in usu aliquo fuisse, quamvis non promiscuo ac frequenti; quod nullo exemplo probavit.
 
 
-[0684A] {#pl.7.0684a}
+[684A] {#pl.7.684a}
 Simulacrum Dei quaeritur. On cherche l' idole du Dieu 9 . Maucroix. Ad verbum Quaeritur idolum Dei. Bene habet. Nam idolum igitur etiam veri Dei simulacrum est. Quare videant qui ad tuendas Sacro-sanctae Trinitatis imagines verti volunt in secundo Decalogi praecepto: Non facies tibi idolum, quomodo vel cum sua interpretatione probare possint illicita quidem esse idola, hoc est, rerum deorumveοὐκ ὄντων simulacra: sed probe licitas esse imagines veri Dei, cum nostro loco Maucroixius simulacrum Dei, summi nempe et solius veri, per idolum Dei reddiderit, nec alia voce appellaverit ad marginem imagines, quas ait Paganos credidisse extare in Christianorum templis: Ils croyaient que les chrétiens avaient des idoles dans leurs temples. Hoc est, Credebant Christianos habere idola in suis templis. Quid? quod quae habebant idola Pagani, illa nequaquam τῶν οὐκ ὄντων, sed τῶν ὄντων imagines esse persuasi erant.
 
 
-[0684B] {#pl.7.0684b}
+[684B] {#pl.7.684b}
 Scripturae repertae incenduntur. Unde natum est traditoris vocabulum adversus eos qui poenarum metu S. litteras judicibus imperialibus tradidere. Editio Oxon. anni 1680, item Cantabrigiensis.
 Datur omnibus praeda. Potius dantur omnia praedae. [TOLLIUS] .
 
 
-[0684C] {#pl.7.0684c}
+[684C] {#pl.7.684c}
 Rapitur, trepidatur, discurritur. Trepidare ergo eo sensu quem supra tetigimus aliquid a discursitatione diversum sonat, sicut ibidem observavimus; ut trepidetur adeo in uno loco, nisi si etiam quandoque circa eumdem locum, discurratur vero per plura. Firmat Terentii versus: Trepidari sentio, cursari sursum versum; quod manifestissimam invehit trepidationis distinctionem a cursationibus, tanquam longe minoris motus a majori. Sed praeterea, planissime etiam trepidatur nonnunquam sine ulla formidine, quemadmodum insuper ad caput decimum posuimus, p. 603, cum iis de quibus nunc noster, rapitur, trepidatur, data prius fuerit Diocletiani nomine securrissima praedandi rapiendique potestas. Datur omnibus praeda. Rapitur, trepidatur. Firmat pariter ante laudata Varronis apium trepidatio, quas certo certius nullus magis metus incessit, cum in alveis suis foras trepidant, quam cum eosdem introeunt. Ne et ista Livii eodem referam: « Quid? quod hostes per summum otium instruxerant aciem, reparaverant animos, stabant compositis suis quisque ordinibus; nobis tunc repente trepitandum in acie instruenda erat. Et iterum paulo post: At ne illo ipso quidem die, aut consule, aut rege optante, pugnatum est: Rege, quod nec fessos, ut pridie, ex via, neque trepidantes in acie instruenda, et vixdum compositos aggressurus erat; Consule, etc. » Recte notas trepidare saepe accipi sine formidinis notione. Nam trepidare saepe est tumultuari, et ab omni parte niti ad ingrediendum, aut egrediendum, aut invadendum, et magna vi aliquid infestandum. [GRAEVIUS].
 
 
-[0684D] {#pl.7.0684d}
+[684D] {#pl.7.684d}
 Rapitur, trepidatur, discurritur. Maucroixius: Les uns ravissent, les autres se pâment de crainte, les autres fuient. Quasi primum Latina sint: Alii rapere, alii terrore exanimari, alii diffugere; et quasi deinde jam in templum Nicomediae Christiani summo mane convenissent, atque eorum alii prae terrore, revulsis foribus, exanimati sint, alii vero in fugam huc illuc acti, quo et reliquae redeunt tralationes. Sed ut praeter illa, quae ante adversus istas hypotheses obiter notavimus, hoc amplius afferamus, auctoris verba neutiquam sunt: Rapitur, trepidatur, diffugitur; detur venia verbo: sed Rapitur, trepidatur, discurritur, ut haud proprie ad diffugientes homines pertineant, sed ad discursantes. Adde quod Nicomedienses Christiani adeo nondum ea die in Ecclesiam suam convenerant, ut necesse fuerit revellere fores, quod necdum fuissent apertae. Dicere enim revulsas fuisse, quia intus Christiani religioni suae, clausis januis, vacabant, absurdum foret; partim quoniam nulla repertorum intus Christianorum mentio fit in nostro loco post forium revulsionem, sed Scripturarum tantummodo; partim autem quoniam, cum Nicomediae Christiani templum propalam et permittente magistratu hactenus habuissent, nil causae erat cur coetus suos clausis foribus celebrarent; partim denique quoniam apertissime haec tria, Rapitur, trepidatur, discurritur, non ad diversas, sed ad easdem personas pertinent, hoc est, ad illos omnes quibus data fuerat praeda; ut proinde multo potius vertendum credam Gallice: Les uns ravissent, les autres se trémoussent, les autres courent decà et delà, quam quomodo Maucroixio interpretari placuit. Doctorum tamen judicium esto.
 
 
-[0685B] {#pl.7.0685b}
+[685B] {#pl.7.685b}
 In alto enim costituta Ecclesia. Fortassis casu, sed fortassis quoque consilio. Nam et olim concilio Judaei Synagogas suas in excelsis locis, etsi haud ita suevissent ab initio, construebant; Gentiles vero magnam partem suorum templorum. De Judaeis, res certissima e permultis Juris, ut ita dicam, Rabbinici canonibus, quibus praescriptum, ut in altissimo urbium loco Synagogae aedificarentur, eaeque aedificii caeteris excelsiores; ad imitationem nimirum templi Hierosolymitani, quod in monte fuerat conditum. Gentiles autem quod attinet, Graeci, verbi gratia, in excelsis ac puris locis Aesculapii templa, quem sanitati praefecerant, collocabant. « Cur Aesculapii fanum extra urbem est? » quaerit Plutarchus in Quaestionibus Romanis. « An quia salubrius extra quam intra urbem degi putant? Nam Graeci quoque non absurde locis puris et sublimibus posita habent Aesculapii sacraria. » Et Vitruvius: « Aedibus, inquit, sacris, quorum Deorum maxime in tutela civitas videtur esse, ut Jovi, Junoni et Minervae, in excelsissimo loco, unde moenium maxima pars conspiciatur, areae distribuantur. »
 
 
-[0685C] {#pl.7.0685c}
+[685C] {#pl.7.685c}
 At incredibile, dicet aliquis, Christianos ulla simili de causa Ecclesiam, qua de agitur, in alto constituisse. Fateor: sed potius igitur (si quid in ea re volueris de industria factum) quoniam priores Christianorum coetus ἐν ὑπερώοις, hoc est, ut vulgo transferunt, in caenaculis, ad verbum fere, in supernis, celebrati fuerint. Vide Act. I, 12 et seq., item, XX, 7, 8. Malim ego causam in incerto prorsus relinquere, vel hoc ipso, quod sicut non omni tempore Judaei Synagogas suas in excelsis locis, neque semper Gentiles sua fana in alto extruxerunt; Vitruvius enim, ut alios taceam, continuo post illa quae supra laudavimus: « Mercurio autem, ait, in foro, aut etiam, uti Isidi et Serapi, in emporio; Apollini patrique Libero, secundum theatrum; Herculi, in quibus civitatibus non sunt gymnasia, neque amphitheatra, ad circum; Marti, extra urbem, sed ad campum; itemque Veneri, ad portam; » ita nec Christiani perpetuo sua templa in cacuminibus montium, sed interdum quoque in imis vallibus, interdum quoque in littoribus maris et fluminum, aliisque locis collocarunt, quemadmodum jamdiu monuit Hospinianus. Tantum itaque constet, etiam ab Evagrio, mentionem factam fuisse τεμένους, seu νέω, id est, templi, quod saeculo quinto Simeoni Stilitae, trecentis fere stadiis a Theopoli, in ipso montis vertice conditum viserit.
 
 
-[0686A] {#pl.7.0686a}
+[686A] {#pl.7.686a}
 Utrum ignem potius supponi oporteret. Potius quam quid? Videtur enim ea vis esse hujus adverbii, et communis usus loquendi apud Latinos, ut non potuerit hic auctor non scribere: « utrum ignem potius supponi oporteret, quam eam dirui, » vel, quod malim, « utrum illam dirui, an ignem potius supponi oporteret; quare quin alterutro modo aut consimili legendum sit, non dubitamus.
 Incendio facto. Latinissime dictum. Caesar de Bello Gall.: Et tantum in agris vastandis incendiisque faciendis hostibus noceretur. Alia quoque exempla in promptu.
 Praetoriani. A considerable Body of the Cuards. Anglica versio. Id est, magna manus stipatorum et protectorum imperatorii corporis.
@@ -1325,38 +1324,38 @@ Tamen (vel fanum) illud editissimum paucis horis solo aequarunt. τὸ tamen fer
 ### CAPUT XIII.
 
 
-[0687C] {#pl.7.0687c}
+[687C] {#pl.7.687c}
 CAPUT XIII.
 Postridie. Die videlicet 24 Februarii. Eusebius tamen, lib. VIII, cap. 2, scribit propositum fuisse edictum mense Martio, appetente die festo Dominicae passionis. Auctor vero Chronici Alexandrini die 25 Martii, ipso die paschae. Verum haec sic conciliat Baluzius vir clarissimus, ut primo edictum illud propositum fuerit Nicomediae, ubi agebat Lactantius, velut in civitate regia, die 24 Februarii; deinde missum ad caeteras imperii civitates; mense quidem Martio propositum in eo loco, ubi tum Eusebius habitabat, et in Palaestina mense Aprili; Alexandriae, vel alibi, ipso die paschae. Quam conjecturam certam esse mox ostendo. [PAGIUS], ad annum Christi 302, num. 5.
 
 
-[0687D] {#pl.7.0687d}
+[687D] {#pl.7.687d}
 Propositum est edictum. Proponere aeque ut proscribere est; publice affixo titulo, decreto aut alio scripto aliquid significare. Symbolos proponere, apud Justinum, lib. II, est inscriptiones in publico loco ponere legendas in cippis. Sed quis haec ignorat?[GRAEVIUS] .-- On publia un édit. Maucroix. Ad verbum, et ut hodie loquuntur, publicatum est; quo et modo Versio Anglica, An edict was published. -- Proponere in publico, et in publicum, dixere interdum melioris aevi scriptores, pleniusque.
 Ut religionis illius homines. Quam noster scilicet divinam in fine cap. II appellavit: Respondit ille ut divinae religionis inimicus, intellectis, uno verbo, Christianis, quos et ita ter paulo ante sine circuitione vocaverat; unde etiam rotunde hoc loco Maucroixius: Tous ceux qui faisaient profession de la religion chrétienne; quotquot profitebantur religionem christianam. Et simplicius adhuc tralatio anglica, The Christians, Christiani.
 
 
-[0688A] {#pl.7.0688a}
+[688A] {#pl.7.688a}
 Tormentis subjecti essent, etc. Antea itaque, ut a verberibus, quod supra tangebamus, sic a tormentis immunes erant varii hominum ordines et gradus.
 Adversus eos omnes actio caleret. Imo potius adversus eos omnis actio caleret. [GALE].--Quae emendatio non mihi tantum praeterea, sed et clarissimo auctori versionis anglicae in animum venerat, ut apparet ex his verbis: All actions were to be received against them. Ni etiam insuper pro caleret, hoc est, acrius urgeretur, legendum censuerit valeret cum amplissimo Cupero. Nam id quoque anglica verba prae se ferunt. Fuit et cum suspicarer scriptum primitus fuisse cum majore emphasi, adversus eos omnes omnis actio caleret, vel valeret. Neque aliter sane cunctis occurritur exceptionibus in verbis, quae proxime praecedunt: « Carerent omni honore ac dignitate, tormentis subjecti essent, ex quocumque ordine, aut gradu venirent. »
 
 
-[0688B] {#pl.7.0688b}
+[688B] {#pl.7.688b}
 De rebus ablatis agere. Supple jure, ut in notissimo versu: Fastus erit, per quem jure licebit agi. Alio enim sensu, quanquam simillima phrasi, noster infra capite 39: Respondit illa . . . non posse de nuptiis in illo ferali habitu agere. Sed ut hic agere, pro jure agere et in foro, ita modo actio, pro forensi actione in istis, adversus eos omnes actio caleret. Hincque merito versio anglica, might not sue for thefts or robberies.
 Quod edictum quidam, etc. Historia apud Eusebium occurrit lib. VIII Historiae Eccles., cap. 6, (potius 5) . Nulla tamen magis, quam hic loci fit nominis mentio. Edit. Ox. et Cant.
 Quidam. Un particulier. --[MAUCR]. Quasi dicas: Homo quidam privatus; quod minime cum Eusebii verbis convenit: Τῶν οὐκ ἀσήμων τις, ἀλλὰ καὶ ἄγαν κατὰ τὰς ἐν τῶ βίω νενόμισμένας ὑπεροχὰς ἐνδοξοτάτων. Sed videndus omnino de ea re Baluzius.
 
 
-[0688C] {#pl.7.0688c}
+[688C] {#pl.7.688c}
 Diripuit. Lege deripuit, ut infra, cap. 28. [TOLLIUS].-- Diripuit et conscidit. Referri huc non incommode potest Simeonis Metaphrastae narratio de Polyeucto, qui imperantibus Decio et Valeriano, illorum contra Christianos edictum e Nearchi manibus acceptum perlegit, inter legendum conspuit, et tunc demum in frusta minuta confregit, ventisque mandavit.
 Cum irridens diceret victorias Gothorum et Sarmatarum praepositas. Hoc est, ni fallor, imperatores aeque barbaros esse, ac Gothos Sarmatasque, e quibus devictis sibi titulos compararunt. Edit. Oxon. et Cant.-- En se moquant des surnoms de Gothiques et de Sarmatiques, que les empereurs s' arrogeaient. [MAUCROIX]. Ad verbum, cognomina Gothicorum ac Sarmaticorum, quae sibi imperatores arrogabant, irridendo. -- And rallied the emperors, who had put amond their titles, that they had triumphed over the Goths and the Sarmatians, that they acted like those whom they pretended that they had subdued. Versio anglica. Quasi dicas: Et imperatoribus, qui in edicti sui praefatione se de Gothis et Sarmatis triumphasse inter alia gloriati fuerant, illudebat, quod haud aliter agerent quam ii quos a se subjectos esse jactitabant.
 
 
-[0688D] {#pl.7.0688d}
+[688D] {#pl.7.688d}
 Praepositas. Lego: propositas. Ironice dictum. Id est, Christianos, quamvis subditos, jam loco esse Gothorum et Sarmatarum debellandorum. [BOHERELLUS].--Firmare possit edito Aboensis, in qua jampridem non praepositas, sed propositas excusum. At, ne nescias, eximius et conjunctissimus collega Graevius latere hic loci putabat aliquid ὕπουλον gravioris momenti, quod sine emendatiore codice non possit clui, ut multa hujus scripti alia loca; idemque sentio.
 Statimque productus. In jus scilicet, seu ad magistratus. Interpretes simpliciter pro captus est, sumpserunt.-- On le prit. [MAUCROIX].-- He was presently seised on. Tralatio anglica.
 
 
-[0689A] {#pl.7.0689a}
+[689A] {#pl.7.689a}
 Extortus. Id est, torquendo excarnificatus. Sic et capite 27: Extorti parentes et mariti, ut filias, ut conjuges, ut opes suas proderent. [TOLLIUS].
 Legitime coctus. Secundum leges quas Augusti tulerant, inquit Baluzius. Editio Cantabr.--Ὡς ἂν μὴ συντόμως ἀπαλλαγείη, καταβραχὺ ἀνηλίσκετο, Eusebius loco citato, hoc est, lib. VIII Historiae Eccl. cap. 6, pergunt editiones Oxon., etsi allata Eusebii verba neutiquam ad eum, de quo agitur, martyrem pertineant: sed ad alium nomine Petrum, τῶν βασιλικῶν παίδων ἓνα; id est, vertente Valesio, unum ex imperatoris cubiculariis.
 Legitime coctus. On le mit sur le gril. [MAUCROIX]. Ad verbum, impositus est craticulae, quod quomodo ferri defendive possit non video.-- Legitime coctus. Potius, lentissime coctus, cap. 21: Datis legibus, ut post tormenta damnati lentis ignibus urerentur. [GALE].
@@ -1365,80 +1364,80 @@ Cum admirabili patientia, etc., Eusebius, lib. VIII Hist. Eccles. cap 5: Τὸ �
 ### CAPUT XIV.
 
 
-[0689B] {#pl.7.0689b}
+[689B] {#pl.7.689b}
 CAPUT XIV.
 Sed Caesar. Brevior et obscurior personae notatio; cui malo ita jam docti varie medicinam fecerunt.-- But Maximian. Id est, Sed Maximianus. Versio anglica.-- Galérius Maximien César. [MAUCROIX].-- Sed Caesar, Galerius nempe Maximianus. Pagius, ad annum Christi 302, n. 6. Confer quae nos supra diximus ad cap. 9.
 Non contentus est. Eleganter atque oratorie, pro non contentus fuit; cujus rei indicium certissimum proxima periodus: Aliter Diocletianum aggredi parat, non paravit; a qua alias lectione vix licitum foret abstinere manum. Nec male tamen utrobique doctissimi interpretes per verba praeteriti temporis: « Galérius Maximien César ne se contenta pas de la rigueur de cet édit. Il dressa, etc. But Maximian was not satisfied with the severity of this Edict, so-he resolved. »
 
 
-[0689C] {#pl.7.0689c}
+[689C] {#pl.7.689c}
 Edicti legibus. Erant in edicto, de quo noster loquitur, si non variae sectiones, saltem varia genera et capita persecutionis contra Christianos instituendae: puta, ut religionis illius homines carerent omni honore ac dignitate; ut tormentis subjecti essent, ex quocumque ordine aut gradu venirent; et sic de reliquis in praecedenti tinemate recitatis. Atque nunc singula ista capita hic auctor edicti leges argute, meo judicio, nominat. Edicti severitatem et acerbitatem laudatae recens tralationes intellexerunt, sicut et superioribus notae clausula apparet.
 Aggredi parat. Ita, cap. 36: Facere autem parabat, quae in Orientis partibus fecerat; et Terentius in Phorm. Prologo: Maledictis deterrere, ne scribat, parat.
 Ut illum ad propositum crudelissimae persecutionis impelleret. An cum interpretibus exponendum, ut illum ad decernendam et animo proponendam saevissimam persecutionem adigeret? « Afin que cette audace obligeât l' empereur à jurer la ruine des Chrétiens.[MAUCROIX] . That so he migth engage him to an unrelenting persecution. » Tralatio anglica. Malim equidem accipere, quasi noster planissime scripsisset: « Nam Galerius Maximianus, ut ad crudelissimam persecutionem, quam ipse sibi primum proposuerat, Diocletianum induceret, etc. »
 
 
-[0689D] {#pl.7.0689d}
+[689D] {#pl.7.689d}
 Occultis ministris palatio subjecit incendium. Credo Lactantium scripsisse: occultis ministeriis; quod et Nicolao Heinsio in mentem venerat. [GRAEVIUS].--Legendum esse cum minori post ministris distinctione censeam: occultis ministris palatio, etc.[GALE] .--Ita quoque cogitaveram, in hunc sensum: Palatio subjecit incendium ministrorum opera, quos ea propter occuluerat; id est, quos sese diligenter occultare jusserat. Nec obstat quidquam, opinor, quominus minus hic loci occultis tam bene participium sit, pro occultatis, quam vulgo censetur nomen ex participio.
 
 
-[0690A] {#pl.7.0690a}
+[690A] {#pl.7.690a}
 Occultis ministris palatio subjecit incendium. Eusebius, lib. VIII, cap. 6, nescire se fatetur quo casu excitatum fuerit: Constantinus vero in oratione ad sanctorum coetum, cap. 25, ait palatium fulmine ictum conflagrasse. [PAGIUS], ad annum Christi 302, num. 6.
 Christiani arguebantur. Sicut sub Nerone, incensa ab eo Roma. [TOLLIUS].--Praestiterit, ni fallor, ad Galerium Maximianum Caesarem referre, quam ad incerta urbis Nicomediae ora; ut nempe Galerius, exusta semel aliqua palatii portione, Diocletianum, quo ipsum efficaciter ad propositum crudelissimae persecutionis impelleret, convenerit, et Christianos illico velut hostes publicos ad socerum detulerit, magno impetu, uti mox audiemus, pergens « illos, consilio cum eunuchis habito, de extinguendis principibus cogitasse, duos imperatores domi suae pene vivos esse combustos. »
 Et cum ingenti invidia, etc. Dele praepositionem. Simpliciter enim, ardere invidia, ira, odio Latini dixere. [TOLLIUS].--Certa est viri docti observatio. Livius enim, verbi gratia, Cum arderent invidia . . . . patres. Et similiter Cicero ad Quintum fratrem: Res ardet invidia. Sed malim tamen ex praepositione, quam deleri vult Tollius, adverbium temporis tum facere. « Et cum pars quaedam conflagrasset, Christiani arguebantur velut hostes publici; et tum ingenti invidia simul cum palatio Christianorum nomen ardebat. »
 
 
-[0690B] {#pl.7.0690b}
+[690B] {#pl.7.690b}
 Illos consilio, etc. Incipiunt communis famae verba, secundum clarissimos interpretes: mihi vero potius Galerii, sicut jam tetigimus, et sequentia confirmabunt. Melior autem distinctio editionis Aboensis: Illos, consilio cum eunuchis habito, de extinguendis principibus cogitasse, et quae deinceps.
 De extinguendis principibus. Diocletiano scilicet Augusto, et Galerio Maximiano Caesare. Nam tunc temporis Galerius haud solum Nicomediae versabatur cum Diocletiano, sed in eodem simul palatio degebat, ut quamplurima ostendunt. Sicque alias Galerius, ita loquendo, principis nomen commune sibi faciebat cum socero Augusto, id ei primo per usum saeculi licebat, quo Caesares aeque principes nuncupabantur ac ipsissimi Augusti. Et nobis deinde de eo Caesare res est, qui Caesaris appellationem jam ab aliquo tempore non poterat ferre; unde haec illius in capite 9 interrogatio: Quousque Caesar? Nil miri igitur eatenus; ni mirum forte, de extinguendis principibus sermonem ibi loci fieri, in quo de iisdem comburendis, quin et pene combustis, mentio sit. Verum id facile solvitur. Apud bonos auctores extinguuntur qui vitam amittunt, quocumque modo amittant, morbo, incendio, aut alia re. Cicero in Somnio Scipionis, capite 3: « Quaesivi tamen, viveretne ipse et Paullus pater, et alii, quos nos extinctos arbitraremus; » id est, mortuos. Livius, lib. VIII: « In alio tractu orbis (magnum Alexandrum) in victum bellis juvenem fortuna morbo extinxit: » quare extingui pariter poterant nostri principes, vel comburendo.
 
 
-[0690D] {#pl.7.0690d}
+[690D] {#pl.7.690d}
 Duos imperatores, Two Emperors. Versio anglica, sine articulo: cum integra sit, and thad two emperors wer well nigh burnt alive. -- Les deux empereurs. Maucroix, cum articulo: « Et que peu s' en était fallu qu' ils n' eussent brûlé tout vifs les deux empereurs. » Innuit, Lector, si nescis, ac velis, nolis, memorata articuli adjectio, tam Diocletianum et Galerium Maximianum fuisse tunc ex Imperii Romani dispositione Imperatores, seu Augustos, quam neminem praeterea fuisse per idem tempus similis potestatis et tituli compotem. At contra Galerius Maximianus necdum proprie Augustus erat, sed Caesar, uti monet amplissimus Cuperus. Et qui duo tunc, secundum recentiorem Imperii dispositionem, veri et soli imperatores erant, hi Diocletianus et Herculius Maximianus fuerunt. Male itaque Versio Galliea Parisiensis, et optime e contrario anglica. Verum, inquis, accenset se Galerius imperatoribus: duos imperatores domi suae pene vivos esse combustos. Recte, accenset se. Allata enim verba non nostri Caecilii, vel vulgi Nicomediensium, sed Galerii reapse sunt. Cur vero, putas, se accensuit, nisi quia jam inde a superato Narseo Caesaris nomen, ut ut Caesar, detrectabat, et de se loqui volebat. Confer dicta, pag. praec.
 
 
-[0691A] {#pl.7.0691a}
+[691A] {#pl.7.691a}
 Domi suae. Id est, in palatio; tum ob ea quae ad caput tertium observavimus de Domitiano domi interfecto, et quem praestantissimi quique historici occisum fuisse Romae in Palatio tradiderunt; tum praecipue ob iteratam ejus vocis interpretationem, quam in hoc ipso capite legere est; unam paulo ante, his verbis: cum palatio Christianorum nomen ardebat; alteram vero in istis: Denique qui erant in palatio . . . quae disertissima ἐν domi suae explicatio est. Interpretes vel plusquam ad verbum, dans leur propre maison; in their own house, hoc est, domi suae propriae.
 Qui semper se volebat, etc. Talis a Terentio in Heautontim. Chremes describitur, derisus eapropter a Menedemo. [TOLLIUS].--Usitatior loquendi ratio erat, qui semper volebat videri astutus et intelligens.
 
 
-[0691B] {#pl.7.0691b}
+[691B] {#pl.7.691b}
 Nihil potuit suspicari. Ne se douta pourtant point de cet artifice. [MAUCROIX]; quasi dicas: ne vel minimum quidem de subdola Galerii perfidia cogitavit.-- Coula not he brought to give any credit to this. Anglica versio. Hoc est, adduci non potuit ut his ullam fidem haberet.
 Excarnificari omnes suos protinus praecepit. Praetulerim cum Columbo, excarnificare omnes suos protinus coepit. Causas vide apud Baluzium.-- Omnes suos. Id est, omnem suorum domesticorum familiam; quod patet, si hunc locum cum verbis paulo post sequentibus, et initio quoque capitis 15 contuleris. Nam quid ista primo: Excarnificari omnes suos praecepit . . . . . . . cum familiam Caesaris nemo torqueret, nisi Diocletiani familiam excarnificatam fuisse, cum familia Galerii a nemine torqueretur? Omnes sui itaque jam Diocletiani familia sunt.--Deinde vero: « Furebat ergo imperator, ait noster initio capitis 15: jam non in domesticos tantum, sed in omnes, primamque omnium filiam Valeriam, conjugemque Priscam sacrificio pollui coegit. » Unde nunc haud simpliciter quam multi primam illam Diocletiani carnificinam evaserint apertissimum est; omnes nempe qui non erant e Diocletiani domesticis proprie dictis, puta filia Valeria, conjux Prisca, judices, quod mox subjecturus est, universi, item omnes qui erant in palatio magistri; sed perspicuum simul nostro loco omnes suos nil aliud esse, quam omnem omnem familiam domesticorum Diocletiani; eorumque, non magistrorum, sed inferioris ordinis: quo et modo antiquitus familiae vox proprie servos complectebatur, haud pariter sobolem seu liberos.
 
 
-[0691C] {#pl.7.0691c}
+[691C] {#pl.7.691c}
 Sedebat ipse, atque innocentes igne torrebat. De sa chaise il voyait brûler ces innocents. Maucroix.--Hoc est, ex cathedra sua videbat innocentes igne torreri. Sed, ut Latina sonant, et sequentia sunt, non mere videbat torreri Diocletianus; torrebat ipse.
 
 
-[0691D] {#pl.7.0691d}
+[691D] {#pl.7.691d}
 Omnes denique qui erant in palatio magistri. Tous ceux qui avaient puissance de vie et de mort. Maucroix.--Ad verbum, Omnes qui potestatem vitae ac necis habebant.--Non probo. Id enim aperte magistros cum judicibus, de quibus mentio praecessit, confundere est. Praeter quam quod si, ut innuit Maucroixius, magistris illis, ex sui institutione, vitae necisque potestas erat, cur data iisdem extra ordinem potestas ut torquerent? Sequitur enim continuo, data potestate torquebant, cujusmodi itaque nullam prius habuerant, unde magistri dicerentur: quare id magistrorum genus omnino malim intelligere, qui verbi gratia, ab inferioris aevi scriptoribus, magistri cubiculariorum, magistri ostiariorum, magistri servorum, et sic de aliis, vocati sunt. Fateor difficultatis aliquid oriri posse ex Pollionis loco quem supra laudavimus: Cum iret ad hortos nominis sui, omnia Palatina officia sequebantur. Ibant et praefecti, et magistri officiorum omnium adhibebantur: quippe cum in iis verbis intelligi, verbi gratia, non debeant magistri familiae servorum, quae in imperatoris palatio versabatur, sed magistri omnium palatinorum officiorum, id est, eorum qui officiis fungebantur in palatio. Verum respondendum credimus, vel palatina ipsa officia sub generali imperatoriae familiae nomine comprehendi; atque ita Caecilium nostrum de iis quoque egisse, cum Diocletianeae familiae ministris, ut sequentia ostendunt, disserat: vel eum potius minoris Imperatoriae familiae ministros specialiter a Palatinorum ministris distinxisse. Neque ei tunc adversari poterunt Pollionis verba, cum alter nonnisi palatinorum officiorum magistros intellectos voluerit: alter vero nonnisi magistros minoris familiae Diocletiani, qui et ipsi in palatio vixerint. All the Officers of his Household. Versio Anglica. Quasi dicas, omnes familiae suae praefectos. Confer supra Cuperum, epist. 1. Elegantius porro totum hunc locum ex Aboensi editione distinguere possis, si volueris, isto pacto: « Item judices universi, omnes denique qui erant in palatio magistri, data potestate, torquebant: » ad quae ultima verba videndus duobus locis. Baluzius.
 
 
-[0692B] {#pl.7.0692b}
+[692B] {#pl.7.692b}
 Erant certantes quis prior aliquid inveniret. Hoc est, aliquid exprimeret ex iis qui torquebantur, quisnam auctor incendii esset. Sed nihil exquoquam audiebant, quia familia Caesaris non torquebatur, in qua erant ii occulti ministri, quorum opera palatio faces subjecerat Galerius, ut hujus facinoris invidia Christianos oneraret. [GRAEVIUS].
 Erant certantes. Pro certabant. Sic cap. 15: Eorum sententia in tantis rebus expectata non erat, pro non expectabatur. Nec dissimili ratione Vitruvius, lib. II, cap. 8: De lateritiis vero (parietibus) dummodo ad perpendiculum sint stantes, nihil deducitur.
 Reperiebatur. Quo sensu nempe res aliqua dicitur reperiri, quando palam et comperta nobis est; ut haud ideo tamen ullum ejusmodi proprium discrimen agnoscere oporteat inter praecedens verbum invenire, et reperire hoc loco, quale nonnunquam alibi a viris doctis jure vel injuria inter utrumque verbum fuit positum. Sunt hic itaque synonyma; nec posterius noster usurparit, quam quia prius proxime adhibuerat. Confer quae ad caput 7 notavimus.
 
 
-[0692C] {#pl.7.0692c}
+[692C] {#pl.7.692c}
 Cum familiam Caesaris nemo torqueret. Jactitantis scilicet, Christianos mali caput certo certius esse, eorumque tam nullum unquam a se admissum toleratumve fuisse inter suos domesticos, quam magnus e contrario eorumdem numerus jam diu toleraretur, et tunc temporis extaret in familia Diocletiani. Nam quin per familiam Caesaris, domesticos Galerii Caesaris intelligere oporteat, non dubitamus. Ulpianus: « Familiae appellatio servos continet: hoc est, eos qui in ministerio sunt, etiamsi liberi esse proponantur, vel alieni bona fide nobis servientes. » Et apud Terentium in Heaut. act. IV. sc. 3, Syrus: Ancillas omnes Bacchidis traduce huc ad vos propere. Chremes vero scena sequente: Illanccine mulierem alere cum illa familia? La maison de Galerius. [MAUCROIX]. Ad verbum, domum Galerii: posita uti liquet, domo pro domesticis; quod nostratibus haud infrequens.-- Maximians family. Tralatio anglica: hoc est, Maximiani familia, cum alia personae designatione, sed necdum satis, ut quod res est dicam, sufficienti, cum per ea tempora non unus tantum Maximianus celebris fuerit in imperio Romano, sed duo; alter Caesar, quem et ideo Maximianum Caesarem, amplioris distinctionis ergo, vocare expediverit, alter Augustus.
 
 
-[0692D] {#pl.7.0692d}
+[692D] {#pl.7.692d}
 Aderat ipse et instabat. Il se trouvait présent à tout. [MAUCROIX]. Servata vi temporis imperfecti, et Maximianum Caesarem jam ante praesentem fuisse palam innuens. He came and stood by Diocletian. Versio anglica. Ad verbum, Venit ille et Diocletiano adstitit; ac si tunc demum Galerius advenisset, nec adfuisset prius contra quam a nobis non uno loeo superius positum est. Sed id ob nativam, inter alia, utriusque imperfecti indolem et significationem posuimus; nec quidquam videmus cur ab illa sit recedendum.
 
 
-[0693A] {#pl.7.0693a}
+[693A] {#pl.7.693a}
 Iram inconsiderati senis deflagrare. Elegantissima haec tralatio est. Tanto vero hic loci suavior, quod de incenso palatio, atque hinc accensa ira Diocletiani sermo est. Inconsideratum autem vocat, quod ita turpiter sibi a Galerio imponi passus fuerit. [TOLLIUS].-- Deflagrare. Quo videlicet sensu id verbum quandoque pro defervescere occurrit; puta in his Philippi Macedoniae regis, sedentis apud Livium judicis inter duos filios: « Interdum spes animum subibat deflagrare iras vestras, purgari suspiciones posse. To he abated. » Anglica versio nostro loco. Quasi dicas imminui decrescere, quod eodem redit. Alias certe, ut multa Ciceronis loca ostendunt, deflagrare penitus comburi sonat. Phaeton ictu fulminis deflagravit, lib. III. Offic. Et contra Antonium: Ille faces, quibus incensa L. Bellieni domus deflagravit.
 
 
-[0693B] {#pl.7.0693b}
+[693B] {#pl.7.693b}
 Quindecim diebus interjectis. A fornitght af ter. Versio anglica, singulari linguae idiotismo. Quasi dicas, post quatuordecim noctes, vel post noctem decimam quartam.
 Incendium molitus. Sic capite 37: Haec ille moliens, et 29: fugam moliebatur.
 Sed (vel id) celerius animadversum. Editio Aboensis, id celerius animadversum: quae Columbi emendatio, imo, secundum virum doctum, non dubia, quia proxime praecessit sed. Verum ea ratio levissima est. Amat noster hanc particulam, illamque multis locis identidem usurpavit. Capite 23: « Sed alii super alios mittebantur, tamquam plura inventuri. Et duplicabatur semper illis non invenientibus, sed ut libuit addentibus. » Capite 25: « Sed illud excogitavit, ut Severum, qui erat aetate maturior, Augustum nuncuparet. Constantinum vero non imperatorem, sicut erat factus, sed Caesarem, etc. » Capite 27, sub finem, et initio simul sequentis, « ut non Romanum imperium, sed Daciscum cognominaretur. Post hujus fugam, cum se Maximianus alter e Gallia recepisset, habebat imperium commune cum filio. Sed juveni . . . » Ita quoque alibi.
 
 
-[0693C] {#pl.7.0693c}
+[693C] {#pl.7.693c}
 Tunc Caesar. And then Maximian. Versio anglica, id est, tunc Maximianus. Vide dicta supra.
 Medio hyemis profectione parata prorupit. At vero capite 11 dicitur Diocletianus per totam hyemem cum Galerio consilium habuisse: porro, capite 12, coepit persecutio sub finem Februarii; post 15 dies conflagravit palatium, ut proficisci non potuerit Galerius ante expletum fere Martii mensem. Sparkius, in edit Oxon. an. 1684, et ex illa poste, Cantabrigiensis.
 Optimae viri docti difficultates, non gravissimae tamen, uti nec mihi novae, sed quarum frustra solutionem quaeras in versionibus, aut aliis eruditorum lucubrationibus. Maucroixius enim, verbi gratia: « César, quoique au milieu de l' hiver, précipita son départ. » Id est, « Caesaris, quamvis medio hiemis, subitus fuit discessus et praeceps profectio; » et simili pacto tralatio anglica: « Maximian, tho it was in the midst of winter, left Nicomedia on the same day in which this second fire was raised, protesting, etc. » Hoc est, « Maximianus, quamvis media ageretur hiems, Nicomediam eo ipso die reliquit, quo secundum illud incendium conflatum est. » Quae, ut vides, propositos nodos potius stringunt quam expediunt. Distinguendum, quo evanescant: Tunc Caesar medio hyemis profectione parata, prorupit, eodem die contestans, etc. Sensus est: Tum Caesar, qui per mediam hiemem omnia quae ad profectionem opus erant, pessima mente clanculum parari curaverat, quasi de improviso prorupit: quin et hanc simul causam cur crumperet scelerate afferens, quod nollet vivus ardere, cum jam ante illud incendium constituisset abire Nicomedia. Adde dicta ad caput 17.
@@ -1446,93 +1445,93 @@ Optimae viri docti difficultates, non gravissimae tamen, uti nec mihi novae, sed
 ### CAPUT XV.
 
 
-[0694A] {#pl.7.0694a}
+[694A] {#pl.7.694a}
 CAPUT XV.
 Imperator. Is nempe qui vere, imo et ἐξόχως imperator erat; Diocletianus, uno verbo, sicut suo nomine in antecedenti capite nuncupatus est. Quod non monerem, nisi ibidem quoque praecessisset, duos imperatores domi suae pene vivos esse combustos: hoc est, nisi se quoque Maximianus Caesar imperatorem is verbis vocasset. Nec siquidem flexus est imperator, ut accommodaret assensum, dixit pariter hic scriptor de Diocletiano, capite 11, etsi, secundum eumdem capite 7, jam tunc temporis Diocletianus tres participes regni sui fecisset, atque unum ex illis imperatorem, Maximianum scilicet Herculium. Sed is tandem non fuit nisi Diocletiani secundarius. Confer Episcopum Meld. ad initium, cap. XIII Apoc.
 Jam non in domesticos tantum. Eusebius, lib. VIII, cap. 6, confirmat quod scribit Lactantius Diocletianum in domesticos saeviisse. [PAGIUS], ad an. 302, num. 8.
 
 
-[0694B] {#pl.7.0694b}
+[694B] {#pl.7.694b}
 Sed in omnes. Hoc est, in omnia genera personarum, seu hominum, ut optime interpretes.-- Filiam Valeriam conjugemque Priscam sacrificio pollui coegit. Erant ergo Christianae. Sic certe acta sancti Marcelli et Passio sanctae Suzannae, in quibus Diocletiani uxor Serena vocatur, filia vero Arthemia. Fuerunt forsan binomines. De quo viderint eruditi.[COLOMESIUS] .--Ex Lactantii verbis discimus tam uxorem Diocletiani Priscam, cujus etiam nomen ignorabamus, quam Valeriam ejus filiam et Galerii Maximiani conjugem christianas fuisse . . . Atque id quidem Eusebius, lib. VIII, cap. 1, indicarat, sed verbis obscurioribus, et ab ejus interpretibus plerumque non intellectis. Haec ejus verba: Τί δεῖ περὶ τῶν κατὰ τοὺς βασιλικοὺς λέγειν οἴκους, καὶ τῶν ἐπὶ πᾶσιν ἀρχόντῶν οἳ τοῖς οἰκείοις εἰς πρόσωπον ἐπὶ τῶ θεὶω παῤῥησιαζομένοις λόγω τε καὶ βίω, συνεχώρουν γαμεταῖς καὶ παισὶ καὶ οἰκέταις, μονονουχὶ καὶ ἐγκαυχάσθαι ἐπὶ τῆ παῤῥησὶα τὴς πίστεως ἐπιτρέποντες. [PAGIUS], ad an. 302, num. 7 et 8.
 
 
-[0694C] {#pl.7.0694c}
+[694C] {#pl.7.694c}
 Valeriam. Valeria, Diocletiani, ex uxore Prisca filia, Galerio Maximiano juncta fuit matrimonio anno 292, aetatis suae, ut minimum, duodecimo. Quamdiu supervixisse Galerio constat, ut observavit Baluzius, vir doctissimus, in notis ad librum Lactantii, de Mort. Persec., cap. 15 . . . Imo tam Valeria, quam Prisca, Maximiano Augusto, anno 313 extincto, superstites fuerunt, ut infra ex eodem Lactantio, cap. 50, demonstrabo. [PAGIUS], ad an. Chr. 294, num. 2 et 3.-- Priscam. Prisca Diocletiano nupsit antequam is fieret imperator: cum Valeria, sicut jam dictum, Galerio Maximiano juncta matrimonio sit anno 292, aetatis suae, ut minimum, duodecimo. Vixisse autem tum Priscam, matrem ejus, hinc certo colligitur, quod diu postea superstes fuit; et anno tantum 313 extincta est, post victoriam quam Licinius de Maximiano reportavit. Certum quoque Diocletianum toto principatus sui tempore aliam uxorem non habuisse quam Priscam, quidquid in contrarium ex nonnullis sanctorum actis posuerint Baronius, Henschenius et Papebrochius; qui nempe librum Lactantii de Mort. Pers. non viderant. [PAGIUS], ad an. Chr. 294, num. 3.--Filiam Valeriam conjugemque Priscam, etc. Illustrantur egregie quae de duabus hisce Augustis illustris Cuperus ad cap. 1 notavit, illis Lactantii, lib. V, cap. 13: « Quoniam peccare homines et inquinari possunt: averti autem non possunt a Deo; valet enim vi sua veritas. » Ubi et mox sequuntur quae huic loco quoque lucem afferunt: « Nam et in hoc quoque malitia illorum convincitur, qui evertisse se funditus religionem Dei opinantur, si homines inquinaverint: cum et Deo satisfacere liceat, et nullus sit tam malus Dei cultor, qui data facultate ad placandum Deum non revertatur, et quidem devotione majori. Peccati enim conscientia, et metus poenae religiosiorem facit; et semper multo firmior est fides quam reponit poenitentia. » Ita ut Valeria et Prisca in hunc numerum referendae videantur poenitentiam agentium, quandoquidem eas Diocletianus vi ad thus aris imponendum coegerat. Egregia vero sunt quae ibidem statim noster subjicit: « Si ergo, inquit, ipsi, cum deos sibi arbitrantur iratos, tamen donis et sacrificiis et odoribus placari eos credunt, quid est tandem quod Deum nostrum tam immitem, tam implacabilem putent, ut videatur is jam christianus esse non posse, qui diis eorum coactus invitusque libaverit? nisi forte contaminatos semel putant animum translaturos, ut sua sponte jam facere incipiant quod per tormenta fecerunt. » Vide infra de novo Maximiani instituto, cap. 37. [TOLLIUS].
 
 
-[0695A] {#pl.7.0695a}
+[695A] {#pl.7.695a}
 Adde Cuperum, in epistola quam proxime ante nostras notas reperies.
 Eunuchi necati. Inter quos erat Petrus, qui ἀπρὶξ ἐχόμενος τῆς προθέσεως, ἐν αὐταῖς ταῖς βασάνοις νικηφόρος ἀπέδωκε τὴν ψυχήν. Editiones Ox. et Cant. ex Eusebio, lib. VIII Hist. Eccl., cap. 6.
 Per quos palatium et ipse ante constabat. Locus obscurus.[ALLIX] . Imo, si quid judico, corruptus; et legendum forte, per quos palatium, et ipse ante, conflabat, eo sensu quo nostratibus dicere familiare est: Il ne respire que par lui; ad verbum, non respirat nisi per illum; de homine scilicet qui non per se, sed per alium vivere videtur, tanta est illius ad alterum applicatio, et, ut ita dicam, vivificatio prioris per posteriorem. Conflare certe, proprie loquendo, simul flare est. Glossarium vetus, Conflare, συμπνέειν. Et flare, pro animam eam, quae ducta est spiritu, respirare et efflare, dixerunt Latini. Plautus in Mostellaria: Heus tu, si verbum hoc cogitare voles, Simul flare sorbereque haud facile est. Palatium, si haec arrideant, fuerit pro Palatinis, seu hominibus ad Diocletiani palatium pertinentibus, positum; quomodo tot locis apud priscos oppidum pro oppidanis, domum pro domesticis, regnum pro regni incolis, et si quae similia sunt.-- Dont les conseils lui avaient été si utiles. [MAUCROIX]. Id est, quorum consilia fuerant ei adeo utilia.-- By whose directions the whole affairs of the palace had been conducted before this Edict. Anglica versio. Quasi dicas, quorum opera et moderamine ante illud edictum cuncta palatii negotia administrabantur.
 
 
-[0695C] {#pl.7.0695c}
+[695C] {#pl.7.695c}
 Comprehensi presbyteri ac ministri. Ejusmodi comprehensionis meminit noster superius, capite 3, ubi de Domino nostro Jesu Christo a Judaeis, ut in ipsum animadverterint, comprehenso: Congregavit, inquit, discipulos quos metus comprehensionis ejus in fugam verterat. Cicero, Philipp. 2: Cum comprehensio sontium, mea: animadversio, Senatus fuerit.-- On arrêtait les prêtres et les ministres de l' autel. [MAUCROIX]. Ad verbum: Comprehensi presbyteri ac ministri altaris. Sed altaris nulla mentio apud nostrum, et tam bene mensae supplere potuisset clarissimus canonicus, si quo fuisset opus supplemento. Chrysostomus, Homil. 3, in epist. ad Ephes.: Πῶς ἔμεινας, καὶ οὐ μετέχεις τῆς τραπέζης; Quomodo mansisti, neque tamen mensae fis particeps? Imo, interrogate eos, aiebat Basilius Magnus, ep. 73, de illis loquens qui se ante aliquot annos pro Orthodoxis gesserant, si jam orthodoxus est Basilides . . . quare cum Dardania redirent, altaria ipsius in agro Gangrenorum subverterint, mensasque suas substituerint. Ἐρωτήσατε οὖν αὐτοὺς, εἰ ὀρθόδοξος νῦν Βασιλείδης, ὁ κοινωνικὸς Ἐκδικίου, διὰ τί ἀπὸ Δαρδανίας ἐπανιόντες, τὰ θυσιαστήρια ἐκεινοῦ ἐν τῆ χώρα τῶν Γαγγρηνῶν κατέστρεφον, καὶ ἑαυτῶν τράπεζας ἐτιθεσαν. Ac si usus saeculo IV invaluisset, ut sacrae Haereticorum mensae, θυσιαστήρια seu altaria, Orthodoxorum vero simpliciter τράπεζαι et mensae vocarentur: quod nolim tamen a me affirmatum. Unice volo Maucroixium nullam habuisse causam cur nomen potius altaris quam mensae suppleret in nostro loco, quin nec cur alterutrum, cum ministri de quibus agitur, sine controversia diaconi sint, et diaconi a Patribus modo episcopatus et Ecclesiae ministri, modo ministri Dei, modo ministri Christi, et quandoque etiam simplicissimo nomine ministri appellati sint, ut mox patebit.-- Presbyteri ac ministri. Presbyteris and deacons. Versio anglica. Id est, presbyteri et diaconi.--Rectissime. Vide Cangium in Glossario, voce Minister, ubi inter caetera quae profert exempla, hoc insigne e Commodiani carmine inscripto, Ministris. Ministerium Christi Zacones, ( id est Diacones, seu quod magis latinum, Diaconi), exercete caste; Idcirco ministri facite praecepta magistri, etc.
 
 
-[0696A] {#pl.7.0696a}
+[696A] {#pl.7.696a}
 Et sine ulla probatione ad confessionem damnati. Et sans preuve ni confession. [MAUCROIX]. Id est, et sine ulla probatione aut confessione. Quae, uti liquet, emendatio non soli viro clarissimo, sed aliis quoque in animum venit.-- Ad confessionem. Lege aut confessione. Notum quid in jure sint confessi rei; et sine confessione damnari neminem solere. [TOLLIUS].--Emendo, aut confessione. [GALE].--Cum bona doctissimorum virorum venia, mendum mihi alibi cubat; et pro sine ulla probatione, legendum censeo sine ulla prolatione; hoc est, procrastinatione, seu ἀναβολῆ Plantus in Mil. Glor.: Facile est: trecentae possunt causae colligi, Non domi est, abiit ambulatum, dormit, ornatur, lavat, Prandet, potat, occupata' st, opera non est, non potest: Quantumvis prolationum, dum modo nunc prima via Inducamus . . . Ad quem locum merito Taubmannus: Quantumvis prolationum, procrastinationum, ἀναβολῶν. Nota etiam Ciceronis in epistolis ad Atticum rerum prolatio, pro negotiorum suspensione. Sed quid erit tandem sine ulla mora vel procrastinatione ad confessionem damnari? Facilis responsio. Presbyteri, verbi gratia, qui comprehendebantur, statim atque se presbyteros esse confessi erant, nulla interposita mora damnabantur. Hoc fuit damnari ad confessionem. Neque alio dicendi genere Christus apud Matthaeum XII, 41, narrat Ninivitas εἰς τὸ κήρυγμα Ἰωνᾶ μετανοῆσαι; hoc est: ad Jonae praedicationem poenituisse. Vel si tu nunc forte, quod olim cogitaveramus, et nobis jam minus arridet, mavis, Damnari ad confessionem est damnari ad martyrium, quia, ut optime monuit et variis auctoritatibus probavit Cangius: « Confessores etiam dicti olim, qui martyrio vitam pro Christo, quem palam confessi et contestati sunt, finierunt. » Quod adeo verum, ut inde, secundum caeremoniale episcop. lib. I, cap. 12: « locus qui in plerisque ecclesiis sub altari majore esse solet, ubi sanctorum martyrum corpora requiescunt, » non martyrium duntaxat, sed et confessio vocetur. Qui martyrium, inquit, seu confessio appellatur, etc.
 
 
-[0696C] {#pl.7.0696c}
+[696C] {#pl.7.696c}
 Cum omnibus suis. De simili phrasi diximus supra quid nobis videretur. Hic vero latius patet illius significatio quam antea. Ibi quippe non liberi, aut uxores, sed omnes ad summum domestici intelligendi erant: hic autem, ut e sequentibus colligendum, domestici, et alii usurper; qui quid sint, nisi uxores et liberi?
 
 
-[0696D] {#pl.7.0696d}
+[696D] {#pl.7.696d}
 Deducebantur. Melius, ducebantur, ut saepe alibi.[TOLLIUS] .--Favet in primis hic locus capitis 51: « Ductae igitur mulieres cum ingenti spectaculo et miseratione tanti casus ad supplicium. » Nam et ii, de quibus nunc noster loquitur, ad supplicium ducebantur, ut ex proximis liquet: « Omnis sexus et aetatis homines ad exustionem rapti. » Sed cum nihilominus apud idoneos auctores deducere in carcerem, deducere ad extremum casum, et ejusmodi alia occurrant, haud sollicitanda forte lectio ordinaria. Proprie utique, si veterem nostram de toto loco sententiam praeferendam duxeris, subaudiendum ἀπὸ τοῦ κοινοῦ ante alterutram scripturam, ad confessionem, id est, ad martyrium. Nec dissimili sensu Interpretes: On les faisait passer par les mains des bourreaux. [MAUCROIX]. were condemned and executed. Versio anglica. Sed nos quidem credimus hodie ipsummet deducebantur accipi recte posse pro deducebantur ad supplicium. Vide dicta ad haec verba, cap. 40. sub finem, ita mediae inter Cuneos, etc.
 
 
-[0697A] {#pl.7.0697a}
+[697A] {#pl.7.697a}
 Omnis sexus et aetatis homines, etc. Locus, quantum ad historiae seriem, intellectu difficillimus, ni quemadmodum, secundum eruditos, in isto commate Apocal. cap. XVIII, 13, καὶ κτήνη, καὶ πρόβατα, καὶ ἵππων, καὶ ῥαίδων, καὶ σωμάτων, καὶ ψυχὰς ἀνθρώπων; ἄνθρωποι, ad verbum homines, distinguntur a σώμασι, tamquam liberae conditionis homines a mancipiis: ita hic, per omnis sexus et aetatis homines, cunctas intelligamus personas conditionis liberae, quae ad familiam presbyterorum ac diaconorum quorum noster coepit mentionem facere, pertinebant, singulasque adeo a domesticis, de quibus idem paulo post, diversas: ut nunc nempe persecutionis historiam continuando, et quomodo presbyteri ac ministri ad martyrium cum omnibus suis ducti sint, accuratius explicando, inquiat, « presbyteros ac diaconos cum uxoribus suis, liberisque cujusvis sexus et aetatis, ad exustionem raptos esse et catervatim combustos » paulo post vero de eorumdem domesticis, illos, ligatis ad collum molaribus, fuisse mari mersos; deinceps autem de caetero Nicomediensium populo, persecutionem in eum atque violenter incubuisse; ac denique de provinciis, quae seni Maximiano parebant vel Constantio, saevitum quoque fuisse in illis, sive contra Christi servos, sive contra eorum conventicula, non minus quam Nicomediae, jubente altero, altero tantum connivente.
 
 
-[0697B] {#pl.7.0697b}
+[697B] {#pl.7.697b}
 Et gregatim, etc. Ita videtur legendum: At gregatim circumdato igni ambiebantur domestici, et alligatis, etc. Edit. Ox. et Cant.--Lege, sed gregatim; et distingue post ambiebantur. Simile quid noster habet lib. V, C. XI: Sicut unus in Phrygia, qui universum populum cum ipso pariter conventiculo concremavit. [TOLLIUS] .
 Et gregatim. Τὸ et ex set, pro sed, ortum credo, estque, meo animo, totus hic locus ita constituendus: « Nec singuli, quoniam tanta erat multitudo, sed gregatim circumdato igni ambiebantur; domestici (alligatis ad collum molaribus) mari mergebantur. » [GALE] .
 
 
-[0697C] {#pl.7.0697c}
+[697C] {#pl.7.697c}
 Domestici. Their servants. Versio anglica. Ad verbum, Eorum servi aut famuli: quod quae jam ponebamus in eo valide firmat, quod neque vir doctissimus cogitandum esse hoc loco de imperatoris domesticis putaverit. Videtur enim caeteroqui non presbyterorum et diaconorum, sed aliorum hominum domesticos intellexisse. Some presbyters and deacons were seised on . . . Persons of all ages and of both sexes were burnt . . . and their servants were cast into the sea.
 Alligatis ad collum molaribus, mari mergebantur. Supplicio itaque, quod Palaestinis peculiare non fuit, uti falso posuit Hieronymus ad Matt. XVIII, 6, itemque post illum Casaubonus, saltem quod ad καταποντισμοῦ modum: sed quod recte vir doctissimus ostendit e Polybio, non fuisse inter gravissima putatum a Graecis. Hieronymi verba sunt. « Quod autem dixit: Expedit ei ut suspendatur mola asinaria in collo ejus, secundum ritum provinciae loquitur, quo majorum criminum ista apud veteres Judaeos poena fuerit, ut in profundum, ligato saxo, demergerentur. » Locus vero Casauboni est: « Matt. XVIII, 6. Καὶ καταποντισθῆ ἐν τῶ πελάγει. Quod notat D. Hieronymus, peculiare Palaestinis supplicium hic intelligi τὸν καταποντισμὸν, non ita accipiendum est, quasi aliae gentes eo supplicio non uterentur, sed ad καταποντισμοῦ modum potius referendum, qui hic indicatur; nam fuisse usos Graecos hoc supplicii genere erga sceleratissimos homines, apparet satis ex Historiis. Diodorus Siculus, l. XVI: Ὁ δὲ Φίλιππος τὸν μὲν Ὀνόμαρχον ἐκρήμασε, τοὺς δέ ἄλλους ὡς ἰεροσύλους κατεπότισε. Ratio vero et motus fuit alius, quam apud Palaestinos. Non enim saxum collo alligabant Graeci, sed sontem in plumbeum vas conjiciebant: quod ex Athenaei hoc loco didicimus, libr. XIV: Πάτροκλος οὖν ὁ τοῦ Πτολεμαίου στρατηγὸς ἐν Καύνω τῆ νήσω λαβὼν αὐτὸν, καὶ εἰς μολιβδίνην κεραμίδα ἐμβαλὼν, καὶ ἀναγαγὼν εἰς τὸ πέλαγος κατεπόντισε. Non fuisse porro habitum hoc supplicium inter gravissima, docet Polybius, lib. II. Ἀλλ ὅμως τοιοῦτος ὣν οὐδενὸς ἔτυχε δεινοῦ, πλὴν τοῦ καταποντισθῆναι διὰ τῶν ὲν ταῖς Κεγχρέαις πεπραγμένων. » Etiam Graeci igitur, quod non putabat Hieronymus, et saxo ad collum alligato, contra quam credidit Casaubonus, sontes suos quandoque mari mergebant.
 
 
-[0698A] {#pl.7.0698a}
+[698A] {#pl.7.698a}
 In caeterum populum. In all other places. Versio anglica. Hoc est, in omnibus aliis locis. --Malo de caetero Nicomediae populo, qui Christum quidem coleret, accipere.
 Pleni carceres erant. Iis nempe quos ad sacrificia coegerant; id est, quos viderant magnopere renuisse, et inde Christianae fidei addictissimos esse cognoverant.
 Les prisons étoient pleines de misérables. [MAUCROIX]. Ad verbum, Pleni carceres erant miseris.
 Ne cui temere, etc. Hoc est, ne cui non perspecto et cognito jus diceretur. Et videnda hic acta Crisp. apud Mabillon. Annal. vol. III, p. 423. [GALE].--Edicto, cujus noster capite 13 mentionem fecit, cautum inter alia fuerat, ut Christiani non de injuria, non de adulterio, non de rebus ablatis agere possent. Hinc illud, quod jam prae manibus habemus, ortum arbitror, et ne cui temere jus diceretur, id est, et ne cujus forte Christiani causam Judices imprudenter audirent ac dijudicarent. Assentitur planissime Maucroixius: De peur que sans y penser on ne leur rendit justice; quin et obscurius versio anglica: And that noman migth have the benefit of the Law that was not a Heathen.
 
 
-[0698B] {#pl.7.0698b}
+[698B] {#pl.7.698b}
 In secretariis. In curiis judicialibus. Ed. ox. et Cant.-- In the very Courts if Justice. Tralatio anglica, eodem sensu.-- Dans les Greffes. [MAUCROIX].--Male. Secretaria enim fuerunt proprie loca, in quibus judices de causis civilibus, vel criminalibus cognoscebant, sedebantque: cum ibidem ex altercantibus alii sederent, alii starent, pro personarum dignitate, aut vilitate. Codex, lib. III, tit. 24, l. 3: « Sedendi quoque in aliqua secretarii parte, quae Judicibus inferior, altercantibus vero superior esse videatur, habituro licentiam; et § ult. Sedendi, cum celebratur cognitio (querimoniae criminalis) in secretariis judicantium jus consequantur.
 
 
-[0698C] {#pl.7.0698c}
+[698C] {#pl.7.698c}
 Ut litigatores prius sacrificarent, atque ita, etc. Poscunt omnino cum adverbium ordinis prius, tum liquidi sensus ratio, ut hic τὸ ita non pro ea ratione, hoc modo, vel similibus, sicuti vulgo solet, sumatur, sed pro deinde, Graece εἶτα, vel ἔπειτα. Quid esset enim, ut litigatores prius sacrificarent, atque suas causas, ita sacrificando, dicerent? Poterantne, inquam, causas suas sacrificando dicere? Et quorsum etiam τὸ prius, quod, ut jam dictum, adverbium ordinis est, inseruisse in hanc phrasin, positae arae, ut litigatores prius sacrificarent, si vel inter sacrificandum dicendae causae fuerunt, ac non potius postea? Positae igitur manifesto, ut prius, id est, ante omnia, litigantes falsis numinibus thus, aut aliud quidpiam sacrificarent, ac deinde causas suas, peractis jam sacrificiis, orarent. Neque aliter in fine capitis 47. « Ita vestem resumpsit, pro deinde vestem, scilicet purpuream, resumere ausus est: disertius vero capite 49. Sed prius cibo se infersit, ac vino ingurgitavit, ut solent hi, qui hoc ultimo se facere arbitrantur. Et sic hausit venenum; hoc est, et postea, vel deinde venenum hausit. » Accedat, confirmationis ergo, Act. locus XXVIII, 14, qui et ipse ex istis illustrandus: ἤλθομεν εἰς Ποτιόλους, οὗ ἑυρόντες ἀδελφοὺς, παρεκληθήμην ἐπ αὐτοῖς ἐπιμεῖναι ἡμέρας ἐπτὰ, καὶ οὔτως εἰς τὴν Ρώμην ἢλθομεν. Id est, Venimus Puteolos, ubi repertis fratribus, rogati sumus, ut maneremus apud eos diebus septem. Et deinde venimus Romam; non ut vulgata: Et sic Romam venimus; nisi τῶ sic vis quoque τοῦ deinde tribuatur. Accedat rursum hoc comma prioris Epist. ad Cor. XI, 28:δοκιμαζήτω δὴ ἄνθρωπος ἑαυτὸν, καὶ οὔτως ἐκ τοῦ ἄρτου ἐσθιέτω. Ubi pariter nova ratione vertendum: Exploret autem quisquis se, et deinde de pane illo edat. Accedat denique, ne plura nunc adducam, istud quoque primae ad Thess. IV, 17: Ἔπειτα ἡμεῖς οἱ ζῶντες, οἱ περιλειπόμενοι, ἅμα σὺν αὐτοῖς ἁρπαγησόμεθα ἐν νεφέλαις εἰς ἀπάντησιν τοῦ κυρίου εἰς ἄερα, καὶ οὔτως πάντοτε σὺν κυρίω ἐσόμεθα.. Hoc est, si recte interpretari voluerimus: « Deinde nos vivi, qui reliqui erimus, rapiemur simul cum eis in nubes, in occursum Domini in aera; et postea semper cum Domino erimus: » quae et vis versionis Aethiopicae.
 
 
-[0699A] {#pl.7.0699a}
+[699A] {#pl.7.699a}
 Et jam litterae ad Maximianum atque Constantium commeaverant, ut eadem facerent. Verum itaque est, edictum prius in civitate regia, quam in aliis imperii urbibus, imo prius in Oriente, quam in Occidente propositum fuisse. [PAGIUS], ad ann. Christi 502, num. 7.--Ad Maximianum. Mirum, ni noster, qui mox hunc ipsum Maximianum, distinctionis causa, senem Maximianum nuncupabit; eumdem hic, loco multo convenientiore, similis discriminis gratia, senem quoque cognominaverit, vel potius Herculium, aut Augustum. Non intelligitur certe alius quisquam Maximianus, nisi qui istis nominibus notus est.-- Ad Maximianum. To the other Emperour. Versio Anglica. Id est, ad alterum imperatorem.
 
 
-[0699B] {#pl.7.0699b}
+[699B] {#pl.7.699b}
 Expectata non erat. Hoc est, non expectabatur, uti jam dictum supra ad similem locum.
 Ne dissentire a majorum praeceptis, etc. Breviter dictum, pro ne videretur dissentire a praeceptis majorum, hoc est, ab iis quae Diocletianus imperator, et Maximianus pariter Augustus (uterque Constantio, qui mere per ea tempora Caesar erat, majores) praecipiebant fieri in provinciis sibi subjectis. Nam ut ea potius, quae iidem imperatores, vel Diocletianus imperator, et Maximianus Caesar, Constantio Caesari praeceperint, intelligamus, a rectae rationis dictamine alienum est. Primo, quia nuspiam legitur Maximianus Augustus Constantio mandasse per litteras, ut eadem secum faceret. Secundo autem, quia tantum aberat ut tunc temporis Maximianus Caesar Constantio Caesare major esset in imperio Romano, ut contra eo ipso, quod erant ambo Caesares, essent aequales. Interpretes difficultatem declinarunt. « Pour Constance, de peur qu' on ne crût qu' il n' approuvât la résolution des empereurs. [MAUCROIX]. » -- But Constance, that he might not seem to dissent from those that wero in rank abovehim. Versio anglica.
 
 
-[0699C] {#pl.7.0699c}
+[699C] {#pl.7.699c}
 Conventicula. Conventiculi et Conventiculorum vocabula, quae nunc dierum odiosissima sunt, et proprie olim de haereticis dicta esse, posuit incaute clarissimus Cangius, interdum etiam loca coetuum civilium, aut ecclesiasticorum melioris notae, uti hic, vel coetus ipsos sonarunt. De civilibus, Cicero pro Domo sua: « Quoniam plebi quoque urbanae majores nostri conventicula, et quasi consilia quaedam esse voluerunt. Idem pro Sextio: Qui primi virtute, et consilio praestanti extiterunt, ii, perspecto genere humanae docilitatis atque ingenii, dissipatos unum in locum congregarunt . . . tum res communem utilitatem continentes, quas publicas appellamus, tum conventicula hominum, quae postea civitates nominatae sunt, tum domicilia conjuncta, quas urbes dicimus, invento, et divino, et humano jure, moenibus sepserunt. » De Ecclesiasticis vero, ne plures laudem, Lactantius, lib. V Institut., cap. 11: « Aliqui ad (justos) occidendum praecipites extiterunt, sicut unus in Phrygia, qui universum populum cum ipso pariter conventiculo concremavit. » Merito itaque hic loci Maucroixii versio: quelques églises, aliquot ecclesias; anglica autem: the houses where the Christians held their Assemblies; domus, in quibus Christiani suos coetus celebrarunt.
 
 
-[0699D] {#pl.7.0699d}
+[699D] {#pl.7.699d}
 Dirui passus est. A populo nimirum, vel a praefectis. Unde Lactantius, cap. 24, de Constantino jam Augusto loquens: « Suscepto imperio, Constantinus Augustus nihil egit prius quam Christianos cultui ac Deo suo reddere. Haec fuit prima ejus sanctio sanctae Religionis restituta. » Nam, ut recte observat Dodwellus in Dissertatione XI Cyprianica, quae est de Paucitate martyrum, num. 75, nihil habuit agendum Constantinus, si nihil fuisset a patro ejus Constantio in Christianorum causa innovatum. Quare verum est quod scribit Lactantius: « Constantius, ne dissentire a majorum praeceptis videretur, conventicula; id est, parietes qui restitui poterant, dirui passus est. [PAGIUS], ad annum Christi 302, num. 7 et 8.
 
 
-[0700A] {#pl.7.0700a}
+[700A] {#pl.7.700a}
 Verum autem Dei templum, quod est in hominibus, incolume servavit. Non accensendus ergo saevissimis primaevae Ecclesiae persecutoribus sicut haud pridem a clarissimo episcopo Meldensi Bossueto saepius factum, cum per septem κεφαλὰς cap. XIII Apocal. et septem βασιλεῖς cap. XVII, hanc imperatorum Romanorum pleiadem, uti persecutorum, hac aut illa de causa notabilium, intelligendam esse scriberet, Diocletianum, Maximianum Herculium, Constantium Chlorum, Galerium Maximianum, Maxentium, filium primi Maximiani, et Licinium. Sed audiat, se a magno suarum partium Critico et Historico simul, sub Baronii nomine, confutari.
 
 
-[0700B] {#pl.7.0700b}
+[700B] {#pl.7.700b}
 Existimavit Baronius, durante persecutione, Gallias martyrum sanguine exundasse. Certum tamen videtur, eam in illis, ubi Constantius imperabat, locum non habuisse, id enim diserte affirmat Lactantius de Mortibus Persecutorum, cap. 15, etc. [PAGIUS], ad annum Christi 303, num. 7.--Adde eumdem ibid. num. 8, in quo reclamantes in contrarium historias conciliat.
 
 ### CAPUT XVI.
@@ -1540,136 +1539,136 @@ CAPUT XVI.
 Universa terra. Id est, omnes imperii provinciae, ut recte Maucroixius. Non enim saeculo IV totus orbis, quantus quantus est, ab Oriente usque ad Occasum, a Meridie usque ad Septentrionem, Augustis et Caesaribus erat subjectus: sed magna pars tantum. Quare si vel maxime, quae jam excipientur Galliae, in censum venirent, nil quidquam, praeter universum imperium Romanum, intelligendum foret. Alias hujus generisὑπερβολὰς suis locis superius tetigimus.
 
 
-[0700C] {#pl.7.0700c}
+[700C] {#pl.7.700c}
 Praeter Gallias. Quam tunc felices, Deus bone! et quantis dignas gratulationibus de ista, si non simplici et plenissima exceptione, saltem qualem noster habebat ob oculos! Nam Constantius, ut paulo ante narratum, « conventicula, id est, parietes, qui restitui poterant, dirui passus est: verum autem Dei templum, quod est in hominibus, incolume servavit. » Quare, ut haec sunt, expertae quidem Galliae persecutionem, quod ad templa attinet, furentibus nimirum populis, nec obstante Constantio; nullam vero, quod ad sanguinem, quia renitebatur idem Constantius.
 Sed Eusebius in fine libri de Martyribus Palaestinae, inquiunt docti, affirmat, « Italiam totam et Siciliam, quin Galliam quoque, duobus primis persecutionis annis integris πόλεμον ὑπομεῖναι,, bellum (supple persecutorum) sustinuisse. » Fateor. Verum facile potuit Eusebius nullum aliud bellum intelligere, quod ad Galliam spectat, quam quod in ea per biennium sine ullo Constantii mandato, et praecipiti populorum licentia gestum fuerit in solos sacrarum aedium parietes, non in homines. Primo, quia etiam impetus contra basilicas et inanima templa facti, si ad hujus, aut aliorum loquendi rationem respexerimus, bella sunt. Actus martyrum Saturnini, Felicis et aliorum: « Placet igitur . . . causam ipsius belli tractare . . . Temporibus namque Diocletiani et Maximiani, bellum diabolus Christianis indixit isto modo, ut sacrosancta Domini testamenta Scripturasque divinas ad exurendum peteret, basilicas dominicas subverteret, et ritus sacros, coetusque sanctissimos celebrari Domino prohiberet. » Et noster supra, capite 12, primum Diocletianeae persecutionis impetum, qui mere in templum Nicomediae factus, referens, « Qui dies, ait, cum illuxisset, repente . . . Praefectus cum ducibus, et tribunis, et rationalibus venit, et revulsis foribus . . . Scripturae repertae incenduntur, datur omnibus praeda . . . . . Veniebant igitur praetoriani acie structa, » etc. Deinde autem, quoniam in libello Precum, quem ante nos clarissimus Baluzius ex Optato citavit, asserunt pleno ore Donatistae: « Constantium nullam inter caeteros imperatores persecutionem exercuisse, et ab hoc facinore immunem fuisse Galliam. » Tertio denique, quia apud Eusebium, quem sibi ipsi constare necesse est, laudatur totidem verbis Constantius, ut princeps, « qui concitati adversus Christianos belli particeps nusquam fuerit; qui veri Dei cultores sub suo imperio viventes immunes ab omni noxa et calumnia servarit; postremo, qui nec ecclesiarum aedes subverterit: nec quidquam adversus fideles molitus sit; » τοῦτε καθ ἡμῶν πολέμου μηδαμῶς ἐπικοινωνήσας, ἀλλά καὶ τοὺς ὑπ αὐτὸν θεοσεβεῖς ἀβλαβεῖς, καὶ ἀνεπηρεάστους φυλάξας, καὶ μήτε τῶν ἐκκλησίων τοὺς οἱκοὺς καθήλων μήθ ἔτερόν τι καθ ἡμῶν καινουργήσας· passus itaque tantum, ut hic merito ad nostri verba redeam, templa dirui, nihil ipse circa eadem vel Christianos aggressus.
 
 
-[0701B] {#pl.7.0701b}
+[701B] {#pl.7.701b}
 Scio, quam multae historiae Gallicarum urbium provinciarumque a Baluzio memoratae alio prorsus abeant. Sed illas, credo, pauci eruditi dignas judicabunt, quae prae hoc Auctore et Eusebio, qui tam commode secum et cum nostro in concordiam adduci potest, audiantur. Adi nunc, si libet, Dodwellum, dissertatione Cypr. XI, num. 75 et 77, et Pagium ad Annum Christi 303, num. 7 et 8.-- Et praeter Gallias ab Oriente, etc. Melior distinctio editionis Aboensis, et, praeter Gallias ab Oriente . . . vel ista Galei, et (praeter Gallias) ab . . .
 Tres acerbissimae bestiae. Persecutorum, quos noster intelligit, nomina extant supra apud Baluzium. En hic vero, quibus de causis veteres Christiani licitum sibi crediderint, ejusmodi maledictis invehi in suos cujuscumque gradus persecutores. Lactantius lib. V Institut. seu de Justitia, cap. 11: « Iis igitur hominibus, qui deorum suorum moribus congruunt, quia gravis est et acerba justitia, eamdem impietatem suam, qua in caeteris rebus utuntur, adversus justos violenter exercent. Nec immerito a prophetis bestiae nominantur. Praeclare itaque M. Tullius: Etenim si nemo est, inquit, quin emori malit quam converti in aliquam figuram bestiae, quamvis hominis mentem sit habiturus; quanto est miserius in hominis figura animo esse efferato? Mihi quidem tanto videtur, quanto praestabilior est animus corpore. Aspernantur itaque corpora belluarum, quibus sunt ipsi saeviores; sibique adeo placent, quod homines nati sunt, quorum nihil nisi lineamenta et summam figuram gerunt. Nam quis Caucasus, quae India, quae Hyrcania tam immanes, tam sanguinarias unquam bestias aluit? Quoniam ferarum omnium rabies usque ad ventris satietatem furit, fameque sedata, protinus conquiescit, illa est vera bestia, cujus una jussione Funditur ater ubique cruor, crudelis ubique Luctus, ubique pavor et plurima mortis imago. Nemo hujus tantae belluae immanitatem potest pro merito describere, quae uno loco recubans, tamen per totum orbem dentibus ferreis saevit, et non tantum artus hominum dissipat, sed et ossa ipsa comminuit, et in cineres furit, ne quis extet sepulturae locus; quasi vero id affectent, qui Deum confitentur, ut ad eorum sepulchra veniatur, ac non ut ipsi ad Deum perveniant. Quaenam illa feritas, quae rabies, quae insania est, lucem vivis, terram mortuis denegasse? Dico igitur, nihil esse miserius iis hominibus, quos ministros furoris alieni, quos satellites impiae jussionis necessitas aut invenit, aut fecit. Non enim honor ille, aut provectio dignitatis fuit: sed hominis damnatio ad carnificinam, Dei vero ad poenam sempiternam. » Dicant nunc, qui nostrates de illa pia scilicet Bimachorum expeditione scriptitantes ad primorum Christianorum patientiam ac moderationem revocant, eccui nostrum tale quid uspiam exciderit.
 
 
-[0701D] {#pl.7.0701d}
+[701D] {#pl.7.701d}
 Non mihi, etc. Rescribe confidenter cum Galeo et tribus editionibus: Non mihi si linguae centum sint, oraque centum. Versus enim Virgilianus est e lib. VI Aeneidos, ut annotatum a Baluzio ad marginem, sed is quidem mutilus librarii oscitantia, vel fortassis etiam ignorantia, qui nesciret, debere hic esse versum. Habes certe in isto exemplo causam manifestissimam, cur non ad solas corruptas voces quae in hoc auctore inveniri possunt, attendere illos oporteat, qui ipsum lectitant, sed et ad omissas.
 
 
-[0702A] {#pl.7.0702a}
+[702A] {#pl.7.702a}
 Omnia poenarum percurrere nomina possem, quae judices intulerunt. Scribe quas. Neque enim poenae nomen alicui inferre potest esse Latini commatis, quanquam vir doctissimus supra laudatus juxta habeat poenarum nomina et poenas. Sparkius in editione Oxon. an. 1684, et ex illa Cantabrigiensis.
 In Flaccinum praefectum. Bithyniae. Ed. Ox. et Cant.
 Non pusillum homicidam. Μείωσις est, quam optime sensit Maucroixius, et talis illa capitis 15, homo non adeo clemens, de Maximiano Herculio, quem Eutropius propalam ferum fuisse, et ad omnem asperitatem saevitiamque proclivum, disertissime tradidit. Similis illa quoque Matthaei, secundum Vulgatum interpretem: Et Bethlehem, terra Juda, nequaquam minima es in principibus Juda.
 
 
-[0702B] {#pl.7.0702b}
+[702B] {#pl.7.702b}
 Deinde in Hieroclem, etc. Hinc apprime illustratur Lactantius Institut. lib. V, cap. 2, ubi Hieroclis, tacite licet, mentionem fieri vidit lynceus praesul Joannes Pearson, ὁ μακαρίτης,, Prolegomenis doctissimis in Hieroclem. [COLOMESIUS].--Imoviderat ante Pearsonium Baronius, ut ex Baluzio, discere est. Is Hierocles, Judex Ethnicus, dum Dei templum (Nicomediae) everteretur, adversus Christianos scripsit, et Bithyniae praesidatum gessit, antequam praefecturam Aegypti, qua eum ornatum fuisse docet Valesius in annotationibus ad Eusebium, in libro de Martyribus Palaestinae, cap. 5: [PAGIUS], ad annum Christi 302, num. 9, 10, et 8, sub finem.
 
 
-[0702C] {#pl.7.0702c}
+[702C] {#pl.7.702c}
 Auctor et consil. ad faciendam persecutionem. Persecutionem facere, phrasis fuit illorum temporum, ut constare potest ex Actorum loco, VIII, 1: Facta est autem in illa die magna persecutio in Ecclesia; atque iterum e Lactantii verbis a Baluzio allatis ad hunc locum.
 Novies enim tormentis cruciatibusque variis subjectus. Quomodo novies tantum sub toto trium dictorum praesidum magistratu, qui sibi invicem successerunt?--Praesides Romani illos praesertim supplicii dies constituebant, quibus frequentissimi totius provinciae conventus pro more essent expectandi. Hoc erant in numero dies, quibus ludi et munera essent Circensia edenda . . . Si qui igitur ad bestia, vel ad munus gladiatorum in se invicem damnati essent, illis ipsis ludis omnino proferebant. Nec alio ipsos, quam ludorum ipsorum diebus, pati potuisse, ex epistola Smyrnaeorum de martyrio Polycarpi colligimus. Petebant Asiarcham Philippum Smyrnaei, ut Polycarpo leonem immitteret. Respondit Philippus, μὴ εἶναι ἐξὸν αὐτῶ, ἐπειδὴ ἐπληρώκει τὰ κονηγέσια . . . Atque ut non admodum frequentes redire poterant publicorum ludorum vices, ita nec frequentes redibant vices suppliciorum publicorum. Toto biennio, quo retentum in custodia tradit Eusebius Agapium, a secundo nimirum anno persecutionis ad quartum, ter duntaxat e carcere eductus, et cum maleficis solemni pompa traductus in stadio. Et toto sexennio Donatus, et tribus praesidibus sibi invicem succedentibus, Flaccino, Hierocle, et Priscilliano, novies tamen, nec saepius tormentis cruciatibusque variis subjectus est. [DODWELLUS], in diss. Cypr. XI, num. 89.
 
 
-[0702D] {#pl.7.0702d}
+[702D] {#pl.7.702d}
 Zabulum. Diabolum. Sic Zacones usurpari legimus, pro Diacones: quin et Zeta, si quid memini, apud Plinium juniorem occurrit, pro Dieta. Edit. Oxon. et Cant.
 Saeculum cum suis terr. triumphasti. Vulgata, triumphans illos principatus in semetipso. Aurelius Victor, Achaeos bis praelio fudit: triumphandos Mummio tradidit. Denique Tertullianus, licet quidem compositum verbum adhibens: « Illos (daemones) nunquam magis detriumphamus, quam cum pro fidei obstinatione damnamur. »
 
 
-[0703A] {#pl.7.0703a}
+[703A] {#pl.7.703a}
 Triumphatores currui tuo subjugantem. Hoc suspectum erat Nicolao Heinsio τῶ νῦν ἐν ἀγίοις, non modo quia currui subjugare equum apud latinos scriptores inveniatur, quamvis ratio latinae linguae non repugnet: sed et quia subjugare statim sequitur: « Victi enim tua virtute et subjugati sunt. » Malebat itaque vir ingeniosissimus, triumphatores currui tuo subjungentem. Jungere enim et subjungere currui, vel ad currum jumenta, Latinis dici quis ignorat? Virg. Eclog. V: Daphnis et Armenias curru subjungere tigres. Instituit. [GRAEVIUS] .
 
 
-[0703B] {#pl.7.0703b}
+[703B] {#pl.7.703b}
 Cum dominatores dominantur. Lego, cum dominatores domitantur. [GALE].--Interpretes in eumdem sensum, et propter similem proinde correctionem: C' est un triomphe véritable que de vaincre les vainqueurs des nations. [MAUCROIX].-- This is true Victory. when those that have conquered the World, subduer. rever. episcopus Sarisb.
 Nefanda jussione. Jussionis VOX, secundum Cangium, praeceptionem notat, sed maxime principis: quod verissimum, sicut exempla, quae vir doctissimus attulit, stabiliunt, et nos istis confirmamus. Proconsul Anulinus ad Saturninum: « Tu contra jussionem imperatorum, et Caesarum fecisti; » et Lactantius lib. V Institut., cap. 11: « Illa est vera bestia, cujus una jussione: » Gunditur ater ubique cruor. Graeci Patres in simili re, simili nomine κελεύσεως usi sunt Eusebius lib. VII Hist. Eccl., cap. 11: ἐκ τῆς κελεύσεως τῶν Σεβαστῶν ἡμῶν.. Et ut hic porro noster imperiale praeceptum, de quo loquitur suo nomine, nefandam jussionem appellavit: ita alibi veteres Christiani, ne recentiores bonorum exempla non habere putentur, scapham, scapham in ejusmodi negotio vocarunt. Actus martyrum Saturnini et aliorum sacrilegam jussionem perhorruit (exercitus Domini Dei). Lactantius autem, loco proxime laudato, Satellites impiae jussionis.
 
 
-[0703C] {#pl.7.0703c}
+[703C] {#pl.7.703c}
 Fide stabili. Id est, firma, seu qua olim, verbi gratia, confessores et martyres in fide stabiles erant. Cyprianus in epistola de Mappalico: « Istum nunc beatissimum martyrem et alios participes ejusdem congressionis et comites, in fide stabiles, etc. » qui et paulo post ejusmodi fideles unica, sed notabili voce, stantes nuncupavit. « Opto pariter, et exhortor . . . ut lachrymas matris Ecclesiae, quae plangit ruinas et funera plurimorum, vos vestra (malim vestri) laetitia tergeatis; et caeterorum quoque Stantium firmitatem vestri exempli provocatione solidetis; » et rursus in epistola VIII « qui sint positi . . . inter numerosam languentium stragem, et exiguam stantium paucitatem: » orta primum, credo, locutione ex illa « plurimorum, qui ruerant strative fuerant, » idea, quibus eleganter stantes opponendos putavit; tum ex verbis prioris epistolae ad Cor. XVI, 13: στήκετε ἐν τῆ πίστει;; State in fide: postremo, ex eo quod in multis locis τὸ Latinorum stare et Graecorum στήκειν vim resitendi impugnantibus denotant. Mulciber in Trojam, pro Troja stabat Apollo. Paulus in epistola ad Gal. V, 1: Τῆ ἐλευθερία οὖν ἦ Χρισὸς ἡμᾶς ἢλευθέρωσε στήκετε; State igitur pro libertate, qua Christus nos liberavit. Ita enim hoc comma vertendum credimus, potius quam ut vulgo, State igitur in libertate, et quae postea.
 
 
-[0703D] {#pl.7.0703d}
+[703D] {#pl.7.703d}
 Hoc est militem. Malim hoc esse militem, supple est. [TOLLIUS].--Ita quoque legendum conjeceram; vel saltem, hoc et militem Christi. Vulgata certe scriptura prae utraque lectione parum elegans videtur, et vix digna polito isto opere. Potuit tamen et antiquitus fuisse exaratum, Hoc est esse discipulum Dei, hoc est esse militem Christi.
 
 
-[0704A] {#pl.7.0704a}
+[704A] {#pl.7.704a}
 Nullus laqueus inducat. Potius videtur, induat. [TOLLIUS].--Praetulerim ego, nullus equuleus inducat; hoc est, persuadeat, aut aliquid tale. Sequitur quippe, nullus dolor vincat, nullus cruciatus affligat; quibuscum equulei notio optime cohaeret, non illa pariter laquei. Cicero pro Roscio: « Pretio, gratia, spe, promissis induxit aliquem. » Id est, persuasit, pellexit; et in Philip. 2: « Nihil queror de Dolabella, qui tum est impulsus, elusus, inductus; » hoc est, persuasus. Nobis autem eo magis haec emendatio arridet, quod eam etiam doctissimo Galeo in mentem venisse aliquis sit suspicandi locus.
 Non est ausus ulterius congredi tecum. Christianorum monstrosa fortitudo fregit plerumque ferociam persecutorum, ne ultra saevire auderent . . . Atque ut victoria supra modum efferebantur, ita vicissim spe victoriae dejecti, oppugnatione omni abstinebant. Ita de Donato suo Lactantius: « Denique post illas novem gloriosissimas pugnas, quibus a te Zabulus victus est, non est ausus ulterius congredi tecum, quem tot praehis expertus est non posse superari, » etc. [DODWELLUS], in diss. Cypr. XI, num. 92.
 
 
-[0704B] {#pl.7.0704b}
+[704B] {#pl.7.704b}
 Congredi tecum. Sic supra, pag. praec. in primis Cypriani verbis, « Istum nunc beatissimum martyrem et alios participes ejusdem congressionis. » Et alio loco: « Ipse (Dominus) luctatur in nobis, ipse congreditur, ipse in certamine agonis nostri, » etc.
 Victrix corona. The crown of victory. Versio Anglica. Ad verbum, corona victoriae, sensu planissime expresso: eodem actus martyrum Saturnini presbyteri, Felicis, et aliorum victricem palmam in passione gestantes; et Cicero in epistolis ad Atticum, « quo die Cassii litterae victrices in senatu recitatae sunt: » Ambrosius denique epistola 29: « Et huic vexilla committes victricia, huic labarum. » --Sed ne hinc citius quam par est abeamus, quamnam coronam voluit noster Caecilius Donato suo paratam fuisse, postquam tot praeliis congressus esset cum diabolo? Utrum purpuream, an candidam? Clarissimus enim Beckius de sanctorum martyrum et confessorum memoriis in genere disserens, posuit: « His strenuis Christi militibus atque athletis coronam paratam esse, martyri quidem de rosis purpuream, confessori vero de liliis candidam, juxta Cyprianum, epistola VIII, et commentatorem ejus Rigaltium in notis. » Verum, ignoscat mihi quod jam dicam vir doctissimus, non videtur Cypriani epistolam, quam laudat, legisse unquam, vel saltem attendisse. In ea quippe Cyprianus candidam, de qua loquitur, coronam adeo non propriam fecit confessoribus, adeo non solis confessoribus proposnit tanquam accipiendam specialiter de confessione, ut eam primum omnium proposuerit accipiendam de opere; deinde, singulis fratribus, seu Ecclesiae membris; postremo, tamquam illam, « unde jam tum temporis Ecclesia fuerit candida, cum necdum per Decii persecutionem confessores haberet aut martyres, sed solum fratres bonis operibus insignes, » Cyprianicus, de quo agitur, locus illustrior est quin et hic nimis necessarius, quam ut, licet paulo longior, non producatur. Sic habet: « Si vos acies vocaverit, si certaminis vestri dies venerit, militate fortiter, dimicate constanter, scientes vos sub oculis praesentis Domini dimicare, confessione nominis ejus ad ipsius gloriam pervenire: qui non sic est, ut servos suos tantum spectet; sed et ipse luctatur in nobis, ipse congreditur, ipse in certamine agonis nostri et coronat pariter, et coronatur. Quod si ante diem certaminis vestri de indulgentia Domini pax supervenerit, vobis tamen manet (malim maneat ) voluntas integra, et conscientia gloriosa. Nec contristetur aliquis ex vobis, quasi illis minor, qui ante vos tormenta perpessi, victo et calcato saeculo, ad Dominum glorioso itinere venerunt: Dominus scrutator est renis et cordis; arcana perspicit, et intuetur occulta. Ad coronam Dei promerendam sufficit ipsius testimonium solum, qui judicaturus est. Ergo utraque res, fratres charissimi, sublimis est pariter et illustris. Illa securior, ad Dominum victoriae consummatione properare; haec laetior, accepto post gloriam commeatu, in Ecclesia laude florere. O beatam Ecclesiam nostram, quam sic honor divinae dignationis illuminat, quam temporibus nostris gloriosus martyrum sanguis illustrat! Erat ante in operibus fratrum candida; nunc facta est in martyrum cruore purpurea. Floribus ejus nec lilia, nec rosae desunt. Certent nunc singuli ad utriusque honoris amplissimam dignitatem. Ut accipiant coronas vel de opere candidas, vel de passione purpureas. In coelestibus castris et pax, et acies habent flores suos, quibus miles Christi ob gloriam coronetur. » Mala itaque coelestium coronarum divisio, quam e Cypriano suggerere et stabilire voluit clarissimus Beckius, in « purpureas de rosis martyribus paratas, et candidas de liliis accipiendas a confessoribus: » perinde ac si candidas illas Cyprianus tam proprias et peculiares censuerit esse: « Confessoribus, qui a judice interrogati, Christum confessi sunt, neque tamen vel carceres, vel tormenta, nedum ipsum supplicium mortis senserunt, » quam purpureas martyribus, qui pro Christo sanguinem fuderunt: cum e contrario in candidas, secundum Cypriani mentem, vel strenuissimis confessoribus nihil sit juris, nisi bonis operibus fulgeant; et in candidas rursum tantumdem juris competat quibusvis fratribus, modo eximie sancti sint, quantum vel gloriosissimis confessoribus, quibus bona opera non defuerint.
 
 
-[0705B] {#pl.7.0705b}
+[705B] {#pl.7.705b}
 In praesenti. Quid? saeculo, an tempore? Possit certe τὸ saeculo deesse ex nimia librarii properantia; et fatendum majorem aliquam apparere oppositionem inter praesens saeculum et regnum Dei, de quo proxime in sequentibus, tamen integra tibi in regno Dei reservatur, quam inter praesens tempus et idem Dei regnum. Sed quia saepe Graeci breviter et eleganterἐν τῶ παρόντι, pro ἐν τῶ παρόντι χρονω dixerunt, atque itidem Latini in praesenti, pro in praesenti tempore, satius, ni fallor, fuerit similem hoc loco agnoscere locutionem. Cicero, verbi gratia, ad Coelium: « Haec ad te in praesenti scripsi, ut sperares te assequi id quod optasses. » -- Tho it was not given to you then. Versio Anglica; quasi auctoris verba sint, quam licet tunc, vel tempore tum praesenti non acceperis.
 
 
-[0705C] {#pl.7.0705c}
+[705C] {#pl.7.705c}
 Integra tibi pro virtutibus tuis et meritis in regno Dei reservatur. De similis coronae reservatione extat insignis locus in secunda Pauli Epistola ad Timot. IV, 7 et 8: Bonum certamen certavi, cursum consummavi, fidem servavi. In reliquo reposita est mihi corona justitiae, quam reddet mihi Dominus in illa die, justus judex: non solum autem mihi, sed et iis qui diligunt adventum ejus. De causa vero seu ratione, quam noster tangit, illius reservationis ( pro virtutibus tuis et meritis ), dicemus aliquando, Deo dante, in dissertatione singulari, quod ea res fusius tractanda sit.
 
 ### CAPUT XVII.
 
 
-[0705D] {#pl.7.0705d}
+[705D] {#pl.7.705d}
 CAPUT XVII.
 Hoc igitur scelere perpetrato. De quo noster scilicet capitibus 12, 15 et 17, seu quo factum, ut vexaretur universa terra. Conferant, qui Anglice sciunt, versionem Rever. episcopi Sarisberiensis. Diocletian being now engaged ento this wicked design, hand having succeeded so well in the execution of it.
 Perrexit statim Romam, Anno nempe 303, [PAGIUS], ad dictum annum, num. 2.
 Vicennalium diem. Quae agenda erant ineunte vigesimo imperii anno; quibus Diocletianus, ut clariora fierent, triumphum de Persis huc usque dilatum conjunxit. Rationem temporis ita subducit Baluzius. In confesso apud omnes esse, Diocletianum imperare coepisse anno 284 exeunte, quod Petavius luculenter probavit; commotam vero persecutionem anno 303, ex plurimis Lactantii locis constare, ita ut incidat in annum imperii Diocletiani 19, uti fusius cadem disserit vir doctissimus, statim ante acta vicennalia. Edit. Ox. et Cant.
 
 
-[0706A] {#pl.7.0706a}
+[706A] {#pl.7.706a}
 Vicennalia, et id genus festa die natali imperii celebrari solita. Quod si contingeret, ea vel anticipari, vel differri, quod non raro factum, dies similis denominationis cum die natali, quo susceptum fuerat imperium, eligebatur, vel festum die natali collegae imperii assumebatur. [PAGIUS], ad an. Chr. 284, num. 7.
 Vicennalia, observante Maucroixio ad marginem suae versionis, festum fuerunt multorum dierum, ad celebrandum annum vicesimum regni Diocletiani.
 Qui erat futurus ad duodecimum kal. Dec. Hinc Diocletianum tali die, id est, nostro putandi modo, vicesima Novembris, ante 19 annos creatum fuisse imperatorem, memorat tralatio anglica ad hunc locum; et defendit Baluzius. Aliter vero Pagius, ut sequitur.--Posita regula, quam in prima parte diss. Hypat. statuimus ex Lactantio, lib. de Mortibus Persecutorum, cap. 17. Decennalia nempe et id genus festa exhibita fuisse vel die natali imperii, vel die natali collegarum, vel saltem die ejusdem denominationis cum eo, in quem Natale imperii inciderat, constat . . . Diocletianum, qui 15 kal. Octobris imperator dictus fuit, ideo anno 303, ad duodecimum kalendas Decembres Vicennalia distulisse, quia hoc anno eodem die Maximianum Herculium imperio Caesareo exornarat; alioquin non 12 kalendas Decembris, sed 15 kalendas Octobris ea solemnia exhibuisset. Certus itaque nunc dies natalis imperii Caesarei Maximiani Herculii, quem die vicesima mensis Novembris, seu 12 kalendas Decembris, Caesarem appellatum fuisse ostendi. [PAGIUS], ad an. Chr. 284, nu. 7, sub finem et initio.--Videatur idem ad an. 298, num. 2, ad an. 303, num. 2, et ad an. 304, num. 12.
 
 
-[0706B] {#pl.7.0706b}
+[706B] {#pl.7.706b}
 Cum libertatem populi Romani ferre non poterat. Rectius, quod libertatem, etc. Alias enim posset pro poterat legendum. [TOLLIUS].--Imo, sana veteris schedae lectio; et hic cum pro quoniam, ut jam ad caput 9, notatum est.
 
 
-[0706C] {#pl.7.0706c}
+[706C] {#pl.7.706c}
 Prorupit ex urbe. Paulo aliter supra in fine capitis 14: Tunc Caesar, medio hyemis profectione parata, prorupit: quod nempe absolute positum, et ut illud fere Ciceronis in 2 Catilin.: Abiit, excessit, evasit, erupit.
 Quibus illi nonus consulatus defer. Is gestus anno 304: [PAGIUS], ad eum annum, num. 2.
 Ravennae procederet Consul. Ravenna ad mare Hadriaticum erat; fuitque olim urbs ex primis Italiae.
 Morbum levem ac perpetuum traxit. An sic Latini loquantur, trahere morbum, pro incidere in morbum, videant peritiores. Trahere morbum iis est morbum producere, protrahere, ut sit diuturnior; ut trahere bellum, obsidionem, iter. Mihi syllaba videtur excidisse, et secundum emendate scribentium consuetudinem scripsisse quoque Lactantium, morbum levem ac perpetuum contraxit. [GRAEVIUS].-- Morbum levem ac perpetuum traxit. Scribe, morbum levem, ac perpetuum contraxit. [BOHERELLUS] . [TOLLIUS].-- Ac. Lego, at. [GALE].
 
 
-[0706D] {#pl.7.0706d}
+[706D] {#pl.7.706d}
 Vexatusque per omne iter. Morbo scilicet, cujus mentio praecessit. Eo magis, quod ipsum vexationis vocabulum usurpatum supra viderimus a Tertulliano pro morbo, his verbis: « velut illi, qui in partibus verecundioribus corporis contracta vexatione, conscientiam medentium vitant. » Quae perioche, ne id taceam, antecedentem doctorum mutationem τὸ traxit in contraxit plurimum juvat.
 Sic aestate transacta. Anni nempe Christi 304. [PAGIUS], ad dictum annum, nu. 2.
 Per circuitum ripae strigae Nicom. venit. Mendo laborat hic locus. Baluzius tamen nescio qua fretus auctoritate per ripam strigam intelligit oram Propontidis. Mihi autem, cum conjecturis agendum sit, videtur verisimilior elici posse ex eo, quod Strigonium, Pannoniae urbs ad Danubium sita, qua fertur versus Pontum Euxinum, paula mutatione depravato loco, aliqualem saltem medelam praebeat. Cui conjecturae illud imprimis favet, quod Diocletianus non recto cursu, sed per circuitum Nicomediam venit. Scribendum itaque ripae Strigoniae, donec aliud sese offerat cui loco cedat haec conjectura. [SPARKIUS], in edit. Oxon. an. 1680.--Locum hunc mendo laborare credideram. Jam autem meliora edoctus nihil mutandum censeo; cum Striga sit vox gromatica, seu Agrimensorum propria, et ab iis, quod in latitudinem, longius fuerit, scamnum appelletur, quod in longitudinem, striga. In re enim rustica, secundum Festum, sulcum significat qui uno ductu peragitur. Idem[SPARKIUS] , in Edit. Ox. an. 1684.-- Ripae strigae. Ripae scilicet Danubii, ad quam ait Galerius, Sect. sequente, luctasse se per quindecim annos cum Gentibus barbaris. De vocis Strigae usu, tam gromatico, quam castrensi, vide luculentam doct. Dodwelli dissertationem, ad calcem edit. Ox. Lactantii editam, an. 1684. Hujus Ripae Strigae memoria hodie constare videtur in Strigonii nomine, quae urbs ad Danubii ripam sita est. Edit. Cant.-- Per circuitum ripae strigae. Hoc est, per ripam Danubii, qui antiquus erat imperii limes, ubi erant praetenturae Illyricianae, Strigae dictae, ut docte ostendit Dodwellus in singulari dissertatione de Ripa Striga. [PAGIUS], ad an. Chr. 304, num. 2.-- Ripae strigae. Lego, ripae Istricae, sive de Istro fluvio, sive de Istris ad Sinum Adriaticum intelligas. Diocletianus enim, Ravenna Nicomediam iter moliens, debebat navem conscendere: sed, qui aeger esset maluit, ut navigationis incommoda vitaret, per circuitum Adriae tendere in Venetos et Istros, aut ad ipsam etiam Istri, seu Danubii ripam. [BOHERELLUS].-- Per circuitum ripae strigae. Ripae Istricae Heinsium vere emendasse censeo, ut significet illum per Illyricum, Pannoniam, Daciam, venisse Constantinopolin, indeque, trajecto Bosphoro, Nicomediam. Ripa Istrica, unde Dacia Ripensis. Non recta illum contendisse Nicomediam, vox circuitus est indicio, quod significat illum per ambages iter traxisse. [GRAEVIUS].--Pro strigae, malim Istricae. [GALE].--Legendum: Frigiae. [VOSSIUS] .--Emendandum Phrygiae. Edit. Oxon. anni 1680, pag. 108, atque inde forsan clarissimus auctor versionis anglicae: Having come roud the Coast of Phrygia.
 
 
-[0707C] {#pl.7.0707c}
+[707C] {#pl.7.707c}
 Morbo jam gravi insurgente. Lege: Morbo jam gravius insurgente. Ante enim levis erat. [TOLLIUS].--Levis erat, fateor; et videtur etiam viri docti emendatio non parum firmari duobus Virgilii locis, quorum unus in lib. XII Aen. Ille manu raptum trepida torquebat in hostem Altior insurgens. Alter vero in lib, XI: Tum validam perque arma viro, perque ossa securim Altior insurgens oranti et multa precanti Congeminat vulnus. Sed vel ob hunc tertium ejusdem libri: Saucius at serpens sinuosa volumina versat, Arrectisque horret squamis et sibilat ore Arduus insurgens. Servari potest optime vulgata lectio, cum praesertim, sicut in Virgilianis illis exemplis verus ordo verborum est, insurgens altior, insurgens arduus, ita quoque in nostro loco non de morbo gravi, eoque insurgente agatur: sed de morbo insurgente gravi, hoc est, qui e levi, quod erat prius, evadebat gravis.
 
 
-[0707D] {#pl.7.0707d}
+[707D] {#pl.7.707d}
 Quodcumque (vel quocumque ) se premi videret. Hic cubat mendum. [ALLIX].-- Quodcumque. Lego: utcumque. Editio Oxon. anni 1680.--Lego: Quo utcumque. Editio Oxon. anni 1684, et Cantab. post illam.-- Quodcumque se. Lege: Quo cum se. [COLOMESIUS].--Emenda: Quo cum se, vel Quo utcumque se; nam τὸ Quo retinendum est. [BOHERELLUS]. [GALE].-- Quodcumque se premi videret. Haec nihili sunt. Recte olim Nicolaus Heinsius et Joannes Columbus viderunt legendum esse: Quo utcumque se premi videret. Aut forte scripsit: Quo cum undique se premi, etc. [GRAEVIUS].
 
 
-[0708A] {#pl.7.0708a}
+[708A] {#pl.7.708a}
 Prolatus est. Scilicet lectica in publicum. [TOLLIUS].
 Ut circum, etc. Glossae veteres: Circus et circuitus; κύκλος ἐν ὧ ἱπποδρομίαι γίνονται. ἱππικὸς τόπος. Eaedem alibi: ἱππικὸς τόπος, Circus circensis; ἱππικὸν, Circum; ἱππόδρομος, Circus circensis, Circus; ἱπποδρομία, Circenses. Atque hinc sine dubio in anglica versione, pro Circo, the Mippodrome. In circis tamen, ut id obiter dicam, non equi solum, sed pugiles quoque exercebantur, et alia multa spectacula edebantur. Ovidius lib. IV Trist., Eleg. 9: Circus adhuc cessat, spargit tamen acer arenam Taurus et infesto jam pede pulsat humum. Idem lib. IV, Fast.: Proxima vitricem cum Romam inspexerit Eos Et dederit Phoebo stella fugata locum, Circus erit pompa celeber numeroque Deorum. Et Onuphrius Panvinius de Circo, verbi gratia, maximo, qui Romae erat: « In Circo, inquit, maximo multa spectaculorum genera fieri ab antiquis consuevisse, veterum Annalium Commentaria perscrutanti manifestum erit. Quae mihi ea accuratius ex iisdem monumentis contemplanti et disquirenti octo sese obtulerunt. Praecipuum et proprium, cursus, sive certamen Curule et Equestre; Gymnicum, seu Athleticum; Pompa; Ludus Troiae; Venationes; Pugnae Equestres et Pedestres; Naumachia; et aliquando Ludi Scenici. « Quare melius, ni fallor, Maucroixius vocem Circi in sua tralatione retinuit.
 
 
-[0708B] {#pl.7.0708b}
+[708B] {#pl.7.708b}
 Anno post vicennalia repleto. Anno itaque 304, post duodecim, kal. Decembres, cum, ut supra vidimus, Diocletianus imperii sui vicennalia anno 303, ad duodecim kalendas Decembres celebraverit. Ad id autem, quod ille circum, de quo agitur, non anno vicennalium labente; sed jam elapso, dedicavit, ista doctissimi Pagii observatio sic satis pertinet: « Thermae, templa, atque alia opera publica quinquennii initio de more inchoabantur, eoque expleto dedicabantur, ut multis exemplis liquet.-- » Repleto. Praeferam, expleto. Tollius.
 
 
-[0708C] {#pl.7.0708c}
+[708C] {#pl.7.708c}
 Ita languore oppressus. Supple est, ex praecedentibus.[BOHERELLUS] .
 Per omnes deos. Id est, per omnia templa preces ad deos supplices funderentur. Vide Sueton. et Plutarchum de Pompeii morbo, atque item Velleium. Eadem phrasi utitur Lactantius cap. 36: Qui et sacrificia per omnes deos suos quotidie facerent; id est, in omnibus templis. [TOLLIUS].--Mihi quoque, per omnes deos, in utroque loco, et per omnia templa in isto capitis 15: Judices per omnia templa dispersi, eodem redeunt; ejusmodi scilicet figura, qua in his Martialis versibus: Quid petis a Phoebo, Nummos habet arca Minervae, Haec sapit, haec omnes foenerat una deos. Per omnes deos, uti magnus monuit Gronovius, intelligenda omnium deum dona, sapientia, pulchritudo, potentia, denique, quaecumque alii dii dare dicuntur; et singula foenerat, id est, confert, tribuit una arca Minervae. Sic nunc igitur, imo meliori jure, omnes dii omnia sunt templa deorum. Ratio est, quod quotidie non dissimili pacto innumera Sanctorum nomina, verbi gratia, Sanctum Joannem, pro templo S. Joannis; Sanctam Mariam, pro ecclesia S. Mariae, et sic de reliquis; imo et in Veterum lucubrationibusΜαρίαμ Θεοτόκον, atque etiam in novo Testamento, secundum criticos celeberrimi nominis,τὸν Δία, pro Ecclesia Mariae Deiparae, et templo Jovis usurpari videamus. Cyrillus in epistola ad Clerum populumque Alexandrinum: Ἴστε τοίνυν, ὅτι κατὰ τὴν ὀγδόην καὶ εἰκάδα τοῦ Παυνὶ μηνὸς, ἡ ἁγία σύνοδος γέγονεν ἐν τῆ Ἐφέσω ἐν τῆ μεγάλη ἐκκλησία τῆς πόλεως, ἥτις καλεῖται Μαρία Θεοτόκος; « Itaque scitote, sacram Synodum in magna Ephesiorum Ecclesia, quae dicitur Maria Deipara, celebratam fuisse die 28, mensis Pauni. » Act. XIV, 13: Ὁ δὲ ἱερεὺς τοῦ Διὸς τοῦ ὄντος πρὸ τῆς πόλεως αὐτῶν, etc. « Sacerdos autem Jovis collocati ante illorum urbem. » Ad quae verba videantur Critici infra laudati.
 
 
-[0709A] {#pl.7.0709a}
+[709A] {#pl.7.709a}
 Pro vita ejus rogaretur. Hoc loquendi genus male reprehendi a Scioppio, hic quoque locus declarat, et Phaedrum optimae, aut quae proxima erat optimae aetatis Scriptorem absolvit barbariei et plebeitatis nota, quam ei affricat, qui dixit: Damnum haut recusant, tantum pro vita rogant. Lactantius enim supra suae aetatis captum castigatus est Scriptor. Quid, quod ipse Cicero sic loquitur in oratione ad Quirites de reditu suo: « Denique ipse ad extremum pro mea vos salute non rogavit solum, verum etiam obsecravit. »
 Idibus Dec. Anni scilicet 204. [PAGIUS], ad eum annum, num. 2.
 Judicum trepidatio. Id est, terror, secundum interpretes. Malo ego de crebris illis motionibus et minoribus itionibus intelligere, quae cum quis moribundus est, vel recens mortuus; et cujus mortem alias celari interest, extra illius cubiculum videri consueverunt. Confer quae supra diximus de nativa τοῦ trepitandi notione.
 
 
-[0709B] {#pl.7.0709b}
+[709B] {#pl.7.709b}
 Tota civitate, etc. Sic Suetonius in Julio Caesare, cap. 39. « Edidit spectacula varii generis: munus gladiatorium, ludos etiam regionatim urbe tota. »
 Donec Caesar. Hoc est, Versionum supplementa, sicuti decet, conjungendo, donec Maximianus Galerius Caesar. Is nempe Caesarum, propter quem, utpote Diocletiani generum, magis verisimile erat conjecturalem illam Diocletiani mortem celari.
 Kalendis Martiis. Anni nimirum 305. [PAGIUS], ad an. Ch. 304, num. 2.
@@ -1677,11 +1676,11 @@ Prodisset. Ita capite sequenti per geminam contractionem, quaesisset, redisse.
 Morte sopitus animam receperat. Quomodo morte sopitus animam recipere potest, nisi vi quadam divina, ut Lazarus? Aut vocabulum hoc a sciolo, qui nesciebat vim vocis sopire, interpositum est perperam; aut legendum; pro mortuo sopitus: hoc est, tamquam mortuus esset, sopitus tantum fuit; cum pro mortuo haberetur, sopitus tantum erat. Pro mortuo, ut apud Caesarem, nihil pro sano loqui. Apud Justin. Victor pro victo fugere visus est. Sopiti dicuntur, qui deliquio animi corporis quoque sensum ad tempus amittunt; ut pro mortuis jaceant. Liv. lib. I: « Populum Tanaquil alloquitur, jubet bono esse animo; sopitum fuisse regem subito ictu; ferrum haud alte in corpus descendisse: jam ad se redisse. » Qui locus fere Lactantii geminus est. Tarquinius dicitur sopitus fuisse ictu: sed Diocletianus vi morbi sopiebatur. Ille dicebatur, ad se redisse; hic vere recipiebat animam, quod idem est, ac ad se rediit. Idem Livius XLII: « Ad corpus Regis primo amici, dein satellites ac servi concurrerunt, tollentes sopitum vulnere ac nihil sentientem. Vivere tamen, ex calore et spiritu remanente in praecordiis senserunt, victurum exigua ac prope nulla spes erat. » Qui somno sopiuntur, aut vulnere, aut morbo, evigilant et ad se redeunt; qui morte sopiuntur, somnum ferreum illum dormiunt, ex quo nunquam excitantur his in terris. [GRAEVIUS].
 
 
-[0709D] {#pl.7.0709d}
+[709D] {#pl.7.709d}
 Morte sopitus, etc. Etsi Vulgata, Judic. IV, 21, soporem non ineleganter cum morte conjunxerit in his verbis: Qui (Sisara) soporem morti socians defecit, et mortuus est; mihi certum tamen, geminam hujus loci emendationem merito propositam fuisse ab eruditissimo collega. Sed quid, si interim aliquanto propius ad veterem scripturam legerimus: Et ille idibus Decembr. morti sopitus animam receperat? Hoc est, sopitus, ut qui jamjam videretur morti praedae futurus. Favent certe suspicioni nostrae cum illi debiti morti, Sapientiae XII, 20. Si enim inimicos servorum tuorum, et debitos morti cum tanta cruciasti attentione; tum subjecti versus Aen.: Multa boum circa mactantur corpora morti (lib. XI) . Ipse neque adversos dignatur sternere morti (lib. XII) . Quid enim, quod ad Syntaxim, imo quod ad sensum quoque attinet, differre queant morti sterni, seu sternere, morti mactari, ac morti sopiri? Accedant aliae locutiones Vulgati Interpretis, in quibus homines videas modo morti destinatos, modo morti fructificantes, et quae insuper hujus generis.
 
 
-[0710A] {#pl.7.0710a}
+[710A] {#pl.7.710a}
 Nec tamen totam. Elegans hoc et facetum. Sic mente et animo imminuti dicuntur, quibus integer illius usus morbo ereptus est. Vide sis Suetonium in Claudio. [TOLLIUS].
 Demens enim factus est. Διὰ τὴν τῆς ἀφροσύνης βλάβην, μιᾶς εὐκαταφρονήτου οἰκήσεως καθειργμῶ ἐτιμωρήθη. Constantini oratio ad Sanct. Coetum, cap. 25.
 
@@ -1690,45 +1689,45 @@ CAPUT. XVIII.
 Caesar. Nempe Galerius Maximianus. [PAGIUS]. Item versio anglica.
 
 
-[0710B] {#pl.7.0710b}
+[710B] {#pl.7.710b}
 Non ut patri gratularetur. Id est, sicut optime Maucroixius, non ut socero gratularetur de restitutione valetudinis. Diocletianus enim socer tantum erat Galerii Maximiani, quem sibi generum Diocletianus asciverat, uti noster supra, capite 9, locutus est. Unde idem paulo post: Socer quoque eum metuebat acerrime. Potestque adeo hic locus, ubi qui mere socer erat, in historica narratione pater vocatur, solvendis variis Scripturae sacrae difficultatibus commode adhiberi, de quibus alias ex professo, Deo dante, agemus.
 Jam conflixerat nuper Maximiano, etc. Sine dubio legendum, cum Maximiano. Neque enim Lactantium pro genio saeculi sui, ac tam barbare locutum esse, existimandum est. [TOLLIUS].--Si, quod puto, prima manus extitit, jam conflixerat nuper Maximiano seni, elegantia fuit Latinorum a Graecis desumpta. Graeci enim non raro inter alia, ἀμφισβητεῖν τε τινι; ad verbum, contendere aliquid alicui, pro contendere cum aliquo de aliqua re, dixerunt. Atque ita apud Propertium, lib. I, Eleg. 13: Non tamen ista meo valeant contendere amori, pro cum meo amore contendere; plane ut Ovidius in Metam.: . . . . Antigonem ausam contendere quondam Cum magni consorte Jovis.
 
 
-[0710C] {#pl.7.0710c}
+[710C] {#pl.7.710c}
 Eumque terruerat injecto armorum civilium metu. Simili metu, quemadmodum supra ex Aurelio Victore audivimus, Diocletianum quoque imperium posuisse plures olim voluerunt. Immo, quae diserta Aurelii Victoris sententia est: (Valerius Diocletianus) imminentium scrutator, ubi fato intestinas clades, et quasi fragorem quemdam impendere comperit status Romani, celebrato regni vicesimo anno, valentior curam reipublicae abjecit; quod ea, quae hic et infra a nostro narrantur, non leviter firmat. Aliam abdicationis utriusque Augusti rationem, sed eam sane parum verisimilem, affert Theod. Metochita in historia sua Romana, libro fere extremo.
 
 
-[0710D] {#pl.7.0710d}
+[710D] {#pl.7.710d}
 Jam senem esse dicens, jam minus validum, et administrandae reipublicae inhabilem. Saturninus apud Vopiscum: Adde quod omnis aetas in imperio reprehenditur. Senex est quispiam? Inhabilis videtur, etc. Reliqua, quae hic monenda sint, superius diximus.
 Exemplum Nervae proferebat, qui imperium Trajano tradidisset. Nervam Trajano imperium tradidisse, convenit omnino inter eruditos. Sed utrum id Nerva semet prorsus abdicando fecerit, an imperium dumtaxat communicando cum Trajano, haud pariter consentiunt viri magnae doctrinae Dodwellus, Pagius atque alii. Abdicavit tunc cum Trajanum fecit αὐτοκράτορα, inquit Dodwellus in appendice ad dissertationes Cyprianicas, num. 40, et hoc loco clarissimi interpretes: Il lui allégua l' exemple de Nerva, qui se déchargea de l' empire sur Trajan. [MAUCROIX].-- He set before him Nerva' s example, who resigned the Empire to Trajan. Anglica versio. Contra vero, non abdicavit, ait Pagius ad an. Ch. 97, num. 3. Immo, ex Plinio Nervam non abdicasse liquet, et omnia quae Victor de Nerva scripsit, portentosa sunt; et Lactantius non dixit, Nervam imperium deposuisse, pergit idem Pagius, num. 4 et 5, quamquam, quod notabile, Victor exerte scripserit in Caesaribus: Ubi (Nerva) prospexit imperium nisi a superioribus robustioribusque corpore animoque geri non posse, mense sexto ac decimo semet eo abdicavit; et noster itidem hoc capite: Simul et exemplum Nervae proferebat, qui imperium Trajano tradidisset. Ille vero aiebat . . . Nervam . . . cum pondus et curam tantarum rerum, vel aetate, vel insolentia ferre non quiret, abjecisse gubernaculum reipublicae, atque ad privatam vitam redisse, in qua consenuerat.
 
 
-[0711A] {#pl.7.0711a}
+[711A] {#pl.7.711a}
 Mihi nulla ratione videtur melius dirimi posse ista controversia, quam si hinc imperium, id est, ipsissimam reipublicae administrationem, sedulo distinxerimus ab Augusti nomine, ab imperatorii corporis protectoribus, ab habitandi usu imperatorum in Palatiis, et si quae similia sunt; illinc vero Nervam diverso sensu abdicasse et non abdicasse posuerimus: abdicasse nempe, quantum ad reipublicae gubernationem, totum illius gubernaculum committendo Trajano, redeundoque eatenus ad vitam privatam; quo allata modo Victoris verba pertineant semet eo abdicavit: non abdicasse autem quantum ad imperatoris nomen, quia illud, vel post memoratam imperii depositionem, servaverit, istum Pliniani panegyrici locum ad eam rem inter alia referendo: Privatus tibi (Trajane) videbaris quamdiu imperator et alius esset, Nerva nempe etiamnum imperatoris nomen gerens, neque rursus quantum ad vitae genus imperatorim, imperatorium, quia illo uti Nerva perrexerit post eamdem Trajani adoptionem ad imperium, vivendo puta cum Trajano in Augustorum palatiis, ob istud alterius Victoris in Epitome: Nerva Trajanum in liberi locum, inque partem imperii adoptavit: cum quo tribus vixit mensibus.
 
 
-[0711C] {#pl.7.0711c}
+[711C] {#pl.7.711c}
 Sed, objiciet forsan clarissimus Pagius, si Nerva Trajanum in partem tantum imperii adoptavit, quinam dici poterit Nerva sese toto imperio, hoc est, tota rei publicae gubernatione, abdicasse? Quoniam, inquio ego, nolebat, verbi gratia, purpura exui, neque imperatoris nomen amittere, eapropter cum de Trajani adoptione ageretur, professus est Trajanum a se in partem solum imperii adoptari; etsi integrum reipublicae pondus in Trajani humeros deponere postea decrevisset, et revera post adoptionem deposuerit: in eo proinde a Diocletiano discrepans, quod non omnia simul et semel, quemadmodum deinceps Diocletianus, deposuerit, imperii scilicet administrationem, purpuram, imperatoris nomen, palatia, et reliqua id genus, sed solas imperii curas et sollicitudines, honoribus retentis. Et vero Diocletianum imperatorum purpurae, palatiis, et caeteris ejusmodi praerogativis, jam inde a prima die abdicationis in perpetuum valedixisse, testes sunt, primo noster capite 19, his verbis: Huic purpuram Diocletianus injecit suam, qua se exuit, et Diocles iterum factus est; tum Eutropius, l. IX, in fine: Diocletianus privatus in villa, quae haud procul a Salonis est, praeclaro otio senuit; inusitata virtute usus, ut solus omnium post conditum romanum imperium, ex tanto fastigio sponte ad privatae vitae statum civilitatemque remearet. Contigit igitur ei, quod nulli post natos homines, ut cum privatus obisset, inter Divos tamen referretur. Relatus certe Nerva quoque inter divos, ut constat vel e solo Plinii panegyrico. Sed quia Nerva cum imperatoris titulo et statu, non similiter privatus, obierat; idcirco Eutropius: Contigit igitur (Diocletiano) quod nulli post natos homines, ut cum privatus obisset, inter divos tamen referretur. Unde et quaecumque hactenus ad istam distinctionem diximus, Nervam diverso sensu abdicasse, et non abdicasse, validissime confirmantur. Sed de his rursum in sequentibus. Aut sic loca scriptorum in concordiam redigenda sunt, ut tu scite facis, aut fatendum est, illorum sententias sic discrepare, ut alterutri sint hallucinati. [GRAEV].
 
 
-[0712A] {#pl.7.0712a}
+[712A] {#pl.7.712a}
 Ille vero aiebat, etc. Nempe Diocletianus. [PAGIUS], ad an Chr. 297, num. 3. Item interpretes.
 Aiebat ei indecens esse. Fallor an potius noster scripserat, aiebat et indecens futurum esse. Ita jam certe correxit ante nos ex parte Columbus.
 Sublimis fastigii. De fastigio principum ac regum extat insignis locus apud Suetonium in Caligula, capite 22: Nec multum abfuit qui statim diadema sumeret, speciemque principatus in regni formam converteret. Verum admonitus, et principum et regum se excessisse fastigium, divinam ex eo majestatem asserere sibi coepit. Ubi principum et Regum excessisse fastigium, est supra altissimam illam regum dignitatem esse evectum. Sic et apud Curtium, humanum fastigium exceditis, est, supra summum illum verticem humanae dignitatis estis elati; et apud Livium ejusdem cives fastigii sunt, qui in eadem alta dignitate sunt constituti. Fastigium itaque in his rebus dignitas est, ἐξοχὴ, ὑπεροχὴ, et alia hujusmodi. Trebellius Pollio in loco, quem ante laudavimus, summam romanorum imperatorum potestatem sublimeque fastigium simili voce maximum in terris culmen vocabat. Noster supra Decii ad principale fastigium, hoc est Augusteum, provecti meminit; et idem paulo post, hoc capite, Constantini, tamquam Caesareo fastigio dignissimi, mentionem faciet. Ab ejusmodi porro fastigiis occurrunt duo fastigatissimi consulares apud Sidonium, libro I, epistola 9, quasi fastigiatissimi; id est, ex optima Cangii interpretatione, ad suprema dignitatum fastigia educti; et fastigatissima felicitas apud eumdem Sidonium, libro II, epistola IV, pro suprema.
 
 
-[0712B] {#pl.7.0712b}
+[712B] {#pl.7.712b}
 Minus tutum quod, etc. Non incelebria sunt Syllae et Augusti consilia et exempla. Adi et infra, capite 20, extremum. [TOLLIUS].--Quamvis, ut hic, saepius periculosum fuerit purpuram deponere, etiam tamen quandoque minus tutum fuit non sumere. Flavius Vopiscus de Saturnino: Cum cogitare coepisset, tutum sibi non esse si privatus viveret, deposita purpura ex simulacro Veneris, cyclade uxoria militibus circumstantibus amictus et adoratus est. Ubi deposita, pro dempta et detracta.
 
 
-[0712C] {#pl.7.0712c}
+[712C] {#pl.7.712c}
 In tam longo imperio. Annorum nempe viginti, et amplius.
 Quaesisset. Id est, acquisivisset. Simplex pro composito; ut vel ex eo certum, quod nemo sibi ultro multorum odia conciliet, sed invitus semper sustineat. Confer quae supra diximus ad caput I.
 Nerva vero uno anno imperante. Nervam amplius quam uno anno imperasse, ad quemcumque duorum Victorum calculum respiciamus, indubium est. Imperavit enim Nerva menses tredecim, dies decem, ait junior in Epitome. Senior vero de Caesaribus, uti sane jamdiu codices editi et mss. ferunt: Quid Nerva Cretensi prudentius, magisque moderatum? Qui cum extrema aetate ad Sequanos . . . imperium arbitrio legionum cepisset, ubi prospexit, nisi a superioribus robustioribusque corpore animoque geri non posse, mense sexto ac decimo semet eo abdicavit. Sed, ne multis, posteriore loco scripserat Victor: ( Nerva) mense XIV semet eo abdicavit. Librarius vero, nota numerali loco mutata, posuit mense XVI tandemque progressu temporis notae numerales omissae, scriptumque mense sexto et decimo, sicut totidem verbis monuit nonnuper doctissimus Pagius, ambos Victores secum eo pacto felicissime concilians. Et deinde, licet jam Nerva ex utroque Victorum loco menses ut minimum, tredecim imperaverit, et decem dies, potuit tamen Diocletianus, quo suum melius generum refelleret, unius tantum anni, numerum rotundando, mentionem facere. Praeterquam quod, cum locus in quo nunc versamur mendo manifeste laboret, nil obsit quominus auctoris manus fuerit: Nervam nonnisi fere uno anno imperasse, et cum pondus, etc.
 
 
-[0713A] {#pl.7.0713a}
+[713A] {#pl.7.713a}
 Nerva vero uno anno imperante. Lego Nervam vero uno anno imperantem. Litteram m saepe omissam fuisse observare est. [BOHERELLUS].-- Nerva . . . imperante. Recte qui Nervam imperantem praeferunt.[TOLLIUS] .--Malim equidem, si nulla sit opus majori mutatione: Nervam vero uno anno imperasse, etc. . . . . .
 Quiret. pro quo cuiret alicubi apud Lucretium per c, et τρισύλλαβον metri causa.
 Abjecisse gubernaculum rei publicae. Quantum ad curam scilicet, ac sustentationem ponderis tantarum rerum, de quibus noster proxime ante; non vero quantum ad nomen et sedem gubernatoris, prout nos in superioribus.
@@ -1736,39 +1735,39 @@ Ad privatam vitam redisse. Quatenus nempe rem publicam non curabat amplius. Alio
 Si nomen imperatoris cuperet adipisci. Quod necdum igitur Galerius Maximianus adeptus erat, quemadmodum ante colligimus, pluribusque adstruximus.
 
 
-[0713B] {#pl.7.0713b}
+[713B] {#pl.7.713b}
 Augusti nuncuparentur. Quidni potius imperatores nuncuparentur? Haud alio enim oratio videbatur abitura: Verum, si nomen Imperatoris cuperet adipisci, impedimento nihil esse quominus omnes Imperatores nuncuparentur. Respondet duobus verbis Maucroixius ad marginem suae editionis Augustum et Imperatorem idem esse, vertente praeterea eam ob causam viro clarissimo τὸ si nomen imperatoris, etc., tanquam auctoris verba sint, si nomen Augusti cuperet adipisci; similiterque tralatione anglica τὸ quominus omnes Augusti nuncuparentur, ac si noster, quominus omnes imperatores nuncuparentur, scripserit. Non negandum quin in codice sexcentae hujusmodi praefationes legibus anteeant: Impp. Diocl. et Maxim. AA.--Impp. Carus Carinus et Numerianus AAA.--Imp. Constantinus Aug. Sed id ipsum, quod in illis praefationibus seu inscriptionibus Diocletianus, verbi gratia, et Maximianus non simpliciter imperatores, sed imperatores primum, deinde etiam honoris causa Augusti appellati sunt, maximo mihi argumento est scriptum olim fuisse ab hoc auctore: Verum si nomen Imperatoris cuperet adipisci, impedimento nihil esse, quominus omnes et Augusti nuncuparentur, quasi dixisset Diocletianus: Non modo per me non stat quominus vel Caesaribus imperatoris nomen tribuatur, sed non obstat etiam quominus iidem Augusti quoque dicantur.
 
 
-[0713C] {#pl.7.0713c}
+[713C] {#pl.7.713c}
 Jam ipse inhiaverat. Malo: Jam spe inhiaverat. [GALE].--Ex conjectura inhiaverat viri docti hic posuere, cum testantur in ms. fuisse Jam ipse invenerat; a quibus minus longe recesseris, si scribas Jam spe invaserat. Pro ipse Lactantium spe scripsisse, ut Columbus vidit, persuasissimum habeo. Sic enim perpetuo loquuntur scriptores, spe imperium affectare, invadere. Ipse sane quid hic sibi velit nemo dixerit. Friget minimum.[GRAEVIUS] .--Legendum Jam spe invaserat. Vossius, et, ex ejus indicatione, editio Ox. an. 1680, p. 108, in emendationibus quae serius occurrerant. Praetulerim, fateor, partim ob veterum scripturam, partim ob commodiorem, ut videtur, sensum, Jam spe invenerat. Proponebatur nempe Galerio merum imperatoris nomen adipiscendum: Verum si nomen Imperatoris cuperet adipisci, etc.; at ille jam totum orbem spe invenerat, hoc est, sperabat jam se totius orbis imperium invenisse, seu malis, viam qua totius orbis compos fieret. Sic initio capitis 20: « Maximianus, postquam senibus expulsis, quod voluit effecit, se jam solum totius orbis dominum esse ferebat. Nam Constantium, quamvis priorem nominari esset necesse, contemnebat, quod et natura mitis esset et valetudine corporis impeditus. Hunc sperabat brevi obiturum; et, si non obisset, vel invitum exuere facile videbatur. »
 
 
-[0713D] {#pl.7.0713d}
+[713D] {#pl.7.713d}
 Cum inde sibi aut nihil praeter nomen, aut multum, etc. Postulat sensus ut legatur: aut non multum. Editio Oxon. et Cant.--Ita quoque Tollius et Allixius. Vossius vero, Colomesio teste: Cum inde sibi aut nihil, aut praeter nomen haud multum videbat accedere. Galeus denique, uti partim oculis cernere, partim animo conjicere est, cum inde sibi nihil praeter nomen et tumultum, quaeque postea. Primam ego correctionem, ut omnium simplicissimam, caeteris praeferendam censeo, ni et hanc tamen potius, cum inde aut sibi nihil praeter nomen, aut haud multum . . .
 
 
-[0714A] {#pl.7.0714a}
+[714A] {#pl.7.714a}
 Videbat. Lege videret. [TOLLIUS].--Imo videbat sat bene habet, sicut jam dictum est.
 Ipsius dispositionem, etc. Id est, ipsius formam regendae rei publicae. Edit. Oxon. et Cant.
 Ut duo sint in re publica majores. Hoc est, sicut rotunde versio Anglica, duo imperatores, iidemque Augusti: majores autem cum majusculo M exarari volebat Gal.
 Item duo minores. Id est, ut nunc sine circuitione Maucroixius, duo Caesares; addente praeterea viro docto in margine, si non Spartiani verbis, saltem secundum Spartiani, sententiam in Aelio Vero: Caesares fuere designati Augustae majestatis haeredes. Les Césars étaient les présomptifs héritiers de l' empire; quod et ante ad caput 9 monuerat.
 
 
-[0714B] {#pl.7.0714b}
+[714B] {#pl.7.714b}
 Inter duos. Supple ex sequentibus pares: Inter duos pares facile posse concordiam servari; de duobus proprie paribus imperatoribus intelligendo: cum Diocletianus Galerio proposuisset ut in posterum quatuor pares Augusti existerent, Galerius vero socerum super ea re confutaret.
 Ne amplius minor et extremus esset. Hoc est, sicut praecedentia ostendunt, non modo ne amplius minor et extremus minorum foret, verum ne amplius Caesar et extremus Caesarum: unus quippe non e majoribus, qui imperatores, sed e minoribus, qui Caesares erant; atque horum etiam non primus, sed secundus quartusque adeo illorum quos tunc temporis Orbis Romanus in principali fastigio constitutos videbat. Vis testem locupletissimum? Eusebius libro VIII Historiae Ecclesiasticae, capite 5 edicti quod Nicomediae, jubente Diocletiano Augusto, auctore vero Galerio Caesare, propositum fuit, mentionem faciens: Simul ac, inquit, edictum contra Ecclesias propositum est, vir quidam minime obscurus . . . Edictum illud . . . tanquam impium ac scelestum manibus suis discerpsit. Δυοῖν ἐπιπαρόντων κατὰ τὴν αὐτὴν πόλιν βασιλέων, τοῦ τε πρεσβυτάτου τῶν ἄλλων, καὶ τοῦ τὸν τέταρτον ἀπὸ τούτου τῆς ἀπχῆς ἐπικρατοῦντος βαθμὸν, id est, duobus regibus in eadem urbe commorantibus, quorum alter, aliorum respectu, antiquissimus erat, nimirum Diocletianus, alter autem quartum ab illo Imperii gradum obtinebat, nempe Galerius.
 
 
-[0714C] {#pl.7.0714c}
+[714C] {#pl.7.714c}
 Jam fluxisse annos quindecim in Illyrico vel ad ripam, etc. Haec Baluzii emendatio in hac secunda illius editione. Veteris enim codicis, ut vir clarissimus monuit, lectio est: Jam fluxisse annos quindecim Illyricum vel ad ripam . . . Quare ita merito excusum in editionibus Paris., Oxon., Cantabrig. et Aboensi, licet locus utique ejusmodi sit, ut medica manu egeat, quam sic eruditi varie adhibuerunt.-- Jam fluxisse annos quindecim quibus in Illyricum Cuperus, Gale, Allix. Jam fluxisse . . . ex quo in Illyricum, Boherellus, Dodwellus. Jam fluxisse . . . eum in Illyricum, Boherellus, Gale, Allix. Jam fluxisse . . . . in Illyrico, Baluz. Jam fluxisse . . . in Illyrico, id est . . . idem Baluz. Jam fluxisse . . . . in Illyrico, eum . . . . . Sparkius. Et hae porro rationes, quas quidam ex illis de suis emendationibus reddiderunt.
 
 
-[0714D] {#pl.7.0714d}
+[714D] {#pl.7.714d}
 Scribendum in Illyrico cum ad ripam Danubii. Scribit Baluzius in Illyrico, id est, ad ripam, non adeo liquida, ut videtur, verborum structura; neque enim, uti prius dicit noster, conflixerat Maximiano sene, ita illud sustineri potest, luctaret gentibus barbaris. Siquidem particula cum aut iterato usurpanda est, quod nos facimus, aut praeponenda saltem voci relegatus si semel. [SPARKIUS] in editione Oxon. et Cant.--Annos quindecim in Illyricum. Corrige annos quindecim cum in Illyricum: quae particula ob praecedentem syllabam exciderat. [TOLLIUS].
 
 
-[0715A] {#pl.7.0715a}
+[715A] {#pl.7.715a}
 Danuvii. Quomodo supra Transdanuviana. Atque ita prima omnium editio, et Aboensis: reliquae, Danubii. Vide Cuperum, ad Romulam matrem.
 Luctaret. Potius luctaretur. [TOLLIUS].--Sane sic capite 11, prope finem, reluctari, ut omnes loquuntur, non reluctare, quo nemo unquam usus, quod sciam.
 Scribentis quaecumque locutus fuisset. Nimis concise, ut quod res est dicam, pro scribentis quaecumque sibi Galerius locutus fuisset, aut aliquid tale; in eo nempe sermonis conflictu, de quo noster sub initium hujus capitis: apud quem alibi non pauca sunt vestigia vitiosae brevitatis quam noto.
@@ -1776,54 +1775,54 @@ Ab eo. Hoc est, a Galerio Maximiano, ut in Anglica versione licet legere, et vel
 Lacrymabundus. Et hic ego tantam Lactantio fidem habeo, quantam qui minimam, vel omnino nullam. Totus enim in eo est ut Diocletianum nobis tanquam foeminam meticulosam describat aut effingat. Sed unde hanc scenam accepit? Miror ego esse tam credulum quemquam, atque Lactantius mendax est. Neque enim verosimile haec in publica acta relata esse, quae soli inter se imperatores agebant. Tum, si intra secretos cubiculi parietes haec acta sunt, quis lacrymantem vidit Diocletianum? quis hunc mirificum, qui sequitur, dialogum audivit? Credo ego post tapetes Lactantium latuisse, atque ita in pugillares, quae audiebat, retulisse. Nisi quis eum a servulo haec accepisse semi-christiano stulte velit suspicari.[TOLLIUS] .--Bona verba, quaeso. Quae tunc Diocletianus imperator et Galerius Caesar inter se agebant non egerunt soli, uti placuit viro docto ponere: sed sive intra secretos cubiculi parietes acta sint, sive non, coram aliquot testibus contigerunt, Constantino certe et Daia, sicut patebit e sequentibus. Atqui illi vel procul distabant tum temporis a Diocletiano et Galerio, vel prope aderant. Si prope aderant, cur petit Tollius: « Quis lacrymantem viderit Diocletianum, et mirificum hujus capitis dialogum audiverit? » Viderunt enim duo illi Diocletianum lacrymabundum, et ejus cum Galerio colloquium audiverunt; et uterque exinde, vel alteruter, quae viderant et audiverant, plus minus narrarunt. Sin autem (quod, ut ingenue dicam, verisimilius) procul distabant, nihilominus tamen, cum intra cubiculum fuerint, potuerunt Diocletiani lacrymas conspicere. Et ut denique rerum omnium quae a nostro commemorantur, ne γρὺ quidem viderint, vel audiverint, Tollium rogo, annon soleant, quibus semel talia facinora successerunt, gloriari et profiteri, saltem apud necessarios, quid admiserint, imo singula ad minutias usque narrare? Omnino non rarum est. Apud nostrum, exempli gratia, capite 30, Maximianus Herculius spadone, quem Constantinum esse putabat, obtruncato, prosiliit gloriabundus, ac profitetur quod admiserit. Quare ad hunc modum (dicere belle poterunt Docti, apud quos noster non amisit fidem) cum Galerius imperium tandem ab invito socero suis artibus extorsisset, amicis, ut illo senem emunxisset, narravit suaviter ridens, et utramque agens personam, unde postea tota res ad nostrum perlata. De reliquo, Diocletianum revera meticulosum fuisse ostendimus alibi suis locis.
 
 
-[0715D] {#pl.7.0715d}
+[715D] {#pl.7.715d}
 Supererat, ut communi consilio omnium Caesares legerentur. Post illud, quod proxime praecessit et annuentis aegre Diocletiani est, Fiat, si hoc placet, perrexerat uno spiritu, quemadmodum sequentia monent, Diocletianus, si non totidem verbis, saltem similibus: « Supererit, ut de communi omnium, id est, tam mei et Herculi Maximiani, quam tui quoque, et Constantii Chlori sententia, filius Herculii Maxentius, et Constantii filius Constantinus, hic praesens, Caesares legantur; » id est, eligantur. Ibique continuo Galerius: « Quid opus est consilio, cum sit necesse illis duobus placere quidquid nos fecerimus? Ita plane. Nam illorum filios nuncupari necesse est. » Atque ad eam statim responsionem Diocletianus: « Quid ergo fiet? » Galerius vero sine mora, et nominatum primo loco Maxentium intelligens: « Ille, inquit, dignus non est. Qui enim me privatus contempsit, » et quae postea. Haec enim germana, integra, nec interrupta series colloquii, cujus partem hactenus vidisti, lector, et reliquae deinceps succedent. Sed noster, ut melius intelligeretur, quos Diocletianus Caesares eligendos proposuisset, primum omnium longiusculam illam Diocletiani de novorum Caesarum delectu propositionem in pauca contraxit, suisque potius quam Diocletiani verbis attingendam putavit, cum si vere Diocletianea essent, ita forent: Supererit, ut communi consilio omnium Caesares legantur; quod contra, Supererat, inquit noster, ut communi consilio omnium Caesares legerentur. Tum paulo post quinam intus et in cute propositi essent hac multorum versuum observatione illustravit: Erat autem Maximiano filius Maxentius, etc., ita quidem semel atque iterum hujus dialogi seriem inopinato, atque etiam, ne diffitear, parum commode intercidens. Sed quid facias? Rem ita esse manifestum est; idque, scio, non negabunt, qui alio, quo se expediant, confugere voluerint. Adde quod non desunt exempla, cum ejusmodi transitionum ab oratione directa ad indirectam, vel vice versa, tum similium quasi παρενθέσεων, elucidandis quidem rebus saepissime inservientium, sed et nonnunquam satis incommodarum. Ordo, qui observatur super iis, qui a Saracenis ad Christianorum fidem se convertunt: « Tu ille, qui a Saracenis hodie ad Christianorum fidem accedis, non vi aliqua, vel necessitate, neque dolo, aut simulatione, sed toto animo, corde puro ac sedulo, Christum Christique fidem amante: Renuntio toti Saracenorum religioni, anathematizoque Mohamedem. » Genes. IV, 25: Cognovit autem Adam adhuc uxorem suam, et peperit filium, vocavitque nomen ejus Seth: Quia reposuit mihi Dominus semen alterum pro Hebel, quem occidit Cain; » nec aliter capite XLI, 51 et 52, ac rursum I Sam. IV., 20, et sic de aliis.
 
 
-[0716C] {#pl.7.0716c}
+[716C] {#pl.7.716c}
 Supererat, etc. Videtur omnino Maucroixius quo pacto suam hujus loci versionem instituit, ex prima voce Supererat, Supererit fecisse, et ex ultima legerentur, legantur, in hunc modum: Supererit, ut communi consilio omnium Caesares legantur. Sed multiplici illa correctione praetermissa, si ita simpliciter perrexit Diocletianus, hoc est, absque vel minima Maxentii et Constantini designatione, Maxentii nempe, quoniam filius erat Herculii, Constantini vero, quoniam filius erat Constantii Chlori, quomodo potuit illico Galerius regerere: « Quid opus est consilio, cum necesse sit, illis duobus placere, quicquid nos fecerimus? Ita plane. Nam illorum filios nuncupari necesse est? » Haec enim evidenter innuunt Diocletiani de novorum Caesarum delectu mentionem minime vagam fuisse et generalem: sed certos certorum hominum filios indigitatos fuisse Galerio, eosque praecise qui jam a nobis plus semel suis nominibus appellati sunt, et a primo etiam editore nobiscum, sicut suo loco observabimus. Sit itaque hujus lectio, quod et reverendissimo episcopo Sarisberiensi visa est, integra: spectetur vero locus ipse, non tanquam pars responsionis Diocletiani ad Galerium, sed tanquam hujus auctoris verba Diocletianeam illam propositionem suo modo repraesentantis. Praeter quam quod admodum possibile sit, ut proxime post istam periodum: Supererat, ut communi consilio omnium Caesares legerentur, subnexum quondam fuerit a nostro: « Id enim continenter tetigerat Diocletianus; quin et memoratis in eam rem Maxentio filio Herculii, atque Constantino filio Constantii. Sed alter repente: Quid opus est consilio, cum sit necesse, etc. » Deficiunt certe haud raro in manuscriptis codicibus non voces solum, sed quandoque versus, interdumque plures, velut docti norunt.
 
 
-[0717A] {#pl.7.0717a}
+[717A] {#pl.7.717a}
 Communi consilio omnium . Firmantur quae jam ad has voces diximus, versione Anglica, by the concurring advices of all the four, communi illorum quatuor consensu; cum non alios palam intellexerit ejus auctor, quam quos Diocletianum, Herculium, Constantium et Galerium vocitavimus. Confer Eusebii locum de martyribus Palaestinae, in quo Procopius a praeside jussus libare quatuor regibus, τοῖς βασιλεῦσι τέσσαρσι σπένδειν, illi ipsi quaternioni libare jubetur.
 Quid opus est consilio, etc. Galerii verba Diocletiani propositionem respuentis, sicut clarissimi interpretes plus minus explanare non obliti sunt.--Legendum: Quid opus est, inquit, consilio?.. [GALE].
 Illis duobus. Maximiano Herculio et Constantio.[TOLLIUS] .--Item versiones, aliis verbis.
 Ita plane. Nam illorum filios nuncupari necesse est. Sequitur ergo perspicue (quod optime vidit Baluzius: sed alii obscurant, propter quos haec retractanda) propositum fuisse a Diocletiano, ut filius Herculii Maxentius, et Constantii filius Constantinus fierent Caesares, ne principum filii privati viverent. Et manifestum quoque non esse igitur ea verba Diocletiani, sicut credidit Maucroixius, vel hujus Scriptoris, quod alter celeberrimus interpres censebat, sed Galerii Diocletianeum illud consilium deridentis. Et vero nonne, ut Diocletiano possent tribui, oporteret, verbi gratia, praecessisse: « Quid opus est consilio, cum futurum sit illis duobus gratissimum quicquid nos fecerimus? » Et nonne rursus, ut huic auctori cum aliqua veri similitudine tribui possent, sic saltem esse deberent: Atque sane illorum filios nuncupari necesse erat; cum verbo, inquam, temporis imperfecti, quod historico suum de re praeterita judicium interponenti conveniret. At habemus e contrario per praesens: Ita plane. Nam illorum filios nuncupari necesse est: quod jam nulla ratione judicantis historici queat esse, sed evidenter hominis alterum cum sannis excipientis sermo est.
 
 
-[0717C] {#pl.7.0717c}
+[717C] {#pl.7.717c}
 Erat antem Maximiano, etc. Seni nempe, ut recte interpretes suppleverunt.
 Maxentius. Ferus audit apud Aurelium Victorem, et inhumanus, nulli carus, ne patri aut socero quidem Galerio. Edition. Oxon. et Cant.
 Hujus ipsius Maximiani gener. Hoc est, hujus gener ipsius Maximiani Caesaris, de cujus cum Diocletiano conflictione nunc agitur, ait tacite noster Cecilius. Qui quanto tamen melius scripsisset: Erat autem Maximiano seni filius Maxentius, junioris Maximiani gener; quae vis anglicae versionis. Vel, Erat autem Maximiano seni filius Maxentius, Galerii gener, quomodo Maucroixius interpretatus est.
 Solitus sit adorare. Id est, vertente Maucroixio, honorare. Quam interpretationem, etsi nostrarum partium hominibus non inutilem, qui similem nimirum jamdiu et merito in multis Veterum locis, proposuerunt, et contra adversarios defenderunt, hic tamen nullo modo possumus admittere, ob delatum olim aliquot imperatoribus adorationis honorem proprie dictae. Aurelius Victor in Caesaribus: « Diocletianus primus omnium Caligulam post Domitianumque Dominum dici passus, et adorari se appellarique uti Deum » Vopiscus in Saturnino: « Cum cogitare coepisset, tutum sibi non esse, si privatus viveret, deposita purpura ex simulacro Veneris, cyclade uxoria militibus circumstantibus amictus et adoratus est; » ea vice scilicet, cum Diocletianus voluerit perpetuo adorari. Adde tralationem anglicam: he would not pay the wonted respect of adoration. Dubitavi aliquando, annon vulgatae lectioni solitus sit, praeferri deberet haec altera, solitus esset, eaque facile ex us et sit eruenda. Judicent docti.
 
 
-[0717D] {#pl.7.0717d}
+[717D] {#pl.7.717d}
 Constantinus, sanctissimus, etc. Elogium longe Christianismo antiquius. Cicero Philipp. XIII: « Ignorans (Antonius) quaecumque falso diceret in sanctissimum adolescentem (Caesarem), ea vere recidere in memoriam pueritiae suae. » Idem pro Flacco: « Quem vos modestissimum adolescentem, provinciae maximae sanctissimum virum . . . cognoverunt. » Et ibidem rursus: « Homines sunt tota ex Asia frugalissimi, sanctissimi, a Graecorum luxuria et levitate remotissimi. » Quae postrema exempla ideo magis afferenda mihi visa sunt, quod cum illa, quid per sanctissimum seu virum, seu adolescentem intelligere oporteat, non obscure moneant, hominem nempe singulari virtute praeditum, quod et proprie sonat versio anglica in nostro loco, in eodem tamen Maucroixius diversissima notione adolescentem magnae spei verterit.
 
 
-[0718A] {#pl.7.0718a}
+[718A] {#pl.7.718a}
 Illo fastigio dignissimus. Id est, alto illo Caesareae dignitatis gradu, in quem novos homines promoveri opus erat.
 A privatis et optaretur. Imo potius, a privatis exoptaretur. [GALE] .--Quod et ego jam pridem legendum conjeceram.
 Eratque tunc praesens. Clare audiat Tollius. Nam non soli ergo agebant inter se imperatores quae in ea Galerii aggressione tractarunt. Scio, secundum utramque tralationem, Constantinum fuisse duntaxat alicubi praesentem in aula Diocletiani; hoc est, inter aulicos, in loco plus minus distante ab eo, ubi de istis socer ac gener disceptabant, non vero in eodem cum illis. Sed quorsum hac aut illa verborum adjectione absentem facere Constantinum a colloquii loco, cum ex auctore nostro, si ut extat sumatur, fuerit manifeste in eo ipso praesens, neque ulla etiam afferri possit ratio, cur non aeque praesens extiterit ibi loci, ac Daia, quem mox Galerius indigitabit suo socero?
 
 
-[0718B] {#pl.7.0718b}
+[718B] {#pl.7.718b}
 Quid ergo fiet? Diocletiani verba; nostro nempe, sicut ante monui, redeunte nunc ad reliquam coeptae disputationis seriem, post prolixam satis digressionem, in qua curiose explicandum credidit, quos breviter Caesares Diocletianus Galerio nominasset de communi omnium sententia legendos.
 
 
-[0718C] {#pl.7.0718c}
+[718C] {#pl.7.718c}
 Ille, inquit, dignus non est. Haec jam verba Galerii, per illum, de quo loquitur, Maxentium intelligentis. Ille . . . dignus non est. Scilicet Maxentius. [TOLLIUS].--Recte; optimeque etiam interpretes, qui pronominis loco, nomen ipsum substituerunt. Quod cur Galerius itidem non fecerit, si quis roget, responsio est, non fuisse pariter necesse, quoniam cum directa Diocletiani propositio, quam noster partim suppressit, partim in indirectam mutavit, haec propemodum fuisset: « Supererit, ut communi omnium consilio Herculii filius Maxentius, et Constantii filius Constantinus Caesares legantur: » potuit paulo post Galerius super Maxentio sine ulla sermonis obscuritate, Ille dignus non est, regerere, quia qui primus nominatus fuerat a Diocletiano Maxentius erat.
 Hic vero et amabilis est, etc. Responsio Diocletiani pugnantis jam tantum pro Constantino, quem Diocletianus, quo tempore Hic vero et reliqua reponebat, digito monstrabat, praesentem quippe, sive propius adstaret, sive non. De illo certe Diocletianus ut praesente loquebatur, si non simul Constantinus ostendebatur. Quare nollem, interpretes Constantinum nominare maluissent, quam vim pronominis servare et exhibere.
 
 
-[0718D] {#pl.7.0718d}
+[718D] {#pl.7.718d}
 Ut patre suo melior et clementior judicetur. Id est ut vel suo patre melior, etc., quod optime explicatum a Maucroixio. Nam revera Constantini pater Constantius bonus fuit princeps ac mitis. Noster capite 20: « Constantium, quamvis priorem nominari esset necesse, contemnebat, quod . . . natura mitis esset, etc. »
 Illumne saltatorem, temulentum, etc. Invidiosissima haec et a scena petita. Ita Clitipho apud Terentium Heautontim. extremo. [TOLLIUS].
 Fideliter praebuit. Leg. praefuit. Editio Oxon. an. 1680, p. 108, in emendationibus, quae serius occurrerant. Item Gale, Allix. Aliter Cuperus, Columbus.
 
 
-[0719A] {#pl.7.0719a}
+[719A] {#pl.7.719a}
 Misi ad Maximianum. Subaudi Herculium, vel senem, cum interpretibus.
 Ut ab eo induatur. Juvenalis, Dictatorem induit uxor. [GALE].--Caetera, quae hic opus sunt, petenda e Baluzio, Cupero et Columbo.
 Ostendens Daiam. Qui tunc igitur ipse quoque praesens erat, et sub eorum oculis, si non manibus.
@@ -1832,12 +1831,12 @@ Adolescentem quemdam semibarbarum. Inclinat multum animus, ut credam, scriptum p
 Maximinum. Vide Baluzium, ad jusserat Maximinum; item ad ostendens Daiam.
 
 
-[0719B] {#pl.7.0719b}
+[719B] {#pl.7.719b}
 Jam et ipsi. Legendum: Nam et ipsi. [GALE].--Item reverendissimus episcopus Sarisberiensis, ut ex hac illius versione apparet, For Diocletian, etc. ad verbum: Nam et ipsi Diocletianus.
 Nomen ex parte mutaverat hominis causa. Legendum: ominis causa. Edit. Oxon. et Cant., quas secutus est Galeus.--Loco horum verborum, hominis causa, legendum cum editione anglicana, ominis causa. Quare ex hac emendatione ,quae certissima est, discimus, Diocletianum, quando Galerium Armentarium hoc anno 292 Caesarem renuntiavit, ei nomen ex parte mutasse, eumque Galerium Maximianum fausto, ut sibi videbatur, omine vocari praecepisse, quia Maximiani cognomento Herculii erga se fides nunquam defecerat. Quo exemplo motus Galerius Maximianus anno 305, quo Daiam Caesarem dixit, huic ex toto nomen mutavit, eumque de suo nomine Galerium Maximinum appellari voluit. Galerius enim Maximinus sorore Armentarii progenitus, vero nomine ante imperium Daza dictus, inquit Victor in Epitome. Indeque factum, ut nec Armentarii, nec Dazae nomina in nummis, inscriptionibus, caeterisve monumentis publicis unquam legantur.[PAGIUS] , ad annum Christi 292, num. 2, et 304, num. 3.
 
 
-[0719C] {#pl.7.0719c}
+[719C] {#pl.7.719c}
 Quia Maximianus. Nempe Herculius. [PAGIUS], ad annum Christi 304, num. 3.--Quia Maximianus. Forte, quia Maximiano, etc. [BOHERELLUS].
 Tu videris. Formula improbantium aliquid. Nil frequentius apud Tertullianum et hujus saeculi scriptores.[TOLLIUS] .
 Accesserit. Potius, acciderit. [GALE].
@@ -1847,86 +1846,86 @@ CAPUT XIX.
 Proceditur, etc. Hoc est, cum magna pompa, et quales, verbi gratia, in consulum processibus spectari solebant, exierunt Nicomedia Diocletianus et Galerius Maximianus prima die maii, versus locum, de quo mox noster post paucula. Confer Cuperum, ad procederet consul. Proceditur, pro procedunt; principes nempe modo nominati cum suis. Sic in sequentibus, Eo pergitur, pro eo pergunt, simili sensu; et sub finem capitis, Tum descenditur, pro Tum descendunt: quibus alia multa possent adjici.-- Tout étant arrêté, le premier de mai l' on en vint à l' exécution. [MAUCROIX] . Quasi dicas, quod ita constituerant, kalendis maiis ad rem contulerunt.-- All things being thus concerted in secret, on the first of may this great affair came to be declared. Versio anglica. Ac si nunc latina sint, quae cum ea ratione secreto constituta fuissent, kalendis maiis aperte ac palam facta sunt. Quorum sensuum vereor valde ut alteruter possit placere.
 
 
-[0719D] {#pl.7.0719d}
+[719D] {#pl.7.719d}
 Constantinum omnes intuebantur. In ipso nempe processu, hoc est, dum iter adhuc haberetur in locum proxime describendum, sparso in vulgus rumore, novos ea die Caesares creatum iri. Atque omnes hic, ut alibi saepius, sunt plerique omnes: nisi quod nunc intelliguntur plerique omnes eorum qui comitabantur principes, et illos eo, quo pergebant, deducebant.
 
 
-[0720A] {#pl.7.0720a}
+[720A] {#pl.7.720a}
 Nulla erat dubitatio. Quin scilicet Constantinus fieret Caesar; quod novum nimiae brevitatis exemplum in hoc scriptore, recteque adeo vitatum ab interpretibus. Personne ne doutait de son élévation. [MAUCROIX] .-- Not doubting but the nomination must fall on him. Tralatio anglica.
 Priores militum. Imo, primores militum, ut capite 21, primores etiam civitatum, etc. Gale et Columbus.
 Extra civitatem. Extra Nicomediam. Maucroixii versio. Quod Pagius firmat.
 In cujus summo Maximianus ipse purpuram sumpserat. Id est, Maximianus Herculius, qui usque ad annum 286, Caesar fuerat, et eo anno, rerum publicarum necessitate exigente, Augustus dictus, et tribunitia potestate exornatus, ut ex antiquis lapidibus constat. Facta ea nuncupatio die kalendis aprilis, ut in Fastis Idacii legitur, idque Nicomediae extra civitatem ad millia fere tria, ut nos docet Lactantius, libro de Mortibus Persecutor. capite 19, ubi de abdicatione Diocletiani et ejusdem Herculii loquens, ait: « Erat locus altus extra civitatem ad millia fere tria, in cujus summo Maximianus ipse purpuram sumpserat, etc. » Prope Nicomediam itaque ea nuncupatio facta, ut, antequam liber de Mortibus Persecutorum lucem vidisset, collegerat clarissimus Norisius ex l. 6, De fide instrum. dat. Nicomediae 13 kalendas februarias Maximo II, et Aquilino: hoc nempe anno 286 quo Maximianum kalendas aprilis Diocletianus Nicomediae in Hibernis morans, ac bellum adversus Persas ibidem adornans Augustum renuntiavit. [PAGIUS], ad an. Chr. 286, num. 2.
 
 
-[0720B] {#pl.7.0720b}
+[720B] {#pl.7.720b}
 Maximianus ipse. Id est, Armentarius. Edit. Oxon. et Cant. Quae proinde non Maximianum Herculium cum Pagio et Norisio, sed Galerium cum Maucroixio intellexerunt. Vide, ut nostri breviloquentia eruditos in contrarias partes egerit; quamque adeo vere scripserit Horatius: Brevis esse laboro; obscurus fio. In Maucroixii revera tralatione ne nomen quidem Maximiani cernitur, verum unica Galerii appellatio. Au haut de laquelle Galérius avait été honoré de la pourpre.
 
 
-[0720C] {#pl.7.0720c}
+[720C] {#pl.7.720c}
 Purpuram. Adjicit versio anglica, imperatoriam; the imperial purple, sive eo tantum consilio, ut hic loci de Herculio Maximiano imperatore sermonem esse sciamus, non de Galerio Maximiano Caesare; sive simul aliquid discriminis ponendo inter imperatorum purpuram, et purpuram Caesarum.
 Cum Jovis signo. Id est, cum Jovis statua. Ambo interpretes, a quibus merito non alius abit Cuperus.
 Concio militum convocatur, inquit senex, etc. Locus indubie mendosus, et cujus correctio multiplici ratione a viris doctis tentata, ut nostro modo exhibemus:
 Concio militum convocatur. In qua senex cum lacrymis alloquitur milites. Edit. Aboensis.-- Convocatur. Recipit senex cum lacrymis. Alloquitur. Anonymus ad Col.-- Convocatur. Consurgit senex cum lacrymis; alloquitur. [TOLLIUS].-- Convocetur, inquit senex cum lacrymis. Alloquitur. [GALE].
 
 
-[0720D] {#pl.7.0720d}
+[720D] {#pl.7.720d}
 Inquit senex. Alii (nimirum Columbus) in qua senex, scilicet concione: sed verbum asyndeton desideratur, uti narratio postulat. Lege igitur, consurgit senex. [TOLLIUS] .--Qui aliter, credo, pronuntiasset, si ultimam conjecturam vidisset.
 Alloquitur milites se, etc. Potius, alloquitur milites, se invalidum esse . . . [GALE].--Posita caeteroqui, quam nunc representabamus, distinctione post lacrymis.
 Requiem post labores petere. Elegantius, puto, fuisset, se requiem, etc. Mirumque ni τὸ se a postrema praecedentis vocis syllaba fuerit absorptum.
 Summa omnium expectatio quid, etc. Distinguit editio Aboensis, Summa omnium expectatio, quid afferret; quo et pacto interpungebat clar. Galeus.
 
 
-[0721A] {#pl.7.0721a}
+[721A] {#pl.7.721a}
 Pronuntiat Severum et Maximianum Caesares. Severus et Maximinus anno CCCV Caesares nuncupati sunt, non vero anno currenti (306), ut ex iis, quae anno 304, diximus, certum redditur. Praeterea ea creatio non in Italia, ut perperam Socrates, quem Baronius sequitur, sed Nicomediae facta, ut ibidem ex Lactantio lib. de Mortibus Persecutorum ostendi. Una itaque eademque die, scilicet kalendis maiis anni 305 Diocletianus et Herculius abdicarunt, et Galerius ac Constantius Augusti, Severus vero ac Maximinus Caesares appellati, ut eo in loco demonstratum. Errarunt tam Socrates et Theophanes, quam Eutropius, qui scribunt, Galerium utrumque non creasse, nisi postquam in Italiam adventavit. Errat et Idacius in Chronico, dum abdicationem anno 304, kalendis aprilis factam dicit, quae omnia ex iis, quae jam in medium attulimus, certa sunt.[PAGIUS] , ad an. Ch. 306, num. 4.--Adde eumdem ad an. 304, num. 5 et 6, itemque Baluz.
 
 
-[0721B] {#pl.7.0721b}
+[721B] {#pl.7.721b}
 Obstupefiunt omnes in tribunali. Constantinus astabat susum. Mea sententia, longe melius cum Columbo atque anglica versione post omnes, simul vero nobiscum post astabat distinxeris, in hunc modum: Obstupefiunt omnes. In tribunali Constantinus astabat. Sus . . . . . Ratio prioris distinctionis videri ex parte potest apud Columb., ex parte autem, hujus capitis initio his verbis: Constantinum omnes intuebantur . . . . . Milites qui aderant, et priores militum electi et acciti ex legionibus, in hunc unum intenti gaudebant, etc. Posterioris rationem proxime subjicimus.
 Susum. In superiori parte. Susum veteres dicebant, pro sursum. Edit. Ox. et Cant. post Baluzium ex Dufresnio.-- Susum. An sursum? Id probabile. [ALLIX].-- Susum. Ita Veteres, pro sursum. [PAGIUS].--Mihi neque astabat susum, neque astabat sursum legi posse videtur. Quoniam si alterutrum, legeretur, adstitisset ergo Constantinus in superiori parte tribunalis, uti explicant. At quomodo potuisset ibi obstaculo esse, ne Daia, qui Galerio Maximiano a tergo erat, in medium protraheretur? Repelli enim oportuit Constantinum, quo id fieret, pergente mox nostro: In conspectu omnium Maximianus manum retrorsum extendens protraxit a tergo Daiam, Constantino repulso, etc. . . . . constituit in medium. Patet omnino, Constantinum nequaquam in superiori parte tribunalis, ut viri docti per suum susum vel sursum intelligunt, adstitisse: sed adstitisse proprie, id est, dextrum vel sinistrum Maximiani nostri latus clausisse; adeo ut Daia, qui a tergo aderat, non posset commode in medium protrahi, nisi repulso prius Constantino. Praeter quam quod, cum superiorem tribunalis partem memorant, planissime innuunt tribunale fuisse declive, seu devexum, et in anteriori portione Diocletianum sedisse vel stetisse cum Galerio, a tergo vero Daiam. Quae hypothesis non allatam tantum difficultatem plurimum auget, sed inde prorsus improbabilis est, quod, ut res sunt, palam sit, Diocletianum non alibi purpuram deposuisse, quam ubi Maximianus ipse sumpserat, de quocumque tandem Maximiano volueris intelligere. At, quod jam vidimus, sumpserat illam alteruter Maximianus in summo loci alti, tribus millibus a civitate distantis; eodemque, ut novi Caesares pronuntiarentur, perrectum est: ibidemque adeo tribunale non declive sane constructum, sed pro situ loci rectum planumque, absque omni parte superiori vel inferiori. Debet ergo τὸ susum schedae veteris connecti, quale est, cum sequentibus, si quis ex illo sensus confici possit, quod non credo; vel in aliquid aliud mutari, secundum exempla quae mox, et post pauca iterum, subjiciemus.-- Susum. Lego confusus, ut sit, Constantinus astabat confusus. [GALE].
 
 
-[0721D] {#pl.7.0721d}
+[721D] {#pl.7.721d}
 Sciscitari, vel haesitare, etc. Legendum, instare. [VOSSIUS] .-- Sciscitari est a conjectura viri doctissimi (Baluzii nimirum). Ms. stare, et in margine haesitare. Scripturam quae in margine habetur, non damnem. Est enim haesitare Latinis dubitare. Cum inter se, hoc est apud se, in animis dubitarent. Sciscitari nimis longe a vestigiis veteris codicis abest. [GRAEVIUS].-- Sciscitari. Rectius illud, quod eruditissimus Baluzius in margine codicis reperit, haesitare. Vix enim hic sciscitationi locus est ob principum reverentiam silentium imperantem. Puto autem excidisse voculam illi, ut fuerit: Haesitare illi intra se. [TOLLIUS] .--De sciscitatione quid vir doctissimus dicat, audio, nec contra hisco. Sed si ob principum reverentiam nullus erat locus sciscitationi, erat certe susurrationi. Quare jamdiu ex duabus vocibus susum stare conficiendum credimus susurrare. Tunc repente pronuntiat Severum et Maximinum Caesares. Obstupefiunt omnes. In tribunali Constantinus astabat. Susurrare inter se, num Constantini immutatum nomen esset. Quasi aliis verbis noster scripsisset, concionem totam miris modis ad Severi et Maximini nomina obstupuisse: cum videlicet non Constantinum, in quem unum paulo ante intenti gaudebant, optabant, et vota faciebant, renuntiari Caesarem audivissent, sed Severum, et nescio quem Maximinum; continenter vero, eo ipso quod neminem, qui Maximinus appellaretur, cognoscerent, et Constantinum ad alterutrum latus Galerii adstantem viderent, in suspicionem venisse de mutato forsan Constantini nomine in Maximinum, simulque susurrasse inter se: « Num Constantini nomen mutatum est, et ille deinceps Maximinus vocandus? » Favet egregie versio Anglica. All people were amassed; and since Constantine was standing by, some began to ask whether he had changed his name into Maximin.
 
 
-[0722B] {#pl.7.0722b}
+[722B] {#pl.7.722b}
 Protraxit a tergo. Non dissimiliter Livius, libro VIII, de Bello Punico: Nudi in medium protrahebantur. Sunt enim proprie in istis exemplis protrahere et protrahi, antrorsum trahere et trahi; tirer en avant, inquiunt quotidie nostrates. Nec alia vis ejusdem praepositionis in progredi apud Ciceronem, ubi post Quintum Fabium Labeonem, seu quem alium, dicit, « ut regredi, quam progredi mallent; » vel inferius apud nostrum capite 11 in promoti: « Ac ne impetu populi de carnificum manibus raperentur, promoti militari modo, etc. » Locum vide et notas.
 
 
-[0722C] {#pl.7.0722c}
+[722C] {#pl.7.722c}
 Et exutum vestem privatam. Ita hodie Baluzius, pro, et exuto vestem privatam, quae veteris codicis lectio, eaque prima vice a viro clarissimo repraesentata, et post illum a reliquis editoribus. Hinc natae quae sequuntur emendationes cum adjunctis notulis.--Lege, Exutum. Hoc enim refertur ad Maximinum,[BALUZIUS] , ad calcem edit. Paris. --Lege, Exutum. Refertur quippe ad Maximinum sororis Galerii filium. Editio Ox. an 1630. Item Cant. an. 1685.--Lege, Exutum veste privata; refertur quippe, etc., ut modo. Sparkius, in edit. Oxon. 1684.--Sparkium omnium melius emendasse, indicant proxima ista, purpuram . . . qua se exuit.
 Constituit in medium. Quidni potius constituit in medio, sicut tot locis apud Ciceronem, et alios, ponere in medio, proponere in medio, et sexcenta id genus? Videtur sane ultima littera vocis medium originem suam primae litterae sequentis vocabuli debere, quod mirari est.
 
 
-[0722D] {#pl.7.0722d}
+[722D] {#pl.7.722d}
 Huic purpuram Diocletianus injecit suam, qua se exuit. Purpuram Nicomediae deposuit Diocletianus ipsis kalendis maiis anni 305, teste Lactantio, cui etiam consentit sui oblitus Eusebius . . . Quanquam autem instar omnium unus sit habendus Lactantius, sunt tamen et alia, quae fidem ejus hac in causa commendant. [DODWELLUS], dissert. Cypr. XI, num. 73.--Unde tu, quaenam alia intelligat et afferat, debes petere: longiora quippe, quam ut huc transcribantur.
 Huic purpuram, etc. Purpuram diximus deposuisse Diocletianum A. D. 305 aprilis 1, si Idatium, maii 1, si Lactantium audiemus. Eodem illo die factus est Caesar Maximinus. Eadem enim purpura, qua se exuit, illum induit Diocletianus; quod factum etiam innuit Lactantius in alio Caesare Severo a Maximiano Herculio. Et tamen alium illi ab utrisque natalem tribuit Eusebius Novembris 20 eumdem scilicet, quem Diocletiano Lactantius; nisi forte quid mysterii illis verbis subesse suspicemur, κατὰ τὴν λεγομένην αὐτοῦ γενέθλιον ἡμέραν, quasi diceretur duntaxat, non item vere fuisset ejus natalis . . . . . Certum e Lactantio, uno eodemque non anno modo, sed et die deposuisse Diocletianum, suscepisse Maximinum. [DODWELLUS] eadem dissert. Cyp. XI, num. 78.
 
 
-[0723A] {#pl.7.0723a}
+[723A] {#pl.7.723a}
 Diocles iterum factus est. Redeundo nempe ad vitam privatam, quam ante imperium, et cum adhuc Diocles vocaretur, duxerat. Sed simulne Diocletianus, ut in anglica versione traditur, ad antiquum nomen rediit adeo ut nollet amplius nisi Diocles appellari? Aut num etiam post imperii abdicationem a se vel ab aliis Diocletianus, ut in isto Hieronymi loco, vocatus est: Diocletianus haud procul a Salonis in villa sua Spalato moritur? Digna res certe, in quam penitissime inquirat clarissimus episcopus Meldensis, Bossuetus, qui uno loco, fatalem numerum bestiae Apocalypticae in Diocletiani nomine reperiri posuit, alibi vero, eumdem ex numeralibus litteris τὸ Diocles Augustus eduxit, atque oculis subjecit in hunc modum, DIoCLes AVgVstVs, DCLXVI. Mihi constat, nullum unquam fuisse proprium nomen Diocletiano, sive dum adhuc foret privatus, sive postquam imperio potitus est, sive denique post imperii abdicationem, in quo, si ad numerales Latinorum litteras e celeberrimi praesulis methodo respiciatur, fatalis, quem vocat, numerus inveniatur. Et vero ante imperium, ut noster supra ponebat, vocabatur DIoCLes: in qua voce numerales litterae, quas ideo majusculas excudi curavimus, conficiunt duntaxat DCLI. Post imperium autem, hoc est, imperium adeptus, haud amplius Diocles, sed Diocletianus, ut omnes norunt, appellabatur: cujus rei vel hic scriptor eximius testis, apud quem quoties de rebus ad imperium Diocletiani pertinentibus agitur, Diocletianus ubique nuncupatur, nuspiam Diocles. Vide capita 7, 9, 12, 14, 17, 18, et hoc ipsum paulo ante. Sed jam ex nomine DIoCLetIanVs nullo pacto numerus DCLXVI, verum hic tantummodo DCLVII, emergere potest. Ac denique post depositam a Diocletiano purpuram, vel is iterum prisco more Diocles, vel adhuc secundum recentiorem appellationem, Diocletianus nominabatur; quae ambo, sicut apparet e praecedentibus, nunquam erunt explendo bestiae numero sufficientia.
 
 
-[0723C] {#pl.7.0723c}
+[723C] {#pl.7.723c}
 Scio, si ex integris Meldensis episcopi hypothesibus 10 addita semel fuerit privato nomini. DIoCLes dignitatis vox aVgVstVs, appariturum repente, sicut loquitur, numerum DCLXVI. Sed ne multa, quis in hoc argumento ferre possit dignitatis vocem aVgVsVs aliter conjungi et repraesentari litteratis hominibus, quam sit ex omnibus veterum monumentis copulanda et exhibenda, in quibus scilicet nuspiam, contra quam falso innuit vir doctissimus, invenias de Diocle imperium adepto, Diocles Augustus, sed vel Diocletianus Augustus, ut apud Spartianum: In animo mihi est, DIOCLETIANE AUGUSTE, tot principum maxime, etc. Quibus paria apud Capitolinum in fine Veri et Macrini invenies, vel imperator Diocletianus Augustus, quomodo semper in codice tituli legum, quas Diocletianus, sive solus, sive cum Maximiano Herculio promulgavit. Codicis, verbi gratia, libro VIII, titulo 7: Imperator Diocletianus Augustus Camerio. Invitus agere vel accusare nemo cogatur. Et titulo 11, libro I: Imperatores Diocletianus et Maximianus Augusti. Sicque alibi mille locis. Atqui numerus, qui Latinis ex DIoCLetIanVs aVgVstVs oritur, adeo non est DCLXVI, ut sit DCLXXII, et qui pariter apud est eosdem ex IMperator DIoCLetIanVs aVgVstVs, consurgit, adeo rursum non est Apocalypticus, ut sit fere triplo major, hoc est, MDCLXXIII. Fallit ergo, falliturque vir clarissimus. Actumque hoc ipso de toto ferme illius Commentario in Apocalypsin, qui confutata nunc hypothesi potissimum nititur 11 .
 
 
-[0724A] {#pl.7.0724a}
+[724A] {#pl.7.724a}
 Tum descenditur. An e monte, sicut addidit Maucroixius? Praeferam e tribunali. Proxima quippe mentio tribunalis est. Multoque verisimilius magnas illas, quas in ea scena vidimus, personas, Diocletianum, Galerium, Daiam, praecipue intelligi, quam easdem cum cunctis insuper spectatoribus, quod videtur Maucroixius innuisse: On descend de la montagne . . .
 
 
-[0724B] {#pl.7.0724b}
+[724B] {#pl.7.724b}
 Per civitatem. Et hic quoque Maucroixii versio pro appellativa voce civitatis, proprium Nicomediae nomen posuit; et ad ejus imitationem Anglica, thro Nicomedia.
 Veteranus rex. Utpote qui per viginti annos regnaverat. Ex hoc capite constat, quae Diocletiano fuerit causa imperio se abdicandi, cujus historiae arcana primus aperuit Lactantius. Siquidem consilium illud ceperit post persecutionem commotam, reditum a Roma, et peracta vicennalia, cum illum difficilis morbus mentis suae statu demoverit. Edit. Oxon. et Cant.
 Statim Scutarius. Glossaria Labbaei, Scutarius, ἀξίωμα στρατιωματικὸν φέρων ἀσπιδοποιός. Vox itaque geminae significationis, modo scutorum fabricotorem denotans, quod huic loco convenit, modo hominem militari dignitate praeditum, et quem sine dubio eaedem Glossae paulo post Scutigerulum, Graece ὁπλοφόρον, nominant; quod jam ab hoc loco non alienum interpretes de gregario milite acceperunt. Verum contra alibi eadem Glossaria, Scutarium, ἀξίωμα στρατιωματικόν.
 
 
-[0724C] {#pl.7.0724c}
+[724C] {#pl.7.724c}
 Protector. Glossae Basilicae, Πριμοσκουτάριοι, ὑπερασπισταὶ, οἳ νῦν λεγόμενοι Προτίκτορες. Est autem protector, stipator imperatoris. Institutus est hic ordo a Gordiano juniore. [SPARKIUS], in edit. Oxon. anni 1684, idque, ut ipsemet adjecit, ex Suicero.--Protector. Glossae Basilicae, Πριμοσκουτάριοι, ὑπερασπισταὶ, οἳ νῦν λεγόμενοι προτίκτορες. Primoscutarii, defensores, qui nunc dicuntur protectores. Dicti autem sunt protectores, eo quod principis latus protegerent. Institutus est hic ordo a Gordiano Juniore. Vide Gloss. Meursii; et Vales. Not. in Amm. Marcel. p. 34 edit. Parisiensis 1681. Anonymus auctor editionis Cantabr.
 Videant vero lectores φιλαληθέστεροι, an quod ita viri docti post Cedrenum ponunt, protectorum ordinem institutum fuisse a Gordiano Juniore (habet enim inter alia Suiceri locus: Instituti sunt a Gordiano Juniore, ut auctor est Cedrenus, p. 211: Μετὰ δὲ τούτον ἐβασίλευσεν Ἰουνίωρ μῆνας τρεῖς, ὃς πρῶτος ἐποίησε Κανδιδάτον, καὶ προτίκτορας. Post hunc, nempe Pupienum, imperavit Junior menses tres. Is primus instituit candidatos et protectores, non una sit ex iis rebus, quarum causa Casaubonus de Gordianis agens exclamaverit: Cedrenus vero quas nugas blaterat in historia Gordianorum? Spartianus enim in Caracallo, qui ante Juniorem Gordianum imperavit, protectores Caracallo tribuit. Verba sunt: Per Thracias cum praef. praet. iter feci. Inde cum in Asiam trajiceret, naufragii periculum adiit, antemna fracta, ita ut in scapham cum protectoribus descenderet.
 
 
-[0725A] {#pl.7.0725a}
+[725A] {#pl.7.725a}
 Protector. Garde du corps. [MAUCROIX].--Qui ita propriam vim vocis nostratibus accurate expressit.
 Accepit Orientem calcandum. Possint haec et similia plura juventuti velut exempla invidiae concitandae proponi. [TOLLIUS].--Simile apud Ciceronem Philipp. 2: In eodem vero tribunatu, cum Caesar in Hispaniam proficiscens, huic conculcandam Italiam tradidisset, quae fuit ejus peragratio itinerum?
 Jam non pecorum, sed militum pastor. Ita fere Christus discipulos allocutus est Petrum et Andream, Matth. IV, 19, Δεῦτε ὀπίσω μοῦ, inquiens, καὶ ποιήσω ὑμᾶς ἁλιεῖς ἀνθρώπων. [TOLLIUS].
@@ -1937,175 +1936,175 @@ Maximianus. Pro quo Galerius apud Maucroixium, ne qua, ut apparet, errandi foret
 Postquam senibus expulsis. Id est, explicante eodem Maucroixio, post abdicationem Diocletiani et senis Maximiani.
 
 
-[0725B] {#pl.7.0725b}
+[725B] {#pl.7.725b}
 Quod voluit et fecit. Maximian having now effected which he had projected. Tralatio anglica. Unde vel in eorum oculis, qui anglice nesciunt, stabilitur optima Columbi emendatio, τὸ et fecit in effecit mutantis.
 Se jam solum totius orbis, etc. Hoc est, totius imperii Romani, secundum anglicam versionem, quam Maucroixianae praeferendam esse sequentia ostendunt.
 Esse ferebat. Vix credam ita primo fuisse exaratum. Malim esse rebatur: quod et videri possit Maucroixius legisse: Galerius se crut maître de l' univers.
 Quod et natura mitis esset. Elogium, quo mirum sane foret Constantium Chlorum, hic loci cohonestatum esse, si, ut nuperrime a clarissimo Apocalypseos interprete, Meldensi episcopo, ita ab hoc scriptore is Constantius inter majores Ecclesiae persecutores fuisset putatus. Quid enim minus proclive, imo magis praeter naturam, quam ut eum, quem sese in per sequendis fidelibus nobilitasse credas, natura mitem fuisse cum laude memores? Potius igitur, quoniam nunc noster Constantio Chloro ejusmodi naturam non sine elogio tribuit, et diserte alibi eumdem dissimilem fuisse Diocletiani amborumque Maximianorum posuit, quin et dignum qui solus orbem teneret, quare et ille verum Dei templum, quod est in hominibus, incolume servaverit, neque tandem misere, ut reliqui omnes Dei adversarii, perierit, sed in lecto suo requiem vitae, sicut optabat, acceperit: potius, inquam, visus sit ob ista omnia huic auctori unus esse ex Ecclesiae nutritiis et defensoribus, quam propter nescio quas vanissimas exceptiones, censeatur unus e Christianorum hostibus ac persecutoribus.
 
 
-[0725C] {#pl.7.0725c}
+[725C] {#pl.7.725c}
 Valitudine. Sic capite 22 valitudinis. Caeterae editiones, valetudine. Qua de re consulendus Dausquius in orthographicis, voc. Valetudo, Valitudo.
 Exuere. Supple, purpura, quomodo concise antea capite 18; ut ab eo induatur: ad quem locum pluribus quod oportuit notatum est.
 
 
-[0725D] {#pl.7.0725d}
+[725D] {#pl.7.725d}
 Si a tribus. Suis scilicet imperii collegis.
 Ipse. Id est, explanante merito versione Anglica, Maximianus: cum non jam noster de Constantio, sed de Galerio Maximiano, ut sequentia ostendunt, loquatur.
 Ad omnia regenda. Mihi, pro regenda, non displiceret vicina vox gerenda. Neque aliter, credo, apud Orosium, libro VII, capite 4, pro regi, emendandum geri, id est fieri, his verbis: « Itaque paulatim immutata est illa Tiberii Caesaris laudatissima modestia, in poenam contradictoris Senatus. Nam regi, quaecumque voluntate faciebat, voluptas erat. » Confer Ciceronis locum ex Officiis, ubi cum alii: Ego autem quamdiu respublica per eos regebatur, legant; alii contra, inter quos vir gravissimi judicii Graevius: Ego autem quamdiu respublica per eos gerebatur, malunt.
 Ne filium nominaret, ut postea, etc. Praeferam, ne filium nominaret, et ut postea in Constantii locum nuncuparet Augustum atque fratrem.
 
 
-[0726A] {#pl.7.0726a}
+[726A] {#pl.7.726a}
 Ac substituto Caesare filio suo, etc. Locus nimia brevitate obscurus. Vult certe noster dicere, consilium fuisse Galerio Maximiano, postquam illam semel vicennalium celebrationem absolvisset, Severum ante omnia ex Caesareo gradu ad Augusteum promovere; tum filium suum Candidianum, sic enim mox appellabitur, Caesarem substituere, hoc est, Caesarea Severi dignitate donare; denique, his peractis, imperium, Diocletiani exemplo, deponere. Nondum enim Candidianus, cum haec Galerius proponeret, potestate vel nomine Caesaris gaudebat: sed erat olim Severo Caesari sufficiendus; quare etiam fortassis legendum, ac substituto Caesari filio suo, id est, in locum unius e Caesaribus, quod eum scilicet Galerius pater, non Augustum post vicennalia, alicujus Augusti loco, sed mere Caesarem facere cogitaret.
 Filio suo. E concubina nato. Nam ex Valeria, utpote sterili, nullum suscepit. Edit. Oxon. et Cant.-- Filio suo. Uxor Galerii Maximiani erat Valeria Diocletiani filia . . . Nullum ex ea Galerius Maximianus filium suscepit; sterilis enim fuit, ut docet Lactantius, capite 50. Loquitur itaque hic de Candidiano, qui paulo post nominatur. [PAGIUS], ad an. Ch. 304, num. 6. et 311, num. 12.
 
 
-[0726B] {#pl.7.0726b}
+[726B] {#pl.7.726b}
 Qui tunc erat novennis. Scilicet futurus. Ergo eadem tunc aetate erat Candidianus, qua Maximini filius, capite 1, nempe annorum octo: siquidem ante vicennalia Maximianus diem suum obiit, capite 35.[TOLLIUS] .--Melius sine dubio interpretes, uti et simplicius, qui tunc annos tantum novem natus erat.
 Et ipse deponeret, ita cum, etc. Distingue, et ipse deponeret. Ita cum, etc. [GALE].--Primaeva, opinor, scriptura fuerat, et ipse deponeret, et ita . . . hoc sensu, etiam ipse deponeret, ac deinde, cum Imperii summam, et quae postea.
 Secundum Caesarum nomen. Quia nempe alterum primariumque erat; quod etiamnum imperatores, ad exemplum, verbi gratia imperatoris Octavii Augusti Caesaris, in edictorum titulis usurpabant, ut ex hoc edicto, quod Galerius Maximianus anno Christi 311, emisit, manifestum est: Imperator Caesar Galerius Valerius Maximianus . . . Augustus . . . Et Imperator Caesar Flavius Valerius Constantinus . . . Augustus . . . Et imperator Caesar Valerius Licinianus . . . Augustus, etc. Ideo autem inter alia Caesarum nomen, quando illud sibi sumebant imperatores, primarium dixi, quia non solitarium sumebant: sed, sicut allatus titulus ostendit, disertis Imperatoris et Augusti appellationibus conjungebant, utpote majores illi qui summam rerum tenerent; cum iidem e contrario, quando ad duos minores, qui e Diocletiani dispositione, majoribus adjumento esse debebant, litteras dabant, solitarium Caesaris nomen epistolis suis inscribebant: unde noster supra capite 9: « In tantos namque fastus post hanc victoriam elevatus est (Galerius Maximianus), ut jam detrectaret Caesaris nomen. Quod cum in litteris ad se datis audisset, truci vultu ac voce terribili exclamabat: Quousque Caesar? » Atque hinc ergo in praesentia secundum Caesarum nomen, cum notione quadam minus nobili et secundaria. Ad primariam vero isthaec Theodori Metochitae observatio non male pertineat a Julio Caesare, omnes Romanorum imperatores dictos esse Caesares . . . ἕως Ἰουλίου Καίσαρος, τοῦ μὴ γεννηθέντος· τῆς γὰρ μητρὸς αὐτοῦ θανούσης ἐν τῶ ἐννάτω μηνὶ τῆς ἐγκυμονίας αὐτῆς, τήν κοιλίαν αὐτῆς ἀνατέμνουσι, καὶ σῶον αὐτὸν ἐκεῖθεν ἐκβάλλουσιν, ὅθεν Καῖσαρ ἐλέγετο ἀφ οὗ καὶ πάντες· Ῥωμαῖοι βασιλεῖς Καίσαρες προσηγορεύθησαν.
 
 
-[0726D] {#pl.7.0726d}
+[726D] {#pl.7.726d}
 Hoc consilia ei ostendebant. Sic sane Lactantius non scripsit: ne rure quidem sic loquebantur olim, qui latine loquebantur. Manus Lactantii fuit: Huc consilia ejus tendebant. Ultima syllaba in ejus a priore vitio scribae avulsa adhaesit voci sequenti tendebant, ut primo scriptum fuerit ei ustendebant; inde ostendebant natum. [GRAEVIUS].
 
 ### CAPUT XXI.
 CAPUT XXI.
 
 
-[0727A] {#pl.7.0727a}
+[727A] {#pl.7.727a}
 Adeptus igitur maximam potestatem. Nempe quia Augusteam assecutus, quae jamdiu omnium maxima erat inter humanas. Athenagoras, verbi gratia, initio Apologiae, quam Christianorum nomine imperatoribus M. Aurelio et L. Vero, an Chr. 166, obtulit, inscripsitque (sequor enim in ea re judicium Pagii ac Toinardi virorum eruditissimorum) Αὐτοκράτορσιν, Μάρκω Αὐρηλίω Ἀντωνίνω. καὶ Λουκίω Αὐρηλίω Κομμόδω ἑ ὑμετέρα, μεγάλοι βασιλέων, οἰκουμενη . . . Hoc est, interpretante Gesnero, Imperatoribus, M. Aurelio, etc. Qui vestrum imperium, maximi reges, longe lateque per orbem terrarum agnoscunt. Vel potius ob sequentia, Imperatoribus M. Aurelio Antonino et L. Aurelio Commodo . . . Qua parte, maximi regum, orbis vester est: legendo scilicet, non ἡ simpliciter cum aspero, sed ἧ cum circumflexo insuper, et ἰῶτα subscripto. Adeatur locus. Imo, quo tempore is, de quo hic agitur, Maximianus e Caesare Augustus factus est (agitur autem, ut optime supplevit Maucroixius de Juniore Maximiano seu Galerio), tunc, inquam, Augustorum potestas Caesaream ex Diocletiani dispositione tantopere superabat, ut duo Augusti, secundum nostrum, capite 18, summam rerum tenerent, Caesares vero solum essent adjumento: utque deinde, si quando Augusti et Caesares communi vocabuloβασιλεῖς, id est, Reges vocarentur, quemadmodum, exempli causa, in istis Eusebii de Procopio martyreὡς δὲ καὶ τοῖς βασιλεῦσι τεσσάρσι σπένδειν ἐκελεύετο, Cum vero quatuor regibus libare juberetur ea demum locutio, quatenus ad Augustos pertinebat Βασιλέας τελειοτάτους intelligendos relinqueret, hoc est, reges perfectissimos, seu summos; at nonnisi imperfectos et inferioris ordinis, quatenus spectabat ad Caesares. Qui istam nobis suppeditavit distinctionem, Eusebius est in Historia ecclesiastica, libro VIII, cap. 13, ubi narrans quomodo Constantinus Magnus per milites post patris obitum e Caesaris loco, quem prius occupabat, ad superiorem fuerit promotus, dicit, illum renuntiatum fuisse ab eis Βασιλέα τελειότατον καὶ Σεβαστὸν, Regem perfectissimum et Augustum. Βασιλεὺς Κωνστάντιος . . . τέλος εὐδόκιμον καὶ τρισμακάριον ἀπείληφε τοῦ βίου . . . τελευτήσας. τούτου παῖς Κωνσταντῖνος εὐθὺς ἀρχόμενος, βασιληὺς τελειότατος καὶ Σεβαστὸς πρὸς τῶν στρατοπέδων . . . . ἀναγορευθείς.
 
 
-[0727C] {#pl.7.0727c}
+[727C] {#pl.7.727c}
 Ad vexandum orbem quem sibi patefecerat animum intendit. Locus, mea sententia deteriori modo affectus, quam ut satis sit illum cum Aboensi editione, nec non Pagio et Galeo, in hunc modum distinguere, ad vexandum orbem, quem sibi patefecerat, animum intendit. Interpunges ergo unaque, si mihi credes, emendabis, ad vexandum orbem, quem ipsi patefecerat, animum intendit. Hoc est, eum animum, quem toti orbi, Persarum scilicet consuetudinem, de qua mox, jam inde a reportata de illis victoria, palam et ubique laudando ita patefecerat, ut nullum esset dubium, quin, cunctos olim vellet vexare, ad orbem reapse vexandum applicuit et contendit. Propera quae sequuntur legere.
 
 
-[0727D] {#pl.7.0727d}
+[727D] {#pl.7.727d}
 In servitium se addicant. Servitium nonnunquam, et frequentius servitia, in numero multitudinis, sunt servi ipsi. Cicero Verrina 7, cum interrogasset: « Nulline motus in Sicilia servorum Verre praetore? » Paulo post subdidit: « Et tamen coeptum esse in Sicilia moveri aliquot locis servitium suspicor. » Idem contra Catilinam, orat. 4: « Ad evertenda fundamenta reipublicae Gallos accersivit, servitia conciliavit, Catilinam evocavit. » Alibi rursum: « Sollicitantur Allobroges, servitia excitantur, Catilina accersitur. » Nunc malim per servitium, servitutem intelligere, ob hunc Livii locum: « Rapique in vincula egentem jure libertatis, qui liberum corpus in servitutem addixisset. » Ubi nempe, quod noster addicere se in servitium dixit, interpretante Livio est, liberum corpus addicere in servitutem.
 Tanquam familia. Quin hic per familiam servi proprie intelligendi sint, dubitare non sinunt cum praecedentia verba, ut regibus suis in servitium se addicant, tum quae ante ad ista capitis 14, notavimus, quippe cum familiam Caesaris nemo torqueret.
 
 
-[0728A] {#pl.7.0728a}
+[728A] {#pl.7.728a}
 Ex illo tempore victoriae. Ad exemplum Alexandri M. post devictos Persas adorari se more regum persarum jubentis, in quorum mores desciverat. [TOLLIUS].--Ante et post ex illo temporere victoriae, distingui non immerito volebat Galeus.
 Sic agebat. An potius satagebat? [GALE].--Non credam ego. Nam ut alibi vidimus et monuiamus, haud nostro insolens est, ut duo ista verba agere et facere neutraliter, ac pro eo ipso, quod quotidie Gallica lingua dicimus agir, usurpet. Capite 9, verbi gratia, Exinde insolentissime agere coepit. Ad quem locum, hunc ipsum obiter explicuimus. Addo nunc, confirmationis ergo, simillimum e Cypriani epistolis: « Et in Actis Apostolorum legamus: Turba autem eorum qui crediderant, anima ac mente una agebant. » Denique anglica etiam hujus loci versio oro nobis facit, yet he behaved himself so as etc.
 
 
-[0728B] {#pl.7.0728b}
+[728B] {#pl.7.728b}
 Ut et ipse. Repone, ut et ipsam. [TOLLIUS].--Miror qui istud viro docto factu necessarium visum fuerit, cum vulgata lectio sensum planiorem commodioremque suppeditet: ut et ipse, hoc est, ut ipse quoque, Persicorum regum exemplo, etc.
 Torquebantur ab eo non modo Decuriones. Etsi postea Constantinus legem tulerit, ut liceret Decuriones torqueri in crimine falsi. Editiones Oxon. et Cant.--Post Baluzium, ut inquiunt, ex Baronio: verum, ut ipse quod res est dicam, nimis concise, et vix ad rem, ni caetera, quae illae praeterierunt, e Baluzio adjungantur.
 Egregii ac perfectissimi viri. Quas dignitates honorarias fuisse liquet ex codice Theodos. lib. VI, tit. 37, Spectabilium ordinem a Constantino additum olim diximus ad Zozimi lib. II. Huic tamen loco praecipue lucem dabit geminus alter Lactantii locus l. V Instit. cap. 14: « Nemo Deo pauper, nisi qui justitia indiget; nemo dives, nisi qui virtutibus plenus est; nemo egregius, nisi qui bonus et innocens fuerit; nemo clarissimus, nisi qui opera misericordiae largiter fecerit; nemo perfectissimus, nisi qui omnes gradus virtutis impleverit. » Ut nemini possit in dubium venire, quin Lactantius has voces usurpaverit communi tunc sensu et vulgo recepto. Edit. Oxon. et Cant.
 
 
-[0728C] {#pl.7.0728c}
+[728C] {#pl.7.728c}
 Perfectissimi viri. Quos credendum sane fuisse per ea tempora, de quibus noster loquitur, ex primoribus civitatum, sicut idem diserte ponit, primores etiam civitatum egregii ac perfectissimi viri. Sed adverte, quaeso, ex subjecto codicis titulo De perfectissimatus dignitate, ut postea vel pistores, et ejusmodi homines, Perfectissimatus codicillos impetraverint, et edicendum propterea fuerit, ne fruerentur. « Imp. Constantinus A. ad Paternum Valerianum. Codicillis perfectissimatus fruantur, qui impetraverint, si abhorreant a conditione servili, vel fisco aut curia obnoxii non sint, vel si pistores non fuerint, vel non in aliquo negotio constiterint, nec sibi honorem venali suffragio emerint, nec rem alicujus administraverint.
 
 
-[0728D] {#pl.7.0728d}
+[728D] {#pl.7.728d}
 Et quidem in causis levibus atque civilibus, etc. Locus ab antecedentibus magis quam debuit separatus, nec melius conjunctus cum sequentibus. Quanam enim ratione in causis levibus egregii illi et perfectissimi viri videri morte digni potuerunt? Torti ergo potius in causis levibus atque civilibus. In gravioribus autem et criminalibus, si morte digni viderentur, cruces stabant. Compedes vero parati, si poenam morte minorem promeriti fuisse putarentur. Refingenda ergo omnia in hunc modum, tametsi receptam distinctionem ambae tralationes secutae sint: « Torquebantur ab eo, non modo Decuriones, sed primores etiam civitatum egregii ac perfectissimi viri; et quidem in causis levibus atque civilibus. Si morte digni viderentur, cruces stabant. Sin minus, etc. » Statque pro nobis, ne nescias, et in singulis fere clarissimus Gale.
 
 
-[0729A] {#pl.7.0729a}
+[729A] {#pl.7.729a}
 Sin minus. Pour le moins. [MAUCROIX]. Quasi noster scripserit: « Si morte digni viderentur, cruces stabant, aut saltem compedes parati. » Sed cur saltem compedes, si morte digni? Cur non, inquam, semper cruces? Manifesto itaque non refertur τὸ Sin minus ad verba proxime praecedentia, ut sensus sit, Sin minus stabant cruces: verum, prout ante tetigimus, refertur ad remotiora ista, Si morte digni viderentur, sensusque est: Sin vero poenam aliquam, quae morte minor esset, crederentur meriti. Neque aliud indubie volebat reverendissimus episcopus Sarisberiensis, cum verteret, and for lesser transgressions he put them in Irons. Et propter minores culpas in catenas, vel compedes conjiciebat.
 In Gynecaeum. Gynecaea ex vi vocis loca significare muliebribus destinata operibus, extra controversiam est. Sed hic potius indigitari crediderim infame illud libidinis servitium, quale etiamnum in publico suo lupanari a foeminis exigit Ottomannorum imperator. Neque alia inibi opera praestari, quae statim sequuntur de Maximiani libidine, satis indicant. Edit. Oxon. et Cantab.--Ego vero, cum illa ne intra trigesimum quidem caput invenire potuerim, quae statim sequi dicuntur de Galerii imperatoris libidine, videamque alias propositum proprie huic Auctori capite nostro ostendere, quo pacto Galerius, Augusti semel potestatem adeptus, orbem terrarum vexaverit, et libertatem hominibus abstulerit, longe probabilius censuerim Gynecaeum, de quo nunc agitur, et in quod noster matresfamilias ingenuas ac nobiles raptas esse memorat, textrinum fuisse aliquod publicum, quale jam nobis describet Du Cangius, quam publicum Galerii lupanar, ut laudatae editiones locutae sunt, seu, ut anglica, his Seraglio. Du Cangius itaque, inter caetera, voce Gynaeceum, cum diphthongo in secunda syllaba, quae sine dubio melior ratio scribendi: « Sub imperatoribus Romanis, extitere Gynaecea, seu textrina publica in quibus, Gynaeciarii, opifices ita dicti, vestibus texendis operam dabant, obnoxiae caeteroquin conditionis: adeo ut vice poena in ea interdum loca noxii ac rei amandarentur; quod de viris testatur Sozomenus, lib. I, cap. 8, de foeminis vero Joannes Chrysost. in epistola ad Juniorem viduam, t. VI, pag. 300. » Maucroixio, ut in suae versionis margine annotavit, « Gynaeceum locus fuit in quem ad poenam et ignominiam mulieres concludebantur. »
 
 
-[0729C] {#pl.7.0729c}
+[729C] {#pl.7.729c}
 In stabulo. Praeferam, in sabulo. [GALE].
 Ad quos nullus unquam servus distendi solebat. Id est, ex Maucroixii versione, ad quos ne ullus quidem servus distendebatur, quoiqu' on n' y attachât pas même les esclaves. Ob sequentia forsitan, ex quibus videtur servorum poena, quod nullam haberent dignitatem, fuisse ignis. Malebat amicus noster David Martinus, vir reverendus: ad quos nullus unquam, nisi servus, etc., quod nolim damnasse.
 Lusorium. Amphitheatra, ubi publici ludi edebantur. Edit. Oxon. et Cantab. Theatrum seu amphitheatrum, ubi ludi publici edebantur. [PAGIUS].-- Lusorium. Lusorium hic non est amphitheatrum, in quo ferarum pugnae edebantur: sed locus in palatio domesticus, animi voluptati destinatus, et coenationi, seu triclinio Maximiani subjectus. Sequitur enim: nec unquam sine humano cruore coenabat. Neminem ferme fugit abominabilis illa et fera Romanorum voluptas gladiatorum sanguine convivas pascentium; de qua plura Lipsius in Saturnalibus. Maximianus autem pro his ursorum semet immanitate oblectavit: unde et delicias ejus hanc humani sanguinis effusionem noster appellat. Forte an et ipsum triclinium inductis ursis objecti damnati; quod hic Lactantius diasyrtice Lusorium vocet. [TOLL].
 
 
-[0729D] {#pl.7.0729d}
+[729D] {#pl.7.729d}
 Habebat ursos, etc. Vin' scire cur pedes bestiae, quam Joannes Apocal. XIII, 1, 2, recitat se vidisse, fuerint ut pedes ursi? Quoniam Galerius Maximianus, narrante nostro, habebat ursos ferociae ac magnitudinis suae simillimos, inquit ad dictum Joannis locum clarissimus Bossuetus; nisi quod et istum in rem suam e superioribus adducit: Erat etiam Galerio corpus moribus congruens, statu celsus, caro ingens, et in horrendam magnitudinem diffusa et inflata. Imo, si qua fides praesuli, hic libellus quasi perpetuus Commentarius est Apocalypseos.
 
 
-[0730A] {#pl.7.0730a}
+[730A] {#pl.7.730a}
 Habebat ursos, etc. Vide Ammianum Marcellinum XXIX, 3. [GALE].--Ad ea proculdubio verba respiciens, quae extant apud Columbum.
 Elegerat. Quid si aluerat? [GALE].--Pauci, credo, admittent. Ursi toto imperii tempore electi, sunt ursi, non simpliciter undique per longum temporis spatium conquisiti ac comparati, sed plurimis aliis corpulentiores et immaniores, ideoque egregie ab hujusmodi ferarum amatore delecti.
 Afferri nominatim jubebat. Non debere adducendi et afferendi verba temere, vel promiscue adhiberi, ostendit liquido Plautinus locus, an jocus dicam, ubi Calidorus de Pseudolo, quem ad Charinum adducit, Attuli hunc. Pseudolus vero statim reprehendens, et succensens, Quid? attulisti. Tum Calidorus sese corrigens, atque hominem placans: Adduxi, volui dicere. Quod cum utique constare debeat, spontaneum fuisse errorem Calidori, eumque malitiosum, et facetiae ergo usurpatum, quaestio jam esse possit, quo animo usurpaverit; hoc est, utrum Calidorus, non dicendo prima vice adduxi hunc, sed attuli hunc, jocari vellet de Pseudolo tamquam de puero; an potius, verbi gratia, tamquam de vitulo, cum vituli et ejusmodi pecudes afferri soleant humeris quadrupedes constrictae. Nobis sane in posteriorem partem inclinat animus. Sed, utcumque sit, ea erat ferocia et magnitudo ursorum Galerii, ipsius quippe ferociae et magnitudinis, quemadmodum paucis ante versibus ponebatur, simillimorum, ut nequaquam probabile sit voluisse Galerium ita ad se ursos quadrupedes constrictos afferri. An ergo afferri apud nostrum, pro adduci, sicut hodie non paucarum linguarum idiotismus facile pateretur? Haud crediderim: sed potius jussisse Galerium, ut, quo pacto, majorum nostrorum memoria, Tamerlanes Bajazetem ferreae caveae inclusum circumducebat: ita rursus hic, aut ille nominatim in cavea lignea, vel ferrea apportaretur sibi. Tatianus certe de Alexandro Magno in oratione ad Graecos disserens: Ὅστις, inquit, Ἀριστοτελικῶς πάνυ, τὸν ἑαυτοῦ φίλον διὰ τὸ μὴ βούλεσθαι αὐτὸνπροσκυνεῖν καθείρξας, ὥσπερ ἄρκτον ἣ πάρδαλιν περιέφερε. Qui prorsus Aristotelice amicum nolentem eum adorare, tamquam ursum aut pantheram inclusam circumferebat. Bene itaque Maucroixius ad verbum, Quand il voulait passer le temps, il ordonnait qu' on en apportât quelqu' un.
 
 
-[0730C] {#pl.7.0730c}
+[730C] {#pl.7.730c}
 His homines, etc. Ita ad hunc locum disputat Ruinartus, p. 61 praefationis, quam sinceris suis Actis martyrum praefixit, quasi qui nunc homines dicuntur Galerianis ursis objecti fuisse absorbendi, nunquam ex Gentilium sinu, sed singulis vicibus e Christianorum coetu sumpti sint; idque tam frequenter, ut nulla die sine humano fidelium cruore saevissimus imperator coenaret; et quasi iterum Dodwelli in de Paucitate martyrum sententia sit, agere quidem nostrum hac pericope de solis Christianis, sed paucissimis. Et vero, postquam semel Ruinartus haec nostri verba suo modo in medium attulit: « Quoties delectari (Galerio) libuerat, horum (ursorum) aliquem afferri nominatim jubebat. His homines non plane comedendi, sed absorbendi objectabantur, quorum artus cum dissiparentur, ridebat suavissime, » de suo statim subjicit vir doctus: « Nec id raro fiebat, aut diebus tantummodo festis, ut contendit Dodwellus. » Proxime autem ex nostri verbis: « Nec enim unquam sine humano cruore (Galerius) coenabat. »
 
 
-[0730D] {#pl.7.0730d}
+[730D] {#pl.7.730d}
 At primo, Dodwellum nonnisi Christianos intelligi voluisse per hujus loci homines, nuspiam invenias in tota Dodwelli dissertatione de Paucitate martyrum, in qua ne tantillulum quidem vir clarissimus fuerintne ii homines Gentiles, an Christiani, discussit vel attigit. Et deinde, quod ipsos tantum Christianos fuisse Ruinartus non simpliciter innuit, sed evidenter affirmat, hoc adeo ex auctore nostro liquidum certumve non est, ut contra constare possit ex iis, quae paulo ante sub hujus capitis initium traduntur, fuisse illos multo verisimilius Gentiles, quam Christianos. Quinam enim ibi loci ii homines, erga quos sic egisse dicitur Galerius, ut et ipse libertatem hominibus auferret? Num unice, vel praecipue Christiani? Nequaquam: sed Romanae terrae habitatores, proindeque, universe et verius loquendo, Pagani: « Nam, » narrante nostro, « post devictos Persas, quorum hic ritus, hic mos est, ut regibus suis in servitium se addicant, et reges populo suo tamquam familia utantur, hunc morem nefarius homo in romanam terram voluit inducere, quem ex illo tempore victoriae sine pudore laudabat. Et quia id aperte jubere non poterat, sic agebat, ut et ipse libertatem hominibus auferret. In primis honores ademit, » quaeque postea. Nec proprie igitur Christiani, sed verius, uti dixi, Gentiles fuere ii homines, quibus ita sub Galerii principatu libertas et honores adempti. Aut si qui etiam forsitan Christiani ejusmodi vexationes experti sunt, non certe quatenus Christiani, sed quatenus Romani soli incolae, sicut et Pagani. Atqui ob id ipsum Gentiles pariter potissimum censendi veniunt homines, quos jam noster recitat objectos fuisse Galerianis ursis absorbendos. Quare videat Ruinartus, cujus judicio Dodwellus non parva veterum manu pro sua Martyrum paucitate ex partium studio abusus est, an non ipse quoque praesenti loco contra Dodwellum ex simili studio sit abusus? Eodem certe nos non duci ostendere possunt, quae in superioribus plus semel adversus doctissimum Anglum, diuque antequam laudata Ruinarti praefatio lucem vidisset, observavimus. Sed omnino, in ista, si quid video, de paucitate martyrum controversia, intra muros peccatur et extra, ut ille aiebat; dumque minus, quam oporteat, admittit Dodwellus, plures aequo vicissim Ruinartus ingerit.
 
 
-[0731C] {#pl.7.0731c}
+[731C] {#pl.7.731c}
 Obsorbendi. Editio Aboensis, et novissime quoque Ruinartus, absorbendi. De qua emendatione videndus amplissimus Cuperus.
 Objectabantur (his ursis homines). Noster, c. 24: Sub obtentu exercitii ac lusus feris illum objecerat; quo et modo Fragmentum de Constantio Chloro: Hunc (Constantinum) Galerius objecit ante pluribus periculis. Verumenimvero ipsius etiam frequentativi, quod vocant, in simili argumento adhibiti exempla non rara sunt. Virgilius libro IV Georg.: Et corpora bello Objectant.
 Idem lib. II Aeneid.: Et rursus caput objectare periclis. Plura afferre brevitatis causa supersedeo.
 
 
-[0731D] {#pl.7.0731d}
+[731D] {#pl.7.731d}
 Quorum artus cum dissiparentur. Locutio Lactantiana. Lib. V Inst. c. 1: « Nemo hujus tantae belluae immanitatem potest pro merito describere, quae . . . . dentibus ferreis . . . . non tantum artus hominum dissipat, sed, etc. »
 Dignitatem non habentibus poena ignis fuit, et exilii primo adversus Christianos permiserat, datis legibus. Nisi rescribatur, permissa, quid de hujus loci sensu futurum sit, nescio. Edit. Oxon. et Cant.--Male locum hunc affectum esse, nemo non videt. Sed post fuit, legendum est, ut quoque vidit Nicolaus Heinsius, Id exitii primo adversus Christianos. Docet sequentis capitis initium, hanc poenam primum in Christianos, dein in alios exercuisse: « Quae igitur in Christianis excruciandis didicerat, consuetudine ipsa in omnes exercebat. » Sed nondum est perpurgatus locus. Quis enim disertissimum Latinorum Ecclesiae priscae doctorum scripsisse credat, permisit id exitii adversus Christianos? Nec legibus datis, sed latis; et pro permiserat, Lactantium exarasse crediderim prompserat. Totus itaque locus sic videtur refingendus esse: « Dignitatem non habentibus poena ignis fuit. Id extii primo adversus Christianos prompserat, latis legibus, ut post tormenta damnati lentis ignibus torrerentur. » Promere exitium, ut saevissima promere, Tacito XII Annal. 59: At Claudius saevissima quaeque promere adigebatur ejusdem Agrippinae artibus. Et Annal. IV, 57: Saevitiam et libidinem cum factis promeret, locis occultantem. [GRAEVIUS].
 
 
-[0732A] {#pl.7.0732a}
+[732A] {#pl.7.732a}
 Dignitatem non habentibus, etc. An potius « Dignitatem non habentibus poena ignis fuit (et exilium, quod primo adversus Christianos permiserat) datis legibus, » quaeque postea? Aut num vero, « Dignitatem non habentibus poena ignis fuit, non exilium (quod primo adversus Christianos permiserat), etc.? » Malim: « Dignitatem non habentibus poena ignis fuit (non exilii, quod primo adversus Christianos permissum erat) datis legibus, » et quae sequuntur. [GALE]. -- Dignitatem non habentibus, etc. Interpungendum, Dignitatem non habentibus poena ignis fuit, et exilii. Primo adversus Christianos . . . [ALLIX].
 
 
-[0732B] {#pl.7.0732b}
+[732B] {#pl.7.732b}
 Et exilii primo adversus Christianos permiserat. Nullus hic exilio locus. Lego: et exemplum primo adversus Christianos praemiserat. Haec confirmantur primis verbis sectionis 22. Quae interjacent, debent omnia de Christianis intelligi. [BOHERELLUS].-- Et exilii. Emendatius, et illam, legas, nempe poenam ignis; neque enim hic exilio locus, quod e principio capitis sequentis facile probari potest. [TOLLIUS].--Praeferam ego: « Dignitatem non habentibus poena ignis fuit. Et ex illis, primo adversus Christianos permiserat, latis legibus, etc., » hoc sensu: Atque hactenus de eorum poenis, qui dignitate aliqua eminebant. Qui vero nullam habebant, omnes pariter, quando puniendi erant, comburebantur; nisi quod cum istorum ignobilium duae essent classes, una nimirum e Christianis constans, altera autem e Gentilibus, Christiani primi fuerint, in quos Galerius coeperit igne animadvertere. « Videtur velle dicere, Galerium poenam ignis primo adversus Christianos permisisse, » inquit ad hunc locum amplissimus Cuperus; quod quid aliud, quam ea ipsa ponere, quae ponimus? Confer initium capitis proxime sequentis. Aliter porro Columbus, et Dodwellus in dissertatione Cyprianica XI, n. 74, sed quorum conjecturae nondum nobis, ut ex dictis apparet, probatae sunt.
 
 
-[0732C] {#pl.7.0732c}
+[732C] {#pl.7.732c}
 Et extinctae. Quantum scilicet ad flammantia prius lumina, haud vero quantum ad calorem, cum non alia de causa faces illae accenderentur et extinguerentur, quam ut continuo post extinctionem flagrantes singulis membris igne lento urendis admoverentur; quod quidem in versione anglica optime explicatum, uti contra pessime suppressum in Maucroixiana.
 Quod postremo accidebat. Tunc per multum diem, etc. Legendum: Quod postremo accidebat, cum per multum diem. Pagius ad annum Christi 305, n. 7, et ante eum editiones Oxoniensis et Cantabrigiensis. Aboensis, quod postremo accidebat, cum per multum diem, decocta omni cute, vis ignis, etc., quae melius, credo distinxisset, cum per multum diem decocta omni cute, vis ignis ad intima viscera penetrasset.--Quod postremo accidebat, cum per multum diem . . . Ruinarti praefatio in Acta martyrum, pag. 61.--Lego: Quos postremo occidebat, cum . . . [GALE].
 
 
-[0732D] {#pl.7.0732d}
+[732D] {#pl.7.732d}
 Hinc rogo facto cremabatur. Corpora jam cremata, lecta ossa, etc. Legendum: Hinc rogo facto cremabantur. Corpore jam cremato, lecta ossa. Editio Oxon. anni 1684, item Cantabr. necnon, monente me clarissimo Graevio, Nicolaus Heinsius, denique Gale.
 Corpora jam. Desideratur vox ubi, vel postquam. [TOLLIUS] .--Assentirer, ni longe probabilius foret, scriptum olim fuisse a nostro singulari elegantia: Hinc rogo facto cremabantur corpora jam cremata. Id est, cremabantur acerrimis et amplissimis ignibus corpora, quae jam lento igne carnifices cremaverant. Praecessit namque proxime: « Quod postremo accidebat, cum per multum diem, decocta omni cute, vis ignis ad intima viscera penetrasset; » paulo superius: « Datis, vel latis legibus, ut post tormenta damnati lentis ignibus urerentur. Qui cum deligati fuissent, subdebatur primo pedibus lenis flamma tamdiu, donec callum solorum contractum igni ab ossibus revelleretur. »
 
 
-[0733A] {#pl.7.0733a}
+[733A] {#pl.7.733a}
 Scio, nullam disertam praeire mentionem de corporibus jam crematis, et esse alias, rigide loquendo, aliquid differentiae inter uri et cremari, prout ista Minutii Felicis verba indicant: Quot ex nostris non dexteram solum, sed totum corpus uri, cremari sine ullis ejulatibus pertulerunt? Sed primo non perpetuam esse rigidam illam inter uri et cremari differentiam, abunde, credo, testantur Glossaria Labbaei, ubi pag. 45, col. 1 et pag. 197, col. 4, legere est, cremo, καίω; cremat, φλέγει; uro, καίω . . . φλέγω; hoc est, ubi quantopere interdum synonyma sint cremare et urere, declarant graecae interpretationes, utriusque latinae vocis communes, καίειν, φλέγειν. Et deinde, etsi nulla diserta fiat mentio apud nostrum in antecedentibus de corporibus jam crematis, fit certe de corporibus, ad quorum ima viscera vis ignis penetraverat; et ita uri, non simpliciter uri est: sed, inter alia, cremari. Nam aliud quoque est cremari sine addito, et cremari, ut cum Plinio loquar, in cineres; quod majoribus illis, verbi gratia, noxiis accidit, qui, rogo facto, cremantur, et quorum eapropter tota corpora, exceptis vulgo paucis ossibus, in cineres abeunt. Tantum igitur differunt proprie in hoc auctore cremari, rogo facto, et cremari lentis ignibus, seu, quod idem est, « ita lentis ignibus uri, ut omnis tandem decoquatur cutis, et vis ignis ad intima viscera penetret. » Quare primum, si quid judico, insignem loci gratiam corrupit praepostera librarii distinctio; et nunc docti cum suo corpore jam cremato multo magis corruptum eunt. Sequi porro possit deinceps per majusculam litteram, Lecta ossa, et in pulverem comminuta, jactabantur.
 
 
-[0733B] {#pl.7.0733b}
+[733B] {#pl.7.733b}
 In flumine ac mare. Editio Aboensis, in flumina ac mare. Item Gale.-- Flumine. Forte, flumina. Editio Oxon. anni 1684, et Cantabr. ex illa.-- In flumine ac mare. Rectius alii, qui, in flumina, aut mare, legunt.[TOLLIUS] .--Adeundus hic omnino Columbus, ad haec verba, Cum per multum diem.
 
 ### CAPUT XXII.
 
 
-[0733C] {#pl.7.0733c}
+[733C] {#pl.7.733c}
 CAPUT XXII.
 In omnes exercebat. Id est, in omnes sibi subjectos, secundum Maucroixii versionem; simpliciter vero, in alios, secundum anglicam. Sed ego sane, cum propter notata ad caput praecedens, tum propter mox dicenda, interpretari malim: « In Gentiles et Christianos promiscue, qui quidem puniendi essent, nec ullam haberent dignitatem, neque ex sua essent familia, vel domesticis. »
 Nulla poena penes eum levis, etc. Ex emendatione Baluzii, inquiunt editiones Oxonienses et Cantabrigiensis, cum in exemplari legatur, Nulla poenis eum levis; quod suo loco agnoscit et profitetur ipsemet Baluzius. Sed nonne posset aeque commode, imo commodius altera ista lectio ex manuscripto codice erui, Nulla e poenis eorum levis, referendo nimirum ad Christianos, de quibus proxime antea, Quae igitur in Christianis excruciandis didicerat? Haud equidem possum, quin ita credam; quoniam isto pacto noster, qui sub finem praecedentis capitis per occasionem tantum locutus est de Christianis dignitatem non habentibus, qui Galerii principatu combusti sunt, descenderit postea ex professo ad universum Christianorum corpus, ponendo, si non totidem verbis, saltem aequipollentibus, non debere quemquam, ideo quod nonnisi de gravissimo certorum Christianorum supplicio mentio injecta sit, colligere, actum longe aliter fuisse cum caeteris, ac si, puta, reliqui solummodo ad insulas relegati sint, vel in carceres conjecti, aut ad metalla damnati; nam nullam e poenis eorum fuisse levem, non insulas, non carceres, non metalla, sed ignem, cruces, feras. Quae cum dici quidem verissime potuerint ab hoc scriptore de Christianis specialiter consideratis, nequit e contrario verum esse de Christianis et Gentilibus simul sumptis, nulla in ipsos levi poena animadversum fuisse a Galerio. Sunt quippe compedes et carceres ex minorum poenarum genere; et noster praecedenti capite, de primoribus civitatum, quos nemo Christianos vulgo fuisse contenderit, verba faciens: Si morte, inquit, digni viderentur, cruces stabant. Sin minus, compedes parati; quae poena certe levissima est.
 
 
-[0734A] {#pl.7.0734a}
+[734A] {#pl.7.734a}
 Addo, ne cui jam videatur oratio ad illos nullius dignitatis homines redire, de quibus ante breviter, Dignitatem non habentibus poena ignis fuit, eorum poenam, ut vel inde patet, ignem fuisse: nostrum vero in praesentia ad ejusmodi homines venire, in quos non solo igne saevitum fuerit a Galerio, sed his tribus, igne, crucibus, feris. Melius itaque, quantum judico, narratio de toto Christianorum corpore processerit, quam de aliis quibusvis; quod si verum, tum palam etiam melius fuerit legere: Nulla e poenis eorum levis, quam, ut vulgo, Nulla poena penes eum levis. Juvat maxime, quod cum, ut de poetis taceam, haud raro prisci solutae orationis Scriptores Deum, verbi gratia, pro Deorum, et Januarium, pro Januariorum, et fere perpetuo nummum, pro nummorum usurpaverint: ita etiam facile potuerint librarii compendiose eum, pro eorum scribere. Mamertinus in panegyrico Maximiani Herculii: Bona venia Deum dixerim, ne Jupiter quidem ipse, etc. Ammianus Marcellinus lib. XXII: Allapso itaque calendorum Januarium die, etc.
 
 
-[0734B] {#pl.7.0734b}
+[734B] {#pl.7.734b}
 Levis. Ruinarti praefatio ad Acta martyrum lenis; sive ita contra ipsius mentem fuerit excusum, sive certo consilio, ut alia alibi. Nolim nimis damnasse. Nec placet tamen, quia cum noster paulo post, Jam haec illis levia fuerunt, scripserit, clare apparet, praecessisse potius poena levis, quam lenis. De quo nos iterum aliquid suo loco.
 Non insulae, non carceres, non metalla, etc. Hoc est, sicuti jam post versionem anglicam tetigimus, non relegatio in insulas, non conjectio in carceres, non damnatio ad metalla, sed ad ignem, ad crucem, ad feras.
 
 
-[0734C] {#pl.7.0734c}
+[734C] {#pl.7.734c}
 Non metalla. Id est, Metalli fodinae, in quas relegati malefici, uti ab Dionysio tyranno in lautumias.[TOLLIUS] .
 In illo erant quotidiana. Praecessit paulo ante, in omnes exercebat. Atque ego libens simili modo scriptum primitus crediderim hic loci, in illos erant quotidiana. Hoc est, in Christianos, et cum puncto post quotidiana; cujus rei ratio proxime sequitur.
 Et facilia. Quo bono sensu potuerit noster dicere, feras, verbi gratia, fuisse in illo, id est, in Galerio Augusto, res faciles, fateor mihi non liquere. Imo, ne quidem legendo, ignis, crux, ferae, in illos erant quotidiana et facilia, concoquendum magis censeam, feras inter alia dictas fuisse faciles in Christianos. Quamobrem, et quoniam mentio insuper leviorum aliquot poenarum de Galerii domesticis sumptarum mox occurret, legendum puto: Ex familia, domestici, etc., ut ita noster ab exterorum suppliciis ad domesticorum poenas et emendationes transiverit. Cogitavi etiam de ista correctione, in illos erant quotidiana et familiaria. Sed videtur paulo longius a veteri libro abesse.
 
 
-[0734D] {#pl.7.0734d}
+[734D] {#pl.7.734d}
 Administratores. Glossariae Labbaei, Administrator, διοικητικὸς; administro, διοικῶ, διακονῶ; administratio, διοίκησις οἰκονομία. Quare hic facile oeconomi et hujusmodi ministri intelligi possint, ses officiers. [MAUCROIX].--De iis vero, quibus negotia sua Galerius procuranda committebat, maluit accipere clarissimus Burnetus.
 Lancea emendabantur. Supple, in causis, quae capitis non erant, et quando nil nisi mores corrigere opus erat. Sequitur enim: In causa capitis, etc.
 Quasi beneficii loco deferebatur. Propius ad veterem scripturam emendaveris, Quasi beneficium deferebatur. [GALE] .--Recte. Est enim τὸ loco Baluzii supplementum.
 
 
-[0735A] {#pl.7.0735a}
+[735A] {#pl.7.735a}
 Jam illa his levia fuerant. Malim, Jam illa hic, etc.[BOHERELLUS] .--Emendo, Jam illa prae his. [GALE].--Vitium ego non in his, sed in fuerant latitare arbitror; pro quo adeo rescribendum credam, fuerunt. Jam illa his levia fuerunt, hoc sensu. Ita graves erant poenae, quibus Galerius Maximianus in omnes cum Gentiles, tum Christianos, extra suam familiam censendos, et reapse censitos animadvertebat, ut quas de domesticis suis lancea emendando, sive etiam caput amputando sumebat, leves ab illis domesticis haberentur. Favent quae proxime praecesserunt: « Animadversio gladii admodum paucis quasi beneficium deferebatur. » Estque praeterea, quod ante tetigi, palpabilis oppositio inter superiorem istam veteris schedae lectionem, quocumque tandem modo sit corrigenda, Nulla poenis eum levis; et praesentem locum, Jam illa his levia fuerant. Ce que je m' en vais dire n' est rien au prix. [MAUCROIX].--Ac si auctoris verba sint, Jam vero haec prae illis levia sunt. Eloquentia extincta, etc. Yet all these were small matters. Versio anglica. Quasi nunc nostri manus fuerit, Jam illa levia fuerunt, absque pronomine his.
 
 
-[0735B] {#pl.7.0735b}
+[735B] {#pl.7.735b}
 Jureconsulti. Id est, ex anglica versione: Jurisperiti; All that were learned in the law.
 Litterae autem inter malas artes, etc. Adeundus iterum, ubi jam dixi, Cuperus.
 Execrati. Passive, ut mox metiebantur; et supra, dominabantur. [TOLLIUS].--Poterant et ex aliis, meliorisque notae, Scriptoribus exempla bene multa afferri. Cicero, verbi gratia, in Antonium: Attuleras domo meditatum . . . scelus. Horatius, libro I Carm. Od. 1: Bellaque matribus detestata; Justinus, libro VII, capite 3, executo regis imperio.
@@ -2114,106 +2113,106 @@ Judices militares, etc. Hoc est, fuere autem ii judices, non togati, et legum pe
 ### CAPUT XXIII.
 
 
-[0735C] {#pl.7.0735c}
+[735C] {#pl.7.735c}
 CAPUT XXIII.
 Omnium fuit. Praeferam, initium fuit. [GALE].--Quod mihi valde placet.
 Census in provincias, etc. Tertullianus libro De Fuga in Persec. capite 12: « Tanta quotidie aerario augendo prospiciuntur remedia censuum, vectigalium, collationum, stipendiorum: » ubi licet quid is per singula intellexerit non clare videas, vides tamen cum quibus noluerit census proprie dictos confundi. Maucroixius ad marginem suae versionis: Une imposition sur les personnes, sur les bêtes, sur les terres labourables, arbres fruitiers, vignes. Quasi dicas: Impositum quidpiam hominibus, pecudibus, arvis, frugiferis arboribus, vineis.
 
 
-[0735D] {#pl.7.0735d}
+[735D] {#pl.7.735d}
 Semel missus. Imo, simul missus. [GALE].--Quod iterum maxime probo, vel ob praecedentia ista: Illud publicae calamitatis et communis luctus fuit; ut si nunc cum editione Aboensi, aut etiam aliquanto plus quam illa, post missus distinguas, habiturus sis locum, mea sententia, praeclare constitutum, hoc pacto: « At vero illud publicae calamitatis et communis luctus initium fuit, census in provincias et civitates simul missus. » Tum, Censitoribus, etc. Favet autem in singulis fere versio anglica: « He also took care to involve the whole Empire into a general calamity, and under a common grievance, by the new Tax that he laid both on the Cities and Provinces. »
 Censitoribus, etc. Ulpianus, ne quos alibi saepissime nominatos Censores videre est, tu nunc mireris a nostro Censitores vocari, Ulpianus, dico, ipse, quoque nostri vocabulum, ab antiquo verbo Censio derivatum, non semel duntaxat, sed iterum iterumque usurpans, « Illam, ait, aequitatem debet admittere Censitor, ut officio ejus congruat relevari eum, qui in publicis tabulis delato modo frui certis ex causis non possit. Quare etsi agri portio chasmate perierit, debebit per Censitorem relevari. Si vites mortuae sint, vel arbores aruerint, iniquum, eum numerum inseri censui. Quod si exciderit arbores, vel vites, nihilominus eum numerum profiteri jubetur, qui fuit census tempore; nisi causam excidendi Censitori probabit. » Quem nos locum, ut ut longiusculum, eo magis huc transferendum duximus, quod alio nomine ad sequentium intelligentiam futurus sit utilis.
 
 
-[0736A] {#pl.7.0736a}
+[736A] {#pl.7.736a}
 Hostilis tumultus et captivitatis horrendae species erant. Sensus facile esse possit, tunc uno eodemque tempore duae diversae rerum imagines sese oculis per totum imperium Romanum ingerebant: una scilicet hostilis tumultus, id est belli, sicut ante tetigimus ad haec verba, ut erat in omni tumultu meticulosus; altera autem horrendae captivitatis. Videat nihilominus eruditus lector, an non fortassis epithetum horrendae pertineat potius ad nominativum pluralem species, quam ad genitivum captivitatis, hoc ordine, erant horrendae species hostilis tumultus et captivitatis. Quidquid placuerit, noster rursum capite 24: « Cum statuisset censibus institutis orbem terrae devorare, ad hanc usque prosilivit insaniam, ut ab hac captivitate ne populum quidem Romanum fieri vellet immunem. »
 
 
-[0736B] {#pl.7.0736b}
+[736B] {#pl.7.736b}
 Agri glebatim metiebantur. Quid sit agros glebatim metiri, neminem video qui dixerit. Imo interpretum versio ita est, ac si vox glebatim hinc prorsus abesset; quam tamen in ms. codice extare non modo certum est, sed plurimum etiam ad enormitatem Galeriani census hoc aut illo pacto repraesentandam facere. Quid ergo sunt, vel verisimilius esse queant agri glebatim mensi? Nam primo sane res ipsa factu impossibilis, neque omnino qualis illa, cujus mentio apud jurisconsultum Paulum his verbis: « Quod autem diximus, et corpore et animo acquirere nos debere possessionem, non utique ita accipiendum est, ut qui fundum possidere velit, omnes glebas circumambulet: sed sufficit, quamlibet partem ejus fundi introire, dum mente et cogitatione hac sit, uti totum fundum usque ad terminum velit possidere. » Facillimum certe cuivis, qui vel amplissimum fundum cupiat emere, omnes illius glebas simul ac semel, in nullam fundi partem introeundo, sed per totum circuitum spatiando, circumambulare. At quis unquam singulas cunctorum imperii Romani agrorum glebas potuit metiri? quae diserta vis hujus loci, Agri glebatim metiebantur. Profecto nemo. Et jam, si quis id invidiosissima hyperbole scriptum fuisse existimet, simili igitur hyperbole subjecerit noster, vites et arbores numerabantur, cum haec ultima tam hyperbolen sapiant, quam priora. Verum in his ultimis nullam penitus esse hyperbolen, ostendit forma censuatis, jam inde ab Ulpiani temporibus inventa et praescripta, qua, qui vineas aut olivarum jugera habebant, tenebantur quot in unaquaque vinea vites haberent profiteri, itemque quot in singulis olivarum jugeribus arbores. « Forma censuali cavetur, ut agri sic in censum referantur; nomen fundi cujusque, et in qua civitate et quo pago sit, et quos duos vicinos proximos habeat, et id arvum quod id decem annos proximos satum erit, quot jugerum sit; vinea quot vites habeat, oliva quot jugerum, et quot arbores habeat. » Dig., libro L, titulo 15, num. 4, § 1. Ne hic iterum quae paulo ante ex eodem Ulpiano descripta sunt, afferantur. Quocirca nec magis videtur noster potuisse in praesenti loco per hyperbolen, Agri glebatim metiebantur scripsisse; sed historice potius id quod res erat narrasse; qua de re ipsa ego nunc sic conjicio.
 
 
-[0736D] {#pl.7.0736d}
+[736D] {#pl.7.736d}
 Genus illud pensitationis, quod olim Senatores suarum possessionum causa Principi praestabant, glebae nomine inter caetera vocabatur; et gleba Senatoria; itemque aurum glebale, et aurum oblatitium quia non canonis vel indictionis, sed quodam oblationis genere a Senatoribus exigeretur, sicut partim ex utroque juris codice, partim autem e Symmachi et Synesii epistolis certissimum. Atque ego propterea facile ante omnia crediderim, agros, pro quibus ita Senatores glebam pendebant, glebatorum, vel glebaticorum, aut fortassis etiam glebatiorum cognomen esse sortitos. Eosdem porro, quia dicta Senatorum gleba sub oblatitii auri nomine, id est, quasi ultro in aerarium inferebatur, nequaquam obnoxios fuisse mensurae in pristinis censibus: sed in illo demum Galerii cessasse veterem immunitatem, ut in posterum scilicet senatores pro cujusque fundi quantitate et modo suam glebam solvere cogerentur; huncque tandem Scriptorem ob ea cuncta simul sumpta, specialiter vero ut, quam dixi, census enormitatem in quibuscumque posset, notaret, scripsisse quondam una littera minus quam vulgo, eaque valde verisimiliter prognata lapsu temporis ex initio sequentis vocabuli, Agri glebati metiebantur. Ni et forsan potius, Agri glebatici, aut glebatitii. Utcumque sit, tam bene glebatus a gleba, et a glebatus glebaticus seu glebatitius esse possint, quam a barba barbatus, et ab oblatus, oblatitius; ab adscriptus, adscriptitius. Aurum enim oblatitium jam ante in hoc ipso argumento habuimus; et servi glebae adscriptitii omnibus noti sunt. Quid? quod ipsummet adjectivum glebaticus in testamento Perpetui Turonensis episcopi, qui saeculo quinto exeunte mortuus est, reperitur; ubi loci servitutis glebaticae et transmissibilis mentionem fecit: ut si nunc proinde vice agri glebatim, agri glebatici legere volueris non futura sit ultima vox sine exemplo. Haecque mea de hoc loco symbola, interim dum meliores a viris doctis expectamus. Primi enim scrupulum de recepta lectione movimus.
 
 
-[0737B] {#pl.7.0737b}
+[737B] {#pl.7.737b}
 Metiebantur. Passive, aiebat supra Tollius; quod sequentia exempla confirmabunt. Arnobius: Orbe si sol amplior, an pedis unius latitudine metiatur? Cato, capite 146: Modio oleario mensum dato unguinis pondo X. Curtius, libro III: Ex pecunia deinde Babyloniae . . . ducenis (denariis) pedestrium stipendium mensum est.
 
 
-[0737C] {#pl.7.0737c}
+[737C] {#pl.7.737c}
 Vites et arbores numerabantur. A censitoribus nempe, contra veterem formam censualem, qua, sicut qui quidpiam possidebant, ipsi pro jure res suas, puta vites et arbores aestimabant deferendo ( Omnia enim ipse qui defert, aestimet, inquit suo loco Ulpianus), ita eorumdem erat suas quoque vites et arbores professionis gratia numerare, et numerum deinde profiteri, ut e sequentibus istis cognoscitur: Quod si exciderit arbores, vel vites, nihilominus eum numerum profiteri jubetur qui fuit census tempore. Confer verba Formae censualis praecedente pagina allata.
 Hominum capita notabantur, in civitatibus urbanae, etc. Malim, hominum capita notabantur, in civitatibus, cum duobus punctis. Tum, urbanae ac rusticae plebes adunatae. [GALE].--Possit omnino uterque legendi modus suos invenire amatores ac defensores. Et primus quidem, quoniam recepta distinctio eum ultro sensum suggerit, quem ampliss. Cuperus sequitur ad haec verba: Censitoribus ubique diffusis: altera vero, ob istam vicissim editionum, quae Oxonii et Cantabrigiae prodierunt, annotationem: « Hic Lactantii locus confirmat Gothofredi conjecturam, qui ex libro II Cod. Theod. de Censu collegit, mutationem aliquam a Galerio factam esse per Lyciam et Pamphiliam, nimirum urbanam plebem capitationi subjectam. » Vides enim, ut ea observatio priori membro Galeanae distinctioni faveat, hominum capita notabantur in civitatibus. Dicam aliquid amplius. Praecessit in ipso hujus Sectionis initio: Census in provincias et civitates semel missus: quae ipsa quoque pericope non leviter secundam Galei distinctionem stabilit, urbanae ac rusticae plebes adunatae. Et vulgatam tamen sequi malumus cum Cupero, quam Galeanam, propter dicenda nota proxima in fine.
 
 
-[0737D] {#pl.7.0737d}
+[737D] {#pl.7.737d}
 Adunatae. Tamquam unum ac diversum corpus eodem modo censitae. [TOLLIUS].-- Adunatae. Emendo, adequatae. [GALE].--Quasi sententia sit, olim quidem ejusmodi discrimen inter urbanas ac rusticas plebes intercessisse, ut agricolae censerentur, non urbium cives, sed id tandem discriminis, cum in ipsis etiam civitatibus hominum capita notarentur, cessasse, et utrasque pari modo fuisse habitas; quod memorata distinctionis mutatione prorsus niti, nemo non videt. Verum, vel nil mutando, diversus ab isto sensus commodusque confici potest. Adunari quippe apud idoneos auctores dicuntur proprie res et personae, quae prius sparsae, in unum postea fasciculum vel locum coguntur. Plinius, libro XIX, capite 2: « Vulsum (spartum) fascibus in acervo adunatum biduo, tertio resolutum, spargitur in sole siccaturque, et rursus in fascibus redit sub tecta. » Justinus, libro V, capite 9: « Repletur Graecia Atheniensium exulibus: quod etiam ipsum auxilium cum miseris eriperetur . . . . omnes se Argos et Thebas contulere . . . Thrasybulus . . . . adunatis exulibus, castellum Phylen . . . occupat. » Denique noster in fine capitis 15: « Sparsi enim milites per diversas regiones fuerant, et adunari omnes angustiae temporis non sinebant. » Quo fit ut facile noster, et ex optimo latinitatis usu, tam de plebeiis urbium incolis, quam de immensa rusticorum multitudine, quae a prisco tempore per campos sparsa, in urbes census causa venerat, potuerit dicere, urbanas ac rusticas plebes adunatas fuisse in civitatibus; hoc est, coactas. Praesertim, cum proxime alia loca nominentur, ubi per id tempus ruricolae cum oppidanis miserrimo modo adunati sint: fora nempe omnia.
 
 
-[0738B] {#pl.7.0738b}
+[738B] {#pl.7.738b}
 Foras omnia. Edito Aboensis, fora omnia: quae et Galei emendatio, nostraque. Adde Col., c. 413, in c. 23.
 Gregibus familiarum. Non jam quomodo noster antea familiam pro servis ponebat hac pericope (cap. 14) : Nihil usquam reperiebatur, quippe cum familiam Caesaris nemo torqueret; atque alibi (cap. 21) : Hic mos (Persis) est, ut Regibus suis in servitium se addicant, et Reges populo suo tamquam familia utantur: sed quomodo nonnunquam apud veteres vox familiae una patrumfamilias, sobolem et servos complectitur, quod sequentia ista clarissime ostendunt: Unusquisque cum liberis, cum servis aderant.
 
 
-[0738C] {#pl.7.0738c}
+[738C] {#pl.7.738c}
 Fidelissimi quique servi contra dominos vexab. Contra regulam juris, quae vetat servos in dominorum caput interrogari. Edit. Oxon. et Cant.
 Si omnia defecerant, etc. Locus obscurus et ambiguus. Aut vult enim noster dicere: Quod si haec omnia (filiorum nempe adversus parentes suspensio, et fidelissimi cujusque servi contra dominos vexatio, uxorumque adversus maritos) nullam tandem extorserant confessionem, tunc ipsi contra se, quoniam caetera frustra fuerant, torquebantur. Vel, ut malim, sensus est: Si qui essent contra quos, quia jam uxoribus, liberis, servis carerent, aut quod nunquam istorum quidpiam habuissent, nec uxores, nec liberi, nec servi possent torqueri, ipsi tunc contra sese adhibebantur, et gravissimis urgebantur tormentis.
 Adscribebantur quae non habebantur. Id est, in tabulas census referebantur etiam illa, quae tormentis coacti possidere se profitebantur, licet ea revera non haberent. Unde mox. « Et duplicabatur semper, illis non invenientibus, sed, ut libuit, addentibus, ne frustra missi viderentur. » [TOLLIUS].
 
 
-[0738D] {#pl.7.0738d}
+[738D] {#pl.7.738d}
 Quae non habebantur. Praeferam, quae non fatebantur. [GALE] .
 Sensui, quem nunc Tollius ex vulgata lectione eruebat, favet apertissime Maucroixius, qui verterit: Et quand la douleur avait arraché quelque aveu de leur bouche, il passait pour véritable. Nec, ut ingenue dicam, video cur debeat displicere.
 Nulla aetatis, valitudinis excusatio. Videtur semel excidisse culpa Librariorum nulla, et Lactantii manus fuisse: Nulla aetatis, nulla valetudinis excusatio. Malebat Nicolaus Heinsius: Nulla aetatis aut valetudinis excusatio. [GRAEVIUS].
 Nulla aetatis, valitudinis excus. Elegantius: Nulla aetatis, valetudinis nulla excus. Sic autem loqui noster amat, ut cap. 16, quem nullus hostis expugnet, nullus laqueus induat. Et simili fere ratione, capite 21, quorum hic ritus, hic mos est. [TOLLIUS].
 
 
-[0739A] {#pl.7.0739a}
+[739A] {#pl.7.739a}
 Valitudinis. Et hic rursum aliae omnes editiones, valetudinis. Quod cum ita pergant facere, ac si qui illas curarunt, crediderint scripturam veteris Codicis nullo pacto posse defendi, ecce contra quam supra constitueramus, quid in eam rem notatum sit a Dausquio in Orthographicis: « Promunt, inquit, ex Horatio, dura valetudo. Amplector. At cum prope infinita varient in Orthographia, cum Genitrix scribatur per i, ac per e, Genetrix, cur non etiam valitudo? Certe supinum est Valitum, unde Valiturus Livio, libro XXXV, ne quod aliud per somnium nobis objiciant. Et observavi, Vulcanium edere semper in Apuleio Valitudo per i, Lipsium scribere, itaque esse correctissimae Justini editioni Parisinae. » Hactenus Dausquius qui, si hodie viveret, sane nosset alterum scribendi modum scientissimo Latinitatis Graevio magis placere; quem et ideo praeferimus, nec dubitaret certe Dausquius ipse Lipsiano et Vulcaniano usui anteponere.
 
 
-[0739B] {#pl.7.0739b}
+[739B] {#pl.7.739b}
 Aegri et debiles deferebantur. In sellis puta, aut lectulis, sicut ii de quibus, act. V, 15: . . . . ὥστε κατά τὰς πλατείας ἐκφέρειν τοὺς ἀσθενεῖς, καὶ τιθέναι ἐπὶ κλινῶν καί κραββάτων. Beza: . . . adeo ut in plateas efferrent aegrotos, et ponerent in lectis ac grabbatis.
 Parvulis adiciebantur anni, senibus detrahebantur. En tibi utriusque rei causam ex Ulpiano, de Censibus (Digest. lib. L, tit. 15, § 3) , ubi ille: « Aetatem, ait, in censendo significare necesse est; quia quibusdam aetas tribuit, ne tributo onerentur. Veluti in Syriis a quatuordecim annis masculi, a duodecim foeminae usque ad sexagesimum quintum annum tributo capitis obligantur. Aetas autem spectatur censendi tempore. » -- Adiciebantur anni. Ita jam rursus e veteri membrana Baluzius, qui ex eadem quoque in fine capitis 35, ut eum de secundo loco reiceret in quartum. Reliquae omnes editiones, adjiciebantur, et rejiceret, suis locis. Secunda in his verbis (adjicio, ejicio, injicio), per duo ji non per unum scribenda est, inquit Gellius, libro IV, c. 17. Sed lapidum et auctorum tenor non unus, ait vicissim Dausquius in Orthographicis, v. adjicio. --Imo, adicere antiqua scriptio, pro adjicere, quam in omnibus optimae notae libris inventam viri docti testantur, ait anonymus auctor Notarum ad Dictyn Cretensem.
 
 
-[0739C] {#pl.7.0739c}
+[739C] {#pl.7.739c}
 Quae victores adversus victos jure belli fecerant, ea ille, etc. Sic hodie Baluzius. Idem antea cum ms. codice: Quae veteres adversus victos jure belli fecerant, et ille . . . Neque aliter sane caeteri editores, etsi, quod jam proxime videbitur, neutra emendatio sit recens.-- Quae veteres. Lege, quae victores. Prima Baluzii editio in addendis. Item Oxoniensis, an. 1680, ad calcem.-- Et ille. Legendum, ea ille. Edit. Oxon. et Cant.
 Quem Trajanus Daciis. Sub quo scilicet post duas expeditiones (Dacia) in provinciam redacta est, et proinde vectigalis facta. Edit. Oxon. et Cant.
 
 
-[0739D] {#pl.7.0739d}
+[739D] {#pl.7.739d}
 Poenae gratia victor imposuit. Recte ergo paulo antea vocabulum victores, pro veteres, quod in ms. legitur, viri docti substituerunt.
 Et merces pro vita dabatur. Quis haec, ut sonant, intelligat? Corrige meo periculo: Et merces pro vita dabantur. Merces nempe a merx, mercis, non merces, mercedis. Sensus est: Et quia tanta erat capitatio, ut quidquid pecuniae habebant pro capitibus penderent, cogebantur illi, quoties ad victum necessaria comparanda erant, suas merces pro cibis dare. Merces itaque vox pluralis est, non singularis. Et quod ad vitam, pro victu seu alimento, exemplum tibi, si requiras suppeditabit Terentius in Phormione (act. II sc. 2, vss. 16, 17) his versibus: Pauper, cui opera vita erat, ruri fere Se continebat. Unde merito novissimus Paraphrastes, Pauper, qui labore rustico atque opera victum quaerebat. Qua in re palam Latinorum vita Graecorum Βίω, qui vitam et victum promiscue notat, respondet. Maucroixius, si ipsum sequi malueris: La liberté de respirer s' achetait à prix d' argent. Ad verbum, respirandi libertas argento redimebatur. Versio autem anglica, si et ipsa forsan tibi magis placitura sit: After that all men were thus listed, then so much money was laid upon every man' s head, as if he had been to pay so much for his life. Id est, postquam ita omnes descripti sunt, tanta vis pecuniae in cujusque caput fuit imposita, quanta si vel de redimenda cujusque vita fuisset actum.
 
 
-[0740A] {#pl.7.0740a}
+[740A] {#pl.7.740a}
 Hisdem censitoribus. Sic capite 31, super hisdem hominibus; et capite 34, ut hisdem erat libitum; et capite 48, cum hisdem a nobis indultum esse pervideas: imo, postremo illo capite, hisdem Christianis, ter. Quod non observarem, nisi ita hic Auctor et Ennianum isdem, et Ciceronianum eisdem, et aliorum rursus iisdem, videretur aequaliter damnasse, atque omnibus τὸ hisdem, ut πολλῶν ἀντάξιον ἄλλων, praetulisse; cujus tamen vocis nulla mentio apud Ciceronem in Oratore, quo ipse loco judicium suum de tribus prioribus loquendi modis interponens, sic habet: « In templis isdem probavit Ennius 12 : at eisdem, erat verius; nec tamen eisdem opimius: male sonabat iisdem. Impetratum est a consuetudine, ut peccare suavitatis causa liceret. »
 
 
-[0740B] {#pl.7.0740b}
+[740B] {#pl.7.740b}
 Et duplicabatur semper, etc. Nullo sensu, confidenter dicam, nisi sic distinxeris: « Et duplicabatur semper, illis, non invenientibus, sed ut libuit, addentibus, ne frustra missi viderentur. » Hoc est: Et illi quidem tributa, et hujusmodi alia, sedulo semper duplicabant; non quod sane plura, ob quae pendenda essent, invenirent, sed quod plura pro libitu adderent, ne viderentur incassum missi. Praecessit quippe proxime, alii super alios mittebantur tamquam PLURA inventuri. Unde mox τὸ non invenientibus breviter dictum, pro non plura invenientibus, ἀπὸ τοῦ κοινοῦ; et mox rursum, sed, ut libuit, addentibus, pro sed plura, uti libuit, adjicientibus, eodem pacto.
 
 
-[0740C] {#pl.7.0740c}
+[740C] {#pl.7.740c}
 Et nihil minus solvebantur. Et nihilominus. Editio Aboensis. Item Gale.
 Nec mori saltim gratis. Editio Cantabr. saltem: de quo scribendi discrimine consulendus Dausquius in Orthographicis. Distinguebat porro non male totum hunc locum Aboensis, hoc modo, ut nec vivere jam, nec mori, saltim gratis liceret.
 Ab omni genere injuriae tutos. Veteris schedae lectio est: « Ab omni genere injuria et atis. » Ex quibus ultimis cum in prima editione Baluzius injurietatis, non sine vocis defensione, fecisset, sequentes omnes ad hanc usque similiter excuderunt. Idem tamen paulo post legendum esse, injuriae tutos, monuerat in Addendis, delendamque priorem suam notam ad hunc locum: quare nec illam notam supra videas, sed aliam pro ea, col. 338, sicut nec hic amplius vocabulum injurietatis, sed injuriae tutos.
 Injurietatis. Insolens hoc verbum juris Latini facere voluit Baluzius exemplorum aliquot auctoritate, sed vano conatu, uti et ipse fatetur, qui in emendationibus, quas ad calcem sui operis adjecit, fide indubitata legendum asserat, injuriae tutos. Edit. Oxon. et Cant.
 
 
-[0740D] {#pl.7.0740d}
+[740D] {#pl.7.740d}
 Atquin homo impius. Acerbius erit, si ironice legas, atquin homo pius; et sic Lactantium scripsisse arbitror.[TOLLIUS] .--Nolim negasse, quanquam mox non misericordem, sed immisericordem legendum esse sim conjecturus.
 Misertus est illis. Locutio haec illorum temporum est. [TOLLIUS].--Nicolaus Heinsins emendabat: miseratus est illos. [GRAEVIUS].--Distinguunt post illis Aboensis editio, et Galeus.
 
 
-[0741A] {#pl.7.0741a}
+[741A] {#pl.7.741a}
 Ut non egerent. Mirum, ni sensus sit, ut nihil, hoc est, ut nulla re indigerent; quomodo nempe Vulgata in priore ad Corinth. XI, 22: Pudefacitis eos qui non habent, pro, qui nihil habent.
 Adeo hominem misericordem. Malim: Video hominem misericordem. [GALE].--Sensus postulat, ut legamus, O hominem misericordem! Alias apud Terentium est, Adeone hominem esse invenustum et infelicem, etc. Sed ea ratio loquendi locum hic non habet. [TOLLIUS].--Melius, meo judicio, emendaveris: At, o hominem immisericordem, qui, etc. Firmat praecedens lectio, homo impius, si sit servanda, nec repugnat homo pius Tollii, si sit, ut credo, admittendus, quia postquam noster Galerium ironice hominem pium appellaverit, eumdem deinceps suo vero nomine, et quasi se castigans, vocaverit immisericordem.
 Ita dum cavit. Lege: Ita dum cavet; quod et clarissimus Columbus vidit. Alias subterfugeret, pro subterfugiat, reponendum. [TOLLIUS].--Putabam praeterea, distinctione opus esse post Ita, in hunc modum: Ita, dum cavet ne . . .
 
 
-[0741B] {#pl.7.0741b}
+[741B] {#pl.7.741b}
 Virorum miserorum. Quid? Nullaene tunc temporis miserae erant inter miseros, ut noster tantumodo miserorum virorum fecerit mentionem? aut num vero miseris mulieribus pepercit Galerius, cum miseris viris non parceret? Sed nil istis opus est. Fuerat indubie auctoris manus: « Ita, dum cavet, ne quis simulatione mendicitatis censum subterfugiat, multitudinem verorum miserorum contra omne jus humanitatis occidit. » Opponendo scilicet veros miseros miseris illis simulatae mendicitatis, e quibus nolebat Galerius ut quisquam censum effugeret.
 
 ### CAPUT XXIV.
@@ -2221,88 +2220,88 @@ CAPUT XXIV.
 Jam propinquavit. Verbum, quod etsi noster iterum capite 46 adhibuerit, nec non Vulgata quinquies suis locis (Judic. XIX, 9; Isa. XLI, 1) , ideo tamen libentius crediderim, magis poeticum fuisse ab origine prima, quam solutae orationis, quia unum, verbi gratia, exemplum in Plauti Truculento (Act. II, sc. 6) occurrit, et apud Virgilium quatuordecim: nullum vero e contrario apud Ciceronem, vel Suetonium, aut Justinum.
 
 
-[0741C] {#pl.7.0741c}
+[741C] {#pl.7.741c}
 Jam propinquavit. Lege: Jam propinquabat. [TOLLIUS].
 Male, credo, cum proxime denuo per praeteritum perfectum subjiciatur: secutumque tempus est. Maucroixius interim cum Tollio, ne cui sim fraudi: Mais le temps de la justice divine approchait.
 Res ejus dilabi ac fluere. Virgillius II Aen:. Ex illo fluere, ac retro sublapsa referri Spes Danaum. [GALE].
 Dum est occupatus. Quidni potius: Dum esset occupatus? Nam haec certe male invicem videntur cohaerere: Nondum animum intenderat, dum est . . . Sed omnino τὸ nondum animum intenderat, dum esset, id est, quando, vel interim dum esset, etc., ejusmodi est quale apud Virgilium initio Aeneidos: Multa quoque et bello passus, dum conderet urbem.
 
 
-[0741D] {#pl.7.0741d}
+[741D] {#pl.7.741d}
 Et expectabat obitum ejus. Elegans in eo vocabulo jocus est apud Quintilianum, ubi, cum filius parricidii cogitati reus dixisset, se non expectare patris mortem, pater facete simul et severe respondit: Imo malo expectes. [TOLLIUS].
 Qui cum graviter laboraret. Hoc est, sicut optime versio anglica, cum graviter aegrotaret Constantius. Atque ita Cicero II Tuscul., Artus vehementer laborant, pro, pessime habent, valde aegri sunt.
 Frustra repetierat. Haec verba in veteri codice non occurrere testatur Baluzius: sed quoniam sensus imperfectus fuisset citra aliquod supplementum, commodius nullum addi potuit, quam quod praebuit Fragmentum de Constantio Chloro, in quo ita legitur: « Constantinus obses apud Diocletianum et Galerium sub iisdem fortiter in Asia militavit, quem post depositum imperium Diocletiani et Herculii Constantius a Galerio repetiit. Sed hunc Galerius objecit ante plurimis periculis. Edit. Oxon. et Cant.
 
 
-[0742A] {#pl.7.0742a}
+[742A] {#pl.7.742a}
 Nam et in insidiis saepe juvenem appetiverat. Dele in, quemadmodum alibi quoque. [BOHERELLUS].
 Juvenem. Atqui prius adolescens dictus est. Capite enim XVIII: Constantio quoque filius erat Constantinus, sanctissimus adolescens; et idem rursum capite 29, adolescentis voce significabitur: Credit adolescens (Maximiano Herculio) ut perito ac seni. Recte. Sed nostro, quod nec apud alios rarum est, juvenis et adolescens synonyma sunt. Et, quod magis notandum, juvenem jam annos 35 natum intelligit, aut ad minimum, triginta quatuor plus minus completos. Constantinus quippe anno Christi 272 natus, sicut ante nos Pagius observavit (In Critica Baron. ad annum Christi 337, n. 2) . Et, ex Cyprianicis Dodwelli Dissertationibus (Undecima scilicet, n. 67) , anno Christi 306, Constantinum juvenem appellat in nostro capite Lactantius. Quod si verum, uti certe verum est, tum profecto etiam non solum constat annorum numerus, quem diximus: sed possit praeterea ex hoc loco magna lux multis Historiae difficultatibus affulgere.
 
 
-[0742B] {#pl.7.0742b}
+[742B] {#pl.7.742b}
 Ne contra se arma civilia, et, quod maxime verebatur, odia militum concitaret. Nemo igitur, sicut ante diximus, aliter sibi aliorum odia quaerit, quam ingratiis acquirendo, prout ibidem diversis verbis explicuimus. Hic caeteroquin, ne id nescias, operae pretium merito duxerunt viri clarissimi Galeus ac Pagius (In Critica Baron. ad annum Christi 306, n. 5) , et ante utrumque Editor Aboensis, distinguere post civilia, in hunc modum: « Ne contra se arma civilia, et, quod maxime verebatur, » quaeque postea.
 Sub obtentu exercitii. Vide Sallustium in Jugurthino, de Micipsa vitae Jugurthae imminente. Deest autem hic copula et a praecedente syllaba absorpta; quare lege: et sub obtentu exercitii. [TOLLIUS].--Postulant omnino quae antecedunt, ut ita legamus. Praecessit quippe: Nam et insidiis; post quae verba alterum et sequi necesse est. Jamque alibi duobus locis nos ipsi eamdem copulam simili modo absorptam fuisse suspicati sumus, et pro virili restituimus.
 
 
-[0742C] {#pl.7.0742c}
+[742C] {#pl.7.742c}
 Feris illum objecerat. Il avait exposé Constantin à un lion. [MAUCROIXIUS].--Quasi noster non feris, sed leoni, vel ferae singulari numero scripserit; cum contra multitudinis numerum adhibuerit, et inde admodum probabile sit, Galerium, qui non semel, sed saepe Constantinum humanis insidiis appetivit, eumdem quoque non semel, sed saepius objecisse feris. Anglica versio nobiscum, he had engaged him to encounter with Wild Beasts.
 In ipso cardine. Virgilius, Aen. I: Haud tanto cessabit cardine rerum. [GAL].
 -- In ipso cardine, id est in ipso articulo, vel in ipsa liberationis opportunitate. Servius ad praeced. Virg. versum: Aut δεικτικῶς dixit, ne in tantum quidem, hoc est, brevi occasione cessabit. Aut simpliciter intelligendum est, Non poterit in tanta rerum opportunitate cessare; ut sit de proverbio tractum, de quo dicitur: Res in cardine est; hoc est, in articulo. Versio anglica per quam significanter: In the last and critical moment; ad verbum fere, in ultimo et decretorio momento.
 
 
-[0742D] {#pl.7.0742d}
+[742D] {#pl.7.742d}
 Namque saepius. Deest aliquod vocabulum post saepius; verbi gratia, rogatus aut sollicitatus si fides Boherello, repetenti si Tollio credatur.-- Namque saepius. Saepius corruptum est. Non enim saepe, sed semel tantum sigillum dedit. Legendum: Namque serius. [GRAEVIUS], item [GALE].--Cum bona doctissimorum virorum venia, malebam, etiamque saepius, annectendo scilicet praecedentibus, in hunc modum: qui illum de manibus ejus liberavit in ipso cardine, etiamque saepius. Tum mox: Cum jam diu negare non posset; ut, uno verbo, sicut noster posuit, Constantinum appetitum saepe fuisse Galerii, vel aliorum, quos in eam rem praefecisset, insidiis, itemque non semel feris objectum: ita quoque observaverit, Constantinum ereptum saepius fuisse Galerii manibus, cum in extremo versaretur periculo.
 
 
-[0743A] {#pl.7.0743a}
+[743A] {#pl.7.743a}
 Cum jam diu[tius] negare non posset. Ms. liber, atque inde quotquot hactenus editiones vulgatae fuerant, cum jam diu negare non posset. Nisi quod in omnium prima rescribendum, ut in hac excusum vides, posuerat ad calcem operis Baluzius in Erratorum indice. Sequuntur doctorum judicia de veteris Schedae lectione.
 Cum jam diu necare, etc. Legendum, cum clam diu necare non posset. Hinc paulo ante tradidit, saepe insidiis appetitum eum fuisse. [GRAEVIUS].--Legit, cum tamdiu negare Boherellus; emendat, cum jam denegare Galeus; mavult cum jam diutius negare Tollius.
 Praeferebam: Cum jam diu negare non posset: ut ordo et sensus sint, cum jam non posset diu negare, Constantinum scilicet suo patri; hacque de causa, quod antea diutius negasset quam ut posset adhuc diu negare.
 
 
-[0743B] {#pl.7.0743b}
+[743B] {#pl.7.743b}
 Sigillum. Acceperunt diversa ratione interpretes. Maucroixius: Galerius lui donna son congé, et le signa de sa main. Quasi nostri verba sint, dedit illi libellum commeatus sua manu subscriptum. Tralatio anglica: A pass, which had the seal qut to it. Hoc est, libellum commeatus, sigillo munitum.
 Retentaturus. Retenturus legi vult Galeus. Quod sane planissimum, et potuisset optime a nostro adhiberi. Sed vel retentandi voce usus est, quod illa interdum pro simplici retinere usurpetur. Cicero, libro I de Divinat.: Namque omnes memori portentum mente retentant. Id est, retinent. Ammianus Marcell., lib. XXIX: nec meliora monente ullo, nec retentante; hoc est pariter, retinente. Postremo, Aurelius Victor de Caesaribus: Quoniam bellorum moles . . . acrius urgebat, quasi partito imperio, cuncta quae trans Alpes Galliae sunt, Constantio commissa: Africa, Italiaque Herculio; Illyricique ora ad usque Ponti fretum Galerio; caetera Valerius retentavit; diserte, si quisquam alius, pro retinuit. Vel quod, cum jam saepius Constantinum hoc aut illo praetextu Galerius retinuisset, quaedam inde oriretur necessitas utendi potius frequentativo verbo, quam alio. Vel quia denique ipsos etiam conatus, quibus personas a nobis abire contendentes, aut res quaslibet servatu difficiles retinere tentamus, Latini non raro retentandi voce exprimunt. De personis, Plautus in Asinaria, act. III, sc. 3: Cur me retentas nunc? Idem in Rudente, act. III, sc. ult.: Etiam retentas? De rebus autem, Antonii vita apud Athanasium, tom. II, pag. 450, ed. Commel.: Ad summum, illud perspicere debemus, quod etsi nostras velimus retentare divitias cum lege mortis ab ipsis divellamur inviti. Addo obiter, quamquam id ab hoc loco alienum esse non ignorem, retentare quoque apud veteres pro simplici tenere inveniri. Spartianus in Aelio Vero, initio: In animo mihi est, Diocletiane Auguste, tot principum maxime, non solum eorum qui principem locum in hac statione quam temperas, retentarunt, etc., id est, tenuerunt.
 
 
-[0743D] {#pl.7.0743d}
+[743D] {#pl.7.743d}
 Teneretur. Melius retineretur: sicut paulo ante, retentaturus, legitur, [TOLLIUS].
 Properavit exire. Ovidius, libro VI Fast . . . quamvis properabis vincere, Caesar. Sulpitius Severus initio Historiae sacrae, qui divina compendiosa lectione cognoscere properabant.
 Per mansiones multas. Quin mansiones et stativae multa habuerint communia, non potest negari. Primo enim, verbi gratia, equi erant publici in utrisque. Noster hoc ipso loco de prioribus: Sublatisque per mansiones multas omnibus equis publicis. De stativis vero, seu stationibus, Thomas Magister apud Du Cangium in Glossario latino, voce MANSIO: σταθμωὶ οἱ κατά τόπους δημόσιοι ἄγροι, Du Cangius, οἰκοι ἔνθα καὶ ἵπποι δημόσιοι ἐτρέφοντο. Deinde autem in utrisque pariter, qui privata de causa iter quodpiam susceperant, cibum vulgo sumebant. Et postremo, uti jam e Lampridio constabit, in ipsis etiam expeditionibus bellicis Mansiones et stativae per certa itinerum intervalla dispositae, excipiendis reficiendisque copiis inserviebant. Sed eaedem alias, contra quam videtur sensisse vir clarissimus Du Cangius, a se invicem differebant. Lampridius in Alexandro Severo: « Expeditiones bellicas habuit . . . Tacebantur secreta bellorum: itinerum autem dies publice proponebantur; ita ut edictum penderet ante menses duos, in quo scriptum esset: Illa die, illa hora ab urbe sum exiturus, et, si dii voluerint, in prima mansione mansurus: deinde per ordinem mansiones, deinde stativae, deinde ubi annona esset accipienda. » In stativis itaque circa meridiem, nec per longum tempus (unde illis stationum et mutationum, Graecis ἄλλαγῶν, vocabula) tam milites, quam alii quilibet, qui vel imperatorum jussu, vel proprio nomine iter facerent, subsistebant, ac cibum capiebant: in mansionibus vero sub vesperam, et per noctem totam. Mansio, inquit optime in eam rem Du Cangius: « Latinis scriptoribus dicitur locus, ubi confecto itinere per noctem quiescebant; unde ut plurimum pro diei unius itinere sumitur. » Firmat Archelai episcopi Mesopotamiae Disputatio adversus Manichaeum ( Ad calcem Sozomeni, edit. Vales. ) in cujus fere initio: « Turbo . . . acceptam eam (epistolam) huic cui a Mane praeceptum fuerat, pertulit, omni itinere diebus quinque transacto . . . in quo plurimum . . . laboris ac molestiae pertulit. Si quando enim ad vesperam velut peregrinus ad hospitium pervenisset . . . Turbonem etiam ipsi hospitiis detrudebant, ne aquae quidem ipsi ad bibendum facultate concessa. Quae cum singula quotidie atque horum nequiora perferret ab his qui per singula loca mansionibus atque hospitiis praeerant, etc. »
 
 
-[0744B] {#pl.7.0744b}
+[744B] {#pl.7.744b}
 Cum consulto ad medium diem usque dormisset. Qui consulto, qui volebat Constantinum persequi? inquiebat olim, testante clarissimo collega Graevio, Nicolaus Heinsius; cujus adeo sententia erat, scripsisse Lactantium consueto. Sed liceat vicissim doctissimos Manes rogare, quinam voluisset Galerius Constantinum persequi, qui prorsus nesciebat Constantinum abiisse? Potius itaque Galerius consulto ad medium usque diem dormiverit, hoc est, in lecto jacuerit, et simulaverit se dormire, quia pridie praeceperat Constantino, ut postridie mane acceptis mandatis proficisceretur: ita quippe dormiendo die postera ad meridiem usque, Constantinum, si non retentabat, quia pridie post coenam abierat, saltem retentare se credebat, ejus ignorans profectionem, et sibi dieculam addere cogitans. Proba igitur, ni admodum fallor, vulgata lectio, et servanda.
 
 
-[0744C] {#pl.7.0744c}
+[744C] {#pl.7.744c}
 Ut eum retrahi faceret. Spartianus in Caracallo, fratrem in Palatio fecit occidi. Neque ferme aliter Mamert. (In Gentill. Max. Aug.) : « Laurea illa devictis accolentibus Syriam nationibus, et illa Rhaetica, et illa Sarmatica te, Maximiane, fecerunt pio gaudio triumphare. » Vulgata autem, Matt. V, 45: Ut sitis filii Patris vestri . . . qui solem suum oriri facit super bonos et malos. Quibus similia quoque nonnulla apud Plautum in Persa, et in Epidico, occurrunt.
 
 
-[0744D] {#pl.7.0744d}
+[744D] {#pl.7.744d}
 Nudatus ei cursus publicus nunt. Zozimus, libro II:Τοὺς ἐν τοῖς σταθμοῖς, ἵππους, οὓς τὸ δημόσιον ἔτρεφεν, ἅμα τῶ φθάσαι τὸν σταθμὸν, κολούων καὶ ἀχρείους ἐῶν, τοῖς ἑξῆς ἑστῶσιν ἐχρῆτο. Edit. Oxon. et Cant.
 Nudatus. An potius Truncatus, vel, Jam datus? Gale: qui et addidit, Vide Ammianum, libro XXX.
 Vix lacrymas tenebat. Videatur rursum, ibidemque loci amplissimus Cuperus.
 Qui ei militibus commendato imperium per manus tradidit. Fallor, an sensus est: Qui Constantino (quem, antequam advenisset, militibus, ut ab ipsis post sui mortem imperator crearetur, commendaverat) purpuram, imperatoriae dignitatis insigne, tradidit ipse in manus? Possit omnino aeque bene ita res esse, ac in istis Estherae: Evenit autem die tertio, ut indueretur Esther regno (Sic enim Hebraea ad verbum sonant) sententia est: Die autem tertio induta est Esther regalibus vestimentis, ut optime transtulit interpres Vulgatus; vel Καὶ ἐγένετο ἐν τῆ ἡμέρα τῆ τρίτη ἐνεδύσατο ἡ Ἐσθὴρ βασιλικοῖς, ut Septuaginta verterunt. Nec obstant sane quae ex Dodwello, col. seq., afferemus.
 
 
-[0745A] {#pl.7.0745a}
+[745A] {#pl.7.745a}
 Imperium per manus tradidit. Nimirum Augusteum. Nec enim aliud imperii nomine solet denotare Lactantius.[DODWELLUS] , Diss. Cypr. XI, num. 85.--Solet quidem: verum ut Caesareum quoque eodem vocabulo nonnunquam in hoc opere significetur. Quod non ideo dico, quasi nunc nostrum de Caesareo loqui existimem: sed quod revera capite 18, cum de legendis duobus Caesaribus ageretur, et Constantini, tan quam illo fastigio dignissimi, injecta fuisset mentio per Diocletianum, Galerius sine mora Caesaream illam potestatem rotunda imperii appellatione donaverit his verbis: Dignus non est. Qui enim me privatus contempsit, quid faciet cum imperium acceperit? Non perpetua itaque ejus vocis usurpatio apud hunc scriptorem de Imperio Augusteo: sed varius est illius usus.
 
 
-[0745B] {#pl.7.0745b}
+[745B] {#pl.7.745b}
 Atque ita, etc. Hoc est, atque eo pacto. Neque enim hic τὸ ita, pro deinde sicut alibi. Sed Constantius Chlorus, qui filio suo purpuram propria manu tradere summopere expetiverat, et se, verbi gratia, sine ullo vitae desiderio, si id semel fecisset, obiturum dixerat, in lecto suo, postquam reipsa imperium Constantino per manus tradidisset, requiem vitae, sicut optabat, accepit. Qui jam loquendi modus, ob id maxime quod in hoc auctore invenitur, non parum negotii clarissimo Meldensi episcopo Constantium Chlorum inter magnos Ecclesiae persecutores putanti, facessere potest et debet. Nostro quippe, sicut ultima primi capitis verba indicant, haud mere propositum hoc opusculo de persecutionum auctoribus agere, sed praecipue, quibus poenis in eos coelestis judicis severitas vindicaverit, exponere. Unde supra capite 2 de Nerone: « Nec tamen, inquit, abiit impune. Respexit enim Deus vexationem populi sui. Dejectus itaque fastigio imperii, ac devolutus a summo tyrannus impotens, nusquam repente comparuit, ut ne sepulturae quidem locus in terra tam malae bestiae appareret; » et capite 3 de Domitiano: « Tutus . . . regnavit, donec impias manus adversus Dominum tenderet. Postquam vero ad persequendum justum populum instinctu daemonum incitatus est, tunc traditus in manus inimicorum luit poenas. Nec satis ad ultionem fuit quod est interfectus domi. Etiam memoria nominis ejus erasa est; » et sic deinceps de reliquis. At, qui Constantium Chlorum vitae requiem, sicut optaverat, accepisse ponit, quid ponit, obsecro, quod coelestis judicis severitatem sapiat, ac non potius magnam Dei benignitatem et misericordiam? Non fuit itaque, ut palam est, Constantini pater unus ex insignioribus Ecclesiae persecutoribus huic scriptori. Sed nec magis Maucroixio, cujus nempe versio sic habeat: Il expira doucement comme il avait souhaité; ad verbum, Placide, prout optaverat, expiravit. Quin et longe minus Eusebio, qui Constantii mortem,τέλος τοῦ βίου εὐδόκιμον καὶ τρισμακάριον, vitae finem laudabilem terque beatum vocaverit. Scio, ex quinto hujus libri capite, Dei adversarios non semper dignam scelere suo recipere mercedem. Sed nec noster, nec Eusebius, Constantium uspiam inter Dei adversarios censuerunt. Quare videat doctissimus praesul, quomodo Constantini patrem ipse melius noverit, quam duo illi Constantii Chlori aequales noscitare potuerint. Nam quod inter alia post Eusebium memorat Bossuetus, Procopium Martyrem jussum fuisse quatuor regibus, adeoque Constantio Chloro, illorum uni, libare, id, inquam, cum caeteris quae pro sua persecutorum turma protulit, aeque bene Eusebio, ut omnes fatebuntur, innotuerunt, atque Meldensi episcopo. Et Eusebius tamen Constantium Chlorum Persecutorum umero disertissime exemit, eidemque mortem ter beatam tribuit. Imo vide, quod magis est, Ruinarti ad Acta Martyrum Praefationem, in qua nullum sub Constantii principatu Martyrem extitisse sat ingenue concedit, sacra tantum conventicula, quae Constantius dirui passus est, et Diocletiani edicta, quae, ponente Ruinarto, sub eodem Constantio adhuc Caesare in Galliis publicata sunt, nec ab illo, postquam Augustus factus est, revocata, adversus Dodwellum urgens. Quae Principis quidem nimium facilis, nec persecutioni, ut oportuit, obsistentis esse possunt, at non itidem persequentis. Qua de re jam antea plura diximus.
 
 
-[0746A] {#pl.7.0746a}
+[746A] {#pl.7.746a}
 Caeterum, Constantium Chlorum anno Chr. 306, VIII Kalend. August. ut habent Idacius in Fastis et Socrates, vita functum esse, quae in Dissert. Hypat. capite 2, num. 19, in medium adduxi, evincunt. Neque, ut putarunt aliqui viri doctissimi, contrarius est Socrates in libro I, capite 1, ubi ait, eum diem obiisse primo ducentesimae ac septuagesimae primae Olympiadis anno, qui currenti Christi anno 306, mense Julio absolvitur. Nam Socrates, multorum Orientalium more, qui aeras omnes mense septembri auspicantur, annum secundum Olympiadis CCLXXI mense tantum Septembri hujus Christi anni inchoat, ut alibi ostendo. Nam neque Scaliger, neque Petavius, neque Calvisius hunc nodum solvere potuere. Hankius in libro de Bysantinarum rerum Scriptoribus Graecis, parte I, capite 1, num. 19 et seq. pluribus contendit, Constantium anno praecedenti e vita migrasse, eodemque Constantinum imperatorem levatum esse. Sed ejus fundamenta in laudata Dissertatione a nobis eversa, licet, cum eam in lucem edidimus, librum illum non vidissemus.
 
 
-[0746B] {#pl.7.0746b}
+[746B] {#pl.7.746b}
 Suscepto Imperio Constantinus Augustus, etc. Fecit illum Augustum Constantius pater Augustus Galerio prior. Renuntiavit etiam Augustum statim a patris decessu exercitus, cui pro eorumdem temporum more, jus renuntiandi competebat. Refragatus tamen est Augusti titulo Galerius, qui Caesaream illi duntaxat dignitatem confirmavit. Quod enim excogitatum a Galerio scribit Lactantius, ut « Severum Augustum nuncupando, Constantinum, non imperatorem, sicut erat factus, sed Caesarem cum Maximino appellari juberet, ut eum de secundo loco rejiceret in quartum, » praeposito nimirum illi ipso quoque Maximino, id etiam fecisse constat e fastis Alexandrinis manuscripti Usseriani, Theone, ni fallor, Alexandrino auctore, qui illos ad annum usque Domini CCCLXXII perduxit. Ibi enim pro anni CCCVII consulibus, quos agnovit Imperium Orientale, legimus Σεβῆρον σεβαστὸν καὶ Μαξιμιανὸν Καίσαρα, nostrum nempe Maximinum, cujus primum consulatum reperire non potuit Baluzius; saepe enim haec nomina inter se permiscent illorum temporum scriptores. Temperavit itaque aliquantisper Augusti titulo Constantinus, ut et Panegyrico anonymi discimus coaevi illorum temporum auctoris. [DODWELLUS]. Diss. Cyp. XI, num. 85, --Firmare possit egregie locus iste Eumenii in Constantini Panegyrico: « O fortunata et nunc omnibus beatior terris Britannia, quae Constantinum Caesarem prima vidisti! » Verius tamen arbitror, quia ita melius tota nostri narratio cohaerebit, Constantinum primo creatum fuisse a patre Galliarum Imperatorem, sicut Orosius locutus est. Deinde eumdem, jam patre mortuo, renuntiatum fuisse a militibus βασιλέα τελεώτατον καὶ σεβαστόν, quae Eusebii verba sunt. Tertio, eumdem rursus, pro summa potestate, quam sibi a patre et ab exercitu delatam videbat, sanctionem sine mora in gratiam Christianarum, qui in Galliis erant, cum praefixo Augusti titulo emisisse, qua illos publico sui Dei cultui redderet; haecque omnia, priusquam ex Anglia nuntium ullum Galerius de Constantini in patris locum successione accepisset, adeoque, antequam id, quod sequenti capite narrabitur, potuisset comminisci: sed allata demum post paucos dies laureata novi Augusti imagine ad malam bestiam, coepisse tum Galerium excogitare, ut Severum, qui erat aetate maturior, Augustum nominaret, atque ita de Imperatoria Constantini potestate Caesaream faceret: Constantinum autem, Galerii mente aliquanto post intellecta, ab Augusti titulo, quem prius sumpserat, abstinuisse, donec idem Galerius nomen Casarum de medio tollens, Constantinum cum tribus aliis juberet vocari imperatores, sicut in fine capitis 32 videbimus. Adde Toinardi notam in hunc locum.
 
 
-[0747A] {#pl.7.0747a}
+[747A] {#pl.7.747a}
 Nihil egit prius, quam Christianos cultui ac Deo suo reddere. Quibus ergo cultum Christi publicum Constantius pater siverat interdici, quemadmodum, supra explicuimus, et ante nos etiam viri clarissimi Dodwellus et Pagius collegerant.
 Reddere. Redderet. Galeus; item Toinardus ad hunc locum, in auctoris verbis. Quae illi proinde accipi volunt tamquam ordo sit: « Nihil prius egit quam Christianos cultui ac Deo suo redderet. »
 Sanctae religionis restituta. Restitutae. Editio Aboensis quo et pacto emendari volebat Boherellus.
@@ -2311,52 +2310,52 @@ Sanctae Religionis restituta. Quid, si potius, sanctae Religioni sua restituta, 
 ### CAPUT XXV.
 
 
-[0747B] {#pl.7.0747b}
+[747B] {#pl.7.747b}
 CAPUT XXV.
 Laureata imago ejus. Id est, secundum tralationem Anglicam, imago ejus cum impositis imperatoriae dignitatis insignibus, aut, si ad verbum oporteat, characteribus: His image, with the caracters of the imperial dignity upon it. Unde quid clarissimo interpreti Constantinus a moribundo patre, vel saltem ab exercitu post Constantii obitum factus fuerit, Augustusne, aut solummodo Caesar, nemo non potest colligere.
 
 
-[0747C] {#pl.7.0747c}
+[747C] {#pl.7.747c}
 Imago ejus allata est. Ex Herodiano discimus, ritum hunc ab Elagabalo profectum. [TOLLIUS].
 Ad malam bestiam. Galerium scilicet Maximianum.[PAGIUS] , qui quod suo modo interpretes illustrationis gratia separatim fecerant, ita conjunxit. Maucroixii enim versio pro mala bestia, Galerium; Anglica vero Maximianum habet.
 Deliberavit diu, an susciperet. In eo pene res fuit, ut illam, etc. Lectio quidem satis ferenda. Sed potuit tamen haec altera a nostro aeque bene, ni et melius adhiberi: « Deliberavit diu, an susciperet, aut illam et ipsum, qui attulerat, exureret. In eo pene res fuit, nisi eum amici, » quaeque deinceps.
 Amici. Ses Ministres, inquit Maucroixius; ac si noster scripsisset: Ipsius in regendo imperio administri. Recte. Nam, ut ad Justinum I, 5, clarissimus collega Graevius observavit, amici regum dicebantur olim, qui eis a consilio sunt. Vide locum, ubi in eam rem plura exempla congeruntur.
 
 
-[0747D] {#pl.7.0747d}
+[747D] {#pl.7.747d}
 Ignoti Caesares. Severus nimirum et Maximinus Daia; quod ex his capitis 19 certum ac perspicuum: « Tunc repente (senex Diocletianus) pronuntiat Severum et Maximinum Caesares. Obstupefiunt onmes. Paucisque interjectis: In conspectu omnium Maximianus manum retrorsum extendens protraxit a tergo Daiam . . . et exuto vestem privatam, constituit in medium. Mirari omnes, qui esset, unde esset, » quaeque postea.
 Imaginem. The statue, versio anglica; cujus auctor, cum prius eamdem vocem hujus capitis initio ad verbum reddiderit image (imago), ostendit, aut se nullum ponere discrimen inter statuas et imagines, aut sibi saltem videri neutro loco sermonem esse de planae picturae imagine, quam Constantinus ad Galerium miserit, sed de statua, verbi gratia, fusili. At contra, non debere apud nostrum statuas et imagines confundi, unus et alter locus commonebant, qui hujusmodi sunt. Capite 44: « Imperator Constantinus Maximini perfidiam cognoscit, litteras deprehendit, STATUAS ET IMAGINES invenit. Ac similiter cap. 42: Eodem tempore senis Maximiani STATUAE Constantini jussu revellebantur, ET IMAGINES, cum quo pictus esset, detrahebantur. » Confer quae ad hunc ultimum locum eruditissime pro suo more amplissimus Cuperus annotavit.
 
 
-[0748A] {#pl.7.0748a}
+[748A] {#pl.7.748a}
 In societatem. Imperii scilicet; quemadmodum merito interpretes suppleverunt.
 Jam turbatae rationes ejus. Quae capite 20 enarrantur.[TOLLIUS] .
 Nec poterat alterum extra numerum nuncupare, ut voluerat. Voluisse unquam Galerium Caesaris, vel Augusti nomen potestatemque cuiquam extra numerum conferre, non modo nuspiam videmus apud nostrum, sed contrarium ter in antecedentibus planissime videmus. Nimirum capite 18 his verbis: « Respondit (Galerius) debere ipsius Diocletiani dispositionem in perpetuum conservari, ut duo sint in republica majores, qui summam rerum teneant, item duo minores, qui sint adjumento; » ac deinde capite 20, duobus locis, ubi scilicet, si primum de tertio Augusto extra numerum creando agatur, Galerium expectantem reliquimus, dum obiret Constantinus, ut eo semel mortuo, Licinium veteris contubernii amicum, et a prima militia familiarem, tum et cujus consiliis ad omnia regenda utebatur, Augustum ejus loco nuncuparet fratremque; et ubi rursus, si jam de tertio Caesare extra numerum faciendo quaestio sit, ita pariter idem Galerius a nostro relictus est cogitans de conferenda olim Caesaris dignitate in filium suum Candidianum, ut non ideo tres Caesares futuri essent tunc temporis in imperio Romano, sed duo tantum, quoniam simul Galerio consilium erat imperium deponere, et ex altero Caesarum Severo secundum facere « Augustum, ut cum Imperii summam tenerent Licinius ac Severus, et secundum Caesarum nomen Maximinus et Candidianus, inexpugnabili muro circumseptus securam et tranquillam degeret senectutem. » Quae cum ita sint, et illuc vere consilia ejus omnia tenderent, quid ista nunc esse queant: Nec poterat alterum extra numerum nuncupare, ut voluerat?
 
 
-[0748C] {#pl.7.0748c}
+[748C] {#pl.7.748c}
 Versio Maucroixii est: Il ne pouvait nommer un troisième César contre la disposition de Dioclétien; ad verbum: Non poterat tertium Caesarem contra Diocletiani dispositionem nominare. Sed nunquam Galerium de tertio Caesare nuncupando cogitasse, ex modo dictis certum est, et ex his denuo capitis 20: « (Galerius Licinium) Caesarem facere noluit, ne filium nominaret, et ut postea in Constantii locum nuncuparet Augustum atque fratrem. » Praeterquam quod haec duo manuscripti codicis vocabula, ut voluerat, nuspiam in Maucroixii tralatione comparent.--Anglica fert: Nor could he now make another Emperour supernumerary; hoc est: Nec poterat alterum imperatorem extra numerum facere. At neque jam semel Galerius ejusmodi imperatorem fecerat quod illa versio innuit; neque is unquam ullum talem creare cogitaverat, ut proxime ostendimus; neque postremo duas voces, ut voluerat, eadem tralatio magis exhibet. Quid ergo? Suntne prorsus eliminandae, tamquam malo fato a librariis in hunc locum intrusae? Aut num potius servandae, et loci vitium alibi latet? Puto equidem alibi cubare. Meaque, uno verbo, conjectura est, veram olim totius loci scripturam fuisse: « Jam turbatae rationes ejus fuerant, nec poterat alterum se intra numerum nuncupare, ut voluerat; » hoc est, Licinium, maximum suum amicum, quemque adeo pro altero se habebat. Decreverat enim antea reapse Galerius, uti jam e capite XX meminimus, Licinium veteris contubernii amicum, et a prima militia familiarem, in Constantii locum, statim atque Constantius obiisset, sufficere, atque Augustum nominare, et ita Diocletiani dispositionem per omnia servare. Sed, cum res in eo statu essent, Constantinus in patris locum, praeter Galerii expectationem, successit. Nec proinde poterat amplius Galerius Licinium, alterum se, intra numerum nuncupare, ut voluerat. Alterum me simili sensu, nec semel apud Ciceronem reperies in Epistolis. Verbi gratia, ad C. Caesarem: « Vide, quam mihi persuaserim, te me esse alterum, non modo in iis rebus quae ad me ipsum, sed etiam in iis, quae ad meos pertinent; et ad Atticum: « Hic mihi ignoscas; me enim multo magis accuso, deinde te, quasi me alterum. » Rursum alibi: « Ad omnia me alterum se fore dixit: » denuoque ad Brutum: « Ad te, tamquam ad alterum me, proficiscens. » Quid? quod ubi Ciceroni in Laelio verus amicus tamquam alter idem esse ponitur, est enim is quidem, inquit, tamquam alter idem, nil possit unquam illud alter idem sonare quam quod nos Galli quotidie dicimus, un autre soi-même. Agnosco interim, haud leviter in praesentia differre vulgatam nostri loci lectionem, alterum extra numerum, ab emendatione, quam proponimus, alterum se intra numerum. Sed auctor secum, ut vidisti, necessario conciliandus erat; et conciliationem pro virili ex ipsomet opere eruimus, nec meliorem, si quis habeat, recusabimus.
 
 
-[0749B] {#pl.7.0749b}
+[749B] {#pl.7.749b}
 Ut Severum, qui erat aetate maturior. Agebat Constantinus, quo anni tempore haec acta sunt, annum aetatis trigesimum quintum. Acta enim post VIII kal. Aug., quo die Constantius Chlorus mortuus est; et Constantinus, ut antea a nobis cum Pagio positum, natus fuerat anno Christi 272, 3 kal. mart. vel, ad summum, pridie kal. apr. Conjiciat inde, qui poterit, quot jam annos illo, de quo agitur, tempore vixisset Severus. Certe si non plures, vix minus triginta quinque completis.
 Constantinum vero non imperatorem, sicut erat factus, sed Caesarem, etc. Admodum praestat noster, ut vides, in sua sententia, Constantium filio suo Constantino imperium per manus tradidisse, et Augustum fecisse. Eamque, quo magis cogito, illorum temporum administratio probabilem reddit, qua qui primus erat Augustorum, omnia vulgo poterat in istis. Erat autem Constantius senior Augustus, ut ex initio capitis vigesimi certum est. Verba sunt: Nam Galerius Constantium, quamvis priorem nominari esset necesse, contemnebat. Quidni ergo id, quod pro suo jure Constantius, senior Galerio Augustus, erga filium Constantinum fecerat, confestim Galerius, post Constantii mortem senior Constantino Augustus, licere sibi mutare crediderit, et illo revera, qui jam recitatur, modo mutaverit? Aliter tamen, ne dissimulem, doctissimus Cuperus.
 
 
-[0749C] {#pl.7.0749c}
+[749C] {#pl.7.749c}
 Addo, cum hic noster plurimum discriminis inter imperatorem et Caesarem ponat, inquiens, Constantinum, non imperatorem, sicut erat factus, sed Caesarem cum Maximino appellari juveret, stabiliri inde valide, quae nos superius contra Pagium ex hoc ipso scriptore.
 Neque vero jam contra, ex eo quod idem Constantinus, qui in fine praecedentis capitis vocabatur Augustus, appellatur nunc in hujus clausula imperator, evertuntur quae antea de utriusque vocabuli differentia tetigimus. Quoniam nempe, sicut quotidie christianis idem Deus diverso sensu modo Optimus, modo Maximus, et quandoque conjunctim Optimus Maximus nuncupatur; ita olim eidem quidem homini Augusti et imperatoris appellationes tribuebantur, sed sub diversa notione. Hic autem, ne nescias, ideo potius imperatorem quam Augustum de Constantino habemus, quia in proxime praecedentibus Augustum de Severo habuimus, et amat noster phrases et vocabula, quantum potest, variare.
 
 
-[0749D] {#pl.7.0749d}
+[749D] {#pl.7.749d}
 Sed Caesarem. Quae viri doctissimi de natali Constantini, ut ita dicam, Caesareo hic notarunt, sunt in promptu. Nolim de illo cum eis contendere. Hoc saltem mihi persuadere non possum, in kalendario vetere Herwarti, in quo 8 kal. januar. adscribitur Natalis invicti, intelligi hunc Constantini natalem, non tantum ideo quod cum trium natalium Constantini in illo kalendario fiat mentio, semper dicatur Natalis Constantini, non invicti: sed in primis, quod 8 kal. januar. vulgo sit appellatus Natalis Solis, et Sol novus. Chrysostomus homilia de Nativitate Joannis Baptistae extrema: Quod dicunt, Solis Natalem esse, et Sol justitiae, de quo Malachias propheta dicit, et quae sequuntur. Credebant enim, hac die 8 kal. januar. quam habebant pro Christi natali, dierum lucem augeri, noctium tenebras minui, et propterea Solem ex Antichtonum hemisphaerio ad nos remeare incipientem quasi renasci. Eucherius Lugdunensis, sive is sit Eusebius, homilia 2 de Nativitate: Hodie enim (8 kal. januar.) Noctis damna in diei transeunt lucra. Hodie nox deficientibus tenebris minoratur, et dies additus luci (forte legendum, addita luce) producitur ut, nascente lucis auctore, omni illa, quae totum mundum operuerat et texerat, infidelitatis nocte discussa, fides nostra velut dies luceat. Inferius: Omnium saeculorum antecessor et conditor hanc diem sibi, in qua nasceretur, elegit, ut sicut proficiebat luce, proficeret etiam dignitate. Propter quam causam haec dies quoque apud gentiles erat in magna dignitate, ut et apud nonnullos christianos, non solum propter natalem Christi, sed et Solis. Leo Magnus, sermone II de Nativitate Christi: In fide, qua fundati estis, permanete ne idem ille tentator, cujus jam a vobis dominationem Christus exclusit, aliquibus vos iterum seducat insidiis, et haec ipsa praesentis diei gaudia suae fallaciae arte corrumpat, illudens simplicioribus animis, de quorumdam persuasione pestifera, quibus haec dies solennitatis nostrae, non tam de Nativitate Christi, quam de Novi, ut dicunt, Solis ortu honorabilis videtur. Quorum corda tenebris obvoluta, et ab omni incremento verae lucis aliena sunt; imbuuntur enim adhuc stultissimae gentilitatis erroribus. Dictum autem hunc diem Solem novum, Ambrosius, sermone 16 docet; et Censoribus de Die natali, c. 21: Aliis a novo sole, id est, bruma, etc. incipere annus naturalis videtur. Brumam vero in hunc diem incidere multi Veterum statuerunt. Plinius, l. LIX, c. 25: Omnes eae differentiae (aequinoctiorum, solstitii et brumae) fiunt in octavis partibus signorum. Bruma Capricorni ad 8 kal. jan. fere. Servius ad I Virgil. notavit, brumam finiri 8 kal. jan. Bruma, inquit, finitur 8 kal. jan. die. Hoc igitur die gentiles natalem solis, quo christiani plerique secundo et tertio saeculo epochae christianae natalem Servatoris nostri celebrabant, quod etiam nunc faciunt. Hinc in illo vetere kalendario dicitur Natalis invicti, scilicet solis. Hoc enim perpetuum ejus epitheton, ut in antiquo lapide, qui penes me est, Soli invicto, Apollini. Vide amplissimum Cuperum. [GRAEVIUS].
 
 
-[0750C] {#pl.7.0750c}
+[750C] {#pl.7.750c}
 Confer quoque Pagii Criticam in Annales Baronii, ad annum Christi 306, num. 12. Maxime vero Joannis Harduini Antirrheticum de Nummis antiquis Coloniarum et Municip. ad Joannem Foy-Vaillant, pag. 65 et 66, rursumque sub finem, in addendis. Quin et denuo in admonitione ad Lectorem, quam in paulo recentiori opere vir clarissimus post Embolum de Canone Turonensi subjecit.
 
 
-[0750D] {#pl.7.0750d}
+[750D] {#pl.7.750d}
 Maximino. Maximien, Maucroix, id est, Maximiano. Quod quidem mirarer, ni id potius typothetarum errori tribuendum foret, quam consilio interpretis. Agi namque de Maximiano Daia, et veteris schedae lectio, et caput 19, atque alia plurima, partim indicant, partim evincunt.
 Ut eum de secundo loco reiceret, etc. Ita jam prima Baluzii editio. Aliae omnes, rejiceret.
 
@@ -2365,69 +2364,69 @@ CAPUT XXVI.
 Compositae ei res. Recte. Nam ex capite 26: Turbatae prius rationes Galerii Maximiani fuerant; et inter alia, latinis componi res dicuntur, quando, postquam uti hic turbatae sunt, cavetur ne in perturbationem incidant. Turbari enim et perturbari non minus a se invicem, quam purgare, et perpurgare, quaeque reliqua id genus, differunt. Cicero l. I, Offic.: « Cavere debemus, ne in perturbationem prius incidamus, quam animos nostros ratio componat; » et noster infra, c. 29, cum in antecedente mentionem fecisset calamitatum, quas turbata res publica sustineret, « profectus (inquit) Herculius, ad hostem filii sui Maximianum, quasi ut de componendo reipublicae statu cum eo disputaret. Quibus locutionibus nec illae veterum absimiles, ubi, sive de rebus suo loco motis et in pristinum restituendis agatur, sive de aliis, quae ad hoc aut illud minus ordinatae, melius olim disponendae essent, componendi verbum usurpatum videas. De priori rerum genere Virgilius, Aen. I: Quos ego . . . sed motos praestat COMPONERE fluctus. De posteriori autem, noster capite 46: Pridie mane aciem COMPOSUIT. Et Livius: « Acrior impetu atque animis, quam COMPOSITIOR ullo ordine pugna fuit. » Nisi quod ibi quidem, non simpliciter compositior, sed compositior ullo ordine habemus; nec sine magna forsitan indicio ablativum ordine subaudiri ubique proprio, vel metaphorico sensu in praecedentibus locis.
 
 
-[0751B] {#pl.7.0751b}
+[751B] {#pl.7.751b}
 Illi alius terror allatus. Hoc est, alius nuntius qui illum terreret. Vix siquidem noster proxime, ἐπεξηγήσεως causa, subjecerit, Maxentium Galerii generum Romae factum fuisse Imperatorem; rursumque inferius, aliis quidem verbis, sed illius utique motus rationem reddendo, Maxentium fuisse purpura indutum, cum statim sequetur: Quo nuntio allato. Terror itaque manifeste hoc loco, pro nuntio terribili positus. Isque terror Galerio alius, id est, alter novusque supervenit, quoniam, ut jam vidimus, prior iste ad malam bestiam cum laureata Constantini imagine apportatus fuerat, « Constantium filio suo imperium per manus tradidisse. » Merito igitur Maucroixius: On apporta à Galérius d' autres nouvelles qui le remplirent de terreur; et breviter versio anglica: He received a new alarm.
 Maxentium Romae factum Imperatorem. Cave, inquit ad ista verba clarissimus Toinardus, intelligas hoc Imperatoris significatu Augustum, uti deinde, cap. 32, in fine, ipse Maxentius factus est, statim addens: Nam hic ( Imperator ) nihil aliud est praeter Caesarem; infra enim (computato Maxentio) legitur: Et oderat (Maximianus) hominem, et tres Caesares facere non poterat. Ego vero cautione, quam vir doctissimus praescribit, opus esse fateor me non videre. Et e contrario, pauci illi milites, qui mox dicentur Maxentium Romae, non repugnante populo, purpura induisse, mihi multo magis videntur Augustum e Maxentio, dum ita induerent, fecisse, quam Caesarem. Primo, quia cum imperium, quod sic Maxentio tradebant, eriperent Severo, qui Augustus erat, non Caesar, consequitur inde naturaliter, Augusteam dignitatem collatam potius fuisse per eos milites in Maxentium, quam simpliciter Caesaream. Illos enim ereptam revera voluisse Severo, non portionem tantum imperatoriae potestatis, quae exinde a Maxentio cum mero Caesaris nomine administraretur, sed postestatem integram, haec verba, quae paulo post sequuntur, indicant: « Severum (Galerius) arcessit, hortatur ad recipiendum imperium, » quod totum igitur Severo in Maxentii gratiam fuerat ablatum. Secundo autem, si laudati milites Maxentium solo Caesaris imperio donassent, nullo jure potuisset Maxentius patrem suum Herculium bis Augustum nominare, cum ejusmodi nuncupationes ad Augustos proprie, non ad Caesares pertinerent. Atqui, sicut iterum sequentia testantur, « Maxentius Herculio patri purpuram misit, et bis Augustum nominavit. » Postremo, ut ex capitibus 28 et 32 inter se collatis discimus, necdum Galerius Maxentium, eademque opera tres alios, vocitari omnes Imperatoris nomine jusserat, cum jam Maxentii potestas, ut ut novissime Augusteam Herculio patri reddidisset, Augusteam illam sui patris excedebat; qui non proinde merus erat Caesar, quando eam Herculio restitueret, sed Augustus, ac quodammodo etiam plusquam Augustus.
 
 
-[0751D] {#pl.7.0751d}
+[751D] {#pl.7.751d}
 Totam itaque historiae nostrae seriem evidenter turbat Toinardus, liceat dicere, dum ex eo quod infra legimus, et oderat (Galerius Maximianus) hominem, et tres Caesares, computato Maxentio, facere non poterat, colligit, Maxentium nil aliud factum fuisse a memoratis militibus, quam Caesarem. Neque enim attingit noster vel tantillulum iis verbis, quo potestatis genere donatus fuerit Romae Maxentius in illa Praetorianorum seditione: sed quid Galerio ad primum de illorum facto nuntium in mente venerit, et nequiverit tamen duabus de causis a seipso impetrare, ut aggrederetur vel faceret.
 
 
-[0752A] {#pl.7.0752a}
+[752A] {#pl.7.752a}
 Ante omnia ergo, quoniam rem integram ordine recitare operae pretium est, pauci illi milites, qui Romae in castris relicti, et opportunitatem nacti, Maxentium purpura induerunt, non Caesarem, sed Augustum, cum ita induerent, fecerunt; disertusque est in eam rem Eutropius, libro X, his verbis: « Romae interea, Praetoriani, excitato tumultu, Maxentium Herculii filium, qui haud procul ab Urbe in via publica morabatur, AUGUSTUM nuncupaverunt. » Neque pariter iidem Severo solam imperii sedem, sed imperium integrum pro virili abstulerunt. Paulo post vero, allato semel hujus rei nuntio ad Galerium, cogitavit Galerius, utrum qua jam ratione de Constantino, quem Constantius Augustum moriendo creaverat, fecerat ipse pro senioris Augusti jure merum Caesarem, facturus esset similiter merum Caesarem de Maxentio, quem memorati milites Augustum constituerant. Sed istud tandem consilii post quam plus minus animo agitasset, duplici de causa repudiavit. Una, quoniam Maxentium valde oderat, nec, prae eo odio, impetrare a se poterat, ut vel illum Caesarem nuncuparet. Altera autem, quoniam praeterea per venerandam Diocletiani dispositionem capite 18, laudatam, tres simul Caesares nequibant esse in republica. Quapropter sese alio convertens, Severum arcessivit, et hortatus ad recipiendum imperium, misit eum cum Maximiani Herculii exercitu ad expugnandum Maxentium, ut ab omni scilicet imperio Maxentius excluderetur. Ac denique cum post illam Severi adversus Maxentium expeditionem, non modo non expugnatus fuisset Maxentius, sed e contra plusquam duplicatae fuissent Maxentii copiae, periissetque Severus, et Maxentii etiam potestas ipsam Herculii Augusti potestatem recenter in pristinum locum restituti superaret, tunc temporis, inquam Galerius, qui simplicem Caesaris appellationem tantae potentiae homini tribuere velle, nec satis Maxentio, nec sibi ipsi sat tutum fore judicabat, et qui insuper omnem summi imperii spem Maximino Daiae volebat adimere, se Liciniumque Augustos, Maxentium vero et Constantinum filios Augustorum, Caesarum nomen de medio tollendo, nuncupavit; concesso tamen iisdem non multo post ipso quoque Imperatoris titulo, ea occasione, quae in fine hujus capitis memoratur.
 
 
-[0752C] {#pl.7.0752c}
+[752C] {#pl.7.752c}
 Maxentium Romae factum imperatorem. Maxentius, ut ex Lactantio, capite 46 (imo 44) , liquet, 6 kalendas Novembris, id est, 27 Octobris, imperator Romae appellatus est; et teste eodem Lactantio, capite 46 (potius, 26 et 25) , Galerius Maxentium imperatorem dictum non accepit, nisi postquam Severum Augustum et Constantinum Caesarem appellavit.[PAGIUS] , ad an. Ch. 306, num. 11.
 
 
-[0752D] {#pl.7.0752d}
+[752D] {#pl.7.752d}
 Cum statuisset. Galerius nempe Maximianus. Quorum nominum prius a Gallica Parisiensi versione, posterius vero ab Anglica suppletum.
 Orbem terrae devorare. Figuratarum locutionumσυμπλοκὴ, quam feliciter tralatio novissime laudata explicuit in hunc modum: totius imperii opes exhaurire; to exhaust the wealth of the whole Empire. Possit et hic Ciceronis locus pro Domo sua vice commentarii esse: « Non enim arbitror, cum post meum discessum omnium locupletum fortunas, omnium provinciarum fructus, et tetrarcharum ac Regum bona spe et avaritia devorasses, » etc.
 Prosilivit. Ms. liber, prosiluit; ut quidem ex prima Baluzii editione, quam reliqui postea editores secuti sunt, colligere est. Vellemque sane id praeteritum secundae viri clarissimi curae non mutassent. Quorsum enim, cum τὸ prosiluit haud minus in usu fuerit apud Latinos, quam prosilivit? Livius, libro VIII Belli Punici: « Asdrubal clamore equitum excitatus . . . ex tabernaculo prosiluit. » Idem alibi: « Prope attonitus miraculo Rex cum a sede prosiluisset. » Atque ante illum Virgilius, libro V Aeneidos: . . . . . . finibus omnes, Haud mora, PROSILUERE suis. Quid? quod si prosiluit nequivisset servari, mutandum credo, potius fuisset in prosiliit, quod infra tibi capite 30, occurret, quam in prosilivit. Sed, uti jam dixi, veteris membranae lectio proba est; habuitque verbum prosilio tria simul praeterita, prosilui, prosilivi, et prosilii. Confer dicenda capitibus 30 et 49.
 
 
-[0753A] {#pl.7.0753a}
+[753A] {#pl.7.753a}
 Ab hac captivitate. Id est, ab hoc tributo, si Maucroixii versionem 13 , vel ab hac indictione, si anglicam 14 sequi voluerimus. Neque certe negandum, quin apud undecimi et duodecimi saeculi scriptores, captiones et capturae talia indigitent. Sed praeter quam quod hae voces aetatis infimae sunt, differunt etiam plurimum a vocabulo captivitatis. Quare nunc quidem longe praestiterit, meo judicio, per captivitatem, captivitatis signum vel notam intelligere. Non quod revera captivus esset populus Romanus, sed quod ut captivus tractaretur a Galerio, noster supra, capite 23, de iisdem censibus, atque aperte quae nunc de hujus loci sententia dicimus, in antecessum firmans: « Census, ait, in provincias et civitates semel missus, censitoribus ubique diffusis et omnia exagitantibus, hostilis tumultus et captivitatis horrendae species erant. » Possit autem, si in istis, « ad hanc usque prosilivit insaniam, ut ab hac captivitate ne populum quidem Romanum fieri vellet immunem, » captivitatem recte de captivitatis nota vel signo accipimus, aliquid inde lucis loco Pauli ad Corinthios accedere, ubi vulgo interpretes ἐξουσίαν pro potestatis indicio sumunt. Comma est, Ὀφείλει ἡ γυνὴ ἐξουσίαν ἔχειν ἐπὶ τῆς κεφαλῆς (I Cor., XI, 10.)
 
 
-[0753C] {#pl.7.0753c}
+[753C] {#pl.7.753c}
 Eodem fere tempore castra quoque sustulerat. Locus varie acceptus a doctis.
 Id est, numerum militum praetorianorum valde imminuerat. Maucroixii versio, cujus verba sunt: En même temps il avait extrêmement affaibli le nombre des soldats prétoriens.
 Hoc est, aliquot privilegia praetorianis cohortibus ademerat. Tralatio anglica, ut ex his patet: « He had also at the same time made an attempt upon some of the priviledges of the pretorian bands. »
 Sustulerat. Malim, transtulerat. [GAL].-- Castra . . . praetoria sustulerat. Id est, ex parte. Neque enim eos penitus dicendus sustulisse a quibus factus est imperator. Siquidem secundum Zozimum, προσλαβὼν ὑπηρέτας τῆς ἐγχειρήσεως οὓς Πραιτωριανοὺς καλοῦσιν, εἰς τὸν βασίλειον θρόνον παρὰ τούτων ἀνεβιβάσθη, μεγάλαις ἀμειβεσθαι δωρεαῖς τοὺς τοῦτο δόντας αὐτῶ κατεπεγγειλάμενος. Edit Oxon. et Cant. Quibuscum faciunt Baluzius et Cuperus.
 
 
-[0753D] {#pl.7.0753d}
+[753D] {#pl.7.753d}
 Mea symbola est, omnia planissima fore, si pro Eodem fere tempore, etc. alio tantum ordine legerimus, Eodem tempore castra quoque praetoria fere sustulerat. Ita autem faciendum esse suadent primo quae proxime sequuntur: Milites pauci qui Romae in castris relicti erant. Nam si revera pauci milites relicti Romae fuerant in castris, fere ergo castra praetoria sustulerat Galerius, quae nostra lectio est: non vero prorsus sustulerat, quod recepta vocum dispositio innuit. Et deinde, cum constet, nequaquam nostrum numero multitudinis scripsisse in antecedentibus, Cujus motus hae fuerunt causa, sed singulari numero, Cujus motus haec fuit causae, praestat certe duas res, e quibus seditio, qua de agitur, nata est, eodem praecise tempore accidisse, quia ita melius quasi unica fuerit causa illius motus, quam si diversis temporibus evenerint. Quare ob id quoque legendum potius censeam, Eodem tempore, etc., quam Eodem fere tempore.
 
 
-[0754A] {#pl.7.0754a}
+[754A] {#pl.7.754a}
 Nancti. Ita quoque prima Baluzii editio. Caeterae, nacti. Vide omnino quae de ea re observantur supra Columbo.
 Occisis quibusdam judicibus. Inter quos Abellium interfecit τὸν τῆς πόλεως ὕπαρχον. Edit. Oxon et Cant. Idque quod addunt, ex Zozimo.
 Quibusdam judicibus. Judices hi non erant ordinarii et civiles, sed domestici principum et militares, de quibus supra capite 22. « Judices militares, humanitatis litterarum rudes, sine assessoribus, in provincias missi. » Fit et eorumdem mentio, cap. XVII, ubi de morbo agitur Diocletiani. [TOLLIUS].
 
 
-[0754B] {#pl.7.0754b}
+[754B] {#pl.7.754b}
 Qui erat concitatus. Id est, interpretante Maucroixio, qui jam contra Galerium male animatus erat; et secundum versionem anglicam, qui erat valde irritatus. Ego vero explicare malim, quem eo ipso tempore videre erat concitatum turbasque facientem; ob illos nempe Censitores, quos audiverat ordinari, ut Romam missi describerent plebem. Gallice, loquendique modo non minus proprio quam brevi, soulevé .
 Maxentium purpuram induerant. Emendasse videtur, Maxentium purpura induerant. [GALEUS].
 Turbatus est, etc. Galerius nempe, secundum Maucroixium. Maximianus scilicet, secundum tralationem anglicam. Utrumque conjungit merito Baluzius.
 Nec tamen nimium territus. Locutio sic satis notanda, sed cujus vim forsan nulli melius hodie senserint, quam Galli, quibus (etsi, quod miror, aliter verterit Maucroixius), familiarissimum est totidem verbis dicere, et toutefois pas trop épouvanté. Usurpamus autem proprie, quando quis, uti hic, mediocriter turbatur, nec ineptus redditur animus ad dispiciendum quid opus sit facto. Similique dicendi genere noster infra, capite 40, non nimis Augustae proxima: ubi vide notas.
 
 
-[0754C] {#pl.7.0754c}
+[754C] {#pl.7.754c}
 Hominem. Pro quo Maxentium in sua versione posuit commentarii vice Maucroixius.
 Et tres Caesares facere non poterat. Id est, et praeterea Constantino Maximinoque Daiae, quos jam ambos, licet diversissima mente, Caesares fecerat, tertium; evehendo extra ordinem Maxentium ad ejusdem Caesareae dignitatis apicem, addere non sinebat dispositio, de qua loquuntur supra Baluzius et Cuperus.
 Semel fecisse quod voluit. Quando scilicet Constantinum Caesarem fecit invitus: quae Maucroixii interpretatio.
 Hortatur ad recipiendum imperium. Suum scilicet. Est enim hic recipere, non rem, quae tibi demum detur, accipere, quod anglica versio suggerit, sed rem, quam jam ante habueris, recuperare, sicut optime transtulit Maucroixius, et docte tibi explicabit amplissimus Cuperus. Vellem tamen, ne quid dissimulem, Maucroixii tralatio, quae simpliciter est: il l' exhorte à recouvrer l' empire (hortatur ad recuperandum imperium), possessivo nomine auctor esset; il l' exhorte à recouvrer son empire hortatur ad recuperandum suum imperium), ne videatur nempe innuere Severum fuisse seniorem Augustum; quod certe non erat.
 
 
-[0754D] {#pl.7.0754d}
+[754D] {#pl.7.754d}
 Mittit eum cum exercitu Maximiani. Herculii nimirum, seu senioris, quod postremum lucis causa supplevit Maucroixius in sua versione; neque id quidem, ut mox patebit, incassum, monente pariter ad sequentium intelligentiam anglica, eumdem Maximianum fuisse Maxentii patrem. Sed is porro Maxentius, ut proxima ostendent, nesciebat quid contra se Galerius Maximianus moliretur, quanto ita Severus ab illo ad sese expugnandum cum patris sui Maximiani Herculii exercitu missus est.
 
 
-[0755A] {#pl.7.0755a}
+[755A] {#pl.7.755a}
 Maxentius tanti facinoris sibi conscius. Hoc est, sumptae sine senioris Augusti consilio purpurae, usurpatique simul Italiae imperii, quod Galerius Severo cum Occidente cesserat.
 Licet jure haereditatis paterno milites traducere ad se posset. Sensus est, licet sibi minime impossibile videretur paternos milites, siquidem a Severo contra se adducerentur, in suas partes haereditatis jure traducere. Sunt autem paterni illi milites iidem, qui paucis ante versibus exercitus Maximiani vocabantur.
 Maximianus socer. Hoc est, Galerius; quod et maluit Maucroixius, illustrandae narrationis gratia, suppressis auctoris verbis, ponere.
@@ -2436,40 +2435,40 @@ Se a periculo impendente muniret. Hanc phrasim idem vir doctus ibidemque loci, v
 Patri suo. Seniori nempe Maximiano, sicut additum a Maucroixio in sua tralatione.
 
 
-[0755B] {#pl.7.0755b}
+[755B] {#pl.7.755b}
 Post depositum imperium in campania moranti. Ὑπὲρ τοῦ παιδὸς εἰκότως ἀγωνιῶν Μαξεντίου, inquit Zozimus, τῆς Λυκανίας ἐν ἧ τότε ἦν ἐξορμήσας ἐπὶ τὴν Ραβένναν ἤει. Quae ita conciliat Baluzius, secessisse quidem Herculium in Lucanium cum imperium deposuerat, sed tum cum ista agebantur, in Campaniam venisse. Edit. Oxon. et Cant.--Neque sane aliter Baluzius. Sed vero hujus loci verbis, quomodo hactenus sumpta sunt, longe aliud significari, res ipsa, et ambae clarissimorum Interpretum versiones perspicue ostendunt. Gallica: Il envoie présenter la pourpre à son père, le vieux Maximien qui, après son abdication, faisait son séjour dans la campagne. Anglica autem: So he sent the purple to his father, who had lived in Campania ever since his resignation of the Empire.. Quid si igitur in eo loco, ut alicubi apud Ciceronem,τὸ post, sequente commate, atque alibi aliter mille locis, postea valeat? et in nostro rursum, Ciceronis imitatione, qui, Ego morabor te pro Ego te expectabo, in epistolis ad Atticum usurpavit, depositum imperium in Campania moranti, pro expectanti, dictum fuerit? Tunc profecto nulla magis videbitur superesse difficultas, quam si planissime haberemus: Patri suo postea, depositum imperium in Campania expectanti, etc. In quam scilicet Herculius, audito semel quo pacto Romae filium suum Maxentium praetoriani Augustum nuncupassent, summa quidem celeritate, nec sine magna spe recuperandi imperii advolaverit e Lucania, ubi jam inde a deposita ingratis purpura privatus consenescebat: sed ita tamen, ut intra Campaniae limites sese tamdiu tenere voluerit, donec utrum sibi filius resumendae purpurae potestatem faceret, rescivisset. Juvatque admodum, quamvis singula minus distincte recitet, Eutropius, his verbis: « Romae interea Praetoriani, excitato tumultu, Maxentium Herculii filium, qui haud procul ab urbe in via publica morabatur, Augustum nuncupaverunt. Quo nuntio Maximianus Herculius ad spem erectus resumendi fastigii, quod invitus amiserat, Romam advolavit e Lucania, quam sedem privatus elegerat, in agris amoenissimis consenescens. » Placet itaque, quo sic desinam, haec distinctio: « Patri suo post depositum imperium in Campania moranti, purpuram mittit. » Neque ista Ciceronis dissimilis est: Hora post, Antiochum Gabinium nescio quem, etc. condemnarunt. »
 
 
-[0755D] {#pl.7.0755d}
+[755D] {#pl.7.755d}
 Bis Augustum nominat. Explicat hanc locutionem Toinardus suo loco.
 Et qui deposuerat invitus. Purpuram scilicet, ἀπὸ τοῦ κοινοῦ, eoque propiore. Praecessit enim et imperium, quod aeque bene ratio latinitatis pateretur subaudiri. Sed remotius est.-- Et qui. Lego, et quia. [GALE] .
 Libenter arripuit. Eamdem nempe purpuram. Qua de re multo plura Baluz.
 Severus interim vadit. Vadere nonnunquam de hostibus qui armati, praeliandique animo, procedunt, dicitur. Virgilius, Aen. II: Spoliis se quisque recentibus armat. Vadimus immixti Danais, haud numine nostro, Multaque per caecam congressi praelia noctem Congerimus; et Livius pariter, libro III: « vadunt igitur in praelium ab sua parte omissum, et locum ex quo cesserant repetunt; momentoque non restituta modo pugna, sed inclinatur etiam Sabinis cornu. » Imo quandoque etiam usupatum videas de illis, qui sese huc aut illuc, jam praeliantes, conferunt, Ennius, lib. VIII, Annal. versibus supra laudatis: Non ex jure manu consertum, sed mage ferro Rem repetunt, regnumque petunt: Vadunt solida vi; nec dissimili ratione Livius, libro XXVI: « Cum inopinato in castra Romana Numidae Hispanique cum elephantis irrupissent, elephanti, per media castra vadentes, stragem tabernaculorum ingenti sonitu ac fuga abrumpentium vincula jumentorum facerent. » Quare omnino possis Columbi emendatione carere.
 
 
-[0756B] {#pl.7.0756b}
+[756B] {#pl.7.756b}
 Et se contra quem venerant tradunt. Corrige, ei se contra quem, etc. [GALE].--Ita quoque emendaveram, quia mire gaudet noster ἀσυνδέτοις. Sed potuit etiam scripsisse, et se ei, vel illi, contra quem venerant tradunt; aliaque id genus.
 Sed occur. jam resumpto imperio Maximianus. Senior nimirum; quod non male ambobus interpretibus supplendum visum est.--Currenti anno (306), Maximianus Herculius, qui post depositum Imperium in Lucania morabatur, a Maxentio filio, dum is in Campania esset, Romam vocatus est, ab eoque iterum Augustus nuncupatus, ut jam ex Lactantii capite 26, diximus: quod praesenti anno factum, non tantum ex laudato Lactantii capite, sed etiam ex ejus consulatu ordinario anno sequenti (307), juxta primam consulatuum Caesareorum regulam assumpto colligitur.[PAGIUS] , in Crit. Baron. ad An. Ch. 306, num. 13.
 
 
-[0756C] {#pl.7.0756c}
+[756C] {#pl.7.756c}
 Cujus adventu Ravennam confugit. Zozimus ait, occisum fuisse ad Tres Tabernas, ut captus fuerit Ravennae.[GALE] .
 Maximiano. Illi nempe, qui mox initio capitis 27, nominabitur simpliciter Herculius, et ita simul ab alio Maximiano distinguetur. Locus est, Herculius vero cum Maximiani nosset insaniam. Judicet hinc obiter aequus lector, quam multis locis hic libellus sit non subobscurus tantum, sed obscurus, quamque satius auctori nobisque fuisset Herculium ubique, verbi gratia, Herculium, et Galerium pariter ubique Galerium nominasse.
 Vestemque et purpuram eidem, a quo acceperat reddidit. Locus non una de causa notabilis. Nam quod primo supra vidimus, Severum missum fuisse a Galerio ad Herculium Maximianum, ut eum Herculius purpura indueret (sunt enim senex Maximianus capitis 18, et Herculius Maximianus idem homo), id hinc discimus fuisse factum, adeoque Severum ab Herculio purpuram accepisse. Et, quod jam secundum praecipuumque est, Severus qui ita purpuram ab Herculio acceperat, nonnisi Caesar factus fuerat, cum illam acciperet. Sed quando eamdem Herculio reddebat, recenter factus erat Augustus a Galerio, ut in fine capitis 25, traditum. Nec videtur proinde Augustorum purpura diversa a purpura Caesarum, cum quam Severus ut Caesareae potestatis insigne ab Herculio habuerat, eamdem, jam Augustus factus, Herculio a quo habuerat, reddiderit. Addo, quod eodem pertinet, Diocletianum, capite 19, cum se purpura, quam hactenus ut Augustus et senior Augustus induerat, exueret, velletque simul convocatae militum concioni hominem, quem una cum Severo novum Caesarem pronuntiare tantum non desinebat, tradita in eorum oculis purpura notum facere, haud diversam ab illa, qua se exuit, Maximino Daiae injecisse, sed eamdem: « Huic purpuram Diocletianus injecit suam, qua se exuit, et Diocles iterum factus est. » Nescimus porro, an ita quod satis sit ad amplissimi Cuperi quaestionem superius memoratam responderimus. Sed vix certe quae nunc a nobis observata sunt, praetermitti poterant; nec quidquam meminimus in contrarium, quod valeat praeponderare.
 
 
-[0757A] {#pl.7.0757a}
+[757A] {#pl.7.757a}
 Vestemque et purpuram. Quaerit supra Columb. an sit διὰ δυοῖν. Idque negat, credens potius interiorem et exteriorem vestem intelligi. Ego contra ἓν διὰ δυοῖν esse existimo, eamque unice vestem significari, quae simul fuerit purpurea, et exterior, ob haec nimirum auctoris nostri verba secum collata:
 Senex Maximianus . . . ut posset (Constantinum) fallere, deponit regiam vestem, cap. 29.
 Senex Maximianus . . . cum jam Constantinum aestimaret intrasse fines Barbarorum, repente purpuram sumit, eodem capite in sequent.
 Sed nec manifeste alia mens fuit doctissimis interpretibus; quorum Gallicus vestemque et purpuram simpliciter verterit, la pourpre, ad verbum purpuram: anglicus vero the imperial purple; imperatoriam purpuram, in hoc etiam confirmante palam ultimo, quae nos modo de indiscreta Caesarum imperatorumque purpura diximus, quod imperatoriam vocaverit eam purpuram, quam Severus, cum ab Herculio Caesar fieret, accepit: and gave back the imperial purple to him from whom he had received it. Celebre autem figurae, quam hic laudamus, exemplum est, si quis aliquod requirat, Virgilianum illud: . . . Laticis, qualem pateris libamus et auro,
 
 
-[0757B] {#pl.7.0757b}
+[757B] {#pl.7.757b}
 pro pateris aureis, inquit Servius; atque alibi: Victori velatum auro vittisque juvencum, pro vittis itidem aureis. Necnon in Actibus apostolicis, ex meliori doctorum sententia, ταύρους καὶ στέμματα ἐπὶ τοὺς πυλῶνας ἐνέγκας, id est, vertente inter alios Beza, cum tauros vittatos, seu coronatos, ad vestibula adduxisset.
 
 
-[0757C] {#pl.7.0757c}
+[757C] {#pl.7.757c}
 Quo facto, nihil aliud, etc. Praestat sine dubio cum Aboensi editione, et ambabus rursum versionibus, distinctionem tollere post facto, atque uno spiritu legere in hunc modum: Quo facto nihil aliud impetravit, nisi bonam mortem. Cette lâcheté ne put lui obtenir qu' une douce mort. [MAUCROIX].-- But all that he could obtain by this submission, was a gentle death. Tralatio anglica.
 Bonam. Id est, lenem, ut modo Maucroixius: quod et proxime sequentia confirmant, leniter mori coactus est.
 Nam venis et incisis. Fractis laqueo cervicibus, secundum Zozimum. Edit. Oxon., et Cant.
@@ -2481,57 +2480,57 @@ Ab hoc capite suos persequi. Vitio hujus mendosissimi loci facile remedebimur, s
 ### CAPUT XXVII.
 
 
-[0757D] {#pl.7.0757d}
+[757D] {#pl.7.757d}
 CAPUT XXVII.
 Herculius vero cum Maximiani nosset insaniam. Perioche in speciem perspicua, sed inde vere obscura, quod is primum, de quo nunc agitur, Maximianus, alius plane sit ab eo, qui hoc nomine indigitabatur in proxime praecedentibus. Tum, quod idem ille antecedentium Maximianus vocetur jam inopinanter Herculius. Huicque adeo obscuritati mederi volentes clarissimi Maucroixius et Burnetus, verterunt, ille quidem tamquam nostri verba sint: « Senex vero Maximianus cum Galerii nosset insaniam. ( Le vieux Maximien, qui connaissait la fureur de Galérius. ) Hic autem, ac si recepta lectio esset: « Senior vero Maximianus cum junioris Maximiani nosset insaniam. » ( But Maximian the elder knew well the madness of Maximian te younger. )
 
 
-[0758A] {#pl.7.0758a}
+[758A] {#pl.7.758a}
 Adjuncto Maximino. Editio Oxon anni 1680, p. 108, in Emendationibus, quae serius occurerant. Vulgatam scripturam secutus est Maucroixius in sua versione, correctionem Burnetus. Vide tu, quid Toinardo de utraque lectione pronuntietur supra in Notis ad hunc locum, et ad caput 18.
 Duplicatis copiis. Pro quo duplicatis viribus simillimo sensu reperies in fine capitis 46.
 Quibus resisti nullo modo posset. Cum puncto et commate. [GALE].--Emendandum puto: Quibus cum resisti, etc. [BOHERELLUS].--Placet admodum. Nisi quod potuit etiam noster scribere: « Quibus resisti nullo modo posset: urbeque munita, vel et urbe munita; » adeo ut copula absorpta sit a praecedente voce. Sed ultimam, scio, legendi rationem teretes aures minus amabunt.
 
 
-[0758B] {#pl.7.0758b}
+[758B] {#pl.7.758b}
 Urbe munita, et rebus coeptis inimicis diligenter instruens. Hic mendum cubat. [ALLIX].--Locus depravatus, quique vix aliter videtur in integrum restitui posse, quam si legatur: Urbe munita, et rebus coeptis in itinere diligenter instans, vel insistens. Edit. Ox. et Cant.--Locus contaminatissimus. Qui purgari possit, incertum est. Heinsius conjiciebat: Urbe munita, et se super ceptis inimicis diligenter instruens; hoc est, diligenter rimans et inquirens quid consilii caperent inimici. [GRAEVIUS].--Emenda: « Urbe munita, et rebus necessariis non minus diligenter instructa: » aut, si hoc non placet, « Et recentibus copiis non minus diligenter instructa. [TOLLIUS].--Corrigo: « Urbe munita, et praeceptis amicos diligenter instruens; » sive, « Et rebus contra inimicos diligenter instans, vel insistens. [GALE]. » --Malim ego: Urbe munita, et rebus aptis inimicis diligenter instruens; modo non res aptae inimicae, sed res aptae inimicis intelligantur, id est, aptae ad arcendos et propulsandos a muris inimicos; des choses propres pour des ennemis, inquiunt quotidie Galli ad verbum, qualia olim erant scorpiones, catapultae, et reliqua id genus. Hirtius lib. V: « Scorpionum, catapultarum, caeterorumque telorum, quae ad defendendum solent parari, magnam copiam habebat. »
 
 
-[0758C] {#pl.7.0758c}
+[758C] {#pl.7.758c}
 Suae minoris filiae nuptiis. Maucroixii versio, seu verius paraphrasis est: par le mariage de sa fille Fausta; suae Filiae Faustae nuptiis. Recte. Confer Baluzium, ac Toinardum insuper ad hunc locum.
 Ille interea. Galerius. [MAUCROIX].-- Maximianus alter. Tralatio anglica.
 Ad urbem accedit. Romam scilicet, quod non immerito interpretes e sequentibus, et communi latinitatis usu, simpliciter et rotunde in suis versionibus posuerunt.
 Ad circumsedenda moenia. Malebat, credo, vir doctus, cujus nomen, propter rei incertum, tacebo: Ad circumdanda moenia. Sed nulla mutatione opus est. Mutinam circumsedere, Coloniam circumsedere, oppidum circumsedere, aut, ut nonnulli codices habent circumsidere, aliaque id genus, Ciceroni familiaria sunt in Philippicis, et alibi, pro obsidere, et similibus.
 
 
-[0758D] {#pl.7.0758d}
+[758D] {#pl.7.758d}
 Aestimaretque illam. Virgilius Eclog. 1: Illam ego huic nostrae similem, Meliboee, putavi, Stultus ego, huic nostrae similem, etc.[TOLLIUS] .
 Socer generum oppugnaret. Id est, Galerius Maximianus Maxentium; quod vel haec capitis 26 ostendere possint: « Maxentius tanti facinoris sibi conscius . . . cogitans . . . fieri posse, ut Maximianus socer . . . ipse cum suo exercitu ad se oppugnandum veniret. » Adjice tamen quae ex Tristano memorat amplissimus Cuperus.
 Et quod Romani milites, Romam translatis signis. Editio Aboensis, mutata, meo judicio, distinctione optima in pessimam: Et quod Romani milites, Romam translatis signis, imperium reliquerunt.
 
 
-[0759A] {#pl.7.0759a}
+[759A] {#pl.7.759a}
 Imperium reliquerunt. Galerii nimirum quod Maucroixio non supervacaneum visum est explicare: Se révoltèrent contre Galérius.
 Dimissisque animis. Praestiterit demissisque legere.[BOHERELLUS] , item [GALE], a quibus nec diversus abit Columbus.--Tam dimissis quam demissis, hic legi et commode exponi potest. Sed prius melius. Dimittere animos, id est, omittere et abjicere superbiam. Dejicere animum potius quam animos dicitur. [TOLLIUS].-- Dimissisque animis. Nihil verius Columbi correctione, Demissisque animis. Nam quam demisso animo provolutus fuerit ad genua militum, sequentia docent. Dimittere animum quid sit, Latium ignorat. [GRAEVIUS].
 Donec promissis ingentibus flexit animos eorum. Haec ex secundis curis Baluzii. Prima namque editio, quam et caeterae postea imitatae sunt, manuscripti codicis lectionem ad hunc modum in auctoris verbis repraesentaverat: Donec promissis ingentibus felix animus, quorum. Unde natae sequentes Eruditorum notulae, aut illustrationes.
 
 
-[0759B] {#pl.7.0759b}
+[759B] {#pl.7.759b}
 Felix animus, quorum. Hic mendum latet. [ALLIX].--Facilis emendatio: Flexit animos eorum. Edit. Oxon. et Cant.-- Enfin la grandeur de ses promesses en toucha quelques uns. [MAUCROIX].--Ex cujus proinde conjectura scriptum olim: Donec promissis ingentibus flexit animos quorumdam vel aliquorum. Adde Baluzium, Columbum, et Toinardum.
 Si cum paucis. Variant hic interpretes, quorum alter de paucis equitibus, alter vero de parva militum manu accepit. Si on eût envoyé de la cavalerie après lui. [MAUCROIX].-- If he had been pursued by ever so small a body. Versio anglica.
 Utensilia. Res ad victum necessarias. Edit. Oxon. et Cant. similiterque interpretes.-- Utensilia sunt cibaria, copiae necessariae victui, Tacitus I Annal. 70, Pernoctavere sine utensilibus, sine igne. Vide quae ibi notavit vir summus, Joannes Fridericus Gronovius. [GRAEVIUS] .-- Utensilia. Notabilis hujus hic vocis notio.[TOLLIUS] .
 
 
-[0759C] {#pl.7.0759c}
+[759C] {#pl.7.759c}
 Quo pestiferum. Lege: Qua pestiferum. [TOLLIUS].
 Mulieres corruptae. Nempe vi, quomodo in praecedentibus: « Dedit militibus potestatem, ut dispersi quam latissime diriperent omnia, vel corrumperent. » Sequitur mox synonyma voce de virginibus: virgines violatae; ut non proinde perpetua sit differentia, quam capite 8, occurrere posse credidimus et firmavimus inter corrumpere et violare in consimili argumento. Women were forced, versio anglica; quod non nisi de mulieribus vi corruptis, seu violatis in usu est.
 Extorti parentes et mariti, ut filias, ut conjuges, ut opes suas proderent. Extorqueri vulgo, non de personis, sed de rebus usurpatur: torqueri vero de personis; ut, uno verbo, res communiter extorqueantur, personae torqueantur. Priori pacto, extorquere pecuniam, extorquere talenta Attica 50, extorquere ferrum, extorquere auxilium, apud Ciceronem cum quam plurimis aliis ejusmodi locutionibus occurrunt. Posteriori vero, noster supra capite 14: Judices universi, omnes denique, qui erant in palatio magistri, data potestate, torquebant; et paulo post rursum: Nihil usquam reperiebatur, quippe cum familiam Caesaris nemo torqueret. Item capite 21: Torquebantur ab eo non modo Decuriones, sed Primores etiam civitatum; et pariter capite 23: Si omnia defecerant, ipsi contra se torquebantur. Quare vel nunc compositum extorti pro simplici torti eadem ratione habeamus, necesse est, qua Latinis territus et exterritus, pavidus et expavidus, caeteraque hujus generis promiscue fere adhibentur. Vel sensus est, parentes et maritos adeo in illa occasione tortos fuisse, ut ab eis tandem, ubi loci filias, conjuges, opes abscondissent, Galeriani milites extorserint: dicente nimirum haud dissimili sententia Cicerone in Tusculanis: Quoniam extorsisti, ut faterer. Eligant docti quod maluerint.
 
 
-[0759D] {#pl.7.0759d}
+[759D] {#pl.7.759d}
 Hoc modo se ad suas sedes recepit. C' est ainsi que Galérius regagna les terres de son obéissance. [MAUCROIX].--Hoc modo se Galerius ad ditionis suae terras recepit.
 
 
-[0760A] {#pl.7.0760a}
+[760A] {#pl.7.760a}
 Hostiliter universa vexasset. Vera est ergo Vorstii ad Sulpicium Severum, primis Christianorum persecutionibus vexationum nomen in Historiae Sacrae limine tribuentem, annotatio: « Vexare, ut Asconius docet, ingentis calamitatis usum significat. Et passim auctores id verbi jungunt talibus, quae ingentem calamitatem utique significant, scribuntque vexare et perdere, diripere et vexare, populari et vexare, vexare et spoliare. » Nam et hic hostiliter universa vexare habemus; minusque adeo necessaria emendatio, quam proponit supra Baluzius.
 Cujus titulum immutari volebat. Eumdem ibidemque vide.
 Sed Daciscum. Quippe qui ipse Dacia oriundus fuerit. Edit. Oxon. anni 1580. Item Oxon. anni 1684 et Cantab. anni 1685. Nisi quod hae duae legi insuper jubeant, Dacicum.--Daciscum. Alii legunt, Dacicum . Sed vulgata lectio illa Severi apud Hist. Aug. Scriptorem in Maximinio defendi potest: Thraciscum eum compellantis. [TOLLIUS].
@@ -2539,7 +2538,7 @@ Sed Daciscum. Quippe qui ipse Dacia oriundus fuerit. Edit. Oxon. anni 1580. Item
 ### CAPUT XXVIII.
 
 
-[0760B] {#pl.7.0760b}
+[760B] {#pl.7.760b}
 CAPUT XXVIII.
 Post hujus fugam. Id est, Postquam ita reliquisset Italiam Galerius Maximianus, ut ex variis, quas eruditi in hunc locum contulerunt, curis colligere est.--After that he had left Italy in this manner, versio anglica.-- Après la fuite de Galérius. [MAUCROIX].-- Hujus. Nempe Galerii Maximiani. [PAGIUS].
 Maximianus alter. Is ergo, de quo supra capite 8: Quid . . . . Maximianus, qui est dictus Herculius? quique alibi toties senex Maximianus in hoc libello vocitatur, imo hoc ipso loco in Maucroixii versione.
@@ -2547,22 +2546,22 @@ E Gallia recepisset. In Italiam nempe, unde se contra paulo ante in Galliam rece
 Habebat imperium commune cum filio. Nempe Maxentio. [PAGIUS] . Idque secundum tralationem anglicam, in that part of the empire; hoc est, in ea imperii parte, quam eadem versio paulo ante Italiam nuncupabat, et in quam noster hujus capitis initio tacite posuit Maximianum Herculium sese e Gallia recepisse, id est, rediisse.
 
 
-[0760C] {#pl.7.0760c}
+[760C] {#pl.7.760c}
 Quippe cum prior et major filii potestas. Subintelligi potest τὸ esset: commodius autem, et ad perspicuitatem aptius addi. [TOLLIUS].-- Quippe cum. Corrigo, quippe quod. [GALE].--Mea conjectura est, emendandum esse, quippe tum, ut hoc temporis adverbio Cecilius noster significaverit, fuisse olim cum Maxentii potestas, quae post redditum suo patri Herculio imperium prior et major erat sui patris potestate, non ejusmodi esset, sed inferior et minor.
 Qui etiam patri reddiderat imperium. Accipio quasi noster scripserit, quam adeo exerens, vel, qua etiam usus imperium patri reddiderat, illumque bis Augustum nominaverat. Pro etiam, editio Aboensis seu casu, seu cujusvis consilio, divisim habet, et jam. Mallem, si quid foret immutandum, legere qua pro qui, hoc pacto, qua etiam (subaudi potestate ) patri reddiderat imperium. Neque aliter forte fuerat auctoris manus.
 
 
-[0760D] {#pl.7.0760d}
+[760D] {#pl.7.760d}
 Ut sibi sua vindicaret. Hoc est, si Maucroixii versionem paulo liberius interpretemur, ut quae sua fuerant, sibi vindicaret, et reciperet: ad verbum autem ut antiquam suam haereditatem recuperaret: De se mettre en possession de son ancien héritage; quod mihi vel ob hunc Victoris locum, jam plus semel allatum, valde blanditur, quasi partito imperio, cuncta quae trans Alpes Galliae sunt, Constantino commissa. Africa Italiaque Herculio.
 Quia milites erant, etc. Ex veteri Herculii exercitu, quos in suas partes facile se pertracturum existimavit. Edit. Ox. et Cant.--Rectius sine dubio, amplissimi Cuperi imitatione, legeris, quia sui milites erant, qui Severum reliquerant, hoc sensu: quoniam eam partem Maxentianorum militum, quae paulo ab imperatore Severo, sublatis signis, desciverat, et sese Maxentio, contra quem venerant, tradiderat, Herculius suam proprie esse reputabat, non filii Maxentii: adeo ut admodum verisimile esset illos qui, quoniam olim patris fuerant, ad filium, relicto Severo, defecerant, defecturos pariter a filio ad patrem, quamprimum daretur occasio.
 
 
-[0761A] {#pl.7.0761a}
+[761A] {#pl.7.761a}
 Ad filium. Ad Maxentium. Maucroixii versio.
 Illum principem calamitatum. Id est, anglicae versioni: The chief occasion of all the calamities, etc. praecipuam occasionem omnium calamitatum. Maucroixio auctor et princeps non diversa hoc loco sonabant, qui ita nempe verterit, ac si posterius vocabulum hinc prorsus abesset: l' ayant appelé l' auteur des calamités publiques, il lui arrache la pourpre. Certum est non multum differre, si modo differant. Colligo ex istis Ciceronis locutionibus: Princeps belli, princeps necis, princeps atque architectus sceleris; similiterque ex ista Caesaris: princeps sceleris, et concitator belli: in quibus haud tantum optimo sensu auctor pro princeps possit ubique substitui, sed in quibus praeterea videas sceleris principem et sceleris architectum synonyma esse, item, principem belli et concitatorem belli.
 
 
-[0761B] {#pl.7.0761b}
+[761B] {#pl.7.761b}
 Diripuit, etc. Propter quod seditionem et convitia militum tulit. Eutr. libro X. Edit. Oxon. et Cant.
 Purpuram. The imperial purple. Versio anglica, hoc est, imperatoriam purpuram; quod optime quidem convenit cum initio capitis XXVI: Subito illi alius terror adlatus est, generum ipsius Maxentium Romae factum imperatorem: sed non ideo labefactant quae superius, auctorem nostrum cum seipso conferentes, collegimus.
 Exsutus. Ita quoque editio Aboensis. Caeterae, Exutus. Neque aliter supra in fine capitis 4, exutus ac nudus. --Lege, Exutus. [ALLIX].
@@ -2570,7 +2569,7 @@ Senex. Deest importune ista vox in editione Aboana, quod propter illos moneo, qu
 Tanquam Superbus alter. Scilicet Tarquinius, Romanorum rex ultimus. [PAGIUS].-- Comme un autre Tarquin. [MAUCROIX].--Hoc est, tanquam alter Tarquinius. As Tarquin the Proud. Versio Anglica: id est, tanquam Tarquinius Superbus.
 
 
-[0761C] {#pl.7.0761c}
+[761C] {#pl.7.761c}
 Superbus. Editio Aboensis, Superbus, cum majuscula littera ab initio: quo etiam modo rescribi volebat Galeus.
 Exactus est. Delendum hic verbum substantivum, utpote inficetum, et abundans. [TOLLIUS].--Imo servandum esse, neque ullum ipsi vitium inesse, quae jam dicam, perspicue, credo, ostendent.
 
@@ -2580,105 +2579,105 @@ Rediens rursus in Gallias. An. scilicet 307, circa mensem Augustum, ut ex libell
 Ubi aliquantulum moratus est, profectus ad hostem, etc. Elegantius verbum substantivum post profectus inferatur. [TOLLIUS].--Vel cum supplemento alterius est legere oportet, ubi aliquantulum moratus est, profectus est ad hostem: vel distinguendum, ubi aliquantulum moratus, est profectus, etc. [BOHERELLUS].--Item, quod ad posteriorem distinctionem attinet. Ego, quin propter afferendas proxime rationes posterius priori longe praeferendum sit, nullus dubito.
 
 
-[0761D] {#pl.7.0761d}
+[761D] {#pl.7.761d}
 Profectus ad hostem filii sui Maximianum. Id est, ad alterum Maximianum. Versio anglica.--Hoc est, ad Galerium in Pannoniam, uti transtulit Maucroixius. Omnia admitto. Agi enim cum de Galerio Maximiano (qui ab Herculio Maximiano diversus, vere inde alter Maximianus fuerit) tum de eodem degente tunc temporis Carnunti in Pannonia, et ad quem Herculius profectus sit et pervenerit e Zozimo atque aliis certissimum est. Quaero tantum, quomodo potuerit Herculius, redeundo, ut fecit, ex urbe Roma in Gallias, Carnuntum proficisci? Qui enim ex Urbe in Galliam ibant, tergum prorsus obvertebant Carnunto; Herculiusque non se tantummodo in viam versus Gallias dedit, adeo ut cum Mediolanum, verbi gratia, pervenisset, susceptum iter deseruerit, ibique coeperit in Pannoniam tendere: sed rediit reapse in Gallias, quin et aliquandiu in Galliis post reditum fuit commoratus; nec nisi post eam commorationem ad Galerium filii sui hostem profectus est: « Rediens rursus in Gallias, ubi aliquantulum moratus est, profectus ad hostem filii sui Maximianum: » unde, vel si nolim, denuo rogandum, qui potuerit Herculius illo ipso tempore quo redibat ex Italia in Gallias, nec cessavit ad Gallias pergere, Carnuntum, Pannoniae oppidum, cui dorsum vertebat, proficisci?
 
 
-[0762A] {#pl.7.0762a}
+[762A] {#pl.7.762a}
 Hanc difficultatem eruditorum nemo, non dicam solvit, sed ne quidem tetigit. Solvet vero facile, opinor, receptae interpunctionis mutatio, paulo altius repetita, in hunc modum. « Quorum (militum) ira et clamore perturbatus est senex impius, et ab urbe Roma, tamquam Superbus alter, exactus est rediens rursus in Gallias, ubi aliquantulum moratus est, profectus ad hostem filii sui Maximianum. » Ita quippe Herculius concionem, in qua a Maxentii humeris purpuram deripuit, non in urbe Roma habuerit, sed extra urbem, et fortassis etiam procul ab urbe, et ad hoc vel illud Latii oppidum, Hernicorum puta territorii; « advocavit enim populum ac milites, » uti superius narratum. Idemque postea, ira et clamore militum de ipsius facto gravissime indignantium perturbatus, consilium subito ceperit in Gallias per urbem Romam revertendi. Mox autem, Roma ipsa, tamquam Superbus alter, fuerit exactus; idque, cum suum illud consilium exequeretur, hoc est, dum reapse in Gallias per urbem Romam rediret, ad quas deinde pervenerit, et a quibus denique, in illis aliquantisper moratus, contenderit in Pannoniam ad Galerium Maximianum filii sui hostem. Vides, ni admodum fallor, quam parvo labore non parva historiae series secum cohaereat; item, quomodo contra Tollii sententiam τὸ est post exactus non ineptum sit et redundans; postremo, uti quoque nihil necesse sit alterum est post profectus supplere, sed tantum distinguere: « ubi aliquantulum moratus, est profectus, etc. »
 
 
-[0762C] {#pl.7.0762c}
+[762C] {#pl.7.762c}
 De componendo Reipublicae statu. Locutio valde propria, sicut ante initio capitis 26 notavimus. Vide sis. Estque alias haec Sulpicii Severi quam simillima, paulo post rebus domi compositis. Locus integer, quo melius judices, sic habet: « Nec multo post Tirchac Rex Aethiopum regnum Assyriorum invadit. Quo nuntio Sennacherib ad sua tuenda conversus, fremens et clamitans victori sibi victoriam eripi, bellum omisit, missis ad Ezechiam litteris, cum verborum contumeliis denuntians se paulo post, rebus domi compositis, ad excidium Judeae mature rediturum. »
 Cum eo disputaret. Non quo sensu vulgo disputandi sumitur, sed illo, quem ex Cicerone stabilitum supra videas in Cuperi Notis, et in Maucroixii Burnetique versionibus feliciter expressum hoc pacto: Sous prétexte de conférer avec lui des affaires de l' empire. [MAUCROIX] .-- He pretended that he went to concert with him, etc. tralatio anglica. Quae in utroque interprete latine sonant, quasi ut de imperii negotiis consilia conferrent et caperent.
 
 
-[0762D] {#pl.7.0762d}
+[762D] {#pl.7.762d}
 Regnum ejus. Id est, ut optime versio anglica, eam imperii partem quae Galerio obtigerat: his share of the empire. Regnum enim proprie dictum non fuisse certum est. Sed, ut illis temporibus Imperatores et Caesares nonnunquam regis nomine donabantur, ita quoque regni appellatione eorum ditiones.
 Exclusus a suo, quocumque venisset. Ex Aurelio Victore, quod nec noster capite 8 negabat imperii portio, quam Diocletianus administrandam Herculio commiserat, Italiae atque Africae limitibus continebatur. Sed nuspiam noster, postquam semel capite XXVI resumpti ab Herculio imperii mentionem fecit, vel tantillulum Africam ut Herculii regnum, aut ut regnum ad quod fuerit profectus, et a quo undique, etsi suo, fuerit exclusus, nominavit, verum unice Italiam, quam sibi Herculius, ut suam, vindicare voluerit; tum Galliam, in quam bis fugerit. Quare non dubitamus, quin regnum, a quo nunc, quocumque venisset, exclusus fuisse dicitur, intelligere proprie oporteat de Italia: sive non alia pars prioris imperii reddita fuerit Herculio per filium, quod satis crediderim; sive simul reddita sit Africa, quod videtur supra praeferre amplissimus Cuperus, nec negaret forsitan Pagius, qui in Crit. Baron. ad annum Christi 336, num. 12, diserte ponit Felicem illum, praetorio praefectum, ad quem lex 21 Codicis Theodosiani inscripta est, ita fuisse praefectum praetorio Italiae, ut in ea Africae quoque praefectura contineretur.
 
 
-[0763A] {#pl.7.0763a}
+[763A] {#pl.7.763a}
 Quocumque venisset. Nullum habet sensum, nisi dispescas a priori membro, et fiat initium sequentis periodi. [ALLIX].--Putabam, sensum optimum sine receptae distinctionis mutatione elici posse in hunc modum: nullam fuisse urbem in Italia, ad quam se Herculius recipere tentaverit, quae non ei portas obseraverit, atque ita, quocumque veniret, exclusum fuisse a suo regno, id est, a regno, quod sibi olim Diocletiani dispositione commissum solus rexerat, et habuerat postea commune cum filio, quasi postliminii jure.
 
 
-[0763B] {#pl.7.0763b}
+[763B] {#pl.7.763b}
 Aderat ibi Diocles. Hoc est, apud eum Maximianum, ad quem ante dictus est Herculius fuisse profectus, proindeque apud Galerium Maximianum, seu, quod eodem redit, in aula Galerii, si cum Maucroixio ad sensum potius quam ad praecedentia vocabula volueris respicere: Galérius avait depuis peu fait venir à sa cour Dioclès, etc.
 Diocles. Haec prima occasio, quae data sit nostro loquendi de Diocletiano post istam capitis 19 pericopen: « Huic purpuram Diocletianus injecit suam, qua se exuit, et Diocles iterum factus est. » Unde, cum illum jam non Diocletianum, sed Dioclem nominari audimus, videtur sequi Diocletianum, purpuram deponendo, ad pristinam suam Dioclis nuncupationem rediisse. Praesertim cum pariter capite 37, legamus: « Nam si quid reliqui vel Diocles, vel Maximianus reliquerunt, » et iterum capite 52: « Ubi sunt modo magnifica illa et clara per gentes Joviorum et Herculiorum cognomina, quae primum a Dioclete et Maximiano assumpta? » Vide sis tamen, ne quid tale incautius colligas. Noster enim capite 41, non Dioclem, vel Diocletem, sed Diocletianum denuo appellabit his verbis: « Augusta vero in desertas quasdam Syriae solitudines relegata, patrem suum Diocletianum per occultos gnarum calamitatis suae fecit; » et Eutropius quoque de eodem ad privatam vitam regresso: « Diocletianus, inquit, privatus in villa, quae haud procul a Salonis est, praeclaro otio senuit. » Adde, ne nunc plures adducam, Hieronymi locum superius allatum, Maucroixius, quasi nostrum corrigens, Galérius, aut quid potius eligeret ambigens, avait depuis peu fait venir à sa cour Dioclès, ou Dioclétien, son beau-père; ad verbum: Galerius Dioclem, seu Diocletianum, socerum suum, recenter in aulam suam acciverat.
 
 
-[0763D] {#pl.7.0763d}
+[763D] {#pl.7.763d}
 Ego sane quid potius eligendum sit dijudicasse nolim. Sed quocumque tandem nomine Diocletianus post imperii abdicationem vocandus, aut reapse vocitatus fuerit, erat certe tunc vel Diocles iterum, sine alio addito, ut cum noster supra, Diocles iterum factus est, scribebat; vel Diocles, seu Diocletianus iterum privatus, si adjicienda sit simul mentio conditionis; vel Diocles, seu Diocletianus secundum privatus, eo modo, quo qui olim secundum consulatum apud Romanos agebant, secundum consules dicebantur; vel denique Diocles, seu Diocletianus bis privatus. sicut supra Herculius, capite 26, bis Augustus nominabatur. Et jam harum omnium locutionum numerales litterae nunquam magis fatalem numerum bestiae Apocalypticae, si quis ea de re Meldensis episcopi exemplo cogitare velit, conficient, quam in caeteris superius memoratis contigit; quod ideo addo, ne se forsan aliquo elabi posse crediderit vir clarissimus. Vide notulas ima pagina subjectas. 15 .
 
 
-[0764A] {#pl.7.0764a}
+[764A] {#pl.7.764a}
 A genero nuper accitus, ut, etc. Diocletianus, si vera essent quae ab eodem episcopo ad caput 13 Apocalypseos ponuntur, caeteros omnes imperatores ad Licinium usque fecerat, fuitque cunctorum quasi pater et origo; quin et Diocli (postquam is, abdicato imperio, imperatoris nomini valedixisset) conservata fuit quodam modo, secundum Cl. praesulem, potestas alios creandi. Hincque, pergente eodem, Diocletianum Galerius Maximianus ad se, cum vellet Augusti titulum Licinio dare, accersivit. Sed primo, ut liquet ex cap. 24, Constantinum, non Diocletianus, sed Constantius Chlorus Augustum nominavit, eique imperium per manus tradidit. Neque item Severum Diocletianus, sed Galerius Augustum nuncupavit, cap. 25, in fine. Neque pariter Maxentium Diocletianus, sed praetorianorum manus imperatorem fecit, cap. 26. Neque magis Severum Diocletianus, sed Galerius ad recipiendum imperium hortatus est, et reapse perpulit, ibidem. Neque iterum magis Herculium Diocletianus, sed Maxentius bis Augustum nominavit, ibidem rursus. Neque postremo in sequentibus Diocletianus, sed Galerius tres derepente jubebit imperatores, praeter se et Licinium jam Augustos, sublatis Caesarum nomine priscaque simul Diocletiani dispositione, numerari, cap. 32. Imo omnia ista non modo non praesente Diocletiano, sed ne quidem consulto facta esse, apparebit ex iisdem capitibus. Ne et addam, Severum etiam, insciente plane Diocletiano, missum fuisse a Galerio ad Herculium ante ipsam Diocletiani abdicationem, ut ab Herculio purpura indueretur. Quare quae ex laudati episcopi in Joannis Apocalypsin observationibus initio hujus notae retulimus, mera sint oportet somnia hominis causae studio abrepti. Hacque tandem simplici et propria de causa accitus fuerit Diocletianus a Galerio, quando, praesente illo, imperium Licinio dare voluit, ut solennior esset inauguratio.
 
 
-[0764C] {#pl.7.0764c}
+[764C] {#pl.7.764c}
 A genero. A Galerio. [MAUCROIXIUS].
 Imperium Licinio daret. Baluzius longam instituit hic loci disceptationem de anno, quo Licinius factus est imperator, aliis in annum 307, aliis vero in sequentem rejicientibus, quorum palmarium argumentum est, Galerium intra tam paucos menses tot terrarum spatia emetiri non potuisse; quibus tamen id reponi potest, inquietum et ferox Galerii ingenium, imperii praesertim retinendi cupiditate accensum, ea cito perrupisse repagula, quae animis paulo sedatioribus obicem posuissent. Edit. Oxon. et Cant.--Licinium currenti anno 307, Augustum appellatum, recte scripsit Baronius, et nos in dissertatione Hypat. demonstravimus. Quare errat Idacius in Fastis, ubi hanc dignitatem anno sequenti ei collatam tradit. Recte tamen uterque annotavit, eam nuncupationem Carnunti in Pannonia, idque 3 idus novembris peractam. Sed Licinius prius Caesar, ac non multo post Augustus appellatus, ut ibidem ostendi. [PAGIUS], in Critica Baron. ad an. Ch. 307, n. 14 ubi et plura in eam rem.
 
 
-[0764D] {#pl.7.0764d}
+[764D] {#pl.7.764d}
 Substituto in Severi loco. Recte, qui malunt, in Severi locum. [TOLLIUS].--Rectius quidem crediderim. Nam sic, verbi gratia, Florus lib. I, cap. 6: Ergo inter Tarquinii mortem, annitente regina, substitutus in locum regis (Servius Tullius). Sed uno verbo, quod communiter in manum tradere, in matrimonium postulare, aliaque hujus generis innumera melioris aevi scriptores dicebant; noster e contrario, et Sulpicius Severus, et Vulgatus interpres Bibliorum non raro in manu tradere, in matrimonio postulare, in matrimonio accipere, et sic de reliquis, dixerunt. Hinc inferius, capite 35, « commendatis Licinio conjuge sua et filio, atque in manu traditis; » et capite 39, « Legatis praemissis, in matrimonio postulat; » et apud Sulpicium Severum, lib. I, cap. 9: « Jacob . . . amore virginis conflagrabat, eamque sibi in matrimonio postulans, etc., » ac rursum, cap. 43, « Achab . . . Jezabel (id est, Jezabele) filia Bazae regis ex Sidone in matrimonio accepta, Baali idolo aram lucosque constituit; » qui tamen alibi, « Moyses . . . apud Jethro . . . diversatus, filiam ejus Sephoram in matrimonium accepit; » et alibi rursum « Saul . . . filiam Malchol . . . Faltim cuidam in matrimonium dedit; » quibus et alia apud eumdem similia, ut quoniam ita quarto Christianismi saeculo politiores Patres promiscue utraque phrasi usi sunt, non debeat, meo judicio, hujus loci scriptura temere interpolari. Confer quae ad capita 35, et 39, observabimus.
 
 
-[0765B] {#pl.7.0765b}
+[765B] {#pl.7.765b}
 Itaque fit utroque praesente. Diocletiano nimirum, et Maximiano sene, ut non male tam ex antecedentibus quam e proxime sequentibus supplevit, vel explicuit Maucroixius. Mox enim sequitur senex Maximianus, et paulo ante praecessit Diocles.
 Sic uno tempore sex fuerunt. Locus sine dubio corruptus, vel mutilus. Quid hoc enim, sex fuerunt? cum nulla vox praecesserit, quae jam plurali numero intelligi, et, quod aiunt, ἀπὸ τοῦ κοινοῦ subaudiri possit. Additum autem supplementi vice vocabulum Imperatores ab ambobus interpretibus. Il y eut donc alors six personnes qui portaient le nom d' empereur. [MAUCROIX] . And now there were all at once six emperours, versio anglica. Miror, non proprie sane, quod id vocabuli neutro numero in toto hujus capitis initio, imo nec in toto superiori capite 28, legatur: sed quoniam qui tunc temporis rempublicam gerebant, nondum omnes imperatores erant, sed ex antiqua Diocletiani dispositione per Galerium confirmata, partim imperatores, partim Caesares. Vide modo, si quid dubitas, totum caput 32. Intelliges, tantum abesse, ut, Licinio semel imperatore nuncupato, sex praefuerint reipublicae imperatores, ut contra distinctio Caesarum ab imperatoribus obtinuerit adhuc aliquandiu, nec denique nomen Caesarum vere sublatum fuerit e medio, nisi postquam temporis lapsu scripsisset ad Galerium Maximinus, sese salutatum fuisse Augustum ab exercitu, et, acceptis iis litteris, jussisset demum Galerius, ut qui quatuor, praeter se, hoc aut illo jure et titulo imperium Romanum administrabant, imperatores quoque in posterum nominarentur, sicut suo loco firmabimus. Quae cum ita sint, quomodo horum verborum, sic uno tempore sex fuerunt, sensus esse posset, sic uno tempore sex fuerunt imperatores? Potius ergo, detur conjecturae venia, scripserit noster: Sic uno tempore sex praefuerunt; Reipublicae nimirum, cujus mentio in antecedentibus hac perioche: « Quasi ut de componendo reipublicae statu cum eo disputaret. »
 
 
-[0765D] {#pl.7.0765d}
+[765D] {#pl.7.765d}
 Sic uno tempore sex fuerunt. Herculius scilicet, Galerius, Maximinus Daza, Constantinus, Maxentius et Licinius. Edit. Oxon. et Cant.
 Impeditis consiliis senex Maximianus. Maximien frustré de son espérance. [MAUCROIXIUS].--Latine, Maximianus, quem sua spes frustrata fuerat. Praestiterit sine dubio ex sequentibus Terentii versibus explicare: P. Ehodum, bone vir, quid ais? Viden' me consiliis tuis Miserum impeditum esse? D. At jam expediam. Ubi vide, si vacat, aut opus est, commentatores.
 Tertiam quoque fugam moliebatur. Locus varie acceptus ab interpretibus. Maucroixius per praesens, se prépare à une troisième fuite. Ad verbum, tertiam fugam parat. Non male, cum in ejusmodi locutionibus verba praesentis et imperfecti temporis eleganter idem valeant. Serviusque alias ad illud Aen. I: Saepe fugam Danai Troja cupiere relicta Moliri. Moliri, inquit, id est, parare.
 
 
-[0766A] {#pl.7.0766a}
+[766A] {#pl.7.766a}
 Versio autem Anglica per praeteritum: Fled again for the third time; se tertia vice in fugam dedit, inducto sic Herculio non fugam post plus minus temporis parante, sed jam fugiente. Suspicabar, scripsisse nostrum, Tertiam quoquo fugam moliebatur, hoc est, aliquo fugiendi certus, in quem potius locum ex multis, qui in mentem veniebant, abiturus esset, cogitabat, et res interim, quae ad fugam necessariae erant, parabat. Cicero II, de Divin. Ita quoquo se verterint Stoici, etc.
 Plenus malae contagionis ac sceleris. Malebat Heinsius, Plenus malae cogitationis ac sceleris. Contagioni hic nullum esse locum putabat. Cogitationes has malas in verbis sequentibus prodit. [GRAEVIUS].-- Contagionis. Corrige meo periculo, et lege, cogitationis. Contagio sane hic locum non habet; nec juvant allata a clarissimo Columbo, pag. 380, col. 1. [TOLLIUS].-- Contagionis. Cogitationis. Sic lib. V Institut., §. 12, de Justitia. [GALE].--In laudato tamen Lactantii loco, non modo nuspiam cogitationis vox ullo casu comparet in meis editionibus: sed videtur etiam recepta lectio, purum ab omni sceleris contagione praestare, sensum habere optimum. Judica tu. Locus integer talis est: « Adeone apud vos perit innocentia, ut ne morte quidem simplici dignam judicetis: sed supra omnia facinora habeatur, nullum facinus admittere, pectusque purum ab omni sceleris contagione praestare?
 
 
-[0766B] {#pl.7.0766b}
+[766B] {#pl.7.766b}
 Ut Constantinum Imperatorem. Quem necdum tamen Galerii concessu licebat imperatorem vocari, sed tantummodo Caesarem. Verum noster plane Constantii dispositionem, de qua in fine capitis 24, antiquiorem habuit Galeriana, de qua pariter in fine capitis 25, mentio est. Hincque, sicut is supra statim a Constantii obitu, Suscepto, inquit, imperio, Constantinus Augustus, ita nunc idem post annum et amplius ab ejusdem Constantii excessu, Constantinum imperatorem vocat. Cui locutioni mox similes plures hoc ipso capite videbis; ut ea propter potuerit quidem aliquando hic scriptor quinque, ante sublatum Caesarum nomen per Galerium, numerare imperatores, sed non sex, quia eousque Maximinus Daza mero Caesaris nomine seu titulo gaudebat.
 
 
-[0766C] {#pl.7.0766c}
+[766C] {#pl.7.766c}
 Generum suum. Utpote qui Faustam Maximiani filiam in uxorem duxerit. Edit. Oxon. et Cant.
 Generi filium. Id est, Constantii, qui, Helena repudiata, Theodoram, Herculii filiam, duxit, seu, ut alii malunt, privignam. Edit. Oxon. et Cant.
 Dolo malo. Qui bonae fidei opponitur. Vide Brissonii formulas. [TOLLIUS].
 
 
-[0766D] {#pl.7.0766d}
+[766D] {#pl.7.766d}
 Dolus malus est, cum aliud agitur, aliud simulatur. Julius Paulus lib. Sentent. receptar. tit. 9.
 Regiam vestem. Quae mox alio nomine purpura vocabitur. Repente purpuram sumit; et a Lactantio similiter his verbis: Romanis indumentum purpurae insigne est regiae dignitatis assumptae, lib. IV Instit., cap. 7, ut inde valide firmentur quae superius diximus.-- Les ornements impériaux. Maucroixius. Ad verbum, ornamenta imperatoria, multitudinis numero. The imperial habit. Versio angl. Id est, Imperatorium habitum, numero unitatis.
 Francorum gens in armis erat. Illud Francorum bellum, de quo Lactantius loquitur, non videtur ab eo diversum, de quo Eusebius in Vita Constantini, lib. I, cap. 25, ubi ait, Constantinum adversus Britannicas gentes trajecisse. [PAGIUS], in Critica Baron. ad annum Christi 307, num. 7.--Sed jam igitur anno aerae Christi Dionysianae 307, Franci totam Galliam pervasissent, et in Britannia Gallica consedissent, quod me nuspiam legere memini; contra vero, diversissima apud Eginhardum et alios. Adde Baluzium, ad haec verba, relicta militum parte; et quem sequi malim, Cuperum.
 
 
-[0767A] {#pl.7.0767a}
+[767A] {#pl.7.767a}
 Britannia Gallica hoc nomen accepit circa annum Christi 460, cum Placidi Valentiniani tempore, Rivalus Anglorum dominationem fugiens, cum magna Britannorum multitudine trajecit in Galliam, et Venetorum, et Osismiorum fines occupavit, ac de sua gente Britanniam appellavit. [GRAEVIUS].
 Barbaros. Francos lingua Attica Valentinianus imperator a feritate et duritia atque audacia vocari voluit, inquit Ivo Carnotensis initio Chronici de regibus Francorum; quod hunc locum (ubi noster eamdem gentem, quam paulo ante Francos nominavit, simpliciter barbaros appellat) valde illustraret, nisi Francorum nomen utriusque Valentiniani temporibus antiquius esse, hic liber, plurimaque alia veterum monumenta, docerent et evincerent. Sed an ideo mollior olim huic auctori barbarorum appellatio, cum de Gallis ageret? Minime sane. Nam ita Carpos odiose capite 4, ita Persas capite 5, barbaros nuncupavit, haud alia mente alibi barbaram libidinem, barbariem naturalem, barbarum aliquem generum, barbaram servitutem, et hujusmodi alia nominans.
 
 
-[0767B] {#pl.7.0767b}
+[767B] {#pl.7.767b}
 Credit adolescens. Ce jeune Prince. [MAUCROIXIUS]--Haud male, modo non de principe admodum juvene intelligas. Tunc enim Constantinus annum aetatis agebat circiter tricesimum sextum. Confer dicta ad caput 24.
 Imperatori. Constantino scilicet, quod merito maluit Burnetus, perspicuitatis gratia, repetere, quam cum nostro, variata appellatione, obscurius loqui.
 Opprimitur homo. Senex nempe Maximianus, quod ex parte interpretes declararunt, idemque adeo, qui paulo ante opprimere ipse Constantinum cogitaverat. Praecessit enim: « Persuadet nihil suspicanti (Constantino) ne omnem secum exercitum duceret . . . . ut et ipse (Senex Maximianus) haberet exercitum quem occuparet, et ille (Constantinus) opprimi posset ob militum paucitatem.
 
 
-[0767C] {#pl.7.0767c}
+[767C] {#pl.7.767c}
 Quod ipsum praecipue non deceret. Quia et ipsius Constantini socer erat, et patris fuerat Constantii, et imperator provectae aetatis, quem omni honore exceperat, adeoque patris loco, quia Augusti Caesarum patres dicebantur. [TOLLIUS].
 Tum subito a tergo ejus portae reserantur, milites recipiuntur. Planissimo sensu, modo neutrum strictius a tergo Herculii accidisse, sed in remota urbis parte, cui tergum vertebat, intelligas, cujus observationis ratio et necessitas per se patent.
 Adtrahitur ad imperatorem rebellis imperator. Vide ut pergat noster ad aliorum potius dispositionem respicere, quam ad Galerianam. Omnino, si vel locum istum capitis 26: « Patri suo post, Herculio scilicet, depositum imperium in Campania moranti, (Maxentius) purpuram mittit, et bis Augustum nominat, cum hoc capitis 32, contuleris: Victus contumacia (Galerius) tollit Caesarum nomen, et se Liciniumque Augustos appellat, Maxentium et Constantinum filios Augustorum, » intelliges adeo, non habitum fuisse per plus minus temporis Herculium pro imperatore a Galerio, ut in ista fere ultima Galerii dispositione nulla fiat Herculii mentio, nedum ut imperatoris.
 
 
-[0767D] {#pl.7.0767d}
+[767D] {#pl.7.767d}
 Pater impius. Pater nempe, proprieque dictus, ratione filiae Faustae, quam Constantinus uxorem duxerat: Impius autem, id est, crudelis, inhumanus, immisericors, sicut contra pius pater de patre benigno, humano et misericorde usurpatur. Cicero: Non secus in me pius, quam pater in filios: ut non proinde solam filiorum erga parentes pietatem vel impietatem Latini memoraverint, sed parentum quoque in filios. Imo, aeternam Dei pietatem, hoc est misericordiam in gregem suum laudabit noster sub finem hujus libri, capite 52.
 Audit scelera quae fecit, etc. Hoc est, quamprimum vero ad Constantinum fuit adductus, exprobravit illi Constantinus, quomodo non se pro patre et socero gessisset, sed scelerate, impie, perfide. Tum autem detracta ei vestis; ac denique, postquam ita fuisset increpitus, vita donatus est.
 
 
-[0768A] {#pl.7.0768a}
+[768A] {#pl.7.768a}
 Vestis. Regia scilicet. Purpuram Maucroixius, Imperatoriam purpuram Burnetus, rotunde transtulerunt.
 
 ### CAPUT XXX.
@@ -2686,37 +2685,37 @@ CAPUT XXX.
 Sic amisso imperatoris ac soceri honore. Id est, Herculius autem Maximianus, amisso in eum modum honore, quem ei antea Constantinus atque alii communiter ut imperatori, Constantinus vero insuper ut socero exhibebant. Firmant tam sequentia verba, humilitatis impatiens (ex quibus liquet, Herculium deinceps non sola purpura, sed cultu quoque et obsequiis aulicorum caruisse, atque ad humillimam denique vitae conditionem fuisse redactum) quam quod in praecedentibus dicitur Constantinus Herculium, nullum ipsi honorem habendo, increpasse ut hominem scelestum, ut patrem impium, ut socerum perfidum.--Maximien privé du tire d' empereur et de beau-père. Maucroixius; ita simpliciter de amissis imperatoris et soceri appellationibus sermonem esse existimans.-- But Maximian having lost both the dignity of an emperour, and the regard that was payed to him as a father in law, versio anglica; amissum jam imperatoris honorem de imperatoriae dignitatis amissione, amissum vero soceri honorem de amissa Constantini in socerum Herculium observantia explicans. Qui sensus a nostro minus recedit, idemque fere cum illo est.
 
 
-[0768B] {#pl.7.0768b}
+[768B] {#pl.7.768b}
 Quia semel abiit impune. Punctum quod est ante Quia, transfer post impune. [BOHERELLUS]. Item Gale.--Suspicabar ego copulam et, quae saepiuscule alibi a praecedentibus vocibus absorpta est, absorptam pariter fuisse hic loci ante quia, ubi proinde legendum putem: « Et quia semel abiit impune, vocat, etc. »
 
 
-[0768C] {#pl.7.0768c}
+[768C] {#pl.7.768c}
 Vocat filiam Faustam. Il flatte sa fille Fausta. [MAUCROIXIUS].--Miror, cum tantum sit discriminis inter vocare (appeler) et blandimentis sollicitare, (flatter). Praeter quam quod etiam ex proxime sequentibus manifestum est, blandimenta nonnisi secundam Herculii machinam fuisse, qua filiam suis partibus conciliare tentaverit. Vocavit ergo primum omnium; id est, illam ad se vocari curavit, effecitque ut veniret.
 Digniorem virum pollicetur. Videatur ibidem loci Columbus.
 Petit cubiculum, etc. Paulo aliter editio Aboensis: « Petit cubiculum patens relinqui, et negligentius custodiri sinat. »
 Pollicetur illa facturam, et refert protinus ad maritum. Προκαταλαβούσης δὲ Φαύστης τὸ ἐγχειρούμενον, καὶ τῶ Κωνσταντίνω τοῦτο μηνυσάσης, ἀπορύμενος ἐπὶ τῶ πάντων ἐκπεσεῖν Ἐρκούλιος νό σω κατὰ τὴν Ταρσὸν ἐτελεύτησε. Recte haec de insidiis Zozimus: sed uti olim annotavimus, confundit Herculium cum Maximino Daza, quem simplici morte apud Tarsum periisse testatur Epitome Victoris. Sed de hoc postea viderimus. Editio Oxon. et Cant.
 
 
-[0768D] {#pl.7.0768d}
+[768D] {#pl.7.768d}
 Refert protinus ad maritum. Ad Constantinum[MAUCROIXIUS] .
 Qua manifesto facinus teneretur. Malim, in facinore. [TOLLIUS] . Quod et Maucroixio videtur in mentem venisse. On dispose toutes choses pour surprendre le perfide dans un attentat manifeste. --Praeferrem, si quid esset emendandum, qua manifesto facinorosus teneretur. Sic enim Cicero 5. Verr. Teneo . . . furem manifesto avertentem rem frumentariam omnem. Sed quidni belle stare possit lectio recepta, cum Cicero alibi in eadem Verrina scripserit: « Tenetur igitur jam, judices, et manifesto tenetur avaritia, cupiditas hominis, scelus, improbitas. audacia; » et alibi rursus pro Cluentio: « Exponam vobis Oppianici facinus manifesto compertum atque deprehensum.
 
 
-[0769A] {#pl.7.0769a}
+[769A] {#pl.7.769a}
 Supponitur quidam vilis Eunuchus, qui pro imperatore moriatur. Factum notabile, sed cujus, ut verum dicam, aequitatem necessitatemve non satis video. Simile tantummodo exemplum scio esse in Historia Machabeorum, lib. III, initio fere primi capitis, in hunc modum: Θεόδοτος δέ τις ἐκπληρῶσαι τὴν ἐπιβουλὴν διανοηθεὶς, etc. Latine, « Theodotus autem quidam rem insidiis peragere cogitans, cum assumpsisset e commissis sibi a Ptolemaeo armatis validissimos, contulit se ad tabernaculum Ptolemaei noctu, ut eum interficeret incautum, eoque pacto finem bello imponeret. At Dositheus . . . cum hunc subduxisset, ignobilem quemdam supposuit in tabernaculo, quem pro illo mulctari contigit.
 Ille. Maximianus, quem et ideo Interpretes nominare maluerunt.
 Insidiis opportuna. Hoc est, insidioso suo incoepto. Nimium enim simpliciter Maucroixius, à son dessein, suo consilio.
 Vidisse somnium. Locutio, de qua consulendus tibi Cuperus, et in qua alias facile deesse possit τὸ se post vidisse, absorptum scilicet ab illo.
 
 
-[0769B] {#pl.7.0769b}
+[769B] {#pl.7.769b}
 Ingreditur armatus. Haud dissimile fuit Darii facinus, patrem Artaxerxem noctu opprimere et interficere volentis, quod sibi Aspasiam negasset, nec alius exitus. [TOLLIUS].
 Spadone obtruncato. Id est, ut recte interpretes, occiso. Sequitur enim paulo post: Profertur e cubiculo cadaver occisi; et Latinis obtruncare, quod proprie loquendo corpus, mutilatis, verbi gratia, capite et brachiis, truncum reddere significat, nonnumquam etiam quomodocumque occidere est. Plautus in Aulularia, act. III, sc. 4: Capio fustem, obtrunco gallum, furem manifestarium. Ubi vox manifestarius propter proxime sequentia debet notari.
 Prosiliit. Rectius, prosilit. [TOLLIUS].
 Profitetur quod admiserit. Lege admiserat, vel, quid admiserit. Idem.
 
 
-[0769C] {#pl.7.0769c}
+[769C] {#pl.7.769c}
 Manifestarius homicida. Confer Plauti locum modo allatum.
 Dura silex, aut stet Marpesia causis. Ex Virgilio libro VI Aen. [GALE]. Item Paris. edit. in margine.
 Cautis. Cautes. Editio Aboana, et Pagius.
@@ -2725,12 +2724,12 @@ Ac nodum informis, etc. Virgilii versus e lib. XII, Aeneidos, quod primus monuit
 Leti. Editio Aboen. Lethi, cum spiritu, quem sane scribendi modum Festus olim ac Varro, aliique postea bene multi probarunt, voce nempe ἀπό τῆς λήθης, quae Latinis oblivionem sonat, derivata. Sed Priscianus letum sine spiritu malebat exarare, et a prisco leo, pro deleo, deducebat: cujus opinionem cum viri quoque inter recentiores magnae eruditionis Manutius et Jos. Scaliger verisimiliorem judicaverint, non erat procul dubio, cur veteris schedae Scriptura interpolaretur.
 
 
-[0769D] {#pl.7.0769d}
+[769D] {#pl.7.769d}
 Viginti annorum vota celebravit. Hoc est, Vicennalia. Alludit enim Lactantius ad Romanorum morem, qui in hujusmodi solemnitatibus, vota pro salute ac felicitate principis concipiebant, ut patet ex Plinii epistolis ad Trajanum. In nummis quoque veteribus, ejusmodi vota expresse leguntur, VOTIS XX. MULTIS XXX. In aliis vero nummis ita habetur, SIC X. SIC XX. Hoc est, Sic Decennalia, sic Vicennalia. Anonymus Auctor editionis Cant. idque, ut addit, ex Valesio in Eusebio de Vita Const. lib. IV, cap. 47.
 Viginti annorum. Deest ante haec verba vox dominatus. Alias enim τὸ per in post mutandum foret in praecedentibus. [TOLLIUS].--Faciunt omnino pro priori aut simili aliqua conjectura ambo Interpretes. Ainsi ce grand Empereur, vingt ans durant, le maître du monde. [MAUCROIX].-- Thus this great emperour, that in the long course of 20 years reign, Anglica versio.
 
 
-[0770A] {#pl.7.0770a}
+[770A] {#pl.7.770a}
 Vitam destestabilem. Epithetum odiosissimum, ut hic Ciceronis locus indicat: « [Ea est] inter natos et parentes [charitas], quae dirimi nisi detestabili scelere non potest. In Laelio, seu de Amicitia. »
 Finivit. Massiliae, ut Eusebius in Chronico, Victor in Epitome, et Orosius in Historia docent. [PAGIUS], in Crit. Baron. ad an. Chr. 307, num. 8. Confer dicta superius, pag. praec. col. 1.
 
@@ -2739,79 +2738,79 @@ CAPUT XXXI.
 Ab hoc. Imperatore, an tempore? Oratio enim elliptica est; neque res per se tantum dubia ex praecedentibus usuve latinae linguae, sed ex hujus quoque loci versionibus, quae palam alterutro supplemento nituntur. Après que Dieu eut vengé sa religion et son peuple sur le vieux Maximien. [MAUCROIXIUS].--Ad verbum, ab hoc sene Maximiano, etc. In the next place. Versio anglica. Plane jam quasi noster scripserit: Secundum haec, vel post hoc. Praefero, cum et ita τὀ ab hoc clarissimus Graevius in fine cap. 26, explicuerit; nec insolens sit auctoribus graecis ἐκ τούτου similiter, pro ἐκ τούτου καιροῦ ponere. Joannes, verbi gratia, in Evangelio XIX, 12: Ἐκ τούτου ἐζητει ὁ Πίλατος ἀπολῦσαι αὐτόν. Ubi Beza: Ex eo tempore studebat Pilatus eum dimittere; Vulgata vero una voce: Exinde quaerebat Pilatus, etc.
 
 
-[0770B] {#pl.7.0770b}
+[770B] {#pl.7.770b}
 Ad Maximianium alterum. Id est, ex Maucroixii versione, ad Galerium. Recte, cum jam noster ad ultimos infaustosque Galerii Maximiani casus orationem convertat, alterius ideo Maximiani, quod et imperatori, cujus modo informe lethum recitabatur, nomen fuerit Maximianus. Sed an recte pariter editio prima Oxoniensis in emendationibus, quae serius occurrerant, legendum esse monuit ad Maximianum alterum, Galerium? Suspicor voluisse virum doctum cui vulgata lectio displicebat, ut pro ad Maximianum alterum ad Maximianum Galerium reponatur; quod ratione quidem non caret: sed ita tamen nuspiam hic auctor locutus est; et e contrario jam ante Galerius initio capitis 9, Maximianus alter, ut ab Herculio distingueretur, fuit vocatus: quare nulla nunc mutatione opus esse credimus.
 
 
-[0770C] {#pl.7.0770c}
+[770C] {#pl.7.770c}
 Persecutionis auctorem. Unum ergo ex illis auctoribus, de quibus supra in fine capitis 2: « Si a principio ex quo est Ecclesia constituta, qui fuerint . . . auctores . . . et quibus poenis in eos coelestis judicis severitas vindicaverit exponam. » Quo loco, quin post auctores vocem persecutionum, aut si quis malit, persecutionis supplere oporteat, non dubitamus ob plenam hujusce phrasin, persecutionis auctorem. Addatur propter alia Bal. ibidem.
 Ut in eo etiam vim majestatis ostenderet. Tale illud ejusdem capitis 2, quatenus virtutem ac majestatem suam in . . . dis delendisque nominis sui hostibus Deus summus ostenderet.
 
 
-[0770D] {#pl.7.0770d}
+[770D] {#pl.7.770d}
 Jam de agendis et ipse, etc. Quia nimirum Vicennalia Diocletianus ante octo annos celebraverat. Maucroixius: « Ce prince à l' exemple de Dioclétien. » Vide caput XVII.
 Qui jamdudum, etc. Sic videtur supplenda haec lacuna, et qui jamdudum, etc., ut quae promiserat redderet. Edit. Oxon. et Cant.
 Ut, quae promiserat redderet. Ita recte emendatum. Promissa autem haec ad milites spectant, quibus, instantibus vicennalibus, congiarium se, sive donativum daturum more solito promiserat. Haec ut promissa praestaret, novis indictionibus opus erat. [TOLLIUS].-- Lego, et, ut qui jamdudum provincias afflixerat, auri argentique indictionibus factis, quae promiserat redderet; etiam, etc. [GALE].-- Malebam, et qui jamdudum provincias afflixerat, auri argentique indictionibus factis, is quo quae promiserat redderet, etiam, et quae deinde, ut is a factis, et quo a quae fuerint absorpta. Vel simpliciter: et qui jamdudum provincias afflixerat auri argentique indictionibus factis, quo quae promiserat redderet, etiam . . .
 
 
-[0771A] {#pl.7.0771a}
+[771A] {#pl.7.771a}
 Auri argentique indictionibus factis. Livineius ad hunc Plinii locum in Trajani Panegyrico: « Nec novis indictionibus pressi ad vetera tributa deficiunt, » tria omnino et genera pensitationum, inquit; Canon, certum et ordinarium tributum; Oblatio, quod sponte praestetur; Indictio, quod de novo imponatur. Meminit Asconius in Verrinam IV.
 Quae promiserat redderet, etiam in nomine vicennalium, etc. Labe multa sunt haec verba inquinata, quae videtur dilui posse, si rescribamus: « Quae promiserat reddere, et inani nomine vicennalium securem alteram inflixit. » Reddere nimirum vicennalia, est agere, celebrare, edere. Sueton. in Domit. 4: « Collegium instituerat, ex quo sorte ducti magisterio fungerentur, redderentque eximias venationes et scenicos ludos. » Terent. Andr. 3, 1: » Me si imparatum in veris nuptiis adortus esset, quos mihi ludos redderet? » Reddere enim saepius est dare, ut justa reddere apud Columellam, lib. VIII: « Nulla est autem major vel nequissimi hominis custodia, quam quotidiana operis exactio, ut justa reddantur, ut villicus semper praesto sit. » Et lib. XI capite 2: « Curabit villicus ut justa reddantur; » hoc est, ut quae eis injunguntur, agant, dent, praestent. Celsus, libro XCIV, de v. s: « Verbum reddendi quanquam significationem habet retrodandi, recipit tamen et per se dandi significationem. » Sic exta reddere. Virgil. Fumantia reddimus exta; et vota reddere, pro facere, solemnis locutio. Postea ex voce inani, ultimae litterae ani exciderunt, et adhaeserunt praecedenti voculae etc. Inde natum etam, et deinde etiam. Inane nomen vicennalium dicitur, quod vicennalia frustra promittebat, et horum nomine pecuniam extorquebat, quae tamen non egit. In fine non potest ferri afflixit, quia modo praecesserat jamdudum provincias afflixerat; ne dicam de insolentia locutionis, securem affligere. At securim infligere, ut in illo trito, asciam cruri infligere. Sententiam viderunt Oxonienses, qui exponunt: alterum vulnus inflixit. Nimirum intelligit acerbissimam illam exactionem, de qua in sequentibus agit. [GRAEVIUS].
 
 
-[0771C] {#pl.7.0771c}
+[771C] {#pl.7.771c}
 Etiam in nomine vicennalium. Deleo in. [GALE].--Servari forte posset, ut ut in speciem superfluum, ni alia obessent. Probo ex istis Hieronymi: « Et erat (Cain) aedificans civitatem, et cognominavit eam in nomine filii sui Enoch. » Ubi manifeste praepositio abundat.
 Securem alteram afflixit. Nullo sensu. [ALLIX].--Locus corruptus. [PAGIUS].--Id est, alterum vulnus inflixit. Edit. Ox. et Cant.
 Securem. Securim. Editio Aboana. Quod, licet rectius, merito tamen improbat Columbus.
 Qua vexatione. Vexare, sicut viri docti ex Gellio ad Passionem SS. Perpetuae et Felicitatis posuerunt, Verbum leve est; et parvi incommodi. Nec male sane, si id duntaxat de certis locis intelligatur; de isto puta memoratae Passionis: « Pater motus hoc verbo, mittit se in me, ut oculos mihi erueret: sed vexavit tantum. » At eam significationem minime perpetuam esse non solum jam ante ostendimus, verum quae hic proxime sequentur, declarabunt etiam et confirmabunt.
 
 
-[0771D] {#pl.7.0771d}
+[771D] {#pl.7.771d}
 Generis humani. Pertinet huc quod apud Florum, aut consimilem historiae Romanae scriptorem, in haec fere verba legere memini, genus humanum, id est, populus Romanus. Nam nunc quidem locum melius nequeo indicare, vel adducere.
 Officiorum omnium. All the taxmasters. Versio anglica. Quasi dicas, omnium qui exigendis pecuniis praefecti erant, vel una voce, exactorum; quomodo noster paulo post: « Nulla area sine exactore; » et apud Caesarem, libro III, de Bello civ.: « Erat plena lictorum et imperiorum provincia, conferta praefectis atque exactoribus. » Sed aliter, et melius, credo, Cuperus in fine suae ad hunc locum observationis.
 
 
-[0772A] {#pl.7.0772a}
+[772A] {#pl.7.772a}
 Cui prius satisfieret incertum. Venia, etc. Sic adhibet in hac secunda editione Baluzius distinctionem correctionemque, quas in indice erratorum prioris proposuerat. In prima quippe vir clarissimus ex ms. codice excudi curaverat in auctoris verbis: Cui prius satisfieret incertum, veniam, quaeque postea. Unde nec aliter post aliquot annos editiones Oxon. et Cantabrig. Aboensis sola diverso pacto, cui prius satisfieret, incertum veniam non habentibus. Quorum equidem verborum sententiam haud facile assequor.--Emendo, cui prius satisfierit incertis. [GALE]. Id quod egregie cum antecedentibus cohaeret.
 Venia non habentibus nulla. Ita rursum hodie Baluzius, cum is prius, et caeteri post illum editores, veniam non habentibus nullas abstinendi, et reliqua, edidissent; proindeque sine ulla prorsus distinctione post nullas. Quod subjectis doctorum notulis occasionem dedit.--Quanquam vetus codex exhibeat lectionem, quam nos dedimus, quia tamen constat eam non esse sanam, non vana fortassis conjectura fuerit, si putemus ita legendum esse: « Venia non habentibus nulla sustinendi multiplices cruciatus, nisi, et quae sequuntur. » [BALUZIUS], in indice erratorum prioris suae editionis. --Ita emendat hunc locum Baluzius: Venia non habentibus nulla sustinendi multiplices cruciatus. Mihi sic videtur legendum: Venia, non habentibus, nulla abstinendi, etc. Edit. Oxon. et Cant.-- Veniam non habentibus nullas; nullo sensu. [ALLIX].--Corrige: Quin etiam non habentibus via nulla, etc. Nisi quis in singulari malit, habenti, quia mox circumsepto sequitur, quod tamen in circumseptis mutari malim. [TOLLIUS].--Putabam non posse melius legi et distingui, quam vel hoc pacto: Venia a non habentibus nulla se abstinendi. Multiplices cruciatus, nisi exhiberetur, etc. Id est, severe injunctum fuerat exactoribus, ne se ab iis abstinerent, qui nihil habeo quod praestem, affirmate dicturi forent: unde quoties id ex aliquibus audiebant, toties multiplices adhibebant cruciatus, nisi statim exhiberetur quod non erat; vel, ut hodie cum Baluzio: Venia non habentibus nulla. Supple, dabatur; hoc sensu: nunquam qui nihil, quod exhiberent, habebant, impetrare poterant ab officiorum militibus, ut id sibi condonaretur. Sequentia porro neutri sensui repugnant, sed alterutrum potius firmabunt: uti et quod ante, allato Vulgatae loco, ostendimus, non habere, idem esse ac nihil habere. Pro posteriori faceret specialiter Quintiliani locus: Peccavi, veniam peto: ubi venia, culpae seu peccati remissio est. Tum et iste cap. 35: Nec tamen . . . . veniam sceleris accepit a Deo.
 
 
-[0772C] {#pl.7.0772c}
+[772C] {#pl.7.772c}
 Sustinendi multiplices cruciatus. Prisca scheda: Abstinendi multiplicis cruciatus. Quam lectionem non cunctae tantum, quae hactenus prodierunt, editiones bona fide repraesentarunt: sed quam etiam explicari commode posse credebat Galeus.
 
 
-[0772D] {#pl.7.0772d}
+[772D] {#pl.7.772d}
 Circumsepto. Vox Tollio, ut ipse modo testabatur, suspecta; et pro qua utique circumseptis mallet reponi. Suspicabar ego totius olim loci scripturam fuisse: Sustinendi multiplices cruciatus, nisi exhiberetur statim quod non erat, aut erat multis custodiis circumseptum. Deinde proxime: Nulla respirandi facultas, etc. Relege tu, si num ita omnia secum apte cohaereant necne dubitas, quae praecesserunt.
 Frequens super hisdem hominibus vel ipsis judicibus vel militibus judicum pugna. Distinguo, et suppleo: Frequens super hisdem hominibus, vel ipsis judicibus militum, vel militibus judicum, pugna. [GALE].--Argute prorsus, meo judicio. Sed vel sine supplemento videbatur mihi Galei sensus ex recepta lectione emergere. De hisdem porro, pro eisdem, jam ante dictum.
 Quae quam tolerabilia sint. Locus luxatus. [ALLIX].--
 Fortasse reponendum: Quanquam intolerabile, sit, etc.
 
 
-[0773A] {#pl.7.0773a}
+[773A] {#pl.7.773a}
 Baluzius legit: Quanquam intolerabile sit, sensu, ut mihi videtur, interrupto. Quare sic scribendum: Quae cum intolerabilia sint Edit. Oxon. et Cant.--Emendo: Quae quanquam intolerabilia sint. Boherellus, item Graevius ad totam periochen, his verbis:-- Quae quam tolerabilia sint, eripi a labore hominum cibos labore questos, tamen tolerabile aliquo modo vel spe futurorum. Haec, ut habentur in libris, quos adhuc vidimus, sunt intolerabilia, quia nihil ex iis sanae sententiae elici posse, non sanus jurabit Orestes. Vide, num saniora, sint, si, ut Lactantium scripsisse vero simillimum est, legas: Quae quanquam intolerabilia sunt, eripi a labro hominum cibos labore quaesitos, tamen tolerabile aliquo modo vel spe futurorum. Pro labore, labro reposui, nimirum quo usuri erant. Notum illud: Multa cadunt intra calicem supremaque labra. Cibi labore quaesiti sunt acquisiti, ut millies quaerere Horatius: Non minor est virtus, quam quaerere, parta tueri.
 
 
-[0773B] {#pl.7.0773b}
+[773B] {#pl.7.773b}
 Hanc emendationem olim probavi Heinsio. [GRAEVIUS].-- Quae quam tolerabilia sint. Lego: Quae quanquam intolerabilia sint. Respicit enim et ab aratione, et a vindemia quaesitos et redeuntes cibos. Nam et vinum inter alimenta numeratur. Primo commate diversitatem respicit alimentorum; secundo factum ipsum, quod illa sententia, eripi ab ore hominum cibos labore quaesitos, exprimitur. [TOLLIUS].--Corrigo: Oh! quam intolerabile fuit, etc. [GALE].-- Quae quanto intolerabilia sint. Pagius ad annum Christi 311, num. 10, sive de industria, sive errore typographico.--Praeferebam his omnibus: O nequam, tolerabilia sint, quaeque postea, cum apostrophe nempe, et interrogatione. Primo, quoniam mox noster cum simili apostrophe et interrogatione: Unde igitur hoc, o dementissime tyranne, praestabo? Tum, quod ea emendatio omnium maxime ad veteris codicis lectionem accedat. Quantulum enim distant: Quae quam, seu verius etiam, uti millies scripserunt librarii: Quae quam, et O nequam? Denique, quia cum non de unico cibi genere erepto, sed de pluribus ereptis agatur, potuit optimo sensu hic auctor exclamare: O nequam! tolerabilia sint, cibos labore quaesitos ab hominum labro, vel ore eripi. Hic enim verus ordo verborum. Pronuntient tamen alii de tota re, non ego. Addo solum haud dissimile Ciceronisἐπιφώνημα in epistolis ad Atticum: O Sestii tabellarium hominem nequam!
 
 
-[0773C] {#pl.7.0773c}
+[773C] {#pl.7.773c}
 Eripi ab ore hominum cibos labore quaesitos. Ita jamdudum ambae editiones Oxonienses et Cantabrigiensis. Nisi quod etiam praeiverat conjectura sua Baluzius in erratorum Indice saepius laudato. Sed vetus tandem liber: Eripi a labore hominum cibos labore questos, per e simplex, atque inde Parisiensis editio cum Aboana: Eripi a labore hominum cibos labore quaesitos, per diphtongum, et aliquid amplius. Cave porro, alios hoc loco cibos intelligas quam quos praecedentia areae et vindemiae vocabula suggerunt, panem scilicet, vinumque, cibos revera ab aratione et a vindemia redeuntes, ut paulo ante Tollius loquebatur; quin et pariter ciborum notione contentos, ut idem merito observabat.
 
 
-[0773D] {#pl.7.0773d}
+[773D] {#pl.7.773d}
 Tamen tolerabile (vel sustentabile) aliquo modo vel spe futurorum. Ignoscant mihi quod dicam doctissimi viri, qui hanc lectionem ferunt, et suo quisque ritu exponunt; ego illam ferri non posse judico, sed rescribendum: Tamen tolerabile aliquo modo, vel spe foeturarum. Qui in regionibus vini et frumenti feracibus terram colunt, famem vulgo triplici rerum genere sustentant, aut queunt saltem sustentare; pane, sive frumento, quod est areae proventus; vino, quod proventus est vindemiae, seu torcularis; ac denique foeturis, seu proventu animantium. Animantium enim proventus Latinis foetura est; et ipsimet foetus, foeturae. Plinius: Optima foetura est post vernum aequinoxium; et Virgilius Ecl. 7: Si foetura gregem suppleverit, aureus esto. Ubi Servius: Si tot agnos habuero, quot oves; hoc est enim gregem suppleri per foeturam. Foetura enim est proventus, id est, ipse foetus. Unde et superfoetare, explicante Stephano, dicuntur quaedam animalia, dum post unum foetum ex coitu conceptum, rursum alium concipiunt a priore, qui etiam uno aut altero die, vel etiam pluribus post primum emissum, suo tempore emitti solet; quae emissio secunda, et veluti novus quidam partus superfoetatio dicta est. Atqui agricolis, quibus ordinarii cibi, panis et vinum, uterque magno labore ab aratione et vindemia rediens, si usque ab ore eripiuntur, factum illud, ut ut natura intolerabile, tolerabile tamen evadit, si spes sit, se caeteroquin ex animantium foeturis, id est, foetibus victuros; quia nempe diversa est eo sensu foetura boum, verbi gratia, a foetura ovium. Facit huc notabilis locus Caesaris, lib. VII, de Bello Gallieo: Summa difficultate rei frumentariae affecto exercitu, . . . usque eo, ut complures dies milites frumento caruerint et pecore e longinquioribus vicis adacto extremam famem sustentarent. Quod si fallor, ecce quo pacto Interpretes verterint: On les consolait par l' avenir. Maucroixius. Ad verbum fere: Illis meliora in posterum speranda esse dicebant, sicque solabantur. Yet all this was softned by the hopes that were given of what the emperour was to do in his twentieth year, Tralatio anglica. Id est: Sed ea tamen omnia leniebat injecta spes bonorum, quibus ipsos imperator suo illo vicesimo anno esset affecturus.
 
 
-[0774B] {#pl.7.0774b}
+[774B] {#pl.7.774b}
 Quid vestis omnis generis, quid aurum, quid argentum? Locus, ut vel ex interpretum versione apparet, mutilus, aut mendosus. Peut-on se passer de meubles, ni d' habits? [MAUCROIX].--Quis supellectile vestibusve carere potest? It was expected that men should appear in rich clothes, and bring much gold and silver along with them. [BURNETUS].--Quasi dicas: Tenebantur homines memorata vicennalia pretiosis vestibus induti, multoque auro et argento circum se posito decorati celebrare. Idque ita futurum expectabat Galerius.
 
 
-[0774C] {#pl.7.0774c}
+[774C] {#pl.7.774c}
 Mihi videbatur verbum aliquod exigendis indictionibus proprium excidisse, quale est proinde exigitur. Quid vestis omnis generis exigitur? Quid aurum? Quid argentum? Ad vestiendos nempe et adornandos imperatoris stipatores, milites, alios, agendorumque solemnius vicennalium nomine. Sequitur certe: Unde igitur hoc, o dementissime tyranne, praestabo? Id est, exhibebo, dabo; quod praecessisse aliquam rei praestandae petitionem plusquam innuit. Et posse nunc optime de percipiendis indictionibus sermonem esse, clamant pariter hujus capitis initio haec verba: Qui jamdudum provincias afflixerat auri argentique indictionibus factis . . . etiam in nomine vicennalium securem alteram (novarum scilicet auri argentique indictionum) afflixit. Praesertim si et finis capitis attendatur: Quis ergo non bonis suis eversus est, ut opes, quae sub imperio ejus fuerunt, conraderentur ad votum, quod non erat celebraturus?
 
 
-[0774D] {#pl.7.0774d}
+[774D] {#pl.7.774d}
 Unde igitur hoc, o dementissime? Rectius haec, ut proxime ante: Nonne haec. De apostrophe jam dictum quod oportuit.
 Quis ergo non bonis suis eversus est, ut opes, etc. Ex verbis istis liquet, quanta pompa Vicennalia et id genus festa ab imperatoribus ederentur, cum in eum finem ingentes exactiones fieri solent. [PAGIUS].
 Quod non erat celebraturus. Eo quod non pervenerit ad vigesimum imperii sui annum. Edit. Oxon. et Cant. addente ultima, vide Sectionem 30.
@@ -2820,20 +2819,20 @@ Liquet ex iis verbis, Galerium Maximianum imperii Caesarei Vicennalia non celebr
 ### CAPUT XXXII.
 
 
-[0775A] {#pl.7.0775a}
+[775A] {#pl.7.775a}
 CAPUT XXXII.
 Nuncupato igitur Licinio imperatore. Sublato Severo, imperium Licinio dedit Galerius substituto in Severi loco, Augusteum nimirum imperium; id enim Severo concessum probavimus . . . et eodem, ut videtur, consilio Constantinum deprimendi, ut proinde Constantino illum anteponeret. [DODWELLUS].
 Maximinus. Qui vero nomine ante imperium Daza dictus. Verba sunt Victoris in Epitome.
 Iratus, nec Caesarem se, nec tertio loco nominari volebat. Non quod sane tres tum temporis forent Caesares in imperio Romano, essetque tertius ex illis Maximinus; erant enim duntaxat duo; Maximinus scilicet, ex communi Diocletiani et Galerii dispositione, ac Constantinus, ex propria Galerii ultimam Constantii voluntatem improbantis: sed quia, uno verbo, nolebat amplius Maximinus vocari Caesar, verum Augustus; quin nec Augustus tertio demum loco in edictorum titulis post Galerium et Licinium nominandus, sed secundo, et Licinius postea tertio, hoc proinde inter sese ordine: Galerius Augustus, Maximinus Augustus--Licinius Augustus --non autem, ut ex novissima Licinii per Galerium nuncupatione videbat consequi, Galerius Augustus, Licinius Augustus, Maximinus Caesar. Versio anglica breviter in eumdem sensum: Maximin resented it extremely, and would neither be contented any longer with the title of Caesar, nor allow Licinius the precedence.
 
 
-[0775B] {#pl.7.0775b}
+[775B] {#pl.7.775b}
 Iratus. Anonymus editor Cantabrigiens. Vide Eusebii Historiam Ecclesiasticam, lib. VIII, cap. 13, edit. Vales.
 Mittit ergo ad eum saepe legatos. Scilicet Galerius Maximianus. [PAGIUS]. Conjunctis eo pacto diversis interpretum supplementis.
 Dispositionem suam servet. Qui Licinius renuntiatus est imperator. Edit. Ox. et Cant.--Addo: Et qua olim Maximinus per Diocletianum, suggerente et dante hominem Galerio, pronuntiatus fuerat Caesar. Vide caput 17.
 
 
-[0775C] {#pl.7.0775c}
+[775C] {#pl.7.775c}
 Cedat aetati, etc. And to induce him to pay the respect that was due to Licinius' s age and to his gray hairs. Versio anglica; hoc sensu: Cedat aetati Licinii, et honorem deferat ejus canis. Consentit Toinardus. Sed aliter prorsus Baluzius.
 At ille tollit audacius cornua. Maximinus scilicet, ut interpres Anglicus explicuit.
 Praescriptione temporis pugnat, etc. Topicum, hodieque celebre in rebus tam civilibus quam Ecclesiasticis; quin et jam olim in utrisque, ut historiae sacrae et profanae periti norunt.
@@ -2842,108 +2841,108 @@ Ejus. Maximiani. Tralatio anglica.
 Dolet bestia et mugit. Forte, Dolet bestia et rugit. NIC. HEINSIUS.
 
 
-[0775D] {#pl.7.0775d}
+[775D] {#pl.7.775d}
 Bestia. Pro qua voce, Galerium in Maucroixii versione, Tyrannum in anglica legas. Multae sunt similes locutiones in superioribus, initio, puta, capitis 4 et 9.
 Quod eum ideo ignobilem fecisset Caesarem, ut sibi obsequens esset, is tamen, etc. Lego: quod cum ideo. [BOHERELLUS] . Item Gale, Allix.--Nisi quis maluerit transpositione contentus esse, legendo: quod ideo eum ignobilem . . . praestiterit correxisse: quod cum eum ignobilem fecisset Caesarem. [TOLLIUS].--Forte: quod quem ideo ignobilem fecisset Caesarem, ut sibi obsequens esset, is tamen tanti beneficii, quaeque postea. Eum non potest ferri, cum is sequatur.NIC. HEINSIUS.--Sequitur, fateor. At quid, si desit copula et ante is, eaque praecedenti verbo esset absumpta, ut toties alibi? An necdum etiam ferri poterit τὸ eum? Imo vero, plano et commodo sensui non obstabit. Praecipue, si simul pro ideo, adeo legeris, in hunc modum: Dolet bestia, et mugit, vel rugit, quod eum, adeo ignobilem, fecisset Caesarem, ut sibi obsequens esset, et is tamen tanti beneficii sui oblitus, voluntati ac precibus suis impie repugnaret. Contemptissimam Maximini ignobilitatem paucula ista capitis 19, extra omnem controversiam ponunt: Daia sublatus nuper a pecoribus et sylvis. Quare nos auctoris manum utraque correctione restituisse credimus.
 
 
-[0776A] {#pl.7.0776a}
+[776A] {#pl.7.776a}
 Impie repugnaret. Pietatem et impietatem in filios cadere, diximus obiter in antecedentibus. Ab Augustis vero Caesares filii vocabantur, ut ex capite 20, doctorumque ad illud observationibus certum est. Hinc jam noster de Maximino Caesare, qui Galerii Augusti mandata contemnebat, is tamen voluntati ac precibus suis impie repugnaret.
 Victus contumacia. Quis, et cujus contumacia? Nam de utraque re eruditi viri in contraria abeunt. Hoc est, Victus contumacia sua Maximinus, inquiunt unus et alter. Toinardus nempe et Pagius in dissertatione Hypat., p. 138, et in Critica Baron. ad annum Christi 307, num. 14. Nisi quod posteriore loco mendose: Victus contumacia Maximianus pro Maximinus excusum.--Nos quod hactenus fecimus, pergemus facere. Stamus a posterioribus, idque tribus potissimum de causis, Prima est, quod haec omnia, nomen Caesarum tollere, tum se et Licinium Augustos appellare, postremo Maxentium et Constantinum filios Augustorum nuncupare, natura sua propriae et genuinae Senioris Augusti partes fuerint, non meri adhuc Caesaris, qualem necessario ponunt fuisse Maximinum, cum se Augustum pronuntiavit. Secunda autem, quod adeo improbabile est, Maximinum tria illa suopte Marte unoque ausu aggressum esse disponere, ut quanquam, referente Eusebio, Maximinus Augustum semetipse nuncupaverit, id tamen nunquam velut a se factum ausus sit nuntiare Galerio per litteras, sed uti factum ab exercitu. Maximinus, dicet mox noster, postmodum scribit quasi nuntians, in campo Martio proxime celebrato Augustum se ab exercitu nuncupatum. Tertia denique, quod cum, ex ejusdem narratione, Maximinus Galerio tantum scripserit, fuisse se Augustum ab exercitu nuncupatum, nec addiderit, inquam, sese exinde Caesarum nomen sustulisse, et Augustorum filios Maxentium Constantinumque vocasse, jam nequeant duo ista, « Tollit Caesarum nomen, Maxentium et Constantinum filios Augustorum appellat, » referri, nisi vel ad eumdem exercitum, vel ad Galerium. At ut ad exercitum referantur, non sinit, ne hic epistolae silentium urgeam, id quod nulla ante praesentem locum Maximini exercitus mentio apparet. Manifeste ergo ad Galerium retulit. His, opinor, nonnihil ponderis additur argumentis doctorum, quos duces sequimur.
 
 
-[0776C] {#pl.7.0776c}
+[776C] {#pl.7.776c}
 Tollit Caesarum nomen, Galerius nimirum, ob modo dicta, ut ab eo nomine deinceps abstinerent, qui in imperii spem adoptarentur, et sic excluderetur Maximinus, aiunt ad hunc locum, ex Baluzio, Editiones Oxon. et Cantabrigiensis.
 Tollit Caesarum nomen. Quod etiamnum igitur obtinebat, ut ex his verbis alibi non sine causa collegimus. Accedat Eusebius, libro VIII, Historiae Ecclesiasticae, cap. 13: Λικίνιος δὲ ἐπὶ, τούτοις ὑπὸ κοινῆς ψήφου τῶν κρατούντων Αὐτοκράτωρ καὶ Σεβαστὸς ἀναπέφηνε. Ταῦτα Μαξιμῖνον δεινῶς ἐλύπει, μόνον Καίσαρα παρὰ πάντων εἰσέτι τότε χρηματίζοντα. Id est, vertente Baluzio: « Post haec Licinius communi imperatorum suffragio imperator et Augustus declaratus est. Quod quidem Maximinus aegre admodum tulit, qui hactenus Caesar duntaxat ab omnibus appellabatur. » Sed an is solus? Sic certe, secundum nostrum, a quo Maxentius, capite 26, et Constantinus plus semel, capite 29, atque aliis, imperatores vocati sunt. Verum aliter Caesarum et imperatorum numerum inibat Galerius, et ex ejus mente computat supra Toinardus.
 
 
-[0776D] {#pl.7.0776d}
+[776D] {#pl.7.776d}
 Maxentium et Constantinum filios Augustorum. By which Maximin was quite shut out. Tralatio anglica. Ad verbum: Qua re, seu quo pacto, Maximinus excludebatur prorsus. Sed hunc locum in Maxentii nomine corruptum esse suspicatur Baluzius. Mutilum vero judicant Columbus et Cuperus.
 
 
-[0777A] {#pl.7.0777a}
+[777A] {#pl.7.777a}
 Quasi nuntians, etc. Notanda vis verborum, quae sane longe minor quam si noster denuntians scripsisset. Caute itaque etiamnum, nec sine aliqua observantia Maximinus cum seniore Augusto agebat; minusque verisimile Maximinum, in tam multis illis de quibus pagina praeced. diximus, ausum esse ejusdem senioris Augusti jura simul et semel usurpare.
 In campo Martio proxime celebrato. Putabat Nicolaus Heinsius excidisse vocem ludo. In campo Martio ludo proxime celebrato. Mihi nihil excidisse videtur. Significat campum celebratum esse a magna hominum multitudine frequentatum, aut muneris, aut venationis, aut ludorum causa. Sic et in vetere kalendario celebratur asylum; et apud Ovidium vicini lucus celebratur Hylerni, id est, a plurimis aditur, ut solent loca sacra frequentari in solemnibus festivitatibus. Non aliter dicitur celebrari campus Martius, ut janua Mutii apud Ciceronem: Qu. Mutii janua maxima quotidie civium frequentia celebratur; et Cicero ipse IV ad Attic. I: Similis et frequentia et plausus me usque ad Capitolium celebravit. Potuit autem Maximinus etiam absens in campo Martio Augustus nuncupari, ut forsan extra Romam non sit quaerendus Martius campus. [GRAEV].-- Campo Martio proxime celebrato. Phrasis illius temporis. Id est, die solemni, vel comitiis, queis consules creabantur. Factitatum id olim in campo Martio: dies autem hic fuit, quo ipse VIII, et Maximinus iterum consules declarati; qua honoris sui occasione Maximinus ad invadendam Augusti dignitatem usus est. Caeterum factum hoc in partibus Orientis, ut liquet e cap. 36. [TOLLIUS].
 
 
-[0777B] {#pl.7.0777b}
+[777B] {#pl.7.777b}
 Recepit ille. Quid? Eum nuntium. Maucroixius. Id. Versio anglica; quod forte absumptum a praecedenti recepit. Recepit id ille, etc.-- Ille. Nempe Galerius Maximianus. [PAGIUS].
 
 ### CAPUT XXXIII.
 CAPUT XXXIII.
 
 
-[0777C] {#pl.7.0777c}
+[777C] {#pl.7.777c}
 Jam decimus et Octavus annus. Ejus regni. Interpretes imperii nempe Caesarei Galerii Maximiani, kalendis martiis anni Christi 292 (mendose enim excusum 392) initi. [PAGIUS], in Critica Baron., ad annum Christi 311, num 11. Item Columbus supra. A quibus dissentit Baluzius.
 Percussit eum Deus insanabili plaga. Ideoque anno 309, quo annum 18 inchoavit. PAG. Sed aliter Baluzius in eodem loco. Consulantur super caeteris Cuperus et Columbus.
 Ulcus malum in, etc. Zozimus, τραῦμα δυσίατον. Edit. Oxon. et Cantabrig., addente solum ultima: Vide Euseb. Hist., l. VIII, c. 16.-- Ulcus malum. Cacoethes.[TOL] .
 Medici secant, curant. Primo aspectu legendum putaveram secant, urunt. Nunc nihil mutandum videtur.[BOHERELLUS] .--Servari debere verbum curant ostendit paucis interjectis haec pericope: Nova ex integro cura. Vide vero quid hic loci insertum velit Columbus.
 
 
-[0777D] {#pl.7.0777d}
+[777D] {#pl.7.777d}
 Medici secant, curant. Les chirurgiens coupent, tranchent. [MAUCR].--Ad verbum chirurgi secant, exsecant. Neque certe negandum quin noster per medicos id proprie medicorum genus intellexerit, qui vulnerarii sunt, et chirurgi a manuum operatione vocantur. Sed quis umquam curare pro exsecare usurpavit? Addo fovere et curare paulo post tamquam synonyma conjungi hoc ipso capite, ubi certo certius fovere secare non est.
 Inducta jam cicatrice scinditur vulnus. Baluzius antea, et post illum quoque caeteri editores: Inductam jam cicatricem scindit vulnus; nisi quod quam hodie praefert emendationem Baluzius (utraque enim lectio aliqua ex parte veteris libri correctio est), eam ipse dudum proposuerat ad calcem primae suae editionis, et hac etiam notula diserte probaverat Oxoniensis editio an. 1680, legendum: Inducta cicatrice scinditur vulnus. Sequitur clarissimi collegae de altera Baluzii emendatione judicium.
 
 
-[0778A] {#pl.7.0778a}
+[778A] {#pl.7.778a}
 Inductam jam cicatricem scindit vulnus. Latine loquentium consuetudo postulat ut legatur: inductam cicatricem rescindit vulnus. Simile mendum delevi in epistolis ad Atticum. [GRAEV].-- Vulnus. De ulcere, quod male curatum, nec persanatum, venulam aliquam eroserat. Alias vulnus divisio cutis est, et subjectae carnis cum sanguine: ulcus cum pure. [TOLLIUS].--Reliqua quae ad hunc locum pertinent habes supra apud Baluzium et apud Columbum.
 Vix tamen cruor sist. Imo, vix tandem, etc. [BOHERELLUS].--Corrigo tandem. [GALE].--Qui nihilominus alibi, tamen, inquit, pro tandem, ut saepe Marcellinus.
 Tamen perducitur. Legendum, tamen. Edit. Ox. 1684; item Cant.--Iterum tamen, pro tandem. [BOHERELLUS].
 Rursus levi corporis m . . . etc. Sagaciter Nic. Heinsius, et postea Oxonienses lacunam sic supplendam viderunt: Rursus levi corporis motu vulneratus. GR.--Supple motu. Edit. Oxon. et Cant.
 
 
-[0778B] {#pl.7.0778b}
+[778B] {#pl.7.778b}
 Vulneratus. Emendo vulneratur. [GALE].-- Vulneratus. Mirum in tam facili conjectura haesitatum. Lege: vulnere rescisso. [TOLL].--Parebunt imperio qui volent. Sed vereor equidem, ut talia aliis probare aeque facile sit ac audere. Aliter certe tolerabiliusque.[GALE] .
 Albescit ipse: Interpres, Pallescit.
 Cessere magistri Phillyrides Chiron Amythaoniusque Melampus. Ex III Georg., cum prius mendose legeretur Phyllides, Cirona, Metonius, Melamphius. Edit. Cant., item Ox. an. 1684.--Recte. Sic enim prima Baluzii, et Oxoniensis anni 1680. Sed aliae postea: Cessere magistri, Phillyrides Chiron, Amythaoniusque Melampus, ex sequente, sine dubio, notula minoris editionis Oxon. ad antiquam lectionem.
 
 
-[0778C] {#pl.7.0778c}
+[778C] {#pl.7.778c}
 « Phyllides, Cirona, Metonius, Melamphius. Corruptissimus locus, et interpunctio pessima. Baluzius, quasi integer esset, nullum videtur mendum agnoscere; quodque imprimis mirandum est, priora nomina separata legit, quae tamen procul dubio sunt connectenda. Chironem enim Phillyrae filium fuisse, poetae passim testantur: hinc apud Virgilium Phillyrides dicitur: de eodem Hesiodus in Theog: . . . τὸν δ ἕτρεφεν οὕρεσι Χείρων Φιλλυρίδης. . . . Legendum itaque Phillyrides Chiron. Loco vero Metonius, Melamphius, quae postrema nomina quasi medicorum fuisse agnoscere videtur Baluzius, substitue, Amythaoniusque Melampus. » Virg., III Georg. Edit. Oxon. 1680.
 Undique medici nobiles trahuntur. Nullus dubito quin aeque hic legendum sit contrahuntur, ut superius legendum ostendi contraxit morbum, pro traxit, quod in libris habetur. GR.
 
 
-[0778D] {#pl.7.0778d}
+[778D] {#pl.7.778d}
 Confugitur ad idola. On a recours aux idoles. Quod omni quidem difficultate caret. Sed quia in antecedentibus haud negligenter praetereundum putavimus Maucroixium, pro simulacrum Dei quaeritur, vertisse: On cherche l' idole du dieu, addendo simul ad marginem: Credebant christianos habere idola in suis templis; videri autem posset non nemini clarissimus Remensis canonicus locutus potius fuisse utroque loco ex paganorum sententia, quam ex sua, addimus, ferente nunc occasione, suam semper nostro contra Maucroixium argumento vim permansuram, donec is aut alius quivis ostenderit idola interdum apud paganos fuisse simulacra deorum qui nuspiam in rerum natura existerent; quam rem, credo, nemo umquam probabit: quaeque res si revera ejusmodi est, ut ostendi nequeat, tum validum contra celebrem idoli et simulacri, vel imaginis distinctionem argumentum est, quod ubi noster, de vero Deo agens, Simulacrum Dei quaeritur scripserat, Maucroixius, uti jam dictum, transtulerit: On cherche l' idole du dien.
 
 
-[0779A] {#pl.7.0779a}
+[779A] {#pl.7.779a}
 Dat Apollo curam. Imo, non dat Apollo curam. [GALE] .--Haud repugnant proxima: Malum multo pejus augetur. Sed vide tamen ut ex vulgata lectione totoque loco optimus sensus possit elici. Apollon enseigne un remède; on s' en sert; le mal en devient pire. [MAUCROIXIUS]. Ad verbum: docet Apollo remedium; adhibetur; malum augetur.
 Dat Apollo curam. Hoc est, docet remedium. Virgilius: Da, Tityre, nobis. Doce nos, aeque ut tradere. Contra, accipere est discere. [GRAEVIUS].
 In tabem sedes tota dilabitur. Id est, omnes inferiores partes corporis, quibus proluviem exoneramus, putredine diffluunt, ut paulo post: majorem copiam tabescendorum viscerum pernicies secunda generaverat; et capite 35: Cum jam totius corporis membra defluerent, horrenda tabe consumptus est. Sueton., Vitell. 10: Abhorrentes quosdam cadaverum tabem detestabili voce confirmare ausus est. Exemplum non unum notamus alibi. [GRAEVIUS].
 
 
-[0779B] {#pl.7.0779b}
+[779B] {#pl.7.779b}
 Repercussis medullis, malum recidit introrsus. Medullae hic pro affluentibus humoribus ponuntur, qui introrsum repellentibus remediis cohibiti novum malum produxerunt putrescendo: unde enati vermes.[TOLLIUS] .--Corrigo: Repercussum medelis malum recedit introrsus. [GALE].--Nicolaus Heinsius censebat legendum esse: Repercussis medelis, id est, cum malum non admitteret medelam et remedia. Sed mihi videtur ex praecedenti verbo curare ultima syllaba bis ab oscitante librario esse repetita, scribendumque: Percussis medullis. Percusserat autem Deus insanabili plaga genitalium inferiorem partem, ut loquitur in initio capitis; nunc percutiuntur medullae, hoc est, vitalia. Sicut haerere in medullis dicuntur qui amantur penito corde, ut Comicus loquitur. [GRAEVIUS].--Unice amplector, etsi alia in mentem venissent, quae ex veteribus potuissem defendere.
 Odoritatem non modo per palatium, sed totam civitatem pervadit. Baluzius legit: Odor teter non modo, etc. Facilior tamen emendatio est, Odor autem. Edit. Oxon. et Cant., quas secutus Pagius.--Lege: Odor is autem, vel: Odor it autem. [VOSSIUS].--Lego: Odor it autem non modo per palatium, sed totam etiam civitatem pervadit. Τὸ etiam confusum est cum τὸ totam. [BOHERELLUS] .--Emendo: Odor totum non modo per palatium, sed, etc. [GALE].--Nicolaus Heinsius suspicatur: Odor it autem non modo per palatium, sed totam civitatem pervadit. Quid? si legamus: Odor dirus autem non modo per palatium, quaeque postea.[GRAEVIUS] .
 
 
-[0779C] {#pl.7.0779c}
+[779C] {#pl.7.779c}
 Cum jam confusi essent exitus stercoris et urinae comesti a vermibus. Veteris libri lectio, quam omnes hactenus, praeter Aboensem, editiones secutae fuerant, sic habet: Cum jam confusi essent exitus stercoris et urinae. Comestus a vermibus, etc. Dudum tantum Baluzius emendationem, quam hodie in auctoris verbis adhiberi voluit, suggesserat ad calcem tomi II Miscellaneorum; et haec insuper Doctorum de veteri scriptione judicia prodierunt.
 
 
-[0779D] {#pl.7.0779d}
+[779D] {#pl.7.779d}
 Exitus stercoris et urinae. Comestus a vermibus. Legendum: exitus stercoris et urinae comesti a vermibus. Editio Oxon. anni 1660.--Legendum: Exitus stercoris et urinae comesti a vermibus. Aut, si mavis: Comestus est a vermibus, salva priore interpunctione. Edit Oxon. anni 1684, item Cantabr.--Comestus a vermibus. Comestur, etc. Editio Aboensis, necnon [GALE].--Una mecum clarissimus Columbus Comestur, id est, comeditur, legendum vidit. [TOLLIUS].--Firmat Senecae locus: Sic estur apud illos, sic bibitur.
 Clamores simul, etc. Editio Aboensis: Clamores simul horrendos ad sidera tollit Quales mugitus, fugit cum saucius aram Taurus . . . . . . quam et restitutionem Galeus, aliaeque duae editiones non proponebant modo in suis notulis, sed ex II Aeneidos firmabant.
 
 
-[0780A] {#pl.7.0780a}
+[780A] {#pl.7.780a}
 Cocta et calida animalia. Ita recte, nam et his, et lardo praecipue vermes e corruptis membris eliciuntur.[TOLLIUS] .--Non repugno. Sed, ne nescias, longe aliter Interpretes. Maucroixius nempe: On lui appliquait des animaux vivants ou de la viande chaude. Apponebantur animalia viva aut calida caro. Alter vero in hunc modum: Some living animals, and others that were boild Viva aliquot animalia, tum et alia elixa; quod ne nimis mireris, confer supra Columbum.
 Queis resolutis. Accepit Maucroixius, quasi noster scripserit: « Apponebantur ad sedem fluentem cocta et calida animalia, ut vermiculos eliceret calor. Sed, postquam ita perpurgata fuerant vulnera, ut nullus amplius vermiculus appareret, inaestimabile scatebat examen: Mais, quand on en avait nettoyé ses plaies, il en ressortait une fourmilière. » At quid planius quam animalia illa non apposita fuisse vulneribus sine fasciis, quarum ope melius ulceratis partibus applicarentur, suoque loco insisterent? Obligabantur ergo cum vulneribus animalia; et, quando postea fasciae removebantur, ipsa quoque animalia resolvebantur. Est enim in mille locis resolvere, id, quod ligatum fuerat, dissolvere. Noster, cap. 46: Liciniani scuta deponunt, galeas resolvunt. Et Ovidius, III Fast., de raptis Sabinis: Consilium dederat, parent, crinemque resolvunt;
 
 
-[0780B] {#pl.7.0780b}
+[780B] {#pl.7.780b}
 unde, post paucos versus, de iisdem: Ut medium campi passis tetigere capillis. Lactantius, in epit., cap. 15: Sed et ipse daemonum princeps, auctor et machinator malorum, catenis igneis alligatus, etc. Peractis vero mille annis, ac resoluto daemonum principe.
 Inaestimabile scatebat examen. In resolutis illis scilicet animalibus, quae eliciendis Galerii vermiculis apposita fuerant, et quibus cum successu istud examen adhaeserat; contra quam modo ponebat Maucroixius.
 
 
-[0780C] {#pl.7.0780c}
+[780C] {#pl.7.780c}
 Tabescendorum viscerum. Rectius, ut alii, tabescentium. [TOLLIUS] .--Columbum, quem innuit, imo et alias ejusdem conjecturas vide sis.
 Pernicies secunda. Emendo, pernicies foecunda. [GALE] .
 Inferior, sine ulla pedum forma, in utrium modum inflata discreverat. Discreverat mendosum esse certo certius est. Nam primo inflata non discernunt. Dein, si discreverat ratione significationis locum haberet, scribendum fuisset: Inferiorem . . . in utrium modum inflatam discreverat. Licet autem, ut vir doctus notat (Columbus nempe), discrescere pro decrescere accipiatur, qui tandem inflata decrescunt? Existimem igitur Lactantium scripsisse: Inferior, sine ulla pedum forma, in utrium modum inflata increverat. Justin. XI: Mirus animo increvit tumor. Liv. I: Increscens audacia. [GRAEVIUS].-- Discreverat. A discresco, non autem a discerno. Rarum hoc verbum. Significat autem intumescendo dilatari. [TOLLIUS].-- Discreverat. Corrigo: discrepuerat. [GALE].
 
 
-[0780D] {#pl.7.0780d}
+[780D] {#pl.7.780d}
 Per annum perpetem. Ab ultimis nempe mensibus anni Christi 309, ideoque per annum et aliquot menses, quos Lactantius negligit. Pagius, in Critica Baron., ad annum Christi 311, num. 11.
 Addantur Cuperus et Columbus, item Norisius in epistola, quam merito amplissimus Cuperus suae voluit praefationi subjici.
 Deum coactus est confiteri. Vide exemplum aliud in Antiocho apud auctorem historiae Macchabaeorum.[TOLLIUS] .
@@ -2953,7 +2952,7 @@ Novi doloris. Emendo: et vi doloris. [GALE].
 Dei templum. Pro quo Versio anglica: the Church of Nicomedia, templum Nicomediae.
 
 
-[0781A] {#pl.7.0781a}
+[781A] {#pl.7.781a}
 Edictum misit huj. Scribendum: Edictum misit hujusmodi. NIC. HEINSIUS, item Gale. Nos dubitabimus alibi. Missum autem, vel emissum fuisse Serdica Nicomediam, idque non ante mensem martium anni Christi 311, etsi ita Valesio aliisque viris doctis placuerit, sed post kalendas martias ejusdem anni, posuit probavitque ad eum annum Pagius in Critica Baron., num. 12 et 13, cui assentimur. Confer laudatam Norisii Epistolam.
 
 ### CAPUT XXXIV.
@@ -2961,81 +2960,81 @@ CAPUT XXXIV.
 Inter, etc. Vide Eusebium, libro VIII, capite 17. Edit. Oxon. an. 1684, item Cant.--Recte. Ibi enim praesentem epistolam ab Eusebio ipso ἐπὶ τὴν ἐλλάδα γλῶτταν κατὰ τὸ δυνατὸν, uti loquitur, μεταβληθεῖσαν habemus; id est, graece, sicut fieri potuit, translatam. Sed quod hoc loco nequaquam praetermittendum, ea epistola, cui noster ne verbum quidem praefationis adscripsit, notabilem longissimamque apud Eusebium habet, in hunc modum: Αὐτοκράτωρ Καῖσαρ Γαλέριος Οὐαλέριος Μαξιμῖνος, etc. Id est, vertente Valesio, « imperator Caesar Galerius Valerius Maximianus invictus, Augustus, pontifex Maximus, Germanicus Maximus, Aegyptiacus Maximus, Thebaicus Maximus, Sarmaticus Maximus, quintum Persicus Maximus, secundo Carpicus Maximus, sexto Armeniacus Maximus, medicus Maximus, Adiabenicus Maximus, Tribunitiae potestatis XX, imperator XIX, consul VIII, pater patriae, proconsul. Et imperator Caesar Flavius Valerius Constantinus, pius, felix, invictus, Augustus, pontifex Maximus, Tribunitiae potestatis V, imperator V, consul, pater patriae, proconsul. Et imperator Caesar Valerius Licinianus, pius, felix, invictus, Augustus, pontifex Maximus, tribunitiae potestatis IV, imperator III, consul, pater patriae, proconsul: provincialibus suis salutem. »
 
 
-[0781B] {#pl.7.0781b}
+[781B] {#pl.7.781b}
 Vere autem in eo praefatio ista notabilis est, quod ex quatuor imperatoribus, quos ante triennium et amplius Galerius imperatores secum numerari jusserat, duo tantum in allata praefatione nominantur, Constantinus scilicet, et Licinianus, qui alias Licinius, omissis plane Maxentio et Maximino Daia. Nam quid inde sequitur? nisi illud ergo a veritate alienum esse, quod in sua Apocalypseos explicatione Cl. Meldensis episcopus, ut ex Constantio Chloro persecutorem quavis arte faceret, ἀπλῶς disertisque verbis posuit 16 , omnium imperatorum nomina omnibus actis publicis, ubicumque locorum conderentur ac prodirent, praefixa fuisse et inscripta. Item, mandata quoque generalia nomine imperatorum omnium fuisse data.
 
 
-[0781C] {#pl.7.0781c}
+[781C] {#pl.7.781c}
 Addit, scio, Pagius suo loco, post praescripta laudatae praefationis verba: Ideo autem in eo edicto Galerii Maximiani, Constantini et Licinii nomina leguntur, quia eorum consensu datum fuit. Sed, ne aliud dicam, unde, oro, probabitur unquam Diocletianum Constantii nomen una cum suo edictis, quae contra Christianos emisit, praefixisse, nisi ipsissima edictorum praefatio in medium afferatur, quod, ut nunc recordor, impossibile est? Et, si maxime proferretur, quinam nobis edicta illa Constantii consensu proposita fuisse posset constare, cum antea ex nostro didicerimus non Constantii tantum, sed ne ipsius quidem Herculii Maximiani sententiam in tantis rebus fuisse expectatam? Verba sunt, capite 15: Et jam litterae ad Maximianum atque Constantium commeaverant, ut eadem facerent. Eorum sententia in tantis rebus expectata non erat.
 
 
-[0781D] {#pl.7.0781d}
+[781D] {#pl.7.781d}
 Ad haec, quando docti nomina quatuor imperatorum, quos tandem Galerius communi secum titulo frui voluit, recensent, vulgo illi Licinium ante Constantinum numerant; cum e contrario dicta praefatio Constantinum Licinio praeponat: quod nec levi observatione dignum est.
 
 
-[0782A] {#pl.7.0782a}
+[782A] {#pl.7.782a}
 Semper commodis. An una voce semper-commodis legendum? ut apud Terentium in Andria: Mirabar, hoc si sic abiret; et heri semper-lenitas Verebar quorsum evaderet; quibus alia apud alios similia sunt. Videtur profecto verborum ordo quo noster usus est id poscere. Hic quippe verus et naturalis erat: Inter caetera quae semper pro reipublicae commodis atque utilitate disponimus. Testis est, si mihi non credis, Maucroixii versio: Quoique nous ayons toujours travaillé avec beaucoup d' application au bien et à l' utilité de l' Etat.
 Disponimus. Disponere, dispositio et dispositiones fuere ea aetate vocabula valde familiaria, sive de augustioribus imperatorum decretis et constitutionibus ageretur, sive de aliis eorumdem voluntatibus animique propositis minus gravibus. Priore sensu noster supra: Debere ipsius dispositionem in perpetuum servari. Et in his verbis: dispositionem suam servet; ad quae loca repetantur notae, si opus est. Posteriore autem. Lampridius in Alex. Severo: « : Itinerum dies publice proponebantur, ita ut edictum penderet ante menses duos, in quo scriptum esset: Illa die, illa hora ab urbe sum exiturus; et, si dii voluerint, in prima mansione mansurus . . . ; et id quidem eousque quamdiu ad fines barbaricos veniretur. Jam enim inde tacebatur, et omnes ambulabant ita, ne dispositionem Romanam barbari scirent. Certum est autem eum numquam id quod proposuerat fefellisse, cum diceret: Nolle ab aulicis suas vendi dispositiones. » Tum paucis interjectis: « Et quia de publicandis dispositionibus mentio contigit, ubi aliquos voluisset vel rectores provinciis dare, vel praepositos facere, vel procuratores (id est rationales) ordinare, nomina eorum proponebat, hortans populum, ut, si quis quid haberet criminis, probaret manifestis rebus; si non probasset, subiret poenam capitis; dicebatque grave esse, cum id Christiani et Judaei (N. B. distinctionem) facerent in praedicandis sacerdotibus qui ordinandi sunt, non fieri in provinciarum rectoribus, quibus et fortunae hominum committerentur et capita. » Ubi obiter, lector, quaedam amplius ad veterem sanctioremque paganorum, Christianorum, Judaeorumque disciplinam, post hujus vel illius hominis ad has aut illas dignitates civiles et ecclesiasticas electionem pertinentia observare potes non negligenda. Constat utique ejusmodi electiones, etiam cum necdum confirmatae et omnibus numeris absolutae fuissent, interdum quoque vocatas esse dispositiones.
 
 
-[0782C] {#pl.7.0782c}
+[782C] {#pl.7.782c}
 Atque id providere, ut etiam Christiani, qui parentum suorum. Quasi dicat: Neque ita vero cuncta juxta leges veteres et publicam imperii Romani disciplinam corrigere illorum simpliciter Christianorum respectu cogitaveramus, qui nulla in re primaevam suam sectam deseruerant, et quos proinde, ut praecipuos publicae Romanorum religionis adversarios, nostra intererat ad bonas mentes ejurato Christianismo redire: sed idem quoque illorum Christianorum respectu providere volueramus, qui dictam veterum Christianorum sectam, in varias scissi haereses, reliquerant, adeo non visi nobis eapropter indulgentia aliqua digniores, ut e contrario minus digni viderentur. Siquidem quanam, etc.
 
 
-[0782D] {#pl.7.0782d}
+[782D] {#pl.7.782d}
 Sectam. Religionem. Interpretes: qui cum loquentem Galerium inducere haberent, melius, credo, sectae nomen, ut ut odiosum, retinuissent.
 Ad bonas mentes redirent. Ejurando scilicet ipsi quoque in paganismi gratiam, qui Galerio sola bona religio erat, totum suum qualemcumque Christianismum.
 Siquidem quadam ratione, etc. Putavi aliquando, antequam Eusebii versionem cum hoc loco contulissem, emendandum fuisse: Siquidem quaedam erat ratio ne tanta eosdem Christianos voluntas invasisset, quaeque deinceps. Postea vero, propter haec interrogantis Eusebii verba, Ἐπείπερ τίνι λογισμῶ, etc., vidimus legendum potius esse: Siquidem quanam ratione, cum sequentibus, hoc sensu: Siquidem, dicebamus olim, quanam ratione voluntas tanta perversos illos Christianismi sectatores invasit, tantaque stultitia occupavit, ut non ea veteris sectae instituta sequantur, quae primi forsitan istorum pseudochristianorum parentes constituerunt, sed pro arbitrio suo, atque ita ut primis tandem christiani cultus conditoribus fuit libitum, sibimet leges faciant quas observent, et per diversa varios populos congregent. Tangit ergo obiter hic loci Galerius, propter quas antea rationes ipsos quoque primaevae Christianorum sectae desertores noluisset amplius tolerari.
 
 
-[0783A] {#pl.7.0783a}
+[783A] {#pl.7.783a}
 Ut non illa veterum instituta sequerentur, quae forsitan, etc. Aut ut nec illa veterum instituta sequerentur, nec ea, quae forsitan . . . legendum est: aut obscura valde fit oratio atque ambigua, cum juxta leges veteres praecesserit (id est, priscas Gentilium), et mox sequatur, ut ad veterum instituta conferrent: quod ad utramque cum Gentilium, tum Christianorum religionem referri potest; quamquam Maximianus caeterique imperatores Christianos non ad exactiorem veri Christianae religionis cultus rationem edictis suis compulerunt, sed ad ejusdem abjurationem, cultumque idolorum. Assentior vero perillustri Cupero in hujus loci explicatione, putoque haec omnia de antiquo Gentilium numinum cultu capienda. [TOLLIUS].
 
 
-[0783B] {#pl.7.0783b}
+[783B] {#pl.7.783b}
 Veterum. Christianorum scilicet, a quorum simplicitate defecerant. Cui causae persecutionem decimam acceptam refert Eusebius, cum invidia passim glisceret, obtrectationes et antistitum inter se certamina misere distraherent Ecclesiam. Edit. Oxon. et Cant. addente tantum postrema: « Vide Eusebium, Ecclesiast. Historiae libro VIII, capite 1. »
 Quae forsitan primi parentes eorumdem constituerant. Quasi dicat, quae nec forte etiam veteres simpliciter Christianismi auctores, verum ii ipsi a quibus suae prosapiae originem ducunt, praescripserunt: conjiciendo, verbi gratia, notissimos illos vel ipsis Gentilibus apostolos potuisse olim ejusmodi progeniem habere, quae per aliquot nepotum seriem heterodoxos, de quibus nunc agit Galerius, Christianos produxerit, ut cum Plauto loquamur.
 
 
-[0783C] {#pl.7.0783c}
+[783C] {#pl.7.783c}
 Sed pro arbitrio suo, etc. Procul dubio intelligit sectas et contentiones intestinas, in quas tum diductus fuit Christiani nominis populus. [GRAEVIUS].
 Atque ut hisdem erat libitum, ita sibimet leges facerent, quas observarent. Locus ad hujus capitis intelligentiam vere notandus. Nam quis primo sensus est, nisi hic atque eodem modo sibimet leges, quas observarent, facerent, quo id antea ab aliis pro libitu factum fuerat? Porro autem, quosnam alios, qui ex mera animi libidine sibimet leges ad religionem spectantes fecissent, intelligere potuit generaliter Galerius, quam Christianos, cum Romani suas de religione sanctiones nequaquam ut humanae libidinis placita, sed ut Egeriae deae monita considerarent? Et jam denique, quosnam alios e Christianis specialiter perstringere potuit Galerius, dicendo: Atque ut hisdem erat libitum, quam primos Christianae religionis auctores? pergendo vero proxime, ita sibimet leges, quas observarent, facerent, et per diversa varios populos congregarent, quam ejusdem veteris Christianae religionis desertores? Conclusum esto igitur, nunquam venisse antea Galerio in mentem tales Christianismi apostatas ad exactiorem veri christianae religionis cultus rationem edictis suis compellere, sed omnes omnino cujuscunque Christianismi, purioris, impuriorisve sectatores ad illius abjurationem cultumque idolorum cogere vel adducere. Mihi alias aliquantulum illustrari posse videbatur hic locus, mutando verborum ordinem in hunc modum: Atque ita ut hisdem erat libitum, sibimet, quaeque postea.
 
 
-[0783D] {#pl.7.0783d}
+[783D] {#pl.7.783d}
 Per diversa. Suppleo loca, vel conventicula. [GALE]. --Eusebius tamen ipse quoque sine substantivo nomine,ἐν διαφόροις. -- Dans les Provinces. Maucroixius. Id est, in provinciis.
 
 
-[0784A] {#pl.7.0784a}
+[784A] {#pl.7.784a}
 Nostra jussio. Nostra edicta. Interpretes. --Adde quae supra ad caput XIV notavimus.
 Ut ad veterum se instituta conferrent. Perspicue ostendunt quae jam diximus, pag. praec. col. 2, et porro ostendere pergent pag. seq. quae dicemus, non posse omnino haec verba ad utramque cum Gentilium, tum Christianorum religionem referri, sed unice ad veterum Romanorum religionem pertinere, contra quam ponebat modo Tollius. Sentit nobiscum amplissimus Cuperus.
 Multi periculo subjugati. In quo nempe fuissent, si Galerii edicto non paruissent, propter additas eidem gravissimarum poenarum comminationes.-- A quoi plusieurs ont déféré par crainte. [MAUCROIX]. Id est, multi metu subjugati.
 Multi etiam deturbati sunt. Conjicerem, ni Eusebii versio obstaret, auctoris manum non deturbati, sed deturpati fuisse, intelligendo scilicet de Christianis, quibus edicente Galerio effossi fuerint oculi, amputatae manus, pedes detruncati, nares vel auriculae desecatae. Primo, quoniam similibus modis Maximinum Orientis confessores accepisse videbimus in fine capitis 36. Deinde autem, quia quin tunc illi misere deturpati sint, indubium est post istud Suetonii in Caligula: Pulchros et comatos, quoties sibi occurrerent, occipitio raso deturpabat. Denique, quoniam admissa semel τοῦ deturpati pro deturbati lectione, ea apte occurreret differentia inter deturpari et periculo subjugari, quae non itidem, ut opus foret, cernitur inter periculo subjugari et deturbari, cum eodem prorsus videantur redire. Sed faciunt omnino Eusebiana ista, πλεῖστοι δὲ ταραχθέντες, παντοίους θανάτους ὑπέφερον, ad verbum: Plurimi vero turbati omnigenas mortes pertulerunt, ut haud temere mutandam esse hujus loci lectionem credamus. Praesertim cum, ut ex iisdem Eusebianis apparet, non integer sit, sed mutilus. Eruatur ergo novus aliquis ms. codex, priusquam quid hic noster voluerit, ausim dicere. Maucroixius: Plusieurs aussi n' y ayant pas voulu obéir, ont été punis. Multi etiam, quod parere noluerint, puniti sunt: ut nesciam, quid is legendum esse divinaverit.
 
 
-[0784C] {#pl.7.0784c}
+[784C] {#pl.7.784c}
 Atque cum plurimi. Corrigo, atqui. [GALE].
 Nec Christianorum Deum observare. Quid ita, si vetustioris et exquisitioris sectae Christiani sua adhuc publica conventicula habebant, in quibus per Galerii edicta liceret Christum colere? Non habebant ergo; idque adhuc magis patebit e sequentibus. Sed, quod non negandum, alio tamen abit amplissimus Cuperus.
 Contemplationem mitissimae nostrae clementiae intuentes. Quid quaeso est contemplationem intueri? Procul dubio littera ultima perperam bis fuit exarata. Scripsit enim Lactantius: Contemplatione mitissimae nostrae clementiae, intuentes et consuetudinem sempiternam. [GRAEVIUS] .--Nihil certius clarissimi collegae emendatione, quae mihi quoque in mentem venerat. Eam multa veterum loca confirmant. Sulpicius Severus libro II Historiae Sacrae, capite 25: « Tum Demetrius, refecto cum Judaeis foedere, contemplatione cladis a Triphone illatae, etc. » Idem Dialogo 2, de virt. B. Martini, capite 13: « Verum illa (virgo) fortissimi vincula propositi, ne Martini quidem contemplatione laxavit. » Justinus libro VIII, capite 8: « His ita gestis forte evenit, ut eum fratres duo, reges Thraciae, non contemplatione justitiae ejus, sed invicem metuentes, ne alterius viribus accederet, disceptationum suarum judicem eligerent. » Observo tantum eosdem Veteres quandoque non simpliciter contemplatione, sed in contemplatione dixisse. Libellus Precum Faustini et Marcellini: « Deprecamur mansuetudinem vestram, piissimi imperatores, Valentiniane, Theodosi, et Arcadi, ut haec in contemplatione Christi Filii Dei, qui vestrum juvat imperium, infatigabiliter legere dignemini. » Atque ita ad verbum Maucroixius hoc loco: en contemplation de notre très-douce clémence.
 
 
-[0785A] {#pl.7.0785a}
+[785A] {#pl.7.785a}
 Ut denuo sint Christiani. Id est ut qui clam ab aliquo tempore Christiani fuerunt, et antea palam Chritiani erant, publice denuo Christiani sint; quorum igitur coetus ita antea Galerii edictis dissipati fuerant, aedesque sacrae dirutae, ut nulli amplius Christiani, sive orthodoxi, sive heterodoxi apparerent, qui quemcumque Christianismum profiterentur. Maucroixius breviter: C' est pourquoi nous leur permettons l' exercice de la religion chrétienne.
 Et conventicula sua componant. Hoc est, coetus suos celebrent, secundum Interpretes: Et de tenir leurs assemblées. [MAUCROIX]. To hold their assemblies. Versio anglica.--Malim ego conventicula de coetuum locis interpretari, et per componant, aedificent intelligere; quo sensu scilicet Virgilius Aeneidos 3: Quam tuta possis urbem componere terra. Firmat finis capitis 48: « His litteris propositis, etiam verbo hortatus est, ut conventicula in statum pristinum redderentur. Sic ab eversa Ecclesia usque ad restitutam fuerunt anni decem, etc. »
 
 
-[0785B] {#pl.7.0785b}
+[785B] {#pl.7.785b}
 Contra disciplinam. Illam nempe, quam in ipso fere hujus Epistolae initio publicam Romanorum disciplinam et leges veteres vocavit. Contrary to the established discipline. Tralatio anglica. Ad verbum, contra stabilitam disciplinam; quod non dubito quin eodem debeat referri. Adde Cuperum ad verva Alia autem.
 Alia autem Epistola. Par une autre Déclaration. [MAUCROIX]. By another Ordinance. Versio anglica.-- Epistolam et Edictum non distinguo, ait in consimili occasione Pagius. Neque certe videtur magis hic auctor distinxisse, qui in fine capitis praecedentis id, quod nunc a Galerio epistola dicitur, edictum nuncupavit: edictum misit hujusmodi; similiterque initio sequentis: Hoc edictum proponitur Nicomediae. Nos putamus, si res suo proprio nomine appellandae sunt, hoc scriptum propter ultimam praefationis portionem,ἐπαρχιώταις ἰδίοις χαίρειν, Provincialibus suis salutem; deinde vero propter hanc ipsam clausulam, Alia autem epistola significaturi sumus, quid debeant observare, quae non ita bene poterat Galerii edicto inseri; denique propter ipsummet epistolae nomen, quod huic scripto tribuit Galerius, dicendum potius esse, et revera fuisse epistolam, rigide loquendo, quam edictum, sed ex qua tamen, pauculis demptis et mutatis, additoque praesidum programmate, conficiendum confectumque fuerit paulo post edictum proprie dictum. Vide, quaeso, quantopere eo faciant postrema verba Licinii litterarum ad Bithyniae praesidem datarum, quas habes infra, capite 48 et quibus vulgo Licinii de restituenda Ecclesia edictum nomen est. Verba sunt: « Ut autem hujus sanctionis benevolentiae nostrae forma ad omnium possit pervenire notitiam, prolata programmate tuo, haec scripta et ubique proponere, et ad omnium scientiam te perferre conveniet, ut hujus benevolentiae nostrae sanctio latere non possit. » Tum continuo post: « His litteris propositis; » proxime vero ante initium, « de restituenda Ecclesia hujusmodi litteras ad praesidem datas proponi jussit. » Confer similem locum Epistolae Maximini Augusti ad Sabinum, quam integram refert Eusebius, lib. IX, II. E. cap. 9: ἵνα δὲ αὕτη ἡμῶν ἡ κέλευσις εἰς γνῶσιν πάντων τῶν ἐπαρχοντων τῶν ἡμετέρων ἐλθη, διατάγματι ὑπὸ σοῦ προτεθέντι τὸ κεκελευσμένον ὀφείλεις δηλῶσαι. Hoc est, vertente Valesio: Porro ut hoc praeceptum Majestatis nostrae universis provincialibus nostris innotescat, edicto abs te proposito jussionem nostram publicari curabis.
 
 
-[0785D] {#pl.7.0785d}
+[785D] {#pl.7.785d}
 Quid debeant observare. Quinam? Christiani, an Judices? Credebam, Christianos intelligi, ob praecedentia ista: « Ut denuo sint Christiani, et conventicula sua componant, ita ut ne quid contra disciplinam agant. » Maluit Maucroixius de Judicibus accipere: Par une autre déclaration nous ferons savoir à nos officiers de justice la conduite qu' ils doivent tenir envers eux.
 
 ### CAPUT XXXV.
 
 
-[0786A] {#pl.7.0786a}
+[786A] {#pl.7.786a}
 CAPUT XXXV.
 Hoc edictum. Accipe de superiore illa Galerii Augusti epistola, postquam in edicti formam per Bithyniae praesidem, qui vulgo Nicomediae habitabat, fuit redacta.
 Proponitur Nicomediae. Id est, ejusdem praesidis programmate profertur in eo oppido.
@@ -3044,46 +3043,46 @@ Pridie kalendas Maias. Trigesimo die mensis Aprilis. Maucroixii Versio. Ultimo d
 Pridie kalendas Maias. Si quid video, legendum erit, pridie kalendas Februarias. [TOLLIUS].--Cum in titulo praefati edicti Galerius Maximianus dicatur tribunitiae potestatis XX, constat, illud emissum esse post kalendas Martias currentis anni (311), quibus tribunitiam potestatem XX auspicatus est idem Galerius. Post illum diem datum, ex Nummis etiam Graecis apud Goltzium, certum redditur. Ultimus enim, in quo annus Augustei ejus imperii notatur. exhibet hos characteres L. Z. id est, annus septimus. Nam cum, Lactantio teste, kalendis Maii anni 305, Augustus renuntiatus fuerit, kalendis Maii currentis Christi anni septimum imperii Augustei annum incoepit. Quare cum idem imperator jam deficiens edictum illud promulgarit, apparet, Lactantii sententiam Galerii Maximiani Nummis corroboratam esse, perperamque scripsisse Valesium in notis Eusebianis, aliosque viros doctos, edictum illud ante mensem Martium datum esse. [PAGIUS], in Critica Baron. ad annum Christi 311, num. 12 et 13, ubi et ex quo alio errore error ille importune profluxerit, erudite indicat. Vide locum. Operae pretium est.
 
 
-[0786C] {#pl.7.0786c}
+[786C] {#pl.7.786c}
 Prodiit tandem absoluto anno persecutionis 7 ineunte IX, edictum Galerii, quo persecutio penitus extincta, inter kalendas Martias, quibus XX, tribunitiam potestatem inchoaverat, et pridie kalendas Maias, quo Nicomediae dicit propositum fuisse Lactantius.[DODWELLUS] , Dissert. Cypr. XI, num. 82.
 Ipso, etc. Nempe Galerio Maximiano. Pagius. Quin et suo quoque modo interpretes, cum alter vice pronominis nomen ipsum Galerii, alter vero Maximiani adhibuerit.
 Ipso octies, et Maximino iterum Consulibus. Romae . . . anno 311, usque ad mensem Septembris, nulli consules fuerant publicati . . . At in Gallia, Hispania, caeterisque trans Alpes provinciis, quae ad Constantini imperium pertinebant, Maximianus Galerius solus consul eodem anno CCCXI nominabatur. Ita legitur in Fastis Idacii et in fragmento consulari a Bucherio edito, pag. 250, MAXIMIANO VIII, SOLO . . . In Graecia, Macedonia, Dacia, aliisque provinciis Illyrici, in Thracia atque Bithynia, quae partim Galerio Augusto, partim Licinio imperatori parebant, dicebantur consules Galerius Maximianus octies, et Maximinus iterum. Haec nuper didici ex aureo Libello Lactantii Firmiani de Mortibus Persecutorum, a viro doctissimo Stephano Baluzio ex insigni illustrissimi D. Colberti . . . bibliotheca evulgato; siquidem scribit c. 35, edictum pro Christianis a Maximiano Galerio paucis ante ejusdem mortem diebus propositum Nicomedie pridie kalendas Maias, ipso octies, et Maximino iterum consulibus. Norisius apud Pagium in Critica Baron. ad dictum Christi annum 311, num. 3, idque ex quarta Norisii dissertatione de Cenotaphiis Pisanis, cap. I, §. I.
 
 
-[0786D] {#pl.7.0786d}
+[786D] {#pl.7.786d}
 Sed, quod primum, Prosper in Chronico, Victorius in Canone paschali, Cassiodorus, auctor Chronici Alexandrini, aliique eo anno cum Maximiano octies Licinium collegam posuerunt, pergit in laudata Critica clarissimus Norisius, mox addens: Hic forte in Pannoniis, Rhaetia, ac Norico, ubi Licinius imperabat, idem semet collegam Maximino addiderat. Deinde autem, quod longe gravius, nec ab ullo hactenus observatum, Galerius eo ipso anno in praefatione epistolae, ex qua edictum, de quo igitur, confectum est, non modo diserte eumdem Licinium collegam sibi in consulatu adjunxit: sed adjunxit insuper Constantinum, quem et ante Licinium nominat, tacito prorsus secundo illo consulatu Maximini. Eusebii verba latine reddita sic habent: « Imperator Caesar Galerius Valerius Maximianus . . . Consul VIII . . . Et imperator Caesar Flavius Valerius Constantinus . . . . . Consul . . . Et imperator Caesar Valerius Licinianus . . . Consul, pater patriae, proconsul; provincialibus suis salutem. » Quomodo itaque noster, « ipso (Galerio Maximiano) octies, et Maximino iterum consulibus, » nec potius, secundum memoratam Galerii praefationem, « ipso (Galerio Maximiano) octies, et Constantino Licinioque consulibus? » Viderint docti. Nihil ipse nunc, quod mihi satisfaciat, reperio, aut ab illis afferri comperio. Nam quantum ad hasce clarissimi Pagii conjecturas, « Galerio Maximiano mense Martio anni 311 collegam adjunctum esse Licinium Augustum, qui consul appellatur in Edicto Galerii Maximiani: non multo post autem Maximinum Augustum II, ejusdem Galerii Maximiani collegam fuisse, sicut liquet ex verbis Lactantii, ipso octies, et Maximino iterum consulibus; » adeo ut tantum consulatus ille Licinii nequaquam ordinarius extiterit, sed suffectus, rogo primo, cur Galerius, si ita res fuit, Constantinum in dicta praefatione secundo loco consulem, nullo vero Maximianum similiter consulem nominaverit? Rogo deinde, quomodo Licinium Galerius sibi ordinario consuli mense Martio anni Christi 311, suffecerit, si, ex Norisio in praecedentibus, nulli consules Romae publicati sint anno Christi 311, usque ad mensem Septembrem, ante quem jam sat diu obierat Galerius? Non omnes ergo hujus loci difficultates per Pagium sublatae. Sed eas forte brevi feliciter enodatas videre licebit in ultimo clarissimi Norisii opere, quod ad amplissimum Cuperum ex Italia pervenisse audimus, et ex animo gaudemus.
 
 
-[0787C] {#pl.7.0787c}
+[787C] {#pl.7.787c}
 Ipso octies, et Maximino iterum Consulibus. Versio anglica, in Maximian' s sighth consulate, and Maximin' s third. Ad verbum, in octavo Maximiani consulatu, et tertio Maximini; cujus utinam emendationis vera enim est τοῦ iterum in τὸ tertium mutatio, rationem reddidisset alicubi vir doctissimus, qui ad illam, uti necessariam facileque tuendam, recurrendum putavit. Nos quippe, vel ob proxime sequentia, quibus incumbat fundamentis nescimus.
 Maximino iterum Cons. De cujus consulatu secundo, uti et de primo, nulla est in caeteris fastis mentio, ita ut hic sola nitamur Lactantii auctoritate. Noster enim Lydiatus Galerium octava vice consulem statuit sine collega. Edit. Oxon. et Cant. adjiciente ultima: Vide Valesii adnotationes in Euseb. lib. IX, cap. 11.
 Ex Lactantio, qui id temporis Nicomediae degebat, patet Maximinum iterum consulem fuisse anno 311. Norisius, ubi supra.
 
 
-[0787D] {#pl.7.0787d}
+[787D] {#pl.7.787d}
 Ex Graecis Dodwelli excerptis, pag. 102, Appendicis ad dissertationes cyprianicas, editiones minoris Oxon.: Anno 307. Consules legimus Severum Augustum et Maximianum Caesarem. Maximinum vult quem Caesarem appellat. Habemus itaque primum Maximini consulatum frustra alibi a clarissimo Baluzio quaesitum. Quamquam et in libro de praefectis urbi obscura etiam extent hujus consulatus vestigia. Anni enim 307, usque ad mensem aprilem, consules ibi consignatos ita legimus. Maximianus VII et Maximian. Secundus ille Maximianus non alius est a nostro Maximino. Nec enim recentiores modo, sed et illius saeculi coaeva monumenta haec nomina confundunt, cum Maximino Maximianum, et cum Constantino Constantium. Dodwellus in Append. ad Dissert. Cypr. num. 1.
 
 
-[0788A] {#pl.7.0788a}
+[788A] {#pl.7.788a}
 Tunc apertis carceribus, etc. Per singulas certe civitates, quod Ruffini locus a Baluzio, adductus testatur: sed mirum tamen, ni hic Nicomediae carceres specialiter intelligendi sunt, ob praecedentia ista: Hoc edictum proponitur Nicomediae.
 Cum caeteris confessoribus e custodia liberatus es. Quid hinc contra clarissimum Martyrologii Ecclesiae Germanicae editorem sequatur, jam supra ostendimus.
 Cum tibi carcer sex annis pro domicilio fuerit. Purpuram diximus deposuisse Diocletianum anno Domini 305 april. 1, si Idatium, maii 1, si Lactantium audiemus . . . Ab anno autem quo imperium deposuit Diocletianus, perstitit Nicomediae persecutio usque ad palinodiam Galerii, a kalendis maiis anni 305 usque ad pridie kalendas maii anni 311. Id colligimus e Lactantio, qui hoc tempore Donatum suum scribit, e carcere fuisse liberatum, cum carcer illi sex annis pro domicilio fuisset . . . Et toto (illo) sexennio Donatus, et tribus praesidibus sibi invicem succedentibus, Flaccino, Hierocle, et Priscilliano, novies tamen, nec saepius, tormentis cruciatibusque variis subjectus est. Quia nempe, ut non admodum frequentes redire poterant (sacrorum imperii Romani) ludorum vices, ita nec frequentes redibant vices suppliciorum publicorum.[DODWELLUS] , in Dissert. Cyprian. XI, n. 78, 80 et 89.
 
 
-[0788B] {#pl.7.0788b}
+[788B] {#pl.7.788b}
 Hoc facto. Id est, illa memorati Edicti promulgatione, seu, ad verbum, publicatione. Versio anglica.
 Conjuge sua et filio. Valeria Diocletiani filia, et Candidiano. Edit. Oxon. et Cant.-- Sa femme et ses enfants. [MAUCROIX]. Quasi nostri verba sint, conjuge sua et liberis suis; quod valde miror.--Uxor Galerii Maximiani, ait Pagius in loco, quem nos antea levissime tetigimus, erat Valeria Diocletiani filia, quae ob ferociam Licinii ad Maximinum confugit, a quo pessime habita . . . Nullum ex ea Galerius Maximianus filium suscepit; sterilis enim fuit, ut docet Lactantius, cap. 50. Haec itaque intelligenda de Candidiano, quem ibidem Lactantius dicit ex concubina natum, a Valeria adoptatum, ac desponsum filiae septenni Maximini Augusti. Hunc, ut tradit Lactantius, cap. 20, Caesarem facere destinabat pater post celebrata Vicennalia. Sed occisus est a Licinio anno 313, aetatis suae XVI.[PAGIUS] , in Critica Baron. ad annum Christi 311, n. 12.
 
 
-[0788C] {#pl.7.0788c}
+[788C] {#pl.7.788c}
 Horrenda tabe consumptus est. Facit huc notabilis locus Anonymi Valesiani, quem Pagius in Critica sua Baron. ad annum Christi 311, num. 12, produxit in hunc modum: Porro Galerium Maximianum Serdicae aegrotasse ac interiisse discimus ex anonymo Valesiano, qui postquam de Licinio Caesare creato locutus est, inquit: « Deinde illo in Pannonia relicto, ipse ad Serdicam regressus morbo ingenti occupatus sic distabuit, ut aperto et putrescente viscere moreretur. »
 
 
-[0788D] {#pl.7.0788d}
+[788D] {#pl.7.788d}
 Idque cognitum Nicomediae ( . . . ) mensis ejusdem. De supplenda manuscripti codicis lacuna, quam nunc demum Baluzius quo vides pacto repraesentandam curavit, viri docti plane hactenus, quod non mirum, securi, tantummodo cogitaverant, qua ratione aliquid huic loco, quem mutilum esse sentiebant, insererent: unde orta suspicio, de qua Cuperus et Columbus in suis notis, legendum esse scilicet: Idque cognitum Nicomediae medio mensis ejusdem; quod et nobis olim postrema pars nominis Nicomediae fieri posse suggesserat, absorpto nempe, inquiebamus, τὸ medio librarii oscitantia a praecedente voce Nicomediae. Nunc autem, cum hujus loci defectus non librario, sed tempori rerum edaci sit tribuendus, possent certe aeque bene duae voces sub finem, vel in fine, aut unica vox idibus, aliaeve hujus generis deesse, atque medio. Videant qui ms. codicem consulere queunt, quid potius memoratae lacunae spatium vel litterarum ductus, si qui remanent, patiantur. Habet sane versio anglica; before the end of may: quod ad verbum est, ante finem maii.
 
 
-[0789A] {#pl.7.0789a}
+[789A] {#pl.7.789a}
 Mensis ejusdem. Id est, maii kalendis. Edit. Oxon. et Cant.
 Mensis ejusdem. Scilicet, maii. [PAGIUS].
 Kalendis Martiis impendentibus. Anni nempe Christi sequentis (312) quo kalendis Martiis die imperii ejus Caesarei natali ea solemnia, propter perpetem morbum dilata, edere decreverat. [PAGIUS].
@@ -3094,173 +3093,173 @@ Quo nuntio. Mortis nempe Galerii Maximiani. [PAGIUS].
 Dispositis ab Oriente cursibus pervolavit. Tamquam diceret, summa celeritate equis, quos statim post id nuntii acceptum imperaverat, ut certis locis sibi fuisque praesto essent, usus est; sicque maximum itineris spatium ab Oriente, ubi mortem Galerii didicerat, usque ad provincias quas occupare aggrediebatur, veluti perpete volatu confecit. Vis simile exemplum, nec dissimilem locutionem? At ille incredibili celeritate usus pervenit ad patrem jam deficientem, inquiebat noster, capite 24, de Constantino, cum paucis ante versibus de eodem dixisset: « Sublatisque per mansiones multas omnibus equis publicis, evolavit. »
 
 
-[0789B] {#pl.7.0789b}
+[789B] {#pl.7.789b}
 Il prit la poste, et se rendit en diligence dans l' Orient. [MAUCROIX]. Cui ergo pro vulgata lectione, dispositis ab Oriente cursibus pervolavit, legendum potius visum est, dispositis cursibus pervolavit in Orientem. Sed vide tu, quaeso, quantum haec capitis 19, repugnent: Daia vero (qui et Maximinus) « sublatus nuper a pecoribus et silvis . . . accepit Orientem calcandum. » Nam ab Oriente igitur debuit evolare. Quod et finis capitis 38 postulat.
 Ut provincias occuparet, ac Licinio morante, omnia sibi usque ad fretum Chalcedon. vindicaret. A dessein de profiter de l' absence de Licinius, et de s' emparer de toute l' Asie jusques à la mer de Chalcédoine. [MAUCROIX]. Quasi noster scripserit, ut absente Licinio, Asiam totam sibi usque ad fretum, etc. At primo, quid manifestius, quam ita non duos, sed unicum Maximino sui cursus finem tribui? invadendi scilicet, absente Licinio, totam Asiam usque ad fretum Chalcedonium; quando contra, secundum nostrum, Maximinus animo suo non unicum finem, sed vere duos in illo praecipiti itinere proposuerat: unum nempe, certas sibi provincias quidquid Licinius faceret, hoc est, si vel maxime festinaret, vindicandi; alterum autem non eas solas, sed cuncta ad fretum usque Chalcedonium, si forte Licinio tantisper morari contingeret, occupandi: Ut provincias occuparet, ac, Licinio morante, omnia sibi usque ad fretum Chalcedonium vindicaret. Hic primus ergo Maucroixianae tralationis defectus. Secundus et tertius sint, liberius indubie τὸ provincias per universam Asiam, morante vero per absente verti.
 
 
-[0789D] {#pl.7.0789d}
+[789D] {#pl.7.789d}
 Ut provincias occuparet, etc. To take into bis possession all those Provinces: and as Licinius lingered, he possessed him self of al to the straits of Thrace. Versio anglica. Quasi jam nostri verba sint: « ut (omnes illas) provincias occuparet, ac, Licinio morante, omnia sibi usque ad fretum Thraciae vindicavit. » --Malebam τὸ vindicaret, quod aperte vir Reverendiss. in vindicavit mutandum esse arbitratus est, retinere; et loco duarum vocum, quas idem ante provincias supplevit, et nos incinulis includi curavimus, suspicabamurτὸ propinquas potius, vel proximas librarii culpa deesse.
 Fretum Chalcedonium. Quod cum ab una parte inter Thraciam, ab altera vero inter Bithyniae oppidum Chalcedonem jaceret, inde modo pro freto Chalcedonio, freta Thraciae in Anglica tralatione habebamus.
 Ad praesens. Tempus scilicet: quomodo saepe Graeciἐπὶ τοῦ παρόντος, et ἐν τῶ παρὸντι omissis substantivisχρόνου et χρόνω dicunt, pro in praesenti tempore.
 
 
-[0790A] {#pl.7.0790a}
+[790A] {#pl.7.790a}
 Sustollit censum. Quem Maximianus Galerius instituerat, de quo c. 31. Vide Justinum, libro I, de Magis eodem modo populum Persarum sibi conciliantibus.[TOLLIUS] .-- Sustollit. Editio Aboensis, sustulit. --Nollem factum, cum sustollendi verbo Plautus, Lucretius, Catullus, usi sint. Postremus, ex gr. de Nuptiis Pelei et Thetidos: Candidaque intorti sustollant vela rudentes.
 Neque adeo valide pugnabit supra Columbus pro emendatione sua.
 Discordia inter. Lege, Discordia inde inter, etc.[TOLLIUS] . Item ambo interpretes ut quidem verterunt.-- Les deux empereurs en vinrent presque à une rupture. [MAUCROIX] .-- Bythis means the two Emperours were nous in il terms. Tralatio anglica.
 Sed conditionibus certis pax, etc. Cum . . . Maximinus in epistola scripta ad Sabinum post mortem Galerii Maximiani doceat, se anno praeterito Nicodemiae fuisse, ut videre est apud Eusebium, liquet Maximinum mortuo Galerio Asiam ac Bithyniam occupasse, quas Galerius una cum Illyria et Thracia sibi retinuerat. Et quidem Bithyniam cessisse in jus et ditionem Maximini colligit Baluzius in notis ad citatum Lactantii locum, ex martyrio sancti Luciani Antiocheni, quod enarrat Eusebius, libro IX, capite 6. [PAGIUS].
 
 
-[0790B] {#pl.7.0790b}
+[790B] {#pl.7.790b}
 In ipso freto. Hoc est, in ipso freto Bosphori. Maucroixii versio. --Id est, in ipso mari. Tralatio anglica. --Simplicius forte sit subaudire ex praecendentibus Chalcedonio.
 Redit ille. Scilicet Maximinus. [PAGIUS].--Consentiunt interpretes, apud quos pronominis loco ipsummet Maximini nomen reperias. Notandum tantum, cum noster non praeterito tempore rediit, sed praesenti redit utatur, neutiquam nunc de consummato Maximini in Orientem reditu sermonem esse, sed simpliciter de suscepto et inchoato: quod mox confirmabitur.
 
 
-[0790C] {#pl.7.0790c}
+[790C] {#pl.7.790c}
 Securus. Hoc est, sese jam securum esse confidens: tecokning that he was now secure. Versio anglica.
 Et fit qualis in Syria et in Aegypto fuit. Id est, et in provinciis, quas recenter imperio suo adjecerat, talis factus est, dum per illas in Orientem revertebatur, qualis ante fuerat in Syria et in Aegypto. Nec dissimili sensu Maucroixius: Et sa conduite fut pareille à celle qu' il avait tenue en Syrie et en Egypte. Dissimili vero tralatio anglica, and so he governed Syria and Egypti just as he had done formerly. Ad verbum, atque eodem prorsus pacto Syriam et Aegyptum moderari perrexerit, quo prius inceperat.
 In primis indulgentiam Christianis communi tutelo datam, etc. Idem, inquit Baluzius, quod communi consensu. Vocem alibi sibi non occurrisse testatur. Quidni itaque pro corrupta habeatur, et in ipsius vicem facili mutatione succedat tutela? siquidem communis tutela aliud temere hic loci non significaverit, quam edicti nuper editi munimentum quoddam, quo freti securiores dehinc Christiano cultui vacare possent. Vir reverendiss. legit titulo. Ed. Oxon. et Cant.
 
 
-[0790D] {#pl.7.0790d}
+[790D] {#pl.7.790d}
 Tutelo. Editio Aboensis, titulo. --Leg. titulo. [VOSSIUS].-- Tutelo, pro titulo. [ALLIX].-- And tho the Christians were now received under the protection of the government, yet, he broke all this. Tralatio anglica. Ad verbum fere: Indulgentiam: qua Christiani in communem magistratuum tutelam traditi fuerant, violavit.--Puto ego veterem lectionem fuisse: In primis indulgentiam Christianis cum muri tutela datam tollit; quod sic explico. Galerius, ut ex prima illius epistola, seu, quod idem est, ut ex hujus libelli capite 34 apparet, promptissimam hanc in Christianorum negotio indulgentiam jam pene moriens porrexerat, ut denuo Christiani essent, et conventicula sua componerent. Atque istam in primis indulgentiam Maximinus, dum a freto Chalcedonio rediens Orientem repeteret, in itinere sustulit. Sed jam alia epistola idem Galerius, ut ex eodem capite certum est, judicibus significaturus erat quid amplius observandum foret circa Christianorum negotia. Neque porro postulabant simpliciter ejusmodi rerum occasio et necessitas, ut per eam epistolam in quibus potius locis Christiani aperte in posterum habitare, suaque etiam templa palam condere haberent, judicibus significaretur: sed fieri nequibat, quin ea loca vel intra urbium muros assignarentur, vel extra. Nunc autem vix quidquam probabilius, quam Galerium posteriore epistola judicibus significasse, placitum sibi fuisse, ut quemadmodum antea Christiani . . . . complures ecclesias suas imperatorum permissu in civitatibus aedificaverant et alioqui tutius semper habitaverant homines in urbibus propter murorum inter caetera tutelam, quam ruri, paterentur Christianos intra cujusque oppidi moenia majoris securitatis ergo morari, sibique ibidem conventicula restituere.
 
 
-[0791A] {#pl.7.0791a}
+[791A] {#pl.7.791a}
 Et vero Christianos ecclesias prius intra urbium septa habuisse, vel unum Nicomediae templum, cujus noster capite 12 meminit, validissimo argumento est: uti quod jam proxime sequetur, subornatis legationibus civitatum, quae peterent ne intra civitates suas Christianis conventicula extruere liceret, apertissime rursus indicat, his ergo licitum prius fuisse per Galerii epistolas ad judices scriptas templa intra Gentilium civitates condere; datamque proinde Christianis a Galerio, non meram de qua superius diximus indulgentiam, sed et muri tutelam pro suis simul domiciliis et conventiculis: unde postea Maximinus indulgentiam Christianis cum muri tutela datam sustulerit. Haec mea saltem de hoc loco sententia, partim propter quas nunc attuli rationes, partim deinde, quia dum ex doctis alii τὸ communi tutelo de communi imperatorum consensu accipiunt, alii autem communi titulo emendant, id est, ut exponunt, prescriptis nominibus Galerii, Constantini, Licinii, Maximini, et Maxentii, neutri utique communem, quem oporteret, imperatorum consensum praestare possunt: quatenus nimirum vel de vere communi illorum quinque consensu quaestio est, vel de communi tantum eorumdem ex parte. At si de vere communi, extant quidem apud Eusebium tria priora nomina in Galerii praefatione, cujus toties meminimus, sed non itidem duo ultima, ut sic nequeat prorsus de universali dictorum quinque imperatorum consensione constare. Sin vero de communi trium duorumve duntaxat ex illis, meminit quidem etiam ejusmodi consensionis laudato loco Eusebius, at neutiquam noster, qui in antecedentibus non modo non Maximini, verum ne vel unius imperatoris mentionem fecerit, qui memorate indulgentiae consenserit, sed solius Galerii qui eam miserit; ut haud ferme quidquam locutione ista durius queat concipi. « In primis indulgentiam Christianis communi sive tutelo, sive titulo, datam tollit Maximinus, » si quis tandem communis consensus, cujus ipse neque secundum Eusebium, neque secundum nostrum, ulla pars fuerit, intelligendus est. Accedunt, quod superest, ad muri tutelam de qua loquimur, quatuor tutelarum, tutandi fundi ergo, genera, de quibus Varro. lib I de re rustica. « Nunc de septis, quae tutandi fundi causa, aut partis fiant, dicam. Earum tutelarum genera quatuor. Unum naturale, alterum agreste, tertium militare, quartum fabrile.
 
 
-[0791D] {#pl.7.0791d}
+[791D] {#pl.7.791d}
 Subornatis legationibus, etc. Αὐτὸς αὐτῶ καθ ἡμῶν πρεσβεύεται, inquit Ensebius lib. IX, cap. 11, ubi vide Annot. Vales. Editio Cantabrig.
 Prodiit . . . absoluto anno persecutionis 8, ineute IX, edictum Galerii, quo persecutio penitus extincta est, inter kal. Martias (anni 311,) et pridie kal. Maias (ejusdem anni) . . . Duravit haec pax ne sex quidem integris mensibus. Inde ad novas artes praetextusque quaerendos restaurendae persecutionis se convertit Maximinus. Imprimis arcuit Christianos a coemeteriis. Tum subornavit civitatum ad se legationes, magni quasi beneficii loco id a se petentium, ut Christiani pellerentur, imprimis Antiochiae, in qua urbis curator Theotecnus egregius impostor novum Jovis Philii simulacrum magicis artibus consecratum erexit, ejusdemque commentus est oraculum, quo juberetur, Christianos urbe omnique urbis territorio esse exterminandos . . . Legationes hae eodem quo decessit Galerius anno, sed exeunte, Nicomediae accepit, postquam Galerii ditionem ad fretum usque Chalcedonium occupasset, et pacem amicitiamque cum Lucinio certis conditionibus composuisset. Hoc ex ipsius Maximini edicto constat in favorem Christianorum sequenti anno 312 finiente edito. Sed et indulgentiam Christianis a Galerio concessam hoc etiam anno revocatam necesse est, si non integris sex mensibus ea pax duraverit. [DODWELLUS], diss. Cyp. XI, num. 82.
 
 
-[0792A] {#pl.7.0792a}
+[792A] {#pl.7.792a}
 Maximinus in litteris, quas anno sequenti 312 ad Sabinum praetorii sui praefectum scripsisse dicemus, quasque Eusebius lib. IX, cap. 9, refert . . . . . « cum anno » ait, « praeterito, (anno scil. 311) Nicomediam feliciter essem ingressus, cives ejus urbis me illic degentem adierunt cum deorum simulacris, obnixe orantes, ne hujusmodi hominum genus in sua civitate habitare omnino sinerentur, » et alia, quibus mire illustrantur quae supra ex Lactantio retulimus; gesta enim hoc et sequenti anno in causa Christianorum multis huc usque tenebris circumfusa. [PAGIUS].
 
 
-[0792B] {#pl.7.0792b}
+[792B] {#pl.7.792b}
 Apud quem igitur eo pacto insigne vides exemplum subornatarum istiusmodi legationum.
 Novo more Sacerdotes maximos per singulas civitates singulos, etc. Quasi ergo aliis verbis scripserit, novo more unum in unaquaque civitate Sacerdotem maximum fecit. Hincque mihi facti novitas: cum prius scilicet Gentiles quidem nonnunquam habuissentἀχιερέας et Sacerdotes provinciis vel urbibus impositos, at non singulos per singulas civitates.
 Qui et sacrificia per omnes deos suos quotidie facerent. Mihi nemo persuaserit sic Lactantium scripsisse. Excidit vox dies, quae deos praecessit, propter litterarum affinitatem, ut saepe. Illa omissa, cum nihil esset quod pertineret ad omnes, diis suis refinxerunt in deos suos. Scripsit Lactantius: qui et sacrificia per omnes dies diis suis quotidie facerent, ut in capite sequenti, per singulos dies sacrificaretur. Per omnes dies quotidie est pleonasmus, ut nunc jam saepe apud Plautum, post deinde apud eumdem, rursum repetere apud Suet. Caes. 2. vetus vetustum vinum in Curculione. Sin cui haec displicent, posset legi, qui et sacrificia per omnes aedes diis suis quotidie facerent. [GRAEVIUS].
 
 
-[0792C] {#pl.7.0792c}
+[792C] {#pl.7.792c}
 Per omnes deos suos. Hoc est, per omnia suorum deorum templa, seu in omnibus templis, inquiebat supra Tollius, et nos cum ipso quod necdum plane respuere possumus, sive propter geminam illam nostri locutionem, capite 17, per omnes deos pro vita ejus rogaretur, sive propter hanc Livineii ad panegyricos veteres observationem, in quam postea incidimus, et qua, quae laudato loco notavimus, videntur non mediocriter firmari. Cicero IV, ad Attic. Ep. 1. et pro P. Sextio, nonas Sextiles salutis natalem appellavit, quod eo die in Quirinali aedes ei consecrata; et eleganter Martialis, Maiae Mercurium creastis idus, ob templum ei tum dedicatum, ut Livius 2. et Festus scripserunt; sive denique quod nondum satis assueti simus huic pleonasmo, per omnes dies sacrificia quotidie facerent. Posteriorem certe Clar. collegae conjecturam, cujus et ille optionem dai, praeferendam credimus. Sed, quod non omittendum, vulgatam quoque lectionem, licet alio atque nos modo, explicat ampl. Cuperus.
 
 
-[0792D] {#pl.7.0792d}
+[792D] {#pl.7.792d}
 Ministerio. Praetulerim, magisterio. [GALE]. Ministerio, the assistance. Versio anglica; id est, ope, auxilio.
 Darent operam ( ut ) Christiani neque fabricarent. Templa scilicet, uti quidem Maucroixius interpretatus est: devaient empêcher les Chrétiens de bâtir des temples. --Emendo, darent operam Christiani ne quid fabricarent. [GALE].--Erunt sine dubio quibus hic ordo magis placeret: darent operam ne quid Christiani fabricarent.
 
 
-[0793A] {#pl.7.0793a}
+[793A] {#pl.7.793a}
 Colerent. Praefero coirent. [GALE].
 Suo jure. Par son autorité. Maucroixius; quasi dicas, pro sua auctoritate.
 Parumque hoc fuit, nisi etiam provinciis ex altiore dignitatis gradu singulos quasi pontifices superponeret, et eos utrosque, etc. Locus, non difficilis tantum, sed valde, si quid video, mendosus, et caeteroqui contraria prorsus ratione acceptus ab interpretibus: censente nimirum Maucroixio propter ultimam sine dubio vocem utrosque, Maximinum singulis provinciis non singulos, sed duos simul praeposuisse pontifices: « Non content de cette ordonnance, il établit encore en chaque province deux pontifes pour avoir l' oeil sur les autres; » cum contra ex reverendiss. Burneti versione non duo, sed unicus duntaxat pontifex unicuique provinciae fuerit Maximini jussu praefectus. Verba sunt: « And not contented with this subordination that he had setled among the priests, he ordered one in every province to be over all the priests of the province. » Quorum sensus est: Neque ita contentus unum sacerdotem maximum caeteris in unaquaque civitate sacerdotibus subjecisse, unum praeterea in unaquaque provincia ordinavit, qui cunctis provinciae sacerdotibus superior foret. Nos primo, propter disertas voces, et eos utrosque, non possumus, quin cum Maucroixio credamus, de duobus quibusdam hic loci agi, qui ex Maximini mente singulis provinciis ad procuranda religionis negotia praepositi sint. Deinde vero, nec possumus quoque propter τὸ quasi in his verbis, singulos quasi Pontifices, quin jam vicissim contra Maucroixium duos ejus proprie dictos Pontifices rejiciendos esse ponamus. Porro autem, cum noster in antecedentibus narraverit, Maximinum novo more in unum aliquem ex urbium primoribus dignitatem Sacerdotis maximi per singulas civitates contulisse, non magis ambigimus, quin idem Maximinus geminos hujusmodi dignitatis homines, sed qui interim singuli quasi Pontifices maximi forent, singulis provinciis imposuerit. Ac denique, quod quis ingerat, verum ubinam binarii numeri vox duo comparet? respondeo, non latitare solum in vocabulo utrosque: sed plusquam verisimile esse, illam olim in hunc modum post ablativum gradu extitisse. « Parumque hoc fuit, nisi etiam provinciis ex altiore dignitatis gradu duos, singulos quasi pontifices, superponeret; » et eos utrosque, cum sequentibus. Inde ergo tandem ea vox malis avibus, prae nimia librarii ignorantia vel festinatione, simulque istorum dus et duos affinitate, exciderit: aut potior aliqua suppeditetur conciliatio, quam amplecti queamus.
 
 
-[0793C] {#pl.7.0793c}
+[793C] {#pl.7.793c}
 Candidis chlamydibus. Paludamento sive albae tunicae specie auro interdum limbatae, qua utebantur soli imperatorum ministri, quas utique palatinorum vestes cum summis pontificibus communicavit Maximinus, Edit. Oxon. et Cant.--Non alio sensu versio anglica: « He ordered them to wear theat sort of white habits edged about with gold, which might only be worn by the Chiefs Officers of the Court. »
 
 
-[0793D] {#pl.7.0793d}
+[793D] {#pl.7.793d}
 Chlamydibus, Manteaux. Maucroix; id est, palliis.
 Facere autem parabat quae in Orientis partibus, etc. Hoc est, secundum tralationem anglicam: Facere autem parabat contra Christianos in aliis provinciis, quae jam in Oriente fecerat: interpretante vero Maucroixio, quae in Oriente fecerat, illa quoque facere parabat in Occidente.
 Cum clementiam specie tenus profiteretur. In eo . . . ponebant hanc clementiae laudem persecutores, de quibus agimus, Diocletianei, si cum vitae pepercissent, oculos tamen dextros eruissent, et sinistros poplites debilitassent candenti ferro. Ex quo itaque coeperunt hae mutilationes, cum vitae servandae causa fuissent excogitatae, exinde rariora fuisse martyria verisimile est. [DODWELLUS], diss. Cyp. XI, num. 81.
 Occidi servos Dei vetuit, etc. In Oriente scilicet. Nam, quantum ad alias regiones, facere tantum parabat Maximinus, quae in Orientis partibus fecerat, ut noster modo loquebatur: unde et rursus de eodem, in initio capitis 37. Hoc ille moliens, Constantini litteris deterretur. Sed, ne rem dissimulem, non video tamen quomodo scribi olim belle hoc loco potuerit, uti nunc dierum habemus: suspicorque adeo veterem scripturam fuisse, occidi ibi servos Dei vetuit, quaeque postea, intellectis nimirum per τὸ ibi Orientis partibus.
 
 
-[0794A] {#pl.7.0794a}
+[794A] {#pl.7.794a}
 Debilitari jussit. Id est hoc loco, mutilari, prout quatuor, quae sequuntur, exempla singula ostendunt. Neque enim omnis debilitatio, mutilatio est, sed interdum, monente merito Casaubono, debiles latinissime sunt, quibus membra facta sunt ἄχρηςα, seu qui vitio aliquo impediuntur, quominus omnibus membris corporis sui uti possint: quemadmodum illi, v. gr. confessores, quibus candenti ferro debilitatos fuisse sinistros poplites aiebat modo Dowellus. Verum hic, sicut dixi, de veris mutilationibus sermo est. Firmatque alibi idem Dodwellus sequentibus verbis: Ita rediit ad supra dictas corporum mutilationes, quae licet confessores multos fecerunt, nullos tamen martyres.-- Il les faisait estropier. [MAUCROIX].
 
 
-[0794B] {#pl.7.0794b}
+[794B] {#pl.7.794b}
 Itaque confessoribus effodiebantur oculi, etc. Verum quidem est, post edictum a Galerio Maximiano in gratiam Christianorum emissum Maximinum, ubi illud accepit, mandasse judicibus, ut a christianorum oppugnatione abstinerent, constitutione tamen Galerii suppressa, et nuda tantum voce per Sabinum praefectum praetorii sui provinciarum praesidibus jussis, ut persecutionem adversus eosdem inhiberent, uti narrat Eusebius lib. IX, cap. 1, ubi et epistolam ab eodem Sabino singularum provinciarum praesidibus scriptam recitat. Sed, ut habet idem Eusebius cap. 2. ne sex quidem integris mensibus passus est eum statum permanere, et ad subruendam pacem Maximinus nihil non molitus est. Quam itaque Lactantius narrat, circa mensem Novembrem (is enim mensis sextus est a morte Galerii), ideoque circa Maximini Quinquennalia, quae in eum mensem incidebant, persecutio adversus Christianos instaurata. [PAGIUS].
 
 ### CAPUT XXXVII.
 
 
-[0794C] {#pl.7.0794c}
+[794C] {#pl.7.794c}
 CAPUT XXXVII.
 Haec ille moliens, Constantini litteris deterretur. Jam pulcherrimam sibi invidiae declinandae nactus videbatur occasionem (Maximinus), ut quasi urbium legationibus (et θεσπίσμασι) coactus edictum pacis revocaret. Recripsit enim ad illa civitatum decreta, pellendos esse Christianos . . . Jamque persecutioni matura erant omnia, ni Constantinus illum deterruisset . . . Cum enim post mensem Maium emissa illa probaverimus persecutionis edicta anno 312 movente jam adversus Maxentium Constantino, eo tamen ipso tempore, simul ac rescivit, litteris illum deterruit Constantinus, quibus ad dissimulationem eum adactum scribit. Lactantius sect. 37. Merito quidem ille. Erat enim primus Augustorum Constantinus, cui, pro illorum temporum administratione, parere oportebat reliquos Imperatores omnes, tam Caesares, quam etiam Augustos. [DODWELLUS], Diss. Cypr. XI. num. 83 et 85.
 
 
-[0794D] {#pl.7.0794d}
+[794D] {#pl.7.794d}
 Haec ille moliens, etc. Les lettres de Constantin réprimèrent ces violences. [MAUCROIX]. Ad verbum, Constantini litterae violenta ista facta represserunt. Quas jam, quo tempore Maximinus Constantini litteris deterritus est, eadem Maximini jussu in recentibus provinciis fierent, quae prius ejusdem imperio in Oriente facta erant; proindique quasi jam Nicomediae, verbi gratia, crudeli Praesidis aliorumque ministrorum opera oculos confessoribus effoderet, manus amputaret, pedes detruncaret, nares vel auriculas desecaret; quod certe non est, vel ob ista nostri: Haec ille moliens, id est, ut paulo ante praecessit, facere parans, Constantini litteris deterretur. Dissimulavit ergo.
 Constantini litteris. Periere memoratae litterae: sed duplicem constitutionem a Constantino et Licinio datam, alteram hoc anno 312, alteram sequenti, priorumque currenti anno ad Maximinum transmissam, in dubium revocari non potest, licet Baronius, aliique viri doctissimi unius tantum edicti meminerint. Nam, victo Maxentio, cujus clades et interitus ad hunc annum 312, pertinent: Imperator Constantinus, et collega ejus Licinius uno consensu legem pro Christianis absulutissimam et copiosissimam promulgarunt, partaeque de tyranno victoriae nuntium, ipsamque adeo legem ad Maximinum, qui in Orientis partibus etiam tum imperabat, segue ipsis amicum esse simulabat, transmisere, inquit Eusebius, lib. IX, cap. 9 . . . Et praeterea in posteriori Constantini et Licinii Constitutione ab Eusebio, lib. X, cap. 5, relata, non semel prioris hoc anno 312, datae mentio (est), ut docte explicat Valesius in notis ad illud edictum, ubi et quod discrimen inter utrumque esset, ostendit. Secundum edictum Mediolani . . . prius loco incerto datum; videtur tamen Romae, ubi reliquo hoc anno Constantinus egit, promulgatum. De laudatis litteris locutum existimo Lactantium, lib. de Mortibus Persecutorum, cap. 37, in quo, postquam persecutionem a Maximino contra Christianos excitatam narravit, ait: Haec ille moliens, Constantini litteris deterretur. [PAGIUS] in Critica Baron. ad annum Christi 312, num. 8. et praeced.
 
 
-[0795B] {#pl.7.0795b}
+[795B] {#pl.7.795b}
 Deterretur. Quo usque nempe modo diximus, non per omnia; quia etsi Maximinus in provinciis extra Orientem sitis absterritus quidem fuerit ab effodiendis, verbi gratia, sicut decreverat, confessorum oculis, testatur tamen Eusebius libro IX Historiae Ecclesiasticae, cap. 9, Maximinum post litteras ad Sabinum praefectum praetorii sui a se scriptas, non permisisse Christianis conventus agere, aut Ecclesias extruere, licet Constantinus et Licinius litteris ad ipsum datis id se Christianis concedere significassent. Quae postrema verba ejusdem Pagii sunt, laudato loco, num. 8.
 Et tamen si quis inciderat. In eum nempe, vel ministros; ut capite 16. Nam cum incidisses in Flaccinum Praefectum . . . deinde in Hieroclem . . . etc. Maucroixio posterius ministrorum supplementum placebat: Mais lorsqu' un Chrétien tombait entre les mains des ministres de sa cruauté.
 
 
-[0795C] {#pl.7.0795c}
+[795C] {#pl.7.795c}
 Mari occulte mergebatur. Non itaque audebat palam, quod fecerat antea, Christianos laniare: sed nec illos studiose quaerere. Nam si quis inciderat, inquit Lactantius, ut paucissimos fuisse necesse sit, qui in eum inciderent. [DODWELLUS], Diss. Cypr. XI, num. 87.
 Mari occulte mergebatur. Simili locutione, cap. 50: Ibi saepe illa castas foeminas mergi jusserat. Imo, totidem fere syllabis capite 15, Mari mergebantur.
 Occulte. Secretly and in the night. Versio anglica, Hoc est, secreto noctuque.
 Et hoc primus invenerat, ut animalia omnia, etc. Intelligit haec Baluzius de privato ciborum palatinorum usu. Siquidem edictum generale de vescendis εἰδωλοθύτοις jam antea constitutum fuerit sub Decio et Galerio Maximiano. Edit. Oxon. et Cant.
 
 
-[0795D] {#pl.7.0795d}
+[795D] {#pl.7.795d}
 Et hoc primus invenerat. Sicut in jure dicundo, supra, cap. 15. a Diocletiano et Maximiano excogitatum fuerat, ut litigatores prius sacrificarent, atque ita causas dicerent. Eapropter mox ait: In caeteris quoque magistris suis similis, ut illic legendum cum per illustri Cupero. [TOLLIUS].
 Ut animalia omnia, quibus vescebantur, non a coquis, sed a sacerdotibus ad aras immolarentur. Affine est, nec enim omnino simile esse volumus id, quod apud Samuelem legimus, Saulum, cum aliquando Israelitae Philisthaeos fudissent, et populus ad praedam conversus accepisset oves, et boves, et vitulos, quibus cum sanguine humi prius occisis vesceretur, confestim jussisse, quo populus haud amplius contra Jehovam sanguinem comedendo peccaret, ut ad se magnus lapis volveretur; tum continuo, ut quicunque deinceps ejusmodi pecudes jugulare haberent, illas ad se adducerent, mactandas nimirum ad eum lapidem; adduxisse porro usque ad noctem universum populum boves suos in manu sua, qui ibi loci jugulati sint: extructam vero fuisse per Saulum aram Domino in ea occasione, imo primam omnium, quas fecerit. Quid enim, cum haec ita sint, verisimilius, quam Saulum ideo dici aram tum temporis extruxisse, quod magnum illum lapidem, quem ad se volvi curaverat, erexerit illico in altaris modum, ut ad ejus latera Israelitae pecudes suas mactarent, sicque animalia, quibus vesci avebant, fuisse ad aram immolata?
 
 
-[0796A] {#pl.7.0796a}
+[796A] {#pl.7.796a}
 Nihilque prorsus mensae apponeretur, nisi aut delibatum, aut sacrificatum, aut perfusum mero. Delibatum est ejus, quod coenae erat paratum, sed cujus particulam quamdam decerptam diis obtulerant. Solebant autem cibos etiam libare. Sil. Ital. lib. VII. Distinxit dulces epulas, nulloque cruore Polluta castus mensa Cerealia dona Attulit, ac primum Vestae detersit honorem Undique, et in mediam jecit libamina flammam; quod Dionysius Halyc. IV, Antiq. Rom. dicit, τὰς ἀπὸ τῶν δείπνων ἀπαρχὰς ἁγίζειν, « coenarum primitias libare. Sacrificatum » est, quod ex victima diis oblata praecisum erat in epulas, ut solebant partem victimarum, prosecare et adolere, partem sacerdotum et sacrificantium epulis reservare. Mero perfusum, scilicet quo solebant supplicare, ut hi cibi quasi sacrarentur. Quis enim ignorat, thure et vino solitos Veteres supplicare, etiam inter epulas? Horat. IV, Carm. 5. de Augusto: Alteris Te mensis adhibet Deum. Te multa prece, te prosequitur mero Defuso pateris, et laribus tuum Miscet numen. [GRAEVIUS].
 
 
-[0796B] {#pl.7.0796b}
+[796B] {#pl.7.796b}
 Aut perfusum mero. Quod frontibus invergebatur hostiarum. Vide Servium ad Virgilium. Libatio vero in focum, vel terram fieri solita, de qua eruditissimus Baluzius, alius ab hoc ritus est. [TOLLIUS].
 
 
-[0796C] {#pl.7.0796c}
+[796C] {#pl.7.796c}
 Ut quisquis ad coenam vocatus esset, etc. Ita et Julianus apud Sarisberiensem, lib. VII. cap. 21. Idem.
 Inde. Deest hoc vocabulum in editione Aboensi; et facile quidem abesse posset ab omnibus. Sed cur tamen rejiceremus, cum in manuscripto codice legatur, nec sit plane superfluum?
 Magistri sui similis. Galerii nempe, ut Maucroixii Versio praeivit: Il s' efforçait de ressembler à son maître Galérius. Id est, conabatur similis esse magistro suo Galerio.
 Horrea privatorum claudebantur, apothecae obsignabantur. Locus notandus. Nam horrea itaque et apothecae a se invicem, si proprie loqui oporteat, differebant, perperamque adeo confudit Isidorus, lib. XV. cap. V, his verbis: « Apothecae, vel horrea, a Graeco, verbum ex verbo, repositoria, vel reconditoria dici possunt, eo quod in iis homines elaboratas fruges reponunt. Unde et ἐνθήκη, graeco sermone, repositam rei copiosam substantiam appellamus. »
 
 
-[0796D] {#pl.7.0796d}
+[796D] {#pl.7.796d}
 Apothecae. Boutiques. [MAUCROIX]. Id est, officinae, vel tabernae.--Sed differunt plurimum officina, apotheca, taberna, inquit Ger. Jo. Vossius in Etymologico, rem mox explicans in hunc modum: In officina res fit ab opificibus. Hinc custodienda defertur in apothecam, e qua qui divendunt, dicuntur mercatores, et interdum cum adjectione, mercatores magnarii. Ex apothecis res mittitur in tabernas, ut ibi prostet venalis: sed tantum habent tabernae, quae minutatim vendant, quique iis praesunt, institores appellantur; ut id maxime videri possit vir doctissimus per apothecam intellexisse, quod Galli nominant un magasin, ni alibi poneret, apothecam vocem esse generalem, quae a jurisconsultis et aliis tribuitur vinorum, olei, librorum similibusque receptaculis,-- Apothecae. In queis vina condita. Adeantur notae ad Phaedrum. [TOLLIUS] .--Commodissima interpretatio. Quoniam sicut ex cap. 31: « nulla fuit area sub Galerio sine exactore, nec ulla vindemia sine custode: » ita postea sub Maximino, in eodem rerum genere, horrea clausa fuerint, vinorum vero apothecae obsignatae: unde sequetur, Maximinum fuisse reipsa magistri sui Galerii similem, quod paulo ante positum.
 
 
-[0797A] {#pl.7.0797a}
+[797A] {#pl.7.797a}
 Debita in futuros annos exigebantur. Non aera sane sed frumenti et vini tributa, prout sequentia ostendunt: Hinc fames agris, etc. hinc caritas inaudita.
 In futuros annos. Of the year to come. Anglica versio; quasi dicas, in futurum annum.--Praeferebam numerum multitudinis, cum propter veteris libri fidem, tum quia si haud simpliciter in annum proximum, sed in futuros annos illa, quae modo dixi, debita exigebantur, melius ex eorum solutione inaudita caritas, de qua mox noster loquetur, oriri potuerit.
 Hinc fames agris (non) ferentibus. Emendo: Hinc fames agricolis non ferentibus. [GALE].--Cogitaveram ego, legi posse: Hinc fames acris afferentibus, memorata scilicet debita, ἀπὸ τοῦ κοινοῦ. Quae cum ex parte frumento solverentur, vix fieri poterat, quin qui anno Christi 312, imperata illa frumenti subsidia Maximino in complures annos exhibebant, acri postea fame laborarent. Terentius in Phorm., act. I, sc. I. Amicus summus meus, et popularis Geta Heri ad me venit: erat ei de ratiuncula Jampridem apud me reliquum pauxillulum Nummorum, id ut conficerem. Confeci; affero. Quod allati debiti exemplum est.
 
 
-[0797B] {#pl.7.0797b}
+[797B] {#pl.7.797b}
 Armentorum et pecorum greges ex agris rapiebantur ad sacrificia quotidiana, etc. Deest aliquid. [GALE].--Nunnulla hic desunt. Non enim cohaerent haec cum sequentibus; pertinet enim ad milites ea, quibus annona jam sordebat, nimia copia carnium e quotidianis sacrificiis ipsis missarum. [TOLLIUS].--Pertinet sane. Sed quid, si tamen hic locus mendosus sit potius, quam mutilus, neque aliud ad proxima saltem cum praecedentibus recte connectenda requiratur, quam ut mox suos, pro eos cum pluribus doctis sequenti nota nominandis emendemus?
 
 
-[0797C] {#pl.7.0797c}
+[797C] {#pl.7.797c}
 Quibus eos adeo corruperat, etc. « With which he fed his Domestiks and his Souldiers so copiously, that they come to despise the corn, that was brought them for their provision, so that without any care they threw it often out of doors. » Tralatio anglica, hoc sensu: Quibus (sacrificiis) suos domesticos suosque milites adeo corruperat, ut frumentum aspernarentur quod ipsis in annonam afferebatur, et effunderent saepe, nulla cura habita, extra fores.--Auctoris verba hoc loco corrupta sunt. Maucroixius, ad marginem suae Versionis.
 Quibus eos. Scribe punctum ante quibus, et lege: Quibus suos. Id est, Quibus rebus. [BOHERELLUS].
 Ut aspernarentur annonam. Mere scilicet frumentariam; cum ex antecedentibus appareat, illos neutiquam armentorum ac pecorum carnes aspernatos esse: sed e contrario frumentum propter illarum copiam fastidivisse. Favet porro non sola versio anglica, quam superiori nota descripsimus, verum ea quoque rei annonariae exactio, cujus noster capite 31 meminit; cum ibi loci nulli armentorum pecorumve greges sub annonae notatione contineantur, ut locum consulentibus patebit. Aliter tamen ad nostrum amplissimus Cuperus.
 
 
-[0797D] {#pl.7.0797d}
+[797D] {#pl.7.797d}
 Et effundebant. Et effunderent. Edit. Ox. et Cant.--Mihi, propter sequentia, praeferendum videbatur, Aes effundebat. Militare scilicet, seu pecuniam illam, quae in stipendium militum de aerario a tribunis aerariis adnumerari quaestori solebat, ut locutus est Asconius, et quam denique non infrequenter aes sine addito dictam fuisse, ostendit notissima locutio, aere dirutus miles, de milite, cui stipendium ignominiae causa non dabatur, quodque adeo diruebatur in fiscum, non in militis sacculum.
 Cum lites (vel satellites ) universos. Cum milites universos. Edit. Aboensis.
 Cum lites. Ibi est mendum. [ALLIX].
 
 
-[0798A] {#pl.7.0798a}
+[798A] {#pl.7.798a}
 Lites. Lege: milites. [VOSSIUS].--Legendum: milites, vel satellites. Ed. Ox. et Cant.-- Cum satellites universos malim legere quam milites, quia universis illa contulisse dona Imperator dici nequeat, cum gregariis et tyronibus, qui tamen et ipsi milites, argentum tantum dederit. [TOLLIUS].
 Cum lites. Emendo: dum comites. [GALE]; quod eodem recidit.
 Expungerent. Expungeret. Editio Aboensis.--Subest hic loci mendum, nec in ipso tantum verbi numero, sed et, ut mihi videtur, in significatione. Scribendum itaque, excoleret, id est, demulceret; quam quidem conjecturam confirmat illud Ruffini cap. 17, lib. VIII, a Baluzio citatum. « Unde et montes auri, ut ita dixerim, congregatos familiaribus suis ac satellitibus largiebatur. » Expungere enim militibus additum nihil aliud significat, quam eos albo militum erasos militia solvere. Edit. Ox. et Cant.-- Expungerent. Forte expleret. [TOLLIUS].--Corrigo: emungeret. [GALE] .--Malebam Tertulliani verbum expingeret, id est, exornaret, aut aliquid tale. « Quanto autem blasphemabile est, si quae sacerdotes pudicitiae dicimini, impudicarum ritu procedatis cultae, aut expictae, » inquit ille, lib. de Cultu foemin. cap. 7, et paucis interjectis. « Thamar illa quia se expinxerat et ornaverat, id circo Judae suspicioni visa est quaestui sedere, » et sic saepius alibi. Imo idem capite extremo, quomodo nunc pretiosis vestibus et aureis nummis expingeret, legi posse credimus, non dissimili ratione « serico probitatis, byssino sanctitatis, atque purpura pudicitae pigmentari » dixit, his verbis: « Vestite vos serico probitatis, byssino sanctitatis, purpura pudicitae. Taliter pigmentatae Deum habebitis amatorem. » Intelligo autem per aureos nummos, aurea numismata e collo appensa, qualia interdum multi in aulis Principum gestare cernuntur.
 
 
-[0798B] {#pl.7.0798b}
+[798B] {#pl.7.798b}
 Nam quod viventium, bona, etc. Cui affine est illud Salviani: Latrones hoc quidem proverbio uti solent, ut quibus non auferant vitam, dedisse se dicant. Edit. Ox. et Cant.
 
 
-[0798C] {#pl.7.0798c}
+[798C] {#pl.7.798c}
 Dono suis. Bene itaque suos, pro eos, viri docti pag. praec. reposuerunt.
 Nescio, an agendas illi fuisse gratias putem. Je ne sais s' il ne mérite pas quelque louange. [MAUCROIX].--Cui ergo legendum potius esse, an non agendas, quam an agendas, visum est.
 
@@ -3269,7 +3268,7 @@ CAPUT XXXVIII.
 Illud vero capitale, et supra omnes qui fuerunt corrumpendi cupiditas, etc. Locus male affectus, sed facile sanandus. Lego modo, et distingue: « Illud vero capitale ei supra omnes qui fuerunt, » vel forte etiam, « Illud vero capitale ei, et supra omnes qui fuerunt, corrumpendi cupiditas, quid dicam nescio, nisi caeca et effraenata. » Hoc est, illud vero in Maximino, longeque supra omnes qui unquam vixerunt mortales, capitale fuit, quod caeca et effraenata corrumpendi sequioris sexus cupiditate laboraverit. Nobiscum porro distinguebant post fuerunt editio Aboensis et Galeus; sed illa quidem pessime alias, nec uno pacto in hunc modum, « Illud vero capitale, et supra omnes qui fuerunt; corrumpendi cupiditas, etc. »
 
 
-[0798D] {#pl.7.0798d}
+[798D] {#pl.7.798d}
 Exprimere pro indignatione sua. Leg. exprimi res, etc. Edit. Oxon. et Cant.
 Pro indignatione sua. Id est, secundum versionem anglicam, pro indignatione quae inde debet concipi: for the indignation which this must give.
 Pro indignatione sua. Emendo, pro dignatione sua. [BOHERELLUS] .
@@ -3277,34 +3276,34 @@ Pro indignatione. Lege, pro indignitate. [TOLLIUS], item [GALE].
 Eunuchi, lenones scrutabantur omnia. Elegantissimumἀσύνδετον, quale et istud Dictis Cretensis lib. V, de Bello Trojano: Itaque singuli, plures, uti quisque occurrerat, benigne adeunt. Observo autem, ut ex utroque exemplo appareat nil obesse, quomimus apud Paulum, I. Cor. VII, 22 pro vulgata distinctione: ὁ γὰρ ἐν κυρίω κληθεὶς δούλος, ἀπελεύθερος κυρίου ἐστὶν, altera ista, qua dudum utor, usurpetur, ὁ γἀρ ἐν κυρίω κληθεὶς. δοῦλος, ἀπελεύθερος, κυρίου ἐστὶν; « Qui enim in Domino vocatus est servus, libertus, Domini est. » Nam non obstare certe totius loci sententiam vel connexionem, sed plurimum e contrario favere, liquido tota complexio sic demonstrat: « Unusquisque, in qua vocatione vocatus fuit, in ea maneat. Servus vocatus es? ne sit tibi curae: sed si potes etiam liber fieri, potius utere. Qui enim in Domino vocatus est servus, libertus Domini est: similiter et qui liber vocatus est, servus est Christi. » Qua de re plura alibi, Deo dante.
 
 
-[0799A] {#pl.7.0799a}
+[799A] {#pl.7.799a}
 Nobilibus foeminis. Quidni potius nobilibus matronis cum Ruffino apud Baluzium. Hic sane foeminae distinguuntur a virginibus: Detrahebantur nobilibus foeminis vestes, itemque virginibus. » At Latinis foeminae non solae sunt quae viris junctae sunt, sed et virgines. Glossaria Labbaei, Foemina, θήλεια, quam vocem vulgo per foeminea, seu quae foeminei sexus est, interpretantur, quod virginibus quoque proprium.
 
 
-[0799B] {#pl.7.0799b}
+[799B] {#pl.7.799b}
 Per singulos artus inspiciebantur. Non absimilis olim Persarum licentia, et hodie Turcarum, atque item Persarum. [TOLLIUS].
 Detractaverat. Detrectaverat. Edit. Oxon. et Cant.--Sed jam noster capite 9, detractaret, et in decimo similiter detractassent usurpavit.
 Adultero. Editio. Ab. adulterio. Mendose.
 Sub hoc ministro pudicitiae integritas nulla, nisi, etc. « Sous ce monstre, la difformité était le seul asile de la pudeur. » [MAUCROIX].--Under this monster, thaere, was no other security for modesty, but ugliness. [BURNETUS].--Quos patet ergo pro primis verbis sub hoc ministro, sub hoc monstro legisse. Nec male profecto, cum vulgata lectio ferri nequeat. Quo enim bono sensu sub hoc ministro de eo homine dici posset, qui princeps erat, et de quo reapse noster post paucula, sub tali principe?--Sub hoc ministro. Id est, sacerdote, per ironiam. [TOLLIUS].--De pudicitiae sacerdotibus, si forte τὸ pudicitiae vir doctus pro genitivo casu ad τὸ ministro pertinente habuit, probe memini quid in antecedentibus ex Tertulliano adduxerim. « Quanto autem blasphemabile est, si quae sacerdotes pudicitiae dicimini, impudicarum ritu procedatis cultae, aut expictae? » Sed quanam nunc ratione Maximinum noster per magnam ironiam pudicitiae ministrum, id est, interpretante Tollio, sacerdotem, dicere potuerit, nec video equidem, nec capio. Partim, quia pudicitiae minister, et pudicitiae sacerdos non eaedem sunt locutiones. Partim vero, quoniam, ut caetera hujus capitis admodum seria sunt, vix haec portio queat esse ironica. Putem itaque, vel cum clarissimis interpretibus legendum, sub hoc monstro, pudicitiae integritas nulla; aut aliquanto ulterius eadem via progrediendo, sub hoc monstro impudicitiae, integritas nulla, nisi, etc.
 
 
-[0799C] {#pl.7.0799c}
+[799C] {#pl.7.799c}
 In omnibus nuptiis praegustator esset. In quibus nempe nova nupta non esset insigniter deformis, ut antecedens exceptio postulat.
 Praegustator. Notant per Africae extrema et Indiam, peregrinati morem illic locorum pervulgatum esse, ut sponsarum virginitas a regibus vel sacerdotibus delibetur. Quin et in Africa peregrini, si recte memini, in regno Mosambique, ad id officium maritis, seu sponsis, praestandum multo cum verborum honore invitantur. Apud nos autem Trajectinae potae affixam proscriptionem nobilis dominii ante aliquot annos legi, quae inter caetera jura et privilegia, jus etiam deflorationis novarum nuptarum continebat, quae tamen pecunia a domino loci posset redimi. [TOLLIUS].
 
 
-[0799D] {#pl.7.0799d}
+[799D] {#pl.7.799d}
 Imminutas. Baluzius (in indice scilicet erratorum suae primae editionis; in hac enim plane aliter, pag. 332, col. 2) , legere malit invitas, nulla, quod sciam, ratione. Siquidem cum Maximinus praegustator fuerit in omnibus nuptiis, imminutas nihil aliud sonat, quam praefloratas. Edit. Oxon. et Cant.
 Comites ejus. Les grands Seigneurs. [MAUCROIX]; id est, Magnates. His courtiers. Versio anglica. Hoc est, ejus aulici.
 
 
-[0800A] {#pl.7.0800a}
+[800A] {#pl.7.800a}
 Imitabatur . . . Imitabantur . . . Editio Abo. item [PAGIUS].--Emendo, initiabantur. [GALE].--Supple, imitabantur exemplum et . . . Edit. Ox. et Cant.--Corrigo et suppleo, moechabantur libere, et civium. [ABBAS] a S. Hilario, canonicus Bellovacensis.
 Suorum cubilia . . . violabant. Elegans et modestum dicendi genus, ipsique adeo Scripturae familiare, pro quo sine tanta circuitione Maucroixius, « subjectorem suorum uxores ac filias cum eadem insolentia tractabant. » Recte tamen. Sic enim Gen. XLIX, 4: Ascendisti cubile patris tui: polluisti stratum meum, pro concubuisti cum Bilha concubina mea. Nec dissimili sensu Paulus in Ep. ad Hebr. XIII, 4: Honorabile (sit) connubium in omnibus, et cubile impollutum: vel cum Vulgata, et torus immaculatus: fornicatores enim et adulteros judicabit Deus.
 Ne recusari licebat. Leg. nec recusare. [VOSSIUS].--Concinit Versio anglica, The father durst not refuse it. Ad verbum, nec audebat pater recusare.
 
 
-[0800B] {#pl.7.0800b}
+[800B] {#pl.7.800b}
 Stipator in latere. Malim, a latere: unde et latrones, quasi laterones, milites a latere. [TOLLIUS].
 Tous ses gardes. [MAUCROIX].-- Domesticks or guards Tral. anglica.
 A Gothis. Qui ripam Istri incolentes, ea occasione usi, patrem vicinae provinciae invaserunt, indigenis expulsis. Edit. Ox. et Cant.
@@ -3314,7 +3313,7 @@ Maximiano. Imo Maximino. [MAUCROIX]. « Prout saltem ex ejus versione colligere 
 Protectoribus. Ut is ipse scilicet, cujus ita satellites erant, et in latere. vel a latere stipatores, protector quondam fuerat. Cap. 19: Daia vero sublatus nuper a pecoribus et sylvis, statim scutarius, continuo protector, etc. Ad quem locum, quae de protectoribus dicere habebamus, jam diximus. Adde tantum, si tibi vacat, Gruteri inscriptiones, pag. 371. Ins. VI et p. 542, Ins. VII et VIII atque alibi.
 
 
-[0800C] {#pl.7.0800c}
+[800C] {#pl.7.800c}
 Orientem ludibrio habuit. Bene. Nam sanum est igitur, prout supra arguimus, initium capitis 36: Quo nuntio Maximinus audito, dispositis ab Oriente cursibus pervolavit, ut provincias occuparet; mireque simul conveniunt extrema verba, capitis 19: Daia vero . . . . accepit Orientem calcandum et conterendum, cum hac nostri clausula, Orientem ludibrio habuit.
 
 ### CAPUT XXXIX.
@@ -3323,50 +3322,50 @@ Ut fas putaret quicquid concupisset. Respici hic poterit Historia Juliae et Cara
 Concupisset. Ciceronis imitatione, qui pro Quintio, sicut tu, ait, semper summe concupisti; et in Phil. charitatem civium et gloriam concupisse; licet idem alibi tam concupierat, quam concupiverunt, et similia multa usurpaverit. Quid? quod nostro prodisset, obiisset, dormisset, quaesisset, sepelisset, redisset, caeteraque id genus, familiarissima sunt, et propemodum perpetua.
 
 
-[0800D] {#pl.7.0800d}
+[800D] {#pl.7.800d}
 Ne ab Augusta quidem, quam nuper appellaverat matrem, etc. Id est, secundum versionem anglicam, ne ab imperatrice quidem Valeria, quae Maximiani vidua erat, et quam suam adoptione matrem agnoverat. He had aknowledged the Empres Valeria, that was Maximians uviddow, his adopted mother.
 Post obitum Maximiani. Post obitum Galerii. Maucroixii versio.
 Ad eum. Ad Maximinum. Eadem.
 In partibus ejus. In Orientis partibus ergo, sicut noster locutus est in fine capitis 36, cum de Maximino, et regionibus ubi Maximinus ante Galerii obitum vixit et imperavit, ageretur. Sed perrarum, opinor, ut regio, in qua quis degit ejus partes vocetur, nisi cum ipsum coram vel per litteras alloquimur: iter in tuas partes tenebo; adhuc in tuis partibus eram, et hujusmodi alia.
 
 
-[0801A] {#pl.7.0801a}
+[801A] {#pl.7.801a}
 Animal nefarium. Ut capite 4, execrabile animal Decius.
 Adhuc in atris vestibus erat mulier. Quoique la princesse n' eût pas encore quitté le deuil. [MAUCROIX]. Ad verbum, Etsi nundum Augusta luctum deposuisset. Nec male sane, cum pro latina locutione, lugubrem vestem deponere, haec quotidie apud Gallos ambulet, quitter le deuil; id est, ut alias plenius loquuntur, ses habits de deuil. In qua itaque luctum pro vestibus vel veste luctus, hoc est, luctui conveniente, luctus teste et indice, adhibemus. Mirum tamen, ut id obiter dicam, non vertisse potius Maucroixium, Elle était encore en noir, cum quod interdum iidem Latini, uti hic, in atris vestibus esse, alibi vero atratum esse, et alibi rursum pullatum esse, dicere soliti sunt, id vulgo et aeque bene vocitetur a nostratibus être en noir (in atro esse, vel in atris, subaudiendo habitu, vel vestibus ), atque être en deuil, esse in luctu, hoc est pariter, in habitu luctus, seu vestibus indutum lugubribus. Sed itane etiam aliae gentes? Judaei certe, si non alii, quo rem proprie deductam volebam, propter subjecta Scripturae loca, quibus, quae jam posuimus, lucem afferent. Ezechiel, VII, 27: Rex lugebit, et princeps induetur moerore. Hoc est, vestibus moeroris, moerori consentaneis, moestum Principem decentibus, qualis ille saccus v. gr. de quo apud Jonam III, 5, 6. Crediderunt viri Ninivitae in Deum, et praedicaverunt jejunium, et vestiti sunt saccis a majore usque ad minorem. Et pervenit verbum ad regem Ninivae; et surrexit de solio suo, et abjecit vestimentum suum a se, et indutus est sacco, et sedit in cinere. Ezechiel rursum XXVI, 15, 16: Haec dicit Dominus Deus Tyro . . . Descendent de sedibus suis omnes principes maris, et auferent exuvias suas, et vestimenta sua varia abjicient, stuporibus induentur, in terra sedebunt, et attoniti super repentino casu tuo admirabuntur. Id est, quoque, vestimentis, stupefacti animi indicibus, amicientur: quod contra David, Psalmo XXIX, 12: Vertisti, inquit, planctum meum in chorum mihi: solvisti saccum meum, et accinxisti me laetitia, cum dicere vellet, et accinxisti me vestibus laetitiae, seu laetitiam prae se ferentibus, quae caeteroquin id aetatis candidae esse solebant in Judaea. Eccles., IX, 7, 8: Vade ergo, et comede in laetitia panem tuum, et bibe cum gaudio vinum tuum, quia Deo placent opera tua. Omni tempore sint vestimenta tua candida. Confer, si vacat, insignem locum extremae fere Ciceronis orationis in Vatinium, ubi Tullius inter reliqua: « Illud etiam scire ex te cupio, . . . qua mente feceris ut in epulo Q. Arii, familiaris mei, cum toga pulla accumberes? . . . . quis unquam coenavit atratus? . . . cum tot hominum millia accumberent, cum ipse epuli dominus, Qu. Arius, albatus esset, tu in templum Castoris te cum C. Fidulo atrato, caeterisque tuis furiis funestum intulisti, etc. »
 
 
-[0801D] {#pl.7.0801d}
+[801D] {#pl.7.801d}
 Mulier. Vox nonnunquam contemnentis, ut quando Chremes apud Terentium, uxorem suam Sostratam alloquens, Oh! pergin' , ait, mulier esse? Eadem alias non raro irascentis est; ut cum Christus apud Joannem in Evangelio matri suae indignans, Quid mihi, inquit, tecum rei est, mulier? Hic vero, ubi nulla contemptus vel irae Cecilio nostro occasio est, mulier manifeste vicem pronominis ea, vel illa, sustinet; plane, ut in istis Horatii versibus: Estne marito Matronae peccantis in ambos justa potestas? In corruptorem vel justior? Ille tamen se Non habitu mutatve loco, peccatve superne Quum te formidet mulier . . . . . ubi ultima verba nihil aliud, quam cum ea te formidet, sonant: quod a doctis ante nos observatum, imo, alibi hominem, pro eo vel illo similiter occurrere. -- Mulier. La Princesse. [MAUCROIX]. Augustae nomen, quod praecessit repetens.
 
 
-[0802A] {#pl.7.0802a}
+[802A] {#pl.7.802a}
 In matrimonio postulat. Leg. in matrimonium. [BOHERELLUS],[GALE] .--Saepius hoc vitium errore librariorum in Lactantii hunc libellum irrepsit, ut ablativus pro accusativo scriberetur. Corrige igitur, et lege, in matrimonium. [TOLLIUS].
 In illo ferali habitu. Id est mortuali, si haec paucula veterum Glossarum conferantur: Νεκρικός, (sed lege potius, Νεκρικόν.) Ferale, Νεκρικόν, Mortuale. Mortuale autem est, quod ad mortuum pertinet, aut ob mortuum usurpatur.
 Tepidis adhuc cineribus, etc. Ita fere Lucanus initio libri III: Conjuge me laetos duxisti, Magno, triumphos: Fortuna est mutata tori; semperque potentes Detrahere in cladem fato damnata maritos, Innupsit tepido pellex Cornelia busto. [CUPERUS].
 Cum inter caetera, quae alibi vir amplissimus ad hunc locum pro summa sua eruditione notavit, simpliciter poni vidissem, veteres Romanos admodum sollicitos fuisse, ne sua, vel aliorum cadavera mutila cremarentur inhumarenturve, recordarer vero Paulum diaconum inter Festi fragmenta disertissime scripsisse: « Membrum abscindi mortuo dicebatur, cum digitus ejus decidebatur, ad quod servatum justa fierent, reliquo corpore combusto, » credidi, quod evenit, in bonam partem accepturum virum doctissimum, si per litteras rogarem, quo pacto laudata Pauli verba concilianda putaret cum contrariis Apuleii, Statii, et reliquorum testimoniis a se adductis. Respondit haud multo post, qua humanitate est, me non importune de Pauli loco quaestionem movisse, sed ita sibi breviter, re perpensa, conjiciendum censendumque videri. Primo, memoratam Paulo consuetudinem antiquissimam quidem fuisse, at non perpetuam, cum praeter Paulum nullus scriptor exertam illius mentionem fecerit. Eam itaque, quantum divinare liceat, in tantam olim desuetudinem lapsu temporis abiisse, ut obsolevisset prorsus iis saeculis, quibus Statius, verbi gratia, et Apuleius vixerunt. Sed nec sibi deinde credibile esse, eumdem ritum, quantumcumque temporis duraverit, ubique simul terrarum obtinuisse; naturam enim, quoties ita digitus mortuis abscindebatur, violatam fuisse aliquatenus: unde citra dubium quamplurimi ab eo usu abhorruerint. Graecos certe nihil unquam istiusmodi fecisse; Romanos autem longe minus superstitiosos fuisse sub primis imperatoribus, quam antea. Praeter quam quod mira semper fuerit vis et potestas temporis in talibus superstitionibus immutandis. Postremo, Kirchmanno quoque vetustam, de qua agitur consuetudinem non diutius visam durasse, quam sibi, quod haec illius verba testentur: « Vero simile est etiam, membrum illud, quod familiae purgandae causa exceptum fuisse nec cum reliquo corpore in urna conditum supra diximus, his ipsis feriis antiquitus, quamdiu mos iste duravit, terra fuisse obtectum. Atque ista sunt, lector, quae tui gratia ex Gallico sermone in latinum convertenda credidimus, ne te idem forsan, qui nos stimulavit, scrupulus pungeret, ubi ad perillustris Cuperi praefationem perveneris.
 
 
-[0802D] {#pl.7.0802d}
+[802D] {#pl.7.802d}
 Patris ejus. Per adoptionem scilicet, τὸ ejus ad subintellectum Maximinum referendo; quomodo recte Maucroixius, par adoption père de Maximin. Neque enim hic pater ea notione, qua capite 24 Constantius Constantini pater, proprie loquendo, vocatus est; uti nec qua capite 18, Diocletianus Galerii pater, id est socer, nuncupatur: sed qua vere, qui quempiam seu natum, seu necdum natum adoptavit, appellari solet illius pater. Quo libens ipse Mariae dictum refero: Ecce pater tuus et ego dolentes quaerebamus te, Luc. II, 48. Confer tralationem anglicam hujus loci, his adopted father.
 Deinde illum impie facere, etc. Que d' ailleurs il ne pouvait sans injustice, etc. [MAUCROIX].--Cui ergo τὸ impie, inique est. Mihi potius inhumaniter, vel crudeliter sonet; ut in fine capitis 29, pater impius patrem crudelem, inhumanum, immisericordem denotat.
 
 
-[0803A] {#pl.7.0803a}
+[803A] {#pl.7.803a}
 Repudiet. Non quod tum reapse Valeriam repudiaret, aut jam antea repudiasset; praecessit enim, ejecturus uxorem, si impetrasset: sed quod repudiare cogitaret. Repudiet igitur, pro repudiare velit, aut aliquid tale; sicut proximo capite necabatur, pro neci destinabatur, ut tota loci series confirmabit.
 Sine more, sine exemplo, maritum alterum experiri. Iis, quae ad caput 39 et in epistola ad amplissimum Voetium de Augustarum secundis nuptiis noto, addere nunc possum, alias exemplum Valeriae secutas non esse. Nam Eudocia, Constantini Ducae, qui imperator factus est anno Christi 1059 conjux, licet morienti imperatori scripto esset pollicita, sese secundas nuptias non inituram, Romanum Diogenem Patricium, Sardicae ducem et magistrum, in secundum sibi maritum adscivit, isque simul imperator factus est. Galla Placidia, Theodosii Magni filia, Ataulphi regis uxor, remissa a Wallia, a fratre Honorio in uxorem datur Flavio Constantio patricio, anno Christi 418, etsi illum primo recusasset Placidia. Imo Faustina, Marci Antonini, cui philosophi cognomen datum est, uxor, eo non fuit animo. Cum Cassio enim in maritum conspiravit, convenitque cum eo, ut, ἄν τι ὁ Ἀντωνῖνος πάθοι, καὶ αὐτὴν καὶ τὴν αὐταρχίαν λάβη, Si quid Antonino accidisset, ipsa pariter et imperio potiretur, uti apud Dionem legimus. Julia, L. Septimio Severo mortuo, Caracallae, cujus erat noverca, nupsit, testibus Spartiano, Victore et Eutropio. Verum Tristanus, t. 2, multis docere conatur, hanc historiam fabulis accensendam esse, et Juliam non fuisse novercam, verum matrem Caracallae. Bina igitur haec exempla parum faciunt ad refellendam Valeriam: sed tertium, idque evidentissimum nobis praebebit Lucilla Augusta, Antonini philosophi et Anniae Faustinae filia. Haec enim in matrimonium data est L. Aurelio Vero, qui a patre Lucillae particeps imperii et Augustus factus fuit. Illam, marito mortuo, et luctus, tempore nondum expleto, nubere fecit Marcus Claudio Pompeiano privato. Capitol. cap. 20: Filiam suam, non decurso luctus tempore, grandaevo equitis Romani filio Claudio Pompeiano dedit, genere Antiochensi, nec satis nobili; quem postea bis consulem fecit, cum filia ejus Augusta esset, et Augusta filia » Sunt tamen nonnulla, quae favent quodammodo hac ipsa in re causae Valeriae. Nam non sua sponte, sed invita id fecit Lucilla. Capitol. Sed has nuptias et Faustina, et ipsa, quae dabatur, invitae habuerunt. Nisi quis censeat Lucillam ideo aegre patri obsecutam esse, quia Pompeianus erat grandaevus, nec satis nobilis; cum alioquin mulier procax, et a Veneris blanditiis nequaquam aliena, non videatur recusatura fuisse nuptias, quae magis dignitati illius convenirent. Deinde illud observandum, Galerium Maximianum, postquam seniores Augusti Diocletianus et Maximianus Herculius purpuram deposuerant, eorumdem cum Constantio Chloro locum occupasse: at L. Aurelium Verum juniorem semper Augustum fuisse. Jam constat juniores Augustos magna reverentia prosecutos esse seniores; adeo ut tamquam Caesares et legati ipsorum forent, nec propterea tam ampla auctoritate et potestate praediti, licet iisdem titulis et insignibus uterentur. Imo hoc ipsum ex historia M. Aurelii et L. Aurelii Veri patet, uti praeclare docet Henr. Dodwellus in dissertatione erudita, De Romanorum pontificum primaeva successione, c. 14. [CUPERUS].
 
 
-[0803D] {#pl.7.0803d}
+[803D] {#pl.7.803d}
 Iniquus sim admodum, si quam docte et curiose hic et alibi vir amplissimus de secundis Augustarum ante et post Valeriam nuptiis in utramque partem disseruerit, non ingenue agnoscam, et planissime profitear. Sed superest tamen etiam nunc haec difficultas: Cur Valeria adeo praefracte ullam antea sui loci et nominis foeminam alterum maritum expertam fuisse, negaverit, cum jam id aevi exempla aliquot in contrarium suppeterent? Ubi si quis dicendum existimet, ea forte exempla ignota penitus fuisse Valeriae, vel non satis utique praesentia ejus animo, quando Maximini legatis respondebat, possit quidem alterutrum facile verum esse. Vellem interim, novus aliquis hujus libri manuscriptus codex reperiretur. Quid si enim vetus lectio fuerit, maritum ex filiis alterum experiri, ut apud Plinium; memini tamen me advocatum ex judicibus datum? Habebat certe jam tum temporis filios duos Valeria, si non ex se natos, a se saltem et marito Galerio adoptatos; Candidianum scilicet, quem ipsa ex concubina genitum ob sterilitatem adoptaverat, quae verba sunt capitis 50 et deinde quoque Maximinum, qui, quamvis a Galerio proprie adoptatus (unde paulo ante etiam Valeria: tepidis adhuc cineribus mariti sui, patris ejus ), erat tamen eo ipso filius Valeriae: unde noster de illo recentissime, ne ab Augusta quidem, quam nuper appellaverat matrem, potuit temperare; ut omnino Valeria maritum ex filiis alterum expertura fuisset, si secundis nuptiis cum Maximino fuisset conjuncta. Eo magis, quod cum olim Maevium, verbi gratia, alteruter conjugum nominatim adoptaverat, Maevius alterius simul conjugis filius nominabatur. Capite 35: « Post dies paucos, (Galerius) commendatis Licinio conjuge sua et filio (supple suo, eoque Candidiano) atque in manu traditis, etc. » licet, accurate loquendo, Candidianus non adoptivus esset filius Galerii, sed Valeriae. At hic rursus Juliae exemplum, quae post Severi mortem privigno suo Caracallae, aut, ut alii malunt, filio nupsit, importune negotium facessit. Quare ubi pedem secure figam non video.
 
 
-[0804B] {#pl.7.0804b}
+[804B] {#pl.7.804b}
 Homini. Pro quo Versio anglica. Maximino: Maucroixius autem Imperatori habent. Possit commode ex antedictis pro illi sumi.
 Mulierem, etc, Her. tralatio anglica. Id est, eam quod nostram praeced. notulam confirmat.
 Spadones in tormentis necat. Supervacua hic praepositio, et delenda est. [TOLLIUS].-- Il fait mourir ses esclaves dans les tourments. [MAUCROIX]. Ad verbum, curat illius servos necari in tormentis.--He tortured some of her eunuchs. Versio anglica. Id est, aliquot ex ejus eunuchis ad mortem usque torsit.
 
 
-[0804C] {#pl.7.0804c}
+[804C] {#pl.7.804c}
 Ipsam cum matre in exilium, etc. Nempe cum Prisca, Diocletiani uxore. [PAGIUS].
 Amicas ejus. Leurs amies. [MAUCROIX]. Hoc est, amicas earum, contra libri fidem; imo et contra totius fere sequentis capitis auctoritatem, ubi non Priscae, sed Valeriae tantum amicae recensentur et describuntur. Melius ergo clarissimus Interpres anglicus, such women as were dearest to her. Id est breviter, ejus amicas.
 
@@ -3376,62 +3375,62 @@ Suspicabatur. Maximinus scilicet, uti merito suppleverunt interpretes.
 Dat negotium Praesidi Eratineo, ut. etc. Cicero in Verrem: Dat amico suo cuidam negotium . . . ut diligenter caveret. Quam etiam phrasim Tullius alibi, atque una cum illo Caesar, Terentius, Sallustius usurparunt. Dare negotium, ut provinciam tradere, in mandatis dare, et si qua sunt similia.
 
 
-[0804D] {#pl.7.0804d}
+[804D] {#pl.7.804d}
 Quarum altera Vestalem famulam virginem Romae reliquerat. Dont l' une avait laissé à Rome une de ses filles de chambre pour vestale. [MAUCROIX]. Tamquam noster scripserit: Quarum altera unam ex famularum suarum numero Vestalem virginem Romae reliquerat.--Vestalem familiam virginem. Imo, Vestalem filiam virginem. [BOHERELLUS].--Concinit Versio anglica in hunc modum: The one was mother to one of the vestal virgins of Rome: altera mater erat unius ex virginibus Romanis vestalibus. Sed adhuc aliter Cuperus.
 Non minus Augustae proxima. Ita quoque editio Aboensis. Caeterae omnes cum manuscripto codice, non nimis: unde jam docti in varia abiere.
 Non nimis. Rescribendum puto: nonnihil. Anonymus in edit. Ox. et Cant.--Emendo, non minus. [GALE].-- Non minus Augustae proxima. Sic recte viri docti, uti et Heinsius legendum esse conjecerat. Dicitur autem proxima Augustae, quae erat inter interioris admissionis amicas Augustae; ut proximus epistolarum, qui scrinio epistolarum praeerat, proximus memoriae, proximus libellorum. Illa dignitas dicebatur proximatus in Cod. Theod. De quibus multa docte notavit Salmasius ad Alexandrum Severum Lampridii. [GRAEVIUS].-- And was the Empresses Kinswoman. Anglica versio; id est, et erat, vel fuit ex Augustae propinquis.-- L' autre n' avait pas grand commerce avec l' impératrice. [MAUCROIX]. Ad verbum, Altera non magnum habebat commercium cum Augusta.--Recte, meo judicio, et si melius adhuc vertere potuisset: Mais elle n' approchait pas trop de l' impératrice. Uno verbo, ex tribus Valeriae amicis, quarum noster infelicem exitum hoc capite persequitur, Valeria primam, tamquam matrem alteram diligebat, sicut modo vidimus, quae illius ergo amica erat intimae admissionis. Secunda autem, licet non palam, furtive tamen Valeriae familiaris fuit. Tertia vero, quanquam et ipsa ex Valeriae amicis, fuit interim longe minus familiaris duabus aliis, adeoque nec propius ad Augustam accedebat; non nimis ergo Augustae proxima eo nomine, sicut capite 26, nec tamen nimium territus.
 
 
-[0805B] {#pl.7.0805b}
+[805B] {#pl.7.805b}
 Necabatur. Id est, ut cum Ammiano loquar, urgebatur necari. « Sed quidquid Caesaris implacabilitati sedisset, id velut fas jusque perpensum, confestim urgebatur impleri. » Ammian., lib. XIV, initio fere.
 Non ad judicium, sed ad latrocinium. Hoc est, interpretante Maucroixio, non ad judicem, sed ad latronem.
 Invenitur quidam Judaeus, etc. Qua arte nempe duo olim falsi testes contra Nabothum inventi fuerant inter Judaeos Isrehele, I, Reg. XXI, et qua rursum inventi postea pariter Hierosolymis inter Judaeos, qui se Stephanum impie de Mose ac Deo loquentem audivisse, dicerent, act. VI.
 Adversus insontes mentiatur. Hoc est, mentiri velit in tempore et loco, affingendo scilicet adulterium insontibus, et se ipsum cum illis rem habuisse, dicendo: unde paulo post: Nec adultero impunitas promissa persolvitur.
 
 
-[0805C] {#pl.7.0805c}
+[805C] {#pl.7.805c}
 Judex aequus et diligens. Ironice dictum. Edit. Ox. et Cant.--Eadem ironia, atque qua Verrem Cicero saepe laudat, ubi de singulari ejus injustia agit, qua innocentes opprimebat. [TOLLIUS].--Mihi vix dubium erat, quin olim Judex acutus et diligens legeretur.
 Extra civitatem cum praesidio, ne lapidibus obruatur, protulit. Judaeum illum videlicet, cui Eratineus a populo lapidationem metuebat, si intra civitatem tam falsum contra honestissimas matronas testimonium dixisset. Sed aliter, fateor, clarissimi interpretes, cum non uterque solum τό ne lapidibus obruatur, ad Judicem Eratineum, qui sibi timuerit, referant, verum anglicus insuper post τό protulit, pronomen eas, vel illas suppleverit, ad tres nimirum Valeriae amicas, imo quasi jam omnes intra civitatem damnatas respiciens, ducendasque duntaxat, quod superesset, ad supplicii locum extra muros. Le Juge appréhendant d' être lapidé, s' il instruisait ce procès dans la Ville, il en sortit accompagné de gens armés. [MAUCROIX].-- The Judge who condemned them upon this evidence, carried them out of Town to their execution with a Guard; for he was affraid that he should have been stoned by the people. Versio anglica. Quae omnia vix equidem crediderim consistere posse cum sequentibus, ubi Judaeo, nonnisi demum extra civitatem posito tormenta irrogantur, quo dictae mulieres reae peragerentur ac damnarentur.
 
 
-[0805D] {#pl.7.0805d}
+[805D] {#pl.7.805d}
 Nicaeae. Editio Aboensis, Niceae; quomodo scilicet apud Justinum, XII, 8, pro Nicaeam, quae merito vulgata lectio est, Juntae Niceam legunt.
 Inrogantur tormenta Judaeo. Ut capite I, Mortem superbis inrogare.
 Deum quae jussus . . . . . loqueretur, pugnis, etc. Vir admodum reverendus lacunam hanc ita supplevit: Dum, quae jussus erat, crimina inferret, mulieres, si qua pro se loqueretur, etc.--Malim: Dum, quae jussus fuerat, tamquam invitus loqueretur, etc. [ABBAS] a S. Hilario.--Sic lacuna videtur expleri commode posse: Dum, quae jussus clam erat, palam eloqueretur. NIC. HEINSIUS.--Distinguo, et suppleo: Inrogantur tormenta Judaeo, dum, quae jussus esset, loqueretur. Pugnis, etc. [GALE].--Suspicabar ego, veterem potius lectionem fuisse: « Inrogantur tormenta Judaeo; dumque quae jussus fuerat (puta, dicere, respondere), loqueretur, pugnis coercentur innocentes, duci jubentur. »
 
 
-[0806A] {#pl.7.0806a}
+[806A] {#pl.7.806a}
 Duci jubentur. Ad supplicium nempe: ut mox noster, « ad supplicium deductae et Justinus XII, 11: tredecim correptos manu sua ipse (Alexander) ad supplicia duxit. Id enim saepissimae duci et deduci, simpliciter posita, valent. Tertullianus ad Scapulam, capite ultimo: Arrius Antoninus in Asia cum persequeretur instanter, omnes illius civitatis Christiani ante tribunalia ejus se manu facta obtulerunt; cum ille paucis duci jussis, reliquis ait, ὦ δειλοὶ, εἰ θέλετε ἀποθνήσκειν, κρημνοὺς ἣ βρόχους ἔχετε. Plinius in epistola ad Trajanum: « Interrogavi . . . an essent Christiani: confitentes iterum ac tertio interrogavi, supplicium minatus: perseverantes duci jussi. » Et noster supra, capite 15: « Comprehensi presbyteri ac ministri, et sine ulla, etc. damnati, cum omnibus suis deducebantur. » Neque enim nunc aliud ejus loci supplementum, quod antea ex praecedentibus elici posse credidimus, probamus. Confer Cuperum, in voce coercentur; item Buchnerum ad laudata Plinii verba.
 
 
-[0806B] {#pl.7.0806b}
+[806B] {#pl.7.806b}
 Contraxerat. Avait attiré à ce spectacle. [MAUCROIX]. Id est, attraxerat ad hoc spectaculum.-- Had broughe together. Tralatio anglica. Hoc est, congregaverat, vel adunaverat: quod melius. Omnino enim Ciceroni, Livio, et aliis, contrahere viros, milites, auxilia, pecuniam, eadem sunt atque congregare, adunare, colligere: sicut e contrario distrahere, nonnunquam separare est. Florus, lib. I, cap. 3: « Tribus quippe illis (Curiatiis) vulneratis, hinc duobus (Horatiis) occisis, qui supererat Horatius, addito ad virtutem dolo, ut distraheret hostem, simulat fugam; » pro divideret, separaret, aut aliquid tale.
 
 
-[0806C] {#pl.7.0806c}
+[806C] {#pl.7.806c}
 Promoti militari modo instructi velites et sagittarii prosequuntur. Ita dudum Baluzius ex conjectura, ad calcem suae primae editionis. Idem enim antea cum ms. codice in auctoris verbis, promoti militari modo instructibile mens essagitari prosequuntur; quae et lectio primae editionis Oxoniensis: unde brevi aliae aliarum editionum lectiones; variaeque simul doctorum observationes, quas jam proxime subjiciam, prodierunt.-- Promoti militari modo instructibile menses sagittarii prosequuntur. Ed. Aboensis.-- Promoti militari modo instructibile mens efflagitari prosequuntur. Ed. Oxon. an. 1684, item Cantabr. et Pagius in Crit. Baron. ad an. Chr. 312, num. 11.-- Promoti militari modo instructibile, etc. Ita legit Baluzius, promoti militari modo instructi velites et sagittarii, utpote quod utrique levis sint armaturae milites. Ed. Ox. et Cant.--Legendum: Promoti militari modo instructi et Viennenses sagittarii prosequuntur. [VOSSIUS] .-- Promoti militari modo instructibile mens essagitari proseq. Portentose corrupta varie viri docti studuerunt emendare. Mihi videntur Lactantii haec fuisse verba: Promoti militari modo, instructi telis eas et sagittis prosequuntur. Promoti sunt Duces militares, qui ad ordines sunt promoti per inferiores gradus, Lucanus: Promotus Latiam gerit ordine vitem. [GRAEVIUS].
 
 
-[0806D] {#pl.7.0806d}
+[806D] {#pl.7.806d}
 Corrigo, Promoti militari modo instructi, collinientes sagittas, proseq. [GALE].--Emendo, praecedunt militari modo instructi equites, et sagittarii prosequuntur. [ABBAS] a S. Hilario.-- Instructibile mens essagitari. Nullo sensu. Legendum, Instructi . . . . . enses sagittarii. [ALLIX].--Mea symbola erat, emendandum esse, promoti militari modo instructi pilo et ense. Sagittarii prosequuntur. Hoc sensu: Promoti sunt ante matronas illas, qui militari modo pilo et ense instructi, tamquam prima acies procederent, sequente statim easdem acie altera sagittariorum. Et vero, cum proxima verba sint, Ita mediae inter cuneos armatorum ad supplicium deductae, manifestum inde est, Eratineum duas armatorum hominum catervas, ne dictae matronae de carnificum manibus raperentur, adhibuisse; unam, quae illis ad supplicii locum ducendis anteiret; alteram autem, quae subsequeretur. Et quod rursum diserte Mamertinus in gratiarum actione pro consulatu, Arma igitur, ait, et juvenes cum gladiis atque pilis non custodiae corporis sunt, sed quidam imperatoriae majestatis solemnis ornatus, id, inquam, aperto pariter indicio est, potuisse recte, secundum nostrum, arma primae turmae pila esse et enses, cum coaevus Mamertinus pila et gladios, quod idem est, de imperatoriis protectoribus loquendo, conjunxerit; itemque Ammianus initio l. XVII, in hunc modum, Quocirca forati pilis et gladiis cecidere complures.
 
 
-[0807A] {#pl.7.0807a}
+[807A] {#pl.7.807a}
 Inter cuneos armatorum. Qui omnes ergo pedites erant, contra quam paulo ante vir doctus ponebat. Cunei enim ex peditum multitudine in cunei formam redactorum constabant, ut ejusmodi cuneus in acie primo angustior, deinde latior procederet auctore Vegetio lib. II.
 
 
-[0807B] {#pl.7.0807b}
+[807B] {#pl.7.807b}
 Nec adultero impunitas promissa persolvitur. Id est: sed Judaeus ille, qui se cum matronis adulterium commisisse mentibus fuerat, data sibi prius fide ab Eratineo, non modo se nullas fictitii illius adulterii paenas laturum, verum omnia etiam flagitia, ob quae merito reus peragi plectique potuisset, falsi, quod dicturus erat, testimonii contemplatione condonatum iri, nequivit tamen promissa eorum impunitate gaudere. Is enim revera, quamvis omnis adulterii cum memoratis nobilibus foeminis admissi plane purus (unde noster in fine praecedentis capitis, « amicas ejus afficto adulterio damnat » ), ob alia utique facinora, sicut hoc capite positum, reus erat. « Ce misérable, qui s' était déclaré complice de leurs adultères, ne jouit pas de l' impunité promise. » [MAUCROIX].
 Aperuit omne mysterium. Hoc est, ut ista cum sequentibus cohaereant, aperire coepit; mussitando v. gr., aliquid, quod, qui propius adstabant, audiverint, vel etiam exclamando. Il decouvrit tout le mystère, inquiunt quotidie nostrates de verbo ad verbum; ut omnino mirer, Maucroixium vocem integram, ne simpliciter verteret, de suo adjecisse, il découvrit tout ce mystère d' iniquité.--Aperuit, leg. aperit. [TOLLIUS].
 
 
-[0807C] {#pl.7.0807c}
+[807C] {#pl.7.807c}
 Sub extremo spiritu inquit omnibus qui videbant, innocentes occisas esse testatur. Scripsisse Lactantium censeo: « Sub extrema spiritu inquieto omnibus qui videbant, innocentes occisas esse testatur. » Sub extrema scilicet hora. Nic. Heinsius. --Mihi videtur inquit delendum esse. [GRAEVIUS].-- Inquit. Haec vos παρέλκει, nisi forte legi debeat, inquirentibus. Ed. Oxo. 1684, item Cantabr.--Pro inquit lego inique. [GALE].-- Sub extremo spiritu inquit. Forte scriptum, sub extremo spiritu linquente. Malim tamen, sub extremo spiritu, ingemiscentibus omnibus, etc. [TOLLIUS] .--Emendabam, « et sub extremo spiritu inquies (vel inquietus) omnibus qui videbant, innocentes occisas esse testatur. » Ammianus certe lib. XXIX: « Procopius quidem inquies homo » etc., et Justinius, XLIV, 2: « Velocitas genti pernix, inquies animus. »
 
 ### CAPUT XLI.
 
 
-[0807D] {#pl.7.0807d}
+[807D] {#pl.7.807d}
 CAPUT XLI.
 Augusta vero. Valeria nempe, Galerii vidua. [PAGIUS].-- L' Impératrice Valeria. [MAUCROIX].
 Mittit ille legatos. Diocletianus scilicet ad Maximinum, quod ultimum ambo interpretes suppleverunt.
@@ -3442,7 +3441,7 @@ Is quoque imperfecta legatione. Legendum, perfecta legatione. NIC. HEINSIUS.--Co
 CAPUT XLII.
 
 
-[0808A] {#pl.7.0808a}
+[808A] {#pl.7.808a}
 Eodemque tempore. Lege: Eodem quoque tempore. [TOLLIUS] .--Ita etiam legendum esse suspicatur Columbus.
 Senis Maximiani. Herculii nempe. [PAGIUS].
 Senis. Quin et dudum, ne tibi forte sequentia imponant mortui. Testantur ultima verba capitis 30: « Ita ille Romani nominis maximus imperator (Maximianus Herculius) . . . . eliso et fracto superbissimo gutture, vitam detestabilem turpi et ignominiosa morte finivit. »
@@ -3451,73 +3450,73 @@ Et imagines. Forte deest illius propter sequentia.[SPARKIUS] , in Edit. Oxon. an
 Cum quo. Leg. ubicumque. [VOSSIUS].--Vir reverend. rescribit ubicumque, Editiones Oxon. et Cant. sive Vossium, sive alium intellexerint.--Suffragatur versio anglica, any where set up. Aliter vero, quodque malim, Cuperus.
 
 
-[0808B] {#pl.7.0808b}
+[808B] {#pl.7.808b}
 Senes ambo. Herculius scil. et Diocletianus. [PAGIUS].--Recte. Sed Herculius quidem jam sat diu, ut tantum monebam, fato functus: Diocletianus vero adhuc vivus vidensque. De ambobus porro, pariter vivis, noster supra cap. 12: « Qui dies cum illuxisset, agentibus consulatum senibus ambobus, octavum et septimum; » brevius autem capite 20, « Maximianus (Galerius) postquam, senibus expulsis, quod voluit, effecit, » etc.
 Cum videret vivus. Diocletianus nempe, initio praecedentis captis nominatus, et cujus nomen hic loci merito repetitum ab auctore tralationis anglicae ad hunc modum, Diocletian seeing this affront.
 Quod nulli unquam Imperatorum acciderat. Alias enim damnatorum principum imagines solemne erat dejicere, lutare, et scalis Gemoniis inferre, ut ex Plutarcho probat Casaubonus. Edit. Oxon. et Cant.
 Duplici aegritudine affectus. Mentis nimirum et corporis. Corpus enim indubie morbo aliquo laborabat, quando tam irreverenter agi coeptum est cum communibus Diocletiano et Herculio imaginibus. Confer Cuspiniani verba, quae Baluzius protulit.
 
 
-[0808C] {#pl.7.0808c}
+[808C] {#pl.7.808c}
 Jactabat se huc atque illuc. Ad exemplum lugentis amicum Pelidae; de quo Juvenalis. [TOLLIUS].
 Viginti annorum felicissimus Imperator. Locus caute et benigne accipiendus; quoniam vel jam ante decimum nonum plane affectum felicitas a Diocletiano recesserat, vel brevi utique post vigesimum inchoatum recessit. Recesserat quippe, non modo priusquam Diocletianus vicennalia ageret (quae quidem prima die vigesimi anni, aut ad summum post duos menses ejusdem anni recentissime elapsos, celebrata sunt); sed etiam antequam ad eorum celebrationem Diocletianus ex urbe Nicomedia Romam ire fuisset aggressus. Noster enim supra disertissimis verbis: « Hoc igitur scelere perpetrato Diocletianus, cum jam felicitas ab eo recessisset, perrexit statim Romam ut illic vicennalium diem celebraret, qui erat futurus ad duodecimum kalendas Decembres: » adeo ut cum id itineris longissimum fuerit, et jam tum felicitas a Diocletiano, quando susceptum est, recessisset, Diocletianus manifeste felicissimus esse decurrente adhuc decimo nono imperii anno desiverit. Quomodo ergo viginti annorum felicissimus imperator, si stricte loquendum est? Adeatur de aliis difficultatibus Cuperus.
 
 
-[0808D] {#pl.7.0808d}
+[808D] {#pl.7.808d}
 Ad humilem vitam dejectus adeo et proculcatus injuriis, atque in odium vitae dejectus. Quis credat, codem in versu bis disertissimum Scripto rem eadem voce dejectus esse usum? Nic. Heinsius conjiciebat in priori loco scribendum esse, ad humilem vitam redactus. Sed cum in odium vitae dejici vix ferant aures Latinae, cum optime dicatur ad humilem vitam dejici, censeo scribendum esse, in odium vitae deductus. [GRAEVIUS] .
 Dejectus adeo. Imo tribus vocibus, dejectus a Deo. Boherellus, item Gale; quae et nostra jamdudum erat conjectura.
 
 
-[0809A] {#pl.7.0809a}
+[809A] {#pl.7.809a}
 In odium vitae dejectus. Malim, adductus. Vox enim dejectus statim praecessit. [TOLLIUS].
 Corrigo, deductus. [GALE].--Emendo, devectus. [BOHERELLUS] .--Praefero, tam quoniam caeteris minus distat a vulgato dejectus, quam quoniam, cum de eo agatur, qui aliquando imperator extitit, elegans eo pacto fuerit oppositio, licet tacita, inter Diocletianum provectum olim ad principale fastigium (nam sic noster, capite 4: Quasi hujus rei gratia (Decius) provectus esset ad illud principale fastigium) et eumdem Diocletianum usque ad odium vitae devectum.
 Fame atque angore confectus est. Alii eum morbo aquae intercutis extinctum ferunt, alii veneno, Suidas suspendio. Ut ut se res habeat, periisse eum constat anno 312, ante nuptias Licinii et Constantiae. Ubi Victorem redarguit Baluzius, qui Diocletianum ad festivitatem illam vocatum venenum hausisse asserit, eo quod mortem suspectaret dedecorosam. Edit. Oxon. et Cant. addente ultima, Vid. Valesii Annot. in Eccles. Hist. Socrat. lib. I, cap. 2.
 
 
-[0809B] {#pl.7.0809b}
+[809B] {#pl.7.809b}
 Creditum hactenus, Diocletiani mortem hoc anno (316) contigisse; ita enim scriptum a Zozimo, auctore Chronici Alex. et Idacio in fastis, qui sub hujus anni consulibus habet, Diocletianum diem functum esse in Salona 3 nonas decembris. Sed post librum Lactantii de Mortibus persecutorum in lucem emissum, eum initio anni trecentesimi decimi tertii interiisse, non dubitandum, cum Lactantius statim ac mortem ejus narravit, de interitu Maximini locuturus, capite 43 dicat: « Unus jam supererat de adversariis Dei, cujus nunc exitum ruinamque subnectam. Diocletianus itaque ante Maximinum extinctus . . . Victor autem in Epitome, quoad annum mortis, Lactantio suffragatur, licet in mortis genere discrepet: « Vixit, inquit, (Diocletianus) annos sexaginta octo, ex quibus communi habitu prope novem egit. Morte consumptus est, ut satis patuit, per formidinem voluntaria. Quippe cum a Constantino atque Licinio vocatus ad festa nuptiarum, per senectam, quominus interesse valeret, excusavisset, rescriptis minacibus acceptis, quibus increpabatur Maxentio favisse, et Maximino favere, suspectans necem dedecorosam, venenum dicitur hausisse. » Quod ultimum fama tantum a Victore narratum, valde incertum. Sed quoad caetera, inter Lactantium et Victorem convenit, non solum Diocletianum et Maximianum anno trecentesimo quinto abdicasse, ut suo loco ostendi: sed etiam Diocletianum anno 313, ante Licinii nuptias et Maximini obitum sublatum fuisse. Nam ab anno 305, ad annum 313, utroque extremo incompleto pro integro numerato, anni sunt novem, quibus Diocletianus privatam vitam duxit. [PAGIUS].
 
 ### CAPUT XLIII.
 
 
-[0809C] {#pl.7.0809c}
+[809C] {#pl.7.809c}
 CAPUT XLIII.
 Unus jam supererat de adversariis Dei. Maximinus nempe, secundum hanc adjectionem Anglicam, Namely Maximin. Maximinus Daza. Edit. Oxon. et Cant.--Recte omnes; quanquam, quod miraberis, in hoc toto capite, ubi ex professo, nec paucis de Maximino disseritur, ne semel quidem Maximini nomen cernatur. Sed quos noster utique adversarios Dei nuncupavit, Maucroixius non male adversarios Christianorum interpretatus est. Et Baluzius porro, cum eorumdem Dei adversariorum catalogum texeret, nullo loco Constantinum Chlorum caeteris accensuit, quod contra clarissimum Meldensem episcopum observamus.
 
 
-[0809D] {#pl.7.0809d}
+[809D] {#pl.7.809d}
 Exitum. Exitium. Editio Aboensis, incerta causa, vel auctore. Nihil enim de istac emendatione Columbus in suis notis. Certum est, undecumque veniat, non esse contemnendam, et exitium quoque optime cum ruina conjungi. Sed quidni interim vulgata lectio melius servetur, ob consimilem locum primi capitis: « Qui templum sanctum everterant, ruina majori ceciderunt; qui justos excarnificaverant, coelestibus plagis et cruciatibus meritis nocentes animas profuderunt . . . . . De quo exitu testificari placuit, ut, etc. »
 
 
-[0810A] {#pl.7.0810a}
+[810A] {#pl.7.810a}
 Quia praelatus ei a Maximiano fuerat, etc. Quando scilicet Galerius Maximianus, qui certo certius hujus loci Maximianus est, Licinium, praeterito Maximino, imperatorem nuncupavit. Unde noster initio cap. 32: « Nuncupato igitur Licinio imperatore, Maximinus iratus, nec Caesarem se, nec tertio loco nominari volebat; » paucisque interjectis: « et praescriptione temporis pugnat, se priorem esse debere, qui prior sumpserit purpuram. »
 A Maximiano A Galerio. [MAUCROIX]. Quoiqu' il eût conçu de la jalousie contre Licinius, que Galérius lui avait préféré.
 Licet nuper cum eo amicitiam confirmasset. Illam nempe, de qua noster cap. 36. « Sed conditionibus certis pax et amicitia componitur, et in ipso freto foedus fit, ac dexterae copulantur. »
 Et ipse Legatos, etc. Quid et ipse hoc loco sit, non assequor, cum nulla de quoquam praecesserit mentio, qui prior legatos ad urbem Romam miserit. Emendo igitur: Eo ipse, hoc est, Ideo ipse; vel Eo ipso, hoc est, Ob id ipsum, legutos, et quae deinceps; nec dissimili ratione Cicero in De Finibus: Hoc ipso, quod adest.
 
 
-[0810B] {#pl.7.0810b}
+[810B] {#pl.7.810b}
 Ad urbem misit. Romam misit. Versio anglica.--Misit. Rectius, mittit. [TOLLIUS].
 Occulte. Euseb. Hist. Eccles. lib. VIII, capite 14:Πρὸς τὸν ἐπὶ Ῥώμης φιλίαν κρύβδην σπενδόμενος. Edit. Cant.
 Scribit etiam familiariter. Id est, amice; ut sensus sit Maximinum non amicitiam tantum Maxentii postulasse, sed verba simul amicissima in eam rem adhibuisse. Maucroixius: avec beaucoup d' honnêteté. Quasi latina sint: Cum multo verborum honore, vel verbis honorificentissimis. Sed est certe τὸ familiariter in mille locis huic similibus amicitiae vox, non honorificentiae. Terentius, verbi gratia, in Heaut. act. I, sc. 1: Tamen vel virtus tua me, vel vicinitas, Quod ego in propinqua parte amicitiae puto, Facit, ut te audacter moneam, et familiariter. Cicero de Amicitia: « Nihil enim turpius, quam cum eo bellum gerere, quocum familiariter vixeris. » Plinius denique in epistolis: « Ipse sum testis, familiariter ab eo dilectus. »
 
 
-[0810C] {#pl.7.0810c}
+[810C] {#pl.7.810c}
 Fit amicitia. Paucissimis nimirum, uti solet, initio consciis et participibus; adeoque, dicere liceat, intra privatos parietes.
 Utriusque imagines simul locantur. Statim nempe post illius amicitiae conciliationem, in publicum rei testimonium, simulque Maxentiani de re ipsa gaudii.
 Maxentius tanquam divinum auxilium libenter amplectitur. Quid amplectitur? An Maximini societatem, sicut supplevit Maucroixius? Maxence regardait cette alliance comme un secours envoyé du ciel. Sed Maximini ergo societas nominata fuisset in praecedentibus, ut e communi posset repeti. At ibi solam Maxentii societatem memoratam videmus. An Maximini legatos? vel, cum anglica versione, oblatam Maximini amicitiam? Verum jam noster de Maximini legatis et amicitia loquendi finem fecit in antecedentibus, et ad collocatas simul Maximini Maxentiique imagines transivit his verbis: Recipiuntur legati benigne, fit amicitia, utriusque imagines simul locantur. Missas igitur Maximini imagines libenter et tanquam divinum auxilium amplexus sit potius ex nostri mente Maxentius, quam aliud quidvis, si verum praesentis loci sensum inquiramus: Maxentius tanquam divinum auxilium libenter amplectitur. Praesertim cum Romanis, verbi gratia, solemne esset Pessinuntium simulacrum tanquam divinum auxilium respicere: unde Herodianoτὸ ἄγαλμα Διοπετὲς vocatum. Et missae porro Maximini imagines ad Maxentium, si quae nunc posuimus bene vera sunt, uti olim Constantinus imaginem suam ad Galerium miserat, sed non pari modo acceptae. Nam Galerius utrum illam Constantini susciperet, deliberavit diu, sicut cap. 25 vidimus, et in eo pene res fuit, ut illam et ipsum, qui attulerat, exureret; et suscepit denique admodum invitus. Verum Maxentius Maximianas e contrario tanquam divinum auxilium amplexus est.
 
 
-[0811A] {#pl.7.0811a}
+[811A] {#pl.7.811a}
 Jam enim bellum Constantino indixerat. Anno nempe 311. Nam bellum inter Constantinum et Maxentium, non anno 312, sed praecedenti inchoatum; cum auctor incertus panegyrici Constantino dicti, c. 21, testetur, eam expeditionem annuam fuisse; et Eutropius lib. X: « Id bellum quinto Constantini anno commotum esse. » At quintus Constantini annus die 24 Julii, anno Christi 311, absolutus est, eoque proinde anno bellum Maxentianum inchoatum. Recte autem Lactantius: « Jam enim (Maxentius) bellum Constantino indixerat; » licet contra laudato loco Eutropius: « Quinto Constantinus imperii anno bellum adversus Maxentium civile commovit. » Nam bellum illud revera a Maxentio indictum fuisse, etiam Zozimus, lib. II, nos docuit his verbis: « Maxentius occasiones gerendi adversus Constantinum belli quaerebat, seque dolere propter obitum patris sui simulans, cui mortis causam Constantinus praebuisset . . . » Et Nazarius in Panegyrico Constantino Aug. dicto, c. 9, 10, 11 et 12, illud etiam bellum Maxentio imputat, et Constantini prudentiam ad illud evitandum pluribus laudat. Ex Pagii Critica Baroniana, ad annum Christi 312, num. 2.
 
 
-[0811B] {#pl.7.0811b}
+[811B] {#pl.7.811b}
 Senem illum. Id est, vertente Maucroixio, senem Maximianum, de quo certe agitur, et qui alias pater fuit Maxentii.
 Intestabilem (vel exitiabilem ), etc. Hoc est, detestabilem et invisam. Edit. Oxon. anni 1680, item Cant. ad discordiam, quae proxime nominatur, referendo.--Hoc est, detestabilem et invisum. Edit. Ox. an. 1684, quod, si menda non sit typographica, ad senem illum pertinet.-- Intestabilem. Leg. detestabilem. [VOSSIUS]. Item Gale, ad instar, inquit, τοῦ detestabili, in fine cap. 49.--Sed intestabilis quoque apud Sallustium, pro detestabili et execrando legitur. Locus est: « Nisi, quia illi in tanto malo turpis vita integra fama potior fuit, improbus intestabilisque videtur. » -- Intestabilem. Cum in manuscripto sit xtabilem, legendum censeo: « inexpiabilem finxisse discordiam. » [GRAEV].
 
 
-[0811C] {#pl.7.0811c}
+[811C] {#pl.7.811c}
 Finxisse discordiam cum filio. Artes istius modi jam a temporibus Tarquinii Superbi notae fuere; nec dissimile, quod in vita Augusti apud Suetonium legitur.[TOLLIUS] .
 Sed id falsum. Nec id falsum. [GALE].--Plane contra sequentia; quod non capio. Quinam enim sibi vere ac filio totius orbis imperium vindicare voluit Maximianus Herculius, si, ex sequentibus, id propositi habebat, ut et filio, et caeteris extinctis, se ac Diocletianum restitueret in regnum? Utinam ergo mentem suam explicasset vir doctissimus!
 
@@ -3526,75 +3525,75 @@ CAPUT XLIV.
 Jam mota, etc. Ab anno nempe 311, ut pluribus modo notatum.
 
 
-[0811D] {#pl.7.0811d}
+[811D] {#pl.7.811d}
 Inter eos. Obscure dictum; pro quo planissime Interpretes: « Inter Maxentium et Constantinum. »
 Patris sui exercitum receperat a Severo. Vide Constantini orationem ad Sanctorum coetum, cap. 25, et Valesii annot. ibid. Edit. Cantab.
 Patris sui. Maximiani. [MAUCR].
 Suum proprium. Locutio melioris latinitatis amatoribus non praetermittenda; quippe quorum nonnullos vel de ista numismatis, quod ante triennium profugorum, quos vocant, nomine in hac Trajecto cusum est, dubitare viderim, OMNES. UT. PROPRIA. VISCERA. EXCEPTI. quasi nimirum vitiosus inesset Gallicismus. Sed ne quidem apud Latinos, ut apparet, suus proprius loquendi genus vitiosum fuit. Firmant sequentia exempla. Julius Capitolinus in Antonino Pio: « In suis propriis fundis vixit varie ac pro temporibus. » Lactantius lib. V Instit., cap. 11: « Alii suo proprio adversus justos odio. » Vopiscus in Firmo: « Marius Maximus . . . . Avidium . . . . non suis propriis libris, sed alienis innexuit. » Imo Cicero ipse de Oratore: « Crassus sua quadam propria, non communi oratorum facultate; » et ad Terentiam cum possessivo pronomine primae personae: « Ipsa calamitas communis est utriusque nostrum: sed culpa mea propria est. Idem tamen alibi, quod non negandum, copulam interposuit. Sic in Tuscul. Quaest. « Propriis et suis argumentis quaeque res tractanda. »
 
 
-[0812A] {#pl.7.0812a}
+[812A] {#pl.7.812a}
 De Mauris atque Italis nuper extraxerat. Lege exstruxerat. Sic supra, cap. 12: Acie structa. [TOLLIUS].--Emendo, contraxerat, [GALE].
 Maxentiani milites praevalebant. Colligebam non ita diu, ex subjecto Justini loco 17 , ubi perpetua conspicitur oppositio inter superstites Alexandri pedites et equites, nunquam τὸ militibus consentiunt Justino aliud esse posse in ejus verbis, quam peditibus consentiunt, adeoque Latinos interdum militum vocabulo pedestres copias ab equestribus distinctas significasse. Idque multa Livii loca similiter adstruere, viri docti ante nos observarunt. Sed procul dubio nihil est, quod hic Maxentianorum militum notationem eo modo restringat. Intelligantur ergo potius Maxentii copiae pedestres et equestres simul, ex usu vocis notissimo ac vulgatissimo. Hortatur (Alexander) milites suis scribere, inquit, verbi gratia, Justinus, lib. XII, cap. 5, cum non solos pedites, qui de se durius opinarentur, cognoscere vellet Alexander, sed equites quoque. Idem historicus alibi: « Inde, ait, hostem petens (Alexander) milites a populatione prohibuit; » intellectis citra controversiam non solis triginta duobus mille peditibus, qui in Alexandri exercitu erant, sed et ejusdem quatuor mille equitibus, ut sequentia ostendunt. Adde nostri locum, qui capite 45 non procul ab initio legitur, simulque Cuperum.
 
 
-[0812B] {#pl.7.0812b}
+[812B] {#pl.7.812b}
 Ad utrumque paratus. Eventum puta peremptorium, citam mortem, aut victoriam laetam, juxta illud Horatii: Concurritur, horae Momento cita mors venit, aut victoria laeta. Firmat Justini locus, lib. VI, cap. 7: « Nam ut videre, inter quae, et pro quibus starent, aut vincendum sibi, aut moriendum censuerunt. » Quin et ista Ciceronis epistola ad Toranium luculentus est hujus loci commentarius. « Etsi, cum ad te scriberem, aut appropinquare exitus hujus calamitosissimi belli, aut jam aliquid actum et confectum videbatur, tamen quotidie commemorabam, te unum in tanto exercitu mihi fuisse assensorem, et me tibi, solosque nos vidisse, quantum esset in eo bello mali, in quo, spe pacis exclusa, ipsa victoria futura esset acerbissima, quae aut interitum allatura esset, si victus esses, aut, si vicisses, servitutem. Itaque ego, quem tum fortes illi viri et sapientes Domitii et Lentuli timidum esse dicebant (et eram plane; timebam enim, ne evenirent ea, quae acciderunt), idem nunc nihil timeo, et ad omnem eventum paratus sum. Cum aliquid videbatur caveri posse, tum id negligi dolebam: nunc vero, eversis omnibus rebus, cum consilio profici nihil possit, una ratio videtur, quidquid evenerit, ferre moderate, praesertim cum omnium rerum mors sit extremum. »
 
 
-[0812D] {#pl.7.0812d}
+[812D] {#pl.7.812d}
 Constantin résolu à tout ce qui en pourrait arriver. [MAUCROIX].-- Having resolved to put all to hazard, versio anglica.
 Pontis Mulvii. Hodie, Ponte-Mole. [MAUCROIX].-- Mulvii. Milvii. [PAGIUS].--Leg. Milvii. Editio Cant.--Leg. Mylvii. [ALLIX].
 
 
-[0813A] {#pl.7.0813a}
+[813A] {#pl.7.813a}
 Ad sextum kalendas novembris. Scribe, a. d. sextum, etc. [TOLLIUS].--Maxentius, ut ex Lactantio liquet, 6 kalendas novembris, id est, 27 octobris, imperator Romae appellatus est . . . . Suspicatus alias fueram, locum mendosum esse, ac legendum, ad quintum kalendas novembris. Sed locus libelli de praefectis Urbi, 6 kalendas novembris, Annius Anulinus dies 34, P. V. hanc suspicionem tollit. [PAGIUS].
 Maxentium vicit Constantinus 6 kalendas novembris, auctore Lactantio. Nec longe abit kalendarium Constantii a Bucherio editum. In eo enim ad 5 kalendas novembris habemus: Evictio Tyranni; ad 4, Adventus Divi; si tamen tyranni nomine Maxentius potius, quam Licinius sit intelligendus, ut est sane verisimillimum. [DODWELLUS].
 In veteri quidem kalendario Constantio imperante scripto, ad 5 kalendas novembris habetur: Evictio tyranni; ad 4 vero ejusdem mensis: Advent. divi; sed haec verba non de Maxentio et Constantino, sed de Licinio et Constantino intelligenda, ut ex libello de Praefectis Urbi manifestum fit. In eo enim ad annum Christi 312 dicitur, 5 idus februar. Aradium Rufinum praefectum Urbi creatum esse, et 6 kalendas novembris Annium Anulinum. Quare 6 kalendas novembris Maxentius devictus, et alter Urbi praefectus a Constantino renuntiatus. Neque aliter locus ille explicandus. Falluntur ergo, quicumque verba laudata kalendarii Constantiani de Maxentio interpretanda volunt. PAG.
 
 
-[0813B] {#pl.7.0813b}
+[813B] {#pl.7.813b}
 Quinquennalia terminabantur. Id est, notante Maucroixio, quintus annus regni Maxentii. Cinquième année du règne de Maxence. Quibus ista versionis anglicae consentiunt: « The 27 of October was now near, which was the Anniversary of Maxentius' s coming to the empire: and now his fith year was almost out. » -- Quinquennalia terminabantur. Quae solemnia die imperii natali celebrari mos erat. [PAGIUS]. --Lactantius nos docuit diem sextum kalendas novembris, seu diem vicesimum septimum octobris, imperii maxentiani natalem fuisse, cum imperatores eo die quinquennalia et id genus festa celebrarent, quo imperium inierant. Idem alibi.
 
 
-[0813C] {#pl.7.0813c}
+[813C] {#pl.7.813c}
 Commonitus est in quiete. Proprium hoc verbum. Moneri enim dicuntur, quibus Deus aliquid per somnium imperat. Vide Inscript. Antiq. [TOLLIUS].
 Coeleste signum Dei. Mira periphrasis crucis; nisi si ita explicare lubet, in coelo visum Constantino signum, seu imaginem crucis, ut aliqui tradidere 18 . Stratagema hoc Constantini non minus scitum, quam illud Philippi Macedonis, quo sacrilegos Phocenses protrivit. [TOLLIUS].-- Coeleste signum Dei. Le signe adorable de la croix. Id est, adorandum signum crucis.[MAUCROIXIUS] . Liberiore profecto paraphrasi, et quae interpretem partium studio nimis addictum spiret.-- The Divine Marck, the Sign i of the Cross, tralatio anglica; quasi dicas, Divinum insigne, Signum crucis.
 Atque ita praelium, etc. Id est, atque deinde, vel atque postea. Non enim Christo mens fuit, ut Constantinus praelium eo ipso tempore, quo coeleste Dei signum notaturus erat in scutis, committeret, adeoque si planius loqui oportet, inter notandum: sed notaret ut primo; postea vero, notatis semel dicta littera clypeis, praeliaretur. Confer quae superius observavimus, item istum Spartiani locum in Severo. « Cincium Severum calumniatus est, quod se veneno appetisset, atque ita interfecit, » pro, deinde interfecit, uti res clamat, et pridem monuit Erasmus. Vide rursum quae ad verba capitis 49: Et sic hausit venenum, dicemus.
 
 
-[0813D] {#pl.7.0813d}
+[813D] {#pl.7.813d}
 Et transversa x littera summo capite circumflexo, Christo in scutis notat. Haec, inquit Baluzius, ita intelligenda sunt, ut Christi Monogramma circumflexum fuerit in capite Labari, ut videmus in nummis veteribus. Ed. Ox. et Cant.-- Et transversa x littera. Malim, Et transversam x litteram. [BOHERELLUS].--Distinguo, Et transversa x littera, summo capite circumflexo, Christo in scutis notat. [GALE].--Optime vir perillustris correxit: Transversae x litterae summo capite circumflexo Christum in scutis notat. [TOLLIUS].
 
 
-[0814A] {#pl.7.0814a}
+[814A] {#pl.7.814a}
 Christo. Christum, Editio aboensis; quod ego quoque legendum conjeceram.-- « Et fit peindre sur ses boucliers un x avec un accent circonflexe, qui signifie Jéesus-Christ. » [MAUCROIX].--Negligentius dictum. Accurate enim loquendo, circumflexa littera x non Jesus Christus, Ἱησοὺς Χριστὸς, sed Χριστὸς tantum, Latine Christus per compendium notatur.-- « And ordered theletter x with the letters of the name of Christ mixed in a Monogramme, to be drown on all their shields, » versio anglica.
 Sine Imperatore. Sine Maxentio, versio anglica.
 Pari fronte concurrit. Concurrere in mille locis pugnare, seu praeliari est. Horatius v. gr. in laudatis ante versibus: Militia est potior. Quid enim? Concurritur: horae Momento cita mors venit, aut victoria laeta. Et Justinus, lib. III, cap. 5: « Itaque tantis animis concursum est, ut raro nunquam cruentius praelium fuerit. » Sed tamen saepe alibi eadem vox simul aliquo currere, vel citato gradu iter emetiri valet. Ita eodem libro et capite Justinus: « Lacedaemonii quoque eo conspiratius ad arma concurrunt. » Et noster cap. 45: « Maximinus exercitum movit e Syria hyeme quam cum maxime saeviente, et mansionibus geminatis in Bithyniam concurrit debilitato agmine. » Accipio autem hic pari fronte concurrere, pro, eadem fiducia et alacritate, qua contra te veniant hostes, obviam illis ire: ut necdum scilicet de pugna utriusque exercitus sermo sit, qui mox tantum his verbis inchoabitur, Summa vi utrinque pugnatur, verum proprie de motu Constantini militum, qui ipsi quoque confidenter et festinanter contra Maxentianos ex adverso procedentes procurrerint; nec sit denique hic loci minor differentia inter concurrere et pugnare, quam apud Justinum lib. IX, cap. 8, inter procurrere in hostem, et manum conserere, hac pericope: Patri mos erat etiam de convivio in hostem procurrere, manum conserere, etc. quae duo certe plurimum differunt.
 
 
-[0814C] {#pl.7.0814c}
+[814C] {#pl.7.814c}
 Et dux increpitatur. Et Maxentius increpitatur. Interpretes.
 Velut desertor salutis publicae. Ut quisque scilicet salutem partium, quas sequitur, vocare solet salutem publicam. Atque talis desertor fuit postea justissimo Dei judicio dux ille, idemque persecutor, qui cum in acie, cui intererat, aliter rem geri quam putabat videret, projecit purpuram, et sumpta veste servili fugit, ac fretum trajecit, ut in exercitu pars dimidia prostrata sit, altera vero vel dedita, vel in fugam versa, quod deserendi pudorem desertor imperator ademisset. Eum autem sequentia tibi capite 47, Maximinum nominabunt.
 
 
-[0814D] {#pl.7.0814d}
+[814D] {#pl.7.814d}
 Cumque repente populus Circenses enim natali suo et debita voce subclamat. Aliqua verba desunt. [PAGIUS].--Locus mutilus. [ALLIX].--Ita supplenda et distinguenda sunt haec verba, « Cumque repente populus, (Circenses enim natali suo celebraverat), » etc. Edit. Oxon. et Cant.
 Cumque repente. Legendum: Cum repente. [BOHERELLUS].--Loco misere corrupto sic sanitatem restitui posse censebat Nic. Heinsius, si legatur: « Cunctusque repente populus, Circenses enim natali suo edebat, una voce subclamat. » [GRAEVIUS].--Lege: « Cum repente populos (Circenses enim natali suo edebat) una voce subclamat. » Natalis hic est dies, quo imperium susceperat, quem paulo ante imminuisse dixit: ubiτὸ imminere de proxime sequenti die accipiendum est. Sic supra cap. 35: Kalendis Martiis impendentibus, dixit; id est proxime sequentibus. Die vero illo natali quinquennalia terminata dicit noster, id est, primum imperii quinquennium finitum: quo exacto, ludi demum fiebant ipso die natali, qui primus alterius quinquennii sequentis. Frustra sunt, qui vocem quinquennalia aliter explicant, et pro ipsa festi solemnitate capiunt. [TOLLIUS].--Reponebam: « Tumque, vel tuncque repente populus, Circenses enim natali suo dabat, edita voce subclamat Constantinum vinci non posse; » ut ex duabus vocibus dabat, edita, nullo sensu debita ab imperito et praecipiti librario factum fuerit. « Circenses dare, ut natalia dare, Ciceroni; et munus dare magnificentissimum, Plinio. Edita autem voce, sicut idem Cicero lib. II Tusc.: « Quas hic voces apud Sophoclem in Trachiniis edit? » Firmat nativa vis verbi subclamandi, seu, ut alii scribunt, succlamandi, quod proprie acclamare est. Livius lib. VI, ab urbe condita: « Obsecro vos, . . . putate me ex media concione unum civem succlamare. » Idem lib. III: « Haec Virginio vociferanti succlamabat multitudo, nec illius dolori, nec suae libertati se defuturos. » Circenses porro (supple, ludi ) ex anglica versione sunt Hippodromi spectacula: « the spectacles of the Hippodrome. »
 
 
-[0815B] {#pl.7.0815b}
+[815B] {#pl.7.815b}
 Qua voce. Legendum: Hac vel Ea. Editiones Oxon. et Cant.--Retine, Qua. [BOHERELLUS].
 Libros Sibyllinos inspici, Le livre des Sibylles. [MAUCROIX]; id est, Sibyllarum librum, numero singulari, contra quam omnino oportebat. Adi, v. gr. Lactantium de Falsa religione, capite 6. Rectius ergo versio anglica: The Sibylline books.
 Hostem Romanorum. Perplexa locutio, cujus mysterium aperit Cuperus.
 Pons a tergo ejus scinditur. Quin et illius jussu, si Maucroixio credendum, ut vincendi necessitas animos suo exercitui adderet. Il fit rompre le pont après lui, afin que la nécessité de vaincre donnât plus de courage à son armée. Sed videntur sane sequentia plurimum adversari: « Ipse in fugam versus properat ad pontem, qui interruptus erat; » cum nullo modo verisimile sit, Maxentium alia de causa ad eum pontem, elabendi gratia, properasse, quam quia non interruptum credebat. Quod si revera probabile, non interrumpi ergo jusserat.
 
 
-[0815C] {#pl.7.0815c}
+[815C] {#pl.7.815c}
 Et manus Dei supererat aciei. Locus male affectus: quod vel ipsaeliberiores interpretum versiones non leviter monent. Mais Dieu favorisait Constantin. Maucroix. Hoc est, sed Deus favebat Constantino.-- And the hand of God appeared over the Armies, tralatio anglica. Ad verbum, et manus Dei apparuit super exercitus.--Legendum forte: Et manus Dei suberrat aciei. Id est, sese huc et illuc per pugnantium ordines extendit, vim suam latenter contra Maxentii milites exerens. Acies enim saepe pugna, seu praelium est. Cicero ad Torquatum: « Nam etsi quem exitum acies habitura sit, divinare nemo potest, tamen et belli exitum video. » Et 2. Tuscul.: « Non sentiunt viri fortes in acie vulnera. » Suberrare autem aciei, ut apud Claudianum suberrare montibus, his versibus: Indigetes fluvios Italis quicumque suberrant Montibus, Alpinasque bibunt de morte pruinas.
 
 
-[0815D] {#pl.7.0815d}
+[815D] {#pl.7.815d}
 Maxentianus proterretur. Scilicet, miles. Malim tamen plurali numero, Maxentiani proterrentur. [TOLLIUS].
 Maxentianus. Imo, Maxentiana, acies nempe. [BOHERELLUS].
 Proterretur. Proteritur. [GALE].-- Maxentius was beat, Burneti versio; ut plane videatur utramque manuscripti vocem hoc pacto emendasse: Maxentius proteritur.
@@ -3602,25 +3601,25 @@ Litteras deprehendit. Inter Maxentii chartas scilicet: Among Maxentius es Papers
 Statuas et imagines invenit. Imperatorias nempe, quas Maximinus Maxentio miserat. Eadem. --Adde quae nos supra de statuarum et imaginum discrimine partim diximus, partim indicavimus.
 
 
-[0816A] {#pl.7.0816a}
+[816A] {#pl.7.816a}
 Senatus Constantino virtutis gratia primi nominis titulum decrevit, quem sibi Maximinus vindicabat. Quod Caesar ante Constantinum creatus fuisset. [PAGIUS].-- The Senat did Constantine the honour to order his name to be put first in order, before the other Emperours. Anglica versio, hoc sensu: Senatus in Constantini honorem decrevit, ut ejus nomen caeterorum imperatorum nominibus praeponeretur. Puta, in edictorum praefatione.--Non video ego, ut ingenue dicam, qua ratione eum sensum latina verba ferant. Corrigerem igitur libenter: « Senatus Constantino, virtutis gratia, primi numinis titulum decrevit, quem sibi Maximinus vindicabat, » hoc est, titulum, seu epithetum Maximini, quod a Maximino usurpabatur, et una semper fuit a praecipuis Jovis appellationibus; ut in posterum nempe Constantinus haud simpliciter Imperator, sed Imperator Maximus, et Constantinus Maximus vocaretur. Firmat finis capitis, ubi non, Cognito deinde senatus decreto sic exarsit (Maximinus) dolore, ut inimicitias aperte profiteretur (et) convicia jocis mixta adversus imperatorem primum, vel primi nominis diceret, reperies, sed adversus imperatorem Maximum. Firmant secundo non paucae inscriptiones Gruterianae collectionis, quas Romani in Constantini honorem post debellatum Maxentium in publico proposuerunt. Ista, puta, Arcus Constantini qui etiamnum Romae visitur:
 
 
-[0816B] {#pl.7.0816b}
+[816B] {#pl.7.816b}
 IMP. CAES. FL. CONSTANTINO MAXIMO. P. F. AUGUSTO. S. P. Q. R.
 Firmat denuo, quod non tantum memorata appellatio, Maximus, unus ex Jovis titulis per ea tempora extiterit, ut Maximini rescriptum ad civitatum decreta contra Christianos, et innumerae insuper inscriptiones testantur, sed quod iisdem etiam temporibus Jupiter primum numen Romanorum fuerit, ut inscriptiones quoque mille locis ostendunt. Firmat denique, quod cum in antecedentibus Galerium Maximianum novies sibi Maximi titulum arrogare viderimus, Germanicus Maximus, Aegyptiacus Maximus, Thebaicus Maximus, et sic de reliquis, nihil credibilius sit quam Maximinum, Galerii exemplo, idem sibi epithetum tali aliqua ratione vindicasse, vel simpliciter etiam Maximi titulum affectasse. Consultant ea de re numismata, qui possunt.
 
 
-[0816C] {#pl.7.0816c}
+[816C] {#pl.7.816c}
 Senatus Constantino virtutis gratia primi nominis titulum decrevit. Inde pro auctoritate egit cum Maximino Constantinus. [DODWELLUS].--Postquam Constantinus decreto senatus primi nominis titulum accepit, quem sibi Maximinus arrogabat, quod Caesar ante Constantinum creatus fuisset, pro auctoritate egit cum Maximino, qui ideo illas ad Sabinum litteras hoc anno (312) scribere coactus est, quas Baronius in annum sequentem perperam confert. [PAGIUS].
 Ad quem victoria liberatae urbis cum fuisset allata, etc. Id est, ni fallor, ad quem cum liberatae urbis Romae nuntius, hactenusque victricis, quod quam victoriam Constantinus de Maxentio reportaverat, populus Romanus suam duxerat, fuisset allatus, haud aliter accepit Maximinus, quam si ipse victus fuisset. Revera enim eam victoriam gavisi tandem solideque Romani, tanquam ipsimet vicissent. Hinc in antecedentibus: « Confecto tandem acerbissimo bello, cum magna senatus populique Romani laetitia susceptus imperator Constantinus. » Planum certe allatam victoriam, allatum de reportata victoria nuntium eleganter significare; satisque agnoverunt interpretes, etsi quomodo liberatae urbis victoria afferri vere potuerit, cum non vere ipsa, sed e contrario Constantinus adversus illam et Maxentium pugnans vicisset, haud explicuerint.
 
 
-[0816D] {#pl.7.0816d}
+[816D] {#pl.7.816d}
 La nouvelle de ce grand événement ayant été portée à Maximin. [MAUCROIX]. Id est, cum magni illius eventi nuntius allatus fuisset ad Maximinum.-- Who was as much struck with the news that was brought to him of Romes being thus freed from tyranny, as of it had been a defeat given himself, versio anglica. Hoc est, qui (Maximinus) cum ad eum nuntius de Roma tyranni imperio liberata fuisset allatus, non aliter accepit, etc.
 
 
-[0817A] {#pl.7.0817a}
+[817A] {#pl.7.817a}
 Non aliter accepit, quam si ipse victus esset. Maximinus, postquam nuntium de Maxentio debellato accepit, maximopere doluit. « At ille, » inquit Eusebius lib. IX, cap. 9, « his rebus compertis, primum quidem, utpote tyrannus, graviter ingemuit. Postea vero, etc. » [PAGIUS].
 Adversus imperatorem maximum diceret. Nota bene. Nam, ut ante collegimus, in Constantini igitur gratiam decretum vere noveque fuerat a senatu, ut in posterum imperator maximus cognominaretur. Ita enim potius τὸ Maximus, cum majuscula M ab initio, quam, ut vulgo, cum minori scribendum putem. Caetera quae huc pertinere possint, jam recenter dicta sunt.
 
@@ -3628,58 +3627,58 @@ Adversus imperatorem maximum diceret. Nota bene. Nam, ut ante collegimus, in Con
 CAPUT XLV.
 
 
-[0817B] {#pl.7.0817b}
+[817B] {#pl.7.817b}
 Constantinus rebus in urbe compositis, hyeme proxima Mediolanum contendit. Maxentium vicit Constantinus 6 kal. novembr. auctore Lactantio, De Mort. Pers. cap. 44. (Is autem dies vulgo vigesimus septimus octobris vocitatur.) Ita ut Romam octobris 29 ingressus fuerit Constantinus. Inde duos menses Romae non explevit. (Nam) de Maxentio et Constantino ita Nazarius: « Quicquid mali sexennio toto dominatio feralis inflixerat, bimestris fere cura sanavit. » Convenit etiam lex Constantini in Codice Theodosiano, quam Romae edidit sub initium decembris, sed Roma statim discessurus. DOWELLUS.
 Cum Nazarius in Panegyrico, quem Constantino dixit, cap. 23, scribat, quidquid mali factum fuisset, bimestrem fere curam sanasse, patet, anni insequentis initio, rebus urbanis constitutis, Roma Mediolanum perrexisse, ut Licinio Constantiam sororem suam in matrimonium daret. Dico, sequentis anni initio, quia lib. I Codic. Theod. De censu, dicitur: Dat. 15 kalend. feb. Rom. Constantino A. IV, et Licinio III coss. anno sc. 313. Mense itaque januario adhuc Romae erat Constantinus, nisi loco Dat. legendum sit cum aliquibus editionibus PP. [PAGIUS].
 
 
-[0817C] {#pl.7.0817c}
+[817C] {#pl.7.817c}
 Constantinus rebus in urbe compositis, hieme proxima (anni scil. 313) Mediolanum contendit, ponit idem Pagius alibi, eisdemque, ut apparet, insistens hypothesibus. Sed, quod primo notandum, non ideo tamen sibi ipsi perpetuo constitit vir clarissimus, ut haec illius verba ad dictum annum, num. 2 testantur: Constantinus sub finem anni praecedentis (312) vel currentis (313) initio Mediolanum venit, et Constantiam sororem Licinio in matrimonium collocavit. Deinde vero, non ita tantum, quo potius tempore Constantinus post reportatam de Maxentio victoriam Mediolanum profectus fuerit, dubitavit proprie Pagius: sed videntur omnino postulare, cum victoria illa ad sextum kalendas novembris reportata, tum Nazarii locus, Quicquid mali sexennio toto dominatio feralis inflixerat, bimestris fere cura sanavit, atque ista denique nostri locutio hyeme proxima, cujus facile sensus esse possit, cum hyems proxime instaret, ut statuamus Constantinum medio circiter decembri ex urbe Roma Mediolanum contendisse. Praesertim, cum, verbi gratia, Parisiensis editio Codicis Theodosiani, apud Nivellium anno 1586, vulgata, nullo modo legem primam De Censu datam fuisse Romae prae se ferat, sed simpliciter propositam, in hunc modum:
 
 
-[0817D] {#pl.7.0817d}
+[817D] {#pl.7.817d}
 Imp. Constantinus A. ad populum. Quoniam tabularii civitatum per conclusionem potentiorum sarcinam ad inferiores transferunt, jubemus, ut quisquis se gravatum probaverit, suam tantum pristinam professionem agnoscat, etc. PP. (id est, Proposita) 15, kal. feb. Rom. Constantino A. III, et Licinio III coss. Quod aeque certe fieri potuit absente Roma Constantino, et Mediolani versante, ac si revera Romae praesens fuisset.
 Mediolanum contendit. Sub hujus anni (313) consulibus Constantino imp. 9, Licinio imp. 7. Constantinum adhuc mense Martio Mediolani fuisse, constat ex lege 1, De bonis vocantibus, ibidem 6 id. Mart. data, quae refertur in Codice Theodosiano. [PAGIUS].
 
 
-[0818A] {#pl.7.0818a}
+[818A] {#pl.7.818a}
 Eodem Licinius advenit, ut acciperet uxorem. Constantiam nempe, quam Constantius Chlorus, Constantini pater, ex Herculii privigna Theodora sustulerat, eamque proinde Constantini sororem ex patre; quin et Licinio jam ante desponsam, uti supra capite 43 memoratum his verbis: « Maximinus tamen ut audivit Constantini sororem Licinio esse desponsam, etc. » --Decembri, ut existimo, ineunte, Mediolanum venit, nuptiarum causa, Licinius. [DODWELLUS].--Id ego potius sequentis anni initio accidisse censuerim. Sed, utcumque sit, cum semel feliciter, ut ex hoc capite et quadragesimo octavo discimus, Constantinus et Licinius apud Mediolanum nuptiarum ergo convenissent, universa illi obiter eo loco, quae ad commoda et securitatem publicam pertinerent, in tractatu habuerunt; atque haec, inter caetera quae videbant pluribus hominibus profutura, ordinanda esse in primis crediderunt, ut darent et Christianis et omnibus liberam potestatem sequendi religionem, quam quisque voluisset.
 
 
-[0818B] {#pl.7.0818b}
+[818B] {#pl.7.818b}
 Constantinus deinde Mediolano (labente adhuc anno 313) digressus, in Galliam et ad inferiorem Germaniae limitem, ubi Treveris, reversus est, ac Francorum et Barbarorum ad Rhenum transitum inhibuit, repressitque, ut testatur auctor incertus panegyrici Constantino dicti cap. 21 . . . Hincque, ut observat Gothofredus in Chronologia Codicis Theodosiani, Treviris postea datae ab eo plures constitutiones hoc anno mensibus novembris et decembris. Licinius vero Mediolano ad Illyricum reversus est, ut habet anonymus Valesianus. [PAGIUS].
 Hyeme quam cum maxime saeviente. Fallor, an haec lectio corrupta, et pro ea legendum, vel simpliciter, hyeme quamquam maxime saeviente; vel una voce amplius, quaeque a ms. codice suggeritur, hyeme, quamquam cum maxime saeviente. Cogitent docti. Explicant ut bene sanam Cuperus et Columbus.
 
 
-[0818C] {#pl.7.0818c}
+[818C] {#pl.7.818c}
 In Bithyniam concurrit. Puto: in Bithyniam accurrit. [GRAEVIUS] .--Lege: in Bithyniam procurrit. [TOLLIUS] .--Sed a nostro τὸ concurrere, pro in unius aut plurium comitatu procurrere, festinatoque plus minus gradu vel itinere progredi, usurpatum esse, jam supra, credo, evicimus. Et hic locus capitis 25 confirmare possit, « admonentes eum periculi, quod universi milites, quibus invitis ignoti Caesares erant facti, suscepturi Constantinum fuissent, atque ad eum concursuri alacritate summa, si venisset armatus. »
 Transjecto protinus freto. Thraciae nimirum, uti recte supplevit versio anglica: having crost the straits of Thrace. Vulgo Bosphorus Thracius nuncupatur.
 Nec tamen quicquam vis aut promissa valuerunt. Locus non male forsan pro mutilo habitus a Columbo.
 Per quos fuit spatium nuntios litterasque mittendi ad imperatorem. Diverso modo acceperunt interpretes. Gallicus nempe, ac si ita Cecilius noster scripserit: per quos satis fuit spatii ad mittendum nuntios litterasque Licinio (Il y avait déjà onze jours que la ville était assiégée, terme suffisant pour donner avis à Licinius des choses qui se passaient ). Anglicus vero quasi auctoris verba sint: quos quidem dies Maximinus ad hoc obsessis praefiniverat, ut per eos imperatorem de suo et Bysantii statu monerent ( they hald eleven days assigned them, for advertising the emperour .) Eligant ex istis sensibus eruditi quem maluerint. Sed verius, opinor, est, quia apud nostrum ne minima quidem mentio istius modi spatii Bysantinis a Maximino concessi reperitur, sententiam esse, Bysantinos per undecim dies obsidionis, qua undique Maximini exercitu circumfuso pressi sunt, haud simpliciter spatium habuisse nuntios litterasque mittendi ad Licinium, sed revera viam invenisse, qua id vel invito Maximino praestarent, ut se proinde post id temporis non praeter omnem Licinii notitiam expectationemve Maximino dediderint.
 
 
-[0819A] {#pl.7.0819a}
+[819A] {#pl.7.819a}
 Cum milites non fide, sed paucitate diffisi. Cujus fide, vel paucitate? Videtur vox praesidii deesse, vel aliquis tandem similis genitivus in hunc modum: Cum milites non praesidii fide, sed paucitate diffisi. --Pro diffisi, lego defecti. --[GALE].
 Hinc promovit Heracleam. Maximinus scilicet, quanquam id nomen ab ipso fere capitis initio sit repetendum. Heracleam autem, Heracleam Thraciae intellige, quae mox alia appellatione Perinthus vocabitur. Ptolemaeus, Πέρινθος, ἤτοι Ἢράκλεια, Perinthus, aut Heraclea. Incertus poeta: Quae magna Perinthus Ante fuit, priscum mutavit Heraclea nomen. Confer dicenda infra.
 Festinato itinere. Non absimili locutione Plinius in panegyrico: Festinatis honoribus amplificat atque auget; simillima vero Jo. Frid. Gronovius, vir summus: Usum ait necessario magis quam consulto festinata navigatione, cum videlicet hunc locum Dictyos Cretensis ex ingenio et manu scripto simul codice emendasset: « Legati paucis diebus ad Trojam veniunt; neque tum Alexandrum in loco offendere. Eum namque properatione navigii inconsulte usum, etc. » Quin videri haud immerito possit Justinus ex plena phrasi, festinato itinere, concise festinato dixisse, his verbis: « Poenitere deinde dimissi Demetrii (Phrahatem) coepit: ad quem retrahendum cum turmas equitum festinato misisset, Demetrium, etc. » qui nempe alibi eodem sensu citato itinere miserunt, scripserit.
 
 
-[0819B] {#pl.7.0819b}
+[819B] {#pl.7.819b}
 Accepta in deditione Perintho. Id est, Heraclea; sic enim vocata Heraclea Thraciae ad differentiam aliarum ejusdem nominis urbium, ut notat Valesius ad lib. XXII Ammiani. [PAGIUS].
 Accepta in deditione. Corrige, ut supra aliquoties, in deditionem. [TOLLIUS]; item Boherellus.--Suadent certe infinita exempla. Puta, haec Justini, lib. XII, cap. 6: Dabas in deditionem accepit. Ibid. cap. 7: Omnes ejus loci gentes in deditionem accipit; et cap. 9: Hiacensanas Sileosque . . . in deditionem accepit.
 
 
-[0819C] {#pl.7.0819c}
+[819C] {#pl.7.819c}
 Processit ad mansionem millia decem et octo. Id est, ordinante verba Maucroixio: Processit millia decem et octo ad mansionem (il s' avance six lieues au-devant de l' ennemi); quo etiam modo construenda esse judicaveram. Verum dubitabam amplius, annon forte post vel ante mansionem, adjectivum numerale primam in hunc aut similem modum supplere oporteat, processit ad primam mansionem millia decem et octo. Sequitur quippe proxime cum secundo numerandi adjectivo, nec enim poterat ulterius, Licinio jam secundam mansionem tenente. Viderint eruditi viri: nihil affirmo.
 Millia decem et octo. Six lieues, Maucroix; ad verbum, sex leucas: cui proinde singulae leucae ex tribus veterum milliaribus constant.
 Millia. Ita ubique, quantum quidem ex Baluzii editione colligere est, scheda vetus, non millia; quod iis favet, qui cum Varrone, Eutropio, et aliis, vocem miles a mile isto, v. gr. pacto deducunt: « Mile pugnatores delegit, quos a numero milites appellavit; » Eutropius, lib. I, de Romulo: clarius autem Isidorus, l. IX, c. 3: « Miles dictus, quia mile erant ante in numero uno, vel, quia unus est ex mile electus. »
 
 
-[0819D] {#pl.7.0819d}
+[819D] {#pl.7.819d}
 Licinio jam secundam mansionem tenente distantem millibus totidem, qui collectis, etc. Ita hodie post Vossium Baluzius, qui prius scilicet cum ms. codice in auctoris verbis: « Licimo jam secunda mansione tenente, destante militibus totidemque collectis; » nisi quod idem paulo post, ex conjectura, in erratorum indice legendum monuerat: « Licinio jam secundam mansionem tenente, distantem millibus totidem, atque collectis; » unde mox Sparkius in prima editione Oxoniensi: « Legit vir reverendissimus (Vossius), Licinio jam secundam mansionem tenente, distantem millibus totidem, qui, etc. quae emendatio Baluziana distinctior videtur. » Porro Vossianam quoque Columbus in editione Aboensi secutus est; et quantum ad veterem scripturam, en quid amplius viri docti ejus loco ediderint, aut ad eamdem notaverint.
 
 
-[0820A] {#pl.7.0820a}
+[820A] {#pl.7.820a}
 Licinio jam secunda mansione tenente. « Licinio jam secundam mansionem tenente. » [PAGIUS].
 Licinio jam secunda mansione tenente. Lege: « Licinio jam secunda mansione tendente; » hoc est, castra metante. Suetonius in Galba 12: Cn. Dolabellae, juxta cujus hortos tendebat, proniorem. Virgilius: Hic Dolopum manus, hic saevus tendebat Achilles. Notissima est haec verbi notio, et maxime propria apud omnis generis scriptores. [GRAEVIUS].
 Tenente, destante. Locus mutilus. [ALLIX].-- Destante militibus totidemque collectis, etc. Locus corruptus est. [PAGIUS].
@@ -3687,7 +3686,7 @@ Militibus totidemque . . . Lego: millibus tot, idemque collectis, etc. [GALE].
 Collectis ex proximo quantis potuit militibus. Quantis potuit, graeco more, pro quantos potuit; scilicet colligere. [TOLLIUS].
 
 
-[0820B] {#pl.7.0820b}
+[820B] {#pl.7.820b}
 Ille. Maximinus. Versio anglica.
 Ipse. Licinius. [MAUCROIX].
 Sparsi enim milites. Licinii nimirum, supplentibus ambobus interpretibus.
@@ -3699,63 +3698,63 @@ Propinquantibus ergo exercitibus. Sic initio, c. 24: Jam propinquavit illi judic
 Ut si victoriam cepisset. Hoc est, vertente Maucroixio, reportasset: S' il remportait la victoire. --Optime. Quid aliud enim victoriam capere esse possit, quam, ut vulgo latini locuti sunt, reportare, adipisci, consequi? Sed quis interim, praeter nostrum, victoriam capere usurpavit? Nam nullum mihi uspiam exemplum observatum.
 
 
-[0820C] {#pl.7.0820c}
+[820C] {#pl.7.820c}
 Quiescenti. En songe. [MAUCROIX]. Id est, in somniis. Quo hic Justini locus pertinet: « Post haec (Cambyses) per quietem vidit fratrem suum Smerdim regnaturum. Quo somnio exterritus, » etc.-- In his sleep. Versio anglica. Hoc est, dormienti. Praeferam. Non simpliciter, quia proxime sequetur, discusso deinde somno: sed praecipue, quoniam etsi multa per quietem videre soleant homines somniando, non inde tandem, proprie loquendo, quiescere, somniare est, sed dormire. Cicero, verbi gratia, Verr. 6: Eo cum venio, praetor quiescebat. Confer elegantissimum locum Lactantii: « Corpus enim, vigilante sensu, licet jaceat immobile, tamen non est quietum, quia flagrat in eo sensus, et vibrat ut flamma, et artus omnes ad se astrictos tenet. Sed postquam mens ad contemplandas imagines ab intentione traducta est, tunc demum corpus omne resolvitur in quietem. Traducitur autem mens cogitatione caeca, cum cogentibus tenebris secum tantummodo esse coeperit, dum intenta est in ea, de quibus cogitat, repente somnus obrepit, et in species proximas sensim ipsa cogitatio declinat. Sic ea, quae sibi ante oculos posuerat, videre quoque incipit. Deinde procedit ulterius, et sibi avocamenta invenit, ne saluberrimam quietem corporis interrumpat. »
 
 
-[0820D] {#pl.7.0820d}
+[820D] {#pl.7.820d}
 Deum summum. Hoc epitheto cum de vero Deo agitur, vix quidquam frequentius in indubitatis Lactantii lucubrationibus. Hinc suis locis: « Vim potestatemque summi Dei; hominem praeclara quadam conditione a summo Deo esse generatum; neque tamen ei debitum cultum tamquam summo patri redditum; esse summi Dei filium, qui sit potestate maxima praeditus: Sibyllam Erythraeam carmen suum a summo Deo fuisse exorsam; sic a principio processisse dispositionem summi Dei, ut esset necesse, etc.; Deum summum ad restituendum justitiae domicilium, et ad tutelam generis humani Constantinum excitasse; illum providentiam summae divinitatis ad fastigium principale provexisse; » denique, ne te nimia exemplorum satietas capiat: « hominem, ni summum Deum per eum, qui missus est, cognoverit, poenas daturum. » At, quod aliqua dignum est observatione, idem epithetum in hoc opusculo non minus frequenter, si voluminis ratio habeatur, invenitur. Nam capite 1: « Scirent quatenus virtutem ac majestatem suam in . . . delendis . . . nominis sui hostibus Deus summus ostenderet; » nostro vero, « oraret Deum summum; » et quadragesimo septimo, « eos Deus summus jugulandos subjecit inimicis. » Quin haec enim, inter alia, Lactantium istius quoque libelli parentem esse suadeant, dubitari non potest.
 
 
-[0821A] {#pl.7.0821a}
+[821A] {#pl.7.821a}
 Cum surgere sibi visus esset, et cum ipso, qui monebat, adstaret, tunc docebat eum quomodo et quibus verbis esset orandum. Hujus loci, qui a multis forsitan pro bene sano habitus est, duas video proponi emendationes ab eruditis viris: unam unius tantum litterae; alteram vero, ex pluribus simul emendationibus constantem. Corrigo: cum surgere sibi visus esset, et cum ipsa, qui manebat, adsteret, tunc, etc. [BOHERELLUS].--Lege: Consurgere sibi visus est, et cum ipso, qui monebat, adstare. Tunc, quaeque postea. [TOLLIUS].--Nos primam, vel eo nomine, quod veteris codicis lectionem levissime immutat, alteri longe praeferendam esse, arbitramur.
 
 
-[0821B] {#pl.7.0821b}
+[821B] {#pl.7.821b}
 Notarium, etc. Hoc est utrique interpreti, unum ex iis, qui Licinio a secretis erant: Un de ses secrétaires. [MAUCROIX] . One of his secretaries. Versio anglica.
 Asciri. Id est, adhiberi. Alias et accersiri, vel acciri legi possit. [TOL].
 Summe Deus, te rogamus, etc. Triplicem hujus orationis compellationem, summe Deus, caeteris hujus tractatus locutionibus, quae ipsum Lactantio vindicare possunt, col. praec. non adjecimus; quoniam hae compellationes ne hominem quidem proprie, sed angelum auctorem habuisse censendae sunt, ut ex antecedentibus liquet.
 
 
-[0821C] {#pl.7.0821c}
+[821C] {#pl.7.821c}
 In libellis pluribus. Ut schedula nempe, qua quis paucissimis verbis in foro, vel templorum valvis proponit se quidpiam invenisse, eique, cujus est redditurum, libellus vocatur ab Ulpiano in Digestis: « Solent plerique etiam hoc facere, ut libellum proponant continentem invenisse, et redditurum ei qui desideraverit. » Neque vero multo amplior, aut non multo certe amplior hujus capitis oratione, libellus repudii, βιβλίον ἀποστασίου, de quo apud Matthaeum Dominus noster cap. XIX, 7, quandoquidem repudii libellus duodecim tantum versibus, haud pluribus, inquam, nec paucioribus debuit conscribi, ut ex Rabbinis a Lightfooto ad Matth. V, 31, laudatis, cognoscere est.
 Et per praepositos tribunosque mittuntur, ut suos quisque milites doceat. Audio. Sed ad quosnam mittebantur, qui postea et confestim ex acceptis memoratae orationis exemplaribus suos quisque milites Deum summum orare docerent? Nam de hujusmodi hominibus altissimum in recepta lectione silentium est. Omnino vel dicendum aliquid deesse, quale sit, verbi gratia, ad Centuriones, isto pacto, et per praepositos tribunosque mittuntur ad Centuriones, ut suos quisque milites doceat, si per praepositos tribunosque mittere, ex vulgatissimo loquendi usu, praepositorum tribunorumque opera mittere significat. Vel, quod malim, ponendum, sicut Justino lib. VIII, cap. 3, per regna mittere, et Latinis alibi, per plateas et quadrivia mittere, idem prorsus, atque ad regna mittere, vel ad singulas plateas et singula pariter quadrivia mittere sonant: ita hic loci per praepositos tribunosque mittere, proprie esse ad singulos cum praepositos, tum tribunos mittere, ut qui militum praepositi tribunique erant, eorumdem doctores, quod ad illam precationem attinet, fierent. Neque sane aliter interpretes acceperunt.-- Que l' on distribue aux colonels et aux capitaines, pour l' apprendre à leurs soldats. [MAUCROIX]. Ad verbum, quae (precationis exemplaria) praepositis tribunisque distribuuntur, ut eam suos quisque milites doceat. Which were sent about to all the Officers, etc. Anglica versio. Ad verbum etiam, quae quidem precationis exemplaria ad omnes praefectos missa sunt.--De praepositis porro et tribunis, quid differant, tum quid eorumdem nomina valeant, videantur Cuperus et Columbus.
 
 
-[0822A] {#pl.7.0822a}
+[822A] {#pl.7.822a}
 Crevit animus, etc. Non minus egregium hoc Licinii stratagema, atque illud, de quo supra, Constantini. Eodem ferme astu usus est Sertorius, apud Plutarchum; nec Scipionis in templum Jovis secessus, aut Numae ad deam Egeriam aditus diversi sunt generis.[TOLLIUS] .--Sed unde constat Tollio, neque Constantinum, neque Licinium ea vere somniasse, quae professi sunt, ut pro meris stratagematibus habenda sint? Num ipse, ut olim Josephus in Aegypto, Tzophnathpahaneach est? Id est, vertente Matthathiade,κρυπτῶν εὑρετὴς ? At Deum somnia vel ipsis Gentilibus immittere, agnoscebat Jacobi filius Josephus; quod non videtur Tollius admittere.
 
 
-[0822B] {#pl.7.0822b}
+[822B] {#pl.7.822b}
 Statuit imperator praelium diei kalendarum maiarum. Quis imperator? Licinius, an Maximinus? Maximinum versio anglica disertissime nominat: Maximin resolved to give battel on the first of May. Neque etiam de alio intelligendae editiones Oxonienses et Cantabrigiensis in subjicienda paulo post annotatione. Sed quid planius, cum de Licinianis militibus proxime praecesserit: Crevit animus universis victoriam sibi credentibus de coelo nuntiatam, quam recta pertinere subsequentia verba, Statuit imperator, ad eorum imperatorem Licinium? Praecipue, cum quae paucis abhinc versibus legentur, aperte ponant, Maximinum neutiquam die ipso kalendarum maiarum pugnare voluisse, sed uno die citius, et, ut cum nostro loquar, pridie. Fateor interim rem, si aliunde spectetur, non omni prorsus carere difficultate, sed quae non sit insolubilis, ut patebit e sequentibus.-- Diei kalendarum maiarum. Lege: inire die, seu potius in diem kalendarum maiarum, [TOLLIUS].--Quod putat in ipsa suae notae clausula Columbus, ferri utcumque posse, statuere alicui diei praelium, ἀντὶ τοῦ constituere in illum diem praelium, adeo mihi non displicet, ut valde affine credam loco capitis 38, ubi Gothi Maximiano se tradidisse dicuntur malo generis humani, pro in malum, ut palam est: au grand intérêt de l' empire. [MAUCROIX] .--Nil itaque hic interpolandum censeam. Galli dicerent: Il résolut la bataille pour le premier jour de mai. Aliorsum tamen abire Cuperum, et suae quoque notae initio Columbum, dissimulare nec volumus, nec debemus.-- Diei kalendarum maiarum. Quo die factus est imperator anno 305, a quo cum octo jam anni effluxerint, robur exinde accedit iis, quae supra dicta sunt de tempore, quo periit Diocletianus. Edit. Oxon. et Cantabr. addente etiam postrema: Vide Annotationes Valesii in lib. VIII Eusebii Eccles. Hist. cap. ult.--Sed male certe, (vel si caetera, de quibus jam non ago, bene habeant) quod memoratis editionibus, et Baluzio ipsi ante illas imperator in his verbis, Statuit imperator, Maximinus est. Potius enim Licinium intelligendum esse, paulo ante probavimus, et porro ostendemus.
 
 
-[0822D] {#pl.7.0822d}
+[822D] {#pl.7.822d}
 Quae octavum annum nuncupationis ejus implebant. Locus, de quo quid unquam commode fieri possit, non video, nisi cum supplemento legatur, quae octavum annum nuncupationis hostis ejus, vel inimici ejus implebant, aut aliquid tale. Prima ratio est, quod eo pacto haec verba, octavus annus nuncupationis ejus, non videbuntur amplius ad eumdem imperatorem referri, de quo noster proxime ante, Statuit Imperator (Licinius scilicet, ex modo dictis) praelium diei kalendarium maiarum. Secunda autem, quod revera kalendae illae maiae octavum annum nuncupationis Maximini, qui Licinii hostis erat, impleverint: at non itidem Licinii, quod quisquam, opinor, valeat ostendere. Ac tertia denique, quoniam eo ipso, quod illae kalendae dies natalis fuerunt imperii Maximini, potuit sane optime Licinius praelium in eum diem constituere, ut quemadmodum antea Maxentius natali die, non Constantini, sed suo proprio victus fuerat, Maximinus pariter propriis imperii sui natalibus debellaretur. Verum quomodo vicissim recte dici posset Maximinus, praelium diei kalendarum maiarum statuisse, quae octavum annum nuncupationis ejus implebant, ut suo potissimum natali vinceretur, sicut Romae victus fuerat Maxentius; cum, si, ut decet, non ex eventu, sed ex Maximini mente loquendum est, nequaquam vinci voluerit Maximinus, sed vincere; neque id etiam ipsissimis kalendis maiis, verum uno die maturius, ut mox tradetur? Putem itaque, hunc locum, non secus ac alios multos hujus opusculi, mutilum esse, et supplemento aliquo, qualia supra proposui, indigere.
 
 
-[0823A] {#pl.7.0823a}
+[823A] {#pl.7.823a}
 Quae octavum annum nuncupationis ejus implebant. Ideoque gesta haec anno 313 quo kalendis maiis imperii Caesarei annus octavus complebatur. [PAGIUS].
 
 
-[0823B] {#pl.7.0823b}
+[823B] {#pl.7.823b}
 Ut suo potissimum natali vinceretur. Maximinus nempe; quod etsi jam satis alieno loco monitum, debet hic denuo, vel ob anglicam versionem, quae id nomen rotunde supplevit, observari.
 Sicut ille victus est Romae. Id est, Maxentius. [PAGIUS].--Confer tralationem anglicam: It happened, that as Maxentius was defeated at Romae, etc. Item Baluzium et Toinardum.
 Maximinus voluit praeire maturius. Corrigo, prodire, vel perire. [GALE].--Posterius malebam, hoc sensu: Sed Maximinus uno die citius pugnare voluit, adeoque, rem ex eventu putando, perire maturius.-- Only Maximin would needs anticipate his own ruin; for he would needs fight the day before it. Anglica versio. Ad verbum: Tantummodo Maximinus noluit anticipare suam ruinam. Noluit enim eo die, qui illam praecessit, praeliari. Ut appareat, clarissimum interpretem pro Maximinus voluit praeire maturius, inter alia legisse, Maximinus noluit. Plura enim divinare nequeo.
 
 
-[0823C] {#pl.7.0823c}
+[823C] {#pl.7.823c}
 Nuntiatur in castra, etc. Forte delendum in, ut alibi. [BOHERELLUS].
 Capiunt milites arma, etc. Liciniani nempe, quomodo simpliciter post paucula nominabuntur. Neque in diversum abeunt interpretes.
 Quem vocant Serenum. Thraciae locum inter Hadrianopolim et Heracleam, contra Zozimum, qui pugnam hanc in Illyriis pugnatam refert. Edit. Oxon. et Cant.
 Galeas resolvunt. Resolutis nempe nexibus ligaminum, quibus galeae capiti aptabantur, et constringebantur ne exciderent. Cassides autem, monente Isidoro, de lamina erant, galeae de corio, cum hac, secundum Josephum Scaligerum, differentia, quod quae ex caninis pellibus fiebant, κυνέαι proprie vocabantur a poetis graecis: quae vero ex lupinis, λύκειαι; et quae ex felinis, γαλέαι, galeae; "γαλὲη quippe, in prosa γαλῆ, felis. Sed hoc sine dubio praecipua observatione dignum, Licinii milites nonnisi depositis galeis, nudoque proinde capite, precem, quam edocti fuerant, dixisse. Sive quod ita faciendum esse idem Dei angelus, qui Licinium, quibus verbis orandum esset, monuerat, una opera praescripsisset: praecessit enim: Tunc docebat eum, quomodo et quibus verbis esset orandum; sive quod, ipsa docente natura, omnis vir, qui Deum suum velato capite orat, eo ipso suum Deum dedecoret. Paulus certe in priore Epistola ad Corinthios: Omnis vir orans . . . velato capite, dedecorat caput suum; paucisque interjectis: Vir enim non debet velare caput, εἰκὼν καὶ δόξα θεοῦ ὑπάρχων; quod alibi, Deo dante, ut vulgo perperam acceptum explicabo. « Apponebantur ad sedem fluentem cocta et calida animalia, ut vermiculos eliceret calor. Queis resolutis, inaestimabile scatebat examen. » Item hunc Justini: « Jugum plaustri requisivit; quo exhibito, gladio loramenta caedit, atque ita resolutis nexibus, latentia in nodis capita invenit. »
 
 
-[0824A] {#pl.7.0824a}
+[824A] {#pl.7.824a}
 Virtute jam pleni. Bellica illa scilicet, quae vulgo fortitudinis nomine cognita, et ignaviae contraria est. Neque quidquam Justino familiarius, etsi eam lib. IX, cap. 2, haud simpliciter virtutem, sed virtutem animi vocaverit his verbis: Scythas virtute animi, et duritia corporis, non opibus censeri, quam ut alibi virtutem sine ulla adjectione nominet. Sic ibidem paulo post: « Cum virtute et numero praestarent Scythae, astu Philippi vincuntur; » et sequenti capite: « Athenienses . . . virtute Macedonum vincuntur; » et lib. V, cap. 11: « Per tanta itineris spatia virtute se usque terminos patriae defenderunt; » et lib. XII, cap. 1: « Agis rex cum suos terga dantes videret, dimissis satellitibus, ut Alexandro felicitate, non virtute inferior videretur, tantam stragem hostium edidit, ut agmina interdum fugaret: » quibus plurima talia possint adjici. The Soudiers being now wonderfully animated. Anglica versio. Id est, cum jam milites mire animati essent.
 
 
-[0824B] {#pl.7.0824b}
+[824B] {#pl.7.824b}
 Scuta tollunt. They took up their Schields. Eadem. Ad verbum, scuta attollunt. Sensu sane optime expresso, sed propter quem nil necesse sit ita legere. Tollere enim non raro est de terra attollere, seu de plano. Cicero ad Atticum: « Quid si tu velis, inquis? Age, quis est, cui velle non liceat? Sed ego hoc ipsum velle miserius esse duco, quam in crucem tolli: » quod, ut omnes norunt, haud aliter factum, quam de terra attollendo. Idem., lib. III Offic.: Sol Phaetonti filio, ut redeamus ad fabulas, facturum se esse dixit, quicquid optasset: optavit ut in currum patris tolleretur; sublatus est insanus: ubi pariter tolleretur, pro de plano attolleretur.
 
 ### CAPUT XLVII.
@@ -3763,44 +3762,44 @@ CAPUT XLVII.
 Maximinus aciem circumire, etc. Suam-ne? an Licinii? Non suam certe. Nam, uti mox patebit, adeo procul a suis Maximinus, quando aciem, de qua agitur, circumibat, abierat, ut facto semel in ipsum per Licinianos impetu, coactus fuerit ad suos refugere: Fit impetus in eum, et ad suos refugit, qui suos ergo nequaquam prius circumibat, sed Licinianos eosque cunctos. Quod ideo addimus, quia, ut res sunt, videtur omnino noster aciem, cujus meminit, a Licinianis militibus, de quibus proxime loquitur, aperte distinxisse: Maximinus aciem circumire, ac milites Licinianos nunc precibus sollicitare, nunc donis. Acies ergo, universus sit Licinii exercitus, tam praefectos omnes, quam omnes simul gregarios milites complectens: sint vero Liciniani milites, gregarii milites tantum; ut universum quidem Licinii exercitum ex praefectis et gregariis militibus constantem Maximinus circumiverit, sed solos gregarios milites, ut ad defectionem proniores, nunc precibus, nunc donis sollicitaverit. « Scribuntur haec in libellis pluribus, et per praepositos tribunosque mittuntur, ut suos quisque milites doceat: » verba sunt superioris capitis; unde non parum roboris proposita modo distinctio mutuatur.-- Maximin tournait autour des bataillons de Licinius, et tâchait de les ébranler par ses prièeres et par ses promesses. [MAUCROIX].--Tanquam vulgata lectio sit, Maximinus aciem Licinii circumire, ac eam nunc precibus sollicitare, nunc donis.
 
 
-[0824D] {#pl.7.0824d}
+[824D] {#pl.7.824d}
 Tantus numerus legionum . . . tanta vis militum a paucis metebatur. Usus est alicubi simili translatione Justinus.
 Nemo nominis, nemo virtutis, nemo veterum praemiorum memor. Horatius de milite Crassiano, l. III, Od. 5. Consenuit socerorum in armis Sub rege Medo Marsus et Appulus, Anciliorum, nominis, et togae Oblitus, aeternaeque Vestae. [TOLLIUS].
 Nemo virtutis. Id est, fortitudinis; proindeque eodem sensu, quo in praecedenti capite: Illi, oratione ter dicta, virtute jam pleni; et quo rursus in quadragesimo quarto: Senatus Constantino virtutis gratia primi (nominis dicam, an numinis?) titulum decrevit, quem sibi Maximinus vindicabat.
 
 
-[0825A] {#pl.7.0825a}
+[825A] {#pl.7.825a}
 Ad devotam mortem. Devota mors hic loci est, mors destinata; quomodo apud Virgilium Aen. I: Praecipue infelix, pesti devota futurae, Expleri mentem nequit, ardescitque tuendo Phoenissa: pro, amori destinata, qui futurus erat Didoni pestiferus.-- A une mort volontaire. Maucroix. Hoc est, ad mortem voluntariam, sensu feliciter declarato.
 Deus summus. Ut supra, oraret Deum summum: quod suo loco pro virili illustravimus. Plura tibi Baluzius et Cuperus suppeditabunt.
 Projecit purpuram. Vestem in fine capitis simplicissimo nomine appellabit: Ita vestem resumpsit. Sed utrobique purpuream vestem intelligendum esse, manifestum est. Eoque pertinet, quod quam vestem Marcus semel atque iterum in historia passionis Christi πορφύραν, ad verbum purpuream nuncupavit καὶ ἐνδύουσιν αὐτὸν πορφύραν, cap. XV 17. καὶ ὅτε ἐνέπαιξαν αὐτῶ, ἐξέδυσαν αὐτὸν τὴν πορφύραν, eodem capite, commate 20), illam ipsam Joannes duobus pariter locis ἱμάτιον πορφυροῦν, id est, de verbo ad verbum, pallium purpureum, nominavit: ἱμάτιον πορφυροῦν περιέβαλον αὐτὸν; c. XIX, 2: ἐξῆλθεν οὖν ὁ Ἰησοῦς ἔξω, φέρων τὸν ἀκάνθινον στέφανον καὶ τὸ πορφυροῦν ἱμάτιον, ibid. 5. Noster supra, fere uti hic: ( Daiae) purpuram Diocletianus injecit suam, qua se exuit.
 
 
-[0825B] {#pl.7.0825b}
+[825B] {#pl.7.825b}
 Sumpta veste servili fugit. Confirmat Eusebius, l. IX, cap. 10, et lib. I de Vita Constantini, cap. 58. [PAGIUS].
 Fretum trajecit. Idem nempe, de quo in antecedentibus: Sed (Maximinus) transjecto protinus freto, ad Byzantii portas accessit armatus: cum hoc discrimine, quod Maximinus, dum prima vice fretum illud trajiciebat, contenderet ex Bithynia in Thraciam ad quascumque posset Licinii provincias urbesve occupandas; quando vero secunda, regrederetur e contrario ex Thracia in Bithyniam, ut se intra suos fines reciperet. Colligo ex capite 45, et ex his Eusebii verbis: οὕτω ἔπειτα αἰσχύνης ἔμπλεως ὁ τύραννος ἐπὶ τὰ καθ ἑαυτὸν ἐλθὼν μέρη πρῶτον μὲν ἐμμανεῖ θυμῶ, etc. Hoc est, Sic igitur tyrannus, cum ad imperii sui partes ignominiae plenus (ita enim Graeca ad verbum) venisset, primum quidem animo furens, quaeque deinceps. Adde Baluzium, et post illum quoque, si volueris, Pagium in Critica Baroniana ad an. Ch. 314, num. 5.
 
 
-[0825C] {#pl.7.0825c}
+[825C] {#pl.7.825c}
 Ac in exercitu, etc. Melius, at in exercitu. [TOLLIUS].--Lego: Ac ita exercitus pars dimidia prostrata est. Pars altera vel dedita, vel in fugam versa est. [BOHERELLUS].--Accedit quam proxime versio anglica in hunc modum: fer now the one half of his Army was destroyed, and the other half either fled or rendered it self. Jam enim ejus exercitus pars dimidia prostrata fuerat, et pars altera dimidia vel dedita, vel in fugam versa.
 Ademerat enim pudorem deserendi desertor imperator. Deserendi quid? his interests. Eadem versio; quasi dicas, ejus partes, vel, ejus causam: cui contra desertor imperator desertorem sui exercitus imperatorem sonat. And since the emperour had deserted his Army, the souldiers were not at all ashamed of deserting his interests.
 
 
-[0825D] {#pl.7.0825d}
+[825D] {#pl.7.825d}
 Malebam in commune vocem praelii, quae praecessit, hoc pacto repetere: ademerat enim pudorem deserendi praelium desertor praelii imperator. Quam turpis vero et imperatori, et militibus ea desertio esset, ostendit, cum odiosissimum desertoris elogium, quo jam Maximinus notatur, tum insignis ista Atheniensium, ut ut praelio caesorum, commendatio apud Justinum, lib. IX, cap. 3: Non tamen immemores pristinae gloriae cecidere: quippe adversis vulneribus, omnes loca quae tuenda a ducibus acceperant, morientes corporibus texerunt. Imo, quod memoria exciderat, eidem Justino, lib. XXII, cap. 8: exemplum est flagitii singulare rex exercitus sui desertor.
 At ille kalendis maiis, id est, una nocte atque una die, Nicomediam alia nocte pervenit. Post die, deest aliquod vocabulum, quod sit nomen mansionis, ad quam kalendis maiis, id est, una nocte atque una die, venerit Maximinus, unde Nicomediam alta nocte pervenit. [BOHERELLUS].--Post die, deest ad fretum. [TOLLIUS].
 
 
-[0826A] {#pl.7.0826a}
+[826A] {#pl.7.826a}
 Nicomediam alia nocte pervenit. Lege, alta nocte. [ALLIX] .--Quid si nec quidquam desit, nec aliud quidquam, praeter ordinem verborum, sit corruptum; ut hic ordo scilicet genuinus olim fuerit: At ille kalendis maiis, id est, una nocte, una die, atque alia nocte, Nicomediam pervenit.
 Millia centum sexaginta. Soixante lieues. Maucroix. Id est, sexaginta leucas; cum, si sibi constare voluisset, debuisset tantum ponere, cinquante-trois lieues, leucas quinquaginta tres.
 Raptisque filiis, etc. Hoc est, raptim, seu cum summa festinatione captis. Livius in eumdem sensum: « Propiorque excusanti transitionem ut necessariam, quam glorianti eam velut primam occasionem raptam. » Sed nec alio sensu forsitan Christus apud Matthaeum c. II, 12: Ἀπὸ δὲ τῶν ἡμερῶν Ἰωάννου τοῦ Βαπτιστοῦ ἕως ἄρτι, ἡ βασιλεία τῶν οὐρανῶν βιάζεται, καὶ βιασταί ἀρπάζουσιν αὐτήν. Vulgata: « A diebus autem Joannis Baptistae usque nunc regnum coelorum vim patitur, et violenti rapiunt illud.
 
 
-[0826B] {#pl.7.0826b}
+[826B] {#pl.7.826b}
 Petivit Orientem. Sed in Cappadocia, etc. Id est, primum quidem in Orientem proprie dictum recipere se decreverat, adeoque Cappadociam praetergredi, et Syriam v. gr. petere, ex qua haud multo antea, tanquam ad se pertinente exercitum in Bithyniam ad vicinas Licinii provincias, si posset, invadendas moverat. Verum cum, iter faciendo, non paucos milites praeter spem in Cappadocia tam ex fuga, quam ab Oriente collegisset, in Cappadocia aliquandiu substitit. Quod dum limito, inter alia propter Zozimi locum facio, quem apud Baluzium invenies. Ex his autem, vel me tacente, intelligis Cappadociam huic auctori non fuisse in notione Orientis specialiter dicti comprehensam.
 
 
-[0826C] {#pl.7.0826c}
+[826C] {#pl.7.826c}
 Ita vestem resumpsit. Ces légers secours lui donèrent le courage de reprendre encore la pourpre. [MAUCROIX]. Hoc est, breviter, ita purpuram resumpsit.-- And there he took the purple again, versio anglica: tanquam vulgata lectio sit, ibi purpuram resumpsit. --Omnino, vel ibi vestem resumpsit legendum, vel, quod praeferam, sensus est: Deinde vestem resumpsit; uti jam supra plus semel, τὸ ita idem esse atque deinde, vel postea monuimus. Confer, si pluribus adhuc exemplis opus est, Justinum, lib. V, cap. 3 in fine; item lib. XI, cap. 7, in fine quoque: ne et alia rursum indicem.
 
 ### CAPUT XLVIII.
@@ -3808,58 +3807,58 @@ CAPUT XLVIII.
 Accepta exercitus parte ac distributa. Sui-ne exercitus? an hostilis? Nam variant interpretes. Ego hostilem cum Maucroixio intelligo: quia si de accepta a Licinio sui proprii exercitus portione, eaque simul in varias, puta, civitates distributa sermo esset, nequaquam proxime sequeretur, trajecit exercitum in Bithyniam, sed trajecit alteram in Bithyniam; cum qui pone se sui exercitus partem de industria relinquit, non amplius exercitum, sed solummodo partem alteram exercitus trajiciendam habeat. Atqui diserta nostri narratio est: « Licinius, accepta exercitus parte ac distributa, trajecit exercitum in Bithyniam paucis post pugnam diebus. » Accedit, quod cum sub finem praecedentis capitis diserte de Maximini exercitu scripserit: Pars dimidia prostrata est, pars autem vel Licinio dedita, vel in fugam versa, optime invicem cohaereant, partem aliquam Maximiani exercitus voluisse se Licinio dedere: Licinium autem eamdem primo libenter accepisse in deditionem; paulo post vero prudenter in diversas suorum militum seu turmas, seu catervas, distribuisse; ac tum denique exercitum, ita ex suis et Maximianis constantem, trajecisse in Bithyniam.
 
 
-[0826D] {#pl.7.0826d}
+[826D] {#pl.7.826d}
 Die iduum juniarum. Die quidem iduum juniarum Nicomediae propositae sunt litterae de restituenda Ecclesia ad praesidem missae, ut testatur Lactantius: sed datae fuerant Mediolani eodem anno, Christi scilicet 313, circa mensem martium, ut Constantinus et Licinius in iisdem diserte asserunt. [PAGIUS].
 
 
-[0827A] {#pl.7.0827a}
+[827A] {#pl.7.827a}
 Die iduum juniarum. Le treizième de juin. [MAUCROIX].--Id est, die decimo tertio junii. On the thirteenth of June, versio anglica: quae diversae tantum ejusdem rei notationes sunt.
 Constantino atque ipso ter consulibus. Anno nempe Christi 313. [PAGIUS].
 De restituenda ecclesia. Nicomediensi scilicet, caeterisque, quae ante decennium per totam Bithyniam, cujus Nicomedia princeps erat civitas, fuerant eversae. Nam Nicomediensis quidem prima omnium eversa fuerat et solo adaequata, ut ex capite XII certum est: at idem postea multis aliis per amplum Bithyniae tractum accidisse, vel hinc constat, quod noster, descriptis in hoc capite Licinii ad Bithyniae praesidem litteris, continenter subjicit: His litteris propositis, etiam verbo hortatus est, ut conventicula in statum pristinum redderentur; plurium, uti vides, conventiculorum, seu, quod idem est, ecclesiarum, quae restituendae essent, mentione facta, non unius Nicomediensis.
 
 
-[0827B] {#pl.7.0827b}
+[827B] {#pl.7.827b}
 Litteras. Illas Eusebius lib. X Hist. Eccles. cap. 5, describit e lingua latina, qua primum editae sunt, ut ipsemet docet. [PAGIUS].
 Litteras. Id est, ex utriusque interpretis versione, edictum. Et Pagius quidem exerte in hoc ipso argumento: Epistolam, inquit, et edictum hic non distinguo. Sed esse, accurate loquendo, nonnihil discriminis inter edicta, et litteras imperatorum ad praesides datas, jam ante, ni fallor, ostendimus; patebitque rursum amplius ex dicendis ad ultima fere verba hujus capitis.
 Ad praesidem datas. Sed quem praesidem? Nicomediae? an Bithyniae? Nam utraque vox praecessit, trajecit exercitum in Bithyniam . . . et Nicomediam ingressus, etc. Nicomediae praesidem Maucroixius intellexit: On l' adressa au président de Nicomédie. Sed huic supplemento graviter repugnat Justiniani codex, ex quo liquet, praesides fuisse provinciarum praesides. Vide, verbi gratia, lib. I, tit. 40, l. I et II. Adde quoque Salmasium in Hist. Aug. scriptores. Nec obstat quod apud nostrum, capite 40. Eratineus, qui paulo post initium dicitur praeses, appellatur judex in sequentibus. Nam ex eodem codice, qui provincias, regebant, etiam judices erant, seu, ut nobis Lactantius suggerit in epitome, non simpliciter provinciarum praesides, sed una quoque praesides legum. Verba sunt: Siquidem ipsi praesides legum praemiis muneribusque corrupti. Hincque merito Galli, qui praesidem simpliciter reddunt président, reprehensi suo loco ab amplissimo Cupero.
 
 
-[0827C] {#pl.7.0827c}
+[827C] {#pl.7.827c}
 Proponi jussit. At non sine praesidis programmate, ut Licinius ipse in extrema fere subjectarum litterarum clausula imperabit, quo nempe de Licinii litteris edictum, secundum data mandata, conficeretur, sicut Plinii epistola ad Trajanum inferius confirmabit.
 
 
-[0827D] {#pl.7.0827d}
+[827D] {#pl.7.827d}
 Cum feliciter, etc. Vid. Euseb. Ecclesiastic. hist. lib. X, cap. 5. Editio Cant.
 Apud Mediolanum convenissemus. Quod non accidit, meo judicio, ante primum mensem anni Chr. 314 plus minus inchoatum. Partim primo, quia cum, ex Nazario, quidquid mali sexennio toto dominatio feralis Maxentii urbi Romae inflixerat, bimestris fere cura Constantini, statim a victoria de Maxentio ad 6 kalend. novembris, proindeque die 27 octobris reportata, sanaverit, inde apparet Constantinum Romae, ut minimum, ad medium usque decembrem moratum esse. Partim vero deinde, quoniam cum urbs Roma, unde Constantino ad condictum locum, Mediolanum, proficiscendum fuit, longissimo itineris intervallo dissita fuerit, vix potuit commode Constantinus Mediolanum ante initum Januarii mensem pervenire. Colligit, scio, Baluzius ex codice Justiniani imperatoris, lib. XI, tit. 57, lib. I, Constantinum Roma digressum non esse ante mensem Januarium exeuntem, quod vulgo legis subscriptio sit, Datum 15 kalend. febr. Romae, Constantino A. III, et Licinio coss. Sed jam antea alios codices in hunc modum legere monuimus, Proposita 15 kal. feb. Rom. Constantino A. IV, et Licinio III Coss., unde contra quam putavit vir clarissimus, adeo non causae jugulum petit subscriptio, ex qua adversus Dodwellum, virum pariter clarissimum, argumentatus est, ut ex illa nihil omnino possit legitime inferri, propter variantem lectionem, quae Constantinum non magis Romae praesentem ponit, quam alibi. Adde quod si revera ea lex data Romae fuisset a Constantino 15 kal. feb. seu, quod idem est, die 18 Januarii, anni Christi 314, sequeretur Constantinum non bimestri fere cura quidquid mali sexennio toto dominatio feralis Maxentii inflixerat, sanavisse, quae diserta tamen Nazarii affirmatio est, sed propemodum trimestri. Convenerint ergo Mediolanum, Constantinus quidem ab urbe Roma profectus, Licinius vero ab Illyrico, mense potius Januario anni 314 haud multum decurso, quam decurrente, v. gr. februario ejusdem anni, aut decembris superioris anni 313. Vide interim quid in utramque partem scripserint Dodwellus in diss. Cypr. XI, num. 86.
 
 
-[0828B] {#pl.7.0828b}
+[828B] {#pl.7.828b}
 Apud Mediolanum, etc. Ibi conditum decretum pro pace, quod nobis conservavit latine hodie Lactantius cap. 48. Illud extemplo una cum victoriae nuntio mittunt Maximino. Ille vero μὴ δοκεῖν ἑτέροις εἶξαι βουλόμενος, novum, ut auctorem habemus Eusebium, ἐξ ἰδίας αὐθεντείας emisit edictum. Aegre enim admodum et invitus senatus-consulto cessit, quo Constantinus primi tituli Augustus renuntiatus est. [DODWELLUS].
 Securitatem. Tranquillitatem. [MAUCROIXIUS]. Quasi nulla sit prorsus differentia inter has voces; quod non ita esse, duo locorum genera apud Ciceronem ostendunt. Unum est illorum, in quibus securitas et tranquillitas tanquam res a se invicem, etsi non multum quidem, diversae nominantur. Alterum vero eorum, in quibus diversam utriusque vocabuli definitionem Cicero tradit. Primi generis ista sunt: lib. I, de Offic. cap. 20: « Vacandum autem est omni animi perturbatione, tum cupiditate, et metu, tum etiam aegritudine, et voluptate animi, et iracundia; ut tranquillitas et securitas adsit. » Lib. V, de Finibus: Democriti autem securitas, quae est animi tanquam tranquillitas, etc. Pertinent vero sequentia loca ad secundum genus. Lib. IV Tuscul. Qu. « Qui animum in duas partes dividunt, alteram rationis participem faciunt, alteram expertem: in participe rationis ponunt tranquillitatem, id est, placidam quietamque constantiam. » Lib. V earumd. « Qui autem illam maxime optatam et expetitam securitatem ( securitatem autem nunc appello, vacuitatem aegritudinis, in qua vita posita est ) habere quidquam potest, cui aut adsit, aut adesse possit multitudo malorum? »
 
 
-[0828C] {#pl.7.0828c}
+[828C] {#pl.7.828c}
 Quod quidem divinitas in sede coelesti nobis atque omnibus qui sub potestate nostra sunt constituti, placatum ac propitium possit existere. Subesse mendum suspicor. Quare sic lego: Quod divinitus quidem, etc. propitium possit efficere. Sparkius, credo, in editionibus Oxon. et Cant.--Pro quod quidem divinitas, legendum forte, quod quidem divinitus, etc. [BOHERELLUS].--Lactantii verba se male habent. Curatio est anceps. Cogitabam tolerabiliora futura esse, si sic refingantur: ut quidem divinitas in sede coelesti nobis, atque omnibus qui sub potestate nostra sunt constituti, placata atque propitia possit existere. [GRAEVIUS].--Lege, quo numen divinitatis, et mox posset, pro possit. [TOLLIUS].--Scribendum putem, vel, quo quidem divinitas in sede coelesti nobis atque omnibus qui sub potestate nostra sunt constituti, placatum ac propitium possit existere, ut neglexerit Syntaxin: vel, quo quidem divinum numen in sede coelesti, etc. Divinitas certe in veterum libris divinum numen est. Marcellinus l. XXVII, cap. 7: « Parcius, inquit Eupraxius, agito, piissime principum; hos enim, quos interfici tanquam noxios jubes, ut martyres, id est, divinitati acceptos, colit religio christiana; » et in Codice, imperator Justinianus; Cum propitia divinitate, ait, Romanum nobis sit delatum imperium. [GALE].
 
 
-[0829A] {#pl.7.0829a}
+[829A] {#pl.7.829a}
 Ut possit nobis summa divinitas, cujus religioni liberis mentibus obsequimur, etc. Verba notatu digna; quoniam si Licinius Jovem, ut certum esse debet, per summam divinitatem, de qua loquitur, intelligebat, Jovi ergo, non Deo Christianorum, memoratam supra precem cum toto suo exercitu dicebat, Summe Deus, te rogamus. Sancte Deus, te rogamus, quaeque postea. Quo fit, ut si quid fraudis forsitan in ea re fuerit admissum, contextum dici nequeat in gratiam summi Christianorum Dei ab hoc Cecilio, aut ab aliis scriptoribus.
 Liberis mentibus. Volontairement. [MAUCROIX]; id est, ultro, seu, ad verbum, voluntarie.--Recte. Cuinam enim per licenter interpretari in animum posset venire? Quam mirum vero 19 , Summe Christianorum Deus, cum per te ethnico homini, qui non te, sed Deum nihili colebat, licuerit palam, liberisque mentibus religioni divinitatis falsae obsequi, non licere idem hodie tot tuorum millibus, qui te verum Deum spiritu ac veritate adorare in propatulo gestiunt! Sed judicia tua sunt abyssus magna, Rex Sanctorum.
 
 
-[0829B] {#pl.7.0829b}
+[829B] {#pl.7.829b}
 Dicationem tuam. Id est, dignationem. Edit. Oxon. et Cant.--Hoc est, te. Interpretes.--Lege, dignationem. [ALLIX].
 Amotis omnibus omnino conditionibus. Recte explicuit cultissimi vir ingenii atque eruditionis Baluzius. Et hinc mox, liberam iis atque absolutam colendae religionis facultatem a se concessam dicit. Conferatur Maximini edictum praecedens, ubi illa facultas certis legibus circumscribitur atque coercetur: ita, inquiens, ut ne quid contra disciplinam agant, etc. quae in epistola ad judices data continebantur. [TOLLIUS].
 Super Christianorum nomine, etc. An eodem sensu, quo capite 14: ingenti invidia simul cum palatio Christianorum nomen ardebat? Aut num per περίφρασιν, pro super Christianis, quomodo breviter interpretes acceperunt, et ante illos Eusebius hac versione, περὶ τῶν χριστιανῶν, ad verbum, de Christianis? Mallem, super Christianorum numine: cujus rei rationem mox reddam.--Supplenda et corrigenda, ex Eusebii Graecis, lib. X, cap. 5, in hunc modum: super Christianorum nomine continebantur, et quae prorsus laevae, et a nostra clementia alienae esse videbantur, ea tollantur; et nunc libere ac simpliciter unusquisque, et quae postea.--Absit ut Eusebii verborum versionem, quam vir doctissimus uti huic loco convenientem proponit, alia de causa minus respondere graecis censeam, quam quod incipiat, super Christianorum nomine; cum graeca mere habeant περὶ τῶν χριστιανῶν, super Christianis, vel, de Christianis. Sed quid si interim ut eatenus Eusebius latina, quaecumque tandem fuerint, contractiora graece vertendo fecit quam erant, sequentia e contrario contractiora latine fuerint, quam Eusebius graece repraesentavit? Suspicor uno verbo, tam quia graecis τὰ σκαιὰ facile nugae aut tricae esse possunt, (σκαιὸς enim, inter alia, ineptus, stolidus, turbarum plenus, difficilis ), quam quia simul certissimum est, ea quae latinis severa sunt, verti optime posse ab homine graeco πραότητος ἀλλότρια. Suspicor, inquam, ob utrumque unaque etiam propter istud tertium, quod haec lectio videbantur nugae ac severae, haud multum recedat a veteri videbantur, nunc cavere ac, veterem forte nostri loci scripturam, si paulo altius repetatur, fuisse: « Quare scire dicationem tuam convenit, placuisse nobis, ut amotis omnibus omnino conditionibus, quae prius scriptis ad officium tuum datis super Christianorum numine videbantur nugae ac severae simpliciter unusquisque eorum, etc. » aut aliquid denique istius modi, quale sit, videbantur tricae ac severae. Eusebii verba, quo melius tota res intelligatur, sic concepta sunt: ἅτινα οὕτως ἀρέσκειν ἡμῖν ἀντιγράψαι ἀκόλουθον ἦν, ἵν ἀφαιρεθεισῶν παντελῶς τῶν αἱρέσεων, αἵτινες τοῖς προτέροις ἡμῶν γράμμασι τοῖς πρὸς τὴν σὴν καθοσίωσιν ἀποσταλεῖσι περὶ τῶν χριστιανῶν ἐνείχοντο, καὶ ἅτινα πάνυ σκαιὰ καὶ τῆς ἡμετέρας πραότητος ἀλλότρια εἶναι ἐδόκει, ταῦτα ὑφαιρεθῆ, καὶ νῦν ἐλευτέρως τε καὶ ἀπλανῶς ἕκαστος τῶν τὴν αὐτὴν προαίρεσιν ἐχηκότων τοῦ φυλάττειν τὴν τῶν χριστιανῶν θρησκείαν, ἄνευ τινὸς ὀχλήσεως, τοῦτο αὐτὸ παραφυλάττοι.
 
 
-[0830A] {#pl.7.0830a}
+[830A] {#pl.7.830a}
 Nunc cavere (vel nunc vere) ac. Legendum: Nunc cavere, ut. Edit. Oxon. et Cant. item Allixius.--Corrigo: Nunc caveres, ut. [BOHERELLUS].-- Nunc cavere. Emendatius legas: Nunc revocentur. [TOLLIUS].
 Qui eamdem observandae religioni Christianorum gerunt voluntatem. Praeferam cum editionibus Oxon. et Cantab. Qui eamdem observandae religionis, etc.
 Id ipsum observare contendant. Quid id ipsum? Nihil enim, ut res sunt, praecessit, ad quod grammatice referri queat, quam Christianorum. Absurdum vero est voluisse Licinium edicto statui, ut Christiani Christianorum nomen observare, si cuperent, pergerent. Quid potuit enim Christianis Christianorum nominis observatio esse? Legendum ergo propterea in antecedentibus, ni admodum fallimur, super Christianorum numine.
 
 
-[0830B] {#pl.7.0830b}
+[830B] {#pl.7.830b}
 Contendant. Potius, contendat. [TOLLIUS].
 Dicatio tua. Potius, dignatio tua, ut supra. [BOHERELLUS], item [ALLIXIUS].
 Ut in colenda quod quisque diligeret habeat liberam facultatem. Melius sine dubio laudandae ima pagina editiones: Ut in colendo quod quisque, etc.
@@ -3867,54 +3866,54 @@ Quod quisque diligeret habeat. Lege: quod quisque deligerit habeat. [GRAEVIUS].
 Quas (vel quia) . . . honori, neque cuiquam religioni aut aliquid a nobis. Sic supplendum: Quia videri nolumus cuiquam honori, aut cuiquam religioni aliquid a nobis detractum. Edit. Oxon. et Cant.-Sed id quoque, nec una ratione, emendare est. Favent caeteroquin allatis supplementis cum Eusebii verba apud Columbum, tum isthaec capitis 13: « Postridie propositum est edictum, quo cavebatur, ut religionis illius homines carerent omni honore ac dignitate. »
 
 
-[0830C] {#pl.7.0830c}
+[830C] {#pl.7.830c}
 In persona Christianorum. Ε ἰς τὸ πρόσωπον τῶν χριςιανῶν. Eusebius. Hoc est, vertente Valesio, in gratiam Christianorum: unde quis haud immerito suspicetur, auctoris manum fuisse, in personam Christianorum, non in persona.--With relation to the Christians. Tralatio anglica. Id est, quod spectat ad Christianos.
 Eadem loca, ad quae antea convenire consueverant. Lege: ea loca; nec aliter paulo infra, ubi et consueverunt legitur: hic autem consueverant, sed minus recte. [TOLLIUS].
 Priore tempore aliquid vel a fisco nostro, vel ab alio quocumque videntur esse mercati. Imo aliqui. [BOHERELLUS]; item [GALE]. Recte.
 Quantocius reddant. Appone punctum post reddant. [BOHERELLUS] .--Omnino ita facto opus esse, cuncta evincunt, sed Eusebiana distinctio in primis rite accepta, cui ista quoque editionis Aboensis suffragatur: iisdem Christianis quantocius reddant. Etiam, etc.
 
 
-[0830D] {#pl.7.0830d}
+[830D] {#pl.7.830d}
 Quantocius. Quantocius in Gemma est, pro cito, quamprimum. Sed auctorem requiro. Ger. Jo. [VOSSIUS].--Miror, cum praeter duos, quos jam ante nos Columbus partim recte, partim mendose laudavit e veteribus, Sulpicium nempe, Dial. III, cap. 5, et Vulgatum interpretem, Genes. XLV, 19. Mamertinus etiam, non ignobilis scriptor, idem vocabulum hac pericope adhibuerit: « Licet, maxime imperator, publico judicio et nomine agere tibi gratias debeam, tamen illa, quae pro summa re domi forisque gessisti, nunc ex parte maxima praetermittam, ut quantocius ad ea, quae propria sunt, perveniat oratio. » Ita enim, non quanto totius legendum esse, palam est; ne et Braulionem, septimi saeculi auctorem, adducam, qui praefatione in Vitam sancti Aemiliani, ut posset, ait, in missae ejus celebratione quantocius legi. Sit itaque id adverbium, si non vox optimae notae, longe tamen melioris, itemque saeculi, quam credidit vir doctissimus. Maxime cum et paulo post Licinius iterum jubeat, ut praeceptum suum quantocius compleatur.
 
 
-[0831A] {#pl.7.0831a}
+[831A] {#pl.7.831a}
 Etiam vel hi qui emerunt. Suspicabar primo intuitu, corrupta haec esse, legendumque: Caeterum vel hi, etc. Sed nunc nihil muto. [TOLLIUS].--Ut libuerit. Sed jampridem mutavit clarissimus Gale τὸ etiam et in jam, ad marginem sui exemplaris, et infra quoque cum eo vir maximae dignitatis et eruditionis, Petrus Valerus Diazius. Conjiciebam ego, nec una ratione inductus, veterem lectionem fuisse et ita, pro et deinde. Prima erat, quoniam eo pacto omnia apte cohaeserint: Qui Christianorum conventicula quocumque modo emerint, reddunto quantocius. Qui eadem dono acceperint, reddunto pariter quantocius. Ac deinde utrique de indemnitate, ut aequum sibi visum fuerit, cogitanto. Altera vero, nec minus valida, quoniam non videtur omnino Eusebius aliter legisse, quam emendamus. Quid haec enim: ὅπως, εἰ τοῖς αὐτοῖς χριστιανοῖς τὴν ταχίστην ἀποκαταστήσωσιν, οὕτως ἢ οἱ ἢγορακότες τοὺς αὐτοὺς τόπους, ἢ οἱ κατὰ δωρεὰν εἰληφότες (εἰ) αἰτῶσί τι παρὰ τῆς ἡμετέρας καλοκαγαθίας, προσέλθωσι τῶ ἐπὶ τόπων ἐπάρχω δικάζοντι· nisi ad verbum: « Ut si hisdem Christianis quantocius restituerint, ita (hoc est, deinde) vel hi, qui eadem loca emerunt, vel qui dono fuerunt consecuti, si petiverint de nostra benevolentia aliquid, accedant ad locorum praefectum, qui jus dicit. » Ostensum autem jam antea a nobis multiplicique exemplo, tam Graecorumοὕτως, quam Latinorum ita, pro εἶτα, vel deinde, non insolenter usurpari. Et quod nunc in Eusebii loco adverbium εἰ ante αἰτῶσι supplevimus, ita faciendum fuisse arguit haud solum collatio cum nostro, si putaverint, sed quod insuper non proxime sequatur apud Eusebium προσέλθωσί τε, aut aliquid tale, verum sine ulla copula, προσέλθωσι, ut pendeat manifesto a praecedentiὅπως.
 
 
-[0831B] {#pl.7.0831b}
+[831B] {#pl.7.831b}
 Vel qui dono erunt consecuti. Potius, qui dono fuerunt consecuti. [GALE].
 
 
-[0831C] {#pl.7.0831c}
+[831C] {#pl.7.831c}
 Si putaverint de nostra benevolentia aliquid, vicarium postulent. Locus haud parum difficilis, sive propterea quod de ejus integritate et distinctione non convenit inter doctos, sive quoniam per vicarium alii cum Eusebio certum hominem intelligunt, alii vero non hominem, sed aliquid vicarium. Res tota sic breviter habet.
 Scribendum censeo: Si optaverint de nostra benevolentia aliquid vicarium, postulent. Diazius. Credideram antea, hunc locum mutilum esse, legendumque: Si putaverint de nostra benevolentia aliquid sperandum, vicarium postulent. Sed nunc nihil muto, et accipioτὸ vicarium pro eo, quod pro restitutione bonorum Christiani deberi sibi putabant, uti illustris fecit Diazius. Eam mox indemnitatem vocat. [TOLLIUS].--Sic legendum: Si poscendum, putaverint de nostra benevolentia aliquid, vicarium postulent. --Nil nisi distinguo: Si putaverint de nostra benevolentia aliquid vicarium postulent. Gale; item Columbus.-- Vicarium postulent. προσέλθωσι τῶ ἐπὶ τόπων ἐπάρχω δικάζοντι. Eusebius. Id est: ii praesectum, qui in illa provincia jus dicit, adeant. Valesius.-- Vicarium postulent. Nempe, qui jus dicat. Edit. Oxon. et Cant.-- Se pourvoiront par devers les vicaires. [MAUCROIX]. Quasi dicas: vicarios, ut suis rationibus provideant, rogabunt, annotante eodem in margine suae versionis, Vicarios fuisse lieutenants du préfet du prétoire; quod nequeo melius, quam vicarios praefecti praetorio vertere.-- Shall go to some magistrate. Tralatio anglica. Ad verbum, aliquem magistratum convenient.--Nobis liceat, vel post tot eruditorum sententias de hoc loco allatas, judicium nostrum, qualecumque sit, interponere. Aut lectio, quam evidenter Eusebius secutus est: Si petiverint de nostra benevolentia aliquid, Vicarium postulent, germana est et genuina; et tunc non modo hodierna, si putaverint, aperte mendosa fuerit, verum etiam τὸ aliquid non ad sequentem vocem vicarium, sed ad praecedens verbum petiverint pertinuerit, plane ut in Graecis, αἰτήσωσί τι; eritque adeo per Vicarium homo aliquis, qualis ab amplissimo Cupero indicatus est, intelligendus. Vel fuit olim in Licinii litteris uti hodie habemus, quantum ad vocabula, exaratum: Si putaverint de nostra benevolentia aliquid vicarium postulent; tuncque necessario Columbi distinctionem sententiamque simul amplecti oportebit: Si putaverint, de nostra benevolentia aliquid vicarium postulent, cujuslibet generis indemnitatem intelligendo. Vel ista denique, de qua nemo hactenus cogitavit, interpunctio erit advocanda, qui dono erant consecuti, si putaverint de nostra benevolentia (hoc est, si tamen ii esse possint, qui de rei pretio, quam ipsis pro mera nostra benevolentia dedimus, rationes nobiscum velint putare), aliquid vicarium, id est, quod priorum donationum vicem suppleat, postulent. Eligant, qui haec lecturi sunt, quod maluerint. Verum equidem Eusebii lectionem caeteris praeferendam arbitror; quanquam putare de re aliqua, debuerit phrasis esse familiarissima apud Romanos, neque sit insolens, ut benevolentia non de ipso benevolentiae affectu, sed de benevolentiae signo, aut gratificatione usurpetur. Nam sic, verbi gratia, Spartianus in Caracallo: Non ille in litteris tardus, non in benevolentiis segnis. Confer, si pluribus opus est, Diazium. Baluz., Cuperum et Columbum.
 
 
-[0832B] {#pl.7.0832b}
+[832B] {#pl.7.832b}
 Corpori Christianorum. To the Christians. Versio anglica. Ad Verbum, Christianis. --Recte. Nam ut Sabini et Sabinorum corpus omnino confunduntur apud Livium in his verbis: « Oriundi ab Sabinis, ne, quia post P. Tatii mortem ab sua parte non erat regnatum, in societate aequa possessionem imperii amitterent, sui corporis creari regem volebant, » (id est, qui esset ex Sabinis): ita Licinio in hac epistola, Christianis et corpori Christianorum, locutiones sunt synonymae prorsus et promiscuae, quas tantum, ne semper iisdem Christianis diceret, intermiscuit. Atque infra tamen pro Christianorum corpori, videas uno loco in eadem versione: « The Corporations or Assemblies of the Christians; id est, corpora, vel coetus Christianorum; » et alibi rursum: « The Bodies corporate of the Christians; » hoc est, collegia, vel societates Christianorum.
 
 
-[0832C] {#pl.7.0832c}
+[832C] {#pl.7.832c}
 Non in ea loca. Dele in. [BOHERELLUS]; item Gale.--Delenda hic praepositio, uti et supra faciendum monui. [TOLLIUS].
 Consueverunt. Had used. Versio anglica. Id est, consueverant. --Non improbo, vel ob praecedentia, « quod si eadem loca, ad quae antea convenire consueverant. » Neque improbabat, opinor, Tollius ad ea verba.
 Ad jus corporis eorum . . . pertinentia. Hoc est, secundum tralationem anglicam, pertinentia ad illos, tanquam ad commune corpus: « That belonged to them as a Body corporate. » Quis enim tanquam ad corpus corporatum de verbo ad verbum transferri ferat?
 Ea omnia lege, qua superius comprehendimus citra, etc. Scribe levem distinctionem post comprehendimus, quod eodem sensu explicandum, quo comprehensum est, in sequentibus. [BOHERELLUS].--Emenda: comprehendimus, eaque citra, etc. quae vocula excidisse mihi visa; alias, quam comprehendimus legendum, quemadmodum mox: sicut superius comprehensum est. [TOLLIUS].--Malebam, partim cum Boherello nostro, cui Aboensis quoque editio adstipulatur, partim mutato amplius, sed leviter, ordine; « Ea omnia, qua lege superius comprehendimus, citra ullam prorsus ambiguitatem vel controversiam hisdem Christianis; id est, corpori et conventiculis eorum reddi jubebis. » Ita quippe facili opera integra erit lectio, et optime cohaerens.
 
 
-[0832D] {#pl.7.0832d}
+[832D] {#pl.7.832d}
 Sumus. Summis. Editio Aboensis. Mendosissime.
 Prospere successibus nostris. Malim, « prosperis successibus nostris, vel prospere fluentibus successibus nostris. » [TOLLIUS].
 « Ut autem hujus sanctionis benevolentiae nostrae forma ad omnium possit pervenire notitiam, prolata programmate tuo haec scripta et ubique proponere, et ad omnium scientiam te perferre conveniet. » Quod jam Licinius sanctionem suam, et haec scripta nuncupat, id ipsum paulo ante praeceptum suum, quin et tacite statutum suum et ordinationem suam nominaverat. Sed, quod notandum, nuspiam pariter edictum appellavit, uti nec noster, qui contra semel atque iterum mero epistolarum nomine ad hanc Licinii dispositionem indigitandam usus est. Primo nempe, in hujus fere capitis initio, « de restituenda Ecclesia (Licinius) hujusmodi litteras ad praesidem datas proponi jussit; » atque denuo propemodum in fine: His litteris. Unde nunc haud ingrata oritur quaestio, utrum recte hic loci edictum ab utroque interprete, atque alibi a multis, cum veteribus, tum recentioribus vocentur; quod equidem non putaverim, si sit accuratius loquendum: sed veras esse e contrario litteras cum mandatis adτὸν δεῖνα Bithyniae praesidem datas, ex quibus ille confestim mandata excerpere, tum « edictum suum, secundum ea mandata, addito programmate, conficere et proferre » debuerit. « Ut autem hujus sanctionis benevolentiae nostrae forma ad omnium possit pervenire notitiam, prolata programmate tuo haec scripta et ubique proponere, et ad omnium scientiam te perferre conveniet, » inquit nostro loco verbisque disertissimis ipsemet Licinius; multoque disertius ante ipsum Plinius ad Trajanum, libro X, ep. 97: « Quibus peractis, morem sibi (Christianis) discedendi fuisse rursusque coeundi ad capiendum cibum, promiscuum tamen et innoxium; quod ipsum facere desisse post edictum meum, quo secundum mandata tua hetaerias esse vetueram: » ubi non tantum Trajani mandata, et Plinii edictum, tanquam res diversas nominari vides, sed imperatoris mandata materiam fuisse edicti praesidis; quod et ideo non Trajani edictum, sed edictum suum appellavit, post edictum meum. Ingenue autem agnoscere debemus priusquam hinc progrediamur, nos, quod in hoc argumento laudata Plinii verba adduximus, debere epistolae amplissimi Cuperi ad clarissimum Graevium 7 id. apr. anni 1691, datae, in qua, ad suae in hunc locum notae confirmationem: « Locus, ait, hanc in rem elegans apud Plinium, lib. X, ep. 97: Quibus peractis morem sibi discedendi fuisse, rursusque coeundi ad capiendum cibum, promiscuum tamen et innoxium; quod ipsum facere desisse post edictum meum, quo secundum mandata tua hetaerias esse vetueram; nam hinc, pergit, clarissime pater, praesidem publice testatum esse, sese ejusmodi edictum accepisse. » Atque hactenus perillustris Cuperus.
 
 
-[0833C] {#pl.7.0833c}
+[833C] {#pl.7.833c}
 Etiam verbo hortatus est. Nempe Licinius. [PAGIUS].--Et sine ulla circuitione: « When the Edict was published, Licinius did likevise by word of mouth entreat all persons, » etc.
 Conventicula. Les églises. Maucroix. Hoc est, ecclesias.
 Sic ab eversa Ecclesia. Nicomediae nimirum, secundum versionem anglicam: And from the destruction of the hurch of Nicomedia: sed melius sine dubio Maucroixius, ut latina sonant. Ainsi depuis la ruine de l' Eglise. Confer haec capitis 3: In statum pristinum Ecclesia restituta est.--Ab eversa Ecclesia. A die scilicet 23 februarii anni 303. [PAGIUS].
 
 
-[0833D] {#pl.7.0833d}
+[833D] {#pl.7.833d}
 Usque ad restitutam. To he rebuilding of it. Tralatio anglica. Id est, usque ad restaurationem illius (Nicomediensis ecclesiae).
 Usque ad restitutam. Usque ad diem videlicet 13 mensis Junii anni 313, qua propositum est Nicomediae edictum de restaurandis ecclesiis. [PAGIUS].
 Anni decem, menses plus minus quatuor. Coepit itaque persecutio septimo kalendas martias, a quibus si subducatur numerus usque ad diem 13 mensis Junii, qua propositum est edictum hoc, effluxisse constabit annos 10, menses tres, dies 19, id est, annos decem, menses plus minus quatuor. Edit. Oxon. et Cant.
@@ -3923,7 +3922,7 @@ Menses plus minus quatuor. Nempe menses tres, dies novemdecim. Ideoque pax unive
 ### CAPUT XLIX.
 
 
-[0834A] {#pl.7.0834a}
+[834A] {#pl.7.834a}
 CAPUT XLIX.
 Sequenti autem Licinio, etc. Corrige et lege: sequente. [TOLLIUS] .
 Tyrannum. Versio anglica, Maximinum, quem certum est intelligi.
@@ -3931,7 +3930,7 @@ Profugus concessit. Malim retrocessit. [TOLLIUS].--Quid opus est mutatione? Tere
 Et in Hecyra, act. IV, sc. 2: Hic video me esse invisam immerito; tempus est con[cedere. Latinis itaque τὸ concedere simpliciter positum, inter alia, loco cedere, seu alicui locum abeundo dare significat; quae ultima phrasis a Terentio quoque usurpata in Heaut. act IV, sc. 2: SY. Jube hunc Abire hinc aliquo. CL. Quo ego hinc abeam? SY. Quo lubet; da illis locum. Abi deambulatum.
 
 
-[0834B] {#pl.7.0834b}
+[834B] {#pl.7.834b}
 Petit. Praeferam cum Columbo, petiit. [TOLLIUS].
 Munimentis ibidem, etc. Potius, munimentisque ibidem, uti et clarissimus Columbus legendum putat.[TOLLIUS] .--Columbum ipsum, si etiamnum opus est, visere potes.
 Iter obstruere. Licinio nimirum; quod anglica versio, perspicuitatis causa, addidit.
@@ -3941,31 +3940,31 @@ Perterreretur. Supra, Maxentianus proterretur; quod verbum etiam hic rectius mih
 Refugium. Effugium. [GALE].--Usi tamen etiam refugii voce idonei auctores. Cicero: Regum, populorum, nationum portus erat, et refugium senatus. Suetonius: Eos easque omnes, ne quod refugium in tali fraude cuiquant esset, exilio affecit. Neque noster a refugiendi verbo superius abhorrebat; cujus cap. 47, verba sunt: Fit impetus in eum, et ad suos refugit.
 
 
-[0834C] {#pl.7.0834c}
+[834C] {#pl.7.834c}
 Ut solent hi, qui hoc ultimo, etc. Exempla sunt apud Florum et Livium. [GALE].--Mirum, quam faciat ad hunc locum alter plane geminus Lactantii de Vita beata, quem nos hactenus cum caeteris commentatoribus praetermiseramus: « Quanto quisque annis in senectutem vergentibus appropinquare cernit illum diem, quo sit ei ex hac vita demigrandum, cogitet, quam purus abscedat, quam innocens ad judicem veniat; non ut faciunt quidam caecis mentibus nixi, qui jam deficientibus corporis viribus, in hoc admonentur ultimae necessitatis, ut cupidius, ut ardentius hauriendis libidinibus intendant. »
 Et sic hausit venenum. Non itaque periit morte simplici, ut tradit epitome Victoris. Edit. Oxon. et Cant.
 
 
-[0834D] {#pl.7.0834d}
+[834D] {#pl.7.834d}
 Et sic. Id est, et deinde, quem sensum jam antea indicatum voluimus. Conspirant interpretes. Après quoi il prit la boisson mortelle. [MAUCROIX]. And then he took poyson. Versio anglica. Sed nil forte melius τὸ sic interdum ordinis adverbium esse ostendere queat, quam locus iste Vulcatii Gallicani in Avidio Cassio: « Mater mea Faustina patrem tuum Pium ejusdem in defectione Celsi sic hortata est, ut pietatem primum circa suos servaret, sic circa alienos. » Verbum, cum res ipsa loquatur, non addo. Audiatur solum Cicero primum et postea simili ordine et significatu adhibens: Ego incolumitati civium primum, et postea dignitati (consulo).
 Non potuit in praesens. Exemplum, quod, qui volent, iis adjicient, in quibus praesens neutiquam de tempore nunc praesenti, sed de tempore tunc praesenti, adeoque, una voce liceat dicere, praesenti praeterito, usurpatum; qualia exempla apud Ciceronem et alios occurrunt.
 
 
-[0835A] {#pl.7.0835a}
+[835A] {#pl.7.835a}
 Cruciamenta. Nec hic quoque Cicero exemplum quaerentibus deerit. Philipp. XI: Nec vero graviora sunt carnificum tormenta, quam interdum cruciamenta morborum.
 Insustentabili. Ignoro, ecquis ita olim ante nostrum fuerit locutus. Sed jam certe nequit hoc epithetum ex Cicerone defendi.
 Haustam manibus terram, etc. Id est, ut optime Versio anglica expressit, manibus effossam: He eat earth, which he dug up with his hands.
 Cum caput suum parietibus infligeret. Impatientia cruciatuum scilicet. Nam jam quatuor insaniae dies abierant. Neque aliter fere Augustum caput foribus ex impatientia doloris amissarum Vari legionum illidentem inducit Suetonius in Octavio, cap. 23. Vide locum et quae ad illum Casaubonus notavit; item quae Baluzius supra.
 
 
-[0835B] {#pl.7.0835b}
+[835B] {#pl.7.835b}
 Exilierunt oculi ejus de caveis. Ὡς τοῦ μὲν τάς κόρας ἔτι ζῶντος αὐτομάτως ἐκπηδῆσαι τῶν ὀφθαλμῶν, Μαξιμῖνος οὕτως ἦν. Chrysost. in oratione de S. Babyla contra Gent. Vide Euseb. Eccl. Hist. lib. IX, cap. 10. Edit. Cant.
 Deum videre coepit candidatis ministris, etc. Il vit Dieu environné de ses Anges. Maucroix, quem apparet ergo voluisse emendari, Deum videre coepit circumdatum ministris.--A vision represented himself to his imagination, as standing to be judged by God, who seemed to have hosts of ministers about him all in white garments, tralatio anglica. Quasi jam potius prisca lectio fuerit, Deum videre coepit circumdatum candidatis ministris de se judicantem.
 Candidatis ministris. De eodem Maximino Simeon Metaphrastes apud Surium, t. VI, p. 929, ait eum ab angelis fuisse flagellatum. [COLOMESIUS].
 Deinde quasi tormentis adactus fatebatur. Se fecisse nempe, repetendo ἀπὸ τοῦ κοινοῦ, quomodo interpretes acceperunt. Nisi cum clar. Gale malueris Christum supplere ex sequentibus, distinguendo, deinde quasi tormentis adactus fatebatur Christum.
 
 
-[0835C] {#pl.7.0835c}
+[835C] {#pl.7.835c}
 Nocentem spiritum . . . . efflavit. Baluzius recte in notis observat, non statim mortuum esse Maximinum ac Tarsum pervenit: sed aliquanto tempore gravissimos dolores sustinuisse, sicque non videri, eum ante mensem Augustum periisse. Cum enim ei peragranda fuerint aliquot milliaria, ut Tarsum Ciliciae urbem pervenerit, in Cappadocia primum, dein in Tauri montis angustiis substiterit, ubi munimenta ac turres fabricavit, ad arcendos nempe insequentium Licinianorum impetus, fieri vix potuit ut is qui kalendis maiis pervenit Nicomediam, Tarsum venerit ante mensem Julium sequentem; adeo ut Maximinus ante mensem Augustum non periisse videatur. [PAGIUS].
 
 ### CAPUT L.
@@ -3974,38 +3973,38 @@ Summa rerum potitus. Anno nempe 312. [PAGIUS].
 In primis Valeriam, quam, etc. Ita hodie clariss. Baluzius, qui prius cum veteri scheda in primis Valerium, quem ediderat; unde paulo post Sparkius in Oxoniensi editione anni 1680: Scribendum, inquit, ex emendatione viri rever. Valeriam, quam. Ut frustra sit Baluzius, qui Valerium quaerit sollicita indagine. Cui censurae, iterumque postea in sequentibus editionibus repetitae, subscribit supra, nec in vitus, Baluzius, itemque Cuperus, nec non versio anglica in hunc modum: For Licinius being now setled in the Empire, gave oder to put both Valeria and Candidian to death. Sed interim praeter hanc editionem nulla est, quae non cum ms. codice in auctoris verbis habeat, Valerium quem. Et, quod magis notandum, stare optime posse manuscripti lectionem ponit, pugnatque Pagius in Critica sua Baroniana, uti sequitur.-- In primis Valerium. Valerium scilicet Valentem, de quo anno 306, num. 14 (imo, 15) , sic locuti sumus: Eodem fere tempore, quo Alexander, qui praefecti praetorii Africae munere fungebatur, apud Carthaginem imperator fit. Valens imperator creatur, inquit Victor in epitome, qui postquam Maximini mortem narravit, subjungit: Valens a Licinio morte mulctatur. De hoc Valente loquitur Lactantius lib. de Mortibus Persecutorum cap. 50, ut primus omnium observavit eruditissimus Abbas Ludovicus du Four in litteris ad me scriptis. Ibi Lactantius, Maximini morte recitata, ait: « Licinius summa rerum potitus, in primis Valerium, quem Maximinus iratus nec post fugam quidem, cum sibi videret esse pereundum, fuerat ausus occidere, necari jussit. » Nec dubitari potest, quin Valerius ille idem sit cum Valente a Victore memorato, cum Goltzius inter nummos triginta Tyrannorum, qui imperante Gallieno rempublicam Romanam afflixere, hunc referat: ΑΥΤ. Κ. πΟΥ. ΟΥΑΛΕ Ρ. ΟΥΑΛΕ ΝΣ. CEB. L. A. id est, Imperator Caesar Publius Valerius Valens Augustus. Anno primo. Nummus tamen ille ad Valerium Valentem Licinii jussu occisum, non vero ad Valentem, qui post Valerianum in praesidem abductum tyrannidem arripuit (ut testatur Pollio lib. de Triginta Tyrannis cap. 19) , omnino pertinet, licet Mediobarbus huic Valenti, qui brevi in Macedonia imperitavit, attribuat.[PAGIUS] , ubi supra, ad an. Chr. 314, num. 12, et 306, num. 15.
 
 
-[0836B] {#pl.7.0836b}
+[836B] {#pl.7.836b}
 Confer nunc, primum omnium, assentientem propugnantemque Toinardum, tum nec dissentientem istam Maucroixii versionem: Car premièrement Licinius fit mourir Valère; in qua scilicet, ut sequentia et linguae simul genius ostendunt, non Valeria, sed Valerius intelligitur: postremo amplissimum Cuperum varia Pagio et sequacibus objicientem in epistola ad perillustrem Voetium.
 Item Candidianum. Ms. codex, quem caeterae hactenus editiones secutae fuerant, idem Candidianum. Sed omnino, vel cum Baluzio item Candidianum corrigendum est; vel nobiscum, adverbium ordinis adhibendo, inde Candidianum; aut per meram fere litterarum transpositionem, dein Candidianum.
 Candidianum. Filium Galerii et concubinae, observante Maucroixio ad marginem suae versionis.-- Candidian was her adopted Son, for his mother was a Concubine of Maximians. Tralatio anglica. Ad verbum, Candidianus erat adoptivus Valeriae filius: fuit enim ejus mater concubina Maximiani.
 
 
-[0836C] {#pl.7.0836c}
+[836C] {#pl.7.836c}
 Valeria. Pro quo mulieris nomine, crassissimo errore typographico, Valerius legitur in Pagii Critica Baroniana, ad annum Ch. 314, num. 12, ubi totum hocce caput describitur. Conferto modo eamdem ad annum Chr. 303, num. 6.
 Mulier tamen. Forte, mulier statim, vel, mulier namque. [TOLLIUS].--Emendo, Mulier tandem. [GALE].
 Ut eum vixisse cognovit. Quem, et quis sensus? De utroque enim miris modis dissentiunt interpretes.-- Cette dame ayant appris que Candidianus n' était point mort. Maucroix. Id est, cum mulier Candidianum non fuisse mortuum didicisset.-- She had no sooner got the news of Maximins death, etc. Anglica versio. Hoc est, vix mulier nuntium de Maximini morte acceperat. --Mihi, primo loco, quod in bonam partem sumi velim, nulla ratione videbatur sermo nunc esse posse de Maximino. Quid vero amplius cogitem, post pauca dicam.
 
 
-[0836D] {#pl.7.0836d}
+[836D] {#pl.7.836d}
 Vixisse. Lego, vicisse. Eum autem, quod praecedit, intelligo de Licinio. [BOHERELLUS].-- Vixisse. Repone, vicisse. [GALE]: nec non Colomesius.--Legendum vicisse, referendumque ad Licinium. Corrigendum quoque cognoverat, pro cognovit; et mox itidem miscuerat, pro miscuit. [TOLLIUS].--Arridebat magis vi exisse, vel simpliciter exivisse; ut, postquam Candidianum necari jussisset Licinius, Candidianus, mandati gnarus, evadendi prima vice e loco, ubi jugulandus erat, viam invenerit: Valeria autem, cognito eum inde feliciter erupisse, mutaverit habitum, et se adoptivi sui filii comitatui miscuerit, ut ejus fortunam specularetur.
 Comitatui ejus. Hic rursus, et pro contrariis interpretum hypothesibus, in contraria abeunt versiones; Gallica nimirum de Candidiani comitibus explicante: Anglica vero de Maximini, novissime defuncti, aula, hoc est aulicis. She had no sooner got the news of Maximins death, then she came to his Court in disguise.
 
 
-[0837A] {#pl.7.0837a}
+[837A] {#pl.7.837a}
 Quia Nicomediae. Scribo, Qui cum, Sparkius, in utraque Oxon. a quibus haud diversa est Cantabrigiensis.
 Quia Nicomediae. Lege cum Columbo, qui quia Nicom. [TOLLIUS] .
 Et illa, exitu ejus audito. Id est, illustrante singula, licet in re minime obscura, Maucroixio: Cum Valeria Candidiani mortem audivisset. Confer, si tanti est, quae de vocabulo exitu notavimus.
 Qui omnes. Atqui duo tantum supra memorati sunt. Candidianus et Severianus. [TOLLIUS].--Imo tres; Candidianus, Severianus, et ante utrumque, Valerius, seu, Valeria, prout initio capitis legere malueris: Licinius, summa rerum potitus, in primis Valerium . . . fuerat ausus occidere, vel, in primis Valeriam; mirumque hanc, aut illum, a Tollio, post tam diserta verba, praetermitti.
 
 
-[0837B] {#pl.7.0837b}
+[837B] {#pl.7.837b}
 Quasi malum metuentes. Hoc est, anglicae versioni, quasi malum hominem: looking on him as an ill man. --Legendum: quasi aemulum metuentes. [GRAEVIUS].--Forte, quasi iratum. [TOLLIUS].--Suspicabar, quasi malum metuentes locutionem esse e medio petitam, qualis ista Gallorum, il le craignait comme la peste.
 Prae Valeria, (vel praeter Valeriam) quae volens, etc. Sed haec jam superius Licinium fugisse dicta est. Vide quae viri docti ad caput 39, notaverunt. Ergo τὸ volens rectius in nolens cum Cupero mutaveris. Hinc liquet, Maximinum non magis libidine quam avaritia accensum, matrimonium Valeriae appetisse. [TOL].
 Prae Valeria, quae volens, etc. Ita per omnia interpretes, ut, qui adibunt, statim intelligent.
 Filium suum maximum agentem in annis octo. Dele suum. [BOHERELLUS].--Forte rectius, filium tum maxime agentem annos octo. [TOLLIUS].--Emendo, filium natu maximum agentem jam annos octo. [GALE].
 
 
-[0837C] {#pl.7.0837c}
+[837C] {#pl.7.837c}
 Mater eorum. Uxor Maximini, de cujus nomine altum est apud eruditos silentium. Edit. Oxon. et Cant.
 In Orientem praecipitata est. In Orontem. Editio Aboensis. In the River Orontes. Id est, in fluvium Orontem. Versio anglica.
 Orientem. Scribendum: Orontem, hoc est, fluvium Syriae, vel torrentem, ex emendatione viri rever. supra laudati. Edit. Oxon. et Cant.--Lege, torrentem: aut potius, Orontem. [ALLIX].--Lege, Orontem. [VOSSIUS].--Maucroixius ad verbum; On précipita leur mère dans l' Orient: quod paucissimi procul dubio probabunt.
@@ -4013,7 +4012,7 @@ Ibi saepe illa castas foeminas mergi jusserat. Ibi mergi, ut supra, capitibus 15
 Illa. Corrige, et lege, ille: scilicet Maximinus. Respice cap. 38 et ita huic lege talionis evenit, ut ipsius uxor eodem supplicio interiret, quo ipse alienas conjuges necari jusserat. [TOLLIUS].
 
 
-[0837D] {#pl.7.0837d}
+[837D] {#pl.7.837d}
 Illa. Secuti sunt hanc lectionem ambo interpretes.
 Sic omnes impii, etc. Sarisberiensis in Polycrat. lib. VIII, cap. 19, de Domitiano: « Et quia Ecclesiam Dei, imo et totum imperium, laceravit Domitianus, eodem in se Dei usus judicio et ipse laceratus est. » [TOLLIUS] .
 
@@ -4023,7 +4022,7 @@ Quindecim mensibus. During the space of eighteen moneths. Versio anglica: quasi 
 Plebeio cultu. In the habit of a Peasant. Eadem versio. Ad verbum, in rusticorum habitu: quod paulo liberius.
 
 
-[0838A] {#pl.7.0838a}
+[838A] {#pl.7.838a}
 Cum matre. Prisca scilicet. [PAGIUS].
 Poenas dedit. Nullone prorsus afficto crimine, quae sententia viri amplissimi. Vix crediderim, cum propter ipsum poenarum nomen hic adhibitum, tum propter sequentia, ubi ambae mulieres ad supplicium, idque gravissimum, dicuntur ductae. Amputatum enim caput utrique, et mox earum corpora in mare projecta. Accedit, quod ne quidem Valeriae amicas damnatas viderimus in antecedentibus, nisi afficto prius adulterio, capite nimirum 39 in fine.
 Ita illis pudicitia et conditio exitio fuit. Quia et Licinio et Maximino Valeria nubere recusarat. [TOLLIUS].--Sed pars igitur pudicitiae eo quoque saeculo habebatur v. gr. in mulieribus, unius tantum viri fuisse uxores. Suo enim aevo Tertullianum cum Montanistis monogamiam in utroque sexu requisivisse, omnibus notum ex ejus libro de Monogamia. Observandum interim conditionem, quam hic noster memorat, aequaliter quidem matri et filiae, seu, quod idem est, Priscae et Valeriae, secundum anglicam versionem exitio fuisse: verum additam pudicitiae mentionem specialiter pertinere ad Valeriam. Verba sunt: so fatal did their Dignity and Valeria' s chastity prove to them.
@@ -4031,7 +4030,7 @@ Ita illis pudicitia et conditio exitio fuit. Quia et Licinio et Maximino Valeria
 ### CAPUT LII.
 
 
-[0838B] {#pl.7.0838b}
+[838B] {#pl.7.838b}
 CAPUT LII.
 Quae omnia secundum fidem scientium loquor, ita ut, etc. Post loquor, suppleo et, vel atque: et ita ut gesta sunt mandanda litteris credidi. [BOHERELLUS].--Similiter versio anglica, and i have thought fit to writte them just as they were transacted. Aliter vero Cuperus.
 Non corrumperet veritatem. Non melius abesset.[BOHERELLUS] .
@@ -4039,88 +4038,88 @@ Pietati. Id est, clementiae, benignitati. Vid. not. ad Ausonium. [TOLLIUS].
 Respexit in terram. Quomodo capite 5. Respexit enim Deus vexationem populi sui. Dejectus itaque fastigio imperii, etc.
 
 
-[0838C] {#pl.7.0838c}
+[838C] {#pl.7.838c}
 Ubi sunt modo magnifica illa et clara per gentes Joviorum et Herculiorum cognomina, quae primum, etc., viguerunt? Notandum, ne id nimis oratorie et contra historiae fidem scriptum fuisse videatur, haud simpliciter quaeri a nostro, Ubi sunt modo Joviorum et Herculiorum cognomina, ac si post mortuos semel Diocletianum et Herculium, a nemine amplius quocumque pacto usurpata sint: sed, Ubi sunt modo magnifica illa et clara per gentes Joviorum et Herculiorum cognomina, quae primum a Dioclete ac Maximiano insolenter assumpta, ac postmodum ad successores eorum translata, viguerunt? ut neget tantum fuisse aeque magnifica et clara per gentes, vigentiaque adhuc, dum haec scriberet, atque primum fuerant sub ipsis Diocletiano et Maximiano Herculio; quod ab omni parte certissimum.
 Joviorum et Herculiorum. Tanquam si a Jove et Hercule genus ducerent. Edit. Oxon. et Cant.
 Maximiano. Illo nempe, quem nunc Herculium cognominavimus. Alteri enim, sive Galerio Maximiano, Jovius, Diocletiani imitatione, cognomentum fuit; et hic praeterea de eo agitur, qui sibi primus Herculii nomen indidit.
 
 
-[0838D] {#pl.7.0838d}
+[838D] {#pl.7.838d}
 Nempe delevit ea Dominus et erasit de terra. Quatenus nimirum ipsimet Diocletianus et Maximianus, qui sibi primi, alter Jovii, alter Herculii, cognomen tam insolenter sumpserant, et per quos simul eadem tam clara et magnifica per gentes evaserant, deleti sunt divinitus ex viventium terra et numero.
 Diurnis nocturnisque precibus celebremus. Praeferrem, obsecremus. Celebremus enim paulo ante legitur.[BOHERELLUS] .--Putabat vir doctus, qui Aboensi editioni praefuit, aliquid ante diurnis deesse, quod asterisco voluit notatum.
 Ut Misericordiam suam servet etiam famulis, etc. Lege, ut misericordiam suam servet, et jam famulis suis propitius ac mitis omnes insidias, etc., deleto τῶ ut. [TOLLIUS] .--Pro servet etiam, rescribo, servet aeternam. [BOHERELLUS] .--Quid, si potius auctoris manus fuerit, ut misericordiam suam servet etiam atque etiam famulis suis propitius ac mitis? Tum deinde, ut omnes insidias, quaeque postea; ac denique cum tertio ut eleganter sine copula repetito, ut florescentes, et quae deinceps.
 
 
-[0839A] {#pl.7.0839a}
+[839A] {#pl.7.839a}
 Diaboli. Zabuli, ut prius. [GALE].--Capite nimirum 16, duobus locis.
 Ut florescentes Ecclesias perpetua quiete custodiat. Veteris codicis cunctarumque hactenus editionum lectio est, ut florescentes Ecclesiae perpetuae quiete custodiat. Sed eam dudum, uti nunc excusam vides, emendaverat clarissimus Baluzius in indice erratorum suae primae editionis, aliique postea cum illo, vel aliter, ut subjicio.
 
 
-[0840A] {#pl.7.0840a}
+[840A] {#pl.7.840a}
 Ecclesiae perpetuae quiete. Scrib. Ecclesias perpetua quiete. Edit. Oxon. et Cant. item Allixius.
 Ut florescentes Ecclesiae perpetuae quiete custodiat. Nullus dubito legendum esse: Ut florescentis Ecclesiae perpetuam quietem custodiat; quae et Nicolai Heinsii fuit sententia, ut olim summi et amicissimi viri ore, cum de hoc loco cum superstite agerem, intellexi.[GRAEVIUS] .
 
 
-[0593D] {#pl.7.0593d}
+[593D] {#pl.7.593d.2}
 Animadvertendum est Paulum Baudri, cujus sunt hae notae, ad reformatorum religionem pertinuisse, ac proinde loca Scripturae Sacrae juxta reformatorum versiones citavisse.
 
 
-[0594D] {#pl.7.0594d}
+[594D] {#pl.7.594d}
 Seu potius persecutoribus, saltem in Eucharistia.
 
 
-[0625D] {#pl.7.0625d}
+[625D] {#pl.7.625d}
 Ergo, fatentibus ipsis, Novatores sunt et Novatorum filii. Praestans Ecclesiae romanae apologia religio Christi semel constituta, erroris essentialiter nescia, novitatem in fide semper damnavit.
 
 
-[0670D] {#pl.7.0670d}
+[670D] {#pl.7.670d.2}
 Libelli titulus est: Les honneurs de la sainte croix, justitiés par l' Ecriture et par les Pères, etc., pour la conversion des protestants, pour l' instruction des nouveaux convertis et pour l' édification de tous les catholiques. A Bordeaux, 1636.
 Inanis responsio: quis enim discrimen non sentiat inter usus illos, quorum hi indifferentes, ille vero mysterium principale religionis exprimens.
 
 
-[0671D] {#pl.7.0671d}
+[671D] {#pl.7.671d.2}
 Inepta ratiocinat o.
 Solitarie sumptas.
 Ergo Patres etiam priorum saeculorum, quos contumeliose bonos patres vocat, idem sentiunt ac nos; iis ducibus quos nobis cedit gloriamur.
 
 
-[0684D] {#pl.7.0684d}
+[684D] {#pl.7.684d.2}
 Loquitur in mente Paganorum, et apposite ad illorum systema. Unde infirmum prorsus hinc eruitur argumentum.
 
 
-[0723D] {#pl.7.0723d}
+[723D] {#pl.7.723d}
 Le nom de Dioclétien avant, qu' il fût empereur était Diocles. Il s' appellait Dioclès avant son empire (Lact. de Mort. 9) . Et ensuite il quitta la pourpre et redevint Dioclès (Ibid. 19) . Pour en faire un empereur, qui est ici ce que saint Jean a désigné par la bête, il ne faut qu' ajouter à son nom particulier Dioclès, sa qualité d' Augustus, que les empereurs avaient en effet accoutumé de joindre à leur nom; aussitôt on verra paraître d' un coup d' oeil dans les lettres numérales des latins, ainsi qu' il est convenable, s' agissant d' un empereur romain, le nombre 666. DIoCLes aVgVstVs, DCLXVI.
 
 
-[0724D] {#pl.7.0724d}
+[724D] {#pl.7.724d}
 Falli potest; non fallit: dicit enim, non vera forsan, sed verosimillima.
 
 
-[0740D] {#pl.7.0740d}
+[740D] {#pl.7.740d.2}
 Probavit quoque post Ciceronis tempora Ovidius hoc versu:
 Isdem sub dominis aspiciare domus.
 
 
-[0753D] {#pl.7.0753d}
+[753D] {#pl.7.753d.2}
 Galérius passa jusqu' a ce comble de fureur, de vouloir assujettir le peuple romain même à ce tribut.
 Maximian proceeded tho that pitch of Madness, that he would not so much as grant the city of Rome an exemption from this tax.
 
 
-[0764A] {#pl.7.0764a}
+[764A] {#pl.7.764a.2}
 DIoCLeS IterVM --MDCLVII. DIoCLes IterVM prIVatVs --MDCLXVIII. DIoCLetIanVs IterVM prIVatVs --MDCLXXIV. DIoCLes seCVnDVM prIVatVs --MMCCLXXII. DIoCLetIanVs seCVnDVM prIVatVs --MMCCLXXVII. DIoCLes bIs prIVatVs --DCLXIII. DIoCLetIanVs bIs prIVatVs --DCLXIX.
 
 
-[0781D] {#pl.7.0781d}
+[781D] {#pl.7.781d.2}
 On sait que les empereurs, quoiqu' ils partageassent entre eux les provinces, les gouvernaient néanmoins comme faisant un même corps d' empire. Les noms de tous les empereurs étaient inscrits à la date de tous les actes publics, en quelque endroit qu' ils se fissent; les ordres genéraux se donnaient aussi au nom de tous.
 
 
-[0812D] {#pl.7.0812d}
+[812D] {#pl.7.812d.2}
 Lib. XIII, cap. 3: « Cum equites quoque idem fecissent, pedites indignati nullas sibi consiliorum partes relictas, Aridaeum, Alexandri fratrem, regem appellant. Quae cum nuntiata equitibus essent, legatos ad mitigandum eorum animos, duos ex proceribus, Attalum et Meleagrum mittunt, qui potentiam ex vulgi adulatione quaerentes, omissa legatione, militibus consentiunt. Tunc ad delendum equitatum cuncti armati in regiam irrumpunt; quo cognito, equites trepidi ab urbe discedunt, castrisque positis, et ipsi pedites terrere coeperunt. »
 
 
-[0814D] {#pl.7.0814d}
+[814D] {#pl.7.814d.2}
 Vox hic impia, impia, quae sequitur, comparatio.
 
 
-[0829D] {#pl.7.0829d}
+[829D] {#pl.7.829d}
 Adverte ridiculam furentis haeretici exclamationem.

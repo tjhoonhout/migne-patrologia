@@ -1,17 +1,17 @@
 ---
-id: pl.071.4901
-sigla: pl.71.fragments-on-the-history-of-the-franks
+id: pl.071.4901.la
+work: pl.071.4901
 title: "Fragments on the History of the Franks"
-work: "Fragments on the History of the Franks"
 creator: "Fredegarius Scholasticus Burgundiae"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 71"
+authority-type: father
+edition: "PL 71"
 columns: "71"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4901.xml)"
 status: current
-anchors: "sigla.reference — {#pl.71.colN}"
+anchors: "migne-column — {#pl.71.colN}"
 ---
 
 # Fragments on the History of the Franks
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.71.colN}"
 **Author**: Fredegarius Scholasticus Burgundiae  
 **Series**: PL 71  
 **Columns**: 71  
-
 [71] {#pl.71.71}
 Fragmenta de historia Francorum
 FRAGMENTA EX ALIIS FREDEGARII EXCERPTIS SELECTA, QUAE AD HISTORIAM FRANCORUM PERTINENT.
@@ -27,43 +26,43 @@ FRAGMENTA EX ALIIS FREDEGARII EXCERPTIS SELECTA, QUAE AD HISTORIAM FRANCORUM PER
 ### I.-- Inter Excerpta ex Eusebii Chronico, Hieronymo interprete.
 
 
-[0697] {#pl.71.0697}
+[697] {#pl.71.697}
 I.-- Inter Excerpta ex Eusebii Chronico, Hieronymo interprete.
 
 
-[0697C] {#pl.71.0697c}
+[697C] {#pl.71.697c}
 705 In illo tempore (Cap. 3) Priamus Helenam rapuit. Trojanum bellum decennale surrexit. Causa mali quod trium mulierum de pulcritudinem certantium praemium fuit una earum Helena, pastore judice pollicente 1 . Memnon et Amazones Priamo tulere subsidium. Exinde origo Francorum fuit. Priamum regem primo habuerunt; postea per Historiarum libros scriptum est 2 qualiter habuerunt regem Frigam, postea partiti sunt in duabus partibus; una pars perrexit in Macedoniam, vocati sunt Macedones secundum populum a quo recepti sunt, et regionem [Can., regem] Macedoniae, qui opprimebatur a gentes vicinas invitati ab ipsis fuerunt, ut eis auxilium praeberent. Per quos postea cum subjuncti in plurima procreatione crevissent, ex ipso genere Macedones fortissimi pugnatores effecti sunt. Quod in postremum in diebus Philippi regis et Alexandri filii sui fama confirmat illorum fortitudinem qualis fuit. Nam et illa alia pars quae de Frigia 3 progressa est ab Olixo [Id est, Ulysse] per fraudem decepti, tamen non captivati, nisi exinde dejecti per multis regionibus pervagantes cum uxores et liberos.
 
 
-[0699B] {#pl.71.0699b}
+[699B] {#pl.71.699b}
 Electo a se rege (Cap. 4) , Francione nomine, per quem Franci vocantur. In postremo, eo quod fortissimus ipse Francio in bellum fuisse fertur, et multo tempore cum plurimis gentibus pugnam gerens, partem Asiae vastans, in Europam dirigens, inter Rhenum vel 706 Danuvium et mare consedit.
 Ibique mortuo Francione (Cap. 5) , cum jam pro proelia tanta quae gesserat, parva ex ipsis manus remanserit, duces ex se constituerunt. Attamen semper alterius ditione negantes, multo post tempore cum ducibus transegerunt, usque ad tempore Pompegii consolis; qui et cum ipsis demicans, seu cum reliquas gentium nationes quae in Germania habitabant, totasque ditione subdidit Romanam 4 . Sed continuo Franci cum Saxonibus amicitias inientes, adversus Pompegium rebellantes, ejusdem rennuerunt potestatem. Pompegius in Spaniam contra gentes dimicans plurimas moritur 5 . Post haec nulla gens usque in praesentem diem Francos potuit superare, qui 6 tamen eos suae ditioni potuisset subjugare. Ad ipsum instar et Macedones, qui ex eadem generatione fuerunt, quamvis gravia bella fuissent attriti, tamen semper liberi ab externa dominatione vivere conati sunt.
 
 
-[0699C] {#pl.71.0699c}
+[699C] {#pl.71.699c}
 Tertiam ex eadem origine gentem Torcorum 7 fuisse fama confirmat (Cap. 6) . Ut cum Franci Asiam pervagantes pluribus proeliis transissent, ingredientes Europam, super litore Danuvii fluminis inter Oceanum et Thraciam una ex eis ibidem pars resedit. Electum a se utique regem, nomen Turquoto, per quod gens Turcorum nomen accepit. Franci hujus itineres gressum cum uxores et liberes agebant; nec erat gens, qui eis in proelium potuisset resistere. Sed plurima egerunt proelia, quando ad Rhenum consederunt, dum 707 a Turquoto minuati sunt, parva ex eis manus aderat. A captivitate Trojae usque ad primam olympiadem fiunt anni CCCCVI.
 
 ### II.-- Inter eadem Excerpta.
 
 
-[0700A] {#pl.71.0700a}
+[700A] {#pl.71.700a}
 II.-- Inter eadem Excerpta.
 Gallienus firmatur in imperio (Ex cap. 40) . Germani Ravennam venerunt. Alamanni vastatum Aventicum praeventione vuibili cui nomento, et plurima parte Galliarum, in Aetalia transierunt 8 . Graeci Pannoniam occupaverunt. Germani Spanias obtenuerunt, etiam et Syriam incursaverunt, Francos in eorum habentes auxilium.
 
 
-[0700B] {#pl.71.0700b}
+[700B] {#pl.71.700b}
 Valentinianus (Ex cap. 45) , etc. Saxones caesi Deusone 9 in regione Francorum consedit.
 Qui superfuerunt in illo tempore Burgundionum octoginta fere millia (Ex cap. 46) , quot numquam antea nec nominabantur, ad Rhenum descenderunt, et ubi [Al., ibi] castra posuerunt, quasi Burgo vocetaverunt, ob hoc nomen acceperunt Burgundiones 10 ; ibique nihil aliud praesumebant, nisi quantum pretium ementis [Al., ementes] a Germanis eorum stipendia accipiebant. Et cum ibidem duobus annis resedissent, per legatos invitati a Romanis vel Gallis, qui Lugdunensium provinciam 11 et Gallea Comata, Gallea Domata et Gallea Cisalpina manebant, ut tributarii publicae potuissent rennuere, ibi cum uxores et liberes visi sunt consedisse.
 
 ### III.-- Inter Excerpta ex Idatii Chronico.
 
 
-[0700C] {#pl.71.0700c}
+[700C] {#pl.71.700c}
 III.-- Inter Excerpta ex Idatii Chronico.
 Martianus (Cap. 55 Can., lib. III, cap. 5) , etc . . . Gens Chunorum pace rupta ruunt in Galleis, quos cum Agecius patricius venientes comperisset, sanctum Anianum Aurelianensium episcopum ad Theudorum regim Gotthorum in legationem dirigit, petens auxiliare contra Chunis: si praevalebat resistere, mediam partem Galliae Gotthis daret. Cum a Theudoro rege hujus petitionis annuens auxilium fuisset promissum, Agecius legatos mittens ad Attilanem regem Chunorum obviam, petens auxilium 708 contra Gotthis, qui Galleas conabant invadere: si praevalebant Chuni e contra Gotthis defendere, medietatem Galliae ab Agecio perciperent. Attila rex cum Chunis festinans, et parcens 12 civitatibus Germaniae et Galliae, contra Gotthis, super Ligere fluvio residens, nec procul ab Aurilianis confligit certamine. Caesa sunt Gotthorum ducenta millia hominum. Theudorus rex hoc proelio occubuit. Caesa sunt Chunorum centum quinquaginta millia. Civitas Aurelianis orationibus beatissimi Aniani liberata est. Chuni repedantes Trecassis 13 in Mauriacensem consedentes campaniam. Thoresmodus 14 filius Theudori, qui ei successit in regnum, collectum Gotthorum exercitu, patrem ulcisci desiderans, cum Attilanem et Chunis Mauriaco confligit certamine, ibique tribus diebus uterque phalangae in invicem proeliantes, et innumerabilis multitudo gentis 15 occubuit. Agecius cum esset strenuosissimus consilii, per noctem ad Attilanem veniens dixit ad eum: Optabilem duxeram ut tua virtute regionem hanc a perfidis Gotthis potuissem [Boh., potuisses] eripere, sed nullatenus fieri potest. Usque nunc cum minimis pugnatoribus proelias, hac nocte Theudericus germanus Thoresmodi cum nimiam multitudinem et fortissimos Gotthorum pugnatores advenit: haec non sustines, atque utinam vel evadere possis. Tunc Attila dedit Agecio decem millia solidorum, ut per suo ingenio Pannoniam repedaret. Ipsaque nocte Agecius ad Thoresmodo idemque perrexit, dicensque ei causam consimilem, quod apud viles Chunorum pugnatores usque nunc pugnaverat; nam maxima multitudo et fortissimi pugnatores a Pannoniis ipsaque nocte Attillani advenerant, et audissent fratrem suum Theudericum in aures Gotthorum occupasse, regnumque vellet arripere, nisi festinus ad resedendum pergeret, periculum ad degradandum haberet. Acceptis idemque 709 Agecius a Thuresmodo decem millia solidis, ut suo ingenio a persecutione Chunorum liberati Gotthi ad sedes proprias remearent. Et protinus abierunt. Agecius vero cum suis, etiam Francos secum habens, post tergum direxit Chunorum, quos usque Thoringia a longe prosecutus est; praecepitque suis, ut unusquisque nocte ubi manebant, decem sparsim focus facerent, ut immensa multitudine semilarent 16 . Quievit hoc proelium. Agecii consilium Gallia ab adversariis liberatur. Postea cum a Thursimodo rege et Gotthis haec factio perlata fuisset, requirentes promissionem Agecii implendam, et ille rennuerit, per pacis jura orbiculum 17 aureum gemmis ornatum, pensante libras quingentas ab Agecio compositionis causa transmittitur Thursemodo, et haec jurgia quieverunt. Quae species devotissime usque in hodiernum diem Gotthorum thesauris pro ornatum veneratur et tenetur.
 
 
-[0702A] {#pl.71.0702a}
+[702A] {#pl.71.702a}
 Anno 2 Anthemii (Ex cap. 58, Can., lib. III, cap. 8) in medio Tolosae civetatis sanguis erupit de terra, et tota die fluxit, signeficans Gotthorum dominatione sublata Francorum adveniente regno.
 
 ### IV.-- Inter eadem Excerpta ex Idatio.
@@ -73,15 +72,15 @@ Quadam 18 vice (cap. 60; Can., lib. III. cap. 10) Chlodoveus rex Francorum et Al
 ### V.-- Inter eadem Excerpta ex Idatio.
 
 
-[0703C] {#pl.71.0703c}
+[703C] {#pl.71.703c}
 V.-- Inter eadem Excerpta ex Idatio.
 Chrocus rex Wandalorum 26 cum Suaeuis et Alanis egressus de sedibus Gallias appetens (Cap. 62; Can., lib. III, cap. 12) , consilium matris nequissimae utens, dum ei dixisset: Si novam rem volueris facere, et nomen adquirere, quod alii aedificaverunt cuncta destrue, et populum quem superas, totum interfice. Nam nec aedificium meliorem a praecessoribus facere non potes, neque plus magnam rem, per quam nomen tuum eleves. Qui Rhenum Magantiam ponte ingeniose transiens, primum ipsamque civitatem et populum vastavit: deinde cunctasque civitates Germaniae vallans Mettis pervenit, ubi murus civitatis divino nutu per nocte ruens, capta est civitas a Wandalis, Treverici vero in arenam hujus civitatis quam munierant liberati sunt. Post haec cunctas Gallias Chrocus cum Wandalis, Suaevis, et Alanis pervagans, alias subsidione [Al., obsidione] delevit, aliasque ingeniose rumpens vastavit, nec ulla civitas aut caster ab eis in Galliis liberata est. Cumque Arelato obsiderent, Chrocus a Mario quodam milite captus et vinculis constrictus est. Qui ductus ad poenam per 712 universas civitates quas vastaverat, impiam vitam digna morte finivit, cui Trasemundus successit in regnum. Alamanni adversus Wandalos arma commovunt. Uterque consentientes, singulare certamen proeliandum duos miserunt. Sed et ille qui a Wandalis missus est, ab Alamanno superatur; victusque Trasemundus et Wandali secundum placetum cum Wandalis, Suaevis, et Alanis, Gallias praetermissis Spanias adpetivit; ibique multos Christianorum pro fide catholica interfecit. Post pauco tempore mare traducta in Mauritania, credo divino nutu, fera ducente, cum Wandalis vadando, transivit. Fertur mare ibi septem millia passuum latitudinem esse. Mortuo in Mauritania Trasemundo, Honericus mente crudelior Wandalis successit in regnum, Mauritaniam 27 occupans, nimiam stragem in Christianis exercuit, consiliante Cyrola haereticorum episcopo, cujus persecutione plurimus numerus Christianorum martyrii palma sunt coronati. His diebus Eugenius, Longinus et Vindemialis episcopi miras virtutes in Christi nomene 28 ostendebant, etiam et mortuos suscitabant. Cyrola quemdam hominem praeventum datis quinquaginta aureis, ut se caecum fingeret, et clamaret coram Honericum regem Cyrolae virtutibus se lumen accipere. Qui tactus a Cyrola caecus efficitur; postea, oratione Eugenii, lumen recepit. Instigante Cyrola ab invidiae morbum, Honerico jubente, Eugenius capite truncatur; Longinus et Vindemialis diversis poenis adfecti pro Christi nomine, ad aeternam migrant beatitudinem. Honericus merito exigente propriis se morsibus laniavit, indignam vitam justa morte finivit. Cui Childericus successit in regnum. Ipso defuncto, Childemeris regnum suscepit, apud quem Belesarius patricius fortissime dimicavit; in quo regnum Wandalorum finivit.
 
 
-[0704C] {#pl.71.0704c}
+[704C] {#pl.71.704c}
 [Belisarius] a Buccelenum quodam Franco in Aeta lia superatus est, tantae victoriae nomenis gloriosus a Bucceleno victus nomen vitamque amisit 29 .
 Expliciunt Fragmenta Fredegarii.
 
 
-[71] {#pl.71.71}
+[71] {#pl.71.71.2}
 Can., pastori judici pollicente. Aimoinus, lib. I de Gestis Francorum, laudat quosdam auctores qui de hac origine scripserunt. Id forte quod hic damus ex Daretis Frigii Historia de origine Francorum excerptum est. Etenim in cod. Boheriano et in uno Canisii plura interseruntur sub hujus auctoris nomine: in omnibus vero codd., post hoc fragmentum, quod hic descripsimus, subjungitur: Redeamus quo ordine Hebraeorum gens fuit. Daretem Frigium memorat Vossius lib. III Historic. Latinorum, sed quem fictitium censet, et quidem fabulas narrat. Certe haec fuit olim Francorum opinio communis gentem suam ex Trojanis prodiisse, uti ex antiquis Chronicis et auctoribus patet, maxime qui desinente prima regum nostrorum stirpe et postea scripserunt. Vide Chesnium tomo I Hist. Franc., Sigibert., etc. Can., et quidem recte, Friga Sic Clar. At Boh., Romana. Can., totasque ditiones subdidit Romanis. Can., morti tradidit Clar. haec verba, qui tamen eos suae ditioni potuisset subjugare, omittit. Infra, Turcorum. Boh. et Can., Torquorum, Thurcorum; et infra, Torquoto. Sic Clar. Boh. vero: Praeventione violabili cognomento . . . Galliarum; indeque in Italiam. Can. sic habet: Pervenerunt inaestimabili nocumento, et plurimum partem Galliarum vastaverunt; indeque in Italiam, etc. Sic quoque legitur in Chronico Eusebii, ex omnibus Mss., ut monet Scaliger, qui hoc nomine aliquam urbem circa Rhenum designari censet. Boh., Diosone. Can.: Saxones caesi Diovione, in regione Francorum consederunt qui superfuerunt. Tum incipit cap. 46: In illo tempore, etc. Vide Orosium, lib. VII Historiae cap. 4. Boh.: Provinciae et Gallea Comata Cisalpina manebant. Can.: Provinciae et Galliae domila Cisalpina ut tributarii publice . . . ibique cum, etc. Gallia Comata seu Transalpina continebat hodiernam Franciam, Cisalpina vero, seu Togata, Italiae partem, quam nunc Lombardiam appellamus. Clar., partens. Boh., paergens. Boh., Chunis repedantibus Trigassis. Can., castris. Boh., Thorismodus. Can., Thorsimodus. Clar., genti; tum additum est um, id est gentium, Boh., Sparsi focos facerent, ut immensam multitudinem similarent. Can., sparsim . . . . . simularent. Missorium appellat Fredegarius ipse in Chronico, cap. 73. Sic quoque dicitur in Chronico sancti Benigni. Hinc collige missorii nomine apud illum auctorem catinum, sive pelvim designari. Confer hoc caput cum capite 20 lib. I Aimoini de Gestis Francorum, et Roriconis lib. IV. Pro illi. Hinc in Clar., alia, sed vetustissima manu, efficetur illi patrinus. Postea non tactu solummodo, sed et barbae aut capillorum incisione affinitas spiritualis inita fuit. Qui alicui crines incidebat, ejus fiebat pater spiritualis. Vide Paulum Diac., in Gestis Langob., lib. IV cap. 40, et lib. VI cap. 53. Plura de hac re habet Mabillon. in praef. I Saec. III Act. sanct. ord. Bened. Boh. et Can., conventione. Id est, mendaces apparerent, ut habet Can. Sic uterque Ms., et recte. Vide Chronici cap. 64, et Cangii Glossarium. Boh., his solidos. Can., His solidis sit arrhabo. Can., Tyrrhenum. Can., condigna. Boh., ditioni condigne. De Vandalis suo loco egit Fredegarius, ut apud Idatium. Chroci irruptionem Sigibertus ad primum Theodosii Junioris imperii annum revocat, quam alii temporibus Valeriani et Gallieni consignare consueverunt. Sic Boh. Clar., prima manu, auream totam; altera, Mauretaniam. Can., terram totam. Boh., Christianorum ostendebant aegros. Confer cum Aimoino, lib. II de Gestis Franc. cap. 23.

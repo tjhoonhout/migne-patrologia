@@ -1,17 +1,17 @@
 ---
-id: pl.023.682
-sigla: pl.23.admonition-on-the-treatise-on-god-and-his-names
+id: pl.023.682.la
+work: pl.023.682
 title: "Admonition on the treatise On God and His Names"
-work: "Admonition on the treatise On God and His Names"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 23"
+authority-type: father
+edition: "PL 23"
 columns: "23–1297"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/682.xml)"
 status: current
-anchors: "sigla.reference — {#pl.23.colN}"
+anchors: "migne-column — {#pl.23.colN}"
 ---
 
 # Admonition on the treatise On God and His Names
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.23.colN}"
 **Author**: Uncertain author  
 **Series**: PL 23  
 **Columns**: 23–1297  
-
 [23] {#pl.23.23}
 Admonitio
 ADMONITIO IN PROXIME SUBJECTUM LIBELLUM.

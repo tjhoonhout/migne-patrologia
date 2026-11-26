@@ -1,17 +1,17 @@
 ---
-id: pl.022.1288
-sigla: pl.22.index-of-letters-by-name
+id: pl.022.1288.la
+work: pl.022.1288
 title: "Index of letters by name"
-work: "Index of letters by name"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 22"
+authority-type: father
+edition: "PL 22"
 columns: "22"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1288.xml)"
 status: current
-anchors: "sigla.reference — {#pl.22.colN}"
+anchors: "migne-column — {#pl.22.colN}"
 ---
 
 # Index of letters by name
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.22.colN}"
 **Author**: Uncertain author  
 **Series**: PL 22  
 **Columns**: 22  
-
 [22] {#pl.22.22}
 Index epistolarum juxta nomina
 EPISTOLARUM S. HIERONYMI INDEX TERTIUS ALPHABETICUS JUXTA NOMINA, QUIBUS INSCRIBUNTUR.
@@ -55,5 +54,5 @@ T.
 V. Niceae hypodiacono Aquileiensi. Epist. VIII Oceano, de secundis nuptiis. LXIX Eidem, de morte Fabiolae. LXXVII Optato Augustini. CXLIV Pammachio. XLVIII. XLIX. LVII. LXVI Pammachio et Oceano. LXXXIV Pammachio et Marcellae. XCVII Paulae Matri. XXX. XXXIII. XXXIX Paulo Concordiensi. X Paulino. LIII. LVIII. LXXXV Principiae Virgini. LXV. CXXVII Praesidio Augustini. CXI Ripario. CIX. CXXXVIII Ruffino Monacho. III. LXXXI Ruffino Romano. LXXIV Rustico, de poenitentia. CXXII Rustico Monaco. CXXV Synodica Theophili. XCII Synodica Jerosolymitana. XCIII Sabiano Diacono. CXLVII Salvinae viduae. LXXIX Sunniae et Fretelae. CVI Simpliciano Anastasii. XCV Theodorae viduae. LXXV Theodosio et caeteris Monachis. II Theophilo Alexandrino. LXIII. LXXXII. LXXXVI LXXXVIII. Dionysii. XCIV. XCIX. CXIV Tranquillino. LXII Vigilantio Haeretico. LXI Virginibus Aemonensibus. XI Vitali Presbytero. LXXII
 
 
-[22] {#pl.22.22}
+[22] {#pl.22.22.2}
 This index refers to the Epistolae S. Hieronymi between columns 325 and 1224 of this volume.

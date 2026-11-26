@@ -1,17 +1,17 @@
 ---
-id: pl.072.1550
-sigla: pl.72.notice-on-pope-benedict-i
+id: pl.072.1550.la
+work: pl.072.1550
 title: "Notice on Pope Benedict I"
-work: "Notice on Pope Benedict I"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 72"
+authority-type: father
+edition: "PL 72"
 columns: "72"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1550.xml)"
 status: current
-anchors: "sigla.reference — {#pl.72.colN}"
+anchors: "migne-column — {#pl.72.colN}"
 ---
 
 # Notice on Pope Benedict I
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.72.colN}"
 **Author**: Uncertain author  
 **Series**: PL 72  
 **Columns**: 72  
-
 [72] {#pl.72.72}
 Notitia
 NOTITIA EX LIBRO PONTIFICALI.

@@ -1,17 +1,17 @@
 ---
-id: pl.124.1630
-sigla: pl.124.historical-notice-on-odo-of-beauvais
+id: pl.124.1630.la
+work: pl.124.1630
 title: "Historical notice on Odo of Beauvais"
-work: "Historical notice on Odo of Beauvais"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 124"
+authority-type: father
+edition: "PL 124"
 columns: "124"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1630.xml)"
 status: current
-anchors: "sigla.reference — {#pl.124.colN}"
+anchors: "migne-column — {#pl.124.colN}"
 ---
 
 # Historical notice on Odo of Beauvais
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.124.colN}"
 **Author**: Uncertain author  
 **Series**: PL 124  
 **Columns**: 124  
-
 [124] {#pl.124.124}
 Notitia historica
 NOTITIA HISTORICA.(Ex Gallia christiana, tom. IX.)

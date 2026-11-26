@@ -1,17 +1,17 @@
 ---
-id: pl.220.4133
-sigla: pl.220.index-of-monasteries
+id: pl.220.4133.la
+work: pl.220.4133
 title: "Index of monasteries"
-work: "Index of monasteries"
 creator: "The Editors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 220"
+authority-type: father
+edition: "PL 220"
 columns: "220–1170"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4133.xml)"
 status: current
-anchors: "sigla.reference — {#pl.220.colN}"
+anchors: "migne-column — {#pl.220.colN}"
 ---
 
 # Index of monasteries
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.220.colN}"
 **Author**: The Editors  
 **Series**: PL 220  
 **Columns**: 220–1170  
-
 [220] {#pl.220.220}
 Index monasteriorum
 CLXXIX. INDEX OMNIUM MONASTERIORUM TUM VIRORUM TUM FEMINARUM, QUORUM MENTIO FIT IN PATROLOGIA LATINA, CUJUSQUE LOCUM ET TEMPUS FUNDATIONIS SEU RESTAURATIONIS, CUM SS. PONTIFICUM PRIVILEGIIS, REGUM NOBILIUMQUE VIRORUM DIPLOMATIBUS ET CHARTIS EXPONENS.

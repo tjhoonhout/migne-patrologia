@@ -1,17 +1,17 @@
 ---
-id: pl.015.646
-sigla: pl.15.admonition-on-the-exposition-of-psalm-118
+id: pl.015.646.la
+work: pl.015.646
 title: "Admonition on the Exposition of Psalm 118"
-work: "Admonition on the Exposition of Psalm 118"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 15"
+authority-type: father
+edition: "PL 15"
 columns: "15"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/646.xml)"
 status: current
-anchors: "sigla.reference — {#pl.15.colN}"
+anchors: "migne-column — {#pl.15.colN}"
 ---
 
 # Admonition on the Exposition of Psalm 118
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.15.colN}"
 **Author**: Uncertain author  
 **Series**: PL 15  
 **Columns**: 15  
-
 [15] {#pl.15.15}
 Admonitio
 IN PSALMI CXVIII EXPOSITIONEM ADMONITIO.
@@ -40,5 +39,5 @@ Inquirendum jam quonam tempore eosdem ad populum habuerit S. Episcopus. Constat 
 Hanc porro expositionem ad multorum codicum sin minus antiquissimorum, saltem elegantissime juxta atque accuratissime manu exaratorum fidem exegimus. In omnes editos, tum antiquiores, tum recentiores, non solum irrepserant menda plurima, verum etiam frequentes interpolationes sine auctoritate intrusae fuerant, quas partim resecuimus, partim in variis lectionibus, cum eas expungere subveriti sumus, indicavimus. Postremo suam operi inscriptionem restituimus non modo scriptorum codicum editionumque veterum testimonio, sed etiam suffragio (Lib. de tenenda ver. Script. tom. IV, Bibl. Patr., pag. 426) Lugdunensis Ecclesiae, ac veterum auctorum apud quos ejusdem mentio reperitur.
 
 
-[15] {#pl.15.15}
+[15] {#pl.15.15.2}
 ERRATA. Col. 1965: ante CAPUT PRIMUM; lege: LIBER PRIMUS. Col. 1969: CAPUT X; lege: CAPUT IX et X.

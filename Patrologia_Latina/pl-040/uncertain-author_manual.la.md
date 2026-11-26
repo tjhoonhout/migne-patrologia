@@ -1,17 +1,17 @@
 ---
-id: pl.040.1434
-sigla: pl.40.manual
+id: pl.040.1434.la
+work: pl.040.1434
 title: "Manual"
-work: "Manual"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 40"
+authority-type: father
+edition: "PL 40"
 columns: "40"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1434.xml)"
 status: current
-anchors: "sigla.reference — {#pl.40.colN}"
+anchors: "migne-column — {#pl.40.colN}"
 ---
 
 # Manual
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.40.colN}"
 **Author**: Uncertain author  
 **Series**: PL 40  
 **Columns**: 40  
-
 [40] {#pl.40.40}
 Manuale
 MANUALE, LIBER UNUS.
@@ -36,14 +35,14 @@ CAPUT PRIMUM. Dei perfunctiones.
 ### CAPUT II. De eodem argumento.
 
 
-[0952] {#pl.40.0952}
+[952] {#pl.40.952}
 CAPUT II. De eodem argumento.
 Si totum mundum libri repleant, tua scientia inenarrabilis non potest enarrari. Quoniam vero indicibilis es, nullo modo scribi poteris nec concludi. Tu es fons lucis divinae, et sol claritatis aeternae. Magnus es sine quantitate, et ideo immensus; bonus sine qualitate, et ideo vere et summe bonus; et nemo bonus, nisi tu solus, cujus voluntas opus est, cujus velle posse est, qui omnia quae ex nihilo creasti, sola voluntate fecisti. Qui omnem creaturam tuam absque indigentia aliqua possides, et sine labore gubernas, et absque taedio regis, et nihil est quod conturbet ordinem imperii tui, vel in summis, vel in imis. Qui in omnibus locis sine loco haberis, et omnia contines sine ambitu, et ubique praesens es sine situ et motu. Qui nec mali auctor es, quod facere non potes qui nihil non potes, nec unquam quidquam te fecisse poenituit. Cujus bonitate facti sumus, et justitia poenas luimus, et clementia liberamur. Cujus omnipotentia omnia gubernat, regit et implet quae creavit. Nec ideo te implere omnia dicimus, ut te contineant; sed ipsa potius a te contineantur. Nec particulatim imples omnia, nec ullatenus ita putandum est, ut unaquaeque res pro magnitudine suae portionis capiat te, id est, maxima majus, minima minus; cum sis potius ipse in omnibus, et omnia in te. Cujus omnipotentia omnia concludit, nec evadendi potentiam tuam quis aditum invenire poterit. Qui enim te non habet placatum, nequaquam evadet iratum.
 
 ### CAPUT III. Desiderium Dei. Ejus effectus.
 
 
-[0953] {#pl.40.0953}
+[953] {#pl.40.953}
 CAPUT III. Desiderium Dei. Ejus effectus.
 3 Te igitur, clementissime Deus, invoco in animam meam, quam praeparas ad capiendum te, ex desiderio quod inspiras ei. Intra, rogo, in eam, et coapta eam tibi, ut possideas illam quam fecisti et refecisti: ut habeam te velut signaculum super cor meum. Quaeso, piissime, invocantem te ne deseras, qui priusquam te invocarem, me vocasti, et quaesisti; 4 ut ego servus tuus te quaererem, quaerendo invenirem, et inventum amarem. Quaesivi, et inveni te, Domine, et amare desidero. Auge desiderium meum, et da quod peto: quoniam si cuncta quae fecisti mihi dederis, non sufficit servo tuo, nisi te ipsum dederis. 5 Da ergo te ipsum mihi, Deus meus, redde te mihi. En amo te; et si parum est, amem validius. Tuo ergo amore teneor, tuo desiderio flagro, tua dulci memoria delector. Ecce dum tibi mens mea suspirat, et tuam ineffabilem pietatem meditatur, ipsa carnis sarcina minus gravat, cogitationum tumultus cessat, pondus mortalitatis et miseriarum more solito non hebetat, silent cuncta, tranquilia sunt omnia, cor ardet, animus gaudet, memoria viget, intellectus lucet, et totus spiritus ex desiderio visionis tuae accensus, invisibilium amore rapi se videt 6 Assumat spiritus meus pennas ut aquilae, volet et non deficiat, volet et perveniat usque ad decorem domus tuae et thronum gloriae tuae: ut ibi super mensam refectionis civium supernorum pascatur de occultis tuis, in loco pascuae, juxta fluenta plenissima. Tu esto exsultatio nostra, qui es spes nostra, salus atque redemptio: tu esto nostrum gaudium, qui es futurus praemium. Te semper quaerat anima mea, et tu praesta ut quaerendo non deficiat.
 
@@ -54,7 +53,7 @@ Vae miserae animae quae Christum non quaerit nec amat; arida manet et misera. 7 
 ### CAPUT V. Oratio invitantis in se Deum.
 
 
-[0954] {#pl.40.0954}
+[954] {#pl.40.954}
 CAPUT V. Oratio invitantis in se Deum.
 Deus, lumen cordium te videntium, et vita animarum te amantium, et virtus 10 cogitationum te quaerentium, fac ut sancto amori tuo inhaeream. Veni, rogo, in cor meum, et ab ubertate voluptatis tuae inebria illud, ut obliviscar ista temporalia. Pudet ac piget me talia pati, qualia mundus iste agit. Triste est mihi quod video, grave est omne quod de transitoriis audio. Adjuva me, Domine Deus meus, et da laetitiam in corde meo: veni ad me ut videam te. Sed 11 angusta est mihi domus animae meae, quousque venias ad eam, et dilatetur a te: ruinosa est, refice eam. Habet plurima quae offendant oculos tuos, fateor et scio: sed quis mundabit eam? aut cui alteri praeter te clamabo, ab occultis meis munda me, Domine; et ab alienis parce servo tuo (Psal. XVIII, 14) ? Fac me, dulcis Christe, bone Jesu, fac me, rogo, amore et desiderio tuo deponere onus carnalium desideriorum, et terrenarum concupiscentiarum. Dominetur carni anima, animae ratio, rationi gratia tua; et tuae me interius et exterius subde voluntati. Tribue mihi ut laudet te cor meum, et lingua mea, et omnia ossa mea. Dilata mentem meam, et attolle intuitum cordis mei, ut vel rapida cogitatione spiritus meus attingat te aeternam sapientiam super omnia manentem. Dissolve me, oro, a vinculis quibus constrictus teneor: ut relinquens omnia ista, tibi festinem, tibi soli inhaeream, tibi soli intendam.
 
@@ -65,7 +64,7 @@ CAPUT VI. Quam felices sancti hinc migrantes.
 ### CAPUT VII. Vitae aeternae bona.
 
 
-[0955] {#pl.40.0955}
+[955] {#pl.40.955}
 CAPUT VII. Vitae aeternae bona.
 O vita vitalis, vita sempiterna, et sempiterne beata, ubi gaudium sine moerore, requies sine labore, dignitas sine tremore, opes sine amissione, sanitas sine languore, abundantia sine defectione, vita sine morte, perpetuitas sine corruptione, beatitudo sine calamitate. Ubi omnia bona in charitate perfecta, ubi species et visio facie ad faciem, ubi plena scientia in omnibus et per omnia, ubi summa Dei bonitas cernitur, et lumen illuminans a sanctis glorificatur, ubi praesens majestas Dei conspicitur, et hoc vitae cibo sine defectu mens intuentium satiatur. Vident semper, et videre desiderant; sine anxietate desiderant, et sine fastidio satiantur. Ubi verus sol justitiae, mira suae pulchritudinis visione omnes reficit, et ita universos coelestis patriae cives illuminat, ut luceant ipsi, 13 lumen videlicet illuminatum per Deum lumen illuminans ultra omnem solis nostri splendorem, atque cunctarum stellarum claritatem, immortali adhaerentes deitati; ac per hoc immortales et incorruptibiles facti, juxta promissionem Domini Salvatoris: Pater, quos dedisti mihi, volo ut ibi ego sum, et illi sint mecum; ut videant claritatem meam, ut omnes unum sint, sicut tu Pater in me, et ego in te, et ipsi in nobis unum sint (Joan. XVII, 24, 21) .
 
@@ -80,7 +79,7 @@ Sed quas laudes quasve gratiarum actiones tibi referre valeamus, Deus noster, qu
 ### CAPUT X. Postulatio amoris Dei.
 
 
-[0956] {#pl.40.0956}
+[956] {#pl.40.956}
 CAPUT X. Postulatio amoris Dei.
 Amo te, Deus meus, amo, et magis atque magis amare te volo. Da mihi, Domine Jesu speciose prae filiis hominum, ut desiderem te, ut amem te, quantum volo, quantum debeo. Immensus es, et sine mensura debes amari, praesertim a nobis quos sic amasti, sic salvasti, pro quibus tanta ac talia fecisti. 20 O amor, qui semper ardes et nunquam exstingueris! dulcis Christe, bone Jesu, charitas Deus meus, accende me totum igne tuo, amore tuo, dulcedine tua, dilectione tua, desiderio tuo, charitate tua, jucunditate et exsultatione tua, pietate et suavitate tua, voluptate et concupiscentia tua, quae sancta est et bona, quae casta est et munda: ut totus dulcedine amoris tui plenus, totus flamma tuae charitatis vaporatus, diligam te Dominum meum dulcissimum et pulcherrimum ex toto corde meo, ex tota anima mea, ex totis viribus meis, et ex omni intentione mea, cum multa cordis contritione et lacrymarum fonte, cum multa reverentia et tremore, habens te in corde, et in ore, et prae oculis meis semper, et ubique; ita ut nullus in me adulterinis amoribus pateat locus.
 
@@ -95,7 +94,7 @@ Tu es vita mea qua vivo, spes cui inhaereo, gloria quam adipisci desidero. 21 Tu
 ### CAPUT XIII. Fiducia in Christum.
 
 
-[0957] {#pl.40.0957}
+[957] {#pl.40.957}
 CAPUT XIII. Fiducia in Christum.
 Non enim tam immitis est Dominus, ut obliviscatur hominis, et non meminerit ejus quem ipse gestat; ut non diligat carnem suam, membra sua, et viscera sua. 23 Desperare utique potuissem propter nimia peccata mea et vitia, culpas et infinitas negligentias meas, quas egi et quotidie indesinenter ago corde, ore et opere, et omnibus modis quibus humana fragilitas peccare potest: nisi Verbum tuum, Deus meus, caro fieret et habitaret in nobis. Sed desperare jam non audeo, quoniam ille tibi subditus usque ad mortem, mortem autem crucis, tulit chirographum peccatorum nostrorum, et affigens illud cruci (Philipp. II, 8; Coloss. II, 14) , peccatum crucifixit et mortem. In ipso autem securus respiro, qui sedet ad dexteram tuam, et interpellat pro nobis (Rom. VIII, 34) . In ipso confisus ad te pervenire desidero, in quo jam resurreximus et reviximus, jam in coelum conscendimus, et in coelestibus considemus. Tibi laus, tibi gloria, tibi honor et gratiarum actio.
 
@@ -107,7 +106,7 @@ Piissime Domine, qui sic nos amasti, salvasti, justificasti et sublimasti; piiss
 CAPUT XV. Nil asperius ob gloriam coeli comparandam.
 
 
-[0958] {#pl.40.0958}
+[958] {#pl.40.958}
 O anima mea, 26 si quotidie oporteret nos tormenta perferre, si ipsam gehennam longo tempore tolerare, ut Christum in gloria sua videre possemus, et sanctis ejus sociari; nonne dignum esset pati omne quod triste est, ut tanti boni tantaeque gloriae participes haberemur? Insidientur ergo daemones, parent 27 suas tentationes, frangant corpus jejunia, premant vestimenta 28 , labores gravent, vigiliae exsiccent, clamet in me iste, inquietet me ille, frigus incurvet, conscientia murmuret, calor urat, caput doleat, pectus ardeat, infletur stomachus, pallescat vultus, infirmer totus, deficiat in dolore vita mea, et anni mei in gemitibus (Psal. XXX, 11) , ingrediatur putredo in ossibus meis, et subter me scateat, ut requiescam in die tribulationis, et ascendam ad populum accinctum nostrum (Habac. III, 16) . 29 Quae enim erit justorum gloria, quam grandis sanctorum laetitia, cum unaquaeque facies fulgebit ut sol; cum ordinibus distinctis populum suum Dominus in regno Patris sui coeperit recensere, et meritis atque operibus singulorum promissa praemia restituere, pro terrenis coelestia, pro temporalibus sempiterna, pro modicis magna? Revera cumulus felicitatis erit, cum Dominus adducet sanctos suos in visione paternae gloriae, et faciet in coelestibus considere, ut sit omnia in omnibus.
 
 ### CAPUT XVI. Pretium ejus.
@@ -121,7 +120,7 @@ O anima mea, 31 revertamur ad civitatem coelestem, in qua scripti sumus et cives
 ### CAPUT XVIII. Amoris sufficientia. Amoris gradus.
 
 
-[0959] {#pl.40.0959}
+[959] {#pl.40.959}
 CAPUT XVIII. Amoris sufficientia. Amoris gradus.
 Anima insignis Dei imagine, illustris similitudine, 33 habet in sese ex Deo, quo admoneatur semper aut stare cum eo, aut redire, si mota suis affectibus, imo defectibus fuerit. Et non solum habet unde respirare queat in spem veniae et in spem misericordiae, sed etiam unde audeat aspirare ad nuptias Verbi, et cum Deo inire foedus societatis, atque cum rege Angelorum ducere jugum suave amoris. Haec omnia facit amor, si anima exhibeat se similem Deo per voluntatem, cui similis est per naturam: diligens sicut dilecta est. Solus enim est amor ex omnibus animae motibus, sensibus atque affectibus, in quo potest creatura, etsi non aequo, respondere auctori, vel de simili mutuam rependere vicem. Amor ubi venerit, caeteros in se omnes traducit et captivat affectus. Amor per se sufficit, per se placet, et propter se. Ipse meritum, ipse praemium, ipse causa, ipse fructus, ipse usus. Per amorem conjungimur Deo. Amor facit unum spiritum de duobus, amor facit idem velle et idem nolle. Amor facit prius mores componere; postmodum omnia quae adsunt tanquam non adsint considerare; tertio vero loco, munda cordis acie superna et interna conspicere. Per amorem primum in saeculo bene geruntur honesta, postmodum etiam 34 honesta saeculi despiciuntur, ad extremum etiam Dei intima conspiciuntur.
 
@@ -132,7 +131,7 @@ Deus Pater charitas est, Deus Filius charitas est, Spiritus sanctus amor Patris 
 ### CAPUT XX. Amoris indoles.
 
 
-[0960] {#pl.40.0960}
+[960] {#pl.40.960}
 CAPUT XX. Amoris indoles.
 Magna res est amor, 36 quo anima per semetipsam fiducialiter accedit ad Deum, Deo constanter inhaeret, Deum familiariter percontatur, consultatque de omni re. Anima quae amat Deum, nihil aliud potest cogitare, nihil loqui: caetera contemnit, omnia fastidit; quidquid meditatur, quidquid loquitur, amorem sapit, amorem redolet; ita amor Dei eam sibi vindicavit. Qui vult habere notitiam Dei, amet. Frustra accedit ad legendum, ad meditandum, ad praedicandum, ad orandum, qui non amat. Amor Dei amorem animae parit, et eam intendere sibi facit. Amat Deus ut ametur. Cum amat, nihil aliud vult quam amari: sciens amore esse beatos qui se amaverint. Anima amans cunctis suis renuntiat affectionibus, et tota soli incumbit amori, ut possit respondere amori in redhibendo amore. Et cum se tota effuderit in amorem, quantum est ad illud fontis perenne profluvium? Non pari ubertate concurrunt amor et amans, anima et Deus, Creator et creatura: tamen si ex toto se diligit, nihil deest ubi totum est. Non timeat anima quae amat; paveat quae non amat. Anima amans fertur votis, trahitur desideriis, dissimulat merita, majestati oculos claudit, aperit voluptati, ponens se in salutari, et fiducialiter agens in eo. Amore anima secedit et excedit a corporeis sensibus; ut sese non sentiat, quae Deum sentit. Hoc fit cum mens ineffabili Dei illecta dulcedine quodam modo sese sibi furatur, imo rapitur atque labitur a se ipsa, ut Deo fruatur ad jucunditatem. Nihil tam jucundum, nisi esset tam modicum. Amor dat familiaritatem Dei, familiaritas ausum, ausus gustum, gustus famem. Anima quam tangit amor Dei, nihil aliud potest cogitare, nihil desiderare: sed frequenter suspirat dicens, Sicut cervus desiderat ad fontes aquarum, ita desiderat anima mea ad te, Deus (Psal. XLI, 2) .
 
@@ -147,7 +146,7 @@ Cum me pulsat aliqua turpis cogitatio, recurro ad vulnera Christi. Cum me premit
 ### CAPUT XXIII. Et contra desperationem.
 
 
-[0961] {#pl.40.0961}
+[961] {#pl.40.961}
 CAPUT XXIII. Et contra desperationem.
 Tota spes mea est in morte Domini mei. Mors ejus meritum meum, refugium meum, salus, vita et resurrectio mea: 38 meritum meum, miseratio Domini. Non sum meriti inops, quamdiu ille miserationum oblitus non fuerit. Et si misericordiae Domini multae, multus ego sum in meritis. Quanto ille potentior est ad salvandum, tanto ego securior. Peccavi peccatum grande, et multorum sum mihi conscius delictorum; nec sic despero, quoniam ubi abundaverunt delicta, superabundavit et gratia. Qui de venia peccatorum suorum desperat, negat Deum esse misericordem. Magnam injuriam Deo facit, qui de ejus misericordia diffidit: quantum in se est, negat Deum habere charitatem, veritatem et potestatem, 39 in quibus tota spes mea consistit, scilicet in charitate adoptionis, in veritate promissionis, et in potestate redditionis 40 . Murmuret jam quantum voluerit insipiens cogitatio mea dicens, Quis enim es tu, et quanta est gloria illa, quibusve meritis illam obtinere speras? Et ego fiducialiter respondebo, Scio cui credidi, quia in charitate nimia adoptavit me in filium, quia verax est in promissione, potens in exhibitione, et licet ei facere quod vult: non possum terreri multitudine peccatorum, si mors Domini in mentem venerit, quoniam peccata mea illum vincere non possunt. 41 Clavi et lancea clamant mihi, quod vere reconciliatus sum Christo, si eum amavero. Longinus aperuit mihi latus Christi lancea (Joan. XIX, 34) , et ego intravi, et ibi requiesco securus. Qui timet, amet; quoniam charitas mittit foras timorem (I Joan. IV, 18) . Nullum tam potens est, tam efficax contra ardorem libidinis medicamentum, quam mors Redemptoris mei. Extendit brachia sua in cruce, et expandit manus suas paratus in amplexus peccatorum. Inter brachia Salvatoris mei et vivere volo, et mori cupio. Ibi securus decantabo: Exaltabo te, Domine; quoniam suscepisti me, nec delectasti inimicos meos super me (Psal. XXIX, 2) . Salvator noster caput inclinavit in morte, ut oscula daret suis dilectis. Toties Deum osculamur, quoties in ejus amore compungimur.
 
@@ -158,7 +157,7 @@ O anima mea, insignita Dei imagine, redempta Christi sanguine, desponsata fide, 
 ### CAPUT XXV. Animae solum sufficit summum bonum. Voluntatis bonae valor.
 
 
-[0962] {#pl.40.0962}
+[962] {#pl.40.962}
 CAPUT XXV. Animae solum sufficit summum bonum. Voluntatis bonae valor.
 Cor humanum in desiderio aeternitatis non fixum, nunquam stabile potest esse, sed omni volubilitate volubilius: de alio in aliud transit, quaerens requiem ubi non est. In his autem caducis et transitoriis, in quibus ejus affectus captivi tenentur, veram requiem invenire non valet: quoniam 44 tantae est dignitatis, ut nullum bonum praeter summum bonum ei sufficere possit: tantae est etiam libertatis, ut ad aliud invitum cogi non possit. Propterea unicuique propria voluntas est causa suae damnationis vel salvationis; et ideo nihil ditius bona voluntate Deo offertur. Bona voluntas Deum ad nos deducit, et nos in eum dirigit. Per bonam voluntatem Deum diligimus, Deum eligimus, ad Deum currimus, ad Deum pervenimus, ac Deum possidemus. O bona voluntas, per quam ad Dei similitudinem reformamur, et ei similes efficimur! Ita amabilis est Deo bona voluntas, ut ipse in corde habitare non velit, in quo bona voluntas non fuerit. Bona voluntas illius summae majestatis Trinitatem ad se inclinat. Sapientia namque ad cognitionem veritatis illam illuminat, charitas ad desiderium bonitatis inflammat, paternitas in ea custodit quod creavit, ne pereat. Quid est cognitio veritatis? Primo cognoscere te ipsum, et quod esse debeas, ut esse studeas; quod autem corrigendum est, ut corrigas: deinde cognoscere et amare Creatorem tuum; hoc enim est totum hominis bonum.
 
@@ -169,7 +168,7 @@ Vide ergo quam ineffabilis est divinae charitatis erga nos dilectio. De nihilo n
 ### CAPUT XXVII. Spiritus sancti effectus. Gaudium iniquitatis, vanitatis, et Spiritus sancti.
 
 
-[0963] {#pl.40.0963}
+[963] {#pl.40.963}
 CAPUT XXVII. Spiritus sancti effectus. Gaudium iniquitatis, vanitatis, et Spiritus sancti.
 47 Salvator namque noster natus est nobis, crucifixus et mortuus est pro nobis, ut morte sua mortem nostram destrueret. Et quia botrus carnis portatus fuerat ad torcular crucis, et expressione facta fluere coeperat mustum divinitatis, missus est Spiritus sanctus, quo vasa cordium praepararentur, et vinum novum in utres novos poneretur: primum ut corda mundarentur, ne infusum pollueretur; et postea ligarentur, ne effusum amitteretur; mundarentur a gaudio iniquitatis, ligarentur contra gaudium vanitatis. Non enim quod bonum est venire potuit, nisi prius recederet quod malum est. Gaudium iniquitatis polluit, et gaudium vanitatis effundit. Gaudium iniquitatis reddit vas sordidum, et gaudium vanitatis facit rimosum. Gaudium iniquitatis est, cum peccatum diligitur; et gaudium vanitatis est, cum transitoria amantur. Ejice ergo quod malum est, ut quod bonum est percipere possis. Effunde amaritudinem, ut dulcedine impleri possis. Spiritus sanctus gaudium est et amor. Ejice spiritum diaboli et spiritum mundi hujus, ut accipias Spiritum Dei. Spiritus diaboli operatur gaudium iniquitatis, et spiritus mundi gaudium vanitatis. Et haec gaudia mala sunt, quoniam aliud habet culpam, aliud occasionem culpae. Veniet autem Spiritus Dei, cum ejecti fuerint spiritus mali; et intrabit tabernaculum cordis, et operabitur gaudium bonum et amorem bonum, quo expellitur amor mundi, et amor peccati. Amor mundi allicit et decipit, amor peccati polluit et ad mortem conducit. Amor Dei mentem illuminat, conscientiam mundat, animam laetificat, et Deum demonstrat.
 
@@ -184,7 +183,7 @@ Revera 50 haec est cordis vera requies, cum totum in amorem Dei per desiderium f
 ### CAPUT XXX. Fugere quidquid animum a Deo avertit. Quid peccato perdidit homo, quid invenit.
 
 
-[0964] {#pl.40.0964}
+[964] {#pl.40.964}
 CAPUT XXX. Fugere quidquid animum a Deo avertit. Quid peccato perdidit homo, quid invenit.
 52 Fuge igitur, o homo, paululum occupationes tuas, et absconde te modicum a tumultuosis cogitationibus tuis. Abjice nunc onerosas curas, et postpone laboriosas distensiones tuas; vaca aliquantulum Deo, et aliquantulum requiesce in eo. Intra in cubiculum mentis tuae, exclude omnia praeter Deum, et quae valent ad quaerendum eum. Clauso ostio quaere eum, et da cor tuum totum Deo, et dic, Quaero vultum tuum; vultum tuum, Domine, requiro. Eia nunc ergo, Domine Deus meus, tu doce cor meum, ubi et quomodo te quaerat, ubi et quomodo te inveniat. Domine, si hic non es, ubi te quaeram absentem? Si autem ubique es, cur te non video praesentem? Sed certe habitas lucem inaccessibilem (I Tim. VI, 16) . Sed quomodo accedam ad lucem inaccessibilem? aut quis me deducet et inducet in illam, ut videam te in illa? Deinde quibus signis, qua facie te quaeram? Nunquam te vidi, Domine Deus meus, nunquam novi faciem tuam. Quid faciet, altissime Domine, quid faciet iste longinquus exsul tuus? quid faciet servus tuus anxius amore tui, et longe projectus a facie tua? Anhelat videre te, et nimis illi abest facies tua. Accedere ad te desiderat, et inaccessibilis est habitatio tua. Invenire te cupit, et nescit locum tuum. Quaerere te affectat, et ignorat vultum tuum. Domine, Deus meus es tu et Dominus meus, et nunquam vidi te. Tu me fecisti, et refecisti, et omnia bona mea mihi contulisti; et nondum vidi te, neque novi. Denique ad te videndum factus sum, et nondum feci propter quod factus sum. O misera sors hominis, cum hoc perdidit ad quod factus est! O dirus et durus casus ille! Heu quid perdidit, et quid invenit? Quid abscessit, et quid remansit? Perdidit beatitudinem ad quam factus est, et invenit miseriam ad quam factus non est. Abscessit sine quo nihil felix est, et remansit quod per se non nisi miserum est. Manducabat tunc homo panem Angelorum, quem nunc esurit; manducat nunc panem dolorum, quem tunc nesciebat.
 
@@ -195,7 +194,7 @@ Et, o tu Domine, usquequo? Usquequo, Domine, oblivisceris nos? Usquequo avertis 
 ### CAPUT XXXII. Deus quid sit. Qui totus bonus.
 
 
-[0965] {#pl.40.0965}
+[965] {#pl.40.965}
 CAPUT XXXII. Deus quid sit. Qui totus bonus.
 Et quidem credimus te esse aliquid quo nihil majus aut melius 55 cogitari possit. 56 Quid ergo es, Domine Deus, quo majus meliusque nihil valet cogitari? Sed hoc quid est, nisi quod summum omnium, solum existens per se ipsum, omnia alia fecit ex nihilo? Quidquid hoc non est, minus eo est quo nihil majus possit cogitari, sed hoc de te cogitari non potest. Quod ergo bonum deest summo bono, per quod est omne bonum? Tu es itaque justus, verax, beatus, et quidquid melius est esse quam non esse. Verum malis quomodo parcis, si es totus justus et summe justus? An quia bonitas tua est incomprehensibilis, et latet in luce inaccessibili, quam inhabitas? Vere in altissimo et secretissimo bonitatis tuae profundo latet fons, unde manat fluvius misericordiae tuae. Nam cum totus et summe justus sis, tamen idcirco malis etiam benignus es, quia totus et summe bonus es. Minus namque bonus esses, si nulli malo esses benignus. Melior est enim qui et bonis simul et malis bonus est, quam qui bonis tantum bonus est. Et melior est qui malis et parcendo et puniendo bonus est, quam qui puniendo tantum. Ideo ergo misericors es, quia totus et summe bonus es. O immensa bonitas, quae sic omnem intellectum excedis, veniat super me misericordia illa, quae de tanta opulentia procedit: influat in me, quae profluit de te. Parce per clementiam, ne ulciscaris per justitiam.
 
@@ -206,7 +205,7 @@ CAPUT XXXIII. Quantum et quale bonum.
 ### CAPUT XXXIV. Bona in eo omnia.
 
 
-[0966] {#pl.40.0966}
+[966] {#pl.40.966}
 CAPUT XXXIV. Bona in eo omnia.
 Cur ergo per multa vagaris, homuncio, quaerendo bona animae tuae et corporis tui? Ama unum bonum, in quo sunt omnia bona; et sufficiet. Desidera simplex bonum, quod est omne bonum; et satis est. Quid enim amas, caro mea? quid desideras, anima mea? Ibi est, ibi est quidquid amatis, quidquid desideratis. Si delectat pulchritudo; fulgebunt justi sicut sol (Matth. XIII; 43) . Si velocitas, aut fortitudo, aut libertas corporis, cui nihil obsistere possit; erunt similes Angelis Dei (Id. XXII, 30) : quia seminatur corpus animale, surget corpus spirituale (I Cor. XV, 44) , potestate utique, non natura. Si longa aut salubris vita, ibi erit sana aeternitas et aeterna sanitas: quia justi in perpetuum vivent (Sap. V, 16) ; et salus justorum a Domino (Psal. XXXVI, 39) . Si satietas; satiabuntur cum apparuerit gloria Domini (Psal. XVI, 15) . Si ebrietas; inebriabuntur ab ubertate domus Dei (Psal. XXXV, 9) . Si melodia; ibi Angeli concinunt sine fine Deo. Si quaelibet non immunda, sed munda voluptas; torrente voluptatis suae potabit eos Dominus (Ibidem) . Si sapientia; ipsa Dei Sapientia ostendet se ipsam illis. Si amicitia; diligent Deum plus quam se ipsos, et invicem tanquam se ipsos, et Deus illos plus quam illi se ipsos: quia illi illum, et se, et invicem per illum; et ille se et illos per se ipsum. Si concordia; omnibus illis una erit voluntas, quia nulla in illis erit, nisi Dei summa 58 voluntas. Si potestas; omnipotentes erunt suae voluntatis, ut Deus suae. Nam sicut Deus poterit quod volet per se ipsum, ita poterunt illi quod volent per illum: quia sicut illi non aliud volent quam quod ille volet, ita ille volet quidquid illi volent; et quod ille volet, non poterit non esse. Si honor et divitiae; Deus servos suos bonos et fideles supra multa constituet (Matth. XXV, 23) ; imo filii Dei et dii vocabuntur et erunt, et ubi erit Unicus ejus, ibi erunt et illi, haeredes quidem Dei, cohaeredes autem Christi (Rom. VIII, 17) . Si vera securitas; certe ita certi erunt nunquam ullatenus illud bonum sibi defuturum, sicut certi erunt se non sua sponte illud amissuros, nec dilectorem Deum illud dilectoribus suis invitis ablaturum, nec aliquid Deo potentius Deum et illos separaturum. Gaudium vero quale quantumve est, ubi tale ac tantum bonum est?
 
@@ -217,14 +216,14 @@ Cor humanum, cor indigens, cor expertum aerumnas et miserias, imo obrutum miseri
 ### CAPUT XXXVI. An plene hic excogitetur. Hic semper in notitia, amore et gaudio de Deo crescere.
 
 
-[0967] {#pl.40.0967}
+[967] {#pl.40.967}
 CAPUT XXXVI. An plene hic excogitetur. Hic semper in notitia, amore et gaudio de Deo crescere.
 Deus meus et Dominus meus, spes mea et gaudium cordis mei, dic animae meae, si hoc est gaudium de quo nobis per Filium tuum dicis, Petite, et accipietis; ut gaudium vestrum sit plenum (Joan. XVI, 24) . Inveni namque gaudium quoddam plenum, et plus quam plenum. Pleno quippe corde, plena mente, plena anima, pleno toto homine gaudio illo, adhuc supra modum supererit gaudium. Non ergo totum illud gaudium intrabit in gaudentes, sed toti gaudentes intrabunt in gaudium illud. Dic, Domine, dic servo tuo intus in corde meo, si hoc est gaudium in quod intrabunt servi tui, qui intrabunt in gaudium Domini sui. Sed certe gaudium illud quo gaudebunt electi tui, nec oculus vidit, nec auris audivit, nec in cor hominis ascendit (Isai. LXIV, 4; I Cor. II, 9) . Nondum ergo cogitavi aut dixi, Domine, quantum gaudebunt electi tui. Utique tantum gaudebunt, quantum amabunt; tantum amabunt, quantum cognoscent. Et quantum te, Domine, cognoscent, quantum te amabunt? Certe nec oculus vidit, nec auris audivit, nec in cor hominis ascendit in hac vita, quantum te cognoscent et amabunt in illa vita.
 
 
-[0968] {#pl.40.0968}
+[968] {#pl.40.968}
 Oro te, Deus meus, cognoscam te, amem te, ut gaudeam de te; et si non possum in hac vita ad plenum, vel proficiam de die in diem, usquedum veniat illud ad plenum. Proficiat in me hic notitia tui, ut ibi fiat plena; crescat in me hic amor tuus, ut ibi sit plenus; ut hic gaudium meum sit in spe magnum, et ibi in re plenum. Deus verax, peto ut accipiam quod promittis, ut gaudium meum sit plenum. Meditetur inde interim mens mea, loquatur inde lingua mea, amet illud cor meum, sermocinetur os meum, esuriat illud anima mea, sitiat illud caro mea, desideret illud tota substantia mea, donec intrem in gaudium Domini mei: qui est trinus et unus Deus benedictus in saecula. Amen.
 
 
-[40] {#pl.40.40}
+[40] {#pl.40.40.2}
 Ex fine lib. de Speculo; vide lib. Medit. cap. 22; ex Confess. Aug. lib. 1, cap. 2. Ex lib. de Speculo, capp. 4-8, 21, 22; ex Confess. Aug. lib. 1, cap. 4. Hic incipit excerptum ex Ms. Mett. Oratione inedita. Haec usque ad not. ( d ) non sunt dictae orationis. August. lib. 13 Confess. cap. 8. Ita et lib. Medit. cap. 37. Haec usque ad « regnabo et beatus ero, » absunt a dicta orat. Sunt fere ex Bernard. serm. 20 in Cant. n. 1. Vid. lib. Medit. cap. 37. Er. Lugd. Ven. Lov., O dives omnium bonarum dapum supernae satietatis, opulentissime largitor Deus! [M.] In Oratione Ms. Mettensis hic additur, maritans mentes sinumque: et mox est, inhaereant; omisso verbo, fac. August. lib. 1 Confess. cap. 5; vid. lib. Medit. cap. 35. Vid. lib. de Speculo, cap. 30; et Medit. capp. 23 et 25. Vid. lib. Medit. cap. 37. Allusio ad hom. 37 Gregorii in Evangelium. Vid. lib. Medit. cap. 21. Ms. Mettensis, regina superborum, quam honores tumidant. Haec verba, ubi diabolus insidiatur, mundus adulatur, caro delectatur, anima excaecatur, totus homo conturbatur, in dicta Orat. Ms. Mettensis non occurrunt. Ms. Mettensis addit, vitam. Leg. paulo ante, illam. Hic desinit apud Anselmum Medit. 14. Vid. lib. Medit. cap. 35. Ibid., cap. 37. Hactenus excerptum ex Orat. inedita. Jam ex lib. Medit. capp. 15, 14 et 13. Ita in Append. Bernard. lib. de Conscientia, cap. 20. Vid. August. lib. 10 Confess. n. 69. Vid. lib. Medit. capp. 22 et 37. Er. Lugd. Ven. Lov. sic legunt hunc locum: Idcirco delectant me valde bona tua puro mentis intuitu, et dulcissimo pii amoris affectu in loco peregrinationis meae juxta modulum meum; interim quamdiu his fragilibus subsisto membris miram tuam dilectionem et pulchritudinem indesinenter cupio desiderare et considerare. [M.] Ex serm. in App. tom. 5, 209, n. 3. Alias, indesinenter ergo daemones parent, etc. Er. Lugd. Ven. Lov., premant carnem vestimenta. [M.] Ita serm. mox citato, n. 4; post Cyprian. lib. de Opere et Eleemos. Ex eodem serm. Ex eodem serm. in App. nn. 2 et 3; necnon ex Gregorii hom. 37 in Evang. Alias, quem cernere est finis sine fine; vel, non erit finis. Bernardus in Cant. serm. 83, nn. 2, 1, 3, 4. Ms. Regius hic addit, pro aeternis. Id. serm. 64, 83, et 74, nn. 6 et 7. Bernardus in Cant. serm. 83, n. 3; 79, n. 1; 69, n. 7; 83, nn. 4, 6; 84, n. 6; 74, n. 4; 85, n. 13; 74, n. 3. Id. In Cant. serm. 61, nn. 3 et 4. Ex eod. serm. 5. Et haec lib. de Dilig. Deo, cap. 14, ex Bernardo. Alias, redemptionis. Bernard. in Cant. serm. 61, nn. 4 et 3; et serm. 62, n. 7. Juxta Bernard. in Cant. serm. 69, n. 7; item lib. de Conscientia, in Append. Bernardi, cap. 1; post Hug. Vict. lib. 1 Miscell., tit. 52; et Augustin. lib. 10 Confess., cap. 6. Hactenus idem est apud Hugonem, lib. 4 de Anima, deinceps omnino diversus. Hugo Vict. lib. 1 Miscellan., tit. 7; idem de Laude Charitatis. Legendum, ut in libro de Spiritu et Anima, cap. 54, adoptatis. Hugo Vict. lib. 1 Miscellan., tit. 87. Idem Hugo Miscellan. lib. 1, tit. 103. Hugo Vict. de Laude Charitatis; Miscellan. lib. 1, tit. 120. Alias, ut: et mox, cor suum. Lib. de Substantia Dilect. cap. 6; lib. de Spiritu et Anima, cap. 35; et lib. jam citato de Conscientia, cap. 3. Editi, recotere creatorem, adorare redemptorem, exspectare salvatorem, timere judicem. Deinceps mera Anselmi verba, Proslogii cap. 1. Alias, invita. Ex Anselmi Prosl. cap. 2. Apud Anselmum, hic et infra omittitur, melius. Ex capp. 5 et 9. Quae sequuntur, sunt ipsamet capita 24, 25 et 26, dicti Proslogii tota hic descripta. Apud Anselmum, sola.

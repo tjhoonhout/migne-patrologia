@@ -1,17 +1,17 @@
 ---
-id: pl.078.1359
-sigla: pl.78.index-of-things-and-words
+id: pl.078.1359.la
+work: pl.078.1359
 title: "Index of things and words"
-work: "Index of things and words"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 78"
+authority-type: father
+edition: "PL 78"
 columns: "78"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1359.xml)"
 status: current
-anchors: "sigla.reference — {#pl.78.colN}"
+anchors: "migne-column — {#pl.78.colN}"
 ---
 
 # Index of things and words
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.78.colN}"
 **Author**: Uncertain author  
 **Series**: PL 78  
 **Columns**: 78  
-
 [78] {#pl.78.78}
 Index rerum et verborum
 INDEX RERUM ET VERBORUM MEMORABILIUM, QUAE IN LIBRO SACRAMENTORUM, etc., ET IN NOTIS CONTINENTUR, Id est a col. hujus voluminis 25 usque ad 849. In hoc indice revocatur lector ad numeros in textu crassiori charactere expressos.
@@ -110,5 +109,5 @@ Y
 Z Walafridus Strabo. Vide Strabo. Xistus Pythagoricus. Vide Sixtus. Ὑπαπαντή,, seu Ὑπαντή, id est occursus, quo nomine appellatur Purificatio beatae Mariae Virginis, 306. Ὑπηρέται, id est ministri, qui dicuntur subdiaconi, 494. Ὑπέρθεσις, id est superpositio, est abstinentia a cibo die solido et integro, 475. Est etiam superpositio jejunii, superadditio, et dilatatio, ibid. Ὑπερτιθέναι, id est superponere, et jejunium jejunio superaddere, 475. Ὑπόπτωσις id est substratio, tertius poenitentium gradus, 461. Zenonis ((S.) natale, XVI Kal. Martii, 28, 310. Zosimo papae tribuitur praeconium Paschale in benedictione cerei solitum cantari, 344, 347. Zotici (S.) natale, quarto idus Februarii, 310.
 
 
-[78] {#pl.78.78}
+[78] {#pl.78.78.2}
 In this index, Arabic numbers refer to column numbers printed in the text in bold type.

@@ -1,25 +1,24 @@
 ---
-id: pl.043.694
-sigla: pl.43.admonition-on-the-treatise-on-rusticianus-the-subdeacon
+id: pl.043.694.la
+work: pl.043.694
 title: "Admonition on the treatise On Rusticianus the Subdeacon"
-work: "Admonition on the treatise On Rusticianus the Subdeacon"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 43"
-columns: "43–0753"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 43"
+columns: "43–753"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/694.xml)"
 status: current
-anchors: "sigla.reference — {#pl.43.colN}"
+anchors: "migne-column — {#pl.43.colN}"
 ---
 
 # Admonition on the treatise On Rusticianus the Subdeacon
 
 **Author**: Uncertain author  
 **Series**: PL 43  
-**Columns**: 43–0753  
-
+**Columns**: 43–753  
 [43] {#pl.43.43}
 Admonitio
 ADMONITIO IN SUBSEQUENTEM SERMONEM.
@@ -27,5 +26,5 @@ Hunc sermonem ex Cellensi codice eruit Hieronymus Vignierius, et in secundum tom
 Accedit illud, quod in eamdem rem hic num. 5 referat verba epistolae 107, Augustino scriptae a Theodoro et Maximo: quae sane verba ad aliam causam spectant, Rusticiani videlicet subdiaconi, qui pariter ab Augustino descivit, ut a Macrobio rebaptizaretur; in qua occasione huic dedit Augustinus epistolam 108, circiter annum 409. Et vero Rusticiani hujusce subdiaconi casus nonnisi post Honorii leges contra Donatistas contigisse intelligitur ex eadem epistola 108, id est, post annum 405. Nemo autem, uti existimamus, eo usque Valerii vitam extendere conetur, cum videat Augustinum ab exordio sui episcopatus nunquam Valerii meminisse, praeterquam in epistolis 31 et 33 quas haud dubie circiter annum 396 conscripsit: vix etiam verisimile est hunc diaconum, si ipse est qui jam a principio episcopatus Augustini vacillabat, nonnisi decennio post cecidisse. Porro quaedam a concionatore proferuntur tanquam ex Augustiniana ad Macrobium epistola, quae non in ipsa, sed in epistola 23 ad Maximinum expresse habentur.
 
 
-[0753] {#pl.43.0753}
+[753] {#pl.43.753}
 Silentio mittimus alia quae dubium sermonem hunc reddunt, veluti cum in eo concionator eumdem illum quem num. 4 dissolutum hominem ac profligatum praedicat, militem Domini et vas honoris dicit num. 3. Cum rem ipsa Baptismi iteratione magis lugendam judicat, quod ille Ecclesiae desertor etiam diaconus a Donatistis factus fuisset: cum eosdem haereticos rebaptizatores exemplo Baptismi Primiani urget: ac praeterea Maximum et Theodorum, qui ab Augustino in epistola 108 filii et honorabiles viri appellantur, absque ulla honoris testificatione nominat. Usurpat num. 1 verbum Omen, quod in libro 1 Retractationum, cap. 1, improbatur ab Augustino. Tandem hic num. 4 de Primiani facto perinde iste loquitur, ac si res omnibus perspecta esset, de qua tamen in eo sermone nullum adhuc verbum ad populum fecerat.

@@ -1,17 +1,17 @@
 ---
-id: pl.181.6920
-sigla: pl.181.notice-on-aimon-of-saint-pierre-sur-dives
+id: pl.181.6920.la
+work: pl.181.6920
 title: "Notice on Aimon of Saint-Pierre-sur-Dives"
-work: "Notice on Aimon of Saint-Pierre-sur-Dives"
 creator: "The Maurist Editors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 181"
+authority-type: father
+edition: "PL 181"
 columns: "181"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6920.xml)"
 status: current
-anchors: "sigla.reference — {#pl.181.colN}"
+anchors: "migne-column — {#pl.181.colN}"
 ---
 
 # Notice on Aimon of Saint-Pierre-sur-Dives
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.181.colN}"
 **Author**: The Maurist Editors  
 **Series**: PL 181  
 **Columns**: 181  
-
 [181] {#pl.181.181}
 Notitia
 NOTITIA( Histoire littéraire de la France, t. XII, p. 357)
@@ -39,5 +38,5 @@ II.
 Sous le gouvernement d' Aimon vivait un religieux, nommé Pierre, qui se mêlait de versification. Par le conseil de Milon Crispin, moine du Bec, dont il a été parlé ci-devant, il fit en vers héroïques l' éloge historique des sept premiers abbés de ce monastère. C' est la seule production de sa plume qui soit parvenue jusqu' à nous. Elle a été publiée par dom Martène, dans le VIe volume de sa grande Collection (p. 93). Le septième abbé que notre auteur célèbre est Roger de Bailleul, dont le gouvernement commença l' an 1149. Il parle de lui comme vivant encore; et, sans entrer dans aucun détail de ses actions, il se contente de louer ses bonnes qualités. Dom Ruinart estimait la versification de Pierre, qui, dans quelques manuscrits, est appelé Petrus Augiensis, par la raison que l' abbaye de Saint-Pierre-sur-Dive est dans le pays d' Auge, en Normandie.
 
 
-[181] {#pl.181.181}
+[181] {#pl.181.181.2}
 Mab., Annal. l. LXXVIII, n. 67: Neustria pia, p. 503. Mab., ibid. l. LXXX, n. 46. Mab., ibid. l. LXXVIII, n. 67. Mab., ibid., n. 66. Bibl. Fr., p. 253.

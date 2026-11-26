@@ -1,17 +1,17 @@
 ---
-id: pl.167.1342
-sigla: pl.167.index-of-things-and-words
+id: pl.167.1342.la
+work: pl.167.1342
 title: "Index of things and words"
-work: "Index of things and words"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 167"
+authority-type: father
+edition: "PL 167"
 columns: "167"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1342.xml)"
 status: current
-anchors: "sigla.reference — {#pl.167.colN}"
+anchors: "migne-column — {#pl.167.colN}"
 ---
 
 # Index of things and words
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.167.colN}"
 **Author**: Uncertain author  
 **Series**: PL 167  
 **Columns**: 167  
-
 [167] {#pl.167.167}
 Index rerum ac verborum
 INDEX RERUM AC VERBORUM QUAE IN HOC PRIMO OPERUM RUPERTI VOLUMINE CONTINENTUR. Revocatur lector ad numeros crassiores textui insertos.
@@ -102,5 +101,5 @@ V ad Raab, 362. Tyranni, et persecutores Christi qui de crudelitate resipiscunt 
 Z Victoria perfecta significatur per mensuram funiculli, 417. Videre, aliquando est diligenter considerare, 44 Videt aliquis Deum, cum Deus consilium suum ab illo non abscondit, 240. Videre Deum, qui et quomodo possit homo, 603. Vidua est Ecclesia, 712. Villicus est quilibet praelatus, et hujus parabola explicatur, 716. Vindictam aliquarum rerum sibi reservat Deus, 62. Vindictam de inimicis statim sumere imprudentia est, 641. Vinea est Ecclesia, 161. Vineae canticum Isaiae declaratur, 487. Vinum significat virtutem Spiritus sancti, 267. Vir, et mulier indissolubili vinculo junguntur, 38. Vir dicitur mente invictus, et virtute cinctus, 145. Vir est qui regere potest, 169. Virgae quas Jacob posuit ante oves, sunt exempla patrum et sententiae populis propositae, 127. Virga Moysi figura fuit humanitatis Christi, 175. Aaron devorans virgas magorum significat Christum tollentem omnes deos falsos, ibidem 180. Virga vigilans est timor futuri judicii, 521. Virgo abscondita significat sapientiam, 109. Virgo erit apud Christum, quae a tyranno invita opprimitur, non adhibito consensu, 331. Virginibus quae promittit Deus, 508. Virtus inter adversa crescit, 116, 189. Virtutes animae dicuntur lapides, 217. Visio Jacob, quid mystice significet, 121. Vitae brevitas data est homini in remedium, 53, 653. Vita hominis similis Y Graece litterae, quae ab uno ductu incipiens funditur in bivium, 71. Vitae activae et contemplativae, figura fuit Lia, et Rachel, 125. Vita justi virga dicitur, 125. Vitam activam et contemplativam pro tempore non deserens claudicat uno pede, 136. Vita nostra est peregrinatio, 156. Solitaria per turturem, coenobialis per columbam significatur, 247. Activa per agnum, contemplativa per capram significatur, 255. Vita nostra praesens nox est, 255. Vitae hujus diversi profectus, 318. Vita proximi non curiose est inspicienda, 335. Vitam activam et contemplativam qui non potest exercere in habitu saeculari, transeat ad religionem, 255. Vitam mentis carnis delectatione perforare, est Isboseth in inguine ferire, 414. Vita et conversatio Christi significatur per porticum ante templum, 424. Vita activa duos ordines, contemplativa unum tantum habet, 424. Vita ista inferior est ad vitam futuram, 574. Vita contemplativa beatior, 612. Vita contemplativa est consilium respectu activae, 679. Vita aeterna et regnum idem sunt, 726. Et hic incipitur, illic vero perficitur, 726. Vitium a virtutibus separare, est palcas a frumento separare, 374. Vitia a virtutibus purgare, est purgare triticum ab ostiaria, 414. Vitia sunt amputanda, 716. Vituli confracti pulverem bibere quid sit, 237. Vitulus immolatus pro peccatis nostris est Christus, 250. Vituli aurei Jeroboam est sermo compositus et nitidus haereticorum, 462. Vivere sine lege quid sit, 669. Vocatio praedestinatorum duplex, 72. Vocari hominem a Deo, melius ne sit an loqui Deum ad hominem, 635. Vocatio apostolorum distincta a vocatione Pauli, 666. Vocatus homo a Deo, respondeat, 635. Volatilia omnia cur non sub aquis vivant, 19. Volucres quas abigebat Abraham, significant Aegyptios, 85. Voluntaria sacrificia, etiamsi parva, grata sunt Deo, 225. Voluntas Dei significatur per favum mellis, 377. Voluntate Dei nec homo pergit, nec angelus, 6. Vota non adimplere grave peccatum est, 285. Votum religiosi, et uxoris sine licentia praelati, et mariti quomodo obliget, 317. Temerarium esse cavendum ostenditur, 376. Vulnus lateris Christi est ostium, per quod intramus in coelum, 574. Vulpes sunt maligni spiritus, 378. Vultum in diversa non mutare, est in tentatione for tem esse, 386. Zelotypiae lex quid in Christo significet, 289
 
 
-[167] {#pl.167.167}
+[167] {#pl.167.167.2}
 In this index, Arabic numbers refer to column numbers printed in the text in bold type.

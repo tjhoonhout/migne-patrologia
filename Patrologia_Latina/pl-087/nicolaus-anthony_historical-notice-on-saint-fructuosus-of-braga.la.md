@@ -1,17 +1,17 @@
 ---
-id: pl.087.500
-sigla: pl.87.historical-notice-on-saint-fructuosus-of-braga
+id: pl.087.500.la
+work: pl.087.500
 title: "Historical notice on Saint Fructuosus of Braga"
-work: "Historical notice on Saint Fructuosus of Braga"
 creator: "Nicolaus Anthony"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 87"
+authority-type: father
+edition: "PL 87"
 columns: "87–1094C"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/500.xml)"
 status: current
-anchors: "sigla.reference — {#pl.87.colN}"
+anchors: "migne-column — {#pl.87.colN}"
 ---
 
 # Historical notice on Saint Fructuosus of Braga
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.87.colN}"
 **Author**: Nicolaus Anthony  
 **Series**: PL 87  
 **Columns**: 87–1094C  
-
 [87] {#pl.87.87}
 Notitia historica
 NOTITIA HISTORICA.(Ex Antonio, Bibliotheca vetus Hispana.)
@@ -80,7 +79,7 @@ Sed Petrum illum Narbonensem episcopum a Fructuoso celebratum, Bracarensem antea
 Attamen inde, ne in praeceps sese dent, statim pedem revocare debent Pseudo-Juliani defensores. Fateri enim his necessarium erit Petrum ex episcopo Bracarensi Sisenandi tempore translatum fuisse ad Narbonensem Ecclesiam: quod praeterquam quod Bracarenses male habebit, sanctissimumque, qualis audit, episcopum parum deceat nulla spe majoris fructus aequalem pro aequali commutare sedem, impossibile factu est; cum concilii IV Toletani tempore Narbonensem Selva habuerit vetus antistes, Julia-Lusque Bracarensem, et adhuc Petrus in vivis fuerit. Vixit enim, eodem Pseudo-Juliano teste, usque ad 646. Quonam ergo abiit Petrus, cum sub annum 631 aut circiter, et Sisenandi initia, locum ferit in Bracarensi Ecclesia Juliano? Nam plena tunc temporis erat Narbonensis cui jam diu praefuerat, praefuitque etiam usque ad 638 annum quo sexto concilio Toletano interfuit Selva. His salebris cum se extricaverint, Achillem eorum nonnihil habebimus. Et jam satis multa. Sed tanti constare solet ea quae antiquitatis specimine sese venditant fide quam forte invenerunt exauctorare.
 
 
-[87] {#pl.87.87}
+[87] {#pl.87.87.2}
 Ita legitur in Fructuosi Vita a divo Valerio sancti Petri Montensis abbate conscripta apud cl. Florezium (Tom. XV, pag. 451, n. 2) , atque in privilegio Cindasuinthi regis, XV Kal. Novembris, aera 679, sive Christi anno 641, monasterio sanctorum Justi et Pastoris Complutensi (De Compludo) ab eodem Fructuoso erecto fundisque patrimonialibus ditato; cujus exemplum e Toletana cl. Joannis Baptistae Perezii Collectione descriptum exstat in Regia bibliotheca Matritensi, cum ejusdem confirmatione a Ramiro II Legionis rege, die 3 Septembris, aera 984, seu Christi anno 946, quod tamen privilegium nonnullis suspectum habetur. Ambrosius Morales, lib. XII, cap. 26, qui instrumentum fundationis a Cindasvintho rege confirmatae laudat anno 646 formatum. Rufinianense, seu Rufianense, quod hodie sancti Petri de Montibus, in Bergido, non procul oppido Ponferrada ad caput fluminis Ozae (vulgo Veza), mutuata scilicet vetere nomenclatura a vicino Castro Rupiana, cujus Valerius meminit, num. 6, apud cl. Florezium, t. XV, p. 142 et 453. Visumense, Valerio Visuniense, sancto Felici sacrum ad laevam fluvii Visonia dicti, in ipso Bergidi et Gallaeciae collimitio, ut idem Valerius, n. 6. Pheonense, sive Peonense, « ex alia parte Gallaeciae in ora maris, » eodem Valerio teste, n. 7. Graditanum suo nomine satis notum, cujus et Valerius, n. 15, meminit. Nonum, non procul ut conjicere est ab insula Gadium, « in abdita, » ut Valerius ait n. 16, « vastaque atque ab humana habitatione remota solitudine; » cui quod IX passuum millibus a mari distaret, Noni nomen inditum. Turonium denique inter « Bracarensem urbem » ut Valerius, n. 21, « et Dumiense coenobium in cacumine modici montis. » Videndus de horum monasteriorum situ cl. Florezius, t. XV, a pag. 143, et t. XVI, in charta chorographica dioecesis Asturicensis. Nimirum cui Benedicta praefuit, octoginta sacrarum Deo virginum: incertum quo loci, « sed in alia, » ut Valerius, n. 17, ait, « solitudine. » De communibus autem virorum et feminarum coenobiis quae duplicia olim vocabantur, paulo uberius nos infra hoc eodem cap., num. 267. Nullus jam de hoc superest ambigendi locus, cum in Codicibus Ovetensi, Carrazedensi, Arlanziensi et aliis, Fructuosi Vita primo omnium loco inter germana Valerii scripta recenseatur; itidem atque in vetere Toletano Codice unde desumptum fuit Regiae bibliothecae Matritensis apographum, quod nunc nobis ad manum est. Stylus praeterea non similis modo, sed unus atque idem ac reliquorum Valerii operum: quod cl. Florezius, t. XV, pag. 139, observavit, nosque periculo facto didicimus. Habemus quoque ea in magno opere de Actis sanctorum 16 April. Quod et Henschenii votum est, 16 April., ad Vitam Fructuosi. Exstat in Codice regularum Holstenii, tom. I, parte II, pag. 154. In ejusdem Codicis tom. I, part. I, pag. 223. Ibid., p. 225. Unus Escurialensis saeculi X Codex, lit. A, plut. III, n. 13, inscriptus: Vetus collectio regularum monasticarum et sacrarum Deo virginum, conficit peculiarem ac diversam omnino fuisse sancti Fructuosi regulam a sancti Benedicti. In eo enim hic habetur regularum monasticarum ordo: « I. Praefatio regule domni Benedicti abbatis; » et continuo: « Item Kapitule ejusdem regule domni Benedicti abbatis: » atque in fine: « Explicit regula Patris nostri domni Benedicti abbatis. II. Incipit regula domni Fructuosi. III. Incipit regula sancti Patris Isidori abbatis instituti. IV. Incipit Vita sancti Pachomii, sive regula ejusdem. V. Incipit regula domni Augustini episcopi sanctis virginibus Christi in monasterio consistentibus, etc. » Exstat praeterea in alio Escurialensi Codice saeculi X, lit. r, plut. III, n. 25, Sancti Fructuosi regula monachorum.
 
 

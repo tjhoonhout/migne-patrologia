@@ -1,17 +1,17 @@
 ---
-id: pl.184.1398
-sigla: pl.184.instruction
+id: pl.184.1398.la
+work: pl.184.1398
 title: "Instruction"
-work: "Instruction"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 184"
+authority-type: father
+edition: "PL 184"
 columns: "184"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1398.xml)"
 status: current
-anchors: "sigla.reference — {#pl.184.colN}"
+anchors: "migne-column — {#pl.184.colN}"
 ---
 
 # Instruction
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.184.colN}"
 **Author**: Uncertain author  
 **Series**: PL 184  
 **Columns**: 184  
-
 [184] {#pl.184.184}
 Instructio
 INSTRUCTIO Quomodo homo possit in bono proficere et placere Deo.

@@ -1,17 +1,17 @@
 ---
-id: pl.095.8915
-sigla: pl.95.preface
+id: pl.095.8915.la
+work: pl.095.8915
 title: "Preface"
-work: "Preface"
 creator: "Winsemius, Vitus Ortelius"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 95"
+authority-type: father
+edition: "PL 95"
 columns: "95"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/8915.xml)"
 status: current
-anchors: "sigla.reference — {#pl.95.colN}"
+anchors: "migne-column — {#pl.95.colN}"
 ---
 
 # Preface
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.95.colN}"
 **Author**: Winsemius, Vitus Ortelius  
 **Series**: PL 95  
 **Columns**: 95  
-
 [95] {#pl.95.95}
 Praefatio
 NOBILISSIMIS AMPLISSIMISQUE VIRIS, D. OTTONI A DURING, ECCLESIAE BREMENSIS DECANO, PRAEPOSITOQUE VALLIS-LILIORUM, D. VITO ORTELIO WINSEMIO, JC. SERENISSIMI REGIS DANIAE CONSILIARIO ATQUE HAMBURGENSIS ECCL. DECANO. D. D. F. L. B.

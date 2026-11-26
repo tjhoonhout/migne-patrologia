@@ -1,80 +1,79 @@
 ---
-id: pl.148.7087
-sigla: pl.148.preface-to-the-poem-on-the-life-of-matilda
+id: pl.148.7087.la
+work: pl.148.7087
 title: "Preface to the poem on the life of Matilda"
-work: "Preface to the poem on the life of Matilda"
 creator: "Ludovico Antonio Muratori"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 148"
-columns: "148–0948C"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 148"
+columns: "148–948C"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7087.xml)"
 status: current
-anchors: "sigla.reference — {#pl.148.colN}"
+anchors: "migne-column — {#pl.148.colN}"
 ---
 
 # Preface to the poem on the life of Matilda
 
 **Author**: Ludovico Antonio Muratori  
 **Series**: PL 148  
-**Columns**: 148–0948C  
-
+**Columns**: 148–948C  
 [148] {#pl.148.148}
 Praefatio in poema de vita Mathildis
 IN DONIZONIS POEMA DE VITA COMITISSAE MATHILDIS PRAEFATIO LUDOVICI ANTONII MURATORII.
 Anno Christo 1046, ex Bonifacio duce et marchione Tusciae, atque ex Beatrice Lotharingica, nata est inclyta princeps comitissa Mathildis; anno autem 1115 e vivis sublata; femina cum animi virtutibus, tum rebus gestis ac amplitudine ditionum celeberrima, atque Italiae ac aevi sui nobilissimum decus. Ejus vitam ex professo litteris consignarunt Benedictus Luchinus, Dominicus Mellinus, Felix Contelorius, et Julius de Puteo. At praecipue hanc historiae partem exornarunt viri duo, non minus eruditione quam judicio subacto clarissimi, nempe Franciscus Maria Florentinius, in Monumentis comitissae Mathildis italice scriptis, et Benedictus Bacchinius Sancti Petri Mutinensis abbas ordinis Cassinensis, in Historia Italica monasterii Padolironensis. Singulis tamen hisce scriptoribus facem praetulit, imo pleraque ex gestis comitissae Mathildis suppeditavit unus Donizo, qui et praesens vidit, et versibus expressit praeclara fortissimae illius mulieris acta. Certe nisi tempus, uti tot alios, hunc etiam nobis scriptorem eripuisset, mutilam minus ac non levibus tenebris obsitam haberemus Mathildis, ejusque progenitorum Historiam; progenitorum, inquam, nam et ab his suam ille narrationem exorditur, et de iis multa habet, quae alibi frustra conquirerentur. Rudi sane atque incomposito stylo, et poesi omni poetico colore destituta rem ille suam peregit, ut procul dubio barbarum scriptorem ac ferreum continuo clames. Verum quod illi inelegantia styli defuit, veritatis amor et quaedam sinceritatis imago satis supplevit. Accedit quod eorum quae refert Mathildis aetate peracta, et testis ipse fuit. Nam, ut mittam vulgo credi ipsum capellani munere apud eamdem comitissam functum (quod quibus tabulis affirmetur, non video, imo etiam falsum arbitror), certe is ipsa vivente haec scripsit, et rerum gnarus esse potuit, quippe proximus et charus Mathildi. Canusium vero, sive Canosam, nempe fortissimum ac celeberrimum illud Regiensis agri castrum, quod charum prae reliquis cum ipsa comitissa tum illius majores habuerunt, Donizo noster ubique memorat, ubique laudat, imo et loquens nobis exhibet; ibi enim Donizo jam per quinque lustra habitarat, cum haec contexenda sumpsit.
 
 
-[0942A] {#pl.148.0942a}
+[942A] {#pl.148.942a}
 Poema autem suum, vivente ipsa Mathilde, contexuerat Donizo, eique dicare statuerat; cum ecce mors piissimam principem e vivis aufert. Hinc additum a poeta postremum caput Operi suo de insigni obitu memorandae comitissae Mathildis, postquam librum ipsum concluserat capite praecedenti, cujus est titulus: Quod erga Dei cultum, etc. In hoc igitur penultimo capite (quod pauci fortasse huc usque animadverterunt) expressit Donizo per acrostichum, hoc est litteris initialibus versuum nomen ac officium suum, his etiam verbis lectorem de hoc ipso monens:
 
 
-[0942B] {#pl.148.0942b}
+[942B] {#pl.148.942b}
 Officium dictant nostrum metra nomen et ista.
 Ita se habet acrostichus ille:
 Presbyter hunc librum fincit, monachusque Donizo.
 Ubi fincit idem est ac finxit, cum nomen Christi per abbreviationem XPI scripsisset. Simul autem ex his intelligas quare Donizonem ego appellare malim, quam Domnizonem, ut reliqui faciunt. Alterum quoque acrostichum nobis reliquit hic scriptor in prologo, ex cujus initialibus litteris conficiuntur hi duo versus: Filia Mathildis Bonefacii, Beatricis Nunc ancilla Dei, filia digna Petri. Et postremo versu de hoc lusu monitos nos voluit scribens
 
 
-[0943A] {#pl.148.0943a}
+[943A] {#pl.148.943a}
 Ipsius hi versus dant nomen, dantque parentum.
 Sed ut redeam ad acrostichum priorem, per ipsum edocemur Donizonem non solum sacerdotem, fuisse sed et monachum. In Canusino monasterio procul dubio is vixit, quod ex ejus epistola dedicatoria satis elucet. Et quidem eo teste lib. I, cap. 17 novimus Fraxinorense monasterium in montibus Mutinensibus ab ipsa Mathilde ejusque matre Beatrice fuisse aedificatum, ac praeterea Canusinum, data nempe monachis ecclesia, quam antea unus praepositus cum XII clericis sive canonicis administrabat: Canusinae quoque sanctae Ecclesiae nomen mutaverunt, et honorem. In melius, dudum cui praepositus unus, Usus cum cleris non nisi tantum duodenis Deservire quidem. Nunc abbas servit ibidem Cum monachis Christo multis famulantibus illo. Itaque in illo ipso monasterio, sub sancti Benedicti regula, militasse Donizonem statuendum omnino est. Id quod clarissimus Mabillonius, in Annalibus Benedictinis, ad ann. 1115, minime advertit; imo ecclesiam Sancti Caesarii in agro Mutinensi sitam, et Mathildis tempore a canonicis regularibus administratam, confudit cum Canusino Benedictinorum monasterio in Regiensi sito, scribens, multa beneficia a Mathilde Bondeni aegrotante postremis vitae suae diebus ecclesiae Sancti Caesarii canonicorum regularium apud Canosam fuisse collata.
 
 
-[0943C] {#pl.148.0943c}
+[943C] {#pl.148.943c}
 Doniz nis liber primum editus fuit a Sebastiano Tegnagelio bibliothecario Caesareo, sive a Jacobo Gretserio, soc. Jesu, Ingolstadii, ann. Christi 1612, inter Vetera monumenta contra schismaticos ab ipso collecta. Ad eam editionem usus est Tengnagelius apographo ad se Roma misso. Tum clarissimus vir Godefridus Guilielmus Leibnitius in insigni Opere Scriptor. Brunsvic. illustrant., tom. I, pag. 629, alteram ejusdem poematis editionem, anno 1707, nobis dedit, praecedenti sane accuratiorem; nam et antiquissimus codex Romanus olim Sirleti cardinalis cum edito collatus subsidium eidem tulit, et Vaticanae bibliothecae custos Zaccagnius nova collatione ipsum juvit. Prodibit nunc iterum, opera quoque mea, illud idem Donizonis poema; atque, ut elimatius et comptius prodeat, ego etiam curam omnem attuli; nec inutili fortasse studio atque labore. Nam et doctissimus P. Bacchinius, magna litterarum jactura, anno 1721, nobis a morte ereptus, Donizonis apographum e Padolironensis bibliothecae antiquo codice ms. desumptum mihi commodavit; et, quod plus est, alterum pervetustum codicem ms. summa comitate mihi utendum dedit marchio Cajetanus de Canosa, vir nobilitate generis in civitate Regiensi inter primos conspicuus, utpote cujus majores Canosam ipsam ab imperatoribus, paucis post comitissae Mathildis mortem annis, in feudum receperunt, et per aliquot saecula retinuerunt, ut certa adhuc monumenta testantur. Utrumque codicem cum editis contuli; et nunc quid in Regiensi potissimum observatione dignum compererim, monendi sunt lectores.
 
 
-[0944A] {#pl.148.0944a}
+[944A] {#pl.148.944a}
 Ex characterum forma mihi visus est codex ille scriptus ante quadringentos annos. Occurrebant primo figurae Mathildis et Donizonis, eidem offerentis librum cum hoc versu: Mathildis lucens, precor, hoc cape chara volumen. Similem effigiem, minio pictam, et ex Donizonis Opere ms. expressam, in aes incidi fecit Dominicus Mellinus, et rursus Mabillonius in Annal. Benedictin., ad ann. 1115. Verum, si quid sapio, haec nihili facienda sunt, quippe unico amanuensium aut pictorum ingenio serius excogitata, et nihil exprimentia germanam Mathildis imaginem. Quam etiam opinionem mihi altius persuasit Donizonis ipsius effigies, quae laicum fortasse, certe nunquam monachum exhibet, qualis ipse fuit. In Regiensi codice, cap. 2, conspiciuntur figurae regis stantis, ac porrigentis unam capsulam presbytero, in qua scriptum est: Corpus sanctae Coronae; duo clerici tenent alteram capsulam, ubi scriptum legitur: Corpus sancti Victoris. Astat regi Atto militis habitu cum ense et caputio. Supra legitur: Corpore sanctorum rex Attoni dedit horum. Sequuntur aliae figurae cum hoc versu: Membra secat sancti Godefridus, dans ea patri. Ante cap. 8, occurrit effigies Bonifacii hoc sociata versiculo: Te redimat Sother Bonifaci marchio duxque, Ante cap. 10, Beatricis effigies habetur, supposito hoc versu: Det Deus in claris cameris te stare, Beatrix. Praeponuntur capiti 1, lib. II, effigies Mathildis, Hugonis abbatis Cluniacensis, et Henrici regis in genua procumbentis ante ipsam Mathildem, cum hac epigraphe: Rex rogat abbatem, Mathildim supplicat atque. Tandem ad calcem libri haec ab amanuensi adjecta leguntur: Lector, amore Dei saepe memento mei. Finito libro, referatur gratia Christo. Scriptori libri donetur gratia Christi, Nomine qui dicitur Zanelinus atque vocatur A notis cunctis, parentibus, ejus amicis, Quos diligit vere cupiens omnibusque parere Juxta posse suum diligit ardenter amicum. Quem sibi fidelem noscit ac esse patentem. Igitur ex hisce codicibus intellexi non paucos Donizonis versus desiderari in editis libris, ac potissimum lib. I, in fine cap. 7, et initio 8, ubi habetur Urbana altercatio inter Canosam, et Mantuam, de corpore ducis et marchionis Bonifacii. In hac igitur editione restituti sunt LXVIII versus, qui typis editi nondum fuerant. Ad haec nonnullas variantes lectiones inde excerpsi, quae lucem aliquam subobscuro scriptori afferent.
 
 
-[0945A] {#pl.148.0945a}
+[945A] {#pl.148.945a}
 Editioni autem suae Leibnitius subdidit ex Lucensi codice olim clarissimi viri Francisci Mariae Florentinii alteram Mathildis Vitam prosa contextam, quam et mihi retinere placuit in hac nostra, quippe quae non inutilis visa est ad facilius capiendam aliquo in loco Donizonis mentem. Neque enim aliud haec Vita est, quam ipsum Donizonis poema compendiose prosa oratione expressum. Non dissimilem Vitam, ab alio tamen scriptore, diversisque verbis, ejusdem Donizonis poemate similiter breviato, compositam, habet laudatus codex Regiensis. Hanc mihi descripsi, sed in publicum efferre animus non fuit, ne superflua merce chartam onerarem, atque lectores. Caeterum Vita haec ms. me docuit, altercationem inter Canosam et Mantuam, quam nunc pluribus versibus auctam, ut supra innui, typis dabo, non esse collocandam lib. I, cap. 7 aut 8, ut in editis, sed quidem ante cap. 17 ejusdem libri; quod et ipsa rerum series indicabat, cum ibi de Bonifacio duce jam mortuo agatur. Et fortasse excidit eo in loco aliquis Donizonis versus e mss., quippe in eadem Vita haec leguntur: « Qui (Bonifacius) dum ire vellet ultra mare, et parasset naves juxta praeceptum dicti domni abbatis, mortuus, et sepultus fuit in civitate Mantuae inter Sanctum Petrum, et Paulum, et ecclesia ibi aedificata fuit in honorem ejusdem, ut sacra mysteria pro eo fierent. Et maxima altercatio inter Mantuam et Canosam orta est. Nam Canosa dicebat quod debebat habere corpus dicti Bonifacii, cum haberet majores; Mantua vero se defendebat, quia major erat. » In Donizonis poemate nihil nunc de ecclesia illa, ubi sepultus fuit Mathildis pater dux Bonifacius. Altercationem ergo illam suo loco in praesenti editione restituam.
 
 
-[0945C] {#pl.148.0945c}
+[945C] {#pl.148.945c}
 In fine vero hujus Vitae habetur narratio mortis Bonifacii ejusdem, cujus initium est: « Ad veram autem Historiam dicitur de morte Bonifacii patris comitissae, quod dum ipse offendisset quemdam de Campitello, nomine Scarpetam de Canevariis, ipse Scarpeta accepit arcum et sagittas toxicatas, et dum ipse marchio Bonifacius ivisset venatum in quodam nemore ultra Olium in partibus Sancti Martini de Arzino, episcopatus Cremonae, a dicto Scarpeta post quamdam quercum, sive roborem, quae adhuc dicitur ibi tunc fuisse, cum ipse quasi per quemdam monticulum ascenderet, cum sagitta et arcu post dictam quercum percussit dominum marchionem, stans cum uno genu flexo in terra, et faciens plures passus; et ibidem adhuc apparent vestigia et pedicae in loco praedicto, ab eo quod dicitur quod nunquam ibi nascatur herba; et, si destruantur dictae pedicae sive vestigia, dicitur quod altera die adhuc apparent sicut prius apparebant. Nec in praedicto loco ex postea aliquod cultum fuit; sed adhuc ista quercus stat, et postea stetit. » Monumentum hoc causam Pignae et Sigonio dedit scribendi principem illum, dum venationi operam daret in partibus Sancti Martini de Arzino episcopatus Cremonae, a quodam Scarpeta de Canevariis proditorie occisum fuisse. Ejusmodi narrationem tanquam fabellam explodit clarissimus Bacchinius in Hist. monast. Padoliron., pag. 48. Ego vero, Hermanni Contracti et Arnulphi Mediolanensis testimonio fretus, non omnino negandam fidem ejusmodi narrationi reor; constat enim Bonifacium ex insidiis a proditoribus in silva interemptum. Alterum quoque monumentum, de fundatione ecclesiae et monasterii Sancti Andreae in civitate Mantuana, subditur in eadem Vita ms., quod uti minime contemnendum huc inferre statui, lectorumque judicio dimittere. Ita vero se habet: « De Beatrice ad veram historiam dicitur quod habuit Damicellum, nomine Adelbertum; qui Damicellus, sicut Domino placuit, factus est caecus, et amisit visum, et vitam condignam faciebat jejunando, et vigilando, et poenitentiam magnam faciendo. Et ubi est modo ecclesia S. Andreae in civitate Mantuae, erat hospitale novum et parvum, ad nomen B. Andreae apostoli factum. Cui Adelberto tempore dictae Beatricis apparuit de nocte in somnis S. Andreas, dicens: O Adelberte, vade ad comitissam, et dic ei quod ego dixi tibi ut faceret fodi in tali loco, qui erat prope ecclesiam, ubi erat corpus B. Longini martyris, qui lancea percusserat latus Domini, et inde exhauserat sanguinem et aquam, et ibi in duobus vasis recondita sunt praedicta, scilicet sanguis et aqua quae fluxerunt de corpore Jesu Christi; quod et fecit. Dicta vero ducatrix sive comitissa dixit: Adelberte, si hoc verum non erit, faciam te flagellis caedi; et flagellatus fuit dictus Adelbertus. Iterum secundo apparuit B. Andreas dicto Adelberto, dicens ei ut praedixerat. Qui Adelbertus dixit hoc comitissae, et non inventum est, et flagellatus est. Iterum tertio apparuit beatus Andreas, confortans eum quod adhuc suaderet comitissae quod fodi faceret, quod et fecit conditione praedicta. Tandem praesentibus pluribus episcopis inventus fuit sanguis et aqua quae fluxerant de corpore Christi, et corpus B. Longini, quod corpus reconditum fuit in arca pulchra in dicta ecclesia. Sanguis vero et aqua cum vasculis recondita fuerunt in confessione dictae ecclesiae, et adhuc sunt. Propter quod dicta ecclesia, quae prius fuerat hospitale parvum, facta est monasterium magnum et nobile, et ibidem abbas cum monachis cantantes divinas nocturnasque laudes stant; et dicta ecclesia facta fuit, sicut modo est, magna, et pulchra, et lata, et dotata fuit per dictam Beatricem, et per Mathildim ejus filiam, quasi de omnibus quae habet inter Padum et Lacum, et de tota curia Fornicatae. Ob quorum reverentiam infinitae nationes, tam Ultramontanorum quam Alamannorum, etiam Lombardorum et Tuscorum, et diversarum nationum solebant venire propter dictam devotionem ad civitatem Mantuae, tempore Ascensionis Domini, et ibi multa donaria faciebant; et in civitate Mantuae jejunabatur dicta hebdomada usque ad diem Jovis, licet per Romanam Ecclesiam nulla vigilia sive jejunium fiat inter utrumque Pascha.
 
 
-[0947A] {#pl.148.0947a}
+[947A] {#pl.148.947a}
 « Haec est recordatio marchionis Theodaldi; quando obiit, currebat 1017, indict. V.
 « Item Bonifacius marchio vixit post mortem Theodaldi patris ejus 45 annis; et quando obiit, currebat 1052, indict. V.
 « Item comitissa Mathildis vixit post mortem Bonifacii marchionis patris ejus 63 annis. Quando obiit, currebat 1115, indict. XIII. »
 Praeter haec in duobus codicibus ms. bibliothecae Estensis duae aliae Mathildis Vitae habentur, eaeque itidem ex Donizone breviato deductae. Prima inscribitur: Historia omnium nobilium et antecessorum, de quorum prosapia fuit comitissa Mathildis, etc. Capitis primi tale est exordium: Comes Sigefredus venit de comitatu Lucensium in episcopatu Regino cum tribus filiis, etc. In altero codice legitur: Incipit Historia sanctae memoriae ducatricis et comitissae Mathildis, et omnium suorum praedecessorum. Tum minio conscripta haec nota habetur: Nota quod istam legendam scripsit quidam monachus de Canosa metrice; unde consideravi versus, et seriem ejus Historiae accepi breviter, resecatis multis superfluis. In prologo suo sic procedit. Primo dicit, quod acta, et gesta Indianorum, etc. Ibi vero in fine leguntur duae orationes, quas composuit venerabilis antistes sanctus Anselmus ad consolationem dominae comitissae Mathildis. Neque praetereundum videtur, jam ante duo saecula Historiam de rebus gestis comitissae Mathildis ejusque majorum Latino stylo, eoque eleganti, contextam fuisse a Baptista Panetio Ferrariensi carmelita, qui circiter annum Christi 1490 floruit, et Ferrariensem quoque Historiam posteris pollicebatur. E ms. codice, quem Patres soc. Jesu collegii Mutinensis servant, Vitam hanc descripseram ego, atque edere meditabar. Abstinui tamen, timore ductus, ne post Mathildis Historiam a recentioribus accuratiori sane studio elucubratam, haec aut superflua aut manca videretur. Caeterum Panetius, qui in fronte libri elimatissimus historicus, et scriptor luculentus appellatur, sub oculis habuit et ipse Donizonis poema, illudque integrum in suum librum derivavit, sed tacito nomine scriptoris, per quem tantum profecerat. Quod silentium nemo, ut arbitror, laudabit aut feret, uti neque illorum qui, vetusti alicujus scriptoris scriniis expilatis, sperarunt, eo deperdito, imo et per summam improbitatem e medio sublato, sua in posterum unice legenda et conquirenda.
 
 
-[0948A] {#pl.148.0948a}
+[948A] {#pl.148.948a}
 Et haec quidem habui quae de Donizone ejusque poemate commentarer. An alia ille nobis ex ingenio suo reliquerit, percontabitur lector. Ego unum indicabo. In laudato codice ms. Regiensi habetur etiam Enarratio Genesis hexametris et pentametris versibus ab ipso Donizone composita, cujus rei testis est versus iste in fronte positus: Haec Genesis fictio (lego finxit) gratanter metra Donizo.
 Ita vero exorditur: Principium rerum struxit Sapientia coelum. Primitus omne solum condidit atque polum. Senos perque dies haec ornat maxime, dicens: Astra micent plura, luna sit astra fugans, etc.
 
 
-[0948B] {#pl.148.0948b}
+[948B] {#pl.148.948b}
 Completur totum Opus versibus 368, quos describere animus non fuit, nihil enim exhibebant, quod oculos lectorum allicere unquam possit. In calce Enarrationis leguntur hi versus: Haec pinxit certus Lucensis pictor Ubertus. Ecce Dei magnus miseros qui protegit agnos; Sacra Dei dextra benedic nos intus et extra. Pando Petrus portas, etc. Scriptori libri tribuantur gratiae Christi.
 In margine autem codicis, ubi narratur mors Beatricis ducissae haec adnotantur de ejus sepulcro: Versus tumuli apud Pisas. Quamvis peccatrix sum domna vocata Beatrix. In tumulo missa, quanquam fuerim comitissa. Quilibet ergo pater noster det pro mea anima ter.
 
 
-[0948C] {#pl.148.0948c}
+[948C] {#pl.148.948c}
 Tu vide Florentinium, lib. II, pag. 161 Vitae Mathildis.
 Ex subjectis Leibnitii notulis, quas retinui, facem interdum accipiet lector inter tenebras a poeta offusas. In eum finem meas et ego addidi breves notas. Qui vero plura optet, memoratas Mathildis Vitas, atque ecclesiasticam Historiam consulat, ubi multa fusius enarrata inveniet, quae hic minime repetenda censui.

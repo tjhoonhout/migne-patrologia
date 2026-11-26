@@ -1,17 +1,17 @@
 ---
-id: pl.126.4741
-sigla: pl.126.historical-notice-on-aimoin-of-saint-germain
+id: pl.126.4741.la
+work: pl.126.4741
 title: "Historical notice on Aimoin of Saint-Germain"
-work: "Historical notice on Aimoin of Saint-Germain"
 creator: "Johann Albert Fabricius"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 126"
+authority-type: father
+edition: "PL 126"
 columns: "126"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4741.xml)"
 status: current
-anchors: "sigla.reference — {#pl.126.colN}"
+anchors: "migne-column — {#pl.126.colN}"
 ---
 
 # Historical notice on Aimoin of Saint-Germain
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.126.colN}"
 **Author**: Johann Albert Fabricius  
 **Series**: PL 126  
 **Columns**: 126  
-
 [126] {#pl.126.126}
 Notitia historica
 NOTITIA HISTORICA IN AIMOINUM(Fabric., Biblioth. med. et inf. Lat.)

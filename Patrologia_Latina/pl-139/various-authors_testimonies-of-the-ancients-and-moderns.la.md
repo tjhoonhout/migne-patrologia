@@ -1,25 +1,24 @@
 ---
-id: pl.139.2689
-sigla: pl.139.testimonies-of-the-ancients-and-moderns
+id: pl.139.2689.la
+work: pl.139.2689
 title: "Testimonies of the ancients and moderns"
-work: "Testimonies of the ancients and moderns"
 creator: "Various authors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 139"
-columns: "139–0420A"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 139"
+columns: "139–420A"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2689.xml)"
 status: current
-anchors: "sigla.reference — {#pl.139.colN}"
+anchors: "migne-column — {#pl.139.colN}"
 ---
 
 # Testimonies of the ancients and moderns
 
 **Author**: Various authors  
 **Series**: PL 139  
-**Columns**: 139–0420A  
-
+**Columns**: 139–420A  
 [139] {#pl.139.139}
 Testimonia veterum et recentiorum
 VETERUM ET RECENTIORUM DE S. ABBONE TESTIMONIA.
@@ -28,7 +27,7 @@ VETERUM ET RECENTIORUM DE S. ABBONE TESTIMONIA.
 Fulberti, episcopi Carnotensis, epistola 21.
 
 
-[0419A] {#pl.139.0419a}
+[419A] {#pl.139.419a}
 Pleno virtutis, et gratia circumfuso, charissimo Patri Abboni, Fulbertus suus. Quanam te resalutatione digner, o sacer abba, o magne philosophe?
 
 ### Sigeberti monachi Gemblacensis, in libro De illustribus Ecclesiae scriptoribus, capite 140.
@@ -46,14 +45,14 @@ Porro in monasterio Rameseiae Abbo Floriacensem monachum degere voluit morum san
 ### Trithemii abbatis, libro De scriptoribus ecclesiasticis.
 
 
-[0419B] {#pl.139.0419b}
+[419B] {#pl.139.419b}
 Trithemii abbatis, libro De scriptoribus ecclesiasticis.
 Abbo, Floriacensis monasterii abbas, ordinis Sancti Benedicti, vir in divinis Scripturis jugi lectione et studio exercitatus, et in saecularibus disciplinis egregie doctus, vita quoque et conversatione insignis, et usque ad martyrii coronam dignus comprobatus. Dum in Vasconia verbum Dei praedicaret, fidei christianae testis sanguinis effusione factus est. Scripsit super calculo Victorii librum unum, additiones in eumdem, librum unum, et quaedam alia. Claruit temporibus Ottonis primi, anno Domini 970.
 
 ### Jacobi Philippi Bergomatis, Chronicorum libro XII, ad annum 982.
 
 
-[0420A] {#pl.139.0420a}
+[420A] {#pl.139.420a}
 Jacobi Philippi Bergomatis, Chronicorum libro XII, ad annum 982.
 Abbo etiam Floriacensis abbas: vir in divinis Scripturis admodum exercitatus, atque in saecularibus disciplinis egregie doctus, ita quoque et mira conversatione insignis, etc., ut Trithemius.
 

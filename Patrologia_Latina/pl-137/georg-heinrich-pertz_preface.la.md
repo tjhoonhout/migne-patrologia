@@ -1,17 +1,17 @@
 ---
-id: pl.137.7441
-sigla: pl.137.preface
+id: pl.137.7441.la
+work: pl.137.7441
 title: "Preface"
-work: "Preface"
 creator: "Georg Heinrich Pertz"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 137"
+authority-type: father
+edition: "PL 137"
 columns: "137"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7441.xml)"
 status: current
-anchors: "sigla.reference — {#pl.137.colN}"
+anchors: "migne-column — {#pl.137.colN}"
 ---
 
 # Preface
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.137.colN}"
 **Author**: Georg Heinrich Pertz  
 **Series**: PL 137  
 **Columns**: 137  
-
 [137] {#pl.137.137}
 Praefatio
 PRAEFATIO AD CARMINA.
@@ -63,5 +62,5 @@ Celtis editio a Justo Reubero paucis in locis secundum regulas grammaticae notis
 Quae cum ita se habeant, textum ad fidem codicis unici restitui, et nonnisi locos aperte corruptos ex Celtis conjectura aut nostra emendandos suscepi 37 . Divisione igitur capitum qualem codex exhibebat adoptata, pro rubricis a Celte textui intrusis et erroris plenis annorum numeros ascripsi, et ita meliorem jam operis editionem propono.
 
 
-[137] {#pl.137.137}
+[137] {#pl.137.137.2}
 Ita in praefat. Historiae Mariae, in fine Historiae resurrectionis Domini, in praefatione Gangolfi et in praefatione Pelagii constanter nomen scribitur; semel tantum in praefatione comoediarum HROTSVIT legimus. « Nec matura adhuc aetate vigens nec scientia fui proficiens » ipsa de se ad Gerbergam abbatissam praefata circa an. 960-965 scribit; et in carmine de constructione Gandersh. v. 526 se longe post obitum Ottonis ducis, anno 912 defuncti, natam tradit. Igitur neptis Hrotsuithae abbatissae anno 927 defunctae vix habenda erit. Praefat. Hist. B. Virginis. Obiit ann. 1001, Id. Novembr. Praefatio libri de historia B. M. V. et carmen ad Gerbergam v. 6-12. Vide Praefat. ad Gerbergam in carmine de Proterio. Praefat. in Comoedias. Ibid. « Ut acceptum in datorem retorqueam ingenium. » Epistola ad quosdam sapientes. Praefat. in comoedias. Praefat. ad Ottonem II, v. 6, 7. Cum liber ante obitum Brunonis archiepiscopi, qui v Id. Oct. an. 965 defecit, incoeptus fuisse videatur (v. 64) et postquam nuntius de Ottonis II coronatione Romana an. 967, Dec. 25, in Saxoniam pervenerat, sed Willehelmo archiepiscopo et Mahthilda regina superstitibus, qui die VI Non. Mart. et II Idus Mart. an. 968 obierunt, absolutus sit (v. 1505, praefat. ad Gerbergam in fine, et v. 23, 24) , carmen aestate an. 965 ab Ottone rege tunc in Saxonia diutius morante expetitum fuisse conjicio. Praefat. ad Ottonem I, v. 14-23. Exempli gratia tempus quo Heinricus dux Juditham duxit, et narratio liberationis Adalheidae quasi authentica. Exempli gratia in describendis seditionibus Heinrici ducis, quem Gerbergae patrem fuisse memineris. Vide n. 11; ideo eodem tempore quo Widukindus priorem operis sui partem absolvit. Certe priore carmine jam absoluto; nam fundationem Gandersheimensem non ante annum 968 incoeptam esse, mentio v. 79 de Ottonis II coronatione Romana injecta probat, et v. 81, 82, librum de laude Ottonum memorat. Trithemius carmen hoc non vidit, reliqua Hrotsuithae opera, ut in codice S. Emmeramni jam Monacensi hodieque exstant, in Chron. Hirsangiensi enumerat; at quae in fine profert Diversorum quoque carminum et epigrammatum lib. I, Epistolas etiam quasdam non inelegantes, non de deperditis jam opusculis, sed de carminibus, epigrammatibus et epistolis per codicem dispersis intelligenda esse, eo probatur, quod codex unicus in fine membranam vacuam praebet, et Celtes codicem qualis hodie invenitur jam anno 1501 edidit, dum Trithemius Chronicon Hirsaugiense, anno quidem 1495 incoeptum, nonnisi anno 1511 absolvit, ideoque ditiorem codicem non vidisse existimandus est. In libro De SS. eccl., c. 391, illa praetermisit. V. 104 sqq. V. 118 sqq. V. 444 sqq. V. 522. V. 526. In praefat. libri I. Exempli gratia Gandersh. 270, Otto 230. Hiatum etiam admittit. Exempli gratia deponens vi passiva Gandersh., v. 239, Otto v. 459, veneratur; Prol. ad. Ott. II, v 38, tueantur; passivum vi deponentis usurpat, in Otton. v. 593, recitati sunt, v. 141, moderat, comoedos secuta, scribit. Gratiola, perpaucula verbula, locellus, et alia ejusmodi occurrunt. Bodo ap. Meibom. SS. II, 494. Leibnit. SS. III, 149 sqq. Fluxit inde chronicon rhythmicum ducum Brunsvicensium apud Leibnit. III, 1. sqq. Se eo usum esse, dicit in Syntagmate Gandersh. apud Meibom. SS. II, 479, 494. Leuckfeld Antiqq. Gandersh. p. 276. Harenbergio, incerto auctore, teste p. 1074.--Leibnitius in Actis Erudit. an. 1708, p. 488, librum « non recentissimum » notat. Leuckfeld l. c. p. 276. Jam an. 1708 in Actis Eruditorum, p. 487, carmen secundo Leibnitii tomo illatum esse, nuntiatum erat, qui tamen an. 1710 demum integer evulgatus est; quem ideo Leuckfeld an. 1709 praevenit. Haec « manuscripta duo » fuerint, quorum possessores nomina sua profiteri nolle asseverat, p. 1074. Cf. Archiv. VII, 409-411. In praefat. ad Oddonem I, v. 27; in praefat. ad Oddonem II, v. 12, et versibus 321, 434, 752. Diphthongi ae et oe, in codice perraro simplici e expressae, constanter restitutae sunt.

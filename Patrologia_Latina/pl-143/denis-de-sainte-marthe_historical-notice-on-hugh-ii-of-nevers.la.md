@@ -1,17 +1,17 @@
 ---
-id: pl.143.8198
-sigla: pl.143.historical-notice-on-hugh-ii-of-nevers
+id: pl.143.8198.la
+work: pl.143.8198
 title: "Historical notice on Hugh II of Nevers"
-work: "Historical notice on Hugh II of Nevers"
 creator: "Denis de Sainte-Marthe"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 143"
+authority-type: father
+edition: "PL 143"
 columns: "143"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/8198.xml)"
 status: current
-anchors: "sigla.reference — {#pl.143.colN}"
+anchors: "migne-column — {#pl.143.colN}"
 ---
 
 # Historical notice on Hugh II of Nevers
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.143.colN}"
 **Author**: Denis de Sainte-Marthe  
 **Series**: PL 143  
 **Columns**: 143  
-
 [143] {#pl.143.143}
 Notitia historica
 NOTITIA HISTORICA.(Ex Gallia Christiana, nov. edit., t. XII, p. 633.)

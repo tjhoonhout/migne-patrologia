@@ -1,17 +1,17 @@
 ---
-id: pl.124.5547
-sigla: pl.124.preface-to-his-homilies
+id: pl.124.5547.la
+work: pl.124.5547
 title: "Preface to his homilies"
-work: "Preface to his homilies"
 creator: "Heric of Auxerre"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 124"
+authority-type: father
+edition: "PL 124"
 columns: "124–1130C"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5547.xml)"
 status: current
-anchors: "sigla.reference — {#pl.124.colN}"
+anchors: "migne-column — {#pl.124.colN}"
 ---
 
 # Preface to his homilies
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.124.colN}"
 **Author**: Heric of Auxerre  
 **Series**: PL 124  
 **Columns**: 124–1130C  
-
 [124] {#pl.124.124}
 Praefatio in homilias suas
 HERICI MONACHI PRAEFATIO In suas sexaginta quatuor homilias de Tempore et Sanctis. (Pez., Thesaurus Anecdotorum novissimus.)

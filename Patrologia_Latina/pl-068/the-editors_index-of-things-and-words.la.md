@@ -1,17 +1,17 @@
 ---
-id: pl.068.4188
-sigla: pl.68.index-of-things-and-words
+id: pl.068.4188.la
+work: pl.068.4188
 title: "Index of things and words"
-work: "Index of things and words"
 creator: "The Editors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 68"
+authority-type: father
+edition: "PL 68"
 columns: "68"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4188.xml)"
 status: current
-anchors: "sigla.reference — {#pl.68.colN}"
+anchors: "migne-column — {#pl.68.colN}"
 ---
 
 # Index of things and words
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.68.colN}"
 **Author**: The Editors  
 **Series**: PL 68  
 **Columns**: 68  
-
 [68] {#pl.68.68}
 Index rerum et verborum
 INDEX RERUM ET VERBORUM QUAE IN NOTIS EXPONUNTUR.
@@ -82,5 +81,5 @@ U
 V Tropologica Scripturae sacrae interpretatio, 235. Tum et cum, confunduntur, 234. Tumere, de gravida, 52; de superbis, 67. Tumor, pro superbia, 66; et timor, confunduntur, 261. Tunc et nunc, permutantur, 67; et cum, 184; et tune, 224. Tune et tunc, confunduntur, 224. Turba, de multitudine animalium, 53; et turbo, confunduntur, 216. Turbo et turba, confunduntur, 216. Tutus et totus, permutantur, 191, 219, 245. Typicus, 90. Typica Scripturae sacrae interpretatio, 235. Uber terrae, 79. Ubi et ibi, permutantur, 68, 206. Et abi, 83. Ulla et illa, permutantur, 242. Ulterius et alterius, confunduntur, 212. Ultra, pro ultra id spatium, 96. Un et im, permutantur, 179. Unanimis et unanimus, 68. Unda, de multitudine, 18. Undi onus, de strepitu armorum. Metaphora a mari petita, 18; et undosus, confunduntur, 18. Undosus, de multitudine, 18; et undisonus, permutantur, 18. Unus pro solo, 65; et imus, confunduntur, 179, 184. Una et illa, 243. Ὑπέρβιος, magnificus, venerabilis, 244. Ὑπερῶον ab ὑπὲρ, non ab ὦον, 60. Urbs a regione in qua est sita nonnunquam distinguitur, 167. Et orbis, permutantur, 189, 200. Usque ad, usque sub, 40. Ut et aut, permutantur, 165. Et at, 184. Utens et edens, confunduntur, 259. Uterque, plurali numero, 125. V et B, confunduntur, 135. Et I, 242. Vacare et locare, confunduntur, 220. Et vocare, 237. Vacuare, pro vacuefacere, 73. Vacuus cum genitivo, 240. Pro otioso aut inani, 240. Vada salsa, 160. Valde superlativo additur, 151. Vanus et varius, confunduntur, 220. Variare, pro alternare, 158. Varius et vanus, confunduntur, 220. Vecti maria, 131; et victi, permutantur, 253. Vector de lecto aegrorum, 141; de navis gubernatore, 250; et victor, confunduntur, 250. Vel, pro et, 9. Velificare, pro crescere, 185. Velle mori, voluntatem propensam indicat, 73. Venatores dicti apostoli, 180. Venatio fiebat per lineam pennis rubentibus distinctam, 161. Venis et vetus, confunduntur, 259. Venter et neuter, permutantur, 205 Ventosus pro inconstanti superbo, 241. Venus Paphia, Cypria, non Cypris, 168. Venustas et vetustas, confunduntur, 250. Verbum in plurali, praecedentibus duobus substantivis, 107. Cum participio per Graecismum, 177. Vernare, pro florere, 201. Vernula, 89. Verrere et vertere, confunduntur, 54. Versus in soluto sermone scriptoribus exciderunt, 202. Vertere et verrere, confunduntur, 54. Verus et vetus, permutantur, 69. Vescor et nascor, confunduntur, 190. Vester et noster, permutantur, 174, 233. Vestes rumpebant in laesa Dei majestate et luctu, 181. Vetus et verus, confunduntur, 69. Et venis, 259. Vetustas et venustas, confunduntur, 250. Vexilla habebant priores litteras inscriptas ex ducis nomine vel populi, 90. Viare, 196. Vices naturae, 172. Victima sertis ornata, 180. Animalis, 182. Victor et vector, confunduntur, 250. Victus et fictus, permutantur, 251. Et vectus, 253. Vides et fides, permutantur, 105. Viduare, pro privare, 92. Vinci dicuntur qui ingenti tempestate pressi, sui non sunt compotes, 253. Vincire, somnus dicitur, 169. Vinctus et junctus, permutantur, 124, 203, 205. Vinculi genus quo pedes ligno comprimebantur, 197. Vindemiator, quatuor syllabarum, 28. Vinxere, fecere, et fixere, permutantur, 169. Vipera, de homine ingrato, 59. Vis et ius permutantur, 90, 98 Visio, 154. Visus et missus, confunduntur, 274. Vita, pro vivendi ratione, 6. Vivere, de simulacris, 224; et munere, confunduntur, 224. Vocare oves, de pastoribus, 21; et vacare, permutantur, 237. Volumina et quadrati codices distincti, 237. Eorum tergo inscribebant, si opus esset longius, 267. Vos et nos, permutantur, 115. Vox, pro responsis deorum, 182. Uni duplex inest significatio, 29. Voces Graecae servatae Latinis scriptoribus, 38. Vulnera, pro vitiis, peccatis, 76. Eadem abluebant, 199.
 
 
-[68] {#pl.68.68}
+[68] {#pl.68.68.2}
 In this index, Arabic numbers refer to column numbers printed in the text in bold type.

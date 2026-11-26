@@ -1,17 +1,17 @@
 ---
-id: pl.172.5846
-sigla: pl.172.summary-of-the-whole-of-universal-history
+id: pl.172.5846.la
+work: pl.172.5846
 title: "Summary of the Whole of Universal History"
-work: "Summary of the Whole of Universal History"
 creator: "Honorius of Autun"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 172"
+authority-type: father
+edition: "PL 172"
 columns: "172"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5846.xml)"
 status: current
-anchors: "sigla.reference — {#pl.172.colN}"
+anchors: "migne-column — {#pl.172.colN}"
 ---
 
 # Summary of the Whole of Universal History
@@ -19,85 +19,84 @@ anchors: "sigla.reference — {#pl.172.colN}"
 **Author**: Honorius of Autun  
 **Series**: PL 172  
 **Columns**: 172  
-
 [172] {#pl.172.172}
 Summa totius de omnimoda historia
 SUMMA TOTIUS DE OMNIMODA HISTORIA AB ANNO 726.(PERTZ, Monum. Germ. hist. Script. t. X, p. 128.)
 In vinea Domini stans conspexi plurimos pio opere velut examen apum fervere, quam plures vero adhuc pigro otio torpere. Illis quidem congratulabar aeternam Hierusalem vivis actibus aedificando, se ipsos vivos lapides per virtutes adaptare; istis vero conpatiebar denario per desidiam privando, ab hujus praeclari aedificii se moeniis abalienare. Sed cum cognovissem instrumenta eis deesse, sollicitus fui eorum indigentiae prodesse. Ne itaque propositum amittant denarium, singulis contuli quod libet ad opus necessarium. Sunt namque plurimi qui velut justas suae ignorantiae causas obtendunt, dum sibi congeriem librorum abesse ostendunt. His pie consulens de tota scriptura hoc collegi compendium, in quo ad patriam vitae properantibus sufficiens judicavi stipendium. Et ideo hoc Summam totius placuit vocitari, cum in eo series totius scripturae videatur summatim notari.
 
 
-[0189A] {#pl.172.0189a}
+[189A] {#pl.172.189a}
 Tota sacrae auctoritatis scriptura unus liber dicitur, etc.
 A. D. 726 1 [ Chr. Wirzib. SS. VII, 26]. Karolus Pipini filius (filius 2 Anchise filii Arnolfi episcopi Metensis) principatum majorum domus 27 annis tenuit. Hic contra Sarracenos pugnavit, Fresiam vastavit, Wasconiam invasit. Gregorius III, papa claves sepulcri sancti Petri et vincula ejusdem cum magnis muneribus ad Karolum misit, ut a partibus imperatoris Constantini qui Leoni successit recederet; sed Karolus legatos cum honore suscepit, munera eis contulit, atque cum suis nunciis Romam remisit. Deinde contra Sarracenos in Gothia pugnat, Saxoniam intrat, et moritur. Gregorio III, succedit Zacharias papa.
 
 
-[0189B] {#pl.172.0189b}
+[189B] {#pl.172.189b}
 A. D. 742 3 . Pippinus filius Karoli cum fratre Karlmanno major domus annis 11. Karlmanuus Austriam, Alemanniam atque Turingam sortitur. Pippinus Burgundiam, Neaustriam atque Provinciam. Karlmannus Wasconiam et Alamanniam vastat, cum Saxonibus pacem facit. Deinde Romam pergens a Zacharia papa clericus factus est, monasterium sancti Silvestri in monte Soracte construxit, in quo se monachum fecit; postea ad monasterium sancti Benedicti profectus est. Isdem temporibus Radagaysus rex Longobardorum similiter fecit. Zacharias papa caput Georgii martyris in capsa reconditum reperit, in pitacio litteris Grecis exarato, et in Romanam urbem transtulit. Hic etiam dialogum beati Gregorii in Grecum transtulit. Legatione Burchardi episcopi et Folradi abbatis Zacharias papa jussit Pippinum regem constitui.
 
 
-[0189C] {#pl.172.0189c}
+[189C] {#pl.172.189c}
 A. D. 743 4 . Pippinus auctoritate Stephani papae qui Zachariae successit rex Francorum est appellatus, et a Bonifacio Mogontino archiepiscopo oleo unctus et in civitate Swessona in solium regni elevatus, regnavitque annis 16. Hildericus rex tonso capite in monasterium missus est. Pippinus Longobardiam hostiliter petit. Saxoniam bello premit, Wasconiam invadit. Othmarus abbas in insulam Rheni relegatur. Eclipsis solis facta est. Caput Johannis baptistae invenitur. Corpus sancti Nazarii ad Laurissam affertur. Pippinus rex moritur.
 
 
-[0190A] {#pl.172.0190a}
+[190A] {#pl.172.190a}
 A. D. 768 5 . Karolus Magnus filius Pippini cum fratre Karlomanno annis 3, postea solus 44. Karolus Saxoniam petit. Longobardos cum Italia subjecit, et cum triumpho Romam venit. Deinde in Italia Routgaysum occidit, Hispaniam cepit, Saxoniam sepius rebellantem armis compescuit. Item Romam venit, et filius ejus Pippinus ab Adriano papa baptizatur. Fames et mortalitas Franciam vastat. Episcopium Bremense a Karolo rege construitur 6 , et Willihadus primus episcopus constituitur. [ Chr. Wirzib. ] Saxones rebelles magna plaga occidit et christianos fecit. Eclipsis solis facta est. Karolus Romam pergit, et cruces in vestibus ejus apparent. Deinde Sclavos et Hunos bello vicit. Gerolt dux et signifer in bello occiditur. Tempore magni Karoli Constantinus imperator a Grecis excecatur; similiter papa Leo a Romanis non tamen penitus excecatur, lingua amputatur. Qui ad Karolum in Saxoniam venit, auxilium petit. Cujus causa Karolus Romam cum exercitu profectus papam restituit, criminatores ejus occidit seu in exilium misit. Papa vero divinitus visum recepit [cf. Chr. Bernoldi ]. Karolus augustus Romanorum acclamatur, et in die natalis Domini a Leone papa coronatur, cum quo Greci pacem fecerunt. [EINH. Ann. Fuld. 807.] Aaron rex Persarum Karolo tentorium bissinum et pallia serica pretiosa et balsamum et elephantem, nec non et horologium ex auricalco arte mechanica mire compositum, in quo 12 horarum cursus ad clepsidram vertebatur, cum totidem aereis pillulis quae completa hora decidebant, et casu suo cimbalum sibi subjectum tinnire faciebant, additis 12 equitibus qui per 12 fenestras completis horis exibant, et impulsu egressionis suae totidem fenestras quae prius erant aperte claudebant. Classis 200 navium de Nordmannis et Danis venit, Fresiam et omnes adjacentes insulas vastavit, tribus praeliis Fresones vicit, vectigal centum libras argenti eis imposuit. Terrae motus factus est, et mortalitas subsecuta est. Eclypsis solis facta est, et Karolus moritur.
 
 
-[0190C] {#pl.172.0190c}
+[190C] {#pl.172.190c}
 A. D. 814 7 . Ludewicus Karoli filius annis 27. Hic a Stephano papa qui Leoni successit imperator factus est. Stephano mortuo Pascalis papa efficitur. [ Chron. Wirzib. ] Berhhardus rex rebellat Ludewico qui mox interiit. Nix magna diu permansit. Wethi monachus in Augia mirabilem visionem vidit. Tempore Ludewici filii Karoli in Turinga cespis 50 pedum longus, 14 pedum latus 8 , 6 pedum altus 9 , de terra sine manibus praecisus et sublatus est, et spatio 25 pedum in alio loco projectus est. Item in Saxonia quidam locus in modum aggeris intumuit, et spatio unius legwige 10 sub una nocte instar valli se subrexit 11 . Eclipsis solis facta est, et Ludewicus moritur.
 
 
-[0191A] {#pl.172.0191a}
+[191A] {#pl.172.191a}
 A. D. 831. Lotharius filius Ludewici annis 17. Hic a Paschali papa coronatur. Hujus tempore [EINP. l. c. 824, 825. SIGEBERTUS a. 825] subita tempestate facta ingens fragmen glaciei cum grandine de coelo cecidit, cujus longitudo 15 pedum, latitudo 7, crassitudo 2 pedum fuit. Eodem tempore quaedam puella duodennis post acceptam in pascha communionem ab omni cibo et potu triennio abstinuit; post haec sicut alii homines vivere coepit. Abbas Sancti Dyonisii ossa sancti Sebastiani martyris de Roma ad Suessonam civitatem adduxit, et in basilica sancti Medardi posuit. Quae cum adhuc inhumata jacerent, tanta signa et prodigia ibi claruerunt, ut a nullo mortalium numerus miraculorum comprehendi vel varietas valeat enarrari. Lotharius imperator judicio episcoporum arma deposuit quia uxorem reliquit, et ad agendam poenitentiam inclusus est; postea absolutus, apud Ingilheim moritur, et Mettis sepelitur.
 
 
-[0191B] {#pl.172.0191b}
+[191B] {#pl.172.191b}
 A. D. 841. Ludewicus filius Lotharii cum fratribus Lothario Karolo et Pippino annis 36. [ Ann. Wirzib. SS. II, 238 sq.] Bellum inter fratres de partitione regni excanduit, et ingens praelium fit, et tanta caedes ex utraque parte, ut numquam praesens aetas tantam stragem in gente Francorum factam ante meminerit. Deinde regnum inter se dispertiunt, et Ludewicus Germaniam, Karolus Galliam, Lotharius Italiam optinuit. Tempore hujus Lotharii Nordmanni et Dani usque Parisius navigio venientes, regnum Karoli vastant, in Fresia tribus praeliis confligunt et vincunt. Pippinus rex Aquitaniae comprehensus a suis Karolo regi cum regno traditur, effectusque clericus in monasterium extruditur. Homo quidam fulmine tactus totus est consumptus, et vestis illaesa remansit. Lotharius monachus efficitur in Prumensi monasterio, in quo et moritur, pro quo Lotharius filius ejus imperator efficitur. Lotharius dimisit legitimam uxorem, et duxit alteram consentiente Theogaudo Treverensi et Gunthario Coloniensi archiepiscopis. Pro qua re a papa Nicolao deponuntur, rex autem ad synodum vocatur. Qui veniens et judicium cum corpore Domini cum 70 principibus pro imposito crimine faciens, subita morte cum omnibus interiit. Tempore Ludewici fratris Lotharii quadam nocte nubes ascendit ab aquilone, altera ab oriente et meridie venit, quae ignea spicula in invicem miserunt; deinde coeuntes quasi exercitus in praelio se confuderunt. Hoc tempore mulier panes albos venales in festo sancti Laurentii coxit, et atramento nigriores de fornace protulit [SIGEBERT. 874.] Quodam tempore instante messe vermes quidam in Germaniam quasi locustae 4 pennis volantes et 6 pedes habentes ab oriente venerunt, et universam superficiem terrae instar nivis operuerunt, cuncta quae in pratis erant devastantes. Erant autem ore lato et extenso intestino, duosque habebant dentes lapide duriores, quibus duras arborum cortices corrodere valebant. Longitudo et grossitudo quasi pollex viri, tantaeque erant multitudinis ut una hora diei centum jugera frugum prope urbem Mogontinam consumerent. Quando autem volabant, ita totum aerem per unius miliarii spacium velabant, ut splendor solis in terra positis vix appareret. Quarum nonnullae in diversis locis occisae, spicas integras cum granis et aristis in se habuisse repertae sunt. Quibusdam vero ad occidentem profectis, supervenerunt aliae, et per duos menses paene cottidie suo volatu horribile cernentibus praebuere spectaculum. Tunc et in Italia tribus diebus et tribus noctibus sanguis de caelo pluisse narratur. Terrae motus factus est, et cometa visa est. Lotharius rex frater Ludewici imperatoris obiit, et Karolus rex Galliarum regnum ejus invasit. Mox bellum in Triburia inter Ludewicum imperatorem et Karolum committitur. Ludewicus rex Germaniae moritur, et Mediolani sepelitur. Post quem Karolus rex Galliae augustus coronatur, sed a Karlomanno impugnatur.
 
 
-[0192B] {#pl.172.0192b}
+[192B] {#pl.172.192b}
 A. D. 877. [ Chr. Wirzib. ] Karolus filius Ludewici cum fratribus Karlomanno et Ludewico annis 11. Karlmannus et Ludewicus moriuntur, et Karolus dimisit regnum. Karolo mortuo, Karlomannus invadit Romanum imperium. Boum pestilentia magna contigit. [SIGEBERT. 877.] Dum vero canes cadavera laniando comederent, quadam die universi in unum locum congregati inde discesserunt, ita ut nullus eorum neque vivus neque mortuus inveniri potuisset.
 
 
-[0192C] {#pl.172.0192c}
+[192C] {#pl.172.192c}
 A. D. 888. [ Chr. Wirzib. ] Arnoldus filius Karlmanni annis 12. Karolus imperator obiit. Arnoldus exercitum Nordmannorum prorsus delevit, Italiam et Burgundiam suo regno subjecit, Romam veniens imperator efficitur. Magna fames homines se invicem comedere persuasit. Ungarii Italiam vastant, et Arnolt moritur,
 A. D. 900. Ludewicus Arnoldi filius admodum puer annis 12. Ungari Bavariam ingrediuntur et plus mille ex eis occiduntur. Karinthiam invadunt; commissa pugna occiduntur plurimi utrimque, sed amarius Ungarii. Deinde Saxoniam et Turingam vastant. Bellum Francorum cum Ungariis. Ludewicus rex moritur.
 
 
-[0192D] {#pl.172.0192d}
+[192D] {#pl.172.192d}
 A. D. 912. 12 Counradus filius Chounradi illius quem Adalbertus Babenbergensis interfecit, in regnum elevatus regnavit annis 7. Ungarii ab Alamannis et Bawariis juxta flumen Ine occiduntur. Cometae videntur. Ungarii Alamanniam depopulantur ferro et igne, et Alsatiam invadunt. Counradus rex moritur.
 A. D. 919. Heinricus comes rex effectus regnavit annis 18. Ungarii totam Franciam, Galliam, Alsatiam atque Alamanniam gladio et igne devastant, quos Heinricus in Suirbia interfecit. Buchardus dux occiditur. Herimanno Alamannia committitur, et Heinricus moritur.
 
 
-[0193A] {#pl.172.0193a}
+[193A] {#pl.172.193a}
 A. D. 937. Otto Magnus Heinrici filius annis 38. Ungarii Franciam, Alamanniam, Galliam usque oceanum et Burgundiam devastantes, per Italiam redierunt. Monasteria sancti Galli et sancti Bonifacii cremantur. Hyemps valida et mortalitas animalium facta est. Ungarii cum Bawariis pugnant et vincuntur. Otto Italiam sibi subjecit, Berngerum regem expulit. Ignitus lapis quasi massa candentis ferri ab occidente volvens venit, et draco visus est. Ungarii Noricam, Franciam Italiamque petunt, et totam Bawariam devastant; juxta Augustam Alamanniae urbem ab Ottone rege pugna victi immensa caede necantur. Cruces in vestibus apparent. Otto Romam veniens imperator efficitur. Hic in Saxonia Parthenopolim civitatem condidit. Signum in sole, deinde eclipsis solis facta est. Signum quoddam ignei coloris in coelo apparuit, et Otto moritur. Sanctus Oudalricus obiit anno episcopatus sui 50.
 
 
-[0193B] {#pl.172.0193b}
+[193B] {#pl.172.193b}
 A. D. 975. Otto II. Ottonis Magni filius annis 9. Hic apud Calabriam occiso a Grecis exercitu de navi exiliens, natando aufugit. Deinde Romae moritur et sepelitur.
 A. D. 984. Otto III, Ottonis II filius admodum puer annis 18. Fames magna fuit. Wenzlas dux passus est. Adalbertus episcopus de Braga civitate a Prucis martyrio coronatur. Nodker monachus clarus habetur. Otto moritur, et Aquisgrani sepelitur.
 
 
-[0193C] {#pl.172.0193c}
+[193C] {#pl.172.193c}
 A. D. 1002, Heinricus dux Bawariae rex effectus, regnavit annis 23 menses 5. Hic Italiam, Boemiam et Bolizaum ducem cum omni gente Sclavorum subjugavit. Hunc Benedictus papa coronavit. Babenberc condidit, cujus ecclesiam Benedictus papa dedicavit. Ruzi, Polani et Ungarii 13 facti sunt christiani. Fames magna exorta est, et terrae motus extitit. Heinricus moritur et Babenberc sepelitur.
 A. D. 1025. Counradus fere 15 annis regnavit. Contra hunc magna dissensio in regno efficitur, sed ipse Heinricum filium suum regem fecit, ipse vero Romam pergens imperator efficitur. Cum exercitu Pannoniam petit, sed rex Stephanus cum eo pacem fecit. Roudolfus rex Burgundiae moriens diadema suum Counrado imperatori misit. Counradus orientalem Franciam contra Ottonem petit: deinde Burgundiam vastat, Slaviam premit, eique Sclavi qui Liutici dicuntur, facti sunt tributarii. Pilgrimus Coloniensis episcopus obiit, cui Heriman successit. Chounigunt regina et Herimmannus dux obiit. Stephanus rex Ungariorum cum omni gente sua ad fidem Christi convertitur. Eclypsis solis facta est, et Counradus moritur, ac Sphirae sepelitur, quam ipse condidit.
 
 
-[0193D] {#pl.172.0193d}
+[193D] {#pl.172.193d}
 A. D. 1040. Heinricus rex pius Counradi filius 14 annis 17. Hic Boemiam ingressus igne praedaque cuncta devastat, rebellem ducem jure jurando sibi subjugat. Deinde Ungariam cum exercitu ingreditur, Ovonem tyrannum victum fugat, Petrum regem ab Ungariis expulsum in regnum restituit, subjugatoque sibi regno Ungariorum cum summo honore revertitur. Agnetem Willehelmi Pictaviensis principis filiam sibi in conjugio copulat. Pacem maximam in toto regno firmat. Pestis pecudum magna, hiems dura. Heinricus Italiam ingressus pacifice a Romanis suscipitur, papas tres non digne constitutos synodaliter deposuit, Swidgerum Babenbergensem episcopum papam constituit, Clementem nominavit; a quo ipse imperator et augustus consecratur, et per Apuliam multasque provincias felici victoria exercitum ducens, magno honore revertitur, et corpus sancti Wicdonis de Italia ad Sphiram attulit. Petrus rex Ungariorum a quodam tyranno captus et excaecatus est, isque regnavit pro eo. Swidgerus papa obiit, cui Poppo successit; post hunc Bruno qui et Leo Tolanensium antistes papa ordinatur. Synodus Magontiae congregatur, cui praefuit Bruno apostolicus et Heinricus imperator. Bartho archiepiscopus obiit, et Herimannus contractus. Leoni papa Gebehardus qui et Victor succedit. Fames multas provincias afflixit, egestas et penuria undique praevaluit, et Heinricus vitam finivit.
 
 
-[0194B] {#pl.172.0194b}
+[194B] {#pl.172.194b}
 A. D. 1067. Heinricus filius Heinrici imperatoris admodum puer coepit regnare, regnavitque annis 49. Cujus mater Agnes suscepit ducatum Bawariae. Victor papa moritur, et Fridericus qui et Stephanus constituitur; post hunc Alexander ordinatur. [ Annal Wirzib. ] Cometa videtur, et Anglia Nordmannis subicitur. Otho dux Bawariae rebellat regi. Mox et principes conjurant contra eum. Saxones Hartesburc destruunt, sepulchrum filii Heinrici violant, ossaque ejus dispergunt. Alexander papa obiit, cui Hildibrandus qui et Gregorius succedit. Bellum juxta Unstruht committitur. Roudolfus dux in regem eligitur. Wirsiburc obsidetur. Bellum juxta Strowi, et aliud juxta Fladecheim committitur. Aliud bellum juxta Elstret fuit, in quo Roudolfus rex occisus est. Heinricus Romam obsedit, Wicbertum papam constituit. Herimannus rex elevatur, et bellum inter Swevos et Bawarios juxta Hostetin geritur. Roma capta, et pestilentia magna est facta. Herimannus rex orientalem Franciam hostiliter ingreditur. Heinricus de Italia reversus Augustam obsidet, capit, deinde Saxoniam vastat. Bellum juxta Bleichfelt geritur. Herimannus rex occiditur. Aliud bellum fuit juxta Glicho oppidum inter Heinricum regem et Egchebertum marchionem. Eclypsis solis facta est. Counradus filius Heinrici rex constituitur, et patri rebellat. Pestilentia maxima facta est. Gregorio papa defuncto, ordinatur summus pontifex Otto Ostiensis episcopus qui et Urbanus. Hoc tempore globi ignei in caelo emicuerunt, rursumque alia in coeli parte se condiderunt. Mox de occidentis partibus Hyspaniae et Galliae populi et nationes, tribus et linguae, omnis sexus et aetas egressi orientem petierunt, sepulchrum Domini Iherosolimis multo sanguine visitaverunt. Urbanus papa moritur, et Paschalis constituitur. Heinricus filius Heinrici rex eligitur, et patri rebellans patrem capit, regalia ei tollit. Cometa diu visa est. Heinricus junior Coloniam obsidet: interim pater ejus moritur, et Sphirae sepelitur 15 .
 
 
-[0195A] {#pl.172.0195a}
+[195A] {#pl.172.195a}
 A. D. 1106. Heinricus filius Heinrici annis 23 [cf. Ann. Saxo 1107]. Hic dum in Goslariensi oppido conventum 16 habuisset 17 , et jura regni prout voluit disposuisset, subito 18 nimia tempestas et horribilis fulgurum et coruscationum et tonitruorum 19 exorta regem et omnem populum perterruit. Moxque capulus mucronis regis tactus ut cora liquescens evanuit et pictura clipei ejus deleta est. Deinde rex Flandriam cum valida manu intrat, ferro et igne cuncta vastat, Roupertum comitem cum omni populo subjugat. Post haec Pannoniam cum exercitu aggreditur, sed nihil dignum memoriae ibi geritur. Poloniam quoque cum multitudine ingreditur, qua praeda et incendio vastata revertitur. Deinde cum omni copia Italiam ingreditur, oppida, castella, municipia ferro ignique depopulatur, Romae a Pascali papa augustus consecratur, sed ipse papam comprehendit, clerum et populum terrore dispergit. Despoliata Urbe revertitur, in sacerdotes Domini et principes crudeliter grassatur. Ob hoc principes contra eum jurant, et a regno armis propellunt. Bellum juxta Welfesholz contra eum geritur, in quo victus patria pellitur. Terrae motus factus est, et plura moenia corruerunt, Paschalis papa moritur, et Gelasius ejus loco constituitur. Quem Heinricus a Roma expulit, et Gregorium qui et Burdinus papam constituit. Defuncto Gelasio Calistus subrogatur, a quo Heinricus cum suo papa excommunicatur. Burdinus a Calisto capitur, monasterio cui nomen est Cavea intruditur. Post haec Heinricus ecclesiae concessit, ut jure ecclesiastico episcopos et abbates electione cleri et populi constituat, electus a rege regalia accipiat, et ipse rex a Kalisto papa a banno absolvitur, et ecclesiae pax redditur. Kalistus defungitur, Honorius subrogatur. Deinde facta est fames, quam secuta est tempestas horribilis multis diebus tonitruorum et fulgurum et grandinis, et eclypsis solis per unam horam. Heinricus moritur, et Sphirae sepelitur. Lotharius dux Saxonum in regnum eligitur.
 
 
-[0195D] {#pl.172.0195d}
+[195D] {#pl.172.195d}
 A. D. 1125. Lotharius dux Saxoniae regnat ann. 11. Huic rebellat Fridericus dux Swevorum, filius sororis Heinrici imperatoris. Tres soles visi sunt in caelo hora nona. Nortbertus episcopus in praedicatione et religione clarus habetur. Lotharius cum exercitu Poemiam aggreditur, sed victus et multis de suis occisis regreditur, Counradus frater ducis Friderici a Swevis rex elevatur. Sphira a Lothario contra Fridericum obsidetur, nec optinetur. [cf. ANSELM. Gemb. 1128.] Eo tempore visum est caelum ardere prima hora noctis. Deinde media nocte iterum incendium visum est in caelo. Iterum atque iterum idem a pluribus visum est. Quadam nocte nimius splendor ut ignis visus est a multis de caelo cecidisse; fertur etiam grando magna ut ova anserum in aliquibus locis pluisse, inter quam et glacies praegrandis cedidit. Quaedam villae contra flatum venti ex toto conflagratae sunt, et multa incendia extiterunt, inter quae Trajectum exustum est, et Pardirbergensis ecclesia et multa sanctorum monasteria. [cf. ANSELM. 1131.] Lotharius denuo Sphiram obsidet et victor optinet. Pestilentia sequitur et hominum et animalium, Honorius papa moritur, et duo papae ordinantur, scilicet Anacletus qui et Leo, quem Roma suscepit, et Innocentius quem ecclesia recepit. Item prima hora noctis caelum visum est quasi sanguine perfusum in aquilonari parte. Innocentius papa venit in Gallias in civitatem Leodium, cui Lotharius rex occurrit cum omnibus episcopis Germaniae, qui Innocentium papam eligunt, Anacletum respuunt, expeditionem in Italiam conjurant, ut Romam papam perducant. Interim Lotharius cum exercitu Daniam adit, regem Danorum Nicolaum filiumque ejus Magnum in deditionem cum obsidibus accepit, et victor rediit. Deinde collecto exercitu Italiam petit, Romam cum papa Innocentio coronandus pergit. In itinere insidias ut dicitur Friderici ducis incurrit, unde offensus Augustam civitatem incendit, plures de civibus occidit, plurimos de suis amisit, in Italia vero maximam partem suorum amisit. Post multos labores Romam ingreditur, honorifice a senatu et populo Romano suscipitur, ab Innocentio papa augustus cum regina coronatur, cum pace regreditur (an. 1133). Eclipsis solis facta est 4 Nonas Augusti media die per unam fere horam, qualis per mille annos non est visa. Denique totum caelum obscuratum est instar noctis, et stellae toto paene caelo visae sunt. Tandem sol egressus de tenebris in modum stellae apparuit, deinde in modum novae lunae, ad extremum propriam formam induit [cf. Cont. Mariani Scoti SS. V, 562].
 
 
-[172] {#pl.172.172}
+[172] {#pl.172.172.2}
 Beda moritur, in marg. superscripta. Fulde construitur. Burchardus episcopus claruit. Audogarius abbas Campidone. In marg. Bonifacius passus. In marg. Corpora Gordiani et Epimachi in Alamanniam feruntur. in marg. constituitur cod. Adm. Ansgarius episcopus convertit Danos et Suedos. Eclipsis solis in Geminis facta est a. i. 1518, et statim post in principio anni 1519 clementissimus caesar Maximilianus obiit in marg. manu saeculi XVI. altus cod. Adm. ped. alt. desunt cod. Adm. leuge cod. Admunt. subvexit cod. Adm. Heriger episcopus claruit. in marg. Luzi etiam et Polani cod Admunt. deest in cod. Anshelmus episcopus in Anglia claret. in marg. principum add. cod. Admunt. haberet c. Adm. et jura--subito desunt cod. Adm. et cor. et ton. desunt cod. Adm.

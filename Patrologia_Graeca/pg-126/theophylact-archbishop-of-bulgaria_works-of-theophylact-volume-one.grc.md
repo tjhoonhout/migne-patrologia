@@ -1,17 +1,17 @@
 ---
-id: pg.126.2414
-sigla: pg.126.works-of-theophylact-volume-one
+id: pg.126.2414.grc
+work: pg.126.2414
 title: "Works of Theophylact Volume One"
-work: "Works of Theophylact Volume One"
 creator: "Theophylact, Archbishop of Bulgaria"
 language: grc
 original-language: yes
-authority-type: patristic
-volume: "PG 126"
+authority-type: father
+edition: "PG 126"
 columns: "1251–1269"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Graeca (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pg/2414.xml)"
 status: current
-anchors: "sigla.reference — {#pg.126.colN}"
+anchors: "migne-column — {#pg.126.colN}"
 ---
 
 # Works of Theophylact Volume One
@@ -19,30 +19,19 @@ anchors: "sigla.reference — {#pg.126.colN}"
 **Author**: Theophylact, Archbishop of Bulgaria  
 **Series**: PG 126  
 **Columns**: 1251–1269  
-
 [1251] {#pg.126.1251}
 
 ### A
 
-### IN TOMUM PRIMUM
-Apud nos tom. I cum parte tomi II usque ad col. 318.
-Φιλόκομπος εἶναι, 75 C 12.
-Φιλοχρηματία ῥίζα πασῶν κακιῶν, 671 C 2.
-Φεύγειν ἀνεπιστρέφως, 130 D 5.
-Φονεὺς καὶ αἱμοχαρὴς, 416 B 5.
-Φρενοβλάβεια, 628 B 1.
+### IN TOMUM PRIMUM Apud nos tom. I cum parte tomi II usque ad col. 318.
+Φιλόκομπος εἶναι, 75 C 12. Φιλοχρηματία ῥίζα πασῶν κακιῶν, 671 C 2. Φεύγειν ἀνεπιστρέφως, 130 D 5. Φονεὺς καὶ αἱμοχαρὴς, 416 B 5. Φρενοβλάβεια, 628 B 1.
 
 ### Χ
-Χαρμόσυνα λυπηροῖς ἀκολουθεῖ, 86 B 2.
-Χθαμαλὸν καὶ ἀτελὲς τοῦ νόμου, 416 B 8.
-Χοῖνιξ καὶ δικάλιτρα μέτρον παρ᾽ Ἑβραίοις, 68 E 4.
-Χοιρώδης βίος, 42 A 5.
-Χριστὸς αὐτοσοφία, 113 B 6.
+Χαρμόσυνα λυπηροῖς ἀκολουθεῖ, 86 B 2. Χθαμαλὸν καὶ ἀτελὲς τοῦ νόμου, 416 B 8.
+Χοῖνιξ καὶ δικάλιτρα μέτρον παρ᾽ Ἑβραίοις, 68 E 4. Χοιρώδης βίος, 42 A 5. Χριστὸς αὐτοσοφία, 113 B 6.
 
 ### Ψ
-Ψέγεσθαι, 43 B 6.
-Ψυχὴ πολύφροντις, 190 E 9.
-Ψυχοβλαβῆ τὰ κοσμικά, 402 B. 3.
+Ψέγεσθαι, 43 B 6. Ψυχὴ πολύφροντις, 190 E 9. Ψυχοβλαβῆ τὰ κοσμικά, 402 B. 3.
 
 
 [1253] {#pg.126.1253}

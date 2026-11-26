@@ -1,17 +1,17 @@
 ---
-id: pl.109.7803
-sigla: pl.109.commentaries-on-the-books-of-maccabees
+id: pl.109.7803.la
+work: pl.109.7803
 title: "Commentaries on the Books of Maccabees"
-work: "Commentaries on the Books of Maccabees"
 creator: "Rabanus Maurus"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 109"
+authority-type: father
+edition: "PL 109"
 columns: "109"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7803.xml)"
 status: current
-anchors: "sigla.reference — {#pl.109.colN}"
+anchors: "migne-column — {#pl.109.colN}"
 ---
 
 # Commentaries on the Books of Maccabees
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.109.colN}"
 **Author**: Rabanus Maurus  
 **Series**: PL 109  
 **Columns**: 109  
-
 [109] {#pl.109.109}
 Commentaria in libros Machabaeorum
 (CIRCA ANNUM 840.) BEATI RABANI MAURI FULDENSIS ABBATIS ET MOGUNTINI ARCHIEPISCOPI COMMENTARIA IN LIBROS MACHABAEORUM.
@@ -58,7 +57,7 @@ IN LIBRUM PRIMUM.
 ### CAPUT PRIMUM. De Alexandro filio Philippi, de Antiocho radice peccati, de civitate Jerosolyma exusta; multi ex Israel consenserunt edicto regis sacrificando idolis: lex exusta est, multi ex Israel trucidantur.
 
 
-[1127] {#pl.109.1127}
+[1127] {#pl.109.1127.2}
 CAPUT PRIMUM. De Alexandro filio Philippi, de Antiocho radice peccati, de civitate Jerosolyma exusta; multi ex Israel consenserunt edicto regis sacrificando idolis: lex exusta est, multi ex Israel trucidantur.
 Et factum est, postquam Alexander Philippi Macedo, qui primus regnavit in Graecia, egressus de terra Cethim, percussit Darium regem Persarum, constituit praelia multa. Initium libri Machabaeorum simile est principio libri Ezechielis prophetae, ubi scriptum est: Et factum est in trigesimo anno, in quarto mense, etc. Unde primum nobis quaestio oritur cur is qui adhuc nihil dixerat, ita exorsus est, diens: Et factum est postquam percussit Alexander, etc. Et namque sermo conjunctionis est, et scimus quod non conjungitur sermo subsequens nisi sermoni praecedenti; qui ergo nihil dixerat, cur dicit: Et factum est, cum non sit sermo cui hoc quod incipit subjungatur? Qua in re intuendum est quia sicut nos corporalia, sic prophetae et scriptores divinorum librorum sensu spiritualia aspiciunt, eisque et illa sunt praesentia quae nostrae ignorantiae absentia videntur; unde fit ut in mente prophetarum ita conjuncta sint exterioribus interiora, quatenus simul utraque videant, simulque in eis fiat et intus verbum quod audiunt, et foris quod dicunt. Patet igitur causa cur qui nihil dixerat inchoavit dicens: Et factum est; deinde subjungit: Postquam percussit Alexander Philippi Macedo, qui primus regnavit in Graecia, egressus de terra Cethim, Darium Persarum regem et Medorum. Itaque Alexandrum, Philippi et Olympiadis filium, Darium regem Persarum atque Medorum occidisse omnibus manifestum est. Quod et Daniel in visione sua, qua hircum caprarum arietem ventilantem cornibus contrivisse describit, evidenter expressit. Sed quaeritur quomodo dicatur Alexander primus regnasse in Graecia, cum multi ibidem in diversis locis ante regnasse reperiantur; multo enim ante Argivis, Atheniensibus, Lacedaemoniis, Corinthiis et Lydis reges praefuerunt. Nec vero in Macedonia primus rex Alexander esse invenitur, sed vicesimus quartus: primus rex enim Macedonum Caraunus erat, eo tempore quo Hebraeorum Juda Azarias, qui et Ozias, rex fuit (III Reg. XII) , et Hebraeorum Israel rex Jeroboam (II Par. XXVI) . Latinorum quoque Procas Sylvius, et Lacedaemoniorum Calcamenes, Corinthiorumque Alexander, et Atheniensium Thespites; sed ideo primus regnasse dicitur in Graecia Alexander, quia caeteris regibus antea in singulis partibus regnantibus, primus ipse et solus in tota Graecia regnavit. Nam subversis Thebis, in Persas arma corripiens apud Gangem fluvium inito certamine Darii duces superavit, et ad extremum ipsum percussit arietem, et duo ejus cornua confregit, Medos ac Persas, misitque eum sub pedibus suis et utrinque cornu suo subjugavit imperio. Quod autem dicitur egressus de Cethim, de ipsa Graecia significat. Sethim enim fuit de posteris Noe, hoc est, filius Javan, filii Japhet, filii Noe, et Sitammam [ Ms., Cithiman] insulam habuit, quae nunc dicitur Cyprus, ut Josephus testis est, et ab ea omnes insulae et maritima loca Cethim Hebraice nominantur. Legamus Varronis de Antiquitatibus libros et Sisinnii Capitonis et Graecum Flegonta caeterosque eruditissimos viros, et videbimus omnes pene insulas et totius orbis littora et terras mari vicinas a Graecis accolis occupatas, qui ab Amano [ Ms., Damano] et Tauro montibus omnia maritima loca usque ad Oceanum possedere Britannicum.
 
@@ -1319,5 +1318,5 @@ Exhortati itaque Judae sermonibus bonis valde, de quibus extolli posset impetus,
 Unde modo scriptum est quod interfecto Nicanore, et manifeste auxilio Dei ostenso, omnes Judaei communi consilio decreverunt decimam tertiam diem mensis Adar, qui voce Syriaca pridie Mardochaei dies dicitur, omni tempore solemnem habere, et ita hae duae solemnitates invicem sibi conveniebant: hoc est ista quae in Machabaeorum, et illa quae in Esther historia legitur, ut in decima tertia die et in decima quarta mensis Adar habitae pariter jungerentur.
 
 
-[109] {#pl.109.109}
+[109] {#pl.109.109.2}
 Deest aliquid. Locus corruptus. Deest aliquid. Sic habet codex Ms. pro absinthium. Locus corruptus. Sic ms. Forte venerit Locus corruptus, ut alii bene multi. Addendum haereticorum, vel aliquid simile. Hic ms. legi non poterat. Adverte hic errorem ms. Deest aliquid. Quae sequuntur ex Josepho translata foeda passim et insanabili corruptione laborant. Leg., Licet partum per ministros suos et per semetipsum, etc. Deest aliquid.

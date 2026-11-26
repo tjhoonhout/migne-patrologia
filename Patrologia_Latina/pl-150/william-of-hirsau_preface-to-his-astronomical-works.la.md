@@ -1,17 +1,17 @@
 ---
-id: pl.150.8879
-sigla: pl.150.preface-to-his-astronomical-works
+id: pl.150.8879.la
+work: pl.150.8879
 title: "Preface to his astronomical works"
-work: "Preface to his astronomical works"
 creator: "William of Hirsau"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 150"
+authority-type: father
+edition: "PL 150"
 columns: "150"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/8879.xml)"
 status: current
-anchors: "sigla.reference — {#pl.150.colN}"
+anchors: "migne-column — {#pl.150.colN}"
 ---
 
 # Preface to his astronomical works
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.150.colN}"
 **Author**: William of Hirsau  
 **Series**: PL 150  
 **Columns**: 150  
-
 [150] {#pl.150.150}
 Praefatio in sua astronomica
 SANCTI WILHELMI ABBATIS HIRSAUGIENSIS PRAEFATIO IN SUA ASTRONOMICA. (Circa an. 1073.)Edidit R. P. Bernardus PEZ, Thes. anecdot. noviss. tom. V, parte I, pag. 259.
@@ -56,5 +55,5 @@ Incipit Opus.
 Igitur a solstitiis et aequinoctiis ordo adinventionum nostrarum sumit exordium, quia hominum adhuc naturalem terminum ignorans, multa fateor, etc.
 
 
-[150] {#pl.150.150}
+[150] {#pl.150.150.2}
 The following document is an addendum to the constitutiones of Wilhelmus Hirsaugiensis beginning on col. 1147 of this volume. Exstant in coaevo fere codice Emmerammensi, sed sub finem mutila.

@@ -1,17 +1,17 @@
 ---
-id: pl.147.1681
-sigla: pl.147.office-of-the-innocents
+id: pl.147.1681.la
+work: pl.147.1681
 title: "Office of the Innocents"
-work: "Office of the Innocents"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 147"
+authority-type: father
+edition: "PL 147"
 columns: "147"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1681.xml)"
 status: current
-anchors: "sigla.reference — {#pl.147.colN}"
+anchors: "migne-column — {#pl.147.colN}"
 ---
 
 # Office of the Innocents
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.147.colN}"
 **Author**: Uncertain author  
 **Series**: PL 147  
 **Columns**: 147  
-
 [147] {#pl.147.147}
 Officium infantum
 OFFICIUM INFANTUM. In festo sancti Joannis evangelistae, post secundas vesperas.( Ex ordin. ms. Bigot. )

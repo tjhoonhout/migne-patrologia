@@ -1,17 +1,17 @@
 ---
-id: pl.141.5234
-sigla: pl.141.letters
+id: pl.141.5234.la
+work: pl.141.5234
 title: "Letters"
-work: "Letters"
 creator: "Godehard of Hildesheim"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 141"
+authority-type: father
+edition: "PL 141"
 columns: "141"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5234.xml)"
 status: current
-anchors: "sigla.reference — {#pl.141.colN}"
+anchors: "migne-column — {#pl.141.colN}"
 ---
 
 # Letters
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.141.colN}"
 **Author**: Godehard of Hildesheim  
 **Series**: PL 141  
 **Columns**: 141  
-
 [141] {#pl.141.141}
 Epistolae
 SANCTI GODEHARDI EPISTOLAE.(MABILL., Analect. nov. edit., pag. 435.)
@@ -78,5 +77,5 @@ Ut sanctitas vestra, Pater reverende, felici et prospero eventu in cunctis diu l
 Proinde, Pater amande, nunquam magis ab usque principio vestri auxilii et consolationis eguimus, quam nunc, instante necessitate, egemus. Nam tribulatio et angustia propria sibi in nobis jam dudum, ut ita dicamus, posuere cubilia. Quae mala ad depellenda vestrae sanctitatis ad Deum interpellantur auxilia. Tibi itaque post Deum lacrymosis vocibus dicimus: Memor esto congregationis tuae, quam sponte possedisti ab initio, adjutor in tribulationibus, quae invenerunt nos nimis. Senior noster A. [Albinus] aegritudinis vi occupatus, prioratum suum deposuit, et nos orbatos reliquit. Igitur convenientes, Ellingerum nobis patrem, si Deo placet, recipere elegimus. Quam electionem inimicorum machinationibus pendet si obtinere possimus. Nam paternitati vestrae conquerimur, quia conatu praefati A. pene in alienae et ignotae potestatis dominium ignorantes traditi fuimus. Quod nisi Deus oculis suae miserationis nos respexerit, adhuc contingere formidamus. Igitur benignitatem vestram obnixis precibus obsecramus, ut consuetudinaliter pro nobis dignemini studere, ut de paternitatis vestrae incolumitate, licet absentes, debeamus gaudere, ut et nostra concedatur nobis electio, et rerum nostrarum, quod quasi ante oculos omni die formidamus, ab imperatore non fiat abstractio. Nam apud coelestem imperatorem multum vos valere nemo est qui audeat dubitare, pro quibus meritis etiam apud terrestrem quaelibet potestis impetrare.
 
 
-[141] {#pl.141.141}
+[141] {#pl.141.141.2}
 Is est Goteschalcus episcopus Frisingensis, et in Catalogo episcoporum Frisingensium occurrit. Gotscalch est idiomate Theodisco servus Dei, GraeceΘεώδουλος.

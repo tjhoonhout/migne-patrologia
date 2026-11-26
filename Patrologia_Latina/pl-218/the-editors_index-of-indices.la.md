@@ -1,17 +1,17 @@
 ---
-id: pl.218.4124
-sigla: pl.218.index-of-indices
+id: pl.218.4124.la
+work: pl.218.4124
 title: "Index of indices"
-work: "Index of indices"
 creator: "The Editors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 218"
+authority-type: father
+edition: "PL 218"
 columns: "218"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4124.xml)"
 status: current
-anchors: "sigla.reference — {#pl.218.colN}"
+anchors: "migne-column — {#pl.218.colN}"
 ---
 
 # Index of indices
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.218.colN}"
 **Author**: The Editors  
 **Series**: PL 218  
 **Columns**: 218  
-
 [218] {#pl.218.218}
 Index indicum
 I. INDEX INDICUM LOGICO EXHIBENS ORDINE OMNES ET SINGULOS PATROLOGIAE INDICES.

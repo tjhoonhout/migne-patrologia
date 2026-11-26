@@ -1,17 +1,17 @@
 ---
-id: pl.042.2747
-sigla: pl.42.on-the-altercation-between-the-church-and-the-synagogue
+id: pl.042.2747.la
+work: pl.042.2747
 title: "On the Altercation between the Church and the Synagogue"
-work: "On the Altercation between the Church and the Synagogue"
 creator: "Augustine of Hippo"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 42"
+authority-type: father
+edition: "PL 42"
 columns: "42"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2747.xml)"
 status: current
-anchors: "sigla.reference — {#pl.42.colN}"
+anchors: "migne-column — {#pl.42.colN}"
 ---
 
 # On the Altercation between the Church and the Synagogue
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.42.colN}"
 **Author**: Augustine of Hippo  
 **Series**: PL 42  
 **Columns**: 42  
-
 [42] {#pl.42.42}
 De altercatione Ecclesiae et Synagogae
 DE ALTERCATIONE ECCLESIAE ET SYNAGOGAE DIALOGUS.
@@ -107,5 +106,5 @@ SYNAGOGA respondit: Ergo omnes ad te venerunt, et ego, quae tot et tantos filios
 ECCLESIA dixit: Nunc flecteris, nunc te antiquus rigor extollit, mox et ad malitiam replicaris. Dicit enim Dominus: Dilata locum tabernaculi tui, et aulaeorum tuorum longas fac mensuras, et palos tuos confirma adhuc in dextram tuam, et in sinistram extende: et semen tuum gentes possidebit; et civitates desertas inhabitabis. Noli timere, quia devicta es; neque verearis, quia maledicta es: quoniam confusionem aeternam oblivisceris (Isai. LIV, 2-4) . Fui utique maledicta, cum idola sequerer; fui confusa, cum divinitatis mandata nescirem; fui sterilis, quia Baptismum non habebam, quo imperio majestatis filios enutrirem: nunc exaltata sum in filios, et per Dominum Christum aeterna regna suscepi. Merito et in Βασιλειῶν, id est, Regnorum, ait: Sterilis peperit septem; et quae plurimos filios habebat, infirmata est (I Reg. II, 5) . Et Apostolus ad septem Ecclesias epistolas mittit (Apoc. II, 11) . Et Jacob accepit uxores duas, majorem Liam, oculis infirmioribus, typum Synagogae; et minorem speciosam Rachel, typum Ecclesiae: quae et sterilis diu mansit, et postea peperit, et benedicta est (Gen. XXIX, 23, 28) . Merito ait in Genesi: Et dixit Dominus ad Rebeccam, Duae gentes in utero tuo sunt, et duo populi de ventre tuo dividentur; et populus populum superabit, et major serviet minori (Id. XXV, 23) . Item apud Osee prophetam: Vocabo, inquit, non populum meum, populum meum, et non dilectam, dilectam 6 (Osee II, 24) , etc.
 
 
-[42] {#pl.42.42}
+[42] {#pl.42.42.2}
 Nihil habet phraseos Augustinianae, Auctor videtur aulicus aut jureconsultus quispiam fuisse. Forte, condensaque; aut, contemptior. Forte, degas. Alias, latum tenuisset imperium. Ex graeco, charattô. Hic in B. explicit Altercatio. Er. Lugd. Ven. et Lov. addunt: « Erit enim, quo loco dicetur, Non populus meus; illo loco dicentur filii Dei vivi. Nam et in Isaia legis: Terra vestra deserta, civitates vestrae exustae: regionem vestram in conspectu vestro alii comedent, et ecce deserta est, et subversa populis alienis. Derelinquetur filia Sion sicut casa in vinea, et sicut custodiarium in cucumerario, et quasi civitas quae expugnatur. Nunc ergo si juxta legem derelicta es et desolata, et quid ego feci, quae quia credidi dotalibus tabulis, regnum magnum accepi; quod et tu procul dubio habere potuisses, si non te criminis furore et profano parricidio praedamnasses: nam memor es quid ex persona tua Esdras ille propheta tuus exclamet. ubi filiis tuis miserabilem servitutem indixisti: Ite, filii, quia vidua sum et derelicta: educavi vos cum laetitia, amisi vos cum luctu et tristitia. « SYNAGOGA respondit: Ergo homicidium feci? « ECCLESIA dixit: Video, si apud te, humani sanguinis persecutrix, homicidii crimen admiseris: nam negare non potes, quin justos Dei Prophetas occideris. « SYNAGOGA respondit: Quis mihi probat, quod maculaverim manus meas sanguine Prophetarum? « ECCLESIA dixit: Gladius tuus per apicem mueronis madido adhuc cruore distillat, et revinci desiderat? Audi ergo quid Elias testatur: Aemulando, inquit, aemulatus sum Domino meo omnipotenti, quoniam dereliquerunt te filii Israel, et altaria tua demolierunt, et Prophetas tuos interfecerunt gladio, et remansi ego solitarius, et quaerunt animam meam ut auferant eam. Vide etiam quid Esdras praedixerit: Discesserunt a te et abierunt post legem tuam, et Prophetas tuos interfecerunt, qui obtestabantur eos ut reverterentur ad te. Sic etiam et Jeremias scripsit: Misi ad vos servos meos Prophetas: ante lucem mittebam, et non exaudiebatis, neque intendebatis auribus vestris, ne ambularetis post deos alienos, ut serviretis eis, et praecepta mea audire noluistis. « SYNAGOGA respondit: Nunc recolo, nunc recognosco. Sed quid diceretur ante, nescivi; quia Prophetas istos negligenter audivi. « ECCLESIA dixit: Non quod loqueris, sed quod intellexeris in Lege etiam videtur esse testamentum, ut ait Isaias: Erunt hi omnes sermones, sicut sermones libri qui signatus est. Quem si dederis homini nescienti litteras ad legendum, dicet: Non possum legere, signatus est enim. Sed in illa die audient surdi sermonem libri; et qui in tenebris, et qui in nebula sunt, oculi caecorum videbunt. Et, ut Jeremias ait, in novissimo die cognoscetis eum vos; sic et Daniel scripsit, Muni sermones, signa librum usque ad tempus consummationis, quo adducantur multi et impleatur cognitio, quoniam cum fit dispersio, cognoscent omnia. Haec cognita sunt omnia, et in suo ordine cuncta feliciter cucurrerunt. Et ideo tuo te gladio scito esse damnatam, tuo te Testamento percussam, tuorum Prophetarum, hoc est omnium Judaeorum eloquiis. Ad hoc protuli quae monstravi, Evangelia et Apostolos mihi meisque servando, quae si legisses amplius immugisses. Gaudete, populi; gaudete, christicolae: sterilis peperit; et quae filios habebat, cum filiis suis ante defecit. » [M.]

@@ -1,17 +1,17 @@
 ---
-id: pl.209.8881
-sigla: pl.209.genealogy-of-the-kings-of-denmark
+id: pl.209.8881.la
+work: pl.209.8881
 title: "Genealogy of the Kings of Denmark"
-work: "Genealogy of the Kings of Denmark"
 creator: "William of St. Thomas of the Paraclete"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 209"
+authority-type: father
+edition: "PL 209"
 columns: "209"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/8881.xml)"
 status: current
-anchors: "sigla.reference — {#pl.209.colN}"
+anchors: "migne-column — {#pl.209.colN}"
 ---
 
 # Genealogy of the Kings of Denmark
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.209.colN}"
 **Author**: William of St. Thomas of the Paraclete  
 **Series**: PL 209  
 **Columns**: 209  
-
 [209] {#pl.209.209}
 Genealogia regum Danorum
 GENEALOGIA REGUM DANORUM.( Script. Rer. Dan., VI, 154.)
@@ -27,14 +26,14 @@ GENEALOGIA REGUM DANORUM.( Script. Rer. Dan., VI, 154.)
 ### MONITUM.
 
 
-[0727] {#pl.209.0727}
+[727] {#pl.209.727}
 MONITUM.
 Genuino hoc et simplici titulo libellum nomino, quem Henricus Ernstius, qui eumdem olim an. 1646 Sorae in-8o edidit, ita inscripsit: Regum aliquot Daniae Genealogia et Series Anonymi. Hanc editionem verbotenus iteratam, resecata solum epistola nuncupatoria, Reliquiis suis Manuscriptorum, tom. IX, p. 591-650, illustr. Ludewigius inseruit. Non solum in prima libri facie Ernstius indicat, unde vetus hoc scriptum nactus fuerit, scil. ex veteri codice ms. Chronici cujusdam Ecclesiae Laudunensis, quod desinit in anno Christi 1218, verum etiam, in praemissa epistola, clarissimi viri Andreae du Chesne, regis Galliae geographi, benevolae concessioni idem acceptum refert, talem simul, quid de scriptore anonymo sentiat, rationem reddens: De Auctore licet mihi nihil constet, suspicor tamen, propter controversiam, quae Canuto VI, Waldemari I filio, fuit cum Philippo Augusto Gallorum rege, de matrimonio, quod Philippus cum Canuti sorore Ingeborga inierat, solvendo, hunc libellum ab eo fuisse conscriptum. Hoc enim agere videtur Anonymus, ut in Canuti sororis Ingeborgae originem inquirat, quae causa fuit, quod in serie hac regum Daniae Magnum Olai Norvagiae regis filium, et alios Daniae reges, ne quidem nominaverit, Canutum vero ducem, Ingeborgae avum, regum catalogo inseruerit. Quam multa autem hic auctor in Historia nostra ignorarit, quamque a vero saepe secesserit, suo loco in notis indicatum est. Hactenus Ernstius, qui recte suspicatur, libellum propter controversiam de matrimonio Philippum inter et Ingeburgem exortam fuisse conscriptum. Hinc constat, eumdem potius Deductionis Genealogicae, quam Seriei regum, titulum meruisse. Quod si autem Ernstius Hvitfeldium modo attentius legisset, auctorem quoque facile scire potuisset; illustris enim ille historicus, de re optime instructus, narrat nobis, Canutum regem, eam ob controversiam, Romam et in Galliam misisse Andream Sunonis cancellarium suum et Willelmum abbatem Ebelholtensem, horumque posteriorem conscripsisse Libellum de vera Ingeburgis Genealogia, falsae illi et ineptae a Gallis de consanguinitate Philippi et Ingeburgis Ungarica et Flandrica contextae Genealogiae 1 oppositum. Cujus libelli contenta Hvitfeldius, p. 160, 161, recenset, cum iis, quae libellus ab Ernstio editus narrat, exacte convenientia. Unde mecum quisque non potest non concludere libellum, quem edidit Ernstius, eumdem esse, quem ad deducendam et probandam veram Ingeburgis Genealogiam S. Wilhelmus conscripsit. Detecto jam, de quo nullus ambigo, auctore, probabile videtur, exemplar illud, quod in Chronico Laudunensi habetur, authentico ipsius Wilhelmi scripto, quod secum in Galliam tulit, originem debere; vitia autem et interpolationes, quibus idem scatet, exscriptorum culpa irrepsisse credo. Praeter illud exemplar, quod in codice Laudunensi conservatum fuit et ab Ernstio editum, aliud quoque in patria nostra usque ad funestum, quod an. 1728 evenit, urbis metropolitanae incendium superfuit, in codice nempe membranaceo bibliothecae Universitatis Hafniensis, et quidem in eodem volumine cum Adami Historia archiepiscoporum Hamburgensium, Solini Polyhistore, Imagine Mundi, etc. Licet jam codex una cum reliquo librorum et manuscriptorum thesauro furore ignis perierit, exscriptum tamen Libelli S. Wilhelmi servavit cura ac providentia Arnae Magnaei, cujus manu propria ante incendium scriptum exemplum mihi in manus incidit. Idem, utpote in aliquibus perfectius, in aliis emendatius, in paucis brevius, quam illud ab Ernstio editum, cum prologo suo primigenio, in exemplo Laudunensi desiderato, est, quod hic exhibeo, retento tamen simul et ad latus sinistrum litteris cursivis posito textu editionis Ernstii, ut eo melius, instituta collatione, utrique suus valor maneat. In editione Ernstiana capitum distinctiones et annorum numeri recentioris aevi et forte ab ipso editore additi esse videntur. Ex notis Ernstii, qui saepius de re nihili, aut de nomine male lecto, aut de loco librarii inscitia corrupto, commentatur, plurima omisi, meis, ubicunque opus fuerit, adnotatiunculis substitutis.
 
 ### GENEALOGIA REGUM DANORUM.
 
 
-[0729] {#pl.209.0729}
+[729] {#pl.209.729}
 GENEALOGIA REGUM DANORUM.
 In isto Catalogo regum Danorum, operae pretium existimavimus, secundum fidem historiarum et memoriam hominum, qui adhuc superstites sunt, diligenter annotare, de quam antiqua regum propagine haec domina Francorum regina, Ingeburgis nomine, carnis originem traxit; ut oculata fide quilibet videns et legens, perpendere potest, quod nullam consanguinitatis lineam cum Flandrensibus habuerit. Nec putantum est, Haraldum istum, qui in ordine hujus Genealogiae primus positus est, primum fuisse regem Danorum; sed in praesenti negotio necessum non fuit, plures retexere. Multi enim ante ipsum fuerunt, de quibus paucos enumerabimus. Primus rex Danorum vocatus est Danus; unde Dani nomen acceperunt. Postea Gorm, Frothe, Gothorm, Frothe, Sven, Cuthlacus 2 , Eskillus 3 , Warmundus, Godefridus, Hemmingus. Praedictus Eskillus cum Arturo rege Britonum pugnavit contra Romanos.
 
@@ -47,7 +46,7 @@ Iste HARALDUS, cognomento Blatan, id est dens lividus vel niger, paganus fuit, s
 De Suenone Barba Furcata, rege Danorum.
 
 
-[0731A] {#pl.209.0731a}
+[731A] {#pl.209.731a}
 Iste SUENO, cognomento Furcata Barba 7 , filius Haraldi, fidem Christianam cum populo suo suscepit, et in ea fideliter perseveravit 8 . Hic quoque Angliam invasit, et bellorum crebris incursibus attrivit; sed non usquequaque perdomuit.
 
 ### De Kanuto Magno filio Suenonis regis.
@@ -57,14 +56,14 @@ Iste KANUTUS 9 , cognomento Magnus 10 , filius Suenonis, Angliam, patre defuncto
 ### De Kanuto Duro, filio Kanuti Magni.
 
 
-[0733A] {#pl.209.0733a}
+[733A] {#pl.209.733a}
 De Kanuto Duro, filio Kanuti Magni.
 Iste Kanutus, filius prioris Canuti, cognomento Durus 17 , regnum Angliae cessit fratri suo: ipse contentus regno Daciae et Norvegiae. Hic brevi tempore vixit, et sine prole decessit, unde regni gubernacula post eum Sueno 18 , filius amitae ejus, suscepit.
 
 ### De Suenone Magno, nepote Kanuti Duri, qui ipsi Kanuto in Danorum regno potenter et gloriose successit.
 
 
-[0735A] {#pl.209.0735a}
+[735A] {#pl.209.735a}
 De Suenone Magno, nepote 19 Kanuti Duri, qui ipsi Kanuto in Danorum regno potenter et gloriose successit.
 Iste SUENO, cognomento Magnus 20 , qui Kanuto Duro in regno successit, in diebus suis potens valde fuit et gloriosus, et omnibus circumquaque nationibus formidabilis; in Christiana quoque religione multum devotus. Hic, licet plurimos haberet filios 21 , de duobus tantum, qui ad praesens negotium spectant, facienda est mentio: Kanuto scilicet, et Erico.
 
@@ -75,7 +74,7 @@ Iste ERICUS, filius Suenonis Magni et frater Kanuti Martyris, propter multam bon
 ### Item de Erico filio Suenonis et fratre Kanuti Martyris.
 
 
-[0735B] {#pl.209.0735b}
+[735B] {#pl.209.735b}
 Item de Erico filio Suenonis et fratre Kanuti Martyris.
 Iste ERICUS ex Botilde regina, de nobilissima Danorum 22 prosapia orta, genuit Kanutum Martyrem, qui apud Ringstadiam 23 requiescit, quae est abbatia regalis, ubi usque hodie crebris et gloriosis miraculis illustratur. Nam, sicut legitur in Evangelio: Caeci vident, claudi ambulant, leprosi mundantur (Matth XI) ; et multa alia praeclara meritis ipsius Dominus dignatur operari.
 
@@ -86,18 +85,18 @@ Iste KANUTUS dux fuit Danorum et rex Sclavorum, quos non haereditario jure, sed 
 ### De glorioso rege Waldemaro et liberis suis Kanuto rege et Ingeburge regina.
 
 
-[0737A] {#pl.209.0737a}
+[737A] {#pl.209.737a}
 De glorioso rege Waldemaro et liberis suis Kanuto rege et Ingeburge regina.
 Iste WALDEMARUS rex gloriosus et potens in diebus suis, genuit ex Sophia Kanutum regem pium et gloriosum, qui nunc regnat in Dacia, et sororem ejus Ingeburgam, quae nupsit regi Francorum excellentissimo Philippo. Praedicta autem Sophia regina, filia fuit Waledar 31 Ruthenorum regis: nam plures ibi reges sunt. Cujus Sophiae mater 32 filia fuit Bolezlavi ducis Poloniae.
 
 ### De beato martyre Kanuto rege Danorum sanctissimo.
 
 
-[0737B] {#pl.209.0737b}
+[737B] {#pl.209.737b}
 De beato martyre Kanuto rege Danorum sanctissimo.
 
 
-[0739A] {#pl.209.0739a}
+[739A] {#pl.209.739a}
 Iste KANUTUS rex Danorum et martyr innocens, a nocentibus pro justitia occisus, in ecclesia Otheniensi requiescit. Qui quanti sit meriti apud Dominum, miracula crebra usque hodie testantur. Hic, dum vixit, filiam Roberti comitis Flandriae, cognomento Frisonis, nomine Adelam, uxorem habuit; de qua filium, nomine Karolum, postea comitem Flandriae, genuit. Iste Kanutus postquam per martyrium ad regna coelestia migravit, uxor ejus cum parvulo filio suo Karolo, ad patrem suum in Flandriam reversa est.
 
 ### De Karolo comite Flandriae, filio Kanuti martyris.
@@ -105,7 +104,7 @@ De Karolo comite Flandriae, filio Kanuti martyris.
 KAROLUS autem comes Flandriae postea factus, et a proditoribus pro justitia interfectus, sine liberis decessit, et gubernacula Flandriae Theodorico, consobrino suo, reliquit. Qui Theodoricus, comes Flandriae, genuit Philippum comitem, et Margaretam comitissam Haynonensium; de qua orta est Hysabel regina Francorum, quae ex hac luce decessit.
 
 
-[0739B] {#pl.209.0739b}
+[739B] {#pl.209.739b}
 His diligenter inspectis, luce clarius constat, nihil pertinere ad cognationem Flandrensium dominam Ingeburgam, Francorum reginam; nec aliquam esse consanguinitatem inter praedictam Hysabel reginam Franciae et istam dominam. Quia nec illa ex Erici progenie descendit, nec ista a Kanuti posteritate carnis originem sumpsit.
 
 ### TEXTUS EDITIONIS ERNSTII.
@@ -114,7 +113,7 @@ TEXTUS EDITIONIS ERNSTII.
 ### CAP. I. An. Christi DCCCCXXXI.
 
 
-[0730A] {#pl.209.0730a}
+[730A] {#pl.209.730a}
 CAP. I. An. Christi DCCCCXXXI.
 HARALDUS, hic cognomento Blachtent, id est dens lividus vel niger, qui 33 quartus post Guermundum ex pagano Christianus est effectus: sed apostatavit. Qua ex re regno pulsus, ad Slavos, tunc paganos, confugit, et crebris incursibus regnum Danorum infestavit; sed non praevaluit.
 
@@ -122,7 +121,7 @@ HARALDUS, hic cognomento Blachtent, id est dens lividus vel niger, qui 33 quartu
 CAP. II. An. Ch. DCCCCLXXXI.
 
 
-[0732A] {#pl.209.0732a}
+[732A] {#pl.209.732a}
 SUEVO 34 , iste cognomento Furcata Barba, fidem Christianam cum omni populo suo suscepit, et fideliter perseveravit. Angliam invasit, et crebris bellorum incursibus attrivit. Sed usquequaque non perdomuit.
 
 ### CAP. III. An. Ch. MXV.
@@ -132,14 +131,14 @@ KANUTUS, iste cognomento Magnus, patre defuncto, Angliam ex integro subjugavit: 
 ### CAP. IV. An. Ch. MXXXVII.
 
 
-[0734A] {#pl.209.0734a}
+[734A] {#pl.209.734a}
 CAP. IV. An. Ch. MXXXVII.
 KANUTUS, iste filius superioris, cognomento Durus, Dacia et Norwagia contentus Angliam fratri suo concessit. Hic sine prole obiit; Suevo filius amitae suae in regno successit.
 
 ### CAP. V. An. Ch. MLI.
 
 
-[0736A] {#pl.209.0736a}
+[736A] {#pl.209.736a}
 CAP. V. An. Ch. MLI.
 SUEVO 35 , iste cognomento Magnus, potens valde exstitit, et gloriosus, et omnibus circumquaque nationibus formidabilis. In Christiana religione multum devotus. Qui licet plures filios haberet, de duobus tantum, scilicet Erico, et Kanuto, mentio fit.
 
@@ -150,30 +149,30 @@ ERICUS, iste filius superioris, cognomento Bonus, Dominicum sepulcrum adiens mul
 ### CAP. VII. An. Ch. MCX.
 
 
-[0736B] {#pl.209.0736b}
+[736B] {#pl.209.736b}
 CAP. VII. An. Ch. MCX.
 KANUTUS, iste superioris frater 36 , non fuit rex Daciae, sed dux, postea rex Slavorum, quos non haereditate, sed armis potenter obtinuit. Hic duxit uxorem filiam Juzillani regis Rutinorum, et Christinae reginae, nomine Engelburges, de qua genuit Waldemarum. Christina vero praedicta avia Waldemari, filia fuit Ingonis regis Suevorum, et Helenae reginae. Soror vero Christinae Ingelburgis nupsit regi Hungarorum, quae genuit Belam, gloriosum regem eorum. Unde constat, Waldemarum, regem Dacorum, et Belam, regem Hungarorum, fuisse consobrinos. Sed et Kanutus, rex Sueciae, et Livardus 37 rex Norwagiae in secundo consanguinitatis gradu eis erant propinqui. Fratres vero Sophiae reginae, quae fuit soror Ingelburgis 38 , matris Waldemari, usque hodie in Ruscia regnant gloriose.
 
 ### CAP. VIII. An. Ch. MCLIII.
 
 
-[0738A] {#pl.209.0738a}
+[738A] {#pl.209.738a}
 CAP. VIII. An. Ch. MCLIII.
 WALDEMARUS, iste gloriosus, et potens in diebus suis, ex Sophia, filia Walerdae, regis Rutinorum, genuit Kanutum regem Dacorum, virum religiosum. Genuit etiam sororem ejus Ingelburgem, quae nupsit Philippo regi Francorum. Nec movere debet, quod dictum est de filia Walerdae, quam duxit Waldemarus. Habentur enim in Rosia reges plurimi. Kanutus vero frater Erici pater 39 Waldemari, innocens a nocentibus pro justitia occisus, in ecclesia Otheniensi rex et martyr quiescit. Qui quanti apud Deum sit meritis, testantur crebra miracula, quae ibidem fiunt. Hic Kanutus duxit Adalam uxorem, filiam Roberti, comitis Flandriae, cognomento Frisonis, ex qua genuit Carolum, postea Flandriae comitem; quia, interfecto Kanuto, Adala, cum Carolo adhuc parvulo, ad patrem suum est reversa. Carolus postea comes Flandriae factus, a proditoribus pro justitia interfectus sine liberis decessit. Cui consobrinus suus Theodoricus de Alsatia successit. Hic genuit Philippum postea comitem Flandriae, et Margaretam comitissam Hannoniae, de qua orta est Ysabel, quae nupsit Philippo, regi Franciae. Fratres vero Ysabel, Balduinus, et Henricus imperatores fuerunt Constantinopolitani.
 
 ### CAP. IX. An. Ch. MCLXXX.
 
 
-[0740B] {#pl.209.0740b}
+[740B] {#pl.209.740b}
 CAP. IX. An. Ch. MCLXXX.
 Kanutus, iste filius Waldemari, vir devotus, sororem suam Philippo, regi Franciae, dedit uxorem. Quam, quia quorumdam perversorum consilio repudiavit, et aliam de Alemannia superduxit, totum regnum Francorum aliquandiu interdicto subjacuit.
 (Hactenus textus editionis Ernstii.)
 Adduntur in membrana circuli connexi, qui generationes repraesentare debebant: sed male conaerentes, nec ad Genealogiae tenorem satis formati, unde et eas exscribere omisi 40 . In circulis istis rudis operis capita humana quaedam pingi coepta sunt, et in ultimo circulo binarum facierum levia vestigia apparent. Circuli vero isti, ad mentem scriptoris ita se habere debent, ut in hoc schemate exhibentur.
 
 
-[0739] {#pl.209.0739}
+[739] {#pl.209.739}
 Illi duo subtus una sedentes, Kanutus est rex Danorum pius, potens et gloriosus, et soror ejus venerabilis et devota Francorum regina, nobilis domina Ingeburgis.
 
 
-[209] {#pl.209.209}
+[209] {#pl.209.209.2}
 De falsa hac a nonnullis episcopis et militibus Galliae conficta et jurata Genealogia, vid. Grammii Not. in Meurs., p. 363, 364. Auctor dubio procul regem illum Danorum respicit, qui circa an. 515 Galliam invasit, cujusque nomen apud nonnullos Gallorum scriptores monstruose scribitur Chochilaicus, Clochilaicus, rectius a Gregorio Turonensi Gothilacus, vid. Grammii Meurs. p. 87; Huitfeld p. 16. Idem forte rex fuit, quem Saxo p. 66 Huglethum, melius autem Annales nostri veteres Huglekaer, Hughleker, Hughlek, Huhlek, vocant, vid. Script. Rer. Dan. t. I, p. 15, 19, 21, 27, 32. Inter vetustissimos Danorum reges, sive veros sive fictos, a Saxone et in Annalibus nostris recensitos, nullum Eskillum alibi, quam hic, nominatum me invenisse memini. Hunc autem S. Wilhelmus a Galfrido Monumentensi, veteri scriptore Anglo, mutuatus est; ille enim Hist. Reg. Brit., l. X, c. 6, 9, et l. XI, c. 2, mentionem facit Aschillii regis Daciae sive Aschil regis Dacorum, qui saeculo sexto inclyto Britanniae regi Arturo contra Romanos militavit. The following sections of the "Textus Codicis Hafniensis" and the "Textus Editionis Ernstii" are printed in parallel in Migne Ex iis, quae de Haraldo et filio ejus Suenone auctor noster narrat, patrem cum filio confundere videtur; de Haraldo enim asseritur, illum Christianitatem usque in finem constanter retinuisse, Suenonem autem Deo rebellem magnam Christianorum persecutionem in Dania exercuisse, teste Adamo Bremensi l. II, c. 15, 21. Hujus interim de Haraldo assertionis fautorem S. Wilhelmus habuit coaevum sibi historicum nostrum Suenonem Aggonis, a quo seductum illum conjicio. Vid. Scriptor. Rer. Dan. tom. I, p. 52. Veras causas expulsionis e regno prodit Saxo ed. Steph. p. 185. Conf. Sueno Aggonis l. c. p. 51, et Encom. Emmae in Script. Norm. p. 164. Maiores nostri eum cognominarunt Tiugos-cegg aut Tiuguskegg, vid. Snorr. Sturl, t. I. p. 243. Knytl Saga p. 6. Quod cognomen alii Latine verterunt Admorsae Barbae. Lege notam praecedent m (20). De nomine Kanutus, Canutus, Cnuto, a Danico Knude scilicet nodo, orto, lege, quae disserit Perill. Suhmius Forbedr. til D. og: N. Hist. p. 1. In nummis Kanuti M. regis, quorum ipse aliquot possideo, nomen ejus Cnut legitur, in chartis autem ejus promiscue Knut, Cnut, Chnut, Knuth, Cnud, Cnudus, Cnutus, C ute, Cnuto, et Knuto. Latinantes propter euphoniam litteram a nomini inseruerunt, ut scribatur Kanutus sive Canutus. Ostendit hic noster saeculi XII auctor, Canutum etiam antiquis temporibus Magnum cognominatum esse, etsi ab aliis vetustis scriptoribus aliis quoque cognominibus salutatus sit, vid. Script. Rer. Dan. t. I, p. 54. Recte noster, Canutum trium regnorum monarchiam tenuisse asserit, Angliae scilicet, Daniae, et Norvegiae. In hoc numero cum Adamo Bremensi l. II, cap. 47, pulchre convenit, qui Knut regem potentia trium regnorum barbaris gentibus valde terribilem asserit. De tribus illis Canuto subjectis regnis cecinit poeta coaevus Halvardus ap. Snorr. Stull. t. I, p. 715. Plura regna eum debellasse et occupasse certum est, nempe Scotiam, Sueciaeque partem, de quibus noster inscius fuit, Sembiam, et Slavorum provincias. Hinc illum Saxo Gramm. haud adeo inepte sex praepollentium regnorum possessorem salutat. Fabulatur diserte Sueno Aggonis, qui imperium Canuti ad Hibernos, Gallos, Italos, Longobardos, Teotonos, imo ad Thylenses et Graecos usque, dilatavit, quibus in Legibus Castrensibus Finlandos addidit. Editio Sorana corrupte legit Bojanos, de qua incognita gente incassum et haud feliciter Ernstius commentatur. Si vero, secundum nostrum exemplar, Roanos, vel ex testamento Absalonis Rojanos, recte legamus, agnoscimus, Rugianos fuisse inter illos Slavorum populos, quos Canutus Magnus anno 1019 perdomuit. Et incertum, anne Rugiani tempore Haraldi Blaatand, et forte ante, Danis tributarii fuerint. Rugiam insulam nostri olim Roo et Ro appellarunt, unde incolae Roani, Adamo ed. Lind., p. 19, 59. Rhuni, Rani et Runi, Helmoldo ed. Bang., p. 6, 21. Rani vel Rugiani, sive ut habet codex meus vet. Ruiani, Islandis Raenger, nostris Robo, dicti sunt. Hinc manifestae fiunt causae, quae non solum Ericum Eiegod, qui Skialmoni Candido vectigalis a se factae Rugiae procurationem detulit, Saxo p. 227; et Ericum Emund Saxo p. 248. Knytl. Sag. p. 202, sed et Waldemarum I aliosque Danorum reges, ad bellum Rugianis, praeter alios Slavos, toties inferendum moverunt, quod scilicet a Danorum veteri dominio saepius defecissent. Tempore regis Nicolai inter an. 1120 et 1130 quando Otto episcopus Bambergensis officio apostoli ad Pomeranos fungebatur, nexum inter Daniae regnum et Rugiam viguisse, ex eo apparet, quod non solum Rugiani episcopo narrarent, se Danorum archiepiscopo subjectos esse debere, sed neque Otto praedicare Rugianis sustinuerit, nisi obtento archiepiscopi Danorum consensu, archiepiscopus autem hunc dare non potuerit, nisi prius Danorum principibus et magnatibus consultis, v.d. Ottonis Bamb. Vitam ap. Canis., t. III, p. II. p. 88, 89. Praeter Rugianos, plures Slavorum et Pomeranorum populos vicisse Canutum Magnum et noster docet, et ex aliis circumstantiis elucet. Quod inimum provinciam et civitatem Jumnensem sive Jomsburgensem, ab avo ejus Haraldo conquisitam et a patre Suenone defensam, suo jure vindicaverit, ex eo clarum est quod filium suum Suenonem, postea regem Norvegiae, Jomsburgo et terris suis Vindlandicis praefecerat, quod diserte testatur Snorro Sturl. t. I, p. 811. Hinc etiam est quod Slavia sive potius ea pars Slaviae inter eas regiones numeratur, quae imperio Hardecauti filii Canuti M. subjacebant, Chron. Erici supra tom. I, p. 159. De Jomsburgo et ditione Jumnensi, lege quae supra monui Script. Rer. Dan. t. I, p. 51, sq. Julinum volunt Saxo et omnes Adami Brem. corruptae editiones, sed ex mea opinione minus recte. Marcus Skeggius, poeta Erico Bono coaevus, qui hujus regis gesta carmine cecinit, et ex eo auctor Knytlinga Sagae, postulata regum Daniae, quae de terris Slavicis moverunt, justa et antiqua vocant, et a rege Suenone Tiugskaeg derivata, sed ab Erico, qui antea a patre Suenone et fratre Canuto sancto prorex ibi constitutus fuerat, strenue vindicata, vid. Knytl. Saga, p. 150, 152, 154 et p. 156, ita: « Konungr lagdi a pa stor fegiolld, oc taldi pat arftekna eign sina, er Dana Konungar hofdu att i Vindlandi, sidan SVEIN Konungr Tiuguskegg lagdi unndir sik. Sva segir Markus; » scilicet rex gravem eis multam imposuit et avitam haereditariamque possessionem nuncupavit regnum, quod Daniae reges in Vandalia tenuerant, ab eo usque tempore, quo rex Sueno Furcatae Barbae ditioni suae idem subjecerat. Marcus hunc in modum rem explicat: Eirikr vad med uppreist harri, Undan Hydu Vindr af stundu. Giolld felldu pa grimmir holldar, Gumnar urdu sigri numnir. Yngvi taldi erfdir pangad. Alpyda vard stilli hlyda. Velldi red pvi astvinr alldar, Emart la pat fyrr und Sveini. Ericus insigni potiebatur victoria, Terga protinus dedere Vandali. Poenas tunc luebant crudeles viri, Victoria frustrati. Ditionem rex haereditario jure sibi vindicavit. Plebs regi cogebatur obtemperare. Regnum istud antea ipse rexerat, populo dilectus, Quippe quod olim panuerat Suenoni. « Eptir petta setti EIRIKR Konungr menn til Landzgaezlu a Vindlandi, oc helidu peir Riki pat undir EIRIK Konung, » scilicet: Inde Ericus, dispositis per totam Vandaliam praesidiis, quae regnum istud in fide atque obedientia erga se continerent, ad naves suas se confert. Post Canutos jura sua in Slavos, quos Vindos aut Vandalos alii vocant, viriliter propugnarunt potentissimi Danorum reges, Magnus Bonus, Sueno Estritius, Canutus Sanctus, Ericus Bonus, Nicolaus, Ericus Emund, Waldemarus I, et Canutus VI. Vid. Saxo Gramm. p. 204, 225, 236, et deinde saepius, Snorro Sturl., t. II, p. 30, 31. Knytl. Saga, praeter loca citata, p. 36, 42, 86, 142, 146, 202; et passim in historia Waldemari I et Canuti VI. Ne dicam de irritis in Slavos expeditionibus Erici Lam et Suenonis Grathe, qui non solum Rugiae, sed et toti Slaviae bellum crebrius quam prosperius inferebat, Saxo Gram. p. 253, 254, 258, 268. Quam gentem per Herminos intellexerit Wilhelmus abbas, incertum est. Vix ad vetustum Germaniae Cimbris et Teutonibus vicinum populum, quem Plinius Hermiones, Tacitus Herminones appellat, respexit, sed potius Herulos, quos gentem forte Slavicam putavit, aut Prussos voluit, siquidem eos inter Slavos et Samos nominat, Per Samos, quos editio Ernstii male Savios legit, intelliguntur ii qui alias Sembi vocantur, regio autem, quam incolunt, Sembia, Samlandia dicitur. In Dipl. anni 1253 Zambia, et 1258 Sambia, Adamo ed. Lind. p. 19, 58, 59, Semland et Sembi, Saxoni Sembia, Sembi, Sembici. Knytl. Saga Samland. Etiam hodie districtus Samlandensis dicitur ea pars regni Borussiae, in qua metropolis Konigsberga sita est. Num vero Semborum gens ratione etymi cum Taciti Semnonibus aliquid commune habeat, aliis indagandum relinquo. Mihi satis est dixisse majoribus nostris cum Sembis multa intercessisse negotia. Missis vetustissimis et obscurioribus Historiae nostrae relationibus, invenies magnum regem Haraldum Blaatand filium suum Haquinum misisse debellatum Sembos, cujus expeditionis eventum Saxo p. 184 ita describit: « Potiti Sembia Dani, necatis maribus, feminas sibi nubere coegerunt, rescissaque domesticorum matrimoniorum fide, externis avidius inhaerentes, suam cum hoste tortunam communi nuptiarum vinculo partiti sunt. Nec immerito Sembi sanguinis sui contextum a Danicae gentis familia numerant; adeo enim captivarum amor victorum animos cepit, ut, omissa redeundi cupiditate barbariem pro patria colerent, alienis quam suis conjugiis propiores. » Non ideo mirum illud ab Avo in Sembiam acquisitum jus, causa data, vindicare voluisse Canutum Magnum; nam Sembia, ut Saxo p. 192 narrat, ab Haquino oppressa, absumpto eo, rebelles Danis manus exercuit. An vero eodem anno 1019, quo Slavos, etiam Sembos vicerit, non satis constat. Saxo p. 192 Canutum, antequam Angliam aggressus fuerit, Slaviam et Sembiam debellasse haud absone putat, et si conjicere licet, tale quid aut in aestate anni 1014, aut in vere anni 1015 contigerit, in eadem Slavica expeditione, qua ambo reges Canutus et Haraldus fratres matrem suam reduxerunt, Encom. Emmae, p. 167. Quidquid sit, Sambiam inter regiones a Canuto M. subactas Sueno Aggonis, supra tom. I, p. 54, recenset. Huc pertinere potest, quod Chronicon Erici ibid., p. 159, tradit, Canutum scil. Estonicam etiam gentem subdidisse, conf. Chron. Petr. Olai ibid., p. 117, per Aestios enim, Estos, Haestos, Aistos, Eostos, Agistos, apud veteres, Tacitum, Cassiodorum, Jornandem, Eginhardum, Wulfstanum et Chron. Divion. significari eos populos qui oras Prussicas et Livonicas olim incolebant, notissimum est. Et inter titulos, quibus Canutus in legibus suis castrensibus, quas Danico veteri idiomate Resenius edidit p. 568, salutatur, occurrit et Konungii Semland, Sembiae rex [pro Sembia ap. Suen. Aggonis in edit. Stephan. p. 148, male Finlandia legitur, et Smalandia, quod apud Resen. p. 546 legitur, est error typographicus], ad quem locum Resenium p. 579 miror inter alia sic commentari: « Livonia dividitur in 4 populos, Aestios, Laettios, Curlandos et Semigallos. Horum ultimos, ut nomina emolliret Saxo, Curetes vocavit et Sembos, audacissima confidentia, quam sibi in scriptis perpetuo indulsit; Semborum enim nomen extra hunc auctorem vix temere reperies. » Sed postea Resenius p. 724 meliora edoctus, Sembiam esse Prussiam agnoscit. Cum igitur Sembia, sub Haraldo et Canuto, Danorum armis conquisita fuerit, comprehensibile fit, cur posterioribus saeculis potentissimi reges, Sueno Estritius per filium Canutum, et ipse Canutus Sanctus rex factus, imo Waldemarus II, Sembiam sive Semlandiam bellis aggressi fuerint, de ultimo vid. Chron. Erici Script. rer. Dan. t. I, p. 165; Annal. Esrom. ibid, p. 343; Annal. Wisb. ibid., p. 254. De Canuto, quem Sueno pater emiserat. Saxo p. 212 praedicat, quod Sembicis atque Esthonicis illustrem trophaeis adolescentiam egerit, et postea p. 214 de eodem sub imperio fratris Haraldi, quod bellum adversus Orientales, vivente patre, coeptum enixe prosecutus fuerit, et paulo infra, quod orientale bellum, quod in adolescentia orsus, in exsilio auspicatus fuerat, accepto solio, potius amplificandae religionis quam explendae cupiditatis gratia innovandum curabat.--Nec ante manum ab incoepto retraxit, quam Curorum, Sembonum ac Esthonum funditus regna delesset. Ibid., p. 217, adhuc orientales Canuti victoriae celebrantur. Eadem ex Kalfo Manae poeta coaevo Knythlinga Saga p. 46 hoc testimonio confirmat. « Knutr son Sveins Konungs hafdi adr verid i hernadi i Austrveg.--Sva segir Kalfr Manason i Kvaedi sinu, at Knutr hafi sigrad X. Konunga, pater hann var i hernadi i Austrveg, » scilicet « Knutus Suenonis regis filius in Oriente antea militaverat.--Refert in carmine suo Calfus Manae, a Knuto, dum in Oriente bellica obibat exercitia, reges decem superatos. Scil. Henricum III, tunc regem Germaniae, postea an. 1039 imperatorem Romanorum. De hujus Canuti, Canuti Magni filii, Hardecnut dicti, cognomine Harde, Harthe, Horde sive Haurde, vide quae egregie commentatur Grammius Not. ad Meurs., p. 132, 194. In nummis ejus, quorum unum ipse possideo, legitur Hardecnut et Hardacnut. Conf. notam Ernstii ad hunc locum. Auctori forte excidit, Magnum Norwegiae regem Hardecanuto, huic autem Suenonem immediate in solio regni Danici successisse. Sed neque Magnus, utpote ad hanc Genealogiam non pertinens, apponendus erat. Sueno non quidem nepos Hardecnuti, sed consobrinus sive amitae filius fuit. De cognomine Suenonis Estritii, quod Magnus appellatus sit, habemus hic praeter alia vetustum testimonium. Conf. Script. Rer. Dan., t. I, p. 245. Ex his quinque reges facti sunt, unde Sueno Regum Pater dictus est, vid. Suen. Aggon. supra t. I, p. 56. In originem Botildae reginae studiose inquirit Grammius, Not. ad Meurs., p. 229, seq. In editione Ernstiana pro Ringstadiam culpa librarii male legitur Kinostadium. Quod nomen huic Ingeburgis fuerit, docet quoque Saxo Gr., p. 230. Izizlavum hunc, Russiae regem, sive partis alicujus Russiae principem regnantem, historici Islandi Haraldum vocarunt, ita dictum ex nomine avi vel abavi ejus materni, Haraldi Godvinii Anglorum regis, qui an. 1066 occubuit, vid. Snorr. Surl, t. II, p. 178, 254, 402; Knytlinga Saga, p. 178. Fuere saeculi XII initio in Russia quamplurimi principes, quorum nomina exteri scriptores mire confuderunt, quosque haud satis exacte ipsi Russorum annales distinxerunt, adeo ut haud facile sit decernere, quinam fuerint duo illi, quos auctor noster nominat, Ruthenorum reges [titulum regis unicuique Russorum principi scriptores septentrionales olim ascripserunt], Izizlavus scilicet pater Ingeburgis ducissae, et Waledarus pater Sophiae reginae. Certe in nomine patris Ingeburgis videtur Saxo Gramm., p. 207, offendere, dum eum Waldemarum, a suis Jarislavum appellatum, nominat, eidemque filiam Haraldi Godvinii regis Angliae conjugem tribuit, quae potius Ingeburgis avia paterna, quam mater, fuit. Seposito quolibet in nominibus discrimine, suo enim more septentrionales nostri exteros principes saepius nominarunt, ex Snorrone Sturl., tom. II, p. 179, et auctore Hist. Knytling., p. 178, 200, cum auctore nostro collatis, verosimilis, ut credo, sic texitur genealogia: Habemus hic aevum, quo vixit hujus opellae auctor, tempus scilicet Canuti VI, qui circa et post annum 1190 regnavit. Ingonis regis conjugem Helenam dictam fuisse, etiam Saxo, p. 230, tradit. Hinc Saxoni Gramm., p. 371, Ungariae rex Waldemaro arcta propinquitate conjunctus dicitur. Ex nuper apposita tabula genealogica apparet, Geizam regem Hungariae uxorem habuisse Waldemari I materteram, non vero sororem, quod volunt Tortaeus, tom. III, p. 377, et alii. Catharinam autem Waldemari sororem, quam Knytlinga Saga, p. 190, in oriente [i Austurveg] nuptui collocatam tradit, puto fuisse uxorem Prizlavi Slavorum principis, cujus filius Canutus apud avunculum Waldemarum I, in Dania educatus et mortuus est. Ex apposito nuper schemate genealogico patet, Canutum regem Sueciae in tertio gradu consanguineum Waldemari I fuisse, sed quod a Sigvardum sive Sigurd Jorsalafar regem Norwegiae attinet, qui regis Magni Barfod filius fuit, fallitur auctor noster, dum credidit Margaretam materteram Ingeburgis ducissae fuisse matrem praedicti Sigvardi; hujus enim mater fuit Thora, testante Snorrone Sturl., tom. II, p. 221. Circa 1196. Sed quinam fuere illi Russorum principes, Sophiae reginae fratres? Recte auctor noster Waledarum, patrem Sophiae reginae, dicit Ruthenorum regem sive principem. Hoc Saxo testis coaevus, p. 266, affirmat, Sophiam patre Ruteno procreatam pronuntians. Nomen etiam ejus Valadar occurit ap. Snorr. Sturl., t. II, p. 179, et auctorem Hist. Knytl., p. 218. Qui tamen in eo falluntur, quod Valadarum Polonorum regem appellent. Annales Russorum veteres in Cammlung Russ. Geschichte, tom I, p. 398, inter Russiae principes nominant quidem Wolodarum, fratrem Wasilki, qui an 1122 a Polonis captivus abductus fuit. An vero idem fuerit, qui postea uxorem duxit Richizam Polonam, Magni viduam, et ex ea pater Sophiae reginae factus est, aliis indagandum relinquo. Nomen matris Sophiae Richizam conservarunt non modo Islandi nostri Snorro Sturlaeus, t. II, p. 179, et auctor Knitlinga Sagae, p. 182, 206, verum etiam Albericus, t. II, p. 290. Dluglossus et ex eo Cromerus et Messemus Suentoslavam eam haud adeo recte nominant, nisi probare velis, illam in patria Polonia binominem fuisse. Quod autem Richiza dicta fuerit, etiam inde liquet, quod ab ea alteri filiarum Sophiae et Waldemari I nomen Richizae inditum sit. Nec illud nomen ante in Polonia incognitum erat, in Richeza Poloniae regina, Mizechonis II uxore, vid. Mabill. Act. SS. Bened., t. IX, p. 676, 682. Fuit Richiza, mater Sophiae nostrae, filia Boleslai III Poloniae ducis, quem Saxo Gramm., p. 235. Bogislavum Polonorum praesidem, auctor vero Historiae Knytling., p. 182, 206. Burislavum Vinda Konung [Slavorum regem] minus recte appellant. Ter nupta fuit Richiza Polona, 1o Magno, Nicolai regis Daniae filio, Gothorum regi, anno 1134 caeso, cui Canutum V peperit, 2o Valadaro Russorum principi, cui circa vel post 1140 Sophiam reginam, uxorem Waldemari I peperit, 3o Sverkero regi Sueciae, an. 1151 occiso, cui Boleslavum, in catastro Waldemari II, utpote Sophiae fratrem memoratum, peperit. Quod Sophia regina in tabula Ringstdiensi et alibi Sverkeri filia dicatur, id de privigna omnino intelligendum. De Richiza lege, quae prolixe commentatur Grammius Not. ad Meurs., p. 237, 239, 273, 282, Conf. Eccardi Geneal. Princ. Saxon., p. 654, 659. Qui quartus post, etc. Haec in exemplo Hafniensi non exstant. Exscriptor exempli Laudunensis male Suevo legit pro Sveno. Nostri lingua patria regem hunc Sven et Svein appellarunt. In nummis suis Runicis Snen, sed ab Encomiaste Emmae Svein et Sveinus, ab Adamo Svein et Svenotto, a Saxone et Suenone Agg. Sveno, a Snorrone et Islandis Svein et Sveirn scribitur. Apud nonnullos Anglorum veterum scriptores Swain et Swanus legitur. Male hic, sicut supra, legitur Suevo pro Sueno. Iste superioris frater, haec verba in exemplo Laudunensi inepte interpolata sunt; Kanutus enim dux non erat frater sed filius regis Erici Boni, neque ea in exemplari Hafniensi occurrunt. Sivardus legendum pro Livardus, in quo nomine error typographi facile emicat. Editio Ernstii hic falsa perhibet. Pater Waldemari, haec male interpolata sunt, neque in exemplo Hafniensi exstant; Kanutus enim rex minime erat Waldemari pater, sed hujus patris patruus. Quod si observasset Ernstius, adnotationibus suis in hunc locum parcere potuisset Verba sunt Arnae Magnaei.

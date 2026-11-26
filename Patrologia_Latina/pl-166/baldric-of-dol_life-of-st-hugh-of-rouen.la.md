@@ -1,17 +1,17 @@
 ---
-id: pl.166.2920
-sigla: pl.166.life-of-st-hugh-of-rouen
+id: pl.166.2920.la
+work: pl.166.2920
 title: "Life of St. Hugh of Rouen"
-work: "Life of St. Hugh of Rouen"
 creator: "Baldric of Dol"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 166"
+authority-type: father
+edition: "PL 166"
 columns: "166"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2920.xml)"
 status: current
-anchors: "sigla.reference — {#pl.166.colN}"
+anchors: "migne-column — {#pl.166.colN}"
 ---
 
 # Life of St. Hugh of Rouen
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.166.colN}"
 **Author**: Baldric of Dol  
 **Series**: PL 166  
 **Columns**: 166  
-
 [166] {#pl.166.166}
 Vita S. Hugonis Rothomagensis
 VITA SANCTI HUGONIS ROTHOMAGENSIS EPISCOPI AUCTORE BALDRICO DOLENSI.(Edidit R. P. Arturus DU MONSTIER, Neustria pia, p. 282, ex ms. codice S. Vedasti Atrebatensis.)
@@ -83,5 +82,5 @@ XI. Suscepit Hugonem Rothomagus cum magno tripudio; et obviaverunt ei omnes cum 
 XII. Deinde, paucis evolutis diebus, mortuo patre, diversarum regionum convocato populo, indignum se esse episcopum, prae humilitate reputans, et proclamans, postquam per viginti sex annos, Rothomagensem rexerat Ecclesiam, licentia a populo suo accepta, Gemmeticum migravit: et ibi factus monachus archiepiscopalem exuit dignitatem. Ubi fere decennio in hoc carnis vixit exterminio, et germen regale seipsum deposuerat in totius utilitatis sterquilinio. Die quadam, matutinorum expleta solemnitate, beatus ille peculiares ex more celebrans orationes, remansit in ecclesia, lacrymis rigans pavimentum, precibus pulsans coelum; nudus pedes marmoris et hiemis despiciebat algores. Totus in coelo, nihil de terreno curabat incommodo. Febres igitur Hugonem aggressae sunt; quae illi mortem contiguam nuntiaverunt. Febribus igitur quatiebatur: sed quoniam ab itinere patrum aliquantulum coercebatur adhuc, angustiabatur. Desiderabat enim cum Apostolo, dissolvi et esse cum Christo. Accersiri tamen ad se mandavit abbatem, et fratres Gemmeticenses: vocavit etiam successorem suum, archiepiscopum Rothomagensem; quibus sui corporis dissolutionem praedixit, seque ipsorum orationibus commendavit. Munitus autem corporis et sanguinis Dominici perceptione, sed primum delibutus olei sancti liquore et aliis Christianae religionis insignibus, Deo spiritum reddidit: corpusculum quoque, sanctis operibus profligatum, pallida monachorum turba aromatibus condivit. Migravit autem saepe nominandus Hugo pridie Idus Aprilis, in confessione verae fidei et in consummatione verae religionis. Totus vero B. Hugonis conversationis et agonis cursus quaedam fuit Deo acceptabilis militia, quae mox in ipsa rutilare coepit pueritia. Fuit autem copiosus in eleemosynis, in praedicatione discretus et subtilis, amator paupertatis, continui conservator jejunii, alumnus, et vas honestum sobrietatis, contemptor totius carnalitatis. Obedientiam et humilitatem, duas videlicet sorores egregias, sibi conglutinatas praeelegit et peculiavit: et inter monachos Gemmeticos monachus mansuetissimus habitavit et dormivit. Multorum autem miraculorum patrator enituit, quae tamen semper esse abscondita voluit. Nos autem illa stylo celebriori digerenda dimisimus, manumque nostram quieti prospectantes, a tanta falce subtraximus. Vixit autem ille beatus annis septuaginta quatuor, semper militans in procinctu, duntaxat ut togam mereretur. Evolavit autem ad locum a Deo sibi destinatum senex plenusque dierum. Senectus est enim venerabilis, non diuturna, neque numero annorum computata, sed Deo placens et bene disposita. Fecerunt autem ei exsequias celebres et lugubres, grex flebilis et pupillus Rothomagensis et Gemmeticus, quos omnes paterno educaverat affectu; cum tamen scirent rationabiliter de eo magis gaudendum, quem Deus deorum vocaverat ad coelum, cujus regnum et imperium sine fine permanet in saecula saeculorum. Amen.
 
 
-[166] {#pl.166.166}
+[166] {#pl.166.166.2}
 Vide Notitiam litteroriam in Baldricum, supra, col. 1055, n. 7.

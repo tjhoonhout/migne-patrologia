@@ -1,17 +1,17 @@
 ---
-id: pl.184.5352
-sigla: pl.184.on-the-impurity-of-heart-and-body
+id: pl.184.5352.la
+work: pl.184.5352
 title: "On the Impurity of Heart and Body"
-work: "On the Impurity of Heart and Body"
 creator: "Guerric of Igny"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 184"
+authority-type: father
+edition: "PL 184"
 columns: "184–1110A"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5352.xml)"
 status: current
-anchors: "sigla.reference — {#pl.184.colN}"
+anchors: "migne-column — {#pl.184.colN}"
 ---
 
 # On the Impurity of Heart and Body
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.184.colN}"
 **Author**: Guerric of Igny  
 **Series**: PL 184  
 **Columns**: 184–1110A  
-
 [184] {#pl.184.184}
 De immunditia cordis et corporis
 DE FUGIENDA CORDIS ET CORPORIS IMMUNDITIA SERMO. 750 In illud Lucae XII, 35: Sint lumbi vestri praecincti, et lucernae ardentes in manibus vestris. Constat fere ex centonibus Patrum, praesertim Guerrici abbatis Igniacensis.

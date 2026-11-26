@@ -1,17 +1,17 @@
 ---
-id: pl.098.841
-sigla: pl.98.poem
+id: pl.098.841.la
+work: pl.098.841
 title: "Poem"
-work: "Poem"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 98"
+authority-type: father
+edition: "PL 98"
 columns: "98"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/841.xml)"
 status: current
-anchors: "sigla.reference — {#pl.98.colN}"
+anchors: "migne-column — {#pl.98.colN}"
 ---
 
 # Poem
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.98.colN}"
 **Author**: Uncertain author  
 **Series**: PL 98  
 **Columns**: 98  
-
 [98] {#pl.98.98}
 Carmen
 CARMEN INCERTI AUCTORIS DE CAROLO MAGNO ET Leonis pontificis maximi ad eumdem Carolum adventu. (Ex Canisio, Lectiones veteres.)

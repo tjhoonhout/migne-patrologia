@@ -1,17 +1,17 @@
 ---
-id: pl.143.4923
-sigla: pl.143.letter-to-berengar
+id: pl.143.4923.la
+work: pl.143.4923
 title: "Letter to Berengar"
-work: "Letter to Berengar"
 creator: "Frolland of Senlis"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 143"
+authority-type: father
+edition: "PL 143"
 columns: "143–1369A"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4923.xml)"
 status: current
-anchors: "sigla.reference — {#pl.143.colN}"
+anchors: "migne-column — {#pl.143.colN}"
 ---
 
 # Letter to Berengar
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.143.colN}"
 **Author**: Frolland of Senlis  
 **Series**: PL 143  
 **Columns**: 143–1369A  
-
 [143] {#pl.143.143}
 Epistola ad Berengarium
 FROLLANDI EPISTOLA AD BERENGARIUM.(Apud. ACHER. Spicil. II.)

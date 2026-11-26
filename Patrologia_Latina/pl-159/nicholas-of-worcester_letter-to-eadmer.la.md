@@ -1,17 +1,17 @@
 ---
-id: pl.159.7118
-sigla: pl.159.letter-to-eadmer
+id: pl.159.7118.la
+work: pl.159.7118
 title: "Letter to Eadmer"
-work: "Letter to Eadmer"
 creator: "Nicholas of Worcester"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 159"
+authority-type: father
+edition: "PL 159"
 columns: "159"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7118.xml)"
 status: current
-anchors: "sigla.reference — {#pl.159.colN}"
+anchors: "migne-column — {#pl.159.colN}"
 ---
 
 # Letter to Eadmer
@@ -19,28 +19,27 @@ anchors: "sigla.reference — {#pl.159.colN}"
 **Author**: Nicholas of Worcester  
 **Series**: PL 159  
 **Columns**: 159  
-
 [159] {#pl.159.159}
 Epistola ad Eadmerum
 NICOLAI EPISTOLA AD EADMERUM De primatu sedis Eboracensis in Scotia.(WARTHON, Anglia sacra. t. II, p. 234.)
 
 
-[0809A] {#pl.159.0809a}
+[809A] {#pl.159.809a}
 Electo per Dei gratiam in Sancti Andreae cathedram domino EDMERO, suus NICOLAUS ex adversis ad jucunditatem prosperis successibus tendere aeternam.
 In adversis quae te pati commemoras, patientia maxime necessaria est, deinde prudentia et industria ad evincendam gentis barbariem, quam nullo ingenio citius tuis moribus quam largitate dapsilitatis conciliare potes. Unde et beatus Petrus apostolus in instructionem sancti Clementis, quem sibi successorem statuit, inter caetera taliter admonuit: Charitatis recipiendae et habendae maximum erit fomentum, si frequenter inter vos communem cibum mensamque faciatis. Et post pauca: Propter quod communes facite cibos vestros cum iis qui secundum Deum fratres sunt. Per haec enim praecipue charitas comparatur. Nec mirum, si barbaries indomita alicujus gentis, his officiis emollita, ad moralitatem flectitur civilem, cum et ferocissimae rationisque expertes ferae, alimoniis humanisque attractibus delinitae, mansuescunt, in tantum ut hominum magis quam consodalium affectent belluarum societatem. Quapropter, ut amicus de amico sollicitus, suggero, suadeo, admoneo te, ut charissimum, quatenus supra vires etiam tuas dapsilitate et munerum largitate affectum omnium tibi comparare studeas, quia talibus officiis quam maxime effera corda gentisque indomitae barbariem ad tui amorem et sanam doctrinam ecclesiasticamque disciplinam suscipiendam emollire praevales. De his jam satis.
 
 
-[0809C] {#pl.159.0809c}
+[809C] {#pl.159.809c}
 De Eboracensis autem Ecclesiae primatu super Scotos, unde interrogasti, nulla est auctoritas, nulla ratio vel exemplum patet quod hoc astruat. Quippe cum Eboracensis Ecclesia fidem et doctrinam Christianitatis, nec non et pontificum consecrationem a Scotis saepenumero mutuaverit, Scoti vero ab ipsa nunquam, praeter quod in Thurgodum 1 actum est. Nam postquam Eboracenses a fide apostatantes, primum pontificem suum Paulinum a Cantia eis ordinatum expulerunt, Sanctus Aidanus Scotus et a Scotis destinatus et ordinatus, fidem Christi fideique sacramenta toti Northimbriae strenuus invexit. Deinde ejus successores Eboracensis Ecclesiae praesules 2 usque ad quartum omnes a Scotis ordinati, imbuti, et illi Ecclesiae destinati sunt.
 
 
-[0810A] {#pl.159.0810a}
+[810A] {#pl.159.810a}
 Unus etiam ex eis propter suam indiscretionem inutilis illi Ecclesiae judicatus, ab ipsis Scotis depositus est 3 . His omnibus sanctus Beda attestatur in Historia Anglorum. Praesulem vero seu doctorem aliquem Scotis destinatum vel ordinatum ab Eboraca nulla docet Historia, nec etiam fabula, praeter supradictum Thurgod. Cesset ergo Eboracensis Ecclesia primatum Scotiae sibi vindicando appetere; quem si haberet, cum praesul Sancti Andreae summus pontifex Scotorum appelletur, summus vero non est nisi qui super alios est; qui autem super alios episcopos est, quid nisi archiepiscopus est, licet barbaries gentis pallii 4 honorem ignoret? Si, inquam, super hunc, qui summus vocatur pontifex suae gentis, praelationem haberet praesul Eboracae, jam non tantum metropolitanus, imo primas esset alterius etiam regni. Quod nusquam legitur. De Eboracensis Ecclesiae suffraganeis quid ad vos? Alias sibi quaerat, non de vobis. Quod si tot invenire, quot se aestimat habere debuisse, non valet, sibi imputet; non aliena invadere attemptet. Suae quidem negligentiae ascribitur, imo et cupiditati, quod suffraganeorum rato numero caret, quippe cum regnum satis amplum et sufficiens tot episcopis sit. Sed praesules ipsius Ecclesiae, cupiditate possessionum illecti, magis in destruendis quam instituendis suffraganeis laboraverunt. Unde ipsa sola Ecclesia sex episcoporum parochias obtinens sibi vindicat; qui omnes certis Ecclesiis et cathedris discreti erant. Prima sedes Eboracae: secunda, ultra amnem Usae in Ecclesia Christi prope civitatem 5 ; tertia, apud Ripum 6 ; quarta, apud Beverlie 7 ; quinta, Haugustaldensis Ecclesia 8 ; sexta, Casa Candida 9 . Has omnes Ecclesias et earum parochias ipsa devorans, et in suum corpus trajiciens, sola obtinet. Vix duos sibi suffraganeos reliquit, videlicet Lindisfarnensem quae modo Dunholm dicitur, et Cumbrensem quam Joannes modo tenet. Pictorum 10 vero episcopi sedes, cujus mentionem sanctus Beda facit, ubi fuerit penitus ignoro. Ipse tamen octavus suffraganeus esse deberet. Plures vero nunquam habuit, sicut nec Lundomensis ullum, negligentia videlicet episcoporum et instabilitate gentis circa fidem saepius apostatantis.
 
 
-[0812A] {#pl.159.0812a}
+[812A] {#pl.159.812a}
 Ecce, quantum epistolari brevitate potui, de his certum te feci. Plura ore ad os intimarem valde necessaria. De tuo autem negotio audi consilium meum. Dissolve litigium 11 de te Cantiae et Eboracae, principumque Angliae Scotiaeque; et favore regis Scotorum apostolicum sacrandus expete. Negotium Ecclesiae tuae gentisque strenuus exsequere, nec, te praesulante, libertatem dignitatemque suam amittat. Quod si hoc tibi placet, cave ne per regem Angliae transitum facias, et ne Eboracensis Ecclesia hoc percipiat, ne impediatur conatus tuus. Ego vero paratus sum, quod etiam volo ut ipsi Scotorum regi dicas, quia, si necesse fuerit, in concilio Romano diratiocinare libertatem dignitatemque regni et Ecclesiae Scotorum ab Eboraca. Praeterea rogo et valde obsecro ut margaritas candidas, quantum poteris, mihi acquiras. Uniones etiam quascunque grossissimas acquirere potes, saltem quatuor mihi acquiri per te magnopere postulo. Si aliter non vales, saltem a rege, qui in hac re omnium hominum ditissimus est, pro munere expete. Vale.
 
 
-[159] {#pl.159.159}
+[159] {#pl.159.159.2}
 Turgodus prior Dunelmensis anno circiter 1107 electus est episcopus Santandreanus. Mota autem ab archiepiscopo Eboracensi controversia de subjectione Ecclesiae Santandreanae, dilata est aliquandiu consecratio. Consecratus demum est post medium annum 1109 (ipsis Augusti Kalendis juxta Mailrosensem) a Thoma Eboracensi jussu Henrici regis Angliae sine ulla subjectionis exactione, salvo tamen Ecclesiae utriusque jure. Scotiam reversus, Ecclesiam sexennio fere rexit. Orta demum inter ipsum et Scotos multiplici lite, Romam adeundi licentiam a rege petiit. Repulsam passus, in gravem animi moerorem incidit, et Dunelmum recedendi licentiam postulavit et obtinuit. Repatrians igitur, obiit in coenobio Weremuthensi anno 1115, prid. Kal. April., feria tertia, postquam sedisset annos 8, menses 2, dies 10. Ista Simeon Dunelmensis uberius refert lib. De gest. reg. Ang. p. 207, qui in designando obitus tempore nonnihil erravit. Anno enim 1115, prid. Kal. April. cum feria quarta componitur. Aidano successerunt Finanus, Colmannus et Tuda, Scoti omnes, et a Scotis ordinati; qui, quamvis Lindisfarnae sedem episcopalem collocaverint, totam tamen Northanimbriam, provinciam scilicet Eboracensem, rexerunt. His enim Lindisfarnae sedentibus, vacavit sedes Eboracensis annis circiter triginta. Vult Wilfridum Seniorem, qui sede sua saepius est deturbatus a regibus Northanimbriae. Expulso primitus Wilfrido anno 678, subrogatus est in sede Lindisfarnensi Eata, natione Scotus et abbas Mailrosensis. Hinc factum puto, quod Nicolaus Wilfridum a Scotis depositum fuisse asserat. Antistites Santandreani pallii usum ante annum 1472 non obtinuerunt. Deest in codice ms. civitatis nomen. Quaenam ista fuerit, haud facile augurari possum. Ecclesias quidem Wigorn. et Lincoln. sibi subjici debere archiep. Eborac. illo tempore contendebant. Utraque tamen proprium habuit episc. et obedientiam sedi Cant. praestitit tempore epist. istius scriptae. Ecclesia Ripensis unicum episcopum habuit, Eathedum scilicet quem de episcopatu suo Lindisiensi ab Ethelredo Merciorum rege depulsum Theodorus archiepiscopus Cantuariensis Ecclesiae Ripensi praefecit. Sedem episcopalem Beverlaci positam nusquam legi. Joannes tamen Eboracensis archiepiscopus, postquam Wilfridum Juniorem sui loco substitutum consecraverat, ab Eboraco recedens, reliquum vitae tempus Beverlaci exegit. Hinc natum Nicolao errorem puto. Antiquos dioecesis Hagulstadensis limites hodie nescimus. Certe partem dioeceseos atque ipsam sedem episcopalem dioecesis Dunelmensis devoravit. Altera pars in Eboraci ditionem transisse videtur. Episcopatus Hagulstadensis defecit in Tillerdo episcopo circa annum 821, auctore Ricardo Hagulstad lib. I, in fine. Sedem episcopalem Australium Pictorum Ninianus episcopus ad Candidam Casam primus fundavit, teste Beda lib. III, cap. 4. Nec sedem mutavit episcopatus, postquam, Pictis ejectis, regionem insedissent Angli; quibus primus episcopus institutus est Plectelmus circa annum 730, auctore eodem lib. V, cap. 24. Provincia enim Gallovidiensis, quae hodie pars Scotiae habetur, olim regibus Northumbriae, adeoque archiepiscopis Eboracensibus subjecta erat. Quin et episcopi Gallovidienses, longe post excussum ab incolis Anglorum jugum, Ecclesiae Eboracensis erant suffraganei. Anno enim 1176, Christianus, Candidae Casae episcopus, a Viviano pontificis Romani legato ad concilium Scotiae episcoporum vocatus, respondit episcopatum suum ad legeantiam Eboracensis archiepiscopi, qui eum in episcopum consecraverat, secundum antiquam utriusque consuetudinem pertinere, referente Joanne Bromton in Chronico p. 1111. Vacavit forte sedes per plures annos Eadmeri tempore. Unde factum ut parochiam Candidae Casae ab Eboracensi devoratam Nicolaus scribat. Parvo post tempore, post annum scilicet 1125. Thurstinus archiepiscopus Eboracensis Gilaldanum episcopum Candidae Casae consecravit. teste Thoma Stubbs, p. 1720. Pictos septentrionales et australes Beda memorat, illos ad fidem conversos a Columba presbytero, anno 565; istos multo ante tempore a Niniano episcopo, Hist. lib. III, cap. 4. Septentrionalium episcopum a Beda memoratum non memini: neque illi quid cum Eboracensibus archiepiscopis commune habuerunt. Australium autem episcopus non alius erat quam ille Candidae Casae Witternensis dictus, de quo in Annotatione superiori. Eadmerus ad episcopatum Santandreanum postulatus, consecrationis munus nunquam obtinuit. Ipse enim nimia Ecclesiae Cantuariensis, cujus erat monachus, veneratione ductus, Ecclesiam Santandreanam Cantuariensi subjicere et a Radulpho archiepiscopo consecrationem suscipere voluit. Contra Turstinus archiepiscopus Eboracensis Ecclesiam Scotiae ad jus suum spectare contendit. Alexander rex neutri Anglorum archiepiscopo Ecclesiam regni sui subdi voluit, et Eadmero ut Romam profectus consecrationem a papa obtineret, suasit. Nicolaus igitur regi morem gerendum, et Ecclesiae Scoticae libertatem asserendam monet. Sero nimis consilium amici prudentissimum Eadmerus admisit, quamobrem et dignitate excidit. Cautius rem gessit successor ipsius Robertus, qui ab ipso archiepiscopo Eboracensi sine ulla professionis subjectione consecrationis munus obtinuit.

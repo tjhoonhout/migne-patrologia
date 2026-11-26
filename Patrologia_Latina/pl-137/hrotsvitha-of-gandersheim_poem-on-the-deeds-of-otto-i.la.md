@@ -1,17 +1,17 @@
 ---
-id: pl.137.5859
-sigla: pl.137.poem-on-the-deeds-of-otto-i
+id: pl.137.5859.la
+work: pl.137.5859
 title: "Poem on the Deeds of Otto I"
-work: "Poem on the Deeds of Otto I"
 creator: "Hrotsvitha of Gandersheim"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 137"
+authority-type: father
+edition: "PL 137"
 columns: "137"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5859.xml)"
 status: current
-anchors: "sigla.reference — {#pl.137.colN}"
+anchors: "migne-column — {#pl.137.colN}"
 ---
 
 # Poem on the Deeds of Otto I
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.137.colN}"
 **Author**: Hrotsvitha of Gandersheim  
 **Series**: PL 137  
 **Columns**: 137  
-
 [137] {#pl.137.137}
 Carmen de gestis Oddonis I
 CARMEN DE GESTIS ODDONIS I IMPERATORIS.
@@ -62,5 +61,5 @@ Postquam rex regum, qui solus regnat in aevum Per se cunctorum transmutans tempo
 ( Versus plurimi exciderunt. ) Aeque 118 ferens 119 sceptrum capitis diademaque pulchrum ( An. 962. Febr. 2.) Atque sui cultus omnes regales amictus, Ornatus sed majoris 120 suscepit honoris Augusto summo pariter mox conbenedicta. Hactenus Oddonis famosi denique regis Gesta, licet tenui Musa cecini modulando. Nunc scribenda quidem constant, quae fecerat idem Augustus solium retinens in vertice rerum; Tangere quae vereor, qui femineo prohibebor Sexu; nec vili debent sermone revolvi, Qualiter invicti duro luctamine belli Obtinuit constructa locis castella marinis ( an. 963), Quae Beringarius conjunx possedit et ejus, Ac illum, juramento cogente peracto, Misit in exilium misera cum conjuge Willa ( an. 964); Qualiter et recti conpunctus acumine zeli Summum pontificem, quaedam perversa patrantem Ejus nec monitis dignantem cedere crebris, Sedis apostolicae fraudari fecit honore, Constituens alium, rectoris nomine dignum; Qualiter et regno tranquilla pace quieto Nostrates adiens, illic iterumque revertens ( an. 966), Necnon amborum retinens decus imperiorum, Ipsius prolem post illum jam venientem, Scilicet Oddonem, nutricis ab ubere regem, Ad fasces augustalis provexit honoris ( an. 967. Dec. 25.) Exemploque sui digne fecit benedici. Haec igitur nostris nequeunt exponier orsis, Sed quaerunt seriem longe sibi nobiliorem. Hinc ego 121 , tantarum prohibente gravedine rerum, Ultra non tendo; finem sed provide pono, Post haec incepto ne succumbam male victa. His ita finitis et summatim replicatis, Est ingens regis pietas oranda perennis, Qua pius augustos 122 praestet deducere nostros 123 Instantis vitae tempus feliciter omne, Et fultos semper cunctis ad vota secundis, Ecclesiae multos custodes servet in annos, [Vers. 1517.] Nobis solamen dantes clementius. Amen.
 
 
-[137] {#pl.137.137}
+[137] {#pl.137.137.2}
 i. c. herae. almie 1. ita Reuber. vestro 1. ita 2. si 1. ita 1. ita 2. digestum 1. ita legendum esse videtur; transcurre 1 transcurro 2. pomposis 1. verbis pomposis 2. ita 2. si 1. ita 1. vestrae Reuber. represensioni 1. ita recte edd. Hec, littera H rubra 1. i. e. mei. ita 1. et Schurzfleisch. scelerem corr. celerem 1. i. e. tui. ita 1 et Schurzfl. Audarem. perferre edd. ita 2, monitus proptus parare 1. ita corrigeto; Lugendo 1, Transcurrens correxit 2. Id est detracta aspectu regis. saxorum corr. saxonum 1. Justo correxit et edidit 2. populi Meib. dessidere corr. de sidere 1. Qui 1, correxit 2. augessit 1. Id est dignata est. Meib. versui huic sequentem praemittit. religali 1. An loco fuit? Praesens supra v. 49 usitatum dubium facit, utrum hic de vivo an de jam defuncto Brunone sermo sit. propria 1. ita restituo; commune 1 tardamine 2. Eadwardo. Aethelstano. milier 1 Ecgvina; mater Eadgithae fuit Aelfleda. Cf. Bedae Hist. Angl. III, 2-9. Cf. Willelmi Malmesb. et Ingulphi narrationes. habitus 1. fiere 1. Nullus erat 2. alienigenum 2. ita 2. regi fratris 1. Belike, e meridie civitatis Lippstadt. innumerosos 1. dolenti 2. ita 2. deteriores 1. ita 2. sedis 1. remebat 1. ita corrigo; Eua namque 1.--Quanam 2. ita corrigo; christi domino 1 et edd. ita 2. forte 1. v. me e. 2. Sudori. quis 1. Ottonem. II Sam. XXIV, 17. I. e. quidem. ita 2, mere 1. Prov. XI, 8. i. e. pietati. ita 1. et Schurzflei ε ch. ita 1 bene; h. e. et qui inventi sunt rei placiti scelerosi. condemnantur 2. ita 2 Iter 1. ita corrigo; Exoptans praestari veniae munus, sibi dux 1. Celtes emendat: Optans p. v. m. s. dulcis. Avarosque corr. Avaresque 1. Id est Ungri. Ottonis 1. vocem inserui; bene 2. Hoc loco codex non distinguit. ita 2. populi 1. ita 1 et Schurzfl. ita 2. Signo 1. Ita 2. subclinato 1. Deponens significatione passiva. Avo, Berengario I. ita 2. vox jam erasa, fuisse videtur dederat. Scil. plebs. Regii Lepidi. ita recte conjicit Joannis; demendat elis 1. demandans Elis edd. quonam sensu, nescio. ita 2. ab 1; cf. v. 548. ita 2. volebat 1. ita corr.; proserperet 1. bonis corr. binis 1. itabene 2. surua 1. etiam surda ferri posset. ita Reuber emendavit maturos 1. multum 2. tenebras 2. Id est Nam licet. hi duo versus desunt in edd. hi duo versus desunt in edd. Ottoni 1. Otto 1. compertus corr. compertis 1. dominam 1. mandat: clis 1; v. infra v. 651. Id est heram. ita 2 d. c. 1. hic codex non distinguit. hic codex non distinguit. ottoni 1. mutuendo 1. contrivit 2. facto 2. ottoni 1. ita 2. statuit 1. ita 1. statuit 2. ita 2. dolentum 1. ita 1. deceptum Celtes scripsit bene. finis folii 148. Quaternio proximus, quo res annorum 953, 954, 955, 956 et 957 descriptae erant, excidit (igitur 388 circiter versus ). Conclusio legationis vel epistolae Liudulfi victoris, ex Longobardia patri missae, cujus argumentum ex Ottonis responso discere licet. Ottonis et Mahthildis. posterga 1. ita 2. interiores 1. i. e. laeti; scilicet Liudulfum revisere, qui tamen die 6 Sept. ejus anni obiit. Hinc folia circiter sex, vel versus 290, res annorum 957, 958, 959, 960, 961 et 962 usque ad corronationem Ottonis Romanam exhibentes, exciderunt.--Lacunam hic sensit Reuber. Aeque ac Otto. Scilicet Aethelheidis una cum Ottone Romae imperiali corona redimita. majores corr. majoris 1. ergo corr. ego 1. ita corrigo; augustus 1. Scilicet Ottones.

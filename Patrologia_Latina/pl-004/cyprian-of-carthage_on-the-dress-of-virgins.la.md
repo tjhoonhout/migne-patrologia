@@ -1,25 +1,24 @@
 ---
-id: pl.004.3749
-sigla: pl.4.on-the-dress-of-virgins
+id: pl.004.3749.la
+work: pl.004.3749
 title: "On the Dress of Virgins"
-work: "On the Dress of Virgins"
 creator: "Cyprian of Carthage"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 4"
-columns: "4–0464B"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 4"
+columns: "4–464B"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3749.xml)"
 status: current
-anchors: "sigla.reference — {#pl.4.colN}"
+anchors: "migne-column — {#pl.4.colN}"
 ---
 
 # On the Dress of Virgins
 
 **Author**: Cyprian of Carthage  
 **Series**: PL 4  
-**Columns**: 4–0464B  
-
+**Columns**: 4–464B  
 [4] {#pl.4.4}
 De habitu virginum
 173 LIBER DE HABITU VIRGINUM.
@@ -28,270 +27,270 @@ De habitu virginum
 ARGUMENTUM.
 
 
-[0439A] {#pl.4.0439a}
+[439A] {#pl.4.439a}
 Pontius in vita D. Cypriani paucis hujus libri argumentum complectitur: « Quis, inquit, virgines ad congruentem pudicitiae disciplinam et habitum sanctimonia dignum, velut fraenis quibusdam lectionis Dominicae coerceret? » Primum, ut paulo fusius argumentum explicem, disciplinae encomium celebrat, et ejus utilitatem Scripturis comprobat, deinde, gloriam, decus et merita virginitatis, et earum quae virginitatem suam Christo voverant et dicaverant prosecutus, continentiam non in sola carnis integritate, sed et in cultus et ornatus honore docet consistere: neque vero divitias superfluam cultus curam excusare apud eas quae jam saeculo renuntiaverant; quin potius, cum moderandum justo fine cultum praescribat nuptis foeminis Apostoli, multo id magis observare virginem oportere; etsi itaque locupletes sint, cogitare debere utendum quidem divitiis, sed ad bonas artes, ad illa quae praecepit Deus, expendendas nempe in pauperes. Post haec, ornamentorum ac vestium insignia prostitutis potius feminis convenire quam virginibus, docet ex Apoc.; ex Isaiae quoque III cap., quam Deum offendant tam varia, tam sumptuosa muliebria ornamenta deducit. Atque adeo, a superfluo ornatu ad fucorum diversa genera transitum faciens, non virginibus dumtaxat, sed et nuptis illa prorsus interdicit, utpote quae impune laturae non sint, quod facturam Dei reformare, transfigurare et adulterare nitantur. Porro etiam illa virginibus interdicit quae negligentia in usum venerant, tum nuptiis ne intersint, tum ut promiscuas balneas non adeant. Brevi denique epilogo, quid boni contineat continentiae virtus, quove malo careat, tribus, quod aiunt, verbis prosecutus, librum hoc epiphonemate concludit: « Durate fortiter, spiritaliter pergite, pervenite feliciter; tantum mementote tunc nostri cum incipiet in vobis virginitas honorari. » [PAMELIUS.]
 
 
-[0440B] {#pl.4.0440b}
+[440B] {#pl.4.440b}
 2 I. Disciplina custos spei, retinaculum fidei, dux itineris salutaris, fomes ac nutrimentum bonae indolis, magistra virtutis, facit in Christo manere semper ac jugiter Deo vivere et ad promissa 3 coelestia et ad divina praemia pervenire. Hanc et sectari salubre est, et aversari ac negligere lethale. In Psalmis loquitur Spiritus sanctus 4 : Continete disciplinam, ne forte irascatur Dominus, et pereatis a 5 via recta, 6 cum exarserit cito 7 ira ejus super vos (Psal. II, 12) . Et iterum: Peccatori autem dixit Deus. Ad quid 8 exponis justificationes meas, et assumis testamentum meum per os tuum? Tu autem odisti disciplinam et abjecisti sermones meos retro 9 (Psal. XLIX, 16, 17) . Et denuo legimus: Disciplinam qui abjicit, infelix est (Sap. III, 11) . Et de Salomone mandata Sapientiae monentis accepimus: Fili, ne neglexeris disciplinam Domini, nec defeceris ab eo correptus; quem enim diligit Deus corripit 10 (Prov. III, 11, 12) . Si autem Deus quem diligit corripit et ad hoc corripit ut emendet, fratres quoque, et maxime sacerdotes, non oderunt sed diligunt eos quos corripiunt ut emendent. quando et Deus per Hieremiam ante praedixerit et tempora nostra significaverit dicens: Et dabo vobis pastores secundum cor meum, et pascent vos pascentes cum disciplina (Hier. III, 15) .
 
 
-[0441B] {#pl.4.0441b}
+[441B] {#pl.4.441b}
 11 II. Quod si in Scripturis sanctis frequenter et ubique disciplina praecipitur, et fundamentum omne religionis ac fidei de observatione ac timore profiscitur, quid cupidius appetere, quid magis velle ac tenere nos convenit, quam ut, radicibus fortius fixis, et domiciliis nostris super petram robusta mole solidatis, inconcussi ad procellas et turbines saeculi stemus, ut ad Dei munera per divina praecepta veniamus, considerantes pariter ac scientes quod templa Dei sint membra nostra, ab omni faece contagionis antiquae lavacri vitalis 12 sanctificatione purgata, nec violari ea aut pollui fas sit, quando qui violat et ipse violetur. Eorum nos templorum cultores et antistites sumus. Serviamus illi cujus esse jam coepimus. Paulus in Epistolis suis dicit 13 quibus nos ad curricula vivendi per divina magisteria formavit: Non estis vestri. Empti enim estis pretio magno 14 . Clarificate 15 et portate Deum in corpore vestro (I Cor. VI, 19, 20) Clarificemus et portemus Deum puro et mundo corpore et observatione meliore; et qui per sanguinem Christi redempti 16 sumus, per omnia servitutis obsequia Redemptoris imperio pareamus, demusque operam ne quid immundum et profanum templo Dei inferatur, ne offensus sedem quam inhabitat derelinquat. Sospitantis 17 Domini verba sunt et docentis, curantis pariter et monentis: Ecce, inquit, sanus factus es, jam noli peccare, ne quid tibi deterius fiat (Joan. V, 14) . Dat vivendi tenorem, dat innocentiae legem, postquam contulit sanitatem; nec habenis liberis et solutis vagari postmodum patitur, sed ipsis potius quibus sanatus fuerat mancipato gravius comminatur, quod sit scilicet minor culpa deliquisse ante cum necdum nosses disciplinam Dei, nulla sit venia 18 ultra delinquere postquam Deum nosse coepisti. Et quidem hoc tam viri quam mulieres, tam pueri quam 174 puellae, sexus omnis atque omnis aetas observet, et curet, pro religione et fide quam Deo debet, ne quod sanctum et purum de Domini dignatione percipitur, minus sollicito timore teneatur.
 
 
-[0443A] {#pl.4.0443a}
+[443A] {#pl.4.443a}
 19 III. Nunc nobis ad virgines sermo est; quarum quo sublimior gloria est, major et cura est. Flos est ille 20 ecclesiastici germinis, decus atque ornamentum gratiae spiritalis, laeta indoles, laudis et honoris opus integrum atque incorruptum, Dei imago respondens ad sanctimoniam Domini, illustrior portio gregis Christi. Gaudet 21 per illas atque in illis largiter floret Ecclesiae matris gloriosa foecunditas; quantoque plus copiosa virginitas numero suo addit, tanto plus gaudium matris 22 augescit. Ad has loquimur, has adhortamur affectione potius quam potestate; non quod, extremi et minimi 23 et humilitatis nostrae admodum conscii, aliquid 24 ad censuram licentiae vindicemus, sed quod 25 , ad sollicitudinem 26 magis cauti 27 , ptus de diaboli infestatione timeamus.
 
 
-[0443B] {#pl.4.0443b}
+[443B] {#pl.4.443b}
 28 IV. Neque enim inanis haec cautio est et vana formido quae ad salutis viam consulit, quae Dominica et vitalia praecepta custodit, ut quae se Christo dicaverint, et a carnali concupiscentia recedentes tam carne quam mente se Deo voverint, consumment opus suum magno praemio destinatum, nec ornari jam aut placere cuiquam nisi domino suo studeant, a quo et mercedem virginitatis expectant, dicente ipso: Non omnes capiunt verbum, sed illi quibus datum est. Sunt enim spadones qui ex utero matris sic nati sunt, et sunt spadones qui coacti sunt ab hominibus, et sunt spadones qui se ipsos castraverunt propter regnum coelorum (Matth. XIX, 11, 12) . Denuo quoque per hanc Angeli vocem continentiae munus ostenditur, virginitas praedicatur: Hi sunt qui cum mulieribus se non coinquinaverunt. Virgines enim permanserunt. Hi sunt qui sequuntur Agnum quocumque ierit (Apoc. XIV, 4) . Neque enim tantum masculis continentiae gratiam 29 Dominus repromittit et feminas praeterit, sed, quoniam femina viri portio est et ex eo sumpta atque formata est, in Scripturis fere omnibus ad protoplastum Deus loquitur, quia sunt duo in carne una et in masculo simul significatur et femina.
 
 
-[0444B] {#pl.4.0444b}
+[444B] {#pl.4.444b}
 30 V. Quod si Christum continentia sequitur, et regno Dei virginitas destinatur, quid est illis cum terreno cultu et cum ornamentis, quibus dum hominibus placere gestiunt, Deum offendunt, non cogitantes esse praedictum: Qui hominibus placent confusi sunt, quoniam Deus nihil fecit illos (Psal. LII, 6) , et Paulum quoque gloriose et sublimiter praedicasse 31 : Si hominibus placere vellem 32 , Christi servus non essem (Gal. I, 10) . Continentia vero et pudicitia non in sola carnis integritate consistit, sed etiam in cultus et ornatus honore pariter ac pudore, ut, secundum Apostolum, quae innupta est sancta sit et corpore et spiritu. Instruit nos Paulus et docet dicens 33 : Coelebs cogitat ea quae sunt Domini, quomodo placeat Deo: qui autem matrimonium contraxit, cogitat ea quae sunt mundi hujus, quomodo placeat uxori. Sic et virgo et mulier innupta cogitat ea quae sunt Domini, ut sit sancta et corpore et spiritu (I Cor. VII, 32-34) . Virgo non esse tantum sed et intelligi debet et credi. Nemo cum virginem viderit 34 , dubitet an virgo sit. Parem te integritas in omnibus praestet, nec bonum mentis corporis cultus infamet. Quid ornata, quid compta procedit, quasi maritum aut habeat aut quaerat? Timeat potius placere, si virgo est, nec periculum sui appetat quae ad meliora et divina se servat. Quae virum non habent, cui placere se simulent, integrae et purae non tantum corpore sed etiam spiritu perseverent. Neque enim fas est virginem ad speciem formae suae comi aut de carne et de ejus 175 pulchritudine gloriari, cum nulla sit illi magis quam adversus carnem colluctatio et vincendi corporis ac domandi obstinata certatio.
 
 
-[0445B] {#pl.4.0445b}
+[445B] {#pl.4.445b}
 35 VI. Paulus forti ac sublimi voce proclamat: Mihi autem absit gloriari nisi in cruce Domini nostri Jesu Christi, per quem mihi mundus crucifixus est, et ego mundo. (Gal. VI, 14) : et virgo in Ecclesia de specie carnis ac de corporis pulchritudine gloriatur! Addit Paulus et dicit: Qui enim sunt Christi, carnem suam crucifixerunt cum vitiis et concupiscentiis (Gal. V, 24) : et quae se concupiscentiis carnis et vitiis renuntiasse profitetur, in iisdem quibus renuntiaverat, invenitur! Deprehenderis virgo, detegeris. Aliud esse te jactas, et aliud affectas. Maculis te concupiscentiae carnalis aspergis 36 , cum integritatis candidata sis et pudoris. Clama, inquit Esaiae Deus: Omnis caro faenum, et omnis claritas ejus ut flos foeni. Aruit foenum, et flos decidit: sermo autem Domini manet in aeternum (Isa. XL, 6-8.) Neminem christianum decet, et maxime virginem non decet, claritatem ullam computare 37 carnis et honorem, sed solum appetere sermonem 38 Dei, bona in aeternum mansura complecti. Aut si in carne sit gloriandum, tunc plane quando in nominis 39 confessione cruciatur, quando fortior femina viris torquentibus invenitur, quando ignes aut cruces aut ferrum aut bestias patitur ut coronetur. Illa sunt carnis pretiosa monilia, illa corporis ornamenta meliora.
 
 
-[0446A] {#pl.4.0446a}
+[446A] {#pl.4.446a}
 40 VII. Sed sunt aliquae divites et facultatum ubertate locupletes, quae opes suas praeferant et se bonis suis uti debere contendant. Sciant primo illam divitem esse quae in Deo dives est, illam esse locupletem quae locuples in Christo est, bona illa esse quae sunt spiritalia, divina, coelestia, quae nos ad Deum ducant, quae nobiscum apud Deum perpetua possessione permaneant. Caeterum, quaecumque terrena sunt in saeculo accepta et hic cum saeculo remansura 41 , tam contemni debent quam mundus ipse contemnitur, cujus pompis et deliciis jam tunc renuntiavimus cum meliore transgressu ad Deum venimus. Joannes nos excitat et hortatur spiritali et coelesti voce contestans: Nolite, ait, diligere mundum neque ea quae in mundo sunt 42 . Si quis dilexerit mundum, non est charitas Patris in illo; quoniam omne quod in mundo est, concupiscentia carnis est, et concupiscentia oculorum, et ambitio saeculi, quae non est a Patre, sed ex concupiscentia saeculi. Et mundus transibit et concupiscentia ejus. Qui autem fecerit voluntatem Dei, manet 43 in aeternum, quomodo et Deus manet in aeternum. (I Joan. II, 15-17) . Aeterna igitur et divina sectanda sunt, et omnia de Dei voluntate facienda sunt, ut Domini nostri vestigia et magisteria divina sectemur 44 , qui monuit et dixit: Non descendi de coelo ut faciam voluntatem meam, sed voluntatem ejus qui me misit (Joa. VI, 38) . Quod si non est major domino suo servus et liberatori debet obsequium 45 liberatus, qui esse cupimus christiani, debemus quod Christus dixit et fecit imitari. Scriptum est, et legitur et auditur et in exemplum nostri Ecclesiae ore celebratur: Qui dicit se in Christo manere debet quomodo ille ambulavit et ipse ambulare (I Joan. II, 6) . Ambulandum est igitur vestigiis paribus, aemula ingressione nitendum est. Tunc respondet 46 ad fidem nominis sectatio veritatis, et credenti praemium datur 47 si quod creditur et geratur.
 
 
-[0447B] {#pl.4.0447b}
+[447B] {#pl.4.447b}
 48 VIII. Locupletem te dicis et divitem. Sed divitiis tuis Paulus occurrit, et ad cultum atque ornatum tuum justo fine moderandum sua voce praescribit: Sint, inquit, mulieres cum verecundia et pudicitia componentes se, non in tortis crinibus, neque auro, neque margaritis, aut veste pretiosa, sed ut decet mulieres promittentes castitatem per bonam conversationem (I Tim. II, 9) .176 Item Petrus ad haec eadem praecepta consentit et dicit: Sit in muliere non exterior ornamenti aut auri aut vestis cultus, sed cultus cordis (I Pet. III, 3-4) . Quod si illi mulieres quoque admonent coercendas et ad ecclesiasticam disciplinam religiosa observatione moderandas quae excusare cultus suos soleant per maritum 49 , quanto id magis observare virginem fas est, cui nulla ornatus sui competat venia, nec derivari in alterum possit mendacium culpae 50 , sed sola ipsa remaneat in crimine.
 
 
-[0448A] {#pl.4.0448a}
+[448A] {#pl.4.448a}
 51 IX. Locupletem te dicis et divitem. Sed non omne quod potest debet et fieri, nec desideria prolixa et de saeculi ambitione nascentia ultra honorem ac pudorem virginitatis extendi, cum scriptum sit: Omnia licent, sed non omnia expediunt; omnia licent, sed non omnia aedificant (I Cor. X, 23) . Caeterum, si tu te sumptuosius comas, et per publicum notabiliter incedas, oculos in te juventutis illicias, suspiria adolescentium post te trahas, concupiscendi libidinem nutrias, suspirandi fomenta succendas, ut, etsi ipsa non pereas, alios tamen perdas, et velut gladium te et venenum videntibus praebeas, excusari non potes quasi mente casta sis et pudica. Redarguit te cultus improbus et impudicus ornatus, nec computari jam potes inter puellas et virgines Christi, quae sic vivis ut possis adamari.
 
 
-[0448B] {#pl.4.0448b}
+[448B] {#pl.4.448b}
 52 X. Locupletem te dicis et divitem. Sed jactare divitias suas virginem non decet, cum dicat Scriptura divina: Quid nobis profuit superbia, aut quid divitiarum jactatio 53 contulit nobis? transierunt omnia illa tamquam umbra (Sap. V, 8) ; et Apostolus rursum moneat et dicat: Et qui emunt sic sint quasi non ementes, et qui possident quasi non possidentes, et qui hoc mundo utuntur, quasi non utantur 54 . Praeterit enim figura hujus mundi (I Cor. VII, 30, 31) . Petrus etiam, cui oves suas Dominus pascendas tuendasque commendat, super quem posuit et fundavit Ecclesiam 55 , aurum quidem sibi esse et argentum negat (Act. III, 6) , sed esse se dicit Christi gratia divitem, esse fide ejus et virtute locupletem, quibus multa magnalia cum miraculo faceret, quibus ad gratiam gloriae bonis 56 spiritalibus abundaret. Has opes, has divitias possidere non potest quae se divitem saeculo mavult esse quam Christo.
 
 
-[0449A] {#pl.4.0449a}
+[449A] {#pl.4.449a}
 57 XI. Locupletem te dicis et divitem, et utendum putas iis quae possidere te Deus voluit. Utere, sed ad res salutares; utere, sed ad bonas artes 58 ; utere, sed ad illa quae Deus praecipit, quae Dominus ostendit. Divitem te sentiant pauperes, locupletem te sentiant indigentes; patrimonio tuo Deo foenera: Christum ciba. Ut virginitatis perferre gloriam liceat, ut ad Domini praemia venire contingat, multorum precibus exora. Commenda illic thesauros tuos ubi fur nullus effodiat, quo nullus insidians grassator irrumpat. Possessiones tibi sed coelestes magis compara, ubi fructus tuos juges ac perennes et ab omni contactu injuriae saecularis immunes 59 nec rubigo atterat, nec grando caedat, nec sol urat, nec pluvia corrumpat. Nam delinquis et hoc ipso in Deum, si ad hoc tibi ab illo divitias datas credis ut illis non salubriter perfruaris. Nam et vocem Deus homini dedit 60 , et tamen non sunt idcirco 61 amatoria cantanda nec turpia; et ferrum esse ad culturam terrae Deus voluit, nec homicidia sunt idcirco facienda; aut quia thura et merum et ignem Deus instituit, sacrificandum est inde idolis; vel quia abundant pecudum greges in agris tuis, victimas et hostias diis immolare debebis. Alioqui tentatio est patrimonium grande, nisi ad usus bonos census operetur, ut patrimonio 62 suo unusquisque locupletior magis redimere debeat quam augere delicta.
 
 
-[0450A] {#pl.4.0450a}
+[450A] {#pl.4.450a}
 63 XII. Ornamentorum ac vestium insignia et lenocinia formarum 177 non nisi prostitutis et impudicis feminis congruunt, et nullarum fere pretiosior cultus est quam quarum pudor vilis est. Sic in Scripturis sanctis, quibus nos instrui Dominus voluit et moneri, describitur civitas meretrix, compta pulchrius et ornata, et cum ornamentis suis ac propter ipsa potius ornamenta peritura. Et venit, inquit, unus ex septem Angelis habentibus phialas septem, et aggressus est me dicens: Veni, ostendam tibi damnationem meretricis magnae sedentis super aquas multas, cum qua fornicati sunt reges terrae. Et duxit me in spiritu. Et vidi mulierem sedentem super bestiam; et mulier illa amicta erat pallio purpureo 64 et coccineo, et adornata erat auro et lapidibus pretiosis et margaritis, tenens poculum in manu sua plenum execrationum et immunditiae 65 et fornicationis totius terrae (Apoc. XVII, 1-4) . Fugiant 66 castae virgines et pudicae incestarum cultus, habitus impudicarum, lupanarium insignia, orna menta meretricum.
 
 
-[0450B] {#pl.4.0450b}
+[450B] {#pl.4.450b}
 67 XIII. Clamat etiam Spiritu sancto plenus Esaias, et filias Sion auro et argento ac veste corruptas increpat et objurgat perniciosis opibus affluentes et a Deo 68 per saeculi delicias recedentes: Exaltatae sunt, ait, filiae Sion, et ambulaverunt alto collo 69 , et nutu oculorum et incessu pedum trahentes tunicas, et pedidibus simul ludentes. Et humiliabit Deus principales filias Sion, et revelabit Dominus habitum earum, et auferet Dominus gloriam vestis illarum et ornamenta earum et crines et cincinnos et lunulas et discriminalia et armillas et botronatum et dextralia et annulos et inaures et serica contexta cum auro et hyacintho. Et erit pro odore suavitatis pulvis, et pro cingulo reste cingeris, et pro ornamento capitis aureo calvitium habebis 70 (Isa. III, 16-24) . Hoc Deus culpat, hoc denotat. Hinc corruptas esse virgines, hinc a cultu vero atque divino descivisse pronuntiat. Exaltatae ceciderunt 71 , comptae turpitudinem foeditatemque meruerunt. Sericum et purpuram 72 indutae Christum induere non possunt. Auro et margaritis et monilibus adornatae ornamenta cordis ac pectoris perdiderunt. Quis non id execretur et fugiat quod alii fuerit exitio 73 ? quis id appetat et assumat quod ad necem alterius pro gladio fuerit et telo? Si hausto poculo moreretur ille qui biberat, venenum scires esse quod ille potavit. Si, accepto cibo, qui acceperat interiret, scires esse lethale quod acceptum potuit occidere, nec ederes inde nec biberes unde interiissc alios ante conspiceres. Nunc quanta ignorantia veri 74 est, animi quanta dementia, id velle quod et nocuerit semper et noceat, et putare quod inde ipsa non pereas unde alios periisse cognoscas!
 
 
-[0452A] {#pl.4.0452a}
+[452A] {#pl.4.452a}
 75 XIV. Neque enim Deus coccineas aut purpureas oves fecit, aut herbarum succis et conchyliis tingere et colorare Ianas docuit, nec distinctis auro lapillis et margaritis contexta serie et numerosa compage digestis monilia instituit, quibus cervicem quam fecit absconderes, ut operiatur illud quod Deus in homine formavit, et conspiciatur id desuper quod diabolus adinvenit. An vulnera inferri auribus Deus voluit, quibus innocens adhuc infantia et mali saecularis ignara crucietur, ut postea de aurium cicatricibus et cavernis pretiosa grana dependeant, gravia etsi non suo pondere, mercium tamen 76 quantitate? Quae omnia peccatores 77 et apostatae angeli suis artibus prodiderunt quando, ad terrena contagia devoluti, a coelesti vigore recesserunt. Illi et oculos circumducto nigrore fucare et genas mendacio ruboris inficere et mutare adulterinis 78 coloribus crinem et expugnare omnem oris et capitis veritatem corruptelae suae impugnatione docuerunt.
 
 
-[0454A] {#pl.4.0454a}
+[454A] {#pl.4.454a}
 79 XV. Et quidem isto in loco, pro timore 178 quem nobis fides suggerit, pro dilectione quam fraternitas exigit, non virgines tantum aut viduas, sed et nuptas puto et omnes omnino feminas admonendas quod opus Dei et factura ejus et plastica adulterari nullo modo debeat adhibito flavo colore 80 , vel nigro pulvere, vel rubore 81 , aut quolibet denique lineamenta nativa corrumpente medicamine. Dicit Deus 82 : Faciamus hominem ad imaginem et similitudem nostram. (Gen. I, 26) . Et audet quisquam mutare et convertere quod Deus fecit? Manus Deo inferunt quando id quod ille formavit reformare et transfigurare contendunt, nescientes quia opus Dei est omne quod nascitur, diaboli quodcumque mutatur 83 . Si quis pingendi artifex vultum alicujus et speciem et corporis qualitatem aemulo colore signasset, et, signato jam consummatoque simulacro, manus alius inferret, ut jam formata, jam picta quasi peritior reformaret, gravis prioris artificis injuria et justa indignatio videretur. Tu te existimas impune laturam tam improbae temeritatis audaciam, Dei artificis offensam? Ut enim impudica circa homines et incesta fucis lenocinantibus non sis, corruptis violatisque quae Dei sunt, pejor adultera detineris. Quod ornari te putas, quod putas comi, impugnatio est ista divini operis, praevaricatio est veritatis 84 .
 
 
-[0455B] {#pl.4.0455b}
+[455B] {#pl.4.455b}
 85 XVI. Monentis Apostoli vox est: Expurgate vetus fermentum, ut sitis nova conspersio, sicut estis azymi 86 . Nam et pascha nostrum immolatus est Christus. Itaque festa celebremus 87 , non in fermento vetere, neque in fermento malitiae et nequitiae, sed in azymis sinceritatis et veritatis (I Cor. V, 7) . Num sinceritas perseverat et veritas quando quae sincera sunt polluuntur colorum adulteriis 88 , et adulterinis medicaminum fucis 89 in mendacium vera mutantur? Dominus tuus dicit: Non potes facere capillum unum album aut nigrum (Matth. V, 36) : et tu ad vincendam Domini tui vocem vis te esse potiorem? Audaci conatu et sacrilego contemptu crines tuos inficis, malo praesagio futurorum capillos jam tibi flammeos auspicaris, et peccas, proh nefas! capite 90 , id est corporis parte meliore. Et cum scriptum sit de Domino: Caput autem ejus et capilli erant albi velat lana aut nix (Apoc. I, 14) , tu execraris canitiem, detestaris alborem qui sit ad Domini caput similis.
 
 
-[0456A] {#pl.4.0456a}
+[456A] {#pl.4.456a}
 91 XVII. Non metuis, oro, quae talis es, ne cum resurrectionis dies venerit, artifex tuus te non recognoscat, ad sua praemia et promissa venientem removeat et excludat, increpans vigore censoris et judicis dicat: Opus hoc meum non est, nec imago nostra est. Cutem falso medicamine polluisti, crinem adultero colore mutasti, expugnata est mendacio facies, figura corrupta est, vultus alienus est. Deum videre non poteris, quando oculi tui non sunt quos Deus fecit, sed quos diabolus infecit. Illum tu sectata es, rutilos atque depictos oculos serpentis imitata es, de inimico tuo compta, cum illo pariter et arsura. Haec, oro, cogitanda non sunt Dei servis? non die semper ac nocte metuenda? Viderint quid sibi nuptae per placendi studium de conjugum solatio blandiantur; quos dum in excusationem suam proferunt, ad societatem criminosae consensionis adsciscunt. Virgines certe, quibus hic sermo nunc consulit, quae se ejusmodi artibus compserint, inter virgines non putem debere numerari, sed tamquam contactas oves et morbidas pecudes 92 a sancto et puro grege virginitatis arceri, ne contagio suo caeteras polluant dum simul degunt, ne perdant alias quaecumque perierunt.
 
 
-[0457A] {#pl.4.0457a}
+[457A] {#pl.4.457a}
 93 XVIII. Et quoniam continentiae bonum 94 quaerimus, perniciosa quaeque et infesta vitemus 95 . Nec illa praetereo quae, dum 179 negligentia in usum veniunt, contra pudicos et sobrios mores licentiam sibi de usurpatione fecerunt. Quasdam non pudet nubentibus interesse, et in illa lascivientium libertate sermonum colloquia incesta miscere, audire quod non decet, quod non licet 96 dicere, observari et esse praesentes inter verba turpia et temulenta convivia quibus libidinum fomes accenditur, sponsa ad patientiam stupri, ad audaciam sponsus animatur. Quis illi in nuptiis locus est cui 97 animus ad nuptias non est, aut voluptaria 98 illic et laeta esse quae possunt ubi et studia et vota diversa sunt? Quid illic discitur, quid videtur? Quantum a proposito suo virgo deficit, quando pudica quae venerat impudica discedit? Corpore licet virgo ac mente permaneat, oculis, auribus, lingua minuit illa quae habebat.
 
 
-[0458A] {#pl.4.0458a}
+[458A] {#pl.4.458a}
 99 XIX. Quid vero quae promiscuas balneas adeunt, quae oculis ad libidinem curiosis pudori ac pudicitiae corpora dicata prostituunt? quae cum viros atque a viris nudae vident turpiter ac videntur, nonne ipsae illecebram vitiis praestant? nonne ad corruptelam et injuriam suam desideria praesentium sollicitant et invitant? Viderit, inquis, qua illuc mente quis veniat, mihi tantum reficiendi corpusculi cura est et lavandi. Non te purgat ista 100 defensio, nec lasciviae et petulantiae crimen excusat. Sordidat lavatio, ista non abluit, nec emundat membra, sed maculat. Impudice tu neminem conspicis, sed ipsa conspiceris impudice. Oculos tuos turpi oblectatione non polluis; sed, dum oblectas alios, ipsa pollueris. Spectaculum de lavacro facis. Theatro 101 sunt foediora quo convenis. Verecundia illic omnis exuitur, simul cum amictu vestis honor corporis ac pudor ponitur, denotanda et contrectanda virginitas revelatur. Jam nunc considera an, cum vestita es, verecunda sis inter viros talis cui ad inverecundiam proficit audacia nuditatis.
 
 
-[0459A] {#pl.4.0459a}
+[459A] {#pl.4.459a}
 102 XX. Sic ergo frequenter Ecclesia virgines suas plangit, sic ad infames earum ac detestabiles fabulas ingemiscit, sic flos virginum extinguitur, honor continentiae ac pudor caeditur 103 , gloria omnis ac dignitas profanatur! Sic se expugnator inimicus per artes suas inserit; sic insidiis per occulta fallentibus diabolus obrepit. Sic, dum ornari cultius, dum liberius evagari virgines volunt, esse virgines desinunt, furtivo dedecore corruptae, viduae antequam nuptae, non mariti sed Christi adulterae; quam fuerant praemiis ingentibus virgines destinatae, tam magna supplicia pro amissa virginitate sensurae.
 
 
-[0459B] {#pl.4.0459b}
+[459B] {#pl.4.459b}
 104 XXI. Audite itaque me 105 , virgines, ut parentem; audite, quaeso, vos timentem pariter ac monentem; audite utilitatibus et commodis vestris fideliter consulentem. Estote tales quales vos Deus artifex fecit: estote tales quales vos manus Patris instituit: maneat in vobis facies incorrupta, cervix pura, forma sincera. Non inferantur auribus vulnera, nec brachia includat aut colla de armillis et monilibus catena pretiosa; sint a compedibus aureis pedes liberi, crines nullo colore fucati, oculi conspiciendo Deo digni. Celebrentur lavacra cum feminis, quarum inter vos pudica 106 lavatio est. Nuptiarum festa improba et convivia lasciva 107 vitentur, quorum periculosa contagio est. Vince vestem, quae virgo es: vince aurum, quae carnem vincis et saeculum. Non est ejusdem 108 non posse a majoribus vinci et imparem minoribus inveniri. Arcta 109 et angusta est via quae ducit ad vitam (Matth. VII, 14) durus et arduus 110 est limes qui tendit ad gloriam (Ib. 13) . Per hunc viae limitem martyres pergunt, eunt virgines, justi quique gradiuntur. Lata et spatiosa itinera vitate. Lethales illic illecebrae et mortiferae voluptates.180 Illic diabolus blanditur ut fallat, arridet ut noceat, illicit ut occidat. Primus, cum centeno, martyrum fructus est, secundus, sexagenarius, vester est. Ut apud martyres 111 non est carnis et saeculi cogitatio, nec parva et levis et delicata congressio, sic et in vobis, quarum ad gratiam 112 merces secunda est, sit et virtus ad tolerantiam proxima. Non est ad magna facilis ascensus. Quem sudorem perpetimur, quem laborem, cum conamur ascendere colles et vertices montium? Quid, ut ascendamus ad coelum? Si praemium pollicitationis attendas, minus est quod laboras. Immortalitas perseveranti 113 datur, perpetua vita promittitur, regnum Dominus pollicetur.
 
 
-[0461A] {#pl.4.0461a}
+[461A] {#pl.4.461a}
 114 XXII. Servate 115 , virgines, servate quod esse coepistis, servate quod eritis. Magna vos merces manet, praemium grande virtutis, munus maximum castitatis. Vultis scire quo malo careat et quid boni teneat continentiae virtus? Multiplicabo, inquit mulieri Deus, tristitias tuas et gemitus tuos, et in tristitia 116 paries filios, et conversio tua ad virum tuum, et ipse tui dominabitur (Gen. III, 16) . Vos ab hac sententia liberae estis, vos mulierum tristitias et gemitus non timetis. Nullus vobis de partu circa filios metus est, nec maritus est dominus, sed dominus 117 vester et caput Christus est ad instar et vicem masculi. Sors vobis et conditio communis est. Domini vox est in illa dicentis: Filii saeculi hujus generant et generantur. Qui autem habuerint dignationem saeculi illius et resurrectionis a mortuis, non nubunt, neque matrimonium faciunt. Neque enim incipient mori: aequales enim sunt Angelis Dei, cum sint filii resurrectionis (Luc. XX, 31-36) . Quod futuri sumus jam vos esse coepistis. Vos resurrectionis gloriam in isto saeculo jam tenetis, per saeculum sine saeculi contagione transitis. Cum castae perseveratis et virgines. Angelis Dei estis aequales. Tantum maneat et duret solida et illaesa virginitas, et ut coepit fortiter, jugiter perseveret; nec monilium aut vestium quaerat ornamenta, sed morum. Deum spectet et coelum, neque oculos ad sublime porrectos ad carnis et mundi concupiscentiam deprimat aut ad terrena 118 deponat.
 
 
-[0462B] {#pl.4.0462b}
+[462B] {#pl.4.462b}
 119 XXXIII. Prima sententia crescere et generare praecepit, secunda continentiam suasit. Cum adhuc rudis mundus et inanis est 120 , copiam 121 foecunditate generantes propagamur, et crescimus ad humani generis augmentum: cum jam refertus est orbis et mundus impletus, qui capere continentiam possunt, spadonum more viventes, castrantur ad regnum. Nec hoc jubet Dominus, sed hortatur; nec jugum necessitatis imponit, quando maneat voluntatis arbitrium liberum. Sed cum habitationes multas apud Patrem suum dicat (Joan. XIV, 2) , melioris habitaculi hospitia demonstrat. Habitacula ista meliora vos petitis, carnis desideria castrantes, majoris gratiae praemium in coelestibus obtinetis. Omnes quidem qui ad divinum lavacrum Baptismi sanctificatione perveniunt, hominem illic veterem gratia lavacri salutaris exponunt, et innovati Spiritu sancto, a sordibus contagionis antiquae iterata nativitate purgantur. Sed nativitatis iteratae vobis major sanctitas et veritas competit, quibus desideria jam carnis et corporis nulla sunt. Sola in vobis quae sunt virtutis et spiritus ad gloriam remanserunt 122 . Apostoli vox est, quem Dominus vas electionis suae dixit, quem ad promenda 123 mandata coelestia Deus misit: Primus homo, inquit, de terrae limo, secundus homo de coelo 124 . Qualis ille de limo, tales et qui de limo; et qualis coelestis, tales et coelestes. Quomodo portavimus imaginem ejus qui de limo est, portemus et imaginem ejus qui de coelo est (I Cor. XV, 47-49) Hanc imaginem virginitas portat, portat integritas, 181 sanctitas portat et veritas; portant disciplinae Dei memores, justitiam cum religione retinentes, stabiles in fide, humiles in timore, ad omnem tolerantiam fortes, ad sustinendam injuriam mites, ad faciendam misericordiam faciles, fraterna pace unanimes atque concordes.
 
 
-[0464A] {#pl.4.0464a}
+[464A] {#pl.4.464a}
 125 XXIV. Quae vos singula, o bonae virgines, observare, diligere, implere debetis; quae Deo et Christo vacantes, ad Dominum, cui vos dicastis, et majore et meliore parte praeceditis. Provectae annis, junioribus facite magisterium: minores natu, praebete comparibus incitamentum. Hortamentis vos mutuis excitate, aemulis de virtute documentis ad gloriam provocate. Durate fortiter, spiritaliter pergite, pervenite feliciter. Tantum mementote tunc nostri, cum incipiet in vobis virginitas honorari.
 
 
-[4] {#pl.4.4}
+[4] {#pl.4.4.2}
 Antea legebatur De disciplina et habitu Virginum. Coactus sum mutare propter auctoritatem veterum exemplarium, in primis vero Seguicriani, omnium antiquissimi, et quia eo modo librum istum citat sanctus Augustinus, lib. IV de Doctrina Christiana, cap. 21. De illo ita scribit Hieronymus in Epistola ad Eustochium de Custodia Virginitatis: Legas Tertullianum ad amicum philosophum et de Virginitate alios libellos et beati Cypriani volumen egregium. Idem in Epistola ad Demetriadem de Virginitate servanda: Certe et beatus Cyprianus egregium de Virginitate volumen edidit. Quae etiam reperiuntur in Epistola 79 Hildeberti. Hanc nostram mutationem in titulo istius libri confirmari dosse puto auctoritate Cassiani, qui libros quos edidit de Institutione Monachorum vocavit de Habitu Monachorum. Sic enim legitur in codice Corbeiensi: Incipit liber primus de Habitu Monachorum. Et in fine: De Habitu Monachorum liber primus explicit. Sic etiam in codice 782 bibliothecae Colbertinae. Immo in editione Antuerpiensi Christophori Plantini legitur in initio: Liber primus de Habitu Monachi. Exstat insignis liber sancti Joannis Chrysostomi de Virginitate.
 
 
-[0440B] {#pl.4.0440b}
+[440B] {#pl.4.440b.2}
 I.-- Disciplina custos spei. T. Livius, lib. XXXIV Disciplina custos infirmitatis. Cyprianus in Epistola ad Donatum, pag. 2, Timor innocentiae custos. Cicero in Oratione in L. Calpurnium Pisonem: Vetus illa magistra pudoris et modestiae severitas censoria. Apuleius, lib. IX Metamorphoseon: Inimica fidei, hostis pudicitiae. Pulchra pudicitiae commendatio exstat apud Ludovicum Caelium Rhodiginum, lib. VII, cap. 27.
 524 Aversari. Codex sancti Arnulphi et Beccensis itemque editio Morellii habent adversari. Ita etiam Thuanus et Fossatensis, ut recte annotatum est in editione Anglicana.
 
 
-[0441C] {#pl.4.0441c}
+[441C] {#pl.4.441c}
 A via recta. In codice sancti Arnulphi scriptum est justa et supra lineam vel recta.
 Ad quid exponis. Idem codex et Beccensis Ut quid. Ita etiam editio Morelliana. Semper et ad promissa Ar. NC. 1. Bod. 2. Ebor. Lam. Var. 3. MR. 2. Sanctus, dicens Ver. De via Bod. 1. Via justa Lam. Ebor. NC. 2. Corb. Thu. In brevi Vat. 2. Ut quid Vel. Innom. Voss. 1. Bod. 1. Thu. Foss. Retrorsum Pem. Bod. 4. Post se NC. 2. Sic corripit Foss.
 II.-- Scripturis sanctis. In editione Erasmi et in iis quae postea secutae sunt additur consequenter tam veteribus quam novis, quam additionem Rigaltius ait esse superfluam. Sane non exstat in antiquis editionibus; idque verum esse anntotat Pamelius, sed tamen monec codices manuscriptos eam habere. Ego vero testari possum me illam in tanto numero veterum exemplarium cum quibus opera sancti Cypriani contuli non reperisse nisi in uno recentiore sancti Victoris Parisienis. Certe non exstat in Seguieriano neque in Epistola Pelagii II ad episcopos Istriae, ubi hoc fragmentum refertur. Editio, profecto quae dictur Gravii illam habet, sed minutiore charactere, et in margine notatur ea verba alibi non haberi, id est alibi quam in editione Erasmi, quae emersit ante illam quae dicitur Gravii. Lombertus, qui gallice vertit opera sancti Martyris, illam omisit in sua versione. Angli etiam expunxerunt.
 
 
-[0441D] {#pl.4.0441d}
+[441D] {#pl.4.441d}
 Dei munera. Antea scriptum erat Christi munera. Quae sane lectio bona est. Verum quoniam editio Morelliana et omnes libri veteres quos ego vidi, duobus dumtaxat exceptis, legunt Dei munera, arbitratus sum cedendum esse auctoritati tot veterum exemplarium, praesertim cum infra in libro adversus Demetrianum, pag. 223, ita etiam scriptum sit. Et licet in libro de Unitate Ecclesiae, pag. 195, legatur Christi praemia, non inde colligi potest in isto loco retinendam esse vocem Christi, quamvis ea quoque lectio bona sit.
 
 
-[0442C] {#pl.4.0442c}
+[442C] {#pl.4.442c}
 Quibus nos. In tribus antiquis codicibus legitur quibus nos successimus. Sed verbum successimus, quod certe non est hujus loci, deest in omnibus aliis.
 Clarificate. Ita septemdecim libri veteres, et mox clarificemus. Non monuissem me ita scripsisse, nisi alia lectio, quae habet glorificate et glorificemus, praevaluisset in omnibus editionibus, excepta Morelliana. Praetuli porro istam propter auctoritatem veterum exemplarium, et quia ita loqui amat sanctus Cyprianus.
 
 
-[0442D] {#pl.4.0442d}
+[442D] {#pl.4.442d}
 Mundo corpore. In libro Flori scriptum erat mundo pectore.
 Demusque operam. Haec desunt in codice sancti Arnulphi.
 Tenorem. Ita emendavimus ex fide codicis Burgundici pro eo quod veteres editiones habent morem, tredecim libri nostri et quinque Anglicani timorem. Quo praejudicio freti Angli timorem posuerunt. Sed ego eam lectionem puto esse falsissimam, eam vero quam praefert codex Burgundicus verissimam. Confirmare illam videtur Plinius in Panegyrico, ubi loquens de uxore et sorore Trajani ait: Idem utrique propositum, idem vitae tenor. Cyprianus ipse, Ep. LXIV, ait: Teneant integri salutis suae perpetuum tenorem, uti nos emendavimus ope libri Fuxensis. Statius in Lacrymis Hetrusci, atque aevi sine lebe tenor. Tacitus in Vita Agricolae: Idem praeturae tenor. Item Cyprianus Epist. XXV pag. 33 scripsit disciplinae tenor, Epist. LII, pag. 72, tenorem gloriae. Epist. LI, pag. 65, Epist. LXXVII, pag. 158, custodito fidei tenore. Arnobius, lib. II, Virtutum omnium servamus atque integramus tenorem. Lactantius, lib. V, cap. 9, Pietas in summo regulam tenens tenorem suum servat. Dido in Epistola ad Aeneam apud Ovidium: Durat in extremum vitaeque novissima nostri Prosequitur fati qui fuit ante tenor. Sunt alia multa exempla istiusmodi apud eumdem Ovidium, Suetonium, Valerium Flaccum, Lucretium, Virgilium, et alios, a quibus referendis abstineo. Addam tamen locum Pontii diaconi in Vita Cypriani prout legitur in codice Bodleiano, concupiscentiam sanctimoniae tenore calcaret, pro eo quod editiones habent vigore.
 
 
-[0443D] {#pl.4.0443d}
+[443D] {#pl.4.443d}
 Minus sollicito. Codex Turonensis, minus caute et sollicito timore.
 Teneatur. Post ista Pamelius adjecit ex Codice Camberonensi, quia scriptum est: Qui perseveraverit usque in finem hic salvus erit. At ego additamentum illud delevi, quia illud nuspiam inveni in codicibus antiquis cum quibus contuli opera sancti Martyris, et deest etiam in novem Anglicanis. Salutaris Ar. NC. 1. Ebor. Lam. MR. sic ad Donatum. Ponit et dicit Foss. Quibus nos successibus Voss., 3. Empti estis magno Bod. 2, 4. NC. 1. Voss. 1, 2. Pem. Lam. Ebor. Ver. MR. Glorificate Oxon. Christi Domini nostri redempti Thu. Foss. Hospitantis Bod. 4. Suscitantis Voss. 3. Non facitis venia Voss. 3.
 
 
-[0444C] {#pl.4.0444c}
+[444C] {#pl.4.444c}
 III.--525 Nunc nobis ad virgines. Refert hunc locum sanctus Augustinus lib. VI de Doctrina christiana, cap. 21.
 Sanctimoniam. Codex sancti Arnulphi sanctimonium. Vide supra, pag. 407.
 Copiosa. Apud Augustinum gloriosa, in codice Floriacensi illic citato generosa. Sic etiam Morellius in veteri codice. Hae sunt ecclesiastici germinis flores NC. 1. Lam. Ebor. Oxon. Et per illos Pem. Addit gaudium matris Thu. Corb. Foss. Potestates, extremi et minimi Ar. Conscii tale quid Bod. 2. Lam. Ebor. Ben. NC. 1. Nec quod Voss. 1. Bod. 1, 2, 4. Thu. Corb. Nec quo MR. Quod Foss. Sollicitudinem pertinet Ver. Ex ultra nati Lin. Matris nati Man.
 
 
-[0444D] {#pl.4.0444d}
+[444D] {#pl.4.444d}
 IV.-- Spadones. Vide annotationes Erasmi in caput XIX Matthaei.
 Angeli vocem. Duo libri veteres habent archangeli, novem evangelii. Sic etiam vidit Morellius in veteri codice. Continentiam Dominus MR.
 V.-- Continentia vero. Vide quae de continentia diximus supra, ad Epistolam LII, pag. 442.
 Caelebs cogitat. Ita etiam lib. III Testimoniorum cap. 32. At Hieronymus in Epistola ad Eustochium de Virginitate servanda aliter refert hunc locum ex quadam veteri versione hoc modo: Qui sine uxore est sollicitus est ea quae Domini sunt quomodo placeat Domino. Qui autem cum uxore est sollicitus est ea quae sunt hujus mundi quomodo placeat uxori. Divisa est mulier et virgo. Quae non est nupta cogitat quae sunt Domini, ut sit sancta corpore et spiritu., Verum idem Hieronymus in libro primo adversus Jovinianum improbat hanc versionem et ait illam non esse apostolicae veritatis. Et tamen in libro adversus Helvidium referens eumdum locum ait: Quid oblatras, quid repugnas! Vas electionis loquitur, Divisa est, dicens, mulier et virgo. Eadem versione usum esse Tertulianum liquet ex libro ejus de Virginibus velandis.
 
 
-[0445C] {#pl.4.0445c}
+[445C] {#pl.4.445c}
 Sic et virgo. In codice sancti Arnulphi, in Beccensi, et in editione Morellii legitur: Sic et mulier et virgo innupta.
 Dubitet an virgo sit. In codice Gratianopolitano legitur, dubitet an nupta aut virgo sit. Tertullianus in libro de Virginibus velandis: Difficile mulier semel fit quae non timet fieri quaeque jam facta potest virginem mentiri sub Deo. Apud Dionem Cassium, lib. XXXVII, legimus Caesarem uxorem suam suspectam adulterii repudiasse, non quod crederet quae de ea ferebantur, sed quod diceret non posse se eam conjugem habere quae semel adulterii commissi suspecta haberetur, pudicae enim esse non modo ut ne quid peccet, sed ne suspicionem quidem ullam turpeni de se praebeat.
 
 
-[0445D] {#pl.4.0445d}
+[445D] {#pl.4.445d}
 Parem. Codex Seguierianus, Talem te integritas.
 Non tantum corpore. Dissimulare non debeo decem et novem vetera exemplaria, et in eis Seguierianum, habere non solum corporaliter sed spiritaliter. Lectionem vulgatam non reperi nisi in antiquis editionibus et in duobus libris veteribus. Retinui tamen eam quia est elegantior, quamvis sciam in libro de Oratione Dominica, pag. 204, pro eo quod illic scriptum est magis spiritalis, quosdam veteres libros habere spiritalior.
 
 
-[0446C] {#pl.4.0446c}
+[446C] {#pl.4.446c}
 Comi. Ita plerique libri veteres. Sic etiam apud Aldelmum in libro de Laude Virginitatis. Non displicet tamen alia lectio, comam nutrire. Infra, in hoc ipso libro, pag. 178, Quod ornari te putas, quod putas comi, impugnatio est ista divini operis. Paulo praedicante Bod. 4. Ver. Paulus quoque praedicat Voss., 3. Si hominibus placerem Lam. NC. 1. Voss. 1. Corb. Paulus et dicit Oxon. Virginem videt Oxon. Videret Lin. Voss. 1. Lam. Ebor.
 VI.-- Cum integritatis. Duo libri veteres, cum affectu integritatis. Alii tres, cum integritate candida sis et pudore.
 Candidata. Ita editio Erasmi, cum antea legeretur candida. Quam lectionem ego deprehendi in undecim libris veteribus. Aliam reperi in editionibus Manutii et Morellii et in aliis octo codicibus. Tertullianus in libro II ad Uxorem dixit: Ipse Dei candidatus est timore. Et in libro de Baptismo: Agebatur itaque Baptismus poenitentiae quasi candidatus remissionis et sanctificationis in Christo subsecuturae.
 
 
-[0446D] {#pl.4.0446d}
+[446D] {#pl.4.446d}
 Sermo. Plerique libri veteres, ut frequenter alibi, habent verbum. Vide supra, pag. 465, et notas ad Epistolam LXXXI, pag. 521. Carnis aspergis Bod. 4. Proponere Ar. Lam. NC. 1. Ebor. Bod. 2. Ben. Verbum Bod. 4. Foss. Nominis Christi NC. 1. Lam. Bod. 2. Ben.
 VII.-- Possessione. Veteres editiones et decem libri veteres mansione.
 Contestans. Ita scriptum vidi in plerisque codicibus manuscriptis. Quidam tamen et veteres editiones praeferunt corroborans. Infra in libro de Lapsis, pag. 183, Dei servos coelesti voce corroborans.
 Christus dixit. Ita omnes libri veteres, uno Thuano excepto, in quo legitur fecit. Ita etiam Erasmus. Melior est autem lectio veterum. Respicit enim istic Cyprianus ad verba Christi paulo ante descripta. In saeculo et saeculo remansura Bod. 1. Accepta Lam. Ebor. Aut ea quae in mundo sunt Pem. Voss. 2. Manebit Thu. Divina omitt. Oxon. et Man. ex codd. Ver. Lam. Ebor. Lin. Voss. 2. Sectamur Ar. Lam. Lin. Bod. 1, 2. Officium Bod. 1, 3, 4. Respondebit Ar. Bod. 1, 2, 4. MR. Dabitur Ben. MR.
 
 
-[0447C] {#pl.4.0447c}
+[447C] {#pl.4.447c}
 VIII.-- Justo fine. Codex Thurnus, justificatione. Ita etiam codex sancti Arnulphi. Maritos Voss. 1. Mendacii culpa Bod. 1.
 IX.-- Si te sumptuosius. Hieronymus in Epistola ad Laetam de Institutione filiae: 526 Cave ne aures ejus perres, ne cerussa et purpurisso consecrata Christo ora depingas, etc. Idem in Epistola ad Furiam de Viduitate servanda: Quid facit in facie Christianae purpurissus et cerussa? Vide in libro IV T. Livii historiam de virgine Vestali accusata propter cultum amoeniorem. In noctibus Fesulanis Matthaei Bossi exstat ejus exhortatio ad Bessarionem ne feminea ornamenta Bononiensibus restituantur. Vide etiam Epistolam VI ejusdem Matthaei.
 
 
-[0447D] {#pl.4.0447d}
+[447D] {#pl.4.447d}
 Oculos in te. Tertullianus in libro de Virginibus velandis: Ejusdem libidinis est videre et videri. Sulpitius Severus Dial. 2, cap. 12: Mulieris prima virtus est non videri. Valerius Maximus lib. IV, cap 5, tradit Spurinam excellentis pulchritudinis adolescentem, cum mira specie complurium feminarum illustrium sollicitaret oculos, oris decorem vulneribus confudisse quia nolebat formam suam esse irritamentum alienae libidinis. Idem, lib. VI, cap. 3, ait C. Sulpitium Gallum dimisisse uxorem quod eam capite aperto foris versatam cognoverat. Lex enim, inquit, tibi tantum meos praefinit oculos quibus formam tuam approbes. Ulterior tui conspectus superavacua irritatione accersitus in suspicione et crimine subhaereat necesse est.
 
 
-[0448C] {#pl.4.0448c}
+[448C] {#pl.4.448c}
 Suspirandi fomenta. Mirum est quanta sit in hoc loco discrepantia in codicibus manuscriptis. Duo habent suspirandi, octo et editio Manutii sperandi, unus pereundi, item unus stipandi, alius stuprandi, alius denique peccandi. Apud Aldelmum in libro de Laude Virginitatis: spirandi, forte pro suspirandi. Tertullianus in libro de Cultu feminarum: Suspiria adolescentium post se trahat. Hieronymus in Epistola ad Eusthochium de Virginitate servanda: Hae sunt quae per publicum notabiliter incedunt et furtivis oculorum nutibus adolescentium greges post se trahunt. Idem in Epistola ad Geruntiam de Monogamia: Ne propositum viduae exquisitior cultus infamet. Ne oculorum nutibus et hilaritate vultus juvenum post se greges trahat.
 
 
-[0448D] {#pl.4.0448d}
+[448D] {#pl.4.448d}
 Velut gladium. Tertullianus, lib. II de Cultu feminarum: Perit enim ille simul ut tuam formam concupierit, et facta es tu gladius illi. Vide Homiliam sancti Joannis Chrysostomi: Quod regulares feminae viris cohabitare non debeant.
 X.-- Non ementes. Quamvis sciam hoc segmentum non exstare in prima Epistola Pauli ad Corinthios, ex qua sumptus est hic locus, quamvis sciam illud raro reperiri in antiquis codicibus operum sancti Cypriani, tamen addidi, quia illud inveni in Pithoeano, cui consentit Camberonensis a Pamelio laudatus, et quia Cyprianus, lib. III. Testimoniorum cap. 11, eumdem locum describens etiam hoc segmentum refert. Ego enim, ut antea dixi, in emendandis sancti Martyris operibus non quaero quid reperiatur in codicibus sacrorum Bibliorum, sed quid Cyprianus scripserit. Videtur autem ille voluisse sensum facere integrum cum ista addidit. Jactantia Thu. Utantur eo Ar. Lam. NC. 1. Ebor. Ecclesiam suam Bod. 4. Donis Bod. 4.
 
 
-[0449C] {#pl.4.0449c}
+[449C] {#pl.4.449c}
 XI.-- Patrimonio tuo. Pamelius et post eum Rigaltius posuerunt patrimonium tuum Deo foenera. Quam lectionem inveni in quatuor exemplaribus antiquis. Veteres editiones et undecim vetera exemplaria habent: Patrimonia tua Deo foenera. Lectionem autem quam ego retinui praeferunt duodecim libri veteres et editio Manutiana, itemque Anglicana.
 
 
-[0449D] {#pl.4.0449d}
+[449D] {#pl.4.449d}
 Amatoria cantanda. Seneca rhetor in praefatione Controversiarum: Cantandi saltandique nunc obscoena studia effeminatos tenent. Quintilianus: lib. I, cap. 2: Omne convivium obscoenis cantibus strepit, pudenda dictu spectantur. Concilium Veneticum, can. 11: Presbyteri, diaconi, atque subdiaconi nuptiarum evitent convivia, nec iis admisceantur ubi amatoria cantantur et turpia. Sic etiam in canone 37 concilii Agathensis; Burchardus, lib. II, cap. 134 hoc decretum synodi Agathensis refert ex dictis Augustini. Sic etiam Ivo Carnotensis, parte 6, cap. 209. At Gratianus recte ex concilio Agathensi. In concilio Trosleiano, cap. 11, prohibentur turpia cantica. Hieronymus, in Epistola ad Laetam de Institutione filiae: Turpia verba non intelligat, cantica mundi ignoret. Aelius Spartianus tradit Adrianum Imperatorem scripsisse cantica amatoria.
 
 
-[0450C] {#pl.4.0450c}
+[450C] {#pl.4.450c}
 Ferrum ad culturam. Ovidius, lib. II. Tristium: Et latro et cautus praecingitur ense viator. Ille sed insidias, hic sibi portat opem.
 Quintilianus, lib. II, cap. 16: Non fabricetur militi gladius. Potest uti eodem ferro latro. Tertullianus, 627 in libro de Spectaculis: Ferrum Dei res est. Numquid tamen in hominis necem auctor ista providit? Salutares et ad bonas artes Lam. Lin. Foss. Immunes, nec judex ambiat nec quaesitor inquirat Vat. 1. Hominibus dedit Lin. Idcirco omitt. Lam. Ebor. NC. 1. Bod. 1, 2. Et patrimonio Thu.
 
 
-[0450D] {#pl.4.0450d}
+[450D] {#pl.4.450d}
 XII.-- Civitas meretrix. Nescio quid heic faciat vox civitas. Non enim agitur de civitate aliqua in Apocalypsi, sed de meretrice magna. Videtur igitur Cyprianus accepisse ex libro II Tertulliani de Cultu feminarum, ubi legitur: Illa civitas valida quae super montes septem et plurimas aquas praesidet. Idem civitatem etiam prostitutam vocat in libro de Resurrectione carnis. In capite primo Isaiae legitur: Quomodo facta est meretrix civitas fidelis. Hieronymus in Epistola ad Eustochium de Custodia Virginitatis: Ne fiat obsecro civitas meretrix fidelis Sion. Vide Estium in caput illud Apocalypsis.
 Ornamenta meretricum. Vide Nicolaï Abrami notas ad Orationem Ciceronis pro M. Caelio, pag. 491, et commentarium Joannis Bourdelotii ad Petronium, pag. 277. Pallium purpureum Lin. NC. 1. Pem. Ver. Neap. Thu. Corb. Omnia immunditiae Ver. Fugiant, fugiant Ver.
 
 
-[0451B] {#pl.4.0451b}
+[451B] {#pl.4.451b}
 XIII.-- Veste corruptas. Ita omnes veteres libri et editiones. Et tamen Erasmus putabat vocem corruptas esse male positam, et conjecerat legendum esse comptas. Paulo post Cyprianus dicet, hinc corruptas esse virgines et mox corruptae turpitudinem foeditatemque meruerunt.
 Saeculi delicias. Quatuor libri nostri et unus Anglicanus habent divitias.
 Lunulas. Etiam masculi lunulas gestabant, non sane in capite, sed in calceis, ut docet Plutarchus in quaestionibus Romanis. Nos quoque in juventute nostra portavimus lunulas in calceis. Vide Ludovicum Caelium Rhodiginum, lib. XI, cap. 28.
 
 
-[0451C] {#pl.4.0451c}
+[451C] {#pl.4.451c}
 Discriminalia. Hieronymus in Apologia Adversus Rufinum: Linguam veriloquam discriminali acu confodiebat. In Apologia Apuleii capilli discriminandi. Ovidius, lib. III de Arte amandi: Longa probat facies capitis discrimina puri. Quaerit Plutarchus in libro de Quaestionibus Romanis cur Romani nuptarum comam discriminant hastae cuspide. Vide lexicon Martinii et glossarium Latinum Cangii.
 Armillas. Hieronymus in Epistola ad Eustochium de Acceptis ab ea munusculis: Armillae sunt brachiorum. Sic etiam Diodorus Siculus, lib. V, agens de Gallis Tertullianus, lib. I de Cultu feminarum: Circulos ex auro, quibus brachia arctantur. Idem Hieronymus, in Epistola ad Demetriadem de Virginitate servanda, Astrictas habent manicas. Vide Cotelerii notas ad librum primum Constitutionum Apostolicarum, cap. 3.
 
 
-[0451D] {#pl.4.0451d}
+[451D] {#pl.4.451d}
 Botronatum. Si Cyprianus reddidisset verba Isaiae secundum ordinem quem tenent in libro Isaiae, facile hinc esset intelligere quid significet hoc vocabulum. Verum alia versione, ut apparet, usus est, aut verborum ordinem turbavit. Vide Salmasium in exercitationibus Plinianis, pag. 763, et in notis ad scriptores Historiae Augustae, pag. 339, et lexicon Martinii. Vide Etiam etymologicum Vossii in verbo botrus.
 Dextralia. Numerorum cap. XXXI, annulos et dextraria ac muraenulas. Lucifer Calaritanus in libro de Non parcendo delinquentibus in Deum: Debemus vereri regni tui diadema, inaurem etiam et dextrocherium. Ubi Joannes Tilius episcopus Meldensis, cui debemus primam editionem operum Luciferi, dixit dextrocherium sibi videri esse dictionem ex Latino et Graeco compositam pro ornamento quodam in manu dextra. Vide Salmasium ad scriptores Historiae Augustae, pag. 251, et lexicon Martinii et glossarium Latinum Cangii. Vide etiam Ludovicum Caelium Rhodiginum, lib. V, cap. 13.
 
 
-[0452B] {#pl.4.0452b}
+[452B] {#pl.4.452b}
 Inaures. Infra, in hoc ipso libro, pag. 177, An vulnera inferri auribus Deus voluit. Et iterum infra, pag. 179, Non inferantur auribus vulnera. Tertullianus, lib. II de Cultu feminarum: Scrupulosa Deus auribus vulnera intulit, et tanti habuit vexationem operis sui et cruciatus infantiae innocentis tunc primum dolentis ut ex illis ad ferrum nati corporis cicatricibus grana nescio quae penderent. Hieronymus, in Epistola ad Laetam de Institutione filiae: Cave ne aures ejus perfores. Idem in Epithaphio Marcellae: Auribus per foratis rubri maris pretiosissima grana suspendere. Plinius, lib. XII, cap. 1. Ad haec excogitata sunt aurium vulnera, nimirum quoniam parum est collo crinibusque gestari nisi ingererentur etiam corpori. Gregorius Nazianzenus in Carmine ad Olympiadem eam monet ne aurium ornatum ponat in margaritis. Vide Diodorum Siculum, lib. V, ubi agit de Panchalia. A Domino Voss. 3. Processerunt alta cervice Neap. Foss. Incesserunt Ben. Calvitiam habebunt Pem. Voss. 1 Exaltatae, inquit, ceciderunt Veron. Serico et purpura Vat. 3. Foss. Aliis fuerit Foss. exitium Voss. 1. Tui Foss.
 
 
-[0452C] {#pl.4.0452c}
+[452C] {#pl.4.452c}
 XIV.-- Colorare lanas. Tertullianus, in libro primo de Cultu feminarum: Medicamenta ex fuco quibus lanae colorantur. Virgilius, Ecloga IV: Nec varios discet mentiri lana colores. Horatius lib. III, od. 3. Neque amissos colores Lana refert medicata fuco. Hieronymus in Epistola ad Laetam de Institutione filiae: Lanarum conchylia quis in pristinum candorem revocet?
 
 
-[0452D] {#pl.4.0452d}
+[452D] {#pl.4.452d}
 528. Lapillis. Quamvis codices antiqui et editiones ita habeant, ego puto scribendum esse capillis. Solebant antiqui miscere auri ramenta cum capillis ut magis flavi apparerent. Quippe flavus color, ut liquet etiam ex testimonio Virgilii in libro IV Aeneidos, in pretio erat ad pulchritudinem oris et capitis. Docet illud Julius Capitolinus in Vero: Dicitur sane tantam habuisse curam flaventium capillorum ut capiti auri ramenta respergeret quo magis coma illuminata flavesceret. Idem in Commodo: Fuit forma quidem corporis justa, capite semper fucato et auri ramentis illuminato. Trebellius Pollio in Gallieno: Crimbus suis auri scobem aspersit. Auctor Epistolae ad Demetriadem editae inter opera Hieronymi: Haec est illis per dies singulos cura praecipua, implicare auro crinem et ardentes concharum lapides capitis honorem facere. Martianus Capella, lib. I: Juno quoque expurgatioris auri splendente vena addiderat crinibus sociale vinculum. Idem paulo post ait Phoebum vocari auricomum. Nam solis augustum caput, inquit, radiis perfusum circumactumque flammantibus velut auratam caesariem rutili verticis imitatur. Hinc apud Tacitum, lib. IV Histor., Crinis rutilatus. Virgilius, lib. XI Aeneidos, pro crinali auro. Ovidius, lib. III Amorum, Eleg. 12: Virginei crines auro gemmaque premuntur. Ibidem, eleg. 14: Nec tamen ater erat, nec erat color aureus illis. Sed quamvis neuter, mixtus uterque color. Item in Epistola Cydippes ad Acontium: Ipse dedit gemmas digitis et crinibus aurum. Virgilius, l. IV Aeneidos: Fronde premit crinem fingens atque implicat auro. Tibullus, lib. I, Eleg. 10: Auro ne pollue formam. Plinius, lib. III, cap. 1: Virorum crinibus aurum implexum. Seneca Medea: Gemmarum nitor distinguit aurum quo solent cingi comae. Idem Hercule Oeteo: Quid nudus auro crinis et gemma jacet. Prudentius in Hamartigenia; Aureolisque riget coma texta catenis. Apud Apuleium, lib. V Metamorphoseon, Venus irrita adversus filium ait: Tunc injuriae meae litatum crediderim cum comas ejus, quas istis manibus meis subinde aurea nitore perstrinxi, deraserim. Et libro decimo: Adest luculentus puer nudus, flavis crinibus usquequaque conspicuus, et inter comas ejus aurea pinnulae cognatione simili sociatae prominebant. Vide Bordelotii notas ad Petronium, pag. 241.
 
 
-[0453C] {#pl.4.0453c}
+[453C] {#pl.4.453c}
 Post edita a nobis opera Cypriani, post emendationem hujus loci a me tentatam, inveni tandem veram lectionem in veteri et optimo codice monasterii Beccensis, in quo diserte scriptum est capillis. Itaque emendatio certa est. Illam porro posuissem in contextu hujus operis Cyprianici, si codicem Beccensem, qui sero venit in manus meas, habuissem eo tempore quo locus iste cudebatur a typographo.
 
 
-[0453D] {#pl.4.0453d}
+[453D] {#pl.4.453d}
 Alia fraude, ut in capite primo libri sui secundi ait Valerius Maximus, utebantur mulieres Romanae, quae, quo formam suam concinniorem efficerent, summa cum diligentia capillos cinere rutilabant. Sosipater Charisius, lib. I: Muliebre ministerium cinerarius dicitur. Nam Cato in originibus, Mulieres, inquit, nostrae capillum cinere ungitabant ut rutilus esset crinis. Concilium Eliberitanum, canone 67: Prohibendum est ne qua fidelis vel caticumina aut comatos aut viros cinerarios habeant. Haec synodi verba refero uti scripta sunt in tribus antiquissimis et optimis codicibus manuscriptis et in editione Garsiae Loaisae. Quod ideo annoto quia Ferdinandus de Mendoza hanc lectionem sibi non probari ait quia ratio et reliqui codices manuscripti congruunt cum editione vulgata, in qua scriptum est comicos aut viros scenicos. Vide quae Joannes Ludovicus de la Cerda notavit ad librum secundum Tertulliani ad Uxorem, pag. 642. Contra in capite II Threnorum Hieremiae legimus filias Sion squalidas et desolatas conspersisse cinere capita sua, nimirum ut dedecorarent formam suam, et sic ostenderent miserabilem statum suum.
 
 
-[0454B] {#pl.4.0454b}
+[454B] {#pl.4.454b}
 Ex his quae annotavi de capillis auro mixtis puto sumi posse conjecturam ut emendetur locus Juvenalis ex Satyra in qua depingit pravos mores Messalinae, quam ait nudam papillis auratis constitisse in lupanari. Pro quo facile crederem legendum esse capillis. Non video enim quid dicere voluisset Juvenalis, si scripsisset papillas fuisse auratas. Quid enim facit aurum in papillis ad libidinem? Conjecturam porro illam adjuvari posse puto ex eo quod Juvenalis paulo ante dixit illam nigrum flavo crinem abscondisse galere. Recte enim flavus color convenit cum auro, ut ostendunt loca veterum relata supra. Et Ovidius, lib. XV. Metamorphoseon dixit capillos auro similes, id est flavos. (Baluz. emendavit capillis, parum caute ac sensu prorsus invito. [GOLDHORN.])
 
 
-[0454C] {#pl.4.0454c}
+[454C] {#pl.4.454c}
 Absconderes. Tres libri veteres habent absconderet. Sic etiam Morellius.
 Circumducto nigrore. Codex sancti Albini, circumducto nigrore pulveris. Tertullianus, in libro I de Cultu feminarum: Illum ipsum nigrum pulverem quo oculorum 529 exordia producuntur. Apud Commodianum, Instructione 60, legitur, Oculos fuligine relinitis.
 Genas mendacio. Origenes, homilia I in Canticum canticorum: Pulchritudo quippe mulierum in genis dicitur esse quam plurimum. Plinius, lib. XI, cap. 37, loquens de genis: Pudoris haec sedes. Ibi maxime ostenditur rubor. Ovidius, in libro de Medicamine faciei: Nec cerusa tibi nec nitri spuma rubentis Desit . . . . Seneca, lib. V, Controv. 6: Muliebrem vestem sumpsit, capillos in feminae habitum composuit, oculos puellari lenocinio circumdedit, coloravit genas. Apuleius in Apologia sua dixit purpurissotas genas. Commodianus, Instruct. 59: Nec non et inducis malis medicamina falsa, et Instruct. 60: Malas medicatis quodam superducto rubore. Hodie nihil vulgatius. Id vero ab Italis ad nos pervenisse adnotatum est in Thesauro linguae Latinae; ubi legitur purpurissimo olim usas fuisse mulieres ad labra et genas tingendas, quemadmodum hodie plerumque apud Italos fieri videmus.
 
 
-[0454D] {#pl.4.0454d}
+[454D] {#pl.4.454d}
 Corruptelae impugnatione. Erasmus mallet impigmatione, unde pigmenta dicta videntur, ut ille ait. Sed ego impigmationem alibi non legi. Pondere, tamen Neap. Bod. 2. Praevaricatores NC. 2. Adulteris Ver. Corb.
 XV.-- Plastica adulterari. Tertullianus, lib. II de Cultu feminarum: Displicet nimirum illis plastica Dei. Et paulo ante dixerat: Nam etsi accusandus decor non est ut felicitas corporis, ut divinae plasticae accessio. Et in libro de Spectaculis: Plasticam Dei supergressa.
 Flavo colore. Juvenalis Satira 6: flavo crinem abscondente galero. Dio Chrysostomus Orat. 21, ait Achillis comam fuisse flavam. Apuleius lib. II de Asino aureo; rubor temperatus, flavum et inaffectatum capillitium. Idem lib. V: Per istos cinnameos et undique pendulos crines tuos. Ovidius, lib. III, de Arte amandi: Femina canitiem germanis inficit herbis, Et melior vero quaeritur arte color.
 
 
-[0455C] {#pl.4.0455c}
+[455C] {#pl.4.455c}
 Opus Dei est. Imitatus est magistrum suum Cyprianus. Tertullianus enim in libro II, de cultu feminarum ait: Quod nascitur opus Dei est. Ergo quod fingitur diaboli negotium est.
 
 
-[0455D] {#pl.4.0455d}
+[455D] {#pl.4.455d}
 Manus Deo inferunt. Tertullianus ibidem: Ille indubitate hujusmodi ingenia concinnavit ut in vobis pareat manus vos quodam modo Deo inferre.
 Si quis pingendi. Citat hunc locum sanctus Augustinus lib. IV de Doctrina christiana, cap. 21. Facturam ejus et plasma adulterare nullo modo debeant Ar. Lam. NC. 1 Voss. 1. Vel rubore deest in MR. Cum dicat Deus Lin. Quod additur et mutatur Ar. Neap. Bod. 4. Impugnatio veritatis NC. 1. Pem.
 XVI.-- Capillos flammeos. Tertullianus ibidem, male ac pessime sibi auspicantur flammeo capite. Vide lib. III Observationum Cuperi, cap. 14.
@@ -299,74 +298,74 @@ Capilli erant albi. Passio sanctarum Perpetuae et Felicitatis: Et vidimus in eod
 XVII.-- Te non recognoscat. Julius Firmicus in libro de Errore profanarum religionum: Cum cohors vestra ad tribunal judicantis Dei accesserit, nihil vobiscum afferetis quod Deus qui vos fecit agnoscat. Hieronymus in Epistola ad Furiam de viduitate servanda: Qua fiducia erigit ad coelum vultus quos conditor non agnoscit. Apud Victorem Vitensem lib. V, cap. 9, extat objurgatio Murittae diaconi Carthaginiensis ad Elpidoforum olim christianum, cui fuerat delegatum membra confessorum Christi suppliciis grassantibus laniare. Ad illum ergo ait inter caetera Muritta Deum non agniturum illum, cum venerit dies extremus, et dicturum: Non conspicio vultum signaculi mei, characterem non video Trinitatis. Imperator Constantinus in titulo Codicis Theodosiani de Poenis: Si quis in ludum fuerit vel in metallum pro criminum deprehensorum qualitate damnatus, minime in ejus facie scribetur, dum et in manibus et in suris possit poena damnationis una scriptione comprehendi, quo facies, quae ad similitudinem pulchritudinis coelestis est figurata, minime maculetur.
 
 
-[0456D] {#pl.4.0456d}
+[456D] {#pl.4.456d}
 Depictos oculos. Plinius lib. XI, cap. 37: Palpebrae in genis homini utrinque. Mulieribus etiam infectae quodam modo. Tanta est dedecoris affectatio ut tingantur oculi quoque. Hieronymus in Epistola ad Furiam de Viduitate servanda ait: Nec orbes, id est oculos, stibio fuliginatos.
 Metuenda. Erasmus monuit alibi legi meditanda quam lectionem ego reperi in libro Fuxensi. Pecudes deest in NC. 2.
 
 
-[0457B] {#pl.4.0457b}
+[457B] {#pl.4.457b}
 XVIII.-- Nubentibus interesse. Damnat virgines christianas quae nuptiis intererant, ubi sane multa etiam in conventibus honestioribus fiunt quae non videntur congruere 530 professis virginitatem. Nam fescennina quae cantabantur in nuptiis maximam licentiam et lasciviam exhibebant. Ista fortiter in hoc loco exequitur sanctus Martyr. Hieronymus in Epistola ad Demetriadem de Virginitate servanda: Stridor Punicae linguae procacia tibi fescennina cantabit. Sed de fescenninis vide Muretum ad Catullum. Immo sanctus Gregorius Nazianzenus hortatur Olympiadem, quae maritata erat, ne ad nuptiale convivium eat, ubi et perpotatur et denique infacetis facetiis indulgetur. Omne enim convivium, ut lib. I, cap. 2, ait Quintilianus, obscoenis cantibus strepit, pudenda dictu spectantur. Et Prudentius in Hamartigenia dixit: Convivale calentis carnem nequitiae.
 
 
-[0457C] {#pl.4.0457c}
+[457C] {#pl.4.457c}
 In illa lascivientium. Ita habent undecim libri veteres et editio Manutii. Non displicet tamen lectio veterum editionum, in quibus scriptum est, inter illam lascivientem libertatem. Habetur autem illa in quinque libris veteribus. Codex Beccensis habet, in illa libertate convivantium. Lascivam licentiam dixit Horatius lib. I, Od. 19.
 Ad audaciam sponsus. Hildebertus, Epist. 36: Nesciunt virgines quid ex maritali licentia muliebris sustineat infirmitas. Descriptio licentiae maritalis exstat in veteri epigrammate quod exstat inter notas Salmasii ad Scriptores historiae augustae, pag. 285.
 Quando pudica. Hic locus in exemplaribus manuscriptis et in vulgatis editionibus diverso modo legitur. Etenim nonnulla eorum habent quomodo pudica quae venerat impudica discedit. Alia contrario sensu, quando impudicior quae venerat impudica discedit. Ego praefero priorem lectionem, eam etiam ob causam quod Cyprianus in simili argumento scribit ad Donatum pag. 4: Quae pudica fortasse ad spectaculum matrona processerat de spectaculo revertitur impudica. Sic Martialis lib. I, Epigr. 30, loquens de Levina casta et ad balneas adultera ait: Penelope venit, abit Helena. Alia Rigaltio mens fuit. Nam tamenetsi in contextu posuerit lectionem, quam ego praefero, in observationibus suis eam magis probat, quae habet impudicior quae venerat, pudica discedit. Hieronymus in Epistola ad Salvinam de servanda Viduitate: Tenera res in feminis fama pudicitiae est. In Epistola Oeonis ad Paridem apud Ovidium: Nulla reparabilis arte Laesa pudicitia est. Deperit illa semel. Quid enim, inquit Lucretia apud T. Livium, salvi est mulieri amissa pudicitia? Seneca Hippolyto: Mens impudicam facere non casus solet. Donum Voss. 1. Vitamus Oxon ex 4 codd. Incesta Lam. Quod non licet, . . . quod non decet Voss. 1. Bod. 2. Quis illis, . . . quibus Lin. Bod. 4. Voluntaria Thu.
 
 
-[0458B] {#pl.4.0458b}
+[458B] {#pl.4.458b}
 XIX.-- Promiscuas balneas. Olim feminas lavari cum viris signum esse adulterae putabant, ut videre est apud Quintilianum lib. V, cap. 9. Hieronymus in Epistola ad Laetam de Institutione filiae: Mihi omnino in adulta virgine lavacra displicent, quae se ipsam debet erubescere et nudam videri non posse. Et paulo post ait illam e contrario balnearum fomentis sopitos ignes suscitare. Balnearum enim calor, ut idem scribit in Epistola ad Furiam de Viduitate servanda, novum adolescentulae sanguinem incendit. Idem in Epistola ad Rusticum monacum: Balnearum fomenta non quaerat qui calorem sanguinis jejuniorum cupit frigore extinguere. Aelius Spartianus tradit Adrianum Imperatorem lavacra pro sexibus separavisse. Et Julus Capitolinus scribit M. Antoninum philosophum lavacra mista submovisse. Aelius vero Lampridius docet Alexandrum Severum balnea mista Romae exhiberi prohibuisse, et eunuchos nihil in palatio curare voluisse nisi balneas feminarum Concilium Laodicenum canone 30: Quod non oporteat sacris officiis deditos aut clericos aut continentes vel omnem laicum christianum lavacra cum mulieribus celebrare, quia haec apud gentes reprehensio prima est. Recte profecto. Nam, ut ait Ovidius in libro III de Arte amandi: Celant furtivos balnea multa jocos; ubi puto legendum mista. Vide Patavii animadversiones ad Epiphanium in haeresi 30, quae est Ebionitarum, Cotelerium in notis ad Constitutiones apostolicas pag. 131, editionis parisiensis, et Beveregium in annotationibus ad canonem 77 Trullanum.
 
 
-[0458D] {#pl.4.0458d}
+[458D] {#pl.4.458d}
 Verecundia exuitur. Herodotus lib. I: Mulier exuta tunica verecundiam exuit. Hieronymus lib. I. adversus Jovinianum? Scribit Herodotus quod mulier cum veste deponit et verecundiam. Rufinus lib. I. in Oseam: A vultu suo verecundiam, quae solet obscoenitati impedimentum esse, depulerat. Plinius lib. XXXV, cap. 10 mentionem facit novae nuptae verecundia notabilis. Justinus lib. XIV tradit Olympiadem matrem Alexandri M. expirantem capillis et veste crura contexisse ne quid posset in corpore ejus indecorum videri. Et Q. Curtius lib. V ait feminarum Babyloniae convivia ineuntium in principio fuisse modestum habitum, deinde summa quaeque amicula exuisse paulatimque pudorem profanasse, ad ultimum ima corporum. Qua de re vide Ludovicum Caelium Rhodiginum lib. V, cap. 11. A Gellius lib. XV, cap. 10 scribit ex Plutarcho Milesios virgines Milesias quae sine ulla evidenti causa vitam suspendio amitterent, decrevisse ut quae corporibus suspensis demortuae forent, eae omnes nudae cum eodem laqueo quo essent praecinctae efferrentur, et post id decretum virgines voluntariam mortem non petisse pudore solo deterritas tam inhonesti funeris. Claudam notas istas insigni loco Valerii Maximi, qui lib. IV. cap. 5 ait verecundiam esse parentem omnis honesti consilii, tutelam solemnium officiorum, magistram innocentiae, eamque omni tempore favorabilem prae se ferre vultum. Idem lib. VI, cap. 1 pudicitiam ait esse virorum pariter ac feminarum praecipuum firmamentum. At non solum in feminis vituperabatur nuditas, sed etiam in viris. Narrat enim Massurius Sabinus apud A. Gellium lib. X, cap. 15 flaminem dialem non potuisse tunicam intimam exuere nisi in locis tectis, ne sub coelo tamquam in oculis Jovis nudus esset.
 
 
-[0459D] {#pl.4.0459d}
+[459D] {#pl.4.459d}
 Pudor ponitur. Quamvis ita scriptum sit in omnibus fere libris manuscriptis et in editionibus, mallem tamen scriptum fuisse caeditur, uti legitur in uno codice Remigiano et in Beccensi, et uti se legisse in veteribus aliquot libris testantur Morellius et Pamelius. Nam paulo post istic video scriptum, honor continentiae ac pudor caeditur. Hanc lectionem confirmare videtur etiam codex Camberonensis apud Pamelium, itemque alius Neapolitanus in margine exemplaris mei Manutianae editionis notatus, in quibus scriptum erat laeditur. Et tamen, quamquam ea vera sint, non sum ausus mutare contra 531 tot veterum codicum et editionum auctoritatem. Gregorius Nazianzenus in carmine ad Olympiadem ait pudoris jacturam flagitiorum omnium certissimam esse parentem.
 Denotanda. Id est denudanda. Vide notas ad Epistolam LXIII, pag. 477.
 
 
-[0460B] {#pl.4.0460b}
+[460B] {#pl.4.460b}
 Contrectanda. Dissimulandum non est conspectanda scriptum esse in uno libro vetere, laudato in margine editionis Lugdunensis anni 1544, in quo descriptae sunt variae lectiones ex pluribus antiquis codicibus manuscriptis.
 
 
-[0460C] {#pl.4.0460c}
+[460C] {#pl.4.460c}
 Verecunda sis. Codex Burgundicus, verecunda sit virginitas inter viros. Sordida ista Pem. Voss. 2. Theatra Voss. 1. Vetus Innom.
 XX.-- Expugnator. Veteres editiones et quinque libri veteres habent expugnatus. Quae lectio potest esse bona. Ego tamen aliam praefero, tum quia habetur in editionibus Manutii et Morellii et in duodecim antiquis codicibus, tum etiam quia infra in libro de lapsis legitur pag. 184: Hostem nunc et expugnatorem domesticum non haberent.
 Viduae antequam nuptae. Hieronymus in Epistola ad Eustochium de servanda Virginitate: Videas plerasque viduas antequam nuptas infelicem conscientiam mentita tantum veste protegere. In Apologia Apuleii: Fortasse adhuc vidua antequam nupta domi sedisset. Ovidius lib. II, Fastorum, viduae cessate puellae. Caeditur Neap. Ponitur Vat. 1, 2, 3.
 XXI.-- Timentem. Hanc lectionem praeferunt omnes fere veteres libri et editiones. Pamelius posuit docentem; quam lectionem ego reperi in sex codicibus antiquis, in quorum uno primo scriptum fuit timentem, sed postea id deletum est ut scriberetur docentem. Alii numero viginti habent timentem. Ait ergo Cyprianus timere se pro virginibus Deo dicatis, si non observaverint vitam proposito suo congruentem; adeoque illas admonet ut in incoepto perseverent.
 
 
-[0460D] {#pl.4.0460d}
+[460D] {#pl.4.460d}
 Quae virgo es. Postea sequitur in editione Erasmi, ex qua aliae acceperunt, quae Deo servis. At ego, cum istud non invenerim nisi in uno veteri libro, desit autem in omnibus aliis, id est viginti, in primis vero in Seguieriano, existimavi non esse Cypriani et additum fuisse a quodam studioso, fortassis in margine, per speciem interpretationis. Itaque expunxi.
 Cum centeno. Retinui hanc lectionem, quia extat in omnibus antiquis codicibus, etiam in Seguieriano, et in editionibus quae Manutianam antecesserunt. Prudentius in Carmine de sancta Agnete ait: Cingit coronis interea Deus Frontem duabus martyris innubae. Unam decemplex edita septies Merces perenni lumine conficit. Centenus extat fructus in altera. In codice Pithoeano et in Veronensi legitur istic: Primus cum centesimo. Hieronymus in 532 Epistola ad Eustochium de servanda Virginitate: Centesimus et sexagesimus fructus de uno sunt semine castitatis. Joannes Saresberiensis lib. VIII, Policratici cap. 11: Non tamen quod conjugali detraham castitati, sed centesimum aut sexagesimum fructum, licet de radice tricesimi oriatur, minime arbitror tricesimo comparandum.
 
 
-[0461C] {#pl.4.0461c}
+[461C] {#pl.4.461c}
 Sexagenarius. Prudentius l. II adversus Symmachum: Sunt et virginibus pulcherrima praemia nostris. Et mox: Hic decies seni rediguntur in horrea fructus.
 Cogitatio. Ita omnes fere libri veteres. Duo tamen habent colluctatio. In Veronensi scriptum primo fuit colluctatio, sed supra lineam scriptum est cogitatio. Me deest in Oxon. In vos pudica Impress. fere omnes. Debet in vos Oxon. Temulenta Ver. Ejusdem virtutis et animi Voss. 2. Addit Lin. Parem se integritas praestat in omnibus, nec bonum virginitatis cultus infamet. Arctus Bod. 2. Martyrem Oxon. Martyras Thu. Corb. Ad gratiam Bod. 1, 2. Thu. Foss. Corb. MR. Perseverantibus Bod. 1.
 XXII.-- Non nubunt. Codex Fuxensis, non nubent neque nubentur. Seguierianus et unus alius vetus non nubuntur tantum. Nubendi vocabulum saepe reperitur in obscoenis, ut post Lipsium annotavit vir doctissimus Joannes Seldenus lib. V, cap, 4 de jure naturali et gentium, et nos quoque alibi monuimus. Et ita videtur etiam sensisse Servius grammaticus in secundum Aeneidos: Innuptae, quae nunquam nubit. Nam virgo potest et nubere. Tertullianus lib. IV, adversus Marcionem: Manente matrimonio nubere adulterium est. Idem in Apologetico agens de Incarnatione Christi ait Dei Filium nullam de impudicitia habere matrem, etiam quam videbatur habere non nupserat. Ubi manifestum est vocem nupserat positam esse pro coitione mulieris cum viro. Alioqui falsum esset quod ait Tertullianus, cum certum sit Mariam matrem Christi ductam fuisse a Josepho, nuptam fuisse Josepho, uxorem ejus fuisse, et propterea Christum existimatum filium fabri, quia filius ejus mulieris erat quae fabri uxor erat, quia filius est quem nuptiae demonstrant. Hinc in scholiis sancti Cyrilli de Incarnatione Domini cap. 25 legitur: Natus est enim ex virgine, et solus habet matrem innuptam, id est virginem, quae non congressa erat cum marito. Nam et Rufinus lib. I, cap. 6 Hist. eccles., innuptam dixit pro virgine. Pro quo Hieronymus in initio libri adversus Helvidium dixit Mariam fuisse matrem antequam nuptam, quia nimirum conceperat ex Spiritu sancto antequam ex sponsa fieret uxor Josephi. Et sanctus Ambrosius in Epistola de Bonoso episcopo accusato in synodo Capuensi quod diceret Mariam virginem habuisse plures liberos: Neque enim elegisset Dominus Jesus nasci per virginem, si eam judicasset tam incontinentem fore ut illud genitale dominici corporis, illam aulam regis aeterni concubitus humani semine coinquinasset. Caeterum, ut id quoque obiter dicam, Rigaltius arbitratus est hunc locum ex Apologetico Tertulliani sic scribendum esse ut dicatur Christum nullam de pudicitia habere matrem, quia videbat Latinum Latinium et Pamelium ita legisse in quibusdam vetustis exemplaribus. Ego contra puto retinendam esse lectionem vulgatam, quae vetustissimorum et optimorum codicum auctoritate nititur, ut sensus sit Christi matrem nullam impudicitiae labem, non quidem obscoenae attrectationis injuriam, ut Rufini verbis utar, passam esse, quippe quae numquam cum marito exercuerit conjugale commercium, sive, ut loquar cum Lactantio, nunquam per voluptatis illecebras copulata est cum marito. Vide Erasmi annotationes in hunc locum Matthaei.
 
 
-[0462D] {#pl.4.0462d}
+[462D] {#pl.4.462d}
 Jam vos esse coepistis. Hieronymus in expositione psalmi XLIV, ad Principiam: Sexus devoratur a virgine. Christum portat in pectore. Jam possidet quod futura est. Idem in Epistola ad Eustochium de Custodia virginitatis: Gaude soror, gaude filia, gaude mi virgo, quia quod aliae simulant tu vere esse coepisti.
 Gratiam. Hanc lectionem praeferunt omnes fere libri veteres et veteres editiones. Manutius maluit gloriam. Hinc acceperunt posteriores editiones. Ego tot veterum exemplarium et editionum contra scribentium auctoritatem contemnere non audeo. Si quis tamen mavult gloriam, judicio suo fruatur.
 Castae perseveratis et virgines. Hieronymus in Epistola ad Eustochium de Custodia virginitatis: Et quia maritorum expertae sunt dominatum, castae vocantur et nonnae. Quid sint nonnae quaere in glossario Latino Cangii. Servate quod debetis Foss. Cum tristitia Ver. Dominus, Dominus Deus vester. Bod. 1, 2, 4. Nec ad terrena Bod. 2.
 
 
-[0463B] {#pl.4.0463b}
+[463B] {#pl.4.463b}
 XXIII.-- Habitationes. Codex Fuxensis mansiones. Quod fortasse melius est. Nam in capite XIV, Evangelii secundum Joannem, ad quod istic respicit Cyprianus, legitur in editione vulgata: In domo patris mei mansiones multae sunt. Sed heic meminisse oportet Cyprianum alia versione usum esse quam ea qua nos utimur.
 
 
-[0463C] {#pl.4.0463c}
+[463C] {#pl.4.463c}
 Ad divinum lavacrum. Ita posui secutus fidem unius libri mei veteris. Atque ea lectio mihi videtur optima. Nam alia est admodum intricata, quae ita habet: Omnes quidem qui ad divinum munus et patrium Baptismi sanctificatione perveniunt. Quid 533 enim heic facit vox patrium? Et tamen illa habetur in codice Seguieriano et in sex aliis. Alii septem et veteres editiones praeferunt patrimonium, Beccensis patriam. Sed nullum horum vocabulorum congruit huic loco, mea quidem sententia. Si quis tamen horum alterutrum retinere voluerit. non repugno.
 Quomodo portavimus. Refert hanc postremam libri istius partem sanctus Augustinus lib. IV de Doctrina christiana cap. 21. Esset Oxon. ex omnibus mss. Est Impr. Copiosa Ar. Copia foecunditatis Bod. 1, 2. Ver. Voss. 1. Ad gloriam deest in Ar. MR. Promerenda MR. Secundus de coelo Thu. Foss. Corb.
 
 
-[0463D] {#pl.4.0463d}
+[463D] {#pl.4.463d}
 XXIV.-- Minores natu praebete. Post ista Pamelius, cui praeiverat editio quae dicitur Gravii, adjecit ex codice Affligeniensi et ex Coloniensi, majoribus ministerium; idque optime quadrare ait. Ego non disputo an optime quadret. Illud tantum aio, me ideo expunxisse haec duo vocabula, quia illa non inveni in antiquis editionibus, neque in ullo eorum veterum exemplarium quibus usus sum, id est viginti septem.
 
 
-[0464B] {#pl.4.0464b}
+[464B] {#pl.4.464b}
 Virginitas honorari. Id est, cum in vobis Dominus martyrium coeperit honorare, ut scriptum est in libro de Laude martyrii, pag. 352, quando ignes aut cruces, ut ait in hoc ipso libro de Habitu virginum, pag. 175, sanctus Martyr, aut ferrum vel bestias patiemini ut coronam martyrii accipiatis. Prudentius in Carmine de sancto Fructuoso episcopo Tarraconensi: Carcer christicolis gradus coronae est. Hieronymus in Quaestione XI ad Hedibiam: Triumphus Dei est passio martyrum et pro Christi nomine cruoris effusio et inter tormenta laetitia. Virginitas igitur incipit honorari cum virgo christiana incipit pati pro nomine Christi. Cyprianus in libro de Unitate Ecclesiae, pag. 201: Confessio exordium gloriae est, non meritum jam coronae, nec perficit laudem, sed initiat dignitatem, et Epist. LXXVII, ad Martyres, pag. 159: Fustibus caesi prius graviter et afflicti per ejusmodi poenas initiastis confessionis vestrae gloriosa primordia. Inde illa querela Secundae virginis et martyris, quae cum videret Rufinam sororem suam flagellari, clamavit ad judicem: Cur sororem meam gloria afficis, me vero ejus gloriae non pateris esse participem? Celerinus in Epistola ad Lucianum, pag. 29: Sic coronet te cujus nomen confessus es.

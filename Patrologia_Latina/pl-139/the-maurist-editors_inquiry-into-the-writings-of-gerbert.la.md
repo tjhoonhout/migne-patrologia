@@ -1,17 +1,17 @@
 ---
-id: pl.139.6902
-sigla: pl.139.inquiry-into-the-writings-of-gerbert
+id: pl.139.6902.la
+work: pl.139.6902
 title: "Inquiry into the Writings of Gerbert"
-work: "Inquiry into the Writings of Gerbert"
 creator: "The Maurist Editors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 139"
+authority-type: father
+edition: "PL 139"
 columns: "139"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6902.xml)"
 status: current
-anchors: "sigla.reference — {#pl.139.colN}"
+anchors: "migne-column — {#pl.139.colN}"
 ---
 
 # Inquiry into the Writings of Gerbert
@@ -19,263 +19,262 @@ anchors: "sigla.reference — {#pl.139.colN}"
 **Author**: The Maurist Editors  
 **Series**: PL 139  
 **Columns**: 139  
-
 [139] {#pl.139.139}
 Disquisitio de scriptis Gerberti
 DISQUISITIO DE SCRIPTIS GERBERTI, POSTMODUM SYLVESTRI II.( Histoire littéraire de la France par des religieux bénédictins de Saint-Maur, tom. VI, pag. 577.)
 Quoiqu' il soit venu jusqu' à nous un grand nombre d' écrits de la façon de Gerbert, nous ne sommes point assurés d' avoir toutes les productions de sa plume. Nous ne pouvons pas non plus nous flatter qu' on nous ait conservé la connaissance de toutes celles qui sont perdues, tant il a écrit pendant le cours d' une longue vie. Entrons en discussion. Pour le faire avec quelque ordre, nous commencerons par ses ouvrages sur les arts libéraux, comme les premiers qu' il a écrits. Ensuite nous viendrons à ceux qui traitent de matières ecclésiastiques.
 
 
-[0063B] {#pl.139.0063b}
+[63B] {#pl.139.63b}
 1o Personne n' ignore que le savoir dominant de Gerbert était la science des mathématiques; comme l' arithmétique et la géométrie sont les deux ailes du mathématicien, selon Platon, Gerbert y donna une application particulière, quoique, s' éloignant de l' opinion de cet ancien philosophe, il compte la musique au second rang après l' arithmétique ( Praef. in geom. ). Il a beaucoup écrit sur cette première partie des mathématiques; mais on n' a presque rien imprimé de ses productions sur ce sujet, et peut être avec raison. Dom Bernard Pez en visitant les bibliothèques de Bavière, trouva dans celle de l' abbaye de Saint-Emmeran, à Ratisbonne, un traité d' arithmétique qu' il croyait sans difficulté de la façon de Gerbert (PEZ, Anec. t. I, diss. p. 38, n. 63) . Ce qui le lui persuadait est qu' il suit son Abacus dans un manuscrit in-4o, ancien de six cents ans, et que le nom de l' auteur est désigné par un G majuscule, à la tête du titre tel que le voici: G. Liber subtilissimus de arithmetica. L' ouvrage est dédié, par une préface ou épître dédicatoire, à un des maîtres de Gerbert, dont le nom n' est non plus désigné que par une S majuscule. Il serait difficile de deviner qui était ce Mécène. On ne trouve sur cela aucun éclaircissement dans les lettres de notre philosophe. S' il est permis de donner quelque chose à la conjecture, il y a beaucoup d' apparence qu' il s' agit ici d' un des maîtres que Gerbert eut en Espagne. Ce fut là en effet qu' il apprit particulièrement l' arithmétique. Quel qu' il ait été, Gerbert dès l' inscription de son épître lui marque beaucoup d' estime et de respect: Doctori et Patri, ce sont ses expressions, Theosopho J. G. filius ejus, licet minus idoneus, quidquid salutis in Christo patri filius. L' épître commence par ces mots: Cum omnis hodieque liberalium artium; et le corps de l' ouvrage par ces autres: Graece arithmetica, Latine dicitur numerorum scientia.
 
 
-[0064B] {#pl.139.0064b}
+[64B] {#pl.139.64b}
 Dans le manuscrit coté 3413, in-4o, de la bibliothèque de Jean Selden (Cat. mss. Angl. t. I, par I, p. 124, 1) , se trouvait autrefois, avec l' Arithmétique et la Musique de Boëce, et autres écrits, un traité de Gerbert avec sa préface sous ce titre: Gerberti Theorica cum prologo in eamdem. Oudin l' a entendu d' un traité de théorie d' arithmétique (OUD. Scrip. t. II, p. 512) . Si cela est, ce pourrait fort bien être le même écrit que celui dont on vient de rendre compte, quoiqu' il ne soit pas revêtu de tous les mêmes caractères qu' il porte dans le manuscrit de Saint-Emmeran.
 
 
-[0064D] {#pl.139.0064d}
+[64D] {#pl.139.64d}
 2o Un autre ouvrage de Gerbert sur l' arithmétique est son fameux Abacus (PEZ, ib.) . Il se trouve dans le même manuscrit de Ratisbonne; mais le commencement y manque. Dans l' inscription il est adressé à Otton III, et porte aussi le titre d' Algorismus. La lettre de ce prince à Gerbert (GERB. Ep. par. I, ep. 153) pour le prier de lui apprendre tous les raffinements de l' arithmétique fait juger que ce fut à cette occasion que Gerbert le composa. On ne doit donc pas le confondre, comme quelques écrivains semblent l' avoir fait (OUD. ib.) , avec d' autres écrits sur le même sujet, adressés à Constantin de Fleuri. Ce qui y a donné occasion, c' est que ce traité se trouvant avec celui des multiplications et une lettre à Constantin dans un des manuscrits que Joseph Scaliger légua à la bibliothèque de l' université de Leyde, on n' aura fait des deux qu' un seul et même écrit. On a encore un autre exemplaire de cet Abacus dans un manuscrit du XIe siècle qui se conserve à la bibliothèque du Roi, sous le nombre 5366. 5 (LE BEUF, t. II, p. 84, not.) . Nous avons dit ailleurs que cet écrit n' est autre chose que des tables d' arithmétique, où Gerbert a tracé les différentes combinaisons des chiffres arabes. Vignier fait mention d' un autre ouvrage dans le même goût, sur le même sujet et sous le même titre, composé par un nommé BERNELIN 1 , que l' on ne connaît point d' ailleurs, quoiqu' on le suppose disciple de Gerbert.
 
 
-[0065B] {#pl.139.0065b}
+[65B] {#pl.139.65b}
 Guillaume de Malmesburi et ceux qui l' ont copié (MALM. De Reg. Angl. l. II, c. 10, p. 65; ALBER. Chr. par. II, p. 30) disent clairement que Gerbert enleva aux Sarrasins d' Espagne l' Abacus dont on vient de donner une idée; mais ils conviennent que les règles qu' il y prescrit sont inintelligibles, à ceux même qui font plus d' effort pour les comprendre. Rien au reste n' est plus plaisant que l' idée qu' ils s' étaient formée de ce livre. On voit bien qu' ils ne le connaissaient pas, puisqu' ils nous le représentent comme le grimoire de Gerbert. La manière dont ils racontent sérieusement que Gerbert le déroba à son maître est encore plus ridicule.
 
 
-[0065C] {#pl.139.0065c}
+[65C] {#pl.139.65c}
 Outre les trois exemplaires déjà marqués de l' Abacus de Gerbert, il y en a encore deux autres dans deux manuscrits de la bibliothèque du Roi, le 2231 et le 4312 (MONTF. Bib. bib. p. 955 2, 987 1) 2 . Il se trouve aussi avec ce titre Gerberti scholastici Abacus compositus dans celle du Vatican (app. 88, 1) , parmi les manuscrits de Christine, Reine de Suède sur la philosophie. On ne saurait dire précisément si les deux ouvrages du même auteur qui se voient parmi les mêmes manuscrits, l' un sous le titre: Regulae Abaci, l' autre intitulé: De numeris, sont la même chose que l' Abacus. Peut-être n' est-ce là que l' ouvrage qu' Hériger abbé de Laubes composa sur ce fameux traité et qu' il intitula: Regulae numerorum super Abacum Gerberti (ALBER. Chr. par II, p. 32) .
 
 
-[0065D] {#pl.139.0065d}
+[65D] {#pl.139.65d}
 3o Gerbert fit encore divers autres traités sur le même sujet, que la plupart des écrivains ont confondus, mais qu' il importe de distinguer les uns des autres. On vient de voir que le manuscrit de Scaliger où se trouve l' Abacus contient aussi le traité des multiplications; Libellus multiplicationum. C' est apparemment le même écrit que M. l' abbé le Beuf témoigne avoir vu à la bibliothèque du Roi dans le manuscrit 5436 3. Ce traité est adressé à Constantin de Fleuri, que l' auteur qualifie son Théophile, et prescrit les règles des multiplications par les doigts. Manière de compter fort en usage chez les anciens, et que Gerbert fit revivre en son siècle.
 
 
-[0066A] {#pl.139.0066a}
+[66A] {#pl.139.66a}
 4o Ce traité de multiplication est sans doute différent (GERB. Ep. Pr., p. 2) de celui de la division ou fraction des nombres, De numerorum divisione, que le premier éditeur des lettres de Gerbert conservait manuscrit dans son cabinet (Cat. mss. Angl. t. II, p. 69. 2) , et qui dans un manuscrit d' Isaac Vossius porte pour titre: Regulae de divisionibus. Suivant l' exemplaire de le Masson, on voit à la tête la lettre de Gerbert à Constantin de Fleuri, laquelle fait la 160e du recueil dans la première édition, et la 161e dans l' édition de du Chesne. A la fin de cette lettre le Masson a publié les premiers mots du traité, qui commence ainsi: De simplici. Si multiplicaveris singularem numerum, etc. Ce qui ne se lit point dans le second éditeur. Gerbert dans cette lettre annonçant à son ami l' ouvrage qu' il lui envoie, le représente comme un écrit de géométrie, plutôt que d' arithmétique. De sorte qu' on peut douter si cette lettre regarde le traité de la division des nombres, et par conséquent si la place qu' elle occupe à la tête de ce traité n' est pas plutòt arbitraire que naturelle. L' écrit dont elle parle, quel qu' il fût, était court, si l' on a égard aux paroles, mais prolixe par rapport aux sentences: Brevem quidem verbis, sed prolixam sententiis.
 
 
-[0066C] {#pl.139.0066c}
+[66C] {#pl.139.66c}
 5o A tous ces écrits sur l' arithmétique Gerbert en ajouta encore un autre, auquel il a donné pour titre, Rhythmomachia, c' est-à-dire, suivant la force du terme grec, le combat des nombres ou des chiffres. Ce traité se trouve dans un manuscrit appartenant autrefois à la bibliothèque de M. de Thou, et qui est aujourd' hui dans celle du roi, le 4001 entre les manuscrits de M. Colbert (MAB. Ann. t. II p. 215, 216) . M. l' abbé le Beuf, qui l' a examiné, dit que ce petit écrit n' y occupe que quatre pages, et que le jeu de chiffres, dont il donne les règles, a beaucoup de ressemblance avec le jeu des échecs. Il y est effectivement question de pyramides et d' autres pièces de différentes couleurs, noires, blanches, rouges; et il y est fait mention de prises. Jean de Salisbéri, évêque de Chartres, avait connaissance de ce jeu de chiffres, quoique le titre soit un peu défiguré dans la lettre où il en parle (ep. 235) . Le peu qu' il en dit au reste confirme l' idée que nous en venons de donner. Gerbert n' y cite que Boëce; mais on ne doute point qu' il n' en eût puisé quelque chose dans Pythagore, comme avait fait Wibolde évêque d' Arras et de Cambrai pour son jeu des vertus, dont nous avons rendu compte.
 
 
-[0067A] {#pl.139.0067a}
+[67A] {#pl.139.67a}
 Casimir Oudin (Script. supp. p. 313) assure que le Rhythmomachia de Gerbert a été imprimé avec les quatre livres en allemand sur le jeu des échecs, que le duc de Brunswick et de Lunebourg publia, sous le nom emprunté de Gustavus Sélénus, à Leipsik, l' an 1616, en un volume in-folio, qui est devenu très-rare. Un savant moderne (LE BEUF, ib. p. 85, 86 not.) , qui rapporte ce fait d' après Oudin, lui a prêté un sens étranger. Il ne dit point en effet, comme l' avance ce savant, que ce prince n' a fait que publier en allemand l' écrit de Gerbert, mais seulement que cet écrit a été imprimé avec l' ouvrage en allemand du sérénissime prince.
 
 
-[0067B] {#pl.139.0067b}
+[67B] {#pl.139.67b}
 On ne saurait dire précisément si tous ces écrits de Gerbert sur l' arithmétique, qui n' ont pas été inconnus de Trithème (Chron. Hirsaug. t. I, p. 142) , se trouvent ensemble réunis dans deux différents manuscrits de la bibliothèque du Vatican, entre ceux qui ont appartenu à la reine Christine, sous le simple titre de: Arithmetica Gerberti scolastici (MONTF. ib. p. 24 2, 58 1) ; ou si ce n' est seulement que quelqu' un des traités de notre philosophe sur ce sujet. Comme cependant un de ces manuscrits annonce les ouvrages de Bernelin, disciple de Gerbert, sur la même matière, conjointement avec l' Arithmétique de son maître, on pourrait l' entendre de tout ce que Gerbert en a écrit, dont on aura fait un recueil, en y joignant les productions de Bernelin.
 
 
-[0067C] {#pl.139.0067c}
+[67C] {#pl.139.67c}
 6o Si Gerbert n' a pas autant publié d' écrits sur la géométrie que sur l' arithmétique, un seul traité qui nous reste de lui sur cette première faculté, est au-dessus de tout ce qu' il nous a laissé sur l' autre. Ce traité de géométrie est effectivement aussi estimable pour sa brièveté et sa clarté que pour les choses qu' il contient, la méthode et la manière dont elles y sont traitées. On peut douter avec raison si depuis la première décadence des lettres jusqu' à leur dernier rétablissement quelqu' un a mieux réussi à traiter ce sujet.
 
 
-[0067D] {#pl.139.0067d}
+[67D] {#pl.139.67d}
 Gerbert commence son écrit par découvrir l' origine de la géométrie, et les deux principaux usages auxquels on l' a employée. Il en donne ensuite la définition, et en montre l' utilité: en quoi il n' oublie pas d' avertir qu' elle sert particulièrement à faire connaître et admirer la puissance ineffable et la souveraine sagesse de Dieu, qui a tout fait avec nombre, poids et mesure. Passant de là à établir les principes, et prescrire les règles de cette science, il touche d' abord quelque chose de son excellence, en rappelant les éloges qu' en fait S. Augustin dans ses divers ouvrages, nommément dans son traité de la Quantité de l' âme. Pour mettre son écrit à la portée de tout le monde, et le rendre surtout utile à ceux qui ne font que commencer, qu' il a particulièrement en vue, après avoir fait des excuses aux savants, il s' applique à donner des notions claires des termes, des figures, en un mot de tout ce qui concerne la géométrie. Il porte son attention jusqu' à faire connaître les mesures des anciens, qu' il possédait à fond.
 
 
-[0068A] {#pl.139.0068a}
+[68A] {#pl.139.68a}
 Il va encore plus loin. Afin de rendre les choses sensibles, et les faire, pour ainsi dire, toucher au doigt, il donne des exemples de chaque découverte qu' on se propose, et enseigne comment il faut s' y prendre pour y réussir. A cet effet, il met sous les yeux de ses lecteurs toutes les sortes de figures en usage dans l' exercice de cette science. Il leur apprend les différentes opérations peur réussir à mesurer un champ oblong, carré, triangulaire; à prendre la hauteur d' un arbre, d' une tour, d' une pyramide; à connaître la quantité d' eau qui est dans un puits; à faire de justes compartiments; à trouver le méridien pour la construction des cadrans.
 
 
-[0068B] {#pl.139.0068b}
+[68B] {#pl.139.68b}
 Boëce, qui était l' auteur favori de Gerbert, fut, comme il paraît, un des guides qu' il suivit dans le traité en question. Mais il n' y a pas lieu de douter qu' il ne tirât aussi de grandes lumières de ces belles figures de géométrie, dont il fit l' acquisition dans un de ses voyages d' Italie (Ep. par. I, ep. 8) . Il donnait tant d' étendue à cette science, qu' il soumettait à son empire les nombres mêmes dont on se sert pour compter (ep. 134) .
 
 
-[0068C] {#pl.139.0068c}
+[68C] {#pl.139.68c}
 Ce traité de Gerbert, qui se trouvait autrefois dans la bibliothèque Farnèse sous le titre de Liber geometriae artis (Bzov. Vit Scil. c. 7, p. 23) , et qu' on voit aussi manuscrit à celle du roi, a été imprimé par les soins de dom Bernard Pez (Anec. t. III, par. II, p. 1-82; diss. p. 7, 8) . Le manuscrit d' où il l' a tiré est anci n de six cents ans ou environ, et se trouve à l' abbaye de Saint-Pierre de Saltzbourg. Il ne représente point avec exactitude le texte original, non plus que les figures géométriques dont il est rempli, et que l' éditeur a eu soin de faire graver en bois le mieux qu' il lui a été possible.
 7o Trithème nous apprend que Gerbert avait fait deux autres traités, l' un sur la composition de l' astrolabe, l' autre de la manière de construire le cadran, ou quart de cercle, autre instrument de mathématique. Ce double traité se trouve dans les manuscrits 1246 et 1269 de la bibliothèque de Sorbonne; et M. l' abbé le Beuf en rapporte le commencement. Gerbert y traite aussi des cadrans solaires.
 
 
-[0068D] {#pl.139.0068d}
+[68D] {#pl.139.68d}
 8o On a imprimé celui qu' il a composé sur la sphère, que le même Trithème qualifie un écrit aussi beau que nécessaire, pulchrum et necessarium opus, Ce n' est cependant qu' une lettre à Constantin de Fleuri, ami de Gerbert. Encore n' est-elle pas de longue haleine. Dom Mabillon (ib., p. 212-215) l' ayant déterrée dans un manuscrit de l' abbaye de S. Germain des Prés, l' a donnée au public dans le II volume de ses Analectes. L' auteur y décrit assez en détail, quoiqu' en peu de mots, la manière de construire les sphères, détail, au reste, qui fait voir que l' usage n' en était pas fort commun en France. Pour avoir tout ce que Gerbert a écrit sur ce sujet et qui est venu jusqu' à nous, il faut joindre à la lettre précédente celle qu' il adresse à Remi moine de Trèves, et dans laquelle il parle aussi de la structure de la sphère qu' il représente comme un travail pénible. On voit par cette lettre qu' on employait le tour pour façonner la sphère et le cuir de cheval pour la couvrir. Notre philosophe y travaillait lui-même, quelqu' occupé qu' il fût d' ailleurs.
 
 
-[0069B] {#pl.139.0069b}
+[69B] {#pl.139.69b}
 9o Gerbert a aussi écrit sur quelque partie de la dialectique. Mais il ne l' a fait que par occasion, comme on va le voir, et non à titre de professeur qui donnerait des leçons de cette science. On a de lui un petit traité qu' il a composé sur une difficulté tirée de Porphyre, et qui regarde les prédicaments (PEZ. ib. t. II, par. II, p. 151) . Il s' y agit proprement de savoir si raisonnable et raisonnant on la même étendue, ou, pour parler en dialecticien, la même puissance (p. 149-150) . C' est ce qui a fait intituler cet écrit: De rationali et ratione uti. Il est dédié à l' empereur Otton III, par une épître qui nous apprend en quel temps et à quelle occasion il fut composé.
 
 
-[0069C] {#pl.139.0069c}
+[69C] {#pl.139.69c}
 Pendant l' été de 997, ce prince se trouvant en Italie, où il se préparait à la guerre contre les Windes que Gerbert nomme Sarmates, il avait à sa suite plusieurs savants, du nombre desquels était Gerbert, et se plaisait à leur proposer des questions subtiles et épineuses de philosophie (MAB. ib. t. I, in fin.) . Personne n' y ayant répondu d' une manière satisfaisante, il enjoignit à Gerbert de résoudre celle qui regardait le raisonnable et le raisonnant. Celui-ci ne put l' exécuter sitôt pour cause de maladie. Mais, après avoir recouvré la santé, il le fit par le petit ouvrage dont il s' agit ici. Il y entre dans une longue et sérieuse discussion, qu' il appuie tant de l' autorité des anciens philosophes que de ses propres raisonnements, et d' une figure pour rendre la chose plus sensible. Mais il faut avouer que la difficulté n' en valait pas la peine. Aussi Gerbert s' est-il cru obligé de s' excuser, à la fin de son écrit, d' avoir entrepris de traiter un sujet peu convenable à la gravité épiscopale, dont il était revêtu. S' il le fit, ce ne fut que par le désir de plaire à l' empereur, qui s' occupait alors d' un genre d' étude auquel la question discutée n' était pas étrangère.
 
 
-[0069D] {#pl.139.0069d}
+[69D] {#pl.139.69d}
 Le meilleur morceau de tout l' écrit est l' épître dédicatoire. Outre les traits historiques que nous en venons de rapporter, et dont quelques-uns sont fort glorieux à la mémoire d' Otton III, elle sert à faire connaître l' habileté de l' auteur à faire sa cour aux grands. C' est aussi l' unique partie de l' ouvrage, que dom Mabillon (ib., p. 121-123) avait jugee digne de l' attention du public, s' étant borné à la faire imprimer seule, quoiqu' il eût l' écrit en entier. Mais comme son exemplaire n' exprimait le nom de l' auteur et celui du Mécène que par les lettres initiales, il crut que l' écrit pouvait appartenir à Gebehard, évêque d' Ausbourg, qui était aussi du voyage d' Italie dont on a parlé. Ayant acquis toutefois, dans la suite, plus de lumières sur ce point, il reconnut que c' était un ouvrage de Gerbert (Ibid., in fin. t. II, p. 215) . C' est ce qui a été vérifié depuis par l' édition que dom Bernard Pez a donnée de l' écrit en entier sur un manuscrit de l' abbaye de Tégérensée en Bavière, ancien de six cents ans, dans lequel les noms de Gerbert et de l' empereur Otton sont écrits tout au long (PEZ, ib. diss., p. 69, n. 3) . Ils sont exprimés de la même manière dans un autre manuscrit de même âge, appartenant à l' abbaye de saint Emmeran, qui contient le même traité.
 
 
-[0070B] {#pl.139.0070b}
+[70B] {#pl.139.70b}
 10o A la fin de l' ouvrage, dans ce dernier manuscrit, se lisent douze vers élégiaques, que l' éditeur a fait imprimer à la tête (Ibid., t. I, par. II, p. 149, 150) . C' est une prosopopée, où le poëte fait faire à la philosophie un grand éloge de l' écrit, comme propre à s' avancer promptement dans les voies de la sagesse. Dom Pez ne doute point que ces vers, qui sont tolérables et meilleurs qu' une infinité d' autres de ce temps-là, ne soient de la façon de Gerbert. Nous en prendrons occasion de parler des autres poésies de notre philosophe, suivant la connaissance que nous pouvons en avoir.
 
 
-[0070C] {#pl.139.0070c}
+[70C] {#pl.139.70c}
 Il y a de lui une autre épigramme en douze vers héroïques sur le portrait du célèbre Boëce, que d' habiles connaisseurs regardent comme une pièce trèsélégante (CAVE, p. 512; OLEAR., bib., par. II, p. 181) . Ce n' est pas sans raison; et l' on peut ajouter qu' on ne ferait pas déshonneur aux poëtes des bons siècles de la compter au nombre de leurs productions. Cette epigramme seule vaut mieux, pour le bon goût, l' énergie, la noblesse des termes et les autres beautés de la poésie, que toutes les autres pièces de vers qu' ont enfantées le siècle de Gerbert et les deux suivants. Aussi ne l' a-t-on pas jugée indigne d' occuper une place dans le Recueil des petites poésies des anciens où elle est imprimée (ep. et poes. vet., l. II, p. 65) . De là on l' a fait passer dans les dernières éditions des Annales de Baronius, pour compléter l' éloge de Boëce. Elle se trouve nommément dans l' édition de 1658, à l' année 526, page 117. Le portrait de ce philosophe, qui donna occasion à cette épigramme, était celui qu' Otton III avait dans son cabinet. On voit par-là que l' auteur la composa lorsqu' il se fut retiré près de cet empereur.
 
 
-[0070D] {#pl.139.0070d}
+[70D] {#pl.139.70d}
 Elle a été sans doute inconnue à un savant de nos jours, qui ne parle de la versification de Gerbert qu' avec un souverain mépris (GOUJ. Etat des sciences, p. 72) . Il n' est pas plus heureux, lorsqu' il fait parler notre philosophe en ces termes: Je n' ai jamais composé de vers, lui fait-il dire, maintenant j' y prends goût, et tant qu' il me durera, je vous enverrai autant de vers qu' il y a d' hommes distingués en France. Ce n' est point Gerbert qui s' exprime ainsi, mais Otton III, son disciple, alors roi de Germanie et depuis empereur. La lettre citée, qui est la cent cinquante-troisième entre celles de Gerbert, en fait la preuve complète. Otton y prie ce cher maître, alors archevèque de Reims, de lui apprendre à fond l' arithmétique et le grec, et s' engage, dans l' ardeur qu' il se sentait pour la versification, à lui envoyer autant de vers qu' il y avait alors d' hommes en France. Expression hyperbolique, à la vérité, mais à laquelle il faut laisser toute son étendue, sans la restreindre par le terme d' hommes distingués qui lui prescrit des limites extrêmement étroites et qui ne se lit point dans le texte original.
 
 
-[0071B] {#pl.139.0071b}
+[71B] {#pl.139.71b}
 Quant aux autres pièces de vers de la façon de Gerbert, nous n' en connaissons que quatre, qui sont autant d' épitaphes, chacune de quatre grands vers. Elles ont été faites pour orner les tombeaux de l' empereur Otton II, de Lothaire, roi de France; d' un duc, nommé Frédéric, et du scolastique Adalbert. Elles sont imprimées parmi les lettres de l' auteur, et y tiennent la place de la soixanteseixième et des trois suivantes. Ces épitaphes, au reste, n' ont rien au-dessus des autres poésies du temps que le laconisme ordinaire aux autres écrits de Gerbert.
 11o De ses poésies il faut passer à ses proses, ou séquences, qui ont beaucoup d' affinité ensemble. Un auteur de l' Histoire des papes, qui écrivait sur la fin du XIIe siècle, dont le manuscrit, qui se trouve à l' abbaye de Zwetlen, assure que la prose ad celebres, Rex coeli, etc., en l' honneur des anges, est de la façon de Gerbert (PEZ, ib., t. I, par. II, p. 380, 381) . Alberic de Trois-Fontaines, qui avait peutêtre puisé ce fait dans l' auteur précedent, atteste la même chose (ALB. chr., par. II, p. 36) . Nous ignorons, après tout, si cette prose existe encore quelque part. Elle ne se trouve point dans la collection de Josse Clichtoüe qui en a recueilli tant d' autres.
 
 
-[0071C] {#pl.139.0071c}
+[71C] {#pl.139.71c}
 12o On n' a pas plus de certitude sur l' existence du Traité de rhétorique, que Gerbert composa, comme il nous l' apprend lui-même dans une de ses lettres à Bernard, moine d' Aurillac (Gerb., ep. 92) . Il paraît, par ce qu' il en dit, que ce fut le premier, ou au moins un des premiers écrits qu' il publia après son retour d' Italie en France, et aussitôt qu' il se vit chargé de la direction des écoles de Reims. C' était un volume d' une juste grosseur, puisqu' il contenait vingt-six feuilles, ou membranes, comme on parlait alors; et l' idée que l' auteur nous donne de son mérite doit nous en faire regretter la perte. Gerbert apporta tant de soin à la composition de cet ouvrage, qu' il se flattait que les plus habiles lui feraient un accueil admirable, et qu' il serait d' une grande utilité aux étudiants, pour entrer dans l' intelligence et saisir ce qu' il y a de plus subtil et de plus obscur dans l' art et les écrits des rhéteurs.
 
 
-[0072A] {#pl.139.0072a}
+[72A] {#pl.139.72a}
 13o Jusqu' ici l' on avait regardé l' écrit anonynme sur l' Eucharistie, publié par le P. Cellot, comme un ouvrage d' Hériger, abbé de Laubes, vers la fin du Xe siècle et les premières années du suivant. Dom Mabillon, auteur de ce sentiment, semblait l' avoir établi d' une manière aussi solide que modeste (Act. ben., t. VI pr., n. 47, 48; An., l. LII, n. 99) . Mais les plus savants hommes ne sont jamais infaillibles dans leur critique. Il peut aisément échapper à leur sagacité des découvertes dans lesquèlles d' autres seront plus heureux. C' est ce qui est arrivé au sujet du véritable auteur de l' écrit en question.
 
 
-[0072B] {#pl.139.0072b}
+[72B] {#pl.139.72b}
 Dom Bernard Pez, l' ayant recouvré sous le nom de Gerbert, qui fut depuis pape, dans un manuscrit de l' abbaye de Gotveich en Autriche, du même temps que celui qui l' attribue à Hériger, a entrepris de le restituer au premier de ces deux écrivains (Anec. diss. p. 69, n. 2; t. I, par. II, p. 132) . Et il faut avouer que le titre, écrit en minium de la même main que le corps de l' ouvrage, est déjà une forte preuve en faveur de Gerbert. Preuve qui, jointe à l' identité de style entre cet écrit et les autres du même auteur, est au-dessus de tous les raisonnements de dom Mabillon. En l' abandonnant toutefois sur ce point, on ne lui conteste pas qu' Hériger n' ait aussi écrit sur l' Eucharistie.
 L' ouvrage dont il s' agit ici est intitulé: Traité du corps et du sang du Seigneur. Gerbert paraît avoir été déterminé à l' entreprendre par deux motifs principaux: l' un, de montrer que ceux qui, comme Pascase Radbert, soutenaient que le corps de Jésus-Christ dans l' Eucharistie est le même que celui qui, étant né de la Vierge, est mort et ressuscité, et queles autres qui, comme Raban de Mayence et Ratramne de Corbie, prétendaient le contraire, n' ont point eu de différents sentiments sur le fonds du mystère. L' autre motif, qui fit prendre la plume à notre écrivain, fut de faire voir l' absurdité de l' erreur imaginaire des Stercoranistes. On voit par-là qu' encore sur la fin du Xe siècle on agitait ces questions sur l' Eucharistie. Sur ce plan, Gerbert a divisé son écrit en deux parties. La première, qui est la plus prolixe, il l' emploie à prouver le premier point de son dessein, par un grand nombre de passages tirés des Pères grecs et latins, presque tous fort bien choisis. Il fortifie ces preuves par divers raisonnements pris de l' arithmétique, de la dialectique, de la géométrie, et appuyés de figures, dont on a omis la première dans la dernieère édition de l' ouvrage. Manière de raisonner qui découvre Gerbert à ne le pas méconnaître. Dans tout ce qu' il dit de Pascase, il ne parle de lui et de son ouvrage qu' avec de grands éloges. De même, toute cette première partie est remplie de preuves invincibles de la présence réelle de Jésus-Christ dans l' Eucharistie.
 
 
-[0072D] {#pl.139.0072d}
+[72D] {#pl.139.72d}
 Gerbert est fort succinct dans la seconde partio. Il s' y arrête particulièrement à faire sentir les inepties, comme il les qualifie lui-même, de ceux qui, pour appuyer l' opinion du Stercoranisme, abusaient de ces paroles de l' Evangile, au verset 17 du chapitre XV de S. Matthieu: Tout ce qui entre dans la bouche, descend, etc Il en prend occasion de rappeler le blasphème de quelques hérétiques qui prétendaient, à ce sujet, que Jésus-Christ avait ignoré la physique. Gerbert y fait aussi lui-même un peu le physicien, en expliquant la digestion. Il conclut enfin qu' il est absurde qu' un aliment spirituel, tel qu' est le corps de Jésus-Christ dans l' Eucharistie, soit sujet à la digestion et à ses suites. C' est, par conséquent, ditil, une nourriture pour l' homme intérieur. Que si elle influe dans l' homme extérieur, il est de la piété de croire que c' est pour être le germe de sa résurrection au dernier jour. L' auteur fait paraître dans ce petit traité beaucoup de justesse et de solidité d' esprit. On n' y découvre rien, au reste, qui puisse faire juger si ce fut avant ou après son épiscopat qu' il y mit la main.
 
 
-[0073B] {#pl.139.0073b}
+[73B] {#pl.139.73b}
 Nous en avons deux éditions. La première est due aux soins du P. Cellot, qui a publié l' écrit sans nom d' auteur, dans l' Appendice à son histoire de Gothescalc, avec un très-ample commentaire de sa façon. Au bout de près de quatre-vingts ans, dom Bernard Pez (ibid., p. 131-146) l' a fait réimprimer sur le manuscrit dont on a parlé, qui le donne à Gerbert comme à son véritable auteur.
 14o On ne sait point non plus en quel temps notre écrivain composa un cantique sur le Saint-Esprit, qui avec son commentaire faisait autrefois partie des manuscrits de Thomas Bodlei, sous le nombre de 1406-10 (Cat. ms. Ang., t. I, part. I, p. 124, 1) . L' inscription, à la vérité, lui donne le titre de pape; mais cette circonstance est équivoque, et ne suffit pas pour fixer le temps de l' écrit. Il n' y a, au reste, que ceux qui l' ont entre les mains qui puissent nous en donner une plus ample notice, et nous dire si ce cantique roule sur la procession du Saint-Esprit, sa divinité, ou ses opérations divines.
 
 
-[0073C] {#pl.139.0073c}
+[73C] {#pl.139.73c}
 15o On compte au nombre des écrits de Gerbert les actes du fameux concile tenu à Saint-Basle en 991, pour la déposition d' Arnoult, archevêque de Reims. Ce fut effectivement Gerbert qui les rédigea par écrit en qualité de secrétaire de l' assemblée. Il ne paraît point d' ailleurs qu' il y ait eu d' autre part que d' y avoir donné le style, qui est beaucoup au-dessus de celui de quantité d' autres écrits du même temps. On n' a pas cependant laissé de l' accuser d' y avoir inséré plusieurs choses de son chef. Mais c' est ce qu' il serait très-difficile de prouver, vu l' attention qu' on apportait dans cette sorte d' assemblées à en faire recueillir les actes dans leur intégrité. Baronius a néanmoins suppose (An. t. X, p. 869, 874, 881) que Gerbert s' était donné beaucoup de licence dans ceux dont il est question. C' est ce qui l' a mis en si mauvaise humeur contre lui, jusqu' à le maltraiter d' une manière qui blesse également la politesse et la charité. La critique aussi aigre que vive qu' il a faite de ses actes est sans doute ce qui a détourné les collecteurs des conciles de leur donner place dans leurs recueils. On les trouve cependant imprimés non-seulement dans les Centuriateurs de Magdebourg, mais encore séparément en un volume in-12, qui parut à Francfort en 1600 chez les héritiers d' André Wechel avec ce titre: Synodus Ecclesiae Gallicanae habita Durocorti Remorum sub Hugone A. et Roberto Francorum rege. L' on y a ajouté une apologie de ce même concile, qui ne consiste qu' en quelques lettres curieuses de Gerbert. Les du Chesne ont aussi inséré la plus grande partie de ces actes parmi leurs Historiens de France (du Chesn. t. IV, p. 101-114) .
 
 
-[0074A] {#pl.139.0074a}
+[74A] {#pl.139.74a}
 16o Il y a de Gerbert (Conc. t. IX, p. 747-749) un discours qu' il prononça au concile de Mouson en 995, et dont il laissa copie à l' abbé Léon, légat du pape. On a dit qu' il s' agissait dans cette assemblée de la déposition de Gerbert, qui occupait alors le siége de Reims, et du rétablissement d' Arnoul. Le discours est une apologie éloquente et bien écrite, dans laquelle Gerbert expose de quelle manière et par quels motifs il avait accepté le gouvernement de cette Eglise, auquel il avait, dit-il, été destiné à la mort de l' archevêque Adalberon, et dont Arnoul l' avait dès lors exclu, en se servant de la voie de simonie.
 
 
-[0074B] {#pl.139.0074b}
+[74B] {#pl.139.74b}
 Il est tout à fait surprenant que M. Cave (p. 512) ait douté que cet écrit existe quelque part. Nous en avons au moins quatre éditions dans autant de recueils. Baronius lui a donné place dans ses Annales (ad an. 995, p. 893-895) . Abraham Bzovius (Bzov. Vit. Silv. c. 21, p. 76-78) l' a fait entrer dans la Vie de notre pape, dom Marlot dans son Histoire de l' Eglise de Reims (t. II, l. I, c. 16) , et le P. Labbe dans la Collection générale des conciles (Conc. ib) .
 
 
-[0074C] {#pl.139.0074c}
+[74C] {#pl.139.74c}
 17o Au discours précédent on joint un dialogue ou conférence de Gerbert avec le légat Léon au même concile. On en parle (CAVE, ib.; Rom. pont. Vit. t. I, p. 757.; DU PIN, Xe siècle, p. 148) , peutêtre sans l' avoir vu, comme d' un fort bel écrit, différent du discours qui n' est point en forme de dialogue. Il y aurait eu par conséquent de la part de Gerbert deux écrits divers au sujet du concile de Mouson; et il paraît par les caractères qu' on attache à celui dont il s' agit ici, qu' on ne peut raisonnablement en douter. Hugues de Fleuri, écrivain du XIe siècle (DU CHESN. t. IV, p. 143) , a eu connaissance de ce dialogue de Gerbert, qu' il qualifie dispute, et dit qu' il se trouvait en entier parmi les gestes des archevêques de Reims. Trois autres auteurs (ID. t. III, p. 353; Conc. ib., p. 750; Spic. t. II, p. 735) , qui ont suivi de près Hugues de Fleuri, et l' ont peut-être copié: un chroniqueur du même siècle, le continuateur d' Aimoin, et Clarius, moine de Saint-Pierre le Vif à Sens, attestent la même chose et ajoutent que cette dispute pouvait être d' une grande utilité, valde utilem. Mais il y a toute apparence qu' elle est perdue, aussi bien que cette partie de l' histoire des archevêques de Reims, dans laquelle elle se trouvait insérée, ce qui est une double perte.
 
 
-[0075A] {#pl.139.0075a}
+[75A] {#pl.139.75a}
 Avant de terminer cet article, le lecteur ne sera pas fâché d' y voir un exemple de ces fautes frappantes dans lesquelles sont capables de tomber les plus savants hommes, lorsqu' ils négligent de faire usage de toute leur attention. L' on sait de quoi il était question au concile de Mouson entre Gerbert et le légat du saint-siége. Néanmoins M. du Pin n' a pas laissé d' avancer, que le sujet de leur conférence était la composition de l' astrolable. Assurément ils avaient des affaires tout autrement intéressantes à démêler. L' erreur de ce savant bibliographe est vraisemblablement venue de ce qu' il n' avait lu sur ces deux différents écrits de Gerbert que ce qu' en dit M. Cave. Celui-ci en les annonçant ensemble, conjointement avec deux autres, sous le même article, aura donné lieu à la confusion. Voici la manière dont il en parle et qui justifiera notre conjecture: Dialogus pulcherrimus inter ipsum et Leonem nuncium apostolicum; De compositione astrolabii liber; De rhetorica lib. I; Oratio in synodo Mosomensi, etc.
 
 
-[0075B] {#pl.139.0075b}
+[75B] {#pl.139.75b}
 18o On attribue à Gerbert (Bib. Bodl. part. II, p. 163 2; OUD. Script. supp. p. 313) une autre dispute qui se passa à Rome, et qui a été imprimée dans la même ville l' an 1544 en un volume in-4o. Cet ouvrage qui porte pour titre Dispute des chrétiens et des juifs, Disputatio Christianorum et judaeorum Romae habita, paraît très-rare, et il ne nous a pas été possible de le voir par nous-mêmes. Nous sommes donc hors d' état d' en donner une notice plus étendue, et de dire même si l' auteur était déjà pape lorsqu' il fit cet écrit, ou s' il le composa dans quelqu' un de ses voyages de Rome avant son pontificat.
 
 
-[0075C] {#pl.139.0075c}
+[75C] {#pl.139.75c}
 19o Il y a presque le même doute par rapport au temps que Gerbert composa le traité ou discours de l' Idée ou Portrait des évêques, De informatione episcoporum. Il est clair par toute la suite de l' écrit, que l' auteur était alors revêtu de l' épiscopat. Mais on n' y découvre rien qui montre qu' il fût déjà sur le saint-siége. Ce qu' il y dit convient également à un simple archevêque comme à un pape. Gerbert le prononça d' abord de vive voix dans une assemblée d' évêques, soit en concile ou autrement (MAB. Annal. t. II, p. 210) : In gremio sacerdotum positus, dit-il, ipsos alloquar sacerdotes. Après tout, en quelque qualité qu' il ait fait cet écrit, soit comme archevêque de Reims ou de Ravenne, soit comme pape, on ne le peut regarder que comme un monument respectable de son zèle pour voir l' ordre épiscopal tout brillant des, vertus convenables à son caractère.
 
 
-[0075D] {#pl.139.0075d}
+[75D] {#pl.139.75d}
 L' auteur s' y propose deux objets. Il y montre d' abord l' excellence de l' épiscopat et y établit ensuite l' obligation qu' ont ceux qui en sont revêtus de mener une vie qui réponde à cette haute dignité. Tout roule sur ces deux points, qui sont assez bien touchés pour le temps. Gerbert y a fait entrer une courte mais belle exposition des caractères que saint Paul dans sa première Epître à Timothée attache à l' épiscopat. Après quoi il fait une vive sortie sur la simonie, qui était alors si commune, et qu' il compare à la lèpre de Giézi. La manière dont il la combat est d' autant plus capable. de faire impression qu' elle est plus naïve et mieux circonstanciée. En rehaussant la dignité épiscopale, il dit que tous les évêques ont reçu avec saint Pierre la charge de paître les brebis dont parle Jésus-Christ au dernier chapitre de l' Evangile de saint Jean. L' endroit est remarquable, si l' auteur était dès lors pape. Il finit ce beau discours par une courte prière où il conjure le Saint-Esprit de venir au secours de tous les évêques, afin qu' ils mettent en pratique ce qu' il lui a inspiré de leur dire.
 
 
-[0076B] {#pl.139.0076b}
+[76B] {#pl.139.76b}
 Ce qui contribue à donner encore une idée avantageuse de cet écrit et de son auteur, c' est de voir qu' on y a découvert tant de beautés, qu' on en a voulu faire honneur à saint Ambroise, le plus poli et le plus éloquent des Pères latins. Dès le siècle même où mourut Gerbert, le cardinal Humbert, ignorant le véritable auteur de cet opuscule, en copia sous le nom de ce Père un fort long fragment, qui forme le seizième chapitre de son premier livre contre les simoniaques (HUMB. in Sim. l. I, c. 16) . De même, Giles Charlier, dans sa réplique à Nicolas Thaborite au concile de Bâle, cite encore cet écrit sous le nom de saint Ambroise (MART. am. Coll. t. VIII, p. 460) .
 
 
-[0076C] {#pl.139.0076c}
+[76C] {#pl.139.76c}
 C' est sur l' autorité de ces écrivains, et des autres qui les ont suivis en ce point, que l' opuscule se trouve porter le nom de ce saint docteur dans plusieurs manuscrits, et qu' en conséquence il a été imprimé parmi ses oeuvres, où il porte divers titres (AMB. t. II, app. p. 357-364.) . Dom Martène (Anec. t. V, pr. p. 2) dit l' y avoir cherché inutilement; mais c' est qu' il ne l' y cherchait que sous le titre De vita et ordinatione episcoporum, le même sous lequel Humbert en rapporte le morceau dont on a parlé. Il l' y aurait trouvé sous le titre De dignitate sacerdotali, comme il est inscrit dans le IVe tome de l' édition de Paris 1642, ou De informatione episcoporum, comme il est intitulé dans l' appendice de la dernière édition. On l' a ainsi rangé parmi les ouvrages supposés à saint Ambroise, depuis que dom Mabillon l' a rendu à Gerbert son véritable auteur, sur la foi d' un ancien manuscrit de Saint-Martial de Limoges (MAB. ib., p. 215) . C' est sur ce même manuscrit qu' il l' a fait réimprimer au second volume de ses Analectes. Il y a cependant plusieurs variantes entre le texte de cette édition et celui du même écrit tel qu' il se lit parmi les oeuvres de saint Ambroise. Outre les inscriptions que nous en avons déjà marquées, il porte encore dans divers manuscrits celle de Pastoral; et c' est de la sorte qu' Alger et Giles Charlier le citent.
 
 
-[0076D] {#pl.139.0076d}
+[76D] {#pl.139.76d}
 20o Le plus intéressant des ouvrages de Gerbert est sans difficulté le recueil de ses lettres. Jean le Masson, archidiacre de Caen dans l' Eglise de Bayeux, en publia cent soixante, avec celles de Jean de Salisbéri et d' Etienne de Tournai, le tout en un volume in-4o, qui parut à Paris chez Macé Ruette l' an 1611. Cet éditeur les donna sur le manuscrit de Papire le Masson, avocat au parlement de Paris, son frère, qui avait dirigé cette édition, et qui est auteur de la Vie de Gerbert qui se trouve à la suite de ses lettres. On les fit passer bientôt après dans les différentes collections des Pères.
 
 
-[0077A] {#pl.139.0077a}
+[77A] {#pl.139.77a}
 En 1636, André du Chesne en imprima un recueil beaucoup plus ample, à la fin du second volume de ses Historiens de France (t. II, p. 789-844) . Il y est divisé en deux parties. La première, quí ne contient qu' une lettre de plus que le recueil de le Masson, a été revue sur un manuscrit, à la faveur duquel le nouvel éditeur a corrigé plusieurs fautes qui s' étaient glissées dans la première édition, nommément dans la lettre 134. La seconde partie a été tirée d' un manuscrit du P. Sirmond, et comprend cinquantecinq lettres, qui n' avaient jamais vu le jour. C' est cette édition de du Chesne qu' on aurait dû prendre pour modèle lorsqu' on a entrepris d' incorporer les lettres de Gerbert dans les bibliothèques des Pères, qui ont paru depuis 1636. Mais c' est ce qu' on a même négligé de faire à l' égard de celle de Lyon, qu' on a voulu cependant rendre plus parfaite comme plus ample que les précédentes.
 
 
-[0077B] {#pl.139.0077b}
+[77B] {#pl.139.77b}
 On n' y a imprimé de ces lettres que ce qu' en avait publié le Masson (Bib. PP. t. XVII, p. 669-691) .
 
 
-[0077C] {#pl.139.0077c}
+[77C] {#pl.139.77c}
 Dans l' une et l' autre partie de ce recueil de lettres on n' a gardé aucun ordre chronologique entre elles. Pour l' ordre des matières, il n' était pas possible d' y en établir aucun, tant les sujets sont variés et quelquefois multipliés dans les mêmes lettres. La plupart sont fort courtes et rarement intéressantes, quoiqu' on ne laisse pas d' y trouver des traits historiques et littéraires qui servent à éclaircir ce qui se passait alors dans l' Etat et quelquefois dans l' Eglise, et la culture des lettres. Il y en a d' autres qui contiennent d' excellents avis et de sages conseils; mais le caractère dominant du plus grand nombre est un génie de politique et d' intrigues. Aussi plusieurs sontelles adressées aux papes, aux empereurs, aux rois, aux impératrices et autres princesses, à des archevêques qui avaient beaucoup de part aux affaires publiques; ou écrites au nom de ces mêmes puissances, qui employaient souvent la plume de Gerbert. Il y en a une un peu vive au nom de Thierri, évêque de Metz, au prince Charles, frère du roi Lothaire (ep. 31) , et une autre (ep. 32) encore plus vive, au nom de Charles, en réponse au prélat. Elles firent apparemment du bruit, puisque Gerbert se crut obligé d' écrire à Thierri (ep. 33) pour lui déclarer avec quel esprit il s' était porté à faire cette réponse.
 
 
-[0078A] {#pl.139.0078a}
+[78A] {#pl.139.78a}
 Ces deux lettres pleines de vivacité, rapprochées d' unc autre (ep. 75) qui ne respire que la tendresse, montrent que Gerbert savait accommoder son style aux différents sujets qu' il entreprenait de toucher. Celle-ci est au nom d' Emma, reine de France, sur la mort du roi Lothaire, son mari, à l' Impératrice Adelaïde. Une des plus intéressantes comme des plus longues 3 de la première partie du recueil (ep. 159) , est celle que Gerbert adresse à une autre Adelaïde, reine de France, femme de Hugues Capet, et à tous les suffragants de l' Eglise de Reims. L' auteur y défend son ordination en qualité d' archevêque de cette métropole, d' où l' on pensait alors à l' expulser pour y rétablir Arnoul. Il y discute les motifs qu' on croyait en avoir, suivant ce qu' il en avait appris du bruit public.
 
 
-[0078B] {#pl.139.0078b}
+[78B] {#pl.139.78b}
 Les lettres de la seconde partie nous instruisent particulièrement de ce qui se passa en conséquence de l' élection d' Arnoul et de celle de Gerbert en sa place. On y voit les actes de cette double élection avec la profession de foi de Gerbert. Il y en a quelques-unes écrites au nom d' Arnoul; mais la plupart sont au nom de Gerbert, comme archevêque de Reims, quoiqu' il n' en prenne pas la qualité, et rarement celle d' évêque en général. Les deux dernières (ep. 54, 55) , qu' on a insérées dans la Collection des conciles (t. IX, p. 777-779) , ne furent écrites que lorsqu' il était pape. Nous avons déjà donné une idée de la dernière, par laquelle Silvestre confirme le rétablissement d' Arnoul, en quoi elle est remarquable. La pénultième, que le Masson avait déjà publiée à la tête de son recueil, mais hors du corps de l' ouvrage, est écrite à Azelin ou Ascelin, le même qu' Adalberon évêque de Laon. Elle est fort vive et chargée de grand nombre de reproches. Après quoi Silvestre cite ce prélat à Rome, pour y être jugé dans un grand concile qui s' y devait tenir dans la semaine de Pâques.
 
 
-[0078C] {#pl.139.0078c}
+[78C] {#pl.139.78c}
 En général Gerbert prend rarement quelque qualité à la tête de ses lettres. Celles qu' on y lit quelquefois, sont les titres de Scolastique et d' abbé écolâtre, Scholaris abbas (ep. 7, 12, 142, 148, 161) .
 Il ne s' y qualifie qu' une seule fois abbé de Bobio (ep. 14) ; quoiqu' il ait retenu cette abbaye jusqu' à son pontificat.
 
 
-[0078D] {#pl.139.0078d}
+[78D] {#pl.139.78d}
 Deux choses concourent particulièrement à rendre ses lettres obscures, et empêchent qu' on en tire tout le secours qu' on pourrait en tirer: le laconisme avec lequel elles sont écrites, et le défaut d' inscription à la tête d' un grand nombre. D' autres fois les noms des personnes à qui elles sont adressées ou dont elles parlent n' y sont designés que par les initiales. Tout cela montre le besoin qu' on aurait de bonnes notes pour les éclaircir. Les remarques qu' a faites dom Mabillon sur plusieurs de ces lettres y répandent une grande lumière (An. l. XLIX, n. 63) .
 
 
-[0079A] {#pl.139.0079a}
+[79A] {#pl.139.79a}
 On n' a pas fait entrer dans le recueil, dont nous venons de rendre compte, toutes celles qui appartiennent à Gerbert. Il y en a grand nombre d' autres qui se trouvent dispersées dans divers recueils et dont il importe de donner une notice.
 La première de cette classe qui se présente est celle que Gerbert écrivit à Séguin, archevêque de Sens, qui avait assisté au concile de Saint-Basle, où fut arrêtée la déposition d' Arnoul (Conc., ib. p. 744, 745) . Elle paraît écrite aussitôt après qu' on eut appris en France ce que le Pape Jean XV avait fait en faveur de ce prélat deposé, et contre l' élection de Gerbert. Ainsi elle peut être de l' année 993. Comme ce pontife interdit tous les évêques qui avaient eu part à cette grande affaire, Séguin craignit d' être enveloppé dans cette censure, quoiqu' il eût refusé constamment de consentir à la déposition d' Arnoul. Gerbert dans sa lettre entreprend de lui montrer par plusieurs raisons que sa crainte était vaine et mal fondée. Supposant, ce qu' il aurait peut-être fallu prouver, que le jugement rendu à Saint-Basle par les évêques était canonique, et par conséquent le jugement de Dieu même, il soutient que celui du pape ne peut être plus grand. Il cite à ce sujet l' endroit des Actes des apôtres où il est dit qu' il faut plutôt obéir à Dieu qu' aux hommes, et le huitième verset du premier chapitre de l' Epître aux Galates. Il y joint quelques maximes de S. Léon et de S. Grégoire le Grand; et après avoir posé pour autres principes de son système, que la loi commune de l' Eglise est l' Evangile, les écrits des apôtres et des prophètes, les canons dictés par le Saint-Esprit, et consacrés par le respect de tout l' univers, et enfin les décrets du saint-siége qui y sont conformes, il conclut que quiconque se sera écarté de ces lois par mépris, doit être jugé suivant ces lois. Mais que pour ceux qui les observent, ils doivent être toujours en paix. Que Séguin doit donc se garder de s' abstenir des saints mystères, autrement ce serait se rendre coupable.
 
 
-[0079C] {#pl.139.0079c}
+[79C] {#pl.139.79c}
 Gerbert ne s' attendait pas à être pape lorsqu' il écrivit cette lettre, qui combat de front les prétentions modernes de la cour de Rome, qui avaient dès lors jeté de profondes racines. C' est pourquoi Baronius s' est mis beaucoup en frais pour la réfuter, et ne la rapporte dans ses Annales qu' à ce dessein (BAR. An. 992, p. 882-884) . Elle avait été déjà imprimée à la suite des actes du concile tenu à Saint-Basle, dans l' édition de Francfort dont on a parlé (Rem. Conc., p. 143-146) . Depuis, les PP. Labbe et Cossart lui ont donné place dans leur collection générale des Conciles (Conc., ib., p. 744, 745) .
 
 
-[0079D] {#pl.139.0079d}
+[79D] {#pl.139.79d}
 Une autre lettre de Gerbert, qui ne se trouve point dans le recueil de du Chesne, et qui suit de près la précédente, est celle qu' il écrivit à Vildebolde, évêque de Strasbourg (Rem. Conc., p. 113-148) . Ce prélat, qui était ami de Gerbert, l' avait prié de l' instruire de sa grande affaire. Gerbert le fit par cette lettre, qui est fort prolixe, et peut-être la plus intéressante de toutes les siennes. Il y discute deux points, l' un historique ou de fait, l' autre dogmatique ou de droit. Après avoir fait l' histoire d' Arnoul, son concurrent, et rapporté ce qui précéda et suivit son ordination, il entreprend de répondre à ce que quelques-uns disaient qu' on avait fait injure au pape en déposant ce prélat sans l' autorité du saint-siége. Gerbert parle ici en canoniste, et traite la matière qui concerne la différence des crimes et l' ordre judiciaire.
 
 
-[0080A] {#pl.139.0080a}
+[80A] {#pl.139.80a}
 Gerbert, en finissant sa lettre (MART. am. Coll. t. I, p. 352) , tâche de persuader qu' il n' était pas possible qu' un homme sans naissance, sans biens, étranger dans le pays, tel qu' il était, eût été préféré à tant d' autres qui étaient puissants dans le monde et distingués par leurs grandes alliances, pour remplir le siége de Reims; qu' il fallait donc que ce fût par une disposition particulière de celui qui élève de la poussière le pauvre, pour le faire asseoir entre les princes de son peuple. Il prie ensuite Vildebolde d' être l' interprète de son innocence et de le justifier auprès du roi et des prélats de sa connaissance des calomnies dont on le chargeait comme ayant usurpé le siége de Reims, et fait prendre Arnoul. Enfin il termine cette longue lettre par se plaindre du triste état dans lequel le procédé de Rome avait jeté l' Eglise Gallicane. « Rome, dit-il, a été regardée jusqu' ici comme la mère de toutes les Eglises. Maintenant elle passe pour donner des malédictions aux gens de bien, et des bénédictions aux méchants. »
 
 
-[0080C] {#pl.139.0080c}
+[80C] {#pl.139.80c}
 Cette lettre, étant fort peu connue, demandait qu' on en donnât une notice suffisante. Du Chesne en avait publié le commencement (t. IV., p. 114) , que dem Marlot a fait depuis réimprimer d' après lui (Hist. Rem. t. II, l. I, c. 16, p. 51, 52) . Dans la suite dom Martène 4 , l' ayant trouvée plus ample parmi les papiers de dom Mabillon, l' a insérée dans sa grande Collection (t. I, p. 351, 352) d' anciens monuments, croyant la donner entière. Mais il s' en faut de plus des trois quarts. Ce qu' il en a publié de plus que les deux autres ne contient presque que la fin de la lettre. Encore y manque-t-il les deux ou trois dernières lignes. De sorte qu' on n' a cette rare pièce en entier qu' à la suite des actes du concile de Saint-Basle avec la lettre à Séguin (Rem. Conc. ib.) .
 
 
-[0080D] {#pl.139.0080d}
+[80D] {#pl.139.80d}
 On a une autre lettre de Gerbert, nouvellement découverte par les soins de dom Bernard Pez (Anec. t. III, part. II, p. 81-84) , qui l' a trouvée à la suite du traité de géometrie du même auteur, dans le manuscrit de Salzbourg dont on a parlé. C' est une réponse à la difficulté qu' Adalbolde le Scolastique 5 avait proposée à Gerbert, touchant une opération géometrique dont parle Macrobe sur le Songe de Scipion. La lettre est intitulée: De causa diversitatis arearum in trigono aequilatero, geometrice arithmeticeve expenso. Gerbert était déja pape lorsqu' il fit cette réponse, comme il paraît par la lettre d' Adalbolde, qui lui donne tout ensemble les titres de souverain pontife et de philosophe. On ne saurait dire (MONTF. Bib. bib. p. 24-2, 88-1) si ce qu' annoncent deux manuscrits du Vatican entre ceux de Christine, reine de Suède, sous ce titre vague: Gerberti ad Adalboldum nonnulla, contient autre chose que la réponse dont il s' agit ici. Adalbolde, qui passe pour le même que l' évêque d' Utrecht de même nom, n' était point encore élevé à l' épiscopat puisque Silvestre ne le qualifie point évêque et lui-même ne prend que le titre de Scholastique.
 
 
-[0081B] {#pl.139.0081b}
+[81B] {#pl.139.81b}
 Il y a encore d' autres lettres de Gerbert qui ne sont pas entrées dans les recueils qu' on en a publiés. Mais comme elles ne sont pas de même prix que les précédentes, nous ne ferons que les indiquer simplement. Tel est celle à Théotard, évêque du Puy en Vélai (Gall. Chr. nov. t. II, app. p. 226) , par laquelle Silvestre confirme son élection et son ordination. Telles sont aussi celles qu' il écrivit à Salla, évêque d' Urgel, et à Odon, évêque de Girone, l' une en date de l' an 1001 et l' autre de l' année suivante (Marca hisp. app. p. 957-959) . Les PP. Labbe et Cossart en ont publié une autre à Robert, abbé de Vézelai, en faveur des priviléges de son monastère (Conc. t. IX, p. 779-770) . Dom Martène (Ampl. Collect. t. II, p. 54) de son côté en a donné une autre sous le titre de bulle, adressée à Ravanger, abbé de Stavelo et de Malmedi, pour déclarer ces deux abbayes sous la protection du saint-siége. Silvestre à la tête de celle-ci prend la qualité de pape universel et de vicaire de saint Pierre. Il écrivit aussi à saint Odilon, abbé de Cluni, et à toute sa congrégation pour lever le doute qu' on avait au sujet de quelques ordinations faites par un évêque auparavant moine de Cluni. Cette lettre fait partie du Bullaire du même ordre.
 
 
-[0081C] {#pl.139.0081c}
+[81C] {#pl.139.81c}
 Nous croyons sans difficulté que les deux lettres au pape Jean XV, sous le nom de Hugues Capet, roi de France, ont été écrites par Gerbert. Ce qui nous le persuade, c' est qu' il est l' auteur d' une autre lettre du même prince aux empereurs Basile et Constantin, laquelle est la cent onzième entre celles de la première classe. D' ailleurs on y reconnaît assez le style de Gerbert. L' une et l' autre se trouvent dans le recueil des Historiens de du Chesne, dans les Annales de Baronius, et la collection générale des Conciles. La première est pour demander justice au souverain pontife contre Arnoul archevêque de Reims. Par la seconde le roi l' invite à venir en France, et lui indique la ville de Grenoble, où les papes et les rois ses prédécesseurs avaient accoutumé de se voir, afin qu' il pût se mettre plus aisément au fait du différend entre Arnoul et Gerbert. Gerbert était alors en possession du siége de Reims, et par conséquent grand chancelier de Hugues: ce qui confirme le sentiment que ces deux lettres sont de sa façon.
 
 
-[0082A] {#pl.139.0082a}
+[82A] {#pl.139.82a}
 Il est hors de doute que Gerbert, soit en qualité d' archevêque de Reims ou de Ravenne, ou en celle de souverain pontife, ou même à titre de savant, avant que d' être élevé à toutes ces dignités, écrivit plusieurs autres lettres qui sont encore ou ensevelies dans l' obscurité ou entièrement perdues. On n' a point publié nommément celle qu' il adresse à Constantin de Fleuri, et dans laquelle il le qualifie son Théophile, comme il a été dit plus haut. On ne voit point non plus paraître celle qu' il écrivit aux suffragants de Sens en faveur de Léoteric, leur métropolitain, en la place de qui le comte Fromond voulait faire ordonner Brunon son propre fils (Spic. t. II, p. 737-738) .
 
 
-[0082B] {#pl.139.0082b}
+[82B] {#pl.139.82b}
 21o Quant aux bulles de notre pape, elles rentrent dans la classe de ses lettres; et nous n' en connaissons point d' autres que celles dont on vient de faire mention dans l' article précédent. Seulement nous ajouterons ici qu' Oldoïni (Rom. pont. Vit. t. I, p. 757) lui en attribue une qu' il dit être admirable, pour l' établissement de la commémoration des fidèles défunts au lendemain de la fète de tous les Saints. On sait que cette pieuse cérémonie fixée à ce jour, doit son origine à saint Odilon, abbé de Cluni, qui l' institua, comme l' on croit, en l' année 998 (MAB. An. l. LI, n. 85) . Le pape Silvestre pourrait fort bien avoir donné une bulle, pour la confirmation de ce saint établissement. Mais on ne la voit paraître nulle part; et si elle existait encore manuscrite à Rome du temps d' Oldoïni, comment l' a-t-on oubliée dans le nouvel et très-ample recueil des bulles des papes qui a paru en 1692? On le commence en effet par celles de Léon IX; et il n' y en a aucune de Silvestre II ni des pontifes précédents.
 
 
-[0082C] {#pl.139.0082c}
+[82C] {#pl.139.82c}
 22o On doit naturellement compter entre les écrits de Gerbert ce qui nous reste des actes des conciles qu' il a assemblés et auxquels il a présidé soit comme métropolitain ou comme pape. Mais ce qui en est venu jusqu' à nous se réduit à peu de chose. De tous ceux qu' il tint pendant qu' il gouverna l' Eglise de Reims, on ne nous a rien conservé de ce qui s' y fit que ce qu' on en trouve dans le recueil de ses lettres. La quarantième de la seconde classe, par exemple, contient une monition faite en concile contre ceux qui envahissaient les biens des églises; et c' est en conséquence qu' on l' a fait entrer dans la Collection générale des conciles (Conc. t. IX, p. 740) . On la croit de l' année 993. Ce qu' on a du concile de Mouson, qui se tint en 995 par ordre de l' abbé Léon, légat du pape, consiste particulièrement dans le discours qu' y prononça Gerbert, et dont nous avons rendu compte ailleurs.
 
 
-[0083A] {#pl.139.0083a}
+[83A] {#pl.139.83a}
 Il en convoqua lui-même un autre dès qu' il fut sur le siége de Ravenne (Conc. ibid. p. 766) . On assigne pour date à ce concile l' année 997; mais il est hors de contestation qu' il appartient à l' année suivante, comme nous l' avons déjà montré, en fixant le temps auquel Gerbert monta sur le siége de cette église. A ce concile se trouvèrent presque tous les suffragants, avec les prétres et les diacres de Ravenne. On nous a conservé les règlements qui y furent faits, divisés en trois articles, auxquels divers bibliographes (Ugh. t. II, p. 351, 352) dans le catalogue des écrits de Gerbert donnent le titre De celebratione concilii, comme s' il s' agissait d' un traité sur la manière d' assembler et de tenir un concile.
 
 
-[0083B] {#pl.139.0083b}
+[83B] {#pl.139.83b}
 On a des preuves que Gerbert en assembla plusieurs pendant les quatre ans et quelques semaines qu' il remplit le siége (Conc. ib., p. 124; Gerb. ep. part. II, ep. 54) . Mais on n' a point été soigneux de nous en conserver les actes. Il y en avait cependant autrefois de fort détaillés des conciles tenus au sujet du différend entre Villigise, archevêque de Mayence, et S. Bernoüard, évêque d' Hildesheim, à l' occasion de l' abbaye de Gandersheim. Nous en jugeons ainsi sur ce que le prêtre Tangmar en a inséré dans la Vie de S. Bernoüard son évêque. A cela près, il ne nous reste de tous les autres conciles que l' acte en faveur de l' immunité de l' abbaye de Saint-Pierre à Pérouse, qui est de l' an 1002 (Conc. ib., p. 1246-1248).
 23o Abraham Bzovius, qui a fait une histoire assez singulière de Gerbert a aussi publié sous son nom, comme un ouvrage incontestablement de lui, la Vie de S. Adalbert, évêque de Prague et martyr. Elle a été imprimée à Rome avec les caractères de la chambre apostolique, l' an 1629, en un volume in-4o, et depuis, la plupart des bibliographes n' ont pas fait difficulté de la compter au nombre des écrits de Gerbert. Il n' est pas jusqu' à M. Cave qui n' ait suivi cette opinion, et M. Oléarius d' après lui. (Rom. pont. ib.; JACOB. Bib. pont., p. 214; OLEAR. Bib., part. II, p. 181; CAVE, p. 512) .
 
 
-[0083C] {#pl.139.0083c}
+[83C] {#pl.139.83c}
 Cependant de très-habiles critiques (BOLL. 23 apr. p. 176, n. 9; MAB. ib., t. VII, p. 847, n. 3) ont montré que c' est une erreur insoutenable. L' ouvrage appartient à un moine anonyme du monastère de Saint-Boniface et Saint-Alexis de Rome, et notre pape n' y a d' autre part que d' avoir peut-être engagé l' auteur à l' entreprendre. Assurément, M. Basnage n' est pas fondé à faire une espèce de procès littéraire à ces critiques, sur ce qu' ils ont avancé que Bzovius avait publié la Vie dont il est question comme un écrit de Silvestre (CANIS. B. t. III, p. 44, n. 2) . Il prétend au contraire que cet éditeur dit seulement qu' elle a été exactement écrite par un des amis de saint Adalbert. Que nos lecteurs en soient eux-mêmes les juges. Voici un des titres que Bzovius a mis à la tête de l' ouvrage: Passio S. Adalberti, episcopi et martyris, edita a domino Silvestro papa urbis Romae. Peut-on attribuer plus disertement quelque ouvrage à un auteur? Le premier titre au frontispice du volume, qui a peut-être donné occasion à l' erreur où est tombé M. Basnage, pour ne l' avoir pas lu en entier, n' est toutefois ni moins clair, ni moins expressif. Nous en copions ce qui fait à notre dessein. S. Adalberti . . . . . Vita et passio, ab ejus synchrono et familiari Silvestro II P. M. edita. Quand on entreprend de censurer l' opinion d' un autre, il faudrait être plus assuré de ce qu' on allègue pour la combattre.
 
 
-[0084B] {#pl.139.0084b}
+[84B] {#pl.139.84b}
 24o Oldoïni (Rom. pont. ib., p. 757) a aussi tâché de transporter à notre pape l' honneur d' avoir composé la Vie de l' impératrice sainte Adélaïde, comme étant parfaitement au fait de son histoire. Nous avons diverses éditions de cet ouvrage, à la fin duquel se lisent une hymne, une collecte avec d' autres oraisons pour la messe et l' office de cette sainte, tel que nous le représente ici ce supplém. de Ciaconius. Mais bien loin qu' aucune de ces éditions porte le nom de Gerbert ou de Silvestre, l' épître dédicatoire qui est à la tête d' une de ces éditions (Clun. bib. p. 353) montre visiblement que cette Vie est une des productions de la plume de saint Odilon, abbé de Cluni, à qui tous les savants de nos jours conviennent qu' elle appartient.
 
 
-[139] {#pl.139.139}
+[139] {#pl.139.139.2}
 Puisque ce Bernelin passe pour disciple de Gerbert, et qu' il peut ètre Français, on ne sera pas fàché que nous ajoutions ici, que son traité De Abaco, qui était en quatre livres dans la bibliothèque de Pierre Pithou (MONTF. Bib. bib p. 116, 2) , se trouve aussi avec plusieurs autres écrits qu' on ne spécifie pas dans le manuscrit 4539 de la bibliothèque du Vatican. (ap. 24, 2) Le manuscrit 480 entre ceux de Christine Reine de Suède, qui font partie de la même bibliothèque, contient encore le même écrit, avec les traités de la Musique, de l' Arithmétique et de la Géométrie par le même auteur. On voit. par là, que ce traité de la division des nombres n' est pas perdu, comme un savant moderne s' en plaint (GOUJ. Etat des sciences, p. 54) Cette lettre est aussi imprimée dans la Collection générale des Conciles (p. 745-747) , mais avec une fausse inscription, suivant laquelle elle est adressée à l' Impératrice Adelaïde, au lieu qu' elle est écrite à la reine de France de même nom. Cet éditeur renvoie jusqu' en 995 la date de la lettre de Gerbert à Vildebolde; mais il est hors de contestation, qu' elle fut écrite dès 993 au plus tard. Nous ignorons sur quel fondement un savant de nos jours (LE BEUF, ib., p. 86) donne à ce scolastique le nom d' Ethelbald et la qualité d' évêque de Wittemberg.

@@ -1,17 +1,17 @@
 ---
-id: pl.139.5537
-sigla: pl.139.letter-to-hugh-the-monk
+id: pl.139.5537.la
+work: pl.139.5537
 title: "Letter to Hugh the monk"
-work: "Letter to Hugh the monk"
 creator: "Hereger of Lobbes"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 139"
+authority-type: father
+edition: "PL 139"
 columns: "139"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5537.xml)"
 status: current
-anchors: "sigla.reference — {#pl.139.colN}"
+anchors: "migne-column — {#pl.139.colN}"
 ---
 
 # Letter to Hugh the monk
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.139.colN}"
 **Author**: Hereger of Lobbes  
 **Series**: PL 139  
 **Columns**: 139  
-
 [139] {#pl.139.139}
 Epistola ad Hugonem monachum
 HERIGERI ABBATIS LOBIENSIS EPISTOLA AD QUEMDAM HUGONEM MONACHUM Respondet quaestionibus sibi ab eo propositis de diversitate quae Dionysium inter et Bedam occurrit, aliasque ipse illi vicissim proponit enodandas difficultates. (Apud D. MARTENE, Thesaurus Anecdot. I, 112, ex ms. cod. Lobiensi tempore auctoris scripto.)
@@ -48,5 +47,5 @@ Sexto, de sancta cruce, quam quidam putant nisi post conversionem Constantini et
 Septimo, de probroso Arii interitu, quasi tempore Constantii filii Constantini secundum historiam ecclesiasticam exstitit, sub Alexandro episcopo suo esse non potuit. Obitus enim Alexandri obitum praecessit Constantini annis VIII. Athanasius namque, qui Alexandro successit, primum exsilium apud Treverim, jussu Constantini, non Constantii, pertulit, quando cum Maximino episcopo Treverorum et Servatio Tungrorum et aliis multis Coloniensi synodo interfuit, ubi Ephrata ejusdem civitatis episcopus damnatus fuit 2 .
 
 
-[139] {#pl.139.139}
+[139] {#pl.139.139.2}
 Hujus epistolae meminit Sigebertus in libro De scriptoribus ecclesiasticis, ubi Herigeri scripta recensens, ita habet: Scripsit ad Hugonem epistolam de quibusdam quaestionibus. Hac epistola, quam non existimo esse integram, respondet Herigerus quaestionibus sibi ab Hugone factis in epistola cujus fragmentum sequens tantum habeo: Domno abbati H. frater Hugo. Quod Beda et Dionysius in opusculis suis videntur diverse sentire, quod aliquando quoque plerosque confundit, vestro petimus corrigi examine. Nam Beda, qui in capitulo 47, quod inscribitur De annis Dominicae Incarnationis authentice, imo et evangelice VIII Kal. Aprilis, XV luna diem. . . . .

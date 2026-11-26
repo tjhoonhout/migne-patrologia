@@ -1,17 +1,17 @@
 ---
-id: pl.151.5349
-sigla: pl.151.rhythmic-lament
+id: pl.151.5349.la
+work: pl.151.5349
 title: "Rhythmic Lament"
-work: "Rhythmic Lament"
 creator: "Gudinus of Luxeuil"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 151"
+authority-type: father
+edition: "PL 151"
 columns: "151"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5349.xml)"
 status: current
-anchors: "sigla.reference — {#pl.151.colN}"
+anchors: "migne-column — {#pl.151.colN}"
 ---
 
 # Rhythmic Lament
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.151.colN}"
 **Author**: Gudinus of Luxeuil  
 **Series**: PL 151  
 **Columns**: 151  
-
 [151] {#pl.151.151}
 Planctus rhythmicus
 GUDINI PLANCTUS RHYTHMICUS Super morte Constantii monachi Luxoviensis. (MABILL. Analect. nov. edit. p. 217.)

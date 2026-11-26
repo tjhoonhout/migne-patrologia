@@ -1,17 +1,17 @@
 ---
-id: pl.162.6373
-sigla: pl.162.chronicle
+id: pl.162.6373.la
+work: pl.162.6373
 title: "Chronicle"
-work: "Chronicle"
 creator: "Leo of Marsica"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 162"
+authority-type: father
+edition: "PL 162"
 columns: "162"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6373.xml)"
 status: current
-anchors: "sigla.reference — {#pl.162.colN}"
+anchors: "migne-column — {#pl.162.colN}"
 ---
 
 # Chronicle
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.162.colN}"
 **Author**: Leo of Marsica  
 **Series**: PL 162  
 **Columns**: 162  
-
 [162] {#pl.162.162}
 Chronicon
 LEONIS CHRONICON CASINENSE ET OPUSCULA

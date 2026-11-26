@@ -1,25 +1,24 @@
 ---
-id: pl.104.6826
-sigla: pl.104.preface-to-agobard
+id: pl.104.6826.la
+work: pl.104.6826
 title: "Preface to Agobard"
-work: "Preface to Agobard"
 creator: "Papire Masson"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 104"
-columns: "104–0018B"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 104"
+columns: "104–18B"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6826.xml)"
 status: current
-anchors: "sigla.reference — {#pl.104.colN}"
+anchors: "migne-column — {#pl.104.colN}"
 ---
 
 # Preface to Agobard
 
 **Author**: Papire Masson  
 **Series**: PL 104  
-**Columns**: 104–0018B  
-
+**Columns**: 104–18B  
 [104] {#pl.104.104}
 Praefatio ad Agobardum
 PAPIRII MASSONI PRAEFATIO AD AGOBARDUM, EDITA ANNO MDCV.
@@ -27,5 +26,5 @@ Sanctae et illustri Lucdunensi Ecclesiae Papirius Massonus jurisconsultus salute
 Sub Antonino Vero Caesare, Galliae urbes facile principes, et quae praeter caeteras praestare dicebantur, erant Lucdunum et Vienna, ad confluentes Rhodani et Araris notissimorum fluminum sitae; ubi Claudium Caesarem Suetonius, et ante eum Seneca, natum praedicant. Et Lucduni quidem nundinae celebrabantur, quae propter frequentiam hominum ex omnibus eo gentibus commeantium, magnae ubique famae, laudari praedicarique consueverant. Eusebius Caesariensis libro quinto ecclesiasticae Historiae superiora commemorat: simul ait Photinum beatissimum virum, illius urbis episcopum, anno aetatis nonagesimo et amplius, pro Christo multa passum, in carcere in quem a militibus conjectus esset, excessisse e vita. Nec multo post Deus illi praeclarum successorem dedit Irenaeum, vitae sanctitate et scientia admirandum, ut Opera ejus ostendunt, idque idem scriptor multa de eo et illustria referens narrat. Post quem magni nominis fuit Verissimus, is qui Sardicensi synodo interfuit solus ex episcopis Galliarum, et inter caeteros ei subscripsit. Jam venio ad Eucherium, cujus monimenta adhuc supersunt, celebrem Joanni Cassiano, qui Leonis Magni Romanae Ecclesiae pontificis temporibus vixit. Is enim duobus locis de eo honorificentissime loquitur, ut et Hilarius Arelatensis in Vita Honorati decessoris sui, et multo post Florus Lucdunensis, vir egregie doctus, cujus epistola et Agobardi exstat ad Bartholomaeum Narbonensem episcopum. Sequitur Viventiolus, praestantissimus sanctissimusque vir. Hic Lucdunensis episcopus, cujus doctrinae fuerit non solum ipsa, sed et aliorum de eo scripta testantur, inquit Agobardus: quae cum perierint, aut adhuc alicubi lateant, de successoribus ejus mihi dicendum est. Itaque Agobardus, patria Gallus, Leidradi Norici doctique viri successor fuit in episcopatu Lucdunensi, temporibus Ludovici Pii Caesaris regisque Francorum, ejusque exauctorationi apud Suessiones Belgicae secundae populos in monasterio sancti Medardi praefuit anno, ut ipse scribit, octingentesimo tricesimo tertio. De qua et Theganes coepiscopus Trevirorum eadem aetate scripsit. Et curiosi lectores utramque conferre poterunt. De Childeberto autem rege, de Pipino, agit Agobardus, de Carolo Magno, ut qui in ejus funere epigramma scripserit, de uxoribus Ludovici, Ermingarde, et Juditha pulcherrima illius temporis femina, etsi eas nominatim non attingit; de filiis ejusdem Caesaris Lothario, Ludovico, et Carolo puero; de regibus Burgundionum Gondebado, et Sigismundo, illiusque iniquissimam legem in perniciem mortalium excogitatam rationibus et argumentis firmissimis testimoniisque veterum plane convellit. Exstant Burgundionum leges, unde illam funestissimam possis eruere. Vixit vero sub Gregorio quarto Romano pontince, cujus partes et Lotharii Caesaris designati nimium fortasse aut acrius quam vel oportuit, vel debuit, tuetur, praesertim adversus patrem benignissimum regem, et quo nemo unquam melior aut justior fuit. Caeterum qui partes ejus adversus parentem secuti erant, in gratiam tandem restituti sunt, et inter caeteros Agobardus; eoque usus est in magnis regni negotiis, quibus ille occupatus in Santonibus juxta Oceanum decessit. Judicio quidem magno praeditus, et divina scientia instructissimus graviter et acerri me scripsit, ut opera ejus fidem faciunt; relicta, propter sanctimonium et eruditionem, immortali nominis sui gloria, praesertim apud Ecclesiae filios et alumnos suos, quorum mores et disciplinam pene iacentem atque intermortuam excitavit. Contra Felice Urgellitanum episcopum scripsit, ut et Paulinus Aquileiensis, et alter incerti nominis, sed vir doctissimus, qui septem contra eumdem libros conscripsit, quos manu scriptos nuper legi et admiratus sum. Episcopis praeterea Bernardo Viennensi, Nibridio Narbonensi, et successori ejus Bartholomaeo, de quo supra diximus, Ebboni quoque Rhemorum epistolam scripsit magnificentissimum et desiderantissimum Dominum Patrem et filium appellans, et Eaori, cujus sedem propter penuriam auctorum nondum scire potui, Hiduino quoque sacri palatii antistiti, et Walae abbatibus sanctissimis et beatissimis viris, et Adalardo atque Helis chari reverendissimis scribit, abbates illos vocans, quorum ille in agro Parisiorum insigni monasterio Dionysii praefuit, et qualis quantusque esset editione librorum notum fieri etiam curavit. Judaicae genti sibi omnino molestae infestaeque scripsit, perstringens eos, multasque inauditas eorum fictiones adversus Christum Jesum egregie refellit. Matfredo praestantissimo atque illustrissimo viro etiam rescribit; Gerricum, et Fredericum, atque Evrardum perstringens et accusans, quod illi se ostendissent Christianis formidabiles, Judaeis autem mites. Et Matfredi quidem tempus mortis traditur in Vita Ludovici. Synodos aliquot in Gallia habitus refert, et queritur duobus locis de Romanis clericis et aliis quibusdam, qui canones Gallicanos ut inutiles et superfluos afferebant, legatisque Romanae sedis absentibus et injussu Caesaris convocatas easdem synodos jactabant. Graecorum errores de imaginibus et picturis manifestissime detegens, negat eas adorari debere: quam sententiam omnes catholici probamus, Gregoriique Magni testimonium de illis sequimur. Divisionem quoque imperii a Ludovico factam perscribit; quae apud Walafridum Strabum, etsi non eisdem verbis, exponitur. De tonitru et tempestatibus, falsaque insanientis populi opinione agit, ut ante eum Maximus Taurinensis in sermone et homilia fecerat, Theodosii Junioris temporibus. In disputando autem utitur divinorum librorum testimoniis, ex veteri sacrorum translatione, interdum et Hieronymi, quod idcirco, monere voluimus, ne quis intempestive turbetur, neve existimet aliquid a me vel additum vel mutatum; quod nefas semper existimavi, bonam fidem auctoribus deberi aequissimum putans. Testimonia Patrum ubi opus est adducit atque exhibet, divi Cypriani, Hilarii, Hieronymi. Ambrosii, ut ipse ait, doctrina et sanctitate praecipui, Augustini, Leonis, Symmachi, Vigilii, Pelagii secundi, Gregorii Magni, et Gregorii secundi, Alchimi Aviti Viennensis episcopi, quem doctorem orthodoxum et facundum dicit fuisse; postremo Bedae, hunc gentis Anglorum hominem suo tempore non mediocriter doctum praedicat. Ex Graecis, Athanasii, Cyrilli, Theodoreti, Proculi, Joannis Chrysostomi, Eusebii Caesariensis, atque aliorum. Clementem Romanum pontificem et Silvestrum, quos citat, praeterire nolumus, etsi adhibita hujusmodi praefatione, licet iidem libri judicentur apocryphi, pleraque tamen ex his testimonia inveniuntur a doctoribus usurpata. Ex profanis autem scriptoribus nullius testimonio utitur, praeterquam Prisciani grammatici. Habeto ergo, sancta et illustris Lucdunensis Ecclesia (quando ita Eusebius te vocat, imo illustrissimam appellat), mihi gratiam, et civica corona observatum civem me donato. Nam cum apud vos in vico Mercium libros quaererem, unaque mecum esset Stephanus Verdierus, nunc mortuus et apud compactorem librorum versaremur ejus rei causa, illeque Agobardi codicem in membranis perscriptum veteribus notis dilaniare paratus esset, cultrumque ad eam carnificinam manu teneret, vitam illi redemimus, quod felix faustumque fuit.
 
 
-[0018B] {#pl.104.0018b}
+[18B] {#pl.104.18b}
 Bene vale. Lutetiae Parisiorum, Kal. Januariis 1605.

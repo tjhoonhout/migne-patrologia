@@ -1,25 +1,24 @@
 ---
-id: pl.103.7362
-sigla: pl.103.to-the-monks-concerning-penance
+id: pl.103.7362.la
+work: pl.103.7362
 title: "To the monks concerning penance"
-work: "To the monks concerning penance"
 creator: "Paulinus of Aquileia"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 103"
-columns: "103–0699B"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 103"
+columns: "103–699B"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7362.xml)"
 status: current
-anchors: "sigla.reference — {#pl.103.colN}"
+anchors: "migne-column — {#pl.103.colN}"
 ---
 
 # To the monks concerning penance
 
 **Author**: Paulinus of Aquileia  
 **Series**: PL 103  
-**Columns**: 103–0699B  
-
+**Columns**: 103–699B  
 [103] {#pl.103.103}
 Ad monachos de poenitentia
 SANCTI PAULINI AD MONACHOS DE POENITENTIA.
@@ -27,7 +26,7 @@ SANCTI PAULINI AD MONACHOS DE POENITENTIA.
 ### INTERROGATIO.
 
 
-[0699B] {#pl.103.0699b}
+[699B] {#pl.103.699b}
 INTERROGATIO.
 Quomodo debemus agere poenitentiam?
 

@@ -1,17 +1,17 @@
 ---
-id: pl.219.4162
-sigla: pl.219.praxeological-index
+id: pl.219.4162.la
+work: pl.219.4162
 title: "Praxeological index"
-work: "Praxeological index"
 creator: "The Editors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 219"
+authority-type: father
+edition: "PL 219"
 columns: "219"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4162.xml)"
 status: current
-anchors: "sigla.reference — {#pl.219.colN}"
+anchors: "migne-column — {#pl.219.colN}"
 ---
 
 # Praxeological index
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.219.colN}"
 **Author**: The Editors  
 **Series**: PL 219  
 **Columns**: 219  
-
 [219] {#pl.219.219}
 Index praxeologicus
 LXXVIII. INDEX PRAXEOLOGICUS VEL PRACTICAE VITAE SYNOPSIS ORDINE RERUM ALPHABETICO DISPOSITA, IN QUA EXPONUNTUR VARIA RELIGIONIS, PIETATIS DEVOTIONISQUE OPERA, USUS, CONSUETUDINES, QUAE IN OCCIDENTALI ECCLESIA, DIVERSIS TEMPORIBUS, APUD CHRISTIANOS VIGUERUNT.

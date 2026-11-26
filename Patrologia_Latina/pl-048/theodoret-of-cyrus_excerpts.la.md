@@ -1,17 +1,17 @@
 ---
-id: pl.048.8538
-sigla: pl.48.excerpts
+id: pl.048.8538.la
+work: pl.048.8538
 title: "Excerpts"
-work: "Excerpts"
 creator: "Theodoret of Cyrus"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 48"
+authority-type: father
+edition: "PL 48"
 columns: "48–1079B"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/8538.xml)"
 status: current
-anchors: "sigla.reference — {#pl.48.colN}"
+anchors: "migne-column — {#pl.48.colN}"
 ---
 
 # Excerpts
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.48.colN}"
 **Author**: Theodoret of Cyrus  
 **Series**: PL 48  
 **Columns**: 48–1079B  
-
 [48] {#pl.48.48}
 Excerpta
 II. THEODORETUS CYRENSIS.
@@ -283,7 +282,7 @@ Alia versio in V synodo, non verbis tantum, sed etiam sententiis nonnullis diver
 Nemo neminem jam cogit blasphemare. Ubi sunt dicentes quod Deus est qui crucifixus est? Non crucifigitur Deus; homo crucifixus est Jesus Christus qui ex semine est David, filius Abrahae. Homo est, qui mortuus est Jesus Christus. Deus vero Verbum resuscitavit suum templum, qui est ex David, sicut David locutus est: Homo hominem generat. Qui vero natura Filius Dei est, hic est Deus Verbum. Christus vero est filius David; sed templum est Filii Dei. Non jam est contentio, Oriens et Aegyptus sub uno jugo est, mortua est invidia, et cum eo obruta est contentio. Requiescant theopathitae.
 
 
-[48] {#pl.48.48}
+[48] {#pl.48.48.2}
 Observa quomodo in excerptis e libro primo tractasse scribit Photius contra asserentes unius fuisse naturae Deum Verbum, et quod ex semine David sumpsit principium, itemque adversus eos qui divinitati passiones attribuunt. Voces istae admodum catholicae suspicione non carent, propter dicentis qualitatem, et consequentia verba, Deus propter unitatem ejus quem ex nobis assumpsit. Fuit enim loquendi formula Nestorianis familiaris, propter unitatem homo dicitur Deus, quemadmodum propter affectum amicus fit amans; et vero suspectae mihi sunt sententiae illae, Deus in natura nostra, in homine Deus et homo, Deus natura hominis se vestiens, Deus in templo humano, Deus nobiscum; quae puram inhabitationem et indutionem significant, atque adeo Nestorianam ἕνωσιν σχετικὴν. Quare Mercator non temere, ad probandum duos a Theodoreto filios asseri, haec adduxit. Contra Cyrilli dictum, quod una sit natura Verbi incarnati; id vero videbatur nonnullis, quasi rectae fidei symbolum, ut videre est apud Cyrillum, in epistolis post pacem Ecclesiarum scriptis ad amicos querentes quod videretur recessisse ab ὀρθοδοξία, cum duas post unionem naturas in Christo Orientalibus concessisset, qui ex eo prius ipsum arguebant adhaerere Apollinaristis, confusionem naturarum unitione factam delirantibus. Apollinaristis, inquam, non item Apollinari ipsi; tradit enim Theodoretus Polemium quemdam (Polemionem alii nominant) primum fuisse confusionis auctorem. Polemius quidam, ait, ex ejus (Apollinaris) scriptis ansam nactus, et substantiarum confusionem factam dixit, et commixtionem Divinitatis et corporis. Inde Polemianorum haeresis nata est (Lib. IV Haer. Fabul. cap. 9) . Animadverte, lector, et in omnibus quae ex secundo libro excerpta sunt recognosce characterem secundi libri descripti a Photio, in quo ait a Theodoreto cum adversariis ex sacra Scriptura validius manum conseri. Totum hoc excerptum edemus propediem auctius, Graece et Latine, in auctario Theodoreti; ipsum vero magna ex parte exscripsit Gregorius Magnus, et in epistolam in praefatione laudatam transtulit. Nam post allatas angeli ad Virginem voces, sic habet: « Considerate hic etiam quia cuncta humanitus dicuntur. Erit, inquit, magnus, non dixit, est. Et Filius Altissimi vocabitur, non dixit, vocatur. Et dabit ei Dominus sedem David Patris sui, non dixit, habet, sed dabit ei Dominus. Et regnabit, non dixit, regnat. Et super quos? Super domum Jacob, non dixit, super angelos et archangelos. » Magna hominis audacia simul et impietas! audacia quidem accusantis oecumenicam synodum proditae propter perversitatem veritatis; impietas vero, aperte Filium Dei a filio Virginis, naturalem ab adoptivo, dividentis, alterumque alteri sola venerationis gloriaeque unitate copulantis, etc. Haec cum titulo ipso exscripsit Gregorius: « In eodem libro secundo ait: Jesus autem plenus Spiritu sancto regressus a Jordane. Et iterum: Egressus est Jesus in virtute Spiritus in Galilaeam. Non Dei Verbum cooperatione vel auxilio eguisse Spiritus arbitreris; sed visibile templum variis Spiritus sancti donationibus fruebatur. » Exscripsit vero, ad id ipsum probandum, ad quod et Mercator, a Theodoreto nempe duas in Christo personas astrui. Jesus autem. Sic reposuimus ex veteribus libris, cum Garnerius edidisset Dominus autem. Hanc emendationem confirmat etiam epistola Pelagii II. [BALUZ.] Baluz. addit hic, credentibusque tribuit omnibus sanitatem. Mox etiam, post commemorans, addit nazardit et, quae postrema verba sic nititur: Haec addita sunt ex codicibus antiquis. Legendum autem videtur, commemorans Nazaraei unctionem, etc. Respicit enim omnino ad caput decimum Actorum apostolicorum.[EDIT.]
 
 
@@ -295,7 +294,7 @@ Longe aliter in editione, sive Latina Vulgata, sive Graeca: Ut gratia Dei pro om
 Porro autem Vitalis et Constantius eo venialius errabant, quod magno forte exemplo decepti erant, Ambrosii scilicet, cujus haec sunt verba: Haec beata anima, quae in cruce ad divinitatem clamavit dicens: Deus Deus meus, quare me dereliquisti? clamavit homo Divinitatis separatione moriturus. Nam cum Divinitas mortis libera sit, utique mors esse non poterat, nisi vita discederet, quia vita Divinitas est, quae numquam patitur vel mortem, vel corruptionem, immortalis enim semper et incorruptibilis est. Deus autem, qui Verbum et Spiritus est, qui ubi vult spirat, carnem humanam animamque susceptam non deseruit invitus, sed quia voluit, ubi voluit, quomodo voluit et quando voluit, relinquens posuit eam, et iterum assumpsit eam. Non ergo cujuspiam jure ac potestate exutus est carnem, sed ipse se exuit. Nam qui potuit non mori, si noluisset, procul dubio quia voluit, mortuus est. Quod ita esse comprobans Apostolus ait: Spolians se carne, principatus et potestates exspoliavit, triumphans illos semetipso, per mortem scilicet hominis suscepti.--Sine Deo. Hebr. II, 9. Textus cum Vulg., χάριτι Θεοῦ, gratia Dei. Legebat Theodoritus χωρὶς Θεοῦ, sine Deo. Hinc Mercator in inscriptione huic excerpto praefixa illum carpit, quod textum Paulinum corruperit. Sed immerito. Sanctus enim Hieronymus sub initium lib. II Comment. in Epist. ad Gal. III, 10, de utraque hujusmodi lectione sic scribit: « Scriptura testis est, quia Christus gratia Dei, sive ut in quibusdam exemplaribus legitur, ABSQUE DEO, pro omnibus mortuus est. » Haec sane posterior lectio non latuit Origenem in Exeget. ad Joan. I, 1, et XI, 49. Quin et Latinis Patribus haud fuit incomperta. comperta. Ut alios omittamus, S. Ambrosius lib. II de Fide, c. 8, haec habet: « Quam bene autem posuit Apostolus: Ut SINE DEO pro omnibus gustaret mortem; ne divinitatis illam passionem putaremus fuisse, non carnis. » Et iterum ibid., lib. V, c. 8: « Incarnationis Dei mysterium universae salus est creaturae, secundum quod scriptum est: Ut SINE DEO pro omnibus gustaret mortem; id est, quod creatura omnis, sine passione aliqua divinitatis, Dominici sanguinis redimenda sit pretio. » Attamen retinendam esse vulgatam lectionem χάριτι Θεοῦ, gratia Dei, ex consensu omnium mss. codd. Gr. et Lat. pluribus contendit Millius ad Nov. Testam. Gr. Heb. II, 9. De hoc autem loco post Millium fuse Wetstenius in suo Testam. Graec. tom. II, pag. 392. Quod quidem spissum opus improboque labore confectum, ut plura continet utilia, erudita et scitu digna, sic absona fidei plura et absurda complectitur, quae immodica licentia usus partiumque studio abreptus auctor sibi permisit, aliquando Deo auspice castiganda. [GALLAND.] Illud ipsum Gregorius totidem verbis in praefatam epistolam transtulit, indeque erroris Nestoriani Theodoretum convinci posse credidit. Hunc locum refert integrum Pelagius II in epistola mox laudata. [BALUZ.] Supplevimus integrum hunc locum ex Baluzio, qui descripsit eum ex Vaticano codice. Non exstat enim apud Garnerium, qui Bellovacensem secutus est.[EDIT.] In mendo haec verba cubare noscuntur nonnisi mss. ope sananda. [GALLAND.] Intendit animum in quartum Cyrilli anathematismum, qui hujusmodi est: Si quis personis duabus sive substantiis (ὑποστασεσι) dispertiat voces quae sunt in evangelicis vel apostolicis Scripturis, quaeque vel de Christo a sanctis dicuntur, vel ab ipso de seipso; et has quidem ut homini, qui praeter Verbum seorsus intelligatur; has vero ut divinas, soli Deo Verbo; anathema sit. Consule reprehensionem Theodoreti ad istum anathematismum, et cum istis confer eam, atque ex cognatione utriusque intelliges quantum fuerit Theodoreti in omnes anathematismos, sed in istum maxime, odium. Unde non immerito Mercator sequentia paulo commotius scripsit.
 
 
-[1073B] {#pl.48.1073b}
+[1073B] {#pl.48.1073b.2}
 Ad hunc librum videri potest spectare Theodoretus, cum Irenaeo episcopo arguenti quod Diodorum et Theodorum praetermisisset in Eranista, respondet (Epist. 16) : Quo cultu viros tantos prosequar, testis est liber quem de illis composui, in quo conflatam in illos accusationem diluimus, nec accusatorum potentiam nec structas contra nos insidias reformidantes. Liber enim Pentalogii ab Apologetico pro Diodoro et Theodoro non differt; id manifeste demonstratur ex consequentibus Mercatoris verbis.
 
 

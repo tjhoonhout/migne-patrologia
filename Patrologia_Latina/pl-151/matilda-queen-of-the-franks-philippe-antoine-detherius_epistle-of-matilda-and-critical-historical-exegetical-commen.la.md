@@ -1,17 +1,17 @@
 ---
-id: pl.151.6831
-sigla: pl.151.epistle-of-matilda-and-critical-historical-exegetical-commen
+id: pl.151.6831.la
+work: pl.151.6831
 title: "Epistle of Matilda and Critical-Historical-Exegetical Commentary"
-work: "Epistle of Matilda and Critical-Historical-Exegetical Commentary"
 creator: "Matilda, Queen of the Franks; Philippe-Antoine Detherius"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 151"
+authority-type: father
+edition: "PL 151"
 columns: "151–1400D"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6831.xml)"
 status: current
-anchors: "sigla.reference — {#pl.151.colN}"
+anchors: "migne-column — {#pl.151.colN}"
 ---
 
 # Epistle of Matilda and Critical-Historical-Exegetical Commentary
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.151.colN}"
 **Author**: Matilda, Queen of the Franks; Philippe-Antoine Detherius  
 **Series**: PL 151  
 **Columns**: 151–1400D  
-
 [151] {#pl.151.151}
 Epistola Mathildis et Commentarius critico-historico-exegeticus
 EPISTOLA INEDITA MATHILDIS SUEVAE SORORIS GISLAE IMPERATRICIS ET AVIAE MATHILDIS TOSCANAE DATA ANNO 1027 AUT 1028 AD MISEGONEM II POLONIAE REGEM (Praefationis loco ad codicem Liturgicum Carolino-Alcuineum) ET COMMENTARIUS CRITICO-HISTORICO-EXEGETICUS IN EAM EPISTOLAM SIVE VINDICIAE QUATUOR PRIMORUM POLONIAE LATINO-CHRISTIANAE REGUM AUCTORE PHIL. ANT. DETHIERO PHILOSOPH. DOCTORE ET SOC. ANTIQUITATUM THURING. SAXON. SODAL AB EPIST. (Cum tab. aer. inc. et stemmatogr. Mathildina.) 250 Exemplaribus impressa.( Berolini apud Behrium, 1842.--Typis Haenelianis. )
@@ -883,7 +882,7 @@ In epistola ipsa haec deprehenditur lectionis varietas: v. 1. « Domino » habet
 Caeterum interpungendi ratio illius temporis ab editore non, ut debebat, servata est. Punctum quidem, infra positum, eodem, quo codex, modo virgulam denotat, et sic plurimis in locis deprehenditur: octies tamen virgula recentioris aevi posita. Atqui punctum verum nunquam, ut in codice, superius positum est. Quo fit, ut lector nesciat, utram, novamne, an antiquam interpunctionem habeat.
 
 
-[151] {#pl.151.151}
+[151] {#pl.151.151.2}
 M. esse pro Misegoni ex versibus figurae jam apparet. M. esse pro Misegoni ex versibus figurae jam apparet. Kadlubek ed. ad calc. editionis Dlugosz Lips. vol. II. col. 640. commentator ejusd. ib. col. 641. Dlugosz, etc. Ibid. Dlugosz ed. Lips. vol. 1. col. 89. A. (Roepellius errat paginas pro columnis citans.) Roepellius Gesch. Polens Hamb. 1840. I. pag. 622. talem opinionem ortam esse censet ex male intellecto loco Constantini Porphyrog. d. adm. imp. (op. ed. Meurs. p. 127) ; Dobnerum (et Dobrowskium) jam demonstrasse in hac re nulla fide dignos esse Hagecium Chron. Boh. p. 37. b. ed. 1541. fol. et Stredowskium in Moravia sacra (passim). Idem Roepellius recte monet, servos (vel captivos) Christianos quosdam jam exstitisse in Polonia. Attamen multi recentiores putant, jam Christianam fidem in Polonia notam et propagatam fuisse ante adventum Dambrowkae; inter quos celeberrimi Stransky; Piasczki, Dobrowsky, Naruscewicz, Lelewel, Bandtkie et Friese. Fugit Roepellium illius aevi (immo et hodiernus) mos, quo Christiani Latini Graecos vel Slavos, Graeci vero vel Slavi Latinos dominare solebant non Christianos sed paganos. Pugnabatur acerrime a mare Adriatico usque ad Balticum jam tum inter ecclesias latinam et graecam. Ibi florebant non modo mere graecae et mere latinae, sed etiam mixtae, ut ita dicam, ecclesiae; id est Slavonica ecclesia Constantinopolitano Patriarchae obnoxia, et Slavonica papae obnoxia. Quibus omnibus Christianis et Latini puri et Graeci puri, prout tempus ferebat, nomen paganorum indiderunt, et quos novo baptismate ad Christi fidem convertendos arbitrabantur. Qua de re optime egit Wenceslaus Alexander Maciejowski in libro: « Essai historique sur l' église chrétienne des deux Rites chez les Slaves, traduit du Polonais par Sauvé. Leipz. Hinrichs 1810. » Gallus p. 31; Kadlubek II. col. 740. et auctores saeculi decimi quarti: Chronica Polonor. (Stenzel script. rer. Siles. I. p. 9.) Brev. chron. Siles. (ib. p. 33.) Chronic. princ. Polon. p. 47. Eadem miro modo ornata Dlugosz ed. Lips. I. col. 89 sq. et qui eum secuti sunt: Michow p. 22. Kromer, cet. tandem Stredowsky Moravia sacra p. 136 et Balbinus in epit. I. c. 7. Male Roepellius Joh. III. pro decimo tertio habet, Lipsiense exemplar Dlugoszii secutus. Chronica Polon. (l. l.) p. 9; commentator Kadlubekii (l. l) col. 641, qui nihilominus col. 644 eadem de Boleslao narrat; Dlugosz ipse col. 95 sq. Math. a Mechovia chron. p. 22 et 23; Cromer, Bielski cet. Widukind III. c. 66 et 69. ap. Meibom l. p. 660. Thietmar ed. Wagner p. 27. Roepell Gesch. Polens 1840. vol. l. p. 95. Chronica Batzkonis; Paprocki catalogus archiep. Gnesn.; Wostokow vita S. Wenceslai. cf. Thietmar p. 97. et Maciejowski p. 135 et 237. Thietmar (ib.) p. 97. cum quo consentiunt Poloni: Boguphalus (Sommersberg script. rer. Silesiac. p. 27. Brevis Chronica Cracoviae (ib.) p. 79; Annal. Posnaniens. (l. l.) p. 81. aliae Annales (Ib) p. 94. et Annal. Cracov. majores (in edit. Dantiska Kadlubekii) p. 34. quos omnes laudat Roepell. l. c. Buguphal (Sommersb. p. 27.) Annal. Hildesh.; Annal. Weissemb.; Lamb. Schaffn.; Annal. Altahenses. Widukind p. 660. Thiemar p. 116. Vita S. Adalberti (Canisii lection. antiq. ed. Basnage.) Thietmar p. 37. Lambert. Schaffnab. ad a. 974. Annal. Altahenses. ad. a. 974. (Staindel. Aventin p. 477) . Nescio quo errore Joh. Dav. Kaelerus in Stemmatographia Augusta Saxonica patri non filio cognomen apposuerit Rixosi. Certe ille tam multus in testibus afferendis et sedulus scriptor, nullum adjecit hujus rei autorem, licet et pater et filius hoc cognomine dignissimi esse videantur. Palacky Gesch. v. Bohmen I. S. 230. Roepell I. p. 99. Thietmar p. 65. Id. p. 69. Annal. Saxo ad. a. 977; Cosmas Chronic., Dobrowsky et Pelzel scr. rer. Bohem. I. p. 53. Thietmar p. 98; Annal. Sax. ad a. 987. Dobner vero ad Hagec. III. p. 297 annum 983 ponit. Annal. Hildesh. ad a. 985. (Leibn. ser. r. Brunsw. l. 720.) « Misaco ad supplementum cum magno exercitu venit. » Id. ad a. 986. « Otto Rex adhuc puerulus cum magno exercitu Saxonum venit in Slaviam, ibique venit ad eum Misaco cum multitudine nimia, obtulitque ei camelum et alia xenia multa, et seipsum etiam subdidit potestati illius. » Id. ad a. 991. Otto . . . cum supplemento Misaconis Brannanburg obsedit, et vicit. Annal. Hildesh. ad a. 992; Thietmar p. 99. Ipcissimis verbis Chronic. Polonico Selesiacae (Stenzel l. l.) p. 9. Iste Mesico Posnani recognovit ipse se imperii feudalem. Thietmar p. 116. Widukind (ap. Meibom I.) p. 660; III. c. 66. in ed. Pertz. Mon. p. 463. Roepell Gesch. Polens. I p. 105. sqq. Dlugosz (l. l.) col. 97. Thietmar p. 99. de qua apud Dlugoszium et ceteros nullum verbum. Dlugosz (l. l.) col. 107. Ib. col. 98. Clodowaeus non erat primus in Gallia Christianus. cf. ( Schwartz ) Gabriel de Juxta Hornada, initia religionis inter Hungaros, Francofurti et Lipsiae 1748. et Maciejowski l. c. p. 194. Thietmar ib. p. 99. Dlugosz col. 110. Thietmar et Annal. Hildesh. ut supra vidimus. Contra Dlugosz et qui eum secuti sunt, Miechow. Cremer cet. mortis Miseconis annum 999 esse tradunt. Gallus l. c. Dlugosz. Thietmar p. 99. Manuscriptus liber vetus ap. Dobnerum ad Hagecium IV. p. 409. Annal. Hildesh. (Pertz V. p. 69) . Annal. Hildesh. ad a. 992. Annal. Hildesh. ad a. 995. (Pertz V. p. 91) . Mascov. de Ottone III. p. 158.
 
 
@@ -897,7 +896,7 @@ Kannegiesser Gesch. v. Pommern I. p. 295-308. Dlugosz I. col. 102. Ibid, col. 10
 Primo enim loco Throwz filios expeditioni interfuisse narrat, et notum esse, Casimirum vel post patris mortem immaturum fuisse, et secundo loco fugam filiorum patrualis S. Stephani ob conjurationem eorum contra regem paulo ante ejus obitum factam esse tradit. Roepellius autem, « Stephanum, » ait mortuum esse 17mo Calendas Septembres anni 1033. (Engel hist. Hungar. I. p. 133. sq.) Misegonem vero jam anno 1034 e vita migrasse; neque igitur eos Hungaros posse videri auxilio fuisse Misegoni.
 
 
-[1355B] {#pl.151.1355b}
+[1355B] {#pl.151.1355b.2}
 ( Nos Dlugoszium I. col. 198. c. consultavimus qui eos jam exulasse dicit antequam S. Stephanus moriretur.) v. infra.
 Apud Kadlubekium ipsum l. l. col. 651 mira ea est narratio, et, si veritas subest, ut suspicor, eam, qui narravit, non satis intellexit. Nam ibi plura de pellice, matre (Casimiri ut male vult Kadlubek) in pariundo mortua; de noverca ejusdem filii, de hujus novercae consiliis eam prolem necandi, « ne non sua soboles Regni tandem successione potiatur » , leguntur. Quae, mea quidem sententia, nullo modo intelligi possunt, nisi illum filium, de quo agitur, alium esse statuas, quam Casimirum, filium Rixae, fortasse Boleslaum, quem primogenitum Misegonis alii nominant. Certe in eam sententiam facit ipsa haec, ut a Kadlubekio narratur, traditio; subjungit enim: « noverca proscribitur » quod de Rixa intelligi debere quisque videt.
 
@@ -959,7 +958,7 @@ Adelboldus vita Henr. II. c. 5. « Remanet contentio inter Henricum, Ducem glori
 Thietmar l. V. p. 367 et 359. Mascov. de reb. Henrici II. p. 192 sq. 1 Oct. 1002; Mascov. ibid. Herm. Contr. ad a. 997.
 
 
-[1363C] {#pl.151.1363c}
+[1363C] {#pl.151.1363c.2}
 Chron. vet. Duc. Drunswic. (Mader ant Brunsw. p. 6. 7. Leibn. II. p. 15.) quod tamen tempora confundit Brunoni eam post Ernestum nupsisse tradens.
 Chron. rhytm. Brunsw. Duc. (Leibn. III. p. 27. 28.)
 Botho in Chronico pictorato (ib.) p. 320.
@@ -971,7 +970,7 @@ Koeler de fam. Aug. franconica.
 Pesler Series ducum Carinthiae p. 16--22. Origines Guelphicae I. p. 443 sq. Labbei bibl. MS Tom. I. sect. V. p. 674. « Dominus Otto Dux, pater ipsius venerabilis Conradi (Carinthiae) ducis, nobis consedentis, natus ex filia magni Ottonis est (Luitgarda); cujus (Luitgardae) soror Gerbirga (uxor Ludovici IV.) dedit filiam suam (Mathildem) Conrado Burgundionum regi. Ex Conradi autem filia (Gerberga Sueva) nata est domina Mathildis, hujus Conradi assidentes uxor. » Adde Thietmar V. p. 367 et Adelbold. p. 432, qui illum Conradum « generum Hermanni II. » nominant. Auct. vitae Adalberonis II. (v. annot. 3. capitis praeced.) Herm. Contr. ad a. 1012; Chron. Quedl. ad a. 1012; Guillimannus de vera origine et stemmate Conr. II. p. 21;-- Diploma anni 1034 ap. eundem et apud Shannat. hist. episc. Wormat. probat. n. 56. Diploma a. 1034 (ibid.) . Diploma a. 1034; Koeler. d. fam. Francon. Diploma a. 1031; Wippo p. 425. Herm. Contr. ad a. 1012; Wippo ib. Wippo ibid.
 
 
-[1365C] {#pl.151.1365c}
+[1365C] {#pl.151.1365c.2}
 Diploma Ottonis III ap. Lazium de migratione gentium VI. p. 205.-- Megiser Annal. Carinthiae VII. c. 1. ad a. 987.-- Anonymus Leobiens. chron. I. ad a. 987 (Pezi Script. Austr. 1. 760) .-- Adelbold. c. 17 (Leibn. I. p. 434) . Thietmar I. V. p. 370. Annal. Saxo ad a. 1002.
 Annum mortis non constare, monet Pesler l. I. Diploma a. 1034 l. l.; Auctor. vit. Adalbero is II. l. l. Wippo p. 425. Thietmar ib. (l. V.). Annal. Saxo ad a. 1002. Diploma a. 1034 l. l. Nullo certo testimonio (cf. Koeler de fam. Francon) Hübner tab. geneal. Thietmar l. l. Annal. Saxo ad a. 1002; auct. vit. Adalberonis II, l. c. p. 674. Herm. Contr. ad a. 1012; Wippo p. 425. Herm. Contr. ad a. 1012; Wippo p. 463. Herm. Contr. ad a. 1034; Annal. Hildesh. ad a. 1034; Pesler l. l. p. 19. Herm. Contr. ad a. 1045; Chronicon Würceburg. Baluzian. ad a. 1045; Epitaph. in Reinhardi Chron. Vurceburg. Herm. Contr. ad a. 1019. Wippo p 462, 424, 435; Herm. Contr. ad a. 1035 et 1036. Annal. Hildesh. ad a. 1036; Annal. Altahenses ad a. 1035. Herm. Contr. ad a. 1039; Otto Frising. VI. c. 31. p. 134; Annal. Hildesh. ad a. 1039; Annal. Altah. ad a. 1039. Quod Peslerus l. l. p. 19. ad. liquidum perduxit; nam vulgo (etiam Stenzel Gesch. d. fränk. Kaiser) Bruno episcopus Würceburgensis non ejus frater sed filius fuisse putatur. In Hermanno Contracto ad a. 1034 Conradus aeque ac Bruno patrueles Imperatoris Conradi II. nominantur. Wippo p. 425; Herm. Contr. ad a. 1024. Wippo p. 434: « Chuno Dux Wormatiensis, patruelis Imperatoris, nec fidus imperatori, nec tamen multum noxius illi, interim quietus manebat. Fridericus, Dux Lotharingorum vitricus praedicti Chunonis, imperatori inimicando morte propria praeventus est. » Origines Guelphicae I. p. 461 et 431--434. Jo. Dav. Koeler dissert. de donatione Mathildina Pontifici Romano facta Altorf. 1715.--Joan. Friedr. Joachim jus aug. magn. Brit. regis Brunsw. Luneb. Electoris in terram Mathildinam. Lips. 1735. idem de spurio Mathildino dono. Hal. 1736. 4. Diploma a. 1034 l. c. alia.
 
@@ -1067,7 +1066,7 @@ Annal. Laurisham. ad a. 708: « Carolus et Carolomannus consensu omnium Francoru
 Eginhardus vit. Caroli magni c. 3: « Franci, facto solemniter generali conventu; ambos sibi reges constituunt, ea conditione, etc. »
 
 
-[1386C] {#pl.151.1386c}
+[1386C] {#pl.151.1386c.2}
 3o Fratre Carolomanno regno abdicente vel mortuo, electus quoque est rex illius regni, coronatus et unctus, tumultuario tamen, ut videtur, modo.
 
 
@@ -1077,7 +1076,7 @@ Annal. Metens. ad a. 771: « Et primates, qui fuerunt » Caroli Manni, « unxeru
 5o Imperator Romanorum a Summo Pontifice et Populo Romano. V. Cap. XV. 3. 5; Cap. XVI. No. 14 et 16; et Cap. XVIII. No. 1. V. Cap. XVI. No. 12. Cap. XVIII. No. 1. Petri Damiani vita S. Romualdi § 48. Struve corp. histor. german. I. 267. Annot. 42. Roepell, Mabillon, Naruscewicz, v. supra. « Richenzam avaram novasque rationes cogendae pecuniae exquirentem. » Cromer III. p. 37. Miechov. II. c. 13. Tolner hist. Palat. codex diplomaticus l. c.
 
 
-[1387C] {#pl.151.1387c}
+[1387C] {#pl.151.1387c.2}
 Ejus Elogium sepulcrale in Basilica S. Petri (Leibn. T. l. script. rer. Brunswicar. p. 576.)
 
 
@@ -1102,15 +1101,15 @@ Karamsin hist. d. Russie tome I.
 Esneaux et Chénéchaud hist. d. Russie I. p. 121. « Cette nouveauté parut si effrayante, qu' il fallait y traîner de force les enfants des dames de distinction, qui croyaient leurs enfants perdus, l' écriture passant alors pour la plus dangereuse invention de la sorcellerie. » Thietmar. p. 97. Id. p. 247 sq. Cap. III. vers. 18. V. Cap. XXIV. Cf. Cap. XXIV.
 
 
-[1391D] {#pl.151.1391d}
+[1391D] {#pl.151.1391d.2}
 Fol. 48, nostri Msti « Tunc pontifex eum, (qui episcopus ordinandus est) inquirit de quatuor capitulis canonicis, hoc est de Arsanoquita (ἀρσενοκοίτη paederastia), pro ancillo Deo sacrata, pro quadrupedibus, aut si conjugem habuit ex alio viro, quod grece dicitur δευτερογαμία). »
 
 
-[1392D] {#pl.151.1392d}
+[1392D] {#pl.151.1392d.2}
 Concil. Toletan. IV. cap. 18 (a. 633). (Gregor. IX. Papae decretales distinct. 41. c. p. 5. Qui in aliquo) « qui secundae uxoris conjunctionem sortiti sunt, aut numerosa conjugia frequentaverunt, qui viduam, vel a marito relictam duxerunt, aut corruptores maritum fuerunt, qui concubinas, aut fornicarias (ad fornicationes) habuerunt, etc. » (vol. 1. p. 480.) Laurent. Surius collectio concilior. universal. T. I. p. 522. Cf. cap. XXIV. Annot. 1. Dlugosz. l. l. Cf. cap. XXI.--XXV. Gallus p. 84. cf. supra. Cap. XXI. init.
 
 
-[1393D] {#pl.151.1393d}
+[1393D] {#pl.151.1393d.2}
 Manu 8. 372.
 Cf. v. Bohlen das alte Indien. Konigsb. 1830. t. II. p. 7. Diodor. Sic. 1. 78.
 
@@ -1125,7 +1124,7 @@ Tomberg prope Rheinbach in antiquo Ducatu Juliacensi.
 V. Spruner Histor. Atlas No. 13. et patris mei dignae memoriae. Joh. Peter Dethier Beiträge zur Gesch. d. Kreises Bergheim. Köln 1833. p. 21. Vide supra. cap. XXIV. No. 1. (ap. Miraeum).
 
 
-[1396D] {#pl.151.1396d}
+[1396D] {#pl.151.1396d.2}
 Chronogr. Saxo ad a. 1030.
 Cf. Annal. Saxo. ad a. 1030.
 
@@ -1137,7 +1136,7 @@ Ipsissimis Merkelii verbis in libro: « Die Letten » ed. Lips. 1800. p. 36.
 Keine Nation wird von der andern so nachtheilig beurtheilet, als die Teutsche. Es ist bekanntlich nicht lange (und geschieht vielleicht noch), dass der Italiäner sic unter dem Teutschen einen schläfrigen, talentlosen; der Franzose einen plumpen, ungesitteten;--der Engländer einen pedantischen Menschen vorstellte. Der Russe belegt jeden faselnden, affektirten Thor mit dem Niemez, und der Lette und Esthe bezeichnet damit alles Hochmüthige, Geizige, Boshafte, mit einem Worte alles Gchässige. » Maciejowsky l. c. Thietmar p. 345. Chronicon. Mindense (Meibom rer. germ. scriptor. l. p. 555: Et sic in persona Caroli (Magni) dominium mundi ad Tentonicos pervenit; nam ipsi habent regimen ratione Ecclesiae. Unde imperium non est apud Graecos, licet ibi largo nomine appelletur Imperator, quia extra ecclesiam Imperium non est.
 
 
-[1399D] {#pl.151.1399d}
+[1399D] {#pl.151.1399d.2}
 En verba ipsa:
 p. 7. Nota
 Widzielismy w skarben Kosciola Katolickiego w Berlinie rekopism z czasow, jak sie zdaje, Mieczyslawa II. Jest to Ksiazka do pacierza darowana niegdys Mieczyslawowi przez Matylde Ksiezne Swenonow. Znajduje sie na pierwszej stronnicy tego rékopismu wizerunek Micczyslawa na tronie siedzacego z takim napisem.

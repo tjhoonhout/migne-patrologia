@@ -1,17 +1,17 @@
 ---
-id: pl.141.3881
-sigla: pl.141.letters
+id: pl.141.3881.la
+work: pl.141.3881
 title: "Letters"
-work: "Letters"
 creator: "Eberhard of Tegernsee"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 141"
+authority-type: father
+edition: "PL 141"
 columns: "141"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3881.xml)"
 status: current
-anchors: "sigla.reference — {#pl.141.colN}"
+anchors: "migne-column — {#pl.141.colN}"
 ---
 
 # Letters
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.141.colN}"
 **Author**: Eberhard of Tegernsee  
 **Series**: PL 141  
 **Columns**: 141  
-
 [141] {#pl.141.141}
 Epistolae
 EBERHARDI EPISTOLAE.(Edidit R. P. PEZIUS, Thesaurus Anecdot. nov., V, I, 135.)
@@ -126,5 +125,5 @@ H. regali solio dignissimo, E., Tegernsensis monasterii abbas, vestra gratia sub
 Cum undique inimicorum stringimur persecutionibus, nullum in his omnibus, post Deum, nisi ad vos suffugium speramus. Idcirco laboramus, et in omnibus deficimus, quia non habemus a quibus fideliter res Ecclesiae defensas videamus. O quam magna regalis potentia! Dicit tantum: Fiat, et perpetuum est. Haec vestra vis imperialis auctoritatis ad nos, precamur, usque pertingat. Est locus super littus Tegernsensis stagni situs, quem Poppo et Piligrimus frater ejus, simulque mater illorum abstrahere injuste a domo Dei in suos usus haereditarios nituntur. Sed precamur ut vestro imperiali jussu hoc interdicatis, ne falsis aut corruptis pecunia judicibus a domo Dei abstrahatur priusquam in praesentia vestri dijudicetur.
 
 
-[141] {#pl.141.141}
+[141] {#pl.141.141.2}
 Ita quidem conjicio, tametsi Catall. epp. Fris. et abb. Tegerns. apud Hund. non satis annuant.

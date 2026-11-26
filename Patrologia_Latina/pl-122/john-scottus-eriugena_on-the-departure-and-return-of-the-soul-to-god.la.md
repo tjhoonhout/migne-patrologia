@@ -1,17 +1,17 @@
 ---
-id: pl.122.6160
-sigla: pl.122.on-the-departure-and-return-of-the-soul-to-god
+id: pl.122.6160.la
+work: pl.122.6160
 title: "On the Departure and Return of the Soul to God"
-work: "On the Departure and Return of the Soul to God"
 creator: "John Scottus Eriugena"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 122"
+authority-type: father
+edition: "PL 122"
 columns: "122"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6160.xml)"
 status: current
-anchors: "sigla.reference — {#pl.122.colN}"
+anchors: "migne-column — {#pl.122.colN}"
 ---
 
 # On the Departure and Return of the Soul to God
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.122.colN}"
 **Author**: John Scottus Eriugena  
 **Series**: PL 122  
 **Columns**: 122  
-
 [122] {#pl.122.122}
 De egressu et regressu animae ad Deum
 JOANNIS SCOTI LIBER DE EGRESSU ET REGRESSU ANIMAE AD DEUM. FRAGMENTUM. Cod. collect. membran. no 596, 4o bibliothecae Christinae Romae fol. 9.--Cf. Carl. Greith Spicilegium Vaticanum Frauenfeld 1838, p. 80 sq.
@@ -36,5 +35,5 @@ Alia in idipsum theoria.
 Fortassis autem et transmutabile materialium rerum, quas commendamus, in aliam aliter transferentium et translatarum privationem, ac nullum habentium fundamentum praeter primam rationem, per quam feruntur, sapienter provideque et ferunt, et, dum aestimantur a nobis teneri, perfugiunt magis, quam tenentur, et desiderium nostrum in se patiuntur teneri; magis vero nos ipsos utpote repulsos et tenere et teneri non valentium. Ponderatam quippe suae naturae definitionem 4 . . . . .
 
 
-[122] {#pl.122.122}
+[122] {#pl.122.122.2}
 Corr., cod. ocimori c. glossa i. amigdali. Amigdalarum vero in vocabulario vetere theotisco interpretatio est mandalnuz. Cf. Graff Diut. II p. 43. Cod. ephitaphio. Sic. cod.; f. suum? Cod. diffinitionem.

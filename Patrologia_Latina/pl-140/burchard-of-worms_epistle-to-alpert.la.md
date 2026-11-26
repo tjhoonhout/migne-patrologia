@@ -1,17 +1,17 @@
 ---
-id: pl.140.3406
-sigla: pl.140.epistle-to-alpert
+id: pl.140.3406.la
+work: pl.140.3406
 title: "Epistle to Alpert"
-work: "Epistle to Alpert"
 creator: "Burchard of Worms"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 140"
+authority-type: father
+edition: "PL 140"
 columns: "140"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3406.xml)"
 status: current
-anchors: "sigla.reference — {#pl.140.colN}"
+anchors: "migne-column — {#pl.140.colN}"
 ---
 
 # Epistle to Alpert
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.140.colN}"
 **Author**: Burchard of Worms  
 **Series**: PL 140  
 **Columns**: 140  
-
 [140] {#pl.140.140}
 Epistola ad Alpertum
 BURCHARDI EPISTOLA AD ALPERTUM

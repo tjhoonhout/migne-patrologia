@@ -1,17 +1,17 @@
 ---
-id: pl.078.1705
-sigla: pl.78.roman-order-x
+id: pl.078.1705.la
+work: pl.078.1705
 title: "Roman Order X"
-work: "Roman Order X"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 78"
+authority-type: father
+edition: "PL 78"
 columns: "78"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1705.xml)"
 status: current
-anchors: "sigla.reference — {#pl.78.colN}"
+anchors: "migne-column — {#pl.78.colN}"
 ---
 
 # Roman Order X
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.78.colN}"
 **Author**: Uncertain author  
 **Series**: PL 78  
 **Columns**: 78  
-
 [78] {#pl.78.78}
 Ordo Romanus X
 ORDO ROMANUS X.
@@ -210,5 +209,5 @@ Ordo sepeliendi clericos Romanae fraternitatis.
 40. Item ad absolvendum, postquam sepultus fuerit cum aqua sancta aspergitur antequam populus recedat, et dicat sacerdos: Pater noster. Vers. Et ne nos. Vers. Non intres in judicium. Resp. Quia non. Vers. A porta inferi. Vers. Erue, Domine. Vers. Domine, exaudi. Resp. Et clamor. Vers. Dominus vobiscum. Resp. Et cum. Oratio. Tibi, Domine, commendamus, etc., misericordissimae pietatis absterge. Per Dominum, etc. Pro coemeterio Psalm. Miserere mei, Deus. Pater noster. Vers. Et ne nos. Vers. Requiem aeternam. Vers. A porta inferi. Vers. Domine, exaudi. Resp. Et clamor meus. Vers. Dominus vobiscum. Resp. Et cum. Oratio. Deus, cujus miseratione, etc., tecum sine fine laetentur. Per Dominum. Postremo dicatur Oratio: Absolve, Domine. Et subjungatur, Anima ejus et omnium fidelium defunctorum requiescant in pace. Amen. Deinde redeant in ecclesiam, cantando septem Psalmos poenitentiales cum Oratione Absolve.
 
 
-[78] {#pl.78.78}
+[78] {#pl.78.78.2}
 Formula, quae tempore Gelasii in usu erat ad recipiendos poenitentes, exstat apud Morinum de Poenitentia, pag. 696. Quae uncinis inclusa sunt non leguntur in Codice Maffeano, sed tantum in Codice Onufrii. Sed hoc intelligendum, cum pontifex sacra facit extra ecclesiam Lateranensem, ubi solus communicat, infra, num. 9. De hoc ritu levandi mensam altaris apud Lateranum mentio fit in libro tum Benedicti canonici, tum Cencii camerarii infra. Vide commentarii praevii caput 10. Addit Codex Onufrii, vel sancti Nicolai, si est apud sanctum Petrum. Id est colonus, qui massam seu fundum aliquem procurat. In Rituali Romano, quod Florentiae in bibliotheca sanctae Crucis asservatur, his omissis ita legitur: Tali intinctione sanctificatum, dicens: Accipe, frater, Viaticum, etc. Vide commentarii praevii caput 11. Hoc est testimonium sanctuli redditum de quo in officio clericorum defunctorum apud Thomasium in Responsoriali, pag, 211. Romani patrinum hactenus sanctulo vocant.

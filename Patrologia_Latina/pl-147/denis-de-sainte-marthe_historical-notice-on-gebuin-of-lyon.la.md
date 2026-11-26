@@ -1,17 +1,17 @@
 ---
-id: pl.147.8207
-sigla: pl.147.historical-notice-on-gebuin-of-lyon
+id: pl.147.8207.la
+work: pl.147.8207
 title: "Historical notice on Gebuin of Lyon"
-work: "Historical notice on Gebuin of Lyon"
 creator: "Denis de Sainte-Marthe"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 147"
+authority-type: father
+edition: "PL 147"
 columns: "147–1208C"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/8207.xml)"
 status: current
-anchors: "sigla.reference — {#pl.147.colN}"
+anchors: "migne-column — {#pl.147.colN}"
 ---
 
 # Historical notice on Gebuin of Lyon
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.147.colN}"
 **Author**: Denis de Sainte-Marthe  
 **Series**: PL 147  
 **Columns**: 147–1208C  
-
 [147] {#pl.147.147}
 Notitia historica
 NOTITIA HISTORICA.(Ex Gallia Christiana, nov. edit., tom. IV.)

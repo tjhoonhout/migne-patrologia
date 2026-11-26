@@ -1,17 +1,17 @@
 ---
-id: pl.212.5490
-sigla: pl.212.excerpts-from-a-poem-on-death
+id: pl.212.5490.la
+work: pl.212.5490
 title: "Excerpts from a poem on death"
-work: "Excerpts from a poem on death"
 creator: "Helinand of Froidmont"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 212"
+authority-type: father
+edition: "PL 212"
 columns: "212"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5490.xml)"
 status: current
-anchors: "sigla.reference — {#pl.212.colN}"
+anchors: "migne-column — {#pl.212.colN}"
 ---
 
 # Excerpts from a poem on death
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.212.colN}"
 **Author**: Helinand of Froidmont  
 **Series**: PL 212  
 **Columns**: 212  
-
 [212] {#pl.212.212}
 Excerpta de poemate de morte
 EXCERPTA Ex Helinandi poemate, Gallico idiomate conscripto, cui titulus: De morte. ( Hist. litt. de la France, t. XVIII, Paris, Firmin Didot, 1835, in-4., p. 100, etc.)
@@ -50,5 +49,5 @@ XVII. De Noviomensi 2 et Aurelianensi 3 episcopis.
 Mors, qui les haus en prison tiens, Aussi comme uns povres chiens, Ke li siècles a en despit, Salue deus évesques miens, Celi de Noyon et d' Orliens [ al. d' Amiens]; Di leur qu' ils ont mainz de respit Ke en lor faces n' est escrit: Tu fais de lonc terme un petit. Or se gardent de tes engiens. Tu prens le dormant en son lit, Tu touls au riche son délit, Tu fais biauté devenir fiens.
 
 
-[212] {#pl.212.212}
+[212] {#pl.212.212.2}
 Philippum de Dregis ( de Dreux ) intelligit, qui Ecclesiae Bellovacensi ab anno 1175 ad annum usque 1217 praefuit. Stephano de Nemore. 1188-1221. Henrico de Drogis, episcopi Bellovacensis fratre, anno 1199 defuncto. Quod si d' Amiens legas, tunc intellige Theobaldum de Heilly, qui anno 1169 1204 sedem Ambianensem rexit.

@@ -1,17 +1,17 @@
 ---
-id: pl.185.6206
-sigla: pl.185.life-of-saint-bernard
+id: pl.185.6206.la
+work: pl.185.6206
 title: "Life of Saint Bernard"
-work: "Life of Saint Bernard"
 creator: "John the Hermit"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 185"
+authority-type: father
+edition: "PL 185"
 columns: "185"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6206.xml)"
 status: current
-anchors: "sigla.reference — {#pl.185.colN}"
+anchors: "migne-column — {#pl.185.colN}"
 ---
 
 # Life of Saint Bernard
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.185.colN}"
 **Author**: John the Hermit  
 **Series**: PL 185  
 **Columns**: 185  
-
 [185] {#pl.185.185}
 Vita S. Bernardi
 VITA S. BERNARDI CLAREVALLENSIS ABBATIS AUCTORE JOANNE EREMITA.

@@ -1,17 +1,17 @@
 ---
-id: pl.196.7973
-sigla: pl.196.on-the-power-of-binding-and-loosing
+id: pl.196.7973.la
+work: pl.196.7973
 title: "On the Power of Binding and Loosing"
-work: "On the Power of Binding and Loosing"
 creator: "Richard of Saint Victor"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 196"
+authority-type: father
+edition: "PL 196"
 columns: "196–1176D"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7973.xml)"
 status: current
-anchors: "sigla.reference — {#pl.196.colN}"
+anchors: "migne-column — {#pl.196.colN}"
 ---
 
 # On the Power of Binding and Loosing
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.196.colN}"
 **Author**: Richard of Saint Victor  
 **Series**: PL 196  
 **Columns**: 196–1176D  
-
 [196] {#pl.196.196}
 De potestate ligandi et solvendi
 TRACTATUS DE POTESTATE LIGANDI ET SOLVENDI.

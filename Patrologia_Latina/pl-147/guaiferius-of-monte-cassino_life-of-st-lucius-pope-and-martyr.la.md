@@ -1,17 +1,17 @@
 ---
-id: pl.147.5338
-sigla: pl.147.life-of-st-lucius-pope-and-martyr
+id: pl.147.5338.la
+work: pl.147.5338
 title: "Life of St. Lucius, Pope and Martyr"
-work: "Life of St. Lucius, Pope and Martyr"
 creator: "Guaiferius of Monte Cassino"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 147"
+authority-type: father
+edition: "PL 147"
 columns: "147"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5338.xml)"
 status: current
-anchors: "sigla.reference — {#pl.147.colN}"
+anchors: "migne-column — {#pl.147.colN}"
 ---
 
 # Life of St. Lucius, Pope and Martyr
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.147.colN}"
 **Author**: Guaiferius of Monte Cassino  
 **Series**: PL 147  
 **Columns**: 147  
-
 [147] {#pl.147.147}
 Vita S. Lucii papae et martyris
 S. LUCII PAPAE ET MARTYRIS VITA AUCTORE GUAIFERIO.(Apud BOLLAND. Acta sanctorum, Martii tom. I, die 4, pag. 304 ex ms. Casinensi.)
@@ -90,5 +89,5 @@ CAPUT III. Gesta S. Lucii in pontificatu. Coepta in eum persecutio.
 Reliqua in manuscripto non habentur.
 
 
-[147] {#pl.147.147}
+[147] {#pl.147.147.2}
 Id est efficere ut papa Romanus sic indutus nihilo inferior quoad ornatum videretur pontifice maximo idolorum. Pontifices autem profanos illos nummi, statuae aliaque ejusmodi antiquitatis Romanae monumenta exhibent velato capite per posteriorem togae partem sursum attractam: eadem lituum, seu baculum auguralem, saepe repraesentant, pontificium gestamen; item coronam; quamvis pro hac in ms. potius legi videatur cornu, cujus non video quis fuerit in sacris usus. Ea tunica manicata est; cujus et nomen et usum volunt e Dalmatia fluxisse: hac uti solitum Pertinacem imperatorem scribit Dominicus Magrus in notitia vocabulorum ecclesiasticorum. Et primo quidem, inquit Walefridus Strabo apud Octavium Ferrarium lib. I, De re vestiaria, cap. 39, Sacerdotes dalmaticis ante casularum usum induebantur. Postea rero cum casulis uti coepissent, dalmaticas diaconibus concesserunt: siquidem Silvester ordinavit ut diaconi dalmaticis in ecclesia uterentur, ut ait idem: ut autem uti possent Lucius indulserat tantum: nam hic dicitur eam vestem Sacerdotibus adinvenisse. Caeterum hanc concessionem soli Romano clero factam ex S. Caesarii Arelatensis Actis colligimus, cujus Diaconos Symmachus pontifex, praeclara meritorum ejus dignitate commotus, perinde ac Romanae Ecclesiae diaconos dalmaticis uti voluit. Agit de his praedictus Ferrarius lib. II, cap. 8, suntque triumphales vestes: et toga quidem picta, quae nunc dicitur, inquit apud Sextum Pompeium Verrius Flaccus, purpurea antea vocitata est, eaque erat sine pictura: hanc autem, ait Plinius, acu facere Phryges docuerunt, ideoque Phrygiones appellati sunt: et quidem auream hanc picturam fuisse tum ex aliis multis locis ostendi potest, tum ex illo Ausonii ad Gratianum longe clarissime: Haec est picta ut dicitur vestis, non tam auro suo quam verbis tuis. Sic dictam Festus ait a clavorum magnitudine, quod nempe latis clavis ad instar palmae manus distincta esset; deinde a genere picturae, quod palmas intextas haberet. Servius autem ad XI Aeneid. quod eam mererentur, qui palmam de hostibus reportassent.

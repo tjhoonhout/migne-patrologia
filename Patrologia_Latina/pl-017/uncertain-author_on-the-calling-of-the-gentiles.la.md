@@ -1,17 +1,17 @@
 ---
-id: pl.017.1054
-sigla: pl.17.on-the-calling-of-the-gentiles
+id: pl.017.1054.la
+work: pl.017.1054
 title: "On the Calling of the Gentiles"
-work: "On the Calling of the Gentiles"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 17"
+authority-type: father
+edition: "PL 17"
 columns: "17–1127B"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1054.xml)"
 status: current
-anchors: "sigla.reference — {#pl.17.colN}"
+anchors: "migne-column — {#pl.17.colN}"
 ---
 
 # On the Calling of the Gentiles
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.17.colN}"
 **Author**: Uncertain author  
 **Series**: PL 17  
 **Columns**: 17–1127B  
-
 [17] {#pl.17.17}
 De vocatione gentium
 LIBRI DUO DE VOCATIONE GENTIUM.

@@ -1,17 +1,17 @@
 ---
-id: pl.111.7823
-sigla: pl.111.enarrations-on-the-epistles-of-blessed-paul
+id: pl.111.7823.la
+work: pl.111.7823
 title: "Enarrations on the Epistles of Blessed Paul"
-work: "Enarrations on the Epistles of Blessed Paul"
 creator: "Rabanus Maurus"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 111"
+authority-type: father
+edition: "PL 111"
 columns: "111–1615B"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7823.xml)"
 status: current
-anchors: "sigla.reference — {#pl.111.colN}"
+anchors: "migne-column — {#pl.111.colN}"
 ---
 
 # Enarrations on the Epistles of Blessed Paul
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.111.colN}"
 **Author**: Rabanus Maurus  
 **Series**: PL 111  
 **Columns**: 111–1615B  
-
 [111] {#pl.111.111}
 Enarrationes in Epistolas Beati Pauli
 BEATI RABANI MAURI FULDENSIS ABBATIS ET MOGUNTINI ARCHIEPISCOPI ENARRATIONUM IN EPISTOLAS BEATI PAULI LIBRI TRIGINTA (VIGINTI NOVEM).

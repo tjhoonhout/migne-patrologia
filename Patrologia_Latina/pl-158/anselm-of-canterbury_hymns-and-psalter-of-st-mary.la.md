@@ -1,17 +1,17 @@
 ---
-id: pl.158.451
-sigla: pl.158.hymns-and-psalter-of-st-mary
+id: pl.158.451.la
+work: pl.158.451
 title: "Hymns and Psalter of St. Mary"
-work: "Hymns and Psalter of St. Mary"
 creator: "Anselm of Canterbury"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 158"
+authority-type: father
+edition: "PL 158"
 columns: "158–1049"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/451.xml)"
 status: current
-anchors: "sigla.reference — {#pl.158.colN}"
+anchors: "migne-column — {#pl.158.colN}"
 ---
 
 # Hymns and Psalter of St. Mary
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.158.colN}"
 **Author**: Anselm of Canterbury  
 **Series**: PL 158  
 **Columns**: 158–1049  
-
 [158] {#pl.158.158}
 Hymni et psalterium de S. Maria
 SANCTI ANSELMI HYMNI ET PSALTERIUM DE SANCTA VIRGINE MARIA.

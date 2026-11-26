@@ -1,17 +1,17 @@
 ---
-id: pl.087.6016
-sigla: pl.87.appendix
+id: pl.087.6016.la
+work: pl.087.6016
 title: "Appendix"
-work: "Appendix"
 creator: "Irmina abbatissa"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 87"
+authority-type: father
+edition: "PL 87"
 columns: "87"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6016.xml)"
 status: current
-anchors: "sigla.reference — {#pl.87.colN}"
+anchors: "migne-column — {#pl.87.colN}"
 ---
 
 # Appendix
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.87.colN}"
 **Author**: Irmina abbatissa  
 **Series**: PL 87  
 **Columns**: 87  
-
 [87] {#pl.87.87}
 Appendix
 APPENDIX AD S. DAGOBERTI II DIPLOMATA.
@@ -78,5 +77,5 @@ Quibus adjungi res etiam eas facultatesque placet quae in praedio Regimoseti a F
 Datum Kalendis Aprilis anno 12 Theoderici regis.
 
 
-[87] {#pl.87.87}
+[87] {#pl.87.87.2}
 Vulgavit Miraeus, Opera dipl., t. I, pag. 243; ex ipso recuderunt Cointius, Annal. tom. IV, pag. 348: Hontheimius, Hist. dipl. Trevir. t. I, pag. 90, ac demum auctores Novae Galliae Christ. t. XIII, instrum. col. 293. Miraeus monet quosdam pro mense Novembri mensem Decembrem inter notas chronologicas hujus chartae legisse. Sed duas chartas pro una eademque habuit, eodem anno datas, hanc scilicet, quae mense Novembri, alteram, quam proximam exhibebimus, mense Decembri emissam. Dubitat Miraeus num hoc instrumentum anno 698 an 699 adjudicandum sit. Verum annus 4 regni Childeberti III, mense Novembri, concurrit cum anno Christi 698. Lege pedaturam. Vide, infra, notas ad testamentum Irminae. Basinus et Leodowinus subscribunt, ambo Trevirenses episcopi. Basinus in solitudinem recesserat anno 695, et huic successerat Leodowinus, nec eo minus uterque titulo episcopi huic testamento subscripsit anno 698. Primus vulgavit ex mss. Browerus, Hist. Trevir. t. I, pag. 359, verbis, ut ait, paululum deflexis, imo plurimis mutatis aut praetermissis, ne Latini sermonis puritatem violaret. Ad ipsius fidem recuderunt Henschenius, de trib. Dagob. lib. II, pag. 113, et Cointius, Annal. t. IV, pag. 351. Ex Epternacenci chartario integram edidit Martenius, ampliss. Coll. t. I, pag. 9; hinc Miraeus, Dipl. Belg. pag. 246, et Opera dipl., t. III, pag. 284; Calmetus, Hist. Lothar. t. I, prob. col. 27; Bertholetus, Hist. Luxemb. t. II, prob. pag. 23; Hontheimius, Hist. dipl. Trevir. t. I, pag. 92, et Novae Galliae Christianae auctores, t. XIII, instr. col. 294, typis mandaverunt Miraeus chartam hanc confudit cum altera in hujus confirmationem emissa, ut supra diximus in notis ad chartam quae proxima praecedit, iisdem fere verbis conceptam. Locum hunc eliminavit Browerus ut vocem pedeturam expungeret, quae purum Latii sermonem minime sapit; pedeturam, seu potius pedaturam, interpretatur Martenius aream certo pedum dimensione comprehensam. Hanc eruit Martenius ex chartario Epternacensi, ampliss. Collect. t. I, col. 10; recudit Hontheimius, Hist. Trevir. dipl. t. I, pag. 93, ex Martenio. Ermintrudis, quam Irmina consobrinam suam appellat, Martenio eadem videtur quae Ermentrudis, matrona illustris, cujus testamentum vulgavit Mabillonius, ad calcem Liturgiae Gallic. Villa montis, de qua agitur, ad ostium Mosellae, ut ait Hontheimius, ubi supra, pag. 337, in Tulpiacensi pago sita fuit; qui pagus in Agrippinensium finibus quaerendus, olim amplitudine immensa diffusus, sed postea bona sui parte truncatus. Utriusque generis nationem intelligit Irmina Gallicam et Teutonicam. De duobus episcopis Trevirensibus Basino et Leodowino huic chartae subscribentibus diximus supra, inter annot. ad chartam Irminae. Adela Dagoberti regis quondam filia. Dagoberti scilicet II. Alia eam etiam Addulam et Adelantem vocant. Credidit Eckhart (Rer. Francic. lib. XV, n. 11) , neque temere, ab illa non differre Adulam, quae Andanense coenobium invisisse dicitur in Vita sanctae Gertrudis (Cap. 11) ubi « filius parvulus, quem multum delicate diligebat, » in fonte submersus, et, lecto sanctae Gertrudis appositus, resuscitatus fertur. Ea enim, quae ibi de Adula hac dicuntur, congruunt in Dagoberti regis filiam. Verba Vitae sanctae Gertrudis haec sunt: « Non post multos dies (cum Begga sanctae Gertrudis soror Andanense coenobium sub finem septimi saeculi exstruxisset) ad idem monasterium quaedam religiosa femina venit, ex nobili genere orta, cui nomen erat Adula, in omnibus fere ancilla Christi, in habitu casta, in humilitate religiosa, in charitate non ficta, in eleemosynis senibus ac pauperibus larga, egenis et peregrinis hospitalis. » Videtur etiam Mabillonio (Annal. Benedict., tom. II, lib. XIX, n. 5) ea esse Adolana abbatissa, cui in epist. Bonifacii 51 Elfeda, itidem abbatissa, Anglicani cujusdam coenobii, aliam abbatissam, etiam Anglicanam, Romam pergentem, commendat, hac salutatione praemissa: « Dominae sanctae atque a Deo honorabili Adolanae abbatissae, Elfeld, ecclesiasticae familiae famula sempiternae sospitatis salutem in Domino. » Scripnasium in pago Mosao. Vid. Chron. Gottw. l. cit., p. 693. Dulcissimo filio Alberico. Habuit primum Adela maritum virum illustrem, ex quo mater fuit Alberici; hic iterum genuit Albericum, qui anno 722 in comitatu S. Bonifacii aviam Adelam in monasterio suo Palatiolensi invisit, et Bonifacium deinde secutus est magistrum, usque dum sub nomine Gregorii abbas Trajectensis factus est, ut ex Ludgeri Vita S. Gregorii hujus discimus. Defuncto Gregorio abbate, pastoralem curam Albericus nepos ejus ibidem suscepit, ut Alfridus in Vita S. Ludgeri, cap. 13, prodit. Germana mea Regentrude, etc. Multum hac charta illustratur genealogia Adelae; ex ea hoc confecit schema Eckhart Rerum Francicarum tomo I, p. 265. In pago sitae Betensi. Sic legendum, et non Bentensi, ut legit Browerus Annal. l. VII, n. 83. Unde error profluxit eorum qui Bentensem pagum constituerunt a Betensi distinctum. V. Chron. Gottw., p. 557.

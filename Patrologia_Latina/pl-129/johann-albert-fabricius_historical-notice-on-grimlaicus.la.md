@@ -1,17 +1,17 @@
 ---
-id: pl.129.4744
-sigla: pl.129.historical-notice-on-grimlaicus
+id: pl.129.4744.la
+work: pl.129.4744
 title: "Historical notice on Grimlaicus"
-work: "Historical notice on Grimlaicus"
 creator: "Johann Albert Fabricius"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 129"
+authority-type: father
+edition: "PL 129"
 columns: "129"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4744.xml)"
 status: current
-anchors: "sigla.reference — {#pl.129.colN}"
+anchors: "migne-column — {#pl.129.colN}"
 ---
 
 # Historical notice on Grimlaicus
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.129.colN}"
 **Author**: Johann Albert Fabricius  
 **Series**: PL 129  
 **Columns**: 129  
-
 [129] {#pl.129.129}
 Notitia historica
 NOTITIA HISTORICA.(Apud Fabricium, Biblioth. med. et inf. Lat.)

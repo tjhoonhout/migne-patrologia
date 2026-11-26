@@ -1,25 +1,24 @@
 ---
-id: pl.073.8053
-sigla: pl.73.preface
+id: pl.073.8053.la
+work: pl.073.8053
 title: "Preface"
-work: "Preface"
 creator: "Heribert Rosweyde"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 73"
-columns: "73–0011"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 73"
+columns: "73–11"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/8053.xml)"
 status: current
-anchors: "sigla.reference — {#pl.73.colN}"
+anchors: "migne-column — {#pl.73.colN}"
 ---
 
 # Preface
 
 **Author**: Heribert Rosweyde  
 **Series**: PL 73  
-**Columns**: 73–0011  
-
+**Columns**: 73–11  
 [73] {#pl.73.73}
 Prooemium
 AD ANTONIUM DE WINGHE, ABBATEM LAETIENSEM ORDINIS SANCTI BENEDICTI ET RELIGIOSUM EJUS COETUM, Heriberti Rosweydi prooemium.
@@ -31,7 +30,7 @@ Secundo, ut textus prodiret genuinus, nullis interspersus glossematis, nullo sub
 Tertio, ut sicubi verbum aliquod difficile occurreret, sicubi ritus aliquis rarior dubium teneret lectorem, sicubi historia perplexa sensum turbaret, difficultatem explicatione tollerem, raritatem similium adductione notiorem facerem, perplexitatem collatis inter se historicis evolverem, omnibus denique locis tenebrosis, quantum mihi domestica suggerebat facula, lucem inferrem.
 
 
-[0011] {#pl.73.0011}
+[11] {#pl.73.11}
 Quia vero memineram Baronium hisce Patrum Vitis jam olim bene voluisse (Baron. Notat. in Martyr. Roman. 17 Jan.) , quidquid ex ejus scriptis ad has Vitas illustrandas colligere potui, suis locis ejus verbis dedi, et vel eo nomine libuit magno viro parentare.
 Habes, admodum reverendissime domine praelate, instituti mei rationem, habes Vitas Patrum tantopere desideratas. Quas tibi tuoque caetui imputabit posteritas, quod favore sumptuque vestro, veste nunc prodeant cultiore.
 Sed nullasne solemni praefatorum more, laudum tibi tuoque coetui licebit hic laureas texere? Non permittis Deo domesticoque sat gloriosus teste. Sustinere igitur me calamum a tuis tuorumque laudibus jubes, « ne affectus, inquis, tuus erga nos transferat te supra rei veritatem (Epist. Abbatis Winghii ad Herib.). » Ego vero, etsi de affectu testari possim, nihil me extra verum de te tuisque sentire, ne tamen in limine, quod aiunt, ad inobedientiae lubricum offendam, jussis pareo.

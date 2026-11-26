@@ -1,25 +1,24 @@
 ---
-id: pl.058.8376
-sigla: pl.58.life-of-saint-sidonius-apollinaris
+id: pl.058.8376.la
+work: pl.058.8376
 title: "Life of Saint Sidonius Apollinaris"
-work: "Life of Saint Sidonius Apollinaris"
 creator: "Jacques Sirmond"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 58"
-columns: "58–0443"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 58"
+columns: "58–443"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/8376.xml)"
 status: current
-anchors: "sigla.reference — {#pl.58.colN}"
+anchors: "migne-column — {#pl.58.colN}"
 ---
 
 # Life of Saint Sidonius Apollinaris
 
 **Author**: Jacques Sirmond  
 **Series**: PL 58  
-**Columns**: 58–0443  
-
+**Columns**: 58–443  
 [58] {#pl.58.58}
 Vita S. Sidonii Apollinaris
 VITA S. SIDONII APOLLINARIS A SIRMONDO ADORNATA.
@@ -28,6 +27,6 @@ Sidonium nobilissimo inter Gallos genere, ac patre avoque praefectis praetorio G
 ### EPITAPHIUM SIDONII.
 
 
-[0443] {#pl.58.0443}
+[443] {#pl.58.443}
 EPITAPHIUM SIDONII.
 Sanctis contiguus, sacroque patri Vivit sic meritis Apollinaris, Inlustris titulis, potens honore, Rector militiae, forique judex. Mundi inter tumidas quietus undas, Causarum moderans subinde motus, Leges barbarico dedit furori, Discordantibus inter arma regnis, Pacem consilio reduxit amplo. Haec inter tamen et philosophando Scripsit perpetuis habenda saeclis. Et post talia dona gratiarum, Summi pontificis sedens cathedram, Mundanos suboli refundit actus. Quisque hic dum lacrymis Deum rogabis Dextrum funde preces super sepulcrum. Nulli incognitus, et legendus orbi, Illic Sidonius tibi invocetur. XII cal. Septemb. Zenone imp.

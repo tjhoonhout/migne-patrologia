@@ -1,17 +1,17 @@
 ---
-id: pl.196.2588
-sigla: pl.196.notice-on-gilduin-of-saint-victor
+id: pl.196.2588.la
+work: pl.196.2588
 title: "Notice on Gilduin of Saint-Victor"
-work: "Notice on Gilduin of Saint-Victor"
 creator: "Various authors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 196"
+authority-type: father
+edition: "PL 196"
 columns: "196"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2588.xml)"
 status: current
-anchors: "sigla.reference — {#pl.196.colN}"
+anchors: "migne-column — {#pl.196.colN}"
 ---
 
 # Notice on Gilduin of Saint-Victor
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.196.colN}"
 **Author**: Various authors  
 **Series**: PL 196  
 **Columns**: 196  
-
 [196] {#pl.196.196}
 Notitia
 NOTITIA.
@@ -136,5 +135,5 @@ EPITAPHIUM ACHARDI.( Neustria Pia, p. 795.)
 B. Achardus, Arboretanus pontifex. Non solum consilium dedit de novissima abbatiae de Lucerna fundatione, sed et ann. 1164 a fundatoribus lapidem primarium et angularem pro exstructura ecclesiae abbatialis oblatum, devote suscepit, benedixit, ac in fundamenta jecit. Deinde jus Deportuum in Ecclesia Abrincensi ipsis religiosis gratanter contulit; et moriens ea in basilica abbatiali humari voluit, extra chorum quidem, sed juxta parietem ipsius chori, ad cornu Epistolae ante ostium, quo itur in claustrum, ubi nunc usque requiescit cum hoc epitaphio: Praesul Abrincensis, famosus doctor Achardus Hic jacet, ut terrae restituatur humus: Gratia coelestis dedit illi dona sophiae, Et praefecit eum digniter Ecclesiae. Plurima nunc sileo bona facta suae pietatis, Quae satis audita, visa fuere satis. Abbas ipse fuit Sancti Victoris in aede; Et complevit opus, moribus, ore, pede. Exuviis ejus domus est haec nobilitata, Desuper est nobis gratia tanta data: Ergo pater tantus, fidei jurisque patronus, Pastoralis erat cujus in ore sonus: Gaudia divinae contempletur faciei, Pontificisque boni mansio detur ei 23
 
 
-[196] {#pl.196.196}
+[196] {#pl.196.196.2}
 Malingre, Antiq. Paris. pag. 434. Hist. ecclesiae Paris. t. II, pag. 80. Duchesne tom. IV, pag. 763. T. VI, ampliss. Collect. Marten., c. 222. Ib., c. 227. Ib., c. 228 et 229. Duchesne tom. IV, pag. 758. Malingre Antiq. Paris. lin. 2, p. 48. Malingre pag. 480. T. VI, ampliss. Collect. Marten. c. 232. Ib., col. 240 et tom. IV Duchesnii pag. 751. Ib., col. 245. Ib., col. 233. Ib., col. 235. Ib., col. 240. T. VI, ampliss. Collect. Marten. c. 349, 250 et seq. Ib., c. 252. T. VI, ampliss. collect. Marten. c. 253. Alexius Duchesne tom. IV, pag. 604. T. VI, ampliss. Collect. Marten. c. 253. Duchesne, tom. IV, pag. 749 et 750. Epist. 143. Step. Tornac. pag. 209. T. VI ampliss. Collect. Marten. c. 266. Ex schedis abbatiae de Lucerna et coenali.

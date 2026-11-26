@@ -1,25 +1,24 @@
 ---
-id: pl.082.535
-sigla: pl.82.preface
+id: pl.082.535.la
+work: pl.082.535
 title: "Preface"
-work: "Preface"
 creator: "Faustino Arevalo"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 82"
-columns: "82–0011"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 82"
+columns: "82–11"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/535.xml)"
 status: current
-anchors: "sigla.reference — {#pl.82.colN}"
+anchors: "migne-column — {#pl.82.colN}"
 ---
 
 # Preface
 
 **Author**: Faustino Arevalo  
 **Series**: PL 82  
-**Columns**: 82–0011  
-
+**Columns**: 82–11  
 [82] {#pl.82.82}
 Praefatio
 PRAEFATIO.
@@ -32,7 +31,7 @@ Sequuntur Duo alia Sententiarum capitula: quorum primum ex Divo Gregorio super E
 Tertio loco subnexui opusculum hoc titulo, Exhortatio humilitatis, quod sancto Martino Braccarensi episcopo ascribitur, editumque est inter ejusdem opera tom. XV Hispaniae Sacrae a doctiss. Florezio.
 
 
-[0011] {#pl.82.0011}
+[11] {#pl.82.11}
 Abjudicandus similiter est Isidoro nostro Sermo, qui sequitur, De Corpore et Sanguine Domini in Pascha; cum idem sit omnino cum homil. 7 sancti Caesarii Arelatensis, De Paschate. Vid. Biblioth. PP. tom. II, column. 277, edit. Paris. 1624.
 Adduntur carmina quaedam Bibliothecae sancti Isidori appensa, quae tom. IX Hispan. Sacr. edita fuerunt hac inscriptione: Titulus Bibliothecae a Domno Isidoro editus; nec non fragmenta nonnulla, quibus capita ibidem indigitata suppleantur.
 Sexto loco edidi Expositionem Missae: quae etsi non indigna videatur Isidori ingenio, et eruditione, vel eo nomine ab ipso est ableganda, quod Isidori aetate alius Missae ordo, ritusque vigebat in Ecclesia Hispana ab eo, qui ibidem exponitur, quique idem est omnino cum Romano hodierno.

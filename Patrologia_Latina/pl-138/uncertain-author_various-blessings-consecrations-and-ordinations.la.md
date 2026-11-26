@@ -1,17 +1,17 @@
 ---
-id: pl.138.826
-sigla: pl.138.various-blessings-consecrations-and-ordinations
+id: pl.138.826.la
+work: pl.138.826
 title: "Various blessings, consecrations, and ordinations"
-work: "Various blessings, consecrations, and ordinations"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 138"
+authority-type: father
+edition: "PL 138"
 columns: "138"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/826.xml)"
 status: current
-anchors: "sigla.reference — {#pl.138.colN}"
+anchors: "migne-column — {#pl.138.colN}"
 ---
 
 # Various blessings, consecrations, and ordinations
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.138.colN}"
 **Author**: Uncertain author  
 **Series**: PL 138  
 **Columns**: 138  
-
 [138] {#pl.138.138}
 Benedictiones, consecrationes, et ordinationes variae
 BENEDICTIONES, CONSECRATIONES ET ORDINATIONES VARIAE.
@@ -527,5 +526,5 @@ Ad Complendum.
 Haec nos Domine communio purget a crimine, et famulum tuum benigna pietate conservet. Per.
 
 
-[138] {#pl.138.138}
+[138] {#pl.138.138.2}
 Verba, Per quem haec omnia, hic et paulo ante ad benedictionem uvae sive fabae addita demonstrant benedictiones has ad illa canonis verba fuisse factas, ut jam in disquisitionibus nostris, t. I, p. 371, de aliarum etiam rerum benedictione ostendimus, pomorum, ex. g., quorum hic benedictionem attulimus eamdem, quae in Sacramentario Gelasiano habetur, uti etiam uvae seu fabae, fructuum novorum, quorum benedictionem in solemni missa Ascensionis Domini factam fuisse card. Bona, lib II Rer. liturg. c. 14 notavit ex antiquissimo sacramentario. Exstatque apud Ed. Martenium, De ant. eccl. disc. In div. off. celebr. c. 28. Et postea, cap. 33, ad diem VIII Kal. Augusti, ex pervetusto rituali ad usum dioeces. Remens. habetur benedictio pomorum in die festo beatorum Jacobi et Christophori, sed post missam dicti diei. In Constitut. Apost., lib. VIII, c. 46, legitur formula benedictionis primitiarum seu fructuum novorum. Exstat etiam in euchologio oratio in uvae delibatione ad diem sextum Augusti, quo ipso die in recentioribus etiam missalibus uvae benedictio eadem, cujus ex Gelasiano vulgato nostris Monumentis modo meminimus, ponitur, ut silentio praeteream, ritum diei illius merito antiquatum vinum novum ex uva recenti expressum liquandi in calice, de quo Durandus, lib. VII Ration. div. off. c. 22 Peregrinum angeli nomen, cujusmodi ab Adelberto haeretico conficta in concilio Romano an. 745 damnantur, et apud Burchardum, lib. III cap. 198, ex canone conc. Aurel. tertio. Nihilominus quaedam leguntur in litania Carolina apud Mabill. Analect., p. 170. Ritus hic dandi sacram hostiam, unde per octiduum communicet virgo, ut olim in ordinatione sacerdotali usu veniebat, praescribitur in antiquo Ordine R. variisque libris pontificalibus apud Martenium, lib. II, de antiq. Eccl. Rit., c. 6, n. 15. Ritus hic in triduanam communionem est commutatus, ut praescriptum tradit Jos. Catalanus ex ms. Vaticano, circ. ann. 400, t. I Comment. in Pontif. R, p. 362. Hac voce jam ad rem usus est S. Gregorius M., lib. VI Reg., ep. 22, ad Respectam abbatissam Massiliensem scribens, in haec verba: « Non extranea, sed quam congregatio sibi de suis elegerit, ordinetur, quam tamen, si digna hoc monasterio judicata fuerit, ejusdem loci episcopus ordinet. » Notavimus in disquisit. 5, p. II, c. 4, n. 11, locum ex pontificali Christiani archiep. Moguntini, ubi postquam in consecratione abbatis memorata hac manus impositione additur: Sed in ejus benedictione hoc non fit; unde facile inducti fuimus, ut crederemus eum distinxisse hic consecrationem ordinis episcopalis, quae alicubi abbatibus fuit impensa, a simplici benedictione abbatum et abbatissarum, de qua hic ac postea etiam res agitur, ubi idem ritus praescribitur in consecratione, quando abbas vel abbatissa ordinantur in monasterio. Vid. quae paulo ante de hac manus impositione, ac voce ordinationis de benedictione abbatissae notavimus, quae vox ex usu regulae S. Benedicti adhibetur, quando de benedictione abbatissae vel abbatis agitur. De ea ab episcopis impensa abbatibus saec. XI meminit S. Anselmus, lib. II, ep. 42, p. 358, epist. 52, p. 261. Singulare est hic missae nomen pro collecta seu oratione.

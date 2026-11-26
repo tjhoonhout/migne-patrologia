@@ -1,17 +1,17 @@
 ---
-id: pl.141.4936
-sigla: pl.141.letters
+id: pl.141.4936.la
+work: pl.141.4936
 title: "Letters"
-work: "Letters"
 creator: "Fulbert of Chartres"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 141"
+authority-type: father
+edition: "PL 141"
 columns: "141"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4936.xml)"
 status: current
-anchors: "sigla.reference — {#pl.141.colN}"
+anchors: "migne-column — {#pl.141.colN}"
 ---
 
 # Letters
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.141.colN}"
 **Author**: Fulbert of Chartres  
 **Series**: PL 141  
 **Columns**: 141  
-
 [141] {#pl.141.141}
 Epistolae
 SANCTI FULBERTI EPISTOLAE ORDINE CHRONOLOGICO DIGESTAE.( Epistolas Fulberti exegimus ad editiones Duchesnii et D. Bouqueti, qui tamen plurimas praetermiserunt. Epistolis centum triginta octo quas exhibet Bibliotheca Patrum duas magni momenti addimus ex Martenio et Gallando.)
@@ -28,14 +27,14 @@ SANCTI FULBERTI EPISTOLAE ORDINE CHRONOLOGICO DIGESTAE.( Epistolas Fulberti exeg
 EPISTOLA I [ olim V.] (Circa annum 1000.)
 
 
-[0189B] {#pl.141.0189b}
+[189B] {#pl.141.189b}
 Sancto ac venerabili archiepiscopo suo BONIBERTO FULBERTUS fidelitatis obsequium et summi pastoris benedictionem.
 Primum quidem benedicimus Dominum Patrem ingenitum, Filiumque suum unigenitum Jesum Christum Dominum nostrum, et Spiritum sanctum paracletum unum verum Dominum, qui cuncta creavit, qui te quoque, dilectissime Pater, multa sapientia illustravit, ad docendum populum suum, et decore sanctitatis ad praebendum bonae vitae exemplum decenter ornavit. Deinde magnas tibi referimus grates, quod nos licet immeritos atque ignotos, salutationis tuae pariterque munere gratiae dignatus es praevenire. Unde profecto nos in amorem tuum sic animasti, ut perennem tui memoriam in intimo cordis nostri vigere velimus, ut saltem per crebra orationum suffragia, si aliter facultas non suppetierit, tuae benignitati vicem rependere satagemus. Significavit autem nobis filius noster tuusque fidelis Hilduinus 1 tuae charitatis erga nos insignia, fideliter asserens unum de nostris Priscianis te velle, quem et per eumdem libenter mittimus, quidquid etiam de nostro petieris hilarissime tibi si possibile fuerit transmissuri, ipsam quoque praesentiam nostram, si tibi opus esset ac voluntas, nobisque potestas, obsequentissime praestaturi. Ad ultimum salvere te semper optamus, precantes ut illam novam ac gloriosam adoptionis prolem summi regis, regem videlicet Stephanum 2 intimans excellentiae suae [ alias, vestrae] ex nostra parte salutes, et universarum congregationum quae sunt in episcopatu nostro, canonicorum scilicet et monachorum orationum fidelia. Vale.
 
 ### EPISTOLA II olim XXI. (Anno 1003.)
 
 
-[0190B] {#pl.141.0190b}
+[190B] {#pl.141.190b}
 EPISTOLA II [ olim XXI.] (Anno 1003.)
 Pleno virtutis et gratia circumfuso, charissimo Patri ABBONI FULBERTUS suus.
 Quanam te resalutatione digner, o sacer abba, et o magne philosophe? quid rependam muneris sanctae amicitiae quam promiserunt signa gemmatae facundiae, vix aestimare sufficio. Nam cum illa quae dicuntur esse, victor animo teneas, cum illa quae non esse forsitan vilipendas, quid ego conferre possim, quod tu aut non habeas, aut non habere contemnas? Sed quoniam philosophicis essentiis magnum quiddam superest, atque ex his quae non esse dicuntur quaedam perpetua fiunt, ideoque sapientibus aliquando grata sunt, recipe quaeso quod ab utroque tibi lectum offero. Denique ut participando super essentiam deitatis dominus fias, sic te resalutato, ad perennem fidelitatis habitum amicitiae tuae rependo hac scilicet differentia tuam benevolentiam meamque distinguens, ut illa pro majestate personae gratia vocetur ut domini, ista fidelitas ut alumni. Praeceptis itaque tuis modestissime deservire cupiens, Mediolano discipulo quod precatus es facio, quaeque tibi scribenda petisti, en omnia fere juxta fidem exarata transmitto. Abbate sancti Petri graviter aegrotante, sed adhuc mentis et sermonis compote, Megenardus monachus ante mihi non mediocriter charus, noctu sese de claustro subripuit, et ad Theobaldum comitem, qui Blesis tunc morabatur. abbatiae petendae gratia properavit, comes illum postridie remisit ad nos cum legatis, qui denuntiarent recipiendum magnifice sicut abbatem monachis et canonicis. At vero nobis fere omnibus ea res aeque nova et horribilis fuit. Respondimus itaque longe nobis aliter videri. Nec enim legitime fieri abbatem, nec debere recipi qui abbatiam alterius, ipso vivente, per ambitionem petit, qui a fratribus non eligitur, et super illos nititur dominari. Postremo qui noster neque monachus sit, neque clericus, et plures habeat testes curialiter agitandi quam monastice vivendi. Haec ille non gratanter accipiens ad comitem redequitat, iramque juvenis adversum nos vehementer inflammat. Sed die quinto postquam suum ambitum publicavit, praedictus abbas aegritudinem suam morte limitat. Conveniunt ad capitulum monachi nostri, et quidam canonici, quos ratio postulabat admitti. Interrogamus an aliqui fratrum incoepto Megenardi faveant? Negant singuli, negant omnes. Decrevimus ergo quosdam eorum esse mittendos ad comitem, nobis videlicet designatum episcopum, ut Patris obitum nuntiarent, et alterius eligendi regularem precarentur licentiam. Quibus missis ecce alii duo, Vivianus scilicet et Durandus, alter illiteratus, alter litterarum malesanus interpres, ambo praepositi, simulantes causa communis commodi ad obedientias suas se velle exire, ac ne aliorsum pergerent sibi interdicente decano monasterii. Megenardum tamen secuti sunt, cui coeptam praesumptionem occulte persuaserant, et Blesis in praesentia domini Theobaldi ipsum Megenardum a fratribus peti ac eligi perfide mentiti sunt. Horum suffragio laetus comes statim eum baculo pastorali publice donat. Quo audito, fratres qui in claustro remanserant, contra hanc fraudulentiam zelo divinae legis accincti, libellum reprobationis fecerunt, atque subscripserunt hujusmodi: Sciat omnis Ecclesia, quia Megenardum monachum nostrum, abbatem fieri non eligimus, non laudamus, non volumus, non consentimus: sed reprobamus, refutamus, et omnino contradicimus. Nos vero de coenobio sancti Petri, quorum nomina scripta sunt, Durandus decanus, Gaudricus, Genesius, Robertus, Isembertus, Marcuinus, Alveus, Guarnerus, Richerus, Warinus, Herbertus, Evrardus, Benedictus, Arnulfus, Gualterus, Beringerus, Herbertus, Bernardus. Isti itaque omnes sua nomina aut subscripserunt, aut subscribi fecerunt me vidente. Die proxima comes Tetbaldus redit, se in monasterium recipi cum processione praemandat. Monachi respondent se libenter hoc agere, si praesumptorem illum non adduxerit secum. Ille denuo iratus, ipso die tamen sustinuit sed in sequenti cum strepitu comminantium in sancti Petri monasterium suum Megenardum obtrusit. Ad cujus violentum ingressum sancti fratres contaminari ipsius communicatione timentes, sanctuario Domini salutato, cum lacrymis exierunt, atque refugium aliud nescientes, ad limina principalis Ecclesiae confugerunt. Ibi quoque non invento pastore utrinque desertae oves moestis sese vocibus consolantur. Sed recipit sancta Mater Domini solita pietate recipit Rodulphus tuus dulci benignitate. Inde transierunt ad coenobium sancti Patris Herberti, cujus dives charitas de paupere censu quaeque potest illis necessaria subministrat. Caeterum ille, cujus fratres importunitate depulsi sunt, ab Herviso quodam, ut aiunt, Britannicae regionis episcopo, IV Non. Februar. abbas simulatus est in suburbio Carnotensi absente clero, indignante populo, legato archipraesulis palam contradicente ne id fieret, reclamantibus etiam quibusdam monachis, qui in loco remanserant vero vultu, viva voce atque regulari auctoritate. Sed quid inter furentes ratio? Sed et nunc ille primas in abbatiae suggestu, saeculari potentia fretus, de peracta victoria gloriosus, factores ejus abbates, episcopus, atque ipsum papam ambiendo, ne quid gravius statuatur in illum modis omnibus elaborat. Jacet interim victa, confusaque fratrum expulsorum humilitas, nec est praesul in Galliis, cujus viscera tangat affectio pietatis, aut zelus sacrae legis inflammet, ut consurgat ad frangendos impetus errorum, ad relevandas spes dolore tabescentium. Defuncta etenim est Dionysii fortitudo, non comparet pietas Martini. Tu quoque dereliquisti nos, sancte Pater Hilari, qui olim unitatem Ecclesiae Spiritus sancti gladio tuebaris. O derelicta, o moesta, o desolata Galliarum Ecclesia! quae jam erit spes salutis ulterior? Ubi amplius afflicta Christiani anima respirabit? Hoc nempe solum vel maxime nos confortare videbatur: quod si contingeret ruinas moenium tuorum resarciri non posse, liceret saltem ad firmum adhuc Capitolium monasticae vitae confugere. Quod etiam si furibus irreptare aut impune quibuslibet ambitiosis invadere licet, proh dolor! funditus cecidisti? Unde jam ad te revertens, venerande Pater, quem ego credo et video adjutorem a Domino nobis esse provisum cum domino meo tuoque fideli Rodulpho deprecor et obtestor per ea quae tibi data sunt sapientiae sanctae charismata, per dulcedinem fraternae charitatis, si quid potes, impugna hostes Domini, fratres allisos refove, nec perire sinas inopia solatii tui, pro quibus credis esse fusum sanguinem Christi. Vale.
@@ -43,7 +42,7 @@ Quanam te resalutatione digner, o sacer abba, et o magne philosophe? quid repend
 ### EPISTOLA III olim II. (Anno 1006.)
 
 
-[0192C] {#pl.141.0192c}
+[192C] {#pl.141.192c}
 EPISTOLA III [ olim II]. (Anno 1006.)
 Domino suo EINARDO sibi semper venerando FULBERTUS exiguus
 Novit, et vere novit serenitatis vestrae prudentia, quod in ecclesiasticis officiis plura sunt, in quibus Orientales Ecclesiae et nostrae communi observatione sibi respondent. Sunt vero alia in quibus alias ab aliis cultu dispari, et varia observatione audivimus dissonare. Sed nec pauca aut rara sunt, quae ab aliis necessario servanda, ab aliis non adeo curanda aestimantur. Nec tamen nos offendit observantiae diversitas, ubi fidei non scinditur unitas. Porro in multis Graecia ab Hispania, ab illis Romana et Gallicana discrepat Ecclesia. Sed neque in hoc scandalizamur, si audimus diversam observationem, sed non diversam fidem in Christi semper Ecclesiis exstitisse. Stet enim regina Ecclesia a dextris regis sui in vestitu deaurato circumdata varietate. Nos vero trita et pervulgata Patrum via incendentes, Patrum memoriam in rationali pectoris nostri, id est praecedentium Patrum exempla prae oculis habeamus, et quae rationaliter eos egisse cognovimus, teneamus: ea vero quae spirituali consilio ab his ordinata sunt etiamsi infirmitatis nostrae ignorantia ad plenum videre non possimus, temerariae cavillationis dente non rodamus, dum tamen a fide haec nequaquam exorbitare sentimus. Dicit Scriptura: Audi, fili mi, disciplinam patris tui, et ne dimittas legem matris tuae (Prov. I, 8) . Ante hos paucos dies ut meminisse licet, mihi vespertinis horis supervenisti, et repentina inquisitione me permovisti, de hostia quam paulo ante promotus ad sacerdotium de manu episcopi suscepisti 3 : quae ratio sit, videlicet usque ad quadragesimam diem usu quotidiano consumere, vel quos hujus rei auctores haberemus. Cui quidem nisi sacerdotalem in vobis reverentiam, et in omni genere doctrinae probatam sapientiam offendere metuissem, respondissem verecunde quidem, non temerarie, humiliter, non procaciter; respondissem, inquam, quod infelix capella quondam respondit ovi lanicinium [ melius lanicium] quaerenti; vel certe videri mihi poteram a planis arvis ligna in silvam vel aquas in mare comportare, aut Minervam, ut aiunt, velle docere, si huic homini facerem verba, in quo totius doctrinae thesaurum reconditum profiteor. Sed, esto, res aliis usitata, illis familiarem consuetudinem, istis parit admirationem. Putabam et hoc certe omnibus Ecclesiis eatenus assuetum fore, ut nulli novum esse videretur aut vanum: haesitare diutius coepi, an mihi adhuc codicem illum unum haberem quem a natali patria inter caeteros devexeram, in quo ejusmodi exemplaria continebantur. Quem diu quaesitum, quoniam aut alicui praestitum, aut per tot locorum mutationem casu amissum non invenio, repetita memoria quae de illo recolo pauca vobis intimare non gravabor, praemonstrata occasione, qua quondam observantiae hujus causas et ego quoque requisieram. Nostri enim episcopi provinciales in hujusmodi ritum omnes consentiunt. Porro nostro tempore quidam inter caeteros ad sacerdotalem gradum admissus, hostiam quoque sicut et alii de manu episcopi suscepit, quam in pergameno, in hos usus parato involutam quotidiana celebratione solvebat, et portiunculam parvam, juxta instantium dierum numerum computatam sumebat. Accidit vero ut quadam die expletis mysteriis dum vestimenta cum sindone altaris incautius colligeret, immemor hostiae sacrae diligentiam nequaquam adhibens thesaurum coelestem infelix amitteret. Veniens ad diversorium, quaeque necessaria curat, transigitur dies in crastinum, repetita celebratione frater ille instante hora communicandi hostiam sanctam non inveniens, turbatus nimium et consternatus, sursum deorsum cursitans, nec etiam signum aliquod invenire potuit. Audiens episcopus ex negligentia fratris ortum periculum, omnibus in commune fratribus unius reatum poenitendum instituit. Ipsum vero fratrem arctioris poenitentiae disciplina corrigendum proposuit. Hac ergo occasione accepta quaerendum ab episcopo aestimavi, si videretur sibi salva ordinis religione sanctificatum panem primo aut secundo sanctificationis die posse totum simul percipere, quem videbat non sine periculo posse tanto tractu temporis minutatim sumere: praesertim cum ipse nosset rarissimos hujus ordinis viros esse, qui in hac re pervigilem curam adhiberent. Hic ille increpitans tardioris sensus mei hebetudinem, respondit quidem ita esse quod quaerebam, si discipulis quos ad praedicationis officium Dominus missurus in mundum fuerat, si illis inquiens, adhuc tardis et dubitantibus potuisset sufficere resuscitati corporis speciem semel vidisse, quam semel visam noluit ab eis repente subtrahere, sed per quadragenos dies complacitis horis glorificati corporis revelata specie eos tanquam panis coelestis suavitate refecit. Nam et episcopus qui vices Christi tenet, sacerdotales viros in plebem subjectam missurus, sacri corporis eucharistiam per quadragenos dies sumendam distribuit, ut dum, verbi gratia, quotidie coelestis panis alimonia reficiuntur, tempus illud in mentem habeant, quo per quadraginta dies Dominus discipulis apparens, et convescens desideratae visionis satietate refecit. Ad hoc episcopi responsum, cum ego familiaritatis ausu studiosus perquirerem num idem mysterium supplere potuisset panis a presbytero quotidiana celebratione sacratus, uti in eo passionis Dominica et resuscitati corporis et manifestati discipulis species, satis fuisset nobis. Perpende, ait, sicut, fili mi, multae Ecclesiae sunt per universum orbem terrarum, propter diversa loca, et tamen una sancta est catholica Ecclesia, propter unam fidem: sic et multae oblatae propter vota offerentium, unus panis est propter unitatem corporis Christi. Nam panis ab episcopo consecratus, et panis a presbytero sanctificatus in unum et idem corpus Christi transfunditur, propter secretam unius operantis potentiae virtutem. Sed quodammodo aliud esse dicitur, quod virginali utero sumpta carne crucis injuriam sustinuit, de sepulcro resurgens discipulis apparuit, cujus memoriam in pane presbyteris collato episcopus agere videtur: aliud quid per mysterium agitur, dum episcopi et omnes sacerdotes in mensa altaris, sub sacramento communicatae carnis panem sanctum secreta oratione quotidie consecrare videntur, quod ad illud respicit, quod consecrantes nuper ordinati presbyteri cum pontificali oblatione percipiunt. Nam illud Dominicum corpus ex mortuis suscitatum, et in coelis locatum, jam non moritur, istud sacramentorum, quotidie nobis moritur, quotidie nobis resurgit, apparet et comeditur. Sed nec in hoc mens fidelium scandalum dubietatis debet incurrere, quod Christum semel gustata morte jam non ultra moriturum audit, cum carnem assumpti hominis in paterna gloria sedentem, et hic sanctificatum panem verum Christi corpus audit nominari, dum et illud de Virgine assumptum, et istud de materiali et virginali creatura consecratum, unus idemque artifex Spiritus invisibili operatione in substantiam verae carnis transfundit: carnis videlicet non cujuslibet, sed vere Christi de qua ipse ait: Nisi manducaveritis carnem meam, non habebitis vitam in vobis (Joan. VI, 54) . Quod utique exponi alio tempore indiget, et fidei oculis intueri. Hoc tantum quod ad praesens negotium spectat solvamus, quod quidem nec subitis nec novis adinventionibus constat expositum. Nosti populo Hebraeorum sub Moyse et manna de coelo per annos quadraginta subministratum: qui Moyses dux populi secundis adjutoribus, septuaginta viris videlicet de eodem populo sustentabatur, per quos forma presbyterorum exprimitur, qui nunc in Ecclesia novitia, pontificale onus in se suscipientes regendis populis invigilant. Porro sumens de spiritu Moysi, illis septuaginta senioribus dedit, per quos populum sibi commissum per quadraginta annos judicavit, quia dux noster Dominus Jesus Christus discipulis quos ad praedicationis officium missurus fuerat in mundum, spiritualium dona charismatum infudit. Illi post immolationem Agni paschalis manna coelitus misso per quadraginta annos sustentati sunt. Quem cibum coelestem, quam suavitatem angelicam non per typicas aut umbratiles figuras, sed indubitatam unionis veritatem repraesentat ille Dominicus cibus, quem per quadraginta dies sumendum tanquam salutis viaticum, pontifex novis Ecclesiae cultoribus distribuit, quos suae pastoralis curae vicarios, adjutores ad erudiendam plebem sibi commissam constituit, ut dum istum prae oculis habentes degustant, illum mente pertractent, qui de cruce morte triumphata ad Patrem ascendit, dumque a semel ipsis consecratum corpus percipiunt, illum fidei gustu experiantur, per quem quotidie Christus nobis moritur et resurgit, per quem usque ad consummationem saeculi manere se nobiscum pollicetur. Haec pauca de multis, quae repetita memoria, et multo ex tempore dissuta licet recitasse, ad praesens sufficiant, dum ego codicem de ejusmodi exemplaribus a Romano scrinio prolatum perlegam. Vobis facile est de paucis multa cogitare, aut certe quod irrationabiliter factum videtur, sanioris consilii ratione colligere.
@@ -51,7 +50,7 @@ Novit, et vere novit serenitatis vestrae prudentia, quod in ecclesiasticis offic
 ### EPISTOLA IV olim XLVIII. (Anno 1006.)
 
 
-[0195D] {#pl.141.0195d}
+[195D] {#pl.141.195d}
 EPISTOLA IV [ olim XLVIII]. (Anno 1006.)
 Virtute magis praedito quam praedicato praesuli ADALBERONI FULBERTUS.
 Vestrae sospitati amice gratulantes, valetudini quoque vestri fidelis et amici vestri Ebali, si divina benignitas allubescat 4 , quanta novimus ope subvenire paravimus, mittendo Galieni potiones III et totidem theriacae diatessaron; quae quid valeant, et modus acceptionis vel servationis earum in vestris antidotariis facile reperitur. Vulgaginem etiam petitam vobis mittimus, quamvis aetatem vestram tali jam vomitu fatigari non suademus, sed eo potius si opus sit allevari, qui frequenter et sine periculo fieri possit oximelle et raphanis vel certe, quod seniori magis conducibile est, morantem alvum laxativis pillulis incitari. De quibus ultro vobis fere nonaginta oblatis, caetera bona nostra vestra putate. Valete.
@@ -59,34 +58,34 @@ Vestrae sospitati amice gratulantes, valetudini quoque vestri fidelis et amici v
 ### EPISTOLA V olim I. (Ante annum 1007.) De tribus quae sunt necessaria ad profectum Christianae religionis.
 
 
-[0196A] {#pl.141.0196a}
+[196A] {#pl.141.196a}
 EPISTOLA V [ olim I]. (Ante annum 1007.) De tribus quae sunt necessaria ad profectum Christianae religionis.
 
 
-[0196B] {#pl.141.0196b}
+[196B] {#pl.141.196b}
 Venerabili Patri et domino sibi semper amando ADEODADO FULBERTUS exiguus.
 Inter hesterna et secreta colloquia, pro aedificandis fratribus adhuc infirmis, atque novitiis, me ad scribendum tua imperiosa coarctaverat auctoritas. Ecce habes pauperis quidem ingenii opusculum, sed non ignobile fidei monumentum. In quo quaeso non eloquentiae ornatum, sed obedientiae perpendas vota, nec eruditis auribus aestimes fatua verba revelanda, ne pro rustico stylo sacra vilescat materia; alioquin de talibus praestat siluisse, quam aliquid inconditum edidisse. Incomprehensibilem enim divini consilii altitudinem, sapientia humana puro cognitionis intuitu comprehendere non potest; quia dum mens nostra ultra se praecipitanter erigere usque ad inaccessibilem secretorum Dei visionem appetit, infirmitatis suae obstaculo reverberata, et intra ignorantiae suae angustias coarctata nec quod ultra se est valet comprehendere, nec quod intra se est aestimare: unde scriptum est: Altiora te ne quaesieris, et profunda consiliorum ejus ne investigaveris (Eccli. III, 22) . Posuit (inquit Propheta) tenebras latibulum suum (Psal. XVII, 12) : has tenebras multi perscrutari incipientes, et alia ex aliis asserentes, in crassas et palpabiles errorum tenebras devoluti sunt. Porro mundi sapientia exterius eloquentia nitens, intus vacua a virtutis sapientia manet, semper enim quaerit, et nunquam invenit, quia profunda mysteriorum Dei non humanae disputationi, sed fidei oculis revelantur, sicut Dominus in Evangelio ait: Pater, gratias tibi ago, quia abscondisti haec sapientibus et prudentibus, et revelasti ea parvulis (Matth. XI, 25) . Ergo mens humana cum divinae dispositionis causas argumentis per se discutere non valet, ad hoc quod comprehendere non valet, reverenter erroneae disputationis oculos claudat, nec invisibilia ex visibilibus, nec incorruptibilia ex corruptibilibus metiri praesumat, ne dum caeca disputatione clausa pulsat, et operta non videt, propriis definitionibus captivata, et caecum sensum sequens, in erroris praecipitium cadat. Tria si quidem nobis sunt ad profectum Christianae religionis proposita, sed ad consummatam justitiam perinde necessaria, ut in his tota humanae salutis summa consistat: sine his justitia nomen habet virtutis, praemium non habet virtutis. Horum primum est intelligere, et firmiter tenere mysterium Trinitatis, et unius veritatem Deitatis. Secundum salutaris baptismi rationem nosse vel causam. Tertium in quo duo 5 vitae sacramenta, id est, Dominici corporis et sanguinis continentur. In his tribus multi nimis carnaliter intuentes, dum plus carnalem sensum quam fidei arcana mysteria contemplantur, in abruptum perniciosi erroris praecipitium devoluti, nec rerum veritatem, nec sacramentorum virtutem percipiunt; et ideo ab unitate Ecclesiae divisi, dum fieri nolunt discipuli veritatis, magistri fiunt erroris. Praetermissa itaque luce veritatis, tenebrosas proponunt calumnias, et sacras Scripturas verbis sacrilegis nituntur adulterare, aut 6 furtivis erasionibus recidere, sicut hoc quod Dominus ait: Ego et Pater unum sumus (Joan. X, 30) , Arius dictum de unitate substantiae intelligere noluit. Sabellius ad personarum proprietatem sumus non retulit; et in hoc quod ait, Pater major me est (Joan. XIV, 28) , Arius non humanitati, sed divinitati ascripsit, et ideo indignam vitam digna morte finivit. Cujus auditores quoniam Spiritum sanctum Deum esse negabant, de Evangelio eraserunt illud quod Salvator ait: Spiritus est Deus (Joan. IV, 24) , et de Epistola Joannis eraserunt: Et omnis Spiritus qui solvit Jesum, ex Deo non est (I Joan. IV, 3) . Sicut Nestorius qui dicebat beatam Virginem non Dei sed hominis tantum genitricem, ut aliam personam hominis aliam faceret deitatis, neque unum Christum in Verbo Dei et carne et anima credens sed separatim alterum Filium Dei, alterum filium hominis praedicans, et illum Apostoli locum ubi dicit: Quod apparuit in carne vivificatum est in spiritu (I Petr. I 18) . Quem locum Macedonius per immutationem Scripturae apostolicum dictum sic voluit definire, id est, ut esset Deus apparuit in carne, et in eo quod ait idem Apostolus: In similitudinem hominum factus, et habitu inventus ut homo (Philipp. II, 7) . Marcion phantasiam corporis et non corpus confessus est in Christo fuisse. Sed Dominus noster Jesus Christus in unitate unius ejusdemque personae ex duabus, et in duabus substantiis, divina scilicet et humana subsistens, et mira protulit ut Deus, et infirma sustinuit ut homo, ut cum verum Deum sublimia opera loquerentur, verum hominem flebilia demonstrarent. Deus, inquit Apostolus, erat in Christo, mundum reconcilians sibi (II Cor. V, 19) , Deus in Christo, Filius Dei in filio hominis, divinitas operabatur in homine. Demus verba hominis: Pater major me est (Joan. XIV, 28) . Demus Verba Dei: Ego et Pater unum sumus (Joan. X, 30) . Loquatur in Christo nostra infirmitas et conditio. Filius, inquit, hominis non habet ubi caput suum reclinet (Matth. VIII 20) . Intonet vox divina: Omnia quae habet Pater mea sunt (Joan. XVI, 15) . Quasi homo esurit, quasi Deus quinque hominum millia pascit. Quasi homo dicit: Tristis est anima mea usque ad mortem (Matth. XXVI, 38) , quasi Deus confidenter ait: Nemo tollet a me animam meam (Joan. X, 18) . Quasi homo in cruce pendet, quasi dominator latronem alloquitur: Hodie mecum eris in paradiso (Luc. XXIII, 43) . Si quis ergo mente captus unius Christum et Deum dicit esse substantiae, compugnantibus inter se rebus, aut solum hominem coelo lapsum, aut solum Deum dicet crucifixum. Sed non est ita. Nam neque solus Deus mortem sentire, neque solus homo mortem superare potuisset, quam evidentissima ratione, substantiarum distinctione, homo suscepit, et Deus vicit. Sed Ariani, utramque formam distinguere nescientes, quae erant hominis ad Deum impie retulerunt. Nullam itaque tenentes inter coelestia et terrestria rationem, dum dare proprietates suas partibus nesciunt, quantum in ipsis est Dei substantiam diviserunt, et dum ad sola hominis verba respiciunt, Deum sine intellectus lumine perdiderunt, et caecum sensum in praecipitia ducem sequentes, maluerunt dicere minorem Deum, quam hominem et Deum. Nobis vero hanc substantiarum diversitatem ex hoc perpendere promptum est quod alia est illa nativitas, vel natura, in qua, juxta Apostolum, Factus est ex muliere, factus sub lege (Galat. IV, 4) ; alia qua erat in principio apud Deum, 7 alia qua creatus ex virgine Maria, humiliatus in terra, alia qua sine initio manens creavit coelum et terram; alia qua dicitur in moerore doluisse, in lassitudine dormisse, inedia esurisse flevisse, alia qua dicitur paralyticos curasse, per quam nesciens gressum jubetur incedere, solutus in muliere sanguis venarum sistitur, caecus a nativitate illuminatur, imperio tumentes fluctus solidantur, mortui suscitantur. Quae cum ita sint, Christum in duabus substantiis consistentem unum eumdemque Deum verum, eumdemque hominem verum esse fateatur necesse est, quisquis religionis Christianae non vult inaniter, imo damnabiliter portare vocabulum. Ita utriusque naturae veritate servata, verum Christum in virtutibus et passionibus nec confundat fides vera nec dividat, quia personalis unitas in eo divisionem non recipit, et utriusque naturae veritas inconfusa persistit. Non enim alter Deus, alter homo, sed unus idemque Christus Deus homo. Profecto idem Deus Christus est, qui mortem sua divinitate destruxit. Idem quippe Dei Filius, qui divinitate mori non potuit, carne mortuus est, quam mortalem Deus immortalis accepit; et idem Christus Dei Filius carne mortuus resurrexit, quia immortalitatem suae divinitatis carne mortuus non amisit.
 
 
-[0199B] {#pl.141.0199b}
+[199B] {#pl.141.199b}
 Sed de hoc dictum satis pro modulo nostro aestimamus, non quibuslibet, sed quibus in Scripturis versatur studiosa devotio. Nobis plane ea singularis instat intentio, ut, quoniam comperimus aliquos nimis carnaliter intuentes quaedam horum in quibus nostrae salutis mysterium constat, tanquam inania aut otiosa deputare, hos a tam perniciosae opinionis vanitate revocatos permoneremus in rebus sacramentariis non tantum quae videntur spectare, quantum invisibilem mysteriorum potentiam fideliter aestimare. Quid enim ad fidem venientes proficere arbitramur, si nihil ultra quam quod visibilibus motibus agitur, regenerantis gratiae praestet effectus? Scimus et vere scimus, nos prima nativitate pollutos, secunda nativitate mundatos; prima nativitate captivos, secunda nativitate liberos; prima nativitate terrenos, secunda nativitate coelestes; primae nativitatis vitio carnales, secundae nativitatis beneficio spirituales; per illam filios irae, per istam filios gratiae. Proinde quidquid pravum quisque concipit adversus sacri baptismi reverentiam, sciat refundi in Dei injuriam, qui ait: Nisi quis renatus fuerit ex aqua et spiritu non potest introire in regnum Dei (Joan. III, 5) . Salutaris igitur disciplinae gratia est, baptismi rationem nosse vel causam, sicut Apostolus ait: Si enim mortui sumus cum Christo, credimus quia simul vivemus cum Christo. (Joan. VI, 8) . Commori enim cum Christo, et sepeliri ad hoc tendit, ut cum illo resurgere possimus, et cum illo vivere. Sed dicis mihi: Quomodo hoc quod ad defunctos pertinet, in viventibus possit impleri? Dominus noster Jesus Christus beneficia nobis sua pro nostra salute commendans, et sollicite sensibus nostris, memoriam suae mortis et sepulturae atque etiam resurrectionis insculpens, ineffabilia contulit baptismi munera, per quae superveniente primae originis fine, ei commortui et intra sacrum gurgitem consepulti, demersi resurgeremus, vita emergente criminibus. Vide quid agit artifex misericordiae. Tale tibi invenit tumuli genus, quo sciret peccata sepelire, et peccatorem nesciret obruere, ut descendente homine in fontem, tanquam in sepulcrum delictorum, reus exiret ad portum, et sola paterentur delicta naufragium. Proinde aqua et Spiritus sanctus sociantur causis, sed beneficiis separantur. Requiritur sane in baptismatis sacramentis aqua propter sepulturam, Spiritus sanctus propter vitam aeternam. Remove Creatoris nomen, et non habet creatura quod praestet. Haec similitudinem mortis imitatur, ille veritatem salutis operatur. Sed fortasse ad credendum propositis mens titubat, nisi testimoniorum sequatur auctoritas. Audi igitur Apostolum ad Romanos. An ignoratis quia quicunque baptizati sumus in Christo, in morte ipsius baptizati sumus? Consepulti enim sumus cum illo per baptismum in mortem, ut quomodo Christus resurrexit a mortuis per gloriam Patris, ita et nos in novitate vitae ambulemus (Rom. VI, 3, 4) , et cum dixisset, consepulti magnifice adjecit: Si. inquit, comptantati facti sumus similitudini mortis ejus, simul et resurrectionis erimus (Ibid., 5) . Sicut ergo Dominus noster Jesus Christus tribus diebus, et tribus noctibus corporaliter sub terrae sepulcro conditus fuisse describitur, et homo ita sub cognato terrae elemento trina vice demersus operitur, ac sic vitalis imitatione mysterii dum demergitur sepelitur, dum educitur suscitatur. Inter haec quid ad haec aqua, et quid Spiritus sanctus operetur adverte. Aqua velut morientem deducit in tumulum, Spiritus sanctus velut resurgentem perducit ad coelum. Utrum vero homo baptizet, an Deus; ratio ipsa declarat. Nam cum peccatore baptizante peccata donentur, dum nonnunquam criminoso, baptismi mysterium celebrante, crimina remittuntur, hic homo qui videtur conferre quod non habet, utique tanti muneris non auctor, sed minister intelligitur, unde etiam Baptista ipse sactissimus ait: Qui me misit baptizare ipse mihi dixit: Super quem videris Spiritum sanctum descendentem et manentem super eum, hic est qui baptizat in Spiritu sancto (Joan. I, 33) . Quod nimirum ipsa baptizantis verba ministri patenter insinuant, cum baptismi sacra munera non a se arroganter dari, sed ab ipso Deo auctore profitetur, sub verbis hujusmodi: Deus qui te regeneravit ex aqua et spiritu, ipse te linit chrismate salutis. Non igitur audiendi sunt, qui dicunt ad fidem nostram venientes, specialiter ab homine baptizari, vel Christianos primum aut catechumenos baptizatos 8 : quod quidem haeretici de Baptista Joanne intelligi volunt. Sed quis eum catechumenum dicere audeat? qui, adhuc in utero matris, Spiritu sancto est repletus, qui gratiam ante vitam, benedictionem meruit haurire antequam lucem? qui, ad baptismum praeelectus a Domino, ipso baptismi officio est sanctificatus: quod quidem baptismum sub Trinitatis sacramento factum legitur; dicente enim Domino: Hic est Filius meus dilectus (Matth. XVII, 5) , Pater in voce, Spiritus sanctus in specie columbae, Filius adfuisse probatur in corpore. Postremo de catechumeno Baptista non nos, sed ipsum baptismatis calumniantur auctorem. Nostrum vero baptismum conditor ac redemptor instituit dicens: Ite, baptizate omnes gentes in nomine Patris, et Filii, et Spiritus sancti (Matth. XXVIII, 19) . In quo sane mysterio, Spiritus sanctus Patri et Filio inseparabili societate connectitur, et propterea in Christo renati merito eum vitae auctorem credunt, sine quo omnino celebrari vitae sacramenta non possunt. Ipse enim coelestium charismatum auctor, ipse spiritualium munerum dispensator, ipse criminum absolutor et peccatorum remissor. Quem enim vides naturae debita laxare, auctorem cognosce naturae. Sic enim Spiritus sanctus ita unius est cum Patre potentiae, ut, in ejus comparatione, nihil amplius paternae possit ascribi gloriae vel naturae.
 
 
-[0201B] {#pl.141.0201b}
+[201B] {#pl.141.201b}
 Jam nunc ad illud Dominici corporis et sanguinis transeamus venerabile sacramentum, quod quidem tantum formidabile est ad loquendum: quantum non terrenum, sed coeleste est mysterium; non humanae aestimationi comparabile, sed admirabile; non disputandum, sed metuendum. De quo silere potius aestimaveram quam temeraria disputatione indigne aliquid definire; quia coelestis altitudo mysterii plane non valet officio linguae corruptibilis exponi. Est enim mysterium fide non specie aestimandum, non visu corporeo, sed spiritu intuendum. Cui quidem ad usum profuit, non superstitiosa mortalium cultura, sed coelestis disciplinae magistra auctoritas, non doctrina humana, sed institutio divina. Cujus potentis mysterii secretum quandoquidem ratio rerum mole victa comprehendere non valet, hoc tantum fides teneat, quia quidquid inter homines Deus egit aut pertulit, causa servandi humani generis vel reparandi gratia fuit: in quo beneficia sua, quae ab initio dederat, sic semper dilexit, ut, nostris malis licet offensus, pronior semper ad indulgentiam foret quam ad vindictam. Inde est quod damnationis nostrae proscriptionem, quam primi parentis transgressio miserabiliter in posteros transfuderat, evacuare disponens, carnis nostrae morticinium suscepit, per quam immortalis moriendo captivitatis nostrae causam solvisset. Inde est quod, reparatam humanae originis dignitatem sciens semper diabolum invidere, et nequitiae suae arte quaerere qualiter hominem a sui voluntate Conditoris averteret, et antiquae perditioni, si fas esset, obnoxium redderet: defectum nostrae fragilitatis miseratus, adversus quotidianas nostrae prolapsionis offensas, sacrificii placabilis nobis providit expiamenta, ut, quia corpus suum, quod semel pro nobis offerebat in pretium, paulo post a nostris visibus sublaturus fuerat in coelum, ne sublati corporis fraudaremur praesenti munimine, corporis nihilominus et sanguinis sui pignus salutare nobis reliquit, non inanis mysterii symbolum, sed compaginante Spiritu sancto corpus Christi verum, quod quotidiana veneratione, sub visibili creaturae forma invisibiliter virtus secreta in sacris solemnibus operatur. De quo sub hora passionis suae ipse familiariabus suis ait: Hoc est corpus meum (Matth. XXVI, 26) ; et paulo post: Hic est sanguis meus Novi Testamenti, qui pro vobis fundetur (Ibid., 28) ; et alibi: Qui manducat meam carnem, et bibit meum sanguinem, in me manet, et ego in eo (Joan. VI, 55, 57) . Qua veri magistri auctoritate animati, dum corpori et sanguini ejus communicamus, audenter fatemur nos in corpus illius transfundi, et ipsum in nobis manere. In nobis ipsum manere dico, non solum per concordiam voluntatis, sed etiam per naturae unitae veritatem. Si enim Verbum caro factum est, et nos vere Verbum carnem cibo Dominico sumimus, quomodo non naturaliter Christus in nobis manere existimandus est? qui et naturam carnis nostrae jam inseparabilem sibi homo natus assumpsit, et naturam carnis suae ad naturam aeternitatis sub sacramento nobis communicandae carnis admiscuit? Ita ergo in Deo sumus, quia et in Christo Pater est et Christus in nobis est. Cum vero in re omni sint erga nos inaestimabiles divitiae Dei, adeo ut majestate abscondita corruptibile pro nobis corpus induerit; contumeliis et passionibus subdiderit, quo opem ferret assumpto homini; quid indignum Deo judicari potest, qui uterum Virginis subiit, si virginibus creatis infunditur? quae licet simplicis naturae paulo ante praeferant imaginem, postmodum coelestis, ubi sanctificatione inspirata majestas vera diffunditur, et quae substantia panis et vini apparebat exterius, jam corpus Christi et sanguis fit interius. Gusta igitur et vide quam suavis cibus, et pergusta quid sapit. Sapit, ni fallor, cibum illum angelicum habentem intra se mystici saporis delectamentum, non quod ore discernas, sed quod affectu interiori degustes. Exere palatum fidei, dilata fauces spei, viscera charitatis extende, et sume panem vitae, interioris hominis alimentum, non arte pistoria fermentatum, sed incarnatae deitatis vitale pulmentum. Sume nihilominus vinum non sordido cultore calcatum, sed de torculari crucis expressum. Gusta, inquam, coelestis pabuli suavitatem, sed ne nausees terreni germinis saporem. De fide etenim interioris hominis procedit divini gustus saporis, dum certe per salutaris eucharistiae infusionem influit Christus in viscera animae sumentis, quem diva mens castis penetralibus in ea videlicet forma suscipit, qua sub ipsa recordatione mysterii Spiritu revelante sibi praesentem intuetur, infantem, aut ara crucis immolatum, aut sepulcro quiescentem, aut certe calcata morte resurgentem, sive supra coelos evectum in gloria Patris sublimem. Juxta quas species Christus gratum communicantis intrans habitaculum, tot, ut ita dicam, suavitatis odoribus mentem reficit, quot formis intimae revelationis oculus meditantis eum meruerit intueri.
 
 
-[0203A] {#pl.141.0203a}
+[203A] {#pl.141.203a}
 Nec vanum tibi videatur quod juxta animae desiderantis intuitum dicimus Christum formari intra praecordia communicantis, cum non nescias patres nostros veteris eremi solitudinem peragrantes pastibus refectos; quibus imber fecundus cibum unicolorem, sed diversi saporis intulit, et juxta singulorum appetitum infundebat saporis varii oblectamenta: ut quidquid aviditas concupisceret, occulta largitoris dispensatio subinferret; quibus praebebat gustus, quod ignorabat aspectus, quia aliud erat quod videbatur, et aliud sumebatur. Desiste igitur mirari: quod legis manna sub umbra signabat, hoc Dominici corporis pandit veritas patefacta; in quo deifica majestas miseranter nostrae infirmitati condescendit, ut, quo alimenti genere corpora aluntur humana, idem in corpore sensualiter sapiat, sed Deus in pectore perficiat, sicut ipse ait: Qui manducat me, ipse vivet propter me. Hic est panis qui de coelo descendit. Non sicut manducaverunt patres vestri manna in deserto et mortui sunt. Qui manducat hunc panem, vivet in aeternum. Et panis quem ego dabo, caro mea est pro mundi vita (Joan. VI, 58) . Jam jam procul removendus est totius lubricae scrupulus dubietatis: cum is qui est auctor muneris, testis est veritatis. Dubitari etenim nefas est ad cujus nutum cuncta subito ex nihilo substiterunt, si, pari potentia, in spiritualibus sacramentis terrena materies, naturae et generis sui meritum transcendens, in Christi substantiam commutetur, cum ipse dicat: Hoc est corpus meum; et paulo post: Hic est sanguis meus. Sed hanc Dei possibilitatem aestimatio humana non capit, nisi teipsum, quicunque es, discutias, qualiter de massa perditionis factus es in populum acquisitionis, et de vase irae prodisti vas misericordiae: ut qui paulo ante fueras alienus a vita, peregrinus a venia, subito initiatus Christi legibus, et salutaribus mysteriis innovatus, in corpus Ecclesiae, non naturae privilegio, sed fidei pretio transisti, nullo molis corporeae additamento, te ipso major factus es: invisibilis quantitatis augmento, in exterioribus idem es, in interioribus longe alter es. Sicque de servo filius effectus, praeterita vilitate deposita, novam subito induisti dignitatem, ut non solum haeres, sed corpus Christi factus, Deum in corpore tuo portares. Quae res tantae novitatis, tantae dignitatis, tam subitae mutationis pretium? Vide in omnibus misericordiae coelestis artificium, vide regenerantis gratiae mirabile sacramentum, et adverte in istis imperiosum Verbi operantis opificium, cujus nutu rerum elementa, de nihilo in hanc mundi formam mutabili ordine compaginata, inexplicabilem ejus potentiam ipsa suae pulchritudinis specie testantur. Si ergo Deum omnia posse credis, et hoc consequitur ut credas; nec humanis disputationibus discernere curiosus insistes, si creaturas quas de nihilo potuit creare, has ipsas multo magis valeat in excellentioris naturae dignitatem convertere, et in sui corporis substantiam transfundere. Multo magis dico, non quod infirmioris potentiae in rebus creandis quam immutandis fuisset. Sed humanae opinioni usuale, non divinae rationi comparabile. Ideo fides prae omnibus bonis summum meritum est; haec te inducat ad credendum, te consecrantis potentia roboret ad sumendum. Promittit digne sumentibus beatae spem immortalitatis; judicium minatur indignis, ut est illud Apostoli: Qui manducat et bibit indigne, judicium sibi manducat et bibit (I Cor. XI, 29) . Quo multi, scelerum suorum conscientiam perhorrentes attentius, se longe faciunt a sacramento vitae, non attendentes quam terribiliter Dominus comminatur, dicens: Nisi manducaveritis carnem filii hominis et biberitis ejus sanguinem, non habebitis vitam in vobis (Joan. VI, 54) . Quod alternantium causarum judicium intuentibus, summa vigilantia est adhibenda ut emendatis actibus nec indigne sumant, nec perniciose refugiant.
 
 ### EPISTOLA VI olim VI. (Anno 1008.)
 
 
-[0204B] {#pl.141.0204b}
+[204B] {#pl.141.204b}
 EPISTOLA VI [ olim VI]. (Anno 1008.)
 
 
-[0204C] {#pl.141.0204c}
+[204C] {#pl.141.204c}
 Noto notus R. FULBERTUS.
 Hoc a vobis exigo: securitatem de mea vita et membris, et terra quam habes [habeo?], vel per vestrum consilium acquiram. De auxilio vestro contra omnes homines, salva fidelitate Roberti, de receptu Vindonici castri ad meum usum et meorum fidelium, qui vobis assecurabunt illud; commendationem vestrorum militum, qui de nostro casamento 9 beneficium tenent, salva fidelitate vestra; justitiam de querimonia Sanctionis et Huberti, et de querimoniis canonicorum Ecclesiae nostrae, et de legibus atriorum nostrorum. Si haec facere vultis, paratus sum conventionem quam vobiscum inii observare; si non vultis, nolite me itinere fatigare. Valete.
 
@@ -94,14 +93,14 @@ Hoc a vobis exigo: securitatem de mea vita et membris, et terra quam habes [habe
 EPISTOLA VII [ olim VII.] (Anno 1008.)
 
 
-[0204D] {#pl.141.0204d}
+[204D] {#pl.141.204d}
 Gloria et honore digno patri et archiepiscopo suo LEUTHERICO 10 FULBERTUS humilis episcopus cum venerabili Cenomanensium episcopo Avisgaudo salutem.
 Scientes vos habere zelum divinae legis, nec minus opitulari velle quam debere fratribus vestris, sed et plurimum posse; fiducialiter a vobis auxilium petimus in necessitatibus nostris, in praecursorem Antichristi Hebertum comitem Cenom., qui sedem episcopalem ejusdem civitatis evertere nititur. Episcopum enim praedictum videlicet Avisgaudum in ea cum pace manere non sinit: domos ejus et terras, et fruges et omnia victualia, insuper et praebendas canonicas Ecclesiae pervasit. Haec itaque vos ad vivum sentire volumus, nisuque indissimulato propellere: et ut facilem modum habeat petitio nostra, precamur vos illi commonitorium scribere, ut jam dicto episcopo sua reddat, et eum in pace vivere sinat. Alioquin pro certo noverit se a vobis et suffraganeis vestris excommunicatum iri, ex illo die quo eum excommunicaverit Avisgaudus episcopus. Commonitorium autem quod illi sacrilego vestra dignatio mittet, nobis transcribi volumus, et mitti. Vale in infinitum, angelus magni consilii te, consule Christo, servet.
 
 ### EPISTOLA VIII olim IX. (Circa annum 1008.)
 
 
-[0205B] {#pl.141.0205b}
+[205B] {#pl.141.205b}
 EPISTOLA VIII [ olim IX]. (Circa annum 1008.)
 FULBERTUS, Dei gratia Carnotensis episcopus, domino H., Turonensium subdecano sibi dilectissimo, gratiam et benedictionem Dei.
 Cum vestram charitatem noverim plurimis in obsequiis libenter mihi paruisse, adhuc etiam parere cupientem, vix [ob] satietatem cedere, mando vobis obnixe precans ut accingamini ad causam quam expono. Apud vos morabatur olim quidam bonorum extortor, legum contortor, Girardus nomine, qui susceptum unum caballum a famulo nostro Deodato debuit comparare triginta duobus solidis, pro arrhabone datis duodecim nummis, cumque reliquos speraret Deodatus ad praefixum terminum se recepturum, fefellit eum ille subdolus, a nobis Turonem profugiens, nec equum postea nec pretium remittens, quamvis eum Deodatus saepe utrumlibet agere per legatos postulaverit. Hac de causa mitto ad vos unum ex nostris hominibus, qui ipsum Girardum notum vobis faciat, in audientiaque vestra vice Deodati hanc ipsi querelam intendat, qualibet lege censueritis revincturus eum, si forte, ut est impurus, dissimulaverit se rem istam scire, aut si ita esse, etiam negaverit. Deinceps talem in eum qualem jus poscit, date, quaeso, sententiam, ut vel Deodato rem suam legaliter solvat, vel debitas poenas luat. Vigeat semper alacritas vestra.
@@ -109,7 +108,7 @@ Cum vestram charitatem noverim plurimis in obsequiis libenter mihi paruisse, adh
 ### EPISTOLA IX olim X. (Circa annum 1008.)
 
 
-[0205D] {#pl.141.0205d}
+[205D] {#pl.141.205d}
 EPISTOLA IX [ olim X]. (Circa annum 1008.)
 Patri et consacerdoti suo FULBERTUS.
 Crede, Pater, nullam me compositionem unguenti laborasse, postquam ad ordinem episcopalem accessi, quod tamen pauxillum ex dono cujusdam medici supererat, mihi fraudans tibi largior, rogato sospitatis auctore Christo ut tibi illud faciat salutare. Vale.
@@ -118,14 +117,14 @@ Crede, Pater, nullam me compositionem unguenti laborasse, postquam ad ordinem ep
 EPISTOLA X [ olim XIX]. (Anno 1008.)
 
 
-[0206A] {#pl.141.0206a}
+[206A] {#pl.141.206a}
 FULBERTUS Dei gratia episcopus GUNTARTO HUBERTO vicecomiti, ROGERIO, BUCARDO, HUGONI filio Hugonis, OTREDO, HAMELINO, HUGONI filio Herbrandi, et uxori Guismandi, et omnibus illis qui tenent casamentum sanctae Mariae Carnotensis Ecclesiae per donum Reginaldi episcopi.
 Voco vos et admoneo ex parte Dei et sanctae Mariae et nostra, ut ïnfra proximum Pascha veniatis ad nos, aut nostrum servitium facere, aut de vestris casamentis legitimam rationem reddere. Quod si non feceritis, excommunicabo vos propter contumeliam vestram, et interdicam ut non audiatis divinum officium, nec vivi recipiatis communionem, neque mortui sepulturam. Quin etiam castellum Vindocinium et territorium ejus anathematizabo, ut in eis divinum officium non celebretur, neque mortuus sepeliatur. Postea vero ipsa casamenta quae tenetis aut uni aut pluribus dabo, ultra etiam vobiscum de illis non concordabo. Deus vos convertat, filii mei.
 
 ### EPISTOLA XI olim XXIII. (Anno 1008.)
 
 
-[0206B] {#pl.141.0206b}
+[206B] {#pl.141.206b}
 EPISTOLA XI [ olim XXIII.] (Anno 1008.)
 Dilectissimo patri et archiepiscopo suo LEUTHERICO, FULBERTUS Dei gratia Carnotensis episcopus orationis suffragium.
 Multum amoris atque fidelitatis tibi, Pater, me debere censeo, per cujus manum a Deo benedictionem et sacram unctionem accepi. Unde animus meus ita pendet ex tuo, ut quidquid te justa ratione aut contristat aut hilarat, idem me si resciscam simili modo afficiat. Congratulor itaque tibi super inventis sacris: et Deo, quia tempore tuo revelare maluit, pronus gratias ago. Deinde vero quod Arnulphum casatum Ecclesiae nostrae tibi tuisque scripsisti injurium, aegre contra illum et accepi et fero. Unde mox ad villam Alogiam, ubi tunc esse dicebatur, misi legatum meum, sed in alias partes abierat. Uxor tamen ejus mihi remandavit quod, ubi redierit, statim ad me veniet. Quod si veniens tibi satisfacere voluerit, per meas litteras scies. Alioquin ultra terminum qui a te praefixus est, in nostra communione non erit. Simoniacum vero presbyterum, de quo mihi mandasti, in dioecesim ordinatoris sui repelli suadeo; aut, si in tua manserit, ab officio suspendi, ne Ecclesiae tuae candor immundae haeresis contagione sordescat. Vale, Pater optime, filii tui memor.
@@ -133,7 +132,7 @@ Multum amoris atque fidelitatis tibi, Pater, me debere censeo, per cujus manum a
 ### EPISTOLA XII olim XXIV. (Anno 1008 vel 1009.)
 
 
-[0206D] {#pl.141.0206d}
+[206D] {#pl.141.206d}
 EPISTOLA XII [ olim XXIV.] (Anno 1008 vel 1009.)
 Dilectissimo patri et archiepiscopo suo LEUTHERICO, FULBERTUS Dei gratia Carnotensium episcopus suffragium orationis et obsequium fidelitatis.
 Arnulphum fidelem meum arguendo conveni de his injuriis unde mihi querimoniam scripsistis. Sed ille respondit se non diffugere judicium; sponte venire ad placitum. Unde per consilium et suasum ejus totam hanc causam in vestram dispositionem mittimus, ut constituatis diem, quo vos et nos, et alii quorum interest, convenire possimus, juxta castellum Ebrae, videlicet super ipsam terram sancti Benedicti, de qua contentio est. Arnulphus enim in expeditionem cum Odone comite proficisci constituit. Unde vos talem diem praescribere oportet, ut et ille de expeditione possit esse reversus, et ego meis negotiis exoccupatus possim vobis occurrere. Vale.
@@ -141,7 +140,7 @@ Arnulphum fidelem meum arguendo conveni de his injuriis unde mihi querimoniam sc
 ### EPISTOLA XIII olim XXV. (Anno 1008 aut 1009.)
 
 
-[0207A] {#pl.141.0207a}
+[207A] {#pl.141.207a}
 EPISTOLA XIII [ olim XXV.] (Anno 1008 aut 1009.)
 Sancto et venerabili suo LEUTHERICO, FULBERTUS episcoporum humillimus fidelitatis affectum et obsequium.
 De presbytero vestro ab alio episcopo per pecuniam ordinato, ex auctoritate sanctorum canonum tale vobis consilium dono. Primum degradetur; deinde, ab Ecclesia separatus, duobus annis severa poenitentia multetur, ut honoris gradus, quos pretio taxaverat, lacrymis conquirere et reparare contendat. Postea, si digne poenituerit, restauretur. Haec vero quae diximus, cum in aliis locis tum satis expresse invenietis in canone Toletano II, cap. 9. Caeterum rebaptizationes et reordinationes fieri, canones vetant. Propterea depositum non reordinabitis, sed reddetis ei suos gradus per instrumenta et per vestimenta quae ad ipsos gradus pertinent, ita dicendo: Reddo tibi gradum ostiarii, et caetera. In nomine Patris, et Filii et Spiritus sancti. Novissime autem benedictione laetificabitis eum sic concludendo: Benedictio Dei Patris, et Filii, et Spiritus sancti super te descendat, ut sis confirmatus in ordine sacerdotali, et offeras placabiles hostias pro peccatis atque offensionibus populi omnipotenti Deo, cui est honor et gloria in saecula saeculorum. Amen.
@@ -149,7 +148,7 @@ De presbytero vestro ab alio episcopo per pecuniam ordinato, ex auctoritate sanc
 ### EPISTOLA XIV olim XXVI. (Circa annum 1008.)
 
 
-[0207C] {#pl.141.0207c}
+[207C] {#pl.141.207c}
 EPISTOLA XIV [ olim XXVI.] (Circa annum 1008.)
 Plurima scientia et sanctitate pollenti patri et archiepiscopo LEUTHERICO, utinam Dei parvulus orationis suffragium.
 Quod adversarium nostrum Gozonem excommunicastis, a Domino mercedem, et a nobis fideles gratias habeatis. Hoc enim faciendo, et Domino praebuistis obsequium, et vestro discipulo dilectionis indicium. Quapropter si me vestra dignatio de hac ac de alia causa rogaverit, benignam se vobis et obsequentem nostra humilitas exhibebit. Valete.
@@ -158,14 +157,14 @@ Quod adversarium nostrum Gozonem excommunicastis, a Domino mercedem, et a nobis 
 EPISTOLA XV [ olim XXVII.] (Circa annum 1008.)
 
 
-[0207D] {#pl.141.0207d}
+[207D] {#pl.141.207d}
 Clarissimo patri et archiepisco suo LEUTHERICO FULBERTUS episcopus.
 Proreta navis regiae cautus et circumspectus esto. Terreni spiritus insolenter assibilant. Fluctus hujus saeculi intumescunt. Promontoria mundanae potestatis pericula minantur, et more piratarum insidiantur hypocritae. Inter haec omnia tendendum ad portum coelestis patriae. Noli ergo tute ipse tibi bitalassum dubietatis ac duplicitatis in corde tuo miscere. Simplex est enim via Domini, et qui ambulat simpliciter, ambulat confidenter. Si de via legis divinae qualibet occasione seductus aberraveris, in tartaream Caribdim naufragus demergeris. Regat te manus valida omnipotentis Domini. Vale.
 
 ### EPISTOLA XVI olim LXXIII. (Circa annum 1008.)
 
 
-[0208A] {#pl.141.0208a}
+[208A] {#pl.141.208a}
 EPISTOLA XVI [ olim LXXIII]. (Circa annum 1008.)
 FULBERTUS Dei gratia Carnotensium episcopus GAUSLINO abbati regulariter agere.
 Praesul Aurelianorum, qui vos excommunicavit, coepiscopos suos idem facere poscit. At ego, correctionis vestrae non expers in Kalend. Octob. ei respectum dedi. Unde nunc, frater, commoneo ut, gradus humilitatis interim vel usque ad tertium relegendo episcopo vestro subjiciamini, sicut decet. Aut si vobis non ita faciendum esse videtur, cur fieri non debeat rationem nobis intimare non pigeat. Ego enim neque legem neque modum ratiocinationis invenire possum, qui vos a jugo subjectionis hujus absolvat. At si quis alius praeter vos invenisse fateatur, novum illum rhetorem de coelo magis cecidisse quam descendisse crediderim. Videte ne quis vos seducat inanibus verbis.
@@ -173,7 +172,7 @@ Praesul Aurelianorum, qui vos excommunicavit, coepiscopos suos idem facere posci
 ### EPISTOLA XVII olim XLI. (Circa annum 1008.)
 
 
-[0208B] {#pl.141.0208b}
+[208B] {#pl.141.208b}
 EPISTOLA XVII [ olim XLI]. (Circa annum 1008.)
 Fratri et coepiscopo suo FULCONI FULBERTUS.
 Quod ad praesens vestrum placitum, non adeo de malitia hujus temporis ortae difficultates obsistunt, vobis exponendae per otium; sed quod praesens dicerem, per hos apices significare curavi. Defensores legum paucos, impugnatores vero plures esse videtis. Quin etiam dominus noster rex, cum summum justitiae caput incumbit, perfidia malorum sic circumventus est, ut ad praesens neque se vindicare, neque nos ut oportet adjuvare praevaleat. Non haec idcirco dixerim, ut fortitudinem animi vestri frangere velim, sed ut sana discretione causam vestram tractare memineritis. Igitur si abbas sancti Benedicti de vestro contemptu culpam suam recognoverit, et illam deinceps subjectionem promiserit quae vobis canonice debetur, hortor et suadeo ut recipiatis; sacramenta vero, et caetera quae ad mundanam legem pertinent, propter amorem regis domini missa faciatis, ut religionem magis quam saecularem ambitionem vos sectari cognoscat. At si abbas in tantam superbiam intumuerit, ut ipsam quoque subjectionem canonicam vobis derogare contendat, superbiae, cui non parcit Deus, Dei servus quomodo parcat, nescio. Valete.
@@ -181,7 +180,7 @@ Quod ad praesens vestrum placitum, non adeo de malitia hujus temporis ortae diff
 ### EPISTOLA XVIII olim LXXIV. (Post annum 1008.)
 
 
-[0208D] {#pl.141.0208d}
+[208D] {#pl.141.208d}
 EPISTOLA XVIII [ olim LXXIV]. (Post annum 1008.)
 FULBERTUS Dei gratia Carnotensis episcopus G. suo clerico.
 Quidquid boni de te sperare praesumpseram, totum vere in contrarium cedit: non solum enim nullum ex te consilium vel auxilium capio, verum insuper odium pro dilectione reddis, et injuriis me afficis immerentem. De quibus jam apud te per verba legati bis querimoniam feci, per scripta mea nunc tertio queror. Doleo namque quod temetipsum Ecclesiae nostrae ministerio fraudas, profanae vitae et armatae militiae mancipatum; quod decimas et oblationes nostras ausu sacrilego detines, quod monachorum nostrorum ecclesias invasisti, quod tui domestici canonicorum villas praeda et incendio vastant: haec denique omnia, ut dictum est, indigne mihi abs te fieri queror, cui nihil unquam incommodi vel opera mea vel instinctu memini contigisse. Quod si quid esset unde me suspectum haberes, pro incerta causa certas offensiones non oporteret inferre. At si quid in te manifeste peccassem, et tu Scripturarum consiliis acquiescere velles, tuum tamen praesulem cum patientia sustineres. Sed dum discretionis oculum ira turbat, cupiditas caecat, nec causam satis diligenter attendis, nec opem consilii salutaris admittis. Unde jam tibi satis exspectato praenuntio quod, si ante Natale Domini resipiscens ad correctionem non veneris, senties me divinas leges acriter insequentem, quem modo negligis suaviter admonentem. Vale interim.
@@ -189,7 +188,7 @@ Quidquid boni de te sperare praesumpseram, totum vere in contrarium cedit: non s
 ### EPISTOLA XIX olim LXXV. (Post annum 1008.)
 
 
-[0209B] {#pl.141.0209b}
+[209B] {#pl.141.209b}
 EPISTOLA XIX [ olim LXXV]. (Post annum 1008.)
 Charo suo D. FULBERTUS sacerdos.
 Ne turberis, fili mi, nec decidat cor tuum ab amore et fiducia nostri. Non enim dereliquit te anima mea: sed quia minus credere sibi et obediens esse videbaris, paululum dissimulato vultu ad exemplum Domini ire se longius finxit. At nunc ad hospitalitatem amici pectoris dulciter revocata, et oblato pane divinarum Scripturarum oblectata, in ipsius panis fractione omnem vultus ambiguitatem deponit, et antiqua specie tibi renitens hilarescit. Precor itaque, si copia vehiculorum suppetit, ut nos corporaliter visites; si non, a nobis tibi mitti jure debitam mandes. Vale.
@@ -197,7 +196,7 @@ Ne turberis, fili mi, nec decidat cor tuum ab amore et fiducia nostri. Non enim 
 ### EPISTOLA XX olim LXXVI. (Post annum 1008.)
 
 
-[0209C] {#pl.141.0209c}
+[209C] {#pl.141.209c}
 EPISTOLA XX [ olim LXXVI]. (Post annum 1008.)
 FULBERTUS Dei gratia Carnotensium episcopus charo suo HER.
 Auctor signatae schedulae quam mihi mittere voluisti, seu fideliter sive impure id agas, consulit tamen justa leniterque blanditur. Justum est enim Ecclesiam te in qua sis ordinatus, quoad in ea tuto degere possis, non deserere, ovesque tibi commissas studiose curare. Blandum etiam est appellari filium, desiderium significare vivendi, corollarium gratiae polliceri. Unde, si haec fideliter oblata probaveris, fideliter autem dico sine circumventione animae tuae: per noxia juramenta non suadeo refutare. Nam quod in ordinatione ipsius erratum est, neque tu corrigere potes, nec amodo sic tua refert, ut ob aliorum culpam tuum debeas officium devitare. Tamen quidquid hujus egeris cum Rogerio episcopo te ante pertractare moneo, et cum domno Rudolpho, cui tecum una causa est, et par poena exsilii. Vale non dubius amicitiae meae.
@@ -205,11 +204,11 @@ Auctor signatae schedulae quam mihi mittere voluisti, seu fideliter sive impure 
 ### EPISTOLA XXI olim LXXVII. (Post annum 1008.)
 
 
-[0209D] {#pl.141.0209d}
+[209D] {#pl.141.209d}
 EPISTOLA XXI [ olim LXXVII]. (Post annum 1008.)
 
 
-[0210A] {#pl.141.0210a}
+[210A] {#pl.141.210a}
 FULBERTUS Dei gratia Carnotensium episcopus siquidem fidelibus adhuc, ut aiunt, R. G. A.
 Nec porta justitiae nec janua misericordiae vobis clausa est apud nos. Neque vero de Brictio episcopo fecimus ostiarium, qui vos, ut significatis, a nostris penetralibus arceret, sed utrumque aditum servandum rationi commisimus. Si vultis intrare per portam justitiae, defendite culpam. Si per januam misericordiae, agite poenitentiam, aliter enim vos ratio non admittet. Haec breviter rescribentes, vobiscum sentire putamus, dum terminos sanctorum Patrum nec ipsi transgredimur, nec vobis transgredi suademus. Valete.
 
@@ -217,7 +216,7 @@ Nec porta justitiae nec janua misericordiae vobis clausa est apud nos. Neque ver
 EPISTOLA XXII [ olim LXXVIII]. (Post annum 1008.)
 
 
-[0210B] {#pl.141.0210b}
+[210B] {#pl.141.210b}
 FULBERTUS Dei gratia Carnotensium episcopus A. episcopo designato quidquid sibi.
 Sic estis per Dei gratiam in arbitrii vestri libertate positi, et finitimorum episcoporum copia fulti, ut in manus episcopi Silvanectensis incidere nulla vos necessitudo compellat. Sed ne civitati vel Ecclesiae Catalaunorum suum derogetis honorem, meminisse vos decet quod in antiqua descriptione provinciae Belgicae secundae ipsa civitas a Remensi tertium locum habeat. Sapienti pauca. Valete intrando per ostium in ovile ovium.
 
@@ -225,25 +224,25 @@ Sic estis per Dei gratiam in arbitrii vestri libertate positi, et finitimorum ep
 EPISTOLA XXIII [ olim XIV]. (Post annum 1014.)
 
 
-[0210C] {#pl.141.0210c}
+[210C] {#pl.141.210c}
 Venerando Normannorum principi RICHARDO FULBERTUS, Dei gratia Carnotensium episcopus, salutem et orationum suffragia.
 Multa bona fecistis ecclesiae Sanctae Mariae dominae nostrae 11 . Retribuat vobis Deus per intercessionem ipsius. Nos quoque pro illis animae vestrae corporique vestro et fideles sumus, et semper esse valeamus. Sed nuper ad vos insperata venit legatio: quod ipsam terram quam nobis dedistis Baldricus minister revocaverit; nostro ministro, quem ibi praefecimus, aliquid disponendi potestatem interdixerit; suas etiam res invaserit; nostris hominibus novam angariam induxerit, banniendo scilicet ut irent ad molendinum sancti Audoeni, quinque leucis, ut fertur, ab eorum hospitiis remotum. Si haec, optime princeps, vestro jussu, quod minime credimus, facta sunt, plurimum vestri causa dolemus, et ut corrigantur suppliciter postulamus. Quin etiam jubeat prudentia vestra ministris vestris ne ulterius inquietent nostros homines, et deinceps terram praedictam ita nos possidere sinant, ut eam benignissima vestra manu suscepimus. Vigeat diutissime incolumitas et potentia vestra.
 
 ### EPISTOLA XXIV olim XVII. (Anno 1015.)
 
 
-[0210D] {#pl.141.0210d}
+[210D] {#pl.141.210d}
 EPISTOLA XXIV [ olim XVII]. (Anno 1015.)
 
 
-[0211A] {#pl.141.0211a}
+[211A] {#pl.141.211a}
 FULBERTUS Dei gratia Carnotensis episcopus comiti GUALERANNO et comiti GUALTERIO caeterisque filiis fidelibusque suis, salutem et benedictionem.
 Sciatis, fratres, quia rex Robertus benefacit cum Christianos adjuvat, et haereticos damnat. Et ad hoc debent eum confortare et adjuvare mecum omnes sui fideles, quia hoc ministerium ejus est, per quod salvus esse debet. Sciatis iterum quod archiepiscopus Cenomanensis requisivit a me consilium, quid deberet facere de Raginardo haeretico, qui persequebatur Ecclesiam Dei. Et ego ei dedi tale consilium quale ad suum ordinem pertinebat. Et ecce mitto vobis utrumque scriptum, et complanctum suum, et consilium meum quod dedi ei secundum ordinem suum. Si quis autem falsarius dicat quod ego alterum ei consilium deinceps vel scripserim vel dixerim vel mandaverim, rogo ut me sicut Patrem vestrum spiritualem defendatis, quia fiducialiter hoc facere potestis. Valete.
 
 ### EPISTOLA XXV olim XII. (Anno incerto.)
 
 
-[0211B] {#pl.141.0211b}
+[211B] {#pl.141.211b}
 EPISTOLA XXV [ olim XII]. (Anno incerto.)
 Domino servus, magno praesuli FULBERTO HILDEGARIUS suorum minimus quod potis erit strenuum fidelitatis obsequium.
 Ex hoc, domine mi reverendissime, quod te, propter mores tuos matura sanctitate suavissime redolentes, erga tibi subditos eo animo esse intelligo ut bonos sinceri amoris gratia complectaris, malis pii cordis miserationem impendas, ullum vero odisse velut nocentissimam pestem horreas; magnae revelationis solatium mihi comparatur, valde metuenti, eo quod nimis sum ad irascendum pronus, gratia tua etsi non funditus aliquatenus tamen caruisse. Cui enim, etiam gravioribus delictis obnoxio, apud tam bonae moralitatis virum desperanda sit venia? considerato quod delinquenti potius compateris quam odis, compatientem vero ad ignoscendum minime esse difficilem; ipsum quidem, dummodo correctionem exhibeat, majoris abs te usumfructum dilectionis habiturum. Tanta itaque vi bonitatis animatus supplico ut cum mihi pro meis offensis miserescas, tum etiam, eis renuntiatum ire conanti veniamque postulanti parcens, amoris sinum amplius relaxes. Unde absit ut te remoretur illa cogitatio, me scilicet irae vitio perennem fecisse deditionem, quandoquidem multis astantibus, nec non etiam in praesentia tui, cui plus omnibus cultum reverentiae debeo, aliquoties irasci non omittam! Certe quanto crebrius hujusmodi vitium manifestatur, et majore hominum frequentia redarguitur, tanto celerius hinc evasurum qui, vere captivus ejus, [liber] effici voluerit, auctore abbatis Serapionis collatione, crediderim. Quare, cum alios mihi succensere cupiam, te potissimum ut id sedulo agas oro. Te enim super cunctos mortales, quod simplicitas adulationis ignara fatetur, animae meae visceribus diligendum mandavi. Sum namque, divina procurante gratia, disciplinae tuae vernaculus a puero; nec ulli unquam tanta meae conscientiae secreta, nam aliis quaedam, tibi omnia detexi. Quaeso ergo te, profusus lacrymis faciem mentis, ne, mei cura posthabita, necessariam castigationis vel admonitionis eleemosynam mihi subtrahas. Nam si hoc, avertat autem divina pietas! egeris, nunquam tanta mole frangar incommodi, quam cum me videro sic a te neglectum iri. Rogatus opusculum meum corrigere, vale, summa spes consilii mei post Dominum. Amen.
@@ -251,7 +250,7 @@ Ex hoc, domine mi reverendissime, quod te, propter mores tuos matura sanctitate 
 ### EPISTOLA XXVI olim LXII. (Anno 1016.)
 
 
-[0212A] {#pl.141.0212a}
+[212A] {#pl.141.212a}
 EPISTOLA XXVI [ olim LXII]. (Anno 1016.)
 Fratri THEODORICO, FULBERTUS sacerdos.
 Quod te pridem ordinare noluimus, mirantur tecum, ut aiunt, amici tui, insuper et dominus noster rex, et, cur omissum sit causam ignorantes, omnes fere id injuste ac contumeliose factum clamant. Nos vero, qui non injuste nec contumeliose factum esse scimus, non unam tantum, sed plures veras et authenticas inde reddimus rationes, quae tibi et illis finem recti persuadeant, ac a prava suspicione removeant. Una igitur causarum haec fuit, quia die illo quo sacrandus esse videbaris, comprovincialium episcoporum, qui aberant, nec litteras nec legatos habuimus. Quod solum tantum valet, ut, si nullo amplius adminiculo indigeres, tamen sine isto regulariter ordinari non posses. Talem enim ordinationem irritam esse testantur Niceni concilii capitulum quartum, et Antiocheni nonum decimum. Haec tamen causa datis induciis corrigi potuisset. Altera fuit, quod sub ipso deliberatae ordinationis articulo, propter crimen homicidii, quod audierat, missum a domino papa vidimus interdictum. Quod si ille non mitteret, esset tamen observanda sententia Apostoli dicentis, oportere non solum episcopum, sed presbyterum quoque et diaconum sine crimine esse. Nec spernendum illud quod apertissime scriptum est in Rhegiensi concilio, his verbis: Qui deinceps non provehantur ad sacerdotium ex regulis canonum, necessario credimus inserendum, id est qui in aliquo crimine detecti sunt, et caetera, usque subjacebit. At si quis objiciat aliquem ex Patribus post peractam poenitentiam et longam anachoresim propter religionem suam raptum fuisse ad episcopatum, respondetur quod legi communi et universali singulares personae vel causae non praejudicant. Deinde certe quod nihil esset exemplorum inductio, ubi neque personarum neque negotiorum similitudo consequitur. Nunc caetera videamus. Tertiam nobis causam tua confessio dedit, quae nos maxime a tua ordinatione deterruit; nam pro captu nostrae simplicitatis caeteras quidem graves, sed tertiam hanc magis periculosam esse rati sumus. Proprium capitulum hujus causae noluimus ascribere, sed commune hoc est concilii Niceni capitulum nonum: Si qui sine examinatione promoti presbyteri sunt, et postea examinati confessi sunt peccata sua, et cum confessi non fuissent, contra regulam venientes homines manus eis temere imposuerunt, hos ecclesiasticus ordo non recipit. In omnibus enim quod irreprehensibile est defendit Ecclesia. Quarum vero promovit proscriptio refragantium clericorum et extorta timore electio, verum non electio. Nam cum sit electio unius de pluribus maxime complaciti secundum liberam arbitrii voluntatem acceptio, quomodo electio recte dici possit, ubi sic a principe unus obtruditur, ut nec clero, nec populo, nec ipsis summis sacerdotibus ad alium deflectere concedatur. De violentia hujusmodi Constantinus Augustus talem contra se et contra alios principes sententiam dedit: Quaecunque, inquit, contra leges fuerint a principibus obtenta, non valeant. Et Rhegiense concilium: Sed nec ille, inquit, deinceps episcopus erit, quem nec clerus nec populus propriae civitatis elegerit. Ecce tibi promissas rationes exsolvimus. Quae si justae sunt, displicere non debent. Adjecimus etiam pauca propter brevitatem capitula divinae legis. Quam primo quidem condere magni consilii, postea violare summae irreverentiae, servare hactenus gloriae tantae fuit, ut quisquis secundum illam vixerit, procul dubio inter beatos computatus sit. Propter has itaque rationes non audentes tibi manus imponere, ut pote deinceps ordinandi potentia carituri, praevaricatores legis esse noluimus. O sacrilegam impietatem! in ipso sinu sanctae matris Ecclesiae a fautoribus tuis pene perempti sumus; et quidem ita carum fuit evasisse vivos, ut subsecutae praedae levis esse jactura videatur; sed quia haec scandala propter te nobis fiunt, jam ut desistant te apud eos obtinere oportet, apud quos hanc persequendi sacerdotes gratiam invenisti. Nosti enim quid portendatur homini per quem scandalum venit. De caetero autem, frater, est quod te celare non debemus, videris enim nobis vehementer errare, qui sine respectu Dei praesulatum violentus invadis. Nam si sola damnatur ambitio, quid de violentiae importunitate censebitur? Verum non solum hoc, sed in ipsa violata nec postea reconciliata Ecclesia missarum solemnia celebrare praesumis; utrum tamen imprudenter, an consulto facias haec, habemus incertum. Sed si imprudenter, instruenda simplicitas; si vero consulto, praesumptio est punienda. Nam si te canones scire constat, et tamen imprudenter obsurdescere et contraire contendis, non modo praesulatum fugientem non assequeris, sed nec quod apprehendisse debueras presbyterium tenuisti. Vale.
@@ -259,7 +258,7 @@ Quod te pridem ordinare noluimus, mirantur tecum, ut aiunt, amici tui, insuper e
 ### EPISTOLA XXVII olim XCIII. (Anno 1016 aut 1017.)
 
 
-[0213D] {#pl.141.0213d}
+[213D] {#pl.141.213d}
 EPISTOLA XXVII [ olim XCIII]. (Anno 1016 aut 1017.)
 Excellentissimo et charo domino suo ROBERTO FULBERTUS Carnotensium episcopus cursum honesti continuum ad beatitudinis finem.
 Inter multas sollicitudines meas, cura tui, domine, me non mediocriter afficit. Cum enim te prudenter agere accipio, laetor; sin autem, tristor et timeo. Audito igitur inter alia quod proxima solemnitate Natalis Domini consilium habiturus sis cum principibus regni de pace componenda, gaudeo. Sed audito quod Aureliana civitas sit incendio vastata. sacrilegiis profanata, et insuper excommunicatione damnata, nec post reconciliata, miror, et paveo. Quanto enim dolore putas afficiendos esse sacerdotes fideles tuos, qui ad honorificentiam Dei et tuam ipso die congregandi sunt, si in eo loco fuerint ubi nec ipsis sacrificare liceat, nec tibi sacrosanctam eucharistiam absolute percipere? Absit hoc a te, charissime domine, ut tu in tanta solemnitate aut divinis officiis careas, aut illicite vel indigne, te sciente, usurpari permittas! Quod ideo te praemonere curavi, ut vel illum locum facias reconciliari, aut ubi melius sit solemnitatem celebrare memineris. Velim autem suadere tibi, si possim, ne dimittas, propter iram, quae justitiam Dei non operatur, quin episcopo tuo treugam des, polliceare justitiam, insuper et conductum praebeas, si velit, ad reconciliandas Ecclesias suas. Quod si detrectaverit, ipse in periculo, tu navigabis in portu. Caeterum, quia tuis obsequiis me tunc adfuturum esse mandasti, apud Sanctum Maximinum hospitari postulo, quod nec monachis quidem ipsius loci fore ingratum puto: ut ibi Natalitia nocte celebratis vigiliis, sequenti mane in tuum servitium possim esse paratus. Vale semper, et prosperare in Domino.
@@ -267,18 +266,18 @@ Inter multas sollicitudines meas, cura tui, domine, me non mediocriter afficit. 
 ### EPISTOLA XXVIII olim XXVIII. (Post annum 1017.)
 
 
-[0214B] {#pl.141.0214b}
+[214B] {#pl.141.214b}
 EPISTOLA XXVIII [ olim XXVIII]. (Post annum 1017.)
 
 
-[0214C] {#pl.141.0214c}
+[214C] {#pl.141.214c}
 Senonensium praesuli LEUTHERICO FULBERTUS Carnotus sacerdos.
 Quod me, Pater, amicum appellas, gratanter adnuerem si te quoque exhiberes amicum. Sed cum sine meo consilio episcopos ordinando 12 dignitatem suam Ecclesiae Carnotensi derogas, cumque in eodem negotio legem canonicam multimode solvis, non solum me laedis, sed omnes pariter qui justitiam colunt, et ego quidem mecum adhuc multa patior. Sed lex ipsa divina suam injuriam bene ex parte vindicat, quae, dum a te resolvitur, tua opera cassat. Hoc pridem in T. factum, in G. nuper iterasti, qui sic a te pastor est institutus, ut nec gregem sibi commissum noverit, nec grex ipsum recipere velit. Reprobatus itaque et a finibus episcopatus extorris, cum palam intrare per ostium non potest, ut legitimus pastor, nec aliunde furtivus ascendere, per violentiam regis irrumpere nititur ut tyrannus 13 . Nec miror adeo si juvenis ille tali potuit ambitione tentari, cui vel aetas illa, vel quae ejus aetatis pedisequa solet esse, locum forsitan obtineat excusandi. Sed tu, Pater, non solum mirandus sed insuper exhorrendus, quem nec imprudentia fallit, nec casus turbat, nec urget ulla necessitas: sed scienter et quasi cum deliberatione quadam ultro te atque alios perdas. Nec illud sane tibi tacere debeo, quod ad tuas ordinationes dominum F. Trecassensem episcopum periculose tibi socium addis, quem certam ob causam esse non dubitas imparatum. In qua re dupliciter te delinquere constat, cum eum, ad tantam praesumptionem animando, de poenitentia prioris culpae facis esse securum. De his ergo et hujusmodi te resipiscere jam et poenitere oportet, si cum Apostolo horrendum credis incidere in manus Domini viventis. Sed ego fortassis aspere loqui videar, apud te tamen, ut credo, non male mereri, si sis de quo dicitur: Argue sapientem, et diliget te (Prov. IX, 8) . Caeterum in fine hujus schedulae exoratum te volo, ne amodo (sicut soles) scripta mea publicando mihi inimicos acquiras. Unde, si morem tuum immutare nolis, ego tamen idcirco vera vel dicere vel scribere non desistam. Vale.
 
 ### EPISTOLA XXIX olim XL. (Circa annum 1018.)
 
 
-[0215B] {#pl.141.0215b}
+[215B] {#pl.141.215b}
 EPISTOLA XXIX [ olim XL]. (Circa annum 1018.)
 Vitae pariter et doctrinae meritis venerando abbati et archiepiscopo G. FULBERTUS humilis episcopus utriusque officii praemia gloriosa.
 Si de mea dilectione confidis, Pater, sicut litterae tuae significant, securus esto, quia rem tenes, non te fallit opinio. Proinde quidquid a me competenter exposcis, facile impetras, et nunc quidem specialiter de audientia domni T. venerabilis sacerdotis, ne queratur diutius defraudari opportunitate judicii. Quod ego sibi hactenus, Deum testor, non insidiando distuli, sed providendo dissuasi, sciens quia causa ejus intimae turpitudinis est; et sentinae modo, quo amplius agitatur, eo dirius fetet. Nec vero turpis tantum, sed et periculosa est, adeo ut, si venerit ad judicium, aut ipse aut accusator ejus cum magna sit contumelia degradandus. Hoc itaque providens, et illud evangelicum mente revolvens: Nolite judicare, nolite condemnare, et caetera, haerebam timorate suspensus, et exspectans ut Dominus tantum dedecus Ecclesiae suae, [e] publica discussione, vel insultatione [oriturum], piaret. Nunc autem impatientia domni T. non permittit hoc fieri, sed pertinaciter instat, ac pie dissimulantes ad judicium vehementius urget. Tantum ergo quamvis invictus et coactus cedo, diemque et locum, ut rogasti, constituo, jam non audens relinquere indiscussum quod Deum puto nolle praeterire inultum. In perpetuum vale.
@@ -286,7 +285,7 @@ Si de mea dilectione confidis, Pater, sicut litterae tuae significant, securus e
 ### EPISTOLA XXX olim III. (Post annum 1019.)
 
 
-[0215D] {#pl.141.0215d}
+[215D] {#pl.141.215d}
 EPISTOLA XXX [ olim III]. (Post annum 1019.)
 Domino suo regi serenissimo ROBERTO FULBERTUS, humilis Carnotensium episcopus, in gratia Regis regum semper manere.
 Gratias referimus benignitati vestrae quod nuper misistis legatum vestrum ad nos, qui et vestram nobis sospitatem nuntians nos laetificaret, et fortunae nostrae modum sciscitatus a nobis, vestrae majestati renuntiaret. Ac tunc quidem scripsimus vobis de malis quae irrogat Ecclesiae nostrae Gaufridus vicecomes 14 , qui nec Dominum nec excellentiam vestram se revereri satis superque indicat, cum et castellum de Galardone, a vobis olim dirutum, restituit, de quo dicere possumus: Ecce ab oriente panditur malum (Jer. I, 14) Ecclesiae nostrae. Et rursus alterum aedificare praesumpsit apud Isleras intra villas Sanctae Mariae, de quo et revera dici potest: En ab occidente malum (Ibid.) Nunc quoque de iisdem malis necessario scribentes conquerimur apud misericordiam vestram, consilium et auxilium petentes ab ea, quoniam a filio vestro Hugone super haec mala nihil opis vel consolationis accepimus. Pro quibus, tacti dolore cordis intrinsecus, jam in tantum moerorem nostrum prodidimus, ut signa nostra jucunditatem et laetitiam significare solita, ab intonando desinere, et tristitiam nostram attestari quodammodo jusserimus, officiumque divinum, hactenus in Ecclesia nostra per Dei gratiam cum magna cordis et oris jubilatione celebrari solitum 15 , depressis modo miserabiliter vocibus et pene silentio proximis fieri. Unde pietatem vestram, cum fletu cordis et mentis, genua flexi precamur, succurrite sanctae Dei Genitricis Ecclesiae, cui nos fideles vestros, quantum possumus, licet indignos, praeesse voluistis; quorum a vobis solummodo post Dominum in his quae ingeruntur molestiis consolatio et respiratio funditus pendet. Cogitate ergo qualiter ab his liberemur, et ut moerorem nostrum convertatis in gaudium, obsecrando comitem Odonem 16 , et ei vestra regali auctoritate vivaciter imperando ut praedictas diabolici instinctus machinas vero animo destrui jubeat, vel ipse destruat, propter Dominum, et fidelitatem vestram, et sanctae Mariae honorem, et nostri adhuc sui fidelis amorem. Quod si nec per vos nec per illum irrita fuerit haec quasi perpetua nostri loci confusio, quid restat aliud, nisi ut penitus interdicatis agi divinum officium in toto episcopatu nostro? ipsi inde, heu! inviti, et maxima necessitate coacti, aliquo exsulantes, nec oculis nostris videre diutius sanctae Dei Ecclesiae conculcationem ferentes. Quod ne facere cogamur, vestram misericordiam iterum iterumque flebiliter oramus ne et illud, quod absit! apud extraneum regem vel imperatorem fateri compellamur a vobis exsules, noluisse vos vel non valuisse sponsam Christi sanctam Ecclesiam, vobis [nobis?] regere commissam, tueri.
@@ -294,7 +293,7 @@ Gratias referimus benignitati vestrae quod nuper misistis legatum vestrum ad nos
 ### EPISTOLA XXXI olim IV. (Post annum 1019.)
 
 
-[0216D] {#pl.141.0216d}
+[216D] {#pl.141.216d}
 EPISTOLA XXXI [ olim IV]. (Post annum 1019.)
 Domino suo ROBERTO, regi benignissimo, FULBERTUS, Dei et sui gratia Carnotensis episcopus, statum plenae felicitatis.
 Postquam transmisimus vobis litteras per Ragenfridum clericum, quermoniae nostrae, de oppressione quam Ecclesia nostra patitur, locuti sumus cum domino rege Hugone, filio vestro, sciscitantes ab eo cur nobis in tanta necessitate non succurrerit. Qui se contra nos humiliter purgans respondit quia procul a nobis erat, ideo facultatem sibi veniendi in auxilium nostrum non fuisse, imo copiam virorum qui se comitarentur non habuisse. Cujus nos purgationis causam minime discredentes, pro illo vestram clementiam oramus, ne fiat aliena a vestro genito paternitatis vestrae gratia, si sanctae Ecclesiae non praestitit opem, quae impossibilis erat ei praestari. Ad vos tandem, dilectissime domine, nostri adjutorii summa redit, cujus gratuita bonitate praesulis honore fungimur, et tutela cujus posse eripi a malorum injuriis omnino confidimus. Sed ab iis quae modo nobis incumbunt sine multo labore vestro speramus erui, dummodo prece et obsecratione cum Odone comite obnixe agatis quatenus idem nos ab illis expediat. Caeterum serenissimam pietatem vestram appellamus pro eodem rege filio vestro, qui satis superque desolatus incedit. Neque enim in domo vestra cum securitate vel charitate licet ei manere, neque foris est ei unde vivat cum honore regi competente. Unde vos oportet aliquid boni consilii reperire, et illi impendere, ne dum ille quasi peregrinus et profugus agit, paterni animi fama vobis depereat.
@@ -302,29 +301,29 @@ Postquam transmisimus vobis litteras per Ragenfridum clericum, quermoniae nostra
 ### EPISTOLA XXXII olim LXX. (Post annum 1019.)
 
 
-[0217B] {#pl.141.0217b}
+[217B] {#pl.141.217b}
 EPISTOLA XXXII [ olim LXX]. (Post annum 1019.)
 
 
-[0217C] {#pl.141.0217c}
+[217C] {#pl.141.217c}
 FULBERTUS indignus episcopus ineffabiliter charo Patri et domino suo ODILONI cum cherubin et seraphin odas loqui.
 Quantas animo concipere possum tibi gratias habeo, sancte Pater, qui meo arbitratu taediosam et vix tolerabilem importunitatem meam quasi pro deliciis habes: servoque 17 et sua tibi debenti omnia versa vice dominus paras obsequia. Vere vivit hic et fulgurat illa fortis et speciosa charitas, quae secundum Apostolum patiens est, benigna est, et cujus vigor nunquam excidit. Hac denique praesentialiter fruendi desiderio maceror, sed gravi ad praesens difficultate detineor. Malefactor enim ille Gaufridus, quem pro multis facinoribus excommunicaveram, incerto utrum desperatus an versus in amentiam, collecta multitudine militum quo ducendi essent ignorantium, villas nostras improviso incendio concremavit, nobisque quantas potest machinatur insidias. Super his itaque, ne tantae causae indiscussae vel inultae remaneant, necessario mihi conveniendus est primitus Odo comes. Quod si dissimulaverit, restabit regis et Richardi rogare patrocinia. Quod si isti quoque opitulari neglexerint, quid melius mihi restet non video, quam haec missa facere, et Christo secretius deservire. Valete.
 
 ### EPISTOLA XXXIII olim LXXI. (Circa ann. eumd.)
 
 
-[0217D] {#pl.141.0217d}
+[217D] {#pl.141.217d}
 EPISTOLA XXXIII [ olim LXXI]. (Circa ann. eumd.)
 
 
-[0218A] {#pl.141.0218a}
+[218A] {#pl.141.218a}
 Quod jugiter in sinu memoriae fovet domino abbati G. FULBERTUS Carnotensium sacerdos abundantiam charitatis.
 Peregrinus quidam frater nomine Hermengaud nos consolationem petiturus adiit, vultu, sermone et habitu poenitentis. Sentus enim et squalidus, pallentique macie deformatus, sua culpa de vestri coenobii paradiso se conquerebatur expulsum; in corpore fesso morientem animam circumferre. Quod verbum interitus admittentes compassione carere, vosque pro illo non rogare nequimus. Precamur itaque, si vis, si fas est, in nomine ejus Domini qui juxta est his qui tribulato sunt corde, ut paterna pietate recipiatis hunc filium jam tandem sero postliminio revertentem: quo de converso peccatore non tantum angeli Dei, verum etiam ipsi fratres, quorum propius interest, gratulentur. Valete memores vestri, nostri non immemores.
 
 ### EPISTOLA XXXIV olim CV. (Post annum 1019).
 
 
-[0218B] {#pl.141.0218b}
+[218B] {#pl.141.218b}
 EPISTOLA XXXIV [ olim CV.] (Post annum 1019).
 Dilectissimo domino suo ROBERTO regi ac reginae CONSTANTIAE utinam in Domino constantissimae, FULBERTUS humilis Carnotensium episcopus fidelitatis obsequium et orationis suffragia, quantum scit ac potest.
 Cognita per nuntium vestrum alacritate vestra, gaudio magno repleti sumus, Deo gratias agentes. Vobis enim incolumibus, nos bene valituros per Dei gratiam et vestram speramus. Quoniam autem placuit bonitati vestrae consulere nos super habitu nostro, scribimus vobis multis nos ad praesens incommodis urgeri, quae nobis infert Gaufridus vicecomes de Castro dunensi. Refecit enim ante Natale Domini castellum de Galardone, quod olim destruxistis, et ecce tertia die post Epiphaniam Domini coepit facere alterum castellum apud Isleras intra villas S. Mariae. Unde legatos nostros misimus ad filium vestrum regem Henricum [ leg. Hugonem] et Odonem comitem, incerti utrum illorum assensu tanta mala praesumpserit; aliter enim haec illum aggredi vix opinabile est. Sed si illi nos in tantis adversitatibus non adjuverint, ad vos post Dominum respicimus, ut per vos ab hujusmodi oppressione liberemur. Dolemus autem vos ita nunc in aliis partibus occupatos, ut vestro succursu de praesenti respirare nequeamus. Quod si cito nobis a filio vestro subventum non fuerit, communi nostrorum consilio, divinum officium desiturum in toto episcopatu nostro noveritis. Si comes Odo apud vos est, monete illum ut subveniat nobis propter Dominum et fidelitatem vestram.
@@ -332,7 +331,7 @@ Cognita per nuntium vestrum alacritate vestra, gaudio magno repleti sumus, Deo g
 ### EPISTOLA XXXV olim VIII. (Circa annum 1020.)
 
 
-[0218D] {#pl.141.0218d}
+[218D] {#pl.141.218d}
 EPISTOLA XXXV [ olim VIII. (Circa annum 1020.)
 Venerabili fratri et coepiscopo FRANCONI FULBERTUS salutem.
 Superfluum duxi longam fabulam nostri senis transcribere, et mittere tibi, cum totam rationem ejus, si qua est, ex mea brevi responsione facile percipere possis; fuitque hujusmodi: « Fratri in Domino ei consacerdoti suo Avisgaudo Fulbertus. Absit, frater, ut credatur verum esse, quod scripsisti, meum archipraesulem et me tuam confessionem publicasse! non est enim verum. Tuque dum talia scribis, bene meritis de te ingratus es, et injuste contumeliam facis. Si qua enim honesta tua novimus aut speravimus, fideliter ea publicavimus, ad testimonium tuae probitatis, contra illos maxime qui discessionem tuam ab episcopatu avaritiae, vel ignaviae, vel turpitudini ascribere nitebantur. Si quae vero occulta, quae poenitenda forent, nostrae fidei credidisti, caute celata sunt. At si talia confessus es quae et prius et postmodum ore vulgi ventilata sint, ea nos occultare nequimus. Comperi autem ex litteris tuis tibi molestum esse quod te monasticae vitae diximus amatorem, quod, quia nocere non intelligo, molestum esse demiror. Amor namque religionis episcopali gradu, quem reperis, dignum te potius quam indignum efficeret, si nihil aliud impediret. Utrum autem sit, vel quid sit quod impediat, sagacitatem tuam non arbitror ignorare. Si quaedam gravis causa quam dissimulas non obstaret, ea est hujusmodi. Si de repetendo episcopio querimoniam incipere velis, non satis apparet cui eam jure intendere possis. Nullus enim te expulit, nullus cathedram tuam, te renitente, pervasit; sed tutemet ultro causa aegritudinis, ut aiebas, curam episcopalem simul et cathedram reliquisti, ut perhibent: et sive Franconem tunc decanum Parisiensis Ecclesiae, sive quemlibet alium subrogari tibi verbis et scriptis a rege petisti. Quod si ita est, et sic tibi consequenter substitutus est Franco, eligente clero, suffragante populo, dono regis, approbatione Roman. pontific. per manum metropolitan. Senonensis, fulcitur utique substitutio et consecratio ejus favore quoque et auctoritate beati Gregor. papae, qui scriptis suis, sicut nulli pontificum non petenti pro qualibet aegritudine succedendum fore docuit, ita voluntarie renuntianti sedi suae successorem nullomodo denegavit. Sed quid aliud est quare te episcopatu carere oporteat, tu te noveris. Sin autem, hoc tanti nobis esse videtur, ni [ leg. ut] te facere valeat recuperationis exsortem. Quapropter desine curiosos instigatores audire, desine reges et praesules inefficacis querimoniae taediosis scriptitationibus fatigare, et Ecclesiae Parisiensi te importune obtrudere velle. Quae, ut fatetur, nec patronum te habuisse gavisa est, nec doluit amisisse; quippe cum neque ex praesentia tua doctrinae profectum, neque ex absentia senserit detrimentum. Vale memor nostri.
@@ -340,7 +339,7 @@ Superfluum duxi longam fabulam nostri senis transcribere, et mittere tibi, cum t
 ### EPISTOLA XXXVI olim XXXIX. (Circa annum 1020.)
 
 
-[0219D] {#pl.141.0219d}
+[219D] {#pl.141.219d}
 EPISTOLA XXXVI [ olim XXXIX]. (Circa annum 1020.)
 Venerabili Bituricensium praesuli G. FULBERTUS Carnotensium humilis episcopus incrementa virtutum.
 Legatum vestrum diu detinui, quia Salomon abbas cum quibusdam monachis aberat, sine quorum consultu vobis responderi non oportebat. Quos, ubi redierunt, commonui ut sese ad audientiam praesentarent contra domnum Tetfridum. Ipsi vero responderunt se messivo tempore occupatos, lites ad praesens agitare non posse. Sed idibus Octobris in Aurelianensi concilio, quod futurum esse destinavimus, constituent vobis proximum audientiae et diem et locum. Tantummodo fratrem suum Dodonem, qui est apud vos, reddatis eis infra praedictum terminum. Interea oblatae sunt nobis quaedam litterae sub vestro nomine conscriptae ad domnum Arnulphum abbatem Sancti Petri, significantes vos excommunicasse monachos nostros. Sed auctoritatem qua vobis id liceat, me non memini vidisse. At, si apud vos habetur, nobis eam debetis ostendere, ne forte, si non ostendatur, aut temere aut minime excommunicati esse dicantur. In litteris etiam quas mihi nuperrime direxistis, confictam inveni reprehensionem meam de ordinatione Salomonis abbatis hoc modo: miramur qua auctoritate fieri potuit ut sine audientia subditus praelato praepositus sit. Quod, ut puto, mirari non debetis, quia non est, sed illud potius attendere quod est. Non enim hoc sine audientia factum est. Neque subditus Salomon Tetfrido adhuc praelato praepositus est. Domnus namque Tetfridus a suis monachis criminatus, ut scitis, apud me de infamia sua querimoniam fecit, eorumque malitiam se ferre non posse dicens, sub audientia mea et eorum qui mecum erant, praelationi suae perpetualiter renuntiavit: astruens abbatem monachorum Bonae vallis ulterius se non esse futurum. Sicque, petita a nobis migrandi licentia, transivit ad vos. Monachi vero qui in Bona valle remanserant, hoc scientes, alium quemdam ex fratribus suis electum, eo quod irreprehensibilis esse videbatur, obtulerunt Odoni comiti abbatia illa donandum 18 , ut mos erat, mihique deinde consecrandum. Is interim locum pastoris tenet. Si quis ergo est, qui me super hoc facto praesumptionis arguat, noverit me respondere paratum, et hoc tam ratione quam auctoritate approbaturum. Quod si quis abbatum, vel animi vel corporis aegritudine molestatus, praelationem suam in perpetuum renuntiando deserat, episcopus ipsius dioecesis in loco ejus alterum debeat ordinare. Valete
@@ -348,7 +347,7 @@ Legatum vestrum diu detinui, quia Salomon abbas cum quibusdam monachis aberat, s
 ### EPISTOLA XXXVII olim XXIX.. (Circa annum 1020.)
 
 
-[0220D] {#pl.141.0220d}
+[220D] {#pl.141.220d}
 EPISTOLA XXXVII [ olim XXIX.]. (Circa annum 1020.)
 Venerando Senonensium praesuli LEUTHERICO FULBERTUS Carnotensis humilis sacerdos.
 Litteras ex parte vestra suscepimus, suadentes recipere quod homicidae Silvanectenses offerunt ut mereantur absolvi. Nos autem, in quibus oportet, vobis semper obedire parati sumus, sed in hoc ad praesens ideo non oportet, quia neque justum neque commodum est. Et justum non esse leges scriptae demonstrant. Commodum vero non est ut mors sanctorum, quae in conspectu Domini pretiosa est, apud homines vili pretio constet. Quod si quis instituerit, omnium sanctorum qui eadem causa perituri sunt, reus sanguinis erit. Sanctitas vestra valeat semper et vigeat.
@@ -356,7 +355,7 @@ Litteras ex parte vestra suscepimus, suadentes recipere quod homicidae Silvanect
 ### EPISTOLA XXXVIII olim XLVI. (Circa annum 1020.)
 
 
-[0221A] {#pl.141.0221a}
+[221A] {#pl.141.221a}
 EPISTOLA XXXVIII [ olim XLVI]. (Circa annum 1020.)
 A. claro Laudunensium praesuli FULBERTUS Carnotensium sacerdos.
 De grandi injuria nobis facta conquerimur apud te, magne Pater, quem ex debito charitatis et officii talia curare oportet. Causa vero hujusmodi est. Quodam Ecclesiae nostrae subdecano defuncto, petiit a nobis R. Silvanectensis episcopus dari sibi aut fratri suo ministerium ejus. Nos autem respondimus non convenire sibi, eo quod episcopus esset, neque fratri aetate adhuc et moribus immaturo. Tunc elegimus de numero sacerdotum nostrorum ad illud officium Eberardum quemdam, scientem ac religiosum virum. Quod factum praedictus R. materque et frater ipsius adeo inviderunt, ut sancto viro, coram pluribus qui testes inde sunt, terribilia minarentur. Et dictum facto non caruit. Venerunt enim de civitate Silvanectis ad nostram quidam ex domesticis eorum, sic necessarii ut absentia illorum nec per unum diem ignorari potuerit, qui interdiu quidem latuerunt, sed, profunda nocte egressi, sanctum illum presbyterum more solito venientem ad Ecclesiam, quasi lupum rabidum, lanceis falcatis [ alias fallastris] et gladiis in ipso atrio principalis Ecclesiae trucidaverunt. Clerici autem ejus, qui expeditum Dominum tarde secuti sunt, invenerunt eum adhuc extrema verba protomartyris Stephani praedicantem. Porro carnifices praesidio noctis incogniti jam diffugerant, et cui crimen hoc intenderetur, erat incertum, cum quidam propter minas praeteritas domum R. quae erat apud nos, suspectam habentes, repererunt in ea vernaculum quemdam vestes suas et calceamenta lota siccantem. Ex quo signo conjectura est incoepta; cum ad causam hujus lavacri dicendam homo acrius urgeretur, se facto de quo agebatur adfuisse confessus est, sociosque prodidit, et ordinem rei gestae exposuit. Nos denique, totum hoc altius perscrutantes, pro certo ita esse comperimus. Comperimus, inquam, invidiae livorem, fraudem malitiae, sacrilegii nefas crudele, cruentum et singulare facinus in occisione sanctissimi sacerdotis. Nunc ergo tanta causa, quia indicatio ejus obscura non est, solam, ut vides, ultionem expostulat. Sed cum juris sit ad utilitatem reipublicae cunctos punire maleficos, illos tamen vehementius exturbare necesse est, qui in Deum et sanctos ejus tam impie tamque crudeliter audent. Quid enim mali ulterius, vel certe aeque magnum excogitari queat? Multo nimirum levius illi complices Core peccasse videntur, quos tamen judicio Dei terra vivos absorbunt. Nam si illi sanctos Dei contempserant, non utique trucidarant. Quod si tales socordia vel iniquitas judicum reliquerit impunitos, cum hoc facere conspirare sit in contumeliam Dei, et exponere servos ejus ad caedem: quid restat, nisi ut ipsius summi judicis ira desaeviens, et hos et illos inaudita mortis atrocitate disperdat? Proinde nobis, quibus idem Dominus Ecclesiae suae tribunalia commisit, apprime necessarium est regem nostrum nosque invicem modis omnibus excitare, ne repente feriamur in hujusmodi socordia oscitantes. Quod ego te facere deprecor, magne Pater, cui Deus bene suadendi copiam incomparabilem dedit, simulque ut ipse mecum praedictos maleficos citra legitimam satisfactionem excommunices, quos tamen usque in finem a communione privandos esse non nescis. Vale.
@@ -364,7 +363,7 @@ De grandi injuria nobis facta conquerimur apud te, magne Pater, quem ex debito c
 ### EPISTOLA XXXIX olim XLIX (Circa annum 1020.)
 
 
-[0222B] {#pl.141.0222b}
+[222B] {#pl.141.222b}
 EPISTOLA XXXIX [ olim XLIX] (Circa annum 1020.)
 Venerabili Silvanectensium episcopo R. 19 FULBERTUS Dei gratia Carnotensium sacerdos.
 Quia judicio contendere magis quam veniam postulare statuistis, restat vobis convenire judices, qui, praefixis loco et tempore, nos in alterutrum legali ratione justificent. Non enim usurpamus officium judicis in isto negotio, sicut vos velle dicitis, cum nullus esse possit suae causae et assertor et judex. Verumenimvero satis admirari nequimus quidnam mali est quod tam audacter ad judicium properatis, nisi forte, quod abhorrere humanum est, publice damnari eligitis quam secreta satisfactione purgari. Quid enim aliud in judicio mereatur manifestae culpae odiosa defensio? Et vestra quidem culpa sic manifesta est, ut nullo excusationis genere valeat obumbrari. Vox enim sanguinis fratris vestri et sacerdotis Evrardi, postquam ad aures supremi judicis ascendit, per totam Galliam vehementer infremuit. Qui, ut certo scimus, non est occisus ob aliam causam, quam ob vestrae cupiditatis injustam calumniam. Viderint judices utrum effectus referatur ad causam. Vale.
@@ -372,7 +371,7 @@ Quia judicio contendere magis quam veniam postulare statuistis, restat vobis con
 ### EPISTOLA XL olim L. (Circa eumd. an.)
 
 
-[0222C] {#pl.141.0222c}
+[222C] {#pl.141.222c}
 EPISTOLA XL [ olim L]. (Circa eumd. an.)
 Venerabili Silvanectensium episcopo R. FULBERTUS Dei gratia Carnotensium sacerdos.
 Non oportet nostri ordinis viros in superfluis scriptitationibus occupari, multa enim et magna negotia nobis expedienda, si non dissimulamus, incumbunt. Sufficiant nobis super his unde agimus, litterae nuper a nobis missae, quarum erat extremitas: Viderint judices utrum effectus referatur ad causam. Quae enim ibi scripta sunt, aut ea legitima assertione confirmabimus, aut vos infirmare et pernegare patiemur, si data fuerit consilii judiciique occasio: sin autem, contenti erimus ea praemonuisse quae vos credimus emendare: debuisse. Vale.
@@ -380,11 +379,11 @@ Non oportet nostri ordinis viros in superfluis scriptitationibus occupari, multa
 ### EPISTOLA XLI olim LI. (Circa eumd. an.)
 
 
-[0222D] {#pl.141.0222d}
+[222D] {#pl.141.222d}
 EPISTOLA XLI [ olim LI]. (Circa eumd. an.)
 
 
-[0223A] {#pl.141.0223a}
+[223A] {#pl.141.223a}
 FULBERTUS episcopus, venerabili consacerdoti suo R. 20 boni propositi finem optimum.
 Mulier illa de cujus causa nostram humilitatem consulere voluistis, impedita est vinculo juramenti, nec potest inire connubium sine crimine perjurii, nisi per consensum aut post obitum illius cui se tali juramento conditionaliter obligavit. Vale.
 
@@ -396,7 +395,7 @@ Procacitas G., cujus mihi mentionem fecistis, satis superque fatigavit me de nov
 ### EPISTOLA XLIII olim LIII. (Circa eumd. an.)
 
 
-[0223D] {#pl.141.0223d}
+[223D] {#pl.141.223d}
 EPISTOLA XLIII [ olim LIII]. (Circa eumd. an.)
 Charo suo R. FULBERTUS episcopus.
 Occupatus erga plurima paucis tibi sic respondere compellor. Ecclesiae nomen, extra quam veri sacrificii non est locus, interpretatione sua pluralitatem innuit. Sacerdotalis quoque salutatio qua Dominus vobiscum dicitur, non est unum solum, sed ad plures dirigitur. Sed et ille versiculus de quo mihi quaestionem fecisti, plane sibi circumstantes requirit. Pro his ergo atque aliis hujusmodi non ex auctoritate quidem canonum, quos mihi modo retractare non licuit, sed meo interim arbitratu tutius esse suadeo te a missarum celebratione suspendere, quam eas sine duarum saltem aut trium fidelium attestatione celebrare. Scrupulus autem ille de offerentibus ita solvi potest, quod dum sacrificamus illi pro quibus agitur, per manus nostras offertur Deo sacrificium laudis 22 . Haec ad praesens me respondisse contentus aveto. Quod si nova legendo vel retractando verum de his quidpiam magis ratum invenero, tibi charitative rescribam. At si tu te prior aliquid tale repereris, eamdem nobis exhibe charitatem. Vale.
@@ -404,18 +403,18 @@ Occupatus erga plurima paucis tibi sic respondere compellor. Ecclesiae nomen, ex
 ### EPISTOLA XLIV olim LIV. (Circa eumd. an.)
 
 
-[0224A] {#pl.141.0224a}
+[224A] {#pl.141.224a}
 EPISTOLA XLIV [ olim LIV]. (Circa eumd. an.)
 
 
-[0224B] {#pl.141.0224b}
+[224B] {#pl.141.224b}
 Venerando Remorum archipraesuli EBALO FULBERTUS Carnotensium humilis episcopus.
 Angustiae tuae compatiens Odonem comitem arguendo conveni: respondit tandem quod in te deliquerat emendare se velle, et, ad tollendam animi tui aegritudinem, adjuvare, quod maxime desideras, ut Remensis Ecclesia respiret ad pristinam dignitatem. Si haec tibi facere voluerit, recipere suadeo, ut quamprimum expeditus redeas ad officium tuum. Deinde suggero, etsi non indiges, ut ad pacem pauperum componendam tota mente satagas, quos sui reges et principes vehementer affligunt. Praeterea Beroldo episcopo referente audivi sic te moerore afflictum, ut curam gregis Domini relinquere velis. Quod ego acriter et amice redarguo, testans te, si hoc egeris, non fuisse pastorem. Vale memor mei peccatoris in orationibus tuis
 
 ### EPISTOLA XLV olim LV. (Circa an. eumd.)
 
 
-[0224C] {#pl.141.0224c}
+[224C] {#pl.141.224c}
 EPISTOLA XLV [ olim LV]. (Circa an. eumd.)
 Diligendo semper atque venerando Remorum archiepiscopo EBALO FULBERTUS Carnotensis humilis episcopus, communicare fontem intimae charitatis.
 De vestra bonitate, non de nostro merito confidentes, deprecamur, optime Pater, ut notum habere dignemini hunc charum nostrum nomine Hubertum, qui de patria sua causa discendae honestatis egressus, et apud nos aliquandiu demoratus, talem se nobis exhibuit, ut non minus quam frater uterinus amari et honorari meruerit. Nunc vero eadem causa permotus, monasterium beati Remigii, quod vestrum est, visitare disposuit: ubi si in aliquo fuerit indigus vestrae opis, sentiat quaesumus viscera pietatis. Vale.
@@ -423,7 +422,7 @@ De vestra bonitate, non de nostro merito confidentes, deprecamur, optime Pater, 
 ### EPISTOLA XLVI olim LVI. (Circa an. eumd.)
 
 
-[0224D] {#pl.141.0224d}
+[224D] {#pl.141.224d}
 EPISTOLA XLVI [ olim LVI]. (Circa an. eumd.)
 Venerabili archiepiscopo Rothomagensium ROB. FULBERTUS humilis episc. fideles orationes.
 Compatior tibi, sancte Pater insuper adversis quae indigne passus es, praesertim ab eo qui et se et sua tuae fidelitati debuerat. Super illo quoque doleo vehementer, fratre et coepiscopo nostro dum staret, in tanta nunc flagitiorum atque facinorum praecipitia lapso. Sed tibi, Pater, haec vel magna consolatio est, quia si [externa] abstulit, interiora non potuit. Habes enim ex Dei gratia charitatem qua ipsum errantem revoces; frenum canonicae districtionis, quo detrectantem coerceas; virgam, qua ferias: his utere competenter, donec absolutionem promeritus dicere tibi gaudeat: Virga tua et baculus tuus ipsa me consolata sunt (Psal. XXII, 4) . Vale.
@@ -431,18 +430,18 @@ Compatior tibi, sancte Pater insuper adversis quae indigne passus es, praesertim
 ### EPISTOLA XLVII olim LVII. (Circa an. eumd.)
 
 
-[0225A] {#pl.141.0225a}
+[225A] {#pl.141.225a}
 EPISTOLA XLVII [ olim LVII]. (Circa an. eumd.)
 Venerabili Leodicensium episc. ROGERIO 23 FULBERTUS Carnotensis omnia charitatis obsequia.
 
 
-[0225B] {#pl.141.0225b}
+[225B] {#pl.141.225b}
 Cum dispersas oves sollicite ac longi itineris labore quaeritis, laeti perpendimus, Pater, quod pastoris nomen negligentia non cassatis: de illa tamen ove quae in nostris pascuis observatur, fratrem A. subdiaconum loquor, securus esto, quia Dei gratia bene ruminat, et luporum insidias sagaciter cavet. Nec appelletis eum ultra militem fugitivum, quoniam accurate se praeparat ad debellanda coram Deo et nobis agmina vitiorum. Veniet autem ad vos quantocius poterit; sed si nostra humilitas invenire queat gratiam in oculis vestris, simpliciter exoramus ut nobis eum remittere ac vestris litteris commendare dignemini, ut praesentia ejus sit pignus vestrae charitatis erga nos, ac nostrae fidelitatis erga vos in perpetuum. Valete.
 
 ### EPISTOLA XLVIII olim LVIII. (Circa an. eumd.)
 
 
-[0225C] {#pl.141.0225c}
+[225C] {#pl.141.225c}
 EPISTOLA XLVIII [ olim LVIII]. (Circa an. eumd.)
 Venerando Lexoviensium pontifici ROGERIO FULBERTUS Carnotensis episcopus, salutem et fideles orationes.
 Presbyteri canonicorum nostrorum ex ecclesiis quas habent in episcopatu vestro venerunt ad nos, dicentes quod vos interdixistis eis ministerium suum, ideo quod de ipsis ecclesiis non ferunt vobis synodum 24 . Et nos quidem eam vobis jure solvendam esse non ignoramus: sed Tedoldus praepositus noster, ac vester servus, non bene rem intellexit hactenus, eo deceptus quod nulla ecclesiarum quas nostri canonici possident in episcopatu nostro obligata est hujusmodi debito, remittente videlicet antecessorum meorum piissima liberalitate. Sed ea quantalibet charitate fulta, quantalibet laude digna, vestro tamen juri minime praejudicat. Nunc itaque serenitati vestrae supplicamus ut concedatis eis officium suum agendi licentiam, paratis amodo aut vestram synodum vobis reddere, aut in usus fratrum nostrorum necessarios retinere, si charitati vestrae placuerit sanctorum patrum meorum supra memoratum remissionis exemplum observare. Si non merui ut causa mei aliquid faciatis, restat, spero, aliquando meritum iri opitulante gratia Christi. Valete, charissime Pater, et mementote mei in orationibus vestris.
@@ -450,7 +449,7 @@ Presbyteri canonicorum nostrorum ex ecclesiis quas habent in episcopatu vestro v
 ### EPISTOLA XLIX olim LIX. (Circa an. eumd.)
 
 
-[0226A] {#pl.141.0226a}
+[226A] {#pl.141.226a}
 EPISTOLA XLIX [ olim LIX]. (Circa an. eumd.)
 Venerabili Parisiorum episcopo FRANCONI FULBERTUS humilis sacerdos.
 Doleo super te, charissime, cum te a pristina virtute apostatare video. Olim apud me conquerebaris de tuo antecessore, qui sacrilega temeritate altaria laicis in beneficium dederat: nunc mihi suades ut ego similiter faciam. O coelum! o terra! quid clamem! aut quo tuis meritis digno modo te objurgare possim? Sed compesco nunc ferventes animi mei fluctus, donec te praesentialiter exquisitis increpationum tormentis excruciem. Vale interim.
@@ -458,7 +457,7 @@ Doleo super te, charissime, cum te a pristina virtute apostatare video. Olim apu
 ### EPISTOLA L olim LXI (Circa annum 1020.)
 
 
-[0226B] {#pl.141.0226b}
+[226B] {#pl.141.226b}
 EPISTOLA L [ olim LXI] (Circa annum 1020.)
 Sancto et venerab. archiepiscopo LEUTHERICO FULBERTUS episcopus de virtute in virtutem progredi.
 De Guidone excommunicato nostro nos appellas, reverende Pater, dicens quod episcopali se velit examinari judicio, et ecclesiastica satisfactione purgari. At nos precem tuam seu verba minime parvipendentes, tibi respondemus nos ejus libenter misereri velle, sed examinationem ejus ultra non curare. Apud nos enim jam de ipso sicut de manifesto reo optime factum est episcopale, hoc est canonicum ac decretale judicium, dum illum secundum auctoritatem canonum ac decreta sanctorum Patrum excommunicavimus. Dicimus autem illum manifeste reum propter rationes subscriptas. Primoque quia causa cupiditatis ejus, fratris ac matris quoque ipsius, occisus est immerito noster subdecanus. Deinde quia scivit insidias illi praetendendas, nec mihi patefecit. Tertio quod insidiatores ejus, quos disturbare potuit, non disturbavit, sed et praesentia sua domum ex qua sanctae Ecclesiae nostrae servire debuerat, eis receptandis dolose vacuam fecit. Quarto quod malo ejus consensit. His itaque modis nobis aperte reus comprobatur: unde vocatus et per sex menses exspectatus, dum confessionis ac poenitentiae remedia a nobis quaerere distulit, jure meritam excommunicationis sententiam pertulit. Cum ergo contradictis irrefragabilibus scilicet causis, plures enim earum vere testes existunt, parati quemlibet resistentem convincere; cum ille, inquam, propter has causas indubitabili crimine teneatur obnoxius, quis curet examinationem ejus? An quia manifesta culpa examinari egeat? an forte crederetur examinatus, si culpam se non habere pejerando culpam accumularet? sed ut scientes aliquem pejerare sinant, ab animo sacerdotum religio prohibet. Jam vero tam evidens peccatum quae purgatio maneat, nisi confessio et poenitentia? Hanc si expeteret, audiens extra civitatem sibi infestam me esse, propter amorem Dei, cujus misericordiae me commonefecisti, adhuc apud me locum ejus reperiret, atque haec ei forsitan aliquando absolutionem pareret. Quod si hoc noluerit, quando tu consilium statueris de majoribus et utilioribus tractaturus, cum illis et haec recensurus, adero tecum si mandaveris. Et si quid in illum actum est, bene stat, astipulatione tua nitatur; sin minus, corrigatur. Vale.
@@ -466,7 +465,7 @@ De Guidone excommunicato nostro nos appellas, reverende Pater, dicens quod episc
 ### EPISTOLA LI olim LXII bis . (Anno 1020 aut 1021.)
 
 
-[0227A] {#pl.141.0227a}
+[227A] {#pl.141.227a}
 EPISTOLA LI [ olim LXII bis ]. (Anno 1020 aut 1021.)
 Venerabili Aurelianorum episcopo THEODERICO FULBERTUS Carnotensis sacerdos obsequium dilectionis sine fuco dissimulationis.
 Gratulor diligentiae tuae, licet inter multa adversantia sua strenue capessenti, me quoque de negotiis ad me pertinentibus amice commonenti. At ego commonitionem tuam benigne suscipio; in caeteris quidem quae mihi scripsisti libenter tibi, prout decuerit et tempus erit, obtemperaturus. De processione vero Ecclesiae nostrae ad vestram fieri solita clericos nostros conveniens, audivi ab eis quod optime noveram, et teipsum aequo animo concredere volo: videlicet quod damnatis 25 incendio, et ad Ecclesiae restaurationem inhiantibus, aliisque plurimis miseriis valida necessitate occupatis, processio non sit ad praesens facilis; successu vero prosperae facultatis, cum magno gaudio ac debita devotione se illam facturos. Vale cum beatissimo clero et grege tibi commisso, cohortans eos orare Deum ut liberet nos ab adversis nostris.
@@ -474,7 +473,7 @@ Gratulor diligentiae tuae, licet inter multa adversantia sua strenue capessenti,
 ### EPISTOLA LII olim LXIII. (Circa an. eumd.)
 
 
-[0227C] {#pl.141.0227c}
+[227C] {#pl.141.227c}
 EPISTOLA LII [ olim LXIII]. (Circa an. eumd.)
 Dilectissimo fratri et coepiscopo suo THEODERICO FULBERTUS.
 Illatam vobis injuriam vere meam facio, compassionis affectu, in eos qui sacro ordini fecere contumeliam zelo fervens: sed nec vobis utile esse video nec mihi tutum, ut zelus noster ad vindictam excommunicationis erumpat. Exspectandum, et commonitoriis utendum esse reor, donec illos aut poenitentia corrigat, aut summi judicis sententia multet. Vale.
@@ -483,7 +482,7 @@ Illatam vobis injuriam vere meam facio, compassionis affectu, in eos qui sacro o
 EPISTOLA LIII [ olim LXIV]. (Circa an. eumd.)
 
 
-[0227D] {#pl.141.0227d}
+[227D] {#pl.141.227d}
 Venerabili coepiscopo suo ODOLRICO FULBERTUS.
 De causa unde simplicitatem nostram consulere voluistis, in sexto libro Capitulorum nonagesimo primo ita scriptum invenimus. Si vir et mulier conjunxerint se in matrimonio, et postea dixerit mulier de viro non posse nubere cum eo; si poterit probare quod verum sit, accipiat alium, eo quod juxta Apostolum non potuit illi reddere vir suus debitum. De profectione autem nostra ad Sanctum Hilarium, praefixum adhuc terminum non habemus. Vivite feliciter in Christo Jesu Domino nostro. Vale.
 
@@ -491,14 +490,14 @@ De causa unde simplicitatem nostram consulere voluistis, in sexto libro Capitulo
 EPISTOLA LIV [ olim LXXXV]. (Circa annum 1020).
 
 
-[0228A] {#pl.141.0228a}
+[228A] {#pl.141.228a}
 In perpetuum diligendo domino suo regique ROBERTO FULBERTUS sacerdos.
 Quaeso, domine mi, ne indignanter accipias quod tibi proxima Dominica Parisiis non occurri. Scias enim pro certo quod nuntii fefellerunt me, dicentes te illuc ipso die non adfore, sed propter ordinationem cujusdam episcopi me vocari, quem omnino non noveram, nec sacratam tuam nec epistolam archipraesulis mei de ordinatione ipsius acceperam. Unde, si quid delicti penes me est, seductus sum aliena fallacia. Facilis tamen debet esse remissio apud regiam pietatem, cum etiam apud forenses judices status sit hujusmodi venialis. In toto corde meo diligo te; ne repellas me a mandatis tuis. Vale.
 
 ### EPISTOLA LV olim LXXXVII. (Anno 1020 aut 1021.)
 
 
-[0228B] {#pl.141.0228b}
+[228B] {#pl.141.228b}
 EPISTOLA LV [ olim LXXXVII]. (Anno 1020 aut 1021.)
 Dilectissimo domino suo regi Francorum ROBERTO FULBERTUS humilis episcopus sanctae virtutis augmentum.
 Si nobis omnes pervagandae facultates simul cum voluntate suppeterent, interesset vestrae pietatis levitatem nostram arguere, et ad nostrae ccclesiae quae destructa est restaurationem assiduam revocare. Nunc vero cum omnes ejusmodi facultates desint, et nos ad assiduitatem necessitudo magna coerceat, quomodo sapientiae vestrae dignum videri possit ut vel nos vel clerum nostrum de qualibet longa processione commoneat. Sustinete potius, sancte Pater, sustinete imbecillitatem nostram, supplete indigentiam nostram, ut Deus omni bono refocillet charam animam vestram. Valete regaliter 26 .
@@ -506,7 +505,7 @@ Si nobis omnes pervagandae facultates simul cum voluntate suppeterent, interesse
 ### EPISTOLA LVI olim LXXXVIII. (Circa annum 1020.)
 
 
-[0228C] {#pl.141.0228c}
+[228C] {#pl.141.228c}
 EPISTOLA LVI [ olim LXXXVIII]. (Circa annum 1020.)
 Benignissimo domino suo regique ROBERTO FULBERTUS humilis sacerdos si qua potest orationis suffragia.
 Ex parte celsitudinis vestrae dictum est nobis quod domnum Franconem Parisiensi Ecclesiae dare vultis episcopum, et ad hoc peragendum nostrae humilitatis habere favorem. Nobis autem videtur quia, si episcopus de quo agitur aptus est clericus, est optime litteratus, et ad sermonem faciendum agilis: in qua re omnes episcopos decet esse, non minus quam in operatione potentes atque disertos. Unde, si hoc fieri posse canonice domni archiepiscopi Senonensis et coepiscoporum nostrorum probavit sagacitas, nostrum etiam, qui de hac discussione appellati non fuimus, habetis assensum. In nullo enim quod bonum sit, coram Domino vestrae voluntati nitimur contraire. Vigeat excellentia vestra.
@@ -514,7 +513,7 @@ Ex parte celsitudinis vestrae dictum est nobis quod domnum Franconem Parisiensi 
 ### EPISTOLA LVII olim XC. (Anno 1020.)
 
 
-[0228D] {#pl.141.0228d}
+[228D] {#pl.141.228d}
 EPISTOLA LVII [ olim XC]. (Anno 1020.)
 Dilectissimo domino suo ROBERTO FULBERTUS episcoporum humillimus consilium et fortitudinem a Domino.
 Cum praesentia mea nequeo, saltem litteris te reviso, mi domine, sciscitans de fortunis tuis, et exponens aliqua eorum quae geruntur in partibus nostris. Carnotenses adhuc plerosque detineo, ne in tuum nocumentum erumpant. Sed Hereb. et Gaufr. nullo interdicto refrenare potui. Faciunt tibi mala quae possunt, minantur quae non possunt. Virtus Altissimi conterat et disperdat superbiam illorum! Quidam autem vernaculi tui, qui ab eisdem malefactoribus injuriam passi sunt, Martinus scilicet de Villeri monte et filii ejus, iram suam retorquent in terram Sanctae Dominae nostrae, diripientes fruges et caetera bona nostra, quae in vicinia sua sunt. Nos vero inulta haec patimur propter te, exspectantes et deprecantes justitiam tuam. Sunt haec et alia multa, mi domine, quae me nimis angustiant; satis enim oneri esse videbatur adversa corporis valetudo. Sed tamem illud aegrius tolerabam, quod res Ecclesiae in superfluorum domesticorum victualia sic expendere compellebar ex prava consuetudine praedecessorum meorum, ut officium hospitalitatis et eleemosynae, sicut mea interest, administrare non possem. Nunc autem res ipsas, quantulae erant, passim inimici diripiunt. Additur his malis incendium Ecclesiae nostrae 27 . Quoniam cum unde restaurem, sicut decet, non habeo, mihi quoque necessarios sumptus indulgeri detrecto. His itaque et pluribus aliis difficultatibus circumventus, quas vel pudoris lex vel brevitatis enumerare vetat, multa mecum agito; non ut aerumnas in hac vita evadere coner, quod est impossible, sed ut aliquo labore quamvis arduo valeam restaurandae Ecclesiae opem ferre. Hujus vero consultationis meae finem tibi domino meo revelatum iri disposui, cum Deus dederit tui opportunitatem alloquii. Valete perenniter.
@@ -522,19 +521,19 @@ Cum praesentia mea nequeo, saltem litteris te reviso, mi domine, sciscitans de f
 ### EPISTOLA LVIII olim CI. Anno 1020.
 
 
-[0229C] {#pl.141.0229c}
+[229C] {#pl.141.229c}
 EPISTOLA LVIII [ olim CI]. Anno 1020.
 Glorioso duci Aquitanorum GUILLIELMO FULBERTUS episcopus orationis suffragium.
 De forma fidelitatis aliquid scribere monitus, haec vobis quae sequuntur breviter ex librorum auctoritate notavi. Qui domino suo fidelitatem jurat, ista sex in memoria semper habere debet: Incolume, tutum, honestum, utile, facile, possibile. Incolume, videlicet, ne sit domino in damnum de corpore suo. Tutum, ne sit ei in damnum de secreto suo, vel de munitionibus per quas tutus esse potest. Honestum, ne sit ei in damnum de sua justitia, vel de aliis causis quae ad honestatem ejus pertinere videntur. Utile, ne sit ei in damnum de suis possessionibus. Facile vel possibile, ne id bonum, quod dominus suus leviter facere poterat, faciat ei difficile: neve id, quod possibile erat, reddat ei impossibile. Ut autem fidelis haec nocumenta caveat, justum est, sed non ideo sacramentum meretur, non enim sufficit abstinere a malo, nisi fiat quod bonum est.
 
 
-[0230A] {#pl.141.0230a}
+[230A] {#pl.141.230a}
 Restat ergo, ut in eisdem sex supradictis consilium et auxilium domino suo fideliter praestet, si beneficio dignus videri vult, et salvus esse de fidelitate quam juravit. Dominus quoque fideli suo in his omnibus vicem reddere debet. Quod si non fecerit, merito censebitur malefidus: sicut ille, si in eorum praevaricatione vel faciendo vel consentiendo deprehensus fuerit, perfidus et perjurus. Scripsissem vobis latius, si occupatus non essem cum aliis multis, tum etiam restauratione civitatis et Ecclesiae nostrae quae tota nuper horrendo incendio conflagravit. Quo damno etsi aliquantisper non moveri non possumus, spe tamen divini atque vestri solatii respiramus.
 
 ### EPISTOLA LIX olim XVI. (Circa annum 1021.)
 
 
-[0230B] {#pl.141.0230b}
+[230B] {#pl.141.230b}
 EPISTOLA LIX [ olim XVI]. (Circa annum 1021.)
 Piissimo duci Aquitanorum GUILLELMO FULBERTUS humilis episcopus.
 Non est mirum, serenissime princeps, si quid moveris animo contra me, de hoc quod sapientissimo ac sanctissimo Patri nostro Hilario tibique debita servitia non rependo. Magnam enim honorificentiam exhibuisti, largosque dedisti munificentiae fructus, pro quibus nihil praesentis emolumenti recepisse videris. Sed est quod te reconfortare plurimum potest, hoc videlicet quod tuas gazas in ecclesiae Beatae Mariae restaurationem expensas, non solum integras, verumetiam multiplicatas ab ipsa recipies. Ex parte vero mea, quamvis perexilis portio mercedis aestimari possit, tamen quidquid sum et possum tuum est. Si autem de malitia saeculi ortae difficultates meum iter impediunt, ut frequentare non possim, et dilationes meas exspectare taedet, fac, benignissime atque dilectissime princeps, de illa dignitate quam mihi commiseras, quidquid animae tuae beneplacitum fuerit, certo sciens quod ea causa benevolentiam meam erga te nunquam senties imminutam. Caetera quaedam, quae scribere nolui, legato vestro, domino videlicet Raimone referente cognosces. Vale.
@@ -542,18 +541,18 @@ Non est mirum, serenissime princeps, si quid moveris animo contra me, de hoc quo
 ### EPISTOLA LX olim XVIII. (Anno 1021, al. 1024.)
 
 
-[0230C] {#pl.141.0230c}
+[230C] {#pl.141.230c}
 EPISTOLA LX [ olim XVIII]. (Anno 1021, al. 1024.)
 Claro suo HILDEGARIO FULBERTUS humilis episcopus.
 
 
-[0230D] {#pl.141.0230d}
+[230D] {#pl.141.230d}
 Scio te, fili, meum desiderare adventum, sed retardant templi restauratio, mandata regis, praedonum instantia, messivae feriae, Lemovicensis episcopi causae pacandae difficultas, via scrupulosa. Aegre fero moras meas, satiusque mihi fuisset rem S. patris Hilarii non suscepisse curandam, quam tali modo tractare. Sed hac consolatione respiro, quia quod potes, vice mea facis. Precor ergo ut propositum urgeas strenue tam in spiritualibus quam in singularibus agens. Si Robertum praepositum indiligenter villicari nosti, fer causam ad notitiam ducis nostri (Aquitaniae), ut ejus arbitratu vel corrigatur vel mutetur. Saluta charos nostros R. Hu. Dur. et alios tam clericos quam laicos. Frater Thedoldus obiit, frater Ebrardus monachus evasit scholarum ferulam, et cancellarii tabulas tibi servo, bona parans, meliora devovens; tu quoque, pro nobis orans, feliciter vale.
 
 ### EPISTOLA LXI olim XXXVII. (Circa annum 1021.)
 
 
-[0231A] {#pl.141.0231a}
+[231A] {#pl.141.231a}
 EPISTOLA LXI [ olim XXXVII]. (Circa annum 1021.)
 Dilectissimo patri et coepiscopo suo GUIDONI FULB. orationis suffragium.
 Rogamus charitatem vestram pro his servis Ecclesiae nostrae qui sub vestra potestate degunt, ut eis patrocinari dignemini, et ut nobis constituatis terminum post octavas beati Martini, quando et ubi nostri legati possint occurrere vobis, ad definiendam causam eorum, quae propter obitum antecessoris vestri [Rodulfi] indefinita remansit Rogamus etiam ne nobis scripto significare gravemini, cur Sylvanectis non fuerit sacratio vestra. Vale.
@@ -561,7 +560,7 @@ Rogamus charitatem vestram pro his servis Ecclesiae nostrae qui sub vestra potes
 ### EPISTOLA LXII olim XXXVIII. (Anno 1021.)
 
 
-[0231B] {#pl.141.0231b}
+[231B] {#pl.141.231b}
 EPISTOLA LXII [ olim XXXVIII]. (Anno 1021.)
 Egregie dilecto coepiscopo suo GUIDONI, FULBERTUS.
 Amor justitiae, qui tuam, pater, animam imbuit a nativitate, fecit eam inoffensam, et ab excessibus cautam. Cujus rei fidem cum ex aliorum dictis, tum ex litteris tuis evidenter accepi. Sed ab ordinatione Ebali Remensis archiepiscopi non valde tibi metuendum puto esse, si est, ut dicitur, ab infantia Christianus, sano sensu sacris litteris eruditus, sobrius, castus, amator pacis et dilectionis, nullo crimine, nulla infamiae nota turbatus, tandemque a clero et populo suae civitatis electus. Magni etenim viri, ut optime nosti, Ambrosius Mediolanensis et Germanus Antissiodorensis, aliique nonnulli, quia tales in laico habitu exstiterunt, subito nobis sancti praesules exierunt. Domnus vero papa, cujus animadversionem te revereri significasti, non est quod tibi merito debeat succensere, si te graviter collapsae sanctae Remensi Ecclesiae aliquam spem resurrectionis audierit providisse. Vale in perpetuum memor mei vere fidelis tui. Illi quoque valeant, qui tuam memoriam mihi commendaverunt.
@@ -569,18 +568,18 @@ Amor justitiae, qui tuam, pater, animam imbuit a nativitate, fecit eam inoffensa
 ### EPISTOLA LXIII olim LXXIX. (Circa annum 1021).
 
 
-[0231C] {#pl.141.0231c}
+[231C] {#pl.141.231c}
 EPISTOLA LXIII [ olim LXXIX]. (Circa annum 1021).
 
 
-[0231D] {#pl.141.0231d}
+[231D] {#pl.141.231d}
 FULBERTUS episcoporum humillimus HILDEGARIO suo salutem.
 Absentia tua saepe commemorat quam necessarius eras praesens. Sed hoc me consolor quod obsequia tibi delegaverim, qui sis dignus recipere, et utrumque remunerare paratus. Spero enim ut mihi quoque de tuis benemeritis, si qua Deo dante fuerint, aliqua tecum mercedis portiuncula cedat. Opitulabor itaque ad bene promerendum ex animo. Sed veniendi ad vos diem statuere dubito, quia et ibi victualia mihi puto deesse, et in mea dioecesi multis occupor. Fac tu interim quod te facere opto et credo: lectioni, orationi, et eruditioni fratrum operam tuam cum alacritate divide, animae simul et corporis curam gerens; ne propter secundi lassitudinem primae vigor evanescat. De re sancti patris Hilarii et nostra fideliter disponenda scio te non indigere monitis, dummodo fures caveas. Vestes et caetera ornamenta ecclesiae, quae lavari volunt, procura, ut festa paschalia suo candore venustent. Laurus nostra et totum pomarium gaudeant suo cultu. Vinitorem quoque et agricolam te esse memineris. De vario numero psalmorum qui adjiciuntur a quibusdam in tempore jejunii per singulas horas canonicas, in fine, post orationem Dominicam et capitula quae sequuntur, regulam non invenio. Psalmi quidem meo arbitratu superflui essent, nisi eos tutaret psalmistarum devotio. Finitis autem capitulis, post orationem Dominicam, ubi dicitur: Domine, exaudi orationem meam, statim esset subdenda oratio, quae ex libro Sacramentario recitatur. Patere tamen Ecclesiam retinere suum usum ad praesens. De significatione clericalis ornatus Amalaricus sic breviter: Desideramus recapitulare omnem armatum clericorum. Caput clerici in superiore parte discoopertum. Mens est, ubi est Dei imago. In inferiore parte circumdatum capillis, quasi aliquibus de praesenti necessitate. Amictus est castigatio vocis. Alba caeterorum inferiorum sensuum, praesidente magistra ratione, et interius per disciplinam continentiae constringente, quasi quodam cingulo, voluptatem carnis. Calceamenta, prohibitio pedum ad malum festinare. Sandalia ornatus ad iter praedicatoris, qui coelestia non debet abscondere neque terrenis inhiare. Secunda tunica, opera mentis sunt. Casula, opera corporis pia. Stola jugum Christi, quod est Evangelium. Dalmatica diaconi, id est ministri, cura proximorum est. Sudarium piae et mundae cogitationes, quibus detergimus molestias animi ex infirmitate corporis. Pallium archiepiscopale torques devotissimae praedicationis, et in Veteri Testamento et in Novo. Hactenus Amalarius. Mitto tibi Cyprianum, Porphyrium, et Vitas Patrum cum psalterio, ut petisti. Moneo etiam ut cum Donatum construxeris, nihil admisceas ineptae levitatis, ut sit causa joci, sed omnia seria. Spectaculum enim factus es, cave. Vide etiam ne tuae asseclae medialis nuditate laborent. Saluta mihi fratres nostros in Domino, et tute vale. Presbytero benedicenti os non alligabis, nisi ex praecepto episcopi sui; quod oblitus fueram: prohibetur tamen Agathensi canone.
 
 ### EPISTOLA LXIV olim LXXX. (Anno 1021, al. 1024.)
 
 
-[0232D] {#pl.141.0232d}
+[232D] {#pl.141.232d}
 EPISTOLA LXIV [ olim LXXX]. (Anno 1021, al. 1024.)
 FULBERTUS humilis episcopus fratri HILDEGARIO.
 Dic charissimo nobis principi Guilielmo perpetuam felicitatem cum orationibus, ex parte nostra, et totius cleri ac populi nostri, propter eleemosynam quam misit ad restaurationem ecclesiae nostrae. Deinde vero nos praedicasse publice, sicut ipse mandavit, virtutem Dei per meritum sancti Joannis ostensam in districtione Gausberti, cum exsultatione et gaudio omnium qui audierunt. Monuisse quoque Bituricensem archiepiscopum per quemdam monachum suum, ut sese pacare non negligat cum ipso domino Guillelmo et episcopis ejus, priusquam sibi exinde scandalum oriatur. Tibi etiam misisse sibi exponendas sententias Bacharii, Bedae, et Rabani, de fine Salomonis, unde fecerat quaestionem. Sed et de praebenda quae vacat, sicut et de omni bono, voluntati ejus me praebere consensum. Praeterea scias me, propter te, magistro S. veniam indulsisse. Caeterum Tigrinus submonebat, ut mitterem vobis aliquem procuratorem ad colligendas fruges; sed ego totum hoc curae tuae committo, te exercitans illum probans. Adjutorem scholarum nolo tibi mittere, qui nondum assecutus sit maturitatem aetatis et gravitatem morum. Utere interim clientelae tuae qualicunque subsidio, donec causam communi consilio pertractemus. Vale.
@@ -588,14 +587,14 @@ Dic charissimo nobis principi Guilielmo perpetuam felicitatem cum orationibus, e
 ### EPISTOLA LXV ( olim LXXXI. (Circa an. eumd.)
 
 
-[0233B] {#pl.141.0233b}
+[233B] {#pl.141.233b}
 EPISTOLA LXV ( olim LXXXI]. (Circa an. eumd.)
 Cum audio te facere quod debes, laetor, quamvis trepidem de futuris. Unde summam bonitatem deprecans, ut te dignetur regere, te quoque moneo ut habenis praeceptorum ejus obtemperare memineris. Iterum dico vale. Bacharii insertam invenies sententiam. Bedae et Rabani quorum tamen trium sententias hic quoque subnotare non piguit. Bacharius ait: « Salomon ille mirabilis, qui meruit astrui Domino, sapientiae copulari, in alienigenarum mulierum incurrit amplexus, et in vinculo libidinis laqueatus etiam sacrilegii errore se polluit, quando simulacrum Chamos Moabitarum idoli fabricavit. Sed quia per prophetam culpam erroris agnovit, nunquid misericordiae coelestis est extorris? At forsitan dicas: Nusquam eum in canone lego poenituisse, neque misericordiam consecutum. Non ambigo, frater, de poenitentia ejus, quae non inscribitur publicis legibus. Et fortasse ideo acceptabilior judicatur, quia non ad faciem populi, sed in secreto conscientiae Domino teste poenituit. Veniam autem ex hoc consecutum esse agnoscimus, quia cum solutus fuisset a corpore, sepultum illum inter regum Israelitarum corpora Scriptura commemorat: quod tamen alibi peccatoribus regibus abnegatum esse cognoscimus, qui usque in finem vitae suae in propositi perversitate manserunt; et ideo quia inter reges justos meruit sepeliri, non fuit alienus a venia. Veniam autem ipsam sine poenitentia non potuit promereri. » Beda in opusculo super lib. Regum capitulo XXXIX, praemissis paucis, ait: « Ubi hoc quoque, ni fallor, palam ostenditur, quod utinam non ostenderetur! quia videlicet Salomon de commisso idololatriae scelere nunquam perfecte poenituit. Nam si fructus poenitentiae dignos faceret, satageret ante omnia ut idola quae aedificaverat de civitate sancta tollerentur, et non in scandalum stultorum quae ipse cum fuisset sapiens erronee fecerat quasi sapienter ac recte facta relinqueret. » Rabanus sic sub persona Isidori in expositione ejusdem libri: « Jam porro de aliis operibus Salomonis quid dicam, quem vehementer arguit sancta Scriptura et damnat, nihilque de poenitentia ejus vel in eum indulgentiae Domini omnino commemorat. Nec prorsus occurrit quod saltem in allegoria bene significet, haec est flenda submersio. »
 
 ### EPISTOLA LXVI olim LXXXII. (Circa an. eumd.
 
 
-[0234A] {#pl.141.0234a}
+[234A] {#pl.141.234a}
 EPISTOLA LXVI [ olim LXXXII]. (Circa an. eumd.
 FULBERTUS humilis episcopus H. suo salutem.
 Diu sustinui sperans te esse venturum, ut dixeras. Unde jam nimia dilatione commotus arguo apud te solum. Cur enim te mendacem mihi et ingratum exhibuisti, cum tibi dulce esse debuisset paratos si qui forent de venatione tua cibos te patri inferre, ut aliquam benedictionem merereris accipere. Noli jam morari diutius, si gaudere vis de humili gratia nostra. Vale et veni, aut rescribe mihi quid pro certo sperare debeam de te.
@@ -603,7 +602,7 @@ Diu sustinui sperans te esse venturum, ut dixeras. Unde jam nimia dilatione comm
 ### EPISTOLA LXVII olim LXXXIII. (Circa an. eumd.)
 
 
-[0234B] {#pl.141.0234b}
+[234B] {#pl.141.234b}
 EPISTOLA LXVII [ olim LXXXIII]. (Circa an. eumd.)
 FULBERTUS Carnotensium humilis episcopus, R. sanctae Ecclesiae Aurelianensis oeconomo.
 Quod me scribere mones utilia clerico quodque de scientia magnipendis, facis amice, facis ut Christianae philosophiae cultor, invidiae purus. Ego vero, etsi ignarus mei moduli, non praesumo grandia, tamen memor in quo parere possum, exhortationi sanctae deesse non volo. Scripsi itaque sicut monuisti, quid mihi videatur agendum de presbytero illo qui missas celebrare et non communicasse compertus est, in hunc modum. Videtur namque diligenter inquirenda esse causa, qua sacrosanctam communionem subterfugerit, videlicet utrum haeretica infidelitas sit, an timor ex conscientia plane mortalis criminis, an timor ex conscientia ebriositatis aut libidinis. Quae quidem miseri sacerdotes mortalia peccata esse aut nesciunt aut scire dissimulant, remordente tamen conscientia mala; an sit taedium ex multa celebratione missarum; an timor indiscretus quo pusillanimes afficiuntur interdum pro levibus culpis; an morbus rheumatizantis et nauseantis stomachi; an passio cerebri mentem laedens. Si ergo infidelitas in causa inventa fuerit, aut aliud plane mortale crimen, deponendus est auctoritate canonica usque ad legitimam satisfactionem. Si autem appetitus ebriositatis aut libidinis, quando quidem et ipsae mortiferae sunt, ab officio removendus est, et tandiu abstinentia castigandus est, quousque, relicto vitio et per Dei gratiam superato, revocari videatur idoneus. At si ex frequenti missarum celebratione taedium, ita corripiendus, et per annum integrum a communione pellendus, sicut seriptum est in concilio Toletano XIII, capitulo 5. Si vero indiscretus timor de levi culpa, castigandus esse videtur cum pietate, sicut legitur in Capitulario, lib. I, capitulo 6. At si praenotata passio stomachi, vel cerebri fuerit in causa, quiescere debet a ministerio, donec recuperet sospitatem. Si autem praeter supradicta aliud aliquid in causa inventum fuerit, ex ipsorum comparatione per ratiocinationem facile tractabitur. His breviter assignatis salveto in Domino Jesu Christo, vir optime, qui me multosque alios jugiter et interrogas, et dum prudenter interrogas, bene doces. Vale.
@@ -611,7 +610,7 @@ Quod me scribere mones utilia clerico quodque de scientia magnipendis, facis ami
 ### EPISTOLA LXVIII olim LXXXIV. Circa an. eumd.)
 
 
-[0235A] {#pl.141.0235a}
+[235A] {#pl.141.235a}
 EPISTOLA LXVIII [ olim LXXXIV]. Circa an. eumd.)
 Benignissimo atque dilectissimo domino suo ROBERTO, FULBERTUS Dei gratia Carnotensium sacerdos.
 Cognita benigna voluntate vestra consilioque prudentiae vestrae comperto, quia sanum est, ut solet, voluntati obsequor, consilio acquiesco, et iter institutum 28 ad praesens omittens, in tempus a vobis constitutum differo peragendum, si annuerit Deus. Si ergo de justitia, de pace, de statu regni, de honore Ecclesiae vultis agere, ecce habetis me parvum satellitem pro viribus opitulari paratum. Vale.
@@ -619,7 +618,7 @@ Cognita benigna voluntate vestra consilioque prudentiae vestrae comperto, quia s
 ### EPISTOLA LXIX olim XCVII. (Anno 1021.)
 
 
-[0235B] {#pl.141.0235b}
+[235B] {#pl.141.235b}
 EPISTOLA LXIX [ olim XCVII]. (Anno 1021.)
 Nobilissimo regi Danomarchiae CNUTO, FULBERTUS Dei gratia Carnotensium episcopus cum suis clericis et monachis orationis suffragium.
 Quando munus tuum nobis oblatum vidimus, sagacitatem tuam et religionem pariter admirati sumus: sagacitatem quidem, quod homo nostrae linguae 29 ignarus longoque a nobis terrae marisque intervallo divisus, non solum ea quae circa te sunt strenue capessas, sed etiam ea quae circa nos diligenter inquiras; religionem vero, cum te, quem paganorum principem audieramus, non modo Christianum, verum etiam erga ecclesias atque Dei servos benignissimum largitorem agnoscimus. Unde gratias agentes Regi regum, ex cujus dispositione talia descendunt, rogamus ut ipse regnum tuum in vobis prosperari faciat, et animam tuam a peccatis absolvat per aeternum et consubstantialem sibi unigenitum Christum Dominum nostrum in unitate Spiritus sancti. Amen. Vale, memor nostri, non immemor tui.
@@ -627,7 +626,7 @@ Quando munus tuum nobis oblatum vidimus, sagacitatem tuam et religionem pariter 
 ### EPISTOLA LXX olim XCVIII. (Circa an. eumd.)
 
 
-[0235C] {#pl.141.0235c}
+[235C] {#pl.141.235c}
 EPISTOLA LXX [ olim XCVIII]. (Circa an. eumd.)
 Nobili comiti S., FULBERT. Dei gratia Carnotens. episcopus, fideles orationes.
 Si in eligendo vestrae civitatis episcopo regulariter ageretis, suffragium nostrae humilitatis non deforet juxta modum rationis. Nunc autem palatinus aut publicus rumor est, quod ille clericus quem eligere vultis, favorem vestrum sit aucupatus promissionum sibilis et pecuniae visco. Dicunt etiam quod sine jussu regis, et consensu episcoporum comprovincialium, aedes et rem episcopalem invaserit. Quae si sint vera, non sunt regularia: nec me vel vobis, vel aliis contra jus et fas opitulari oportet. Valete.
@@ -635,40 +634,40 @@ Si in eligendo vestrae civitatis episcopo regulariter ageretis, suffragium nostr
 ### EPISTOLA LXXI olim CII. (Anno 1021.)
 
 
-[0235D] {#pl.141.0235d}
+[235D] {#pl.141.235d}
 EPISTOLA LXXI [ olim CII]. (Anno 1021.)
 
 
-[0236A] {#pl.141.0236a}
+[236A] {#pl.141.236a}
 Clarissimo duci Aquitanorum GUILLELMO FULBERTUS episcopus, utile et honestum.
 Gauderem, dilectissime princeps, ad dedicationem vestram devotus occurrere, nisi me Ecclesiae nostrae nullo modo negligenda necessitas detineret. Gratia namque Dei cum adjutorio vestro cryptas nostras pervolvimus, easque priusquam hiemalis inclementia laedat cooperire satagimus. Volo autem vos scire, quod litterae, quas priores episcopo Azelino misistis, regi relatae sunt: qui etiam valde contristatus est de sua vilitate, quam ibi scriptam invenit. Fecissetque Bituricensis episcopus juxta consilium nostrum, ut ait, de Lemovicensi episcopo, nisi eum regulariter irae formido detineret. Sed quia rex proximo rugitu, ut dicitur, venire habet in silvam Legium 30 , quae vicina est, ut scitis, monasterio sancti Benedicti, ego quoque, Deo favente, illuc ire disposui, sciturus quales inveniam erga vos et regem et archiepiscopum, vel quales reddere possim. Et quod interim effecero, aut ipse vobis referam, aut litteris innotescam Vale feliciter.
 
 ### EPISTOLA LXXII olim CIII). (Anno 1021.)
 
 
-[0236B] {#pl.141.0236b}
+[236B] {#pl.141.236b}
 EPISTOLA LXXII [ olim CIII). (Anno 1021.)
 Dilectissimo semperque diligendo domino et duci Aquitanorum GUILLELMO, FULBERTUS Carnotensium humilis episcopus, in hac vita se et sua omnia, in altera gaudia sempiterna.
 
 
-[0236C] {#pl.141.0236c}
+[236C] {#pl.141.236c}
 Doleo, vir optime, quod nuper in conventu regis atque nostro loquendi tecum opportunitatem non habui, non de saeculari negotio, sed de loco sancti Patris Hilarii, cujus rectores nos esse bonitas tua voluit, sed hujus temporis malitia non permittit. Mando itaque tibi, et precor absens id quod tunc praesens intimare volebam, videlicet, ut secundum beneplacitum cordis tui constituas tibi alium thesaurarium et capitiarium de bonis clericis qui sunt in tua vicinia, quos via longa et periculosa non disturbet ab officio, sicut me et meos hactenus disturbavit. Nec me putes, obsecro, ita pravum, ut propter hoc tibi videar minus esse fidelis. Agnosco enim me perpetuum debitorem esse fidelitatis animae tuae et corpori, propter benignitatem quam mihi immerito exhibuisti Unde certo scias, quia si tibi aut populo tuo mei ministerii necessitas immineret, et hoc mihi mandare dignum duceres, subvenirem tibi Deo duce, si non possem aliter, vel in habitu pauperis peregrini. Precor autem bonitatem tuam, ut Raimoni relevare digneris damnum quod pertulit in servitio nostro. Vale nunc et semper, piissime atque benignissime: ego vero nunquam obliviscar te.
 
 ### EPISTOLA LXXIII olim CIV. (Circa annum 1022.)
 
 
-[0236D] {#pl.141.0236d}
+[236D] {#pl.141.236d}
 EPISTOLA LXXIII [ olim CIV]. (Circa annum 1022.)
 
 
-[0237A] {#pl.141.0237a}
+[237A] {#pl.141.237a}
 Nobilissimo ac piissimo duci Aquitanorum GUILLIELMO, FULBERTUS Dei gratia Carnotensium episcopus, salutem et orationum fidelia.
 Vestram, optime princeps, erga me benevolentiam expertus sum, cunctis amicorum meorum benevolentiis affectu mihi dulciorem, effectu quoque utiliorem. Nam alii quidem amici mei vix parem aliquando meritis meis vicem rependunt. Vobis autem me licet immerentem gratuitis beneficiis accumulare mira charitatis abundantia placet. Jam fere tertio anno praeterito quod sic agitis, erubescerem munera vestra gratis suscepisse. Incertus essem Dominum Jesum Christum et sanctam Mariam genitricem ejus, in cujus officio expensa sunt, mercedem vobis reddituros. Praeterea non defuit mihi animus vos adeundi, et in vestra regione vobis obsequendi. Sed multae causae difficultatis obstiterunt. Ob quod gerendum pro certo noveritis cuncta me difficilia postpositurum, si quoquomodo fuerit possibile. Haec dicens relevare cupio mirabilem affectus vestri erga me dulcedinem, in cujus litteris nuper legi quod gauderetis me superstitem esse in regionibus nostris, quasi sperantes unquam in vestris me videre. Unde Auctori totius boni supplico, ut et vos in hac vita longum tempus superesse faciat, et me vobiscum superstitem adhuc beato Hilario vobisque deservire concedat. Fratrem Hildegarium, vestrum et nostrum fidelem, rogastis nos vobis remittere: sed deplorat, quasi jam diu nostri pectoris mamillas non suxerit. Quibus aliquandiu refici serenitatem vestram humiliter postulat, ut aspiratione dulciori vobis ac vestris postmodum complaceat. Valeatis feliciter cum omnibus vestris.
 
 ### EPISTOLA LXXIV olim XXX (Anno 1022.)
 
 
-[0237C] {#pl.141.0237c}
+[237C] {#pl.141.237c}
 EPISTOLA LXXIV [ olim XXX] (Anno 1022.)
 Sacro Senonensium archipraesuli LEUTHERICO, FULBERTUS Dei gratia Carnotensium episcopus, virtutem suae dignitatis excellentiae competentem.
 Odalricum Aurelianensem ego quidem ad episcopatum non elegi, sicut vobis dictum est, sed a clero et populo suae civitatis electum sacravi presbyterum. Quod eum Romam ire velle audistis, et ibi creari episcopum, dissuasi vestri honoris gratia. Sed et ipse gratanter dissuadenti paruit, suggerentibus fidelibus suis, Rodulpho scilicet et Herfrido. Multis occupatus, pauca rescribere cogor. Saluto vos quantum possum in Domino, paternitati vestrae devotus suffraganeus.
@@ -676,18 +675,18 @@ Odalricum Aurelianensem ego quidem ad episcopatum non elegi, sicut vobis dictum 
 ### EPISTOLA LXXV olim XXXI. (Circa an. eumd.)
 
 
-[0237D] {#pl.141.0237d}
+[237D] {#pl.141.237d}
 EPISTOLA LXXV [ olim XXXI]. (Circa an. eumd.)
 
 
-[0238A] {#pl.141.0238a}
+[238A] {#pl.141.238a}
 Patri ac primati suo LEUTHERICO, FULBERTUS episcopus.
 Gratias ago vigilantiae tuae, quae meae simplicitati praemonitorium facit. Vere enim indigeo praemoneri de multis propter meae indiscretionis seu negligentiae morbum. Verum in hac causa qua de nunc agis, id est, ne quibuslibet episcopandis cito manus imponam, opus non esse arbitror monitore. Nam et si tu in isto negotio, consilio meo, ut decuerat, hactenus uti voluisses, et ordo noster et tua res aliter processisset. Sed omitto praeterita: de futuris plurimum bonae spei capio ex eo quod nunc cum sanctis viris ac sapientibus agis, Patrem nostrum Odilonem 31 loquor et asseclas ejus. Consilio enim illorum spero te non solum animae periculum evadere, sed etiam hujus vitae gloriam et honorem posse recuperare. Vale memor mei tibi in omnibus bonis obedire et opitulari parati.
 
 ### EPISTOLA LXXVI olim XXXII. (Circa an. eumd.)
 
 
-[0238B] {#pl.141.0238b}
+[238B] {#pl.141.238b}
 EPISTOLA LXXVI [ olim XXXII]. (Circa an. eumd.)
 Venerabili Senonensium archiepiscopo LEUTHERICO, FULBERTUS Dei gratia Carnotensium humilis episcopus, orationis suffragium.
 Vides, Pater, et audis quanta bellorum incendia nostris in partibus exardescunt. Unde periculosum esse timeo, nos ad metas destinatae synodi convenire. Quid autem super hoc tuae providentiae videatur, cito mihi remanda.
@@ -696,18 +695,18 @@ Vides, Pater, et audis quanta bellorum incendia nostris in partibus exardescunt.
 EPISTOLA LXXVII [ olim XXXIII]. (Circa an. eumd.)
 
 
-[0238C] {#pl.141.0238c}
+[238C] {#pl.141.238c}
 Venerabili Senonensium archiepiscopo LEUTHERICO, FULBERTUS Carnotensium humilis episcopus a summo Domino, Euge, bone serve.
 Placuit excellentiae vestrae sciscitari a nobis quid agendum sit de quodam viro, qui filium suum tenendo ad confirmationem factus est de patre patrinus, videlicet utrum ab uxore sua matre ejusdem pueri sit separandus, an non. Nos vero quod sancti Patres de tali causa statuerunt, id censemus esse tenendum. Invenitur ergo statutum in concilio Leptinensi, cap. 7, sub Zacharia papa sub principe Carolo Magno hoc modo: Si quis filiastrum aut filiastram suam ante episcopum ad confirmationem tenuerit, separetur ab uxore, et alteram non accipiat. Simili modo et mulier alterum non accipiat. Item in eodem: Nullus proprium filium vel filiam de fonte baptismatis suscipiat, nec filiolam nec commatrem ducat uxorem, nec illam cujus filium vel filiam ad confirmationem tenuerit. Ubi autem factum fuerit, separentur. Credo ista tibi sufficere, pauca sapienti. Vale.
 
 ### EPISTOLA LXXVIII olim XCV. (Circa annum 1022.)
 
 
-[0238D] {#pl.141.0238d}
+[238D] {#pl.141.238d}
 EPISTOLA LXXVIII [ olim XCV]. (Circa annum 1022.)
 
 
-[0239A] {#pl.141.0239a}
+[239A] {#pl.141.239a}
 Roberti regis Francorum ad Gauslinum Bituricensem archiepiscopum.
 (Vide infra in ROBERTO rege.)
 
@@ -721,13 +720,13 @@ EPISTOLA LXXX [ olim XCVII]. (Circa annum 1022.)
 Pio regi ROBERTO, FULBERTUS humilis episcopus, omnia fidelia.
 
 
-[0239B] {#pl.141.0239b}
+[239B] {#pl.141.239b}
 Sacra vestra monitus sum inquirere festinanter, et scribere vobis, si qua historia sanguinem pluisse referat, et si factum fuit, quid futurum portenderit. Livium, Valerium, Orosium, et plures alios hujus rei relatores inveni, de quibus ad praesens solum Gregorium Turonensem episcopum testem esse productum sufficiat, propter auctoritatem religionis suae. Ait ergo Gregorius idem in sexto lib. Historiarum, cap. 14: « Anno septimo regni Childeberti regis, qui erat Chilperici et Guntrani 21, mense Januario, pluviae, coruscationes, atque tonitrua gravia fuerant: flores in arboribus ostensi sunt: stella, quam cometem superius nominavi, apparuit, ut in circuitu ejus magna nigredo esset, et illa tanquam si intra foramen aliquod posita, ita inter tenebras relucebat scintillans, spargensque comas. Prodibat autem ex ea radius mirae magnitudinis, qui tanquam fumus magnus incendii apparebat a longe. Visa est ad partem occidentis in hora noctis prima. In die autem sancto Paschae apud Suessionis civitatem coelum ardere visum est, ita ut duo apparerent incendia; et unum erat majus, aliud vero minus. Post duarum vero horarum spatium conjuncta sunt simul, factaque in pharum magnum evanuerunt. In Parisiaco vero termino verus sanguis ex nube defluxit, et super vestimenta multorum hominum cecidit, et ita tabe maculavit, ut ipsi propria indumenta horrentes abnuerent. Tribus enim locis in termino civitatis illius hoc prodigium apparuit. In Silvanectensi vero territorio hominis cujusdam domus, cum ille mane surgeret, sanguine respersa ab intus apparuit. Magna autem eo anno lues in populo fuit. Valetudines vero variae, melinae, cum pustulis et vesicis, multum populum affecerunt morte. Multi tamen adhibentes studium evaserunt. Andivimus autem eo anno in Narbonensem urbem inguinarium morbum graviter desaevisse, ita ut nullum esset spatium vitae, cum homo correptus fuisset ab eo. » Hactenus Gregorius Turonensis. Liquet igitur ex hac et ex supra memoratorum historiis, quod pluvia sanguinis publicam stragem futuram esse portendat. Quod autem nuper hujusmodi cruorem in quadam parte regni vestri pluisse audistis, et quod ille cruor ubi supra petram vel super carnem hominis ceciderat, ablui non poterat, ubi autem super lignum ceciderat, facile abluebatur, per hoc tria hominum genera significata esse videntur: per lapidem impii, per carnem fornicarii, per lignum vero quod neque durum est ut lapis, neque molle ut caro, illi qui neque impii sunt neque fornicarii. Cum ergo venerit super illam gentem, cui portenditur, gladius, sive pestilentia designata per sanguinem, si antea duri aut molles fuerint mutati in melius, non morientur perpetualiter in sanguine suo. Medii vero per angustiam mortis vel aliter poterunt liberari pro arbitrio secretissimi atque praestantissimi Judicis. Vale, piissime rex.
 
 ### EPISTOLA LXXXI olim XIII. (Anno 1023.)
 
 
-[0240B] {#pl.141.0240b}
+[240B] {#pl.141.240b}
 EPISTOLA LXXXI [ olim XIII]. (Anno 1023.)
 Domino suo ROBERTO regi benignissimo, FULBERTUS humilis sacerdos in perpetuum vigere.
 Sacram majestatis vestrae nuperrime suscepi monentem me VI Kal. August. vestro et Henrici interesse colloquio 32 , non solum vestri obsequii, sed et nostrae commoditatis causa. Unde suppliciter vobis pro tanta erga me pietatis affectione gratulans rescribo, me jam diu infirmatum, aegritudinem hoc tempore maxime revereri, longum iter aggredi non audere, successu vero temporis opportunioris, annuente Deo, libenter vos eo, sive alias comitaturum esse, quanquam ad praesens si valetudo non obsisteret, longe tamen ante praemoneri me tanti itineris oporteret. Valete feliciter.
@@ -735,7 +734,7 @@ Sacram majestatis vestrae nuperrime suscepi monentem me VI Kal. August. vestro e
 ### EPISTOLA LXXXII olim XLVIII. (Circa annum 1023.)
 
 
-[0240C] {#pl.141.0240c}
+[240C] {#pl.141.240c}
 EPISTOLA LXXXII [ olim XLVIII]. (Circa annum 1023.)
 Venerabili Turonensium archipraesuli ARNULFO, FULBERTUS 33 humilis episcopus, semper agere prudenter ac simpliciter.
 Et nunc quidem gratia Dei sic agitis, cum licet non inconsulti fratrum tamen consilia captatis. Respondemus itaque vobis, quia si pallium requisistis a Romano pontifice, et ipse vobis illud sine causa legitima denegavit, propter hoc non est opus dimittere ministerium vestrum, ut si vestra tarditate nondum est requisitum, cantela est exspectare donec requiratur, ne vos ex improviso praesumptionis arguere possit. Continentur enim quaedam reverenda nobis in privilegiis Romanae Ecclesiae, quae propter negligentiam nostram non facile inveniuntur in armariis nostris. Valete.
@@ -743,7 +742,7 @@ Et nunc quidem gratia Dei sic agitis, cum licet non inconsulti fratrum tamen con
 ### EPISTOLA LXXXIII olim XV. (Anno 1024.)
 
 
-[0241A] {#pl.141.0241a}
+[241A] {#pl.141.241a}
 EPISTOLA LXXXIII [ olim XV]. (Anno 1024.)
 Fulconis Andegavorum comitis ad Robertum regem.
 (Vide infra in ROBERTO rege Francorum.)
@@ -756,7 +755,7 @@ Gratias omnipotenti Deo, qui more benignitatis suae tuam, Pater, humilitatem res
 ### EPISTOLA LXXXV olim XCIV. (Anno 1024.)
 
 
-[0242A] {#pl.141.0242a}
+[242A] {#pl.141.242a}
 EPISTOLA LXXXV [ olim XCIV]. (Anno 1024.)
 Dilectissimo domino suo regi ROBERTO, FULBERTUS humilis episcopus, omnia decentia regem.
 Dignum est scire te negotia regni tui. Noverit ergo prudentia tua, quod Guillelmus de Bellissimo ( Bellême, castellum in Pertico), ultus perfidiam filii sui, conjecit eum in carcerem, unde non egredietur, ut ait, sine consilio nostro. Mandat autem se esse paratum ad facienda quae mandasti per Hildradum monachum. Caeterum ut a tuae sanctitatis praesentia me rediisse cognovit comes Odo, qui tunc Turonis agebat, mandavit ut post duos dies Blesis sibi occurrerem, ad audiendum quid dicerent legati Romanorum. Sed quoniam id mea parum intererat, valetudine quoque prohibente, non parui. Mandat autem et obnixe precatur majestatem tuam ipse comes, ne te properanter ingeras in suum nocumentum, sed mittas ad eum Milonem de Caprosis ( Chevreuse ), qui tibi referat verba Romanorum, et Guillelmi ducis Aquitanorum, et sua. Vale.
@@ -764,7 +763,7 @@ Dignum est scire te negotia regni tui. Noverit ergo prudentia tua, quod Guillelm
 ### EPISTOLA LXXXVI olim XX. (Circa annum 1025.)
 
 
-[0242B] {#pl.141.0242b}
+[242B] {#pl.141.242b}
 EPISTOLA LXXXVI [ olim XX]. (Circa annum 1025.)
 Venerabili viro et consacerdoti suo FRANCONI FULBERTUS ea quae sunt verae pacis.
 Tu, frater dilectissime, ex abundantia charitatis honore me nimio ac sapientiae laude dignaris; ego vero meam personam humilem virtutisque inopem, sicut est, video et agnosco. Verum utcunque se habeat pusillitas mea, hoc tamen nefas inhumanitatis admittere nec velle nec posse me fateor, ut te de aerumnis sanctae Ecclesiae sine compassione zeloque justitiae audiam querelantem. At quia compassio ubi corde concepta est, mox consolationem edere gliscit, et plagam ultionis infligere zelus, nosque tamen ad primum quam ad secundum proniores esse oportet, ego quoque priusquam zelum in tuos hostes exerceam, consolatoria te ratione convenio. Rogo itaque, frater, ne vi molestiarum impulsus indiscretius irascaris. Ne forte ad impatientiam, inde ad arma prorumpas, et cum gladium alienum usurpaveris, tuum facias non timeri. Rogo iterum ne fias ob multam injuriam tristis, turbulentus et anxius, sed delectare semper in Domino, et dabit tibi petitiones cordis tui. Usumfructum vero altarium, quem tui antecessores laicis tradiderunt, te alendis debilibus publica voce destinare suadeo: tum ne quis illis inde fraudet aliquid, interminari; et si qui in hanc fraudem irruperint, sicut fures sacrorum et occisores pauperum anathemate condemnari. Ne verearis, quaeso, homines innocenter offendere propter Dominum, ut sis eo dignus. Si Deus pro te, quis contra te? Est enim pro te semper in sua causa Deus, est etiam tecum, ut ait: Ecce ego vobiscum sum omnibus diebus usque ad consummationem saeculi (Matth. XXVIII, 20) . Quid ergo times defendere Dei causam, cum ipse tecum sit ad cooperandum pro te, sit ad tutandum? Confortare itaque, frater, in Domino, et in potentia virtutis ejus: confortare, inquam, confide et gaude, exsulta et tripudia, et alacri animo ad certamen ejus prolude, cum propheta dicendo: Congratulamini, populi, et vincimini, accingimini vos, inite consilium et dissipabitur: loquimini verbum et non fiet, quia vobis cum Dominus (Isa. VIII, 9) . Et quia certo scio communem Dominum tibi in sua causa esse patrocinaturum, me quoque servulum ejus non defuturum esse polliceor, sive ad coercendum manus persequentium, sive ad ora contradicentium obstruenda. Ad summum autem securum te requiescere jubeo inter medios cleros, quandiu te audiero persecutoribus Ecclesiae non cedentem. Gualerannum vero, ut petisti, conveniam; et causa discussa, quid inde sentiam, vel quid te facere oporteat, aut verbis aut litteris innotescam. Vale.
@@ -772,7 +771,7 @@ Tu, frater dilectissime, ex abundantia charitatis honore me nimio ac sapientiae 
 ### EPISTOLA LXXXVII olim XLII. (Circa annum 1025.)
 
 
-[0243C] {#pl.141.0243c}
+[243C] {#pl.141.243c}
 EPISTOLA LXXXVII [ olim XLII]. (Circa annum 1025.)
 Patri et coepiscopo FRANCONI, FULBERTUS episcopus.
 Gualeranno misi litteras hujusmodi: Fulbertus episcopus Gualeranno plus honoris quam sit meritus. Rogo, frater, et moneo, ut emendes culpas quas habes contra Dominum, et me, et Parisiorum episcopum, qui complanctum facit de te. Quod si non feceris ante mediam Quadragesimam, abinde faciemus de te sicut de homine qui graviter peccat, et non vult emendari. Si ergo Gualerannus se non justificaverit vobis ante terminum praescriptum, tunc facite de illo ministerium vestrum. Vale quamplurimum.
@@ -780,7 +779,7 @@ Gualeranno misi litteras hujusmodi: Fulbertus episcopus Gualeranno plus honoris 
 ### EPISTOLA LXXXVIII olim XLIII. (Circa annum 1025.)
 
 
-[0243D] {#pl.141.0243d}
+[243D] {#pl.141.243d}
 EPISTOLA LXXXVIII [ olim XLIII]. (Circa annum 1025.)
 FULBERTUS Dei gratia Carnotensis episcopus, venerabilem Patrem et coepiscopum suum F. cum venerit Dominus invenerit vigilantem.
 Commonitus a legato vestro Gualerannus de justitia prosequenda in diem et locum destinatum a vobis respondit se esse praemonitum ab Odone comite sub nomine sacramenti de facienda expeditione contra Fulconem circa eumdem diem. Verum infra octo dies ex quo illa expeditio vel facta erit vel omissa, venturum se esse ad justitiam pollicetur. Sed quando ille promissionis suae adimplendae terminum fixum non statuit, et multae causae protelationis incidere possunt, vel certe quae nobis conveniendi adimant facultatem, suademus, si honeste fieri possit, per vestros necessarios rem accelerare, et vestrum vobis casatum firmiter alligare. Nescitis enim quid fortuna parturiat. Valete.
@@ -788,7 +787,7 @@ Commonitus a legato vestro Gualerannus de justitia prosequenda in diem et locum 
 ### EPISTOLA LXXXIX olim XLIV. (Circa an. eumd.)
 
 
-[0244A] {#pl.141.0244a}
+[244A] {#pl.141.244a}
 EPISTOLA LXXXIX [ olim XLIV]. (Circa an. eumd.)
 Sancto et sapienti viro G. abbati et archiepiscopo, F. humilis episcopus, verae dilectionis affectum.
 Noverit prudentia vestra, sancte Pater, quod dominus T. abbas discedens tristitiam nobis reliquit et lacrymas: non quod innocentiam ejus, si esset, nequiremus facere tutam, sed quia culpam nec purgare nec tegere poteramus. Unde si vestro ducatu quasi ad examinationem venire affectat cum periculo sui gradus, et communi dedecore sacerdotum, conatus ejus inefficaces sagaci ratione compescere vos oportet, servantes illud apostolicum: Si praeoccupatus fuerit homo in aliquo delicto, etc. (Galat. VI, 1) . Vale.
@@ -796,7 +795,7 @@ Noverit prudentia vestra, sancte Pater, quod dominus T. abbas discedens tristiti
 ### EPISTOLA XC olim XLV Circa an. eumd.)
 
 
-[0244B] {#pl.141.0244b}
+[244B] {#pl.141.244b}
 EPISTOLA XC [ olim XLV] Circa an. eumd.)
 Domino Patri et coepiscopo suo A., FULBERTUS, omnium expetendorum summa.
 Gaudeo signis officii vestri curam habere monentibus, quod me alloqui vultis, quod querimoniae nostrae finem facere, quod incesta connubia castigare. Sunt enim haec studiosi, justi atque casti animi indicia. Et quia me his gerendis diem locumque statuere voluistis, sit dies in X Kalend. Martii, locus Masingiaci. Quod si occurritis, Haimonem adducere mementote: alioquin resignate mihi tempestive, ne frustra viam tanti laboris ingrediar. Valete.
@@ -804,7 +803,7 @@ Gaudeo signis officii vestri curam habere monentibus, quod me alloqui vultis, qu
 ### EPISTOLA XCI olim LXXII. (Anno 1025.)
 
 
-[0244C] {#pl.141.0244c}
+[244C] {#pl.141.244c}
 EPISTOLA XCI [ olim LXXII]. (Anno 1025.)
 FULBERTUS Dei gratia Carnotensium episcopus, RICHARDO abbati, et omnibus sancti Medardi monachis orationis suffragium.
 Quandiu de vobis quae de bonis et sapientibus viris audivimus, gaudentes Domino gratias agebamus. At nunc sinistro rumore laeti [ f. laesi vel tacti] vestrum periculum formidamus. Dicuntur enim vestri domestici atrium et ecclesiam beati Medardi cruenta caede violasse. Dicitur de vobis quod in eadem violata ecclesia sine episcopali reconciliatione Deo sacrificare praesumitis. Quod si verum est, profecto praesumptio ista et nova est, et nimia, et bonis omnibus insectanda. Quid enim mali est quod in sancta Ecclesia machinari incipitis? Vultis dare partes laicorum presbyteris, presbyterorum laicis? Ubi vobis conceditur ecclesiam aut novam dedicare, aut profanatam reconciliare? Sed nec oratorii quidem domum vobis aedificare, nisi per episcopum licet. Positi namque estis omnino sub potestate ipsius, qui, ut ait Hieronymus, potestatem habet peccantem monachum tradere Satanae in interitum carnis. Sed ne parva auctoritate fretus haec dicere videar, testem mihi allego magnam synodum Chalcedonensem duodetriginta episcoporum sub papa Leone sub Martiano principe celebratam, in qua Eutyches abbas Constantinopolitanus condemnatus est. In qua etiam de supradictis causis sancitum est: Placuit neminem aut aedificare, aut constituere monasterii domum sine conscientia ipsius civitatis episcopi: eos vero qui per singulas civitates seu possessiones in monasteriis sunt, subjectos esse debere episcopo, et quieti operam dare, atque observare jejunia et orationes in locis in quibus semel Deo se devoverunt permanentes: et neque communicare, ecclesiasticas saeculares aliquas attrectare actiones, relinquentes propria monasteria, nisi forte jubeantur propter urgentes necessitates ab ipsius civitatis episcopo. Item in eadem: Jubemus monasteriis aut martyriis constitutis, ut in potestate sint ejus qui in ea est civitate episcopus secundum traditionem sanctorum Patrum, ne per praesumptionem recedant a suo episcopo. Eos vero qui ausi fuerint rescindere hujus modi institutionem, quocunque modo, vel si noluerint subjacere proprio episcopo: si quidem fuerint clerici personarum ordinatione subjaceant condemnationibus canonum: si vero laici vel monachi fuerint, communione priventur. Poteram alia multa de legibus divinis huic rationi firmamenta subnectere, sed brevem me scribere memini. Et, ut ait Isidorus, sicut militi illa arma sufficiunt, quae ferre ad tempus congruenter potest, sic nobis de multis sententiis paucae, prout tempus exegerit. Nunc vobis charitative volo suadere ut sano consilio praebeatis assensum; ad subjectionem episcopi vestri simpliciter redeatis. De praeterita culpa requiratis veniam; de futura assumatis cautelam, ut et vobis fiat quies de obedientia, et nobis de vestra quiete laetitia. Alioquin pro certo sciatis quia si, quod absit! in contumacia contra illum manseritis, in proximo conventu episcoporum grave dispendium incurretis. Valete.
@@ -812,7 +811,7 @@ Quandiu de vobis quae de bonis et sapientibus viris audivimus, gaudentes Domino 
 ### EPISTOLA XCII olim. XCII. (Anno 1025)
 
 
-[0245C] {#pl.141.0245c}
+[245C] {#pl.141.245c}
 EPISTOLA XCII [ olim. XCII]. (Anno 1025)
 Regi sacerdos, domino fidelis, ROBERTO FULBERTUS.
 Ut vobis proximo Sabbato Turonis occurrerem, quia sero commonitorium accepi, non parui. Si quae aliae causae sunt tacentur ad praesens, quia minus vos tacitae quam expositae laedunt. Vale nunc et semper
@@ -820,7 +819,7 @@ Ut vobis proximo Sabbato Turonis occurrerem, quia sero commonitorium accepi, non
 ### EPISTOLA XCIII olim XCVI. (Circa annum 1025.)
 
 
-[0245D] {#pl.141.0245d}
+[245D] {#pl.141.245d}
 EPISTOLA XCIII [ olim XCVI]. (Circa annum 1025.)
 Odonis comitis ad Robertum Francorum regem.
 (Vide infra in ROBERTO rege.)
@@ -833,7 +832,7 @@ Doleo super te, nobilis homo, cum te audio errare et periclitari. Errare dico, q
 ### EPISTOLA XCV olim C (Circa an. eumd.)
 
 
-[0246B] {#pl.141.0246b}
+[246B] {#pl.141.246b}
 EPISTOLA XCV [ olim C] (Circa an. eumd.)
 FULBERTUS Dei gratia Carnotensium episcopus comiti FULCONI commonitorium salutis.
 Tam horrendo facinore praesentiam domini regis qui dedecoravere satellites, ut mundani judices asserant capitale te quoque reum majestatis, qui eis postea patrocinium tuum et receptacula praebuisti. Proinde rogabatur a multis, ut die sacro Pentecostes, et te et illos excommunicaremus. Sed nos tuae providentes saluti, trium hebdomadarum ab ipso die petivimus inducias, ut litteris te convenire possemus. Talem etiam a rege conditionem impetravimus, si veneris in judicium, ut non super vitas, aut super membra, sed super facultates ultio reflectatur. Unde te commonemus, ut ante praescriptum terminum auctores tanti sceleris aut in judicium adducas, aut propter honorem regis repudies: temetipsum deinde, sicut per abbatem sancti Albini promisisti, expurges, et humili satisfactione regis animum places. Quod si reos ipsos nec ad justitiam ducere, nec propter seniorem tuum repudiare volueris, Christianam communionem nobiscum ulterius non habebis. Vigila ergo sicut pro temetipso, et quid habeas animi cito mihi remanda. Optimam partem consilii det tibi Deus eligere.
@@ -841,7 +840,7 @@ Tam horrendo facinore praesentiam domini regis qui dedecoravere satellites, ut m
 ### EPISTOLA XCVI olim XI. (Circa annum 1026.)
 
 
-[0246D] {#pl.141.0246d}
+[246D] {#pl.141.246d}
 EPISTOLA XCVI [ olim XI]. (Circa annum 1026.)
 Venerando Parisiorum antistiti FRANCONI, FULBERTUS Dei gratia Carnotensis episcopus, totius prosperitatis munus.
 Laudunensem illam sacrilegam, res Ecclesiae vestrae diripientem, propter has causas excommunicare distulimus: Primo, quia defuit qui ipsi ferre auderet nostram excommunicationem. Deinde quia parum vobis aut nihil fortassis prodesset, si illa nesciens excommunicaretur in Ecclesia nostra. Tertio, quia exspectavimus ut in conventu nostrorum comprovincialium episcoporum utilius hoc fieret. Quod etiam adhuc spectandum vobis videtur, si animi vestri serenitas acquiescat. De Lisiardo autem archidiacono vestro, quem scripsistis in vos superbum ac rebellem esse, non opus est nos consulere, cum optime noverit prudentia vestra quid de hujusmodi lex divina sentiat, neque nos oporteat quemquam absentem, et causa indiscussa, judicare. Volumus autem vos scire quod Adeoldus noster de Novigento, cui anathematis sententiam intentatis, propter querelam quam habent contra eum monachi sancti Dionysii, dicit se paratum esse ad justificandum in audientia vestra, atque nostra. Proinde si litem hanc cito justoque fine determinare vultis, constituite diem, quo vobis et monachis sancti Dionysii apud sanctum Arnulphum occurrere valeamus, qui locus vobis ad conveniendum opportunior esse videtur. Valete.
@@ -849,7 +848,7 @@ Laudunensem illam sacrilegam, res Ecclesiae vestrae diripientem, propter has cau
 ### EPISTOLA XCVII olim. XXXIV. (Circa annum 1026)
 
 
-[0247B] {#pl.141.0247b}
+[247B] {#pl.141.247b}
 EPISTOLA XCVII [ olim. XXXIV]. (Circa annum 1026)
 LEUTHERICUS Senonensium archiepiscopus et FULBERTUS Carnotensium episcopus clero sanctae Parisiensis Ecclesiae temperantiam in prosperis, fortitudinem in adversis, charitatem ubique.
 Audivimus, charissimi, famam injuriarum quas patitur episcopus vester, et corde compatimur: vos quoque illas ita sentire credimus, sicut fideles filios, et bono capiti bene cohaerentia membra. Sed miramur quare in tanto moerore constituti, nec ad nos petendae consolationis causa venistis, nec saltem litteras direxistis. Nam neque plaga vestra tanta est, ut invenire nequeat consolationis remedium, neque verus medicus ille dereliquit Ecclesiam, qui se nobis omnibus diebus usque ad consummationem saeculi promisit adfuturum. Miramur iterum cur impios homines, qui divinis sanctionibus adversantur et in vestrum pastorem contumaces existunt, in communionem recipitis contra canonicam regulam, quam vobis ignorare nefas est et periculosum solvere. Quod si putatis eos tandiu vobis in communione habendos, quousque ab episcopo vestro palam excommunicentur, corrigit hanc aestimationem Petrus apostolus in sermone habito ad Romanos de ordinatione Clementis his verbis 34 : « Quaedam, inquit, fratres, ex vobis ipsis intelligere debetis, si qua sunt quae vester episcopus propter insidias malorum hominum non posset evidentius et manifestius proloqui? verbi gratia, si inimicus est alicui pro actibus suis, vos nolite exspectare, ut ipse vobis dicat, sed prudenter observare debetis, et voluntati ejus absque commonitione obsecundare, et avertere vos ab eo cui ipsum sentitis adversum. » Haec et plura hujusmodi beatus Petrus in praedicto sermone. Nos autem, fratres, dum talia vobis proponimus, nolite aestimare, absit enim! ut sinistrum aliquid de vobis suspicemur, sed officium nostrum facimus cum aut vos aut alios fratres nostros ad cautelae vigilantiam excitamus. Non enim sine causa scriptum est propheticum illud de pennatis animalibus, quae se invicem alarum commotione contingunt. Unde nos quoque invicem nobis rependi postulantes, agili penna exhortationis vos ad hoc excitare cupimus, ut sitis in lege Domini studiosi ad obedientiam et suffragium vestri pastoris pro amore devoti; ad resistendum vero adversariis ejus sagaciter instructi, fideliter animati. Inter quos videlicet adversarios unus est nomine Lisiardus olim quidem archidiaconus: qui cum esse deberet oculus episcopi sui, dispensator pauperum, catechizator insipientium, apostatavit ab omnibus his, et factus est episcopo suo quasi clavus in oculum, praedo pauperibus, dux erroris insipientibus: quia superba et contumeliosa maledicta in episcopum suum jaculans, serenitatem speculationis ejus turbat, decimas et oblationes altarium, stipem videlicet pauperum, suo episcopo inconsulto, saeculari militiae tradit. Et cum talia facit, dat insipientibus erroris et perditionis exemplum, quibus impendere debuerat verae scientiae catechismum. Quid dicemus de juramento fidelitatis, quod ita contaminat, ut episcopo suo non corde, nec verbo, nec opere fidelis existat? Non autem temere de corde ipsius judicamus, cum veraciter in sacro poemate dictum est 35 : Ex operum specie clarescunt intima cordis is itaque pro contumacia sua qua poena dignus sit, si ruina angeli non sufficit ad exemplum, contumacis Core manifestat interitus. Pro perfidia vero sua et contumeliosa maledictione, quid meruerit, suspendium Judae, et sororis Aaron lepra testatur. O hominem infelicem nimium, cui tam horrenda tempestas divinae ultionis incumbit! Condemnat illum Testamentum Vetus his verbis: Qui maledixerit patri, morte moriatur (Exod. XXI, 17) . Condemnat illum lex Christianorum judicum hac sententia: Si quis episcopo aliquam injuriam, aut injustam dehonorationem fecerit, de vita componat, et omnia quae habere visus fuerit, Ecclesiae cui praeesse dignoscitur, integerrime socientur. Excommunicat illum Gangrense concilium c. 7 et 8; degradat illum Carthaginense concilium cap. 57, sed et alia plura. Quapropter et nos a sanctorum Patrum sententia discrepare nolentes, consequenter illum a communione separamus, quantum nostrae potestati conceditur, donec resipiscat et episcopo suo digne humiliatus satisfaciat: et nisi cito resipiscens ad satisfactionem venerit, in plenaria synodo perpetuo anathemate feriatur. Mandamus autem vobis ut ipsi Lisiardo has litteras ostendatis, ut tam horrenda pericula, vel graviter admonitus exire meminerit. Patet enim adhuc evadendi locus, dicente Domino per Ezechielem: Si impius egerit poenitentiam ab omnibus peccatis suis quae operatus est, et custodierit universa praecepta mea, et fecerit judicium et justitiam, vita vivet, et non morietur (Ezech. XVIII, 21) . Et per Joannem: Filioli, haec scribo vobis, ut non peccetis, et si quis peccaverit, advocatum habemus apud Patrem Jesum justum, ipse est exoratio pro peccatis nostris (I Joan. II, 1) . Et ipse Dominus ait: Gaudium est angelis Dei super uno peccatore poenitentiam agente, quam super nonaginta novem justis, qui non indigent poenitentia (Luc. XV. 10) . Certum enim habet catholica fides, ut verbis beati Fulgentii utar, quia quocunque tempore homo egerit poenitentiam, quamlibet annosus, si toto corde renuntiaverit peccatis praeteritis, et pro eis in conspectu Dei non solnm corporis sed etiam cordis lacrymas fuderit, et malorum operum maculas bonis operibus diluere curaverit, omnium peccatorum indulgentiam mox habebit. Verum, ut ait Pater Augustinus, qui veniam poenitenti promisit, dissimulanti diem crastinum non spopondit. Rogamus etiam, fratres, ut domnum F. venerabilem episcopum vice nostra salutare et confortare memineritis; certo scientes sua tristia nostra esse, nostra prospera sua. Valete cum ipso.
@@ -857,14 +856,14 @@ Audivimus, charissimi, famam injuriarum quas patitur episcopus vester, et corde 
 ### EPISTOLA XCVIII olim XXXV. (Circa an. eumd.) Dilecto Patri et coepiscopo suo G., FULBERTUS vivere, et valere.
 
 
-[0249B] {#pl.141.0249b}
+[249B] {#pl.141.249b}
 EPISTOLA XCVIII [ olim XXXV]. (Circa an. eumd.) Dilecto Patri et coepiscopo suo G., FULBERTUS vivere, et valere.
 Vester clericus propinquus noster F. ad nos veniens eo se gratiosiorem exhibuit, quo de vobis bene per omnia nuntiavit. Unde nunc illum salutationis gerulum facientes, et claritati vestrae comparati munusculis exorare volumus, si non est importunum, ut eam gratiam sibi sentiat prodesse, quam apud vos jamdudum nos credimus habuisse. Vale.
 
 ### EPISTOLA XCIX olim XXXVI. (Circa an. eumd.)
 
 
-[0249C] {#pl.141.0249c}
+[249C] {#pl.141.249c}
 EPISTOLA XCIX [ olim XXXVI]. (Circa an. eumd.)
 Charo Patri et coepiscopo suo GUIDONI, FULBERTUS.
 Si diacono qui se presbyterum simulavit, missamque celebrare praesumpsit, modum poenitentiae in divinis legibus proprie statutum non invenimus, per ratiocinationem similium sic aestimare possumus. Core, Dathan et Abiron judicio Dei condemnati, et horribili morte mulctati sunt, eo quod Aaron sacerdoti se comparare ejusque officium usurpare praesumpserunt. Hic autem levita more illorum illicite sibi sacerdotium usurpavit. Quis ergo in isto dubitet esse mortale commissum, qui in illis Deo judice videt morte punitum? At quia jam Salvator noster, qui venit salvare quod perierat, non vult mortem peccatoris, sed ut convertatur et vivat, clementer agitur ut degradentur hujusmodi, et inter laicos poenitentiam agant. Sed ne nimis austeritatem veteris legis haec ratiocinatio sapere videatur, proponamus et nova. Legitur in quodam capitulo: Statutum saepissime et inhibitum est, ut missarum celebrationes in locis incongruentibus omnino non fiant. Et quibusdam interpositis sequitur: Quia sicut non est concessum, ut alii missam cantent et sacrificia consecrent, quam illi qui ad hoc ab episcopis sunt consecrati: ita non est licitum ut in aliis domibus, vel altaribus, aut locis missas celebrare praesumant, quam ab episcopis consecratis etc. In fine capituli: Si quis ergo post tot prohibitiones haec decreta apostolica, et synodali auctoritate renovata temerare praesumpserit, gradus sui periculo subjacebit. Videmus ergo capitulum novae legis vetustae congruere, nec opus est amplius quid de illo diacono faciendum sit dubitare. Est enim procul dubio extra chorum deponendus, poenitentia plectendus. Quod si de longitudine poenitentiae quaestio fiat, meminisse debemus illius sententiae, quae ad hanc quaestionem respondet hoc modo: Mensuram temporis in agenda poenitentia idcirco non satis attente praefigunt canones pro unoquoque crimine, sed magis in arbitrio antistitis statuendum relinquunt, quia apud Dominum non tantum valet mensura temporis, quam doloris; nec abstinentia tantum ciborum, sed mortificatio potius vitiorum. In vestra ergo manu situm est, poenitentiam ejus vel breviare, vel protelare, juxta quod eum in poenitendo diligentem, seu negligentem videritis. Valeat sanctitas vestra.
@@ -872,7 +871,7 @@ Si diacono qui se presbyterum simulavit, missamque celebrare praesumpsit, modum 
 ### EPISTOLA C olim LXXXIX. Circa annum 1026.)
 
 
-[0250B] {#pl.141.0250b}
+[250B] {#pl.141.250b}
 EPISTOLA C [ olim LXXXIX]. Circa annum 1026.)
 Dilectissimo domino regique ROBERTO, FULBERTUS humilis episcopus humilitatem in prosperis, fiduciam in adversis.
 De Lisiardo clerico, qui Meldensis episcopii res odiosa importunitate pervasit, tale consilium damus: Praecipite archiepiscopo Senonensi, ut vel episcopium ipse visitet, vestraeque et suae ditioni revocet, ut dignum est; vel, si id facere prohibeatur, mandet praedicto L. per litteras ex sua et nostra, suorum videlicet suffraganeorum parte conscriptas, ut cedat loco et rebus stulte pervasis, et de praesumptione sua nobis satisfacere studeat ante proximam festivitatem sancti Petri apostolorum principis. Quod si facere neglexerit, ex tunc in antea a nobis omnibus excommunicatus sit. Valete.
@@ -880,7 +879,7 @@ De Lisiardo clerico, qui Meldensis episcopii res odiosa importunitate pervasit, 
 ### EPISTOLA CI olim. XCI. (Circa annum 1026.)
 
 
-[0250C] {#pl.141.0250c}
+[250C] {#pl.141.250c}
 EPISTOLA CI [ olim. XCI]. (Circa annum 1026.)
 Serenissimo regi Francorum ROBERTO FULBERTUS humilis Carnotensium episcopus, quod decet et prodest.
 Gratulor tibi, domine mi, quod fonte bonitatis, ut semper irrigans, negotium Dei mandasti mihi tractare ut expedit. Talia denique te regem praecipere decus est, subditosque tibi capescere tutum. Sed illud miror, quod Odonem comitem in mea deliberatione vel posuisse vel positurum esse dixisti, quid facere debeat de receptione Meldensis episcopi, cum abhinc anno fere dimidio nec ipsum viderim, nec de tali negotio legationem ejus acceperim. Attamen si aspirante Deo ad nos venire et consiliis meis acquiescere voluerit, desinet procul dubio praedictam Ecclesiam lacerando divinam ultionem in se provocare, tuisque sacris ordinationibus contraire. Vale.
@@ -888,11 +887,11 @@ Gratulor tibi, domine mi, quod fonte bonitatis, ut semper irrigans, negotium Dei
 ### EPISTOLA CII olim LX. (Anno 1027.)
 
 
-[0250D] {#pl.141.0250d}
+[250D] {#pl.141.250d}
 EPISTOLA CII [ olim LX]. (Anno 1027.)
 
 
-[0251A] {#pl.141.0251a}
+[251A] {#pl.141.251a}
 Venerabili patri et coepiscopo suo G. FULBERTUS.
 Ad benedictionem Henrici regiae prolis 36 voto quidem rapior, sed adversa me corporis valetudo retardat. Tentarem tamen utcunque moderatis equitationibus eo pervenire, si non abstorreret saevitia matris ejus, cui satis creditur cum mala promittit, fidem facientibus gestis ejus. Qua difficultate prohibitus, rogo vestram charitatem, dilectissime, ut vice mea suadeatis domno archiepiscopo Remensi caeterisque primoribus, ne qua occasione differant benedictionem juvenis supradicti. Spero enim illum Deo, et bonis hominibus placiturum. Vale.
 
@@ -900,14 +899,14 @@ Ad benedictionem Henrici regiae prolis 36 voto quidem rapior, sed adversa me cor
 EPISTOLA CIII [ olim. LXV]. (Anno 1027.)
 
 
-[0251B] {#pl.141.0251b}
+[251B] {#pl.141.251b}
 Dilectissimo coepiscopo suo ODOLRICO FULBERTUS, ex animo quidquid verus amicus.
 Primum gratias ago, charissime, quod nobis ad concilium et comitatum et obsequium pollicemini. Quod dum facitis, ingenita benignitate vestra multum nos hilaratis: et nobis quidem desiderium esset memorato concilio interesse, sicut etiam venerabili archiepiscopo nostro Leutherico in audientia vestra nos dixisse meminimus, sed difficultates ex malitia hujus temporis obortae non sinunt. Quod etiam vos illi notum facere precamur, ne sit nostra exspectatione suspensus. Caeterum exoptabilis colloquii vestri opportunitatem in praesens non habemus, nisi forte vobis Novigentum placuerit propinquare. Vale.
 
 ### EPISTOLA CIV olim LXVI. (Circa annum 1027.)
 
 
-[0251C] {#pl.141.0251c}
+[251C] {#pl.141.251c}
 EPISTOLA CIV [ olim LXVI]. (Circa annum 1027.)
 Dilecto suo O. FULBERTUS.
 Quod vobis olim, charissime, per veredarium vestrum litteras non remisi, id causae fuit quia vos quamprimum visere destinabam, idque etsi diu distuli, desiderare non destiti. Sed interim vos scire volo quod utique velle scio: me scilicet ad praesens Dei gratia bene valere vestris obsequiis spiritualiter instantem corporaliter apparatum, sicut nemo fidelius, excepto illo sancto monachorum archangelo Odilone, cui me in nullo comparare praesumo. Cujus etiam charitas si qualiter afficiat animam tuam aggrediar dicere, deficit, ne rem inenarrabilem videar velle narrare. Plura me scribere prohibuit tam multiplex negotiorum occupatio, quam etiam legatus morarum impatiens. Sed hoc unum tandem apud vestram benignitatem deprecor, ut cum nostrum archangelum vice nostra salutaveritis, cum simplicitate monastica hilaritatem angelicam quae vobis praesto est induatis. Valete prospere in virtute Dei.
@@ -915,11 +914,11 @@ Quod vobis olim, charissime, per veredarium vestrum litteras non remisi, id caus
 ### EPISTOLA CV olim LXVII. (Circa annum 1027.)
 
 
-[0251D] {#pl.141.0251d}
+[251D] {#pl.141.251d}
 EPISTOLA CV [ olim LXVII]. (Circa annum 1027.)
 
 
-[0252A] {#pl.141.0252a}
+[252A] {#pl.141.252a}
 Venerabili Patri suo ODILONI, FULBERTUS sacerdos non meriti confidentia, sed pietatis affectu, praesumptum orationis suffragium.
 Magnum mihi desiderium fuit, et adhuc quidem est ad vos veniendi, sed obortae nuper in nostro episcopatu dissensionum causae propositum iter omittere coegerunt. Quod vobis quamprimum his pauculis apicibus significare curavi, ne sublimitas vestra sit ad praesens de meae pusillitatis exspectatione suspensa. Veniam autem aliquando si licuerit ad vos, quos vere inhabitat Spiritus sanctus, consilium divini oraculi petiturus. Valete in Domino semper, iterum dico valete.
 
@@ -927,14 +926,14 @@ Magnum mihi desiderium fuit, et adhuc quidem est ad vos veniendi, sed obortae nu
 EPISTOLA CVI [ olim LXVIII]. (Circa annum 1027.)
 
 
-[0252B] {#pl.141.0252b}
+[252B] {#pl.141.252b}
 Prudenter et praeclare magnifico Patri O. FULBERTUS suus.
 Ut ab alio liberaliter acceptus, sic nunc quas opere nequeo, affectu saltem gratias recompenso. Tali enim apparatu in epistola tua dignatus sum, quali non festivior exspectetur in ferculo Salomonis inter organa vatum, et ardentes cincendelas virginum 37 . Angelicum mihi manna posuisti non sine mystica dape columbarum ac turturum. Propinabas interea charitatis nectar. Quo inhianter hausto et ad cordis interiora transmisso, si non prophetice ut David verbum bonum, panegyrice tamen ut fit, et imprecatorie sicut filio refocillatus Israel, tibi Patri filius eructare gaudebam. Paterna deinde cura significasti te meae valetudinis habitum sagaciter explorasse, atque ubi vitalis calor aliquod in me dabat sospitatis indicium gratulari, dolere morbi signum et formidare periculum. Nec vero tandem benignitas tua plagam meam relinquere passa est suae curationis exsortem, quin arte divina mirabiliter usus liquorem quemdam instar vini Samii prius infudisti, qui indigestum humorem excoqueret, dehinc alterum olivo persimilem, quo totus omnino tumor atque dolor mitigatus abscederet. Nunc ergo tua curatus industria, tuis epulis recreatus, dignum duco ut omnes meae vires tuae voluntatis semper adminiculentur effectui. Nec aliquatenus a tua sententia discrepatum ire statuo, quae te cum Domino quantum homini datur, idem velle atque nolle confido. Decet itaque, Pater, ut tu quoque vicissim me tuum servulum de te pendentem, teque non sine magna fiducia respectantem, sacris intercessionibus adjuves. Sum enim valde miserabilis homo, qui cum ad propriam non sufficerem, ad publicam curam nescio qua seu ratione, seu temeritate perductus sum, idque certe est neque dissimules, quod te specialiter mihi facit consilii atque auxilii debitorem qui te suasore non desero hunc laborem. Vale.
 
 ### EPISTOLA CVII olim LXIX.
 
 
-[0253A] {#pl.141.0253a}
+[253A] {#pl.141.253a}
 EPISTOLA CVII [ olim LXIX].
 Sanctissimo atque dilectissimo Patri O., FULBERTUS humilis sacerdos, orationis suffragium.
 Volebam vobis occurrere, Pater, ut mandavi per R. diaconem meum: sed domestici mei novo quodam rumore permoti, nec me iter ad praesens agere, nec se itineris mei fore comites acquiescunt, donec tutius id fieri posse perpendant.
@@ -947,20 +946,20 @@ Accepta legatione vestra per R. sanctae Crucis oeconomum destinatum, peregrinati
 ### EPISTOLA CIX olim CVI. (Circa annum 1027.)
 
 
-[0253B] {#pl.141.0253b}
+[253B] {#pl.141.253b}
 EPISTOLA CIX [ olim CVI]. (Circa annum 1027.)
 Dilectissimo domino suo FULBERTO episcopo H., ejus fidelis juxta Domini praeceptum, serpentinam prudentiam columbina simplicitate praeditam.
 
 
-[0253C] {#pl.141.0253c}
+[253C] {#pl.141.253c}
 Quod tuo, beatissime Pater, aliorumque multorum relatu perceperam, id ipsum nuper, domino Berardo Suessionis episcopo referente, cognovi: scilicet incurrisse te gravissimum reginae odium faventem potius marito suo, de constituendo rege majore filio, quem dicunt simulatorem esse, segnem, mollem, in negligendo jure patrissaturum, fratri suo juniori attribuentes his contraria. Te quoque plurimi episcoporum mordent clanculum vel ab eis ac caeteris quasi quintum malleum a quatuor Pythagoricis pro hac causa dissonantem. Unde quantum ex verbis supradicti praesulis adverti, sententiam coepiscoporum tuorum Francigenarum super hoc agendum negotium intimare tibi non me piguit; ut si forte sanior est, ei ne refrageris, et a periculo tibi caveas. Est autem haec eorum ad componendam utrinque litem sententia: patre vivente nullum regem sibi creari; quod si acrius institerit in vita patris hoc fieri, quem meliorem senserit, ad regem debere sublimari. Videris, Pater prudentissime, ne sis plus aequo justus, nec a sanctis consacerdotibus tuis perperam dissideas.
 
 
-[0253D] {#pl.141.0253d}
+[253D] {#pl.141.253d}
 Insani nomen sanus feret, aequus iniqui,
 
 
-[0254A] {#pl.141.0254a}
+[254A] {#pl.141.254a}
 Ultra quam satis est, virtutem si petat ipsam.
 Invidiam nimio cultu vitare memento
 Quae si non laedit, tamen hanc sufferre molestum est.
@@ -973,7 +972,7 @@ Certum est omnibus qui fundamenta catholicae puritatis noverunt, totius Ecclesia
 ### EPISTOLA CXI olim CVIII. (Circa annum 1027.)
 
 
-[0255A] {#pl.141.0255a}
+[255A] {#pl.141.255a}
 EPISTOLA CXI [ olim CVIII.] (Circa annum 1027.)
 Odilonis Cluniacensis abbatis ad Fulbertum.
 (Vide Patrologiae tom. CXLII, inter epistolas S. Odilonis.)
@@ -984,50 +983,50 @@ FULBERTUS, Carnotensium episcopus humilis, HILDEGARIO fratri salutem.
 Decreveram quidem tibi, licet saepius petenti, nequaquam scribere, non quod dilectioni tuae quidquam vel cum meo pudore negare debuerim, imo nec debeam; sed quod consultius arbitrabar linguae januam obserare, quam ea in lucem proferre quae incurrant multorum offensam. Idcirco hactenus apud te mutus fui, quod obtrectatorum invidiam contra me provocare nolebam. Scio quippe non defuturos, qui haec quae dicturi sumus, quasi inclementius dicta in suam referant contumeliam. Verum quia obstinacius in pulsando persistis, et litteris crebris importunum te exhibere non desinis. aperiam tibi prout Spiritus sanctus annuerit quae postulas; imo ea ipsa revolvam quae sanctorum Patrum sanxit auctoritas, quorum dictis refragari, veritatem respuere est.
 
 
-[0255B] {#pl.141.0255b}
+[255B] {#pl.141.255b}
 Quaeris quid sentiam de episcopis qui, spreta ecclesiasticae pacis tranquillitate, seditiones quaerunt, bella sectantur? Sane nequaquam audeo illos episcopos nominare, ne religioso nomini injuriam faciam. Tyrannos potius appellabo, qui bellicis occupati negotiis, multo stipati latus milite, solidarios pretio conducunt, ut nullos saeculi reges aut principes noverim adeo instructos bellorum legibus, totam armorum disciplinam in procinctu militiae servare, digerere turmas, ordines componere ad turbandam Ecclesiae pacem, et Christianorum, licet hostium, sanguinem effundendum. Quibus si de his dudum ab orthodoxis Patribus prolata testimonia proferas, illos non armis, sed ecclesiasticae paci debere esse intentos, non excidia viventium, sed regimen suscepisse animarum, statim praetendunt justitiae causas, se invitos arma suscipere, hostium catervas de collo pendere, imminere cervicibus gladios, libertatem se quaerere armis quam pace obtinere non possunt. Quare non magis secundum Apostolum injuriam sustinent? quare non magis fraudem patiuntur? Arma enim militiae nostrae non carnalia sunt; sed potentia Deo ad destructionem munitionum, cogitationes destruentes, et omnem altitudinem extollentem se adversus scientiam Dei (II Cor. X, 4, 5) . Orationibus siquidem instare deberent, et Pauli consilio acquiescere dicentis: Non vosmetipsos defendentes, charissimi, sed date locum irae (Rom. XII, 19) . Et Dominus ad discipulos loquitur: Si vos persecuti fuerint in civitate ista, fugite in aliam (Matth. X, 23) . Et: Qui te percusserit in dextram maxillam, praebe illi et alteram (Matth. V, 39) . Et: Qui vult tecum judicio contendere, et tunicam tuam tollere, remitte ei et pallium (Ibid., 40) . Et iterum: In patientia vestra possidebitis animas vestras (Luc. XXI, 19) . Scimus enim qui dixit: Mihi vindictam et ego retribuam (Rom. XII, 19) . In veteri instrumento oratione Moysi hostilem exercitum vincebat Israel, etc.; contrario, manus illo remittente, hostibus cedebat victoria (Exod. XVII, 11) . Unde colligere possumus quod melius patientia et oratione praeliamur, quam gladiis et seditionibus. Ipse quoque magister veritatis, cujus vestigia sequi debemus, sicut Joannes apostolus scribit: Qui dicit se in Christo manere, debet sicut ille ambulavit et ipse ambulare (I Joan. II. 6) , cum justissimam haberet causam, nec minorem potestatem suos fulminandi adversarios, sicut ipse ante passionem suam protestatus est dicens, exhiberi sibi a Patre, si vellet, plusquam duodecim legiones angelorum (Matth. XXVI, 53) ; cum etiam ad imperium ejus totus orbis pugnaret pro eo contra insensatos, quippe qui contra eum insurrexerant, qui vere innocens erat, et in cujus ore non est inventus dolus (I Petr. II, 22) , volens tamen nos, quorum infirmitati in omnibus consuluit, invitare ad patientiam, ductus ad victimam quasi mitissimus agnus nec aperuit os suum (Isa. LIII, 7) . Nam cum fidelis discipulus pro Magistro dimicare pararet ac librans ensem e vagina jam in pugna ageretur, ut sciret non in gladio sed in Deo esse victoriam, audit a Magistro: Converte gladium tuum in locum suum: omnes enim qui acceperint gladium, gladio peribunt (Matth. XXVI, 32) . Unde et B. Augustinus in libro Quaestionum Veteris ac Novi Testamenti: « Apostolo Petro usque ad hoc permissum est, quod dolorem faceret, non occideret. » Quia enim sancta Ecclesia non habet gladium nisi spiritualem, nec occidere debet, sed vivificare, testatur Nicolaus papa dicens: « Sancta Dei Ecclesia mundanis nunquam constringetur legibus; gladium non habet nisi spiritualem, non occidit, sed vivificat. » Et B. Hieronymus in epistola ad Ageruchiam: « Olim praecipiebatur reddi oculum pro oculo, dentem pro dente (Matth. V, 38) ; nunc verberanti maxillam praebemus et alteram (Ibid., 39) . Illo in tempore bellatoribus dicebatur: Accingere gladio tuo super femur tuum, potentissime (Psal. XLIV, 4) ; modo audit Petrus: Conde gladium tuum in vaginam: qui enim gladio percusserit, gladio peribit (Matth. XXVI, 32) . » -- « Debent quippe episcopi, sicut Isidorus ait in libro de Officiis, principatum in populo non sanguine defendere, sed vitae meritis. » Et alibi: « Episcopi speciale officium est Scripturas legere, percurrere canones, exempla sanctorum imitari vigiliis, jejuniis incumbere, cum fratribus habere pacem, nec quemquam ex membris suis discerpere, nullum damnare nisi probatum, nullum excommunicare nisi discussum. »
 
 
-[0256D] {#pl.141.0256d}
+[256D] {#pl.141.256d}
 Qui itaque talibus officiis vacare debet, quam illicite et contra gradum suum ad arma humanae militiae consurgat, omnis qui sanum sapit intelligit. Unde B. Ambrosius sacerdotibus dare volens exemplum patientiae, in epistola contra Auxentium de tradendis basilicis civibus scribit: « Video vos praeter solitum esse turbatos solito. Sed quid turbamini? Volens nunquam vos deseram, coactus repugnare non novi, dolere potero, flere potero, gemere potero, adversus milites Gothos arma quoque lacrymae meae sunt. Talia monumenta sunt sacerdotis: aliter non debeo, nec possum resistere. » Item de eadem re in eadem epistola: « Si patrimonium petitur, invadatur; si corpus, occurram. Vultis in vincula rapere, vultis in mortem? voluntati mihi est. Non ego me vallabo circumfusione populorum, nec altaria tenebo vitam obsecrans, sed pro altaribus gratius immolabor. » Origenes quoque exponens illud de Evangelio: Attendite a falsis prophetis, qui veniunt ad vos in vestimentis ovium, intus autem sunt lupi rapaces; a fructibus eorum cognoscetis eos (Matth. IX, 15) , sic dicit: « Apostoli et martyres sancti non persecutionem fecerunt, sed persecutionem pertulerunt; non maledixerunt, sed maledicta sustinuerunt; non blasphemaverunt, sed a blasphematoribus interfecti sunt. » Et B. Gregorius papa in quadam homilia informans nos ad conservandam innocentiam ita dicit: « Utinam si ad praedicationis virtutem non sufficimus, loci nostri officium in innocentia vitae teneamus. In Evangelio quippe Dominus ait: Ecce ego mitto vos sicut agnos inter lupos (Matth. X, 16) . Igitur sicut agni inter lupos mittimur, ut sensum servantes innocentiae, morsum malitiae non habeamus. Qui enim locum praedicationis suscipit, mala inferre non debet, sed tolerare, ut ex ipsa sua mansuetudine iram saevientium mitiget, et peccatorum vulnera in aliis afflictionibus ipse vulneratus sanet. » Idem etiam papa docet nullo modo, neque pro justa etiam causa, episcopum debere armis inservire: volens aliis suo satisfacere exemplo, scribit super hoc Sabiniano diacono dicens: « Unum est quod breviter suggeras serenissimis dominis nostris imperatoribus; quia si ego servus eorum in morte vel Langobardorum me miscere voluissem, hodie Langobardorum gens nec regem, nec duces, nec comites haberet, atque in summa confusione esset divisa. Sed quia Deum timeo, in morte cujuslibet hominis me miscere formido. »
 
 
-[0257D] {#pl.141.0257d}
+[257D] {#pl.141.257d}
 Unde liquido colligere potes, quandoquidem ille tuas tam efficaciter ulcisci praevalens injurias, metu tamen divino elegit scutum patientiae, ne hominum mortibus se misceret, quod isti timore Dei abjecto nefarie caedibus hominum se interserunt, et cruentas strages contaminatis obtutibus aspiciunt. Quod beatissimus Martinus magnopere fugiens, abdicatis armis, quibus sub terreno rege militabat, suae fidei tirocinium mansuetudinis et innocentiae proposito dedicavit, et nondum clericalis ordinis gradum aliquem sortitus, multis tamen merito praeferendus episcopis, militiae constanter renuntiavit, dicens: « Christi miles sum, pugnare mihi non licet. » Breviter docuit non solum episcopos aut sacri ordinis ministros a praeliis cohiberi, verum etiam qui Christo semel militare coeperit, etiam ab ipsis bellorum occasionibus omnimodis abstinendum fore. Idem etiam in episcopatus culmine positus non solum aliquem non insectatus est inimicum, verum etiam mortem meritos inaestimabili charitatis affectu ab imminenti clade plerumque eripuit, memor illius praecepti: Erue eos qui ducuntur ad mortem. Nec hoc dico ut maleficos et vita ipsa indignos ab ultione prohibeam; sed regibus hoc licet ac saeculi potestatibus, et quibus a legibus permissum est. Aliae quippe sunt leges Caesaris, alii mores ecclesiasticae dignitatis. Unde dicit B. Augustinus in libro Quaestionum Veteris ac Novi Testamenti: « Quare sententia data est? Ut quid qui accipit gladium gladio pereat, nisi quia nulli licet, excepto judice, gladio quemquam occidere? » Et beatus Hieronymus, super Ezechielem libro III: « Qui malos percutit, in eo quod mali sunt, et habet vasa interfectionis ut occidat pessimos, minister est Domini. » Et Haimo, super Epistolam ad Romanos: « Sunt quaedam enormia flagitia quae potius per mundi judices quam per antistites et rectores ecclesiarum judicantur, sicut est cum quis interficit apostolicum, episcopum, presbyterum, diaconum. Hujusmodi reos reges et principes mundi damnant. Ergo non sine causa portat gladium, qui talia scelera dijudicat. » Sicut ergo episcopis et sacri ordinis ministris omnino prohibitum est aliquem occidere, ita saeculi principibus hoc licet absque reatu facere, sicut Hieronymus testatur super Epistolam ad Galatas, libro XI: « Judex non est auctor sceleris, neque homines vinciendo, neque homines perimendo. » Liquet itaque solis mundi potestatibus attributam potestatem eradicandi impios de terra, sicut beatissimus martyr Cyprianus scribit in nono genere abusionis. « Rex, inquit, debet furta cohibere, adulteria punire, impios de terra perdere, patricidas et pejerantes non sinere vivere, filios suos non sinere impie agere. Episcopi vero in sua mansuetudine et ecclesiastica severitate et praedicatione verbi Dei stabiles permaneant, sicut in Actibus apostolorum scriptum est: Non est aequum relinquere verbum Dei et ministrare mensis (Act. VI, 2) . » Qui sic etiam docere debent, sicut Hieronymus ait, ut vita eorum irreprehensibilis sit. Perdit enim auctoritatem docendi, cujus sermo opere destruitur. Proinde sciant sibi omnino inhibitum ad bella procedere, nisi quibusdam ex causis quae in subsequenti Caroli regis edicto patebunt: « Carolus Dei gratia rex regnique Francorum rector, et devotus sanctae defensor Ecclesiae, atque adjutor in omnibus apostolicae sedis. Hortatu omnium fidelium nostrorum, et maxime episcoporum ac reliquorum sacerdotum consultu, servis Dei per omnia omnibus armaturam portare vel pugnare, aut in exercitum et in hostem pergere, omnino prohibemus; nisi illis tantummodo qui propter divinum ministerium missarum scilicet solemnia adimplenda et SS. patrocinia portanda ad hoc electi sunt, id est unus vel duo episcopi cum capellanis presbyteris; et unusquisque princeps unum presbyterum secum habeat, qui peccata confitentibus indicare et indicere poenitentiam possit. »
 
 
-[0259A] {#pl.141.0259a}
+[259A] {#pl.141.259a}
 Haec omnia isti parvipendunt, imo etiam evangelica instituta contemnentes, plerumque, ut audivimus, adhuc illitis recens facta caede manibus, non solum ecclesiam intrare sed ad ipsa Christi sacramenta nefario ausu praesumunt accedere, non dijucantes corpus et sanguinem Domini: nimirum non attendentes quod idem Christus non alieno cruore, sed proprio sanguine introivit semel in sancta, a Deo miserationum ubertate redundans, ut pro ipsis suis persecutoribus, licet misericordia indignis, ad Patrem diceret: Pater, ignosce illis, quia nesciunt quid faciunt (Luc. XXIII, 34) . Meminisse quoque deberent quod David rex quondam potentissimus, de quo Dominus: Inveni, inquit, virum secundum cor meum, qui faciat omnem voluntatem meam (Psal. LXXXVIII, 21) ; tamen propter mortem Uriae et populum recensitum et frequentes expeditiones prohibitus est aedificare templum Domino, quod ipso mortuo Salomon, id est rex pacificus, aedificare meruit (I Par. XXVIII) . Ipsi itaque non timent quod Apostolus dicit: Qui indigne manducat, judicium sibi manducat (I Cor. XI, 29) . Unde admonens nos Ambrosius dicit: « Vide quid agas, sacerdos: ne febricitanti manu Christi corpus attingas; prius curare, ut possis ministrare. » Et B. Hieronymus in Psalmo: « Electos Israel impedivit, impediuntur et nunc electi Ecclesiae si non ipsi quoque sacerdotes innocenter sacrificia percipiant. » Quia igitur illicita praesumunt, merito suae actionis ante oculos superni Judicis dignitatis suae honore privantur, qui falso pastorum nomine ante homines gloriantur. Unde noverint se non habere illam apostolis atque apostolico exemplo viventibus episcopis collatam a Deo potestatem ligandi atque solvendi, juxta beatum Augustinum in canonica regula ita dicentem: « Illi soli ligandi atque solvendi, sicut sancti apostoli habent potestatem, qui illorum exempla cum doctrina tenent, et secundum regulam apostolicam omnia communia habent. » Beatus quoque papa Gregorius in Dialogo: « Petri vicem in ligando et solvendo obtinent, qui locum sancti regiminis fide et moribus tenent. » Et alibi: « Jure privilegium meretur amittere, qui auctoritate usurpat illicita. » Quod si ad excusandas excusationes in peccatis iniquitatem suam quorumlibet similium imitatione palliare voluerint, qui tanquam religiosi fuerint, et tamen ab expeditionibus non abstinuerint, etiamsi aliquem magnae auctoritatis in assensum suum attraxerint, ego magis credo evangelicae fidei, sanctorum Patrum veritati, quam alicui adversus tam vera testimonia oblatranti, et cum apostolo dicere consultius arbitror: Si quis annuntiaverit vobis aliquid praeter quam quod Evangelio datum est vobis, anathema sit (Gal. I, 8) . Qui etiam episcopum jubet esse sine crimine, non percussorem. Quibus breviter dico, si tueri se [volunt] pravo alicujus exemplo, noverint quia singularis personae vel causae non praejudicant [, sed] communi legi et universali sententiae. Illi itaque solliciti sint episcopi circa gregem suum, pascant pauperes ecclesiae et domesticos fidei, et causa viduarum et pupillorum ingrediatur ad eos, vestiant nudos, egentium animas refocillent, et caetera paternitatis obsequia filiis suis impendant. Sed omnimodis hoc caveant, ne ea quae ob indigentium necessitatem Ecclesia congregat et servat aliquando tollant et in alios usus nefarie effundant, Christi filiorum panem canes comedant, quod omnino non expedit animabus eorum. Invenies et alia innumera divinae paginae testimonia; sed ipse tibi ex parte mea haec pauca destinavi, ut desiderio tuo satisfacerem. Tu vero, si sapiens fueris, in paucis multa cogitare poteris. Vale.
 
 ### EPISTOLA CXIII. FULBERTI CARNOTENSIS EPISCOPI AD HILDEGARIUM. Apud GALLAND., Bibliotheca Vet. Patr., tom. XIV, pag. 190.
 
 
-[0260B] {#pl.141.0260b}
+[260B] {#pl.141.260b}
 EPISTOLA CXIII. FULBERTI CARNOTENSIS EPISCOPI AD HILDEGARIUM. [Apud GALLAND., Bibliotheca Vet. Patr., tom. XIV, pag. 190.]
 FULBERTUS, Carnotensium episcopus, HILDEGARIO salutem ab illo qui mandat salutes Jacob.
 Epistolari brevitate coactus interrogationi tuae compendiose respondeo. De ecclesiasticis rebus Hieronymus dicit ad Nepotianum (epist. 52) : « Amico quidpiam rapere furtum est, Ecclesiam fraudare sacrilegium est, accepisse pauperibus erogandum, et esurientibus plurimis vel cautum esse vel timidum, aut, quod apertissimi sceleris est, aliquid exinde subtrahere, omnium praedonum crudelitatem superat. » Item ad Pammachium (epist. 48) : « Ubi ditior est largitore cui largiendum est, pars sacrilegii est rem pauperum dare non pauperibus. » Unde Isidorus: « Magnum scelus est res pauperum praestare divitibus, et de sumptibus inopum acquirere favores potentium. » Considera itaque quia nullum Scriptura excipit, non episcopum, non abbatem, non aliquem domus Dei oeconomum. Quisquis sibi commissae Ecclesiae bona subtrahit, intelligat se jam non pastorem sed invasorem esse omnique praedone crudeliorem, furemque domesticum, ac familiarem inimicum. Qui enim ea quae solis omnino pauperibus eroganda suscepit, in alienos usus temere dilapidat, non vult in deserto hujus saeculi turbam pauperum esurientem reficere, sed cum sceleratissimo Juda loculos sibi constituit, et ea quae in pauperum cibos aggregamus, fur improbus asportat.
 
 
-[0260D] {#pl.141.0260d}
+[260D] {#pl.141.260d}
 Debent quippe nosse sacerdotes, Ecclesiarum substantiam pauperum esse, non suam, nec abutantur in tyrannicae effusionis morem creditam sibi degentium dispensationem. Unde Hieronymus dicit ad Paulinum (epist. 13, sub med.) : « Jam nunc non sunt tua quae possides, sed dispensatio tibi credita est. Memento Ananiae et Sapphyrae: illi timide sua servaverunt. Tu considera ne Christi substantiam imprudenter effundas, id est, ne immoderato judicio rem pauperum tribuas non pauperibus, et secundum dictum prudentissimi viri, liberalitate liberalitas pereat. » Debemus quoque considerare quid cui tribuendum sit, sicut idem paulo superius ad eumdem scribit: « Praeter victum et vestimentum et manifestas necessitates, nihil unquam alicui tribuas, ne filiorum panem canes comedant. » Sicut ergo pium est et justum bona Ecclesiae servare solummodo ad opus pauperum et captivorum, ita sacrilegium est in propriam voluntatem, et in alienos usus distribuere, et a Christiana devotione semotum. Quod ipse quoque Hieronymus testatur in Matthaeum: « Omnes qui stipendiis templi, et his quae conferuntur ad usus Ecclesiae abutuntur in aliis rebus, quibus suam expleant voluntatem, similes sunt Scribarum et sacerdotum, redimentium mendacium et sanguinem Salvatoris. » Scire debet itaque pia sollicitudo pastorum quia nihil omnino agere debent de rebus Ecclesiarum sine consilio et consensu subditorum, quoniam prudentiae eorum commissum est ministrandi officium, non dispergendi arbitrium.
 
 
-[0261B] {#pl.141.0261b}
+[261B] {#pl.141.261b}
 His praelibatis, ad vasa Ecclesiae veniamus, de quibus potissimum interrogas. Cum enim dicatur sacrilegium incurrere qui aliquid de bonis Ecclesiae in expletionem voluntatis suae contraxit, perpendere potes quantum delinquit qui vasa sacris dicata mysteriis abstulerit
 Primum, si tanta pauperum et captivorum necessitas incumbit, tribuenda sunt caetera quae in thesauris Ecclesiae reposita sunt, deinde ipsa vasa frustatim comminuenda sunt, et in operibus misericordiae eroganda. Unde dicit Ambrosius in libro de Officiis (lib. II, cap. 28 sub init.) : « Aurum Ecclesia habet, non ut servet, sed ut eroget, et subveniat in necessitatibus. Quid opus est custodire quod nihil adjuvat? An ignoramus quantum auri et argenti de templo Domini Assyrii sustulerunt? Nonne melius conflat sacerdos propter alimoniam pauperum, si alia subsidia desint, quam sacrilegus contaminet, et asportet hostis? » Et post pauca: « Nunquid dictum est sancto Laurentio: « Non debuisti erogare thesauros Ecclesiae, vasa sacramentorum vendere? » Opus est ut quis fide sincera et perspicaci providentia munus hoc impleat. Sane si in suum aliquis derivet emolumentum, crimen est; sin vero pauperi eroget, captivum redimat, humandis fidelium reliquiis spatia amplificet, misericordia est. In his tribus generibus vasa Ecclesiae etiam initiata confringere, conflare, vendere licet. » Breviter mihi depinxisse videtur quid agendum sit de rebus Ecclesiae. Sed neque licitum est de Ecclesiae tutela vasa sacra abstrahere, et aliquorum manibus loco vadimonii tradere, sicut idem quoque testatur (Ibid.) : « Opus est ut de Ecclesia mystici populi forma non exeat, ne ad usus nefarios sacri calicis ministerium transferatur. Ideo intra Ecclesiam primum quaesita sunt vasa quae initiata non essent; deinde comminuta, postremo conflata, per minutas erogationes dispensata egentibus, captivorum pretiis profecerunt. » Quod si desint nova, et quae nondum initiata videantur, in hujusmodi, quos supradixi usus, omnia arbitror pie posse converti. Prius ergo usuale argentum in supradictis necessitatibus distribui debet, sicut beatus Gregorius dicit domino episcopo Messanae (lib. VI, epist. 35) : « Fraternitas vestra multum debet esse sollicita, ut, si quidem in Ecclesia vestra usuale argentum est, prius illud erogetur in redemptione captivorum: alioquin de sacratis vos vasis praebere necesse. Nam, sicut omnino grave est frustra ecclesiastica venumdare ministeria, sic iterum culpa est, imminente hujusmodi necessitate, res etiam desolatae Ecclesiae captivis suis praeponere, et in eorum redemptione cessare. » Item idem Fortunato episcopo Phanensi (Ibid., epist. 13) : « Sicut reprehensibile et ultione dignum est sacrata quemquam vasa, praeter in his quae lex et sacri canones praecipiunt, venundare; ita nulla est objurgatione vel vindicta plectendum, si pietatis causa pro captivorum fuerint redemptione distracta. » Notandum quod beatus Gregorius dicit quia omnino grave est frustra ecclesiastica ministeria, id est candelabra, thuribula et caetera hujusmodi venundare, nisi praeter illa tantum quae lex et sacri canones praecipiunt, scilicet pro redemptione captivorum, et eleemosynis nihil penitus habentium. Qui ergo in alia expendit, contra canones facit. Unde etiam sacerdotali dignitate quisquis ille est, noverit se indignum, juxta ejusdem papae sententiam scribentis Joanni episcopo Larissaeo (lib. II, epist. 7, ante fin.) : « Consona sanctis Patribus diffinitione sancimus, ut qui sanctis nescit obedire canonibus, nec sacris administrare, vel communionem capere, sit dignus altaribus. »
 
 
-[0262C] {#pl.141.0262c}
+[262C] {#pl.141.262c}
 Ex superioribus itaque, quantum conjicio, perpendere potes quia, si omnino grave est vendi ea scilicet quae minora sunt Ecclesiae ministeria sine certa necessitate, sacrilegium est, et omnino gravissimum, absque maxima pauperum indigentia, excellentiora illa videlicet vasa sacrata et cruces venundare. Quapropter noverint omnes ministri Ecclesiae quia gregi cui praesunt, ut puta his qui sunt pauperes Christi, scilicet monachis, et canonicis regularibus, vel religiosis quibusque communiter viventibus, prius omnia necessaria ministrare moderata distributione debent; id summopere praecaventes ne nimium prodiga superfluitate talis necessitas proveniat quae thesauros Ecclesiae expendi compellat. Si enim immoderate effundunt, peccant; quia inconsiderata effusio, totius domus ruina est. Enimvero caeteris in operibus misericordiae distributis, si tanta necessitas obvenerit ut aliquod vas Ecclesiae capiendum sit, ad hoc tantummodo alteri Ecclesiae venundari potest ut in ipso idem officium quod antea celebretur, et ex ipsa pecuniae distractione aliud in loco ejus restituatur, vel pauperibus erogetur. Ita ergo, ut praediximus, vendi potest, aut secundum supradicta sanctorum Patrum testimonia in frusta comminui; sed incongruum est ut in vadimonium ponatur. Etenim saeculares personae debitam reverentiam sacris mysteriis nesciunt impendere, quoniam hic usus non est eis commissus. Fortasse autem contingere potest ut prope arcam vel in ea domo in qua vasa abscondita sunt, committantur adulteria et fornicationes et ea crimina quae iram Dei provocent. Nam cum in historia Regum legimus Ozam, eo quod calcitrantibus bobus arcam Domini tetigerit, illico interiisse; et in Levitico praeceptum sit Aaron et filiis ejus ne permitterent filiis Caath vasa sanctuarii ferre vel tangere, ne forte perirent de medio Levitarum; quomodo audet quispiam extra Ecclesiam suam cuicunque personae, sive clerico sive laico, aram Christi vel sepulcrum ejus in vadimonium dare? Quid enim crux est, nisi ara Christi? Et quid calix, nisi sepulcrum ejusdem Domini nostri? Qui ergo aram et sepulcrum in vadimonium ponit, cum Juda Christum vendit; et qui in vadimonium accipit, cum militibus, ne Christi resurrectionem et gloriam, quam ad sepulcrum Domini viderant, praedicarent, pecuniam a sceleratis Judaeis suscipit. Legimus quoque in Daniele regem gentilem Balthasar, eo quod in vasis, quae de templo Domini pater ejus sustulerat, concubinis suis potum ministraverit, subito manum scriptitantem vidisse, et de scripturae interpretatione cognovisse mortem sibi instare et divisionem regni sui.
 
 
-[0263B] {#pl.141.0263b}
+[263B] {#pl.141.263b}
 Ego ipse, ut de praesentibus interim loquar, unum tibi breviter exempli causa proferam quod nuper audivi, nescio an ad te quoque fama pervenerit. Accidit in Britannia minori quoddam miraculum. Nam quidam nummularius vasa Ecclesiae sibi loco vadimonii in arca reposita servabat; casu pueri parvuli super eamdem arcam ascenderunt, qui illico in amentiam versi sunt; sed et canes forte ascenderant, et in rabiem efferati fuerunt. Sensit dominus ultionem divinam esse eo quod vasa sacrata, non his deputanda locis vel pactis, pro accommodata pecunia accepisset; nimiumque perterritus fugit ad ecclesiam, quid factum fuerat omnibus intimavit, et sacra vasa quantocius a se emisit, non minori formidine quam olim Philistii arcam foederis Domini propter imminentem cladem a se expulerunt. Quae res adeo terrae incolas exterruit, ut sceleratiorem quolibet idololatra praedicent qui sacra vasa deinceps in vadimonium posuerit vel acceperit. Perpende ergo quanta culpa sit vasa de sinu ecclesiae rapere, et saecularium manibus committere.
 
 
-[0264A] {#pl.141.0264a}
+[264A] {#pl.141.264a}
 Caveant itaque praelati Ecclesiae ne res sibi commissas et susceptam pauperum dispensationem negligenter tractantes, incurrant detrimentum animae suae. Audivi enim de quibusdam episcopis, sicut in quadam epistola me scripsisse tibi memini, quia saecularia arma complectuntur, et militares copias pretio conducunt, et alia similia nequaquam eis convenientia sequuntur. De quibus non ego sed Propheta: Principes, inquit, vestri socii furum, qui sibi creditam Ecclesiarum substantiam in supradictos usus nefarie effundunt. Spreto quippe episcopali officio, ea appetunt quae omnimodo fugere oporteret. Unde consilio meo praelati quique, in quantum praevalent, omnes a se occasiones abscidant, quibus innumera damna filiis suis et rebus ecclesiasticis provenire solent, ut bene ministrantes ab eo mercedem recipiant, cujus et locum tenent, et vestigia sequi deberent. Vale.
 
 
-[141] {#pl.141.141}
+[141] {#pl.141.141.2}
 Hic fit mentio Hilduini. Habetur in veteri Chronico tempore Roberti regis: Circa hoc tempus millesimo nono fundatum est coenobium Bettense ab Hilduino de proprio suo. Hic autem Hilduinus nuper ex grandaevo milite in clerum promotus fuerat, dictique coenobii tunc pauperis fuit primus abbas. Quis fuerit Stephanus rex vix colligi potest ex historia. Hic fit mentio de hostia quae reservabatur, et iis qui ad sacerdotium promovebantur dabatur de manu episcopi, ut usque ad quadragesimam diem usu quotidiano consumerent. Haec consuetudo obsolevit, tamen hoc fidem nostram confirmat contra neotericorum falsam opinionem, qui hostiam sacram reservari non debere clamitant. A medica arte in qua, ut in divinis humanisque litteris, pro tempore Fulbertus excelluit, factus episcopus abstinuit. Duo vitae sacramenta, id est, Dominici corporis et sanguinis continentur. Adverte, lector, haec verba: Ne putes revera duo esse sacramenta corpus et sanguis Christi Domini. D. Thom. si quidem p. III, art. 2, q. 73, quaerens utrum sacramentum eucharistiae sit unum vel plura, resp. quod materialiter sunt plura signa, sed formaliter et prefective unum sacramentum, in quantum ex eis perficitur una refectio. Furtivis erasionibus recidere. Sic solent haeretici. D. Hil. ad Const. Aug. sic ait: At nunc qui Ariana et pestifera contagione inquinati sunt, non cessant ore impio et sacrilego animo Evangeliorum sinceritatem corrumpere. Et Synesius epist. 5 appellat haereticos, τραπεζίτας πονηροὺς, τοὺς κατάπερ νόμισμα δογμὰ τὸ θεῖον παραχαράττοντας, id est, trapezitas malos, qui velut monetam, ita divinum dogma pervertunt et adulterant. Quam rectius tuba illa Romani sermonis Latinaeque eloquentiae Khodanus, hoc est Hilarius ad Const. Aug.: Catholicus sum, inquit, nolo esse haereticus; Christianus sum, non Arianus. Et mihi melius est in hoc saeculo mori quam, alicujus privati potentia dominante, castam veritatis dignitatem corrumpere. Alia qua creatus ex Virgine Maria. Hic verbum creatus sumitur improprie, id est formatus aut natus. Recte siquidem Beda Ven. lib. IV in Lucam, Christus, inquit, conceptus ex utero virginali carnem non de nihilo, non aliunde, sed meterna traxit ex carne. Catechumenos baptizatos. Nonnulla videntur deesse, et revera sensus non cohaeret. Habetur in eadem nostrum baptisma. Sic Patres olim in neutro usurpabant, sic saepius in constitutionibus Caroli Magni reperitur. Militum qui de nostro casamento beneficium tenent. Casamentum oritur a nomine casa, unde casates, servi et domestici, casamentum, domus rustica. Gal. ferme. In const. Caroli Magni haec verba reperiuntur. Hic ponitur in tabulis Democharis sexagesimus secundus. Obiit anno 1031, qui sedem suscepit anno 1000. De ipso sic legitur in veteri manuscrip. Chronic.: Anno millesimo decimo quarto rex Rob. misit exercitum suum cum Leutherico archiep. Senonensi et Raynaldo episcop. Parisiens. ad obsidendam urbem Senonensem et capiendum non Bernardum tyrannum, sed Regnoldum filium From. comitis. Et tandem capta est consilio Raynal. episc. Paris. Fit autem mentio Avisgaudi episcop. Cenomanensis qui id tabulis Democh. vocatur Avisgaudus et est vicesimus octavus. Habetur in manuscrip. nostro Chronico: Anno millesimo tertio decimo obiit Richardus dux Normaniae Pius, tertius Norman. dux, monachorum auctor, provisor clericorum, et personarum ecclesiasticarum suffragator, orphanorum tutor, et viduarum defensor, in multis bellis victor exstitit. Nota interim verbum banniendo, id est, obligando. In const. Car. Mag.: Ut nullus ad placitum banniatur, id est ad jurisdictiones, vel judicia, vel conventus (sic enim placita sonant) obligetur. Videtur autem deductum a nostro ban Gallico, et arrière ban. Nota id juris tunc fuisse suffraganeis ut interessent et faverent ordinationibus suorum comprovincialium episcoporum. Hinc patet a regibus nostris, etsi tunc temporis liberas permitterent electiones, designatos et renuntiatos fuisse episcopos sine concursu cleri et populi. De quodam Gaufrido duce habetur mentio in veteri manuscripto bibliothec. reg. Navarrae collegii hoc modo: Hoc tempore, nimirum regis Rob., Gaudefridus dux comitatum Montensem depopulatus est. Puto, quantum conjectura possum assequi, debere legi Carnotensem. Usum temporis nota hic et infra. Hoc tempore Odo filius Odonis Campaniae comes Blesensis et Carnotensis, duxit Mathildem, filiam Richardi, primi ducis Normanniae. Fulbertum sub Odilone monachum fuisse haec videntur innuere. Jus ergo nominandi ad abbatias habebant comites carnotenses. Hic episcopus Sylvaneetensis vocatur Rolandus a Demochare, et annumeratur tricesimus nonus. Archipraesul ille Rothomagensis a Demochare vocatur Robertus Richardi. Normannorum ducis primi, filius. Nota nummos Carnotenses fuisse. Ad sensum hic aliquid deesse videtur. Demochares istum episcopum appellat Rogerium, et ponitur in suis tabulis sextus. Synodus est census qui episcopo a clericis venientibus ad annuas Synodos, quibus interesse tenentur, pendi solebat. Haec porro praestatio, ut patet, non omnibus aeque episcopis probata, imo a plerisque improbata. Id est vastatis, damnum passis. Gallice sic fere, se porter comme un roi. Incendium ecclesiae nostrae. Ex veteri Annali abbat. S. Petri in valle Carnot., id est in legenda sancti Aniani: Anno millesimo vicesimo, in nocte Nativitatis, episc. Fulb. anno 4 fuit civitas Carnotens. et tota ecclesia beatae Mariae combusta, quam idem episcopus gloriosus sua industria et labore et sumptu a fundamento reaedificavit. Pictavium, ut nobis videtur, potius quam Romam. Nostrae linguae nomine hic profecto intelligit Fulbertus Francorum idioma, quod Romanum dictum est quia a Romana lingua puriore ortum habebat. Seu Aurelianensem. De Odilone fit in pluribus locis mentio. In nostro vet. Chronic.: Anno 1020 florebat religio per famosos abbates sanctitate praestantes, in Burgundia per Odilonem Cluniacensem, pietate insignem, et Guill. Divionensem. De eo sic Petrus Damianus in ejus Vita: Hic sanctus, Arverniae ex equestri genere oriundus, dum adhuc infans esset, tanto repente omnium membrorum torpore laborabat, ut vix incederet. Ad januam basilicae Dei Genitricis solus relictus, pedibus vix repens, cornua altaris manibus apprehendens, divinae virtutis auxilium sensit; et omni languore sanatus monachus factus post Maiolum abbas creatus est. Habet vetus manuscrip. haec verba: Henricus et Rob. reges ad Charum fluvium colloquuntur anno 1023. Et Gaguinus in Vita Rob. sic habet: Henricus imperator et Rob. rex Franc. super Charum fluvium apud Enosium convenerunt de statu Ecclesiae, imperii et reani amicabiliter tractaturi anno 1023 Quis sit iste arch. Tur. et quo nomine sit insignitus vix colligi potest ex tabulis Democh. Requisiverat pallium archipraes. a summo pontifice, et ei denegatum fuerat. Describitur autem pallium a Lothario card., qui postea fuit Innoc. III, in lib. De officio missae, hoc modo: Pallium istud quo majores episcopi utuntur, est de candida lana contextum, desuper habens circulum humeros constringentem, et duas lineas ab utraque parte pendentes, quatuor cruces purpureas, ante, retro, a dextris, a sinistris, sed a sinistris duplex est, et simplex a dextris. Tres etiam acus aureae infiguntur pallio, ante pectus, super humerum et post tergum, super dextrum humerum non infigitur, haec quaelibet acus pretiosum continet lapidem. Quid autem haec significent idem Lotharius sic interpretatur: Pallium istud significat disciplinam, qua seipsos et subditos regere debent; per hanc acquiritur torques aurea, quam legitime certantes accipiunt, de qua Salomon in Proverb.: Audi, fili mi, disciplinam patris tui, et legem matris tuae, ut addatur gratia capiti tuo, et torques collo tuo. Pallium de lana contextum, habens circulum, etc. Haec omnia moralibus sunt imbuta mysteriis, et dictis gravida sacramentis. In lana quippe notatur asperitas, in candore benignitas designatur. Nam ecclesiastica disciplina, contra rebelles obstinatos severitatem exercet, sed erga poenitentes et humiles exhibet pietatem. Propterea de lana non cujuslibet animalis, sed ovis tantum efficitur. Circulus pallii, per quem humeri constringuntur, est timor Domini, per quem opera coercentur, ne vel ad illicita defluant vel ad superflua relaxentur. Quatuor cruces sunt virtutes cardinales, justitia, fortitudo, prudentia, temperantia, quae nisi crucis Christi sanguine purpurentur, falsum sibi virtutis nomen usurpant. Pallium duplex in sinistra. sed simplex in dextra, quia vita praesens, quae per sinistram significatur, multis est subjecta molestiis; sed vita futura, quae per dextram significatur, in una semper collocata est quiete. Tres acus quae pallio infiguntur ante pectus, super humerum sinistrum, post tergum, designant compassionem officii, districtionem judicii, quarum prima pungit animum, secunda per laborem, tertia per terrorem. Super dextrum humerum non infigitur acus, quoniam in aeterna quiete nullus est afflictionis aculeus. Acus est aurea, sed inferius acuta, et superius rotunda, lapidem continens pretiosum, quia nimirum bonus pastor propter curam animi in terris affligitur, sed in coelis aeternal ter coronabitur, ubi pretiosam illam margaritam habebit. Cum pallio isto confertur pontificalis officii plenitudo, nam antequam metropolitanus pallio decoretur, non debet clericos ordinare, pontifices consecrare, vel ecclesias dedicare. Huc usque Lotharius cardinalis. Apocryphus est ibi memoratus S. Petri Sermo. Forte Prudentii, S. Prosperi aut alterius cujuslibet poetae ejusdem fere aetatis. Successit Roberto regi Henricus filius, quem ille moriens haeredem nuncuparat, ut nonnullis scribunt, minorem filium. Huic consilio Constantia regina obstabat et Robertum alterum filium regem salutabat. Odoque Campaniae et Balduinus Flandriae comites, ac non pauci praeterea non contemnendae nobilitatis in armis aderant. Tandem Robertus jure regis cedere coactus, ducatu Burgundiae nobilissimo ac opulentissimo contentus. Paul. Aemil. in Vita Henrici. Inter organa vatum, et ardentes cincendelas virginum. Sic habetur in nostro ms. et in ms D. Patavii viri cons. et doctissimi, in Catholico Januensi sic interpretatur: « Cincendela a candeo, candes, dicitur: infula, genus scrabronum quod volans candeat; cicendulum ponitur pro candela, nam dicitur a candeo. » Per litteram O. Odonem (alii forsan Odolricum Aurelianensem episcopum) intelligimus; per litteram R. reginam Constantiam; uterque enim adversabatur Fulberto, quod hic partes susciperet Henrici, natu majoris filii Roberti regis adversus Robertum natu majorem quem mulier, muliebri propensione, posthabita aetatis praerogativa, cupiebat in regem coronari. Gallice sic fere: se porter comme un roi.

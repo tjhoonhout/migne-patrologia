@@ -1,17 +1,17 @@
 ---
-id: pl.190.4396
-sigla: pl.190.order-of-things
+id: pl.190.4396.la
+work: pl.190.4396
 title: "Order of things"
-work: "Order of things"
 creator: "The Editors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 190"
+authority-type: father
+edition: "PL 190"
 columns: "190–1528"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4396.xml)"
 status: current
-anchors: "sigla.reference — {#pl.190.colN}"
+anchors: "migne-column — {#pl.190.colN}"
 ---
 
 # Order of things
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.190.colN}"
 **Author**: The Editors  
 **Series**: PL 190  
 **Columns**: 190–1528  
-
 [190] {#pl.190.190}
 Ordo rerum
 ORDO RERUM QUAE IN HOC TOMO CONTINENTUR.

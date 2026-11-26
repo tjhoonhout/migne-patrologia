@@ -1,17 +1,17 @@
 ---
-id: pl.176.5964
-sigla: pl.176.letters
+id: pl.176.5964.la
+work: pl.176.5964
 title: "Letters"
-work: "Letters"
 creator: "Hugh of St Victor"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 176"
+authority-type: father
+edition: "PL 176"
 columns: "176–1014B"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5964.xml)"
 status: current
-anchors: "sigla.reference — {#pl.176.colN}"
+anchors: "migne-column — {#pl.176.colN}"
 ---
 
 # Letters
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.176.colN}"
 **Author**: Hugh of St Victor  
 **Series**: PL 176  
 **Columns**: 176–1014B  
-
 [176] {#pl.176.176}
 Epistolae
 EPISTOLAE.

@@ -1,17 +1,17 @@
 ---
-id: pl.001.4250
-sigla: pl.1.order-of-things
+id: pl.001.4250.la
+work: pl.001.4250
 title: "Order of things"
-work: "Order of things"
 creator: "The Editors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 1"
+authority-type: father
+edition: "PL 1"
 columns: "1–1335"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4250.xml)"
 status: current
-anchors: "sigla.reference — {#pl.1.colN}"
+anchors: "migne-column — {#pl.1.colN}"
 ---
 
 # Order of things
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.1.colN}"
 **Author**: The Editors  
 **Series**: PL 1  
 **Columns**: 1–1335  
-
 [1] {#pl.1.1}
 Ordo rerum
 INDEX TOMI PRIMI.

@@ -1,17 +1,17 @@
 ---
-id: pl.146.1636
-sigla: pl.146.historical-notice-on-peter-of-maillezais
+id: pl.146.1636.la
+work: pl.146.1636
 title: "Historical notice on Peter of Maillezais"
-work: "Historical notice on Peter of Maillezais"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 146"
+authority-type: father
+edition: "PL 146"
 columns: "146"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1636.xml)"
 status: current
-anchors: "sigla.reference — {#pl.146.colN}"
+anchors: "migne-column — {#pl.146.colN}"
 ---
 
 # Historical notice on Peter of Maillezais
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.146.colN}"
 **Author**: Uncertain author  
 **Series**: PL 146  
 **Columns**: 146  
-
 [146] {#pl.146.146}
 Notitia historica
 NOTITIA HISTORICA.

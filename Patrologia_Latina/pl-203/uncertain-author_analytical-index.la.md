@@ -1,17 +1,17 @@
 ---
-id: pl.203.1263
-sigla: pl.203.analytical-index
+id: pl.203.1263.la
+work: pl.203.1263
 title: "Analytical index"
-work: "Analytical index"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 203"
+authority-type: father
+edition: "PL 203"
 columns: "203–1406"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1263.xml)"
 status: current
-anchors: "sigla.reference — {#pl.203.colN}"
+anchors: "migne-column — {#pl.203.colN}"
 ---
 
 # Analytical index
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.203.colN}"
 **Author**: Uncertain author  
 **Series**: PL 203  
 **Columns**: 203–1406  
-
 [203] {#pl.203.203}
 Index analyticus
 INDEX RERUM ANALYTICUS.

@@ -1,25 +1,24 @@
 ---
-id: pl.162.428
-sigla: pl.162.epistle
+id: pl.162.428.la
+work: pl.162.428
 title: "Epistle"
-work: "Epistle"
 creator: "Ansellus Cantor of the Holy Sepulchre"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 162"
-columns: "162–0731A"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 162"
+columns: "162–731A"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/428.xml)"
 status: current
-anchors: "sigla.reference — {#pl.162.colN}"
+anchors: "migne-column — {#pl.162.colN}"
 ---
 
 # Epistle
 
 **Author**: Ansellus Cantor of the Holy Sepulchre  
 **Series**: PL 162  
-**Columns**: 162–0731A  
-
+**Columns**: 162–731A  
 [162] {#pl.162.162}
 Epistola
 ANSELLI CANTORIS S. SEPULCRI EPISTOLA AD ECCLESIAM PARISIENSEM. Portionem ligni S. Crucis mittit. (Anno 1108.)( Gall. Christ. nov. VII, instrum., 44.)
@@ -32,6 +31,6 @@ Cum ab ecclesia vestra, et a vobis, in qua, et cum quibus nutritus et eruditus f
 ### II.
 
 
-[0731A] {#pl.162.0731a}
+[731A] {#pl.162.731a}
 II.
 Quaesistis qua ratione, qua necessitate portio ista de dominica cruce assumpta fuerit; ego quid inde ex litteris et relatione seniorum Surianorum audivi, et didici vobis manifestabo. Legitur in Evangelio, multa quidem, et alia signa fecit Jesus in conspectum discipulorum suorum, quae non sunt scripta in libro hoc, et vos multa legistis, sed non omnia: multa enim habent Graeci, quae non habent Latini: legistis tamen quod sancta Helena crucem dominicam per medium secari fecit, et crucem Constantinopolim ad filium detulit, crucemque Hierosolymis reliquit; relictam Chosdroe vastata Hierusalem rapuit, et in Persidem detulit, quam interfecto Chosdroe Heraclius imperator Hierosolymam retulit, et in Calvariae loco ut a populo christiano veneraretur, reposuit. Post mortem vero Heraclii populus infidelium adeo christianos oppressit, ut nomen Christi conarentur exstinguere, et memoriam crucis, et sepulcri delere. Itaque congerie lignorum supposita partem sepulcri combusserunt, et crucem similiter comburere voluerunt; sed christiani eam absconderunt; quocirca multos ex eis occiderunt. Denique christiani habito consilio secatam in multas portiones diviserunt, et per ecclesias fidelium distribuerunt, quatenus si eis una pars ad comburendum auferretur, tali modo aliae partes reservarentur. Itaque in Constantinopolitana urbe, praeter imperatoris crucem, sunt inde tres cruces, in Cypro duae, in Creta una, in Antiochia tres, in Edessa una, in Alexandria una, in Ascalone una, in Damasco una, in Hierusalem quatuor, Suriani habent unam, Graeci de Sancto Saba unam, monachi de valle Josaphat unam, nos Latini ad Sanctum Sepulcrum habemus unam, quae habet palmum et dimidium longitudinis, et pollicem unum latitudinis, et grossitudinis in quadro. Patriarcha quoque Georgianorum habet unam, rex etiam Georgianorum habuit unam, quam modo, Deo gratias, vos habetis. Nunc vero ad supplendum gaudium vestrum, et ad gloriam et honorem ecclesiae vestrae, et regiae dignitatis et civitatis vestrae, et vestrum donum maximum, et thesaurum incomparabilem, nec inferiorem priore, videlicet crucem unam de lapide dominici sepulcri per Bernardum Sanctae Genovefae praecentorem, testimonio vestro virum honestum, vobis devotus transmisi, quam obnixe imploro, ut honorifice, sicut dignum est, habeatis. Postulo igitur a vobis ut post mortem meam in orationibus vestris mei memoriam habeatis. Quid vero tanti thesauri latori contigerit, utrum prospere ad vos pervenerit, per litteras mihi vestras notum faciatis. Valete.

@@ -1,17 +1,17 @@
 ---
-id: pl.110.7846
-sigla: pl.110.prologue
+id: pl.110.7846.la
+work: pl.110.7846
 title: "Prologue"
-work: "Prologue"
 creator: "Rabanus Maurus"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 110"
+authority-type: father
+edition: "PL 110"
 columns: "110"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7846.xml)"
 status: current
-anchors: "sigla.reference — {#pl.110.colN}"
+anchors: "migne-column — {#pl.110.colN}"
 ---
 
 # Prologue
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.110.colN}"
 **Author**: Rabanus Maurus  
 **Series**: PL 110  
 **Columns**: 110  
-
 [110] {#pl.110.110}
 Prologus
 PROLOGUS AD RATLEICUM ABBATEM SELEGINSTADIENSEM.
@@ -37,5 +36,5 @@ Sequitur CARMEN NUNCUPATORIUM. AD GRIMOLDUM ARCHICAPELLANUM.
 Dulcissimo fratri ac reverentissimo abbati GRI MOLDO RABANUS, vilissimus servorum Dei servus, in Christo salutem. Hunc ergo ex scriptis confeci rite libellum Sanctorum Patrum, frater amate, tibi. Ut quorum celebras festa, tu noveris actus, Et finem vitae, quo hinc abiere polum. Sicque bene ipsorum meritis precibusque juvatus, Ad coeli regnum laetus et ipse migres. Quo Deus aeternus, hominum fortissimus auctor, Cum sanctis temet collocet atque beet. Vive meae vires, lassarumque anchora rerum, Naufragio et littus tutaque terra meo. Solus honor nobis, urbs tu fidissima semper, Curisque afflicto tuta quies animo. Sintque licet montes inter cum fluctibus arva, Mens tecum est, nulla quae cohibetur humo. Te mea mens sequitur, sequitur quoque carmen amoris, Exoptans animo prospera cuncta tuo. Qui mihi te notum dedit et concessit amicum, Conservet sanum Christus ubique mihi. Ante solum terrae, coelique volabile cyclum Praetereant, vester quam quoque cesset amor. Hocque, Pater, monui, moneo te iterumque mo nebo, Sis memor ipse mei, sicut et ipse tui. Ut Deus in terris quos hic conjunxit amicos, Gaudentes pariter jungat in arce poli.
 
 
-[110] {#pl.110.110}
+[110] {#pl.110.110.2}
 Hunc Prologum, qui deest in editis apud Canisium, et versus ad Grimoldum archicapellanum qui sequuntur, damus ex Analectis Mabillonii.[ EDIT.]

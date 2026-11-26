@@ -1,17 +1,17 @@
 ---
-id: pl.053.8112
-sigla: pl.53.mystical-exposition-on-ecclesiastes
+id: pl.053.8112.la
+work: pl.053.8112
 title: "Mystical Exposition on Ecclesiastes"
-work: "Mystical Exposition on Ecclesiastes"
 creator: "Salonius of Vienne"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 53"
+authority-type: father
+edition: "PL 53"
 columns: "53"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/8112.xml)"
 status: current
-anchors: "sigla.reference — {#pl.53.colN}"
+anchors: "migne-column — {#pl.53.colN}"
 ---
 
 # Mystical Exposition on Ecclesiastes
@@ -19,13 +19,12 @@ anchors: "sigla.reference — {#pl.53.colN}"
 **Author**: Salonius of Vienne  
 **Series**: PL 53  
 **Columns**: 53  
-
 [53] {#pl.53.53}
 Expositio mystica in Ecclesiasten
 SALONII EPISCOPI IN ECCLESIASTEN EXPOSITIO MYSTICA.
 
 
-[0993B] {#pl.53.0993b}
+[993B] {#pl.53.993b}
 INTERLOCUTORES: VERANUS ET SALONIUS.
 VERANUS. Quot nominibus vocatus est Salomon?
 SALONIUS. Tribus, sicut Scripturae sacrae manifestissime docent, id est Salomon, Ydida, et Ecclesiastes.
@@ -37,133 +36,133 @@ VERANUS. Quomodo sonat in Latino sermone Cohelech, aut Ecclesiastes?
 SALONIUS. Ille proprie dicitur Ecclesiastes, qui coetum, id est Ecclesiam, congregat. Unde Latino sermone recte Ecclesiastes dicitur Concionator, quia concionatur, id est loquitur ad populum; et sermo ejus non ad unum specialiter, sed generaliter dirigitur ad omnes. Concionator ergo in Ecclesia sancta dici potest praedicator.
 
 
-[0993C] {#pl.53.0993c}
+[993C] {#pl.53.993c}
 VERANUS. Quot libros edidit Salomon?
 SALONIUS. Tres tantum juxta numerum vocabulorum suorum: Proverbia, Ecclesiasten et Cantica Canticorum.
 VERANUS. Quid ait Salomon in Proverbiis, aut quid docet in Ecclesiaste, vel Cantico Canticorum?
 SALONIUS. In Proverbiis docet parvulum, et per varias sententias, instruit quasi filium. In Ecclesiaste vero jam perfectae aetatis virum imbuit, ut intelligat quia in hujus mundi rebus nihil est perpetuum, nihil gloriosum aut magnum; sed omnia sunt brevia, caduca et vana, quae cernimus. In Cantico Canticorum jam consummatum virum atque perfectum in omnibus, et variis exornatum virtutibus; sponsi, id est, Domini nostri Jesu Christi amplexibus jungit.
 
 
-[0993D] {#pl.53.0993d}
+[993D] {#pl.53.993d}
 VERANUS. Spiritualiter autem quid significat ille Salomon, Ydida et Ecclesiastes?
 SALONIUS. Dominum Jesum Christum, qui est noster Salomon, id est pacificans omnia per sanguinem suum fecit utraque unum (Ephes. II), id est, de duobus populis unam sibi construxit Ecclesiam. Unde Apostolus: Christus, inquit, pax nostra, qui fecit utraque unum. Ipse est Ydida, id est, dilectissimus patris filius, de quo ipse Pater ad discipulos ait: Hic est Filius meus dilectus in quo mihi bene complacui (Matth. III; Marc. I; Luc. III). Ipse nimirum est Ecclesiastes, id est concionator noster qui congregat coetum, videlicet sanctam Ecclesiam de universo orbe terrarum, ad quem loquitur, dicens: Discite a me quia mitis sum et humilis corde, et invenietis requiem animabus vestris (Matth. XI). Hic est filius David, ad quem caeci in Evangelio clamabant dicentes: Miserere nostri, fili David (Matth. IX, XV et XX). Hic est etiam Rex Jerusalem, non terrestris, sed illius coelestis, quae est mater omnium nostrum.
 
 
-[0994B] {#pl.53.0994b}
+[994B] {#pl.53.994b}
 VERANUS. Quid est quod dicit Ecclesiastes: Vanitas vanitatum, et omnia vanitas (Eccle. I); cum scriptum sit in libro Genesis: Vidit Deus cuncta quae fecit et erant valde bona (Gen. I)? Si cuncta quae fecit Deus, valde bona sunt, quomodo ergo omnia vanitas; et non solum vanitas, sed etiam vanitas vanitatum?
 
 
-[0994C] {#pl.53.0994c}
+[994C] {#pl.53.994c}
 SALONIUS. Coelum et terra, maria et omnia quae in hoc circulo continentur, per se quidem bona sunt, quoniam a bono Deo creata sunt, sed comparata Deo, utique pro nihilo habenda sunt, quia semper Deus permanebit id quod est, illa vero omnia transibunt. Nam quae videntur temporalia sunt, quia transitoria; quae autem non videntur aeterna sunt.
 VERANUS. Quare bis replicavit sententiam suam dicens: Vanitas vanitatum, dixit Ecclesiastes; vanitas vanitatum et omnia vanitas?
 SALONIUS. Ad exaggerandam magnitudinem vanitatum iteravit sententiam suam, ut per hoc demonstraret quia omnis mundi gloria sicut flos feni marcescet, et sicut fumus pertransibit.
 
 
-[0994D] {#pl.53.0994d}
+[994D] {#pl.53.994d}
 VERANUS. De quibus generationibus dicit: Generatio praeterit, et generatio adveniet (Eccle. I)?
 SALONIUS. De generatione Judaeorum et generatione gentium. Recedit enim generatio prima Judaeorum, quoniam periit propter infidelitatem, et succedit generatio de gentibus, congregata videlicet sancta fidelium Ecclesia, quae per fidem Christi salvatur. Potest et sic intelligi: Generatio vadit, et generatio venit, id est, aliis morientibus, alii nascuntur, et quos prius videras, jam non vides, et incipis videre eos qui ante non fuerant.
 VERANUS. Quare Salomon dicit: Terra in aeternum stat (Ibid.), cum Dominus in Evangelio dicat: Coelum et terra transibunt (Matth. V et XXIV; Marc. XIII; Luc. XXI)?
 
 
-[0995A] {#pl.53.0995a}
+[995A] {#pl.53.995a}
 SALONIUS. Vere juxta Domini sententiam, Coelum et terra transibunt per meliorationem, sed non per ablationem; quia igne judicii purgata meliorabuntur, quoniam renovabuntur, sed penitus non destruentur. Tantum quippe ardebit coelum sursum et terra deorsum, quantum malitia hominum simul et daemonum coinquinari potuit. Ergo juxta sententiam Salomonis, terra in aeternum stabit (Eccle. I), quoniam nunquam destruetur; verumtamen renovabitur et meliorabitur.
 VERANUS. Quid significare voluit Salomon, cum ait: Oritur sol et occidit, et ad locum suum revertitur, ibique renascens gyrat per meridiem, et flectitur ad aquilonem (Ibid.)? Quis enim nescit quod oritur sol et occidit, et per incognitas nobis vias regreditur ad locum suum unde ortus est, ut iterum oriatur?
 
 
-[0995B] {#pl.53.0995b}
+[995B] {#pl.53.995b}
 SALONIUS. Hoc ideo Salomon dicit, ut ostenderet, quia sol ipse qui hominibus in lucem diei datus est, sua mutabilitate, id est ortu suo et occasu, quotidie hujus saeculi monstraret interitum. Per has namque mutationes temporum, et per ortum siderum et occasum, docet Salomon, quod humana aetas quotidie oritur et occidit.
 VERANUS. Quid sol in hoc loco spiritualiter significat?
 SALONIUS. Illum verum solem, Dominum videlicet Jesum Christum, qui est sol justitiae, de quo dicit propheta: Vobis qui timetis Deum, orietur sol justitiae (Mal. IV). Iste sol justitiae quotidie oritur timentibus se, id est fidelibus suis, sanctis videlicet et piis hominibus. Occidit etiam meridie, pseudoprophetis, id est haereticis et malis catholicis, quia propter peccata sua, lumen gratiae ipsius amittunt. Occidit et infidelibus, quia luce fidei non merentur illustrari.
 
 
-[0995C] {#pl.53.0995c}
+[995C] {#pl.53.995c}
 VERANUS. Quid est quod ait: Omnia flumina currunt in mare, et mare non redundat; ad locum unde exeunt, revertuntur ut iterum fluant (Eccle. I)? Quis enim novit, quod ad locum suum flumina revertuntur, ut iterum fluant?
 SALONIUS. Novit Ecclesiastes ille, scilicet Salomon, per gratiam sancti Spiritus. Sed iste noster Ecclesiastes, videlicet Jesus Christus, qui est ipsarum aquarum conditor; per potentiam divinitatis qua aequalis est Deo Patri, plenissime novit, quae flumina (quia in mare currunt) in abyssum defluunt, et per occultas venas ad capita fontium revertuntur, et de matre abysso iterum ebullire incipiunt.
 
 
-[0995D] {#pl.53.0995d}
+[995D] {#pl.53.995d}
 VERANUS. Spiritualiter autem quid significant haec flumina?
 SALONIUS. Per haec flumina designantur sancti praedicatores, qui, cum virtutibus emicant et doctrinis coruscant vere flumina sunt, quoniam aridam terram carnalium cordium, sancta sua praedicatione simul et operatione irrigant, ut afferant bonorum operum fructus.
 VERANUS. Quomodo ergo ut iterum revertantur haec flumina ad locum unde exeunt, refluunt?
 SALONIUS. Quia sancti praedicatores in omni doctrina et opere quod faciunt, ad laudem sui Creatoris recurrunt, ut Domino auctori suo laudes et gratias referant, per quem, ut talia facerent, et omne bonum suum acceperunt. Semper etenim ad fontem veri luminis revertuntur ne forte arescant et exsiccentur, ut ex eo aquam scientiae et gratiam virtutum accipiant, ut iterum fluant, hoc est, ut et semetipsos bonis operibus repleant, et aliorum cordibus fluenta doctrinae spiritualis infundant. Omnes etiam fideles flumina sunt, et haec flumina ad locum unde exeunt, revertuntur, quoniam per sancta desideria ad amorem sui Conditoris redeunt, et de omnibus bonis laudes et gratias illi referunt a quo ea perceperunt.
 
 
-[0996A] {#pl.53.0996a}
+[996A] {#pl.53.996a}
 VERANUS. Quare dedit Salomon cor suum, hoc est, sollicito corde studuit, scire prudentiam atque doctrinam, erroresque et stultitiam (Eccle. I)? Bonum quippe est scire prudentiam atque doctrinam, quid autem boni est scire errores atque stultitiam?
 
 
-[0996B] {#pl.53.0996b}
+[996B] {#pl.53.996b}
 SALONIUS. Sicut bonum est scire prudentiam et doctrinam, ita vere bonum est, errores scire et stultitiam, quoniam prima sapientia est carere stultitia: carere vero stultitia nemo potest, nisi qui intellexerit eam. Similiter nemo errores vitare potest, nisi qui eos intelligit: propterea in rebus terrenis plurima sunt noxia creata, ut dum ea vitamus erudiamur ad sapientiam.
 VERANUS. Quare fuit aequale studium Salomoni scire prudentiam et doctrinam, et econtrario, errores et stultitiam?
 SALONIUS. Ut dum appeteret alia, et alia declinaret, id est apprehenderet bona. et devitaret mala, vera ejus probaretur sapientia.
 
 
-[0996C] {#pl.53.0996c}
+[996C] {#pl.53.996c}
 VERANUS. Quid est quod Salomon dicit: Quia in multa sapientia multa sit indignatio, et qui addit scientiam addit et laborem (Ibid.)? Quomodo multa est indignatio in multa sapientia?
 SALONIUS. Ideo in multa sapientia est multa indignatio, quia quanto quisque majorem sapientiam percipit, tanto amplius sibi indignatur et dolet se vitiis et peccatis subjacere et non habere virtutes. Nam quanto quisque plus in sapientia proficit, tanto magis sibi irascitur de malis operibus quae gessit, et contristatur et dolet super peccatis suis, ideoque addit et laborem, quia quanto amplius coelestia et aeterna cognoscit, tanto magis dolendo et flendo laborat ut errorum laqueos evadere possit, et liberari valeat de hujus saeculi miseria.
 
 
-[0996D] {#pl.53.0996d}
+[996D] {#pl.53.996d}
 VERANUS. Quare dicit: Risum deputavi errorem, et gaudio dixi cur frustra deciperis (Eccle. II), cum hominum naturale sit ridere, et Dominus in Evangelio dicat: Gaudete et exsultate, quoniam merces vestra magna est in coelo (Matth. V; Luc. VI)?
 SALONIUS. Non reprehendit Salomon risum naturalem, id est modestum et honestum; unde alibi dicit: Vir sapiens 1 tacitus ridebit (Eccle. XXI): sed risum dissolutum et immoderatum atque perstrepentem appellat errorem, talis nempe risus vocatur cachinnus: similiter non spirituale, sed temporale gaudium vocat deceptionem. Illi vero qui praeterita mala sua non plangunt, neque intelligunt ruinam peccatorum suorum, et cachinnant et gaudent in rebus temporalibus, quia nova et brevia putant esse bona perpetua, et idcirco suavitate praesentis vitae decepti quotidie hujus saeculi errore vexantur.
 
 
-[0997A] {#pl.53.0997a}
+[997A] {#pl.53.997a}
 VERANUS. Quid est quod ait: Vidi in omnibus vanitatem et afflictionem animi, et nihil permanere sub sole (Eccle. II, IV, VI, VIII et XII)? Quomodo dicit nihil permanere sub sole cum superius dixerit: Terra autem in aeternum stat (Eccle. I)?
 SALONIUS. 2 Nihil enim permanebit sub sole quod non transeat, quoniam omnia vana sunt: unde in Evangelio ait Dominus: Coelum et terra transibunt (Matth. XXIV); attamen terra in aeternum stabit, quia non funditus destruetur, sed meliorabitur, sicut dictum est superius.
 
 
-[0997B] {#pl.53.0997b}
+[997B] {#pl.53.997b}
 VERANUS. Quare dicit: Sapientis oculi in capite ejus, stultus autem in tenebris ambulat (Eccle. II)? Nunquid oculi stulti non sunt in capite ipsius?
 SALONIUS. Oculi in hoc loco non possunt corporales, sed spirituales intelligi: oculi videlicet mentis, id est sensus et intentiones animi. Per caput vero designatur Christus, unde Apostolus ait: Caput viri Christus (I Cor. XI). Oculi viri sapientis in capite sunt, quia vir sapiens omnem intentionem suam ad Christum dirigit, et in Christo collocat, et oculos suae mentis semper ad coelestia meditanda sublevat: stultus vero in tenebris ambulat, quia et stultitiae simul, et peccatorum suorum tenebris obscuratur, et amore hujus mundi obscuratur; odit enim coelestia, et ideo non potest, sicut vir sapiens, ad coelum oculos suos erigere, quia non cogitat ea quae Dei sunt, sed quae hujus saeculi.
 
 
-[0997C] {#pl.53.0997c}
+[997C] {#pl.53.997c}
 VERANUS. Quid ergo distat inter virum sapientem et stultum?
 SALONIUS. Hoc distat, quia iste sapientia et claritate illustratur et exornatur; ille vero errore stultitiae suae obtenebratur et deturbatur. Tantum quippe distat inter sapientem et stultum, quantum inter diem et noctem, lucem et tenebras.
 VERANUS. Quomodo tantum distat inter sapientem et stultum, cum unus sit interitus utriusque: sic enim moritur doctus ut indoctus, sapiens ut insipiens (Eccle. II)?
 
 
-[0997D] {#pl.53.0997d}
+[997D] {#pl.53.997d}
 SALONIUS. Quamvis unus sit occasus, et similis mors sapientis et stulti, et saepe in hac vita magis affligatur sapiens quam stultus; tamen non erit similis memoria in futuro nec aequalem percipient remunerationem, quoniam sapiens in die judicii ad regni coelestis elevabitur gloriam, stultus vero demergetur in aeterna damnationis tormenta.
 VERANUS. Quis est ergo iste sapiens qui tantum distat a stulto quantum lux a tenebris? Nunquid ille qui philosophicae tantum disciplinae pollet affluentia, vel liberalium artium splendet eloquentia?
 
 
-[0998A] {#pl.53.0998a}
+[998A] {#pl.53.998a}
 SALONIUS. Nonnunquam saecularis prudentia inimica Deo est, et carnalis sapientia, quamvis eloquentiae floribus exornetur, nullum tamen in se spiritualem, nullum perpetuae beatitudinis fructum continet: sed ille veraciter est sapiens qui Dominum diligit, qui ejus mandata custodit, et quantum possibile est humanae fragilitati, ejus voluntatem in omnibus studet implere, de quo paulo inferius dicit: Homini bono, in conspectu suo dedit Deus sapientiam, et scientiam, et laetitiam (Ibid.).
 VERANUS. Quare statim subjungit: Peccatori autem dedit afflictionem et curam superfluam: si enim Deus peccatori homini dedit curam et sollicitudinem superfluam habere; quid ergo ipse peccat, si curis superfluis atque sollicitudine rerum temporalium affligitur?
 
 
-[0998B] {#pl.53.0998b}
+[998B] {#pl.53.998b}
 SALONIUS. Causa superfluae curae atque malae sollicitudinis non est in Deo, sed in illo qui ante sponte sua peccavit, quia peccatis suis exigentibus promeruit ut haberet curam superfluam et sollicitudinem: et ideo quod ait: Peccatori autem dedit curam superfluam, intelligendum est, suis meritis exigentibus dari permisit, videlicet quia peccator fuit.
 VERANUS. Quid vult demonstrare per hoc quod ait: Omnia tempus habent (Eccle. III)? Quod si omnia tempus habent, ergo aeternae Divinitatis substantia, tempus habet?
 SALONIUS. Absit; illa quippe ineffabilis aeterna majestatis divinae essentia quae omnia creavit ex nihilo, non loco clauditur, non tempore coangustatur, non ullo spatio terminatur: et idcirco Salomon, ut ostenderet de quibus hoc dixerit, statim subjungit dicens. Et suis spatiis transeunt universa sub coelo. Vult enim demonstrare quod contraria sibi sunt omnia quae in mundo sunt, et nihil est perpetuum ex omnibus quae sub coelo sunt, et ista tempus continent.
 
 
-[0998C] {#pl.53.0998c}
+[998C] {#pl.53.998c}
 VERANUS. De qua plantatione ait, aut de qua evulsione loquitur eum dicit: Tempus plantadi, et tempus evellendi quod plantatum est (Ibid.): Nunquid de plantatione aut evulsione arborum aut herbarum dicit?
 SALONIUS. Non, sed de nativitate et morte hominum: nam quod superius dixit: Tempus nascendi, hoc est quod sequitur, et tempus plantandi: hoc est enim plantare quod nascitur. Quod supra dicit, tempus moriendi, hoc est quod hic sequitur, tempus evellendi id quod plantatum est: nam evelli, hoc est quod et mori. Soli quippe Deo notus est ortus et occasus hominum, id est tempus nascendi, et tempus pereundi, et tempus plantandi, et tempus evellendi: quoniam ipse instituit et tempus in quo unusquisque nasceretur et plantaretur ad vitam, et tempus in quo moreretur et de hac vita evelleretur; hoc est per sententiam mortis eradicaretur.
 
 
-[0998D] {#pl.53.0998d}
+[998D] {#pl.53.998d}
 VERANUS. Quid est quod iterum dicit: Tempus occidendi et tempus sanandi (Ibid.)? Nulli quippe dubium, quod tempus sanandi a Deo conceditur, sed nunquam Deus instituit tempus occidendi alium: aut eum quem semel occiderit homo, poterit unquam sanare.
 
 
-[0999A] {#pl.53.0999a}
+[999A] {#pl.53.999a}
 SALONIUS. Non utique; sed illi soli est tempus occidendi et tempus sanandi, qui per Mosen loquitur, dicens: Ego occidam et ego vivere faciam, percutiam et ego sanabo (Deut. XXXII). Ipse nimirum statuit tempus in quo peccatores occidantur, et sanentur infirmi, hoc est peccatis languidi. Tunc enim occidit, cum vel corporis infirmitate vel aliqua mundi hujus adversitate peccatores affligit ut corrigantur et moriantur peccatis, et vivant Deo. Saepe namque Deus ideo flagellat sceleratos, ut eos occidat et sanet, id est ut desinant esse quod sunt, et incipiant esse quod non sunt. Est ergo tempus sanandi, cum Deus omnipotens eos quos occidit, id est adversitatibus misericorditer afflixit, per occultam inspirationem compungit, et ad poenitentiam provocat.
 
 
-[0999B] {#pl.53.0999b}
+[999B] {#pl.53.999b}
 VERANUS. De qua destructione vel aedificatione loquitur, cum dicit: Tempus destruendi et tempus aedificandi (Ibid.)? Nunquid de aedificatione ac destructione domorum loquitur? Quid enim nobis prodesset, si hoc diceret? Quis enim nescit quod alii destruunt, et alii aedificant domos?
 SALONIUS. Non hic loquitur Salomon de domorum, sed de malorum destructione, et aedificatione bonorum; quoniam necesse est prius mala destruere, et sic bona postea aedificare, juxta illud Psalmistae: Declina a malo, et fac bonum (Psal. XXXVI). Hoc ergo dicit, quia tempus est destruendi mala et tempus est aedificandi bona, quoniam in praesenti vita concessum est nobis tempus a Deo ut destruamus mala, et aedificemus bona: id est, prius in nobis per poenitentiam deleamus peccata; postea vero per sancta desideria, virtutum construamus aedificia.
 
 
-[0999C] {#pl.53.0999c}
+[999C] {#pl.53.999c}
 VERANUS. Quare dicit: Tempus flendi et tempus ridendi, tempus plangendi et tempus saltandi (Eccle. III)? Quis enim ignorat, quia alio tempore flemus, alio autem ridemus? aut quid profuit dicere, tempus saltandi? Nunquid forsitan ostendere voluit, quia oportet nos saltationum exercere ludicra?
 SALONIUS. Absit; nihil oportet nos scurriliter agere: sed tempus flendi est in vita praesenti; tempus ridendi in vita futura. Qui ergo in praesenti vita, quotidianis fletibus et lacrymis se purgare studuerit, in vita futura ridebit, id est gaudebit. Similiter tempus plangendi est vita praesens; tempus saltandi est vita beata. In motu namque saltationis, homo suae mentis gaudium et animi demonstrat affectum. Qui ergo in hac vita plangendo studet abolere peccata, in futura vita saltabit, id est laetabitur et exsultabit in gloria aeternae felicitatis.
 
 
-[0999D] {#pl.53.0999d}
+[999D] {#pl.53.999d}
 VERANUS. Quid est quod ait: Tempus spargendi lapides, et tempus colligendi (Ibid.)? Quid enim prodest lapides spargere, aut quid prodest colligere; nisi forte domum aliquis velit aedificare?
 SALONIUS. Non de hac causa loquitur Salomon; sed de gentium dispersione et collectione. Nam per lapides, gentes assignantur: Unde Joannes: Potens est, inquit, Deus de lapidibus istis suscitare filios Abrahae (Matth. III). Tempus enim fuit spargendi lapides ante adventum Domini, quia gentiles non permanserunt in unitate fidei, sed recedentes a Deo dispersi sunt, quia varios deos adorabant, et diversa idola colebant: tempus autem fuit colligendi lapides post adventum Domini, quia, sicut Apostolus dicit: Ubi venerit plenitudo temporis, misit Deus Filium suum factum ex muliere, factum sub lege, ut eos qui sub lege erant redimeret, ut adoptionem filiorum reciperemus (Gal. IV). Tunc quippe coepit colligere lapides, quia, peracto passionis ac resurrectionis suae mysterio, direxit apostolos suos in universum terrarum orbem, dicens: Ite, docete omnes gentes, baptizate eos in nomine Patris, et Filii, et Spiritus sancti (Matth. XXVIII). Deinde celebrato quadragesimo die, mysterio ascensionis in coelos; mox ut ab apostolis fama nominis ejus diffusa est, longe lateque per mundum, lapides, id est gentiles, qui erant dispersi per variam idolorum culturam, collecti sunt, quia resipiscentes et abominantes idola, in unitatem fidei convenerunt.
 
@@ -443,5 +442,5 @@ VERANUS. Quis est ergo veraciter homo?
 SALONIUS. Ille qui Deum timet, et mandata ejus custodit.
 
 
-[53] {#pl.53.53}
+[53] {#pl.53.53.2}
 Vulgata vix tacite ridebit. Nihil enim pro Quia nihil. Improprie vocat decimum ordinem numerum illum angelorum qui ex novem ordinibus cecidit, nam novem tantum esse angelorum ordines, et ex quolibet ordine aliquos cecidisse docent theologi. Vide S. Thomam, part. 1, quaest. 63, art. 9, ad 3, et quaest. 108.

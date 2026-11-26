@@ -1,17 +1,17 @@
 ---
-id: pg.062.4042
-sigla: pg.62.on-holy-and-great-friday-and-the-passion
+id: pg.062.4042.grc
+work: pg.062.4042
 title: "On Holy and Great Friday and the Passion"
-work: "On Holy and Great Friday and the Passion"
 creator: "John Chrysostom"
 language: grc
 original-language: yes
-authority-type: patristic
-volume: "PG 62"
+authority-type: father
+edition: "PG 62"
 columns: "719–721"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Graeca (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pg/4042.xml)"
 status: current
-anchors: "sigla.reference — {#pg.62.colN}"
+anchors: "migne-column — {#pg.62.colN}"
 ---
 
 # On Holy and Great Friday and the Passion
@@ -19,19 +19,16 @@ anchors: "sigla.reference — {#pg.62.colN}"
 **Author**: John Chrysostom  
 **Series**: PG 62  
 **Columns**: 719–721  
-
 [719] {#pg.62.719}
 
 ### SPURIA.
 
 ### IN SPURIA SEQUENTIA.
-raro offerre; quamobrem cum jam multas ejusdem farinæ homilias protulisset, cæteras quæ in dies emergebant repulit, et quarumdam catalogum et titulos typis mandavit; nec sine tædio memorans illam farraginem Spuriorum quam jam publicaverat. Nos vero, ut jam diximus, spurias omnes homilias quas Savilius Chrysostomi nomine publicavit, ad calcem tomorum emisimus. Cæteras vero quas Savilius rejecit, et alias quas ingenti numero in bibliothecis deteximus, tineis et vermibus rodendas in perpetuum amandamus.
-
-Hanc porro tantam nobis Spuriorum silvam pepererunt, tum scriptores multi nullius pretii et nominis, qui ut scripta orationesque suas venditarent, Chrysostomi, tantæ famæ auctoris, nomen præmittebant; tum etiam bibliopolæ, qui lucri causa et ut emptores allicerent, omnia, expuncto etiam scriptorum vocabulo, Joannis Chrysostomi nomine prostare impune curabant. Hinc factum est ut in plurimis Manuscriptorum bibliothecis, Severiani Gabalorum, Theophylacti, aliorumque ignotorum opera Chrysostomi nomen præ se ferant. Ea vero quæ Severiani Gabalorum sunt, quia ille eodem quo Chrysostomus tempore scribebat, nomine Severiani edidimus: cætera vero, aliis in libris cum auctoris sui nomine typis data, ablegavimus. Ignotorum vero spuria scripta ea tantum quæ Savilius dedit, in finem singulorum tomorum amandamus.
+raro offerre; quamobrem cum jam multas ejusdem farinæ homilias protulisset, cæteras quæ in dies emergebant repulit, et quarumdam catalogum et titulos typis mandavit; nec sine tædio memorans illam farraginem Spuriorum quam jam publicaverat. Nos vero, ut jam diximus, spurias omnes homilias quas Savilius Chrysostomi nomine publicavit, ad calcem tomorum emisimus. Cæteras vero quas Savilius rejecit, et alias quas ingenti numero in bibliothecis deteximus, tineis et vermibus rodendas in perpetuum amandamus. Hanc porro tantam nobis Spuriorum silvam pepererunt, tum scriptores multi nullius pretii et nominis, qui ut scripta orationesque suas venditarent, Chrysostomi, tantæ famæ auctoris, nomen præmittebant; tum etiam bibliopolæ, qui lucri causa et ut emptores allicerent, omnia, expuncto etiam scriptorum vocabulo, Joannis Chrysostomi nomine prostare impune curabant. Hinc factum est ut in plurimis Manuscriptorum bibliothecis, Severiani Gabalorum, Theophylacti, aliorumque ignotorum opera Chrysostomi nomen præ se ferant. Ea vero quæ Severiani Gabalorum sunt, quia ille eodem quo Chrysostomus tempore scribebat, nomine Severiani edidimus: cætera vero, aliis in libris cum auctoris sui nomine typis data, ablegavimus. Ignotorum vero spuria scripta ea tantum quæ Savilius dedit, in finem singulorum tomorum amandamus.
 
 ### [792] Εἰς τὰς θυσίας τοῦ Κάϊν, καὶ εἰς τὰ δῶρα τοῦ Ἄβελ, καὶ περὶ τῶν Γιγάντων, καὶ περὶ τοῦ κατακλυσμοῦ, καὶ περὶ ἄστρων καὶ εἱμαρμένης.
 Μήτηρ εὐταξίας ἀκολουθία, ὄψιν μὲν καὶ πρόσωπον ἔχουσα ταῖς ὑποθέσεσι, εὐκρινῆ δὲ καὶ ἀσύγχυτον φυλάττουσα τὴν τῶν ἀκουόντων διάνοιαν. Μὴ τοίνυν ἀπεχώμεθα τῆς ἀκολουθίας, ἀλλὰ κἂν αἱ ἀναγνώσεις τὸν ἴδιον ἀνύσωσαν δρόμον, ἡμεῖς δὲ τῆς ἱστορίας τὴν ἀκολουθίαν φυλάξωμεν. Ἐν τοῖς προηγησαμένοις λόγοις παρεδίδοτο ἐκ τῆς τοῦ ἁγίου Πνεύματος διδασκαλίας, τίς γέγονεν ἡ τοῦ ἀνθρώπου κατασκευὴ, τίς ἡ τιμὴ, τίς ἡ τάξις, τίς ἡ τῶν πραγμάτων δοθεῖσα ἡγεμονία. Ἥκει γὰρ τούτοις ἡ ἀπάτη ἡ ἐν παραδείσῳ, ἡ ἐξετασθεῖσα δίκη, ἡ ἐξενεχθεῖσα μετὰ φιλανθρωπίας ἀπόφασις. Τούτοις ἠκολούθησε τὰ κατὰ τὸν Κάϊν καὶ τὸν Ἄβελ, ὄψει μὲν τῇ αὐτῇ τὸν Θεὸν τιμᾷν ἐπιχειρησάντων, διαφόρῳ δὲ διαθέσει τὴν λειτουργίαν ἀναλαβόντων. Προσήνεγκε γὰρ καὶ οὗτος κἀκεῖνος· ἀλλὰ τοῦ μὲν σχῆμα μόνον δώρου εἶχεν ἡ προσφορὰ, τοῦ δὲ καὶ τὴν πρέπουσαν διάθεσιν καὶ τιμήν. Εἶτα ἠκολούθησε φθόνος. Τῇ γὰρ εὐσεβείᾳ ἀκολουθεῖ ἀεὶ παρὰ μὲν τῶν κακῶν φθόνος, παρὰ δὲ τοῦ βραβευτοῦ στέφανος. Ἀνῃρέθη ὁ Ἄβελ ὁ πρῶτος τῆς δικαιοσύνης κῆρυξ, ὁ πρῶτος εὐσέβειαν ἀγαπήσας καὶ μεταδιώξας, ὁ πρῶτος ἀλήθειαν τιμήσας καὶ μετὰ ἀληθείας τὸν Θεὸν ἀγαπήσας καὶ προσκυνήσας, ἐν πολλοῖς μιμητὴς τοῦ Χριστοῦ γενόμενος. Εὑρίσκω γὰρ τὸν ἅγιον Ἄβελ πολλάς τοῦ Χριστοῦ εἰκόνας δεξάμενον. Ὥσπερ γὰρ ὁ Σωτήρ, τῶν μετὰ τὸν νόμον ἀνακαινιζομένων ἀρχηγὸς καὶ πρῶτος δίκαιος, οὕτω τῶν ἀρχαίων πάντων ἀνθρώπων ἀρχηγὸς δικαιοσύνης Ἄβελ. Οὔτε ἐν τῷ ἀνακαινισμῷ τῆς ἀνθρωπότητος, ἣν ἀνεκαίνισεν ὁ πάντων Δεσπότης, εὑρίσκεις τι τοῦ Δεσποτικοῦ πρῶτον σώματος, οὔτε ἐν τῇ παλαιᾷ τῶν ἀνθρώπων τάξει εὑρίσκεις δικαιοσύνην προλάμψασαν τοῦ Ἄβελ. Ἐκεῖνος ἀρχηγὸς τῶν παλαιῶν δικαίων, καὶ οὗτος ἀρχηγὸς καὶ τῶν νέων δικαίων, καὶ τῶν μετὰ ἀληθείας ἀνακαινιζομένων ἁγίων. Διὰ τοῦτο ὁ Σωτὴρ ἔπηξε τοῦ Ἄβελ τὴν μνήμην πάσης δικαιοσύνης ἀρχήν. Λέγει γὰρ Ἰουδαίοις· Ἀμὴν λέγω ὑμῖν, ἐκδικηθήσεται ἐκ τῆς γενεᾶς ταύτης πᾶν αἷμα δίκαιον ἐκχυνόμενον ἀπὸ καταβολῆς κόσμου, ἀπὸ τοῦ αἵματος Ἄβελ τοῦ δικαίου, ἕως τοῦ αἵματος Ζαχαρίου, ὃν ἐφονεύσατε μεταξὺ τοῦ ναοῦ καὶ τοῦ θυσιαστηρίου. Ἀρχὴν ἔπηξε δικαιοσύνης τὸν ἐπιβουλευόμενον μὲν παρὰ ἀνθρώποις, στεφανούμενον δὲ παρὰ τῷ Θεῷ, τὸν Ἄβελ. Καὶ ὅρα τὸ θαυμαστόν. Ἐπειδὴ Ἄβελ πρῶτος δικαιοσύνῃ συνηγωνίσατο, πρῶτος ὑπὲρ εὐσεβείας ἠξιώθη παθεῖν. Ἐγένετο Χριστοῦ εἰκὼν τοῦ δι' ἀλήθειαν παθόντος, καὶ εὑρέθη καὶ τὸ αἷμα τοῦ Ἄβελ πλησιάζον τῷ Δεσποτικῷ αἵματι, καὶ πολλὴν ἔχον τὴν ἐγγύτητα διὰ τὴν πίστιν. Οἷον τὸ αἷμα τὸ σωτήριον διδασκαλεῖόν ἐστι πάσης τῆς οἰκουμένης· οὐδὲν ἡμᾶς παιδεύει τὴν εὐσέβειαν, ἢ τὸ αἷμα τὸ Δεσποτικὸν, ὥσπερ γλώττῃ, τῇ ἀληθείᾳ κεχρημένον. Ἐβόησε καὶ τὸ αἷμα τοῦ Ἄβελ, βοᾷ καὶ τὸ αἷμα τοῦ Χριστοῦ. Ἀλλ' ἐκεῖνο μὲν βοᾷ ἐντυγχάνον, τοῦτο δὲ βοᾷ ἱλασμὸν φέρον τῷ κόσμῳ. Ἐπειδὴ γὰρ καὶ τὸ αἷμα τὸ Δεσποτικὸν δίκην σάλπιγγος ἤχησεν εἰς τὰ πέρατα, καὶ τὸ αἷμα Ἄβελ ἐνέτυχε τῷ Θεῷ, ὁ Ἀπόστολος μνημο-
 
 
 [721] {#pg.62.721}
-νεύσας καὶ τούτου, κἀκείνου τοῦ αἵματος, τῇ παρεξετάσει εἰς μεῖζον ὕψος ἐπῆρε τὸ ἀληθῶς ἀνώτερον αἷμα· λέγει γάρ· Προσεληλύθαμεν ὄρει Σιὼν, καὶ πόλει Θεοῦ ζῶντος, Ἱερουσαλὴμ ἐπουρανίῳ, καὶ μυριάσιν ἀγγέλων πανηγύρει, καὶ ἐκκλησίᾳ πρωτοτόκων ἀπογεγραμμένων ἐν οὐρανοῖς, καὶ κριτῇ Θεῷ ζῶντι, καὶ πνεύμασιν ἁγίων τετελειωμένων, καὶ αἵματι ῥαντισμοῦ κρεῖττον λαλοῦντι παρὰ τοῦ Ἄβελ. Τὸ μὲν γὰρ λαλεῖ ἐντυγχάνον ὑπὲρ ἁμαρτωλῶν, καὶ ἱλασμὸν φέρον τῷ κόσμῳ. Τὸ γὰρ [793] αἷμα Χριστοῦ ῥαντισμὸς τῆς οἰκουμένης, τὸ αἷμα Χριστοῦ λύτρον τῶν ἀνθρώπων. Κρεῖττον, φησὶ, παρὰ τοῦ Ἄβελ λαλοῦντι · καθ' ὅσον  τὸ μὲν ἐντυγχάνει, τὸ δὲ συνχωρεῖ. Ἔπειτα πάλιν εἰκόνα εἶχε τοῦ Δεσποτικοῦ αἵματος τὸ τοῦ Ἄβελ κατὰ τοῦτον τὸν τρόπον· Ὁ Ἀδὰμ ἁμαρτήσας ὑπέπεσε τῇ κατάρᾳ τοῦ θανάτου, Γῆ εἶ, καὶ εἰς γῆν ἀπελεύσῃ. Ἐδέξατο τὴν ἀπόφασιν· Ἄβελ δίκαιος γεγονὼς, καὶ πταίσμασι μὴ ὑποπεσὼν, ἀλλὰ καὶ μαρτυρηθεὶς τῇ θείᾳ ψήφῳ, ἐνεπολιτεύσατο σεμνῶς τῷ βίῳ. Εἶτα ὁ μιαιφόνος Κάϊν ἀνοίξας τὰς πύλας τοῦ θανάτου ἐποίησε κακὴν πάροδον γενέσθαι τῷ θανάτῳ, μᾶλλον δὲ καλήν. Ὅρα γὰρ τὸ τοῦ Θεοῦ φιλάνθρωπον. Οἱ κατάδικοι οὐδέπω ἦσαν τεθνηκότες, οὔτε ὁ Ἀδὰμ, οὔτε ἡ Εὔα· ὁ Ἄβελ μὴ ἁμαρτήσας πρῶτον ***
+νεύσας καὶ τούτου, κἀκείνου τοῦ αἵματος, τῇ παρεξετάσει εἰς μεῖζον ὕψος ἐπῆρε τὸ ἀληθῶς ἀνώτερον αἷμα· λέγει γάρ· Προσεληλύθαμεν ὄρει Σιὼν, καὶ πόλει Θεοῦ ζῶντος, Ἱερουσαλὴμ ἐπουρανίῳ, καὶ μυριάσιν ἀγγέλων πανηγύρει, καὶ ἐκκλησίᾳ πρωτοτόκων ἀπογεγραμμένων ἐν οὐρανοῖς, καὶ κριτῇ Θεῷ ζῶντι, καὶ πνεύμασιν ἁγίων τετελειωμένων, καὶ αἵματι ῥαντισμοῦ κρεῖττον λαλοῦντι παρὰ τοῦ Ἄβελ. Τὸ μὲν γὰρ λαλεῖ ἐντυγχάνον ὑπὲρ ἁμαρτωλῶν, καὶ ἱλασμὸν φέρον τῷ κόσμῳ. Τὸ γὰρ [793] αἷμα Χριστοῦ ῥαντισμὸς τῆς οἰκουμένης, τὸ αἷμα Χριστοῦ λύτρον τῶν ἀνθρώπων. Κρεῖττον, φησὶ, παρὰ τοῦ Ἄβελ λαλοῦντι · καθ' ὅσον τὸ μὲν ἐντυγχάνει, τὸ δὲ συνχωρεῖ. Ἔπειτα πάλιν εἰκόνα εἶχε τοῦ Δεσποτικοῦ αἵματος τὸ τοῦ Ἄβελ κατὰ τοῦτον τὸν τρόπον· Ὁ Ἀδὰμ ἁμαρτήσας ὑπέπεσε τῇ κατάρᾳ τοῦ θανάτου, Γῆ εἶ, καὶ εἰς γῆν ἀπελεύσῃ. Ἐδέξατο τὴν ἀπόφασιν· Ἄβελ δίκαιος γεγονὼς, καὶ πταίσμασι μὴ ὑποπεσὼν, ἀλλὰ καὶ μαρτυρηθεὶς τῇ θείᾳ ψήφῳ, ἐνεπολιτεύσατο σεμνῶς τῷ βίῳ. Εἶτα ὁ μιαιφόνος Κάϊν ἀνοίξας τὰς πύλας τοῦ θανάτου ἐποίησε κακὴν πάροδον γενέσθαι τῷ θανάτῳ, μᾶλλον δὲ καλήν. Ὅρα γὰρ τὸ τοῦ Θεοῦ φιλάνθρωπον. Οἱ κατάδικοι οὐδέπω ἦσαν τεθνηκότες, οὔτε ὁ Ἀδὰμ, οὔτε ἡ Εὔα· ὁ Ἄβελ μὴ ἁμαρτήσας πρῶτον ***

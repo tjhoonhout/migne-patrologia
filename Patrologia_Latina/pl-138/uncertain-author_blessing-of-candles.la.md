@@ -1,17 +1,17 @@
 ---
-id: pl.138.813
-sigla: pl.138.blessing-of-candles
+id: pl.138.813.la
+work: pl.138.813
 title: "Blessing of candles"
-work: "Blessing of candles"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 138"
+authority-type: father
+edition: "PL 138"
 columns: "138"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/813.xml)"
 status: current
-anchors: "sigla.reference — {#pl.138.colN}"
+anchors: "migne-column — {#pl.138.colN}"
 ---
 
 # Blessing of candles
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.138.colN}"
 **Author**: Uncertain author  
 **Series**: PL 138  
 **Columns**: 138  
-
 [138] {#pl.138.138}
 Benedictio cereorum
 BENEDICTIO CEREORUM. III Non. Febr. Ypapanti. Ad sanctam Mariam. (Ex cod. Vind. theol. n. 685 saec. X.)
@@ -79,5 +78,5 @@ Ant. Lumen ad Revelation. etc. V\ Accipiens Simeon puerum in manibus: gratias ag
 Omnipotens sempiterne Deus! qui unigenitum tuum ante tempora de te genitum, sed temporaliter de Maria virgine incarnatum, lumen verum, et indeficiens ad depellendas humani generis tenebras, et ad incendendum lumen fidei et veritatis in mundum misisti; concede propitius, ut sicut exterius corporali, ita etiam interius luce spirituali mereamur irradiari. Per eund. Christ.
 
 
-[138] {#pl.138.138}
+[138] {#pl.138.138.2}
 Jos. Beletho, qui vixit saec. XII, in explicatione divinorum offic. Haec celebritas etiam Candelaria dicta memoratur ab antiquissima Romanorum consuetudine in principio Februarii urbem lustrandi, eam circumeundo seu ambiendo cum candelis ardentibus in manibus, unde etiam Amburbale vocatum festum. Pleraque hujus ritus festivi orationes et antiphonae cum usu hodierno Romano conveniunt, de cujus antiquitate diximus P. III. Disquis. IX, c. 2, n. 12. Nuspiam vero quidpiam in nostris monumentis liturgicis occurrit de benedictione novi ignis e silice excussi, unde cerei accenderentur. Cujus meminit S. Bernardus initio sermonis 1, de Purif. variique libri rituales apud Martenium. Miss. R. Exaudi, etc. leg. tuae.

@@ -1,17 +1,17 @@
 ---
-id: pl.202.275
-sigla: pl.202.letter-to-peter
+id: pl.202.275.la
+work: pl.202.275
 title: "Letter to Peter"
-work: "Letter to Peter"
 creator: "Alexander III"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 202"
+authority-type: father
+edition: "PL 202"
 columns: "202"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/275.xml)"
 status: current
-anchors: "sigla.reference — {#pl.202.colN}"
+anchors: "migne-column — {#pl.202.colN}"
 ---
 
 # Letter to Peter
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.202.colN}"
 **Author**: Alexander III  
 **Series**: PL 202  
 **Columns**: 202  
-
 [202] {#pl.202.202}
 Epistola ad Petrum
 ALEXANDRI III PAPAE EPISTOLAE LVI AD PETRUM ABBATEM S. REMIGII ET ALIOS

@@ -1,17 +1,17 @@
 ---
-id: pl.063.3283
-sigla: pl.63.on-music
+id: pl.063.3283.la
+work: pl.063.3283
 title: "On Music"
-work: "On Music"
 creator: "Boethius"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 63"
+authority-type: father
+edition: "PL 63"
 columns: "63"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3283.xml)"
 status: current
-anchors: "sigla.reference — {#pl.63.colN}"
+anchors: "migne-column — {#pl.63.colN}"
 ---
 
 # On Music
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.63.colN}"
 **Author**: Boethius  
 **Series**: PL 63  
 **Columns**: 63  
-
 [63] {#pl.63.63}
 De musica
 AN. MANL. SEV. BOETII DE MUSICA LIBRI QUINQUE.
@@ -91,7 +90,7 @@ Illud tamen esse cognitum debet, quod omnes musicae consonantiae, aut in duplici
 ### CAPUT VIII. Quid sit sonus, quid intervallum, quid concinentia.
 
 
-[1175D] {#pl.63.1175d}
+[1175D] {#pl.63.1175d.2}
 CAPUT VIII. Quid sit sonus, quid intervallum, quid concinentia.
 Sonus igitur est vocis casus, emmeles, id est aptus melo, in unam intensionem. Sonum vero non generalem nunc volumus definire; sed eum qui graece dicitur phthongus, dictus a similitudine loquendi φθέγγεσθαι. Intervallum vero est soni acuti gravisque distantia. Consonantia est acuti soni gravisque mixtura, suaviter uniformiterque auribus accidens. Dissonantia vero est duorum sonorum sibimet permixtorum ad aurem veniens aspera atque injocunda percussio. Nam dum sibimet misceri nolunt, et quodammodo integer uterque nititur pervenire, cumque alter alteri officit, ad sensum insuaviter uterque transmittitur.
 
@@ -584,7 +583,7 @@ Sed hanc si quaerimus 195 in integris numeris differentiam collocare, quoniam in
 CAPUT V. Quemadmodum Philolaus tonum dividat.
 
 
-[1229A] {#pl.63.1229a}
+[1229A] {#pl.63.1229a.2}
 Philolaus vero Pythagoricus alio modo tonum dividere tentavit; statuens scilicet primordium toni ab eo numero qui primus cubum a primo impari (quod maxime apud Pythagoricos honorabile fuit) efficeret. Nam cum ternarius numerus primus sit impar, tres tertio 9, atque id ter si duxeris, 27 necessario exsurgent, qui ad 24 numerum tono distat, eamdem ternarii differentiam servans. Ternarius enim 24 summae octava pars est. Quae eisdem addita primum a ternario cubum 20 ac 7 reddit. Ex hoc igitur Philolaus duas efficit partes: unam quae dimidio sit major, eamque apotomen vocat; reliquam quae dimidio sit minor, eamque rursus diesim dicit, quam posteri semitonum minus appellavere. Harum vero differentiam comma ac primum diesim in 13 unitatibus constare arbitratur, eo quod 197 hoc inter 256 et 243 pervisa sit differentia. Quodque idem numerus, id est 13, ex novenario ternario atque unitate consistat, quae unitas puncti obtineat locum. Ternarius vero primae imparis lineae. Novenarius primi imparis quadrati. Ex his igitur causis cum 13 diesim ponat, quod semitonium nuncupatur, reliquam 27 numeri partem quae ex 14 unitatibus continetur, 198 apotome esse constituit. Sed quoniam inter 13 et 14 unitas differentiam facit, unitatem loco commatis censet esse ponendam, totum vero tonum in 27 unitatibus locat, eo quod inter 216 ac 243 qui inter se distant tono 27 sit differentia.
 
 ### CAPUT VI. Tonum ex duobus semitoniis ac commate constare.
@@ -1026,5 +1025,5 @@ CAPUT XVIII. Quemadmodum tetrachordorum divisionem fieri dicat oportere.
 Ptolemaeus 391 tetrachorda diversa ratione partitur. Illud in principio statuens, ut inter duos altrinsecus sonos tales voculae aptentur, quae se superparticularibus proportionibus excedant, inaequalibus tamen, quoniam superparticularis proportio non potest in aequa dividi. Dehinc ut omnis comparatio, quae fit ad eum nervum qui est gravissimus, in tribus minor sit caeteris, quae acutis vocibus conjunguntur. Sed in his ea quae spissa nominamus talia esse debent, ut duae proportiones, quae gravitati sunt proximae, minores sint ea proportione quae relinquuntur ad acutum, 392 in non spissis vero ut in diatonicis generibus nusquam una.
 
 
-[63] {#pl.63.63}
+[63] {#pl.63.63.2}
 Idem quoque. Sensibilibus. Ferient. Est non legitur. Humanitati. Sit. Ex non legitur Comparatos. Vero non legitur. Vero. Afficiant. Gortinius. More. Ad non habetur. Studiosis. Fit. In antiquis moris. Instituta. Decerpas. Effert. Celerioribus. Extornet. Non est. Exequamur. Singulas. Idcirco. Erga Unquam ullo. Permisceret. Exaudit. Mutari. Concientia. Haec. Etiam. Non quod lignea sit regula. Pluralitatis. Symphonia. Fit. Naturalis. Intercidit. Consistere, Dudum. Credulitas. Proprie. Sint Sola. Finitur. Diazeuxis. Discedens. Ditonum. Coaptetur. Hinc. Diatono. In diatono. Enim. Diatono. Hic ergo Tetrachordorum. Qui. Consonantias. Pulsis. Amplius dicam. Illis. Autem. Offensaque. Ut ait Plato non habetur. Consonantias. Concordiam. Enim. Ut sonus sonum comprehendat distantia. Tripli. Caeterasque. Quoad. Earumdem. Postvero et ratio diligentius explicabitur. Proportionem. Auctius. Auledus. Assumpsit. Sint. Demonstranda. Progreditur. Bipedalis. Vero. Ea. Relatione. Relativae. Intelligimus. Quae de iis. Vero. Utrorumque. Sunt. Fient. Decesserit. Ternarius. Denominatione multiplices. Sunt. Sesquialteras. Inquirendis. Qui. Extendas. Igitur. Integre. Metiebatur. Ternarius et quaternarius. Multiplicatis. Vel. Vel. Ternarius ad binarium. In tribus constat terminis. Minimam. Earum. Procreentur Haec. Rursus idem de ternario. Sin. Numeros. Primus. Tres numeri. Profluat monstrabimus. Tertius. Constituatur. Multiplicatione. Fiunt. Vel. Fiunt. Enim. Eodemque. Eaque. Denario. 40 et 10. Vigies. Collocemus. Multiplicamus. De his. Consentiens. Et Concinentiam. Igitur Concinentia. In. Pervideatur. Duplus. Ejusdem. Erit. Primus. Apponatur. Constat. Sit. Alii. Haec. Ac. Reliquisque. Sesquitertia. Ipsam. Sublatoque. Praescribat. In eo genere statuitur. Necessarium. Approbatur. Statuamus. Duplicem. Aptandam. Consonantia. Comparatione. Et illud. Consonantias Ergo. Sibimet. Consonantiae. Fiet. Sint. Haec. Ejusque. Constituit. Multitudine. Efficiet. Ejus. Propterea. Henrici Glareani additio. Retinent. Ducitur. Invenietur. Non habet. His. Distantiae. Ac. Naturalis. Integri. 17. Non habetur. Implent. Tenent Consistere. Non legitur. Invenietur. Haec. Apotomen. Vincet. Non habetur. Enim. Lineariter. Accipiantur. Si igitur tribus. Qui. Ad. Consonantiam. Intelligit. Conjungatur. Non habetur. Metitur. Unitate. Non habet. Non habetur. Qui. Non habetur. Fit. Enim. Minorem. Non habetur. Multiplicetque The following two notes appear at the foot of columns 1239 and 1240, but the callout figures (+ and *) have not been printed in the text. Minor proportio 74 ad 73. Major 75 ad 74. Necesse. Al. Demonstrabitur. The following two notes appear at the foot of columns 1241 and 1242, but their callout figures (+) have not been printed in the text. Major alias. Minor alias. Sit. De. Necesse. Necesse. Ratiocinationem. Non habetur. 441. F 59049. Hic. Si sint proportionaliter numeri. Sola. Incident. Eadem quae utrosque. In vetuste codice non est. B igitur habet in se totum. Hujus autem. A ducentis sexaginta duobus millibus 144. Sed haec lectio non placet Glareano. Descriptio. Non habetur. Principalis principalium. This note appears at the foot of column 1253, but the callout figure (a) has not been printed in the text. Figura Henrici Glareani. Quae. Sesquioctavum. Obtinebit. Appositis. Extulero. Non leguntur. Ad neten hyperboleon. Non habetur. Resonat. Suprascriptis. Qui. Facultas. Vero. Diatonos duabus CC litteris. Distans a nete. Illud. Diatoni. Non habetur. Igitur. Non leguntur. Ea est. Ea. Non legitur. Iterum. Sumatur. Eamdem. 6144. Distat. Non legitur. 9084. Non habetur. Conspiciatur. Princeps. Paranete hyperboleon enharmonios, alia trite diatonos, et chromatice, alia. Et enharmonios. Et lychanos meson enharmonios. Et lychanos hypate enharmonios. Eisdem. Superioribus. Hypaten. Haec. Vocamus. Mesonque. Ordiamur. Non habetur. Non habetur. Non legitur. Non legitur. In. Distinctio. Non legitur. Faciet esse notiorem. Non legitur. Diapente. Intelligentiae. N tulis. Itaque. Non legitur. Ordinem. Singulis. Destiterit. Destiterint. Quaecunque. Modus. Distat Is. Distinguitur. N. N. N. N. Hinc. Ergo. Non legitur. Quod. Patiamur. Dispensatione. Dividatur. Ut. Vimque. Vero. Non legitur, Nec. Atque. Sensum. Potiusque quod in sensu aut peccatur. Maximam. Tonum. Ve. Dimidietatem. Non legitur. Asciculum Calepinus: Asciacum. c post s abscindendo carpentorium instrumentum est. Hujus diminutivum asciola. Inde textum hic corruptum opinor. Pythagorei. Ibid., Multa. Tendendum. Quia. Arbitrabatur. Aliquid. Non legitur. Divisit. Disgregatur. Triplici. Conjungunt. Non legitur. Atque. Sicut jungitur. Utrisque. Mesen. A nete. Inviolatusque. Ejus quae. Aliae consonae. Minore. Aequisonantiam. Consonae. Emmelis autem sunt religui. Nervus. Ipse. Intra. Ac. Haec non leguntur. Non legitur. Qua. Qua. 6. Enim. Magnitudinem. 30. Non legitur. Sensu. Sesquingesimam. Eamdem. Habuerit. Sensus esse. Sesquingesimam. Sesquingesima. Sesquingesimas. Non legitur. Enim. Non legitur.

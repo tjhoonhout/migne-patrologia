@@ -1,17 +1,17 @@
 ---
-id: pl.159.2078
-sigla: pl.159.on-the-stability-of-the-monk
+id: pl.159.2078.la
+work: pl.159.2078
 title: "On the Stability of the Monk"
-work: "On the Stability of the Monk"
 creator: "Uncertain author (Anselm of Canterbury?)"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 159"
+authority-type: father
+edition: "PL 159"
 columns: "159"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2078.xml)"
 status: current
-anchors: "sigla.reference — {#pl.159.colN}"
+anchors: "migne-column — {#pl.159.colN}"
 ---
 
 # On the Stability of the Monk
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.159.colN}"
 **Author**: Uncertain author (Anselm of Canterbury?)  
 **Series**: PL 159  
 **Columns**: 159  
-
 [159] {#pl.159.159}
 De stabilitate monachi
 JUDICIUM DE STABILITATE MONACHI IN LOCO QUEM POSUIT

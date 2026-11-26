@@ -1,17 +1,17 @@
 ---
-id: pl.154.3238
-sigla: pl.154.prolegomena
+id: pl.154.3238.la
+work: pl.154.3238
 title: "Prolegomena"
-work: "Prolegomena"
 creator: "Ludwig Conrad Bethmann; Wilhelm Wattenbach"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 154"
+authority-type: father
+edition: "PL 154"
 columns: "154"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3238.xml)"
 status: current
-anchors: "sigla.reference — {#pl.154.colN}"
+anchors: "migne-column — {#pl.154.colN}"
 ---
 
 # Prolegomena
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.154.colN}"
 **Author**: Ludwig Conrad Bethmann; Wilhelm Wattenbach  
 **Series**: PL 154  
 **Columns**: 154  
-
 [154] {#pl.154.154}
 Prolegomena
 PROLEGOMENA.
@@ -49,5 +48,5 @@ Codex operis autographus mature intercidit. Nam eum anno 1550 non jam in monaste
 Editionem primi Martene et Durand amplissima Coll. IV, 914 curaverunt ex ipso codice 1, at mendis nimium deturpatam, capitum distinctionem de suo instituentes. Dom Bouquet XI, 149, 635; XIII, 564 excerpta tantum dedit. Secundam instituit P. de Robaulx de Soumoy, Chronique de l' abbaye de Saint-Hubert. Brux. 1847, 8, e codice Bruxellensi 1* cum versione Gallica, cui subjunxit historiam monasterii a fine Cantatorii ad nostra usque tempora deductam, adnotationesque adjecit vere utiles bonaque fruge refertas, ex quibus multa didicimus. Adhibuit enim editor: Romualdi Hancar historiam manuscriptam monasterii cujus ipse prioratum gesserat, ex Cantatorio nostro aliisque fontibus domesticis compositam; Fundationem monasterii Andaini; Antiquitates Andaginenses; Titulos possessionum Sancti Huberti, aliaque quaedam saec. XVII et XVIII manu scripta; unde libro suo magnam procuravit utilitatem. Tertius bibliothecae Burgundicae praefectus L. B. De Reiffenberg, Monuments pour servir à l' histoire de Namur, de Hainault et de Luxembourg, Brux. 1847, in-quarto, codicem 1 habuit quidem, at raro adhibuit, contentus ex ejus apographo 1* editionem novam proponere, quam ectypo codicis 1 ornavit. Quarto denique loco nos Cantatorium proponimus ex ipso codice 1, cujus lacunas ex 1* supplevimus, orthographiam intactam relinquentes, excepto quod simplex e terciodecimo demum saeculo ubivis scribi coeptum in ae mutavimus. Capitum distinctionem retinuimus eam, quam librarius ipse non numeris sed litteris inceptivis majusculis rubris instituit, numeros Martenianos ob commodum lectorum uncinis inclusos apponentes. In adnotatione ea quae Romualdus Hancart, Martene et De Robaulx jam attulerant utilia, quam brevissime excerpsimus, sigla illorum H. M. R. religiose ubivis et gratitudinis causa ascribentes; reliqua nostra sunt.
 
 
-[154] {#pl.154.154}
+[154] {#pl.154.154.2}
 Acta SS. Oct. I, 524. Ap. Surium VI, 45. Mabillon Acta SS. O. S. B. IV, 1, 295. Ib., p. 297. In fine quaedam addita sunt; exstant enim jam in cod. Bruxell. 14650, saeq. X. Commemorantur a nostro c. 22. Ap. Chapeavill. I, 411, ubi falso Renero tribuitur. C. 2. Sed hoc non constat, nam paucissima sunt quae inde haurire potuit. Ea post Mabillon, Acta VI, 2, 557 accuratius e cod. Alnensi edita est in Actis SS. Aug. IV, 848. Reinerus De claris scriptoribus mon. ap. Pez Thes. IV, 3, p. 20 seqq., c. 7. Dicunt, ante a. 1108, sed Rodulfus jam 1106 electus est. Ita Robaulx, ex Fundatione monasterii Anduini manuscripta circa finem saeculi XVII, quae servatur in ecclesia S. Huberti. Cujus conditionis apographum in calce codicis 1* habetur ita conscriptum: Nous frere Dominique Robin, par la permission de Dieu humble Abbé de l' Eglise et Monastere Notre Dame d' Orval Ordre de Cisteaux, Diocese de Treves, et Conté de Chiny. Et nous tout le convent de ce mesme lieu, Sçavoir faisons à tous qu' il appartiendra, que environ l' An mil cinq cens cinquant feu noz predecesseurs Abbé et Convent dudit Orval ont presté à feu Monsieur Damp Remacle en son temps Abbé de St. Hubert, un tres-ancien livre intitulé Cantatorium, escrit de la main, lequel livre a esté trouvé en noz Archives, estant tres-ancien, entier et authentique, pour y adiouster foy en jugement et dehors. Lequeldit livre ledit feu Sr. Abbé de St. Hubert avoit promis rendre, et restituer en telle sorte et maniere qu' il l' avoit receu de nosdits feuz predecesseurs. En tesmoignage de quoy Nous, Abbé et Convent susdits, avons faict appendre à cestes noz seels Abbatial et Conventual le huictiesme de Mars XVc. soixante et neuf stil de Treve. Plus bas estoit escrit. Collationné à l' originel, et trouvé concorder en parchemin à deux seaux en cire verde, ce deuxieme de Mars Mil cinq cent septante, stil de Treves par moy. Plus bas estoit signé. N. Brutkens. C. 1, 8, 62. C. 76, 78.

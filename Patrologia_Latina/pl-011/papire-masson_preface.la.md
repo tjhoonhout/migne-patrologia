@@ -1,17 +1,17 @@
 ---
-id: pl.011.6824
-sigla: pl.11.preface
+id: pl.011.6824.la
+work: pl.011.6824
 title: "Preface"
-work: "Preface"
 creator: "Papire Masson"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 11"
+authority-type: father
+edition: "PL 11"
 columns: "11"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6824.xml)"
 status: current
-anchors: "sigla.reference — {#pl.11.colN}"
+anchors: "migne-column — {#pl.11.colN}"
 ---
 
 # Preface
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.11.colN}"
 **Author**: Papire Masson  
 **Series**: PL 11  
 **Columns**: 11  
-
 [11] {#pl.11.11}
 Praefatio
 PRAEFATIO OPERIS P. MASSONNO AUCTORE.

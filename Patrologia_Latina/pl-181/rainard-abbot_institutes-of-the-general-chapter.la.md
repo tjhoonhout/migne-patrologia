@@ -1,17 +1,17 @@
 ---
-id: pl.181.7874
-sigla: pl.181.institutes-of-the-general-chapter
+id: pl.181.7874.la
+work: pl.181.7874
 title: "Institutes of the General Chapter"
-work: "Institutes of the General Chapter"
 creator: "Rainard, Abbot"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 181"
+authority-type: father
+edition: "PL 181"
 columns: "181"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7874.xml)"
 status: current
-anchors: "sigla.reference — {#pl.181.colN}"
+anchors: "migne-column — {#pl.181.colN}"
 ---
 
 # Institutes of the General Chapter
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.181.colN}"
 **Author**: Rainard, Abbot  
 **Series**: PL 181  
 **Columns**: 181  
-
 [181] {#pl.181.181}
 Instituta capituli generalis
 SANCTI RAINARDI CISTERCIENSIS ABBATIS V INSTITUTA CAPITULI GENERALIS ORDINIS CISTERCIENSIS.( Nomasticon Cisterciense, seu antiquiores ordinis Cisterciensis consuetudines. Paris. 1664 fol.)
@@ -532,5 +531,5 @@ CAP. LXXXVII. De scriptoriis 18 .
 In omnibus scriptoriis ubicunque ex consuetudine monachi scribunt, silentium teneatur sicut in claustro.
 
 
-[181] {#pl.181.181}
+[181] {#pl.181.181.2}
 Ordericus Vitalis, lib. VIII Hist. Anglorum. Exord. mag. Cisterc., lib. I, cap. 28. S. Bernardi epist. 270. Anno Dom. 1134, Cistercii 36 Reg. S. Ben. c. 4, cap. 66 et cap. 67. Nota hic mentionem fieri libri Usuum, ut jam conscripti et ubique ab omnibus habendi et observandi. Vide lib. Usuum cap. 70, de minutione. Per cucullas floccatas eas prohibet quas et S. Bernardus in Cluniacensibus reprehendit in Apologia sua et in epistola ad Robertum, nempe cucullas amplas et superfluitate panni redundantes, non autem eas in quibus essent flocci seu particulae laneae eminentiores, ut vult Angel. Manriq. in suis Annal. ad an. 1134, c. 6. Hoc enim sensu contrarii essent SS. Patres nostri S. Benedicto qui in sua Regula cucullas villosas suis monachis in hieme concessit. Non admittebant igitur nostri cucullas aut floccos nisi simplices et angustiores, ut fatetur Petrus Venerabilis in epistola 28, et in epist. 17 lib. IV. Pitantiarum nomine, quarum hic et alibi saepius mentionem fieri invenies, intelligenda sunt quaedam fercula pulmentis regularibus lautiora, ut jam in superioribus diximus. Itaque secundum Jacobum de Vitriaco et Stephanum a Sancta Genovefa, pulmenta nostrorum monachorum erant ex oleribus et leguminibus confecta. Pitantiae, ex ovis et piscibus. Vide quae de his diximus in lib. de prima vivendi ratione Cisterciensium, ut supra in cap. 17 lib. Usuum. (Patrolog. t. CLXVI, in S. Stephano) . In cap. gen. an. 1241 determinatum est hanc monialium benedictionem non de illa quam in sua professione recipiunt, sed de illa quae consecratio est, et ad episcopos pertinet, intelligendam esse. Et hic errat praedictus Ang. Manriq. dum per punctam culcitram intelligit pulvinum equestri sellae impositum. Hic enim, ut patet ex textu capitis, per culcitram intelligi debet stragulum tomento et floccis fultum quod dormituris substernatur. Et hoc cap. perspicuum est, omnes abbates interfuisse tunc temporis definitionibus edendis aliisque causis in capitulo generali ventilandis: etsi nunc juxta praesentem usum, aut abusum potius, soli definitores intersint; quasi vero abbates nunc deterioris essent conditionis quam tunc priores qui vices eorum agerent. Nota hic pisces non censeri inter pulmenta nostris monachis concessa. Pulmenta erant fercula regularia seu a regula permissa et praescripta, quae, teste Stephano, Tornacensi ager ex leguminibus vel ex oleribus hortus nostris olim monachis subministrabat. Epist ad Hug. Pontigniacensem. Nota primam simplicitatem, modestiam et sanctitatem ordinis, etiam in episcopis suis. In subsequentibus capitulis generalibus concessum est hujusmodi abbatibus ut post alios abbates locum obtineant. Novellarum Def. dist. 8, c. 2. Vandengiae seu Vendagiae sunt perones seu indumenti genus tibias et pedes operiens. Scriptoria erant cellae in quibus monachi libris describendis vacabant.

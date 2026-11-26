@@ -1,17 +1,17 @@
 ---
-id: pl.186.6931
-sigla: pl.186.a-second-notice-on-abbot-suger
+id: pl.186.6931.la
+work: pl.186.6931
 title: "A second notice on Abbot Suger"
-work: "A second notice on Abbot Suger"
 creator: "The Maurist Editors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 186"
+authority-type: father
+edition: "PL 186"
 columns: "186–1188"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6931.xml)"
 status: current
-anchors: "sigla.reference — {#pl.186.colN}"
+anchors: "migne-column — {#pl.186.colN}"
 ---
 
 # A second notice on Abbot Suger
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.186.colN}"
 **Author**: The Maurist Editors  
 **Series**: PL 186  
 **Columns**: 186–1188  
-
 [186] {#pl.186.186}
 Notitia altera
 NOTITIA ALTERA.( Histoire littéraire de la France, t. XII, pag. 361.)
@@ -169,7 +168,7 @@ Félibien, Histoire de Saint-Denys, p. 152.--C' est ainsi que dom Liron (Singula
 Nous avons d' Alvise une courte lettre publiée par Baluze outre ses chartes (Misc. t. V, p. 405) . Ce monument ne nous a pas paru mériter qu' on fit de ce prélat un article particulier dans cette histoire. Suger., ep. 88. Il y passa le temps à chanter, à dermir et à ne rien faire, dit M. Dauvigni (Hist. des hom. ill., t. I, p. 6) , d' après l' infidèle et passionné dom Gervaise, dont il n' est que le servile abréviateur. Duches., Script. p. 282. Duches., ibid. Duches., ibid., p. 522. Epist. 88. Histoire ms. de Saint-Florent de Saumur, par D. de Guines, c. 21. Guillelmus Sandionysianus, De Vita Sugerii libri tres, l. I, n. 4, inter probat. Hist. S. Dionysii auct. D. Felibiano. Sug. Vita Ludovici Grossi, p. 288. Sug., Vita Ludovici Grossi, p. 288. Ibid. Egassi Bulaei Historia Universitatis, Paris., t. II, p. 18. Felib., ibid., p. 152. Ibid., p. 138. Duches., ibid., p. 299; Mab. Ann., l. 22, p. 365. Duches., ibid., p. 300. Gerv., Vie de Suger, t. II, p. 157. Vaiss., Hist. de Lang. t. II, p. 559, n. 14. Sug., Vita Ludovici Grossi, p. 310 Ibid. Ibid., p. 311. Vita Ludovici Grossi, p. 312 Ibid., p. 313. S. Bernardus, epist. 78. Vit. Lud., ibid., p. 1315. Guil., Vit. Sug., l. II, n. 10. Guil., ibid., l. I, n. 2. Duches., ibid., p. 503. Guil., Vit. Sug., l. I, n. 9. Ibid., l. III, n. 7. Ibid., n. 8. Le cardinal Ximenès, qui fit à ses frais l' expédition d' Oran. Felib., Hist de Saint-Denis, p. 189. Bern., ep. 266. C' est l' époque marquée dans la petite chronique de Saint-Denis, et non pas l' an 1152, comme plusieurs modernes le prétendent. Ajoutez à cela, 1o qu' Odon, successeur de Suger, comptait l' année 1152 pour la seconde de son gouvernement; 2o que Joscelin, évêque de Soissons, l' un des trois prélats qui assistèrent Suger à la mort, décéda lui-même le 24 octobre de l' an 1151. (Felib., Hist. de S.-D., pr. p. CCVI; Gall. chr. nov., 2, t. VII, p. 376-377.) Guil., Vit. Sug., l. I, n. 5. Felib., ibid.; Gall. christ. nov., ibid. Vide infra in Guillelmo Sandionysiano, qui Sugerium apud nos proxime sequitur [EDIT. PAT.] Egas. Bul., t. II, p. 248; Dubois, Hist. eccl. Paris., t. II, p. 115. Concil., t. X, p. 1102. Petr. Vener., l. VI, ep. 19. Ibid. Ceci peut servir à fixer à peu près le temps de l' élection de cet abbé, que les auteurs du nouveau Gallia Christiana se contentent de placer, avec ses deux prédécesseurs, avant le milieu du XIIe siècle. Le siége de Montreuil, formé par le comte d' Anjou, commença vers la fin de l' an 1148, et dura trois ans. Voici comme en parle la Chronique de Normandie: Dux Gaufridus, dit-elle sur l' an 1148, castellum Monasteriolum in pago Pictaviensi obsedit, et fecit ibi tria castella lapidea; et duravit illa obsidio per tres annos, usquequo Berlai, dominus castelli, reddidit se comiti. Tunc etiam comes turrem et castellum funditus evertit. Gaufr., Vita S. Bern., l. IV, c. 3. Egass. Bul., t. II, p. 226-231. Duches., t. IV, p. 281-321. Et non pas Robert, comme le dit dom Montfaucon. (Monum. de la monarch. franç., t. II, p. 42.) Un savant homme dit (Abr. chron. de l' hist. de Fr., an. 1100) que Philippe Ier ayant acquis en 1061 la vicomté de Bourges, dont une partie relevait du comté de Sancerre, ce prince fit rendre hommage au comte de Sancerre pour ce qui était de sa mouvance. Nous avons cherché soigneusement la preuve de ce fait sans pouvoir la découvrir. Une personne, qui travaille à l' histoire de Berri depuis plusieurs années, nous a assuré qu' elle n' avait pareillement pu réussir à la trouver. Il en est de même de la charte d' investiture qu' on prétend avoir été donnée à Foulques, comte d' Anjou, par Louis le Gros, charte dans laquelle, dit-on, l' hommage lige commence à être connu (Ibid. an. 1135, etc.) Cette pièce est absolument inconnue à des personnes qui se portent pour avoir bien étudié les monuments qui concernent l' Anjou. Nous regrettons que le plan de l' auteur ne lui permette pas de citer. Nouv. Traité des fiefs, p. 152. Sans doute au moyen d' une galerie de bois qu' on pratiquait ces jours-là.
 
 
-[1187] {#pl.186.1187}
+[1187] {#pl.186.1187.2}
 Parmi ces richesses Suger fait mention d' une chaire du roi Dagobert, sur laquelle, dit-il, les rois de France, suivant une ancienne tradition, avaient coutume de s' asseoir, à leur avénement à la couronne, pour recevoir les hommages des grands du royaume. Elle était fort endommagée du temps de Suger, et il la fit raccommoder, tant à cause du prix de l' ouvrage qu' en considération du noble emploi auquel elle avait servi. Cette chaire de Dagobert n' est pas vraisemblablement celle qu' on montre aujourd' hui à Saint-Denis.
 Il est dit (ibid.) qu' il avait fait redorer l' aigle qui était au milieu du choeur. Cela prouve l' antiquité de ces sortes de lutrins.
 

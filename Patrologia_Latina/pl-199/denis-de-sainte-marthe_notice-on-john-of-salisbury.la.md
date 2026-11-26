@@ -1,17 +1,17 @@
 ---
-id: pl.199.8131
-sigla: pl.199.notice-on-john-of-salisbury
+id: pl.199.8131.la
+work: pl.199.8131
 title: "Notice on John of Salisbury"
-work: "Notice on John of Salisbury"
 creator: "Denis de Sainte-Marthe"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 199"
+authority-type: father
+edition: "PL 199"
 columns: "199–XIID"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/8131.xml)"
 status: current
-anchors: "sigla.reference — {#pl.199.colN}"
+anchors: "migne-column — {#pl.199.colN}"
 ---
 
 # Notice on John of Salisbury
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.199.colN}"
 **Author**: Denis de Sainte-Marthe  
 **Series**: PL 199  
 **Columns**: 199–XIID  
-
 [199] {#pl.199.199}
 Notitia
 NOTITIA IN JOANNEM SARESBERIENSEM( Gall. Christ. nov., t. VIII, col. 1146)

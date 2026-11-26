@@ -1,17 +1,17 @@
 ---
-id: pl.003.8409
-sigla: pl.3.decretory-sentences
+id: pl.003.8409.la
+work: pl.003.8409
 title: "Decretory Sentences"
-work: "Decretory Sentences"
 creator: "Stephanus I"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 3"
+authority-type: father
+edition: "PL 3"
 columns: "3–1010C"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/8409.xml)"
 status: current
-anchors: "sigla.reference — {#pl.3.colN}"
+anchors: "migne-column — {#pl.3.colN}"
 ---
 
 # Decretory Sentences
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.3.colN}"
 **Author**: Stephanus I  
 **Series**: PL 3  
 **Columns**: 3–1010C  
-
 [3] {#pl.3.3}
 Decretoriae sententiae
 S. STEPHANI PAPAE ET MARTYRIS DECRETORIAE SENTENTIAE.

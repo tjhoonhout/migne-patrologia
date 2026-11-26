@@ -1,17 +1,17 @@
 ---
-id: pl.142.6687
-sigla: pl.142.historical-notice-on-pope-clement-ii
+id: pl.142.6687.la
+work: pl.142.6687
 title: "Historical notice on Pope Clement II"
-work: "Historical notice on Pope Clement II"
 creator: "Giovanni Domenico Mansi"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 142"
+authority-type: father
+edition: "PL 142"
 columns: "142"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6687.xml)"
 status: current
-anchors: "sigla.reference — {#pl.142.colN}"
+anchors: "migne-column — {#pl.142.colN}"
 ---
 
 # Historical notice on Pope Clement II
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.142.colN}"
 **Author**: Giovanni Domenico Mansi  
 **Series**: PL 142  
 **Columns**: 142  
-
 [142] {#pl.142.142}
 Notitia historica
 NOTITIA HISTORICA.(Apud Mansi, Conciliorum generalium tomo XIX, col. 619.)

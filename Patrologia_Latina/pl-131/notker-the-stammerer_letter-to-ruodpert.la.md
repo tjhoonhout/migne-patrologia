@@ -1,17 +1,17 @@
 ---
-id: pl.131.7132
-sigla: pl.131.letter-to-ruodpert
+id: pl.131.7132.la
+work: pl.131.7132
 title: "Letter to Ruodpert"
-work: "Letter to Ruodpert"
 creator: "Notker the Stammerer"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 131"
+authority-type: father
+edition: "PL 131"
 columns: "131–1163C"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7132.xml)"
 status: current
-anchors: "sigla.reference — {#pl.131.colN}"
+anchors: "migne-column — {#pl.131.colN}"
 ---
 
 # Letter to Ruodpert
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.131.colN}"
 **Author**: Notker the Stammerer  
 **Series**: PL 131  
 **Columns**: 131–1163C  
-
 [131] {#pl.131.131}
 Epistola ad Ruodpertum
 B. NOTKERI BALBULI S. GALLI MONACHI EPISTOLA AD RUODPERTUM. De obtrectationis crimine se purgat. (Apud Pezium, Thesaurus Anecdot. novissimus, tom. VI.)

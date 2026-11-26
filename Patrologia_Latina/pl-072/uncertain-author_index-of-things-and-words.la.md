@@ -1,17 +1,17 @@
 ---
-id: pl.072.1358
-sigla: pl.72.index-of-things-and-words
+id: pl.072.1358.la
+work: pl.072.1358
 title: "Index of things and words"
-work: "Index of things and words"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 72"
+authority-type: father
+edition: "PL 72"
 columns: "72"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1358.xml)"
 status: current
-anchors: "sigla.reference — {#pl.72.colN}"
+anchors: "migne-column — {#pl.72.colN}"
 ---
 
 # Index of things and words
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.72.colN}"
 **Author**: Uncertain author  
 **Series**: PL 72  
 **Columns**: 72  
-
 [72] {#pl.72.72}
 Index rerum et verborum
 INDEX RERUM ET VERBORUM QUAE IN LIBRIS LITURGIA GALLICANA CONTINENTUR. (In hoc indice citantur numeri in textu crassiori charactere a nobis expressi.)
@@ -81,5 +80,5 @@ V Velum altaris, calicis et oblationum, Eucharistia in corpus et sanguinem Domin
 Z non tenue, sed densum, 42. Venerius episcopus Massiliensis, 28, 406. Veritas sacramenti Eucharistici, 192. Vespertina refectio in jejuniis, 230. Vespertimum, vesperarum pars, 394 Viaticum infirmis reservatum, 84, 85, 87, 88, 89. Martyribus datum et poenitentibus, 85, 86. Victricius episcopus Rothomagensis, 408. Viduae vestimentorum benedictio, 313. Vidualis praefatio, 332. Viennensis Ecclesiae ritus antiqui, 401, 402. Vigiliae nocturnae matutinum dictae, 420, 421, 422. Vigiliarum nocturnarum hora in Ecclesia Parisiensi, 412, 413. Vinum Gazetum seu Gazeticum a Gaza Galilaeae, 58, 81. Vinum rubeum ad altare melius tum ob mysterium, tum ob periculum, 40. Virginis sacrae consecratio et benedictio, 116, 311. Virginis benedicendae praefatio, 332. Vitri factores ab Anglis in Gallia quaesiti, 71. Vitrum prasinum in ecclesia, 80. Voconius Castellani in Mauritania episcopus, 29. Walafridus Strabus abbas Augiensis, 8, 33, 35, 396. Walburgis virginis miracula cur cessarunt, 83. Wido abbas Fontanellensis, 186. Zoelus presbyter martyrum sepulcri curator, 470.
 
 
-[72] {#pl.72.72}
+[72] {#pl.72.72.2}
 In this index, Arabic numbers refer to column numbers printed in the text in bold type.

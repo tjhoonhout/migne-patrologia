@@ -1,17 +1,17 @@
 ---
-id: pl.078.5282
-sigla: pl.78.responsorial-book
+id: pl.078.5282.la
+work: pl.078.5282
 title: "Responsorial Book"
-work: "Responsorial Book"
 creator: "Pope Gregory I"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 78"
+authority-type: father
+edition: "PL 78"
 columns: "78"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5282.xml)"
 status: current
-anchors: "sigla.reference — {#pl.78.colN}"
+anchors: "migne-column — {#pl.78.colN}"
 ---
 
 # Responsorial Book
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.78.colN}"
 **Author**: Pope Gregory I  
 **Series**: PL 78  
 **Columns**: 78  
-
 [78] {#pl.78.78}
 Liber responsalis
 SANCTI GREGORII MAGNI ROMANI PONTIFICIS LIBER RESPONSALIS SIVE ANTIPHONARIUS.(Ex Codice Compend., nono saeculo inclinante descripto; cui sancti Gregorii papae nomen praefigitur.) IN NOMINE DOMINI JESU CHRISTI. Incipiunt Responsoria, sive Antiphonae per anni circulum.
@@ -27,20 +26,20 @@ SANCTI GREGORII MAGNI ROMANI PONTIFICIS LIBER RESPONSALIS SIVE ANTIPHONARIUS.(Ex
 In vigilia Dominicae primae de Adventu Domini. Ad Vesperas.
 
 
-[0725] {#pl.78.0725}
+[725] {#pl.78.725}
 Antiph. Ecce nomen Domini venit de longinquo, et claritas ejus replet orbem terrarum.
 
 ### Ad Invitatorium.
 Ad Invitatorium.
 
 
-[0726] {#pl.78.0726}
+[726] {#pl.78.726}
 Antiph. Ecce venit Rex, occurramus obviam Salvatori nostro. Item Antiph. Regem venturum Dominum, venite adoremus. Ant. Angelus Domini nuntiavit Mariae, et concepit de Spiritu sancto, alleluia. Ant. Jerusalem, respice ad Orientem, et vide, alleluia.
 
 ### Feria tertia.
 
 
-[0727A] {#pl.78.0727a}
+[727A] {#pl.78.727a}
 Feria tertia.
 Antiph. Antequam convenirent, inventa est Maria habens in utero de Spiritu sancto, allel. Ant. Quaerite Dominum dum inveniri potest, invocate eum dum prope est, alleluia.
 
@@ -59,7 +58,7 @@ Antiph. Ecce veniet Deus, et homo de domo David sedere in throno, allel. Ant. Ex
 ### Sabbato.
 
 
-[0727B] {#pl.78.0727b}
+[727B] {#pl.78.727b}
 Sabbato.
 Antiph. Sion, noli timere, ecce Deus tuus veniet, 734 alleluia. Ant. Ecce in nubibus coeli Filius hominis veniet, alleluia. Ant. Omnis vallis implebitur, et omnis mons et collis humiliabitur, et videbit omnis caro Salutare Dei. Ant. Veni, Domine, visitare nos in pace, ut laetemur coram te corde perfecto. Ant. Leva, Jerusalem, oculos, et vide potentiam Regis. Ecce Salvator venit solvere te a vinculo. Ant. Gaude et laetare, Jerusalem, quia Rex tuus venit tibi, de quo prophetae praedixerunt, angeli adoraverunt, quem cherubim et seraphim Sanctus, Sanctus, Sanctus proclamant.
 
@@ -70,14 +69,14 @@ Responsoria in Dominica secunda.
 ### In matutinis Laudibus.
 
 
-[0728A] {#pl.78.0728a}
+[728A] {#pl.78.728a}
 In matutinis Laudibus.
 Antiph. Ecce in nubibus coeli Dominus veniet cum potestate magna, all. Ant. Urbs fortitudinis nostrae Sion, Salvator ponetur in ea murus et antemurale. Aperite portas quia nobiscum Deus, allel. Ant. Ecce apparebit Dominus, et non mentietur. Si moram fecerit, exspecta eum, quia veniet et non tardabit, all. Ant. Montes et colles cantabunt coram Deo laudem, et omnia ligna silvarum plaudent manibus, quoniam veniet Dominus, dominator in regnum aeternum, alleluia, alleluia.
 
 ### In Evangelio.
 
 
-[0728B] {#pl.78.0728b}
+[728B] {#pl.78.728b}
 5 In Evangelio.
 Antiph. Super solium David, et super regnum ejus sedebit in aeternum, allel. Antiph. Beata es, Maria, quae credidisti; perficientur in te quae dicta sunt tibi a Domino, alleluia.
 
@@ -93,7 +92,7 @@ Antiph. Super te, Jerusalem, orietur Dominus; et gloria ejus in te videbitur. An
 Feria quarta.
 
 
-[0728C] {#pl.78.0728c}
+[728C] {#pl.78.728c}
 Antiph. Ecce mitto angelum meum, qui praeparavit viam tuam ante faciem tuam. Ant. Sion, renovaberis et videbis justum tuum, qui venturus est in te. Ant. Rex noster adveniet Christus, quem Joannes praedicavit Agnum esse futurum.
 
 ### Feria quinta.
@@ -107,7 +106,7 @@ Antiph. Dicite, pusillanimes, confortamini, ecce Dominus Deus noster veniet. Ant
 Sabbato.
 
 
-[0728D] {#pl.78.0728d}
+[728D] {#pl.78.728d}
 Antiph. Levavit Dominus signum in nationibus, et congregavit dispersos Israel. Ant. Ante me non est formatus Deus, et post me non erit, quia mihi curvabitur omne genu, et confitebitur omnis lingua.
 
 ### Responsoria in Dominica tertia de Adventu.
@@ -117,14 +116,14 @@ Resp. Ecce apparebit Dominus super nubem candidam, et cum eo sanctorum millia. E
 ### In matutinis Laudibus.
 
 
-[0729B] {#pl.78.0729b}
+[729B] {#pl.78.729b}
 In matutinis Laudibus.
 Antiph. Veniet Dominus, et non tardabit. Et illuminat abscondita tenebrarum, et manifestabit se ad omnes gentes, alleluia. Ant. Jerusalem, gaude gaudio magno, quia veniet tibi Salvator, alleluia. Ant. Dabo in Sion salutem, et in Jerusalem gloria mea, alleluia. Ant. Montes et colles humiliabuntur, et erunt prava in directa, et aspera in vias planas. Veni, Domine, et noli tardare, alleluia. Ant. Juste et pie vivamus, exspectantes beatam spem et adventum Domini. In Evangel. Antiph. Joannes autem cum audisset vinculis opera Christi, mittens duos de discipulis suis, ait illi; Tu es qui venturus es, an alium exspectamus? Ant. Ite, dicite Joanni: Caeci vident, surdi audiunt, claudi curantur, leprosi mundantur. Ant. Tu es qui venturus es, an alium exspectamus? Dicite Joanni 737 quae vidistis: Ad lumen redeunt caeci, mortui resurgunt, pauperes evangelizantur, alleluia.
 
 ### Feria secunda.
 
 
-[0729C] {#pl.78.0729c}
+[729C] {#pl.78.729c}
 Feria secunda.
 Antiph. Dicit Dominus, poenitentiam agite; appropinquavit enim regnum coelorum, alleluia. Ant. Beatam me dicent omnes generationes, quia ancillam humilem respexit Dominus.
 
@@ -132,7 +131,7 @@ Antiph. Dicit Dominus, poenitentiam agite; appropinquavit enim regnum coelorum, 
 Feria quarta.
 
 
-[0729D] {#pl.78.0729d}
+[729D] {#pl.78.729d}
 Antiph. Consurge, consurge, induere fortitudinem, brachium Domini. Ant. Elevare, elevare, consurge, Jerusalem; solve vincula colli tui, captiva filia Sion.
 
 ### Feria quinta.
@@ -143,7 +142,7 @@ Antiph. Omnis vallis implebitur, et omnis mons et collis humiliabitur, et videbi
 Feria sexta.
 
 
-[0730A] {#pl.78.0730a}
+[730A] {#pl.78.730a}
 Antiph. Dies Domini sicut fur ita in nocte veniet, et vos estote parati, quia qua hora non putatis, Filius hominis veniet. Ant. Quomodo fiet istud, angelus Dei, quia virum in concipiendo non pertuli?
 
 ### Sabbato.
@@ -154,24 +153,24 @@ Antiph. Audis, Maria virgo, Spiritus sanctus superveniet in te, et virtus Altiss
 Responsoria in Dominica quarta.
 
 
-[0730B] {#pl.78.0730b}
+[730B] {#pl.78.730b}
 Resp. Canite tuba in Sion; vocate gentes, annuntiate populis, et dicite: Ecce Deus Salvator noster adveniet. Vers. A solis ortu et occasu. Salvator. Resp. Octava decima die decimi mensis jejunabitis, dicit Dominus, et mittam vobis Salvatorem et propugnatorem pro vobis, qui vos praecedat, et introducat in terra quam juravi patribus vestris. Vers. Ego sum Dominus Deus vester, qui eduxi vos de terra Aegypti. Resp. Non auferetur sceptrum de Juda, et dux de femore ejus, donec veniat qui mittendus est, et ipse erit exspectatio gentium. Vers. Pulchriores sunt oculi ejus vino, et dentes ejus lacte candidiores. Et ipse. Resp. Me oportet minui, illum autem crescere. Qui post me venit ante me factus est, cujus non sum dignus corrigiam calceamenti ejus solvere. Vers. Hoc est testimonium quod perhibuit Joannes. Qui. Resp. Ecce jam venit plenitudo temporum [temporis], in quo misit Deus Filium suum in terris natum de Virgine, factum sub lege, ut eos qui sub lege erant redimeret. 738 Vers. Prope est ut veniat tempus ejus, et dies ejus non elongabuntur. Ut eos. Resp. Virgo Israel, revertere in civitatibus tuis. Usquequo dolens averteris? Generabis Dominum Salvatorem oblationem novam in terra. Ambulabunt homines in Salvatione. Vers. A solis ortu. Ambulabunt. Resp. Juravi, dicit Dominus, ut [ne] ultra jam irascar super terram. Montes et colles suscipiant justitiam meam. Ecce firmamentum pacis erit in Jerusalem. Vers. A solis ortu. Suscipiant. Resp. Non discedimus a te, vivificabis nos, Domine, et nomen tuum invocabimus. Ostende faciem tuam, et salvi erimus. Vers. Domine Deus virtutum, converte nos. Ostende. Resp. Intuemini quantus sit iste qui ingreditur ad salvandas gentes; ipse est sol justitiae, cujus generatio non habet finem. Vers. Ecce dominabuntur [dominabitur] a mari usque ad mare. Cujus generatio.
 
 ### In matutinis Laudibus.
 
 
-[0730C] {#pl.78.0730c}
+[730C] {#pl.78.730c}
 In matutinis Laudibus.
 Antiph. Canite tuba in Sion, quia prope est dies Domini. Ecce veniet ad salvandum nos, alleluia, alleluia. Ant. Ecce veniet desideratus cunctis gentibus, et replebitur gloria domus Domini, alleluia. Antiph. Erunt prava in directa et aspera in vias planas. Veni, Domine, et noli tardare, alleluia. Ant. Dominus veniet, occurrite illi, dicentes: Magnum principium et regni ejus non erit finis; Deus fortis, dominator, princeps pacis, alleluia, alleluia. Ant. Omnipotens sermo tuus, Domine, a regalibus sedibus venit, alleluia. Ant. Exsulta satis, filia Sion, quia ecce Rex tuus venit tibi justus et Salvator, alleluia, Ant. Ecce concipiens in utero et paries filium, et vocabis nomen ejus Jesum. Hic erit magnus, et Filius Altissimi vocabitur.
 
 ### In Evangelio.
 
 
-[0730D] {#pl.78.0730d}
+[730D] {#pl.78.730d}
 In Evangelio.
 
 
-[0731A] {#pl.78.0731a}
+[731A] {#pl.78.731a}
 Antiph. Ecce Deus noster, exspectamus eum, et salvabit nos, alleluia. Ant. Ave Maria, gratia plena, Dominus tecum, benedicta tu in mulieribus, alleluia. Ant. Ex quo facta est vox salutationis tuae in auribus meis, exsultavit in gaudio infans in utero meo, alleluia. Ant. Estote parati, similes hominibus exspectantibus Dominum, quando revertatur ad nuptias.
 
 ### Responsoria infra eamdem hebdomadam.
@@ -181,14 +180,14 @@ Resp. Clama in fortitudine, qui annuntias pacem; dic civitatibus Judae et habita
 ### Antiphonae de feria secunda, in Matutinis.
 
 
-[0731C] {#pl.78.0731c}
+[731C] {#pl.78.731c}
 Antiphonae de feria secunda, in Matutinis.
 Antiph. Ecce veniet Dominus princeps regum terrae: beati qui parati sunt occurrere illi. Antiph. Dum venerit Filius hominis, putas inveniet fidem super terram? Ant. Ecce jam venit plenitudo temporis in quo misit Deus Filium suum in terris. Ant. Haurietis aquas in gaudio de fontibus Salvatoris. Ant. Egredietur Dominus de loco sancto suo; veniet et [ut] salvet populum suum.
 
 ### In Evangelio.
 
 
-[0731D] {#pl.78.0731d}
+[731D] {#pl.78.731d}
 In Evangelio.
 Antiph. Egredietur virga de radice Jesse, et replebitur omnis terra gloria Domini, et videbit omnis caro Salutare Dei. Ant. Ecce Dominus noster cum virtute veniet, et ipse conteret jugum captivitatis nostrae. Ant. Vox clamantis in deserto: Parate viam Domini, rectas facite vias Dei nostri.
 
@@ -199,7 +198,7 @@ Antiph. Rorate, coeli, desuper, et nubes pluant justum; aperiatur terra, et germ
 ### In Evangelio.
 
 
-[0732A] {#pl.78.0732a}
+[732A] {#pl.78.732a}
 In Evangelio.
 Antiph. Vocabitur nomen ejus Emmanuel, quod interpretatur nobiscum Deus. Ant. Ecce ancilla Domini, fiat mihi secundum verbum tuum. Ant. Maria autem conservabat omnia verba haec conferens in corde suo. Ant. Tu, Bethlehem terra Juda, non eris minima inter principes Juda. Ex te enim exiet qui regat populum meum Israel.
 
@@ -210,7 +209,7 @@ Noli [Nolite] timere; quinta enim die veniet ad vos Dominus noster. Ant. Prophet
 ### In Evangelio.
 
 
-[0732B] {#pl.78.0732b}
+[732B] {#pl.78.732b}
 In Evangelio.
 Antiph. Missus est Gabriel angelus ad Mariam virginem desponsatam Joseph. Ant. Joseph, fili David, noli timere accipere Mariam conjugem tuam; quod enim in ea natum est, de Spiritu sancto est, alleluia.
 
@@ -221,7 +220,7 @@ Antiph. De Sion veniet Dominus omnipotens, ut salvum faciat populum suum. Ant. C
 ### In Evangelio
 
 
-[0732C] {#pl.78.0732c}
+[732C] {#pl.78.732c}
 In Evangelio
 Antiph. Dominus in potestate magna, et videbit eum omnis caro. Ant. Dicite: Pusillanimes, confortamini. Ant. Estote parati, similes hominibus exspectantibus Dominum, quando revertatur ad nuptias. Ant. Vigilate animo; in proximo est Dominus Deus noster. Ant. Veniet iterum angelus tuus, et docebit nos vias tuas, Domine. Ant. Intuemini quantus sit iste gloriosus, qui ingreditur ad salvandos populos.
 
@@ -232,28 +231,28 @@ Antiph. Constantes estote, videbitis auxilium Domini super vos, Ant. Ad te, Domi
 ### Antiphonae majores in Evangelio.
 
 
-[0732D] {#pl.78.0732d}
+[732D] {#pl.78.732d}
 Antiphonae majores in Evangelio.
 Antiph. O Sapientia! quae ex ore Altissimi prodiisti, attingens a fine usque ad finem fortiter, suaviter, disponensque omnia, veni ad docendum nos viam prudentiae. Ant. O Adonai, dux domus Israel! qui Moysi in igne flammae rubi apparuisti, et ei in Sina legem dedisti, veni ad redimendum nos in brachio extento. Ant. O radix Jesse! qui stas in signum populorum, super quem reges continebunt os suum, quem gentes deprecabuntur, veni ad liberandum nos, jam noli tardare. Ant. O clavis David, et sceptrum domus Israel! qui aperis et nemo claudit, claudis et nemo aperit, veni et educ vinctum de domo carceris, sedentem in tenebris, et umbra mortis. Ant. O Oriens splendor lucis aeternae, et Sol justitiae! veni et illumina sedentem in tenebris et umbra mortis. Ant. O Rex gentium, et desideratus earum, lapisque angularis! qui facis utraque unum, veni, salva hominem quem de limo formasti. Ant. O Emmanuel Rex et legifer noster, exspectatio gentium et Salvator earum! veni ad salvandum nos, Dominus Deus noster. Ant. O Virgo virginum! quomodo fiet istud, quia nec primam similem visa es, nec habere sequentem? 741 Filiae Jerusalem, quid admiramini? Divinum mysterium hoc quod cernitis. Ant. Orietur sicut sol Salvator mundi, et descendet in utero Virginis sicut imber super gramen, alleluia.
 
 ### Versi declinatorii.
 
 
-[0733A] {#pl.78.0733a}
+[733A] {#pl.78.733a}
 Versi declinatorii.
 Vers. Ex Sion species. Vers. Egredietur Dominus. Vers. Egredietur virga. Vers. Constantes estote. Vers. Ostende nobis, Domine. Vers. Rorate, coeli, desuper. Vers. Emitte Agnum, Domine. Vers. Super te, Jerusalem. Vers. Excita, Domine. Vers. Hodie scietis. Vers. Crastina die delebitur. Vers. Crastina erit vobis.
 
 ### Responsoria de vigilia ante Natale Domini.
 
 
-[0733B] {#pl.78.0733b}
+[733B] {#pl.78.733b}
 Responsoria de vigilia ante Natale Domini.
 Resp. Sanctificamini hodie, et estote parati, quia die crastina videbitis majestatem Dei in vobis. Vers. Hodie scietis quia veniet Dominus, et mane videbitis gloriam Dei. Majestatem. Resp. Constantes estote, videbitis auxilium Domini super vos. Judaea et Jerusalem, nolite timere, cras egrediemini, et Dominus erit vobiscum. Vers. Vos qui in pulvere estis, expergiscimini et laudate, ecce Dominus veniet cum salute. Cras. Resp. Die illa occulta habitationis suae egressus est Filius Dei; descendit visitare et consolare omnes, qui cum de toto corde desiderabant. Vers. Ex Sion species. Descendit. Resp. Sanctificamini, filii Israel, dicit Dominus, in die enim crastina descendet Dominus, et auferet a vobis omnem languorem. Vers. Ecce Dominus veniet, et [ut] salvos nos faciat et illuminat abscondita tenebrarum. Et auferet.
 
 ### In Matutinis.
 
 
-[0733C] {#pl.78.0733c}
+[733C] {#pl.78.733c}
 In Matutinis.
 Antiph. Judaea et Jerusalem, nolite timere; cras egrediemini, et Dominus erit vobiscum, alleluia. Ant. Hodie scietis quia veniet Dominus, et mane videbitis gloriam ejus. Ant. Crastina die, delebitur iniquitas terrae, et regnabit super nos Salvator mundi. Ant. Exspectetur sicut pluvia eloquium Domini, et descendit super nos sicut ros, Deus noster. Antiph. Crastina erit vobis salus, dicit Dominus exercituum. Ant. Magnificatus est, cujus vultum desiderat universa terra. Ant. Magnificatus est Rex pacificus super omnes reges universae terrae.
 
@@ -264,7 +263,7 @@ Antiph. Orietur Sol, ut supra. Ant. Scitote, quia prope est regnum Dei; amen dic
 ### In vigilia Natalis Domini, ad Vesperas.
 
 
-[0733D] {#pl.78.0733d}
+[733D] {#pl.78.733d}
 In vigilia Natalis Domini, ad Vesperas.
 Vers. Tanquam sponsus. Ant. Dum ortus, ut supra. Ad Invitator. Ant. Christus natus est nobis. Venite. Ant. Dominus dixit ad me: Filius meus es tu, ego hodie genui te. Psalm. Quare fremuerunt gentes? Tanquam sponsus Dominus procedens de thalamo suo. Psal. Coeli enarrant gloriam. Ant. Diffusa est gratia. 7 Psal. Eructavit. Vers. Tanquam sponsus.
 Resp. unde supra.
@@ -273,12 +272,12 @@ Resp. Hodie nobis coelorum Rex de Virgine nasci 742 dignatus est, ut hominem per
 ### In secundo nocturno.
 
 
-[0734A] {#pl.78.0734a}
+[734A] {#pl.78.734a}
 In secundo nocturno.
 Antiph. Suscepimus, Deus, misericordiam tuam in medio templi tui. Psalm. Magnus Dominus. Ant. Orietur in diebus Domini abundantia pacis, et dominabitur. Psal. Deus, judicium tuum Regi da. Ant. Veritas de terra orta est, et justitia de coelo prospexit. Psal. Benedixisti, Domine. Vers. Diffusa est gratia.
 
 
-[0734B] {#pl.78.0734b}
+[734B] {#pl.78.734b}
 Resp. unde supra.
 Resp. Quem vidistis, Pastores, dicite? Annuntiate nobis in terris quis apparuit? Natum vidimus in choro angelorum Salvatorem Dominum. Vers. Natus est nobis hodie Salvator, qui est Christus Dominus in civitate David. Natum. Resp. O magnum mysterium, et admirabile sacramentum, ut animalia viderent Dominum natum jacentem in praesepio! Beata Virgo, cujus viscera meruerunt portare Christum Dominum. Vers. Domine, audivi auditum tuum et timui; consideravi opera tua, et expavi in medio duorum animalium. Jacentem. Resp. Beata Dei genitrix Maria, cujus viscera intacta permanent. Hodie genuit Salvatorem saeculi. Vers. Ave, Maria, gratia plena, Dominus tecum. Hodie.
 
@@ -289,25 +288,25 @@ Antiph. Ipse invocabit me, alleluia. Pater meus es tu, alleluia, alleluia. Psal.
 ### Antiphonae in matutinis Laudibus.
 
 
-[0735C] {#pl.78.0735c}
+[735C] {#pl.78.735c}
 Antiphonae in matutinis Laudibus.
 Antiph. Quem vidistis, pastores, dicite, annuntiate nobis in terris, quis apparuit. Natum vidimus in choro angelorum Salvatorem Dominum, alleluia, 744 alleluia. Ant. Genuit puerpera Regem, cui nomen aeternum, et gaudia matris habens cum virginitate pudoris, nec primam similem visa est, nec habere sequentem, alleluia. Ant. Facta est cum angelo multitudo coelestis exercitus laudantium et dicentium: Gloria in excelsis Deo, et in terra pax hominibus bonae voluntatis, alleluia. Ant. Angelus ad Pastores ait: Annuntio vobis gaudium magnum, quia natus est nobis hodie Salvator mundi, alleluia. Ant. Parvulus filius hodie natus est nobis, et vocabitur Deus fortis, alleluia, alleluia. Vers. Benedictus qui venit.
 
 ### In Evangelio.
 
 
-[0735D] {#pl.78.0735d}
+[735D] {#pl.78.735d}
 In Evangelio.
 Antiph. Gloria in excelsis Deo, et in terra pax hominibus bonae voluntatis, alleluia, alleluia. Ant. Ecce advenit dominator Dominus; et regnum in manu ejus, et potestas, et imperium, alleluia, alleluia. Ant. Dum medium silentium tenerent omnia, et nox in suo cursu iter ageret, omnipotens sermo tuus, Domine, a regalibus sedibus venit, alleluia. Ant. Virgo verbo concepit. Ant. Nesciens mater Virgo. Ant. Beatus venter qui te portavit, Christe; et beata ubera quae te lactaverunt Dominum et Salvatorem mundi, alleluia. Ant. Verbum caro factum est, et habitavit in nobis; et vidimus gloriam ejus, gloriam quasi Unigeniti a Patre, plenum gratiae et veritatis. Alleluia, alleluia, alleluia. Ant. Natus est nobis hodie Salvator, qui est Christus Dominus in civitate David. Ant. Virgo Dei genitrix quem totus non capit orbis, in tua se clausit viscera factus homo. Vera fide genitus purgavit crimina mundi, et tibi virginitas inviolata manet. Ant. Ecce de quo Joannes dixit: Christus natus est in Israel, et regni ejus non erit finis. Ant. Beata mater, et innupta Virgo gloriosa regina mundi.
 
 ### Ad Tertiam.
 
 
-[0736A] {#pl.78.0736a}
+[736A] {#pl.78.736a}
 Ad Tertiam.
 
 
-[0736B] {#pl.78.0736b}
+[736B] {#pl.78.736b}
 Antiph. Verbum caro factum est, alleluia, alleluia. Vers. Et habitavit in nobis, alleluia, alleluia. Vers. Ipse invocavit me.
 
 ### Ad Sextam.
@@ -325,7 +324,7 @@ Antiph. Tecum principium in die virtutis tuae, in splendoribus sanctorum. Ex ute
 ### In Evangelio Antiphonae.
 
 
-[0736C] {#pl.78.0736c}
+[736C] {#pl.78.736c}
 In Evangelio Antiphonae.
 Antiph. Lux orta est super nos, quia hodie natus est 745 Salvator, alleluia. Ant. Virgo hodie fidelis, etsi verbum genuit incarnatum, Virgo mansit et post partum, quem laudantes omnes dicimus: Benedicta tu in mulieribus. Ant. Gaudeamus omnes fideles: Salvator noster natus est in mundo. Hodie processit proli [proles] magnifici germinis, et perseverat pudor virginitatis, alleluia. Ant. Hodie Christus natus est. Ant. Hodie intacta. Ant. Magnum nomen Domini.
 
@@ -336,7 +335,7 @@ Resp. Puer natus est nobis, alleluia, alleluia. Vers. Et filius datus est nobis,
 ### Ad Sextam.
 
 
-[0736D] {#pl.78.0736d}
+[736D] {#pl.78.736d}
 Ad Sextam.
 Resp. Verbum caro factum est, alleluia, alleluia. Vers. Et habitavit in nobis, alleluia, alleluia. Vers. Verbum caro factum est.
 
@@ -352,7 +351,7 @@ Resp. Benedictus qui venit in nomine Domini. Vers. Deus Dominus, et illuxit nobi
 In vigilia sancti Stephani martyris, ad Invitatorium.
 
 
-[0737A] {#pl.78.0737a}
+[737A] {#pl.78.737a}
 Antiph. Regem martyrum Dominum. Antiph. Beatus vir qui in lege Domini meditatur, voluntas ejus permanet die ac nocte, et omnia quaecunque faciet semper prosperabuntur. Psal. Ipsum 9 . Ant. Beatus iste sanctus, qui confisus est in Domino, praedicavit praeceptum Domini, constitutus est in monte sancto ejus. Psal. Quare fremuerunt gentes. Ant. Tu es gloria mea, tu es susceptor meus, Domine, tu exaltans caput meum; et exaudisti me de monte sancto tuo. Psal. Domine, quis habitabit. Vers. Voce mea.
 Resp. unde supra.
 Resp. Lapidabant Stephanum invocantem et dicentem: Domine Jesu, accipe spiritum meum, et ne statuas illis hoc peccatum. Vers. Positis autem genibus Stephanus orabat, dicens: Domine Jesu. Resp. Videbant omnes Stephanum qui erant in concilio, et intuebantur vultum ejus, tanquam vultum angeli stantem inter illos. Vers. Stephanus autem plenus gratiae et veritatis, faciebat prodigia et signa magna in populo. Et intuebantur. Resp. Video coelos apertos, et Jesum stantem a dextris virtutis Dei. Domine Jesu, accipe spiritum meum, et ne statuas illis hoc peccatum, quia nesciunt quid faciunt. Vers. Ejicientes eum extra civitatem lapidabant Stephanum invocantem et dicentem: Domine Jesu.
@@ -360,7 +359,7 @@ Resp. Lapidabant Stephanum invocantem et dicentem: Domine Jesu, accipe spiritum 
 ### In secundo nocturno.
 
 
-[0737B] {#pl.78.0737b}
+[737B] {#pl.78.737b}
 In secundo nocturno.
 Antiph. Invocantem exaudivit Dominus Sanctum suum; Dominus exaudivit eum et constituit eum in pace. Psal. Cum invocarem. Ant. Laetentur omnes qui sperant in te, Domine, quoniam tu benedices justo. Scuto bonae voluntatis coronasti cum. Psal. Verba mea. Ant. Domine Dominus noster, quam admirabile est nomen tuum in universa terra. Quia gloria et honore coronasti sanctum tuum, et constituisti eum super opera manuum tuarum. Psal. Ipsum. Vers. Gloria et honore.
 746
@@ -370,33 +369,33 @@ Resp. Stephanus plenus gratiae et veritatis, faciebat prodigia et signa magna in
 ### In tertio nocturno.
 
 
-[0737C] {#pl.78.0737c}
+[737C] {#pl.78.737c}
 In tertio nocturno.
 Antiph. Domine, iste sanctus habitabit in tabernaculo tuo, operatus est justitiam, requiescet in monte sancto tuo. Psal. Domine, quis. Ant. Vitam petiit a te, et tribuisti ei, Domine; gloriam et magnum decorem imposuisti super eum. Posuisti in capite ejus coronam de lapide pretioso. Psal. Domine in virtute. Ant. Hic accipiet benedictionem a Domino, et misericordiam a Deo Salutari suo, quia haec est generatio quaerentium Dominum. Psal. Domini est terra. Vers. Posuisti, Domine.
 
 
-[0737D] {#pl.78.0737d}
+[737D] {#pl.78.737d}
 Resp. unde supra.
 Resp. Intuens in coelum beatus Stephanus vidit gloriam Dei, et ait: Ecce video coelos apertos, et filium hominis stantem a dextris virtutis Dei. Vers. Vidit beatus Stephanus coelos apertos, vidit et introivit. Ecce video. Resp. Impii super justum jacturam fecerunt, ut eum morti traderent; at ille gaudens suscepit lapides, ut mereretur accipere coronam gloriae. Vers. Stephanus autem plenus gratia et fortitudine faciebat prodigia et signa magna in populo. Ut mereretur. Resp. Stephanus vidit coelos apertos, vidit, et introivit; beatus homo cui coeli patebunt. Vers. Positis autem genibus, Stephanus orabat, dicens: Domine Jesu Christe, accipe Spiritum meum. Beatus homo. Resp. Impetum fecerunt unanimes in eum; ejecerunt eum extra civitatem invocantem et dicentem: Domine, accipe spiritum meum. Vers. Positis autem genibus Stephanus orabat, dicens: Domine. Resp. Lapides torrentis illi dulces fuerunt, ipsum sequuntur omnes animae justae. Vers. Justum deduxit Dominus per vias rectas, et ostendit illi regnum Dei. Ipsum. Resp. Patefactae sunt januae coeli Christi martyri beato Stephano, qui in numero sanctorum inventus est primus; et ideo triumphat in coelis coronatus. Vers. Vidit beatus Stephanus coelos apertos, vidit, et introivit. Et ideo.
 
 ### Antiphonae in Matutinis.
 
 
-[0738A] {#pl.78.0738a}
+[738A] {#pl.78.738a}
 Antiphonae in Matutinis.
 Antiph. Lapidaverunt Stephanum, et ipse invocabat Dominum, dicens: Ne statuas illis hoc peccatum. Ant. Lapides torrentis illi dulces fuerunt; ipsum sequuntur omnes animae justae. Ant. Adhaesit anima mea post te, quia caro mea lapidata est pro te, Deus meus. Ant. Stephanus vidit coelos apertos; vidit, et introivit; beatus homo cui coeli patebunt. Ant. Ecce video coelos apertos, et Jesum stantem a dextris Dei.
 
 ### In Evangelio.
 
 
-[0738B] {#pl.78.0738b}
+[738B] {#pl.78.738b}
 In Evangelio.
 Antiph. Stephanus autem plenus gratia et veritate, faciebat signa magna in populo. Ant. Positis genibus 747 Stephanus orabat dicens: Domine Jesu Christe, ne statuas illis hoc peccatum. Ant. Impii super justum jacturam fecerunt, ut eum morti traderent; at ille gaudens suscepit lapides, ut mereretur accipere coronam gloriae, alleluia. Ant. Dicit Dominus, Saule, Saule, quid me persequeris? Martyrem meum Stephanum ego te faciam servo meo. Ant. Stephanus servus Dei quem lapidabant Judaei, vidit coelos apertos, vidit, et introivit; beatus homo cui coeli patebunt. Ant. Impetum fecerunt unanimiter in eum, et ejicientes eum extra civitatem lapidabant invocantem et dicentem: Domine, suscipe spiritum meum. Ant. Sepelierunt Stephanum viri timorati, et fecerunt planctum magnum super eum. Ant. Patefactae sunt januae coeli Christi martyri beato Stephano, alleluia.
 
 ### In vigilia sancti Joannis evangelistae, ad Vesperas.
 
 
-[0738C] {#pl.78.0738c}
+[738C] {#pl.78.738c}
 In vigilia sancti Joannis evangelistae, ad Vesperas.
 Vers. In omnem terram. Ant. Valde honorandus est beatus Joannes, qui supra pectus Domini in coena recubuit.
 
@@ -413,14 +412,14 @@ Resp. Valde honorandus est beatus Joannes, qui supra pectus Domini in coena recu
 ### In secundo nocturno.
 
 
-[0738D] {#pl.78.0738d}
+[738D] {#pl.78.738d}
 In secundo nocturno.
 Antiph. Principes populorum congregati sunt cum Deo Abraham. Psal. Omnes gentes. Ant. Dedisti haereditatem timentibus nomen tuum, Domine. Psal. Exaudi, Deus, deprecationem. Ant. Annuntiaverunt opera Dei, et facta ejus intellexerunt. Psal. Exaudi, Deus, orationem. Vers. Dedisti haereditatem.
 
 ### Responsoria.
 
 
-[0739A] {#pl.78.0739a}
+[739A] {#pl.78.739a}
 Responsoria.
 Resp. Hic est discipulus ille qui testimonium perhibet de his, et scripsit haec, et scimus quia verum est testimonium ejus. Vers. Valde honorandus est beatus Joannes, qui supra pectus Domini in coena recubuit. Resp. Ecce honorandus es in conspectu meo. Coronavi te, dicit Dominus, noli timere, quia tecum sum semper et adjuvi te. Vers. In tribulatione. Resp. Iste est Joannes qui supra pectus Domini in coena recubuit. Beatus apostolus, cui revelata sunt secreta coelestia. Vers. Iste est Joannes, cui Christus in cruce. Vers. Ecce puer meus electus quem elegi; posui super eum Spiritum meum. Beatus.
 748
@@ -428,7 +427,7 @@ In tertio nocturno.
 Antiph. Exaltabuntur cornua justi, allel. Psalm. Confitebimur. Ant. Lux orta est justo, allel. rectis corde, alleluia, alleluia. Psalm. Dominus regnavit, exsultet. Ant. Custodiebant testimonia ejus et praecepta ejus alleluia. Psal. Dominus regnavit, irascantur. Vers. Annuntiaverunt opera ejus.
 
 
-[0739B] {#pl.78.0739b}
+[739B] {#pl.78.739b}
 Responsoria unde supra.
 Respons. Iste est Joannes, cui Christus in cruce matrem Virginem virgini commendabat. Vers. Mulier, ecce filius. Resp. In medio Ecclesiae aperuit os ejus, et implevit eum Dominus Spiritus sapientiae et intellectus. Vers. Misit Dominus manum suam, et tetigit os ejus. Et implevit. Resp. Cibavit illum panem vitae et intellectus, et aqua sapientiae salutaris potavit illum: et exsultavit [exaltavit] cum apud proximos suos. Vers. In medio Ecclesiae aperuit os ejus. Et exsultavit. Resp. Ecce ego. Resp. Tollite. Resp. Fuerunt.
 
@@ -439,7 +438,7 @@ Antiph. Hic est discipulus ille qui testimonium perhibuit, scimus quia verum est
 ### In Evangelio.
 
 
-[0739C] {#pl.78.0739c}
+[739C] {#pl.78.739c}
 In Evangelio.
 Antiph. In medio Ecclesiae. Ant. Iste est Joannes, qui supra pectus Domini in coena recubuit; beatus apostolus cui revelata sunt secreta coelestia. Antiph. Iste est Joannes, qui supra pectus Domini in coena recubuit, quem diligebat Jesus. Antiph. Iste est Joannes, cui Christus in cruce matrem Virginem commendabat. Ant. Virgo est electus a Domino, atque inter caeteros magis dilectus, allel. Ant. Virgo electus a Domino vir [Virgo] in aevum permansit, allel.
 
@@ -450,7 +449,7 @@ Vers. Justorum animae. Antiph. Istorum est enim regnum coelorum, qui contempseru
 ### Ad Invitatorium.
 
 
-[0739D] {#pl.78.0739d}
+[739D] {#pl.78.739d}
 Ad Invitatorium.
 Antiph. Mirabilem Dominum. Ant. Regem martyrum.
 
@@ -465,7 +464,7 @@ Resp. Sub altare Dei audivi voces occisorum; quare non defendis sanguinem nostru
 ### In secundo nocturno.
 
 
-[0740A] {#pl.78.0740a}
+[740A] {#pl.78.740a}
 In secundo nocturno.
 Antiph. Filii hominum, scitote quia Dominus Sanctum suum mirificavit. Psal. Cum invocarem. Ant. Scuto bonae voluntatis tuae coronasti eum, Domine. Psal. Verba mea. Ant. In universa terra gloria et honore coronasti eos. Psal. Domine, Dominus noster. Vers. Gloria et honore.
 Responsoria unde supra.
@@ -474,7 +473,7 @@ Resp. Isti sunt sancti qui passi sunt propter te Domine, vindica eos quia claman
 ### In tertio nocturno.
 
 
-[0740B] {#pl.78.0740b}
+[740B] {#pl.78.740b}
 In tertio nocturno.
 Antiph. Justus Dominus, et justitias dilexit, aequitatem vidit vultus ejus. Psal. In Domino confido. Ant. Habitabit in tabernaculo tuo, requiescet in mente sancto tuo. Psalm. Domine, quis habitabit. Ant. Sanctis qui in terris sunt ejus, mirificavit omnes voluntates in eis. Psalm. Conserva me.
 Responsoria unde supra.
@@ -483,21 +482,21 @@ Resp. Istorum est enim regnum coelorum qui contempserunt vitam mundi, et pervene
 ### Antiphonae in matutinis Laudibus.
 
 
-[0740C] {#pl.78.0740c}
+[740C] {#pl.78.740c}
 Antiphonae in matutinis Laudibus.
 Antiph. Herodes iratus occidit multos pueros in Bethlehem Judae civitate David. Ant. Angeli eorum semper vident faciem Patris. Ant. Vox in Rama audita est, ploratus et ululatus, Rachel plorans filios suos. Ant. Sub throno Dei omnes sancti clamant: Vindica sanguinem nostrum, Deus noster. Ant. Cantabant sancti canticum novum, ante sedem Dei, et resonabat terra in voces illorum. Vers. Justi autem.
 
 ### In Evangelio.
 
 
-[0740D] {#pl.78.0740d}
+[740D] {#pl.78.740d}
 In Evangelio.
 Antiph. Sinite parvulos venire ad me; talium est enim regnum coelorum. Ant. Laverunt stolas suas, et candidas eas fecerunt in sanguine agni. Ant. A 750 bimatu et infra, occidit multos pueros Herodes propter Dominum. Ant. Ambulabunt mecum in albis, quoniam digni sunt; et non delebo nomina eorum de libro vitae. Ant. Hi sunt qui cum mulieribus non sunt coinquinati, virgines enim sunt, et sequuntur agnum quocunque ierit. Ant. Innocentes pro Christo infantes occisi sunt. Ab iniquo Rege lactantes interfecti sunt. Ipsum laudantes agnum sine macula, et dicunt semper: Gloria tibi, Domine. Ant. Hi empti sunt ex hominibus primitiae Deo et agno, et in ore ipsorum non est inventum mendacium.
 
 ### In vigilia Octavas Domini, ad Vesperas.
 
 
-[0741A] {#pl.78.0741a}
+[741A] {#pl.78.741a}
 In vigilia Octavas Domini, ad Vesperas.
 Vers. Tanquam Sponsus. Ant. O admirabile commercium! Creator generis humani animatum corpus sumens, de Virgine nasci dignatus est. Et procedens homo sine semine, largitus est nobis suam deitatem.
 
@@ -512,7 +511,7 @@ Antiph. Speciosus forma prae filiis hominum, diffusa est gratia in labiis tuis. 
 ### In tertio nocturno.
 
 
-[0741B] {#pl.78.0741b}
+[741B] {#pl.78.741b}
 In tertio nocturno.
 Antiph. In principio et ante saecula, Deus erat verbum; ipse natus est hodie Salvator mundi. Psal. Dominus regnavit. 1. Ant. Ante luciferum genitus, et ante saecula Dominus Salvator noster, hodie nasci dignatus est. Psal. Cantate Domino. 2. Ant. Nato Domino angelorum chorus canebat dicens: Salus Deo nostro sedenti super thronum et Agno. Psal. Dominus regnavit 2.
 
@@ -523,7 +522,7 @@ Antiph. O admirabile commercium! ut supra Antiph. Quando natus es ineffabiliter 
 ### In vigilia Epiphaniae Domini ad Vesperas.
 
 
-[0741D] {#pl.78.0741d}
+[741D] {#pl.78.741d}
 In vigilia Epiphaniae Domini ad Vesperas.
 Vers. Omnes de Saba venient. Ant. Venit lumen tuum, Jerusalem, et gloria Domini super te orta est, et ambulabunt gentes in lumine tuo, alleluia.
 
@@ -538,12 +537,12 @@ Respons. Hodie in Jordane baptizato Domino aperti sunt coeli; et sicut columba s
 ### In secundo nocturno.
 
 
-[0742A] {#pl.78.0742a}
+[742A] {#pl.78.742a}
 In secundo nocturno.
 Antiph. Reges Tharsis et Insulae munera offerent Regi Domino. Psal. Deus, judicium tuum. Ant. Omnes gentes quascunque fecisti venient, et adorabunt coram te, Domine. Psal. Inclina, Domine. Ant. Venite, adoremus eum, quia ipse est Dominus Deus noster. Psal. Venite exsultemus.
 
 
-[0742B] {#pl.78.0742b}
+[742B] {#pl.78.742b}
 Responsoria unde supra.
 Resp. Interrogabat magos Herodes: Quod signum vidistis super natum Regem? Stellam magnam fulgentem, cujus splendor illuminat mundum; et nos cognovimus, et venimus adorare Dominum, Vers. Magi veniunt ab Oriente inquirentes faciem Domini, et dicentes. Et nos. Resp. Illuminare, illuminare, Jerusalem; venit lux tua, et gloria Domini super te orta est. Vers. Et ambulabunt gentes in lumine tuo, et reges in splendore ortus tui. Et gloria. Resp. Magi veniunt ab Oriente Jerosolymam quaerentes et dicentes: ubi est qui natus est, cujus stellam vidimus, et venimus adorare Dominum. Vers. Magi veniunt ab Oriente inquirentes faciem Domini et dicentes. Ubi est?
 
@@ -554,46 +553,46 @@ Antiph. Fluminis impetus laetificat, alleluia, civitatem Dei, alleluia. Psal. De
 ### Responsoria.
 
 
-[0742C] {#pl.78.0742c}
+[742C] {#pl.78.742c}
 Responsoria.
 Resp. Tria sunt munera pretiosa quae obtulerunt 752 magi Domino in die ista; et habent in se divina mysteria: in auro ut ostendatur regis potentia, in thure sacerdotem magnum considera, et in myrrha Dominicam sepulturam. Vers. Reges Tharsis, ut supra. Resp. Dies sanctificatus illuxit nobis: venite, gentes, et adorate Dominum, quia hodie apparuit lux magna in terra. Vers. Venite adoremus eum, quia ipse est Dominus Deus noster. Quia hodie. Resp. Videntes stellam magi gavisi sunt gaudio magno, et intrantes domum invenerunt puerum cum Maria matre ejus; et procidentes adoraverunt eum, et apertis thesauris suis obtulerunt ei munera aurum, thus et myrrham. Vers. Reges Tharsis. Aurum. Resp. Hic est dies praeclarus, in quo Salvator mundo apparuit; quem prophaete praedixerunt, angeli adoraverunt; cujus stellam magi videntes gavisi sunt, et munera ei obtulerunt. Vers. Et intrantes domum. Et munera. Resp. De paradiso vocatus currit cum gaudio, interrogatus ab avis. Quid festinas, Jordanis? Ut Christus baptizetur, et Joannes coronetur. Vers. Quid est tibi mare, quod fugisti, et tu Jordanis quia conversus es retrorsum? Ut Christus. Resp. Hodie coeli aperti sunt, et mare dulce factum est. Terra exsultat, montes et colles faetantur, quia a Joanne in Jordane Christus baptizatus est. Vers. Quid est tibi, mare. Resp. In columbae specie Spiritus sanctus visus est, paterna vox audita est: Hic est Filius meus dilectus in quo mihi bene complacui; ipsum audite. Vers. Vox Domini super aquas, Deus Majestatis intonuit, Dominus super aquas multas. Paterna. Vers. Coeli aperti sunt. Resp. Pastores prae claritate luminis non intuebantur videre angelum; magis turbabantur. Et facta est vox de coelo dicens: Nolite timere; pax vobiscum. Ego sum Gabriel angelus ad Virginem missus. Vers. Annuntio vobis gaudium magnum quod erit omni populo. Ego sum. Resp. Stella fulgens in Oriente. Occurrunt Regi offerentes ei thesaurum magnum, aurum, thus, et myrrham. Vers. Reges Tharsis. Resp. Rex magnus natus est in Israel, et venerunt reges terrae adorare eum. Et obtulerunt ei munera aurum, thus et myrrham. Vers. Et intrantes domum. Ut supra. Et obtulerunt.
 
 ### Antiphonae in matutinis Laudibus.
 
 
-[0743A] {#pl.78.0743a}
+[743A] {#pl.78.743a}
 Antiphonae in matutinis Laudibus.
 Antiph. Ante luciferum genitus, et ante saecula, Dominus Salvator noster hodie mundo apparuit. Ant. Tria sunt munera quae obtulerunt magi Domino, aurum, thus, et myrrham, Filio Dei, Regi magno, alleluia. Ant. Apertis thesauris suis, obtulerunt magi Domino, aurum, thus et myrrham, alleluia. Ant. Maria et flumina, benedicite Domino, hymnum dicite, fontes, Domino, alleluia. Ant. Magi viderunt stellam, dixerunt ad invicem: hoc signum magnum [magni] Regis est, eamus et inquiramus eum, et offeramus ei munera, aurum, thus, et myrrham. Vers. Omnes de Saba venient.
 
 ### In Evangelio.
 
 
-[0743B] {#pl.78.0743b}
+[743B] {#pl.78.743b}
 In Evangelio.
 Antiph. Hodie coelesti sponso juncta est Ecclesia, quoniam in Jordane lavit Christus ejus crimina. Current cum muneribus magi ad regales nuptias, et ex aqua facto vino laetantur convivae, alleluia. Ant. Ordines angelorum videntes invisibilem venientem in aquis, timore perterriti cogitabant quomodo invisibilis Deus formam servi suscepit, et apparescens mundum illuminavit. Benedictus es, Domine Deus Israel. Ant. Clamabat 753 Joannes ad Dominum; tibi flectunt genu coelestium, terrestrium, quomodo in me flectis verticem? Si enim praecipis angelis, baptizabunt. Ant. Ipsi enim ex pennis cooperiens vultus suos. Nam ego quomodo ausus? non possum, o Domine; formido, misericors. Et iterum compellit me jussio tua irreprehensibilis, Domine, gloria tibi. Ant. Videntes stellam magi gavisi sunt gaudio magno; et intrantes domum obtulerunt Domino aurum, thus et myrrham. Ant. Stella ista sicut flamma coruscat, et Regem regum Deum demonstrat. Magi eam viderunt, et Regi munera obtulerunt. Ant. Stella quam viderant magi antecedebat eos, donec veniret supra ubi erat puer. Ant. Ab Oriente venerunt magi in Bethlehem adorare Dominum; et apertis thesauris suis, pretiosa munera obtulerunt, aurum sicut regi magno; thus sicut Dominum verum [Domino vero]; myrrha sepultura ejus, alleluia. Ant. Omnes de Saba venient, aurum et thus deferentes, alleluia, alleluia. Ant. Omnes nationes venient a longe portantes munera sua, alleluia. Ant. Admoniti magi in somnis ab angelo, per aliam viam reversi sunt in regionem suam. Ant. Vidimus stellam ejus in Oriente, et venimus cum muneribus adorare Dominum. Ant. Magi viderunt stellam, obtulerunt Domino aurum, thus et myrrham. Ant. [Deest. Ant. in Ms.] Lux de luce apparuisti, Christe, cui magi munera offerunt, alleluia, alleluia, alleluia. Ant. Venient ad te qui detrahebant tibi, et adorabunt vestigia pedum tuorum.
 
 ### Antiphonae in Octavas Theophaniae, ad Matutinas.
 
 
-[0743D] {#pl.78.0743d}
+[743D] {#pl.78.743d}
 Antiphonae in Octavas Theophaniae, ad Matutinas.
 Antiph. Veterem hominem renovans Salvator venit ad baptismum, ut naturae quae corrupta est per aquam recuperaret incorruptibili [ Forte incorruptibilitatem], vestem circumamictans nobis. Ant. Te qui in spiritu et igne purificas humana contagia, Deum et Redemptorem omnes glorificamus. Ant. Baptista contremuit et non audet tangere Sanctum tuum, sed clamat cum tremore: Sanctifica, me, Salvator. Ant. Caput draconis Salvator contrivit in Jordane flumine; ab ejus potestate omnes eripuit. Ant. Magnum mysterium declaratur hodie, quia Creator omnium in Jordane expurgat nostra facinora. Ant. Praecursor Joannes exsultat cum in Jordane baptizato Domino facta est orbis terrarum exsultatio, facta est peccatorum nostrorum remissio sanctificans aquas. Ipsi omnes clamemus Miserere nobis. Ant. Baptizat miles Regem, servus Dominum suum, Joannes Salvatorem. Aqua Jordanis stupuit, columba protestata est, paterna vox audita est: Hic est Filius meus. Ant. Coeli aperti sunt super eum, et vox facta est de coelo dicens: Hic est Filius meus dilectus in quo mihi complacui. Ant. Vox de coelo sonuit, et vox Patris audita est: Hic est Filius meus in quo mihi complacui, ipsum audite.
 
 ### Antiphonae ad crucem, vel ad fontes.
 
 
-[0744A] {#pl.78.0744a}
+[744A] {#pl.78.744a}
 Antiphonae ad crucem, vel ad fontes.
 Antiph. Aqua comburit peccatum hodie, apparens Liberator et roret omnem mundum divinitatis ope. Ant. Pater de coelo Filium testificat, Spiritus sancti praesentia advenit, unum edocens qui baptizatur Christus. Ant. Baptizatur Christus et sanctificatur omnis mundus, et tribuit nobis remissionem peccatorum. Aqua et Spiritu omnes purificamur. Ant. Super ripam Jordanis stabat beatus Joannes; indutus est splendore baptizans Salvatorem. Baptiza me, Joannes. Baptizo, benedico te, et tu, Jordanis, congaudens suscipe me. Ant. Peccati aculeo [ Leg. aculeus] 754 conteretur hodie, baptizato Domino; et nobis data est regeneratio. Ant. Fontes aquarum sanctificati sunt, Christo apparente in gloria orbis terrarum. Haurite aquas de fonte Salvatoris; sanctificavit enim nunc omnem creaturam Christus Deus noster. Ant. Christo datus est principatus, et honor regni. Omnis populus, tribus et linguae servient ei in aeternum. Ant. Praedicator veritatis timorem supplex praeceptum Domini sine peccato baptizare dubitabat, et ad eum respondebat: te Redemptorem scio; tu me, Salvator, sanctifica cum eos [ Leg. eis] qui in fide sunt clamant tibi: Benedictus es, Domine Deus noster.
 
 ### Antiphonae in Evangelio per Dominicas.--Dominica prima post Epiphaniam.
 
 
-[0744B] {#pl.78.0744b}
+[744B] {#pl.78.744b}
 Antiphonae in Evangelio per Dominicas.--Dominica prima post Epiphaniam.
 
 
-[0744C] {#pl.78.0744c}
+[744C] {#pl.78.744c}
 Antiph. Fili, quid fecisti nobis sic? Ego et pater tuus dolentes quaerebamus te. Quid est quod me quaerebatis? Nesciebatis quia in his quae Patris mei sunt oportet me esse. Ant. Puer Jesus proficiebat aetate et sapientia coram Deo et hominibus.
 
 ### Dominica secunda.
@@ -607,21 +606,21 @@ Antiph. Cum autem descendisset Jesus de monte, ecce leprosus veniens adorabat eu
 ### Dominica quarta.
 
 
-[0744D] {#pl.78.0744d}
+[744D] {#pl.78.744d}
 Dominica quarta.
 Antiph. Abeunte Jesu in navicula, ecce motus magnus factus in mari. Et suscitaverunt eum discipuli ejus, dicentes; Domine, salva nos, perimus. Ant. Domine, salva nos, perimus; impera et fac, Deus, tranquillitatem. Ant. Domine, salva nos, perimus; impera et fac, Deus, tranquillitatem. Porro homines cum vidissent quod fecerat signum, dicebant: Qualis est hic, quia et ventis imperat, et obediunt ei? Ant. Modicae fidei, quare dubitasti? Quia ego tecum sum, dicit Dominus. Ant. Surgens Jesus imperavit ventis et mari, et facta est tranquillitas magna, et mirati sunt universi. Ant. Illi autem homines videntes signa quae faciebat Jesus, mirabantur, et dicebant ad invicem: Quis est hic? [ventis et mari imperat et] Et mari obediunt ei.
 
 ### Dominica quinta.
 
 
-[0745A] {#pl.78.0745a}
+[745A] {#pl.78.745a}
 Dominica quinta.
 Antiph. Domine, nonne bonum semen seminasti in agro tuo? Unde ergo habet zizania? Et ait 755 illis Jesus: Hoc fecit inimicus homo. Ant. Si vis, imus et colligimus ea. Et ait illis Jesus: Non, ne forte colligentes zizania. Ant. [Caetera desunt in Ms.] In tempore messis dicam messoribus: Colligite primum zizania, et alligate ea in fasciculos ad comburendum; triticum autem congregate in horreum meum. Resp. Vere famulus Dei, in quo dolus non est inventus, qui dum esset summus pontifex, terrena non metuit, sed ad coelestia desiderans, ideoque in humilitate positus Domini Jesu Christi confessor effectus est. Vers. Non est inventus similis illi qui conservaret legem excelsi. Ideoque. Vers. Qui dum esset summus pontifex, terrena non metuit, sed ad coelestia regna gloriosus migravit.
 
 ### De Purificatione sanctae Mariae.--In Vigilia, ad Vesperas.
 
 
-[0745B] {#pl.78.0745b}
+[745B] {#pl.78.745b}
 De Purificatione sanctae Mariae.--In Vigilia, ad Vesperas.
 Vers. Responsum accepit Simeon. Ant. Cum inducerent puerum Jesum parentes ejus, accepit eum Simeon in ulnas suas, et benedixit Deum, dicens: Nunc dimittis, Domine, servum tuum in pace.
 
@@ -630,14 +629,14 @@ Incipiunt Antiphonae et Responsoria de Purificatione sanctae Mariae.--Ad Invitat
 Antiph. Regem virginum Dominum, venite, adoremus. Ant. Benedicta tu in mulieribus, et benedictus fructus ventris tui. Psal. Domine Dominus noster. Ant. Sicut myrrha electa odorem dedisti suavitatem [suavitatis], sancta Dei Genitrix. Psal. Coeli enarrant. Ant. Ante thorum hujus Virginis, frequentate nobis dulcia cantica drammatis. Psalm. Domini est terra. Vers. Specie tua.
 
 
-[0745C] {#pl.78.0745c}
+[745C] {#pl.78.745c}
 Responsoria unde supra.
 Resp. Adorna thalamum tuum, Sion, et suscipe Regem Christum, quem Virgo concepit, Virgo peperit, Virgo post partum, quem genuit adoravit. Vers. Accipiens Simeon in manibus, gratias agens, benedixit puerum Dominum. Quem Virgo, Resp. Senex puerum portabat, puer autem senem regebat; quem Virgo, ut supra. Vers. Accipiens Simeon. Quem Virgo. Resp. Responsum accepit Simeon a Spiritu sancto, non visurum se mortem, nisi videret Christum Domini. Vers. Nunc dimittis, Domine, servum tuum in pace, quia viderunt oculi mei Saluzare tuum.
 
 ### In secundo nocturno.
 
 
-[0745D] {#pl.78.0745d}
+[745D] {#pl.78.745d}
 In secundo nocturno.
 Antiph. Specie tua et pulchritudine tua intende, prospere procede et regna. Psal. Eructavit. Ant. Adjuvabit eam Deus vultu suo, Deus in medio ejus non commovebitur. Psal. Deus noster refugium. Ant. Sicut laetantium omnium nostrum, habitatio est in te, sancta Dei Genitrix. Psal. Fundamenta ejus. Vers. Diffusa est gratia.
 
@@ -648,26 +647,26 @@ Resp. Suscipiens Jesum in ulnas suas Simeon, exclamavit, et dixit: Tu es vere lu
 ### In tertio nocturno.
 
 
-[0746A] {#pl.78.0746a}
+[746A] {#pl.78.746a}
 In tertio nocturno.
 Antiph. Haec est quae nescivit thorum in delicto; habebit fructum in respectione animarum sanctarum. Psalm. Cantate 1. Ant. Speciosa facta es et suavis in deliciis tuis, sancta Dei Genitrix. Psal. Dominus regnavit. Exsultet. Ant. Post partum virgo inviolata permansisti; sancta Dei Genitrix, intercede pro nobis. Psal. Cantate 2. Vers. Adjuvabit eam. Vers. Elegit eam Dominus.
 
 
-[0746B] {#pl.78.0746b}
+[746B] {#pl.78.746b}
 Responsoria unde supra.
 Resp. Beata es, Maria, quae omnium portasti Creatorem mundi. Genuisti qui te fecit, et in aeternum permanes virgo. Vers. Ave, Maria, gratia plena. Genuisti. Resp. Benedicta et venerabilis, Virgo Maria, cujus viscera meruerunt portare Dominum Christum. Vers. Benedicta tu in mulieribus, et benedictus fructus ventris tui. Cujus Resp. Gaude, Maria virgo, cunctas haereses sola interemisti, quae Gabrielis archangeli dictis credidisti; dum virgo Deum et hominem genuisti, et post partum virgo inviolata permansisti. Vers. Gabrielem archangelum credimus divinitus tibi esse affatum. Uterum tuum de Spiritu sancto credimus impraegnatum. Erubescat Judaeus infelix, qui dicit Christum ex Joseph semine esse natum. Dum Virgo. Resp. Simeon justus et timoratus exspectans redemptionem Israel, et Spiritus sanctus erat in eo. Vers. Accipiens Simeon, ut supra. Vers. Responsum acceperat, ut supra. Resp. Tolle puerum et matrem ejus, et vade in terram Judam; defuncti sunt enim qui quaerebant animam pueri. Vers. Venit angelus Domini ad Joseph in somnis, dicens. Defuncti. Resp. Cum essem puella in domo patris mei, desponsavit me vir Judaeus, et amavit me Christus Deus. Vers. Ecce enim ex hoc beatam me dicent omnes generationes. Et amavit me. Resp. Accipiens Simeon puerum in manibus, gratias agens benedixit Dominum. Vers. Lumen ad revelationem.
 
 ### Antiphonae in matutinis Laudibus.
 
 
-[0746C] {#pl.78.0746c}
+[746C] {#pl.78.746c}
 Antiphonae in matutinis Laudibus.
 Antiph. Responsum accepit Simeon a Spiritu sancto, non visurum se mortem, nisi videret Dominum. Ant. Accipiens Simeon puerum in manibus, gratias agens benedixit Dominum. Ant. Revertere in terram Judam; mortui sunt enim qui quaerebant animam pueri. Ant. Obtulerunt pro eo Domino par turturum, aut duos pullos columbarum. Ant. Simeon justus et timoratus exspectabat redemptionem Israel; et Spiritus sanctus erat in eo. Vers. Responsum accepit Simeon.
 
 ### In Evangelio.
 
 
-[0746D] {#pl.78.0746d}
+[746D] {#pl.78.746d}
 In Evangelio.
 Antiph. Simeon puerum portabat, puer autem senem regebat. Quem Virgo peperit, et post partum virgo permansit. Ipsum quem genuit adoravit. Ant. Tolle puerum et matrem ejus, et vade in terram Juda. Ant. Nunc dimittis, Domine, servum tuum in pace. Quia quod parasti ante faciem omnium populorum. Ant. Lumen ad revelationem gentium, 757 et gloriam plebis tuae Israel. Ant. Cum inducerent puerum Jesum, ut supra. Ant. Puer Jesus proficiebat aetate et sapientia, coram Deo et hominibus.
 
@@ -678,7 +677,7 @@ Resp. Per beatum Valentinum fiunt hic divina mysteria. Per Orationes ejus caeci 
 ### Antiphonae in eodem.
 
 
-[0747A] {#pl.78.0747a}
+[747A] {#pl.78.747a}
 Antiphonae in eodem.
 Antiph. Beata progenies unde Christus natus est, quam gloriosa est Virgo, quae coeli Regem genuit, ut sup. Ant. Sanctus Valentinus Asterio tribuno dixit: Tu crede unum esse Deum, et salva erit filia tua. Ant. Beatus Valentinus dedit Orationem dicens: Deus qui dispersa congregas, et congregata separas, auge fidem et fiduciam servis tuis. Per Christum Dominum nostrum.
 
@@ -689,14 +688,14 @@ Resp. Alleluia. Dum praesens est imitantur illam, et desiderant eam dum se eduxe
 ### Antiphonae in Matutinis.
 
 
-[0747C] {#pl.78.0747c}
+[747C] {#pl.78.747c}
 Antiphonae in Matutinis.
 Antiph. Quem vidistis, allel., allel., allel., allel., allel., allel., allel., allel., allel., allel., allel., allel. Ant. Puer Jesus proficiebat, allel., allel., allel., allel., allel. 758 Ant. Omnes sitientes, allel., allel., allel., allel., allel. Ant. Germinavit radix Jesse, allel., allel., allel., allel., allel. Ant. Benedicat terra Dominum, et omnia nascentia hymnum dicant, allel., allel., allel. Ant. Apertis thesauris suis, allel., allel., allel., allel., allel. Ant. In Domino laudabitur anima mea, alleluia, alleluia, alleluia, alleluia.
 
 ### In Evangelio.
 
 
-[0747D] {#pl.78.0747d}
+[747D] {#pl.78.747d}
 In Evangelio.
 Antiph. Allel. Sola tenes principatum in conspectu Domini, propterea revertere in thesauros tuos, te benedicent angeli, alleluia, alleluia.
 
@@ -707,7 +706,7 @@ Antiph. Simile erit regnum coelorum homini patrifamilias, qui exiit primo mane c
 ### Incipiunt Responsoria in Sexagesimam.--Ad invitatorium.
 
 
-[0748B] {#pl.78.0748b}
+[748B] {#pl.78.748b}
 Incipiunt Responsoria in Sexagesimam.--Ad invitatorium.
 Antiph. Praeoccupemus faciem Domini, et in Psalmis jubilemus ei.
 Responsoria unde supra.
@@ -716,7 +715,7 @@ Resp. In principio fecit Dominus coelum et terram, et creavit in ea hominem ad i
 ### In matutinis.
 
 
-[0749A] {#pl.78.0749a}
+[749A] {#pl.78.749a}
 In matutinis.
 Antiph. Miserere mei, Deus, et a delicto meo munda me, quia tibi soli peccavi. Ant. Confitebor tibi, Domine, quoniam exaudisti me. Ant. Deus, Deus meus, ad te de luce vigilo; quia factus es adjutor meus. Ant. Benedictus es in firmamento coeli, et laudabilis in saecula, Deus noster. Ant. Laudate Dominum de coelis.
 
@@ -725,7 +724,7 @@ In Evangelio.
 Antiph. Semen cecidit in terram bonam, et attulit fructum in patientia. Ant. Semen cecidit in terram bonam, et tulit fructum aliud centesimum, et aliud sexagesimum. Ant. Jesus haec dicens clamabat: Qui habet aures audiendi, audiat. Ant. Vobis datum est nosse mysterium regni Dei, caeteris autem in parabolis, dixit Jesus discipulis suis. Ant. Qui verbum Dei retinet, corde perfecto et optimo, fructum afferet in patientia. Ant. Si vere, fratres, divites esse cupitis, veras divitias amate. Ant. Si culmen veri honoris quaeritis, ad illam coelestem patriam quantocius properate.
 
 
-[0749B] {#pl.78.0749b}
+[749B] {#pl.78.749b}
 760
 Responsoria in Quinquagesimam.--Ad Invitatorium.
 Antiph. Quoniam Deus magnus Dominus, et Rex magnus super omnem terram.
@@ -737,21 +736,21 @@ Resp. Quadraginta dies et noctes aperti sunt coeli, et ex omni carne habentem [h
 ### Responsoria de Abraham.
 
 
-[0749D] {#pl.78.0749d}
+[749D] {#pl.78.749d}
 Responsoria de Abraham.
 Resp. Locutus est Dominus ad Abraham dicens: Egredere de terra, et de cognatione tua, et veni in terram quam monstravero tibi, et faciam te crescere in gentem magnam. Vers. Benedicens benedicam tibi et multiplicabo te. Et faciam te. Resp. Apparuerunt tres viri Abraham ad flumen [ilicem] Mambre, et dixit ad eos: Domine, si inveni gratiam in oculis tuis, transite et requiescite in loco isto. Vers. Auferam pauxillum aquae, et laventur pedes vestri. Et requiescite. Resp. Dum staret Abraham ad radicem Mambre, vidit tres pueros descendentes per viam tres vidit et unum adoravit. Vers. Dixit Dominus ad Abraham: Ecce Sara uxor tua pariet tibi filium, et vocabis nomen ejus Isaac. Tres vidit. Resp. Tentavit Deus Abraham, et dixit ad eum: Tolle filium tuum quem diligis Isaac, et offeres illum ibi holocaustum super unum montium quem dixero tibi. Vers. Immola Deo sacrificium laudis, et redde Altissimo vota tua. Resp. Angelus Domini vocavit Abraham dicens: Ne extendas manum tuam super puerum, eo quod timeas Dominum. Vers. Et benedicentur in te omnes tribus terrae. Eo quod. Resp. Vocavit angelus Domini Abraham de coelo dicens: Benedicam tibi, et multiplicabo te sicut stellas coeli. Vers. Et benedicentur in semine tuo omnes gentes terrae, quia obedesti voci meae. Et multiplicabo. Resp. Deus Domini mei Abraham, dirige viam meam, ut cum salute revertar in domum Domini mei. Vers. Angelus qui fuit cum Abraham, ipse sit et mecum. Vers. Deus in cujus conspectu ambulaverunt Patres mei, Domine qui pascis me a juventute mea. Ut cum salute. Resp. Veni hodie ad fontem aquae, et oravi Dominum, 761 dicens: Domine Deus Abraham, tu prosperum fecisti desiderium meum. Vers. Igitur puella cui dixero: Da mihi aquam de hydria tua ut bibam, et illa dixerit: Bibe, Domine, et camelis tuis potum tribuam, ipsa est quam praeparavit Dominus filio Domini mei. Domine Deus. Resp. Caecus sedebat secus viam, transeunte Domino, et exclamavit ad eum. Ait illi Dominus: Quid vis faciam tibi? Rabboni, ut videam lumen. Vers. Et qui praeibant increpabant eum ut taceret, at ille magis ac magis clamabat: Rabboni. Resp. Domine, puer meus jacet paralyticus in domo, et male torquetur. Amen dico tibi, ego veniam et curabo eum. Vers. Domine, non sum dignus ut intres sub tectum meum; sed tantum dic verbo, et sanabitur puer meus. Amen dico.
 
 ### Antiphonae in matutinis Laudibus.
 
 
-[0750B] {#pl.78.0750b}
+[750B] {#pl.78.750b}
 Antiphonae in matutinis Laudibus.
 Antiph. Secundum multitudinem miserationum tuarum, Domine, dele iniquitatem meam. Antiph. Deus meus es tu, et confitebor tibi: Deus meus es tu, et exaltabo te. Antiph. Ad te de luce vigilo, Deus, ut videam virtutem tuam. Ant. Hymnum dicite, et superexaltate eum in saecula. Benedicite. Ant. Omnes angeli ejus, laudate Dominum de coelis.
 
 ### In Evangelio.
 
 
-[0750C] {#pl.78.0750c}
+[750C] {#pl.78.750c}
 In Evangelio.
 Ant. Iter faciente Jesu [cum] deambularet Jericho, caecus clamabat ad eum, ut lumen recipere mereretur. Ant. Transeunte Domino, clamabat caecus ad eum: Miserere mei, fili David. Ant. Miserere mei, fili David. Quid vis faciam tibi? Domine, ut videam. Antiph. Et qui praeibant increpabant eum, ut taceret; ipse autem magis ac magis clamabat: Fili David, miserere mei. Caecus sedebat, secus viam et clamabat: Miserere mei, fili David. Ant. Quid vis faciam tibi? Domine, ut videam. Ait Jesus: Vade, fides tua te salvum fecit. Ant. Cum audiret quod Jesus Nazarenus transiret, clamabat dicens: Jesu fili David, miserere mei.
 
@@ -759,7 +758,7 @@ Ant. Iter faciente Jesu [cum] deambularet Jericho, caecus clamabat ad eum, ut lu
 Feria secunda.
 
 
-[0750D] {#pl.78.0750d}
+[750D] {#pl.78.750d}
 Ant. Caecus magis ac magis clamabat, ut eum Dominus illuminaret. Ant. Omnis plebs ut vidit, dedit laudem Deo.
 
 ### Feria tertia.
@@ -774,7 +773,7 @@ Antiph. Cum jejunatis, nolite fieri sicut hypocritae tristes. Ant. Thesaurizate 
 Feria quinta.
 
 
-[0751A] {#pl.78.0751a}
+[751A] {#pl.78.751a}
 Antiph. Me etenim de die in diem quaerunt, et scire vias meas volunt. Ant. Quare jejunavimus et non aspexisti, humiliavimus animas nostras, et nescisti?
 762
 Feria sexta.
@@ -788,7 +787,7 @@ Antiph. Tunc invocabis, et Dominus exaudiet: clamabis, et dicet: Ecce adsum. Ant
 Responsoria de initio Quadragesimae. Ad invitatorium.
 
 
-[0751B] {#pl.78.0751b}
+[751B] {#pl.78.751b}
 Antiph. In manu tua, Domine, omnes fines terrae. Item Ant. Si vocem Domini audieritis, nolite obdurare corda vestra.
 Responsoria unde supra.
 Resp. Ecce nunc tempus acceptabile, ecce nunc dies salutis. Commendemus nosmetipsos in multa patientia, in jejuniis multis, per arma justitiae virtutis Dei. Vers. In omnibus exhibeamus nosmetipsos sicut Dei ministros, ut non vituperetur ministerium nostrum. Per arma. Resp. Paradisi portas aperuit nobis jejunii tempus. Suscipiamus illud orantes et deprecantes, ut in die Resurrectionis cum Domino gloriemur. Vers. Ecce nunc tempus acceptabile, ecce nunc dies salutis; nemini dantes ullam offensionem Ut in die. Resp. Emendemus in melius quae ignoranter peccavimus, ne subito praeoccupati die mortis quaeramus spatium poenitentiae, et invenire non possimus. Attende, Domine, et miserere, quia peccavimus tibi. Vers. Peccavimus cum patribus nostris, injuste egimus, iniquitatem fecimus. Attende. Resp. In jejunio et fletu orabant sacerdotes, et dicentes: Parce, Domine, parce populo tuo, et ne des haereditatem tuam in perditionem. Vers. Inter vestibulum et altare plorabant sacerdotes, dicentes: Parce. Resp. In omnibus exhibeamus nos sicut Dei ministros, in multa patientia, ut non vituperetur ministerium nostrum. Resp. Ecce nunc tempus, ut supra. Ut non vituperetur. Resp. Abscondite eleemosynam in sinu pauperis, et ipsa orabit pro vobis ad Dominum, quia sicut aqua exstinguit ignem, ita eleemosyna exstinguit peccatum. Vers. Honora Dominum de tua substantia, et de primitiis frugum tuarum da pauperibus. Quia sicut. Resp. Tribularer si nescirem misericordias tuas, Domine; tu dixisti: Nolo mortem peccatoris, sed ut convertatur et vivat, qui Chananaeam et publicanum vocasti ad poenitentiam. Vers. Et Petrum lacrymantem Dominus suscepit, misericors Dominus. Qui Chananaeam. Resp. Angelis suis mandavit de te, ut custodiant te in omnibus viis tuis. In manibus portabunt te, ne unquam offendas ad lapidem pedem tuum. Vers. Super aspidem et basiliscum ambulabis, et conculcabis leonem et draconem. In manibus. Resp. Pater, peccavi in coelum et coram te: jam non sum dignus vocari filius tuus. Fac me sicut unum ex mercenariis tuis. Vers. Quanti mercenarii in domo Patris mei abundant panibus; ego autem hic fame pereo? Surgam et ibo ad Patrem meum, et dicam ei: Fac me. Resp. In te, 763 Domine, sperent omnes animae, dicentes: Cito Deus miserebitur nostri, quia tu, Domine, locutus es dicens: Gaudeo [magis] super unum poenitentem quam supra nonaginta novem justos qui non indigent poenitentia. Vers. Invoca me in die tribulationis tuae. Eripiam te et magnificabis me. Peccatori autem dixit Deus: Gaudeo. Resp. Dicam Deo: Susceptor meus es; Deus meus, sperabo in eum, quoniam ipse liberavit me de laqueo venantium, et a verbo aspero. Vers. Scuto circumdabit te veritas ejus, non timebis a timore nocturno. Deus meus. Resp. Scapulis suis obumbrabit tibi, et sub pennis ejus sperabis. Scuto circumdabit te veritas ejus. Vers. Cadent a latere tuo mille, et decem millia a dextris ejus. Scuto.
@@ -796,7 +795,7 @@ Resp. Ecce nunc tempus acceptabile, ecce nunc dies salutis. Commendemus nosmetip
 ### In Matutinis.
 
 
-[0752A] {#pl.78.0752a}
+[752A] {#pl.78.752a}
 In Matutinis.
 Antiph. Cor mundum crea in me, Deus, et spiritum rectum innova in visceribus meis. Antiph. O Domine, salvum me fac, o Domine, bene prosperare. Ant. Sic benedicam te in vita mea, et in nomine tuo levabo manus meas. Ant. In spiritu humilitatis, et in anima contrita suscipiamur, Domine, ad te: et sic fiat sacrificium nostrum, ut ad te suscipiamur hodie, et placeat tibi, Domine Deus. Ant. Laudate Deum, coeli coelorum et aquae omnes.
 
@@ -804,14 +803,14 @@ Antiph. Cor mundum crea in me, Deus, et spiritum rectum innova in visceribus mei
 In Evangelio.
 
 
-[0752B] {#pl.78.0752b}
+[752B] {#pl.78.752b}
 Antiph. Ductus est Jesus in desertum, ut tentaretur a diabolo, et cum jejunasset quadraginta diebus et quadraginta noctibus, postea esuriit. Ant. Jesus autem cum jejunasset quadraginta diebus et quadraginta noctibus, postea esuriit. Ant. Et accedens tentator, [ait] Si Filius Dei es, dic ut lapides isti panes fiant. Ant. Non in solo pane vivit homo, sed in omni verbo quod procedit de ore Dei. Antiph. Non in solo pane vivit homo, sed in omni verbo Dei. Ant. Tunc assumpsit eum diabolus in sanctam civitatem, et statuit ei [eum] super pinnaculum templi et dixit ei: Si Filius Dei es, mitte te deorsum. Ant. Tentans diabolus Dominum, ostendit ei omnia regna mundi, et gloriam eorum: Haec omnia tibi dabo, si procedens adoraveris me. Ant. Vade, Satanas, non tentabis Dominum Deum tuum. Ant. Dominum Deum tuum adorabis, et illi soli servies. Ant. Reliquit eum tentator, et angeli accesserunt, et ministrabant ei.
 
 ### Antiphonae de apostolis.
 Antiphonae 10 de apostolis.
 
 
-[0752C] {#pl.78.0752c}
+[752C] {#pl.78.752c}
 Antiph. Ecce nunc tempus acceptabile, ecce nunc dies salutis. In his ergo diebus exhibeamus nos sicut Dei ministros in multa patientia, in jejuniis et vigiliis, et in charitate non ficta. Ant. Commendemus nosmetipsos in multa patientia, in jejuniis multis, per arma justitiae. Ant. Per arma justitiae virtutis Dei commendemus nosmetipsos in multa patientia. Ant. Advenerunt nobis dies poenitentiae ad redimenda peccata, sed [ad] salvandas animas. Ant. Agite poenitentiam, appropinquavit regnum coelorum.
 
 ### Feria secunda.
@@ -824,7 +823,7 @@ Antiph. Scriptum est enim quia domus mea domus Orationis est cunctis gentibus, v
 ### Feria quarta.
 
 
-[0752D] {#pl.78.0752d}
+[752D] {#pl.78.752d}
 Feria quarta.
 Antiph. Hosanna Filio David; benedictus qui venit in nomine Domini. Ant. Generatio haec prava et perversa signum quaerit; et signum non dabitur ei, nisi signum Jonae prophetae. Ant. Sicut fuit Jonas in ventre ceti, tribus diebus et tribus noctibus, ita erit Filius hominis in corde terrae. Ant. Sedere autem mecum, non est meum dare vobis, sed quibus paratum est a Patre meo.
 
@@ -835,14 +834,14 @@ Antiph. Dixit Dominus mulieri Chananeae: Non est bonum sumere panem filiorum, et
 ### Feria sexta.
 
 
-[0753A] {#pl.78.0753a}
+[753A] {#pl.78.753a}
 Feria sexta.
 Antiph. Angelus Domini descendit de coelo. Movebatur aqua, et sanabatur unus. Ant. Domine, non habeo hominem, ut dum mota fuerit aqua, mittat me in piscinam. Ant. Qui me salvum fecit, ille mihi praecepit: Tolle grabatum tuum, et ambula in pace. Ant. Vade, jam noli peccare, ne deterius tibi aliquid contingat. Ant. Assumpsit Jesus discipulos suos, ascendit in montem, et transfiguratus est ante eos. Ant. Domine, bonum est nos hic esse. Si vis, faciamus hic tria tabernacula, tibi unum, Moysi unum, et Eliae unum. Ant. Domine, non habeo hominem ut, cum mota fuerit aqua, mittat me in piscinam. Ant. Domine, si vis, faciamus hic tria tabernacula. Ant. Descendentibus illis de monte praecepit Jesus dicens: Nemini dixeritis visionem. Ant. Nemini dixeritis visionem, donec Filius hominis a mortuis resurgat. Ant. Visionem quam vidistis nemini dixeritis, donec a mortuis resurgat Filius hominis.
 
 ### Responsoria in hebdomada secunda in Quadragesima. Ad Invitatorium.
 
 
-[0753B] {#pl.78.0753b}
+[753B] {#pl.78.753b}
 Responsoria in hebdomada secunda in Quadragesima. Ad Invitatorium.
 Antiph. Adoremus Deum, quia ipse fecit nos. Item Ant. Dominum qui fecit nos, venite, adoremus.
 
@@ -853,7 +852,7 @@ Resp. Tolle arma tua, pharetram, et arcum, et affer de venatione tua, ut comedam
 ### In matutinis Laudibus.
 
 
-[0754B] {#pl.78.0754b}
+[754B] {#pl.78.754b}
 In matutinis Laudibus.
 Antiph. Domine, labia mea aperies, et os meum annuntiabit laudem tuam. Ant. Dextera Domini fecit virtutem, dextera Domini exaltavit me. Ant. Factus es adjutor meus, Deus meus. Ant. Trium puerorum cantemus hymnum, quod cantabant in camino ignis, benedicebant [benedicentes] Dominum. Ant. Statuit ea in aeternum, et in saeculum saeculi; praeceptum posuit, et non praeteribit. Vers. Domine, refugium.
 766
@@ -867,7 +866,7 @@ Antiph. Ego principium, qui et loquor vobis. Ant. Qui me misit mecum est, et non
 ### Feria tertia.
 
 
-[0754C] {#pl.78.0754c}
+[754C] {#pl.78.754c}
 Feria tertia.
 Antiph. Unus est enim magister vester, qui in coelis est, Christus Dominus. Ant. Qui major est vestrum, erit minister vester, quia omnis qui se exaltat humiliabitur, dicit Dominus.
 
@@ -882,7 +881,7 @@ Antiph. Factum est autem ut moreretur. Ant. Pater Abraham, miserere mei, et mitt
 ### Feria sexta.
 
 
-[0754D] {#pl.78.0754d}
+[754D] {#pl.78.754d}
 Feria sexta.
 Antiph. Malos male perdet, et vineam suam locabit agricolis. Ant. Malos male perdet, et vineam suam locabit aliis agricolis, qui reddant ei fructum temporibus suis. Ant. Quaerentes eum tenere, timuerunt turbas, quia sicut prophetam eum habebant.
 
@@ -893,12 +892,12 @@ Antiph. Oportet te, fili, gaudere, quia frater tuus mortuus fuerat et revixit; p
 ### Responsoria de Joseph, hebdomada tertia in Quadragesima.--Ad Invitatorium.
 
 
-[0755A] {#pl.78.0755a}
+[755A] {#pl.78.755a}
 Responsoria de Joseph, hebdomada tertia in Quadragesima.--Ad Invitatorium.
 Antiph. Dominum qui fecit nos. Ant. Populus Domini et oves pascuae ejus. Resp. Videntes Joseph a longe, loquebantur mutuo fratres, dicentes: Ecce somniator venit, venite occidamus eum, et videamus si prosint illi somnia sua. Vers. Cumque vidissent Joseph fratres sui, quod a patre cunctis fratribus plus amaretur, oderant eum, nec poterant ei quidquam pacifice loqui, unde et dicebant: Venite. Resp. Dixit Judas fratribus suis: Ecce Ismaelitae transeunt; venite, venundetur, et manus nostrae non polluantur; caro enim et frater noster est. Vers. Cumque abiisset Ruben ad puteum, et non invenisset eum, scissis vestibus, pergensque ad fratres, ait: Puer non comparet, et ego quo ibo? Caro. 767 Resp. Extrahentes Joseph de lacu vendiderunt Ismaelitis viginti argenteis; reversusque Ruben ad puteum, et cum non invenisset eum, scidit vestimenta sua cum fletu, et dixit: Puer non comparet, et ego quo ibo? Vers. At illi intincta tunica Joseph sanguine, et mittentes qui ferrent eam ad patrem, et dicerent: Vide si tunica filii tui sit, an non. Puer non comparet. Resp. Videns Jacob vestimenta Joseph, scidit vestimenta sua cum fletu, et dixit: Fera pessima devoravit filium meum Joseph. Vers. Vide si tunica filii tui sit, an non; et cum vidisset pater, ait: Fera pessima. Resp. Joseph, dum intraret in terram Aegypti, linguam quam non noverat audivit: manus ejus in laboribus servierunt, et lingua ejus inter principes loquebatur sapientiam. Vers. Divertit ab oneribus dorsum ejus. Manus Resp. Memento mei dum bene tibi fuerit, ut suggeras Pharaonem, ut educat me de isto carcere, quia furtim sublatus sum, et hic innocens in lacum missus sum. Vers. Tres enim adhuc dies sunt post quos recordabitur Pharao ministerii tui, et revocet te in gradum pristinum; tunc memento mei. Ut suggeras. Resp. Tollite hinc vobiscum munera, et ite ad Dominum terrae; et dum inveneritis, adorate eum super terram. Deus autem meus faciat vobis eum placabilem, et reducat et hunc fratrem vestrum vobiscum, et eum quem tenet in vinculis. Vers. Tollite de fructibus terrae in vasis vestris; et ferte viro munera. Deus autem. Resp. Iste est frater vester minimus de quo dixeratis mihi? Deus misereatur tibi, fili mi; festinavitque in domum et ploravit, quia erumpebant lacrymae, et non poterat se continere. Vers. Attollens autem Joseph oculos, vidit Benjamin stantem. Commota sunt omnia viscera ejus super fratrem suum. Quia erumpebant. Resp. Dixit Ruben fratribus suis: Nunquid non dixi vobis, Nolite peccare in puerum; et non audistis me? En sanguis ejus exquiritur. Vers. Merito haec patimur, quia peccavimus in fratrem nostrum, videntes angustiam animae ejus, dum deprecaretur nos, et non audivimus. Idcirco venit super nos tribulatio. En sanguis. Resp. Merito haec patimur, quia peccavimus in fratrem nostrum, videntes angustias animae ejus, dum deprecaretur nos; et non audivimus. Idcirco venit super nos tribulatio. Vers. Dixit Ruben fratribus suis: Nunquid non dixi vobis: Nolite peccare in puerum, et non audistis me? Idcirco. Resp. Dixit Joseph undecim fratribus: Ego sum Joseph quem vendidistis in Aegyptum. Adhuc vivit pater noster senior, de quo dixeratis mihi? Ite, adducite eum ad me, ut possit vivere. Vers. Biennium est quod coepit esse fames in terram; adhuc restant alii quinque. Ite, adducite. Resp. Ite, dicite patri meo Jacob: Joseph filius tuus vivit, et ipse dominatur totam terram Aegypti. Quo audito revixit spiritus ejus et dixit: Sufficit mihi, vadam et videbo eum antequam moriar. Vers. Cumque audisset Jacob quod filius suus viveret, quasi de gravi somno evigilans, ait: Sufficit. Resp. Loquens Joseph fratribus suis, ait: Pax vobis, nolite timere; pro salute enim vestra misit me Dominus ante vos. Vers. Nolite timere, ne durum vobis esse videatur quod vendidistis me in his regionibus. Pro salute. Resp. Salus nostra in manu tua est, Domine; respiciat super nos misericordia tua, et securi serviemus tibi. Vers. Domine Deus virtutum, converte nos, et ostende faciem tuam, et salvi erimus. Et securi. Vers. Vivat, Domine, anima tua, ut non videamus mortem neque parvulos nostros deficientes. Et securi.
 
 
-[0756A] {#pl.78.0756a}
+[756A] {#pl.78.756a}
 768
 Antiph. in matutinis Laudibus.
 Antiph. Fac benigne in bona voluntate tua, et aedificentur, Domine, muri Jerusalem. Ant. Dominus mihi adjutor est, non timebo quid faciat mihi homo. Ant. Deus misereatur nostri, et benedicat nobis. Ant. Vim virtutis suae oblitus est ignis, ut pueri tui liberarentur illaesi. Ant. Sol et luna laudate Deum, quia exaltatum est nomen ejus solius.
@@ -906,7 +905,7 @@ Antiph. Fac benigne in bona voluntate tua, et aedificentur, Domine, muri Jerusal
 ### In Evangelio.
 
 
-[0756B] {#pl.78.0756b}
+[756B] {#pl.78.756b}
 In Evangelio.
 Antiph. Dum fortis armatus custodit atrium suum, in pace sunt omnia quae possidet. Ant. Si in digito Dei ejicio daemonia, profecto venit in vos regnum Dei. Ant. Et cum ejecisset daemonium, locutus est mutus, et admiratae sunt turbae. Ant. Cum immundus spiritus exierit ab homine, ambulat per loca inaquosa, quaerens requiem, et non invenit. Ant. Accepit Jesus panes, et cum gratias egisset, distribuit discumbentibus.
 
@@ -917,7 +916,7 @@ Antiph. Amen dico vobis, quia nemo propheta susceptus est in patria sua. Ant. Je
 ### Feria tertia.
 
 
-[0756C] {#pl.78.0756c}
+[756C] {#pl.78.756c}
 Feria tertia.
 Antiph. Ubi duo vel tres congregati fuerint in nomine meo, in medio eorum sum, dicit Dominus. Ant. Si duo ex vobis consenserint de eorum [omnibus] quaecunque petierint, fiet illis a Patre meo, dicit Dominus. Ant. Non dico tibi septies, sed usque septuagesies septies. Ant. Quandiu in mundo sum, lux sum mundi dicit Dominus.
 
@@ -932,12 +931,12 @@ Antiph. Omnes qui habebant infirmos ducebant illos ad Jesum, et sanabantur. Ant.
 ### Feria sexta.
 
 
-[0756D] {#pl.78.0756d}
+[756D] {#pl.78.756d}
 Feria sexta.
 Antiph. Qui biberit aquam quam ego do, dicit Dominus Samaritanae, fiet in eo fons aquae salientis in vitam aeternam. Ant. Aqua quam ego dedero, qui biberit ex ea, non sitiet ultra. Ant. Domine, ut video propheta es tu. Patres nostri in monte hoc adoraverunt. Ant. Mulier, venient dies quando veri adoratores adorabunt patrem in spiritu et veritate. Ant. Veri adoratores adorabunt Patrem in spiritu et veritate. Ant. Venite et videte hominem, qui dixit mihi omnia quaecunque feci. Ant. Meus cibus est ut faciam voluntatem Patris mei. Ant. Dixit Samaritana mulier: Domine, da mihi hanc aquam, ut non sitiam in aeternum. Ant. Dicit Dominus: Si quis biberit aquam quam ego dabo ei, non sitiet in aeternum.
 
 
-[0757A] {#pl.78.0757a}
+[757A] {#pl.78.757a}
 769
 Sabbato.
 Antiph. Inclinavit se Jesus; scribebat in terra: Si quis sine peccato est, mittat in eam lapidem. Ant. Nemo te condemnavit, mulier? nemo te condemnavit. Ant. Qui non colligit mecum, dispergit; et qui non est mecum, contra me est. Ant. Cum immundus spiritus exierit ab homine, ut supra.
@@ -953,14 +952,14 @@ Resp. Locutus est Dominus ad Moysen, dicens: Descende in Aegyptum; dic Pharaoni 
 ### Responsoria de Josue.
 
 
-[0757D] {#pl.78.0757d}
+[757D] {#pl.78.757d}
 Responsoria de Josue.
 Resp. Sicut fui cum Moyse, ita ero tecum, dicit Dominus. Confortare et esto robustus; introduces populum meum ad terram lacte et melle manantem. Vers. Ego sum Dominus Deus vester, qui eduxi vos de terra Aegypti. Confortare. Vers. Quoniam tecum est Dominus Deus in omnibus, ad quaecunque perrexeris. Confortare. Resp. Sicut fui cum Moyse, ita ero tecum, dicit Dominus. Confortare populum meum, neque timeas. Ecce Dominus Deus tuus, et non te derelinquet. Vers. Quoniam tecum est, ut supra. Resp. Popule meus, quid feci, aut quid molestus fui tibi? Responde mihi. Quoniam ego eduxi vos de terra Aegypti, et de domo servitutis. Quadraginta annos manna plui vobis, et obliti estis me, dicit Dominus. Vers. Adduxi vos per desertum quadraginta annos, ego Dominus. Et obliti. Resp. Adduxi vos per desertum quadraginta annos, ego Dominus; non sunt attrita vestimenta vestra. Manna de coelo plui vobis, et obliti estis me, dicit Dominus. Vers. Popule meus, quid feci, aut quid molestus fui tibi? Responde mihi. Quoniam ego eduxi vos de terra Aegypti. Manna de coelo.
 
 ### Antiphonae in matutinis Laudibus.
 
 
-[0758B] {#pl.78.0758b}
+[758B] {#pl.78.758b}
 Antiphonae in matutinis Laudibus.
 Antiph. Tunc acceptabis sacrificium justitiae, si averteris faciem tuam a peccatis meis. Ant. Bonum est sperare in Domino, quam sperare in principibus. Ant. Benedicat nos Deus, Deus noster, benedicat nos Deus. Ant. Potens es, Domine, eripere nos de manu mortis, liberare nos, Deus noster. Ant. Reges terrae, et omnes principes, laudate Deum.
 
@@ -971,7 +970,7 @@ Antiph. Nemo te condemnavit, mulier? Nemo, Domine. Nec ego te condemnabo. Jam am
 ### Feria secunda.
 
 
-[0758C] {#pl.78.0758c}
+[758C] {#pl.78.758c}
 Feria secunda.
 Antiph. Omnis qui petit accipit, et qui quaerit invenit, pulsanti aperietur. Ant. Auferte ista hinc, dicit Dominus, et nolite facere domum Patris mei domum negotiationis. Ant. Dicebat Jesus Judaeis: Solvite templum hoc, et in tribus diebus excitabo illud. Ant. Solvite templum hoc, dicit Dominus et post triduum excitabo illud. Hoc autem dicebat de templo corporis sui.
 771
@@ -981,7 +980,7 @@ Antiph. Quid me quaeritis interficere hominem qui vera locutus est vobis? Ant. U
 ### Feria quarta.
 
 
-[0758D] {#pl.78.0758d}
+[758D] {#pl.78.758d}
 Feria quarta.
 Antiph. Rabbi, quis [quid] peccavit homo iste quod caecus natus est? Respondit Jesus, et dixit: Neque hic peccavit, neque parentes ejus, sed ut manifestentur opera Dei in eo. Ant. Interrogatus caecus: Quis te illuminavit? At ille clamabat dicens: Filius Dei. Ant. Ille homo qui dicitur Jesus, lutum fecit ex sputo, et linivit oculos meos, et modo video. Ant. Lutum fecit ex sputo Dominus, et linivit oculos meos, et abii, et lavi, et credidi Deo. Ant. Dixi vobis jam et audistis; lutum mihi posuit ille homo qui dicitur Jesus. Ant. A saeculo non est auditum quia quis aperuit oculos caeci nati, nisi Christus Filius Dei.
 
@@ -989,7 +988,7 @@ Antiph. Rabbi, quis [quid] peccavit homo iste quod caecus natus est? Respondit J
 Feria quinta.
 
 
-[0759A] {#pl.78.0759a}
+[759A] {#pl.78.759a}
 Antiph. Ibat Jesus in civitatem quae vocatur Naim. Ant. Propheta magnus surrexit in nobis, quia Deus visitavit plebem suam. Ant. Accepit autem omnes timor, et magnificabant Deum dicentes: Quia propheta magnus surrexit in nobis, et quia Deus visitavit plebem suam. Antiph. Diligebat Jesus Martham et sororem ejus Mariam, et Lazarum fratrem earum. Ant. Lazarus amicus noster dormit, eamus et a somno excitemus eum. Ant. Domine, si hic fuisses, Lazarus non esset mortuus. Ecce jam fetet quatriduanus in monumento. Ant. Ad monumentum Lazari clamabat Dominus, dicens: Lazare, veni foras. Ant. Qui sequitur me non ambulat in tenebris, sed habebit lumen vitae, dicit Dominus. Ant. Ego sum qui testimonium perhibeo de me ipso, et testimonium perhibet de me, qui misit me Pater.
 
 ### Responsoria de Passione Domini.--Ad Invitatorium.
@@ -999,7 +998,7 @@ Antiph. Hodie si vocem Domini audieritis, nolite obdurare corda vestra. Resp. Is
 ### Versi declinatorii.
 
 
-[0760B] {#pl.78.0760b}
+[760B] {#pl.78.760b}
 Versi declinatorii.
 Vers. Eripe me ab homine malo. Vers. Eripe me de inimicis meis, Deus meus. Vers. Erue a framea. Vers. De ore leonis.
 
@@ -1010,21 +1009,21 @@ Antiph. Vide, Domine, afflictionem meam, quoniam erectus est inimicus meus. Ant.
 ### In Evangelio.
 
 
-[0760C] {#pl.78.0760c}
+[760C] {#pl.78.760c}
 In Evangelio.
 Antiph. Qui est ex Deo verba Dei audit, vos non auditis quia ex Deo non estis. Ant. Ego daemonium non habeo, sed honorifico patrem meum, dicit Dominus. Ant. Ego gloriam meam non quaero; est qui quaerat et judicet. Ant. Amen, amen dico vobis, si quis sermonem meum servaverit, mortem non videbit in aeternum. Ant. Abraham pater vester exsultavit ut videret diem meum; vidit et gavisus est. Ant. Quinquaginta annos nondum habes, et Abraham vidisti? Amen dico vobis, antequam Abraham fieret, Ego sum. Ant. Tulerunt lapides ut jacerent in Jesum. Jesus autem abscondit se, et exivit de templo. Ant. Libera me, Domine, et pone me juxta te; et cujusvis magnus pugnet contra me. Ant. Animae impiorum fremebant adversum me; et gravatum est cor meum super eos.
 
 ### Item ad Vesperas.
 
 
-[0760D] {#pl.78.0760d}
+[760D] {#pl.78.760d}
 Item ad Vesperas.
 Antiph. Ego sum Pastor bonus, qui pasco oves meas, et pro ovibus meis pono animam meam. Ant. Vulpes foveas habent, et volucres coeli nidos; Filius autem hominis non habet, ubi caput reclinet. Ant. Narrabitur quid fecit mulier illa, in generationes saeculorum. Ant. Sicut exaltatus est serpens in eremo, ita exaltari oportet Filium hominis. Ant. Pater sancte, serva eos in nomine tuo, quod [quos] dedisti mihi. Ant. Rogavi Patrem meum, ne deficiat fides tua, Petre. Ant. Si mihi non creditis, operibus credite, quae ego facio in nomine ejus. Ant. Pastor bonus animam suam posuit pro ovibus suis. Ant. Si oportuerit me mori tecum, non te negabo, Domine Deus meus, et patris mei. Ant. Pater, si non potest hic calix transire nisi bibam illum, fiat voluntas tua.
 
 ### Feria secunda.
 
 
-[0761A] {#pl.78.0761a}
+[761A] {#pl.78.761a}
 Feria secunda.
 Antiph. In die magno festivitatis, stabat Jesus e clamabat dicens: si quis sitit, veniat ad me et bibat. Ant. Qui sitit veniat et bibat, et ventre ejus fluent aquae vivae.
 
@@ -1038,7 +1037,7 @@ Antiph. Circumdantes Judaei Dominum, dixerunt: Quousque animam nostram tollis? S
 ### Feria quinta.
 
 
-[0761B] {#pl.78.0761b}
+[761B] {#pl.78.761b}
 Feria quinta.
 Antiph. Principes sacerdotum consilium fecerunt ut Jesum occiderent. Dicebant autem: Non in die festo, ne forte tumultus fieret in populo. Ant. Quid molesti estis huic mulieri? Opus enim bonum operata est in me. Ant. Mittens haec mulier in corpus meum hoc unguentum, ad sepeliendum me fecit. Ant. Ubicunque fuerit praedicatum hoc Evangelium in toto mundo, erit memoria ejus. Ant. Magister dicit: Tempus meum prope est; apud te facio pascha cum discipulis meis. Ant. Si oportuerit, ut supra. Ant. Pater, si non potest hic calix, ut supra. Ant. Desiderio desideravi pascha manducare vobiscum, antequam patiar. Ant. Appropinquabat autem dies festus, ut supra. Ant. Principes sacerdotum, ut supra.
 
@@ -1049,14 +1048,14 @@ Antiph. Clarifica me, Pater, apud temetipsum, claritate quam habui, priusquam mu
 ### Responsoria in hebdomada majore in Palmis.--Ad Invitatorium.
 
 
-[0761C] {#pl.78.0761c}
+[761C] {#pl.78.761c}
 Responsoria in hebdomada majore in Palmis.--Ad Invitatorium.
 Antiph. Ipsi vero non cognoverunt vias meas, quibus juravi in ira mea, si introibunt in requiem meam. Resp. In die qua invocavi te, Domine, dixisti: Noli timere. Judicasti causam meam, et liberasti me. Deus meus. Vers. Deus meus, eripe me de manu peccatoris, et de manu contra legem agentis et iniqui. Judicasti. Resp. Fratres mei elongaverunt a me, et noti mei quasi alieni recesserunt a me. Vers. Amici mei et proximi appropinquaverunt, et steterunt. Quasi. Resp. Attende, Domine, ad me, et audi voces adversariorum meorum. Nunquid redditur pro bono malum, quia foderunt foveam animae meae? Vers. Homo pacis meae in quo sperabam, ampliavit adversum me supplantationem. Nunquid. Resp. Conclusit vias meas inimicus, insidiator factus est mihi sicut leo in abscondito, replevit et inebriavit me amaritudine. Deduxerunt in lacum mortis vitam meam, et posuerunt lapidem contra me. Vide, Domine, iniquitates illorum, et judica causam animae meae, defensor vitae meae. Vers. Omnes inimici mei adversum me cogitabant mala mihi; verbum iniquum mandaverunt adversum me. Vide. Resp. Salvum me fac, Deus, quoniam intraverunt aquae usque ad animam meam. Ne avertas faciem tuam a me, quoniam tribulor, exaudi me, Deus meus. Vers. Intende animae meae, et libera eam; propter inimicos meos eripe me. Quoniam tribulor. Resp. Noli esse mihi, Domine, alienus. Parce mihi, Domine, in die mala: confundantur omnes qui me persequuntur, et non confundar ego. Vers. Confundantur omnes inimici mei. Et non confundar. Resp. Ingrediente Domino in sanctam civitatem, Hebraeorum pueri resurrectionem vitae praenuntiantes, 775 cum ramis palmarum, hosanna clamabant in excelsis. Vers. Ex ore infantium et lactantium perfecisti laudem. Cum ramis. Resp. Dominus mecum est tanquam bellator fortis; propterea persecuti sunt me, et intelligere non potuerunt. Domine, probans renes et corda, tibi revelavi causam meam. Vers. Et vim faciebant qui quaerebant animam meam, et qui inquirebant mala mihi locuti sunt vanitates. Et intelligere. Resp. Dixerunt impii apud se non recte cogitantes: Circumveniamus justum, quoniam contrarius est operibus nostris. Promittit se scientiam Dei habere, Filium Dei se nominat, et gloriatur Patrem se habere Deum. Videamus si sermones illius veri sint; et si est verus Filius Dei, liberet illum de manibus nostris; morte turpissima condemnemus eum. Vers. Viri impii dixerunt: Opprimamus virum justum injuste, et de spoliis ejus sortem mittamus. Videamus. Resp. Viri impii dixerunt: Opprimamus virum justum injuste, et deglutiamus eum tanquam infernus vivum. Auferamus memoriam illius de terra, et de spoliis ejus sortem mittamus inter nos. Ipsi enim homicidae thesaurizaverunt sibi malum, insipientes et maligni oderunt sapientiam, et rei facti sunt in cogitationibus suis. Vers. Dixerunt impii apud se non recte cogitantes: Circumveniamus justum. Et rei. Resp. Opprobrium factus sum nimis inimicis meis; viderunt me et moverunt capita sua: Adjuva me, Domine, Deus meus. Vers. Persequar inimicos meos et comprehendam illos, et non convertar, donec deficiant. Adjuva me, Domine. Resp. Insurrexerunt in me viri iniqui absque misericordia; quaesierunt me interficere, et non pepercerunt in faciem meam spuere. Et lanceis suis vulneraverunt me; et concussa sunt omnia ossa mea. Ego autem aestimabam me tanquam mortuum super terram. Vers. Dederunt in escam meam fel, et in siti mea potaverunt me aceto. Ego autem. Resp. Animae impiorum fremebant adversum me, et gravatum est cor meum super eos; et constituerunt pretium triginta argenteis, quod appretiatus sum ab eis. Vers. Contumelias et terrores passus sum ab eis qui erant pacifici mei. Et constituerunt. Resp. Contumelias et terrores passus sum ab eis qui erant pacifici mei, et custodientes latus meum, dicentes: decipiamus eum, et praevaleamus illi. Sed tu, Domine, mecum es tanquam bellator fortis. Cadent in opprobrium sempiternum. Et videam vindictam in eos, quia tibi revelavi causam meam. Vers. Omnes inimici mei, ut supra. Dicentes. Resp. Sicut agnus ductus sum ut occiderer, et nesciebam: super me autem cogitaverunt consilium. Tu autem, Domine, liberasti animam meam. Vers. Omnes inimici mei, ut supra. Resp. Deus Israel, propter te sustinui improperium, operuit reverentia faciem meam; extraneus factus sum fratribus meis, et hospes filiis matris meae; quoniam zelus domus tuae comedit me. Vers. Intende animae meae, et libera eam; propter inimicos meos eripe me. Quoniam zelus. Vers. Deus, Deus meus, respice, ut supra. Resp. Synagogae populorum circumdederunt me; et non reddidi retribuentibus mihi mala. Consumetur, Domine, nequitia peccatorum, et dirige justum. Vers. Tu autem, Domine, susceptor meus es, gloria mea, et exaltans caput meum. Consumetur.
 
 ### Antiphonae in Matutinis
 
 
-[0762D] {#pl.78.0762d}
+[762D] {#pl.78.762d}
 Antiphonae in Matutinis
 Antiph. Dominus Deus auxiliator meus, et ideo non sum confusus. Ant. Circumdantes circumdederunt me, 776 et in nomine Domini vindicabo in eis. Ant. Judica causam meam, defende, quia potens es, Domine. Ant. Cum Angelis et pueris fideles inveniantur triumphatores [inveniamur triumphatori] mortis clamantes hosanna in excelsis. Ant. Confundantur qui me persequuntur, et non confundar ego, Domine, Deus meus. Vers. Erue a framea.
 
@@ -1067,7 +1066,7 @@ Ant. Turba multa quae convenerat ad diem festum, clamabat [ad] Dominum: Benedict
 ### Feria secunda in Matutinis.
 
 
-[0763B] {#pl.78.0763b}
+[763B] {#pl.78.763b}
 Feria secunda in Matutinis.
 Antiph. Faciem meam non averti ab increpantibus et conspuentibus in me. Ant. Framea, suscitare adversus eos qui dispergunt gregem meum. Ant. Appenderunt mercedem meam triginta argenteis, quod appretiatus sum ab eis. Ant. Inundaverunt aquae super caput meum; dixi: Perii, invocabo nomen tuum, Domine Deus meus. Ant. Labia insurgentium et cogitationes eorum vide, Domine. Vers. Erue a framea, Deus, animam meam.
 
@@ -1078,7 +1077,7 @@ Antiph. Appropinquabat autem dies festus, et quaerebant principes sacerdotum quo
 ### Feria tertia in Matutinis.
 
 
-[0763C] {#pl.78.0763c}
+[763C] {#pl.78.763c}
 Feria tertia in Matutinis.
 Ant. Vide, Domine, et considera, quoniam tribulor, velociter exaudi me. Ant. Discerne causam meam, Domine; ab homine iniquo et doloso eripe me. Ant. Dum tribularer, clamavi ad Dominum, de ventre inferi exaudivit me. Ant. Domine, vim patior, responde pro me, quia nescio quid dicam inimicis meis. Ant. Dixerunt impii: Opprimamus 777 virum justum, quia contrarius est operibus nostris.
 
@@ -1089,11 +1088,11 @@ Antiph. Principes sacerdotum, ut supra. Ant. Nemo tollet animam meam, sed ego po
 ### Feria quarta in Matutinis.
 
 
-[0763D] {#pl.78.0763d}
+[763D] {#pl.78.763d}
 Feria quarta in Matutinis.
 
 
-[0764A] {#pl.78.0764a}
+[764A] {#pl.78.764a}
 Antiph. Libera me de sanguinibus, Deus Deus salutis meae, et exaltabit lingua mea justitiam tuam. Ant. Contumelias et terrores passus sum ab eis, et Dominus mecum est tanquam bellator fortis. Ant. Ipsi vero in vanum quaesierunt animam meam. Introibunt in inferiora terrae. Ant. Omnes inimici mei audierunt malum meum, Domine. Laetati sunt quoniam tu fecisti. Ant. Alliga, Domine, in vinculis nationes gentium, et reges eorum in compedibus. Vers. Erue a framea.
 
 ### In Evangelio
@@ -1103,21 +1102,21 @@ Antiph. Simon, dormis; non potuisti una hora vigilare mecum. Ant. Concilium fece
 ### Antiphonae et Responsoria in Coena Domini, sine Invitatorio.
 
 
-[0764B] {#pl.78.0764b}
+[764B] {#pl.78.764b}
 Antiphonae et Responsoria in Coena Domini, sine Invitatorio.
 Antiph. Zelus domus tuae comedit me, et opprobria exprobrantium tibi ceciderunt super me. Psal. Salvum me fac, Deus. Ant. Avertantur retrorsum et erubescant, qui cogitant mihi mala. Psal. Deus, in adjutorium. Ant. Deus meus, eripe me de manu peccatoris. Psalm. In te, Domine, 2. Vers. Deus meus, eripe me. Resp. In montem oliveti oravi ad Patrem: Pater, si fieri potest, transeat a me calix iste. Spiritus quidem promptus est, caro autem infirma; fiat voluntas tua. Vers. Verumtamen non sicut ego volo, sed sicut tu vis. Fiat. Resp. Tristis est anima mea usque ad mortem; sustinete hic, et vigilate mecum; nunc videbitis turbam quae circumdat me, vos fugam capietis, et ego vadam 778 immolari pro vobis. Vers. Vigilate et orate, dicit Dominus. Nunc. Resp. Ecce vidimus eum non habentem speciem, neque decorem; aspectus ejus in eo non est. Hic peccata nostra portavit, et pro nobis dolet; ipse autem vulneratus est propter iniquitates nostras, cujus livore sanati sumus. Vers. Vere languores nostros ipse tulit, et infirmitates nostras ipse portavit. Cujus. Ant. Liberavit Dominus pauperem a potente, et inopem cui non erat adjutor. Psalm. Deus, judicium tuum. Ant. Cogitaverunt impii et locuti sunt nequitiam: iniquitatem in excelso locuti sunt. Psalm. Quam bonus. Ant. Exsurge, Domine, et judica causam meam. Psal. Ut quid Deus. Vers. Exsurge, Domine.
 
 ### Responsoria.
 
 
-[0764C] {#pl.78.0764c}
+[764C] {#pl.78.764c}
 Responsoria.
 Resp. Amicus meus osculum [osculi] me tradidit signo; quem osculatus fuero ipse est, tenete eum; hoc malum fecit signum, qui per osculum adimplevit homicidium. Infelix praetermisit pretium sanguinis, et in finem laqueo se suspendit. Vers. Melius illi fuerat si natus non fuisset. Qui per. Resp. Judas mercator pessimus, osculum petit Domino. Ille ut Agnus innocens non negat Judae osculum. Denariorum numero Christum Judaeis tradidit. Vers. Melius fuerat. Resp. Unus ex discipulis meis tradet me hodie. Vae illi per quem tradar ego. Melius illi fuerat si natus non fuisset. Vers. Qui intingit mecum manum in paropside, hic me traditurus est in manus peccatorum. Melius fuerat. Resp. Eram quasi Agnus innocens, ductus sum ad immolandum, et nesciebam; consilium fecerunt inimici mei adversum [me] dicentes; Mittamus lignum in pane ejus, et conteramus eum de terra viventium. Vers. Omnes inimici mei adversum me cogitabant mala mihi; verbum iniquum mandaverunt adversum me, dicentes. Resp. Una hora non potuistis vigilare mecum, qui exhortabamini mori pro me. Vel Judam non videtis, quomodo non dormit, sed festinat tradere me Judaeis. Vers. Dormite jam, et requiescite, ecce appropinquabit qui me traditurus est. Vel Judam.
 
 ### In tertio nocturno.
 
 
-[0765A] {#pl.78.0765a}
+[765A] {#pl.78.765a}
 In tertio nocturno.
 Antiph. Dixi iniquis: Nolite loqui adversus Deum iniquitatem. Psal. Confitebimur. Ant. Terra tremuit et quievit, dum resugeret in judicium Deus. Psal. Notus in Judaea. Ant. In die tribulationis meae, Deum exquisivi manibus meis. Psal. Voce mea. Vers. Homo pacis meae.
 
@@ -1126,7 +1125,7 @@ Responsoria.
 Resp. Senories populi consilium fecerunt, ut Jesum dolo tenerent et occiderent. Cum gladiis et fustibus exierunt, tanquam ad latronem. Vers. Congregaverunt iniquitatem sibi, et egrediebantur foras. Cum gladiis. Resp. Revelabunt coeli iniquitatem Judae, et terra adversus eum consurget, et manifestum erit peccatum illius in die furoris Domini, cum eis qui dixerunt Domino meo: Recede a nobis, scientiam viarum tuarum nolumus. Vers. Fiat mensa eorum coram ipsis in laqueum, et in retributiones et in scandalum. Cum eis. Resp. Ecce turba, et qui vocabatur Judas, venit, et dum appropinquaret ad Jesum ut eum oscularetur, Jesus dixit ad eum: Juda, osculo tradis Filium hominis ad crucifigendum. Vers. Filius quidem hominis vadit, sicut scriptum est de illo: Vae homini illi per quem tradar. Ad crucifigendum. Resp. O Judas. 779 qui dereliquisti consilium pacis; et cum Judaeis consiliatus es, triginta argenteis vendidisti sanguinem justum, et pacis osculum ferebas, quae [quam] in pectore non habebas. Vers. Verax datur fallacibus, pium flagellat impius. Et pacis. Resp. Facta est lingua iniquorum fraudulenta in ore ipsorum, et loquebantur mendacium. Omnes in sanguine insidiati sunt, virum justum venundati sunt ad mortem. Ipse autem pacifica verba loquebatur ad Judaeos. Vers. Quid me quaeritis interficere, hominem qui vera locutus sum vobis? Ipse autem.
 
 
-[0765C] {#pl.78.0765c}
+[765C] {#pl.78.765c}
 Antiph. Justificeris, Domine, in sermonibus tuis, et vincas cum judicaris. Psalm. Miserere mei. Ant. Dominus tanquam ovis ad victimam ductus est, et non aperuit os suum. Psal. Domine, refugium. Ant. Contritum est cor meum in medio mei, contremuerunt omnia ossa mea. Psalm. Deus, Deus meus. Ant. Exhortatus es in virtute tua, et in refectione sancta tua, Domine. Psal. Cantemus. Ant. ipse portavit. Oblatus est, quia ipse voluit, et peccata nostra. Psal. Laudate Dominun de coelis. Vers. Christus factus est pro nobis obediens.
 
 ### In Evangelio.
@@ -1136,7 +1135,7 @@ Antiph. Traditor autem dedit eis signum, dicens: quem osculatus fuero ipse est, 
 ### In Coena Domini ad Vesperas.
 
 
-[0765D] {#pl.78.0765d}
+[765D] {#pl.78.765d}
 In Coena Domini ad Vesperas.
 Antiph. Calicem Domini accipiam, et nomen Domini invocabo. Psalm. Credidi. Ant. Cum his qui oderunt pacem eram pacificus; cum loquebar fillis, impugnabant me gratis. Psal. Ad Dominum cum tribularer. Ant. Ab hominibus iniquis libera me, Domine. Psal. Eripe me, Domine. Ant. Custodi me a laqueo quem statuerunt mihi, et ab scandalis operantium iniquitatem. Psalm. Domine, clamavi. Ant. Considerabam ad dexteram, et videbam, et non erat qui cognosceret me. Psal. Voce mea. Ant. De manu filiorum alienorum libera me, Domine. Psal. Benedictus Dominus Deus meus
 
@@ -1144,7 +1143,7 @@ Antiph. Calicem Domini accipiam, et nomen Domini invocabo. Psalm. Credidi. Ant. 
 Versi declinatorii.
 
 
-[0766A] {#pl.78.0766a}
+[766A] {#pl.78.766a}
 Vers. Homo pacis meae. Vers. Acuerunt linguas suas. Vers. Christus factus est pro nobis.
 
 ### In Evangelio.
@@ -1154,12 +1153,12 @@ Antiph. Coenantibus autem, accepit Jesus panem; benedixit ac fregit, dedit disci
 ### Antiphonae et Responsoria de Parasceve.--In primo nocturno.
 
 
-[0766B] {#pl.78.0766b}
+[766B] {#pl.78.766b}
 Antiphonae et Responsoria de Parasceve.--In primo nocturno.
 Antiph. Astiterunt reges terrae, et principes convenerunt in unum, adversus Dominum et adversus Christum ejus. Psalm. Quare fremuerunt. Ant. Diviserunt sibi vestimenta mea, et super vestem meam miserunt sortem. Psalm. Deus, Deus meus. Ant. Insurrexerunt in me testes iniqui, et mentita est iniquitas sibi. Psal. Dominus, illuminatio. Vers. Diviserunt sibi vestimenta mea.
 
 
-[0766C] {#pl.78.0766c}
+[766C] {#pl.78.766c}
 Resp. unde supra.
 Resp. Omnes amici mei dereliquerunt me, et praevaluerunt insidiantes mihi. Tradidit me quem diligebam, et terribilibus oculis plaga crudeli percutiens, aceto potabant me. Vers. Et dederunt in escam meam fel, et in siti mea. Resp. Velum templi scissum est, et omnis terra tremuit; latro de cruce clamavit, dicens: Memento mei, Domine, dum veneris in regnum tuum. Vers. Amen dico tibi, hodie mecum eris in paradiso. Latro. Vers. Ait latro ad latronem: Nos quidem digna factis recipimus, hic autem quid fecit? Memento. Resp. Vinea mea electa, ego te plantavi; quomodo conversa es in amaritudinem ut me crucifigeres, et Barabbam dimitteres? Vers. Ego quidem plantavi te vinea mea electa, omne semen verum. Quomodo.
 
@@ -1170,32 +1169,32 @@ Antiph. Vim faciebant qui quaerebant animam meam. Psalm. Domine, ne in furore, 2
 ### Responsoria in eodem.
 
 
-[0766D] {#pl.78.0766d}
+[766D] {#pl.78.766d}
 Responsoria in eodem.
 Resp. Tanquam ad latronem exiistis cum gladiis comprehendere me. Quotidie apud vos eram in templo docens, et non me tenuistis. Et ecce flagellatum ducitis ad crucifigendum. Vers. Filius quidem hominis vadit sicut scriptum est de illo. Vae homini illi per quem tradetur. Ad crucifigendum. Resp. Tenebrae factae sunt dum crucifixissent Jesum Judaei, et circa horam nonam exclamavit Jesus voce magna: Deus, Deus, ut quid me dereliquisti? Tunc unus ex militibus lancea latus ejus perforavit, et inclinato capite emisit spiritum. Vers. Et velum templi scissum est a summo usque deorsum, et omnis terra tremuit. Tunc unus. Resp. Animam meam electam tradidi in manus iniquorum, et facta est mihi haereditas mea, sicut leo in silva. Dedit contra me vocem adversarius, dicens: Congregamini et properate ad devorandum illum. Posuerunt me in desertum solitudinis, et luxit super me omnis terra, quia non est inventus qui me agnosceret et faceret bene. Vers. Omnes inimici mei adversus me cogitabant mala mihi, verbum iniquum mandaverunt adversum me. Quia Resp. Barabbas latro 781 dimittitur, et innocens Christus occiditur, nam et Judas armidoctus sceleris, qui per pacem didicit facere bellum, osculando tradidit Dominum Jesum Christum. Vers. Ecce turba, et qui vocabatur Judas venit. Et dum appropinquaret ad Jesum.
 
 ### In tertio nocturno.
 
 
-[0767A] {#pl.78.0767a}
+[767A] {#pl.78.767a}
 In tertio nocturno.
 Antiph. Ab insurgentibus in me libera me. Domine, quia occupaverunt animam meam. Psalm. Eripe me, Domine, de inimicis. Ant. Longe fecisti notos meos a me; traditus sum, et non egrediebar. Psal. Domine, Deus salutis. Ant. Captabunt in animam justi, et sanguinem innocentem condemnabunt. Psal. Deus ultionum. Vers. Captabunt in animam justi.
 
 
-[0767B] {#pl.78.0767b}
+[767B] {#pl.78.767b}
 Resp. Tradiderunt me in manus impiorum, et inter iniquos projecerunt me, et non pepercerunt animae meae. Congregati sunt adversum me fortes, et sicut gigantes steterunt contra me. Vers. Astiterunt reges terrae, et principes convenerunt in unum. Et sicut gigantes. Resp. Me tradidit impius summis principibus sacerdotum, et senioribus populi; Petrus autem sequebatur a longe, ut videret finem. Vers. Et ingressus Petrus in atrium principis sacerdotum. Ut videret. Resp. Caligaverunt oculi mei a fletu meo, quia elongatus est a me, qui consolatur me. Videte, omnes populi, si est dolor similis sicut dolor meus. Vers. O vos omnes qui transitis per viam, attendite et videte. Si est. Resp. Viderunt in quem transfixerunt, et plangent super eum omnes tribus terrae, dicentes: Vere Filius Dei erat iste, Vers. In humilitate judicium Dei sublatum est: generationem illius quis enarrabit? Resp. Principes sacerdotum concilium fecerunt, ut Jesum dolo tenerent et occiderent; dicebant autem: Non in die festo, ne forte tumultus fieret in populo. Vers. Omnes inimici mei, ut supra. Ut Jesum.
 
 ### Antiphonae in matutinis Laudibus.
 
 
-[0767C] {#pl.78.0767c}
+[767C] {#pl.78.767c}
 Antiphonae in matutinis Laudibus.
 Antiph. Proprio Filio suo non pepercit Deus, sed pro nobis omnibus tradidit illum. Psalm. Miserere mei, Deus. Ant. Anxiatus est in me spiritus meus, in me turbatum est cor meum. Psal. Domine, exaudi. Ant. Ait latro ad latronem: nos quidem digna factis recipimus, hic autem quid fecit? Memento mei, Domine, dum veneris in regnum tuum. Psal. Deus, Deus meus, ad te. Ant. Dum conturbata fuerit anima mea, Domine, misericordiae memor eris. Psal. Domine, audivi. Ant. Memento mei, Domine, cum veneris in regnum tuum. Psal. Laudate Dominum. Vers. Christus factus est pro nobis.
 
 ### In Evangelio.
 
 
-[0767D] {#pl.78.0767d}
+[767D] {#pl.78.767d}
 In Evangelio.
 Antiph. Posuerunt super caput ejus causam ipsius scriptam: Jesus Nazarenus Rex Judaeorum. Ant. Replevit et inebriavit me inimicus meus. Ant. Jesus clamans voce magna emisit spiritum, et velum templi scissum est. Ant. Cum accepisset acetum dixit: Consummatum est; et, inclinato capite, tradidit Spiritum. Ant. Eloi, Eloi, Lamasabactani; Deus, Deus meus, ut quid me dereliquisti? Ant. Tristis est anima mea usque ad mortem; sustinete hic et vigilate mecum. Ant. Recordatus est Petrus verbi Jesu, quod dixerat ei, et egressus foras flevit amare.
 
@@ -1204,7 +1203,7 @@ Sabbato sancto in primo nocturno.
 Antiph. In pace in idipsum dormiam et requiescam. 782 Psalm. Cum invocarem. Ant. Habitabit in tabernaculo tuo, requiescet in monte sancto tuo. Psal. Domine, quis habitabit. Ant. Caro mea requiescet in spe. Psalm. Conserva me. Vers. Ne derelinquas me, Domine. Vers. In pace in idipsum.
 
 
-[0768A] {#pl.78.0768a}
+[768A] {#pl.78.768a}
 Responsoria unde supra.
 Resp. Sepulto Domino signatum est monumentum, volventes lapidem ad ostium monumenti, ponentes milites qui custodirent illud. Vers. Ne forte veniant discipuli ejus et furentur eum, et dicant plebi: Surrexit a mortuis. Ponentes. Resp. Jerusalem, luge, et exue te vestibus jucunditatis. Induere cinere cum cilicio, quia in te est occisus Salvator Israel. Vers. Montes Gelboe, nec ros, nec pluvia super vos descendat. Quia. Resp. Plange quasi virgo plebs mea: ululate, pastores, in cinere et cilicio, quia veniet dies Domini magna et amara valde. Vers. Ululate, pastores, et clamate, aspergite vos cinere. Quia.
 
@@ -1215,14 +1214,14 @@ Antiph. Elevamini, portae aeternales, et introibit Rex gloriae. Psal. Domini est
 ### Responsoria in eodem.
 
 
-[0768B] {#pl.78.0768b}
+[768B] {#pl.78.768b}
 Responsoria in eodem.
 Resp. Recessit Pastor noster, fons aquae vivae, ad cujus transitum sol obscuratus est; nam et ille captus est, qui captivum tenebat primum hominem. Hodie portas mortis et seras pariter Salvator noster disrupit. Vers. Ante cujus conspectum mors fugit, ad cujus vocem mortui resurgunt, videntes autem eum portae mortis confractae sunt. Hodie. Resp. O vos omnes qui transitis per viam, attendite et videte si est dolor similis sicut dolor meus. Vers. Attendite, universi populi, et videte dolorem meum. Si est dolor. Resp. Ecce quomodo moritur justus, et nemo percipit corde. Et viri justi tolluntur, et nemo considerat. Ant. A facie iniquitatis oblatus est justus, et erit in pace memoria ejus. Vers. In pace factus est locus ejus, et in Sion habitatio ejus. Et erit.
 
 ### In tertio nocturno.
 
 
-[0768C] {#pl.78.0768c}
+[768C] {#pl.78.768c}
 In tertio nocturno.
 Antiph. Deus adjuvat me, et Dominus susceptor est animae meae. Psal. Deus, in nomine tuo. Ant. In pace factus est locus ejus, ut supra. Psal. Notus in Judaea Deus. Ant. Factus sum sicut homo sine adjutorio inter mortuos liber Psal. Domine Deus salutis. Vers. Collocavit me in obscuro.
 Resp. unde supra.
@@ -1231,11 +1230,11 @@ Resp. Aestimatus sum cum descendentibus in lacum. Factus sum sicut homo sine adj
 ### Antiphonae in Matutinis.
 
 
-[0768D] {#pl.78.0768d}
+[768D] {#pl.78.768d}
 Antiphonae in Matutinis.
 
 
-[0769A] {#pl.78.0769a}
+[769A] {#pl.78.769a}
 Antiph. O mors, ero mors tua; morsus tuus ero, inferne. Psal. Miserere mei. Ant. Plangent eum quasi unigenitum, quia innocens Dominus occisus est. Psal. Judica me, Deus. Ant. Attendite, universi populi, et videte dolorem meum. Psalm. Deus, Deus meus. Ant. A porta inferi erue, Domine, animam meam. Psal. Ego dixi in dimidio. Ant. O vos omnes qui transitis per viam, attendite et videte si est dolor sicut dolor meus. Psal. Laudate Dominum de coelis.
 
 ### In Evangelio.
@@ -1245,14 +1244,14 @@ Antiph. Mulieres sedentes ad monumentum, lamentabantur flentes Dominum. Ant. Sep
 ### Antiphonae ad Vesperas de Evangelio. Sabbato sancto.
 
 
-[0769B] {#pl.78.0769b}
+[769B] {#pl.78.769b}
 Antiphonae ad Vesperas de Evangelio. Sabbato sancto.
 Antiph. Vespere autem Sabbati, quae lucescit in prima Sabbati, venit, Maria Magdalene et altera Maria videre sepulcrum, alleluia. Ant. Et ecce terrae motus factus est magnus. Angelus enim Domini descendit de coelo, alleluia. Ant. Angelus enim Domini descendit de coelo, et accedens revolvit lapidem, et sedebat super eum, alleluia, alleluia. Ant. Erat autem aspectus ejus sicut fulgur, et vestimenta ejus sicut nix, alleluia, alleluia. Ant. Prae timore autem ejus exterriti sunt custodes, et facti sunt velut mortui, alleluia. Ant. Respondens autem angelus dixit mulieribus: Nolite timere; scio enim quod Jesum quaeritis, alleluia. Ant. Scio quod Jesum quaeritis crucifixum; surrexit, alleluia. Ant. Jesum quem quaeritis non est hic, sed surrexit; recordare qualiter locutus sit vobis, dum adhuc in Galilaea esset, alleluia. Ant. Venite et videte locum ubi positus erat Dominus, alleluia. Ant. Cito euntes, dicite discipulis, quia surrexit Dominus, alleluia, alleluia.
 
 ### Antiphonae cum Responsoriis de vigilia sanctissimae Paschae.--Ad Invitatorium.
 
 
-[0769C] {#pl.78.0769c}
+[769C] {#pl.78.769c}
 Antiphonae cum Responsoriis de vigilia sanctissimae Paschae.--Ad Invitatorium.
 Antiph. Alleluia, alleluia, alleluia. Praeoccupemus faciem Domini in confessione.
 
@@ -1267,14 +1266,14 @@ Resp. Angelus Domini descendit de coelo, et accedens revolvit lapidem; et super 
 ### Antiphonae in matutinis Laudibus.
 
 
-[0770A] {#pl.78.0770a}
+[770A] {#pl.78.770a}
 Antiphonae in matutinis Laudibus.
 Antiph. Et valde mane una Sabbatorum, veniunt ad monumentum, orto jam sole, alleluia. Ant. Et dicebant ad invicem: Quis revolvet nobis lapidem ab ostio monumenti? Alleluia, alleluia. Ant. Et respicientes viderunt revolutum lapidem; erat quippe magnus valde, alleluia. Ant. Nolite expavescere; Jesum Nazarenum quaeritis crucifixum, non est hic; surrexit, alleluia. Ant. Praecedam vos in Galilaeam; ibi me videbitis sicut dixi vobis, alleluia. Ant. Cito euntes, dicite discipulis quia surrexit Dominus, alleluia, alleluia. Post passionem Domini factus est conventus, quia non est corpus in monumentum. Lapis sustinuit perpetuam vitam, monumentum reddidit coelestem margaritam, alleluia. Ant. Venerunt ad monumentum Maria Magdalene, et altera Maria videre sepulcrum, alleluia
 
 ### Versi declinatorii.
 
 
-[0770B] {#pl.78.0770b}
+[770B] {#pl.78.770b}
 Versi declinatorii.
 Vers. Oportebat pati Christum. Vers. In resurrectione tua, Christe. Vers. Quem quaeris, mulier. Vers. Cantate Domino. Vers. Surrexit Dominus vere. Vers. Ecce ego vobiscum sum. Vers. Jubilate Domino, omnis. Vers. Surrexit Dominus de sepulcro. Vers. Tulerunt Dominum meum. Vers. Noli flere, Maria. Vers. Dicite in nationibus. Vers. Gavisi sunt discipuli. Vers Cognoverunt Dominum. Vers. Resurrexit Dominus. Vers. Omnis terra adoret te, Deus.
 
@@ -1282,31 +1281,31 @@ Vers. Oportebat pati Christum. Vers. In resurrectione tua, Christe. Vers. Quem q
 Incipit ordo ad Vesperas.
 
 
-[0770C] {#pl.78.0770c}
+[770C] {#pl.78.770c}
 12 Conveniente schola temperius cum episcopis et diaconibus 785 in ecclesiam majorem 13 ad locum crucifixi incipiunt Kyrie eleison, et veniunt usque ad altare; et ascendentibus diaconibus in 14 pogium, episcopi et presbyteri statuantur in locis suis, et schola ante altare. Finito vero Kyrie eleison, annuit archidiaconus primo scholae 15 , et ille inclinans se incipiat allel. cum Psalmo Dixit Dominus Domino meo. Post hunc annuit secundo, vel alii cui voluerit, sed et omnibus incipientibus hoc modo praecipiat. Dicatur iterum alleluia cum Psalmo Confitebor tibi. Sequatur post hunc primus scholae cum paraphonistis in fontibus, alleluia. Et respondeant paraphonistae. Sequantur subdiaconi cum infantibus. Alleluia. Dominus regnavit decorem: et semper respondent paraphonistae, et annuunt verba infantibus. Vers. Parata sedes tua. Vers. Elevaverunt flumina. Post hos versus salutet primus scholae archidiaconum, et illo annuente incipiat alleluia, cum melodiis infantibus. Qua expleta respondeant paraphonistae primum, et finitur. Post hanc incipiat tertius alleluia cum Psal. Beatus vir. Hunc sequitur Pascha nostrum. Vers. Epulemur. Hac expleta Oratione, quo supra, incipiat archidiaconus. Ant. Scio quod Jesum quaeritis crucifixum; surrexit, alleluia. Ant. Jesum quem quaeritis, non est hic; sed surrexit. Recordare qualiter locutus sit vobis, dum adhuc in Galilaea esset, alleluia. Post hoc det sacerdos Orationem, et descendant ad fontes cum Antiphon. Ant. In die resurrectionis meae, dicet Dominus, alleluia: congregabo gentes, et colligam regna, et effundam super vos aquam mundam, alleluia. Quam ut finierint dicit primus scholae alleluia cum Psal. Laudate, pueri, Dominum, sequitur allel. In Graeco: O Chirius Dynamin, etc., finito ordine quo supra. Postea sequitur diaconi secundus in Evangelio. Ant. Venite et videte locum ubi positus erat Dominus, alleluia. Deinde dicat sacerdos Orationem, et tunc vadunt ad sanctum Joannem 16 ad vestem, canentes Ant. Lapidem quem reprobaverunt aedificantes, alleluia. Hic factus est in caput anguli. A Domino factum est istud, et est mirabile in oculis nostris, alleluia, alleluia. Deinde alleluia cum Psal. In exitu Israel. Deinde primus scholae dicit cum pueris allel. Venite exsultemus Domino. Vers. 1. Praeoccupemus. Vers. 2. Hodie si vocem Domini. Post hanc sequitur diaconus Ant. Cito euntes, dicite discipulis quia surrexit Dominus, alleluia, alleluia. Deinde oret semper sine Kyrie eleison. Et tunc vadunt 17 ad sanctum Andream ad crucem, canentes Ant. Vidi aquam egredientem de templo a latere dextro, alleluia: et omnes ad quos pervenit aqua ista, salvi facti sunt, alleluia, alleluia. Post hoc dicant, alleluia. Dilexi quoniam exaudiet Dominus. Quo finito primus scholae incipit alleluia. Venite exsultemus, ut supra. Ant. Cito euntes dicite discipulis. Deinde Orat. Deinde descendunt primates ecclesiae ad accubitum, invitante notario vicedomini, et bibant 18 ter de Graeco vino depactissi et de procantu. Postquam biberint omnes presbyteri et omnes diaconi seu subdiaconi, vel omnes acolyti per singulos titulos, redeant ad faciendum Vesperas, et bibant de dato presbyteri. Haec ratio per totam hebdomadam servabitur usque in Dominicam in Albis.
 
 
-[0771B] {#pl.78.0771b}
+[771B] {#pl.78.771b}
 786
 Feria secunda super Invitatorium per totam hebdomadam. Alleluia.
 Psalm. Cum invocarem. Psal. Verba mea. Psal. Domine, ne in furore. Vers. Surrexit Dominus vere. Vers. In resurrectione tua, Christe. Resp. Maria Magdalene, et altera Maria ibant diluculo ad monumentum. Jesum quem quaeritis non est hic; surrexit sicut locutus est, praecedet vos in Galilaeam, ibi eum videbitis, alleluia, alleluia. Vers. Cito cuntes dicite discipulis ejus et Petro quia surrexit Dominus. Praecedet. Resp. Surgens Jesus Dominus noster, et stans in medio discipulorum suorum dixit: Pax vobis, alleluia. Gavisi sunt discipuli viso Domino, alleluia, alleluia. Vers. Surrexit Dominus de sepulcro, qui pro nobis pependit in ligno. Gavisi sunt. Resp. Congratulamini mihi omnes qui diligitis Dominum, quia quem quaerebam apparuit mihi, et dum flerem ad monumentum, vidi Dominum meum, alleluia. Vers. Tulerunt Dominum meum, et nescio ubi posuerunt eam; situ sustulisti cum, dicito mihi. Et dum flerem.
 
 
-[0771C] {#pl.78.0771c}
+[771C] {#pl.78.771c}
 ( Hic desunt tres lineae in Ms. )
 Antiph. Qui sunt hi sermones quos confertis ad invicem ambulantes, et estis tristes? alleluia, alleluia. Respondens autem unus, cui nomen Cleophas, dixit ei: Tu solus peregrinus es in Jerusalem, et non cognovisti quae facta sunt in illa his diebus? alleluia. Quibus ille dixit: Quae? Et dixerunt de Jesu Nazaraeno, qui fuit vir propheta, potens in opere et sermone, coram Deo et omni populo, alleluia, alleluia. Ant. Et incipiens a Moyse et omnibus prophetis interpretabatur illis Scripturas in omnibus quae de ipso erant, alleluia. Ant. Et coegerunt illum dicentes; Mane nobiscum, Domine, quia advesperascit, alleluia. Ant. Et intravit cum illis, et factum est cum recumberet cum illis, accepit panem, benedixit ac fregit, et porrigebat illis, alleluia. Ant. Mane nobiscum, quoniam advesperascit, et inclinata est jam dies, alleluia, alleluia.
 
 ### Iterum ad Lateranum ordine quo supra his alleluia mutatis post Psalmum CXI.
 
 
-[0772A] {#pl.78.0772a}
+[772A] {#pl.78.772a}
 Iterum ad Lateranum ordine quo supra his alleluia mutatis post Psalmum CXI.
 Alleluia. Domine, refugium. Vers. Priusquam montes. Ant. Nonne sic oportuit pati Christum, et intrare in gloriam suam, alleluia. Data Oratione descendant ad fontes cum Antiph. Lapidem quem reprobaverunt aedificantes, et reliq. Deinde post Psal. CXII sequitur alleluia. 19 Opymenonthon, etc. Vers. Apolon et Egyptom, etc. Ant. Cognoverunt Dominum, alleluia, in fractione panis, alleluia. Et data Oratione cum Antiph. quale voluerit, descendant ad sanctum Andream, dictoque Psalmo CXIII, sequitur alleluia. In exitu Israel. Vers. 1. Facta est Judaea. Vers. 2. Mare vidit.
 787
 In Evangelio.
 
 
-[0772B] {#pl.78.0772b}
+[772B] {#pl.78.772b}
 Ant. Surrexit Dominus vere, alleluia, et apparuit Simoni, alleluia. Sequitur Oratio.
 
 ### Feria tertia.
@@ -1317,7 +1316,7 @@ Psal. Domine Deus meus. Psal. Domine Dominus noster. Psal. In Domino confido. Ve
 In Evangelio.
 
 
-[0772C] {#pl.78.0772c}
+[772C] {#pl.78.772c}
 Ant. Obtulerunt discipuli Domino partem piscis assi, et favum mellis, alleluia, alleluia. Ant. Spiritus carnem et ossa non habet, sicut me videtis habere. Jam credite, alleluia.
 
 ### Ad Vesperas iterum ad Lateranum
@@ -1335,7 +1334,7 @@ Ant. Videte manus meas, et pedes meos, quia ipse ego sum, alleluia, alleluia. Da
 ### In Evangelio.
 
 
-[0772D] {#pl.78.0772d}
+[772D] {#pl.78.772d}
 In Evangelio.
 Ant. Isti sunt sermones quos dicebam vobis, cum essem vobiscum, alleluia, alleluia. Ant. Oportebat pati Christum, et resurgere a mortuis.
 
@@ -1346,7 +1345,7 @@ Psal. Salvum me fac, Domine. Psal. Usquequo. Psal. Dixit insipiens. Vers. Surrex
 ### In Evangelio.
 
 
-[0773A] {#pl.78.0773a}
+[773A] {#pl.78.773a}
 In Evangelio.
 Ant. Et recordatae sunt verborum ejus, et regressae a monumento nuntiaverunt haec omnia illis undecim et caeteris omnibus, alleluia.
 
@@ -1354,7 +1353,7 @@ Ant. Et recordatae sunt verborum ejus, et regressae a monumento nuntiaverunt hae
 Ad Vesperas
 
 
-[0773B] {#pl.78.0773b}
+[773B] {#pl.78.773b}
 Post. Psal. CXI alleluia. Te decet [Hymnus, Deus, Vers. 1. Replebimur.
 
 ### In Evangelio.
@@ -1372,7 +1371,7 @@ Psal. Domine, quis habitabit. Psal. Conserva. Psal. Exaudi, Domine. Vers. Quem q
 ### In Evangelio.
 
 
-[0773C] {#pl.78.0773c}
+[773C] {#pl.78.773c}
 In Evangelio.
 Ant. Maria stans ad monumentum plorans, vidit angelum in albis sedentem, et sudarium quod fuerat super caput Jesu, alleluia.
 
@@ -1383,12 +1382,12 @@ Per circulum Psalm. cum all. dicant et reliq. Resp. Haec dies quam fecit Dominus
 ### Feria sexta
 
 
-[0773D] {#pl.78.0773d}
+[773D] {#pl.78.773d}
 Feria sexta
 Psal. Coeli enarrant. Psal. Exaudiat te Dominus. Psal. Domine, in virtute tua. Vers. Ecce ego vobiscum sum.
 
 
-[0774A] {#pl.78.0774a}
+[774A] {#pl.78.774a}
 789
 Responsoria in feria secunda istius hebdomadae.
 Resp. Maria Magdalene, ut supra. Vers. Cito euntes dicite discipulis. Resp. Surgens Dominus noster. Vers. Surrexit Dominus de sepulcro. Resp. Congratulamini mihi omnes. Vers. Tulerunt Dominum meum. Ant. Ecce ego vobiscum sum, alleluia, omnibus diebus, alleluia. Post. Psal. CXI alleluia. Laetatus sum. Vers. Stantes erant pedes nostri. Vers. Rogate quae ad pacem sunt. Ant. Undecim discipuli in Galilaea videntes Dominum adoraverunt, alleluia. Data Orat., descendant cum Antiph . . . . . . . Resp. Haec dies quam fecit Dominus. Ant. Data est mihi omnis potstas in coelo et in terra, alleluia. In pace post Orationes descendant ad fontes. Post Psal. CXIII alleluia. Qui confidunt. Vers. 1. Montes in circuitu ejus. Vers. 2. Ut non extendant justi. Ant. Euntes in mundum, docete omnes gentes, baptizantes eos, alleluia, in nomine Patris, et Filii, et Spiritus sancti, alleluia. Ant. Dixit Jesus discipulis suis: Afferte de piscibus quos prendidistis nunc; ascendit autem Simon Petrus, et traxit rete in terram plenum magnis piscibus, alleluia.
@@ -1396,7 +1395,7 @@ Resp. Maria Magdalene, ut supra. Vers. Cito euntes dicite discipulis. Resp. Surg
 ### Sabbato.
 
 
-[0774B] {#pl.78.0774b}
+[774B] {#pl.78.774b}
 Sabbato.
 Psal. Dominus regit me. Psal. Domin. est terra. Psal. Judica me, Domine, quoniam unicus, alleluia, ut supra. Vers. Tulerunt Dominum meum, et nescio ubi posuerunt eum, alleluia, allel., allel.
 
@@ -1408,7 +1407,7 @@ Ant. Jesum qui crucifixus est quaeritis, alleluia. Non est, surrexit enim sicut 
 In Evangelio.
 
 
-[0774C] {#pl.78.0774c}
+[774C] {#pl.78.774c}
 Ant. Gavisi sunt discipuli, alleluia, viso Domino, alleluia. Data Orat., descendant ad fontes. Post Psal. CXII.
 In Graeco, alleluia 21 yorinu degente doxon teupi esse detheron authu angelithon stercona. Ant. Accipite spiritum sanctum; quorum remiseritis peccata, remittuntur eis, alleluia, absque Psal. CXIII.
 Pro Versibus et Responsis, a Pascha usque in Octavam, ad Tertiam, Sextam, Nonamque R. G. Haec dies, tantum prima sine Kyrie eleison.
@@ -1421,14 +1420,14 @@ Responsoria requiruntur a Pascha, usque in octav. Ipsos debes canere usque in te
 ### Ad Vesperas, Dominica in Albis
 
 
-[0774D] {#pl.78.0774d}
+[774D] {#pl.78.774d}
 Ad Vesperas, Dominica in Albis
 Post. Psalm. CX, allel. 22 Deutha Galtoa southa 790 heiria alla laxamente theotho sotori ymon. Vers. Protasome propasome theopropason autuonsomo logificen. Vers. 2 Othitheus megasterrius hehebasymegas orypason tingis etmenden. Alleluia sequitur Ant. Quia vidisti me, Thoma, credidisti; beati qui non viderunt, et crediderunt, alleluia, alleluia. Beatus vir. Post hanc Alleluia. Omnes gentes, plaudite. Vers. 1. Quoniam Dominus sumnus. Vers. 2. Ascendit Deus in jubilatione. Ant. Misi digitos meos in fixuram clavorum, et manus meas in latus ejus, et dixi: Dominus meus, et Deus meus, alleluia.
 
 ### In Evangelio.
 
 
-[0775A] {#pl.78.0775a}
+[775A] {#pl.78.775a}
 In Evangelio.
 Ant. Mitte manum tuam, et cognosce loca clavorum, alleluia, et noli esse incredulus, sed fidelis, alleluia. Ant. Haec autem scripta sunt, ut credatis quia Jesus est Christus Filius Dei, et ut credentes vitam habeatis in nomine ipsius, allel. Data Orat. et finita, post hanc bibant ecunacum primo [ Forte bibant, una cum primo] scholae pergant canentes ad Later. Antiph. Antepono.
 
@@ -1437,7 +1436,7 @@ Ab Octava Paschae per totam Resurrectionem.
 Super Psal. in Evangelium et versoria, et in sanctorum, alleluia, dicendae sunt item Antiph. de Resurrectione Domini, ubieunque volueris. Ant. Exeuntes duo ex discipulis Jesu, ibant ipso die in castellum nomine Emmaus, alleluia. Ant. Pax vobis, ego sum, nolite timere, alleluia. Ant. Conturbati vero et conterriti, existimabant se spiritum videre. Et ait illis: Quid turbati estis [et cogitationes] ascendunt in corda vestra, alleluia, alleluia. Ant. Spiritus carnem et ossa non habent sicut me videtis habere. Jam credite, alleluia. Ant. Et dixit ad eos, alleluia, haec sunt verba quae locutus sum ad vos, alleluia. Ant. Manifestavit se Jesus ad mare Tiberiadis, alleluia, alleluia, stans Jesus in littore, vocavit discipulos suos, alleluia. Ant. Cum audisset Petrus quia Dominus est, tunica succinxit se, et misit in mare, et clamavit voce magna dicens: Exi a me, Domine, quia homo peccator sum. Ant. Dum flerem ad monumentum, vidi Dominum meum, alleluia. Ant, Inclinavit se Maria, prospexit in monumentum, vidit duos angelos in albis sedentes, alleluia. Ant. Tulerunt Dominum meum, et nescio ubi posuerunt eum. Noli flere, Maria, resurrexit Dominus sicut dixit, alleluia. Ant. Maria, noli jam flere Dominum Deum quem quaeris, surrexit a mortuis, alleluia. Ant. Videntes eum adoraverunt, alleluia. Et locutus est eis, alleluia. Ant. Docentes eos servare omnia quaecunque mandavi vobis, alleluia. Ant. Una autem Sabbati valde diluculo venerunt ad monumentum, portantes quae paraverant aromata, alleluia, alleluia. Ant. Currebant duo simul, et ille alius discipulus praecucurrit citius Petro; et venit prior ad monumentum, alleluia. Ant. Gavisi sunt discipuli, alleluia, viso Domino, alleluia. Ant. Sicut misit me Pater, et ego mitto vos, alleluia. Ant. Quomodo tradiderunt justum summi sacerdotum, et principes nostri in damnationem mortis ejus consenserunt, et crucifixerunt eum, alleluia. Ant. Jesus junxit se discipulis suis in via, et ibat cum illis; oculi eorum tenebantur ne eum agnoscerent, et increpavit eos dicens: O stulti et tardi corde, ad credendum in his quae locuti sunt 791 prophetae, alleluia. Ant. Ardens erat cor nostrum, dum loqueretur nobis in via, et aperiret nobis Scripturas, alleluia. Ant. Surgens autem mane prima Sabbati, apparuit primo Mariae Magdalenae, de qua ejecerat septem daemonia, alleluia, alleluia, alleluia. Ant. Praecedam vos in Galilaeam; ibi me videbitis sicut dixi vobis, alleluia. Ant. Et ingressi, non invenerunt corpus Jesu, alleluia. Ant. Quem quaeris, mulier, alleluia. Viventem cum mortuis, alleluia. Ant. Noli flere, Maria, alleluia, resurrexit Dominus, alleluia, alleluia. Ant. Surrexit Christus, et illuxit populo suo quem redemit sanguinem suum [sanguine suo], alleluia. Ant. Ardens est cor meum, desidero videre Dominum meum; quaero et non invenio ubi posuerunt eum, alleluia. Ant. Crucifixus resurrexit a mortuis, redemit nos, alleluia. Ant. Ego sum vitis vera, alleluia; vos palmites veri, alleluia. Ant. Dixit Jesus discipulis suis: Afferte de piscibus quos prendidistis nunc. Ascendit autem Simon Petrus, et traxit rete in terram plenum magnis piscibus, alleluia. Tu solus peregrinus es, et non audisti de Jesu, quomodo tradiderunt eum ad damnationem mortis, alleluia. Ant. Et ecce Jesus occurrit illis, dicens: Averte. Illae autem accesserunt, et tenuerunt pedes ejus, allel. Ant. Tunc ait illis Jesus: Nolite timere, nuntiate fratribus meis, alleluia, ut eant in Galilaeam, ibi me videbunt, alleluia. Ant. Surrexit enim sicut dixit Dominus, et praecedet vos in Galilaeam, alleluia. Ibi eum videbitis, alleluia, alleluia, alleluia. Ant. Ite, nuntiate fratribus meis, ut eant in Galilaeam. Ibi me videbunt allel., allel., allel. Ant. Mitte manum tuam, et cognosce loca clavorum, alleluia, et noli esse, ut supra. Ant. Misi digitos meos, ut supra. Ant. Videte manus meas, et pedes meos, quia ipse ego sum, allel., allel. Ant., Christus surrexit a mortuis, jam non moritur, alleluia. Ant. Euntes in mundum, alleluia, docete omnes gentes, alleluia. Ant. Ecce ego vobiscum sum, alleluia, omnibus diebus, alleluia. Ant. Surrexit Christus, et illuxit populo suo, alleluia. Ant. Christus via, veritas et vita, allel., allel. Ant. Ego sum via, veritas et vita, allel., allel. Ant. Nonne cor nostrum ardens erat in nobis de Jesu, quod non tenuimus eum in via, alleluia. Ant. In Galilaea Jesum videbitis, sicut dixit vobis, alleluia. Ant. Surrexit Dominus de sepulcro, qui pro nobis pependit in ligno, alleluia. Ant. Multa quidem et alia signa fecit Jesus in conspectu discipulorum suorum, alleluia, quae non sunt scripta in libro hoc, alleluia. Ant. Cum esset sero die illo, una Sabbatorum, et fores essent clausae, ubi erant discipuli congregati, stetit Jesus in medio, et dixit eis pax vobis. Alleluia.
 
 
-[0776B] {#pl.78.0776b}
+[776B] {#pl.78.776b}
 ( Desunt tres lineae in Ms. )
 
 ### In Pascha annotina.
@@ -1447,7 +1446,7 @@ Ant. Rabbi, scimus quia a Deo venisti magister. Nemo potest haec signa facere ni
 ### Dominica prima post Octavam Paschae.
 
 
-[0776C] {#pl.78.0776c}
+[776C] {#pl.78.776c}
 Dominica prima post Octavam Paschae.
 Ant. Ego sum pastor ovium; ego sum via, et veritas, 792 ego sum pastor bonus, et cognosco meas, et cognoscunt me meae, allel., allel. Ant, Mercenarius est . . . . caetera desunt. Ant. Sicut misit me Pater, et ego agnosco Patrem; et animam meam pono pro ovibus meis, alleluia. Ant. Alias oves habeo, quae non sunt ex hoc ovili. Et illas oportet me adducere; et vocem meam audient, et fiet unum ovile, et unus pastor.
 
@@ -1458,7 +1457,7 @@ Ant. Modicum et non videbitis me, dicit Dominus, et iterum modicum et videbitis 
 ### Dominica tertia.
 
 
-[0776D] {#pl.78.0776d}
+[776D] {#pl.78.776d}
 Dominica tertia.
 Ant. Vado ad eum qui misit me; sed quia haec locutus sum vobis, tristitia implevit cor vestrum, alleluia. Ant. Ego veritatem dico vobis, expedit vobis ut ego vadam. Si enim non abiero, Paracletus non veniet, alleluia. Ant. Si enim non abiero . . . . Caetera desunt.
 
@@ -1466,7 +1465,7 @@ Ant. Vado ad eum qui misit me; sed quia haec locutus sum vobis, tristitia implev
 Dominica quarta.
 
 
-[0777A] {#pl.78.0777a}
+[777A] {#pl.78.777a}
 Ant. Adhuc multa habeo vobis dicere, sed non potestis portare modo. Cum autem venerit Spiritus ille veritatis, docebit vos omnem veritatem, allel. Ant. Cum autem venerit ille Spiritus veritatis, docebit vos omnem veritatem; et quae ventura sunt annuntiabit vobis, alleluia. Ant. Ille me clarificabit, quia de meo accipiet, et annuntiabit vobis, alleluia. Ant. Omnia quaecunque habet Pater, mea sunt, alleluia; propterea dixi quia de meo accipiet et annuntiabit vobis, alleluia.
 
 ### Dominica quinta.
@@ -1476,7 +1475,7 @@ Ant. Usque modo non petistis quidquam? petite et accipietis, alleluia. Ant. Peti
 ### Dominica sexta.
 
 
-[0777B] {#pl.78.0777b}
+[777B] {#pl.78.777b}
 Dominica sexta.
 Ant. Cum venerit Paracletus, quem ego mittam vobis Spiritum veritatis, qui a Patre procedit, ille testimonium perhibebit de me, alleluia. Ant. Sed venit hora ut omnis qui interficit vos, allel., arbitretur obsequium se praestare Deo.
 793
@@ -1486,7 +1485,7 @@ Antiph. Si manseritis in me, et verba mea in vobis manserint, quodcunque petieri
 ### In litania majore.
 
 
-[0777C] {#pl.78.0777c}
+[777C] {#pl.78.777c}
 In litania majore.
 Antiph. Petite et dabitur vobis, quaerite et invenietis, pulsate et aperietur vobis, allel. Ant. Omnis enim qui petit accipit; et qui quaerit invenit, et pulsanti aperietur, allel. Ant. Quis scit si convertatur. Ant. Clementissime, exaudi, Domine, populum tuum. Ant. Vivo ego, dicit Dominus, nolo mortem peccatoris, sed ut magis convertatur et vivat. Ant. Nos sumus qui peccavimus, Domine, et inique egimus. Munda nos a peccatis nostris, quia pius es. Ant. Omne datum optimum, et omne donum perfectum desursum est, descendens a Patre luminum, allel. Ant. Maneat in nobis spes, fides, charitas, tria haec; major autem his est charitas, alleluia.
 
@@ -1497,13 +1496,13 @@ Resp. Dignus es, Domine, accipere librum et aperire signacula ejus; quoniam occi
 ### Responsoria de Dominica quinta.
 
 
-[0778C] {#pl.78.0778c}
+[778C] {#pl.78.778c}
 Responsoria de Dominica quinta.
 Hi sunt canendi usque in Ascensione Domini.
 Resp. Si oblitus fuero tui, allel., obliviscatur me dextera mea. Adhaereat lingua mea faucibus meis, si non meminero tui, allel., allel. Vers. Super flumina Babylonis illic sedimus et flevimus, dum recordaremur tui, Sion. Adhaereat. Resp. Viderunt te aquae, Deus, viderunt te aquae et timuerunt; multitudo sonitus aquarum, vocem dederunt nubes, allel., allel., allel. Vers. Illuxerunt coruscationes tuae orbi terrae, vidit et commota est terra. Resp. In toto corde meo, alleluia, exquisivi te, alleluia; ne repellas me a mandatis tuis, allel., allel. Vers. Vide humilitatem meam et eripe me, quia legem tuam non sum oblitus. Ne repellas. Resp. Alleluia. Audivimus et in effrata [eum in Ephrata], invenimus eam in campis silvae; introibimus in tabernaculum ejus, adorabimus in loco ubi steterunt pedes ejus, allel. Vers. Et requiem temporibus meis, donec inveniam locum. Ubi. Vers. Surge, Domine, in requiem tuam, tu et arca sanctificationis tuae. Adorabimus. Resp. Deduc me in semitam mandatorum tuorum, allel., quoniam ipsam volui, alleluia. Inclina cor meum in testimonia tua, allel., allel., allel. Vers. Averte oculos ne videant vanitatem, in via vivifica me. Inclina. Resp. Narrabo nomen tuum fratribus meis; in medio Ecclesiae laudabo te, allel., allel. Vers. Qui timetis Dominum, laudate eum; universum semen Jacob, magnificate eum. In medio. Resp. In Ecclesiis benedicite Deo Domino, de fontibus Israel, all., all., all. Vers. Cantate Domino canticum novum, cantate Domino omnis terra. Domino. Resp. Hymnum novum cantate nobis, alleluia; quomodo cantabimus canticum Domini in terra aliena, allel., allel. Vers. Super flumina, ut supra. Resp. Deus, canticum novum cantabo tibi, alleluia, in psalterio decem chordarum psallam tibi, allel., allel. Vers. Qui dat salutem regibus, qui redemit David servum suum de gladio maligno. In psalterio. Resp. Allel. Judica judicium meum, et redime me, allel. Ant. Calumniantibus me, alleluia. Vers. Vide humilitatem meam, ut supra. Et redime. Resp. Alleluia. Delectatio bona 795 in operibus manuum illius, divitiae multae, allel., allel. Vers. Speciosa facta est et suavis in deliciis suis. Divitiae. Resp. Cantate Deo, allel. Psalmum dicite, allel. Vers. Date gloriam laudi ejus. Psalmum. Resp. Alleluia. Nomen bonum melius est quam divitiae multae; super aurum et argentum gratia bona est, allel., allel. Vers. Quam dulcia faucibus meis eloquia tua, Domine! super mel et favum ori meo. Super. Resp. Alleluia. Fac cum servo tuo secundum mirabilia tua, Domine, allel., allel., allel. Vers. Servus tuus ego sum, da mihi intellectum ut discam mandata tua, alleluia. Resp. Bonum est confiteri Domino, allel., et psallere, allel., allel. Vers. Ad annuntiandum mane misericordiam tuam, et veritatem tuam per noctem. Et psallere. Resp. Dicant nunc qui redempti sunt a Domino, allel. Vers. Quos redemit de manu inimici, de regionibus congregavit eos. A Domino.
 
 
-[0779B] {#pl.78.0779b}
+[779B] {#pl.78.779b}
 ( Desunt quatuor lineae in Ms. )
 
 ### Responsoria de sanctis cum Alleluia.
@@ -1511,7 +1510,7 @@ Responsoria de sanctis cum Alleluia.
 Resp. Beatus vir qui timet Dominum, alleluia, in mandatis ejus qui cupit nimis, allel., allel., allel. Vers. Potens in terra, ut supra. In mandatis. Resp. Tristitia vestra, alleluia, convertetur in gaudium, allel., allel. Vers. Mundus autem gaudebit, vos autem plorabitis, dicit Dominus, alleluia. Resp. Pretiosa in conspectu Domini, allel., mors sanctorum ejus, allel. Vers. In conspectu omnis populi ejus, in atriis domus Domini, in medio tui, Jerusalem. Resp. Filiae Jerusalem, venite et videte martyres cum coronis, quibus coronavit eos Dominus, in die solemnitatis et laetitiae, alleluia. Vers. Quoniam confortavit seras portarum tuarum, benedixit filiis tuis in te. In die solemnitatis. Resp. Lux perpetua lucebit sanctis tuis, Domine, et aeternitas temporum, alleluia, alleluia. Vers. Lux orta est justo, et rectis corde laetitia. Et aeternitas. Resp. Justorum animae, ut supra. Vers. Vidi civitatem sanctam Jerusalem ornatam et compositam decorationibus sanctorum; et ibi cantant omnes sancti canticum novum, allel., allel. Vers. Magnus Dominus et laudabilis nimis, in civitate Dei nostri in monte sancto ejus.
 
 
-[0779D] {#pl.78.0779d}
+[779D] {#pl.78.779d}
 ( Desunt octo lineae in Ms. )
 
 ### Antiphonae in Matutinis.
@@ -1519,12 +1518,12 @@ Antiphonae in Matutinis.
 Antiph. Alleluia. Ego sum vitis vera. Ant. Si manseritis in me. Ant. 25 Non turbetur cor vestrum. Ant. Si cognovissetis me, et Patrem meum utique cognovissetis; et amodo cognoscetis eum et vidistis eum, allel., allel., allel. Ant. Tanto tempore vobiscum sum, alleluia, et non cognovistis me, Philippe, alleluia. Ant. Non turbetur cor vestrum neque formidet; creditis in Deum, et in me credite: 796 In domo Patris mei mansiones multae sunt, alleluia, alleluia. Ant. Angelus Domini locutus est ad Philippum; surge et vade contra meridianum ad viam quae descendit a Jerusalem in Gaza, alleluia. Ant. Ecce quomodo computati sunt inter filios, et inter sanctos sors illorum est, alleluia. Ant. Domine, ostende nobis Patrem, et sufficit nobis, allel. Ant. Tanto tempore vobiscum sum, et non cognovistis me? Philippe, qui videt me, videt et Patrem meum, allel., allel. Ant. Philippe, qui videt me, videt et Patrem meum, alleluia. Ant. Manete in dilectione mea sicut dilexi vos, alleluia. Ant. Si manseritis in me, et verba mea in vobis manserint, quodcunque petieritis fiet vobis, allel., allel., allel. Ant. Erat autem Philippus a Betsaida civitate, alleluia. Ant. Sancti et justi, in Domino gaudete. Ant. In coelestibus regnis. Ant. In velamento clamabant. Ant. Sancti tui, Domine.
 
 
-[0780A] {#pl.78.0780a}
+[780A] {#pl.78.780a}
 ( Deest una linea in Ms. )
 Resp. Nomen et glorios. 26 Georgius est martyr Christe, praestans Orationibus suis beneficia hominibus, usque in praesentem diem, allel., allel. Vers. Potens in terra erit semen ejus, generatio rectorum benedicetur. Usque in presentem diem.
 
 
-[0780B] {#pl.78.0780b}
+[780B] {#pl.78.780b}
 ( Desunt quinque lineae in Ms. )
 
 ### In vigilia Ascensionis Domini ad Vesperas.
@@ -1538,36 +1537,36 @@ Antiph. Elevata est magnificentia tua super coelos, Deus, allel. Psal. Domine Do
 ### In secundo nocturno.
 
 
-[0780C] {#pl.78.0780c}
+[780C] {#pl.78.780c}
 In secundo nocturno.
 Antiph. Exaltare, Domine, in virtute tua; cantabimus et psallemus, alleluia. Psal. Domine, in virtute. 797 Ant. Exaltabo te, Domine, quoniam suscepisti me, allel. Psal. Ipsum. Ant. Ascendit Deus in jubilatione; Dominus in voce tubae, allel. Psal. Omnes gentes. Vers. A summo coelo.
 
 
-[0780D] {#pl.78.0780d}
+[780D] {#pl.78.780d}
 Resp. unde supra.
 Resp. Ascendens in altum, allel., captivam duxit captivitatem; dedit dona hominibus, allel., allel. Vers. Ascendit Deus in jubilatione, allel. Dominus in voce tubae. Resp. Ascendens Christus in altum, captivam duxit captivitatem. In voce. Resp. Modicum et non videbitis, ut supra. Vers. Ascendo ad Patrem meum et Patrem vestrum, Deum meum et Deum vestrum. Quia vado. Resp. Psallam Domino, quia, ut supra. Vers. Ecce dabit voci suae vocem virtutis; date honorem Deo. Quia. Ant. Nimis exaltatus est Deus super omnes coelos, allel. Psalm. Dominus regnavit, exsultet. Ant. Deus in Sion, allel., magnus et excelsus, allel. Psal. Dominus regnavit, irascantur. Ant. Dominus in coelo, allel., paravit sedem suam, allel. Psal. Benedic, anima mea. 2. Vers. Nimis exaltus est super omnes Deos, allel., allel., allel.
 
 
-[0781A] {#pl.78.0781a}
+[781A] {#pl.78.781a}
 Responsoria unde supra.
 Resp. Ponis nubem ascensum tuum, Domine, qui ambulas super pennas ventorum, allel. Vers. Qui facis angelos tuos spiritus, et ministros tuos ignem urentem. Qui ambulas. Resp. exaltare, Domine, allel., in virtute tua, allel. Vers. Cantabimus et psallemus virtutes tuas. In virtute. Resp. Tempus est ut revertar ad eum qui misit me, dicit Dominus; nolite contristari, nec turbetur cor vestrum; rogo pro vobis Patrem, ut ipse vos custodiat, allel., allel. Vers. Nisi ego abiero, ut supra. Rogo. Vers. Ascendo ad Patrem meum, ut supra. Resp. Non conturbetur cor vestrum. Ego vado ad Patrem, et mittam vobis Spiritum veritatis, et ipse vos docebit, quae sunt praecepta vitae, allel. Vers. Nisi ego, ut supra. Resp. Eduxit Dominus discipulos suos foras in Bethaniam, et benedixit eis, allel. Vers. Et factum est dum benediceret eos, recessit ab eis, et ferebatur in coelum, allel. Resp. Pacem meam do vobis, ut supra. Vers. Non vos relinquam orphanos, dicit Dominus. Veniam ad vos iterum. Pacem. Resp. Non vos relinquam orphanos, ut supra. Vers. Pacem meam do vobis, dicit Dominus, pacem relinquo vobis. Et gaudebit. Resp. Pater, cum essem cum eis, ut supra. Vers. Pater sancte, serva eos in nomine tuo quos dedisti mihi. Non rogo
 
 ### Antiphonae in matutinis Laudibus.
 
 
-[0781B] {#pl.78.0781b}
+[781B] {#pl.78.781b}
 Antiphonae in matutinis Laudibus.
 Antiph. Viri Galilaei, quid aspicitis in coelum? Hic Jesus qui assumptus est a vobis in coelum, sic veniet, allel. Ant. Cumque intuerentur in coelum, cuntem illum, dixerunt, allel. Ant. Elevatis manibus benedixit eis et ferebatur in coelum, allel. Ant. Exaltate Regem regum et hymnum dicite Deo, allel. Ant. Videntibus illis elevatus est, et nubes suscepit eum, allel.
 
 ### In Evangelio.
 
 
-[0781C] {#pl.78.0781c}
+[781C] {#pl.78.781c}
 In Evangelio.
 Antiph. Ascendo ad Patrem meum et Patrem vestrum, Deum meum et Deum vestrum, alleluia. Ant. Sic veniet quemadmodum vidistis eum euntem in coelum, alleluia. Ant. Nisi ego abiero, Paracletus non veniet, dum assumptus, ut supra. Ant. Non turbetur cor vestrum, allel. Ego vado ad Patrem, allel. Ant. Rogavi Patrem meum, et alium 798 Paracletum mittet vobis, allel. Ant. Dominus quidem Jesus, postquam locutus est, ascendit in coelum, et sedet a dextris Dei, allel. Ant. Pacem meam do vobis, allel. Pacem, ut supra. Ant. Illi autem profecti praedicaverunt ubique, Deo cooperante, [et] sermonem confirmante sequentibus signis, allel., allel. Ant. Vado parare vobis locum, et iterum veniam ad vos, allel., et gaudebit cor vestrum, allel., allel. Ant. Euntes praedicate Evangelium regni. Gratis accepistis, gratis date, allel. Ant. Pater sancte, serva eos in nomine tuo, quos dedisti mihi, allel. Ant. Etsi mortiferum quid biberint, non eos nocebit, allel. Ant. O rex gloriae, Domine virtutum, qui triumphator hodie super omnes coelos ascendisti, ne derelinquas nos orphanos; sed mitte promissum Patris in nos spiritum veritatis, allel. Ant. Pater sancte, haec est vita aeterna, ut cognoscant te solum verum Deum, et quem misisti Jesum Christum. Ego te clarificavi super terram; opus consummavi quos [quod] dedisti mihi, ut faciant, allel. Ant. Pater juste, mundus te non cognovit. Ego autem te cognovi; et hi cognoverunt, quia tu me misisti; et notum feci eis nomen tuum, et notum faciam, ut dilectio qua dilexisti me in ipsis sit, et ego in ipsis. Ant. Nunc autem ad te venio . . . . . Caetera desunt in Ms.
 
 
-[0782A] {#pl.78.0782a}
+[782A] {#pl.78.782a}
 ( Duae lineae desunt in Ms. )
 
 ### In vigilia Pentecostes ad Vesperas.
@@ -1585,21 +1584,21 @@ Antiph. 27 Factus est repente de coelo sonus advenientis spiritus vehementis, al
 ### Responsoria.
 
 
-[0782B] {#pl.78.0782b}
+[782B] {#pl.78.782b}
 Responsoria.
 Resp. Dum complerentur dies Pentecostes, erant omnes pariter dicentes, allel.; et subito factus est de coelo sonus, allel., tanquam spiritus torrens replevit totam domum, allel., allel. Vers. Repleti sunt omnes Spiritu sancto, et coeperunt loqui. Tanquam Spiritus. Resp. Repleti sunt omnes Spiritu sancto, et coeperunt loqui, prout Spiritus sanctus dabat eloqui illis. Et convenit multitudo dicentium, allel. Vers. Loquebantur variis linguis apostoli magnalia Dei. Et convenit. Resp. Jam non dicam vos servos, sed amicos meos, quia omnia cognovistis quae operatus sum in medio vestri, allel. Accipite Spiritum sanctum in vobis Paracletum; 799 ille est quem Pater mittet vobis, allel. Vers. Quorum remiseritis peccata, remittuntur eis. Accipite. Resp. Ultimo festivitatis die dicebat Jesus: Qui in me credit, flumina de ventre ejus fluent aquae vivae. Hoc autem dixit de Spiritu, quem accepturi erant credentes in eum, allel., allel. Vers. Qui sitit, veniat et bibat, et de ventre ejus fluent aquae vivae. Hoc autem. Resp. Disciplinam et sapientiam docebit eos Dominus, allel.; firmavit in illis gratiam Spiritus sui, et intellectus implevit corda eorum, allel., allel. Vers. Spiritus Domini replevit orbem terrarum, et hoc quod continet omnia scientia. Et intellectus. Resp. Spiritus sanctus procedens a throno, apostolorum pectora invisibiliter penetravit, novum [novo] sanctificationis signum, ut in ore eorum omnium genera nascerentur linguarum, allel. Vers. Loquebantur variis, ut supra. Ut in ore. Resp. Dum venerit Paracletus, ut supra. Vers. Nisi ego abiero, ut supra. Ille arguet. Resp. Non vos relinquam orphanos. Vers. Pacem meam. Et gaudebit. Resp. Ite in orbem universum, et praedicate dicentes, allel.; et qui crediderit, et baptizatus fuerit, salvus erit, allel., allel., allel. Vers. Signa eos qui in me credunt haec sequentur: In nomine meo daemonia ejicient, linguis loquentur novis. Et qui crediderit. Vers. In nomine Patris, et Filii, et Spiritus sancti. Et qui. Resp. Apparuerunt apostolis dispertitiae linguae tanquam ignis, alleluia. Seditque supra singulos eorum Spiritus sanctus, allel., allel. Vers. Et coeperunt loqui variis linguis, prout Spiritus sanctus dabat eloqui illis. Seditque. Resp. Loquebantur variis linguis apostoli magnalia Dei, prout Spiritus sanctus dabat eloqui illis, allel. Vers. Repleti sunt omnes Spiritu sancto, ut supra. Resp. Facta autem hac voce convenit multitudo, et mente confusa est, quia audiebat unusquisque lingua sua illos loquentes magnalia Dei, alleluia. Vers. Nonne omnes ecce isti qui loquuntur Galilaei sunt, et quomodo nos audivimus unusquisque linguam nostram. Illos loquentes. Resp. Advenit ignis divinus non comburens, sed illuminans, non consumens, sed lucens; et invenit corda discipulorum receptacula munda, et tribuit eis charismatum dona, allel., allel. Vers. Loquebantur variis, ut supra. Et tribuit. Resp. In servis suis, allel.; consolabitur Deus, allel. Vers. Loquebantur, ut supra.
 
 ### Antiphonae in Matutinis.
 
 
-[0783A] {#pl.78.0783a}
+[783A] {#pl.78.783a}
 Antiphonae in Matutinis.
 Antiph. Dum complerentur dies Pentecostes, erant omnes pariter dicentes, allel. Ant. Spiritus Domini replevit orbem terrarum, allel. Ant. Repleti sunt omnes Spiritu sancto, et coeperunt loqui, allel. Ant. Fontes et omnia quae moventur in aquis, Hymnum dicite Deo, allel. Ant. Loquebantur variis linguis apostoli magnalia Dei, allel., allel., allel. Vers. Repleti sunt omnes Spiritu sancto.
 
 ### In Evangelio.
 
 
-[0783B] {#pl.78.0783b}
+[783B] {#pl.78.783b}
 In Evangelio.
 Antiph. Accipite Spiritum sanctum; quorum remiseritis peccata, remittuntur eis, allel. Ant. Si quis diligit me, sermonem meum servabit. Et Pater meus, ut supra. Ant. Spiritus Paracletus, allel. Docebit vos omnia, allel. Ant. Verba quae locutus sum vobis, allel. Spiritus et vita sunt. Ant. Spiritus qui a Patre procedit, allel., ille me clarificabit, allel., allel. Ant. Et si mortiferum quid biberint, non eos nocebunt, allel. Ant. Spiritus sanctus docebit vos, allel., quaecunque dixero vobis, allel. Ant. Sicut misit me Pater, allel., et ego mitto vos, allel. 800 Ant. Audistis, quia dictum est: Vado et venio ad vos. Si diligeretis me, gauderetis quia ad Patrem vado, quia Pater major me est, allel. Ant. Hi qui linguis loquuntur novis, Galilaei sunt. Et serpentes tollent, alleluia.
 
@@ -1607,7 +1606,7 @@ Antiph. Accipite Spiritum sanctum; quorum remiseritis peccata, remittuntur eis, 
 Feria secunda.
 
 
-[0783C] {#pl.78.0783c}
+[783C] {#pl.78.783c}
 Antiph. Sic Deus dilexit mundum, ut Filium suum unigenitum daret, ut omnis qui credit in eum non pereat, sed habeat vitam aeternam, allel. Ant. Omnis enim qui male agit odit lucem; et non venit ad lucem, ut non arguantur opera ejus, alleluia. Ant. Qui autem facit veritatem, venit ad lucem, ut manifestentur ejus opera, quia in Deo sunt facta, alleluia.
 
 ### Feria tertia.
@@ -1621,7 +1620,7 @@ Antiph. Scriptum est in prophetis: Et erunt omnes docibiles Dei, allel. Ant. Ame
 ### Feria quinta.
 
 
-[0783D] {#pl.78.0783d}
+[783D] {#pl.78.783d}
 Feria quinta.
 Antiph. Ut autem sciatis quia Filius hominis habet potestatem in terra dimittendi peccata, allel.
 
@@ -1637,7 +1636,7 @@ Antiph. Si quis diligit me, ut supra. Ant. Si manseritis, ut supra. Ant. Si cogn
 Antiphonae in Matutinis de sancto Germano.
 
 
-[0784A] {#pl.78.0784a}
+[784A] {#pl.78.784a}
 Antiph. Beatissimi Germani hodie solemnitas veneranda recolitur, christianis populis exsultatio. Ant. Cum Patrem festa instaurator discipulorum corda laetificat, veneratio impensa magistri. Ant. Cumque beatus Germanus in omnibus Christi mandatis ambularet, circumquaque regiones, vel urbes exhortationis gratia perlustrabat. Ant. Ad sepulcrum beati Germani aegri veniunt et sanantur; ubi benedicunt Deum dicentes: Benedictus es, Domine. Ant. Laudemus Dominum in beata antistitis Germani memoria gloriosa, ad sepulcrum ejus aegri veniunt et sanantur.
 
 ### In Evangelio.
@@ -1648,7 +1647,7 @@ Antiph. Visitavit nos Deus Patrum vestrorum, allel. Ferte vobiscum hinc ossa mea
 Antiphonae et Responsoria in vigilia sancti ac beatissimi Medardi. Quod est. VI Id. Jun. Ad Vesperas.
 
 
-[0784B] {#pl.78.0784b}
+[784B] {#pl.78.784b}
 ( Desunt tres lineae in Ms. )
 801 Antiph. Beatissimi Medardi antistitis vita, quae per universum orbem virtutum propalatur insignibus, silentio nequivimus praeterire. Psal. Beatus vir qui non abiit. Ant. Crescat in universorum pectoribus pro fidei ardore devotio, dum sanctorum tuorum panditur magnitudo. Psal. Quare fremuerunt. Ant. Ita sanctus Medardus, hoc quod praedixerat, quasi propheta divino Spiritu jam probavit. Psal. Domine, quid multiplicati sunt. Vers. Voce mea ad Dominum clamavi.
 Responsoria unde supra.
@@ -1657,19 +1656,19 @@ Resp. Beatissimi Medardi antistitis vita, quae per universum orbem virtutum prop
 ### Antiphonae in secundo nocturno.
 
 
-[0784C] {#pl.78.0784c}
+[784C] {#pl.78.784c}
 Antiphonae in secundo nocturno.
 Antiph. Occurrunt sanctissimo viro Medardo, et data Oratione discoriantes quae tulerant laxari, pergunt itinera. Psal. Cum invocarem. Ant. Nec hoc praetereat inter reliqua miranda signa: quidam, Tasio nomine, adamantis gravatur oppressus infestatione; curari meruit, expressoque viri Dei signaculo, surrexit incolumis. Psal. Verba mea. Ant. Sed cum jam multimodis virtutum fulgeret studiis, per diversa orbis spatia, gratia crescente, fama ejus praecelluit. Psalm. Domine Dominus noster. Vers. Gloria et honore.
 
 
-[0784D] {#pl.78.0784d}
+[784D] {#pl.78.784d}
 Responsoria unde supra.
 Resp. Confestim claruit apud urbis pontificem, conversatione praecipuus apud cunctos, puritate mentis sincerus. Nunquam se ubertate laetitiae plus extulit, nunquam acerbitate moeroris turbavit. Vers. Cunctos tamen faciat ejus intercessio potiores. Nunquam. Resp. Beatus Medardus fuit semper tolerans in adversis, mitis in prosperis, cunctos sibi obedientiae sedulitate praeferens, egentibus larga miseratione succurrens. Vers. Ex omnibus calcato vitiorum fomite angusti callis tramitem sanctae conversationis gressu surgente conscendens. Cunctos sibi. Resp. Sanctae conversationis tramitem gressu surgente conscendens, beatus Medardus quidquid pretiosum fuit, elegit, ut hospes cerneretur in saeculo, et jam possessor esset in coelo. Vers. Ecclesiastici moris tenore percurrens presbyterii officium electus, excepit.
 
 ### In tertio nocturno.
 
 
-[0785A] {#pl.78.0785a}
+[785A] {#pl.78.785a}
 In tertio nocturno.
 Antiph. Defuncto namque Vermandensium pontifice, in ejus loco beatus Medardus consecratur episcopus. Psal. Domine, quis habitabit. Ant. Conversatione coelesti sanctimonia ejus officii sacerdos exstitit pretiosus. Psal. Domine, in virtute. Ant. Sustinuit jugiter diabolo praeliante calumniam, sed pervenit victor meritis ad coronam. Psal. Domini est terra. Vers. Posuisti, Domine.
 802 Resp. unde supra.
@@ -1678,11 +1677,11 @@ Resp. Sanctissimus Medardus ecclesiastici moris tenore percurrens presbyterii of
 ### Antiphonae unde supra. Ad nocturn.
 
 
-[0785C] {#pl.78.0785c}
+[785C] {#pl.78.785c}
 Antiphonae unde supra. Ad nocturn.
 
 
-[0785D] {#pl.78.0785d}
+[785D] {#pl.78.785d}
 Antiph. Sanctus Medardus requiem deprecatus Spiritum amisit [emisit], et convexa coeli athleta triumphalis ascendit. Ant. Postquam igitur devotione fidelium maximo decore praefulta ejus tumuli urna exornata surrexit. Ant. Fusis precibus quidquid expetitur incunctanter ejus effectibus obtinetur. Ant. Beatus Medardus sacerdos exstitit pretiosus, martyrium confessor implevit, pervenit victor meritis ad coronam.
 
 ### Antiphonae in matutinis Laudibus.
@@ -1692,7 +1691,7 @@ Antiph. Inter Christicolas quos actio vexit in astris, pars tibi pro meritis mag
 ### In Evangelio.
 
 
-[0786A] {#pl.78.0786a}
+[786A] {#pl.78.786a}
 In Evangelio.
 Antiph. E coelo calida aqua produxit nubilo, in ejus transitu magnum fuit mysterium.
 ( Deest linea in Ms. )
@@ -1701,7 +1700,7 @@ Antiph. Solemnitatis ejus diem veneratione expetere depositionis suae commemorat
 ### In vigilia sancti Joannis Baptistae, ad Vesperas
 
 
-[0786C] {#pl.78.0786c}
+[786C] {#pl.78.786c}
 In vigilia sancti Joannis Baptistae, ad Vesperas
 Vers. Fuit homo missus, ut supra, Ant. Ingresso Zacharia templum Domini, apparuit ei Gabriel angelus stans a dextris altaris incensi.
 
@@ -1717,7 +1716,7 @@ Antiph. Priusquam te formarem in utero, novi te, et antequam progredereris sanct
 Responsoria.
 
 
-[0786D] {#pl.78.0786d}
+[786D] {#pl.78.786d}
 Resp. Fuit homo missus a Deo, cui nomen Joannes erat. Hic venit ut testimonium perhiberet de lumine, et pararet Domino plebem perfectam. Vers. Erat Joannes praedicans in deserto baptismum poenitentiae. Et pararet. Vers. Tu puer Propheta Altissimi vocaberis. Resp. Elizabeth Zachariae magnum virum genuit, Joannem Baptistam praecursorem Domini, qui viam Domini praeparavit 804 in eremo. Vers. Fuit homo missus a Deo, cui nomen Joannes erat. Qui viam. Resp. Priusquam te formarem in utero, novi te; et antequam exires de ventre sanctificavi te, et prophetam in gentibus dedi te. Vers. Ad omnia quae mittam te ibis, et universa quae mandavero tibi loqueris. Et Prophetam.
 
 ### In secundo nocturno.
@@ -1727,14 +1726,14 @@ Antiph. Misit Dominus manum suam, et tetigit os meum, et prophetam in gentibus f
 ### Responsoria.
 
 
-[0787A] {#pl.78.0787a}
+[787A] {#pl.78.787a}
 Responsoria.
 Resp. Tu puer, propheta Altissimi vocaberis; praeibis enim ante faciem Domini, parare vias ejus. Vers. Ad dandam scientiam salutis plebi ejus, in remissionem peccatorum eorum. Parare. Resp. Descendit angelus Domini ad Zachariam dicens: accipe puerum in senectute tua, et habebit nomen Joannes Baptista. Vers. Iste puer magnus coram Domino; nam et manus ejus cum ipso est. Et habebit. Resp. Hic praecursor directus, et lucerna ardens ante Dominum; ipse est enim Joannes, qui viam Domino praeparavit in eremo, sed et Agnum Dei demonstravit, et illuminavit mentes hominum. Vers. Ipse praeibit ante illum in Spiritu et virtute Eliae. Ipse est. Resp. Innuebant patri ejus, quem vellet vocari eum. Et postulans pugillarem scripsit, dicens: Joannes est nomen ejus. Vers. Apertum est os Zachariae, et prophetavit dicens: Joannes est. .
 
 ### In tertio nocturno.
 
 
-[0787B] {#pl.78.0787b}
+[787B] {#pl.78.787b}
 In tertio nocturno.
 Antiph. Posuit os meum Dominus, quasi gladium acutum; sub umbra manus suae protexit me. Psal. Domine, quis habitabit. Ant. Formans me ex utero servum sibi Dominus in lucem gentium, ut sim salus ejus ab extremis terrae. Psal. Domine, in virtute. Ant. Reges videbunt, et consurgent principes, et adorabunt Dominum Deum tuum, qui elegit te. Psal. Benedicam Dominum. Vers. Justum deduxit Dominus.
 Responsoria unde supra.
@@ -1743,7 +1742,7 @@ Resp. Praecursor Domini venit, de quo ipse testatur: Nullus major inter natos mu
 ### Antiphonae in matutinis Laudibus.
 
 
-[0787D] {#pl.78.0787d}
+[787D] {#pl.78.787d}
 Antiphonae in matutinis Laudibus.
 Antiph. Elisabeth Zachariae magnum virum genuit, Joannem Baptistam praecursorem Domini. Ant. Innuebant Patri ejus, quem vellet vocari eum; et scripsit dicens: Joannes nomen ejus. Ant. Joannes vocabitur nomen ejus; et multi in nativitate ejus gaudebunt. Ant. Joannes est nomen ejus; vinum et siceram non bibet, et multi in nativitate ejus gaudebunt. Ant. Iste puer magnus coram Domino nam et manus ejus cum ipso est. Vers. Fuit homo.
 
@@ -1752,18 +1751,18 @@ In Evangelio.
 Antiph. Apertum est os Zachariae, et prophetavit dicens: benedictus Deus Israel. Ant. Ipse praeibit ante illum in spiritu et virtute Eliae, parare Domino plebem perfectam. Ant. Inter natos mulierum non surrexit major Joanne Baptista. Ant. Tu puer, propheta Altissimi vocaberis; praeibis ante Dominum parare vias ejus. Ant. Angelus ad Zachariam est locutus dicens: Uxor tua Elisabeth pariet tibi filium, et vocabis nomen ejus Joannem. Ant. Nazaraeus vocabitur puer iste, vinum et siceram non bibet. Et omne immundum non manducabit ex utero matris suae. Ant. Fuit homo missus a Deo, cui nomen Joannes erat. Ant. Hic venit Joannes, ut testimonium perhiberet de lumine, et pararet Domino plebem perfectam. Ant. Ex utero senectutis et sterilis Joannes natus est praecursor Domini. Ant. Pro eo quod non obedisti verbis meis, eris tacens, et non poteris loqui usque in diem nativitatis ejus. Ant. Inter natos mulierum non est major Joanne Baptista. Ant. Puer qui natus est nobis, plusquam propheta est. Hic est enim de quo Salvator ait; inter natos mulierum non surrexit major Joanne Baptista.
 
 
-[0788A] {#pl.78.0788a}
+[788A] {#pl.78.788a}
 ( Deest linea in Ms. )
 
 ### Responsoria sive Antiphonae in vigilia sanctorum Joannis et Pauli.
 
 
-[0788B] {#pl.78.0788b}
+[788B] {#pl.78.788b}
 Responsoria sive Antiphonae in vigilia sanctorum Joannis et Pauli.
 Resp. Isti sunt duo viri misericordiae, qui assistunt ante Dominum dominatorem universae terrae. Vers. Isti sunt duae olivae, et duo candelabra lucentia ante Dominum. Dominatorem. Resp. Vidi conjunctos viros habentes splendidas vestes et angelus Domini locutus est ad me dicens: Isti sunt viri sancti facti amici Dei. Vers. Vidi angelum Dei volantem per medium coelum, voce magna clamantem et dicentem. Isti. Resp. Haec est vera fraternitas, quae nunquam potuit violari certamine, qui effuso sanguine secuti sunt Dominum, contemnentes aulas regias pervenerunt ad regna coelestia. Vers. Ecce quam bonum et quam jucundum habitare fratres in unum. Contemnentes Resp. Beati martyres Christi Joannes et Paulus dixerunt Juliano: nobis autem aliud non est, nisi unus Deus Pater et Filius et Spiritus sanctus. Vers. Una fides, unum baptisma, unus spiritus erat in eis Pater. Resp. Beati eritis cum maledixerint vobis homines, et persecuti vos fuerint, et dixerint omne malum adversum vos mentientes, propter me. Gaudete et exsultate, quoniam merces vestra copiosa est in coelis. Vers. [Deest in Ms. ]
 
 
-[0788C] {#pl.78.0788c}
+[788C] {#pl.78.788c}
 806
 Antiphonae in matutinis Laudibus.
 Antiph. Paulus et Joannes dixerunt ad Julianum: Nos unum Deum colimus, qui fecit coelum et terram. Ant. Paulus et Joannes dixerunt ad Terentianum: Si tuus Dominus est Julianus, habeto pacem cum illo. Nobis aliud [alius] non est nisi unus Dominus Jesus Christus. Ant. Joannes et Paulus cognoscentes tyrannidem Juliani, facultates suas pauperibus erogare coeperunt. Ant. Sancti Spiritus et animae Justorum, Hymnum dicite Deo in aeternum. Ant. Joannes et Paulus dixerunt ad Gallicanum: Tu crede unum esse Deum, et eris victor melior [melius] quam fuisti.
@@ -1771,7 +1770,7 @@ Antiph. Paulus et Joannes dixerunt ad Julianum: Nos unum Deum colimus, qui fecit
 ### In Evangelio.
 
 
-[0788D] {#pl.78.0788d}
+[788D] {#pl.78.788d}
 In Evangelio.
 Antiph. Astiterunt justi ante Dominum, et ab invicem non separati sunt; gloriam Domini viderunt [Calicem Domini biberunt], et amici Dei appellati sunt.
 
@@ -1786,7 +1785,7 @@ Antiph. Regem apostolorum Dominum venite adoremus. Ant. In omnem terram exivit s
 ### Responsoria.
 
 
-[0789A] {#pl.78.0789a}
+[789A] {#pl.78.789a}
 Responsoria.
 Resp. Simon Petre, antequam de navi vocarem te, novi te; et super plebem meam principem te constitui, et claves regni coelorum tradidi tibi. Vers. Quodcunque ligaveris super terram, erit ligatum et in coelis; et quodcunque solveris super terram, erit solutum et in coelis. Et claves. Resp. Si diligis me, Simon Petre, pasce oves meas. Domine, tu nosti, quia amo te, et animam meam pono pro te. Vers. Si oportuerit me mori tecum, non te negabo. Et animam. Resp. Tu es Petrus, et super hanc Petram aedificabo Ecclesiam meam, et portae inferi non praevalebunt adversus eam; et tibi dabo claves regni coelorum. Vers. Quodcunque, ut sup. Et tibi.
 
@@ -1795,14 +1794,14 @@ In secundo nocturno.
 Ant. Principes populorum congregati sunt cum Deo Abraham. Psal. Omnes gentes. Ant. Dedisti haereditatem timentibus nomen tuum, Domine. Psal. Exaudi, Deus, deprecationem. Ant. Annunt averunt opera Dei, et facta ejus intellexerunt. Psal. Exaudi, Deus, Orationem meam cum deprecor. Vers. Dedisti haereditatem.
 
 
-[0789B] {#pl.78.0789b}
+[789B] {#pl.78.789b}
 Responsoria unde supra.
 Resp. Domine, si tu es, jube me venire ad te super aquas. Et extendens manum apprehendit eum; et dixit ad eum: Modicae fidei, quare dubitasti? Vers. Cumque vidisset ventum validum venientem timuit, et cum coepisset, mergi clamavit dicens: Domine, salvum me fac. Et extendens. Resp. Surge, Petre, et indue te vestimentis tuis; accipe fortitudinem ad salvandas gentes, quia ceciderunt catenae de manibus tuis. Vers. Angelus autem Domini astitit, et lumen refulsit in habitaculo carceris, 807 percussoque latere Petri excitavit eum dicens, surge velociter. Quia. Resp. Tu es pastor ovium, princeps apostolorum: Tibi tradidit Deus omnia regna mundi; et ideo tibi traditae sunt claves regni coelorum Vers. Quodcunque, ut supra. Et ideo.
 
 ### In tertio nocturno.
 
 
-[0789C] {#pl.78.0789c}
+[789C] {#pl.78.789c}
 In tertio nocturno.
 Antiph. Exaltabuntur cornua justi, alleluia. Psal. Confitebimur. Ant. Lux orta est justo, alleluia, rectis corde laetitia, allel. Psalm. Dominus regnavit, exsultet. Ant. Custodiebant testimonia ejus, et praecepta ejus, alleluia. Psal. Dominus regnavit, irascantur. Vers. Custodiebant testimonia ejus.
 Responsoria unde supra.
@@ -1811,7 +1810,7 @@ Resp. Quem dicunt homines esse Filium hominis? Dixit Jesus discipulis suis. Resp
 ### Antiphonae in matutinis Laudibus.
 
 
-[0790A] {#pl.78.0790a}
+[790A] {#pl.78.790a}
 Antiphonae in matutinis Laudibus.
 Antiph. Petrus et Joannes ascendebant in templum, ad horam Orationis nonam. Ant. Argentum et aurum non est mecum; quod autem habeo, hoc tibi dabo. Ant. Dixit angelus ad Petrum: Circumda tibi vestimentis tuis et sequere me. Ant. Misit Dominus angelum suum, et liberavit me de manu Herodis, alleluia. Ant. Tu es Petrus, et super hanc petram aedificabo Ecclesiam meam. Vers. Constitues eos principes.
 
@@ -1822,86 +1821,86 @@ Antiph. Quodcunque ligaveris super terram, erit ligatum et in coelis; et quodcun
 ### In die ad Vesperas.
 
 
-[0790C] {#pl.78.0790c}
+[790C] {#pl.78.790c}
 In die ad Vesperas.
 Antiph. Juravit Dominus et non poenitebit eum: Tu es sacerdos in aeternum. Psal. Dixit Dominus. Ant. Collocet eum Dominus cum principibus populi sui. Psal. Laudate, pueri. Ant. Dirupisti, Domine, vincula mea, tibi sacrificabo hostiam laudis. Psal. Credidi. Ant. Euntes ibant et flebant mittentes semina sua. Psal. In convertendo. Ant. Confortatus est principatus eorum, et honorati sunt amici tui, Deus. Psal. Domine, probasti me. Ant. Gloriosi principes terrae, quomodo in vita sua dilexerunt se, ita et in morte non sunt separati.
 
 ### Antiphonae et Responsoria in vigilia sancti Pauli apostoli.--In primo nocturno.
 
 
-[0790D] {#pl.78.0790d}
+[790D] {#pl.78.790d}
 Antiphonae et Responsoria in vigilia sancti Pauli apostoli.--In primo nocturno.
 Antiph. Qui operatus est Petro in apostolatum, operatus est et mihi inter gentes; et cognoverunt gratiam quae data est mihi a Christo Domino. Psal. Coeli enarrant. Vers. Qui me segregavit ex utero matris suae [meae], et vocavit per gratiam suam. Ant. Scio cui credidi, et certus sum quia potens est depositum meum servare in illa die justus judex. Psal. Benedicam Dominum. Vers. De reliquo reposita est mihi corona justitiae. Ant. Mihi vivere Christus est, et mori lucrum, gloriari me oportet in cruce Domini mei Jesu Christi. Psal. Eructavit. Vers. Per quem mihi mundus crucifixus est, et ego mundo. Vers. In omnem terram.
 Responsoria unde supra.
 
 
-[0791A] {#pl.78.0791a}
+[791A] {#pl.78.791a}
 Resp. Qui operatus est Petro in apostolatum, operatus est et mihi inter gentes. Et cognoverunt gratiam Dei, quae data est mihi. Vers. Gratia Dei in me vacua non fuit, sed gratia ejus semper in me manet. Et cognoverunt. Resp. Scio cui credidi, et certus sum quia potens est depositum meum servare in illum diem. Vers. Reposita est mihi corona justitiae. Quia. Resp. Bonum certamen certavi, cursum consummavi, fidem servavi; ideoque reposita est mihi corona justitiae. Vers. Scio cui credidi, et certus sum quia potens est depositum meum servare. Ideoque. Resp. Damasci praepositus gentis Arethae regis, voluit comprehendere. A fratribus per murum submissus sum in sporta, et sic evasi manus ejus in nomine Domini. Vers. Deus et Pater Domini mei Jesu Christi scit quia non mentior. Et sic evasi.
 809
 In secundo nocturno.
 Antiph. Tu es vas electionis, sancte Paule apostole, praedicator veritatis in universo mundo. Psal. Omnes gentes. Vers. Per quem omnes gentes cognoverunt gratiam Dei. Ant. Magnus sanctus Paulus vas electionis vere digne est glorificatus; qui et meruit thronum duodecimum possidere. Psalm. Exaudi, Deus, deprecationem. Vers. In regeneratione, cum sederit Filius hominis in sede Majestatis suae. Ant. Bonum certamen certavi, cursum consummavi, fidem servavi. Psal. Exaudi, Deus, Orationem meam cum dep. Vers. De caetero reposita est mihi corona justitiae. Vers. Annuntiaverunt opera Dei.
 
 
-[0791B] {#pl.78.0791b}
+[791B] {#pl.78.791b}
 Responsoria unde supra.
 Resp. Reposita est mihi corona justitiae, quam reddet mihi Dominus in illa die justus Judex. Vers. Scio cui credidi, et certus sum quia potens est depositum meum servare in illum diem. Justus. Resp. Isti sunt duae olivae, [et duo] candelabra lucentia ante Dominum, habent potestatem claudere coelum nubibus, et aperire portas ejus. Quia linguae eorum claves coeli factae sunt. Vers. In omnem terram exivit sonus eorum, et in fines orbis terrae verba eorum. Habent. Resp. Constitues eos principes super omnem terram, memores erunt nominis tui, Domine, in omni progenie et generatione. Vers. In omnem terram, ut supra.
 
 ### In tertio nocturno
 
 
-[0791C] {#pl.78.0791c}
+[791C] {#pl.78.791c}
 In tertio nocturno
 Antiph. Saulus qui et Paulus magnus praedicator, a Deo confortatus convalescebat, et confundebat Judaeos. Psal. Confitebimur tibi, Deus. Vers. Ostendens quia hic est Christus Filius Dei vivi. Ant. Ne magnitudo revelationum extollat me, datus est mihi stimulus, angelus Satanae qui me colaphizet. Propter quod ter Dominum rogavi, ut auferretur a me; et dixit mihi Dominus: Sufficit tibi, Paule, gratia mea. Psal. Dominus regnavit, exsultet. Vers. Nam virtus in infirmitate perficitur. Ant. Reposita est mihi corona justitiae, quam reddet mihi Dominus in illa die Judex. Psal. Dominus regnavit, irascantur. Vers. Cooperante gratia Spiritus sancti. Vers. Dedisti haereditatem.
 
 
-[0791D] {#pl.78.0791d}
+[791D] {#pl.78.791d}
 Resp. unde supra.
 Resp. Isti sunt duo viri misericordiae. Vers. Isti sunt duae olivae. Dominatorem. Resp. Stolam jucunditatis induit eum Dominus, et coronam pulchritudinis posuit super caput ejus. Vers. Cibavit illum pane vitae et intellectus, et aqua sapientiae salutaris potavit eum. Et coronam. Resp. Corona aurea super caput ejus, expressa signo sanctitatis, gloriae, honoris, et opus fortitudinis. Vers. Quoniam praevenisti eum in Benedictionibus dulcedinis; posuisti in capite ejus coronam de lapide pretioso. Gloriae. Resp. Posuit coronam capiti meo, et circumdedit me muro salutis, ad expugnandas gentes et omnes inimicos. Vers. Judica, Domine, nocentes me, expugna impugnantes me; apprehende arma et scutum. Ad expugnandas. Resp. Gloria et honore coronasti eum, Domine; et constituisti eum super opera manuum tuarum; omnia subjecisti sub pedibus ejus. Vers. Quoniam praevenisti eum 810 in Benedictionibus. Resp. Ecce ego mitto vos. Resp. Tollite jugum. Resp. Dum steteritis. Resp. Egregie Dei Paule, doctor gentium, et divinorum propagator praeceptorum, ecce nomen tuum in libro vitae coelestis ascriptum est, et memoriale tuum non derelinquetur in saecula. Vers. Magnus sanctus Paulus vas electionis, vere digne est glorificatus.
 
 ### In Matutinis.
 
 
-[0792A] {#pl.78.0792a}
+[792A] {#pl.78.792a}
 In Matutinis.
 Antiph. Ego plantavi, Apollo rigavit; Deus autem incrementum dedit, allel. Vers. Unusquisque propriam mercedem accipiet, secundum suum laborem. Ant. Libenter gloriabor in infirmitatibus meis, ut inhabitet in me virtus Christi. Vers. Quando autem infirmor, tunc fortior sum. Ant. Sancte Paule apostole, praedicator veritatis, et doctor gentium, intercede pro nobis ad Dominum, qui te elegit. Vers. Ut digni efficiamur gratia ejus. Ant. Gratia Dei in me vacua non fuit, sed gratia ejus semper in me manet. Vers. Gratia Dei sum id quod sum. Ant. Damasci praepositus gentis Arethae regis, voluit me comprehendere. A fratribus per murum submissus sum in sporta, et sic evasi manus ejus in nomine Domini. Vers. Deus et Pater Domini mei Jesu Christi scit quia non mentior. Vers. Constitues eos principes
 
 ### In Evangelio.
 
 
-[0792B] {#pl.78.0792b}
+[792B] {#pl.78.792b}
 In Evangelio.
 Antiph. Vos qui secuti estis me, sedebitis super sedem judicantes duodecim tribus Israel, alleluia. Vers. Dum venerit Filius hominis in sede Majestatis suae. Ant. Ter virgis caesus sum, semel lapidatus sum, ter naufragium pertuli pro Christi nomine. Ant. Nocte et die in profundum maris fui. Ant. Petrus apostolus et Paulus praedicator gentium, ipsi nos docuerunt legem tuam, Domine. Ant. In omnem terram exivit sonus eorum, et in fines orbis terrae verba eorum. Ant. Vos qui reliquistis omnia, et secuti estis me, centuplum accipietis, et vitam aeternam possidebitis. Ant. Nolite timere eos qui corpus occidunt, animam autem non possunt occidere, dicit Dominus.
 
 ### Antiphonae et Responsoria in vigilia Benedict abbatis.--In primo nocturno.
 
 
-[0792C] {#pl.78.0792c}
+[792C] {#pl.78.792c}
 Antiphonae et Responsoria in vigilia 29 Benedict abbatis.--In primo nocturno.
 Antiph. Fuit vir vitae venerabilis gratia abbas Benedictus. Psalm. Beatus vir. Ant. Ab ipso pueritiae suae [tempore] cor gerens senile, aetatem moribus transiens, nulli animum dedit voluptati. Psalm. Quare fremuerunt. Ant. Dum in hac terra esset, quo temporaliter uti potuisset, jam quasi aridum mundum cum flore despexit. Psalm. Cum invocarem. Ant. Nursiae provincia exortus, Romae liberalibus litterarum studiis traditus a parentibus fuerat. Psalm. Verba mea. Ant. Relicta domo rebusque patris soli Deo placere [cupiens], sanctae conversationis habitum quaesivit. Psal. Domine Dominus noster. Ant. Recessit igitur scienter nescius, et sapienter indoctus. Psalm. In Domino confido.
 
 
-[0792D] {#pl.78.0792d}
+[792D] {#pl.78.792d}
 Responsoria unde supra.
 Resp. Fuit vir vitae venerabilis gratia Benedictus et nomine, ab ipso pueritiae tempore cor gerens senile, aetatem quippe moribus transiens, nulli 811 animum voluptati dedit. Vers. Recessit igitur scienter nescius, et sapienter indoctus. Ab ipso. Resp. Hic itaque cum, relictis litterarum studiis, petere deserta decrevisset, nutrix, quae hunc amabat, sola secuta est. Vers. Recessit igitur, ut supra. Resp. Igitur beatus Benedictus, cum conspiceret nutricem suam flere, moxque se cum lacrymis in Orationem dedit; et ei sanum capisterium reparavit. Resp. Ipsum quoque capisterium in ecclesiae ingressu suspenso [suspensum], quatenus et praesentis et secuturi omnes agnoscerent Benedictus puer conversationis gratia a quanta perfectione coepisset. Moxque inito consilio venenum vino miscuere; quo accepto signavit, sicque confractum est, ac si pro signo lapidem dedisset. Vers. Intellexit protinus vir Dei, quia potum mortis habuerat, quod non potuit portare signum vitae. Sicque.
 
 ### In secundo nocturno.
 
 
-[0793A] {#pl.78.0793a}
+[793A] {#pl.78.793a}
 In secundo nocturno.
 Antiph. Hic itaque cum jam, relictis litterarum studiis, petere deserta decrevisset, nutrix quae hunc arctius amabat, secuta est. Psalm. Domine, quis habitabit. Ant. Praedicta nutrix illius, ad purgandum triticum a vicinis mulieribus praestari sibi capisterium petiit, quod casu accidere [ Dele accidere] confractum est. Psal. Conserva me. Ant. Compassus nutrici Orationem dedit Benedictus puer cum lacrymis; capisterium reparavit. Psalm. Domine, in virtute. Ant. Benedictus Dei famulus, magnum fecit miraculum; preces fudit ad Dominum, rejunxit capisterium. Psal. Domini est terra. Ant. Qui dum eremum peteteret, Romanum [Romanus] monachum obviavit, cujus cum desiderium cognovisset, et secretum tenuit, et adjutorium impendit. Psalm. Beati quorum remissae. Vers. Cumque in spem positus submitti panem diabolus conspiceret, jactavit lapidem, et tintinnabulum fregit. Resp. Convocatis discipulis, beatus Benedictus dixit: Misereatur vobis sempiternus Deus; nunquid non prius dixi vobis, quia meis ac vestris moribus minime conveniret? Vers. Itaque juxta mores vestros vobis patrem quaerite, quia me habere minime potestis. Nunquid. Resp. Quidam rusticus defuncti corpus filii in ulnis ferens, orbitatis luctu aestuans ad monasterium venit. Benedictum Patrem quaesivit. Mox ut aspexit, clamare coepit: Redde filium meum, redde filium meum. Vers. Vir autem Domini in hac voce substitit dicens: Nunquid ego filium tuum abstuli? cui ille respondit: Mortuus est, veni resuscita eum. Redde. Resp. Domine, non respicias peccata mea, sed fidem hujus hominis, qui rogat resuscitari filium suum; et redde in hoc corpusculo animam quam tulisti. Et completa Oratione revixit, et sanum reddidit patri suo. Vers. Et regrediente anima ita corpusculum omne contremuit, et sub oculis omnium qui aderant vivus apparuit. Et sanum. Resp. Pater sanctus dum intentam oculorum aciem in splendore coruscae lucis habere videretur, vidit Germani animam Capuani episcopi in sphaera ignea ab angelis in coelum deferri. Vers. Factumque est, ut reverendissimum Germanum is qui missus fuerat defunctum reperit. Resp. Eodem vero anno quod [quo] de hac vita erat exiturus, quibusdam discipulis secum conversantibus, quibusdam longe manentibus sanctissimi sui obitus denuntiavit diem. Vers. [Supple praesentibus indicans.] Ut audita per silentium tegerent, absentibus indicens quale eis signum fieret quando ejus anima de corpore exiret. Sanctissimi. Resp. Ante sextum vero sui exitus diem aperire sepulturam 812 sibi jubet; qui mox correptus febribus acri coepit dolore fatigari usque ad mortem. Vers. Cumque per singulos dies languor ingravesceret, sexto die portari se in oratorium a discipulis fecit. Qui mox. Resp. Sexto namque die portari se in oratorium a discipulis fecit, ibique exitum suum dominicis sacramentis munivit, atque inter discipulorum manibus [manus] expiravit. Vers. Erectis in coelum manibus fecit [stetit], et ultimum spiritum inter verba Orationis efflavit. Atque. Resp. Hodie sanctus Benedictus per viam Orientis tramitem videntibus discipulis coelum tetendit, et ab angelis in gloria suscepturus est [susceptus est]. Vers. Tunc itaque sancti viri obitum sicut praesentes discipuli viderunt, ita absentes hoc signum quod eis praedictum fuerat agnoverunt. Videntibus. Resp. Factum est post obitum sanctissimi viri, mulier mente capta venit ad specum ejus, et ingressa mansit in eo, et sana facta est ex illa hora. Vers. Et in ea sanitate quam acceperat permansit omnibus diebus vitae suae. Vers. Via recta Orientis tramite ab ejus cella ad coelum usque tendebatur, cui venerando habitu vir desuper clarus assistens, cui esset via quam cernerent discipulis inquisivit; ipsi vero nescire se professi sunt.
 
 ### Antiphonae in matutinis Laudibus.
 
 
-[0794A] {#pl.78.0794a}
+[794A] {#pl.78.794a}
 Antiphonae in matutinis Laudibus.
 Antiph. Intempesta nocte oravit Benedictus. [ Adjiciendum forte vidit] Fusam lucem desuper cunctas noctis tenebras effugasse tantoque splendore clarescere, ut diem vinceret lux illa. Ant. Sicut discipulis ipse referebat, quasi sub uno solis radio omnis mundus collectus ante ejus oculos momento adductus est. Ant. Orabat sanctus Benedictus: Domine, non aspicias peccata mea, sed fidem hujus hominis, qui rogat resuscitari filium suum. Et sub oculis omnium viventem puerum reddidit patri suo. Ant. Frater Maure, curre velociter, quia puer Placidus in amne flumen [ Redundat flumen] mergitur. Ant. Dumque super undas Placidus traheretur, Maurus occurrit in mediis fluctibus. Emerso pede puerum liberavit, Ant. Intempestae noctis cuncta sub silentio, quasi sub solis radio omnem mundum conspexit. Ant. Benedictus Dei famulus per Spiritus sancti indagia praecognoscens quae ventura sunt omnia.
 
 ### In Evangelio.
 
 
-[0794B] {#pl.78.0794b}
+[794B] {#pl.78.794b}
 In Evangelio.
 Antiph. Hodie sanctus Benedictus per viam Orientis tramitem [recto tramite] videntibus discipulis coelum tetendit; hodie erectis manibus inter verba Orationis migravit. Hodie in gloria ab angelis susceptus est. Ant. Sanctimonialis autem femina, cum negantis verba audisset, orationem fudit, et inundatio pluviarum erupit.
 
@@ -1912,7 +1911,7 @@ Vers. Justum deduxit Dominus. Ant. Beatus Laurentius cum in craticula supra posi
 ### Ad Invitatorium.
 
 
-[0794C] {#pl.78.0794c}
+[794C] {#pl.78.794c}
 Ad Invitatorium.
 Antiph. Regem martyrum Dominum venite adoremus. Ant. Quo progrederis sine filio, pater? Quo, sacerdos sancte, sine ministro properas? Psal. Beatus vir. Vers. Beatus Laurentius dixit. Ant. Noli me derelinquere, pater sancte, quia thesauros tuos jam expendi, quos tradidisti mihi. Psal. Quare 813 fremuerunt. Vers. Quid in me ergo displicuit paternitati tuae? Ant. Non ego te desero, fili, neque derelinquo, sed majora tibi debentur pro Christi fide certamina. Psalm. Domine, quid multip. Vers. Beatus Sixtus dixit. Vers. Gloria et honore.
 Responsoria unde supra.
@@ -1921,7 +1920,7 @@ Resp. Levita Laurentius bonum opus operatus est, qui per signum crucis caecos il
 ### In secundo nocturno.
 
 
-[0795A] {#pl.78.0795a}
+[795A] {#pl.78.795a}
 In secundo nocturno.
 Antiph. Beatus Laurentius orabat, dicens: Domine Jesu Christe, Deus de Deo, miserere mihi servo tuo. Psal. Cum invocarem. Vers. Quia accusatus non negavi nomen sanctum tuum, interrogatus te Christum confessus sum. Ant. Dixit Romanus ad beatum Laurentium: video ante te juvenem pulcherrimum; festina me baptizare. Psalm. Verba mea. Vers. Afferens autem urceum cum aqua, misit se ad pedes ejus. Ant. Beatus Laurentius dixit: Mea nox obscurum non habet, sed omnia in luce clarescunt. Psal. Domine, Dominus noster. Vers. Quia ipse Dominus novit, quia accusatus non negavi, interrogatus Christum confessus sum. Vers. Posuisti, Domine, super caput ejus.
 Responsoria unde supra.
@@ -1930,23 +1929,23 @@ Resp. Noli me derelinquere, pater sancte, quia thesauros tuos jam expendi. Non e
 ### In tertio nocturno.
 
 
-[0795B] {#pl.78.0795b}
+[795B] {#pl.78.795b}
 In tertio nocturno.
 Antiph. Strinxerunt corporis membra posita super craticulam; subjectis prunis insultat levita Christi. Psal. Domine, quis habitabit. Vers. Carnifices vero ministrabant carbones subtus cratem ferream. Ant. Igne me examinasti, et non est inventa in me iniquitas. Psal. Exaudi, Domine. Vers. Probasti, Domine, cor meum, et visitasti nocte. Ant. Interrogatus 814 te Dominum confessus sum. Assatus gratias ago. Psal. Domine, in virtute. Vers. Gratias tibi ago, Domine, quia januas tuas ingredi merui. Vers. Justum deduxit Dominus per vias rectas.
 
 
-[0795C] {#pl.78.0795c}
+[795C] {#pl.78.795c}
 Responsoria unde supra.
 Resp. O Hippolyte, si credis in Dominum Jesum Christum, et thesauros tibi ostendo, et vitam aeternam promitto. Vers. Dispersit dedit pauperibus, justitia ejus manet in saeculum saeculi. Et thesauros. Resp. Gaudeo plane, quia januas Christi tuas ingredi merui, quia accusatus non negavi, interrogatus Christum confessus sum, assatus gratias ago. Vers. Probasti, Domine, cor meum, et visitasti nocte. Assatus. Resp. Voluit esse hostia levita Laurentius, qui dum assaretur non negavit Dominum, et ideo inventus est sacrificium laudis. Vers. In craticula depositus Deum non negavit; et ad ignem applicatus Christum confessus. Et ideo. Resp. Hic est vir, qui non est derelictus a Deo, in die certaminis sui; et ipse conculcavit caput serpentis antiqui. Modo coronabitur, quia fideliter vicit in mandatis Domini. Vers. Iste est qui contempsit vitam mundi, et pervenit ad coelestia regna. Modo. Resp. Beatus Laurentius dixit: Ego me obtuli sacrificium Deo, in odorem suavitatis. Vers. Quoniam ad te orabo, Domine, mane exaudies vocem meam. Vers. Gratias tibi ago, Domine. Resp. Protector tuus ego sum, noli timere, dicit Dominus; cum transieris per ignem, non combureris, et flamma non comburet te, quia tenebo manum tuam. Vers. Liberasti, Domine, corpus meum a perditione, et a pressura flammae, quae circumdedit me. Et in medio ignis non aestuatus, quia tenebo. Resp. Beatus vir Laurentius, qui post aurum non abiit, nec speravit in thesauris pecuniae. Fecit enim mirabilia in vita sua. Vers. Hic est vere martyr, qui pro Christi nomine sanguinem suum fudit. Fecit.
 
 ### In matutinis Laudibus.
 
 
-[0795D] {#pl.78.0795d}
+[795D] {#pl.78.795d}
 In matutinis Laudibus.
 
 
-[0796A] {#pl.78.0796a}
+[796A] {#pl.78.796a}
 Antiph. Laurentius ingressus est martyr, et confessus est nomen Domini Jesu Christi. Ant. Gaudeo plane quia januas Christi ingredi merui. Ant. Laurentius bonum opus operatus est, qui per signum crucis caecos illuminavit. Ant. Probasti, Domine, cor meum, et visitasti nocte. Ant. Adhaesit anima mea post te, quia caro mea igne cremata est pro te, Deus meus. Ant. Misit Dominus Angelum suum, et liberavit me de medio ignis, et non sum aestuatus. Ant. Beatus Laurentius orabat dicens: gratias tibi ago, Domine, quia januas tuas ingredi merui. Ant. Accusatus non negavi nomen sanctum tuum. Interrogatus te Dominum confessus sum. Vers. Posuisti, Domine.
 
 ### In Evangelio.
@@ -1954,7 +1953,7 @@ In Evangelio.
 Antiph. In craticula sanctum Dominum non negavi, et ad ignem applicatus Christum confessus sum. Probasti cor meum, et visitasti nocte; igne me examinasti, et non est inventa in me iniquitas. Ant. Gratias tibi ago, Domine, quia januas tuas ingredi merui. Ant. Gratias ago Deo meo, quia hostia Christi effici merui. Assutus non negavi, et interrogatus Christum confessus sum. Ant. O Hippolyte, si credideris in Dominum Jesum Christum et thesauros tibi ostendo, et vitam aeternam promitto? Ant. Si quis mihi ministraverit, honorificabit eum Pater meus qui est in coelis, dicit Dominus. Ant. Volo, Pater, ut ubi ego sum, illic sit et minister meus.
 
 
-[0796B] {#pl.78.0796b}
+[796B] {#pl.78.796b}
 815
 In vigilia sancti Tiburtii martyris, ad Vesperas.
 Antiph. Inclytus martyr Tiburtius, cum nudatis plantis super prunas ferventes incederet, Fabiano praefecto dixit: Videtur mihi quod super roseos flores incedam, in nomine Domini mei Jesu Christi.
@@ -1970,7 +1969,7 @@ Antiph. Regem martyrum Dominum, venite adoremus.
 ### In primo nocturno.
 
 
-[0796C] {#pl.78.0796c}
+[796C] {#pl.78.796c}
 In primo nocturno.
 Antiph. Valerianus tradidit beato Hippolyto Laurentium, ut eum custodiret. Psal. Beatus vir qui non abiit. Ant. Vidit Hippolytus a beato Laurentio caecum illuminatum, statim credidit. Psal. Quare fremuerunt. Ant. Impositas [ Forte imposuit] manus Hippolytus super oculos caecorum, et sanabantur. Psal. Domine, quid multip. Vers. Gloria et honore.
 
@@ -1981,19 +1980,19 @@ Resp. Beatissimus Christi martyr Hippolytus, dum baptismi gratiam accepisset a b
 ### In secundo nocturno.
 
 
-[0796D] {#pl.78.0796d}
+[796D] {#pl.78.796d}
 In secundo nocturno.
 Ant. Decius Caesar vocavit Hippolytum, et interrogavit, corpora sanctorum pro quid rapuisset. Psal. Cum invocarem. Ant. Ingressus itaque Hippolytus in domum suam, dedit pacem omnibus. A militibus comprehensus ducebatur ad praesidem. Psal. Verba mea. Ant. Dum venisset Hippolytus in praesentiam Decii, subridens Decius dixit: Tu magus factus es, qui abstulisti corpus Laurentii. Psalm. Domine Dominus noster. Vers. Posuisti, Domine.
 
 
-[0797A] {#pl.78.0797a}
+[797A] {#pl.78.797a}
 Responsoria unde supra.
 Resp. Regressus itaque Hippolytus post diem tertuum, venit in domum suam, et dedit pacem omnibus servis suis, et communicavit de sacrificio altaris Laurentii martyris. Vers. Et posita mensa prius quam cibum sumeret, a militibus comprehensus pervenit ad praetoria. Et communicavit. Resp. Dum Hippolytus in domum suam convivia cibus [ Forte convivii cibos] poneret, missi a Decio milites tenuerunt eum, et adduxerunt ad Decium; quem videns Caesar subridens dixit: Nunquid tu magus effectus es, qui corpus Laurentii abstulisti. Vers. Decius dixit: Fruere mihi licite; esto noster amicus. Hippolytus dixit: Miles Christi ego sum, et ejus praecepta custodire 816 desidero. Quem videns. Resp. Expoliavit vestem Hippolytum Decius, qua induebatur in habitu Christiano, et dicit ei: Sacrifica diis et acquiesce praeceptis nostris, et vive militiae palmae. Vers. Gratias ago Deo meo, qui me confortavit in conspectu principum. Et dicit.
 
 ### In tertio nocturno.
 
 
-[0797B] {#pl.78.0797b}
+[797B] {#pl.78.797b}
 In tertio nocturno.
 Antiph. Respondit Hippolytus ad Decium, dicens: Non sum ego magus, nisi Christianus. Psal. Domine, quis habitabit. Ant. Quo audito, Decius, furore arreptus, jussit Hippolytum lapidibus obtundi. Psal. Exaudi, Domine. Ant. Exspoliavit Decius Hippolyto [vestem] qua induebatur in habitu Christiano. Psal. Domine, in virtute.
 
@@ -2004,25 +2003,25 @@ Resp. Oravit sanctus Hippolytus voce magna, et dixit: Gratias tibi ago, Domine m
 ### In Matutinis.
 
 
-[0797C] {#pl.78.0797c}
+[797C] {#pl.78.797c}
 In Matutinis.
 Antiph. Dixit Hippolytus ad Decium: Non me exspoliasti, sed magis vestisti. Ant. Praeses dixit ad Hippolytum: Factus es insipiens ut nuditatem tuam non crubescis [erubesceres]. Ant. Dixit Caesar ad Hippolytum: Nunc magus factus es. Respondens Hippolytus dixit ad Decium: Non sum ego magus, sed servus Domini mei Jesu Christi. Ant. Tunc Valerianus in conspectu Hippolyti, famulos illius martyrizare praecepit. Ant. Exemplum meretur fieri. Vers. Justum deduxit Dominus. [ Caeterae desunt in Ms. ]
 
 ### In Evangelio.
 
 
-[0797D] {#pl.78.0797d}
+[797D] {#pl.78.797d}
 In Evangelio.
 Antiph. Oravit sanctus Hippolytus voce magna, et dixit: Gratias tibi ago, Domine meus Jesu Christe, quia famulos meos in conspectu tuo pati video. Ant. Beatus Hippolytus obtulit se in conspectu Romuli, et voce clara dixit: Ego Christum confiteor. Ant. Hippolytus famulus Christi Dominum deprecabatur: Domine Jesu Christe, accipe spiritum meum. Ant. Audita est vox infantium et dicentium: Gloria in excelsis Deo, allel. Ant. Decius Caesar vocavit Hippolytum, et interrogavit, corpora sanctorum pro quid rapuisset. Ant. Ingressus itaque Hippolytus in domum suam, dedit pacem omnibus. Ant. A militibus comprehensus ducebatur ad Decium. Ant. Dum venisset Hippolytus in praesentiam Decii, subridens Decius dixit: Magus factus es, quia abstulisti corpus Laurentii.
 
 
-[0798A] {#pl.78.0798a}
+[798A] {#pl.78.798a}
 817
 Responsoria sive Antiphonae de Assumptione sanctae Mariae.
 Resp. Vidi speciosam sicut columbam ascendentem desuper rivos aquarum, cujus inaestimabilis odor erat nimis in vestimentis ejus. Et sicut dies verni circumdabant eam flores rosarum, et lilia convallium. Vers. Quae est ista quae ascendit per desertum sicut virgula fumi, ex aromatibus myrrhae et thuris? Et sicut. Resp. Sicut cedrus exaltata sum in Libano, et sicut cypressus in monte Sion; quasi myrrha electa dedi suavitatem odoris. Et sicut cinnamomum et balsamum aromatizans. Resp. Diffusa est gratia in labiis tuis, propterea benedixit te, Deus, in aeternum. Vers. Speciosa facta es et suavis in deliciis tuis. Propterea. Vers. Myrrha et gutta, et casia a vestimentis tuis, a domibus eburneis, ex quibus delectaverunt te filiae regum in honore tuo. Propterea. Resp. Veni, electa mea, et ponam in te thronum meum, quia concupivit Rex speciem tuam. Vers. Specie tua et pulchritudine tua, intende, prospere procede, et regna. Quia. Resp. Quae est ista quae processit sicut sol, et formosa tanquam Jerusalem? Viderunt eam filiae Sion, et beatam dixerunt, et reginae laudaverunt eam. Vers. Quae est ista, ut supra. Resp. Ista est speciosa inter filias Jerusalem. Sicut vidistis eam plenam charitatem et dilectionem [charitate et dilectione] in cubilibus et in hortis aromatum. Vers. Specie tua, ut supra. Resp. Beatam me dicent omnes generationes, quia fecit mihi Dominus magna qui potens est, et sanctum nomen ejus. Vers. Et misericordia ejus a progenie in progenies, timentibus eum. Resp. Ornatam in monilibus filiam Sion Dominus concupivit, et dicentes [videntes] eam filiae Sion, beatissimam praedicaverunt dicentes, unguentum effusum nomen tuum. Vers. Adfuit regina a dextris tuis in vestitu deaurato circumdata varietate. Resp. Haec est dies praeclara hodie, in qua beata virgo genitrix Christi Maria felici cursu migravit ad Christum. Et interroga . . . . [ Desunt duo verba in Ms. ] virginum obtinens principatum. Vers. Haec est beata virgo Maria ad cujus transitum apostoli praestaverunt obsequium. Et interroga. Resp. Gaude, Maria, ut supra. Vers. Gabrielem archangelum. Resp. Beata es, virgo Maria Dei genitrix, quae credidisti Dominum. Perfecta sunt in te quae dicta sunt tibi. Ecce exaltata es super choros angelorum, intercede pro nobis ad Dominum Deum nostrum. Vers. Ave, Maria, gratia plena, Dominus tecum. Inter cede. Resp. O quam pulchra et speciosa est Maria virgo Dei, quae de mundo migravit ad Christum; inter choros Virginum fulget sicut sol in virtute coelesti. Vers. Gaudent angeli, exsultant archangeli in Maria virgine. Quae. Resp. Beata et venerabilis. Vers. Benedicta tu in mulieribus. Resp. Beata es, Maria, quae non. Vers. Ave, Maria. Resp. Ista est Sion quam elegit Dominus in haereditatem sibi, haec requies mea in saeculum saeculi, hic habitabo, dicit Dominus.
 
 
-[0798D] {#pl.78.0798d}
+[798D] {#pl.78.798d}
 ( Deest linea in Ms. )
 Resp. Super salutem et omnem pulchritudinem dilecta es a Domino, et regina coelorum vocari digna es. Gaudet chorus angelorum consortes et concives nostri. Vers. Valde eam nobis oportet venerari quae nunc sancta [ Verbum deest in Ms. ] et intacta Virgo. Resp. Haec est Virgo sapiens, prudens et humilis, 818 quae in aula Regis enutriri meruit, propter quod et meruit vocari regina coelorum. Vers. Diffusa est, ut supra.
 
@@ -2033,7 +2032,7 @@ Antiph. Exaltata es, sancta Dei genitrix, super choros angelorum ad coelestia re
 ### In secundo nocturno.
 
 
-[0799A] {#pl.78.0799a}
+[799A] {#pl.78.799a}
 In secundo nocturno.
 Antiph. Specie tua et pulchritudine tua, intende prospere procede et regna. Psal. Eructavit. Ant. Adjuvabit eam Deus vultu suo, Deus in medio ejus non commovebitur. Psal. Deus noster refugium. Ant. Sicut laetantium omnium nostrum habitatio est in te, sancta Dei genitrix. Psal. Fundamenta.
 
@@ -2044,7 +2043,7 @@ Antiph. Gaude, Maria virgo, cunctas haereses sola interemisti in universo mundo.
 ### In Matutinis.
 
 
-[0799B] {#pl.78.0799b}
+[799B] {#pl.78.799b}
 In Matutinis.
 Antiph. Assumpta est Maria in coelo; gaudent angeli; laudantes benedicunt Dominum. Ant. Maria virgo assumpta est ad aetherem thalamum, in quo Rex regum stellato sedet solio. Ant. In odore unguentorum tuorum currimus; adolescentulae dilexerunt te nimis. Ant. Benedicta filia tu a Domino, quia per te fructum vitae communicavimus. Ant. Pulchra es et decora, filia Jerusalem, terribilis ut castrorum acies ordinata. Vers. Specie tua.
 
@@ -2055,7 +2054,7 @@ Antiph. Quae est ista quae ascendit sicut aurora consurgens, pulchra ut luna, el
 ### Antiphonae in Matutinis de sancto Symphoriano.
 
 
-[0800B] {#pl.78.0800b}
+[800B] {#pl.78.800b}
 Antiphonae in Matutinis de sancto Symphoriano.
 Antiph. Illustrabat enim eum coelestis sapientia, et spiritualibus gemmis ornata simplicitas. Ant. Resume constantiam, fili, timere non possumus mortem, quae sine dubio perducit ad vitam, allel. Ant. Sursum corda, suspende, fili, aspice illum qui regnat in coelis. Ant. Symphorianus traditus ad coronam martyrii, beata mater sua, votum vovit Deo. Ant. Tu vir Symphoriane, mentem el oculos tuos ad astra suspende, alleluia, alleluia. Ant. In tormenta fortis inventus in infantia meruit coronam de manu Domini. Ant. Beata Augusta de muro sedulo orabat dicens: Domine Deus, respice filium meum, quia Judaei amputaverunt caput ejus.
 
@@ -2066,7 +2065,7 @@ Antiph. Sanctus Symphorianus extra murum auctus et apertus se reproferatus voto 
 ### In Evangelio.
 
 
-[0800C] {#pl.78.0800c}
+[800C] {#pl.78.800c}
 In Evangelio.
 Antiph. Exclamavit Artemius: Verus Deus unus est, per quem daemonia ejiciuntur. Ant. Apparuit angelus Domini Marcellino presbytero orante nudo, et induit eum vestimentis suis, et dixit ei: Sequere me, ubi Petrus erat exorcista, alleluia.
 
@@ -2074,7 +2073,7 @@ Antiph. Exclamavit Artemius: Verus Deus unus est, per quem daemonia ejiciuntur. 
 De Martyrio sancti Joannis.--In vigilia, ad Vesperas.
 
 
-[0800D] {#pl.78.0800d}
+[800D] {#pl.78.800d}
 Vers. Justum deduxit Dominus.
 
 ### Ad Invitatorium.
@@ -2088,21 +2087,21 @@ Resp. Misit Herodes rex manus, ac tenuit Joannem, et vinxit eum in carcerem, qui
 ### In matutinis Laudibus.
 
 
-[0801C] {#pl.78.0801c}
+[801C] {#pl.78.801c}
 In matutinis Laudibus.
 Antiph. Interrogatus Joannes ab Herode dicens: Si licitum est fratris conjugem accipere? Ant. Dicebat enim regi Joannes Baptista: Non licet tibi habere uxorem fratris tui. Ant. Arguebat Herodem Joannes propter Herodiadem, quam tulerat fratri suo Philippo uxorem. Ant. Herodes enim tenuit et ligavit Joannem, et posuit in carcerem propter Herodiadem. Ant. Petiit puella caput Joannis in disco; quo accepto, dedit matri suae. Ant. Da mihi in disco caput Joannis Baptistae. Et contristatus est rex propter juramentum. Ant. Domine mi rex, da mihi in disco caput Joannis Baptistae. Ant. Major prophetis, et minor angelis, qui praeparavit corda fidelium. Ant. In medio carceris stans beatus Joannes, voce magna clamavit et dixit: Domine Deus meus, in te commendo spiritum meum. Ant. Contristatus est rex propter juramentum, et propter simul discumbentes noluit eam contristari; caput Joannis jussit afferre. Ant. Puellae saltanti imperavit mater: Nihil aliud petas, nisi caput Joannis. Ant. Herodes funestus praecipit interficere, et amputari jussit caput Joannis in carcere. Ant. Misso Herodes spiculatore, praecepit amputari caput Joannis in carcere; quo audito discipuli ejus venerunt, et tulerunt corpus ejus, et posuerunt illud in monumento.
 
 ### In die ad Vesperas.
 
 
-[0801D] {#pl.78.0801d}
+[801D] {#pl.78.801d}
 In die ad Vesperas.
 Antiph. In memoria aeterna erit justus; ab auditione mala non timebit. Psal. Beatus vir qui timet. Ant. Collocet eum Dominus cum principibus populi sui. Psal. Laudate, pueri. Ant. Dirupisti, Domine, vincula mea. Psal. Credidi propter quod. Ant. Paravi lucernam Christo meo. Inimicos ejus induam confusione. Psal. Memento. Ant. Educ de carcere animam ad confitendum nomini tuo, Domine. Psal. Voce mea ad Dominum.
 
 ### In Evangelio.
 
 
-[0802A] {#pl.78.0802a}
+[802A] {#pl.78.802a}
 In Evangelio.
 Accedentes sancti Joannis Baptistae [discipuli] tulerunt corpus ejus, et sepelierunt illud. Ant. Herodes enim tenuit, ut supra. Ant. Puellae saltanti. Ant. Domine mi rex Israel. Ant. Arguebat Herodem. Ant. Da mihi in disco. Vers. Posuisti, Domine. Ant. Tenens spiculator gladium in manibus, tertio ictu percussit caput Joannis, et amputare non potuit.
 
@@ -2112,7 +2111,7 @@ Antiph. Sub tua protectione confugimus, ubi infirmi acceperunt virtutem; et prop
 Responsoria unde supra.
 
 
-[0802B] {#pl.78.0802b}
+[802B] {#pl.78.802b}
 Resp. Hodie nata est beata virgo Maria ex progenie David, per quam salus mundi apparuit, cujus vita gloriosa lucem dedit saeculo. Vers. Beatissimae virginis Mariae nativitatem devotissime celebremus. 822 Resp. Beatissimae virginis Mariae nativitatem devotissime celebremus, ut ipsa pro nobis intercedat ad Dominum Jesum Christum. Vers. Hodie nata est virgo Maria ex progenie David. Resp. Gloriosae virginis Mariae ortum dignissimum recolentes, cujus Dominus humilitatem respiciens, angelo nuntiante, concepit Redemptorem mundi. Vers. Beatissimae virginis Mariae. Resp. Nativitas tua, Dei genitrix Virgo, gaudium annuntiavit universo mundo. Ex te enim ortus est sol justitiae Christus Deus noster. Exsolvens maledictionem, dedit Benedictionem; et confundens mortem, donavit nobis vitam sempiternam.
 
 ### Antiphonae in matutinis Laudibus.
@@ -2122,7 +2121,7 @@ Antiph. Nativitas virginis Mariae ortae de tribu Juda, clara ex stirpe David. An
 ### In Evangelio.
 
 
-[0802C] {#pl.78.0802c}
+[802C] {#pl.78.802c}
 In Evangelio.
 Antiph. Nativitatem hodiernam perpetuae virginis genitricis Dei Mariae solemnitatem celebremus, [qua] quam celsitudo throni processit, allel. Ant. Nativitas tua, Dei genitrix Virgo, gaudium annuntiavit universo mundo; ex te enim ortus est sol justitiae Christus Deus noster. Exsolvens maledictionem, dedit Benedictionem, et confundens mortem donavit nobis vitam sempiternam.
 
@@ -2130,7 +2129,7 @@ Antiph. Nativitatem hodiernam perpetuae virginis genitricis Dei Mariae solemnita
 Responsoria sive Antiphonae in vigilia sancti Hermetis.
 
 
-[0802D] {#pl.78.0802d}
+[802D] {#pl.78.802d}
 Resp. Ego praefecturam non perdidi, sed mutavi. Nam dignitas terrena aut tollitur, aut mutatur; dignitas vero coelestis aeterna est et persistit. Vers. Domine Deus meus Hermes, respice praefecturam tuam, et respice patrimonium tuum. Tua domus ornata est. Dignitas. Resp. Domine Jesu Christe, qui me in cathedra apostoli tui sedere fecisti, praesta mihi ut mittas angelum tuum, qui me hodie vespertino tempore perducat ad famulum tuum Hermen. Vers. Et iterum matutino hic revocet nemine sentiente donec aggrediar. Ad famulum.
 ( Desunt sex lineae in Ms. )
 
@@ -2139,7 +2138,7 @@ In matutinis Laudibus.
 Ego praefecturam non perdidi, sed mutavi in nomine Domini. Ant. Domine Deus meus Hermes praefecturam tuam tuae domus ornatum. Ant. Sanctus Alexander qui tenetur in vinculis, hic me docuit praecepta tua, Domine. Ant. Expansis manibus orabat ad Dominum, ut eum eriperet de inimicis. Ant. Dignitas vero coelestis aeternae sublimitatis subsistit.
 
 
-[0803A] {#pl.78.0803a}
+[803A] {#pl.78.803a}
 823
 In Evangelio.
 Antiph. Domine Jesu Christe, qui me in cathedra apostoli tui sedere fecisti, praesta mihi ut mittas angelum tuum, qui me hodie vespertino tempore perducat ad famulum tuum Hermen.
@@ -2157,7 +2156,7 @@ Resp. Dulce lignum, dulcem clavum, dulce pondus sustinuit, quae digna fuit porta
 ### In Matutinis.
 
 
-[0803C] {#pl.78.0803c}
+[803C] {#pl.78.803c}
 In Matutinis.
 Antiph. Helena Constantini mater, ut supra. Ant. Helena desiderio plena orabat cum lacrymis dicens: Tu, Domine, ostende lignum in quo salus nostra fuit suspensa, allel., allel. Ant. Tunc praecepit omnes igne cremari; at illi tenentes tradiderunt Judam. Ant. Helena sancta dixit ad Judam: Comple desiderium meum, et vive super terram, ut ostendas mihi super terram qui dicitur Calvariae locum, ubi absconditum est pretiosum lignum dominicum, alleluia. Ant. Mors et vita appositae sunt tibi, vide, ostende mihi crucem Christi.
 
@@ -2166,7 +2165,7 @@ In Evangelio.
 Antiph. Cumque ascendisset Judas de lacu, perrexit ad locum, ubi jacebat sancta crux, alleluia. Ant. Orabat Judas, Deus Deus meus, ostende mihi lignum sanctae crucis, alleluia. Ant. Cum orasset Judas, commotus est lacus ille, in quo sancta crux jacebat, alleluia. Ant. Ecce crucem Domini, fugite, partes adversae. Vicit Leo de tribu Juda, radix David, alleluia.
 
 
-[0803D] {#pl.78.0803d}
+[803D] {#pl.78.803d}
 ( Desunt quatuor lineae in Ms. )
 824
 Idem Antiph. unde supra.
@@ -2175,18 +2174,18 @@ Antiph. O magnum pietatis opus! mors mortua tunc est, quando in hoc ligno mortua
 ### De sancto Mauritio.--Antiphonae in matutinis Laudibus.
 
 
-[0804B] {#pl.78.0804b}
+[804B] {#pl.78.804b}
 De sancto Mauritio.--Antiphonae in matutinis Laudibus.
 Antiph. Sanctus Mauritius legionem sanctam praemonuit, ut ad coelestia regna properarent. Beatus Exuperius miles, Candidus et Victor, junctis meritis, se sociaverunt. Ant. Sancta legio Auganensium [Agaunensium] martyrum, dum resisteret adversariis, sacro duce Mauritio interveniente, immortalitatis compendium acquisierant. Ant. Pretiosa sunt Thebaeorum martyrum vulnerata [vulnera] sancti Mauritii cum sociis suis, qui sub Maximiano mortem decreverunt suscipere. Ant. Ecce factus est sacer ille Auganensium [Agaunensium] locus, per suffragia sanctorum salus praesentium, praesidium futurorum. Ant. Sanctorum corpora sacri sanguinis unda perfudit, pretiosorum martyrum societas consecravit. Quod novit Redonus, in pugnando refugit. Ant. Flagrabat in beatissimis martyribus gloriosus odor, quia trucidati ferro, collis submissis, a Maximiano perempti sunt, quos multitudo angelorum cum gaudio suscepit. Ant. Triumphant sancti martyres Christi, qui sub Maximiano mortem decreverunt suscipere, et cum sancto Mauritio regna coelestia acceperunt.
 
 
-[0804C] {#pl.78.0804c}
+[804C] {#pl.78.804c}
 825
 In natali sanctorum Cosmae et Damiani.
 Antiph. Cosmas et Damianus, Artimus, Leontius, Euprepius; hi quinque fratres a Deo coronati sunt.
 
 
-[0804D] {#pl.78.0804d}
+[804D] {#pl.78.804d}
 ( Deest linea in Ms. )
 
 ### Antiphonae et Responsoria.--In vigilia sancti Michaelis, ad Vesperas.
@@ -2199,14 +2198,14 @@ Ad Invitatorium.
 Antiph. Regem archangelorum Dominum venite adoremus. Ant. Stetit angelus super aram templi, habens thuribulum aureum in manu sua. Psal. In Domino confido. Ant. Ascendit fumus aromatum in conspectu Domini, de manu angeli. Psal. Domine quis habitabit. Ant. Michael archangelus venit in adjutorium populo Dei. Psal. Afferte. Vers. Stetit angelus.
 
 
-[0805A] {#pl.78.0805a}
+[805A] {#pl.78.805a}
 Responsoria unde supra.
 Resp. Factum est silentium in coelo, cum committeret bellum draco cum Michael archangelo: et audita est vox millia millium dicentium: Salus, honor et virtus omnipotenti Deo. Vers. Millia millium ministrabant ei, et decies millies centena millia assistebant ei. Resp. Stetit angelus super aram templi, habens thuribulum aureum in manu sua, et data sunt ei incensa multa, et ascendit fumus aromatum in conspectu Domini, de manu angeli. Vers. In conspectu angelorum psallam tibi, adorabo ad templum sanctum tuum, et confitebor nomini tuo. Et ascendit. Resp. In conspectu angelorum nolite metuere; vos enim in cordibus vestris adorate et timete Dominum; angelus enim ejus vobiscum est. Vers. Stetit angelus juxta aram templi, habens thuribulum aureum in manu sua. Resp. In conspectu angelorum psallam tibi, et adorabo ad templum sanctum tuum, et confitebor nomini tuo. Vers. Angelus qui fuit cum Jacob, ipse sit mecum in terra perigrinationis meae. Et benedixit vias meas Deus meus. Et adorabo.
 
 ### In secundo nocturno.
 
 
-[0805B] {#pl.78.0805b}
+[805B] {#pl.78.805b}
 In secundo nocturno.
 Antiph. Michael praepositus paradisi, quem honorificat angelorum civis. Psal. Magnus Dominus. Ant. Gloriosus apparuisti in conspectu Domini; propterea decorem induit te Dominus. Psal. Te decet Hymnus. Ant. Angelus archangelus Michael Dei nuntius de animabus justis, allel. Psal. Quam dilecta. Vers. Ascendit fumus aromatum.
 Responsoria unde supra.
@@ -2215,7 +2214,7 @@ Resp. Hic est Michael archangelus princeps militiae angelorum, cujus honor praes
 ### In tertio nocturno.
 
 
-[0805C] {#pl.78.0805c}
+[805C] {#pl.78.805c}
 In tertio nocturno.
 Antiph. Concussum est mare, et contremuit terra, ubi archangelus Michael descendebat de coelo. Psal. Fundamenta. Ant. Laudemus Dominum quem laudant angeli, quem cherubim et seraphim: Sanctus, Sanctus, Sanctus proclamant. Psal. Cantate 1. Ant. Data sunt ei incensa multa, ut adoleret ea ante altare aureum, quod est ante oculos Domini. Psal. Benedic, anima. Vers. Gloriosus apparuisti in conspectu Domini.
 Responsoria unde supra.
@@ -2224,7 +2223,7 @@ Resp. Audivi vocem in coelo angelorum, ut supra. Vers. Vidi angelum Dei fortem. 
 ### Antiphonae in matutinis Laudibus.
 
 
-[0806A] {#pl.78.0806a}
+[806A] {#pl.78.806a}
 Antiphonae in matutinis Laudibus.
 Antiph. Dum praeliaretur Michael archangelus cum dracone antiquo, dedit ei Dominus victoriam sempiternam. Ant. Cum committeret bellum draco cum Michael archangelo, audita est vox millia millium dicentium: Salus Deo nostro. Ant. Archangele Michael, constitui te principem super omnes animas suscipiendas. Ant. Angeli Domini, Dominum benedicite in aeternum. Ant. Angeli, archangeli, throni, et dominationes, principatus et potestates, virtutes coelorum, laudate Dominum de coelis, alleluia.
 
@@ -2232,7 +2231,7 @@ Antiph. Dum praeliaretur Michael archangelus cum dracone antiquo, dedit ei Domin
 In Evangelio.
 
 
-[0806B] {#pl.78.0806b}
+[806B] {#pl.78.806b}
 Antiph. Factum est silentium in coelo, dum draco committeret bellum, et Michael pugnavit cum eo, et fecit victoriam, allel. Ant. Michael, Gabriel, cherubim, et seraphim, qui non cessant clamare quotidie: Dignus es, Domine, accipere gloriam, alleluia. Ant. Angeli et omnes virtutes, laudate Dominum. Ant. Hic est praepositus paradisi archangelus Michael. Non dimittit animas, donec assignet eas ante tribunal Christi.
 ( Deest. linea in Ms. )
 Antiph. Justus ut palma florebit. Praesulis summi ac doctoris egregii.
@@ -2242,18 +2241,18 @@ Antiph. Justus ut palma florebit. Praesulis summi ac doctoris egregii.
 ### Antiphonae et Responsoria de sancto Dionysio cum sociis suis.--In Vigilia, ad Vesperas.
 
 
-[0807A] {#pl.78.0807a}
+[807A] {#pl.78.807a}
 Antiphonae et Responsoria de sancto Dionysio cum sociis suis.--In Vigilia, ad Vesperas.
 Antiph. Sanctus Dionysius, qui, tradente beato Clemente Petri apostoli successore, verbi divini semina 828 gentibus parturienda susceperat. Psal. Beatus vir qui non. Ant. Quo amplius gentilitatis fervere cognovit errorem, illuc intrepidus et calore fidei flammatus accessit. Ad Parisios, Domino ducente, pervenit. Psal. Quare fremuerunt. Ant. Non veritus incredulae gentis experiri feritatem, quia virtutem suam praeteritarum poenarum recordatio roborabat. Psal. Domine, quid. Vers. Laetamini in Domino. Resp. Post passionem Domini in universis gentibus praedicatio profutura successit; ita ut fide crescente multi mererentur fieri confessores, quos catholica postmodum gaudet Ecclesia meruisse martyres. Vers. Qui cum imminere suas cernerent passiones, quae Domino Jesu Christo donante didicerant, repleti Spiritus sancti gratia, docuerunt. Postmodum. Vers. Beatus Dionysius divini verbi semina gentibus tradente Clemente profutura successit. Resp. Gratias tibi, Domine, qui infestantis inimici jacula probationem fidelium tuorum praestitisti esse, et non vulnera, et talem tuis martyribus tribuis pro labore mercedem, ut nullum tuorum fuisse gaudeat hostis imbellem. Vers. Justorum autem animae. Resp. Beatissimus Dionysius Christi martyr tradente beato Clemente parturienda gentibus semina divina suscepit. Et quo amplius gentilitatis errorem fervere cognovit, illuc intrepidus et virtute fidei armatus advenit. Vers. Et Parisios Domino ducente pervenit, non veritus incredulae gentis expetere feritatem. Illic intrepidus.
 
 ### In secundo nocturno.
 
 
-[0807B] {#pl.78.0807b}
+[807B] {#pl.78.807b}
 In secundo nocturno.
 
 
-[0807C] {#pl.78.0807c}
+[807C] {#pl.78.807c}
 Antiph. Tunc memorata civitas et conventu Germanorum et nobilitate pollebat, quia aura salubris, aere jucunda, fluminibus fecunda, terris arboribus nemorosa uberrima. Psal. Cum invocarem. Ant. Hunc ergo locum Dei famulus elegit exspectando. Psal. Verba mea. Ant. Tantas per illum Dominus dignabatur exercere virtutes, ut rebellium corda non minus miraculis quam praedicationibus obtineret. Psal. Domine, Dominus noster. Vers. Exsultate justi in Domino.
 
 ### Responsoria.
@@ -2263,14 +2262,14 @@ Resp. Adest namque beati Dionysii sacratissima dies, in qua triumphans agonem ex
 ### In tertio nocturno.
 
 
-[0807D] {#pl.78.0807d}
+[807D] {#pl.78.807d}
 In tertio nocturno.
 Antiph. Ecclesia illis necdum in locis erat. Populus ille novam construxit, in qua officia servientium clericorum ex more constituit, probatasque personas honore secundi ordinis ampliavit. Psal. In Domino confido. Ant. Miroque modo 829 inermi viro non valebat plebs armata resistere. Psal. Domine, quis habitabit. Ant. Cinctus ergo fide, et misericordiam anteponens, paulatim sociabat Deo, quos diabolo subtrahebat. Psal. Domine, in virtute. Vers. Posuisti, Domine.
 
 ### Responsoria.
 
 
-[0808A] {#pl.78.0808a}
+[808A] {#pl.78.808a}
 Responsoria.
 Resp. Tantas per illum Dominus dignabatur exercere virtutes, ut rebellium corda non minus miraculis quam praedicationibus obtineret. Vers. Miroque modo inermi viro non valebat plebs armata resistere. Quam praedicationibus. Resp. Isti sunt viri sancti. 32 Require in apostolor. Resp. Beatus Dionysius, Rusticus et Eleutherius, in hac ergo fidei pertinacia permanentes, reddentes terrae corpora, animas coelo cum gaudio intulerunt. Vers. Tali namque ad Dominum meruerunt professione migrare, ut amputatis capitibus adhuc putaretur lingua palpitans Dominum confiteri.
 
@@ -2281,18 +2280,18 @@ Antiph. Hi sancti viri a beati Dionysii nunquam sustinuerunt abesse praesentia, 
 ### In Evangelio.
 
 
-[0808B] {#pl.78.0808b}
+[808B] {#pl.78.808b}
 In Evangelio.
 Antiph. Adest namque beati Dionysii sacratissima dies, in qua triumphans agonem explevit, et coronam victoriae accipere meruit de manu Domini. Ant. O beate Dionysi, magna est fides tua. Intercede pro nobis ad Dominum Deum nostrum. Ant. Metuentes igitur percussores, ne conversi populi Christiani sanctorum corpora sibi ad patrocinium tumularent. Ant. Tunc matrona quaedam, quae licet paganorum implicata teneretur errore, conversione se desiderare facere aliquid cogitans Domino placitura. Ant. Usa subtilitate consilii ad convivium postulabat percussores, et dum copiam ablata humanitatis extendit a memoria eorum quae susceperunt agenda discurrit Ant. Sanctum Dionysium cum sociis suis contra incredulos dimicantem Parisiis repererunt. Ant. Deus omnipotens, qui electis tuis in agone certantibus gloriae coronam largiris, et sortitis praemium regni coelestis tradidisti, inter quos athleta tuus Dionysius atque beatissimus Eleutherius seu Rusticus in tua confessione palma martyrii consecrasti, praesta, Redemptor mundi, ut si meritis non valemus, per eorum suffragia veniam consequamur.
 
 ### Antiphonae et Responsoria in vigilia sanctorum martyrum Crispini et Crispiniani.
 
 
-[0808C] {#pl.78.0808c}
+[808C] {#pl.78.808c}
 Antiphonae et Responsoria in vigilia sanctorum martyrum Crispini et Crispiniani.
 
 
-[0808D] {#pl.78.0808d}
+[808D] {#pl.78.808d}
 Antiph. Oriundi sunt Romae sancti Dei Crispinus 830 et Crispinianus. In Galliam devoti venerunt, et sub Maximiano crudeli examinatione certaverunt. Psal. Beatus vir qui non. Ant. Sancti martyres in Oratione dixerunt: Potens es, Domine, ab impiis liberare tormentis, et ab hoc igne illaesos educere. Psal. Quare fremuerunt. Ant. Martyres sancti inter acerrimos dolores spe gaudentes in tribulatione orabant Dominum, et dicebant: Judica, Domine, judicium nostrum, et libera nos ab homine iniquo et doloso. Psal. Domine, quid.
 
 ### Responsoria.
@@ -2302,21 +2301,21 @@ Resp. Oriundi sunt Romae sancti Dei Crispinus et Crispinianus; in Galliam devoti
 ### In secundo nocturno.
 
 
-[0809A] {#pl.78.0809a}
+[809A] {#pl.78.809a}
 In secundo nocturno.
 Antiph. Quibus haec orantibus, exsiliens gutta plumbi ferventis in oculum Rictiovari, gravi illum dolore crucians excaecavit afflictum. Psal. Cum invocarem. Ant. Mox, oratione finita, reduxit eos pariter angelus Domini sine dolore ab igne. Psal. Verba mea. Ant. O mirum divinae aequitatis judicium, ut qui multos martyres per ignem peremit ad coelestia properantes, ipse in igne vitam finivit, et ad ignem aeternum cruciatus pervenit. Psal. Domine Dominus noster.
 
 ### Responsoria.
 
 
-[0809B] {#pl.78.0809b}
+[809B] {#pl.78.809b}
 Responsoria.
 Resp. Cum essent in tormentis martyres Christi Crispinus et Crispinianus, coelestia contemplantes dicebant: Adjuva nos, Domine, ut perficiamus opus tuum sine macula. Vers. Respice in servos tuos, et in opera tua, Domine, et adjuva nos. Ut perficiamus. Resp. Judica, Domine, judicium nostrum, et libera nos ab homine iniquo. Tunc illis orantibus exsilierunt sudes de ungulis eorum, et ministros percutientes interfecerunt illos. Vers. Martyres inter acerrimos dolores spe gaudentes, in tribulatione patientes. Tunc. Resp. Sancti martyres in Oratione dixerunt: Potens es, Domine, ab impiis liberare tormentis, et ab hoc igne illaesos educere. Vers. Mox Oratione finita eduxit eos angelus Domini sine dolore ab igne. Et ab hoc.
 
 ### Antiphonae in tertio nocturno.
 
 
-[0809C] {#pl.78.0809c}
+[809C] {#pl.78.809c}
 Antiphonae in tertio nocturno.
 Antiph. Impius Maximianus jussit eos ambos capite truncari. Psal. Exaudi, Domine, justitiam. Ant. Qui juxta [ Forte quibus jussu] regis amputata sunt capita, amborum pretiosa in conspectu Domini mors sanctorum. Psal. Domine, in virtute. Ant. Relicta sancta corpora Crispini et Crispiniani, quae Christo custodiente permanserunt intacta. Psal. Benedicam Dominum.
 831
@@ -2326,21 +2325,21 @@ Resp. O mirum divinae aequitatis judicium, ut qui multos martyres per ignem pere
 ### Antiphonae in matutinis Laudibus.
 
 
-[0809D] {#pl.78.0809d}
+[809D] {#pl.78.809d}
 Antiphonae in matutinis Laudibus.
 Antiph. Sancti vero martyres Crispinus et Crispinianus audacter regi impio responderunt, dicentes: Pro Christi amore nos venisse fatemur, qui est verus Deus in Trinitate unus, cui servimus in fide ac dilectione devoti. Ant. Beatissimi martyres responderunt Maximiano, dicentes: Honores quos polliceris nobis dare, tuis dona; nobis vivere Christus est, et mori lucrum. Ant. Cum essent in tormentis martyres Christi, coelestia contemplantes dicebant: Adjuva nos, Domine, ut perficiamus opus tuum sine macula. Ant. Beata et gloriosa mors sanctorum, qui deambulabant in flammarum incendia, decantabant hymnum dicentes: Adjuva nos, Deus salutaris noster. Ant. Orabant sancti martyres dicentes: Gratias tibi agimus, Domine, qui nos de hoc saeculo eripiens ad te venire praecipis.
 
 ### In Evangelio.
 
 
-[0810A] {#pl.78.0810a}
+[810A] {#pl.78.810a}
 In Evangelio.
 Antiph. Sancti Dei Crispinus et Crispinianus submissa colla percussoribus tradiderunt, animas sanctas Creatori Domino reddiderunt. Et ideo coronantur et accipiunt palmam, et vivunt in aeternum. Ant. Isti sunt sancti Dei Crispinus et Crispinianus nobili progenie rebusque ditati. Egressi sunt Roma propter amorem Christi. Reliquerunt omnia, secuti sunt Dominum, et pervenerunt ad praemia regni, quae promisit Dominus diligentibus se. Ant. Angelica admonitione sepelierunt corpora sanctorum cum gaudio, ubi populus hodie adorat Majestatem Dei. Ant. Ad locum properat senex, ubi sancti martyres decollati jacebant. Ant. Oblatus est a parentibus puer variis infirmitatibus caecus, surdus, mutus, et claudus, quae largiente Christo martyrum precibus recepit.
 
 ### In vigilia sancti Quintini.--Antiphonae in matutinis Laudibus.
 
 
-[0810B] {#pl.78.0810b}
+[810B] {#pl.78.810b}
 In vigilia sancti Quintini.--Antiphonae in matutinis Laudibus.
 Antiph. Sanctus vir Quintinus cum beato Lucio ab urbe Roma se in hanc transtulerunt regionem. Ant. Cumque pervenissent ad loca municipii, quae Augusta Veremandorum nuncupatur. Ant. Tunc Rictiovarus furore plenus, jussit cum tendi et quaternionibus caedi. Ant. Beatus Quintinus orabat dicens: Domine Deus, miserere mei servi tui. Ant. Et cum vidisset, cervices suas percussoribus obtulit, dicens: Facite nunc quod vobis praeceptum est.
 
@@ -2351,7 +2350,7 @@ Antiph. Et vox de coelo dicens: Quintine, famule meus, veni, accipe coronam quam
 ### Antiphonae et Responsoria in vigilia omnium sanctorum.--Ad Invitatorium.
 
 
-[0810C] {#pl.78.0810c}
+[810C] {#pl.78.810c}
 Antiphonae et Responsoria in vigilia omnium sanctorum.--Ad Invitatorium.
 Antiph. Praeoccupemus faciem Domini in confessione sanctorum.
 
@@ -2370,7 +2369,7 @@ Antiph. In omnem terram. Psal. Coeli enarrant. Ant. Clamaverunt. Psal. Benedicam
 ### Responsoria.
 
 
-[0810D] {#pl.78.0810d}
+[810D] {#pl.78.810d}
 Responsoria.
 Resp. Fuerunt sine querela. Vers. Tradiderunt corpora. Resp. O veneranda martyrum. Vers. Isti sunt qui venerunt. Isti sunt viri sancti. Vers. Sancti per fidem.
 
@@ -2386,7 +2385,7 @@ Resp. Quinque prudentes. Vers. Tunc surrexerunt. Resp. Sancti mei. Vers. Venite,
 Antiphonae in matutinis Laudibus.
 
 
-[0811A] {#pl.78.0811a}
+[811A] {#pl.78.811a}
 Antiph. Post partum virgo. Ant. Justi autem. Ant. Vos qui secuti estis. Ant. Spiritus et animae. Ant. Angeli, archangeli. Capit. Benedictio et claritas. Vers. Laetamini in Domino.
 
 ### In Evangelio.
@@ -2396,7 +2395,7 @@ Responsoria unde supra.
 Resp. In patre manet. Vers. Tanquam sponsus. Resp. In conspectu angelorum. Vers. Angelus qui fuit. Resp. Beata es, Virgo. Vers. Ave, Maria. Resp. Inter natos. Vers. Fuit homo.
 
 
-[0811B] {#pl.78.0811b}
+[811B] {#pl.78.811b}
 833
 In secundo nocturno.
 Antiph. Inter natos. Psal. Domine, in virtute. Ant. Vos amici mei. Psal. Eructavit. Ant. Dabo sanctis. Psal. Omnes gentes. Vers. Exsultent justi.
@@ -2417,7 +2416,7 @@ Resp. Sacerdotes ejus. Vers. Illuc producam. Resp. Audivi vocem. Vers. Media aut
 In Matutinis.
 
 
-[0811C] {#pl.78.0811c}
+[811C] {#pl.78.811c}
 Angeli, archangeli. Ant. Vos qui secuti estis. Ant. Sacerdotes Dei. Ant. Prudentes virgines. Ant. Fulgebunt justi.
 
 ### In Evangelio.
@@ -2437,14 +2436,14 @@ In primo nocturno.
 Antiph. Martinus adhuc catechumenus hac me veste contexit. Psal. Beatus vir. Ant. Sanctae Trinitatis fidem Martinus confessus est, baptismi gratiam percepit. Psal. Quare fremuerunt. Ant. Ego signo crucis non clypeo protectus aut galea, hostium cuneos penetrabo securus. Psal. Domine, quid multiplicati sunt. Vers. Voce mea.
 
 
-[0811D] {#pl.78.0811d}
+[811D] {#pl.78.811d}
 Responsoria unde supra.
 Resp. Hic est Martinus electus Dei pontifex, cui Dominus post apostolos tantam gratiam conferre dignatus est, ut in virtute Trinitatis Deificae mereretur fieri trium mortuorum suscitator magnificus. Vers. Sanctae Trinitatis fidem Martinus confessus est. Ut trium. Vers. Iste homo ab adolescentia sua partim meruit infirmos curare, dedit illi Dominus gratiam. Ut. Resp. Domine, si adhuc populo tuo sum necessarius, non recuso subire propter eos labores. Fiat voluntas tua. Vers. Bonum certamen certavi, cursum consummavi, fidem servavi. Fiat. Vers. Oculis ac manibus in coelum semper intentus invictum ab Oratione spiritum non relaxabat. Fiat. Resp. O Beatum virum Martinum antistitem, qui nec mori timuit, nec vivere recusavit. Vers. Domine, si adhuc populo tuo sum necessarius, non recuso laborem; fiat voluntas tua. Qui nec.
 
 ### In secundo nocturno.
 
 
-[0812A] {#pl.78.0812a}
+[812A] {#pl.78.812a}
 In secundo nocturno.
 Confido in Domino, quod filia mea precibus tuis reddenda sit sanitati. Psal. Cum invocarem. 834 Ant. Tetradius, cognita Dei virtute, ad baptismi gratiam pervenit. Psal. Verba mea. Ant. O ineffabilem virum, per quem nobis tanta miracula coruscant. Psal. Domine, Dominus noster. Vers. Gloria et honore.
 Responsoria unde supra.
@@ -2453,54 +2452,54 @@ Resp. Oculis ac manibus in coelum semper intentus, invictum ab Oratione spiritum
 ### In tertio nocturno.
 
 
-[0812B] {#pl.78.0812b}
+[812B] {#pl.78.812b}
 In tertio nocturno.
 Antiph. Dominus Jesus Christus non se inquit purpuratum, nec diademate renitentem se venturum esse praedixit. Psal. In Domino confido. Ant. Sacerdos Dei, Martine, pastor egregie, ora pro nobis Dominum. Psal. Domine, quis. Ant. Sacerdos Dei Martine, aperti sunt tibi coeli, et regnum Patris mei. Psal. Domine, in virtute tua. Justum deduxit Dominus. Vers. Posuisti, Domine.
 
 
-[0812C] {#pl.78.0812c}
+[812C] {#pl.78.812c}
 Responsoria unde supra.
 Resp. O beatum virum, in cujus transitu sanctorum canit numerus, angelorum exsultat chorus, omniumque coelestium virtutum occurrit psallentium exercitus. Vers. Ecclesia Domini virtutum roboratur, sacerdotes revelatione glorificant, quem Michael assumpsit cum angelis. Virtutum. Resp. Martinus Abrahae sinu laetus excipitur. Martinus hic pauper et modicus, coelum dives ingreditur; Hymnis coelestibus honoratur. Vers. Oculis ac manibus, ut supra. Vers. Martinus episcopus migravit a saeculo, vivit in Christo gemma sacerdotum. Hymnis. Resp. Ora pro nobis, beate Martine, ut digni efficiamur promissione Christi. Vers. Tu autem, confessor sancte, beate Martine, ora pro nobis Dominum. Ut digni. Vers. Dum sacramenta, ut supra. Ut digni. Resp. O quantus erat luctus omnium, quanta praecipue moerentium lamenta monachorum! quia et pium est gaudere Martino, et pium est flere Martinum. Vers. Beati viri corpus usque ad locum sepulcri, hymnis canora coelestibus turba prosequitur. Quia. Vers. Tanta erat de sancti illius meritis exsultatio, quam pia de morte confusio. Ignosceris [ignosce] flentibus, gratulare gaudentibus. Quia. Resp. Cum videret beatus Martinus discipulos suos flentes, motus his fletibus, conversus ad Dominum, dixit: Domine, si adhuc populo tuo sum necessarius, non recuso laborem. [ Caetera desunt in Ms. ]
 
 ### Antiphonae in matutinis Laudibus.
 
 
-[0812D] {#pl.78.0812d}
+[812D] {#pl.78.812d}
 Antiphonae in matutinis Laudibus.
 Antiph. Dixerunt discipuli ad beatum Martinum: 835 Cur nos, Pater, deseris? aut cui nos desolatos relinquis? Invadent enim gregem tuum lupi rapaces. Ant. Domine, si adhuc populo tuo sum necessarius, non recuso laborem, fiat voluntas tua. Ant. O virum ineffabilem! nec labore victum, nec morte vincendum; qui nec mori timuit, nec vivere recusavit. Ant. Oculis ac manibus in coelum semper intentus, invictus ab Oratione spiritum non relaxabat, alleluia, alleluia. Ant. Martinus Abrahae sinu laetus excipitur; Martinus, hic pauper et modicus, coelum dives ingreditur, Hymnis coelestibus honoratur. Vers. Ecce sacerdos magnus.
 
 ### In Evangelio.
 
 
-[0813A] {#pl.78.0813a}
+[813A] {#pl.78.813a}
 In Evangelio.
 Antiph. O quantus luctus omnium! quanta praecipue lamenta monachorum et virginum chorus [ Dele chorus, aut lege chori]. Quia et pium est gaudere Martino, et pium est flere Martinum. Ant. O sanctissima anima! quam si gladius persecutoris non abstulit, tamen palmam martyrii non amisit. Ant. Dum esset summus pontifex, terrena non metuit, sed ad coelestia regna gloriosus migravit. Ant. Beatus Martinus dixit Juliano, Christi enim suum miles, pugnare mihi non licet. Ant. Martine, audit nos Dominus tibi auxilium ferre, et rusticam multitudinem effugasse. Ant. Dum sacramenta offerret beatus Martinus, globus igneus apparuit super caput ejus. Ant. Sacerdotes Dei, benedicite Dominum, servi Domini Hymnum dicite Deo, alleluia. Ant. Imposita manu puero beatus Martinus, immundum spiritum ab eo ejecit. Ant. Arborius stupens ad miraculum, gratias referebat Deo. Vers. Ecce sacerdos. Ant. O beatum virum: cujus anima paradisum possidet, unde exsultant angeli, laetantur archangeli, chorus sanctorum proclamat, turba virginum invitat; mane nobiscum in aeternum. Ant. Orante beato Martino, apparuit ei angelus Domini. Ant. Tu crede in Christo, et videbis opera Domini. Ant. Unus est Dominus Deus invisibilis per quem daemones ejiciuntur.
 
 ### De sancto Briccio Antiphonae.--In matutinis Laudibus.
 
 
-[0813B] {#pl.78.0813b}
+[813B] {#pl.78.813b}
 De sancto Briccio Antiphonae.--In matutinis Laudibus.
 Antiph. Post excessum beatissimi Martini episcopi, beatus Briccius cathedram episcopalem suscepit. Antiph. Trigesimo ordinationis suae anno oritur contra eum lamentabile crimen. Nam quaedam mulier quae cubiculariis vestimenta abluebat, concepit et peperit et omne [ Forte omnes] crimen episcopo objiciunt. Ant. Illo quoque negante, jussit afferri infantem. Cumque oblatus fuisset triginta ab ortu dies habens, ait ad eum Briccius: Adjuro te per Deum, et si ego te generavi coram cunctis edicas. Ant. Respondens autem infans coram omni populo, beato viro dixit: Non es tu, inquit, Pater meus. Ant. Sanctus Briccius satisfaciens populo prunas ardentes ab urbe in birro suo deferens, et ante sepulcrum beati Martini coram populo projiciens, vestimentum ejus inustum apparuit. Vers. Ecce sacerdos magnus.
 
 ### In Evangelio.
 
 
-[0813C] {#pl.78.0813c}
+[813C] {#pl.78.813c}
 In Evangelio.
 Antiph. Populis autem non credentibus, et ab episcopatu eum ejicientibus, Romam petiit, flens et ejulans, atque dicens: Merito haec patior, quia 836 peccavi in sanctum Dei.
 
 ### Antiphonae et Responsoria in vigilia sancti Andreae apostoli, ad Vesperas.
 
 
-[0813D] {#pl.78.0813d}
+[813D] {#pl.78.813d}
 Antiphonae et Responsoria in vigilia sancti Andreae apostoli, ad Vesperas.
 Vers. In omnem terram. Ant. Venite post me, dicit Dominus, faciam vos fieri piscatores hominum.
 Responsoria unde supra.
 Resp. Dum perambularet Dominus supra mare, secus littus Galileae, vidit Petrum et Andream retia mittentes in mare, et vocavit eos dicens: Venite post me, faciam vos piscatores hominum. Vers. Exaudi, Deus, deprecationem meam, intende Orationi meae. A finibus terrae. Vocavit. Resp. Venite post me, faciam vos piscatores hominum. At illi, relictis retibus et navi, secuti sunt Dominum. Vers. Dum perambularet Dominus supra mare secus littus Galileae, vidit duos fratres Petrum et Andream, et vocavit eos. At illi. Resp. Mox ut vocem Domini praedicantis audivit beatus Andreas, relictis retibus, quorum usu actuque vivebat, aeternae vitae secutus est largitorem. Vers. Ad unius jussionis vocem Petrus et Andreas, relictis retibus, secuti sunt Redemptorem. Praemia. Resp. 33 Oravit sanctus Andreas, dum respiceret coelum; voce magna clamavit, et dixit: Tu es Deus meus quem vidi, ne me patiaris ab impio judice deponi, quia virtutem sanctae crucis agnovi. Vers. Tu es magister meus, Christe, quem dilexi, quem cognovi, quem confessus sum; tantummodo in ista voce exaudi me. Ne me permittas. Resp. Homo Dei ducebatur ut crucifigerent eum. Populus autem clamabat voce magna, dicens: Innocens ejus sanguis sine causa damnatur. Vers. Filii alieni mentiti sunt mihi, filii alieni inveteraverunt et claudicaverunt a semitis suis, vivit Dominus. Innocens. Resp. O bona crux, quae decorem et pulchritudinem de membris Domini suscepisti. Accipe me ab hominibus, et redde me magistro meo, ut per te me recipiat, qui per te me redemit. Vers. Salve, crux, quae in corpore Christi dedicata es, et ex membris ejus tanquam margaritis ornata. Resp. Doctor bonus et amicus Dei Andreas ducitur ad crucem, aspiciens a longe vidit crucem: Salve, crux, suscipe discipulum ejus, qui pependit in te, magister meus Christus. Vers. Salve, crux, ut supra. Qui pependit. Resp. Expandi manus meas tota die in cruce, ad populum non credentem, sed contradicentem mihi, qui ambulat vias non bonas, sed post peccata sua. Vers. Deus ultionum Dominus, Deus ultionum libere egit. Exaltare qui judicas terram, redde retributionem superbis. Resp. Vir iste in populo suo mitissimus apparuit, sanctitate autem et gratia plenus. Iste est qui assidue orat pro populo, et pro civitate ista. Vers. Pro eo ut me diligerent, detrahebant mihi; ego autem orabam. Pro populo. Resp. Dilexit Andream Dominus in odorem suavitatis. Dum penderet in cruce, dignum sibi computavit martyrem, quem vocavit apostolum, dum esset in mari, et ideo amicus Dei appellatus est. Vers. Tu es magister meus, Christe, ut supra. Et ideo. Resp. Beatus Andreas de cruce clamabat, dicens: Domine, Jesu Christe, non jubeas me deponi de ista cruce, nisi prius accipias spiritum meum. Vers. Domine, exaudi Orationem meam, et clamor meus ad te veniat. 837 Resp. Beatus Andreas vidit crucem. Exclamavit ad eam: Suscipe discipulum ejus, qui pependit in te, quem vidi, quem amavi, quem secutus sum mundo corde; quapropter laetus pergo ad te, quia secretum agnovi, qua de causa fixa es. Vers. Vidit crucem Andreas, exclamavit et dixit: Suscipe, beata crux, humilem propter Dominum, suscipe discipulum ejus. Qui pependit. Resp. Cum videret beatus Andreas crucem, exclamavit et dixit: Salve, crux, quandiu fatigaris, exspectans me sicut exspectasti Dominum et magistrum meum. Vers. Suscipe, beata crux, humilem propter Dominum; suscipe discipulum ejus, qui pependit in te. Resp. Salve, crux, quae in corpore Christi dedicata es, et ex membris ejus tanquam margaritis ornata es, suscipe discipulum ejus qui pependit in te. Vers. Quoniam tu es protector, ut supra. Vers. Salve, crux pretiosa, suscipe discipulum ejus, qui pependit in te magister meus Christus. Suscipe. Resp. Dum penderet beatus Andreas in cruce, non cessavit praedicare verbum Dei die ac nocte. Et populus irruebat ad impium judicem dicentes: Solve hominem justum, dimitte hominem innocentem. Vers. Ut et nos mereamur patria, et omnis patria habet pacem, missus sum praedicare in omnibus ut cognoscar [ Forte cognoscant] recti corde secreta crucis Domini mei. Vers. Videns crucem Andreas, exclamavit dicens: O crux admirabilis! o crux quae per totum mundum fulgida es, suscipe discipulum Christi, non me dimittas errare sicut ovem non habentem pastorem. Vers. Vivens pendebat in cruce pro Christi nomine beatus Andreas, et docebat populum. Vers. Salve, crux, ut supra. Non me dimittas.
 
 
-[0815A] {#pl.78.0815a}
+[815A] {#pl.78.815a}
 ( Deest linea in Ms. )
 
 ### Antiphonae in matutinis Laudibus.
@@ -2511,20 +2510,20 @@ Antiph. Salve, crux pretiosa, suscipe discipulum ejus qui pependit in te magiste
 In Evangelio.
 
 
-[0815B] {#pl.78.0815b}
+[815B] {#pl.78.815b}
 Antiph. Unus ex duobus qui secuti sunt Dominum, erat Andreas frater Simonis Petri, alleluia. Ant. Christus me misit ad istam provinciam, ubi non parvum populum acquisivi. Ant. Non me permittas, Domine, famulum tuum a te separari; tempus est ut commendes terrae corpus meum. Ant. Biduo vivens pendebat in cruce pro Christi nomine beatus Andreas, et docebat populum. Ant. Dignum sibi Dominus computavit martyrem, quem vocavit apostolum, dum esset in mari, alleluia. Ant. Sancte Andreas apostole Christi, deprecare pro nobis ad Dominum Jesum. Intercede pro nobis. Ant. Andreas apostolus Domini, magnum operatus est miraculum; templum Dei praedicando jugiter, convertit populum Myrmidonem. Ant. Dixit Andreas Simoni fratri suo: Invenies Messiam, qui dicitur Christus. Ant. Videns Andreas crucem cum gaudio dicebat: Quia amator tuus 838 semper fui, et desideravi. Ant. Continuo, relictis retibus et patre, secuti sunt Salvatorem. Ant. Vidit Dominus Petrum et Andream, et vocavit eos. Ant. Relictis retibus suis, secuti sunt Dominum Jesum Christum. Ant. Dilexit Andream Dominus in odorem suavitatis, allel. Ant. Salve, crux, quae in corpore Christi dedicata es, et ex membris ejus tanquam margaritis ornata. Ant. Recipe me ab hominibus, et redde me magistro meo, ut per te me recipiat, qui per te me redemit, allel. Ant. Tu es Deus meus, in quo complacui et dilexi, quia virtutem sanctae crucis agnovi, alleluia. Ant. Dum perambularet Dominus supra mare, secus littus Galileae. Ant. Venite post me, dicit Dominus, faciam vos fieri piscatores hominum.
 
 ### In die ad Vesperas.
 
 
-[0815C] {#pl.78.0815c}
+[815C] {#pl.78.815c}
 In die ad Vesperas.
 Antiph. Juravit Dominus, et non poenitebit eum: Tu es sacerdos in aeternum. Psal. Dixit Dominus. Ant. Potens in terra erit semen ejus, generatio rectorum benedicetur. Psal. Beatus vir qui timet. Ant. Collocet eum Dominus cum principibus populi sui. Psal. Laudate, pueri. Ant. Dirupisti, Domine, vincula mea, tibi sacrificabo hostiam laudis. Psal. Credidi propter. Ant. Confortatus est principatus eorum, et honorati sunt amici tui, Deus. Psal. Domine, probasti me. Ant. Nimis honorati sunt amici tui, Deus, nimis confortatus est principatus eorum.
 
 ### In Evangelio.
 
 
-[0815D] {#pl.78.0815d}
+[815D] {#pl.78.815d}
 In Evangelio.
 Antiph. Concede nobis hominem justum, redde nobis hominem sanctum; ne interficias hominem Deo charum, justum, mansuetum et pium.
 
@@ -2535,7 +2534,7 @@ Antiph. Virgo gloriosa semper Evangelium Christi gerebat in pectore suo, non die
 ### Ad Invitatorium.
 
 
-[0816A] {#pl.78.0816a}
+[816A] {#pl.78.816a}
 Ad Invitatorium.
 Antiph. Regem virginum Dominum venite adoremus.
 
@@ -2548,12 +2547,12 @@ Resp. Cantantibus organis Caecilia virgo in corde suo soli Domino decantabat, di
 ### In secundo nocturno.
 
 
-[0816B] {#pl.78.0816b}
+[816B] {#pl.78.816b}
 In secundo nocturno.
 Antiph. Domine Jesu Christe, seminator casti consilii, suscipe seminum fructus, quos in Caecilia seminasti. Psal. Cum invocarem. Ant. Beata Caecilia dixit ad Tiburtium: Hodie te fateor esse meum cognatum, quia amor Dei te fecit esse me contemptum. 34 Psal. Verba mea. Ant. Fiat, Domine, cor meum et corpus meum immaculatum, ut non confundar. Psal. Domine Dominus noster. Vers. Adjuvabit eam.
 
 
-[0816C] {#pl.78.0816c}
+[816C] {#pl.78.816c}
 Responsoria unde supra.
 Resp. Cilicio Caecilia membra domabat, Deum gemitibus exorabat, Almachium exsuperabat, Tiburtium et Valerianum ad coronas vocabat. Vers. Ecce quam bonum et quam jucundum habitare fratres in unum. Tiburtium. Resp. Caeciliam intra cubiculum orantem invenit, et juxta eam angelum Domini, quem videns Valerianus nimio terrore correptus est. Vers. Angelus Domini descendit de coelo, et lumen refulsit in habitaculo. Quem videns. Resp. Domine Jesu Christe, Pastor bone, seminator casti consilii, suscipe seminum fructus, quos in Caeciliam seminasti. Caecilia famula tua, quasi ovis [apis] tibi argumentosa deservit. Vers. Nam sponsum quem quasi leonem accepit, tibi quasi agnum mansuetissimum sociavit. Caecilia famula.
 
@@ -2562,14 +2561,14 @@ In tertio nocturno.
 Antiph. Credimus Christum Filium Dei verum Deum esse, qui te talem accepit famulam. Psal. In Domino. Ant. Nos scientes sanctum nomen omnino negare non possumus. Psal. Domine, quis habitabit. Ant. Tunc Valerianus perrexit ad antistitem, et [ad] signum quod acceperat invenit sanctum Urbanum. Psal. Eructavit. Vers. Elegit eam Dominus.
 
 
-[0816D] {#pl.78.0816d}
+[816D] {#pl.78.816d}
 Responsoria unde supra.
 Resp. Beata Caecilia dixit ad Tiburtium: Hodie fateor te esse meum cognatum, quia amor Dei te fecit esse contemptorem idolorum. Vers. Suscipe, Domine, seminum fructus, quos in Caecilia seminasti. Quia amor. Resp. Caecilia me misit ad vos, ut ostendatis mihi sanctum Urbanum, quia ad ipsum habeo secreta quae perferam. Vers. Ostende nobis, Domine, misericordiam tuam, et salutare tuum da nobis. Quia. Vers. Tunc Valerianus perrexit ad antistitem, et [ad] signum quod acceperat invenit sanctum Urbanum. Quia. Resp. Dum aurora finem daret, Caecilia dixit: Eia, milites Christi, abjicite opera tenebrarum, et induimini arma lucis. Vers. Caecilia valedicens fratribus, et exhortans eos ait: Eia.
 
 ### Antiphonae in matutinis Laudibus.
 
 
-[0817A] {#pl.78.0817a}
+[817A] {#pl.78.817a}
 Antiphonae in matutinis Laudibus.
 Antiph. Cantantibus organis, Caecilia Domino decantabat dicens: Fiat cor meum immaculatum, ut non confundar. Ant. Est secretum, Valeriane, quod tibi volo dicere: Angelum Dei habeo amatorem, qui nimio zelo custodit corpus meum. Ant. Valerianus in cubiculo Caeciliam cum angelo orantem invenit. 840 Ant. Benedico te, Pater Domini mei Jesu Christi, quia per Filium tuum ignis exstinctus est a latere meo. Ant. Caecilia famula tua, Domine, quasi ovis tibi argumentosa deservit. Vers. Diffusa est.
 
@@ -2580,7 +2579,7 @@ Antiph. Dum aurora finem daret Caecilia sancta dixit: Eia, milites Christi, abji
 ### In vigilia sancti Clementis, ad Vesperas.
 
 
-[0817B] {#pl.78.0817b}
+[817B] {#pl.78.817b}
 In vigilia sancti Clementis, ad Vesperas.
 Vers. Justum deduxit Dominus. Ant. Dum iter maris coepisset populus, voce magna clamabat: Domine, salva eum. Et Clemens cum lacrymis dicebat: Accipe, Pater, spiritum meum.
 Responsoria unde supra.
@@ -2589,14 +2588,14 @@ Resp. Orante sancto Clemente, apparuit ei Agnus Dei, de sub cujus pede fons vivu
 ### Antiphonae in matutinis Laudibus.
 
 
-[0817C] {#pl.78.0817c}
+[817C] {#pl.78.817c}
 Antiphonae in matutinis Laudibus.
 Antiph. Orante sancto Clemente, apparuit ei Agnus Dei. Ant. Non meis meritis ad vos me misit Dominus, ad vestras coronas participem fieri. Ant. Vidi supra montem Agnum stantem, de sub cujus pede fons vivus emanat. Ant. De sub cujus pede fons vivus emanat; fluminis impetus laetificat civitatem Dei. Ant. Omnes gentes per gyrum crediderunt Christum Domini.
 
 ### In Evangelio.
 
 
-[0817D] {#pl.78.0817d}
+[817D] {#pl.78.817d}
 In Evangelio.
 Antiph. Oremus omnes ad Dominum Jesum Christum, ut confessoribus suis fontis venas aperiat. Ant. Invenerunt in modum templi marmorei habitaculum a Deo paratum. Ant. Oremus ad Dominum, ut ostendat nobis martyris sui corpus. Ant. Dedisti, Domine, habitaculum martyri tuo Clementi in mari in modum templi marmorei angelicis manibus praeparatum; iter praebens populo terrae, ut enarrent mirabilia Dei.
 
@@ -2607,7 +2606,7 @@ Vers. In omnem terram. Ant. Dum perambularet Dominus supra mare secus littus Gal
 Ad Invitatorium.
 
 
-[0818A] {#pl.78.0818a}
+[818A] {#pl.78.818a}
 Antiph. Regem apostolorum Dominum, venite, adoremus.
 
 ### In primo nocturno.
@@ -2621,7 +2620,7 @@ In secundo nocturno.
 Antiph. Dilexit Andream Dominus in odorem suavitatis. Psal. Omnes gentes. Ant. Dignum sibi Dominus computavit martyrem, quem vocavit apostolum dum esset in mari, allel. Psal. Exaudi, Deus, deprecat. Ant. Salve, crux, quae in corpore Christi dedicata es, et ex membris ejus tanquam margaritis ornata. Psal. Exaudi, Deus, Orat. cum dep. Vers. Dedisti haereditatem.
 
 
-[0818B] {#pl.78.0818b}
+[818B] {#pl.78.818b}
 Responsoria unde supra.
 Resp. Homo Dei ducebatur, ut supra. Vers. Filii alieni. Resp. O bona crux, ut supra. Vers. Salve, crux. Resp. Doctor bonus, ut supra. Vers. Salve, crux. Vers. Cum vero pervenisset ad locum, ubi crux parata erat, videns eam a longe, exclamavit voce magna, dicens: Salve, crux.
 
@@ -2630,7 +2629,7 @@ In tertio nocturno.
 Antiph. Accipe me ab hominibus, et redde me magistro meo; ut per te me recipiat, qui per te me redemit, alleluia. Psal. Confitebimur. Ant. Tu es Deus meus in quo complacui et dilexi, quia virtutem sanctae crucis agnovi. Psal. Fundamenta. Ant. Non me permittas, Domine, famulum tuum a te separari. Tempus est ut commendes terrae corpus meum. Psal. Dominus regnavit, irascantur. Vers. Annuntiaverunt opera Dei.
 
 
-[0818C] {#pl.78.0818c}
+[818C] {#pl.78.818c}
 Responsoria unde supra.
 Resp. Expandi manus meas, ut supra. Vers. Deus ultionum Dominus. Resp. Salve, crux, quae in corpore, ut supra. Vers. Quoniam tu es protector meus. Resp. Dilexit Andream Dominus. Vers. Tu es magister meus. Resp. Vir iste in populo suo, ut supra. Vers. Pro eo ut me diligerent. Resp. Cum vidisset beatus Andreas, ut supra. Vers. Suscipe, beata crux. Resp. Dum penderet beatus Andreas, ut supra. Vers. Ut et nos mereamur. Resp. Videns crucem Andreas, ut supra. Vers. Vivens pendebat. Vers. Salve, crux, ut supra.
 
@@ -2639,7 +2638,7 @@ Antiphonae in matutinis Laudibus.--In Evangelio.
 Antiph. Unus ex duobus, ut supra. Ant. Videns Andreas crucem, cum gaudio dicebat: Quia amator tuus semper fui et desideravi. Amplector te, o bona crux. Ant. Ego si patibulum crucis expavescerem, crucis gloriam non praedicarem. Ant. Non me permittas, ut supra. Ant. Christus me misit.
 
 
-[0818D] {#pl.78.0818d}
+[818D] {#pl.78.818d}
 842
 In die ad Vesperas.
 Antiph. Juravit, cum reliquis, ut supra.
@@ -2652,7 +2651,7 @@ Antiph. Concede nobis, ut supra. Ant. Biduo vivens pendebat in cruce, ut supra. 
 In vigilia sanctae Luciae virginis. Ad Vesperas.
 
 
-[0819A] {#pl.78.0819a}
+[819A] {#pl.78.819a}
 Antiph. Orante sancta Lucia, apparuit ei beata Agathes, et consolabatur ancillam Christi.
 Responsoria unde supra.
 Resp. Lucia virgo, quid a me petis quod ipsa poteris praestare continuo? Nam et matri tuae fides tua subveniat, et ecce salva est, quia jucundum Domini in tua virginitate habitaculum praeparasti. Vers. Sicut per me civitas Cathanensium sublimatur a Christo, ita per te civitas Syracusana decorabitur. Quia jucundum. Resp. Rogavi Dominum meum Jesum Christum, ut ignis iste non dominetur mihi. Et impetravi a Domino inducias martyrii mei. Vers. Pro eo ut me diligerent detrahebant mihi, ego autem orabam. Resp. Grata facta est a Domino in certamina, quia apud Deum et apud homines glorificata est. In conspectu principum loquebatur sapientiam, et Dominus omnium dilexit illam. Vers. Erecta namque in virtutis [virtute] tormenta derisit. Et Dominus. Vers. Adjuvabit eam.
@@ -2661,7 +2660,7 @@ Resp. Lucia virgo, quid a me petis quod ipsa poteris praestare continuo? Nam et 
 Antiphonae in matutinis Laudibus.
 
 
-[0819B] {#pl.78.0819b}
+[819B] {#pl.78.819b}
 Antiph. Orante sancta Lucia, ut supra. Ant. Lucia virgo, quid a me petis, quod ipsa poteris praestare continuo matri tuae? Ant. Per te, Lucia virgo, civitas Syracusana decorabitur a Domino Jesu Christo. Ant. Soror mea Lucia, virgo Deo devota, quid a me petis quod ipsa poteris praestare continuo matri tuae? Ant. Benedico te, Pater Domini, ut supra. Ant. Ego rogavi Dominum meum Jesum Christum, ut ignis iste non dominetur mihi, sed credentibus in Domino timorem auferam passionum. Ant. Tanto pondere eam fixit Spiritus sanctus, ut virgo Domini immobilis permaneret. Vers. Diffusa est gratia.
 
 ### In Evangelio.
@@ -2669,7 +2668,7 @@ In Evangelio.
 Antiph. Columna es immobilis, Lucia martyr Christi, quia omnis plebs te exspectat, ut accipias coronam regni, allel. Ant. In tua patientia possedisti animam tuam, Lucia martyr Christi. Odisti quae in mundo sunt, et coruscas cum angelis. Sanguinem proprium inimicis fudisti. Ant. Ego cognovi virtutem Domini mei Jesu Christi, secure contemno minas tuas.
 
 
-[0819C] {#pl.78.0819c}
+[819C] {#pl.78.819c}
 ( Deest linea in Ms. )
 
 ### De sancto Thoma, in matutinis Laudibus.
@@ -2683,7 +2682,7 @@ Antiph. Orabat sanctus Thomas ad Dominum: Respice in me, Domine, exspectantem ac
 ### Antiphonae et Responsoria in vigilia apostolorum, ad Vesperas.
 
 
-[0819D] {#pl.78.0819d}
+[819D] {#pl.78.819d}
 Antiphonae et Responsoria in vigilia apostolorum, ad Vesperas.
 Vers. In omnem terram. Ant. Tradent enim vos in conciliis, et in synagogis suis flagellabunt vos; et ante reges et praesides ducemini propter me, in testimonium illis et gentibus. Ant. Estote fortes in bello, et pugnate cum antiquo serpente, et accipietis regnum aeternum, alleluia.
 
@@ -2695,7 +2694,7 @@ Antiph. Regem apostolorum Dominum, venite, adoremus.
 In primo nocturno.
 
 
-[0820A] {#pl.78.0820a}
+[820A] {#pl.78.820a}
 Antiph. In omnem terram exivit sonus eorum, et in fines orbis terrae verba eorum. Psal. Coeli enarrant. Ant. Clamaverunt justi, et Dominus exaudivit eos. Psal. Benedicam Dominum. Ant. Constitues eos principes super omnem terram, memores erunt nominis tui, Domine. Psal. Eructavit. Vers. In omnem terram.
 Responsoria unde supra.
 Resp. Ecce ego mitto vos sicut oves in medio luporum, dicit Dominus; estote ergo prudentes sicut serpentes, et simplices sicut columbae. Vers. Dum lucem habetis, credite in lucem ut filii lucis sitis, dicit Dominus. Estote. Resp. Tollite jugum meum super vos, dicit Dominus, et discite quia mitis sum et humilis corde. Jugum enim meum suave est, et onus meum leve. Vers. Et invenietis requiem animabus vestris. Jugum enim. Resp. Dum steteritis ante reges et praesides, nolite cogitare quomodo aut quid loquamini; dabitur enim vobis in illa hora quid loquamini. Vers. Non enim vos estis qui loquimini, sed Spiritus Patris vestri, qui loquitur in vobis. Dabitur.
@@ -2703,7 +2702,7 @@ Resp. Ecce ego mitto vos sicut oves in medio luporum, dicit Dominus; estote ergo
 ### In secundo nocturno.
 
 
-[0820B] {#pl.78.0820b}
+[820B] {#pl.78.820b}
 In secundo nocturno.
 Antiph. Principes populorum congregati sunt cum Deo Abraham. Psal. Omnes gentes. Ant. Dedisti haereditatem timentibus nomen tuum, Domine. Psal. Exaudi, Deus, deprecationem. Ant. Annuntiaverunt opera Dei, et facta ejus intellexerunt. Psal. Exaudi, Deus, Orat. meam cum dep. Vers. Dedisti haereditatem.
 Responsoria unde supra.
@@ -2712,7 +2711,7 @@ Resp. Vidi conjunctos viros habentes splendidas vestes, et angelus Domini locutu
 ### In tertio nocturno.
 
 
-[0820C] {#pl.78.0820c}
+[820C] {#pl.78.820c}
 In tertio nocturno.
 Antiph. Exaltabuntur cornua justi, allel. Psal. Confitebimur. Ant. Lux orta est justo, allel. rectis corde laetitia, allel. Psal. Dominus regnavit, exsultet. Ant. Custodiebant testimonia ejus, et praecepta ejus, allel. Psal. Dominus regnavit, irascantur. Vers. Annuntiaverunt.
 
@@ -2721,7 +2720,7 @@ Responsoria.
 Resp. Isti sunt viri quos elegit Dominus in charitate non ficta, et dedit illis gloriam sempiternam, quorum doctrina fulget Ecclesia, ut sol et luna. Vers. Sancti per fidem vicerunt regna, operati justitiam. Quorum. Resp. Fuerunt sine querela ante Dominum, et ab invicem non sunt separati. Calicem Domini biberunt, et amici Dei facti sunt. Vers. Tradiderunt corpora sua ad supplicia, ideo coronantur et accipiunt palmam. Resp. In omnem terram exivit sonus eorum. Et in fines orbis terrae verba eorum. Vers. Non sunt loquelae, neque sermones quorum non audiantur voces eorum. Et in fines. Resp. Constitues eos principes super omnem terram, memores erunt nominis tui, Domine, in omni progenie et generatione. Vers. In omnem terram, ut supra. Resp. Cives apostolorum et domestici Dei advenerunt hodie, portantes pacem, illuminantes patrias; dare pacem gentibus, et liberare populum Domini. Vers. In omnem terram. Resp. Non vos me elegistis, sed ego elegi vos, et posui vos ut eatis, et fructum afferatis, et fructus vester maneat. Vers. Non enim vos estis qui loquimini, ut supra. Et fructus vester.
 
 
-[0821A] {#pl.78.0821a}
+[821A] {#pl.78.821a}
 ( Desunt duae lineae in Ms. )
 
 ### Antiphonae in matutinis Laudibus.
@@ -2739,7 +2738,7 @@ Antiph. Ego vos elegi de mundo, ut eatis et fructum plurimum afferatis. Ant. Qui
 ### In Evangelio.
 
 
-[0821B] {#pl.78.0821b}
+[821B] {#pl.78.821b}
 In Evangelio.
 Antiph. Vos estis lux hujus mundi. In patientia 845 possidebitis animas vestras. Ant. Vestri capilli capitis omnes numerati sunt; nolite timere, multis passeribus meliores estis vos. Ant. Non enim vos estis qui loquimini, sed Spiritus Patris vestri, qui loquitur in vobis, dicit Dominus. Ant. Quodcunque petieritis Patrem in nomine meo, dabitur vobis a Patre meo, dicit Dominus.
 
@@ -2750,7 +2749,7 @@ Antiph. Ego vos elegi de mundo, quia mundus odio vos habuit. Ant. Manete in dile
 ### In Evangelio.
 
 
-[0821C] {#pl.78.0821c}
+[821C] {#pl.78.821c}
 In Evangelio.
 Antiph. Amen dico vobis, mundus plorabit, et vos gaudebitis, et gaudium vestrum nemo tollet a vobis. Ant. Ego sum via, veritas et vita; nemo vadit ad Patrem nisi per me, allel. Ant. Venite, benedicti Patris mei, percipite regnum quod vobis paratum est ab origine mundi. Vers. Vos estis qui permansistis mecum in tentationibus meis. Ego autem in medio vestri sum sicut qui ministrat, alleluia.
 ( Deest linea in Ms. )
@@ -2759,7 +2758,7 @@ Antiph. Amen dico vobis, mundus plorabit, et vos gaudebitis, et gaudium vestrum 
 Antiphonae et Responsoria in vigilia plurimorum martyrum, ad Vesperas.
 
 
-[0821D] {#pl.78.0821d}
+[821D] {#pl.78.821d}
 Antiph. Ecce adest tempus, venite ad me, omnes sancti, quia paravi vobis regnum, ut maneatis mecum in aeternum. Ant. Astiterunt justi ante Dominum, et ab invicem non sunt separati, gloriam Domini viderunt, et amici Dei appellati sunt.
 
 ### Ad Invitatorium.
@@ -2775,7 +2774,7 @@ Resp. Absterget Deus omnem lacrymam ab oculis sanctorum; et jam non erit amplius
 ### In secundo nocturno.
 
 
-[0822A] {#pl.78.0822a}
+[822A] {#pl.78.822a}
 In secundo nocturno.
 Antiph. Filii hominum. Psal. Cum invocarem. Ant. Scuto bonae. Psal. Verba mea. Ant. In universa terra. Psal. Domine Dominus noster.
 846 Resp. unde supra.
@@ -2784,17 +2783,17 @@ Resp. Sancti tui, Domine, mirabile consecuti sunt iter, servientes praeceptis tu
 ### In tertio nocturno.
 
 
-[0822B] {#pl.78.0822b}
+[822B] {#pl.78.822b}
 In tertio nocturno.
 Antiph. Sancti qui in terra sunt. Psal. Conserva me, Domine. Ant. Haec est generatio. Psal. Domini est terra. Ant. Laetamini in Domino. Psal. Beati quorum. Vers. Justi autem.
 Resp. unde supra.
 
 
-[0822C] {#pl.78.0822c}
+[822C] {#pl.78.822c}
 Resp. Propter Testamentum Domini et leges paternas; ideoque steterunt in amore fraternitatis, quia unus fuit semper spiritus in eis et una fides. Vers. Ecce quam bonum, ut supra. Quia unus. Resp. Sancti mei qui in isto saeculo certamen habuistis, mercedem laborum ego reddam vobis. Vers. Venite, benedicti Patris mei, percipite regnum quod vobis paratum est ab origine mundi. Resp. Sancti Dei, dedit vobis Dominus locum istum ut faciatis in eo mirabilia. Vers. Sancti et justi, in Domino gaudeto, vos elegit Dominus in isto loco. Ut faciatis. Resp. In circuitu tuo, Domine, lumen est quod nunquam deficiet, ubi constituisti lucidissimas mansiones, ubi requiescunt sanctorum animae. Vers. Magnus Dominus, ut supra. Vers. Lux perpetua lucebit sanctis tuis, Domine, et aeternitas temporum. Resp. Certamen magnum habuerunt sancti; transierunt per ignem et aquam, et coronas acceperunt a Domino Deo. Vers. Isti sunt sancti, qui pro Testamento Dei sua corpora tradiderunt. Et coronas. Resp. Coronavit eos Dominus corona justitiae, quia passi sunt pro Domino. Vers. Et adjuvavit eos Dominus, et liberavit eos, et eripuit eos. Quia. Resp. O veneranda martyrum gloriosa certamina, qui in suis corporibus pro Christo immania pertulerunt tormenta, et ideo percipere meruerunt immarcessibilem aeternae gloriae coronam. Vers. Isti sunt qui venerunt. Resp. Isti sunt sancti, qui pro Testamento Dei corpora sua tradiderunt, et in sanguine Agni laverunt stolas suas. Vers. Justi in perpetuo vivent, et apud Dominum est merces sanctorum. Et in sanguine. Resp. Omnes sancti per fidem vicerunt regna, operati sunt justitiam, adepti sunt promissiones, obturaverunt ora leonum, et fortes facti sunt in bello. Vers. Effugerunt aciem gladii, convaluerunt de infirmitate. Et fortes. Resp. Qui, pro Christi amore minas hominum contemnentes, Christi amici facti sunt in regno coelorum. Vers. Sancti per fidem, ut supra. Resp. Beati estis, sancti Dei omnes, qui meruistis consortes fieri coelestium virtutum, et perfrui aeternae claritatis gloria; ideoque precamur ut memores nostri intercedere dignemini pro nobis ad Dominum Deum nostrum. Vers. Gaudete et exsultate, quia merces vestra multa est in coelo.
 
 
-[0823A] {#pl.78.0823a}
+[823A] {#pl.78.823a}
 847
 Antiphonae in matutinis Laudibus.
 Antiph. Omnes sancti quanta passi sunt tormenta, ut securi pervenirent ad palmam martyrii! Ant. De palma ad regna pervenerunt sancti; coronas decoris meruerunt de manu Dei. Ant. Corpora sanctorum in pace sepulta sunt, et vivunt nomina eorum. Ant. Martyres Domini, Domino benedicite in aeternum. Ant. Martyrum chorus, laudate Dominum, alleluia.
@@ -2806,7 +2805,7 @@ Antiph. Dabo sanctis meis locum nominatum in regno Patris mei. Ant. Hi sunt qui 
 ### Item Antiphonae in matutinis Laudibus.
 
 
-[0823B] {#pl.78.0823b}
+[823B] {#pl.78.823b}
 Item Antiphonae in matutinis Laudibus.
 Antiph. Justorum autem animae in manu Dei sunt, et non tanget illos tormentum malitiae. Ant. Si coram hominibus tormenta passi sunt, spes electorum est immortalis in aeternum. Ant. Tradiderunt corpora sua ad supplicia, ideo coronantur, et accipiunt palmam. Ant. Tanquam aurum in fornace probavit electos Dominus, et quasi holocausta accepit illos in aeternum. Ant. Spiritus et animae Justorum, Hymnum dicite Deo nostro, allel., allel. Ant. Exsultabunt sancti in gloria, laetabuntur in cubilibus suis.
 
@@ -2817,14 +2816,14 @@ Antiph. Fulgebunt justi, et tanquam scintillae in arundineto discurrent. Judicab
 ### Item Antiphonae in matutinis Laudibus.
 
 
-[0823C] {#pl.78.0823c}
+[823C] {#pl.78.823c}
 Item Antiphonae in matutinis Laudibus.
 Antiph. In coelestibus regnis sanctorum habitatio, et in aeternum requies eorum. Ant. Dabo sanctis meis, ut supra. Ant. Via justorum recta facta est. Sanctorum iter praeparatum est in aeternum. Ant. Sancti spiritus et animae Justorum, Hymnum dicite Deo in aeternum. Ant. Justi autem in perpetuum vivent, et apud Dominum est merces eorum. Ant. Sancti qui sperant in Domino, mutabunt fortitudinem, assument pennas ut aquilae; volabunt et non deficient.
 
 ### In Evangelio.
 
 
-[0823D] {#pl.78.0823d}
+[823D] {#pl.78.823d}
 In Evangelio.
 Antiph. Ecce merces sanctorum copiosa est apud Deum; ipsi vero mortui sunt pro Christo, et vivunt in aeternum. Ant. Isti sunt sancti qui pro Testamento Dei sua corpora tradiderunt, et in sanguine Agni laverunt stolas suas. Ant. Haec est vera fraternitas, quae nunquam potuit violari certamine. Qui effuso sanguine secuti sunt Dominum, contemnentes aulam regiam, pervenerunt ad regna coelestia. 848 Ant. Propter Testamentum Domini, ut supra.
 
@@ -2835,14 +2834,14 @@ Antiph. Super nivem dealbabuntur sancti tui, Domine. Ant. Sancti estis, dicit Do
 ### In Evangelio.
 
 
-[0824A] {#pl.78.0824a}
+[824A] {#pl.78.824a}
 In Evangelio.
 Antiph. O quam gloriosum est regnum, in quo cum Christo gaudent omnes sancti! Amicti stolis albis, sequuntur Agnum quocunque ierit. Ant. In tabernaculis justorum vox laetitiae, allel. Ant. Sanctorum sicut aquilae juventus renovabitur. Florebunt sicut lilia in civitate Domini. Ant. Sanguis sanctorum martyrum pro Christo effusus est in terris, ideo adepti sunt praemia sempiterna. Ant. Istorum est enim regnum coelorum, ut supra. Ant. Beati estis, sancti Dei omnes, qui meruistis consortes fieri coelestium virtutum, et perfrui claritatis gloriae; ideoque precamur, ut memores nostri intercedere dignemini pro nobis ad Dominum Deum nostrum. Ant. Gaudent in coelis animae sanctorum, qui Christi vestigia sunt secuti. Et quia pro ejus amore sanguinem suum fuderunt, ideoque cum Christo exsultant sine fine. Ant. O viri misericordiae, quorum non acceperunt oblivionem justitiae, et semen eorum et filii propter eos usque in aeternum cum gloria permanent. Corpora eorum in pace sepulta, non derelinquentur virtutibus plena; vivunt nomina eorum in saecula. Ant. O veneranda martyrum certamina, qui in suis corporibus pro Christo immania pertulerunt tormenta! Ideo percipere meruerunt immarcessibilem aeternae gloriae coronam, allel. Ant. Justorum animae in manu Dei sunt, et non tanget illos tormentum mortis. In pace sunt ea quae possident, allel. Ant. Beati eritis cum vos oderint homines; et cum spreverint vos, et exprobraverint, et ejecerint nomen vestrum tanquam malum, propter Filium hominis. Gaudete et exsultate, ecce enim merces vestra multa est in coelo. Ant. Sancti mei qui in isto saeculo certamen habuistis, mercedem laborum ego reddam vobis. Ant. Sancti tui, Domine, florebunt sicut lilia, et sicut odor balsami erunt ante te, allel.
 
 ### Antiphonae et Responsoria in vigilia unius martyris, ad Vesperas.
 
 
-[0824C] {#pl.78.0824c}
+[824C] {#pl.78.824c}
 Antiphonae et Responsoria in vigilia unius martyris, ad Vesperas.
 Vers. Justus ut palma florebit. Ant. Hic est vere martyr, qui pro Christi nomine sanguinem suum fudit; qui minas judicum non timuit, nec terrenae dignitatis gloriam quaesivit; sed ad coelestia regna feliciter pervenit.
 
@@ -2856,7 +2855,7 @@ Antiph. In lege Domini. Psal. Beatus vir. Ant. Praedicans. 849 Psal. Quare fremu
 Responsoria unde supra.
 
 
-[0824D] {#pl.78.0824d}
+[824D] {#pl.78.824d}
 Resp. Iste sanctus pro lege Dei sui certavit usque ad mortem, et a verbis impiorum non timuit; fundatus enim erat supra firmam petram. Vers. Iste est qui contempsit vitam mundi, et pervenit ad coelestia regna. Fundatus. Resp. Domine, praevenisti eum in Benedictionibus dulcedinis, posuisti in capite ejus coronam de lapide pretioso. Vers. Vitam petiit a te, et tribuisti ei longitudinem dierum in saeculum, et in saeculum saeculi. Resp. Justus germinabit sicut lilium, et florebit in aeternum ante Dominum. Vers. Plantatus in domo Domini, in atriis domus Dei nostri. Et florebit. Resp. Iste cognovit justitiam, et vidit mirabilia magna; et exoravit Altissimum, et inventus est in numero sanctorum. Vers. Iste est qui contempsit, ut supra. Et inventus.
 
 ### In secundo nocturno.
@@ -2864,7 +2863,7 @@ In secundo nocturno.
 Antiph. Filii hominum. Psal. Cum invocarem. Ant. Scuto bonae voluntatis. Psal. Verba mea. Ant. In universa terra. Psal. Domine, Dominus noster. Vers. Gloria et honore.
 
 
-[0825A] {#pl.78.0825a}
+[825A] {#pl.78.825a}
 Resp. unde supra.
 Resp. Stolam jucunditatis induit eum Dominus, et coronam pulchritudinis posuit super caput ejus. Vers. Cibavit illum pane vitae et intellectus, et aqua sapientiae salutaris potavit eum. Et coronam. Resp. Corona aurea super caput ejus, expressa signo sanctitatis, gloriae, honoris, et opus fortitudinis. Vers. Quoniam praevenisti eum in Benedictionibus dulcedinis, posuisti in capite ejus coronam de lapide pretioso. Expressa. Resp. Hic est vere martyr, qui pro Christi nomine sanguinem suum fudit, qui minas judicum non timuit, nec terrenae dignitatis gloriam quaesivit, sed ad coelestia regna pervenit. Vers. Justum deduxit Dominus per vias rectas, et ostendit illi regnum Dei. Qui minas.
 
@@ -2873,12 +2872,12 @@ In tertio nocturno.
 Antiph. Justus Dominus. Psal. In Domino confido. Ant. Habitabit. Psal. Domine, quis habitabit. Ant. Posuisti, Domine. Psal. Domine, in virtute. Vers. Posuisti, Domine.
 
 
-[0825B] {#pl.78.0825b}
+[825B] {#pl.78.825b}
 Responsoria unde supra.
 Resp. Posuit coronam capiti meo, et circumdedit me vestimento salutis, ad expugnandas gentes et omnes inimicos. Vers. Judica, Domine, nocentes me, expugna impugnantes me. Apprehende arma et scutum, et exsurge in adjutorium mihi. Ad expugnandas. Resp. Hic est vir, qui non est derelictus a Deo in die certaminis sui. Et ipse conculcavit caput serpentis antiqui. Modo coronabitur, quia fideliter vicit in mandatis Domini. Vers. Armis divinis percutiens saevitiam persequentium supervicit. Modo. Vers. Iste est qui contempsit. Resp. Desiderium animae ejus tribuisti ei, Domine, et voluntate labiorum ejus non fraudasti eum. Vers. Vitam petiit. Resp. Gloria et honore coronasti eum, Domine, et constituisti eum super opera manuum tuarum, omnia subjecisti sub pedibus ejus. Vers. Quoniam elevata est magnificentia tua super coelos, Deus. Omnia. Vers. Quoniam praevenisti eum. Resp. Qui me confessus fuerit coram hominibus, dicit Dominus, et ego confitebor eum coram Patre meo qui in coelis est. Vers. Qui mihi ministrat, me sequatur; et ubi ego sum, illic et minister meus erit.
 
 
-[0825C] {#pl.78.0825c}
+[825C] {#pl.78.825c}
 850
 Antiphonae in matutinis Laudibus.
 Antiph. Qui me confessus fuerit coram hominibus, confitebor et ego eum coram Patre meo. Ant. Qui sequitur me non ambulat in tenebris, sed habebit lumen vitae, dicit Dominus. Ant. Si quis mihi ministraverit, honorificabit eum Pater meus, qui est in coelis, dicit Dominus. Ant. Qui mihi ministrat me sequatur; et ubi ego sum, illic erit et minister meus. Ant. Volo, Pater, ut ubi ego sum, illic si et minister meus. Vers. Justus ut palma.
@@ -2887,7 +2886,7 @@ Antiph. Qui me confessus fuerit coram hominibus, confitebor et ego eum coram Pat
 In Evangelio.
 
 
-[0825D] {#pl.78.0825d}
+[825D] {#pl.78.825d}
 Antiph. Si quis per me introierit, salvabitur, et pascua inveniet, dicit Dominus. Ant. Qui vult venire post me, dicit Dominus, abneget semetipsum, et tollat crucem suam, et sequatur me. Ant. Amavit eum. Ant. Qui odit animam suam in hoc mundo, in vitam aeternam custodit eam. Ant. Iste sanctus pro lege Dei sui certavit usque ad mortem, et a verbis impiorum non timuit; fundatus enim erat supra firmam petram. Ant. Iste est qui contempsit vitam mundi, et pervenit ad coelestia regna. Ant. Nisi granum frumenti cadens in terra mortuum fuerit, ipsum solum manet. Ant. Beatus vir qui suffert tentationem, quia cum probatus fuerit, accipiet coronam vitae, quam repromisit Deus diligentibus se. Ant. Hic vir despiciens mundum et terrena triumphans, divitias coelo condidit ore, manu.
 ( Duae lineae desunt in Ms. )
 
@@ -2895,7 +2894,7 @@ Antiph. Si quis per me introierit, salvabitur, et pascua inveniet, dicit Dominus
 In vigilia unius confessoris. Ad Vesperas.
 
 
-[0826A] {#pl.78.0826a}
+[826A] {#pl.78.826a}
 Vers. Ecce sacerdos magnus. Ant. Similabo eum viro sapienti, qui aedificavit domum suam super petram. Ant. Amavit eum Dominus, et ornavit eum, stolam gloriae induit eum, et ad portas paradisi coronavit eum.
 
 ### Ad Invitatorium.
@@ -2907,7 +2906,7 @@ In primo nocturno.
 Antiph. Beatus vir qui in lege Domini meditatur, voluntas ejus permanet die ac nocte; et omnia quaecunque faciet, semper prosperabuntur. Psal. Beatus vir. Antiph. Beatus iste sanctus, qui confisus est in Domino, praedicavit praeceptum Domini, constitutus est in monte sancto ejus. Psal. Quare fremuerunt. Ant. Tu es gloria mea, tu es susceptor meus, Domine. Tu exaltans caput meum, et exaudisti me de monte sancto tuo. Psal. Domine, quid multiplicati sunt. Vers. Voce mea.
 
 
-[0826B] {#pl.78.0826b}
+[826B] {#pl.78.826b}
 Responsoria unde supra.
 Resp. Euge, serve bone et fidelis, quia in pauca fuisti fidelis, supra multa te constituam; intra in gaudium Domini tui. Vers. Domine, quinque talenta tradidisti mihi, ecce alia quinque superlucratus sum. Intra. Resp. Ecce sacerdos magnus, qui in diebus suis placuit Deo. Ideo jurejurando fecit illum Dominus crescere in plebem suam. Vers. Benedictionem omnium gentium dedit illi, et Testamentum suum confirmavit super caput ejus. Resp. Juravit Dominus, et non poenitebit eum, 851 Tu es sacerdos in aeternum, secundum ordinem Melchisedech. Vers. Dixit Dominus Domino meo, sede a dextris meis. Secundum.
 
@@ -2918,14 +2917,14 @@ Antiph. Invocantem exaudivit Dominus sanctum suum; Dominus exaudivit eum et cons
 ### Responsoria.
 
 
-[0826C] {#pl.78.0826c}
+[826C] {#pl.78.826c}
 Responsoria.
 Resp. Posui adjutorium super potentem, et exaltavi electum de plebe mea; manus enim mea auxiliabitur ei. Vers. Inveni David servum meum, oleo sancto meo unxi eum. Manus enim. Resp. Iste est qui ante Deum magnas virtutes operatus est, et omnis terra doctrina ejus repleta est. Ipse intercedat pro peccatis omnium populorum. Vers. Iste est qui contempsit. Resp. Iste homo ab adolescentia sua partim meruit infirmos curare. Dedit illi Dominus claritatem magnam, caecos illuminare et daemones effugare. Vers. Ecce homo sine querela, verus Dei cultor, abtinens se ab omni opere malo, et permanens in innocentia sua. Dedit.
 
 ### In tertio nocturno.
 
 
-[0826D] {#pl.78.0826d}
+[826D] {#pl.78.826d}
 In tertio nocturno.
 Antiph. Domine, iste sanctus habitabit in tabernaculo tuo; operatus est justitiam, requiescet in monte sancto tuo. Psalm. Qui ingreditur sine macula. Ant. Vitam petiit a te, tribuisti ei gloriam, et magnum decorem imposuisti super eum. Posuisti in capite ejus coronam de lapide pretioso. Psal. Domine, in virtute. Ant. Hic accipiet benedictionem a Domino, et misericordiam a Deo salutari suo, quia haec est generatio quaerentium Dominum. Psal. Domini est terra. Vers. Posuisti, Domine.
 Responsoria unde supra.
@@ -2934,14 +2933,14 @@ Resp. Amavit eum Dominus et ornavit, stolam gloriae induit eum, et ad portas par
 ### Antiphonae in matutinis Laudibus.
 
 
-[0827A] {#pl.78.0827a}
+[827A] {#pl.78.827a}
 Antiphonae in matutinis Laudibus.
 Antiph. Ecce sacerdos magnus, qui in diebus suis placuit Deo, et inventus est justus. Ant. Beatus ille servus quem cum venerit Dominus ejus, 852 et pulsaverit januam invenerit vigilantem. Ant. Fidelis servus et prudens, quem constituit dominus super familiam suam. Ant. Sacerdotes Dei, benedicite Domino. Servi Domini, Hymnum dicite Deo in aeternum. Ant. Serve bone et fidelis, intra in gaudium Domini tui. Vers. Justum deduxit Dominus.
 
 ### In Evangelio.
 
 
-[0827B] {#pl.78.0827b}
+[827B] {#pl.78.827b}
 In Evangelio.
 Antiph. Euge, serve bone et fidelis, quia super pauca fuisti fidelis, supra multa te constituam, dicit Dominus. Ant. Euge, serve bone, in modico fidelis, intra in gaudium Domini tui. Ant. Domine, quinque talenta tradidisti, ecce alia quinque superlucratus sum.
 
@@ -2952,7 +2951,7 @@ Antiph. Euge, serve bone, in modico fidelis. Ant. Non est inventus similis illi,
 ### In Evangelio.
 
 
-[0827C] {#pl.78.0827c}
+[827C] {#pl.78.827c}
 In Evangelio.
 Antiph. Sint lumbi vestri praecincti, et lucernae ardentes in manibus vestris. Ant. Iste est qui ante Deum magnas virtutes operatus est; et omnis terra doctrina ejus repleta est. Ipse intercedat pro peccatis omnium populorum. Ant. Sacerdotes tui induant justitiam, et sancti tui exsultent, Domine. Ant. Vigilate itaque, quia nescitis diem neque horam, quando Dominus vester venturus sit. Ant. Hoc autem scitote, quia si sciret paterfamilias qua hora fur veniret, vigilaret utique et non sineret perfodi domum suam.
 
@@ -2963,21 +2962,21 @@ Antiph. Exaudita est Oratio tua, dicit Dominus, et eleemosynae tuae ascenderunt 
 ### Deest linea in Ms.
 
 
-[0828B] {#pl.78.0828b}
+[828B] {#pl.78.828b}
 Deest linea in Ms.
 Antiph. Ecce virum prudentem qui aedificavit supra petram. Et in ore ejus non est inventus dolus, quia Deus elegit eum sacerdotem sibi. Ant. Ecce vere Israelita, ut supra. Ant. Justus florebit sicut rosa plantata juxta rivos. Et sicut lilium dans suavitatem odoris. Ant. Plantatus in domo Domini, in atriis Dei nostri florebit. Ant. Iste est fidelis et prudens dispensator, quem constituit Dominus super familiam suam, ut daret illis in tempore tritici mensuram. Ant. Dispersit, dedit pauperibus, justitia ejus manet in saeculum saeculi. Ant. Erit Dominus adjutor tuus contra omnes inimicos tuos. Mundum te faciet, et dum oraveris ad eum, exaudiet te. Ant. Elegisti, Domine, principem judicem populo tuo in civitate tua. Ant. Doctrinam sapientiae dedi in corde tuo, dicit Dominus, et exaudivi te ut protegas gregem istum, et sit pax in diebus tuis. Ant. Benedictus tu in civitate. Benedictus in agro. Benedictus sermo oris tui. Ant. Multitudinem dierum et annos apponat tibi Dominus; misericordia et veritas non te deserant. Ant. Statuit illi Testamentum sempiternum, et dedit illi sacerdotium magnum. Vers. Justum deduxit Dominus. Ant. Qui me dignatus es de stercore erigere, miserere mihi servo tuo; et concede mihi gratiam ad regendam plebem tuam. Ant. Luce splendida fulgebis, et omnes fines terrae adorabunt te; nomen magnum invocabunt te.
 
 ### In die ad Vesperas.
 
 
-[0828C] {#pl.78.0828c}
+[828C] {#pl.78.828c}
 In die ad Vesperas.
 Antiph. Virgam virtutis tuae. Psal. Dixit Dominus. Ant. In concilio justorum. Psal. Confitebor. Ant. Potens in terra erit semen. Psal. Beatus vir. Ant. Pretiosa in conspectu. Psal. Credidi. Ant. Justi confitebuntur. Psal. Eripe me, Domine. Vers. Ecce sacerdos magnus.
 
 ### In Evangelio.
 
 
-[0828D] {#pl.78.0828d}
+[828D] {#pl.78.828d}
 In Evangelio.
 Antiph. Hodie huic domui salus a Deo facta est, atque supra firmam petram aedificata est Ecclesia Dei. Ant. Architectus fundavit domum istam, et sanctificavit eam, alleluia, quia sancta sanctorum manebunt in ea, alleluia.
 
@@ -2993,7 +2992,7 @@ Antiph. Regem virginum Dominum, venite, adoremus.
 In primo nocturno.
 
 
-[0829A] {#pl.78.0829a}
+[829A] {#pl.78.829a}
 Antiph. Ante thorum. Psal. Domine, Dominus noster. Ant. Haec est quae nescivit. Psal. Coeli enarrant. Ant. O quam pulchra est. Psal. Domini est terra. Vers. Specie tua.
 Responsoria unde supra.
 Resp. Diffusa est gratia. Vers. Myrrha et gutta. Resp. Veni, electa mea. Vers. Specie tua. Resp. Pulchra facie, sed pulchrior. Vers. Specie tua et pulchritudine.
@@ -3007,7 +3006,7 @@ Resp. Virgo gloriosa semper. Vers. Fiat, Domine, cor meum. Resp. Haec est virgo 
 ### In tertio nocturno.
 
 
-[0829B] {#pl.78.0829b}
+[829B] {#pl.78.829b}
 In tertio nocturno.
 Antiph. Revertere, revertere. Psal. Cantate Domino. 1. Ant. Haec est virgo sapiens. Psal. Dominus regnavit, exsultet. Ant. Tunc surrexerunt omnes. Psal. Dominus regnavit, irasc. Vers. Elegit eam Dominus.
 Responsoria unde supra.
@@ -3016,7 +3015,7 @@ Resp. Veni, sponsa Christi, accipe coronam quam tibi Dominus praeparavit; pro cu
 ### In matutinis Laudibus.
 
 
-[0829C] {#pl.78.0829c}
+[829C] {#pl.78.829c}
 In matutinis Laudibus.
 Antiph. Haec est virgo sapiens, et una de numero prudentum. Ant. Haec est virgo sapiens, quam Dominus invenit vigilantem. Ant. Veni, sponsa Christi, accipe coronam quam tibi Dominus praeparavit in aeternum. Ant. Media nocte clamor factus est: Ecce Sponsus venit, exite obviam ei. Ant. Benedico te, Pater, ut supra. Ant. Inventa una pretiosa margarita, dedit omnia sua, et comparavit eam. Vers. Diffusa est.
 
@@ -3027,7 +3026,7 @@ Antiph. Veniente Sponso, virgo prudens praeparata, 855 introivit cum eo ad nupti
 ### In dedicatione ecclesiae, in vigilia, ad Vesperas.
 
 
-[0829D] {#pl.78.0829d}
+[829D] {#pl.78.829d}
 In dedicatione ecclesiae, in vigilia, ad Vesperas.
 Vers. Domum tuam, Domine. Ant. Fundamenta templi hujus sapientia sua fundavit Deus, in quo Dominum coeli collaudant angeli. Si irruant venti, et fluant flumina, non poterunt illud movere unquam. Fundatum enim est supra petram. Ant. Lapides pretiosi. Ant. Vere locus iste sanctus est, et porta coeli.
 
@@ -3039,7 +3038,7 @@ Antiph. Regem magnum Dominum.
 In primo nocturno.
 
 
-[0830A] {#pl.78.0830a}
+[830A] {#pl.78.830a}
 Antiph. Tollite portas principes vestras, et elevamini, portae aeternales. Psal. Domini est terra. Ant. Erit mihi Dominus in Deum, et lapis iste vocabitur domus Dei. Psal. Deus noster refugium. Ant. Aedificavit Moyses altare Domino Deo. Psal. Magnus Dominus. Vers. Domum tuam, Domine.
 Responsoria unde supra.
 Resp. In dedicatione templi decantabat populus laudem, et in ore eorum dulcis resonabat sonus. Vers. In Hymnis et confessionibus benedicebant Dominum. Et in ore. Resp. Fundata est domus Domini super verticem montium, et exaltata est super colles, et venient ad eam omnes gentes, et dicent: Gloria tibi, Domine. Vers. Benedic, Domine, domum istam, quam aedificavi nomini tuo. Et venient. Vers. Venientes autem, ut supra. Resp. Si Dominus meus fuerit. Vers. Vere Dominus est in loco. Vers. Surgens ergo mane Jacob tulit lapidem quem supposuerat capiti suo, et erexit in titulum, fundens oleum desuper, dixit: Erit mihi.
@@ -3047,7 +3046,7 @@ Resp. In dedicatione templi decantabat populus laudem, et in ore eorum dulcis re
 ### In secundo nocturno.
 
 
-[0830B] {#pl.78.0830b}
+[830B] {#pl.78.830b}
 In secundo nocturno.
 Antiph. Non est hic aliud, nisi domus Dei, et porta coeli. Psal. Quam dilecta. Ant. Vidit Jacob scalam, summitas ejus coelos tangebat, et descendentes angelos, et dixit: Vere locus iste sanctus est. Psal. Fundamenta. Ant. Erexit Jacob lapidem in titulum, fundens oleum desuper. Psal. Domine, Deus salutis. Vers. Domus mea.
 Responsoria unde supra.
@@ -3058,33 +3057,33 @@ In tertio nocturno.
 Antiph. Qui habitat in adjutorio Altissimi, in protectione Dei coeli commorabitur. Psal. Ipsum. Ant. Templum Domini sanctum est, Dei cultura est, Dei aedificatio est. Psal. Cantate. 1. Ant. Benedicta gloria Domini de loco suo. Psal. Dominus regnavit, exsultet. Vers. Haec est domus Domini.
 
 
-[0830C] {#pl.78.0830c}
+[830C] {#pl.78.830c}
 Responsoria unde supra.
 Resp. Tu, Domine universorum. Vers. Qui regis. Resp. Audi, Domine, Hymnum. Vers. Respice de sanctuario. Resp. Respice, Domine, domum istam, quam aedificavi nomini tuo. Venientium in loco isto exaudi, Domine, preces in excelso solio gloriae tuae. 856 Vers. Audi, Domine, preces quas fundit famulus tuus coram te, ut aperias oculos tuos super domum istam. Quam aedificavi. Vers. Beati qui habitant in domo tua, Domine, in saecula saeculorum laudabunt te. Exaudi. Resp. Adduxisti sanctos tuos in praeparationem, quam praeparaverunt manus tuae, Domine. Vers. Haec est domus Domini, et porta coeli. Resp. Fundata est domus Domini super verticem montis Sion, et super cacumen ejus mater exsultet Ecclesia, et venient ad eam omnes gentes et laetabuntur, quia in ea decantet vox laetitiae. Vers. Mater Sion dicet: Homo, et homo natus est in ea. Et ipse fundavit eam Altissimus. Resp. Lapides pretiosi omnes muri tui, et turres gemmis aedificabuntur, et propugnacula ejus auro mundo. Vers. Duodecim portae, duodecim margaritae sunt, et ipsae duodecim margaritae lapides pretiosi. Vers. Haec est domus Domini, et porta coeli. Et vocabitur aula Dei. Resp. In montem Dei Oreb vidit tabernaculum Dei magnam lucem fulgentem, in quo cantent angeli, dicentes: Vere domus Dei hic, est habitatio sanctorum. Vers. Magnus Dominus.
 
 ### Antiphonae in matutinis Laudibus.
 
 
-[0830D] {#pl.78.0830d}
+[830D] {#pl.78.830d}
 Antiphonae in matutinis Laudibus.
 Antiph. Domum tuam, Domine, decet sanctitudo in longitudine dierum. Ant. Domus mea, domus Orationis vocabitur. Ant. Haec est domus Domini firmiter aedificata, bene fundata est supra firmam petram. Ant. Bene fundata est domus Domini supra firmam petram. Ant. Lapides pretiosi omnes muri tui, et turres Jerusalem gemmis aedificabuntur. Vers. Fundata est domus.
 
 ### In Evangelio.
 
 
-[0831A] {#pl.78.0831a}
+[831A] {#pl.78.831a}
 In Evangelio.
 Antiph. O quam metuendus est locus iste! vere non est hic aliud nisi domus Dei, et porta coeli. Ant. Zachaee, festinans descende, quia hodie in domo tua oportet me manere. At ille festinans descendit, et suscepit illum gaudens in domo sua. Hodie huic domui salus a Deo facta est, alleluia. Ant. Mane surgens Jacob, erigebat lapidem in titulum, fundens oleum desuper, votum vovit Deo. Vere locus iste sanctus est, et ego nesciebam. Ant. Sanctificavit Dominus tabernaculum suum, quia haec est domus Dei, in qua invocetur nomen ejus de quo scriptum est: Et erit ibi nomen meum, dicit Dominus. Ant. Asperges me, Domine, hyssopo, et mundabor, lavabis me, et super nivem dealbabor. Psal. Miserere mei, Deus. Ecce odor filii mei sicut odor agri quem benedixit Dominus. Ant. Sanctificavit Dominus tabernaculum suum: Deus in medio ejus non commovebitur. Psal. Deus noster.
 
 ### Antiphonae de Hymno trium puerorum.
 
 
-[0831B] {#pl.78.0831b}
+[831B] {#pl.78.831b}
 36 Antiphonae de Hymno trium puerorum.
 Antiph. Tres in fornace ignis deambulabant, et collaudabant Dominum regem, canentes ex uno ore Hymnum dicebant: Benedictus es Deus, alleluia. Ant. Video virum similem Filio Dei confortantem pueros in camino ignis, alleluia. Ant. Tres ex uno ore canebant regi magno: Gloria in excelsis Deo, allel. Ant. Tres ex uno ore clamabant in camino ignis, et psallebant: Benedictus Deus. Ant. Laudemus viros gloriosos, qui vicerunt regna mundi, alleluia. Ant. Tres video viros ambulantes per medium ignis, et aspectus quarti similitudo est Filii Dei, alleluia. Ant. Hymnum dicamus, 857 alleluia, Domino Deo nostro, alleluia. Ant. Benedictus es, Domine, qui intueris abyssos, et sedes super cherubim, allel. Ant. Benedictus Dominus Sidrac, Misac, et Abdenago, qui eruit servos suos de camino ignis ardentis, allel. Ant. Ambulabant in camino ignis pueri tres, et in medio eorum Filius Dei, et Hymnum Deo dicebant, allel. Ant. Sidrac, Misac et Abdenago, quasi ex uno ore Hymnum canebant Regi magno, allel. Ant. In camino ignis pueri tres uno ore collaudabant Deum, allel. Ant. Ambulabant in camino ignis pueri tres, et inter illos Deus erat Rex; et dicebant: Deum Regem habemus. Ant. Non cessabant ministri regis succendentes flammam, ut sanctos Dei pueros comburerent. De coelo venit tanquam spiritus roris flantis; refrigerium praestabat sanctis. Ant. Tres pueri in camino Trinitatem figurantes, et ignis minas conculcantes, haec laudantes cantabant: Benedictus es, deus Patrum nostrorum, alleluia. Ant. Tres pueri jussu regis in caminum missi sunt, non timentes flammam ignis, dicebant: Benedictus Deus. Ant. Anania, Azaria, Misael, Dominum benedicite in aeternum. Ant. Sidrac, Misac, Abdenago, magni servi Dei excelsi. Ant. Hymnum dicite, et superexaltate eum in saecula, et benedicite. Ant. Laudate, et superexaltate Dominum in saecula, et benedicite. Ant. Benedictus es in firmamento coeli, et laudabilis et gloriosus et superexaltatus in omnia saecula. Ant. In camino ignis ardentis pueri tres, et in medio eorum Deus erat Rex. Una voce dicebant: Benedictus es, Deus. Ant. Est Deus in coelis cujus [cui] nos servimus. Potens est eripere nos de camino ignis, et de manibus tuis, o rex, liberare nos.
 
 
-[0832A] {#pl.78.0832a}
+[832A] {#pl.78.832a}
 ( Desunt quinque lineae in Ms. )
 
 ### Responsoria de libro Regum.
@@ -3094,22 +3093,22 @@ Resp. Deus omnium exauditor est, ipse misit angelum suum, et tulit me de ovibus 
 ### Antiphonae in eodem.
 
 
-[0832C] {#pl.78.0832c}
+[832C] {#pl.78.832c}
 Antiphonae in eodem.
 
 
-[0832D] {#pl.78.0832d}
+[832D] {#pl.78.832d}
 Antiph. Loquere, Domine, quia audivit servus tuus. Ant. Cognoverunt omnes a Dan usque Bersabee, quod fidelis Samuel propheta esset Domini. Ant. Praevaluit David in Philistaeo in funda et lapide, in nomine Domini. Ant. Nonne iste est David, de quo canebant in choro dicentes: Saul percussit mille, et David decem millia in millibus suis. Ant. Iratus Saul dixit: Mihi mille dederunt, et filio Isai dederunt decem millia. Ant. Quis enim in omnibus 39 sicud [sicut] David fidelis inventus est in regno tuo, egrediens et regrediens, et pergens ad imperium regis. Ant. Dixitque universus populus ad Samuel: Ora pro nobis ad Dominum Deum tuum, ut non moriamur universi pro peccatis nostris. Ant. Dixitque David ad Dominum, cum vidisset angelum caedentem populum: Ego sum qui peccavi, ego inique egi; isti qui oves sunt quid fecerunt? Avertatur, obsecro, Domine, ira tua a populo tuo, allel. Ant. Rex autem David cooperto capite incedens lugebat filium, dicens: Absalon fili mi, fili mi Absalon, quis mihi det ut ego moriar pro te, fili mi Absalon.
 
 ### Responsoria de Sapientia Salomonis.
 
 
-[0833A] {#pl.78.0833a}
+[833A] {#pl.78.833a}
 40 Responsoria de Sapientia Salomonis.
 Resp. Emitte, Domine, sapientiam de sede magnitudinis tuae; ut mecum sit, et mecum laboret: ut sciam quid acceptum sit coram te omni tempore. Vers. Da mihi, Domine, sedium tuarum assistricem sapientiam. Ut. Resp. Domine Pater, et Deus vitae meae, ne derelinquas me in cogitatu maligno. 859 Extollentiam oculorum meorum ne dederis mihi, et desiderio [desiderium] maligno averte a me, Domine. Aufer a me concupiscentiam, et animo irreverenti et infrunito ne tradas me, Domine. Vers. Da mihi, Domine, ut supra. Et animo. Resp. Da mihi, Domine, sedium tuarum assistricem sapientiam; et noli me reprobare a pueris tuis, quoniam servus tuus sum ego, et filius ancillae tuae. Vers. Domine Pater, et Deus vitae meae, ne derelinquas me in cogitatu maligno. Resp. Gyrum coeli circuivi sola, et in fluctibus maris ambulavi. In omni gente et in omni populo primatum tenui, superborum et sublimium colla propria virtute calcavi. Vers. Ego in altissimis inhabitavi, et thronus meus in columna nubis. Superborum. Resp. Initium sapientiae timor Domini; intellectus bonus facientibus eam: laudatio ejus manet in saeculum saeculi. Vers. Dispersit, dedit pauperibus. Laudatio. Resp. Verbum iniquum et dolosum longe fac a me, Domine; divitias et paupertates ne dederis mihi, sed tantum victui meo tribue necessaria. Vers. Ne forte satiatus evomam illud, et perjurem nomen Dei mihi. Sed. Resp. Ne derelinquas me, Domine Pater, et dominator vitae meae, ut non corruam in conspectu adversariorum meorum, ne gaudeat de me inimicus meus. Vers. Apprehende arma et scutum, ut supra. Ne gaudeat. Resp. Magna enim sunt judicia tua, Domine et inenarrabilia verba tua: magnificasti populum, et honorasti. Vers. Deduxisti sicut oves populum tuum, in manu Moysi et Aaron. Magnificasti. Resp. Super salutem et omnem pulchritudinem dilexi sapientiam, et proposui pro luce habere illam. Venerunt mihi omnia bona pariter cum illa. Vers. Dixi sapientiae: Soror mea es, et prudentiam vocavi, anima mea. Venerunt. Resp. Quae sunt in corde hominum oculi tui vident, Domine, et in libro tuo omnia scribentur. Homo videt in facie, Deus autem in corde. Vers. Imperfectum meum viderunt oculi tui. Et in. Resp. Praebe, fili, cor tuum mihi, et oculi tui vias meas custodiant, ut addatur gratia capiti tuo. Vers. Attende, fili mi, sapientiam meam, et ad eloquium meum inclina aurem tuam. Ut addatur. Resp. In principio Deus antequam terram faceret, priusquam abyssos constitueret priusquam produceret fontes aquarum, antequam montes collocarentur, ante omnes colles generavit me Dominus. Vers. Ego in altissimis habito. Ante omnes colles.
 
 
-[0833D] {#pl.78.0833d}
+[833D] {#pl.78.833d}
 ( Desunt tres lineae in Ms. )
 
 ### Antiphonae in eodem.
@@ -3119,19 +3118,19 @@ Antiph. Salomon fili, scito Deum Patris tui, et servi ei corde perfecto, et anim
 ### Responsoria de beato Job.
 
 
-[0834A] {#pl.78.0834a}
+[834A] {#pl.78.834a}
 41 Responsoria de beato Job.
 Resp. Si bona suscipimus de manu Domini, mala autem quare non sustineamus? Dominus dedit, Dominus abstulit; sicut Domino placuit, ita factum est. Sit nomen Domini benedictum. Vers. In omnibus his non peccavit Job labiis suis, neque stultum quid contra Deum locutus est. Resp. Antequam comedam suspiro, et tanquam inundantes aquae sic rugitus meus, quia timor quem timebam evenit mihi, et quod verebar accidit. Nonne dissimulavi, nonne silui, et jam quievi, et venit super me misericordia tua, Domine. Vers. Nolo multa fortitudine contendat mecum, nec magnitudinis suae mole me premat; aequitatem proponat contra me. Resp. Utinam appenderentur peccata mea quibus iram merui, et calamitas quam patior, in statera! Vers. Quasi arena maris haec gravior appareret; unde et verba mea dolore sunt plena. Et calamitas. Resp. Quare detraxistis sermonibus veritatis? ad increpandum verba componitis, et subvertere nitimini amicum vestrum. Verumtamen quae cogitastis explete. Vers. Militia est vita hominis super terram, et sicut dies mercenarii dies ejus. Verumtamen. Resp. Induta est caro mea putredine, et sordibus pulveris cutis mea aruit et contracta est. Memento mei, Domine, quia ventus est vita mea. Vers. Dies mei sicut umbra declinaverunt, et ego sicut fenum arui. Memento. Resp. Memento mei, Deus quia ventus est vita mea; nec aspiciat me visus hominis. Vers. De profundis clamavi ad te, Domine, Domine, exaudi vocem meam. Nec aspiciat. Resp. Paucitas dierum meorum finitur brevi. Dimitte me, Domine; sine, plangam paululum dolorem meum, antequam vadam ad terram tenebrosam et opertam mortis caligine. Vers. Ecce in pulvere sedeo, et in pulvere dormio; et si mane me quaesieris, non subsistam. Antequam. Resp. Ne abscondas me, Domine, a facie tua. Manum tuam longe fac a me, et formido tua non me terreat. Vers. Voca me, et respondebo tibi; aut certo loquar, et tu responde mihi. Manum. Resp. Quis mihi tribuat ut in inferno protegas me, et abscondas me, donec pertranseat furor tuus, Domine; nisi tu qui solus es Deus, ut constituas tempus in quo recorderis mei. Vers. Nunquid sicut dies hominis dies tui, ut quaeras iniquitatem meam, cum sit nemo qui de manu tua possit eruere. Nisi. Resp. Nunquid Dominus supplantat judicium, aut omnipotens subvertit quod justum est? Libera me, Domine, et pone me juxta te, et cujusvis manus pugnet contra me. Vers. Apprehende arma et scutum, et exsurge in adjutorium mihi. Libera. Resp. Nocte os meum perforatur doloribus, et qui me comedumt non dormiunt. A multitudine eorum consumitur vestimentum. Comparatus sum luto, et assimilatus sum favillae et cineri. Vers. O custos hominum! quare posuisti me contrarium tibi, et factus sum mihimetipsi gravis? Parce mihi, Domine, nihil enim sunt dies mei. Comparatus. Resp. Scio, Domine, quia morti me traditurus es, ubi constituta est omnis domus viventium; spero in te, Domine, quia non ad consumptionem meam emittis manum tuam, et si in profundo inferni demersus fuero, 861 inde me liberabis. Vers. Si ascendero in coelum, tu illic es, si descendero in infernum. Inde me.
 
 ### Antiphonae in eodem.
 
 
-[0834D] {#pl.78.0834d}
+[834D] {#pl.78.834d}
 Antiphonae in eodem.
 Antiph. Cum audisset Job nuntiorum verba, sustinuit patienter et ait: Si bona suscepimus de manu Domini, mala autem quare non sustineamus? In omnibus his non peccavit Job labiis suis, neque aliquid stultum contra Deum locutus est. Ant. In omnibus his non peccavit Job labiis suis, neque stultum quid contra Deum locutus est. Ant. Quantas habeo iniquitates et peccata, ostende mihi. Cur faciem tuam abscondis, et arbitraris me inimicum tibi?
 
 
-[0835A] {#pl.78.0835a}
+[835A] {#pl.78.835a}
 ( Deest linea in Ms. )
 
 ### Responsoria de Tobia.
@@ -3141,21 +3140,21 @@ Resp. Peto, Domine, ut de vinculo improperii hujus absolvas me, aut certe desupe
 ### Antiphonae in eodem.
 
 
-[0835B] {#pl.78.0835b}
+[835B] {#pl.78.835b}
 Antiphonae in eodem.
 Antiph. Ne reminiscaris, Domine, delicta mea, vel parentum meorum, neque vindictam sumas de peccatis meis. Ant. Memor esto, fili, quoniam pauperem vitam gerimus. Habebis multa bona si timueris Deum. Ant. Omni tempore benedic Deum.
 
 ### Responsoria de Judith.
 
 
-[0835C] {#pl.78.0835c}
+[835C] {#pl.78.835c}
 43 Responsoria de Judith.
 Resp. Adonai, Domine Deus magne et mirabilis, qui dedisti salutem in manu feminae, exaudi preces servorum tuorum. Vers. Qui regis, ut supra. Resp. Tribulationes civitatum audivimus, quas passae sunt, et defecimus. Timor et hebetudo mentis cecidit super nos, et super liberos nostros. Ipsi montes nolunt recipere fugam nostram. Domine, miserere. Vers. Qui regis, ut supra. Vers. Peccavimus cum patribus nostris, injuste egimus, iniquitatem fecimus. Domine, miserere. Resp. Benedixit te Dominus in virtute sua, qui per te ad nihilum 862 redegit inimicos nostros, ut non deficiat laus tua de ore hominum. Vers. Benedicta es tu a Domino Deo excelso, prae omnibus mulieribus. Ut non deficiat. Resp. Nos alium Deum nescimus praeter Dominum in quo speramus, qui non despicit nos, nec amovet salutem a genere nostro. Vers. Quoniam omnes dii gentium daemonia, Dominus autem coelos fecit. Qui non. Resp. Dominator Domine coelorum et terrae, Creator aquarum, Rex universae creaturae tuae, exaudi Orationem servorum tuorum. Vers. Qui regis. Vers. Tu, Domine, cui humilium semper et mansuetorum placuit deprecatio. Exaudi. Resp. Domine Deus qui conteris bella ab initio, eleva brachium tuum super gentes, quae cogitant servis tuis mala, et dextera tua glorificetur in nobis. Vers. Qui regis. Vers. Allide virtutem eorum in virtute tua, cadat virtus eorum in iracundia tua. Et dextera. Resp. Vos qui in turribus estis, aperite portas. Dominus omnipotens fecit virtutem, et victoriam dedit de inimicis nostris. Vers. Laudate Dominum Deum nostrum, qui non deseruit sperantes in se, et in me adimplevit misericordiam suam, quam promisit domui Israel. Vers. Laudate Dominum, omnes gentes, et collaudate eum, omnes populi.
 
 ### Antiphona in eodem.
 
 
-[0836A] {#pl.78.0836a}
+[836A] {#pl.78.836a}
 Antiphona in eodem.
 Antiph. Adonai, Domine Deus magne et mirabilis, qui dedisti salutem in manu feminae, exaudi preces servorum tuorum.
 
@@ -3166,14 +3165,14 @@ Resp. Domine Rex omnipotens, in ditione tua cuncta sunt posita, et non est qui p
 ### Antiphona in eodem.
 
 
-[0836B] {#pl.78.0836b}
+[836B] {#pl.78.836b}
 Antiphona in eodem.
 Antiph. Domine Rex omnipotens, in ditione tua cuncta sunt posita, et non est qui possit tuae resistere voluntati.
 
 ### Responsoria de Esdra.
 
 
-[0836C] {#pl.78.0836c}
+[836C] {#pl.78.836c}
 Responsoria de Esdra.
 Resp. Memento mei, Deus, in bono, et ne deleas 863 miserationes meas, quas feci in domo Dei mei, et in caeremoniis ejus. Vers. Memento verbi tui servo tuo, Domine, in quo mihi spem dedisti. In. Vers. Recordare mei, Domine Deus meus. Et ne deleas.
 
@@ -3186,7 +3185,7 @@ Antiph. Memento, Domine, et ostende nobis in tempore tribulationis.
 Resp. Adaperiat Dominus cor vestrum in lege sua, et in praeceptis suis; et faciat pacem in diebus nostris. Concedat vobis salutem, et redimat vos a malis. Vers. Exaudiat Dominus orationes vestras, et reconcilietur vobis. Concedat. Resp. Tua est potentia, tuum regnum, Domine. Tu es super omnes gentes. Da pacem, Domine, in diebus nostris. Vers. Qui regis, Tu es. Vers. Creator omnium Deus, terribilis et fortis, justus et misericors. Da pacem. Resp. Refulsit sol in in clypeis aureis, et resplenduerunt montes ab eis, et fortitudo gentium dissipata est. Vers. Dirumpam vincula populi mei, dicit Dominus, et disperdam omnia mala quae induxi super cum. Et fortitudo. Resp. Impetum inimicorum ne timueritis. Memores estote, quomodo salvi facti sunt patres nostri. Et nunc clamemus in coelum, et miserebitur nostri Deus noster. Vers. Mementote mirabilium ejus quae fecit Pharaoni et exercitui ejus [quos] projecit in mari. Et nunc. Resp. Ornaverunt faciem templi coronis aureis, et dedicaverunt altare Domino; et facta est laetitia magna in populo. Vers. In Hymnis et confessionibus benedicebant Deum. Et facta est. Resp. In Hymnis et confessionibus benedicebant Dominum, quia magna fecit in Israel, et victoriam dedit illis Dominus omnipotens. Vers. Ornaverunt faciem templi coronis aureis, et dedicaverunt altare Domino. Qui magna. Resp. Congregati sunt inimici nostri, et gloriantur in virtute sua. Contere fortitudinem illorum, Domine, et disperge illos, ut cognoscant quia non est alius qui pugnat pro nobis, nisi tu, Deus noster. Vers. Disperge illos in virtute tua, et destrue eos, protector noster, Domine. Ut cognoscant. Resp. Dixit Judas fratribus suis: Elige tibi viros, et vade, libera fratres tuos in Galilaeam. Ego autem et Jonathas frater meus ibimus in Galaaditim. Sicut fuerit voluntas in coelo, sic fiat. Vers. Et nunc clamemus in coelum, et miserebitur nostri. Sicut fuerit. Resp. Hic est fratrum amator, et populi Israel; hic est qui multum orat pro populo, et universa sancta civitate Jerusalem. Vers. Ecce quam bonum et quam jucundum habitare fratres in unum. Et universa. Resp. Exaudiat Dominus Orationes vestras, et reconcilietur vobis; nec vos deserat in tempore malo Dominus Deus vester. Vers. Adaperiat Dominus cor vestrum in lege sua, et in praeceptis suis; et faciat pacem Dominus. Resp. Congregatae sunt gentes in multitudine, ut dimicent contra nos, et ignoramus quid agere debeamus. Domine Deus, ad te sunt oculi nostri, ne pereamus. Vers. Qui regis. Vers. Tu scis quae cogitant in nos, quomodo poterimus subsistere ante faciem illorum, nisi tu adjuves nos. Domine Deus. Resp. Tu, Domine universorum, qui nullam habes indigentiam, voluisti templum tuum fieri in nobis. Conserva domum istam immaculatam in aeternum, Domine. Vers. Qui regis. Conserva.
 
 
-[0837B] {#pl.78.0837b}
+[837B] {#pl.78.837b}
 864
 Antiphonae in eodem.
 Antiph. Lugebat autem Judam Israel planctum magnum, et dicebat: Quomodo cecidit potens, qui salvum [faciebat] populum Domini. Ant. Adaperiat Dominus cor vestrum in lege sua, et in praeceptis suis, et faciat pacem. Ant. Tua est potentia, tuum regnum, Domine. Tu es super omnes gentes. Da pacem, Domine, in diebus nostris. Ant. Disrumpam vincula populi mei, dicit Dominus, et disperdam omnia mala quae induxi super eum.
@@ -3194,12 +3193,12 @@ Antiph. Lugebat autem Judam Israel planctum magnum, et dicebat: Quomodo cecidit 
 ### Responsoria de prophetis minoribus uno de majoribus .
 
 
-[0837C] {#pl.78.0837c}
+[837C] {#pl.78.837c}
 45 Responsoria de prophetis minoribus [uno de majoribus ].
 Resp. Vidi Dominum sedentem super solium excelsum et elevatum. Et plena erat omnis terra Majestate ejus; et ea quae sub ipso erant replebant templum. Vers. Seraphim quoque stabant juxta illud, sex alae uni, et sex alae alteri. Et plena. Resp. Aspice, Domine, de sede sancta tua, et cogita de nobis. Inclina, Deus meus, aurem tuam et audi, aperi oculos tuos, et vide tribulationem nostram. Vers. Qui regis Israel, intende, qui deducis velut ovem Joseph, qui sedes super cherubim. Aperi. Resp. Aspice, Domine, quia facta est desolata civitas plena divitiis. Sedet in tristitia domina gentium, Non est qui consoletur eam nisi tu Deus. Vers. Qui dicunt, exinanite, exinanite, quoadusque fundamentum in ea, filia Babylonis misera. Resp. Super muros tuos, Jerusalem, constitui custodes, tota die et nocte non tacebunt laudare nomen Domini. Vers. Qui reminiscimini Domini, ne taceatis, et ne detis silentium ei. Tota die. Resp. Muro tuo inexpugnabili circumcinge nos, Domine, et armis tuae potentiae protege nos semper. Libera, Domine Deus Israel, clamantes ad te. Vers. Qui regis. Vers. Erue nos in mirabilibus tuis, et da gloriam nomini tuo. Et armis. Resp. Sustinuimus pacem et non venit. Quaesivimus bona et ecce turbatio. Cognovimus, Domine, peccata nostra; non in perpetuum obliviscaris nos. Vers. Peccavimus cum patribus nostris, injuste egimus, iniquitatem fecimus. Non in perpetuum. Resp. Oravi Deum meum ego Daniel, dicens: Exaudi, Domine, preces servi tui; illumina faciem tuam super sanctuarium tuum, et propitius intende populum istum, super quem invocatum est nomen tuum, Deus. Vers. Qui regis. Resp. Misit Dominus angelum suum, et conclusit ora leonum; et non contaminaverunt, quia coram eo justitia inventa est in me. Vers. Misit Deus misericordiam suam, ut supra. Resp. Angustiae mihi undique, et quid eligam ignoro. Melius est mihi incidere in manus hominum, quam derelinquere legem Dei mei. Vers. Si enim hoc egero mors mihi est, si autem non egero non effugiam manus vestras. Resp. Laudabilis populus, quem Dominus exercituum benedixit dicens: Opus manuum mearum tu es, haereditas mea, Israel. Vers. Qui regis. Opus. Vers. Beata gens cujus Dominus Deus ejus, populus electus in haereditate. Opus. Resp. Redemit Dominus populum suum; et venient, et exsultabunt in monte Sion, et gaudebunt de bonis Domini, super frumentum, vinum, et oleum; et ultra non esurient. Vers. A fructu frumenti, vini et olei, multiplicati sunt. Et ultra. Resp. A facie furoris tui, Deus, conturbata est omnis terra; sed tu, Domine, miserere. Et ne facias consummationem. Vers. Qui regis. Vers. Converte nos, Deus salutaris noster, et averte iram tuam a nobis. Et ne.
 
 
-[0838B] {#pl.78.0838b}
+[838B] {#pl.78.838b}
 ( Desunt tres lineae in Ms. )
 865
 Antiphonae in eodem.
@@ -3208,7 +3207,7 @@ Antiph. Vidi Dominum sedentem super solium excelsum; et plena erat omnis terra m
 ### Antiphonae quotidianis diebus.--Ad Invitatorium.--Feria secunda.
 
 
-[0838C] {#pl.78.0838c}
+[838C] {#pl.78.838c}
 Antiphonae quotidianis diebus.--Ad Invitatorium.--Feria secunda.
 Antiph. Venite, exsultemus Domino.
 
@@ -3236,45 +3235,45 @@ Antiph. Dominum Deum nostrum, venite, adoremus.
 ### Antiphonae ad Invitatorium de cunctis festivitatibus sanctorum, et diebus Dominicis.
 
 
-[0838D] {#pl.78.0838d}
+[838D] {#pl.78.838d}
 Antiphonae ad Invitatorium de cunctis festivitatibus sanctorum, et diebus Dominicis.
 Antiph. Regem venturum Dominum, venite, adoremus. Ant. Christus natus est nobis, venite, adoremus. Ant. Regem magnum Dominum, venite, adoremus. Ant. Praeoccupemus [faciem] Domini, et in Psalmis. Ant. In manu tua, Domine, omnes fines terrae. Ant. Venite adoremus, et procidamus ante Deum. Ant. Dominum qui fecit nos, venite, adoremus. Ant. Hodie si vocem Domini audieritis, nolite. Ant. Ipsi vero non cognoverunt vias meas. Ant. Ecce venit Rex, occurramus obviam Salvatori nostro. Ant. Christus apparuit nobis, venite, adoremus, Ant. Praeoccupemus faciem Domini, venite, adoremus eum. Ant. Quoniam Deus magnus Dominus, et Rex magnus super omnes. Ant. Venite, 866 adoremus Dominum, qui in sanctis gloriosus. Ant. Adoremus Deum, quia ipse fecit nos. Ant. Populus Domini et oves pascuae ejus, venite, adoremus. Ant. Non sit vobis vanum mane surgere ante lucem.
 
 ### In sanctissima nocte Paschae, ad Invitatorium.
 
 
-[0839A] {#pl.78.0839a}
+[839A] {#pl.78.839a}
 In sanctissima nocte Paschae, ad Invitatorium.
 Antiph. Alleluia, de [Deum] praeoccupemus, allel. Ant. Surrexit Dominus vere, allel. Ant. Christum ascendentem in coelum. Ant. Alleluia. Spiritus Domini replevit orbem terrarum. Ant. Regem apostolorum Dominum, venite, adoremus. Ant. Regem martyrum Dominum, venite, adoremus. Ant. Regem confessorum Dominum, venite, adoremus. Ant. Regem virginum Dominum, venite, adoremus. Ant. Regem archangelorum Dominum, venite, adoremus. Ant. Regem praecursoris Dominum, venite, adoremus. Ant. Mirabilem Dominum in sanctis suis, venite, adoremus.
 
 ### Antiphonae in Evangelio de prophetia Zachariae.
 
 
-[0839B] {#pl.78.0839b}
+[839B] {#pl.78.839b}
 Antiphonae in Evangelio de 46 prophetia Zachariae.
 Antiph. Benedictus Deus Israel. Ant. Benedictus Dominus, quia visitavit nos, et ab inimicis nostris liberavit nos. Ant. Benedictus Dominus, quia visitavit plebem suam; et benedictus Deus meus, qui liberavit eam de tenebris, et umbra mortis, allel. Ant. Benedictus Dominus Deus Israel, et benedictum nomen Domini Jesu de die in diem. Benedictus Deus. Ant. Visitavit et fecit redemptionem Dominus plebis suae. Ant. Visita, et libera plebem tuam, Domine. Antiph. Visita, Domine, plebem tuam; et libera eam a tenebris, et umbra mortis, sicut locutus es. Ant. Visitavit nos Dominus et illuminavit nos, et liberavit nos ab inimicis nostris. Ant. Erexit Dominus nobis cornu salutis, in domo David pueri sui. Ant. Erexit nobis Dominus cornu, allel., in domo David pueri sui, allel. Sicut locutus est, allel., allel. Ant. In domo David pueri sui fecit redemptionem Dominus plebis suae. Ant. Sicut locutus es per os sanctorum, Domine, recordare Testamenti tui. Ant. Salutem ex inimicis nostris, et de manu omnium qui nos oderunt, libera nos, Domine. Ant. Liberati ab inimicis nostris, serviamus Domino in sanctitate. Ant. Liberavit nos Dominus ab inimicis nostris, et de manu omnium qui oderunt nos. Ant. De manu omnium qui nos oderunt, libera nos, Domine. Ant. Ad faciendam nobis, Domine, misericordiam, liberati serviamus Domino. Ant. Liberati serviamus Domino in sanctitate. Ant. Memorare, Domine, Testamenti sancti tui; et fac nobiscum redemptionem. Ant. Jusjurandum quod juravit Dominus, daturum se nobis. Ant. Sine timore et de manibus inimicorum nostrorum liberati. Ant. In sanctitate serviamus Domino; et liberabit nos ab inimicis nostris. Ant. Ad dandam scientiam plebi tuae, Domine, in remissionem peccatorum eorum. Ant. Da scientiam plebi tuae, Domine, in remissionem peccatorum eorum. Ant. Per viscera misericordiae Dei nostri, visitavit nos Oriens ex alto. Ant. Visitavit nos Oriens ex alto, benedictus Dominus. Ant. Oriens ex alto, redemit nos Deus Israel, alleluia. Ant. Illuminare, Domine, de his qui in tenebris sedent, et dirige pedes nostros in viam pacis, alleluia, alleluia. Ant. Illumina, Domine, sedentes 867 in tenebris, et umbra mortis. Ant. Sedentes in tenebris, et umbra mortis, illumina, Domine, Deus Israel. Ant. Visitare et illuminare. Ant. Ad dirigendos pedes nostros in viam pacis, Deus Israel. Ant. Dirige pedes nostros. Ant. Dirige pedes nostros in viam pacis, sicut locutus es. Ant. In viam pacis dirige nos, Domine.
 
 ### Item Antiphonae in Evangelio cum alleluia.
 
 
-[0839D] {#pl.78.0839d}
+[839D] {#pl.78.839d}
 Item Antiphonae in Evangelio cum alleluia.
 Antiph. Benedictus Dominus, qui visitavit. Ant. Visita, Domine, plebem tuam. Ant. Erexit nobis Dominus cornu. Ant. Memorare, Domine, allel., alleluia. Ant. Oriens ex alto redemit nos. Ant. Illuminare, Domine. Ant. Dirige, Domine, alleluia. Ant. Allel. Fecit Dominus redemptionem.
 
 ### Antiphonae de Hymno sanctae Mariae.
 
 
-[0840A] {#pl.78.0840a}
+[840A] {#pl.78.840a}
 Antiphonae de Hymno sanctae Mariae.
 Antiph. Magnificat anima mea Dominum. Ant. Magnificat anima mea Dominum, et sanctum nomen ejus. Ant. Magnificet te semper anima mea, Deus meus. Ant. Magnificat anima mea Dominum, quia respexit Deus humilitatem meam. Ant. Magnificamus te, Domine, quia fecisti nobiscum magnalia, sicut locutus es. Ant. Magnificemus Christum Regem Dominum, qui superbos humiliat, et exaltat humiles. Ant. Exsultavit spiritus meus, in Deo salutari meo. Ant. Exsultat spiritus meus, in Domino Deo salutari meo. Ant. In Deo salutari meo exsultavit spiritus meus. Ant. Respexisti humilitatem meam, Domine Deus meus. Ant. Respice humilitatem meam, Domine. Ant. Respexit Dominus humilitatem meam, et fecit in me magna, qui potens est. Ant. Quia respexit Deus humilitatem meam, beatam me dicent omnes generationes. Ant. Quia fecit mihi Dominus magna quia potens est, et sanctum nomen ejus. Ant. Qui fecit in me magna, potens est; recordatus Dominus misericordiae suae. Ant. Recordatus mei Deus, fecit in me magna quia potens est. Ant. Fecit in me Deus meus magna quia potens est, et sanctum nomen ejus. Ant. Fac nobiscum, Domine, magna, quia potens es, sicut locutus es. Ant. Sanctum est nomen tuum, Domine, a progenie in progenies. Ant. Misericordia Dei et sanctum nomen ejus, super timentibus eum. Ant. Misericordia Domini a progenie in progenies, timentibus eum. Ant. A progenie in progenies misericordia tua, Domine. Ant. Super timentes Dominum misericordia ejus. Ant. Fecit potentiam Dominus in brachio suo, et exaltavit humiles. Ant. Deposuit potentes sanctos persequentes, et exaltavit humiles Christum confitentes. Ant. Deposuit Dominus potentes de sede, et exaltavit humiles. Ant. Exalta, Domine, humiles, sicut locutus es. Esurientes, Domine, reple bonis, sicut locutus es patribus nostris. Ant. Suscepit Israel puerum suum: recordatus Dominus misericordiae suae. Ant. Suscepit Israel puerum suum, sicut juravit Abraham et semini ejus. Exaltavit humiles usque in saeculum. Ant. Sicut locutus es ad patres nostros, Domine, memorare misericordiae tuae. Ant. Ad patres nostros, Dominus locutus est, a progenie in progenies. Ant. Abraham et semen ejus usque in saeculum magnificans Dominum.
 
 
-[0840C] {#pl.78.0840c}
+[840C] {#pl.78.840c}
 ( Desunt duae lineae in Ms. )
 Antiph. In omnem terram, allel., allel., allel., allel., allel. 868 Ant. Clamaverunt justi, allel., allel., allel., allel. Ant. Constitues eos, allel., allel., allel., allel., allel., allel., allel. Ant. Dedisti haereditatem, allel., allel., allel., allel. Ant. Annuntiaverunt, allel., allel., allel., allel., allel., allel. Ant. Exaltabuntur cornua justi, allel., allel., allel. Ant. Dominus Jesus postquam locutus, allel., allel., alell., allel., allel., allel., Ant. Dives ille, allel., allel., allel., allel., allel. Ant. Sursum corda suspendi, fili, allel., allel., allel., allel. Ant. Petrus et Joannes, allel., allel., allel., allel., allel. Ant. Ego pro te rogavi, Petre, allel., allel., allel., allel., allel., allel. Ant. Et recordatae sunt, allel., allel., allel., allel., allel., allel., allel., allel., allel., allel., allel. Ant. Significavit Dominus Petro, allel., allel., allel., allel., allel. Ant. Ite, dicite Joanni, alleluia, allel., allel., allel., allel., allel., allel. Ant. Simon Joannis, diligis me plus his, allel., allel., allel., allel., allel. Ant. Gloriosa genitrix, alleluia, alleluia, allel., allel., allel., allel., allel., allel., allel. Ant. Argentum et aurum, allel., allel., allel. Ant. Estote fortes in bello, allel., allel., allel., allel., allel. Ant. Juravit Dominus, allel., allel., allel. Ant. Benedictus Dominus, quia visitavit, allel., allel., allel., allel., allel., allel. Ant. In velamento clamabant, allel., allel., allel., allel., allel., allel. Ant. Unus ex duobus, allel., allel. allel., allel., allel., allel., Ant. Hymnum dicamus, allel., allel., allel., allel., allel. Ant. Dum venerit Filius hominis, allel., allel., allel., allel. Ant. Inter natos mulierum, allel., allel., allel., allel. Ant. Potens in terra erit semen ejus, allel., allel., allel., allel. Ant. Ante thorum hujus Virginis, allel., allel., allel., allel., allel. Ant. Media nocte clamor, allel., allel., allel., allel., allel. Ant. Secus decursus aquarum, allel., allel., allel., allel., allel., allel., allel., allel. Ant. Volo, Pater, allel., allel., allel., allel. Ant. Quem vidistis, allel., allel., allel., allel., allel., allel., alle., allel., allel., allel., allel. Ant. Puer Jesus, allel., allel., allel., allel., allel., allel. Ant. Germinavit radix Jesse, allel., allel., allel., allel., allel., allel., allel., allel. Ant. Apertis thesauris suis, allel., allel., allel., allel., allel., allel. Ant. Non in solo pane vivit homo. allel., allel., allel., allel., allel. Ant. Posuerunt super caput ejus, allel., allel., allel., allel. Ant. Data est mihi omnis potestas, allel., allel., allel., allel. Ant. Jusjurandum quod juravit, allel., allel., allel., allel. Ant. Nato Domino angelorum, allel., allel., allel., allel., allel., allel. Ant. Post passionem Domini, allel., allel., allel., allel., allel., allel., allel., allel., allel., allel., allel., allel., allel. Ant. Misi digitos meos, allel., allel., allel., allel., allel., allel., allel., allel., allel., allel., allel. Ant. Venientes venient, allel., allel., allel., allel., allel., allel., allel. Ant. Tulit ergo lectum suum, allel., allel., allel., allel., allel., allel., allel., allel., allel. Ant. Ecce vir Israelita, allel., allel., allel, allel. Ant. O sapientia, allel., allel., allel., allel., allel., allel., allel., allel., allel., allel. allel. Ant. Beatus vent., allel., allel., allel., allel., allel., allel., allel., allel., allel. Ant. Ecce veniet Deus et homo, allel., allel., allel., allel., allel., allel. Ant. Nesciens mater Virgo virum, allel., allel., allel., allel., allel., allel., allel., allel., allel., allel., allel., allel. Ant. Dabit ei Dominus sedem David, allel., allel., allel., allel., allel., allel. Ant. Pastor bonus, allel., allel, allel., allel., allel., Ant. Illuminare, Domine, allel., allel., allel., allel., allel., allel. Ant. Memorare, Domine, allel., allel., allel., allel., allel. Ant. Magnum haereditatis, allel., allel., allel., allel., allel., allel., allel., allel., allel., allel. Ant. Et respicientes, allel., allel., allel., allel., allel., allel., allel., allel. Ant. Isti sunt sermones, allel., allel., allel., allel., allel., allel., allel., allel., allel. Ant. Modicum et non 869 videbitis, allel., allel., allel., allel. allel., allel., allel. allel., allel., allel., Ant. Qui sequitur me, allel., allel., allel., allel., allel., allel., allel.
 
 
-[0841C] {#pl.78.0841c}
+[841C] {#pl.78.841c}
 ( Deest linea in Ms. )
 
 ### Incipiunt Antiphonae per Dominicas ab Octava Pentecostes usque ad Adventum Domini.
@@ -3284,7 +3283,7 @@ Incipiunt Antiphonae per Dominicas ab Octava Pentecostes usque ad Adventum Domin
 Dominica 1.
 
 
-[0841D] {#pl.78.0841d}
+[841D] {#pl.78.841d}
 Antiph. Homo quidam erat dives et induebatur purpura et bysso, et epulabatur quotidie splendide. Et erat quidam mendicus nomine Lazarus. Factum est autem ut moreretur mendicus, et portaretur ab angelis in sinu Abrahae. Ant. Factum est autem ut moreretur mendicus, et portaretur ab angelis in sinu Abrahae. Ant. Pater Abraham, ut supra. Ant. Dives ille. Ant. Fili, recordare.
 ( Desunt duae lineae in Ms. )
 
@@ -3295,7 +3294,7 @@ Antiph. Quidam homo fecit coenam magnam, et vocavit multos; et misit servum suum
 ### Dominica 3.
 
 
-[0842A] {#pl.78.0842a}
+[842A] {#pl.78.842a}
 Dominica 3.
 Antiph. Quis ex vobis homo qui habet centum oves, et si perdiderit unam ex illis, nonne dimittit nonaginta novem in deserto, et vadit ad illam quae perierat donec inveniet eam. Ant. Congratulamini mihi, quia invenio ovem meam quae perierat, dicit Dominus. Ant. Quae mulier habens drachmas decem, et si perdiderit drachmam unam, nonne accendit lucernam et evertit domum; et quaerit diligenter donec inveniat. Ant. Dico vobis, gaudium est angelis Dei super uno peccatore poenitentiam agente.
 
@@ -3306,7 +3305,7 @@ Antiph. Estote ergo misericordes sicut et Pater vester misericors est, dicit Dom
 ### Dominica 5.
 
 
-[0842B] {#pl.78.0842b}
+[842B] {#pl.78.842b}
 Dominica 5.
 Antiph. Cum turbae irruerent ut audirent Verbum Domini, et ipse stabat secus stagnum Genesar. Piscatores autem descenderant et lavabant retia in capturam. Ant. Ascendens Jesus in navem, et sedens, docebat turbas, allel. Ant. Praeceptor, per totam noctem laborantes nihil cepimus, in verbo autem tuo laxabo rete. Ant. Cum audisset Simon Petrus quia Dominus est, tunica succinxit se, et misit se in mare, et clamavit voce magna dicens: Exi a me, quia homo peccator sum, Domine. Ant. Dixit autem Dominus Simoni: Noli timere, ex hoc enim homines eris capiens. Ant. Ambulabat Petrus super undas maris: venit ventus validus, turbata est aqua; prae timore clamans: Domine, jube me venire ad te; ait illi Jesus; Veni, modicae fidei, 870 quare dubitasti?
 ( Desunt duae lineae in Ms.
@@ -3314,7 +3313,7 @@ Antiph. Cum turbae irruerent ut audirent Verbum Domini, et ipse stabat secus sta
 ### Dominica 6.
 
 
-[0842C] {#pl.78.0842c}
+[842C] {#pl.78.842c}
 Dominica 6.
 Antiph. Nisi abundaverit justitia vestra plus quam Scribarum et Pharisaeorum, non intrabitis in regnum coelorum. Ant. Audistis quia dictum est antiquis: Non occides; qui autem occiderit, reus erit judicio. Ant. Si offers munus tuum ad altare, et recordatus fueris quia frater tuus habet aliquid adversum te, relinque ibi munus tuum ante altare, et vade prius reconciliari fratri tuo. Et tunc veniens offeres munus tuum, alleluia.
 
@@ -3325,7 +3324,7 @@ Antiph. Misereor super turbam, quia jam triduo sustinent me, nec habent quod man
 ### Dominica 8.
 
 
-[0842D] {#pl.78.0842d}
+[842D] {#pl.78.842d}
 Dominica 8.
 Antiph. Attendite a falsis prophetis, qui veniunt ad vos in vestimentis ovium, intrinsecus autem sunt lupi rapaces. A fructibus eorum cognoscetis eos. Ant. Non potest arbor bona fructus malos facere, neque arbor mala fructus bonos facere. Ant. Non omnis qui dicit mihi, Domine, Domine, intrabit in regnum coelorum, sed qui facit voluntatem Patris mei, qui in coelis est, ipse intrabit in regnum coelorum, allel. Ant. Si quis fecerit voluntatem Patris mei.
 
@@ -3336,7 +3335,7 @@ Antiph. Dixit Dominus villico: Quid hoc audio de te? Redde rationem villicationi
 ### Dominica 10.
 
 
-[0843A] {#pl.78.0843a}
+[843A] {#pl.78.843a}
 Dominica 10.
 Antiph. Videns Dominus civitatem Jerusalem, flevit, super illam, dicens: Quia si cognovisses et tu quae ad pacem tibi sunt, nunc autem abscondita sunt ab oculis tuis. Ant. Scriptum est enim quia domus mea domus Orationis est cunctis gentibus, vos autem fecistis illam speluncam latronum. Et erat quotidie docens in templo. Ant. Domus mea domus Orationis vocabitur, dicit Dominus.
 
@@ -3348,7 +3347,7 @@ Antiph. Stans a longe publicanus, nolebat oculos ad coelum levare, sed percutieb
 Dominica 12.
 
 
-[0843B] {#pl.78.0843b}
+[843B] {#pl.78.843b}
 Antiph. Dum transiret Dominus per medios fines Tyri, surdos fecit audire, et mutos loqui. 871 Ant. Bene omnia fecit, et surdos fecit audire, et mutos loqui. Ant. Quanto eis praecipiebat, tanto magis plus praedicabant, et eo amplius admirabantur dicentes: surdos fecit audire, et mutos loqui.
 
 ### Dominica 13.
@@ -3359,7 +3358,7 @@ Antiph. Beati oculi qui vident quae vos videtis . . . . . Caetera desunt. Ant. M
 Dominica 14.
 
 
-[0843C] {#pl.78.0843c}
+[843C] {#pl.78.843c}
 Antiph. Dum transisset Jesus quoddam castellum, occurrerunt ei decem viri leprosi, qui steterunt a longe, levaverunt vocem dicentes: Jesu praeceptor, miserere nostri. Ant. Decem viri leprosi steterunt a longe, levaverunt vocem, dicentes: Jesu praeceptor, miserere nostri. Ant. Unus autem ex illis ut vidit quia mundatus est, regressus est cum magna voce magnificans Deum, allel. Ant. Nonne decem mundati sunt, et novem ubi sunt? Non est inventus qui rediret et daret gloriam Deo, nisi hic alienigena. Vade, quia fides tua te salvum fecit, alleluia.
 
 ### Dominica 15.
@@ -3369,7 +3368,7 @@ Antiph. Respicite volatilia coeli, quoniam non serunt neque metunt, sed Pater ve
 ### Dominica 16.
 
 
-[0843D] {#pl.78.0843d}
+[843D] {#pl.78.843d}
 Dominica 16.
 Antiph. Accessit autem Jesus, et tetigit loculum. Hi autem qui portabant steterunt. Et ait: Adolescens tibi dico, surge. Et resedit qui erat mortuus, et coepit loqui, allel. Ant. Accepit autem omnes timor, et magnificabant Deum dicentes: Quia propheta magnus surrexit in nobis, et quia Deus visitavit plebem suam.
 
@@ -3380,14 +3379,14 @@ Antiph. Cum intrasset Jesus in domum principis Pharisaeorum Sabbato manducare pa
 ### Dominica 18.
 
 
-[0844A] {#pl.78.0844a}
+[844A] {#pl.78.844a}
 Dominica 18.
 Antiph. Magister, quod est mandatum magnum in lege? Ait illi Jesus: Diliges Dominum Deum tuum 872 ex toto corde tuo, allel. Ant. Quid vobis videtur de Christo? cujus filius est? dicunt omnes: David. Respondens Jesus dixit: Quomodo David in Spiritu vocat eum Dominum, dicens: Dixit Dominus Domino meo, sede a dextris meis? Ant. Omnes enim vos fratres estis, et Patrem nolite vocare vobis super terram, unus est enim Pater vester qui in coelis est. Nec vocemini magistri, quia magister vester unus est Christus. Ant. Unus est enim magister vester qui in coelis est Christus Dominus. Ant. Qui major est vestrum erit minister vester, quia omnis qui se exaltat humiliabitur, dicit Dominus.
 
 ### Dominica 19.
 
 
-[0844B] {#pl.78.0844b}
+[844B] {#pl.78.844b}
 Dominica 19.
 Antiph. Dixit Dominus paralytico: Confide, fili, remittuntur tibi peccata tua, alleluia. Ant. Dixit Dominus Jesus: Quid est facilius dicere, dimittuntur tibi peccata tua, an dicere: surge et ambula? Ant. Ut autem sciatis, quia filius hominis habet potestatem in terra dimittendi peccata, allel. Ant. Dicit ei Jesus: Fili, remittuntur tibi peccata tua; surge, tolle lectum tuum, et vade in domum tuam. Ant. Tulit ergo paralyticus lectum suum in quo jacebat, magnificans Deum. Et omnis plebs ut vidit, dedit laudem Deo. Ant. Videntes autem turbae timuerunt et glorificaverunt Deum, qui dedit potestatem talem hominibus.
 
@@ -3398,14 +3397,14 @@ Antiph. Dixit autem Dominus ad cultorem vineae: Ecce tres anni sunt, ex quo veni
 ### Dominica 21.
 
 
-[0844C] {#pl.78.0844c}
+[844C] {#pl.78.844c}
 Dominica 21.
 Antiph. Erat quidam regulus cujus filius infirmabatur Capharnaum. Hic cum audisset, quia Jesus veniret in Galilaea, rogabat eum ut sanaret filium ejus. Domine, descende, ut sanes filium meum priusquam moriatur. Et dixit ei Jesus: Vade, filius tuus vivit, allel. Ant. Cognovit autem Pater quia illa hora erat in qua dixit Jesus: Filius tuus vivit. Et credidit ipse et domus ejus tota.
 
 ### Dominica 22.
 
 
-[0844D] {#pl.78.0844d}
+[844D] {#pl.78.844d}
 Dominica 22.
 Ant. Dixit autem Dominus servo: Redde quod debes. Procidens autem servus ille, orabat eum dicens: Patientiam habe in me, et omnia reddam tibi. Ant. Serve nequam, omne debitum dimisi tibi, nonne ergo oportuit, et te misereri conservi tui, sicut et ego tui misertus sum? Ant. Misertus autem Dominus servo, dimisit eum, et debitum dimisit ei.
 
@@ -3416,7 +3415,7 @@ Antiph. Magister, scimus quia verax es, et viam Dei in veritate doces, allel. An
 ### Dominica 24.
 
 
-[0845A] {#pl.78.0845a}
+[845A] {#pl.78.845a}
 Dominica 24.
 Antiph. Domine, filia mea modo defuncta est; sed veni, impone manum tuam super eam, et vivet. Ant. Dicebat enim intra se: Si tetigero fimbriam vestimenti ejus tantum, salva ero. Ant. Si tetigero fimbriam vestimenti ejus, salva esse potero ab infirmitate mea. Ant. At Jesus conversus, videns eam, dixit: Confide filia, fides tua te salvam fecit, alleluia.
 
@@ -3428,13 +3427,13 @@ Antiph. Domine, nonne bonum semen seminasti in agro tuo? unde ergo zizania? Ait 
 Dominica 26.
 
 
-[0845B] {#pl.78.0845b}
+[845B] {#pl.78.845b}
 Antiph. Cum sublevasset oculos Jesus, et vidisset maximam multitudinem venientem ad se, dicit ad Philippum: Unde ememus panes ut manducent hi? Ipse enim sciebat quid esset facturus. Ant. Cum vidissent turbae signum quod fecerat Jesus, dicebant: Vere hic est propheta, qui venturus est in mundum.
 ( Deest linea in Ms. )
 Perfecti estote; pacem habete; et Deus dilectionis et pacis erit vobiscum, alleluia. Confortamini in gratia Dei, quae est in Christo Jesu Domino nostro, alleluia. Existimo enim quod non sunt condignae passiones hujus temporis ad futuram gloriam quae revelabitur in nobis. Glorificate et portate Deum in corpore vestro. Vigilate et orate, viriliter agite, et omnia vestra in charitate fiant. Sit vobis cor unum in Deum, et anima una. Scitis quoniam cum gentes essetis, ad simulacra muta, prout ducebamini euntes. Ideo notum vobis facio quod nemo in spiritu Dei loquens dicit anathema Jesu. Et nemo potest dicere Dominus Jesus, nisi in Spiritu sancto, allel. Maneat in nobis spes, fides, charitas tria haec; major autem his est charitas, allel. Pax Domini, quae praecellit omnem intellectum, custodit corda vestra et intelligentias vestras in Christo Jesu Domino nostro. Consepulti enim sumus cum Christo per baptismum in mortem, ut quomodo ipse surrexit a mortuis, ita et nos in novitate vitae ambulemus, allel. Deus charitas est, et qui manet in charitate in Deo manet, et Deus in eo. Mundemus nos ab omni inquinamento carnis et spiritus, perficientes sanctificationem in timore Dei, alleluia. Stipendia enim peccati mors, gratia autem Dei vita aeterna, alleluia.
 
 
-[0845C] {#pl.78.0845c}
+[845C] {#pl.78.845c}
 ( Deest linea in Ms. )
 
 ### In Natali Domini. Ad Tertiam.
@@ -3442,7 +3441,7 @@ In Natali Domini. 47 Ad Tertiam.
 Resp. Verbum caro factum est, allel., allel., Vers. Et habitavit in nobis, allel., allel. Vers. Ipse invocabit.
 
 
-[0845D] {#pl.78.0845d}
+[845D] {#pl.78.845d}
 874
 Ad Sextam.
 Resp. Notum fecit Dominus, allel., allel. Vers. Salutare suum, allel., allel.
@@ -3459,7 +3458,7 @@ Resp. Benedictus qui venit in nomine Domini, allel., allel. Vers. Deus Dominus e
 Responsoria de Epiphania. Ad Tertiam.
 
 
-[0846A] {#pl.78.0846a}
+[846A] {#pl.78.846a}
 Resp. Adorate Dominum, allel., allel. Vers. In aula sancta ejus, allel., allel. Vers. Omnis terra adoret te Deus.
 
 ### Ad Sextam.
@@ -3481,7 +3480,7 @@ Resp. Ascendit Deus in jubilatione, allel., allel. Vers. Dominus in voce tubae, 
 ### Ad Sextam.
 
 
-[0846B] {#pl.78.0846b}
+[846B] {#pl.78.846b}
 Ad Sextam.
 Resp. Elevata est magnificentia tua, allel., allel. Vers. Super coelos Deus, allel., allel. Vers. Dominus in templo sancto suo.
 
@@ -3500,7 +3499,7 @@ Resp. Spiritus Domini replevit orbem terrarum, allel., allel. Vers. Et hoc quod 
 ### Ad Nonam.
 
 
-[0846C] {#pl.78.0846c}
+[846C] {#pl.78.846c}
 Ad Nonam.
 Resp. Repleti sunt omens Spiritu sancto, allel., allel. Vers. Et coeperunt loqui, allel., allel. Vers. Spiritus sanctus docebit vos.
 875
@@ -3515,7 +3514,7 @@ Responsoria quotidianis diebus post Octavam Pentecostes usque ad Adventum Domini
 Ad Tertiam.
 
 
-[0846D] {#pl.78.0846d}
+[846D] {#pl.78.846d}
 Resp. Sana animam meam, quia peccavi tibi. Vers. Ego dixi, Domine, miserere mei. Vers. Adjutor meus esto.
 
 ### Ad Sextam.
@@ -3531,7 +3530,7 @@ Ad Vesperas.
 Resp. Adjutorium nostrum in nomine Domini. Vers. Qui fecit coelum et terram. In nomine Domini. Vers. Qui fecit coelum et terram.
 
 
-[0847A] {#pl.78.0847a}
+[847A] {#pl.78.847a}
 ( Deest linea in Ms. )
 Resp. Usque ad Vesperum, quam magnificata sunt opera tua, Domine. Vers. Omnia in sapientia fecisti, repleta est terra. Opera. Vers. Vespertina Oratio. Ascendat ad te, Domine.
 ( Desunt tres lineae in Ms. )
@@ -3551,7 +3550,7 @@ Resp. Clamavi in toto corde meo, exaudi me, Domine. Vers. Justificationes tuas r
 ### Ad Vesperas.
 
 
-[0847B] {#pl.78.0847b}
+[847B] {#pl.78.847b}
 Ad Vesperas.
 Resp. Magnus Dominus noster, magnaque virtus ejus; et sapientiae ejus non est numerus. Vers. Qui numerat multitudinem stellarum, et omnibus eis nomina vocans. Et sapientiae. Vers. Suscipiens mansuetos Dominus, humilians autem peccatores usque ad terram. Et sapientiae. Resp. Quam magnificata sunt opera tua, Domine. Vers. Omnia in sapientia 876 fecisti; repleta est terra. Opera. Vers. Dirigatur, Domine.
 
@@ -3566,7 +3565,7 @@ Resp. Gloria et honore coronasti eum. Vers. Et constituisti eum super opera manu
 ### Ad Nonam.
 
 
-[0847C] {#pl.78.0847c}
+[847C] {#pl.78.847c}
 Ad Nonam.
 Resp. Amavit eum Dominus, et ornavit eum. Vers. Stolam gloriae induit eum. Et ornavit. Vers. Posuisti, Domine.
 
@@ -3586,7 +3585,7 @@ Resp. Constitues eos principes super omnem terram. Vers. Memores erunt nominis t
 Ad Nonam.
 
 
-[0847D] {#pl.78.0847d}
+[847D] {#pl.78.847d}
 Resp. Nimis honorati sunt amici tui. Deus. Vers. Nimis confortatus est principatus eorum. Vers. Annuntiaverunt opera Dei.
 
 ### In natali virginum. Ad Tertiam.
@@ -3605,7 +3604,7 @@ Resp. Adjuvabit eam Deus vultu suo. Vers. Deus in medio ejus non commovebitur. V
 In natali confessorum. Ad Tertiam.
 
 
-[0848A] {#pl.78.0848a}
+[848A] {#pl.78.848a}
 Resp. Sancti tui laetentur propter David servum tuum. Vers. Sacerdotes tui induantur justitiam, et sancti tui exsultent. Vers. Justi autem.
 
 ### Ad Sextam.
@@ -3626,7 +3625,7 @@ Resp. Exsultent justi in conspectu Dei. Vers. Delectentur in laetitia. Vers. Lae
 ### Ad Nonam.
 
 
-[0848B] {#pl.78.0848b}
+[848B] {#pl.78.848b}
 Ad Nonam.
 Resp. Justi autem in perpetuum vivent. Vers. Et apud Dominum est merces eorum. Vers. Exsultent justi.
 ( Deest linea in Ms. )
@@ -3644,7 +3643,7 @@ Resp. Adjuvabit eam Deus vulto suo. Vers. Deus in medio ejus non commovebitur. V
 Ad Nonam.
 
 
-[0848C] {#pl.78.0848c}
+[848C] {#pl.78.848c}
 Resp. Elegit eam Dominus, et praeelegit eam. Vers. In tabernaculo suo habitare fecit eam. Vers. Adjuvabit eam.
 ( Deest linea in Ms. )
 
@@ -3653,5 +3652,5 @@ In Coena Domini, ad Mandatum.
 Antiph. Mandatum novum do vobis, ut diligatis invicem sicut dilexi vos, dicit Dominus. Psal. Beati immaculati. Ant. Postquam surrexit Dominus a coena, misit aquam in pelvim, coepit lavare pedes discipulorum. Hoc exemplum reliquit eis. Psal. Deus misereatur nostri. Ant. Dominus Jesus Christus postquam coenavit cum discipulis suis, ut supra. Psal. Laudate Dominum, quoniam bonus. Ant. Cum surrexisset Dominus Jesus Christus a coena, posuit vestimenta sua. Coepit lavare pedes discipulorum suorum, et tergere linteo quo erat 878 praecinctus. Imitemur ergo eum ut habeamus pacem in regno suo. Psal. Benedicam Dominum. Ant. In diebus illis mulier quae erat in civitate peccatrix, ut cognovit quod Jesus accubuit in domo Simonis leprosi, attulit alabastrum unguenti. Et stans retro secus pedes Domini Jesu, lacrymis coepit rigare pedes ejus, et capillis capitis sui tergebat, et osculabatur pedes ejus, et unguento ungebat. Psal. Miserere mei, Deus, secundum. Ant. Diligamus nos invicem, quia charitas ex Deo est, et qui diligit fratrem suum ex Deo natus est. Et vide [videt] Deum. Psal. Ecce quam bonum. Ant. Si ego Dominus et magister lavi vobis pedes, quanto magis vos debetis alter alterius lavare pedes. Psal. Quam dilecta. Ant. In hoc cognoscent omnes, quia mei estis discipuli, si dilectionem habueritis in invicem. Psal. Confitemini Domino, et invocate. Ant. Locutus est omnipotens discipulis suis, dicens: Venite et videte pacem fallacem quam protulit proditor; fingit amare me labiis, et odium cordis protulit mortem. Anathema Aramachamatale [Maranatha] discipulum. Ant. Discumbens Dominus accepit panem, et dedit discipulis suis, dicens: Accipite et manducate hunc panem, et sciatis quia hoc est corpus meum. Et hunc calicem, et bibite ex illo, et sciatis quia hic est sanguis meus novi Testamenti; effunditur pro universis [in] remissionem peccatorum. Ant. Locutus est Dominus discipulis suis: Exemplum enim dedi vobis, ut alter alterius pedes vestros lavetis, quia in hoc cognoscent omnes homines quod mei estis discipuli, si vos invicem dilexeritis. Ant. Ubi est charitas et dilectio, ibi sancta est congregatio, ibi nec ira est nec indignatio, sed firma charitas in perpetuum. Christus descendit mundum redimere, ut liberaret a morte hominem. Exemplum praebuit suis discipulis, ut sibi invicem pedes abluerent. Ant. Domine, tu mihi lavas pedes. Respondit Jesus, et dixit ei: Et si non lavero tibi pedes, non habebis partem mecum. Ant. Domine, non tantum pedes, sed et manus et caput. Ant. Vos vocatis me Magister et Domine. Ant. Mulier quae erat in civitate peccatrix. Ant. Maria autem unxit pedes Jesu. Ant. Congregavit nos Christus ad glorificandum seipsum. Reple, Domine, et animas nostras sancto Spiritu, alleluia.
 
 
-[78] {#pl.78.78}
+[78] {#pl.78.78.2}
 Haec scripta sunt litteris uncialibus aureis in area purpurea, et rubris in area alba. Hinc liber Responsalis appellatur Codex ea continens. Sunt Responsoria quae canuntur post lectiones nocturnorum. Pro innovavit, sicuti in alio Respons. regnavit pro regnabit, usurpato v pro b, et vice versa . . . Consule scholia Angeli Roccae in librum Sacram., col. 612, A. Sic designantur Antiphonae quae dicuntur ante Benedictus, quod istud canticum ex Evangelio sit sumptum. Idem dicendum de Antiphona quae praemittitur cantico Magnificat. Forte, et ambulabimus. In multis aliis locis corruptus est hic Codex, crassa forsitan scriptoris inscitia. Tres tantum Psalmi pro singulis nocturnis assignati probant Codicem Compendiensem non fuisse scriptum ad usum alicujus monasterii, ubi regula sancti Benedicti servaretur, cum juxta regulam hanc in singulis nocturnis sex Psalmi cani debeant. Cursum seu officium hic praescribi juxta ritum Ecclesiae Romanae suadere videtur conformitas cum Ordine Rom., quae infra probatur in officio Paschae. Ex illorum Psalmorum designatione constat in majoribus saltem solemnitatibus alios olim Psalmos quam feriales fuisse cantatos. Id est, idem psalmus Beatus vir. Forte de Apostolo, quia sicut superiores Antiphonae ex Evangelio sunt collectae, unde dicuntur in Evangelio, ita istae dici possint de Apostolo, quia ex Epistola Pauli depromptae, saltem plurimae. Has Antiphonas esse Antiphonarii Metensis, non vero Romani, docet Amalarius, l. de Ordine Antiph., c. 45. Eadem fere leguntur in Ordine Romano 1, quem edidit Mabillonius Musei Italici tom. II. Vide pag. 36 et seq. Scilicet ubi Christi cruci affixi statua posita erat, ut etiam nunc est in inferiori chori parte. Seu podium. Intelligit Cangius lectrum, analectrum in ecclesia, ad quod gradibus ascenditur, laudatque hunc ipsum locum ex Ordine Rom. depromptum. Juxta Mabillonium, in notis ad Ord. Rom. 1, pogium est locus cancellorum, quibus sanctuarium a choro dirimitur, sic dictum quod per gradus sensim assugeret. Est cantorum chorus. Apud Vulgatum Alcuinum, ad fontes seu ad vestem. Hoc loco forsitan baptizandi vestem deponebant, aut baptizati vestem albam induebant. Sancti Andreae basilica proxima erat Vaticanae. In Ord. Rom. jam laudato, de Graeco, de pactis, de procoma. Ad quem locum plurimas variantes lect. affert Mabillonius. His vocibus indicantur loca, ubi haec vini genera nascebantur. Lege ὁ ποιμαίνων τὸν Ἰσραὴλ, qui regis Israel; et pro Apolon Ἄμπελον ἐξ Αἰγύπτου, Vineam de Aegypto. Ita legitur in Ordine Rom., de quo jam saepe diximus. Hoc loco nihil corruptius in Codice ms. Legendum, ut in Ordine Rom. 1 a Mabill. dato: Προσέχετε, λαός μου, τῶ νόμω, μου, κλίνατε τὸ οὖς ὑμῶν εἰς τὰ ῥηματα τοῦ στόματός μου Attendite, populus meus, legem meam, etc. Lege: Οἱ οὐρανοὶ διηγοῦνται δόξαν Θεοῦ· ποίησιν δὲ χειρῶν αὐτοῦ ἀναγγέλλει τὸ στερέωμα. ut exstat in Ordine Rom. a nobis commemorato; id est: Coeli enarrant gloriam Dei, et opera manuum ejus annuntiat firmamentum. Lege: Δεῦτε ἀγαλλιασώμεθα τῶ κυρίω, ἀλαλάξωμεν τῶ Θεῶ τῶ σωτῆρι ἡμῶν. Προφθάσωμεν τὸ πρόσωπον αὐτοῦ ἐν ἐξομολογήσει, καὶ ἐν ψαλμοῖς ἀλαλάξωμεν αὐτῶ· ὅτι Θεός μέγας κύριος καὶ βασιλεὺς μέγας ἐπὶ πᾶσαν τὴν γῆν. Id est: Venite exsultemus, etc., usque et Rex magnus super omnem terram. Quid sit Pascha annotina, repete ex nota 354 ad lib. Sacram. Alius est ordo respons. apud Amalarium, lib. de Ord. Antiph., c. 56. Hoc officium videtur esse de sancto Philippo apostolo, Kalendis Maii, quem a Philippo diacono non discerni probant quae seq.: Angelus Domini loculus est ad Philippum, etc. Ordine praepostero videtur hoc loco sancti Georgii officium positum post offic. de sancto Philippo, nam festum sancti Georgii in lib. Sacram. et aliis vet. monumentis notatur nono Kalendas Maii. Tres sequentes Antiphonas Romanos non canere, sed ex Antiphonario Metensi prodiisse ait Amalarius, de Ordine Antiphon., c. 57. Cur hac die tres tantum Psalmi canantur, ex eodem Amalario repete, ibid. Haec ita corrupta sunt, ut vix sanari posse videantur. Scilicet mensis Julii die undecima, quae nunc ejus Translationi celebrandae assignatur. Porro hic et passim hoc in Codice vigilia significat officium nocturnum, nec pro pridie sumi debet. Hoc est intacta; nam aliquando verbum nubere significat copulam habere, aut a virginitate excidere. Hinc Tertullianus, lib. de Carne Christi, c. 23, de sanctissima Virgine ait: Si virgo concepit, in partu suo nupsit; hoc est virgo esse desiit, quod errans Tertullianus censuit. Ludovicus is est Clodovaeus primus regum Francorum qui Christo credidit. Hoc est: Require hoc Responsorium in officio de apostolis. Haec et sequentia desumuntur ex Actis sancti Andreae, de quorum antiquitate et sinceritate dubitatur. Ea totis viribus propugnat Andreas du Saussay. Forte sicut me contemptum. Vulgo legitur te fecit contemptorem idolorum, quod etiam infra habet Codex. Cur hic occurrat idem fere officium de sancto Andrea, ac paulo superius, nos latet. Fortasse duo erant olim dies sancti Andreae memoriae dicati, unus ob martyrium, alter propter corporis translationem. De his Antiphonis et de sequentibus Respons. fuse Amalarius, lib. de Ord. Antiphonarii, cap. 70, et seq. Canebantur a Dominica 2 post Pentecosten, usque ad mensem Aug. Vide Amalarium, de Ord. Antiphonarii, in prolog. Hoc est, usque ad appare coram Ephraim, etc., in eodem Psalm. Qui regis. In Ms. saepe usurpatur d pro t, et vice versa. Pro Dominicis mensis Aug. ex eodem Amalario, loco citato, excepta tamen priori Dominica. Pro Dominica 2 et 3 Septembris, ex laudato Amalario, ibid. Assignantur Dominicae ultimae Septembris apud Amalarium, loco jam laudato. Ibidem Responsoria ex Judith et Esther notantur pro duabus prioribus Dominicis Octobris. Pro duabus ultimis Dominicis Octobris, ex eodem Amalario. Pro Dominicis Novembris, teste Amalario, ibid. Non esse intelligendum Zachariam, qui inter minores prophetas undecimus ponitur; sed Zachariam Joannis Baptistae patrem legenti palam fiet. Hic nulla mentio Primae aut Completorii, quamvis has horas eo tempore ad cursum seu officium ecclesiasticum pertinuisse constet ex Amalario passim. Verum ad Primam et ad Completorium eadem semper recurrunt Responsoria, iidem Versus; hoc autem loco assignantur diversa pro diversitate festivitatum, ad Tertiam, Sextam, etc.

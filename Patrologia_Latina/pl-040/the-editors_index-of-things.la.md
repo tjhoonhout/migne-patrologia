@@ -1,17 +1,17 @@
 ---
-id: pl.040.4176
-sigla: pl.40.index-of-things
+id: pl.040.4176.la
+work: pl.040.4176
 title: "Index of things"
-work: "Index of things"
 creator: "The Editors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 40"
+authority-type: father
+edition: "PL 40"
 columns: "40–1395"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4176.xml)"
 status: current
-anchors: "sigla.reference — {#pl.40.colN}"
+anchors: "migne-column — {#pl.40.colN}"
 ---
 
 # Index of things
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.40.colN}"
 **Author**: The Editors  
 **Series**: PL 40  
 **Columns**: 40–1395  
-
 [40] {#pl.40.40}
 Index rerum
 INDEX RERUM QUAE IN HOC SEXTO VOLUMINE CONTINENTUR.

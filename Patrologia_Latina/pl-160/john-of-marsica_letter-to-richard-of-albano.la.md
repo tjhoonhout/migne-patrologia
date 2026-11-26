@@ -1,17 +1,17 @@
 ---
-id: pl.160.6137
-sigla: pl.160.letter-to-richard-of-albano
+id: pl.160.6137.la
+work: pl.160.6137
 title: "Letter to Richard of Albano"
-work: "Letter to Richard of Albano"
 creator: "John of Marsica"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 160"
+authority-type: father
+edition: "PL 160"
 columns: "160–1037B"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6137.xml)"
 status: current
-anchors: "sigla.reference — {#pl.160.colN}"
+anchors: "migne-column — {#pl.160.colN}"
 ---
 
 # Letter to Richard of Albano
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.160.colN}"
 **Author**: John of Marsica  
 **Series**: PL 160  
 **Columns**: 160–1037B  
-
 [160] {#pl.160.160}
 Epistola ad Richardum Albanensem
 JOANNIS EPISTOLA AD RICHARDUM ALBANENSEM EPISCOPUM De nequiter actis ab Henrico imperatore (BARON., ubi supra. )

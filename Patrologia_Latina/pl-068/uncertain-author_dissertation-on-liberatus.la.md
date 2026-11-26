@@ -1,17 +1,17 @@
 ---
-id: pl.068.1075
-sigla: pl.68.dissertation-on-liberatus
+id: pl.068.1075.la
+work: pl.068.1075
 title: "Dissertation on Liberatus"
-work: "Dissertation on Liberatus"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 68"
+authority-type: father
+edition: "PL 68"
 columns: "68–1096C"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1075.xml)"
 status: current
-anchors: "sigla.reference — {#pl.68.colN}"
+anchors: "migne-column — {#pl.68.colN}"
 ---
 
 # Dissertation on Liberatus
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.68.colN}"
 **Author**: Uncertain author  
 **Series**: PL 68  
 **Columns**: 68–1096C  
-
 [68] {#pl.68.68}
 Dissertatio ad Liberatum
 DISSERTATIO AD LIBERATUM DE QUINTA SYNODO ET QUAE EAM PRAECESSERUNT.

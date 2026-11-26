@@ -1,17 +1,17 @@
 ---
-id: pl.101.4919
-sigla: pl.101.admonition-on-supplementary-documents-concerning-alcuin
+id: pl.101.4919.la
+work: pl.101.4919
 title: "Admonition on supplementary documents concerning Alcuin"
-work: "Admonition on supplementary documents concerning Alcuin"
 creator: "J. Frobenius"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 101"
+authority-type: father
+edition: "PL 101"
 columns: "101"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4919.xml)"
 status: current
-anchors: "sigla.reference — {#pl.101.colN}"
+anchors: "migne-column — {#pl.101.colN}"
 ---
 
 # Admonition on supplementary documents concerning Alcuin
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.101.colN}"
 **Author**: J. Frobenius  
 **Series**: PL 101  
 **Columns**: 101  
-
 [101] {#pl.101.101}
 Monitum
 555 MONITUM PRAEVIUM.
@@ -52,5 +51,5 @@ In tertia appendice primo exhibemus scriptum, adhuc, ni fallimur, ineditum, quod
 Alterum hujus tertiae appendicis locum occupabit scriptum quod prorsus videri possit exoticum, cui in veteri codice titulus est: Alexandri regis Magni Macedonum, et Dindimi Bragmannorum regis per litteras pulcherrima collatio. Illud tamen ab Operibus beati Alcuini abesse noluimus, quia is eamdem collationem quondam Carolo Magno pro munere misit, prout testantur versus in fine appositi. Scriptum hocce e cod. ms. saec. XI, qui olim fuit celeberrimi monasterii Millestatensis O. S. B. in Carinthia, magna cum industria, additis quibusdam correctionibus, descripsit et mecum communicavit vir praeclare eruditus D. Mathias Rieberer S. J. in domo Professorum Viennae bibliothecarius et historicus, a quo respublica litteraria magnis desideriis exspectat continuationem Germaniae sacrae, per obitum celeberrimi P. Hansizii hactenus retardatam. Existimabat vero vir laudatus has epistolas ad Alcuinum pertinere posse, et hucusque esse ineditas. Quod primum attinet, quamvis ratiocinia quae pro beato Alcuino cl. D. Rieherer adhibet quamdam praeseferre videantur verisimilitudinem, nobis tamen magis probatur opposita sententia, nimirum easdem epistolas Alcuino esse vetustiores, in quibus suo aevo credebantur tegi responsa Pauli et Senecae; quas Alcuinus alibi forte repertas Carolo Magno, quem sciebat ejusmodi narrationibus eruditioni servientibus delectari, pro munere mittere voluit: neque stylum ibi beato Alcuino alias familiarem deprehendere potuimus; nec, ut existimamus, deprehendent alii, quibus lectio ejusdem operum familiaris est. Quod vero alterum D. Riebereri assertum attinet, non miramur viro erudito visum fuisse epistolas illas adhucdum ineditas esse, exstant enim in libro in terris nostris rarissimo, nempe ad calcem operis Palladii de Gentibus Indiae et Bragmannibus, edit. Londinensis, anno 1668, opera Edoardi Bissaei, quocum hanc nostram editionem, notatis variantibus, contulimus. Diu, quid de ipsis hisce epistolis earumque auctoribus sentiendum esset, haesitavimus; cumque inter alia, quibus distinemur, negotia minime nobis liceret rem admodum obscuram, ad praecipuum nostrum propositum haud pertinentem, longiori ac laborioso indagine perscrutari, virum Graecae Romanaeque historiae scientissimum, gymnasii urbis Ratisbonensis rectorem ac professorem publicum D. Georgium Henricum Martini, ut lucem rei obscurae subministraret, convenimus, qui votis nostris benevole annuens sententiam suam per epistolam, multiplici eruditione refertam, nobis aperuit, quam ad calcem opusculi apponere placuit, eruditis, ut confidimus, haud displicituram. Caeterum haud persuaderi possumus illas epistolas malo animo et ad decipiendum composito fuisse confictas. Memini ex Strabone et aliis Brachmannes quosdam cum Alexandro Macedone de sua sapientia moribusque contulisse. Inde fortassis cuiquam veterum enata occasio has epistolas pro exercitatione scholae concinnandi, aut veras fortasse e Graeco in Latinum transferendi. Verum nolim de re ista, post egregium conatum eruditissimi D. Martini, plura commentari.
 
 
-[101] {#pl.101.101}
+[101] {#pl.101.101.2}
 Nos quartam addimus, opusculis nonnullis, scilicet Libello precum, quem ex Martenio, et Elogio Alcuini, quod ex Mabillonio excepimus, conflatam.[EDITOR PATROLOGIAE.] Vide D. Walchii Hist. Adoptianorum, pag. 153 et seqq. Hujusce editionis novae tomo II, col. 119. [EDIT.]

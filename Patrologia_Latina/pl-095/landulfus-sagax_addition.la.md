@@ -1,17 +1,17 @@
 ---
-id: pl.095.6302
-sigla: pl.95.addition
+id: pl.095.6302.la
+work: pl.095.6302
 title: "Addition"
-work: "Addition"
 creator: "Landulfus Sagax"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 95"
+authority-type: father
+edition: "PL 95"
 columns: "95"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6302.xml)"
 status: current
-anchors: "sigla.reference — {#pl.95.colN}"
+anchors: "migne-column — {#pl.95.colN}"
 ---
 
 # Addition
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.95.colN}"
 **Author**: Landulfus Sagax  
 **Series**: PL 95  
 **Columns**: 95  
-
 [95] {#pl.95.95}
 Additamentum
 LANDULPHI SAGACIS ADDITAMENTUM AD HISTORIAM MISCELLAMEX MS. BIBLIOTHECAE AMBROSIANAE NUNC PRIMUM EDITUM.
@@ -82,5 +81,5 @@ Ipse vero, ut regnum accepit, mox in regia urbe imaginem illam venerandam, in qu
 Inter haec defuncto imperatore Theodosio, qui uno solummodo imperium rexerat anno, ejus in locum Leo Augustus subrogatur. Hoc etiam tempore eadem Saracenorum gens cum immenso exercitu veniens Constantinopolim circumdedit, ac per continuum triennium obsedit, donec civibus multa justitia ad Deum clamantibus, plurimi eorum fame et frigore, bello et pestilentia, perirent, ac sic pertaesi obsidionis abscederent, qui inde egressi Bulgarorum gentem, quae est super Danubium, bello aggrediuntur, et ab hac quoque victi ad suas naves refugiunt, quod cum altum peterent, ingruente subito tempestate, plurimis et mersis sive contritis navibus perierunt. Intra Constantinopolim vero, trecenta millia pestilentia interierunt. Hac tempestate Leo imperator apud Constantinopolim sanctorum imagines depositas incendit. Romano quoque pontifici similia facere, si imperialem gratiam habere vellet, mandavit. Sed hoc facere pontifex contempsit. Omnis quoque Ravennae exercitus, vel Venetiarum, talibus jussis uno animo restiterunt, et nisi eos prohibuisset pontifex, imperatorem super se constituere aggressi 2 sunt. Eo tempore Longobardorum rex Luitprandus Ravennam obsedit, classem invasit, atque 3 struxit. Tunc patricius Paulus extra Ravennam misit qui pontificem interimerent. Sed Longobardis pro defensione pontificis repugnantibus, Spoletanis in solatio positis, et ex aliis partibus Longobardis Tuscis resistentibus, consilium Ravennatium dissipatum est. Rursus cum Ravennam Hildebrandus regis nepos et Peredeo Vincentinus dux obtinerent, irruentibus subito, Peredeo viriliter pugnans occubuit. Per idem tempus Leo Augustus ad pejora progressus est, ita ut compelleret omnes Constantinopoli habitantes, tam vi quam blanditiis, ut deponerent ubicunque haberentur imagines, tam Salvatoris quam sanctae ejus Genitricis, vel omnium sanctorum, easque in medio civitatis incendio concremari fecit. Et quia plerique ex populo tale scelus fieri praepediebant, aliquanti ex eis capite truncati, alii corporis parte multati sunt. Cujus errori Germanus patriarcha non consentiens, a propria sede depulsus est et ejus in loco Anastasius presbyter ordinatus est.
 
 
-[95] {#pl.95.95}
+[95] {#pl.95.95.2}
 In Paulo Diacono legitur Dionysius. Legendum essent. Legendum destruxit.

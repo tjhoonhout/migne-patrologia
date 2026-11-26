@@ -1,17 +1,17 @@
 ---
-id: pl.173.8638
-sigla: pl.173.historical-notice-on-matthew-of-albano
+id: pl.173.8638.la
+work: pl.173.8638
 title: "Historical notice on Matthew of Albano"
-work: "Historical notice on Matthew of Albano"
 creator: "Ferdinando Ughelli"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 173"
+authority-type: father
+edition: "PL 173"
 columns: "173"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/8638.xml)"
 status: current
-anchors: "sigla.reference — {#pl.173.colN}"
+anchors: "migne-column — {#pl.173.colN}"
 ---
 
 # Historical notice on Matthew of Albano
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.173.colN}"
 **Author**: Ferdinando Ughelli  
 **Series**: PL 173  
 **Columns**: 173  
-
 [173] {#pl.173.173}
 Notitia historica
 NOTITIA HISTORICA(UGHELLI, Italia sacra, t. I, p. 254, in episc. Alban.)

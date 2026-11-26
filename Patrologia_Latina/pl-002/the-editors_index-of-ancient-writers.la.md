@@ -1,17 +1,17 @@
 ---
-id: pl.002.4205
-sigla: pl.2.index-of-ancient-writers
+id: pl.002.4205.la
+work: pl.002.4205
 title: "Index of ancient writers"
-work: "Index of ancient writers"
 creator: "The Editors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 2"
+authority-type: father
+edition: "PL 2"
 columns: "2–1390C"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4205.xml)"
 status: current
-anchors: "sigla.reference — {#pl.2.colN}"
+anchors: "migne-column — {#pl.2.colN}"
 ---
 
 # Index of ancient writers
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.2.colN}"
 **Author**: The Editors  
 **Series**: PL 2  
 **Columns**: 2–1390C  
-
 [2] {#pl.2.2}
 Index veterum scriptorum
 INDEX VETERUM SCRIPTORUM QUORUM MENTIO IN SCRIPTIS TERTULLIANI.

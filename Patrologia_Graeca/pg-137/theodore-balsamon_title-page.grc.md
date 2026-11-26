@@ -1,17 +1,17 @@
 ---
-id: pg.137.2529
-sigla: pg.137.title-page
+id: pg.137.2529.grc
+work: pg.137.2529
 title: "Title Page"
-work: "Title Page"
 creator: "Theodore Balsamon"
 language: grc
 original-language: yes
-authority-type: patristic
-volume: "PG 137"
+authority-type: father
+edition: "PG 137"
 columns: "5–7"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Graeca (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pg/2529.xml)"
 status: current
-anchors: "sigla.reference — {#pg.137.colN}"
+anchors: "migne-column — {#pg.137.colN}"
 ---
 
 # Title Page
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pg.137.colN}"
 **Author**: Theodore Balsamon  
 **Series**: PG 137  
 **Columns**: 5–7  
-
 [5] {#pg.137.5}
 
 ### ΘΕΟΔΩΡΟΥ ΤΟΥ ΒΑΛΣΑΜΩΝ ΠΑΤΡΙΑΡΧΟΥ ΘΕΟΥΠΟΛΕΩΣ ΜΕΓΑΛΗΣ ΑΝΤΙΟΧΕΙΑΣ ΤΑ ΕΥΡΙΣΚΟΜΕΝΑ ΠΑΝΤΑ.

@@ -1,17 +1,17 @@
 ---
-id: pl.198.7637
-sigla: pl.198.admonition-on-adam-scotus
+id: pl.198.7637.la
+work: pl.198.7637
 title: "Admonition on Adam Scotus"
-work: "Admonition on Adam Scotus"
 creator: "Bernhard Pez"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 198"
+authority-type: father
+edition: "PL 198"
 columns: "198"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7637.xml)"
 status: current
-anchors: "sigla.reference — {#pl.198.colN}"
+anchors: "migne-column — {#pl.198.colN}"
 ---
 
 # Admonition on Adam Scotus
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.198.colN}"
 **Author**: Bernhard Pez  
 **Series**: PL 198  
 **Columns**: 198  
-
 [198] {#pl.198.198}
 Admonitio
 ADMONITIO IN OPUSCULUM SUBSEQUENS.(Ex Dissert. R. P. B. Pezii ad tom. I Anecdot., p. LXXI.)

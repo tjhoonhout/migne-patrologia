@@ -1,17 +1,17 @@
 ---
-id: pg.010.157
-sigla: pg.10.the-extant-works-of-saint-hippolytus-operum-s-hippolyti-quae
+id: pg.010.157.grc
+work: pg.010.157
 title: "The Extant Works of Saint Hippolytus (Operum S. Hippolyti Quae Supersunt)"
-work: "The Extant Works of Saint Hippolytus (Operum S. Hippolyti Quae Supersunt)"
 creator: "Hippolytus of Rome"
 language: grc
 original-language: yes
-authority-type: patristic
-volume: "PG 10"
+authority-type: father
+edition: "PG 10"
 columns: "583"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Graeca (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pg/157.xml)"
 status: current
-anchors: "sigla.reference — {#pg.10.colN}"
+anchors: "migne-column — {#pg.10.colN}"
 ---
 
 # The Extant Works of Saint Hippolytus (Operum S. Hippolyti Quae Supersunt)
@@ -19,13 +19,11 @@ anchors: "sigla.reference — {#pg.10.colN}"
 **Author**: Hippolytus of Rome  
 **Series**: PG 10  
 **Columns**: 583  
-
 [583] {#pg.10.583}
 
 ### S. Hippolyti episcopi Romæ.
 
-### FRAGMENTA
-EX COMMENTARIIS IN VARIOS SACRÆ SCRIPTURÆ LIBROS.
+### FRAGMENTA EX COMMENTARIIS IN VARIOS SACRÆ SCRIPTURÆ LIBROS.
 
 ### PARS I. -- EXEGETICA.
 

@@ -1,17 +1,17 @@
 ---
-id: pl.141.6895
-sigla: pl.141.admonition-on-the-work-of-garcia-of-saint-michel-de-cuxa
+id: pl.141.6895.la
+work: pl.141.6895
 title: "Admonition on the Work of Garcia of Saint-Michel de Cuxa"
-work: "Admonition on the Work of Garcia of Saint-Michel de Cuxa"
 creator: "The Maurist Editors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 141"
+authority-type: father
+edition: "PL 141"
 columns: "141"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6895.xml)"
 status: current
-anchors: "sigla.reference — {#pl.141.colN}"
+anchors: "migne-column — {#pl.141.colN}"
 ---
 
 # Admonition on the Work of Garcia of Saint-Michel de Cuxa
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.141.colN}"
 **Author**: The Maurist Editors  
 **Series**: PL 141  
 **Columns**: 141  
-
 [141] {#pl.141.141}
 Admonitio
 IN OPUSCULUM SUBSEQUENS ADMONITIO.( Hist. litt. de la France, VII, 345.)

@@ -1,17 +1,17 @@
 ---
-id: pl.172.7201
-sigla: pl.172.letter-to-innocent-ii
+id: pl.172.7201.la
+work: pl.172.7201
 title: "Letter to Innocent II"
-work: "Letter to Innocent II"
 creator: "Olegarius of Tarragona"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 172"
+authority-type: father
+edition: "PL 172"
 columns: "172"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7201.xml)"
 status: current
-anchors: "sigla.reference — {#pl.172.colN}"
+anchors: "migne-column — {#pl.172.colN}"
 ---
 
 # Letter to Innocent II
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.172.colN}"
 **Author**: Olegarius of Tarragona  
 **Series**: PL 172  
 **Columns**: 172  
-
 [172] {#pl.172.172}
 Epistola ad Innocentium II
 S. OLDEGARII EPISTOLA AD INNOCENTIUM II PAPAM.

@@ -1,17 +1,17 @@
 ---
-id: pl.206.3641
-sigla: pl.206.decrees
+id: pl.206.3641.la
+work: pl.206.3641
 title: "Decrees"
-work: "Decrees"
 creator: "Coelestinus III"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 206"
+authority-type: father
+edition: "PL 206"
 columns: "206"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3641.xml)"
 status: current
-anchors: "sigla.reference — {#pl.206.colN}"
+anchors: "migne-column — {#pl.206.colN}"
 ---
 
 # Decrees
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.206.colN}"
 **Author**: Coelestinus III  
 **Series**: PL 206  
 **Columns**: 206  
-
 [206] {#pl.206.206}
 Decreta
 COELESTINI III DECRETA
@@ -295,5 +294,5 @@ LXX. Quibusdam respondet de P. acolythe qui cum quibusdam hominibus ad resistend
 Continentia litterarum . . . . Et infra: Cum P. acolythus cum quibusdam ad resistendum praedonibus arma sumpsisset, in conflictu illo tres fuerunt ab aliis vulnerati ad mortem, ita tamen quod illa homicidia neque facto ejus, neque consilio perpetrata fuerunt. Et infra: Consultationi tuae taliter respondemus, quod cum praedictum acolythum ad frugem melioris vitae transivisse dicatis, poterit ipse ad subdiaconatus ordinem promoveri, et altaris ministerium exercere.
 
 
-[206] {#pl.206.206}
+[206] {#pl.206.206.2}
 Locus corruptus, ut alii bene multi infra.

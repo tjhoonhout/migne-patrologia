@@ -1,17 +1,17 @@
 ---
-id: pl.176.1261
-sigla: pl.176.analytical-index
+id: pl.176.1261.la
+work: pl.176.1261
 title: "Analytical index"
-work: "Analytical index"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 176"
+authority-type: father
+edition: "PL 176"
 columns: "176–1228"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1261.xml)"
 status: current
-anchors: "sigla.reference — {#pl.176.colN}"
+anchors: "migne-column — {#pl.176.colN}"
 ---
 
 # Analytical index
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.176.colN}"
 **Author**: Uncertain author  
 **Series**: PL 176  
 **Columns**: 176–1228  
-
 [176] {#pl.176.176}
 Index analyticus
 INDEX RERUM ANALYTICUS. Notae numerales lectorem ad columnas editionis nostrae revocant.

@@ -1,17 +1,17 @@
 ---
-id: pl.083.971
-sigla: pl.83.on-ecclesiastical-dogmas
+id: pl.083.971.la
+work: pl.083.971
 title: "On Ecclesiastical Dogmas"
-work: "On Ecclesiastical Dogmas"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 83"
+authority-type: father
+edition: "PL 83"
 columns: "83–1243"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/971.xml)"
 status: current
-anchors: "sigla.reference — {#pl.83.colN}"
+anchors: "migne-column — {#pl.83.colN}"
 ---
 
 # On Ecclesiastical Dogmas
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.83.colN}"
 **Author**: Uncertain author  
 **Series**: PL 83  
 **Columns**: 83–1243  
-
 [83] {#pl.83.83}
 De dogmatibus ecclesiasticis
 APPENDIX XIII. DE ECCLESIASTICIS DOGMATIBUS.
@@ -548,25 +547,25 @@ CAP. LXXXVIII.-- Imago Dei anima. 30
 Propter novellos legislatores, qui ideo animam tantum ad imaginem Dei creatam dicunt, ut quia Deus incorporeus recte creditur, etiam incorporea anima esse credatur, libere confitemur imaginem in aeternitate, similitudinem in moribus inveniri.
 
 
-[1227D] {#pl.83.1227d}
+[1227D] {#pl.83.1227d.2}
 CAP. I. De hoc opusculo confer Isidoriana, cap. 83, ubi praefationem Vezzosii adjeci, et Hernandezii observationes de Brachario episcopo Hispalensi auctore ejusdem opusculi. E notis Vezzosii quae magis opportuna videbuntur seligam. De argumentis primorum capitum multis in locis agit Isidorus. Vide lib. II, de Offic. eccles. cap. 23. Bignaeus exhibet: Pater ergo principium, principale nomen deitatis, quia sicut, etc., et post principale notat ad marg., forte, totius.
 
 
-[1228D] {#pl.83.1228d}
+[1228D] {#pl.83.1228d.2}
 CAP. II. Codex Mansii, ut qui erat in divinitate Patris Filius, ipse fieret in homine hominis filius. Paulo post Bignaeus, qui non erat nativitate Dei Filius. Dei ergo Filius, etc. Postea, creditur . . . separatione distincta omittitur a Bignaeo, uti nonnulla alia; cum Bignaeo fere faciunt Maurini inter appendices ad Opera sancti Augustini.
 
 
-[1229D] {#pl.83.1229d}
+[1229D] {#pl.83.1229d.2}
 CAP. III. Al., ex virgine, ut et divinitatis initium . . . ut vult Ennomius, nihil aequale gratia, ut vult . . . . . nihil persuasione, aut subreptione . . . . . ut Anthropomorphitae, nihil sibi, etc. Animadvertit Vezzosius incertum aut falsum esse quod Melito Deum corporeum esse docuerit, et Tertullianum excusari, quod corporeum dixerit, quidquid nihilo opponitur.
 
 
-[1230D] {#pl.83.1230d}
+[1230D] {#pl.83.1230d.2}
 CAP. V. Vezzosius, et Filius, et Spiritus sanctus.
 CAP. VI. Resurget; Vezzosius, in veritate resurgit.
 CAP. VII. Immutandos; al., mutandos, quod perinde est.
 
 
-[1231D] {#pl.83.1231d}
+[1231D] {#pl.83.1231d.2}
 CAP. XII. Auctor hujus operis corporeum videtur vocare quidquid creatum est. Vide lib. II de Offic. eccles., cap. 24, et lib. Different. rerum, num. 100 et seq.
 CAP. XIV. Hoc caput a Joanne Hispalensi exscriptum fuit, ut dixi in Isidorianis, cap. 83, num. 18 et seqq. Apud eum legitur, nec in semel . . . . . Cyrillus, et multi Latinorum . . . . . naturae consequentia serviente. Et alia hujusmodi, quae ad Bignaei magis quam ad Vezzosii Editionem accedunt.
 CAP. XVII. Incitamenta; al., incitamento.
@@ -578,43 +577,43 @@ CAP. XXI. Emendaret; al., evitaret. Putat Vezzosius, Semipelagianismum sapere vi
 CAP. XXII. Ille; al., olim ille. Haec verba liberum enim arbitrium, etc., quae virgulis distinguuntur, sunt Innocentii I, relata etiam a Coelestino I.
 
 
-[1233D] {#pl.83.1233d}
+[1233D] {#pl.83.1233d.2}
 CAP. XXVI. Placeat; al., placet; et accepimus, pro accipimus. Et infra plurium numero retulistis, vidistis, dixistis.
 
 
-[1234D] {#pl.83.1234d}
+[1234D] {#pl.83.1234d.2}
 CAP. XXIX. Per ipsum: al., per ipsam.
 CAP. XXXII. Sanctus Coelestinus, profiteamur auctorem. Et non dubitemus ab ipsius gratia.
 
 
-[1235D] {#pl.83.1235d}
+[1235D] {#pl.83.1235d.2}
 CAP. XL. Al.: Si quis ad invocationem humanam, etc.
 
 
-[1237D] {#pl.83.1237d}
+[1237D] {#pl.83.1237d.2}
 CAP. XLV. Acta concilii Arausicani: Is enim omnium liberum arbitrium, etc, omisso non.
 CAP. LII. Hoc est caput 22 Maurinae Editionis, in qua omittuntur, ut dixi, praecedentia. Pro Paulini alii Paulianistae, et Montanitae pro Montani, et Theodorus, seu Theudotus pro Theodosius.
 
 
-[1239D] {#pl.83.1239d}
+[1239D] {#pl.83.1239d.2}
 CAP. LIII. Quotidie, etc. Confer cap. 18 lib. I de Offic. eccl., cum notis. Maurini, si tamen mens in affectu peccandi non sit.
 CAP. LV. Sicut Papiae, etc. Maurini, sicut Papia auctore, Irenaeus, Tertullianus, etc. Utrumque textum vitiatum esse colligit Vezzosius ex Hieronymo, de Vir. illustr., cap. de Papia. Bignaeus sic refert: Sicut Papias, aut Cerinthus, et Tertullianus, et Lactantius acquiescunt. Vezzosius, in textu, post mille; sed in nota melius dicit per mille cum aliis. Addit antiquiorem Nepote esse opinionem illam de duplici resurrectione.
 
 
-[1240D] {#pl.83.1240d}
+[1240D] {#pl.83.1240d.2}
 CAP. LVII. Alii: Malum vel malitiam non esse a Deo creatam, sed a diabolo inventam, qui, etc., subintellecto constat, more Isidoriano.
 CAP. LIX. Maurini, suo Domino servaverunt. Unde et merito. Quod rectum putat Vezzosius. Sed fortasse mutandum servantes in servaverunt.
 CAP. LX. Hoc caput et duo seqq. desunt in Editionibus Bignaeana et Maurinorum.
 
 
-[1241D] {#pl.83.1241d}
+[1241D] {#pl.83.1241d.2}
 CAP. LXVII. Alii, vel mali causas percipientibus; et Encraticarum pro Hierachitarum.
 CAP. LXXII. Afflictione; al., afflatione.
 CAP. LXXIV. Contingitur; al., tingitur; et locutorium pro habitaculum.
 CAP. LXXV. Alii, aqua mistum, quod post coenam dabatur; sed et de latere ejus, quod lancea perfossum est, aqua egressa vinum de vera . . . . expressum ostendit.
 
 
-[1242D] {#pl.83.1242d}
+[1242D] {#pl.83.1242d.2}
 CAP. LXXVI. Florianus; al., Florinus; et in qua pro in quo.
 CAP. LXXVII. Alii, carens sexus tamen hujus vitae tantum conditione.
 

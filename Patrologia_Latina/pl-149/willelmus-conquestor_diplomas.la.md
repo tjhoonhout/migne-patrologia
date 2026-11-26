@@ -1,17 +1,17 @@
 ---
-id: pl.149.8890
-sigla: pl.149.diplomas
+id: pl.149.8890.la
+work: pl.149.8890
 title: "Diplomas"
-work: "Diplomas"
 creator: "Willelmus Conquestor"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 149"
+authority-type: father
+edition: "PL 149"
 columns: "149–1356D"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/8890.xml)"
 status: current
-anchors: "sigla.reference — {#pl.149.colN}"
+anchors: "migne-column — {#pl.149.colN}"
 ---
 
 # Diplomas
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.149.colN}"
 **Author**: Willelmus Conquestor  
 **Series**: PL 149  
 **Columns**: 149–1356D  
-
 [149] {#pl.149.149}
 Diplomata
 WILLELMI CONQUESTORIS DIPLOMATA.
@@ -379,9 +378,9 @@ Omnibus hoc notum fieri volumus qui futuris id sunt audituri temporibus, quod eg
 S. Willelmi comitis. S. Nielli vicecomitis. S. Mainonis de Filgeriis. S. Richardi filii Torentini. S. Radulfi Taxonis. S. Giraldi seneschalchi. S. Rotberti filii Georgii. S. Hugonis Britonis. S. Tetbaldi filii Bernerii. S. Rotgerii de monte Gomerici.
 
 
-[149] {#pl.149.149}
+[149] {#pl.149.149.2}
 De fundatione hujus coenobii haec apud Lelandum leguntur, Collectan. vol. III, fol. 73: « Anno 1067 Willelmus rex, exsultans de victoria super Saxones obtenta, abbatiam de Bello construxit et monachos instituit ut pro occisis in bello ab ipsis in perpetuum hostiae salutis Deo redderentur. »
 
 
-[1356D] {#pl.149.1356d}
+[1356D] {#pl.149.1356d.2}
 VERSUS DE COENOBIO DE BELLO. Anglorum regnum bello Bastard superavit Atque monasterium disponere rex properavit. Jejunans, orans, cupiens de sobole scire, Divinum mox responsum merebatur audire. Quod pedibus fiet Ecclesia de Battile longa, Tot annos tua posteritas durabit in Anglia. Quum licet Ecclesiam prolongare voluerunt Trecentos pedes excedere non potuerunt. Quoad tempus confectionis istius chartae, videtur fuisse circa annum Domini 1085, nam Matth. Paris. De gestis regis Wilhelmi sub hoc anno locutus, ait: « Rex Willelmus paulo ante Remigio, Fiscanni monacho dederat Dorkecestriae praesulatum; sed Remigius anno 1085 ad Lincolniam episcopatum transtulit, ibique condidit ecclesiam in summitate montis. » Et haec charta est inter privilegia episc. Lincol. postquam translatus esset episcopatus.

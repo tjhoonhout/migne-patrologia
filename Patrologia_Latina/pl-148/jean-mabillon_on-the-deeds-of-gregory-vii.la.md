@@ -1,34 +1,33 @@
 ---
-id: pl.148.6527
-sigla: pl.148.on-the-deeds-of-gregory-vii
+id: pl.148.6527.la
+work: pl.148.6527
 title: "On the Deeds of Gregory VII"
-work: "On the Deeds of Gregory VII"
 creator: "Jean Mabillon"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 148"
-columns: "148–0150B"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 148"
+columns: "148–150B"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6527.xml)"
 status: current
-anchors: "sigla.reference — {#pl.148.colN}"
+anchors: "migne-column — {#pl.148.colN}"
 ---
 
 # On the Deeds of Gregory VII
 
 **Author**: Jean Mabillon  
 **Series**: PL 148  
-**Columns**: 148–0150B  
-
+**Columns**: 148–150B  
 [148] {#pl.148.148}
 De gestis Gregorii VII
 DE GESTIS GREGORII VII Contra investituras et Simoniam, et pro caelibatu clericorum. (MABILL., Acta SS. Bened., Praef. ad part. II Saec. III, p. 41.)
 Gregorium VII magnum virum fuisse, et magnos in exiguo corpore gessisse spiritus, etsi non consentirent omnes, certe satis superque contestarentur praeclara facta quae pro instauratione ecclesiasticae disciplinae aggressus est et maxima ex parte perfecit. Quod si in quibusdam videtur excessisse modum, ut difficile est eum in rebus arduis et difficillimis semper tenere, excusare ipsum debent tantorum factorum merita; quae in rem publicam Christianam redundarunt, a nemine jure improbanda. Quid enim probabilius, quid vero difficilius quam ecclesiasticarum investiturarum abusus, tanto temporum decursu, tanta saecularium principum auctoritate obfirmatos, penitus evellere, Simoniam fere ubique grassantem exstirpare, caelibatum clericorum pene ab interitu revocare? Et tamen (quod Leo IX caeterique post eum Romani pontifices nullo propemodum fructu tentaverant) haec omnia praestitit strenuissimus pontifex, renitentibus passim saeculi principibus, obstrepentibus undique insultantibusque adversariis, id est Nicolaitis et Simoniacis, qui principum animos in eum accendebant, in primis Henrici imperatoris cujus partibus adhaerebant, ut ipsos adversus Gregorium ejusque decreta tutaretur. Sane Gregorium suopte genio potius ad indulgentiam quam ad immoderatum fervorem propensum fuisse probant tum ea quae pro restitutione multorum episcoporum gessit (GREG. VII, lib. V, cp. 17) , tum litterae quas principio ad Henricum imperatorem scripsit (lib. III, epist. 7 et 10, etc.) . Verum pontificis animum exasperavit illius pervicacia simul et inconstantia: pervicacia quidem in resistendo Gregorii piissimis ac necessariis studiis pro reformandis clericis; inconstantia vero, quippe qui toties datam fidem fefellit. His accessit quod pontificem ipsum Romae in custodiam retrusit, Guiberto antipapa in locum ejus intruso. In his porro aliisque ita modum semper tenere, ut in aliquo non excedatur, impossibile est. At Gregorium, si qui conviciis lacessiverunt ejus adversarii, satis superque vendicarunt illius temporis haud ignobiles auctores, ad quos lectorem remittere praestat quam de re trita et lubrica plura dicere.
 
 
-[0149A] {#pl.148.0149a}
+[149A] {#pl.148.149a}
 Jam anni amplius centum effluxerant ex quo clericorum caelibatus sacer, ad id tempus intaminatus, tot saeculorum usu, tot tantorumque virorum pudicitia et auctoritate consecratus, ab incontinentibus quibusdam et corruptis Ecclesiae ministris attentatus fuerat, cum nimirum indigni Romanam sedem pontifices occuparent; eoque res devenerat ut quosdam presbyteros publice uxores ducere non puderet. Ejus rei unum e primis exemplum habemus in quodam presbytero (Analect. t. III, p. 438) parochiae Catalaunensis in Gallia, nomine Angelrico, qui feminam quamdam coram paroecianis suis desponsaverat. Hanc autem cum ducere domum pergeret, restiterunt nequissimo conatui ejus boni et pii fidelesque homines, qui eum apud Mantionem episcopum accusarunt. Citatus ille ad episcopi praesentiam in synodo Nonis Maii, Catalaunis habita, culpam confessus est, missusque ab episcopo ad Fulconem metropolitam, incerto ac dubitante qua correptione et poena novam illam ac malam praesumptionem multaret. Quid hac de re Fulco rescripserit, non liquet; sed tamen ex Mantionis epistola intelligimus novum illud facinus fuisse et ad id temporis inauditum. Verum sensim eo processit abnormis haec licentia ut saeculo undecimo publicae infamiae meritum dedecus pene exuisset. Tanto ecclesiae probro Nicolaus II occurrendum censuit constituto edito in concubinarios clericos; et quia in clero Mediolanensi maxime vigebat haec pestis, eo direxit Petrum Damiani cardinalem et episcopum Ostiensem cum Anselmo Lucensi episcopo, ut eam emendare, simulque Simoniacam labem, quae illius Ecclesiae ministros infecerat, tollere conniterentur. Convenere ad synodum clerici coram legatis tanto tumultu ut vix manus ab eis abstinuerint; sed tandem Petri Damiani oratione ac prudentia composita seditio est, juratumque a clericis ut deinceps castius ac purius viverent. Quae omnia fuse prosequitur Petrus Damiani in epistola ad Hildebrandum, tunc Romanae Ecclesiae archidiaconum, cujus sine dubio instinctu et consilio id factum est. Verum ubi is summus pontifex evasit, rem utcunque coeptam ubique promovit, ac demum perfecit, frendentibus in eum impudicis clericis, et calumnias in ejus pudicitiam jactantibus, sed tam vano conatu ut nec minimam sinistri rumoris maculam conversationis ejus sublimitas admitteret, inquit Lambertus Scafnaburgensis. Certe adeo portentosa et extra omnem fidem visa est etiam Bennoni, schismatico cardinali et Gregorii hosti infensissimo, haec calumnia ut, licet multa in eum confinxerit, hoc crimen nunquam illi objecerit. De his plura dicere supersedemus, cum omnibus obvia sint.
 
 
-[0150B] {#pl.148.0150b}
+[150B] {#pl.148.150b}
 Ad investituras quod attinet, diu cum imperatoribus luctandum fuit, ut tandem utrique imperio, sacro et profano, sua jura servarentur. Sed tandem post multas altercationes, in quibus ad extrema, non sine utriusque partis culpa ventum est, tandem sub Callisto II res ita composita fuit ut imperatores loco annuli et baculi, quos novis episcopis dare consueverant, eos sceptro tantum tradito investirent; quo significaretur eos temporalia jura accipere ab imperatore, quod ille per investituras sibi vindicare contendebat; et spiritualia non recipere, quod pontifices merito ipsi denegabant. Quae hujus litis componendae ratio si ab ipso principio inita fuisset, multis et maximis scandalis, bellis ac caedibus obviam itum esset. Breve, sed eruditum ac solidum hac de re opusculum edidit Goffridus abbas Vindocinensis, in quo recte jura Ecclesiae ac regni distinguit. Morti proximus Gregorius, rogantibus cardinalibus consilium dedit ut, si vellent hominem in saeculo potentem, eligerent Desiderium abbatem Cassinensem qui volentiam Wiberti antipapae infringeret; sin ecclesiasticum et eloquentem acciperent episcopum Ostiensem Odonem. Ita obiit vir apud Deum felicis gratiae, apud homines austeritatis fortassis nimiae, inquit Willelmus Malmesburiensis (WILLELM. lib. III, de Reg. Angl.) .

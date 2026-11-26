@@ -1,17 +1,17 @@
 ---
-id: pl.195.4666
-sigla: pl.195.notice-on-henry-of-huntingdon
+id: pl.195.4666.la
+work: pl.195.4666
 title: "Notice on Henry of Huntingdon"
-work: "Notice on Henry of Huntingdon"
 creator: "Johann Albert Fabricius"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 195"
+authority-type: father
+edition: "PL 195"
 columns: "195"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4666.xml)"
 status: current
-anchors: "sigla.reference — {#pl.195.colN}"
+anchors: "migne-column — {#pl.195.colN}"
 ---
 
 # Notice on Henry of Huntingdon
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.195.colN}"
 **Author**: Johann Albert Fabricius  
 **Series**: PL 195  
 **Columns**: 195  
-
 [195] {#pl.195.195}
 Notitia
 NOTITIA(FABRIC., Bibliotheca mediae et inf. Latin., tom. III, pag. 222)

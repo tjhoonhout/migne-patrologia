@@ -1,17 +1,17 @@
 ---
-id: pl.217.6001
-sigla: pl.217.encomium-on-the-blessed-virgin-mary-and-her-son-jesus-christ
+id: pl.217.6001.la
+work: pl.217.6001
 title: "Encomium on the Blessed Virgin Mary and her son Jesus Christ"
-work: "Encomium on the Blessed Virgin Mary and her son Jesus Christ"
 creator: "Innocentius III"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 217"
+authority-type: father
+edition: "PL 217"
 columns: "217"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6001.xml)"
 status: current
-anchors: "sigla.reference — {#pl.217.colN}"
+anchors: "migne-column — {#pl.217.colN}"
 ---
 
 # Encomium on the Blessed Virgin Mary and her son Jesus Christ
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.217.colN}"
 **Author**: Innocentius III  
 **Series**: PL 217  
 **Columns**: 217  
-
 [217] {#pl.217.217}
 Encomium de B. Virgine Maria et filio eius Jesu Christo
 INNOCENTII III PAPAE DE BEATISSIMA VIRGINE MARIA ET FILIO EJUS JESU CHRISTO ENCOMIUM.

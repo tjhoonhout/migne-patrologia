@@ -1,25 +1,24 @@
 ---
-id: pl.159.3862
-sigla: pl.159.on-the-similitudes-of-st-anselm
+id: pl.159.3862.la
+work: pl.159.3862
 title: "On the Similitudes of St. Anselm"
-work: "On the Similitudes of St. Anselm"
 creator: "Eadmer of Canterbury"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 159"
-columns: "159–0663C"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 159"
+columns: "159–663C"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3862.xml)"
 status: current
-anchors: "sigla.reference — {#pl.159.colN}"
+anchors: "migne-column — {#pl.159.colN}"
 ---
 
 # On the Similitudes of St. Anselm
 
 **Author**: Eadmer of Canterbury  
 **Series**: PL 159  
-**Columns**: 159–0663C  
-
+**Columns**: 159–663C  
 [159] {#pl.159.159}
 De S. Anselmi similitudinibus
 EADMERI MONACHI LIBER DE SANCTI ANSELMI SIMILITUDINIBUS.
@@ -31,14 +30,14 @@ Voluntas tripliciter intelligitur. Voluntas etenim dicitur 3 illud animae instru
 ### CAPUT II. Similitudo inter mulierem et voluntatem.
 
 
-[0605B] {#pl.159.0605b}
+[605B] {#pl.159.605b}
 CAPUT II. Similitudo inter mulierem et voluntatem.
 Voluntas itaque, quae est instrumentum volendi, sic est inter Deum et diabolum quomodo mulier inter suum legitimum virum et aliquem adulterum. Vir ei 5 praecipit ut sibi soli conjungatur, adulter vero persuadet ut et sibi copuletur 6 . Si itaque se soli legitimo viro conjungat, legitima est, ipsaque filios 7 legitimos generat; si autem adultero se junxerit, adultera est, et ipsa filios 8 adulterinos parit. Similiter ergo Deus imperat voluntati ut societur ipsi soli 9 ; diabolus vero ex alia parte suggerit ut conjungatur et sibi. Si itaque se soli Deo conjunxerit, id est Spiritus sancti suggestionem, velut semen bonum, receperit, fit ejus conjux legitima filiosque legitimos generat, id est 10 virtutes et opera bona; mox enim ad imperium ejus omnes aperiuntur animae et corporis sensus ad implendum quod praecipit Deus 11 .
 
 ### CAPUT III. De sensibus animae.
 
 
-[0605C] {#pl.159.0605c}
+[605C] {#pl.159.605c}
 CAPUT III. De sensibus animae.
 Ipsa namque voluntas aperitur ad virtutum 12 affectionem 13 et ad volendum optanda; memoria vero, ad memorandum memoranda; cogitatio, ad cogitandum cogitanda; intellectus, ad discernendum quid sit volendum, vel memorandum, vel cogitandum. Animus quoque ad charitatem erigitur 14 , ad humilitatem disponitur, ad patientiam roboratur, et ad alias virtutes generandas aperitur.
 
@@ -49,25 +48,25 @@ Similiter et corporis sensus aperiuntur ad imperium ejus, videlicet visus ad vid
 ### CAPUT V. De obedientia.
 
 
-[0606B] {#pl.159.0606b}
+[606B] {#pl.159.606b}
 CAPUT V. De obedientia.
 Hujus autem voluntatis affectio sive usus, obediens voluntas vel obedientia dicitur, quia Dei voluntati obediens, eam habet advocatam, si quaeratur 16 cur hoc vel illud velit. Quod si haec voluntas, quae dicitur instrumentum volendi, diabolo se junxerit, ejus recipiendo 17 suggestionem velut inordinatum semen, adultera mater effecta filios adulterinos, id est vitia et opera mala generat. Universos enim hominis sensus claudens ad ea quae praecipit 18 Deus, pandit ad ea quae jubet diabolus. Ipsa namque prius aperitur ad affectionem vitiorum, et ad ea volendum, ac deinde hominis sensus aperit ad ipsa perpetranda.
 
 ### CAPUT VI. De inobedientia et propria voluntate
 
 
-[0606C] {#pl.159.0606c}
+[606C] {#pl.159.606c}
 CAPUT VI. De inobedientia et propria voluntate
 
 
-[0607A] {#pl.159.0607a}
+[607A] {#pl.159.607a}
 Hujus vero affectio sive usus, inobediens voluntas vel inobedientia vel etiam propria 19 voluntas dicitur. Propria quippe voluntas est quae Dei voluntatem sibi advocatam habere non potest, ut, si quaeratur 20 cur hoc vel illud velit, respondere veraciter non valet quia et Deus vult ut hoc velit. Affectio autem sive usus illi, ex diabolica nascentes 21 suggestione, Dei voluntatem sibi advocatam habere non possunt 22 . Utraque igitur voluntas indubitanter est propria; quae 23 a Dei voluntate porro privatur, ob haec recte propria voluntas nominatur 24 . Haec autem voluntas propria, superbia est illa, quam initium omnis peccati Scriptura nuncupat 25 .
 
 ### CAPUT VII. De superbia.
 CAPUT VII. De superbia.
 
 
-[0607B] {#pl.159.0607b}
+[607B] {#pl.159.607b}
 Superbia ideo vocatur, quia supra quam debeat graditur. Superbia namque supergressio dicitur. Propria itaque voluntas, quia Dei voluntati non subjicitur, sed supra eam extollitur, ob hoc recte superbia dicitur. Ipsa quoque omnis peccati est initium, quia ex ea nascitur omne peccatum. Et quoniam homo illam habet a se: neque voluntatem Dei, quam 26 sequatur, vult habere super se, ipsi Deo aufert, quod proprie et singulariter debet habere.
 
 ### CAPUT VIII. Quod propria voluntas soli Deo conveniat.
@@ -77,14 +76,14 @@ Solus enim Deus, quidquid vult, debet velle propria voluntate, ita ut aliam, qua
 ### CAPUT IX. Similitudo inter propriam voluntatem et fontem.
 
 
-[0607C] {#pl.159.0607c}
+[607C] {#pl.159.607c}
 CAPUT IX. Similitudo inter propriam voluntatem et fontem.
 Haec est enim velut fons quidam, qui in tria capita dividitur, e quibus rivi diversi et innumerabiles derivantur, qui in locis quibusdam ab invicem separantur, aliquibus vero 27 duo et duo, vel plures pluribus 28 conjunguntur. Ita quoque propria voluntas in genera tria dividitur: e quibus vitia diversa et sine numero nascuntur; quae aliquando in hominem sunt disjuncta, quandoque vero duo vel plura conjuncta.
 
 ### CAPUT X. De tribus generibus propriae voluntatis.
 
 
-[0608A] {#pl.159.0608a}
+[608A] {#pl.159.608a}
 CAPUT X. De tribus generibus propriae voluntatis.
 Propria namque voluntas, aut est in delectatione, aut in exaltatione, aut in curiositate.
 
@@ -99,63 +98,63 @@ Sunt autem corporis sensus quinque, visus, auditus, gustus, odoratus et tactus. 
 ### CAPUT XIII. De generibus delectationis malae.
 
 
-[0608B] {#pl.159.0608b}
+[608B] {#pl.159.608b}
 CAPUT XIII. De generibus delectationis malae.
 Hujus autem delectationis malae genera sunt triginta et unum: e quibus quinque sunt simplicia, decem duplicia, decem triplicia, alia quinque quadruplicia, unum vero ex quinque partibus constat.
 
 ### CAPUT XIV. De quinque simplicibus generibus.
 
 
-[0608C] {#pl.159.0608c}
+[608C] {#pl.159.608c}
 CAPUT XIV. De quinque simplicibus generibus.
 Quinque itaque sunt simplicia, quia plerumque delectatur per se unusquisque quinque sensuum. Aliquando enim solus visus vane delectatur, ut in conspiciendo 32 equos certatim currere 33 , aut accipitres volantes alias aves capere. Aliquando solus auditus, ut cum hominem delectat, ad aurem suam diu nolam 34 percutere, qui eam audit dulciter sonare. Aliquando solus gustus, ut in comedendo mel immoderate, non tamen visu delectabile. Aliquando solus olfactus, ut cum aliquis defert feniculum naribus suis suspensum 35 ut sibi suaviter redoleat. Aliquando solus tactus 36 , ut cum aliquem immoderate refectum contrectare oblectat ventrem 37 suum.
 
 ### CAPUT XV. De decem duplicibus.
 
 
-[0608D] {#pl.159.0608d}
+[608D] {#pl.159.608d}
 CAPUT XV. De decem duplicibus.
 Decem vero sunt duplicia, quia plerumque delectantur simul duo, et duo iidem sensus 38 . Aliquando enim delectantur simul visus 39 et auditus, ut cum nimis delectando canes bestias insequi videtur, et conclamare 40 post ipsas audiuntur; aliquando visus et gustus, ut cum magna delectatione vinum limpidissimum conspicitur in saphyrino scypho et bibitur; aliquando visus et olfactus, ut in videndo simul et olfaciendo nimis rubentes rosas; aliquando visus et tactus, ut in conspiciendo et complanando aliquem muricipem album; aliquando auditus et gustus, ut cum aliquem sic bibere delectat ut inter labia sua sonitum quemdam pitissando 41 faciat; aliquando auditus et olfactus, ut cum aliquem bibendi aviditate delectat auscultare 42 mustum ebulliens applicata aure, et ejus odorem naribus attrahere; aliquando auditus et tactus, ut cum 43 aliquem nimis delectat citharam resonantem audire, et eamdem percutiendo tangere; aliquando gustus et olfactus, ut cum immoderate eduntur gallinae pipere et cymino diligenter conditae; aliquando gustus et tactus, ut cum gulositate manduntur ficus maturae, dulces ad edendum, et lenes et molles ad tangendum; aliquando olfactus et tactus, ut cum unguento bene olenti quis ungitur.
 
 ### CAPUT XVI. De decem triplicibus.
 
 
-[0609B] {#pl.159.0609b}
+[609B] {#pl.159.609b}
 CAPUT XVI. De decem triplicibus.
 Decem quoque sunt triplicia, quia saepe terni, et terni delectantur corporis sensus supradicti. Aliquando enim condelectantur visus, auditus et gustus, ut cum nimis avide collyridae eduntur, quae quasi nix candidae videntur, sponteque manibus vel dentibus sic atteruntur ut resonare audiantur; aliquando visus, auditus et olfactus, ut cum aliquis in horto sic residet ut virides herbas aspiciat, fabulas audiat, flores olfaciat; aliquando visus, auditus et tactus, ut cum mulier speciosa delectationis causa conspicitur, luxuriosa loqui auditur, sed et interea tangitur; aliquando visus, gustus et olfactus, ut cum aliquem delectat 44 inspicere vinum herbis confectum scintillare, bibere et olfacere; aliquando visus, gustus et tactus, ut cum aliquis est saturatus racemis, vineam tamen 45 deambulat, ut quam pulchre racemi in ea dependeant videat, et hos atque illos contrectans degustat; aliquando visus, olfactus et tactus, ut cum quis diu nimis lilia conspicit, olfacit et tangit; aliquando auditus, gustus et olfactus, ut cum divites delectat cervos in silva clamantes audire, et quorumdam jam captorum carnes pipere conditas interim edere; aliquando auditus, gustus et tactus, ut cum aliquis, in balneo residens, fabulas audit, edit et bibit, atque teporem aquae 46 circumquaque tangit; aliquando auditus, olfactus et tactus, ut cum aliquis cantilenas audit, dum in lecto mollibus strato quiescit, ubi et herbas undique sparsas olfacit; aliquando gustus, olfactus et tactus, ut cum nocte manduntur immoderate poma sapida, odorifera et mollia.
 
 ### CAPUT XVII. De quinque quadruplicibus.
 
 
-[0610A] {#pl.159.0610a}
+[610A] {#pl.159.610a}
 CAPUT XVII. De quinque quadruplicibus.
 Quinque vero quadruplicia sunt, quia plerumque simul quaterni et quaterni delectantur 47 . Aliquando enim delectantur simul visus, gustus, auditus et olfactus, ut cum in in nuptiis ludi videntur, cantilenae audiuntur, cibus et potus deliciosi sumuntur, eorumque odor sentitur; aliquando auditus, gustus, olfactus et tactus, ut cum in nocte nihil ibi videtur, quo delectatur visus, sed cum auditu, gustu et olfactu delectatur et tactus 48 , ut cum sponsus sponsam amplexatur, aut alius ab alio libidinose tangitur; aliquando gustus, olfactus, tactus et visus, ut cum ibi nihil auditu delectabile auditur, sed adsunt alia, quibus caeteri sensus, quisque suo modo, delectantur 49 ; aliquando olfactus, tactus, visus et auditus, ut cum ibi nihil gustatur, sed flores illic aspersos delectat convivas olfacere, tangere, inspicere, diversos musicorum 50 sonos auscultare; aliquando tactus, visus, auditus et gustus, ut cum nihil habetur, quo delectetur olfactus, sed talia, quibus caeteri quatuor sensus condelectentur 51 .
 
 ### CAPUT XVIII. De ultimo genere delectationis malae.
 
 
-[0610C] {#pl.159.0610c}
+[610C] {#pl.159.610c}
 CAPUT XVIII. De ultimo genere delectationis malae.
 Unum autem ex quinque partibus constat, quia quandoque delectantur simul hi omnes corporis 52 sensus. Aliquando enim delectat hominem domum interius ornatam conspicere, ebriosos in ea decantantes audire, ibidem et vinum cornibus 53 deauratis potare, et flores per domum dispersos 54 olfacere, ipsosque, vel cornua aurea, vel alia tactu delectabilia contrectare. Triginta itaque et unum genera sunt delectationis, ad quinque corporis sensus pertinentia; qua his 55 triginta et uno delectantur modis, ex quibus duplicia simplicibus sunt pejora, duplicibus triplicia, triplicibus quadruplicia, quadruplicibus illud quod ex quinque partibus constat. Quanto enim plures sensus in delectatione sociantur, tanto ipsa delectatio pejoratur. Attamen aliquando pejor est unius quam omnium simul delectatio.
 
 ### CAPUT XIX. Pejor est delectatio quae pluribus aut gravioribus delectatur.
 
 
-[0611A] {#pl.159.0611a}
+[611A] {#pl.159.611a}
 CAPUT XIX. Pejor est delectatio quae pluribus aut gravioribus delectatur.
 Gravius est enim detractionem libenter audire quam flores pulchros aspicere, tangere, olfacere; interea bibere semel aut bis plus quam est necesse; aliquodque verbum otiosum audire. Sed in eodem paribusve peccatis pejus est plures quam pauciores sensus delectari. Pejus est enim delectari visu et auditu inhonesti loci quam visu tantum, aut auditu tantum. Item pejus est immoderate delectari gustu et olfactu potus confecti quam tantum gustu, aut tantum olfactu alicujus deliciosi cibi. Itaque ex istis triginta et uno generibus delectationis, alia sunt mala, alia pejora. Mala, in quibus pauciores delectantur sensus, aut, si fuerint plures, oblectantur in levioribus. Pejora, in quibus delectantur plures, aut si fuerint pauciores in gravioribus delectantur. Tot igitur et talia sunt genera delectationis qua delectantur quinque sensus corporis.
 
 ### CAPUT XX. De animae delectatione.
 
 
-[0611B] {#pl.159.0611b}
+[611B] {#pl.159.611b}
 CAPUT XX. De animae delectatione.
 Illius vero delectationis qua delectatur anima, genera sunt multo plura. Quidquid enim exteriores sensus sentiunt, sentiendo animae innuunt quale sit illud quod sentiunt, ut, cum qualitatem 56 rei repraesentaverint sibi et quod sentiebant sentire omiserint, delectat animam idem cogitare, et totidem 57 modis quot sibi sensus repraesentavere 58 . Sicut enim sensus singulos, aut binos, aut ternos, aut quaternos, aut simul omnes delectat istud vel illud sentire et animae repraesentare, ita et animam delectat cogitare, quia sensus eisdem modis illud vel illud senserunt, sentiendoque sibi repraesentaverunt. Illud quoque, quod sibi sensus nunquam repraesentaverunt, quia nunquam senserunt; sed si sensissent, repraesentare possent. Tot modis delectat animam cogitare quot sibi sensus valerent repraesentare. Nunquam enim visus repraesentavit ei domum auream totam, quia non vidit; nec auditus sonum toto mundo diffusum, quia non audivit; nec gustus panem melle dulciorem, quia non gustavit; nec olfactus vinum balsamo fragrantius, quia non olfecit 59 ; nec tactus indumenta lanea lineis leniora, quia non tetigit; nec alia multa ei sensus repraesentarunt, quia non senserunt; sed si sensissent, repraesentare possent. Et tamen, aut haec, aut alia hujusmodi inania eam imaginari delectat, ac si sensus sensissent, eique singuli, aut bini, aut terni, aut quaterni, aut simul omnes repraesentassent. Sunt et alia delectationis animae genera, quae nec sensus valent illi repraesentare, nec ipsa potest per imaginationem cogitare, ut cum superbia delectatur, sine omni imaginatione. Hanc etenim sensus non valent illi repraesentare, quia nec visus potest discernere utrum sit alba vel nigra; nec auditus, an sit sonora vel rauca; nec gustus, an sit dulcis vel amara; nec olfactus, an sit redolens aut foetida; nec tactus, an sit mollis vel dura, lenis vel aspera, calida vel frigida. Ipsa quoque anima non valet imaginari utrum superbia illa sit talis aut talis, quia est in exaltatione solius cogitationis. Multo igitur plura genera sunt delectationis, qua anima delectatur, quam illius qua quinque corporis sensus oblectantur 60 . Quia et eamdem delectat illa 61 memorare quae et illos sentire 62 , et totidem modis, quot sibi repraesentavere; et alia imaginari quae illi sibi non 63 repraesentaverunt, quia nunquam senserunt, sed si sensissent, repraesentare possent; et quaedam cogitare, quae neque illi possunt sentire, neque ipsa per imaginationem cogitare, sed simpliciter sine omni imaginatione.
 
 ### CAPUT XXI. De generibus exaltationis.
 
 
-[0612B] {#pl.159.0612b}
+[612B] {#pl.159.612b}
 CAPUT XXI 64 . De generibus exaltationis.
 Exaltationis autem genera sunt quindecim, e quibus quatuor sunt simplicia, sex duplicia, quatuor triplicia, unum vero quadruplex.
 
@@ -163,7 +162,7 @@ Exaltationis autem genera sunt quindecim, e quibus quatuor sunt simplicia, sex d
 CAPUT XXII. De quatuor simplicibus.
 
 
-[0612C] {#pl.159.0612c}
+[612C] {#pl.159.612c}
 Quatuor itaque sunt simplicia, quia est exaltatio aliquando in sola opinione, ut si quis opinetur se esse dignum episcopatu, nec tamen velit fieri episcopus; aliquando in sola voluntate, ut si velit fieri episcopus, nec tamen opinetur se esse dignum episcopatu; aliquando in sola locutione, ut si jactet se esse dignum, nec tamen velit fieri sciens se esse dignum; aliquando in solo opere, ut si quis infimus 65 per ignorantiam assideat juxta regem.
 
 ### CAPUT XXIII. De sex duplicibus.
@@ -173,28 +172,28 @@ Sex vero sunt 66 duplicia, quia aliquando extollitur homo, in opinione simul et 
 ### CAPUT XXIV. De quatuor triplicibus.
 
 
-[0613A] {#pl.159.0613a}
+[613A] {#pl.159.613a}
 CAPUT XXIV. De quatuor triplicibus.
 Quatuor autem sunt triplicia, quia aliquando de lectatur homo in opinione, et voluntate et locutione, ut cum dignum se praelatione aestimat, et eam vult, et inde se jactat; aliquando in voluntate, locutione et opere, ut cum ideo quia vult praelationem habere, fingit verbo, et opere, et actu, dignum se esse, quamvis sciat se indignum. Aliquando in locutione, opere et opinione, ut cum aliquis, licet jactet dignum se esse praelatione, et ea libentius agat quibus dignus videatur esse, et hoc idem arbitretur de se, non vult tamen praelationem habere, ut sanctior judicetur esse. Aliquando autem in opere, opinione et voluntate, ut cum praelatus subditos opprimit immoderate, ut suam praelationem, qua dignum se aestimat esse, quandiu vult possidere, sine ullo obstaculo habere possit.
 
 ### CAPUT XXV. De uno quadruplici.
 
 
-[0613B] {#pl.159.0613b}
+[613B] {#pl.159.613b}
 CAPUT XXV. De uno quadruplici.
 
 
-[0613C] {#pl.159.0613c}
+[613C] {#pl.159.613c}
 Unum est quadruplex, quia plerumque se homo attollit in opinione, voluntate, locutione et opere, ut cum laude dignum se aestimat, et eam appetit: et ipse se laudat, et quaedam magna operatur ut laudem acquirat. Quindecim itaque sunt extollentiae genera. quatuor simplicia, quae sunt mala; sex duplicia 71 , quae sunt pejora; quatuor triplicia, quae sunt pessima; unum vero quadruplex, quod caeteris omnibus pejus est; quanto enim in pluribus homo extollitur, tanto extollentia 72 ipsa pejoratur. Item sciendum quia solius operis extollentia 73 , quae semper est per ignorantiam, est mala : solius autem locutionis, pejor; solius vero opinionis, pessima; solius autem voluntatis, omnibus aliis est pejor. Stultum est enim cum aliqua vilis persona per ignorantiam assidet juxta dignam; sed stultius est, cum inde se jactat dignam 74 ; stultissimum vero, cum hac se 75 aestimat dignam; multo autem stultius est, cum vult residere juxta eam, cum sciat se inde esse indignam ea. Contra eam extollentiam, quae est in opere, ipse Dominus ait : Cum invitatus fueris ad nuptias, recumbe in novissimo loco (Luc. XIV, 10). Contra eam vero quae est in locutione Salomon dicit : Laudet te alienus 76 , et non os tuum (Prov. XXVII, 2). contra eam quae est in opinione Apostolus ait : Noli altum sapere, sed time (Rom. XI, 20). Contra eam vero quae est in voluntate Dominus iterum dicit discipulis suis : Qui voluerit inter vos primus esse, erit vester servus (Matth. XXIX, 27). Contra omnia vero extollentiae genera item ipse dicit: Omnis qui se exaltat, humiliabitur; et qui se humiliat, exaltabitur (Luc. XIV, 11; XVIII, 14).
 
 ### CAPUT XXVI. De curiositate et sedecim ejus generibus.
 
 
-[0614A] {#pl.159.0614a}
+[614A] {#pl.159.614a}
 CAPUT XXVI. De curiositate et sedecim ejus generibus.
 
 
-[0614B] {#pl.159.0614b}
+[614B] {#pl.159.614b}
 Curiositas est studium perscrutandi ea quae scire nulla est utilitas. Hujus autem sedecim sunt genera, e quibus quinque sunt simplicia, sex duplicia, quatuor triplicia, unum vero quadruplex.
 
 ### CAPUT XXVII. De quinque simplicibus.
@@ -204,21 +203,21 @@ Quinque itaque sunt simplicia, quia aliquando in sola cogitatione curiositas est
 ### CAPUT XXVIII. De sex duplicibus.
 
 
-[0614C] {#pl.159.0614c}
+[614C] {#pl.159.614c}
 CAPUT XXVIII. De sex duplicibus.
 Sex vero sunt duplicia, quia aliquando in verbo et actu, ut cum eum amicabiliter alloquitur 80 , et interim ei aliquid operatur, ut cum sermonibus blandis, cum servitio quod ei facit, extorqueat ab eo quod quaerit. Aliquando in verbo et visu, ut cum alium rogat ut eum secum aspiciat, dicens: Putasne, iste ita vel ita ageret, nisi talis vel talis esset? Aliquando in verbo et auditu, ut cum prope illum residet, et ad alium loquitur qui ex alia sui parte sedet, et tamen attente auscultat quid ille posterius dicat. Aliquando in actu et visu, ut cum aliquid agit, ne advertatur dum eum aspicit, sed credatur semper intendere operi quod facit. Aliquando in actu et auditu, ut cum ante eum vadit, et venit, auscultando ea quae dicit 81 . Aliquando in visu et auditu, ut cum curiose ea quae agit considerat, et studiose quae dicit auscultat, ut per hoc secreta quae quaerit agnoscat,
 
 ### CAPUT XXIX. De quatuor triplicibus.
 
 
-[0615A] {#pl.159.0615a}
+[615A] {#pl.159.615a}
 CAPUT XXIX. De quatuor triplicibus.
 Quatuor autem sunt triplicia, quia aliquando est in verbo, actu et visu, ut cum aliquis enumerat, et mensurat, et considerat, quantum sol et luna distent a terra, quam magna sint ipsa luminaria. Aliquando in actu, visu et auditu, ut cum aliquis se occultat causa videndi et audiendi aliorum secreta 82 . Aliquando in visu, auditu et verbo, ut cum aliquis juxta vias sedet, ut videat transeuntes, audiat et interroget rumores. Aliquando in auditu, verbo et actu, ut cum causa audiendi et interrogandi futura, daemonibus sacrificat.
 
 ### CAPUT XXX. De uno quadruplici.
 
 
-[0615B] {#pl.159.0615b}
+[615B] {#pl.159.615b}
 CAPUT XXX. De uno quadruplici.
 Unum vero est quadruplex, quia aliquando est in visu, auditu, verbo et actu, ut cum aliquis intuetur et auscultat quosdam, quos consiliari conspicit, et de quibus suspicatur aliquid mali, ut et consilium eorum quoquo modo agnoscere possit, accedens ad eos quaerit an viderint aliquid quod se circa eos perdidisse fingit, et interea inspiciendo et auscultando circa eos quaerit quod nusquam perdidit.
 
@@ -229,7 +228,7 @@ Item curiositatis genera sunt viginti et octo, e quibus tria sunt simplicia, nov
 ### CAPUT XXXII. De tribus simplicibus.
 
 
-[0615C] {#pl.159.0615c}
+[615C] {#pl.159.615c}
 CAPUT XXXII. De tribus simplicibus.
 Tria sunt simplicia, quia aliquando curiositas est in solo gustu, ut cum defertur piscis alicui pisa comedenti; et priusquam ipsa comsumpserit, degustat cujus saporis sit piscis. Aliquando in olfactu, ut cum eum naso suo apponit ut sciat cujus odoris sit. Aliquando in tactu, ut cum aliquis pannum novum videns, contrectat, solummodo ut sciat utrum sit asper vel lenis, grossus an subtilis.
 
@@ -237,195 +236,195 @@ Tria sunt simplicia, quia aliquando curiositas est in solo gustu, ut cum defertu
 CAPUT XXXIII. De novem duplicibus.
 
 
-[0615D] {#pl.159.0615d}
+[615D] {#pl.159.615d}
 Novem vero sunt duplicia, quia aliquando est in gustu et visu, ut cum quis degustat ferculum sibi appositum, antequam consumpserit primum; et interim considerat si is qui residet juxta eum, melius habeat ferculum. Aliquando in gustu et verbo, ut cum illud degustat, et an pipere conditum sit, interrogat. Aliquando in gustu et olfactu, ut cum degustat et olfacit. Aliquando in gustu et tactu, ut cum gustu scire quaerit an sit sapidum; et tactu, an sit calidum, frigidum vel tepidum. Aliquando in olfactu et visu, ut cum aliquis, dum legit, herbam juxta se 83 incognitam invenit; et a legendo cessans, eamque naso suo apponens, olfacit; deinde intuens, eam studet agnoscere quae sit. Aliquando in olfactu et verbo, ut cum eam olfaciens, quaerit ab alio quae sit. Aliquando in olfactu et tactu, ut cum eam olfacit et contrectat, ut sciat utrum sit mollis an dura, lenis vel aspera 84 ; quod totum non ideo facit ut sibi necessaria sit; sed tantum ut sciat quae vel qualis sit 85 . Aliquando in visu et tactu, ut cum aliquis veniens ante mensam ubi pransurus est, mox sublevata mappa qua panis est coopertus, intuetur an sit candidus 86 ; et eum contingit, ut sciat an sit calidus. Aliquando in verbo et tactu, ut cum eum non discooperit, sed interrogat an calidus, vel ex quo tempore coctus sit; et eum coopertum contingit et premit, ut sciat an sit calidus.
 
 ### CAPUT XXXIV. De decem triplicibus.
 
 
-[0616B] {#pl.159.0616b}
+[616B] {#pl.159.616b}
 CAPUT XXXIV. De decem triplicibus.
 Decem vero sunt triplicia, quia aliquando est in visu, et in verbo, et in gustu, ut cum alicubi quis residens 87 , et ante se potum cypho deferri videns, statim assurgit, et intuens cujus coloris sit, quaerit etiam quis potus sit, et degustat an bonus sit. Aliquando in visu, verbo et olfactu, ut cum eum non degustat, sed olfacit, et interrogans considerat qualis sit. Aliquando in visu, verbo et tactu, ut cum alicui comedenti defertur cibus inter duas scutellas, et antequam finierit quod prius comedebat, scutellis apertis qualis ille sit cibus considerat, et an bene sit coctus investigat, et eum contingit ut an calidus seu frigidus sit, agnoscat. Aliquando in visu, et gustu, et olfactu, ut cum de eo nihil interrogat, nec eum contrectat, sed et curiosus eum videre, et eum degustat et olfacit 88 . Aliquando in visu, et gustu, et tactu, ut cum de eo nihil inquirit, nec eum olfacit, sed cum curiositate videndi eum degustat, et contrectat causa quam dixi. Aliquando in visu, et olfactu, et tactu, ut cum de eo nihil inquirit, nec eum degustat, sed tantum intuetur, olfacit atque contrectat. Aliquando in verbo, et gustu, et olfactu, ut cum aliquis convivantibus supervenit, et an cibi et potus quos habent, sint boni, requirit, et quosdam degustans, alios olfacit. Aliquando in verbo, gustu et tactu, ut cum non olfacit eos, sed panem contrectat. aut alios cibos; et gustando quosdam, quaerit de aliis. Aliquando 89 in verbo, olfactu et tactu, ut cum eos non degustat, sed olfacit, quaerit et tractat. Econtra 90 aliquando in gustu, olfactu et tactu, ut cum de eis nihil interrogat, sed tamen degustat, olfacit et contrectat.
 
 ### CAPUT XXXV. De quinque triplicibus.
 
 
-[0617A] {#pl.159.0617a}
+[617A] {#pl.159.617a}
 CAPUT XXXV. De quinque triplicibus.
 Quinque vero sunt quadruplicia. Quia aliquando est in visu, et verbo, et gustu, et olfactu, ut cum aliquis deambulans in nundinis, has vel illas merces considerat, cujus hae vel illae pretii sint, investigat uvas, vel poma, vel alios fructus degustat, olfacit piper, vel cymium, vel alia bene olentia; hoc totum ea tantum faciens de causa, ut sciat quae vel qualia sint ista vel illa. Aliquando in visu, et verbo, et gustu, et tactu, ut cum supra dicta facit, excepto quod nihil ibi olfacit, sed merces contrectans, volvit et revolvit. Aliquando in visu, et verbo, et olfactu, et tactu, ut cum ibi nihil degustat, sed alia facit supra dicta. Aliquando in visu, et gustu, et olfactu, et tactu, ut cum non inquirit cujus haec vel illa sint pretii, sed caetera quae diximus facit. Aliquando in verbo, et gustu, et olfactu, et tactu, ut cum non est curiosus videre ea, quia saepius vidit talia, sed caetera facit supradicta.
 
 ### CAPUT XXXVI. De ultimo genere curiositatis.
 
 
-[0617B] {#pl.159.0617b}
+[617B] {#pl.159.617b}
 CAPUT XXXVI. De ultimo genere curiositatis.
 Unum vero ex quinque partibus consistit, quia aliquando est in visu, et verbo, et gustu, et olfactu, et tactu, ut cum curiose ad haec vel ad illa oculos convertit, et caetera omnia quae supra diximus facit. Quadraginta itaque et quatuor curiositatis sunt genera, e quibus octo sunt simplicia, quindecim duplicia, quatuordecim triplicia, sex quadruplicia; unum vero ex quinque partibus constat 91 . Haec autem tam multiplex curiositas, quam et exaltatio et delectatio, de quibus superius diximus, omnes ex propria voluntate nascuntur. Nisi enim homo prius habuerit voluntatem delectandi, vel exaltandi, vel investigandi curiose quae nulla sibi est utilitas scire, nunquam delectabitur, vel extolletur, vel curiose inutilia scrutabitur 92 ; sed tamen horum vitiorum mala praecedit voluntas, sequuntur et ipsa, ita nascuntur ex ea, ex his vero alia omnia. Ex delectatione namque nascitur luxuria, adulterium, fornicatio, immunditia, ventris ingluvies, ebrietas et alia hujusmodi vitia. De exaltatione vero inanis gloria, invidia, ira, tristitia, et avaritia, et alia similia. De curiositate autem inquietudo, susurratio, detractio et caetera alia. Omnia vero in familia propriae voluntatis existunt 93 ; et ex sese quaedam exercitum magnum 94 faciunt; illi voluntati, velut cuidam dominae, obediunt.
 
 ### CAPUT XXXVII. Similitudo inter propriam voluntatem, et adulteram reginam.
 
 
-[0618A] {#pl.159.0618a}
+[618A] {#pl.159.618a}
 CAPUT XXXVII 95 . Similitudo inter propriam voluntatem, et adulteram reginam.
 Propria namque voluntas est velut quaedam adultera regina, quae se cuidam regi adultero conjunxit, ex quo etiam tres filios habuit. Ex his vero 96 tribus tot alii filii et nepotes sunt geniti, ita 97 multiplicati, ut numerari non possint. Omnes autem in familia illius regis et reginae consistunt, eorumque jussa quisque suo modo perficiunt. Rex itaque 98 cum regina ista cuidam alii regi adversatur, collectoque filiorum et nepotum exercitu, regnum illius aggressum praedatur. Hic autem exercitus sic servos illius regis invadit, ut aut plures plures, aut unus unum. aut plures unum, aut unus plures aggrediatur. Quoscunque vero devincere possunt, vinctos et abductos in carcerem trudunt, exigentes ab eis quantum nunquam persolvere possunt, sed omnibus affecti miseriis, in carcere illo deficiunt. Haec autem regina 99 , propria est voluntas omnium inobedientium domina. Quae ideo vocatur adultera, quia separatur a Deo, cui esse deberet conjuncta; et diabolo conjungitur, a quo deberet esse disjuncta. Ipse vero diabolus idcirco rex dicitur et adulter, quia in hominibus regnans per voluntatem propriam, animabus eorum, Dei videlicet sponsis, abutitur. Cui se postquam propria voluntas junxerit, ex illius semine, id est perversa suggestione, tria principalia ejus vitia 100 , scilicet delectationem, extollentiam, curiositatem concipit; et per quinque corporis sensus, velut ea pariens, emittit. Ex his vero tribus tot alia vitia nascuntur, sicque multiplicantur, ut absque numero habeantur. Omnia vero ex familia diaboli propriaeque voluntatis existunt; et ex seipsis quamdam admirandam multitudinem reddunt. Diabolus itaque propriaque voluntas Deo Regi regum adversatur; et congregata vitiorum militia, regnum illius, scilicet hunc mundum, aggredientes, praedantur. Haec autem militia 101 sic humanum genus invadit, ut aut plura vitia plures homines, aut unum unum, aut plura unum, aut unum plures, diversis modis accipiant. Quemcunque vero superare possunt, mala consuetudine ligatum in infernum detrudunt. Ubi ab eo unumquodque vitium exigit quidquid unquam per illud commisit. Quod quia nunquam persolvere poterit, nec ei miseria unquam deerit.
 
 ### CAPUT XXXVIII. Similitudo inter propriam voluntatem, et venenosam herbam.
 
 
-[0618D] {#pl.159.0618d}
+[618D] {#pl.159.618d}
 CAPUT XXXVIII. Similitudo inter propriam voluntatem, et venenosam herbam.
 
 
-[0619A] {#pl.159.0619a}
+[619A] {#pl.159.619a}
 Rursus propria voluntas cuidam herbae venenosae atque mortiferae assimilatur 102 ; quam medicus quidam peritissimus progeniei cujusdam, primis scilicet parentibus, interdixit, comminans eis quia si 103 ex ea comederent 104 , leprosi effecti procul dubio interirent. At illi praeceptis ejus obedire noluerunt, sed ex eadem herba comederunt; unde et leprosi effecti, leprosos quoque filios genuerunt, atque, ut medicus eis comminatus fuerat, mortui sunt. Quorum filii, licet patres suos agnoverint herba illa infirmatos fuisse et mortuos, seque ipsos lepra percussos et mortuos 105 , eamdem tamen herbam super omnes alias diligunt, indeque cibos universos suos condiunt. Mane quoque surgentes 106 ex eadem quasi pro medicamento accipiunt, sed et somnum 107 sero capturi, similiter faciunt. Hi igitur quam sint dementes, omnis qui audit, advertere potest. Sed nec minus dementantur, qui propria voluntate utuntur, ipsa est etenim herba diaboli, venenosa suggestione venenata, et omnibus ea utentibus pestifera. Hanc Deus, qui nostris pie medetur peccatis, primis humani generis parentibus interdixit, cum eos comedere pomum sub mortis comminatione prohibuit. Qui quia praeceptum ejus transgressi ex eo comederunt, mox peccatores effecti, et in anima mortui, postquam alios peccatores genuerunt 108 , et ipsi carne mortui sunt. Homines tamen eamdem voluntatem prae caeteris diligunt, et eam immiscent omnibus pene quae agunt. Nihil itaque istis dementius qui nihil utuntur sua morte libentius.
 
 ### CAPUT XXXIX. Ostensio quomodo propriae voluntati omnia vitia militent seu deserviant.
 
 
-[0619C] {#pl.159.0619c}
+[619C] {#pl.159.619c}
 CAPUT XXXIX. Ostensio quomodo propriae voluntati omnia vitia militent 109 seu deserviant.
 Huic denique propriae voluntati, postquam suam in homine sedem constituerit 110 , alia vitiorum genera serviunt, quasi milites terras tenentes, alia velut pro solidatis militantes. Illa etenim 111 vitia quasi terras tenentes, ei obediunt, quae pro seipsis in hominibus consistunt, ut adulterium. Qui enim adulteratur, hoc ea solum facit de causa, quia eum vitium ipsum delectat. Illa vero serviunt ei, velut militantes pro solidatis, quae sunt in homine, pro aliis vitiis 112 : ut cupiditas pretiosarum vestium pro gloria inani. Nemo enim pretiosas vestes nisi ad inanem gloriam quaerit. Item vitium aliquando huic, aliquando illi vitio servit, ut avaritia aliquando ventris ingluviei, aliquando exaltationi. Rursus, aliquando alterum alteri cedit, ut luxuria gloriae inani. Aliquando enim luxuria repellitur, ne laus concupita perdatur. Omnia vero, sive hoc, sive illo modo, propriae voluntati diaboloque famulantur 113 , e quibus in homine tribus modis procreata nascuntur 114 . Diaboli enim suggestione, et carnis delectatione, spiritusque consensu, unumquodque vitium consummatur.
 
 ### CAPUT XL. Similitudo inter suggestionem, delectationem, consensum et canem.
 
 
-[0620A] {#pl.159.0620a}
+[620A] {#pl.159.620a}
 CAPUT XL 115 . Similitudo inter suggestionem, delectationem, consensum et canem.
 Ex his igitur tribus (suggestione videlicet, delectatione et consensu) suggestio est velut canis ponderosus; delectatio, ut levis et acer catulus; consensus autem, quasi canis fortis et immensus. Ponderosus etenim canis, cum quempiam juxta se transeuntem audierit, semel vel bis post eum latrans, statim quiescit, si tamen ille viam suam in directum tenuerit. Si vero respiciens instigaverit eum, canis quoque latrando, licet non mordeat, insequitur eum. Catulus levis et acer, instat acriter; et nisi cito percussus fuerit, acrius mordet. Fortis vero canis et immensus, et fortiter instat; et nisi magna vi obruatur, hominem strangulat. Quare ponderosus canis non est respiciendus, catulus vero mox repercutiendus, canis vero immensus viriliter obruendus. Similiter autem si peccati suggestio animum pulsat, qui ab amore praesentium tendit ad aeterna, mox eum deserit, si intentionem suam tenuerit firmiter. Si autem ad eam attendens in se receperit, et cogitando quasi eam incitando revolverit, et ipsa saepius eum infestat, quamvis non vulneret, dum est suggestio sola. Sed si diutius eam replicaverit, ponderosus canis in catulum transit, id est suggestio in delectationem, quae acriter instat. et nisi cito rejiciatur, animam vulnerat. Quare mox ut venire coeperit, debet eam repellere anima sponsa Christi, cogitans quia magna est ignominia illi ut in ejus conspectu appareat foedata delectatione tam turpi. Nisi eam repulerit delectationem, catulus transit in immensum canem, id est delectatio in consensum transit; qui arripiens animam, eam nisi magna vi obruatur, occidit. Sed mox, ut coeperit attentare 116 , debet eum anima 117 magna vi obruere, id est immenso terrore mortis aeternae in se destruere. Suggestioni ergo ne attendamus, delectationem mox reprimamus, consensum fortiter obruamus. Sicque cor nostrum studeamus custodire, ut nec una 118 superflua cogitatione diabolum illud valeat violare.
 
 ### CAPUT XLI. Similitudo inter cor humanum et molendinum.
 
 
-[0620D] {#pl.159.0620d}
+[620D] {#pl.159.620d}
 CAPUT XLI. Similitudo inter cor humanum et molendinum.
 
 
-[0621A] {#pl.159.0621a}
+[621A] {#pl.159.621a}
 Cor etenim nostrum simile est molendino semper molenti, quod dominus quidam cuidam servo suo custodiendum dedit, praecipiens ei ut suam tantum annonam, videlicet frumentum, vel hordeum, vel etiam avenam, in eo molat 119 , et ex eodem 120 quod moluerit, ipse vivat. Verum illi servo quidam inimicatur, qui huic molendino semper insidiatur; qui si quando illud vacuum invenerit, aut arenam ibi statim projicit quae illud dissipat, aut picem quae conglutinat, aut aliquid quod foedat, aut paleam quae tantum illud occupat. Servus igitur ille 121 si molendinum suum bene custodierit, dominique sui tantum annonam in eo moluerit, munda ex eo farina egreditur juxta genus annonae quae intus molitur. Ex eodem autem quod moluerit, et domino suo servit, sibique ipsi victum acquirit. Si vero inimicum suum violare molendinum suum permiserit, mala ex eo farina procedit, quia mala est annona quam molit. Haec autem farina, et vehementer displicet domino illi, nec servus ex ea sibi victum, sed famem conquirit. Hoc itaque molendinum semper aliquid molens, cor est humanum, assidue aliquid cogitans. Hoc Deus unicuique homini servandum tradidit, jubens ut in eo volvat 122 illos tantum cogitatus 123 quos ipse suggerit. Quorum cogitatuum alii ut frumentum, alii ut hordeum, alii ut avena sunt. Puri quippe ut frumentum sunt, quos anima replicat, cum in contemplatione posita pure de Deo cogitat. Hi autem hordeo assimilantur qui de virtute in virtutem, quasi per quosdam labores, ascendere meditantur. Hi etenim, licet sint boni, minus tamen superioribus sunt perfecti. Illi vero sunt ut avena, quibus homo intendit sua deserere vitia; boni namque sunt et isti, sed tamen imperfectiores praedictis. Hos itaque omnes vult Deus ut homo toto corde revolvat, et ex eisdem sibi victum aeternum acquirat. Sed quia homini semper adversatur diabolus, et semper insidiatur cordi illius, quod si aliquando vacuum bonis cogitationibus invenerit, statim replet, si potest, malis. Harum autem malarum, aliae cor dissipant, ut irae et invidiae. Aliae conglutinant et coinquinant, ut gastrimargiae et luxuriae. Aliae tantum occupant, ut vanae non 124 nimis nocivae. Hic igitur homo, si cor suum bene custodierit, sanctosque cogitatus in eo revolverit, munda per os verba, velut per foramen molendini, emittuntur; mundus per oculos visus, mundus per aures auditus, mundus per os gustus, mundus per nares odoratus, mundus per totum corpus tactus, secundum genera cogitationum mundarum quae intus volvuntur. Ex his autem cogitationibus mundis, et Deo eas cogitando deseruit, et aeternam sibi vitam acquirit; si vero diabolum cor suum corrumpere permiserit, mox vitia per sensus progrediuntur, juxta genera cogitationum malarum quae intus volvuntur. Haec autem et Deo vehementer displicent, nec homo ex eis victum sibi acquirit, sed mortem. Cum enim ad finem quisque pervenerit, quantum boni vel mali nunc moluerit, tantum ad vitam vel mortem sibi praeparatum inveniet. Verum sciendum 125 quia horum molentium, id est in hac vita laborantium, tria genera sunt.
 
 ### CAPUT XLII. Similitudo inter molentes et laborantes.
 
 
-[0622A] {#pl.159.0622a}
+[622A] {#pl.159.622a}
 CAPUT XLII. Similitudo inter molentes et laborantes.
 
 
-[0622B] {#pl.159.0622b}
+[622B] {#pl.159.622b}
 Haec autem tria genera 126 velut tres sunt homines, de mane usque ad vesperam manu molentes. Horum itaque primus quidquid molit in saccum suscipit et abscondit. Alter vero partem capit, partem in flumen negligentia cadere permittit, partem vero ventus rapit. Tertius autem quidquid molit, impetus fluminis secum tollit vel ventus dissolvit. Veniente vespera, quando a labore cessatur, et fructus laboris inquiritur, quid putas singulos habituros? Qui farinam totam reservavit, totum laborem suum bene recognovit. Qui vero partem collegit, inde laetatus est quod habuit; inde autem moestus est, quod vento aut in flumine amisit. Qui vero totum amisit, eo tristior est. Flumen pro saeculi decursu accipitur, vento vero gloria designatur inanis; molendinum quod tota die molit, praesens labor hujus 127 saeculi, qui a mane usque ad vesperam nunquam finit. Mane nobis erat quando nati fuimus, vespera vero erit quando per mortis debitum hinc transibimus. Tempus itaque praesens dies est quo laborare debemus, unde in vespera vivamus. Et sicut mola, circum circa ducta, ad eumdem semper locum revertitur, sic labor iste singulis annis more solito reiteratur. Modo namque aratur, seminatur, metitur, panificatur, comeditur quod iterum ad idem revertitur. In vespera ergo, quando dicetur: Voca operarios, et redde illis mercedem suam (Matth., XX, 8), laetabuntur justi, tota farina servata, id est vita sua. Alii vero qui non eam totam servaverunt, in hoc moesti erunt; laeti tamen, quod ex parte laboris sui Deum recognoverunt. Verum alii qui omne tempus suum in vanitate ponunt, et quod faciunt non ab humana laude abscondunt, quasi omne studium vitae suae in decursum fluminis projiciunt, farinamque suam vento committunt; unde et in fine, pane vitae aeternae 128 carebunt. Vae illis!
 
 ### CAPUT XLIII. Quod bonitas cujusque fidelis Deo et omnibus bonis sit utilis.
 
 
-[0622D] {#pl.159.0622d}
+[622D] {#pl.159.622d}
 CAPUT XLIII. Quod bonitas cujusque fidelis Deo et omnibus bonis sit utilis 129 .
 
 
-[0623A] {#pl.159.0623a}
+[623A] {#pl.159.623a}
 Eo diligentior ad studium bonitatis quilibet efficitur, quo fructus uberior inde provenire probatur. Sciendum itaque est quod bonitas cujusque omni creaturae est utilis et bona, exceptis daemonibus et damnatis hominibus. Deo etiam, qui nullius est indigens, quadam ratione prodesse videtur. Hominibus est utilis: quando enim ex vitae merito quis ad aeternam beatitudinem pervenit, numerus electorum incrementum accipit. Qui quanto amplius creverit, tanto minus aeterna retributio exspectanda erit. Nam cum numerus ille sanctorum completus fuerit 130 , retributio justorum mox accipienda erit, tunc quidem in corporibus quam jam habent in animabus. Si autem unusquisque fidelis, mox ut hanc vitam deserit, corpore simul et anima aeternam beatitudinem consequeretur, omnis qui hoc videret ejus sequi sanctitatem compelleretur; itaque meritum fidei quodammodo videretur evacuari. Bonis itaque utilis est, his qui cum Deo sunt, quia eorum meritum sua praesentia auget: et illis qui in praesenti vita sunt, et adhuc 131 futuri sunt, prodest, quia locum in illo coetu beatorum implet, qui nullo modo in fine vacuus esse potest. Facit etiam aliud; malitiam perversorum 132 siquidem exemplo suae bonitatis restringit 133 . Soli ac lunae bonus homo, caeterisque creaturis est utilis, quia in consummatione justorum commutabitur in melius quidquid est omnium creaturarum. Sol quippe, sicut propheta ait: Septempliciter lucebit, ut lux septem dierum; et luna erit sicut sol (Isai. XXX, 26). Aliae creaturae, licet pulchrae sint, mutabuntur in melius, cum illas Deus mutabit in statum exinde non commutandum. Angelis quoque bonus homo utilis est, quia se omnibus illis amicum facit. Qui enim mihi amicum acquireret, qui me tanquam seipsum diligeret, et quem ego tanquam meipsum amarem, magnas ei gratias deberem. Quisquis ergo bonus studuerit esse, in bonorum amicitiam transibit, ita ut unumquemque tanquam seipsum amabit, et omnes eum eodem modo charum habebunt. Tantus enim amor tantaque concordia inerit omnibus, ut omnes amici unius, sint amici et alterius. Qualiter autem bonus etiam Deo sit utilis videamus. Omnipotens Deus civitatem quamdam magnam et admodum spatiosam 134 ad suam gloriam aedificavit, quam copiosa civium 135 multitudine replevit. Quorum nonnulli, cum propriam voluntatem potius elegerunt facere quam sub voluntate et ordinatione Dei remanere, miserabiliter corruerunt, et domus et aedificia magna et spatiosa ex parte vacua remanserunt. Ut igitur aliquis qui urbem magnam fieri ordinasset, qui multa in ea palatia construxisset, multasque mansiones ad urbis aedificationem fecisset, sed habitatores non haberet, et omnes quoscunque potuisset, ad se invitasset; sic facit Dominus Deus 136 . Omnes enim, ut ad se veniant, et ut sibi ad suae civitatis aedificationem subveniant, precatur, admonet, invitat, bonas leges pollicens, pacem et securitatem promittens.
 
 ### CAPUT XLIV. Commendatio supernae Hierusalem.
 
 
-[0624A] {#pl.159.0624a}
+[624A] {#pl.159.624a}
 CAPUT XLIV. Commendatio supernae Hierusalem.
 
 
-[0624B] {#pl.159.0624b}
+[624B] {#pl.159.624b}
 Ibi namque jura legum immobilia, optimae consuetudines, ibi cives non ex timore alicujus suas occultant opes, imo gaudent dum palam omnibus apparent. Nullus siquidem ibi incursus malorum, pestis nulla, violentia omnisque rapina procul inde remota. Praeterea locus amoenus et magna dulcedine refectus; domus paratae, aedificia ampla, diversi generis mansiones. Unde et ipse Dominus: In domo, ait, Patris mei mansiones multae sunt. Et propheta Baruch: O Israel, quam magna est domus Dei, et quam ingens locus possessionis ejus! (Baruch. III, 24.) Magnus, et non habet consummationem, excelsus et immensus. Tenebrae ibi nullae, luce indeficienter circumlucente; infirmitas nulla, sanitas indefessa, nihil incommodi, omnia ad votum. Ad hanc itaque aedificationem invitat nos Dominus, dicens: Venite ad me, omnes qui laboratis et onerati estis, et ego reficiam vos (Matth. XI, 28). Qui ergo venire voluerit, Dei procul dubio quodammodo adjutor erit. Unde Apostolus: Dei adjutores sumus, Dei aedificatio estis (I Cor. III, 9). In bonitate ergo quicunque steterit, non solum sibi et omni creaturae utilis erit, sed etiam ipsi suo et omnium Conditori, ut diximus, beneficium praestabit. Haec enim civitas sancta, cui se sponte associavit 137 , si vel unus homo defuerit bonus, nunquam perficietur.
 
 ### CAPUT XLV. Quod bonitas boni hominis damnatis et daemonibus sit inutilis.
 
 
-[0624C] {#pl.159.0624c}
+[624C] {#pl.159.624c}
 CAPUT XLV. Quod bonitas boni hominis damnatis et daemonibus sit inutilis 138 .
 
 
-[0624D] {#pl.159.0624d}
+[624D] {#pl.159.624d}
 Notandum etiam quod, sicut bonitas hominis boni omnibus est ad 139 laetitiam incrementum, sic daemonibus et hominibus damnatis est ad 140 detrimentum; daemomibus namque et hominibus damnatis, sanctorum consummatio erit interminabilis luctus et aeterna damnatio. Nam cum isti 141 obtinebunt corporis et animae gaudium sempiternum, tunc similiter et illi ibunt in supplicium aeternum. Quod quia daemones non latet, modis omnibus laborant sanctorum incrementum impedire. Quoniam quidem, donec ultimus illorum eis associetur, non includuntur, sed habent potestatem tentandi electos Dei, quatenus qui probati invenientur digna remuneratione coronentur; victi vero atque reprobi perenniter puniantur. Vigilemus ergo, ut Salvator admonet, quia adversarius noster circuit, quaerens quem devoret (I Petr. V, 8). Illum autem devorat quem sua suggestione in malis actibus indurat. Notandum etiam quod qui bonis alterius arridet, sanctis consentit; qui vero invidet, diabolis. Siquidem magis puto ejus salvationem sperandam qui parum boni facit et benefactis aliorum favet quam illius qui multa facit et invidet. Is etenim cui benefacta aliorum placent, si damnatus etiam esset, juste taliter conqueri posset: O vos sancti, semper de vestra justitia juste laetatus fui. Itaque, si beatitudinis vestrae particeps non fuero, inde damnationem accipiam 142 unde semper gaudebam.
 
 ### CAPUT XLVI. De similitudine inter Deum et quemlibet regem suos judicantem.
 
 
-[0625B] {#pl.159.0625b}
+[625B] {#pl.159.625b}
 CAPUT XLVI. De similitudine inter Deum et quemlibet regem suos judicantem 143 .
 Inter salvandos autem 144 et damnandos sic Deus discernit quomodo rex quidam inter fideles et infideles imperii sui. Hic itaque rex, praeparato ex una parte quodam convivio 145 magno et ex alia parte quodam carcere tenebroso, disposuit quia quoscunque 146 sibi fideles poterit comprobare, postquam omnes congregati fuerint, faciet simul discumbere; quoscunque autem sibi infideles esse convincere poterit, postquam et ipsi fuerint congregati, in tenebrosum illum carcerem simul faciet detrudi. Omnes itaque ad se invitat 147 , ut quis sit fidelis quisve infidelis agnoscat. Horum autem fidelium et infidelium, qui omnes invitantur, alii praecedunt, alii subsequuntur. Fidelium igitur cuicunque, ut venerit, postquam vere esse fidelis comprobatus fuerit, datur mistum interea cibi, donec conveniant omnes qui cum ipso sunt coenaturi, ut simul incipiant omnes epulari. Infidelium autem, ut 148 venerit quisque, postquam convictus fuerit infidelis esse, flagellatur interim, usquequo congregentur et alii qui cum eo in carcerem sunt detrudendi, ut simul in eo incipiant omnes cruciari. Mox ergo ut fuerint omnes congregati, et fideles vel infideles esse fuerint comprobati, hi simul 149 omnes in convivium collocati, satiantur 150 , illi vero 151 in carcerem trusi, fame et siti moriuntur. Hic igitur rex ipse Deus est, qui sic discernit inter bonos et malos mundi istius. Ipse etenim, praeparato hinc paradiso et hinc inferno, constituit quia quoscunque sibi fideliter obsequentes invenire poterit, postquam omnes, ad eum ex hoc saeculo transeuntes, fuerint congregati, simul omnes in paradiso in 152 corpore et anima collocabit. Quoscunque vero reperire poterit praeceptis suis resistentes, postquam ipsi convenerint, omnes simul in infernum horribiliter cum diabolo detrudet. Omnes itaque per praedicatores suos ad se invitat, ut quomodo sibi quisque velit obedire agnoscat. Verum ejus praeceptis alii obediunt, alii vero resistunt. Utrorumque autem alii prius, alii morientes posterius 153 ejus examini repraesentantur. Quicunque itaque ei obediens fuisse comprobatur, requies ei (sed in anima sola) interim datur. Quicunque vero de inobedientia convincitur, et ipse in anima sola cruciatur. Postquam autem omnes mortui, et, ut dictum est, sigillatim exanimati 154 fuerint, finitoque saeculo cunctisque resuscitatis, illud etiam generale judicium peractum fuerit, boni omnes, in coelum translati, in anima simul et corpore laetabuntur; mali vero, in infernum detrusi, et ipsi in anima simul et corpore torquebuntur. Et sicut boni perfectam corporis et animae beatitudinem tunc primum obtinebunt, sic et mali e contra perfectae miseriae corporis et animae tunc primum subjacebunt 155 .
 
 ### CAPUT XLVII. De quatuordecim beatitudinibus corporis et animae.
 
 
-[0626C] {#pl.159.0626c}
+[626C] {#pl.159.626c}
 CAPUT XLVII. De quatuordecim beatitudinibus corporis et animae.
 Multi homines 156 (quibus nonnunquam boni mores et justa opera proponuntur, ut se in eis, saeculi postposita vanitate, exerceant admonentur) inquirere solent quamobrem, quo praemio, qua retributione. Respondetur itaque illis quod scriptum est: Quia nec oculus vidit, nec auris audivit, nec in cor hominis ascendit quae praeparavit Deus diligentibus se 157 (Isai. LXIV, 4; I Cor. II, 9). Quod, cum illi non clare quid sit advertere possunt, repetitur hoc 158 ipsum aliis verbis, et dicitur eis: Praemium quod his qui in hac vita Deo serviunt in futura vita recompensatur, est vita aeterna 159 , beatitudo aeterna, aeterna jucunditas, sufficientia simul omnium commodorum secundum voluntatem et sine omni indigentia. Haec ergo, cum illis hoc modo dicuntur, bona quidem et magna, ut sunt, videntur; sed quia non intelligunt quid in hac vita habituri sint, nec subito quid sit omnium commodorum secundum voluntatem sufficientia et sine omni indigentia percipere possunt, haerent animo, nec multum affecti 160 sapore ad audita et a saeculi vanitate 161 trahuntur. Quid igitur est agendum ut haec illis aliquatenus sapiant et sic ad bona opera evigilent? Puerorum more cibandos aestimo eos qui, si aliquando grossum aliquod pomum edendum percipiunt, illud, ob dentium teneritudinem et oris angustiam, absumere nequeunt 162 , nisi pro illorum 163 capacitate prius fuerit 164 particulatim divisum. Itaque dividamus in partes magna quae diximus, ut inde possint ad vitam nutriri, de quibus agimus. Quae ut melius eluceant, consideremus quae in hac vita mens avidius amet humana; et ex his, prout possumus, conjectemus illa eos habituros in vita aeterna multo excellentius. Siquidem inter multimoda mundi pericula constituti, si Domini fuerint praecepta secuti, atque cum ipsa illic adepti fuerint, plenitudine 165 desiderii sui se nequaquam fraudatos percipient. Haec igitur, ut praetaxavimus, faciamus et a minimis paulatim progrediamur. Quatuordecim igitur sunt beatitudinis partes, quas, finito generali examine, perfectius omnes electi habebunt; totidemque miseriae genera, quae mali tunc sustinebunt. Hae autem beatitudinis partes atque miseriae sic sibi invicem sunt omnino contrariae quomodo et ipsi qui eas accipiunt in remuneratione.
 
 ### CAPUT XLVIII. Hae sunt quatuordecim partes beatitudinis.
 
 
-[0627C] {#pl.159.0627c}
+[627C] {#pl.159.627c}
 CAPUT XLVIII. Hae sunt quatuordecim partes beatitudinis.
 Partes vero beatitudinis sunt pulchritudo, agilitas, fortitudo, libertas, sanitas, voluptas, longaevitas, sapientia, amicitia, concordia, honor, potestas, securitas, gaudium. Ista, ut aestimo, sunt, quae propter se et propter quae alia quaeque ab hominibus appetuntur. Si autem in his aliqua sunt quae aliquando servi Dei non modo non appetunt, sed etiam magnopere in hac vita curare subterfugiunt, ut sunt, verbi gratia, pulchritudo corporis atque voluptas, utique non idcirco ea fugiunt quod haec naturaliter nolint, sed ne Deum in his quoquo modo possint offendere. Nam si per ea nihil offensionis in Deum contrahi posse certo sentirent 166 , vel se ab aeternorum amore bonorum impediri non pertimescerent, profecto jucundius in ipsis quam in eorum contrariis se deducerent.
 
 ### CAPUT XLIX. Hae sunt quatuordecim partes miseriae.
 
 
-[0628A] {#pl.159.0628a}
+[628A] {#pl.159.628a}
 CAPUT XLIX. Hae sunt quatuordecim partes miseriae.
 Partes vero miseriae quatuordecim praelibatis beatitudinibus contrariae, hae sunt: Turpitudo, ponderositas, imbecillitas, servitus, infirmitas, anxietas, vitae brevitas, insipientia, inimicitia, discordia, dedecus, impotentia, timor, tristitia. Notandum quod sicut septem priores illius beatitudinis partes ad corporis beatitudinem, septemque posteriores 167 ad animae pertinent beatitudinem, sic quoque septem priores hujus miseriae partes corporis, septemque ultimae miseriam perficiunt mentis. Quicunque ergo illas omnes beatitudinis partes habere poterit, perfectam corporis et animae beatitudinem possidebit. Quemcunque vero has omnes miseriae partes tolerare contingerit, summae corporis et animae miseriae subjacebit. Verum in hac vita, nec unam illius beatitudinis et hujus miseriae partem quisquam potest habere, nec rursus ex toto ea carere. In alia vero vita, aut perfectam habens beatitudinem miseriae nullatenus subjacebit, aut summae subjacens miseriae, omnino beatitudine carebit. Quod ut totum 168 comprobare possimus, per singulas beatitudinis atque miseriae partes curramus.
 
 ### CAPUT L. De pulchritudine et turpitudine.
 
 
-[0628C] {#pl.159.0628c}
+[628C] {#pl.159.628c}
 CAPUT L. De pulchritudine et turpitudine.
 Pars igitur prima beatitudinis est pulchritudo; et miseriae, per contrarium, turpitudo. Illam omnes habere, hac vero concupiscunt carere. Verum hic neutram habere perfectam 169 , vel neutra possunt carere. Quaenam enim est illa speciositas hominis, quae non sit multo minor pulchritudine flosculi 170 . Quis enim ut lilium candet? Quisve ut rosa rubet? Quia tamen quantulamcunque 171 pulchritudinem habet, nec summae turpitudini subjacet. Non 172 ergo vel illam vel istam perfecte habere, nec eis in hac vita potest omnino carere. In alia vero vita perfecte alteram habebit, alteraque omnino carebit. Pulchritudo etenim bonum quoddam est, et quod naturaliter a cunctis haberi amatur. In illa siquidem vita pulchritudo justorum solis pulchritudini, qui septempliciter quam modo sit, splendidior erit, adaequabitur. Unde scriptum est: Fulgebunt justi sicut sol, in conspectu Dei (Matth. XIII, 43). Amplius, corpus Christi 173 claritati solis praelucere nescio quemquam posse ambigere. Huic autem similes, teste Apostolo, erimus, qui ait: Reformabit corpus humilitatis nostrae, configuratum corpori claritatis suae (Phil. III, 21). Haec autem 174 auctoritate comprobata, si quis etiam velit sibi ratione comprobari, credo nulli debere incredibile videri justos pulchritudinem solis in illa vita, ubi mortale hoc absorbebitur, tantummodo sortiri, cum vere dicantur et sint templum et sedes Dei, quod nusquam in divina pagina de sole isto visibili meminimus legi 175 . Hac igitur tali et tanta pulchritudine justus rutilabit. Si vero injustus fuerit, coeno et omni cadavere foetidior erit, omnique fuligine turpior. Ibi ergo pulchritudinem perfectam aut summam habebit turpitudinem.
 
 ### CAPUT LI. De agilitate et ponderositate.
 
 
-[0629B] {#pl.159.0629b}
+[629B] {#pl.159.629b}
 CAPUT LI. De agilitate et ponderositate.
 Secunda pars beatitudinis est agilitas; miseriae vero, econtra, ponderositas. Has vero nec omnino habere nec rursus his homo potest penitus hic carere. Nam quanta est hominis agilitas, quam minimus passerum superat, quia tamen 176 quoquo modo movere se potest, nec summae ponderositati subjacet? in futuro autem aut perfecte agilis erit, aut sic ponderosus ut se omnino movere non possit. Sed in illa beata vita velocitas, quae pulchritudine non minus amatur, tanta nos comitabitur ut ipsis angelis 177 Dei aeque celeres simus futuri, qui a coelo ad terram 178 , et, econverso, dicto citius dilabuntur. Quae celeritas, utrum sit in angelis, si probari necesse esset, exempli gratia, dici posset hominem, mortali adhuc carne gravatum, mox a Judaea in Chaldaeam per angelum delatum, indeque tradito prandio quod deferebat, sine mora relatum. Ergo cum istis omnino par velocitas nobis erit quibus, sicut promissa est, eorum aequalitas inerit. Apostolus etiam, qui corpora nostra, quantacunque locorum intercapedine separata membratim fuerint sive dispersa, in ictu oculi asserit resurrectura, satis innuit quam velocitatem eadem corpora incorruptibilia sint habitura. Corruptibile quippe hoc, sicut ipse testatur, induet incorruptionem, et mortale hoc induet immortalitatem (I Cor. XV, 53). Hujus quoque velocitatis exemplum in radio solis licet intueri, qui statim orto sole in plaga orientali pertingit usque ad ultima plagae 179 occidentalis ut in eo perpendamus non esse impossibile quod de nostra dicimus futura velocitate, praesertim cum rebus animatis soleat inesse major velocitas quam inanimatis. Hinc etiam 180 radio solis simile exemplum velocitatis habemus in nobis. Radius quippe oculorum nostrorum, in sublevatione palpebrarum, usque ad coelum pertingit, et ictus earum 181 totus in semet ac integer redit. Amplius, constat quidem animas sanctorum, quae jam coelestia tenent, necdum plena felicitate frui, donec incorruptibilitate corporum suorum potiantur; quam cum adeptae fuerint, non erit quod amplius velint. Haec itaque corpora, si eas a sua velocitate aliquatenus tardiores aut graviores efficere deberent; nimirum eorum potius consortium abhorrerent quam appeterent. Igitur ea, quam diximus, velocitate dotabitur homo sanctus, cum ad veram vitam fuerit translatus. Malus vero tanto poenarum pondere premetur, ut nec pedem quidem, vel manus, vel aliquid sui corporis possit movere. Unde et illud in Evangelio: Ligatis manibus et pedibus ejus, mittite 182 eum in tenebras exteriores (Matth. XXII, 23).
 
 ### CAPUT LII. De fortitudine et imbecillitate.
 
 
-[0630B] {#pl.159.0630b}
+[630B] {#pl.159.630b}
 CAPUT LII. De fortitudine et imbecillitate.
 Tertia pars beatitudinis fortitudo dicitur; miseriae vero, imbecillitas, quae ei opponitur. Sed quae est hominum fortitudo in hac vita, quorum plenam navim echinus in mari retentat? Quia tamen homo imbecillia quaedam superare valet, nec omnino imbecillitati subjacet. Itaque nec fortitudinem perfectam, nec summam hic habet imbecillitatem. Verum praestabunt viribus quicunque supernis meruerint civibus associari, in tantum, ut nullatenus illis quidquam obsistere valeat, vel si movendo quid aut evertendo volverint a suo statu, quin illico cedat. Nec in eo quod dicimus majori laborabunt conatu quam nos modo in oculorum nostrorum motu. Ne, quaeso, similitudo illa angelorum nostro excidat ab animo quam adepturi 183 sumus in futuro, quatenus, si in hac fortitudine aut in his quae dicturi sumus, exemplum 184 non occurrit, vel ipsa, per quam angelis adaequabimur, ad ea comprobanda prosit. Sic igitur 185 in quibus angelos valere constat nostra nihilhominus fortitudo valeat; neminem autem qui 186 dubitet puta existere angelos ea qua volunt fungi fortitudine. Cum igitur similes eis fuerimus, nunquam imbecilliores illis erimus. Sed fortassis quaeret aliquis: Quid nobis tunc illa fortitudo praestabit, cum singulis tam convenienter, ut convenientius nequeant, ubique dispositis, nihil immutandum, nihil vertendum, nihil statuendum sit in quo vires suas quis exercere possit? Qui haec dicit paucis nobiscum quid in hujusmodi habeat usus humanus attendat, et videbit quia non semper omnibus quae habemus et quae nos habere non parum gaudemus actu utimur; sicut, verbi gratia, ipso visu potestate aliqua nonnullarum scientia rerum, et multis in hunc modum, sic et tunc de qua agitur fortitudine erit. Sola namque possessio ejus nobis grata erit et exsultatio grandis, licet in actu nequaquam sit necessaria nobis, cunctis, ut dictum est, in suo statu convenienter locatis. Haec eadem quaestio, si aut de velocitate aut de aliqua partium beatitudinis movetur, hac solutione, si non aptiorem lector invenerit, solvatur. In futuro igitur, ut jam praelibavimus, sic justus 187 fortis erit ut etiam, si velit, terram commovere possit; et e converso injustus imbecillis, ut nec etiam vermes amovere queat ab oculis suis.
 
 ### CAPUT LIII. De libertate et servitute.
 
 
-[0631A] {#pl.159.0631a}
+[631A] {#pl.159.631a}
 CAPUT LIII. De libertate et servitute.
 Quarta pars beatitudinis, libertas dicitur; miseriae vero, servitus. Liber est ille qui 188 cogi non potest ad ea quae nolit, nec prohiberi ab eo quod velit. Sed quis in hac vita valeat esse qui hanc possit libertatem habere? Quis non quotidie patitur quod nollet? Quis valeat assequi omne quod vellet? Quia tamen 189 non ad omnia homo quae non vult cogitur, nec ab omnibus quae vult prohibetur. nec omnino libertate privatur, nec omnino servituti subjicitur. In futuro autem, aut perfectam homo habebit libertatem, aut omnimodam inibit servitutem 190 . Sed, ut jam praediximus et auctoritate 191 apostolica idipsum confirmavimus, angelis consimiles 192 erimus. Quicunque angelis assimilabuntur, eorum quoque libertatem necessario assequentur. Itaque, sicut angelis nihil obsistit, nec aliquid eos impedire potest nec constringere quin pro velle suo cuncta penetrent liberrime, ita non erit aliquod obstaculum quod nos retardet, nulla clausura 193 quae nobis ullatenus obstet, non elementum quod nobis ad velle nostrum pervium omnino non exstet 194 . Amplius, certe dominicum corpus, cui corpora nostra configuranda Paulus testatur (Phil. III, 21), ut jam supra meminimus, clauso sepulcro a mortuis surrexit, ac demum ad discipulos obseratis januis palpandus introivit (Joan. XX, 26), nobisque in hoc futurae libertatis grande documentum reliquit. In illa etenim vita, si bonus fuerit, nihil patietur quod nolit, sed agere permittetur quaecunque voluerit. Si vero fuerit malus, ad omnia quae noluerit cogetur, et ab omnibus quae voluerit prohibebitur.
 
 ### CAPUT LIV. De sanitate et infirmitate.
 
 
-[0631C] {#pl.159.0631c}
+[631C] {#pl.159.631c}
 CAPUT LIV. De sanitate et infirmitate.
 
 
-[0631D] {#pl.159.0631d}
+[631D] {#pl.159.631d}
 Quinta pars beatitudinis est sanitas; miseriae vero, infirmitas. Illa homo 195 ab ortu suo carere, hanc autem incipit tolerare. Ex quo enim nascitur, prima vox ejus indicat quod patiatur. Mox denique incipit esurire, sitire, lacescere 196 , suis in pannis sordescere. Hinc caecus vel surdus, mutus vel claudus, cardiacus vel scabiosus, leprosus, vel paralyticus 197 , aliove morbo efficitur infirmus 198 . Quia tamen ejus infirmitas leniri quibusdam medicamentis potest, nec summae 199 infirmitati subjacet. Verum in futuro, sic sanus erit quod nullatenus infirmabitur, sed summa sanitate perfruetur. De hac sanitate quid melius dici poterit quam quod Psalmita canit? Salus, inquiens, justorum a Domino (Psal. XVXXI, 39). Quibus autem fuerit a Domino data vera sanitas, quae subripere valebit infirmitas? Verum de ista sanitate quam in saeculo futuro habebimus, quod exemplum afferre queam, ut quae sit intelligatur, non video. Quia nihil est sanitas, quod ei 200 comparare possem, aut ego in me, aut aliquis sub mortali degens carne sensit in se. Hic etenim tunc nobis sani videmur, cum in nobis nihil, quod doleat, sentimus. Fallimur tamen nonnunquam in hoc; nam frequenter in aliqua parte corporis infirmamur, nec tamen hoc ipsum, nisi aut motu corporis, aut tactu aliquo ullo pacto experimur. Ac de his qui nec ita infirmantur, sed ex omni parte sibi sani esse videntur quid dicemus, ut utrum sint sani aut non sint probemus? Pone tibi quemlibet sanissimum corpore, et de sanitate illius sciscitare, sanus est suo judicio. Hic talis paulo durius tangatur aut in aliqua sui corporis parte arctius constringatur, et statim videbis quia clamabit: Sine, laedis me, vexas me. Quid est hoc? Nonne prius se esse sanum dicebat, et nunc modice tactus, ita dolenter succlamat? Istene tibi sanus videtur? Non puto. Nequaquam salus hujusmodi nobis dabitur, quorum salus a Domino futura esse promittitur. Nam absterget Deus omnem lacrymam ab oculis sanctorum, et jam non erit amplius neque luctus, neque clamor, neque ullus dolor, quoniam priora transierunt (Apoc. XXI, 4); et non esurient, neque sitient amplius, nec cadet super illos sol, neque ullus aestus (Isai. XLIX, 10; Apoc. VII,16); dextera enim sua Deus teget eos, et brachio sancto suo defendet illos (Sap. V, 17). Quid itaque eis nocere valebit quibus dextra Dei tegumentum erit? Qualis autem sit illa sanitas, certe scio me nec alicujus sensu vel experimento accepisse. Febrium vero, et diversarum infirmitatum qualitates, si cujusmodi sint quis interrogaret, facile eas a me expositas forsitan intelligeret, tum quia ergo illas in me 201 , tum quia ab eis accepi qui sciunt, qui eas experimento didicerunt in se. At quod nec sensu percepi, nec ab ullo qui percepit, ut dixi, accepi, non eodem modo. Credere tamen et incunctanter, ut mea quidem fert opinio, astruere licet sanitatem vitae futurae ita jugem, et immutabilem ac inviolatam fore ut ineffabili quadam dulcedine suavitatis totum hominem repleat, et omne quod alicujus in se vicissitudinis, mutabilitatis 202 , aut laesionis suspicionem praetendere queat, procul arceat atque repellat. Sic igitur justus erit sanus. At vero quemlibet injustum tanta ibi infirmitate scias infirmari ut nullo postmodum medicamine queat medicari.
 
 ### CAPUT LV. De voluptate et anxietate.
 
 
-[0633A] {#pl.159.0633a}
+[633A] {#pl.159.633a}
 CAPUT LV. De voluptate et anxietate.
 Sexta pars beatitudinis est voluptas; miseriae vero, anxietas. Illam homines appetunt, hanc vero refugiunt. Verum, eum eam in hac vita quaerunt, non nisi per anxietatem invenire possunt. Cumque ad id pervenerint quod voluptatem putant, non nisi laborando eodem perfrui valent. Quod si etiam 203 usi fuerint immoderatius, rursus eis in anxietatem vertitur 204 . Quia tamen in eo qualitercunque delectantur, nec omnimodam anxietatem patiuntur. Post hanc vero vitam, aut in omnimoda voluptate erunt 205 , aut omnino replebuntur anxietate.
 
 ### CAPUT LVI. Similitudo ferri igniti.
 
 
-[0633B] {#pl.159.0633b}
+[633B] {#pl.159.633b}
 CAPUT LVI. Similitudo ferri igniti.
 Sicut enim ferrum ignitum quacunque sui parte continet ignem, sic in se boni voluptatem, mali vero sentient anxietatem. Hanc vero voluptatem neminem in hac mortalitate viventem esse puto vel fuisse qui eam, ut est 206 , senserit vel gustaverit, ut illius saporem vel habitudinem aliis declarare possit.
 
 ### CAPUT LVII. De duabus beatitudinibus totidemque miseriis.
 
 
-[0633C] {#pl.159.0633c}
+[633C] {#pl.159.633c}
 CAPUT LVII. De duabus beatitudinibus totidemque miseriis.
 207
 Dicamus tamen aliquid ad hanc declarandam. Dicamus duas beatitudines et item miserias esse duas, majorem videlicet atque minorem. Majorem, regnum Dei; minorem vero, in qua Adam fuerat primo positus, paradisi gaudium dicimus. Item majorem miseriam, aeternum ignem gehennae; minorem autem, aerumnas fatemur vitae praesentis, quas, dum vivimus, incessanter patimur. Beatitudinem quippe neutram aliquando experti sumus. Quod si saltem illam parvam beatitudinem quam Adam in paradiso positus habuit experti essemus, forte per hanc illam majorem aliquo modo conjectando videre possemus, sicut nunc in minori miseria nati, nutriti et adulti, multa de majori miseria, quoties volumus, edicere et explanare valemus. Itaque cum voluptas, de qua agimus, constet esse una portio summae beatitudinis, quo illam modo explicemus, ut capiatur, non video, nisi forte illud agamus 208 aliqua contraria similitudine magnae miseriae, quam ex minori conjectamus 209 . Sit igitur ante oculos cordis positus, exempli causa, homo aliquis, qui tam in ipsis oculorum suorum pupillis quam et in singulis membris ferrum ignitum, et candens infixum habeat, ita ut nec medullae, nec intestina, nec omnino quidquam in toto ipso sit quod illius cruciatus immanitate careat, vel eam levius quam in oculis aliquatenus sentiat. Quid dicam angustiatur? Quis hunc aestimet esse sanae mentis inter ista? Eodem modo, sed penitus contraria consideratione, in illa futura vita delectatio quaedam ineffabilis bonos inebriabit, et inaestimabili dulcedine sui totos eos inenarrabili exundantia satiabit. Quid dixi totos? Oculi, aures, nares, os, manus, pedes, guttur, cor, jecur, pulmo, ossa, medullae, exta etiam ipsa 210 , et cuncta sigillatim singulaque membra eorum, in communi tam mirabili delectationis et dulcedinis sensu replebuntur ut vere totus homo de torrente 211 voluptatis Dei potetur et ab ubertate domus ejus inebrietur (Psal. XXXV, 9). Verum e contrario, ut dictum est, credimus de injusto.
@@ -433,21 +432,21 @@ Dicamus tamen aliquid ad hanc declarandam. Dicamus duas beatitudines et item mis
 ### CAPUT LVIII. De longaevitate et vitae brevitate.
 
 
-[0634B] {#pl.159.0634b}
+[634B] {#pl.159.634b}
 CAPUT LVIII. De longaevitate et vitae brevitate.
 Septima pars beatitudinis est longaevitas; miseriae vero, vitae brevitas. Illa beatitudinem corporis, haec autem miseriam perficit. Tunc enim primum praedictas beatitudinis partes corpus habere potest, cum eas diu retinere valet. Nam si eas omnes haberet et statim moriendo amitteret, quid eas sibi habuisse prodesset? At longaevitatem habere perfectam non potest qui aliquando moriturus est. Quantumlibet enim vivat diutius, somnium 212 sibi esse videtur quod vixit, cum moritur. Non ergo longaevitatem homo hic habet, ubi quandoque moriturus est. Qui tamen, quia mori citius posset, nec vitam omnino brevem hic habet; in futuro autem aut longissimam, aut vitam habebit brevissimam. Si enim bene vixerit nunc, tunc vivet quantum et Deus, quia scriptum est 213 : Justi autem in perpetuum vivent (Sap. V, 16). Si vero male vixerit, non nisi moriendo vivere tunc poterit. Nihil ergo brevius illa 214 vita, cui mors fuerit semper juncta. Nunc autem notandum quia septem praedictae beatitudinis miseriaeque partes ad corpus pertinent; caeterae vero, quae sequuntur, ad animam.
 
 ### CAPUT LIX. De sapientia et insipientia.
 
 
-[0634D] {#pl.159.0634d}
+[634D] {#pl.159.634d}
 CAPUT LIX. De sapientia et insipientia.
 Octava itaque pars beatitudinis ad animam pertinentis 215 est sapientia; miseriae vero, insipentia. Illam habere hacque carere se homo aestimat, si quid agnoverit quod alius nesciat. Sed quae est ejus sapientia qui seipsum ignorat? Quis enim perfecte agnoscere valeat cujusmodi res sit anima sua? Quisve novit quale sit corpus ejus interius, vel quale posterius, vel etiam exterius? Quia tamen et se et alia quoquo modo cognoscere potest, non omnino insipiens est. Verum in futuro, aut perfecte sapiens aut omnino erit insipiens. Sapientia igitur, quam omnes in hac vita non inutiliter amant 216 , tanta in futura vita bonis erit ut eorum quae scire voluerit nihil sit quod ignorent. Bonus enim perfecta, quae Deus est, sapientia replebitur, eamque facie ad faciem intuebitur. Quam dum ita perspexerit, creaturae totius naturam videbit 217 , quae in Deo melius quam in seipsa consistit. Tunc enim justi cuncta scient quae Deus fecit scienda, tam ea quae praeterita sunt quam ea quae postmodum sunt futura. Ibi a singulis omnes, ibi ab omnibus singuli cognoscentur. Nec quemquam omnino latebit qua patria, qua gente, qua stirpe quis editus fuerit, vel quid etiam in vita sua fecerit.
 
 ### CAPUT LX. Quod peccata singulorum singulis pateant.
 
 
-[0635B] {#pl.159.0635b}
+[635B] {#pl.159.635b}
 CAPUT LX. Quod peccata singulorum singulis pateant.
 218
 Hic fortassis aliquis ait: Quid est hoc? Peccata quae feci, scient omnes? Ad hoc ea confessus sum ut delerentur et obliviscerentur, ut nulli amplius panderentur. Bene. Sed cum tu in illa gloria, ab omni criminum sorde purgatus, vultui Dei praesens astiteris, ingratusne ei poteris esse pro tanta misericordia quam tibi fecit, remissis illis et illis delictis? Non, inquies. Et unde, inquam, gratias ages 219 , si nihil eorum unde jure gratias illas debeas in tua memoria habeas? Ut igitur in laudibus illius aeternaliter jucunderis, semper de quanta miseria sis erutus, ut puto, coram habebis. Cum ergo singulorum conscientiae singulis pateant, fateri audeo ea quoque 220 peccata cunctis electorum patere pro quorum curatione tu Deo gratiosus existes assidue, non ad tuam confusionem, sed ad magnam Dei misericordiam, ejusque glorificationem tuamque congratulationem. Non enim tunc pro peccatis tuis te major angustia cordis premet scelerumve tuorum magis 221 pudebit quam aliquem, olim magnis vulneribus sauciatum jamque ex omni parte sanatum, aboliti languoris molestia premit. Vel nunquid eorum quae in cunis positus infans egerat nunc grandaevum pudet? Tunc quippe, cum integra sanitas, perfecta munditia, plena remissio, secura omnium offensionum impunitas tibi certo arriserit 222 , recognitio vel recordatio peccatorum tuorum in nullo tibi magis horrori esse vel confusioni valebit quam est modo beato Petro apostolorum principi, qui Christum negavit, abnegatio sua 223 , beatae Mariae Magdalenae peccata sua, et multis aliis multa, quae sequuntur, jam donata crimina sua. Verum super hoc agnitis delictis tuis, velut 224 in enormi ac foeda infirmitate tua 225 , pietas, virtus, sapientia medici qui te sanavit, sublimius a cunctis admirabitur, laudabitur, magnificabitur. Laus autem et magnificentia gloriae Dei, tua, si bene advertis, gloria est. Sed dices: Et quidem consentio laudem Dei gloriam esse meam; verum, cum hinc inde tot et tanti, ad mei comparationem, innocentes prodeant, qui, consideratis vitae meae obscenitatibus, me omnino, sicut aequum erit, horrori habendum judicent, quid dicam? Justitia nempe suum, et suum injustitia praemium exigit. In his, frater, nolo timeas; aliter enim erit quam existimas. Illum siquidem 226 quem tu tibi comparatum judicas innocentem, penitus non ibi reperies de te quemadmodum putas sentientem. Namque videns 227 ille, de quo agis, plane intelligit te nequaquam 228 se, sed Deum, quando peccasti, offendisse. Cum ergo viderit Deum tibi debita funditus dimisisse, nec in cor ascendet ut te inde aliquatenus judicet. In hoc enim ipso Deum offendere se cognosceret, si te, Deo per omnia reconciliatum, pro his quae olim feceras ullatenus contemnendum cogitaret. Magis autem gratiosus, ineffabilem Dei clementiam admirabitur, non solum in te 229 , sed etiam in se. In te, quia te de tam profundo iniquitatis eripuit; in se, quia sola gratia ejus, ne in idem profundum rueret, tenuit se. Laudando igitur, magnificabit in te, post gratiam Dei, vim atque constantiam, quibus enitens voraginem tanti mali viriliter evasisti, juxta quam, quod et 230 ipse considerabit, nisi a Deo adjutus fuisset, non ita forsitan iter justitiae tenuisset. Vides igitur quam nihil habet improperii vulgata cognitio peccati tui, imo quam multum laudis et gratiarum cognita remissio sui generabit.
@@ -455,49 +454,49 @@ Hic fortassis aliquis ait: Quid est hoc? Peccata quae feci, scient omnes? Ad hoc
 ### CAPUT LXI. Altercatio inter hominem justum et angelum.
 
 
-[0636C] {#pl.159.0636c}
+[636C] {#pl.159.636c}
 CAPUT LXI. Altercatio inter hominem justum et angelum.
 231
 
 
-[0636D] {#pl.159.0636d}
+[636D] {#pl.159.636d}
 Ipsi etiam angeli, si te societate sui propter peccata tua indignum vellent judicare, haberes qualiter contra eos jure te posses defensare. Quonam, inquis, modo? Audi. Propone angelum aliquem quasi talia tibi improperantem: Tu homo de pulvere factus, tu pulvis aliquando futurus, contra Deum te extulisti, contra praeceptum ejus; et in coenum omnis peccati et immunditiae tumidus dejecisti et nunc nostri similis esse quaeris, quos nunquam in aliquo voluntati Dei 232 contraisse cernis? Ad haec ita respondeas: Si ego, ut tu dicis 233 , de pulvere factus sum, certe non est mirum si vento tentationis impulsus in sordes sum ego criminum lapsus. Verum agnita et credita misericordia Christi, spretis omnibus quae illum nolle scire potui, in cunctis quae illum velle intellexi memetipsum exercui. Unde tribulationes et angustias, in fame et siti, vigiliis, verberibus, contumeliis aliisque modis innumeris ad honorem ejus sustinere non renui et, quaeque mundana pro viribus meis nihili pendens 234 , ipsius tantummodo solius gratiae per singula reconciliari studui. Vos autem quid horum unquam sui causa sustinuistis? Semper vos gloria, semper jucunditas est comitata, semper vos tenuit dextera Dei atque defendit ab impugnatione omnis peccati, ita ut nulla vobis subriperet macula ejus. Itaque si a voluntate ipsius non recessistis, illius 235 donum est, a quo jugiter tenti estis. Sed quia haec ratiocinatio illos tantummodo respicit qui perditioni suae 236 vim fecerunt et regnum coelorum violenter rapuerunt 237 (Matth. XI, 12), alii, qui in illo sunt, sed alio modo intraturi, alia ratione puritatem angelorum sibi sunt vindicaturi. Sed quaeris: Quo? forsitan ista. Dicent ergo illis: Quid in regno Dei vestra quaerimus aequaliter beari 238 , dono et gratiae Jesu Christi Domini nostri ascribimus, qui ad hoc dignatus est homo fieri, pati, mori, ut nos, ab omni delicto in sanguine suo justificatos, ipsius regni consortes efficeret. Vos igitur considerate an sanguis Christi, qui pro nobis est effusus, queat nobis non esse perfecta causa salutis? Quid ad haec angeli, qui libenter, eo quod boni sunt, rationi acquiescere 239 volunt, dicerent nisi quae dicta sunt ratione niti 240 et hujusmodi homines jure suam aequalitatem debere sortiri? Cum itaque angeli atque homines quos magis tu judicaveras 241 innocentes, tibi consentiant, cum in cunctis pro veritate rationis honorem deferant, perpende, si vales, quam grata sit sapientia ista qua tu, sicut ab omnibus, sic omnes a te cognoscentur in vita illa. Si autem fueris malus, verum etiam omnino 242 sapientia privatus, tantis urgeberis doloribus ut non solum insipiens, verum omnino fias et amens.
 
 ### CAPUT LXII. De amicitia et inimicitia.
 
 
-[0638A] {#pl.159.0638a}
+[638A] {#pl.159.638a}
 CAPUT LXII. De amicitia et inimicitia.
 Nona pars beatitudinis est amicitia; miseriae vero, inimicitia. Perfecta autem amicitia est, quae in inimicitiam converti non potest. Sed quis hic habet 243 amicitiam tantam, etiam filius erga patrem? Quia tamen nullus habet hic, inimicitiam tantam, quae converti non possit in amicitiam 244 , nec omnino habet hic inimicitiam summam, in futuro 245 autem aut amicitiam perfectam aut inimicitiam quisque 246 , inveniet summam; bonum etenim quemque sic Deus omnesque alii diligent boni ut eum habere odio ultra non possint. Quantum namque quisquis seipsum, tantum et tam diu diliget alterum. Nec enim video quomodo aliter esse possit, praesertim cum omnes unum corpus Christi sint, et Christus, qui est ipsa pax, sit omnium caput. Nec minori sese affectu complectantur quam membra unius corporis sibi invicem copulantur. Quantum putas 247 abundans eris in dilectione, quando hoc tibi fuerit in possessione? Attamen ista transi, et contemplare ipsum per quem haec bona tibi pervenere et percipies quia ille plusquam ut teipsum et quam omnes alii se incomparabiliter amet te, et tu super teipsum et super omnes alios ineffabili quadam suavitate illum amabis. Malum autem quemque sic Deus omnesque boni habebunt odio ut nec filius quidem pietatem habeat de patre in poenis conspecto.
 
 ### CAPUT LXIII. De concordia et discordia.
 
 
-[0638B] {#pl.159.0638b}
+[638B] {#pl.159.638b}
 CAPUT LXIII. De concordia et discordia.
 
 
-[0638C] {#pl.159.0638c}
+[638C] {#pl.159.638c}
 Decima pars beatitudinis est concordia; miseriae vero, discordia. Concordiam homo 248 tam raram hic habet ut nec sibi ipsi semper concordet. Sic enim corpus et anima dissident sibi ut quod unum appetit alterum nolit. Verum quia non semper hoc 249 , faciunt, sed aliquando idem volunt, non in discordia summa persistunt. In alia vero vita, vel in concordia vel in summa persistent discordia. Corpus etenim et anima cujusque sancti, imo concordiae tantae erunt omnes justi quantae in praesenti sunt oculi nostri. Sicut enim oculus unus verti non potest quo non vertatur et alius, sed in eamdem partem semper volvuntur, sic etiam corpus et anima, vel societas illa justorum, nihil poterunt velle diversum 250 , sed eamdem semper voluntatem habebunt. Corpus enim unum erimus. Ecclesia una erimus, sponsa Christi erimus, quicunque ibi erimus. Ipsa Dei voluntas non erit a tua diversa, sed sicut tu quod ille ita et ille volet in cunctis quod tu. Caput namque a suo corpore quomodo discreparet?
 
 ### CAPUT LXIV. Quod omnes justi idem velint.
 
 
-[0639A] {#pl.159.0639a}
+[639A] {#pl.159.639a}
 CAPUT LXIV. Quod omnes justi idem velint.
 Hic forsitan dices: Eia! si Deus et omnis ille beatorum coetus volent quod ego tunc et augmentum mei boni mecum volent, quod ego ibi non velle non potero. Ero itaque, pro velle meo, de majoribus in coelo. Huic tuae imbecillitati respondeo. Quia si etiam beato Petro in gloria par esse volueris, eris. In gloria dico quia, ut Petrus sis in persona velle non poteris. Namque si hoc velles, teipsum nihil esse velles, quod velle nequibis. Sed nec in gloria illi aequari, si meritis ejus impar fueris, velle poteris, quia pulcherrimam illius corporis compositionem, quam in hoc conspiceres violari, plus omni commodo amabis. Nec etiam in humano corpore vel pes loco aut officio manus vel manus pedis fungi exoptat; aut os vel nasus, ubi oculi sunt; aut oculi ubi os; aut nasus, relictis sedibus suis, cupiunt transferri; aut si transferrentur, convenienter et sine injuria non id paterentur. Eodem modo, in illa admirabili et glorificata dispositione, et aeque disposita glorificatione beatae civitatis Dei ita quisque quod adeptus fuerit amabit ut statum suum potiori gradu immutari non velit. Quare? Quia cuique satis erit sua felicitas et beatitudo, sibi pro meritis suis misericorditer impertita. Amplius, si hi, qui jam tunc in ipsius corporis unitate locati fuerint, majora quam sint adepti desiderarent, eo ipso miseri essent, quod nondum haberent 251 quod vellent. In quo enim alicui, quod cupit deest, in eo miser sit necesse est. Sed absit ab illo regno omnis miseria. Aderit itaque omnibus omnis sufficientia, quam perficiet in singulis unanimis et plena concordia. Mali vero in discordia tanta persistent ut eorum corpus et anima semper dissideant. Nam et corpus animam odio habebit, eo quod male unquam cogitaverit, et anima corpus eo quod male cogitata opere compleverit, pro quibus omnibus torquebuntur in 252 poenis.
 
 ### CAPUT LXV. De honore et dedecore.
 
 
-[0639C] {#pl.159.0639c}
+[639C] {#pl.159.639c}
 CAPUT LXV. De honore et dedecore.
 Undecima pars beatitudinis, honor dicitur; miseriae vero, dedecus. Honorari homo ab omnibus appetit 253 , aut eorum verbis, aut factis. Verbis quidem, ut eum collaudent? factis autem, ut sibi eum praeponant. Sed, cum honorem hujusmodi appetit, tale est ac si unus vermis 254 quaerat ab aliis laudari eisque in regimine praeponi. Hunc tamen honorem, licet nullus sit pene, nemo potest hic ad plenum habere. Nullus enim vel imperator laudatur a cunctis, vel omnibus aliis praeponitur. Quia tamen nec ullus a cunctis hic blasphematur, vel aliis omnibus substernitur, nec omnino inhonoratur. In futuro autem, aut honorabitur, aut econtra omnino inhonorabitur 255 . Qui honor cujusmodi sit, brevi sub exemplo consideremus.
 
 ### CAPUT LXVI. De paupere in regnum adoptato.
 
 
-[0640A] {#pl.159.0640a}
+[640A] {#pl.159.640a}
 CAPUT LXVI. De paupere in regnum adoptato.
 256
 Ecce sit ante oculos nostros positus aliquis pauper, omni solatio destitutus, ulcerum et aliarum infirmitatum foeditate corruptus, et omni quo vel a frigoris asperitate defendatur tegmine nudus. Hunc igitur talem, tali modo jacentem et in nullo semet juvare valentem, si rex aliquis potentissimus transiens illum videret 257 , et miseratus ejus ulceribus mederi juberet, curatumque suis regalibus ornamentis indutum sibi praesentari praeciperet, et adductum in filium adoptaret, ac deinde praeciperet ut in regno suo filius suus a cunctis haberetur, atque in nullo quod imperaret a quoquam contradiceretur, haeredem suum filiique sui proprii cohaeredem constitueret et eum suo nomine vocari vellet, nonne diceres hunc magnifice et inopinate honoratum? Et certe Deus nobis haec omnia faciet. Nati enim de putredine carnis replemur multis miseriis (Job XIV), in quibus miseriis constitutos, et omni solatio destitutos, omniumque infirmitatum passionibus obnoxios, ac peccatorum et corruptibilitatis ulceribus plenos sola misericordia ductus accipiet et curabit nos, et sanitati restitutos ornamentis perfectae justitiae et incorruptibilitatis ornabit adductosque in filios suos sibi adoptabit, regni sui consortes efficiet et haeredes, Filioque suo unigenito, sibi per omnia aequali et coomnipotenti, concorporales statuet et cohaeredes, omnique creaturae jubebit ut in omni quod volemus nobis obediat, vocatosque nos nomine suo deos faciet. Ipse enim dicit: Ego dixi Dii estis, et filii Excelsi omnes (Psal. LXXXI, 6). Sed ipse Deus deificans est, tu vero deus deificatus. At fortasse ais: Haec ratio tua in illis quidem magnis apostolis, seu martyribus, potest existere rata, in me autem (qui utinam inter illos vel minimus esse merear!) non intelligo quonam pacto constare queat. Ad hoc intende, quaeso, et intellige quia nullum justorum ab ista deitate excepit Deus, ubi ait: Dii estis, et filii Excelsi omnes.
@@ -505,7 +504,7 @@ Ecce sit ante oculos nostros positus aliquis pauper, omni solatio destitutus, ul
 ### CAPUT LXVII. Similitudo inter Deum et ignem.
 
 
-[0640D] {#pl.159.0640d}
+[640D] {#pl.159.640d}
 CAPUT LXVII. Similitudo inter Deum et ignem.
 258
 Verum ut dicta melius eluceant, considera sub exemplo naturam ignis et naturam rerum ignitarum, si forte ibi aliquatenus queas imaginari qualiter illi summae majestati 259 , pro modulo tuo, possis participando deificari. Ecce ignis unus est, et in sua natura calidus. In hunc ignem pone lignum, plumbum et ferrum simul. Itaque cum lignum fuerit in carbones conversum et plumbum liquefactum, ita ut in carbonibus nihil nisi ignis appareat et plumbo nihil caloris addi queat, necdum tamen poterunt ferro in calore coaequari, quod nondum forsitan penitus incanduit igni. Licet igitur aliud alio magis in calore profecerit, singulorum tamen servata natura sua, usitato locutionis modo, quia quod ignitum, est per se dicitur ignis. Sic erit in illa beata supernorum civium societate, de qua loquimur 260 . Nam quemadmodum hi qui summae deitati sunt propinquiores, et ob hoc aliis praestantiores, dii dicentur ita et qui illis sunt inferiores, (quoniam una et eadem, qua et ipsi, summae deidati pro sua capacitate participant) simili nomine deos dicendos necesse est. Talis honor, ut praelibavimus, justis pro modo meritorum exhibebitur. Quisquis vero malus e contra 261 sic exhonorabitur ut, in omni fetore dejectus, vermium etiam dominio subjicietur.
@@ -513,56 +512,56 @@ Verum ut dicta melius eluceant, considera sub exemplo naturam ignis et naturam r
 ### CAPUT LXVIII. De potentia et impotentia.
 
 
-[0641B] {#pl.159.0641b}
+[641B] {#pl.159.641b}
 CAPUT LXVIII. De potentia et impotentia.
 Duodecima pars beatitudinis est potentia; miseriae vero impotentia. Veram ille potentiam obtinet qui quaecunque voluerit facere potest. Quod quia nullus hic valet facere, nec veram hic potentiam potest 262 habere. Quia tamen quandoque quod vult facere potest, nec omnino impotentiae subjacet. Verum in futuro, aut vere praepotens, aut omnino semperque impotens erit. Bonus autem quidquid 263 voluerit facere poterit, quoniam ipsum Omnipotentem in omnibus suae voluntati concordantem habebit. Malus vero nihil quod velit agere quibit. Quando ergo cum tanto honore et cum caeteris praetaxatis hanc adeptus fueris omnipotentiam, non video qua ratione possis cupere ampliorem. Igitur, dum possessione harum beatitudinum quas digessimus felix fueris, nonne sufficiens tibi videberis? Et maxime, inquis. Age igitur. Si in omnibus istis vel una die, sicut exposita sunt, securus viveres, gauderes sine dubio. Si autem mense, vel uno anno laetificaveris, si toto tempore vitae tuae, quid faceres? Nec dici quidem potest, ut autumo, laetitiae modus. Darem pretium 264 utique libens quidquid haberem, et memetipsum insuper, si sic, et non aliter, ea adipisci valerem. Si vero adhuc omnino securus existeres quod ea, dum viveres, nullo eventu amitteres, omitto dicere utrum cogitare 265 possis an non quid exsultationis tibi deesset.
 
 ### CAPUT LXIX. De securitate et timore.
 
 
-[0642A] {#pl.159.0642a}
+[642A] {#pl.159.642a}
 CAPUT LXIX. De securitate et timore.
 Tertiam decimam beatitudinis partem, accipe securitatem; miseriae vero, timorem. Haec alias siquidem omnes beatitudinis partes confirmat, nec haberi possunt perfecte sine illa. Tunc enim perfecte homo eas habet, cum nusquam amittere timet. Verum 266 in hac vita nihil quis potest habere, unde securus valeat esse. Sub eodem enim momento pauper ex divite, mortuus ex vivo potest existere. Ergo nec alias beatitudinis partes, nec securitatem perfectam hic habet. Quia tamen non semper quod patitur timet 267 , sed quandoque effugere potest, nec summum timorem hic habet. In futuro autem, aut securitatem perfectam, aut econtra summum habebit timorem. Bonus autem quidquid voluerit habebit, et nihil ex eo se amissurum timebit.
 
 ### CAPUT LXX. Quod nullus amittat bona semel adepta.
 
 
-[0642B] {#pl.159.0642b}
+[642B] {#pl.159.642b}
 CAPUT LXX. Quod nullus amittat bona semel adepta.
 Dico enim quod si ea perditurus est, aut ipse volet ea perdere sua sponte, aut Deus volet ei volenti illa auferre, aut aliquis alius Deo fortior superveniens, ea tollet ab illo, Deo et ipso non volente. Sed certe nec ipse, abjecto tanto bono, in miserias quas se evasisse gratiosus exsultabit recidere volet, nec Deus, qui illud tam larga et clementi bonitate donavit, id ei aliquando 268 auferre volet, nec ullus etiam fortior Deo superveniet, qui, Deo justum protegente, hoc illi invito aliquatenus tollet. Malus vero et semper tormenta quae patietur pavebit, et nunquam ex eis evadere poterit.
 
 ### CAPUT LXXI. De gaudio et tristitia.
 
 
-[0642C] {#pl.159.0642c}
+[642C] {#pl.159.642c}
 CAPUT LXXI. De gaudio et tristitia.
 Quarta decima beatitudinis 269 pars, gaudium; miseriae vero tristitia est. Gaudium perfectum solus ille potest habere qui praedictas omnes beatitudinis partes potest obtinere. Quarum quia ullam nemo hic habere potest, patet quia nec gaudium summum hic retinere valet 270 . Sic et ille solus vere tristitiam patitur summam 271 quem praedictae omnes miseriae partes omnino coarctant. Verum quia nullus ex toto hic eas patitur, liquet quia nec in summa tristitia hic habeatur 272 . In saeculo autem futuro aut laetitia aut tristitia quisque replebitur summa. Bonus enim quisque omnino tunc poterit 273 gaudere, quia praedictas omnes beatitudinis partes obtinebit perfecte. Quid ergo beatius isto, qui tanto replebitur gaudio 274 . Adhuc tamen ad cumulum beatitudinis suae aliud habebit, unde magis possit gaudere; quia enim quisque, sicut se, alterum amabit, patet quia sic de illius felicitate, ut de sua, gaudebit. Quot igitur et quanta gaudia quisque obtinebit qui de tot et tantis beatitudinibus sanctorum jubilabit? Quod si tantum de aliis, quos ut se diliget, gaudebit, quantum de Deo, quem supra se diliget, exsultabit? Gaudium enim erit ei intus et extra gaudium sursum atque deorsum, gaudium circum circa ubique gaudium plenum. Malus vero e contra tristitia replebitur summa, quia omnes miseriae partes, quibus nihilominus se circumseptum sentiet, inevitabiliter 275 sine fine patietur et indesinenter.
 
 ### CAPUT LXXII. De cupiditate mundani honoris.
 
 
-[0643B] {#pl.159.0643b}
+[643B] {#pl.159.643b}
 CAPUT LXXII. De cupiditate mundani honoris.
 Sic agunt 276 illi qui mundi hujus honores appetunt, quomodo pueri qui sequuntur papiliones. Papiliones enim cum volant, tramitem rectum nunquam tenent, sed huc illucque se agitant, cumque alicubi residere videntur 277 , nec ibi diu morantur, Hos autem cum pueri capere volunt, cito post eos currere satagunt, et quia non ad suos pedes, sed ad papiliones intendunt, aliquando in foveam cadunt, seque immaniter laedunt. Plerumque vero, cum eos vident alicubi insedisse 278 , incedunt suaviter et caute, ut eos valeant comprehendere. Quod dum faciunt, manibus quoque plaudunt, et ad invicem levi voce dicunt: Ecce jam eos habebimus, ecce eos jam habebimus. Sed 279 cum proprius accedentes eos apprehendere tentant, papiliones avolant. Si quando vero eos apprehenderint, exsultant de nihilo, quasi magnum quid fuerint adepti. Similiter autem faciunt qui mundi hujus honores appetunt. Honores enim hujus mundi nunquam certam tenent viam, sed incertis diverticulis de uno ad alium transvolant. Cumque sub alicujus substiterint potestate, non ibi diu possunt remanere. Hos ergo dum stulti homines assequi cupiunt, festinant post eos quibuscunque modis possunt. Et quia non considerant quo eos modo assequantur, sed ut quoquo modo 280 adipiscantur, saepius in gravia crimina decidunt, quibus suas animas vehementer laedunt. Aliquando vero, cum viderint eos alicubi quasi paratos sibi esse accedunt illuc latenter et multum callide, ut quasi nullo sciente valeant eos obtinere; et quo dum appropriant, vehementer gaudent et exsultant. Sed cum proprius accesserint eosque se posse jam apprehendere putaverint, honores de manibus eorum se excutiunt, et aliqua de causa ad illos aliquos se transferunt. Quos si quandoque adepti fuerint, gratulantur, quasi aliquem verum honorem fuerint assecuti, cum ad veri honoris culmen pervenire non possint, si non hos, pro suorum 281 satisfactione commissorum, reliquerint.
 
 ### CAPUT LXXIII. Similitudo inter Deum et aliquem dominum.
 
 
-[0644A] {#pl.159.0644a}
+[644A] {#pl.159.644a}
 CAPUT LXXIII. Similitudo inter Deum et aliquem dominum.
 Ita inter 282 Deum et homines agitur quomodo inter dominum aliquem et servos illius, qui vulgo naturales vocantur. Si enim dominus naturali servo aliquid jusserit et servus domino libenter obedierit, agit servus quod debet et quod domino 283 placet. Si autem domini sui praeceptis restiterit, gratiam ipsius statim amittit. Quam si voluerit recuperare, ac deinceps domino suo fideliter servire, sicut prius debuerat naturaliter fecisse, si ei dominus tunc jusserit, jurat quod ejus obediet praeceptis, eique fidelius 284 serviet quandiu vixerit. Quo facto, dominus ei condonat quod deliquit, et si ita domino 285 placuerit, aliquid proprietatis, unde vivat, habere concedit. Verum, aliquanto temporis transacto, servus paulatim ncipit quae juraverat oblivisci, et ab amore domini isui tepescit. Et quia ea quae dominus jubet sibi dura videntur, prius quaedam, postmodum plura transgreditur, donec in omnibus pene perjurus habeatur. Sicque rursus domini sui gratiam perdit quam prius recuperaverat sponsione correctionis. Quid ergo amplius 286 faciet? Quid aliud promittere potest? Naturale jus corrupit, jusjurandum violavit. Est tamen aliud quod adhuc faciendum invenit servus. Licentia enim domini sui aliquid retinuerat in proprietate 287 , unde se potest, ut antea, reconciliare. Postquam ergo se errasse cognoscit 288 , ad dominum suum redit, eum exorans 289 hujusmodi verbis: Domine, inquit, confiteor meam iniquitatem, quia quod tibi naturaliter debueram, quodque postmodum jurejurando promiseram, totum ad meam transgressus sum miseriam. Sed adhuc semel indulge mihi, si 290 placet, quidquid deliqui, et ego tibi reddam quidquid proprietatis per tuam licentiam hactenus retinui 291 . Me autem ipsum ita in tuo servitio astringam quod meam ex toto voluntatem dimittam, tuam vero, in quantum potero, faciam. Et, ut eam semper valeam implere, ponam me in illorum subjectione qui me illam sciant et velint docere 292 , et admonendo, corripiendo, castigando faciant custodire. De quibus omnibus faciam tibi jusjurandum, si mihi indulseris quidquid hactenus deliqui. Tunc dominus: Et ego adhuc, inquit, indulgeo tibi omnia quae petis, si tu omnia feceris quae promittis. Sed hoc scias quia nisi hanc conventionem custodieris, vel si eam casu in aliquo 293 violaveris, nisi ad eamdem poenitendo 294 redieris, per aliam conventionem me placare non poteris. Eodem itaque modo inter Deum et homines agitur. Deus enim primo homini quiddam praecepit, cui si ille obedisset, ei profecto placuisset 295 . Sed quia illius praeceptum praeteriit, gratiam ejus statim perdidit. Hanc ergo si voluerit homo recuperare, sicut Deus jubet, jurat in baptismate quod audivimus illum servum jurasse. Sed quia et hoc ipsum saepius transgreditur 296 relictis omnibus cum propria voluntate, monachus 297 efficitur. Aut ergo monachus salvabitur, aut aliter damnabitur 298 .
 
 ### CAPUT LXXIV. Similitudo inter diabolum et improbum placitatorem.
 
 
-[0645B] {#pl.159.0645b}
+[645B] {#pl.159.645b}
 CAPUT LXXIV. Similitudo inter diabolum et improbum placitatorem.
 Verum sciendum est quia 299 sic placitat diabolus contra hominem quomodo improbus placitator contra alium aliquem. Improbus enim placitator licet non habeat rectum 300 , tamen propter improbitatem suam veniens ad placitum, hoc quod est injustum, justum, et quod est justum vult ostendere injustum. Sed cum eum aliquis jurisperitus audit, et quia non rectam habeat causam agnoscit, judicat esse injustum quod ille dicebat justum, et esse justum quod ille asserebat injustum. Sicque ille convictus a placito discedit dolens, quod aliquid facere non poterit 301 . Sed aliquanto tempore transacto, postquam hoc judicium putat oblivioni esse traditum, suam rursus incipit causam, dicens sibi fieri injuriam. Quod si aliquis sibi dixerit hoc jam esse definitum, dicit non recte esse judicatum 302 . Sed ille qui semel jam vicit, non attendat ad ea quae dicit, sed tantum dicat: Quod semel est bene definitum, non est iterum 303 incipiendum. Sic enim sine labore semper ab inimico suo se poterit liberare. Similiter autem diabolus 304 placitat contra hominem: locus autem placiti hujus est cor hominis ipsius 305 . Ad hunc itaque locum diabolus venit ad placitum. Et licet sciat quod rectum non habeat, tamen ibi asserit verum esse quod falsum est, et falsum quod verum est 306 . Ibi namque dicit cogitationem, quam immittit, veram esse, scilicet quod 307 homo debeat mundum diligere, divitias et honores appetere, desideria carnis adimplere, haec et his similia facere: quod quidem falsum est. Ex alia vero parte dicit esse falsum quod homo debeat mundum relinquere, divitias et honores contemnere, desideria carnis abscindere, eleemosynis peccata sua redimere 308 , monachatum demum accipere 309 , haec et alia multa facere: quod totum verum probatur esse. Sed cum aliquis, qui inter rectos et non rectos cogitatus scit discernere, audit diabolum in corde suo haec dicere, judicat injustum esse cogitatum quem ille esse justum dicebat, et esse justum quem ille injustum esse affirmabat. Et hoc judicio facto, abjicit injustum et sequitur justum, contemnensque saeculum 310 accedit ad monachatum 311 . Sicque diabolus convictus a cordis placito recedit, contristaturque quia vincere non potuit. Sed postquam sperat diabolus quia homo oblitus fuerit quod antea sic judicaverat 312 , putans eum in aliqua parte posse invenire immunitum 313 , ad eumdem locum cordis revertitur, renovatoque placito, quasi non recte definito, conqueritur. Quod si ille pro certo cognoverit quia 314 rectum judicavit in eo quod saeculum relinquendum esse censuit, diabolus statim non esse rectum respondet ut eum tam cito vel ita omnino desereret, adhuc posse sibi ipsi, remanendo in saeculo, indulgere, pauperibus vel suis ad eum respicientibus subvenire 315 . Sed ille qui semel mundum ipsumque diabolum recte superavit non curet ea 316 quae fraudulenter ei dicit, sed firmum teneat 317 quia quod semel juste et stabilitum non est denuo 318 destruendum, et quod denique recte definivit relinquendum non est iterum 319 appetendum. Sic enim facile, Deo subveniente, diabolum semper poterit 320 superare.
 
 ### CAPUT LXXV. Similitudo inter Deum et quemlibet regem.
 
 
-[0647A] {#pl.159.0647a}
+[647A] {#pl.159.647a}
 CAPUT LXXV. Similitudo inter Deum et quemlibet regem.
 321
 Deus ipse 322 sic inimicitias exercet adversus diabolum quomodo rex quidam contra principem quemdam inimicum suum. Hic autem rex habet in regno suo villam admodum amplam.
@@ -575,14 +574,14 @@ In villa vero rex habet castellum quoddam, supra castellum autem unum dungeonem 
 ### CAPUT LXXVII. Similitudo inter monachum et potionem, et abbatem et medicum.
 
 
-[0648B] {#pl.159.0648b}
+[648B] {#pl.159.648b}
 CAPUT LXXVII. Similitudo inter monachum et potionem, et abbatem et medicum.
 Sed, quia hoc saepius solet evenire novitiis, attendant quia 337 sic agit qui monachatus arripit difficultatem 338 , quomodo infirmus qui gravem accipit potionem. Plerumque etenim contingit ut qui aliquam patitur infirmitatem corporis, potionem quaerat qua ab illa infirmitate curari valeat. Cumque medicus 339 ei dicit ut illam vel illam potionem accipiat, et sic sanari poterit, emit eam, vel gratis accipit datam 340 . Sed cum potio fortis ejus viscera rimatur, membra omnia percurrit, malos humores contrahit, vires tollit, corpus dissolvit, terrae prosternit 341 , desiderium maximum bibendi in eo accendit, vel dormiendi, vel foras ad ventum exeundi, eique medicus haec interdicit 342 , comminans quia morietur, si haec fecerit. Heu me, infirmus inquit, cur potionem hanc accepi? Male mihi prius erat, et modo est pejus. Heu! quanto meo malo illos vidi qui hoc consilium mihi dederunt, nec mihi quia hoc et hoc me oporteret pati praedixerunt. Si enim hoc scivissem, nunquam potionem accepissem. Sic et sic iste conqueritur, dum potione coarctatur. Cum vero mali humores defluere coeperint, totumque corpus paulatim leviari, gaudet et exsultat quia talem potionem accepit per quam ad pristinam sanitatem redire se sentit, et homines qui 343 hoc consilium ei dederunt benedicit. Similiter vero multoties accidit ut aliquis, qui animae suae infirmitatem considerat, medicinam inde spiritalem quaerat, qua ab illa vitiorum suorum infirmitate mundari valeat. Cumque ei aliquis spiritualis homo dicit quod per monachatum posset salvari, dat quidquid habet ut in monasterio aliquo suscipiatur, vel ei gratis aliquando conceditur, et suscipitur. Sed 344 cum ordinis difficultas cogit eum vigilare, dum vellet dormire; esurire, dum vellet edere; sitire, dum vellet bibere; tacere, dum vellet loqui; legere vel cantare, dum vellet quiescere; sedere, cum vellet stare vel ambulare; aut stare vel ambulare, cum vellet sedere; injurias sustinere multas, propriam voluntatem ex toto deserere: Me miserum, inquit, hunc habitum quare suscepi? Antea male agebam, sed modo pejus ago, quia tot et tanta, quae mihi jubentur, adimplere non valeo; et vix nisi invitus, aliquid boni perficere valeo. Quid igitur 345 ? Vae mihi, vae mihi! Ut quid his credidi qui mihi hoc consuluerunt? Putabam quod omnes isti homines essent sancti. Haec et his similia novitius dicit, dum ordo illi imprimis 346 videtur gravis; sed postquam sensit et secum considerat 347 quia, haec unanimiter patiendo, sic omnia sua posse aboleri peccata sicque sanitatem animae citius recuperare, totum quod antea grave videbatur, paulatim leve efficitur, et quasi jam nihil male habens, laetari incipit, Deo gratias agit, quia monachatum suscipere meruerit, et omnes qui tale consilium sibi dederunt benedicit.
 
 ### CAPUT LXXVIII. Contentio inter monachos conversos, et nutritos.
 
 
-[0649C] {#pl.159.0649c}
+[649C] {#pl.159.649c}
 CAPUT LXXVIII. Contentio inter monachos conversos, et nutritos.
 348
 Verum quia de conversis et nutritis congregatur ordo monachorum, dicendum est quod solet esse contentio quaedam inter nutritos monachos et conversos. Asserunt enim 349 nutriti se nulla crimina commisisse, nec se in saeculi sordibus coinquinasse, sed quia mundam ab infantia vitam duxerunt, et in Dei servitio semper laboraverunt, illos vero econtrario semper vixisse 350 considerant, et ideo merito inferiores esse judicant. At contra conversi, quia scientiam exteriorum habent et res 351 monasterii sapienter tractant, nutritis ipsis necessaria inveniunt, ordinem quoque suum ferventius plerumque custodiunt, illos vero parum in his valere considerant, ideo se meliores illis aestimant, sicque aliis alii se praeferunt, dum non suam, sed aliorum infirmitatem attendunt. Sed si vere monachi essent, sic esset inter eos quomodo inter angelos in coelis et homines sanctos. Angeli enim sunt quasi nutriti, sancti vero homines quasi conversi. Sed nec angeli sanctos despiciunt, quia tentationibus aliquando victi sunt, nec sancti angelos, quia nullam, quam vincerent, passi sunt tentationem. Si enim Michael diceret Petro: Tu Dominum negasti, posset Petrus respondere: Verum quidem est quod dicis, sed tu pro Domino nunquam vel unum colaphum sustinuisti. Quod omnino non faciunt, sed ita existunt concordes ac si omnes essent angeli, vel homines. Sic ergo sunt 352 isti ac si nutriti sint omnes aut conversi.
@@ -590,7 +589,7 @@ Verum quia de conversis et nutritis congregatur ordo monachorum, dicendum est qu
 ### CAPUT LXXIX. Similitudo inter monachos, et angelos, et Deum.
 
 
-[0650A] {#pl.159.0650a}
+[650A] {#pl.159.650a}
 CAPUT LXXIX. Similitudo inter monachos, et angelos, et Deum.
 353
 Sic est inter monachorum congregationem in terris et congregationem angelorum in coelis, quomodo inter eos qui sunt adhuc exterius in cella novitiorum, et illos qui jam sunt interius in congregatione monachorum, qui, ut praevalent 354 , in omnibus se perfecte custodiunt. Hos enim abbas per semetipsum jam omnia docuit quae vult eos observare; iilis vero magistros ex istis praeponit qui eos doceant quae debeant custodire. Isti jam probati sunt in omni humilitate, et obedientia, et patientia, et observatione omnium quae ordo exposcit. Illi vero adhuc probandi 355 sunt, utrum velint esse humiles, obedientes, patientes, et observare omnia quae ordo requirit. Unumquemque ergo illorum is qui eis magister deputatus est probat, et arguendo et increpando. Plerumque etiam flagellando tentat an aptus ad suscipiendum 356 in congregatione aliorum existat. Quem si viderit cuncta patienter sustinere et aliorum consortio per omnia dignum esse, venit ad abbatem nuntians ei coram omni congregatione: Domine, inquit, novitius ille, quem mihi commisisti 357 , ita perfecte se habet omnibus modis, quod jam est dignus inter nos esse, si jubetis. Quibus auditis, abbas aut eum recipit, communi consilio fratrum, aut adhuc dimittit, ad exemplum aliorum novitiorum. Sicque de isto novitio condigne agitur, qui servorum Dei consortio jam dignus habetur. Illum autem novitium, quem magister suus viderit inobedientem, impatientem, superbum, susceptione indignum, postquam eum diu toleraverit, multisque modis emendare tentaverit 358 , tandem si nihil proficere potest, venit ad abbatem, et talia ei refert: Domine, inquit, novitius ille quem habui in 359 custodia, ut eum docerem quomodo posset esse dignus conversatione nostra, ita perverse se habet in omnibus quae agit ut nec inter reliquos novitios dignus, sit conversari. Providere itaque vobis convenit quid potius de eo faciendum sit. Ad hoc ille respondens, magistrum hortatur ut eum adhuc omnibus modis emendare conetur, dicens melius esse illum inter reliquos tolerare quam dimittere ad saeculum reverti 360 . Sicque novitius iste nec in congregatione recipitur, nec a cella novitiorum expellitur. Similiter ergo est considerandum per omnia inter Deum, et angelos, et monachos, quomodo inter illum abbatem, et magistrum, atque novitios monachos.
@@ -598,7 +597,7 @@ Sic est inter monachorum congregationem in terris et congregationem angelorum in
 ### CAPUT LXXX. Similitudo inter Deum, et quemlibet imperatorem.
 
 
-[0651A] {#pl.159.0651a}
+[651A] {#pl.159.651a}
 CAPUT LXXX. Similitudo inter Deum, et quemlibet imperatorem.
 361
 Videndum etiam est sic 362 esse inter Deum, angelos et homines 363 , quomodo inter imperatorem terrenum et sibi obsequentes. Tria quippe sunt genera hominum quae terreno imperatori serviunt. Alii enim serviunt ei pro terris quas habent, nihil aliud quaerentes nisi quod tenent; alii, quia terras 364 recuperare volunt quas eorum parentes aliqua sua culpa perdiderunt; alii vero pro solidatis 365 tantum. Illos itaque 366 dominus honestius tractat qui nihil unquam deliquerunt, nec aliud quam quod habent quaerunt. Hi radicati sunt et fundati, nec evelli formidant, dum se in voluntate domini sui conservant 367 . Illos vero, quorum parentes sibi peccaverunt quique pro illorum 368 haereditate sibi serviunt 369 , aliquanto vilius 370 tractat, modisque diversis tentat, videlicet conviciando, comminando, quaedam gravia jubendo, quandoque etiam flagellando. Qui si haec omnia humiliter sustinuerint et Domini sui misericordiam patienter exspectaverint, tandem eis dominus haereditatem patrum suorum reddit. Si vero noluerint haec tolerare, nec suam valent haereditatem recuperare, nec aliud vult eis dominus dare. Illi autem qui nihil aliud quaerunt quam solidatas 371 et ut bene pascantur, tandiu imperatori obsequuntur quandiu haec eis largitur. Quae si eis abundanter donaverit, laudant eum, et dicunt quia vere 372 domino tali serviendum est, qui talia 373 servientibus sibi confert. Si vero haec illis dare destiterit, statim recedunt, ipso vituperato, et incipiunt servire ipsius inimico. Tria igitur haec sunt 374 genera hominum alicui terreno imperatori militantium. Similiter autem tria sunt genera eorum qui superno Regi deserviunt. Primum genus sunt angeli, qui, aeterna beatitudine stabiles, sibi sine omni intermissione servientes. Aliud vero, homines boni sunt, qui, in quantum possunt, suae voluntati obediunt, sicque ad regnum coelorum, patris sui Adae culpa perditum, haereditario jure pervenire contendunt. Tertium autem hi, qui tantum pro terrenis serviunt commodis, quasi milites stipendiarii. Sic ergo per omnia est considerandum inter haec tria genera et Deum, quomodo inter alia tria supradicta et imperatorem suum.
@@ -606,14 +605,14 @@ Videndum etiam est sic 362 esse inter Deum, angelos et homines 363 , quomodo int
 ### CAPUT LXXXI. Quod monacho prosit, si aliquod bonum invitus faciat.
 
 
-[0652A] {#pl.159.0652a}
+[652A] {#pl.159.652a}
 CAPUT LXXXI. Quod monacho prosit, si aliquod bonum invitus faciat.
 Contingit aliquando quempiam 375 sic abundare humoribus malis ut, nisi secetur, aliter sanari non possit. Ut ergo ab eis possit ex toto mundari, sponte sua prius se faciat ligari, rogans etiam eos qui eum secturi sunt, ut non eum dimittant, quidquid ipse dicat, donec eum perfecte secuerint. Cum ergo putredinem pungere coeperint et resecare, clamat, et dicit se prius nihil 376 mali habere, comminaturque eos, nisi eum dimiserint, occidere. Sed illi, qui eum hoc dicere propter dolorem sciunt, non verba illius attendunt, sed, ut coeperant, putredinem perfecte abscindunt. Cum autem ad plenum mundatus melius habuerit, eisdem, quos antea 377 minabatur occidere 378 , gratias agit, quod non eum ad voluntatem suam dimiserint. Quid ergo? Nunquid non ideo prodest ei sectio, qui eam toleravit invitus, cum ad eam tolerandam se fecit ligari spontaneus 379 ? Prodest revera, quia per eam abscissa est infirmitas et reparata est sanitas 380 . Similiter autem plerumque contingit ut aliquis redundet vitiis, et intelligat quod aliter salvari non valeat, nisi a se ferro districtioris poenitentiae 381 fuerint resecata. Ut ergo inde purgari perfecte queat, alicui in monasterio sponte sua se alligat. Professionem etenim faciens, ibi stabilitatem morumque suorum conversionem promittit, seque intra monasterii claustra eo tenore recludit ut medici spirituales, videlicet sui pastores qui eum corrigere debent, quidquid ipse postea dicat, non eum dimittant, sed ejus vitia resecent et emendent. At plerumque cum eum coeperint ad meliora stimulare, et ejus vitia corripiendo resecare, recalcitrat atque irascitur, dicens se non esse culpabilem, unde reprehenditur, ipsosque qui eum arguunt aliquando etiam perimere minatur. Hi vero, qui hoc eum proferre propter ordinis districtionem cognoscunt, non eum ideo dimittunt, sed ab eo districte stultitiam, ut praevalent, nunc hoc nunc illo modo abscindunt 382 . Cum itaque fuerit emendatus a vitiis, et mitior factus, ad se reversus eisdem gratias reddit, quibus irascebatur, quod eum reprehensum 383 correxerint. Quid igitur? Nunquid non ideo sibi proderit illa tanta districtio, quia eam infirmitate carnis 384 invitus ad horam sustinuit 385 , cum ad eam sufferendam sponte sua in monasterio se alligaverit? Proderit utique, quia et per eam liberatur ab omni infirmitate vitiorum, et redit ad veram sanitatem virtutum. Sed dicet aliquis 386 : Melius esset ut Deo sine professione serviret spontaneus quam in monasterio professione se alligans servire cogeretur invitus.
 
 ### CAPUT LXXXII. Quam magna sit spes monachi professi.
 
 
-[0653B] {#pl.159.0653b}
+[653B] {#pl.159.653b}
 CAPUT LXXXII. Quam magna sit spes monachi professi.
 387
 Hic autem est respondendum quia tanta distantia est inter illum qui non vult facere Deo promissionem serviendi sibi 388 , et eum qui libenter eam facit, quanta inter homines duos qui ambo ex debito debent servire domino uni. Sed unus eorum accedit ad dominum, et dicit: Domine, ex toto corde tibi servire volo, sed esse tibi fidelem promittere nolo. Quia si hoc tibi promisso, postea peccarem 389 , gravius delinquens graviori vindicta dignus existerem. Quanto tamen melius potero, serviam tibi, sed, si quando peccavero tibi, judica me ut illum qui se tibi esse fidelem minime promisit. Alter vero venit, et dicit: Domine, ex toto corde meo te diligo, tibique fidelitatem et subjectionem promitto, ut, si aliquando fecero contra praeceptum tuum, non me judices ut alienum, sed emendes ut proprium servum. His itaque dictis, evenit ut ambo idem peccatum postea faciant, ac deinde poenitentes 390 ad misericordiam domini sui veniant. Dicit itaque dominus illi qui sibi fidelitatem promittere noluit: Quare hoc fecisti? At ille: Domine, inquit, confiteor quia deliqui, sed tamen me tibi non esse delicturum non promisi. Sed ille: Ideone, inquit, noluisti mihi fidelitatem promittere, ut posses contra me liberius peccare? Ergo et ego contra te, non ut erga meum, sed ut adversus alienum agam, totumque quod erit mei juris 391 , usque ad ultimum quadrantem exigam. Hoc ita judicato 392 , convertitur ad alium et dicit 393 : Et tu, male serve 394 , qui mihi fidelitatem promiseras, et ideo tibi magis cavere debueras, quare hoc fecisti? At ille: Domine, ait, confiteor revera me deliquisse tibique fidelitatem promisisse. Sed postquam me poenitet me deliquisse 395 , debeo ego pejus pati, quia tibi fidelitatem, antequam deliquissem, promisi, quam ille qui hanc tibi vult promittere, etiam postquam peccavit? Ideo quippe volui me esse tuum ut, si quando peccarem, non me judicares ut alienum, sed emendares ut proprium. At dominus: Ita est, inquit, ut dicis. Cum ergo voluero, de te vindictam accipiam, ut de meo. Sic autem et Deus inter professum monachum et nolentem profiteri judicat, si eos contra eum peccasse poeniteat. Non solum autem professum mitius judicat 396 non professo, sed etiam quolibet laico adhuc in saeculo constituto. Licet enim uterque idem peccatum committat, tamen si toto ex corde monachum poeniteat deliquisse, eumque ordinem, cui se subdidit, ferventi 397 amore custodiat, majorem quam laicus misericordiam consequetur, quantumlibet ille poeniteat saecularibus adhuc detentus. Si vero poenitere noluerit, majori quam laicus damnationi subjacebit.
@@ -621,28 +620,28 @@ Hic autem est respondendum quia tanta distantia est inter illum qui non vult fac
 ### CAPUT LXXXIII. Similitudo inter monachum peccantem et laicum.
 
 
-[0654B] {#pl.159.0654b}
+[654B] {#pl.159.654b}
 CAPUT LXXXIII. Similitudo inter monachum peccantem et laicum.
 Quod ut apertius a simili videamus, homines duos unius domini servos intueamur. Ambo itaque a domino illo possessiones proprias obtineant sibi, sub jurejurando 398 promisso quod ei fideles existant. Unus tamen illorum conditione tali hoc faciat quod, si quid 399 in eum quandoque delinquat 400 , de proprio suo, prout fuerit justum, sibi emendet; alter vero dominum suum adeo diligat ut nihil proprium retinere, omnibus ei dimissis, familiarius sibi malit 401 servire. Hoc etiam pactum cum eo faciat 402 quod, si aliquando 403 quid contra eum committat, de seipso, non de re 404 aliena, sed ut de proprio, quam voluerit vindictam assumat. His igitur actis, si culpam eamdem committit uterque, ac deinde poenitentia ducti velint emendare, sed ille de proprio, quod nec adhuc totum vult dare pro illius culpae satisfactione, iste vero de seipso quem etiam totum domino mancipaverat prius, videatque 405 dominus quod ille tantum facere nolit, etiam 406 postquam sibi peccavit, quantum iste, priusquam in illum delinqueret, fecit. De quo, inquam, majorem velle videtur habere misericordiam 407 , an cum illo 408 videtur velle mitius agere quem operibus 409 comprobat se minus diligere? Quod si hunc alterum velit altero durius arguere 410 , serve, inquiens, male, quanto mihi eras familiarior, tanto es culpabilior, potest iste sibi sic respondere: Domine, inquiens, verum est quod dicis, sed quandiu poenitere nolui: at postquam 411 toto corde poeniteo, meque ipsum in emendationem trado, nunquidnam pejus illo debeo pati qui nec illud quod habet, tibi totum vult dare pro satisfactione sui commissi Justumne tibi videtur ut quia te magis dilexi, minorem debeam misericordiam consequi? Imo eo majorem mihi facere deberes 412 misericordiam quo nullam majorem tibi facere possum satisfationem? Quid aliud dominus diceret quam quod veritas habet? Hunc ergo mitius judicat, ut ex toto proprium; illum vero severius, ut minus sibi privatum. Sic ergo Deus 413 celerius indulget monacho qui se ei totum committit quam laico dare nolenti, vel sua 414 , pro his quae commisit.
 
 ### CAPUT LXXXIV. Similitudo inter monachum et arborem.
 
 
-[0655B] {#pl.159.0655b}
+[655B] {#pl.159.655b}
 CAPUT LXXXIV. Similitudo inter monachum et arborem.
 Etenim rursus a simili potest videri, acceptabilius esse Deo bonum opus monachi quam hominis cujuspiam saecularis. Solet quippe accidere duos esse homines sub domino uno, singulas habentes arbores in proprio solo. Arbores autem illae fructum ferunt bonum utraeque. Verum quia illi dominum inaequaliter diligunt, etiam ei de fructu earum impariter serviunt. Unus enim eorum, quia minus eum diligit, cum arboris suae fructus fuerit maturus, colligit fertque inde domino suo quantum sibi fuerit visum, Alter autem adeo dominum amat ut, ad eum veniens, arborem ipsam ei offerat. Domine, inquit, arborem habeo quamdam, bonum valde fructum ferentem, quae quia vestrae 415 congruit dignitati, malo eam vestri esse juris quam mei. Eam igitur offero vobis, ut amodo vobis fructificet soli. Ipsam quoque vestro assignabo praeposito, ut ex ea fructum colligit, indeque vobis, prout velle vos noverit, diligenter deserviat. Sed et ego, quanta diligentia potero, eamdem 416 vestrae utilitati custodire curabo. Cujus igitur horum obsequium domino illi magis videtur acceptum 417 ? An illius, qui, quando quantumque voluerit 418 , dat ei de fructu propriae arboris, vel illius qui arborem et fructum totaliter offert? Imo magis 419 illius qui arborem totam dat ei cum fructu. Sic ergo servitium 420 monachi Deo est magis acceptum quam hominis saecularis. Ipsi enim sunt homines duo, qui sub Deo velut arbores quasdam habent seipsos. Ipsi quoque utrique sunt apti ad ferendum fructum operis boni. At quia non eodem modo diligunt Deum, nec ei pariter bene operando deserviunt: saecularis enim, quia eum minus diligit, tunc tantum, cum bene operandi animum habuerit, boni operis offert Deo quantum voluerit: monachus vero eum diligit in tantum ut ad eum accedens totum ei offerat 421 seipsum, factis ac verbis eum sic alloquens: Domine, inquit, meae hactenus potestatis eram, quodque mihi libebat bonum malumque faciebam. Verum quia tuus omnino debeo esse, tibique soli bona tantum opera fructificare, me totum tuae trado potestati, ut amodo tibi fructificem soli. Quod ut melius facere valeam, me uni ex Ecclesiae praelatis 422 subdam, qui me custodiens, ea tantum opera doceat facere quae tibi noverit magis placere. Sed et ego, pro modulo meo, meipsum custodire studebo. Cujus ergo munus Deo est 423 acceptabilius? An illius qui sibi offert quaedam ex operibus suis, plurima vero subtrahit? Imo illius magis, qui dat ei seipsum cum operibus suis 424 . Nec ideo propria privatur mercede, quia saepe bonum opus cogitur agere. Sicut enim is qui arborem totam commisit praeposito domini sui, ut ex ea fructum colligeret, ex quo et domino suo, prout eum velle nosset 425 , deserviret. Ut, inquam, proprium non perdit meritum, si ille colligit fructum, priusquam maturescat, aut in arbore dimittat 426 , donec putrescat: sic monachus, qui se totum commisit praelato, ut eum custodiret, eaque opera tantum 427 ab eo agenda exigeret 428 , quae Deo placere potius nosset 429 . Sic, inquam, propriam non perdet 430 mercedem, si quid operis boni agere cogatur antequam velit, vel econtra prohibeatur, cum agere velit, donec et ipsam amittat voluntatem agendi. Non ergo omittere debet quidquid boni praelatus ei praecipiat, vel praesumere ut agat, a quibuscunque eum prohibeat. Est enim illius praevidere 431 quid praecipiat, quidve prohibeat; hujus vero sequi eum in bono 432 per omnia. Sed ut hoc voluntate obedienti faciat, noverit a simili quot sunt voluntatis subditorum genera. 433
 
 ### CAPUT LXXXV. Similitudo inter matronam et divinam voluntatem.
 
 
-[0657A] {#pl.159.0657a}
+[657A] {#pl.159.657a}
 CAPUT LXXXV. Similitudo inter matronam et divinam voluntatem.
 Accidit quandoque matronam aliquam filias cum 434 ancillis magistrae commendare, ut eas opera mulieribus congrua doceat. Illis vero praecipit ut 435 ei cunctae obediant, quodque sibi faciendum 436 injunxerit, expedite adimpleant. Hoc itaque disposito, magistra eas in unum congregat, et jungit cuique quid agere debeat, et ne foras egrediantur observat.
 
 ### CAPUT LXXXVI. De filiabus matronae.
 
 
-[0657B] {#pl.159.0657b}
+[657B] {#pl.159.657b}
 CAPUT LXXXVI. De filiabus matronae.
 Quibus ita sub ejus magisterio 437 astrictis, bonae quidem filiae per omnia sibi obtemperant, sed nec abeundi foras licentiam quaerere curant 438 .
 
@@ -653,35 +652,35 @@ Ancillae quoque 439 similiter faciunt, excepto quod instabiliores existunt. Quia
 ### CAPUT LXXXVIII. De ancilla latrone.
 
 
-[0657C] {#pl.159.0657c}
+[657C] {#pl.159.657c}
 CAPUT LXXXVIII. De ancilla latrone.
 Inter eas autem quandoque est latro quaedam, praeceptis magistrae vix obedire volens. Haec quia custodia 445 taedio semper existit, licentiam exeundi saepius quaerit, et causas quae rationabiles videantur adinvenit. Quam si obtinere non potest, contristatur vehementer et dolet, suaeque magistrae, si audet, durius respondet. Si autem aperte ausa non fuerit, ei occulte 446 detrahit, quodque faciebat opus intermittit. Quod si operari jussa fuerit, praetendit protinus quod sit infirma. Aut si quando 447 se solam viderit, protinus exsilit, ostium petit, huc illucque circumspicit, mandat illi vel illi licentiam quaerere secum loquendi. Quod si in hoc reperta fuerit atque correpta, prosilit statim in hujusmodi verba: Quid, inquit, feci, quod sic debeam 448 corripi? Quae mira visa sum agere, quia inferuntur tot mihi 449 contumeliae? Sed jam satis apertum videtur quam injuste contra me agatur 450 . Itaque residet moesta, dolens, quod ita sit reprehensa. At postquam ad modicum ille dolor resedit, maturitatem quamdam praetendit. Cumque aestimat quod ab aliis reputetur matura, licentiam rursus quaerere tentat. Quam si habere nequiverit, protinus subdit: Stultus est, inquit, qui bene agit, cum aeque boni tractentur et mali 451 . Quod si licentiam habere poterit, foras confestim egreditur, huc illucque vagatur, juvenum consortia expetit, multa non agenda committit. Ut ergo hac similitudine potest colligi, tria sunt genera voluntatis in subditis.
 
 ### CAPUT LXXXIX. De obedientia, licentia, et inobedientia.
 
 
-[0658B] {#pl.159.0658b}
+[658B] {#pl.159.658b}
 CAPUT LXXXIX. De obedientia, licentia, et inobedientia.
 Horum autem primum obedientia, secundum licentia, tertium inobedientia dici potest. Haec vero genera omnia inveniri possunt in monachis, quos matrona quaedam magistrae cuidam commendavit, id est voluntas divina voluntati abbatis eorum supposuit 452 . Licentia quippe 453 multos decipit. Obedientia vero et inobedientia contraria sunt; harum media, licentia est. Is ergo quem obedientia constringit claustra non egredi, vult tamen exire, regulaeque districtionem licenter 454 declinare, quamvis nolit sine licentia id praesumere, et idcirco actum suum licentia qua praevalet conatur defendere, peccatum profecto habet ex illa illicita voluntate. Non enim postquam mortuus est mundo, claustrum subiit ad mundi negotia, vel voluntate, ullatenus redire debuit, velle tamen suum non nisi permissus facto implere voluit 455 . Obedientia ergo quam in hoc amplexus est, ipsum factum excusabit, sed velle quod contra obedientiam habuit, periculosum, nisi poenituerit, illi erit. Quod nonnulli, minus attendentes, licentia quam pro implenda voluntate sua expetunt saepe falluntur. Ut igitur breviter loquar et succincte, sub ipsa obedientia viventes sunt matronae regalis filiae 456 . Ancillarum vero nomine, licentiae adhaerentes accipe. Inobedientia vero, quae dicitur et ipsa latro, rebelles designantur 457 in ordine monastico.
 
 ### CAPUT XC. Similitudo inter monachum et denarium.
 
 
-[0659A] {#pl.159.0659a}
+[659A] {#pl.159.659a}
 CAPUT XC. Similitudo inter monachum et denarium.
 Rursus a simili possumus videre quot in perfecto 458 monacho debeant esse. Tria cuique bono insunt denario, quae cuique bono debent 459 inesse monacho. Denarius quippe bonus puro ex aere, recto pondere monetaque legitima debet constare, si enim unum ex his defuerit, venalis esse non poterit. Ut ergo venalis valeat esse, haec tria pariter debet habere. Haec quoque debet habere et monachus, ut vere monachus esse reputetur. Ejus quippe metalli puritas, pura est ejus obedientia; nulla enim inobedientiae impuritas, sed sola in eo debet esse obedientia. Rectum vero illius pondus, stabilitas est propositi ejus. Non enim leviter 460 exsufflari debet ab eo quod coeperit, sed usque in finem perseverare stabilis. Illius autem moneta, habitus est monachalis, atque tonsura, ante et retro, et his consimilia. Sicut enim denarius a moneta dignoscitur, cujus sit regionis 461 , sic ab istis monachus cujus sit ordinis. Is autem monachus qui adeo est senex ut ante et retro jam nequeat inclinare, denario illi est similis cujus monetam temporis antiquitas jam develat. Iste vero qui 462 habitum monachalem non adhuc, sed vitam suscepit, et ideo nomen non habet monachi, assimilatur nummo ponderoso, monetam tamen non habenti, et ideo non aeque venali. Verum sicut 463 qui thesaurum congregare desiderat, hujusmodi nummum, aeque ut habentem 464 monetam, amat, sic Deus qui thesauro coelesti nos omnes reponere cupit 465 ; hujusmodi hominem, aeque ut habitum monachi habentem, ibi reponit. Quem autem viderit habitum quidem monachicum habere 466 , sed ex aere impuro id est inobedientem esse, hunc thesauro 467 coelesti nunquam reponit, sicut nullus denarium falsum, licet apte monetatum, suo 468 thesauro reponere quaerit. Quem vero viderit obedientem esse, etsi aliquando fragilitate peccet humana, non hunc tamen repellit, si vere poeniteat 469 . Ut enim ab invalido denario, denarius 470 falsus, sic a debili differt monachus falsus 471 . Invalidus quippe 472 denarius minus habet pondus quam debeat habere 473 , sed illud quod habet puro ex aere 474 constat. Falsus vero eamdem quam bonus monetam praetendit, sed interius latet falsitas aeris. Sic falsus monachus eumdem quem bonus 475 habitum habet, sed inobedientiae falsitas interius latet. Debilis vero, sed obediens, licet non tantam, quin aliquando cadat, habeat stabilitatem, obedientiae tamen retinet puritatem. Mox etenim poenitet eum quia deliquit, quodque ei praecipitur, pura obedientia facit. Ille ergo, ut denarius falsus, a coelesti thesauro repellitur, huic vero, pro sui modulo vigoris, ibi reponitur. Nihil igitur cuiquam prodest habitum monachi exteriorem habere, si non studuerit et interiorem retinere 476 . Duo quippe sunt ordinis genera viro religioso convenientia. Unum exterius, quo religiosus videtur 477 ; aliud vero interius, quo religiosus habetur 478 . Et illud quidem exterius factitii, hoc vero interius, naturalis est ordinis 479 . Factitii quippe ordinis factitiae sunt consuetudines, ut in ordine monachorum inveniuntur plures. Has etenim homines adinvenerunt, quibusdam de causis rationabilibus 480 servandas instituerunt. Naturalis vero 481 ordinis naturales sunt virtutes, ut humilitas, charitas, et aliae plures. Has enim Deus ipse 482 naturaliter indidit homini, suaeque causa salutis servandas mandavit. Ille itaque factitius ordo sine isto nihil homini prodest, iste vero sine illo etiam salvare hominem potest; ut tamen servari valeat iste, valde necessarius sibi est et ille 483 .
 
 ### CAPUT XCI. De similitudine inter corrigiam et sotularem, et inter ordinem factitium et naturalem.
 
 
-[0660C] {#pl.159.0660c}
+[660C] {#pl.159.660c}
 CAPUT XCI. De similitudine inter corrigiam et sotularem, et inter ordinem factitium et naturalem.
 Sic enim est inter ordinem factitium et naturalem quomodo inter corrigiam et sotularem. Corrigia namque sola colligata pedi, nullo est munimento 484 pedi, imo magis inconveniens videtur esse, si ibi sola circumligetur. Sotularis vero, etiam solus pedem munit satisque decenter convenit ei, ne tamen cadat vel tortus fiat, necessaria sibi est corrigia ut ligetur ex ea. Sic licet factitius ordo nihil solus prosit, sed magis dedeceat, naturalis vero sine illo et prosit et deceat, ut tamen iste firmus teneatur necessarius ille sibi habetur. Hinc quippe est quod qui religionem interius servare desiderat habitu monachali exterius se alligat, qui quod exterius demonstrat semper eum coarguat 485 , quia, si postea noluerit hoc esse, magis 486 eum dedecet habitus iste. Si enim, verbi gratia, monachus superbus fuerit, qui habitu exteriori humilitatem praetendit, multo inconvenientius esse videtur quam si careret humilitatis habitu. Decet igitur ut quod ostendit exterius studeat et habere interius. Nihil enim pene exterius habet in habitu vel professione sive consuetudine 487 quod non eum commoneat aliquid interius habere.
 
 ### CAPUT XCII. De vestibus monachi.
 
 
-[0661B] {#pl.159.0661b}
+[661B] {#pl.159.661b}
 CAPUT XCII. De vestibus monachi.
 Quod enim viles 488 nigrasque fert vestes, ut 489 se vilem reputet peccatoremque commonet 490 ; quod vero eisdem a capite usque ad pedes tegitur, hoc eum facere a principio vitae usque ad finem hortatur 491 . Quod autem eaedem in modum sunt crucis, eum semper habere commonet memoriam Dominicae passionis.
 
@@ -689,7 +688,7 @@ Quod enim viles 488 nigrasque fert vestes, ut 489 se vilem reputet peccatoremque
 CAPUT XCIII. De corona et tonsura monachi.
 
 
-[0661C] {#pl.159.0661c}
+[661C] {#pl.159.661c}
 Corona denique capillorumque tonsura eum esse debere sacerdotem 492 et regem demonstrat. Sacerdotes quippe in Lege mitra tegebant caput ad similitudinem cujus et huic caput raditur. Reges autem corona utuntur 493 , ad cujus similitudinem, hujus capilli tondentur 494 . Haec itaque cohortantur 495 eum, ut sacerdotis et regis gerat officium.
 
 ### CAPUT XCIV. De spirituali sacrificio monachorum.
@@ -699,45 +698,45 @@ Officium sacerdotis 496 erat in Lege generis diversi pecora mactare; hujus ergo 
 ### CAPUT XCV. Similitudo inter monachatum et ignem.
 
 
-[0662B] {#pl.159.0662b}
+[662B] {#pl.159.662b}
 CAPUT XCV. Similitudo inter monachatum et ignem.
 Falsus quippe denarius, bonus plerumque esse videtur; at, si in ignem fuerit missus, protinus falsus esse probatur. Sic plerumque male morigeratus homo, bonis esse moribus videtur in saeculo; at si monachus fuerit effectus, culpisque 504 post modum exigentibus regulariter fuerit increpatus, protinus probatur non esse quod videbatur 505 . Qui enim humilis videbatur et patiens, mox superbus invenitur et impatiens. Quod si hoc imputaverit ordini, tale est ac si denarius dicat igni: Tu me falsum fecisti. Non enim falsum 506 eum fecit, sed quod erat ostendit. Sic denique istum non ordo male morigeratum effecit, sed quia hoc jam esset declaravit. Non igitur ordinem sed seipsum accuset moresque perversos in bonos commutet. Nisi enim esse bonis moribus videatur, bona, si quae exterius 507 agit, parvipenduntur.
 
 ### CAPUT XCVI. De interiori virtute et exteriori.
 
 
-[0662C] {#pl.159.0662c}
+[662C] {#pl.159.662c}
 CAPUT XCVI. De interiori virtute et exteriori.
 Duo quippe virtutis sunt genera quae inter se sic differunt ut corpus et anima. Unum enim interius et invisibile, aliud vero exterius est atque visibile. Interius namque est charitas, humilitas, patientia, benignitas, caeteraque similia; exterius vero, jejunare, eleemosynas dare, in orationibus vigilare, lacrymari aliaque hujusmodi. At sicut corpus sine anima non diu subsistere valet, anima vero sine corpore potest 508 ; sic exterius genus sine interiori non diu subsistit, cum hoc interius faciat sine exteriori. Diu enim charitatem habere quis potest, etiamsi non jejunet, cum diu pro Deo jejunare non possit, si eum non amet. Ut tamen plerumque spiritus malignus corpus assumit illudque vegetando subsistere facit, sic inanis gloria cor hominis intrat illudque virtutis genus exterius simulat. Sicut enim charitas jejunare, sic et inanis gloria facit. At sicut corpus exanimatum cito fetet, et contemnitur, sic exterius genus sine interiori despicitur 509 . Cum enim quispiam jejunio quidem intentus, sed irasci facile videtur, si de jejunio laudetur ab aliquo, confestim respondetur ab altero: Quis, inquit, de illius curet jejunio, qui sic inflammatur 510 pro nihilo? Si autem frequentius manducaret, sed humilis et patiens esse videatur; si quia non jejunat, ab aliquo reprehendatur 511 , illico ab altero respondetur: Bene utique 512 ut manducet, promeretur, quia adeo 513 patiens est et benignus.
 
 ### CAPUT XCVII. Similitudo inter monachum et hortulanum.
 
 
-[0663B] {#pl.159.0663b}
+[663B] {#pl.159.663b}
 CAPUT XCVII. Similitudo inter monachum et hortulanum.
 
 
-[0663C] {#pl.159.0663c}
+[663C] {#pl.159.663c}
 Sciendum est ad 514 virtutes tendenti quod agere debeat more hortulani 515 . Hortulanus quippe qui plantare appetit herbas, prius terrae et earum 516 naturam considerat, ubi eas plantet. Nisi enim terrae et earum natura convenerit, crescere vel fructificare nullatenus poterunt. Sic qui virtutum facere vult plantarium, quo in loco sui plantet 517 eas sibi est praevidendum. Si enim locus fuerit vitiosus, et ipsae virtutes in vitia redigentur.
 
 ### CAPUT XCVIII. De aedificante domum.
 
 
-[0664A] {#pl.159.0664a}
+[664A] {#pl.159.664a}
 CAPUT XCVIII. De aedificante domum.
 Rursus sic eum agere decet velat qui domum aedificare debet. Qui enim aedificium facere vult stabile, soliditatem prius considerat terrae, quo scilicet fundamentum firmum supponere, parietem erigere, tectum superimponere, tutusque possit 518 inhabitare. Sic qui virtutum vult facere aedificium, quo securus inhabitet ab insidiis daemonum, quo in loco sui construat illud 519 sibi est praevidendum. Si enim locus non 520 fuerit firmus, nec aedificium diu subsistere poterit. Hoc itaque solum vel terra bona 521 , est humilitas, cujus cunctis virtutibus congruit natura easque velut firmum fundamentum sustentat.
 
 ### CAPUT XCIX. Quod superbia sit vallis maxima bestiis vitiorum plena
 
 
-[0664B] {#pl.159.0664b}
+[664B] {#pl.159.664b}
 CAPUT XCIX. Quod superbia sit vallis maxima bestiis vitiorum plena
 Non est in altum 522 elevata superbia, sicut quidam putant, sed demissa est, et vallis maxima bestiis vitiorum plena, et caligine tenebrarum densissima. Nam quanto amplius quis superbia involvitur, tanto lucem veritatis minus intuetur. Nec clare justum ab injusto, quandiu in tenebris, id est in caecitate cordis sui jacet, discernere superbus potest 523 ; sed quae sunt distorta aeque sectatur ut recta. Unde fit ut, in valle ista tenebrosa vitiorum, sit copia quasi bestiarum crudelium multitudo magna. Nam leones crudelitatis, vulpes calliditatis, serpentes quoque venenosae invidiae, ranae garrulitatis et iracundiae, caetera etiam vitiorum animalia solent ibi abundare. Quae quanto plus cuique familiares habentur, tanto minus quam sint crudeles videntur. Consuetudo enim vitii est ut non facile videatur ab illo qui eo premitur, sed mox ut cessaverit et ab eo se alienaverit, tunc demum considerat in quanta foeditate et miseria jacuerat 524 , et quam graves morsus malarum bestiarum toleraverat 525 .
 
 ### CAPUT C. De monte humilitatis et septem gradibus ejus.
 
 
-[0665B] {#pl.159.0665b}
+[665B] {#pl.159.665b}
 CAPUT C. De monte humilitatis et septem gradibus ejus.
 Humilitas autem mons magnus est, in cujus summitate lux est non modica, et honestarum personarum, id est sanctarum virtutum pulcherrima turba. Sed quicunque ad hunc 526 pervenire desiderat, necesse est ut per gradus quosdam ascendat, si hunc montem agnoscere et inhabitare affectat.
 
@@ -748,38 +747,38 @@ Primus itaque gradus in monte humilitatis, est cognitio sui. Hunc unusquisque si
 ### CAPUT CII. Quod qui in Deum peccat omnem creaturam contra se excitat.
 
 
-[0665C] {#pl.159.0665c}
+[665C] {#pl.159.665c}
 CAPUT CII. Quod qui in Deum peccat omnem creaturam contra se excitat.
 
 
-[0666A] {#pl.159.0666a}
+[666A] {#pl.159.666a}
 Ex qua offensione non solum iram Dei promeruimus, sed etiam totam creaturam adversum nos excitavimus. Etenim si servus alicujus a domino suo recederet et inimico domini sui adhaereret, non solum ipsum dominum exacerbaret, sed et totam ejus familiam justissime irritaret. Cum igitur Dominum creatorem cunctorum offenderimus, adversum nos omnem creaturam, quantum spectat ad meritum nostrum, in iram commovimus. Potest ergo nobis justa consideratione terra dicere: Non debeo vos sustinere, sed potius absorbere, quoniam a Creatore meo non timuistis peccando recedere et inimico ejus, diabolo scilicet, adhaerere 528 . Potest etiam cibus dicere et potus: Non meruistis ut vos pascere debeamus, imo potius ut confusionem et necem vobis praeparemus. Ab illo enim peccando recessistis, per quem nec ales esurit. Sol quoque: Vobis ad salutem non debeo lucere, sed, ad vindictam Domini mei, qui est lux lucis et fons luminis, penitus coercere. Sic et singula quaeque creata 529 contra nos possunt surgere irrefragabili ratione. Proinde expedit nobis humiliari, ne, diu dilata vindicta, tanto acrius adveniendo mala nostra puniat quanto diutius toleraverit 530 quod punire poterat. Ut ergo humiliemur, quid simus, quid nati 531 fuerimus, vel quid fecerimus, mente pertractemus, et nos viles peccatores multoque supplicio dignissimos fore cognoscemus. Qui se ergo talem judicat, jam in primo gradu humilitatis stat.
 
 ### CAPUT CIII. Secundus gradus humilitatis.
 
 
-[0666C] {#pl.159.0666c}
+[666C] {#pl.159.666c}
 CAPUT CIII. Secundus gradus humilitatis.
 Secundus gradus est dolor. Nam sunt nonnulli qui se peccatores esse cognoscunt et fatentur 532 , sed nullum inde dolorem habere dignoscuntur; quibus necesse est ut doleant, si veniam mereri desiderant, quia non valet ad salutem ut se cognoscat quis peccatorem, nisi inde habeat et dolorem. Nam si domino suo aliquis peccaret, et inde dolorem non haberet, quid putas dominus ejus de eo diceret 533 ? Quomodo ei offensam posset dimittere, quandiu eum de offensione sua 534 nequaquam sciret dolorem habere? Ridiculum potius quam aliud videretur, si veniam peteret de hoc unde se non dolere fateretur 535 . Necesse est enim ut dolorem habeat quisquis de perpetratis culpis veniam consequi desiderat.
 
 ### CAPUT CIV. Tertius gradus humilitatis.
 
 
-[0667A] {#pl.159.0667a}
+[667A] {#pl.159.667a}
 CAPUT CIV. Tertius gradus humilitatis.
 Deinde sequitur confessio, qua qualiter 536 se peccator cognoscat et doleat confiteri studeat. Multi enim sunt qui se peccasse cognoscunt et dolent, et tamen celant, quoniam quidem hoc confiteri erubescentes non audent. Et quia sciunt confessionem ad salutem necessariam fore, ita in cordibus 537 suis coram Deo poenitent, et illi confiteri proponunt multoque majorem poenitentiam agunt quam si confiterentur eisque injungeret aliquis sacerdotum. Verum in hac re penitus decipiuntur, quia nullus Deo quidquam confiteri potest quod ipse ignoret. Omnia enim ei nuda sunt et aperta (Hebr. IV, 13). Vult itaque Deus ut quicunque ei peccaverit, ac si ipse nesciret, ita suo loco alii nescienti confiteri ne dissimulet, quatenus hoc judicio manifeste comprobet qui, si Deus 538 hoc ignoraret, ipse veraciter ei manifestaret. Ad hoc, si is qui majorem poenitentiam ex proprio arbitrio non confessus vult agere quam aliquis, si confiteretur, vellet ei imponere, putat majus qui se fecisse ex propria voluntate quam si confiteretur, penset apud se quid sibi plus constiterit, an confiteri et parvam poenitentiam agere, an sine confessione spontanea voluntate longo tempore poenitere. Cumque magis eligit 539 poenitentiam gratis protelare 540 quam reatum suum per confessionem manifestare, agnoscat pro certo quia nondum vere confessioni illam suam spontaneam poenitentiam, quamlibet gravis 541 fuerit, adaequavit, quoniam quidem necdum sibi tantum constitit graviter clam poenituisse quantum confessionem, cui eam facere debuit, fecisse. Quare minus est semper quemlibet graviter sine confessione poenitere quam puro ex corde confessionem facere.
 
 ### CAPUT CV. Quartus gradus humilitatis.
 
 
-[0667C] {#pl.159.0667c}
+[667C] {#pl.159.667c}
 CAPUT CV. Quartus gradus humilitatis.
 Cum itaque tres gradus in monte humilitatis habeamus, sequitur persuasio quae unicuique habenda est, quartus videlicet jam praelibatae virtutis gradus. Cum enim necessarium sit ut confiteamur, sciendum est quod ita confiteri debemus, ut hoc ipsum quod confitemur, ita esse persuadeamus. Tunc etenim pura est confessio, si eam sequitur voluntaria. persuasio.
 
 ### CAPUT CVI. Quintus gradus humilitatis.
 
 
-[0668A] {#pl.159.0668a}
+[668A] {#pl.159.668a}
 CAPUT CVI. Quintus gradus humilitatis.
 Quinto igitur gradu 542 confessio apponatur, ut scilicet qualem se quis cognoscit dolet, confitetur et suadet, talem quoque se ab aliis concedat judicari. Sunt enim plerique satis semetipsos judicantes, sed nequaquam possunt ab aliis pati judicari, vituperari. Qui ut ad 543 montem verae humilitatis ascendant, iis necesse 544 est ut sicut semetipsos despiciendos judicant, sic etiam alios, si se judicando despexerint, tolerare sciant. Qua in re 545 opus est patientia, quae sexto loco est apponenda 546 .
 
@@ -787,14 +786,14 @@ Quinto igitur gradu 542 confessio apponatur, ut scilicet qualem se quis cognosci
 CAPUT CVII. Sextus gradus humilitatis.
 
 
-[0668B] {#pl.159.0668b}
+[668B] {#pl.159.668b}
 Haec itaque unicuique familiaris sic esse debet ut quandocunque 547 ei aliqua injuria fit, ita eam suscipiat patienter quasi commodum sibi magnum fieret. Profecto si aliquis servorum alicujus discreti hominis peccasset, et, dum sibi exinde fierent multae molestiae, non reclamaret, sed potius juste talia pati se diceret, citius apud dominum misericordiam inveniret. Nos itaque qui multa contra Creatorem nostrum commisimus, tanto studiosius humiliari debemus quanto magis indulgentia ejus nos indigere videmus.
 
 ### CAPUT CVIII. Septimus gradus humilitatis.
 CAPUT CVIII. Septimus gradus humilitatis.
 
 
-[0668C] {#pl.159.0668c}
+[668C] {#pl.159.668c}
 Nec solum absque murmuratione pati debemus molestias, sed ut etiam graviter puniamur ad vindictam Dei amemus. Amor enim supremus montis humilitatis gradus esse videtur, quoniam tunc quidem est Deo grata satisfactio, cum in ejus mente, qui satisfacit, nulla manet murmuratio, sed pia jugiter fervet dilectio.
 
 ### CAPUT CIX. Recapitulatio graduum humilitatis.
@@ -804,21 +803,21 @@ Quod autem superius dilate per partes ostendimus, nunc eadem breviter et summati
 ### CAPUT CX. Quomodo unusquisque se minorem omnibus putet.
 
 
-[0669A] {#pl.159.0669a}
+[669A] {#pl.159.669a}
 CAPUT CX. Quomodo unusquisque se minorem omnibus putet.
 Verum quia nonnunquam ideo extollimur quia nos aliis non recte comparamus, videndum est nobis quo id modo facere debeamus. Si enim nos aliis volumus comparare, ea tantum debemus considerare 550 quae a nobis sunt in nobis 551 , non a Deo quasi praestita nobis 552 . Sic namque agit, qui de bonis a Deo sibi praestitis 553 super alium extollitur, velut qui vestibus alienis indutus gloriatur. Non ergo haec aliorum bonis comparare debemus, sed mala tantum nostra, quae a nobis in nobis 554 habemus. Quod si fecerimus (mala videlicet nostra bonis aliorum ut conferamus) in nos 555 inferiores esse caeteris omnibus nobis ipsis videbitur. Quod contra, quia superbi faciunt, etiamsi sint omnibus deteriores, cunctis tamen se judicant esse meliores. Sua enim bona tantum attendentes, aliorum malis comparant, quorum mala nullatenus considerare deberent.
 
 ### CAPUT CXI. Quod obsit consideratio alterius peccati.
 
 
-[0669C] {#pl.159.0669c}
+[669C] {#pl.159.669c}
 CAPUT CXI. Quod obsit consideratio alterius peccati.
 Consideratio namque, vel cognitio alieni peccati, mala multa in diversis parit. Si enim peccator est qui alterius culpam considerat, malo illius exemplo in suo peccato perseverat; si vero poenitens a peccato, a poenitentia frigescit eodem exemplo. Quod si eodem peccato, vel etiam alio 556 tentabatur, facilius illius exemplo superatur. Si autem tentatione carebat, eo ipso tentatur quod vitium illius considerat. Si vero est justus 557 ; praeferendo se illi, in superbiam extollitur, quem si diligebat in Deo nunc eum incipit habere odio 558 . Non ergo facile consideranda est alterius culpa, cujus consideratio tot generat mala. Virtus vero illius semper debet attendi, quia ejus consideratio contrarium facit 559 ; ipsa namque peccatorem converti, poenitentem poenitere, magis tentatum tentationi resistere, non tentatum sic permanere, justum humiliari, diligentem magis 560 diligere facit. Alterius igitur virtutem, non vitium, suumque vitium, non virtutem, attendere debet quisquis ad culmen humilitatis ascendere studet.
 
 ### CAPUT CXII De duabus sororibus hunc montem custodientibus.
 
 
-[0670A] {#pl.159.0670a}
+[670A] {#pl.159.670a}
 CAPUT CXII De duabus sororibus hunc montem custodientibus.
 561
 Hujus autem humilitatis pulcherrimi montis duae sorores sunt custodes, verecundia scilicet quae est apud Deum, et verecundia quae est apud homines. Nam cum tentatur aliquis, si ante mentis suae oculos has duas sorores firmiter reduxerit, hanc facile superare poterit. Sic enim sibi ipsi loqui debet.
@@ -826,21 +825,21 @@ Hujus autem humilitatis pulcherrimi montis duae sorores sunt custodes, verecundi
 ### CAPUT CXIII. De verecundia quae est apud Deum.
 
 
-[0670B] {#pl.159.0670b}
+[670B] {#pl.159.670b}
 CAPUT CXIII. De verecundia quae est apud Deum.
 Si ego hoc peccatum vel illud fecero, quomodo ante Deum et sanctos ejus angelos, qui me vident 562 , oculos meos levare potero? Quid dicam, cum reatum 563 meum omnis 564 creatura videbit? Angeli et diaboli 565 me accusabunt. Nequaquam peccabo, imo propter te, Domine, morte afficiar tota die custodiamque vias meas, ut non delinquam 566 . Sic sibi 567 unusquisque proponat, sic semetipsum consideret, sic se ab irruentibus bestiis eruet 568 . Sed considerandum quia verecundia quae est ante Deum 569 , semper est libera et custos fidelis.
 
 ### CAPUT CXIV. De verecundia quae est apud homines.
 
 
-[0670C] {#pl.159.0670c}
+[670C] {#pl.159.670c}
 CAPUT CXIV. De verecundia quae est apud homines.
 Verumtamen illa quae est apud homines verecundia nonnunquam fallax et latro pessima est. Solet enim contingere ut aliquando mentem alicujus, ubi jam saepe dictus mons humilitatis est constituendus, hircus luxuriae, lupus rapacitatis, vel alia quaelibet vitiorum bestia, tentet irrumpere 570 ; quam cum verecundia, quae apud homines est, ne intraret prohibere deberet, sic sibimet ipsi interdum male consulendo loquitur. Magna erit, inquit confusio, si huic tentationi luxuriae, ut postmodum sciatur, aditum dedero. Sed nullus hominum hoc videbit, et ego bene celabo meipsum, nec amplius erit cognitum. Modice nunc voluptati consentiam, et, cum voluero, memetipsum corrigam. Ac deinde poenitendo satis melior quam modo sum ero. Multi enim post ruinam surrexerunt, et postmodum meliores fuerunt. Sic nimirum verecundia quae est apud homines, malo suo consilio nonnunquam fallitur et fallit, et malam vitii bestiam in montem, quem tueri deberet, subintrare permittit; quae cum intrare permissa fuerit, non facile expelli poterit. Nam si is qui scelus commisit, confiteri aliquando voluerit, ea cogitatio, quae prius promittebat ei quod se emendaret mox ut voluisset, post perpetratam culpam dicit: Quomodo confitebor? Qua fronte reatum meum aperiam? Non amplius honorem habebo, si me manifestavero, sed qui modo appretior, omni tempore vilis ero. Quid igitur faciam? Saturabor voluptuose vivendo, nondum viam justitiae tenere valeo 571 . Ecce quomodo miser homo decipitur 572 . Quam callide vincitur, quam astute superatur! Ipse namque humilitatis montem paulatim proficiendo statuit; ipse custodes ejusdem montis constituit, ipse custodes eosdem a propugnaculis montis expulit; ipse postmodum semetipsum male custodiendo mancipium hostibus suis tradidit. In me siquidem est unde cum Dei gratia proficio, in me etiam unde deficio. Non mihi proficiendi aliquis vim facit. Non ad defectum aliquis me venire cogit. Suggerit Deus, suggerit ratio, suggerit virtus ut recte vivam; et est in me materia arbitrii, scilicet libertas, et hoc facere 573 possum, si volo. Verum e contra suggerit diabolus, suggerit appetitus et vitium ut voluptuose vivam, et habeo potestatem hoc faciendi 574 , sed contradicere nolo 575 .
 
 ### CAPUT CXV. De consultatione duarum praedictarum sororum.
 
 
-[0671C] {#pl.159.0671c}
+[671C] {#pl.159.671c}
 CAPUT CXV. De consultatione duarum praedictarum sororum.
 576
 Sciendum est quod verecundia 577 quae est apud homines, interdum fallat, multisque modis per eam auditus nobis vitiorum fiat. Verecundia quae est apud Deum, nec fallit nec fallitur. Haec etenim quando ad montem revocatur, postea et locum suum, videlicet humilitatis, quem tueri deberet, fallente sorore sua, vitiis subversum, quasi porcorum rostris disjectum 578 invenit; vehementer turbatur, dolet, ingemit, saepe etiam lacrymas fundit, misera miserabiliter 579 secum quaerit qualiter bestia intravit funesta, quae fuerit causa, quod exordium, quisve aditus. Et dum illam vehementer exsecratur, ecce fallax soror fallaciter eam plerumque sic consolatur: Eia, quare tantum doles? Cur tot tantisque lacrymis teipsam affligis? Gravius te ille 580 vel ille peccavit, et veniam obtinuit. Humanum est peccare, nec tanti ponderis est peccatum quanti facis illud. Taliter male consulendo, dolorem tentat lenire. Sed fidelis custos, quae se coram Deo formidat accusari, sicut fallere nescit, sic malum consilium admittere contemnit. Nam commissa et dolendo plangit, et plangendo indesinenter sui conditoris indulgentiam quaerit, atque locum suum curiosius deinceps custodit.
@@ -848,88 +847,88 @@ Sciendum est quod verecundia 577 quae est apud homines, interdum fallat, multisq
 ### CAPUT CXVI. Quod non semper misericordia Dei debeat cogitari.
 
 
-[0672A] {#pl.159.0672a}
+[672A] {#pl.159.672a}
 CAPUT CXVI. Quod non semper misericordia Dei debeat cogitari.
 581
 
 
-[0672B] {#pl.159.0672b}
+[672B] {#pl.159.672b}
 Notandum est igitur quod tempore 582 tentationis, ante perpetrationem culpae, nunquam misericordia Dei debet cogitari; sed justitia et judicium ejus, furor et indignatio illius. Haec debent pensari 583 , haec ante mentis oculos reduci, haec saepenumero cum magno horrore retractari debent. Quando quis tentatur, non debet dicere: Misericordia Domini magna est, sed hoc potius: Horrendum est incidere in manus Dei viventis (Heb. X, 31). Quando appetitus luxuriae quemque pulsat, non cogitet tunc: Quacunque die peccator ingemuerit, omnia peccata ejus oblivioni tradentur (Ezech. I, 4), sed potius saepe recogitando tractet quod maleldictus omnis qui peccat in spe; et illud Isaiae: Vae genti peccatrici, populo gravi iniquitate, filiis sceleratis, semini nequam (Isa. I, 4). Si autem per injuriam fuerit peccati admissio, tunc demum Dei misericordia propensius est cogitanda, ne desperatio veniae superveniat. Tempore itaque tentationis, modis omnibus unusquisque debet conari 584 ne superetur. Quia licet Deus veniam promiserit poenitenti, non tamen spopondit delinquenti, ut ei daret voluntatem poenitendi. Cum autem certum sit quod Dei gratiam promeretur quisquis declinat a malo et facit bonum, et iram et indignationem 585 incurrit omnis qui operatur peccatum, magnopere curandum est ut et vitia vitemus et virtutibus adhaereamus.
 
 ### CAPUT CXVII. Quae comparatio sit inter ascendentes.
 
 
-[0672C] {#pl.159.0672c}
+[672C] {#pl.159.672c}
 CAPUT CXVII. Quae comparatio sit inter ascendentes.
 Tria sunt necessaria ascendenti, innocentia, beneficium, praelatio. Innocentia talis esse debet, ut nulli noceat; beneficium, ut omnibus prosit; praelatio, ut se inferiorem 586 omnibus judicet. Unde Apostolus: Superiores invicem arbitrantes (Philipp. II, 13). Haec tria debet unusquisque aliis impendere, et nihil horum sibi fieri ex debito exigere. Nam si servus alicujus domino suo in multis peccasset, non solum iram domini provocaret 587 , sed etiam omnium conservorum suorum indignationem incurreret; et si aliqua injuria ei interim fieret, non juste conqueri deberet. Dicit aliquis: Innocentiam et beneficium aliis libenter impendo, sed me omnibus aliis inferiorem credere nequeo: sunt etenim homicidae, adulteri, latrones, et hujusmodi. Ad hoc: Quicunque comparationem facis inter te et alium, noli ponere in trutina 588 quod tuum non est; imo quod tuum est, videlicet mala tua, et postmodum bona sua. Talis comparatio, vel talis consideratio semper sit inter ascendentes. Si quid vero boni in te videas, non tibi, sed Deo imputes. Unde Apostolus: Quid habes quod non accepisti? Si autem accepisti, quid gloriaris, quasi non acceperis? (I Cor. IV, 7).
 
 ### CAPUT CXVIII. Similitudo inter coenovexiam et charitatem.
 
 
-[0673B] {#pl.159.0673b}
+[673B] {#pl.159.673b}
 CAPUT CXVIII. Similitudo inter coenovexiam et charitatem.
 Sic igitur debemus innocentia, beneficio, et praelatione 589 uti in faciendo et recipiendo, sicuti usualiter portatur coenovexia. Quippe qui illam 590 subeunt 591 , faciem 592 ad locum quo tendunt; ad locum autem unde veniunt, dorsa vertunt. Tribus enim 593 aliis modis potest, sed non convenienter, portari, videlicet, ut facies sint contra facies, vel dorsum contra dorsum, vel facies ad locum unde procedere 594 , terga vero quo ire debeant, convertantur. Et notandum quod non minus quam a duobus coenovexia in operando portatur; nec charitas (quam per coenovexiam volumus significari) minus quam inter duos haberi potest. Si ergo in monte aliquo aedificarent sibi homines plures domum, et de valle oporteret lapides, coementum et alia quae ad aedificationem domus pertinerent, coenovexiis sursum 595 in montem portari: si, inquam, illi portitores instrumentum illud ita acciperent, ut uterque sibi dorsum, aut faciem vel dorsa quo tenderent, facies vero verterent unde procedere vellent; et dum sic ire competenter nequirent, verbis litigare inciperent, et de litigio 596 ad pugnos et capillos venirent, deinde ad arma: rogo, quid diceret aliquis praeteriens, si sic hos hac de causa pugnantes inveniret? Utique quod insanirent. In nobis igitur haec omnia consideremus, quia talem habitudinem in fraterna charitate tenere debemus, ut sic quasi quamdam coenoxexiam spiritualem portemus. Nos enim in excelso monte, in coelesti scilicet patria, domum nobis aedificare satagere debemus, quae sola virtutum operatione construitur; ad quam humilitatis gradibus ascenditur. Qui gradus necesse est ut fiant per innocentiam, beneficium et praelationem, scilicet, ut nulli noceam, omnibus serviam, et ut quemlibet mihi ipsi praeferam. Cum haec aliis frequenter exhibeo, etsi mihi exhibita non fuerint, patienter tolero. Gradus pergendi in montem virtutum, ad domum coelestis patriae, mihi congruos facio, et coenovexiam bene porto. Si autem aliis haec impendere detrecto, quasi dorsum contra dorsum verto; dum illum pergentem, et quasi antecedentem subsequi deberem, faciem illi vertendo. At si mihi haec quasi per debitum fieri quaero, et ille quod postulo facit, quamvis non libenter, quoniam exigo, quasi faciem contra faciem in subvectione 597 coenovexiae verto. Cum vero 598 exigo, et ille quod exigitur denegat, quoniam illum per exactionem irrito, terga vertimus ad locum ad quem ire debemus, et facies unde procedimus. Sic istis tribus modis qui coenovexiam protare satagit, plerumque lites et discordias sustinebit. Faciem ergo, hoc est intentionem, semper habeamus super innocentiam, beneficium et praelationem, ut illa omnibus independamus, et a nullo eadem requiramus. Hoc enim est ad illa terga vertere, videlicet ad praesentia et ad labentia, facies vero ad futura et ipsa perpetualia.
 
 ### CAPUT CXIX. Similitudo inter qualitates corporis et animae.
 
 
-[0674C] {#pl.159.0674c}
+[674C] {#pl.159.674c}
 CAPUT CXIX. Similitudo inter qualitates corporis et animae.
 Sicut qualitatis 599 corporis, sic etiam genera sunt duo qualitatis animae. Qualitas quippe corporis aliquando subitanea, aliquando vero est continua. Subitanea, ut 600 cum repente repentina infirmitate nigrescit, vel verecundia erubescit, sed mox hac et illa transeunte, ad colorem pristinum homo redit. Continua, ut cum assiduam patitur 601 infirmitatem, quae sibi continuum parit pallorem. Sic animae qualitas aliquando subitanea, aliquando vero continua est. Subitanea, ut cum irruente subita tentatione, subito in peccato nigrescit, sed statim per confessionem et poenitentiam ad priorem pulchritudinem redit. Continua, ut cum assidue in peccato jacet, per quod et assidue ante Deum deformis apparet. Haec autem genera duo qualitatis animae genera sunt duo indignitatis suae. Qui indignus est secundum subitaneam qualitatem, non ideo tamen ad judicium sibi assumit Christi corpus et sanguinem. Qui vero secundum continuam qualitatem indignus assistit 602 , ille ad judicium ea sibi assumit.
 
 ### CAPUT CXX. De cordis immunditiis.
 
 
-[0675A] {#pl.159.0675a}
+[675A] {#pl.159.675a}
 CAPUT CXX. De cordis immunditiis.
 Noverit quoque qui suam discutere intendit infirmitatem, tria esse genera immunditiae cordis. Primum namque genus est amor non amandorum, veluti luxuriae et similium. Secundum vero est odium eorum quae odio non debent haberi, sicut est odium alienae prosperitatis. Tertium autem nec amor, nec odium, sed quaedam cogitationis vanitas, ut cum cogitamus unde iste veniat vel quo ille vadat.
 
 ### CAPUT CXXI. Similitudo inter corporis et animae infirmitates.
 
 
-[0675B] {#pl.159.0675b}
+[675B] {#pl.159.675b}
 CAPUT CXXI. Similitudo inter corporis et animae infirmitates.
 Rursus attendendum 603 duo esse genera infirmitatis animae, quemadmodum sunt infirmitatis corporeae 604 . Corporis namque infirmitas aliquando est quasi infirmitas naturalis, aliquando vero est casualis. Quasi naturalis namque est, ut si cui ab ipsa hominis infantia sibi continuus languor sit 605 . Casualis vero 606 est ut febris, quae frigore repentino vel alio casu accidit homini. Haec itaque quia occasione accidit extrinseca, facilius curari potest una medicina. Illa vero, quia quasi naturaliter adhaeret homini, non una repentina curari, sed cum frequenti medicina potest minui et alleviari, donec facilius valeat portari. Ita quoque vitiorum, quae sunt animae infirmitates, alia quasi naturalia, alia vero sunt quasi casualia. Quasi naturalia quippe sunt, ut ingluvies et luxuria, quae ex ipsa carne concrescunt ab infantia homini. Casualia vero, ut mendacium, quod aliqua extrinsecus accedente causa saepe profertur, etiam non praemeditatum. Haec ergo, quia causis exterioribus accidunt, leviori custodia evitari possunt. Illa vero quia intus naturae cohaerent, licet non una abstinentia omnino deleri, continua tamen instantia eo usque possunt minui, quo satis facile 607 valeant tolerari. His ergo delendis semper instare debemus, licet non omnino ea delere possimus. Sicut enim naturalem 608 corporis infirmitatem patiens stulte agit si sibi medicinam adhibere neglexerit, quia semel vel bis adhibita non statim curatus fuerit, sic naturali vitiorum infirmitate 609 detentus insipienter agit si sibi custodiam adhibere destiterit, quia aliquoties adhibita, statim a tentatione liberatus non fuerit.
 
 ### CAPUT CXXII. De appetitu, et quid intersit inter appetitum et voluntatem.
 
 
-[0676A] {#pl.159.0676a}
+[676A] {#pl.159.676a}
 CAPUT CXXII. De appetitu, et quid intersit inter appetitum et voluntatem.
 Nullus namque appetitu vitiorum prorsus carere potest, sed eum vice appetitus verae commoditatis quasi naturaliter retinet. Postquam enim humana natura perfectam beatitudinem amisit, perfectam quoque sui commoditatem perdidit. Semper tamen naturaliter affectionem 610 ejusdem commoditatis habet. Et quia perfectam commoditatem habere non potest, nec perfectae commoditatis appetitum amittere valet. Habet itaque appetitus ingluviei et luxuriae, aliarumque falsarum commoditatum, et per hos incedit quaerendo illam perfectam commoditatem cujus appetitum retinet naturalem. Hos autem appetitus diabolus 611 accendit aliquando per falsas commoditates, et per eas 612 voluntati aliquod peccatum suggerit, aliquando vero per semetipsum ipsi voluntati persuadet, ut eosdem appetitus ad peccandum incitet. Ut cum ebrioso, qui amplius bibere nequit, aliquid assum 613 velle comedere suggerit ut habeat appetitum amplius bibendi. Sic autem 614 diabolus incitat voluntatem ad peccandum, aut per hos appetitus, aut per semetipsum. Velut si quis latro aliquem ad se spoliandum incitaret aut artificio aliquo quo carnem ejus calefaceret 615 , aut dicendo ei simplici verbo ut se exueret. Ad quem vero cum ille nihil suspicans fallaciae, appropinquat, subito capitur, vapulat, versa vice despoliatur, quandoque demum occiditur. Appetitus vero isti non aliud sunt quam quaedam commoditatis necessitates. Non enim idem est appetitus quod voluntas. Appetitus namque mali non est malus 616 , sed voluntas mali est mala. Hos igitur appetitus quia diabolus semper accendit, studio magno et custodia sunt restringendi.
 
 ### CAPUT CXXIII. Similitudo inter aquam et humanam naturam.
 
 
-[0676C] {#pl.159.0676c}
+[676C] {#pl.159.676c}
 CAPUT CXXIII. Similitudo inter aquam et humanam naturam.
 Humana namque natura tam facile per vitia quam per planum diffunditur 617 aqua. Sic ergo agere debet qui eam restringere appetit, velut qui aquam currentem retinere contendit. Sicut enim ille aquam concludit 618 in stagnum atque coercet, sic iste naturam humanam vagam infra 619 regulam aliquam cohibere debet. Utque ille procurat ne qua parte dirumpatur stagnum, qua affluat aqua, ita et istum providere condecet 620 , ne suam in quoquam violet regulam, quo ad peccatum 621 proruat. Sic enim restringi carnis appetitus possunt: quod est quandam facere pacem inter ipsam carnem et spiritum; quam quidem pacem 622 nemo melius secum habere 623 poterit, quam qui districtioni ordinis monastici semetipsum subjugare studuerit. Ipsa etenim est quasi quaedam clausura vel stagnum vivarii. Quoniam quidem sicut pisces decurrente aqua vivarii moriuntur, si clausurae ipsius minutatim ac saepe crepant, nec reficiuntur, ita omnis religio monastici ordinis funditus perit si custodia ejus per modicarum contemptum culparum paulatim a fervore sui tepescit, attestante Scriptura, quae dicit: Qui modica spernit, paulatim decidet (Eccli. XIX, 1).
 
 ### CAPUT CXXIV. Quod quatuor modis pax agatur.
 
 
-[0677B] {#pl.159.0677b}
+[677B] {#pl.159.677b}
 CAPUT CXXIV. Quod quatuor modis pax agatur.
 Quatuor quippe modis pax agitur, quibus homo ad veram quietem perducitur. Aut enim fit ab aliquo inter aliquos duos, aut inter semetipsum et alterum, aut inter carnem et spiritum, aut inter corruptibilitatem nostram et incorruptibilitatem quam Deo donante exspectamus 624 . Si tres 625 superiores modos nunc habuerimus, tunc demum ad illam pacem perveniemus de qua dicit Apostolus: Habete pacem cum Deo (Rom. VI). Duo itaque primi modi fiunt per concordiam. Est enim pax carnalis, est et spiritualis. Concordia etiam est carnalis, et spiritualis. Pax et concordia carnalis est, quam habent infideles, vel etiam falsi Christiani, cum in peccato concordant, et inde quamdam pacem obtinent. Hanc autem pacem Christus non commendavit, ubi dixit: Non veni pacem mittere in terram, sed gladium (Matth. X, 34). Per terram terrenos, per gladium separationem, qua separamur a carnalitate, potest intelligere 626 . Tertius vero modus per spiritus fit victoriam sibi subjugantis carnem. De hoc etiam idem Dominus ait: Pacem relinquo vobis, pacem meam do vobis (Joan. XIV, 27); et propheta: Pax multa diligentibus legem tuam (Psal. CXVIII, 165); et: In pace factus est locus ejus (Psal. XI, 13); et: Inquire pacem, et persequere eam (Psal. XXXIII, 15). Quartus vero modus erit per remunerationem, corruptione nostra transmutata, ut jam diximus in incorruptionem.
 
 ### CAPUT CXXV. De quadripartito statu humanae naturae.
 
 
-[0678A] {#pl.159.0678a}
+[678A] {#pl.159.678a}
 CAPUT CXXV. De quadripartito statu humanae naturae.
 Notandum siquidem quod humanae naturae quatuor sunt status 627 , quibus pro diversis meritis beata vel misera 628 redditur. Duo namque primi beati, duo postremi sunt miseri 629 . Beatorum autem alius minus beatus, alius vero beatissimus. Ita quoque miserorum, alius minus miser, alius vero miserrimus est. Status utique minus beatus fuit ille quo ante peccatum Adam in paradiso stetit. Beatissimus vero est ille quo nunc in coelo sanctorum animae sunt. Minus autem miser status noster est, quo dum vivimus, in hoc saeculo sumus. Miserrimus vero ille erit quo reprobi permanebunt in poenis inferni. Ut ergo in beatissimo statu aeternaliter quiescamus, in Dei servitio temporaliter laboremus 630 .
 
 ### CAPUT CXXVI. Similitudo inter hominis obsequium et praemium.
 
 
-[0678B] {#pl.159.0678b}
+[678B] {#pl.159.678b}
 CAPUT CXXVI. Similitudo inter hominis obsequium et praemium.
 Homo, quia aeternum 631 habere non posset praemium, si Deo aeternum laborando exhiberet obsequium 632 ; Deus suae praemium vitae, quae est aeterna, vitaeque hominis 633 , quae est temporalis, servitium comparat. Si enim homo quandiu vixerit, Deo servierit, et Deus ei hoc coadjuvet 634 , et ipse recompensabit. Qui vero non 635 a principio quidem vitae suae Deo servire coeperit 636 , sed ex quo tamen coeperit, si usque ad finem perseveraverit, Deus ab eo vitae praecedentis servitium non exiget, sicut nec ipse a Deo vitae illius praecedentis praemium 637 . Si autem homo e contra, quoad vixerit, Deo male servierit, et Deus illi malum rependet meritum, quandiu et ipse vixerit. Quod si non a principio vitae suae male Deo coeperit servire, sed ex quo tamen coeperit, usque ad finem vitae voluerit perseverare, non ei Deus vitae praecedentis servitium bonum recompensabit in malum: sicut 638 nec ipse vitae illius praecedentis praemium habere voluerit 639 malum. Nam et suae vitae praecedentis bono, et Dei praecedentis vitae malo carebit praemio 640 . Deo ergo serviat semper omnis homo quisque eo ordine quo constitutus ab ipso est.
 
 ### CAPUT CXXVII. De tribus hominum generibus seu ordinibus.
 
 
-[0679A] {#pl.159.0679a}
+[679A] {#pl.159.679a}
 CAPUT CXXVII. De tribus hominum generibus seu ordinibus.
 Tres quippe sunt ordines hominum, videlicet orantes, agricultores et defensores. Hos autem ordines sic ad diversa officia Deus in hoc mundo disposuit, quemadmodum quidam paterfamilias oves, et boves, et canes maximos in domo sua distribuit.
 
@@ -940,7 +939,7 @@ Oves namque ad hoc habet ut lac sibi et lanam ferant; boves vero, ut terram exer
 ### CAPUT CXXIX. De mendacio.
 
 
-[0680A] {#pl.159.0680a}
+[680A] {#pl.159.680a}
 CAPUT CXXIX. De mendacio.
 Si enim quod ordinis sui est non egerit, omnis ejus exterior habitus mentitur, qui eum ordinis 646 illius esse testatur. Actus quoque illius, et verba, ipsaque mentitur cogitatio, quia mendacium testatur pro vero. Cum enim quidpiam agit 647 , vel dicit, vel cogitat, sic esse agendum, dicendum cogitandumque aliis indicat 648 . Plus etenim loquitur plerumque homo actu quam verbo, sicut hoc potest videri exemplo.
 
@@ -948,40 +947,40 @@ Si enim quod ordinis sui est non egerit, omnis ejus exterior habitus mentitur, q
 CAPUT CXXX. Exemplum de medico.
 
 
-[0680B] {#pl.159.0680b}
+[680B] {#pl.159.680b}
 Medicus namque herbam 649 aliquam si diceret 650 aegroto salutiferam esse, et non ex ea comederet 651 , aliam vero mortiferam, ipse tamen ex ea gustaret, plus ei actu quam verbo diceret, quia plus ei hanc actu quam verbo 652 comedendam suaderet. Cum igitur quippiam quis agit, vel dicit, vel cogitat, sic esse agendum, dicendum cogitandumque caeteris manifestat 653 . Quod si ita est, verum actu, et verbo, et mente loquitur. Si vero non est, iisdem omnibus 654 e contra mentitur. In quantum igitur verum dicitur, bene; in quantum vero mendacium profertur, male vivitur, quia omne peccatum mendacium esse probatur. Siquidem non nisi cogitatione, locutione et opere peccatur, quibus quoties peccamus, Deo et hominibus mentimur 655 . His itaque tribus Dei timorem ponamus custodem 656 quia, testante Scriptura: Timor Domini expellet peccatum (Eccli. I, 27). Timor denique Spiritus sancti est donum aliorumque omnium primum.
 
 ### CAPUT CXXXI. De septem donis Spiritus sancti.
 
 
-[0680C] {#pl.159.0680c}
+[680C] {#pl.159.680c}
 CAPUT CXXXI. De septem donis Spiritus sancti.
 Septem quippe sunt dona Spiritus sancti, videlicet, timor, pietas, scientia, fortitudo, consilium, intellectus, sapientia. Horum autem donorum, ut dictum est, timor est primum, aliorumque veluti quoddam fundamentum. Hunc namque Spiritus sanctus mentis in campo supponit, aliaque dona suo in ordine 657 veluti in aedificio superimponit. Prius mentem metuere facit, ne pro peccatis suis separetur a Deo, et in poenis inferni cum diabolo torqueatur. Huic denique timori superimponit pietatem, cum menti sic metuenti sui ipsius aspirat compassionem, pieque recolere facit quam misera erit si a Deo separata et in inferno cum diabolo fuerit torta. Dehinc vero scientiam superimponit pietati 658 , cum mens, quae sic timet sibique compatitur, quo valeat modo salvari scrutatur, eique Spiritus sanctus hujus rei cognitionem largitur. Exinde autem fortitudinem superimponit scientiae, cum mens pavida, sibique compatiens, jamque quid agere debeat sciens, fit fortis Spiritus sancti dono ad operandum quae didicit quibusque salvari se posse confidit. Post haec vero consilium fortitudini superaedificat, cum mens jam fortis ad operandum, quae pie timendo scit esse facienda, suo experimento didicit Spiritus sancti gratia quid de his omnibus aliis consulere debeat.
 
 ### CAPUT CXXXII. De donis Spiritus sancti quinque ad activam, duo vero ad contemplativam vitam pertinent.
 
 
-[0681A] {#pl.159.0681a}
+[681A] {#pl.159.681a}
 CAPUT CXXXII. De donis Spiritus sancti quinque ad activam, duo vero ad contemplativam vitam pertinent.
 
 
-[0681B] {#pl.159.0681b}
+[681B] {#pl.159.681b}
 Haec autem quinque Spiritus sancti dona ad activam, duo vero quae sequuntur, id est intellectus et sapientia, ad contemplativam pertinent vitam. Ipsa tamen 659 Spiritus sanctus primis quinque 660 superimponit, ut suorum aedificium donorum possit omnino compleri. Postquam enim Spiritus sanctus mentem facit paventem sibique compatientem, et ea quae scit esse facienda fortiter operantem, et de ipsis sui exemplo aliis 661 consulentem, accendit eamdem 662 ad intelligendum cur haec vel illa Deus praecipiat; cur homo, licet alteri homini benefaciat, nullam ab eo 663 remunerationem exigere debeat. Quorum ut intellectum Spiritus sanctus menti aspirat, ad 664 postremum etiam sapientiam superaccumulat, cum quod videlicet 665 ratione intelligit, fit sibi 666 sapidum atque dulcissimum, soloque rectitudinis amore sequitur quod intelligit esse sequendum. Ab hac tamen sapientia, quam extremam posuimus, Spiritus sanctus dona sua dinumerare per Prophetam incipit, et usque ad timorem, a quo coepimus ascendere, dinumerando descendit. Unde notandum quod 667 nobis innuit descendendo quomodo ex iisdem donis construat in nobis aedificium ascendendo. Hoc igitur aedificio ita composito, Spiritus sanctus in eo residet, totamque familiam domus interioris, id est omnes animae sensus, regit et ad 668 obsequium disponit.
 
 ### CAPUT CXXXIII. De qualitatibus animae et moribus.
 
 
-[0681C] {#pl.159.0681c}
+[681C] {#pl.159.681c}
 CAPUT CXXXIII. De qualitatibus animae et moribus.
 
 
-[0681D] {#pl.159.0681d}
+[681D] {#pl.159.681d}
 Hinc animae qualitates, quae prius erant instabiles, jam in bonos redigit mores. Mores quippe qualitates sunt animae in habitum jam redactae. Non enim tunc mores dicuntur, cum cito adveniunt citoque recedunt, sed cum in anima stabiles existunt.
 
 ### CAPUT CXXXIV. Mores alii boni, et mali alii sunt.
 
 
-[0682A] {#pl.159.0682a}
+[682A] {#pl.159.682a}
 CAPUT CXXXIV. Mores alii boni, et mali alii sunt.
 Horum autem morum alii boni, alii vero sunt mali. Boni igitur virtutes, mali autem vitia dicuntur.
 
@@ -992,53 +991,53 @@ Virtutes autem bona exterius opera, vitia vero pariunt mala. Non tamen quoties a
 ### CAPUT CXXXVI. De sapientia et stultitia, quandoque in eodem convenientibus.
 
 
-[0682B] {#pl.159.0682b}
+[682B] {#pl.159.682b}
 CAPUT CXXXVI. De sapientia et stultitia, quandoque in eodem convenientibus.
 Quaedam enim ex ipsis, ut sapientia perfecta atque stultitia 670 , eadem faciunt plerumque fieri opera. Sicut enim perfecte 671 sapiens dimittere non vult quin agat quod sibi bonum videtur, sic et ille qui perfecte stultus est. Verum hoc ideo ille facit, quia scit bonum non esse ut illud dimittat; stultus vero, quia sic putat. Est autem alius medius nec ita sapiens quin metuat falli, nec ita stultus ut in malo quod coeperit perseverare velit. Hic ergo quod sibi 672 bonum videtur, persaepe dimittit, quia magis quam sibi alterius credit consilio.
 
 ### CAPUT CXXXVII. De odio et amore peccati.
 
 
-[0682C] {#pl.159.0682c}
+[682C] {#pl.159.682c}
 CAPUT CXXXVII. De odio et amore peccati.
 Item perfectum peccati odium 673 , perfectusque amor ejusdem, idem plerumque opus exhibet exterius. Sicut enim qui perfecte odit in se peccatum, non curat quis illud cognoverit, sic et quidem dilectum in se perfecte diligit. Verum hoc ille facit ut sibi Deus indulgeat, iste vero pro sua hoc facit impudentia. Alius vero medius est qui nec ita peccatum odit ut hoc omnes velit scire, nec rursus sic amat ut et omnes velit nescire. Hic igitur et pluribus illud abscondit, et uni tamen per confessionem patefacit.
 
 ### CAPUT CXXXVIII. De humilitate et superbia
 
 
-[0682D] {#pl.159.0682d}
+[682D] {#pl.159.682d}
 CAPUT CXXXVIII. De humilitate et superbia
 Rursus: perfecta humilitas perfectaque superbia opera quaedam habent similia. Sicut enim perfecte humilis cum peccat, vult ut ejus praelatus suam districte puniat culpam, sic et valde superbus. Verum hoc ille vult pro ejusdem culpae remissione, iste vero vult pati pro indignatione. Dedignatur namque ut praelatus ipsius sui misertus vel ad modicum sibi parcat, imo magis ut suam immoderate puniat culpam desiderat 674 . Est autem alius medius qui nec omnino districte puniri, nec suam sibi culpam vult ex toto donari. Hic itaque cum aliquando peccat, partim puniri partimque dimitti suam sibi culpam desiderat. Hic namque illud habet verecundiae genus quae partim coram Deo, partimque est coram hominibus.
 
 ### CAPUT CXXXIX. De tribus verecundiae generibus.
 
 
-[0683A] {#pl.159.0683a}
+[683A] {#pl.159.683a}
 CAPUT CXXXIX. De tribus verecundiae generibus.
 
 
-[0683B] {#pl.159.0683b}
+[683B] {#pl.159.683b}
 Tria etenim sunt verecundiae genera, quae et ipsa 675 operantur exterius diversa. Alia namque est coram Deo tantum, alia vero tantum coram hominibus, alia autem partim coram Deo et partim coram hominibus. Verecundia namque 676 coram Deo tantum est, cum quia tales sumus quales non esse decet erubescimus, nostraque peccata, si non aliis obessent, coram hominibus fateremur. Verecundia vero coram hominibus tantum est, cum quia agnoscimus quales non esse debemus, erubescimus et verecundamur 677 , nostraque delicta etiam uni detegere per confessionem erubescimus. Verecundia autem partim coram Deo, partimque coram hominibus est, ut cum nec ita de nostris peccatis coram Deo erubescimus, ut ea etiam coram hominibus fateri velimus; nec ita rursus coram hominibus, ut ea vel uni per confessionem detegere erubescamus. Quae itaque verecundia est tantum coram hominibus est bona; quae vero partim coram Deo est, partim coram hominibus, est melior; quae autem coram Deo tantum est, optima est. Haec enim postrema, ut dictum est, si non obesset aliis, suam homines confiteri culpam coram omnibus faceret. Media vero, nec ita est perfecta ut coram omnibus velit, nec ita est perfecta ut salutem 678 coram uno per confessionem suam erubescat culpam fateri. Prima autem etiam coram uno erubescit culpam fateri, bona tamen est et ipsa, quia licet sub rubore, culpam tamen confitetur vel uni quandoque.
 
 ### CAPUT CXL. De tribus quae notantur in juvene.
 
 
-[0683C] {#pl.159.0683c}
+[683C] {#pl.159.683c}
 CAPUT CXL. De tribus quae notantur in juvene.
 679
 
 
-[0683D] {#pl.159.0683d}
+[683D] {#pl.159.683d}
 In juvene quoque tria notantur 680 , quibus ad probitatem venturus praenoscitur. Haec autem sunt: taciturnitas, corporis continentia, verecundia. Taciturnitas videlicet, ut prius taceat, posterius dicat. Corporis autem continentia, ut non leviter oculos huc illucque reducat, manus pedesve ne moveat, sed omnia corporis sui membra decenter contineat. Verecundia vero, ut erubescat coram hominibus cum quid vetitum agit 681 , totusque rubore suffusus ostendat quia erubescit. Ad haec itaque tria juvenis quisque nitatur, quia unoquoque eorum ad altiora provehitur. Siquidem tacendo et audiendo sapientium doctrinam, paulatim concipit scientiam. quibusdamque incrementis ad spiritualem vitam per eorum verba pertingit.
 
 ### CAPUT CXLI. Similitudo inter diversa alimenta et praecepta.
 
 
-[0684A] {#pl.159.0684a}
+[684A] {#pl.159.684a}
 CAPUT CXLI. Similitudo inter diversa alimenta et praecepta.
 
 
-[0684B] {#pl.159.0684b}
+[684B] {#pl.159.684b}
 Sicut enim alimentis diversis ad perfectam corporis aetatem, sic praeceptis dissimilibus ad spiritualem perducitur vitam. Ut enim educatur 682 prius simplici lacte matris, de hinc aliquo alio, deinde farinae commisto, postea micis panis, postmodum etiam crustis donec quolibet solido cibo valeat uti. Sic ei primum 683 jubetur in Deum credere, dehinc eum diligere, deinde timere, postea bene operari, postmodum etiam adversa pati 684 , quousque sibi praeceptum quodlibet secure possit injungi.
 
 ### CAPUT CXLII. Exemplum novi vasis semel imbuti.
@@ -1048,21 +1047,21 @@ Quia spirituali doctrina semel ad plenum imbutus, novo vasi similis esse videtur
 ### CAPUT CXLIII. Exemplum cultri.
 
 
-[0684C] {#pl.159.0684c}
+[684C] {#pl.159.684c}
 CAPUT CXLIII. Exemplum cultri.
 Utque qui proprio caret cultro, merito esurit, si alieno incidere 686 nolit, et iste propria carens scientia jure spirituali fame deperit, cum aliena nolit tacendo scientia uti. Tacendo igitur sapientium verbis attendat, ut ad scientiam spiritualis vitae doctrina eorum pertingat. Continendo autem corporis membra, ut supra dictum est, in melius proficit, quia mentem hoc modo stabiliorem et placidam reddit. Mens vero stabilis et placida exterius verba reddit et ipsa.
 
 ### CAPUT CXLIV. Exemplum de aqua quieta et solis radiis.
 
 
-[0685A] {#pl.159.0685a}
+[685A] {#pl.159.685a}
 CAPUT CXLIV. Exemplum de aqua quieta et solis radiis.
 Ut enim aqua quieta, cum ex una parte solis suscipit radium, ex altera quietum et ipsum aliquo in pariete reddit, sic mens pacata suscipiens aure cujuspiam verbum, ore remittit et ipsum pacatum. Ut vero aqua commota, radium commotum, sic et mens turbata verbum reddit turbatum, sed et omnem exterius actum. Ut ergo ad quietem mentis, et oris, et operis sibi proficiat juvenis, quaeque membra decenter contineat. Erubescendo autem, sicut et dictum est, in melius proficit, quia verecundia poenitentiam parit, cujus alia quidem sicca alia vero humida est.
 
 ### CAPUT CXLV. De poenitentia sicca et humida.
 
 
-[0685B] {#pl.159.0685b}
+[685B] {#pl.159.685b}
 CAPUT CXLV. De poenitentia sicca et humida.
 Sicca namque poenitentia est, cum aliquem quidem sui peccati poenitet, sed humore pietatis suique ipsius compunctione caret. Humida vero est, cum habet utrumque, suumque luget peccatum magna cordis contritione. Ut ad hanc ergo proficiat 687 poenitentiam, non juvenis tantum, verum etiam omnis homo erubescat, cum quid agit illicitum.
 
@@ -1073,7 +1072,7 @@ Est autem sciendum, si quem magni 688 alicujus poenitet criminis, sibi esse agen
 ### CAPUT CXLVII. De detractione.
 
 
-[0685C] {#pl.159.0685c}
+[685C] {#pl.159.685c}
 CAPUT CXLVII. De detractione.
 Detractionis vitium, quod maxime ex otiositate solet nasci, multum est cavendum, quia perniciosum est malum. Unde beatus Clemens inter caetera quae ab ore beati Petri se didicisse fatetur, hoc modo scribit.
 
@@ -1081,17 +1080,17 @@ Detractionis vitium, quod maxime ex otiositate solet nasci, multum est cavendum,
 CAPUT CXLVIII. De tribus homicidii generibus.
 
 
-[0685D] {#pl.159.0685d}
+[685D] {#pl.159.685d}
 Tria sunt genera homicidii, quae pari poena plectuntur: interfectio fratrum, detractio, odium. De qua etiam Paulus dicit: Si comeditis, et invicem mordetis, videte ne ab invicem consumamini (Gal. V, 15). Comedit namque alter alterum, et quasi morsum in eo facit, quotiescunque aliquis aliquem male loquendo viliorem efficit. Unde necesse est ut ab invicem consumantur, poenis videlicet gehennalibus detrusi miserrime puniantur. Sic igitur is qui alterum detrahendo comedit, consumitur ab eo quem morsibus detractionis consumere gestit. Nam cum ejus vitam per detractionem dilacerat 689 , semetipsum ante justum judicem Deum condemnat. Sicque plerumque contingit ut is qui alteri derogat, nisi resipiscat, coram Deo in damnationem cadat; quamvis ille cui detrahitur, nihil laesionis ex ipsa detractione sentiat. Quid autem detractio operetur, vel quid sit inquiramus, et inquirendo, quod Dominus dederit, breviter dicamus, non ideo quod nesciatur, sed idcirco ut quod scitur melius teneatur.
 
 ### CAPUT CXLIX. Exemplum ignis, et venti, et humanae mentis.
 
 
-[0686A] {#pl.159.0686a}
+[686A] {#pl.159.686a}
 CAPUT CXLIX. Exemplum ignis, et venti, et humanae mentis.
 
 
-[0686B] {#pl.159.0686b}
+[686B] {#pl.159.686b}
 Solet enim contingere ut ignis in aliqua materia aliquando paululum ardeat; et [si] vento impellitur, ad majorem ardorem crescat. Taliter et mens 690 humana salubri admonitione pulsata ad opus agendum, post suggestionem ocius surgit 691 ad quod prius surgere neglexerat. Sicque ut ignis vento movetur, sic mens a 692 torporis desidia 693 admonitione excitatur.
 
 ### CAPUT CL. Detractionis descriptio.
@@ -1101,58 +1100,58 @@ Detractio itaque est quotiescunque quis aliquid ea intentione de aliquo dicit un
 ### CAPUT CLI. Commendatio charitatis.
 
 
-[0686C] {#pl.159.0686c}
+[686C] {#pl.159.686c}
 CAPUT CLI. Commendatio charitatis.
 
 
-[0686D] {#pl.159.0686d}
+[686D] {#pl.159.686d}
 Tollit enim charitatem, sine qua impossibile est quempiam Deo placere (Hebr. XI, 6). Qui enim non diligit, manet in morte (I Joan. III, 14). Plus namque peccat qui amorem proximi a corde alterius minuit, quam qui victum ab ore pauperis rapit. Nam sicut anima pretiosior est quam corpus, sic gravius est animae victum auferre quam corporis. Victus vero animae est amor Dei et proximi; Qui enim diligit proximum, legem implevit (Rom. XIII, 8). Qui igitur dilectionem, qua debet anima sustentari, tollit, quantum in se est, animam occidit. Propterea cavendum est ne quisquam aliquid sinistrum de aliquo loqui praesumat, nisi propter emendationem ejus hoc faciat. Nam praelato aut illi quem puto posse consulere peccanti et vitiorum vulnera mederi, debeo alterius malefacta propter emendationem detegere, quae per meipsum nequeo emendare. Et ne alius corrumpatur ipsius offensione, compendiose etiam possum eum monere, ne tali jungatur singulari aliqua familiaritate; aliter vero, nullo modo de aliquo quidquam adversi loqui debeo.
 
 ### CAPUT CLII. Quid noceat detractio et quid prosit bonum audire.
 
 
-[0687B] {#pl.159.0687b}
+[687B] {#pl.159.687b}
 CAPUT CLII. Quid noceat detractio et quid prosit bonum audire.
 Caeterum sicut 697 nocet multis de quolibet malum dicere, sic pluribus solet prodesse de aliis bona audire. Nam cum bona de aliquo referuntur, hi qui boni sunt ejus facta aemulantur; eoque propensius in sua bonitate perseverare nituntur, quo alii ejusdem bonitatis sectatores laudantur. Si autem poenitentes fuerint, tanto studiosius suam poenitentiam, ut boni efficiantur, peragunt, quanto gloriosiores 698 bonos esse malis sedula relatione percipiunt. Porro si mali fuerint, erubescunt, cum de aliis bona referri audiant, a quibus semetipsos vacuos esse considerant; tantoque facilius ad poenitentiam revocantur, quanto plures, et forte debiliores se bona operari eis referuntur. Sit igitur omni Christiano in sedula consuetudine semper bona de aliis aestimare, bona loqui, nihil mali credere nihilque proferre.
 
 ### CAPUT CLIII. De scientia, voluntate et usu.
 
 
-[0687C] {#pl.159.0687c}
+[687C] {#pl.159.687c}
 CAPUT CLIII. De scientia, voluntate et usu.
 Cum in omnibus 699 actionibus nostris summopere. quaerendum sit 700 ut boni simus, alioquin beati esse non poterimus, quaerendum etiam est quibus potius utendum sit ut boni efficiamur. Tria itaque mihi esse videntur quae necessaria sunt volenti effici bonus, scilicet scientia, voluntas et usus. Nam nisi quis habeat scientiam bonum faciendi, nequaquam bonum, unde salutem consequatur, operari poterit. Et si habet scientiam, sed voluntatem operandi non habuerit, bonus nullo modo erit 701 . Quod si boni agnitionem et voluntatem operandi obtinuerit, nec tamen ejus usum opere compleverit, cum possit, bonus nequaquam erit.
 
 ### CAPUT CLIV. Exemplum citharistae.
 
 
-[0687D] {#pl.159.0687d}
+[687D] {#pl.159.687d}
 CAPUT CLIV. Exemplum citharistae.
 
 
-[0688A] {#pl.159.0688a}
+[688A] {#pl.159.688a}
 Ut si is qui citharista esse debuit, citharam non cognovit 702 , qualiter citharoedus? Si etiam instrumentum illud non agnoverit, et si agnoverit, sed tangere illud noluerit, qualiter citharoedus erit? Si autem illud agnoverit, et tetigerit, sed ejus usum habere contempserit, nunquam propter cognitionem et voluntatem, sine usu hujus artis, peritus erit. Taliter namque, licet quis habeat scientiam bene vivendi et voluntatem, nequaquam bonus erit, nisi etiam boni operis usum tenuerit juxta suam possibilitatem.
 
 ### CAPUT CLV. Similitudo inter desides et peccantes .
 CAPUT CLV. Similitudo inter desides et peccantes .
 
 
-[0688B] {#pl.159.0688b}
+[688B] {#pl.159.688b}
 Sunt autem quidam sanctarum Scripturarum ignari, et dum aliquid de eis quod possent ad aedificationem sui retinere, audiunt, contemnendo dicunt 703 : « Ad quid istud tantillum tenebo? Non ex re tam parva sapiens ero; cur ergo mihi laborem imponam? » Dicunt: « Jam quiescam, vivam ut potero, quia frustra sapientiae amplius studebo; non enim omnes peribunt qui sapientes non sunt. » Haec et his similia piger et insipiens sibimet proponit nec percipit quia antiquus hostis ad interitum ejus talia 704 sibi suggerit, quatenus in omni vita sua nulli intendat utilitati, sed in negligentia et torpore semper vivat et pereat. Amplius quoque: « Satis 705 , inquit, sunt sapientes in mundo, satis scriptores, satis qui habent peritiam artium, non est opus ut ego me dicendo fatigem. Praeterea pueritiam jam exui, jam senectuti appropinquo, nec jam possem 706 ad magnum scientiae fructum venire, si modo inciperem laborare. » Sic secum piger tractat, et in sui torporis desidia perseverat. Simili etiam modo nonnunquam peccator irretitur ne ad bonae operationis exercitium aliquando exsurgat. Solet enim contingere ut is qui luxuriae inquinamento foedatur, interdum semetipsum cognoscat, et facti sui poeniteat; sed cum iterum tentatio advenerit, et locus peccandi affuerit, dicit: « Quare istam voluptatem perderem? Satis etiam hanc admittere potero, sicut et multas alias feci; et in futuro cum satiatus fuero, omnia in simul confitebor, et sic bonus efficiar. Satiabor igitur, donec Deo de omnibus 707 satisfaciam; et tunc tantum jejunabo, tunc tot afflictionibus, tot verberibus corpus meum castigabo, tantum eleemosynis et parcimoniae 708 studebo, ut in me nihil remaneat dignum supplicio. Cum enim adhuc illa et illa in me restant sine confessione, cur me ab hac sola compescerem delectatione? » Talia nonnulli interdum sibimet ipsis prave consulunt; nec miseri attendunt quanta erroris caligine interius obtenebrentur. Nam quanto sunt peccatis obligati majoribus, ac bonitate pauperiores, tanto deberent esse ad omne delectamentum diabolicae suggestionis excutiendum ardentiores. Sicut enim virtus virtuti accumulata prodest, sic vitium appositum vitio obest. Quisquis ergo hodie quidquam boni operari 709 potest, nullatenus hoc procrastinare debet. Unde Salomon: Quodcunque potest manus tua facere, instanter operare, quia nec opus, nec ratio, nec sapientia, nec scientia est apud inferos (Eccle. IX, 10).
 
 ### CAPUT CLVI. Similitudo inter pauperes, stultos et negligentes.
 
 
-[0689A] {#pl.159.0689a}
+[689A] {#pl.159.689a}
 CAPUT CLVI. Similitudo inter pauperes, stultos et negligentes.
 
 
-[0689B] {#pl.159.0689b}
+[689B] {#pl.159.689b}
 Verum hujusmodi homines ita in peccando negligentes imitantur etiam pauperes insipientes. Siquidem pauper insipiens, cum obolum acquirit, aut aliud quid parvi munusculi, dicit: « Ad quid illud tantillum servarem? Non propter hoc dives ero. Expendam itaque hoc in pomis, aut nucibus, aut qualibet alia re mihi delectabili. Non enim istud custodiendo sollicitus volo haberi. » Sic stolidus, dum parvipendit modica, nunquam proficit ad majora. Sapiens autem pauper parva quae nanciscitur, custodit, et quo minus se habere considerat, eo magis nacta retinere desiderat, quatenus ex parvulorum congerie ad majora queat quandoque pertingere 710 . Sic nimirum is qui se pauperem scientiae ac bonitatis sentit debet facere, si ad aliquem effectum scientiae ac bonitatis velit pervenire. Nam sicut plura grana massam, et guttae flumen, et multi nummi divitem faciunt; sic multae scientiarum sententiae 711 sapientem, et plures bonitatis actiones, bonum quemlibet efficiunt.
 
 ### CAPUT CLVII. De scientia et tribus partibus ejus.
 
 
-[0689C] {#pl.159.0689c}
+[689C] {#pl.159.689c}
 CAPUT CLVII. De scientia et tribus partibus ejus.
 Cum igitur scientia sit necessaria ut 712 bonus quis efficiatur, et manifestum sit nullum eam posse comprehendere, qui minimas ejus partes negligit colligere (nisi forte quis subito illuminetur, sicut apostoli et prophetae), quaerendum est quomodo per gratiam Dei illam valeamus acquirere? Tribus itaque causis videtur mihi illam posse adipisci, doctrina scilicet, experimento et ratione.
 
@@ -1160,65 +1159,65 @@ Cum igitur scientia sit necessaria ut 712 bonus quis efficiatur, et manifestum s
 CAPUT CLVIII. De doctrina.
 
 
-[0689D] {#pl.159.0689d}
+[689D] {#pl.159.689d}
 Per doctrinam quippe, quae capitur lectione et sermocinatione, scientia acquiritur. Quia cum quis legit 713 , aut legentem sive loquentem audit, ad hoc ut eorum quae leguntur sive referuntur scientiam habeat, intendit.
 
 ### CAPUT CLIX. De experimento et ratione.
 
 
-[0690A] {#pl.159.0690a}
+[690A] {#pl.159.690a}
 CAPUT CLIX. De experimento et ratione.
 Experimento vero acquiritur scientia, cum rei quam aliquis probavit, certam habet notitiam. Ex ratione 714 quoque percipitur, cum per naturalem mentis discretionem in illis quae facienda sive omittenda sunt, quis solidatur. Scientia igitur his tribus rebus acquiritur. Sed quia inflat, nisi eam charitas aedificet, nihil prorsus proficit absque voluntate bonitatis. Voluntas itaque bona est, quae Dei voluntati subjecta est; quae tunc voluntati Dei subjecta est, quando id vult quod Deus vult eam velle debere; et tunc justa sive recta dicitur, quando id quod Deus vult eam velle debere, amplectitur.
 
 ### CAPUT CLX. Quod non semper debemus velle quod Deus vult.
 
 
-[0690B] {#pl.159.0690b}
+[690B] {#pl.159.690b}
 CAPUT CLX. Quod non semper debemus velle quod Deus vult.
 Non enim semper velle debemus quod Deus vult, sed quod Deus 715 vult nos velle debere. Voluit enim Deus beatum Martinum ab hac vita tollere; sed si ejus discipuli hoc tunc voluissent, crudeles utique exstitissent. At noluerunt quod Deus voluit, sed voluerunt quod Deus voluit eos velle debere, et vitam 716 justitiae tenuere. Qui ergo cum scientia voluntatem bene operandi portat, maxima ex parte bonitati appropinquat. Unde sciendum est quia quicunque bonam voluntatem habere desiderat, necesse est ut a vanitate sese alienare studeat. Nam sicut una operatio aliam a se diversam operationem excludit, sic cogitatio cogitationem expellit, et voluntas nihilominus voluntatem repellit. Cum enim manu scribo, non agrum semino; deinde etiam cum seminavero, scriptionem excludo. Sic utique cum et ipse 717 inane quid cogito, non interim utilitatem penso; et cum postea utile quid pensavero, inanitatem expello 718 . His igitur quae diximus de scientia et voluntate transcursis, videamus etiam quam sit necessarius usus bonae operationis.
 
 ### CAPUT CLXI. De usu.
 
 
-[0690C] {#pl.159.0690c}
+[690C] {#pl.159.690c}
 CAPUT CLXI. De usu.
 
 
-[0690D] {#pl.159.0690d}
+[690D] {#pl.159.690d}
 Quippe sicut corpus humanum sine frequenti ciborum usu nequit subsistere, sic anima absque virtutum frequentatione non potest vivere. Qui ergo ad effectum bonitatis venire desiderat, necesse est ut cum scientia et voluntate etiam ipsum usum habeat.
 
 ### CAPUT CLXII. Quod bonus homo de omnibus sibi bonum faciat.
 
 
-[0691A] {#pl.159.0691a}
+[691A] {#pl.159.691a}
 CAPUT CLXII. Quod bonus 719 homo de omnibus sibi bonum faciat.
 Bonus homo de omnibus bonis et malis 720 utilitatem sibi acquirit. Siquidem, cum aliquid boni de homine bono vel malo audit, gaudet et Deo inde gratias agit: quod dum facit, mercedem a Deo bonae voluntatis accipit, ac si cooperator fuisset ejusdem operis. Malum autem si audierit, dolet quod sibi in mercedem reputatur 721 , quasi ejusdem mali destructor fuisset vel diminutor. Sed dicit aliquis: « De bono et prosperitate inimici mei nequeo gratulari, neque de damno ejus contristari; quod si ore confiteor, me condemno, corde etenim mentior »
 
 ### CAPUT CLXIII. Ratio quomodo inimici diligi possint.
 
 
-[0691B] {#pl.159.0691b}
+[691B] {#pl.159.691b}
 CAPUT CLXIII. Ratio quomodo inimici diligi possint.
 Ad hoc considerandum est qualiter is qui in bono proficere desiderat, sibi ipse vim inferre debet ut proficere valeat. Licet carnalis appetitus 722 meus damnum inimici mei appetat, non tamen hoc ore profiteri debeo 723 , sed potius damnum ejus plangere, et contra appetitum carnis meae, illius prosperitati favere; illius damnum 724 solum verbis, si corde simul nequeo, demonstrare mihi displicere, Nam si rationem consideramus, rectius agimus quando Deo obedimus, quam faciamus quando carnali voluptati consentimus. Praeceptum etenim Domini est ut inimicos diligamus. Si ergo eos affectuose diligere nequeo, quoniam carnalitatem meam ad amorem eorum adhuc flectere non valeo, tamen velle debeo eos me posse amare; et, donec valeam hoc agere, verbum quod potestati meae subjacet, bonum et non malum de illis promulgare. Cumque hoc ago, non mentior quando dico me illos diligere, quoniam velle adjacet mihi, perficere autem non habeo (Rom. VII, 18). Condelector tamen Dominico praecepto, secundum rationem spiritus mei, ut eos diligam, quamvis corruptibilitas carnis meae repugnet. Jam enim non operor ego illud, sed quod regnat in me peccatum (ibid. 20). Aliud enim est sentire, aliud consentire. Malus vero homo e contrario sibi de bonis omnibus et malis 725 peccatum accumulat, cum bonis omnibus invideat, malis vero favorem exhibeat. Hujus finis interius, mors et tribulatio, justi autem finis est Christus, vita et exsultatio.
 
 ### CAPUT CLXIV. De intellectu, amore et usu.
 
 
-[0691D] {#pl.159.0691d}
+[691D] {#pl.159.691d}
 CAPUT CLXIV. De intellectu, amore et usu.
 Tribus modis sentitur Deus, videlicet intellectu, amore et usu. Per intellectum sapimus, per amorem justificamur, per usum beatificamur. In quantum quis Deum intelligit, sapiens est; in quantum vero amat, justus; verum in quantum utitur, beatus. Quando 726 quod rectum est videmus, Deum per intellectum mentis sentimus, quandoquidem quaecunque rectitudo est ab illo est.
 
 ### CAPUT CLXV. Similitudo inter Deum et solem.
 
 
-[0692A] {#pl.159.0692a}
+[692A] {#pl.159.692a}
 CAPUT CLXV. Similitudo inter Deum et solem.
 Sicut enim ex splendore solis ipsum solem sentimus, antequam illum perspicue videamus, sic ex mentis nostrae speculatione Deum sentimus, quando verum quid ex ipsa veritatis luce perspicimus; sicque illum intelligendo et amando, per fidem et spem ad praesens sentimus. In futuro autem, jam per speciem 727 sentimus, quia videbimus eum sicuti est (II Joan. III, 2); non tamen eum omnes aequaliter videbunt, nec ejus amore omnes aequaliter calebunt.
 
 ### CAPUT CLXVI. Similitudo inter ignem et Dei amorem.
 
 
-[0692B] {#pl.159.0692b}
+[692B] {#pl.159.692b}
 CAPUT CLXVI. Similitudo inter ignem et Dei amorem.
 Sicut enim diverso modo lignum et ferrum ignis ardore calent, sic coelestes spiritus et beatorum animae inaequaliter Dei amore fervent.
 
@@ -1229,104 +1228,104 @@ Nunc autem videmus eum in aenigmate (I Cor. XIII, 12), et quasi in pictura ea qu
 ### CAPUT CLXVIII. De quatuor modis praecipiendi et totidem obediendi.
 
 
-[0692C] {#pl.159.0692c}
+[692C] {#pl.159.692c}
 CAPUT CLXVIII. De quatuor modis praecipiendi et totidem obediendi.
 Aliquando bene praecipitur 729 , et bene obeditur; et e contra interdum male praecipitur, et male obtemperatur; aliquando bene praecipitur, et male obeditur; aliquando male praecipitur, et bene obeditur. Bona est praeceptio, et bona est obeditio, cum praecipitur ne castitatem quis violet, et servatur 730 . Mala est jussio, et mala obeditio, si jubetur furari, vel hujusmodi, et fiat. Bonum est praecipere, et nalum obedire, ut si, verbi gratia, aliquis captivetur, et ad capitis plectionem veniatur, ne fugiat, ligatur. Huic autem si forte aliquis dicat: « Fuge, pro te in vinculis istis me ponam, poenam pro te excipiam 731 . » Bona quidem talis praeceptio, quia ex perfecta charitate descendit; sed mala ad hoc concessio, quia prorsus obviat charitati. Nam ubi dictum est: Alter alterius onera portare (Galat. VI, 2), non dictum est, onera imponite. Mala est jussio, et bona obeditio, ut si quis poma cedrina, vel quippiam aliud, quod sine periculo haberi non posset, quis praelatus sibi afferri praeciperet. Unde David aquam de cisterna sibi afferri praecepit; quae quia in periculo suorum allata est, poenituit praecepti, noluitque eam bibere, sed eam Domino libavit
 
 ### CAPUT CLXIX. De timore, commodo et amore.
 
 
-[0693A] {#pl.159.0693a}
+[693A] {#pl.159.693a}
 CAPUT CLXIX. De timore, commodo et amore.
 Deo quidem tribus de causis homines serviunt, videlicet timore, commodo et amore. Sunt namque nonnulli qui si poenas inferni non esse scirent, pro nulla repromissione aeternorum bonorum a suis voluptatibus cessarent 732 . Qui, licet poenas illorum qui Deum minime verentur, evadant, non tamen plenam retributionem invenient. Alii autem Deo serviunt, ut magnum inde habeant commodum sive in praesenti vita, sive et in hac 733 et in futura, Quibus, si Deus voluerit, ex quadam ratione poterit dicere: « Gratia commodi vestri, mandata mea servastis, non quia pure me diligebatis, sed quoniam a me lucrari volebatis. » Sicut hi qui regi serviunt, non regem 734 multi, sed donaria diligunt regis. Alius est qui vere Deum diligit, et solo amore ejus praecepta ejus custodit. Iste profecto legaliter servit, et bonam perfectamque mercedem sibi acquirit. Igitur, sicut Deo ille nihil praeposuit, sic illi Deus justa recompensatione reddere debet seipsum, qui rebus omnibus excellit.
 
 ### CAPUT CLXX. De ratione, voluntate et appetitu.
 
 
-[0693C] {#pl.159.0693c}
+[693C] {#pl.159.693c}
 CAPUT CLXX. De ratione, voluntate et appetitu.
 In anima tres sunt naturae, videlicet ratio, voluntas et appetitus. Ratione assimilatur angelis, appetitu brutis animalibus, voluntate 735 utrisque. Voluntas inter rationem et appetitum media est; aliquando enim ad rationem, aliquando ad appetitum se habet. Sed quando ad rationem se convertit, quia ea quae sunt rationabilia et spiritualia sapit, dicitur homo rationalis et spiritualis. Quando vero ad appetitum se tenet, quia ea sapit quae sunt carnalia et irrationabilium animalium, dicitur homo carnalis sive animalis. Unde scriptum est: Animalis homo non percipit ea quae Dei sunt. Spiritualis autem dijudicat omnia, et ipse a nemine judicatur (I Cor. II, 14). Cum itaque juxta hoc quod voluntas se habet, dicitur homo carnalis sive spiritualis, sciendum est quod interdum quaedam sentiuntur in carne, quibus voluntas minime consentit.
 
 ### CAPUT CLXXI. De suggestione, delectatione et consensu.
 
 
-[0693D] {#pl.159.0693d}
+[693D] {#pl.159.693d}
 CAPUT CLXXI. De suggestione, delectatione et consensu.
 
 
-[0694A] {#pl.159.0694a}
+[694A] {#pl.159.694a}
 Tres namque delectationes sunt: una quae sentitur in carne praeter voluntatem, quae vocatur suggestio. Alia quae sentitur in voluntate cogitationis 736 , non tamen in voluntate actionis, quae dicitur delectatio. Tertia quae sentitur cum voluntate operandi 737 , et nominatur consensus. Sed illam quae nominatur suggestio, nulla poena comitatur. Nam ubi non est consensus voluntatis, nulla sequitur poena delectationis. Unde Apostolus: Nihil damnationis est his qui sunt in Christo Jesu, qui non secundum carnem ambulant (Rom. VIII, 1). Et alibi: Condelector legi Dei secundum interiorem hominem. Video autem aliam legem in membris meis, repugnantem legi mentis meae, et captivum me ducentem in lege peccati, quae est in membris meis (Rom. VII,22). Interiorem hominem vocat ipsam rationem; legem membrorum, delectationem sine voluntate; legem Dei, observationem mandatorum ejus, quae et lex mentis dicitur, quia mente servatur; legem autem peccati, quam prius legem membrorum nominaverat.
 
 ### CAPUT CLXXII. De nominibus animae.
 
 
-[0694B] {#pl.159.0694b}
+[694B] {#pl.159.694b}
 CAPUT CLXXII. De nominibus animae.
 Nota quod plura sunt nomina animae. Vocatur enim aliquando spiritus, mens, animus, ratio, intellectus, interior homo. Dicitur etiam anima vegetabilis, sensibilis, rationalis. Sed cum plura nomina habeat, ad illa adhuc redeamus de quibus sermo fuit prius. Quia voluntas in illis aut recte se habebit, et erit legitima; aut illa deserendo, fornicatrix, vilis et abjecta. Namque si voluntas, quae est media inter rationem et appetitum rationi concordaverit, legitime vivit; si vero appetitui, fornicatrix erit. Est ergo ratio sive spiritus, quasi vir; voluntas, ut sponsa; appetitus carnis, quasi adulter. Non igitur ei voluntas in aliquo consentiat; scriptum est enim: Concupiscentia, cum conceperit, parit peccatum; cum consummatum fuerit, generat mortem (Jacob. I, 15).
 
 ### CAPUT CLXXIII. De sordido exemplum.
 
 
-[0694C] {#pl.159.0694c}
+[694C] {#pl.159.694c}
 CAPUT CLXXIII. De sordido exemplum.
 Quemadmodum si sordidus aliquis et omni fetore plenus occurreret alicui dicens se cum eo velle consiliari, non deberet mundus subsistere 738 , sic nec voluntas appetitui carnali acquiescere.
 
 ### CAPUT CLXXIV. De quadrato lapide.
 
 
-[0694D] {#pl.159.0694d}
+[694D] {#pl.159.694d}
 CAPUT CLXXIV. De quadrato lapide.
 Quadratus lapis sex aequalia habet latera, in quod horum ceciderit, firmiter jacebit; sic providendum est viro justo, ut in suo persistat proposito. Hujus autem latera sex haec sunt: prosperitas, adversitas, sui, libertas, subjectio, in secreto esse, et in publico; in quibus singulis, si a diabolo impulsetur, stet, nec a proposito moveatur.
 
 ### CAPUT CLXXV. De peccato.
 
 
-[0695A] {#pl.159.0695a}
+[695A] {#pl.159.695a}
 CAPUT CLXXV. De peccato.
 De peccato tribus modis loquimur. Secundum naturam, id est districtam justitiam, ut illud: Qui dixerit fratri suo, fatue, reus erit gehennae ignis (Matth. V, 22). Secundum gratiam, ut: Quacunque hora ingemuerit peccator, peccatum suum remittetur ei (Ezech. XVIII). Et: Convertimini ad me, dicit Dominus, et ego convertar ad vos (Zach. I, 3). Secundum disciplinam, ut cum praecipitur homini tantum vel tantum poenitere. Disciplina est sub gratia, quia nullus poenitere vel satisfacere posset nisi gratia praeveniret.
 
 ### CAUUT CLXXVI. De similitudine cerae.
 
 
-[0695B] {#pl.159.0695b}
+[695B] {#pl.159.695b}
 CAUUT CLXXVI. De similitudine cerae.
 Videas hominem 739 in vanitate ab infantia usque ad profundam senectutem conversatum, sola terrena sapientem, et in his penitus obduratum. Cum hoc age de spiritualibus, huic de subtilitate divinae contemplationis loquere, hunc secreta rimari coelestia doce, et prospicies eum nequaquam posse haec videre 740 . Nec mirum, indurata est cera, in istis aetatem nutrivit, aliena ab istis sequi didicit. E contra consideres puerum aetate et scientia tenerum, nec bonum, nec malum discernere valentem, nec te quidem intelligere de hujusmodi disserentem. Nec quidem mirum. Mollis enim est cera, et quasi liquens, nec imaginem sigilli quoquomodo recipiens. Medius horum adolescens et juvenis est, ex teneritudine atque duritia quasi ex senectute et pueritia congrue temperatus. Si ergo hunc instruxeris, ad quemcunque utilitatis profectum voles, sive honentatis, apte informare valebis.
 
 ### CAPUT CLXXVII. De conatu diaboli contra novitium.
 
 
-[0695C] {#pl.159.0695c}
+[695C] {#pl.159.695c}
 CAPUT CLXXVII. De conatu diaboli contra novitium.
 Cum diabolus nequit monachum obruere vitae quam professus est odio, nititur 741 eum conversationis in qua est subruere, fastidio. Et licet illi monachicum propositum 742 tenendum quasi concedat, tamen hoc quia sub talibus, aut etiam inter tales, aut in tali loco incepit 743 , illum stultum nimis imprudentemque multimodis versutiis arguere non cessat. Ut dum illi persuadet incoepto Dei beneficio ingratum existere, justo Dei judicio nec ad 744 meliora proficiat, nec quod accepit diu teneat 745 , aut in eo utiliter persistat. Quippe dum incessanter laboriosis cogitationibus de mutando, aut si mutari non valet, saltem de improbando proposito meditatur, nunquam interim ad finem perfectionis tendere conatur. Nam quoniam illi 746 fundamentum quod posuit displicet, nullatenus illi structuram bonae 747 vitae superaedificare libet. Unde fit ut 748 quemadmodum arbuscula, si saepe transplantetur, aut nuper plantata in eodem loco, crebra convulsione 749 inquietetur, nequaquam radicare valens, ariditatem cito attrahit nec ad aliquam fructus fertilitatem pervenit: sic infelix monachus, si saepius de loco ad locum proprio appetitu movetur 750 , aut in uno permanens, frequenter ejus odio concutitur.
 
 ### CAPUT CLXXVIII, De pueris plantae comparatis.
 
 
-[0696B] {#pl.159.0696b}
+[696B] {#pl.159.696b}
 CAPUT CLXXVIII, De pueris plantae comparatis.
 Dic, quaeso, si plantam arboris in horto tuo plantares, et mox illam ex omni parte ita concluderes ut ramos suos nullatenus extendere posset, cum eam post annos excluderes, qualis arbor inde prodiret 751 ? Profecto inutilis arbor, rugosa et gibbis plena, ramis suis incurvis perplexa. Hoc utique facitis, o vos puerorum magistri, de pueris vestris, qui plantati sunt per oblationem in Ecclesiae horto, ut crescant 752 et fructificent Deo. Vos autem in tantum terroribus, minis et verberibus undique illos coarctatis, ut nulla penitus liceat sibi libertate potiri. Itaque indiscrete oppressi, pravas et spinarum more perplexas cogitationes infra se congerunt, fovent et nutriunt. Unde fit ut quia nihil amoris, nihil pietatis, nihil benevolentiae circa se in nobis sentiunt, nec illi alicujus boni in vobis; sed quidquid est odii, impietatis, malevolentiae, postea spem habeant. Contingit itaque miserabili modo ut sicut corpore crescunt, sic et in eis timor tantum, et invidia, et suspicio omnis mali crescat ex vobis, semper proni et incurvi ad vitia, secum praemeditantes aut quomodo vestras insidias et machinationes valeant evitare, aut deinde saeculo redire.
 
 ### CAPUT CLXXIX. Exemplum de lamina auri.
 
 
-[0696C] {#pl.159.0696c}
+[696C] {#pl.159.696c}
 CAPUT CLXXIX. Exemplum de lamina auri.
 
 
-[0696D] {#pl.159.0696d}
+[696D] {#pl.159.696d}
 Vidistis, quaeso 753 , unquam artificem ex lamina auri vel argenti solis percussionibus 754 imaginem speciosam formasse? Non puto. Quid tunc? Quatenus aptam formam ex lamina formet, nunc eam 755 suo instrumento leviter premit et percutit, et postmodum planat; nunc etiam discreto levamine 756 levius levat et informat. Sic et vos, si pueros vestros cupitis moribus bonis ornatos esse, necesse est ut cum depressionibus verberum, impendatis eis paternae pietatis et mansuetudinis levamen atque subsidium. Tenera quidem teneris 757 , sicut et ipsi teneri sunt, lac scilicet, non solidum cibum praebentes eis necdum ad perfectam aetatem provectis.
 
 ### CAPUT CLXXX. De charitate.
 
 
-[0697A] {#pl.159.0697a}
+[697A] {#pl.159.697a}
 CAPUT CLXXX. De charitate.
 Qui charitatem in corde retinet, hoc unde Deus gratias scit ei, habet 758 ; ille vero ad quem tantummodo habetur, minime 759 . Quas enim gratias mihi debet Deus, si quis me diligit? Amplius: is cui dilectio alterius servit, solius commodi munus perfunctorie 760 suscipit, verbi gratia, beneficium unum, honorem unum, prandium unum, vel quodlibet officii genus in hunc modum; alius vero qui charitatem 761 , quasi commodi munus exhibuit, intransitive sibi retinuit. Charitatis enim 762 officium ab eo qui hoc suscipit, transit. Charitas vero ipsa, quae Deus est, in eo remanet qui eam aliis impendit; bonum autem permanens bono transeunte melius est. Haec igitur considerando profecto perspiciemus magis esse nobis gaudendum si alios diligimus quam si ab aliis diligamur. Nihil mihi debet aliquis, nec ego alicui; ergo charitas est exhibenda, non exigenda.
 
 ### CAPUT CLXXXI. Ex tribus causis omnis res amatur.
 
 
-[0697C] {#pl.159.0697c}
+[697C] {#pl.159.697c}
 CAPUT CLXXXI. Ex tribus causis omnis res amatur.
 Quidquid amatur, aut natura amatur, aut recte, aut spe commodi. Natura enim est 763 ut omne bonum amemus et utile. Rectum vero, ut benefacientem nobis amemus. Spe commodi quandoque res amatur. Alia propter usum, ut mel, eo quod sit bonum et suave, etiam secundum usum. Alia vero secundum effectum, ut absinthium, et nonnulla naturalis potio, quae cum dent sanitatem, nullam tamen in usu praebent suavitatem.
 
@@ -1334,107 +1333,107 @@ Quidquid amatur, aut natura amatur, aut recte, aut spe commodi. Natura enim est 
 CAPUT CLXXXII. Quod tribus modis diligendus sit Deus.
 
 
-[0697D] {#pl.159.0697d}
+[697D] {#pl.159.697d}
 Tribus etiam his modis diligendus est Deus. Natura, quia omnibus et melior et utilior, et ideo plus caeteris est amandus. Rectitudine, quoniam omnia quae habemus praestat nobis, etiam hoc ipsum quod sumus. Et tanto major amare debemus plus nobisipsis, quanto major est ipse qui se pro nobis dedit, et nobis eisdem semetipsum daturus est. Et quoniam ei personaliter non possumus reddere illud (non enim his persona ejus eget), ostendit nobis quibus debeamus vicem reddere, dicens: Mando vobis ut diligatis invicem, sicut dilexi vos (Joan. XV, 17). Et apostolus: Sicut pro nobis Christus animam suam posuit, ita debetis pro fratribus animas ponere (I Joan. III, 16). Diligere igitur debemus nos invicem, tum quia et bruta quaedam animalia hoc faciunt, tum quia unius familiae, scilicet Christi, sumus, et quia in regno ejus singulos sicut nosipsos diligemus, et quia ibi aequaliter ab ipsis diligemur. Indecens enim est si in hoc mundo habuerimus odio quos ibi sumus habituri charissimos. Sciendum est enim quod quicunque ibi aderunt, nobis vicem reddent pro dilectione praesenti. Spe etiam commodi vel renumerationis diligendus est Deus, quoniam immortalitatem et incorruptibilitatem nobis promittit.
 
 ### CAPUT CLXXXIII. De tribus libertatibus.
 
 
-[0698B] {#pl.159.0698b}
+[698B] {#pl.159.698b}
 CAPUT CLXXXIII. De tribus libertatibus.
 Libertatis siquidem modos tres dicimus esse: libertatem videlicet actionis, quam omnes volunt, id est, ut libere facere possint quae volunt. Dicitur etiam libertas intelligentiae, quam non omnes volunt. Est etiam libertas rectae voluntatis, quae semper est bona: hanc paucissimi volunt, id est ut ea velint quae debent. Notandum quod libertas actionis sine libertate bonae voluntatis semper est mala. Verum libertas intelligendi est media, quae bona est, quotiescunque libertati rectae voluntatis adhaeret; mala autem, cum sine illa est. Habet primo quis quantulamcunque libertatem intelligendi, id est scit intelligere quid sibi expedit; velit illam in bono, et sic promerebitur adipisci libertatem intelligendi quidquid expedit, volendi quodcunque debet, agendi quidquid prodest. Sub libertate volendi est libertas arbitrii.
 
 ### CAPUT CLXXXIV. De venatione diaboli.
 
 
-[0698C] {#pl.159.0698c}
+[698C] {#pl.159.698c}
 CAPUT CLXXXIV. De venatione diaboli.
 Diabolus per peccati suggestionem quotidie it ad venandum. Eos vero intra retia sua retinet quos nec dolor pro peccato proprio afficit. Illos autem jam amittere incipit quos pro carnis intemperie lugere jam conspicit. Quosdam autem tertii ordinis, id est sanatos a carnalibus et spiritualibus peccatis, omnino perdit. Primi omnino lugeant, doleant adhuc secundi, tertii vero gaudeant.
 
 ### CAPUT CLXXXV. Quod Deus non horreat peccatum.
 
 
-[0698D] {#pl.159.0698d}
+[698D] {#pl.159.698d}
 CAPUT CLXXXV. Quod Deus non horreat peccatum.
 Horrere dicitur Deus animam peccatricem, non quod horreat peccatum, quod nihil est, sed quia non est ibi debita justitia, quam ibi amaret. Ut dicimus nos horrere domum, in qua nihil est quod amemus, sed hoc et illud improprie. Virtutibus igitur adhaereamus postponendo vitia, et hanc patientiam amplectendo cum jugi exercitio. Patientia etenim, vel quaelibet virtus sine exercitio, quasi plumbea lancea est.
 
 ### CAPUT CLXXXVI. Visio Anselmi de fluvio.
 
 
-[0699A] {#pl.159.0699a}
+[699A] {#pl.159.699a}
 CAPUT CLXXXVI. Visio Anselmi de fluvio.
 Vidit, ut asserere solebat, Anselmus in infirmitate positus, et in exstasi quodammodo extra se raptus, vidit, inquam, fluvium unum rapidum atque praecipitem, in quem confluebant omnium fluxuum purgaturae et quarumcunque terrestrium rerum lavaturae. Videbatur itaque aqua ipsa nimis turbulenta, et immunda et omnium spurcitiarum sorde horrida. Rapiebat igitur in se quidquid attingere poterat, et devolvebat tam viros quam mulieres infra se, divites et inopes simul. Foeda quidem erat aqua, ex ea tamen vivebant, et delectabantur in illa, ut ille asserebat qui eum ducebat. Illo vero ab ipso 764 inquirente quisnam torrens ille esset, vel quid multitudo illa, in eo volutans, praetenderet, adjecit ille praedux Patris nostri, atque ait: « Ne mireris. Torrens mundum significat quo rapiuntur, in cujus illecebrosis spurcitiis involvuntur omnes ipsum amantes. » Et his dictis, inquit.
 
 ### CAPUT CLXXXVII. De vero monachatu.
 
 
-[0699B] {#pl.159.0699b}
+[699B] {#pl.159.699b}
 CAPUT CLXXXVII. De vero monachatu.
 « Visne videre quid sit monachatus verus? » Ad hoc alter: « Volo. » Duxit itaque illum quasi in conspectum cujusdam magni claustri, et admodum spatiosi et speciosi. Et ait: « Circumspice. » Aspexit et ille. Et ecce parietes claustri illius obducti erant argento purissimo. Herba quoque virens in medio erat, et ipsa argentea, mollis quidem, et redolens, et ultra humanum opinionem delectabilis. Haec more alterius herbae sub his qui in ea pausabant leviter flectebatur, et surgentibus illis, ipsa quoque erigebatur 765 . Ut quid immorer? Quidquid est jucunditatis, ibi erat. Cum ergo hic perpetuo habitandum elegisset Anselmus, ductor ejus se ei spopondit, si vellet, veram ostensurum patientiam. Sed quia, ut assolet, interim evigilavit, et promissum et promissi 766 demonstratorem amisit. Has igitur duas visiones, a sancta paternitate et a paterna sanctitate nobis relatas 767 , libenter audiamus, et audiendo devote teneamus, tenendo mente jugiter revolvamus, ut unius horrorem, dum vacat, fugiamus; alterius vero 768 amoenae jucunditati et jucundae amoenitati insistamus, nos qui monachatum tenemus.
 
 ### CAPUT CLXXXVIII. De securitate et pace in religione.
 
 
-[0699D] {#pl.159.0699d}
+[699D] {#pl.159.699d}
 CAPUT CLXXXVIII. De securitate et pace in religione.
 Sicut bubo, dum in caverna cum pullis suis est, laetatur et suo modo bene sibi est, dum vero inter corvos et corniculas seu alias aves, incursatur ac dilaniatur et omnino sibi male est: utpote quem hic rostro male percutit 769 , ille alis in eum irruit, alter vero unguibus discindit, ita et mihi. Quando enim cum monachis, meis scilicet filiis, conversari queo, mihi bene est et grata haec singularis vitae meae consolatio. Quando vero remotus ab illis inter saeculares conversor, hinc inde me variarum causarum incursus dilacerant, et quae non amo saecularia negotia vexant. Male itaque mihi est, quando sic sum, ac tremens pertimesco animae meae dispensum. Hic idem Pater noster quadam vice de trans mare regressum regem Guillelmum Juniorem adiit, et ut Romam ad papam Urbanum pro stola sui archiepiscopatus eundi sibi licentiam daret humiliter et mansuete petiit. At rex, ad nomen Urbani turbatus, dixit se illum pro papa non tenere, nec suae consuetudinis esse ut absque sua electione alicui liceret in regno suo papam nominare. Hinc igitur orta quaedam gravis dissensio est inter regnum et sacerdotium, adeo quidam magna quod et ipse absque 770 assensu regis Anglia exivit 771 et Romam petiit. Ibique aliquandiu cum maximo honore et reverentia, tam ab ipso papa quam ab ipsis Romanis, sublimiter commorans, ac tandem precatu 772 regis ac totius regni Angliam revisens, suae profecto sedi, Deo quidem annuente ac populo favente restitutus est.
 
 ### CAPUT CLXXXIX. Exemplum de lepore.
 
 
-[0700B] {#pl.159.0700b}
+[700B] {#pl.159.700b}
 CAPUT CLXXXIX. Exemplum de lepore.
 
 
-[0700C] {#pl.159.0700c}
+[700C] {#pl.159.700c}
 Discedente autem quadam vice eodem Patre nostro a praedicti curia regis, pueri quos nutriebat leporem sibi occursantem in via canibus insecuti sunt fugientem, etiam intra pedes equi, quem Pater ipse insidebat, subsistentem consecuti 773 sunt. Ille vero sciens miseram bestiolam sic se refugio consuluisse, retentis habenis equum loco fixit, nec cupitum bestiae voluit praesidium denegare. Quam canes circumdantes, et linguis suis hanc grato obsequio 774 hinc inde lingentes, nec de sub 775 equo poterant ejicere, nec in aliquo laedere. Quod videntes, admirati sunt qui aderant. At Pater pius, ubi quosdam aspexit ex militibus ridere, et quasi pro capta bestiola laetitiae frena laxare, solutus in lacrymas, ait: « Ridetis; et huic utique infelici nullus risus, nulla laetitia, hostes ejus circa eam sunt, et ipsa sola de vita sollicita confugit ad nos, praesidium suo modo flagitans. Hoc plane, filii, est similitudo hominis et animae morientis. Nam cum de corpore exit, mox inimici sui, maligni scilicet spiritus, qui eam in corpore degentem per anfractus vitiorum multis modis persecuti sunt, crudeliter adsunt, parati eam 776 rapere, et in mortem aeternam praecipitare. At ista nimis anxia, huc illucque circumspicit, et manum defensionis et auxilii, qua se tueatur, sibi porrigi ineffabili desiderio concupiscit. Daemones autem econtrario rident, et immensa laetitia gaudent, si nullo eam adminiculo fultam invenire queant. » Quibus dictis laxato freno iter arripuit, et bestiam ultra persequi clara voce canibus interdixit. Tunc illa ab omni laesione immunis, exsultans et hilaris praepeti cursu campos silvasque revisit.
 
 ### CAPUT CXC. Exemplum de avicula.
 
 
-[0701A] {#pl.159.0701a}
+[701A] {#pl.159.701a}
 CAPUT CXC. Exemplum de avicula.
 Alia quoque vice respexit puerum quemdam cum avicula in via ludentem, quae pedem filo innexum habebat 777 . Saepe cum laxius ire permittebatur, fuga sibi consulere cupiens, avolare nitebatur. At per filum manu tenens retrahens irretitam aviculam ad se usque dejiciebat, et hoc ingens gaudium pulchrumque spectaculum puero praestabat. Factum est hoc semel et iterum, factum frequentius. Quod Pater benignus aspiciens, aviculae condoluit et ut rupto filo libertati redderetur praecepit. Et ecce filum rumpitur, avisque avolat: puer plorat, Pater exsultat. Et vocatis qui aderant: « considerastis, inquit, jocum pueri? » Et confessis considerasse, ait: « Simili consideratione jocatur diabolus cum hominibus multis, quos irretitos suis laqueis pro sua voluntate in diversa vitiorum impedimenta pertrahit. Sunt enim quidam (ut verbi gratia dicam) avaritiae, seu luxuriae et similium flammis succensi, et ex mala consuetudine illis addicti. His contingit aliquando ut sua facta considerantes fleant, seque amodo e talibus cessaturos ore promittant, et more avis 778 irretitae liberos se volare autument 779 . Sed quia pravo usu irretiti ab hoste tenentur, nolentes in eadem vitia dejiciuntur; fitque hoc saepius, nec omnimode liberantur, nisi magno conatu et gratia Dei 780 funis rumpatur pravae consuetudinis. »
 
 ### CAPUT CXCI. De malitia et foeditate peccati.
 
 
-[0701C] {#pl.159.0701c}
+[701C] {#pl.159.701c}
 CAPUT CXCI. De malitia et foeditate peccati.
 « Si hinc 781 , inquit Anselmus, peccati pudorem, et illinc cernerem inferni horrorem, et necessario uni illorum haberem immergi, prius me in infernum mergerem quam peccatum in me immitterem. Mallem enim purus a peccato et innocens gehennam intrare quam peccati sorde pollutus coelorum regna tenere, cum constet solos malos in inferno torqueri, et solos bonos in coelesti beatitudine foveri.
 
 ### CAPUT CXCII. De verbis defuncti.
 
 
-[0701D] {#pl.159.0701d}
+[701D] {#pl.159.701d}
 CAPUT CXCII. De verbis defuncti.
 
 
-[0702A] {#pl.159.0702a}
+[702A] {#pl.159.702a}
 Verba defuncti Osberni monachi, ad Anselmum in spiritu delata et ab eodem Anselmo postmodum exposita: Ter, inquit ille defunctus, antiquus serpens insurrexit in me, sed Ursarius domini mei liberavit me; haec dicens, evanuit. Benedictus vero Pater noster visionem illam expergefactus a somno ad memoriam revocans ac singula propensius inspiciens, quando et quibus libuit sic eam exposuit: Primo, inquiens, pro peccatis quibus obligatus ante baptismum fuerat, in eum insurrexisse hostem antiquum; secundo, pro peccatis quae fecit post baptismatis sacramentum, ante professionem tertio, pro illis quae fecit post professionem, ante obitum. Sed ter cecidit; peccata enim quibus astrictus fuerat ante baptismum, fide parentum in ipso 782 sacramento delata, diabolus invenit. Illa etiam quae in saeculo vel in monasterio ante professionem commisit, in ipsa professione monastica aeque abolita, serpens ille antiquus reperit. Quae vero post professionem fecit, vera confessione ante obitum monachus ille delevit. Per illum dominum Ursarium designari dixit ordinem angelicum. Sicut enim ursarii ursos, ita angeli spiritus malignos a sua saevitia coercent et opprimunt, ne nobis noceant quantum volunt.
 
 ### CAPUT CXCIII. Similitudo militis
 
 
-[0702B] {#pl.159.0702b}
+[702B] {#pl.159.702b}
 CAPUT CXCIII. Similitudo militis
 
 
-[0702C] {#pl.159.0702c}
+[702C] {#pl.159.702c}
 Sicut miles temporalis armis munitus est temporalibus, sic miles spiritualis debet armis munitus esse spiritualibus. Quaecunque enim militi temporali contra hostem visibilem sunt necessaria, ipsa eadem spiritualiter intellecta, spirituali militi contra hostem invisibilem sunt pernecessaria. Sed quae sunt illa quae temporali militi sunt necessaria? In primis siquidem caballus qui ei adeo est necessarius ut recte dici possit suus fidelissimus socius; cum illo namque et occurrentem aggreditur hostem, et persequitur fugientem, et, cum tempus postulet, fugit persequentem. Deinde frenum additur quo ipse equus regitur; non enim in directum viam teneret, si miles eum freno minime regeret. Apponitur et sella, ipsi militi admodum idonea, quia tunc primum super equum suum decenter ascendere et firmiter poterit sedere, cum viderit eum super se sellam habere. Adduntur etiam et calcaria ad eumdem equum excitandum valde necessaria; saepius namque gressum non moveret si miles eum calcaribus non urgeret, quorum alterum est dextrum, alterum vero sinistrum. Dehinc miles suis induitur armis, quibus ab hostis sui incursu defenditur. Lorica vestitur, ne in aliqua sui corporis parte vulneretur. Galea caput ejus ornatur, ut et ipse inde decoretur, et ejus principale securum habeatur. Scutum praetenditur ut ipse totus inde protegatur. Lancea in manibus tenetur, ut inde hostis adhuc longe semotus transfigatur. Gladio accingitur, unde idem hostis cominus juguletur. Ista itaque omnia militi temporali sunt valde necessaria; nequaquam namque bene armatus esse poterit, si vel unum ex istis, quamlibet minimum, illi defuerit, nec proprie dici poterit miles legitimus, quia adhuc erit imperfectus. Verum ista omnia, ut praediximus, spiritualiter accepta, spirituali militi nihilominus sunt necessaria. Spiritualem vero militem nostrum dicimus hominem interiorem, hic etenim debet omni tempore suo Creatori militare; equus autem militis hujus est corpus ipsius, sicut enim militi equus est neccesarius, sic interiori homini corpus. Nam quemadmodum miles cum equo contra suum adversarium pugnat, sic interior homo cum corpore contra diabolum. Cum corpore namque et occurrentem diabolum expugnat, ejus tentationibus viriliter resistendo, et fugientem cruciat instanter persequendo, et persequentem, cum ratio postulat, deridet prudenter fugiendo. Cum enim homo bene vivere incipit, mox diabolus illum decipere totis viribus satagit; cui si ille non consenserit, sed ejus tentationibus et animo et corpore viriliter restiterit, mox ipsum diabolum devincit; hoc est enim diabolum vincere, ejus suggestionibus fortiter resistere. Qui si etiam in bonis operibus, et animo et corpore instanter perseveraverit, et ipsum quidem diabolum magno persecutionis cruciatu ferit. Tunc etiam miles Christi diabolum persequitur, cum in bene operando perseverantiam amplectitur. Cum vero ipsi diabolo, summa Dei providentia juste disponente omnia, super hominem potestas tribuitur, tunc illum persequi dicitur. Sed plerumque miles Christi ejus ad modicum cedit vesaniae, ut adhuc Domino suo possit fructificare, juxta quod idem Dominus ipse de membris ipsius diaboli suos discipulos admonuit dicens: Si vos persecuti fuerint in una civitate, fugite in aliam (Matth. X, 23). Quod cum miles Christi facit, ipsum diabolum prudenter illudit. Non enim fugit quod eum timeat, sed ut Domino suo adhuc praedam acquirat. Valde itaque est necessarius nostro militi suus equus, id est interiori homini, corpus exterius. Sciendum vero quia proprium est militis praeesse, equi autem subesse; militis imperare, equi obtemperare; nequaquam namque miles contra adversarium decenter pugnare poterit, nisi equus suus sibi subjectus fuerit, et nisi sibi per omnia obedierit; sed quia est animal mutum et non habet intellectum, miles capiti ejus frenum imponit quo eum huc et illuc, cum etiam noluerit, secundum propriam voluntatem flectere possit. Neque enim expedite adversus suum pugnare poterit adversarium, nisi in equo suo habuerit frenum. Nam quomodo ipsi hosti fortiter resisteret, cum sibi proprius equus multoties repugnaret. Decet itaque ut in equo suo habeat frenum, si vult expedite pugnare contra adversarium. Debet autem secundum equi qualitatem freni providere quantitatem. Si enim obedientem equum habuerit et quietum, in eo parvum et suave debet ponere frenum; si vero rebellem et indomitum, magnum in eo et asperum necesse est ut imponat frenum; si autem mediocrem, et in freno debet providere mediocritatem. Similiter si miles Christi vult legitime certare contra diabolum, debet in suo equo habere frenum; frenum autem quo hujusmodi regitur equus, abstinentia dicitur; per abstinentiam namque debet interior homo exterioris lasciviam refrenare, et eum secundum propriam voluntatem huc atque illuc flectere. Nam sine hujusmodi freni regimine nullatenus expedite poterit adversus diabolum pugnare. Sed ipsa abstinentia debet esse discreta; secundum enim corporis sui qualitatem decet ut interior homo provideat abstinentiae quantitatem; alioquin sibi non erit ad ullum adjumentum, imo ad maximum impedimentum. Notandum quoque quia frenum duo lora solet habere, quae miles in sua manu debet tenere, et sic equum suum regere, sed si alterum plus altero traxerit nequaquam ipse equus in directum viam tenere poterit. Ut autem in directum viam teneat, necesse est ut miles utraque lora in directum trahat. Quid itaque per duo lora freni, nisi duo membra abstinentiae debent intelligi; alia namque abstinentia est nimium remissa, alia supra modum districta quae si inaequaliter interior homo exteriori indixerit, id est, si unum plusquam alterum ei injunxerit, nequaquam rectam viam tenere poterit; aut enim propter nimium remissam abstinentiam superbiet, aut propter plurimum districtam deficiet. Restat igitur ut neutram indiscrete corpori suo injungat, sed discretionis manu mediocritatem teneat. Debet autem miles iste super equum suum sellam habere. Ejus sellam credimus esse mansuetudinem; hanc enim debet interior homo super exteriorem ponere, ut super eum firmius sedere et eum decentius possit regere, videlicet ut nullum membrum huc vel illuc inordinate moveat, sed omnia decenter et mansuete contineat, ut nihil agat superbe, sed omnia cum tranquillitate. Sunt etiam calcaria huic militi ad equum excitandum pernecessaria; ista siquidem calcaria duo sunt exhortationum genera. Duo namque sunt genera exhortationum, quibus interior homo exteriorem debet excitare ad opus bonum: quaedam namque exhortationes sunt de timore; quaedam vero de amore. Illae autem quae sunt de timore dicuntur sinistrae; quae vero de amore, dicuntur dextrae. Sed de quo timore et de quo amore? De timore gehennae et de amore vitae perpetuae; de timore horribilis calamitatis et de amore delectabilis jucunditatis; de timore perpetuae miseriae et de amore perennis gloriae. Quia ergo noster exterior homo est infirmus et corruptibilis, saepius aliqua instante gravitate a bono opere vellet cessare, sed, cum interior homo eum ab incoepto bene operandi itinere velle torpere senserit, mox eum quasi miles equum suum calcaribus debet exercitare praedictis exhortationibus, aliquando videlicet dextris, aliquando sinistris, id est nunc timore, nunc amore, quandoque simul utrisque. Haec de equo et de his quae ad eum pertinent disseruimus. Nunc vero ad militem nostrum redeamus, et quibus armis armari debeat attentius inquiramus. Militem nostrum, ut praediximus, nostrum esse interiorem hominem credimus, unde, sicut constat de temporali milite, nullatenus miles iste cum adversario suo sine armis bellicis poterit legitime certare. Nam quomodo a diaboli mortiferis jaculis membra sua servaret illaesa, si non indueretur lorica? Quam securitatem suo principali obtineret, vel quem timorem ipsi hosti incuteret, si galeam in capite non haberet? Quomodo a virulentis antiqui serpentis ictibus tam se quam equum suum defenderet, nisi scutum praetenderet? Unde vero ipsum hostem transfigeret, si lanceam in manibus nequaquam teneret? Aut unde idem hostis jugularetur, si miles Christi gladio non accingeretur? Sunt itaque admodum necessaria nostro militi sua arma. Arma ista, licet sint bellica, non sunt tamen temporalia, sed spiritualia; non sunt carnalia, sed intellectualia; sicut enim docet Apostolus, spiritualia spiritualibus comparare debemus (I Cor. II, 13): siquidem miles noster spiritualis dicitur, sed ejus adversarius nihilominus spiritualis creditur. Quid itaque consequentius quam ut isti tales adversarii armis adversum se invicem dimicent spiritualibus? Ut ergo miles Christi contra ignita diaboli jacula ex omni parte se muniat, sine mora loricam suam induat. Ejus quippe lorica, attestante Scriptura, dicitur justitia (Ephes. VI, 14). Nam quemadmodum lorica annulis contexitur, sic justitia bonis operibus perficitur; opera namque justitiae sunt quasi annuli loricae, sed ipsa justitia debet esse continua. Manifestum quidem est de lorica quia, si fuerit interrupta, ad tuendum militem minus sit idonea. Eodem modo intellige de justitia, si et ipsa fuerit interrupta: ipsa quidem interrupta dicitur, quae quandoque intermittitur. Qui ergo intermittit justitiam, quasi interruptam induit loricam. Sed miles iste nequaquam poterit contra adversarium suum fortiter pugnare. Igitur ut miles Christi antiquo hosti viriliter resistat, loricam justitiae inviolatam custodiat, id est sine intermissione operibus justitiae studeat insistere. Debet etiam miles iste galea caput suum ornare, videlicet ut et ipse inde decorus appareat, et ipsi hosti ob tantum securitatis signum terrorem minimum incutiat. Caput hujus militis non incovenienter accipitur intentio ipsius hominis interioris. Nam sicut caput praeest caeteris membris corporis, sic intentio videtur praeesse caeteris instrumentis interioris hominis. Ut enim nos docet usus ipse, intentio in nobis solet praecedere, deinde cura, sollicitudo, studium et caetera hujusmodi, ut ipsa intentio opere valeat demonstrari. Ac sic solent quaedam membra subsequi. Quid autem intelligere debemus per galeam, nisi beatam spem? Nam quomodo galea sursum dirigitur, sic beata spes semper ad superiora sustollitur. Tunc ergo miles Christi super caput suum galeam ponit, cum intentionem suam beata spe munit, id est, cum quidquid boni intendit agere, hoc solummodo facit ob spem beatae et perennis gloriae. Est etiam clypeus nostro militi valde necessarius, hunc quippe debet praetendere, ut a virulentis diaboli jaculis tam se quam equum suum valeat defendere. Scutum militis hujus fidem docet esse Apostolus: Sumite, inquit, scutum fidei in quo (Ephes. VI, 16), etc. Fides namque tanquam scutum inexpugnabile ardentissima vitiorum tela solet excipere, ac metu gehennae et coelestis regni credulitate mortificando exstinguere. Possumus etiam, per scutum, aptissime patientiam accipere. Sicut enim scutum excipiendo adversarii tela militem temporalem servat incolumen, ita patientia excipiendo mortifera diaboli spicula, militem spiritualem. Notandum quoque quia miles ex sinistro latere scutum solet praetendere; per sinistram quippe partem, intelligere possumus adversitatem. Scutum itaque miles Christi ex sinistro praetendit latere, cum patientiam et animo et corpore amplectitur in adversitate; nunquam enim in prosperitate est virtus patientiae. Ille autem vere patiens esse creditur qui adversis atteritur, et tamen a spei rectitudine non flectitur. Restat igitur ut miles ille absque mora lanceam manibus arripiat, gladio se accingat, ac sic audacter ad singulare certamen accedat hostique suo viriliter se objiciat. Lanceam debet arripere, ut inde suum hostem valeat transfigere; gladio debet accingi, unde idem hostis queat jugulari. Quid autem per lanceam intelligendum est, nisi providentia? Sicut enim temporalis adversarius adhuc longe semotus transfigitur lancea, ita hostis antiquus quasi adhuc longe divisus quadam transfigitur providentia. Unde, ut diximus, miles noster ipsam lanceam debet tenere in manibus. Saepius in divinis Scripturis, quia per eas solemus operari, opera per manus solent designari; lanceam itaque in manibus tenere, est in operibus providentiam habere. Cum enim miles Christi aliquid proponit agere, statim ad ipsum opus mentis intuitum debet dirigere et ad quem finem tendat diligenti providentia circumspicere, quod si tedenderit ad finem malum, mox anathematizando illud, tanquam mortiferum respuat venenum; sin autem ad finem bonum videatur tendere, sive sit leve sive sit grave, intrepidus ipsum opus debet arripere, ac hilari devotione perficere. Si igitur miles Christi hanc providam sollicitudinem in omnibus operibus suis jugiter habere studuerit, ipsum adversarium suum, tanquam lancea providentiae transfixum, facillime superare poterit. Quid vero significet gladius? Exponere nobis dignum duxit Apostolus: Et gladium, inquit, spiritus, quod est verbum Dei (Ephes. VI, 17), Et iterum: Vivus est sermo Dei et efficax (Hebr. IV, 12), etc. Verbum quippe Dei non inconvenienter gladius, spiritualis videlicet, seu anceps dicitur gladius, quia quod hujusmodi gladius agit corporaliter, verbum Dei videtur agere spiritualiter. Anceps namque gladius ex utraque parte solet incidere, sic et sermo divinus quasi ex utraque parte videtur incidere, cum corda hominum duobus modis solet compungere, scilicet nunc terrendo, nunc blandiendo, nunc mortem aeternam comminando, nunc vitam sempiternam promittendo. Cum ergo miles Christi hanc verbi Dei lectionem et in se et in quoscunque valet exercere. ipsum antiquum hostem gladio quodammodo videtur jugulare. Quasi enim jugulando eum usque ad internecionem prosternit, dum longe a finibus suis, a cordibus videlicet in quibus ante inhabitaverat, gladio verbi Dei illum violenter expellit. Valde itaque ut praediximus, sunt necessaria spirituali militi sua arma.
 
 ### CAPUT CXCIV. Similitudo cellerarii.
 
 
-[0707B] {#pl.159.0707b}
+[707B] {#pl.159.707b}
 CAPUT CXCIV. Similitudo cellerarii.
 Salomon ex persona sponsae dicit in Canticis: Introduxit me rex in cellam vinariam (Cant. II, 4). Videamus quomodo prudens cellerarius soleat ordinare dolia in cella vinaria, siquidem juxta ostium illud ponit dolium in quo est debilissimum vinum, juxta quod et aliud ponitur in quo aliquantum melius vinum habetur, sed et juxta illud tertium sistitur in quo adhuc melius vinum continetur. Sicque quanto dolia ab ostio disjunguntur, tanto in eis melius vinum habetur. Novissimo vero, id est in angulo illud ponitur dolium in quo continetur pretiosissimum vinum. Omni prudentia optimum vinum nequaquam ponitur juxta ostium, sed illud quod est vilissimum. Sed quare? Propter ingredientes videlicet et egredientes. Si enim bonum esset juxta ostium, ipse cellerarius non minimum inde ab ingredientibus sive egredientibus incurreret damnum; citius namque arripitur quidquid prope manus invenitur, et ideo viliorem potum anteponit, potiorem vero postponit; solet etiam et aliam facere prudentiam, cum aliquem in cellarium suum introducit, juxta modum quo eum diligit, ei ad potandum tribuit; quem enim parum diligit, illi de leviori potu tribuit; quem vero aliquantulum diligit, ei de mediocri potu tribuit; quem autem plurimum diligit, huic de optimo dolio ad potandum tribuit. Dicit itaque sponsa: Introduxit me rex in cellam vinariam. Rex iste Rex regum cellam habet vinariam in qua sponsa sua, videlicet fidelis anima, se gratulatur introductam; ejus cella vinaria dicitur Scriptura sacra. In hac cella quatuor habentur dolia mellifluae dulcedinis plena, quorum ista sunt nomina: simplex historia, allegoria, moralitas, anagogen, id est intellectus tendens ad superiora. Ista quidem dolia modo quo superius diximus sunt ordinata. Primo namque loco in Scriptura sacra, tanquam juxta ostium, est simplex historia, deinde allegoria, postea moralitas, novissime vero, quasi in angulo, est anagogen, id est contemplatio. Valde dulcis potus est historia, sed et dulcior in allegoria; dulcissimus vero in moralitate, longe autem incomparabiliter dulcior in anagogen, id est in contemplatione. Potus qui continetur in primo dolio, id est in historia, sunt simplicia gesta sanctorum et exempla, quibus dum intendimus, animas nostras magna dulcedine quodammodo potamus. In secundo autem dolio, id est in allegoria, est fidei instructio; per allegoriam namque ad fidem instruimur et interiore homine admirandae suavitatis sapore imbuimur. In tertio vero dolio, id est in moralitate, est morum compositio; per moralitatem etenim mores nostros componimus, et, quasi mirae dulcedinis potu refecti, hilares et amabiles proximis nostris apparemus. Potus qui continetur in quarto dolio, illo videlicet qui stat in angulo, id est in anagogen, est quidam suavissimus divini amoris affectus, cujus ineffabili dulcedine, cum anima nostra reficitur, ipsi summae divinitati quodammodo unitur. Cum igitur cellerarius iste aliquos in cellarium suum, sanctam videlicet Scripturam introducit, modo quo superius diximus, eis ad potandum tribuit: simpliciores namque et rudes in fide ac ejus amore, de primo dolio solet potare, id est de historia; capaciores vero de allegoria; perfectiores autem de moralitate; perfectissimos autem de anagogen, id est de contemplatione. Sciendum vero quod quisquis de quarto dolio, de illo videlicet quod stat in angulo, id est de anagogen, biberit; quantulumcunque inde gustaverit, statim ob miram ipsius potus dulcedinem ebrius erit, illa videlicet ebrietate ad quam sponsus electos suos invitat in Canticis: Comedite, amici, et bibite, et inebriamini, charissimi. Quicunque etenim de potus hujus dolii suavissimo sapore inebriatur, mox ad mundi hujus turbines, tanquam ebrius, insensibilis redditur. Habet autem istud cellarium in se quoddam ostium; in isto vero ostio, quaedam clavis habetur per quam infidelibus clauditur et fidelibus aperitur. Ostium hujus cellarii, id est sanctae Scripturae, est recta fides; clavis autem humilitas; qui ergo vult intrare in cellarium Domini, id est in sanctam Scripturam, necesse est ut intret per ostium et clavem, per fidem videlicet et humilitatem; debet namque certissime credere quidquid dicit sancta Scriptura verum esse; deinde sensum ipsius Scripturae, ac si pro foribus pulsando, humiliter debet investigare; nullus etenim sine fide et humilitate in cellarium Domini ad suam utilitatem poterit intrare. Poterit quidem tanquam fur irrumpere, et quadam vi saecularis scientiae, de primis doliis quasi quasdam guttas lambere, sed ad ultimum dolium, in quo continetur illud vinum quod laetificat cor hominis (Psal. CIII, 15), id est ad anagogen, nullatenus quibit pertingere. Quisquis igitur in cellario Domini de omnibus doliis, id est de historia, de allegoria, de moralitate, de contemplatione sufficienter bibere desiderat, rectam fidem cum summa humilitate habere studeat.
 
 
-[159] {#pl.159.159}
+[159] {#pl.159.159.2}
 Is Collatus est cum mss. Gem. Bec. Corb. 307. Victorino EE. 13. San-Germanensi per me notato A. 1. Et cum Editione Coloniensi 1573. Ms. Vict. Incipit liber Anselmi Cantuarensis Archiepiscopi de Similitudinibus. ms. Corb. Incipit Tractatus S. Anselmi de Similitudinibus. ms. San-German. Incipit tractatuts a venerabili Anselmo Cantuarensi Archiepiscopo editus de Triplici Voluntate. In eo ms. hic Tractatus in Capitula non dividitur. De divisione voluntatis mss. de triplici voluntate. Tripliciter intelligitur voluntas. Etenim dicitur ms. San-Germ. voluntas tripliciter intelligitur. Voluntas etenim dicitur. Quae est affectio ms San-German. quae dicitur affectio Vir enim ei ms San-German. vir ei Ut sibi copuletur ms A. 1 ut et sibi copuletur Legitima est, ipsaque filios ms A. legitima est et ipsa, filiosque Adultera est, et ipsa filios ms A. 1 adultera est et ipsa, filiosque Societur sibi soli ms A. 1 societur ipsi soli Generat, id est ms Vict. parit, id est Quod praecepit Deus mss Vict. et A. 1 quod praecipit Deus Ipsa namque et aperitur ad virtutum ms A. 1 ipsa namque aperitur ad virtutum ms Corb. Ipsa namque et aperitur, namque voluntas ad virtutum Affectionem, et ms Corbeiens. affectionem erigitur, et Ad charitatem dirigitur mss A. 1. Bec. et Gemmet. ad charitatem erigitur Ad recte vivendum mss ad vivendum Si quaeratur ms A. 1. si requiratur Ejus recipiendo manuscript. A. 1 ejus recipiens Ad ea quae praecepit mss Vict. et A. 1 ad ea quae praecipit Vel proprium mss vel etiam propria Ut si quaeratur ms A. 1 ut si requiratur Ex diabolica nascens manuscripta ex diabolica nascentes Habere non potest manuscripta non possunt habere Propria. Unde propria voluntas. quae quia mss propria: quae quia Ob haec recte propria voluntas nominatur ms A. 1 ob hoc propria recte nominatur Scriptura nunciat mss Bec. Gem. et A. 1 scriptura nuncupat Aliam, quam ms A. 1 aliam voluntatem, quam A quibus vero mss aliquibus vero Ut pluribus mss ut plures pluribus ms A. 1 vel plures pluribus Delectationum genera mss et Edit. Col. 1573 delectationis genera Aspera vel levia mss aspera et lenia Raro est ms A. 1 rarius est Et contemplando ms A. 1 omittit. Certatim concurrere ms A. 1 certatim currere Diu nolam ms Vict. diu nigellam vel nolam Naribus suis suspensum mss auribus suis suspensum Solus tractus mss solus tactus Oblectet ventrem mss oblectat ventrem Duo iidem sensus mss duo, id est, sensus ms Vict. duo simul sunt idem sensus Condelectantur visus ms A. 1 delectantur simul visus Et clamare ms A. 1 et conclamare Pitissando ms Vict. pulsando Delectatur auscultare ms A. 1 delectat auscultare Auditus, ut cum mss et Edit. Col. 1573 auditus et tactus, ut cum Aliquem delectant manuscripta aliquem delectat Vineam tamen ms A. 1 vinea tamen Atque tepore aquae manuscript. atque teporem aquae Plerunque quaterni delectantur simul et quaterni. ms A. 1 plerunque simul quaterni et quaterni delectantur. Olfactu delectatur tactus ms A. 1 olfactu delectatur et tactus Suo modo delectatur mss suo modo, delectantur Diversos musicorum ms A. 1 diversorum musicorum Sensus delectentur ms A. 1 sensus delectantur Edit. Col. 1573 sensus condelectentur Omnes corporum mss omnes corporis Vinum de cornibus manuscript. vinum cornibus Despersos mss dispersos Qui his mss quia his Ut cum qualitatem ms Vict. et Edit. Col. 1573 ut quae qualitatem ms A. 1 utique qualitatem Cogi tare: totidem mss Vict. et A. 1 et Edit. Col. 1573 cogitare et totidem Repraesentavere . . . ms A. 1 repraesentare. Nolfacit mss et Edit. Col. 1573 non olfecit Illius quinque . . . delectantur mss et Edit. Col. 1573 illius qua quinque . . . oblectantur Et eadem delectat illam ms A. 1 et eandem delectat illa Quae illos sentire ms A. 1 quae et illos sentire Quae sibi non mss A. 1 Vict. et Edit. Col. 1573 quae illi sibi non In ms A. 1 haec usque ad Caput 37 exclusive non habentur. Si quis infirmus mss Vict. Gem. Bec. et Edit. Col. 1573 si quis infimus Sex sunt ms Vict. et Edit. Col. 1573 Sex vero sunt Vi prior mss et Edit. Col. ut prior Ut non avertatur ms Vict. et Edit. Colon. 1573 ne avertatur Jactat se esse non indignum ms Vict. et Edit, Col. 1573 jactat inde se esse dignum Ostendit : aut ipsam ms Corb. ostendit ne ipsam Edit. Col. 1573 ostendat : nec ipsam Sed duplicia mss sex duplicia Tanto excellentia ms Vict. tanto extollentia Operis excellentia mss operis extollentia Se jactat dignum mss se jactat dignam Cum hac se ms Corb. cum his se Te alienus et ms Corb. te alienum et Judicio aliquo ms Vict. et Edit. Col. 1573 indicio aliquo Quo ille intendat ms. Vict. quo ille tendat Attente auscultat ms vict. et Edit. Col. 1573 intente auscultat Cum ei amicabiliter loquitur ms Vict. et Edit. Col. 1573 cum eum amicabiliter alloquitur Auscultando ea quae dicis ms Vict. et Edit Col. 1573 auscultare ea quae dicit Aliquorum secreta ms Vict. et Edit. Col. 1573 aliorum secreta Herbam apud se ms Corb. et Edit. Col. 1573 herbam juxta se Levis vel aspera mss lenis vel aspera Sed tantum ut sciat quae vel qualis sit. Desunt haec in Edit. Col. 1573. Intuetur an sit calidus ms et Edit. Col. 1573 intuetur an sit candidus Quis residet ms Vict. et Edit. Col. 1573 quis residens Nihil interrogat, nec eum contrectat; sed est curiosus eum videre et eum degustat et olfacit ms Vict. 13 nihil inquirit, nec eum olfacit, sed eum curiositate videndi eum degustat et olfacit Cibos, et gustando quosdam, quaerit de aliis. Aliquando ms Corb. Vict. et Edit. Col. 1573 Cibos. Aliquando. Sed olfacit, quaerit et tractat. Econtra ms Vict. et Edit. Colon. 1573 sed olfacit. Econtra Ex partibus consistit quinque mss ex quinque partibus consistit: Nunquam delectabitur vel extolletur vel . . . scrutabitur ms Vict. nunquam delectaretur, vel exaltaretur vel . . . scrutaretur Voluntatis existant ms et Edit. Colon. 1573 voluntatis existunt Exercitium magnum ms Vict. et Edit. Col. 1573 exercitum magnum In ms A. 1 Item tractatus ejusdem Anselmi Cantuarias Archiepiscopi, de propria voluntate. In his vero mss et Edit. Col. 1573 Ex his vero Itaque quoque mss et Edit. Col. 1573 omitt. quoque Rex autem mss et Edit. Col. 1573 Rex itaque Haec autem Regina ms. A. 1 haec itaque Regina Tria principalia vilia mss tria principalia ejus vilia Haec autem familia ms et Edit. Colon. 1573 haec autem militia Assimilatur et comparatur mss et Edit. Col. 1573 omittunt et comparatur Comminatis eis qui si mss comminatus eis quia si Ex ea comederent ms Vict. ex ea comederint Percussos et mortuos mss Gem. Bec. A. 1 et Edit. Col. 1573 percussos et morituros Mane surgentes mss et Edit Colon. 1573 mane quoque surgentes Et somnium mss et somnum Alios peccatores genuerunt ms Vict. alios genuerunt In ms Vict. Quomodo omnia vitia propriae voluntati ministrent Sedem constituerit ms A. 1 et Edit. Col. 1573 sedem construxerit Ille etenim mss et Edit. Col. 1573 illa etenim Prae aliis vitiis manuscript. pro aliis vitiis Diabolo quae famulantur ms A. 1. diaboloque famulantur ms Vict et Edit. Col. 1573 diabolo quoque famulantur Procreata nascuntur ms Vict. peccata nascuntur In ms. A. 1 omittitur. Attentare mss Vict. et Edit. Col. adventare Debet cum anima mss debet eum anima Ut neque una ms Vict. et Edit. Col. ut nec una In ea molat mss in eo molat Ut ex eodem mss A. 1 et Vict 13 et Edit. Colon. et ex eodem Servus autem ille mss et Edit. Colon. Servus igitur ille Ut in eo molat mss ut in eo volvat Tantum cogitans mss tantum cogitatus Ut vanae gloriae non mss A. 1 et Vict. 13 ut vanae non In ms A. 1 incipit § ab his verbis: verum sciendum, etc. Haec autem tria genera, velut ms Vict. et Edit. Col. haec autem velut Praesens labor hujus mss praesens est labor hujus Panae vitae aeternae ms Vict. pane aeterno In ms Vict. et Edit. Col. Quod bonitas cujusque fidelis Deo et omnibus bonis sit utilis Ille scilicet sanctorum completus fuerit ms Vict. et Edit. Colon. ille sanctorum impletus fuerit In praesenti vita sunt et adhuc ms Vict. et Edit. Col. impraesentiarum sunt vel adhuc Militiam perversorum ms Vict. et Edit. Col. malitiam perversorum Siquidem, exemplo, suae bonitatis restringit ms Vict. et Edit. Colon. siquidem excludit exemplo suae bonitatis Admodum spaciosam ms Corb. Vict. et Edit. Col. Admodum speciosam Quam speciosa civium ms Vict. et Edit. Col. quam copiosa civium Sic facit Dominus Deus: ms Vict. et Edit. Col. sic facit Deus: Et omni et creaturae mss et Edit. Col. et omni creaturae cui sponte associavit ms Corb. et Edit. Col. cui se sponte associavit Quod bonitas hominis, damnatis et doemonibus sit inutilis. ms Vict. et Edit. Col. Quod bonitas boni hominis damnatis, et doemonibus sit utilis Omnibus est ad ms Vict. et Edit. Col. hominibus est ad Damnatis est ad ms Vict. et Edit. Col. damnatis erit ad Nam cum isti ms Vict. nam cum justi Damnationem non accipiam mss et Edit. Col. damnationem accipiam De similitudine inter Deum et aliquem regem, suos judicaturos. mss et Edit. Col. de similitudine inter Deum et quemlibet reges suos judicantem Inter salvandos siquidem ms A. 1 Inter salvandos autem Quodam convivio ms Vict. et Edit. Col. omittunt quodam Quod quoscunque mss et Edit. Col. quia quoscunque Adinvitat ms A. 1. Vict. et Edit. Col. ad se invitat Infidelium ut ms A. 1 Infidelium autem ut Hi, scilicet, simul ms A. 1 et Edit. Col. hi simul Collati satiantur ms A. 1 et Edit. Col. collocati satiantur ms Vict. collocati sociantur Illi vero, scilicet infideles, in ms Vict. et Edit. Col. illi vero, in In -paradisum, in ms Vict. et Edit. Col. in paradiso in Alii moriuntur posterius mss morientes posterius Sigillatim examinati mss Sigillatim exanimati Torquebatur. ms A. 1 torquebantur. Et sicut boni perfectam corporis et animae beatitudinem tunc primum obtinebant: sic et mali econtra perfecte miseriae corporis et animae tunc primum subjacebunt Multi homines, etc. A. 1. Quatuordecim quippe sunt beatitudinis partes, etc., quae in sententiis quidem omnino eadem sunt ac in Editis; at in verbis prorsus diversa: in mss enim abbreviatae sunt sancti Anselmi sententiae de beatitudine, quas prolixius expositas legimus in excusis manuscript. Sagiense P. 16 haec eadem brevius adhuc contraxit Diligentibus eum ms Vict. et Edit. Colon. diligentibus se Reperitur hoc ms Vict. et Edit. Col. repetitur hoc Recompensantur, est vita ms Vict. et Edit. Col. recompensantur, vita aeterna Multum affecti ms Vict. et Edit. Col. multum efficaci Et a saeculi vanitate ms Vict. et Edit. Col. omittunt Absorbere nequeunt ms Vict. et Edit. Col. assumere nequeunt Nisi pro illorum ms Vict. et Edit Col. si pro illorum Prius fuerit ms Vict. et Edit. Colon. prius non fuerit Fuerint, plenitudine ms Vict. et Edit. col. fuerint plenitudinem Certe sentirent ms Vict. certo sentirent Septem posteriores mss et Edit. Col. septemque posteriores Quod totum ut mss A. 1. Vict. et Edit. Col. Quod ut totum Verum hanc neutram habere perfectant ms A. 1 Verum neutrum habere perfecte ms Vict. et Edit. Col. Verum hic neutram habere perfectam Flosculi? ms A. 1 et Vict. 12 floris Dei Edit. Col. foris seculi Quia tamen quantulamque Edit. Colon. Quia cum quantulancunque ms A. 1 Quia tamen quantulancunque ms Vict. 13 quae tamen quantulamcunque Subjacet. Non Edit. Col. subjacere, nec Corpus Christi ms Vict. 13 Haec autem ms Vict. et Edit. Col. haec autem Invenimus legi mss. et Edit. Col. meminimus Qui tamen mss et Edit. Col. Quia tamen Angeli mss Angelis Ad terram ms Vict. et Edit. Col. ad terras Ad ultimum plagae mss et Edit. Col. ad ultima plagae Huic etiam mss hinc etiam Et ictu earum mss et Edit. Col. et ictus earum Et pedibus ejus, mittite ms Vict. et Edit. Col. et pedibus, mittite Quam habituri ms et Edit. Col. quam adepturi Sumus exemplum ms Vict. et Edit. Col. sumus ad exemplum Si igitur ms Vict. 13 sic igitur Fortitudo valebit neminem, qui mss et Edit. Col. fortitudo valeat; neminem autem, qui Sic justus ms Vict. et Edit. Colon. et sic justus Liber est qui ms A. 1 liber est ille, qui Cum tamen mss et edit. col. Quia tamen Omnimodam inibit Servitutem ms A. 1 Omnino servituti subjacebit Ut praediximus auctoritate ms Vict. et Edit. Col. ut jam praediximus, et auctoritate Angelis enim consimiles ms Vict. et Edit. Col. omit. enim Nulla clausula mss nulla clausura non extet mss non esset Edit. Col. non exercet Illa autem homo mss Illa homo Lacessere mss Lacescere Paralyticus mss vel paralyticus Afficitur infirmus mss A. 1 et Vict. 13 et Edit.Col. efficitur infirmus Nec summae ms A. 1. non summae Nihil sanitatis quod ei ms Vict. nihil est sanitatis quod ei Edit. Col. nil sanitatis quod est, ei Tum quia illas in me ms Vict. et Edit. Col. tamen quia ego illas in me Vicissitudinis, immutabilitatis ms Vict. et Edit. Col. vicissitudinis, mutabilitatis Quo si etiam mss Quod si etiam Vertitur ms A. 1. Vict. 13 et Edit. Col. convertitur Aut in omnimoda voluptate erunt, aut mss A. aut voluptate. aut ms Vict et Edit. Col. aut in omnimoda voluptate sunt Qui eum ut est mss et Edit. Col. qui eam, ut est, In ms S. Germ. A. 1. integrum hoc Caput omittitur Forte agamus ms Vict. et Edit. Col. forte illud agamus Conjecturamus ms et Edit. Col. conjectamus Extra etiam mss exta etiam Homo de torrente ms Vict. et Edit. Col. homo de torrente Somnium sibi ms A. 1 somnia sibi ms Vict. 13 somnum sibi Unde scriptum est ms Vict. 13 quia scriptum est Nihil brevius illa mss et Edit. Col. nihil ergo brevius illa Ad animam pertinens ms A. 1 ad animam pertinentis Vita non inutiliter amant ms Vict. 13 vita amant Edit.Col. vita non utiliter amat Natura videbit ms A. 1 Vict et Edit. Col. naturam videbit Ms A. 1 integrum hoc caput omittit Gratias agens ms et Edit. Col. gratias ages Audeo eo quoque mss et Edit. Col. audeo ea quoque Scelerumque magis mss et Edit. Col. scelerumve tuorum magis Tibi recto arris. mss et Edit Col. tibi certo arriserit Abnegatio sua ms Vict. 13 abjuratio sua Delictis tuis velut ms Vict. et Edit. Col. delictis velut Infirmitate tua mss Vict. et Edit. Col. infirmitate sua Illud quidem ms ei Edit. Col. illum siquidem Namque videas ms Vict. et Edit. Col. namque videns Plane intelligit te, neque mss Vict et Edit. Col. Plane nequaquam intelliget te, nequaquam Nec solum in te ms Vict. et Ed. Col. non solum in te Juxta quam, et ms Vict. et Edit. Col. juxta quam, quod et Ms A. 1. Non habet nisi ultima verba hujus capitis Contra voluntatem Dei mss et Edit. Col. voluntati Dei Ut dicis ms Vict. et Edit. Col. ut tu dicis Nihil pendens ms Vict. et Edit. Col. nihili pendens Non recessistis, illius ms Vict. et Edit. Col. non cecidistis, ipsius Qui salvationi suae mss et Ed. col. qui perditioni suae Rapuerunt: ideo alii mss et Edit. Col. rapuerunt. Alii Aequalitate beati mss et Edit. Col. aequalitate beati Rationi veri acquiescere mss et Edit. Col. rationi acquiescere Ratione moti ms Vict. et Edit. Col. ratione niti Magis judicaveras te L. magis te judicaveras Verum etiam omnino ms Vict. et Edit. Col. verum omnino Sed quis habet mss Sed quis hic habet Amicitiam tantam quae converti non possit in inimicitiam mss et Edit. Col. inimicitiam tantam quae converti non possit in amicitiam Nec ullus omnino habet hic inimicitiam summam, aut amicitiam. In futuro mss et Edit. Col. nec omnino habet hic inimicitiam summam. In futuro Autem perfectam, aut inimicitiam quisque mss et Edit. Col. autem aut amicitiam magnam vel perfectam,aut inimicitiam quisque Quantum putas ms Vict. et Edit. Colon. omittunt, quantum Concordiam homo ms A. 1 Concordiam vero homo Non semper haec ms A. 1 non semper hoc Vel diversum mss et Edit. Col. velle diversum Quod nondum haberent ms Vict. et Edit. Col. quo nondum haberent Torquentur in ms torquebuntur in Ab omnibus appetit ms A. 1 ab hominibus appetit Unus vermis ms A. 1 et Edit. Col. mus unus Inhonorabitur ms Vict. et Edit. Colon. Exhonorabitur De paupere in Regnum adoptata ms Vict. et Edit. Col. De paupere in regem adoptato Illum videret ms Vict. et Edit. Colon. omitt. illum Similitudo inter Deum et ignem ms Vict. et Edit. Col. similitudine inter ignem et Deitatem Summae majestati ms Vict. et Edit. Col. summae Deitati De qua loquitur mss et Edit. Col. de qua loquimur Malus sit, econtra ms Vict. et Edit. Col. malus, econtra Voluerit, facere potest. ms A. 1 voluerit, potest Bonus vero quicquid ms A. 1 Bonus enim quicquid Quid faceres? Nec dici quidem potest, ut autumo, laetitiae modus. Darem precium ms Vict. et Edit. Col. quid faceres? dares precium? Utrum cogitare ms Vict. et Edit. Col. utrum et cogitare Possunt firmiter atque perfecte, sine illa. Verum ms Vict. et Edit. Col. Possunt perfecte sine illa.Verum mss Bec. et A. 1. Possunt perfecte, sine illa.Tunc enim perfecte homo eas habet, cum nusquam amittere timet. Verum Non semper patitur, quod timet: mss non semper quod patitur timet Id ea aliquando ms Vict. et Edit. Col. id ei aliquando Quarta decima beatudinis ms Vict. et Edit. Col. Quarta decima igitur beatitudinis Retinere valet ms A. 1 habere valet Solus vere tristitiam patitur summam ms A. 1 solus pati potest tristitiam summam Nec etiam summa tristitia hic habetur mss A. 1 et Vict. 13 et Edit Col. nec in summa tristitia hic habeatur Omnino tunc poterit ms A. 1 perfecte poterit Quo tunc replebitur justus gaudio? mss qui tanto replebitur gaudio Mentaliter mss et Edit. Col. inevita biliter Sic agunt ms A. 1 sic enim agunt Residere videantur ms A. 1 resederunt L. residere videntur Alicubi insedisse mss A. 1 Vict. et Edit. Col. alicubi resedisse Ecce jam eos habebimus. Sed ms A. 1 Ecce jam eos habebimus, ecce jam eos habebimus. Sed Sed ut quoquo modo ms A. 1 sed ut quomodo Cum suorum ms A. 1 pro suorum Ita inter ms A. 1 sic enim inter Et quod Domino ms A. 1 et Domino Eique fidelius mss A. 1 Vict. 13 et Edit. Col. eique fideliter Et si ita Domino ms A. 1 et si ita sibi Quid ergo amplius ms A. 1 Quid amplius Detinuerat proprietatis mss retinuerat in proprietate Edit. Col. retinuerat de proprietate ms Vict. 13 retinuerat in proprietatem Se errasse cognoscit ms Victor. 13 se peccasse cognoscit Eum orans mss A. 1 Vict. 13 et Edit. Colon. eum exorans Adhuc indulge, si mss et Edit. Colon. adhuc semel indulge mihi, si Hactenus detinui mss A. 1 Vict. 13 et Edit.Col. hactenus retinui Sciant et velint docere ms A. sciant docere In casu aliquo mss A. 1 Vict. 13 et Edit.Colon. casu in aliquo Ad eandem poenitentiam mss et Edit. Col. ad eandem poenitendo Obedisset, profecto fecisset quod facere debuisset et quod Deo placuisset mss obedisset, ei profecto placuisset Saepius transgreditur ms A. 1 omittit, saepius Omnibus, cum propria voluntate, Monachus, ms A. 1 omnibus,Monachus Aliter damnabitur Edit. Col. alter damnabitur ( sed male ) Verum sciendum est, quia ms A. 1 Verum ei sciendum, quia Non habeat justum mss et Edit. Colon. Non habeat rectum Quod aliquid facere non poterit ms A. 1 quod aliud facere non potuit Recte esse judicatum ms A. 1 recte esse dijudicatum Non attendit ad . . . tantum dicit: non esse iterum mss A. 1 Vict. 13 et Edit. Col. non attendat ad . . . tantum dicat .. non est iterum Labore ab inimico suo se liberare poterit. Semper autem diabolus mss et Edit. Col. labore semper ab inimico suo se poterit liberare. Similiter diabolus Hominis alicujus ms A. 1 hominis ipsius Et econtra ms A. 1 et falsum quod verum est Cogitationem, quam immittit, veram esse, scilicet, quod ms A. 1 cogitatione, quam immittit, verum esse quod Eleemosynis peccata sua redimere ms A. 1 omittit Monachatum demum accipere ms A. 1. ad Monachatum accedere Contemnensque mundum mss A. 1. Vict. 13 et Edit.Col. contemnensque saeculum Accipit Monachatum ms A. 1 accedit ad Monachatum Sic judicaverat ms A. 1 sic judicaverit Putans eum in aliqua parte posse invenire immunitum ms A. 1 omittit Ille pro certo cognoverit quia ms A. 1 ille ex alia parte cogitaverit, quia Adhuc posse sibi ipsi remanendo in saeculo, indulgere; pauperibus, vel suis ad eum respicientibus,subvenire ms A. 1 omittit Non cura ea mss A. 1 et Vict. 13 non curet ea Sed firmum tenet mss A. 1 et Vict. 13 sed firmum teneat Non esse denuo mss A. 1 et Vict. 13 non est denuo Non esse iterum ms A. 1 non est iterum Diabolum poterit ms A. 1 diabolum semper poterit Et aliquem Regem mss et Edit. Colon. et quemlibet Regem Deus ipse ms A. 1 Deus enim ipse Et Dongeone Edit. Col. et divigione Unum dongeonem ms A. 1 unum dungionem Edit. Col. unum divigionem In dongeone ms A. 1 in dungione Edit. Col. in divigione Abducit mss abducat Captivos cum suis asportat ms A. 1 captivos asportat Et male tractari ms A. 1 vel male tractari Nec ad bellum Edit. Col. Nec ad bellandum Dongionis ms A. 1 dungionis Edit. Col. divigionis Conversationem tantummodo ms A. 1 omit. tantummodo Quod omnes ms A. 1 ut omnes Rapit .. demergit mss rapiat .. demergat Animas quoque ms A. 1 animasque Illos vero, qui fortes sunt, et bene muniti, postquam ms A. 1 illos vero, quos fortes invenit, postquam Vel aliqua parentum affectione ms A. 1 vel corde manuscript. Vel corde, vel aliqua parentum affectione Attendant novitii, quia mss sed quia hoc saepius solet venire novitiis; attendant quia Accipit difficultatem ms A. 1 arripit difficultatem Edit.Col. arriperit difficultatem Cum enim medicus mss et Edit. Colon. cumque medicus Vel gratis accipit datam ms A. 1 vel datur ei, et accipit Terrae infernum prosternit ms A. 1 Terrae prosternit Medicus interdicit mss et Edit. Col. Medicus haec interdicit Et homines qui ms A. 1 et omnes, qui Conceditur et suscipitur. Sed ms A. I. conceditur. Sed Et vix nisi invitus, aliquid boni perficere valeo. Quid igitur? ms A. 1 omit. In prlncipio mss et Edit. Colon. imprimis Sentit, et secum considerat, quia etc. ms A. 1 haec abbreviat Inter conversos Monachos, et nutritos ms Vict. et Edit. Col. Inter Monachos nutritos et conversos Attendunt enim ms Vict. 13 asserunt enim Econtrario vixisse mss contrario semper vixisse Habent et res ms A. 1 habent, res Sic ergo sunt ms A. 1 sic ergo sint Et Deum ms Vict. A. 1 et Edit. Colon. omittunt Ut praevaleant mss ut praevalent Adhuc probandi ms Vict. 13 ad haec probandi Ad recipiendum ms A. 1 et Edit. Col. et ms Vict. 13 ad suscipiendum Mihi commisisti mss A. 1 Vict. 13 et Edit. Colon. mihi commendastis Tentaverit, mss A. 1 Vict. 13 et Edit. Col. tentavit, Quem habui in mss A. 1 et Vict. 13 et Edit.Col. quem habebam in Reverti mss A. 1 Vict. 13 et Edit. Col. reverti dimittitur Et aliquem Imperatorem ms Victor. 13 et Edit. Col. et quemlibet Imperatorem Videndum est, sic manuscript. A. 1 videndum etiam sic Et homines et Angelos manuscript. Angelos et homines Alii, qui terras mss A. 1 Vict. 13 et Edit. Colon. alii, quia terras Per solidatis ms A. 1 pro solidis Illos itaque etc. usque ad haec: et ut bene pascantur, transposita sunt Hi radicati sunt et fundati, nec evelli formidant dum te in voluntate Domini sui conservant. Hae desunt in ms. A. 1 Quinque pro illorum mss A. 1 Vict. et Edit. Col. quinque illorum Sibi serviunt ms A. 1 omit. sibi Aliquando vilius ms A. 1 aliquanto vilius Quam solidata ms A. 1 quam solidos Dicunt: vere mss Vict. et Edit. Col. dicunt, quia vere Quia talia mss A. 1 Vict. 13 et Edit. Col. qui talia Tria igitur haec sunt ms A. 1 Tria haec sunt Contingit aliquando quempiam ms A. 1 Sed ad hoc quis dicat nihil Monacho prodesse quod invitus cogitur agere.Cui respondendum est quia aliquando contingit quempiam. Se prius nihil ms A. 1 Se nihil Quos antea ms A. 1 quibus antea Minabatur occidere ms A. 1 omittit occidere Voluntarius mss et Edit. Col. spontaneus Reparata est sanitas ms A. 1 reparata sanitas Ferro districtioris poenitentiae ms A. 1 omit. Ut praevalent, nunc hoc illo modo abscindunt ms A. 1 praevalent, abscindunt Eum reprehendendo mss A. 1 et Vict. 13 et Edit. Col. eum reprehensum Infirmitatem carnis mss infirmitate carnis Invitus sustinuit mss ad horam sustinuit ms A. 1 invitus ad horam sustinuit Sed dicet aliquis In mss hic incipit Caput 82 Quod magna mss et Edit. Col. Quam magna Ad serviendum sibi mss et Edit. Col. serviendi sibi Si hoc tibi promitto, et postea sibi peccarem mss si hoc tibi promisso, postea peccarem Deinde poenitenter mss et Edit. Col. deinde poenitentes Meri juris mss B. 1 et Vict. 13 et Edit. Colon. juris Hoc itaque judicato mss A. Vict. 13 et Edit. Col. hoc ita judicato Conversus ad alium dicit mss A. 1 Vict. 13 et Edit. Col. convertitur ad alium, et dicit: Et tu serve mss et tu male serve Poenitet, quia deliqui mss poenitet me deliquisse Minus judicat mss A. 1 et Vict. 13 melius judicat Cum ex corde Monacho poeniteat deliquisse, eumque ordinem cui se subdidit ferventi mss tamen si toto ex corde Monachum deliquisse poeniteat, eumque cui se subdidit ordinem ferventi Sub jurejurando ms A. 1 Vict. 13 et Edit. Col. sibi; jurejurando Ut si quid ms Vict. et Edit. Col. quod si quid Delinquat ms A. 1 deliquerit Familiarius sibi malit ms A. 1 familiarius velit Cum eo faciat ms A. 1 cum eo componat Ut si aliquando ms A. Vict. 13 et Edit. Col. quod si aliquando Non ut de re ms A. 1 Vict. 13 et Edit. Col. non de re De seipso, quoniam etiam toti ( Edit. Col. totum) jam prius domini sui mancipaverat potestati:videatque mss. De seipso, quem etiam totum domino mancipaverat prius: videatque Facere noluerit, etiam mss facere nolit, vel Habere misericordia mss et Edit. Col. habere misericordiam, An cum illo ms A. 1 ac cum illo Agere quam cum illo quem operibus mss et Edit. Col. agere quem operibus Quod si hunc velit altero durius arguere mss et Edit. Col. Quod si hunc alterum velit altero durius arguere ms A. 1 quod si hunc alterum velit durius arguere Dicis. Sed quandiu.. ac postquam ms A. 1 dicis: sed quandiu.. at postquam Facere deberes ms A. 1 facere debere Sic enim Deus mss A. 1 Vict. et Edit. Col. sic ergo et Deus Nolenti se vel sua mss A. 1 Vict. 13 et Edit. Col. nolenti vel sua Quae si vestrae mss A. 1 Vict. 13 et Edit. Col. quae quia vestrae Vestrae voluntati custodire ms A. 1 nobis custodire ms Vict. 13 et Edit. Col. vestrae utilitati custodire Cujus igitur obsequium domino magis videtur esse acceptum mss et Edit. Col. cujus igitur horum obsequium domino illis magis videtur acceptum Qui quantumcunque voluerit mss qui quando quantumque Arboris? Vel illius qui arborem et fructum totaliter offert. Immo magis etc. ms A. 1 Vict. et Edit. Col. arboris? Immo magis etc. Sic ergo et servitium ms Vict. 13 sic ergo servitium Vero eum diligit in tantum, ut ad eum accedens, totum ei offerat ms A. 1 vero cum eum in tantum dilexit ut ad eum accedens, totum ei offerret Edit. Col. vero cum diligit in tantum eum, accedens totum ei offerat Ecclesiae Praelatis mss A. 1 Vict. 13 et Edit. Col. Ecclesiae tuae Praelatis Munus magis Deo est mss munus Deo est Operibus suis cunctis ms A. 1 omit. cunctis Edit. Col. omittit, suis Velle noscet L. velle nosset Dimittat econtra ms Vict. 13 omitt. econtra Ea opera tantum mss et Edit. Colon. eaque opera tantum Exiget mss exigeret Potius noscet mss potius nosset Propriam non perdit ms A. 1 propriam non perdet Est enim illius praevidere mss A. 1 Vict. 13. Sit enim illius praevidere Cum in bono mss A. 1 Vict. 13 eum in bono Per omnia ms A. 1 per omnia. Sed ut hoc voluntate obedienti faciat, noverit a simili quot sunt voluntatis subditorum genera Filiam cum ms A. 1 Vict. 13 et Edit. Col. filias cum Praecepit ut mss et Edit. Col. praecipit ut Quodque sibi faciendum ms Vict. et Edit. Col. quodque faciendum Sub magisterio mss et Edit. Col. sub ejus magisterio Quaerere curant ms Vict. et Edit. Col. quaerere curent Ancillae vero mss A. 1 Vict. 13 et Edit. Col. ancillae quoque Licentia foras mss et Edit. Col. licentiam foras Quam si forte mss A. 1 Vict. 13 et Edit. Col. omittunt forte Tantum dicunt ms Vict. 13 sed tantum dicunt Concessum fuerit egrediuntur mss concessa fuerit egrediuntur ms Vict. concessa egrediuntur Cessant interim mss A. 1 Vict. 13 et Edit. Col. cessantque interim Vix obedire volens. Haec igitur quia custodia mss A. 1 et Vict. 13 vix obedire volens. Haec qui custodia Si vero aperta causa ei non fuerit, ei occulte mss si autem aperte ausa non fuerit, occulte Ac si quando ms A. 1 aut si quando Quod sic debeam mss A. 1 et Vict. 13 quo sic debeam Inferuntur mihi mss inferuntur tot mihi Contra me agant mss et Edit. Col. contra me agatur Tractentur ut mali. mss et Edit. Colon. tractentur et mali Eorum supposuit. In ms A 1 et caetera hujus Capitis omittuntur Licentia quippe ms Vict. 13 et Edit. Col. licentia igitur Districtionem libenter mss et Edit Col. districtionem licenter Implere vult mss et Edit. Col. implere voluit Regalis filiae ms Vict. 13 regales filiae Rebelles designatur ms Vict. 13 et Edit. Col. rebelliones signantur Quae in perfecto mss quot in perfecto Bono et perfecto debent mss bono debent Non enim leviter Edit. Colon. non ergo leviter Sit regionis ms A. 1 sit regiminis Iste vero, qui ms A. 1. Is vero, qui Non adhuc: sed vitam suscepit (et ideo nomen non habet monachi) assimilatur nummo ponderoso, monetam tamen non habenti, et ideo non aeque venali. Verum sicut ms A. 1 non adhuc suscepit, et ideo non habet nomen Monachi, assimilatur nummo, monetam nondum habenti et ideo nondum venali. At sicut Ita ut habentem ms A. 1 aeque ut habentem Reponere cupit ms A. 1 recuperare cupit Monachalem habere ms A. 1 Monachicum habere Hunc thesauro ms A. 1 hunc in thesauro Falsum, licet apte monetatum, suo ms A. 1 falsum suo Si vere poeniteat manuscript. A. 1 si statim poeniteat A valido denario denarius manuscript. A. 1 ab invalido denarius Sic a perfecto differt Monachus imperfectus ms A. 1. Sic a debili differt Monachus falsus Invalidus enim mss A. 1 Vict. 13 et Edit. Col. Invalidus quippe Quam debeat habere, sed manuscript. A. 1 quam debeat, sed Puto ex aere ms et Edit. Col. puro ex aere Eundem quem perfectus manuscript. A. 1 eundem quem bonus Interiorem retinere ms A. 1 interiorem habere Religiosus videtur ms Vict. 13 religiosus habetur Religiosus habetur ms A. 1 religiosus habeatur Facticius quippe ordo mss Bec. Vict. 13 et Edit. Col. factitii quippe ordinis De causis rationabilibus ms A. 1 de causis irrationabilibus Naturali vero mss et Edit. Col. naturalis vero Deus, ipsi ms A. 1 Deus ipse Est et ille ms A. 1 est ille Munimento ms Vict. 13 juvamento Esse arguat mss A 1 Vict. 13 et Edit. Col. eum coarguat Quia si postea noluerit esse, magis mss. Quod si postea noluerit esse, magis Edit. Col. Quod si postea noluerit hoc esse, magis Habitu vel possessione sive consuetudine mss habitu vel consuetudine mss Victor. Gemmet.et Edit. Colon. habitu vel professione sive consuetudine Quod enim vitem ms Vict. 13 Quid enim vites Vestes ut ms Vict. 13 vestes nisi ut Peccatorum commonet manuscript. A. 1 peccatoremque commonet Haec est enim talaris tunica et polymita quam filio suo Joseph fecisse legitur Jacob Patriarcha mss omittunt. Eum esse sacerdotem ms Vict. 13 et Edit. Col. eum esse debere sacerdotem Coronis utuntur ms A. 1 corona utuntur Tonduntur mss et Edit. Col. tondentur Coactant mss cohortantur eum Officium similiter sacerdotis mss A 1 Vict. 13 et Edit. Col. officium sacerdotis Tantum ferocitatis mss A. 1 Vict. 13 et Edit. Col. taurum feritatis Vitia occidere mss vitia in se occidere Ut suae mentis regnum regat et corporis. ms Vict. 13 omittit Hinc enim ms. Vict. 13 hic enim Vel in ipsa professione ms A. 1 omittit Habitus monachalis ms A. 1 habitus vel consuetudo monachalis Eis imponantur mss A. 1 Vict. 13 et Edit. Colon. eis imponuntur Verum si rigorem arripuerit aliquo instinctu Monachatus; culpisque mss At si Monachus fuerit effectus,culpisque Videbatur esse et mss A. 1 Vict. 13 et Edit. Col. videbatur et Non autem falsum mss non enim falsum Si qua exterius ms A. 1 quae exterius Sine corpore esse potest mss A. 1 Vict. 13 et Edit.Col. sine corpore potest Interiori, Deo et Angelis displicet mss et Edit. Col. interiori, despicitur Sic inflatur pro ms sic inflammatur pro Sed humilis et patiens esset, recte videretur. Sed si, qui non jejunat, ab aliquo reprehendatur mss et Edit. Col. sed humilis et patiens videatur esse; si quia non jejunat, ab aliquo reprehendatur Bene utique ms A. 1 bene, ait Qui adeo mss A. 1 Vict. 13 et Edit. Col. quia adeo Sciendum est ad ms Vict. 13 et Edit. Col. sciendum ad ms A. 1 verum sciendum ad Boni hortulani mss A. 1 Vict. 13 et Edit. Col. more hortulani Terrae earum mss A. 1 Vict. 13 terrae et eorum In loco plantet ms A. 1 in loco sui plantet Tutusque intus possit ms A. 1 tutusque possit Construat illud ms Vict. 13 et Edit. Col. constituat illud Si enim ejus locus non mss A. 1 Vict. 13 et Edit. Col. si enim locus non Vel terra bona ms A. 1 vel terra pura
 
 
-[0663C] {#pl.159.0663c}
+[663C] {#pl.159.663c.2}
 Non est in altum etc. usque ad Cap. 109. Verum quia etc. in ms Beccensi et San-Germani. Tandiu enim virtutes aliae subsistere valent, quandiu firmamentum humilitatis retinent: Ipsa namque velut mons magnus in cujus cacumine lux splendidissima, in valle vero profunda densitas est tenebrarum magna, superius quoque personae multum honestae, inferius vero in valle multum malae inhabitant bestiae. Sunt enim dispositi gradus quibus a valle usque ad montis cacumen ascenditur. Qui vero in valle moratur, tenebrarum densitate caecatur, a bestiis saepe invaditur: qui vero hinc exiens ascendere coeperit, quo altius ascendit, eo rarescentibus tenebris lux ei clarescit, bestiae quoque persequi eum omittunt, honestaeque personae sibi obviam veniunt. Cum autem usque ad montis cacumen pervenerit, inter ipsas personas, luce clara quiescit. Vallis itaque profunda, superbia est, quae quo extollitur, inferius jacet; densitas vero tenebrarum est ignorantia sui, id est cum qui non agnoscit quod sit contemtibilis: malae autem bestiae sunt vitia, eos qui se ignorant conculcantia. Gradus vero quibus ad montis cacumen ascenditur, septem sunt humilitatis gradus quibus ad ejus perfectionem pervaditur. Qui ergo in valle superbiae commanens est; tenebris ignorantiae sui caecatur, vitiisque quibuslibet saepe conculcatur. Qui vero, relicta superbia, per humilitatis gradus ascendere incipit, quo plures ex eis ascenderit, eo ignorantia rarescente aperitur sibi congitio sui. Vitia prius non ut prius eum infestant; sed honestae personae, id est virtutes, ei appropinquant. Cum autem usque ad supremum humilitatis gradum ascenderit, inter ipsas virtutes in clara sui cognitione quiescit.
 Primus itaque humilitatis gradus est quemque contemptibilem cognoscere se esse. Et quia sunt quidam qui contemptibiles quidem se esse cognoscunt, sed inde non dolent: secundus est dolere se contemptibilem esse. Quia vero sunt alii qui se esse contemptibiles dolent: sed confiteri nolunt: tertius est confiteri se esse contemptibilem. Et quia rursus alii qui se contemptibiles esse confitentur, sed nolunt ut ita credatur; quartus est persuadere contemptibilem se esse. Verum quia quidam contemptibiles quidem volunt credi, sed hoc sibi nolunt dici: quintus est pati ut dicatur contemptibilis; quod quia quidam patiuntur, sed tamen pati nolunt ut contemptibiliter tractentur: sextus est ita patienter injuriam sucipere, quasi commodum magnum fieret. Sed quoniam ex horum quidam inviti patiuntur: septimum est amare ut contemptibiliter tractentur. Ubi postquam quis ascenderit, clara est in luce, id est in perfecta sui cognitione; inter honestas quoque personas, id est virtutes, commoratur, quae omnes hoc humilitatis monte, velut aedificium quoddam fundantur. Hujus denique humilitatis omnes illi gradus sunt necessarii, sicut a simili perspicue potest videri. Si enim dominus quispiam servum haberet quem pro culpa sua tradere morti deberet, positaque ratione cum eo, servus culpam occultare velut in tenebris vellet, vel si cognosceret, non inde doleret, aut si doleret coram aliis, domino licet jubente confiteri nollet, aut si confiteretur, persuadere nollet ut hoc ita crederetur, aut si vellet culpabilis credi, pati tamen nollet ut diceretur culpabilis, aut si hoc sibi pateretur dici, non tamen pati vellet ut sicut culpabilis tractaretur, aut hoc patiens non ita tractari amaret, licet hoc velle dominum sciret, non ei profecto culpam illam Dominus dimitteret, imo magis iniquum servum eum puniret: sic nec nostras nobis culpas Dominus dimittet, si non nos gradibus iisdem humiliaverimus sicut ipse jubet. Superbis potest mss Vict. 13. et Corb. 307 superbus potest. Edit. Col. superbos potest Jacuerit ms Vict. 13 et Corb. 307 jacuerat Toleraverit mss Vict. 13 et Corb. 307 toleraverat Quicunque ad hunc ms Vict. 13 et Edit. Col. qui ad hunc Judicet: imitans ms Vict. 13 et Edit. Col. judicet,esse imitans Diabolo servire et adhaerere ms Vict. 13 et Edit.Col. diabolo, scilicet, adhaerere ms Corb. 307 diabolo adhaerere Sic et singulae quaeque creaturae mss Vict. 13 et Corb. 307 Sic et singula quaeque creata Diutius toleravit mss Vict. 13 et Corb. 307 diutius toleravit Quid vel quales nati mss Vict. 13 et Corb. 307 quid nati Esse cognoscunt et fatentur. sed ms Corb. 307 esse fatentur,sed ms Vict. 13 et Edit. Col. esse cognoscunt, sed De eo dicere mss et Edit. Col. de eo diceret Pro effensione sua ms Vict. 13 de offensione sua Unde se non dolere fateretur ms Vict. et Edit. Col. unde se dolere non fateretur Ut scilicet qualiter mss Vict. 13 Corb. 307 et Edit.Col. quia qualiter Fore, in cordibus ms Vict. 13 et Edit. Col. fore, ita in cordibus Quod si Deus mss Corb. 307 Vict. 13 et Edit. Col. Quia si Deus Magis elegit ms Vict. 13 magis eligit Poenitentiam protelare ms Corb. 307 Vict. 13 et Edit. Col. poenitentiam gratis protelare Quantumcunque gravis mss Corb. 307 Vict. 13 et Edit. Col. quamlibet gravis Igitur gradui mss Vict. 13 Corb. 307 et Edit.Col. igitur gradu Qui enim ad mss Vict. 13 et Corb. 307. Qui ut ad Ascendant iis necesse mss Vict. 13 Corb. 307 et Edit. Col. ascendant, necesse Quare opus mss Vict. 13 Corb. 307 et Edit.Colon. Qua in re Est exponenda et apponenda mss Vict. 13 Corb. 307 et Edit. Col. est apponenda Ut quandocunque ms Vict. ut quantuncunque Aut si hoc pateretur mss Vict. 13 Corb. 307 et Edit. Col. Aut si hoc patiens Amaret aut amare non posset (quod mss Vict. 13 Corb. 307 et Edit.Col. amaret, quod Debemus considerare ms A. 1 attendere debemus Quae nobis sunt in nobis mss quae a nobis sunt in nobis Praestita nobis mss praestita sunt nobis Sibi collatis et praestitis mss et Editio. Colon. sibi praestitis Quae a nobis sunt, in nobis mss quae a nobis, in nobis Fecerimus, mala videlicet nostra bonis aliorum ut conferamus, nos mss fecerimus, nos Vel etiam alieno mss Edit. Col. vel etiam alio Si vero justus, mss si vero est justus Quem si diligebat, nunc eum incipit odio habere mss quem si diligebat in Deo, incipit eum habere odio ms A. 1 qui si diligebat etiam in Deo, nunc eum enim incipit habere odio Edit. Colon. quem si diligebat etiam in Deo, nunc eum incipit habere odio Per contrarium vadit ms A. 1 per contrarium facit mss Bec. contrarium facit Diligentem vero magis ms A. 1 diligentem magis In ms A. 1 omittitur hoc Caput cum subsequentibus usque ad Caput 117 cujus similitudinem aliis etiam verbis exprimit. Qui me vident ms Vict. 13 qui hoc vident Cum peccatum mss Vict. 13 Corb. 307 et Edit. Col. cum reatum Meum in die judicii omnis mss Corb. 307 Vict. 13 et Edit. Col. meum omnis Angeli id est diaboli ms Vict. 13 Corb. 307 et Edit.Col. Angeli et diaboli Meas ut in anima non delinquam Edit. Col. meas ut non delinquam Sic igitur sibi mss Corb. 307 Vict. 13 et Edit. Col. sic sibi Bestiis eruat ms Vict. 13 hostibus eruat ms Corb. 307 bestiis eruet Ante Deum ms Vict. 13 apud Deum Tenet irrumpere ms et Edit. Col. tentet irrumpere Tenere valeo ms Vict. 13 tenere volo Homo in his decipitur mss Corb. 307 Vict. 13 et Edit. Col. homo decipitur Quod et hoc facere ms Corb. 307 et hoc facere ms Vict. 13 et Edit. Col. quod hoc facere Potestatem hoc faciendi ms Vict. 13 et Edit. Col. possibilitatem hoc faciendi ms Corb. 307 potestatem faciendi Sed contradicere nolo ms Corb. 307 si contradicere volo Confabulatio ms Vict. 13 et Edit. Col. de consultatione Quod verecundia mss et Edit. Colon. quia verecundia Dejectum Edit. Col. disjectum ms Vict. 13 dissectum Fundit miserabiliter mss Corb. 307 Vict. 13 et Edit. Col. fundit, misera miserabiliter Gravius ille mss gravius te ille Quod tentationis tempore non semper misericordia Dei debeat cogitari mss Vict. 13 Corb. 307 et Edit. Col. Quod non semper misericordia Dei debeat cogitari Quod tempore ms et Edit. Col. quia tempore Haec pensari mss et Edit. Col. haec debent pensari Debet vehementer conari mss Vict. 13 Corb. 307 et Edit. Col. debet conari Et iram et indignationem ms Vict. 13 et iram indignationis Omnibus inferiorem mss Vict. 13 Corb. 307 et Edit. Col. omnibus aliis inferiorem Iram Domini provocaret mss Vict. 13 Corb. 307 et Edit. Col. iram Domini deserviret in medio seu trutina mss Vict. 13 Corb. 307 et Edit. Col. in trutina Sic igitur debemus innocentia, beneficio et praelatione etc. In ms A. 1 contrarius ista ponuntur Quippe illam, qui ms Vict. 13 quippe qui illam ms Corb. 307 quippe illi qui Subvehunt mss Vict. 13 Corb. 307 et Edit.Colon. subeunt Faciem habent mss Vict. 13 Corb. 307 et Edit. Col.omittunt habent Tribus autem mss Vict. 13 Corb. 307 et Edit. Col. Tribus enim Unde procedunt mss Vict. 13 Corb. 307 et Edit.Col. Unde procedere Coenovexia sursum ms Vict. 13 et Edit. Col. coenovexiis sursum De litigio ms Victor. 13 et de litigio ms Corb. 307 litigio In subvectionem mss in subvectione ms et Edit. Col. in subjectione Cum ergo mss et Edit. Col. cum vero Sicut qualitates mss A. 1 Vict. 13 Corb. 307 sicut qualitatis Subitanea est ut mss A. 1 Vict. 13 subitanea, ut Assiduam quis patitur mss A. 1 Corb. 307 et Edit. Col. assiduam patitur ms Vict. 13 assiduam homo patitur Continuam, indignam existit mss continuam qualitatem,indignus assistit Attendendum ms A. 1 attendat Infirmitatis corporis mss A. 1 Vict. 13 Corb. 307 et Edit. Col. infirmitatis corporeae Ut ficus ab ipsa hominis infantia sibi continuus. ms Vict. 13 ut ficus ab ipsa hominis infantia sibi continuus languor sit. mss et Edit. Col. ut ficus ab ipsa hominis infantia sibi quasi continuus Quasi vero casualis mss et Edit Col. casualis vero Quod satis mss et Edit. Col. quo satis facile Sicut naturalem mss et Edit. Col. sicut enim naturalem Vitiorum in firmitate mss et Edit. Col. vitiorum infirmitate Tamen naturalem affectionem mss Vict. 13 Corb. 307 et Edit. Col. tamen naturaliter affectionem ms A. 1 tamen affectionem Hos autem diabolus mss et Edit. Col. hos autem appetitus diabolus Accendit per falsas commoditates, et per eas ms A. 1 accendit,et per eas Aliquid ad suum mss aliquid assum Sic enim mss et Edit. Col. sic autem Aut carnem suam calefaceret mss quo carnem ejus calefaceret Non est mala mss et Edit. Col. non est malus Profunditur mss diffunditur ms Corb. 307 effunditur Ille qui aquam mss ille aquam Iste naturam humanam vagam infra ms Corb. 307 iste humanam infra ms A. 1 iste naturam Ita et justum praevidere condecet mss sic et iste procurare debet mss Corb. 307 Vict. 13 sic et istum providere condecet Quoad peccatum mss quo ad peccatum Quam quidem pacem etc. ms A. 1 haec usque ad finem capitis omit. ms Vict. 13 omittit quidem Melius habere mss Vict. 13 Corb. 307 melius secum habere Quam Deo donante expectamus ms A. 1 quae tamen in praemium recipitur post hanc solam vitam Si tres, etc. ms A. 1 haec omit. usque ad, Duo itaque, etc. quae etiam contrahit Potes intellige et te mss et Edit. Col. potes intelligere Notandum siquidem, quod humanae naturae quatuor sunt status, ms A. 1. Quatuor quippe humanae naturae sunt status Beata vita vel misera mss A. 1 Corb. 307 beata vel misera Postremi miseri ms A. 1 postremi sunt miseri Temporaliter laboremus ms A. 1 addit; nam et aeternum praemium aeterno promerendum servitio esset, si utrumque simul esse posset Homo quia aeternum ms A. 1 verum quia homo aeternum Si Deus laborando aeternum exigeret obsequium. Sed Deus mss. Si Deo aeternum laborando exhiberet obsequium, Deus Edit. Col. Nisi Deo, etc. ut in mss Vitae homines mss et Edit. Col. vitaeque homines Et Deus eum coadjuvet mss et Edit. Col. et Deus ei hoc coadjuvet Qui vero non a ms A. 1 Quod si non a Deo deservire ceperit mss A. 1 Corb. 307 Deo servire ceperit Praecedentis exigit praemium mss A. 1 Corb. 307 praecedentis praemium Recompensabit in malum, sicut ms A. 1 recompensabit. Sicut Habere voluerit ms A. 1 habere noluerit Malo, non carebit mss et Edit. Col. malo carebit praemio ms Corb. 307 malo, vitae aeternae carebit praemio Quia ejus sibi ms A. 1 cujus sibi Nullum fert ms Vict 13 nullum facit Lac et lanam mss A. 1 Vict. 13 Corb. 307 et Edit. Col. lac vel lanam Ferre poterunt? mss A. 1 et Edit. Col. ferre poterint? ms Corb. 307 ferre potuerint? ms Vict. 13 facere poterint? Et etiam bonum mss Corb. 307 Vict. 13 et Edit. Col. vel etiam bonum ms A. 1 vel bonum Qui ordinis mss A. 1 Vict. 13 Corb. 307, et Edit. Col. qui eum ordinis Cum enim quispiam quid agit ms A. 1 cum enim quippiam agit Aliis judicat mss aliis indicat Medicus namque herbam ms A. 1 si enim medicus herbam Aliquam si diceret ms A. 1 quandam diceret Aegroto saluti feram esse, ac ut ea comederet, ms Vict. 13 cognosco salutiferam esse. Et non ex ea comederet, Quam eam verbo mss A. 1 Corb. 207 quam verbo Aliis manifestat mss Vict. 13 Corb. 307 et Edit. Col. caeteris manifestat ms A. 1 caeteris indicat Eisdem omnibus mss A. 1 Corb. 307 isdem omnibus Deo et hominibus mentimur ms A. 1 omittit, Deo et hominibus Ponamus custodiam mss A. 1 Vict. 13 Corb. 307 et Edit. Col. ponamus custodem Sua in ordine ms A. 1 suo quoque ordine mss Corb. 307 Vict. 13 et Edit. Col. suo in ordine Superimponit pietati mss superimponit menti Ipsa tamen ms A. 1 ipse tamen Primus quinque mss primis quinque De ipsis suis exemplis aliis ms A. 1 de ipsis exemplo sui aliis ms Corb. 307 de sui exemplo aliis Accendit, eandemque mss accendit eandem Edit. Col. accedit eandemque Nullam tamen ab eo mss A. 1 Vict. 13 Corb. 307. nullam ab eo Menti aspiret; ad mss A. 1 Corb. 307 menti aspirat; ad Ut quod videlicet mss A. 1 Vict. 13 cum quod videlicet ms Corb. 307 cumque videlicet Sit sibi mss A. 1 Corb. 307 fit sibi Unde notandum quod ms A. 1 verum sciendum quia Sensus regit et ad ms A. 1 sensus ad Dissimila semper habent ms A. 1 dissimilia habent ms A. 1 dissimilia habent Aut stultitia mss A. 1 Vict. 13 et Edit. Col. atque stultitia Sicut perfecte mss A. 1 Vict. 13 Corb. 307 et Edit. Col. sicut enim perfecte Hic ergo quod sibi Edit. Col. hoc ergo sibi Peccatum odium mss et Edit. Col. peccati odium Desiderat. mss addunt: Hic namque illud habet verecundiae genus, quae partim coram Deo, partimque est coram hominibus. Quae et ipsam mss quae et ipsa Verecundia namque etc. ms A. 1. omittit usque ad finem capitis. Qualem esse debemus, verecundamur mss Vict. 13 Corb. 307 quales non esse debemus erubescimus et verecundamur Perfecta, ut saltem mss et Edit. Colon. perfecta ut coram omnibus velit; nec ita est imperfecta,ut saltem De tribus generibus quae ms Vict. 13 et Edit. Col. de tribus quae Tria genera notantur mss A. 1 Vict. 13 et Edit.Col. tria notantur Quid vetitum agat mss Quid vetitum agit ms A. 1 quid illicitum agit Ut enim educatur etc. ms A. 1 Haec et alia omnia quae sequuntur de Similitudinibus omittit: et praeadductis subjungit similitudinem militis spiritualis et militis temporalis, et de Cellario Domini: quae non exstant huc usque in Editis. Sic enim primum Vict. 13 et Corb. 307 sic ei primum Diversa pati mss. Vict. 13 et Corb. 30 adversa pati Postea negotio, ratione officii, cui mss Vict. 13 et Corb. 307 omittunt, negotio, ratione officii, Alieno scindere mss. Vict. 13 Corb. 307 et Edit. Col. alieno incidere Proficiat mss Vict. 13 Corb. 307 et Edit. Col. sibi prosit Quem magni ms Corb. 306 si quem magni Edit. Col. quam magni Edit. Col. quam magni Lacerat mss Vict. 13 Corb. 307 et Edit. Col. dilacerat Taliter etiam est mens ms Vict. 13 taliter etiam mens ms. Corb. 307 taliter et mens Citius surgit mss Vict. 13 Corb. 307 et Edit. Col. ocius surgit Sit mens a ms Vict. et Edit. Col. sic mens a ms. Corb. 307 si mens a Corporis desidia Edit. Col. torporis desidia Refrigerium mss Vict. 13 Corb. 307 et Edit. Col. refrigerationem Tentaris ms Corb. 307 tentaturus Vigilantiae oculo praeviderit mss Vict. 13 Corb. 307 et Edit. Col. vigilanti oculo providerit Caeterum vero sicut mss Vict. Corb. 307 caeterum sicut Quanto gloriosiores ms Vict. quanto gratiosiores A. Cum omnibus mss. Vict. Corb. et Edit Col. cum in omnibus Quaerendum est ms Vict. quaerendum etiam Nullo modo est mss. Vict. Corb. nullo modo erit Non cognoverit mss Vict. Corb. et Edit. Col. non cognovit Contemnendo etiam dicunt mss Vict. Corb. et Edit. Col. contemnendo dicunt Eis talia mss Vict. Corb. et Edit. Col. ejus talia Amplius quoque dicunt: satis mss et Edit. Col. amplius quoque, satis Nec jam possum mss Vict. Corb. et Edit. Col. nec jam possem Donec Deo de omnibus ms Vict. donec de omnibus Et parsimoniis mss. Vict. et Corb. parsimoniae Boni operis operari mss Vict. Corb. et Edit. Col. boni operari Quaerat quandoque pertingere ms Vict. queat pertingere ms Corb. queat quandoque pertingere Multae scientiarum sententiae ms Vict. multae sententiarum scientiae ms Corb. multae scientiae Ad hoc ut mss Corb. Vict. et Edit. Col. ut Quisquis enim legit ms Vict. et Edit. Col. quia cum quis legit ms. Corb. quod quisquis legit Et ratione mss Vict. Corb. et Edit. Col. Ex ratione Sed hoc velle demus quod Deus mss Vict. Corb. sed quod Deus At noverunt quod Deus voluit; sed voluerunt quod Deus voluit eos velle debere, et viam mss et Edit. Col. at noluerunt quod Deus voluit; sed voluerunt quod Deus voluit eos velle debere; et viam mss Vict. et Corb. At voluerunt quod Deus voluit eos velle debere, et viam Sic itaque cum et ipse ms Vict. Sic et ipse cum ms Corb. sic utique cum et ipse Virtutem expello ms Vict. et Edit. Col. inanitatem expello Quod bonis ms Vict. et Edit. Col. Quod bonus De omnibus hominibus bonis et malis ms Vict. de omnibus bonis et malis Deputatur ms Vict. Corb. et Edit. Col. reputatur Carnalis seu naturalis appetitus mss Corb. Vict. et Edit. Col. carnalis appetitus Confiteri debeo ms Vict et Edit. Col. profiteri debeo Illiusque damnum mss Vict. Corb. et Edit. Col. illius damnum De bonis et malis ms Vict. de bonis omnibus et malis Sed quando mss Vict. Corb. et Edit. Col. Quando Non jam per spem ms Corb. non jam per speciem ms Vict. jam per speciem Si ille intellectu mss Vict. Corb. et Edit. Col. si intellectu Aliquando male praecipitur, et bene obeditur. ms Vict. omittit Et serventur mss Vict. Corb. et Edit. Col. et servatur Pro poenam te accipiam ms Vict. poenam pro te excipiam ms Corb. pro te eripiam Cessarent ms Vict. cessassent Sive in hac mss Vict. Corb. sive et in hac Non quia regem mss Corb. Vict. non regem Ratio assimilatur.. appetitus. . voluntas mss Vict. Corb. ratione assimilatur.. appetitu . . . voluntate In voluntate suggestionis mss Vict. Corb. et Edit. Col. involuntate cogitationis Cum voluntate operandi ms Vict. in voluntate operandi Non debet qui mundus est subsistere ms Vict. non deberet mundus sustinere Edit. Col. non debet mundus subsistere Videns hominem mss et Edit. Col. videas hominem Ad haec videre mss haec videre ms Vict. hoc videre Cum diabolus nequit monachatum alicui dare odio. nititur ms Gem. G. 40. Cum diabolus monachum nequit obruere vitae quam professus est odio, nititur Monachatum propositum mss monachicum propositum Loco suscepit ms Gem. loco incepit Multimodis.. nec ad ms Gem. G. 40 illum stultum nimis, imprudentemque multimodis versutiis arguere non cessat; ut dum illi persuadet incepto Dei beneficio ingratum existere; justo judicio Dei nec ad Diu teneat ms Gem. omittit, diu Improbando proposito etc, ms Gem. improbando initio meditatur; nunquam ad finem perfectionis tendere conatur. Nam quoniam illi Structuram bonae ms Vict. fructum bonae Ut fit ut ms unde fit ut Conculcatione ms Gem. convulsione Appetitu movetur ms Gem. appetitu mutatur Quales putas ramos extenderet ms Gem. qualis arbor inde prodiret Scilicet ut crescant mss Corb. Vict. et Edit. Colon.omittunt, scilicet Audistis, quaeso mss vidistis, quaeso Solis mallei percussionibus ms Vict. Corb. et Edit. Col. solis percussionibus Minceam suo mss et Edit. Col. nunc eam Nunc etiam discreto levamine ms Vict. et Edit. Col. nunc etiam levamine Tenera quidem tenetis mss Corb. Vict. et Edit. Col. tenera quidem teneris Hic unde gratias Deo agat, habet mss Corb. Vict. et Edit.Col. hoc unde Deus gratias scit ei, habet Ille vero.. minime ms Vict. et Edit. Col. illi vero..misericordiae Pro functione mss. et Edit. Col. perfunctorie Alius vero qui charitatem ms Vict. et Edit. Col. Aliis vero charitatem Charitas enim mss Corb. Vict. Charitatis enim Naturale enim est mss Corb. natura enim est Ille vero ab ipso Edit. Col. illo vero ab ipso Ipsa quoque surgebat mss Vict. Corb. ipsa quoque erigebatur Evigilavit, promissi mss Vict. Corb. evigilavit, et promissum et promissi Relatas ms Vict. nobis relatas Alterius velut mss Vict. Corb. alterius vero Rostro percutit ms Vict. rostro male percutit Ut ipse absque ms Vict. Corb. et Edit. Col. quod et ipse absque Angliam exivit mss et Edit. Col. Anglia exivit Tandem precatu ms Victor. Ac tandem precatu Insidebat consecuti mss Vict. Corb. insidebat subsistentem consecuti Hanc grato obsequia mss hanc grato obsequio ms Vict. ac grato obsequio Nec se sub ms Vict. nec de sub Parati sunt eum mss Vict. Corb. parati eam Annexum habebat ms Vict. et Edit. Col. annexum habens Et more avis ms Vict. et Edit. Colon. si more avis Autument ms Vict. et Edit. Col. autumant Et gratia mss Vict. Corb. et Edit. Col. et gratia Dei Si hic mss et Edit. Col. si hinc Per fidem parentum in ipso ms Vict. fide in ipso ms Corb. fide parentum in ipso ms Corb. 307. Explicit liber sancti Anselmi Cantuariensis archiepiscopi, De similitudinibus. In ms. Bec. leiguntur insuper duae Similitudines: una de Milite; altera de Cellario, quae etiam habentur in ms San-Germani A. 1.

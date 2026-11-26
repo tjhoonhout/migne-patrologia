@@ -1,17 +1,17 @@
 ---
-id: pl.196.5930
-sigla: pl.196.letters-of-hugh-of-champfleury
+id: pl.196.5930.la
+work: pl.196.5930
 title: "Letters of Hugh of Champfleury"
-work: "Letters of Hugh of Champfleury"
 creator: "Hugo de Campo Florido"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 196"
+authority-type: father
+edition: "PL 196"
 columns: "196–1588C"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5930.xml)"
 status: current
-anchors: "sigla.reference — {#pl.196.colN}"
+anchors: "migne-column — {#pl.196.colN}"
 ---
 
 # Letters of Hugh of Champfleury
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.196.colN}"
 **Author**: Hugo de Campo Florido  
 **Series**: PL 196  
 **Columns**: 196–1588C  
-
 [196] {#pl.196.196}
 Epistolae Hugonis de Campo Florido
 HUGONIS DE CAMPO FLORIDO EPISTOLAE.(DUCHESNE, Script. Rer. Franc., IV, 635 et seq.)

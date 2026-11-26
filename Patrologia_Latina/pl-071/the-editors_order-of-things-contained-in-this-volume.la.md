@@ -1,17 +1,17 @@
 ---
-id: pl.071.4425
-sigla: pl.71.order-of-things-contained-in-this-volume
+id: pl.071.4425.la
+work: pl.071.4425
 title: "Order of things contained in this volume"
-work: "Order of things contained in this volume"
 creator: "The Editors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 71"
+authority-type: father
+edition: "PL 71"
 columns: "71"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4425.xml)"
 status: current
-anchors: "sigla.reference — {#pl.71.colN}"
+anchors: "migne-column — {#pl.71.colN}"
 ---
 
 # Order of things contained in this volume
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.71.colN}"
 **Author**: The Editors  
 **Series**: PL 71  
 **Columns**: 71  
-
 [71] {#pl.71.71}
 Ordo rerum quae in hoc tomo continentur
 ORDO RERUM QUAE IN HOC TOMO CONTINENTUR.

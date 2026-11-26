@@ -1,25 +1,24 @@
 ---
-id: pl.220.4077
-sigla: pl.220.index-on-widows
+id: pl.220.4077.la
+work: pl.220.4077
 title: "Index on widows"
-work: "Index on widows"
 creator: "The Editors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 220"
-columns: "220–0724"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 220"
+columns: "220–724"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4077.xml)"
 status: current
-anchors: "sigla.reference — {#pl.220.colN}"
+anchors: "migne-column — {#pl.220.colN}"
 ---
 
 # Index on widows
 
 **Author**: The Editors  
 **Series**: PL 220  
-**Columns**: 220–0724  
-
+**Columns**: 220–724  
 [220] {#pl.220.220}
 Index de viduis
 CLXI. INDEX DE VIDUIS.
@@ -43,14 +42,14 @@ Vidua qualis eligi debeat ad viduitatis professionem, S. Ambrosius, XVI, 237 .--
 ### IV.-- Officia viduarum, quaenam vitanda ab eis.
 
 
-[0722] {#pl.220.0722}
+[722] {#pl.220.722}
 IV.-- Officia viduarum, quaenam vitanda ab eis.
 Ut liberos educet vidua, parentes colat, Deo placere desideret, etc., S. Ambrosius, XVI, 236 .--Primum pietatis officium, secundum hospitalitatis studium, et humilitatis obsequium, tertium, misericordiae ministerium, ibid., 238 .--Viduae nurus suas instituere debent, quae possint in his maturae subsidium habere senectutis, ibid., 244 .--Magis cavere debent ne locum sinistrae relinquant opinioni et cur, ibid., 242 .--Quando honorandi parentes a vidua, S. Hieronymus, XXII, 551 .--Semper in manibus tuis sit divina lectio et crebrae orationes, ibid., 730 , 731 .--Cavendae nutrices et servi, ibid., 551 .--Vestium cultus, ibid., 553 .--Cavendae juvenum confabulationes, ibid., 556 . Viduae quibus operibus debeant incumbere, id., 347.--Viduis diligentior orationum cura videtur injuncta, S. Augustinus, XXXIII, 506 .--Viduae ab avaritia caveant, id., XL, 447 , 448 .--Vidua vera instat orationibus, S. Salvianus Mass., LIII, 195 .--Officium viduae adhaerere Deo, et instare orationibus, S. Fulgentius, LXV, 318 .--Qualiter in cibo et conviviis se gerat vidua, ibid., 318 .--Viduas clericorum, mortuis conjugibus, vetant canones iterum nubere, id., LXXVII, 710 .--Viduae quae Ecclesiae stipendiis aluntur suis praecibus Ecclesiam debent adjuvare, Isidorus Mercator, CXXX, 348 .--Viduis colloquia carnalia fugienda, S. Petrus Damianus, CXLIV, 493.
 
 ### V.-- De habitu viduarum.
 
 
-[0723] {#pl.220.0723}
+[723] {#pl.220.723}
 V.-- De habitu viduarum.
 Vidualis habitus a matronali distinctus, S. August., XXXIII, 1081 .--In nigellis vestibus esse innuitur. ibid. --Viduarum fuerunt certa vestimenta temporibus patriarcharum, id., XXXIV, 583 .--Ornatus et habitus viduarum, S. Fulgentius Rusp., LXV, 317 .--Viduae Hispanae quo colore velum habuerunt, S. Paulin. Aquil., XCIX, 329 .--Suscipientes vel invitae velum non deponant amplius, ibid. --An viduae velari possint, S. Petrus Damianus, CXLV, 374 .
 
@@ -60,7 +59,7 @@ De viduis liber unus, S. Ambrosius, XVI, 234 .
 Epistola de viduitate servanda, S. Hieronymus, XXII, 550 .
 
 
-[0724] {#pl.220.0724}
+[724] {#pl.220.724}
 Epistola ad viduam: quo modo superstites parvulos educare, qualemque ipsa vitam traducere debeat, edocet, ibid., 724.
 Quo modo vivere debeat vidua, quae sine liberis derelicta est, ibid., 982 et seqq.
 Epistola de monogamia, ibid., 1046.

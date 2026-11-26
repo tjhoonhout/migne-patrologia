@@ -1,17 +1,17 @@
 ---
-id: pl.040.962
-sigla: pl.40.on-the-contempt-of-the-world
+id: pl.040.962.la
+work: pl.040.962
 title: "On the Contempt of the World"
-work: "On the Contempt of the World"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 40"
+authority-type: father
+edition: "PL 40"
 columns: "40"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/962.xml)"
 status: current
-anchors: "sigla.reference — {#pl.40.colN}"
+anchors: "migne-column — {#pl.40.colN}"
 ---
 
 # On the Contempt of the World
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.40.colN}"
 **Author**: Uncertain author  
 **Series**: PL 40  
 **Columns**: 40  
-
 [40] {#pl.40.40}
 De contemptu mundi
 SERMO DE CONTEMPTU MUNDI, INCERTI AUCTORIS.
@@ -66,5 +65,5 @@ CAPUT VIII. Epilogus.
 Quapropter, fratres charissimi, nos illud evangelicum ruminantes, Quid prodest homini si universum mundum lucretur, animae vero suae detrimentum patiatur? Vel quam commutationem dabit homo pro anima sua (Id. XVI, 26) ? voluntarie pro Christo nunc ponamus quandoque dimittenda: ne, quod absit, pro transitoriis amittamus aeterna. Hauriamus antidotum momentaneae amaritudinis, ut quandoque percipiamus immensae gaudia salutis. Sic modo curramus, ut in futuro comprehendamus: ubi inveniemur, ibi judicabimur. Non perdamus tempus acceptabile: non enim erit apud inferos locus poenitentiae. Dum igitur vacat, dum sumus in via, adversario nostro legi Dei consentiamus. Lex quippe divina noster ideo dicitur adversarius, quia nostris carnalibus omnino contradicit voluptatibus. Adversario itaque nostro, id est, Evangelio, dum rex exspectat, dum nos adhuc ad pacem invitat, nuntios mittamus; cum eo pacis foedus ineamus: ut cum venerit ille magnus paterfamilias, non ut servos inutiles puniendos, sed ut filios haereditandos inveniat, secumque introducat ad nuptias, ut de suis beneficiis sibi perennes reddamus gratias Jesu Christo Domino nostro, qui cum Patre et Spiritu sancto vivit et regnat in saecula saeculorum. Amen.
 
 
-[40] {#pl.40.40}
+[40] {#pl.40.40.2}
 Addunt Mss., ad Clericos. Ms. Regius, ne.

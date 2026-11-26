@@ -1,17 +1,17 @@
 ---
-id: pl.136.6416
-sigla: pl.136.report-on-the-constantinople-embassy
+id: pl.136.6416.la
+work: pl.136.6416
 title: "Report on the Constantinople Embassy"
-work: "Report on the Constantinople Embassy"
 creator: "Liutprand of Cremona"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 136"
+authority-type: father
+edition: "PL 136"
 columns: "136"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6416.xml)"
 status: current
-anchors: "sigla.reference — {#pl.136.colN}"
+anchors: "migne-column — {#pl.136.colN}"
 ---
 
 # Report on the Constantinople Embassy
@@ -19,287 +19,286 @@ anchors: "sigla.reference — {#pl.136.colN}"
 **Author**: Liutprand of Cremona  
 **Series**: PL 136  
 **Columns**: 136  
-
 [136] {#pl.136.136}
 Relatio de legatione Constantinopolitana
 LIUTPRANDI CREMONENSIS EPISCOPI RELATIO DE LEGATIONE CONSTANTINOPOLITANA.
 Ottones Romanorum invictissimos imperatores augustos, gloriosissimamque Adelheidem imperatricem augustam, Liudprandus 1 sanctae Cremonensis ecclesiae episcopus, semper valere, prosperari. triumphare, anhelat, desiderat, optat.
 
 
-[0909C] {#pl.136.0909c}
+[909C] {#pl.136.909c}
 1. Quid causae fuerit, quod prius litteras 2 sive nuntium meum non susceperitis, ratio subsequens declarabit. Pridie Nonas Junii Constantinopolim venimus, et ad contumeliam vestram turpiter suscepti, graviter turpiterque sumus tractati; palatio quidem satis magno et aperto, quod nec frigus arceret, sicut nec calorem repelleret, inclusi sumus; armati milites appositi sunt custodes, qui meis omnibus exitum 3 , caeteris prohiberent ingressum. Domus ipsa solis nobis inclusis pervia, a palatio adeo sequestrata, ut eo nobis non equitantibus, sed ambulantibus, anhelitus truncaretur. Accessit ad calamitatem nostram, quod Graecorum vinum ob picis, taedae, gypsi commixtionem nobis impotabile fuit. Domus ipsa erat inaquosa, nec sitim saltem aqua extinguere quivimus, quam data pecunia emeremus. Huic magno vae, vae aliud appositum est, homo scili . . . orum 4 custos, qui cotidianos sumptus praeberet, cui similem si requiras, non terra sed infernus forsan dabit; is enim quicquid calamitatis, quicquid rapinae, quicquid dispendii, quicquid luctus, quicquid miseriae excogitare potuit, quasi torrens inundans in nos effudit. Nec in centum viginti diebus una saltem praeteriit, quae non gemitus nobis praeberet et luctus.
 
 
-[0911A] {#pl.136.0911a}
+[911A] {#pl.136.911a}
 2. Pridie Nonas Junii, ut superius scripsimus, Constantinopolim ante portam Caream 5 venimus, et usque ad undecimam horam cum equis, non modica pluvia, expectavimus. Undecima vero hora non ratus Nicephorus nos dignos esse tam ornatos vestra misericordia equitare, venire jussit, et usque in praefatam domum marmoream, invisam, inaquosam, patulam, sumus deducti; octavo autem Idus 6 sabbatho primo dierum pentecostes, ante fratris ejus Leonis coropalati 7 et logothetae praesentiam sum deductus, ubi de imperiali vestro nomine magna sumus contentione fatigati. Ipse enim vos non imperatorem, id est βασιλέα, sua lingua, sed ob indignationemῥῆγα, id est regem, nostra vocabat. Cui cum dicerem, quod significatur idem esse, quamvis quod significat diversum, me, ait, non pacis sed contentionis causa venisse; sicque iratus surgens, vestras litteras, vere indignans, non per se sed per interpretem suscepit, homo ipse ad personam satis procerus, falso humilis, cui si innisus homo fuerit, manum ejus perforabit.
 
 
-[0911B] {#pl.136.0911b}
+[911B] {#pl.136.911b}
 3. Septimo autem Idus 8 ( Jun. 7), ipso videlicet sancto die pentecostes, in domo, quae dicitur Στεφάνα, id est Coronaria, ante Nicephorum sum deductus, hominem satis monstruosum, pygmaeum, capite pinguem, atque oculorum parvitate talpinum, barba curta, lata, spissa et semicana foedatum, cervice digitali turpatum, prolixitate et densitate comarum satis hyopam [hirtum] 9 , colore Aethiopem, cui per mediam nolis occurrere noctem, ventre extensum, natibus siccum, coxis ad mensuram ipsam brevem longissimum, cruribus parvum, calcaneis pedibusque aequalem, villino [byssino] sed nimis veternoso vel diuturnitate ipsa foetido et pallido ornamento indutum, Sicioniis calceamentis calceatum, lingua procacem, ingenio [ingeniis] vulpem, perjurio seu mendacio Ulyxem. Semper mihi, domini mei imperatores 10 augusti, formosi, quanto hinc formosiores visi estis? Semper ornati, quanto hinc ornatiores? Semper potentes, quanto hinc potentiores? Semper mites, quanto hinc mitiores? Semper virtutibus pleni, quanto hinc pleniores? Sedebant ad sinistram, non in eadem linea, sed longe deorsum duo parvuli imperatores 11 , ejus quondam domini nunc subjecti, cujus narrationis initium hoc fuit:
 
 
-[0912A] {#pl.136.0912a}
+[912A] {#pl.136.912a}
 4. « Debueramus, immo volueramus, te benigne magnificeque suscipere; sed domini tui impietas non permittit, qui tam inimica invasione Romam sibi vindicavit, Berengario 12 et Adelberto contra jus fasque vitam abstulit, Romanorum alios gladio, alios suspendio interemit, oculis alios privavit, exilio alios relegavit 13 , et imperii nostri insuper civitates homicidio aut incendio sibi subdere 14 temptavit; et quia affectus ejus pravus effectum habere non potuit, nunc te malitiae hujus suggestorem atque impulsorem, simulata pace, quasi ἄσκοπον 15 , id est exploratorem, ad nos direxit. »
 5. Cui inquam ego: « Romanam civitatem dominus meus non vi aut tyrannice invasit, sed a tyranni, immo tyrannorum jugo liberavit. Nonne effeminati dominabantur ejus? et quod gravius sive turpius, nonne meretrices? Dormiebat, ut puto, tunc potestas tua, immo decessorum tuorum, qui nomine solo, non autem re ipsa, imperatores Romanorum vocantur. Si potentes, si imperatores Romanorum erant, cur Romam in meretricum potestate sinebant? Nonne sanctissimorum paparum alii sunt relegati, alii a te aflicti, ut neque cotidianos sumptus nec elemosinam habere quirent? Nonne Adelbertus contumeliosas litteras Romano et Constantino, decessoribus tuis, imperatoribus misit? Nonne sanctissimorum apostolorum ecclesias rapinis expoliavit? Quis ex vobis imperatoribus, zelo Dei ductus, tam indignum facinus vindicare et sanctam ecclesiam in statum proprium reformare curavit? Neglexistis vos, non neglexit dominus meus, qui a finibus terrae surgens Romamque veniens, impios abstulit, et sanctorum apostolorum vicariis potestatem et honorem omnem contradidit. Postmodum vero insurgentes contra se et domnum 16 apostolicum, quasi jurisjurandi violatores, sacrilegos, dominorum suorum apostolicorum tortores, raptores, secundum decreta imperatorum Romanorum, Justiniani, Valentiniani, Theodosii et caeterorum, cecidit, jugulavit, suspendit, et exilio relegavit; quae si non faceret, impius, injustus, crudelis, tyrannus esset. Palam est, quod Berengarius et Adelbertus sui milites effecti, regnum Italicum sceptro aureo ex ejus manu susceperant 17 , et praesentibus servis tuis, qui nunc usque supersunt et hac in civitate degunt, jurejurando fidem promiserunt. Et quia, suggerente diabolo, hanc perfide violarunt, juste illos, quasi desertores sibique rebelles, regno privavit; quod ita subditis tibi et postmodum rebellibus faceres. »
 
 
-[0913A] {#pl.136.0913a}
+[913A] {#pl.136.913a}
 6. « Sed non, ait, Adelberti hoc profitetur miles. Cui inquam: Si secus dixerit, meorum aliquis militum, si jubes, cras, ita rem esse, duello declarabit. Esto, inquit, fecerit haec, ut ais, juste. Nunc cur imperii nostri terminos bello incendioque aggressus sit, expedi. Amici eramus, societatemque indissolubilem, nuptiis interpositis, facere cogitabamus. »
 7. « Terram, inquam, quam imperii tui esse narras, gens incola et lingua Italici regni esse declarat. Tenueruntque illam potestative Langobardi; quam et Lodovicus, Langobardorum seu Francorum imperator, de manu Saracenorum, multitudine prostrata, liberavit. Sed et Landulphus, Beneventanorum et Capuanorum princeps, septennio potestative eam sibi subjugavit. Nec a servitutis ejus seu successorum suorum jugo usque ad praesens exiret, si non, immensa data pecunia, Romanos 18 imperator nostri regis Hugonis amicitiam emeret. Et haec causa fuit, quod nepoti suo et aequivoco, regis nostri, ejusdem Hugonis, spuriam conjugio copulavit 19 . Et, ut considero, domino meo non gratiam, sed impotentiam ascribis, quod post. Italiae seu Romae acquisitionem tot annis eam tibi dimiserit. Societatem vero amicitiae, quam te parentela voluisse facere dicis, fraudem nos dolumque tenemus; pausanas [inducias] exigis, quas nec te exigere neque nos concedere ratio ipsa compellit. Verum ut fallacia exsculpatur, veritas non reticeatur: misit me dominus meus ad te, ut si filiam Romani imperatoris et Theophanae imperatricis, domino meo filio suo, Ottoni imperatori augusto, in conjugium tradere volueris, juramento mihi affirmes, et ego, pro gratiarum recompensatione haec et haec dominum meum tibi facturum et observaturum, jurejurando affirmabo. Sed et optimam amicitiae arabonam 20 fraternitati tuae nunc dominus meus contulit, cum Appuliam omnem potestati subditam, meo interventu, cujus hoc suggestione malum factum esse dicis 21 . Cujus rei tot sunt testes quot sunt totius Appuliae habitatores. »
 
 
-[0913C] {#pl.136.0913c}
+[913C] {#pl.136.913c}
 8. ( An. 968, Jun. 7.) « Secunda, inquit Nicephorus, hora jam transiit; προέλευσις, id est processio, nobis est celebranda. Quod nunc instat agamus. Contra haec, cum oportunum fuerit, respondebimus. »
 9. Non pigeat me, προέλευσιν ipsam describere 22 , et dominos meos, audire. Negotiatorum multitudo copiosa ignobiliumque personarum, ea sollempnitate, collecta, ad susceptionem et laudem Nicephori, a palatio usque ad sanctam Sophiam, quasi pro muris, viae margines tenuit, clypeolis tenuibus satis et spiculis vilibus dedecorata. Accessit et ad dedecoris hujus augmentum, quod vulgi ipsius potior pars, ad laudem ipsius, nudis processerat pedibus. Credo sic eos putasse sanctam ipsam potius exornareπροέλευσιν. Sed et optimates sui, qui cum ipso per plebeiam et discalceatam multitudinem ipsam transierant, magnis et nimia vetustate rimatis tunicis erant induti. Satis decentius cotidiana veste induti procederent. Nullus est cujus atavus hanc novam haberet. Nemo ibi auro, nemo gemmis ornatus erat, nisi ipse solus Nicephorus, quem imperialia ornamenta, ad majorum personas sumpta et composita, foediorem reddiderant. Per salutem vestram, quae mihi mea carior extat, una vestrorum pretiosa vestis procerum, centum horum et eo amplius pretiosior est! Ductus ego ad προέλευσιν ipsam, in eminentiori loco juxta psaltas, id est cantores, sum constitutus.
 
 
-[0914B] {#pl.136.0914b}
+[914B] {#pl.136.914b}
 10. Cumque quasi reptans monstrum illud procederet, clamabant adulatores psaltae: Ecce venit stella matutina, surgit Eous, reverberat obtutu solis radios, pallida Saracenorum mors, Nicephorus μέδων, id est princeps! Unde et cantabatur: μέδοντι, id est principi, Nicephoro, πολλὰ ἔτη, id est plures anni sint 23 ! Gentes, hunc adorate, hunc colite, huic tanto colla subdite! Quanto tunc verius canerent: Carbo exstincte veni, μέλλε, anus incessu, Sylvanus vultu, rustice, lustrivage, capripes, cornute, bimembris, setiger, indocilis, agrestis, barbare, dure, villose, rebellis, Cappadox! Igitur falsidicis illis inflatus naeniis, sanctam Sophiam ingreditur, dominis suis imperatoribus se a longe sequentibus et in pacis osculo ad terram usque adorantibus. Armiger hujus sagitta calamo immissa aeram 24 25 in ecclesia ponit, quae prosequitur, quo nimirum tempore imperare coeperit, et sic aeram, qui id non viderunt, intelligunt.
 
 
-[0914C] {#pl.136.0914c}
+[914C] {#pl.136.914c}
 11. Hac eadem die convivam me sibi esse jussit. Non ratus autem me dignum esse cuipiam suorum praeponi procerum, quintus decimus ab eo absque gausape sedi; meorum nemo comitum, non dico solum mensae non assedit, sed neque domum, in qua conviva eram, vidit. Qua in coena temporis satis, et obscena, ebriorum more, oleo delibuta, alioque quodam deterrimo piscium liquore aspersa, multa super potentia vestra, multa super regnis et militibus, me rogavit. Cui cum consequenter et vere responderem, « Mentiris! ait, domini tui milites equitandi ignari, pedestris pugnae sunt inscii, scutorum magnitudo, loricarum gravitudo, ensium longitudo, galearumque pondus neutra parte eos pugnare sinit, ac subridens: Impedit, inquit, eos et gastrimargia, hoc est ventris ingluvies; quorum Deus venter est; quorum audacia, crapula; fortitudo, ebrietas; jejunium, dissolutio; pavor, sobrietas. Nec est in mari domino tuo classium numerus. Navigantium fortitudo mihi soli inest, qui eum classibus aggrediar, bello maritimas ejus civitates demoliar, et quae fluminibus sunt vicina redigam in favillam. Quis, cedo, mihi etiam in terra copiarum paucitate resistere poterit? Filius non abfuit 26 , uxor non defuit; Saxones, Suevi, Bagoarii 27 , Italici omnes cum eo adfuerunt, et cum civitatulam unam sibi resistentem capere nescirent, immo nequirent, quomodo mihi resistent venienti, quem tot copiae prosequentur, Gargara 28 quot segetes, quot habet Methymna racemos, Quot caelum stellas, quot mare in flatibus undas! »
 
 
-[0915B] {#pl.136.0915b}
+[915B] {#pl.136.915b}
 12. Cui cum respondere et apologeticum, dignum inflatione hac, evomere 29 vellem, non permisit; sed adjecit quasi ad contumeliam: « Vos non Romani, sed Longobardi estis! » Cui adhuc dicere volenti, et manu, ut tacerem, innuenti, commotus inquam: « Romulum fratricidam, ex quo et Romani dicti sunt, porniogenitum, hoc est ex adulterio natum, chronographia innotuit; asylumque sibi fecisse, in quo alieni aeris debitores, fugitivos servos, homicidas, ac pro reatibus suis morte dignos suscepit, multitudinemque quandam talium sibi ascivit, quos Romanos appellavit; ex qua nobilitate propagati sunt ipsi, quos vos kosmocratores, id est imperatores, appellatis; quos nos, Langobardi 30 , scilicet, Saxones, Franci, Lotharingi, Bagoarii 31 Suevi, Burgundiones, tanto dedignamur, ut inimicos nostros commoti nil aliud contumeliarum, nisi: Romane! dicamus, hoc solo, id est Romanorum nomine, quicquid ignobilitatis, quicquid timiditatis, quicquid avaritiae, quicquid luxuriae, quicquid mendacii, immo quicquid vitiorum est, comprehendentes. Imbelles vero nos et equitandi inscios quia dicis, si Christianorum peccata promerentur, ut in hac austeritate perdures, quales vos estis quamve pugnaces nos simus, bella proxima demonstrabunt. »
 
 
-[0915C] {#pl.136.0915c}
+[915C] {#pl.136.915c}
 13. Talibus Nicephorus exacerbatus dictis, manu silentium indixit, mensamque sine latitudine longam auferri, meque in invisam domum, seu, ut verius fatear, carcerem, reverti praecepit. Ubi post biduum, cum indignatione tum aestu et siti, magno sum languore affectus. Sed et asseclarum meorum nemo exstitit, qui non eodem ebriatus poculo, diem sibi ultimum imminere formidaret. Cur, quaeso, non aegrotarent, quibus erat potus pro optimo vino salsugo, pro culcitra non foenum, non stramen, non saltem terra, sed durum marmor, pro cervicali lapis? quibus patula domus non calorem, non imbrem, non frigus arcebat. Ipsa, si vellet, salus his circumfusa, ut vulgo loquimur, eos salvare non posset. Proprio ergo atque meorum debilitatus angore, convocato ad me custode, immo persecutore, meo, non precibus solum, sed pretio obtinui, ut epistolam meam hunc modum continentem Nicephori fratri deferret:
 
 
-[0916A] {#pl.136.0916a}
+[916A] {#pl.136.916a}
 14. « Leoni coropalati et logothetae τοῦ δρόμου 32 Liudprandus episcopus. Si imperator serenissimus petitionem, ob quam veni, perficere cogitat, non fatigant me, quas hic sustineo, passiones; litteris solummodo meis et nuntio ut instruatur dominus meus, me hic moram ab re non facere. Quod si secus res sese habet, navis est 33 hic Veneticorum oneraria, quae 34 proficisci festinat; hanc me aegrotum ingredi sinat, ut si dissolutionis meae tempus advenerit, cadaver meum genitale saltem solum suscipiat. »
 
 
-[0916B] {#pl.136.0916b}
+[916B] {#pl.136.916b}
 15. Quas cum legisset, se post quatriduum me jussit adire. Sederunt cum eo ad disceptationem vestram, secundum eorum traditionem, sapientissimi viri, Attico pollentes eloquio, Basilius parakinumenos 35 , proto a secretis, protovestiarius, et duo magistri, quorum hoc fuit narrationis initium: « Quid causae sit, quare te huc fatigasti, frater, edissere. » Quibus cum parentelae gratia, quae esset occasio infinitae pacis, edicerem, inquiunt: « Inaudita res est, ut porphyrogeniti porphyrogenita, hoc est in purpura nati filia in purpura nata, gentibus misceatur. Verum quia tam excellentem rem petitis, si datis quod decet, accipietis quod libet; Ravennam scilicet et Romam cum his omnibus continuatis, quae ab his sunt usque ad nos. Si vero amicitiam absque parentela desideratis, Romam liberam esse dominus tuus permittat; principes autem, Capuanum scilicet et Beneventanum, sancti nostri imperii olim servos, nunc rebelles, servituti pristinae tradat. »
 
 
-[0916C] {#pl.136.0916c}
+[916C] {#pl.136.916c}
 16. Quibus: « Dominum meum, inquam, potentiores habere Schlavos Petro Bulgarorum rege, qui Christophori imperatoris filiam in conjugium duxit, etiam ipsi non ignoratis!--Sed Christophorus, aiunt, non porphyrogenitus fuit. »
 
 
-[0916D] {#pl.136.0916d}
+[916D] {#pl.136.916d}
 17. « Romam vero, inquam, quam vos liberam esse velle perstrepitis, cui servit? cui tributa persolvit? Nonne prius meretricibus serviebat? et vobis dormientibus, immo non valentibus, dominus meus imperator augustus a tam turpi servitute liberavit? Constantinus imperator augustus, qui hanc ex suo nomine condidit civitatem, sanctae apostolicae Romanae ecclesiae, ut erat kosmocrator, multa donaria contulit, non in Italia solum, sed in omnibus pene occidentalibus regnis, necnon de orientalibus atque meridianis, Graecia scilicet, Judaea, Perside, Mesopotamia, Babylonia, Aegypto, Libya, ut ipsius testantur privilegia, quae penes nos sunt. Sane quicquid in Italia, sed et 36 in Saxonia, Bagoaria 37 , omnibus domini mei regnis est, quod ad apostolorum beatorum ecclesiam respicit, sanctissimorum apostolorum vicario contulit. Et si est, ut dominus meus ex his omnibus civitates, villas, milites aut familiam obtineat, Deum negavi. Cur imperator vero non itidem facit, ut ea, quae suis insunt regnis, apostolorum ecclesiae reddat, et per laborem atque munificentiam domini mei ditem et liberam, ditiorem ipse ac liberiorem reddat? »
 
 
-[0917B] {#pl.136.0917b}
+[917B] {#pl.136.917b}
 18. « Sed hoc, ait Basilius parakinumenos 38 , faciet, cum ad nutum suum Roma et Romana Ecclesia ordinabitur. » Tum: « Homo, inquam, quidam, multam ab alio passus injuriam, his Deum aggressus est verbis: Domine, vindica me de adversario meo! Cui Dominus: Faciam, inquit, in die cum reddam unicuique secundum opera sua! At ille: Quam tarde! infit. »
 19. Tunc omnes praeter fratrem cachinno commoti, disceptationem dimiserunt, meque in invisam domum reduci praeceperunt, magnaque custodiri cautela usque in sanctorum apostolorum religiosis cunctis celebrem diem. Qua celebritate me satis aegrotum, necnon et Bulgarorum nuntios, qui pridie venerant, ad sanctos apostolos sibi obviare praecepit ( Jun. 29). Cumque post naeniarum garrulitatem et missarum celebrationem ad mensam invitaremur, in citeriori mensae margine, quae erat sine latitudine longa, Bulgarorum nuntium, Ungarico more tonsum, aenea catena cinctum, et ut mens mihi suggerit, catechumenum, mihi praeponit; ad vestram plane, domini mei augusti, contumeliam. In vobis contemptus, in vobis spretus, in vobis abjectus. Sed gratias ago domino Jesu Christo, cui vos servitis omni spiritu vestro, quod habitus sum pro nomine vestro dignus contumelias pati. Verum, domini mei, meam non considerans sed vestram injuriam, mensam reliqui. Cumque indignans abire vellem, Leo coropalates, imperatoris frater, et proto a secretis Simeon, pone me sequuntur, haec latrantes: « Cum Christophori filiam Petrus, Bulgarorum vasileus, conjugem duceret, symphona, id est consonantia scripta, juramento firmata sunt, ut omnium gentium apostolis, id est nuntiis, penes nos Bulgarorum apostoli praeponantur, honorentur, diligantur. Bulgarorum ille apostolus, quamquam, ut dicis et verum est, tonsus, illotus, et catena aenea cinctus sit, patricius tamen est, cui episcopum praeponere, Francorum praesertim, nefas decernimus, judicamus. Et quoniam te id indigne ferre cognoscimus, non te nunc, ut putas, ad hospitium redire sinimus, sed in diversorio quodam cum imperatoris servis cibum gustare compellimus. »
 
 
-[0918A] {#pl.136.0918a}
+[918A] {#pl.136.918a}
 20. Quibus ob incomparabilem cordis dolorem nil respondi, sed quae jusserant feci; indignum 39 judicans mensam, qua non dico mihi, id est Liudprando episcopo, sed Bulgarorum nuntius vestro praeponitur nuntio. Sed lenivit dolorem meum imperator sanctus munere magno, mittens mihi ex delicatissimis cibis suis haedum pinguem, ex quo ipse comederat, allio, cepe, porris laute suffarcinatum, garo delibutum, quem vestrae tunc mensae inesse optavi, ut qui delicias sancti imperatoris faustas esse non creditis, saltem his perspectis crederetis.
 
 
-[0918B] {#pl.136.0918b}
+[918B] {#pl.136.918b}
 21. Transactis ergo octo diebus, cum Bulgari jam abessent, putans me mensam magnificare suam, in eodem loco me satis aegrotum secum convivare coegit. Adfuit cum pluribus episcopis et patriarcha 40 , quibus praesentibus, plures mihi quaestiones de scripturis sacris proposuit, quas cum Spiritu sancto afflante eleganter exposui, novissime autem, ut de vobis ludum haberet, quas synodos haberemus rogavit. Cui cum Nicenam, Chalcedonensem, Ephesinam, Antiochenam, Carthaginensem, Ancyranam, Constantinopolitanam edicerem: « Ha! ha! he! ait, Saxonicam dicere es oblitus, quam si rogas cur nostri codices non habent, rudem esse, et ad nos necdum venire posse, respondeo. »
 22. Cui inquam: « In quo membro regnat infirmitas, illud est cauterio exurendum. Haereses omnes a vobis emanarunt, penes vos viguerunt; a nobis, id est occidentalibus, hic sunt jugulatae, hic sunt occisae. Romanam sive Papiensem synodum, quamquam essent saepe, his non connumeramus. Romanus enim clericus, postmodum universalis papa, Gregorius, qui a vobis appellatus est Dialogus, Eutychium Constantinopolitanum patriarcham haereticum ab ejusmodi haeresi liberavit. Aiebat idem Eutychius, nec solum aiebat, sed etiam docebat, clamabat, scriptitabat, nos in resurrectione non veram, quam hic habemus, sed fantasticam quandam carnem assumpturos; cujus erroris liber a Gregorio orthodoxe est combustus. Sed Evodius Papiensis episcopus, propter aliam quandam haeresin huc, id est Constantinopolim, a Romano est patriarcha directus, quam compressam in catholicam atque orthodoxam reformavit. Saxonum genus, ex quo sanctum lavacrum et Dei accepit notitiam, nulla est haeresi maculatum, ut ibi synodus fieret, qua errorem, cum nullus esset, corrigeret. Rudem quia dicis Saxonibus esse fidem, id ipsum et ego affirmo; semper enim apud eos Christi fides rudis est, et non vetus, ubi fidem opera sequuntur. Hic fides non rudis sed vetus est, ubi fidem opera non comitantur, sed quasi prae vetustate, ut vestis contempta, contemnitur. Sed hanc synodum factam esse in Saxonia certo scio, in qua tractatum est et firmatum, decentius ensibus pugnare quam calamis, et prius mortem obire quam hostibus terga dare. Quod vel tuus exercitus experitur! In corde meo dixi: et quam sint pugnaces, re ipsa experiatur! »
 
 
-[0919A] {#pl.136.0919a}
+[919A] {#pl.136.919a}
 23. Verum hac eadem die, post meridiem, adeo impotentem et transfiguratum me revertenti ad palatium sibi praecepit occurrere, ut obviantes mihi quae prius, in stuporem mentis mulieres versae: Mana, mana 41 , clamabant, miseriam meam pugnis pectora tunsae: Dicebatur: ταπεινὲ καὶ ταλαίπωρε! Cui 42 , Nicephoro scilicet venienti, et vobis absentibus, quid tunc manibus in coelum erectis optaverim, proveniat utinam! Sed mihi velim credatis, ad risum me non parum illexit. Impatienti enim atque effreni insidens equo, satis parvus satis magno, puppam ipsum mens sibi depinxit mea, quam Schlavi vestri equino colligantes pullo, matrem praecedentem sequi effrenate dimittunt.
 
 
-[0919B] {#pl.136.0919b}
+[919B] {#pl.136.919b}
 24. His expletis, ad concives et cohabitatores meos, quinque leones, in praenominatam invisam domum sum deductus, ubi post hebdomadarum spatium trium, nullius nisi meorum sum colloquio visitatus. Qua ex re, Nicephorum nunquam me velle dimittere, mens sibi depinxit mea, ac tristitia immodica languorem languori adeo superimposuit, ut vita excederem, nisi mihi hanc Dei genitrix a creatore et filio suo precibus obtineret; quemadmodum, non fantastica sed vera, est mihi visione monstratum.
 
 
-[0919C] {#pl.136.0919c}
+[919C] {#pl.136.919c}
 25. His ergo tribus hebdomadibus habuit Nicephorus extra Constantinopolim metastasin, id est stationem, in loco qui dicitur Ἐις πήγας, id est Ad fontes, eodemque me venire praecepit. Et cum tam languidus essem, ut non solum statio, sed ipsa etiam sessio gravis mihi morae videretur, discooperto capite, quod malae valetudini meae nimis contrarium erat, ante se me stare coegit; cui et ait: « Domini tui regis Ottonis nuntii, qui praeterito te praecesserant anno, juramento mihi promiserunt, et jurisjurandi litterae inpraesentiarum sunt, nunquam illum in aliquo nostrum scandalizare imperium. Vis majus scandalum, quam quod se imperatorem vocat, imperii nostri themata sibi usurpat? Utraque non sunt ferenda; et si utraque importabilia, istud est non ferendum, immo nec audiendum, quod se imperatorem nominat. Sed si confirmas eadem quae ipsi fecerunt, fortunatum te atque locupletem imperii nostri majestas cito dimittet. » Id autem eo non dixit, ut vos, si mea hoc stultitia faceret, conservatos sperarem, sed voluit habere prae manibus quod in laudem suam et contumeliam nostram ostenderet futuris temporibus.
 
 
-[0920A] {#pl.136.0920a}
+[920A] {#pl.136.920a}
 26. Cui inquam: « Nuper sanctissimus dominus meus, ut est sapientissimus et spiritu Dei plenus, haec praenoscens quae asseris, ne terminos, quos constituit mihi, transcenderem, ἐντόλινα, id est praeceptum, conscripsit, quod et sigillo signavit suo, ne secus facerem. » Scis, domine mi auguste, qua id fiducia dixerim. « Ἐντόλινα istud in medium proferatur, et quicquid jusserit, juramento a me tibi firmetur. Sed praeteriti nuntii praeter jussionem domini mei promiserunt, juraverunt, conscripserunt. Ita est, ut Plato ait: Causa penes optantem, Deus extra culpam. »
 
 
-[0920B] {#pl.136.0920b}
+[920B] {#pl.136.920b}
 27. His expletis, ventum est ad nobilissimos principes Capuanum et Beneventanum, quos ipse servos nominat, et ob quos intestinus ipsum agitat dolor. « Servos, inquit, meos dominus tuus in tutelam recipit suam; quos si non dimiserit et in pristinam servitutem redegerit, nostra amicitia carebit. Ipsi in imperium nostrum ut recipiantur, flagitant; sed recusat eos nostrum imperium, ut cognoscant et experiantur quam periculosum sit servos a dominis declinasse, servitutem effugere. Et est decentius domino tuo, ut mihi eos tradat amicus, quam mihi dimittat invitus. Experientur plane, vita comite, quid sit herum fallere, quid sit servitutem deserere; et, ut puto, sentiunt nunc quod dico, operantibus hoc nostris, qui sunt ultra mare, militibus. »
 
 
-[0920C] {#pl.136.0920c}
+[920C] {#pl.136.920c}
 28. Quibus respondere me non permisit; sed abire cupientem, ad mensam suam redire praecepit. Cui pater 43 assedit homo, ut mihi videbatur, natus centum quinquaginta annis. Cui itidem, ut filio, Graeci in laudibus, immo, in ventis suis, Deus annos ut multiplicet, conclamant. Qua in re, quam sint Graeci stulti, quamve hujus gloriae amatores, quamve adulatores, quam cupidi, hinc colligere possumus: optant soli non sola, sed silicernio 44 , quod naturam ipsam non pati certo sciunt; gaudet et silicernium ea sibi optari, quae nec Deum facere, nec sibi 45 prodesse sed obesse, etiam si faceret, novit. Quod quaeso Nicephorum gaudere pacis 46 . . . . . . . illum et phosforum clamabant. Impotentem virilem, stultum sapientem, brevem magnum, nigrum album, pecca torem sanctum dicere, mihi credite, non laus sed contumelia est. Et qui aliena magis gaudet sibi acclamari quam propria, avibus omnino est similis, quarum intuitum nox illuminat, dies caecat.
 
 
-[0920D] {#pl.136.0920d}
+[920D] {#pl.136.920d}
 29. Sed redeamus ad rem. Hac in coena 47 , quod prius non fecerat, voce elata 48 beati Johannis Chrysostomi homiliam in apostolorum actibus legere jussit. Post cujus lectionis terminum, cum ad vos redeundi licentiam quaererem, capite se ita facturum innuens, recipi me ad concives et cohabitatores meos leones persecutori meo indixit. Quod cum fieret, non sum ab eo visus usque in tertio decimo Calendas Augusti ( Jul. 20), sed diligenter custoditus, ne cujuspiam fruerer sermone, qui suos mihi actus indicaret. Interea Grimizonem, Adelberti nuntium, se adire jussit, quem cum navali suo exercitu redire praecipit. Fuerunt chelandia 24, Rusiorum 49 naves 2, Gallicae 2; si plus miserit, quas non viderim, nescio. Vestrorum, Domini mei imperatores augusti, militum fortitudo non eget, ut adversariorum impotentia animetur; quod in his saepe expertum est gentibus, quarum etiam ultimi et caeterorum comparatione impotentes, Graecam fortitudinem straverunt, tributariam fecerunt. Sicut enim vos non terrerem, si fortissimos illos et Alexandro Macedoni similes praedicarem, sic et vos non 50 instigo, cum impotentiam eorum, quae vera est, narro. Mihi credatis velim, et credetis scio, omnem ipsum exercitum quadringentis vestris 51 , si fossa murive non impediant, posse occidere, cui exercitui, ut puto ad contumeliam vestram, hominem quandam--sed quandam eo dixi, quia mas esse desiit, mulier fieri nequit--praeposuit. Adelbertus octo milia loricatorum se habere Nicephoro mandavit, quibuscum, Argivo adminiculante exercitu, vos fugare aut sternere dicit, rogavitque aemulum vestrum, ut pecunia illi mitteretur, qua illos avidius ad pugnam instigaret.
 
 
-[0921B] {#pl.136.0921b}
+[921B] {#pl.136.921b}
 30. Sed nunc, domini mei, Accipite 52 insidias Danaum, et crimine ab uno Discite omnes. Nicephorus mancipio illi, cui collectitium atque conductitium commendavit exercitum, pecuniam satis magnam hac ratione dedit, ut si Adelbertus cum septem milibus loricatorum et eo amplius, sicut mandavit, se adierit, tunc donativum eis illud distribuat, Cona frater suus cum ipso et Argolico exercitu vos impugnet, Adelbertus vero Bareis diligenter custodiatur, donec potitus victoria frater redeat. Quod si veniens tot hominum milia non duxerit, ut capiatur, vinciatur, vobisque eo venientibus tradatur, insuper et pecunia quae ei debebatur vestras in manus conferatur, edixit. O bellatorem! o fidelem! Prodere cupit, cui 53 defensorem parat; defensorem parat, quem perdere cupit; in neutro fides, in utroque infidelitas; fecit, quo non eguit, eguit, quod non fecerat. Sed esto; facerit, ut Graecos decuit! Nos ad propositum redeamus.
 
 
-[0921D] {#pl.136.0921d}
+[921D] {#pl.136.921d}
 31. Quartodecimo Calendas Augusti ( Jul. 19) collectitium ipsum navalem exercitum, me ab invisa domo spectante, dimisit. Decimo tertio autem ( Jul. 20), quo die leves Graeci raptionem Heliae prophetae ad caelos ludis scenicis celebrant, me se adire praecepit, cui et ait: « Imperium nostrum copias in Assyrios ducere cogitat, non super christicolas, quemadmodum dominus tuus. Praeterito quippe anno id ipsum facere volui, sed audito quod dominus tuus imperii nostri terram invadere vellet, dimissis Assyriis, illum versus habenas retorsimus; obviavitque nobis in Macedonia Dominicus Venedicus, nuntius suus, qui multo labore et sudore nos, ut reverteremur, delusit, jurejurando nobis affirmans, nunquam dominum tuum esse id cogitaturum, nedum facturum. Revertere ergo--quod cum audissem tacitus Deo gratias! dixi--et haec atque haec tuo domino nunciato; si me compotem facerit, ipse redito. »
 
 
-[0922B] {#pl.136.0922b}
+[922B] {#pl.136.922b}
 32. Cui: « Jubeat, inquam, sanctissimum imperium 54 tuum, me in Italiam cito advolare, certa ratione, quod dominus meus, quae vult imperium tuum, compleat, et laetus ergo ad te redeam. » Quod qua mente dixerim, nec ipsum, proh dolor! latuit. Nam subridens, simul capite innuit, meque terra 55 tenus se adorantem atque abeuntem extra, foris manere, atque ad coenam, allio et cepa bene olentem, oleo et garo sordidam, venire praecepit; magnisque die illa effeci precibus, ut munus meum, quod saepe aspernatus erat, dignaretur accipere.
 33. Residentibus itaque nobis ad mensam sine latitudine longam, pallingi 56 latitudine tectam, longitudine seminudam, ex Francis, quo nomine tam Latinos quam Teutones comprehendit, ludum habuit; rogavitque me, ut, quo in loco episcopatus mei civitas esset, quove nomine frueretur, edicerem. Cui: « Cremona, inquam, Eridano fluviorum Italiae regi satis vicina. Et quia imperium tuum chelandia eo mittere properat, prosit mihi te vidisse, prosit agnovisse! Da pacem loco, ut per te saltem possit subsistere, qui tibi non potest resistere! » Sed vafer ille haec εἰρωνικως me dixisse cognovit, submissoque vultu se ita facturum promisit, juravitque mihi per sancti sui virtutem imperii nil me mali passurum, sed prospere suis cum chelandiis usque in Anchonitanum portum cito perventurum; et mihi id tunso digitis pectore juravit.
 
 
-[0922C] {#pl.136.0922c}
+[922C] {#pl.136.922c}
 34. Verum quam impie pejeraverit, animadvertite. Haec acta, haec dicta sunt decimo tertio Kalendas Augusti, secunda feria 57 , quo ex die usque in nonum stipendiorum nihil ab eo recepi, cum tanta esset Constantinopoli fames, ut viginti quinque asseclas meos et quatuor custodes Graecos tribus aureis una coena nequirem reficere. Quarta feria ipsius hebdomadae ( Jul. 22) Nicephorus Constantinopolim egreditur, in Assyrios profecturus.
 
 
-[0923A] {#pl.136.0923a}
+[923A] {#pl.136.923a}
 35. Quinta feria ( Jul. 23) frater suus me accersivit, quem ita convenit: « Sancto imperatore praemisso, domi hodie dispositionis ejusdem causa substiti; nunc si te sanctum imperatorem visendi desiderium obtinet, et si quidquam, quod necdum prodideris, habes, edissere. » Cui inquam: « Nec sanctum imperatorem videndi, nec rei novae narrandae habeo causam; unum hoc peto, secundum sancti imperii promissionem ut chelandiis in Anchonitanum portum usque deducat. » Quo audito--ut sunt Graeci per caput alterius semper jurare parati--per imperatorium caput, per vitam propriam, per liberos, quos Deus ita, ut verum dixit, conservet, se id completurum, jurare coepit. Cui cum: « Quando? » dicerem, « Mox discedente, inquit, imperatore; Delongaris enim, sub cujus manu navium est omnis potestas, recedente sancto imperatore, curam tui aget. » Hac spe luditicatus, laetus ab eo recessi.
 
 
-[0923B] {#pl.136.0923b}
+[923B] {#pl.136.923b}
 36. Post sequentem vero diem, sabbatho scilicet ( Jul. 25), in Umbriam, qui est locus decem et octo miliaribus Constantinopoli distans, Nicephorus me accersiri jubet; cui et ait: « Putabam te quidem virum magnum et honestum ea gratia huc venisse, ut, completa omnimodo voluntate mea, perpetuam inter me et dominum tuum constitueres amicitiam. Et quoniam ob cordis tui duritiem id facere nolis, unum saltem quod facere justa ratione possis, efficito; scilicet dominum tuum principibus Capuano et Beneventano, servis meis, quos oppugnare dispono, nullum consilium collaturum. Sua qui non largitur, nostra saltem dimittat. Nota 58 res est, quod eorum patres et avi nostro imperio tributa dederunt; at id istos brevi tempore facturos, imperii nostri exercitus laborabit. »
 
 
-[0923C] {#pl.136.0923c}
+[923C] {#pl.136.923c}
 Cui inquam: « Principes isti apprime nobiles et domini mei sunt milites; qui si senserit exercitum tuum super eos irruere, eis copias mittet, quibuscum tuos conterere, et duo illa themata, quae ultra mare habes, tibi praevalebunt auferre. » Tunc bufonis in modum tumefactus et commotus: « Discede, inquit. Per me, per qui me talem genuere parentes 59 , faciam ut aliud dominus tuus, quam desertores servos defendere, cogitet. »
 
 
-[0923D] {#pl.136.0923d}
+[923D] {#pl.136.923d}
 37. Cumque abirem, jussit interpreti me sibi convivam fieri; accitisque eorundem principum fratre et Bysantio Barisiano, magnas in vos gentemque Latinam et Teutonicam contumelias evomere jussit. Verum cum a sordida coena 60 ipse discederem, nuntiis interpositis clam mihi mandaverunt et juraverunt, se quae latraveran non sponte, sed imperatore volente et comminante, dixisse. Sed et idem Nicephorus in eadem coena me interrogavit, si vos perivolia, id est briolia 61 vel si in perivoliis onagros vel caetera amimalia haberetis? Cui cum, vos brolia et in broliis animalia, onagris exceptis, habere, affirmarem: « Ducam te, inquit, in nostrum perivolium, cujus magnitudinem et onagros, id est sylvestres asinos, te vidisse miraberis. » Ductus itaque in perivolium satis magnum, montuosum, fructuosum, minime amoenum 62 , cum pileatus equitarem, meque coropalates a longe prospiceret, filio celeriter directo mihi mandavit fas non esse quempiam, ubi imperator esset, pileatum, sed teristratum incedere. Cui: « Mulieres, inquam, nostrae tiaratae et teristratae, viri equitant pileati. Nec decet vos compellere patrium me hic mutare morem, cum vestros, nos adeuntes, patrium morem tenere sinamus; manicati enim, fasciati, fibulati 63 , criniti, talari tunica induti, penes nos equitant, incedunt, mensae assident, et, quod nostris omnibus nimis turpe videtur, ipsi soli capite operto imperatores nostros deosculantur.--Quod non amplius fieri Deus permittat! tacitus dixi.--Revertere ergo! » inquit.
 
 
-[0924B] {#pl.136.0924b}
+[924B] {#pl.136.924b}
 38. Quod cum facerem, occurrunt mihi commisti capreis, quos ipsi dicunt onagri. Sed, quaeso, quales onagri? Quales sunt Cremonae domestici. Color idem, forma eadem, auriti itidem, vocales similiter cum rudere incipiunt, magnitudo non dispar, velocitas una, dulces lupis aeque. Quos cum viderem, coequitanti Graeco inquam: « Hujusmodi nunquam in Saxonia vidi. Si, inquit, dominus tuus sancto imperatori morigeratus fuerit, multos illi hujusmodi dabit, eritque illi non parva gloria, cum ipse possidebit, quod nemo dominorum decessorum suorum vidit. » Sed mihi credite, domini mei augusti, confrater et coepiscopus meus dominus Antonius 64 potest non inferiores dare, ut commercia testantur, quae fiunt Cremonae; atque ipsi non onagri sed domestici, non vacui sed onerati, procedunt. Sed cum ea superius scripta verba idem Nicephoro nuntiasset, transmissis mihi duabus capreis, ut abirem, licentiam dedit. In crastinum autem Syriam versus profectus.
 
 
-[0924C] {#pl.136.0924c}
+[924C] {#pl.136.924c}
 39. Sed cur exercitum nunc 65 in Assyrios duxerit, quaeso advertite. Habent Graeci et Saraceni libros, quos ὁράσεις, sive visiones, Danielis vocant, ego autem Sibyllanos; in quibus scriptum reperitur quot annis imperator quisque vivat; quae sint futura, eo imperitante, tempora; pax, an simultas; secundae Saracenorum res, an adversae. Legitur itaque hujus Nicephori temporibus Assyrios Graecis non posse resistere, huncque septennio tantum vivere; post cujus obitum imperatorem isto deteriorem--sed timeo quod inveniri non possit--et magis imbellem debere surgere; cujus temporibus praevalere debent adeo Assyrii, ut in Chalcedoniam usque, quae distat Constantinopoli haud longe, potestative cuncta debeant obtinere. Considerant enim utrique tempora; una eademque re Graeci animati insequuntur, Saraceni desperati non resistunt; tempus expectantes, cum et ipsi insequantur, Graeci interim non resistant 66 .
 
 
-[0925A] {#pl.136.0925a}
+[925A] {#pl.136.925a}
 40. Sed Hippolytus quidam Siciliensis episcopus eadem scripsit et de imperio vestro et gente nostra--nostram nunc dico omnem, quae sub vestro imperio est, gentem--; atque utinam verum sit quod de praesentibus scripsit iste temporibus. Caetera, ut scripsit, sunt usque huc completa, quemadmodum per ipsos, qui horum librorum scientiam habent, audivi. Et ex multis ejus dictis unum id proferamus in medium. Ait enim nunc completum iri scripturam, quae dicit λέων καὶ σκίμνος ὁμοδιώξουσιν ὄναγρον. Graece ita. Latinum autem sic: Leo et catulus simul exterminabunt onagrum. Cujus interpretatio secundum Graecos: Leo, id est Romanorum sive Graecorum imperator, et catulus, Francorum scilicet rex, simul his praesentibus temporibus exterminabunt onagrum, id est Saracenorum regem Africanum. Quae interpretatio eo mihi vera non videtur, quoniam leo et catulus, quamvis disparis magnitudinis, unius tamen sunt naturae et speciei seu moris; atque ut mihi mea scientia suggerit, si leo Graecorum imperator, inconveniens est, ut catulus sit Francorum rex. Quamvis enim utrique homines sint, sicut leo et catulus uterque animalia, distant tamen moribus tantum, non dico solum quantum species speciebus, sed quantum sensibilia insensibilibus. Catulus a leone nil nisi tempore distat, forma eadem, rabies una, rugitus idem. Graecorum rex crinitus, tunicatus, manicatus, teristratus, mendax, dolosus. immisericors, vulpinus, superbus, falso humilis, parcus, cupidus, allio cepe et porris vescens, balnea bibens; Francorum rex contra pulchre tonsus, a muliebri vestitu veste diversus, pileatus, verax, nil doli habens, satis ubi competit misericors, severus ubi oportet, semper vere humilis, nunquam parcus, non allio, cepis, porris vescens, ut possit animalibus eo parcere, quatinus non manducatis, sed venundatis pecuniam congreget. Audistis differentiam; nolite hanc interpretationem suscipere; aut enim futura est, aut haec vera non est. Impossibile est enim, ut Nicephorus, sicut ipsi mentiuntur, sit leo, et Otto 67 sit catulus, qui simul exterminent 68 aliquem. Ante 69 enim pererratis amborum finibus, exul, Aut Ararim Parthus bibet, aut Germania Tygrim, quam Nicephorus et Otto amicitia coeant et foedera jungant.
 
 
-[0926A] {#pl.136.0926a}
+[926A] {#pl.136.926a}
 41. Audistis Graecorum, audite nunc Liudprandi Cremonensis episcopi interpretationem. Dico autem, et non solum dico sed affirmo, si scriptura haec praesentibus est implenda temporibus, leo et catulus, pater et filius, Otto et Otto, in nullo dispares, tempore distantes tantum, simul hoc praesenti tempore exterminabunt onagrum, id est sylvestrem asinum Nicephorum; qui non incongrue sylvestri asino comparatur, ob vanam et inanem gloriam, incestumque dominae et commatris suae conjugium 70 . Si onager iste nunc a leone et catulo nostro, Ottone et Ottone, patre scilicet et filio, augustis Romanorum imperatoribus, exterminatus non fuerit, nec quod Hippolytus scripsit verum erit; Graecorum enim illa superior abicienda interpretatio est. Sed, o Jesu bone, Deus aeterne, verbum Patris, qui nobis indignis loqueris, non voce sed inspiratione, nullam aliam interpretationem quam meam in hac sententia velis. Jube ut leo et catulus isti hunc exterminent et humilient onagrum corpore, quatinus in se reversus, dominisque suis Basilio et Constantino imperatoribus subditus, in die Domini spiritus sit salvus.
 
 
-[0926B] {#pl.136.0926b}
+[926B] {#pl.136.926b}
 42. Sed astronomi hoc idem de vobis et Nicephoro pronuntiant. Res, inquam, mira. Cum quodam sum locutus astronomo, qui vestram, domini mei augusti, aequivocique vestri augusti, formam, mores, ut sunt, vere dixit, cunctaque mea praeterita, quasi praesentia dixit. Nec praeteriit quisquam amicorum vel inimicorum, de quibus mens mihi suggessit ut interrogarem, cujus habitum, formam et mores non diceret. Quicquid calamitatis mihi hoc in itinere accidit, futurum esse praedixit. Sit mendacium omne 71 quod dixit; unum, quaeso, solummodo sit verum, quod vos esse facturos Nicephoro praedixit. Fiat utinam, utinam fiat, et tum nil me mali passum esse intelligam!
 
 
-[0926C] {#pl.136.0926c}
+[926C] {#pl.136.926c}
 43. Scribit etiam praefatus Hippolytus, Graecos non debere Saracenos, sed Francos conterere; qua lectione Saraceni animati, ante triennium cum Manuele patricio, Nicephori nepote, juxta Scyllam et Charybdim in mari Siculo, bellum parant; cujus immensas copias cum prostravissent, ipsum comprehenderunt, capiteque truncum 72 suspenderunt; cujus socium et commilitonem cum caperent, qui neutrius erat generis 73 , occidere sunt dedignati, sed vinctum ac longa custodia maceratum tanti vendiderunt, quanti nec ullum hujusmodi mortales sani capitis emerent. Nec infirmiori animo, eadem confirmati lectione, haud multo post magistro Exacontae occurrunt; quem dum in fugam verterent, ejus copias omnibus modis contriverunt.
 
 
-[0927A] {#pl.136.0927a}
+[927A] {#pl.136.927a}
 44. Est et aliud, quod nunc Nicephorum compulit copias in Assyrios ducere. Argorum enim omnem regionem instans tempus, Deo jubente, eo usque fames attrivit, ut neque tritici duo Papienses sextarii aureo comparentur, hocque ubi ubertas quasi regnat. Hanc pestem, muribus cooperantibus, ita dilatavit, ut messionis tempore quicquid ubique terrarum annonae erat, minimo dato pretio, possessoribus ejulantibus, congregarit. Quod cum juxta Mesopotamiam faceret, ubi frugum copia muribus absentibus creverat, arenae maris multitudini annonae multitudinem coaequavit. Igitur cum vili hoc commercio turpiter fames ubiubi desaeviret, octoginta milia mortalium, obtentu militiae, secum congregavit; quibus per continuum mensem, quod uno emerat aureo, duobus vendidit. Hae sunt, domine mi, res, quae Nicephorum copias in Assyrios nunc ducere compulerunt. Sed quales, quaeso, copias? vere, inquam, non homines, sed hominibus similes; quibus lingua tantum procax, sed « frigida bello dextera 74 . » Non inspicit in his Nicephorus qualitatem, sed solam quantitatem; quod quam periculosum illi sit, tum sero poenitebit eum, cum imbelles plurimi, multitudine animati, a nostris perpaucis bella scientibus, immo sitientibus, conterentur.
 
 
-[0927B] {#pl.136.0927b}
+[927B] {#pl.136.927b}
 45. Cum obsideretis Bareas, trecenti tantummodo Ungari juxta Thessalonicam quingentos Grecos comprehenderunt et in Ungariam duxerunt. Quae res, quia prospere successit, compulit ducentos Ungariorum haud longe Constantinopoli in Macedonia similiter facere; ex quibus, cum incaute per angustam redirent viam, quadraginta sunt capti; quos nunc Nicephorus de custodia eductos, pretiosissimisque vestibus ornatos, patronos sibi et defensores paravit, secum in Assyrios ducens. Verum qualis sit ejus exercitus, hinc potestis conicere, quoniam qui caeteris praestant, Venetici sunt et Amalphitani 75 .
 
 
-[0927C] {#pl.136.0927c}
+[927C] {#pl.136.927c}
 46. Nunc his omissis, quid mihi acciderit animadvertite. Sexto Kalendas Augusti ( Jul. 27) extra Constantinopolim in Umbria a Nicephoro licentiam accepi ad vos redeundi. Cumque Constantinopolim venirem, Christophorus patricius eunuchus, qui Nicephori vicem eodem gerit, mihi mandavit non posse me tunc recedere, quia Saraceni tunc occupaverunt mare et Ungarii terram; expectandum mihi esse donec ipsi discederent. Sed utrumque, proh dolor! fuit mendacium. Tunc appositi sunt custodes, qui mihi et meis a domo mea exitum prohiberent. Latinae linguae pauperes, qui me elemosinarum gratia adierunt, comprehendentes ceciderunt, custodiae tradiderunt; Graecolonon meum, id est Graecae linguae gnarum, non permittebant egredi, saltem ut sumptus emeret, sed cocum solum Graecae linguae ignarum; qui non signorum signis, sed digitorum seu capitis nutibus, cum venditore emptor loquebatur, tantique nummis emebat quatuor, quanti Graecolonus obsonium uno. Et cum amicorum quidam aromata, panes, vinum, poma mitteret, solo cuncta fundentes, nuntios colaphis satis oneratos dimiserunt. Et nisi divina pietas parasset in conspectu meo mensam adversus eos qui tribulant me 76 , una mihi parata mors foret accepta. Sed qui permisit temptari, dedit tunc misericorditer pati. Hujuscemodi me periculum secundo Nonarum Junii usque ad sextum Nonas Octobris Constantinopoli, diebus scilicet centum viginti, maceravit.
 
 
-[0928B] {#pl.136.0928b}
+[928B] {#pl.136.928b}
 47. Verum ut augerentur calamitates meae, in Assumptione sanctae Dei genitricis et virginis Mariae ( Aug. 15), meo omine non bono venerunt domni 77 apostolici et universalis papae Johannis nuntii cum litteris, quibus rogabant Nicephorum imperatorem Graecorum, ut parentelam firmamque amicitiam faceret cum dilectio spiritualique filio suo Ottone Romanorum imperatore augusto. Quae vox, quae inscriptio, secundum Graecos peccatrix et temeraria, quomodo latorem non occiderit, cur, priusquam laederetur, non oppresserit, qui in aliis rebus saepe videor spermologus et multisonus, in hac, ut piscis, videor insonus. Objurgabant Graeci mare, impraecabantur aequori, plus justo mirantes, cur peccatum illud portare potuerit, cur fretum dehiscens navim non absorbuerit. « Imperatorem, inquiunt, universalem Romanorum, augustum, magnum, solum Nicephorum scripsisse Graecorum, hominem quendam barbarum, pauperem 78 Romanorum, non piguit! O coelum! o terra! o mare! Sed quid, inquiunt, faciemus hominibus istis sceleratis, criminosis? Pauperes sunt, et si eos occidimus, manus nostras sanguine vili polluimus; pannosi sunt, servi sunt, rustici sunt; si eos flagellamus, non ipsos, sed nos dedecoramus, qui nec Romana scutica deaurata, nec hujusmodi sunt crucibus digni. O utinam alter episcopus, alter marchio esset! culeis enim suti, post acerbos virgarum ictus, post barbae seu capillorum distractionem, in mare demergerentur. Sed serventur, inquiunt, et quousque sanctissimus imperator Romanorum Nicephorus haec resciscat mala, gravi custodia macerentur. »
 
 
-[0928D] {#pl.136.0928d}
+[928D] {#pl.136.928d}
 48. Dum haec resciscerem, felices eos, quoniam pauperes, me infelicem, quia divitem, judicavi. Cum domi essem, mea me voluntas pauperem excusabat, Constantinopoli vero positus, Croesi 79 me habere divitias timor ipse dicebat. Semper mihi pauperies gravis, tunc visa est levis, tunc accepta, tunc amplectenda; amplectenda utique, quae suos perimi, subjectos sibi flagellari non patitur. Et quia haec paupertas Constantinopoli solum suos ita defendit, eodem sit solummodo diligenda.
 
 
-[0929A] {#pl.136.0929a}
+[929A] {#pl.136.929a}
 49. Igitur apostolicis nuntiis in carcerem traditis, publicana illa epistola Nicephoro in Mesopotamiam mittitur, unde usque ad 2 80 Idus Septembris non est reversus, qui afferret apologeticum nuntium. Qua die cum rediret, et me lateret, post biduum 81 , decimo octavo scilicet Calendas Octobris, precibus muneribusque effeci, ut vivificum atque salutiferum adorarem lignum; ubi tanto in tumultu populi, clam custodibus, quidam me adierunt, qui mentem meam lugubrem furtivis sermonibus hilarem reddiderunt.
 
 
-[0929B] {#pl.136.0929b}
+[929B] {#pl.136.929b}
 50. Decimo quinto autem Calendas Octobris, mortis vitaeque medius, ad palatium sum convocatus. Cumque ad Christophori patricii eunuchi praesentiam venirem, benigne me suscipiens, mihi cum tribus aliis assurrexit. Quorum hujusmodi fuit narrationis initium: « Ostendunt pallor in ore sedens, macies in corpore toto, crinitum caput, prolixa contra morem barba, immensum cordi tuo inesse dolorem, eo quod redeundi ad dominum tuum terminus est dilatatus. Verum ne sancto imperatori, neve nobis succenseas, oramus. Reddimus autem tarditatis tuae causam. Papa Romanus--si tamen papa est vocandus, qui Alberici 82 filio apostatae, adultero, sacrilego 83 , communicavit, comministravit--litteras nostro sanctissimo imperatori, se dignas, illoque indignas, misit, Graecorum illum, et non Romanorum imperatorem vocans; quod tui domini consilio actum esse, non est ἀμφίσβητον. »
 
 
-[0929C] {#pl.136.0929c}
+[929C] {#pl.136.929c}
 51. « Quod, inquam mecum, verbum audio? perii; haud dubium est, quin in praetorium recta proficiscar via! »
 « Sed papa, audi, aiunt, omnium hominum stolidior, scimus, dicere, dicere vis, nosque id profitemur. At ego: Non id aio.--Audi ergo; sed papa fatuus, insulsus, ignorat Constantinum sanctum imperialia sceptra huc transvexisse, senatum omnem cunctamque Romanam militiam, Romae vero vilia mancipia, piscatores scilicet, cupediarios, aucupes, nothos, plebeios, servos, tantummodo dimisisse. Nunquam ille hoc nisi tui suggestione scriberet regis; quod quam periculosum ambobus fuerit, nisi resipuerint, proxima tempora declarabunt!
 
 
-[0929D] {#pl.136.0929d}
+[929D] {#pl.136.929d}
 « Sed papa, inquam, simplicitate clarus, ad laudem hoc imperatoris, non ad contumeliam scribere putavit. Constantinum Romanum imperatorem cum Romana militia huc venisse, ac civitatem istam suo ex nomine condidisse, certo scimus; sed quia linguam, mores vestesque mutastis, putavit sanctissimus papa, ita vobis displicere Romanorum nomen, sicut et vestem. Quod in futuris, vita comite, ostendetur epistolis; quarum superscriptio haec erit: Johannes papa Romanus Nicephoro, Constantino, Basilio, magnis Romanorum imperatoribus atque augustis! » Quod quia nam dixerim, quaeso advertite.
 
 
-[0930A] {#pl.136.0930a}
+[930A] {#pl.136.930a}
 52. Nicephorus perjurio atque adulterio regni apicem est adeptus. Et quoniam Christianorum omnium salus ad Romani papae pertinet sollicitudinem, mittat Nicephoro dominus papa epistolam sepulchris omnino similem, quae foris sunt dealbata, intus plena sunt ossibus mortuorum; improperet illi intrinsecus, qualiter perjurio et adulterio acceperit super dominos suos monarchiam; invitet eum ad synodum, et si non venerit, anathemate feriat. Si superscriptio hujusmodi non fuerit, nec ad ipsum usque feretur.
 
 
-[0930B] {#pl.136.0930b}
+[930B] {#pl.136.930b}
 53. Nunc ad propositum redeamus. Superscriptam ex superscriptione promissionem a me memorati principes cum audiissent, nil inesse doli putantes: « Grates tibi persolvimus, aiunt, o episcope; decet enim sapientiam tuam tantis mediatricem intercedere rebus. Solus es ex Francis, quem nunc diligamus; sed cum depravata, te hortante, correxerint, et ipsi diligentur; tuque iterum ad nos cum veneris, non indonatus abibis!
 « Corona aurea sceptroque, cum huc ultra rediero, me Nicephorus donabit 84 ! » tacitus dixi.
 « Sed dic, inquiunt, vult dominus tuus sanctissimus cum imperatore firmare amicitiam foedere nuptiarum? »
 
 
-[0930C] {#pl.136.0930c}
+[930C] {#pl.136.930c}
 « Cum huc venirem, voluit, inquam, sed quia me diu hic morante litteras non recepit, σφάλμα, id est vitium, a vobis, meque captum putat et vinctum, aestuatque animus ejus totus, ut leaenae, catulis raptis, donec vindictam justa faciat acerbitate, et nuptias abhorreat, atque iram in vos evomat. »
 « Si ceperit, inquiunt, non dicimus Italiam--sed nec ipsa capiet eum, in qua ortus est, pauper et gunnata, id est pellicea, Saxonia,--pecunia qua pollemus omnes nationes super ipsum invitabimus, et quasi keramicum [κεραμοῦ], id est vas fictile, quod confractum reformari nequit, confringemus. Et quoniam te in decorem suum quaedam pallia emisse putamus, ut in medium proferantur, edicimus; quae sunt vobis digna, plumbea notentur bulla vobisque sinantur; quae vero κωλυόμενα, id est nationibus omnibus, prae nobis Romanis, prohibita, pretio reddito auferantur. »
 
 
-[0930D] {#pl.136.0930d}
+[930D] {#pl.136.930d}
 54. Quod cum fieret, quinque mihi pretiosissimas purpuras abstulerunt, indignos vos omnesque Italos Saxones, Francos, Bagoarios 85 , Suevos, immo cunctas nationes, hujusmodi veste ornatos incedere judicantes. Quod quam indecorum quamque contumeliosum sit, molles, effoeminatos, manicatos, tiaratos, teristratos, mendaces, neutros 86 , desides, purpuratos incedere; heroas vero, viros scilicet fortes, scientes bellum, fidei charitatisque plenos, Deo subditos, virtutibus plenos, non! Quid est, si non haec contumelia est? « Sed ubi est, inquam, imperatorius sermo? ubi imperialis 87 promissio? Cum enim illi valedicerem, rogavi, ut in ecclesiae honorem quantivis pretii me permitteret pallia emere. Qui ait: Qualia vis et quanta, ποιότητα καὶ ποσότητα, id est qualitatem et quantitatem, ponens, differentiam plane non posuit, ut diceret: his et illis exceptis. Testis est Leo coropalates, frater ejus; testis est et interpres Euodisius, Johannes, Romanus; testis sum ipse, qui quod imperator diceret, etiamsi interpres abesset, intellexi. »
 
 
-[0931B] {#pl.136.0931b}
+[931B] {#pl.136.931b}
 « Sed κωλυόμενα, id est prohibita, sunt haec, » inquiunt. « Et cum quae asseris imperator diceret, de talibus saltem, ut somniares, non potuit cogitare; ut enim divitiis, sapientia, ita et caeteris nationibus praestare veste debemus, ut quibus est singularis in virtutibus gratia, sit singularis et in pulchritudine vestis. »
 55. « Haudquaquam singularis, inquam, haec vestis fieri potest, cum penes nos obolariae mulieres et mandrogerontes 88 his utantur. »
 « Unde, inquiunt, vobis? »
 « A Veneticis et Amelfitanis institoribus, inquam, qui nostris ex victualibus, haec ferendo nobis, vitam nutriunt suam. »
 
 
-[0931C] {#pl.136.0931c}
+[931C] {#pl.136.931c}
 « Sed non amplius hoc facient, aiunt. Scrutabuntur plane, et si quid hujusmodi inventum fuerit, verberibus caesus, crine tonsus, poenas dabit. »
 Temporibus, inquam, beatae memoriae Constantini imperatoris huc veneram, non episcopus, sed diaconus, nec ab imperatore aut rege, sed a Berengario marchione missus, et multo plura ac pretiosiora pallia emi, quae neque scrutata, nec a Graecis visa, nec plumbo sunt signata. Nunc, Deo miserante, episcopus, et a magnificis imperatoribus Ottone et Ottone, patre et filio, missus, tanto inhonestor, ut Veneticorum more pallia mea notentur, et quae quantivis pretii videntur, auferantur, cum in ecclesiae mihi commissae usus ferantur. Non taedet vos contumeliarum mearum, immo dominorum meorum, in quibus contemnor? quod sum custodiae traditus, quod fame sitique cruciatus, quod non ad ipsos redirem, hucusque retentus, nisi etiam, ad cumulum dedecoris eorum, propriis exspolier rebus? Auferte saltem quae sunt empta; dimittite quae sunt dono ab amicis donata. »
 
 
-[0931D] {#pl.136.0931d}
+[931D] {#pl.136.931d}
 « Constantinus, inquiunt imperator, homo lenis, in palatio manens perpetuo, hujusmodi rebus amicas sibi nationes effecerat; Nicephorus vero basileus homoταχύχειρ, id est militiae deditus, palatium ceu pestem abhorret; et vocatur a nobis prope simultatis amator atque argumentosus, qui non pretio sibi gentes amicas, sed terrore et gladio sibi subditas facit. Atque, ut cognoscas quanti dominos tuos reges habeamus, quae data sunt coloris hujusmodi, et quae empta, via eadem ad nos revertentur. »
 
 
-[0932A] {#pl.136.0932a}
+[932A] {#pl.136.932a}
 56. His dictis atque completis, χρυσοβούλιου, id est epistolam auro scriptam et signatam, mihi dederunt, vobis deferendam, sed non vobis dignam, ut mens credit mea. Tulerunt autem et alias litteras argento signatas, atque dixerunt: « Papam vestrum imperiales recipere litteras, indignum esse dijudicamus; mittit autem illi coropalates, imperatoris frater, non per suos pauperes nuntios, sed per te epistolam, se satis dignam, ut nisi resipuerit, funditus se periisse cognoverit. »
 
 
-[0932B] {#pl.136.0932b}
+[932B] {#pl.136.932b}
 57. Hanc cum accepissem, vale mihi dicentes, dimiserunt, ocula praebentes satis jucunda, satis amabilia. Sed dum recederem, legationem mihi non me, sed illis satis dirigunt dignam; scilicet quod mihi soli meisque equos darent, sarcinis nullum; sicque nimis, ut res poscebat, turbatus, διασώστη, id est ductori meo, quinquaginta aureorum res pretio dedi. Et cum non haberem quod pro malefactis Nicephoro tunc redderem, hos in pariete invisae domus meae et in mensa lignea versiculos scripsi:
 Versus 89 . Argolicum non tuta fides; procul esto, Latine, Credere, nec mentem verbis adhibere memento! Vincere dum possit, quam sancte pejerat Argos! Marmore quae vario magnis patet alta fenestris Haec inaquosa domus, concluso pervia soli, Frigora suscipiens, aestum nec saeva repellens; Praesul ab Ausonia Liudprandus in urbe Cremona, Constantinopolim pacis profectus amore, Quattuor aestivis concludor mensibus istic. Induperator enim Bareas conscenderat Otto, Caede simul flammisque sibi loca subdere temptans, Sed precibus remeat Romanas victor ad urbes Inde meis. Nurum promisit Graecia mendax, Quae nec nata foret, nec me venisse doleret, Nec rabiem, Nicephore, tuam perpendere quirem, Privignam prohibes qui nato jungere herili. Imminet ecce dies, Furiis compulsus acerbis Ni Deus avertat, toto Mars saeviet orbe, Crimine paxque tuo cunctis optanda silebit!
 
 
-[0932D] {#pl.136.0932d}
+[932D] {#pl.136.932d}
 58. His conscriptis versibus, sexto Nonas Octobris ( Oct. 2) hora decima, ex illa quondam opulentissima, et florentissima nunc famelica, perjura, mendace, dolosa, rapace, cupida, avara, cenodoxa civitate cum diasoste meo lintre egressus, diebus quadraginta et novem, asinando, ambulando, equitando, jejunando, sitiendo, suspirando, flendo, gemendo Naupactum veni ( Nov. 20), quae est Nicopoleos civitas, in qua diasostes meus me deserens, duabus parvis impositum navibus, duobus me mandatoribus, qui Hydruntem me per mare conducerent, commendavit. Verum cum entolina, id est praeceptum, jus captionis a Graecorum principibus non haberent, ubiubi spernebantur; nec jam nos ab ipsis, sed ipsi a nobis alebantur. Quam saepe illud Terentianum mecum stomachabar: 90 Tutore opus est, quos defensores paras.
 
 
-[0933A] {#pl.136.0933a}
+[933A] {#pl.136.933a}
 59. Igitur nonis Kalendis Decembris ( Nov. 23) Naupactum egressus, biduo ad Offidarim 91 fluvium usque perveni, ut 92 meis comitibus non in naviculis, quae eos capere non poterant, residentibus, sed secus litus pergentibus. Positi itaque in Offidaro flumine, Patras alio maris in litore, decem et octo miliaribus distare prospeximus. Quem apostolicae passionis locum, quia Constantinopolim ascendendo visitavimus, adoravimus, nunc eum visitare et adorare--confiteor peccatum meum!--distulimus. Fecit hoc, domini mei augusti, revertendi ad vos et videndi ineffabile desiderium; et ni hoc solum esset, perpetuo, ut puto, perierim.
 
 
-[0933B] {#pl.136.0933b}
+[933B] {#pl.136.933b}
 60. Pugnavit contra me insensatum Auster, mare flatibus ab imis turbans sedibus ( an. 968, Nov. 30). Cumque hoc continuis diebus ac noctibus faceret, pridie Kalendas Decembris, ipso scilicet passionis die 93 , intellexi meo mihi hoc accidisse delicto. Sola vexatio intellectum dedit auditui. Fames quippe nos vehementer oppresserat. Terrae incolae, ut nostra nobis auferrent, interficere nos cogitabant; mare, ne effugeremus, fluctibus aestuabat. Tum conversus ad ecclesiam, quam videbam, flens et ejulans inquam: « Sancte Andrea apostole, compiscatoris, confratris et coapostoli tui Simonis Petri sum servus. Passionis tuae locum non abhorrui, nec superbia declinavi; urit me domum redeundi augustalis jussio 94 , augustalis amor. Si te ad indignationem commovit peccatum meum, eliciat ad misericordiam meorum meritum augustorum. Non habes, fratri quod conferas; confer diligentibus fratrem augustis, inhaerendo ei qui omnia novit. Nosti tu, quanto labore et sudore, quantisque vigiliis et impensis Romanam fratris tui Petri apostoli ecclesiam, ex impiorum manibus ereptam, ditaverint, honoraverint, exaltaverint, et in statum proprium reformaverint. Si mea me praecipitant opera, ipsorum saltem liberent merita; quosque vult praedictus fide et sanguine frater tuus, apostolorum princeps apostolus Petrus, in aliis rebus gaudere et prosperari, in hac, id est in me, quem ipsi direxerant, minime contristari! »
 
 
-[0933D] {#pl.136.0933d}
+[933D] {#pl.136.933d}
 61. Non est, domini mei augusti imperatores, verum dico, non est adulatio haec, nec consuo nunc pulvillos sub cubito manus; res, inquam, vera est. (Dec.) Post biduum vestris meritis tanta est fretum tranquillitate sedatum, ut, cum 95 nautae nobis aufugerent, ipsi Leucaten usque navigaremus, miliaribus scilicet centum et quadraginta, nihil discriminis aut tristitiae patientes, nisi parum in faucibus fluminis Acheloi; ubi discurrentes velociter fluctus ejus maris unda reverberat.
 
 
-[0934A] {#pl.136.0934a}
+[934A] {#pl.136.934a}
 62. Quid ergo, praepotentes augusti, retribuetis Domino pro omnibus quae retribuit in me vobis? Dicam quid. Hoc Deus vult, hoc petit; et quamvis sine vobis hoc facere possit, vult tamen hujus rei esse hypurgos, id est ministros; ipse enim quod ei offeratur dat, custodit quod exigat, ut possit coronare quod praestat. Advertite igitur, quaeso. Nicephorus cum omnibus ecclesiis homo sit impius, livore, quo in vos abundat, Constantinopolitano patriarchae praecepit, ut Hydrontinam ecclesiam in archiepiscopatus honorem dilatet, nec permittat in omni Apulia seu Calabria latine amplius, sed graece divina mysteria celebrare. Mercatores dicit fuisse praeteritos papas et Spiritum sanctum vendidisse, quo vivificantur et reguntur omnia, qui replet orbem terrarum, qui scientiam habet vocis, qui est cum Deo patre et filio ejus Jesu Christo coaeternus et consubstantialis, sine initio, sine fine, permanens verus, qui pretio non aestimatur, sed a mundis corde tanti emitur, quanti habetur. Scripsit itaque Polyeuctos Constantinopolitanus patriarcha privilegium Hydrontino episcopo, quatinus sua auctoritate habeat licentiam episcopos consecrandi in Acirentila, Turcico, Gravina, Maceria, Tricario 96 , qui ad consecrationem domini apostolici pertinere videntur. Sed quid hoc memorem, cum ipsa Constantinopolitana ecclesia nostrae sanctae catholicae atque apostolicae ecclesiae Romanae merito sit subjecta? Scimus, immo videmus, Constantinopolitanum episcopum pallio non uti, nisi sancti patris nostri permissu. Verum cum impiissimus Albericus, quem non stillatim cupiditas, sed velut torrens, impleverat, Romanam civitatem sibi usurparet, dominumque apostolicum quasi servum proprium in conclavi teneret, Romanus imperator filium suum Theophylactum eunuchum patriarcham constituit; cumque eum Alberici cupiditas non lateret, missis ei muneribus satis magnis, effecit, ut ex papae nomine Theophylacto patriarchae litterae mitterentur, quarum 97 auctoritate cum ipse, tum successores ejus, absque paparum permissu palliis uterentur. Ex quo turpi commercio vituperandus mos inolevit, ut non solum patriarchiae, sed etiam episcopi totius Graeciae, palliis utantur. Quod quam absurdum sit, censore opus non est. Est ergo meum consilium, sanctam fieri synodum, et ad eandem vocari Polyeuctum. Quod si venire, et σφάλματα sua, id est vitia, superius scripta canonice emendare noluerit, quod sanctissimi canones decreverint, fiat. Vos interim, praepotentes augusti, ut coepistis, laborate; efficite, ut si nolit nobis 98 Nicephorus, quem canonice arguere disponimus, oboedire, audiat vos, quorum copiis non audet cadaverosus occurrere. Hoc, inquam, est, quod nos apostoli 99 , domini et commilitones nostri, facere volunt. Non est a Graecis Romanus vilis tenendus locus, quia recessit inde imperator Constantinus; verum eo magis colendus, venerandus, adorandus, quia venerunt illuc apostoli doctores sancti, Petrus et Paulus. Ac de his satis me scripsisse sufficiat, donec Deo largiente sanctissimorumque apostolorum orationibus, ex Graecorum ereptus manibus, vos adeam. Et tunc non taedeat dicere, quod hic non piguit scribere. Nunc ad propositum redeamus.
 
 
-[0935B] {#pl.136.0935b}
+[935B] {#pl.136.935b}
 63. Octavo Idus Decembris ( Dec. 6) Leucatem venimus, ubi ab episcopo ipsius loci eunucho, sicut et ubique ab aliis, inhumanissime suscepti et tractati sumus. In omni Graecia, veritatem dico, non mentior, non reperi hospitales episcopos. Divites sunt, pauperes sunt; divites aureis quibus plena luditur arca; pauperes ministris seu utensilibus. Soli mensulae assident nudae, paximacium 100 sibi apponentes, balneaque 101 tunc vitro permodico non bibentes, sed sorbillantes. Ipsi vendunt, ipsi emunt; ostia ipsi claudunt, ipsi aperiunt; ipsi dapiferi, ipsi agasones, ipsi capones--sed, ha! caupones volui scribere, verum res ipsa, quae vera est, veritatem etiam nolentem compulit scribere--dicimus enim, quia capones sunt, id est, eunuchi, quod canonicum non est; sunt et caupones, id est tabernarii, quod contra canones est; quorum Incipit 102 et claudit coenam lactuca tenacem, Claudere quae coenas lactuca solebat avorum! Felices eos, si paupertatem Christi haec imitaretur, pauperes 103 judicarem! Facit hoc asper nummus 104 et auri sacra fames 105 . Verum parcat illis Deus! Hoc eo illos puto facere, quoniam eorum ecclesiae sunt tributariae. Leucatensis mihi juravit episcopus, quotannis ecclesiam suam debere Nicephoro aureos centum persolvere, similiter et caeteras plus minusve, secundum vires suas. Quod quam iniquum sit, sanctissimi patris nostri Joseph acta demonstrant, quia cum Aegyptum totam famis tempore tributariam Pharaonis faceret, sacerdotum terram a tributo liberam esse permisit.
 
 
-[0936A] {#pl.136.0936a}
+[936A] {#pl.136.936a}
 64. Igitur decimo nono Kalendas Januarii ( Dec. 14) 106 Leucaten exeuntes, ipsique, quoniam, ut superius scripsimus, nautae effugerant, navigantes, decimequinto ( Dec. 18) ad Coriphus 107 pervenimus, ubi ante navis egressionem occurrit nobis strategos quidam, Michael nomine, Chersionitis, a loco scilicet Chersona; homo ipse canus capite, facie hilaris, sermone bonus, risu semper jucundus, sed, ut post patuis, mente diabolus; quod et Deus apertis mihi monstravit indiciis, si mea tunc mens hoc potuisset conicere. Mox enim ut pacem, quam corde non ferebat, mihi osculo dedit, tota Coriphus, magna scilicet insula, tremuit; nec solum semel, sed ter eadem die pertremuit. Post quatriduum autem, undecimo scilicet Calendas Januarii ( Dec. 22) 108 , dum in mensa positus panem comederem, qui ampliabat super me calcaneum suum, verecundatus sol facinus tam indignum, lucis suae radios abscondit, et eclipsin passus, Michaelem illum terruit, sed non immutavit.
 
 
-[0936B] {#pl.136.0936b}
+[936B] {#pl.136.936b}
 65. Dicam ergo, quid illi causa amicitiae fecerim, quidnam ab eo pro recompensatione perceperim. Dum Constantinopolim ascenderem, illud vestrum pretiosissimum scutum, miro opere deauratum et fabricatum, quod mihi domini mei augusti dedistis caeteris cum muneribus, ut amicis meis Graecis darem, filio ipsius contuli. Nunc Constantinopolim rediens, patrem pallio donavi pretiosissimo; pro quibus omnibus gratias distribuit ejusmodi: Scripsit Nicephorus, ut quacunque hora se adirem, absque mora chelandio impositum Leoni kitoniae dirigeret; quod ipse non fecit; verum diebus viginti me retentum, non suis sed propriis me stipendiis aluit, donec a praefato Leone kitonita nuncius venit, qui illum, cur me moraretur, objurgavit ( An. 969, Jan. 7). Verum cum objurgationes meas, lamenta et suspiria mea ferre non posset, recessit, meque homini tam iniquo et pessimo commendavit, ut sumptus saltem me emere non permitteret, donec a me cortinam, librae argenti pretio dignam, acciperet, et cum post viginti dies inde discederem, nuntius ipse, cui cortinam dederam, nauclero jussit, ut post acroteria, id est promontorium quoddam, me positum fame perire permitteret. Hoc autem eo fecit, quoniam, ne purpuras haberem absconditas, mea pallia regiravit; ex quibus dum unum vellet accipere, non accepit O. Michaeles, Michaeles, ubi vos tot simul talesque reperi! Custos meus ille Constantinopolitanus Michaeli suo rivali me commendavit, malus pessimo, pessimus iniquo. Michael vocatus est et diasostes meus, homo quidem simplex, cujus sancta simplicitas tantum mihi pene nocuit, quantum et istorum perversitas. Sed ab his parvulis Michaelibus impegi in te Michaelem magnum, semiheremitam, semimonachum. Dico, et verum dico: non proderit tibi balneum, quo te assidue potas in amore beati Joannis Praecursoris. Qui enim ficte Deum quaerunt, nunquam invenire merentur. . . . . .
 
 
-[0938A] {#pl.136.0938a}
+[938A] {#pl.136.938a}
 Hic nonnulla excidisse patet
 
 
-[136] {#pl.136.136}
+[136] {#pl.136.136.2}
 ita ubique correxi; luitiprandus Canisius edidit. literas C; qui etiam millia, littus, opportunus, imo, tentare, solennis, quotidianus, quatenus, eleemosyna, Joannes, nuncius contra Liudprandi scribendi rationem exprimi fecit, quod correximus. exitium C. Sciliorum al. Siciliorum C. fortasse legendum: homo scilicet nostrorum (domorum?) custos. fort. Auream C. id est C. coroplati C. semper.--Curopalata. Coripp. lib. 2. factus mox cura palati. Et lib. 1. Vocitatus cura palati [CANIS.] id est C. Suis (ὗς) faciem (ὄψ) praeferentem. imperatoris C. Basilius et Constantinus Romani imperatoris filii. [CAN.] Obiit anno 966. Anno 967 ineunte. Contin. Regin. subducere [BROWER] Ann. Trev. p. 471, ex codice. fort. κατάσκοπον C. dominum C. Anno 952 Augustae. al. optimum arrabonem [BAR.] Vide Antapod. V, c. 14. scil. dimiserit? reliquerit? romanus C. Cf. Constantini Porphyrogeniti librum De ceremoniis aulae Byzantinae, l. I, c. 9. Codinus Curopal. lib. De offic. aulae Constantinop.ἅμα ὄυντῶ τὸν βασιλέα φανῆναι, οἱ ψάλται αὐτικα ψάλλουσι τὸ πολυχρόνιον, simul atque apparet imperator, cantores statim canunt, ad multos annos, quod Curopalata vocat πολυχρονίζειν, et ipsam actionem seu cantionem multos annos precandi,πολυχρόνισμα. C. al aram C. Id est annum imperii. adfuit C. boarii C. Ovid. De arte amandi I, 56 emovere C. longobardi C. baoarii C. Logotheta δρόμου Joannes Zimisca fuit, Nicephori successor, de quo Zonaras: τῆς στρατιωτικῆς ἀρχῆς παύσας αὐτὸν (Nicephorus) εἰς πολιτικὴν μετατίθησι λογοθέτην τοῦ δρόμου. C. et C. onerariaque C. paracknoumenos C. vocem adjeci. baoaria C. parakimomenos C. indignam legendum videtur C. Patriarcha hic fuit Polyeuctus. C. id est, mater, mater [BAR.] Cui? N. s. v. et v. absentibus. Quid C. Fuit is Bardas, quem Nicephorus imperium adeptus Caesarem salutavit. [CAN.] Seni decrepito. tibi C. Hic deest aliquid C. caena C. al. voscelatus, ex quo corrigo voce elata. [ CAN. ] qui voce Latina in textu habet. ita correxi. Russorum C. deest C. scilicet vos. Virg. Aen. II, 65 al. qui C. Imperatorem C. contra C. al. pallii, al. palmi C. Vere hoc anno dies XIII Kal. Aug. in secundam feriam incidit. Noua C. Virg. n. I, 606. coeua saepius C. Περιβόλαια, luci ferarum muris aut sepibus cincti. amaenum C. al. vipolati C. Episcopus Brixiensis. non C. a. iterum non resistunt. C. qui in margine dedit. otho C saepe. exterminet C. Virgil. Ecl. I, 62, 63. Theophanoni namque Romanus affinitate a baptismo junctus, eam denique in thalamum rapuit, invito quoque patriarcha. Compatriatus ergo: et tunc impedimentum matrimonii. [CAN.] omen C. f. truncatum [BAR.] Id est eunuchus. Fuit is Nicetas eunuchusτοῦ στόλου δρουγγάριος. [CAN.] Virg. Aen. XI, 338. amalphitiani C. Cf. Antapodosis VI, 1. domini C. Id est Ottonem. Craesi C. ita correxi; quintum C. sed codicem II. non vero V. legisse, vox biduum infra probat., bidivum C. albericii C. Joanni XII papae. donabis C. Al. Baoarios C. Id est ennuchos C. al. imperia C. Monachi vetuli. vocem supplevi. Eun. IV, 6, 32. al. Ophidarin C. i. e. siquidem. Die S. Andreae. ita corrigendum videbatur. visio C. tum C. Acerenza, Tursi, Gravina, Matera, Tricarico. qua C. ita correxi; vobis C. Petrus et Paulus. Id est panem nauticum [BAR.] An vinum aqua plurima permistum? Martial, ep. XIII, 14. Pauperes eos judicarem felices, si, etc. Cf. Pers. Sat. III, 69. Virg. Aen. III, 57. ita correxi; nam supra narravit, se 8. Idus Decembris Leucatem venisse; Decembris C. Corfou insula. ita correxi Canisii lectionem: Postq. triduum autem decimoquinto scilicet Calendas Decembris. quae et sensu caret, quum triduo post 15. Kal. non iterum 15. Kal. esse possit, et naturae adversetur; nam eclipsis die 22. Dec. fuit, ut Curopalates, Ann. Cavenses supra p. 188 et tabulae astronomicae produnt. Qui codicem exscripsit XI. legit X V.

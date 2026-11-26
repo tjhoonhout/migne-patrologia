@@ -1,17 +1,17 @@
 ---
-id: pl.142.8193
-sigla: pl.142.historical-notice-on-hugh-of-breteuil
+id: pl.142.8193.la
+work: pl.142.8193
 title: "Historical notice on Hugh of Breteuil"
-work: "Historical notice on Hugh of Breteuil"
 creator: "Denis de Sainte-Marthe"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 142"
+authority-type: father
+edition: "PL 142"
 columns: "142–1325B"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/8193.xml)"
 status: current
-anchors: "sigla.reference — {#pl.142.colN}"
+anchors: "migne-column — {#pl.142.colN}"
 ---
 
 # Historical notice on Hugh of Breteuil
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.142.colN}"
 **Author**: Denis de Sainte-Marthe  
 **Series**: PL 142  
 **Columns**: 142–1325B  
-
 [142] {#pl.142.142}
 Notitia historica
 NOTITIA HISTORICA.(Ex Gallia Christiana tom. IV, 554.)

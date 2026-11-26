@@ -1,17 +1,17 @@
 ---
-id: pl.146.7243
-sigla: pl.146.fragment-concerning-the-translation-of-st-dionysius
+id: pl.146.7243.la
+work: pl.146.7243
 title: "Fragment concerning the translation of St. Dionysius"
-work: "Fragment concerning the translation of St. Dionysius"
 creator: "Othloh of Saint Emmeram in Regensburg"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 146"
+authority-type: father
+edition: "PL 146"
 columns: "146"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7243.xml)"
 status: current
-anchors: "sigla.reference — {#pl.146.colN}"
+anchors: "migne-column — {#pl.146.colN}"
 ---
 
 # Fragment concerning the translation of St. Dionysius
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.146.colN}"
 **Author**: Othloh of Saint Emmeram in Regensburg  
 **Series**: PL 146  
 **Columns**: 146  
-
 [146] {#pl.146.146}
 Fragmentum de translatione S. Dionysii
 FRAGMENTUM RELATIONIS DE TRANSLATIONE S. DIONYSII E FRANCIA IN GERMANIAM, AD MONASTERIUM S. EMMERAMMI.(Apud R. P. Bernardum Pezium, Thesaurus Anecd. noviss. tomi III pars II, col. 399.)

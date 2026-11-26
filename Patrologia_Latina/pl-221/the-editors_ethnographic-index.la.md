@@ -1,25 +1,24 @@
 ---
-id: pl.221.4099
-sigla: pl.221.ethnographic-index
+id: pl.221.4099.la
+work: pl.221.4099
 title: "Ethnographic Index"
-work: "Ethnographic Index"
 creator: "The Editors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 221"
-columns: "221–0518"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 221"
+columns: "221–518"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4099.xml)"
 status: current
-anchors: "sigla.reference — {#pl.221.colN}"
+anchors: "migne-column — {#pl.221.colN}"
 ---
 
 # Ethnographic Index
 
 **Author**: The Editors  
 **Series**: PL 221  
-**Columns**: 221–0518  
-
+**Columns**: 221–518  
 [221] {#pl.221.221}
 Index ethnographiae
 CCXV. INDEX ETHNOGRAPHIAE. ORDINE RERUM DISPOSITUS ALPHABETICO, EXHIBENS QUIDQUID DIXERE PATRES CIRCA GENTIUM VEL POPULORUM ORIGINEM ET GENERA, VARIAS ILLORUM TRANSMIGRATIONES, HABITUS, MORES, USUS, ETC.
@@ -36,7 +35,7 @@ Arabicae mulieres non caput, sed faciem quoque ita totam contegunt, ut, uno ocul
 Asiam occupavere Athenienses, II, 700 .--Ex Asia Exoticae munditiae in Libyam et Europam translatae, 1040 . Asiae minoris Ecclesiae a Joanne constitutae, 366 .
 
 
-[0510] {#pl.221.0510}
+[510] {#pl.221.510}
 Assyriorum primus rex Ninus, II, 1034. Herodes alius rex, 339. Hoc regnum Romano antiquius, I, 432 .--Ab Assyriis patescunt historiae profanae, II, 1035.
 Athenae linguata civitas, II, 651 .--Sapiendi et dicendi acutissimi Athenis nascuntur, 683.--Athenienses Asiam occupaverunt, ibid., 700 .
 Libyca gens, an aliquando somnient, II, 733 .
@@ -46,7 +45,7 @@ Britanni intra Oceani ambitum conclusi sunt, II, 661 .
 Carthago, urbs studiis asperrima belli, II, 1032 .--Urbs Punica Romae aemula, I, 427 .--Carthaginenses vetustate nobiles, novitate felices, II, 1030.--Illorum olim vestium forma, quae, ibid. --Carthaginensium agones, 133 .
 
 
-[0511] {#pl.221.0511}
+[511] {#pl.221.511}
 Casinienses qui, I, 420.
 Celtae, apud virorum fortium busta pernoctantes, oracula captant, II, 740.
 Chaldaeum semen in Aegyptum educitur, II, 1035.
@@ -86,7 +85,7 @@ Romani ex Aenea ducunt originem I, 424.--Phryges eos pariunt, II, 1035.--Eorum i
 Scythae foedus hausto sanguine inibant, I, 321.--Carnes hominum defunctorum comedebant, ibid. --Scythae Parthicas terras occupant, II, 700 .--Exsuperant Persas, 1035.
 
 
-[0512] {#pl.221.0512}
+[512] {#pl.221.512}
 Volsinii, I, 487, 571.--Eos de coelo perfudit ignis, ibid. --Illorum dea Nortia, 421.
 
 ### LACTANTIUS.
@@ -128,7 +127,7 @@ S. AUGUSTINUS.
 Aegyptii ex semine Cham oriundi; IV, 1398.--Aegyptiorum regnum florebat Abrahae temporibus, VII, 797 .--Aegyptiorum sapientia commentitia, antiquitate posterior est prophetia Abraham, 597 . Aegyptiorum sapientia, maxime astronomia, 599 . Aegyptii geomitricam dilexerunt, III, 549 .--Aegyptiorum mos circa mortuorum corpora. V, 1603.--Aegyptus terra Cham, IV, 1398.--Aegypti situs, IX, 423 .
 
 
-[0513] {#pl.221.0513}
+[513] {#pl.221.513}
 Aethiopes nigri, quosnam significant in Scripturis, IV, 938.
 Argivis primus regnavit Inachus, VII, 597 .--Argi seu Argivi unde sic dicti, 564 .
 Assyrii interpretantur dirigentes, IV, 1021 .--Assyriorum regnum a Nino longe lateque porrectum, VII, 116 . Assyriorum regnum Asiae universae, excepta India, dominabatur, 497.--Assyriorum regnum florentissimum, 560 --Assyriorum regnum mille ducentos et quadraginta annos permansit, 117 , 577 .--Assyriorum regnum ad Medos translatum, 117 , 577 .--Assyriorum regum series, 561 .
@@ -151,7 +150,7 @@ Africam invadunt Vandali, qua occasione, LVIII, 202 .--Quo tempore, 3.--Ejus cal
 Gensericus Vandalorum rex, LVIII, 200 et seq. --In Africam ingreditur, 3.--Carthaginem invadit, 5, 64 , 214 .--In Afros et potissimum in Carthaginenses saevit, 254.--Siciliam vexat, 221 .--Romam capit et diripit, 224 , 231 .--Ejus crudelitas, 205, 232 .--Statura et mores, 232 .--Pirata et latro dictus; ejus insolentia; omnes imp. provincias terret, 228 .--Ejus persecutio fit acrior, 226 .--Etiam extra Africam, 12 , 227.--Ejus constitutio de successione regni, 14 , 73 .--(Hic notavimus quae ad Gensericum attinent, ut melius intelligantur res Vandalicae.)
 
 
-[0514] {#pl.221.0514}
+[514] {#pl.221.514}
 Gothi Romam diripiunt, LVIII, 97 .--Vandalis affines, 244 .--Simul Africam vastant, 94 .
 Guntabundus, Vandalorum rex, LVIII, 265 .
 Hunericus rex, LVIII, II, 72 .
@@ -176,7 +175,7 @@ Frisones a Pippino fugati, LXXI, 671 .--Eorum insulae, 676 .
 Galli dicti Romani, LXXI, 70 .
 
 
-[0515] {#pl.221.0515}
+[515] {#pl.221.515}
 Gallia a Romanis habitata, LXXI, 63 .--Ejus incolae Romani dicti, 119 .--Galliae a Chroco devastatae, 25 , 711; a Wandalis, 44 ; ab Hunnis, 51 , 569; seu Chunis, 707 , 708 .--Ab Alamannis vexata, 707 ; a Danis, 106 , 563; a Longobardis et Saxonibus, 183 , 184 , 186 .--Pars Alamannis aut Alanis subjecta, 71; Gotthis, 399 .--Ab Aegyptiis mercatoribus frequentatae, 278 --Gallica lingua, 954 .
 Gallicia, LXXI, 409 .--A Suevis occupata, 44 .--Gothis subjicitur, 580.
 Germania.--In eam irrumpunt Franci, LXXI, 57 , 59 .--Germaniae plebs, 1140 ; gentes, 61 .
@@ -212,7 +211,7 @@ Dani ab Henrico imperatore subacti et redditi tributarii; eorum saevitia per Ger
 Graeci posteriores imbelles et bello inepti, fuerunt, CXXXVI, 1927.--Eorum superbia nolentium agnoscere imperatores occidentales, 928 .--Non inquirebant de nobilitate patris sed matris ex matrimoniis, 882 .--Vocabant se Romanos, reliquos vero Romano Latinos, 915 .--Suis principibus stolide adulabantur, 920 .
 
 
-[0516] {#pl.221.0516}
+[516] {#pl.221.516}
 Hungari sunt bellaces et intrepidi, CXXXVI, 813 .--Sueviam et Franciam vastant, 815.--Veronam occupant, 831 .--Per reliquam Italiam grassantur, 826 .--Veniunt in Italiam sub rege Taxi, 892 .
 Mauri Calabriam et Apuleiam invadunt; cur ex Africa in Italiam venerunt, CXXXVI, 826 .--Garelianum montem occupant, ibid. --Caesi variis temporibus, hunc solum retinent, reliquis urbibus desertis, 828 .
 Russi sunt fidem cum Nortmannis, CXXXVI, 883 .
@@ -260,7 +259,7 @@ Cumbria Malcomo, Scotorum regi, assignata, 226.
 Dani Angliam invadunt, 50, 148, 150, 263. Illorum depraedationes, 106, 174, 176.--Debellantur, 181.--Eorum natura et mores, 783.
 
 
-[0517] {#pl.221.0517}
+[517] {#pl.221.517}
 English, id est Anglorum loquendi modus, 44.--Eorum superstitio, 194.--Ab exteris vitiati, 236.--Brevis variarum mutationum, quae in eorum moribus acciderunt expositio, 417.
 Francorum origo, 95.--Conspicuae eorum corporis et animi dotes, 146.
 Galli.--Eorum loquendi modus, 44.
@@ -280,7 +279,7 @@ Saracenorum eruditio et divinatio, 271, 273.
 Saxones e Germania advocati, 9.--Eorum in Britanniam adventus, 10.--In insula Taneto sedes collocant, 11.--Scotos repellunt, 11.--Eorum adventus in Northanimbriam, 60.--Saxonum Orientalium regnum, 25, 60.--Ejus limites, 140.
 
 
-[0518] {#pl.221.0518}
+[518] {#pl.221.518}
 Scoti ab Anglis devicti, 11.--Eorum natura et mores, 533.--A rege Davide emollita eorum ferocia, 627.
 Turcarum pugnandi modus et naturalis complexio cum Europaeorum pugnandi modo et naturali complexione comparata, 529, 555.--Eorum lenis agendi ratio in Aborigenes Christianos, 563.--Eorum usus pecuniam sorbendi, ut Francorum rapacitatem fugerent; et quo modo Franci utebantur, ut restitueretur, 589.
 Vandali, 10.

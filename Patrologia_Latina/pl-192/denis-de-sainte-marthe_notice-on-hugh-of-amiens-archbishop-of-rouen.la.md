@@ -1,17 +1,17 @@
 ---
-id: pl.192.8128
-sigla: pl.192.notice-on-hugh-of-amiens-archbishop-of-rouen
+id: pl.192.8128.la
+work: pl.192.8128
 title: "Notice on Hugh of Amiens, Archbishop of Rouen"
-work: "Notice on Hugh of Amiens, Archbishop of Rouen"
 creator: "Denis de Sainte-Marthe"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 192"
+authority-type: father
+edition: "PL 192"
 columns: "192"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/8128.xml)"
 status: current
-anchors: "sigla.reference — {#pl.192.colN}"
+anchors: "migne-column — {#pl.192.colN}"
 ---
 
 # Notice on Hugh of Amiens, Archbishop of Rouen
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.192.colN}"
 **Author**: Denis de Sainte-Marthe  
 **Series**: PL 192  
 **Columns**: 192  
-
 [192] {#pl.192.192}
 Notitia
 NOTITIA( Gallia Christiana nova, tom. XI, col. 43)
@@ -58,5 +57,5 @@ Multa reliquit eruditionis suae monumenta, quorum unum est Tractatus de rebus th
 Obiit meritissimus praesul tertio Idus Novemb. anno 1164, ex ejus epitaphio quod hic transcribere post Sammarthanos non pigebit: Inter pontifices speciali dignus honore Hic nostrae carnis Hugo resignat onus. Consignata brevi clauduntur membra sepulcro. Non tamen acta viri claudit uterque polus. Quidquid dispensat et compartitur in omnes, Gratia contulerat, praestiteratque viro. Fecundos igitur virtutum copia fructus Fecit et ultra hominem et magnificatus homo. Tandem post celebris felicia tempora vitae, Sustulit emeritum flebilis hora senem. Par, Martine, tibi consorsque futurus eamdem Sortitus tecum est commoriendo diem.
 
 
-[192] {#pl.192.192}
+[192] {#pl.192.192.2}
 Vel Patrologiae, t. CLXXIX, col. 669. Monast. Anglic. tom. III, p. 1012. Patrologiae, tom. CLXXIX, col. 670.

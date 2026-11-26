@@ -1,17 +1,17 @@
 ---
-id: pl.174.1308
-sigla: pl.174.index-to-the-sunday-homilies
+id: pl.174.1308.la
+work: pl.174.1308
 title: "Index to the Sunday homilies"
-work: "Index to the Sunday homilies"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 174"
+authority-type: father
+edition: "PL 174"
 columns: "174"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1308.xml)"
 status: current
-anchors: "sigla.reference — {#pl.174.colN}"
+anchors: "migne-column — {#pl.174.colN}"
 ---
 
 # Index to the Sunday homilies
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.174.colN}"
 **Author**: Uncertain author  
 **Series**: PL 174  
 **Columns**: 174  
-
 [174] {#pl.174.174}
 Index in homilias dominicales
 INDEX IN HOMILIAS DOMINICALES.
@@ -58,7 +57,7 @@ Z Naim, commotio, vel fluctus, 841. Neaman, sive Naaman, decor vel commotio, 287
 II. INDEX RERUM ET EXPOSITIONUM MYSTICARUM.
 
 
-[1635] {#pl.174.1635}
+[1635] {#pl.174.1635.2}
 A Aaroni vitulum conflanti intentio veniam facilitat, 634. Abyssus misericordiae et judiciorum Dei abyssum peccatorum invocat, 427. Adam vaticinatur, 19. Considerat se in speculo, quod est Eva, 501, 503. Est oculus Dei dexter, et Eva sinister, 376, 602. Decipiunt quodammodo Deum, 376. Sed magis seipsos, 378. Fit humiliatae superbiae exemplum, 856. Admiratio vel ex gaudio, vel dolore, vel rei novitate oritur, 464. Adulter quis? mystice, 791. Advenas agimus in hoc mundo, 459. Adventus cur quotannis celebretur, 2, 23, 31. Secundi cum primo comparatio, 64. Adversa tentationes generant, 12, 217. Mansuetudine superantur, 443. Haec et prospera chaos firmant inter Deum et hominem, 551, 561. Vide prospera.
 
 
@@ -124,5 +123,5 @@ U
 V Tranquillitas in hac vita nulla, sed in altera, 148. Tribuli concupiscentiae symbolum, 736. Triclinium Domini est triplex ordo innocentum, poenitentium, et perfectorum, 131. SS. Trinitas instillat nobis gratiam, 181. Operatur tota in Christo, 564, 600. Tristitia alia est ad mortem, alia ad vitam, 472. Quae ad poenitentiam, convertetur in gaudium, 457, 466, 899. Ejusdem effectus diversi, 466. Turbae Christi laudem persolventes quae? 22. Undecimus numerus transgressionem significat, 173. Unitas justum et simplicem denotat, 428. Judaeorum et gentium in fine saeculi futura, 174. Unguis perfectionem vitae exprimit, 183. Vas figuli confractum mortem Christi significat, 397. Venire de longe quid mystice significat, 696. Verbi divini auditio compunctionem cordis generat, 103. Efficaciam ejus tria impediunt, cordis duritia, negligentia et avaritia, 192. Spiritus, non littera attendi debet, 734. Fiat mundo corde, 252. Auditor ex Deo est, 325. Simul esse debet factor, 500. Sed factor est rarus, 174. Custodia vita est animae, 328. Praedicatio cujusvis captui accommodatur, 901, etc. Dat panem esurienti, 230. Facit ex impotente fortem, 892. Similis gladio ancipiti, 365. Verbum idem saepe ac factum, 250. Veritas summa est cognitio Dei et sui, 478. Vermiculus ligni tenerrimus Christus est in sua misericordia humilitate et passione, 715, etc. Vestimenta bonos subditos indicant, 241 Vestis nuptialis charitas, 886. Via Christi et nostra quae sit? 583. Vicissitudine jam dulci jam amara visitat Christus suos, 471. Ut exerceantur in humilitate, 473. Victoria mundi in fine vitae tranquillitatem affert maximam, 154. Videre Dei diligere est, 830. Videre potest Dominus diversis modis, 425. Vidua appellari potest anima fidelis, 101. Relinquens vanitatem et voluptatem, 505. Et verbo Dei destituta, 843. Villicus diffamatus apud Dominum homo abutens Dei donis, 751, 759. Vinea Domini Ecclesia, 159. Et paradisus coelestis, 171. Vinum et frumentum potus et cibus hominum, 231. Non crescunt absque labore, 232. Mysticum hauritur ex sancta Scriptura, 233 Compunctionem et cordis dulcedinem propinat, 798. Una cum oleo vulneribus infundendum, 816. Vir a virtute dicitur, 828. Hujus nomine intellectus venit, 340. Per feminam sensus intelligitur, 677. Virginitas vera est mens incorrupta, 102. Virtutes theologicae. Vide Theologicae virtutes. Cardinales per quatuor fluvios paradisi significatae, 182. Et quatuor Dominicis Adventus accommodatae, 87. Virtutes nostras ad tentandum nos assumit daemon, 88, 92. De una ascendendum in aliam, 105, 477. Coelorum movendae quomodo? 46. Visitationis supernae tempus omni cura attendi debet, 461 et 462. Est diversa, 782, 785. Vita spiritualis paradiso similis, 179. Vitae activae et contemplativae typus est David, 666. In vita hac semper versamur in tentationibus et ignorantiis, 224, 343, 516, 667. Praesens impedit nos a participatione coelestium gaudiorum, 693. Vitia capitalia Christi morte prostrata, 716. A nobis comprimi debent, sicuti et caetera, 51. Et inclinationes vitiosae, 427. Vitulum mystice occidere debet ad Deum se convertens, 331. Vocatio divina datur in omni aetate, 158, 159. Illi parendum est non obstante difficultate, 160. Alia est suavis, alia austera, 660. Voluntas bona luci par, 556. Est initium perfectionis, 34. Mala tenebris similis, 557. Ab hac pendet vel salus vel interitus, 557. Voluntate morimur aut peccando aut nos mortificando, 186. Quae ad peccatum est, transit in necessitatem, 590. Mors voluntatis quae sit, 890. Voluntate et voluptate vix est qui non peccaverit, 457. Absque gratia nil potest, 101. Est lignum scientiae boni et mali. 181. Voluptates mundanae contumeliis afficiunt servos Regis coelestis, 884. Vox est ens, non a se, 92. Vulnera Christi SS. sunt cordibus nostris alliganda, 833. Monstrantur quinque SS. vulnerum vestigia in judicio, 47. Et sanctis in coelo, 431.
 
 
-[174] {#pl.174.174}
+[174] {#pl.174.174.2}
 In this index, Arabic numbers refer to column numbers printed in the text in bold type.

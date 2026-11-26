@@ -1,17 +1,17 @@
 ---
-id: pl.143.6840
-sigla: pl.143.epitaph-of-rollo-and-william
+id: pl.143.6840.la
+work: pl.143.6840
 title: "Epitaph of Rollo and William"
-work: "Epitaph of Rollo and William"
 creator: "Maurilius of Rouen"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 143"
+authority-type: father
+edition: "PL 143"
 columns: "143–1390A"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6840.xml)"
 status: current
-anchors: "sigla.reference — {#pl.143.colN}"
+anchors: "migne-column — {#pl.143.colN}"
 ---
 
 # Epitaph of Rollo and William
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.143.colN}"
 **Author**: Maurilius of Rouen  
 **Series**: PL 143  
 **Columns**: 143–1390A  
-
 [143] {#pl.143.143}
 Epitaphium Rollonis et Guillelmi
 EPITAPHIA ROLLONIS ET GUILLELMI LONGAE SPATHAE NORTMANNIAE DUCUM, AUCTORE MAURILIO ARCHIEPISCOPO.(ORDERIC. VITAL. eccles. Hist., lib. V, apud DUCHESNE, Script. Norman., pag. 567.)

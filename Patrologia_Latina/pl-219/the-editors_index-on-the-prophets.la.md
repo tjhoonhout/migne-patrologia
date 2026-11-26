@@ -1,25 +1,24 @@
 ---
-id: pl.219.4056
-sigla: pl.219.index-on-the-prophets
+id: pl.219.4056.la
+work: pl.219.4056
 title: "Index on the prophets"
-work: "Index on the prophets"
 creator: "The Editors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 219"
-columns: "219–0328"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 219"
+columns: "219–328"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4056.xml)"
 status: current
-anchors: "sigla.reference — {#pl.219.colN}"
+anchors: "migne-column — {#pl.219.colN}"
 ---
 
 # Index on the prophets
 
 **Author**: The Editors  
 **Series**: PL 219  
-**Columns**: 219–0328  
-
+**Columns**: 219–328  
 [219] {#pl.219.219}
 Index de prophetis
 LV. INDEX DE PROPHETIIS ORDINE DISPOSITUS ANALOGICO, REFERENSQUE VARIAS PATRUM SENTENTIAS DE NOTIONE PROPHETIAE, EJUS UTILITATE, EJUS DIVINITATE VEL INSPIRATIONE, ETC.
@@ -34,7 +33,7 @@ INDEX DE PROPHETIIS.
 ### I.-- De notione prophetiae, de ejus utilitate vel excellentia.
 
 
-[0323] {#pl.219.0323}
+[323] {#pl.219.323}
 I.-- De notione prophetiae, de ejus utilitate vel excellentia.
 Prophetae ex officio praefandi vocantur: Tertull., I, 378.--Prophetia aut ad scientiam audientium aut ad voluntatis innocentiam instituta est: S. Hilarius, IX, 395 . Libri prophetici montes, quomodo, 655 .--Prophetia est annuntiatio futuri: S. Ambrosius, XIV, 676 . Veritas Dei ex prophetarum oraculis colligenda, 961 . Prophetia quae prima probatio est rationabilem esse fidem nostram, XVII, 157 .--Prophetarum et apostolorum libri carent omni errore: S. Hieronymus, XXII, 937 . Omnis prophetia visio dicitur, XXV, 928 .--Propheta Dei nihil aliud est quam enuntiator verborum Dei hominibus, qui Deum vel non possunt, vel non merentur audire: S. Augustinus, XXXIV, 601 . Prophetae dicti sunt videntes, quia non corpore, sed spiritu futura videbant, XXXIII, 620 . Prophetarum tria genera, XLII, 348 . Prophetiae lucerna ad viam demonstrandam accensa, XXXVII, 1854. Prophetia omni fidei, spei et caritati militat, XXXIV, 35 . Quare non argumentationum concertationibus, sed propheticis vocibus traditum est populo Dei, quidquid ad Dei cognitionem aut ad probos mores pertinet, XLI, 602 . Propheticus sermo ad confirmandam fidem efficacior, XXXVIII, 256 . Prophetae fundamenta civitatis supernae, XXXVII, 1101. Fundamenta orbis terrarum, XXXVI, 150 . Fundamenta et portae Ecclesiae, XXXVII, 1103. Lapides Sion, 1303. Lucernae, XXXV, 1583 . Montes, XXXVI, 1024 ; XXXVII. 1650 Nubes, XXXVI, 136 .--Prophetia lucerna erat in tenebris ambulantibus: S. Prosper Aquitan., LI, 381 . Prophetiae auctoritas non humana est, sed divina, id., 371 .--De prophetia: Junilius, LXVIII, 17 .--Prophetae dicuntur institores: S. Gregorius Magnus, LXXVI, 69. Item dicuntur nubes, id., 407. Et bases Ecclesiae, id., 458. Montes, id., 668. Prophetis innituntur apostoli, quos illustrant, id., 458. Unde dicatur prophetia, id., 786 . Ordo prophetiae, id., 788 . Prophetae cur doctores in sacra Scriptura quandoque dicantur, LXXVII, 30 , 472 . Prophetae ministerium est occulta revelare, et futura praedicere, LXXIX, 290 .--Duo eorum genera: Rabanus Maurus, CXII, 116. Sunt multa genera prophetandi, CXI, 985 . Prophetia, quid, CIX, 611 ; CXVI, 195.--Prophetae cur videntes dicti sunt: S. Bruno Herbipol., CXLII, 330 .--Prophetarum munus: Lanfrancus, CL, 199 .--Prophetiae plurima genera: S. Bruno Carthusian., CLII, 639 . Visio dicitur, CLIII, 434 . Prophetae dicuntur labia Dei, CLII, 1114 .--Prophetae dicuntur, ex eo quod praescire meruerint incarnationem Filii Dei: Rupertus abb., CLXVII, 369 . Prophetae videntes dicti, CLXIX, 1228 . Prophetiae tria sunt tempora, id., 831.--Tria sunt genera prophetiae: Hugo de S. Victore, CLXXV, 356 .--Prophetae nubes: Guerricus abb., CLXXXV, 16 .--Prophetia cur in enumeratione gratiarum primum est donum: Petrus Lombardus, CXCI, 1500. Prophetae qui dicantur, id., 336 .--Prophetiae descriptio: Alanus de Insulis, CCX, 113 ; Petrus Pictav., CCXI, 830 .
 
@@ -45,14 +44,14 @@ Spiritu divino inundati erant prophetae: Tertull., I, 378. In prophetis semper l
 ### III.-- De characteribus seu formis prophetiarum.
 
 
-[0324] {#pl.219.0324}
+[324] {#pl.219.324}
 III.-- De characteribus seu formis prophetiarum.
 Futura interdum pro jam transactis enuntiant prophetae: Tertull., II, 326 . Multa figurate per allegorias, per aenigmata et parabolas scripserunt, ibid. An omnia per imagines concionati sint, id., 821 . Non semper nec omnes habent allegoricam formam, id., 822 .--Quaedam futura ex praeterito locuti sunt: S. Hilarius, IX, 665 . Prophetia pro gerendis gesta memorat, id., 403 , 686 . Propheticus licet communi usu humani sermonis utatur, tamen non eamdem quae communi sensui adjacet significantiam continet, id., 645 . Prophetis futura pro praesentibus erant, XIV, 1000; XV, 1318 , 1370 . Quae ventura sunt eis tanquam praesentia spiritu revelantur, XIV, 725 ; XVI, 551 .--Prophetae futura dicunt, et Scripturas revelant: S. Ambrosius, XVII, 249 , 254 .--Intelligebant quae dicebant, neque in ecstasi loquebantur: S. Hieronymus, XXIV, 19 . In prophetis omnia plena sunt aenigmatum, id., 629 . Prophetae intellexerunt, quae locuti sunt de Christo, sed non sicut apostoli, id., 1274. In prophetis minoribus admiranda brevitas, et magnitudo sensuum, XXVI, 602 . Obscuritas prophetiae et difficultas explanationis, XXV, 946. Prophetiae spiritus etiam per malos homines futura praedicit, XXXV, 1757 . Prophetiae donum etiam malis concessum, XXXVII, 1343. Dari potest reprobato et invido et ingrato, XL, 138 . Quaenam certior prophetia, id., 129 , 130 . Prophetae veri quomodo a falsis dignoscebantur, XLI, 601 , 602 . Prophetae et vates quomodo futura praedixerunt, XXXIV, 1059 . Varii modi quibus prophetiae spiritus afficit prophetas, XL, 129 , 130 . Prophetae mala interdum quasi optando praedicant, XXXVI, 328 . Prophetae figura imprecantis solent futura praedicere, sicut figura praeteriti temporis ea quae ventura erant, saepe cecinerunt, XXXIV, 1265 . Quare plerumque futura sic pronuntiant, tanquam sint praeterita, XXXVI, 75 , 485 . Prophetas et de Christo praenuntiasse asseritur, XLII, 254 . Christum annuntiabant pleni Christo, XXXVII, 1845. Prophetae Christum praenuntiaverunt ut Deum et hominem, XXXIII, 522 . Libri prophetici, Christo non intellecto, insipidi et fatui, XXXV, 1459 . Prophetia de Christo non defuit omnibus temporibus superioribus, ibid. Prophetia omnis de Christo, ad omnes gentes pertinebat, id., 1462 , 1463 . Nunc ad Jerusalem coelestem, nunc ad terrenam, nunc ad utramque illorum oracula pertinent, XLI, 525 .--Prophetae futura ut praeterita locuti: S. Leo Magnus, LIV, 368 .--Prophetando promiserunt Christum, et rebus et verbis, sancti Veteris Testamenti: S. Gregorius Magn., LXXV, 524 . Prophetae multa dicunt praedicentis studio, non maledicentis voto, LXXVI, 347. Quot modis prophetae tangantur spiritu prophetiae, id., 788 . Prophetae verbum quod foris proferunt, conjungunt verbo quod intus audiunt, id, 796 . Cur de se, tanquam de aliis, aliquando prophetae loquantur, id., 799 . Multa simul vident prophetae, quae successive narrare coguntur, id., 833 , 856 . Prophetia non solum de futuris, sed et de praeteritis enuntiat, LXXV, 671 .--Prophetae quatuor majores quid tractent: Rabanus Maurus, CXI, 112 , 113 .--Prophetae saepe praeteritum pro futuro ponunt: S. Bruno episc., CXLII, 183 . Prophetae de futuris quasi de praesentibus et futuris loquuntur, CLII, 639 .--Prophetarum dicta omnia testimonia sunt de Christo: Rupertus abb., CLXVII, 1179 . Prophetarum dicta ante Christum obscura erant, id., 712.
 
 ### IV.-- De prophetis, et de eorum vita.
 
 
-[0325] {#pl.219.0325}
+[325] {#pl.219.325}
 IV.-- De prophetis, et de eorum vita.
 Prophetae, viri justitia et innocentia digni: Tertull., I, 378. Semper passi sunt in saeculo propter divinam religionem, II, 636.--Nec insani fuerunt, nec fallaces: Lactant., VI, 128 .--Secundum Evangelium vita prophetarum est: S. Ambrosius, XV, 1598 . Prophetarum fides quomodo potest ostendi, XLII, 285 , 290 . Prophetae an bene vel male vixerint, unde dijudicandum, id., 280 . Prophetas ante Christum fuisse male negatur, id., 643 , 648 . Prophetarum tempus unde sumit exordium, XLI, 523 . Prophetae floruerunt maxime quando Romanum regnum coepit, Assyriumque defecit; quare, id., 584 . Prophetas habuit populus Israel usque ad Darii tempus, id., 583 , 584 . Non habuit post instaurationem templi, id., 606 . Prophetae antiquiores sunt philosophis gentilibus, id., 596 , 597 . Posteriores poetis theologis, id., 597 . Prophetae non fuerunt fures et latrones, XXXV, 1720 . Quinam prophetae latrones et fures censendi, XLII, 322 . Prophetae multi fuerunt, paucorum tamen scripta retinentur, XLI, 583 . Prophetae majores et minores unde dicti, ibid. Prophetae quidam propter brevitatem voluminum suorum appellantur minores, XXXIV, 927 . Prophetae omnes infra Joannem. XXXVIII, 1302 .--Non omnes prophetae sanctitatis meritum attingunt: S. Gregorius Magnus, LXXVI, 399. Prophetae stellae fuerunt pluviam generantes, id., 405. Prophetae plus quam Moyses divinam scientiam apprehenderunt, id., 980 .
 
@@ -66,7 +65,7 @@ Virga ex radice, Maria ex David: Tertull., II, 788 .--Pulchra in figura Ecclesia
 ### 2o De Christo Domino nostro.
 
 
-[0327] {#pl.219.0327}
+[327] {#pl.219.327}
 2o De Christo Domino nostro.
 De nato Christi ex Virgine, Isaias propheta: Ecce, ait, virgo in utero accipiet et pariet filium, et vocabitis nomen ejus Emmanuel (Isa. VII, 14 ) : S. Hieronymus, XXIV, 102 : S. Prosper Aquitanus, LI, 819 ; Haymo Halberstat, CXVI, 761 ; Rupertus abb., Tuit., CLXVII, 1304 ; Herveus Burgidol., CLXXXI, 99 .
 De nato Christo ex femina, Jeremias propheta: Femina, inquit, circumdabit virum. (Jerem. XXXI, 22 ) .; S. Hieronymus, XXIV, 880; Rabanus Maurus, CXI, 1039 .
@@ -79,7 +78,7 @@ De Jesu, quod portatus asello est, Zacharias propheta: Dicite, ait, filiae Sion 
 De contumeliis in Jesum, de corona spinea, ejus cruce et vulneribus. Per Isaiam prophetam: Corpus meum dedi percutientibus, et genas meas vellentibus, etc. (Isa. L, 6) : S. Hieronym., XXIV, 477 , 478 ; S. Prosper Aquitan., LI, 825 ; Haymo Halberstat., CXVI, 973 ; Herveus Burgidol., CLXXXI, 471 .--Et Jeremias dicit: Dabit percutienti se maxillam, saturabitur opprobriis (Thren. III, 30 ) ; S. Prosper Aquitan., LI, 825 .--David ipse dicit: Conversus sum in aerumna mea, dum configitur spina (Psal., XXXI, 4) , ibid.--Foderunt manus meas et pedes meos; dimmeraverunt omnia ossa mea (Ps., XXI, 17 ) : Rufinus, XXI, 723 ; S. Augustinus, XXXI, 175 ; S. Prosper Aquitan., LI, 825 ; Arnobius Junior., LIII, 353 ; Cassiodorus, LXX, 159 ; Beda Ven., CXIII, 595 ; Haymo Halberstat., CXVI, 266 ; S. Bruno Carthus., CLII, 722 ; S. Bruno Signiens., CLXIV, 768 ; Petrus Lombardus, CXCI, 234 ; Gerhohus Reichersp., CXCIII, 1012 .--Isaias propheta: Sicut ovis, ait, ad occisionem ducetur, et quasi agnus coram tondente se obmutescet, et non aperiet os suum (Isa., LIII, 7) : S. Hieronym., XXIV, 508 , 509; S. Prosper Aquit., LI, 825 ; Haymo Halberstat., CXVI, 990 ; Rupertus abbas, CLXVII, 1338; Herveus Burgidol., CLXXXI, 493 , 494 .--Jeremias dicit: Mittamus lignum in panem ejus (Jer., XI, 19 ) : S. Hieronym., XXIV, 756 , S. Prosper Aquit., LI, 825 .
 
 
-[0328] {#pl.219.0328}
+[328] {#pl.219.328}
 Quod Christus in medio latronum sit crucifixus. Inter sceleratos, inquit, deputatus est, qui peccatum non fecit, cujus livore sanati sumus omnes (Isa., LIII, 12 ) : S. Hieronym., XXIV, 512 ; S. Prosper Aquitan., LI, 826 ; Haymo Halberstat., CXVI, 994 ; Rupertus abbas, CLXVII, 1339 ; Herveus Burgidol., CLXXXI, 496 .
 Quod vestimenta ejus divisa, et sortem super tunicam ejus miserunt. Per David prophetam: Ipsi diviserunt sibi, ait, vestimenta mea et super vestem meam miserunt sortem (Ps. XXI, 19 ) : Rufinus, XXI, 723 ; S. Augustinus, XXXVI, 176 ; S. Prosper Aquitan., LI, 826 ; Cassiodorus, LXX, 161 ; Haymo Halberst., CXVI, 266 ; Petrus Lombardus, CXCI, 235 ; Gerhohus Reichersp., CXCIII, 1024 .
 De Christo, qui felle et aceto potatus est. Per David prophetam: Dederunt, ait, in escam meum fel, et in siti mea potaverunt me aceto (Psal. LXVIII, 22 ) : S. Hilarius, IX, 481 ; Rufinus, XXI, 927 ; S. Augustinus, XXXVI, 858 , S. Prosper Aquitan., LI, 826 ; Cassiodorus, LXX, 486 ; Haymo Halberstat., CXVI, 425 ; Remigius Antissiod., CXXXI, 498; S. Bruno Herbipol., CXLII, 261 ; S. Bruno Signiens., CLXIV, 959 ; Petrus Lombardus, CXCI, 636 .

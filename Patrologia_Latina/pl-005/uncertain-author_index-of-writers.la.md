@@ -1,17 +1,17 @@
 ---
-id: pl.005.1381
-sigla: pl.5.index-of-writers
+id: pl.005.1381.la
+work: pl.005.1381
 title: "Index of writers"
-work: "Index of writers"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 5"
+authority-type: father
+edition: "PL 5"
 columns: "5"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1381.xml)"
 status: current
-anchors: "sigla.reference — {#pl.5.colN}"
+anchors: "migne-column — {#pl.5.colN}"
 ---
 
 # Index of writers
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.5.colN}"
 **Author**: Uncertain author  
 **Series**: PL 5  
 **Columns**: 5  
-
 [5] {#pl.5.5}
 Index scriptorum
 INDEX PRIMUS SCRIPTORUM QUI AB ARNOBIO CITANTUR.

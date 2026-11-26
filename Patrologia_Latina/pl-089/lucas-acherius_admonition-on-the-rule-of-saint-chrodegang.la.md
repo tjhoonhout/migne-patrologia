@@ -1,17 +1,17 @@
 ---
-id: pl.089.23
-sigla: pl.89.admonition-on-the-rule-of-saint-chrodegang
+id: pl.089.23.la
+work: pl.089.23
 title: "Admonition on the Rule of Saint Chrodegang"
-work: "Admonition on the Rule of Saint Chrodegang"
 creator: "Lucas Acherius"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 89"
+authority-type: father
+edition: "PL 89"
 columns: "89–1058A"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/23.xml)"
 status: current
-anchors: "sigla.reference — {#pl.89.colN}"
+anchors: "migne-column — {#pl.89.colN}"
 ---
 
 # Admonition on the Rule of Saint Chrodegang
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.89.colN}"
 **Author**: Lucas Acherius  
 **Series**: PL 89  
 **Columns**: 89–1058A  
-
 [89] {#pl.89.89}
 Monitum
 LUCAE DACHERII MONITUM IN SUAM SUBSEQUENTEM REGULAM S. CHRODEGANGI.(Dacherii Spicileg. tom. I.)

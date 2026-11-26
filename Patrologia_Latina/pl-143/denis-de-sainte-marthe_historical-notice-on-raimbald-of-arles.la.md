@@ -1,17 +1,17 @@
 ---
-id: pl.143.8199
-sigla: pl.143.historical-notice-on-raimbald-of-arles
+id: pl.143.8199.la
+work: pl.143.8199
 title: "Historical notice on Raimbald of Arles"
-work: "Historical notice on Raimbald of Arles"
 creator: "Denis de Sainte-Marthe"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 143"
+authority-type: father
+edition: "PL 143"
 columns: "143–1392C"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/8199.xml)"
 status: current
-anchors: "sigla.reference — {#pl.143.colN}"
+anchors: "migne-column — {#pl.143.colN}"
 ---
 
 # Historical notice on Raimbald of Arles
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.143.colN}"
 **Author**: Denis de Sainte-Marthe  
 **Series**: PL 143  
 **Columns**: 143–1392C  
-
 [143] {#pl.143.143}
 Notitia historica
 NOTITIA HISTORICA.(Ex Gallia Christiana, vet. edit., tom. I, pag. 553.)

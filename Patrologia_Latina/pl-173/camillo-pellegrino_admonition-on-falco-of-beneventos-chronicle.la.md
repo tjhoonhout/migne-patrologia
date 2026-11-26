@@ -1,17 +1,17 @@
 ---
-id: pl.173.7416
-sigla: pl.173.admonition-on-falco-of-beneventos-chronicle
+id: pl.173.7416.la
+work: pl.173.7416
 title: "Admonition on Falco of Benevento's Chronicle"
-work: "Admonition on Falco of Benevento's Chronicle"
 creator: "Camillo Pellegrino"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 173"
+authority-type: father
+edition: "PL 173"
 columns: "173"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7416.xml)"
 status: current
-anchors: "sigla.reference — {#pl.173.colN}"
+anchors: "migne-column — {#pl.173.colN}"
 ---
 
 # Admonition on Falco of Benevento's Chronicle
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.173.colN}"
 **Author**: Camillo Pellegrino  
 **Series**: PL 173  
 **Columns**: 173  
-
 [173] {#pl.173.173}
 Monitum
 MONITUM CAMILLI PEREGRINI.

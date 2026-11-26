@@ -1,17 +1,17 @@
 ---
-id: pl.219.4160
-sigla: pl.219.polemical-index-of-authors
+id: pl.219.4160.la
+work: pl.219.4160
 title: "Polemical index of authors"
-work: "Polemical index of authors"
 creator: "The Editors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 219"
+authority-type: father
+edition: "PL 219"
 columns: "219"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4160.xml)"
 status: current
-anchors: "sigla.reference — {#pl.219.colN}"
+anchors: "migne-column — {#pl.219.colN}"
 ---
 
 # Polemical index of authors
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.219.colN}"
 **Author**: The Editors  
 **Series**: PL 219  
 **Columns**: 219  
-
 [219] {#pl.219.219}
 Index polemicus auctorum
 LXIII. INDEX POLEMICUS VEL SYNOPSIS ALPHABETICA OMNIUM AUCTORUM QUORUM OPERA VEL OPUSCULA POLEMICA IN PATROLOGIAE CURSU REPERIUNTUR.

@@ -1,17 +1,17 @@
 ---
-id: pl.190.5536
-sigla: pl.190.life-of-saint-thomas
+id: pl.190.5536.la
+work: pl.190.5536
 title: "Life of Saint Thomas"
-work: "Life of Saint Thomas"
 creator: "Herbertus de Boseham"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 190"
+authority-type: father
+edition: "PL 190"
 columns: "190–1292D"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5536.xml)"
 status: current
-anchors: "sigla.reference — {#pl.190.colN}"
+anchors: "migne-column — {#pl.190.colN}"
 ---
 
 # Life of Saint Thomas
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.190.colN}"
 **Author**: Herbertus de Boseham  
 **Series**: PL 190  
 **Columns**: 190–1292D  
-
 [190] {#pl.190.190}
 Vita S. Thomae
 VITA SANCTI THOMAE ARCHIEPISCOPI ET MARTYRIS, AUCTORE HERBERTO DE BOSEHAM.

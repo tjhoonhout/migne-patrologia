@@ -1,17 +1,17 @@
 ---
-id: pl.058.1378
-sigla: pl.58.index-of-subjects-contained-in-the-text
+id: pl.058.1378.la
+work: pl.058.1378
 title: "Index of subjects contained in the text"
-work: "Index of subjects contained in the text"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 58"
+authority-type: father
+edition: "PL 58"
 columns: "58"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1378.xml)"
 status: current
-anchors: "sigla.reference — {#pl.58.colN}"
+anchors: "migne-column — {#pl.58.colN}"
 ---
 
 # Index of subjects contained in the text
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.58.colN}"
 **Author**: Uncertain author  
 **Series**: PL 58  
 **Columns**: 58  
-
 [58] {#pl.58.58}
 Index rerum quae in textu continentur
 INDEX RERUM QUAE IN TEXTU CONTINENTUR.
@@ -81,5 +80,5 @@ X
 Z Veneris pompa, 116. Icon et currus, 364, 365. Veredi, 234. Veredariorum viatica, 136. Vertacus, 237. Julian. Vertacus, 388. Vesicarum ruptor, 80. Vespasianus, 319, 334. Vespillones, 28, 46. Vesunnici, 232. Vesus, 324, 343, 344. Veternosus, 2, 247, 283. Vialoscensis pagus Martialis, 60. Viatico levi nihil gravius, 175. Victor Quaestor Anthemii, 288. Vicarianus apex, 7. Victorianus, 214. Victorii dulcedo, 140. Victorius comes, 207. Poeta, 154. Vienna, 134, 206. Viennenses, 173. Villicus poeta Rom., 361. Vindelicus, 338. Vindicius levita, 128, 178. Virgilius, 108, 116, 122, 141, 148, 282, 294, 307, 308, 346, 358, 402. Visurgis, 406. Vitellius sumptuosior, 137. Vitelli quina millia, 319. Ingluvies, 333. Vitruvius, 222. Volusianus, 112, 113. Voroangus praedium, 49 416. Wardo fluvius, 50. Xanthus fluvius, 356, 374. Xenocrates crure collecto, 265. Xerxis copiae, 323, 352. Zeno fronte contracta, 265, 294. Zeti pondera, 327, 416. Zeusippus curva cervice, 265. Zotheculae, 247, 269.
 
 
-[58] {#pl.58.58}
+[58] {#pl.58.58.2}
 In his indicibus revocatur lector ad numeros in textu crassiori charactere expressos. Videsis quae monuimus 1o ante initium epistolae primae, 2o in ejusdem paginae ora inferiore. [EDIT]. These indexes refer only to the works of Sidonius Apollinaris on columns 435 to 752 of this volume. In these indexes, Arabic numbers refer to column numbers printed in the text in bold type.

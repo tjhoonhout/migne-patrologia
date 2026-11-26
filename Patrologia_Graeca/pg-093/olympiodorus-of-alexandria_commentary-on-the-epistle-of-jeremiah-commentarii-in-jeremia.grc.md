@@ -1,17 +1,17 @@
 ---
-id: pg.093.3236
-sigla: pg.93.commentary-on-the-epistle-of-jeremiah-commentarii-in-jeremia
+id: pg.093.3236.grc
+work: pg.093.3236
 title: "Commentary on the Epistle of Jeremiah (Commentarii in Jeremiae epistulam)"
-work: "Commentary on the Epistle of Jeremiah (Commentarii in Jeremiae epistulam)"
 creator: "Olympiodorus of Alexandria"
 language: grc
 original-language: yes
-authority-type: patristic
-volume: "PG 93"
+authority-type: father
+edition: "PG 93"
 columns: "773–779"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Graeca (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pg/3236.xml)"
 status: current
-anchors: "sigla.reference — {#pg.93.colN}"
+anchors: "migne-column — {#pg.93.colN}"
 ---
 
 # Commentary on the Epistle of Jeremiah (Commentarii in Jeremiae epistulam)
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pg.93.colN}"
 **Author**: Olympiodorus of Alexandria  
 **Series**: PG 93  
 **Columns**: 773–779  
-
 [773] {#pg.93.773}
 
 ### FRAGMENTA IN EPISTOLAM JEREMIÆ.

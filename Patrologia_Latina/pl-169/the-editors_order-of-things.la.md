@@ -1,17 +1,17 @@
 ---
-id: pl.169.4377
-sigla: pl.169.order-of-things
+id: pl.169.4377.la
+work: pl.169.4377
 title: "Order of things"
-work: "Order of things"
 creator: "The Editors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 169"
+authority-type: father
+edition: "PL 169"
 columns: "169–1548"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4377.xml)"
 status: current
-anchors: "sigla.reference — {#pl.169.colN}"
+anchors: "migne-column — {#pl.169.colN}"
 ---
 
 # Order of things
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.169.colN}"
 **Author**: The Editors  
 **Series**: PL 169  
 **Columns**: 169–1548  
-
 [169] {#pl.169.169}
 Ordo rerum
 ORDO RERUM QUAE IN HOC TOMO CONTINENTUR.

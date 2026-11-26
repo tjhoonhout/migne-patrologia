@@ -1,17 +1,17 @@
 ---
-id: pl.171.5737
-sigla: pl.171.on-the-sacrament-of-the-altar
+id: pl.171.5737.la
+work: pl.171.5737
 title: "On the Sacrament of the Altar"
-work: "On the Sacrament of the Altar"
 creator: "Hildebert of Le Mans"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 171"
+authority-type: father
+edition: "PL 171"
 columns: "171"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5737.xml)"
 status: current
-anchors: "sigla.reference — {#pl.171.colN}"
+anchors: "migne-column — {#pl.171.colN}"
 ---
 
 # On the Sacrament of the Altar
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.171.colN}"
 **Author**: Hildebert of Le Mans  
 **Series**: PL 171  
 **Columns**: 171  
-
 [171] {#pl.171.171}
 De sacramento altaris
 VEN. HILDEBERTI BREVIS TRACTATUS DE SACRAMENTO ALTARIS.( Ex ms. Colbertino, n. 2262. Nunquam editus

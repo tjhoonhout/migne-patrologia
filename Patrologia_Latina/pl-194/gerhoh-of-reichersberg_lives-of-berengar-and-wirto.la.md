@@ -1,17 +1,17 @@
 ---
-id: pl.194.5150
-sigla: pl.194.lives-of-berengar-and-wirto
+id: pl.194.5150.la
+work: pl.194.5150
 title: "Lives of Berengar and Wirto"
-work: "Lives of Berengar and Wirto"
 creator: "Gerhoh of Reichersberg"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 194"
+authority-type: father
+edition: "PL 194"
 columns: "194–1444B"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5150.xml)"
 status: current
-anchors: "sigla.reference — {#pl.194.colN}"
+anchors: "migne-column — {#pl.194.colN}"
 ---
 
 # Lives of Berengar and Wirto
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.194.colN}"
 **Author**: Gerhoh of Reichersberg  
 **Series**: PL 194  
 **Columns**: 194–1444B  
-
 [194] {#pl.194.194}
 Vitae Berengeri et Wirtonis
 BEATORUM ABBATUM FORMBACENSIUM BERENGERI ET WIRNTONIS ORDINIS S. BENEDICTI VITAE, AUCTORE GERHOHO, PRAEPOSITO REICHERSPERGENSI.(Eruit quidam Benedictinus Formbacensis ex inclyti monasterii sui cod. ms., edidit D. B. Pezius, Anecdot. I, III, 397.)

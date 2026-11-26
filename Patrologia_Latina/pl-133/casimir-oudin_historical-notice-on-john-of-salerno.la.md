@@ -1,17 +1,17 @@
 ---
-id: pl.133.7285
-sigla: pl.133.historical-notice-on-john-of-salerno
+id: pl.133.7285.la
+work: pl.133.7285
 title: "Historical notice on John of Salerno"
-work: "Historical notice on John of Salerno"
 creator: "Casimir Oudin"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 133"
+authority-type: father
+edition: "PL 133"
 columns: "133"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7285.xml)"
 status: current
-anchors: "sigla.reference — {#pl.133.colN}"
+anchors: "migne-column — {#pl.133.colN}"
 ---
 
 # Historical notice on John of Salerno
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.133.colN}"
 **Author**: Casimir Oudin  
 **Series**: PL 133  
 **Columns**: 133  
-
 [133] {#pl.133.133}
 Notitia historica
 NOTITIA HISTORICA IN JOANNEM ITALUM.(Oudin. Comment. de Script. eccles., tom. II, p. 434.)

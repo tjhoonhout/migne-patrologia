@@ -1,17 +1,17 @@
 ---
-id: pl.141.794
-sigla: pl.141.second-appendix
+id: pl.141.794.la
+work: pl.141.794
 title: "Second appendix"
-work: "Second appendix"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 141"
+authority-type: father
+edition: "PL 141"
 columns: "141"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/794.xml)"
 status: current
-anchors: "sigla.reference — {#pl.141.colN}"
+anchors: "migne-column — {#pl.141.colN}"
 ---
 
 # Second appendix
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.141.colN}"
 **Author**: Uncertain author  
 **Series**: PL 141  
 **Columns**: 141  
-
 [141] {#pl.141.141}
 Appendix altera
 APPENDIX ALTERA. Miracula in exteris provinciis facta, in quas delatae sunt S. Godehardi reliquiae.
@@ -39,5 +38,5 @@ Scire volentibus quae et quanta Dominus operari sit dignatus per merita beati Go
 57. Praeterea cum major ecclesia Trajectensis suspensione divinorum longo tempore nimis turbaretur, propter adventum reliquiarum beati Godehardi, divina resumpsit 1 , et toti populo ingens gaudium tribuit in dedicatione, videlicet ipsius ecclesiae.
 
 
-[141] {#pl.141.141}
+[141] {#pl.141.141.2}
 Hoc miraculum ad saeculi XV initium revocandum esse videtur, quo abbas Insulae beatae Mariae, teste Heda, Trajectenses Romani pontificis auctoritate excommunicabit, qui Suederum episcopum rejecerant. Id ad annum 1437 perduravit. Quo anno, agente Nicolao cardinali Cusano, Walrarius Rudolfo post Suederum electo cessit.

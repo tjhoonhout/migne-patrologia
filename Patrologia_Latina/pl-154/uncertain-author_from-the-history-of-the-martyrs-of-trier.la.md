@@ -1,17 +1,17 @@
 ---
-id: pl.154.1139
-sigla: pl.154.from-the-history-of-the-martyrs-of-trier
+id: pl.154.1139.la
+work: pl.154.1139
 title: "From the History of the Martyrs of Trier"
-work: "From the History of the Martyrs of Trier"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 154"
+authority-type: father
+edition: "PL 154"
 columns: "154"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1139.xml)"
 status: current
-anchors: "sigla.reference — {#pl.154.colN}"
+anchors: "migne-column — {#pl.154.colN}"
 ---
 
 # From the History of the Martyrs of Trier
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.154.colN}"
 **Author**: Uncertain author  
 **Series**: PL 154  
 **Columns**: 154  
-
 [154] {#pl.154.154}
 Ex historia martyrum Treverensium
 EX HISTORIA MARTYRUM TREVERENSIUM.
@@ -63,5 +62,5 @@ Huic miraculo illud successit in ordine proximum 9 , quod quidam rusticus de vil
 Dehinc alius quidam villanus de villa quae vulgo Inda vocatur . . . . .
 
 
-[154] {#pl.154.154}
+[154] {#pl.154.154.2}
 sanctis monialibus ed. Ad Horrea. Id est littera Scotica. frigies ed. deest ed. Hanc tabulam vide supra col. 1161, n. * ex Gestorum codicibus B editam. Quam post Northmannorum tempora fictam esse, Hontheim (Nellerus?) l. l. p. 100, probare voluit; in contrariam vero sententiam I. Bueus Act. SS. Oct. II, p. 336 sqq. disputavit. aut ut ed. Hoc ita a. 1072 fuit. proximo ed.

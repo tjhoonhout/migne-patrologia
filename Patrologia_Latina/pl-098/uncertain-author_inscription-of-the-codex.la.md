@@ -1,17 +1,17 @@
 ---
-id: pl.098.1397
-sigla: pl.98.inscription-of-the-codex
+id: pl.098.1397.la
+work: pl.098.1397
 title: "Inscription of the Codex"
-work: "Inscription of the Codex"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 98"
+authority-type: father
+edition: "PL 98"
 columns: "98"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1397.xml)"
 status: current
-anchors: "sigla.reference — {#pl.98.colN}"
+anchors: "migne-column — {#pl.98.colN}"
 ---
 
 # Inscription of the Codex
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.98.colN}"
 **Author**: Uncertain author  
 **Series**: PL 98  
 **Columns**: 98  
-
 [98] {#pl.98.98}
 Inscriptio codicis
 INSCRIPTIO CODICIS.

@@ -1,25 +1,24 @@
 ---
-id: pl.058.712
-sigla: pl.58.admonition-on-the-passion-of-liberatus-and-his-companions
+id: pl.058.712.la
+work: pl.058.712
 title: "Admonition on the Passion of Liberatus and His Companions"
-work: "Admonition on the Passion of Liberatus and His Companions"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 58"
-columns: "58–0261"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 58"
+columns: "58–261"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/712.xml)"
 status: current
-anchors: "sigla.reference — {#pl.58.colN}"
+anchors: "migne-column — {#pl.58.colN}"
 ---
 
 # Admonition on the Passion of Liberatus and His Companions
 
 **Author**: Uncertain author  
 **Series**: PL 58  
-**Columns**: 58–0261  
-
+**Columns**: 58–261  
 [58] {#pl.58.58}
 Admonitio
 ADMONITIO.
@@ -29,7 +28,7 @@ ADMONITIO.
 3. Haec fusius referre visum est, prout in illis auctoribus habentur, ut clarum sit jam nono saeculo persuasum fuisse viris historiae sacrae studiosis, Victorem nostrum hujus sanctorum monachorum Passionis fuisse auctorem. Idem confirmari posset ex loquendi modis qui iidem in utroque opusculo passim occurrunt, styli similitudine, aliisque ejusmodi argumentis, quae unicuique vel parum attendenti obvia sunt. Sed haec fusius persequi non vacat; praesertim cum etsi non fuerit undequaque certum an idem prorsus fuerit Historiae et Passionis auctor, nemo tamen, ut quidem existimo, inficiari potest, et istam ab antiquissimo, et quidem Victori, si is ipse non sit, aequali auctore descriptam fuisse: quod vel ex ipsius lectione quivis facile deprehendere potest.
 
 
-[0261] {#pl.58.0261}
+[261] {#pl.58.261}
 4. Tempus quo sancti martyres illi coronati fuerunt, satis indicat Passionis auctor cum eos anno Hunerici regis septimo martyrii palmam adeptos fuisse refert. Cum enim Hunericus anno 484 excesserit e vita, completo fere octavo regni sui anno, mors eorum anno praecedenti, scilicet 483, consignanda est. Quo autem die martyrium illi compleverint 52 non satis inter se conveniunt auctores. Actis nempe si credamus, sexto nonas Julii, id est secunda ejusdem mensis die, passi fuerunt; eorum vero memoriam martyrologia recentiora simul et antiqua die 17 Augusti celebrant. Sed Passionis auctoritas videtur praeferenda martyrologiis, quae fortassis festivum horum martyrum diem mutaverunt, ob aliquam eorum sacrarum reliquiarum translationem, quod alias saepius contigit.
 5. Quonam tandem in loco, aut apprehensi fuerint, aut mortem subierint, non est opus ut hic fusius inquiramus. cum ex ipsa eorum Passione constet eos e monasterio territorii Capsensis in Byzacena, ubi vitam monasticam ducebant, Carthaginem adductos fuisse, ibique martyrio coronatos. Sed occasione Capsensis civitatis, in cujus vicinia eos commoratos fuisse narrat Passionis auctor, mihi in mentem venit eos fortassis ipsos martyres esse qui in vetustissimo calendario Africano Capitani martyres celebrantur. Certe eruditissimus vir Joannes Mabillonius, qui e ms. codice calendarium istud eruit, et primus edidit, suspicatur pro Capitanorum legendum esse Capsitanorum; observatque in epistola 63 Cypriani, ubi editi habent Capsensem, manuscriptos codices habuisse Capensem. Et quidem mirum videretur hos sanctos martyres, quos adeo apud Carthaginem celebres fuisse certum est, nullum in calendario illo, quod circa eorum martyrii tempus concinnatum fuisse probat idem vir eruditus, locum habuisse. Haec tamen nonnisi conjectando proferimus, quod nempe aliae item sint civitates Africae quibus aeque Capitanorum nomen attribui possit. Habemus quippe in Notitia Africana Felicem episcopum Carpitanum ex proconsulari, ut nihil dicam de Primo Caprensi, ex Mauritania. Quin et Tacape, Tripolitanae provinciae nota civitas, in variis Ptolemaei editionibus et codicibus manuscriptis, excepto uno Palaestino, dicitur Cape. Accedit quod martyres nostri die 2 Julii passi in actis dicuntur, quorum tamen memoriam, uti diximus, vulgata martyrologia die 17 Augusti recolunt. At Capitanorum 53 festivitas neutro ex his die sed . . . idus novembris consignatur in calendario Africano
 6. Caeterum hanc martyrum Passionis narrationem tanti fecit Lorichius, ut eam Victoris Historiae praemittendam esse duxerit, quamvis in codice quo usus fuerat constitueret quartum ejusdem Historiae librum; quod se fecisse testatur ob duas potissimum rationes, primo nempe quod eorum martyrum mentio fiat in Victoris Historia, ut, cum hoc lector pervenerit, jam sit de eorum gloriosis certaminibus instructus. Et quidem est veluti brevis et perspicua saevitiae qua in catholicos exarsere Ariani expositio, unde magis placet altera ejus ratio, qua se eam Historiae praemisisse dicit, ut vel unica lecta pagina, statim accipiat lector specimen constantiae qua fortes Christi martyres in historia sequenti mortem oppetere maluerunt quam a Christo revelli. Eam porro ad totidem codices manuscriptos et editos contulimus, quot Historiam Victoris, eos nempe in quibus Victoris Historia integra continebatur, manuscriptos scilicet Colbertinos tres et unum Sancti Martini a Campis, praeter carthusianum Portarum. De his autem et vetustis editis superfluum foret hic agere, cum nihil dicendum occurrat praeter ea quae in praefatione ad Victorem observavimus.

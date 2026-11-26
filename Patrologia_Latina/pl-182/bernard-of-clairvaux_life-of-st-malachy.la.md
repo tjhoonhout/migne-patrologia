@@ -1,17 +1,17 @@
 ---
-id: pl.182.3192
-sigla: pl.182.life-of-st-malachy
+id: pl.182.3192.la
+work: pl.182.3192
 title: "Life of St. Malachy"
-work: "Life of St. Malachy"
 creator: "Bernard of Clairvaux"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 182"
+authority-type: father
+edition: "PL 182"
 columns: "182"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3192.xml)"
 status: current
-anchors: "sigla.reference — {#pl.182.colN}"
+anchors: "migne-column — {#pl.182.colN}"
 ---
 
 # Life of St. Malachy
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.182.colN}"
 **Author**: Bernard of Clairvaux  
 **Series**: PL 182  
 **Columns**: 182  
-
 [182] {#pl.182.182}
 Vita S. Malachiae
 S. BERNARDI ABBATIS LIBER DE VITA ET REBUS GESTIS S. MALACHIAE HIBERNIAE EPISCOPI,
@@ -444,5 +443,5 @@ CAPUT XXXI. Rursus Claram-Vallem venit, moriturus loco et tempore quo desiderave
 691 75. Et revera quid rationis habet immoderatius plangere Malachiam, quasi non sit pretiosa mors ejus, quasi non sit magis somnus, quam mors; quasi non sit mortis portus, et porta vitae? Malachias amicus noster dormit, et ego lugeam? Luctus iste usu se, non ratione tuetur. Si Dominus dedit dilecto suo somnum, et talem somnum, in quo haereditas Domini, filii merces, fructus ventris, quid horum videtur fletum indicere? Egone fleam illum, qui fletum evasit? Ille tripudiat, ille triumphat, ille introductus est in gaudium Domini sui; et ego eum plangam? Cupio mihi haec, non illi invideo. Interim parantur exsequiae: offertur pro eo sacrificium; consummantur ex more omnia cum summa devotione. Stabat eminus puer, cui emortuum pendebat a latere brachium, magis illi impedimento, quam usui. Quo comperto, innui ut accederet: et apprehensam aridam manum applicui ad manum Episcopi, et vivificavit eam. Nempe vivebat in mortuo gratia sanitatum: et manus ejus fuit mortuae manui, quod mortuo homini Elisaeus (IV Reg. XIII, 21) . Puer ille de longe venerat, et manum quam pendentem attulerat, sanam in patriam reportavit. Jam omnibus rite peractis, in ipso oratorio sanctae Dei genitricis Mariae, in quo sibi bene complacuit Malachias, traditur sepulturae, anno ab Incarnatione Domini millesimo centesimo quadragesimo octavo, quarto nonas novembris. Tuum est, Jesu bone, depositum, quod nobis creditum est; tuus thesaurus, qui reconditur penes nos. Servamus illum resignandum in tempore, quo reposcendum censueris: tantum ut absque contubernalibus suis non egrediatur, sed quem habuimus hospitem, habeamus ducem, tecum et cum ipso pariter regnaturi in saecula saeculorum. Amen 7
 
 
-[182] {#pl.182.182}
+[182] {#pl.182.182.2}
 S. Malachias obiit anno 1148, Novembris die secunda. Nempe ante annos triginta fieri cautum erat in conciliis Neocaesariensi, Agathensi anni 506, in Arelatensi IV, et aliis. Agathensis canon 17: Presbyterum et episcopum ante triginta annos, id est, antequam ad viri perfecti aetatem perveniant, et diaconos ante viginti quinque nullus metropolitanorum ordinare praesumat, etc. Ita apud Bochellum, cum apud Sirmundum desit locus de diaconis, ad quem Bernardus hic respicit, cujus tempore lex ista adhuc vigebat, ut patet ex sequentibus verbis. Saepius tamen ab episcopis dispensatum, maxime in pios viros. Scilicet Celsus: vide infra, n. 19. Cormarcus: vide infra, n. 18. Banchor vocatur in actis sancti Columbani, situm in Ultonia Hiberniae provincia; distinguendum ab alio cognomini monasterio, quod in Wallia, Angliae regione, locatum erat. Similia exempla habes in Ambrosio, adversus Maximinum; in Basilio, adversus Valentem; in Leone Magno, adversus Attilam; in Chrysostomo, adversus Gainam, etc. Duos de S. Malachia Bernardi sermones habes in tomo tertio.

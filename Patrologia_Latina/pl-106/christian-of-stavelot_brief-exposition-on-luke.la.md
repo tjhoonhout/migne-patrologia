@@ -1,17 +1,17 @@
 ---
-id: pl.106.3577
-sigla: pl.106.brief-exposition-on-luke
+id: pl.106.3577.la
+work: pl.106.3577
 title: "Brief exposition on Luke"
-work: "Brief exposition on Luke"
 creator: "Christian of Stavelot"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 106"
+authority-type: father
+edition: "PL 106"
 columns: "106–1512C"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3577.xml)"
 status: current
-anchors: "sigla.reference — {#pl.106.colN}"
+anchors: "migne-column — {#pl.106.colN}"
 ---
 
 # Brief exposition on Luke
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.106.colN}"
 **Author**: Christian of Stavelot  
 **Series**: PL 106  
 **Columns**: 106–1512C  
-
 [106] {#pl.106.106}
 Expositio brevis in Lucam
 CHRISTIANI DRUTHMARI CORBEIENSIS MONACHI EXPOSITIO BREVIS IN LUCAM EVANGELISTAM.(Bibl. vet. Patr. ibid.)

@@ -1,17 +1,17 @@
 ---
-id: pl.162.407
-sigla: pl.162.second-life
+id: pl.162.407.la
+work: pl.162.407
 title: "Second Life"
-work: "Second Life"
 creator: "Andreas Fontis Ebraldi"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 162"
+authority-type: father
+edition: "PL 162"
 columns: "162"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/407.xml)"
 status: current
-anchors: "sigla.reference — {#pl.162.colN}"
+anchors: "migne-column — {#pl.162.colN}"
 ---
 
 # Second Life
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.162.colN}"
 **Author**: Andreas Fontis Ebraldi  
 **Series**: PL 162  
 **Columns**: 162  
-
 [162] {#pl.162.162}
 Vita altera
 VITA ALTERA B. ROBERTI DE ARBRISSELLO SIVE EXTREMA CONVERSATIO ET TRANSITUS EJUS Auctore monacho Fontis Ebraldi, Andrea, ut creditur; ipsius discipulo et confessario.
@@ -220,5 +219,5 @@ CAPUT VII. B. Roberti sub mortem preces, professio fidei, publica peccatorum sac
 42. Ubi quidem hic locus dicendi est, si singulatim narrare vellem, qualiter ve quibus modis coram sancta cruce sese accusaverit? Postquam autem immemorabiliter se arguendo accusavit, singula nominando peccata, omnium peccatorum suorum absolutionem a Deo humili supplicatione petiit, et ut ei finem suum in proximo donare dignaretur, post haec exoravit. Certum quidem est quod Deus servum suum in hac oratione exaudierit; quem non longe post a vinculis carneis absolutum, a mundi hujus exsilio abstraxit.
 
 
-[162] {#pl.162.162}
+[162] {#pl.162.162.2}
 Aliud ms. generatione. Ms. al. licet. Non placet haec etymol. Nomen id e Teuton. lingua, sive Sicambrica, qua Franci veteres usi, formatum. De eo in fine Quaestionum Hubertinarum Joan. Roberti Arnoldus Bocopius noster, qui a Ru, quod quietem significat, et bert sive beart quod indole praeditum, deducit; ut sit quasi natura quietus: vel a Rot sive Root, rubro quasi ruber aut rufus dicatur: vel a rot, turma aut ordine, quasi indole ad militaria contubernia propensus. Alii aliunde deducunt. Non est saltem Latina vox. Aliud ms. quibus. Haec, usque Sentio, aberant ab editione Cosnieri: quae tamen ipsemet mihi scripsit se in alio ms. reperisse. Petro scil. qui multa a Willhelmo duce perpessus, in exsilio sancte obiit, ut Malmesburiensis et ex eo alii tradunt. Aliud ms. ut monuit Cosnierus, vestra, et fortasse melius. Ab aliis Chemilliaco appellatur, ut supra ex Nicqueto diximus. Ideo in archivo Ord. ut l. I, c. 28, citat Nicquetus, « Dei gratia, omnium electione Mater effecta » dicitur, itemque « Petronilla electa a M. Roberto, et constituta abbatissa, communi voluntate et petitione tam sanctimonialium quam religiosorum fratrum. » Fuit hic Girardus, ut superius innuimus, Paschalis II tempore, legatus apostolicus, vir praeclarus, sed postea obstinate a partibus Anacleti contra Innocent. II stetit. Haec gesta minimum anno uno ante mortem Paschalis II sub exitum nempe an. 1116. Notat tamen Nicquetus, post Petronillam non nisi duas ord. praefectas abbatissas, quae non a prima aetate Deo virginitatem in monasterio vovissent. Duae illae fuerunt, Mathildis, quam supra diximus Henr. I Angliae regis filio desponsam; et Maria, Theobaldi Magni Campaniae com. filia, Eudonis II, ducis Burgundiae vidua, quae fuit VII abbatissa. Aliud ms. minister. Sextus is fuit illius nominis, ut ante dictum. Al. Altam Brueriam vocant, Gallice Haute-Bruyère. Distat VIII leucis Lutetia. Isthic Bertrada a Philippo rege dimissa, pie vitam finivit. Calixtus II in bulla, qua ordinem anno 1119 confirmavit, ita de hoc monasterio loquitur apud Nicquetum c. 31: « Confirmamus closum Auberti, ex dono Lodoici regis Francorum, locum Alta Brueria ex dono praedicti regis, et Bertreae novercae ejus, de cujus dote erat. » Ordin. Benedict. ea est abbatia. Celebris Ivo Carnotensis doctrina et sanctitate, cujus varia exstant opera. Aliud ms. Bernerium vocat, ut monuit Cosnierius, itaque scripsit Nicquetus n. 31. Hic est ille abbas Tironensis, ut hic idem scriptor tradit. Al. Augardim. Quae sequuntur, usque ad num. 26 deerant in Cosnieri editione, sed postmodum eo procurante submissa ex alio ms Al. Augardim. Quae sequuntur, usque ad num. 26 deerant in Cosnieri editione, sed postmodum eo procurante submissa ex alio ms Hic est Idonis successor. In Vita S. Guillelmi 10 Februar. c. 3, num. 12, vocatur « vir virtutis, plenus spiritu consilii et fortitudinis. » Blesae seu Blaesae urbs est ad Ligerim, supra Turones, de qua in Vita S. Aigulphi abb. Lirinensis 3 Septemb.: « Castrum Blesense in latere cujusdam situm est montis, cui contiguum est littus Ligerici amnis, idemque Liger perinde praeterlabens praeter piscium copiam, quam illi loco solemnius caeteris exhibet, aliarum quoque frugum, vini scilicet et rei frumentariae, caeterarumque humanae necessariarum naturae, magnam praestat gratiam. » Gallice Blois appellatur. Tertius hic erat illius nominis Nivernensis comes, qui sub finem vitae Carthusiano ord. se mancipavit, et quidem in gradu et conditione conversi, ut vocant: sed tirocinii tempore mortuus est 20 Aug. 1148. Ita Nicquet. Dolensis monasterii, praeter Clau. Robertum, meminit Massonus lib. De fluminibus Galliae, qui situm ait ad Angerem flumen, sive Angerim, Andriam quibusdam dictum, Gallice Indre. Ipse vicus Dolensis est in Biturigum finibus, et vulgo Deols, vel Bourg de Deols, aut Bourg-Dieu, seu Bourg-Dol. Est autem ordinis Benedictini. Quomodo si Andreas Vitae hujus scriptor est, et hujus itineris B. Roberto comes fuit, ea quae habentur cap. praecedenti n. 20 ait se « Petro narrante didicisse, » cum ea ipsemet spectasset? Grassay Gallice vocant, aut Graçay, oppidum est in Biturigibus. Issoudun Gallice, oppidum est in eorumdem Biturigum ditione. Cosnieri editio, pudor; sed postea admonuit in alio ms. haberi praedo. Obiit ut cl. Robertus scribit, 31 Mart. 1120, unde patet, quando scripta sit haec Vita. Gallice La Puye Aliud ms. misit. Aliud ms. ut superius, Augardis. Imo hymno de SS. Petro et Paulo. Aliud ms. sanctae. Ad reparandas, ut vulgo dicitur lapsorum angelor. ruinas sive ad replenda, e quibus deturbati sunt, coelestis civitatis spatia. Hoc peccatum ejusdem generis videtur, cujus praedicta duo, quod « puerulus pulchriores cibos » sibi appositos comederit, quodque « dum plueret, siccitatem desiderarit; » in quibus non facile culpam deprehendere queas. Nempe bonarum mentium est, ibi quoque culpam agnoscere, ubi culpa non est. Ita referebat B. Robertus se « in venenum Simoniae semel incidisse, in ordinatione cujusdam Redonensis episcopi. » Fuerunt illius tempore tres Redonenses episc.: Mainus, sive Meen, Silvester, Marbodus. Mainus ordinatus traditur 11 annis aut circ. ante Roberti navitatem. Silvester vero cum forte 24 annorum esset Robertus. Quid vero tunc ut ille episcopus crearetur conferre hic potuit, tenuit in re nulla adhuc doctrinae opinione, alteriusve rei commendatione? Nec id dicit, sed « in venenum incidisse Simoniae, » quia fortassis, dum illum audiret aut etiam videret ordinari, eo venerit in mentem ut eniteretur ad insignem doctrinam, quo ad similem perveniret dignitatem, excogitando quibus modis principis et cleri sibi comparare favorem posset. Cum autem sub eodem Silvestro archipresbyter exstirpare Simoniam tanto studio conatus sit, ut supra narratum, non est credibile ubi Marbodus antistes est creatus, eum ulla ratione talem contrahere culpam potuisse. Et fortassis ipse tunc Redones reliquerat, atque Andegavum migrarat.

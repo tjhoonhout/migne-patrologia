@@ -1,17 +1,17 @@
 ---
-id: pl.013.3704
-sigla: pl.13.epistle
+id: pl.013.3704.la
+work: pl.013.3704
 title: "Epistle"
-work: "Epistle"
 creator: "Ecumenical Council of Constantinople"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 13"
+authority-type: father
+edition: "PL 13"
 columns: "13"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3704.xml)"
 status: current
-anchors: "sigla.reference — {#pl.13.colN}"
+anchors: "migne-column — {#pl.13.colN}"
 ---
 
 # Epistle
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.13.colN}"
 **Author**: Ecumenical Council of Constantinople  
 **Series**: PL 13  
 **Columns**: 13  
-
 [13] {#pl.13.13}
 Epistola
 EPISTOLA CONCILII CONSTANTINOPOLITANI OECUMENICI AD THEODOSIUM IMPERATOREM.(Labb. Concil. t. II, col. 945-946.)
@@ -31,17 +30,17 @@ Initio quidem nostri ad tuam pietatem scripti, gratias agimus Deo, qui tuae piet
 ### Τῶ εὐσεβεστάτω βασιλεῖ Θεοδοσίω ἡ ἁγία συνόδος τῶν ἐπισκόπων τῶν ἐκ διαφόρων ἐπαρχιῶν συνελθόντων ἐν Κωνσταντινοπόλει.
 
 
-[0543C] {#pl.13.0543c}
+[543C] {#pl.13.543c}
 Τῶ εὐσεβεστάτω βασιλεῖ Θεοδοσίω ἡ ἁγία συνόδος τῶν ἐπισκόπων τῶν ἐκ διαφόρων ἐπαρχιῶν συνελθόντων ἐν Κωνσταντινοπόλει.
 
 
-[0544A] {#pl.13.0544a}
+[544A] {#pl.13.544a}
 Ἀρχὴ μὲν ἡμῖν τοῦ πρὸς τὴν σὴν εὐσέβειαν γράμματος, εὐχαριστία πρὸς τὸν Θεὸν τὸν ἀναδείξαντα τῆς ὑμετέρας εὐσεβείας τὲν βασιλείαν, ἐπὶ κοινῆ τῶν ἐκκλησιῶν εἰρήνη καὶ τῆς ὑγιοῦς πίστεως στηριγμῶ ἀποδιδόντες δὲ τῶ Θεῶ τὴν ὀφειλομένην εὐχαριστίν, ἀναγκαίως καὶ τὰ γεγενημένα κατὰ ἁγίαν συνόδον πρὸς τὴν σὴν εὐσέβειαν ἀναφέρομεν· καὶ ὅτι συνελθόντες εἰς τὴν Κωνσταντινού πόλιν κατὰ τὸ γράμμα τῆς σῆς εὐσεβείας, πρῶτον μὲν ἀνενεωσάμεθα τὴν πρὸς ἀλλήλους ὁμόνοιαν· ἔπειτα δὲ καὶ συντόμους ὅρους ἐξεφωνήσαμεν, τὴν τε τῶν πατέρων πίστιν τῶν ἐν Νικαία κυρώσαντες, καὶ τὰς κατ αὐτῆς ἐκφυείσας αἱρέσεις ἀναθεματίσαντες. Πρὸς δὲ τούτοις, καὶ ὑπὲρ τῆς εὐταξίας τῶν ἐκκλησιῶν ῥητοὺς κανόνας ὡρίσαμεν· ἅπερ ἅπαντα τῶδε ἡμῶν τῶ γράμματι ὑπετάξαμεν. Δεόμεθα τοίνυν τῆς σῆς εὐσεβείας ἐπικυρωθῆναι τῆς συνόδου τῆς ψῆφον· ἵν ὥσπερ τοῖς τῆς κλήσεως γράμμασι τὴν Ἐκκλησίαν τετίμηκας, οὕτω καὶ τῶν δοξάντων ἐπισφραγίσης τὸ τέλος. Ὁ δὲ Κύριος στηρίξη σου τὴν βασιλείαν ἐν εἰρήνη καὶ δικαιοσύνη, καὶ παραπέμψη γενεαῖς γενεῶν, καὶ προσθείη τῶ ἐπιγείω κράτει καὶ τῆς βασιλείας τῆς ἐπουρανίου τὴν ἀπόλαυσιν. Ἐῤῥωμένον σε, καὶ ἐν πᾶσι τοῖς καλοῖς διαπρέποντα ὁ Θεὸς χαρίσαιτο τῆ οἰκουμένη εὐχαῖς τῶν ἁγίων, τὸν ὡς ἀληθῶς εὐσεβέστατον καὶ θεοφιλέστατον βασιλέα.
 
 
-[0544B] {#pl.13.0544b}
+[544B] {#pl.13.544b}
 (Vide alias epistolas eidem imperatori Theodosio ab Ambrosio episcopo scriptas inter Opera hujus Sancti Antistitis.)
 
 
-[13] {#pl.13.13}
+[13] {#pl.13.13.2}
 The Latin and Greek versions of the following letter are printed in parallel in Migne. Haec Constantinopolitani concilii statuta videsis, si libuerit, in Labb. tom. II, col. 946.

@@ -1,17 +1,17 @@
 ---
-id: pl.019.676
-sigla: pl.19.admonition-on-the-works-of-ausonius
+id: pl.019.676.la
+work: pl.019.676
 title: "Admonition on the Works of Ausonius"
-work: "Admonition on the Works of Ausonius"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 19"
+authority-type: father
+edition: "PL 19"
 columns: "19"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/676.xml)"
 status: current
-anchors: "sigla.reference — {#pl.19.colN}"
+anchors: "migne-column — {#pl.19.colN}"
 ---
 
 # Admonition on the Works of Ausonius
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.19.colN}"
 **Author**: Uncertain author  
 **Series**: PL 19  
 **Columns**: 19  
-
 [19] {#pl.19.19}
 Admonitio
 ADMONITIO.

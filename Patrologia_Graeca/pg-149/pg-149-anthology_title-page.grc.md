@@ -1,17 +1,17 @@
 ---
-id: pg.149.2619
-sigla: pg.149.title-page
+id: pg.149.2619.grc
+work: pg.149.2619
 title: "Title Page"
-work: "Title Page"
 creator: "PG 149 (anthology)"
 language: grc
 original-language: yes
-authority-type: patristic
-volume: "PG 149"
+authority-type: father
+edition: "PG 149"
 columns: "5–8"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Graeca (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pg/2619.xml)"
 status: current
-anchors: "sigla.reference — {#pg.149.colN}"
+anchors: "migne-column — {#pg.149.colN}"
 ---
 
 # Title Page
@@ -19,26 +19,10 @@ anchors: "sigla.reference — {#pg.149.colN}"
 **Author**: PG 149 (anthology)  
 **Series**: PG 149  
 **Columns**: 5–8  
-
 [5] {#pg.149.5}
 SECULUM XIV. ANNUS 1340.
-ΤΟΥ ΓΡΗΓΟΡΑ
-ΛΟΓΟΙ ΛΖ΄.
-LIBRI XXXVII.
-ACCEDUNT
-NILI CABASILE thesSALONICENSIS METROPOLITÆ,
-THEODORI MELITENIOTE, MAGNE ECCLESIE SACELLARII,
-GEORGII LAPITHE, OPUSCULA, EPISTOLÆ.
-ACCURANTE ET DENUO RECOGNOSCENTE J.-P. MIGNE,
-BIBLIOTHECÆ CLERI UNIVERSE,
-SIVE
-CURSUUM COMPLETORUM IN SINGULOS SCIENTIÆ ECCLESIASTICÆ RAMOS EDITORE.
-PHILADELPHIA
-TOMUS POSTERITY SCHOOL
-VENEUNT 2 VOLUMINA 23 Francis galLICIS.
-EXCUDEBATUR ET VENIT APUD J.-P. MIGNE EDITOREM,
-IN VIA DICTA THIBAUD, OLIM D'AMBOISE. PROPE PORTAM LUTETIÆ PARISIORUM VULGO
-D'ENFER NOMinatam, SEU PETIT-MONTROUGE, NUNC VERO INTRA MŒNIA PARISINA.
+ΤΟΥ ΓΡΗΓΟΡΑ ΛΟΓΟΙ ΛΖ΄.
+LIBRI XXXVII. ACCEDUNT NILI CABASILE thesSALONICENSIS METROPOLITÆ, THEODORI MELITENIOTE, MAGNE ECCLESIE SACELLARII, GEORGII LAPITHE, OPUSCULA, EPISTOLÆ. ACCURANTE ET DENUO RECOGNOSCENTE J.-P. MIGNE, BIBLIOTHECÆ CLERI UNIVERSE, SIVE CURSUUM COMPLETORUM IN SINGULOS SCIENTIÆ ECCLESIASTICÆ RAMOS EDITORE. PHILADELPHIA TOMUS POSTERITY SCHOOL VENEUNT 2 VOLUMINA 23 Francis galLICIS. EXCUDEBATUR ET VENIT APUD J.-P. MIGNE EDITOREM, IN VIA DICTA THIBAUD, OLIM D'AMBOISE. PROPE PORTAM LUTETIÆ PARISIORUM VULGO D'ENFER NOMinatam, SEU PETIT-MONTROUGE, NUNC VERO INTRA MŒNIA PARISINA.
 
 
 [8] {#pg.149.8}
@@ -76,12 +60,3 @@ Index Græcitatis ad Nicephori Gregoræ Historiam Byzantinam. 1051
 ADDENDA.
 Nicephori Gregoræ Allocutio ad Andronicum Palæologum, cum victor rediisset. Ex Programmate Academico Lipsiensi ad annum 1865 proposito. 1067
 Parisiis. — Ex Typis J.-P. MIGNE.
-CATHOLIC TRADITION. FOURTEENTH CENTURY. YEAR 1340.
-OF NICEPHORUS GREGORAS
-ROMAN HISTORY, BOOKS XXXVII.
-NICEPHORUS GREGORAS BYZANTINE HISTORY, BOOKS XXXVII.
-To which are added the works and letters of Nilus Cabasilas, Metropolitan of Thessalonica, of Theodorus Meliteniota, Sacellarius of the Great Church, and of Georgius Lapitha.
-Supervised and newly revised by J.-P. Migne, editor of the Library of the Universal Clergy, or of the complete courses in the individual branches of ecclesiastical science.
-SECOND VOLUME.
-Sold for 23 French francs for the 2 volumes.
-Printed and sold by J.-P. Migne, publisher, on the street called Rue Thibaud, formerly Rue d'Amboise, near the gate of Paris commonly called the Gate of Hell, or Petit-Montrouge, but now within the walls of Paris. 1865

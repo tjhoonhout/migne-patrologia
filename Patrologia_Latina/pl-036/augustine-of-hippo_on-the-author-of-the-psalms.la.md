@@ -1,17 +1,17 @@
 ---
-id: pl.036.2743
-sigla: pl.36.on-the-author-of-the-psalms
+id: pl.036.2743.la
+work: pl.036.2743
 title: "On the Author of the Psalms"
-work: "On the Author of the Psalms"
 creator: "Augustine of Hippo"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 36"
+authority-type: father
+edition: "PL 36"
 columns: "36"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2743.xml)"
 status: current
-anchors: "sigla.reference — {#pl.36.colN}"
+anchors: "migne-column — {#pl.36.colN}"
 ---
 
 # On the Author of the Psalms
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.36.colN}"
 **Author**: Augustine of Hippo  
 **Series**: PL 36  
 **Columns**: 36  
-
 [36] {#pl.36.36}
 De Psalmorum auctore
 EX LIBRO XVII DE CIVITATE DEI, CAP. XIV, DE PSALMORUM AUCTORE.

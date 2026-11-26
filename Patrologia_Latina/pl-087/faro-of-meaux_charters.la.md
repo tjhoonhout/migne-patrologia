@@ -1,17 +1,17 @@
 ---
-id: pl.087.4817
-sigla: pl.87.charters
+id: pl.087.4817.la
+work: pl.087.4817
 title: "Charters"
-work: "Charters"
 creator: "Faro of Meaux"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 87"
+authority-type: father
+edition: "PL 87"
 columns: "87"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4817.xml)"
 status: current
-anchors: "sigla.reference — {#pl.87.colN}"
+anchors: "migne-column — {#pl.87.colN}"
 ---
 
 # Charters
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.87.colN}"
 **Author**: Faro of Meaux  
 **Series**: PL 87  
 **Columns**: 87  
-
 [87] {#pl.87.87}
 Chartae
 SANCTI FARONIS CHARTAE.(Ex Brequigny, Diplomata, Chartae, Leges.)
@@ -43,5 +42,5 @@ Dominis sanctis, et summi culminis apice in pontificalis cathedrae specula praes
 Burgundusfaro, in Christi nomine, indignus Meldensium urbis episcopus, huic privilegio, supplicatione fratrum meorum coepiscoporum vel domini Dagoberti regis, propria voluntate subscripsi. Candericus episcopus, Lugdunensis primas, subscripsi. Sindulphus, sive Landelinus, archiepiscopus sanctae Ecclesiae Viennensium, subscripsi. Donatus, episcopus urbis Vesontiensium, subscripsi. Albridus, Carnotenae urbis episcopus, subscripsi. Maurinus, Bellovacensis episcopus, subscripsi. Guido, Virdunensis episcopus, subscripsi. Aigatarius, Noviomensis episcopus, subscripsi. Fe reolus, Augustodunensis episcopus, subscripsi. Bertholdus, Lingonicae urbis episcopus, subscripsi. Palladius, Altissiodorensis episcopus, subscripsi. Petruvinus, Vasionensis episcopus, subscripsi. Marius, Tolonensis episcopus, subscripsi. Protadius, episcopus civitatis Aquensium, subscripsi. Amandus, episcopus, subscripsi. Verus, Butenae civitatis episcopus, subscripsi. Martinus, Forojuliensis episcopus, subscripsi. Childegarius, Senonensis episcopus, subscripsi. Adeodatus, Matisconensis episcopus, subscripsi. Audebertus, Parisiacae urbis episcopus, subscripsi. Ailphus, Sanctonicae urbis episcopus, subscripsi. Magdegisilus, Turonicae urbis episcopus, subscripsi, Magmatius, Engolismensium episcopus, subscripsi. Perichonius, Genesiensis episcopus, subscripsi. Raynaldus, Nivernensium episcopus, subscripsi. Asaneus, Suessionicae urbis episcopus, subscripsi. Et quam plures alii subscripserunt.
 
 
-[87] {#pl.87.87}
+[87] {#pl.87.87.2}
 Edita in Historia Ecclesiae Meldensis a Tussano Plessaeo, t. I, pag. 720, qui ipsam eruit ex archivo monasterii Eboriacensis, nunc sanctae Farae, ubi autographa servari dicebatur, sigillo pendenti munita. Sed falsariorum fetum esse pluribus argumentis Plessaeus monstravit; quorum principua satis sit huc adducere: 1o Tempore quo charta confecta fuit, Fara videtur fato functa ex ipso contextu, quae tamen chartae subscribit; 2o Juxta notas chronologicas scripta fuit charta anno Christi 610, quo Faro Meldensem episcopum dicere se non potuit, cum non nisi anno 626 Meldensis Ecclesiae infulas assecutus fuerit, ut probat Nova Gall. Christ. t. VIII, col. 1600; 3o Notae chronologicae sumuntur ex regno Clotarii, patris Dagoberti, cum ex regno Theodeberti sumi debuissent, qui tunc apud Meldenses regnabat; 4o Episcopi fere omnes quorum signa chartae apposita sunt, nondum ad episcopatum pervenerant. (Hist. Meldensis Eccl. ubi supra, pag. 722) ; 5o Formulas septimo saeculo ineunte insolitas nemo in hoc instrumento non agnoverit. De his et de pluribus aliis falsi indiciis videsis Historiam Meldensis Ecclesiae. Recudimus ad fidem Plessaei, Hist. Eccl. Meld. t. I, pag. 672, qui chartam hanc juris publici fecit, ex apographis descriptam in archivo Resbacensi reconditis. Quaedam censet, p. 48, in hoc instrumento vitiata aut temere intrusa, ut notavimus, in prolegomenis; nec tamen ideo huic chartae falsi notam inurere praesumpsimus. Radonis nomen expungendum arbitrantur Mabillonius et Plessaeus, sed sola conjectura ex negativo argumento repetita opinionem suam tuentur. Diploma Dagoberti pro monasterio Resbacensi ordine suo edidimus. Concordat haec nota chronologica cum diplomate Dagoberti, dato sub die Kalendarum Octobris anno 15 regni, mensibus septem ante emissam Burgundofaronis chartam. Haec autem videtur data in episcopali synodo apud Clippiacum habita, ipsis Maii Kalendis, in qua Agilus huic coenobio praetectus fuit, ut docet Vita sancti Agili a Mabillonio vulgata, Act. SS. Bened. t. II, pag. 209. Hoc ipso anno Dagobertum apud Clipiacum resedisse testatur Fredegarii Chronicon, cap. 78, et expressis verbis docet bulla Martini papae, privilegium Resbacensi monasterio a Burgundufarone et aliis plurimis episcopis « concessum fuisse in sancta synodo, ac propriis manibus confirmatum. » Mirum ergo non est plurimis episcoporum subscriptionibus bullam hanc munitam fuisse.

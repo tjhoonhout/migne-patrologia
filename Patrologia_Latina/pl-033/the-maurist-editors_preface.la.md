@@ -1,25 +1,24 @@
 ---
-id: pl.033.6977
-sigla: pl.33.preface
+id: pl.033.6977.la
+work: pl.033.6977
 title: "Preface"
-work: "Preface"
 creator: "The Maurist Editors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 33"
-columns: "33–0013"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 33"
+columns: "33–13"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6977.xml)"
 status: current
-anchors: "sigla.reference — {#pl.33.colN}"
+anchors: "migne-column — {#pl.33.colN}"
 ---
 
 # Preface
 
 **Author**: The Maurist Editors  
 **Series**: PL 33  
-**Columns**: 33–0013  
-
+**Columns**: 33–13  
 [33] {#pl.33.33}
 Praefatio
 IN TOMUM SECUNDUM Praefatio.
@@ -31,7 +30,7 @@ Ex adverso tamen aliud suadebant non tantum varia eruditorum exempla in Epistoli
 Principio Epistolarum chronologico ordine constituto, eas in quatuor classes distinximus, quarum prima illas exhibet quas Augustinus nondum episcopus scripsit. Qua in re Augustinum ipsum secuti auctorem sumus, qui in Retractationum priore libro ea duntaxat recensuit opuscula quae antequam fieret episcopus in lucem protulerat. In secunda classe repraesentantur Epistolae quas ab inito episcopatu ad collationem cum Donatistis Carthagine habitam et Pelagianae haereseos in Africam invectionem edidit. In his enim duobus sive retegendis, seu extirpandis erroribus versantur ut plurimum hae litterae, quae eorum initia, progressus, atque damnationem accurate describunt. Tertia Epistolarum classis eas complectitur quas ab eo tempore S. Doctor ad vitae finem exaravit, quibus scilicet certa epocha potest assignari. In quartam demum classem reliquas Augustini litteras redegimus, quas quidem scripsit episcopus, nulla tamen alia praefixa temporis aut circumstantiarum nota, quae certum tempus prae se ferat. Ex hac porro quadruplicis classis distinctione id commodi eveniet, quod antea observabamus, ut studiosus lector ea quae ad haereses Donatistarum et Pelagianorum pertinent, uno fere conspectu ac tenore percipiat.
 
 
-[0011] {#pl.33.0011}
+[11] {#pl.33.11}
 Deinde monendus est lector nonnullos tractatus, qui hactenus in Epistolarum ordinem relati sunt, loco motos a nobis non fuisse, tametsi id non levis momenti rationes suadere videbantur. In eo genere est publicum illud instrumentum, quo Eraclium futurum sibi successorem designat Augustinus, praeter aliquot prolixiora opuscula, quae ab ipso in Retractationibus censentur inter libros. Id vero a nobis praestitum haud fuit, quo vel sic lectorum commodo, quantum fas esset, consuleretur. Verum nihil cunctandum censuimus, quin rejiceretur in Appendicem vulgata illa Altercatio cum Pascentio, quae CLXXVIII numerabatur inter Augustini Epistolas. Hanc enim supposititiam esse manifestis constat argumentis, quae in Admonitione eidem Altercationi praefixa retulimus.
 Praeterea rem gratam utilemque studiosis facturos nos arbitrati sumus, si quasdam huc revocaremus Epistolas, non solum quas Augustinus nomine suo misit ad alios, sed ex illis etiam quae ad ipsum a multis sunt directae. Sic Timasii et Jacobi, sic Honorii et Theodosii Imperatorum, Quodvultdei, Prosperi, Hilarii atque Anonymi ad Augustinum litteras: sic et ab ipso datas ad Pelagium, ad Simplicianum de opere ipsi dicato, ad Aurelium, ad Valerium, ad Claudium, ad Quodvultdeum super libris eorum nomine nuncupatis, quae hic antea desiderabantur, suo inserendas loco curavimus: uti et catholicorum episcoporum rescripta ad Marcellinum tribunum, occasione collationis Carthaginensis, necnon Epistolam ad Proculum et Cylinnium Gallicanos antistites Leporii causa transmissam: quae nimirum scripta non minus pro veris ac germanis Augustini fetibus habenda sunt, quam Epistolae illae Carthaginensis ac Milevitanae synodi nomine ad Innocentium directae, quas uti a S. Doctore dictatas cum aliis ejus Epistolis omnes recipiunt.
 Huc vero etiam revocandus erat Tractatus de bono Viduitatis, nisi id prohibuisset usus jampridem receptus, qui Libri titulum ei assignat, tametsi vera sit Augustini ad Julianam Epistola, eoque nomine nulla ejus peculiaris mentio in Retractationum libris habeatur. Ejusdem conditionis est ea Epistola quam S. Doctor fidelibus ad suae dispensationis curam pertinentibus scripsit contra Petilianum, quae ab Augustini tempore, sicuti in lib. 2 Retractationum, c. 25, testatur, prioris adversus ejusdem haeretici Litteras libri locum obtinuit. Occurrebat praeterea Secundini Manichaei ad Augustinum Epistola, quae ut nihil continet observatione dignum quod eruditorum oculis merito subjiciatur, relicta est in sexto Augustinianorum operum tomo, ob id solum legenda, ut ea plenius intelligantur quae illic adversus Secundini errores disputat Augustinus.
@@ -41,7 +40,7 @@ Prolixior insigniorque est ad Mercatorem Epistola, ex tertia parte olim exhibita
 Jam vero in hacce editione capitulationes, quae paucas in Epistolas antehac inductae erant, retinemus; novas in aliis, ubi commodum videtur, instituimus; porro in omnibus sectiones designamus frequentes, affixis numericis notis, uti jam in primi tomi opusculis fieri coepit, quo esset deinceps facilior Augustini usus, expeditiorque locorum inquisitio. Deinde Epistolarum argumenta, quae plurima gravissimis scatere erratis historiaeque adversari observarant eruditi, castiganda curavimus. Et quanquam consilium nostrum minime sit animi nostri sensa et cogitata doctis obtrudere, temperare non potuimus tamen, quin notatiunculas quasdam annecteremus, tum in praecipuis vulgati textus emendationibus, tum iis in locis qui ad stabiliendam Epistolarum epocham visi sunt idonei. Nihil porro est, quod hic omnia recenseantur menda, quae sane innumera MSS. exemplarium ope resecuimus. Cur autem omnia resecare non licuerit, id in causa est quod aliquot S. Doctoris Epistolae unico duntaxat codice MS. eoque non satis emendato continerentur, uti constabit codicum, quibus usi fuimus, Syllabum in fine voluminis adjectum consulenti.
 
 
-[0013] {#pl.33.0013}
+[13] {#pl.33.13}
 Ne quid vero in hac Epistolarum editione, quod nostrum certe esset, desideraretur; quatuor earum indices attexuimus. Primus quidem novum huncce Epistolarum ordinem cum hactenus vulgato comparatum exhibet. Alter vulgatum prius ordinem continet, quatenus ad hunc novum reducitur. Tertius constat eorum nominibus alphabetico ordine digestis, ad quos Augustinus dedit Epistolas, vel a quibus ipse vicissim accepit. Postremus denique Epistolas distribuit in praecipua argumenta quae in eis tractantur. Statueramus aliquando quintam quoque Epistolarum seriem intexere, quae ordini illi responderet, qui in MSS. codicibus usitatior est. Verum incassus labor et prorsus inutilis fuit, tum ob maximam MSS. codicum varietatem, inter quos nescimus an duos tresve reperias qui inter se hac in re conveniant: tum maxime quod pauci admodum reperiantur, qui media saltem ex parte S. Doctoris contineant Epistolas; adeo ut ex illis nihil certum, nihil fixum ordinatumque possit constitui; si codices nonnullos exceperis annorum 600 circiter aetatem praeferentes, qui Epistolas sex aut septem priores exhibent ea serie, quam editiones vulgatae repraesentant, aliis longe diverso nulloque legitimo ordine contextis.
 Postremo, uti aliorum tomorum, sic et istius opuscula excipiet rerum et Scripturae quae explicantur locorum index, quantum in nobis fuit, sincerus, et studiose comparatus.
 Superest igitur ut, quod antea polliciti sumus, novi Epistolarum ordinis rationes hoc loco exhibeamus.

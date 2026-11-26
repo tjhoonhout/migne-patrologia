@@ -1,17 +1,17 @@
 ---
-id: pl.171.6730
-sigla: pl.171.life-of-st-magnobodus
+id: pl.171.6730.la
+work: pl.171.6730
 title: "Life of St. Magnobodus"
-work: "Life of St. Magnobodus"
 creator: "Marbod of Rennes"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 171"
+authority-type: father
+edition: "PL 171"
 columns: "171"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6730.xml)"
 status: current
-anchors: "sigla.reference — {#pl.171.colN}"
+anchors: "migne-column — {#pl.171.colN}"
 ---
 
 # Life of St. Magnobodus
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.171.colN}"
 **Author**: Marbod of Rennes  
 **Series**: PL 171  
 **Columns**: 171  
-
 [171] {#pl.171.171}
 Vita S. Magnobodi
 VITA SANCTI MAGNOBODI ANDEGAVENSIS EPISCOPI AUCTORE MARBODO REDONENSI EPISCOPO( Hanc sancti Magnobodi Vitam commodavit nobis noster R. P. Mabillonius, qui eam ex veteri manuscripto ecclesiae collegiatae S. Magnobodi Andegavensis descriptam in scriniis habebat. )
@@ -181,5 +180,5 @@ In hac ergo gratia sanctitatis, virtutumque potentia perseverans beatus Magnobod
 3 Ego Marbodus Rhedonensis episcopus, Vitam beati Magnobodi episcopi descripsi, rogatu canonicorum ejusdem Ecclesiae; unde ipsi mihi pro laboris mei mercede promiserunt et dederunt partem, et communionem orationum et bencfactorum quaecunque in ecclesia ista fient omni tempore et singulis diebus, dum vixero, unam Collectam in missa matutinali, « Deus qui justificas impium. » Post obitum vero meum, totum officium quod fit pro uno canonicorum in orationibus et missis, et per singulos annos commemorationem anniversarii mei facere, sicut unius canonici. Insuper omnibus et singulis diebus, praeter festos dies, usque ad finem saeculi, cantare post Primam, dum vadent in capitulum, « De profundis, » cum capite, « Requiem aeternam, » et collectam, « Absolve, Domine. » Hujus conventionis inter me et canonicos sit dominus meus sanctus Magnobodus mediator et testis, et sponsor. Amen.
 
 
-[171] {#pl.171.171}
+[171] {#pl.171.171.2}
 Ex hoc verbo satis probabiliter concludi posset tunc eucharistiam fidelibus sub utraque specie concedi: non enim infunditur in os, nisi quod liquidum est; quod vero solidum, immittitur, vel traditur. Nota iterum verbum infusionis sacrae eucharistiae, quo supra usus est. Ad hujus clausulae lectionem mirati sumus ipsam eamdem esse, et totidem verbis enuntiatam quam legeramus et notaveramus ad finem Vitae S. Licinii immediate praecedentem. Nihil autem aliud ad id nobis occurrit, nisi quod vir admodum religiosus ac pius nullam videtur occasionem praetermisisse conciliandorum sibi, sive vivo, sive defuncto, Ecclesiae suffragiorum, quibus suos ad sanctorum gloriam pios labores bene compensatos existimavit, si spiritualis operis mercedem sibi pro aeterna salute profuturam consequeretur. Quam ergo a canonicis Sancti Mauritii Andegavensis pro Vita S. Licinii, dum esset Andegavensis archidiaconus, sibi conciliaverat, hanc a canonicis collegiatae S. Magnobodi, dum esset Redonensis episcopus, totidem verbis, et sub iisdem conditionibus, sibi eodem pietatis consilio comparasse hac ipsa clausula gloriatus est. Quam firmam autem fidem in hac S. Magnobodi Vita a pio lectore videatur exigere Marbodus, patet ex summa ejus diligentia, qua personarum etiam popularium nomina, in quarum gratia tot et tanta per sanctum Magnobodum Deus operatus est miracula, exactissime referre curavit, sicut et locorum singularium, licet minus notorum, vocabula, ubi contigerunt.

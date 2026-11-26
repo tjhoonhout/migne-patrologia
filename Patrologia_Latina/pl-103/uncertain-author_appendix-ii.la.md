@@ -1,59 +1,58 @@
 ---
-id: pl.103.776
-sigla: pl.103.appendix-ii
+id: pl.103.776.la
+work: pl.103.776
 title: "Appendix II"
-work: "Appendix II"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 103"
-columns: "103–0394B"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 103"
+columns: "103–394B"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/776.xml)"
 status: current
-anchors: "sigla.reference — {#pl.103.colN}"
+anchors: "migne-column — {#pl.103.colN}"
 ---
 
 # Appendix II
 
 **Author**: Uncertain author  
 **Series**: PL 103  
-**Columns**: 103–0394B  
-
+**Columns**: 103–394B  
 [103] {#pl.103.103}
 Appendix II
 APPENDIX II. DE TRIBUS BENEDICTIS, ANIANENSI, FOSSATENSI ET MEDIOLANENSI ABBATIBUS, Ubi de EUTICIO abbate Gallo (Mabill., ibid.)
 1. Ne ex communione aut diversitate nominum, ut fit, confusionem oriri contingat, hic seorsim de tribus Benedictis agere constitui, deque Euticio, abbate quem cum benedicto Anianensi unum et eumdem esse vehemens aliquando suspicio mihi injecta est, nunc vero penitus perspectum habeo.
 
 
-[0391B] {#pl.103.0391b}
+[391B] {#pl.103.391b}
 2. Benedicti abbatis Anianensis Acta supra retuli ubi res ab eo gestas accurate describit Ardo ejus discipulus, refertque Indensium monachorum epistolam de obitu magistri sui. In his Actis et epistola quinque res in praesenti observandae sunt. 1. Benedictus « fecit librum ex regulis diversorum Patrum collectum, ita ut prior beati Benedicti Regula cunctis esset, » etc. 2. Cum esset Ludovico Pio acceptissimus, in ejus gratiam « imperator jussit construere miro opere monasterium » apud Indam, « quae vallis a palatio Aquisgranensi sex non amplius millibus distat. » 3. Pridie quam decederet Benedictus, cum solus ab hora tertia ad sextam manere voluisset, ait, « nunquam se tam bene fuisse, adjunxitque: Usque modo inter choros sanctorum coram Domino astiti. » 4. Ipsa obitus sui die fratribus ad se vocatis professus est, « quia quadraginta octo anni essent ex quo monachus fuerat, » ubi mendose quidam codices habent, quadraginta anni. 5. Adjecit, in his omnibus anni se « nullo die antea panem comedisse, donec coram Deo lacrymas funderet. » Quae tria postrema refert epistola Indensium monachorum.
 
 
-[0391C] {#pl.103.0391c}
+[391C] {#pl.103.391c}
 3. Eadem omnino Euticio abbati tribuit Joannes monachus, qui unus e veteribus Euticii mentionem facit in lib. I de Vita sancti Odonis abbatis Cluniacensis. 1. Euticius « cum esset laicus, et peregrinis studiis eruditus, totum se dedit beatorum Patrum Regulis et institutionibus: ex quibus auctoritatibus diversas consuetudines sumpsit, unoque volumine colligavit. » Haec est Concordia Regularum Benedicti abbatis Anianensis; aut certe Ordo monasticae conversationis ejusdem auctoris; et forte utrumque: quos tamen libros, non laicus (ut falsus est Joannes), sed monachus et abbas collegit Benedictus. 2. « Fuit isdem vir Euticius temporibus Ludovici Magni imperatoris, clarus videlicet regi, omnibusque amabilis. Quippe in tanto amore apud regem est habitus, ut intra palatium suum illi construeret monasterium. » Scilicet Indense, quod intra fines villae seu palatii Aquisgranensis conditum est: nec aliud in gratiam cujusquam intra palatium ab Ludovico Augusto constructum legimus.
 
 
-[0391D] {#pl.103.0391d}
+[391D] {#pl.103.391d}
 3. Euticius « circumstantibus undique fratribus subito emisit spiritum; et dum a discipulis pii Patris pararentur obsequia, ecce rediit vivus, qui fuerat mortuus. Illis vero attonitis et mirantibus dixit: Deo gratias, scitis quia ex his quadraginta annis unum tantum diem non memini me cibum sumpsisse, nisi prius flevissem. Hodie namque sublato moerore consolatus est me Dominus, et inter choros Angelorum tribuit mihi requietionis locum. » Benedictus inter choros sanctorum Domino astitit; » Euticius « inter choros angelorum. » Ardo raptum et orationis excessum Benedicto tribuit; Joannes rem auget, et pro raptu mortem, pro raptus fine reditum ad vitam Euticio affingit. Per quadraginta annos Euticius cibum non sumpsit, « nisi prius flevisset. » Idem totidem annos praestitit Benedictus, nisi quod quadraginta octo annos habent melioris notae codices quadraginta sequioris, quos praetulit Joannes. Ex his Benedictum Anianensem cum Euticio abbate unum eumdemque esse asserere non dubitem. Nec quemquam movere debet nominis diversitas. Nam praeterquam quod Benedictus et Euticius non ita significatu differunt, certe illo aevo familiare erat uni eidemque homini duo habere nomina, unum proprium, alterum asciticium, ut in Rabani Elogio videbimus. Quod si Benedictus ab Euticio diversus non est, alii auctori tribuendi sunt Dialogus de Statu Ecclesiae et liber de Vita Ludovici Augusti: quos post annum 840, hoc est annis ab obitu Benedicti minimum novemdecim, editos fuisse constat. De aliis Benedicti Anianensis operibus infra.
 
 
-[0392B] {#pl.103.0392b}
+[392B] {#pl.103.392b}
 4. Sunt qui Benedictum abbatem Fossatensem a Benedicto item Anianensi non distinguendum esse opinantur: qua in sententia est eruditissimus Carolus Cointius tomo VI. Mihi vero alium ab alio diversum esse indubitatum videtur. Vixit quidem uterque eodem tempore: et sicut Benedictus Anianensis omnia fere Galliae monasteria, sic Benedictus Fossatensis Fontanellense ad Regulae cultum revocasse perhibetur in Chronici Fontanellensis cap. 16, ubi ejus loci monachi « olim a viro justo Benedicto Fossatensis coenobii abbate eruditi in philosophia » monastica dicuntur. At Benedictus Anianensis nusquam Fossatensis appellatur; sed tantum Anianensis atque Indensis abbas fuit, dictusque est: tametsi pleraque Galliae monasteria, suo quaeque abbati singulari subjecta, sub cura sua haberet. Verum unius ab altero distinctionem illud evincit, quod Benedictus Fossatensis diu superstes fuit Anianensi, quem anno 821 decessisse constat. Quippe Fossatensis basilica « elegantiori opere a religioso abbate Benedicto constructa, et a S. Aldrico Senonensium archiepiscopo aliisque praesulibus dedicata est, » ut in libro de Miraculis S. Baboleni saeculo XI scripto legimus. Idem attestatur libellus de Vita sancti Aldrici, qui prece « Fossatensis abbatis templum quod ipse abbas construxerat, in honorem beatae Mariae dedicasse » memoratur. Atqui Aldricus non ante annum 829 sedem episcopatus Senonensis iniit. Itaque ad annum minimum 830 pervenit Benedictus Fossatensis, cujus « prece templum quod ipse construxerat » Aldricus archiepiscopus dedicavit. Fuerit ergo alius necesse est Benedictus Anianensis, qui anno 821 ineunte e vivis excessit, annis amplius novem ante Fossatensis basilicae perfectionem ac dedicationem, quae Benedicto Fossatensi procurante peracta est.
 
 
-[0392D] {#pl.103.0392d}
+[392D] {#pl.103.392d}
 5. His tertium adjungo Benedictum abbatem Italum, ambobus aequalem, quem Petrus Mediolanensis antistes coenobio anno 784 in honorem sanctorum Ambrosii, Gervasii atque Protasii, ab se constructo praeposuit, confirmante Carolo Magno. Petri archiepiscopi et Caroli Magni hac de re litteras refert Ughellus in Italiae sacrae tomo IV. Petrus litte ris suis abbatem instituit Benedictus praesbyterum, « ita ut abbas cum fratribus omnia secundum instituta venerabilis Patris Benedicti ejusque Regulam disponat et ordinet. Sed neque abbas ibidem ordinetur extraneus, nec nullo unquam tempore, nisi aut eodem in monasterio prius monasticum sumpserit habitum ex ipsa jam congregatione, aut quem fratres eligant, qui eos secundum divinas leges et Patrum regulas valeant gubernare; » seu, ut Carolus Magnus in diplomate suo loquitur, « secundum divinas leges et Regulam sancti Benedicti. »
 
 
-[0393A] {#pl.103.0393a}
+[393A] {#pl.103.393a}
 6. Tres ergo habemus Benedictos abbates eodem tempore clarissimos, qui rem monasticam mirifice illustrarunt auxeruntque: tametsi potiorem locum obtinere debet Benedictus Anianensis, a quo Cluniacenses congregationis suae formam rituumque suorum modum ac specimen accepere: quandoquidem ipse est Euticius qui, referente Joanne monacho jam laudato, fuit auctor earum Consuetudinum, « quae hactenus in nostris, inquit, monasteriis habentur. »
 
 
-[0393B] {#pl.103.0393b}
+[393B] {#pl.103.393b}
 7. His ita expositis de pluribus Benedictis, hic ex occasione quaedam de Benedicti Anianensis operibus retractare juvat; siquidem praeter Concordiam Regularum, earumque Codicem, de quibus actum est in ejus Actis, nonnulla eum composuisse postea comperimus. Nam in ms. codice Colbertino n. 1310, ut mihi indicavit vir de litteris optime meritus Stephanus Baluzius, invenitur primo Benedicti abbatis Anianensis forma fidei tomorum XV, quae veluti summula theologica est. Deinde Confessio fidei Benedicti levitae; tum Benedicti levitae testimoniorum nubecula de incarnatione Dominica, et sancta et individua Trinitate, et iterationis baptismatis devitanda pernicie. Ad haec ejusdem disputatio adversus Felicianam impietatem. Denique ejusdem epistola ad Guarnarium filium. Primum ex illis opusculis esse Benedicti Anianensis ex titulo manifestum est, probaturque ex ejus Actis, ubi Benedictus « perversum Felicianum dogma, » quod « pene provinciam illam invaserat, illaesus ope divina » non modo « evasisse » perhibetur, sed et « multos, non solum infimos, verum etiam praesules Ecclesiae suo eripuisse studio; et adversus nefandum dogma veris disputationum jaculis armatus saepe congressus fuisse. » Hac de causa in Hispaniam profectus est non semel, ut testatur Alcuinus in epistola praefixa libris quatuor adversus Elipandum, inscripta Leidrado episcopo Lugdunensi, Nefridio Narbonensi, et « Benedicto abbati, » cum « essent in procinctu itineris. » Quin etiam interfuit synodo Urgellensi anno 799 ea de re habitae, uti observavit eruditissimus Baluzius in calce notarum ad Agobardum. Hinc etiam valida conjectura eruitur, ejusdem esse auctoris opuscula illa contra Felicem, quae ex codice Colbertino mox commemoravimus. Sed illud obstat, quod Benedicto levitae tribuuntur: cum Benedictum Anianensem sacerdotii honore praeditum fuisse indubium videatur. Is quippe, teste Ardene, « vasa ad Christi conficiendum corpus nolebat sibi esse argentea: siquidem primum ei fuerunt lignea, deinceps vitrea; sic tandem conscendit ad stannea. » Quod ait sibi et ei, vix potest de alio quam de Benedicto ipso explicari, sicuti et subsequentia. « Planetam vero refutabat habere sericeam: et si aliquis illi dedisset, mox aliis ad utendum praestabat. » Aliis, inquit, id est monachis suis presbyteris, quibus ejusmodi planetam ad usum praestabat, cum ille ad suum ipsius adhibere nollet, nam si de presbyteris extraneis hic sermo esset, non ad utendum praestari planeta diceretur, sed in donum tradi et concedi. Itaque praedicta opuscula, quae quidem Benedicti Anianensis esse videnter, ab eo nondum presbytero, sed levita scripta sunt, si non fallit codicis inscriptio in titulo levitae. Certe Benedictum illum, quisquis tandem sit, abbatem exstitisse inde colligitur quod Guarnarium filium suum nominat.
 
 
-[0394B] {#pl.103.0394b}
+[394B] {#pl.103.394b}
 8. Praeter haec in codice Caunensis monasterii (Monastère de Caunes) dioecesis Narbonensis habetur ejusdem Benedicti libellus ex diversis Patrum sententiis collectus de Confessione, cum epistola nuncupatoria ad Ludovicum, ut puto, augustum quam damus infra inter epistolas sancti Benedicti.
 9. Hanc epistolam sequuntur nudae Patrum sententiae de revelandis cogitationibus. Patres illi sunt Gregorius Magnus, sanctus Pater Benedictus, Basilius, Macarius abbas, Paulus Aegyptius, Antonius abbas, Vitae Patrum, Cassianus, Augustinus de perjurio, et Isidorus. Ipsa est sine dubio Benedicti Collectio ex homiliis Patrum, quam Menardus noster quondam legerat in codice Floriacensi. Illam porro ex codice sancti Petri de Caunis congregationis nostrae eruit mihique cum aliis fragmentis bene multis transmisit noster Claudius Stephanotius, cujus indefessum in litteris studium nunquam satis praedicare possim. Titulus et exordium libri sic habent: In Christi nomine incipit libellus ex diversis Patrum sententiis. Sententiae sancti Gregorii de lib. Moral. in Job, Pars I: Et fuit possessio ejus septem millia ovium, etc. Hactenus de Benedicto Anianensi et aliis.

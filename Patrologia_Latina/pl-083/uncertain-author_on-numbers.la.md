@@ -1,17 +1,17 @@
 ---
-id: pl.083.1003
-sigla: pl.83.on-numbers
+id: pl.083.1003.la
+work: pl.083.1003
 title: "On Numbers"
-work: "On Numbers"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 83"
+authority-type: father
+edition: "PL 83"
 columns: "83–1302A"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1003.xml)"
 status: current
-anchors: "sigla.reference — {#pl.83.colN}"
+anchors: "migne-column — {#pl.83.colN}"
 ---
 
 # On Numbers
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.83.colN}"
 **Author**: Uncertain author  
 **Series**: PL 83  
 **Columns**: 83–1302A  
-
 [83] {#pl.83.83}
 De numeris
 APPENDIX XXI. LIBER DE NUMERIS, De quo in Isidorianis, cap. 63, n. 10 et seqq.

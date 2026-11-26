@@ -1,17 +1,17 @@
 ---
-id: pl.086.1406
-sigla: pl.86.gothic-calendar
+id: pl.086.1406.la
+work: pl.086.1406
 title: "Gothic Calendar"
-work: "Gothic Calendar"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 86"
+authority-type: father
+edition: "PL 86"
 columns: "86"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1406.xml)"
 status: current
-anchors: "sigla.reference — {#pl.86.colN}"
+anchors: "migne-column — {#pl.86.colN}"
 ---
 
 # Gothic Calendar
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.86.colN}"
 **Author**: Uncertain author  
 **Series**: PL 86  
 **Columns**: 86  
-
 [86] {#pl.86.86}
 Kalendarium Gothicum
 KALENDARIUM GOTHICUM.
@@ -29,12 +28,12 @@ FEBRUARIUS. Habet dies XXVIII, luna XXVII. Nox habet horas XIV, dies vero X. Ast
 1 2 PURIFICATIO SANCTAE MARIAE. Sex capparum. 3 4 5 Agathae virginis et martyris. Sex capparum. 6 7 Dorotheae virginis et martyris. Sex capparum.
 
 
-[0038] {#pl.86.0038}
+[38] {#pl.86.38}
 Locus bissexti in anno bissextili quacumque die evenerit festum sancti Mathiae in tali jejunetur vigilia ejus, et in sequenti die celebretur, et servetur festum; et si Sabbato evenerit, ipso Sabbato celebretur et jejunetur vigilia ejus, et servetur in sequenti die Dominico. Aureus numer.8 d Kal.9 xj e IV10 xix f III11 viij g II12 Eulaliae virginis Barchinonensis Novem lectionum. A Non.13 xvj b VIII14 Kalendas Martii v c VII15 Sol in piscibus. d VI16 xiij e V17 ij f IV18 g III19 x A II20 b Idus.21 xviij c XVI22 Cathedra sancti Petri. Sex capparum. vij d XV23 e XIV24 MATHIAE apostoli. Sex capparum. xv f XIII25 iv g XII26 A XI27 xij b X28
 MARTIUS. Habet dies XXXI, luna XXX. Nox habet horas XII, dies vero XII
 
 
-[86] {#pl.86.86}
+[86] {#pl.86.86.2}
 Aureus numer.Kal. iij d1 e VI2 xj f V3 Hemeterii et Celedonii martyrum. Quatuor capparum. g IV4 xix A III5 viij b II6 c Non.7 xvj d VIII8 v e VII9 f VI10 xiij g11 ij A IV12 v b III13 x c II14 d Idus.15 xviij e XVII16 Kalendas Aprilis. vij f XVI17 g XV18 xv A XIV19 iv b XIII20 c XII21 xij d XI22 j e X23 f IX24 ix g VIII25 A VII26 xvij b VI27 vj c V28 d IV29 xiv e III30 iij f II31
 APRILIS. Habet dies XXX, luna XXIX. Nox habet horas X, dies vero XIV.
 Aureus Numer.1 g Kal.2 xj A IV3 b III4 xix c II5 viij d Non.6 xvj e VIII7 v f VII8 g VI9 xiij A V10 ij b IV11 c III12 x d II13 e Idus.14 Kalendas Maii. xviij f XVIII15 vij g XVII16 Sanctae Engratiae, vel decem et octo martyrum. A XVI17 xv b XV18 iv c XIV19 d XIII20 xij e XII21 j f XI22 g X23 ix A IX24 b VIII25 xvij c VII26 vj d VI27 e V28 xiv f IV29 iij g III30

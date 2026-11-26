@@ -1,17 +1,17 @@
 ---
-id: pl.149.8904
-sigla: pl.149.deeds-of-william-the-conqueror
+id: pl.149.8904.la
+work: pl.149.8904
 title: "Deeds of William the Conqueror"
-work: "Deeds of William the Conqueror"
 creator: "William of Poitiers"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 149"
+authority-type: father
+edition: "PL 149"
 columns: "149–1270C"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/8904.xml)"
 status: current
-anchors: "sigla.reference — {#pl.149.colN}"
+anchors: "migne-column — {#pl.149.colN}"
 ---
 
 # Deeds of William the Conqueror
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.149.colN}"
 **Author**: William of Poitiers  
 **Series**: PL 149  
 **Columns**: 149–1270C  
-
 [149] {#pl.149.149}
 Gesta Willelmi Conquestoris
 WILLELMI CONQUESTORIS GESTA A Willelmo Pictavensi Lexoviorum archidiacono, contemporaneo scripta. (DUCHESNE, Historiae Northman. Script antiq., pag. 178.)

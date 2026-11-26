@@ -1,17 +1,17 @@
 ---
-id: pl.166.3838
-sigla: pl.166.sermon-on-the-sacrament-of-the-lords-passion
+id: pl.166.3838.la
+work: pl.166.3838
 title: "Sermon on the Sacrament of the Lord's Passion"
-work: "Sermon on the Sacrament of the Lord's Passion"
 creator: "Cardinal Drogo"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 166"
+authority-type: father
+edition: "PL 166"
 columns: "166–1538D"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3838.xml)"
 status: current
-anchors: "sigla.reference — {#pl.166.colN}"
+anchors: "migne-column — {#pl.166.colN}"
 ---
 
 # Sermon on the Sacrament of the Lord's Passion
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.166.colN}"
 **Author**: Cardinal Drogo  
 **Series**: PL 166  
 **Columns**: 166–1538D  
-
 [166] {#pl.166.166}
 Sermo de sacramento Dominicae passionis
 DROGONIS CARDINALIS SERMO DE SACRAMENTO DOMINICAE PASSIONIS.( Biblioth. Patr. Lugdun., XXI, 329.)

@@ -1,17 +1,17 @@
 ---
-id: pl.063.3288
-sigla: pl.63.on-unity-and-the-one
+id: pl.063.3288.la
+work: pl.063.3288
 title: "On Unity and the One"
-work: "On Unity and the One"
 creator: "Boethius"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 63"
+authority-type: father
+edition: "PL 63"
 columns: "63"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3288.xml)"
 status: current
-anchors: "sigla.reference — {#pl.63.colN}"
+anchors: "migne-column — {#pl.63.colN}"
 ---
 
 # On Unity and the One
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.63.colN}"
 **Author**: Boethius  
 **Series**: PL 63  
 **Columns**: 63  
-
 [63] {#pl.63.63}
 De unitate et uno
 AN. MANL. SEV. BOETII DE UNITATE ET UNO.

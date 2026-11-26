@@ -1,17 +1,17 @@
 ---
-id: pl.003.602
-sigla: pl.3.proconsular-acts
+id: pl.003.602.la
+work: pl.003.602
 title: "Proconsular Acts"
-work: "Proconsular Acts"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 3"
+authority-type: father
+edition: "PL 3"
 columns: "3–1506B"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/602.xml)"
 status: current
-anchors: "sigla.reference — {#pl.3.colN}"
+anchors: "migne-column — {#pl.3.colN}"
 ---
 
 # Proconsular Acts
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.3.colN}"
 **Author**: Uncertain author  
 **Series**: PL 3  
 **Columns**: 3–1506B  
-
 [3] {#pl.3.3}
 Acta procunsularia
 ACTA PROCONSULARIA SANCTI CYPRIANI EPISCOPI ET MARTYRIS.
@@ -72,7 +71,7 @@ VI. Passus est XVIII kal. octobr. sub Valeriano et Gallieno principibus.
 Passus est autem beatissimus Cyprianus martyr die octava decima kalendarum octobrium, sub Valeriano et Gallieno imperatoribus; regnante vero Domino nostro Jesu Christo, cui est honor et gloria in saecula saeculorum. Amen.
 
 
-[1497D] {#pl.3.1497d}
+[1497D] {#pl.3.1497d.2}
 I.-- Imperatore Valeriano. Actus passionis Cypriani secundum editiones Manutii et Morellii, egregiam fabulam prologi loco praemittit, quae saeculum in quo nata est satis profitetur, et sic se habet: Cum gloriosum nomen Christi a gentilibus exosum, intentione maxima conaretur auferri, et esset persecutio apud urbem Romam: beatissimus Cornelius pontificatum praedictae urbis summis virtutibus praeditus tunc regebat; comprehensusque a praeside, et diuturnis tormentis afflictus gladio finivit temporalem vitam, percepturus a Deo sine fine perpetuam. Sed, cum hoc odium fuisset etiam in Libycis terminis irrogatum, multi Christianorum populi, malentes transitoriam vitam amittere, et illa quae a Deo promissa sunt adipisci, diversis tormentis afflicti consummabantur. Ferunt etiam tunc a praeside clibanum calcis accensum, et in ore illius prunas cum thure exhibitas, praesidem dicere Christianis: Eligite e duobus unum, aut thura super his carbonibus offerte Jovi, aut in calcem demergimini. Tunc trecenti viri fide armati, se ictu rapidissimo, Christum Dei filium Deum fatentes, jecerunt in ignem et inter vapores calcis pulverei sunt demersi; quos sibi Christus consecravit. In his autem diebus cum talia gererentur, beatus antistes Cyprianus Carthaginensem regebat ecclesiam; qui comprehensus a gentilibus, sedente Paterno proconsule in civitate, iniquis tribunalibus praesentatur. In martyrologio veteri incipit, Tusco et Basso Coss. in secretario: quem in modum legunt cod. Saris. et Gal. Nimirum, cum in unum Actus exsilii et passionis, in usus Ecclesiae, commemorationis anniversariae ergo compingebantur, character temporum qui ad passionem solummodo pertinebat, utrique praefigebatur. [FELL.]
 
 

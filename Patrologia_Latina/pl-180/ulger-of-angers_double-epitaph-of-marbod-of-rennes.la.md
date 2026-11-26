@@ -1,17 +1,17 @@
 ---
-id: pl.180.8642
-sigla: pl.180.double-epitaph-of-marbod-of-rennes
+id: pl.180.8642.la
+work: pl.180.8642
 title: "Double Epitaph of Marbod of Rennes"
-work: "Double Epitaph of Marbod of Rennes"
 creator: "Ulger of Angers"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 180"
+authority-type: father
+edition: "PL 180"
 columns: "180"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/8642.xml)"
 status: current
-anchors: "sigla.reference — {#pl.180.colN}"
+anchors: "migne-column — {#pl.180.colN}"
 ---
 
 # Double Epitaph of Marbod of Rennes
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.180.colN}"
 **Author**: Ulger of Angers  
 **Series**: PL 180  
 **Columns**: 180  
-
 [180] {#pl.180.180}
 Epitaphium duplex Marbodi Redonensis
 MARBODI REDONENSIS EPISCOPI EPITAPHIUM DUPLEX AUCTORE ULGERIO ANDEGAVENSI EPISCOPO.

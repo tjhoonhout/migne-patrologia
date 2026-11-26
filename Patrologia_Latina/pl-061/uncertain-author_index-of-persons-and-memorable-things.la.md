@@ -1,17 +1,17 @@
 ---
-id: pl.061.1326
-sigla: pl.61.index-of-persons-and-memorable-things
+id: pl.061.1326.la
+work: pl.061.1326
 title: "Index of persons and memorable things"
-work: "Index of persons and memorable things"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 61"
+authority-type: father
+edition: "PL 61"
 columns: "61"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1326.xml)"
 status: current
-anchors: "sigla.reference — {#pl.61.colN}"
+anchors: "migne-column — {#pl.61.colN}"
 ---
 
 # Index of persons and memorable things
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.61.colN}"
 **Author**: Uncertain author  
 **Series**: PL 61  
 **Columns**: 61  
-
 [61] {#pl.61.61}
 Index personarum et rerum memorabilium 1
 INDEX PERSONARUM ET RERUM MEMORABILIUM.
@@ -1400,5 +1399,5 @@ Zacharias pater S. Johannis Baptistae qualis fuerit. P. 336, 337. Angeli dictis 
 Zelus praesentia accenditur, absentia vero frigescit, E. 24.
 
 
-[61] {#pl.61.61}
+[61] {#pl.61.61.2}
 In this index, Arabic numbers refer to column numbers printed in the text in bold type.

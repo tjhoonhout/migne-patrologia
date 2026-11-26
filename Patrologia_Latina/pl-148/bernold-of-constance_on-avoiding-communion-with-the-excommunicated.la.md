@@ -1,17 +1,17 @@
 ---
-id: pl.148.3110
-sigla: pl.148.on-avoiding-communion-with-the-excommunicated
+id: pl.148.3110.la
+work: pl.148.3110
 title: "On Avoiding Communion with the Excommunicated"
-work: "On Avoiding Communion with the Excommunicated"
 creator: "Bernold of Constance"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 148"
+authority-type: father
+edition: "PL 148"
 columns: "148"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3110.xml)"
 status: current
-anchors: "sigla.reference — {#pl.148.colN}"
+anchors: "migne-column — {#pl.148.colN}"
 ---
 
 # On Avoiding Communion with the Excommunicated
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.148.colN}"
 **Author**: Bernold of Constance  
 **Series**: PL 148  
 **Columns**: 148  
-
 [148] {#pl.148.148}
 De vitanda excommunicatorum communione
 BERNALDI PRESBYTERI DE VITANDA EXCOMMUNICATORUM COMMUNIONE, DE RECONCILIATIONE LAPSORUM. ET DE CONCILIORUM, CANONUM, DECRETORUM, DECRETALIUM, IPSORUMQUE PONTIFICUM ROMANORUM AUCTORITATE LIBER Nunc primum ex tenebris in lucem vindicatus.
@@ -387,5 +386,5 @@ Eamdem sententiam beatus Gelasius in generali decreto, de ecclesiasticis institu
 Hactenus antiquae membranae. Quae num totam Bernaldi lucubrationem nobis exhibeant, ambigo, ob finem tam abruptum, et nulla vel lectoris vel Gebehardi compellatione terminatum. Cui plenius et integrius exemplar obtigerit, is Bernaldum integriorem edat.
 
 
-[148] {#pl.148.148}
+[148] {#pl.148.148.2}
 Exstat haec epist. tom. I Concil. novae edit. Vide Anastasium bibliothecarium in Vitis pontif., in Anastasio II. Sic ms. edit. Rom. ep. S. Greg CCLXXXIX, vide Bellarm. lib. I De concil., c. 5, sed Bernaldus sequitur Bedam, Adonem, et alios. Vide Anastasium Biblioth. in Agathone. Videtur deesse vox consulum. Tom. I Concil. apud Urbicum.

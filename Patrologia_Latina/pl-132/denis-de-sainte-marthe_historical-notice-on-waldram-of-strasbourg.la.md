@@ -1,17 +1,17 @@
 ---
-id: pl.132.8169
-sigla: pl.132.historical-notice-on-waldram-of-strasbourg
+id: pl.132.8169.la
+work: pl.132.8169
 title: "Historical notice on Waldram of Strasbourg"
-work: "Historical notice on Waldram of Strasbourg"
 creator: "Denis de Sainte-Marthe"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 132"
+authority-type: father
+edition: "PL 132"
 columns: "132"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/8169.xml)"
 status: current
-anchors: "sigla.reference — {#pl.132.colN}"
+anchors: "migne-column — {#pl.132.colN}"
 ---
 
 # Historical notice on Waldram of Strasbourg
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.132.colN}"
 **Author**: Denis de Sainte-Marthe  
 **Series**: PL 132  
 **Columns**: 132  
-
 [132] {#pl.132.132}
 Notitia historica
 NOTITIA HISTORICA IN WALDRAMMUM.(Gall. Christ. tom. V, pag. 787.)

@@ -1,17 +1,17 @@
 ---
-id: pl.184.616
-sigla: pl.184.to-the-pastors-gathered-in-synod
+id: pl.184.616.la
+work: pl.184.616
 title: "To the pastors gathered in synod"
-work: "To the pastors gathered in synod"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 184"
+authority-type: father
+edition: "PL 184"
 columns: "184–1096A"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/616.xml)"
 status: current
-anchors: "sigla.reference — {#pl.184.colN}"
+anchors: "migne-column — {#pl.184.colN}"
 ---
 
 # To the pastors gathered in synod
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.184.colN}"
 **Author**: Uncertain author  
 **Series**: PL 184  
 **Columns**: 184–1096A  
-
 [184] {#pl.184.184}
 Ad pastores in synodo congregatos
 AD PASTORES IN SYNODO CONGREGATOS SERMO. 739 Cujuscunque sit, nec inelegans est, nec lectu indignus.

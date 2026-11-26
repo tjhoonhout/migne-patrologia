@@ -1,17 +1,17 @@
 ---
-id: pl.040.1010
-sigla: pl.40.on-prayer-and-almsgiving
+id: pl.040.1010.la
+work: pl.040.1010
 title: "On Prayer and Almsgiving"
-work: "On Prayer and Almsgiving"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 40"
+authority-type: father
+edition: "PL 40"
 columns: "40"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1010.xml)"
 status: current
-anchors: "sigla.reference — {#pl.40.colN}"
+anchors: "migne-column — {#pl.40.colN}"
 ---
 
 # On Prayer and Almsgiving
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.40.colN}"
 **Author**: Uncertain author  
 **Series**: PL 40  
 **Columns**: 40  
-
 [40] {#pl.40.40}
 De oratione et eleemosyna
 TRACTATUS DE ORATIONE ET ELEEMOSYNA. Urbinati non incognitus, et a Vignierio postmodum ex codice Regio cum nonnullis hiatibus editus fuit, quamvis ipsi finis Augustinum, uti testatur, non ita certo exhiberet. Sed neque initium certius exhibet.
@@ -39,5 +38,5 @@ Huic ergo operi, fratres, totis viribus insistendum est. Haec Domino voluntas si
 Quid enim est oratione praeclarius? quid vitae nostrae utilius? quid in tota nostra religione sublimius? Oratio est quae nos Christianos provocat; oratio est qua cum Deo loquimur, qua patrem dicimus, qua universa desideria nostra in conspectu majestatis ejus effundimus. Oratio est quae coelos penetrat, nubes transit, Dei aures attingit. Haec in Ecclesia universis, gradibus necessaria est. Haec catechumenis spiritum, fidelibus praesidium, poenitentibus solatium praestat. Haec justos continet, sublevat peccatores; per hanc etiam qui stant non cadunt, et qui elisi sunt eriguntur. Hac utitur aetas, sexus, hac conditio omnis et dignitas. Haec magna servat, haec tutat et minima. Per hanc divites tuti sunt, per hanc pauperes non deficiunt. Haec ex illorum abundantia excubat, haec ut ab ipsis penuria repellatur exorat. In hac gubernamur in prosperis, per hanc fiduciam gerimus in adversis. Haec nobis in gaudiis jucunda est; haec in luctibus suavis. Per hanc laetitiam percipimus, per hanc tristitiam declinamus. Huic autem nostri pondus et taedium, votiva omnia commendamus. Hanc quasi fidelem sequestramus, quasi idoneam et tutissimam navim universorum desideriorum nostrorum mercibus oneramus, quae ad omnipotentem Dominum, expansis manibus, fusisque precibus prospero felicique cursu perveniat. Per hanc omnia timoris Domini ornamenta percipimus. Per hanc quidquid fides inchoat, spiritus mundat, charitas decorat, assidua deprecatione servamus. Per hanc castitate tuemur, continentia virtuteque gubernamur. Per hanc pro Christo corporis vincula sustinemus: per hanc postremo beata martyria consummamus. Amen.
 
 
-[40] {#pl.40.40}
+[40] {#pl.40.40.2}
 Forte, ob mandatum. Urbinas, hic addtur, incrementa.

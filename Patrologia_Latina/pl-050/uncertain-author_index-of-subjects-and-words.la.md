@@ -1,17 +1,17 @@
 ---
-id: pl.050.1370
-sigla: pl.50.index-of-subjects-and-words
+id: pl.050.1370.la
+work: pl.050.1370
 title: "Index of subjects and words"
-work: "Index of subjects and words"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 50"
+authority-type: father
+edition: "PL 50"
 columns: "50"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1370.xml)"
 status: current
-anchors: "sigla.reference — {#pl.50.colN}"
+anchors: "migne-column — {#pl.50.colN}"
 ---
 
 # Index of subjects and words
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.50.colN}"
 **Author**: Uncertain author  
 **Series**: PL 50  
 **Columns**: 50  
-
 [50] {#pl.50.50}
 Index rerum et vocum
 INDEX RERUM ET VOCUM QUARUMDAM NOTABILIUM IN TEXTU CASSIANI OCCURRENTIUM.

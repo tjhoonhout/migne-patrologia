@@ -1,17 +1,17 @@
 ---
-id: pl.150.3338
-sigla: pl.150.decretal
+id: pl.150.3338.la
+work: pl.150.3338
 title: "Decretal"
-work: "Decretal"
 creator: "Bonizo of Sutri"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 150"
+authority-type: father
+edition: "PL 150"
 columns: "150"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3338.xml)"
 status: current
-anchors: "sigla.reference — {#pl.150.colN}"
+anchors: "migne-column — {#pl.150.colN}"
 ---
 
 # Decretal
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.150.colN}"
 **Author**: Bonizo of Sutri  
 **Series**: PL 150  
 **Columns**: 150  
-
 [150] {#pl.150.150}
 Decretale
 BONIZONIS DECRETALE

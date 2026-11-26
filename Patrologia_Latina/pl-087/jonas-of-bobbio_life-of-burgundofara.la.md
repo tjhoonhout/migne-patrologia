@@ -1,17 +1,17 @@
 ---
-id: pl.087.6214
-sigla: pl.87.life-of-burgundofara
+id: pl.087.6214.la
+work: pl.087.6214
 title: "Life of Burgundofara"
-work: "Life of Burgundofara"
 creator: "Jonas of Bobbio"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 87"
+authority-type: father
+edition: "PL 87"
 columns: "87"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6214.xml)"
 status: current
-anchors: "sigla.reference — {#pl.87.colN}"
+anchors: "migne-column — {#pl.87.colN}"
 ---
 
 # Life of Burgundofara
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.87.colN}"
 **Author**: Jonas of Bobbio  
 **Series**: PL 87  
 **Columns**: 87  
-
 [87] {#pl.87.87}
 Vita Burgundofarae
 VITA S. BURGUNDOFARAE ABBATISSAE EBORIACENSIS PRIMAE, SEU POTIUS LIBER DE VIRTUTIBUS AC REBUS MIRABILIBUS IN EBORIACENSI MONASTERIO FACTIS, TEMPORE BURGUNDOFARAE ABBATISSAE.(Ex Mabill., Acta ordinis S. Benedicti.)
@@ -178,5 +177,5 @@ CAPUT XIV.
 22. Postquam enumeratae sanctimoniales feminae sub magisterio beatae Burgundofarae constitutae, diverso ac dispari, uti diximus, pro meritorum qualitate transitu vitam hanc corruptibilem exuerunt, ipsa quoque venerabilis Mater earum, coelesti vocatione digna, cum multis annis supramemorato monasterio Evoriacas decentissime praefuisset, corporis tandem infirmitate correpta, III Non. April. diem clausit extremum, coetibus aggregata virginum quae sequuntur Agnum quocunque ierit, coelestem videlicet Sponsum, Dominum nostrum Jesum Christum, qui cum Patre et Spiritu sancto vivit et regnat Deus per omnia saecula saeculorum. Amen.
 
 
-[87] {#pl.87.87}
+[87] {#pl.87.87.2}
 Sisetrudis soror fuit beatae Eartongothae virg. Id est, superstitibus. Vide prolog. Vitae sancti Columbani. Hercantrudis, seu Ercantrudis, memoratur in Martyról. Benedict., die 14 Maii, eodemque die in monasterio sanctae Farae colitur. Apud Bedam et Surium legitur: « Haec tempore quodam sacri corporis participationem interdictam sibi sentiens propter illusiones nocturnas, gravibus percussa doloribus flere coepit, etc. » Legendum forte, dissipabat. Corrigendus ergo Bedae et Surii textus his verbis expressus: malorum coacervationem adolescentis filiae cor dissipavit, quod sequentibus repugnat. Id criminis Aegae homini pio perperam imponi censet Adrianus Valesius, in Rer. Franc. lib. XX, pag. 158. Non sacramentalem, siquidem ea Matri seu abbatissae fiebat, sed spiritualem, qua ex Patrum praescripto monachi « cogitationes malas cordi suo advenientes, vel mala a se absconse commissa per humilem confessionem » (ut sanctus Pater Benedictus in regulae cap. 7 loquitur) Patri spirituali revelant ac detegunt ad concilium et remedium obtinendum. Sanctus Columbanus, in Poenitent., cap. 1: « Detur confessio ante mensam, ante introitum lectulorum, vel cuicunque fuerit facile dare. » Qui tamen, cap. 29. culpam « sacerdoti fatendam » praescribit. Surio hoc labore; forsan, hoc lacte.

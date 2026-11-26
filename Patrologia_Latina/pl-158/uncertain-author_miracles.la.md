@@ -1,17 +1,17 @@
 ---
-id: pl.158.1446
-sigla: pl.158.miracles
+id: pl.158.1446.la
+work: pl.158.1446
 title: "Miracles"
-work: "Miracles"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 158"
+authority-type: father
+edition: "PL 158"
 columns: "158"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1446.xml)"
 status: current
-anchors: "sigla.reference — {#pl.158.colN}"
+anchors: "migne-column — {#pl.158.colN}"
 ---
 
 # Miracles
@@ -19,20 +19,19 @@ anchors: "sigla.reference — {#pl.158.colN}"
 **Author**: Uncertain author  
 **Series**: PL 158  
 **Columns**: 158  
-
 [158] {#pl.158.158}
 Miracula
 MIRACULA S. ANSELMI(Ex ms. reginae Sueciae eruit MABILLONIUS. Edidit D. MARTÈNE, ampl.Collect . t. VI, col. 983.)
 Cum Patris Anselmi miracula plura ferantur, Ouae per cum Christus specialiter est operatus, Res et apud paucos jam cognita vix habeatur, Ut pateat quanti meriti fuit iste beatus, Quaedam distinxi, quae dignum scribere duxi, Subnectens operis praedicti materiei 1 .
 
 
-[0121A] {#pl.158.0121a}
+[121A] {#pl.158.121a}
 Vir fuit in pago Pontif qui jungitur Augo, Notus divitiis, sed marcidus ulcere carnis, Servis vallatus, sed lepra contaminatus, Actibus ipse bonis insistens quotidianis, Fletibus admistis, precibus cum multiplicatis Christum pulsabat, Dominum sic efflagitabat Quod super allisum dignetur flectere visum, Qui mundando cutem sibi conferat ipse salutem. At qui contritum cor respicit et sibi structum, Ipsius aegroti non defuit anxietati, Imo sibi mira subvenit et indice cura. In somnis igitur quadam sub nocte monetur, Quod si jam fieri sanus velit atque videri, Hinc bene securus surgat Beccum petiturus, Atque monasterii Patrem secretius oret, Omnibus ipse modis magis extorquere laboret, Quod dignetur aquas sibi conferre bibendas, Abluit unde manus dum missae concinit actus. Credulus hic monitis, et factus certior ipsis, Impiger ascendit illuc, sed et illico tendit. Indicat, Anselmo summatim suggerit almo Quae sibi per visum fuerant ostensa supernum. Qui stupet ex verbis primoque repellit acerbis Vocibus, atque monet ne talibus ipse laboret, Non opus esse suum protestans quod petit ipsum, Imo beatorum qui praecessere virorum; Se peccatorem, procul his sed et inferiorem, Quique super tantis his audiri non mereatur Quippe suis culpis poscentibus impediatur. At magis in precibus perstabat homo miserandus. Altius ingeminans, quod ferret opem venerandus, Nec pateretur ea fraudari se medicina, Unde sibi celerem credebat adesse medelam. Vir tandem Domini, clamoribus his stimulatus, Et super afflictum de more suo miseratus, Intrat in ecclesiam, precibus conscendit ad aram, Mane rogaturus pro cura corporis hujus, Vestibus atque sacris indutus, miles ut armis, Concelebrat missam, sed non sine fletibus ipsam. Astat et aegrotus, prosternitur in prece totus, Orans ex imis animi cordisque medullis, Jam sibi promissum compleri coelitus ipsum. Atque mysteriis consummatis sacrosanctis (Mira relaturus sum, mira sed expositurus), Accipit e manibus abbatis aquas sitibundus, Queis degustatis devote, queis magis haustis, Mox optata salus membris infunditur ejus. Nam caro mundatur, nam spurca cutis reparatur, Et sic in laudem praerumpens Omnipotentis, Non minus Anselmum tollebat vocibus altis. Quem compescebat vir sanctus, eumque monebat Ne sibi quid facti velit huic ascribere tanti, Imo Deo soli persolvat munia laudis, A quo procedit totius cura salutis. Talibus instructus, hinc et nimis exhilaratus, Mundus et incolumis redit ad sua pelle novatus.
 
 
-[0122A] {#pl.158.0122a}
+[122A] {#pl.158.122a}
 Tempore quo sanctus curam pastoris agebat, Et super Angligenas primatus jure cluebat, Pluribus ex causis in regni finibus ortis Praecipue regis Guillelmi, sed junioris Impete saevitia cerebri comitante mania, Ecclesias regni qua vexans diripiendo, Non erat ille Deum reverens hominesve furendo. Haec per se quoniam sedare nequibat ad unguem, Exiit e dulci patria Romam petiturus, Consilium domini papae super hoc habiturus, A quo suscipitur nimio praeventus honore Urbis et a tota veneratur nobilitate. Ejus in occursum pompose nam properabat, Praesulis ad tanti famam currens manicabat, Tum quia semotis illuc de partibus orbis Venerat is sancti repetens suffragia Petri, Tum quia notus erat mirandae relligionis, Actibus hinc multo satis expertae rationis. Ast ubi causa sui fuit adventus manifesta, Summo pontifici per eumdem quippe relata, Ex tunc majorem sibi praetendebat honorem, Ut decuit tali personae tam speciali. Nam retinens secum, sibimet facit esse secundum, Actibus in cunctis secretis et manifestis, Ipsius ad laudem quamplurima saepe perorans, Nunc in privato, modo coetu multiplicato, Sic ut multoties verecundaretur in iisdem. Urbis vero situs, quia morbidus haudque salubris Noscitur aestivo sub tempore, quin peregrinis, Ex domini papae consensu consilioque Transiit ad villam quae Sclavia dicitur, in qua Saepe quiescebat, corpus recreando fovebat. Haec quoniam alti constat sita montis in ipso Sanior inde datur, clivique salubris habetur, Nec procul a muris Romanae sistitur urbis. Quo Patris ad jussum remeabat et ipse frequenter, Grandia sed quoties tractabat et ipse patenter. Ipsius at montis homines penuria grandis Conficiebat aquae jam temporis illud ad usque. Quod bene perpendens hujus custodia villae, Insuper et vitam sanctus quam duxerat ille, Et quia plura suis precibus jam commoda multis Praestiterit Christus morborum tabe gravatis, Alloquitur sanctum, precibus circumvenit ipsum, Ut signare locum putei dignetur ibidem, Quod mage conveniens latici decreverit idem, Dicens velle suum fore, si jam forte valeret Id fieri, precibusque juvamen ferre placeret Quod non esset opus descendere vallis ad imum Gurgitis ad lymphas referendas montis in altum. Audiit Anselmus, tandemque precatibus ejus Annuit, et laudat quod disposuisse fatetur: Assumptisque sibi sociis, monachisque duobus, Exiit acturus fuerat quod saepe rogatus. Sed mons sublimis erat arduus et nimis ipse, Desuper et rupes quo mons erat obsitus ipse; Unde videbatur dementia summa probari Quod quis ibi vellet puteum saltem meditari. Attamen antistes, scripti non immemor exstans Quod qui habens fidei quantum sit sperma sinapis, Imperat hinc monti transferri, citoque movebit; Ac tunc ipse fretus spe sicut erat bene suetus, Inspiciendo locum, perlustrat strictius ipsum. Tunc prece praemissa, quae semper erat sibi prompta, Atque genuflexo, crucis exhibito quoque signo, Ter feriens terram lapidi saxoque propinquam, Jussit ut instarent operi puteumque pararent. Non diffidentes, sed in ipso spem statuentes, Qui populo quondam per desertum gradienti Firma de petra produxit aquas sitienti. Perpaucis igitur transactis inde diebus, Ex quo coeperunt in vertice scalpere montis, Fons e vestigio prorumpens cotis, et unda Percutit astantes subito grandique stupore. Hinc pro laetitia mentis cum laudis honore Christum magnificant, sanctumque Dei repetitis Vocibus acclamant, tum facti pro novitate Muneris, et divi tam mira pro novitate. Hoc et habetur ibi pro miro, nam patet omni Cum mons procerus constet modiceque cavatus, Fonte salubris aqua jugis et fit, et ipse repletus. Nam febrientibus haec in potum sumpta medetur, Insuper et variis languoribus apta probatur. Ad Domini laudem quod pertinet indubitanter Talia qui populo dat dona suo miseranter. Praesul et ipse quidem non expers laudis habetur, Cujus amore Deus opus hoc patrasse videtur, Hinc Sclaviae puteus patria vocitatur in omni Praesulis Anselmi puteus de laude perenni.
 
 
-[158] {#pl.158.158}
+[158] {#pl.158.158.2}
 In ms. codice reginae Sueciae exstant hi versus ad calcem Vitae S. Anselmi ab Eadmero conscriptae. Hinc conjicies horum etiam versuum auctorem fuisse praedictum Eadmerum.

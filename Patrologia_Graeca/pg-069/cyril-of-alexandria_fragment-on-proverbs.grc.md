@@ -1,17 +1,17 @@
 ---
-id: pg.069.3480
-sigla: pg.69.fragment-on-proverbs
+id: pg.069.3480.grc
+work: pg.069.3480
 title: "Fragment on Proverbs"
-work: "Fragment on Proverbs"
 creator: "Cyril of Alexandria"
 language: grc
 original-language: yes
-authority-type: patristic
-volume: "PG 69"
+authority-type: father
+edition: "PG 69"
 columns: "1277"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Graeca (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pg/3480.xml)"
 status: current
-anchors: "sigla.reference — {#pg.69.colN}"
+anchors: "migne-column — {#pg.69.colN}"
 ---
 
 # Fragment on Proverbs
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pg.69.colN}"
 **Author**: Cyril of Alexandria  
 **Series**: PG 69  
 **Columns**: 1277  
-
 [1277] {#pg.69.1277}
 
 ### ΕΚ ΤΗΣ ΕΡΜΗΝΕΙΑΣ ΤΟΥ ΑΓΙΟΥ ΚΥΡΙΛΛΟΥ ΕΙΣ ΤΑΣ ΠΑΡΟΙΜΙΑΣ

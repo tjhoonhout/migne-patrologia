@@ -1,17 +1,17 @@
 ---
-id: pl.154.3883
-sigla: pl.154.from-the-miracles-of-st-simeon
+id: pl.154.3883.la
+work: pl.154.3883
 title: "From the Miracles of St. Simeon"
-work: "From the Miracles of St. Simeon"
 creator: "Eberwin of Trier"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 154"
+authority-type: father
+edition: "PL 154"
 columns: "154"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3883.xml)"
 status: current
-anchors: "sigla.reference — {#pl.154.colN}"
+anchors: "migne-column — {#pl.154.colN}"
 ---
 
 # From the Miracles of St. Simeon
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.154.colN}"
 **Author**: Eberwin of Trier  
 **Series**: PL 154  
 **Columns**: 154  
-
 [154] {#pl.154.154}
 Ex miraculis S. Symeonis
 EX MIRACULIS SANCTI SYMEONIS AUCTORE EBERWINO.
@@ -73,5 +72,5 @@ Quidam rusticus Godefridus nomine . . . . .
 Ea tempestate cum Trevirorum civitas tantis polleret miraculis . . . . . Forte erat apud nos de Alemannia monachus, non mediocriter liberalibus institutus disciplinis . . . . .
 
 
-[154] {#pl.154.154}
+[154] {#pl.154.154.2}
 Per ed. leviter ed. I. e. Maii 25. Quo ed. Fortasse Manderen, 4 leucas ab urbe versus euro-africum. [HENSCHEN.]

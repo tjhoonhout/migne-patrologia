@@ -1,17 +1,17 @@
 ---
-id: pl.017.1052
-sigla: pl.17.on-the-conflict-of-vices-and-virtues
+id: pl.017.1052.la
+work: pl.017.1052
 title: "On the Conflict of Vices and Virtues"
-work: "On the Conflict of Vices and Virtues"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 17"
+authority-type: father
+edition: "PL 17"
 columns: "17–1073C"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1052.xml)"
 status: current
-anchors: "sigla.reference — {#pl.17.colN}"
+anchors: "migne-column — {#pl.17.colN}"
 ---
 
 # On the Conflict of Vices and Virtues
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.17.colN}"
 **Author**: Uncertain author  
 **Series**: PL 17  
 **Columns**: 17–1073C  
-
 [17] {#pl.17.17}
 De vitiorum virtutumque conflictu
 LIBER DE VITIORUM VIRTUTUMQUE CONFLICTU, AD SIMPLICIANUM.

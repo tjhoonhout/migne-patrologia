@@ -1,17 +1,17 @@
 ---
-id: pl.160.7165
-sigla: pl.160.on-blasphemy
+id: pl.160.7165.la
+work: pl.160.7165
 title: "On Blasphemy"
-work: "On Blasphemy"
 creator: "Odo of Cambrai"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 160"
+authority-type: father
+edition: "PL 160"
 columns: "160–1118D"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7165.xml)"
 status: current
-anchors: "sigla.reference — {#pl.160.colN}"
+anchors: "migne-column — {#pl.160.colN}"
 ---
 
 # On Blasphemy
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.160.colN}"
 **Author**: Odo of Cambrai  
 **Series**: PL 160  
 **Columns**: 160–1118D  
-
 [160] {#pl.160.160}
 De blasphemia
 DE BLASPHEMIA IN SPIRITUM SANCTUM

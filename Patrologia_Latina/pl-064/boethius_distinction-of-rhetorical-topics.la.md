@@ -1,17 +1,17 @@
 ---
-id: pl.064.3290
-sigla: pl.64.distinction-of-rhetorical-topics
+id: pl.064.3290.la
+work: pl.064.3290
 title: "Distinction of Rhetorical Topics"
-work: "Distinction of Rhetorical Topics"
 creator: "Boethius"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 64"
+authority-type: father
+edition: "PL 64"
 columns: "64"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3290.xml)"
 status: current
-anchors: "sigla.reference — {#pl.64.colN}"
+anchors: "migne-column — {#pl.64.colN}"
 ---
 
 # Distinction of Rhetorical Topics
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.64.colN}"
 **Author**: Boethius  
 **Series**: PL 64  
 **Columns**: 64  
-
 [64] {#pl.64.64}
 Distinctio locorum rhetoricorum
 AN. MANL. SEV. BOETII INCIPIT LOCORUM RHETORICORUM DISTINCTIO.
@@ -42,5 +41,5 @@ AN. MANL. SEV. BOETII INCIPIT LOCORUM RHETORICORUM DISTINCTIO.
 5. Sumuntur vero argumenta non ex contrarietate, sed ex contrario; et non ex similitudine, sed ex simili; ut appareat ex revelatione sumi argumenta, in adjunctis negotio; et ea esse adjuncta negotio, quae sunt ad ipsum de quo agitur negotium affecta. Consecutio vero neque in ipsis inest rebus, neque ex comparatione reperitur; sed rem gestam vel antecedentia consequuntur vel comitantia. Et quoniam facilis eorum locorum est discretio, tractatum huc usque constitui. Explicit.
 
 
-[64] {#pl.64.64}
+[64] {#pl.64.64.2}
 In cod. Mallii, et mox Boecii. Sed rectiorem horum nominum scripturam pono ex antiquissimo Boetii de Consolatione codice Vat. 3363 Confer Cic. Rhet. II, 9 sqq. Deest sine in cod.

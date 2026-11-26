@@ -1,17 +1,17 @@
 ---
-id: pl.040.950
-sigla: pl.40.on-the-good-of-discipline
+id: pl.040.950.la
+work: pl.040.950
 title: "On the Good of Discipline"
-work: "On the Good of Discipline"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 40"
+authority-type: father
+edition: "PL 40"
 columns: "40"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/950.xml)"
 status: current
-anchors: "sigla.reference — {#pl.40.colN}"
+anchors: "migne-column — {#pl.40.colN}"
 ---
 
 # On the Good of Discipline
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.40.colN}"
 **Author**: Uncertain author  
 **Series**: PL 40  
 **Columns**: 40  
-
 [40] {#pl.40.40}
 De bono disciplinae
 SERMO DE BONO DISCIPLINAE.
@@ -77,5 +76,5 @@ CAPUT IX. Quatenus bona sufficiat conscientia.
 In quo loco dicat fortasse aliquis, Sufficit mihi pura conscientia. Quantum ad innocentiam pertinet, tibi soli sufficit: sed providendum est, ne facilitate tua alter peccet, et alienum peccatum in te redundet: juxta illud quod dicit Scriptura, Vae illi per quem scandalum venit (Matth. XVIII, 7) . Quamvis autem pretioso serico corpus vestias, et niveo vellere membra componas, non sine macula diem transigis, si camini ardentis ora contigeris. In omni igitur actu tuo vitam tuam disciplina comitetur. Si vis placere Christo, elabora ut professionem tuam fides adjuvet, fama commendet. Praecedat vos patientia humilitatis socia, assistat pudicitia integritatis magistra: fugiat cupiditas, erubescat ebrietas, luxuria actus suos lugeat, superbia confusa discedat. Quicumque igitur est qui festinat Deum agnoscere, sub hoc disciplinae ordine Christum poterit invenire. Multa quidem erant adhuc, dilectissimi, quae disciplinae ratio suadebat aperire: quae interim putavimus differenda, ne otiosis auribus fastidium pareret longa narratio. Sane ne quid in hoc opere subtraxisse videamur, elaborabimus, ut ea quae religiosis actibus competunt, sequenti tempore disseramus.
 
 
-[40] {#pl.40.40}
+[40] {#pl.40.40.2}
 Ms. Victorinus cum Goldasto, latent. Fragmentum Ms. Colbert. omittit, latronis. Editi, vindicantis. Fragmentum Ms. Colbert., actibus non proscriberet disciplinam: delinquentes enim quos temporalis affligit poena, aeternorum dolorum excruciant tormenta. Alias, conversationis. At, conversio, hic pro vitae religiosae professione accipitur, ut in Regula Bened., capp. 58 et 63.

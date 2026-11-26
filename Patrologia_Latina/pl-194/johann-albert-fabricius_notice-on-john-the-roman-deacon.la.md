@@ -1,17 +1,17 @@
 ---
-id: pl.194.4676
-sigla: pl.194.notice-on-john-the-roman-deacon
+id: pl.194.4676.la
+work: pl.194.4676
 title: "Notice on John the Roman Deacon"
-work: "Notice on John the Roman Deacon"
 creator: "Johann Albert Fabricius"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 194"
+authority-type: father
+edition: "PL 194"
 columns: "194"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4676.xml)"
 status: current
-anchors: "sigla.reference — {#pl.194.colN}"
+anchors: "migne-column — {#pl.194.colN}"
 ---
 
 # Notice on John the Roman Deacon
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.194.colN}"
 **Author**: Johann Albert Fabricius  
 **Series**: PL 194  
 **Columns**: 194  
-
 [194] {#pl.194.194}
 Notitia V
 NOTITIA(FABRIC. Biblioth. med. et inf. Lat., tom. IV, p. 70)

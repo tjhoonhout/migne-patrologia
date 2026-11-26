@@ -1,25 +1,24 @@
 ---
-id: pl.219.3931
-sigla: pl.219.marian-index
+id: pl.219.3931.la
+work: pl.219.3931
 title: "Marian Index"
-work: "Marian Index"
 creator: "The Editors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 219"
-columns: "219–0527"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 219"
+columns: "219–527"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3931.xml)"
 status: current
-anchors: "sigla.reference — {#pl.219.colN}"
+anchors: "migne-column — {#pl.219.colN}"
 ---
 
 # Marian Index
 
 **Author**: The Editors  
 **Series**: PL 219  
-**Columns**: 219–0527  
-
+**Columns**: 219–527  
 [219] {#pl.219.219}
 Index Marianus
 LXXI. INDEX IN MARIANA SS. PATRUM OCCIDENTALIS ECCLESIAE, VEL ELENCHUS OPERUM ET DICTORUM QUAE AD HONOREM ET CULTUM B. MARIAE VIRGINIS IN PATROLOGIA REPERIUNTUR, AB INCUNABILIS RELIGIONIS CHRISTIANAE USQUE AD SAECULUM XIII.
@@ -37,30 +36,30 @@ Ad expeditiorem utilitatem oratorum vel uniuscujusque Christiani qui de B. Virgi
 SECTIO I. Ordo Patrum et auctorum chronologicus.
 
 
-[0495] {#pl.219.0495}
+[495] {#pl.219.495}
 An. chr. 245. Tertullianus. 258. S. Cyprianus. 312. Constantinus imperator. 317. Lactantius. 340. S. Ambrosius Mediolan. 350 S. Eusebius Vercedens. 353. S. Hilarius Pictav. 362. Marius Victorinus Afer. 393. Coelius Sedulius. 400. Sulpicius Severus. 405. Aurelius Prudentius. 407. S. Chromatius. 417. Lucius Dexter. 420. S. Gaudentius. 420. S. Hieronymus. 420. Zacchaeus. 426. Leporius. 430. S. Augustinus Hippon. 430. Cassianus. 431. S. Paulinus Nolan. 440. S. Leo Magnus, papa. 448. S. Germanus Antissiodor. 450. S. Petrus Chrysologus. 470. Claudianus Mamertinus. 492. Gennadius. 518. Vigilius Tapsensis. 533. S. Fulgentius. 547. Facundus. 560. Cassiodorus. 566. S. Nicetas. 580. Eugyppius. 580. Vigilius Tridentinus. 591 S. Leander. 595. S. Gregorius Turonens. 604. S. Gregorius Magnus, papa. 609. Venantius Fortunatus. 636. S. Isidorus Hispal. 640. Ambrosius Autpertus. 646. Taio. 659. S. Eligius. 660. S. Hildephonsus. 703. Missale Mozarabicum. 703. Breviarium Gothicum. 730. Ven. Beda. 784. Paulus diaconus. 798. Isidorus Mercator. 800. Carolus Magnus. 804. S. Paulinus Aquiletens. 804. B. Alcuinus. 840. Agobardus. 853. Haymo Halberstat. 855. Rabanus Maurus. 865. S. Paschasius Radbertus. 868. Ratramnus. 872. Grimaldus. 872. Joannes Scotus. 882. Hincmarus. 888. Anastasius Bibliothec. 908. Remigius monac. 911. Notkerus. 920. Hervaeus. 960. Atto Vercell. 974. Ratherius. 984. Gezo, abbas. 1029. S. Fulbertus. 1031. Robertus, rex. 1045. S Bruno Herbipol. 1048. S. Odilo, abbas. 1072. S. Petrus Damian. 1085. S. Anselmus Lucens. 1086. Udalricus Cluniac. 1091. S. Aldhelmus. 1098. Radbodus II, episc. 1099. Monumenta saeculi XI 1100. Radulphus Ardens. 1104 . Ven. Guibertus. 1107 . Goffridus abbas. 1109. S. Anselmus Cantuar. 1115. S. Ivo, episc. 1119 . Ecbertus abbas. 1124. Arnoldus. 1125. S. Bruno Astensis. 1133 . S. Stephanus Cisterc. 1135 . Ven. Hildebertus. 1135 . S. Marbodus. 1136 . Honorius Augustod. 1138 . Reinerus abbas. 1141 . Gualterus Cluniac. 1142 . Abaelardus. 1142 . Ven. Godefridus. 1142 . Hugo a S. Victore. 1143 . Hugo Farsitus. 1145 . S. Amedeus Lausan. 1147 . Hermannus abbas. 1149 . Arnulphus. 1149 . Ogerius abbas. 1150 . Guido abbas. 1151 . Guerricus abbas. 1152 . Joslenus. 1153 . S. Bernardus Claraeval 1155 . Ernaldus. 1155 . Isaac de Stella, abbas. 1156 . Odo abbas. 1164 . Petrus Lombardus. 1165 Aelredus abbas. 1169 . Gerhohus. 1169 . Wolbero. 1173 . Adamus a S. Victore. 1175 . Godefridus abbas. 1175 . Nicolaus abbas. 1179 . Bandinus Magister. 1180 . Adamus Scotus. 1180 . Petrus Comestor. 1181 . Gualterus a S. Victore. 1183. Petrus Cellensis. 1184. Belethus. 1186 . Philippus de Harveng. 1188 . Henricus cardinalis. 1190 . S. Stephanus a Mureto. 1197 . Petrus Cantor. 1198 . Algrinus cardinalis. 1198 . Garnerius episc. 1199 . Anonymus saeculi XII 1200 . Petrus Blesensis. 1200 . Thomas Cisterc. 1201. S. Martinus Legion. 1202 . Absalo abbas. 1202 . Alanus de Insulis. 1209 . Adamus Perseniae 1212. Helinandus monac. 1215 . Sicardus episc. 1216 . Innocentius III, papa.
 
 ### SECTIO II, HAGIOGRAPHICA, In qua referuntur quaecunque ad vitam B. Mariae spectant.
 
 
-[0496] {#pl.219.0496}
+[496] {#pl.219.496}
 SECTIO II, HAGIOGRAPHICA, In qua referuntur quaecunque ad vitam B. Mariae spectant.
 
 
-[0495] {#pl.219.0495}
+[495] {#pl.219.495.2}
 B. Virgo Maria Deipara ex lumbis Abrahae exiit, S. Gregorius Magnus, LXXVI, 1245.--Ex regali et libera prosapia processit, B. Alcuinus, C, 450, 456.--Ex semine David, S. Paschasius Radbertus, XCIII, 94 , 95 ; Alanus de Insulis, CCX, 226 .--De patre Joachimo et Anna nata est, secundum traditionem quae ante S. Hieronymum pervulgata, undique per orbem diffusa est, S. Hieronymus, XXIII; Petrus Lombardus, CXCII, pass.--Prima virginitatis votum fecit, S. Anselmus, CLIX, 217; Adamus Scotus, CXCVIII, 185 ; Philippus de Harveng., CCIII, 107 .--Maria cur desponsata viro, S. Bernardus, CLXXXIII, 740 .--Rationes quibus Josepho viro justo desponsata sit. S. Bruno Astens., CLXV, 6 et seqq. --Mariae integritatis custos et testis Joseph, S. Bernardus, CLXXXIII, 764 .--Ab initio Gabriel angelo fuit commendata, S. Bernardus CLXXXIII, 636 .--Angelus salutat et alloquitur Mariam, Claudianus Mamertus, I., 279 ; S. Anselmus, CLIX, 230.--Maria Deum et hominem concipit, S. Leo Magnus, LV, 153 .--Visitat Elisabeth, S. Anselmus, CLIX, 230.--Virgo peperit, S. Leo Magnus, LV, 153 .--Purificatur, etsi non obnoxia, S. Bernardus, CLXXIII, 764.--Matrem non agnoscendo quid Christus significaret, S. Gregorius Magnus, LXXVI, 1086 ; S. Bernardus, CLXXXIII, 1136 .--Mariae praesentia ad nuptias quid moraliter significet, et quid ejus querela ad Jesum de defectu vini, Adamus Scotus. CXCVIII, 209 , 210 .--Mariae dolor in passione Filii sui, S. Bernardus, CLXXXIII, 610 ; Thomas Cisterc., CCVI, 71 .--Maria martyr fuit et virgo, S. Bernardus, CLXXXIII, 1031 ; Philippus de Harveng, CCIII, 60 .--Mariae triplex languor, timoris, doloris et amoris, S. Bernardus, CLXXXIII, 1031 .--B. Maria commendatur a Christo Joanni discipulo, S. Hieronymus, XX, 783 ; S. Gregorius Turon., LXXI, 475 ; S. Bernardus, CLXXXIII, 781 .--Christus cur Matrem potius in cruce agnovisse videatur. S. Bernardus, CLXXXIII, 1035 .--Maria cur ad ungendum corpus Christi non venerit, S. Bernardus, CLXXXIII, 429 .--B. Maria, post Christi ascensionem, praesidet collegio apostolorum, et nihil grave sine ejus consilio gerunt apostoli, Luc. Flav. Dexter, XXXI, 91 .--Maria multos retro annos a morte Christi vixit, Philippus de Harveng, CIII, 151.--Et dum vixerit a fidelibus undique confluentibus visitatur, Luc. Flav. Dexter, XXXI. 91 .--Mariae quies post labores, S. Bernardus, CLXXXIII, 1033 .--Mariae obitus, S. Amedeus Lausan, CLXXXVIII, 1336.--Ad ejus mortem congregantur apostoli, S. Gregorius Turon., LXXI, 724 .--Maria in valle Josaphat commorata et sepulta, S. Bernardus, CLXXXIII, 1031 .--Et illius sepulcrum hic visum est, Godefridus, CLV, 1439 .--Mariae assumptionis gloria, S. Bernardus, CLXXXIII, 764 .--Illius corpus in coelis, Philippus de Harveng, CIII, 151.--In paradiso locatur a Christo, S. Gregorius Turon., LXXI, 475 .--Maria exaltatur ad Filii dexteram, S. Amedeus, CLXXXVIII, 1336.--Maria quater tantum locuta legitur, S. Bernardus, CLXXXIII, 730 .--Historia nativitatis laudabilisque conversationis B. et intactae Dei Genitricis, Hrotsuitha, CXXXVII,. 1065--Mariae vita non solum contemplativa sed activa fuit, Isaac abb., CXCIV, 1808 .--Officia Mariae et Marthae implevit, S. Bernardus, CLXXXIII, 1036 .--B. Mariae inclyta vita totas illustrat Ecclesias, S. Anselmus, CLX, 1119.
 
 ### SECTIO III, DOGMATICA, In qua enumerantur Patres qui maternitatem simul et virginitatem B. Mariae Deiparae docuerunt et asseruerunt.
 
 
-[0496] {#pl.219.0496}
+[496] {#pl.219.496.2}
 SECTIO III, DOGMATICA, In qua enumerantur Patres qui maternitatem simul et virginitatem B. Mariae Deiparae docuerunt et asseruerunt.
 B. Mariam vere matrem Dei fuisse, et simul intemeratam et immaculatam permansisse virginem asserunt, Tertullianus, I, 39; II, 19 --Lactantius, VI, 1050 .--Victorinus Afer, VIII, 80 .--Constantinus imper., VIII, 432 .--S. Hilarius Pictav., IX, X, 118 et passim.--S. Eusebius Vercell., XII.--Jul. Firm. Maternus, XII.--S. Ambrosius Mediol, XV, 729.--S. Gaudentius, XX, 281 .--Zachaeus Christ., XX, 1078 .--S. Hieronymus, XXI, XXII, passim.--Leporius presbyt., XXXI, 1225 .--S. Augustinus, XXXVII, 1012, 1018; XXXVIII, 348 .--Claudius Mamertinus, L, v. 149 .--S. Petrus Chrysologus, LII, 58 .--S. Nicetas, LII, 864 .--S. Leo Magnus, papa, LV, 153 .--S. Maximus Taurin., LVII, 43--Gennadius, LVIII, 37 , 164 .--Aurel. Prudentius, LIX, 453.--Vigilius Taps., LXII, 32 .--Coelius Sedulius, LXIII, v. 11 et seqq. --S. Fulgentius, LXV, 508 .--Facundus, LXVII, 527 .--Taius, LXXX, 776 .--S. Isidorus Hispal., LXXXIII, 1229 .--Missale Mozarabicum, LXXXV.--Paulus diaconus XCV, 1162 .--S. Hildephonsus, XCVI, 207 .--Haymo Halberstad., XCVIII, 378 .--B. Alcuinus, C, 731 , 847 .--Rabanus Maurus, CVII, 752 .--S. Paschasius Radbertus, CXX, 103 , 104 --Ratramnus, CXXI, 189 .--Hincmarus, CXXV, 347 .--Isidorus Mercator, CXXX, 76 .--Remigius monac., CXXXI, 886 --Ratherius, CXXXVI, 769.--Gezo, abbas, CXXXVII, 381 .--S. Odilo, CXLIII, 639 .--S. Anselmus, CLVIII, 455.--Ven. Hildebertus, CLXXI, 214 .--Hugo de S. Victore, CLXXVII, 321 .--Abaelardus, CLXXXVIII, 1428.--S. Bernardus, CLXXXII, passim.--Guerricus abb., CLXXXV, 120 .--Joslenus, CLXXXVI, 1484 .--Gerhohus, CXCIV, 1143 .--Ernaldus abb., CXCIX, 1617.--Petrus Blesensis, CCVII, 841 .--Plurimi etiam alii quos videsis in Patrologia.
 
 ### SECTIO IV, Referens syntagma dictorum et rerum quae ad Immaculatam B. Mariae Virginis Conceptionem pertinent.
 
 
-[0497] {#pl.219.0497}
+[497] {#pl.219.497}
 SECTIO IV, Referens syntagma dictorum et rerum quae ad Immaculatam B. Mariae Virginis Conceptionem pertinent.
 Quamvis in quibusdam hujus Indicis sectionibus, varia de Conceptione Immaculata B. Mariae annotaverimus, haec sequentia ponenda etiam censuimus, propter honorem S. Matris Dei, fidelium aedificationem, et graves hujus temporis instantias; ideo:
 I. Dictorum.--Conceptionem B. Mariae immaculatam asseruerunt, S. Ambrosius, XV, 629, 827.--S. Augustinus, XXXVII, 1830; XLIV, 420 .--S. Isidorus Hispal., LXXXIII, 1229 .--Breviarium Gothicum, LXXXVI, 282 .--Ven. Hildebertus, CLXXI, 538 .--Honorius Augustod., CLXXII, 489 .--S. Bernardus, CLXXXV, 640 , 731 , 1032 .--Bandinus Magister, CXCII, 819 .--Arnulphus, CCI, 168.--Philippus de Harveng, CCIII, 121 .--S. Martinus Legion., CCVIII, 93 .--Alanus de Insulis, CCX, 146 .--Adamus Perseniae, CCXI, 759 .
@@ -73,7 +72,7 @@ Conceptio B. Mariae divina est, sancta, sacratissima, proindeque cultu veneranda
 B. Maria est Mater Dei; inde, omni genere donorum et gratiarum copia locupletavit eam Deus, et praerogativa Conceptionis Immaculatae non potest sejungi: sic S. Ambrosius, Comment. in Luc., XVI; S. Petrus Chrysolog., sermon., LII; Ven., Beda, XCIV; S. Hildephonsus, XCVI; Arnoldus Carnot., CXXXIX; S. Anselmus, Hymn., CLIX; Eadmerus, De excell. B. Mariae, CLIX; Rupertus abb., CLXIX; S. Bernardus Claraeval., Homil., CLXXXIV; Petrus Cellens., Sermon., CCII.
 
 
-[0498] {#pl.219.0498}
+[498] {#pl.219.498}
 B. Mariam semper a peccatoribus segregatam fuisse et ab omni peccati naevo praeservatam, fides communis fuit Ecclesiae: S. Ambrosius, Serm. XXII, XVI; S. Augustinus, De nuptiis, XXXIX; S. Petrus Chrysolog., Serm. de S. Anna, LII; Paulus diac., in Isaii, XCV; S. Hildephonsus, Serm. in Assumpt., XCVI; S. Anselmus, in Psalt., CLIX; S. Bernardus Claraeval., Serm. de Assumpt., CLXXXIV; Adamus Persen., ex S. Ephrem, ex S. Joan. Damascen., ex Basilio Seleuc., ex Menaeis, CCXI.
 B. Maria a protoparentibus secernitur, sic: Coelius Sedulius, XIX; S. Augustinus, De nupt., XXXIX; S. Maximus Taurin., Serm., LVII; Prudentius, Hymn., LX; Arator, LXVIII; Hermannus Contract., De Incarn., CXLIII; Adamus Persen., ex Joan. Chrysostom., ex S. Basilio, ex S. Gregorio Nazianz., ex S. Justino, ex Menaeis, CCXI.
 B. Maria Deo comparatur, in eo quod ad puritatem sanctitatemque pertinet; ita Lactantius, De divin. Instit., VI; S. Petrus Damian. serm. II, CXLV; S. Anselmus, De Concept. B. Mariae, CLIX; Ven. Gerhohus, in Psal. XVIII, CXCIII.
@@ -87,7 +86,7 @@ Formulae loquendi de labe originali excludunt absolute B. Mariam. 1o Quoad effec
 2o Diaboli astu in mortem incidere; morsu laedi; legi diabolicae subjici: praecepti divini oblivisci, nunquam pertinent ad B. Mariam: sic Tertullianus. De testim. animae, II; S. Cyprianus, De opere et eleemos, IV; S. Hilarius Pictav., in Psal. CXXII, X; S. Ambrosius, in Psal. XLVIII, XIV; S. Hieronymus, in lib. Reg., XXIV; Adamus Persen., ex S. Basilio, ex S. Gregor. Nazianz, CCXI.
 
 
-[0499] {#pl.219.0499}
+[499] {#pl.219.499}
 3o Peccatum in hunc mundum intravit, non spectat B. Virginem Mariam: sic Tertullianus, De cultu femin., I; S. Optatus Milevit., XI; in Adamo Persen. S Irenaeus, S. Basilius, CCXI.
 4o Cum peccatum originale sit antiqua impietas, vitium ingenitae infirmitatis, naturae illuvies, etc., non pertinet ad B. Virginem: sic Arnobius, Advers. gentes, V; S. Hilarius Pictav., in Psal. CXXII, X; S. Ambrosius, in Apolog. David, XV; S. Hieronymus, in Ezechiel., XXV; S. Prosper, De vocat. gent., LI; Aurel. Prudentius, in Apotheos., LX; Petrus diacon., De Incarnat., LXV; S. Ignatius, in Adamo Persen., CCXI.
 5o B. Maria nunquam dici potest ejecta de paradiso, privata honore cum protoparentibus, addicta morti, lethifero vulnere occisa, condemnata unquam divinitus, maledicto implicata, etc.: sic Tertullianus, De testim. animae, II; S. Cyprianus, Epist. ad Fidum, IV; S. Ambrosius, contra Julian., XVI; S. Hieronymus, in Osee, XXV; Orosius, Apolog. De lib. arbitr., XXXI; S. Prosper, Carmen de ingrat., LI; S. Gregorius Magnus, Homil. in Evang., LXXVI; et in Adamo Persen., S. Athanasius, S. Basilius, S. Gregorius Nazianz., CCXI.
@@ -100,7 +99,7 @@ SECTIO V, APOLOGETICA, In qua referuntur quaecunque dixere Patres pro defensione
 Adversus eos qui negant B. Mariam perseverasse Virginem, S. Ambrosius, XV, 289; S. Hieronymus, XXXIII, 183 ; S Leo Magnus, LVI, 260 ; S. Hildephons.; XCVI, 429 ; Rabanus Maurus, CVII, 752 ; Hincmarus, CXXV, 679 ; S Bernardus, CLXXXIII, 735 .--Adversus Valentinianum et alios, quod Christus corpus coeleste non sumpserit, et quod B. Maria non fuerit Mater tantum nuncupativa, sed vera, Joan Cassianus, L, 111 et passim; S. Vincentius Lirinens, citatus in tom. L, 910 ; Vigilius Tapsensis, LXII, 32 ; S. Fulgentius, LXV. 293 ; Facundus, LXVII, 529; S. Paulin, XCIX, 366 ; B. Alcuinus, C, 847 ; S. Paschasius Radbertus, CXX, 729.--Adversus eos qui negant Christum natum de Maria Virgine asseritur integra fide credendum, S. Aug., XL, 186 , 251 ; XLII, 1122 ; S. Isidor. Hispalensis, LXXXIII, 1240 ; Ratramnus, CXXI, 609 ; Ven. Guibertus, CLVI, 489 .--De murmure contra Mariam, B. Algrinus, CLXXXVIII, 44 .
 
 
-[0500] {#pl.219.0500}
+[500] {#pl.219.500}
 Praeter haec, varia Scripturae sacrae testimonia praerogativas B. Mariae stabiliunt et probant, sic:
 1o Oraculum divinum Genesis: Ipsa conteret caput tuum, etc.; Tertullianus, De carne Christi, II; S. Cyprianus, De Nativitate, IV; Lactantius, De divin instit., VI; S. Zeno, XI, S. Ambrosius, XV; Cael. Sedulius, XIX; S. Augustin., De civitate Dei, XLVI; S. Petrus Chrysologus, LII; S. Leo Magnus, LIV; S. Maximus Taurin., LVII; Aurel. Prudent., LX; Claudius Marius Victor, LXI; Primasius ep., LXVIII; S. Gregorius Magnus, LXXVI; S Ansbertus, LXXX; S. Isidorus Hispal., LXXXIII; Venant. Fortunat., LXXXVIII; Ven. Beda, XCIII; S. Agobardus, CIV; Jonas Aurelian., CVI; Walafridus Strab., CXIII; Remig. Antissiod., CXXXI; S. Fulbertus Carnot., CXLI; S. Odo Cluniac., CXLII; Hermannus Contractus, Orat. ad Virg. Mariam, CXLIII; S. Petrus Damian., CXLV; Humbertus cardin, CXLIII; S. Bruno Carthus, CLII; S. Anselmus Cantuar, CLVIII; S. Hildebertus Cenoman., CLXXI; Rupertus abbas, CLXVIII; Hermannus Tornac., CLXXX; S Bernardus, CLXXXIV; S. Amedeus Lausan., CLXXXVIII; Hugo Rothomag., CXCII; Petrus Cellens., CCII; Petrus Blesens., CCVII; Adamus Persen., ex Gregorio Nyssen., ex S. Justino, ex Origene, ex Basilio Seleuciens, ex S. Andrea Cretens., ex S. Chrysostomo, ex S. Proclo, ex S. Germano, ex Leone imper., CCXI; Anonymus saeculi XII, CCXIII.
 2o Vaticinium Isaiae: Virga surget de radice Jesse, etc., probat puritatem B. Mariae quae nullo fuit naevo infecta peccati, vel originalis vel actualis; sic Tertullianus, De carne Christi, II; Novatianus presbyt., III; S. Ambrosius, De benedict. patriarch., XVI; S. Hieronymus, In Isai., XXIV; S. Augustinus, XL; S. Maximus Taurin., LVII; Paulus diacon., LXV; S. Isidorus Hispal., LXXXIII; Venant. Fortunatus, LXXXVIII; S. Ambrosius Autpert., LXXXIX; S. Hildephonsus, XCVI: Etherius et Beatus, adversus Elipandum, XCVI; Rabanus Maurus, CIX; S. Petrus Damian., CXLV; Radulphus Ardens, CLV; S. Bruno Astens., CLXIV; S Hildebertus Cenoman., CLXXI; Honorius Augustod., in Sigillo, CLXXII; Hugo de S. Victore, CLXXVI; S. Bernardus, CLXXXIV; S. Amedeus Lausan., CLXXXVIII; Richardus de S. Victore, CXCVI; Adamus Persen., Epist., et ex S. Justino, ex Leone imper., ex Menaeis, CCXI; Innocentius III, Encom. B. Mariae. CCXVII.
@@ -109,7 +108,7 @@ Praeter haec, varia Scripturae sacrae testimonia praerogativas B. Mariae stabili
 5o Hanc sententiam: Pulvis es, et in pulverem reverteris, nescivit B. Mariae corpus incorruptum; sic censuerunt S. Augustinus, De Assumptione, Serm., XXXVIII; Sacramentarium Gelasianum, LIX; Sacramentarium Gregorianum, LXXVIII; S. Autpertus, episc., LXXX; Missale Mozarabic., LXXXV; Breviarium Gothic, LXXXVI; S. Hildephonsus, de Assumpt., XCVI; concilium Moguntinum, monumentis saeculi X; Paschalis I, papa, CII; Leo IV, papa, CXV; Hincmarus Rhemens., Carmen dogmat., CXXVI; Atto Vercell., CXXXIV; S. Fulbertus Carnot., CXLI; S. Odilo Cluniac, CXIII.; S. Petrus Damian., CXLV; S. Hildebertus Cenoman. CLXXI; Hugo de S. Victore, CLXXVI; S Bernardus, CLXXXIV; S. Amodeus Lausan., CLXXXVIII, Eckbertus abb., CXCV; Petrus Blesens., CCVII; Adamus Persen., ex Modesto Hierosol., ex S. Germano, ex S. Joan Damasceno, ex S. Andrea Cretens., ex Manuele Paleol. imp., ex S. Epiphanio, CCXI; Sicardus, Mitrale, CCXIII.
 
 
-[0501] {#pl.219.0501}
+[501] {#pl.219.501}
 Tandem plurimi Patres asserunt nullam de B. Maria fieri quaestionem, cum de peccatis agatur; sic Coel. Sedulius, Carm. pasch., XIX; S. Aug., XLII; S. Isid. Hispal. LXXXIV; Humbertus cardin., CXLIII; S. Bernardus, CLXXXIV; Guatterus a S. Victore, adversus Abaelard, etc. CXCIX; Innocentius III, Serm. CCXVII; et fere omnes synodi in Patrologiae decursu notatae.
 
 ### SECTIO VI, PARAENETICA. Referens, ordine chronologico, omnes Patres et Scriptores qui de beata Maria Virgine sermones vel homilias composuere.
@@ -143,7 +142,7 @@ Godefridus abb., Homilias in Purificatione in festo Assumptionis, in vigilia Ass
 Hugo de S. Victore, Sermon. in Nativitate, in Annuntiatione, in festivitate; Sermo, IV, in Assumptione; Sermon. IV, in Purificatione, et in festo B. Mariae, CLXXVII, 907 - 1060 .
 
 
-[0502] {#pl.219.0502}
+[502] {#pl.219.502}
 Abaelardus, Sermon in Annuntiatione, in Assumptione, in festo Purificationis B. Mariae, CLXXVIII, 379 , 417 , 539 .
 S. Bernardus Claraevall., Sermones et Homiliae de festis et laudibus B. Mariae, CLXXXIV, CLXXV, passim.
 Ogerius abb., Panegyricus de B. Virgine Maria, Sermon. in Assumptione B. Mariae, et de Maria, CLXXXIV, 1004 - 1013 .
@@ -172,7 +171,7 @@ Quamvis unicum revera sit et praeclarissimum Deiparae nomen MARIA, attamen cum h
 Nomina et elogia B. Virginis, quae non exigno labore collegimus, juxta verborum ordinem alphabeticum disposuimus ad commodiorem Lectoris usum, nullumque affertur nomen quin indicetur locorum fons, unde illud haustum sit; attamen propter multiplicem frequentiam earumdem vocum et appellationum, tomum et opera uniuscujusque doctoris indicare solummodo censuimus, absque numero paginae; quae opera percurrendo, voces facile Lector reperiet. Quamvis autem, ut vides, benigne Lector tot et tanta sint nomina et elogia SS. Virginis in hoc Indice adducta, scias tamen ea esse minimam partem eorum quae producere potuissemus, si temporis ac operis major adfuisset commoditas. In votis omnibus nunc superest ut eadem synopsi, non solum reliqua Patrum Latinorum traditio a saeculo XIII et deinceps fideliter consignetur, verum etiam ut innumerabilia et tam praeclara S. Caesarius. De mirabili eorum Roseto colligantur. His dictis laudationum seriem porrigimus.
 
 
-[0503] {#pl.219.0503}
+[503] {#pl.219.503}
 Abies quae in altum proeminet. S. Isidorus Hispal., Sermon., LXXXII.
 Ablutio congregationum sanctarum. Adamus Persen., Mariale, CCXI.
 Absorptrix mentium. S. Anselmus Cantuar., Sermon., CLVIII.
@@ -216,7 +215,7 @@ Arbor. S. Cyprianus, Serm. de Nativ. Christi, IV; S. Bruno Carthus., Serm., LIII
 Arca Dei, Noe, etc. S. Hildephonsus, Serm., XCVI; S. Petrus Damian., Hymn., CXLV; S. Anselmus Cantuar, Hymn., CLIX; Hugo de S. Victore, De Laudib. Mariae, CLXXVI; S. Bernardus, Serm., CLXXXIII; Idem, Antiph. Rhythm., CLXXXIV; Richardus a S. Victore, In Cantic., CXCVI; Petrus Cellens., Serm., CCII; Garnerius, Serm. et De arca spirit., CCV; Adamus Persen., Mariale, CCXI.
 
 
-[0504] {#pl.219.0504}
+[504] {#pl.219.504}
 Arcus coelestis. B. Algrinus cardin., Comment. in Cantic., CCVI.
 Areola Dei. S Bernardus, Deprecation., CLXXXIV.
 Arrha redemptionis nostrae. Absalon abb., Sermon., CCXI.
@@ -254,7 +253,7 @@ Cathedra summi Regis. Adamus Persen., Fragm. Marial., CCXI.
 Causa plenitudinis Incarnationis. S. Hildephonsus, De virginit., XCVI.
 
 
-[0505] {#pl.219.0505}
+[505] {#pl.219.505}
 Causa reconciliationis. S. Anselmus Cantuar., Orat., CLVIII.
 Causa salutis nostro post Deum. S. Odilo, Serm., CXLII.
 Cedrus exaltata, Honorius Augustod., in Sigil., CLXXII; Hugo de S. Victore, Serm., CLXXV; Richardus a S. Victore, Serm., CXCVI.
@@ -297,7 +296,7 @@ Cypressus exaltata. Hugo de S. Victore, Serm., CLXXV; S. Bernardus, Serm., CLXXX
 Daemonibus terribilis S. Petrus Damian., CXLV; Ven. Guibertus, CLVI; S. Bernardus, Serm., CLXXXIII; S. Amedeus Lausan., Homil., CLXXXVIII; Adamus Persen., Serm., CCXI.
 
 
-[0506] {#pl.219.0506}
+[506] {#pl.219.506}
 Damnatrix mortis. Goffridus abb., Orat., CLVII.
 Datrix vitae. S. Anselmus, Orat., CLVIII; Adamus Persen., Fragm. Marial., CCXI.
 Dea misericordiae S. Leo Magnus, Serm., LXVIII; Adamus Persen., Fragm. Marial., CCXI.
@@ -343,7 +342,7 @@ Excultrix vitae activae. Honorius Augustod., in Sigil., CLXXII.
 Excusatrix culparum. Adamus Persen., Serm. CCXI.
 
 
-[0507] {#pl.219.0507}
+[507] {#pl.219.507}
 Exemplar Ecclesiae. S. Rupertus abb., De operib., CLXIX.
 Exemplar humilitatis. Petrus Blesens., Serm., CCVII.
 Exemplar justitiae. Guerricus, Serm. IV, CLXXXVIII.
@@ -393,7 +392,7 @@ Flos virginitatis, virginum. S. Bernardus, Serm., CLXXXIII; Philippus de Harveng
 Flumen bonitatis, sordes purificans. S. Bernardus, Serm., CLXXXIII.
 
 
-[0508] {#pl.219.0508}
+[508] {#pl.219.508}
 Fluvius clementiae. S. Anselmus Lucens., super Salve, CXLIX.
 Fluvius vitae inexhaustus. Adamus Persen., Mariale, CCXI.
 Fons bonorum omnium. S. Bernardus, Serm., CLXXXIII.
@@ -445,7 +444,7 @@ Herba fullonum ad immundos. Petrus Cellens., Serm., CCII.
 Hesperus peccatorum. Adamus Persen., Mariale, CCXI.
 
 
-[0509] {#pl.219.0509}
+[509] {#pl.219.509}
 Holocaustum Deo acceptissimum. S. Hildephonsus, Serm., XCVI; S. Amedeus Lausan., Homil, CLXXXVIII; Philippus de Harveng, in Cantic., CCIII.
 Honor poli. Venant. Fortunatus, De laud. B. Mariae, LXXXVIII.
 Honor virginum, naturae. Radulphus Ardens, Homil., CLV; Petrus Blesens, Serm., CCVII.
@@ -498,7 +497,7 @@ Integritas virginalis. S. Petrus Dam., Serm. I, CXLV.
 Integritas sanctimoniae. Arnoldus Carnot., Tract. de B. Maria, CXXXIX.
 
 
-[0510] {#pl.219.0510}
+[510] {#pl.219.510}
 Interemptrix haereseon. S. Hieronymus, Serm. de Assumpt., XXX.
 Interitus mortis et inferni. Adamus Persen., Mariale, CCXI.
 Interpellatrix nostra. S. Anselmus, Cantuar., Orat., CLVIII.
@@ -547,7 +546,7 @@ Liquatrix peccatorum. S. Anselmus Lucens., super Ave Maria, CXLIX
 Locus sanctificationis, voluptatis Dei. S. Petrus Damian., Serm., CXLV; Rupertus, in Cantic., CLXIX.
 
 
-[0511] {#pl.219.0511}
+[511] {#pl.219.511}
 Lucerna aurea. Adamus Persen., Mariale, CCXI.
 Lucifer occasum nesciens. S. Hildephonsus, Serm. de Assumpt., XCVI.
 Luctatrix contra vitia. Radulp. Ardens, Homil. I, CLV.
@@ -593,7 +592,7 @@ Medela nostra unica. Venant. Fortunatus, De Laud. Mariae, LXXXVIII.
 Mediatrix nostra. S. Anselmus Cantuar., De excellent. Virg. Mariae, CLIX; Guerricus abb., Serm. in Assumpt., CLXXXVIII; Philippus de Harveng, In Cantic., CCIII; B. Algrinus, In Cantic., CCVI; Adamus Persen., Serm. in Assumpt., CCXI
 
 
-[0512] {#pl.219.0512}
+[512] {#pl.219.512}
 Medica miseriae humanae, S. Anselmus Lucens, Super Salve, CXLIX; Ven. Guibertus, CLVI; Adamus Scotus, CXCVIII; S. Bernardus, CLXXXIII; Adamus Persen., CCXI.
 Medicina nostra. Adamus Persen., Serm. in Annunt, CCXI.
 Meditatrix spiritualium. Honorius Augustod. In Sigillo, CLXXII.
@@ -639,7 +638,7 @@ Nidus Dei. Adamus Persen., Mariale, CCXI.
 Nitor orbis. Venant. Fortunatus, De Laud. B. Mariae. LXXXVIII; S. Petrus Damian., Carm. de Assumpt., CXLV.
 
 
-[0513] {#pl.219.0513}
+[513] {#pl.219.513}
 Nix nive candidior. S. Bernardus, Super Salve, CLXXXIV; Adamus Persen., Mariale, CCXI.
 Nobilitas populi Christiani. S. Bruno Carthus., Serm., CLIII; S. Anselmus Cantuar., Meditat., CLVIII.
 Nomen dulce spirans. S. Bernardus, Super Ave Maria, CLXXXIX.
@@ -689,7 +688,7 @@ Ornamentum. Adamus Persen., Mariale, CCXI.
 Ornatus paradisi. Venant. Fortunatus, Eleg. in Laud. B. Mariae, LXXXVIII.
 
 
-[0514] {#pl.219.0514}
+[514] {#pl.219.514}
 Ortus solis. S. Petrus Damian., Carm. de Assumpt., CXLV.
 Ostiaria paradisi. Adamus Persen., Mariale, CCXI.
 Ostium coeli, salutis. S. Rupertus abb., In Cantic., CLXVIII; S. Bernardus, Super Salve, CLXXXIV.
@@ -732,7 +731,7 @@ Portio plebis Christianae. Guibertus Ven., Rhythm., CLVI; S. Rupertus abb., In A
 Portus in naufragio. S. Augustinus, XXXVIII; S. Anselmus Cantuar., Orat., CLVIII; S. Rupertus abb., CLXX; Honorius Augustod., CLXXII; S. Bernardus, Sup. Salve, CLXXXIV, et CLXXXV; Petrus Cellens., Serm. 6, CCII; Adamus Persen., Mariale, CCXI.
 
 
-[0515] {#pl.219.0515}
+[515] {#pl.219.515}
 Possessio Dei S. Hildephonsus, De virgin. B. Mariae, XCVI.
 Potestas consummata. S. Bernardus, Serm., CLXXXIII.
 Praeconium libertatis. Adamus Persen., Mariale, CCXI.
@@ -778,7 +777,7 @@ Ratis mundi. Adamus Persen., Mariale, CCXI.
 Receptaculum divinitatis. S. Anselmus, Homil. de Concept., CLIX
 
 
-[0516] {#pl.219.0516}
+[516] {#pl.219.516}
 Receptaculum gratiae. Adamus Persen., Mariale, CCXI.
 Receptaculum securum. S. Rupertus, In Cantic. CLXVIII.
 Reclinatorium aureum. S. Petrus Damian., Serm., CXLV.
@@ -826,7 +825,7 @@ Restauratio feminarum. S. Augustinus, Serm. II, XLII; S. Fulgentius, De laud. B.
 Restauratrix angelorum. Richardus a S. Victore, In Cantic., CXCVI.
 
 
-[0517] {#pl.219.0517}
+[517] {#pl.219.517}
 Restauratrix vitae. S Eleutherius, Serm. in Nativit., LXV
 Revocatio errantium, exsulum. Adamus Persen., Mariale, CCXI.
 Revocatrix desperatorum. S. Anselmus Cantuar., CLVIII.
@@ -874,7 +873,7 @@ Sedatrix seditionum. S. Bernardus, Super Ave Maria, CLXXXIV.
 Sedes Dei, sapientiae. S. Anselmus Cantuar., Super Salve, CLVIII; Rupertus abb., In Matth., CLXVIII; Adamus Persen., Mariale, CCXI.
 
 
-[0518] {#pl.219.0518}
+[518] {#pl.219.518}
 Semita ad coelum. Alanus de Insulis, Anticlaud., CCX; Adamus Persen., Mariale, CCXI.
 Sidus illuminans noctem. S. Anselmus Cantuar., Meditat., CLVIII.
 Sidus mundi. S. Bernardus, De laud. B. Mariae, CLXXXIV.
@@ -927,7 +926,7 @@ Spes virtutis et salutis. Adamus Persen., Mariale, CCXI.
 Spiritus Christianorum. S. Anselmus Cantuar., In passion., Dom., CLVIII.
 
 
-[0519] {#pl.219.0519}
+[519] {#pl.219.519}
 Spiritus unus cum Deo. S. Amedeus Lausan., Homil., 8, CLXXXVIII.
 Splendor angelorum, animarum. S. Anselmus Cantuar., Hymn., CLIX.
 Splendor Ecclesiae Adamus Persen., Mariale, CCXI.
@@ -972,7 +971,7 @@ Thalamus sanctitatis. S. Odilo. De Assumpt., CXXXII. S. Rupertus, de divin. offi
 Thesauraria gratiarum. Adamus Persen, Mariale, CCXI.
 
 
-[0520] {#pl.219.0520}
+[520] {#pl.219.520}
 Thesaurus sanctitatis. S. Anselmus Lucens., Super Salve, CXLIX.
 Thronus Dei. Venant. Fortunatus, Eleg. in Laud. B. Mariae, LXXXVIII; S. Augustinus, De Assumpt., XLII.
 Thronus excelsus. Adamus Persen., Mariale, CCXI.
@@ -1026,7 +1025,7 @@ Venia peccatorum. S. Petrus Damian., Serm., CXLV.
 Venustas naturae humanae. Adamus Persen., Mariale, CCXI.
 
 
-[0521] {#pl.219.0521}
+[521] {#pl.219.521}
 Ver gratiae. Adamus Persen., Mariale, CCXI.
 Vernacula Spiritus sancti. S. Aldhelmus, De Laud. B. Mariae, LXXXIX.
 Vernula quietis. Philippus de Harveng, In Cantic., CCIII.
@@ -1073,7 +1072,7 @@ Vita mundi. S. Bernardus, Super Salve, CLXXXIV.
 Vitis abundans, evangelica, etc. Petrus Cellens., Serm 6, CCII; Adamus Persen., Mariale, CCXI.
 
 
-[0522] {#pl.219.0522}
+[522] {#pl.219.522}
 Vivificatrix nostra. S. Bernardus, Homil. 2, CLXXXIV; Adamus Persen., Mariale, CCXI.
 Voluptas Dei. S. Rupertus abb., In Cantic., CLXVIII.
 Voluptas paradisi. Adamus Persen., Mariale, CCXI.
@@ -1100,7 +1099,7 @@ Perseverantia B. Mariae Virginis S. Gregorius Turon., CLXXI, 595 ; Ven. Guibertu
 Silentium et pulchritudo interior B. Virginis Mariae. S. Ambrosius, XV, 745; S. Hildephonsus, XCVI, 285 , Ven. Guibertus, CLVI, 287 ; S. Anselmus, CLIX, 179; Honorius Augustod., CLXXII, 499 ; S. Bernard., CLXXXIII, 694 et passim; CLXXXV, 639 ; S. Amedeus Lausan., CLXXXVIII, 1308 ; Alanus de Insulis, CCX, 956 .
 
 
-[0523] {#pl.219.0523}
+[523] {#pl.219.523}
 Verecundia B. Mariae Matris Dei. S. Ambrosius, XV, 26; S. Petrus Chrysolog., LII, 145 ; Ven. Guibertus, CL, 924 ; S. Bernardus, CLXXXIII, 376 ; Thomas Cisterc., CCVI, 21 , 83 .
 Vita acitva et contemplativa B. Virginis. Ven, Guibertus, CL, 287 ; S. Anselmus Cantuar., CLIV, 179; Honorius Augustod., CLXII, 495 ; S. Bernardus, CLXXXIII, 734 ; S. Amedeus Lausan., CLXXXVIII, 1303; Isaac de Stella, abb., CXCIV, 1808 .
 Virtutum B. Mariae enumeratio et illarum in ea plenitudo S. Ambrosius, XV, 727; S. Hildephonsus, XCVI, 269 , 285 ; S. Anselmus Cantuar., CLIX, 179; S. Rupertus abb., CLXX, 32 : S. Bernardus, CLXXXIII, 450 ; CLXXXV, 731 , 1032 ; Thomas Cisterc., CCVI, 143 , 144 ; Alanus de Insulis, CCX, 329 .
@@ -1120,7 +1119,7 @@ Ideo B. Mariam de relinquere periculosum est. S. Isidorus Hispal., LXXXIII, 1236
 ### SECTIO X, PHILOLOGICA. Quae exhibet omnia opera et opuscula circa B. Virginem Mariam, ordine auctorum alphabetico.
 
 
-[0524] {#pl.219.0524}
+[524] {#pl.219.524}
 SECTIO X, PHILOLOGICA. Quae exhibet omnia opera et opuscula circa B. Virginem Mariam, ordine auctorum alphabetico.
 Abaelardus.--Sermones de Conceptione, de Annuntiatione, de Purificatione, de Assumptione B. Mariae.--Prosa de B. Maria Virgine, CLXXVIIl.
 Absalo abbas.--Sermon. 3 in Purificatione; Sermon. 3 in Annuntiatione; Sermon. 3 in Assumptione; Sermon. 1 in Nativitate, CCXI.
@@ -1144,7 +1143,7 @@ Beda Venerab.--Homil. de S. Maria;--in commemoratione B. Mariae Virginis;--in fe
 Bernardus Claraevallens, abbas.--Homil. IV, super Missus est angelus; --super canticum Salve Regina; --Meditatio devotissima super Salve Regina; --Sermones in Annuntiat., Conceptione, Purificatione, Nativitate, Assumpt. B. Mariae;--Lamentatio B. Mariae Virginis; De S. Maria in haec Verba: Signum magnum apparuit, etc.;--Sermones aliquod parvi;--Oratio rhythmica ad B. Mariam;--Epistol. de festo Conception.;--Super Canticum Magnificat; Deprecatio et Laus elegantissima ad B. Virginem;--hymnus Ave. Maria, Stella, CLXXXIV, CLXXXV.
 
 
-[0525] {#pl.219.0525}
+[525] {#pl.219.525}
 Bernardus Toletan.--Sermones IV in Antiphonam: Salve Regina, CLV.
 Bruno (S.), Astensis.--Homiliae de Nativitate, de Annuntiat., de Purificat., de Assumptione B. Mariae Virginis;--de Laudibus B. Mariae Sententiae, CLXIV, CLXV.
 Bruno (S.), Herbipolens.--Commentarius in Canticum B. Mariae Virginis, CXLII.
@@ -1182,7 +1181,7 @@ Honorius Augustodun.--Sigillum B. Mariae.--In Evangelium Intravit Jesus in quodd
 Hrotsuitha virgo.--Historia metrice scripta Nativitatis laudabilisque conversationis intactae Dei Genitricis, CXXXVII.
 
 
-[0526] {#pl.219.0526}
+[526] {#pl.219.526}
 Hugo de S. Victore.--De perpetua virginitate B. Mariae.--In Canticum Magnificat. --Sermon. in festivitate Conceptionis,--in Nativitate,--in Annuntiatione,--in Purificatione,--in Assumptione,--in quolibet festo B. Mariae,--de praeconiis B. Mariae semper virginis,--de praeparamentis ad Purificationem digne celebrandam,--quod multiplici ratione Maria dicitur virga,--de tribus mirabilibus in Maria,--de bonis fecundi tatis Mariae CLXXVI, CLXXVII.
 Hugo Farsitus.--Libellus de miraculis per B. Mariam Virginem in Ecclesia S. Mariae Suession. editis, CLXXIX.
 Innocentius III, papa.--Sermon. in Purificatione, Annuntiat., Assumpt. B. Mariae.--Hymnus de B. Virgine.--Encomium de B. Virgine et ejus Filio, CCXVII.
@@ -1213,14 +1212,14 @@ Radulphus Ardens. Homiliae VIII, in epistolas et evangelia quae in praecipuis De
 Richardus a S. Victore.--De differentia sacrificii Abrahae a sacrificio B. Mariae.--De comparatione Christi ad florem et B. Mariae ad virgam.--De pietate B. Mariae, super Cantic.--De integra et perfecta pulchritudine B. Mariae Virginis super illa verba: Tota pulchra es, etc.--De laudibus B. Mariae super illud Cantici: Species ejus ut Libani, etc.--De Assumpt. B Mariae et ejus laudibus super illud: Quae est ista quae ascendit, etc.--Sermon. de B. Maria Virgine, et de illius Conceptione, CXCVI.
 
 
-[0527] {#pl.219.0527}
+[527] {#pl.219.527}
 Romualdus Salernitan.--Sermo de Annuntiatione B. Virginis Mariae, CXL.
 Rupertus (S.), Tuitiens. abb.--Super Cantic. canticor., de laudibus B. Mariae Virginis, libr. VII, CLXIX.
 Thomas (S.), Cantuar.--Rhythmi de septem gaudiis B. Virginis Mariae, CXC.
 Urbanus II, papa.--Officium B. Mariae in Sabbato.--Praefationes, CLI.
 
 
-[0528] {#pl.219.0528}
+[528] {#pl.219.528}
 Venantius Fortunatus.--Lib. de partu B. Mariae Virginis.--Elegiae et hymni varii, LXXXVIII.
 Walafridus Strabo.--Carmina varia de B. Maria, CXIV.
 Zacharias Chrysopolitan.--Commentar, super Missus est, --super Magnificat. --Sermo de Assumpt. B. Mariae, CLXXXVI.
@@ -1228,5 +1227,5 @@ Zeno (S.), Veronens. episc.--Sermones III de partu Virginis, seu de Christi Nati
 Hic finem imponimus Indici, ne in longum, nimia prolixitate, protrahere videamur; non defuit materia, quae immensa cunctis remanet. Ipse Patrologiam assidua manu verset Lector, ut innumera ad honorem B. Virginis testimonia colligens, omne dubium tollatur et evanescat, nec non obfirmetur cultus erga Mariam Deiparam, quae est, sicut ait Sanctus Bernardus:
 
 
-[0527] {#pl.219.0527}
+[527] {#pl.219.527.2}
 TOTA RATIO SPEI NOSTRAE.

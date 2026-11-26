@@ -1,17 +1,17 @@
 ---
-id: pl.157.1281
-sigla: pl.157.index-of-those-to-whom-the-letters-and-short-works-of-geoffr
+id: pl.157.1281.la
+work: pl.157.1281
 title: "Index of those to whom the letters and short works of Geoffrey of Vendôme are sent"
-work: "Index of those to whom the letters and short works of Geoffrey of Vendôme are sent"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 157"
+authority-type: father
+edition: "PL 157"
 columns: "157"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1281.xml)"
 status: current
-anchors: "sigla.reference — {#pl.157.colN}"
+anchors: "migne-column — {#pl.157.colN}"
 ---
 
 # Index of those to whom the letters and short works of Geoffrey of Vendôme are sent
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.157.colN}"
 **Author**: Uncertain author  
 **Series**: PL 157  
 **Columns**: 157  
-
 [157] {#pl.157.157}
 Index eorum ad quos mittuntur epistolae et opuscula Goffridi Vindocinensis
 INDEX EORUM Ad quos mittuntur epistolae et opuscula Goffridi Vindocinensis.

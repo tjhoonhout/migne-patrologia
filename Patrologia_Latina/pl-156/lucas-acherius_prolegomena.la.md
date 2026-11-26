@@ -1,17 +1,17 @@
 ---
-id: pl.156.34
-sigla: pl.156.prolegomena
+id: pl.156.34.la
+work: pl.156.34
 title: "Prolegomena"
-work: "Prolegomena"
 creator: "Lucas Acherius"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 156"
+authority-type: father
+edition: "PL 156"
 columns: "156"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/34.xml)"
 status: current
-anchors: "sigla.reference — {#pl.156.colN}"
+anchors: "migne-column — {#pl.156.colN}"
 ---
 
 # Prolegomena
@@ -19,14 +19,13 @@ anchors: "sigla.reference — {#pl.156.colN}"
 **Author**: Lucas Acherius  
 **Series**: PL 156  
 **Columns**: 156  
-
 [156] {#pl.156.156}
 Prolegomena
 PROLEGOMENA. AMPLISSIMO DD. MATTHAEO MOLÉ SENATUS PARISIENSIS PRINCIPI.
 Quo tandem animo, protopraeses amplissime, Guibertus hic noster orbem denuo lustrare gestiat, non satis mihi compertum minime diffitebor. Jam per multa temporum curricula in bibliothecae tranquilla statione positus dormierat inter mortuos liber Guibertus; quis suscitavit eum? Certe quidem non odit lucem qui summo labore et cura permaxima tot pestiferas aevi sui errorum haereseonque tenebras e mentibus hominum et coram et scriptis propulsare, atque divini verbi ac theologicae veritatis praeconibus facem praeterre non destitit: ut coaevis verbo, sic et posteris nunc scripto, novo quasi exortu affulgeat sapientissimus abbas; memor sapientissimi regis effati, imo Sapientiae increatae: Sapientia abscondita, et thesaurus invisus, quae utilitas in utrisque 1 ? Attamen meminit doctus iste Scriba, qui profert de thesauro suo nova et vetera 2 , quod veritas odium pariat, quod et omni saeculo non desint qui maledicunt diei 3 , quique fugientes lucem, privata ne arguantur opera, aliorum insultant operibus. Quo pacto itaque tam diuturnae quieti valedicere non timet? Quare nedum lucentem, sed arguentem audet hisce temporibus aperire veritatem? Quantum capio, protopraeses illustrissime, idem quo usus est dum in vivis ageret, nunc etiam adhibere consilium ducit opportunum. Dum etenim operi cuipiam extremam manum imposuisset, velletque uris facere publici, nihil habuit antiquius quam ut procerum animos sibi devinciret, patronosque omni fide majores suae compararet doctrinae, quae (licet SS. Patrum scriptis omnino consentiens, quod altis haerentes radicibus errores, mores perversos ac nefarios usus impeteret) passa esset periculum, ni prodeuntem sublimior tutata fuisset auctoritas. Quid ergo mirum si nostra hac ipsa tempestate nonnisi cujusdam vindicis acerrimi sapientissimique fretus auspiciis in publicum prodire detrectat? Verum enimvero quem amabo strenuiorem te sapientioremque desideret solertissimus abbas? Neque porro in hac gravissimorum temporum procella, ubi anxiferas Amplitudinis Tuae curas advertit, quibus non modo reciprocati juris controversias clientumque res geris, sed universi quoque regni prospicis saluti, suspensus haeret tuis sistere se liminibus; neque lasso negotium facessere veretur; si quidem quo pollet ingenii lumine te novit omni et animi et virium contentione superiorem evasisse: scivit tantorum negotiorum mole recreari, nunquam vero deprimi invictissimum MOLE.
 
 
-[0011] {#pl.156.0011}
+[11] {#pl.156.11}
 Nactus igitur heroem clarissimum, virum Themidis in throno residentem, atque adeo praesidentem; cum ingenii sui fetu multiplici liberius redit ad vitam tua tutela sibi superstes Guibertus; et sibi suisque operibus, te supremo Judice lucem reddita magnopere gratulatur. Qua in re profecto baud est Guibertus vulgari prudentia praeditus, qui sub hujus aequissimi praesidis infulis solummodo se tutum existimat, in cujus patrocinio, si viveret, versaretur; imo singulari sapientia illustratus, qui ob quorumdam livorem de causa (nam stant belli causae 4 ) nonnihil deprecaturus apud Molaeum causam collocat ne cadat. Quis enim judici supremo, eidemque justissimo audeat refragari? Si Guibertum nullius reum arbitreris, insons erit; si tuae acceptus fuerit aequitati, aemula virtutis invidia vel proderit vel nocebit nihil, quippe id ratum suisque absolutum numeris facile cuique videbitur, ubi acerrimi praeses judicii suo dignum assensu et nomine comprobarit. Felix utique quod talem patronum compererit, qui totus regiis publicisque rebus addictus maximam autumat felicitatem, si totum se in tuendis eruditis viris, et maxime arctiorem vitam profitentibus, libentissime offerat, impendat. Sic mortuum laudibus effero antistitem, qui se suaque avet offerre bene beateque viventi, omniumque jura videnti, legum antistiti.
 Vides igitur, princeps senatus oculatissime, cur in tuum, quin et justitiae sinum, se recipiat abbas Novigentinus. Vides cur se tibi unice sistat, cur in purpura tua decus ambiat, cur auctoritatem in tua sapientia quaerat, cur tuum nomen in operum suorum fronte deposcat. Rursus cum suo cultu orbi universo reviviscere conatur, et rescindere sepulturam suam, tenebras 5 . Quidni se ad solem orbis Gallici illico convertat? Solem dixero, qui tot augustae senatorum coronae sidera oculat 6 ; quem tot etiam purpurati Patres demirantur: Solemque suum, sua sidera norunt 7 ; sicque te judicante, te jubente, oritur ut Lucifer nunquam passurus eclipsim, nedum occasum.
 Sin vero (quamvis plene suis in scriptis causam peroraverit suam) sciolorum censuram pertimescat, in quibus plurimum malitiae, sapientiae parum 8 ; ecquid mirum si te appellet scientiarum omnium officinam, intellectus humani finem, perfectionem et terminum 9 , et quod res postulat, judicem reos severissime punientem?
@@ -35,11 +34,11 @@ Quamobrem non mihi, non Guiberto, sed virtutibus tuis debes quod abbas se tibi d
 Movit tua in regem et patriam pietas eximia, quam religionem secundae majestatis appellavit Tertullianus 10 : ut verum sit quod nihil hacce tua pietate praecellentius dici aut excogitari queat; ipsa est enim qua rerum labantem statum inter tot necis discrimina erexisti, succolasti, roborasti; ipsa est qua inflexibili humero tantam rerum sustinens molem, immotum Galliae regnum reddidisti, utpote constantissime suffultum hujus tuae pietatis partu triplici, fide nimirum, constantia prudentiaque velut solidissimis columnis. Inde fit ut non tuam duntaxat, sed immortalis memoriae Ludovici Justi prudentiam demiretur: hanc, te cum summum senatus principem elegerit; illam, cum cuncta solerter egeris. Te rex in dicundo jure quantus es effecit; tu in regem natumque ejus optimum Ludovicum feliciter regnantem, exsulato feroci discrimine, potestatem refudisti. Sicque per te qui nequaquam esse desierat, quodammodo tutius rex fuit, quando, metropoli Franciae suo conciliata principi, a quo minime exciderat, throno melius asseri visus est.
 
 
-[0013] {#pl.156.0013}
+[13] {#pl.156.13}
 At aliunde si Guibertum foveas, si fulgeat in ortu suo, te jubente, quia noster est, non magis qua sis in abbatem istum benevolentia, quam incredibilem erga me universosque congregationis S. Mauri Benedictinos humanitatem declarabis. Et vero quam liquido jam dudum declaraveris, non est quem fugiat. Accepimus, praeses humanissime, quae fuerint familiae nostrae per Galliam initia, inspicimus quae sint incrementa, suspicimus utrumque beneficium congregationi nostrae ab Amplitudine Tua studiis assiduis impensum: utrumque ex tua benignitate velut ex fonte uberrimo scaturire, perennare, nobis gratulantur benevoli nec invidi negant. Tu namque cum procuratoris regii munere fungereris, cura nascentem excepisti; inde ubi ad summum justitiae tribunal tua te virtus extulit, ne tum quidem curatoris pro ea partes exuisti; ast majori auctoritate suffulciens, adolescentem juvisti praesidio, obfirmasti opera, jure protexisti.
 Insuper placere sibi mirifice venerandam veterum scriptorum doctrinam pro sua erga omnes urbanitate mihi significavit Amplitudo Tua; dum enim epistolam S. Barnabae a Menardo nostro elucidatam, tuo dicatam nomini, obtulissem, scrutandis bibliothecis, antiquioris aevi doctoribus e pulvere excitandis, ac suo restituendis nitori, tua praeluxit, quae mihi summa est, auctoritas. Proinde placebit et opella, quam in edendis observationibus quantulamcunque collocavi; non quod Guiberto lucem afferre queam, verum quod nimium splendorem, qui debiles forsan oculos perstringeret, moderari utcunque nitor. Placebit, inquam utpote in tuo Benedictino congregationis S. Mauri solo sata nataque, ad te pleno ac solido jure refunditur; nimirum fundi dominum sequuntur fructus. Placebit tandem non quia edidi, sed quia judicasti, imperasti. Tibi enim dedit Deus summum rerum judicium, mihi obsequii gloria relicta est 11 . Relicta est et cunctis congregationis nostrae alumnis, quod omnium votis defert ac profitetur Amplitudinis Tuae deditissimus
 F. LUCAS D' ACHERY.
 
 
-[156] {#pl.156.156}
+[156] {#pl.156.156.2}
 Eccli. XLI, 17. Matth. XIII. Job III, 8. Aeneid. VII. Tertul. De resurrect. carn., c. 12. Trebel. in Claud.; Plin. lib. XXXIV Aeneid. VI. S. Bernardus. Averroes, De Arist. III de anima. Apologet., c. 35. Tacit. lib. VI, post initium.

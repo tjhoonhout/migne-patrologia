@@ -1,17 +1,17 @@
 ---
-id: pl.113.8806
-sigla: pl.113.book-of-ecclesiasticus
+id: pl.113.8806.la
+work: pl.113.8806
 title: "Book of Ecclesiasticus"
-work: "Book of Ecclesiasticus"
 creator: "Walafrid Strabo"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 113"
+authority-type: father
+edition: "PL 113"
 columns: "113–1232A"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/8806.xml)"
 status: current
-anchors: "sigla.reference — {#pl.113.colN}"
+anchors: "migne-column — {#pl.113.colN}"
 ---
 
 # Book of Ecclesiasticus
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.113.colN}"
 **Author**: Walafrid Strabo  
 **Series**: PL 113  
 **Columns**: 113–1232A  
-
 [113] {#pl.113.113}
 Liber Ecclesiasticus
 LIBER ECCLESIASTICUS.
@@ -859,7 +858,7 @@ VERS. 1.-- Lignum offensionis. (RAB.) Sicut Adam in ligno vetito, etc., usque ad
 VERS. 12.-- Supra mensam. (ID.) Ad litteram, continentiam, etc., usque ad sed sanctorum doctorum viam teneamus.
 
 
-[01215C] {#pl.113.01215c}
+[1215C] {#pl.113.1215c}
 VERS. 13.-- Non dicas, etc. (ID.) Quasi diceret: Ne praesumptione aliquid agas, vel antequam discas ad scribendum manum mittas.
 VERS. 19.-- Utere, etc. Quasi: Sobrietatem dilige, temperanter age, et ne quid nimis, ne in scandalum confusionis incidas. Convenit ergo Christiano ante omnia humilitatem diligere, in lectione Scripturae cautum esse, rectam fidem tenere, modum in scientia servare, et charitatis regulam, ut probatus sit coram Deo et hominibus.
 VERS. 22.-- Quam sufficiens. Tenuis victus tam animae quam corpori utilis est, superfluus vero e contra. Vinum exiguum. Vinum quoque spirituale sumptum moderate, utile est tam corpori quam animae: immoderate enim insanire facit, et a Deo disjungit, unde anxia cura, et turbatio maxima, et perpetua tortura.

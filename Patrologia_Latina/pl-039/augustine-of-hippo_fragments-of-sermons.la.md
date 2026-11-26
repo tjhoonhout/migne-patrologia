@@ -1,17 +1,17 @@
 ---
-id: pl.039.2821
-sigla: pl.39.fragments-of-sermons
+id: pl.039.2821.la
+work: pl.039.2821
 title: "Fragments of sermons"
-work: "Fragments of sermons"
 creator: "Augustine of Hippo"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 39"
+authority-type: father
+edition: "PL 39"
 columns: "39"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2821.xml)"
 status: current
-anchors: "sigla.reference — {#pl.39.colN}"
+anchors: "migne-column — {#pl.39.colN}"
 ---
 
 # Fragments of sermons
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.39.colN}"
 **Author**: Augustine of Hippo  
 **Series**: PL 39  
 **Columns**: 39  
-
 [39] {#pl.39.39}
 Fragmenta sermonum
 S. AURELII AUGUSTINI SERMONUM QUORUMDAM QUI ADHUC DESIDERANTUR FRAGMENTA REPERTA IN COLLECTANEIS EUGYPII, BEDAE, FLORI AC JOANNIS ROMANAE ECCLESIAE DIACONI.
@@ -171,5 +170,5 @@ Item et Sermone de Calendis Januariis, contra Paganos, Joannes diaconus, ibid!
 Ipse enim summus sacerdos preces nostras offert, qui semetipsum holocaustum pro nobis obtulit. Ipse est qui nos perducit, interponens se, non ut intercludat, sed ut dirigat; non ut separet, sed ut reconciliet; non ut impediat, sed ut impedimenta disrumpat. Ipse est pontifex unus et sacerdos unus, qui praefigurabatur in antiquis sacerdotibus Dei. Ideo quaerebatur sacerdos sine macula corporis; quia ille solus sine macula peccati vixit etiam in carne mortali. Nam quod in corpore praefigurabatur illorum, in illius vita significabatur futurum.
 
 
-[39] {#pl.39.39}
+[39] {#pl.39.39.2}
 Citat Florus ad II Cor. XIII, et I Tim. V. Germanensis Ms.: Quid opus est multa percurrere, fratres mei? In eo quod non potuerimus, quidquid nobis jubetur, etc. Citatur etiam a Beda nondum vulgato ad II Tim. III. Pro sub aere, ut Horat. lib. 2 Carm. Ode 3, et Plin. lib. 14, cap. 21. Forte deest potest. --Quod censet Morel, Elem. Critic., n. 211. [M-] Indicat recens baptizatos. Forte, ad intellectum hominis conjunguntur. In Calendario Carthaginensi mense augusto celebratur Quadratus, et martyr a Possidio dicitur in Indiculo, cap. 9. Beda in Mss., nutricatoria. Vide serm. 137, n. 12. Vide serm. 300, n. 3. Forte: Sed quomodo sacerdotale genus in Maria?

@@ -1,17 +1,17 @@
 ---
-id: pl.062.3925
-sigla: pl.62.errata
+id: pl.062.3925.la
+work: pl.062.3925
 title: "Errata"
-work: "Errata"
 creator: "The Editors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 62"
+authority-type: father
+edition: "PL 62"
 columns: "62–1167"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3925.xml)"
 status: current
-anchors: "sigla.reference — {#pl.62.colN}"
+anchors: "migne-column — {#pl.62.colN}"
 ---
 
 # Errata
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.62.colN}"
 **Author**: The Editors  
 **Series**: PL 62  
 **Columns**: 62–1167  
-
 [62] {#pl.62.62}
 Erratum
 ERRATUM.

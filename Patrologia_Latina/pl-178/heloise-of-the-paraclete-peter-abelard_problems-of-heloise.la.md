@@ -1,17 +1,17 @@
 ---
-id: pl.178.5494
-sigla: pl.178.problems-of-heloise
+id: pl.178.5494.la
+work: pl.178.5494
 title: "Problems of Heloise"
-work: "Problems of Heloise"
 creator: "Heloise of the Paraclete; Peter Abelard"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 178"
+authority-type: father
+edition: "PL 178"
 columns: "178"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5494.xml)"
 status: current
-anchors: "sigla.reference — {#pl.178.colN}"
+anchors: "migne-column — {#pl.178.colN}"
 ---
 
 # Problems of Heloise
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.178.colN}"
 **Author**: Heloise of the Paraclete; Peter Abelard  
 **Series**: PL 178  
 **Columns**: 178  
-
 [178] {#pl.178.178}
 Problemata Heloissae
 HELOISSAE PARACLITENSIS DIACONISSAE PROBLEMATA CUM PETRI ABAELARDI SOLUTIONIBUS.
@@ -29,27 +28,27 @@ EPISTOLA HELOISSAE AD PETRUM ABAELARDUM.
 Beatus Hieronymus sanctae Marcellae studium, quo tota fervebat circa quaestiones sacrarum litterarum maxime commendans ac vehementer approbans, quantis eam super hoc praeconiis laudum extulerit, vestra melius prudentia quam mea simplicitas novit. De qua, cum in Epistolam Pauli ad Galatas Commentarios scriberet, ita in primo meminit libro 1 : « Scio quidem ardorem ejus, scio fidem, quam flammam habeat in pectore, superare sexum, oblivisci homines, et divinorum voluminum tympano concrepare, Rubrum hoc saeculi pelagus transfretare. Certe cum Romae essem, nunquam tam festina me vidit, ut de Scripturis aliquid interrogaret. Neque vero, more Pythagorico, quidquid responderem rectum putabat, nec sine ratione praejudicata apud eam valebat auctoritas; sed examinabat omnia, et sagaci mente universa pensabat, ut me sentirem non tam discipulam habere quam judicem. » Ex quo utique studio intantum eam profecisse noverat, ut ipsam caeteris eodem studio discendi ferventibus magistram praeponeret. Unde et ad Principiam virginem scribens, inter caetera sic meminit documenta 2 : « Habes ibi in studio Scripturarum et in sanctimonia mentis et corporis Marcellam et Asellam; quarum altera te per prata virentia et varios divinorum voluminum flores ducat ad eum, qui dicit in Cantico: Ego flos campi, et lilium convallium (Cant. II, 1) . Altera ipsa flos Domini tecum mereatur audire: Ut lilium in medio spinarum, sic proxima mea in medio filiarum (ibid., 2) . »
 
 
-[0677D] {#pl.178.0677d}
+[677D] {#pl.178.677d}
 Quorsum autem ista, dilecte multis, sed dilectissime nobis? Non sunt haec documenta, sed monita, ut ex his quid debeas recorderis, et debitum solvere non pigriteris. Ancillas Christi, ac spiritales filias tuas in oratorio proprio congregasti, ac divino mancipasti obsequio; divinis nos intendere verbis, ac sacris lectionibus operam dare, plurimum semper exhortari consuevisti. Quibus saepius intantum Scripturae sacrae doctrinam commendasti, ut eam animae speculum dicens, quo decor ejus vel deformitas cognoscatur, nullam Christi sponsam hoc carere speculo permittebas, si ei cui se devoverit placere studuerit. Addebas insuper ad exhortationem nostram ipsam Scripturae lectionem non intellectam esse quasi speculum oculis non videntis appositum. Quibus quidem monitis tam ego quam sorores nostrae plurimum incitatae; tuam in hoc quoque quoad possumus implentes obedientiam, dum huic operam studio damus, eo videlicet amore litterarum correptae, de quo praedictus doctor quodam loco meminit: « Ama scientiam Scripturarum, et carnis vitia non amabis, » multis quaestionibus perturbatae, pigriores efficimur in lectione, et quod in sacris verbis magis ignoramus, minus diligere cogimur, dum infructuosum laborem sentimus, cui operam damus. Proinde quaestiunculas quasdam discipulae doctori, filiae Patri destinantes, supplicando rogamus, rogando supplicamus, quatenus his solvendis intendere non dedigneris, cujus hortatu, imo et jussu hoc praecipue studium aggressae sumus. In quibus profecto quaestionibus, nequaquam ordinem Scripturae tenentes, prout quotidie nobis occurrunt, eas ponimus et solvendas dirigimus.
 
 ### PROBLEMA HELOISSAE I.
 
 
-[0678D] {#pl.178.0678d}
+[678D] {#pl.178.678d}
 PROBLEMA HELOISSAE I.
 Quid est quod Dominus in Evangelio Joannis de Spiritu quem missurus erat promittit, dicens: Et cum venerit ille, arguet mundum de peccato, et de justitia, et de judicio: De peccato quidem, quia non crediderunt in me; de justitia vero, quia ad Patrem vado, et jam non videbitis me; de judicio autem, quia princeps mundi hujus jam judicatus est? (Joan. XVI, 8-11.)
 
 ### SOLUTIO ABAELARDI.
 
 
-[0679A] {#pl.178.0679a}
+[679A] {#pl.178.679a}
 SOLUTIO ABAELARDI.
 Arguet per apostolos, quos replebit, non unam partem mundi, sed totum, de peccato scilicet perseverante vel retento ab hominibus, propter hoc, quia non crediderunt in me. Arguet de justitia, scilicet per meipsum praesentem oblata et non suscepta, tunc cum praesens essem, quem jam recuperare non possunt euntem ad Patrem, et jam ultra hic non videndum; de judicio, scilicet praecedentium, in quo erant, hoc est peccati sive justitiae, cum ea videlicet quae reos vel justos faciunt, in operibus magis quam in intentione constituant, et merita non tam secundum animum, quam secundum operationem dijudicent, sicut maxime Judaei faciunt, neminem arbitrantes damnati, quidquid velit, dummodo illud opere non compleat. Unde et Apostolus ad Romanos: Israel, inquit, sectando legem justitiae, in legem justitiae non pervenit (Rom. IX, 31) . Quare? quia non ex fide, sed quasi ex operibus. Quamvis ergo lex concupiscentiam quoque interdicat, non tamen hoc peccatum esse tantum arbitrantur, ut ad damnationem sufficiat. Quem quidem errorem arguendum esse Dominus nunc dicit, ex eo quod princeps hujus mundi judicatus est. Ipse quippe diabolus, qui carnalibus et amatoribus mundi dominatur, et totius auctor est et origo peccati, non de hoc quod fecerit, sed quod praesumendo voluerit, statim damnatus tam graviter corruit.
 
 ### PROBLEMA HELOISSAE II.
 
 
-[0679C] {#pl.178.0679c}
+[679C] {#pl.178.679c}
 PROBLEMA HELOISSAE II.
 Quid est illud in Epistola Jacobi: Quicunque autem totam legem servaverit, offendat autem in uno, factus est omnium reus? Qui enim dixit: Non maechaberis, dixit et: Non occides. Quod si non maechaberis, occides autem, factus es transgressor legis? (Jac. II, 10, 11.)
 
@@ -60,119 +59,119 @@ Omnia simul legis praecepta, non singula, sunt lex ipsa. Qui ergo totam legem pr
 ### PROBLEMA HELOISSAE III.
 
 
-[0680A] {#pl.178.0680a}
+[680A] {#pl.178.680a}
 PROBLEMA HELOISSAE III.
 Quid est quod saepe Dominus ab aliquibus interrogatus, respondens illis sigillatim dicat: Tu dixisti, vel, Tu dicis, nonnunquam etiam pluribus simul interrogantibus respondeat: Vos dicitis, tanquam hoc eos dixisse assereret, quod quasi dubitantes quaerebant? Sic quippe Judae interroganti: Nunquid ego sum, Rabbi (Matth. XXVI, 25) , qui te scilicet sum traditurus? respondit: Tu dixisti. Et interrogatus a pontifice an sit Filius Dei, similiter respondit (ibid., 64) . Populo etiam quaerenti, Si tu es Christus, dic nobis palam (Joan. X, 24) , vel, Tu ergo es Filius Dei (Joan. XVIII, 37) ? respondit: Vos dicitis, quia ego sum. Denique et a praeside, id est Pilato, inquisitus an sit Rex Judaeorum, respondit: Tu dicis: quia Rex sum ego (Matth. XXVII, 11) . Quae profecto responsiones non immerito dubitationem excitare videntur. Qui enim quaerit utrum hoc sit vel illud, nequaquam enuntiando dicit quod hoc sit, vel illud, sed quasi dubitando quaerit utrum ita sit.
 
 ### SOLUTIO ABAELARDI.
 
 
-[0680C] {#pl.178.0680c}
+[680C] {#pl.178.680c}
 SOLUTIO ABAELARDI.
 Re vera difficilem vel prorsus insolubilem hae responsiones Domini moverent quaestionem, si quod Dominus ait, Tu dixisti, vel, Vos dicitis, vel, Tu dicis, ad praecedentium interrogationum verba referret, ut in eis scilicet haec dicta fuisse assereret, quod nequaquam convenit. Cum ergo Judae interroganti an ipse sit, qui eum tradat, respondit, Tu dixisti, potius quam, Tu dicis, ad pactum illud respexit, quod jam ille cum Judaeis inierat promittens se illis eum tradere cupiditate promissae pecuniae. Quod vero principi sacerdotum interroganti an Christus sit Filius Dei, respondit, Tu dixisti, sic est accipiendum, quod ille, qui eo tempore Christum, quem videbat, esse Filium Dei negabat, saepius olim legem ac prophetas recitando id confessus fuerat. Cum autem Judaeis interrogantibus an sit Christus, vel an sit Filius Dei, respondit, Vos dicitis, verbo scilicet praesentis temporis utens ad eos sicut et ad Pilatum, praesentem jam adesse diem significat, in quo id fateantur. Ubi enim illudentes ei dicebant: Prophetiza, Christe, quis est qui te percussit (Luc. XXII, 64) , vel: Ave, rex Judaeorum (Matth. XXVII, 29) , eum profecto Christum esse, hoc est unctum quacunque intentione detestabantur, in hoc fortassis prophetiam Caiphae imitantes dicentis: Expedit vobis ut unus moriatur homo et non tota gens pereat (Joan. XVIII, 14) . Sed et turbae testimonio eum cum ramis palmarum suscipientis ipse et filius David est, Juxta Matthaeum (Matth. XXI, 9) , et in ipso regnum David venit, secundum Marcum (Marc. XI, 10) : et benedictus est rex qui venit, secundum Lucam (Luc. XIX, 38) ; et denique, secundum Joannem, benedictus qui venit in nomine Domini, rex Israel (Joan. XII, 13) . Quod nequaquam isti, per illusionem, sicut supradicti, sed ex fide dicebant. Tale est ergo quod Judaeis ait: Vos dicitis, ac si diceret: Multi adhuc inter vos sunt, qui hoc non solum ore proferant, sed et corde teneant. Etsi enim illi, qui hoc interrogabant, nequaquam id dicerent, vel crederent: cum tamen dixit: Vos dicitis, non ad personas illas, quae aderant, sed ad populum ipsum respexit. Sic et alibi cum ait Judaeis de Zacharia; Quem occidistis inter templum et altare (Matth. XXIII, 35) , nequaquam de illis, qui tunc erant, Judaeis, sed de populo ipso, de quo erant, accipiendum est. Sic et Josue cum dicitur filios Israel secundo circumcidisse (Josue II, 1 seq.) , non hoc in eisdem personis, sed in eodem populo constat eum fecisse.
 
 
-[0681B] {#pl.178.0681b}
+[681B] {#pl.178.681b}
 Legimus quoque in hoc die passionis quod centurio, et qui cum eo erant custodientes Dominum crucifixum, cum exspirasset, et viderent velum templi scissum, et terraemotum, et monumenta aperta, dixerunt: Vere Filius Dei erat iste (Matth. XXVII, 54) . Et omnis turba eorum, qui simul aderant ad spectaculum istud, et videbant quae fiebant, percutientes pectora sua revertebantur (Luc. XXIII, 48) . Tale est ergo, ut diximus, quod Judaeis quaerentibus an esset Filius Dei, respondit: Vos dicitis; hoc est, jam praesens dies vel tempus adest, in quo id de me confiteamini. Similiter Pilato quaerenti an sit rex Judaeorum respondit, tu dicis, potius quam, tu dixisti. Homo quippe gentilis prophetias ignorabat, non ea legerat verba, ubi Christus fuerat promissus, et regnum ejus prophetatum, juxta illud: Et regni ejus non erit finis (Luc. I, 33) , vel illud: Dicite filiae Sion: Ecce rex tuus venit (Matth. XXI, 5) : quod tamen ipso die Pilatus saepius verbis asseruit, et in ipso titulo crucis scripto meminit, Judaeis ait 3 : Vultis dimittam vobis regem Judaeorum? (Joan. XVIII, 39) , et iterum: Regem vestrum crucifigam? (Joan. XIX, 15.) Qui etiam cum superius quaesisset a Domino, tu es rex Judaeorum? (Joan. XVIII, 33) , et ille respondisset: A temetipso hoc dicis, an alii tibi dixerunt de me? (ibid., 34.) Rursum ait Pilatus: Nunquid ego Judaeus sum? Gens tua et pontifices tradiderunt te mihi (ibid., 35) . Ecce quoties et quam manifeste Pilatus eum regem profiteatur Judaeorum, et ipsum populum Judaeorum gentem ejus appellet: cui cum Dominus dixerit: A temetipso hoc dicis, etc., tale est, ac si diceret: Quaeris hoc pro teipso ut veritatem cognoscas, an dolo Judaeorum, tanquam unus ex ipsis, ut me interficiendi occasionem hinc sumas?
 
 
-[0681D] {#pl.178.0681d}
+[681D] {#pl.178.681d}
 Denique et titulum Pilatus scribens, hoc quod dixerat verbis, scripto confirmavit trium linguarum, ut ab omnibus Jerosolymam convenientibus legi posset, et verus intelligi rex Judaeorum. Erat quippe scriptum: Jesus Nazarenus, rex Judaeorum (Joan. XIX, 19) . Ubi quidem cum adjecit, Nazarenus, diligenter hunc Jesum distinxit a caeteris, qui in antiquo populo, hoc quoque nomine, non tam proprie quam nuncupative fuerant insigniti, ut pote Josue, Jesus sacerdos, vel Jesus filius Sirach. De hoc autem honore tituli, pontifices Judaeorum vehementer indignati tanquam in damnationem suam conscripti regem proprium crucifixissent, dixerunt Pilato: Noli scribere regem Judaeorum, sed quia ipse dixit: Rex sum Judaeorum (ibid., 21) . At vero quoniam prophetatum fuerat: Ne corrumpas David in tituli inscriptione (Psal. LVI, 1) , tanquam hoc ad se dictum Pilatus intenderet, respondit: Quod scripsi, scripsi (Joan. XIX, 22) . Tanquam si diceret: Quod scribendum providi, sine ulla correptionis retractatione firmavi, tanquam in ejus mente hoc scriptum primitus esset, quod secundo litteris exhiberet. Haec ergo geminatio verbi, Quod scripsi, scripsi, perseverantiam vel incommutabilitatem significat facti, sicut illud: Euntes ibant (Psal. CXXV, 6) .
 
 ### PROBLEMA HELOISSAE IV.
 
 
-[0682B] {#pl.178.0682b}
+[682B] {#pl.178.682b}
 PROBLEMA HELOISSAE IV.
 Quomodo stare potest quod Dominus Judaeis signa quaerentibus respondit de tempore sepulturae suae; Sicut fuit Jonas in ventre ceti tribus diebus et tribus noctibus, sic erit et Filius hominis in corde terrae tribus diebus et tribus noctibus? (Matth. XII, 40.) Constat quippe Dominum sexta feria de cruce depositum esse sepultum, et Sabbato quievisse in sepulcro, et sequenti nocte Dominicae diei resurrexisse quarta vigilia. Unde certum est per unam tantum integram noctem praecedentem Sabbatum, et per integram ipsius Sabbati diem eum in sepulcro fuisse, quem quarta vigilia noctis Hieronymus in Epistolam ad Galatas dicit resurrexisse.
 
 ### SOLUTIO ABAELARDI.
 
 
-[0682C] {#pl.178.0682c}
+[682C] {#pl.178.682c}
 SOLUTIO ABAELARDI.
 Quod ait Dominus, tribus diebus et tribus noctibus, non est accipiendum, quod per tres dies integros et noctes ibi fuerit, sed quod in tempore continente tres dies cum noctibus suis sepultus quieverit. Unde et bene cum dicitur, tribus diebus et tribus noctibus, adjunctum est, sicut Jonas, quem tertio die piscis evomuit in aridam, ac per hoc per unam tantum noctem integram, et unum tantum integrum diem in ventre ceti fuerit. Tempus itaque continens tres dies cum noctibus suis, accipe a principio noctis Parasceven sequentis usque ad finem Dominicae diei, et invenies in illo temporis spatio, quamvis non per totum tempus, Dominum tribus diebus et tribus noctibus jacuisse in sepulcro. Non enim quod in tempore aliquo fit per totum illud tempus fieri necesse est. Fortassis et quod dicitur, in corde terrae, non tam de sepultura Domini accipi videtur quam de cordibus hominum, eo tempore in tantum de Christo desperantium ut discipuli quoque nec non et mater ipsius in fide graviter titubaverint. Unde Augustinus Quaestionum veteris et novae legis capituli 4 : « Etiam Maria, per quam mysterium gestum est incarnationis Salvatoris, in morte Domini dubitavit; ita ut in resurrectione Domini firmaretur: Omnes enim in morte dubitaverunt, et quia omnis ambiguitas a resurrectione Domini recessura erat, pertransire dixit gladium. » Cor itaque terrae quasi cor terrenum adhuc et carnale nondum spiritale factum ex firmitate fidei, vel ardore charitatis, dicit cor humanum, quandiu homines in illo temporis articulo Christum carnem magis, hoc est hominem quam Deum aestimarent, et terrenum potius quam coelestem. Quod ergo Judaeis signum potentiae requirentibus tanquam per hoc eum recognoscerent Deum, respondit se potius eis daturum signum Jonae, tale est, quod potius infirmitatem in eo cognoscere digni sint, sicut Jonas in mare missus plus injustitiae quam religionis aestimatus est habuisse, et hoc ei ex propria culpa contigisse, ut damnari etiam mereretur.
 
 ### PROBLEMA HELOISSAE V.
 
 
-[0683B] {#pl.178.0683b}
+[683B] {#pl.178.683b}
 PROBLEMA HELOISSAE V.
 Maximam dubitationem de apparitionibus Domini resurgentis, quae mulieribus factae sunt, nobis evangelistae reliquerunt. Marcus quippe et Joannes eum insinuant primo apparuisse Mariae Magdalenae, quae venit mane, cum adhuc tenebrae essent, ad monumentum, et vidit lapidem sublatum a monumento; et postquam hoc nuntiavit Petro et Joanni, et illi cucurrerunt ad monumentum, et inde reversi sunt, vidit duos angelos, et deinde Jesum quem putavit hortulanum (Marc. XVI, 1 et seq.; Joan. XX, 1 et seq.) . Et haec apparitio prima illi soli dicitur facta. Matthaeus vero refert eam cum altera Maria venisse ad sepulcrum, et tunc terraemotu facto angelum descendisse, et lapidem revolvisse, et nuntiasse Dominum resurrexisse, et illis duabus Jesum occurrisse: cujus pedes tenuerunt (Matth. XXVIII, 1 et seq.) . Marcus vero refert quod Maria Magdalene et Maria Jacobi, et Salome valde mane venerunt ad monumentum, orto jam sole, conquirentes ad invicem, quis revolveret eis lapidem ab ostio monumenti: Quem cum respicientes viderunt revolutum, et per angelum eis loquentem, et per sepulcrum vacuum cognovissent Dominum resurrexisse: exeuntes de monumento fugerunt tremefactae, nemini quidquam de hoc prae timore dicentes (Marc. XVI, 1 et seq.) . Ubi et statim annectitur: Surgens autem Jesus mane prima Sabbati, apparuit primo Mariae Magdalenae. Illa vadens nuntiavit his qui cum eo fuerant, et non crediderunt (ibid. 9-11) .
 
 
-[0683D] {#pl.178.0683d}
+[683D] {#pl.178.683d}
 Lucas autem refert quod Maria Magdalene, et Joanna, et Maria Jacobi, et quae cum eis erant, valde diluculo venerunt ad monumentum, et invenerunt lapidem revolutum a monumento, et ingressae non invenerunt corpus Jesu, et edoctae ab angelis de resurrectione Domini, nuntiaverunt hoc discipulis, et non credebant illis (Luc. XXIV, 1 et seq.) . Positis itaque verbis evangelistarum, primo quaerimus quomodo, juxta Joannem, Maria Magdalene veniens ad monumentum mane cum adhuc essent tenebrae, vidit lapidem sublatum, et postea, ut Marcus dicit, ipsa et Maria Jacobi et Salome valde mane veniunt ad monumentum, orto jam sole, dicentes ad invicem: Quis revolvet nobis lapidem? (Marc. XVI, 3.) Si enim Maria Magdalene jam viderat lapidem revolutum cum adhuc tenebrae, id est nox esset, quomodo nunc, orto jam sole, ipsa cum caeteris queritur de lapide revolvendo, quae jam antea sublatum viderat? Secundo etiam quaerendum videtur quomodo in Marco mulieres dicuntur nemini prae timore resurrectionem Domini nuntiasse, cum caeteri evangelistae asserant e contrario? Denique Joannes Mariam Magdalenam, non aliquam cum ea, refert antequam Jesum videret, nuntiasse Petro et Joanni eum de monumento sublatum, et eos statim illuc cucurrisse. Lucas vero refert eamdem Mariam et alias cum ea plures feminas, postquam didicerunt Dominum resurrexisse, hoc discipulis nuntiasse, et tunc Petrum ad monumentum cucurrisse.
 
 ### SOLUTIO ABAELARDI.
 
 
-[0684B] {#pl.178.0684b}
+[684B] {#pl.178.684b}
 SOLUTIO ABAELARDI.
 Solus quidem Joannes de Maria Magdalene, et non caeteris mulieribus in resurrectione Domini commemorat non quod ea sola his, quae tunc facta sunt, adfuerit, sed quod ejus devotionem caeteris majorem plurimum ipse commendaret, cujus hortatu et exemplo caeterae feminae incitarentur maxime. Sicut ergo caeteris in dilectione ferventior erat et de gaudio resurrectionis magis sollicita, venit prior et intrepida, cum adhuc nox esset, ad monumentum: et reversa est iterum ad suos, quaerendo studiose si quis adhuc de resurrectione Domini certificatus esset. Quod cum minime reperisset, iterum ad monumentum, orto jam sole, cum aliis venit, et tunc revolutio lapidis facta est, quamvis Joannes hanc revolutionem quasi prius factam per anticipationem dicat a Maria visam fuisse. Prior ergo Maria quam caeterae, quibus sollicitior erat, lapidem revolutum comperit, et sublatum Dominum credens, festina rediit, et hoc Petro nuntiavit et Joanni. Deinde reversa cum illis ad monumentum post discessum eorum a monumento, stabat ad ipsum monumentum foris plorans, caeteris, quae aderant, non sic accedere audentibus; tunc angelos, ac deinde Dominum prima videre meruit, ac deinceps altera Maria, quae juxta Matthaeum, cum ea venerat prius, accedens, et metuens adhuc custodes, qui aderant, consolatae sunt ambae, cum ad terraemotum, et ad apparitionem angeli sedentis super lapidem, quem revolverat, exterriti sunt custodes et facti sunt velut mortui. Quibus duabus euntibus nuntiare discipulis quod angelus praeceperat, occurrit Jesus illis simul secundo apparens. Aliae autem, quae timidiores et infirmiores fuerant in fide, nequaquam tunc Dominum meruerunt videre; sed et tantum angelis nuntiantibus, eum audierant resurrexisse. Et ideo cum non omnes aequaliter super hoc prius essent certae, prius omnes tacuerunt, et distulerunt illud discipulis nuntiare, pavidae adhuc et obstupefactae de angelica visione, et verentes ne sibi statim non crederetur, donec pluribus sibi aggregatis confidentius diceretur. Unde postea, ut Lucas meminit, ipsa Magdalene, et Joanna et Maria Jacobi, et caeterae, quae cum eis erant, dicebant ad apostolos haec. Quibus Petrus in fide firmior caeteris hoc non credentibus, iterum cucurrit ad monumentum; et cum nec angelos, nec Dominum vidisset, rediit vehementer admirans. Qui cum vehementer stuperet de apparitionibus angelorum, sive Domini, quae factae fuerant mulieribus potius quam ei vel discipulis, ne diu in dubitatione et moestitia persisteret, vel credimus tunc ei Dominum apparuisse, sicut Lucas refert apostolos dicere quod: Surrexit Dominus vere, et apparuit Simoni (Luc. XXIV, 34) . Quod autem Matthaeus et Lucas dicunt, Vespere Sabbati (Matth. XXVIII, 1; Luc. XXIV, 1) , finem ejus, id est noctem sequentem usque ad lucem Dominicae diei intelligunt. Hoc vesperum lucescit in prima Sabbati, cum ad lucem diei sequentis perducitur. Quod vero ait, quae lucescit (ibid.) , feminino scilicet genere utens, ad significationem respexit, quia, ut diximus, in vespere noctem intellexit, ut tale sit, quae lucescit, tanquam diceretur: Quae nox ad claritatem pertingit. Vesperum itaque seu vespera diei, dicitur extrema ejus hora; vesper vero totum tempus noctis sequentis.
 
 ### PROBLEMA HELOISSAE VI.
 
 
-[0685C] {#pl.178.0685c}
+[685C] {#pl.178.685c}
 PROBLEMA HELOISSAE VI.
 Quid est quod Dominus sacramenta corporis et sanguinis sui discipulis tradens et commendans, non ait de corpore suo: Hoc est corpus meum Novi Testamenti (Matth. XXVI, 26) , cum de sanguine dixerit: Hic est sanguis meus Novi Testamenti (ibid., 28) , tanquam magis sanguinem commendaret quam carnem? Quid est etiam illud: Non bibam amodo de hoc genimine vitis, usque in diem illum, cum illud bibam vobiscum novum in regno Patris mei? (ibid., 29.)
 
 ### SOLUTIO ABAELARDI.
 
 
-[0685D] {#pl.178.0685d}
+[685D] {#pl.178.685d}
 SOLUTIO ABAELARDI.
 Corpus Christi in sacramento susceptum, humanitas est, quam nascendo de Virgine suscepit, quando, sicut scriptum est: Verbum caro factum est (Joan. I, 14) . Sanguis ejus in poculum datus, passio est ipsius, cui communicare debemus quicunque membra ejus sumus. Unde et scriptum est: Christus passus est pro nobis, vobis relinquens exemplum, ut sequamini vestigia ejus (I Petr. II, 21) . Cum enim Gregorius dicat: « Nihil enim nasci profuit, nisi redimi profuisset, atque in ejus passione nostra redemptio consummetur; quod et ipso moriens profitetur dicens: Consummatum est (Joan. XIX, 30) , non incongrue sanguis effusus praefertur conceptae carni, hoc est, passio ejus nativitati. Qui etiam magis quam caro ejus dicendus fuit Novi Testamenti, hoc est confirmatio evangelicae praedicationis, quia, sicut dicit Apostolus, testamentum in mortuis confirmatum est (Hebr. IX, 17) . Quid Evangelium nisi testamentum est amoris, sicut lex fuerat timoris? Unde et Apostolus conversis Judaeis ait: Non enim subditi estis iterum in timore (Rom. VIII, 15) . Et rursum: Finis praecepti charitas de corde puro (I Tim. I, 5) . Et per semetipsam Veritas: Ignem veni mittere in terram, et quid volo nisi ut ardeat? (Luc. XII, 49.) Hoc igitur testamentum amoris in hoc maxime Dominica passio confirmavit, cum pro nobis moriendo, illam nobis dilectionem exhibuit, qua major esse non possit. Unde et ipsemet ait: Majorem hac dilectionem nemo habet, ut animam suam ponat quis pro amicis suis (Joan. XV, 13) . In hoc etiam testamentum hoc confirmavit, quod pro doctrina evangelicae praedicationis usque ad mortem perstitit, et moriendo monstravit, quod nascendo non potuit, sicut et ille qui testamentum aliquod suis haeredibus componit, dum in pristina voluntate perseverat moriens, testamentum suum confirmat, quod nequaquam delens, vel in aliquo corrigens, ipsum omnino tunc roborat. Unde bene sanguis Domini potius quam corpus ejus Novi Testamenti, ut diximus, fuerat dicendus.
 
 
-[0686C] {#pl.178.0686c}
+[686C] {#pl.178.686c}
 Illud autem quod ait: Non bibam amodo de hoc genimine vitis usque in diem illum cum illud bibam vobiscum novum in regno Patris mei (Matth. XXVI, 29) , sic intelligo, tanquam si diceret: Non celebrabo ulterius in sacramento passionem carnis meae, donec id faciam vobiscum tanquam novum in regno Patris mei. Sacramentum quippe Christi tunc quasi novum sumitur, cum ipsum sumentes plena fide, accedentes ipsos innovat, et a veteri homine, quem per transgressionem imitantur, in novum transmutat, dum ipsum per obedientiam usque ad mortem sequi sunt parati. Quales nequaquam tunc aderant discipuli in fide adhuc maxime, et a temporis articulo potissimum infirmi, nec adhuc in regno Dei traditi, ut in eis videlicet regnaret Deus, cui nondum soliditate fidei adhaerebant, ejus dominio penitus subditi. Quasi ergo vetus et non novum tunc acceperunt ipsum sacramentum, et tanquam adhuc extra regnum Dei manentes, quia nondum in Deo sic eos constantia fidei confirmaverat, ut hoc percipiendo novi jam facti, mererentur in novitate illa ita sicut post resurrectionem confirmari. Bibet tunc Christus de hoc genimine vitis cum eis, id est de sanguine suo, qui est vitis eorum tanquam palmitum, cum illis digne sacramenta suae passionis communicantibus, sic inde sitim suam in ipsis reficiet. Qui enim salutem hominum sitit vel esurit, tunc de ipsa reficitur, cum eam impleri laetatur. Fortassis et ex hoc sacramentum Dominicae passionis quasi vetus ante resurrectionem exstitit, et postmodum novum fuit, quia cum adhuc passibile corpus et corruptibile vel mortale gestaret, veteri homini per hoc similis fuit, antequam resurgendo de hac vita poenali ad novitatem futurae perveniret. Dum ergo mortalis fuit, et se talem, qualis tunc erat, in sacramento dedit, quodammodo vetus et non novum fuit illud sacrificium comparatione videlicet novi, quod nunc in humanitate sumimus immortali jam et incorruptibili. Lucas vero ait: Hic calix novum testamentum est in sanguine meo (Luc. XXII, 20) , id est pactum vel promissio vobis a Deo facta, de vestra scilicet redemptione in mea passione. Ubi enim nos habemus testamentum, in Hebraeo habetur pactum. Qui enim legem Domini suscipiunt, cum eo quoddam ineunt pactum, sive ille cum ipsis, cum ipsi videlicet legis obedientiam, ille promittat remunerationem.
 
 ### PROBLEMA HELOISSAE VII.
 
 
-[0687B] {#pl.178.0687b}
+[687B] {#pl.178.687b}
 PROBLEMA HELOISSAE VII.
 Quid est etiam quod in Luca legimus duos calices, vel eumdem bis Dominum dedisse discipulis? Sic quippe scriptum habetur: Et cum facta esset hora, discubuit, et duodecim apostoli cum eo. Et ait illis: Desiderio desideravi hoc Pascha manducare vobiscum antequam patiar. Dico enim vobis quia ex hoc non manducabo, donec illud impleatur in regno Dei. Et accepto calice, gratias egit, et dixit: Accipite et dividite inter vos. Dico enim vobis quod non bibam de generatione vitis, donec regnum Dei veniat. Et accepto pane, gratias egit, et fregit, et dedit eis, dicens: Hoc est corpus meum quod pro vobis datur. Hoc facite in meam commemorationem. Similiter et calicem postquam coenavit dicens: Hic est calix novum testamentum in sanguine meo (Luc. XXII, 14 et seq.)
 
 ### SOLUTIO ABAELARDI.
 
 
-[0687C] {#pl.178.0687c}
+[687C] {#pl.178.687c}
 SOLUTIO ABAELARDI.
 Pascha, quod secundum legem parare discipulos miserat, vetus est Pascha, in esu videlicet agni vel hoedi cum lactucis agrestibus. Quod etiam Pascha dicit se desiderasse, ut hoc cum discipulis manducaret, antequam pateretur, quia ante passionem, non postea voluit in figuris celebrari vetera, quae supervenientibus novis essent projicienda. Quod et ipse Dominus patenter insinuat, cum de novo sacramento tantum dixerit: Hoc facite in meam commemorationem, tanquam vetus jam finiens, et solummodo novum deinceps statuens. Cum enim dixisset: Hoc est corpus meum, quod pro vobis tradetur, statim adjunxit: Hoc facite in meam commemorationem. Unde et Apostolus: Quotiescunque enim manducabitis panem hunc et calicem bibetis: mortem Domini annuntiabitis donec veniat (I Cor. XI, 24) . Est igitur missae celebratio Dominicae Passionis commemoratio, ad quam unusquisque fidelium tanta compassionis devotione debet accedere, quanta eum pro se crucifixum debet conspicere. Ut ergo haec Dominicae passionis memoria nostris mentibus inhaereat, et in ejus amorem semper accendat, quotidie in ejus altari hoc ejus sacrificium debet immolari. Hoc, inquit, facite, hoc est ipsum corpus meum, non jam pro vobis traditum, sed tradendum in memoriam tantae meae dilectionis conficite, ut inde quoque tantae dilectionis flamma sitis accensi, ut communicare possitis passioni. Bis eumdem calicem dare voluit, ut per hoc exprimeret nos calicem ejus non solum in sacramenti perceptione, verum etiam in passionis imitatione accipere debere. Unde et Psalmista: Calicem salutaris, hoc est veri Jesu, accipiam (Psal. CXV, 13) , eum videlicet per passionis quoque virtutem imitando. Et quia mortem tolerare non est humanae infirmitatis, sed collatae nobis a Deo virtutis, ipse est invocandus, a quo ista speranda est virtus, in qua non tam nostram utilitatem, quam ejus gloriam quaerere debemus, quae per nomen ejus significatur. Sicut enim ignominiosa dicuntur quae nomine digna non videntur, ita e contrario quaeque gloriosa nomine digna sunt et fama.
 
 
-[0688B] {#pl.178.0688b}
+[688B] {#pl.178.688b}
 Nomen igitur Dei invocamus, cum ea quae facimus ad gloriam ejus intendimus, ut ille potius in nobis, quam nos ipsi, glorificetur atque laudetur, a quo in his virtutem accipimus, ad quae infirmi ex nobis sumus. Hinc et Apostolus: Qui glorificatur, inquit, in Domino glorietur (I Cor. I, 34) ; hoc est qui in se aliquid virtutis vel pretii recognoscit, non se inde, sed Deum quaerat honorari; nec id virtuti suae, sed divinae ascribat gratiae non a se, sed a Deo id recognoscens esse. De hoc calice, quem Christi passionem imitando sumimus; illud est quod filiis Zebedaei ait: Potestis bibere calicem, quem ego bibiturus sum? (Matth. XX, 22) . Hoc est, me per passionem imitari posse confiditis? Bene autem de hoc calice primo, et non de secundo, dicipulis, ait: Accipite, et dividite inter vos. Calicem quippe Christi ab eo accipientes inter nos dividimus, cum eum diversis generibus passionum imitamur. In perceptione vero sacramenti non est divisio, quia ibi est una ipsius capitis non membrorum oblatio, quae a malis aeque ut a bonis sacerdotibus virtute divinorum verborum conficitur. Accipite, inquit, calicem, hunc a me, quem postea inter vos dividatis, quia deinceps non bibam de generatione vitis, hoc est non celebrabo hanc hostiam meae passionis, donec regnum Dei veniat, hoc est vita coelestis, in qua solus Dominus, non peccatum regnat, per passionem meam fidelibus patefiat. Bene calicem imitationis calici praemisit sacramenti, quia hi soli condigni sunt Dominicae mensae communicare, qui passionem ejus imitari et crucem ejus parati sunt tollere. Unde et scriptum est: Ad mensam magnam sedisti, scito quoniam talia oportet te praeparare (Eccli. XXXI, 12 juxt. LXX) . Novum, non vetus testamentum tradens, tam panem quam calicem accipiens, gratias agit, innuens per hoc hic esse completum, quod ibi fuerat praefiguratum, et de veritate potius quam de umbra Deum esse glorificandum.
 
 
-[0688D] {#pl.178.0688d}
+[688D] {#pl.178.688d}
 Superius tamen se desiderasse dixit vetus quoque Pascha cum discipulis celebrare, ne sic ab ipso nova sacramenta susciperent, ut a Deo tradita vetera non aestimarent. Quae etiam vetera eis adhuc veteribus tunc maxime congruebant, ut hoc praecipue Dominus deberet cum eis celebrare quod eis potissimum videbat convenire, tanquam in hoc suo desiderio id se innuere intenderet, quod hoc eorum arguendae vetustati videbat potissimum convenire. De qua ut ad novitatem eos transferendos esse innueret, vel admoneret, novum veteri testamentum statim subjunxit, ut sic quodammodo illud quoque vetus in novum transiret: dum illi scilicet vetustatem deponentes, de regno peccati in regnum transirent Dei, et in veteri Pascha non jam litteram, sed spiritalem intelligentiam sequerentur; et sic de vetustate litterae ad novitatem spiritus deferrentur: quod est Christum nunc etiam cum eis vetus Pascha manducare, et ipsum in novum commutare cum ibi illud figurari perpendimus, quod in novo consummari credimus. Unde et ipse post resurrectionem statim incipiens a Moyse et interpretans in omnibus Scripturis, vetus sacramentum in novum convertit, dum illud per intelligentiam huic applicuit, et quasi rotam in rota conclusit, et aquam legis in vinum Evangelii convertit. Et jam etiam vetus Pascha tanquam mutatum in novum nobiscum manducat, quia tunc eum reficimus ac delectamus, dum sic istud sumimus, sicut in illo sumendum edocti mystice sumus, in esu videlicet agni et haedi, et agrestibus lactucis, vel caeteris sibi constitutis. Vetus Pascha, non novum cum discipulis Christus manducat; ipse quippe ipsum est Pascha novum, juxta illud Apostoli: Etenim Pascha nostrum immolatus est Christus (I Cor. V, 7) , quando nostra hostia ipse est factus, et ipsum in sacramento quotidie sumimus. Recte quoque hinc vetus Pascha cum discipulis celebravit, cum ipse adhuc in veteri homine esset ex corporis mortalitate, sicut illi ex morum similitudine. Sic econtrario quasi novus cum novis novum genimen vitis nunc bibit, dum ipse per immortalitatem, et isti per morum diversitatem, depositio veteri homine, veri sacrificii delectantur novitate, et tanquam ipse cum eis bibit, dum caput in membris agit. Vetus Pascha calicem non habuit, quia lex ad perfectum nihil adduxit (Hebr. VII, 19) , ideoque in ejus sacrificio perfecta non debuit esse refectio.
 
 ### PROBLEMA HELOISSAE VIII
 
 
-[0689D] {#pl.178.0689d}
+[689D] {#pl.178.689d}
 PROBLEMA HELOISSAE VIII
 Quod Dominus pro adultera liberanda Judaeis respondit: Qui sine peccato est vestrum, primus in eam lapidem mittat (Joan. VIII, 7) , et sic eam eruit, nonnihil habet quaestionis. Cum enim eam lapidari non permittit, nisi ab eo qui peccato careat, omni homini vindictam exercere videtur interdicere, cum nemo mundus sit a sorde, nec infans, cujus unius diei vita sit super terram (Job XIV, 4 juxt. LXX) .
 
 ### SOLUTIO ABAELARDI.
 
 
-[0690A] {#pl.178.0690a}
+[690A] {#pl.178.690a}
 SOLUTIO ABAELARDI.
 Dominus Jesus ex Judaeis solus inter eos fuit sine peccato, hic adulteram lapidat, et feminam servat, dum misericorditer ei parcit, et sic a flagitiis suis poenitentem convertit. Tale est ergo quod ait: Qui sine peccato est vestrum, primus in eam lapidem mittat, ac si aperte dicat: Ei lapidandam dimittite, qui ex vobis solus est a peccato immunis. Ipse primus in lapidandam dirigit lapidem, cum ei prius poenitentiam inspirat; et illa postmodum per satisfactionem se macerat, et carnem ne spiritui amplius reluctetur, domat, ut jam mortificata mundo, deinceps vivat Deo, et mactentur vitia, conservata natura. Denique et Dominus ait: Mihi vindictam, et ego retribuam (Rom. XII, 19) . Tunc quippe Deo vindictam reservamus, quando ipse in nobis potius, quam nos ipsi, hanc operatur. Unde et homini, non Deo, dictum est: Non occides (Exod. XX, 13) . Ab ipso utique nobis hoc interdicitur, qui sub nullo praecepto conclusus, id sibi deberi patenter profitetur. Ego occidam, inquit, et ego vivere faciam (Deut. XXXII, 39) . Ipse in nobis occidit et parcit, cum tanquam adminiculo quodam nobis utens, nos praeceptis suis reos occidere vel innocentibus parcere facit, ut ei potius quam nobis ista debeant imputari. Nam cum aliquis potens per operarios suos aliquid agit, non tam istorum quam illius opus illud esse dicitur, hoc est, non illorum, qui operando faciunt, sed illius magis, qui per illos fecit haec fieri.
 
 
-[0690C] {#pl.178.0690c}
+[690C] {#pl.178.690c}
 Homo itaque prohibetur occidere, non Deus in homine. Tunc autem occidit homo, et non in eo Deus, quando propria malignitate id agit, non praeceptione Dei, hoc est, quando id ex se, non ex lege facit, et suae malitiae magis quam divinae obedit justitiae. Tunc gladium accipit non ad exercendam justitiam, ut vindicet iniquitatem: sed ut suam compleat impietatem. De qualibet Veritas ait: Qui acceperit gladium, gladio peribit (Matth. XXVI, 52) . Qui acceperit, inquit, per se, non cui traditus fuerit a potestate, iste gladio perdendus est juste, qui gladio uti praesumpsit injuste. Cum autem quasi gladium miles sibi a rege traditum exercet ad vindictam, Rex in eo id agit, cujus ille operarius in hoc exstitit. Unde Augustinus De civitate Dei libro primo 5 : « Non occides, his, inquit, exceptis, quos Deus occidi jubet sive data lege, sive pro tempore ad personam expressa jussione. Non autem ipse occidit, qui ministerium debet jubenti, sicut adminiculum gladius utenti. » Idem in Quaestionibus Exodi 6 : « Israelitae furtum non fecerunt spoliando Aegyptios, sed Deo jubenti ministerium praebuerunt, quemadmodum minister judicis occidit eum quem lex jussit occidi. Profecto si id sponte faciat, homicida est, etiamsi cum quem occidit, scit occidi a judice debuisse. » Item in Quaestionibus Levitici 7 : « Cum homo iste occiditur, lex eum occidit, non tu. » Ex his profecto verbis patenter docemur nec homicidium nec furtum proprie dici, quod ex obedientia committimus, cum id recte geramus in quo Dei jussionem implemus. Quidquid ad Domini possessionem pertinere videtur, Dei potius quam hominis esse dicendum est. Nec quisquam eorum dominus est, sed dispensator, quandiu hoc habet Domino permittente, nec quisquam hoc ei subripit injuste, qui hoc accipit Domino jubente. Cujus tantum sunt illa a quo, quandiu vult, nobis sunt commissa, atque in diversos, prout voluerit, dispensatores transitura: qui tanto minus haec dispensare et habere digni sunt, quanto minus eum recognoscunt a quo haec ei sunt commissa. Quales utique infideles erant Aegyptii, haec magis amittere quam habere digni.
 
 ### PROBLEMA HELOISSAE IX.
 
 
-[0691B] {#pl.178.0691b}
+[691B] {#pl.178.691b}
 PROBLEMA HELOISSAE IX.
 Dominus leprosum, sicut Matthaeus refert, tactu suo mundatum ad sacerdotis judicium misit, et offerre id jussit quod lex talibus offerendum praecipit (Matth. VIII, 2) . Unde super hoc quaestione movemur qua ratione Dominus in hoc facto legi contraire simul et obtemperare videatur. Leprosum quippe tetigit, quod lex prohibet, et mundatum ad sacerdotem misit, et ad offerendam hostiam, sicut lex jubet.
 
@@ -183,25 +182,25 @@ Sicut ipse Dominus ait: Usque ad Joannem lex et prophetae (Luc. XVI, 16) , hoc e
 ### PROBLEMA HELOISSAE X.
 
 
-[0691D] {#pl.178.0691d}
+[691D] {#pl.178.691d}
 PROBLEMA HELOISSAE X.
 Quid est illud in Evangelio Lucae, quod diviti damnato Abraham dicit: Et in his omnibus inter nos et vos chaos magnum firmatum est, ut hi qui volunt hinc transire ad vos, non possint, neque inde huc transmeare? (Luc. XVI, 26.) Quomodo enim aliqui excaecati sunt, ut de refrigerio tantae quietis ad poenas damnatorum transire velint, vel eis aliquod impendere beneficium jam omnino inaniter affectent, quos a misericordia Dei penitus exclusos vident?
 
 ### SOLUTIO ABAELARDI.
 
 
-[0692A] {#pl.178.0692a}
+[692A] {#pl.178.692a}
 SOLUTIO ABAELARDI.
 Abraham, in cujus sinu Lazarus est susceptus, Deus est, qui fideles suos de hujus vitae miseriis ad futurae vitae refrigerium nobis adhuc occultum tanquam in quoddam secretum quietis suscipit. Ad hunc anima damnata loquitur quasi supplicando, dum eum sui desideret misereri. Abraham ei de sententia sua constituta respondet, cum eum intelligere facit inaniter eum desiderare, quod nullatenus eidem potest evenire. Hoc est autem quod eum intelligere facit, quod subjungit: Et in his omnibus inter nos et vos chaos magnum firmatum est, etc. In his omnibus, hoc est, in utrisque praedictis, de consolatione scilicet justorum et cruciatu malorum, chaos magnum firmatum est, et hoc est impedimentum tantum divino judicio perenniter constitutum, ut qui volunt ad vos hinc transire non possint. Transire hoc loco de refrigerio justorum ad poenas malorum intelligimus velle his quoque subvenire, qui damnati sunt et quasi hoc beneficium justorum illis afferre; vel inde huc illos educere, sicut fideles quotidie faciunt in hac vita, dum orationibus vel eleemosynis suis his quoque subvenire nituntur, quos in poenis purgatoriis esse putant, cum omnino sint damnati. Non ergo de illis qui in illo refrigerio sunt intelligimus, ut hanc de damnatis compassionem habeant, sed de viventibus adhuc, sicut dictum est, fidelibus. Non enim Abraham dixit, ut hi de istis qui sunt hic, volunt ad vos hinc transire; sed simpliciter dixit, hi qui volunt, sive adhuc vivi, sive jam defuncti. Nos autem, ut diximus, propter viventes hoc dictum accipimus, qui parabolice dicuntur de refrigerio justorum transire ad loca poenalia damnatorum, vel inde huc transmeare: quae videntur ejusdem esse sententiae. Tale quippe est eos de refrigerio justorum transire ad poenas damnatorum, vel huc meare, tanquam illis quoque, qui damnati sunt, ita compati, ut bonis operibus suis hoc refrigerium velint illis impertiri, et quodammodo transportare, vel eos inde huc educere, ut eadem sententia in diversis videatur verbis.
 
 ### PROBLEMA HELOISSAE XI.
 
 
-[0692C] {#pl.178.0692c}
+[692C] {#pl.178.692c}
 PROBLEMA HELOISSAE XI.
 
 
-[0692D] {#pl.178.0692d}
+[692D] {#pl.178.692d}
 Quid est quod in eodem evangelista legimus Dominum dicere: Dico autem vobis quod ita gaudium erit in coelo super uno peccatore poenitentiam agente, quam super nonaginta novem justis, qui non indigent poenitentia? (Luc. XV, 7.) Multo quippe melius est ac perfectius peccatum cavere quam commissum emendare, et multos quam unum bene agere: Unde hoc magis quam illud Deo constat placere. Quid est ergo quod Deus unius peccatoris poenitentiam plus approbat quam multorum justorum perseverantiam?
 
 ### SOLUTIO ABAELARDI.
@@ -211,140 +210,140 @@ Quo quisque amplius de peccato alicujus dolet, magis de correptione ipsius gaude
 ### PROBLEMA HELOISSAE XII.
 
 
-[0693A] {#pl.178.0693a}
+[693A] {#pl.178.693a}
 PROBLEMA HELOISSAE XII.
 
 
-[0693B] {#pl.178.0693b}
+[693B] {#pl.178.693b}
 Illud quoque nonnihil quaestionis habet quod in Matthaeo legimus de operariis in vineam missis, quorum priores tantum novissimis invidisse videntur, et adversus patremfamilias murmurasse ut tale mererentur reponsum: An oculus tuus nequam est, quia ego bonus sum? (Matth. XX, 15.) In futura quippe vita, ita cuique beatorum sufficiet bravium susceptum, ut nemo plus ibi habere appetat quam accipiet, ubi erit tanta omnium charitas, ut unusquisque alterius bonum diligat tanquam suum, nec a voluntate Domini quisquam discrepare possit, nec per malum invidiae adversus aliquem possit nequam oculum habere, maxime cum invidia hos, in quibus est, tantum affligat et cruciet, ut de ipsa poeta dixerit. Invidia Siculi non invenere tyranni Majus tormentum (HORAT. EPIST. epist. I, V. 58, 59.) Et alibi: Invidus alterius rebus macrescit opimis. (Ibid. vers. 57.)
 
 ### SOLUTIO ABAELARDI.
 
 
-[0693C] {#pl.178.0693c}
+[693C] {#pl.178.693c}
 SOLUTIO ABAELARDI.
 Sciendum vero in omni parabola non tam rei veritatem expressam esse quam ex parte aliqua rei similitudinem inductam esse, et saepe historiae veritati similitudinem quasi rem gestam adjungi. Cum enim de divite et Lazaro gestum esse creditur in duabus personis, vel saepius in multis, quod hujus anima sit salvata, illius damnata, nequaquam juxta litteram accipi potest quod dives Abrahae dicit: Mitte Lazarum, ut extremum digiti sui intingat in aquam et refrigeret linguam meam (Luc. XVI, 24) . Non enim animarum est digitum vel linguam in se habere, sed corporum tantum. Quod ergo de his dicitur, non ad veritatem pertinet rei gestae secundum proprietatem litterae. sed ad similitudinem inductam ex aliqua parte. Sic et hoc loco, cum murmurare dicuntur quidam et tanquam indignari alios sibi adaequari; murmuratio ista non indignationis, sed admirationis est accipienda. Qui enim murmurant, mirantur id fieri quod non credebant. Unde murmuratio illa nunc dicitur multorum fidelium admiratio, quod sibi videbunt in praemio adaequari, quos pauciori tempore noverant operari. Similiter oculus nequam per similitudinem dicitur hominum invidorum, qui inde adversus alios commoventur, quod quasi contra rationem factum, quod non crediderant, mirantur. Tale est ergo, An oculus tuus nequam est, quia ego bonus sum? tanquam si diceret. Nunquid ex eo quod vides per meam bonitatem factum commoveris more mundi ex iniquitate ad indignationem? Ac si diceret: Nequaquam sic convenit. Hoc autem Dominum cuiquam dicere, est ipsum facere, hoc intelligere, quod non hinc debeat indignari, sed magis laudare Deum.
 
 ### PROBLEMA HELOISSAE XIII.
 
 
-[0694A] {#pl.178.0694a}
+[694A] {#pl.178.694a}
 PROBLEMA HELOISSAE XIII.
 Quaestio illa de peccato in Spiritum sanctum irremissibili nos quoque sicut multos commovet. Quomodo enim quis in Filium Dei, et non in Spiritum sanctum peccare potest cum unus offendi nequaquam sine alio queat, et unius offensam in utrumque redundare sit necesse; cum nequaquam cuiquam possit esse placatus; cui fuit ille offensus?
 
 ### SOLUTIO ABAELARDI.
 
 
-[0694B] {#pl.178.0694b}
+[694B] {#pl.178.694b}
 SOLUTIO ABAELARDI.
 Antequam solutionem, prout possumus, ponamus; praemittenda sunt, et ex diversis evangelistis colligenda hujus sententiae verba, et unde ipsa pendeat praemittendum, ut facilius ad solutionem sit perveniendum. Sicut ergo Matthaeus refert, cum daemonium quemdam Dominus curasset et invidi Pharisaei dicerent eum id facere per spiritum nequam, non per Spiritum sanctum, Dominus ait: Si ergo in Beelzebub ejicio daemones, filii vestri in quo ejiciunt? Si autem in Spiritu Dei ejicio daemones, igitur pervenit in vos regnum Dei (Matth. XII, 27) . Et post aliqua: Ideo dico vobis: Omne peccatum et blasphemiae remittetur hominibus: Spiritus autem blasphemiae non remittetur. Et quicunque dixerit verbum contra Filium hominis, remittetur ei; qui autem dixerit contra Spiritum sanctum, non remittetur ei neque in hoc saeculo, neque in futuro (ibid., 31) . Marcus vero sic ponit: Amen dico vobis, quoniam omnia dimittentur filiis hominum peccata et blasphemiae, quibus blasphemaverant; qui autem blasphemaverit in Spiritum sanctum, non habebit remissionem in aeternum; sed reus est aeterni delicti; quoniam dicebant: Immundum spiritum habet (Marc. III, 28, 29) . Lucas vero sic scribit Dominum dicere: Quicunque confessus fuerit me coram hominibus, et Filius hominis confitebitur illum coram angelis Dei. Qui autem negaverit me coram hominibus, negabitur coram angelis Dei. Et omnis qui dicit verbum in Filium hominis, remittetur illi. Ei autem, qui in Spiritum sanctum blasphemaverit non remittetur (Luc. XII, 8) .
 
 
-[0694D] {#pl.178.0694d}
+[694D] {#pl.178.694d}
 His itaque praemissis, primo distinguendum est quid sit peccatum blasphemiae in Filium hominis, et quid in Spiritum sanctum. Quantum vero aestimo, ille peccat blasphemando in Filium hominis, qui Christo detrahit eum denegando Deum non tam per malitiam quam per errorem, ex assumpta nostrae infirmitatis natura, quam in eo conspicit. Hoc enim innuit, cum dicit Filium hominis potius quam Filium Dei ut propter infirmitatem hominis quam ex matre nascendo suscepit, non credatur in eo fortitudo Dei. Quod quidem peccatum ex ignorantia tanquam invincibili, plurimum excusabile videtur, cum hoc nequaquam humana ratione, sed Deo tantum inspirante percipi posset, ut videlicet Deus homo fieret. Unde et ipsemet Christus profitetur: Nemo venit ad me, nisi Pater meus traxerit illum (Joan. VI, 44) ; quia non est humanae rationis hoc in Christo percipere, quod solummodo fit Deo inspirante. Blasphemare vero in Spiritum sanctum, est manifeste bonitati Dei, qui Spiritus sanctus intelligitur, ita scienter ex invidia detrahere, ut beneficia, quae per Spiritum sanctum, hoc est divinae bonitatis gratiam non dubitant fieri, per invidiam tribuant maligno Spiritui, sicut Pharisaei faciebant, dum turbam credentem his quae videbant, miraculis, a Christo per invidiam avertere niterentur. Quorum peccatum si diligentius consideremus, gravius esse videtur quo diabolus corruit. Etsi enim Pharisaei Christum non credebant Deum, hominem tamen justum ex. vita et operibus ejus ignorare non poterant, nec ista, quae faciebat, per Spiritum sanctum facta esse.
 
 
-[0695B] {#pl.178.0695b}
+[695B] {#pl.178.695b}
 Cum ergo contra conscientiam suam haec dicerent per malignum spiritum, quae fieri non dubitabant per Spiritum sanctum; profecto scienter mentientes ipsum Spiritum sanctum asserebant esse spiritum malignum. In quo longe magis praesumpsisse videntur mentiendo, quam diabolus superbiendo. Diabolus quippe, quamvis appetierit Deo similis esse et per se regnum obtinere, non tamen intantum ibi excessisse credendus est, ut in tantam prorumpere blasphemiam auderet, ut Deum mentiri esse malum sustineret. Unde blasphemia istorum non minor superbia illorum, sed etiam magis exsecrabilis videtur, ut omnino a venia excludi sit digna. Nequaquam tamen dicimus quod poenitentia talium, si esset, indulgentiam non impetraret; sed ex sententia Domini omnes tales credimus ita Spiritum Dei exacerbasse, ut in sua obstinati malitia, penitus exclusi fuerint a gratia.
 
 
-[0695C] {#pl.178.0695c}
+[695C] {#pl.178.695c}
 Hanc autem manifestam gratiam Dei, quae se in Christo per effectum miraculorum revelat, Lucas superius per digitum Dei designat, ipso dicente Domino: Porro si in digito Dei ejicio daemonia (Luc. XI, 20) . Manus quippe sive dextera, vel brachium Dei Filius ejus dicitur: in hac manu digitus est manifesta quaelibet sancti Spiritus operatio. Digito quippe maxime utimur in demonstratione corporalium rerum, unde digitum Dei Spiritum ejus dicit, cum gratiam suam per aliquem effectum beneficii patenter exhibet, ut non nisi Dei opus illud credatur, etsi nonnulli per invidiam more Pharisaeorum illud calumnientur. Et hoc est hoc peccatum blasphemiae in Spiritum sanctum, per quem remissio fit peccatorum irremissibile permanere. Quod autem dictum est; Quicunque dixerit verbum contra Filium hominis, remittetur ei, sic accipe, quod nullus, qui, ut dictum est, non per malitiam, sed per errorem detraxerit honori Christi, propter hoc damnabitur, cum haec ignorantia invincibilis similem eum faciat illis pro quibus Dominus in passione sua sive Stephanus oraverit. Pietati quippe atque rationi convenit, ut quicunque lege naturali creatorem omnium ac remuneratorem Deum recognoscentes, tanto illi zelo adhaerent, ut per consensum, qui proprie peccatum dicitur, eum nitantur nequaquam offendere, tales arbitremur minime damnandos esse: et quae illum ad salutem necessum est addiscere, ante vitae terminum a Deo revelari sive per inspirationem, sive per aliquem directum quo de his instruatur, sicut in Cornelio factum esse legimus de fide Christi ac perceptione baptismi (Act. II) . Quod et patenter illa videtur astruere sententia: Si cor nostrum non reprehenderit nos, fiduciam habemus ad Deum (I Joan. III, 21) ; et cum Dominus dicat, majorem hac dilectionem nemo habet, ut animam suam ponat quis pro amicis suis (Joan. XXV, 13) , nequaquam de his diffidendum videtur qui zelo legis, quamvis Christum non noverint, mori pro Deo sustinent, cum sit facile Deo talibus statim inspirare quid de Christo sit credendum antequam de corpore recedat anima, ne infidelis transeat ex hac vita.
 
 ### PROBLEMA HELOISSAE XIV
 
 
-[0696B] {#pl.178.0696b}
+[696B] {#pl.178.696b}
 PROBLEMA HELOISSAE XIV
 Quid est quod fidelium mentes Dominus componens, et ea computans bona, quibus beatitudinem promereri possunt, modo in singulis dicit eos beatos, in quibus sunt tanquam unum quodque facere sufficiat beatum sicut esse declaratur ex remunetione eorum subjecta? Sic quippe dicitur: Beati pauperes spiritu, quoniam ipsorum est regnum coelorum (Matth. V, 2) . Et similiter in caeteris singulis remuneratio supponitur, ex qua unaquaeque gratia sufficere videtur ad salutem. Quas etiam distingui petimus diligenter, quo melius appareat utrum singulae sufficiant, si non in eodem homine simul occurrant.
 
 ### SOLUTIO ABAELARDI.
 
 
-[0696C] {#pl.178.0696c}
+[696C] {#pl.178.696c}
 SOLUTIO ABAELARDI.
 Septem sunt bona tanquam septem beatitudinibus distincta, quibus ad supernae gaudia vitae meremur pertingere. Nam illa quae quasi octava supponitur, probatio magis est praecedentium beatitudinum quam illis tanquam diversa, connumeranda; ubi videlicet dicitur: Beati qui persecutionem patiuntur propter justitiam, quoniam ipsorum est regnum coelorum (Matth. V, 10) . Nam quia fidelibus beatis persecutiones maxime constat imminere, nequis eos propter hoc crederet minus esse beatos, ideo praedictis beatitudinibus istud supposuit tanquam si diceret: Nec minus isti tales beati sunt, cum persecutiones sustinent; sed magis hinc probantur, cum in eis non deficiunt. Tres autem fidelium ordines constat esse, unum videlicet continentium, alterum rectorum, tertium conjugatorum. In tribus autem praecedentibus beatitudinibus continentes diligenter describi arbitror: post has autem tres, duas proximas ad rectores maxime referendas arbitrer, sicut duas ultimas ad conjugatos, et est ordo congruus secundum meritorum gradus. Ordo quippe continentium, perfectione vitae prior est caeteris. Secundus est rectorum, qui, quamvis sint potestate ipsis quoque continentibus digniores, gratior tamen exstitit patriarchae pulchra Rachel et sterilis, quam Lia lippa et fecunda (Gen. XXIX) ; et melior pars Mariae tanquam in otio vacantis, quam Marthae cibum ministrantis (Luc. X, 39 et seq.) . Ultimus ordo est conjugatorum: qui longe a continentibus distant, et rectoribus aequari non merentur quamvis utrique in activa sint occupati. Nam, ut postmodum Veritas ait: Qui docuerit et fecerit legem (quod est doctorum et Ecclesiae praelatorum) magnus vocabitur in regno coelorum (Matth. V, 19) , sicut continens, maximus, et conjugatus minimus.
 
 
-[0697B] {#pl.178.0697b}
+[697B] {#pl.178.697b}
 Ab his ergo, qui virtute sunt maximi, et priores apud Deum dignitate religionis, inchoans, in tribus eorum sanctitatem comprehendit, cum eos videlicet pauperes spiritu, mites ac lugentes describit. Beatus dicitur, quasi bene actus, hoc est in bonis moribus compositus. Pauperes spiritu dicuntur, qui paupertatem non necessitate sustinent, hoc est Dei, quo fervent, edocti ratione, hanc appetant, divitias contemnentes, et eas tanquam nocivas fugientes, attendentes quod Dominus ait: Facilius est camelum intrare per foramen acus quam divitem in regnum coelorum (Matth. XIX, 24) . Spiritum itaque hoc loco rationem dicit, sicut et Apostolus id secutus ait: Caro concupiscit adversus spiritum, et spiritus adversus carnem (Galat. V, 17) . Quis enim nesciat concupiscentiam animae potius quam corporis esse? Sed tunc caro adversus spiritum concupiscit, cum in eadem anima sensualitas, hoc est delectatio ex infirmitate carnis veniens, rationi repugnat, ut, juxta Apostolum, saepe victi faciamus, quae nolumus, hoc est quae facienda esse non approbamus. Cum ergo spiritus, hoc est ratio, suggesserit nos facere quod debemus, et nos inde carnalitas retrahit; in quo perficiendo nonnulla difficultas incumbit: vincitur spiritus dominante carne, et ei subjicitur, ut homo jam carnalis vel animalis sit dicendus, desideriis carnis more pecudum deditus.
 
 
-[0697C] {#pl.178.0697c}
+[697C] {#pl.178.697c}
 Quoniam ipsorum est regnum coelorum. Inde pauperes spiritu probat esse beatos, quia qui rationabiliter terrena contemnunt, coelestia promerentur.
 
 
-[0697D] {#pl.178.0697d}
+[697D] {#pl.178.697d}
 Pauperes itaque spiritu sunt qui tam possessionis quam honoris ambitionem propter Deum postponunt, et nihil ad voluptatem appetunt; sed contenti necessariis, a licitis quoque abstinent, ne voluptatibus terrenis capiantur, et Deo magis quam saeculo dare operam contendunt. Tales sunt, qui a tumultuosa saeculi vita transeunt ad quietem monasticam, ut tanto purius Deo et sibi vacent, quanto magis remoti sunt a curis saeculi, et tanto facilius ad coelos evolent, quanto magis terrenis sarcinis exonerati sunt. Quod et Hieronymus in illo principe monachorum praefiguratum attendens, quodam loco ait: Elias ad coelorum regna festinans, melotem reliquit in terris. Hi tales cum pauperes spiritu facti fuerint, mites ac mansueti necesse est fiant. Qui enim in terrenis nihil ambiunt, nequaquam de amissione rerum, vel illatis injuriis in iram accenduntur. His bene se possidentibus, et impetus carnis regendo frangentibus, terra viventium, hoc est vera stabilitas beatorum in praemium supponitur, cum ait: Quoniam ipsi possidebunt terram (Matth. V, 4) . Istam in talibus mansuetudinis et patientiae virtutem Jeremias describens, ait: Bonum est viro, cum portaverit jugum ab adolescentia sua. Sedebit solitarius et tacebit, quia levavit se super se. Ponet in pulvere os suum, si forte sit spes. Dabit percutienti se maxillam, saturabitur opprobriis, quia non repellit in sempiternum Dominus (Thren. III, 27 et seq.) . Jugum monasticae ab adolescentia sua portat, cum quis hoc suscipere non differt, quousque in senio viribus exhaustus hoc praesumat tollere quod non possit portare, et quietem corporis magis quam pacem animae quaerens, voluptates saeculi, quas fugere se mentitur, in monasterio quaerit. Et nihil jam valens operari, tanquam inter apes burdio factus, quod illae congregant, devorat impudenter. Et jam consumptis viribus corporis, quas, quoad potuit, in servitio diaboli expendit, occasione senilis infirmitatis, luxurioso vacat otio, quando eum tanto restrictius vivere decuit, et contra vitia dimicare, quanto se minus victurum novit, et ad percipiendam bravii sui palmam citius perventurum, si hanc meruerit.
 
 
-[0698C] {#pl.178.0698c}
+[698C] {#pl.178.698c}
 Iste talis miser ab adolescentia sua jugum portare non assuetus, sub ipso, quod non potest ferre, cogitur succumbere. Sedet solitarius et tacet professor monasticae disciplinae, cum et nomen monachi et vitae perfectionem sibi vindicat. Monachus quippe solitarius interpretatur, quem beatus increpans Hieronymus, ait: « Quid facis in turba, qui solus es? » Quem omni tempore debere silentio studere beatus asserit Benedictus 8 , cultum justitiae silentium ex testimonio comprobans Isaiae (Isa. XXXII, 17) . Et apostolus hanc praecipue virtutem commendans, ait: Si quis in verbo non offendit, hic perfectus est vir (Jac. III, 2) . Levat se super se, cum se ipsum regens, et opprimens, carnem spiritui subdit: et voluntatem propriam voluntati subjiciens Dei, de seipso gloriose triumphat, attendens quod scriptum est: Melior est patiens viro forti, et qui dominatur animo suo expugnatore urbium (Prov. XVI, 32) . Tunc autem maxime tacere debet, cum alii virtutem ejus divulgant, ne ipse sui praeco factus, in levem evanescat auram, et quanto altior in virtutibus videtur, graviorem superbiendo causam perferat
 
 
-[0698D] {#pl.178.0698d}
+[698D] {#pl.178.698d}
 Taceat ergo quia levavit se super se, ne videlicet haec si fecerit recognoscat, et pavidus oret ne corruat; quia in hac vita, nulli secura est victoria. Quod si forte de se loqui praesumat: non virtutem suam, sed infirmitatem praedicet. Unde et subditur: Ponet in pulvere os suum, si forte sit spes (Thren. III, 29) . Quod est dicere: Tanquam pulverem tentationibus daemonum agitatum, et in operibus non constantem, sed dissolutum profiteatur; et si quando mentis elatio titillaverit, statim se objurgans dicat: Quid superbis, terra et cinis? (Eccli. X, 11.) Quid praesumis, levissime pulvis, quem projicit ventus a facie terrae? haec dicens, et de se pavens, cum terrore cogitet, si forte sit illi spes, ne novissime superbia vincatur, quae non nisi de virtutibus triumphat. Et ne virtutibus extollatur, persecutionibus est humiliandus, ut per patientiam virtus ejus probata coronetur, quae spiritu pauperes facit veros mites. Dabit igitur percutienti se maxillam, et saturabitur opprobriis, quia sive factis, sive verbis injurietur, his tanquam quadam dulcedine saporis oblectatus reficietur. Dat percutienti se maxillam, qui pro Deo gaudet injuriari. Subtrahit econtrario maxillam, qui injurias refugit, vel invitus patitur. Cur autem justus libenter haec toleret, et in passionibus gaudeat, juxta illud, quod de apostolis dictum est: Ibant gaudentes a conspectu concilii, quoniam digni habiti sunt pro nomine Jesu contumeliam pati? (Act. V, 41.) Et etiam supponitur, et propheta ait: Quia non repellet in sempiternum Dominus (Thren. III, 31) . Repulsus a gratia Domini, et miseriis in vita hac expositus videtur justus: unde et de ipso justorum capite scriptum est: Desideravimus eum despectum et novissimum virorum, et putavimus eum quasi leprosum, et percussum a Deo, et humiliatum (Isa. LIII, 2) . De hoc despectu vel repulsione Dei, cum nos in adversis non protegit, scriptum est: Deus repulisti nos (Psal. XLIX, 3) . Sed quia hic, ut dictum est, repellit nos, ut probemur, quos post victoriam assumit, ut coronemur, spes afflictorum, qua triumphant, exponitur cum dicitur: Quia non repellet in sempiternum Dominus, hoc est poenas finiet afflictorum, qui poenas non finiet affligentium.
 
 
-[0699C] {#pl.178.0699c}
+[699C] {#pl.178.699c}
 Et notandum quod Dominus apostolis Novum Testamentum tradens, cum in exordio statim ad paupertatem admonet, ut fecunditatem terrenorum coelesti commutemus felicitate, patenter remunerationem Evangelii a remuneratione legis distinguit, cum ibi coelestium, hic terrenorum tantum promissionem in renumerationem obedientiae constituat. Carnalis quippe populus Israel terrena magis quam coelestia desiderans, hoc in remuneratione accepit, quod magis concupivit, et per ea ad magis obediendum trahendus magis fuerat, quae concupiscebat, ut hac saltem promissione a perverso retraheretur opere, si nondum animus mundari poterat ab iniquitate. Ut enim Apostolus ait: Nihil ad perfectum adduxit lex (Hebr. VII, 19) , nec perfectionem habuit in promissis, sic nec in praeceptis.
 
 
-[0699D] {#pl.178.0699d}
+[699D] {#pl.178.699d}
 Beati qui lugent (Matth. V, 5) . Luctus salubris proprie convenit monachis, sive ille sit poenitentiae de peccato, sive dilationis a regno. Quae duo lacrymarum genera, in Axa filia Caleb praefigurata sunt; cui conquerenti ad patrem, quod ei terram aridam dedisset, et irriguam postulanti, ei pater dedit tam superius irriguum quam inferius (Jos. XV, 19) . Quantum autem de peccatis tam suis quam aliorum lugere conveniat monachum, Hieronymus hujus professionis maximus profitetur dicens: Monachus non doctoris, sed plangentis habet officium, qui se et mundum lugeat, et Domini pavidus praestoletur adventum. Quid enim vita monastica, nisi quaedam est districtioris poenitentiae forma? Lugeant ergo monachi sive hoc, ut dictum est, sive illo modo, ut risum mereantur consolationis de quo vere dicitur: Quoniam ipsi consolabuntur (ibid.) , attendentes illud quod apostolis Dominus promisit: Amen, amen dico vobis quia plorabitis et flebitis vos; mundus autem gaudebit, vos autem contristabimini: sed tristitia vestra vertetur in gaudium (Joan. XVI, 20) . Unde et econtrario reprobis ait: Vae vobis, qui nunc ridetis, quia plorabitis (Luc. VI, 25) . Contrariae quippe vitae contrarios status et exitus habent, cum nunc justi flentes postea rideant, et iniqui modo ridentes, econtrario fleant. Justi sive de perpetratione peccati, sive de dilatione regni consolationem accipiunt, quando ad vitam illam, quae a dolore penitus est immunis, perveniunt.
 
 
-[0700B] {#pl.178.0700b}
+[700B] {#pl.178.700b}
 Beati qui esuriunt (Matth. V, 6) . Post vitam continentium ad ordinem transit rectorum, ita istos instituens in duobus, sicut illos fecerat in tribus. Rectores in populo Dei, non solum ecclesiasticae sunt potestates in sacerdotibus, verum etiam saeculares in regibus. Et notandum quod cum binarius numerus, qui conjugatis convenit, teste Hieronymo, immundus sit, unde et opera secundae diei laudem habere non meruerunt, et bina et bina de immundis animantibus in arcam jussa sunt mitti, non incongrue continentes per ternarium, qui impar numerus est, magis quam binarium describendi esse videntur. Caeteris vero, ubi continentiae virtus omnino non praeminet, magis convenire binarius videtur. Esuries vel sitis justitiae, desiderium magnum est in rectoribus debitae vindictae, ut videlicet mala commissa tantum vindicare velint, quantum se debere cognoscunt, et si non tantum quantum illi meruerint qui deliquerunt. Alioquin misericordia in eis locum non haberet, si videlicet nihil de poena, quam rei meruerunt, relaxarent. Nam et coelestis Judex, quem terreni debent imitari, ita justitiam temperat per misericordiam, ut non tantum reos puniat, quantum illi merentur, sed quantum ipsi convenit, cujus miserationes super omnia opera ejus. Hinc enim de ipso scriptum est: Aut obliviscetur misereri Deus, aut continebit in ira sua misericordias suas (Psal. LXXVI, 10) . Et rursum: Et cum iratus fueris, misericordiae recordaberis (Habac. III, 2) . Superexaltat quippe misericordia judicium, et magis judicem commendat quam vindictam. Haec ergo duo in judice semper esse debent conjuncta, ut et reum puniat per justitiam, et minus quam meruerit per clementiam, quam hic dicit misericordiam. Misericordia quippe a miseris dicta, humana compassio-est ex miseriis aliorum progressa, qua ex infirmitate animi magis quam ex virtute poenas abhorremus, ex hoc uno quod patientem affligunt, tam eas quae sunt justae quam quae injustae. Talis est animi compassio naturalis, sive rationalis sit sive minime, misericordia proprie dicitur, teste Seneca. Clementia autem, quae hoc loco dicta est misericordia, rationabilis tantum dicitur compassio, per quam videlicet eis subvenire volumus, quibus debemus. Quisquis justitiam habet sine misericordia, ut videlicet vindicare velit, nec poenam relaxare, crudelis est. Sin autem e converso, remissus est. Unde bene Dominus hoc loco rectorum mores instruens, nunquam justitiam sine misericordia exerceri approbat: ideoque hoc loco tanquam inseparabiles comites eas sibi sociat. Potest autem remissio poenae in his etiam qui occiduntur nonnulla esse, si videlicet eas abbreviare, vel genus mortis levius eligere studeamus. Alioquin illam incurrimus sententiam: Judicium sine misericordia illi qui non facit misericordiam (Jac. II, 13) . Contraria quippe contrariis conveniunt, ut videlicet quemadmodum misericordes misericordia sunt digni, ita immisericordes hac mereantur privari.
 
 
-[0701B] {#pl.178.0701b}
+[701B] {#pl.178.701b}
 Denique post continentes et rectores ad conjugatos veniens, ait: Beati mundo corde (Matth. V, 8) . Cum ait corde et non corpore, vitam conjugatorum voluptati carnis plurimum indulgentem, et concupiscentiae libidini cedentem insinuat. Etsi enim admistio conjugum habeat indulgentiam, cum in ea incontinentiae suae remedium quaerunt, non ob voluptatem et carnis delectationem more pecudum hanc appetunt: caro tamen ex labe luxuriae nonnullum trahit contagium et immunditiam vel fetorem maculae. Mundi tamen corde sunt, sed non corpore, qui hanc tantum appetunt non ad voluptatem, ut diximus, sed ad necessitatem, ne fornicando Deum offendant. Et hi quoque salvandi, non carebunt visione Dei, in qua verae beatitudinis summa consistit. Hi quoque pacifici dicuntur, qui pugnam carnis maximam per indulgentiam conjugii vitantes, sic eo rationabiliter ac mediocriter utuntur, ut ad Deum quoque pacem habeant, quem per intemperantiam non offendunt. Unde et filiis Dei sunt aggregandi, qui nunc per vinculum matrimonii servire invicem coguntur carni. De qua quidem servitute Hieronymus Apostolum dixisse intelligit: Servus vocatus es? non sit tibi curae. Qui enim positus in conjugio, conversus est ad fidem Christi, tanquam servus Deo inspirante est vocatus et tractus (I Cor. VII, 21) . Quippe quae major servitus est dicenda quam ut proprii corporis vir aut uxor potestatem non habeat, nec ab usu carnis abstinere, ut vel orationi vacent, nisi ex consensu, queant? Hi tamen tales filii Dei vocabuntur, cum de hac servitute ad libertatem venerint supernae vitae, ubi neque nubent, neque nubentur, sed erunt sicut angeli in coelo (Matth. XXII, 30) .
 
 
-[0701A] {#pl.178.0701a}
+[701A] {#pl.178.701a}
 Haec ad distinctionem praedictarum beatitudinem, hoc est virtutum, vel donorum divinae gratiae, quibus beati efficimur, nunc a nobis utcumque breviter dicta sufficiant: superest autem qualiter ex singulis donis beati sunt dicendi, qui unum sine caeteris habuerint, cum unum mandatum Dei observare nequaquam sufficiat, imo qui omnia praeter unum impleverit, ex uno etiam praetermisso damnationem incurrat. Sed, quantum mihi videtur, qui primum dixit: Beati pauperes, et adjecit, spiritu, eamdem adjectionem in caeteris subintellexit, tanquam mites spiritu, vel lugentes spiritu diceretur, ut haec quoque vel caetera, quae sequuntur, per Spiritum Dei, quae charitas ejus intelligitur, in istis quae hic memorantur, fideles non solum esse, sed etiam alios aliorum operatione faciat praeminere atque abundare. Sicut enim quae de quatuor elementis constare certum est, ex obtinenti vocabula sortiuntur, hoc est ex illo elemento quod in eis abundat, esse maxime dicuntur: ita et hic fidelium gratiae distinguntur secundum hoc quod in eis abundare probatur. Illos quippe pauperes charitas Dei facere dicitur, quos in contemptu divitiarum vehementiores ac perfectiores facit. Similiter mites, quos in virtute patientiae reliquis praefert, ac similiter de caeteris nobis sentiendum videtur. Omnes tamen beatos vel beatitudine dignos charitas Dei facit, cum qua nemo perire potest, quamvis in donis Dei istos illis perfectiores faciat. Diversa autem verba, quae in remuneratione supponuntur, cum dicitur: Quoniam ipsorum est regnum coelorum (Matth. V, 3) , vel: Quoniam ipsi possidebunt terram, etc. (ibid., 4) . Nequaquam in significatione percipiendi praemii videntur diversa, sed identitatis fastidium fugiens, hoc Dominus variavit quadam convenientia, quam habent ad praemissa juxta proprietatem sermonis et similitudinem rei. Quod in singulis leve est intueri. Congrue quippe pauperibus regnum coelorum promittitur, ut qui terrenas divitias propter Deum contemnunt, coelestes mereantur. Mitibus, qui se bene gerendo possident, possessio terrae viventium, lugentibus consolatio convenit. Esurientibus et sitientibus justitiam, saturitas, hoc est impletio desiderii sui apud Deum obtinendi; cujus amore plurimum intendunt exercitio justitiae in vindictam malorum. Sic et in caeteris remunerationis verbis quaedam concinnitas ad beatitudines praemissas assignari potest. Non ergo Dominus tam beatitudines ipsas haberi praecipit, quam in eis illos abundare admonet, qui in singulis ordinibus desiderant esse perfectiores. Nam ad perfectionis abundantiam, ipse consequenter Novum se tradere Testamentum hic Deo profitetur, dicens: Nisi abundaverit justitia vestra plus quam Scribarum et Pharisaeorum, non intrabitis in regnum coelorum (Matth. V, 20) .
 
 ### PROBLEMA HELOISSAE XV.
 
 
-[0702D] {#pl.178.0702d}
+[702D] {#pl.178.702d}
 PROBLEMA HELOISSAE XV.
 Quid est quod postmodum Dominus ait: Nolite putare quoniam veni solvere legem (Matth. V, 17) ? cum Joannes dicat: Propterea ergo magis quaerebant eum Judaei interficere, quia non solum solvebat Sabbatum, sed etiam Patrem suum dicebat Deum, aequalem se faciens Deo (Joan. V, 18) .
 
 ### SOLUTIO ABAELARDI.
 
 
-[0703A] {#pl.178.0703a}
+[703A] {#pl.178.703a}
 SOLUTIO ABAELARDI.
 Cum dixit: Non veni solvere, et postmodum addidit, sed adimplere, in moralibus scilicet praeceptis potius quam figurativis, sicut sequentia continent ex adimpletione quam supposuit, innuit quam solutionem mandatorum legis prius intellexerit, in moralibus scilicet praeceptis. Moralia quidem praecepta sunt agendae vitae, sicut figuralia figurandae. Et moralia quidem quae naturaliter ab omnibus semper complenda fuerunt, et antequam lex scripta daretur, mores hominum ita necessario componunt, ut nisi impleatur quod in eis praecipitur, nemo unquam salvari meruerit. Qualia sunt, diligere Deum et proximum, non occidere, non moechari, non mentiri, et similia, sine impletione quorum nemo unquam justificari potest. Figuralia vero sunt legis praecepta, quae juxta litteram accepta, nihil justitiae conferunt ex operatione sua: sed ad tempus instituta fuerunt, ad aliquid figurandum justitiae, ut observatio Sabbati, circumcisio, quorumdam ciborum abstinentia, et his similia. Ad moralia itaque tantum legis praecepta referendum est quod Dominus ait se non venisse solvere legem, sed adimplere, hoc est nequaquam cessare facere quod in moralibus praeceptis lex continet, sed in eis per Evangelium supplere quod legi deest. Lex quippe Moysi nequaquam inimicum diligi praecipit, sed amicum, nec peccatum in mente consummari docet, sed opera magis quam intentionem interdicit. Etsi enim concupiscentiam quoque lex prohibeat, non tamen ex ea reum statuit esse putandum, nec conconcupiscere prohibet, nisi res ejus, quem juxta litteram, proximum definit, hoc est ejus, qui de populo suo nunquam est alienigena. Non enim omnem hominem, juxta litteram, lex proximum dicit, sed patenter alienigenam a proximo distinguit, cum dicit Judaeum nequaquam foenerari proximo, sed alieno.
 
 ### PROBLEMA HELOISSAE XVI.
 
 
-[0703C] {#pl.178.0703c}
+[703C] {#pl.178.703c}
 PROBLEMA HELOISSAE XVI.
 Quomodo etiam Evangelii abundantiam praefert imperfectioni legis, dicens: Nisi abundaverit justitia vestra plusquam Scribarum aut Pharisaeorum, non intrabitis in regnum coelorum? (Matth. V, 20.) Aut quomodo, ut Apostolus ait, reprobatio fit praecedentis mandati propter infirmitatem ejus et inutilitatem? Nihil enim ad perfectum adduxit lex (Hebr. VII, 18, 19) . Cum enim Dominus diviti quaerenti, quomodo vitam aeternam possideret, respondit de duobus mandatis dilectionis, quae in lege sunt: Hoc fac, et vives (Luc. X, 28) , et Apostolus dicat: Qui diligit proximum, legem implevit. Nam: Non adulterabis, non occides (Rom. XIII, 8) , etc. Et iterum: Dilectio proximi malum non operatur. Plenitudo ergo legis, est dilectio (ibid., 10) . Quomodo ad perfectionem mandatorum deest aliquid legi, cum illa etiam duo praecepta dilectionis Dei et proximi sufficere omnino videantur, nec aliquid perfectionis deesse?
 
 ### SOLUTIO ABAELARDI.
 
 
-[0704A] {#pl.178.0704a}
+[704A] {#pl.178.704a}
 SOLUTIO ABAELARDI.
 Cum ait Dominus: Nisi abundaverit justitia vestra plus quam Scribarum et Pharisaeorum, subaudis justitia, non ait, justitia legis. Unde et in sequentibus ait: Audistis quia dictum est antiquis: Diliges amicum tuum, et odio habebis inimicum tuum (Matth. V. 43) , nequaquam hoc in lege reperiri potest, sed magis in traditionibus Scribarum et Pharisaeorum legi superadditis, de quibus Dominus ait. et irritum fecistis mandatum Dei propter traditiones vestras (Matth. XV, 6) . Praesertim cum de dilectione inimici, vel etiam de beneficiis ei impendendis, lex ipsa praecipiat dicens: Si occurreris bovi inimici tui aut asino erranti, reduc eum. Si videris asinum odientis te jacere sub onere, non pertransibis, sed levabis cum eo (Exod. XXIII, 4) . Et in Psalmista: Si reddidi retribuentibus mihi mala, decidam merito ab inimicis meis inanis (Psal. VII, 5) . Et Salomon in Proverbiis: Ne dicas: Reddam malum pro malo: exspecta Dominum, et liberabit te (Prov. XX, 22) . Cum ceciderit inimicus tuus, ne gaudeas, et in ruina ejus ne exsultet cor tuum, ne forte videat Dominus, et displiceat ei, et auferat ab eo iram suam (Prov. XXIV, 17) . Ne dicas; Quomodo fecit mihi, sic faciam ei, reddam unicuique secundum opus suum (ibid., 18) . Item: Si esurierit inimicus tuus, ciba illum: si sitierit, da ei aquam bibere. Prunas enim congregabis super caput ejus, et Dominus reddet tibi (Prov. XXV, 22) . Et beatus Job: Si gavisus sum, inquit, ad ruinam ejus, qui me oderat, et exsultavi, quod invenisset eum malum: Non enim ad peccandum guttur meum, ut expeterem maledicens animam ejus (Job XXXI, 29, 30) . Non ergo antiquis hoc jussum vel concessum fuit in lege, ut odio haberent inimicum, sed magis, ut dictum est, in traditionibus hominum quam in praeceptis Dei habebatur.
 
 
-[0704C] {#pl.178.0704c}
+[704C] {#pl.178.704c}
 Cum ergo dicit Dominus, plus quam Scrivarum et Pharisaeorum (Matth. V, 20) , non plus quam legis, nequaquam hinc cogimur fateri Dominum hanc abundantiam Evangelii praeferre imperfectioni legis. Non tamen ideo minus concedimus legem in praeceptis suis ita imperfectam fuisse, ut ei necessarium esset Evangelium succedere, sicut et Apostolus, ut supra meminimus, patenter profitetur. Sed nec praeceptum de dilectione proximi, ante adventum Christi perfectum esse potuit, quod ipse veniens et proximus noster factus, tam susceptione carnis, quam exhibitione dilectionis, perfectum fecit, ut jam quilibet eum tanquam proximum diligens, ex hac perfectus dilectione fiat. Unde et eidem diviti requirenti quis esset proximus ejus, parabolice respondens se illum proximum esse significavit, quem ille Samaritanus expressit, qui vulnerati misertus est; et quem ex affectu compassionis ipse quoque dives vere proximum fuisse professus est. Sive ergo in lege habeatur: Diliges amicum tuum, sive proximum (Matth. V, 43) , ut eum videlicet ibi proximum intelligamus, qui vel cognatione, vel amore est nobis conjunctus, nemo rectius proximus noster, quam Christus est dicendus, ut in eo nunc dilectio proximi perfecta sit facta, quae antea fuerat imperfecta, quandiu videlicet statum suum lex habuerit, quae usque ad Joannem vigorem suum custodivit. Prius ergo imperfecta, quandiu lex proprie fuit dicenda, ut ei obediendum esset per omnia; pro hac ipsa imperfectione sui reprobata est, evangelicae doctrinae superveniente perfectione, ubi quidquid est necessarium, liquide magis quam parabolice est expressum. Nam etsi diligenter legis litterae insistamus, quae soli populo Judaeorum data est, nequaquam proximus nisi eorum est intelligendus. Unde nec per Christum illud praeceptum de dilectione proximi, ad alios pertinere videtur, cum ipsi soli sub lege continerentur. Quapropter necessario succedere legi Evangelium debuit, omnibus generaliter injunctum, ut omnes debeant salvari per ipsum. Ad praedictum itaque proximum, id est Christum Apostolus respexit, cum eo praemisso; Qui diligit proximum, legem implevit (Rom. XIII, 8) : statim hoc tanquam pro probatione adjunxit: Nam, Non adulterabilis, non occides (ibid., 9) , etc. Si enim Judaeus hunc inter proximos suos compresum diligat, sicut ipse ait: Si quis diligit me, mandata servabit (Joan. XIV, 23) , in nullo adulterio, in nullo peccabit homicidio, et omnia similia, quae in lege sunt, evitabit, et justitias ejus complebit.
 
 ### PROBLEMA HELOISSAE XVII.
 
 
-[0705B] {#pl.178.0705b}
+[705B] {#pl.178.705b}
 PROBLEMA HELOISSAE XVII.
 
 
-[0705C] {#pl.178.0705c}
+[705C] {#pl.178.705c}
 Quid est etiam, quod in sequentibus Dominus ait: Neque per caput tuum jurabis, quia non potes unum capillum album facere aut nigrum (Matth. V, 36) , tanquam si hoc facere posset, jurare per caput liceret?
 
 ### SOLUTIO ABAELABDI.
@@ -352,21 +351,21 @@ SOLUTIO ABAELABDI.
 Replicanda sunt, quae in proximo sunt praemissa, ut ex illis, et de hoc facilius judicemus. Dico, inquit, vobis, non jurare omnino, neque per coelum, quia thronus Dei est; neque per terram, quia scabellum est pedum ejus; neque per Hierosolymam, quia civitas magni regis est; neque per caput tuum, quia non potes unum capillum album facere aut nigrum (Matth. V, 34, 35) . Quatuor itaque sunt, coelum scilicet, terra, Jerosolyma, caput nostrum, per quae jurare prohibemur, quia haec maxime in juramento ponimus, quae venerabiliora aestimamus, ut ex his amplius nobis credatur. Haec autem veneratione digna majore videntur, quae ad Deum maxime constat pertinere, ut coelum, quod dicitur thronus Dei, hoc est anima Christi, cui specialiter Divinitas insidet, et in ea plenius per gratiam inhabitat. Terra, quae scabellum Dei dicitur, humanitas est Christi, tanquam terrena et inferior in Christo creatura. Hierosolyma civitas Dei, sancta est Ecclesia, cujus caput ipse est Christus. Capilli adhaerentes capiti, et ipsum adornantes vel protegentes, eloquia sunt divina quibus Christus commendatur, et per fidem in nobis conservatur: horum quaedam alta, quaedam nigra dicuntur, cum aliorum intelligentia clara sit, et manifesta; aliorum obscura, sicut illorum maxime quae sunt allegorice dicta. Quorum quidem nullum sive album sit, ut dictum est, sive nigrum, nostrum non est facere, quia eloquia Dei non sunt inventionis humanae, nec nostra sunt documenta, sed divina. Quod ergo ait: Non jurabis per caput tuum, quia non potes, etc., tale est: Non debes Christum in juramento ponere, quid ejus solius summae Dei sapientiae sit haec invenire, quorum alia, ut diximus, alba sunt, alia nigra. Similiter cum jubet ut nec juremus per coelum, quod thronus Dei est, sic accipe, ut non ideo per ipsum jurare eligamus, quia tantae dignitatis est, quod caeteris eminet creaturis.
 
 
-[0706B] {#pl.178.0706b}
+[706B] {#pl.178.706b}
 In his itaque verbis negativum adverbium praepositum orationi, causam ipsam excludit, non interpositum ipsam relinquit atque constituit. Aliam quippe vim negativa particula habet toti orationi praeposita, ut totam scilicet simul neget, aliam interposita, ut uni tantum illius orationis, parti apposita. Aliud quippe est dicere: Non quia hoc fecisti, peccati; aliud dicere: Peccasti, quia hoc non fecisti. Ibi namque causa removetur peccandi, ut videlicet non propter hoc peccaverit, vt hinc eum certum sit non peccasse, ubi causa ad hoc intercesserit; ibi vero non ostenditur quod non peccaverit, sed hoc tantum quod non propter hoc peccaverit, ut videlicet causa peccati potius quam peccatum ipsum removeatur. Tale est ergo quod juramento Dominus praecipit vel adhortatur, ut, quia periculosum est jurare, ne perjuremus omnino, quantum possumus, hoc caveamus, ne aliqua dignitate quam res habeat per ipsam jurare appetamus, sive ipsa sit Deus, ut pote Christus, seu quaecunque creatura ex Deo prae caeteris aliquid dignitatis adepta. Jurare autem per aliquid est nos ei cui juramus concedere, ut nihil utilitatis in ea re, per quam juramus, habeamus ulterius, nisi hoc quod juramento firmamus, verum sit. Cum autem in ecclesiasticis causis omnis controversiae, ut Apostolus ait, finis sit juramentum (Hebr. VI, 16) ; non hoc loco Dominus praecipit non jurare, sed magis adhortatur. Quaedam namque praecipiuntur, quaedam prohibentur, quaedam suadentur, quaedam permittuntur. Praecipiuntur illa sive prohibentur, sive quibus vel cum quibus nos salvari diffidimus.
 
 
-[0706D] {#pl.178.0706d}
+[706D] {#pl.178.706d}
 Mala itaque prohibentur omnia, et bona praecipiuntur omnia, sed illa tantum, quae saluti necessaria videntur, ut credere in Deum, et diligere non tam ipsum quam proximum, non adulterari et similia. Illa vero bona, quae non ita necessaria sunt, sive quia strictioris, vel laxioris sunt vitae, et tanquam nimis alta, vel nimis infima, sub praecepto non clauduntur, sed vel persuasionem consilii habent, ut virginitas, vel indulgentiae permissionem, ut nuptiae. Quippe si praeceptum ad virginitatem cogeret, damnarentur nuptiae, vel si ad nuptias, damnaretur virginitas. Consilium itaque sive persuasio, est de potioribus bonis, permissio vero, de minoribus, hoc est, quae minoris sunt meriti, quando consilium de melioribus aliqua diffidentia vel dispensatione non suscipitur. Quae ergo tam fieri, quam dimitti licet, praeceptum non habent, sed admonitionem, ut omnino non jurare, vel permissionem, ut hoc fiat pro necessitate; veluti cum ad inquisitionem veritatis, testibus opus est. Permissio autem est, cum dicitur: Unusquisque habeat uxorem suam propter fornicationem (I Cor. VII, 2) , praeceptio vero, cum dicitur: Alligatus es uxori? noli quaerere solutionem (ibid., 27) . Persuasio vero consilii, cum statim supponitur: Solutus es ab uxore? noli quaerere uxorem (ibid.)
 
 ### PROBLEMA HELOISSAE XVIII.
 
 
-[0707A] {#pl.178.0707a}
+[707A] {#pl.178.707a}
 PROBLEMA HELOISSAE XVIII.
 
 
-[0707B] {#pl.178.0707b}
+[707B] {#pl.178.707b}
 Quid est in eodem evangelista: Nolite solliciti esse dicentes, quid manducabimus? (Matth. VI, 31.) Et rursum: Nolite solliciti esse in crastinum. Crastinus enim dies sollicitus erit sibi ipsi. Sufficit enim diei malitia sua (ibid., 34) . Nunquid enim providentiam prohibet futurorum? Nunquid et ipse Dominus eum qui turrem vult aedificare, de sumptibus cogitare admonet? Et Apostolus: Qui praeest, inquit, in sollicitudine (Rom. XII, 8) ; sicut et ipse faciebat, de seipso dicens: Instantia mea quotidiana, sollicitudo omnium Ecclesiarum (II Cor. XI, 28) .
 
 ### SOLUTIO ABAELARDI.
@@ -376,7 +375,7 @@ Sollicitudinem proprie Dominus dicit superfluam curam de futuris, quando videlic
 ### PROBLEMA HELOISSAE XIX.
 
 
-[0707D] {#pl.178.0707d}
+[707D] {#pl.178.707d}
 PROBLEMA HELOISSAE XIX.
 Quid illud est, quod sequitur: Nolite judicare, ut non judicemini. In quo enim judicio judicaveritis, judicabimini? (Matth. VII, 1.) Quid enim si injustum fecerimus judicium? nunquid simile recipiemus?
 
@@ -387,7 +386,7 @@ Nolite judicare, hoc est, ne praesumatis, de incertis, aliquem certa sententia g
 ### PROBLEMA HELOISSAE XX
 
 
-[0708B] {#pl.178.0708b}
+[708B] {#pl.178.708b}
 PROBLEMA HELOISSAE XX
 Quaerimus et illud quod in sequentibus adjungit: Omnia ergo quaecunque vultis ut faciant vobis homines, et vos facite illis. Haec est enim lex, et prophetae (Matth. VII, 2) . Si quis enim vult ut in malo sibi quisquam consentiat, nunquid debet illi praebere consensum in re consimili?
 
@@ -398,7 +397,7 @@ Duo legis naturalis praecepta sunt circa dilectionem proximi, unum scilicet, quo
 ### PROBLEMA HELOISSAE XXI.
 
 
-[0709A] {#pl.178.0709a}
+[709A] {#pl.178.709a}
 PROBLEMA HELOISSAE XXI.
 Quid est, ut ait Apostolus (I Thess. V, 17) , sine intermissione orare?
 
@@ -413,7 +412,7 @@ Quid est illud in Matthaeo de fide centurionis rogantis pro servo: Audiens autem
 ### SOLUTIO ABAELARDI.
 
 
-[0709B] {#pl.178.0709b}
+[709B] {#pl.178.709b}
 SOLUTIO ABAELARDI.
 Miratus esse dicitur, quia similem miranti se fecit, quia mirari alios fecit de fide centurionis, quem in tantum extulit.
 
@@ -428,35 +427,35 @@ Cum ait, tribue, non subjunxit illud quod petit, sed in hoc innuit neminem peten
 ### PROBLEMA HELOISSAE XXIV.
 
 
-[0709D] {#pl.178.0709d}
+[709D] {#pl.178.709d}
 PROBLEMA HELOISSAE XXIV.
 Quomodo dicit Dominus: Non quod intrat in os coinquinat hominem, sed quod procedit ex ore? (Matth. XV, 11.) Nunquid qui comedit de rapina, vel quod illicitum credit, etsi licitum sit, vel qui sacrificium indigne accipit, ex his peccati maculam non incurrit? Dicit Apostolus de quibusdam Judaeis ad fidem conversis, et adhuc propter legem quosdam cibos ab aliis discernentibus, tanquam immundos, dicit, inquam: Qui autem discernit, si manducaverit, damnatus est: quia non ex fide. Omne autem quod non est ex fide, peccatum est (Rom. XIV, 23) , Dicit et de his qui pro reverentia idoli vescebantur idolothytis: Quidam usque nunc conscientiam idoli, quasi idolothytum manducant; et conscientia ipsorum cum sit infirma, polluitur (I Cor. VIII, 7) . Quomodo ergo nunc dicit Dominus; quia quod in os intrat, non coinquinat hominem, sed magis quod de ore procedit?
 
 ### SOLUTIO ABAELARDI.
 
 
-[0710A] {#pl.178.0710a}
+[710A] {#pl.178.710a}
 SOLUTIO ABAELARDI.
 Ex hoc loco praecipue in quo sit peccatum accipiendum Dominus diligenter distinxit, et Judaeos redarguens super hoc, nos instruxit. Illi quippe ad opera magis quam ad animum respicientes, ex his, quae fiunt exterius, magis ex hoc quod in mente habetur, tam bona quam mala dijudicant. Dominus vero ad intentionem cuncta reducens, ex his potius, quae in corde sunt quam ex his quae apparent in opere, damnari hominem censet, nec animam pollui judicat, nisi ex his, quae in ea sunt, et ipsam contingunt, ut sint animarum maculae spiritales, sicut corporum sunt sordes corporales. Unde et consequenter exponens quod dixerat: Sed quod procedit ex ore, hoc coinquinat hominem, ait: Quae autem procedunt ex ore, de corde exeunt, et ea coinquinant hominem. De corde enim exeunt cogitationes malae, homicidia, adulteria, fornicationes, furta, falsa testimonia, blasphemiae. Haec sunt quae coinquinant hominem. Non lotis manibus manducare, non coinquinat bominem (Matth. XV, 18-20) . Ac si aperte dicat: Sordes manuum corporales animam non attingunt, ut eam polluere peccato possint. Cogitationes, quae inquinant, de corde exeunt, cum ad hoc perpetrandum consentimus, quod cogitavimus. Ubi autem non est sensus, non potest esse consensus, sicut in parvulis aut stultis. Qui sic faciunt, quod non debent, nullum in hoc eis peccatum imputatur; nec homicidium, vel adulterium, nec aliquod peccatum Dominus dicit, nisi quod ex corde procedit, hoc est, nisi cum haec illicita recognoscimus, ad quae nos inclinat consensus. Sicut ergo cogitationes exeunt de corde, cum per consensum ad opera tendunt, ita homicidium, et adulterium et caetera peccata de corde docet exire, nec aliter peccata esse, nisi per consensum prius fuerint in corde, quam exhibeantur in opere. Postquam enim his agendis, quae scit sibi non licere, aliquis consentit, is consensus proprie peccatum dicitur: et homicida seu moechus, ex hoc uno apud Deum tenetur. Unde et Veritas ipsa: Qui viderit, inquit, mulierem, ad concupiscendum eam, hoc est qui inspectat illam, venerit ad concupiscentiae consensum; jam maechatus est eam in corde suo (Matth. V, 28) , hoc est, peccatum habet in animo perfectum, etsi nondum sit in opere consummatum. Cum aliquid manducandum male sumimus, quia hoc nobis illicitum credimus, nequaquam cibus ille, qui in os intrat, animam polluit, sed jam hoc fecerat praecedens conscientia nostra, nec quidquam ad peccatum refert, quod nunc ore suminus, sed quod ad sumendum consenseramus.
 
 ### PROBLEMA HELOISSAE XXV.
 
 
-[0711A] {#pl.178.0711a}
+[711A] {#pl.178.711a}
 PROBLEMA HELOISSAE XXV.
 Quid est illud in Matthaeo, quod Dominus quibusdam civitatibus improperans, ait: Vae tibi, Corozain, vae tibi, Bethsaida; quia si in Tyro et Sidone factae essent virtutes quae factae sunt in vobis, olim poenitentiam egissent in cilicio et cinere! (Luc. X, 13.) Salvare quippe Dominus homines venerat, unde et Jesus, id est Salvator proprio dictus est vocabulo. Cur ergo Tyro et Sidoni civitatibus gentilium illa beneficiorum miracula subtraxit, per quae salvarentur, et ea illis exhibuit, quibus nocitura magis quam profutura sciebat? Sed, inquies, quia sicut ipsemet profitetur, non erat missus nisi ad oves quae perierunt domus Israel (Matth. XV, 24) . Sed dico: Cur ad eas, nisi ut salvarentur? Si autem ut salvarentur, quid eis profuit ea sibi fieri, per quae gravius damnarentur, nec sunt ad poenitentiam conversi, sed in sua obstinatione permanentes? Unde et ipsemet Dominus supponit: Verumtamen dico vobis, Tyro et Sidoni remissius erit in die judicii, quam vobis (Luc. X, 14) . Denique et Samaritanorum multos refert Joannes ad verbum ejus credidisse (Joan. IV, 36) , et eum nonnulla miraculorum beneficia gentilibus etiam tam in viris quam in feminis exhibuisse, per quae illi crederent, vel in fide firmarentur, sicut est illud de puero centurionis (Matth. III, 5; Luc. VII, 2) , et de filia Syrophoenissae, de ipsius Tyri finibus egressae (Marc. VII, 26) .
 
 ### SOLUTIO ABAELARDI.
 
 
-[0711C] {#pl.178.0711c}
+[711C] {#pl.178.711c}
 SOLUTIO ABAELARDI.
 Revera Dominus Jesus ad solos Judaeos in persona propria missus fuit. Quod ergo circa gentiles misericorditer egit, non ex officio missionis fecit, sed ex gratia, debito superaddidit, attendens quod et ipsemet ait: Cum feceritis omnia quae precepta sunt vobis, dicite: Servi inutiles sumus, quod debuimus facere, fecimus (Luc. XVII, 10) . Ac si aperte dicat: Ne pro magno habeatis, si obedientiae debitum impleatis, nisi insuper aliquid gratiae debitis adjungatis, sicut illi faciunt, qui virginitati vel continentiae student, virtuti nequaquam sub praecepto comprehensae. Denique nec illa beneficia gentilibus praestita tam missus facere venit, quam invitatus et quasi precibus ad haec agenda tractus. Quod vero illis praedicationem subtraxit, quos ad poenitentiam sic fuisse convertendos testatur; nequaquam cogimur per hoc fateri eos in hac poenitentia perseveraturos ut salvarentur. Multi quippe leves sunt homines, qui ad poenitentiae compunctionem facile commoventur, et eadem facilitate, quasi ad vomitum revertentes, in mala, quae fleverant, relabuntur; et cum auditum verbum praedicationis avide susceperint, firmitatem non habent radicis, ut in eo perseverent, quod coeperint. Quod si etiam ponamus illos ad praedicationem Domini fuisse convertendos atque salvandos quibus ipse tamen praedicationis gratiam subtraxit, penes ipsum est, cur hoc facere non decreverit, qui nihil sine ratione facit; sicut de Esau, cui subtracta est gratia, quaestionem Apostolus movit, et eam indiscussam reliquit.
 
 ### PROBLEMA HELOISSAE XXVI.
 
 
-[0712A] {#pl.178.0712a}
+[712A] {#pl.178.712a}
 PROBLEMA HELOISSAE XXVI.
 Quaerendum etiam videtur quo mysterio, vel qua ratione Dominus in ficulnea quaerens fructum, et non inveniens, quando, ut Marcus ait, non erat tempus ficorum (Marc. XI, 13) ; eam tamen sua maledictione percussam, continuo effecit aridam, ut deinceps arefacta permaneret, tanquam ex culpa quacunque arboris, hanc maledictionem in eam intorsisset?
 
@@ -467,7 +466,7 @@ Arbor sine fructu reperta, Judaea est pro sua nequitia tunc a Domino reprobata, 
 ### PROBLEMA HELOISSAE XXVII.
 
 
-[0712B] {#pl.178.0712b}
+[712B] {#pl.178.712b}
 PROBLEMA HELOISSAE XXVII.
 Quid est: Oratio ejus fiat in peccatum? (Psal. CVIII, 7.)
 
@@ -482,14 +481,14 @@ Ex Epistola prima Pauli ad Thessalonicenses: Ipse autem Deus pacis sanctificet v
 ### SOLUTIO ABAELARDI.
 
 
-[0712C] {#pl.178.0712c}
+[712C] {#pl.178.712c}
 SOLUTIO ABAELARDI.
 Spiritum pro ratione, hoc est animi discretione hoc loco ponit Apostolus, sicut et ibi, spiritus adversus carnem (Galat. V, 17) . Tale est ergo: Integer sit spiritus vester, hoc est ratio ita perfecta vel incorrupta, ut in nullo per errorem exorbitet a veritate. Animam vero dicit voluntatem, juxta illud: Qui amat animam suam perdet eam (Matth. X, 39) . Hoc est qui suam hic voluntatem sequitur, postmodum dum sua voluntate privabitur; ut qui hic voluntatem suam impleverit, quod voluerit in futuro non habeat. Anima itaque nostra, id est voluntas, integra est, quando a divina non discrepat. Corpus quoque integrum servatur, cum exercitium corporalium sensuum non corrumpitur illecebris carnalibus, nec oculus noster animam nostram depraedetur, neque mors intret per fenestras nostras (Jer. IX, 21) . In his vero tribus per omnia sanctificamur, cum nec in discretione rationis, nec in exaestuatione nostrae voluntatis, nec in oblectatione sensuum excedimus, ut caro spiritui dominetur. Sic tunc profecto sine querela, hoc est sine reprehensione servamur usque in adventum Domini, cum tales perseveramus usque ad extremum judicium, vel tales tunc inveniri meremur.
 
 ### PROBLEMA HELOISSAE XXIX.
 
 
-[0713A] {#pl.178.0713a}
+[713A] {#pl.178.713a}
 PROBLEMA HELOISSAE XXIX.
 Quid est illud ad Ephesios: Ut possitis comprehendere cum omnibus sanctis quae sit latitudo, longitudo, sublimitas, et profundum; scire etiam supereminentem scientiae charitatem Christi, ut impleamini in omnem plenitudinem Dei? (Ephes. III, 19 .
 
@@ -498,13 +497,13 @@ SOLUTIO ABAELARDI.
 Possitis comprehendere, hoc est in vobismetipsis experiri quanta sit latitudo ipsorum, scilicet sanctorum, in charitate, per quam se usque ad inimicos etiam dilatant. Longitudo, id est longanimitas perseverantiae, charitatis, vel patientiae in adversis, per ipsam scilicet charitatem, quae omnia suffert, omnia sustinet; sublimitas eorumdem et profundum, hoc est quam magni sint ex his duobus apud Deum per meritorum quantitatem, et quam parvi vel infirmi apud se per humilitatem. Profundum quippe imum dicit vel humile. Quam magni vero sint ac sublimes Deo, in remuneratione sua experientur, ubi tanto amplius merentur exaltari, quanto hic humiliores exstiterint; et tanto plus a Deo recipere, quanto minus hic ex se recognoscunt habere. Haec autem quatuor, latitudo scilicet sanctorum, vel Ecclesiae, quae corpus Christi est, in ipsa ejus cruce, cui ejus corpus affixum est, praefiguratum esse intelligunt. In latitudine quidem crucis, ad dexteram et in sinistram, ubi manibus affixis extensus est: latitudo charitatis inimicos etiam amplectentis, qui nobis tanquam in sinistra sunt, hoc est in adversitate, sicut amici in dextera, designatur. Manus affixae in dextera et sinistra crucis parte, opera sunt charitatis, ad inimicos pariter et amicos in beneficiis dilatata. Quam profecto latitudinem charitatis de ipsa cruce Dominus nobis exhibuit, cum et curam matris gerens, eam discipulo commendavit, et pro crucifigentibus exoravit. Sicut autem latitudo dextrorsum et sinistrorsum tendit, ita longitudo sursum et deorsum respicit, in qua ipse Dominus a capite usque ad pedes in cruce stetit erectus. Ex qua quidem longitudine, illa ejus perseverantia patientiae figuratur, usque ad consummationem vitae ipsius, sive redemptionis nostrae. De qua ipsemet ait: Consummatum est (Joan. XIX, 30) . Et Apostolus: factus, inquit, obediens usque ad mortem (Philipp. II, 8) . Sublimitas crucis additio illa est, in qua titulus scriptus est super caput Domini. In quo certe titulo nomen ejus praescriptum, quod est Jesus, illud est excellentissimum, de quo idem Apostolus adjecit: Propter quod et Deus exaltavit illum, et donavit illi nomen quod est super omne nomen (ibid., 9) .
 
 
-[0713D] {#pl.178.0713d}
+[713D] {#pl.178.713d}
 In electis quoque illa superior pars addita significat illud in remuneratione sanctorum, quod supra merita ipsis est collatum ex gratia, juxta illud ejusdem Apostoli: Non sunt condignae passiones hujus temporis ad futuram gloriam, quae revelabitur in nobis (Rom. VIII, 18) . Profundum, hoc est inferior pars crucis, per quam terrae affixa stat, humile est, et abjectum crucis patibulum, sive genus mortis ignominiosum, quo maxima Christi humilitas commendatur, et ipse amplius exaltari meruit, sicut supra meminimus ibi: Propter quod et Deus exaltavit illum, etc. De hoc genere mortis praedictum fuerat ex persona impiorum: Morte turpissima condemnemus eum (Sap. II, 20) . In electis etiam illa pars inferior crucis, qua terrae infixa tenetur, virtutem exprimit humilitatis, qua ipsi se pulveri et terrae comparantes quanto se amplius hic humiliant, et minores reputant, tanto postmodum exaltari merentur. Et haec quidem humilitas eorum, firmos et erectos eos tenet in culmine virtutum, sicut illa pars terrae affixa firmam eam, et erectam tenet. Post charitatem sanctorum, transit ad summam Christi charitatem, quam nobis exhibuit, et nos eam scire, ac semper attendere admonet, ut ejus comparatione humiliores ac ferventiores in ejus dilectione teneamur. Hanc utique Christi charitatem supereminentem scientiae nostrae dicit, quia longe major est, quam nos comprehendere intelligentia, vel experientia possimus. Cum autem hanc Christi charitatem considerantes, eam nostrae conferemus incomparabiliter superiorem, tunc, ut dictum est, humiliores ac ferventiores effecti, implebimur omni perfectione virtutum a Deo nobis collata.
 
 ### PROBLEMA HELOISSAE XXX.
 
 
-[0714C] {#pl.178.0714c}
+[714C] {#pl.178.714c}
 PROBLEMA HELOISSAE XXX.
 Quid est illud in primo libro Regum, quod de Elcana dicitur: Et ascendebat vir ille statutis diebus, ut adoraret? (I Reg. I, 3.) Qui, vel a quo statuti sunt dies isti?
 
@@ -515,21 +514,21 @@ Rabanus Maurus in libris Regum 9 , ex sententia cujusdam Hebraei, quem in pleris
 ### PROBLEMA HELOISSAE XXXI.
 
 
-[0714D] {#pl.178.0714d}
+[714D] {#pl.178.714d}
 PROBLEMA HELOISSAE XXXI.
 Quid est postmodum, quod Anna respondit Eli sacerdoti: Nequaquam, inquit, Domine mi; nam mulier infelix nimis ego sum, vinumque, et omne quod inebriare potest, non bibi; sed effudi animam meam in conspectu Domini. Ne reputes ancillam tuam, sicut unam de filiabus Belial? (I Reg. I, 15.)
 
 ### SOLUTIO ABAELARDI.
 
 
-[0715A] {#pl.178.0715a}
+[715A] {#pl.178.715a}
 SOLUTIO ABAELARDI.
 Infelicem se dicit, quasi probrosam, quia maledicta sterilis, et quae semen non reliquit in Israel. Unde et illud est Elisabeth: Quia sic fecit mihi Dominus in diebus quibus respexit auferre opprobrium meum inter homines (Luc. I, 25) . Unde et illud est Deuteronomii, quod Dominus inter caetera promittit populo, pro praeceptorum observantia: Non erit apud te sterilis utriusque sexus, tam in hominibus, quam in gregibus tuis (Deut. VII, 14) . Quod vero ait: Vinum, et omne quod inebriare potest, non bibi, magnam laicae feminae vel conjugatae perfectionem exprimit. Quam profecto abstinentiam si tunc agebat, ut ejus orationem facilius exaudiret Dominus, de partu quem postulabat, quanto magis virgines Christi, quae spiritali ac longe meliori fructui student, ista decet abstinentia? Filias Belial specialiter appellat, quas sibi diabolus, tanquam propriam prolem generat. Ebrietas quippe statum mentis evertit, et quidquid imaginis Dei per rationem habemus, exstinguit, ut jumentis insipientibus comparandi, efficiamur sicut equus et mulus, quibus non est intellectus. Antiquus hostis, et diabolus dicitur, hoc est deorsum fluens; et Zabulus, sive Satanas, quod in Latinum sonat adversarius, sive transgressor; et Belial, hoc est absque jugo. Quod quidem nomen hoc loco propter ebrios recte positum est, cum ebrii, tanquam insani, nulli Dei, vel disciplinae jugo subjaceant. Tales ergo dicit filias Belial, quales furibundae Bacchi sacerdotissae describuntur.
 
 ### PROBLEMA HELOISSAE XXXII.
 
 
-[0715C] {#pl.178.0715c}
+[715C] {#pl.178.715c}
 PROBLEMA HELOISSAE XXXII.
 Quid est etiam illud de Anna: Vultusque illius non sunt amplius in diversa mutati? (I Reg. I, 18) .
 
@@ -548,7 +547,7 @@ Quantum aestimo, ante canticum orationem praemisit: quo ejus canticum, vel actio
 ### PROBLEMA HELOISSAE XXXIV.
 
 
-[0716B] {#pl.178.0716b}
+[716B] {#pl.178.716b}
 PROBLEMA HELOISSAE XXXIV.
 Illud etiam movet quod hic dicitur: Donec sterilis peperit plurimos (ibid., 5) . Etsi enim Scriptura postmodum referat quod post Samuelem adhuc tres filios et duas filias Anna pepererit, nondum tamen, dum hoc diceret canticum, nisi Samuelem habuisse refertur. Quomodo etiam de filiis suis dicit plurimos et de filiis aemulae suae Phenennae, dicit multos (ibid.) , tanquam ipsa plures habuerit quam illa? Quamvis enim Scriptura non definiat quot filios habuerit Phenenna, nonnulli tamen astruunt eam plures habuisse quam Annam, hoc est septem.
 
@@ -559,7 +558,7 @@ Non est necesse ut plurimos hoc loco, pro plures comparative accipiamus, respect
 ### PROBLEMA HELOISSAE XXXV.
 
 
-[0716D] {#pl.178.0716d}
+[716D] {#pl.178.716d}
 PROBLEMA HELOISSAE XXXV.
 Obsecramus et quid illud sit: Samuel autem ministrabat ante faciem Domini puer accinctus ephod lineo, et tunicam parvam faciebat mater sua, quam afferebat statutis diebus, ascendens cum viro suo, ut immolaret hostiam solemnem (ibid., 18) . Sive enim levita, ut probabilius est, sive sacerdos Samuel fuerit, nequaquam aetas pueritiae ministerio ejus convenire secundum legem poterat, ut videlicet ephod accinctus tanquam levita, vel sacerdos vitam tenera aetate ministraret. Quaerimus et quam tunicam vel quibus temporibus statutis mater puero afferret.
 
@@ -567,93 +566,93 @@ Obsecramus et quid illud sit: Samuel autem ministrabat ante faciem Domini puer a
 SOLUTIO ABAELARDI.
 
 
-[0717A] {#pl.178.0717a}
+[717A] {#pl.178.717a}
 Ministrare puer in aliquibus officiis minoribus poterat, ephod quoque lineo accinctus. Unde et illud est Rabani secundum Augustinum 10 : « Samuel accinctus ephod bad, hoc est super humerali lineo, quod distat ab illo ephod quod induebatur pontifex; quia istud tantummodo lineum fuit, et concessum minoribus gradibus ad utendum. Illud enim quod vestiebat pontificem, ex quatuor coloribus, id est hyacintho, bysso, cocco, purpura, et ex auro habebatur contextum. » Statutos dies patet esse supradictos trium festivitatum secundum legem, ut in singulis illis praecipuis solemnitatibus anni mater sollicita filio novam tunicam afferret, in qua ipse Domino mundius vel honestius ministraret, superhumerale lineum desuper habens, quo accinctus et non oneratus, expeditius ministrare posset. Quem, ni fallor, habitum monachi nunc imitantur, cum opera manuum in tunica et scapulari desuper accincto soleant exercere. Quid enim aliud scapulae quam humeri? Aut quid scapulare nisi superhumerale? Denique quis improbet Samuelem, licet puerum, in officio levitarum pro necessitate ministrare, hoc etiam Heli jubente, cum nullus tunc in domo Heli reperiretur hoc officio dignus? Notum quippe proverbium est: Necessitas non habet legem.
 
 ### PROBLEMA HELOISSAE XXXVI.
 
 
-[0717B] {#pl.178.0717b}
+[717B] {#pl.178.717b}
 PROBLEMA HELOISSAE XXXVI.
 Rogamus quippe et quaerimus quis fuerit ille vir Dei a Domino missus ad Heli, ut eum corrigeret, et mala domui ejus ventura praediceret? Quid et illud sit quod inter caetera dicitur de sacerdote meliore successuro Heli: Suscitabo, inquit, mihi sacerdotem fidelem, qui juxta cor meum et animam meam faciat, et aedificabo ei domum fidelem, et ambulabit coram christo meo cunctis diebus. Futurum est autem ut quicunque remanserit in domo, veniat ut oretur pro ea, et offerat nummum argenteum, et tortam panis, dicatque: Dimitte me, obsecro, ad unam partem sacerdotalem, ut comedam buccellam panis (I Reg. II, 35-36) . Scimus quidem Samuelem, qui Heli supervixit, fidelissimum exstitisse Domino. Sed quod levita potius quam sacerdos exstiterit, communis opinio est, nec domum ejus fidelem exstitisse, cujus filii reprobati sunt. Quod etiam dicitur, Ambulabit coram christo meo, utrum de ipso sacerdote, an de domo ejus accipiendum sit, et quis ille christus sit quaerimus. Denique quod supponitur de oblatione nummi argentei et tortae panis, tanquam oblatione nova, quam lex non habuit, et caeteris quae adduntur, exponi postulamus.
 
 ### SOLUTIO ABAELARDI.
 
 
-[0717D] {#pl.178.0717d}
+[717D] {#pl.178.717d}
 SOLUTIO ABAELARDI.
 Vir ille Dei creditur angelus fuisse apparens in humana specie. Sacerdos successurus Heli, non tam Samuel, qui levita fuerit, nec fidelem, sed reprobam domum habuit, quam quicunque alius vir sanctus, qui in ordine sacerdotii Heli successerit, intelligendus esse videtur, qualis fortassis Abinadab fuit, in cujus domum arca Domini Cariathiarim reducta est a Philisthaeis (I Reg. VII, 1) , vel Eleazarus filius ejus sanctificatus ibi ad custodiendam arcam (ibid.) , vel denique ipse Achimelec, quem cum aliis sacerdotibus Saul interfecit in Nobe civitate sacerdotum (I Reg. XXII, 9 et seq.) . Quod vero dictum est: Ambutabit coram christo meo, non de sacerdote, sed de domo ejus accipe sub ipso ministrante. Denique quod additur, Futurum est enim, etc., ita Hebraeum quemdam audivi exponentem: Nummus argenteus, siclus argenteus est, quo unusquisque redimebat se a sacerdote. Torta panis, quicar, id est quarta panis pars, quae pauperum oblatio erat. Pars sacerdotii armus dexter et pectusculum, id est superior pectoris pars, maxillae, ventriculus et cauda (quae tamen non semper eadem erat), quia secundum diversos sacrificiorum ritus, ut in Levitico legitur, pars sacerdoti dabatur (Levit. X, 12) . Nuntiatur itaque Heli quod domus ejus ad tantam ventura sit paupertatem, ut qui modo redemptionum et oblationum susceptores erant, quibus etiam propter ipsum Heli pars sacerdotalis dabatur, ab aliis se redimendos sacerdotibus, alimoniam petant, orantes, ut eis quantulacunque sacerdotii particula, et buccella panis, quae torta superius appellata est, dimittatur.
 
 ### PROBLEMA HELOISSAE XXXVII.
 
 
-[0718B] {#pl.178.0718b}
+[718B] {#pl.178.718b}
 PROBLEMA HELOISSAE XXXVII.
 Quid est illud in exordio Marci evangelistae, quod ait: Sicut scriptum est in Isaia: Ecce mitto angelum meum ante faciem tuam, qui praeparabit viam tuam ante te. Vox clamantis in deserto, etc. (Marc. I, 2) . Cur enim dicit in Isaia, cum primum testimonium, quod statim addit, sit Malachiae, secundum Isaiae? Sin autem e converso fecisset, stare veritas posset, ita scilicet ut illud quod praemiserat, Sicut scriptum est in Isaia, ad primum tantum pertineret testimonium.
 
 ### SOLUTIO ABAELARDI.
 
 
-[0718C] {#pl.178.0718c}
+[718C] {#pl.178.718c}
 SOLUTIO ABAELARDI.
 Sed quia eadem sententia in verbis utriusque prophetae continetur, breviloquus evangelista idipsum, quod Malachias dixit, Isaiae ascripsit, qui majoris erat auctoritatis, et a quo fortassis ille hoc didicerat. Missio quippe angeli ad parandam viam Domini, vel ipsa ejus praeparatio, et vox clamantis in deserto, Joannis est praedicatio. Quem etiam diligentius Isaias describit, cum eum non angelum appellat, sed clamantem in deserto praenuntiat; unde et bene evangelista post testimonium Isaiae, quod posterius posuit, statim adjecit: Fuit Joannes in deserto baptizans et praedicans (ibid., 4) . Quod quidem cum ait, in deserto, et praedicans, apertius verbis consonat Isaiae dicentis, scilicet, Vox clamantis in deserto. Provide quoque Marcus cum praemiserit, Scriptum est in Isaia, addidit, Propheta, tanquam Isaias testimonio quoque Malachiae (Malac. III, 1) propheta potius esset quam ille qui hoc, ut arbitror, testimonium ex prophetia Isaiae, quam legerat, non hac sola inspiratione Spiritus, acceperat. Ad hunc etiam modum illud posse solvi arbitror testimonium, quod Matthaeus inducit de duobus prophetis collectum, Zacharia scilicet et Jeremia, cum ipse totum tribuat Jeremiae, dicens: Tunc impletum est quod dictum est per Jeremiam prophetam dicentem: Et acceperunt triginta argenteos pretium appretiati, quem appretiaverunt a filiis Israel, et dederunt eos in agrum figuli, sicut constituit mihi Dominus (Matth. XXVII, 9; Zach. II, 12) . Cum igitur tam primum testimonium Zachariae quam secundum Jeremiae, in eadem de Domino sententia sint conjuncta, Jeremiae tamen, qui majoris erat auctoritatis, et a quo Zacharias illud quod dixit accipere potuit, Matthaeus totum Jeremiae tribuit.
 
 ### PROBLEMA HELOISSAE XXXVIII.
 
 
-[0719A] {#pl.178.0719a}
+[719A] {#pl.178.719a}
 PROBLEMA HELOISSAE XXXVIII.
 
 
-[0719B] {#pl.178.0719b}
+[719B] {#pl.178.719b}
 Illud quoque testimonium Zachariae prophetae, quod Dominus in Matthaeo inducit de seipso dicens: Scriptum est enim: Percutiam pastorem, et dispergentur oves gregis (Matth. XXVI, 31) , nonnullam generat quaestionem. Hoc enim Zacharias de pseudopropheta potius quam de Domino dicere videtur. Sic quippe in eo scriptum est. Et erit, cum prophetaverit quispiam ultra: dicit ei pater ejus, et mater ejus, qui genuerunt eum: Non vives, quia mendacium locutus es in nomine Domini. Et configent eum pater ejus, et mater ejus, genitores ejus, cum prophetaverit. Et erit in die illa, confundentur prophetae, unusquisque ex visione sua, cum prophetaverit, nec operientur pallio saccino, ut mentiantur; sed dicet: Non sum propheta, homo agricola ego sum, quoniam Adam exemplum meum ab adolescentia mea. Et dicetur ei: Quae sunt plagae istae in medio manuum tuarum? Et dicet: His plagatus sum in domo eorum qui diligebant me. Framea suscitare super pastorem meum, et super virum cohaerentem mihi, dicit Dominus exercituum. Percute pastorem, et dispergentur oves (Zach. XIII, 3-7) .
 
 ### SOLUTIO ABAELARDI.
 
 
-[0719C] {#pl.178.0719c}
+[719C] {#pl.178.719c}
 SOLUTIO ABAELARDI.
 Quamvis Zacharias illud pro pseudopropheta dixerit, Dominus vero pro se ipso induxerit, tamen tale est illud Domini testimonium ex Zacharia sumptum, quod tam bono pastori quam malo conveniat. Sive enim bonus pastor, sive malus, aliqua adversitate percussus, a cura illa pastorali, quam acceperat, praepediatur; ab ejus regimine grex, quem adunaverat, dispergitur, et disgregatus in diversa vagatur, sine pastore et duce factus. Quia ergo persecutio adversariorum, tam in bono pastore quam in malo hanc dispersionem gregis operatur, non incommode Dominus, quod generaliter de pastoribus dicitur, ad suam etiam passionem applicuit, tanquam si diceret: Quod generaliter de pastoribus verum est, hoc etiam in se complendum esse, et sic etiam in se futurum, sicut in pseudopastore fuerat praedictum: ut in hoc etiam cum iniquis sit reputatus, quod eis etiam in hoc assimilatus.
 
 ### PROBLEMA HELOISSAE XXXIX.
 
 
-[0719D] {#pl.178.0719d}
+[719D] {#pl.178.719d}
 PROBLEMA HELOISSAE XXXIX.
 
 
-[0720A] {#pl.178.0720a}
+[720A] {#pl.178.720a}
 Quaerimus etiam quomodo illud quod de galli cantu Dominus Petro praedixit, tam varie scriptum sit ab evangelistis. Matthaeus quippe ita scribit: Ait illi Jesus: Amen dico tibi, quia in hac nocte antequam gallus cantet, ter me negabis (Matth. XXVI, 34) . Marcus vero, qui Evangelium suum ipso Petro dictante dicitur scripsisse, sic ait: Amen dico tibi, quia hodie in nocte hac, priusquam bis gallus vocem dederit, ter me es negaturus (Marc. XIV, 30) . Lucas vero ita: Dico tibi, Petre, non cantabit hodie gallus, donec ter abneges nosse me (Luc. XXII, 34) . Joannes vero sic: Amen, amen dico tibi, non cantabit gallus, donec ter me neges (Joan. XIII, 38) . Quid ergo sibi vult tanta verborum diversitas, si semel unum ex his Dominus Petro dixerit? Quid est etiam quod dicit Marcus, Hodie in nocte hac, cum nequaquam nox in die sit, et in cantu galli addiderit, bis, quod caeteri tacent.
 
 ### SOLUTIO ABAELARDI.
 
 
-[0720B] {#pl.178.0720b}
+[720B] {#pl.178.720b}
 SOLUTIO ABAELARDI.
 Consuetudo est Scripturae nomine diei pariter diem et noctem comprehendere, veluti cum dicimus, quia ille vixit, vel sedit tot annis et tot diebus, vel quia ibi fuit per tot dies. Sic et cum Marcus dixit hodie, noctem etiam cum suo die comprehendit. Quod vero adjunxit, in nocte hac, noctem non tempus, sed imminentis noctis adversitatem dixit. Ut vero utraque solvamus de galli cantu dicta, ponamus Dominum ita temperate Petro dixisse prius, ut Marcus refert, antequam gallus scilicet bis vocem dederit, et postea, tanquam Petrus constantiam suam promitteret, adjecisse, quod etiam illud faceret, antequam gallus cantaret. Nam et Marcus Petrum quasi nimium confidentem saepius verbis Domini quasi procaciter contraire commemorat, dicens: Petrus autem ait: Etsi omnes scandalizati fuerint, sed non ego. Et ait illi Jesus: Amen dico tibi, quia hodie in nocte hac, priusquam gallus bis vocem dederit, ter me es negaturus. At ille amplius loquebatur: Et si oportuerit me simul commori tibi, non te negabo (Marc. XIV, 29-31) . Qui prius dixerat se non esse scandalizandum, plus aliquid nunc addit, dicens se etiam paratum commori, antequam neget. Ad quam majorem suae constantiae praesumptionem, et ipse Dominus plus aliquid adjecisse non incongrue creditur, dicendo scilicet, quod priusquam etiam gallus cantet, ter sit negaturus, ut diximus. Sed illud plurimum quaestionis generat, quod negationes Petri et cantum galli Marcus sic ordinat, ut post primam negationem gallus primo cantaret, et post duas alias, secundo: ex quo videtur nequaquam posse stare quod, sicut dicunt caeteri Evangelistae, Petrus ter negaret, antequam gallus cantaret, nisi forte in verbis quoque ipsorum subaudiatur, bis, quod Marcus ponendo subaudiendum innuit, et quod Dominus tantummodo dixerit. Cum enim aliquid uno loco magis determinate quam in alio dicitur, saepe determinationem subaudiri oportet, ubi etiam ipsa non ponitur, vel quod alibi est exceptum, diligenter adnotandum, ne falsitas confundat sensum. Quod nec ipsos etiam latet infideles. Unde cum Judaeis nonnunquam opponimus: Ad usuram non accommodaveris (Ezech. XVIII, 8) , tanquam nec nobis etiam fenerare debeant, dicunt, proximo tuo, subintelligendum esse, quod alibi legitur determinatum esse. Sed et cum veritas habeat Evangelica: Nisi quis renatus fuerit ex aqua et Spiritu sancto, non potest introire in regnum Dei (Joan. III, 3) , subintelligendum est, vel sua passione sanctificatus, cum alibi quoque de martyribus generalem habeamus sententiam, Domino dicente: Qui perdiderit animam suam propter me, inveniet eam (Matth. X, 39) . Augustinus vero lib. III De consensu evangelistarum 11 , hanc diversitatem de negatione Petri ita dissolvit, ut quod Marcus ait, ad prolationem vocis referat negantis; quod caeteri dicunt, ad propositum animi jam tanta formidine percussi, atque perturbati, ut paratus esset tertio negare, antequam omnino gallus cantaret.
 
 
-[0721B] {#pl.178.0721b}
+[721B] {#pl.178.721b}
 Quod si quis forte requirat cur dixerit Dominus, ter, et non quater, vel amplius, quod similiter ex magnitudine formidinis facere paratus esset, videtur mihi nonnulla etiam ratio in hoc negationis haberi ternario, quo comprehenso intelligatur omnis negatio. Omnis quippe Christum negans, vel per errorem id facit, vel timore aliquo, sive cupiditate compulsus id praesumit. Ter igitur negaturus Petrus cum a Domino praedicitur, ad omnem paratus esse negationem insinuatur. Neque enim dubitandum est ex his quae jam in Domino gesta conspexerat, antequam primum negaret, in desperationis scandalum una cum caeteris ipsum corruisse: a quo postmodum liberatus, Domino eum respiciente, amaro poenitentiae fletu delevit quod commisit. Nec illud fortassis absurde dici potest quod ille prior cantus galli, post primam negationem Petri, naturalis non fuit: sed ex aliquo strepitu, vel Petri de atrio foras exeuntis, vel quorumcunque illic deambulantium, gallus aliquis prope assistens, excitatus ante horam, primo cantaverit, ut non esset ille prior cantus naturaliter factus, sed vi quadam extortus. Nec tamen sine ratione id Dominus ordinavit, ut ad primam statim negationem Petri, statim gallus, quasi Petrum arguendo, cantaret, nec sic Petrus negando desisteret, ut veritas ipsa appareret. Cum itaque Dominus praedixerit Petrum ter negaturum, antequam gallus cantaret, horam naturalis cantus galli intellexisse videtur. Marcus vero qui solus apposuit bis tam naturalem quam accidentalem cantum galli indifferenter accepit.
 
 ### PROBLEMA HELOISSAE XL.
 
 
-[0721D] {#pl.178.0721d}
+[721D] {#pl.178.721d}
 PROBLEMA HELOISSAE XL.
 Quid est quod solae bestiae, vel aves commemorantur adductae esse in Paradisum ad Adam, ut videret quid vocaret ea, et non etiam reptilia terrae, ut serpentes, vel reptilia aquae, ut pisces? (Gen. II, 20.)
 
 ### SOLUTIO ABAELARDI.
 
 
-[0722A] {#pl.178.0722a}
+[722A] {#pl.178.722a}
 SOLUTIO ABAELARDI.
 Bene quidem, quantum ad mysterium, hoc credimus actum. In Ecclesia namque praesenti continentes, qui se maxime per desiderium ad coelestia sublevant, et quasi volucres in altum volant, avibus comparantur; boni vero conjugati bestiis, quae terram ex parte contingunt, pedibus videlicet, et ex parte ab ea separantur, cum corpore in ea non volutentur. Qui enim matrimonio conjunctus est, divisus est partim Deo serviens, partim saeculo intentus, propter instantes conjugii necessitates. Quasi ergo pedibus, hoc est inferiori parte sui, terram contingit, quia terrenis curis, propter occupationem matrimonii quod lapsioris vitae est, deseruit. Reptilia vero, quae toto corpore in imo jacent, nec se ullatenus erigere possunt, reprobi sunt terrenis desideriis penitus vacantes, et in profundo vitiorum commorantes. De qualibus scriptum est: Peccator cum in profundum vitiorum venerit, contemnit (Prov. XVIII, 13) . Unde nec pisces unquam in sacrificio Dei permissi sunt offerri. Recte igitur volatilibus tantum et gressibilibus animantibus in paradisum adductis, non etiam reptilibus, Adam nomina imposuisse dicitur, quia de toto praesentis Ecclesiae populo, in qua granis paleae adhuc sunt permistae, soli continentes, et boni conjugati ad verum coelestis patriae paradisum sunt perventuri, et Dei vocatione digni: quorum nomina jam in libro vitae sunt scripta. De qua quidem vocatione Dei, illud est Apostoli: Quos autem praedestinavit, hos et vocavit; et quos vocavit, illos et justificavit (Rom. VIII, 30) .
 
 ### PROBLEMA HELOISSAE XLI.
 
 
-[0722C] {#pl.178.0722c}
+[722C] {#pl.178.722c}
 PROBLEMA HELOISSAE XLI.
 Quaerimus quis illud addiderit in fine Deuteronomii (Deut. XXXIII et XXXIV) , librorum scilicet quinque Moysi novissimi, quod de morte Moysi et deinceps narratur: utrum videlicet ipse Moyses id quoque prophetico spiritu dixerit, ut etiam id libris ejus connumerari possit, an ab alio postmodum sit superadditum?
 
@@ -664,7 +663,7 @@ Sicut Beda super Esdram meminit, ipse Esdras, qui non solum legem, sed etiam, ut
 ### PROBLEMA HELOISSAE XLII.
 
 
-[0723A] {#pl.178.0723a}
+[723A] {#pl.178.723a}
 PROBLEMA HELOISSAE XLII.
 Utrum aliquis in eo quod facit a Domino sibi concessum, vel etiam jussum, peccare possit quaerimus.
 
@@ -673,33 +672,33 @@ SOLUTIO ABAELARDI.
 Quod si, ut oportet, verum concedatur, quaestione gravi pulsamur, quomodo conjuges, vel in antiquo populo, vel in novo, carnalem concupiscentiam exercentes, in eo peccare dicantur, unde in posteros peccatum originale transfundunt. Priorem quippe populum ad procreationem filiorum Dominus ex praecepto, et legis maledicto in eos, qui semen in Israel non relinquerent, constringebat. Unde non solum primis parentibus ante peccatum dixit: Crescite et multiplicamini, et replete terram (Gen. I, 28) , verum etiam hoc ipsum Noe et filiis ejus post diluvium injunxit (Gen. XIX, 1) . De supradicto autem legis maledicto, quo ad propagationem filiorum homines cogebantur, illud est Hieronymi contra Elvidium De perpetua virginitate sanctae Mariae 13 : « Quandiu lex illa permansit: Crescite, et multiplicamini, et replete terram; et: Maledicta sterilis, quae non facit semen in Israel (Exod. XXIII, 26) , nubebant omnes, et nubebantur. » Hinc et illud est beati Augustini in libro De bono conjugali 14 : « Continentiam Joannes et in opere, Abraham vero in solo habitu habebat. Illo itaque tempore, cum et lex dies patriarcharum subsequens maledictum dixit qui non excitaret semen in Israel, et qui poterat, non promebat, sed tamen habebat. » Idem ad Julianum De viduitate servanda 15 : « Nec quia dixi Ruth beatam, Annam beatiorem, cum illa bis nupserit, haec univira cito viduata diu vixerit, continuo etiam te meliorem putes esse quam Ruth; alia quippe propheticis temporibus sanctarum feminarum dispensatio fuit, quas nubere obedientia, non concupiscentia compellebat, ut propagaretur populus Dei, ex quo nasceretur etiam caro Christi. » Ut ergo ille populus propagaretur, maledictus habebatur per legis sententiam, qui non suscitaret semen in Israel. Unde et sanctae mulieres accendebantur non cupiditate concumbendi, sed pietate pariendi, ut rectissime credantur coitum non fuisse quaesiturae, si proles posset aliter provenire. Et viris usus plurimarum vivarum concedebatur uxorum. Proinde sancta Ruth quale cum semen illo tempore necessarium fuit in Israel non haberet in mortuo viro, quaesivit alterum de quo haberet (Ruth. IV, 13) .
 
 
-[0723D] {#pl.178.0723d}
+[723D] {#pl.178.723d}
 Ad hoc utique legis maledicto, quod praedictus commemorat doctor, et quasi summo fidelium opprobrio, in tantum etiam ipsa lex illi providebat populo, ut posteriores fratres, etsi de uxoribus suis proprium semen haberent, ad semen quoque priorum fratrum suscitandum, uxores eorum ducere compelleret et illis jam defunctis potius quam sibi filios generare, ut vel sic a maledicto legis illos absolveret, qui prole privati non essent.
 
 
-[0724A] {#pl.178.0724a}
+[724A] {#pl.178.724a}
 Ipse etiam Dominus observatoribus legis id quoque in remuneratione constituit, ut steriles apud eos non permaneant, tam in hominibus quam in jumentis. Sic quippe scriptum est in Deuteronomio: Si postquam audieris haec judicia, custodieris ea, custodiet te Dominus, diliget et multiplicabit, benedicetque fructui ventris tui, et terrae tuae armentis, gregibus ovium. Benedictus eris inter omnes populos. Non erit apud te sterilis utriusque sexus, tam in hominibus quam in gregibus tuis (Deut. VII, 13) . Unde et nullos sanctorum Patrum legimus semine privatos, quamvis steriles haberent uxores, quas non ad voluptatem concupiscentiae carnalis exercendam, sed ad populum Dei propagandum ducebant, ut non tam sibi quam Deo filios procrearent. Quale et illud est Tobiae: Et nunc, Domine, tu scis quia non luxuriae causa accipio sororem meam; sed sola posteritatis causa, in qua benedicetur nomen tuum in saecula saeculorum (Tob. VIII, 9) . Hac intentione Abraham matrimonio copulatus, de uxore sterili prolem suscipere meruit (Gen. XVI, 1 et seq.) . Sic quoque Isaac (Gen. XXV) , Manue pater Samsonis (Judic. XIII) , Elcana de Anna (I Reg. I, 19) , Zacharias de Elisabeth (Luc. I, 5 et seq.) optatam adepti sunt prolem, ne maledictum legis vel opprobrium incurrerent matrimonii. Quod inde matrimonium est dictum, quod ad matremfamilias faciendam sit initum. Hoc maledictum legis Jephte filia considerans, virginitatem suam deflebat, quod virgo moritura semen in Israel non esset relictura (Judic. XI, 38) . Ab hoc opprobrio se liberari Elisabeth exsultabat dicens: Quia sic fecit mihi Dominus, in diebus quibus respexit auferre opprobrium meum inter homines (Luc. I, 25) .
 
 
-[0724C] {#pl.178.0724c}
+[724C] {#pl.178.724c}
 Haec omnia supra memoratus doctor diligenter attendens, illum conjugatorum concubitum, qui fit propter filios, non tam generandos quam in Christo regenerandos, ita commendat, ut illum magis a peccato immunem dicat quam eum qui fit causa vitandae fornicationis: quam tamen solam Apostolus causam constituit, ad continentiam plurimum nos adhortans: De quibus, inquit, scripsistis mihi, bonum est homini mulierem non tangere: propter fornicationem autem, unusquisque suam uxorem, et unaquaeque suum virum habeat (I Cor. VII, 2) . Tanquam ergo melius fit, concubitum quoque conjugalem Deo magis quam nobis impendi, ut ei scilicet filios generare magis quam utilitati nostrae intendamus providere. Adeo praedictus doctor illam intentionem isti praeponit, ut nequaquam illum concubitum ad indulgentiam referat, quem a culpa penitus alienat, ut non solum tanquam culpabilis non vitetur, sed tanquam laudabilis expetatur. Qui etiam nuptiarum bonum commendat, ut si causa qua convenit, ineantur, procreandi videlicet filios, illos etiam concubitus excusent, qui non hac intentione qua convenit, fiunt, atque in seipsis magis quam in operationem vitandae fornicationis, nuptias esse bonas convincit. Unde et in praedicto libro, De bono scilicet conjugali, sic ait 16 : « Bonum ergo conjugii, quod etiam Dominus in Evangelio confirmavit, non solum quia prohibuit dimittere uxorem nisi ex causa fornicationis, sed etiam quia venit invitatus ad nuptias, cur sit bonum merito quaeritur. Quod mihi non videtur propter solam filiorum procreationem, sed propter ipsam etiam naturalem in diverso sexu societatem. » Item 17 : « Tantum valet illud sociale vinculum conjugum, ut cum causa procreandi colligitur, nec ipsa causa procreandi solvatur. Posset etiam homo dimittere sterilem uxorem, et ducere aliam, de qua filios habeat, et tamen non licet habere. » Item 18 : « Sane videndum est alia bona Deum nobis dare, quae propter seipsa expetenda sunt, sicut est sapientia, salus, amicitia; alia quae propter aliquid sunt necessaria, sicut doctrina, cibus et potus, somnus, conjugium, concubitus. Horum enim quaedam necessaria sunt propter sapientiam, sicut doctrina; quaedam propter salutem, sicut cibus, et potus, et somnus; quaedam propter amicitiam, sicut nuptiae vel concubitus. Hinc enim subsistit propagatio generis humani, in quo societas amicabilis magnum bonum est. His itaque bonis, quae propter aliud necessaria sunt, qui non ad hoc utitur, propter quod instituta sunt, peccat, alias venialiter, alias damnabiliter. Quisquis vero eis propter hoc utitur, propter quod data sunt, benefacit. » Item 19 : « Mihi videtur hoc tempore solos eos, qui se non continent, conjugari oportere, secundum illam ejusdem Apostoli sententiam: Quod si se non continent, nubant. Melius est enim nubere quam uri (I Cor. VII, 9) . Nec ipsis tamen non peccatum sunt nuptiae, quae si in operationem fornicationis eligerentur, minus peccatum esset quam fornicatio, sed tamen peccatum esset. Nunc autem quid dicturi sumus adversus evidentissimam vocem Apostoli dicentis: Quod vult faciat, non peccat si nubat (ibid., 36) ; et: Si acceperis uxorem, non peccasti, et si nupserit virgo, non peccat? (Ibid., 28.)
 
 
-[0725C] {#pl.178.0725c}
+[725C] {#pl.178.725c}
 Hinc certe jam dubitare fas non est nuptias non esse peccatum. Non itaque nuptias secundum veniam concedit Apostolus. Nam quis ambigat absurdissime dici non eos peccasse, quibus venia datur? Sed illum concubitum secundum veniam concedit, qui fit per incontinentiam, non sola causa procreandi, et aliquando nulla causa procreandi: quem nuptiae non cogunt fieri, sed ignosci impetrant, si tamen non ita sit nimius, ut impediat, quae seposita esse debent tempora orandi, nec immutetur in eum usum, qui est contra naturam. De quo Apostolus tacere non potuit, cum de corruptelis nimiis immundorum et impiorum hominum loqueretur. Concubitus enim necessarius causa generandi, inculpabilis et solus ipse nuptialis est. Ille autem, qui ultra istam necessitatem progreditur, jam non rationi, sed libidini obsequitur. Et hunc tamen non exigere, sed reddere conjugi, ne fornicando damnabiliter peccet, ad personam pertinet conjugalem. Si autem ambo tali concupiscentiae subiguntur, rem faciunt non plane nuptiarum. Verumtamen si magis in sua conjunctione diligunt quod honestum, quam quod inhonestum est, id est quod est nuptiarum, quam id quod non est nuptiarum, hoc eis, auctore Apostolo, secundum veniam conceditur. » Item 20 : « Ille naturalis usus, quando prolabitur ultra pacta nuptialia, id est ultra propagandi necessitatem, venialis fit in uxore, in meretrice damnabilis; iste, qui est contra naturam, exsecrabiliter fit in meretrice, sed exsecrabilius in uxore. Tantum valet ordinatio Creatoris et ordo creaturae, ut in rebus ad utendum concessis, etiam cum modus exceditur, longe sit tolerabilius quam in eis quae concessa non sunt, vel unus vel rarus excessus: et ideo in re concessa, immoderatio conjugis, ne in rem non concessam libido prorumpat, toleranda est. Hinc est etiam quod longe minus peccat quamlibet assiduus ad uxorem, quam vel rarissimus ad fornicationem. Cum vero vir membro mulieris non ad hoc concesso uti voluerit, turpior est uxor si in se, quam si in alia fieri permiserit. Decus ergo conjugale est castitas procreandi, et reddendi carnalis debiti fides; hoc est opus nuptiarum, hoc ab omni crimine defendit Apostolus, dicendo: Et si acceperis uxorem, non peccasti, et si virgo nupserit, non peccat; et, quod vult faciat: non peccat, si nubat (I Cor. VII, 28) . Exigendi autem debiti ab alterutro sexu immoderatior progressio, propter illa quae supra diximus, conjugibus secundum veniam conceditur. Quod ergo ait: Quae innupta est cogitat ea quae sunt Domini, ut sit sancta et corpore et spiritu (ibid., 34) , non sic accipiendum est, ut putemus non esse sanctam corpore Christianam conjugem castam. Omnibus quippe fidelibus dictum est: Nescitis quoniam corpora vestra templum in vobis est Spiritus sancti, quem habetis a Deo? (I Cor. VI, 19.) Sancta sunt etiam corpora conjugatorum, fidem sibi et Domino servantium. Cui sanctitati cujuslibet eorum, nec infidelem conjugem obsistere, sed potius sanctitatem uxoris prodesse infideli viro, aut sanctitatem viri prodesse infideli uxori, idem Apostolus testis est, dicens: Sanctificatus est enim vir infidelis in uxore fideli; et sanctificata est mulier infidelis per virum fidelem (I Cor. VII, 14) . Proinde illud dictum est secundum ampliorem sanctitatem innuptarum quam nuptarum. »
 
 
-[0726D] {#pl.178.0726d}
+[726D] {#pl.178.726d}
 Item 21 : « Manet vinculum nuptiarum, etiamsi proles, cujus causa initium est, manifesta sterilitate non subsequatur, ita ut jam scientibus conjugibus non se filios habituros, separare se tamen, vel ipsa causa filiorum atque aliis copulare non liceat. Quod si fecerint, cum eis quibus se copulaverint, adulterium committunt; ipsi autem conjuges manent. Plane uxoris voluntate adhibere aliam, unde comunes filii nascantur unius commistione, ac semine alterius autem jure ac potestate, apud antiquos Patres fas erat: utrum et nunc fas sit, non temere dixerim. Non est enim propagandi necessitas, quae tunc fuit, quando et parientibus conjugibus alias propter copiosiorem posteritatem, superducere licebat: quod nunc certe non licet. » Item 22 : « Quod est cibus ad salutem hominis, hoc est concubitus ad salutem generis, et utrumque non est sine delectatione carnali. Quae tamen modificata, et temperantia refrenante in usum naturalem redacta, libido esse non potest. Quod est autem in sustentanda vita illicitus cibus, hoc est in quaerenda prole fornicarius vel adulterinus concubitus. Et quod est in luxuria ventris et gutturis illicitus cibus, hoc est in libidine nullam prolem quaerente illicitus concubitus. Et quod est in cibo licito nonnullus immoderatior appetitus, hoc est in conjugibus venialis ille concubitus. Sicut ergo satius est mori fame, quam idolothytis vesci, ita satius est defungi sine liberis quam ex illicito coitu stirpem quaerere. Undecunque autem nascantur homines, si parentum vitia non sectentur, et Deum recte colant, honesti et salvi erunt. Semen enim hominis ex qualicunque homine, Dei creatura est, et eo male utentibus male erit, non ipsum aliquando malum erit. Sicut autem filii boni adulterorum, nulla defensio est adulteriorum, sic mali filii conjugatorum, nullum crimen est nuptiarum. » Idem supra 23 : « Sunt viri usque adeo incontinentes, ut conjugibus nec gravidis parcant. Quidquid ergo inter se conjugati immodestum, inverecundum, sordidumve gerunt, vitium hominum est, non culpa nuptiarum. Jam in ipsa quoque immoderatiore exactione debiti carnalis, quam eis non secundum imperium praecipit, sed secundum veniam concedit Apostolus, ut etiam praeter causam procreandi sibi misceantur; et si eos pravi mores ad talem concubitum impellunt, nuptiae tamen ab adulterio seu fornicatione defendunt. Neque enim illud propter nuptias admittitur, sed propter nuptias ignoscitur. Debent ergo sibi conjugati non solum ipsius sexus sui commiscendi fidem, liberorum procreandorum causa, quae prima est humani generis in ista mortalitate societas, verum etiam infirmitatis invicem excipiendae ad illicitos concubitus evitandos, mutuam quodammodo servitutem, ut et si alteri eorum perpetua continentia placeat, nisi ex alterius consensu non possit. Et ad hoc enim uxor non habet potestatem sui corporis, sed vir: similiter et vir non habet potestatem sui corporis, sed mulier, ut et quod non filiorum procreandorum, sed infirmitatis et incontinentiae causa expetit, vel ille de matrimonio, vel illa de marito, non sibi alterutrum negent, ne per hoc incidant in damnabiles corruptelas, tentante Satana propter incontinentiam, vel amborum, vel cujusquam eorum. Conjugalis enim concubitus generandi gratia non habet culpam. » Item 24 : « Reddere debitum conjugale, nullius est criminis: exigere autem ultra generandi necessitatem culpae venialis. »
 
 
-[0728A] {#pl.178.0728a}
+[728A] {#pl.178.728a}
 Idem ad Valerianum comitem, De nuptiis et concupiscentia, libro primo 25 : « Quis autem audeat dicere donum Dei esse peccatum? Anima et corpus, et quaecunque bona animae et corporis, naturaliter insita etiam peccatoribus, dona Dei sunt, quoniam Deus, non ipsi, ista fecerunt. De his quae faciunt dictum est, omne quod non est ex fide, peccatum esse (Rom. XIV, 23) . Absit ergo pudicum veraciter dici, qui non propter verum Deum fidem connubii servat uxori! Copulatio itaque maris et feminae, generandi causa, bonum est naturale nuptiarum. Sed isto bono male utitur, ut sit ei intentio in voluptate libidinis, non in voluntate propaginis 26 . Hac intentione cordis, qui suum vas possidet, id est conjugem suam, procul dubio non possidet in morbo desiderii, sicut gens quae ignorat Deum, sed in sanctificatione et honore, sicut fideles qui sperant in Deum. Illo quippe concupiscentiae malo utitur homo, non vincitur, quando eam inordinat aut indecoris motibus aestuantem frenat et cohibet: neque nisi propagini consulens relaxat atque adhibet, ut spiritualiter regenerandos carnaliter gignat, non ut spiritum carni sordida servitute subjiciat. » Item de conjugio Joseph et Mariae 27 : « Omne nuptiarum bonum impletum est in illis parentibus Christi, proles, fides, sacramentum: prolem cognoscimus ipsum Dominum Jesum; fidem, quia nullum adulterium; sacramentum, quia nullum divortium. Solus ibi nuptialis concubitus non fuit, quia in carne peccati fieri non poterat, sine illa carnis concupiscentia, quae accidit ex peccato, sine qua concipi voluit, qui futurus erat sine peccato, non in carne peccati, sed in similitudine carnis peccati, ut hinc etiam doceret omnem, quae de concubitu nascitur, carnem esse peccati; quandoquidem, sola quae non inde nata est, non fuit caro peccati. Quamvis conjugalis concubitus, qui fit intentione generandi, non sit ipse peccatum, quia bona voluntas animi sequentem ducit, nec ducentem sequitur corpus voluptatem, nec humanum arbitrium trahitur subjugante peccato, cum juste redigitur in usum generandi plaga peccati. »
 
 
-[0728D] {#pl.178.0728d}
+[728D] {#pl.178.728d}
 Item 28 de eo quod dicit Apostolus: Hoc autem dico secundum veniam, non secundum imperium (I Cor. VII, 6) . « Ubi ergo danda est venia, aliquid esse culpae nulla ratione negabitur. Cum igitur culpabilis non sit generandi intentione concubitus, qui proprie nuptiis imputandus est; quid secundum veniam concedit Apostolus, nisi quod conjuges, dum se non continent, debitum ab alterutro carnis exposcunt, non voluntate propaginis, sed libidinis voluptate? Quae tamen voluptas non propter nuptias cadit in culpam, sed propter nuptias accipit veniam. Quocirca etiam hic sunt laudabiles nuptiae, quia et illud, quod non pertinet ad se, ignosci faciunt propter se. Neque etenim iste concubitus, quo servitur concupiscentiae, sic agitur, ut impediatur fetus, quem postulant nuptiae; sed tamen aliud est non concumbere nisi sola voluntate generandi, quod non habet culpam, aliud carnis voluptatem appetere concumbendo, sed non propter conjugem, quod venialem habet culpam. » Item libro secundo 29 : « Panem et vinum sic non reprehendimus, propter luxuriosos et ebriosos, quomodo nec aurum propter cupidos et avaros. Quocirca commistionem quoque honestam conjugum non reprehendimus propter pudendam libidinem corporum. Illa enim posset esse nulla praecedente perpetratione peccati, de qua non erubescerent conjugati. Haec autem extorta est post peccatum, quam coacti sunt velare confusi. Unde remansit posterioribus conjugatis, quamvis hoc malo bene et licite utentibus, in ejusmodi opere humanum vitare conspectum, atque ita confiteri quod podendum est, cum debeat neminem pudere quod bonum est. Sic insinuantur haec duo, et bonum laudandae conjunctionis, unde filii generentur; et malum pudendae libidinis, unde qui generantur, regenerandi sunt ne damnentur. Proinde pudenda libidine qui licite concumbit, malo bene utitur; qui autem illicite, malo male utitur. Rectius enim accipit nomen mali quam boni, quoniam erubescunt boni et mali. Meliusque credimus ei qui dicit: Scio quia non habitat in me, hoc est in carne mea, bonum (Rom. VII, 18) ; quam huic, qui hoc dicit bonum, unde si confunditur, confitetur malum; si autem non confunditur, addit impudentiam pejus malum. Recte ergo diximus, ita nuptiarum bonum malo originali, quod inde trahitur, non potest accusari, sicut adulteriorum malum bono naturali quod inde nascitur, non potest excusari; quoniam natura humana, quae nascitur vel de conjugio vel de adulterio, Dei opus est; quae si malum esset, non esset generanda, si malum non haberet, non esset regeneranda. »
 
 
-[178] {#pl.178.178}
+[178] {#pl.178.178.2}
 Patrol. tom. XXVI, col. 307. Patrol. tom. XXXI, col. 624. Hunc locum ex codice Victorino sic restituit vir cl. Victor Cousin (Opp. Abaelardi, p. 242) : et in ipso titulo crucis scripto confirmavit. Ut enim Matthaeus meminit Judaeis ait: Patrol. tom. XXXV, col. 2401. Patrol. tom. XLI, col. 35. Patrol. tom. XXXIV, col. 608. Patrol. tom. XXXIV, col. 707. Patrol. tom. LXVI, col. 669. Patrol. tom. CIX, col. 12. Patrol. tom. CIX, col. 20. Patrol. tom. XXXIV, col. 1172. Patrol. tom. XXIII, col. 716-720 Patrol. tom. XXIII, col. 203. Patrol. tom. XL, col. 392. Ibid., col. 436. Patrol. tom. XL, col. 375. Ibid., col. 378. Ibid., col. 380. Ibid., col. 381, 382 Ibid., col. 382. Ibid., col. 385. Patrol. tom. XL, col. 385, 386. Ibid., col. 377. Ibid., col. 382. Patrol. tom. XLIV, col. 415. Ibid., col. 419. Ibid., col. 421, 422. Ibid., col. 423. Patrol. tom. XLIV, col. 457.

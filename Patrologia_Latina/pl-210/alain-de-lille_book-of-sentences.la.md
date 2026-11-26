@@ -1,17 +1,17 @@
 ---
-id: pl.210.209
-sigla: pl.210.book-of-sentences
+id: pl.210.209.la
+work: pl.210.209
 title: "Book of Sentences"
-work: "Book of Sentences"
 creator: "Alain de Lille"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 210"
+authority-type: father
+edition: "PL 210"
 columns: "210"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/209.xml)"
 status: current
-anchors: "sigla.reference — {#pl.210.colN}"
+anchors: "migne-column — {#pl.210.colN}"
 ---
 
 # Book of Sentences
@@ -19,214 +19,213 @@ anchors: "sigla.reference — {#pl.210.colN}"
 **Author**: Alain de Lille  
 **Series**: PL 210  
 **Columns**: 210  
-
 [210] {#pl.210.210}
 Liber sententiarum
 LIBER SENTENTIARUM AC DICTORUM MEMORABILIUM MAGISTRI ALANI DE INSULIS Concionatoribus ac in universum theophiliae studiosis omnibus utilissimus, Ex antiquo etiam Dunensis bibliothecae ms. codice nunc primum in lucem productus.
 141 1. In Christi Nativitate, duo soles apparuerunt Romae, ex quibus duobus factus est unus sol: ad significandum, quod sol humanae naturae, et sol divinae naturae, convenirent in unitatem unius personae.
 
 
-[0229A] {#pl.210.0229a}
+[229A] {#pl.210.229a}
 2. Hieronymus, in Annalibus Hebraeorum, dicit se reperisse signa XV dierum ante judicium. Sed utrum continui futuri sint, aut interpolati, non expressit. In prima die, eriget se mare XL cubitis supra altitudinem montium, stans in loco suo quasi murus. Secundo tantum descendet, ut vix videri possit. Tertio marinae belluae apparentes super mare, dabunt rugitus usque ad coelum. Quarto ardebit mare. Quinto herbae et arbores dabunt rorem sanguineum. Sexto ruent aedificia. Septimo petrae ad invicem collidentur. Octavo generalis fiet terrae motus. Nono aequabitur terra. Decimo exibunt homines de cavernis terrae, et incedent velut amentes, nec mutuo poterunt loqui. Undecimo surgent ossa mortuorum, et stabunt super sepulcra. Duodecimo cadent stellae. Decimo tertio morientur viventes, ut cum mortuis resurgant. Decimo quarto ardebit eoelum et terra. Decimo quinto fiet novum coelum, et terra nova, et resurgent omnes.
 
 
-[0229B] {#pl.210.0229b}
+[229B] {#pl.210.229b}
 3. O homo, quis tibi erit animus, cum tremiscent angeli? Quid faciet virgula deserti, ubi movebitur cedrus paradisi? Omnia consurgent adversum te. Te judicabit Deus Trinitas auctoritate; te judicabit homo Christus judicii exsecutione; te judicabunt angeli sententiae approbatione; te judicabunt sancti, operatione; te judicabit conscientia, peccatorum revelatione; te judicabit diabolus, accusatione. Te judicabit gehenna damnatione, nisi in praesenti te judices.
 
 
-[0229C] {#pl.210.0229c}
+[229C] {#pl.210.229c}
 4. Qui sedes super cherubim, etc. (IV Reg. XIX) . Cherubim dicitur, coelicus ordo; dicitur et cherubim, scientiae plenitudo, et charitatis consummatio; super primum cherubim, id est supra ordinem angelicum sedet Deus per subjectionem, quia ordo ille ei subjectus est ad serviendum, et obediendum, ad ministeria exsequendum. Super secundum cherubim, id est supra plenitudinem scientiae, per incomprehensibilitatem, quia omnis scientiae plenitudo deficit ad ejus comprehensionem. Supra tertium cherubim sedet per charitatem eminentem, quia charitas Dei exsuperat omnem charitatem. Primus cherubim duas habet alas, naturae subtilitatem, et ingenii perspicacitatem: his enim quasi duabus alis volat ad comprehendendum mysteria. Secundus cherubim duas habet alas, id est duo Testamenta, quibus velat divina mysteria; ad quod significandum, 142 cherubim in tabernaculo duabus alis velabat propitiatorium; quia sub duobus Testamentis, quasi sub cherubim alis, latet divinae majestatis secretum.
 
 
-[0230A] {#pl.210.0230a}
+[230A] {#pl.210.230a}
 Tertius cherubim, id est charitas, duabus insignitur alis, dilectione Dei, et proximi: altera ascendit ad diligendum Deum, altera descendit ad diligendum proximum. His duabus alis velat cherubim propitiatorium, quia tota divinae miserationis propitiatio in mandato charitatis completur. Hi duo cherubim versis vultibus in propitiatorium se respiciunt, quia plenitudo scientiae et charitatis perfectio, ad divinae majestatis propitiationem tendunt, et in se vultus proprios reflectunt, quia nec scientia sine charitate perficitur, nec charitas sine scientia consummatur. Unde dicitur: Quantum diligis, tantum scis.
 
 
-[0230B] {#pl.210.0230b}
+[230B] {#pl.210.230b}
 5. Excita potentiam tuam et veni (Psal. LXXIX) . Id est mitte Filium tuum in carnem, id est veni in mundum, per Filii incarnationem. Tripliciter dicitur Filius dormire, tripliciter excitari. Dormiebat Filius ante incarnationem in sinu Patris, ubi somnus erat, quies aeterna. A somno hujus quietis Pater Filium excitavit, quando in carnem misit, ut hominum profectibus invigilaret. Videbatur etiam dormire ante incarnationem, in cordibus hominum, per fidei teporem.
 
 
-[0230C] {#pl.210.0230c}
+[230C] {#pl.210.230c}
 Dormisse etiam dicitur Filius Dei in morte. Ibi mors fuit dormitio; resurrectio, excitatio. In statu etiam praesentis vitae ubi Deus permittit malos in temporalibus florere, bonos efflorere, clamat fidelis populus ad Patrem dicens: O Pater, excita potentiam tuam et veni. Quasi dicat: Filius tuus modo videtur dormire, quando non reddit praemia justis, supplicia injustis; excita Filium tuum ad judicandum, et veni in Christo ad judicium.
 
 
-[0231A] {#pl.210.0231a}
+[231A] {#pl.210.231a}
 6. Qui regis Israel, intende (Psal. LXXIX) . Id est qui fidelem populum spiritualiter videntem Deum, regis ad conservandum in essentia, ad justificandum in gratia, ad glorificandum in gloria. Intende, id est Filium mitte.
 Qui deducis velut ovem Joseph (ibid.) , Joseph qui interpretatur, auctus, figuravit Christum; Joseph matri gaudium auxit nascendo; Aegyptus consulendo; fratribus, a fame liberando; Patri, se praesentialiter exhibendo. Sic Christus auxit gaudium matri Virgini, generatione; Ecclesiae, regeneratione; peccatoribus, dando consilia vitae; Patri, exhibendo signa victoriae. Unde et ipse fuit quasi coelestis Augustus. Quia sicut terrestris Augustus auxit rempublicam mundi, ita et Christus auxit rempublicam coeli.
 
 
-[0231B] {#pl.210.0231b}
+[231B] {#pl.210.231b}
 Hunc ergo Joseph, id est Christum, deduxit Dominus Pater velut ovem, quia velut ovis Patri est oblatus ad occisionem sine murmure ductus. Ovis parvula balatum matris in grege agnoscit; Christus agnovit Patrem obedientia; matrem cura, quia eam Joanni commendavit; discipulos diligentia, quia pro ipsis oravit. Unde et Christus Agnus dicitur, ab agnosco, agnoscis. Atque hinc in missa sermo ei dirigitur sub nomine coelestis Agni, ut sit sensus: Agnus Dei, qui agnovisti Patrem obedientia, miserere nobis; Agnus Dei, qui agnovisti tuos diligentia, dona nobis pacem.
 
 
-[0231C] {#pl.210.0231c}
+[231C] {#pl.210.231c}
 7. Dominus prope est (Philip. IV) : ut a malo liberet, ut in bono conservet, prope est unicuique. Satis de propinquo mors imminet; prope est Dominus homini, quia appropinquat dies judicii, et ideo, nihil solliciti sitis (ibid.) .
 Est sollicitudo necessitatis, et est sollicitudo curiositatis. Non prohibet Dominus sollicitudinem quae est ad necessitatem, sed quae est ad superfluitatem, ut sollicitudo terrenorum non praeponatur sollicitudini aeternorum. Conceditur sollicitudo naturae, sed inhibetur sollicitudo luxus et avaritiae. Unde in Evangelio dicitur: Nolite solliciti esse de crastino (Matth. VI) , id est de futuro. Maxime his inhibetur sollicitudo, qui habent redeuntem pecuniam, quia redditus debet excludere 143 sollicitudinem nimiam; conceditur autem sollicitudo acquirendi victualia usque ad annum, sed non licet extendere usque ad anni terminum, quia in sequenti anno redeunt victualia providente natura.
 
 
-[0231D] {#pl.210.0231d}
+[231D] {#pl.210.231d}
 Sequitur: Sed in omni oratione et exspectatione (Philip. IV) . Hic insinuatur, quod si aeterna petantur, terrena adjiciantur. Unde dictum est: Primum quaerite regnum Dei, etc. (Matth. VI.) Insinuatur quod ideo cessare debet nimia sollicitudo temporalium, quia temporalia unit petitio aeternorum. Potest tamen fidelis licite petere terrena, non ut ibi finis constituatur, sed ut ad supremum finem, id est Deum, petitio dirigatur. Ut ideo terrena petantur, ne ad curam terrenorum mens humana sollicitudine distrahatur, sed libere Domino famuletur.
 
 
-[0232A] {#pl.210.0232a}
+[232A] {#pl.210.232a}
 Qualiter autem petitiones nostrae apud Deum innotescant, id est miserationi divinae placeant ostendit, cum ait: In oratione et exspectatione (Philip. IV) . Duo debent informare petitionem, oratio et exspectatio, quia oratio sine perseverantia non proficit ad effectum. Notitia orationis, nihil aliud est quam approbatio orationis. Unde Dominus ad malos loquens, ait: Nescio vos (Matth. XXV) , id est non approbo.
 8. Aliquando bonum oramus, sed ad illud animum non dirigimus, sed ad aliud bonum. Ut, si quis petat a Deo, ut in bonis conservetur, tamen interim cogitet ut eleemosynam largiatur pauperi; haec oratio bona est, sed quodammodo inordinata, quia vox aliquando discordat a mente, et hic intermiscet se peccatum veniale, quando fit ex negligentia, contra quod dicitur a Domino: Cum oras, intra in cubiculum, et clauso ostio, ora Patrem tuum in abscondito, etc. (Matth. VI) . Quasi dicat: Cum oras voce, ad illud quod oras mentem dirige. Aliquando bonum voce oramus, et tamen ad aliud malum mentem dirigimus; et sic orare, est mortale peccatum. Unde dicitur: Populus hic labiis me honorat, cor autem eorum longe est a me (Matth. XV, Marc. VII) . Aliquando aliquis orat malum, et animo malo; et illud est pessimum. Aliquando bonum orat, et bene, et quod loquitur, habet in corde; et istud est optimum.
 
 ### DE NATIVITATE DOMINI.
 
 
-[0232C] {#pl.210.0232c}
+[232C] {#pl.210.232c}
 DE NATIVITATE DOMINI.
 9. Propter Sion non tacebo, et propter Hierusalem non quiescam, donec egrediatur ut splendor justus ejus, et Salvator ejus lampas accendatur (Isa. LXII) .
 Quasi dicat Isaias: Propter Sion, id est ut Ecclesia de Judaeis Salvatoris adventum intelligat, et propter Hierusalem non quiescam, id est ut Ecclesia de gentibus sui Redemptoris adventum agnoscat, non tacebo a praedicatione Verbi Dei; non quiescam ab officio praedicationis, donec egrediatur ut splendor justus ejus, id est donec per meam prophetiam adventus Christi veniat in hominum notitiam. Christus antonomastice dicitur Ecclesiae Justus, quia secundum divinam naturam, est ipsa justitia, et secundum humanam, refertus justitiae plenitudine consummata, et ab ipso procedit totius Ecclesiae justitia. Qui ut splendor dicitur egredi secundum utramque naturam; in divina natura egreditur a Patre velut splendor ab igne; nam, sicut splendor igni est coaevus, sic Filius Patri coaeternus; et sicut per splendorem de igne habetur notitia, sic per Filium de Patre operatur scientia. Sicut splendor procedit ab igne sine ignis aliqua permutatione; sic Filius procedit a Patre, sine Patris aliqua permutatione. Egressus est etiam secundum humanam naturam, ut splendor in uterum Virginis, quia sicut splendor a sole procedens vitream fenestram intrat, illuminat, nec aliquo modo frangit vel violat; sic splendor coelestis solis intravit in uterum Virginis, et eam Spiritus sancti gratia illuminavit, nec sigillum virginitatis aliquo modo fregit, vel violavit. Egreditur etiam a Patre velut splendor in mentem humanae animae, quando ab ea tenebras vitiorum eliminat, et eam splendore 144 gratiae coelestis illuminat. Sequitur: Et Salvator ejus ut lampas accendatur. Lampas figurat humanam naturam. Lampas ex se non emittit lumen, ita humana natura ex se non habet gratiae splendorem. Ex concursu tamen olei et flammae, lampas perfunditur luce. Ante adventum Christi, humana natura erat lampas sine lumine. Sed lampas ista est accensa, quando humanitas a Christo est assumpta, et tunc lampadi, id est humanae naturae infusum est oleum divinae gratiae, et sic in ea splenduit flamma divinae naturae. Salvator igitur ut lampas accensus est, quando humanam naturam in se oleo divinae naturae perfudit, et flamma Divinitatis accensa est, et sic in nocte hujus mundi praebuit lumen mentibus. Et videbunt gentes justum tuum, etc. (Isa. LXII.) Quidam visu materiali in carne, quidam visu mentali in Deitate. Et cuncti reges inclytum tuum; reges, inquam, illi qui terram judicant, id est in se terrenitatem damnant. Inclytum tuum, Christus inclytus dicitur, id est valde gloriosus. Et vocabitur tibi nomen novum, quod os Domini nominavit (ibid.) . Per adventum Christi nomen Ecclesiae mutatum est, quia quae prius sterilis dicebatur, nec mater plurium nuncupabatur; et quae prius dicebatur non misericordiam consecuta, jam dicitur misericordiam consecuta. Quod significatum est per mutationem nominis Sarae, quae prius dicebatur Sarai, postea dicta est Sara (Gen. XVII) .
 
 
-[0233C] {#pl.210.0233c}
+[233C] {#pl.210.233c}
 Et eris corona gloriae in manu Domini, et diadema regni in manu Dei tui (Isa. LXII) . De multiplici diademate legimus. Diadema Christi dicitur humana ejus natura. Diadema caret principio et fine, quia circularis est formae. Unde diadema dicitur, quasi duo demens, principium et finem. Diadema caput obumbrat, regnum significat. Diademati aurum materiam praestat. Cum autem concupiscentia sit principium nostrae humanae naturae; finis, mors sine reditu; humana Christi natura hoc principio, et hoc fine caruit, quia non eum concupiscentia concepit, sed charitas genuit; et licet ab humana Christi natura ad tempus, vita recesserit, tamen maturius ad ipsam redit. Haec corona caput Christi coronavit; quia sol deitatis latuit sub umbra humanitatis.
 
 
-[0233D] {#pl.210.0233d}
+[233D] {#pl.210.233d}
 Hoc signum regni fuit, quia in hoc quod hominem in excellentiori genere humanitatis assumpsit, in qua plenitudo gratiarum fuit, quod hominum rex futurus esset significavit. Haec corona ex auri materia fuit, quia ex puriori statu humanae naturae processit. De hoc diademate dicitur ad filias Sion, id est ad fideles animas: Egredimini, filiae Sion, mente, et videte, fide et devotione, regem Salomonem, id est Ecclesiasten pacificum, scilicet Christum, in diademate, id est in humana natura, qua coronavit eum mater sua, id est virgo Maria; in die desponsationis ejus et in die laetitiae cordis illius (Cant. III) . Quia qua die thalamum virginalis uteri intravit, sibi virginem desponsavit, et eam spirituali mentis laetitia insignivit. Secundum diadema Christi, est ordinata series fidelium, de qua dicitur: Ut castrorum acies ordinata (Cant. VI) . In corona, quaedam ex legitimo ordine disponuntur, corona lapidibus insignitur, corona cedit in gentis honorem. Sic in conventu fidelium, sancti legitimo ordine disponuntur: conventus etiam fidelium sanctis, velut lapidibus pretiosis insignitur, et in Christi honorem cedit, quia quodammodo vita fidelium Christum insignit. Hoc diadema principio caret et fine, quia a se excludit principium miseriae, id est culpam, et finem, id est gehennam. De hac corona dicitur: Posuisti, Domine, super caput ejus coronam de lapide pretioso (Psal. XX) . Et hoc dicitur de Ecclesia. Et, « eris corona gloriae in manu Dei tui. » Hoc diademate coronavit eum mater sua, id est Ecclesia. Tertia corona ex spinis fuit, qua coronavit eum mater sua, id est Judaea; de qua dicitur: Et plectentes imposuerunt ei spineam coronam (Joan. XIX) . Quarta corona est gloriae et immortalitatis, de qua dictum est: Gloria et honore coronasti eum, Domine (Psal. VIII) .
 
 
-[0234B] {#pl.210.0234b}
+[234B] {#pl.210.234b}
 145
 DE NATIVITATE DOMINI ITERUM.
 
 
-[0234C] {#pl.210.0234c}
+[234C] {#pl.210.234c}
 10. Populus gentium qui ambulabat in tenebris, vidit lucem magnam (Isa. IX) . Ante adventum Christi, Judaeus ambulabat in tenebris ignorantiae; gentilis, culpae; fidelis, post mortem in tenebris poenae. Judaeus ambulabat in incerto, gentilis in lubrico, fidelis post mortem sedebat in obscuro. Sed populus qui ambulabat in tenebris, vidit lucem magnam, id est Christum, qui est lux vera, qui illuminat omnem hominem venientem in hunc mundum (Joan. I) . Hanc lucem vidit Judaeus in carne, gentilis in fide, fidelis post mortem, in felici exspectatione. Haec lux venit in mundum, ut gentilis crederet, ut fidelem a morte liberaret. Unde hujus lucis ortum, modicam lucem videbat Judaeus, intelligentia legis; modicam videbat gentilis, investigatione rationis; modicam lucem videbat fidelis post mortem in sinu quietis; modicam lucem videbat Judaeus in legis signaculo; gentilis in creaturae speculo, fidelis post mortem in refrigerio.
 
 
-[0234D] {#pl.210.0234d}
+[234D] {#pl.210.234d}
 Sed sedentibus in regione umbrae mortis, lux orta est eis (Isa. IX) . Triplex est mors, triplex umbra, triplex regio. Mors corporalis, sive naturalis, separatio est corporis et animae; secunda mors, mors animae, id est separatio ejus a Deo; tertia, gehennae. Primae mortis umbra est infirmitas, quia sicut in umbra apparet rei imago, sic infirmitas naturalis mortis est similitudo. Umbra secundae mortis, peccatum est, quia in mortali peccato anima a Deo separatur; et sicut ab imagine venitur ad rem, ab umbra venitur ad veritatem; sic per peccatum venitur ad mortem. Illae autem tenebrae in quibus erant fideles post mortem, existentes in sinu Abrahae, erant quasi umbrae mortis aeternae; quia per illas tenebras in quibus erant ibi, significantur illae in quas demergentur damnati. Regio umbrae primae mortis, mundus est; regio umbrae secundae mortis, malorum conventus; regio umbrae tertiae mortis, Abrahae sinus. Tam Judaeis ergo quam gentibus per torporem vitiorum jacentibus in regione umbrae primae mortis, id est in mundo viventibus; et in regione umbrae secundae mortis, id est in conventu malorum torpentibus, lux orta est, id est Christus per incarnationem, ut utrosque illuminaret ad intelligendum, utrosque irradiaret ad credendum. Habitantibus in regione umbrae mortis, id est sanctis in sinu Abrahae requiescentibus, Sol justitiae est ortus, ut et eos a tenebris inferni liberaret, et eos luce aeterna perfunderet. Nec mirum: Parvulus enim natus est nobis, et Filius datus est nobis (Isa. IX) . Parvulus aetate, maximus majestate. Nobis apparet in mundo, ut ei compareamus in coelo.
 
 
-[0235B] {#pl.210.0235b}
+[235B] {#pl.210.235b}
 Et ideo principatus super humerum ejus (ibid.) . Crux quam Christus gessit in humeris, eleganter dicitur principatus, quia per ipsam triumphavit de diabolo, ne manus suae potentiae ad nos extenderet; triumphavit de mundo, ne per amorem ad nos accederet; de peccato, ne regnaret in nobis; de morte, ne permaneret; de veteri homine, ne insurgeret. Et vocabitur nomen ejus, admirabilis (ibid.) . O quam elegans nominis impositio! Christus admirabilis in natura, quae caret initio in genitura, quia genitus ab aeterno; in matris conceptione, in nativitate, in morte, in resurrectione. Admirabilis etiam in consilio reperitur, unde et consiliarius (ibid.) dicitur; alto enim Dei consilio ordinavit, ut sicut per hominem intravit culpa, ita per hominem rediret gratia; et sicut in ligno praecessit transgressio, ita et in ligno celebraretur redemptio; et sicut passio Christi fuit Judaeis odor mortis in mortem, ita gentibus esset odor vitae in vitam (II Cor. II) , multiplex etiam attulit salutis consilium; scripsit enim hominibus legem naturalem in corde, legem Mosaicam in codice, legem Evangelii, id est 146 legem patientiae, in carne. Et quia tam admirabilis et tantus consiliarius, ergo Deus. Hic duae Christi naturae exprimuntur; humana, cum dicitur: Parvulus natus est nobis, divina vero, cum additur: Deus. Et quis Deus? Pater futuri saeculi.
 
 
-[0235D] {#pl.210.0235d}
+[235D] {#pl.210.235d}
 11. Per hoc quod Christus octava die circumcisus est in carne, figuratum est quod octava die resurrectionis circumcidendum esset a carnis passibilitate; et corpus suum, id est fidelis populus octava aetate, a corporis et animae poenalitate. Nec solum in Christo fuit perfecta et plena circumcisio, id est circumcisio circumcisa, sed et circumcisio circumcidens. Circumcidit enim conceptionem matris a culpa; partum a poena; aquas per baptismum a sanctificandi impotentia; crucem ab ignominia; sepulcrum a corruptione cadaveris; carnem a vinculo mortis; non ut indigeret, sed ut indigentiam nostram tolleret.
 
 
-[0236A] {#pl.210.0236a}
+[236A] {#pl.210.236a}
 12. Non vacat a mysterio quod puer Christus circumcisus est. Per hoc enim significatur quod nos pueri, non aetate, sed puritate, debemus nos circumcidere a puerilitate; vel, quod a prima aetate, nos a vitiis debemus circumcidere.
 13. Quidam prophetae fuerunt verbo, quidam facto; ut verbo angelus qui ait: Et vocabis nomen ejus Jesum (Luc. I) . Facto, ut Joseph, quia per hoc quod factus est salvator Aegypti a fame salvando, significavit Christum futurum Salvatorem mundi, a spirituali inedia liberando.
 14. Tres reges munera offerentes significant tres animae potentiales vires, quae eleganter dicuntur reges, quia animam regunt, hae sunt; ratio, intellectus et intelligentia. Hae ab oriente peregrinantur, quia a coelesti oriente, id est a Deo, in animae dotes transmigrant. Per myrrham, quae cadaveribus mortuorum opponitur, historia figuratur, quia ipsa circa res caducas et transitorias vertitur. Hanc offert ratio, quia circa historialia ejus versatur consideratio. Per thus, figuratur tropologia, sive moralitas, haec offert suavitatis odorem; hanc offert intellectus, quia circa formas ejus versatur intuitus.
 
 
-[0236B] {#pl.210.0236b}
+[236B] {#pl.210.236b}
 Per aurum significatur anagoge, id est coelestium consideratio, quia sicut aurum inter metalla praerogativam retinet; sic anagoge inter intelligentias monarchiam retinet. Unde anagoge quasi sursum ductio. Hanc offert superior animae potentia, id est intelligentia, quae sola contemplatur divina.
 
 
-[0236C] {#pl.210.0236c}
+[236C] {#pl.210.236c}
 15. Ecce mitto angelum meum, qui praeparabit viam ante faciem tuam (Malach. III; Matth. XI) . Filius Dei dicitur splendor et forma substantiae Patris (Hebr. I) , et ideo facies dicitur, quia sicut in facie hominis voluntas perpenditur; sic per Filium, Patris voluntas dignoscitur. Est autem multiplex Patris facies; facies, proles ejus unica; unde dicitur: Ecce mitto angelum meum ante faciem tuam. Facies dicitur misericordia, unde dicitur: Ne avertas faciem tuam a me (Psal. LXVIII) . Facies est praesentia, unde dicitur: Infirmabuntur et peribunt ante faciem tuam (Psal. IX) . Facies dicitur cognitio manifesta, unde dicitur: Videbimus Deum facie ad faciem, sicuti est (I Cor. XIII) .
 
 
-[0236D] {#pl.210.0236d}
+[236D] {#pl.210.236d}
 16. Quadruplex est templum Dei. In quolibet est oblatus Filius Deo Patri. Templum Dei humana natura, de qua dicitur: Solvite templum hoc, et post triduum, etc. (Joan. II) . Templum Dei etiam dicitur, templum materiale, de quo dicitur: Et venit in Spiritu in templum (Luc. II) . Templum etiam dicitur praesens Ecclesia, unde: Templum Dei sanctum est, quod estis vos (I Cor. III) . Templum dicitur vita aeterna; unde: Adorabo ad templum sanctum tuum, in timore tuo (Psal. V) . Ad primum templum venit Christus per incarnationem; ad secundum, secundum legis consuetudinem; ad tertium, per humani generis visitationem; ad quartum, per ascensionem.
 
 
-[0237A] {#pl.210.0237a}
+[237A] {#pl.210.237a}
 17. Triplex legitur Christi adventus; primus, in carnem, per misericordiam; secundus, in mentem hominis, per gratiam; tertius ad judicium, per gloriam: Quis poterit cogitare diem adventus ejus primi? (Malach. III.) Quis poterit 147 comprehendere diem vel horam, veniendi modum vel formam? quomodo coeleste terreno, invisibile visibili, illocale locali, uniretur unione ineffabili? Quis etiam potest cogitare diem adventus alterius, ubi animae per gratiam illabitur Spiritus sanctus?
 Quid enim magis incomprehensibile, quam adventus sine motu; illapsus sine transitu, motus in tranquillitate, lapsus in quiete? Tertium etiam adventum quis poterit cogitare, quando veniet judicare vivos et mortuos, quando judicabit in majestate, qui judicatus fuit in humilitate; quando timebunt angeli quis stabit ad videndum eum? (ibid.) quasi dicat: Rarus ad coelestia erectus, primum Christi videbit adventum; rarus stabit in virtutibus, ut intelligat spiritualem Christi ad se adventum. Quis stabit in virtute in die judicii, ut audeat eum videre in majestate? Circumdederunt me gemitus mortis, et dolores inferni circumdederunt me (Psal. XVII) , id est peccata pro quibus dolendum, et quae ducunt ad inferni tormentum, circumdederunt me. Sunt autem tres species dolorum inferni; dolores inferni possunt dici daemones, culpae mortales, poenae infernales. Sunt autem species poenarum infernalium, quatuor; vermis conscientiae, flamma gehennae, revelatio culpae, carentia visionis divinae. Prima poena secretior, secunda gravior, tertia erubescibilior, quarta damnosior. Illi ergo qui in poenis inferni sunt, clamare possunt: Circumdederunt me gemitus mortis aeternae. A simili, per contrarium, quilibet fidelis in requie constitutus, dicere potest: Circumdederunt me gaudia vitae, et deliciae paradisi circumdederunt me. Considera, o homo, quot et quantis sis circumvallatus miseriis, et nihil invenis in humano statu, quod non sit plenum dolore et gemitu.
 
 
-[0237C] {#pl.210.0237c}
+[237C] {#pl.210.237c}
 18. Scindite corda vestra (Joel. II) . Cor humanum multipliciter scinditur. Scinditur, quando in diversa distrahitur, ut cor avari; scinditur, quando partim dividitur in Deum, partim in mundum, quale est cor hominis tepidi.
 
 
-[0237D] {#pl.210.0237d}
+[237D] {#pl.210.237d}
 Cor scinditur per contritionem, quod prius clausum erat per obstinationem. Primum est cor hominis frigidi, secundum hominis tepidi, tertium hominis calidi. Primum cor scindit cupiditas, secundum duplicitas, tertium charitas. De primo dicitur: Corde et corde locuti sunt (Psal. XI) . De secundo: Nemo potest duobus dominis servire (Matth. VI) . De tertio: Cor contritum et humiliatum, Deus, non despicies (Psal. L) . Scindendum est cor nostrum ad diligendum Deum, scindendum est, ad intelligendum, ad poenitendum.
 19. Rogamus vos et obsecramus, etc. (I Thess. IV.) Rogamus, quando aliquid simpliciter petimus, obsecramus quando cum admiratione oramus.
 
 
-[0238A] {#pl.210.0238a}
+[238A] {#pl.210.238a}
 Eleganter dictum est, ambuletis (ibid.) . Ambulare enim notat profectum de gradu in gradum. Nec simpliciter dictum est, ambuletis, sed quemadmodum accepistis a nobis. Ille eo modo ambulat quomodo accepit a praedicatore, qui illud quod audit implet eo fine quo dictum est a docente; qui non solum implet rei substantiam, verum etiam circumstantiam. Sequitur: Sic ambuletis ut abundetis magis (ibid.) . Ambulare non solum notat profectum virtutum, verum etiam perseverantiam boni operis; ut sic abundetis magis, non solum perseverando, verum etiam de virtute in virtutem proficiendo (Psal. LXXXIII) ; quia sicut justum est, ut qui in sordibus est, sordescat adhuc (Apoc. XXII) ; sic justum est, ut qui in virtutibus est, abundet adhuc; quia charitas data meretur augeri; aucta, meretur perfici. Haec ergo voluntas Dei sanctificatio vestra, ut abstineatis a fornicatione (I Thess. IV) . Duplex est fornicatio, carnalis et spiritualis. Carnalis, quae fit in corpore; spiritualis, quae fit in mente, per peccatum mortale; ubicunque fornicatio carnalis, ibi spiritualis, sed non e converso. Tota Scriptura Novi et Veteris Testamenti prohibet fornicationem, quia ad hoc peccatum videt hominem proniorem.
 
 
-[0238B] {#pl.210.0238b}
+[238B] {#pl.210.238b}
 Homo enim proclivior est ad carnis lubricum; quia in luxuria conceptus, quodam haereditario jure videtur caro concupiscere. 148 Non ergo credat homo se posse licite vacare libidini, quia ejus est addicta origini. Frequentius et manifestius prohibetur fornicatio, quam alia hominis exorbitatio; et sub nota fornicationis carnalis, prohibetur spiritualis. Tunc enim anima spiritualiter fornicatur, quando in mortale peccatum labitur; quia tunc recedit a Deo, et fornicatur cum diabolo. Abstinendum ergo a fornicatione: Ut sciat unusquisque nostrum suum vas possidere in sanctificationem et honorem (ibid.) . Triplex est vas hominis, sacra Scriptura, caro humana, uxor propria.
 
 
-[0238C] {#pl.210.0238c}
+[238C] {#pl.210.238c}
 Vas dicitur sacra Scriptura, quia in ea vinum spiritualis intelligentiae continetur; vas, caro humana, quia in ea anima recipitur; vas, uxor propria, quia in ea proles concipitur. Primum vas aureum, propter sapientiam, argenteum propter eloquentiam. Secundum vas luteum, propter carnis corruptelam. Tertium potest dici carneum, quia in eo celebratur carnale commercium. Primum possidere debemus in sanctificationem et honorem; ut non illud corrumpamus per haereticam expositionem, sed sanctificemus per legitimam spiritualis intelligentiae inquisitionem.
 
 
-[0238D] {#pl.210.0238d}
+[238D] {#pl.210.238d}
 Vas etiam secundum, id est corpus nostrum debemus possidere, cohaerendo in sanctificatione virtutum, et honore, ne inhonoretur aliqua turpitudine. Quia sicut homo studet officiorum suorum vasa munda servare; ita membrorum suorum officinas, debet per continentiam honorabiles exhibere. Conjugatus etiam quilibet tenetur vas suum, id est uxorem, possidere, in sanctificationem; non turpiter ea abutendo, non in passione desiderii, ut nec saltem desiderium sit ibi, quod est laesio et animae passio. O miser homo! luxuriam putas esse delectationem, et Apostolus vocat eam, passionem. Si ibi delectatio, falsa est et momentanea, immunda, peremptoria.
 
 
-[0239A] {#pl.210.0239a}
+[239A] {#pl.210.239a}
 20. Oculi mei semper ad Dominum (Psal. XXIV) . Quidam dirigunt oculos materiales ad creaturas, ut in eis per concupiscentiam delectentur. Contra quam delectationem dictum est: Averte oculos meos ne videant vanitatem (Psal. CXVIII) . Vana scilicet, et vane. Potest enim aliquis videre vana, et non vane, qui ista visibilia videt ut in eis laudetur Deus. Videt vana vane, qui vana intuetur, ut delectetur sensus.
 
 
-[0239B] {#pl.210.0239b}
+[239B] {#pl.210.239b}
 Nec solum oculus materialis avertendus est a vanitate, sed et oculus spiritualis, id est mens, ne vana intueatur vane, id est carnales delectationes concipiat delectandi intentione; sed intueatur vana non vane, id est eas consideret fugiendi gratia.
 Convertantur autem oculi interiores ad veritatem, ut vera intueantur, et vere, id est aeterna, et ex charitate. Et hoc est quod dicit: Oculi mei semper ad Dominum. Sunt tamen quidam qui mores bestiales induentes, oculos declinant in terram, non nisi terrena cogitantes. Isti sunt quasi sus in volutabro luti (II Petr. II) , demersi in limo profundi. Isti sapientiam suam detinent in mundi phantasiis, de quibus Salomon: Mulier pulchra et fatua, est annulus aureus in naribus suis (Prov. II) . Sus enim maculat annulum in luto, et mulier pulchritudinem in fetore luxuriae. Ista sapientia est quasi annulus oureus in naribus suis. Sus est animal gulosum et immundum, animal luto deditum: talis est homo mundanis deditus, cujus cupiditas omnia devorat, quem culpa maculat, qui faeci terrenorum inhiat. In cujus naribus est annulus aureus. Nares ejus sunt, timor mundi et amor, quibus mundi delicias quasi quemdam odorem ad se trahit. Timor cavet ne amittat, amor allicit ut acquirat. In his naribus quasi annulus aureus est hominis sapientia, quae in timore et amore mundi expenditur, et dum hae nares luto terrenorum applicantur, aureus annulus inficitur.
 
 
-[0239D] {#pl.210.0239d}
+[239D] {#pl.210.239d}
 Sapientia vero justi est, aureus annulus in digito discreti. Per digitum intelligitur bona operatio; digitis enim operamur. Unde, dives sepultus in inferno, loquens ad animam pauperis quiescentem in sinu Abrahae ait: Intingat extremum digiti sui in aquam, ut refrigeret linguam meam (Luc. XVI) , id est si minimum bonorum operum ipsius haberem, minorem poenam sustinerem.
 21. 149 Exsultemus ab uberibus consolationis nostrae (Isa. LXVI) . Alia sunt ubera desolationis, alia consolationis, alia absolutionis. Ubera desolationis sunt, peccati delectatio, et ejusdem continuatio, quae ubera propinat mater consuetudo. Unde Job in persona humani generis, dolet se lactatum uberibus pravae consuetudinis. Ab his uberibus ablactatur, qui volens accedere ad mensam Dominicam, de peccato dolet, a peccato recedit, et poenitet. Et hoc fieri solet, quando aliquid amarum uberibus pravae consuetudinis apponitur; quod fit, quando filius a patre temporali tribulatione flagellatur. Ubera consolationis sunt ubera matris Ecclesiae, scilicet, doctrina et vita. Ab uno ubere, scilicet a doctrina, lac procedit; ab altero ubere, id est vita, mel defluit; quia doctrina fovet, vita demulcet. De his uberibus dicit Sponsa: Inter ubera mea commorabitur (Cant. I) . Ubera absolutionis sunt ubera Jerusalem coelestis matris nostrae, quae triumphat in coelis. Haec sunt, libertas a culpa, et libertas a poena. Ab his uberibus exsultant, qui in coelis triumphant. De his uberibus dicitur: Dulciora sunt ubera tua vino (ibid.) . Exsultemus ergo ab uberibus consolationis, bibamus lac quod propinat doctrina; satiemur melle, quod propinat fidelium vita. Unde de Ecclesia dicitur: Mel et lac sub lingua tua (Cant. IV) .
 
 
-[0240B] {#pl.210.0240b}
+[240B] {#pl.210.240b}
 Eleganter autem per lac figuratur sacra doctrina, vel sacra Scriptura; quia sicut in lacte triplex est substantia, seri, casei, butyri, sic in sacra Scriptura, triplex est intelligentia, historica, allegorica, tropologica. Per serum, figuratur historia, quia sic ut serum substantiae est vilioris, et saporis minoris, sic historia vilioris et minoris delectationis. Per caseum qui solidioris est substantiae, et nutritivae, et separatur a sero, figuratur allegoria, quae animae intelligentiam nutrit, et solidius animam pascit. Per butyrum quod pinguius est et lenificativam habet substantiam, figuratur tropologia, quae suavius sapit palato mentis. Per mel quod latet in cellulis, figuratur vita fidelium, quae latet in humani corporis testa, velut favus in cellula. Exsultemus ergo ab uberibus nostrae consolationis, ut perveniamus ad ubera absolutionis.
 
 
-[0240C] {#pl.210.0240c}
+[240C] {#pl.210.240c}
 22. Triplex set tabernaculum Christi. Tabernaculum humana natura, tabernaculum Ecclesia, tabernaculum vita aeterna De primo dicitur: In sole posuit tabernaculum suum (Psal. XVIII) . De secundo: Quam dilecta tabernacula tua, Domine! (Psal. LXXXIII.) De tertio legitur: Domine, quis habitabit in tabernaculo tuo? (Psal. XIV.) In primo fuit pugnans, in secundo regnans, in tertio triumphans. Primum tabernaculum fuit compositum ex cortinis cilicinis, secundum ex pellibus rubricatis, tertium ex pellibus hyacinthinis. Humana etenim Christi natura quodammodo fuit cilicina, quia propter defectus humanos aspera; assumpsit enim Christus saccum meriti, non meritum sacci, id est poenam, non culpam. Unde et Christus in Psalmo, se dicit indutum cilicio (Psal. XXXIV) . Secundum tabernaculum, id est Ecclesia, compositum est ex pellibus rubricatis (Exod. XXXVI) , id est ex sanctis, variarum tribulationum sanguine rubricatis. Tertium tabernaculum, id est vita aeterna, ex pellibus haycinthinis (ibid.) . Hyacinthus colorem praefert coelestem; hyacinthinae ergo pelles significant coelestium praemiorum varietates, in quibus et ex quibus, vita consistit aeterna. O homo, qui in tabernaculo corporis constitutus es, qui in tabernaculo Ecclesiae positus, toto corde ad coeleste tabernaculum aspira, ut merearis in Sancta sanctorum intrare, id est in vitam aeternam. In qua est cherubim, id est angelica natura, in qua est arca foederis, id est humana Christi natura; in qua est urna plena manna, id est anima Christi, plena gratia coelesti; in qua est aurea corona, id est coelestis beatitudo; In qua aureola, id est beatitudinis quaedam superadditio; in qua est propitiatorium, id est divina majestas.
 
 
-[0241A] {#pl.210.0241a}
+[241A] {#pl.210.241a}
 23. Pater, si fieri potest, transeat a me calix iste; non tamen sicut ego volo, sed sicut tu vis (Matth. XXVI) . Ecce quomodo in Christo duo loquantur, et de diversis loquantur! Loquitur sensualitas. loquitur ratio. Loquitur sensualitas ex nostra infirmitate; loquitur ratio ex divina firmitate; loquitur sensualitas ex humano 150 affectu, loquitur ratio ex divino effectu. Ait sensualitas: Pater, si fieri potest, transeat a me calix iste. Ait ratio: Non tamen sicut ego volo, sed sicut tu vis. Ecce voluntates istae diversae, non adversae; volunt contra diversa, sed non tendunt in contraria. Proponit sensualitas, disponit ratio. In nobis frequenter sensualitas et ratio non solum sunt diversae, sed etiam adversae, quando sensualitas vult malum, ratio bonum.
 
 
-[0241B] {#pl.210.0241b}
+[241B] {#pl.210.241b}
 Unde Apostolus in persona humani generis ait: Sentio aliam legem in membris meis, repugnantem legi mentis meae (Rom. VII) . Haec cogit hominem debacchari cum brutis; illa facit hominem ratiocinari cum angelis, hoc est perpetuum in mente humana duellum, quia etsi ratio aliquando sensualitatem refrenet, tamen sensualitas semper remurmurat; haec est enim rota carri, quae fenum portat, tamen murmurat. Sed in arca Noe omnes bestiae fuerunt pacificae, quia omnes motus sensuales in humana Christi natura fuerunt pacifici, id est obedientes rationi. Christus ergo secundum sensualitatem loquens, ait: Pater, si fieri potest, transeat a me calix iste. Multiplex est calix. Calix, passio; calix, corporis et sanguinis Dominici sumptio; calix, terrena delectatio. De primo dicitur: Transeat a me calix iste. De secundo dicitur: Calix inebrians quam praeclarus est (Psal. XXII) . De tertio dicitur, quod omnes gentes inebriatae sunt calice aureo Babylonis (Jer. LI) . Primus calix inebriat ad mortis soporem, secundus, ad sobrietatem; tertius, ad aeternam damnationem. Primus calix est myrrhatus, secundus melleus, tertius mellitus. Unde et de ipso dicitur: Mel distillant labia meretricis (Prov. V) . O homo, si tibi immineat passio ad mortem, si titillet caro, constans sit ratio, clama: Pater, si fieri potest, transeat a me calix iste, non tamen sicut ego volo, sed sicut tu. Si instet timor praeveniens passionem, non instet passio turbans rationem. Sis paratus ad sumendum secundum calicem, id est corpus et sanguinem Domini, clama: Pater, si fieri potest, permaneat in me calix iste. Si immineat tertius calix, id est, terrena delectatio, clama: Pater, si fieri potest, transeat a me calix iste.
 
 
-[0242A] {#pl.210.0242a}
+[242A] {#pl.210.242a}
 24. Expurgate vetus fermentum (I Cor. V) . Fermentum, est malitia, quae totam massam operum corrumpit. Est autem duplex fermentum, charitatis et iniquitatis. De fermento charitatis dicitur, quod mulier miscuit modicum fermenti satis tribus (Matth. XIII) . Fermentum misceri satis tribus, nihil aliud est, quam charitatem adjungi fidei Trinitatis, Sicut fermentum totam massam rei cui adjungitur in suam naturam convertit; sic charitas omnia quibus adjungitur, sibi similia facit.
 Expurgetur a nobis fermentum, ut simus nova conspersio, sicut fuimus azymi.
 
 
-[0242B] {#pl.210.0242b}
+[242B] {#pl.210.242b}
 Azymi fuimus per baptismum, id est a zyma originalis peccati, purgati. Permanentes ergo in innocentia, simus conspersio nova, conspersi coelesti gratia. Conspersio nihil aliud est quam farina aqua conspersa. Fidelis ergo rore coelestis gratiae respersus, est conspersio nova. Nota quod fidelis ut fiat cibus Christi, et Christus cibus justi, primo debet inter duas molas moli et conteri. Inter timorem videlicet et spem; et sic in farinam spiritualem redigi, consequenter abundantiori aqua charitatis respergi, et sic in panem redigi, postea igne tribulationis decoqui, et sic in cibum Christi converti Etenim pascha nostrum immolatus est Christus (I Cor. V) .
 
 
-[0242C] {#pl.210.0242c}
+[242C] {#pl.210.242c}
 Pascha dicitur et hora vespertina in qua agnus comedebatur. (Unde dictum est: Ante diem festum Pascha (Matth. XXVI) et agnus Paschalis qui comedebatur; unde dictum est: Ubi vis paremus tibi comedere Pascha (ibid.) ? et solemnitas paschalis; unde dictum est, ne contaminarent Pascha (Joan. XVIII) , id est solemnitatem paschalem. Christus ergo Pascha dicitur, quasi agnus paschalis, qui pro nobis immolatus est. Pascha etiam dici potest, quasi transitus, quia transiit de morte ad vitam, de mundo ad Patrem.
 25. Ascendens Christus in altum, captivam duxit captivitatem (Ephes. IV) . 151 Multiplex legitur Christi descensus: primus descensus fuit de sinu Patris in uterum Virginis; secundo, descendit in praesepe; tertio, ad inferos. Primus, fuit ad visitandum, secundus ad significandum; tertius, ad liberandum. Similiter, multiplex fuit ejus ascensus, ascendit in crucis patibulum; ascendit ad resurrectionis triumphum; ascendit in coelum. Primo ascensu ascendit ut mortem captivaret; secundo, ut eam perimeret; tertio, ut captivitatem captivam duceret. Genus humanum multipliciter, et a multis erat captivatum. A daemonis potentia, a culpa, a poena; sed quod diabolus captivarat captivitate erroris, Dominus captivavit captivitate salutis, ut jam non esset tributarium diabolo, sed obnoxium Deo; et quod captivavit culpa per diabolum, captivavit gratia per Christum; et quod captivavit poena, captivavit gloria. Sed illa captivitas erat servitutis, ista libertatis.
 
 
-[0243A] {#pl.210.0243a}
+[243A] {#pl.210.243a}
 Nec solum Christus bona captivitate captivavit genus humanum, sed etiam captivavit infernum, diabolum, peccatum, supplicium. Captivavit genus hamanum, ut liberum esset; infernum, ne suos perderet; diabolum, ne in suos desaeviret: peccatum, ne nimis abundaret; supplicium, ut minus homo illud timeret. Ipse autem victor ascendens, dedit dona hominibus (ibid.) , quia distribuit stipendia suis militibus. Ecce, vermis qui sine coitu nascitur, foliis virentibus pascitur, sericum emittit ab ore, consequenter clauditur morte; denuo suscitatur, postmodum ei ad volandum ala datur; hic est sine virili semine natus, foliis virentibus, id est orationibus sanctorum delectatus, sericum emittens ab ore, id est vestimenta virtutum nobis praebens sua praedicatione, consequenter mortuus, denuo a mortuis suscitatus, tandem assumptis alis immortalitatis et agilitatis, impassibilitatis et subtilitatis, ad dexteram Patris est collocatus.
 
 ### DE SANCTO JOANNE BAPTISTA.
 
 
-[0243B] {#pl.210.0243b}
+[243B] {#pl.210.243b}
 DE SANCTO JOANNE BAPTISTA.
 26. Vox clamantis in deserto: Parate viam Domini, etc. (Matth. III.)
 Aliud est verbum, aliud vox verbi. Verbum dicitur proprie interior mentis conceptus, exteriore voce expressus. Unde et verbum dicitur, a verbere mentis, id est a passione quia quodammodo anima patitur, cum ab ea de re intellectus habetur. Unde Aristoteles in libro Perihermeniarum, ait: « Ea quae sunt in voce, notae sunt eorum quae sunt in animo. » Eleganter ergo Filius Dei dicitur Verbum, quia sicut mentis conceptus de mente procedit, ita Pater Filium genuit: sicuti sine aliqua diminutione, mens gignit intellectum, sic Pater sine omni diminutione sui gignit Filium; sicut verbum exteriore voce exprimitur, sic Filius quasi lingua Dei verbum variis prophetis annuntiavit. Et sicut verbum Dei dicitur interior mentis conceptus, sic vox verbi dicitur exterior sonus. Unde, sicut Christus dicitur Verbum, sic vox verbi aliquis praedicans verbum. Sicut quilibet etiam propheta posset dici vox verbi, quasi verbum praedicans, tamen antonomastice Joannes Baptista dicitur vox verbi, quia non solum futurum praedixit, verum etiam praesentem demonstravit. Eleganter ergo de eo dictum est, quod sit vox verbi clamantis in deserto. Et nota, sicut apud logicum discernitur, alium esse sonum non vocem, alium esse sonum vocem; aliam vocem significativam, aliam non significativam; aliam significativam naturaliter, aliam ad placitum. Quaedam autem res inanimatae fuerunt signa verbi, sed nulla voce ipsum verbum praedicaverunt: tale signum potest dici, sonus verbi, sed non vox verbi. Ut manna quod de coelo descendit, fuit signum Christi, quaedam vox verbi fuit significativa, quaedam non.
 
 
-[0243D] {#pl.210.0243d}
+[243D] {#pl.210.243d}
 Vox significativa seu articulata, dicitur quae profertur cum intellectu ejus qui loquitur, quando intelligit illud quod 152 voce dicit. Vox ergo significativa verbi fuerunt Isaias et Jeremias, quia quilibet eorum intelligebat quod dicebat; vox vero verbi non significativa fuit Balaam, Caiphas, etc., qui quamvis aliquid de Christo figurarent, non tamen intelligebant quod dicerent. Quaedam autem vox verbi fuit significativa naturaliter, quaedam ad placitum. Quidam namque philosophi naturaliter, ductu rationis comprehenderunt Patris sapientiam, et ita verbum et multa de eo praedixerunt. Ut verbi gratia unus eorum 1 de Filio Dei ait: « Deus summus secundum fecit Deum, et eum dilexit tanquam unigenitum filium suum, vocavitque eum filium benedictionis aeternae. » Talis vox verbi significativa fuit naturaliter, quia ductu naturalis rationis. Illa vox significativa fuit ad placitum imponentis, id est beneplacitum Dei inspirantis, ut sancti prophetae.
 
 
-[0244B] {#pl.210.0244b}
+[244B] {#pl.210.244b}
 Talis vox fuit Joannes Baptista, unde de ipso dicitur: Vox clamantis in deserto. Istum verbum, id est Christus, clamavit in multiplici deserto. In deserto mundi, creaturas Deum praedicantes, et sic in deserto mundi clamavit facto; in deserto Judaeae, verbo, in deserto animi justi, nutu divino. Quid clamat? Parate viam Domini. Multiplex est via Domini. Via a qua viandum, ut poenitentia, via juxta quam viandum, ut bonus praelatus, cujus sequi debemus exemplum; via in qua viandum, divinum praeceptum; via ad quam viandum, Christus. De prima dicitur: Parate viam Domini; de secunda: Viae Sion lugent (Thren. I) ; de tertia: Beati immaculati in via (Psal. CXVIII) ; de quarta: Ego sum via, veritas et vita (Joan. XIV) . Via ergo paranda per poenitentiam est, per contritionem, per confessionem, per satisfactionem. Via paranda est, ut ejiciatur lutum luxuriae, ut ejiciatur pulvis vanae gloriae, lapis mentis induratae. Rectas facite semitas Dei nostri (Matth. III) .
 
 
-[0244C] {#pl.210.0244c}
+[244C] {#pl.210.244c}
 Aliud est via, aliud semita. Via, est strata publica, per quam omnes communiter gradiuntur; semita, est arcta via et secreta, per quam pauci et arctius gradiuntur. Unde, semita, quasi semis iter. Via ergo est praeceptum, semita consilium. Praeceptum ab omnibus debet impleri, consilium implent pauci, quia arctius est.
 
 
-[0244D] {#pl.210.0244d}
+[244D] {#pl.210.244d}
 Semita autem aliquando est recta, aliquando indirecta. Indirecta quando aliquis specietenus implet consilia, quodam instinctu naturali, non amore Dei, ut philosophi, qui omnia reliquerunt, sed Christum non sunt secuti. Recta est semita, quando solo Dei intuitu implentur consilia. Hujus verbi sic clamantis vox fuit Joannes Baptista.
 
 ### DE SANCTO PETRO APOSTOLO.
@@ -235,100 +234,100 @@ DE SANCTO PETRO APOSTOLO.
 Petrus Ecclesiam figurat; sicut enim a petra Christo, Petrus dicitur, sic Ecclesia ab angulari lapide Christo, nomen interius mutuatur. Sicut a petra Christo ipsi datum est nomen, sic a petra Christo Ecclesiae datum est nomen. Sicut Petrus periclitatur in fluctibus, sic Ecclesia periclitatur in mundi tempestatibus. Ad similitudinem enim stellae septentrionalis verritur, sed non mergitur; periclitatur, sed non naufragitur. Sicut Petrus dictus est Barjona, quasi filius columbae, sic Ecclesia filia coelestis columbae, id est Spiritus sancti. Ad Petrum ergo Dominus loquens ait: Tu es Petrus, subaudi, a me petra sic dictus; et super hanc petram, id est super me 2 , aedificabo Ecclesiam 153 meam. Et tibi dabo claves regni coelorum (ibid.) . Quod est istud regnum, cujus claves collatae sunt Petro et omni ejus successori? Una clavis est potestas ligandi atque solvendi; altera clavis est, discretio discernendi intra lepram et lepram, id est peccatum et peccatum. Eleganter potestas ligandi atque solvendi dicitur clavis, quia sicut clavis serat et reserat, sic potestas illa duos habet usus, unum in ligando, alterum in solvendo.
 
 
-[0245B] {#pl.210.0245b}
+[245B] {#pl.210.245b}
 Dicitur autem sacerdos ligare, triplici de causa, quia vel relinquit ligatum, vel satisfactionem injungit, vel excommunicato imprecatur, Similiter, tripliciter dicitur solvere, quia sacramentaliter absolvit, et de poena remittit, et pro salute orat: officium etiam discernendi inter peccatum et peccatum, clavis dicitur; quia tali officio habet assignare differentiam inter peccatum et peccatum. Istae sunt claves regni coelorum. Quadruplex est regnum coelorum; regnum enim dicitur Christus, sacra Scriptura, Ecclesia, vita aeterna. De primo dicitur: Regnum Dei intra vos est (Luc. XVII) . De secundo dicitur: Simile est regnum coelorum homini qui exiit primo mane seminare semen suum (Matth. XIII) . De tertio: Regnum meum non est de hoc mundo (Joan. XVIII) . De quarto: Appropinquabit enim regnum coelorum (Matth. III) . Primi regni clavis dicitur illa de qua facta est mentio; quia per officium sacerdotis et potentiam a Christo datam, aperitur primum regnum fideli, et preparatur via ad Christum; per hoc enim quod sacerdos inter peccatum et peccatum discernit, et poenitentem absolvit, viam praeparat fideli ad Christum. Similiter, per has claves reseratur introitus ad secundum regnum, id est ad sacram Scripturam. Nam per hoc quod sacerdos poenitentem solvit, de poena remittit, quantitatem peccati ostendit, convenientiam etiam et differentiam inter peccata, ad intelligentiam sacrae Scripturae mittit. Per has etiam claves reseratur aditus ad tertium regnum, id est. ad Ecclesiam. Simili modo ad quartum regnum, id est ad vitam aeternam; et ita, quantum ad quadruplex regnum, dicuntur claves regni coelorum. Istae claves ad sacerdotes pertinent, qui debent esse coeli janitores, et paradisi clavigeri. Sed jam istae claves legitimae, mutatae sunt in adulterinas, quia non jam Dei intuitu et rationis ductu ligant aut solvunt, sed amore pecuniae non ligandos ligant, ut de eis vere possit dici: Quodcunque ligaveris super terram, erit solutum in coelis; et quodcunque solveris super terram, erit ligatum in coelis (Matth. XVI) . Ecce isti clavigeri sunt non a clave, sed a clava; claves mutant in clavas, quia non eis viam aperiunt, sed potius seducendo, ad mortem aeternam percutiunt.
 
 
-[0246A] {#pl.210.0246a}
+[246A] {#pl.210.246a}
 Isti potius videntur habere claves infernorum, quam regni coelorum. Isti miseri non sunt vicarii Simonis Petri, sed Simonis magi.
 
 ### DE SANCTA MARIA.
 
 
-[0246B] {#pl.210.0246b}
+[246B] {#pl.210.246b}
 DE SANCTA MARIA.
 28. Egredietur virga de radice Jesse (Isa. XI) .
 Dominus Deus hominem quasi arborem vitae plantavit in medio mundi, quasi in medio paradisi.
 Lignum, inquam, fuit homo ante peccatum, propter naturae suae soliditatem, et vitae; quia spiritualem habebat vitam, sed per peccatum istud lignum versum est in folium quod vento rapitur (Job XIII) , et fugit velut umbra, et nunquam in eodem statu permanet (Job XIV) . De hoc ligno processerunt multi rami, quidam virentes, quidam aridi, id est Adae posteritas, de qua, quidam fecerunt fructum boni operis, tanquam virentes rami; quidam vero, rore coelestis gratiae caruerunt, et ideo a bonis operibus aruerunt. De hujus arboris radice, de qua processit Jesse, id est de antiquorum patrum genere, egressa est virga, id est Virgo Maria. Haec virga sui fructus suavitate redemit amaritudinem radicis antiquae. Haec, vitium quod erat in trunco, redemit in surculo. Haec eleganter dicitur virga, ratione nominis, ratione significationis, ratione proprietatis. 154 Ratione nominis, quoniam mutatione A in O, de virga fit virgo. Ratione significationis, quia per virgam Aaron figurata est Virgo Maria. Quia sicut virga illa sine omni exteriori beneficio, fronduit, floruit, fructum fecit; sic Virgo Maria sine virili adminiculo floruit Christum concipiendo, fructum fecit pariendo. Ratione proprietatis, quia sicut Virga instrumentum est regis, instrumentum est corrigentis, instrumentum est mensurantis; sic gloriosa Virga Maria instrumentum fuit coelestis regis, quo scilicet usus est ad regendum populum suum; instrumentum corrigentis, quia eo usus est ad corrigendum genus humanum; instrumentum mensurantis, quo usus est ad claudendum se sub mensura humanitatis.
 
 
-[0247A] {#pl.210.0247a}
+[247A] {#pl.210.247a}
 Et sicut virga dum in altum erigitur, recta linea dirigitur, sic Virgo Maria in altum beatitudinis fuit erecta, et tramite virtutum directa. Unde et de ipsa dicitur: Quae est ista quae ascendit per desertum? etc. (Cant. III.) De hac virga, flos est egressus, id est natus Christus; flos fructum facit, odorem reddit, campo pulchritudinem dat. Sic Christus fructum nostrae redemptionis fecit, odorem nominis sui ubique diffudit, spiritualem pulchritudinem mundo dedit.
 29. Aliud est signaculum Dei, aliud sigillum; aliud imago, aliud signum. Sigillum Dei Patris est Filius, quasi in omnibus signans illum, quia Patri coaequalis, coaeternus, consubstantialis. Angelus est Dei signaculum, quasi in aliquibus signans illum; quia in pluribus Deo similis, etsi non in omnibus. Unde de Lucifero dicitur secundum statum quem habuit ante casum: Tu signaculum similitudinis Dei (Eccl. XXVIII) . Sed Filius est sigillum Patris secundum unitatem essentiae, angelus vero signaculum imitationis per rationem. Homo dicitur imago Dei, quasi imitago, quia non est ita expresse similis Deo sicut Angelus. Quaelibet vero creatura dicitur signum Dei, quia sua essentia, sui ordinatione, sua pulchritudine praedicat Deum.
 
 
-[0247B] {#pl.210.0247b}
+[247B] {#pl.210.247b}
 30. Vita aeterna non solum dicitur promissio, sed repromissio; quia non solum verbis promissa, sed etiam factis. Promissa per patriarchas, per prophetas, per Christum, per apostolorum senatum. Quis sanctus de vitae aeternae dubitat adeptione, quae probata est tot sanctorum praeconiis, tot sanctorum exemplis?
 
 
-[0247C] {#pl.210.0247c}
+[247C] {#pl.210.247c}
 Non rideret Vincentius in equuleo, nisi securus esset de praemio. Non gauderet Laurentius in craticula, si dubitaret de gloria. Hoc totum operatur fides; regna vincit, justitiam perficit, repromissionem acquirit.
 31. Beata Virgo Maria est quasi lilium inter spinas (Cant. II) , quasi oliva speciosa in campis, quasi plantatio rosae in Jericho (Eccl. XXIV) . Lilium inter spinas oriens, quanto magis a spinis pungitur, tanto major odor ab eo emittitur. Lilium spinis praecellit odore, praeeminet colore. Et beata Virgo, quanto majorem a Judaeis sustinuit persecutionem, tanto ipsius patientia majori bonae opinionis fragravit redolentia. Haec est quasi oliva in amplitudine hujus mundi, velut in medio campi, speciositatem virtutum retinens, sanctis cogitationibus virens, bonis operibus florens; nobis fructum aeternae beatitudinis pariens, coelesti oleo fecunda, id est Spiritus sancti gratia. Haec est quasi plantatio rosae in Jericho. Rosa in Jericho plantata, oritur pulchrior, redolet fragrantior, majori rubore vestitur, diutius sua pulchritudine coloratur. Cum ergo Jericho interpretatur defectus, beata Virgo quasi quaedam rosa in defectus humanae naturae plantata, fuit caeteris mulieribus virtute formosior, rubore terrenarum tribulationum per patientiam venustior, odore bonorum operum redolentior.
 
 
-[0248A] {#pl.210.0248a}
+[248A] {#pl.210.248a}
 32. Hi sunt tres gradus, per quos homo ascendit in coelum: paupertas, humilitas, charitas. Ad hoc enim ut homo justificetur, oportet primo ut pauper sit spiritu, id est humilis et cor non apponat divitiis ut post eas mentaliter non abeat, quamvis eas materialiter habeat. Oportet autem habere quadruplicem paupertatem, contra quadruplicem divitiarum speciem; sunt enim divitiae fortunae, 155 quae consistunt in auro et argento, et lapidibus pretiosis, et honoribus terrenis quae eadem levitate recedunt qua accedunt, et ideo dicuntur fortunae. Quae si affluant, non debet homo iis cor apponere. Sunt et divitiae naturae, quae consistunt in dotibus corporis, ut in pulchritudine, robore, incolumitate, in dotibus animae, ut in memoria, intellectu, ratione. De his non debet homo superbire, sed contra haec, paupertatem semper retinere. Sunt divitiae quae consistunt in virtutibus, et donis Spiritus sancti. De his autem divitiis non debet etiam homo superbire, ne recedant ex hominis superbia, sicut accesserunt ex divina gratia. Divitiae gloriae, consistunt in aeterna beatitudine. Nec etiam debet superbire de illa, in praesenti vita, propter meritorum suorum insignia, quia superbia non solum aufert insignia meriti, verum etiam insignitatem praemii. Secundus gradus per quem ascendit homo in coelum, est humilitas; hujus tres sunt species, prima est sufficiens, quae exhibetur majori; secunda abundans, quae solvitur pari; tertia, consummans, quae persolvitur minori. Haec est consummatio omnis justitiae, de qua dicit Dominus ad Joannem: Oportet me implere omnem justitiam (Matth. III) , id est supremum gradum humilitatis. Est autem supremus gradus charitas, secundum quam homo tenetur Deum diligere supra se, infra Deum se, proximum intra se.
 
 
-[0248C] {#pl.210.0248c}
+[248C] {#pl.210.248c}
 33. Tres pueri, Ananias, Azarias et Misael, ne legem Dei impleant, captivantur (Daniel I) ; quia in hoc mundo, tres animae potentiae ne se plene exerceant, captivantur; scilicet irascibilitas, concupiscibilitas, rationabilitas: irascibilitas, ne refrenet vitia; concupiscibilitas, ne appareat recta; rationabilitas, ne examinet singula. Sed quartus, Daniel contemplativus gaudet, visiones videt, quia superior portio rationis quae exstingui non potest, veritatem videt in speculo. Ne ergo nos captivitas terrae aquilonis, ira ad lites invitet, ad contumelias inflammet, ad detractiones moveat, ad odia succendat; ne concupiscentia excitet gulam, evocet luxuriam, cupiditatem pascat, avaritiam nutriat; ne ratio fallatur, ne imaginationibus seducatur, ad nos clamat Dominus dicens: O, o, o, fugite de terra aquilonis (Zach. II) . Terra aquilonis, civitas est Babylonis; quid est Babylon, nisi mundus iste, in quo spiritualis Nabuchodonosor, id est superbia, regnat? De hac terra fugite, ne irascibilitas erret: fugite, ne concupiscibilitas deviet; fugite, ne rationabilitas exorbitet. Nobis in terra captivitatis aquilonis, imminet triplex vae. Vae, quia succensi ira; vae, quia inflammati concupiscentia; vae, quia ratio offuscata.
 
 
-[0249A] {#pl.210.0249a}
+[249A] {#pl.210.249a}
 Hoc insinuans Jeremias ait: A, A, A. Domine Deus, quia puer ego sum, et nescio loqui (Jer. I) . A, quia ira decoquit; A, quia concupiscentia succendit; A, quia ratio dormit; et ideo puer ego sum, et nescio loqui. Ab hac terra aquilonis panditur omne malum; malum in Deum, per blasphemiam; malum in proximum, per superbiam; malum in se ipsum, per luxuriam.
 34. Igni luxuriae tria materiam praestant, scilicet, sarmentum, sulphur, sterquilinium.
 Exterior corporis pulchritudo eleganter comparatur sarmento; nam sicut sarmentum ad modicum viret in vere, marcescit in hieme, arescit in grandine, reservatur flammae; sic exterior corporis pulchritudo nunc in facie vernat, nunc ab hieme senectutis fugatur, nunc per mortem exstirpatur, nunc flammae luxuriae materiam praestat. Quid est exterior pulchritudo, nisi superbiae fomentum, lutum deauratum, sterquilinium dealbatum, sarmentum igni luxuriae reservatum? Sulphur vero est gula, quia sicut sulphur fetet et ardet, sic gula fetet per infamiam, ardet per concupiscentiam. Quid est gula, nisi luxuriae seminarium, rationis sepulcrum, acervus stercorum, praedo pudoris, hostis castitatis, origo immunditiae, mater nauseae? Sterquilinium vero quod impinguat terram, et pessimam 156 a se emittit redolentiam, est desidia, quae carnem impinguat ad luxuriam, et solam in se gerit infamiam. Unde David desidiosus in palatio, laboravit adulterio. Et: Quaeritur Aegistus, quare sit factus adulter? In promptu causa est: Desidiosus erat. (OVID., l. I De remed. amoris.) O miserabilis ignis luxuriae, cui sulphur materia, scintilla desidia, fumus infamia, cinis immunditia!
 
 
-[0249C] {#pl.210.0249c}
+[249C] {#pl.210.249c}
 35. Divitiae materiam praestant avaritiae, quia multi dejecti paupertate, avaritia non aestuant, qui postquam divites facti sunt, eadem laborant.
 36. Terreni honores, et mundanae potestates, eleganter feno et stipulae sunt comparabiles, quia sicut fenum vel stipula, nunc viret, nunc in clibanum mittitur; nunc floret, nunc conteritur; sic mundana gloria nunc viret, nunc emoritur; nunc splendet, nunc teritur. Quid ergo sunt terreni honores, nisi bonorum imagines?
 
 
-[0249D] {#pl.210.0249d}
+[249D] {#pl.210.249d}
 Quid mundanae potestates, nisi potestatum histriones? Quid saeculares dignitates, nisi dignitatum larvae et simiae? Quid terrena bona, nisi bonorum phantasiae? certe, bona terrena bona non sunt; si bona essent, nunquam deessent, non abessent justis, non adessent injustis.
 Si bona essent, animum implerent, non mentem exhaurirent, non essent talia per quae mens fit quadam vacuitate plena et quadam plenitudine vacua. Si bona essent, tellus eis non gauderet, paradisus non careret. Haec terrena bona avaritiae sunt materia.
 
 
-[0250A] {#pl.210.0250a}
+[250A] {#pl.210.250a}
 37. Si vis vitare luxuriam, gulam refrena, vigiliis insta, orationibus intende. Si vis vitare avaritiam, attende quod avaritia est idolorum servitus, (Ephes. V) . Si vis vitare vanam gloriam, considera, quod vanitas vanitatum, et omnia vanitas (Eccles. I) . Considera quod hoc solum gloriosum retinet secum vana gloria, quod appetitores sui contemnat, appetat contemptores, volentes aspernetur, fugientes insequatur.
 38. Poenae infernales quas damnandi in inferno patientur, sunt novem: prima est, ignis inexstinguibilis, qui scilicet ignis tanto excedit ignem nostrum, quanto noster excellit ignem imaginarium; de quo dictum est: Ite, maledicti, in ignem aeternum (Matth. XXV) . Et alibi: Ignis eorum non exstinguitur (Marc. IX; Isa. LXVI) . Nota duplicem effectum istius ignis, quia nec consumet, nec consumetur. Secunda poena damnatorum erit, frigus incomparabile. Unde Job: Transibunt ab aquis nivium ad calorem nimium (Job XXIV) . Tertia, vermis immortalis, unde: Vermis eorum non morietur (Isa. LXVI) . Quarta fetor intolerabilis. Vix enim damnati fetorem illum sustinebunt. Quinta, tenebrae palpabiles, quae tantum erunt spissae, quod fere scindi possent. Unde Dominus: Projicite eum in tenebras exteriores, ibi erit fletus et stridor dentium (Matth. XXII) . Et Job: Si sustinuero, infernus domus mea est, et in tenebris stravi lectulum meum (Job XVII) . Et propheta: Impii in tenebris conticescent (I Reg. II) . Sexta, flagella caedentium; impii enim gravissimis flagellis affligentur. Septima, visio daemonum, serpentum, et quadrupedum. Octava, confusio peccatorum, quia omnia peccata mali coram oculis suis videbunt, et non tantum sibi, sed etiam omnibus cujuslibet opera mala erunt manifesta. Nona, et ultima poena, erit, desperatio; nemo enim illorum de caetero requiem se sperabit habiturum.
 
 
-[0250C] {#pl.210.0250c}
+[250C] {#pl.210.250c}
 39. Quatuor modis fugiet homo novem praedictas poenas, scilicet; fuga, pudore, dolore, timore. Fuga, ut quandiu vivit, fugiat peccata in quantum potest. Quaedam enim peccata magis fugiendo, quam resistendo vincuntur, ut luxuria. Unde Paulus: Fugite fornicationem (I Cor. VI) , quia non debet fieri conflictus cum ea, nisi terga vertendo. Pudore, ut de vita sua pessima in praesenti erubescat, et erubescendo poenitentiam agat. Dolore, ut de peccatis praeteritis, et quia Deum offendit, doleat. Timore, ut Creatorem suum, et etiam supplicium timeat, et ita in praesenti dignam poenitentiam accipiat, ne in futuro sine fine novem praedictas poenas sentiat.
 
 
-[0250D] {#pl.210.0250d}
+[250D] {#pl.210.250d}
 157 40. Exsultate Deo adjutori nostro (Psal, LXXX) . In spiritualibus gaudiis exsultandum est, non in terrenis, quae delectationem promittunt, et auferunt. Si vis ista terrena gaudia fugere, rationem consule; hanc si audire volueris, dicet tibi: Relinque ista, ad quae indiscrete discurritur; relinque divitias ob pericula possidentium, et onus; relinque corporis voluptates, quia molliunt et enervant; relinque ambitum, tumida est res, vana et ventosa, nullum habens terminum. Vides, quam miserum sit terrenas delectationes appetere, quam miserum potentium liminibus insidere? Multum habes contumeliarum ut intres, plus cum intraveris. Praeteri istos gradus divitum, et magno fastu suspensos honores.
 
 
-[0251A] {#pl.210.0251a}
+[251A] {#pl.210.251a}
 Isti terreni quamvis humillimi sint et dejecti, tamen per difficiles et arduos gradus adeuntur. Periculosa in fastigium dignitatis via est. Dirige ergo viam intentionis ad spirituales mentis divitias, res videlicet amplissimas et tranquillissimas; ad quam verticem rationis si ascenderis, tibi fortuna caput submittet.
 
 
-[0251B] {#pl.210.0251b}
+[251B] {#pl.210.251b}
 Omnia quidem sub te quae pro excellentissimis habentur, aspicies. In tuto pars tui melior est, scilicet ratio, huic fortuna nocere non potest. Hac via eundum est, et in isto vitae habitu componendus est homo, placide quidem, non molliter. Longum gaudium et perenne manet rationis: accipe illud gaudium quod immortale est, et assiduum delectat. Qui enim rationi indulget sibi non alieno innixus est; nam qui alieno sustinetur auxilio, potest cadere.
 Quis autem prudens confidit in fortuna? aut quis prudens se miratur ob aliena?
 
 
-[0251C] {#pl.210.0251c}
+[251C] {#pl.210.251c}
 Quid est beata vita, nisi mentis securitas, et perpetua tranquillitas? hanc dabit animi magnitudo, dabit constantia bene vivendi tenax. Ad haec pervenitur, si mentis puritas tota perfecta sit, si servetur in rebus agendis, ordo, modus, decor, innoxia voluntas ac benigna, intenta rationi, nec unquam ab illa recedens.
 41. Perdes omnes qui loquuntur mendacium (Psal. V) . O homo, quantum a summa veritate discordas, dum figmentis mendaciorum operam praestas! Quomodo te putas venire ad verum, si etiam in verbis dissentis a vero? Nescio qua conscientia ea lingua quis rogat Deum qua eructavit mendacium. Linguae amputat officium, qui eam exercet ad mendacium; quo pacto, ita incauteriatur conscientia, sicut mendacii nota. Cum omne peccatum mortale hominem alienet a vero esse, nullum magis quam mendacium derogat veritatis naturae; hoc est vitium quod falsa testimonia commentatur, fabricat adulationes, invenit fraudes, consummat detractiones. Per hoc vitium corde et ore loquitur, in semetipso diversificatur, negat ore quod tenet in corde. Per hoc vitium, cor contradicit ori, os obviat cordi. Hoc vitium haeresim parit, schismata facit, generat suspiciones, inauditos concinnat rumores; hoc colorat probra turpia, palpat denudanda, denudat velanda, assistit perjuriis, assidet actionibus inhonestis.
 
 
-[0252A] {#pl.210.0252a}
+[252A] {#pl.210.252a}
 Cum omnis res lege naturae ad utilitatem proximi tendat, haec sola veritatem expugnat, haec tantae malitiae rubiginem in se continet, quod nulla ratio eam excusare possit. Non hanc solvit a reatu in obstetricibus naturalis pietas (Exod. I) , non in Gabaonitis rationalis timiditas (Josue. IX) , non in Petro terror mentis (Matth. VI) , nec in Anania providentia necessitatis (Act. V) . O homo, si in tuo mendacio fit falsitas, in culpa erit veritas? O miserabilem-mendacii effectum, qui intentionis proponit falsum, et consequenter assumit verum supplicium! Quantum deviat ab officio linguae, qui os commaculat mendacii sorde! Mendacium fermentum est, quod totam locutionis massam corrumpit, et si quid boni in locutione est, in sui amaritudinem convertit.
 
 
-[0252B] {#pl.210.0252b}
+[252B] {#pl.210.252b}
 Est triplex mendacium, vanitatis, falsitatis, intentionis. Primum miserabile, secundum culpabile, tertium abominabile. Primum est poenae, secundum culpae, tertium malitiae.
 
 
-[0252C] {#pl.210.0252c}
+[252C] {#pl.210.252c}
 158 Primum innatum, secundum excogitatum, tertium elaboratum.
 42. Per hoc quod Christus in nuptiis mutavit aquam in vinum (Joan. II) , figuratur quod in illis nuptiis quas celebravit in thalamo uteri virginalis, uniendo humanam naturam divinae, mutavit insipiditatem antiquae legis in saporem novae legis. In hac domo virginalis uteri, quasi triclinium erat, ordo trium virtutum, humilitatis, virginitatis, charitatis; architriclinus erat Christus, quasi princeps triclinii. Ibi triplex aqua fuit in triplex vinum mutata, poena in poenitentiam, austeritas in gratiam, miseria in misericordiam.
 
 
-[210] {#pl.210.210}
+[210] {#pl.210.210.2}
 Mercurius Trismegistus. Alanus noster in expositione hujus loci secutus est opinionem sancti Augustini, qui lib. I Retract., cap. 21 (et alibi saepius), hunc locum sic exponendum censet (licet aliam expositionem etiam non rejiciat qua, per (Petram), intelligitur Petrus, quae est communis omnium aliorum sanctorum Patrum, et expositorum catholicorum) verba Augustini, loco citato, haec sunt: Dixi in quodam loco de apostolo Petro, quod in eo, tanquam in petra, fundata sit Ecclesia, qui sensus etiam cantatur ore multorum in versibus beatissimi Ambrosii, ubi de gallo gallinaceo ait: « Hoc, ipsa petra Ecclesiae, canente, culpam diluit. » Sed scio me postea saepissime sic exposuisse, ut per « hanc petram » intelligeretur, quem confessus est Petrus, non enim dictum est illi tu es petra, sed, « tu es Petrus, » petra autem erat Christus (I Cor. X) . Harum autem duarum sententiarum quae sit probabilior, eligat lector. Haec Augustinus. Vide Bellarminum, lib. I De Romano pontifice, cap. 10, et alios.

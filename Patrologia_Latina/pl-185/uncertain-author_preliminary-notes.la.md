@@ -1,17 +1,17 @@
 ---
-id: pl.185.1533
-sigla: pl.185.preliminary-notes
+id: pl.185.1533.la
+work: pl.185.1533
 title: "Preliminary notes"
-work: "Preliminary notes"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 185"
+authority-type: father
+edition: "PL 185"
 columns: "185"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1533.xml)"
 status: current
-anchors: "sigla.reference — {#pl.185.colN}"
+anchors: "migne-column — {#pl.185.colN}"
 ---
 
 # Preliminary notes
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.185.colN}"
 **Author**: Uncertain author  
 **Series**: PL 185  
 **Columns**: 185  
-
 [185] {#pl.185.185}
 Notes preliminaires
 NOTES PRÉLIMINAIRES.
@@ -76,5 +75,5 @@ En 1841, D. Veremond d' Haens replace la statue miraculeuse dans la petite égli
 Nous donnons pour épilogue à ce travail une hymne cistercienne déjà connue sur Notre-Dame et saint Bernard, et que nous reproduisons, ne fût-ce que pour reposer nos lecteurs de cette série peut-être fastidieuse de récits écourtés, de notes éparses et de documents très-disparates no XXX, col. 1832. Nous n' osons pas même dire avec un abbé d' Afflighem: Videbor forsitan nimius, sed nemini nisi qui fuerit et Matri ingratus et in Filium impius (infra col. 1824) .
 
 
-[185] {#pl.185.185}
+[185] {#pl.185.185.2}
 Voir les Nouveaux mémoires de l' Académie des inscriptions et belles-lettres, t. IV, p. 508. Il peut paraître extraordinaire que nous n' ayons pas de cette époque un plus grand nombre de témoignages de l' abbaye même. Le silence de ses chroniques a déterminé les Bollandistes à passer outre, et a beaucoup fortifié l' argument négatif, alors si péremptoire. D' abord nous y opposons toutes ces pièces positives; puis, nous expliquons le silence des chroniqueurs de l' abbaye. Afflighem, au XIVe siècle, a été trois fois incendié, et, au XVIe, trois à quatre fois pillé par divers partis, abandonné à peu près et dépeuplé pendant vingt-sept ans. Les archives furent dispersées dans sept ou huit translations des moines à Wavre, à Bruxelles, à Malines, à Louvain, à Vlierbeck. Les chroniques échappées à tous ces désastres et parvenues jusqu' aux Bollandistes se réduisent à une continuation de Sigebert de Gembloux, et à des lambeaux publiés dans le spicilége d' Achéry sous le titre de Chronique d' Afflighem. Pour la continuation elle n' est qu' une série souvent interrompue de notes échelonnées à de longs intervalles. Toute l' époque de S. Bernard y manque. MM. Pertz et Bethmann, en publiant cet appendix, ont visiblement fait remarquer cette lacune. Quant au Spicilége, 1o il s' y trouve une notice contemporaine de la fondation, qui n' embrasse que les 14 premières années de 1075 à 1089; nous pourrions appeler ces premiers chapitres écrits par un contemporain l' Exordium Afflighemense. 2o Il existait dans quelques anciens mss. une conclusion du 10e chapitre qui manque au Spicilége, et que nous reproduisons ici: elle sépare d' une manière tranchée la première partie du reste de l' ouvrage. . . . Fulgentius onus sibi impositum cum metu et reverentia suscepit, atque per vitae suae tempus praefatum locum laudabiliter rexit, ad laudem et gloriam summi Creatoris gloriosaeque V. Matris ejus, summorumque apostolorum Petri et Pauli, totiusque curiae coelestis, ut scripta et praeeminentia super loci fundatione, ejusque confirmatione et approbatione latius hoc declarant. Il résulte de cette note que le premier chroniqueur est antérieur à l' abbé Fulgence, et à l' an 1122, et que son continuateur, auteur de cette conclusion, écrivait après cette date. Nous serions, tenté d' attribuer à celui-ci le 9e et le 10e chapitre tout à fait différents des précédents; l' auteur y accumule sans ordre une série de faits qui s' étendent évidemment jusqu' à 1150. Un frère Arnoul, convers en 1086, est dit avoir vécu 64 ans au monastère. Ce n' est donc qu' après 1150, après la visite de S. Bernard, qu' on ajouta deux chapitres à la chronique. 3o Plus tard encore, d' autres chroniqueurs fournirent divers lambeaux. Il en manque sur l' époque de la visite de S. Bernard. Au moins il n' y eut rien de suivi jusqu' à Jean Van der Meeren, connu sous le nom d' Amerius, qui écrivit de 1535 à 1540. Encore Odon Cambier ne put-il envoyer à d' Achéry que des fragments d' Amerius. Il se proposait de les compléter. Il mourut très-jeune, laissant quelques notes demeurées inédites.

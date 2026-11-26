@@ -1,17 +1,17 @@
 ---
-id: pl.143.2310
-sigla: pl.143.fragment-of-a-disputation-against-the-greeks
+id: pl.143.2310.la
+work: pl.143.2310
 title: "Fragment of a disputation against the Greeks"
-work: "Fragment of a disputation against the Greeks"
 creator: "Uncertain author (Humbert of Silva Candida?)"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 143"
+authority-type: father
+edition: "PL 143"
 columns: "143–1218A"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2310.xml)"
 status: current
-anchors: "sigla.reference — {#pl.143.colN}"
+anchors: "migne-column — {#pl.143.colN}"
 ---
 
 # Fragment of a disputation against the Greeks
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.143.colN}"
 **Author**: Uncertain author (Humbert of Silva Candida?)  
 **Series**: PL 143  
 **Columns**: 143–1218A  
-
 [143] {#pl.143.143}
 Fragmentum disputationis adversus Graecos
 FRAGMENTUM DISPUTATIONIS ADVERSUS GRAECOS.(Apud Marten., Thesaurus Anecd., tom. V, pag. 815, ex ms. codice Floriacensi.)

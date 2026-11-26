@@ -1,17 +1,17 @@
 ---
-id: pl.145.3425
-sigla: pl.145.dedication
+id: pl.145.3425.la
+work: pl.145.3425
 title: "Dedication"
-work: "Dedication"
 creator: "Constantino Cajetan"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 145"
+authority-type: father
+edition: "PL 145"
 columns: "145"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3425.xml)"
 status: current
-anchors: "sigla.reference — {#pl.145.colN}"
+anchors: "migne-column — {#pl.145.colN}"
 ---
 
 # Dedication
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.145.colN}"
 **Author**: Constantino Cajetan  
 **Series**: PL 145  
 **Columns**: 145  
-
 [145] {#pl.145.145}
 Dedicatio
 ILLUSTRISS. AC REVERENDISS. D. D. SCIPIONI S. R. E. CARDINALI BURGHESIO, MAJORI POENITENTIARIO AC SEDIS APOSTOLICAE BIBLIOTHECARIO. DOMN. CONSTANTINUS CAJETANUS, ABBAS CASINENSIS S. BARONTIS, SAL. PL. FEL. Q.

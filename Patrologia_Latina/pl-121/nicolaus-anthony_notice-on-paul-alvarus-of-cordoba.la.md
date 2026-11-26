@@ -1,17 +1,17 @@
 ---
-id: pl.121.489
-sigla: pl.121.notice-on-paul-alvarus-of-cordoba
+id: pl.121.489.la
+work: pl.121.489
 title: "Notice on Paul Alvarus of Cordoba"
-work: "Notice on Paul Alvarus of Cordoba"
 creator: "Nicolaus Anthony"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 121"
+authority-type: father
+edition: "PL 121"
 columns: "121"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/489.xml)"
 status: current
-anchors: "sigla.reference — {#pl.121.colN}"
+anchors: "migne-column — {#pl.121.colN}"
 ---
 
 # Notice on Paul Alvarus of Cordoba
@@ -19,93 +19,92 @@ anchors: "sigla.reference — {#pl.121.colN}"
 **Author**: Nicolaus Anthony  
 **Series**: PL 121  
 **Columns**: 121  
-
 [121] {#pl.121.121}
 Notitia
 NOTITIA HISTORICA.(Apud Antonium, Bibliotheca Hispana vetus, tom. II, p. 475.)
 Synchronus omnibus his fuit ALVARUS CORDUBENSIS, de quo memoriae quidquid est, compilavit Ambrosius Morales lib. XIV, cap. 3. Nobis tamen non omnia placent quae de eo uti comperta referuntur. Ait Morales illustri cum genere ortum Cordubae fuisse, atque idcirco Serenitatis et Serenissimi vocabulo compellatum ab Eulogio eumdem putat 1 . Sed, si non alius est auctor epistolae cujusdam inter alias Alvari ad Eleazarum secta Judaeum ex idololatra, quae incipit: Confectam mendacio, etc., fateri opus est, de genere Hebraeorum esse eum qui haec de se ad Eleazarum: « Quia ex ipsa stirpe Israelitica orti parentes olim fuerunt nostri; sed ubi desideratus cunctis gentibus venit, illico jam venisse cognovimus. » Et clarius expressiusque infra: « Et haec dicimus ut vestra frangatur superbia, et retundatur assertionis versutia. Caeterum liberior mihi responsio et brevior, imo clarior exstat, eo quod ex Israelis stirpe descendens cuncta mihi glorior dicta, quae tibi tu applaudis excerpta. Prudenter intellige, et collige sapienter, et aequus arbiter esto. Quis magis Israelis nomine censeri est dignus, tu qui diu ex idololatria ad summi Dei cultum reversus es, an ego, qui et fide et genere Hebraeus sum? Sed ideo Judaeus non vocor, quia nomen novum mihi impositum est, quod os Domini nominavit. Nempe pater meus Abraham est, quia majores mei ex ipsa descenderunt traduce. Exspectantes enim Messiam venturum, et recipientes venientem, magis illi videntur Israel esse quam qui exspectabant, et venientem respuerunt, nec tamen eum exspectare cessarunt. »
 
 
-[0389B] {#pl.121.0389b}
+[389B] {#pl.121.389b}
 172. Aliquo autem modo videtur et mihi Gothum se esse affirmare ad eumdem Eleazarum rescribens epistola, quae mutila est in postremo loco, et incipit: Quae stylus tuae prosecutionis, nempe his verbis: « Sed ut me, qui sim ipse cognoscas, et amplius me tacendo devites, Virgilium audi 2 : Mortem contemnunt laudato vulnere Getes. Necnon et illud: Getes, inquit, quo pergit equo; Unde et illud exstat poetae: Hinc Dacus premat, inde Getes occurrat. Ego sum, ego sum, quem Alexander vitandum pronuntiavit, Pyrrhus pertimuit, Caesar exhorruit. De nobis quoque et noster Hieronymus dicit: Cornu habet in fronte, longe fuge. » Quae nisi ad genus scribentis referantur, quasi ludens jactaverit Gothicam ferociam provocanti adversario pertimescendam, nescio quem alium idoneum sensum habeant. Caeterum quod de Serenitatis salutatione Alvaro attributa prius dictum fuit, alius omnino quam hodiernus est stylus erat illius temporis, quo tam isto quam Excellentiae et Sublimitatis honore sese invicem non praecipuae alicujus dignitatis homines excipiebant.
 
 
-[0389C] {#pl.121.0389c}
+[389C] {#pl.121.389c}
 173. Exempla habemus in his ipsis Alvari, et aliorum ad eum, epistolis. Cujusdam inscriptio talis est: Serenissimo omnium catholicorum domino meo Romano, quem Romanum medicum vocat lemma epistolae. Ad eumdem: Anteriorum meorum, inquit, exordiens, serenissime domine, erga vos, etc. Paulo infra sublimissimum hunc ipsum vocat. Ac deinde: Mi sublimissime domine, dilectionem meam erga vos, etc. Ejusdem generis fuit Excellentiae compellatio. Speraindeus ad Alvarum: Et ad ea quae vestra excellentia posuit, revertam. Animadvertendum est tamen quod sive a Gothica origine, sive aliam ob causam, videtur is Flavii et Aurelii cognominibus ab his qui litteras ei dabant, compellatus; sed proprio nomine Alvarum Paulum se ipse vocat in plerisque epistolis.
 
 
-[0389D] {#pl.121.0389d}
+[389D] {#pl.121.389d}
 Sed quidquid de stirpe sit Gothica, an Hebraea, modeste ipse in Indiculo luminoso, cujus auctor fuisse creditur, de suis studiis loquitur: « Quia nec in liberalium artium disciplina non excultum [ f. disciplina excultus] proprium ignoro studium, et nescientiam meam ipse non nescio; et quod magisterio humano non didici, exhibere aliis, utpote ignarus, non valui. » Sed licet eloquentiam desideremus in viro densis captivitatis tenebris immerso, ingenium doctrinamque suspicimus. Sub Speraindeo, una cum Eulogio martyre, bona mente et feriis cogitationibus admodum profuisse eum alias novimus.
 
 
-[0390A] {#pl.121.0390a}
+[390A] {#pl.121.390a}
 Calamitates etiam ab adversariis passus dicitur, de quibus ipse ad Romanum medicum: « Omnes adversantes mihi amicissimos feci, et quibusdam pacificis nexibus utens solertia animi, manu dilectionis contrarios amplexavi, humilitate leniens, et affectione demulcens. » S. Eulogii martyris amicitia in primis claruit, scriptisque ejus Vita et Martyrio: cujus scripti frontem hac inscripsit nota, conditionemque status sui laicalis et saeculo haerentis omnibus notum reliquit. « Profiteor, inquit, me non audita et dubia, sed visa et per me probata retexere (de Eulogio): quoniam gratia Dei cooperante a primaevo adolescentiae flore charitatis dulcedine et Scripturarum amore uno vincolo concordi innexi hujus vitae, licet non pari ordine, tamen pari affectu, in cunctis quaestionibus duximus jugum. Sed ille sacerdotii ornatus munere, pennis virtutum in sublime evectus altius evolabat, ego luxuriae et voluptatis luto confectus, terra tenus repens hactenus trahor. » Conjugio autem astrictum fuisse Alvarum, Joannes Hispalensis ei scribens innuere his videtur: « Salutare praesumo per os vestrum omnem decorem domus vestrae. Salutat vos domina Froisinda, » etc.
 
 
-[0390B] {#pl.121.0390b}
+[390B] {#pl.121.390b}
 Plura ex eodem Vitae Eulogii exordio de communi utriusque sub Speraindei abbatis ductu consuetudineque subjicere, quia de studiis concepta sunt, libet. « Agebamus, ut alia praeteream in editis videnda, utrique Scripturarum delectabilem, inquit, lusum, et scalmum in lacu nescientes regere, Euxini maris credebamur fragori. Nam pueriles contentiones pro doctrinis, quibus dividebamur (forte in philosophorum placitis) non odiose, sed delectabiliter epistolatim in invicem egimus, et rhythmicis versibus nos laudibus mulcebamus. Et hoc erat exercitium nobis melle suavius, favis jucundius, et in ante nos quotidie extendentes multa inadibilia tentare in Scripturis puerilis immatura docibilitas egit. Ita ut volumina conderemus, quae postea aetas muta abolenda, ne in posteros remanerent, decrevit. »
 
 
-[0390C] {#pl.121.0390c}
+[390C] {#pl.121.390c}
 Opera hujus Alvari nobis feliciter conservavit codex quidam Ecclesiae Cordubensis a septingentis, ut colligere datur, annis scriptus, quem vidit Morales laudatque non uno loco 3 . Codicem alium Toletanae Ecclesiae Thomas Tamaius laudat 4 . Nos inde dimanans omnium quae ibi exstant habemus exemplum, transcriptum ex altero nobis communicato ex amplissima Francisci S. R. E. cardinalis Barberini Romana bibliotheca, in qua asservatur: olim eidem purpuratorum magno decori, et litteratorum ac litterarum protectori beneficentissimo, Matriti, dum eo sanctae memoriae Urbani VIII a latere venisset legatus, ab eodem Thoma Tamaio de Vargas, regio chronographo, una cum aliis antiqui aevi monumentis Hispanis, ex apographo suo scriptum et oblatum.
 
 
-[0390D] {#pl.121.0390d}
+[390D] {#pl.121.390d}
 Hujus conspectum hic dabimus, quemadmodum ex eo, quod fuit laudati Thomae Tamaii, exemplo prodiit: Aurelii Flavii Alvari illustris, patricii Cordubensis, S. Eulogii, archiepiscopi Toletani martyris, amici et studiorum collegae, opera omnia, quae in bibliothecis Hispaniae exstant, a multis hactenus desiderata, nunquam edita e codice pervetusto Ecclesiae Cordubensis litteris gothicis exarato, bona fide primum transcripta, tandem e bibliotheca D. Thomae Tamaii de Vargas historiographi regii, libenter communicata. Nempe hac inscriptione insignitum habebat vir ille doctissimus, quod editioni praeparabat, Alvari operum corpus, quo haec continentur.
 
 
-[0391A] {#pl.121.0391a}
+[391A] {#pl.121.391a}
 Indiculus luminosus. Incipit: In defensione servorum tuorum, Domine, etc. Scriptus ab auctore anno 854, ut ex his liquet: « Siquidem in hoc, ait, Incarnationis Domini anno octingentesimo quinquagesimo quarto, et aera, quae currit, octingentesima nonagesima secunda, anni Arabes lunares ducenti cumputantur quadraginta, solares vero anni ducenti . . . . . . . . ex qua summa supersunt anni solares sexdecim. » Opus non est in computum hocce diligentius inquirere, dum Incarnationis, aerae Hispanae, Arabumque seu Hegirae annos habemus. Alvari esse hoc opus negaverat olim Morales 5 ex eo maxime, quod nullum in eo verbum de Eulogio factum reperiatur, Alvari amicissimo capite: quod vix committere hic potuerit, idem cum illo argumentum tractans Attamen postea renuntiavit huic opinioni, cum Historiam scriberet 6 , et ex animi sententia hunc nostro librum adjudicavit. Jure quidem; ipse enim stylus et verbis et compositione caeteris Alvari scriptis simillimus eaedemque res, idem utriusque tempus Eulogii et Alvari; necnon et mentio in Eulogii Vita exstans scripsisse Alvarum aliquod opus quod ad historiam illius persecutionis pertineret, in tuto ponere videntur, non alium esse libri auctorem.
 
 
-[0391B] {#pl.121.0391b}
+[391B] {#pl.121.391b}
 Quare has partes sequuntur frequenter nostri 7 , excepto uno usque ad suum tempus Hieronymo Romano de la Higuera; ea tamen ipsa inconstantia, quae in aliis ejus operibus apparet, et maxime in praestituendo Indiculi hujus auctore. Nam si Luitprandum 8 , Higuerae opus, consulas, Bonitus, episcopus Toletanus; si autem ejusdem Julianum, Wistremirus et idem Toleti praesul fuerit. Necnon et unus idem Julianus id posterius in Chronico effert, et in epistola Chronici praeambula pro Bonito stat. Et hunc hominem suspiciunt plures, de quo apte cum Ennio dixeris: Imus hinc, imus illinc: cum illuc ventum est, iri illinc lubet; aut cum Graeco alio: Aio negoque, quidque dicam nescio. Cujus quidem nihili auctoritas haerere tamen fecit Thomam Tamaium, virum falli praestigiis hisce minime dignum, qui demum post incultatam omnem viam, ad Alvarum flectit. Eoque movetur maxime quod luminosi hoc epitheton Indiculo adaptatum, quasi proprium, et uti tunc loquebantur scriptorum aliorum Alvari verna sit. Hujus rei aliquot is exempla adducit, ex Vita nempe Eulogii, et ex ad eumdem epistola quadam.
 
 
-[0391C] {#pl.121.0391c}
+[391C] {#pl.121.391c}
 Ultra haec, in alia ad Joannem Hispalensem in fine: Atque luminositer cuncta nobis oris vestri aperta sententia revelet. Nec auctor Indiculi contentus fuit usurpasse tantum in lemmate hoc vocabulum, quinimo passim eo utitur. Eleazarus (alicubi ait) in lib. II Machabaeorum luminositer docet. Et alibi: Et B. Joannes in sua epistola prima luminositer docet. Nec minus Indiculi nomen Alvarus usurpat in epistolis, et desideratum nobis amici Indiculum misit. Ad haec Invectionis nomine, quasi sermonem ad aliquem factum dixeris, saepissime tam Indiculi auctor quam Alvarus alias utitur. In Indiculo haec legas: « Cui recte convenit illa in Israelitica gente exaggerationis invectio. » Et paulo post: « Et licet invectio accurata exerto opere [ f. excerto opere] in campum tota producat. » Et iterum post pauca: « Illecebrosa invectio non puduit. » Atque item: « Et contra reprehensionis invectionem stolidam. » Vix alius quam Indiculi hujus auctor sic saepe locutus fuerit quemadmodum in epistolis Alvarum locutum legimus. In una earum quas ad Joannem scripsit: « Ut tota contra haec certet invectio vestra. » Et in alia ad eumdem Joannem bis intra pauca verba: « Nunquam enim sedatur responsio, nisi prius convincatur 9 invectio. » Et: « Sit flexuosa catenula et catenatim contentio flexuosa, quae nec invectionibus eluditur, nec responsionibus terminatur. » In epistola quoque ad Romanum medicum: « Et invectiones adversariorum apologetico retunderem opere. »
 
 
-[0392A] {#pl.121.0392a}
+[392A] {#pl.121.392a}
 Quamplurima sunt in quibus idem utrobique sibi respondet auctor, quae ut de re qua de agimus non ultra dubitetur, subjungere operae pretium est. Sequipedi nominandi casu, et plurativo numero, indiculo sunt ii, qui sequuntur pedibus: « Et pro dogmate eruditis, et Christi sequipedis. » Et infra: « Nos vero evangelici servi Christi discipulorum rusticanorum sequipedi. » Item de Mahometi sectatoribus: « Quam impurissimi sectam impurissime sequipedi ampliantes, » etc. De iisdem mox: Sequipedes fidei suae. Eodem modo loquitur una ex epistolis ad anonymum episcopum quemdam: « Et ideo, mi sublimissime domine, apostolorum vicarie, et rerum opificis Christi sequipede 10 , » etc. Phrasis est Indiculi, opus praecidere pro finire. Fine debito opusculum praecidamus. Quemadmodum et epistolarum, quartae scilicet ad Joannem Hispalensem, quo fine talia praecidit dicta.
 
 
-[0392B] {#pl.121.0392b}
+[392B] {#pl.121.392b}
 Adverbio seu praepositione tenus saepe utitur hic, quem eumdem credimus scriptor. De beatis visione Dei fruentibus Indiculus ita loquitur: « Quietitudine jam laetantes aeterna, et regi suo facie tenus servientes. » Item coelo tenus, pro, usque ad coelum: « Ita hi hodie abundantia perfectiori ut sibi videntur, coelo tenus perferunt. » Pari modo facietenus, pro apparenter. De Mahometanis: « Pietatis speciem facietenus ostendunt. » Et postea: « Facie tenus pietatem praetendentem. » Similiter in Eulogii Vita, quae certe est Alvari: « Terratenus repens hactenus trahor. » Et in epist. 2 ad Joannem: Verbo tenus narrat. Et in quarta ad eumdem: « Et ipso nomine, facie tenus quid sit apertius indagetur; » quasi dicat, patenter. Et in quinta ad eumdem: « A terra altius coelo tenus extendamus. » Et paulo post: « Astrologi coelo tenus voluerunt pennis volare, » pro, usque ad coelum.
 
 
-[0392C] {#pl.121.0392c}
+[392C] {#pl.121.392c}
 Simillimi etiam commatis sunt in Indiculo: ut conatus adfuit. Et in epist. 4 ad Joannem: quantum posse mihi exstitit, pro, ut potui. Deponentia verba, opinari, adversari, praeconari, et alia hujusmodi, utrobique legimus active formata. Indiculi haec sunt: « Fortasse aliquis opinat fuisse vitandum. » Et mox: Opinaverint multa. Epistolae 4 haec sunt: Tam leviter opinasse. Auctor Indiculi ait: Veluti furiosi praeconant. Et mox: Clamant, replicant et praeconant. Alvarus in Confessione: Peccata detestas. Et infra: Aversare conetur. Indiculus: « Ex numero ejus revertent. » Epist. 2, « Deus hominem non dedignat. » Epist. 4, « Et nec dum apprehendisse conquerunt. » Et postea: « Per regulas non ordivit Donati. » Euphrasiae Graeco vocabulo Indiculus utitur: « Euphrasia sua milleno sectarum ritu conflavit. » Sicut Alvarus initio epist. 4 ad Joannem Hispalensem, quod corruptum est in meo exemplari, sed non in euphrasiae nomine: « Emperiae vestrae sumentes euphrasia. »
 
 
-[0392D] {#pl.121.0392d}
+[392D] {#pl.121.392d}
 Verbo innumerositatis tam Indiculi auctor his, « innumerositatis licentiam tribuit, » de licentia plures uxores habendi Mahometanis concessa, quam Alvarus epist. 15, ad Eleazarum: « Per diversitatum innumerositates utuntur. » Domui pro domus in gignendi casu retinendum utrobique credimus; in Indiculo nempe: « Pudet namque insaniam illius domui sigillatim exponere; » et in epistola secunda: Decorem domui vestrae. Alterius generis substantiva cum alterius adjectivis juncta, ut finiamus, passim, ita ut in epistolis in Indiculo etiam leguntur. Ex Indiculo haec selegimus: « Imitare decuit factum probabilem. » Item, conjugium quem, etc. Ex epistola 5 haec: « Ad illum flectere articulum congruit, quod mentem macerat, » etc. Ex 7: Apostoli eum dictum. Epist. 9: Abundantiorem pretium. Quae grammatica est Alvari, difficillime cum aliis omnibus jam adnotatis duobus auctoribus communis; ut jam de Indiculi auctore amplius quaerendum non sit.
 
 
-[0393A] {#pl.121.0393a}
+[393A] {#pl.121.393a}
 Neque novae amici nostri D. Josephi Pellizerii opinioni deferendum, qui ex eo tantum quod Alvarus in quadam epistola ad Eulogium scripta sic incipit: Luminosum vestri operis documentum: suspicatur ad hoc Eulogii opus, quod Indiculus luminosus audit, respexisse videri. Plane errat vir eximius, mihique praecipuo semper honore excipiendus; nam de Documento martyriali, Florae et Mariae sororibus virginibus nuncupato, quem librum Eulogius ei cum proxima retro epistola invisendum remiserat, Alvarus solemni suo luminosi vocabulo utens loquitur. Nec facile in Eulogio talem sermonis, quae in Alvaro est, licentiam reperiemus. Nec tanti ponderis est ut nos urgere debeat, auctorem Indiculi haud meminisse Eulogii talis viri, quique eamdem olim navaverat operam; cum potuerit Indiculus hic ab Alvaro scribi antequam Eulogius Memoriale suum sanctorum confecisset. Constat enim formatum Indiculum anno 854, uti prius adnotatum fuit; Memorialis autem tertium saltem librum post 856. Suum autem Indiculum modeste Alvarum suppressisse ut nec ad Eulogii notitiam perveniret, non impossibile est.
 
 
-[0393B] {#pl.121.0393b}
+[393B] {#pl.121.393b}
 At quod de Toletanis episcopis Bonito et Wistremiro audivimus, Higueram ipsum, atque ejus, ut Alvari verbo utar, sequipedes torquebat maxime, tam utilis et docti opusculi auctorem alium a Toletano fuisse episcopo; et, dummodo huic assererent, Wistremirus fuerit an Bonitus pariter habuere. Mutilus certe Indiculus ad nos pervenit, cum non tantum illius partis quam habemus finis, imo totus alter, sive secundus liber, desideretur, ut ex his constat: « Et quam haec universalis sit nostra credulitas in secundo hujus operis libro majorum firmavit auctoritas. » Et alibi: « Ac in secundo libro doctorum sententias congregemus, nostrasque operosas fabellas veracium stillatione firmemus. » Argumentum operis, defensio illorum qui Cordubae sese martyrio non perquisiti obtulerunt, pro quibus et Eulogius decertavit; dein prophetiarum de Mahometo et ejus nefanda haeresi explicatio. Sequitur in codice Cordubensi
 
 
-[0393C] {#pl.121.0393c}
+[393C] {#pl.121.393c}
 Confessio ejusdem Alvari quae incipit: Excelse Deus, ineffabilis, etc., ad exemplum Isidorianae, demississimi ac vero poenitentiae malleo contriti animi signa praeseferens manifestissima.
 
 
-[0393D] {#pl.121.0393d}
+[393D] {#pl.121.393d}
 Liber epistolarum: quarum
 I. Inscribitur ad Joannem, Seu Flavium Joannem Paulus Alvarus. Initium est: Nosti, dilectissime, fomitem dulcedinis.
 II. Ad Joannem, quem hic primum vocat Spalensem. Lemma: Aurelio Flavio Joanni Paulus Alvarus. Incipit: Hactenus amicorum more.
 
 
-[0394A] {#pl.121.0394a}
+[394A] {#pl.121.394a}
 III. Est Joannis Spalensis cum hac epigraphe: Aurelio Flavio Alvaro illustrique viro minimi Joannis suggestio. Vides, ut Joannes et Alvarus invicem se Aurelium et Flavium, honoris ut credere pronum est causa, non quod ita appellarentur, vocent. Initium: O magne domine.
 IV. Ad eumdem Joannem. Alvari est cum iisdem nominibus. Exordium corrupit vetustas. In meo exemplo legitur, non procul a vera lectione: Enclocae, emperiae vestrae sumentes euphrasia imo energiae percurrentes epitoma, jucunda facta est anima. Libens legerim: Englocae empeiriae vestrae sumentes euphrasiam, hoc est, dulcifluae peritiae vestrae sumentes (in manibus) eloquentiam. Graecis ἐγγλύσσω est indulcoro 11 , duecedinem affero, ἐμπειρία, peritia, prudentia. Et forsan his tribus Graecanicae linguae verbis exordiri epistolam, languescente jam eloquentia, non putidum fuit. Longior autem aliis haec est epistola.
 
 
-[0394B] {#pl.121.0394b}
+[394B] {#pl.121.394b}
 V. Ad eumdem similiter inscripta. Inscripsit: Post disputationem inscientiae nostrae.
 VI. Est Joannis ad Alvarum, cujus haec inscriptio: Illustri, eximio celsoque Alvaro, Joannes minimus omnibus, in cunctis extremus.
 VII. Alvari ad Speraindeum abbatem, cum hoc titulo: Domino dilectissimo et in Christo Patri Speraindeo abbati, Alvarus cliens. Initioque isto: Praescius et omnipotens Deus, etc. Diximus in Eulogio quisnam Speraindeus abbas fuerit, quantumque eo magistro tam Alvarus quam Eulogius martyr Cordubae in juventute profecerint.
@@ -113,22 +112,22 @@ VIII. Responsio Speraindei abbatis mutila cum hac nuncupatione: Illustrissimo mi
 IX. Alvari Romano medico, cum hac epigraphe: Serenissimo omnium catholicorum domino meo Romano Alvarus. Exorditur sic: Anteriorum meorum. In hac epistola mentio Romanorum Cordubae, cujusdamque principis, necnon et Servandi comitis.
 
 
-[0394C] {#pl.121.0394c}
+[394C] {#pl.121.394c}
 X. Sine titulo est, et videtur scripta cuidam episcopo, quem vocat apostolorum vicarium, et rerum opificis Christi sequipedem 12 .
 XI. Alvari Saulo episcopo, cum hac epigraphe: Sanctissimo domino meo Saulo episcopo (Sauli 13 Episcopi) Pauli Alvari suggestio 14 . Post acceptam in extremo vitae periculo absolutionem, ut jure debuit, jam liber aegritudine ad Saulum episcopum absolvendus iterum a censuris, nescio quibus, canonico ritu per hanc recurrit epistolam.
 XII. Rescriptum Sauli episcopi Alvaro. Incipit: Multa nobis erant. Abnuit absolvere Alvarum, remittitque eum ad eos a quibus poenitentiam in morbo susceperat: quod negat recte factum praesente in urbe episcopo, sine ejus licentia. Insuper pseudoepiscopi cujusdam partibus adhaesisse Alvarum innuit.
 
 
-[0394D] {#pl.121.0394d}
+[394D] {#pl.121.394d}
 XIII. Epistola Alvari Saulo episcopo directa. Exordium hoc: Epistolam ex nomine vestro. Improperat Saulo quod cujusdam homunculi, pacis perturbatoris et haeresum satoris persuasione ac verbis, postulatum ab eo absolutionis officium negaverit. Item quod in pluribus veri Dei ministri partes non egerit.
 
 
-[0395A] {#pl.121.0395a}
+[395A] {#pl.121.395a}
 XIV. Alvari transgressori directa. Lemma est: Dilecto mihi Eleazaro Alvarus. Principium: In primis, mi dilecte. Gallus Eleazar fuit natione, sed Hebraeus fide ex Christiano; quare eum transgressorem appellat. Totaque est de promissionibus et prophetiis jam adimpletis venturi Messiae.
 XV. Rescriptum transgressoris Alvaro directum, cum hac salutatione: Dilecto mihi Eleazar. Initium: Scripsisti mihi. Hujus tamen paucissimos versus superesse fecit alicujus forsan religio, superstitioni proxima, ne Judaei scriptum legeretur. Vere enim quatuordecim versus, qui in pagina sequebantur, cancellavit possessor libri, foliumque integrum subsequens exsecuit; tandemque quatuor aliis versibus epistolam absolventibus paginam, quae volumen continuabat, mulctavit.
 
 
-[0395B] {#pl.121.0395b}
+[395B] {#pl.121.395b}
 XVI. Alvari alia Eleazaro directa. Dilecto Eleazaro Alvarus. Initio isto: Responsionis tuae. Retundit haec Eleazari pro Synagogae erroribus argumenta. Scripta fuit anno 840.
 XVII. Fragmenta duo epistolae alterius Alvaro opposita ab eodem Eleazaro; cum ea quae inde potuit sine dispendio aliarum Alvari, similiter hic oblivioni sacrificaverit libri possessor.
 XVIII. Alvari alia transgressori directa. Exorditur: Confectam mendacio. Lectu omnia in re Christianae veritatis adversus perfidiam Judaeorum dignissima.
@@ -137,31 +136,31 @@ XX. Reciprocatio Alvari transgressori directa.
 Ante has epistolas in codice nostro carmina quaedam sunt post hanc inscriptionem: Incipiunt versi. Sequitur carmen filomelaicum in filomelae laudem. Fragmen alterius carminis. Disticha de gallo. Versi (ita semper vocantur, non versus) laudis vel precis. Versi Epimenides, aegritudinis propriae. Lamentum metricum proprium. Versi in bibliotheca Leovigildi. In crucis laudem. Versi heroici in laudem B. Hieronymi. Omnia haec in exemplari nostro et in codice Cordubensi. Praeterea scripsit Alvarus uti jam vidimus ( in Eulogio ):
 
 
-[0395C] {#pl.121.0395c}
+[395C] {#pl.121.395c}
 Vitam vel Passionem beatissimi martyris Eulogii presbyteri et doctoris, qui passus est aera DCCCXCVII, anno Incarnationis Domini 859 sub rege Mahomad, die V Idus Martii, quam ex codice ms. ecclesiae Ovetensis, hoc titulo insignem, et quasi operum Eulogii prodromum, Morales edidit, et post eum Schotus in Hispaniae illustratae quarto volumine, cum notis ejusdem Moralis.
 
 
-[0396A] {#pl.121.0396a}
+[396A] {#pl.121.396a}
 Hanc consequuntur in eodem codice et editionibus, Hymnus in diem S. Eulogii: Almi nunc redeunt Festa polifera. atque item epitaphium ejusdem. Omnia haec, excepto postremo hocce vitae Eulogii, latent adhuc 15 . Neque D. Laurentius Ramirezius, neque D. Thomas Tamaius, nostrarum rerum diligentissimi, qui olim editionem meditati sunt, fidem suam liberaverunt. Forte nos, si otium suppetat scholiis conficiendis, id praestabimus. Tribuitur quoque nostro Alvaro.
 Liber scintillarum, in codice membranaceo bibliothecae monasterii S. Facundi ( Sahagun vulgo) in Hispania: ubi post S. Gregorii Expositionem in Ezechielem hic liber exstat cum hac inscriptione: In Christi nomine, incipit liber Scintillarum Alvari Cordubensis collectus de sententiis sanctorum Patrum. Scriptus dicitur V Kal. Octobris aera MCCXIII. Opera exscriptoris hic laudatur, non tempus auctoris. Exempla duo alia Morales, qui et primum hoc vidit, laudat in relatione adhuc inedita suae expeditionis regio nutu ad visitanda tabularia et cemilia Gallaeciae, Asturiarum, et Castellae Veteris initae, et in Historia 16 Alterum exemplum servari ait Gothicae scripturae antiquissimum in monasterio de la Espina Cisterciensis ordinis, quinto decimo a Pincia urbe lapide; alterum in Mindoniensi urbe. Editum opus fuit Basileae absque auctoris nomine 17 anno . . . . .
 
 
-[0396B] {#pl.121.0396b}
+[396B] {#pl.121.396b}
 Periere alia, scilicet ad Eulogium litterae, seu cum eo velitationes scholasticae, quas tamen, et rhythmicos versus, aetas, ut jam ex eo posuimus, muta abolenda ne in posteros remanerent, decrevit.
 Meditabatur quoque adversus Alcoranum ex proposito scribere, ut ex his Indiculi datur colligi: « Quae omnia in alio opere enucleatius et limatiore invectione, si Deus vitam concesserit, disseremus. » Et postea: « Pudet namque insaniam ipsius domui 18 sigillatim exponere, nec expedit breviter aliqua ex multis deridenda jaculis impetere; cum nostris teneatur in mentibus tota quandoque fidelibus publicare. »
 
 
-[0396C] {#pl.121.0396c}
+[396C] {#pl.121.396c}
 De Alvari obitu nihil habemus certi 19 . Neque enim vel titivilitio quidem aestimari debet quod pseudo-Luitprandus dixerit 20 obiisse Cordubae sanctum virum patricium Alvarum quarto die mensis Maii aera CMVII, Christi vero 869. Quantumvis ei temere credens Joannes Tamaius, Martyrologio Hispano hac die uti sanctum invexerit. Haec sunt Toletame apotheoses; nam et nuper dictus Luitprandus 21 , et symmysta ejus Julianus 22 , sanctum et sanctitatis opinione Cordubae florentem ore rotundo appellant. Oscitantiam Joannem Tamaii nunquam satis demirari possum, qui cum in elogio dixisset de Alvaro, fuisse, ut quidam credunt, sancti Eulogii fratrem: inde in notis, seu actis ejus, hunc nostrum confundere non dubitavit cum Alvaro, Eulogii fratre, qui una cum altero utriusque fratre Isidoro in Germania peregrinati sunt: de quibus Eulogius in epistola ad Wiliesindum Pampilonensem, ut in Eulogio diximus.
 
 
-[0397A] {#pl.121.0397a}
+[397A] {#pl.121.397a}
 Caecus utique est qui non videt Alvarum ipsum fateri se non ullo sanguinis sed uno familiaritatis et mutuae consuetudinis vinculo Eulogium habuisse sibi obnoxium. Clarissime in Vita: « A primaevo adolescentiae flore charitatis dulcedine et Scripturarum amore, uno vinculo concordi innexi hujus vitae, etc., duximus jugum. » Et infra, cum dixisset consuevisse Eulogium abbatis Speraindei frequentare domum: « Ibi eum, inquit, primitus videre merui, ibi ejus amicitiae dulci inhaesi, ibi illi individua sum nexus dulcedine. » Et quae sequuntur. Putasne germanos fratres sic potuisse forte fortuna invicem sibi notos fieri? Sed nonne ipse Alvarus peregrinationis meminit fratrum Eulogii? « Nec ei suffecit monasteria patriae suae, ait, invisere, quin potius occasione fratrum suorum, qui ipsis diebus in Franciae finibus exsulabant, indemptam viam arripuit. » Haec in Tamaium non sine bile, cum actis Alvari colophonem ab eo hunc impositum mirabundi ad animum advertimus: « Unum notabis, quod licet fratres vocentur beati Eulogii Alvarus et Isidorus: non carnis nexu, sed contubernii vinculo fuere. » Judicium hominis nugacitatibus dediti! qui vere semel in eas angustias detrusus, unum eumdemque de duobus Alvaris conficiendi, videns forte superiora quae laudavimus Alvari nostri Pauli cum Eulogio amicitiae, non utique consanguinitatis, testimonia: fratrem vere germanum Eulogii alterum Alvarum abdicare, et a cognatione illius ejicere non dubitavit.
 
 
-[0398A] {#pl.121.0398a}
+[398A] {#pl.121.398a}
 Eulogii autem haec quae subjicimus, vindicias secundum naturalem utriusque, et Isidori et Alvari cum Eulogio fraternitatem decerni praestabunt. In epistola ad Wiliesindum, in qua de eorum in Togatae Galliae partes arrepto itinere agit: « Adeo ut in exsilio meo, inquit, nihil praeter affectuosam peregrinorum fratrum, et destitutae familiae praesentiam suspirarem. » Cujusnam familiae? Ostendit infra: « Igitur cum proprium revisere arvum, piae matris Elisabeth, seu sororum suarum Niolae et Anullonis, juniorisque fratris Joseph urgeret affectus: cogis ut adhuc remaneam, nec sinis abire moerentem; sed utroque vulnere percussum cor meum tu jam mederi non poteras, cui et peregrinatio fratrum, et desolatio domesticorum quotidianum afferebant lamentum. » At quantumvis demus fratres ab eo utrumque appellari potuisse charitatis obnexum, uti patrem aut matrem sororesque, nec minus fratres saepe alios, hoc tantum respectu, Eulogius idem vocasse legitur: haec excusatio ad alium non pertinet, scilicet Alvarum, qui de Eulogio loquens in ejus Vita, uti jam diximus, fratres Eulogii Isidorum et Alvarum inepte, nisi germanos appellasset.
 
 
-[121] {#pl.121.121}
+[121] {#pl.121.121.2}
 Eodem argumento Higuera utitur in notis ad Luitprandum anno 846. Falso tribuuntur hi versus Virgilio. In praefatione ante lib. XI Hist. Hispan., sub epigraphe: Las ayudas para lo de aqui adelante, et lib. XIV, cap. 3. In notis ad Luitprandum, ann. 869, pag. 209. In Notis ad Vitam Eulogii in fine. Lib. XIV, cap. 3. Petr. Pontius apud Moralem in Notis ad Eulogii Vitam, ubi proxime - Ramirezius ad Luitprand. an. 866, num. 309; Tamaius huc magis inclinat ad an. 869, pag. 208. Anno 866, num. 309. In ms. nostro legitur, converscatur, malo. In nostro cod. est sequippede. Simplicius enclocae sive englocae a Graeco et Latino ἐγλογὴ, egloga, id est opusculum, libellus, epistola. Graeci enim τὸ γ, gamma similiter efferunt atque Hebraei τὸ , hain, quasi Latinorum litterae g liquidum praeponant n, et ex utroque veluti duplex confletur littera ng. Ad hunc modum efferi a Gallaecis observo vernacula nomina in on: sermon, oracion, confession, etc., quasi dicant sermong, oraciong, confessiong. Nec alias apud Graecos facilis est transitusτοῦ Υ seu ὑψίλου, in Ο parvum sive omicron, ut ἀπὸ τοῦ ἐγγλύσσω, enclocae sive englocae descendat. Haec non Pauli Alvari est, sed incerti episcopi (Sauli fortasse Cordubensis) ad incertum item episcopum directa. Leguntur in ea statim ab initio nostri verba: Et ideo, mi sublimissime domine apostolorum vicarie, et rerum opificis Christi sequipede, etc., quae fumum aliquem suspicionis injiciunt fueritne ad Romanum pontificem scripta. Exstat apud Florezium tom. XI, a pag. 156. Repetitio videtur ejusdem rei. Suggressio non recte in codice meo. Habentur haec omnia apud Florezium tom. XI, a pag. 275, imo, nisi fallor, duplici poematio aucta, nimirum altero a capite mutilo, quod videtur esse de pavone reliquas aves et praecipue philomelam superbe despiciente, a qua tamen cantu vincitur: alio, in quo florum colores cum lapillorum coloribus comparantur. Videtur autem in his poematiis Alvarus, quod paulo ante innuimus, Isidorum Hispalensem atque Eugenium Toletanum imitari studuisse, ut liquet ex affinibus eorum rubricis atque argumento. Ac de Epigrammate In Bibliothecam Leovigildi, paulo ante diximus, eodem initio nimirum Sunt hic plura sacra, etc., legi in Bibliotheca Isidori. Addimus nunc Lamentum metricum, cui simile est Isidori Lamentum poenitentiae rhythmicum: Audi, Christe, tristem fletum. In Ephemeridibus autem aegritudinis propriae videtur Eugenii Toletani ejusdem fere argumenti titulum seu Querimoniam aegritudinis propriae pressis vestigiis secutum; atque item in Philomelaico, quod apud utrumque hoc initio ter repetito legitur: Vox, Philomela, tua, etc. Lib. XIV, cap. 3. Bini exstant in regia Matritensi bibliotheca Pauli Alvari Scintillarum codices, quorum alter Gothicus est videturque ineunte saeculo XI exaratus, alter tribus minimum saeculis recentior. Meminit utriusque Florezius tom. XI, pag. 47, a n. 68, nec non aliorum opusculorum in celebri Cordubensi saepius a nostro memorato codice contentorum, quae tamen ipse Paulo Alvaro abjudicat. In his apud Florezium, n. 69, quarto loco memoratur: Liber de Genealogiis, incipiens: Duo sunt Adam: unus est protolapsus, alius est secundus Adam Christus: quod nos, aut affine aliud, cum de Isidoro Hispalensi ageremus, inter ejus opera retulimus. nihil tamen certi de ejus auctore statuentes. In Galliarum regis Bibliotheca, part. III, pag 281, cod. 2444 notatur hunc Scintillarum Pauli Alvari tractatum in aliis codicibus Venerabili Bedae tribui. In Alnensi, classi IV, decur. 6, p. 245, a Bousquiero tribuitur Joanni Defensori. In Bodleiana, class. IV, codd. 1383 et 1393, Cassiodoro. In Escurialensi Etymologiarum sancti Isidorii codice, saeculo, ut videtur, XI exarato, digramm. et plut. I, n. 14, quo loco: De angelis in Isidori textu, lib. VII legitur: Novem esse ordines angelorum sacrae Scriturae testantur: in margine autem habetur haec nota antiqua manu et Gothici saporis: [ALVARUS]. Nunquam legisse me in nullo anticorum doctore recolo, novem ordines angelorum, nisi in sancto Gregorio, et a domno Isidoro, quae forsan ex Alvaro nostro descendit. Et observandum in ea Gregorium sancti, Isidorum vero domni titulo honestari. Ita pro domus, de qua supra egerat, idoli nimirum cujusdam. Cl. Florezius, t. XI, pag. 30, n. 33, ad annum Christi 861, aut circa id tempus Alvari exitum refert. Anno 859. Anno 846, n. 290. In Chronic., num. 433

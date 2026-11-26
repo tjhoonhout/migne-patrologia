@@ -1,17 +1,17 @@
 ---
-id: pl.197.5770
-sigla: pl.197.solutions-to-38-questions
+id: pl.197.5770.la
+work: pl.197.5770
 title: "Solutions to 38 Questions"
-work: "Solutions to 38 Questions"
 creator: "Hildegard of Bingen"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 197"
+authority-type: father
+edition: "PL 197"
 columns: "197–1054A"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5770.xml)"
 status: current
-anchors: "sigla.reference — {#pl.197.colN}"
+anchors: "migne-column — {#pl.197.colN}"
 ---
 
 # Solutions to 38 Questions
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.197.colN}"
 **Author**: Hildegard of Bingen  
 **Series**: PL 197  
 **Columns**: 197–1054A  
-
 [197] {#pl.197.197}
 Solutiones quaestionum XXXVIII
 TRIGINTA OCTO QUAESTIONUM SOLUTIONES Petente Wiberto monacho Gemblacensi per sanctam Hildegardem ad ipsum transmissae.( Bibliotheca Patrum ed. Lugdun., t. XXIII, p. 583.)

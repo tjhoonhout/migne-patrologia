@@ -1,17 +1,17 @@
 ---
-id: pl.101.227
-sigla: pl.101.confession-of-faith
+id: pl.101.227.la
+work: pl.101.227
 title: "Confession of Faith"
-work: "Confession of Faith"
 creator: "Alcuin"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 101"
+authority-type: father
+edition: "PL 101"
 columns: "101"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/227.xml)"
 status: current
-anchors: "sigla.reference — {#pl.101.colN}"
+anchors: "migne-column — {#pl.101.colN}"
 ---
 
 # Confession of Faith
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.101.colN}"
 **Author**: Alcuin  
 **Series**: PL 101  
 **Columns**: 101  
-
 [101] {#pl.101.101}
 Confessio fidei
 385 ALBINI CONFESSIO FIDEI, QUAM P. F. CHIFFLETIUS S. J.Ex codice Lugdunensi, cujus tam antiqua est manus, ut Alcuino ipsi aut aequalis videatur aut saltem suppar, et qui opusculi titulum exhibuit et prodidit auctorem, descripsit atque inter V opuscula Scriptorum veterum de Fide catholica primum edidit Divione anno 1656.
@@ -470,5 +469,5 @@ XVII. Verumtamen, Domine, si quid boni forsitan facio, vel fecero tua gratia lar
 XVIII. Per ipsum summum sacerdotem, et verum pontificem, qui se tibi obtulit in sacrificium, te rogo, respice me, et miserere mei; exaudi orationem meam, et da mihi gratiam tuam propter multitudinem bonitatis tuae; et de praeteritis malis meis indulgentiam, de praesentibus concede mihi emendationem, de futuris culpis jugiter largire mihi custodiam atque cautelam. Da locum et spatium, et fructus dignos poenitentiae; da cor contritum et humiliatum, da gratiam lacrymarum, da lumen in corde, da vires in corpore, da illum ignem, quem misisti veniens in terram, et quem vis ut ardeat. Da ardere charitatis igne, da lucere obedientiae splendore, da fervere dilectionis amore, da inter pericula interitum non habere, da de periculis feliciter exire, da ad tuam dulcedinem festinare, da ad tuam visionem tranquille venire, da tuae visionis manifestatione perenniter satiari, da te in saeculorum aeternitate sine fine laudare. Jesu Fili David miserere mei, illuminans oculos meos, ut videam, quo ad te perveniam; firmans in te gressus meos, ne transgrediar viam: aperiens os meum, ut possim de te loqui, qui dedisti mihi velle tua, utcunque potuerim, loqui. Et quia dilectio proximi inhaeret dilectioni tuae, da mihi exercere utilitatem ejus, quae formet salutem illi, et perveniat in laudem et gloriam nominis tui. Amen.
 
 
-[101] {#pl.101.101}
+[101] {#pl.101.101.2}
 Vide eumdem editorem in duplici praefatione opusculo huic praefixa. Haec sapiunt stylum aetate scholasticae theologiae antiquiorem Ex Aug. Confessionum libro I, cap. 2. Aug., loc. cit, cap. 4. Aug., loc. cit., cap. 7 Apud Pelagium, initio Confessionis suae. Pelagius. Vide Append. ad Opp. S. Augustini. Pelagius. Gennadius de Eccl. Dogmat., cap. 14. Gennadius, de Eccl. dogm., cap. 1. Gennad., ibid., cap. 2. Gennad., ibid., cap. 3. Gennad., ibid., cap. 5. Pelagius. Pelagius. Haec videntur quibusdam dicta partim adversus Nestorianos, partim adversus Eutychianos, ideoque post Pelagium illius Confessioni adjecta. Ex Pelagii Confessione. Genn., de Eccl. Dogm., cap. 6. Gennad. ibid., cap. 8: « Quod autem. . . . non solum justos et peccatores significari, sicut Diodorus putat, sed et vivos eos, qui in carne inveniendi sunt credimus, qui adhuc morituri creduntur; vel immutandi sunt, ut alii volunt, ut suscitati, vel reformati cum ante mortuis judicentur. » Gennad., cap. 9, cum differentia. Pelagius. Pelagius. Gennad., cap. 15. Gennad., cap. 16. Idem, cap. 17. Pelagius. Concordant sequentia quoad sensum, non verba cum Gennad., capp. 30, 31, 32. Gennad., cap. 22, aliis verbis. Pelagius. Pelagius. Pelagius. Gennadius in ecclesiasticis Dogmatibus, cap. 10. Gregorius, lib. XXVIII Mor cap. 14. Greg. ibid., cap. 24. Basilius, Hom. 2 in Hexaemeron, paulo post medium. Tom. I Oper., pag. 17. Transitio ad partem seq. Greg. libr. IV Dialog., cap. 58. Ambrosius in cap. I, Lucae, n. 28. Imo trecenta ex III Reg. X, 17, et II Par. IX, 16.

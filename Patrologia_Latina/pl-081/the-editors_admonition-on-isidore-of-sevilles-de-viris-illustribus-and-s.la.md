@@ -1,17 +1,17 @@
 ---
-id: pl.081.4219
-sigla: pl.81.admonition-on-isidore-of-sevilles-de-viris-illustribus-and-s
+id: pl.081.4219.la
+work: pl.081.4219
 title: "Admonition on Isidore of Seville's De viris illustribus and Spurious Works"
-work: "Admonition on Isidore of Seville's De viris illustribus and Spurious Works"
 creator: "The Editors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 81"
+authority-type: father
+edition: "PL 81"
 columns: "81"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4219.xml)"
 status: current
-anchors: "sigla.reference — {#pl.81.colN}"
+anchors: "migne-column — {#pl.81.colN}"
 ---
 
 # Admonition on Isidore of Seville's De viris illustribus and Spurious Works
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.81.colN}"
 **Author**: The Editors  
 **Series**: PL 81  
 **Columns**: 81  
-
 [81] {#pl.81.81}
 Monitum
 Monitum.

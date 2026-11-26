@@ -1,17 +1,17 @@
 ---
-id: pl.144.7601
-sigla: pl.144.life-of-ss-rodulph-and-dominic-loricatus
+id: pl.144.7601.la
+work: pl.144.7601
 title: "Life of SS. Rodulph and Dominic Loricatus"
-work: "Life of SS. Rodulph and Dominic Loricatus"
 creator: "Peter Damian"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 144"
+authority-type: father
+edition: "PL 144"
 columns: "144"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7601.xml)"
 status: current
-anchors: "sigla.reference — {#pl.144.colN}"
+anchors: "migne-column — {#pl.144.colN}"
 ---
 
 # Life of SS. Rodulph and Dominic Loricatus
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.144.colN}"
 **Author**: Peter Damian  
 **Series**: PL 144  
 **Columns**: 144  
-
 [144] {#pl.144.144}
 Vita SS. Rodulphi et Dominici Loricati
 VITA SANCTI RODULPHI EPISCOPI EUGUBINI ET S. DOMINICI LORICATI. (Anno Christi 1063 26 Junii.--Anno Christi 1062, 1 Octobris.) Cum anonymi notis.
@@ -196,5 +195,5 @@ Eant nunc qui carnis suae delectantur illecebris, medullas absorbeant voluptatum
 Obiit autem B. Dominicus pridie Idus Octobris 17 , regnante Domino nostro Jesu Christo, qui cum Deo Patre et Spiritu sancto vivit et regnat in saecula saeculorum. Amen. 18
 
 
-[144] {#pl.144.144}
+[144] {#pl.144.144.2}
 Ex nobilissima Eugubina gente Gabriellia prognatos fuisse viros hosce venerabiles scripta nonnulla testantur. De Rodulpho, sicut et de Petro fratre hic agit Damianus, verum de altero nihil. Hunc tamen fuisse B. Fortem fortasse negandum non erit, quippe qui ex eodem Gabrielliorum genere, eodem saeculo, ac in eodem Avellanensi monasterio vixisse apud Jacobillum, Ferrarium aliosque reperitur. De eo nota die Maii Bollandiani. Adde accepit, ut in Mabilloniana editione. Icarus Daedali filius, paternis monitis non obtemperans, misere periit, ex Ovidio lib. VIII Metamorph., Mabillonius. Nullam Rodulpho venerationem ab Eugubinis exhiberi animadvertunt Bollandistae ad diem 26 Junii. Verum ejus memoria exstat in martyrologio Benedictino Menardi, in menologio Bucellini, et in catalogo Ferrarii, qui cultu publico eum apud Eugubinos honorari in notis ad ipsum catalogum indicavit; quod etiam Jacobillus repetit, addens corpus ejus in veteri Eugubina ecclesia humatum, inde in alteram translatum fuisse, conditumque sub ara ejus nomini sacra. Luceolum civitas Umbriae antiquissima inter Cadensem et Eugubinam urbem olim sita, quae modo vulgo Ponterezzoli, pons Riccioli, corrupto vocabuli nomine loco pontis Luceoli, nuncupatur. Hoc monasterium a S. Romualdo Camaldulensium parente constructum fuisse circa decimi saeculi finem, in Fontis Avellanae chronico ms. adnotatur. Est opusculum LI. Teuzo autem monachus erat S. Mariae apud Florentiam, qui ab abbate suo Albizone dissentiens e monasterio discesserat, et postea etiam Petrum Damianum ad se venientem, ut eum cum abbate reconciliaret, e cella simul cum abbate ejecerat, quare ad eum Petrus scribit, ut sanctorum dictis et exemplis ad meliorem frugem revocet; ita Cl. V. Mabillonius in adnotationibus ad hanc Vitam saec. VI, par. II. Graviorum eriminum reis multorum annorum poenitentia ex sacrorum canonum praescripto irrogari debebat; quas poenas sibi ipsis imponi flagitabant viri illi pii, et eas postmodum disciplinis frequentioribus redimebant, sicut Mabillonius animadvertit. Nonnulla subjungit in ipso opusculo ad tuendum ejusmodi disciplinarum usum, quem S. Dominicus Loricatus miro modo promovit. Ea est opusculum L. Suavicini eremus a Damiano in agro Septempedano, vulgo di San-Severino, constructa (ut ipse testatur opusc. XV, c. 6) , modo Frontale italice nuncupatur. Superest tantum ecclesia ipsi S. Dominico sacra, ubi antiquissima depicta imago sancti viri cuculla alba induti asservatur, una cum sacris ejusdem exuviis; verum commendatariorum incuria (ut dicitur) pauca cum religione. Id est, ni fallor, ait Mabillonius, symbolo, quod sub Athanasii nomine vulgo notum est. Nempe ex Spoleti ducatu. Pola urbs Histriae episcopalis sub Venetorum dominio; ideoque Venetus hic monachus a Damiano nominatur, de quo mentio facta est in Martyrol. Menardi et Bucellini. Hoc in loco pueri nomine intelligendum esse ignobilis conditionis ministrum, adnotat Mabillonius. Haec Quadragesima intelligi debet de Quadragesima S. Martini, quae protendebatur ab octavis Omnium Sanctorum usque ad Natale Domini. Ejus loco modo observat Ecclesia jejunium, quod appellatur Adventus. Hildebrandus fuit mox Gregorius Papa VII. De eo fit mentio in Martyrologio Romano, hac die; sed Camaldulenses ejus festivitatem celebrant die 17 ejusdem mensis. A depresso homine mille metanoeas in uno psalterio fieri. Metanoea hoc loco non illa intelligitur quam carminibus Ausonius describit: « Quae facti, ut ille ait, non factique exigit poenas. » Licet vera germanaque hujus nominis acceptio apud probatos auctores illam significet. Est enim μετάνοια poenitentia, resipiscentia, cum post factum sapimus. Caeterum hic illud denotat quod apud Graecos ecclesiasticos scriptores posterioris aetatis, qui id vocabuli transtulerunt ad eas corporis prostrationes, quas publice vel privatim 500 Christi fideles sponte vel e sanctorum praescripto canonum obibant: μετανοῦντες enim, vel οἱ ἐν μετανία ὄντες dicebantur, qui publicam olim poenitentiam agebant. Fuerunt autem crebrae in terram prostrationes in usu, ut ex Sozomeno colligitur; et apud Graecos quibuscunque poenitentibus ita eae prostrationes injungebantur, ut eam ob rem prostrationes in terram proprio quasi vocabuloμετάνοιαι, vel στρωταὶ μετάνοιαι nuncupari potuerint. Sunt aliae ἐδαφιάιναι, quae sine prostratione flexis tantummodo genibus absolvuntur, cujusmodi est illa apud Gregorium adversus Judaeos, Κλίνας τὸ γόνυ ἕως ἐδαφους τεὶς, καὶ ἀναστὰς, καὶ ἐκτείνας τὰς χεῖρας αὐτοῦ εἰς τὸν οὐρανὸν, εἷπε· id est, ter genu flectens ad terram usque, deinde surgens, et manus ad coelum tendens, dixit. Plura suppetunt exempla apud Chrysostomum, Basilium, Evagrium aliosque scriptores, qui monachorum res et acta sunt prosecuti, quos hic referre notarum ratio non permittit. Sed illi puriori cultiorique vocabulo eas metanoeas vocarunt γονυκλισίας, genuflexiones. Denique illud etiam obiter addamus, quod rem magis declarat, quia apud monachos salutationes fiunt vel demissa corporis inflexione, vel etiam curvatis genibus, ob id μετανοία, salutatio est: quod legimus apud Joannem Jerosolymit. in vita Damasc. et apud Damasc. lib. I De imag., et apud Maximum in schol. ad Areopag. Tiro quidam apud Anast. Sinait. ἐν τω ὀδηγῶ, seniorem interrogat an religio sit, eum qui sibi offendiculo fuerit, salutare: βάλλω, inquit, αὐτῶ μετάνοιαν, Num is mihi salutandus est?

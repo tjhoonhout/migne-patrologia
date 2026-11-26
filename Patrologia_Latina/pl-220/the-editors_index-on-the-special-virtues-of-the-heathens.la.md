@@ -1,32 +1,31 @@
 ---
-id: pl.220.4083
-sigla: pl.220.index-on-the-special-virtues-of-the-heathens
+id: pl.220.4083.la
+work: pl.220.4083
 title: "Index on the special virtues of the heathens"
-work: "Index on the special virtues of the heathens"
 creator: "The Editors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 220"
-columns: "220–0788"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 220"
+columns: "220–788"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4083.xml)"
 status: current
-anchors: "sigla.reference — {#pl.220.colN}"
+anchors: "migne-column — {#pl.220.colN}"
 ---
 
 # Index on the special virtues of the heathens
 
 **Author**: The Editors  
 **Series**: PL 220  
-**Columns**: 220–0788  
-
+**Columns**: 220–788  
 [220] {#pl.220.220}
 Index de virtutibus specialibus ethnicorum
 CLXVI. INDEX DE VIRTUTIBUS ETHNICORUM SPECIALIBUS, QUAS PATRES LAUDIBUS EXTULERUNT, ORDINE RERUM DISPOSITUS ALPHABETICO.
 ADULATOR.--Ex Terentio depingitur, Joan. Saresb., CXCIX.
 
 
-[0783] {#pl.220.0783}
+[783] {#pl.220.783}
 AFFECTUS.--Circa affectus Peripateticorum recta sententia. Lactant., VI, 688 .--Academicorum recta sententia circa eosdem animae affectus, S. Hieronym., XXII, 1148 .--Sententia Ciceronis circa affectus, id., XXIII, 542 .--Circa affectus seu passiones Horatius, id., XXII, 1148 .--Circa affectus recta sententia Platonis cum Evangeliis concors, id., XXVI, 91 .--Peripateticorum circa affectus recta sententia, id., XXIII, 542 .
 AMICITIA--Recta sententia Pythagorae circa amicitiam, S. Hieronym., XXIII, 485, 486 .--Cicero de amicitia, S. Aug., XXXIII, 1071 , 1072 .--Cicero circa amicitiam, Petrus Abaelard., CLXXVIII, 666 .--Seneca circa amicitiam, ibid., 183.--Quid dicit Cicero de amicitia, Joan. Saresber., CXCIX, 570 .
 ANGELUS.--Angelos admittunt Epicurei, Platonici, Pythagorici, Peripatetici, Stoici, Academici, Rabanus Maur., CXI, 414 .--Plato de angelis, Joan. Scot., CXXII, 762 .
@@ -42,7 +41,7 @@ CHRISTIANISMUS.--Plato in multis cum christianis concordat, S August., XXXIII, 4
 CLEMENTIA.--Juxta Ovidium princeps clemens esse debet, Helinand. Frig. Mont. mon., CCXII, 737 .
 
 
-[0784] {#pl.220.0784}
+[784] {#pl.220.784}
 COGNITIO DEI.--Impotentia in qua versatur homo ope solius luminis naturalis perveniendi ad cognitionem Dei, Petrus Abaelard., CLXXVIII, 1151 , 1152 .
 CONTEMPTUS DIVITIARUM.--Divitias contemnit Antisthenes, Joan. Saresber., CXCIX. 582 .--Divitias et voluptates contemnit Plato, ibid., 739.
 CONFESSIO CULPAE.--Cicero circa confessionem culpae, Petrus Abaelard., CLXXVIII, 443 .
@@ -56,7 +55,7 @@ DESPERATIO.--Circa desperationem recta Stoicorum sententia, Joan. Saresber., CXC
 DEUS.--Platonis et christianorum consensus circa Deum, Arnob., V, 830.--Antisthenes admisit unum Deum, opificem rerum, Lact., VI, 134 .--Aristoteles admisit unum Deum, ibid., 135 .--Ciceronis recta opinio circa Deum, ibid., 135 , 136 .--Epicuri notatur opinio recta de Deo, ibid., 380 .--Opinio recta Hermetis Trismegisti circa Deum, ibid., 139 .--Orphei sententia recta de Deo, ibid., 131 .--Opinio recta Ovidii circa Deum creatorem, ibid., 133 .--Platonis recta sententia circa Deum creatorem, ibid., 135 .--Ejusdem recta sententia circa majestatem Dei, ibid., 153 , 154 .--Poetarum de Deo recta opinio, ibid., 131 , 132 .--Pythagoras agnovit unum Deum, id., VII, 113 .--Idem confitetur Deum opificem et creatorem, id., VI, 302 .--Senecae opinio recta circa Deum, ibid., 137 .--Zeno agnovit Dei unitatem, id., VII, 114 .--Cicero deos paganorum irridet, S. Aug. XLI, 136 , 137 .--Veritates quas philosophi circa Deum invenerunt, S. August., XXXVIII, 776 --Plato circa Deos paganorum, id., XLI, 229 .--Varro Deum unum colendum esse sentit, ibid., 138 .--Platonici, Epicurei, Pythagorici, Peripatetici, Stoici, Academici Deum creatorem admittunt, Raban. Maurus, CXI, 414 .--Platonici dicunt Deum curatorem, judicem et arbitrum esse, ibid., 415.--Platonici affirmant Deum incorporalem, ibid. --De unitate Dei Platonici recte senserunt, Petrus Abaelard., CLXXVIII, 1005.--Plato citatur de Deo conditore, ibid., 1175 .--Plato admittit Deum creatorem et gubernatorem, ibid., 1317.--Virgilius de immensitate Dei, ibid., 1127.--Antisthenes omniscientiam in Deo docuit, Joan. Saresber., CXCIX, 990 .
 
 
-[0785] {#pl.220.0785}
+[785] {#pl.220.785}
 DII Paganorum irrisi.--Irridentur a Seneca, Tertull., I, 343.--Homerus, alii quoque vates.
 DIVITIAE.--Crates divitias contemnit, S. Hieronymus, XXII, 580 .--Philosophi imprimisque Diogenes contempserunt divitias, S. Hieronymus, XXIII, 304, 305 ; XXII, 964 .--Seneca divitias contemnit, Petr. Abael., CLXXVIII, 590 .--A Diogene divitiae contemptae, Joan. Saresber., CXCIX, 583.
 DAEMONES.--De eorum exsistentia: Plato, philosophi, poetae; Socrates, Tertull., I, 404.--Hermes Trismegistus circa liberos ab incursibus daemonis, Lactant., VI, 335 .
@@ -88,7 +87,7 @@ MISERICORDIA.--Ex Seneca opera misericordiae exercenda sunt, Petr. Abaelard., CL
 MODESTIA.--Modestia Academicorum a Joan. Saresber. praedicatur, CXCIX, 637 .
 
 
-[0786] {#pl.220.0786}
+[786] {#pl.220.786}
 MORES--In moribus instituendis Socratis sapientia, CXCIX, 644 .
 MORS.--Mortem non esse timendam docet Virgilius, Tertull., II, 112 .--Sententia Anaxagorae circa mortem, S. Hieron., XXII, 592 .
 MULIERES.--Quae mala a mulieribus provenire dicit Epicurus, S. Hieron., XXIII, 280 .--Ex Euripide quae mala proveniunt ex mulieribus, id., XXVI, 279 .--Ex Seneca quae mala proveniunt ex mulieribus, id., XXIII, 280 .
@@ -123,13 +122,13 @@ TEMPERANTIA.--Temperantia Epicuri, S. Hieron., XXIII, 300 .--Euripidis temperant
 TEMPUS.--Recta sententia Pythagorae circa temporis praeteriti et futuri curam, S. Hieron, XXIII, 485, 486 .--Circa divisionem temporis Eratosthenes, Joan. Scot., CXXII, 719.
 
 
-[0787] {#pl.220.0787}
+[787] {#pl.220.787}
 TRINITAS.--Trinitas apud Platonem, Joan. Saresber., CXCIX, 739.
 TYRANNIS.--De tyrannide recta sententia Platonis, Helinand. Frigid. Mont. monach., CCXII, 736 , 737 .
 VERBUM DEI.--Zeno agnovit λόγον, opificem rerum, Lactant., VI, 469 .--Recta sententia Platonis de divinitate Verbi. S. August., XXXII, 740 , 741 .
 VERITAS.--Circa cultum veritatis recta sententia Pythagorae, S. Hieron., XXIII, 485, 486 .--Circa veritatem quid invenerunt philosophi, S. August., XXXVIII, 776 .--Aristotelis recta definitio veritatis et falsitatis, Joan. Saresber., CXCIX, 937 .
 
 
-[0788] {#pl.220.0788}
+[788] {#pl.220.788}
 VINDICTA.--De vindicta Lucanus, Petr. Abaelard., CLXXVIII, 1655 .
 VIRTUS,--Locus Ciceronis circa virtutes, S. Hieron., XXV, 1429 .--Stoici circa virtutes, S. Augustinus, XL, 20 .--Aristoteles de virtute, Petrus Abaelardus, CLXXVIII, 1750 .--Virtutis amor et sapientiae juxta Platonem, Joan. Saresber., CXCIX, 653 .

@@ -1,17 +1,17 @@
 ---
-id: pl.024.684
-sigla: pl.24.admonition-on-the-homilies-on-the-visions-of-isaiah
+id: pl.024.684.la
+work: pl.024.684
 title: "Admonition on the Homilies on the Visions of Isaiah"
-work: "Admonition on the Homilies on the Visions of Isaiah"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 24"
+authority-type: father
+edition: "PL 24"
 columns: "24"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/684.xml)"
 status: current
-anchors: "sigla.reference — {#pl.24.colN}"
+anchors: "migne-column — {#pl.24.colN}"
 ---
 
 # Admonition on the Homilies on the Visions of Isaiah
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.24.colN}"
 **Author**: Uncertain author  
 **Series**: PL 24  
 **Columns**: 24  
-
 [24] {#pl.24.24}
 Admonitio
 IN SUBSEQUENTES HOMILIAS ADMONITIO.

@@ -1,17 +1,17 @@
 ---
-id: pl.031.4533
-sigla: pl.31.letter-concerning-leporius
+id: pl.031.4533.la
+work: pl.031.4533
 title: "Letter concerning Leporius"
-work: "Letter concerning Leporius"
 creator: "African Bishops"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 31"
+authority-type: father
+edition: "PL 31"
 columns: "31"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4533.xml)"
 status: current
-anchors: "sigla.reference — {#pl.31.colN}"
+anchors: "migne-column — {#pl.31.colN}"
 ---
 
 # Letter concerning Leporius
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.31.colN}"
 **Author**: African Bishops  
 **Series**: PL 31  
 **Columns**: 31  
-
 [31] {#pl.31.31}
 Epistola de Leporio
 EPISTOLA EPISCOPORUM AFRICAE, Quam cum supra scripto Leporii libello miserunt ad episcopos Galliae.
@@ -39,5 +38,5 @@ Paterno igitur et fraterno corde suscipite a nobis misericordi severitate correc
 Hanc ejus correctionem dilectionem vestram minime dubitamus et gratanter accipere, et eis notam facere quibus ejus error scandalum fuit: quia et illi qui cum eo venerunt ad nos cum illo correcti atque sanati sunt, sicut eorum subscriptionibus quae coram nobis factae sunt, tenetur expressum. Superest ut de fraterna salute laetati, rescriptis beatitudinis vestrae nos vicissim laetificare dignemini. Optamus vos, dilectissimi et honorabiles fratres, in Domino bene valere memores nostri.
 
 
-[31] {#pl.31.31}
+[31] {#pl.31.31.2}
 Etsi quatuor episcoporum nomine scripta est, sic tamen redolet stylum atque ingenium Augustini, ut ab eo dictatam fuisse dubium non videatur. Fortasse et ab aliis quoque, vel aliorum certe nutu ac vice, conscripta est. [SIRMOND.] Huic epistolae titulus in haec verba praefixus est in codice Leodiensi: Epistola Aurelii, Augustini, Florentii et Secundini, ad consacerdotes Proculum et Cylinnium, de quo Leporio, qui pro eo quod non recta quaedam saperet, nec vera de fide sentiret, pro hac sui corporis praesumptione a sanctis memoratis patribus Proculo et Cylinnio correptus et de loco suo ejectus, ad sanctum Augustinum et alios praemissos viros pervenit gratia confugii. Unde ab eis salubriter correctus, et ad sanam doctrinam reductus, suo est episcopo per propriam epistolam catholice sentientem cum sociis reconciliatus.

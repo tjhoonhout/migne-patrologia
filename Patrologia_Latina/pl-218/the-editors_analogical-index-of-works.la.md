@@ -1,17 +1,17 @@
 ---
-id: pl.218.4144
-sigla: pl.218.analogical-index-of-works
+id: pl.218.4144.la
+work: pl.218.4144
 title: "Analogical Index of Works"
-work: "Analogical Index of Works"
 creator: "The Editors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 218"
+authority-type: father
+edition: "PL 218"
 columns: "218–1068"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4144.xml)"
 status: current
-anchors: "sigla.reference — {#pl.218.colN}"
+anchors: "migne-column — {#pl.218.colN}"
 ---
 
 # Analogical Index of Works
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.218.colN}"
 **Author**: The Editors  
 **Series**: PL 218  
 **Columns**: 218–1068  
-
 [218] {#pl.218.218}
 Index operum analogicus
 XVII. INDEX ANALOGICUS OMNIUM PATROLOGIAE LATINAE OPERUM.

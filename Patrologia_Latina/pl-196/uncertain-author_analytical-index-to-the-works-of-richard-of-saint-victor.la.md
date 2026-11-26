@@ -1,17 +1,17 @@
 ---
-id: pl.196.1266
-sigla: pl.196.analytical-index-to-the-works-of-richard-of-saint-victor
+id: pl.196.1266.la
+work: pl.196.1266
 title: "Analytical index to the works of Richard of Saint Victor"
-work: "Analytical index to the works of Richard of Saint Victor"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 196"
+authority-type: father
+edition: "PL 196"
 columns: "196"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1266.xml)"
 status: current
-anchors: "sigla.reference — {#pl.196.colN}"
+anchors: "migne-column — {#pl.196.colN}"
 ---
 
 # Analytical index to the works of Richard of Saint Victor
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.196.colN}"
 **Author**: Uncertain author  
 **Series**: PL 196  
 **Columns**: 196  
-
 [196] {#pl.196.196}
 Index analyticus in opera Richardi S. Victoris
 INDEX ANALYTICUS IN OPERA RICHARDI S. VICTORIS.

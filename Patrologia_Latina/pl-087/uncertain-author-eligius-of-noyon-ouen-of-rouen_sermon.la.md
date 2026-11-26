@@ -1,17 +1,17 @@
 ---
-id: pl.087.2242
-sigla: pl.87.sermon
+id: pl.087.2242.la
+work: pl.087.2242
 title: "Sermon"
-work: "Sermon"
 creator: "Uncertain author (Eligius of Noyon?); Ouen of Rouen"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 87"
+authority-type: father
+edition: "PL 87"
 columns: "87"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2242.xml)"
 status: current
-anchors: "sigla.reference — {#pl.87.colN}"
+anchors: "migne-column — {#pl.87.colN}"
 ---
 
 # Sermon
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.87.colN}"
 **Author**: Uncertain author (Eligius of Noyon?); Ouen of Rouen  
 **Series**: PL 87  
 **Columns**: 87  
-
 [87] {#pl.87.87}
 Sermo
 SERMO.
@@ -32,37 +31,37 @@ Cum mihi pervetusta quaedam exhortatio ad Francorum regem in prisco reginae Suec
 ### IN CHRISTI NOMINE INCIPIT SERMO AD REGEM.
 
 
-[0654B] {#pl.87.0654b}
+[654B] {#pl.87.654b}
 IN CHRISTI NOMINE INCIPIT SERMO AD REGEM.
 
 
-[0653] {#pl.87.0653}
+[653] {#pl.87.653}
 Moneo sublimitatem tuam, nobilissime rex, ut quae tibi charitatis stylo scribere praesumpsi, excellentia tua benigne dignetur recipere. Oportet, scilicet, te, piissime rex, frequenter sacras recensere Scripturas, ut in eis antiquorum et Domino placentium regum valeas cognoscere causas; qualiter ipsi per humilitatis custodiam Domino placuerunt; quorum vestigia si secutus fueris, honorem longaevum regni praesentis, et insuper vitam obtinebis aeternam. Rex enim David sapiens humilisque jugiter opera bona sectando quae Domino erant placita, praelia quae fuerant contra illum parata semper vicit, templum Domini ipse aedificare coepit, filiusque ejus Salomon illud postea ad perfectionem perduxit, quia per prophetam Dominus ei locutus est dicens: Ex femoribus tuis exiet qui hanc domum meam postea aedificabit; qui Salomon rex tantam sapientiam tantamque prudentiam habuisse legitur ut in ejus dictis nullus sit qui reprehendat usque ad unum iota: rectus fuit in judicio, sapiens in eloquio, omnesque motus suos totos regales habuit.
 
 
-[0653D] {#pl.87.0653d}
+[653D] {#pl.87.653d}
 Isti reges supradicti semper prophetae Domini quod eis denuntiaverunt, intento sensu audierunt. Quamobrem, gloriosissime domine, modo oportet te ut et sacerdotes audias, et consiliarios seniores diligas, simulque et illum qui post te palatium tuum 1 regit, et ad eorum doctrinam quam tibi indicant vigilanter attendas, quia vulgari sermone ita dicitur: Qui cum pluribus consiliatur, solus non peccat. Dignum est etiam ut personarum maturam aetatem et consilium habentium non surdus auditor fias, sed claro moderamine ipsos audias; juvenum quidem, qui tibi proximi assistunt, cauto ordine eorum verba recipe, quia per juvenum consilia saepe casus evenit, et in senioribus eloquii stabilis dignitas perdurat. Salomon quidem quando regnum accepit atque in eo unctus fuit, evigilavit mane et ita oravit in templo Domini dicens: Domine Deus, tu me servum tuum regnare fecisti, ego autem sum perparvus, et ignorans egressum et introitum meum, et servus tuus in medio populi est quem elegisti infiniti qui numerari et supputari non potest prae multitudine. Dabis ergo servo tuo cor docibile, ut judicare possit populum tuum et discernere inter malum et bonum. Instrue me, Domine, viam rectam in qua ambulem, et da mihi sapientiam atque intellectum in omnibus sensibus meis, ut armis fidei circumdatus in omni intelligentia et monitione circa me tuae protectionis auxilium habeam. Et cum haec orasset, exaudita est oratio ejus, et locutus estangelus Domini ad eum dicens: Quia non petisti aurum, nec argentum, neque divitias aut animas inimicorum tuorum, ideoque quod postulasti dabit tibi Dominus, hoc est sapientiam et intellectum.
 
 
-[0654D] {#pl.87.0654d}
+[654D] {#pl.87.654d}
 Ergo si tu, domine, bona postulas a Domino, et si fueris mensuratus in verbis, firmus in dictis, foederator in animo, in charitate locuples, in bonitate subtilis, in salutatione receptaculum habens, in dispensatione sensatus, in judicio rectus, in vindicta pius, in pauperibus misericors, Dominus augebit annos tuos longaevos, sicut fecit antecessoribus tuis regibus, qui in hoc saeculo nobiliter regnaverunt. Tu quidem, domine, si in ista juvenili aetate perfectus fueris, omnes gentes tibi adversantes de tuo recto et justo regimine pavebunt, omnes fideles tui tecum gaudebunt, universi te timebunt, et audient et diligent, cuncti gratias agent divino rectori Domino nostro Jesu Christo eo quod talem super se meruerunt habere regem. Cum inter ipsos in consilium veneris, semper sereno vultu eorum verbis aurem praebe; sollicitus considera quomodo singuli circa te loquantur, pro stabilitate patriae, pro causis emendandis, pro tua salute, pro iis quae ordinanda et tractanda sunt in regio palatio. Omnia haec oculi tui instanter inspiciant, et aures tuae prudenter audiant. Quoties vero veneris inter illos, sic sis sollicitus quasi puer qui sapienter vult discere litteras; tantaque prudentia tua inter ipsos appareat, ut eis loquentibus, tu non sis discipulus, sed magister; ubi autem videris sapientem hominem, peculiariter eum recipe, et fabulas diversas cum illo habeas. quia sicut scriptum est: Si arguas sapientem, diligit te; et si irrideas derisorem qui non intelligit, injuria est te audire. Et item dicit: Qui cum sapientibus graditur, sapiens erit quando locutus fuerit. Jocularis quis curiales sermones habet ad loquendum? ne libenter eum audias. Et quando tu cum sapientibus locutus fueris, aut cum tuis ministerialibus bonas fabulas habueris, joculares taceant, quia plus te oportet recondere sapientiam in cubiculo cordis tui, quam fatuos et stultos sermones loquentes audire; quia ubi sapientia vera habitat, Dominus ibidem mansionem facit.
 
 
-[0655C] {#pl.87.0655c}
+[655C] {#pl.87.655c}
 2 Lotharius atavus tuus tres filios habuit, Hildebertum, Clodoveum, et Clodomirum. In Hildeberto quidem tanta sapientia et patientia fuit, ut non solum seniores, sed etiam et juniores, paterno affectu diligeret; et quicunque adhuc ex ipsis ejus memorant nomen, extensis manibus tam sacerdotes quam et laici ejus spiritum commendant, eo quod ipse locis sanctorum seu fidelibus suis semper largus fuerit in dandis muneribus. Clotarius autem senior habens quinque filios, ex cujus stirpe tu procedis, fortis fuit in eloquio, acquisitor patriae, nutritor fidelium. Hoc autem inter reliqua satis dulce est commemorari de eodem avo tuo Clotario, quia tanta fuit ejus benignitas secundum Dominum, ut non solum justus videretur esse in operibus, sed quasi sacerdos in hoc saeculo conversatus est: ille rexit Francos, aedificavit ecclesias. Ergo tu, dulcissime domine, quia parentes tui tam grandem habuerunt intelligentiam atque doctrinam, sic age per singula quomodo regem decet: non in levitate sis positus, non iracundia animo tuo dominetur, quia sic dicit Apostolus: Ira enim viri justitiam Dei non operatur. Non ebriosis conjungaris, quoniam scriptum est de eis: Ebriosi regnum Dei non possidebunt. Attende diligenter, ut non inordinate alicui reddas responsum, sed in tua loquela sis eruditus et verax, quia ita sapiens Salomon ait: Eruditus in verbis reperiet bona. Quando tibi aliquis aut pro tua utilitate aut pro sua necessitate aliquid suggerit, non in animo tuo contra ipsum maligne aliquid aut superbe teneas, sed sic moderate et honeste age sicut decet regem, et Scriptura docet: Sol non occidat super iracundiam vestram: sed si aliquid contigerit unde ira commotus fueris, cito animus recipiat pacem, quia Dominus, sicut legitur in Scripturis, super patientem animum verbum promissionis suae dignatur largiri.
 
 
-[0656A] {#pl.87.0656a}
+[656A] {#pl.87.656a}
 Quod vero, gloriosissime domine, 3 rusticitas mea vobis scribere praesumit, regalis industria hoc mente devota pertractet, et intento animo a Deo petat auxilium, qui dat omnibus in fide postulantibus affluenter, sicut scriptum est, et non improperat. Et cum his hujusmodi te officiis regiae pietati congruentibus exercere studueris, rex esse perfectus poteris, simulque et gloria Domini de coelo super te veniet, ut sermo Davidicus jure impleatur in te, quatenus in virtute Domini laeteris, o rex, et super salutare ejus exsultes vehementer Desiderium animae tuae tribuet tibi Dominus, voluntates labiorum tuorum non fraudabit. Aequitate directa sit gloria tua in salutare ejus; gloriam et magnum decorem imponat super te; illuminet te Dominus, et impleat omnes rectas petitiones cordis tui, et consilium tuum in bonis actibus confirmet, ut pro te dicant cuncti Christiani: Domine, salvum fac hunc regem nostrum, et exaudi nos in die qua invocaverimus te. Si speraveris in Domino et feceris bonitatem, coram illo, pasceris in divitiis ejus. Revela Domino interiora cordis tui, et spera in eum, et ipse faciet, et deducet quasi lumen justitiam tuam, et judicium tuum lucere faciet sicut meridiem. Ergo tu subditus sis semper Domino, et obsecra eum, ut dono gratiae suae vitam tuam gubernet et disponat; quia si hoc non feceris, nihil erit utile, quod sic testatur Scriptura: Qui inique agunt, exterminabuntur; qui vero exspectant Dominum, ipsi in haereditatem possidebunt regnum. Ergo tu exspecta Dominum, ut ipse custodiat viam tuam, ut et tu cum pace inhabites terram. Custodi autem veritatem, et vide aequitatem, quia salus est justorum a Domino, et ipse protector est eorum in tempore tribulationis. Adjuvabit eos Dominus, et liberabit eos, et salvos faciet eos, et eruet eos a peccatis eorum. Ostendet Dominus misericordiam suam timentibus se; sicut tibi faciet, si fueris pius et misericors et timens Deum, consolator pauperum, quia sic in psalmo dicitur: Beatus qui intelligit super egenum et pauperem; in die mala liberabit eum Dominus. Dominus conservet eum, et vivificet eum, et beatum faciat eum. Et illi viri beati sunt, qui in hoc principio regni tui, quod modernis temporibus, Domino donante, regis, bona gerunt, recta prosequuntur, atque justitiam faciunt, quia si in istis meditantur, et tibi vivendi solatium praestant, et insuper mercedem futuram in cunctis sibi acquirunt quod longe lateque tam in tuo regno quam et in longinquis patriis magnam esse nobilitatem personarum in palatio gaudebunt, ubi veritas non abnegatur, sed justitia pronuntiatur, ut, abstersa mundana cupiditate, aequitatis radiante lumine, sic justitia procedat, ut cum laude clarificetur Dominus, justoque judicio in cauto palatio judicato laetificentur, et exsultent pauperes, viduae defensionem habeant, orphani tutelam suscipiant.
 
 
-[0657A] {#pl.87.0657a}
+[657A] {#pl.87.657a}
 Semper, o rex Francorum illuster, dulcissime fili, time Deum, ama illum, semper tibi praesentem; et quamvis invisibilem humanis oculis credas, tamen devotus adora eum; et quantum ipse tibi de die in diem plus honoris dederit, tanto amplius illum dilige, et roga eum quotidie satis humiliter, ut det tibi sapientiam gubernandi regnum, quod ab ipso accepisti; et quandiu illi placuerit quod regnes, semper ei placere desideres; quia omne donum bonum desursum est descendens a Patre luminum; quoniam non potest homo accipere quidquam, nisi ei datum fuerit de coelo. Ideo enim hominibus dantur dona a Domino ac potestates, ut Auctori gratiae referantur. Ministrum te Dei esse scias ad hoc constitutum ab ipso, ut quicunque bona faciunt, te habeant misericordem adjutorem, vindicem fortem te cognoscant hi qui faciunt mala, ut antequam faciant, te timeant. Pleno cordis timore cogita sollicite qualiter in omni vita tua a Deo guberneris, ut diu et feliciter tu alios regas. Ante omnia et post omnia cave pravorum consilia, et personarum acceptiones. Sine bonorum consilio nihil facias, sed unicuique suus honor servetur. Unumquemque sua fides commendet. Vide ne ames eum quem Deus odit, id est, qui ejus contemnit praecepta, neque eum odias quem Deus diligit, hoc est, qui ejus mandata custodit. Noli diligere adulatorem, sed ama eum qui tibi dicet veritatem. Honora sacerdotes; magnifica Deum timentes; veritatem ama et sequere; clamores populi moderate compesce; judices pravos corripe viriliter. Sic te, Domino adjuvante, tempera in omnibus, ut qui mali sunt in omni gradu regalem timeant auctoritatem, legem, et rationem; boni vero ament fidem et misericordiam; singuli judicent justum judicium. Tu vero conserva unius tori castitatem. Sapientium dicta prudenter interroga; nec te pudeat interrogare quod nescis, nec praescire coneris quod ignoras, ne forte per vanam gloriam offendas gloriam Dei; multum enim talis homo displicet Deo. Purum sensum habe per singula; stabilis sit sermo tuus; considera eum antequam definias, et postquam finieris, non mutes eum; si tamen non malus sit aut noxius, non decet regem mutabilem esse; scias vero quod nullus potest esse fidelis regi cujus sermo non stat. Cave calcare ova aspidum nuda planta; recordare praeterita, et cogita futura. Intellige quod scriptum est: Divitiae si affluant, nolite cor apponere. Cogita diem novissimum, ut non pecces per securitatem. Sapientior est qui inantea praeparat, quam qui retro relinquit. Nutri nunc reliquias Francorum, hoc est filios eorum paterno potius affectu quam crudeli imperio.
 
 
-[0658B] {#pl.87.0658b}
+[658B] {#pl.87.658b}
 Haec autem paucissima verba supra vires meas scripsi coactus amore tuo et Francorum omnium. Scias quia si ista super scripta sub tuo regimine gesta fuerint, ille vitae tuae et regni tui dignabitur augere spatia, qui ter quinos annos Ezechiae regi superaddens concessit ad vitam. Salutem humiliter a Domino perpetuam tibi et omnibus tuis dandam imploro, o dulcissime rex.
 
 
-[87] {#pl.87.87}
+[87] {#pl.87.87.2}
 Clodovei II intelligo majorem domus Erchoaldum, virum strenuum atque sapientem, uti eum appellat Fredegarius, apud Cointium, annal. Franc. t. III, p. 383 Clodovei II Pater Dagobertus, avus Clotarius II, proavus Chilpericus, atavus (seu abavus, nam vocabulum promiscue interdum ponitur a Latinis) Lotharius I. Rusticitatem ad styli simplicitatem refero, non ad personae humilitatem.

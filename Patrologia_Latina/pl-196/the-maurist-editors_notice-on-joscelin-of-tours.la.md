@@ -1,17 +1,17 @@
 ---
-id: pl.196.6926
-sigla: pl.196.notice-on-joscelin-of-tours
+id: pl.196.6926.la
+work: pl.196.6926
 title: "Notice on Joscelin of Tours"
-work: "Notice on Joscelin of Tours"
 creator: "The Maurist Editors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 196"
+authority-type: father
+edition: "PL 196"
 columns: "196"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6926.xml)"
 status: current
-anchors: "sigla.reference — {#pl.196.colN}"
+anchors: "migne-column — {#pl.196.colN}"
 ---
 
 # Notice on Joscelin of Tours
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.196.colN}"
 **Author**: The Maurist Editors  
 **Series**: PL 196  
 **Columns**: 196  
-
 [196] {#pl.196.196}
 Notitia
 NOTITIA( Hist. litt. de la France, t. XIII, col. 582)

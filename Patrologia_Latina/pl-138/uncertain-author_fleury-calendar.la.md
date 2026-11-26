@@ -1,17 +1,17 @@
 ---
-id: pl.138.1405
-sigla: pl.138.fleury-calendar
+id: pl.138.1405.la
+work: pl.138.1405
 title: "Fleury Calendar"
-work: "Fleury Calendar"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 138"
+authority-type: father
+edition: "PL 138"
 columns: "138–1188D"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1405.xml)"
 status: current
-anchors: "sigla.reference — {#pl.138.colN}"
+anchors: "migne-column — {#pl.138.colN}"
 ---
 
 # Fleury Calendar
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.138.colN}"
 **Author**: Uncertain author  
 **Series**: PL 138  
 **Columns**: 138–1188D  
-
 [138] {#pl.138.138}
 Kalendarium Floriacense
 KALENDARIUM FLORIACENSE.(Apud Marten. Ampl. Collect., tom. VI, pag. 649.)

@@ -1,17 +1,17 @@
 ---
-id: pl.166.5907
-sigla: pl.166.excerpts-from-the-cartulary-of-the-church-of-grenoble
+id: pl.166.5907.la
+work: pl.166.5907
 title: "Excerpts from the cartulary of the Church of Grenoble"
-work: "Excerpts from the cartulary of the Church of Grenoble"
 creator: "Hugh of Grenoble"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 166"
+authority-type: father
+edition: "PL 166"
 columns: "166"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5907.xml)"
 status: current
-anchors: "sigla.reference — {#pl.166.colN}"
+anchors: "migne-column — {#pl.166.colN}"
 ---
 
 # Excerpts from the cartulary of the Church of Grenoble
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.166.colN}"
 **Author**: Hugh of Grenoble  
 **Series**: PL 166  
 **Columns**: 166  
-
 [166] {#pl.166.166}
 Excerpta e chartulario ecclesiae Gratianopolitanae
 EXCERPTA E CHARTULARIO ECCLESIAE GRATIANOPOLITANAE.(MABILLON, Opera posthuma, t. III, p. 358.)
@@ -72,5 +71,5 @@ Innotuit eodem tempore, divina nobis favente clementia, chartam illam quam in Au
 Finita tandem est controversia, diviso communi partium consensu in duas aequales partes pago Salmoriacensi, quarum una archiepiscopo Viennensi, altera Gratianopolitano episcopo cessit, quod Lugduni IV Kalendas Februarii factum est anno 1107, in praesentia multorum antistitum, confirmatumque est paulo post a Pascali II, cujus ea de re bulla ex chartario Gratianopolitano edita est post Theodori Poenitentiale tomo II, pag. 536 (Patrologiae t. CLXIII) .
 
 
-[166] {#pl.166.166}
+[166] {#pl.166.166.2}
 Sic in exemplo nostro.

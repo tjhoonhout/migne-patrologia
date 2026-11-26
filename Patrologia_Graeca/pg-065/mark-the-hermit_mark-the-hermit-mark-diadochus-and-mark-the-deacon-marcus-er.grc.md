@@ -1,17 +1,17 @@
 ---
-id: pg.065.1631
-sigla: pg.65.mark-the-hermit-mark-diadochus-and-mark-the-deacon-marcus-er
+id: pg.065.1631.grc
+work: pg.065.1631
 title: "Mark the Hermit, Mark Diadochus, and Mark the Deacon (Marcus Eremita, Marcus Diadochus, et Marcus Diaconus)"
-work: "Mark the Hermit, Mark Diadochus, and Mark the Deacon (Marcus Eremita, Marcus Diadochus, et Marcus Diaconus)"
 creator: "Mark the Hermit"
 language: grc
 original-language: yes
-authority-type: patristic
-volume: "PG 65"
+authority-type: father
+edition: "PG 65"
 columns: "893–907"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Graeca (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pg/1631.xml)"
 status: current
-anchors: "sigla.reference — {#pg.65.colN}"
+anchors: "migne-column — {#pg.65.colN}"
 ---
 
 # Mark the Hermit, Mark Diadochus, and Mark the Deacon (Marcus Eremita, Marcus Diadochus, et Marcus Diaconus)
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pg.65.colN}"
 **Author**: Mark the Hermit  
 **Series**: PG 65  
 **Columns**: 893–907  
-
 [893] {#pg.65.893}
 
 
@@ -100,7 +99,7 @@ anchors: "sigla.reference — {#pg.65.colN}"
 ### XVIII.
 
 ### ΙΗʹ.
-Σιδηρᾶ πύλη ἐπὶ τὴν πόλιν ἀπάγουσα, ἐστὶ  σκληρὰ καρδία. Τῷ δὲ κακοπαθοῦντι καὶ τεθλιμμένῳ αὐτομάτη ἀνοιχθήσεται, καθὼς καὶ τῷ μακαρίῳ Πέτρῳ.
+Σιδηρᾶ πύλη ἐπὶ τὴν πόλιν ἀπάγουσα, ἐστὶ σκληρὰ καρδία. Τῷ δὲ κακοπαθοῦντι καὶ τεθλιμμένῳ αὐτομάτη ἀνοιχθήσεται, καθὼς καὶ τῷ μακαρίῳ Πέτρῳ.
 
 ### XIX.
 
@@ -120,7 +119,7 @@ anchors: "sigla.reference — {#pg.65.colN}"
 ### XXII.
 
 ### ΚΒʹ.
-Οἴδαμεν δὲ πάλιν ἃ πεποίηκεν ἐπιλαθόμενος τοῦ Θεοῦ· καὶ οὐκ ἐπαύετο, ἕως ὁ Νάθαν αὐτὸν εἰς  μνήμην κατέστησεν.
+Οἴδαμεν δὲ πάλιν ἃ πεποίηκεν ἐπιλαθόμενος τοῦ Θεοῦ· καὶ οὐκ ἐπαύετο, ἕως ὁ Νάθαν αὐτὸν εἰς μνήμην κατέστησεν.
 
 ### XXIII.
 

@@ -1,17 +1,17 @@
 ---
-id: pl.134.6619
-sigla: pl.134.admonition-on-the-polyptych
+id: pl.134.6619.la
+work: pl.134.6619
 title: "Admonition on the Polyptych"
-work: "Admonition on the Polyptych"
 creator: "Angelo Mai"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 134"
+authority-type: father
+edition: "PL 134"
 columns: "134"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6619.xml)"
 status: current
-anchors: "sigla.reference — {#pl.134.colN}"
+anchors: "migne-column — {#pl.134.colN}"
 ---
 
 # Admonition on the Polyptych
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.134.colN}"
 **Author**: Angelo Mai  
 **Series**: PL 134  
 **Columns**: 134  
-
 [134] {#pl.134.134}
 Monitum
 IN OPUS SUBSEOUENS MAII MONITUM.

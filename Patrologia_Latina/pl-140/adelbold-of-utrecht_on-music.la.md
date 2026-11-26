@@ -1,17 +1,17 @@
 ---
-id: pl.140.65
-sigla: pl.140.on-music
+id: pl.140.65.la
+work: pl.140.65
 title: "On Music"
-work: "On Music"
 creator: "Adelbold of Utrecht"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 140"
+authority-type: father
+edition: "PL 140"
 columns: "140"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/65.xml)"
 status: current
-anchors: "sigla.reference — {#pl.140.colN}"
+anchors: "migne-column — {#pl.140.colN}"
 ---
 
 # On Music
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.140.colN}"
 **Author**: Adelbold of Utrecht  
 **Series**: PL 140  
 **Columns**: 140  
-
 [140] {#pl.140.140}
 De musica
 ADELBOLDI MUSICA.(D. Martinus Gerbertus, Scriptores ecclesiastici de musica, I, 303, ex cod. Tegernseensi saec. XI vel XII.)
@@ -123,5 +122,5 @@ Chromaticum vero tali ratione dividimus. Sumo differentiam hypates meson, et eju
 Restat enarmonion genus, cujus ad superius exemplar talis divisio est. Quoniam enim parhypate hypaton diatonos vel parhypate hypaton chromatice, quae VIII. DCC. LXX. VI. unitatibus insignita est, duobus tonis distat ab ea quae est hypate meson, eadem erit in genere enarmonion lychanos hypaton enarmonios, quae ab hypate meson duobus tonis integris differt. Restat igitur ex diatessaron consonantia semitonium, quod est inter lychanos hypaton enarmonios, et hypaten hypaton, id est inter VII. DCC. LXX. VI. et VIII. C. XC. II. hoc in duas dieses ita dividimus. Sumo differentiam ejus, quae est lychanos hypaton enarmonios, et hypates hypaton, id est VII. DCC. LXX. VI. et VIII. C. XC. II. ea est CCCC. XVI. hujus dimidiam sumo, sunt. CC. VIII. hanc adjicio VII. DCC. LXX. VI. fient VII. DCCCC. LXXX. IIII. quae sit D. parhypate hypaton enarmonios. Sunt igitur duae dieses, una quidem, quae est inter lychanos hypaton enarmonion, et parhypate hypaton enarmonion, id est inter VII. DCC. LXX. VI. et VII. DCCCC. LXXX. IIII. Altera vero, quae est inter parhypaten hypaton enarmonios, et hypaten hypaton, id est inter VII. DCCCC. LXXX. IIII. et VIII. C. XC. II. tonus vero ultimus inter proslambanomenon et hypaten hypaton, id est inter VIIII. CC. XVI. et VIII. C. XC. II. continetur. Divisum est igitur hypaton tetrachordum secundum tria genera diatonicum, chromaticum, enarmonium.
 
 
-[140] {#pl.140.140}
+[140] {#pl.140.140.2}
 Generatim in hac musica notasse sufficiat, numeros centenariis praepositos semper esse millenarios. Errorem hic esse commissum, ex eo patet, quod dimidium CC. LXXXVIII. sit C. XXXX. IIII. non vero, ut hic ponitur, C. XX. VIII. hinc juxta explicationem mox factam ita legendum. Aufero igitur de II. D. XC. II. id est, paranete hyperboleon diatonici generis II. CCC. IIII. id est nete hyperboleon, relinquuntur CC. LXXX. VIII. hos divido, erunt C. XXXX, IIII. eosdem II. D. XC. II. adiungo, fient II. DCC. XXX. VI. haec erit hyperboleon paranete chromatica. Ut ex superioribus patet, hic denuo error in calculum irrepsit. Legendum igitur: Sed quoniam nete diezeugmenon est III. LXX. II, paranete autem hyperboleon II. DCCCC. XVI. horum distantia erit C. LVI. horum sumo dimidiam partem, qui sunt LXXVIII, hos adjicio II. DCCCC. XVI. fient II. DCCCC. XC. IIII. haec erit, etc. Supplendum: ita enim factum est, ut duobus semitoniis adjungeretur semitonium minus, qui est etc. Ut sensus sit integer, hic denuo supplendum: summa est id pernoscendi facilitas, nam paranete hyperboleon ab nete hyperboleon duos tonos, etc. Quae est Mese, ad nete diezeugmenon obtinens rationem 3. Lege: ad mesen. Hic addendum videtur et alterum inter parhypate hypaton id est inter VII. DCC. LXX. VI. et VIII. C. XC. II. id est, hypate hypaton.

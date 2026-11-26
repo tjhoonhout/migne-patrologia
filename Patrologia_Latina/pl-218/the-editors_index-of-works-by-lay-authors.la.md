@@ -1,17 +1,17 @@
 ---
-id: pl.218.4145
-sigla: pl.218.index-of-works-by-lay-authors
+id: pl.218.4145.la
+work: pl.218.4145
 title: "Index of Works by Lay Authors"
-work: "Index of Works by Lay Authors"
 creator: "The Editors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 218"
+authority-type: father
+edition: "PL 218"
 columns: "218–1126"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4145.xml)"
 status: current
-anchors: "sigla.reference — {#pl.218.colN}"
+anchors: "migne-column — {#pl.218.colN}"
 ---
 
 # Index of Works by Lay Authors
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.218.colN}"
 **Author**: The Editors  
 **Series**: PL 218  
 **Columns**: 218–1126  
-
 [218] {#pl.218.218}
 Index operum auctorum laicorum
 XX. INDEX OMNIUM OPERUM ET OPUSCULORUM QUAE A LAICIS, TAM VIRIS QUAM MULIERIBUS, SCRIPTA, IN PATROLOGIAE LATINAE CURSU RECENSENTUR, ORDINE DISPOSITUS AUCTORUM ALPHABETICO.

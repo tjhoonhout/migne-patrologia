@@ -1,17 +1,17 @@
 ---
-id: pl.025.685
-sigla: pl.25.admonition-on-the-commentary-on-the-lamentations-of-jeremiah
+id: pl.025.685.la
+work: pl.025.685
 title: "Admonition on the Commentary on the Lamentations of Jeremiah"
-work: "Admonition on the Commentary on the Lamentations of Jeremiah"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 25"
+authority-type: father
+edition: "PL 25"
 columns: "25"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/685.xml)"
 status: current
-anchors: "sigla.reference — {#pl.25.colN}"
+anchors: "migne-column — {#pl.25.colN}"
 ---
 
 # Admonition on the Commentary on the Lamentations of Jeremiah
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.25.colN}"
 **Author**: Uncertain author  
 **Series**: PL 25  
 **Columns**: 25  
-
 [25] {#pl.25.25}
 Admonitio
 ADMONITIO IN TRACTATUM SEQUENTEM.

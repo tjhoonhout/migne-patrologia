@@ -1,17 +1,17 @@
 ---
-id: pl.069.1078
-sigla: pl.69.dissertation-on-the-monastic-life-of-cassiodorus
+id: pl.069.1078.la
+work: pl.069.1078
 title: "Dissertation on the Monastic Life of Cassiodorus"
-work: "Dissertation on the Monastic Life of Cassiodorus"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 69"
+authority-type: father
+edition: "PL 69"
 columns: "69"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1078.xml)"
 status: current
-anchors: "sigla.reference — {#pl.69.colN}"
+anchors: "migne-column — {#pl.69.colN}"
 ---
 
 # Dissertation on the Monastic Life of Cassiodorus
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.69.colN}"
 **Author**: Uncertain author  
 **Series**: PL 69  
 **Columns**: 69  
-
 [69] {#pl.69.69}
 Dissertatio de vita monastica Cassiodori
 DE M. AURELII CASSIODORI VITA MONASTICA DISSERTATIO.
@@ -28,11 +27,11 @@ Nemini profecto displicere debet genuinus ille pietatis ardor, et insita monacho
 ### ARGUMENTUM PRIMUM.
 
 
-[0483C] {#pl.69.0483c}
+[483C] {#pl.69.483c}
 ARGUMENTUM PRIMUM.
 
 
-[0483D] {#pl.69.0483d}
+[483D] {#pl.69.483d}
 Ut argumentum hoc, quod liti dirimendae primum occurrit, votis succedat, quaedam sunt praemittenda, ex quibus velut a conglobatis, ut inquiunt, lector persuasum habeat quod intendimus.
 Primo. Concedunt omnes, nec ipsi diffitentur heterodoxi, Cassiodorum aulae saecularis curas et dignitates pertaesum monasticen professum esse, et cucullum induisse ex allatis in ejus Vita parte II, § 13.
 Secundo. Hanc saeculi fugam, et monasticae professionis encoenium contigisse anno 538 aut sequenti, ut in ejusdem vitae parte prima, § 60, a nobis serio notatum.
@@ -40,179 +39,179 @@ Tertio. Vixisse Cassiodorum ad annum 575, ut habet communis chronologia, quam se
 Quarto. Nec minus certum est B. Benedictum anno 529 Cassinum migrasse, et in illius montis vertice suam sedem fixisse, et ibidem coelo maturum obiisse anno 543, ex nobiliori epocha.
 
 
-[0484A] {#pl.69.0484a}
+[484A] {#pl.69.484a}
 Quinto. Ea fuit sanctissimi patriarchae vitae fama, ea miraculorum gloria, is regulae genius et character, ea demum in ejus discipulis observantiae regularis disciplina, ut sibi nomen apud omnes celeberrimum fecerit; nec in Italia solum, cui toti multus inclaruit; sed in Sicilia, Galliis, Hispaniis caeterisque nobilioribus Europae partibus, dum in terris degeret, mirandum se praebuit aut stupendum.
 
 
-[0484B] {#pl.69.0484b}
+[484B] {#pl.69.484b}
 Sexto. Regulam suam, ipse dum adhuc viveret legislator, promulgaverat, eamque Siculis per Placidum, per Maurum petentibus Gallis observandam tradiderat.
 Septimo. Notandus famosissimus ille locus epistolae abbatis monasterii de Fundis ad Simplicium Cassinatem (Chron. Cassin. pag. 355) , qui tertius a B. Benedicto coenobium rexit ejusque discipulus fuit: unde colligunt omnes qui soli student veritati quod circa annum quingentesimum et sexagesimum Regula sancti Benedicti non solum omnibus Italiae provinciis innotuerat, sed etiam singulis earum monasteriis imperabat: Hinc factum est, inquit abbas Fundanus, ut jam omnia monasteria Campaniae, Valeriae, Tusciae, Liguriae, et aliarum provinciarum Italiae, certam et rectam regulam vivendi quam sanctissimus et Deo acceptissimus Benedictus magister tuus instituit, servare decreverint, ut juxta illam viventes, nec ad dexteram, nec ad sinistram declinare praesumant. Hujus auctoritatem epistolae nemo jure vocaverit in dubium, quam probavit doctissimus Lucas Holstenius bibliothecae Vaticanae praefectus, visis prius et serio discussis vetustissimis Musaei Cassinensis membranis (Chron. Cassin. pag. 356) , in quibus exstat illud venerandum antiquitatis monimentum: quam etiam commendant, et acerrime propugnant Hugo Menardus, Haeftenus in suis Disquisitionibus monasticis, Angelus a Nuce in suo Monast. Cassinensi, et quidam alii.
 
 
-[0484C] {#pl.69.0484c}
+[484C] {#pl.69.484c}
 Octavo. Juverit etiam advertisse, priusquam regula haec Benedictina publici juris fieret, singulos abbates peculiares ad libitum suis monasteriis leges fixisse, ut monet Cassianus Instit. 2, cap. 2: Tot propemodum typos et regulas vidimus usurpatus quot etiam monasteria cellasque conspeximus. Cui consentit citatus abbas de Fundis: experientia compertum est multorum rectorum mores varias vivendi formas in monasteriis peperisse.
 
 
-[0484D] {#pl.69.0484d}
+[484D] {#pl.69.484d}
 Vice coronidis atteximus Vivariense coenobium a Cassiodoro constructum fuisse prope Scylacium in Calabria, et regno Neapolitano, in quo suum etiam Cassinense monasterium erexerat D. Benedictus; cujus vita prope divina omnibus Italis notissima Senatorem nostrum sive apud Gothos fulgentem, sive apud Vivarienses absconditum, latere non potuit.
 Ex his omnibus sincere praemissis, et firmiter stante Fundani abbatis sententia, colligere liquet notissimum fuisse Cassiodoro S. Benedictum, audivisse vitam ejus sanctissimam et miracula, nec non et discipulorum pietatem atque sanctimoniam; maxime cum triginta et amplius annis celeberrimi legislatoris aetatem excesserit; non ignorasse quo ambitu, quo mentis ardore, et quibus studiis Regula illius passim efflagitata ad alias nationes transvolarit; nec fieri potuisse quin ea jam a tot monasteriis accepta in Senatoris manus devenerit, eamque legerit. Quam igitur aliam vivendi regulam sibi, et suis monachis delegisset vir quidem Christiane probus, sed hactenus claustri neophytus, et qui prima jaciebat monasticae perfectionis fundamenta, nisi Benedictinam, quam caeteris omnibus excellentiorem et praestantiorem esse tota fatebatur Italia, quamque omnes in monastica disciplina exercitatiores ultro amplexabantur? Num ergo aliis omnibus ad S. Benedicti Regulam currentibus, inquit ejus synchronus abbas Fundanus, ipsis etiam abbatibus in novam hanc Ecclesiae regularis matricem velut iterato introeuntibus et renascentibus, Cassiodorus solus haesisset in veterum coenobiorum ruderibus, ex disjectis et undequaque dispersis aliorum maceriis novam sibi molem excitaturus? Num aliis omnibus peculiares suas leges deserentibus, et Benedictinas amplectentibus, derelictam ab aliis viam aggressus fuisset vir prudentissimus. aut novam sibi paravisset vir modestissimus? Equidem non dubitaverim quin succensus ille candidae pietatis studio, monasticae perfectionis amantissimus, et fratrum profectui imprimis deditus, eam sibi et coenobitis suis proposuerit proficiendi methodum et normam, quae caeteris jam praevalebat; nec quispiam nisi plane divinans asserere queat, quod exauctoratis omnium Italiae monasteriorum peculiaribus legibus in gratiam Benedictinae, sola eam respuerit domus Vivariensis, nulli adhuc regulae addicta.
 
 
-[0485B] {#pl.69.0485b}
+[485B] {#pl.69.485b}
 Verum urgeamus acrius, si placet, majoremque, si fas est, huic argumento lucem afferamus. Cassiodoro monasticen professuro necessarium fuit tum abbatem, tum monachos eligere, sub quibus prima saltem tirocinia poneret vitae claustralis. Nec enim homo hujus disciplinae imperitus a magisterio studium aggrederetur humilitatis et obedientiae; superiorem ageret nondum novitius, et aliis verbo praeluceret nondum prima artis elementa doctus; nec minus a prudentia Senatoris quam a monachorum moribus fuisset alienum, e solis saecularibus novam statim institui congregationem, non permixtis saltem duobus aut tribus senioribus mystis, quorum exemplo et usu recens ille Vivariensium coetus erudiretur. Quem igitur abbatem, quos monachos accerseret, nisi Benedictinos statim obvios, probatos, et ab exteris etiam undequaque quaesitos? Stat igitur, Baronii pace dixerim, Cassiodorum, sicut caeteros Italiae coenobiarchas, Benedicto nomen dedisse; nec aliam Vivarienses monachos regulam amplexos quam Benedictinam.
 
 ### ARGUMENTUM II.
 
 
-[0485C] {#pl.69.0485c}
+[485C] {#pl.69.485c}
 ARGUMENTUM II.
 Desumitur illud ex eadem Regulae Benedictinae praxi, seu pari vivendi forma Vivariensibus ac monachis Benedictinis familiari, ex qua non obscure colligere licet eos diversis legibus non vixisse. Quod ut demonstretur, illud imprimis occurrit, quod Regulae primo cap. S. Benedictus duo tantum probans monachorum genera, coenobitarum et anachoretarum, primum instituendo praecipit, alterum exercitatis, et jam emeritae militiae veteranis consulit. At Magistri vestigiis sedulus inhaerens Cassiodorus, secretiores cellas in ambitu montis Castelli, qui muro monasterii cingebatur, distinxit; ut quibus impulsus Dei et consensus abbatis faveret, liceret bene instructis fraterna ex acie ad singularem pugnam eremi descendere. Praemissis enim in capp. 29 et 32 libri Divin. Litt. iis quae fortissimum coenobitarum disponunt genus, sic pro eremitis edicit: Habetis montis Castelli secreta suavia, ubi velut anachoritae, praestante Domino, feliciter esse possitis, etc. Quapropter aptum erit vobis eligere exercitatis jamque probatissimis, illud habitaculum, si prius in corde vestro praeparatus fuerit ascensus: quod sensu verboque tenus Benedictinum est effatum.
 
 
-[0485D] {#pl.69.0485d}
+[485D] {#pl.69.485d}
 2. Quoad horas prandii et coenae, quoad regularia, et alia severiora ab Ecclesia indicta jejunia, consentit pariter cum legislatore nostro Senator, ut perspicuum est ex collatione cap. 39 et 41. Regulae Bened. cum praefat. Cassiodori in Psalmos, et cum iis quae diximus in ejus vitae part. II, § 36.
 
 
-[0486A] {#pl.69.0486a}
+[486A] {#pl.69.486a}
 3. Par apud utrumque cura infirmorum, et de balneis in eorum subsidium construendis, pene verbis cohaerent: Balneorum usus, inquit Benedictus cap. 36 Reg., infirmis, quoties expedit, offeratur. Balnea quoque, inquit alter cap. 29 lib. de Div. Litt., congruenter aegris praeparata corporibus jussimus aedificari; nec minor utriusque providentia, quin potius idem statutum D. Benedicti cap. 36 Reg. et Cassiodori cap. 21 citati libri, ne a servitoribus negligantur aegrotantes.
 4. Idem apud eos hospitalitatis cultus.
 5. Mirabilem bibliothecam instruxerat Cassiodorus, ut monachi juxta D. Benedicti praeceptum acciperent omnes singulos codices de bibliotheca (Reg. S. Bened. cap. 60; Cass. lib. Div. Litt., cap. 28 et 32; Reg. S. Bened. cap. 48; Cass. lib. Div. Litt., cap. 8) .
 6. Et quod mireris monitum patris de candela jugiter ardente, sic integrum voluit filius obediens, ut perpetuae lampadis usum Vivariensibus adinvenerit ex cap. 30 libri Divin. litterarum (Reg. cap. 22) .
 
 
-[0486B] {#pl.69.0486b}
+[486B] {#pl.69.486b}
 7. Nec siluit Baronius ad annum 562 Cassiodorum sic suis cavisse ab omni saecularium conturbernio, ut quidquid ad vitae et pietatis commoda auxilio foret, ipso contineretur monasterio, et salva religione silentii, et otio contemplationis, cunctorum necessitatibus fratrum fieret satis. Quod exquisitae sapientiae digestum Benedictinae debet Regulae cap. 66, quae jubet monasterium sic construatur ut omnia necessaria, id est aqua, molendinum, hortus, pistrinum, vel artes diversae intra monasterium exerceantur, ut non sit necessitas monachis vagandi foras, quid omnino non expedit animabus eorum. Nec praetereundum ita religiose Cassiodorum huic mandato legislatoris obtemperasse, ut libros qui de medicina et re domestica, et alendarum avium, maxime columbarum cura disserunt propter infirmos, quibus solis sunt usui, a suis voluerit esse legendos.
 Verum hic forsan oppones non aliis sub legibus quam iis quarum modo mentio facta est, ut plurimum caeteros vixisse monachos, ut proinde certa non sit ex allatis ratio concludendi pro Benedictino Cassiodori monachatu. Damus id quidem lubentissin e Cassiodorum nonnulla ex praefatis statutis D. Benedicto cum omnibus monachis communia servasse; neque vero inde solummodo colligimus eum Benedictinis ascribi oportere: verum cum et communibus et propriis sancti legislatoris placitis Senatorem paruisse ostenderimus, ipsum a tota Regula ne vel latum quidem unguem deflexisse inferendum merito censemus. Adde quod ea quae communia diximus eodem sensu iisdemque pene ac Benedictus verbis sibi tribuerit Cassiodorus, ut amplius patebit ex argumento sequenti.
 
 ### ARGUMENTUM III.
 
 
-[0486C] {#pl.69.0486c}
+[486C] {#pl.69.486c}
 ARGUMENTUM III.
 Non solum ex iis quae Cassiodorus jam monachus egit nobis asserere licet ipsum Benedicto vel viventi, vel proxime defuncto nomen dedisse; sed quae ubique operum suorum ad Vivarienses passim scripsit, id certo demonstrant; videtur enim succincta sparsim in Benedictinam Regulam commentaria exarasse, quibus tacito legislatoris nomine ejus loquendi tropos usurpat. Pauca delibabimus ex multis, quibus lectori citra taedium fiat satis.
 
 
-[0486D] {#pl.69.0486d}
+[486D] {#pl.69.486d}
 Primum occurrit officii, seu operis divini dispositio, diu noctuque peragendi, quam adamussim Benedictinam, seu ad sexdecim integra Regulae capita Senatorem concinnasse, probant ea quae scripsit in praefatione Commentarii sui in Psalmos, et aliis in locis, ut etiam ostendimus in ejus vitae parte II, § 17.
 2. Horae canonicae dicuntur opus divinum, ut a Benedicto Reg. cap. 43, sic a Gassiodoro lib. Divin. Litt. cap. 30, etc.
 3. Eadem apud utrumque nomenclatura ea pars officii quam nos matutinos dicimus, vigiliae nocturnae nominatur (Reg. cap. 43; Cassiod. in psal. LXXVI) ; et ut ad eas tempestivus et facilis esset accessus, tinniensium horologiorum, et jugis luminis usu ingeniose providit Cassiodorus: Haec ergo procurata sunt, inquit cap. 30 lib. Divin. Litt., ut milites Christi certissimis signis admoniti, ad opus exercendum divinum quasi tubis clangentibus evocentur.
 
 
-[0487A] {#pl.69.0487a}
+[487A] {#pl.69.487a}
 4. Convenit inter eruditos nullum in Occidente aetate Benedicto superiorem in serie horarum canonicarum completorii meminisse, et illius usum et formam Occidentalibus monachis praescripsisse, cujus ritum sanctissimo Patri debet etiam Romana Ecclesia, ut probe scribunt Bellarminus, Francolinus, Hugo Menardus, cardinalis Bona, et alii ab eo citati cap. 10 de Divina Psalmodia. Igitur haud dubium quin Benedictinam Regulam secutus sit Senator, dum in prologo sui in Psalmos Commentarii, et in psalmo CXVIII, et maxime in conclusione psal. XC, completorios post omnes actus diei, noctis adventu jussit decantari.
 5. Similis utriusque in manuum laboribus monachis, ne otio torperent, praescribendis, similis in distribuendis unicuique secundum vires suas operibus cura et sollicitudo. Similibus ambo verbis inimicam animarum otiositatem et desidiam a claustris procul amandare contendunt (Reg. cap. 48; Cass. lib. Div. Litt. cap. 30. Reg. cap. 48; Cass. lib. Div. Litt. cap. 32) .
 
 
-[0487B] {#pl.69.0487b}
+[487B] {#pl.69.487b}
 6. Uterque pari veneratione Cassiani scripta coluit, suisque legenda proposuit. Sedeant omnes, inquit Benedictus Reg. cap. 42, et legal unus collationes Patrum, scriptas scilicet a Cassiano. Cassianum presbyterum, ait Cassiodorus lib. Div. Litt., cap. 29, sedulo legite, et libenter audite: id est forsan audite, dum sedentibus aliis, ut praecipit Benedictus, Cassiani collationes unus coram legeret.
 7. Cassiodorus Vivarienses obedientia prae caeteris virtutibus exerceri jussit, cujus ut religiosior esset observantia, eam ipsis pene verbis commendavit, quibus S. Benedictus ea, veluti tessera quadam, discipulos insigniri voluit (Reg. cap. 5; Cass. lib. Div. Litt. cap. 32) .
 
 
-[0487C] {#pl.69.0487c}
+[487C] {#pl.69.487c}
 8. Nec minus persuadent Benedictinum Vivariensium institutum tot peculiares Benedicto loquendi formulae, quibus sic studuit Cassiodorus ad suos scribens, ut pene in verba Magistri jurasse videatur: exemplo sit quod variis in locis lib. Divin. Litt. fratres suos vocet milites Christi, usu Regulae familiari (Cass. lib. Div. Litt., cap. 30) . Item, fitque illa scala Jacob, etc.; sed gradus iste humilitatis (In praefat. psal. CXIX) , etc. Unde scalam illam Jacob pro parte aliqua (Lib. Div. Litt., cap. 32) , etc., magnae remunerationis est praemium sine aliquo murmure praeceptis salutaribus obedire (In psal. LXX, v. 15) . Item: Quae vilius comparari possunt (In psal. CXXXVI, v. 11) ; Item, istae cogitationes, dum sunt parvulae percutiuntur in petram (Prolog. Reg. cap. 7, 5, 55) . Ex quibus et aliis passim obviis facilis est conjectura nullatenus Benedicti Regulam sic Cassiodoro ad manum fuisse, nisi ex illius usu et diutina lectione quam in congregatione saepius iterandam praecipit illa cap. 66.
 
 
-[0487D] {#pl.69.0487d}
+[487D] {#pl.69.487d}
 Idem nec inepte quidem probari potest ex hac Senatoris sententia, sic ad suos scribentis cap. 32 lib. Div. Litt., Tam regulas Patrum quam proprii praeceptoris jussa servate. Per regulas quippe Patrum Benedictinam intelligi opinantur nec pauci, nec ignobiles viri, rati SS. legislatorem Benedictum modestiae causa suum nomen genuino fetui suppressisse, et Patrum nomine, quorum placitis multus adhaesit, posteritati nuncupasse. Vide Hugonem Menardum lib. de Orig. ordinis sancti Benedicti, Haeftenum in Disquisit. monast., et plures alios ideo ita sentientes; quia, ut recte notat S. Benedictus abbas Anianae in praefatione Concordiae regularum, certum est B. Benedictum suam a caeteris regulam assumpsisse. Et ut in vita S. Martini de Vertano legitur: Quam regulam, S. Benedicti, priorum Patrum decretis institutam a transalpinis regionibus ferunt ab ipso delatam. Superflui esset laboris plura in hanc rem congerere; non enim diffiteri possunt eruditi regulam hanc ipso etiam vivente legislatore sic inscriptam, et a coaetaneis auctoribus eo sub titulo laudatam; eam enim Gregorius inter magnos B. Benedicti discipulos maximus simpliciter et absolute vocat. Regulam monachorum in lib. II Dialogorum. Sic etiam in antiquissimis chartis, pontificum decretis, diplomatibus regum, et conciliis citatur 1 , ubi Lex Monachorum, Regula sancta, Regula Patrum, Norma Patrum, nihil aliud sunt, nisi ipsa Regula Benedicti, quam ex melioribus et exquisitis Patrum sententiis confectam advertens Cassiodorus, non male Regulas Patrum more caeterorum appellavit.
 
 
-[0488A] {#pl.69.0488a}
+[488A] {#pl.69.488a}
 Quod si pertinacius quidam reluctentur, et malint Senatorem ad omnes indiscriminatim et universim regulas antiquorum Patrum memoratis verbis intendisse, quem obsidem dabunt suae fidei, ut isthaec citra tanti viri injuriam posse asseri quis tuto credat? Nutaret certe, ne dicam penitus obrueretur Cassiodori prudentia sub tanta praeceptorum mole, si constaret virum discretione praecipuum tot importabilia onera suorum humeris alligasse, puta regulas Antonii, Pacomii, Macharii, Oresii, Basilii, Cassiani, et id genus plurium; quas quidem monachis indigitare utilissimum est, ad eas cogere nocivum; secus autem de Regula, quam ipse specialiter profiteris, a cujus imperiis totus pendeat monachus necesse est.
 
 
-[0488B] {#pl.69.0488b}
+[488B] {#pl.69.488b}
 Sed ut longius facessant, et funditus ruant adversariorum responsa, vel unum adhuc urgere liceat, quo citra scrupulum quilibet facile credat Cassiodorum per Regulas Patrum nullum alium Regularum codicem insinuasse, quam Benedictinum. Certum est quam toties suis commendavit observantiae regularis perfectionem eam esse. cujus usum vigere voluit in suo monasterio Vivariensi; certis enim legibus, certis usibus non vagis, non temere, aut perfunctorie conceptis stare debet familia regularis. Sed ex ejusdem Senatoris scriptis, dictatis, et a nobis superius recensitis, maximeque ex completorii totiusque officii divini dispositione constat Vivariensis monasterii usus alios non fuisse quam quos praescribit Regula S. Benedicti. Ad illas igitur observantias Benedictinae Regulae a se pridem propositas, ad illam, inquam, praxim cuique notam, in Italia universa receptam, suos hortatur Cassiodorus; quam ideo Regulas Patrum appellat, quod alio tunc temporis non vocaretur nomine, sciretque a legislatore compendiose in sua Regula redactum quidquid in immensa variaque veterum Patrum supellectili sparsum jacebat.
 
 ### ARGUMENTUM IV.
 
 
-[0488C] {#pl.69.0488c}
+[488C] {#pl.69.488c}
 ARGUMENTUM IV.
 Eruitur illud ex auctoritate scriptorum qui asserunt Cassiodorum S. Benedicti discipulum, et regulam ejus professum, quos antequam proferamus in medium, notandum haud sine admiratione altum apud veteres de viro in saeculo et in claustro vita et scriptis clarissimo silentium. Jurgantur pene posterioris aevi auctores cum Procopio, Jornande Ravennate, et ipso etiam Isidoro Hispalensi, qui aut vix, aut jejune nimis de Cassiodoro, et ejus vivendi ratione prolocuti sunt; quamvis ab ejus operibus non pauca mutuati fuerint. Verum vix ullus nobis videtur conquerendi locus, si de Benedictino Cassiodori monachatu, quem unicum inquirimus, sit sermo; non desunt enim qui sententiae nostrae aperte suffragentur, et tandiu synchronum testem citabimus, quandiu integra stabit et invicta superius allata abbatis Fundani auctoritas. Secundus testis accedet Gabriel Vuarri lib. III de Situ et antiquitate Calabriae, circa finem: Si tamen is, inquit Paulus Aemilius Santorius in Historia monasterii Carbonensis, pag. 14, libri auctor fuerit, licet nomine ejus in lucem prodierit; nam multi, et fortasse non insulse Guillelmi cardinalis Sirleti praestantis doctrinae, et exucta studiorum disciplina celebris ingenio ascribunt. Is, inquam, auctor, quisquis tandem ille sit, qui antiquitates, seu res Calabriae et Scylacii, ubi situm Vivariense coenobium apprime noverat, sic de Senatore loquitur: Fuit Cassiodorus in saecularibus disciplinis omnium suo saeculo facile eruditissimus; sed, saeculi honoribus contemptis, divi Benedicti monachus factus, divinarum Scripturarum scientia atque etiam sanctitate effulsit. Non aliter doctissimus Espencaeus lib. III suarum Digressionum, pag. 345, ubi de cancellariis erudite disserit. Similia profert Hieronymus Faber I parte Historiae urbis Ravennat., pag. 1370, in qua praeter alia commemorat Cassiodorum gloriae saecularis fastidio nuntium mundo remisisse, et in schola S. Benedicti altius meruisse; exstructo suis sumptibus et magnificentius aucto Vivariensi monasterio. Non absimilia legimus apud Hieronymum Platum lib. II, cap. 32, de Bono Statu religionis. Et apud Sanderum in sua Bibliotheca ms. Belgica, vetus codex S. Amandi in Flandria, ab ipso Sandero lectus, ut ipse testatur, haec habet in titulo: Magni Aurelii Cassiodori Senatoris, et postea monachi Benedictini, liber de Anima, et de ejus Divinarum Litterarum institutione liber primus tantum.
 
 
-[0489B] {#pl.69.0489b}
+[489B] {#pl.69.489b}
 Claudent agmen qui praeire debuerant ipsi rerum Benedictinarum ex professo tractatores, qui Senatorem nostrum suo ordini ascribendum unanimi consensu asseverant, multisque argumentis demonstrare contendunt. Ita Trithemius lib. II et III de Viris illustribus ord. S. Benedicti; Arnoldus Wion lib. V de Ligno vitae, cap. 5; Antonius Yepezius abbas Vallisoletanus tom. I Chron.; Stengelius, Bucelinus in Menologio et in Annalib. Benedictinis, et alii quos citant.
 At forte suspecta fuerit Baronianis domesticorum scriptorum auctoritas: imo vero iis ut pote oculatis testibus, et veritatem e fecundo bibliothecarum nostrarum sinu eruentibus major adhibenda fides quam extraneis, quibus nec ordinis Benedictini patuere scrinia, nec mss. supellex propemodum immensa. Nec ullus quidem sanae mentis caeca umbratilis cujusdam gloriae ordinis sui libidine abreptos censuerit, tam curiosos hujusce rei discussores, et integerrimos opinionis suae ob argumenta non contemnenda propugnatores. Quid plura? eorum qui Baronium aetate praecesserunt nemini dubia fuit unquam Benedictina Cassiodori professio, quem si qui monachum simpliciter et sine addito, ut aiunt, aliquando vocavere, sicuti Paulus Diaconus, Honorius Augustodunensis, Sigibertus, Ordericus Vitalis, Robertus de Monte, abbas Urspergensis, Otho Frisingensis, Gesnerus, Sixtus Senensis, et alii quamplurimi, eum hoc nomine Benedictinum fuisse significaverunt, vel quod nullus eorum aevo praeter Benedicti discipulos monachi gloriaretur appellatione, vel quod non alio charactere tot viros illustres, quos ordini nostro nemo invidet, suis in scriptis insigniverint. Eodem plane sensu antiquioribus mss. codicibus Cassiodori in Psalmos titulus hic praefigitur, Cassiodori jam Domino praestante Conversi Expositio, etc. Quid enim aliud, quaeso, innuit Conversi vocabulum, nisi Benedictinam Regulam professum monachum jam adultae, vel provectae aetatis, et chori muniis addictum; sicut Nutriti nomen nondum, aut vix puberem voto potius parentum quam suo sancti Benedicti cucullum induentem. Id enim aperte colligitur ex Gregorio Magno lib. II Dialog., capp. 17 et 18 et alibi. D. Lanfranco in Decretis pro ordine S. Benedicti, cap. 1, sect. 4. Imprimis autem ex D. Anselmo capite 78 lib. de Similitudinibus, qui inscribitur: De Contentione inter monachos Nutritos et Conversos, apud quos omnes, et alios non paucos, idem est Conversus, qui monachus Benedictinus. Stet igitur ratum ac plane indubitatum suis semper alumnis a Benedictinorum ordine annumeratum Senatorem; donec huic eum tandem nostro saeculo eripere tentaverit eminentiss. cardinalis Baronius. At quo jure videamus.
 
 ### ARGUMENTUM BARONII, Et alia quaedam contra Benedictinum Cassiodori monachatum objicienda expenduntur.
 
 
-[0489D] {#pl.69.0489d}
+[489D] {#pl.69.489d}
 ARGUMENTUM BARONII, Et alia quaedam contra Benedictinum Cassiodori monachatum objicienda expenduntur.
 
 
-[0490A] {#pl.69.0490a}
+[490A] {#pl.69.490a}
 Certum est ex superioribus momentis nulla veterum auctoritate ex albo Benedictinorum expunctum a Baronio Cassiodorum. Quibus ergo putas argumentis fretus doctissimus annalista, tot a nobis hactenus allatis auctoritatibus, tot adductis rationibus contradixit? Nullo sane, nisi unico, eoque, ut aiunt, negativo. Illius vim, si quam habet, non tantum non minuemus, sed eam majoribus conjecturis augebimus in gratiam eminentissimi cardinalis; et ne quid candori desit, non silebimus ea ad quae forsan ipse non advertit, et quibus opinioni suae utcunque blandiri potuisset. Sed ante omnia juvat eum ore proprio loquentem audire; sic igitur ille, ad ann. 494: Sed quid insuper Cassiodorum pro animi arbitrio sub ejusdem S. Benedicti regulis monachum referunt, cum agens ipse de monachis a se collectis in Comment. de Divinis Lection. cap. 29 et 32, nec ullam quidem, cum in eo argumento versatur, S. Benedicti vel regularum ipsius habuerit mentionem; quae certe ante omnia ipsis monachis ante oculos ponendae erant? Haec omnia, nec plura profert Baronius ut Senatorem coetui Benedictinorum immerito ascriptum ostendat. Siluit de Benedicto capp. illis 29 et 32 abbas Vivariensis, inquit summus Annalium scriptor, ubi nulla major eum laudandi, et regulas ejus allegandi sese praebebat occasio; non potuit igitur in ejus ordinem convolasse. Sed potuit, reponent alii in aliis libris, quos hactenus latere vel periisse certius constat, tanti Patris et ejus Regulae meminisse. Quid tum etiam si Baronio objiciamus alium cardinalem, non mediocris litteraturae virum, ipsum item bibliothecarium S. Romanae Ecclesiae, Guillelmum Sirletum doctrinae fama et auctorum sui saeculi testimonio celebrem, qui in Historia Calabriae Cassiodorum Benedictinis accenset?
 
 
-[0490B] {#pl.69.0490b}
+[490B] {#pl.69.490b}
 Sed ut argumentum negativum vim obtinet nonnunquam, si suis libretur momentis, placet rationi Baronii nihil luminis denegare, et investigare quid tandem illud sit, quo praevio deflectere potuerit a via communi et aliorum consensu. Si Cassiodorus, inquit, S. Benedicti Regulam vovisset, illius procul dubio meminisset in citatis supra capp. 29 et 32. Illud benevole concedendum, si tunc nulla potuit suppetere excusatio silentii; puta quod cum ea scriberet, jam usitatissima esset Vivariensibus illius Regulae observatio: ut proinde nulla fuerit ratio Senatori ad illius praxim adhortandi; sed illud unicum sibi superesse censuit, ut exemplo S. patriarchae emendicatis ex aliorum Patrum lectione subsidiis, suos instigaret ad perfectionis evangelicae culmen. Non dubium certe quin Benedictina Regula legeretur quam frequentissime, ut illa praescribit, in quotidianis monachorum synaxibus, omnium manibus tereretur, et ab ipsis etiam ordinis incunabulis, ut ferunt vetustissimae nostrae membranae, memoriter addisceretur. Quis igitur, amabo, post haec Cassiodoro locus, aut quae necessitas ad lectionem illius Regulae monachos invitandi, cogendi, trahendi? Siluit, inquam, Benedictum, qui privatim et coram jugiter audiebatur in coenobio Vivariensi, et alios solum coenobiticae palaestrae magistros et Patres indigitavit, ne quid opis et adminiculi deesset iis quorum profectui nunquam non sedulus invigilabat.
 
 
-[0490D] {#pl.69.0490d}
+[490D] {#pl.69.490d}
 Age vero non minus incommoda videtur ipsi Baronio ejus argumentatio, et in ipsum retorquenda, qui consentit Senatorem monachum fuisse, et coenobitas certae regulae sese subdidisse, priusquam in Benedictinam omnes convenirent. Ita enim ille: Si Cassiodorus fuisset monachus S. Benedicti, ejus meminisset, aut saltem Regulae quam promulgavit; et quidem capp. illis 29 et 32. Sed non meminit: igitur, etc. Sic retorquemus: Si Cassiodorus fuisset monachus, eo loci meminisset regulae cui se addixerat, et quam Vivarienses sequebantur. Sed non meminit. Igitur non fuit monachus. Atqui ipsam monasticen professum esse scribit Baronius. Igitur non usquequaque certa fides argumenti negativi; et eam utrobique periclitari aequus censeat annalista. Non facilis quidem doctissimo cardinali hujus nodi solutio; vel enim respondebit, nihil curae et necessitatis fuisse Cassiodoro capitibus illis ullius regulae meminisse, et sic convenimus: vel ibi sat superque suis insinuasse quam ipse regulam sectaretur. At hoc si ita esset, disertis verbis exprimere debuisset Baronius, quae illa Vivariensium norma; et ex ejus observatione non abnutivo quidem argumento, sed positivo conficere Benedictinum non obtinuisse ut communem et usualem, si dicere fas est, Cassiodorensis monasterii canonem. Non minus enim lusisset syllogismo suo negativo, et dialectico cavillo, quam qui probaturus sanctum Bonaventuram Benedictinum non fuisse, hoc solum nobis objiceret enthymema: Nulla apud eum Regulae S. Benedicti mentio, ubi tamen commoda citatio videretur. Igitur certum illam amplexum non esse. Sed rem acu tetigisset hoc meliori effato: Regula Francisci alia est a Regula Benedicti: primam servavit Bonaventura; non igitur alteram. Sic certe indicare debuit Baronius quam regulam Cassiodorus sequeretur, siquidem ipsi constet, quod de illa disseruerit citatis capitibus 29 aut 32. Sed non potuit: unde recurrit primum allatae responsionis membrum, nihil scilicet eo loci Senatorem movisse, ut de S. Benedicti Regula nominatim ageret, quod iterum paucis demonstramus.
 
 
-[0491B] {#pl.69.0491b}
+[491B] {#pl.69.491b}
 Illud unum videtur intendisse Cassiodorus toto in libro de Divinis Litteris, ut ad studium sacrae Scripturae coenobitas suos instrueret. Hinc ostendit quibus potissimum libris legendis et addiscendis impensius incumberent. Deinde circa medium capitis 28 provide monet, ut si quibus grave fuerit aut invium penitus studium illud Scripturae sacrae, hortis excolendis, serendis arboribus, aut alendis piscibus sese dedant, non inutili quidem opera, sed fratribus, hospitibus et infirmis profutura. His porro monitis absolvitur caput 28. Toto vero capite 29 primum de facultatibus monasterii Vivariensis non parce disserit, et quae ad necessaria et commoda vitae multus contulerit, prudens recenset. Tum suos hortatur ut caducis et terrenis omnibus valere jussis, coelestia serio meditentur. Eaque ut animo prosequantur alacriori ducem indigitat Cassianum, quem pari encomio extulerat etiam S. Benedictus. Tertio legislatoris ejusdem insistens vestigiis, ejus licet suppresso nomine, cellarum mentionem facit, quas exstrui jusserat iis quibus post exhaustos coenobiticae vitae labores sacrum jam eremi otium arrideret. Verum quid iis in omnibus necesse habuit Cassiodorus commendare sancti Benedicti Regulam, iis praesertim monachis, quos, pace Baronii dixerim, saltem hic supponimus Benedictinos; quippe ne res ipsa quidem quam prosequebatur illud exigebat, aut ipse monachorum fervor, quibus nihil tum erat antiquius quam Regulae, omnium votis expetitae, omnium linguis celebratae, praeceptis strictius inhaerere? Quis enim dixerit quod quoties superior aut abbas verba facit ad suos de studiis, de labore, vel aliis regularibus exercitiis, toties regulam eis familiarem, usuque notissimam in memoriam cogatur revocare? Quasi vero tot abbates sanctissimi, quos in D. Benedicti ordine meruisse certissime constat, inter Benedictinos censendi non sint, quia in aliqua ad suos paraenesi nullam de Benedicto ejusque Regula fecere mentionem. Fateor equidem, si coenobium regularis observantiae patiatur aliquid detrimenti, nullum tunc aut impendentibus aut grassantibus jam malis praesentius fore remedium, quam ipsius Regulae memoriam, in cujus verba publico sacramento sit juratum. Sed rebus integris, et dum illibatus, ut in Senatoris nostri monasterio, perseverat disciplinae vigor, supervacanea profecto est, ne dicam molesta, iterata fere singulis momentis ad regulae observationem adhortatio. Certe cum Vivariensibus legislatoris sui legibus jam addictissimis alios monasticae perfectionis duces proponeret Cassiodorus, eorumque sensa depromeret; dum reconditos tam in sacris litteris quam in Patribus orthodoxis divinae sapientiae fontes reseraret, licet ibi eorum regulam siluerit, jure tamen merito et illis, et officio suo facere plusquam satis sibi videbatur.
 
 
-[0492A] {#pl.69.0492a}
+[492A] {#pl.69.492a}
 Iniquius objicitur a Baronio caput 32, nec enim probat cur in eo plura quam in superiori capite 29 de S. Benedicto ejusque institutis verba facere debuerit Cassiodorus; et quae de priori capite 29 diximus, illius in posteriori silentium facile apud omnes excusarent. Neque tamen S. Benedicti Regulam ibi a Senatore praetermissam statim concessero, cum nec levis sit, nec improbabilis superior conjectura, qua cuncti opinari liceat Cassiodorum sui praeceptoris Benedicti non obscure meminisse, vel primis illius capitis verbis, cum ait: Tam regulas Patrum, quam praeceptoris proprii jussa servate. Non enim audiendus esset is qui grammaticae magis quam rationi serviens regularum nomine non unam, sed plures intelligi contenderet; nam Baronius ipse, dum disputat de eadem Regula, non semel eam regularum vocibus appellat.
 
 
-[0492B] {#pl.69.0492b}
+[492B] {#pl.69.492b}
 Addimus denique quod unicum Baronianae opinionis fundamentum eam funditus evertat; illud enim quod unice nobis opponit, si verum est de Regula Benedictina Cassiodori in lib. de Div. Litt. silentium, clamat illam fuisse regulam coenobii Vivariensis. Quod hac ratiocinatione demonstramus: Notissima est Senatoris sollicitudo in conquirendis et undique comparandis libris, quibus fere ad miraculum crevit celeberrima Vivarii bibliotheca: non minus perspicuum quot votis, quot modis satageret, ut nihil suis deesset opis humanae, quo assidua piorum codicum lectione Deo sublimius inhaererent. Tertio supponimus ex praemissis ut indubitatum Regulam S. Benedicti suo merito, sua fama et celebritate Senatori commendatissimam fuisse. Qui igitur fieri posset ut vir suorum salutis cupidissimus, dum caetera vestigat longius, ambit sollicitius, emit impensius, pietatis et perfectionis monasticae subsidia, hanc unam Regulam neglexerit omnibus numeris absolutam, probatissimam singulis, vicinam tandem, ipsique notissimam? Hanc siluit; esto, sed quam Vivarii parietes altius personabant!
 
 ### SECUNDA OBJECTIO.
 
 
-[0492C] {#pl.69.0492c}
+[492C] {#pl.69.492c}
 SECUNDA OBJECTIO.
 Hanc et eas quae sequuntur a viro doctissimo multisque titulis a nobis colendo propositas objectiones subjicimus in gratiam cardinalis Baronii, ad quas forsan non advertit. Objicit igitur Cassiodorum S. Benedicti discipulum non fuisse, sed Cassiani, quod ejus scripta Vivariensibus suis sedulo commendaverit.
 Respondemus: 1o Aptam omnino non videri hanc consecutionem: Probavit Senator, et commendavit suis monachis scripta Cassiani; igitur regulam ejus, si quam evulgavit, amplexi sunt.
 2o Pari quis luderet enthymemate: Non minus hortatur idem Cassiodorus eosdem monachos indefesso labore vacent lectioni Patrum, puta Hieronymi, Augustini, Basilii et caeterorum, et magis de illis quam de Cassiano perlegendis sic edixit: Legite, sedulo legite, constanter legite: igitur Vivariensis monachi regulas SS. Hieronymi, Basilii, etc., solemni et speciali votorum nuncupatione professi sunt.
 
 
-[0492D] {#pl.69.0492d}
+[492D] {#pl.69.492d}
 3o Nonne parem de Cassiano legendo privatim et coram, ac in publicis conventus synaxibus legem fixit S. Benedictus? quis tamen jure dixerit Benedictinos sub Collatoris regula meruisse?
 4o Si quid diligentiae in laudando Cassiano posuit Cassiodorus, indicium illud est mentis paria sentientis cum sapientissimo legislatore Benedicto, qui Cassianum impense coluit, eique legendo suos addixit, dum jubet capite 42 suae Regulae, ut Sedeant omnes in unum; et legat unus collationes Patrum; et capite 73: Nec non et collationes Patrum. Quem sequitur abbas noster, dum monet libro de Divinis Litteris capite 29: Cassianum presbyterum, qui conscripsit de institutione fidelium monachorum, sedulo legite, et libenter audite.
 
 
-[0493A] {#pl.69.0493a}
+[493A] {#pl.69.493a}
 Tandem respondemus scopum Senatoris eo loci non esse scripta Cassiani proponere, ut propriam aliquam vivendi normam; sed quaedam menda doctrinae illius discipulis suis detegere, ne offenderent incauti, praesertim in materia de auxiliis et gratia Dei, collatione 13, quam sanctus Prosper et alii invictissimum victricis gratiae defensorem Augustinum secuti, reprehensione dignam judicaverunt. Sic enim ait Cassiodorus (Lib. Div. Litt., cap. 29) : Cassianum, qui conscripsit de institutione fidelium monachorum, sedulo legite, et libenter audite; qui tamen de libero arbitrio a beato Prospero jure culpatus est. Unde monemus, ut talibus rebus excedentem sub cautela legere debeatis, etc. Nec hic tantum se censorem exhibuit; sed quoties sese dedit occasio, aliorum etiam auctorum naevos aut scopulos toto de Divinis Litteris libro suis tanta diligentia studuit indicare, ut si non unicus, saltem praecipuus hujus libri scopus esse videatur. Sed quid, amabo vos, in Regula S. Benedicti male sanum, aut minus orthodoxum, quod animadversione Senatoris indigeret, ut tanquam rea citari, et coram eo judice sisti debuisset? Quid in opere quod toties prima sedes probavit, quod tot pontifices, tot sancti, et Ecclesia universa, summis extulere laudibus, inveniri posset, cui censoriae severitatis nota inureretur a Cassiodoro? Contra vero, cum nihil in eo codice contineatur nisi laudabile, nisi sanctissimum, nisi divinum; quid mirum si ubi Cassianum arguebat Cassiodorus, de S. Benedicto tacuerit?
 
 
-[0493B] {#pl.69.0493b}
+[493B] {#pl.69.493b}
 Urget tamen, et nihil remittit vir doctissimus; ait enim: Qui Benedictinus esse potuit Cassiodorus, cum duos abbates praeter Benedictinae Regulae institutum monasterio suo praefecerit, imitatus videlicet Africanos, qui, sicut in Fulgentii Vita legitur, sua duobus abbatibus aliquando coenobia subdidere? Unde Senatorem, dum ad servandas Patrum regulas adhortatur suos (Lib. de Div. Litt., cap. 32) , non de Benedicti quidem Regula, sed de mixta quadam alia, quam ex variis ipsorum ordinis monastici legislatorum regulis excerpserit, loqui censendum est.
 
 
-[0493C] {#pl.69.0493c}
+[493C] {#pl.69.493c}
 Negamus claustris Vivariensibus duos abbates praefuisse, donec Chalcedonium et Geruntium successores sibi senior Cassiodorus subrogaverit. Nec sane quid tum fecerit alienum a Regula Benedictina video. Ut enim duos abbates, sic duo monasteria, unum coenobitarum, anachoretarum alterum, apud Vivarienses fuisse planius atque apertius Senator ipse dicit quam ut ab ullo in dubium adduci queat. Nam primo subjacentia Castelliensi monti coenobitarum claustra sic describit capite 29 de Divinis Litteris: Invitat siquidem vos locus Vivariensis monasterii, etc. Deinde vero, si quibus forte anachoreticae vitae cupido mentem subierit, ejusmodi secessibus Castelli montis secreta suavia assignasse se testatur. Haec ita cum essent, et cum coenobitae atque anachoretae vivendi ratione minus conveniant, eorum curam non uni, sed duobus demandandam esse vir prudentissimus existimavit. Neque id quidem parum valet ad demonstrandum Benedictinum Cassiodori monachatum, cum, ut jam monuimus, de gemino illo monachorum genere, vel in ipso primo Regulae suae capite sanctissimus legislator verba faciat; nec idem infrequens olim fuerit, aut etiamnum sit in quibusdam nostrorum monasteriis. Unde colligas Cassiodorum haud Africanos longo intervallo a Vivariensibus septis dissitos sectatum fuisse, sed finitimos Europaeos; nec transmarina, sed domestica Benedictinorum non in Italia modo, verum etiam in aliis regionibus jam notissimorum exempla quaesivisse. Quod vel ex ipso supra laudato capite 29 discimus, ubi propositis ad imitationem vicinis monachis (quos alios fuisse a Benedictinis nemo dixerit), eremiticae vitae studio sic incendit discipulos (Lib. Div. Litt., cap. 29) : Nam si vos in monasterio Vivariensi, sicut credere dignum est, divina gratia suffragente, coenobiorum consuetudo competenter erudiat, et aliquid sublimius defectos animos optare contingat, habetis montis Castelli secreta suavia, ut velut anachoretae, praestante Domino, feliciter esse possitis, etc. Accedit, quod duodecim Sublacensibus coenobiis duodecim abbates praeposuerit quondam D. Benedictus, cum inter ea tamen minus interesset spatii quam inter Cassiodorana; quandoquidem illorum tria sita in ejusdem montis cacumine unius fontis S. legislatoris precibus impetrati, caeterarumque rerum communione gaudebant. An igitur Vivariense institutum pugnet cum regula nostra viderit vir eruditissimus; maxime cum hactenus satis, ut arbitror, ostenderimus nihil esse causae cur per regulas Patrum Regulam D. Benedicti Cassiodorum indicare voluisse diffiteamur. At unicum forsan, inquies, Senatoris temporibus coenobium fuit, tum quia iisdem ibi cuncta cingebantur muris, tum quia vocem hanc, monasterium, suis ipse in scriptis usurpat. Esto, usurpet: at nonne hac etiam, monasteria, utitur aliquando? Deinde quis novit an non plura illa Sublacensium coenobia idem quoque caperet murorum ambitus? Denique si latius monasterii nomen accipias, unicum; si arctius, duplex fuisse apud Castellienses affirmabimus, contendemusque nihil obstare quominus duobus abbatibus subdita duplex domus Benedictinae pariter Regulae totam sese mancipaverit.
 
 ### TERTIA OBJECTIO.
 
 
-[0494B] {#pl.69.0494b}
+[494B] {#pl.69.494b}
 TERTIA OBJECTIO.
 Objicit iterum: Profanis et humanioribus litteris ex Cassiodori imperio vacabant Vivarienses monachi, ut satis patet ex libro de Divinis Litteris, quod tamen in ipso Benedictini ordinis exordio non legimus usitatum; et proinde aut regulae suae transiliisse leges, aut Benedictinum non fuisse Cassiodorum fatearis necesse est.
 At quomodo primo Benedictinorum aevo ea studia non viguisse probabit vir doctissimus, cum illius saeculi annales ad nos usque minime pervenisse non ignoret?
 
 
-[0494C] {#pl.69.0494c}
+[494C] {#pl.69.494c}
 Deinde neutiquam concedendum, qui in ipso ordine prae caeteris crevit, et insigniter adolevit scientiarum humaniorum usum, ad illius etiam cunas primordia sua non referre. Verumenimvero quis crediderit, cum ad S. Benedictum e latebris Sublacensibus vix emergentem conflueret nobilissima Romanorum pubes, eum tot adolescentes et tot pueros quos in monasteria sua deinceps admittendos curavit, in summa politiorum litterarum ignoratione versari voluisse? Nisi forte dixeris, quod tamen incredibile est, sapientissimum legislatorem suis sacrae Scripturae studio sese totos darent tam accurate praecepisse, ut vel ipsas horas, vel ipsum modum quo sacrae lectioni vacarent praescripserit: iisdem tamen aditum ad eas praeclusisse, dum hos a primis studiorum elementis avocasset. Existimaverim equidem de S. Benedicto, omnium justorum spiritu pleno, eum melius judicaturum, qui dixerit sanctissimum illum virum primis de litteris ea statuisse, quae de iis ab antiquis Patribus decreta fuisse commemorat Cassiodorus noster, dum ait (Lib. Div. Litt., cap. 28) : Sanctissimi Patres, quibus forte et ipsum S. Benedictum annumeratum voluit, decreverunt ne saecularium litterarum studia respuantur: quia non exinde minimum ad sacras Scripturas intelligendas sensus noster instruitur.
 
 
-[0494D] {#pl.69.0494d}
+[494D] {#pl.69.494d}
 Respondemus 3o quod dum prioribus et decanis educandos pueros committeret S. Benedictus, hos vellet sub iis praeceptoribus non pietatis modo, sed etiam scientiarum tirocinia ponere. Nam, teste Menardo, cap. 75 Concord. Reg., Isidorus Hispalensis in Regula sua (quae quidem, ut ait idem auctor in praefatione Concordantiae, non multum differt a Benedictina) jubet virum sanctum, sapientem, atque aetate gravem, parvulos studiis litterarum informare. At, inquies quis in primo Benedictinorum coetu tot eximiis dotious quas Isidorus requirit instructus fuit? Obvius statim adest celebris ille Gordianus litteris Graecis apprime eruditus, qui vitam et acta martyrii S. Placidi testis oculatus exaravit tanta sermonis elegantia, ut ipsi Justiniano imperatori admirationi esset, quod nec ipse diffitetur Baronius. Ejus itidem collega fuit Faustus monachus a septimo aetatis anno S. Benedicti discipulus; is Vitam sancti Mauri arte politissima conscripsit, quam vehementer approbavit ac laudavit summus pontifex Bonifacius IV. Ex quo iterum, quod magis ad rem nostram pertinet, concludendum est non aliunde singularem illam scientiam hausisse Faustum, quam ex uberrimis monasteriorum fontibus quos vel ab ineunte pueritia teneris adhuc labris delibaverat.
 
 
-[0495A] {#pl.69.0495a}
+[495A] {#pl.69.495a}
 Respondemus 4o quosdam ex hujusmodi pueris monachos in clerum a B. Benedicto primisque ordinis nostri abbatibus cooptatos fuisse, et ad sublimia diaconatus ac presbyteratus decora provectos, quibus idcirco deesse non debuit litteratura illa omnis quam dignitates tantae jure suo postulant. At nullibi nisi in suis coenobiis prima illius doctrinae elementa edoceri potuerunt.
 
 
-[0495B] {#pl.69.0495b}
+[495B] {#pl.69.495b}
 His omnibus responsis coronidis vice attexamus, si lubet, Bonifacii IV pontificis maximi auctoritatem; pulchre enim omnino asseverat quidquid sanctissimus patriarcha Benedictus expressis verbis non prohibuit, illud officioso silentio permisisse. Sed si nulla S. Benedicti lege sancitur litterarum studium, nulla quoque proscribitur; imo Regulae Benedictinae decretis non obscure congruere videtur. Cassiodorus itaque non modo non deflexit a Benedictinis statutis, dum suas Vivarii aperuit scholas, sed et illum ad eorum se normam religiosius composuisse non indubitanter affirmaverim.
 
 ### OBJECTIO QUARTA.
@@ -221,28 +220,28 @@ Objicit tandem verisimillimum esse iisdem legibus monachum vixisse Cassiodorum q
 Facilis esset responsio, nec probatione forsan destituta, si diceretur hactenus esse controversum de monachatu Dionysii, quem non infimae notae scriptores nobis concedunt: qua stante sententia rueret objectio. Verum quamvis non praevaleret opinio quae magnum Exiguum Benedictinis accenset, non ideo statim periret illa quae Senatorem inter eos annumerat, et objectioni fieret satis hoc modo.
 
 
-[0495C] {#pl.69.0495c}
+[495C] {#pl.69.495c}
 1. Consentiunt omnes Dionysium alibi monasticam vitam professum esse quam Vivarii, nec ibi obiisse, sed Romae; indeque abbatem Romanum dictum esse. Sed ut erat laudatissima fama viri in omnium scientiarum genere versatissimi, voluisse Senatorem, pro suorum studiis impigre sollicitum, ut ad se diverteret jure hospitii et necessitudinis, ac Vivariensi scholae magister praeesset ad tempus. Hinc est quod eum collegam et consortem nominat, quem nimirum cathedrae studiorum et curarum socium asciverat: Qui mecum, inquit (Lib. Div. Litt., cap. 23) , dialecticam legit; et post pauca: Pudet me de consorte dicere. Non insolens erat apud monachos illa pro litteris confoederatio, qua instructiores scientiae viros vel ad se evocabant abbates, vel fortuito adventantes rogabant subsisterent tantisper; ut illa doctrinae singularis et variae eruditionis fluenta in monasteria uberius derivarent. Quod si ad doctrinae cumulum accederet virtus eximia, tunc non solum recipiebantur benevole, sed, ut monet S. Benedictus cap. 61 Reg., ad emittenda stabilitatis vota invitabantur. His Benedictinae Regulae consiliis eruditus Senator Dionysium ad se accersivit, curavitque fratrum studiis praeficiendum; sed tale litterarum commercium, scholae praefectura, et quasi peregrina doctrinae communicatio in advenis hujusmodi, atque hospitibus magistris, qualis apud Vivarienses erat Dionysius, non eamdem regulae professionem exigunt.
 
 
-[0495D] {#pl.69.0495d}
+[495D] {#pl.69.495d}
 2. Respondetur planius (stante hypothesi de statu dubio monachatus Dionysii Exigui) aliis illum vixisse legibus quam Vivarienses, nihilque Cassiodorum, in ejus laudes alias abunde profusum, in eo notasse quod communem monasterii ejus vitam saperet, quam synaxes ad orandum, quibus religiosius intererat: Nobiscum, inquit (Lib. Div. Litt., cap. 23) , orare consueverat. Imo dum ejus vivendi modum et mores prosequitur Senator, plura recenset quae ab instituto Vivariensium prorsus abhorrebant; sic enim de Dionysio loquitur: Castus nimium cum alienas quotidie videret uxores; conviviis gratanter intererat: parvo quidem cibo, sed tamen escis communibus utebatur; non aspernabatur saecularium conversationibus interesse, etc. A quibus omnibus quantum abfuerit tum Cassiodorus, tum Vivarienses certo certius produnt ejus ad monachos suos paraeneses, et ea quae de illorum solitudine et secessu, silentio et abstinentiis in Cassiodori Vita fusius prosecuti sumus.
 
 
-[0496A] {#pl.69.0496a}
+[496A] {#pl.69.496a}
 Hinc iterum ruit secunda objectio superius diluta, asserens Cassiodorum instituta Cassiani vel vovisse, vel observasse. Nam si par fuit et idem observantiae regularis typus Exiguo et Senatori, non solum a Vivariensium usibus discrepavit uterque, quod de posteriore vix unus admiserit; sed neuter cum Cassiano consensit. Nihil enim apud Cassianum frequentius quam strictioris abstinentiae studium, silentii perpetua religio, intimi secessus, rarissimum cum viris saecularibus colloquium, cum feminis nullum. Quod quantum fuerit a Dionysii moribus alienum, cum Vivariensium scholae praeesset, evidentius patet ex superioribus verbis Cassiodori.
 
 
-[0496B] {#pl.69.0496b}
+[496B] {#pl.69.496b}
 Nullus inter objecta vel objicienda recensuerit nuperi cujusdam scriptoris opinionem, ne dicam somnium, asserentis Encomiastici Augustiniani pag. 104, Cassiodorum inter Eremitas sancti Augustini solitarium delituisse. S. Aurelius, inquit, sive Magnus Aurelius Cassiodorus urbis Romae Senator, etc. Ad singula pene suae fabulae verba cespitavit. 1o Putat illud Senatoris nomen honorarium esse, et quoddam ejus dignitatum insigne, nescius proprium illius fuisse vocabulum. 2o Ipsum ad fasces consulares assumptum fuisse dicit anno 510, cum constet apud eruditos ex ipsis consulum fastis, ejus consulatum quatuor annis posteriorem fuisse. 3o Impingit gravius cum Heliodorum Cassiodoro socium asciscit Orientalis peregrinationis, et collegam praefecturae Constantinopolitanae per octodecim annos; qui tamen Senator nusquam Constantinopoli egit. 4o Vivariense coenobium muris Ravennatensibus conjungit, quod in Scylacensi Calabriae tractu Geographia constituit. 5o Cum Cassiodorum Eremitis suis ascribit, Possevinum, Sixtum Senensem, et, quod mireris, ipsum Trithemium testes citare non veretur, quasi illius subscripserint opinioni, de qua altum apud duos priores silentium, et posterior Benedictinis Cassiodorum non semel nominatim attribuit. Plures viri alienis in messibus, vel melius in spatiis imaginariis, ut aiunt, abunde luxuriantis, errores prosequi per otium lectoris nobis licere non credidimus.
 
 ### CONCLUSIO.
 
 
-[0496C] {#pl.69.0496c}
+[496C] {#pl.69.496c}
 CONCLUSIO.
 Expensis ad trutinam superioribus momentis, et diligenter examinatis. Baronii aliorumque argumentis, jam sit lectori liberum definire in quam partem ipse propendeat, an Benedictinam, an Caesaris Baronii. Reddat quae sunt Caesaris Caesari, quae sunt Benedicti Benedicto, et quae sunt Dei Deo. Venerabundus igitur et pronus amplexetur eminentissimam doctissimi cardinalis purpuram; fateatur virum esse omnium suffragiis dignissimum, et pro tot impensis laboribus ad Ecclesiae decus et utilitatem immortalitatis laurea coronandum. Verum ex adverso non minoris obsequii vices veritati repensurus perpendat, an juste invideantur Cassiodoro natales Benedictini, quibus, ut vidimus, suffragantur Senatoris sub extremam B. Benedicti aetatem, et post ejus obitum vita et monachatus; ipsa Benedictinae regulae celebritas, et ad eam amplectendam omnium concursus, Cassiodoro non ignotus; exemplum omnium abbatum et coenobiorum Italiae, eam aevo Cassiodori profitentium; par Vivariensium et Cassinensium vivendi ratio; familiares apud Senatorem Benedicti Regulae textus, et haud absimiles apud utrumque scribendi formulae; consensus auctorum unanimis de Benedictina Cassiodori professione ad aetatem usque Baronii; tandem ad objecta quae sincere fideliterque retulimus, nec levis nec contemnenda responsio.
 
 
-[69] {#pl.69.69}
+[69] {#pl.69.69.2}
 In Chron. S. Wandregisili. Concil. Rothomag sub Ansberto. Beda in Vita S. Wilfridi. In diplomate Theodorici in gratiam S. Mauri monasterii.

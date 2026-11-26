@@ -1,17 +1,17 @@
 ---
-id: pl.194.6018
-sigla: pl.194.letter-on-the-office-of-the-mass
+id: pl.194.6018.la
+work: pl.194.6018
 title: "Letter on the Office of the Mass"
-work: "Letter on the Office of the Mass"
 creator: "Isaac de Stella"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 194"
+authority-type: father
+edition: "PL 194"
 columns: "194–1896A"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6018.xml)"
 status: current
-anchors: "sigla.reference — {#pl.194.colN}"
+anchors: "migne-column — {#pl.194.colN}"
 ---
 
 # Letter on the Office of the Mass
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.194.colN}"
 **Author**: Isaac de Stella  
 **Series**: PL 194  
 **Columns**: 194–1896A  
-
 [194] {#pl.194.194}
 Epistola de officio missae
 EJUSDEM ISAAC EPISTOLA AD JOANNEM EPISCOPUM PICTAVIENSEM DE OFFICIO MISSAE.

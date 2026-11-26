@@ -1,17 +1,17 @@
 ---
-id: pl.182.3191
-sigla: pl.182.treatise-on-singing-the-gradual
+id: pl.182.3191.la
+work: pl.182.3191
 title: "Treatise on Singing the Gradual"
-work: "Treatise on Singing the Gradual"
 creator: "Bernard of Clairvaux"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 182"
+authority-type: father
+edition: "PL 182"
 columns: "182–1152C"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3191.xml)"
 status: current
-anchors: "sigla.reference — {#pl.182.colN}"
+anchors: "migne-column — {#pl.182.colN}"
 ---
 
 # Treatise on Singing the Gradual
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.182.colN}"
 **Author**: Bernard of Clairvaux  
 **Series**: PL 182  
 **Columns**: 182–1152C  
-
 [182] {#pl.182.182}
 Tractatus cantandi graduale
 TRACTATUS CANTANDI GRADUALE. Graduali Cisterciensi prologi instar praemissus. HOMMEY Supplementum Patrum, I, p. 27.

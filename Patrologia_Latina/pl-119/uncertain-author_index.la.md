@@ -1,17 +1,17 @@
 ---
-id: pl.119.1240
-sigla: pl.119.index
+id: pl.119.1240.la
+work: pl.119.1240
 title: "Index"
-work: "Index"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 119"
+authority-type: father
+edition: "PL 119"
 columns: "119"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1240.xml)"
 status: current
-anchors: "sigla.reference — {#pl.119.colN}"
+anchors: "migne-column — {#pl.119.colN}"
 ---
 
 # Index
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.119.colN}"
 **Author**: Uncertain author  
 **Series**: PL 119  
 **Columns**: 119  
-
 [119] {#pl.119.119}
 Index
 INDEX RERUM ET VERBORUM MEMORABILIUM QUAE In operibus S. LUPI FERRARIENSIS continentur. (Hujus volum. col. 423-698.) ( Revocatur Lector ad numeros crassiores textui insertos. )

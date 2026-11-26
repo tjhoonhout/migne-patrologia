@@ -1,17 +1,17 @@
 ---
-id: pl.070.3504
-sigla: pl.70.on-the-instruction-of-divine-letters
+id: pl.070.3504.la
+work: pl.070.3504
 title: "On the Instruction of Divine Letters"
-work: "On the Instruction of Divine Letters"
 creator: "Cassiodorus"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 70"
+authority-type: father
+edition: "PL 70"
 columns: "70"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3504.xml)"
 status: current
-anchors: "sigla.reference — {#pl.70.colN}"
+anchors: "migne-column — {#pl.70.colN}"
 ---
 
 # On the Instruction of Divine Letters
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.70.colN}"
 **Author**: Cassiodorus  
 **Series**: PL 70  
 **Columns**: 70  
-
 [70] {#pl.70.70}
 De institutione divinarum litterarum
 M. AURELII CASSIODORI DE INSTITUTIONE DIVINARUM LITTERARUM.
@@ -543,5 +542,5 @@ Quid nostra nobis insidiatur iniquitas, quid contra nos delicta confligunt, crea
 EPILOGUS.--Eia nunc, charissimi fratres, festinate in Scripturis sanctis proficere, quando me cognoscitis pro doctrinae vestrae copia, adjutorio dominicae gratiae, tanta vobis et talia congregasse. Conferte nunc legentes vicissitudinem rerum, ut pro me jugiter Domino supplicare dignemini: quoniam scriptum est; Orate pro invicem, ut salvemini (Jacob., V, 16) . O inaestimabilis pietas virtusque Creatoris, quando in commune utile esse promittitur, si pro nobis invicem pio Domino supplicemus!
 
 
-[70] {#pl.70.70}
+[70] {#pl.70.70.2}
 Hujusce scholae Syrorum in Nisibi meminit etiam Junilius episcopus Africanus in epistola quam praefixit duobus suis libris de Partibus divinae legis ad Primasium episcopum. Tu autem (ait) more illo tuo nihil ante quaesisti, quam si quis esset inter Graecos qui divinorum librorum studio intelligentiaque flagraret. Ad haec ego respondi vidisse me quemdam Paulum nomine, Persam genere, qui in Syrorum schola, in Nisibi urbe est edoctus: ubi divina lex per magistros publicos, sicut apud nos in mundanis studiis grammatica et rhetorica, ordine regulariter traditur, etc. Tom. I Bibl. Patr. pag. 2. Translatio Eustathii impressa Lutetiae beneficio Nicolai Fabri in nova editione operum S. Basilii. Vide Severum Sulpicium, dialogo 1, cap. 3; et Vincentium Lirinensem in Commonitorio. Interpres harum 14 homiliarum erat S. Hieronymus, ut ipse testatur in praef. Comm. in Ezechielem, et in lib. de Script. eccles. Exstant illae homiliae in operibus S. Hieronymi. Corderius sub nomine Cyrilli Alexand. edidit 19 homilias in Jeremiam Graeco-Latinas, quae sunt Origenis. Inter eas referuntur 12, quae translatae fuerunt a S. Hieronymo. Eas restituit Origeni V. C. D. Huetius in sua edit. Graec. Lat. operum Origenis. Vel potius Philo ordinatus episcopus urbis Carpasi in insula Cypro a S. Epiphanio Salaminae antistite, ut in ipsiusmet sancti Vita legitur. Vidi hujusce commentarii textum Graecum in manibus V. C. Em. Bigot cum translatione Latina, cujus hic meminit Cassiodorus. At neutrum hactenus prelo commissum est. Solent tergiversatores, ut fallant, sub nomine clari alicujus viri epistolam fingere, ut auctoritas nominis possit commendare, quod per seipsum recipi non potest, ut ait D. Ambrosius in epist. ad Thessalonic. II, cap. II. Hujus auctoris opera inserta habentur tomo I Bibliot. SS. Patrum. Hebraice Malachi, idem est ac Angelus, et sic redditur a LXX Interp., ἄγγελος. Hoc Origenem in errorem traxit, qui scripsit Malachiam non fuisse hominem, sed angelum; et hujus erroris arguitur a sancto Hieronymo. Vide Quiros in Biblia. Vide Sidon. Apollin., lib. IX, ep. 16; et cod. Theod. lib. XIV, tit. 9, l. 2. S. Hieronymus Josephum vocat Graecum Livium. Tale est quod Constantius in Vita S. Germani episc. Antissiodor. lib. II, cap. 17, de Volusiani filio, qui praeerat cancellis patricii Segisvulti. Cancellos agere vide Cassiodorum lib. XII, epist. 1. Ed., plurimis libris, copiosis epistolis fecit beatos, quibus scribere (Domino praestante) dignatus est. Lampare pro splendere saepe utitur Cassiod. At Baronius tom. IV, ad an. Chr. 394, pag. 718, edit. Antuerp., dissentit, et hunc Paulinum diversum esse affirmat a Paulino Nolano episcopo. Hujus etiam libri meminit S. Hieronymus epist. ad Paulinum de Institutione monachi, et ipse Paulinus epist. 9 ad sororem. Gennadius in Catalogo appellat eam scriptionem Panegyricum super victoriam tyrannorum, scilicet Maximi et Eugenii. De quo Baronius tomo VI Annal. Eccles. ad an. Chr. 504, pag. 574 edit. Antuerp. Regum colloquia summo in honore lib. III Var., epist. 22. Hi canones Dionysii habentur in manuscripta collatione Canonum Cresconii, ut notat Baronius tomo I Ann. sub anno Christi 58, § 24, pag. 526. Ausonius in epist. 16 ad Probum praefectum praetorio meminit Titiani, quem scripsisse Apologos refert, eumque appellat fandi artificem, et paulo post Julium. De eodem accipienda sunt ista verba Capitolini de filio Maximini Augusti loquentis. Oratore (ait) usus est Julio Titiano, filio Titiani senioris, qui provinciarum libros pulcherrimos scripsit, et qui dictus est simia sui temporis, quod cuncta imitatus esset. Vide quae notat Jacob. Sirmondus in epist. 1 lib. I Sidonii Apollin. Cosmographiae liber, qui vulgo Aethico tribuitur, in ms. Thuanaeo tribuitur Julio Oratori. Hujus meminit Lampridius in Vita Alexandri Severi pag. 359. Et Palladius Rutilius in mense Aprili sub titulo 3, de hortis: Rem miram (ait) de ocimo Martialis affirmat. Idem in mense Martio tit. 9: Haec omnia Gargilius Martialis asseruit. Existimo intelligi illum qui dicitur Palladius Rutilius Taurus Aemilianus vir illustris, qui scripsit libros de Re rustica, et hodie exstant editi. Hic etiam nominatur ab Isidoro Originum lib. XVII, cap. 1. Vide quae de propriis nominibus mediae aetatis observavit Jac. Sirmondus in Praefat. ad Sidonium Apollin. In fragmento damnationis Theodori episcopi Caesaraeae Cappadociae facta a Vigilio papa: Qui domui tuae sedens antiquarios pretio charo indultos, ea quae jurata te voce non esse facturum usque constitutum tempus frequentius firmaveras, conscripsisti. Ubi puto legi debere, antiquarios pretio charo conducens. Petrus Damiani in epistola apud Baronium tom. XI, pag. 294: Licet ego dictare forte quid valeam, deest antiquarius qui transcribat. Hic fere D. Hieronymus in Epitaphio Nepotiani in fine: Hoc ipsum quod dicto, quod scribitur, quod relego, quod emendo de vita mea tollitur, quod puncta notarii, tot meorum sunt damna temporum. Sic Paulinus epist. de Gazophyla. Symmachus lib. III, epist. 39. Baronius Praefat. in Martyrolog. Roman. cap. 7, dubitat an sit Hieronymi. Praefectus Urbis carpento ferebatur. Vide Variar lib. VI, cap. 3.

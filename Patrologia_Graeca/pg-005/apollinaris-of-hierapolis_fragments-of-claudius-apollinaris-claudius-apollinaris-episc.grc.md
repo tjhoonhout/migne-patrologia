@@ -1,17 +1,17 @@
 ---
-id: pg.005.88
-sigla: pg.5.fragments-of-claudius-apollinaris-claudius-apollinaris-episc
+id: pg.005.88.grc
+work: pg.005.88
 title: "Fragments of Claudius Apollinaris (Claudius Apollinaris, Episcopus Hierapolitanus, Apologista: Fragmenta)"
-work: "Fragments of Claudius Apollinaris (Claudius Apollinaris, Episcopus Hierapolitanus, Apologista: Fragmenta)"
 creator: "Apollinaris of Hierapolis"
 language: grc
 original-language: yes
-authority-type: patristic
-volume: "PG 5"
+authority-type: father
+edition: "PG 5"
 columns: "1285–1301"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Graeca (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pg/88.xml)"
 status: current
-anchors: "sigla.reference — {#pg.5.colN}"
+anchors: "migne-column — {#pg.5.colN}"
 ---
 
 # Fragments of Claudius Apollinaris (Claudius Apollinaris, Episcopus Hierapolitanus, Apologista: Fragmenta)
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pg.5.colN}"
 **Author**: Apollinaris of Hierapolis  
 **Series**: PG 5  
 **Columns**: 1285–1301  
-
 [1285] {#pg.5.1285}
 
 
@@ -44,7 +43,7 @@ anchors: "sigla.reference — {#pg.5.colN}"
 ### FRAGMENTA.
 
 ### Ex lib. De Paschate (60). — Afferuntur hæc in Præf. Chronici Paschalis sive Alex. ad p. 6. ed. Ducangii.
-Εἰσὶ τοίνυν οἳ (61) δι' ἄγνοιαν φιλονεικοῦσι περὶ  τούτων, συγγνωστὸν πρᾶγμα πεπονθότες· ἄγνοια γὰρ οὐ κατηγορίαν ἀναδέχεται, ἀλλὰ διδαχῆς προσδεῖται· καὶ λέγουσιν ὅτι τῇ ιδ΄, τὸ πρόβατον μετὰ τῶν μαθητῶν ἔφαγεν ὁ Κύριος· τῇ δὲ μεγάλῃ ἡμέρᾳ τῶν Ἀζύμων αὐτὸς ἔπαθεν· καὶ διηγοῦνται Ματθαῖον οὕτω λέγειν ὡς νενοήκασιν· ὅθεν ἀσυμφώνως (lege ἀσύμφωνος) τε νόμῳ (62) ἡ νόησιν αὐτῶν· καὶ στασιάζειν δοκεῖ κατ' αὐτοὺς τὰ Εὐαγγέλια.
+Εἰσὶ τοίνυν οἳ (61) δι' ἄγνοιαν φιλονεικοῦσι περὶ τούτων, συγγνωστὸν πρᾶγμα πεπονθότες· ἄγνοια γὰρ οὐ κατηγορίαν ἀναδέχεται, ἀλλὰ διδαχῆς προσδεῖται· καὶ λέγουσιν ὅτι τῇ ιδ΄, τὸ πρόβατον μετὰ τῶν μαθητῶν ἔφαγεν ὁ Κύριος· τῇ δὲ μεγάλῃ ἡμέρᾳ τῶν Ἀζύμων αὐτὸς ἔπαθεν· καὶ διηγοῦνται Ματθαῖον οὕτω λέγειν ὡς νενοήκασιν· ὅθεν ἀσυμφώνως (lege ἀσύμφωνος) τε νόμῳ (62) ἡ νόησιν αὐτῶν· καὶ στασιάζειν δοκεῖ κατ' αὐτοὺς τὰ Εὐαγγέλια.
 
 ### Ex eodem libro ibid.
 Ἡ ιδ΄, τὸ ἀληθινὸν (63) τοῦ Κυρίου Πάσχα, ἡ θυσία ἡ μεγάλη, ὁ ἀντὶ τοῦ ἀμνοῦ Παῖς Θεοῦ, ὁ δεθεὶς, ὁ δήσας τὸν ἰσχυρὸν, καὶ ὁ κριθεὶς κριτὴς ζώντων καὶ νεκρῶν· καὶ ὁ παραδοθεὶς εἰς χεῖρας ἁμαρτωλῶν, ἵνα σταυρωθῇ, ὁ ὑψωθεὶς ἐπὶ κεράτων μονο-
@@ -56,7 +55,7 @@ anchors: "sigla.reference — {#pg.5.colN}"
 ### Hæc de operibus S. Apollinarii Eusebius, Serapion Antiochenus, Socrates Hieronymusque.
 
 ### Ex Eusebio lib. ιν, Hist., cap. 27.
-Τοῦ δ' Ἀπολλιναρίου πολλῶν παρὰ πολλοῖς σωζομένων, τὰ εἰς ἡμᾶς ἐλθόντα ἐστὶ τάδε· Λόγος ὁ πρὸς τὸν προειρημένον βασιλέα (Μ. Aurelium Antoninum)· καὶ πρὸς Ἕλληνας συγγάμματα πέντε·  καὶ Περὶ ἀληθείας πρῶτον καὶ δεύτερον (66)· καὶ πρὸς Ἰουδαίους πρῶτον καὶ δεύτερον (67)· καὶ ἃ μετὰ ταῦτα συνέγραψε κατὰ τῆς Φρυγῶν αἱρέσεως μετ' οὐ πολὺν καινοτομηθείσης (68) χρόνον, τότε γε μὴν ὥσπερ ἐκφύειν ἀρχομένης, ἔτι τοῦ Μοντανοῦ ἅμα ταῖς αὐτοῦ ψευδοπροφήτισιν ἀρχὰς τῆς παρεκτροπῆς ποιουμένου.
+Τοῦ δ' Ἀπολλιναρίου πολλῶν παρὰ πολλοῖς σωζομένων, τὰ εἰς ἡμᾶς ἐλθόντα ἐστὶ τάδε· Λόγος ὁ πρὸς τὸν προειρημένον βασιλέα (Μ. Aurelium Antoninum)· καὶ πρὸς Ἕλληνας συγγάμματα πέντε· καὶ Περὶ ἀληθείας πρῶτον καὶ δεύτερον (66)· καὶ πρὸς Ἰουδαίους πρῶτον καὶ δεύτερον (67)· καὶ ἃ μετὰ ταῦτα συνέγραψε κατὰ τῆς Φρυγῶν αἱρέσεως μετ' οὐ πολὺν καινοτομηθείσης (68) χρόνον, τότε γε μὴν ὥσπερ ἐκφύειν ἀρχομένης, ἔτι τοῦ Μοντανοῦ ἅμα ταῖς αὐτοῦ ψευδοπροφήτισιν ἀρχὰς τῆς παρεκτροπῆς ποιουμένου.
 
 
 [1301] {#pg.5.1301}

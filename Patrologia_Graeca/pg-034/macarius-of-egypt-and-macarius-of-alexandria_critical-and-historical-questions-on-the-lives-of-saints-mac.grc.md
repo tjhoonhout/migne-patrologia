@@ -1,17 +1,17 @@
 ---
-id: pg.034.3811
-sigla: pg.34.critical-and-historical-questions-on-the-lives-of-saints-mac
+id: pg.034.3811.grc
+work: pg.034.3811
 title: "Critical and Historical Questions on the Lives of Saints Macarius of Egypt and Macarius of Alexandria (Quæstiones Criticæ et Historicæ de Vitis SS. Macariorum)"
-work: "Critical and Historical Questions on the Lives of Saints Macarius of Egypt and Macarius of Alexandria (Quæstiones Criticæ et Historicæ de Vitis SS. Macariorum)"
 creator: "Macarius of Egypt and Macarius of Alexandria"
 language: grc
 original-language: yes
-authority-type: patristic
-volume: "PG 34"
+authority-type: father
+edition: "PG 34"
 columns: "125–179"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Graeca (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pg/3811.xml)"
 status: current
-anchors: "sigla.reference — {#pg.34.colN}"
+anchors: "migne-column — {#pg.34.colN}"
 ---
 
 # Critical and Historical Questions on the Lives of Saints Macarius of Egypt and Macarius of Alexandria (Quæstiones Criticæ et Historicæ de Vitis SS. Macariorum)
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pg.34.colN}"
 **Author**: Macarius of Egypt and Macarius of Alexandria  
 **Series**: PG 34  
 **Columns**: 125–179  
-
 [125] {#pg.34.125}
 
 
@@ -102,20 +101,13 @@ anchors: "sigla.reference — {#pg.34.colN}"
 
 ### De sancto Macario Aegyptio.
 
-### INDEX.
-I. Vita sancti Macarii Aegyptii ex Historia Lausiaca Palladii ad codicum duorum Vindobonensium fidem edita.
-II. Vita sancti Macarii Alexandrini ex Historia Lausiaca Palladii ad codicum duorum Vindobonensium fidem edita.
-III. Ceteri Historiae Lausiacae loci, quibus sancti Macarii Aegyptius et Alexandrinus nec non Macarius S. Antonii minister memorantur, ad codicum duorum Vindobonensium fidem editi.
-IV. De Sancto Marco abbate historia e codice Vindobonensi edita.
-V. De sancto Macario historiae e codice Vindobonensi editae.
-VI. Specimen interpretationis germanicae antiquae historiarum de sanctis Macariis Aegyptio et Alexandrino e codice bibliothecae Jesuitarum Coloniensis depromptum.
-VII. Macarii cuiusdam abbatis visiones de sanctis angelis e codice Vindobonensi primum editae.
+### INDEX. I. Vita sancti Macarii Aegyptii ex Historia Lausiaca Palladii ad codicum duorum Vindobonensium fidem edita. II. Vita sancti Macarii Alexandrini ex Historia Lausiaca Palladii ad codicum duorum Vindobonensium fidem edita. III. Ceteri Historiae Lausiacae loci, quibus sancti Macarii Aegyptius et Alexandrinus nec non Macarius S. Antonii minister memorantur, ad codicum duorum Vindobonensium fidem editi. IV. De Sancto Marco abbate historia e codice Vindobonensi edita. V. De sancto Macario historiae e codice Vindobonensi editae. VI. Specimen interpretationis germanicae antiquae historiarum de sanctis Macariis Aegyptio et Alexandrino e codice bibliothecae Jesuitarum Coloniensis depromptum. VII. Macarii cuiusdam abbatis visiones de sanctis angelis e codice Vindobonensi primum editae.
 
 ### Περὶ τοῦ ἁγίου Μακαρίου τοῦ Αἰγυπτίου 1. Α
 Τὰ κατὰ τοὺς ἁγίους καὶ ἀθανάτους πατέρας Μακάριον τὸν Αἰγύπτιον καὶ Μακάριον τὸν Ἀλεξανδρέα, τοὺς γενναίους 2 ἄνδρας καὶ ἀκαταγωνίστους 3 ἀθλητὰς, τοῦ 4 ἐναρέτου αὐτοῦ βίου ἆθλα πολλὰ ὄντα καὶ μεγάλα ὀκνῶ λαλεῖν καὶ γράφειν, μήποτε τοῖς ἀμελεστέροις ἄπιστος εἶναι δόξω διὰ τὸ ὑπερβάλλον μέγεθος τῶν ὑπὲρ φύσιν κατορθωμάτων, χάριν δὲ ὅμως τῶν πεπειραμένων ἐκ τῶν λογίων τοῦ πνεύματος τὰς θείας δωρεὰς τοῖς ἀξίοις διανενεμημένας 5 διηγήσομαι τὰ κατὰ τῶν ὁσίων Μακαρίων 6 τῶν κατ' ἀξίαν τῶν ὁσίων ἄθλων τῆς ἀσκήσεως αὐτῶν καὶ τὰ ὀνόματα κεκτημένων 7, καὶ πρῶτον μὲν διηγήσο-
 
 
 [179] {#pg.34.179}
-μαι ⁸ τοῦ Αἰγυπτίου Μακαρίου τὰς ἀρετάς· ὃς ⁹ ἔζησε τὰ σύμπαντα ἔτη ἐνενήκοντα ¹⁰· ἀνελθὼν μὲν τριακονταέτης νεώτερος, καὶ ἐν τῇ ἐρήμῳ πεποιηκὼς ξ' ἔτη ¹¹ · τοσαύτῃ ἐχρήσατο καρτερίᾳ πόνων ἀσκητικῶν, ὡς εἰς δέκα ἔτη τοῦτον ¹² πολλῆς καὶ μεγάλης ἀξιωθῆναι διακρίσεως, ὥστε καλεῖσθαι αὐτὸν παιδαριογέροντα διὰ τὸ θᾶττον τῆς ἡλικίας ταῖς ἀρεταῖς προκόψαι, ἐτῶν γὰρ μ' γενόμενος ¹³ καὶ κατὰ πνευμάτων ἔλαβεν ἐξουσιαστικὴν δύναμιν καὶ χάρισμα ¹⁴ ἰαμάτων καὶ πνεῦμα προῤῥήσεων καὶ τῆς ἐντίμου ἱερωσυνης κατηξιώθη. τούτῳ συνῆσαν δύο μαθηταὶ εἰς τὴν ἐνδοτάτην ¹⁵ ἔρημον τὴν καλουμένην Σκῆτιν ¹⁶· ὁ μὲν εἷς ¹⁷ πλησίον αὐτοῦ ἦν ¹⁸ διὰ τοὺς ¹⁹ περὶ θεραπείας ²⁰ ἐρχομένους ²¹ · ὁ δὲ ἄλλος ἀνεχώρει κατ' ἰδίαν κέλλαν ²² · χρόνου δὲ προκόψαντος διορατικῷ ὄμματι λέγει  τῷ ὑπηρετοῦντι αὐτῷ ὀνόματι Ἰωάννῃ, εἰς ὕστερον δὲ ²³ γενομένῳ πρεσβυτέρῳ εἰς τὸν τόπον τοῦ ἁγίου · ἄκουσόν μου τῆς νουθεσίας, ἀδελφὲ, ἐπειδὴ πειράζει σε τὸ πνεῦμα τῆς φιλαργυρίας, οὕτω γὰρ ἐγὼ ἑώρακα καὶ οἶδα, ὅτι, ἐάν μου ἀνάσχῃς τῆς παρακλήσεως, τελειωθήσῃ ἐν τῷ ἔργῳ τοῦ Θεοῦ ἐν τῷ τόπῳ τούτῳ καὶ δοξασθήσῃ καὶ μάστιξ οὐκ ἐγγιεῖ τῷ ²⁴ σκηνώματί σου, ἐὰν δὲ μου παρακούσῃς, τοῦ Γιεζῆ ἥξει ἐπὶ σὲ τὰ τέλη, οὗ καὶ τὸ πάθος νοσεῖς, καὶ ταῦτα μὲν πρὸ ε' ἐτῶν τῆς κοιμήσεως τοῦ ἁγίου εἴρηται, καὶ μετὰ ἄλλα ιε' ἔτη οὕτως ἐλεφαντίασε νοσφισάμενος τὰ τῶν πτωχῶν, ὡς μὴ εὑρεθῆναι ἐν τῷ σώματι αὐτοῦ ἀκέραιον ²⁵ τοπον, ἐν ᾧ τις δάκτυλον πήξοι ²⁶ · καὶ οὕτως ἐπὶ τὸν παρακούοντα ²⁷ ἡ προφητεία τοῦ ἁγίου πεπλήρωται.
+μαι ⁸ τοῦ Αἰγυπτίου Μακαρίου τὰς ἀρετάς· ὃς ⁹ ἔζησε τὰ σύμπαντα ἔτη ἐνενήκοντα ¹⁰· ἀνελθὼν μὲν τριακονταέτης νεώτερος, καὶ ἐν τῇ ἐρήμῳ πεποιηκὼς ξ' ἔτη ¹¹ · τοσαύτῃ ἐχρήσατο καρτερίᾳ πόνων ἀσκητικῶν, ὡς εἰς δέκα ἔτη τοῦτον ¹² πολλῆς καὶ μεγάλης ἀξιωθῆναι διακρίσεως, ὥστε καλεῖσθαι αὐτὸν παιδαριογέροντα διὰ τὸ θᾶττον τῆς ἡλικίας ταῖς ἀρεταῖς προκόψαι, ἐτῶν γὰρ μ' γενόμενος ¹³ καὶ κατὰ πνευμάτων ἔλαβεν ἐξουσιαστικὴν δύναμιν καὶ χάρισμα ¹⁴ ἰαμάτων καὶ πνεῦμα προῤῥήσεων καὶ τῆς ἐντίμου ἱερωσυνης κατηξιώθη. τούτῳ συνῆσαν δύο μαθηταὶ εἰς τὴν ἐνδοτάτην ¹⁵ ἔρημον τὴν καλουμένην Σκῆτιν ¹⁶· ὁ μὲν εἷς ¹⁷ πλησίον αὐτοῦ ἦν ¹⁸ διὰ τοὺς ¹⁹ περὶ θεραπείας ²⁰ ἐρχομένους ²¹ · ὁ δὲ ἄλλος ἀνεχώρει κατ' ἰδίαν κέλλαν ²² · χρόνου δὲ προκόψαντος διορατικῷ ὄμματι λέγει τῷ ὑπηρετοῦντι αὐτῷ ὀνόματι Ἰωάννῃ, εἰς ὕστερον δὲ ²³ γενομένῳ πρεσβυτέρῳ εἰς τὸν τόπον τοῦ ἁγίου · ἄκουσόν μου τῆς νουθεσίας, ἀδελφὲ, ἐπειδὴ πειράζει σε τὸ πνεῦμα τῆς φιλαργυρίας, οὕτω γὰρ ἐγὼ ἑώρακα καὶ οἶδα, ὅτι, ἐάν μου ἀνάσχῃς τῆς παρακλήσεως, τελειωθήσῃ ἐν τῷ ἔργῳ τοῦ Θεοῦ ἐν τῷ τόπῳ τούτῳ καὶ δοξασθήσῃ καὶ μάστιξ οὐκ ἐγγιεῖ τῷ ²⁴ σκηνώματί σου, ἐὰν δὲ μου παρακούσῃς, τοῦ Γιεζῆ ἥξει ἐπὶ σὲ τὰ τέλη, οὗ καὶ τὸ πάθος νοσεῖς, καὶ ταῦτα μὲν πρὸ ε' ἐτῶν τῆς κοιμήσεως τοῦ ἁγίου εἴρηται, καὶ μετὰ ἄλλα ιε' ἔτη οὕτως ἐλεφαντίασε νοσφισάμενος τὰ τῶν πτωχῶν, ὡς μὴ εὑρεθῆναι ἐν τῷ σώματι αὐτοῦ ἀκέραιον ²⁵ τοπον, ἐν ᾧ τις δάκτυλον πήξοι ²⁶ · καὶ οὕτως ἐπὶ τὸν παρακούοντα ²⁷ ἡ προφητεία τοῦ ἁγίου πεπλήρωται.
 Περὶ μὲν οὖν βρώσεως καὶ πόσεως περιττόν ἐστι διηγεῖσθαι, ὁπότε οὐδὲ παρὰ τοῖς ῥᾳθυμοτέροις τῶν ἔξω μοναστηρίων ἔστιν εὑρεθῆναι ἀδηφαγίαν ἢ ἄλλην τινὰ ἀδιαφορίαν, ἢ παρὰ τοῖς οὖσιν ἐν τοῖς τόποις ἐκείνοις, καὶ διὰ ²⁸ τὴν σπάνιν τῶν χρειῶν, καὶ διὰ τὸν κατὰ Θεὸν ζῆλον τῶν κατοικούντων ἐκεῖ, ἀεὶ πρὸς ἀλλήλους ²⁹ ἑκάστων φιλονεικούντων ³⁰ ὑπερβαίνειν τὸν πλησίον ταῖς ³¹ διαφόροις πολιτείαις ³² · περὶ δὲ ³³ τῆς ἄλλης ἀσκήσεως τοῦ ἁγίου, οὗτος ἐλέγετο ἀδιαλείπτως ³⁴ ἐξίστασθαι καὶ μᾶλλον τῷ πλείονι χρόνῳ προσδιατρίβειν ³⁵ Θεῷ ἢ τοῖς ὑπ' οὐρανὸν πράγμασιν · οὗ καὶ διάφορα φέρονται θαύματα ³⁶.
 Ἄσωτός τις ἀνὴρ Αἰγύπτιος ἐρασθεὶς γυναικὸς ὑπάνδρου καὶ σώφρονος καὶ ἀποτυχὼν τοῦ σκοποῦ προσωμίλησε γόητι λέγων · ἔργασαι τῇ τέχνῃ σου, ἵνα ἀγαπήσῃ με, ἢ ἵνα ῥίψῃ ³⁷ αὐτὴν ὁ ἀνὴρ αὐτῆς, καὶ λαβὼν ὁ γόης τὸ ἱκανὸν παρ' αὐτοῦ ³⁸, καὶ μὴ δυνηθεὶς μεταστῆσαι τὸν σώφρονα νοῦν αὐτῆς, παρασκευάζει, ὡς φορβάδα ³⁹ αὐτὴν φαίνεσθαι τοῖς ὁρῶσιν · καὶ ἐξελθὼν ἔξωθεν ὁ ἀνὴρ αὐτῆς καὶ ἰδὼν

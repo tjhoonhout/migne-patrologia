@@ -1,17 +1,17 @@
 ---
-id: pl.184.1071
-sigla: pl.184.disputation-of-a-certain-righteous-man-with-god
+id: pl.184.1071.la
+work: pl.184.1071
 title: "Disputation of a certain righteous man with God"
-work: "Disputation of a certain righteous man with God"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 184"
+authority-type: father
+edition: "PL 184"
 columns: "184"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1071.xml)"
 status: current
-anchors: "sigla.reference — {#pl.184.colN}"
+anchors: "migne-column — {#pl.184.colN}"
 ---
 
 # Disputation of a certain righteous man with God
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.184.colN}"
 **Author**: Uncertain author  
 **Series**: PL 184  
 **Columns**: 184  
-
 [184] {#pl.184.184}
 Disputatio cujusdam justi cum Deo
 DISPUTATIO CUJUSDAM JUSTI CUM DEO, Sive ad horam e corpore educti, et ad corpus reducti; sive in excessum rapti, et postmodum ad se revocali.

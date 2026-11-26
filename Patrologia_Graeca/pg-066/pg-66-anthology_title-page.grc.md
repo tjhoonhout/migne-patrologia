@@ -1,17 +1,17 @@
 ---
-id: pg.066.1637
-sigla: pg.66.title-page
+id: pg.066.1637.grc
+work: pg.066.1637
 title: "Title Page"
-work: "Title Page"
 creator: "PG 66 (anthology)"
 language: grc
 original-language: yes
-authority-type: patristic
-volume: "PG 66"
+authority-type: father
+edition: "PG 66"
 columns: "5"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Graeca (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pg/1637.xml)"
 status: current
-anchors: "sigla.reference — {#pg.66.colN}"
+anchors: "migne-column — {#pg.66.colN}"
 ---
 
 # Title Page
@@ -19,9 +19,6 @@ anchors: "sigla.reference — {#pg.66.colN}"
 **Author**: PG 66 (anthology)  
 **Series**: PG 66  
 **Columns**: 5  
-
 [5] {#pg.66.5}
 
-### ΣΥΝΕΣΙΟΥ
-ΕΠΙΣΚΟΠΟΥ ΚΥΡΗΝΗΣ
-ΤΑ ΕΥΡΙΣΚΟΜΕΝΑ ΠΑΝΤΑ.
+### ΣΥΝΕΣΙΟΥ ΕΠΙΣΚΟΠΟΥ ΚΥΡΗΝΗΣ ΤΑ ΕΥΡΙΣΚΟΜΕΝΑ ΠΑΝΤΑ.

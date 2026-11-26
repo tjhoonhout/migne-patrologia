@@ -1,17 +1,17 @@
 ---
-id: pl.078.7474
-sigla: pl.78.additions
+id: pl.078.7474.la
+work: pl.078.7474
 title: "Additions"
-work: "Additions"
 creator: "Pierre Amiel"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 78"
+authority-type: father
+edition: "PL 78"
 columns: "78"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7474.xml)"
 status: current
-anchors: "sigla.reference — {#pl.78.colN}"
+anchors: "migne-column — {#pl.78.colN}"
 ---
 
 # Additions
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.78.colN}"
 **Author**: Pierre Amiel  
 **Series**: PL 78  
 **Columns**: 78  
-
 [78] {#pl.78.78}
 Additiones
 ADDITIONES.
@@ -132,5 +131,5 @@ Die vero sanctae Paschae, in Missa, rex semper servivit papae de aqua, et semper
 Nota quod anno Domini 1400, pontificatus domini Bonifacii papae IX anno 12, in secunda Dominica Adventus Domini propter frigus ipse non venit cum pluviali et mitra; et quia non erat indutus more solito, domini cardinales noluerunt sibi facere reverentiam in principio Missae more consueto, neque diaconi cardinales noluerunt stare ante papam 2 .
 
 
-[78] {#pl.78.78}
+[78] {#pl.78.78.2}
 Is est Petrus Amelii, auctor hujus libri, qui se patriarcham Gradensem dixit supra, cap. 158. Sequebantur in Codice Acta concilii Lugdunensis sub Innocentio IV, et alterius sub Gregorio X, quasi consectaria hujus libri; sed cum alibi haec sint edita, consulto ea praetermisimus, utpote non facientia ad auctoris institutum.

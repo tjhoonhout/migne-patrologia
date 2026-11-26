@@ -1,17 +1,17 @@
 ---
-id: pl.204.4547
-sigla: pl.204.against-the-waldensians
+id: pl.204.4547.la
+work: pl.204.4547
 title: "Against the Waldensians"
-work: "Against the Waldensians"
 creator: "Ermengaud"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 204"
+authority-type: father
+edition: "PL 204"
 columns: "204"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4547.xml)"
 status: current
-anchors: "sigla.reference — {#pl.204.colN}"
+anchors: "migne-column — {#pl.204.colN}"
 ---
 
 # Against the Waldensians
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.204.colN}"
 **Author**: Ermengaud  
 **Series**: PL 204  
 **Columns**: 204  
-
 [204] {#pl.204.204}
 Contra Waldenses
 INCIPIT OPUSCULUM ERMENGAUDI CONTRA HAERETICOS Qui dicunt et credunt mundum istum et omnia visibilia non esse a Deo facta, sed a diabolo.(Opp. GRETSERI, t. XII p. 223.)
@@ -556,5 +555,5 @@ CAPUT XIX. De occisione hominis.
 Explanatis ad evidentiam supra dictorum, quae sufficere debent capitulis, de occisione agamus. Et qualiter Deus non occidere. ( Reliqua in M. S. codice membraneo desiderantur, nisi forte auctori ipsi mors telam praesciderit inchoatam, et aliquo usque detextam. )
 
 
-[204] {#pl.204.204}
+[204] {#pl.204.204.2}
 Id est ex carne vera compositum. Proprie, quia vere, realiter et substantialiter corpus Domini comedimus et sanguinem ejus bibimus. De hoc loco Apostoli et vero ejus sensu, vide Bellarminum, lib. I De purgatorio, cap. 6.

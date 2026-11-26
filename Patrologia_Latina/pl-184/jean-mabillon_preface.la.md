@@ -1,25 +1,24 @@
 ---
-id: pl.184.6593
-sigla: pl.184.preface
+id: pl.184.6593.la
+work: pl.184.6593
 title: "Preface"
-work: "Preface"
 creator: "Jean Mabillon"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 184"
-columns: "184–0011"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 184"
+columns: "184–11"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6593.xml)"
 status: current
-anchors: "sigla.reference — {#pl.184.colN}"
+anchors: "migne-column — {#pl.184.colN}"
 ---
 
 # Preface
 
 **Author**: Jean Mabillon  
 **Series**: PL 184  
-**Columns**: 184–0011  
-
+**Columns**: 184–11  
 [184] {#pl.184.184}
 Praefatio
 PRAEFATIO IN TOMUM V ET VI.
@@ -29,5 +28,5 @@ III. Primum in tomo quinto locum sibi vindicat continuata per Gillebertum Exposi
 IV. In istis Gilleberti Sermonibus multa occurrunt in primis lectu et observatione digna ad morum aedificationem, non solum pro monachis, sed etiam pro ecclesiasticis viris. Contra eos qui plus lectioni quam precationi tribuunt, in sermone 7 praeclara habentur, num. 2. Qualis debeat esse concionatorum oratio, docet sermo 16, num. 5. Sermo vero sequens praedicationis officium non ultro a quoquam captandum. At sermone 26, num. 2, egregie perstringit auctor concionatores, plausum et gloriolam sectantes. Ibidem etiam utile eisdem monitum dat, ut conciones suas ad captum et utilitatem auditorum conforment. Huc etiam pertinent sermo 31, num. 4, et sermo 36, num. 5. Admirabile vitae religiosae specimen exhibet sermo 23; et sermone 45, num. 8, apprime reprehenduntur praelati, curis et rebus temporalibus plus aequo dediti. Ad haec, scribendi studium in monachis commendatur sermone 47: at scribendi nihilominus facultatem non cuivis esse concedendam subjungitur. Caeterum theologi elogium, quod recentiores eidem Gilleberto tribuunt, comprobant varia in eisdem Sermonibus loca, in primis quae de libero arbitrio leguntur in sermone 39, et quae de sanctissimae Eucharistiae sacramento in sermone 7, num. 8. Ardentem ac purum ejusdem auctoris zelum commendat sermo 30, ubi Alexandrum III pontificem arguere non veretur. Denique non minoris momenti sunt ejusdem Tractatus et Epistolae.
 
 
-[0011] {#pl.184.0011}
+[11] {#pl.184.11}
 V. De subsequentibus Opusculis non est necesse diutius praefari hoc loco, quando singulis praefixae sunt Admonitiones, quae longioris Praefationis vicem supplere possunt. Horum omnium argumenta fusius explicabit Index utrique tomo exeunti subjectus.

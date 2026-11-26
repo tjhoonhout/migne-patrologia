@@ -1,25 +1,24 @@
 ---
-id: pl.006.8269
-sigla: pl.6.analysis-of-book-i-of-lactantius
+id: pl.006.8269.la
+work: pl.006.8269
 title: "Analysis of Book I of Lactantius"
-work: "Analysis of Book I of Lactantius"
 creator: "Abraham or Tobias Scultetus"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 6"
-columns: "6–0110D"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 6"
+columns: "6–110D"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/8269.xml)"
 status: current
-anchors: "sigla.reference — {#pl.6.colN}"
+anchors: "migne-column — {#pl.6.colN}"
 ---
 
 # Analysis of Book I of Lactantius
 
 **Author**: Abraham or Tobias Scultetus  
 **Series**: PL 6  
-**Columns**: 6–0110D  
-
+**Columns**: 6–110D  
 [6] {#pl.6.6}
 Analysis libri I Lactantii
 ANALYSIS LIBRI PRIMI LACTANTII.
@@ -28,7 +27,7 @@ ANALYSIS LIBRI PRIMI LACTANTII.
 ARGUMENTUM.
 
 
-[0109B] {#pl.6.0109b}
+[109B] {#pl.6.109b}
 Propositio generalis primi et secundi libri est religiones deorum esse falsas. Speciales libri primi partes sunt quatuor: Proaemium, cap. 1. Providentiae assertio, cap. 2. Assertio unius veri Dei, cap. 3, 4, 5, 6, 7.
 Refutatio deorum gentilium, inde ad finem.
 Prooemium tria continet:
@@ -39,7 +38,7 @@ Causae quibus motus Lactantius orator hanc de religione disputationem institueri
 Prima: Succurrere vult iis, quibus prorsus ignota vera religio, quorum multi veritatem quaesiverunt, sed frustra, quia arcanum summi Dei ingenio ac propriis sensibus non potest comprehendi.
 
 
-[0109C] {#pl.6.0109c}
+[109C] {#pl.6.109c}
 Secunda: Succurrere vult iis, quibus aliquo modo innotuit vera religio: sed eam vel contemnunt, ut docti, quod idoneis assertoribus egeat; vel oderunt, ut indocti, ob insitam sibi austeritatem.
 Tertia: Quia non tam de rebus humanis bene meretur, qui scientiam bene dicendi affert, quam qui pie atque innocenter docet vivere.
 Quarta: Quia maximi oratores extremum vitae actum philosophiae tribuerunt; ergo justius ego theologiae tribuam.
@@ -48,14 +47,14 @@ Quinta: Viri prudentes Institutiones juris civilis ediderunt; melius igitur ego 
 Repetit causam principem institutae disputationis, ut homines avocet ab erroribus, additque rationem cur tam pauci religioni verae assentiantur: quod multi obdurent se contra manifestam veritatem, nec cogitent, quare sint nati; haec enim pravitatis est causa, ignoratio sui.
 
 
-[0109D] {#pl.6.0109d}
+[109D] {#pl.6.109d}
 Altera pars libri primi quaestionem de providentia pertractat: Au sit providentia? Lactantius non copiosa hanc thesim demonstratione indigere scribit; tum quod Stoici et Cicero satis argute negativam refutarint; tum quod omnes populi in hac una re consentiant esse providentiam, cap. 2.
 Tertia parte asserit unum esse Deum, mundi hujus conditorem et gubernatorem; idque rationibus et auctoritatibus confirmat.
 
 ### RATIONIBUS.
 
 
-[0110B] {#pl.6.0110b}
+[110B] {#pl.6.110b}
 RATIONIBUS.
 Quia Deus est perfectus. Ergo non potest esse nisi unus.
 Quia Deus non capit interitum. Ergo nec divisionem.
@@ -65,7 +64,7 @@ Quia dicere multorum arbitrio cuncta regi, tale est, quale si quis affirmet in u
 Objectio: Sunt equidem multi dii, sed unus est summus Rector.
 
 
-[0110C] {#pl.6.0110c}
+[110C] {#pl.6.110c}
 Responsio: Si universi pares non sunt; non igitur dii sunt omnes.
 
 ### AUCTORITATIBUS.
@@ -77,7 +76,7 @@ Poetarum: nam Orpheus Deum verum πρωτόγονον vocat. Sic Virgilius et Ov
 Philosophorum: Thaletis, Pythagorae, Anaxagorae, Antisthenis, Cleanthis et Anaximems, Chrysippi, Zenonis, Aristotelis, Platonis, Ciceronis, Senecae.
 
 
-[0110D] {#pl.6.0110d}
+[110D] {#pl.6.110d}
 Mercurii Trismegisti: Ὁ δὲ Θεὸς εἷς. ὁ δὲ εἷς ὀνόματος ού προσδέεται; ἔστι γὰρ ὁ ὢν ἀνώνυμος.
 Sibyllarum, quae omnes unum Deum praedicant.
 Apollinis, qui quaerenti quid esset Deus, respondit:αὐτοφυής.

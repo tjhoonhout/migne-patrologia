@@ -1,25 +1,24 @@
 ---
-id: pl.044.696
-sigla: pl.44.admonition-on-on-the-perfection-of-human-righteousness
+id: pl.044.696.la
+work: pl.044.696
 title: "Admonition on On the Perfection of Human Righteousness"
-work: "Admonition on On the Perfection of Human Righteousness"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 44"
-columns: "44–0291"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 44"
+columns: "44–291"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/696.xml)"
 status: current
-anchors: "sigla.reference — {#pl.44.colN}"
+anchors: "migne-column — {#pl.44.colN}"
 ---
 
 # Admonition on On the Perfection of Human Righteousness
 
 **Author**: Uncertain author  
 **Series**: PL 44  
-**Columns**: 44–0291  
-
+**Columns**: 44–291  
 [44] {#pl.44.44}
 Admonitio
 ADMONITIO IN LIBRUM SUBSEQUENTEM.
@@ -27,5 +26,5 @@ Hoc opusculum Augustinus in librorum suorum retractatione silentio praeteriit, e
 Ex hoc autem loco Prosperi, ubi quaedam ex opusculis Augustini contra Pelagianos, parum habita ordinis ratione recensuit, nemo recte probaverit, librum de Perfectione justitiae hominis, aut libris de Nuptiis et Concupiscentia, aut sex primis contra Julianum libris, quia ibidem prius nominantur, tempore posteriorem esse. Enimvero in fine libri nondum eos reprehendere audet, qui justos sine ullo prorsus peccato existere in hac vita vel exstitisse aliquos affirmarent, quorum opinioni, quemadmodum in libro de Spiritu et Littera, n. 3, et in libro de Natura et Gratia, nn. 49, 70, ita hic Augustinus adhuc existimat non nimis reluctandum. Nihil ergo super ea re definitum hactenus erat, neque conditi adversus illam opinionem tres Carthaginensis concilii, quod anno 418 habitum est, notissimi canones, sextus, septimus et octavus, quorum auctoritate illam deinceps ut perniciosum errorem caveri jubet, sicuti videre licet passim in libris contra duas Epistolas Pelagianorum, praesertim libro 4, n. 27, ubi ait: Illud jam tertium videamus, quod non minus in istis omne Christi membrum et totum ejus corpus exhorret, quia contendunt esse in hac vita vel fuisse justos nullum habentes omnino peccatum. Certe anno Christi 414, cum epistolam 157 scriberet Hilario, respondens ad quaestiones quae in Sicilia movebantur, eodem plane modo ac iisdem fere verbis de ἀναμαρτησία loquitur, quibus in libri hujus conclusione. Sed isti, inquit in ipsa epistola, n. 4, utcumque tolerandi sunt, quando dicunt vel esse, vel fuisse hic aliquem, praeter unum Sanctum sanctorum qui nullum haberet omnino peccatum: illud vero quod dicunt, sufficere homini liberum arbitrium ad dominica praecepta implenda, etiamsi Dei gratia et Spiritus sancti dono ad opera bona non adjuvetur, omnino anathematizandum est et omnibus exsecrationibus detestandum. His ad extrema verba subsequentis libri comparatis, nihil verisimilius apparebit, quam ipsum librum, quo definitiones Coelestii ex Sicilia pariter allatae refelluntur, non longo post epistolam tempore conscriptum esse. Illum Possidius in Indice proxime post librum de Natura et Gratia collocat, praemittitque libro de Gestis Pelagii. Augustinus vero in epistola 169, quae sub anni 415 finem ad Evodium data est, hujus quidem operis non meminit; verum ibi significat se ad Orosii Commonitorium respondisse, in quo ille Commonitorio dicebat, Eutropium et Paulum episcopos, quoddam etiam commonitorium eidem Augustino jam dedisse de aliquantis haeresibus. Sunt qui hoc non aliud, quam litteras ab iis cum Coelestii definitionibus datas intelligant. Utut est, haud temere creditur eos, non multo post appulsum Orosii in Africam, scilicet ante medium annum 415, dedisse easdem definitiones, atque adversus illas Augustinum responsione Orosio prius reddita, mox Eutropio et Paulo rescripsisse.
 
 
-[0291] {#pl.44.0291}
+[291] {#pl.44.291}
 Coelestius porro, cujus nomen definitiones illae praeferebant, antequam Pelagianum dogma incurreret, scripsit ad parentes suos de monasterio, ut Gennadius in libro de Scriptoribus ecclesiasticis testatur, Epistolas in modum libellorum tres, omnibus Deum desiderantibus necessarias. Coelestio postea Pelagianam haeresim professo editus ab ipso est libellus, quo inter alia, per Baptismum Christi, etiam parvulorum fieri redemptionem confessus est in Carthaginensi Ecclesia, episcopali judicio ibidem sub initium anni 412 habito, ut discimus ex epistola ad Innocentium papam, inter Augustinianas 175, nn. 1 et 6; ex citata item epistola 157, n. 22; ex libro 1 de Peccatorum Meritis, n. 62, et libro 2, n. 58; ex libro de Peccato originali, n. 21, et ex libro 3 contra Julianum, n. 8. Alius praeterea, nomine quidem auctoris sui carens, sed qui perhibebatur esse Coelestii liber, in capitula distributus, memoratur in proxime secuturo libro de Gestis Pelagii, nn. 29, 30, 63. Exstabant denique anno 417 opuscula Coelestii plura sive libelli, quos in libro de Gratia Christi, nn. 31, 36, dicitur ipse Romae gestis ecclesiasticis apud Zosimum allegasse. Quod autem Augustinus hic in exordio libri de Perfectione justitiae hominis testatur a se visum opus Coelestii indubitatum, ex quo intelligebat illas definitiones seu ratiocinationes ab ejus ingenio non abhorrere, idem illud forsitan erat, quod Hieronymus in epistola ad Ctesiphontem anno 413 aut 414 scripta citat in haec verba: Unus discipulorum ejus, Pelagii nimirum, imo jam magister et totius ductor exercitus et contra Apostolum vas perditionis, per soloecismorum, et non, ut sui jactitant, syllogismorum spineta decurrens, sic philosophatur et disputat: Si nihil ago absque Dei auxilio, et per singula opera ejus est omne quod gessero; ergo non ego qui laboro, sed Dei in me coronabitur auxilium; frustraque dedit arbitrii potestatem, quam implere non possum, nisi ipse me semper adjuverit. Destruitur enim voluntas, quae alterius ope indiget. Sed liberum dedit arbitrium Deus, quod aliter non erit liberum, nisi fecero quod voluero. Ac per hoc, aut utor semel potestate quae mihi data est, ut liberum servetur arbitrium; aut si alterius ope indigeo, libertas in me arbitrii destruitur.

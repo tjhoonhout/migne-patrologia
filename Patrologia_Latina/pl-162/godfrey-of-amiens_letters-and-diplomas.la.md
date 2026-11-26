@@ -1,25 +1,24 @@
 ---
-id: pl.162.5226
-sigla: pl.162.letters-and-diplomas
+id: pl.162.5226.la
+work: pl.162.5226
 title: "Letters and diplomas"
-work: "Letters and diplomas"
 creator: "Godfrey of Amiens"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 162"
-columns: "162–0748B"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 162"
+columns: "162–748B"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5226.xml)"
 status: current
-anchors: "sigla.reference — {#pl.162.colN}"
+anchors: "migne-column — {#pl.162.colN}"
 ---
 
 # Letters and diplomas
 
 **Author**: Godfrey of Amiens  
 **Series**: PL 162  
-**Columns**: 162–0748B  
-
+**Columns**: 162–748B  
 [162] {#pl.162.162}
 Epistolae et diplomata
 SANCTI GODEFRIDI AMBIANENSIS EPISCOPI EPISTOLAE ET DIPLOMATA.
@@ -29,15 +28,15 @@ I. Epistola Godefridi, episcopi Ambianensis, ad omnes fideles.--Confirmat quae L
 GODEFRIDUS, gratia Dei Ambianensis episcopus, omnibus in Christo credentibus, et sacro fonte baptismatis renatis, salutem et sanitatem.
 
 
-[0736D] {#pl.162.0736d}
+[736D] {#pl.162.736d}
 Adierunt nos dilectissimi fratres nostri Leunensis Ecclesiae monachi, deferentes secum chartas sigilla tas a Roberto Flandrense comite juniore, et ab uxore sua Clementia, et filio eorum Balduino, et a Paronensi Roberto, fratre comitis nostri Ingelranni, et a conjuge ejus Adelide, quibus inscriptum erat quod praedictae personae omne alodium de Harbonieres, et omnia ad illud pertinentia praeter altare, monasterio sanctorum apostolorum Petri et Pauli, in quo fratres jam dicti Domino serviebant, hilari devotione tribuerant, quatenus suis et antecessorum suorum animabus id fieret ad retributionis praemium, quod temporalibus necessitatibus suis subtrahentes, pauperibus Christi conferebant in victum, quibus allatis atque perlectis, oraverunt nos fratres illi ut quia praedictum alodium in episcopio nostro erat, quod factum fuerat charta nostra testificaremur et confirmaremus; quam petitionem libenter suscipientes, precibus eorum satisfaciendo sic factum fuisse testificamur, et quantum ad nos pertinet concedendo firmamus, incrementum non detrimentum rebus eorum maxime cupientes.
 
 
-[0737B] {#pl.162.0737b}
+[737B] {#pl.162.737b}
 Hujus doni testes scriptos in praedictis chartis reperimus. In charta Flandrensi: Abbatem Molismensem: Robertum de Betunia. Onulfum senescalcum. Baldricum de Colham. Amolricum de Neura. Ostonem Bostelarium. Guillelmum castellanum de S. Aldomaro Hacetum Brugensem. Balduinum camerarium. Sigerum de Lilerio. Thebaldum de Hipra. In charta Paronensi erant. Mainerus de Parona. Odo filius Ingranni. Petrus filius Hilisindis. Acardus filius Gerardi. Gerardus Frotetus. Geraldus de Capi. Gonzo et Rabellus. Drogo. Lupus. Waldricus de Wermendeisviler. Sibodus filius Rogeri. Rainerus de Lehuno. Herbetus major de Herbonières. Herbertus avunculus ejus. Walbertus et Gilbertus.
 
 
-[0737D] {#pl.162.0737d}
+[737D] {#pl.162.737d}
 Si qui hoc violaverint, ut sacrilegi episcopali judicio condemnati a corpore Christi, quod est Ecclesia, separabuntur.
 Data Ambianis IV Kal. Martii, anno primo Godefridi episcopi.
 
@@ -47,16 +46,16 @@ In nomine sanctae et individuae Trinitatis, Patris, et Filii, et Spiritus sancti
 Frater GAUDEFRIDUS, Dei gratia Ambianensi episcopus, omnibus fide et operibus sanctae matris Ecclesiae filiis praesentibus et futuris, salutis praesentis et pacis continuam prosperitatem, et post transitoriae vitae excessum, interminabilem jucunditatem.
 
 
-[0738A] {#pl.162.0738a}
+[738A] {#pl.162.738a}
 Orthodoxorum Patrum traditionibus, canonicisque institutionibus mihi in episcopali officio agenti injungitur ut ea quae sunt Ecclesiae, cui auctore Deo deservio, cum rationabili sollicitudine dispensentur, et ut quibusque ejus ministris pro suis meritis dividantur, hisque cura solerti distributis, oportet etiam ut provideamus quantum possibile est quae ad pacem eis existant, authenticis institutis, firmisque privilegiis ea praemuniendo contra mundi turbines ac procellas, quae ex insidiis perfidorum emergunt. His itaque officio meo et ordini incumbentibus debitis excitatus cum omni vigilantia procuravi ut quae meis temporibus divina gratia largiente ex possessionibus Ecclesiae meae a viris religiosis recollecta fuerant, et ab injusta laicorum pervasione retracta, ipsis boni testimonii et religiosi praepositi personis, ab Ecclesia nostra nobisque et nostris successoribus jugiter possidenda concederem, et ad repellenda pervasorum jacula, quasi quodam protectionis scuto muroque inexpugnabili, privilegiis confirmarem. Itaque Ecclesiae S. Martini confessoris egregii, in suburbio Parisiensi sitae, loco qui dicitur in Campis, Ecclesiam de Linigeio cum appendiciis ejus perpetualiter possidendam, ego et Ingelrannus noster archidiaconus, et aliae Ambianensis Ecclesiae personae concessimus, ad supplenda necessaria monachorum ibi et in Cluniacensi monasterio Domino militantium. Nihil tamen juris nostri priscaeque potestatis nobis et successoribus nostris atque ministris in ea imminuentes. Sed sicut antiquitus propria sedes antecessorum meorum fuerat ad ordinationes faciendas, et ad chrisma, et ad alia quaelihet sacramenta ecclesiastica conficienda, ita et modo perenniter monachis id ex debito consentientibus perseveret. Synodalem honorem, et census, et circadas, et alia omnia quae ab ecclesiis nostri episcopatus canonice exiguntur, non pro re sed pro ecclesia de Vi et de Vilereia, et pro canonice acquirendis persolvet. Concedimus etiam fratribus quicquid in episcopio nostro sibi et Ecclesiae Cluniacensi, salvis honestatibus et utilitatibus praedictis ecclesiae nostrae et ministrorum ejus, indubitanter acquirant. Injustas vero occupationes, et criminalium causarum discussiones cleri et populi canonicis constitutionibus monastico ordini interminatas, nostra sub discussione constituentes. Ut autem haec concessionis confirmatio rata et inviolabilis perseveret, subscriptae probationis signo suppleo, ut ad posteritatis testimonium, et ad veritatis indicium privilegii hujus sufficiat testamentum. Signum Godefridi episcopi. S. Ingelranni archidiaconi. S. Fulconis archidiaconi. S. Rogeri decani. S. Otberti praepositi. S. Rainerii thesaurarii. S. Rogeri cantoris. S. Gisliberti sacerdotis. S. Clari sacerdotis. S. Hugonis sacerdotis. S. Radulfi sacerdotis. S. Balduini sacerdotis S. Nantaldi diaconi. S. Giraldi diaconi. S. Willelmi et Tetselini diaconorum.
 
 
-[0739A] {#pl.162.0739a}
+[739A] {#pl.162.739a}
 Signa Warini, Hugonis, Salomonis subdiaconorum.
 Actum est in Ecclesia Ambianensi, anno 1104 Dominicae Incarnationis, indictione XII, rege Francorum Philippo, duce exercitus filio suo Ludovico, consule Ambianensi Ingelranno; episcopatus Godefridi anno primo feliciter. Amen.
 
 
-[0739B] {#pl.162.0739b}
+[739B] {#pl.162.739b}
 Giraldus Ambianensis ecclesiae subdiaconus vices cancellarii exsequens subscripsit.
 Datum Ambianis II Kal. Martii.
 
@@ -65,15 +64,15 @@ III. Fundatio Sancti Fusciani de Nemore, (Anno 1105).[ Gall. Christ. X, instrum.
 Frater GODEFRIDUS, Dei gratia Ambianensium episcopus, omnibus sanctae matris Ecclesiae filiis, ita per fidem ambulare in hujus convalle plorationis, ut ad contemplandam Dei speciem conscendere mereamur in montem verae et sempiternae exsultationis sanctarum Scripturarum auctoritate.
 
 
-[0739C] {#pl.162.0739c}
+[739C] {#pl.162.739c}
 Si dicimus, fratres mei, quia ab antiquis temporibus nonnulli sancti peregrinationis suae exsilium cognoscentes, et ad supernae civitatis felicia fundamenta totis praecordiis anhelantes, facta suorum et sui propria abreptione, fluxum transitoriae jucunditatis pede rationis calcaverunt, et pauperes pauperem Christum imitati, ut cum divite Christo divites efficerentur, ejus servituti quae sola liberos facit, seipsos devotissime mancipaverunt, ab his salutari exemplo ad nostra usque tempora per Dei gratiam translato, videmus quosdam monachica contemplatione mundo mori, alios regulari ordine conversari, nonnullos vero eremitica solitudine in Dei opere exerceri. Sed quia non omnes capiunt verbum hoc, qui tantae perfectioni non potest inhaerere, non ob hoc praecipitur de Dei misericordia desperare, sed sancte indigentes solatiando et eorum spiritualibus per sua carnalia communicando, ad felicia fundamenta de quibus loquimur, fixae spei certitudine suspirare. Cum enim ipsa Veritas de multimodo animarum aedificamine loqueretur, ut humanos animos ad opus misericordiae excitaret et operis fructum proponeret, inter alia brevibus verbis magnam sententiam protulit, dicens: Date et dabitur vobis. Hujus itaque divinae exhortationis et promissionis vocem aure cordis percipiens Ingelrannus comes, cum monasterium martyris Christi B. Fusciani primum coepisset aedificare, totum montis ipsius territorium venerabili viro Odolrico primo loci illius abbati et aedificatori, monachisque magisterium ejus secuturis devote concessit, quatenus ibi domo Dei constructa, locus antea incultus fieret habitatio hominum, liber et absolutus ab omni saeculari potestate, consuetudine sive exactione. Hoc etiam laudavit et evidenter concessit Ingelrannus de Mondisderio, ad cujus dominium sub Ingelranno comite pars territorii illius jure haereditario pertinebat. Hujus beneficio addidit Ingelrannus comes servos et ancillas in locis suis, et quatuor hospites cum dimidio curtillo Amelliaci, dimidiamque villam de Sanctis et amplius, aequali libertate et absolute donatam in servis et ancillis, in nemoribus et ruricolis, et usibus qui exiguntur et redduntur ab ipsis. Concessit etiam ut si quis de sibi subjectis ob remedium animae suae domui Domini construendae et adaugendae aliquod beneficium de sua facultate vel possessione vellet impertiri, id libere posset et sine retractatione faceret, praesertim cum idem Ingelrannus in his quae ad monasterium pertinerent, vel sibi vel haeredi suo jus nullum vel exactionem esset retenturus, solummodo ad honorem Dei, sibi et haeredi suo patrocinium reservans monasterii. Hac itaque audita libertate, Herleboldus de Trucivilla in rure suo unum hospitem dedit, et ad locum qui dicitur Pulemont, terram arabilem dimidiae carrucae sufficientem; Petrus de Glissy Gualcedi filius, in villa sua hospitem unum, et ad piscariam suam centum anguillas per singulos annos monasterio obtulit, totumque Fraisnet quod adjacet Piceio castro, dimidiumque vicariae ruris illius monachi pretio redemerunt a Drogone de Gissencourt et Gudardo Piceiensi. Gilo de Golencourt cum habitum monachi suscepisset, concessit favente filio suo Sevino, mediam campi partem totius ruris sui, exceptis novalibus proprie ad dominum villae pertinentibus, et a circuitu pontis Pratense solum ex utraque parte quod fossatum dividit, cui nomen Rivery, ubi etiam facta est inhabitatio ruricolarum proprie ad praedictam ecclesiam pertinentium. Hugo de villa Domni Martini, pro anima fratris sui Guillelmi cum eum sepelissent monachi, dedit hospitem unum et terram de Alodiis. Hato Botuensis canonicus, in extremis monachus factus, dedit Botuae duos hospites et alodium quod habebat Costeney, tresque hospites cum terra, prato et nemore. Terram adjacentem loco qui dicitur Cambagnaldios, quatuor viri aequali portione ut tenebant alodium, et tamen inde parvum censum, duos scilicet solidos Anschiaro Dernuretel persolvebant, ipsam totam sicut alodialem possidebant, monachis obtulerunt, scilicet Harricus de Saloy concedente Hugone filio suo, Geroldus de Bossincourt concedentibus fratribus suis Fulberto, Hugone, Fulcone, Radulfus de Salcosis concedente Radulpho Richardo nepote ejus, Guido de Fontanis concedente Hugone clerico fratre ejus; hanc gratuitam eleemosynam Anschiarus ut cognovit, praedictum censum ecclesiae ei dimisit. Hibertus de Jumellis in articulo mortis positus, cum se a monachis sepeliri poposcisset, dimidiam villam de Morelli villa cedit, concedente Petro et Anschario fratre ejus filiis Haten, ad quos terrae illius haereditas proxime pertinebat: Herveus Hermenrici filius dedit duos hospites a Desclemviller, et feodum trium mili tum Urselli, Goeselini, Gieselini. Adam frater Adel mi monachus factus, quod Ambianis habebat, dedit; duos scilicet semifurnos et octo sextarios tritici per singulos menses ad molendinum comitis; molendinum de Til tenet eadem ecclesia ab Hugone de Saloy et Ingelranno archidiacono et Hugone de Caniet; censum eis inde scilicet persolvens, Hugoni de Saloy tres modios tritici, et in Natali Domini duos rasiales tritici, cum duodecim nummis et duobus domesticis alitibus; Ingelranno archidiacono duos modios tritici, et in Natali Domini duos rasiales tritici, cum sex nummis et duobus domesticis alitibus; Hugoni de Caniet, tantumdem, et eodem tempore. Albertus presbyter de Botua, dedit vineam et tres agros; Hermenricus autem miles, decimam vineae et agrorum; Amundus de Mondisderio ultra pontem Botuae dedit tres hospites; Castelli dominus tres in eodem, et locum sancti Marcelli cum terra adjacente; Gualbertus de Sessolicio, duos hospites et mansum ecclesiae contiguum; Hibertus de Dommedardo, hospitem unum in loco qui dicitur Gurgetum; Petrus de Glissy duos curticulos dedit, et tres Richardus de Jumellis; Geroldus de Gutincourt, in villa sua hospitem unum; Hersendis de Ameliaco et Drogo filius ejus, hospitem, et de valle Hairardi mediam campi partem et terram ad lucrandum; Tainfridus de Espany concessit in rure Caisnetel tertiam partem de tribus hospitibus et de tribus metis arabilis terrae; Guerus de Piceio pater Stephani, apud Curcellas feodum unius militis. Matrona quaedam filia Dimonis de Cuncty, dedit alodium quod habebat Espany, cui conjuncta est alodialis terra quam possidet Avelina uxor Hilonis de Hisnu, et post mortem suam monachis possidendam, viro annuente, concessit. Convenit etiam inter monachos praedictae ecclesiae et quemdam Cualdricum de Sanctis post diuturnam litem de quadam terra, ut in ipsa terra tres partes de Campiparte monachi obtineant, Gualdricus quartam, terra ipsa inter eos ad arandum, seminandum et metendum communiter data et concessa. Pastore vero ejusdem monasterii decedente, fratres abbatem sibi eligunt, et ei secundum Deum pastoralem baculum conferunt, qui consecrandus episcopo hujus sedis praesentatur, et ei subjectus et obediens efficitur. Has igitur possessiones praescripti monasterii ego Godefridus hujus sedis, Deo auctore, episcopus, concedo, praesentiumque personarum attestatione, nostrique sigilli impressione confirmo. Si quis vero contra hoc decretum aliquid maligne machinatus fuerit, ut res ecclesiae distrabat, anathema fiat, et nisi digne poenituerit, privetur transeuntibus bonis, nec valeat inhaerere mansuris.
 
 
-[0741D] {#pl.162.0741d}
+[741D] {#pl.162.741d}
 Ego Godefridus Ambianensis cathedrae episcopus huic privilegio in synodo Ambianensi in ecclesia Sanctae Mariae, ab universis concorditer confirmato, primus subscripsi, atque voluntate promptissima consensi. Sig. + Godefridi episcopi. S. Fulconis archidiaconi. S. Ingelranni archidiaconi. S. Rogeri decani. S. Oberti praepositi. S. Rogeri cantoris. S. Rainerii thesaurarii. S. Gualteri abbatis Sancti Judoci. S. Roberti Forestensis monasterii abbatis. S. Joannis abbatis Sancti Geremari. S. Willelmi abbatis Sanctae Mariae Brituliensis. S. Anscheri abbatis Virtuensis ecclesiae.
 
 
-[0742B] {#pl.162.0742b}
+[742B] {#pl.162.742b}
 Actum est hoc anno Verbi Incarnati 1105, indictione XIII, praesidente in cathedra Romanae Ecclesiae Paschali papa II, et in Remensi Manasse archiepiscopo, et Ambianensi Godefrido episcopo, Francorum rege Philippo, duce exercitus sui filio suo Ludovico, Ambianensi consule Ingelranno feliciter, amen.
 Geraudus Ambianensis Ecclesiae subdiaconus vices cancellarii exsequens, subscripsi.
 
@@ -81,12 +80,12 @@ Geraudus Ambianensis Ecclesiae subdiaconus vices cancellarii exsequens, subscrip
 IV. Epistola Godefridi Ambianensis ad Baldericum Noviomensem episcopum. (Anno 1108.)[ Gall. Christ. X, 301.]
 
 
-[0742C] {#pl.162.0742c}
+[742C] {#pl.162.742c}
 Dilecto confratri BALDERICO Noviomensi episcopo, GODEFRIDUS Ambianensis episcopus salutem, in Domino.
 Me indignum ad hanc pastoris curam evexit Deus, ut quod dignum devotione gregis est, faciam. Cum itaque in hac dioecesi perantiquae sint ecclesiasticae fundationes, et jam incuria hominum diruta pleraque claustra, ut ea oblivioni perpetuae non tradantur, sed piorum locorum recordatio sublevet fidelium animos, ad devotionem propagandi cultus divini, et ut multis intercessoribus Deus super malitia nostra fiat placabilis et misericordiam largiatur, precor obnixe in Domino, ut te labori pio accingens, aut potius in eo labore perseverans, nostrae dioecesis et Ecclesiae fias exscriptor et scriptor, sicut in ecclesiis Cameracensi et Morinensi fuisti fidelis calamus scribae velociter scribentis. Non abscondas talentum in terra, ac beneficiens noli deficere. Salutat te Petrus archidiaconus, et ego tuus conservus in ovili Christi, in quo vale.
 
 
-[0742D] {#pl.162.0742d}
+[742D] {#pl.162.742d}
 Scripsi ad S. Quintinum, meas delicias, juxta Peronae villam anno 1108, in Maio.
 
 ### V. Godefridus Ambianensis episcopus benefacit ecclesiae Crispeiensi. (Anno 1108.) Gall. Christ. X, 208.
@@ -95,15 +94,15 @@ In nomine Patris, et Filii, et Spiritus sancti, amen.
 Frater GODEFRIDUS gratia Dei Ambianensis episc., omnibus sanctae Ecclesiae filiis praesentibus et futuris, salutem et bonam pacem.
 
 
-[0743A] {#pl.162.0743a}
+[743A] {#pl.162.743a}
 Dilectis fratribus Cluniacensis monasterii in coenobio Crespeiacensi ecclesiae Sancti Arnulfi Domino famulantibus, qui promptum Evangelium perfecte implendo terrenis facultatibus abrenuntiaverunt, mundique cupiditates in se sepelierunt, dignum duximus ex Ecclesiae nostrae copiis opitulari, substantiam nostram eis partiendo, et ex consilio clericorum nostrorum in ecclesiam nostram velut filios adoptivos introducendo. Notitiae igitur omnium tam praesentium quam futurorum intimamus nunc et in perpetuum nos eis concessisse, et praesenti privilegio confirmasse altare de Garmeni et altare de Villers, et dimidium altaris de villa, excepto jure Mondisderiensium clericorum, personato scilicet et dominatu sacerdotis et impositione ejusdem . . . . . et exceptis offertoriis totius anni, praeter Nativitatis et Purificationis sanctae Mariae et Paschae, et solemnitatis offertoria sancti ejusdem loci, quibus aequaliter tam clerici quam monachi participant, et exceptis censibus et dominatu hospitum atrii, nam in decimis cunctis eorumdem hospitum aequales participes sunt, et excepta quadam parte terrae dicti altaris in qua quinque minae annonae seri possunt, quae est juris clericorum, excepto quod decima ejusdem terrae inter se ipsi et monachi aequaliter dividunt. Haec autem eis ideo nos concessisse sciatur ab omnibus, quatenus hoc dilectionis nostrae beneficio nobis in fraterna conjuncti orationum suarum studiis Deo nos conciliare non desinant, credentes quod communibus orationibus et alternis apud Deum plus adjuvantur quam singularibus et privatis. Synodum autem et circatas, et omnes consuetudines canonicas quas ab antiquo praedicta altaria praedecessoribus nostris persolverunt nobis atque successoribus nostris, ministrisque eorum jure perpetuali cum integritate persolvant. Sig. Godefridi episcopi. Signum Fulconis archidiaconi. Sign. Ingelranni archidiaconi.
 
 
-[0743C] {#pl.162.0743c}
+[743C] {#pl.162.743c}
 Testes Rogerus decanus, Otbertus praepositus, Rogerus cantor, Clarus presbyter, Anscherus presbyter, Rodolfus presbyter, Acardus presbyter, Willelmus diaconus, Tethelinus diaconus, Adso diaconus, Giraldus subdiaconus, Hugo subdiaconus, Rohardus subdiaconus.
 
 
-[0743D] {#pl.162.0743d}
+[743D] {#pl.162.743d}
 Actum hoc est anno ab Incarnatione Domini millesimo centesimo octavo, indict. prima, die Novembris octava, in ecclesia Ambianensi, Godefrido praesule, archidiaconibus Ingelranno et Fulcone, Ludovico regnante, Ingelranno Ambianensi consule feliciter, amen.
 Sigillum Godefridi episcopi
 
@@ -111,17 +110,17 @@ Sigillum Godefridi episcopi
 VI. S. Godefridus Ambianensis episcopus confirmat Majori Monasterio ecclesiam S. Dionysii. (Anno 1113)[MABILLON., Annal. Bened. V, 692.]
 
 
-[0744A] {#pl.162.0744a}
+[744A] {#pl.162.744a}
 In nomine Patris, et Filii, et Spiritus sancti. Amen.
 GODEFRIDUS, gratia Dei Ambianensis episcopus, omnibus catholicae Ecclesiae fratribus et filiis praesentibus et futuris, salutis et pacis interminabilem jucunditatem.
 Necessarium ducimus, fratres in Domino dilectissimi, nos qui gratuita Dei benignitate in Ecclesia pastoralis curae officio fungimur, studiosa sollicitudine, animo quoque indesinenter vigilante, super Dominici gregis ovile, quod nobis a Domino creditum est, officiosissime intendere atque pro viribus nobis a Deo Patre collatis speculatoris ipsius actiones imitari, qui super specula jugiter stans die ac nocte, nequaquam dormitat, in aeternum neque dormiet, populum quem peculiarem sibi ex omnibus elegit, conservando ac protegendo familiae Israel. Super muros nempe hujus terrestris Jerusalem, quae in valle lacrymarum primi parentis culpa posita servit cum filiis suis, custodes constituimur, ejus culturam, regimen, tutelam, jugemque observantiam ordinis nostri ratione profitemur. Proinde omni tempore ab hostili incursu sibi debemus providere, indefessaque vigilantia praecavere ne repentinis perversorum oppressa injuriis, substantiolas ad usus sibi necessarias a fidelibus delegatas negligentiae nostrae tempore amittat. Consueverunt siquidem ex cupiditatibus hominum perfidorum, rapinas magis quam largitatem diligentium, turbelae, et quae non expediunt pacis inquietationes pullulari, damna quoque atque exterminia propagari: quae omnia, si minus cauta providentia, minime praeventa non resecanur, portio ecclesiastica plurimorum utilitatibus distincta distrahitur. Ex qua quidem distractione plurima sequuntur, sicut diximus, incommoda, plurima exoriuntur provisoribus dispensatoribusque pericula, memoriaque eorum, qui aut perfectionis voto, aut pro peccato redimendo, res suas ecclesiis contulerunt, apud nos derelinquitur; quique eas distribuere indigentibus fideliter poterant, officio coronaque fidelium dispensatorum privantur. In facultatibus enim ecclesiasticis existunt pauperum patrimonia, militantibus Christo stipendia debita, peregrimorum et hospitum susceptacula, basilicarum labentium reparatio, captivorum quoque redemptio, compeditorumque solutio. Quae omnia si adnihilantur, magna necessitatem patientibus solatia subtrahuntur. Consequens est itaque, charissimi, ut propter miseriam inopum devitandam, propter gemitum pauperum supprimendum, propter religionem defendendam, propter nostri loci professionem adimplendam exsurgamus, et adversus nefarios ecclesiasticarum possessionum pervasores gladium usque ad animam pervenientem exeramus. Erit enim Deo gratum, cunctisque boni amatoribus acceptum, cum nos senserint studiose praecavere, ne Ecclesia defraudetur suo jure. Quare agite, fratres, nobiscum in procinctu castrorum Dei hodie convocati, scuto fidei quo possimus omnia tela nequissimi ignea exstinguere obarmemur, galeaque salutis protecti, gladio spirituali accingamur, firmique muniminis decretum in perpetuum duraturum concordi conscriptione sanciamus possessionibus omnibus monasterium B. martyris Dionysii in prato Ambianensis suburbii ab Ingutione, divini pro se amoris et gratiae pleno sacerdote aedificati, et religiosis fratribus Majoris Monasterii ab antecessoribus nostris concessi. Hodie ergo praedicto monasterio privilegium confirmantes, excommunicamus, et anathemate indissolubili percutimus illos omnes qui invadere, lacerare, separare, jurique suo assignare praesumpserint praedia, possessiones, hospites, pecora, aurum, argentum, gemmas, vel quaelibet alia mobilia vel immobilia ad victum vel ornatum praedicti monasterii pertinentia, et universaliter cuncta donaria quae devotione fidelium ei jam accesserunt, quaeque in futurum adjicienda sunt, altare scilicet quod jam eis accessit, omnesque ejus oblationes, ecclesiaque omnis praedicti martyris, sepulturaque universa, et quaecunque plantaverunt vel aedificaverunt, decima quoque pecorum suorum atque lanae sub hujus privilegii consignatione quieta existant, libera quoque atque in perpetuum absoluta ab omni redditu, excepto quod ecclesiae egregii confessoris Nicolai quoque anno in sua solemnitate persolvent duos cereos duodecim denariorum, et tantum thuris quod sufficiat in die festi. Fratribus quoque in praedicti confessoris ecclesia degentibus charitatis vinculo sic innectantur, ut in funebribus officiis cum candelis clerici cum monachis, monachique cum clericis praesententur. Animas fratrum defunctorum Deo mutuo commendent, trigintaque diebus pro invicem missas decantent. Anniversarium quoque domni Drogonis Theroanensis episcopi celebrent. Altare quoque Durtii, et atrium et septem curtilli, et omnes redditus et consuetudines eorum, altare de Sarton et atrium, altare Sancti Gratiani et atrium, tertia pars altaris de Curcellis, tertia pars altaris de Cassaincurte, et appositio sacerdotis, altare de Wulpi et atrium, et dimidia pars alodiorum camporum, et nemoris et advocatoriae; altare de Septemvilla et atrium, et omnis decima; altare de Cuntai et atrium, altare de Chedrisicco, tertia pars duarum partium altaris de Placi, et tres hospites et dimidius, et dimidia pars decimae casae ecclesiae Roboredi, et omnis decima casae ecclesiae Ulinastri, et unus curtillus et viridiarium; tres campi et tres hospites in Senercurte; terra de Magno-campo, dimidium terrarum Alberti, quae adjacent civitati Ambianis ex parte praedictae ecclesiae, et V solidi decemque capones de hospitibus ejusdem Alberti; quinque solidi et sex denarii et duodecim capones de eleemosyna Wermundi vicedomini; et quaque hebdomada tres bigadae lignorum de eleemosyna Haimonis de Chiedriu in nemore Fragileti, et una quadrigata in nemore Douxville de eleemosyna Ermecinis et filiae ejus Emmelinae, et in eadem villa duo curtilli; hospites quoque quos in urbe nostra habebat, et extra urbem. Allagisterium quoque secundi molendini . . . . . . . . episcopali curia cum istis. Altare quoque Douxville et atrium et dimidia pars decimae casae ecclesiae. Gavulum quoque ejusdem villae, quae . . . . . . . juris Ruriconis episcopi successorumque ejus. Signum Godefridi episcopi. Signum Fulconis archidiaconi. S. Ingelranni archidiaconi. S. Rogeri decani. S. Warini thesaurarii. S. Radulfi cancellarii. S. Balduini sacerdotis. S. Radulfi sacerdotis. S. Willelmi diaconi. S. Adsonis diaconi. S. Roberti subdiaconi. S. Simonis canonici. S. Balduini canonici.
 
 
-[0746B] {#pl.162.0746b}
+[746B] {#pl.162.746b}
 Signum canonicorum ecclesiae S. Nicolai: Milonis sacerdotis, Walleri diaconi, Rogeri subdiaconi, Roberti et Arnulfi acolythorum.
 
 
-[0746C] {#pl.162.0746c}
+[746C] {#pl.162.746c}
 Α + Ω
 Confirmata est haec charta anno Verbi incarnati 1113, indictione VII, in capitulo S. Mariae, anno VI regni Ludovici regis, anno X episcopatus domini Godefridi episcopi feliciter, amen.
 
@@ -130,13 +129,13 @@ VII. Godefridi episcopi Ambianensis charta, qua rata habetur restitutio quorumda
 In nomine sanctae et individuae Trinitatis, Patris, et Filii, et Spiritus sancti, GODEFRIDUS Ambianensis Ecclesiae gratia Dei minister humillimus.
 
 
-[0746D] {#pl.162.0746d}
+[746D] {#pl.162.746d}
 Quia altaria possidentes laicos sanctorum ubique damnant canonum instituta, multos jam Dei misericordia ab hac videmus usurpatione desistere, et ut magis magisque desistere debeant, commisso nobis gregi Dominico sollicitudine praedicare debita non cessamus. Unde parochianorum quidam nostrorum Elinandus de Monte-Desiderio miles, inspiratione divina compunctus nostraque persuasione commonitus, altaria de Metvillare atque Pronastro, quae ad animae suae periculum diu obtinuerat, cum appendiciis eorum sanctae Compendiensi ecclesiae, quam specialiter sicut unus de confratribus diligebat, tradenda decrevit. Quoniam autem nonnisi per Viromandorum comitissam, de cujus manu dicta altaria, tanquam per feodum, tenebat, hoc efficere praevalebat; ut ipsa quoque idem concederet, multis exorando precibus, quia et illa soror erat ecclesiae, tandem obtinuit. Verumtamen, quia et sine assensu Ambianensis pontificis, in cujus parochia sunt altaria, et a quo ea per feodum se quoque dicebat comitissa tenere; res minime procedebat; venit ad nos Elinandus, venit et comitissa cum filiis suis, et in generali synodo quam apud Montem Desiderium celebriter habebamus, nobis (ut aequitas exigebat) altaria resignantes, ut dictae Compendiensi ecclesiae eadem redderemus, pariter effecerunt. Ego igitur Godefridus, Ambianensis ecclesiae praesul, rogatu illustris Viromandorum Adelae comitissa, rogatu etiam filiorum suorum, Radulfi videlicet comitis, Henrici, et Simonis clerici, voluntate insuper, imo obsecratione devota militis Helinandi, dono et concedo sanctae Compendiensi ecclesiae altaria de Metvillari atque Pronastro cum appendiciis eorum, et ut quiete eadem in aeternum possideat, per has memoriales litteras, per auctoritatem sigilli nostri, donata et concessa confirmo: donum etiam altaris de Herceis, quod jam antea saepedictae Compendiensi ecclesiae, serenissimi Francorum regis Ludovici precibus, sicut et de his fecerant, eadem auctoritate corroboro. Concedit et haec omnia domnus Fulco archidiaconus noster, in cujus archidiaconatu dicta consistunt altaria, et quantum in ipso est laudando corroborat. Hanc tamen Ambianensi dignitatem Ecclesiae reservamus, ut pro omnibus praedictis altaribus in synodo Ambianensi quilibet Compendiensis ecclesiae fratrum se praesentet, caeteraque synodalia jura atque episcopalia minime relaxamus. Si quis autem hanc donationis nostrae corroborationem infirmare aut delere praesumpserit, anathematis gladio in perpetuum feriatur.
 
 
-[0748A] {#pl.162.0748a}
+[748A] {#pl.162.748a}
 Actum est hoc, confirmatum et recitatum Ambianis, in sede pontificali, in plenaria synodo, anno Incarnationis Dominicae millesimo centesimo decimo quinto, episcopatus autem nostri anno XII, indictione octava, XVI Kal. Julii.
 
 
-[0748B] {#pl.162.0748b}
+[748B] {#pl.162.748b}
 Radulfus cancellarius scripsit, subscripsit atque relegit. Signum Godefridi episcopi. Signum Rogeri decani. S. Simonis praepositi. S. Fulconis archidiaconi. S. Ingelranni archidiaconi. S. Warini thesaurarii.

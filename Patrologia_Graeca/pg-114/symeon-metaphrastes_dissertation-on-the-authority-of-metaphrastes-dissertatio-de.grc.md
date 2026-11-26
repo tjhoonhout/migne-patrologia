@@ -1,17 +1,17 @@
 ---
-id: pg.114.2194
-sigla: pg.114.dissertation-on-the-authority-of-metaphrastes-dissertatio-de
+id: pg.114.2194.grc
+work: pg.114.2194
 title: "Dissertation on the Authority of Metaphrastes (Dissertatio de auctoritate et testimonio Metaphrastae)"
-work: "Dissertation on the Authority of Metaphrastes (Dissertatio de auctoritate et testimonio Metaphrastae)"
 creator: "Symeon Metaphrastes"
 language: grc
 original-language: yes
-authority-type: patristic
-volume: "PG 114"
+authority-type: father
+edition: "PG 114"
 columns: "99–107"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Graeca (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pg/2194.xml)"
 status: current
-anchors: "sigla.reference — {#pg.114.colN}"
+anchors: "migne-column — {#pg.114.colN}"
 ---
 
 # Dissertation on the Authority of Metaphrastes (Dissertatio de auctoritate et testimonio Metaphrastae)
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pg.114.colN}"
 **Author**: Symeon Metaphrastes  
 **Series**: PG 114  
 **Columns**: 99–107  
-
 [99] {#pg.114.99}
 dente. Καὶ τὸ μνημεῖον ἴδομεν ἀνεῳγμένον, καὶ φῶς ἔλαμψεν ἐν τῷ οἰκήματι κυκλόθεν. Et sepulturam vidimus apertam, et lumen illuxit circumquaque in habitaculo. Οἱ τοῖς διδασκαλικὸν πρὸς ἄλλους σπεύδοντες μεταδιώκειν ἀξίωμα. Leontii Neapolitani Cyprii, βίος τοῦ ἀββᾶ Συμεὼν τοῦ διὰ Χριστὸν ἐπονομαζομένου Σαλοῦ, ἐν κεφαλαίοις ις´ διαλαμβάνων καὶ τὰ κατὰ τὸν ὅσιον Ἰωάννην. Οἱ τοῖς θείοις καὶ μακαρίοις Πατράσι συγγράφοντες τὰ ἐγκώμια. Joannis Zonaræ, εἰς τὸν Ἱεροσόλυμον Σωφρόνιον. Οἱ τῶν αὐτῶν δωρεῶν ἀξιωθῆναι ἐπιποθοῦντες τὰς τῶν ἁγίων μνήμας. Narratio miraculi sancti Georgii, de puero in captivitatem abducto, et præter spem liberato, Leone Phoca tum copiarum præfecto. Scriptum est a præsente et vidente. Ταῦτα οὖν καὶ ἡμεῖς συνεγράψαμεθα, ἅπερ τοῖς ὀφθαλμοῖς ἡμῶν ἑωράκαμεν καὶ ταῖς ὠσὶν ἡμῶν ἠκούσαμεν εἰς δόξαν [102] θεοῦ καὶ αἶνον, ἵνα μὴ τῇ χρονίᾳ παροδρομῇ λήθης βυθοῖς καὶ ἀγνωσίᾳ ἐπικαλυφθῇ τὸ παράδοξον τοῦ θαύματος, γεγονὸς ἐπὶ τῆς ἡμετέρας γενεᾶς. Hæc igitur nos conscripsimus, quæ oculis nostris vidimus et auribus nostris audimus in gloriam et laudem Dei, ne temporis decursu oblivionis profunditate atque ignorantiæ immergatur hoc admirabile miraculum nostræ ætate factum. Ὁ Κύριος ἐβασίλευσεν, ἀγαλλιάσθω ἡ γῆ. Joannis metropolitæ Euchaitarum, εἰς τὴν μνήμην τοῦ μεγάλου τροπαιοφόρου μετὰ τρίτην ἡμέραν τοῦ Πάσχα τελουμένην. Ὁ Κύριος ἡμῶν Ἰησοῦς Χριστὸς ὁ Σωτὴρ πάντων. Nicetæ rhetoris, λόγος διηγηματικὸς περὶ τῆς ἀθλήσεως καὶ εὑρέσεως καὶ ἀνακομιδῆς τῶν λειψάνων τοῦ ἁγίου πρωτομάρτυρος Στεφάνου. Ὁ Κύριος ἡμῶν Ἰησοῦς Χριστὸς ὁ Πατὴρ πάντων τῶν ἐλπιζομένων. Michaelis Pselli, λόγος εἰς τὴν ἀνακομιδὴν τοῦ τιμίου λειψάνου τοῦ ἁγίου πρωτομάρτυρος Στεφάνου, ἐκδυθεὶς αὐτοσχέδιος. Ὁ λόγος οὗτος ὁ τῆς ὁσίας ἡμῶν τὸν βίον ἄριστα διαζωγραφήσας ἀγαθοῦ τινος ἔθους. Manuelis Palæologi imperatoris oratio. Ὅτι δὲ μὴ ἀπογινώσκειν μήτε αὐτὸν μήτε ἕτερον, καὶ περὶ τῆς τοῦ Θεοῦ προνοίας καὶ φιλανθρωπίας. Ἀναγινώσκεται μετὰ τὸ ἀναγνωσθῆναι τὸν βίον τῆς ὁσίας Μαρίας τῆς Αἰγυπτίας. Peccatum rem omnium pessimam esse. Non esse desperandum neque de se neque de alio. Et de divina providentia et humanitate. Legitur postquam lecta fuerit vita sanctæ Mariæ Ægyptiacæ. Ὁ λογος τῷ μυροῤῥόᾳ Δημητρίῳ τὰ θαύματα. Joannis Stauracii chartophylacis Thessalonicensis, λόγος εἰς τὰ θαύματα τοῦ μυροῤῥόα μεγάλου Δημητρίου. Ὁ μέγας ἀπόστολος Παῦλος, ὁ τῶν μεγάλων μυστηρίων ἐξηγητής. Joannis monachi et presbyteri Eubœæ, λόγος εἰς τὴν σύλληψιν τῆς ἁγίας θεοτόκου. Ὁ μὲν αἰσθητὸς ἥλιος ὑπὲρ γῆν ἀνατέλλων,
 Procli patriarchæ Constantinopolitani, ἐγκώμιον εἰς τὸν ἅγιον πρωτομάρτυρα Στέφανον. Ὁ μὲν θεοπάτωρ Δαυῒδ τὸ ἀειθαλὲς, καὶ μετάρσιον. Nicetæ rhetoris Paphlagonis, ἐγκώμιον εἰς τὸν μέγαν Νικόλαον τὸν μυροβλύτην καὶ θαυματουργόν. Ὁ μὲν παλαιὸς τῶν ἀνθρωπίνων βίος μένων θανάτῳ κατάδικος. Basilii Seleuciensis episcopi, λόγος εἰς Θωμᾶν τὸν ἀπόστολον. Ὁ μὲν σκοπὸς εἷς ἐστιν. Gregorii Nysseni, εἰς τὸν βίον καὶ τὰ θαύματα Γρηγορίου τοῦ θαυματουργοῦ. Ὁ μὲν σκοπὸς εἷς ἐστιν ἡμῶν, καὶ τῶν πρὸ ἡμῶν φιλοπόνων. Leontii episcopi Neapolitani Cypriorum insulæ, εἰς τὰ λειπόμενα τοῦ βίου Ἰωάννου ἀρχιεπισκόπου Ἀλεξανδρείας τοῦ Ἐλεήμονος. Ὁ μονογενὴς Υἱὸς καὶ Λόγος τοῦ Θεοῦ. Cyrilli monachi et presbyteri Scythopolitani, περὶ τοῦ βίου τοῦ ἐν ἁγίοις Πατρὸς ἡμῶν Εὐθυμίου πρὸς ἀββᾶ Γεώργιον καὶ ἡγούμενον, ἐν κεφαλαίοις νθ´. Ὅποταν τὸ ἔαρ ἐπέλθῃ τὰ τῶν σωμάτων στοιχεῖα. Joannis episcopi Eubœæ, λόγος ἱστορικὸς εἰς τὴν ἁγίαν τοῦ Χριστοῦ γέννησιν. [103] Ὄρθρος ἡμῖν φαεινότατος, εὐσεβείας, καὶ λαμπρῶν θαυμάτων περιοχή. Michaelis archimandritæ, εἰς τὸν βίον καὶ τὰ θαύματα τοῦ ὁσίου Πατρὸς ἡμῶν Νικολάου. Ὅσαι τῶν πόλεων βούλονται τοῖς βασιλεύουσιν χάριν ἐκτίνειν. Demetrii Cydonii, λόγος εἰς τὸν Εὐαγγελισμὸν τῆς ὑπεραγίας θεοτόκου. Ὅσα μὲν τῷ παρόντι λόγῳ. Theodori Metochitæ Genici Logothetæ, ἐγκώμιον εἰς Γρηγόριον τὸν θεολόγον. Ὅσοι τῇ κενώσει τοῦ Λόγου, τῆς ἀληθείας περικειρέθεντες τὸ κάλυμμα. Andreæ Cretensis, λόγος εἰς τὴν Μεταμόρφωσιν τοῦ Κυρίου. Ὅταν εὕρωσιν οἱ φιλοπόναι οἴνου δαψίλειαν. Gregorii Nysseni, λόγος εἰς τὸν Ἀσπασμὸν τῆς παναγίας θεοτόκου Μαρίας. Ὁ τὸν μέγαν τῆς βροντῆς λόγον προτρεπόμενος ἐπαινεῖν. Nicetæ rhetoris, ἐγκώμιον εἰς τὸν ἅγιον ἀπόστολον καὶ εὐαγγελιστὴν Ἰωάννην. Ὁ τὸν παρόντα συγκεκριηκὼς σύλλογον τὴν χαρμόσυνον ταύτην. Josephi ἐγκώμιον εἰς τὸν ἅγιον Βαρθολομαῖον τὸν ἀπόστολον. Ὁ τοῦ Θεοῦ προαιώνιος καὶ ἀπερίληπτος καὶ παντοκράτωρ Λόγος. Gregorii Palamæ episcopi Thessalonicensis, περὶ τῆς κατὰ σάρκα τοῦ Κυρίου ἡμῶν οἰκονομίας, καὶ τῶν δι᾿ αὐτῆς κεχαρισμένων τοῖς ὡς ἀληθῶς εἰς αὐτὸν πιστεύουσι, καὶ τὰ ἑξῆς. Ὁ τῶν ἁγίων πνευμάτων Κύριος καὶ πάσης σαρκὸς ἐξουσιαστής. Pantaleonis diaconi et chartophylacis Magnæ Ecclesiæ, ἐγκώμιον εἰς τὸν ἀρχιστράτηγον Μιχαήλ. Ὁ τῶν ἄλλων πνευμάτων Κύριος καὶ πάσης σαρκὸς ἐξουσιαστής. Pantaleonis diaconi, εἰς τὸν μέγαν ἀρχιστράτηγον Μιχαήλ. Ὁ τῶν κατὰ Θεὸν πολιτευμάτων βίος ἐξιστορούμενος, ὑπόθεσις εὐφροσύνης τοῖς φιλοθέοις καθίσταται. Gregorii patriarchæ, βίος καὶ πολιτεία, καὶ μερικὴ θαυμάτων διήγησις τοῦ ὁσίου Πατρὸς ἡμῶν Λαζάρου, τοῦ ἐν τῷ Γαλησίῳ ὄρει.
@@ -33,13 +32,13 @@ DE SCRIPTIS SYMEONIS METAPHRASTE DIATRIBA.
 
 
 [103] {#pg.114.103}
-θεός. Joannis Thessalonicensis episcopi, ὕμνος εἰς  θεὸν, καὶ εἰς τὸν πανένδοξον ἀθλοφόρον Δημήτριον ἐξ μερικῇ διηγήσει τῶν αὐτοῦ θαυμάτων.
+θεός. Joannis Thessalonicensis episcopi, ὕμνος εἰς θεὸν, καὶ εἰς τὸν πανένδοξον ἀθλοφόρον Δημήτριον ἐξ μερικῇ διηγήσει τῶν αὐτοῦ θαυμάτων.
 Παραγενομένης τῆς τοῦ Χριστοῦ γεννήσεως ἑορτῆς. Eusebii Alexandrini λόγος εἰς τὴν Γέννησιν τοῦ Χριστοῦ
 Παράδοξος ἡ πανήγυρις, ὅτι καὶ τὸ ὑπὲρ οὗ συγκεκρότηται. Gregorii archidiaconi et referendarii Magnæ Ecclesiæ Constantinopolitanæ, λόγος ὅτι νομοῖς ἐγκωμίων οὐχ ὑπόκειται τὸ παράδοξον· καὶ ὅτι πατριάρχαι τρεῖς ἀνεξετάσαντο ἐκμαγεῖον εἶναι Χριστοῦ, ὅπερ ἀπὸ τὰ Ἔδεσσα μετὰ ἐννεακόσια ἔτη καὶ ἐννέα καὶ δέκα μετηγάγετο σπουδῇ βασιλέως ἐν ἔτει ͵ςυβ΄.
-Παράδοξον πραγμάτων δυσπαράδεκτος ἡ διήγησις, ἀλλ’ οὐ τοῖς τοῦ ἡμετέρου καὶ θείου πληρώματος.  Constantini Acropolitae magni logothetae, μαρτύριον εἰς τὸν ἅγιον μάρτυρα Νεόφυτον.
+Παράδοξον πραγμάτων δυσπαράδεκτος ἡ διήγησις, ἀλλ’ οὐ τοῖς τοῦ ἡμετέρου καὶ θείου πληρώματος. Constantini Acropolitae magni logothetae, μαρτύριον εἰς τὸν ἅγιον μάρτυρα Νεόφυτον.
 Πάρεστιν ἡ μνήμη Δημητρίου τοῦ μάρτυρος. Gregorii diaconi et referendarii, ἐγκώμιον εἰς τὸν μάρτυρα Δημήτριον.
 Παρ’ ἡμῖν δ’ οὖν οὐ σπάνια τὰ καλά, τὸ τοῦ λόγου Joannis Euchaitarum metropolitae, εἰς τὴν μνήμην τοῦ ἁγίου μάρτυρος Θεοδώρου, ἤτοι τοῦ Πεζοῦ.
-Πᾶσαι μὲν αἱ μαρτυρίαι καὶ πανηγύρεις θαυμαστὴν λαμπρότητα, Procli patriarchae Constantinopolitani, ἐγκώμιον εἰς τὴν ἁγίαν Παρθένον καὶ  Θεοτόκον.
+Πᾶσαι μὲν αἱ μαρτυρίαι καὶ πανηγύρεις θαυμαστὴν λαμπρότητα, Procli patriarchae Constantinopolitani, ἐγκώμιον εἰς τὴν ἁγίαν Παρθένον καὶ Θεοτόκον.
 [106] Πᾶσα ἑορτὴ καὶ πρᾶξις τοῦ Κυρίου ἡμῶν Ἰησοῦ Χριστοῦ. Ephraemii Siri, λόγος εἰς τὸν Σταυρόν.
 Πᾶσα μὲν μαρτύρων Χριστοῦ τελετὴ καὶ πανήγυρις. Michaelis monachi, ἐγκώμιον εἰς τὸν πανένδοξον τοῦ Χριστοῦ ἀπόστολον Φίλιππον.
 Πᾶσα μὲν σωτήριος ἑορτή. Leonis imperatoris, λόγος εἰς τὴν Μεταμόρφωσιν τοῦ Σωτῆρος.

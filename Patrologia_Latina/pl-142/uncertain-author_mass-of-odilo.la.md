@@ -1,17 +1,17 @@
 ---
-id: pl.142.1452
-sigla: pl.142.mass-of-odilo
+id: pl.142.1452.la
+work: pl.142.1452
 title: "Mass of Odilo"
-work: "Mass of Odilo"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 142"
+authority-type: father
+edition: "PL 142"
 columns: "142–1044B"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1452.xml)"
 status: current
-anchors: "sigla.reference — {#pl.142.colN}"
+anchors: "migne-column — {#pl.142.colN}"
 ---
 
 # Mass of Odilo
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.142.colN}"
 **Author**: Uncertain author  
 **Series**: PL 142  
 **Columns**: 142–1044B  
-
 [142] {#pl.142.142}
 Missa Odilonis
 MISSA BEATI ODILONIS. ( Ubi supra. )

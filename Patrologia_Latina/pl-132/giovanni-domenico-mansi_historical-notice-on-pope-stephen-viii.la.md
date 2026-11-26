@@ -1,17 +1,17 @@
 ---
-id: pl.132.6679
-sigla: pl.132.historical-notice-on-pope-stephen-viii
+id: pl.132.6679.la
+work: pl.132.6679
 title: "Historical notice on Pope Stephen VIII"
-work: "Historical notice on Pope Stephen VIII"
 creator: "Giovanni Domenico Mansi"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 132"
+authority-type: father
+edition: "PL 132"
 columns: "132–1051A"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6679.xml)"
 status: current
-anchors: "sigla.reference — {#pl.132.colN}"
+anchors: "migne-column — {#pl.132.colN}"
 ---
 
 # Historical notice on Pope Stephen VIII
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.132.colN}"
 **Author**: Giovanni Domenico Mansi  
 **Series**: PL 132  
 **Columns**: 132–1051A  
-
 [132] {#pl.132.132}
 Notitia historica
 NOTITIA HISTORICA(Apud Mansi, Conciliorum collect., tom. XVIII, col. 381.)

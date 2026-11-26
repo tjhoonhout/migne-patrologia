@@ -1,17 +1,17 @@
 ---
-id: pl.149.5434
-sigla: pl.149.on-the-truth-of-the-body-and-blood-of-christ-in-the-eucharis
+id: pl.149.5434.la
+work: pl.149.5434
 title: "On the Truth of the Body and Blood of Christ in the Eucharist"
-work: "On the Truth of the Body and Blood of Christ in the Eucharist"
 creator: "Guitmond of Aversa"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 149"
+authority-type: father
+edition: "PL 149"
 columns: "149"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5434.xml)"
 status: current
-anchors: "sigla.reference — {#pl.149.colN}"
+anchors: "migne-column — {#pl.149.colN}"
 ---
 
 # On the Truth of the Body and Blood of Christ in the Eucharist
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.149.colN}"
 **Author**: Guitmond of Aversa  
 **Series**: PL 149  
 **Columns**: 149  
-
 [149] {#pl.149.149}
 De corporis et sanguinis Christi veritate in Eucharistia
 GUITMUNDI ARCHIEPISCOPI AVERSANI DE CORPORIS ET SANGUINIS CHRISTI VERITATE IN EUCHARISTIA LIBRI TRES. Interlocutoribus ipso GUITMUNDO et ROGERIO, Benedicti instituti confratribus. (Biblioth. Pat. XVIII, 441.)
@@ -355,5 +354,5 @@ GUITMUNDUS.
 Ut igitur ad quid totus sermo noster profecerit, breviter ostendamus, quoniam sacrificium nostrum nec umbra tantum vel figura carnis et sanguinis Christi esse, nec Christum intra se impanatum tegere juxta Berengarium potest, neque vero substantiam panis et vini ex parte mutari, et ex parte non mutatam permanere veritas patitur; neque post mutationem in id quod fuerat reverti, aut in aliud quidquam mutari jam ultra fas est. Restat ut haec tantum sit Deo juvante mera et solida fides ut totus ille panis et totum illud vinum altaris Dominici, ita per divinam consecrationem substantialiter, commutentur in carnem et sanguinem Christi, ut postea jam in aeternum aliud nihil omnino quam caro et sanguis Salvatoris Domini Dei nostri Jesu Christi esse possint. Cui pro tanta charitate gratias referamus aeternas: regnanti cum Deo Patre et Spiritu sancto, per infinita saecula saeculorum. Amen.
 
 
-[149] {#pl.149.149}
+[149] {#pl.149.149.2}
 Quod Guitmundus indicare videtur species sacramentales Eucharistiae revera non corrumpi, aut putrefieri, vel a muribus posse corrodi, aut ab aliis animantibus devorari, sed haec tantum secundum apparentiam fieri, non satis cum placitis sincerae theologiae consonat, quae vere species illas alterari, corrumpi, ab animantibusque mandi posse, quamprimum eaedem illae numero species desinunt, desinere quoque esse sub speciebus corpus Domini. Vide S. Thom. III p, .q. 77, art. 3, 4, 5, 6, 7.

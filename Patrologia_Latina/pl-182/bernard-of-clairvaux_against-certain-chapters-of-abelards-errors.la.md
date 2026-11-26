@@ -1,17 +1,17 @@
 ---
-id: pl.182.3123
-sigla: pl.182.against-certain-chapters-of-abelards-errors
+id: pl.182.3123.la
+work: pl.182.3123
 title: "Against Certain Chapters of Abelard's Errors"
-work: "Against Certain Chapters of Abelard's Errors"
 creator: "Bernard of Clairvaux"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 182"
+authority-type: father
+edition: "PL 182"
 columns: "182"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3123.xml)"
 status: current
-anchors: "sigla.reference — {#pl.182.colN}"
+anchors: "migne-column — {#pl.182.colN}"
 ---
 
 # Against Certain Chapters of Abelard's Errors
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.182.colN}"
 **Author**: Bernard of Clairvaux  
 **Series**: PL 182  
 **Columns**: 182  
-
 [182] {#pl.182.182}
 Contra quaedam Capitula errorum Abaelardi
 S. BERNARDI ABBATIS CONTRA QUAEDAM CAPITULA ERRORUM ABAELARDI EPISTOLA CXC SEU TRACTATUS AD INNOCENTIUM II PONTIFICEM
@@ -175,5 +174,5 @@ CAPUT IX. Christum venisse in mundum, non solius instructionis nostrae, sed et l
 26. Haec, Domine, Pater, de labore manuum pueri vestri qualiacunque tenetis, adversus pauca quidem novae haereseos capitula: ubi etsi non aliud quam zelum agnoscitis meum, tamen propriae interim conscientiae satisfeci. Nam cum non esset quod agerem pro injuria fidei quam dolebam; operae mihi pretium arbitror, si illum monui, cujus arma potentia a Deo ad destructionem contrariarum assertionum, ad destruendam omnem altitudinem extollentem se adversus scientiam Dei, et in captivitatem redigendum omnem intellectum in obsequium Christi. Sunt et alia in aliis ejus scriptis non pauca, nec minus mala capitula, ad quae nec temporis, nec epistolae angustia respondere permittit. Quanquam nec necessarium putem, cum sint adeo manifesta, ut ipsa etiam vulgata fide facile refellantur. Collegi tamen aliqua, et transmisi.
 
 
-[182] {#pl.182.182}
+[182] {#pl.182.182.2}
 In aliis editis Nescio quid: at in scriptis Nescio absolute, et rectius, ut sit sensus, Abaelardum ad nullam quaestionem haerere, nec inscientiam suam fateri. Haec ad sensum ex lib. II Introductionis ad Theologiam, quam deinceps Theologiam simpliciter appellabimus. Verba haec sunt pag. 1060: Cito autem sive facile credit, qui indiscrete atque improvide de his quae dicunt prius acquiescit, quam hoc ei quod persuadetur ignota ratione, quantum valet discutiat, an scilicet adhiberi ei fidem conveniat. Haec item ad sensum ibid. pag. 1063. Quid prodest locutionis integritas, quam non sequitur intellectus audientis? etc. Id sibi per malitiam aut per errorem impositum queritur Abaelardus in Apologia sua, pag. 331, atque tanquam diabolica quaedam se abhorrere et detestari dicit. Verum anonymus ejus quondam discipulus, postea impugnator, editus in tomo IV Bibliothecae Cisterciensis, Abaelardum mendacii hoc loco arguit pag. 209: Ac primum requiro, inquit, cur sanctae religionis et magni nominis abbatem insimulet falsa dixisse, quia in Theologia sua scripserit, Filium esse quamdam potentiam, Spiritum sanctum nullam? etc. Tum probat id ab ipso Abaelardo dictum, referendo ejus verba quasi ex Apologia, in qua modo ea non leguntur, uti nec ea quae idem anonymus refert pag. 242. Sed Abaelardus in Theologia sua de Filio docet in lib. I, pag. 991: Est itaque divina Sapientia quaedam divina potentia, etc.; et in libro II de Filio et Spiritu sancto, ut mox notabimus. Abaelardi verba haec sunt in lib. I, pag. 1085: Cum itaque tam Filius, quam Spiritus sanctus ex Patre sit, hic quidem genitus, ille procedens; differt in eo generatio ipsa a processione, quod is qui generatur, ex ipsa Patris substantia est, cum ipsa (ut dictum est) Sapientia, hoc est ipsum esse habeat, ut sit quaedam potentia: ipse vero charitatis affectus magis ad benignitatem animi quam ad potentiam attineat. Unde bene Filius ex Patre gigni dicitur, hoc est, ex ipsa Patris substantia proprie dicitur esse, etc. Immerito itaque, ne dicam impudenter, id a se prolatum inficiatur Abaelardus in Apologia sua, atque malitiae vel ignorantiae imputat. Editi addunt fides, quod nomen deest in codicibus manuscriptis. Vox Augustino familiaris ad significandam catholicam fidem vel Ecclesiam, in Confession. passim, ut lib. V, cap. 14; lib. VI, cap. 4; lib. VII, cap. 1, et in libro contra Mendacium, cap. 7. Confer Bernardum, lib. III de Consideratione, n. 3, et sermones in Cantica 64 et 65, n. 8, ac 66 n. 4. Hanc de Deo notionem probat maxime Anselmus in Monologio et in Apologetico, statim ab initio. Legesis Guillelmi Sancti-Theoderici abbatis caput 2 contra Abaelardum. Eodem fere modo in Abaelardum invehitur Gualterus episcopus Laudunensis in epistola ad eum, tomo II Spicilegii, pag. 473. Hoc argumentum attingit Abaelardus lib. II Commentarii in Epistolam ad Romanos, quaestione prima: tunc infert pag. 553 et 554, Si qua vero desunt perfectioni, Theologiae nostrae tractatui reservamus. At mutila est Abaelardi Theologia vulgata, in qua non inveni verba, quae mox refert Bernardus, tametsi quae hic irreverenter dicta contra Patres ex Abaelardo memorantur, apud eum fere leguntur in Theologiae lib. II, pag. 1118, ubi de potentia Dei; diserte vero in Abaelardi capitulo IX, supra col. 1437. Abaelardum Id est offendit, peccavit, quasi facere foras, id est extra rationem, ex Glossario Cangiano et aliis. Abaelardi. Haec quidem apud Abaelardum lib. 2 in Epist. ad Romanos, pag. 550, sed quaestionem proponendo, non asserendo, uti et ea quae sequuntur. Hunc contextum in eam rem etiam adducit Abaelardus pag. 555. Et haec ipsa verba leguntur apud Abaelardum eodem in loco, pag. 552. Sed interrogandi modo: tametsi ejus solutio, quae subsequitur, ab hac doctrina non recedit. Ergo malignas ejusmodi quaestiones sensit Bernardus. Nunc contrario sensu locum hunc Vulgata legi. Haec omnia quae hic ex Abaelardo referuntur, interrogantis sunt, pag. 552 et 553. Et merito quidem haec tanquam Abaelardi placita refert Bernardus, cum in solutione ea non diluat, sed approbare videatur. Idem censent Theologi Parisienses initio operum Abaelardi. Et sane Abaelardus non negavit hanc suam fuisse mentem, nec id sibi (quod in aliis solet) per calumniam impositum causatur: sed opposito testimonio emendavit in Apologia sua, his verbis: Solum Filium Dei incarnatum profiteor, ut nos a servitute peccati et a jugo diaboli liberaret, et supernae aditum vitae morte sua reseraret. Haec et quae sequuntur ad sensum invenio in solutione pag. 553 et pag. 584, non de verbo.

@@ -1,17 +1,17 @@
 ---
-id: pl.150.134
-sigla: pl.150.charter-for-the-foundation-of-a-church
+id: pl.150.134.la
+work: pl.150.134
 title: "Charter for the foundation of a church"
-work: "Charter for the foundation of a church"
 creator: "Agano of Autun"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 150"
+authority-type: father
+edition: "PL 150"
 columns: "150"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/134.xml)"
 status: current
-anchors: "sigla.reference — {#pl.150.colN}"
+anchors: "migne-column — {#pl.150.colN}"
 ---
 
 # Charter for the foundation of a church
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.150.colN}"
 **Author**: Agano of Autun  
 **Series**: PL 150  
 **Columns**: 150  
-
 [150] {#pl.150.150}
 Charta pro fundatione ecclesiae
 CHARTA AGANONIS PRO FUNDATIONE ECCLESIAE S. GERMANI ET S. SATURNINI DE PLANESIA( Gall. Christ., nov. edit., t. IV, append., p. 82.)

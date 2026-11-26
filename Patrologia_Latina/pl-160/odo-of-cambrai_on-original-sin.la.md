@@ -1,17 +1,17 @@
 ---
-id: pl.160.7167
-sigla: pl.160.on-original-sin
+id: pl.160.7167.la
+work: pl.160.7167
 title: "On Original Sin"
-work: "On Original Sin"
 creator: "Odo of Cambrai"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 160"
+authority-type: father
+edition: "PL 160"
 columns: "160–1102D"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7167.xml)"
 status: current
-anchors: "sigla.reference — {#pl.160.colN}"
+anchors: "migne-column — {#pl.160.colN}"
 ---
 
 # On Original Sin
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.160.colN}"
 **Author**: Odo of Cambrai  
 **Series**: PL 160  
 **Columns**: 160–1102D  
-
 [160] {#pl.160.160}
 De peccato originali
 DE PECCATO ORIGINALI LIBRI TRES.

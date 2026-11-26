@@ -1,17 +1,17 @@
 ---
-id: pl.012.1301
-sigla: pl.12.index-to-philastrius
+id: pl.012.1301.la
+work: pl.012.1301
 title: "Index to Philastrius"
-work: "Index to Philastrius"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 12"
+authority-type: father
+edition: "PL 12"
 columns: "12"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1301.xml)"
 status: current
-anchors: "sigla.reference — {#pl.12.colN}"
+anchors: "migne-column — {#pl.12.colN}"
 ---
 
 # Index to Philastrius
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.12.colN}"
 **Author**: Uncertain author  
 **Series**: PL 12  
 **Columns**: 12  
-
 [12] {#pl.12.12}
 Index in Philastrium
 INDEX IN PHILASTRIUM.

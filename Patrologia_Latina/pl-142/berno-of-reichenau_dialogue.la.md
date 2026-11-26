@@ -1,17 +1,17 @@
 ---
-id: pl.142.3207
-sigla: pl.142.dialogue
+id: pl.142.3207.la
+work: pl.142.3207
 title: "Dialogue"
-work: "Dialogue"
 creator: "Berno of Reichenau"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 142"
+authority-type: father
+edition: "PL 142"
 columns: "142–1098A"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3207.xml)"
 status: current
-anchors: "sigla.reference — {#pl.142.colN}"
+anchors: "migne-column — {#pl.142.colN}"
 ---
 
 # Dialogue
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.142.colN}"
 **Author**: Berno of Reichenau  
 **Series**: PL 142  
 **Columns**: 142–1098A  
-
 [142] {#pl.142.142}
 Dialogus
 BERNONIS ABBATIS AUGIAE DIVITIS DIALOGUS QUALITER QUATUOR TEMPORUM JEJUNIA PER SUA SABBATA SINT OBSERVANDA.(Apud Pez, ubi supra, p. 53.)

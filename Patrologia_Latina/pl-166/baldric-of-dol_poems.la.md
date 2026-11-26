@@ -1,17 +1,17 @@
 ---
-id: pl.166.2915
-sigla: pl.166.poems
+id: pl.166.2915.la
+work: pl.166.2915
 title: "Poems"
-work: "Poems"
 creator: "Baldric of Dol"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 166"
+authority-type: father
+edition: "PL 166"
 columns: "166"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2915.xml)"
 status: current
-anchors: "sigla.reference — {#pl.166.colN}"
+anchors: "migne-column — {#pl.166.colN}"
 ---
 
 # Poems
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.166.colN}"
 **Author**: Baldric of Dol  
 **Series**: PL 166  
 **Columns**: 166  
-
 [166] {#pl.166.166}
 Carmina
 BALDRICI DOLENSIS EPISCOPI CARMINA HISTORICA.(Edidit DUCHESNE, Script. hist. Franc., IV, 151, ex veteri codice ms. bibliothecae viri et Alexandri Petavii, senatoris Parisiensis.)
@@ -668,5 +667,5 @@ Versus Odonis ad abbatem.
 Hanc, Baldrice, tibi mittit tuus Odo salutem, A te rescribi quam cupit ipse sibi. Nuper, amice, tuum tenui legique libellum, Credere vix potui temporis hujus opus. Tantum pondus erat verbis, facundia tanta, Posset ut haec credi composuisse Maro. Inter amicorum scribi mea nomina sperans, Devolvi librum terque quaterque tuum. Vel levis ulla mei non est ibi mentio facta, Commovit mentem res nimis ista meam. Scilicet indignum me, vir facunde, putasti, Carmine quem velles perpetuare tuo. Attamen urna, lepus, corvus quoque, cancer, aselli, In coelo stellae te quoque teste nitent. Et post tantorum tot nomina clara virorum Viles bestiolae coelica regna tenent. Me quoque multorum post nomina clara virorum, Fac tua coelestis pagina suscipiat. Haereat in libri, rogo, margine distichon unum, Inscriptus valeat quo tuus Odo legi. Si meritis precibusque meis quaesita negabis, Extorquebo tamen improbitate mea. Haec mea saepe tibi trivialia carmina mittam, Sic indignanti quod precor excutiam.
 
 
-[166] {#pl.166.166}
+[166] {#pl.166.166.2}
 Al. sit ei coelestis alumna.

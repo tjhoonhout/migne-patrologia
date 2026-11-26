@@ -1,30 +1,29 @@
 ---
-id: pl.189.7611
-sigla: pl.189.letter-to-peter-the-venerable
+id: pl.189.7611.la
+work: pl.189.7611
 title: "Letter to Peter the Venerable"
-work: "Letter to Peter the Venerable"
 creator: "Peter of Poitiers"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 189"
-columns: "189–0059B"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 189"
+columns: "189–59B"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7611.xml)"
 status: current
-anchors: "sigla.reference — {#pl.189.colN}"
+anchors: "migne-column — {#pl.189.colN}"
 ---
 
 # Letter to Peter the Venerable
 
 **Author**: Peter of Poitiers  
 **Series**: PL 189  
-**Columns**: 189–0059B  
-
+**Columns**: 189–59B  
 [189] {#pl.189.189}
 Epistola ad Petrum Venerabilem
 EJUSDEM PETRI EPISTOLA AD DOMNUM PETRUM ABBATEM CLUNIACENSEM.
 Reverentissimo domino ac dulcissimo Patri suo PETRO sanctae Cluniacensis Ecclesiae abbati, PETRUS Pictaviensis peccator et infirmus monachus, quidquid optimo Patri devotissimus filius.
 
 
-[0059B] {#pl.189.0059b}
+[59B] {#pl.189.59b}
 Vidi, Pater charissime, inspexique libellum studiosius, qui vix aliquo temporis intervallo de manu mea recedens, quanto frequentius legitur, tanto amplius legentis animum trahit: quanto subtilius discutitur, tanto dulcius sapit. Et, o scriptura, omnifaria laude dignissima! quae, ut Flaccus ille ait: Judicis argutum nusquam formidat acumen (HORAT. De art poet., vers. 364), fons sapientiae, fons eloquentiae, fons eruditionis, omnes ingeniorum nostrorum lucernulas subito coruscantis eloquii fulgore reverberasti. Ego certe me hactenusaliquid scire putabam. Jam vero, vir disertissime, non solum mei similes, verum etiam omnes nostri temporis, qui vel valent, vel se aliquid valere putant in litteris, in vestri comparatione quid sumus? Vere ego cum vestra lucidissima, sapientissima, et argutissima dicta respicio, ac deinde ad mea inepta, puerilia et insulsa recurro valde quod me aliquid unquam scire putaverim, erubesco. Et quidem noveram jam diu est, universis Galliae nostrae philosophis, his maxime temporibus, quibus ad occasum cuncta ruunt, sed et ipsa studia, vestri acumen ingenii praeminere. Verum ex quo praefatum codicem vidi, non modo istis, quia parum est, vestram excellentiam praefero, sed et quibusque anteriorum temporum perfectissimis eam comparare non dubito. Ita quippe omnium liberalium disciplinarum scientiam vos assecutum videmus, ut nisi ab illo, per quem dona scientiae unicuique distribuuntur, cor vestrum occulta inspiratione jugiter illustrari sciremus, hominem pene adhuc primaevum, et (quod mirabilius est) nostri saeculi aetate quo funditus intermissa et emortua cernimus studia litterarum, tanta comprehendere potuisse, ultra quam credi valeat, miraremur. Nam, ut de divinis litteris taceam, quas utrumque Testamentum memoriter retinendo, in promptu semper habetis, quis unquam Plato subtilius, quis Aristoteles argumentosius, quis Cicero pulchrius aut copiosius aliquando quidquam disseruit? Quis grammaticus instructior, quis rhetoricus ornatior, quis dialecticus fortior, quis arithmeticus numerosior, quis geometricus regularior, quis musicus cantilenosior, quis astronomicus perspicacior exstitit? Sed et si de sanctis Patribus aliquid dicere audeamus, vos ab unoquoque quatuor fluminum paradisi, quae post sanctos evangelistas totum orbem irrigant, aliquid simile reportatis, quia cum Hieronymo velox, cum Augustino profusus, cum Ambrosio profundus, cum Gregorio clarus inceditis. Expergiscimini ergo, vir eloquentissime, et fidelibus conservis doctrinae cibaria, quibus certe cunctis decessoribus vestris plenius abundatis, non solum loquendo, sed etiam scribendo, erogare studete. Ita quippe non nobis solummodo, verum quibusque remotissimis nec praesentibus tantum, sed et futuri temporis Christianis multum prodesse valebitis, si more Patrum vestrorum, prout vobis Spiritus divinus suggesserit, in sermonibus in epistolis, diversisque tractatibus, tam praeclari monumenta ingenii posterorum memoriae relinquatis. Ad hoc enim sublimi Ecclesiae suae specula sanctitatem vestram providentia superna constituit, quatenus per viam Sion ad aeternae Jerusalem gaudia festinantes, ab infestantium Babyloniorum incursionibus defendatis, omnesque viatores erraticos, ad viae regiae semitam, tota die et nocte non tacendo, reducere valeatis. Date igitur operam, o magnum nostri saeculi decus, o clarum sidus mundo divinitus ortum, ne creditus vobis thesaurus inutiliter lateat, sed magis magisque nummulariis erogatus, perque vestram industriam centuplicatus, nobis et vobis sublimem immortalitatis gradum acquirat. Scio me valde temerarium esse, quia taliter exhortari vos audeo, sed ignoscat mihi serenissima pietas, de qua multum praesumo. Nam quia Pater amantissime, jactantiam omni studio declinatis, non mediocriter timeo, ne forte quasi sub hac intentione nimium latere velitis. Providendum est, vir discretissime, ne dum laudari ab hominibus nimium fugitis, ea quibus a bono patre familias fidelis ille servus evangelicus plurimum laudari merebitur (Matth. XXV) . omittatis. Considerate, obsecro, quia sancti Patres nostri hujusmodi occasiones inveniendo nihil olim scripsissent, sed quamlibet bonam vitam inerti silentio transegissent, procul dubio nec tantos Deo populos acquisissent, nec apud nos modo tam celebrem, dulcemque memoriam habuissent. Scribendo autem, et Deo placere meruerunt per duplicem fructum sanctae praedicationis, et cunctis post se venientibus exemplum praebuerunt piae imitationis. Inde est quod tantum sui amorem fidelium cordibus impresserunt, dum in eis Deus loquens attenditur, et doctrina sancti Spiritus honoratur. Fit autem divina gratia mirabiliter operante, ut dum charitatem Dei legentium vel audientium mentibus accendunt, ipsi etiam apud fideles Dei causa amoris ejus amabiles et desiderantissimi existant: quodque pia jucunditate admirari possumus, jampridem mortui in suis sermonibus vivant: et cum corporaliter non videantur, spiritualiter quotidie praesentiam suam nobis exhibeant. Verum quid facio ego, majestati vestrae talia persuadendo, et quasi rem difficilem vel alienam a personae vestrae officio, verborum superfluitatibus extollendo cum scribendi studium speciali praerogativa Cluniasenses abbates a temporibus antiquis obtineant? Nec certe sola autoritate compelluntur ut scribant; sed et si non fecerint, sicut degeneres, multumque patriae formae dissimiles, necesse est erubescant. De quorum Patribus gloriosissimis solus ille pro exemplo nobis sufficiat, qui et prima civitatis nostrae fundamenta locavit, primusque tantae reipublicae princeps, primus tanti coenobii Pater, primus tantorum in Christo filiorum genitor et nutritor esse promeruit. Odonem dico beatissimum, vitae sanctitate praecipuum, doctrina et miraculis gloriosum. Qui quoniam non solum apud nos sed et per omnes pene Latinitatis ecclesias, maxime ob istiusmodi studia celeberrimus esse dignoscitur cunctis successoribus suis hujus officii gratiam jure haereditario transmisisse suoque principio quasi dedicasse videtur. Quod si quosdam eorum nihil penitus scripsisse objicitis, excusatur Heimardus cum utroque Hugone: quibus videlicet illa eruditionis perfectio defuit. Excusatur Maiolus, quia fortasis ad hoc vacuum tempus non habuit. Vos autem quam excusationem affertis, qui, si istis comparemini, solus inter eos linguam habetis? Orante pro me beatitudinem vestram Deus misericors et omnipotens hic et in aeternum custodiat, domine sancte, meritoque venerabilis et dilectissime Pater.

@@ -1,17 +1,17 @@
 ---
-id: pl.040.947
-sigla: pl.40.on-the-assumption-of-the-blessed-virgin-mary
+id: pl.040.947.la
+work: pl.040.947
 title: "On the Assumption of the Blessed Virgin Mary"
-work: "On the Assumption of the Blessed Virgin Mary"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 40"
+authority-type: father
+edition: "PL 40"
 columns: "40"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/947.xml)"
 status: current
-anchors: "sigla.reference — {#pl.40.colN}"
+anchors: "migne-column — {#pl.40.colN}"
 ---
 
 # On the Assumption of the Blessed Virgin Mary
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.40.colN}"
 **Author**: Uncertain author  
 **Series**: PL 40  
 **Columns**: 40  
-
 [40] {#pl.40.40}
 De assumptione B. Mariae Virginis
 DE ASSUMPTIONE BEATAE MARIAE VIRGINIS LIBER UNUS. INCERTI AUCTORIS AC PII.
@@ -86,5 +85,5 @@ CAPUT IX. Quo animo praedicta asseruerit auctor.
 Suscipiat igitur hunc sensum fraterna Charitas vestra, secundum quod Spiritus Christi inspiravit. Ostensa sunt ex parte, quae taliter me hortata sunt dicere. Si quis autem refragari his elegerit, cum dicere non velit, haec non posse Christum: proferat quare non conveniat velle, ac per hoc non esse. Et si se veraciter consilium Dei de his nosse manifestaverit, incipiam ei credere, de quibus aliter non praesumpsi 13 sentire: miraborque illum altitudinem consilii divini investigasse, quam me cum Apostolo digna reverentia videor debere admirari, dicens: O altitudo divitiarum sapientiae et scientiae Dei, quam inscrutabilia sunt judicia ejus, et investigabiles viae ejus (Rom. XI, 33) ! Et quia, secundum eumdem apostolum, ex parte cognoscimus, et ex parte prophetamus (I Cor. XIII, 9) : dixi de his, etsi non quantum est, tamen quemadmodum me dicere debuisse credidi. Si ergo vera sunt quae scripsi; tibi gratias ago, Christe, quia de sancta Virgine matre tua nisi quod pium est ac dignum visum sentire non potui. Si ergo dixi ut debui, approba, Christe, obsecro, tu et tui: sin autem ut non debui, ignosce tu et tui? Qui cum Deo Patre et Spiritu sancto vivis et regnas per omnia saecula saeculorum. Amen.
 
 
-[40] {#pl.40.40}
+[40] {#pl.40.40.2}
 Mss., et perpetuae virginis Mariae matris Domini. --Hic liber scriptus putatur aetate Caroli M., quia lib. 1 Capitular., c. 158, caeteris anni recensitis festivitatibus ait, « de Assumptione interrogandum relinquimus. » Istud vero an respiciat libri exordium, anve hic ipse liber sit, qui in indice operum Alcuini apud Gibabum centuria 2 Script. Brit. hoc notatur titulo, Responsiones ad interrogata, non definimus. Ita Ms. Regius. At Corbeiensis, administratrice. Alter Regius, administratione. Editi, administrator. Cod. Corbeiensis, humanitate. Alias, quam. Mss. hic praefigunt: Incipit sermo Mss., instruat. Mss., Adam. Editi, licet. Ita unus Regius Ms. in Corbeiensi, necesse est valeat, omisso, nec. At editi, nec est, nec valet. Mss., laborandum. Sic Mss. At editi, pro amore filii, verum etiam imitatione morum tanquam pro reverentia Dei. Maria, etc. Mss. duo, usum. Editi, possum.

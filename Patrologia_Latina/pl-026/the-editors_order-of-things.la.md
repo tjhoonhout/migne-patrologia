@@ -1,17 +1,17 @@
 ---
-id: pl.026.4258
-sigla: pl.26.order-of-things
+id: pl.026.4258.la
+work: pl.026.4258
 title: "Order of things"
-work: "Order of things"
 creator: "The Editors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 26"
+authority-type: father
+edition: "PL 26"
 columns: "26–1328"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4258.xml)"
 status: current
-anchors: "sigla.reference — {#pl.26.colN}"
+anchors: "migne-column — {#pl.26.colN}"
 ---
 
 # Order of things
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.26.colN}"
 **Author**: The Editors  
 **Series**: PL 26  
 **Columns**: 26–1328  
-
 [26] {#pl.26.26}
 Ordo rerum
 ORDO RERUM QUAE IN HOC TOMO CONTINENTUR.

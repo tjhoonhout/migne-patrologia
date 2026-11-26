@@ -1,17 +1,17 @@
 ---
-id: pl.078.7014
-sigla: pl.78.dedication-letter
+id: pl.078.7014.la
+work: pl.078.7014
 title: "Dedication Letter"
-work: "Dedication Letter"
 creator: "Hugo Menardus"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 78"
+authority-type: father
+edition: "PL 78"
 columns: "78"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7014.xml)"
 status: current
-anchors: "sigla.reference — {#pl.78.colN}"
+anchors: "migne-column — {#pl.78.colN}"
 ---
 
 # Dedication Letter
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.78.colN}"
 **Author**: Hugo Menardus  
 **Series**: PL 78  
 **Columns**: 78  
-
 [78] {#pl.78.78}
 Epistola dedicatoria
 D. HUGONIS MENARDI EPISTOLA DEDICATORIA AD EMINENTISSIMUM S. R. E. CARDINALEM ARMANDUM JOANNEM, DUCEM DE RICHELIEU, ET PAREM FRANCIAE.

@@ -1,17 +1,17 @@
 ---
-id: pl.213.6615
-sigla: pl.213.on-the-mitrale-of-sicard
+id: pl.213.6615.la
+work: pl.213.6615
 title: "On the Mitrale of Sicard"
-work: "On the Mitrale of Sicard"
 creator: "Angelo Mai"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 213"
+authority-type: father
+edition: "PL 213"
 columns: "213"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6615.xml)"
 status: current
-anchors: "sigla.reference — {#pl.213.colN}"
+anchors: "migne-column — {#pl.213.colN}"
 ---
 
 # On the Mitrale of Sicard
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.213.colN}"
 **Author**: Angelo Mai  
 **Series**: PL 213  
 **Columns**: 213  
-
 [213] {#pl.213.213}
 De mitrali Sicardi
 DE SICARDI MITRALI SEU TRACTATU DE OFFICIIS ECCLESIASTICIS.(MAII, Spicileg. Rom., tom. VI, p. 583, Praef. ad Fragmenta ex Mitrali Sicardi. )

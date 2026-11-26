@@ -1,17 +1,17 @@
 ---
-id: pl.221.4131
-sigla: pl.221.methodical-index
+id: pl.221.4131.la
+work: pl.221.4131
 title: "Methodical index"
-work: "Methodical index"
 creator: "The Editors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 221"
+authority-type: father
+edition: "PL 221"
 columns: "221–1276"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4131.xml)"
 status: current
-anchors: "sigla.reference — {#pl.221.colN}"
+anchors: "migne-column — {#pl.221.colN}"
 ---
 
 # Methodical index
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.221.colN}"
 **Author**: The Editors  
 **Series**: PL 221  
 **Columns**: 221–1276  
-
 [221] {#pl.221.221}
 Index methodicus
 CCXXXV. INDEX METHODICUS, ORDINE ALPHABETICO DIGESTUS, AUCTORUM ET OPERUM HUJUS PATROLOGIAE, NOBILIUMQUE PERSONARUM MEMORABILIUMQUE RERUM QUAE IN ILLA CONTINENTUR, HOC EST:

@@ -1,17 +1,17 @@
 ---
-id: pg.005.82
-sigla: pg.5.notices-and-fragments-of-melito
+id: pg.005.82.grc
+work: pg.005.82
 title: "Notices and Fragments of Melito"
-work: "Notices and Fragments of Melito"
 creator: "Melito of Sardis"
 language: grc
 original-language: yes
-authority-type: patristic
-volume: "PG 5"
+authority-type: father
+edition: "PG 5"
 columns: "1145–1249"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Graeca (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pg/82.xml)"
 status: current
-anchors: "sigla.reference — {#pg.5.colN}"
+anchors: "migne-column — {#pg.5.colN}"
 ---
 
 # Notices and Fragments of Melito
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pg.5.colN}"
 **Author**: Melito of Sardis  
 **Series**: PG 5  
 **Columns**: 1145–1249  
-
 [1145] {#pg.5.1145}
 
 
@@ -135,16 +134,13 @@ Alterum fragmentum Eusebius cit. loc. iterum dabit, quod ex Apologia ad Marc. Au
 
 
 [1211] {#pg.5.1211}
-ἔθνεσι κατὰ τὴν Αὐγούστου τοῦ σοῦ προγόνου, μεγάλην ἀρχὴν, ἐγενήθη μάλιστα τῇ σῇ βασιλείᾳ αἴσιον ἀγαθόν. Ἔκτοτε γὰρ εἰς μέγα καὶ λαμπρὸν τὰ Ῥωμαίων ηὐξήθη κράτος, οὗ σὺ διάδοχος εὐκταῖος γέγονάς τε καὶ ἔσῃ μετὰ τοῦ παιδὸς (72), φυλάσσων τῆς βασιλείας τὴν σύντροφον καὶ συναρξαμένην Αὐγούστῳ (73) φιλοσοφίαν, ἣν καὶ οἱ πρόγονοί σου (74) πρὸς ταῖς ἄλλαις θρησκείαις ἐτίμησαν. Καὶ τοῦτο μέγιστον τεκμήριον τοῦ πρὸς ἀγαθοῦ (75) τὸν καθ’ ἡμᾶς λόγον συνακμάσαι τῇ καλῶς ἀρξαμένῃ (76) βασιλείᾳ, ἐκ τοῦ μηδὲν φαῦλον ἀπὸ τῆς Αὐγούστου ἀρχῆς ἀπαντῆσαι, ἀλλὰ τουναντίον ἅπαντα λαμπρὰ καὶ ἔνδοξα κατὰ τὰς πάντων εὐχάς. Μόνοι πάντων ἀναπεισθέντες ὑπό τινων βασκάνων ἀνθρώπων, τὸν καθ’ ἡμᾶς ἐν  διαβολῇ καταστῆσαι λόγον ἠθέλησαν Νέρων καὶ Δομετιανός (77). Ἀφ’ ὧν καὶ τὸ τῆς συκοφαντίας ἀλόγῳ συνηθείᾳ περὶ τοὺς τοιούτους ῥυῆναι συμβέβηκε ψεῦδος. Ἀλλὰ τὴν ἐκείνων ἄγνοιαν οἱ σοὶ εὐσεβεῖς πατέρες ἐπανωρθώσαντο (78), πολλάκις πολλοῖς ἐπιπλήξαντες ἐγγράφως ὅσοι περὶ τούτων νεωτερίσαι ἐτόλμησαν. Ἐν οἷς ὁ μὲν πάππος σου Ἁδριανὸς, πολλοῖς μὲν καὶ ἄλλοις, καὶ Φουνδάνῳ (79) δὲ τῷ ἀνθυπάτῳ ἡγουμένῳ τῆς Ἀσίας γράφων φαίνεται. Ὁ δὲ πατήρ σου, καὶ σοῦ τὰ σύμπαντα διοικοῦντος αὐτῷ (80), ταῖς πόλεσι περὶ τοῦ μηδὲν νεωτερίζειν περὶ ἡμῶν ἔγραψεν (81). Ἐν αἷς καὶ πρὸς Λαρισσαίους καὶ πρὸς Θεσσαλονικεῖς καὶ Ἀθηναίους καὶ πρὸς πάντας Ἕλληνας (82). Σὲ δὲ μᾶλλον, περὶ τούτων τὴν αὐτὴν ἐκείνοις ἔχοντα γνώμην καὶ πολύ γε φιλανθρωποτέραν καὶ φιλοσοφωτέραν, πεπείσμεθα πάντα πράσσειν, ὅσα σου δεόμεθα.
+ἔθνεσι κατὰ τὴν Αὐγούστου τοῦ σοῦ προγόνου, μεγάλην ἀρχὴν, ἐγενήθη μάλιστα τῇ σῇ βασιλείᾳ αἴσιον ἀγαθόν. Ἔκτοτε γὰρ εἰς μέγα καὶ λαμπρὸν τὰ Ῥωμαίων ηὐξήθη κράτος, οὗ σὺ διάδοχος εὐκταῖος γέγονάς τε καὶ ἔσῃ μετὰ τοῦ παιδὸς (72), φυλάσσων τῆς βασιλείας τὴν σύντροφον καὶ συναρξαμένην Αὐγούστῳ (73) φιλοσοφίαν, ἣν καὶ οἱ πρόγονοί σου (74) πρὸς ταῖς ἄλλαις θρησκείαις ἐτίμησαν. Καὶ τοῦτο μέγιστον τεκμήριον τοῦ πρὸς ἀγαθοῦ (75) τὸν καθ’ ἡμᾶς λόγον συνακμάσαι τῇ καλῶς ἀρξαμένῃ (76) βασιλείᾳ, ἐκ τοῦ μηδὲν φαῦλον ἀπὸ τῆς Αὐγούστου ἀρχῆς ἀπαντῆσαι, ἀλλὰ τουναντίον ἅπαντα λαμπρὰ καὶ ἔνδοξα κατὰ τὰς πάντων εὐχάς. Μόνοι πάντων ἀναπεισθέντες ὑπό τινων βασκάνων ἀνθρώπων, τὸν καθ’ ἡμᾶς ἐν διαβολῇ καταστῆσαι λόγον ἠθέλησαν Νέρων καὶ Δομετιανός (77). Ἀφ’ ὧν καὶ τὸ τῆς συκοφαντίας ἀλόγῳ συνηθείᾳ περὶ τοὺς τοιούτους ῥυῆναι συμβέβηκε ψεῦδος. Ἀλλὰ τὴν ἐκείνων ἄγνοιαν οἱ σοὶ εὐσεβεῖς πατέρες ἐπανωρθώσαντο (78), πολλάκις πολλοῖς ἐπιπλήξαντες ἐγγράφως ὅσοι περὶ τούτων νεωτερίσαι ἐτόλμησαν. Ἐν οἷς ὁ μὲν πάππος σου Ἁδριανὸς, πολλοῖς μὲν καὶ ἄλλοις, καὶ Φουνδάνῳ (79) δὲ τῷ ἀνθυπάτῳ ἡγουμένῳ τῆς Ἀσίας γράφων φαίνεται. Ὁ δὲ πατήρ σου, καὶ σοῦ τὰ σύμπαντα διοικοῦντος αὐτῷ (80), ταῖς πόλεσι περὶ τοῦ μηδὲν νεωτερίζειν περὶ ἡμῶν ἔγραψεν (81). Ἐν αἷς καὶ πρὸς Λαρισσαίους καὶ πρὸς Θεσσαλονικεῖς καὶ Ἀθηναίους καὶ πρὸς πάντας Ἕλληνας (82). Σὲ δὲ μᾶλλον, περὶ τούτων τὴν αὐτὴν ἐκείνοις ἔχοντα γνώμην καὶ πολύ γε φιλανθρωποτέραν καὶ φιλοσοφωτέραν, πεπείσμεθα πάντα πράσσειν, ὅσα σου δεόμεθα.
 
 
 [1213] {#pg.5.1213}
 
 ### §. III. Fragm. ejusdem Apologiæ ex Chronico Alex.
-Huic statim subjungam fragmentum ex Chronici Alexandrino, quod et Πασχάλιον seu Chronicon Paschale vocatur, desumptum. Hujus Chronici auctor ad Olympiadis ducentesimæ tricesimæ sextæ annum secundum, indictione tertia, duorum Augustorum, M. Aurelii Antonini et L. Veri anno 6; Orphito et Pudente coss. inter alia hæc notat (83) :
-σ λ ϛ΄ Ὀλυμπιάς.
-ϛ΄, Ἰνδ. γ΄ Ὑπ. Ὀρφίτου καὶ Πούδεντος.
-᾿Αλλὰ καὶ Μελίτων Ἀσιανὸς Σαρδιανῶν ἐπίσκοπος βιβλίον Ἀπολογίας ἔδωκε τοῖς λελεγμένοις βασιλεῦσι, καὶ ἕτεροι δὲ πολλοὶ, ὧν ὁ μὲν δηλωθεὶς Ἰουστῖνος μετά τινα ἄλλα, ὧν ἔγραψε, καὶ τοῦτο ἐνέθηκε· Κἀγὼ προσδοκῶ, κ. τ. λ. ; et post satis longum ex Justino fragmentum, statim pergit : Μελίτων Σαρδιανῶν ἐπίσκοπος, μετὰ πολλὰ τῶν ἐπιδοθέντων παρὰ τοῦ αὐτοῦ Ἰουστίνου, φησίν· « Melito Sardianorum episcopus, post multa ab eodem Justino tradita, sic ait : »
+Huic statim subjungam fragmentum ex Chronici Alexandrino, quod et Πασχάλιον seu Chronicon Paschale vocatur, desumptum. Hujus Chronici auctor ad Olympiadis ducentesimæ tricesimæ sextæ annum secundum, indictione tertia, duorum Augustorum, M. Aurelii Antonini et L. Veri anno 6; Orphito et Pudente coss. inter alia hæc notat (83) : σ λ ϛ΄ Ὀλυμπιάς. ϛ΄, Ἰνδ. γ΄ Ὑπ. Ὀρφίτου καὶ Πούδεντος. ᾿Αλλὰ καὶ Μελίτων Ἀσιανὸς Σαρδιανῶν ἐπίσκοπος βιβλίον Ἀπολογίας ἔδωκε τοῖς λελεγμένοις βασιλεῦσι, καὶ ἕτεροι δὲ πολλοὶ, ὧν ὁ μὲν δηλωθεὶς Ἰουστῖνος μετά τινα ἄλλα, ὧν ἔγραψε, καὶ τοῦτο ἐνέθηκε· Κἀγὼ προσδοκῶ, κ. τ. λ. ; et post satis longum ex Justino fragmentum, statim pergit : Μελίτων Σαρδιανῶν ἐπίσκοπος, μετὰ πολλὰ τῶν ἐπιδοθέντων παρὰ τοῦ αὐτοῦ Ἰουστίνου, φησίν· « Melito Sardianorum episcopus, post multa ab eodem Justino tradita, sic ait : »
 Οὐκ ἐσμὲν λίθων οὐδεμίαν αἴσθησιν ἐχόντων θεραπευταὶ, ἀλλὰ μόνου Θεοῦ, τοῦ πρὸ πάντων, καὶ ἐπὶ πάντων, καὶ ἐπὶ [ἴσ. ἔτι] τοῦ Χριστοῦ αὐτοῦ ὄντως Θεοῦ Λόγου πρὸ αἰώνων, ἐσμὲν θρησκευταί.
 Habes hoc quoque fragmentum apud Halloixium, qui tamen incertum habet, e quo sancti viri libro sit. Mihi, antecedentia respicienti, nullum propemodum remanet dubium, quin ex Apologia pro Christianis illud credam, qua in conjectura video etiam Tillemontium et Dupinium esse. Observabis porro et hoc ex Chronici Alexandrini fide, Melitonem in sua Apologia eadem fere dixisse, ac Justinum martyrem in suo Apologetico ad Antoninum Pium. Provocat sæpe ad hoc fragmentum Whistonus (83), ob hæresin Arianam Ecclesia Anglicana et Academia Cantabrigiensi ejectus. Sic v. c. probare exinde studet, Deum Patrem unice adorandum, et primario solummodo esse colendum (83). Porro hoc quoque inde exsculpere vult, Christum quoad naturam, attributa et perfectiones divinas Deo Patri multum esse inferiorem (83). Sandius quoque (83) ex hoc loco aperte profitetur, Melitonem circa divinitatem Christi sensisse cum Ario, a quorum calumniis non opus esse censeo ut multis defendam nostrum, qui, Eusebio judice, Christi divinitatem potius in scriptis suis astruxit mirifice, Servatoremque nostrum Deum simul atque hominem verum demonstravit.
 
@@ -189,7 +185,7 @@ Proximum fragmentum, quod ex Ἐκλογῶν proœmio desumptum est, denuo dabi
 
 [1221] {#pg.5.1221}
 Marcion, sicut Severus et Gaianus, divinam Christi incarnationem iisdem testimoniis Evangelii adversus Melitonem usus, quibus nunc isti Marcionis Pontici discipuli adversus nos utuntur. Cui valde scite et opportune respondit Melito in hunc modum :
-Ὡς οὐδεμία ἀνάγκη τοῖς νοῦν ἔχουσιν, ἐξ ὧν μετὰ τὸ βάπτισμα ὁ Χριστὸς ἔπραξε, παριστᾷν τὸ ἀληθὲς, καὶ ἀφάνταστον τῆς ψυχῆς αὐτοῦ, καὶ τοῦ σώματος τῆς καθ' ἡμᾶς ἀνθρωπίνης φύσεως. Τὰ γὰρ μετὰ τὸ βάπτισμα ὑπὸ Χριστοῦ πραχθέντα, καὶ μάλιστα τὰ σημεῖα, τὴν αὐτοῦ κεκρυμμένην ἐν σαρκὶ θεότητα ἐδήλουν, καὶ ἐπιστοῦντο τῷ κόσμῳ. Θεὸς γὰρ ὢν ὁμοῦτε καὶ ἄνθρωπος τέλειος ὁ αὐτὸς, τὰς δύο αὐτοῦ οὐσίας ἐπιστώσατο ἡμῖν· τὴν μὲν θεότητα αὐτοῦ, διὰ τῶν σημείων ἐν τῇ τριετίᾳ, τῇ μετὰ τὸ  βάπτισμα· τὴν δὲ ἀνθρωπότητα αὐτοῦ, ἐν τοῖς τριάκοντα χρόνοις, τοῖς πρὸ τοῦ βαπτίσματος, ἐν οἷς, διὰ τὸ ἀτελὲς τὸ κατὰ σάρκα, ἀπέκρυβε τὰ σημεῖα τῆς αὐτοῦ θεότητος, καίπερ Θεὸς ἀληθὴς προαιώνιος ὑπάρχων.
+Ὡς οὐδεμία ἀνάγκη τοῖς νοῦν ἔχουσιν, ἐξ ὧν μετὰ τὸ βάπτισμα ὁ Χριστὸς ἔπραξε, παριστᾷν τὸ ἀληθὲς, καὶ ἀφάνταστον τῆς ψυχῆς αὐτοῦ, καὶ τοῦ σώματος τῆς καθ' ἡμᾶς ἀνθρωπίνης φύσεως. Τὰ γὰρ μετὰ τὸ βάπτισμα ὑπὸ Χριστοῦ πραχθέντα, καὶ μάλιστα τὰ σημεῖα, τὴν αὐτοῦ κεκρυμμένην ἐν σαρκὶ θεότητα ἐδήλουν, καὶ ἐπιστοῦντο τῷ κόσμῳ. Θεὸς γὰρ ὢν ὁμοῦτε καὶ ἄνθρωπος τέλειος ὁ αὐτὸς, τὰς δύο αὐτοῦ οὐσίας ἐπιστώσατο ἡμῖν· τὴν μὲν θεότητα αὐτοῦ, διὰ τῶν σημείων ἐν τῇ τριετίᾳ, τῇ μετὰ τὸ βάπτισμα· τὴν δὲ ἀνθρωπότητα αὐτοῦ, ἐν τοῖς τριάκοντα χρόνοις, τοῖς πρὸ τοῦ βαπτίσματος, ἐν οἷς, διὰ τὸ ἀτελὲς τὸ κατὰ σάρκα, ἀπέκρυβε τὰ σημεῖα τῆς αὐτοῦ θεότητος, καίπερ Θεὸς ἀληθὴς προαιώνιος ὑπάρχων.
 
 ### VIII. Fragm. ex orat. de passione Domini.
 Aliud Melitonis fragmentum, exiguum licet, servavit idem modo citatus Anastasius, dicto libro, cap. 12, pag. 216.

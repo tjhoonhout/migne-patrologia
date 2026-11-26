@@ -1,17 +1,17 @@
 ---
-id: pl.151.8411
-sigla: pl.151.admonitions-to-emericus
+id: pl.151.8411.la
+work: pl.151.8411
 title: "Admonitions to Emericus"
-work: "Admonitions to Emericus"
 creator: "Stephen I of Hungary"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 151"
+authority-type: father
+edition: "PL 151"
 columns: "151"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/8411.xml)"
 status: current
-anchors: "sigla.reference — {#pl.151.colN}"
+anchors: "migne-column — {#pl.151.colN}"
 ---
 
 # Admonitions to Emericus
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.151.colN}"
 **Author**: Stephen I of Hungary  
 **Series**: PL 151  
 **Columns**: 151  
-
 [151] {#pl.151.151}
 Monita ad Emericum
 MONITA Quibus Stephanus filium Emericum instruxit, ut regnum recte pieque administraret
@@ -84,5 +83,5 @@ CAP. IX. Orandum esse et quomodo. Observatio orationis maxima acquisitio est reg
 CAP. X. De pietate et misericordia, caeterisque virtutibus. Modus virtutum ornat coronam regum, et in praeceptis ponitur decimus: nam Dominus virtutum ipse est Rex regum. Sicut ergo sui exercitus coelestis plenitudo in denis consistit choris 6 , sic tuae vitae conversatio in decem persistat mandatis. Oportet regem esse pium, misericordem, et caeteris virtutibus imbutum et ornatum. Rex enim impietate et crudelitate foedatus, incassum sibi vendicat nomen regis, quia tyrannus est dicendus. Ob hoc ergo [ al., ego], fili mi amabilissime, dulcedo cordis mei, spes futurae sobolis, precor, jubeo, ut per omnia et in omnibus pietate fultus, non solum parentelae et cognationi, vel principibus, sive ducibus, sive divitibus, seu vicinis et incolis sis propitius; verum etiam extraneis et cunctis ad te venientibus. Nam opus pietatis ad summam te ducit beatitudinem. Sis misericors omnibus vim patientibus, semper illud Domini in tuis praecordiis habens exemplum: Misericordiam volo, et non sacrificium (Matth. IX, 13) . Patiens esto ad omnes, non tantum potentes, sed etiam potestate carentes. Sis denique fortis, ne te prosperitas nimis elevet, aut adversitas dejiciat. Sis quoque humilis, ut Deus te altum faciat, hic et in futuro. Sis vero modestus, et ultra modum neminem punias vel damnes. Sis mitis, ut nunquam justitiae repugnes. Sis honestus ut nunquam alicui spontaneum inferas dedecus. Sis pudicus, ut cunctos libidinis fetores, sicut stimulum mortis, evites. Haec omnia superius libata regalem componunt coronam, sine quibus valet nullus hic regnare, nec ad aeternum pertingere regnum.
 
 
-[151] {#pl.151.151}
+[151] {#pl.151.151.2}
 Hic praefationis titulus apud Sambucum omittitur, et certo non est S. Stephani; omissa ibidem similiter invocatio sanctissimae Trinitatis, quae verisimiliter regis est, cujus verba sequuntur. Disputant nunc eruditi an Symbolum quod supra laudatur nomine S. Athanasii, ab hoc sancto Patre sit compositum. At ea disputatio necdum nota erat S. Stephani tempore. Pauca hic observanda. S. Stephani verba, seipsum quidem nominabat petram, probabiliter referri possunt ad S. Petrum; parum tamen interest hocne an alio modo locum intellexerit. S. Augustinus lib. I Retract., cap. 21, scribit, se aliquando per petram intellexisse Christum, aliquando Petrum, subdens: « Harum autem duarum sententiarum quae sit probabilior eligat lector. » Haec summi doctoris verba ostendunt dubitationem in qua erat de genuina loci intelligentia. Eadem quoque verba evincunt S. Augustinum agnovisse non Christum modo esse petram Ecclesiae, sed Petrum quoque ejusdem Ecclesiae petram esse, Christo nimirum subordinatam: nam nisi id agnovisset, non reliquisset liberum unicuique ut locum vel de Christo vel de Petro intelligeret. Patet id etiam ex versiculo S. Ambrosii, quem ibidem recitat: Hoc (gallo) ipsa Petra Ecclesiae canente culpam diluit. Naturalem expositionem de Petro, quem petram dicebat, primo amplexus erat sanctus doctor, ut ait. Deinde tamen ad aliam dilapsus est ex sola, opinor, ignorantia linguae Hebraicae et Syriacae. Ostendunt eam ignorantiam ipsa sancti doctoris verba: nam pro expositione de Christo hanc solam ibidem allegat rationem: « Non enim dictum est illi ( Petro: ) Tu es Petra, sed Tu es Petrus. » Verum Christus Syriace locutus est, ususque bis eadem voce Cepha aut Kepha, voxque eadem repetitur in Evangelio Hebraico Matthaei, quod edidit Munsterus, ac si Latine diceretur; Tu es Petra, et super hanc petram: uti jam ostenderunt multi interpretes catholici, et admiserunt haeretici varii. Corruit igitur tota ratio S. Augustini, qui haud dubie vulgarem loci expositionem solum secutus fuisset, relicta prorsus alia, si scivisset eamdem vocem Syriace bis fuisse repetitam. Haec paucis observanda duxi, quia loco illo abusus est Schwartzius.--Magis frivolum, imo plane ridiculum est, quod idem scriptor heterodoxus ex verbis S. Stephani inferre voluerit, ipsum per Ecclesiam in petra aedificatam intelligere « gentem electam et divinam, non hierarchiam sub uno visibili capite, cum membris suis visibilibus florentem, potentem, splendidam et dominantem. » Quippe S. Stephanus unice hic docet per Ecclesiam hic non intelligi domum aliquam, aut aedificium aliquod ex lignis et lapidibus constructum, quod alias etiam Ecclesia vocatur sensu multum diverso; sed per Ecclesiam a Christo designari omnium fidelium coetum, qui revera est populus acquisitionis, gens electa et divina (I Petr. II, 9) , grex fide doctus, baptismate lotus, chrismate unctus. Huic coetui custodem magistrumque Christus posuit S. Petrum, teste S. Stephano. Itaque sanctus rex non modo verbis suis non adversatur ordini hierarchico Ecclesiae, sed illum clare astruit, dum asserit Petrum a Christo statutum esse custodem magistrumque Ecclesiae, et quidem Ecclesiae eidem, quae, ut ante ait, « a Capite nostro, scilicet Christo, prius seminata, deinde per ejus membra, utique apostolos sanctosque Patres, transplantata, et firmiter aedificata, atque per totum orbem diffusa. » Ecclesiae per totum orbem diffusae custodem magistrumque positum esse Petrum asserit. Hierarchiam igitur Ecclesiae sub visibili capite clarissimis verbis agnoscit. Haec breviter de hisce dicta sunt, ut pateat quam frivolis ratiunculis heterodoxi verba S. Stephani ad falsa sua dogmata conentur pertrahere, licet ex omnibus ipsius gestis abunde discere possint se a primorum Hungarorum fide longe recessisse. Caeterum quod de etymologia Augusti in fine dicitur, mere accommodatitium est: nam imperatores dicti sunt Augusti ab imperatore Augusto, sicuti Caesares dicuntur a Julio Caesare. Hoc loco editio Sambuci ab illis verbis: Time esse judex, varia habet menda, uti studiosus lector facile advertet. Illa igitur singula notanda non censui. Quae de multorum hospitum adventu in urbem Romanam dicuntur, videri possunt apud Livium, lib. I, ubi narratur quibus artibus usus sit Romulus, supra Aeneades dictus, ut Romam multitudine populi impleret. Quod supra dicitur coelestis exercitus plenitudo in denis horis consistere, mirum apparet, cum novem tantum angelorum chori enumerentur: at suspicor sanctum per chorum decimum intelligere omnes homines coelesti gloria exaltatos. Habes hic, lector, Monita sancti regis, quae luculenter ostendunt quantus fuerit, non modo Christianis virtutibus, sed etiam arte regnandi. Digna sane haec sunt quae principum animis alte insculpta maneant. Nunc similiter dabo leges, quas idem rex subditis suis praescripsit, ut ex omnibus pateat qualis quantusque fuerit, quantumque apostolo ac legislatori suo Christiana debeat Hungaria.

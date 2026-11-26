@@ -1,17 +1,17 @@
 ---
-id: pl.032.2796
-sigla: pl.32.on-the-magnitude-of-the-soul
+id: pl.032.2796.la
+work: pl.032.2796
 title: "On the Magnitude of the Soul"
-work: "On the Magnitude of the Soul"
 creator: "Augustine of Hippo"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 32"
+authority-type: father
+edition: "PL 32"
 columns: "32"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2796.xml)"
 status: current
-anchors: "sigla.reference — {#pl.32.colN}"
+anchors: "migne-column — {#pl.32.colN}"
 ---
 
 # On the Magnitude of the Soul
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.32.colN}"
 **Author**: Augustine of Hippo  
 **Series**: PL 32  
 **Columns**: 32  
-
 [32] {#pl.32.32}
 De quantitate animae
 S. AURELII AUGUSTINI HIPPONENSIS EPISCOPI DE QUANTITATE ANIMAE Liber unus.
@@ -375,5 +374,5 @@ CAPUT XXXVI.-- Attinguntur reliquae de anima quaestiones. Quae sit religio vera.
 81. Quae cum ita sint, quis est qui juste stomachetur, quod agendo atque administrando corpori anima data sit, cum tantus et tam divinus rerum ordo connecti melius non possit; aut quaerendum putet, qualis in hoc mortali et fragili corpore efficiatur, cum et in mortem propter peccatum jure contrusa sit, et virtute hic etiam possit excellere; aut qualis post hoc corpus futura sit, cum et poena mortis necessario manere debeat manente peccato, et virtuti pietatique sit Deus ipse, id est veritas ipsa, praemium? Quare si jam placet, tam longum sermonem terminemus aliquando, et implendis Dei praeceptis vigilantissime et religiosissime operam demus: non est enim alia fuga de tantis malis. Si quid autem obscurius a me dictum est quam velles, facito ut memoriae mandatum alias opportunius requiras. Neque enim deerit nobis quaerentibus se, qui desuper est Magister omnium. E. Ego vero et hac oratione ita sum affectus, ut eam interpellare nefas putaverim: et si tibi modus sermonis hic placet, tresque illae quaestiones quae remanebant, tam breviter perstringendae in praesentia visae sunt; cedam judicio tuo, ac deinceps tam magnis rebus investigandis, non modo tempus propter tuas occupationes, sed etiam meipsum opportuniorem observabo.
 
 
-[32] {#pl.32.32}
+[32] {#pl.32.32.2}
 Scriptus circa initium anni 388. Huic emendando libro adhibiti sunt Mss. Sorbonici duo, Victorini tres, Regius, Cisterciensis, Floriacensis, Michaelinus, Remigiensis, Corbeiensis, Vindocinensis, Ebrulphensis, Sergiensis, Vaticanus, et Vedastinus, praeter lectiones ex quatuor Belgicis depromptas per Lovanienses; necnon editiones Bad. Er. et Lov. Comparavimus praeterea eas omnes editiones initio Retractationum et Confessionum memoratas. [M.] Vide librum 1, cap. 8, Retractationum, col. 594, a verbis, In eadem urbe, n. 1, usque ad verba n. 3, Abundare otio. [M.] Socratis dictum: HA HUPER HÊMAS, TI PROS HÊMAS? Facit, juxta Ven. Bar. [M.] Juxta Lov., quam si demas corporibus. [M.] Edd., ut tanquam aqua utrem impleat. At a Mss. abest aqua. Possis, juxta Er. Ven. Lov. [M.] Lov., quo vult. In aliis Cdd., qua vult. Sic Mss. At Edd., qua. Edd., illa cernere. Mss., ulla. Sic Mss. At Er. et Lov. habent ipsam. Par. et Er., quantum homini tali investigari. Ven., investigare. Hic loci Er. et Lov. interponunt isthaec verba: Impudens dubitatio duobus modis fieri cognoscitur: dum aut homo qui ratione uti potest, in tantum hebes pigerque ad quaerendam veritatem efficitur, ut plus velit in tenebris vanitatis remanere, quam in eo quod a Creatore suo est conditus ad seipsum semel et Deum suum vera ratiocinatione inveniendum investigandumque laborare; aut tam improba contumacia ea quae ab aliis laborantibus studiose et pie quaerentibus et inventa et confecta sunt, inveniri et confici posse dubitare: neque aliam ob causam faciunt nisi quod a semetipsis inventa non sint; quod genus invidiae impudentissimum esse ratio probat: quae omnia absunt a Bad. et a Mss.--Absunt etiam a Par. [M.] Lov., nobis ratione praestare bestias. Sed legendum cum aliis editis et Mss. codicibus, nos ratione praestare bestiis. Id quippe Augustino intolerandum hic videtur, si quis contendat objectum rationis esse nihil, dum ipsius visus corporei objectum esse aliquid fateatur: et rationem affert, quia ratione quidem praestamus bestiis, ipsae vero plerumque visus perspicuitate nobis praestant. Lov., animi ratione: librariorum lapsu pro ammiratione. uti scriptum erat in antiquis codicibus. In B., hinc; Par. Er. Ven. Lov., hic, et melius quidem.[M.] Discere, juxta Par. [M.] Vid. 1 Retract. cap. 8, n. 2. Sic Mss. At Edd., confirmatione. Lov., homini. Alii codices, animae. Er. et Mss. novem, circumforanum. Par. Er. Ven. Lov., unde ipse est, et quo ille ferebatur. Vitii, juxta Par. [M.] Sic Mss. At Edd., valetudines. Lov., pennulis vectas. Mss., vegetas. Ubique illa, juxta Par. Er. Ven. Ubique Lov. [M.] Sic omnes quas legimus editiones; nonne melius legeretur: Haec distinctio mihi perplacet? [M.] Bad. Er. et Lov., per temperantiam corporis. At Mss. nullo fere excepto habent, per temperationem. In hactenus editis: Absurdissimum est eos ibi pati ubi sunt, ut seipsos non videant; excepto tamen Bad., qui prope accedit ad Mss. lectionem, quam hic restituimus. Mss. Floriac., quam sceleris et societatis. Fortasse hic legendum: Quam sceleris esse societatem. Manichaeorum error. Er et unus e nostris Mss., quam et non metuere mortem. Ita frequenter citat. Vide 1 Retract., cap. 7, n. 3. Sic plerique Mss. cum Er. At Bad. et Lov. habent: id est incommutabilem veritatem, incommutabilem aeternitatem, incommutabilem virtutem, incommutabilem charitatem, unum verum Deum. Mss. tres: id est incommutabilem aeternitatem, incommutabilem veritatem, incommutabilem charitatem, unum verum Deum. Ita Par. Er. Ven. Lov. In B., demergitur. [M.] Sic legendum ex auctoritate Mss. Ebrulph.: [ perfecte sola. ] In Mss. quatuor melioris notae, cum amore. Edd., aliquid proportioni justae pulchritudinis. At Mss., proportione; tumque ex illis tres, justae pulchritudini.

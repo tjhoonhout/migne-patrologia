@@ -1,17 +1,17 @@
 ---
-id: pl.160.8316
-sigla: pl.160.response
+id: pl.160.8316.la
+work: pl.160.8316
 title: "Response"
-work: "Response"
 creator: "Sigebert of Gembloux"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 160"
+authority-type: father
+edition: "PL 160"
 columns: "160"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/8316.xml)"
 status: current
-anchors: "sigla.reference — {#pl.160.colN}"
+anchors: "migne-column — {#pl.160.colN}"
 ---
 
 # Response
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.160.colN}"
 **Author**: Sigebert of Gembloux  
 **Series**: PL 160  
 **Columns**: 160  
-
 [160] {#pl.160.160}
 Responsio
 SIGEBERTI Responsio ad epistolam Hildebrandi quam scripsit ad Herimannum Metensem in potestatis regiae calumniam

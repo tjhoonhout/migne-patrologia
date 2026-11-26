@@ -1,25 +1,24 @@
 ---
-id: pl.036.6993
-sigla: pl.36.variants-in-the-psalms
+id: pl.036.6993.la
+work: pl.036.6993
 title: "Variants in the Psalms"
-work: "Variants in the Psalms"
 creator: "The Maurist Editors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 36"
-columns: "36–0058"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 36"
+columns: "36–58"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6993.xml)"
 status: current
-anchors: "sigla.reference — {#pl.36.colN}"
+anchors: "migne-column — {#pl.36.colN}"
 ---
 
 # Variants in the Psalms
 
 **Author**: The Maurist Editors  
 **Series**: PL 36  
-**Columns**: 36–0058  
-
+**Columns**: 36–58  
 [36] {#pl.36.36}
 Variantia in Psalmis
 LOCA EX PSALMIS.
@@ -34,11 +33,11 @@ Gr. designat Psalterium Graecum secundum LXX, ad Romanae editionis exemplar excu
 ### EX PSALMO I.
 
 
-[0022] {#pl.36.0022}
+[22] {#pl.36.22}
 EX PSALMO I.
 
 
-[0021] {#pl.36.0021}
+[21] {#pl.36.21}
 V\. 2. Vulgata in editis Bibliis, voluntas ejus. Psalteria A. R. Rom. M. H. C. fuit voluntas ejus.
 V\. 5. non resurgent. A. Rom. Amb. H. C. non resurgunt. Et sic habebat Vulgata in MSS. Car. Colb. Ger. Gal.
 
@@ -63,7 +62,7 @@ Item V\. 5. compungimini. Notat Aug. nonnullis videri legendum aperimini, quia i
 V\. 8. A fructu frumenti. A. R. Rom. M. G. C. A tempore frumenti. Hebr. In tempore frumentum et vinum eorum multiplicata sunt.
 
 
-[0022] {#pl.36.0022}
+[22] {#pl.36.22.2}
 V\. 9. et requiescam. A. et somnum capiam. Gr., καί ὑπνώσω.
 V\. 10. constituisti me. A. habitare fecisti me.
 
@@ -87,7 +86,7 @@ Item V\. 11. convertantur. R. Rom. M. C. avertantur retrorsum.
 EX PSALMO VII.
 
 
-[0023] {#pl.36.0023}
+[23] {#pl.36.23}
 V\. 5. decidam merito. A. decidam ergo: juxta Gr. ἄρα.
 V\. 6. Persequatur inimicus. A. juxta Gr. Persequatur ergo inimicus.
 V\. 8. in altum regredere. G. in altum convertere. Gr.ἐπίστρεψον.
@@ -134,7 +133,7 @@ Item V\. 10. cum dominatus fuerit. A. R. Rom. M. G. C. dum dominabitur.
 V\. 12. ne obliviscaris pauperum. A. R. Rom. M. G. C. ne obliviscaris pauperum in finem.
 
 
-[0024] {#pl.36.0024}
+[24] {#pl.36.24}
 V\. 14. laborem et dolorem consideras. A. laborem et iram consideras. Gr. καὶ θυμόν.
 V\. 15. Contere brachium. R. Rom. Conteres brachium.
 V\. 17. exaudivit Dominus. M. exaudisti Domine.
@@ -192,7 +191,7 @@ Item V\. 14. Domine a paucis de terra divide eos. A. Domine perdens (juxta Gr. �
 Item V\. 14, Saturati sunt filiis. A. R. Rom. C. Saturati sunt porcina. G. Saturati sunt suilla. M. Saturati sunt filii eorum. Diversam interpretationem ex Graeco evenisse notat Augustinus, cum in aliis libris esset υἱῶν filiis: in aliis ὑείων porcina, uti hodie in Gr. legitur. Hebr. habet, filiis.
 
 
-[0025] {#pl.36.0025}
+[25] {#pl.36.25}
 V\. 15. in justitia apparebo conspectui tuo. R. Rom. M. G. C. cum justitia apparebo in conspectu tuo.
 Item V\. 15. cum apparuerit. A. R. Rom. G. C. dum manifestabitur. M. dum manifestabitur mihi.
 
@@ -233,7 +232,7 @@ V\. 6. ad currendam viam. Vulgata in Car. Colb. Ger. addit suam. Vide Hieron. ep
 V\. 8. Lex Domini immaculata. R. Rom. M. G. C. Lex Domini irreprehensibilis.
 
 
-[0026] {#pl.36.0026}
+[26] {#pl.36.26}
 V\. 10. Timor Domini sanctus. A. timor Domini castus. Gr. ἁγνὸς. Hebr. mundus.
 Item V\. 10. permanens. R. Rom. M. permanet.
 Item V\. 10. in semetipsa. A. in idipsum. Gr. ἐπὶ τὸ αὐτό.
@@ -287,7 +286,7 @@ V\. 6. subsequetur me. R. M. subsequatur me. Rom. subsequitur me.
 EX PSALMO XXIII.
 
 
-[0027] {#pl.36.0027}
+[27] {#pl.36.27}
 V\. 1. prima sabbati. Gr. τῆς μιᾶς, una sabbati.
 Item V\. 1. qui habitant in eo. A. R. Rom. G. qui habitant in ea. Interpres Graecum secutus est, ἐν αὐτῆ, quod genere concordat cum nomine praecedenteοἰκουμένη.
 V\. 2. Quia ipse. Vox Quia abest ab A. R. Rom. M. G. C. et a Gr.
@@ -332,7 +331,7 @@ Item V\. 6. Circuivi et immolavi. R. Rom. Circuibo, et immolabo.
 Item V\. 6. hostiam vociferationis. A. R. Rom. M. G. C. hostiam jubilationis. Hebr. hostias jubili. Gr. ἀλαλαγμοῦ.
 
 
-[0028] {#pl.36.0028}
+[28] {#pl.36.28}
 V\. 8. Exquisivit te facies mea. A. R. Rom. C. juxta Gr. Quaesivi vultum tuum. G. Quaesivi faciem tuam. M. Dominum requiram, exquisivit te vultus meus.
 V\. 11. in semitam rectam A. G. C. juxta Gr. in semita recta. Sic habebat Vulgata in Car. Colb. Ger. Gal.
 V\. 12. in animas. G. in manus. C. in manibus.
@@ -383,7 +382,7 @@ V\. 16. sortes meae. R. Rom. G. C. tempora mea. Et sic Hebr. At Gr. nunc habet �
 Item V\. 16. Eripe me. R. Rom. Libera me et eripe me.
 
 
-[0029] {#pl.36.0029}
+[29] {#pl.36.29}
 V\. 19. et in abusione. A. R. Rom. M. G. C. et contemptu. Gr. καὶ ἐξουδενώσει. Hebr. et despectione.
 V\. 22. mihi in civitate munita. A. R. Rom. M. G. C. in civitate circumstantiae. Gr. περιοχῆς. nec habent mihi.
 V\. 23. in excessu mentis meae. Aug. juxta Gr. in ecstasi mea. R. Rom. M. G. C. in pavore meo.
@@ -426,7 +425,7 @@ V\. 16. Dissipati sunt. A. Discissi sunt. R. Rom. M. G. C. Dissoluti sunt.
 V\. 17. a malignitate eorum. A. ab astutiis eorum. R. Rom. M. G. C. a malefactis eorum. Gr. ἀπὸ τῆς κακουργίας αὐτῶν.
 
 
-[0030] {#pl.36.0030}
+[30] {#pl.36.30}
 V\. 18. in Ecclesia magna. A. in Ecclesia multa. Gr.πολλῆ.
 V\. 19 et 24. Non supergaudeant mihi A. Non insultent mihi. R. Rom. M. G. C. Non insultent in me. Et sic fere variant in Psal. XXXVII, V\. 17.
 Item V\. 19. et annuunt. A. et annuentes. R. Rom. M. et annuebant. G. C. et annuerunt.
@@ -472,7 +471,7 @@ V\. 7. Miser factus sum. A. R. Rom. M. Amb. G. C. Miseriis afflictus sum.
 V\. 8. lumbi mei impleti sunt. A. R. Rom. M. Amb. G. C. juxta Gr. anima mea completa est.
 
 
-[0031] {#pl.36.0031}
+[31] {#pl.36.31}
 V\. 9. Afflictus sum. A. Infirmatus sum. R. Rom. M. Amb. G. C. Incurvatus sum.
 V\. 12. et qui juxta me erant. A. R. Rom. M. G. C. et proximi mei. Hebr. et vicini mei.
 V\. 15. redargutiones. R. Rom. M. G. C. increpationes.
@@ -518,7 +517,7 @@ V\. 7. Et si ingrediebatur ut videret, vana loquebatur, cor ejus congregavit, et
 V\. 8. in idipsum. R. Rom. G. C. simul.
 
 
-[0032] {#pl.36.0032}
+[32] {#pl.36.32}
 Item V\. 8. Adversum me susurrabant. R. Rom. G. C In unum susurrabant.
 V\. 9. constituerunt. A. disposuerunt. R. Rom. mandaverunt.
 V\. 10. magnificavit super me supplantationem A. R. Rom. Amb. G. C. ampliavit. M. adampliavit. A. super me calcaneum. R. Rom. M. G. adversus me supplantationem.
@@ -564,7 +563,7 @@ V\. 7. virga directionis. R. Rom. M. G. C. virga recta est.
 V\. 9. a domibus eburneis. G. C. a gravibus eburneis. R. M. a gradibus, etc. Erratum ex errato. Nam Graece est ἀπὸ βάρεων: quod Latinus interpres verbi ambiguitate deceptus verterat, a gravibus: cum βάρεις apud Palaestinos dicerentur domus magnae, in modum turrium aedificatae, teste Hieron. in epist. 140. et in Jeremiae XVII. et Oseae VIII. Eadem vox habetur in Psal. XLVII, 4, 14.
 
 
-[0033] {#pl.36.0033}
+[33] {#pl.36.33}
 V\. 10. circumdata. A. R. Rom. M. G. C. circumamicta.
 V\. 12. Et concupiscet. A. R. Rom. M. G. C. juxta Gr. Quoniam concupivit.
 V\. 13. omnes divites plebis. Vox omnes abest ab A. M. G. C. Car. Colb. Gal. a Gr. et ab Hebr.
@@ -612,7 +611,7 @@ V\. 15. mors depascet eos. A. mors pastor est eis. Gr.ποιμανεῖ αὐτ�
 Item V\. 15. Et dominabuntur eorum. R. Rom. G. C. Et obtinebunt eos.
 
 
-[0034] {#pl.36.0034}
+[34] {#pl.36.34}
 Item V\. 15. in inferno a gloria eorum. R. Rom. M. in inferno, et a gloria sua expulsi sunt. G. in inferno a gloria eorum, et a gloria sua expulsi sunt.
 V\. 18. cum interierit, non sumet omnia. A. R. Rom Amb. G. C. juxta Gr. non cum morietur, accipiet omnia. M. nondum morietur, recipiet omnia.
 Item V\. 18. gloria ejus. R. Rom. M. Amb. G. C. gloria domus ejus.
@@ -668,7 +667,7 @@ Item V\. 4. molesti erant mihi. A. adumbrabant me: mutato videlicet ἐνεκό�
 V\. 9. qui salvum me fecit. A. R. Rom. juxta Gr. qui me salvum faceret. C. faciat.
 
 
-[0035] {#pl.36.0035}
+[35] {#pl.36.35}
 V\. 10. Praecipita. A. Submerge.
 V\. 13. maledixisset mihi. A. exprobrasset mihi. H. improperasset mihi. Gr. ὠνείδισέ με.
 Item V\. 13. Abscondissem me forsitan. A. R. Rom. M. G. C. absconderem me utique: juxta Gr.
@@ -711,7 +710,7 @@ V\. 10. Priusquam intelligerent spinae vestrae rhamnum. A. R. Rom. H. C. Priusqu
 Item V\. 10. sic in ira absorbet eos. A. tanquam in ira combibet eos. Gr. καταπίεται ὑμᾶς. H. absorbebit vos.
 
 
-[0036] {#pl.36.0036}
+[36] {#pl.36.36.2}
 V\. 11. cum viderit vindictam. R. Rom. G. C. juxta Gr. cum viderit vindictam impiorum, etc.
 V\. 12. utique est Deus. G. et vere est Deus.
 
@@ -762,7 +761,7 @@ Item V\. 2. quam multipliciter. H. quam simpliciter.
 V\. 6. et labiis exsultationis laudabit os meum. A. R. Rom. M. G. H. C. juxta Gr. et labia exsultationis laudabunt nomen tuum.
 
 
-[0037] {#pl.36.0037}
+[37] {#pl.36.37}
 V\. 7. meditabor. A. Meditabar.
 V\. 12. obstructum est. A. oppilatum est. G. obtusum est.
 
@@ -812,7 +811,7 @@ V\. 3. sicut fluit cera. Gr. sonat, sicut liquefit cera.
 V\. 4. Et justi epulentur. A. juxta Gr. Et justi jucundentur. Hebr. laetentur.
 
 
-[0038] {#pl.36.0038}
+[38] {#pl.36.38}
 V\. 7. Deus qui inhabitare facit. Hic notat Aug. in Gr. haberi tantum, Deus habitare facit.
 Item V\. 7. unius moris in domo. A. unius modi in domo. R. Rom. G. C. unanimes in domo.
 V\. 9. a facie Dei Sinai, a facie, etc. A. R. Rom. G. H. C. a facie Dei. Mons Sina a facie, etc. M. a facie Dei qui est in Sina, a facie, etc.
@@ -854,7 +853,7 @@ V\. 8. operuit confusio. A. operuit irreverentia. A. R. Rom. M. G. H. C. operuit
 V\. 9. Extraneus. A. juxta Gr. Alienatus. H. Hebr. Alienus. R. Rom. M. G. C. Exter.
 
 
-[0039] {#pl.36.0039}
+[39] {#pl.36.39}
 Item V\. 9. et peregrinus. A. R. Rom. M. G. H. C. et hospes.
 V\. 13. loquebantur. A. insultabant. R. Rom. M. exercebantur. G. H. detrahebant.
 V\. 14. orationem meam. A. juxta Gr. oratione mea.
@@ -899,7 +898,7 @@ V\. 5. in generatione et generationem. A. juxta Gr. generationes generationum: o
 V\. 7. auferatur luna. A. R. Rom. M. G. C. extollatur luna.
 
 
-[0040] {#pl.36.0040}
+[40] {#pl.36.40}
 V\. 11. reges terrae. Gr. nunc, et Vulgata in libris Car. Colb. Ger. Gal. caret voce terrae, quam ut superfluam deleverat Hieronymus, juxta Epist. 135.
 V\. 14. et honorabile nomen eorum coram illo. M. et praeclarum nomen ejus coram ipsis.
 V\. 15. et adorabunt de ipso. A. R. Rom. M. C. Car. Ger. juxta Gr. et Hebr. et orabunt. M. pro ipso. G. pro eo.
@@ -941,7 +940,7 @@ Item V\. 28. in portis. A. in atriis.
 ### EX PSALMO LXXIII.
 
 
-[0041] {#pl.36.0041}
+[41] {#pl.36.41}
 EX PSALMO LXXIII.
 V\. 1. furor tuus. A. M. C. animus tuus.
 Item V\. 1. pascuae tuae. A. R. Rom. M. C. gregis tui.
@@ -984,7 +983,7 @@ V\. 8. resistet tibi. M. addit, contra faciem tuam.
 Item. V\. 8. ex tunc ira tua. A. G. C. tunc ab ira tua. R. ex tunc ab ira tua. Gr. ab ira tua: omisso ex tunc.
 
 
-[0042] {#pl.36.0042}
+[42] {#pl.36.42}
 V\. 9. auditum fecisti. A. C. jaculatus es. G. jactasti. R. Rom. jaculatum est. Gr. ἢκούτισας: pro quo nonnulli codices, ἢκόντισας.
 V\. 10. mansuetos terrae. R. Rom. M. C. quietos terrae.
 V\. 11. diem festum agent tibi. A. solemnia celebrabunt tibi.
@@ -1027,7 +1026,7 @@ V\. 8. generatio prava et exasperans. A. generatio prava et amaricans. G. natio 
 V\. 9. intendentes et mittentes arcum. R. Rom. intendentes arcum, et mittentes sagittas suas. Sic etiam G. omisso tantum suas. At. C. intendentes et mittentes sagittas.
 
 
-[0043] {#pl.36.0043}
+[43] {#pl.36.43}
 V\. 12. fecit mirabilia. A. juxta Gr. quae fecit mirabilia.
 V\. 13. et perduxit eos. A. G. et trajecit eos. Hebr. et transduxit eos.
 Item V\. 13. quasi in utre. A. quasi in utres. R. Rom. G. C. Car. Colb. quasi in utrem. Gr. quasi utrem. Hebr. quasi acervum.
@@ -1066,7 +1065,7 @@ V\. 10. et innotescat. R. Rom. G. et innotescant.
 Item V\. 10. Ultio sanguinis R. Rom. M. G. C. Vindica sanguinem.
 
 
-[0044] {#pl.36.0044}
+[44] {#pl.36.44}
 V\. 11. posside filios mortificatorum. A. recipe in adoptionem filios mortificatorum. R. Rom. M. C. posside filios morte punitorum. G. posside filios in adoptione morte punitorum.
 V\. 13. pascuae tuae. G. R. Rom. M. C. gregis tui.
 
@@ -1122,7 +1121,7 @@ V\. 5. Deus salutaris noster. A. Domine sanitatum nostrarum. G. Deus salutarium 
 V\. 6. Numquid in aeternum, etc. A. M. G. Non in aeternum irascaris nobis, vel extendas. Concordan R. Rom. nisi quod praemittunt particulam ut. Hebr. Noli in aeternum irasci, etc.
 
 
-[0045] {#pl.36.0045}
+[45] {#pl.36.45}
 V\. 7. Deus tu conversus. A. R. Rom. M. G. C. Deus tu convertens. Hebr. Nonne tu revertens.
 V\. 9. qui convertuntur ad cor. A. juxta Gr. qui convertunt cor ad ipsum. R. qui convertentur ad ipsum. Rom. qui convertuntur ad ipsum. Sic etiam G.; sed addit, ex corde suo. M. qui convertuntur coram ipso.
 V\. 11. osculatae sunt. R. Rom. M. G. C. complexae sunt se.
@@ -1174,7 +1173,7 @@ V\. 40. Evertisti. R. Rom. M. C. Car. Colb. Gal. Avertisti.
 Item V\. 40. sanctuarium ejus. A. R. Rom. M. G. C. juxta Gr. sanctitatem ejus. Hebr. diadema ejus.
 
 
-[0046] {#pl.36.0046}
+[46] {#pl.36.46}
 V\. 41. firmamentum ejus. A. R. Rom. M. G. C. Gr. munitiones ejus. Et sic Hebr.
 V\. 43. deprimentium eum. A. R. Rom. M. G. C. Gr. inimicorum ejus. Hebr. hostium ejus.
 V\. 45. Destruxisti eum ab emundatione. A. R. Rom. M. G. C. Gr. Dissolvisti eum, etc. G. a destructione.
@@ -1231,7 +1230,7 @@ V\. 20. laborem. A. R. Rom. M. G. C. dolorem.
 V\. 23. iniquitatem ipsorum, et in malitia eorum. A. secundum opera eorum, et secundum malitiam eorum. Favet M.
 
 
-[0047] {#pl.36.0047}
+[47] {#pl.36.47}
 Item V\. 23. disperdet illos. Id non repetitur in A. R. Rom. M. G. C. nec in Gr.
 
 ### EX PSALMO XCIV.
@@ -1285,7 +1284,7 @@ V\. 4. in hymnis: confitemini illi. R. Rom. in hymnis confessionum. G. in hymnis
 ### EX PSALMO C.
 
 
-[0048] {#pl.36.0048}
+[48] {#pl.36.48}
 EX PSALMO C.
 V\. 2. et 6. in via immaculata. G. C. in via irreprehensibili.
 Item V\. 2. domus meae. R. Rom. G. C. domus tuae.
@@ -1332,7 +1331,7 @@ V\. 34. Jucundum sit ei eloquium meum. A. R. Rom. M. G. C. suavis sit ei. A. M. 
 ### EX PSALMO CIV.
 
 
-[0049] {#pl.36.0049}
+[49] {#pl.36.49}
 EX PSALMO CIV.
 V\. 14. Non reliquit. A. Hebr. dimisit. R. Rom. M. G. C. Non permisit.
 V\. 18. pertransiit animam ejus. G. C. Car. juxta Gr. petransiit anima ejus. Hebr. in ferrum venit anima ejus.
@@ -1368,7 +1367,7 @@ EX PSALMO CVI.
 V\. 8. misericordiae ejus. G. misericordias ejus, constanter quoties repetitur iste versiculus: et plerumque suffragatur C.
 
 
-[0050] {#pl.36.0050}
+[50] {#pl.36.50}
 V\. 11. exacerbaverunt ..... irritaverunt. A. inamaricaverunt ..... exacerbaverunt.
 V\. 20. de interitionibus. A. G. de corruptela. R. Rom. Hebr. de interitu. M. de corruptionibus. Gr. ἐκ τῶν διαφθορῶν.
 V\. 29. Et statuit procellam ejus in auram. A. G. juxta Gr. et imperavit procellae, et stetit in auram. M. et percussit procellam, et stetit in auram.
@@ -1430,7 +1429,7 @@ V\. 3. in coelo: omnia quaecumque, etc. A. R. Rom. M. G. C. in coelo sursum, in 
 V\. 7. in gutture suo. R. Rom. M. addunt, neque enim est spiritus in ore ipsorum: quod ascitum est ex Psal. CXXXIV, 17.
 
 
-[0051] {#pl.36.0051}
+[51] {#pl.36.51}
 V\. 14. super vos. Id hic nonnisi semel exstat in R. Rom. C.
 V\. 15. a Domino. Particulam a non habent A. G. C. Car. Gr. Hebr.
 V\. 18. benedicimus. G. benedicamus. Gr. sonat, benedicemus. Et sic Hebr.
@@ -1481,7 +1480,7 @@ V\. 27. instrue me. A. R. Rom. Amb. C. insinua mihi. G. erudi me. M. H. fac ut i
 V\. 28. Dormitavit..... prae taedio. Amb. Stillavit, etc. G. Ingemuit.....a vexatione.
 
 
-[0052] {#pl.36.0052}
+[52] {#pl.36.52}
 V\. 35. in semitam. A. H. Car. juxta Gr. in semita. C. in lege. G. in legem.
 V\. 36. et non in avaritiam. H. G. C. et non in utilitatem.
 V\. 38. in timore tuo. A. juxta Gr. et Hebr. in timorem tuum.
@@ -1525,7 +1524,7 @@ V\. 121. calumniantibus me. A. M. Amb. H. C. nocentibus me. R. Rom. G. persequen
 V\. 122. Suscipe, etc. A. Excipe. R. Rom. M. G. C. Euge. Hebr. Sponde pro servo tuo in bonum:
 
 
-[0053] {#pl.36.0053}
+[53] {#pl.36.53}
 Item V\. 122 non calumnientur. R. Rom. M. G. ut non calumnientur.
 V\. 126. faciendi Domine. A. G. H. juxta Gr. faciendi Domino. Favet Amb. in ratione interpretandi.
 V\. 128. dirigebar. A. Amb. corrigebar.
@@ -1581,7 +1580,7 @@ V\. 4. aqua absorbuisset nos. A. aqua demersisset nos. R. Rom. velut aqua absorb
 V\. 5. Forsitan pertransisset. A. juxta Gr. Forsitan pertransiit.
 
 
-[0054] {#pl.36.0054}
+[54] {#pl.36.54}
 Item V\. 5. aquam intolerabilem. A. aquam sine substantia. Gr. τὸ ὕδωρ τὸ ἀνυπόστατον. M. G. H. aquam immensam.
 V\. 6. in captionem. A. G. juxta Gr. in venationem. M. in capturam.
 
@@ -1639,7 +1638,7 @@ V\. 13. elegit eam. A. R. Rom. M. G. H. C. juxta Gr. praeelegit eam. Hebr. desid
 V\. 14. elegi eam. A. R. Rom. M. G. H. C. Gr. praeelegi eam. Hebr. desideravi eam.
 
 
-[0055] {#pl.36.0055}
+[55] {#pl.36.55}
 V\. 15. Viduam ejus. Quidam interpres, Captionem ejus, teste Hilario, qui alteram lectionem antiquiorem esse et omnino sequendam dicit. Gr. habetθήραν, venationem: sed in multis codicibus habuitχήραν, viduam, uti observat Hieron. quaest. in Gen., c. 45, quo loco docet verbum Hebraeum significare cibaria: licet in Psalterio transtulerit ipse venationem.
 V\. 17. Illuc producam. A. Ibi suscitabo. Gr. ἐκεῖ ἐξανατελῶ. Hebr. Ibi oriri faciam. R. Rom. G. H. C. Illic producam.
 V\. 18. efflorebit. G. floriet. In quod Aug. de Doctrina Christiana, l. 2, c. 13. Illud, ait, quod jam auferre non possumus de ore cantantium populorum, Super ipsum autem floriet sanctificatio mea; nihil profecto sententiae detrahit: auditor tamen peritior mallet hoc corrigi, ut non floriet, sed florebit diceretur.
@@ -1686,7 +1685,7 @@ Item V\. 2. super omne. R. Rom. super nos. M. G. H. C. super omnia.
 V\. 3. exaudi me. A. M. Gr. cito exaudi me. C. velociter, etc.
 
 
-[0056] {#pl.36.0056}
+[56] {#pl.36.56}
 Item V\. 3. multiplicabis in anima mea virtutem. R. Rom. addunt. tuam. At A. habet, multiplicabis me in anima mea virtute. G. C. multiplicasti me in anima mea in virtute tua. H. et Gr. concordant cum A. cui tantum addunt, tua.
 V\. 5. in viis Domini. R. Rom. G. C. in canticis, etc., quia pro ὁδοῖς, legebatur ὠδαῖς. R. Rom. C. Domino.
 V\. 8. Dominus retribuet. A. G. juxta Gr. Domine retribues. R. Rom. Domine retribue.
@@ -1728,7 +1727,7 @@ V\. 4. et non communicabo. A. G. et non combinabo, R. H. et non combinabor.
 V\. 5. oleum autem peccatoris. G. misericordia peccatoris.
 
 
-[0057] {#pl.36.0057}
+[57] {#pl.36.57}
 V\. 6. juncti petrae. A. cum. Hebr. juxta petram. R. Rom. M. G. H. C. continuati petrae.
 Item. V\. 6. potuerunt. A. praevaluerunt. Gr. ἡδύνθησαν. dulcuerunt. Hebr. decora sunt.
 V\. 7. erupta est. A. disrupta est. G. C. eruptum est. R. Rom. M. eructuat, sive eructat.
@@ -1762,7 +1761,7 @@ V\. 9. universis. Gr. sonat, sustinentibus.
 V\. 12. magnificentiae regni tui. A. magnitudinis decoris regni tui.
 
 
-[0058] {#pl.36.0058}
+[58] {#pl.36.58}
 V\. 16. omne animal. H. omnem animam.
 V\. 18. omnibus invocantibus eum. Id apud R. Rom. G. C. nonnisi semel habetur.
 

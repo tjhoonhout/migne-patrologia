@@ -1,17 +1,17 @@
 ---
-id: pl.007.1072
-sigla: pl.7.dogmatic-disquisitions-on-lactantius
+id: pl.007.1072.la
+work: pl.007.1072
 title: "Dogmatic Disquisitions on Lactantius"
-work: "Dogmatic Disquisitions on Lactantius"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 7"
+authority-type: father
+edition: "PL 7"
 columns: "7–1013D"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1072.xml)"
 status: current
-anchors: "sigla.reference — {#pl.7.colN}"
+anchors: "migne-column — {#pl.7.colN}"
 ---
 
 # Dogmatic Disquisitions on Lactantius
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.7.colN}"
 **Author**: Uncertain author  
 **Series**: PL 7  
 **Columns**: 7–1013D  
-
 [7] {#pl.7.7}
 Disquisitiones dogmaticae in Lactantium
 DISQUISITIONES DOGMATICAE IN LACTANTIUM, SIVE DE EJUS CIRCA RELIGIONEM SENTIENDI ET ARGUMENTANDI RATIONE
@@ -1001,5 +1000,5 @@ Non amplius itaque gentiles audiendi erant, qui prophetas nostros aut spernendos
 Denique Lactantius tradidit nos ad res singulas id est, ad omnia christianae religionis dogmata ac praecepta stabilienda et demonstranda, habere testimonia divinae vocis, quam nimirum in sacris nostris Scripturis diserte expressam intelligimus. Quod sane quam verum sit, ac quomodo ab illo asseratur, deinceps examinandum est.
 
 
-[1013D] {#pl.7.1013d}
+[1013D] {#pl.7.1013d.2}
 Al. animos.

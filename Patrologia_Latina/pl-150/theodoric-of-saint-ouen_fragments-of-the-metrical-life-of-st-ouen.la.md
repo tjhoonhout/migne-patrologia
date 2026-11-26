@@ -1,17 +1,17 @@
 ---
-id: pl.150.8543
-sigla: pl.150.fragments-of-the-metrical-life-of-st-ouen
+id: pl.150.8543.la
+work: pl.150.8543
 title: "Fragments of the metrical life of St. Ouen"
-work: "Fragments of the metrical life of St. Ouen"
 creator: "Theodoric of Saint-Ouen"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 150"
+authority-type: father
+edition: "PL 150"
 columns: "150"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/8543.xml)"
 status: current
-anchors: "sigla.reference — {#pl.150.colN}"
+anchors: "migne-column — {#pl.150.colN}"
 ---
 
 # Fragments of the metrical life of St. Ouen
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.150.colN}"
 **Author**: Theodoric of Saint-Ouen  
 **Series**: PL 150  
 **Columns**: 150  
-
 [150] {#pl.150.150}
 Fragmenta vitae metricae S. Audoeni
 FRAGMENTA VITAE METRICAE S. AUDOENI A THEODORICO SCRIPTAE.(Apud P. du Moustier, Neustria pia, p. 23, 24, 72, 73, 346 et 347.)
@@ -43,5 +42,5 @@ III. De fundatione monasterii Crucis S. Leufredi.
 Dum vero senio multo confectus, et aevo, Dignus perpetuo sacer Audoenus honore, Villas et vicos, lustraret, et oppida, pagos: Nec veheretur equo, verum resideret in alto Curru, non per se jam praesumens equitare: Fixerunt gressum divino numine fixum, Nec poterant fixi currum divellere muli: Aurigae stimulis instante, et verbere mulis, Percutiunt, lacerant, stimulant, nimiumque coarctant, Impingunt omnes, nil prorsus proficientes. Sed Domini servus rerum novitate coactus, Visus ad superi retulit spectacula coeli: Quo crucis almifluum meruit cognoscere signum, In quo percepit, cur sic animalia fixa, Sistant, quidve ferat, vel talis fixio poscat. Tunc circumspiciens, et plurima mente revolvens, Advocat agricolam sibi, quem prope cernit arantem De cujus stimulo, signo crucis effigiato, Reliquiis positis infixit humo, atque recessit. At sacer ille locus, Audoeni Crux vocitatur, In quo mirantur virtutes, atque patrantur, Praecipue primum, quo contigit esse sacratum. Non postquam geminis mundum nox vestit alis, Multi flammivoniam subito videre columnam; Quae fulgore sui superabat lumina Phoebi. O Domini pietas, Domini miranda potestas! Quam bene sublimat, vel quae disponit, opimat! Namque locus pridem non cultus, visitur idem, Atque frequentatur, colitur, Dominoque sacratur, In quo leprosis curatio, lumen et orbis, Surdis ac mutis reparantur dona salutis. Tunc ibi salvificae crucis, atque Dei sub honore, Et patris Audoeni, vitae meritis reverendi, Fundatur templum Leutfredi rebus adauctum: In quo sanctorum disponitur ordo virorum, Et Regi regum famulantur nunc et in aevum.
 
 
-[150] {#pl.150.150}
+[150] {#pl.150.150.2}
 Piis annuens votis Nicolaus abbas, haec imprecationis verba reliquit, in praesentem ms. codicem furantes, vel dilacerantes: Ego Nicolaus abbas, omnisque congregatio mihi credita, aeternaliter excommunicamus et anathematizamus quemcunque hunc librum ab hoc monasterio Sancti Petri apostoli, sanctique Audoeni, archiepiscopi, quolibet modo abstraxerit, sive dolo, sive furto vel latrocinio. Et qui has litteras deleverit, vel folium inciderit, aeternae subjaceat maledictioni. Amen. Fiat.

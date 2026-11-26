@@ -1,17 +1,17 @@
 ---
-id: pl.098.3487
-sigla: pl.98.poems
+id: pl.098.3487.la
+work: pl.098.3487
 title: "Poems"
-work: "Poems"
 creator: "Charlemagne"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 98"
+authority-type: father
+edition: "PL 98"
 columns: "98"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3487.xml)"
 status: current
-anchors: "sigla.reference — {#pl.98.colN}"
+anchors: "migne-column — {#pl.98.colN}"
 ---
 
 # Poems
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.98.colN}"
 **Author**: Charlemagne  
 **Series**: PL 98  
 **Columns**: 98  
-
 [98] {#pl.98.98}
 Carmina
 BEATI CAROLI MAGNI IMPERATORIS SCRIPTA. SECTIO TERTIA.--CARMINA.
@@ -89,5 +88,5 @@ CARMEN IX. DE ROLANDO SUO EXSTINCTO.(Ex Fabricio, Biblioth. med. et inf. Latinit
 Tu patriam repetis, tristi nos orbe relinquis, Te tenet aula nitens, nos lacrymosa dies. Sex qui lustra gerens, octo bonus insuper annos, Ereptus terrae justus ad astra redis. Ad paradisiacas epulas te cive reducto, Unde gemit mundus, gaudet honore polus.
 
 
-[98] {#pl.98.98}
+[98] {#pl.98.98.2}
 Hoc carmen edidit vir celeberrimus Petrus Lambecius Bibl. Vindob. tom. II, pag. 262, ex codice ms. Psalterii Latini aureis litteris cura et jussu Caroli Magni exarati, qui idem Carolus Adriano I papae dono obtulit, praemissis his versibus dedicatoriis. Idem Lambecius censet illos ab ipso Carolo fuisse compositos. Cui opinioni haud repugnamus: Carolum enim in artibus liberalibus, consequenter etiam in arte poetica seu saltem versificatione, haud imperitum fuisse Eginhardus testatur. Fabricius nihilominus, lib. III, Bibl. med. et infimae Latinitatis, pag. 953, versus hosce ex vena Alcuini fluxisse mavult, cui Carolus sensus suos metro exponendos commiserit. Alii verosimilius esse censent, versuum istorum auctorem esse Dagulfum illum qui eumdem aureum codicem scripsit, et aliud aliquod carmen, immediate in postica ejusdem folii pagina sequens, composuit. Ita enim ille ibidem ad regem: Exigui famuli Dagulfi sume laborem. Vid. Hist. Litt. de France, tom. IV, pag. 407. Hoc epitaphium Quercetanus edidit inter alia carmina Alcuini, num. 217 et 218, et rursus tom. II Script. Franciae, pag. 691. Auctor seipsum prodit, vers. 17, ibi: Post Patrem lacrymans Carolus haec carmina scripsi; quamvis nonnulli eruditi subolere sibi in his versibus visi sint venam Alcuini. Sed nos contra manifestam litteram ancipiti a styli similitudine accepto argumento roboris aliquid tribuere non possumus, praesertim quod Carolus in poesi seu versificatione, aeque ac in grammatica et rhetorica, haud fuerit imperitus 3 ; omnesque veteres qui de hoc epitaphio mentionem faciunt, illud constanter huic litteratissimo principi tribuant. Caeterum hoc epitaphium Romae in marmore incisum hodieque videre esse nonnulli testantur cum hoc additamento: Sedit beatae memoriae Adrianus papa annos XXIII, m. X, dies XVII. Obiit VII Kal. Jan. (Bouquet., tom. V, pag. 412, not.) Initium carm. 218 apud Quercet. Apud Quercet. carmen 185. Hoc carmen Mabillonius interpretatur de Alcuini secessu et quiete in monasterio Turonensi, viribus jam aetate et laboribus fractis, electa. Vid. Act. SS. saec. IV, part. I, pag. 179. Inter Alcuiniana carmina Quercetani 186. Est is Paulus Diaconus suo tempore celebris, tunc monachus Cassinensis. Volunt quidam hos versus ab ipso Carolo compositos fuisse missosque ad Paulum sub annum 787, cum rex e monte Cassino in Franciam rediisset. (Bouquet, Script. Rer. Gal., tom. V, pag. 411; Mabill. Annal. tom. IV, pag 280, n. 67.) Hoc carmen Fabricius suae Biblothecae cit. pag. 958 inseruit ex Joan. Bapt. Maro in notis ad Petrum Diaconum, de Viris illustr. Cassin., cap. 8, pag. 169. Le vers serait plus régulier avec possim ut; mais la synérèse queam se conçoit et doit rester. Je lirais volontiers praestet au lieu de praestes; cependant on trouverait des exemples des poëtes barbares qui ont fait bref l' a long de l' ablatif lorsqu' il est précédé d' une voyelle. Cette faute est perpétuelle dans un poëme sur la Genèse, publié dans le tome IX de l' amplissima Collectio, et faussement attribué à Juvencus, d' après le ms. de Corbie, où il a été pris. Ce mouvement se retrouve dans une autre épître de Charlemagne à Paul Diacre, imprimée dans le t. V, p. 411, de Script. Rer. Franc. (supra. carm. 4) : Ad faciem Pauli venerandam perge per urbes, Per montes, silvas, flumina, lustra, pete. Le composé gratificus, employé dans notre vers 12, s' y trouve aussi: Gratificam Christi per miserantis opem. L' o du datif bref! Faute de quantité qu' on ne se permettait pas au IXe siècle. Je l' accepterais cependant si elle pouvait faire un sens. Je crois qu' il faut lire: curtam dicendo; curtus dans l' acception barbare de brevis. Une déchirure du manuscrit rend pour ce passage toute lecture impossibile. Il ne pouvait guères y avoir autre chose que referens te. Faute de quantité tout à fait conforme aux habitudes de ce temps, où l' on avait perdu l' accentuation latine. Silentes n' a pas de sens; il faut lire silenter, adverbe employé dès le IVe siècle par le poëte Juvencus (Hist. Evang., III, 462) : . . . . . Qua pinguia culta silenter Agmine Jordanis viridis prorumpit amoeno. Id est mendae Nempe-Winidharius. Si pro ut.

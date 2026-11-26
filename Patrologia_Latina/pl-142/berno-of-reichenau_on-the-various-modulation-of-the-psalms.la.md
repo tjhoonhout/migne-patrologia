@@ -1,17 +1,17 @@
 ---
-id: pl.142.3206
-sigla: pl.142.on-the-various-modulation-of-the-psalms
+id: pl.142.3206.la
+work: pl.142.3206
 title: "On the Various Modulation of the Psalms"
-work: "On the Various Modulation of the Psalms"
 creator: "Berno of Reichenau"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 142"
+authority-type: father
+edition: "PL 142"
 columns: "142–1154C"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3206.xml)"
 status: current
-anchors: "sigla.reference — {#pl.142.colN}"
+anchors: "migne-column — {#pl.142.colN}"
 ---
 
 # On the Various Modulation of the Psalms
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.142.colN}"
 **Author**: Berno of Reichenau  
 **Series**: PL 142  
 **Columns**: 142–1154C  
-
 [142] {#pl.142.142}
 De varia modulatione psalmorum
 BERNO AUGIENSIS. DE VARIA PSALMORUM ATQUE CANTUUM MODULATIONE. Ex ms. Salemitano Saec. XI vel XII.

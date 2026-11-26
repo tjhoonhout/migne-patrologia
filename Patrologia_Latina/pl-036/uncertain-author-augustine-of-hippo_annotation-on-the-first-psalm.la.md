@@ -1,17 +1,17 @@
 ---
-id: pl.036.2093
-sigla: pl.36.annotation-on-the-first-psalm
+id: pl.036.2093.la
+work: pl.036.2093
 title: "Annotation on the First Psalm"
-work: "Annotation on the First Psalm"
 creator: "Uncertain author (Augustine of Hippo?)"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 36"
+authority-type: father
+edition: "PL 36"
 columns: "36"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2093.xml)"
 status: current
-anchors: "sigla.reference — {#pl.36.colN}"
+anchors: "migne-column — {#pl.36.colN}"
 ---
 
 # Annotation on the First Psalm
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.36.colN}"
 **Author**: Uncertain author (Augustine of Hippo?)  
 **Series**: PL 36  
 **Columns**: 36  
-
 [36] {#pl.36.36}
 Annotatio in primum psalmum
 IN PRIMUM PSALMUM ANNOTATIO,In editis quidem antiquioribus Augustino tributa, sed non in omnibus Mss. reperta, neque de Psalmorum auctore consentiens cum Augustini opinione in lib. 17 de Civitate Dei, c. 14.

@@ -1,17 +1,17 @@
 ---
-id: pl.051.8345
-sigla: pl.51.admonition-on-st-prospers-book-against-the-author-of-the-con
+id: pl.051.8345.la
+work: pl.051.8345
 title: "Admonition on St. Prosper's Book Against the Author of the Conferences"
-work: "Admonition on St. Prosper's Book Against the Author of the Conferences"
 creator: "Jacques Sirmond"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 51"
+authority-type: father
+edition: "PL 51"
 columns: "51"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/8345.xml)"
 status: current
-anchors: "sigla.reference — {#pl.51.colN}"
+anchors: "migne-column — {#pl.51.colN}"
 ---
 
 # Admonition on St. Prosper's Book Against the Author of the Conferences
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.51.colN}"
 **Author**: Jacques Sirmond  
 **Series**: PL 51  
 **Columns**: 51  
-
 [51] {#pl.51.51}
 Admonitio
 ADMONITIO IN LIBRUM S. PROSPERI CONTRA COLLATOREM.
@@ -29,7 +28,7 @@ Qua in re Cassianus periculosius errabat quam in caeteris, tum propter materiae 
 Hinc contigit ut multi in Galliis nostris, maxime inter servos Dei, quo nomine solent designari monachi, qui Massiliae degebant, in Augustini doctrinam insurgerent; nec dubium istos Cassiani auctoritate in errores, cum aliis sui sequacibus inductos. Erant autem isti Massilienses monachi viri clari, et in omnium virtutum studio egregii, quorum apud plerosque tanta erat de probitatis contemplatione reverentia, ut hoc tutissimum sibi aestimarent, quod audirent eos, quorum auctoritatem sine judicio sequebantur, asserere. Hos inter eruditissimus habebatur Cassianus, qui etiam solus cogitata sua scriptis publicare non timuerat.
 
 
-[0213] {#pl.51.0213}
+[213] {#pl.51.213}
 Hi autem in principio cautius agentes, tarditatem suam culpare maluerunt, quam non intellecta in Augustini elucubrationibus reprehendere; quidamque eorum lucidiorem super hoc atque apertiorem ejus expositionem voluerunt postulare. Patuit tamen postea non minus ex superbia, cui, omnium maxime patent quorum virtutes apud homines in pretio habentur quam ex naturali ignorantia aut infirmitate natas horum tenebras. Cum enim fortuito allatus esset in Gallias liber de Correptione et Gratia, quem instruendis Adrumetinis monachis anno 427 Augustinus destinaverat, quo in libro omnibus Massiliensium objectionibus, quasi ex industria respondebatur, cum ergo illi lucem hoc in libro affulgentem ad profectum suum convertere debuissent, et omnium dubitationum suarum nebulas disjicere; majori in veritatem quam antea exarserunt odio, hoc inter caetera objicientes, a nemine ecclesiasticorum tractatorum ante Augustinum Pauli loca ad sensum praedestinationis applicata: quod nulli magis competit quam Cassiano Graecorum libris innutrito, ex quibus potior objectionis hujus nasci poterat occasio.
 Qua de re Prosper et Hilarius cum ad S. Augustinum litteras dedissent circa annum 428 aut 429, ille respondit libris de Praedestinatione Sanctorum et de Dono Perseverantiae. Quo animo libri illi a Gallis suscepti fuerint non patet; patet vero his non statim sepitas talium dissidiorum turbas.
 Superstite adhuc Augustino, Rufino epistolam scripsit S. Prosper, in qua testatur se hoc de divitiis misericordiae Dei sperare, quod quos tunc libero falli arbitrio suo et ab humilitatis via patiebatur evagari, non usquequaque, neque in finem esset intelligentia fraudaturus, sed hunc ipsum in longinquiora progressum ideo ab eo tardius revocari, ut opus gratiae ejus majore gloria celebraretur, cum sibi etiam adversantium corda subdidisset, quibus de virtutum studio exortum erat periculum, et de morum probitate discrimen. Quod quidem postremum, an de Cassiano intelligi non debuerit merito dubitatur, quem caeteris longius a vero aberrare, si non dogmatibus, saltem tuendorum dogmatum suorum modo, constabat.
@@ -39,5 +38,5 @@ Haec vero maxime docuerat Cassianus, initium bonae voluntatis fideique aliquando
 Ut ergo tanta lux concilietur tam egregio Prosperi nostri operi, quanta omnino potest; utile fore lectoribus visum est, si ipsam Cassiani collationem decimam tertiam 1 Prosperi responsioni totam praeire curaremus. Sine periculo enim, immo etiam non sine aliquo emolumento legetur opus se solo alias periculosum, si cum tam invicta eximii doctoris responsione conferatur.
 
 
-[51] {#pl.51.51}
+[51] {#pl.51.51.2}
 Hanc Collationem Cassiani cum jam inter ipsius auctoris opera ediderimus, minime de novo recensendam eam putamus. Videsis igitur, lector, tomo nostro paulo superiori XLIX, ubi habetur cum aliis Collationibus. [EDIT.]

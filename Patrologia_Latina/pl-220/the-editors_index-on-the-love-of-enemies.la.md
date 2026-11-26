@@ -1,25 +1,24 @@
 ---
-id: pl.220.4012
-sigla: pl.220.index-on-the-love-of-enemies
+id: pl.220.4012.la
+work: pl.220.4012
 title: "Index on the love of enemies"
-work: "Index on the love of enemies"
 creator: "The Editors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 220"
-columns: "220–0430"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 220"
+columns: "220–430"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4012.xml)"
 status: current
-anchors: "sigla.reference — {#pl.220.colN}"
+anchors: "migne-column — {#pl.220.colN}"
 ---
 
 # Index on the love of enemies
 
 **Author**: The Editors  
 **Series**: PL 220  
-**Columns**: 220–0430  
-
+**Columns**: 220–430  
 [220] {#pl.220.220}
 Index de dilectione inimicorum
 CXLV. INDEX DE DILECTIONE INIMICORUM, ET DE INJURIARUM CONDONATIONE, EX PATRIBUS OSTENDENS QUOAD NOS HUJUS OBLIGATIONIS EFFECTUS.
@@ -29,11 +28,11 @@ Hunc indicem duas in partes dividimus: prima pars quaestionem tractat ordine Pat
 PARS PRIMA. Quaestio hic tractatur juxta ordinem chronologicum Patrum.
 
 
-[0421] {#pl.220.0421}
+[421] {#pl.220.421}
 TERTULLIANUS, Carthaginis presbyter et apologeta.--Diligite inimicos vestros et benedicite eis qui oderunt vos, et orate pro eis qui vos calumniantur, dicite: Fratres nostri estis, eis qui vos oderunt. Si enim qui inimici sunt et oderunt et calumniantur, fratres appellandi sunt, utique et benedici odientes, orari pro calumniantibus jussit qui eos fratres deputari praecipit, II, 395 sq. Quid eruditius de maleficio an de maliloquio interdicere? Quid instructius injuriam non permittere, an nec vicem injuriae sinere, I, 499. Scito ad redundantiam benignitatis ex Libris sacris praeceptum esse nobis etiam pro inimicis Deum orare et persecutoribus nostris bona precari, ibid., 446. Disciplina enim divina jubemur diligere inimicos quoque et orare pro eis qui nos persequuntur, ut haec sit perfecta et propria bonitas nostra, non communis. Amicos enim diligere, omnium est; inimicos autem, solorum Christianorum, ibid., 696 .
 
 
-[0423] {#pl.220.0423}
+[423] {#pl.220.423}
 CYPRIANUS (S.), Carthaginis episc. et martyr--Quoniam et qui petitur flecti debet et non imitari; debet et censura divina adhiberi et sicut scriptum est: Donavi tibi debitum quoniam rogasti me; Deus ut est indulgens, et nos indulgentes esse debemus, IV, 314 . Ex Christi exemplis diligendi sunt inimici illique patienter tolerandi, ibid., 626 .
 ARNOBIUS, rhetor et apologeta.--Nam, cum Christi magisteriis acceperimus, malum pro malo rependi non oportere, injuriam perpeti quam irrogare esse praestantius, suum sanguinem potius fundere quam alieno cruore manus et conscientiam polluere; habet jamdudum hoc Christi benificium ingratus orbis universus per quod feritatis mollita est rabies, V, 728.
 LACTANTIUS, apologeta.--Magna est misericordiae merces cui Deus pollicetur peccata se omnia remissurum esse; si audieris, inquit, preces supplicis tui et ego audiam tuas, VI, 676 sq. Dando igitur operam, ut indumento justitiae pietatisque velemur quo nos exuat nemo, quod nobis sempiternum praebeat ornatum, ibid., 686 .
@@ -42,7 +41,7 @@ FELIX (S.), papa.--Nos qui injusta patimur, haec reservare debemus judicio Dei q
 AMBROSIUS (S.), Mediolanensis episc.--Bona est hospitalitas: Habet mercedem suam primo munere gratiae; deinde quod majus est, resurrectionis divinae; omnes in hoc incolatu hospites sumus, XIV, 435 . Et ideo anima nostra induat charitatem et charitatem hujusmodi quae sit valida ut mors; quia sicut mors finis peccatorum est, ita et charitas, ibid., 530 . Cognoscamus virum perfectum non moveri ulciscendi doloris injuria, nec malorum rependere vicem. Jure ergo mirandus est Joseph qui hoc fuit ante Evangelium, ut laesus parceret, venditus non referret injuriam, sed gratiam pro contumeliis solveret, ibid., 642 . Quam latum est mandatum charitatis, diligite, inquit, inimicos; omnes utique in effectu charitatis inclusit qui non exclusit inimicos, XV, 1379 . Christiano, inimicos non licet non amare, nam audi latum mandatum: benedicite eos qui persequuntur vos, et nolite maledicere, ibid. Justus adversus maledicentes sibi, tacet et orat, ibid., 845. Injuria aequanimiter subeunda est, XV, 1525 . Rogare autem Christianus debet pro inimicis, orare etiam pro persequentibus, sicut Dominus oravit dicens: Pater, dimitte illis; non enim sciunt quid faciunt, XVI, 1370 . Bonus est misericors homo qui dum aliis subvenit, sibi consulit et in alieno remedio sua vulnera curat; ignoscendo enim, agnoscit sese esse hominem, ibid., 1391 . Et vos igitur donate injurias. Bonum scutum oratio qua contumelia excluditur, maledictum expellitur, et in ipsos qui maledixerint frequenter retorquetur, ibid., 1217 . Christiani docentur non malum pro malo reddere ut perfecti sint, XVII, 160 . Deus vult etiam beneficia dari nostris inimicis ut illos acquiramus ad vitam, illosque in bono vincamus, ibid.
 
 
-[0424] {#pl.220.0424}
+[424] {#pl.220.424}
 CAIUS VETTIUS. Aquilinus, poeta.--Ast ego praecipiam ne quis consurgere in iras audeat, atque in odio fratris fervente moveri; et prius ad pacem properans transcurri petendam fraterno demum jam conciliatus amori, offer grata Deo, tranquillo pectore, dona, ibid., 125.
 COELIUS SEDULIUS, poeta.--Debita laxari nobis, qui cuncta rogamus, nos quoque laxemus; graviusque saluti nectimur, alterius si solvere vincula negamus, XVII, 420 .
 SULPICIUS SEVERUS, historicus ac poeta.--Tantam patientiam, adversus omnes injurias, S. Martinus assumpserat, ut quantum in ipso erat, nullum a quo laesus fuerat a sua charitate repulerit, XX, 176 .
@@ -57,7 +56,7 @@ VALERIANUS (S.), Cemeliensis episc.--Dimittat ergo unusquisque ex toto corde suo
 LEO MAGNUS (S.), papa.--Eleemosynae peccata dolent, mortem perimunt et poenam perpetui ignis exstinguunt. Haec virtus omnes utiles facit esse virtutes. In quo laudabuntur qui ad dexteram stabunt, nisi in operibus benevolentiae et charitatis officiis quae Dominus Jesus sibi impensa reputabit? sinistris vero quid objiciatur, nisi neglectus dilectionis, duritia inhumanitatis et pauperibus misericordia denegata? LIV, 165 . Qui enim temporalem relevat miseriam laborantis, evadit aeternum supplicium peccatoris, ibid. Et merito etiam Dominus praecipit inimicos diligere et pro peccatoribus supplicari, ibid., 170 . Formam diligendi proximum a dilectione Dei sumamus qui etiam malis bonus est et etiam negatores suos suis donis confovet, ibid., 190 . Nemo diffidat sibi nitorem etiam post multa peccata restitui qui eleemosynam studuerit purificatione mundari, ibid. Charitatis lance omnia opera pensantur, ibid., 169 .
 
 
-[0425] {#pl.220.0425}
+[425] {#pl.220.425}
 MAXIMUS (S.), Taurinensis episc.--Vide ergo quae sit misericordiae gratia, quae una et sola virtus est cunctorum redemptio peccatorum. Ita igitur eleemosyna exstinguit peccata, sicut aqua baptismi gehennae exstinguit incendium. Indulgentior est eleemosyna, quoniam baptismi lavacrum semel datur; eleemosynam autem quoties feceris, toties veniam promereris, LVII, 482 . Ille viam Domino non parat qui in fratres odio feralis invidiae inardescit, ibid., 386.
 SALVIANUS, Massiliensis presbyter.--Christus jubet ut inimicos diligamus et persequentibus benefaciamus, LIII, 65 .
 PAULINUS (S.), Nolae episc.--Vicem injuriis reddere, humana ultio est; at inimicum diligere, vindicta coelestis, LXI, 296 .
@@ -78,7 +77,7 @@ RABANUS MAURUS, Moguntiacus archiepisc.--Inimicos amare debemus non ut inimici p
 WALAFRIDUS STRABUS, Fuldens. monach.--Non tantum fratres diligere debemus, cum Dominus dicat et pro inimicis orandum, CXIV, 98 . Hanc cautionem cum Domino facimus; si dimittimus, dimittetur nobis, ibid., 876 . Haec illis dimitte, precor, nec reddere, judex, quae fecere mihi; . . . talia qui mandas, exaudi talia clemens. (Sic orabat sanctus Mammas dum a suis tortoribus cruciaretur,) CXIV, 1061.
 
 
-[0426] {#pl.220.0426}
+[426] {#pl.220.426}
 HAYMOINUS, Halberstatens. episc.--In tali videlicet charitate quae ad imitationem divinae bonitatis etiam inimicis benefacere et hos diligere novit, CXVIII, 588 . Dimitte proximo tuo nocenti tibi, et tunc deprecanti tibi peccata solvuntur, ibid., 912 .
 RODULPHUS, Bituricens. episc.--Placuit ut a coetu Ecclesiae expellantur ii qui odio inter se discesserint, quoadusque ad charitatem quae operit multitudinem peccatorum venerint, CXIX, 716 .
 PASCHASIUS RADBERTUS (S.), Corbeiens. abb.--Filiorum dilectio sola charitate acquiritur; charitas vero inimicorum dilectione firmatur, CXX, 263 seqq. Sola imitatione Patris coelestis filii ejus esse possumus. Diligite inimicos vestros misericorditer et haec sola dilectione supplete omnia quae mandavi vobis, ut sitis filii Patris vestri, ibid., Nullus est homo exceptus cui misericordiam denegamus, quando etiam inimicos diligere debemus, ibid., 1470 .
@@ -98,7 +97,7 @@ ALGERUS, Leodiensis canonicus.--Plus erga corrigendos agat benevolentia quam sev
 BERNARDUS (S.), Claraevallis abbas.--Inimicorum dilectione homo filius Dei efficitur; hac divinae bonitatis imago plenissime reparatur. Ita dimittitur qui dimittat; sic filius Dei et haeres, cohaeres autem Christi efficitur, CLXXXIV, 612 . Per charitatem homo in Deo et Deus in homine est, ibid., 587 . Inimicorum dilectio Filium Dei hominem fecit, CLXXXIII, 410 . Inimicos diligere magis divinum est quam humanum, CLXXXIII, 443 . Prout potestis, perfecti estote, ut quaeratis prodesse etiam inimicis, quod Deum facere manifestum est, CLXXXVI, 137 .
 
 
-[0427] {#pl.220.0427}
+[427] {#pl.220.427}
 ZACHARIAS, Chrysopolitanus episcopus.--Ipse Christus omnium judex gladium in vaginam revocari praecipiens, pro suis interfectoribus in cruce orat ac veniam petit, CLXXXIX, 1765 .
 ERNALDUS, Bonaevallis abbas.--Jugum Christi suave, charitas est, et onus leve, fraterna dilectio, CXCV, 531 .
 AELREDUS (B.), Rievallensis abbas.--Quis illam audiens vocem plenam dulcedinis, plenam charitatis: « Pater ignosce illis, » non statim omni affectu suos amplectitur inimicos? CXCV, 582 . Ut perfectius ac suavius in fraterna charitate quiescat, etiam inimicos in brachiis veri amoris astringat, ibid.
@@ -124,7 +123,7 @@ HIERONYMUS (S.), presbyt.--Diligite inimicos, XXV, 41 . Oblivio injuriarum, XXVI
 HILARIUS (S.), Pictaviens. episc.--De patientia, IX, 398 . Inimicos diligere est praeceptum, IX, 599 . Vindicta Deo demittenda, IX, 791 . Ulciscendi libido coerceatur, IX, 941 . Inimicorum dilectio, IX, 942 . De oblivione injuriarum, IX, 1022 .
 
 
-[0428] {#pl.220.0428}
+[428] {#pl.220.428}
 LEO MAGNUS (S.), pap.--Inimicos diligendos esse, LIV, 167, 291 .
 PASCHASIUS RADBERT., Corbeiens. abb.--Inimicos diligendos, CXX, 262 , 631 .
 PAULUS WINFRIDUS, diacon.--Ignoscendum est fratri, XCV, 1264 , 1443 . Diligite inimicos, XCV, 1538, 1545 .
@@ -132,12 +131,12 @@ PETRUS CHRYSOLOGUS (S.), Ravennat. archiepisc.--Dimitte nobis debita, etc., LII,
 PETRUS, Blesens.--Inter proximos diligere praecipimur inimicum, et praecedentibus adversari videtur, habere odio inimicum; quod mirabili artificio charitatis dispensatio divina decrevit ut scilicet voluntas hominis, quae prompta est in odium inimici, mandatae dilectionis imperio refrenetur, et quae nimis erat praeceps ad diligendum amicum, censura divinae legis, quae inimico indicit odium temperetur. De virginitate, de eleemosyna, de humilitate, de possessione dimittenda et danda pauperibus, de visitandis infirmis, et de aliis operibus misericordiae consilium habemus a Domino, et de his, licet indictam quandoque necessitatem non habeant, retributionem exspectamus aeternam. Verumtamen de inimici dilectione certo et expresso sententiae decreto Dominus in Evangelio nos astringit, ita quod si quis inimicum non diligit, divinae legis praevaricator exsistit. « Diligite, inquit, inimicos vestros, et benefacite his qui oderunt vos, et orate pro persequentibus et calumniantibus, vos, » et modum mercedis adjungens, « Ut sitis, inquit, filii Patris vestri qui in coelis est. » Summa bonitas Deus est, in cujus amore vim tuae voluntati facere te oportet, ut sicut solem suum oriri facit super bonos et malos, ita eodem oculo gratiae amicum et inimicum pro Christo respicias. Si amicum diligis, quia te amat, lex amicitiae hoc exigit; si amicum pro Christo amas, hoc accedit ad meritum. Sed tanto differentius et eminentius mereris gratiam Dei, si tuae pro Christo imperans voluntati, inimicum diligis propter Deum. Addi quid Veritas in Evangelio dicat: « Si diligitis eos qui diligunt vos, quam mercedem habebitis? Nonne et publicani hoc faciunt? » Sed et ursae et leones et lamiae circa suorum dilectionem naturae inserviunt. At si Christi discipulus es aut professor, malefacientibus benefacere, et maledicentibus benedicere et orare pro persequentibus te oportet. Exigit enim ordo coelestis justitiae et divinae regula aequitatis, ut qui jam sunt illuminati a Sole justitiae orent, ut eorum illuminentur adversarii, et qui tenebrae sunt, fiant lux in Domino, juxta orationem Prophetae dicentis: « Quoniam tu illuminas lucernam meam, Domine, illumina tenebras meas. » Paulus dicit: « Nemini malum pro malo reddentes nec maledictum pro maledicto. » Christus, teste B. Petro, pro nobis passus nobis reliquit exemplum ut sequamur vestigia ejus. Ipse pro suis crucifixoribus exoravit, « Pater, inquit, ignosce illis, quia nesciunt quid faciunt. » Haec vestigia secuti sunt Jacobus et Stephanus, quam plures etiam alii, qui inter angustias mortis occisores suos totis praecordiis animae sibi astrinxerunt amplexibus intimae charitatis. Ille siquidem quem tuum reputas inimicum, sibi et non tibi est inimicus. Sibi obest, et non tibi; nocere hunc aestimas, et ipse ad innocentiam te promovet. Scriptum est enim, Abel non esse potest quem Cain malitia non exercet. Si malum pro malo, maledictum pro maledicto retribuis, jus in causa propria tibi dicis, teque in re tua judicem faciens, eum cui omne judicium dedit Deus Pater, qui dicit: « Mihi vindictam ego retribuam, » quantum in te est judicandi atque retribuendi potestate destituis. Tuis ergo pro Christo inimicis illum amorem exhibeas, quem te diligentibus exhiberes. Licet enim hoc tibi grave prima facie videatur, coliiges tamen ex hoc amore dulcissimos vitae fructus. Novum quidem praeceptum est, a quo emanat ista dilectio. Nam cum veteris legis edicto praecipiamur amicum diligere et habere odio inimicum, novae legis censura constringimur inimicum diligere, non umbratice nec simulatorie, sed opere et veritate. Ideo legislator non contentus dicere, « Diligite inimicos vestros, » sed aperte insinuans voluntate et opere diligendos adjecit: « Benefacite his qui oderunt vos; » et item: « Si esurierit inimicus tuus, ciba illum, et si sitit, da illi potum. Hoc enim faciens carbones congeres super caput ejus. » Caput interioris hominis est ratio, nec ut ego puto, alias aliquis adeo crudelis est, qui ad collata beneficia non mitescat; qui ad proximi benevolentiam odium odio non habeat, qui cogitationes charitatis quasi carbones ignis remoto calore iracundiae non accendat. In eo itaque qui te molestius inquierat, dilige imaginem Dei naturae consortem, et sic peccatum ejus odio habeas, ut diligas peccatorem. Hoc est enim odium perfectorum. « Perfecto, inquit, odio oderam illos. » Recole charitatem Joseph ad fratres impios; Moysi ad populum rebellem; David lugentis persecutores gravissimos, Saul et filium parricidam. Et licet evangelicus legislator Christus prius promulgaverit hujus dilectionis decretum, multi tamen Patres antiqui, ejus gratia inspirante, humiliter observantiam coluerant, CCVII, 936 - 938 .
 
 
-[0429] {#pl.220.0429}
+[429] {#pl.220.429}
 Imprimis dilectio nostra naturali ordine ad domesticos nostri sanguinis derivetur, quos diligere, sicut ex naturae necessitate tenemur, sic nimis inhumanum est quod a nostro dilectionis sacrario repellantur. Nam teste Apostolo, « Qui suorum et maxime domesticorum curam non habet, fidei transgressor est, et deterior infideli. » Hinc est quod haec dilectio, quae ex natura proficiscitur in mandatis quae pertinent ad dilectionem proximi, primum Deo praecipiente sancitur. « Honora, inquit, patrem tuum et matrem tuam. » Hinc ad eos qui nobis specialiter amicitiae vel officii vicissitudine copulantur dilectio nostra progrediens, quodam sinu diffusiore laxatur. Verumtamen ista dilectio Pharisaeorum justitiam non transcendit, quibus dictum est: « Diliges amicum tuum, et odio habebis inimicum tuum. » Sane et parentum et amicorum affectio, quamvis servata parum praemii consequatur, quippe cum ad illam lex naturalis inducat; ad istam mutua obsequia nos provocent; utraque tamen, si neglecta fuerit, cumulum damnationis importat.
 Veritas in Evangelio dicit: « Si diligitis eos qui vos diligunt, quam mercedem habebitis? Nonne ethnici hoc faciunt? Et si salutaveritis fratres vestros, quid amplius facitis? » Ut ergo in majorem amplitudinem dilectio nostra se porrigat, amplectatur et eos qui nobiscum Deo militant, et ejusdem vitae professionem nobis in vinculo pacis et spiritus unitate cohaerent. Deus equidem hujus dilectionis est causa efficiens, dum a capite in barbam Aaron, et usque in oram vestimenti unctio spiritualis, emanat, ut qui ab uncto uncti, a Christo Christiani vocantur, omnes in participium nominis Jesu se communi vinculo mutuae charitatis invicem complectantur. Adhuc duo genera hominum restant, illi videlicet qui foris sunt, gentilium videlicet ac Judaeorum, schismaticorum etiam et haereticorum . . . . Adhuc dilatat tentorium suum charitas et pallium, quod veteris legis tempore erat breve, sic ampliat, sic extendit, ut duos operire sufficiat, dum inimicum suum animae suae nova Spiritus sancti unctione conglutinat. Hac dilectione homo Dei filius efficitur, ac divinae bonitatis imago plenissime reparatur. « Diligite, inquit Dominus, inimicos vestros, benefacite his qui oderunt vos, et orate pro calumniantibus vos, ut sitis filii Patris vestri qui in coelis est. » Ita dimittitur qui dimittit. Haec dilectio dum inimicum simplici oculo intuetur, securissime dicere potest: « Dimitte nobis sicut et nos dimittimus. » Sic filius Dei, sic haeres Dei et Christi cohaeres efficitur. Attende, homo, quam securum, quam dulce sit, quam jucundum inimicis compati, injuriis non moveri, eum amare pro Christo, a quo me sentio non amari, et eam affectionem gerere erga ipsum quam indulgentissimus pater erga charissimum sibi filium phrenesi laborantem, ut quo majores ab eo irrogantur injuriae, propensiore erga eum ferveat charitate, CCVII, 912, 913 .
 
 
-[0430] {#pl.220.0430}
+[430] {#pl.220.430}
 PROSPER (S.), Aquitan. episcop.--De inimicis diligendis, LI, 427 , 433 , 450 , 452 , 466 .
 STEPHANUS DE MURETO (S.), Grandimontens. monach.--De ultione inimicorum, CCIV, 1124 .
 STEPHANUS, Tornacens. episcop.--De injuriarum oblivione, CCXI, 410 .

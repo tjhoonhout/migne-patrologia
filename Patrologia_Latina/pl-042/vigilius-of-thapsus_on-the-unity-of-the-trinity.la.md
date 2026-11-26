@@ -1,17 +1,17 @@
 ---
-id: pl.042.8727
-sigla: pl.42.on-the-unity-of-the-trinity
+id: pl.042.8727.la
+work: pl.042.8727
 title: "On the Unity of the Trinity"
-work: "On the Unity of the Trinity"
 creator: "Vigilius of Thapsus"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 42"
+authority-type: father
+edition: "PL 42"
 columns: "42"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/8727.xml)"
 status: current
-anchors: "sigla.reference — {#pl.42.colN}"
+anchors: "migne-column — {#pl.42.colN}"
 ---
 
 # On the Unity of the Trinity
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.42.colN}"
 **Author**: Vigilius of Thapsus  
 **Series**: PL 42  
 **Columns**: 42  
-
 [42] {#pl.42.42}
 De unitate Trinitatis
 CONTRA FELICIANUM ARIANUM DE UNITATE TRINITATIS LIBER UNUS, VIGILIO RESTITUTUS.
@@ -179,5 +178,5 @@ CAPUT XVIII.
 Vis nosse de hac Mediatoris morte quid sentiam? Omnium quae a me in superioribus incidentium quaestionum necessitate dispersa sunt, prorsus ista sententia est, qua credo mortuum esse Filium Dei, non secundum poenam injustitiae quam ex toto non habuit, sed secundum legem naturae quam pro humani generis redemptione suscepit: illa morte de qua dicitur, Quis est homo qui vivet, et non videbit mortem (Psal. LXXXVIII, 49) ? non illa de qua Isaias dicit, Mortui autem vitam non videbunt (Isai. LXVI) . Illa quae secundum naturam generalis est cunctis, non illa quae specialis est malis. Putemus ergo in hoc esse quodam modo vim ac potentiam seminis, qua et anima animas reparet; et carne omnium nostrum carnem judicio imminente resuscitet: dum per operationem propriae deitatis cuncta vivificans, ex uno suscepti hominis grano, innumerabilem Patri redditurus est messem. Tunc separaturus est a zizaniis segetem (Matth. XIII, 30) , cum justis coeperit reddere mercedem.
 
 
-[42] {#pl.42.42}
+[42] {#pl.42.42.2}
 Ita omnes Mss. At Er. et Lov., vel aeternitatis. Er. et Mss. omittunt, sine his. Sic Mss. At Lov., erat enim jam Filius quando non erat tempus. Er. et Lov., vi rationis. Er. Lugd. Ven. sic legunt hunc locum: Quid ergo dicis, Ex substantia credo Patris nasci Filium nequivisse, ne ingenitum Patrem filii videamur generatione dividere. [M.] Alcuinus, lib. 1 contra Elipantum. Mss., quod praedicationis initio intimum virus. Forte, perpetuam. Chiffletius, dignatus est. Ex utroque una, etc. Sic aliquot Mss. At editi, funduntur. Quidam Mss., probanda. Hic Am. Er. et Lov. omittunt, non. Restituit Chiffletius, sed relictis postea Mss. ita cum Am. Er. et Lov. habet: non ex aeternitate, sed ex tempore; non ex virtute, sed ex infirmitate; non ex Patre ante omnia Patri similem Filium, sed ex matre inter omnia; non verum, sed imaginarium. In Mss., saginavit. Sic Mss. At Am. Er. et Lov., non fateor. Aliquot Mss., non imperfectis, sed in diversa proprietate plenissimis. Am. Er. et Lov., non aliud. Male. Aliquot Mss., ad partus suos. Am. Er. et Mss., oppugnanda. Quidam Mss., judicio. Am. Er. et Lov., quod surgat. Chiffletius et quidam Mss., non videtur. Ita Chiffletius et Mss. At Lov., modum amitteret. Am. et Er., naturam amitteret. 3 Sent. dist. 21, cap. Sicut; et dist 22, cap. Et utique. Ita Chiffletius et Mss. At Am. Er. et Lov., destitutum corpus vita animam nostram non perimit. Er., tenebrare majus. [M.] Chiffletius et Mss., in spelaeo. Sola editio Lov., deponunt.

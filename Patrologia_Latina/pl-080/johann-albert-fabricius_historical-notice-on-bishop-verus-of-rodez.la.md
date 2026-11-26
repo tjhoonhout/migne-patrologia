@@ -1,17 +1,17 @@
 ---
-id: pl.080.4694
-sigla: pl.80.historical-notice-on-bishop-verus-of-rodez
+id: pl.080.4694.la
+work: pl.080.4694
 title: "Historical notice on Bishop Verus of Rodez"
-work: "Historical notice on Bishop Verus of Rodez"
 creator: "Johann Albert Fabricius"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 80"
+authority-type: father
+edition: "PL 80"
 columns: "80"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4694.xml)"
 status: current
-anchors: "sigla.reference — {#pl.80.colN}"
+anchors: "migne-column — {#pl.80.colN}"
 ---
 
 # Historical notice on Bishop Verus of Rodez
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.80.colN}"
 **Author**: Johann Albert Fabricius  
 **Series**: PL 80  
 **Columns**: 80  
-
 [80] {#pl.80.80}
 Notitia historica
 NOTITIA HISTORICA IN VERUM.(Fabric. Bibl. med. et inf. aetatis.)

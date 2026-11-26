@@ -1,17 +1,17 @@
 ---
-id: pl.152.5346
-sigla: pl.152.dedicatory-letter
+id: pl.152.5346.la
+work: pl.152.5346
 title: "Dedicatory Letter"
-work: "Dedicatory Letter"
 creator: "Gualterus, Bernardus"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 152"
+authority-type: father
+edition: "PL 152"
 columns: "152"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5346.xml)"
 status: current
-anchors: "sigla.reference — {#pl.152.colN}"
+anchors: "migne-column — {#pl.152.colN}"
 ---
 
 # Dedicatory Letter
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.152.colN}"
 **Author**: Gualterus, Bernardus  
 **Series**: PL 152  
 **Columns**: 152  
-
 [152] {#pl.152.152}
 Epistola nuncupatoria
 REVERENDISSIMO IN CHRISTO PATRI AC DOMINO D. BRUNONI D' AFFRINGUES, Majoris Carthusiae priori, adeoque et totius sacrae Carthusianorum familiae GENERALI dignissimo, etc.

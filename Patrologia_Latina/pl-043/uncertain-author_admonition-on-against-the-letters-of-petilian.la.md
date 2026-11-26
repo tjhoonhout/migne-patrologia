@@ -1,17 +1,17 @@
 ---
-id: pl.043.692
-sigla: pl.43.admonition-on-against-the-letters-of-petilian
+id: pl.043.692.la
+work: pl.043.692
 title: "Admonition on Against the Letters of Petilian"
-work: "Admonition on Against the Letters of Petilian"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 43"
+authority-type: father
+edition: "PL 43"
 columns: "43"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/692.xml)"
 status: current
-anchors: "sigla.reference — {#pl.43.colN}"
+anchors: "migne-column — {#pl.43.colN}"
 ---
 
 # Admonition on Against the Letters of Petilian
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.43.colN}"
 **Author**: Uncertain author  
 **Series**: PL 43  
 **Columns**: 43  
-
 [43] {#pl.43.43}
 Admonitio
 ADMONITIO IN SUBSEQUENTES LIBROS.

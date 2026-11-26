@@ -1,17 +1,17 @@
 ---
-id: pl.151.577
-sigla: pl.151.donation
+id: pl.151.577.la
+work: pl.151.577
 title: "Donation"
-work: "Donation"
 creator: "Arsinus de Albione"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 151"
+authority-type: father
+edition: "PL 151"
 columns: "151"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/577.xml)"
 status: current
-anchors: "sigla.reference — {#pl.151.colN}"
+anchors: "migne-column — {#pl.151.colN}"
 ---
 
 # Donation
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.151.colN}"
 **Author**: Arsinus de Albione  
 **Series**: PL 151  
 **Columns**: 151  
-
 [151] {#pl.151.151}
 Donatio
 DONATIO ARSINI DE ALBIONE.

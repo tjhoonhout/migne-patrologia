@@ -1,17 +1,17 @@
 ---
-id: pl.073.2418
-sigla: pl.73.life-of-saint-ephraem
+id: pl.073.2418.la
+work: pl.073.2418
 title: "Life of Saint Ephraem"
-work: "Life of Saint Ephraem"
 creator: "Uncertain author; Vossius, Gerard"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 73"
+authority-type: father
+edition: "PL 73"
 columns: "73"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2418.xml)"
 status: current
-anchors: "sigla.reference — {#pl.73.colN}"
+anchors: "migne-column — {#pl.73.colN}"
 ---
 
 # Life of Saint Ephraem
@@ -19,40 +19,39 @@ anchors: "sigla.reference — {#pl.73.colN}"
 **Author**: Uncertain author; Vossius, Gerard  
 **Series**: PL 73  
 **Columns**: 73  
-
 [73] {#pl.73.73}
 Vita S. Ephraem
 FEBRUARII I. VITA SANCTI EPHRAEM SYRI, DIACONI EDESSAE, AUCTORE GRAECO INCERTO, INTERPRETE GERARDO VOSSIO.
 CAPUT PRIMUM.--Sanctus hic Pater noster Ephraem, ex Oriente oriundus, Syrus genere, piis parentibus natus in Edessa 5 . Vixit temporibus Constantini Magni regis, et aliorum qui post ipsum regnarunt. Abstinens a puero ab omni re mala. Cujus parentes eo adhuc puero, per somnium videlicet visionem conspexerunt, quod ex ore ipsius Ephraem vitis adscenderet 6 valde frugifera, quae excrescebat, et replebat omnem sub coelo regionem: veniebantque cuncta volatilia coeli, et comedebant de fructu vitis, et praeter quae comedebant, adhuc superabat fructus. Hic ab aetate juvenili eremum incoluit, compunctionis sibi abyssum vindicans, per quam et divinam Spiritus sancti gratiam suscepit.
 
 
-[0321A] {#pl.73.0321a}
+[321A] {#pl.73.321a}
 CAP. II.--De quo, quidam divino afflatus spiritu, per somnium vidit virum terribilem, tenentem chartae volumen, et interrogabat: Quis, putas, accipere et custodire illud poterit? factaque est vox ad eum: Nullus alius, nisi Ephraem servus meus. Quo quidem astante, et os aperiente, illudque devorante, illico fons sermonum a Deo proficiscentium scaturiit, compunctione et poenitentia plenus, timorem commemorans judicii, et secundi cum majestate adventus universorum Regis et Domini Jesu Christi, veri Dei nostri, ut reddat unicuique secundum opera sua (Matth. XVI; Rom. II) . Praeterea etiam divinorum dogmatum rectitudinem ac veritatem libris mandavit.
 
 
-[0321B] {#pl.73.0321b}
+[321B] {#pl.73.321b}
 CAP. III.--Alius autem quidam sanctorum senum, rursus in visione vidit angelorum agmina 7 ex coelis divino jussu descendentia, et in manibus caput, id est volumen intus et extra conscriptum tenentia. Et dicebant inter se: Cui debet liber iste committi? Et alius quidem hunc, et alii alios nominabant. Alii autem responderunt dicentes: Vere sancti et justi sunt isti: verumtamen nemini hoc volumen credi poterit, nisi Ephraem miti et humili corde. Viditque senex quod sancto Ephraem tradidissent 168 caput. Et surgens mane, audivit ex ore ipsius aptissimos pro aliorum instructione sermones, omnis compunctionis et timoris divini, velut ex fonte aliquo scaturiente, profluentes. Et agnovit senex, a Spiritu sancto illa suggeri, quae ex illius ore manabant.
 
 
-[0321C] {#pl.73.0321c}
+[321C] {#pl.73.321c}
 CAP. IV.--Captus est autem desiderio sanctus hic Pater noster Ephraem visendae Edessenorum urbis 8 , oravitque Deum dicens: Domine Jesu Christe, dignare me videre civitatem illam, et cum ingrediar, obviam mihi habere merear hominem ejusmodi, qui mecum a Scriptura sermonem exordiatur. Et ingredienti jam ei in locum, et pertranseunti portam civitatis, occurrit mulier 9 , quae in civitate erat meretrix: quam aspiciens servus Dei Ephraem, indoluit, sic secum loquens: Domine Jesu Christe, despexisti preces servi tui Ephraem; quo pacto enim haec de Scriptura mecum disserat? Substitit autem meretrix, intuens illum. Ad quam sanctus: Dic mihi, puella, quid subsistis, et ita intentis in me intueris oculis? Cui respondens meretrix, ait ad eum: Intueor te, quia ego mulier ex te viro sumpta sum. Tu autem ne me intuearis, sed terram ex qua tu vir sumptus es. Quae cum audiret servus Dei Ephraem, suspexit, et glorificavit Deum, qui talem ei sapientiam dederat, ut ejusmodi ab ipsa responsum acciperet. Et cognovit suam a Deo nequaquam fuisse spretam orationem. Veniensque in urbem, diversatus est ibi.
 
 
-[0322B] {#pl.73.0322b}
+[322B] {#pl.73.322b}
 CAP. V.--Casu autem juxta ejus hospitium alia meretrix 10 habitabat: quae, cum ille per complures dies in urbe commoraretur, dixit ad eum: Benedic, domine abbas. Et fixis oculis fenestram intuens, vidit illam prospicientem, aitque ad eam; Deus benedicat tibi. Ad quem illa: Quid tuo deest septo atque domicilio? Cui sanctus: Tres lapides et argilla modica, ut fenestra obstruatur, per quam prospicis. Cui ipsa respondit, dicens: Cum primum te alloquor, rejicis me, ego dormire tecum cupio, et tu vel a collocutione me excludis? Respondens autem illi servus Dei Ephraem, ait: Si mecum dormire velis, veni quo dixero tibi, ut ibi simul dormiamus. Ad quem meretrix: Dic mihi, inquit, locum, et veniam. Et sanctus ad illam: Si condormire mihi cupias, non poteris alio in loco, nisi in urbe media. Respondens autem illa, dixit ad illum: Et non erubescimus conspectum hominum? Et respondens magnus Ephraem, dixit ei: Si homines erubescimus, multo magis Deum erubescere simul et timere oportebit, qui novit etiam occulta hominum, quoniam ipse est, qui veniet judicaturus mundum, et redditurus unicuique secundum opera sua (Rom. II) . Haec audiens meretrix, compuncta est ex verbis illius; et accedens procidit ante pedes ejus, plorans, dicensque: Serve Dei, deduc me in viam salutis, ut a multis meis malis operibusque improbis liberer. Sanctus autem senex multis eam admonens ex sacra Scriptura, confirmansque illius poenitentiam, misit ipsam in monasterium, et salvavit ejus animam ex coeno flagitiorum.
 
 
-[0322D] {#pl.73.0322d}
+[322D] {#pl.73.322d}
 CAP. VI.--Et discedens a civitate illa, venit Caesaream Cappadociae, ubi ingressus templum, reperit sanctum Basilium archiepiscopum concionantem ad populum, et coepit magna voce beatissimus Ephraem praedicare eum. Dicebant autem quidam de turba: Quis est iste peregrinus, qui sic laudat episcopum; quippe adulatur ipsi potius, ut aliquid ei largiatur. Peracta autem jam concione, ait Basilius: Accersite ad me hominem, qui insistebat laudando me. Et accersito eo, dicit ipsi: Quid ita instanter vociferabaris laudando me, domine Ephraem? Respondens autem sanctus senex, dixit: Ideo perseverabam clamando, et laudando te, quia aspiciebam immaculatam columbam 11 stantem in humero tuo dextero, et in aures tibi suggerentem quae populo concionabaris. Magnus autem Basilius Spiritu sancto plenus, ipsum agnovit, et dixit ad eum: Tu ne Ephraem es Syrus? Vere quemadmodum intellexi, sic et in te comperi, quietis amator. Scriptum habetur in propheta David: Ephraem fortitudo capitis mei (Ps. LIX, CVII) . Nam mansuetudo tua atque clementia, et simplicitas clara est, velut lumen apparens omnibus.
 
 
-[0323B] {#pl.73.0323b}
+[323B] {#pl.73.323b}
 CAP. VII.--Alibi rursus transeunte sancto Ephraem, fraudulenter accessit ad ipsum meretrix 12 , quae assentatorie eum ad turpem pertrahere nitebatur commistionem; sin minus, saltem ut ad indignationem ipsum commoveret, quod nemo unquam illum vidisset iratum. Qui dixit ad illam: Sequere me. Cum autem jam appropinquaret ad locum a magna civitatis turba frequentatum, dixit ad eam: Isto in loco veni, faciamus uti cupis (Pelag., libello X, n. 21) . At illa videns turbam, dicit ad eum: Quomodo poterimus istud hic agere, in tanta hominum praesentia? nonne nos pudet? Et ait ad illam: Si homines erubescis, quanto magis erubescere oportet Deum, abscondita tenebrarum redarguentem (I Cor. IV) . At illa confusa, re infecta abiit, nihil perficere cum illo valens, et ne ad iram quidem eum concitare.
 
 
-[0324A] {#pl.73.0324a}
+[324A] {#pl.73.324a}
 CAP. VIII.-- 169 Atque ista sunt certamina Magni Ephraem. Vir enim erat clemens ac patiens, mansuetus, purus ac simplex, in cognitione divina velut omni fuco carens, secundum quod scriptum est (Job. I) , demissus atque modestus, humilis et compunctione plenus, supra fidem; ut etiam ipso tacente, vel ex solo aspectu 13 intuentes ipsum docere videretur. Totus precibus ad Deum fundendis intentus erat. Hic igitur sanctus pater noster, post vitam bene beateque peractam, et cum se exemplum divinae virtutis exhibuisset, plurimosque sanctae doctrinae sermones exposuisset, praescius sui obitus, composuit testamentum ad discipulos, et quoscunque monachos, de futuris eos commonefaciens, et sic modicum aegrotans, quievit in Domino, a monachis eremi sepulturae traditus. Precibus igitur et intercessione sancti Ephraem, dignetur et nos peccatores Christus Deus noster facere imitatores divinae vitae ipsius, per quam consequi possimus misericordiam, et remissionem peccatorum nostrorum, in quae collapsi sumus. Quoniam ipsi Christo et Deo nostro convenit omnis honor et adoratio, cum Patre, et sancto ac vivifico Spiritu, in saecula saeculorum. Amen.
 
 
-[73] {#pl.73.73}
+[73] {#pl.73.73.2}
 Ephraem. ] Martyrologium Romanum, 1 Februarii: « Sancti Ephraem Edessenae Ecclesiae diaconi, qui post multos labores pro fide Christi susceptos, sub Valente imperatore sanctitate et doctrina conspicuus quievit in Domino. » Menologium Graecum, 18 Januarii: « Natalis sancti Patris reverendissimi Ephraem Syri, ex patria Edessa, in cujus laudem exstat sermo sancti Gregorii Nysseni. » Ejusdem eodem die breve in Menaeis habes elogium. Diaconi Edessae. ] Ita Hieronymus Catalogo illustrium Ecclesiae Scriptorum, c. 115: « Ephraem Edessenae Ecclesiae diaconus, multa Syro sermone composuit; et ad sanctam venit claritudinem, ut post lectionem Scripturarum publice in quibusdam ecclesiis ejus scripta recitentur. Legi ejus de Spiritu sancto Graecum volumen, quod quidam de Syriaca lingua verterat, et acumen sublimis ingenii etiam in translatione cognovi. Decessit sub Valente Principe. » Palladius quoque, cap. 101 Lausiacae historiae diaconum Ecclesiae Edessenae vocat. Graeco incerto. ] Inventa est haec Vita Romae in vetustissimis Mss. Graecis Vaticanis et aliis anonyma; nisi quod in vetustissimo manuscripto Graeco Cod. Bibliothec. Cryptae fer., sub litt. XX, ejusmodi inscriptio reperitur: Περὶ τοῦ Κυροῦ Ἔφραιμ. ἴσ. τοῦ Ἀμφιλοχίου ἐπισκόπου. De Domno Ephraem, forte, Amphilochii episcopi. Habes egregium Ephraem encomium a Gregorio Nysseno Graece conscriptum, Gerardo Vossio interprete, inter Opera Ephraem, et in postrema Nysseni editione: qui testatur, ex variis scriptis Ephraem Vitam ejus se concinnasse, et sedulae instar apis, ex plurimis floribus favum spiritualem confecisse. Metaphrastes quoque vitam Ephraem conscripsit, quam habet Lipomanus tomo V de Vitis sanctorum, et Surius tomo I. De Ephraem quoque Vincentius, in Spec. historial. lib. XIV, cap. 86; Antoninus, part. II, tit. IX, cap. 4, § 1 et 2. Petrus episcopus Equilinus in Catalogo sanctorum, lib. III, cap. 70, qui sua desumpserunt ex Vita sancti Basilii per Amphilochium, quae in ejus Vita praecedente habes cap. 11. Gerardo Vossio. ] Fuit hic doctor Theologus, praepositus Tungrensis, patria Borchlonius, e comitatu Lossensi, dioecesis Leodiensis. Qui multis annis Romae vixit, et varia Patrum Opera e Graecia in Latinum deduxit. Quorum, qui volet, catalogum reperiet in fine tomi III Operum S. P. N. Ephraem. Natus in Edessa. ] Ita etiam Metaphrastes. Sozomenus, libro III, cap. 15, Nisibi natum ait: Ὃς ἐκ Νισίβῆς ὢν, τῶν τῆδε ἐπιχωρίων τὸ γένος εἶχεν: « Qui Nisibi natus, genus ex illius urbis indigenis duxit. » Vitis ascenderet. ] Eamdem visionem habes assertore Gregorio Nysseno in encomio sancti Ephraem, et Metaphraste in ejus Vita, et Menologio Graeco manuscripto cardinalis Cremonensis, capite ultimo praecedentis Vitae citato. Angelorum agmina. ] Et hujus visionis assertorem habes Nyssenum jam citatum, et Metaphr. Visendae Edessenorum urbis. ] Non ex novitate quadam, sed desiderio invisendi loca sancta, et hauriendi aliquam utilitatem ex consortio sapientum, et eam quoque aliis impartiendi. Nyssenus supra: « Hisce vero de causis eo concessit, ut loca ibi sancta inviseret, tum ut sapientem aliquem conveniret virum ac cognitionis ipse fructum vel caperet, vel aliis praeberet. » Eo animo Ephraem properasse Edessam, refert etiam Metaphrastes. Occurrit mulier. ] Eadem habes apud Gregorium Nyssenum in encomio sancti Ephraem, item apud Metaphrastem. Alia meretrix. ] Hanc historiam, opinor, respicit Gregorius Nyssenus in encomio sancti Ephraem, dum ait: « Ex impudica pudicam, ex lasciva gravem, ex inquinata puram castamque reddidit. » Tota est apud Metaphrastem, ubi quod hic est tuo septo, ibi est tuo cibo. Immaculatam columbam. ] Idem narrat Gregorius Nyssenus in encomio Ephraem, et habes etiam apud Metaphrastem. Simile habes in Vita sancti Gregorii apud Joannem Diaconum, libro IV, cap. 69, ubi Petrus Diaconus, qui sancti Gregorii familiarissimus fuit, narrat, quod « super caput (Gregorii) ipse Spiritum sanctum in similitudine columbae tractantis frequentissime perspexisset. » Et sequenti capite subdit Joannes Diaconus: « Hinc est quod consuetudinaliter Spiritus sanctus in specie columbae super scribentis Gregorii caput depingitur. » Meretrix. ] Idem habes infra, libro V De Vitis Patrum; apud Pelagium, libello X, n. 21. Vel ex solo aspectu. ] Nyssenus, supra: « Aspectusque ejus angelicus sufficiens erat, qui per se absque ulla oratione intuentes ad commiserationem permoveret. »

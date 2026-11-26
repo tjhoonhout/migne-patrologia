@@ -1,17 +1,17 @@
 ---
-id: pl.008.6761
-sigla: pl.8.on-the-words-of-scripture
+id: pl.008.6761.la
+work: pl.008.6761
 title: "On the Words of Scripture"
-work: "On the Words of Scripture"
 creator: "Marius Victorinus"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 8"
+authority-type: father
+edition: "PL 8"
 columns: "8–1012D"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6761.xml)"
 status: current
-anchors: "sigla.reference — {#pl.8.colN}"
+anchors: "migne-column — {#pl.8.colN}"
 ---
 
 # On the Words of Scripture
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.8.colN}"
 **Author**: Marius Victorinus  
 **Series**: PL 8  
 **Columns**: 8–1012D  
-
 [8] {#pl.8.8}
 De verbis Scripturae
 VICTORINI DE VERBIS SCRIPTURAE: FACTUM EST VESPERE ET MANE DIES UNUS. COEPERITNE A VESPERA DIES, AN A MATUTINO.

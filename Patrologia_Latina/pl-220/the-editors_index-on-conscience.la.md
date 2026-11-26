@@ -1,44 +1,43 @@
 ---
-id: pl.220.4004
-sigla: pl.220.index-on-conscience
+id: pl.220.4004.la
+work: pl.220.4004
 title: "Index on conscience"
-work: "Index on conscience"
 creator: "The Editors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 220"
-columns: "220–0355"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 220"
+columns: "220–355"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4004.xml)"
 status: current
-anchors: "sigla.reference — {#pl.220.colN}"
+anchors: "migne-column — {#pl.220.colN}"
 ---
 
 # Index on conscience
 
 **Author**: The Editors  
 **Series**: PL 220  
-**Columns**: 220–0355  
-
+**Columns**: 220–355  
 [220] {#pl.220.220}
 Index de conscientia
 CXLIII. INDEX DE CONSCIENTIA, VARIAS REFERENS SS. PATRUM SENTENTIAS DE HOC RATIONIS DICTAMINE, QUO COMMUNITER STATUITUR INTERNA MORALIUM ACTIONUM REGULA, ETC.
 TERTULLIANUS.--Vultis ut Deum ex animae ipsius testimonio comprobemus? quae, licet carcere corporis pressa, licet institutionibus pravis circumscripta, licet libidinibus ac concupiscentiis evigorata, licet falsis diis excancillata, cum tamen resipiscit, ut ex crapula, ut ex somno, ut ex aliqua valetudine, et sanitatem suam patitur, Deum nominat, hoc solo nomine, quia proprio Dei veri. Deus magnus! Deus bonus! et quod, Deus dederit; omnium vox est, I, 376, 377.--Judicem quoque contestatur illum: Deus videt et Deo commendo et Deus mihi reddet. O testimonium animae naturaliter christianae! Denique pronuntians haec, non ad Capitolium, sed ad coelum respicit, ibid. --Corpus sumus de conscientia religionis, et disciplinae divinitate et spei foedere, ibid., 468.--Consiste in medio, anima seu divina, seu humana, unde et quomodo facis animal rationale, sensus et scientiae capacissimum, ibid., 610.--Te compello simplicem et idiotam, ea expostulo quae in hominem infers, quae aut ex temetipsa, aut ex quocunque auctore tuo didicisti, ibid. --Solum enim Deum confirmas, cum tantum Deum nominas. De natura quoque Dei quam praedicamus, nec te latet: Deus bonus est; Deus benefacit, tua vox est. Benedicat te Deus! tam facile pronuntias quam Christiano necesse est, ibid., 612.--Haec testimonia animae, quanto vera, tanto simplicia; quanto simplicia, tanto vulgaria, quanto vulgaria, tanto communia; quanto communia, tanto naturalia; quanto naturalia, tanto divina, ibid., 615.--Quod, cum ita sit, non multum refert, an a Deo formata sit animae conscientia, an litteris Dei, ibid., 617.--Testimonio animae naturaliter christianae comprobatur unum esse Deum; ubi enim resipiscit aut redit ad seipsam, non deos, sed unum Deum conclamat, unumque judicem contestatur, ibid., 376, 377.--Debemus quidem, ita sancte, et tota fidei substantia incedere, ut confessi et securi simus de conscientia nostra, optantes perseverare id in nobis, non tamen praesumentes, ibid., 1317.--Omnis animae immortalis; utar et conscientia populi contestantis Deum deorum; utar et reliquis communibus sensibus qui Deum judicem praedicant: Deus videt; et Deo commendo, ibid.
 
 
-[0351] {#pl.220.0351}
+[351] {#pl.220.351}
 ARNOBIUS.--Nam cum hominum vis tanta, magisteriis ejus acceperimus ac legibus, malum pro malo rependi non oportere, injuriam perpeti quam irrogare esse praestantius, suum potius sanguinem fundere quam alieno polluere manus et conscientiam cruore; habet a Christo beneficium jamdudum orbis ingratus per quem feritatis mollita est rabies atque hostites manus cohibere a sanguine cognati animantis coepit, V, 750--Deum esse omnes naturaliter seimus, sive cum exclamamus, o Deus, sive, cum illum testem constituimus improborum, et quasi nos cernat, faciem sublevamus ad coelum, ibid., 815.--Innata cunctis hominibus Dei unius idea et agnitione ac intima omnium conscientia. Singulorum enim animis a Deo insita est ea notio, ut facile agnoscant se a Deo vero accepisse, non solum quod sint homines, sed quod ab illo omnia creata sint, ejusque providentia regantur, lib. II, 43 .
 LACTANTIUS.--Distulerat Deus poenas tyrannorum, ut ederet in eos magna et mirabilia exempla quibus posteri discerent et Deum esse unum et eumdem vindicem, digna videlicet supplicia impiis et persecutoribus irrogaret, VII, 192 .--Conscientia boni operis est animarum lux, XI, 795 .--Conscientiae rectae coram testibus securitas, conscientiae pravae trepidatio, ibid., 287 .
 S. HILARIUS, Pictav. episc.--Interioris conscientiae nitor est obtinendus ut ea quae forinsecus sunt eluantur, IX, 795 .--Sepulcris quoque eos comparavit quae humano opere cultuque splendentia, mortuorum ossibus et cadaverum immunditiis sordescunt; praeferant scificet inanibus verbis justitiae speciositatem, habeant vero intra se conscientiae suae mentisque nitorem, ibid., 1050 .--Non timet Propheta vitae suae testes, et conscientiae spectantium se ac contuentium grata est examinatio; trepidat enim ad omnem intercessionem pollutae conscientiae metus; coelerum ubi constans innocentis vitae fiducia est, plurium testium interventio jucunda est, ibid., 515
 
 
-[0352] {#pl.220.0352}
+[352] {#pl.220.352}
 S. AMBROSIUS.--Conscientia boni facti merces piae menti XIV, 476 .--Nulla melior est voluptas quam mundatae conscientiae gratia, XIV, 497 .--Propositum piae mentis mercedem non expetit, sed pro mercede habet benefacti conscientiam et justi operis effectum, 1127 .--Bona conscientia quae, cum examinatur, probatur, XIV, 1255--Arbitrum justitiae, remuneratoremque meritorum innocens non metuit conscientia, XV, 1211 .--Conscientia uniuscujusque apud Deum se pro dit et cogitatio hominis apud eam se aut condemnat, aut purgat, XIV, 1127 .--Non possunt aliena verba crimen affigere quod propria non recipit conscientia, ibid., 1045 .--Ipsa obmutescit facundia, si aegra sit conscientia, conscientia testis sibi locuples abundat, XVI, 881 , XV, 1277 .--Ne timeas verborum sonum, si munda est conscientia tua, XVI, 361 .--Apud sapientem non tam pudenda publicatio flagitii est quam conscientia, ibid., 153 .--Quae poena gravior quam interioris vulnus conscientiae, quod severius judicium quam domesticum, quo unusquisque sibi reus est, seque arguit ipse quod injuriam fratri indigne fecerit? Nonne hoc magis fugiendum quam mors, quam exsilium, quam debilitatis dolor? Quis enim vitium corporis, aut patrimonii damnum non levius ducat vitio animi et existimationis dispendio? ibid., 152 .--Nihil sapiens nisi quod cum sinceritate, sine fraude sit; nec quidquam faciet in quo se crimine quoquam obliget, etiam si latere possit; sibi enim reus est prius quam caeteris, ibid., 154 , 155 .--Etiam si latere posset, non delinquet sapiens, non minus fugiet peccatorum contagium quam si non posset latere; non latebra sapienti spes impunitatis, sed innocentia est quia justus legem habet mentis suae et aequitatis ac justitiae suae normam; ideoque non terrore poenae revocatur a culpa, sed honestatis regula, ibid., 154 , 155 .--Gravis conscientiae culpa est, ut sine judice se puniat et velare se cupiat et tamen apud Deum nuda sit, XVI, 522 .--Conscientia reum suum semper tacita sine contradictione convincit et judicat, XVII, 710 .--Cum non habeat loquendi usum, nescit tamen tenere silentium, XVII, 975 .--Male sibi conscia mens loqui trepidat, sensum perdit, in verbis errat, XVII, 301 .--Conscientiae vermis, ibid., 546 .--Potest conscius morte subduci, conscientia sceleris tui semper tecum est, et sine te non est, haeret pectori, nec unquam te deserit, tenet te reum et in sua ditione semper captivum. Si quando mentem tuam laetior secundarum rerum flatus avocaverit, subito illa te stimulat, illa medullitus pulsat et interrumpit. Potest tibi conscius auro corrumpi, potest pecunia comparari, conscientia nihil corruptionis admittit, manet integrum ejus testimonium, tota fidei firmitate vallatum; XVII, 977 .
 S. HIERONYMUS.--Peccatores propria torqueantur conscientia, uranturque igne quem sibi succenderunt, XXIV, 210 .--Felix conscientia quae pro Deo sustinet opprobrium! ibid., 772 .--Felix conscientia quae afflictionis tempore, bonorum operum recordatur! ibid., 390.--Si quis passione superatus fuerit, dolebit super vulnere suo et conscientiae tormenta patietur quia liberam frontem et puritatem immaculatae mentis suae amiserit, XXVI, 506 .--Bona conscientia nullius oculos fugit, XXI, 789 .--Verum conscientiae judicium formidemus, ibid., 611 .--Bona conscientia vetat circa se saevire tormenta, ibid.,
 S AUGUSTINUS.--Conscientia est tanquam ara in qua immolatur Deo, XXXVI. 578 .--Qui erubescit conscientiae suae ponit modum iniquitati, XXXVIII. 1457 .--Conscientia erronea obligat, XXXII. 1360 .--Si quis bonum putaverit quod malum est et fecerit, hoc putando utique peccat, XXXIII, 186 .--Conscientia neuter interioris hominis, XXXV, 1643 --Conscientia piorum, sedes Dei, XXXVI, 520 .--Conscientia impiorum, quomodo magna est poena, sic, magnum gaudium est piorum conscientia, ibid. 625 .--Quomodo conscientia mala tota in desperatione est, ita conscientia bona, tota in spe conquiescit, ibid. 261 .--Refugium in tribulatione sana conscientia, ubi homo inveniet Deum. ibid. 515 .--Conscientiae in eremo habitatio et quies XXXVIII, 311 .--Conscientia, desertum ubi invenitur requies et consolatio, XXXVI, 635 .--Conscientia bona aliquando non sufficit, XXXVII, 475, 480.--Quando sufficiat, XXXVIII, 302 .--Conscientia bona non sufficit si est negligens coram hominibus conversatio, ibid., 301 .--Conscientia mala, fovea quo cadit impius, XXXVI, 670 .--Conscientia mala non fugit seipsam XXXV, 1694 .--Conscientiae discussio, XXXVIII, 110 .--Conscientiae abyssus nuda oculis Dei, XXXII, 779 .--Conscientia cito mundanda XXXVIII, 300 .--Quomodo, ibid., 312 .--Conscientia malorum non sanat nisi indulgentia, ibid., 516 .--Conscientiae bonae laetitia, paradisus est, XXXIV, 482 .--Conscientiae testimonio virtus melior contenta est, XLI, 156 .--Conscientiae bonae accedere debet cura de fama, XXXIX. 1508 1568 .--Ad existimationem hominum, magna hominum copia necessaria est, ad Dei vero conspectum sola conscientia requiritur, XLIII, 545 .--Non major tribulatio quam conscientia delictorum, XXXVI, 515 .--Horrendissimos carceres, dirissimaque carnificum tormenta et inferos ipsos vincit sceleratorum conscientia, XXXIII, 651 .--Quidquid vis, potes fugere, o homo, praeter conscientiam tuam, XXXVI. 234 .--Conscientia mala cum uxore mala et incommodo malo comparatur, ibid. 312 , 344, 515 ; XXXVII, 1286.
 
 
-[0353] {#pl.220.0353}
+[353] {#pl.220.353}
 CASSIANUS.--Conscientia, mille testes, judex et vindex criminum est, XXXIX, 856.
 S. PETRUS CHRYSOLOGUS.--Nullum est supplicium damnati ubi nullius rei; conscientia sola rea est, LII, 566.
 S. LEO MAGNUS PAPA.--Circumspiciat se omnis anima christiana et severo examine conscientiae suae interiora discutiat, videat ne quid ibi discordiae inhaeserit, ne quid cupiditatis insederit. Castitas in continentiam procul pellat, tenebras simulationis procul lux abigat veritatis. Detumescat superbia, resipiscat iracundia, comminuantur jacula noxarum et obtrectatio linguae frenetur; cessent vindictae et oblivioni mandentur injuriae, LIV, 265 .--Scrutetur quisque conscientiam suam videatque si in secreto cordis sui, illam quam Christus dat inveniat pacem, si humilia non spernat, si iniquo non delectetur lucro, et aliena felicitate non uratur, ibid. 273 , 283 .--Discutiant ergo se mentes et intimos sui cordis affectus vera existimatione dijudicent, ac si repositum aliquid in conscientiis suis de fructibus charitatis invenerint, Deum sibi inesse non dubitent, et ut magis ac magis tanti hospitis sint capaces, fiant perseverantis misericordiae operibus ampliores. Si enim dilectio, Deus est, nullum habere debet terminum charitas, quia nullo potest claudi fine divinitas, LIV, 519 .
@@ -48,7 +47,7 @@ S. GREGORIUS MAGNUS. Qui male agit, sibi conscientiam carcerem facit, LV, 958 . 
 S. ISIDORUS Hispalensis.--Nemo potest seipsum effugere, et si te non damnat publica fama, condemnat propria conscientia; vis autem esse non tristis, bene vive. Secura mens tristitiam leniter sustinet, bona vita gaudium semper habet; conscientia, autem, rei semper in poena est, propriis agitatur stimulis, LXXXIII, 859 .--Conscientia bona non est quae est malorum permista, CXXX, 962 .
 
 
-[0354] {#pl.220.0354}
+[354] {#pl.220.354}
 S. PETRUS DAMIAN.--Conscientia sibi secura gaudium firmissimum habet, CXLV, 148 .
 GUIBERTUS abb.--Mens male conscia propriis semper agitatur stimulis.--Bona autem conscientia, quid suavius, quid in praesenti praemium felicius, CLVI, 605
 VEN. HILDEBERTUS.--Conscientiae bonae testimonium, tutissimum in adversis solatium, CLXXI, 191 .--Conscientia bona nihil felicius, nihil jucundius, ibid., 303 , 304 .--Conscientia, bonis lectus mollis, durus autem malis, CLXXI, 616.
@@ -59,5 +58,5 @@ PETRUS Cellensis.--Conscientia bona quidquid delectabilius est, quidquid pulchri
 THOMAS Cisterciensis.--Non quiescit qui sentit vermem pravae conscientiae a quo nemo nocens absolvitur, CCVI, 136 .--Bona autem conscientia habet gloriam, non timet infamiam, exspectat coronam, ibid. --Quater aperitur conscientia nostra; 1. sacerdoti; 2. proximo; 3. Deo; 4. Deo et homini et angelo. 1 In confessione; 2. in attrectatione; 3. in gratiarum actione; 4. in judicio, in reddenda ratione. Prima apertio pacificat; secunda, aedificat; tertia, gratificat; quarta, examinat, CCVI, 507 .
 
 
-[0355] {#pl.220.0355}
+[355] {#pl.220.355}
 ALANUS DE INSULIS.--Conscientia mundanda est ante sumptionem corporis Christi, CCX, 591 , 592.--Quomodo conscientia examinanda est, ibid., 171, 196 .--Conscientiae puritas perpetuum affert gaudium, ibid., 16 , 138 , 139 --Conscientiae testimonium efficax, ibid., 315--Conscientiae erroneae effectus, ibid. --Conscientiae vitiatae miseria, ibid. --Conscientia mala liber est diaboli, CCX, 138 , 139 .

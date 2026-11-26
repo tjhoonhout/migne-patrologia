@@ -1,17 +1,17 @@
 ---
-id: pl.050.1100
-sigla: pl.50.epistle
+id: pl.050.1100.la
+work: pl.050.1100
 title: "Epistle"
-work: "Epistle"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 50"
+authority-type: father
+edition: "PL 50"
 columns: "50–1213A"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1100.xml)"
 status: current
-anchors: "sigla.reference — {#pl.50.colN}"
+anchors: "migne-column — {#pl.50.colN}"
 ---
 
 # Epistle
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.50.colN}"
 **Author**: Uncertain author  
 **Series**: PL 50  
 **Columns**: 50–1213A  
-
 [50] {#pl.50.50}
 Epistola
 EPISTOLA DICTA S. EUCHERII LUGDUNENSIS EPISCOPI AD PHILONEM PRESBYTERUM SUUM. A Baluzio edita in appendice ad opera S. Agobardi.

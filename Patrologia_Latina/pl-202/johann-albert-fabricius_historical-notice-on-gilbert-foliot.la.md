@@ -1,17 +1,17 @@
 ---
-id: pl.202.4788
-sigla: pl.202.historical-notice-on-gilbert-foliot
+id: pl.202.4788.la
+work: pl.202.4788
 title: "Historical notice on Gilbert Foliot"
-work: "Historical notice on Gilbert Foliot"
 creator: "Johann Albert Fabricius"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 202"
+authority-type: father
+edition: "PL 202"
 columns: "202"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4788.xml)"
 status: current
-anchors: "sigla.reference — {#pl.202.colN}"
+anchors: "migne-column — {#pl.202.colN}"
 ---
 
 # Historical notice on Gilbert Foliot
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.202.colN}"
 **Author**: Johann Albert Fabricius  
 **Series**: PL 202  
 **Columns**: 202  
-
 [202] {#pl.202.202}
 Notitia historica
 NOTITIA HISTORICA(FABRIC. Bibliotheca mediae et infimae Latinit., I, 174; II, 56.)

@@ -1,17 +1,17 @@
 ---
-id: pl.023.681
-sigla: pl.23.admonition-on-the-greek-lexica-of-origen
+id: pl.023.681.la
+work: pl.023.681
 title: "Admonition on the Greek Lexica of Origen"
-work: "Admonition on the Greek Lexica of Origen"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 23"
+authority-type: father
+edition: "PL 23"
 columns: "23"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/681.xml)"
 status: current
-anchors: "sigla.reference — {#pl.23.colN}"
+anchors: "migne-column — {#pl.23.colN}"
 ---
 
 # Admonition on the Greek Lexica of Origen
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.23.colN}"
 **Author**: Uncertain author  
 **Series**: PL 23  
 **Columns**: 23  
-
 [23] {#pl.23.23}
 Admonitio
 ADMONITIO.

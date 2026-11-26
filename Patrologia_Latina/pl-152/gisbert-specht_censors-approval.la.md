@@ -1,17 +1,17 @@
 ---
-id: pl.152.8403
-sigla: pl.152.censors-approval
+id: pl.152.8403.la
+work: pl.152.8403
 title: "Censor's approval"
-work: "Censor's approval"
 creator: "Gisbert Specht"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 152"
+authority-type: father
+edition: "PL 152"
 columns: "152"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/8403.xml)"
 status: current
-anchors: "sigla.reference — {#pl.152.colN}"
+anchors: "migne-column — {#pl.152.colN}"
 ---
 
 # Censor's approval
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.152.colN}"
 **Author**: Gisbert Specht  
 **Series**: PL 152  
 **Columns**: 152  
-
 [152] {#pl.152.152}
 Approbatio censoris
 APPROBATIO CENSORIS.

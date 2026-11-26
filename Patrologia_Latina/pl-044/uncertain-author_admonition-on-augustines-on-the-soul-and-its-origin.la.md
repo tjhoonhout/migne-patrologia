@@ -1,17 +1,17 @@
 ---
-id: pl.044.699
-sigla: pl.44.admonition-on-augustines-on-the-soul-and-its-origin
+id: pl.044.699.la
+work: pl.044.699
 title: "Admonition on Augustine's On the Soul and Its Origin"
-work: "Admonition on Augustine's On the Soul and Its Origin"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 44"
+authority-type: father
+edition: "PL 44"
 columns: "44"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/699.xml)"
 status: current
-anchors: "sigla.reference — {#pl.44.colN}"
+anchors: "migne-column — {#pl.44.colN}"
 ---
 
 # Admonition on Augustine's On the Soul and Its Origin
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.44.colN}"
 **Author**: Uncertain author  
 **Series**: PL 44  
 **Columns**: 44  
-
 [44] {#pl.44.44}
 Admonitio
 ADMONITIO IN SUBSEQUENTES LIBROS DE ANIMA ET EJUS ORIGINE.

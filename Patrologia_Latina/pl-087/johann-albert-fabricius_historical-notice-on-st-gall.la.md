@@ -1,17 +1,17 @@
 ---
-id: pl.087.4696
-sigla: pl.87.historical-notice-on-st-gall
+id: pl.087.4696.la
+work: pl.087.4696
 title: "Historical notice on St. Gall"
-work: "Historical notice on St. Gall"
 creator: "Johann Albert Fabricius"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 87"
+authority-type: father
+edition: "PL 87"
 columns: "87"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4696.xml)"
 status: current
-anchors: "sigla.reference — {#pl.87.colN}"
+anchors: "migne-column — {#pl.87.colN}"
 ---
 
 # Historical notice on St. Gall
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.87.colN}"
 **Author**: Johann Albert Fabricius  
 **Series**: PL 87  
 **Columns**: 87  
-
 [87] {#pl.87.87}
 Notitia historica
 NOTITIA HISTORICA IN S. GALLUM.(Fabric. Bibl. med. et inf. aetat.)

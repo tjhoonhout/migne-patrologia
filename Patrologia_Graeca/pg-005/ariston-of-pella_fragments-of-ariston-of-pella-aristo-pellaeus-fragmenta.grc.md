@@ -1,17 +1,17 @@
 ---
-id: pg.005.87
-sigla: pg.5.fragments-of-ariston-of-pella-aristo-pellaeus-fragmenta
+id: pg.005.87.grc
+work: pg.005.87
 title: "Fragments of Ariston of Pella (Aristo Pellaeus: Fragmenta)"
-work: "Fragments of Ariston of Pella (Aristo Pellaeus: Fragmenta)"
 creator: "Ariston of Pella"
 language: grc
 original-language: yes
-authority-type: patristic
-volume: "PG 5"
+authority-type: father
+edition: "PG 5"
 columns: "1277–1285"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Graeca (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pg/87.xml)"
 status: current
-anchors: "sigla.reference — {#pg.5.colN}"
+anchors: "migne-column — {#pg.5.colN}"
 ---
 
 # Fragments of Ariston of Pella (Aristo Pellaeus: Fragmenta)
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pg.5.colN}"
 **Author**: Ariston of Pella  
 **Series**: PG 5  
 **Columns**: 1277–1285  
-
 [1277] {#pg.5.1277}
 
 

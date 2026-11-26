@@ -1,17 +1,17 @@
 ---
-id: pl.045.728
-sigla: pl.45.admonition-on-the-incomplete-work-against-julian
+id: pl.045.728.la
+work: pl.045.728
 title: "Admonition on the Incomplete Work against Julian"
-work: "Admonition on the Incomplete Work against Julian"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 45"
+authority-type: father
+edition: "PL 45"
 columns: "45–1047"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/728.xml)"
 status: current
-anchors: "sigla.reference — {#pl.45.colN}"
+anchors: "migne-column — {#pl.45.colN}"
 ---
 
 # Admonition on the Incomplete Work against Julian
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.45.colN}"
 **Author**: Uncertain author  
 **Series**: PL 45  
 **Columns**: 45–1047  
-
 [45] {#pl.45.45}
 Admonitio in Opus imperfectum
 ADMONITIO IN OPUS IMPERFECTUM CONTRA SECUNDAM JULIANI RESPONSIONEM.

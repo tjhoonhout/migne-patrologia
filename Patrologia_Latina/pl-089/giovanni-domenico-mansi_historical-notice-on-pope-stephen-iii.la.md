@@ -1,17 +1,17 @@
 ---
-id: pl.089.6662
-sigla: pl.89.historical-notice-on-pope-stephen-iii
+id: pl.089.6662.la
+work: pl.089.6662
 title: "Historical notice on Pope Stephen III"
-work: "Historical notice on Pope Stephen III"
 creator: "Giovanni Domenico Mansi"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 89"
+authority-type: father
+edition: "PL 89"
 columns: "89"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6662.xml)"
 status: current
-anchors: "sigla.reference — {#pl.89.colN}"
+anchors: "migne-column — {#pl.89.colN}"
 ---
 
 # Historical notice on Pope Stephen III
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.89.colN}"
 **Author**: Giovanni Domenico Mansi  
 **Series**: PL 89  
 **Columns**: 89  
-
 [89] {#pl.89.89}
 Notitia historica
 NOTITIA HISTORICA IN STEPHANUM PAPAM III.(Lib. Pontif. ex Mansi Conc. Coll. t. XII.)
@@ -58,5 +57,5 @@ Erat enim isdem praedictus beatissimus praesul ecclesiasticae traditionis observ
 Nam Gratiosus quidam dux, cognatus jam fati Sergii, simulans se ad propriam pergere domum, congregans aliquantos Romanorum, profecti sunt pariter ad portam Portuensem: quam clausam reperientes, a cardine ipsam portam auferre ausi sunt, et ita per noctem ad praenominatum egressi sunt pontificem. Christophorus et Sergius conspicientes se in magno deceptu esse positos, prius quidem Sergius eadem nocte, qua hora campana insonuit, descendit per murum, et properavit ad beatum Petrum. Quem ad gradus ecclesiae beati Petri comprehendentes custodes Longobardorum, ad suum deduxerunt regem. Eumque subsecutus est Christophorus, qui pariter ejus praenominati pontificis obtutibus sunt praesentati, quos 57 salvos conservare cupiens, monachos fieri praecepit. Post haec faciens 58 missam praenominato regi, ingressus est isdem beatissimus pontifex Romam, relectis praefatis Christophoro et Sergio in ecclesia beati Petri apostoli, cupiens eos noctis silentio propter insidias inimicorum salvos introduci Romam. Dum vero sol ad occasum declinare videretur, continuo congregantes praenominatus Paulus cubicularius, et alii ejus nefandissimi consentanei multitudinem populi, et properantes ad Desiderium Longobardorum regem, ineuntesque cum eo impium consilium, abstulerunt eosdem Christophorum et Sergium ab ecclesia beati Petri apostoli, et properantes cum plurimis Longobardis usque ad portam civitatis, ibidem eorum oculos eruerunt. Sicque praedictus Christophorus, in monasterium sanctae Agathae deductus, ibidem post triduum ob dolorem ex oculorum 59 effoditione vitam finivit. Sergius vero in monasterium clivi Scauri deportatus, et postmodum in cellarium Lateranense deductus, illic usque ad transitum paenominati pontificis exstitit. Haec vero omnia mala per iniquas immissiones Longobardorum Desiderii regis provenerunt. Fecit enim ipse sanctissimus pontifex ordinationem unam per mensem Decembris, presbyteros quinque, diaconos quatuor, episcopos per diversa loca numero . . . . . Qui et sepultus est ad beatum Petrum apostolum, et cessavit episcopatus dies 60 octo.
 
 
-[89] {#pl.89.89}
+[89] {#pl.89.89.2}
 Stephanus. Post Constantinum et Philippum pseudopapas ejectos, quinta Augusti, anno Redemptoris 768, legitime secundum sacrorum canonum praescriptum creatus est pontifex Stephanus papa ejus nominis IV, quem Anastasius male tertium nominat, ut patet ex iis quae supra dicta fuerunt. Post factam electionem, omniumque sedis apostolicae invasorum poenam ac mortem, pro synodo agenda legationem misit ad regem Pippinum. Sed cum is ante eorum adventum e vivis excessisset, concesserunt ejus posteri filii ac haeredes regni Carolus et Carolomannus, ut, quod petebatur, duodecim episcopi Galliarum doctissimi ad concilium Romae celebrandum mitterentur. Quo peracto, sicut infra recensebimus, per obitum Sergii archiepiscopi Ravennatis in eadem ecclesia exortum est schisma. Nam in locum defuncti clerus universus elegerat Leonem: rex Longobardorum Michaelem quemdam ecclesiae scriniarium per vim intruserat. Hunc Stephanus quidem aliquoties monuerat, ut illegitime intrusus legitime electo cederet, sed frustra; donec a Carolo Francorum rege compellerentur Ravennates ut intrusum Michaelem episcopatu dejicerent, et Romam vinctum ablegarent. Desiderius rex Longobardorum Christophorum primicerium et Sergium secundicerium, a quibus monebatur ut jura Ecclesiae redderet, contra fidem pontifici datam excaecavit, eoque facto Christophorum occidit. Quod cum pontifex regi perjuro exprobraret, fertur respondisse: Sufficiat apostolico Stephano quod Cristophorum et Sergium qui illi dominabantur de medio sustuli, ut non sit necesse jura requirere. Haec in Vita Stephani III et Hadriani Anastasius. Al., Olibrio. In al. dies viginti octo deest, sicut et vir strenuus et. Cod. Luc., auferens. Cod. Luc., suo praefecit. In al. piis deest Cod. Luc., latrocinantes. Cod. Luc., Gregorio. Cod. Luc., Citomalo. Cod. Luc., sacellario. Mansi: Id est, dimisit. Cod. Luc., deduceret. Al., in ipso mense fecit, etc. Al., laudum. Al., facit omnes. Al., existens spiritalem degebat vitam cum, etc. Cod. Luc., Constantini quod. Cod. Luc., ablatis. Forte, compago. Cod. Luc., auferentes. Cod. Luc., perrexerunt. Cod. Luc., praesumptione. Cod. Luc., invasor. De hac luce migrasse Pippinum regem. Errant ergo qui vel ad annum praecedentem, vel etiam sequentem, regis Christianissimi Pippini obitum referunt. Eodem hoc anno 768 circa octavum vel nonum Kalendas octobris Carolus Magnus Noviomi, et Carolomannus frater Suessione coronati fuerunt. Carolo, qui alii sponsae fidem conjugii per se vel parentem addixerat, connubium cum Berta Desiderii regis Longobardorum filia pontifex epistola 3 quae sequitur dissuadet. Cum qua dum uno anno conjugali consortio vixisset, dimissa illa fortasse, tanquam frigida et impotente, Hildegardem Suevicam in uxorem accepit. Aimoinus lib. IV, cap. 68, et sequenti. In al. scilicet deest; tum et erasi sunt duo versus. Cod. Luc., congregans. Al., extra oculos. Al., et brachio fuisse. Al., desertis simul e concilio illo quod, etc. Al., indita. Cod. Luc., correctione. Al., si placabiles fuissent. Cod. Luc., susciperent. Al., placabiles exstitissent antefato beatissimo pontifici. Cod. Luc., conciliaret. Cod. Luc., consecranat. Cod. Luc., potiorem. Al., ascenderent, pontificatus proveherentur culmen. Al., voluissent. Cod. Luc., conciliati, et sic infra. Cod. Luc., iterati debuissent. Cod. Luc., deponendis. Al., ne quisquam. Cod. Luc., Michael. Cod. Luc., inde. Cod. Luc., Michaelem. Cod. Luc., Michael. Cod. Luc., invasum. Al., ecclesiae, et judicibus, et plebe ejusdem. Al., et diceretur super rugas per quas ingrediuntur ad altare. Mansi in marg.: justitiis, id est juribus. Al., perditione. Mansi in marg.: conjunxit, id est pervenit. Al., egredi. Cod. Luc., Nuntiat esque mox salvati. Forte leg. ereptione. Cod. Luc., Almus. Cod. Luc., missionem. Cod. Luc., effossione. Al., novem.

@@ -1,17 +1,17 @@
 ---
-id: pl.150.6196
-sigla: pl.150.book-of-synonyms
+id: pl.150.6196.la
+work: pl.150.6196
 title: "Book of Synonyms"
-work: "Book of Synonyms"
 creator: "John of Garland"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 150"
+authority-type: father
+edition: "PL 150"
 columns: "150"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6196.xml)"
 status: current
-anchors: "sigla.reference — {#pl.150.colN}"
+anchors: "migne-column — {#pl.150.colN}"
 ---
 
 # Book of Synonyms
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.150.colN}"
 **Author**: John of Garland  
 **Series**: PL 150  
 **Columns**: 150  
-
 [150] {#pl.150.150}
 Opus synonymorum
 OPUS SYNONYMORUM.
@@ -30,5 +29,5 @@ Ad mare ne videar latices deferre, camino Igniculum, densis et frondes addere sy
 Expliciunt synonyma.
 
 
-[150] {#pl.150.150}
+[150] {#pl.150.150.2}
 Non ergo mens dicta quasi eminens pars animi, ut vult Faber. Hinc animus proprie non idem est quod anima, ut perhibet Faber, cujus nomen in secuturis animadversionibus reticebo. Pleraeque significationes omissae in Lexico. Manes ergo non sunt simpliciter animae corporibus exutae Non ergo manes sunt. Deest in Lexico. Non habet significationem Lexicon. Hunc versum citat Faber in Lexico, auctoremque ejus facit Silvaticum. Scilicet genitivus Gliris. Ignorat vocem Lexicon. Non observavit lexicographus. Omittitur in Lexico. Forte ipsa vox sartago quae idem significat, minus recte scribitur, aut scripta olim recte minus recte legitur, cum t et c in codicibus mss. antiquis vix differant. Ea significatione caret Lexicon. Frustra quaeras in Lexico. Econtrario Boxhornius Arabicam vocem habet. Forte epirhedia: quod genus vehiculi est Lexico, sed minus recte. Etymologiam ignorat Lexicon. Non de verpes, ut habet Lexicon. Satis haec pro animadversionum specimine sunto. Reliqua lector curiosus suppleat. Curiosa audacis et temerarii differentia, quam ignorat Lexicon. Non ergo differt a faece, ut vult Faber. Imo potius quasi duplex pondus vel pondo.

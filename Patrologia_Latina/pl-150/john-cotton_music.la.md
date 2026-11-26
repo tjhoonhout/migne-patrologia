@@ -1,17 +1,17 @@
 ---
-id: pl.150.6115
-sigla: pl.150.music
+id: pl.150.6115.la
+work: pl.150.6115
 title: "Music"
-work: "Music"
 creator: "John Cotton"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 150"
+authority-type: father
+edition: "PL 150"
 columns: "150"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6115.xml)"
 status: current
-anchors: "sigla.reference — {#pl.150.colN}"
+anchors: "migne-column — {#pl.150.colN}"
 ---
 
 # Music
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.150.colN}"
 **Author**: John Cotton  
 **Series**: PL 150  
 **Columns**: 150  
-
 [150] {#pl.150.150}
 Musica
 CIRCA FINEM SAECULI. JOANNIS COTTONIS MUSICA.(D. GERBERT. Script. de Musica, II, 230, ex ms. San-Blas. saec. XII, collato cum Vindobonensi et Lipsiensi. )
@@ -357,5 +356,5 @@ Jam nunc modos per omnia exemplificaturus, quaestionem quorundam de differentiar
 Authentus protus constat ex prima specie diapente, et ex prima specie diatessaron superius. Hujus ultima syllaba in saeculorum amen, etc. 24 .
 
 
-[150] {#pl.150.150}
+[150] {#pl.150.150.2}
 Vel potius ἀπὸ τοῦ μασένειν. Haec de verbo fere ex Wilhelmi Hirsaug. musica, supra, ubi tamen haec interponit: A b item rotunda ad finem duorum passuum prior terminabit in b [b], secundus finit. A d vero ad finem duorum passuum prior terminabit in d [d], secundus finit, Quae vero hic sequuntur: ab f ibi desunt. Melius ἀνεργουμένους, id est, sine sensu, aut opere, inertes. Hanc habes in [HERMANNI] Musica. Hanc vide ibidem. Virgilius. In scala musica vox gravis et acuta ita exprimitur nostris notulis. Excellens vero in suprema octava seu bisdiapason contituitur. Id est, alieni nominis usurpationem. Festus: Catachresis tropus est, nos abusionem dicimus, cum alienis abutimur perinde ac propriis, cum propria deficiunt. Πλάγιος quasi obliquus. vel ex tatere adjunctus. Exempla ista, ex Bernonis Tonario desumpta, in codice cum notulis antiquis signantur. Desunt figurae, forte eaedem sunt quae in musica Aribonis, supra. Desunt notae musicae. [HORAT.] epistolar. lib. II, epist. 1, 170. Uti [QUINTILIANUS.] IX, c. 3. Desunt notae musicae. Haec eadem fere supra in Guidone et Aribone. Notae vero antiquae iterum passim in exemplo allato deficiunt. Hic in codice exprimuntur notulae antiquae Haec iterum cum notulis antiquis expressa. Videatur haec in musica Hermanni Contracti, ex qua haec correximus. Notae musicae desunt. Cum notulis. Desunt notae musicae. Quatuor haec capita superius distincte notata, hic in unum contrahuntur, quia pertinent ad tonarium, quem omittimus. Supervacaneum judicamus describere vel edere Tonarium, in quo differentiae eaedem, quae in Bernonis Tonario, tantum multo minore copia notantur, aliae ad verbum fere conveniunt.

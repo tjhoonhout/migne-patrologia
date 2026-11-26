@@ -1,17 +1,17 @@
 ---
-id: pl.155.5248
-sigla: pl.155.life-of-st-ivo
+id: pl.155.5248.la
+work: pl.155.5248
 title: "Life of St. Ivo"
-work: "Life of St. Ivo"
 creator: "Goscelin of Canterbury"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 155"
+authority-type: father
+edition: "PL 155"
 columns: "155"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5248.xml)"
 status: current
-anchors: "sigla.reference — {#pl.155.colN}"
+anchors: "migne-column — {#pl.155.colN}"
 ---
 
 # Life of St. Ivo
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.155.colN}"
 **Author**: Goscelin of Canterbury  
 **Series**: PL 155  
 **Columns**: 155  
-
 [155] {#pl.155.155}
 Vita S. Yvonis
 VITA S. YVONIS EPISCOPI PERSAE IN ANGLIA DEPOSITI ET TRIUM EJUS SOCIORUM, AUCTORE GOSCELINO.(Apud Bolland., Acta Sanctorum, Junii tom. II, die 10, pag. 287.)
@@ -29,7 +28,7 @@ COMMENTARIUS PRAEVIUS De aetate Sancti et Vitae scriptoribus duobus.
 Guilielmus Cambdenus in sua Britannia describens comitatum Huntingdonensem, a praecipua urbe Huntingdonia denominatum, in meditullio Angliae ad septemtionalem ripam Usae fluminis sita: « Hinc, inquit, Usa se proripiens, cum Cantabrigienses jam aditurus est, oppido satis nitido, inter amoenissima prata affunditur; quod Slepe olim Anglo-Saxonice, nunc vero S. Yves dicitur, ab Yvone Persa episcopo; qui circa annum Christi, ut scribunt, sexcentesimum, Angliam magna sanctitatis opinione perlustravit; divinum verbum sedulo proseminavit; suumque nomen huic loco, in quo fatis concessit, reliquit. Unde tamen brevi corpus ejus Ramesejam transtulerunt religiosi. » Haec ibi. Est Rameseja abbatia in eodem Huntingdonensi agro versus septentrionem, quinque leucis ab oppido S. Yvonis dissita, sub primo cujus abbate Ednotho peracta est haec translatio, anno 1001, hoc die X Junii, quo ejus solemnitas hactenus fuit celebrata.
 
 
-[0081A] {#pl.155.0081a}
+[81A] {#pl.155.81a}
 2. Ednotho creato an. 1008 episcopo Dorcastriensi, factus ex priore est abbas Wlsius; quo a Danis interfecto, successit tertius abbas Andreas Withmannus, sive Andreas Leucander an. 1016; qui quarto regiminis anno profectus est Hierosolymam, et anno sequenti reversus, invenit Ethelstanum abbatem. Hic vero ei voluit cedere, sed Withmannus noluit, et elegit vitam solitariam apud Nartheje, ibique vixit plusquam viginti annis. Eodem tempore idem Withmannus (quod etiam testatur Molanus in Auctario Usuardi ad hanc diem) « scripsit elaborate Vitam Yvonis, episcopi Persarum, in Anglia sepulti: quam postea Goscelinus Bertinianus elegantiorem aliquanto reddidit. » Priorem illam hactenus non sumus assecuti: posteriorem, in qua semper Yvo scribitur, damus, Maclovio a reverendo domino Leandro Pricharto Benedictino submissam. Inscripsit Gocelinus seu Goscelinus, tunc monachus Ramesejensis, hanc Vitam abbati suo Herberto, creato an. 1087, ac post annos quatuor facto episcopo Norwincensi: cujus encomium habetur in Monastico Anglicano, pag. 1003. Goscelinus in prologo explicat quaenam a dicto Andrea abbate, primo Vitae auctore, acceperit, quidque ipse ex aliorum relatione addiderit. Quae capite quarto habentur, sunt ab eodem auctore adjuncta, cum viveret adhuc Herbertus episcopus Norwicensis, mortuus XXII Julii an. 1119, cumque regnaret Henricus primus, rex factus an. 1101, vita functus III Decembris an. 1135.
 3. Aliam Vitam edidit Joannes Capgravius in Legenda sanctorum Angliae, ex qua in Appendice damus miracula intercessione S. Yvonis patrata, quae, aut saltem aliqua eorum, videtur Goscelinus adjunxisse, sed nostri apographi scriptor omisisse. Reliqua de Actis Capgravii observamus in adnotatis. Celebris etiam est memoria S. Yvonis Persae apud alios scriptores rerum Anglicanarum qui post Goscelinum vixerunt, ut sunt Florentius Wigorniensis, Willielmus Malmesburiensis, Henricus Huntingdonensis, Matthaeus Westmonasteriensis, Joannes Brompton, aliique; et inter recentiores, Guilielmus Cambdenus supra relatus, Nicolaus Harpsfeldius, Michael Alfordus atque alii, quorum aliqui in subjunctis adnotatis referuntur. Denique memoria ejusdem S. Yvonis celebratur in ms. Martyrologio, a nobis Romae reperto inter codices antiquos ducis Altempsii, in quo ista leguntur: « In Anglia apud Ramesejam translatio S. Yvonis archiepiscopi, cum tribus sociis: super cujus sacras reliquias candidissima pervolabat columba per septem milliaria, quoadusque in terram sanctam veherentur. » In Martyrologio Richardi Wilfordi, Anglice Londini an. 1526 excuso, ista habentur: « In Anglia festum S. Yvonis archiepiscopi. Hic erat oriundus ex Perside et regia familia: qui post exantlatos plures labores venit in Angliam, et habitavit in loco Slepe, nunc S. Yvonis dicto, prope Huntingdoniam, octo milliaribus Rameseia; quo per revelationem translatus, magnis claret miraculis. » Secuti Molanus et alii.
 De tribus sociis eorumque duplici translatione, agitur infra in Actis, quorum ideo memoriam titulo ascribimus. Horum unus Romanus, patriciae dignitatis, senatoris filius, ideo patricius num. 3 appellatus, alii etiam Persae censentur; qui, an Sithius nepos et Inthius cognatus apud Capgravium recte appellentur, dubitamus: ideo solum tres socios nominamus. Tempus adventus illorum arbitramur fuisse circa initium saeculi septimi, quo Anglia coepit converti ad fidem Christi: et sic possunt circiter centum lustra censeri ante translationem corporis, licet sex aut octo lustra desint. Caeterum Yvonis nomen nequaquam existimes vel Persicum esse, vel ex Perside allatum; sed potius, latendi facilius causa, assumptum inter peregrinandum per Italiam Galliamve, fortassis ex aliquo cum patrio nomine affinitate vocis.
@@ -40,103 +39,103 @@ INCIPIT VITA.
 ### PROLOGUS.
 
 
-[0081] {#pl.155.0081}
+[81] {#pl.155.81}
 PROLOGUS.
 
 
-[0081A] {#pl.155.0081a}
+[81A] {#pl.155.81a.2}
 1. Rectori Hereberto frater Goscelinus. Quae de vita beati Yvonis referuntur, a venerabili abbate Andrea celebrata noscuntur; qui de Anglia ad Dominicam urbem Hierusalem peregrinatus, tam arduam vitam exercuit, ut ei credere nullus fidelis dubitaverit. Testabatur autem in Graecia ejus nomen et vitam gestis multis et miraculis haberi clarissima, et bono odore Christi gratiarum longa lateque notissima ejus esse praeconia. Ab inventione vero ejus revelationes et prodigia, quae hic praecessor scribit, tam oculis visa quam fidelium testimonio comprobata, adhuc pene omnium fratrum Ramesiensium nonnullorumque Forensium cordibus, memorabilius quam in libro, sunt scripta,. et scriptis luculentius memorant aliqua praetermissa. Haec igitur gratia hujus Patris sanctissimi, totiusque Conventus hujus charissimi et venerabilis petitione, paulo brevius collegi; quatenus in parvo facilius quam inter multa quod quaeritur inveniatur, citiusque breviori via quam longo ambitu ad terminum perveniatur, et de confecta mensula quam de horreo paratius edatur, et de fonticulo gratius quam de fluvio bibatur. Nec adeo tamen de copia fecimus inopiam, ut intellectus queri possit condimento huic nostro tenui deesse, quod illi alteri opimo superfluit; sed modus servatus est, quo nec avidior nec fastidiosior offendatur. Haec amabili et aeternae memoriae tuae, honorificentissime abba, in sacratissimo Patre Yvone condidimus, qui eum suscepimus venerandum tuae salutis principem cum principatu Ramesiensi: quatenus sicut hic ipsum honorificasti et coluisti, ita te in fine assumat in gaudia suae lucis.
 
 ### CAPUT PRIMUM Vita sancti Yvonis episcopi.
 
 
-[0082A] {#pl.155.0082a}
+[82A] {#pl.155.82a}
 CAPUT PRIMUM Vita sancti Yvonis episcopi.
 
 
-[0082B] {#pl.155.0082b}
+[82B] {#pl.155.82b}
 2. Doctor 1 apostolicus, et veri solis nuntius, Yvo praesul inclytus, in Perside, ut orientale sidus, est ortus, finibus occiduis Britanniae a Domino destinatus. Reliquit dulcem patriam, ut exsilium, concivis supernarum virtutum; et peregrinus Christi in toto mundo, ad aeternum tendebat regnum. Quocunque devenit, suis radiis refulsit; omnia Evangelio Christi seminiverbius replevit; gentes et nationes documentis ac exemplis atque innumeris miraculis ad Salvatorem traxit. Post magnam Asiam, post Illyricum, post Romam 2 , post innumeras urbes et populos transitos, Gallias penetravit; ibique nihilominus tantis signis coruscavit, ut ejus coelestem vitam et angelicam doctrinam mirificae virtutes loquerentur. Cumque eum 3 rex Francorum et optimates regni ac populi, tanquam angelum Dei, dignis honoribus retinere tentarent; ille, qui parentalem mundi gloriam exsulando fugerat, et per multas tribulationes intrare in regnum Dei decertabat, nulla gratia terrena retineri poterat.
 
 
-[0083B] {#pl.155.0083b}
+[83B] {#pl.155.83b}
 3. 4 Omnibus ergo confirmatis fide, transfretavit, cum dignis comitibus suis ac sociis, in candidam Albionem Britanniae; gentemque candidam paterna miseratus pietate, tam signis quam praedicatione, prout Dominus dedit, idololatriae absolvit errore, ac verius candidificavit baptismate. Sequebatur quoque amantissimum patrem adolescens patriciae dignitatis, vocatus Patricius, cujusdam senatoris filius, qui amore Christi, ipsum per S. Yvonem vocantis, non solum dulces natales et patrios honores postposuit, verum etiam desponsatam sibi virginem cum tota spe saeculi intactam deseruit, dulcique magistro tam charitate quam imitatione inseparabilis adhaesit. Beatus qui intimi illius et pectoralis Christi amici Joannis assecutus est exemplum.
 
 
-[0083C] {#pl.155.0083c}
+[83C] {#pl.155.83c}
 4. Deinde salutifer advena Yvo in provinciam Merciorum progreditur, ad oppidum quod Huntedun appellatur, et in proxima villa quae 5 Slepe vocatur; cum se intelligens a Domino ad certum locum deductum, multis annis perseveraverit ad vitae exitum. Hic vero tanta flagrantia coelestem conversationem induit, quasi hinc demum coepisset, et quasi post longam sitim fontem petitum reperisset. Hic, inquam, tam suae quam omnium saluti jugiter invigilando, hic Dominum usque in finem exspectando, ardentibus lucernis virtutum cum castitatis baltheo, tandem venienti et pulsanti aperuit cum gaudio; et Yvo Domini ivit ad Dominum, qui exivit a Patre et venit in mundum, ac de mundo triumphato revexit electorum triumphum. Hic quoque in pace factus est locus ejus, et in pace sepultus est: ubi quamvis centum circiter lustris (ut ex sequenti revelatione computatur) latuerit notitiam hominum, nomen ejus vivit in aeternum. Quantus vero in tota vita, charitate, benignitate, pietate, mansuetudine, humilitate, modestia, constantia, patientia, continentia, obsequela, eleemosynis, jejuniis, vigiliis, orationibus, praedicatione, omnique virtutum jubare claruerit; quanta signa vel in loco quietis suae vel ubivis gentium perpetraverit, fidelius quis inenarrabile credere quam colligere poterit. Benedicat terra nostra Dominum, qui tanquam solem ab Oriente in Occidentem, et tanquam angelum per medium coeli volantem, tam luciferum nostro Occidenti destinavit Parentem.
 
 ### CAPUT II. Inventio corporis S. Yvonis.
 
 
-[0084B] {#pl.155.0084b}
+[84B] {#pl.155.84b}
 CAPUT II. Inventio corporis S. Yvonis.
 5. Domino autem ad tempus quidem sustinentiam docente, sed sempiternaliter infinita praemia reddente, ubi tandem post tot annos placuit coelestem thesaurum absconditum in agro propalare hominibus, quem haberent pretiosum, ac de sub modio lucernam ponere super candelabrum; rusticus impresso molitus vomere terram, impegit in hoc sacrosanctum sarcophagum. Continuo attonitus et spe lucri erectus, boves haerentes revocat, et toto nisu locum purgat. At ubi humanum sepulcrum oculis hausit, consortes aratores advocat. Qui, ablato operculo, inveniunt sacerdotalis aestimationis veneranda pignora. Capiuntur astantis calicis splendore radianti, quem argenteum rati, certatim confringunt. Rapiunt pontificales fibulas, vitreo nitore perspicuas, quas eum sancto corpore et ipsis fragmentis calicis deinde Ramesienses haereditavere. Advolat monachus 6 , praepositus villae, cum fabro villico. Tunc proximus Ednothus celeri accersitur nuntio, et lota diligenter tam spectabilis Dei famuli membra asportari in ecclesiam, et juxta altare collocari fecit. Plebs accurrens arrectis animis optabat, ut Dominus, qui hunc dedit inveniri, daret etiam quis esset agnosci.
 
 
-[0084C] {#pl.155.0084c}
+[84C] {#pl.155.84c}
 6. Ut ergo claresceret non fortuito casu, sed divino nutu hanc inventionem factam, nocte subsequente ejusdem villae 7 fabro, innoxio et simplici viro (qualibus Dominus ore ad os loquitur, et sua credit arcana, et sapientibus abscondita revelat parvulis) Yvo gloriosus soporato astitit, statura procera, facie candida, specie vivida, oculorum acie flammea cum pontificali insula et virga, atque archiepiscopali cruce praetensa; attonitumque hominem visionem insueta mulcet voce melliflua, atque ait: « Quem modo in tali loco miramini repertum, ipse sum Yvo episcopus, qui hic cum beatis sociis hactenus latui tumulatus. Accede mane, et metire locum octo pedibus a dextro latere mei mausolei, et invenies tumbam unius sancti socii mei. Alter quoque consepultus non longius aberit quaerenti, qui mecum triumphant in gloria. His ergo indiciis certificatus, suggere ex me praeposito, ut ipse nuntiet abbati Ednotho, quatenus me cum eisdem sociis meis transferat ad Ramesiense coenobium. » Verum dum haec praecepta superna homo pauper spiritu formidat referre, sequenti nocte increpata ejus negligentia, eadem admonitus est auctoritate. Tertia nihilominus nocte adhuc dubitanti, ubi prioribus soporibus, praeceptor idem astitit; jamque districtius inobedientem redarguit, trementemque et signum dari sibi postulantem, episcopali virga pulsavit: « Et hoc signum, inquit, habebis, quo nequaquam carebis, nisi jussa nuntiaveris. »
 
 
-[0085B] {#pl.155.0085b}
+[85B] {#pl.155.85b}
 7. Ex his evigilans, ita doluit eo loco quo se ictum senserat, ac si ferro confossus esset. Qui, ubi mandata cum signo doloris retulit, ipse quidem convaluit: verum, ad majorem Sancti declarationem, idem praepositus credere noluit; et rusticum, velut phantasmata narrantem, repulit. « Et viles quosque, ait, cineres cujuslibet sutoris transferre et celebrare debemus pro sanctis? » Sic refellentem nocturnus somnus corripit: quem sanctus praesul, austeriori modo et habitu visus, cum districtione excitavit: « Surge, inquit, surge quantocius. Nam ego ille, quem tu sutorem hesterno die subsannasti, ocreas tibi durabiles paravi. His indueris, his domum in memoriam mei equitabis. » Ad haec assurgente et assidente somniatore, justus castigator ocreas strictissime ejus informat cruribus. Sic itaque concussus evigilat, jamque arctissimus dolor totas tibias a pedibus constrixerat, nec standi nec progrediendi facultas erat. Equitabat ad monasterium alieno gestatorio; ingressusque, propria 8 poena ex ordine nuntiat omnia, quae per alium credere noluerat: tamque aegritudine quam voce vera praedicat, quae velut phantasmata refutaverat.
 
 
-[0085D] {#pl.155.0085d}
+[85D] {#pl.155.85d}
 8. Tum vero abbas Ednothus, exhilaratus tam insperato coelestis thesauri lucro, et ejus tam evidenti indicio, devotissimas gratias egit largifluo Domino, cum magno scilicet totius consortii gaudio, quamquam compaterentur dispendio fraterno. Tumque injungens omnibus orationum subsidia, currit ad revelata Sancti sociorumque corpora, in ipsam ejus villam Slepe, octo leucis Anglicis a Ramesia, et tribus ab oppido Huntendun distantem, Ousae fluvio imminentem. Pigri ei erant currentes equi, et omnes pennas antevolabat ipsius desiderium. Occurrentibus ergo illi primoribus, et plebe laetitiae indice, descendit in agrum, Sanctorum thesaurariam: flectit genua cum comitibus fratribus, et adorato Dei adjutorio, ipse abbas ferramentum fossorium invadit: eoque ordine nitens, quo sanctus Yvo docuerat, citius quaesitum desiderium reperit. Deinde ulteriorem spem percipiens, utrosque Sanctos, vero divini praesulis indicio, cum supradicto sancto patricio comprehendit; raptosque inde in ecclesia, cum ipso beato Yvone, in tempus decentioris translationis composuit.
 
 
-[0086B] {#pl.155.0086b}
+[86B] {#pl.155.86b}
 9. At praepositus, ut diutinum foret exemplum non contemnendi coelestia; utque diuturna praedicaret debilitate, quem praecipiti repudiaverat infidelitate; quindecim annis, et ad ipsum vitae terminum, in compedibus ipsius almi Patris debilis permansit; quod tamen illi diffusa in sanctis Dei gratia fructum salutis cumulavit. Nam septimo die ante exitum, idem serenissimus consolator, splendido vultu et habitu ei gratulanter apparuit; eique refoventissima voce dixit: « Jam tempus instat ut verbera quibus te corripui, in remedium tibi transeant sospitatis; et pro longa nocte incolatus, laetissimum diem possideas aeternae felicitatis: septimo quippe abhinc die, modo paratus esto, veniam te suscipere in nostram lucem de hoc carnis ergastulo. » Haec ubi ille confratribus exposuit, obnixe praeveniens faciem Domini in confessione, et transiens praedicto die, certissimos omnes reddidit promissae gratiae. Ut etiam res magis innotescat ex generis claritudine, is erat arctissimo atque illustrissimo Eboraci praesule 9 Oswaldo nobili avunculo; germano quoque pollens, coenobiali et priori aequivoco 10 Oswaldo, ut liber ejus versificus testis est, erudito tam devote in Domino ut abstineret oblato pontificio. Hic itaque manifestationis ordo sacratissimi Yvonis omnibus exstat praeclarus: quisquis haec minus exposuerit, scriptor copiosus non est.
 
 
-[0086D] {#pl.155.0086d}
+[86D] {#pl.155.86d}
 10. Facta est autem haec ejus inventio anno Domini millesimo primo, regnante rege Ethelredo, octavo Kalend. Maii mense Aprilis. Aprilis autem quasi Aperilis ab aperiendo appellatur, cum coelum in aestivos soles clarius aperitur, et mundus in flores et fetus animatur; et tunc omnis ager, tunc omnis parturit arbor; tunc frondent silvae, tunc formosissimus annus, tunc vireta floribus, et volatilia cantibus, et omnia rerum gaudia, Christi resurrectioni et paschalibus diebus resultant: tali namque tempore decuit haec beata pignora reperiri, quae in aeternam gloriam novo coelo et nova terra debent resuscitari.
 
 
-[0087A] {#pl.155.0087a}
+[87A] {#pl.155.87a}
 11. Congrue etiam provida Dei gratia, tanto lumine declarato, ipsos fratres eodem die exhilaravit, quo eos jam exactis decem annis obitus clarissimi ducis 11 Ethelwini, fundatoris Ramesiensis coenobii, destituerat; quem hic vel paucis commemorare ad gratiam ipsius pertinet Ecclesiae. Inter caetera officia, hoc monasterium, annuente beatissimo Eboraci pontifice Oswaldo, coepit et perfecit; praediorumque et ornamentorum opulentia, ut hactenus claret, extulit, monachorumque contubernium instituit, martyrum quoque gemellorum 12 Ethelredi atque Ethelbricti germanorum corporibus illustravit: jamque ad altissimum principem pulsante languore vocabatur. Qui a B. 13 Elfego tunc praesule, deinde martyre, confessione solutus, oleo unctus, divina communione refectus, fine urgente suppliciter orat astantes septem psalmos decantare poenitentiales. His finitis imponit extremum Psalterii organum, Laudate Dominum. Ubi vero ultimum verbum hujus ultimi hymni canebant, ipse mente et oculis coelo intentus cum eis psallebat, ac tertio repetiit: Omnis spiritus laudet Dominum. Sicque in hoc verbo, cruce Domini se consignans dextera, et oculos claudens sinistra, spiritum emisit in fide Trinitatis et misericordia, sepultusque est in eodem monasterio quod aedificaverat sancto Patri Benedicto: qui sicut illi mansionem praeparavit in terra, ita ab ipso recipiendus ereditur in suam mansionem supernam, inter monachorum consortia, dicente Salvatoris clementia: « Qui recipit justum in nomine justi, mercedem justi accipiet (Matth. X, 41) . » Hujus ergo tristitiam funeris iisdem Kalendis, ut dictum est, abstersit illuminatio B. Yvonis.
 
 ### CAPUT III. Translatio corporis S. Yvonis Ramesiam.
 
 
-[0087C] {#pl.155.0087c}
+[87C] {#pl.155.87c}
 CAPUT III. Translatio corporis S. Yvonis Ramesiam.
 12. Postquam sanctissimum corpus beati Patris Yvonis, divinitus praemonstratum, divina aspiratione placuit Ramesiam transferri; accersitus famosissimus abbas 14 Germanus, Floriacensis institutionis, qui praefato Oswaldo Archipraesuli diu adhaeserat; quem inde gloriosissimus rex Edgarus monasterio sancti martyris 15 Kenelmi Winckelcumbe praefecerat; filius quoque Edgari successor Ethelredus coenobio 16 Celesige praeposuerat; quod suggestione archiepiscopi 17 Sirici, paterna pietate constructum et dicatum monachis, ordinaverat, pro sancti fratris sui, scilicet Edwardi, regali martyrio et pro regni muro. Cum hoc ergo egregio consorte Germano egregius Pater Ednothus, oratione et abstinentia praemissa, rege et episcopis faventibus, S. Yvonem transtulit in Ramesiense habitaculum. Hi gemini abbates, velut gemini boves Christi, ferebant arcam testamenti Dei, S. Yvonem antistitem. Caeteri fratres qui convenerant, reliquos sanctos cum illo repertos evehebant. Ingens turba prosequitur, rura et oppida huc confluunt; vix patentes campi concurrentes populos admittunt. Preces et hymni laudisoni aera gratificant: coelum ipsum sanctis favere, sol totis radiis adgaudere videbatur, adeo dulcis hora et dies serena illuxerat.
 
 
-[0088B] {#pl.155.0088b}
+[88B] {#pl.155.88b}
 13. Asserunt etiam plerique fideles quod toto itinere hujus festivae translationis, columba candidissima supervolaverit glebam beatissimi Yvonis, tam contemplabili multorum miraculo, ut eam coelitus advenisse in gratiam Sancti omnium esset attestatio. Occurrit cum reliqua plebe Ramesiensis caterva, albis candidata, et purpureis ornatibus redimita, praeferens crucifera Christi vexilla et aurata Evangelia, et splendida sanctorum scrinia, et candelabrorum lumina, et thuribulorum incensa thymiamata, et quidquid potuit devotio votiva. Cantibus et cymbalis et tintinnabulis tota resultat insula: resplendent silvae et flumina. Sic angelis desuper exsultantibus cum humano choro, pretiosae margaritae votivo inferuntur templo. Tum hymnum Ambrosianum decantant laudisone, abbate Ednotho gratanter incipiente, Te Deum laudamus, subsequuntur missalia solemnia, et dies S. Yvonis translatione quarta Idus Junii consecrata, indicitur perpetuo celebranda.
 
 
-[0088C] {#pl.155.0088c}
+[88C] {#pl.155.88c}
 14. Cumque affatim sollicitarentur, quoniam loco decentius eum thesaurizarent; ipse pervigil suffragator Yvo, noctu visus cuidam fratri devoto, demandat Patri monasterii, ut eum tali loco reconderent, quo cuique ad orationem accessibilis esset. Sicque relatis sacris artibus, ac pretioso panno involutis, repositus est in ascensu presbyterii: ubi adhuc claret, oculis et osculis attrectabilis. Apparet plane coeli civem, non hic locum ambire eminentiorem, sed tantum hominum quaerere salutem: nam sanctis, qui terrena contempserunt adhuc degentes in terra, quid nunc in coelo regnantibus conferat infima mundi gloria?
 
 
-[0089A] {#pl.155.0089a}
+[89A] {#pl.155.89a}
 15. Illud etiam ad antiquam Patroni nostri notitiam pertinere videtur, quod apud villam quae Hirst appellatur, pratum Yvonis dicitur. Ante haec quoque tempora in Roma vir grandaevus, quemdam ex Anglia ad orationem venientem allocutus, ubi Angliam esse didicit, percunctatur attentius, utrum villam quae Slepe dicitur nosset: quam cum se optime nosse advena respondisset, haec senior prosecutus est: « Crede, et indubitanti serva memoria, quia non longe a vado propinqui fluminis clarissima latent luminaria, quae suo tempore attollentur perspicua notitia. » Haec Anglus reversus in patriam laeta fide vulgavit, quae postea revelata nobis hodietenus veritas probavit. Perduravit etiam ad haec quidam fidelis clericus, nomine Durandus, qui saepius promisit, quae facta videmus.
 
 
-[0089B] {#pl.155.0089b}
+[89B] {#pl.155.89b}
 16. His ergo rebus jam effectu probatis, abbas Ednothus voto omnium fratrum ecclesiam condidit, in honorem et memoriam B. Yvonis, in eodem scilicet loco suae tumbae atque inventionis: quae ita ornata est, ut ipsa tumba almiflua dimidium infra parietem, et dimidium extra protenderet; quatenus adventantibus, tam obserata janua quam aperta, aqua gratiae non deesset. Mirabili enim Domino existente in sanctis suis, qui flumina educit de petra, ipsum 18 mausoleum scatet unda dulciflua, et hic fluminis impetus laetificat civitatem Dei in populo fideli. Bene quippe apparet in sepulcrali lapide, quod de intimo pietatis suae ventre flumina quondam fluxerunt aquae vivae et fons scatens in vitam aeternam, qui docendo et succurrendo in omnes effuderit paternam venam. De multis itaque hujus aquae remediis, multisque almifici Yvonis signis atque revelationibus, hic subnotamus pauca, juxta prioris scriptoris compertissima oculis vel auribus testimonia, quae et fidelium adhuc perdurant in memoria 19 . . . . .
 
 ### CAPUT IV. Translatio sociorum S. Yvonis ad hujus ecclesiam: Reliquiae eorumdem, regnante rege Henrico, ad ecclesiam Inventionis revehuntur.
 
 
-[0089C] {#pl.155.0089c}
+[89C] {#pl.155.89c}
 CAPUT IV. Translatio sociorum S. Yvonis ad hujus ecclesiam: Reliquiae eorumdem, regnante rege Henrico, ad ecclesiam Inventionis revehuntur.
 
 
-[0089D] {#pl.155.0089d}
+[89D] {#pl.155.89d}
 17. Apud praedium quoque quod Ramesiensis ecclesiae juris est, Slepe vocitatum, ubi quondam sancto rum Yvonis sociorumque ejus corpora, ipsius S. Yvonis gloriosa revelatione inventa, et Ramesiam cum digno honore a fratribus translata sunt, crebra diversorum debilium signis sanitatum divinitus perpetrantur. Quidam etiam ejusdem villae coloni, noctibus multis, coruscae lucis radium, ab ipso loco usque in Ramesiam extensum, aliquando in coelum usque directum, manifeste se vidisse testantur. Villa autem illa non longe a Ramesia, sed quasi septem millibus passuum disparatur.
 
 
-[0090A] {#pl.155.0090a}
+[90A] {#pl.155.90a}
 18. Igitur quorumdam virorum illustrium hortatu atque consultu, fratribus Ramesiensibus placuit, trium B. Yvonis sociorum, inseparabiliter lateri ejus olim adhaerentium, reliquias, in theca argentea decenter simul reconditas, ad ejusdem praedii ecclesiam, in honore eorum constructam referri; ut et ipsa ecclesia ob reverentiam Sanctorum honoratior atque celebrior haberetur, et a populis undique diffusis, praesentium intercessione patronorum, affluentius atque devotius frequentaretur: adjicientes etiam justum videri, ut magister majorem locum translationis, discipuli vero minorem locellum inventionis sua praesentia honestarent. Verum, ne temeraria praesumptione divinae dispositioni contraire, et sanctorum excellentiae vel venerationi derogare viderentur, vigiliis et orationibus ac triduano jejunio voluntatem eorum hac de re consulere decreverunt. Quae dum agerentur, puella quaedam, a sinistra parte corporis sui semiparalytica, in somnis accepit, apud memoriam beati Yvonis sociorumque ejus se esse sanandam. Quae cum illuc advenisset, et aliquantisper in oratione procubuisset, somnii sui effectum in conspectu fratrum consecuta est. Cujus judicio signi laetiores et fidentiores effecti, jejuniis et orationibus peractis, cum laudibus et hymnis atque honore congruo arcam sanctam, coelesti manna refertam, ad praefatam ecclesiam V Idus Augusti transtulerunt; deputatis ibidem fratribus, quorum vigilanti solertia coelestis custodiretur thesaurus, atque divinum officium die noctuque devote perficeretur.
 
 
-[0090C] {#pl.155.0090c}
+[90C] {#pl.155.90c}
 19. Ut autem divina clementia piam actionem et sixceram devotionem eorum approbasse se, et sanctorum suorum praecelsa merita quantum sibi essent accepta evidenter ostenderet; qua die haec agebantur, ter quinos diversis infirmitatibus debilitatos homines sanitati restituit; atque exinde in eodem loco, sanctorum suorum interventu, opem misericordiae suae poscentibus conferre non desistit.
 
 
-[155] {#pl.155.155}
+[155] {#pl.155.155.2}
 Quae apud Capgravium, de urbe nativitatis, et in ea episcopatu et parentibus, et dein archiepiscopatu referuntur, cum Goscelino omittimus, ut non satis nobis probata; ea apud illum, et Alfordum ad an. 600 legi possunt: Florentius Wigorniensis maluit ad eumdem annum describere hoc initium Vitae, a Goscelino propositum: quod etiam postea insertum est apud Capgravium. Apud hunc sic legitur: « Cum Romam pervenisset consilio papae, Britanniam intravit. » Potuit hic fuisse Clotharius secundus, qui coepit regnare an. 584, factus monarcha an. 613, mortuus an. 628. Malmesburiensis lib IV De Gestis pontificum Anglorum pag. 292: « Yvo, ait, pertaesus deliciarum quas amplissimus episcopatus administrabat, reliquit clam suis omnia, peregrinationem longissimam tribus tantum sociis aggressus. Multorum ergo annorum iter permensus, et rusticum se, habitu pannoso, videntibus ementitus, Angliam tandem adnavigavit: delectatusque admodum ignotae linguae barbarie, quod quasi fatuus ab omnibus rideretur, in lutosa provincia substitit; ibique vitam suam, quanta fuit, exegit. » Harpsfeldius saec. XI, cap. 22, de S. Yvone ista habet: « Pervenit ad quemdam locum, Slepe Anglice appellatum (quod est, si interpretere, Dormitio ) prope oppidum Huntingdonense et monasterium Ramesiense. Eo etiam loci in Christo dormivit, ibidemque sepultus est. » Capgravio praepositus appellatur Elnothus, sed quia abbatis Ednothi tunc evocati ab eo non fit mentio, videtur nominum facta confusio. Eidem dicitur « faber Ezi vocatus. » Westmonasteriensis ad an. 1001 hanc poenam ascribit abbati, eumque a praeposito non distinguens, inquit: « Inventionem cum non reverenter acceptasset abbas Ramesiensis, graviter punitus est. » S. Oswaldus vita functus est anno 992, die ultimo Februarii, ad quem diem ejus Acta illustravimus. S. Edowardus confessor et rex, instinctu Oswaldi monachi nepotis S. Oswaldi, varia dedit Ecclesiae Ramesiensi an. 1047, uti explicatur in Monastico Anglicano, tomo I, pag. 240. At librum versificum hic citatum non reperiri dolemus. In Vita S. Oswaldi Ailwinus dicitur cap. 2, ubi ejus genealogiam deduximus. Donaria ab ipso huic monasterio facta explicantur in Monastico Anglicano pag. 234, et pag. 239 legitur « donasse 200 hidas terrae. » Coluntur hi martyres 12 Octobris, Ramesiae sepulti, occisi intra annum 668. Elfegus tunc erat episcopus Wintoniensis, postea archiepiscopus Cantuariensis, an. 1012 occisus 19 Aprilis, quo die Acta ejus illustravimus. Aimoinus in Vita S. Abbonis abbatis Floriacensis, an. 1004 interempti, 13 Novembris, meminit hujus Germani « ex sacro Floriacensi assumpti monasterio; » sed perperam abbatem Ramesensis monasterii statuit: forte ob hanc translationem in errorem adductus. Colitur S. Kenelmus, rex Merciorum, 17 Julii, de quo et Winckelcumbe monasterio in agro Glocestrensi, consule Monasticum Anglicanum pag. 182 et sqq. Celesige in textu est, ast in margine Shepthonia, Shastburie in agro Dorsetensi; et ita debere esse, colligitur ex mox indicato Eduardo rege martyre, de quo et dicto monasterio late actum est ad hujus Acta XVIII Martii. Siricius dicitur sedisse apud Cantuarienses, ab an. 989 ad 995, quo tempore regnabat Ethelredus, scilicet post S. Eduardum fratrem, an. 978 occisum, usque ad annum 1016; ideo Longaevus dictus, apud Huntingdonensem De Vitis sanctorum Angliae, ubi sub eo corpus revelatum S. Yvonis ait. Malmesburiensis, loco supra indicato, haec ita describit: « Ex ipsis mausolei sinuosis anfractibus erupit unda, bullis uberrima fugacibus. Manat ad hunc diem fons dulcis potui, accommodus omnium valetudini. Nec potest numero aestimari, nedum comprehendi scripto, multitudo per beatum illum sanatorum; adeo ut nullus in Anglia sanctus Yvone vel exoratu facilior vel effectu efficacior. Vidi ego quod dicam. Monachus quidam morbo intercutis aquae languebat. Jam turgida pellis in altum creverat: jam gravis halitus astantes submovebat; ipse sibi epotaturus totos amnes, exsiccaturus plena dolia videbatur. Admonitus in somnis ad S. Yvonem perrexit: ibique tertio potata aqua, undam superflui humoris ore rejecit. Detumuit venter, remarcuerunt crura: et ne plura, totus homo in sanitatem reviruit: tandemque gloriatus est pro tam salubri vomitu, se aliquando satiari posse de potu. » Haec Malmesburiensis, Goscelino aliquanto junior, et an. 1142 vita functus. Haec in nostra relatione desunt; aliqua in Appendice ex Capgravio dantur. Sequentis vero capitis specialis titulus hic habebatur. « Ut sacrae reliquiae sociorum S. Yvonis, triduano jejunio celebrato, regnante rege Henrico, ad ecclesiam inventionis eorum, V Idus Augusti, a fratribus Rameseiae, revehebantur. » Regnavit autem Henricus I ab anno 1088 ad 1100.

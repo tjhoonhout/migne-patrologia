@@ -1,17 +1,17 @@
 ---
-id: pl.198.5232
-sigla: pl.198.pantheon
+id: pl.198.5232.la
+work: pl.198.5232
 title: "Pantheon"
-work: "Pantheon"
 creator: "Godfrey of Viterbo"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 198"
+authority-type: father
+edition: "PL 198"
 columns: "198"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5232.xml)"
 status: current
-anchors: "sigla.reference — {#pl.198.colN}"
+anchors: "migne-column — {#pl.198.colN}"
 ---
 
 # Pantheon
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.198.colN}"
 **Author**: Godfrey of Viterbo  
 **Series**: PL 198  
 **Columns**: 198  
-
 [198] {#pl.198.198}
 Pantheon
 GODEFRIDI VITERBIENSIS PANTHEON SIVE MEMORIA SAECULORUM(Edidit clarissimus MURATORIUS Script. Ital., tom. VIII, praetermissis iis quae ad Veteris Testamenti historiam et prima post Christi nativitatem saecula spectant.)
@@ -29,31 +28,31 @@ LUDOVICI ANTONII MURATORII PRAEFATIO.
 Godefridus, seu Gotfridus, cujus Chronico eximius locus in Collectione nostra debetur, Viterbii in urbe Italiae natus est ac, propterea Viterbiensis titulo a reliquis ejus nominis distinguitur. Hanc ei patriam concordi calculo tribuunt eruditi, Baronio excepto qui, ad annum Christi 1186, eum appellat Gotifridum Viterbiensem (ut vulgo fertur) sive Vitembergensem. Cur hanc dubitationem de Gotfridi patria moverit doctissimus cardinalis ignotum mihi est. Certe in epistola dedicatoria ad Urbanum III papam, ut in editis libris habetur, ille se Gotfridum sacerdotem indignum inscribit, et ubi ms. codices contra non militent, Italiae ac Viterbio non est auferendus hic scriptor. Animadvertendum tamen, Gotfridum scriptum reliquisse, se puerum in Bambergensi Ecclesia educatum, ibique primarum litterarum studiis vacasse. In Chronici parte XVII ubi agit de secundo Henrico et de civitate et Ecclesia Babenbergensi, haec habet: Ego, qui ibi prima documenta grammaticae artis didici, tanquam eorum alumnus caetera versibus declaravi. Tum in carmine addit: Prisca fuit puero mihi Babenberga magistra. Accedit quod Godefridus scriba sive notarius fuit trium imperatorum, nempe Conradi III, Friderici I et ejus filii Henrici VI. In ejusmodi munere verisimile videtur Germanum potius quam Italum hominem a Germanis imperatoribus fuisse adhibitum. Verum ne ista quidem satis sunt ut Godefridum Italiae nostrae eripiant. Regnantibus enim in Italia Teutonicis Augustis, praeter communes, complures aliae intercedebant causae cur Italici homines in Germania saepe versarentur, atque illuc propterea deferri puer potuit Godefridus noster in Italia natus. Hic autem linguae non minus Germanicae quam Latinae gnarus, imperatori Germanico rite inservire potuit. Iterum ergo dicam: Nisi aliud decernat mss. fides, historicum hunc Viterbio, atque Italiae relinquemus, et praecipue cum in Chronico mss. Estensis bibliothecae, quod circiter annum 1320 conscriptum puto et cui in Collectione nostra suus erit locus, is evidentissime Gothefridus Viterbiensis appelletur.
 
 
-[0873B] {#pl.198.0873b}
+[873B] {#pl.198.873b}
 Ut supra innui, Conradi III, Frideric I et Henrici VI notarius fuit Godefridus. In nonnullis Friderici I diplomatis apud Ughellum et Margarinum, et alios, subscribit Godefredus imperialis aulae cancellarius, vice Philippi Coloniensis archiepiscopi, Italiae archichancellarii. An Godefridus iste aliquid rei habeat cum historico nostro divinare non ausim. Haec solum de seipso habet Viterbiensis Chron. parte XVII, antequam de Henrico IV agat: Nota me Gotfridum hujus libri auctorem, capellanum et notarium fuisse regis Conradi tertii et Friderici imperatoris, et filii ejus Henrici sexti, quorum temporibus haec omnia cis citraque mare per annos quadraginta sum perscrutatus ex omnibus armariis et Latinis, et barbaris, et Graecis, et Judaicis, et Chaldaeis. Haec autem verba Basilio Joanni Heroldo, qui primus Historiam hanc publicis typis imprimendam curavit, occasionem dederunt scribendi in Praefatione ad ipsam, Godefridum nostrum Latinae, Graecae, Hebreae, Chaldeae multarum quoque aliarum barbararum linguarum gnarum fuisse et peregrinatione omni terra totoque mari per totos XL annos exercitatum, omnium quas undique adiit gentium bibliothecas excussisse. Parcat mihi Heroldus: ille mihi hoc in loco buccas nimium inflare videtur. Ex Godefridi verbis minime elucet miranda adeo tot linguarum in eo peritia, idque aevo illo in eruditione infanti miraculum quodvis superasset. Neque vero Viterbiensis omnem terram totumque mare per totos XL annos lustrasse credendus. Equidem longe minori labore cum animi, tum corporis illum fuisse usum puto, ut se erudiret suamque nobis Historiam relinqueret. Tanti certe ponderis non sunt ea quae narrat neque tam peregrina, ut se tot linguis, atque etiam barbaris, fuisse instructum ac omnium gentium bibliothecas excussisse persuadere nobis parum credulis possit. Homini illorum temporum ad eruditionis historicae gloriam comparandam sat erat Chronicon Eusebii in alicujus bibliothecae angulo reperisse. Sed veniamus ad ipsum Chronicon Godefridi.
 
 
-[0873D] {#pl.198.0873d}
+[873D] {#pl.198.873d}
 Pantheon inscriptum ab ipso fuit, quippe ibi de omnibus mundi principibus agitur. Ampullosum sane vocabulum et quod fortassis auctori ipsi tribuendum non est. Nam Vossio teste De historic. Latin. lib. II, cap. 54, a nonnullis citatur hoc titulo: Memoriae sanctorum, ut a Pignorio accepi. Sed falli hic aut Pignorium monentem aut Vossium perperam legentem opinor. In Praefatione ad Manipulum Florum, quem in ista Collectione evulgabo, Gualvaneus de la Flamma, scriptor XIV saeculi, inter libros, quibus est usus ad suam texendam Historiam, Gothifredi Chronicon citat, nuncupatum Memoria saeculorum. His verbis indicari Godefridum nostrum, quae subinde ex eo libro afferebantur dubitare me non sinebant; ac propterea facile intelligas eum revera titulum libri fuisse, non autem Memoriae sanctorum. Addo Peregrinum Priscianum Ferrariensem, scriptorem multae eruditionis, qui, circiter annum Christi 1490, Annales Estensium adhuc mss. litteris mandabat. Hic citat Gothifredum Viterbiensem in libro quem Memoriam saeculorum appellavit. Ex quo patet jam tandem apud veteres, vel antequam typis excuderetur, Chronicon Gotfridi Memoriam potius saeculorum quam Pantheon, fuisse inscriptum, ipsumque auctorem Viterbiensi civitati attributum. Exorsus autem est Godefridus pro more temporum rudium Historiam suam ab initio mundi eamque perduxit usque ad pontificatum Urbani III, cui etiam opus ipsum dicavit. Desinit ergo in annum Christi 1186, ut Baronius antea animadverterat. Caeterum partim soluta oratione, partim metro, res gestas cum sacras, tum profanas, scriptor iste persecutus est, ac potissimum lusit ille versibus leoninis, rhythmis in medio aut fine sibi respondentibus, insulso interdum lusu.
 
 
-[0874B] {#pl.198.0874b}
+[874B] {#pl.198.874b}
 Hic autem lectores monitos velim in Estensi bibliotheca asservari antiquum Chronicon in codice membranaceo ms., auctore anonymo, praeferens hunc titulum: Incipit Liber de Temporibus et Aetatibus ad perpetuam rei memoriam. Breve compendium collectam ex variis Chronicis et per ordinem digestum de Temporibus, in quibus sederunt certi pontifices Romani et imperatores, etc. Hinc excerpsi ego quae ad Regiensis civitatis Historiam pertinent, in hac Collectione item legenda. Multos versus delibavit scriptor ille ex Godefridi nostri Historia, quam is laudat sub nudo solum nomine Chronicae. Mihi vero cum ipsa edita Historia codicem istum conferenti apparuit, non paucos ex his versibus dissidere ab editis; imo occurrerunt multi in eodem ms. qui a vulgatis editionibus absunt, cum tamen omnes cumdem Godefridum parentem habuisse videantur. Specimen dabo. Ita ibi legitur de Diocletiano:
 
 
-[0874C] {#pl.198.0874c}
+[874C] {#pl.198.874c}
 Dioclitianus pariter cum Maximiano Imperium tenuere simul nullo mediano. Unus eis fuerat victus et una caro.
 Hi contra Christum reparant speciale duellum, Undique Christicolis pariunt per climata bellum, Quos cum morte premant, omnia scripta cremant,
 Hi duo sunt primi, qui gemmas veste tulerunt, Nec prius in pedibus, nec vestibus ista fuerunt, Purpureos dominos ante fuisse ferunt. In editis Godefridi libris confusa est series imperatorum, ut videre est potissimum in Maximiano et Diocletiano, locatis ante Gordianum, Philippum, Decium, etc. Si quis cum supra allatis versibus editos conferre velit, dissimilitudinem continuo deprehendet. Alterum exemplum suppeditabit nobis carmen de Constantino imperatore, quod ita in Estensi codice se habet:
 
 
-[0874D] {#pl.198.0874d}
+[874D] {#pl.198.874d}
 Nunc Constantinus, si vera referre velimus, Verus Christicola fuerat pro tempore primus. Credidit hoc Oriens occiduusque sinus.
 Ipse tenens aratrum respexit ab ordine retro. Eusebius post mersit eum baptismate tetro. Fine malo claudit quae bene coepta peto.
 Credidit in Christum populusque recepit ad ipsum; Inde dedit licitum patulo praedicere Christum. Condidit ecclesias laude, favore suas:
 
 
-[0875A] {#pl.198.0875a}
+[875A] {#pl.198.875a}
 Arrianista manens miscet certamine tandem, Nam scelus Eusebii vitam pervertit eamdem. Lege: Tripartita gesta leguntur ita.
 Hunc alienigenam sibi Roma creavit alumnum, Cui dedit imperii solium per saecula summum, Qui quasi morte ream post viduavit eam.
 Fraude, dolo proceres subtraxit ab Urbe Latinos, Et quasi captivos mox esse coegit Achivos, Constituens Romam rebus et arte novam.
@@ -61,70 +60,70 @@ Transtulit imperium, Danais dedit ipse favorem, Dans alienigenis quem Roma teneb
 Spurius hic fuerat, quem praetulit aurea Roma. Interimens dominum, fertur rapuisse coronam. Cum foret ante bona, nunc mala fama volat. Roma suis studiis, etc. Et haec quidem specimina de variantibus in carminibus Godefridi lectionibus. Nunc eorum quae in editis desiderantur, exemplum dabo. Cap. 86, codicis Estensis ostenditur, unde Theotonici venerunt ante adventum Christi. Jam satis est Romae regum recitasse decores; Me vocat ad Priami juvenis mea musa labores, Cujus progenies grandia gesta movet, etc. Ad Priamum redeo de quo generosa propago Karolus est genitus, cujus et acta dabo. In duo dividimus Trojano semine prolem: Una per Italiam sumpsit diademata Romae; Altera Theotonica regna beata fovet. Karolus in Berthae Pipini semine ventre Haec duo continuat, conceptus utroque parente, Romuleus matre, Theotonicusque patre, etc. Tum agitur de Priamo juniore, et de Antenore, qualiter a Troja destructa in Germaniam venerunt, et de eis principes et reges thestonici sunt oriundi. A Priamo Priamus juvenis, patiente sorore, Sorte nepos oritur, patrio recolendus honore, De cujus prole promere musa volet, etc. Hinc refertur quo tempore Sicambri, id est Trojani, invaserunt Germaniam et tunc vocati sunt Germani. Nonnulli ex his versibus editi sunt Chronici parte X, sed haec omnia fabulosa. Sequitur in ms.: Qualiliter Germani et Romani facti sunt amici. Dum fortuna duces tanta virtute decorat, etc. In sequenti capitulo habetur: Qualiter Germani deleverunt Alanos, propter quod etiam vocati sunt Franci. Interea gens terribilis, cui nomen Alani, Tendit ad interitum, quae mea musa canit, etc. Capitulum centesimum primum est de terminis verae Franciae. In subsequentibus capitulis agitur de gestis post mortem Caesaris. De Cildiberto rege Francorum in civitate Maguntia. De Mirobeo rege Francorum. De Lothario, Celperico, Glothario, Dagumberto, Ildrico. De antiqua consuetudine Francorum, ubi leguntur hi versus:
 
 
-[0875C] {#pl.198.0875c}
+[875C] {#pl.198.875c}
 Fertur apud Francos tunc consuetudo fuisse Ut unus portare vices regis potuisset. Major et ille domus munere ferret onus.
 
 
-[0875D] {#pl.198.0875d}
+[875D] {#pl.198.875d}
 Nomen id officii nescit per metra moveri, Fiat ut ad placitum quaerit mea musa mereri. Sic mihi possibile promere carmen erit.
 
 
-[0876A] {#pl.198.0876a}
+[876A] {#pl.198.876a}
 Sic major domus placita ratione vocetur, Qui regis portare vices regimenque meretur Et tenet, et repetit regis ubique decus. Pipinus dux, etc. Sequitur de Pipino Grosso duce Francorum, patre Carli Martelli. Dux ex Alfeida genuit non conjuge natum, Karlum Martellum vulgi ratione vocatum, etc. Post haec habetur de Pipino Nano duce Francorum, filio Martelli, qualiter adeptus est regnum in civitate Maguntia. Dum regimen patriae Nanus Pipinus haberet, Rex tamen Ildricus vacuus, vilisque sederet, Nanus Apostolico scripta subacta feret. Reliqua leguntur in editis, sed in multis dissimilia a lectione codicis nostri. Cur autem tanta diversitas occurrat inter Godefridi versus non aliam divinare causam possum, nisi quod aut ipse Historiam suam jam editam, tempore procedente, ad limam revocarit et politiores versus effecerit quales certe sunt editi; aut quisquam alius, e vivis sublato Godefrido, hunc laborem pro illo susceperit.
 
 
-[0876B] {#pl.198.0876b}
+[876B] {#pl.198.876b}
 Primus ergo, ut supra innui, qui Pantheon, sive Historiam Godefridi, publica luce donarit, fuit Basilius Joannes Heroldus, Basileae an. Chr. 1559. Tum idem opus Francofurti an. 1584, ac deinde Hanovriae an. 1613, in Collectionem Germanicorum scriptorum illatum est a Joanne Pistorio. Verum ne sibi quaeso persuadeat bonus noster Godefridus me Collectioni huic integrum velle nunc inserere Chronicon suum. Quae ille habet ante Christi Nativitatem equidem non sperno; sed tum quod fabulis non carent, tum etiam quod eruditis nulli ferme usui esse possunt, ego rursus edere minime sustinui. Habeant illa qui velint e praecedentibus editionibus. Quod solum ex ea parte retinere volui illa sunt quae Chronici parte XVI habentur, utpote ad Italiam pertinentia et propius ad saeculum V juxta institutum nostrum pertingunt. Superest et alterum Godefridi nostri opus, a Chronico supra laudato diversum, quod nondum lucem vidit mss, in Caesarea Vindobonensi bibliotheca, teste Lambecio, Comment. de biblioth. Vindob. Lib. II, cap. 8. Ejus titulus est: Speculum regum, sive de genealogia omnium regum et imperatorum a diluvii tempore ad Henricum VI imperatorem. Demptis iis quae a Godefridi aetate nimium absunt ac aliunde petere praestat, litterariae rei interesset et hunc libellum e tenebris ereptum publici juris facere. Nam praeterquam quod nullus tam ineptus est Historiarum scriptor, qui saeculo quo scripsit ac duobus aut tribus etiam praecedentibus aliquid lucis non afferat, Godefridus certe ex ingenio et eruditione commendandus est, et in aula imperatorum exercitatus multa nos docere posset, quae aliunde frustra exspectaremus. Atque haec sufficiant de Godefrido Viterbiensi.
 
 ### AD DOMINUM PAPAM URBANUM HUJUS NOMINIS TERTIUM GODEFRIDI VITERBIENSIS EPISTOLA AC PROOEMIUM.
 
 
-[0876D] {#pl.198.0876d}
+[876D] {#pl.198.876d}
 AD DOMINUM PAPAM URBANUM HUJUS NOMINIS TERTIUM GODEFRIDI VITERBIENSIS EPISTOLA AC PROOEMIUM.
 
 
-[0875] {#pl.198.0875}
+[875] {#pl.198.875}
 Summo et universali papae Urbano tertio, domino et patri suo reverendissimo, Gotfridus Viterbiensis sacerdos indignus, seipsum in omni obsequio et obedientia subjectissimum.
 
 
-[0876D] {#pl.198.0876d}
+[876D] {#pl.198.876d.2}
 Dum sacrosanctae matris nostrae Romanae Ecclesiae culmen inspicio et ejus eminentiae considero majestatem, illud ante omnia necessarium esse intueor, ut, sicut ipsa omnibus noscitur praeesse principibus ita omnes reges et principes, et universae orbis Ecclesiae doctrina ejus et regimine adornentur, et ab ea, tanquam a fonte justitiae, totius sapientiae regulis instruantur; quia nullum Scripturarum elogium noscitur esse authenticum, nisi ab ejus sapientiae fluminibus sitientibus propinetur. Quare, si quod historiarum opus nova per aliquem institutione conficitur, ratio suggerit ut antequam in publicum deveniat, apostolico examini praesentetur; quatenus, si acceptione dignum esse perpenditur, ejus mandato et judicio approbetur et ab eo vires auctoritatemque recipiat, cui terrena et coelestia divinitus sunt commissa.
 
 
-[0877B] {#pl.198.0877b}
+[877B] {#pl.198.877b}
 Eapropter, reverendissime pater, hoc opusculum longo tempore simplicitatis meae studiis aggregatum et de Veteri et Novo Testamento atque de omnibus fere historiis in unum volumen sub compendio redactum, ad honorem Dei et emendationem, seu approbationem sanctae Romanae Ecclesiae, ante vestrum examen perferre disposui vestraeque gratiae praesentare curavi; ut, si auctore Deo per vos fuerit approbatum, ad alias Ecclesias ulterius derivetur et non solum clerici, sed etiam reges et principes habeant hoc opus a vestrae sanctitatis auctoritate. Impossibile enim est perfecti regiminis et regiae potestatis excellentiam convenienter attingere his qui mundi cursum et originem, aut Scripturarum dogmata ignorant. Imperator vero aut rex qui caeteris principibus potestate praeponitur, si fuerit philosophiae nescius, errare saepius quam regnare videtur; quia dum in causis reipublicae sapientia indiget, cogitur eam ab aliis frequenter emendicare, et ex hoc aliena saepius quam sua cernitur virtute regnare. Omnes namque reges debent rerum statum et justitiae disciplinam cognoscere, quam sola bruta animantia ignorant. Oportet etiam eos Creatori de his omnibus reddere rationem, quia ipsi cum legibus sint absoluti, non in legem, sed in Deum potius videntur peccare: unde dicitur: Tibi soli peccavi. Cum ergo reges non in leges, sed in Deum peccent, et Dei solius vestroque examini reserventur, antiquorum regum vitam et gesta atque historias oportet eos cognoscere; ut causae praecedentium fiant eis in posterum cautio futurorum. Ipsi quoque principes, inter alia beneficia sanctae Romanae Ecclesiae, gaudeant se hunc historiarum libellum de fonte sanctitatis vestrae suscipere; cujus instructi adminiculo, poterunt subjectos sibi populos rationabilius gubernare.
 
 
-[0877D] {#pl.198.0877d}
+[877D] {#pl.198.877d}
 Hoc autem opus, non tantum in prosis, sed versibus adnotavi; ut lectores ejus, si aliquando prosas legendo fuerint fatigati, cum versus sequentes inspexerint, consonantia et delectatione metrorum ad legendum ulterius provocentur; illi autem qui versus forte non intelligunt, prosarum saltem lectionibus delectentur.
 
 
-[0878A] {#pl.198.0878a}
+[878A] {#pl.198.878a}
 Intentionis autem nostrae est in hoc opere, ab ipsa prima rerum creatione incipere, imo ante omnem creationem, scilicet a divina essentia, quae est ante tempora, de qua frequenter quaeritur: Ubi erat tunc Deus? et in quo mundo? et quid operabatur? et quomodo est trinus et unus Deus? et cujus erat Dominus, dum nulla erat creatura? et quomodo Spiritus Domini ferebatur super aquas? et hujusmodi alia. Item de angelis, de coelis, de planetis et elementis atque de creatione hominis: et deinceps universum Vetus et Novum Testamentum omnesque historias gentium, regum et regnorum sub compendio perlustramus, quae omnia per capitula in ordine disponemus.
 
 
-[0878B] {#pl.198.0878b}
+[878B] {#pl.198.878b}
 Nomen autem auctoris libri est GOTFRIDUS, quod interpretatur, Pax Dei. In lingua namque Teutonica, Gott dicitur Deus, et frid dicitur pax. Ideoque hoc nomen huic operi satis convenire videtur cum in hoc libro Vetus Testamentum cum Novo, Latinae historiae cum barbaris, et prosae cum versibus, sub uno volumine, tanquam invicem pacificans, concedet.
 Aestimo autem in causis hujuscemodi, sicut mos est fieri, nonnullos aemulos invidiae livore torqueri; qui, priusquam librum conspiciant, priusquam magnam rerum copiam cognoscant, fient mihi non aequitatis judices, sed operis detractores. Adversus quorum insidias talem, ad defensionem mei voluminis, constitui armaturam, ut, per singula pene libri capitula, singula sint auctorum nomina, in testimonium praesignata: quae et lectoribus auctoritatem exhibeant, et meipsum a detrahentium immanitate defendant.
 
 
-[0878C] {#pl.198.0878c}
+[878C] {#pl.198.878c}
 Itaque super Vetus Testamentum hos habeo auctores: Mosem, Esaiam, Josephum, Danielem et alios prophetas, Jesum, Sirach, David, Salomonem, Esther, Judith, Esdra et Machabaeos.
 In Novo autem Testamento auctores hos inducimus: omnes apostolos, Clementem papam, Dionysium Areopagitam, Origenem, Joannem Chrysostomum, Athanasium, Hieronymum, Augustinum, Ambrosium, Gregorium aliosque nonnullos Ecclesiae doctores.
 
 
-[0878D] {#pl.198.0878d}
+[878D] {#pl.198.878d}
 Super historias vero gentilium, habemus etiam: Josephum, Dionem, Strabonem, Orosium. Hegesippum, Suetonium, Solinum, Julium Africanum, qui prima Chronica conscripsit sub Marco Crasso 1 .
 De Chaldaeis quoque habemus Berosum, qui omnia Chaldaeorum scripta defloravit.
 De Aegytiis, inducimus Manethon historiographum et chronographum Aegyptiorum. Habemus etiam ab Aegyptiis, Mochum, Estium 2 , et Hieronymum: Aegyptium, historiographos famosissimos.
 
 
-[0879A] {#pl.198.0879a}
+[879A] {#pl.198.879a}
 Materia igitur totius libri est, universum Vetus et Novum Testamentum, et universi imperatores, reges et regna, quae fuerunt vel sunt ab initio mundi usque ad tempora nostra, quorum omnium notamus originem et finem, nomina, aetates et gesta.
 Sola itaque nomina regnorum, ad majorem evidentiam, in praesenti prooemio duximus subroganda: 3 Babyloniorum regnum, Assyriorum, Indorum, Aegyptiorum, Argivorum, Lacedaemoniorum, Thessalorum, Sicyoniorum, Lydiorum, Amazonum, Macedonum, Hebraeorum, Graecorum, Italorum omnium, Francorum, Theutonum, Lombardorum, Hunnorum, Gothorum, Visigothorum, Ostrogothorum, Anglorum, Britonum, Pannoniorum, Atheniensium, Medorum, Trojanorum, Romanorum, regum et consulum, Sicambrorum, Senonum Gallorum, Saxonum, Suevorum, Siculorum, Cretensium, Scytharum, Avarorum, hoc est Ungarorum priorum. Vinulorum, qui sunt in confiniis Asiae et Europae, super Maeotidas Paludes. Vandalorum, et Sardorum regnum. Item, de Sibyllis vatidicis.
 
 
-[0880B] {#pl.198.0880b}
+[880B] {#pl.198.880b}
 Similiter post omnes reges posuimus etiam historias imperatorum; item omnium pontificum Romanorum gesta et annos, et menses, et dies nominaque eorum, a beato Petro, usque ad venerabilem Urbanum tertium papam, et usque ad dominum imperatorem Fridericum primum et ad filium ejus dominum regem Henricum sextum, feliciter. Amen.
 
 ### GODEFRIDI VITERBIENSIS PANTHEON.
@@ -133,77 +132,77 @@ GODEFRIDI VITERBIENSIS PANTHEON.
 ### PARS DECIMA SEXTA. IMPERIUM TRANSFERTUR AD GRAECOS.
 
 
-[0879] {#pl.198.0879}
+[879] {#pl.198.879}
 PARS DECIMA SEXTA. IMPERIUM TRANSFERTUR AD GRAECOS.
 
 ### De Maxentio imperatore, filio Maximiani.
 De Maxentio imperatore, filio Maximiani.
 
 
-[0879C] {#pl.198.0879c}
+[879C] {#pl.198.879c}
 Milites praetorii, Maxentium, de quo supra diximus, Maximiani imperatoris filium, Romae imperatorem augustum creaverunt. Cujus pater Maximianus, qui jam imperii dignitatem reliquerat, cum audisset Constantinum Gallis imperare, transit in Gallias intendens Constantinum dolo circumvenire, qui a filia sua, uxore Constantini proditus, et a Constantino fugatus, in Massilia est occisus.
 Galerius autem imperator, dum in Christianos per decem annos persecutionem crudeliter exerceret, tandem a Domino castigatus, dissolutis introrsus visceribus, vermes superius eructabat. Desperatus itaque a medicis, poenas illiusmodi, judicio Dei, in ultionem sibi datas esse cognovit. Unde et a persecutione Christianorum jussit cessari. Ipse autem paulo post, cum eodem dolore, vitam finivit.
 
 
-[0880C] {#pl.198.0880c}
+[880C] {#pl.198.880c}
 Interea Maxentius imperator Romae nimiam severitatem in civibus exercebat. Atque, inter alia facinora, uxores senatorum aliorumque nobilium Romanorum violenter ad suam libidinem rapiebat eisque publice abutebatur. Ipsos senatores, objecto eis falso crimine, proscribebat. Magicis artibus utebatur intantum ut praegnantes feminas eviscerari praeciperet et locum infantis in ventre prospiceret. Ibique, factis praecantationibus magicis, futura sibi faciebat praedici. Igitur adversus eumdem sceleratissimum tyrannum Constantinus jam amicus factus Christianorum, cum a Romano populo clam vocaretur et ipse ad hoc praeparasset exercitum, erat anxius atque sollicitus quo modo sine gravi hominum strage Maxentium vinceret. Nocte autem soporatus, signum crucis igneo fulgore nitentis, ad orientem per visionem in coelo conspexit; atque admiratus quid hoc esset, dum causam perquireret, angelos ad se audit loquentes: O Constantine, in hoc vinces! Mane autem facto, vocat ad se milites Christianos, et cognito illud signaculum Christianae fidei fuisse, gavisus est valde super visione, frontem suam signo crucis Christi munivit, seque futurum Christianum promisit, si victoriam obtineret. Orabat autem, ut sine strage Romanorum civium, a Deo victoria praestaretur. In quo etiam Deus eum mirabiliter exaudivit.
 
 
-[0881B] {#pl.198.0881b}
+[881B] {#pl.198.881b}
 Cum enim Maxentius naves juxta pontem Milvium in modum muscipulae, ad decipiendum ignarum militem callide collocasset, Constantino autem jam in praelio apparente, Maxentius de victoria omnino desperasset; cito, quasi spiritu daemoniaco incitatus, urgentibus hostibus ad pontem Milvium fugit, et in ipsa machinamenta navium, quae hostibus praeparaverat, repente prosiliit ibique in Tiberim submersus vitam finivit. Nullus praeter eum ex utroque exercitu legitur in eodem praelio periisse. Cumque Constantino Romae, cum ingenti gaudio pararetur triumphus, jussit non sibi, sed Domino Jesu Christo victoriam recognosci. Crucem autem in curru triumphali praecepit constitui et adorari. Postea Constantinus a Sylvestro est baptizatus. Quod autem de lepra ejus legitur videtur apocryphum, quia in nullis libris authenticis, neque in chronicis reperitur.
 
 
-[0881C] {#pl.198.0881c}
+[881C] {#pl.198.881c}
 Nota quod anni a tempore Petri apostoli, Principis apostolorum, usque ad Sylvestrum papam, sunt ducenti nonaginta novem et duodecim dies. Melchiade autem papa mortuo, successit Sylvester, a quo in basilica Lateranensi baptizatus est Constantinus. Rursus etiam, sicut in multis ac diversis chronicis legimus, sicut etiam Historia tripartita innuere videtur, ab Eusebio Nicomediensi episcopo in villa, quae dicitur Aquilona, rebaptizatus fuisse narratur. Tres quoque filios ejus postea eodem errore legimus deviasse.
 
 
-[0881D] {#pl.198.0881d}
+[881D] {#pl.198.881d}
 Caetera de Maxentio versibus proponuntur. Alia plura de Constantino scribimus, quae praesenti pagina supponuntur.
 Constantinus factus Christianus pacem omnibus Ecclesiis reddidit. In quo facto Licinius augustus, collega ejus, consensit. Ambo itaque imperatores communiter legem faciunt ut Christus qui Urbem a tyrannide Maxentii liberavit, ab omnibus colatur. Item ipsi ambo, Galerio Maximino imperatori, qui tunc Orientem tenebat, super eadem causa scripserunt. Galerius autem in tabulis aeneis prius edictum perpetuum dederat ut Christiani ubique punirentur. Recepto vero amborum edicto imperatorum, consensit; et ne amplius pro fide Christiana aliquis puniretur per omnia loca scripto imperiali praecepit. Reddidit etiam causam, quia Christiani quanto magis puniuntur, tanto plus crescunt. Mandat etiam ad cultum deorum nullus, nisi propria voluntate, cogatur. Post pauca, Galerius Maximinus Licinio augusto, rupto foedere, bellum indicit. Ex qua causa, multis tam urbibus quam provinciis profligatis, tandem venitur ad praelium; ubi cum Galerius exercitum suum fundi conspiceret, turpiter aufugit. Inde reversus ad propria, omnes sacerdotes suos tanquam deceptores interfecit. Postea cum gravissimis morbis a Domino se affligi perciperet et mortem cerneret imminere, sera poenitentia motus, Deum Christianorum confitetur, et pro eo scribit hoc modo:
 
 
-[0882B] {#pl.198.0882b}
+[882B] {#pl.198.882b}
 « Imperator Caesar Galerius Maximus, Germanicus, Sarmaticus, pius, felix, invictus, augustus. Indesinenter curam provincialium nostrorum gerentes, utilitatibus eorum consulentes, quae ad commune et publicum bonum spectant nunquam desinimus providere. Unde cognitum esse omnibus non dubito quod ex decreto augustorum imperatorum Diocletiani et Maximiani parentum nostrorum ab officialibus imperii praedae et direptiones multae sunt factae. Igitur, ut in posterum omnis metus Christianis, et ambiguitas auferatur, hujus nostri edicti lege sancimus ut omnibus hominibus innotescat licere omnibus his qui Christianam sectam religione venerantur, per nostrae indulgentiae largitatem, ut unusquisque, quemadmodum vult et prout animo libet, religioni Christianae solemnitatique deserviat. Sed et domos orationum, id est Dominicas aedes, pro voluntate eorum permittimus. Illud etiam hac lege sancimus, ut si quae domus vel agri vel quaelibet praedia, ex bonis Christianorum ante imperatorum jussionibus ad jus fisci fuerint sociata, si qua comparata etiam ab aliquo sunt vel distracta vel dono donata, haec omnia in antiquum jus Christianorum praecipimus revocari et propriis dominis universa restitui. »
 
 
-[0882C] {#pl.198.0882c}
+[882C] {#pl.198.882c}
 Respice, lector, haec fuit mutatio dexterae Excelsi. Post haec Galerius, propter diversos morbos ac diuturnos, luce oculorum privatus, finem vitae recepit. Licinius autem imperator, collega Constantini, qui prius Christianis sese benignum exhibuit, omnes Christianos a palatio exclusit et persecutionem omnibus intentavit. Contra quem Constantinus exsurgens, vicit eum praeliis diversis, primo in Pannonia, deinde saepius terra marique devictum ad deditionem coegit, tandemque occidit.
 
 ### Hic transfertur imperium a Roma in Byzantium.
 
 
-[0882D] {#pl.198.0882d}
+[882D] {#pl.198.882d}
 Hic transfertur imperium a Roma in Byzantium.
 Igitur Constantino absque socio monarchiam obtinente, Ecclesia diutissime tribulata respirat, plena in omnibus pace recepta. Tunc Constantinus generalissimum fecit edictum, ut per totum mundum Christiana religio teneatur.
 
 
-[0883A] {#pl.198.0883a}
+[883A] {#pl.198.883a}
 Tunc imperator Sylvestro Romano pontifici regalia insignia concessit; et ipse, ut majorem Ecclesiis daret quietem, curiae tumultum amovit seque cum omni pompa sua Byzantium in regionem Graecorum transvexit. Ex qua donatione videtur Romanae Ecclesiae Roma cum Italia et Gallia fuisse a Constantino collata.
 Imperii vero fautores asserunt Constantinum non ita regnum dedisse, sed Romanos pontifices tanquam summi Dei sacerdotes, ob divinam reverentiam in patres elegisse, ut ab eis debeant benedici eorumque apud Deum orationibus adjuvari. Adjiciunt etiam approbationem; quia Constantinus, cum inter filios suos orbem divisisset, uni dederit Orientem, alteri Occidentem et tertio Ptolemaidem cum Babylonia. Quam rem honestus princeps non fecisset, si regna occidentalia, cum quibus et Italia comprehenditur, Ecclesiae contulisset. Theodosio etiam aliisque multis religiosis imperatoribus, Romam cum regnis occidentalibus in sortem venisse ac tenuisse affirmant. Ad haec, imperiales disputatores Evangelia inducunt, ut illud: Reddite quae sunt Caesaris, Caesari, et quae sunt Dei, Deo (Matth. XXII, 21) . Item: Dominus ipse tributum pro se et pro Petro persolvit (Matth. XVII, 23-26) . Paulus etiam dicit: Cui honorem, honorem (Rom. XIII, 7) ; quia omnis potestas a Deo est (Ibid.) . Hoc dicens ipse Paulus tunc non Petrum intellexit in verbo, sed impiissimum Neronem, qui totius orbis tenebat imperium. Introducunt etiam Augustinum dicentem: Quo jure possides villam? Divino aut humano? Divino quia Domini est terra et plenitudo ejus. Si humano? Ergo a regibus. Si dicis: Quid mihi et regi? Respondet: Quid tibi et possessioni?
 
 
-[0883C] {#pl.198.0883c}
+[883C] {#pl.198.883c}
 Ecclesiae autem defensores ita respondent: Christus Ecclesiam suam mundanis possessionibus, quae regalia dicuntur, voluit honorari. Non est credendum quod Deus Ecclesiam suam, quam sanguine suo redemit, cui misit Spiritum sanctum, Paracletum de coelis, aliquo spiritu erroris decipi permisisset, ut ea quae non debuit possideret. Multi enim viri probatae vitae regalia hactenus tenuerunt, qui cum his regnum Dei acquisisse creduntur.
 
 
-[0883D] {#pl.198.0883d}
+[883D] {#pl.198.883d}
 Aliis etiam modis quamplurimis posset probari, quod et Constantinus Ecclesiae regalia juste contulit, et Ecclesia licite suscepit. Si enim quaeritur unde reges haec habeant? respondent: Dei ordinatione et electione populi. Quod si Deus haec tribuendo regibus, injuste non fecit, quanto magis juste fecit Deus ordinando ut a regibus, quibus ipse dedit, ad personam Ecclesiasticam transferrentur? Sicut Deus voluntatem populi ad ordinandum regem sub uno consensu disponit, ita etiam principis voluntatem ad largiendum Ecclesiae regalia provocavit. Cor regis in manu Dei. Omnisque potestas a Deo est. Ergo et Ecclesiae potestas in terris a Deo est. Igitur et Deus regem habere regalia, juste disposuit; et princeps juste dedit Ecclesiae; et Ecclesia licite digneque suscepit.
 
 
-[0884A] {#pl.198.0884a}
+[884A] {#pl.198.884a}
 Ego autem, ut de sensu meo loquar, utrum Deo magis placeat gloria et exaltatio Ecclesiae, quae hoc tempore est, aut humiliatio quae primitus fuerat, confiteor me ignorare. Videtur multis quidem primus ille status sanctior; iste felicior. Assentio autem matri nostrae Romanae Ecclesiae, quae fundata est supra petram, id est Christum; credo quod credit; sentio quod sentit; aestimo possidenda quae possidet. Quod enim Ecclesia nullo errore decipi possit, inde credendum est quia portae inferi non praevalebunt adversus eam. Quod autem fides ejus manet in aeternum, inde credendum est, quia dixit Christus: Ego pro te rogavi, Petre, ut non deficiat fides tua (Luc XXII, 32) . Caetera super his quaestionibus, majoribus nostris solvenda relinquimus. Pauca tamen versifice adhuc de Constantino dicemus.
 
 ### Item de eodem Constantino imperatore, tricesimo quarto ab Augusto.
 
 
-[0884B] {#pl.198.0884b}
+[884B] {#pl.198.884b}
 Item de eodem Constantino imperatore, tricesimo quarto ab Augusto.
 Rex Constantinus, si scribere vera velimus, Verus Christicola fuerat sub tempore primo, Novit et hoc Oriens, occiduusque sinus.
 Annis bis denis, rex cum diademate sedit, Eusebius binis annis tunc papa resedit, Insuper et mensem, ter quoque quinque dies.
 Sub Constantino Sylvester papa notatur, Fertque, quater senis, minus anno, pontificatum, Atque decem menses fert, totidemque dies.
 
 
-[0884C] {#pl.198.0884c}
+[884C] {#pl.198.884c}
 Baptizavit eum Sylvester, idemque fatemur: Arius hunc post haec corrupit, et inde dolemus; Schismate namque suo commaculavit eum.
 Hoc fuit in villa, quam rite vocant Aquilonam, Quando rebaptizans foedaverat ipse coronam, Scripta Tripartita testificantur ita.
 Praesulis Eusebii manibus Nicomediensis. Turpe tulit lavacrum rex, turpia dogmata sensit; Tres quoque filioli sic sapuere sui.
@@ -211,14 +210,14 @@ Rex Constantinus proceres in fraude Latinos, Duxit ab Italia fierique coegit Ach
 Transtulit Imperium Graecis, tribuitque favorem, Dans alienigenis, quem Roma tenebat honorem, Itala destituens, Graecula regna colens.
 
 
-[0884D] {#pl.198.0884d}
+[884D] {#pl.198.884d}
 Cardinis Imperii tunc partibus enumeratis, Terna tribus tribuit regalia climata natis, Tresque tribus jubet his participare datis.
 Occiduos primo, Graecos dedit ille secundo, Ternus habet Babylon, Ptolemaidaque jure rotundo: Taliter instituit quidquid in orbe fuit.
 Ipsis temporibus crux sancta reperta levatur, Helena sancta fuit, cujus studiis veneratur, Ut sit nomen latus 4 crux benedicta caput.
 Cum Constantino Marcus quoque papa resedit, Cui binis annis populus Romanus obedit, Octo sibi menses adde decemque dies.
 
 
-[0885A] {#pl.198.0885a}
+[885A] {#pl.198.885a}
 Inter Sylvestrum Petrumque dies numerando, Colligo tercentos, minus uno circiter annos, Si numerando decem jungo, duosque dies.
 
 ### De tribus filiis Constantini, scilicet Constantio, Constantino et Constante, tricesimi quinti ab Augusto.
@@ -226,26 +225,26 @@ De tribus filiis Constantini, scilicet Constantio, Constantino et Constante, tri
 Anno ab Incarnatione Domini 341 Constantinus, filius Constantini suscipit imperium, cum duobus fratribus suis, Constantio et Constante, tricesimus quintus, ab Augusto. Iste a quodam presbytero, Arii discipulo deceptus, in Arianam haeresim incidit. Arius eodem tempore ab Alexandro episcopo ab urbe Alexandria, propter suum errorem, erat ejectus. Eusebius autem episcopus Nicomediae, qui Ariano veneno erat infectus, imperatori Constantino juniori suadet, ut concilium celebretur, et Ario ibi audientia concedatur. Itaque tam Arius quam Alexander ad concilium in palatium Constantinopolitanum vocantur. Ubi Alexander, tota nocte in oratione persistens, causam Ecclesiae Domino commendabat. Mane facto, Eusebius Arium ad ecclesiam vocat. Qui dum eundo illuc, humanae necessitatis causa, ad secessum declinat, justo Dei judicio, viscera quibus fetidum errorem portabat in locum fetidissimum evisceratus, per inferiorem corporis meatum emisit et mortuus est.
 
 
-[0885B] {#pl.198.0885b}
+[885B] {#pl.198.885b}
 Fautores Arii cum pudore et confusione fugerunt. Attamen rem gestam imperatori celantes, per eunuchos caesaris contra Catholicae fidei doctores insurgunt.
 
 
-[0885C] {#pl.198.0885c}
+[885C] {#pl.198.885c}
 Post paucos dies Alexander moritur. Cui Athanasius est substitutus: qui ferventis ingenii et in negotiis ecclesiasticis vigilantissimus, non solum contra haereticos subtilis, sed etiam contra imperatorem stetit pro Ecclesia fortissimus agonista. Cujus virtutes et labores et fructus qui scire desiderat, legat Historiam Tripartitam.
 Constantinus, dum contra Constantem fratrem suum bellum informat, juxta Alsam fluvium, non longe ab Aquilegia, a ducibus ejus occiditur. Constantius, occiso Constantino, solus Orientem tenuit; Constans autem tenuit Occidentem. Itaque haeretici Ariani metuentes ne forte, si Athanasius adeundi principem acquireret facultatem, ipsum imperatorem catholica fide ac religione imbueret, ipsi ad imperatorem prius accedentes, circumveniunt eum, mentientes Athanasium esse virum sceleratum et flagitiosum, ostendentes ei manum cum brachio cujusdam Arsenii, quam dicebant Athanasium ad exercendam artem necromanticam, instinctu daemonum, a corpore ipsius Arsenii abscidisse. Ad haec jussu Caesaris synodus apud Tyrum congregatur, ubi Athanasio ducto in causa, astitit praedictus Arsenius, habens utramque manum: quo comperto, haereticorum mendacia cognoscuntur et ipsi mirabiliter erubescunt. Nec tamen Constantius imperator, et ipsi haeretici a persecutione Athanasii quiescunt; imo eum ad fratris sui Constantis imperium transire compellunt. Ipse autem ab imperatore Contante satis humane susceptus et honorifice habitus, et in cathedram suam postea potenter remissus est. Mansit autem tunc ibi in Ecclesia Treverorum, cum Maximo ejusdem Ecclesiae episcopo. In quo loco, fidem Catholicam, scilicet Quicunque vult, scripsisse asseritur.
 
 
-[0886A] {#pl.198.0886a}
+[886A] {#pl.198.886a}
 Eo tempore Liberius ab imperatore Constantio in exsilium truditur, et Felix suus diaconus, ei ab haereticis subrogatur. Inter hunc Liberium et Sylvestrum medius sedit papa Julius. Iisdem temporibus Victorinus rhetor et Donatus grammaticus Romae clari habentur. Floruerunt tunc in Ecclesia Dei gloriosi pontifices Paulinus Treverensis, qui Maximo successit, Dionysius Mediolanensis, Eusebius Vercellensis et Hilarius Pictaviensis: qui omnes propter testimonium fidei Catholicae in exsilium tunc missi fuerunt. Ex quibus Hilarius scripturarum suarum variis monumentis Gallicanam Ecclesiam adornavit.
 
 
-[0886B] {#pl.198.0886b}
+[886B] {#pl.198.886b}
 Constans imperator adversus Saporem regem Persarum vario eventu novem praelia gessit. Novissime autem indiscrete congressus, fugit; et postea in oppido Elenau, juxta Hispaniam, dolo principis, nomine Magnentii, occisus est. Idem Magnentius apud Augustodunum invasit imperium. In Illyrico vero milites quemdam Veteranionem senem creant imperatorem. Constantius interea fratrem intendit ulcisci; unde Veteranionem senem primo purpuram deponere compulit. Postmodum etiam cum eo acriter dimicavit. Magnentius autem victus apud Lugdunum seipsum occidit; et frater ejus Decennius, quem ipse in Gallia Caesarem creaverat, laqueo seipsum suspendit. Caetera de tribus filiis Constantini Magni et de Ario pauca versifice ponimus.
 
 ### Item de filiis Constantini versifice narratur.
 
 
-[0886C] {#pl.198.0886c}
+[886C] {#pl.198.886c}
 Item de filiis Constantini versifice narratur.
 Cum Constantino Constans tenet omnia frater, Catholicos qui persequitur tota feritate, Regibus Eusebius Arianista placet.
 Contra Catholicos dum disputat Arius arte, Naturae secreta petens, divertit ab arce, Qua male dum crepitat, viscera pressa crepant.
@@ -253,7 +252,7 @@ Praesul Athanasius et Hilarius, absque ruina, Ordine catholico reparant modo dog
 Constans cum fratre sedet annis bis duodenis, Magna salus cleri tunc Marcus papa resedit, Cujus et Ecclesiis regula dogma dedit.
 
 
-[0886D] {#pl.198.0886d}
+[886D] {#pl.198.886d}
 Hic octo menses et binos perficit annos. Bisque decem vixisse dies praesul venerandus Fertur et in populo mira dedisse suo.
 Papa sedet Julius Constante sedente beatus, Undenis Romae tenet annis pontificatum, Ter ternos menses papa decemque dies.
 Constans cum fratre semper fuit Arianista. Exsilio Julium papam transmisit ob ista. Constans morte perit, papa solutus erit.
@@ -263,49 +262,49 @@ Nunc quoque grammaticae summus Donatus in arte. Hieronymo cum discipulo docet ed
 De Juliano apostata, imperatore tricesimo sexto ab Augusto.
 
 
-[0887A] {#pl.198.0887a}
+[887A] {#pl.198.887a}
 Anno ab Incarnatione Domini trecentesimo sexagesimo quarto, Julianus post Constantium suscepit imperium ab Augusto tricesimus sextus. Constantius eum, dum adhuc viveret, creaverat caesarem; qui prius ab imperatoribus fuerat clericus et lector ordinatus: sed postea a militibus seductus, cingulum militare suscepit.
 Julianus a Constantio caesar creatus, cum de Germanis et Alemanis magnifice triumphasset elatusque de prosperis successibus in quoddam templum intrasset, corona quae ibi pendebat cecidit forte super caput ipsius; quo viso, milites per hoc signum praedicant sibi imperium a diis auguratum. Hoc itaque augurio et priori prosperitate levatus. Julianus, imperii nomen usurpat, ac fidem Christi omnino contemnit.
 
 
-[0887B] {#pl.198.0887b}
+[887B] {#pl.198.887b}
 Constantius interea contra Persas parat exercitum, sed fraude Juliani comperta, Romam ad civile bellum revertitur; sed non pervenit, quoniam in ipsa via diem suum clausit, anno sui imperii vigesimo quarto. Julianus igitur augustus creatus, prima fronte quasi facta praedecessorum suorum arguens, praecepit ab exsiliis episcopos revocari; deinde arte potius quam violentia Ecclesias debilitare intentat. Nam quasi religionis intuitu, dicebat clericos a ludis et a militia, postremo ab omni terrena possessione arcendos, tanquam eos quibus lex evangelica dicit: Nisi quis renuntiaverit omnibus quae possidet non potest meus esse discipulus (Luc. 14, 33) : templa paganorum praecipit aperiri; fastigia imperialia * ut coqui, eunuchi, tonsores et cursus publicos equorum et mularum, tanquam philosophus imperat amputari. Lectionibus nocte vigilando atque scribendo, in die vero in senatu scripta sua recitando operam dabat: unde et philosophos prorsus amplexus, solus post Julium imperator philosophus dicebatur. Scriptis autem suis imperatores et etiam Christianos, admodum lacerabat.
 
 
-[0887C] {#pl.198.0887c}
+[887C] {#pl.198.887c}
 His diebus erant in Ecclesia Dei episcopi religiosi et clarissimi, Miletus Antiochenus, Maris Chalcedonensis, Basilius Caesariensis, Gregorius Nazianzenus. Ex quibus praefatus Maris episcopus Chalcedonensis, dum Julianus Fortunae sacrificaret, restitit ei in faciem: qui philosophica moderantia usus suaviter arguit episcopum, his verbis: Neque Galilaeus tuus te potuit a caecitate curare. Cui sic respondit Maris episcopus: Ego pro caecitate mea gratias ago Deo meo, quia hoc in me propterea factum est, ut te impium apostatam non viderem.
 
 ### Item de Juliano.
 
 
-[0887D] {#pl.198.0887d}
+[887D] {#pl.198.887d}
 Item de Juliano.
 Julianus, secundum Pythagoram, dicebat in se spiritum Alexandri Magni requievisse. Ipse quoque, ad instar Alexandri, totum orbem sibi subjugare pararat. Qua intentione dum cum exercitu ad expugnandam Persidem pergeret, et in eundo Basilio Caesariensi episcopo suaeque Ecclesiae minaretur post peractum bellum Persarum in reversione sua mortem inferre, ipse dum in praelio vertitur, telo de coelo misso penetratur; qui dum telum ab alto contra se venire videret, non corde poenituit, sed obstinatus Christo improperavit, dicens: Vicisti Galilaee, vicisti! Solebat enim Christum semper Galilaeum vel Nazaraeum vocare.
 
 
-[0888A] {#pl.198.0888a}
+[888A] {#pl.198.888a}
 Legitur autem in Vita sancti Basilii quod Deus sanctum Mercurium, cujus arma tunc in ecclesia Caesariensi pro memoria ejus pendebant, in praelium ad occidendum Julianum misisset. Nam et ipsa arma, in illa die in ecclesia requisita, ibi non erant; die vero sequenti, in ecclesia more solito sunt inventa, sanguine humano conspersa et tanquam de praelio nuper reversa. Quae omnia inferius versifice posuimus, ut in eis lector magis delectaretur. Verumtamen quia Porphyrius et Calixtus aliique ipsius Juliani fautores sapientiam, pietatem atque philosophiam ejus praedicant et commendant, et iniquitates ejus silentio praetereunt, nos, qui veritatem sine adulatione vel odio prosequimur, de Juliani flagitiis, subscripta ejus opera nefanda narramus.
 
 
-[0888B] {#pl.198.0888b}
+[888B] {#pl.198.888b}
 Post mortem Juliani, simulacra, magica arte instituta et inventa, Socrates in Tripartita Historia narrat, haec dicens: Cumque mortuus fuisset Julianus, et impio pius imperator successisset, ingredientes principes in templum, viderunt mulierem per capillos suspensam, extensas manus habentem. Cujus uterum aperuerat Julianus, ut in hepate ipsius mulieris inspiceret si de Persis posset victoriam adipisci. Hoc nefas inventum est in loco qui dicitur Carris. In Antiochia vero, plurimas arcas aiunt in palatio fuisse repertas, humanis capitibus plenas, et in puteis multorum submersa corpora virorum, unde et in Antiochia tam Christianos quam paganos in theatris et plateis de morte Juliani sceleratissimi mirabili tripudio praefatus scriptor asserit exsultasse. Jovianus tamen corpus Juliani in Tharso Ciliciae honorifice sepelivit. Quod corpus, sicut in Vita Sancti Fabiani legitur, rex Persarum, Sapor nomine, jusserat excoriari et de ipso corio, colore coccineo colorato, cathedram sibi ad opprobrium Romanorum parari. Caetera de Juliano versus insinuabunt.
 
 ### Item de eodem Juliano imperatore versifice demonstratur.
 
 
-[0888C] {#pl.198.0888c}
+[888C] {#pl.198.888c}
 Item de eodem Juliano imperatore versifice demonstratur.
 Clericus imperium suscepit apostata Romae, Cui Julianus erat baptismatis ordine nomen, Ille scelus patriae pravus ubique fovet.
 
 
-[0888D] {#pl.198.0888d}
+[888D] {#pl.198.888d}
 Ipse Hierosolymis jam templa jubet reparari, Jussit Hebraeorum populos hinc inde vocari. Lege facit Mosis sanguine thura dari.
 Sic odio Christi, templum jubet ordine sisti, Cumque parant templum prisca statione magistri, Illico Judaeis obviat ira Dei.
 Templa tremunt, pavimenta ruunt et tigna sub illis Ignibus e coelis pereunt exusta favillis, Exsiliunt lapides, area sola manet,
 Igneus extemplo globus est emissus in illos, Incendens homines, vestes, caput atque capillos, Astantesque viri jure cremantur ibi.
 
 
-[0889A] {#pl.198.0889a}
+[889A] {#pl.198.889a}
 Haec ne fortuitu mala provenisse putentur, Signa crucis confixa sibi gestare videntur, Gestant Judaei corpore signa Dei.
 
 ### Julianus apostata divino telo necatur.
@@ -318,7 +317,7 @@ Noverat ipse sibi bellum campestre parari, Ad quod dum properat fertur plerumque
 « Ibo reversurus, dixit, satagamque redire, Basilium tunc pontificem mandabo perire, Et populum pariter me remeante die. »
 
 
-[0889B] {#pl.198.0889b}
+[889B] {#pl.198.889b}
 Territus antistes populum vocat, atque precatur. Sancta Dei Genitrix patriam sibi quo tueatur, Audit et in coelis verba sonare Dei.
 Dixit enim Christus: « Julianum perdite regem; » Prorsus enim sanctam satagens disperdere legem, Imperat ut populi dogmata sancta negent.
 « Mittite Mercurium secum pugnare duello; Quippe minatus erat, si posset vincere bello, Perdere tunc populum, Basiliumque meum. »
@@ -326,7 +325,7 @@ Ensis in ecclesia clypeusque manere solebat, Quo bene Mercurius vivens sua bella
 Haec quia sic desunt, potuit cognoscere praesul, Vindice Mercurio, regem fore corpore laesum, Sicut et audierat voce tonante Jesu.
 
 
-[0889C] {#pl.198.0889c}
+[889C] {#pl.198.889c}
 Interea quidam vir de certamine venit: Hic ait: « Advenit miles de culmine coeli, Mercurius, regi vulnera letha dedit. »
 Arma per Ecclesiam populus dum bellica quaerit, Sanguine regali poterant conspersa videri, Quae medio cleri nemo videbat heri.
 Sic per Mercurium Deus interimit Julianum, In sanctos Domini furiantem more ferarum, Sicut et in scriptis gesta priora canunt.
@@ -336,7 +335,7 @@ Julianus imperator cruorem suum spargit contra coelum, Christo palmam praebens v
 Fluxit et a latere validus de vulnere torrens, Quem manibus caesar spargebat in aera longe, Attonitusque magis, dum moreretur, ait:
 
 
-[0889D] {#pl.198.0889d}
+[889D] {#pl.198.889d}
 « O Nazarene, vicisti, magne, minorem. Ecce triumphanti proprium tibi reddo cruorem. » Sic miser interiit, tartara regna fovens.
 
 ### Item de Juliano, quomodo rex Persarum fecit eum excoriari, sicut legitur in Vita sancti Fabiani.
@@ -346,7 +345,7 @@ Regis Romani caesum corpus Juliani, Persarum rex more boum jubet excoriari, Cumq
 Sit species corii, rubeo vicina colori, Indeque sit cathedra conformis, et apta decori, Unde dolens poterit Roma dolore mori. »
 
 
-[0890A] {#pl.198.0890a}
+[890A] {#pl.198.890a}
 Post annos binos Juliani vita recedit, Damasus Hispanus tunc Romae papa resedit, Annos bis septem qui sibi fine dedit.
 Hisque duos menses superadde diesque decenos, In quibus haereticos detestatur Manichaeos, Post quoque Siricius papa repressit eos.
 Annis quindenis idem quoque papa resedit, Mensibus undenis Manichaea volumina caedit, Quos et ab ecclesiis depulit ipse suis.
@@ -356,12 +355,12 @@ De Joviano imperatore, tricesimo septimo ab Augusto.
 Anno ab Incarnatione Domini trecentesimo sexagesimo sexto, Juliano mortuo et milite posito in summo discrimine, Jovianus natione Pannonius, vir Christianissimus, votis omnium petitur ad imperium. Qui dum se Christianum esse et ob hoc gentibus diceret se imperare non posse, ipsi se pro ejus amore Christianos esse firmabant.
 
 
-[0890B] {#pl.198.0890b}
+[890B] {#pl.198.890b}
 Jovianus itaque tricesimus septimus ab Augusto imperator creatur. Iste propter pericula Romani exercitus foedus cum Sapore rege Persarum, Romanis quidem inglorium, sed tempori instanti perutile composuit. Ubi tradito quodam oppido, cum superiori parte Mesopotamiae, milites caute redeunt; deinde princeps catholicus, episcopos a Constantio in exsilium missos revocavit, templa idolorum claudi praecepit eorumque sacerdotes fugavit.
 Post haec Athanasium episcopum, ut eum Catholica fide imbueret scripto rogavit. Qui, sub sigillo et consensu omnium episcoporum Aegypti, scripsit et misit ei fidem Nicaenii concilii: id est, Credo in unum Deum, Patrem omnipotentem, Creatorem, etc. Has litteras imperator gratanter suscepit et fidem Catholicam edictis imperialibus roboravit; et ut omnes qui sacras virgines raperent, aut violarent, aut qui eas impudice aspicerent capite punirentur mandavit. Postea eum in Antiochia Athanasius vidit et de fide Catholica plenius informavit.
 
 
-[0890C] {#pl.198.0890c}
+[890C] {#pl.198.890c}
 Imperator autem in domo nuper calce delinita, cum essent prunae appositae, nocte suffocatus est, aetatis suae anno tricesimo tertio, imperii sui mense octavo.
 Caetera versifice gesta referre placet.
 
@@ -369,7 +368,7 @@ Caetera versifice gesta referre placet.
 De eodem Joviano imperatore, versifice subinfertur.
 
 
-[0890D] {#pl.198.0890d}
+[890D] {#pl.198.890d}
 Gloria Romulei solii fit nunc Joviani, Mente Deum coluit, nec culmine regnat mani, Sicut et his titulis fistula nostra canit.
 Dum rogat hunc populus Romanum sumere sceptrum, « Cultor, ait, Christi sum, vobis prorsus ineptus, Christum credo Deum, vos reprobatis eum. »
 Coetus ait: « Cupimus propter te credere Christo, Quem dudum reprobasse pudet pro rege sinistro; Idola despicimus; te duce praesto sumus.
@@ -377,7 +376,7 @@ Te decet imperium, ubi nos diadema paramus, Nos etiam jam Christicolae te rege n
 Vita fit ipsius duodenis utilis annis, Congrua Christicolis, multumque nociva tyrannis, Tunc quoque Siricii praesulis hora fuit.
 
 
-[0891A] {#pl.198.0891a}
+[891A] {#pl.198.891a}
 Annis Siricius ter quinque sedere notatur, Mensibus undenis plus temporis annumeratur, Insuper et vitae ter dedit octo dies.
 
 ### De Phoca caesare, tricesimo octavo ab Augusto.
@@ -390,19 +389,19 @@ Atque duos menses viginti quinque diebus, Tertius est Zozimus sub Phoca caesare 
 De Valentiniano imperatore, tricesimo nono ab Augusto.
 
 
-[0891B] {#pl.198.0891b}
+[891B] {#pl.198.891b}
 Anno ab Incarnatione Domini trecentesimo sexagesimo septimo, Valentinianus cum fratre Valente, natione Pannonius, stirpe mediocri oriundus, animi vero et corporis magnitudine commendabilis, et moribus urbanus, ab Augusto tricesimus nonus, consensu militum in Nicaea sumpsit imperium. Iste, dum Julianus augustus templum ingrediens Fortunae sacrificaret, ministrum sacrificii pugno percussit; propterea Julianus, cui talia displicebant, eum a militiae dignitate removit. Deus autem justus Judex, qui dixit: Centuplum accipies, pro militia ei reddidit imperium.
 Valentinianus Valentem fratrem suum elegit ad imperium. Anno imperii sui quarto, Gratianum filium suum fecit imperatorem.
 
 
-[0891C] {#pl.198.0891c}
+[891C] {#pl.198.891c}
 Eodem tempore apud Atrebatas, vera lana cum pluviis mista visa est e nubibus descendisse. Valentinianus Auxentio Mediolanensi defuncto, convocata episcoporum synodo, suadet alium ordinari, ubi Ambrosius praesens, adhuc catechumenus, ab omnibus postulatur. Unde imperator, eum baptismi gratiam primitus consecutum, praecipit presbyterum ordinari. Interea imperator Valens, cum primitus Catholicus esset, suasu Eudoxii episcopi Constantinopolitani, et ab uxore propria seductus, incidit in haeresim Arianam, et ad hoc jurejurando se alligavit atque a praefato episcopo Ariano est iterum baptizatus.
 Eo tempore Valentinianus fortissimam gentem Saxonum, Francorum terminos invadentem, bello repressit. Ipse autem imperii sui anno undecimo, apud Brictionem oppidum, diem obiit. Caetera de Valentiano versus habent.
 
 ### Item de Valentiniano versibus enarratur.
 
 
-[0891D] {#pl.198.0891d}
+[891D] {#pl.198.891d}
 Item de Valentiniano versibus enarratur.
 Imperat ecce Valens cum fratre Valentiniano, Gothorum socii fiunt sub dogmate vano, Arianista suis caesar uterque fuit.
 Hos mala Gothorum lex, legibus auxit eorum, Istria rura colunt, maculant diadema decorum, Exspoliant patriam, diripiuntque forum.
@@ -410,7 +409,7 @@ Annis undenis vixisse Valentinianum Scribimus et fratris annos quasi quinque not
 Nunc Coelestinus ter ternis praesidet annis, Adjicitur mensis, bis quinque dies numerandi, De quibus in serie demitur una dies.
 
 
-[0892A] {#pl.198.0892a}
+[892A] {#pl.198.892a}
 His quoque temporibus stat Xistus papa secundus, Annis ter denis viget ejus dogmate mundus, Plusque decem residet praesul et octo dies
 
 ### De Valente imperatore, quadragesimo ab Augusto.
@@ -419,26 +418,26 @@ Anno ab Incarnat. Domini 373, Valens, quadragesimus ab Augusto, Orientis rexit i
 Valens per artem necromanticam perscrutatur quis post eum sit regnaturus, arte daemoniaca sunt ei litterae istae quatuor demonstratae. th. e. d. a. Ipse autem ab illo die, omnes quos istas litteras in capite nominis potuit reperire, praecepit occidi. Unde factum est ut Theodosius comes, pater Theodosii, qui postea imperium tenuit, ab eo praeciperetur occidi. Qui prius baptismi gratiam apud Carthaginem consecutus, percussori sponte jugulum praebuit. Interea Gratianus imperator Catholicus apud Argentarium Galliae oppidum, cum pauco Romanorum detrimento, triginta millia Alemanorum bello prostravit.
 
 
-[0892B] {#pl.198.0892b}
+[892B] {#pl.198.892b}
 Eo tempore controversia oritur in regno Gothorum, inter Phridigernum et Athalaricum. Phridigernus cum esset debilior, ab imperatore Valente auxilio impetrato, Athalaricum in fugam convertit. Unde Phridigernus, amore Valentis imperatoris cum gente sua fidem Arianam suscepit.
 
 ### Gothicae litterae hoc tempore fuerunt inventae.
 
 
-[0892C] {#pl.198.0892c}
+[892C] {#pl.198.892c}
 Gothicae litterae hoc tempore fuerunt inventae.
 Eo tempore Gulfias [Ulphilas] Gothorum episcopus, litteras Gothicas adinvenit et per eas in suum idioma Litteras divinas convertit. Non multo post, tempore Gothorum elapso, gens terribilis Hunnorum advenit, quae gens, secundum scripta Jornandis, ipsorum interpretis et actoris, ex incubis et meretricibus est procreata, infra Maeotidas Paludes, quae sunt in confiniis Asiae et Europae. Haec gens, conductu unius cervae transmeantis, transivit inaccessibiles prius illas paludes. Ubi usque adeo gentem Gothorum perterruit, ut rex Gothorum Hermanaricus, qui multas jam gentes devicerat, timore Hunnorum seipsum interfecisset, anno aetatis suae 110. Gothi post mortem regis sui Hermanarici, animo fracti, a Valente imperatore petunt habitationes, quas imperator eis largitur in Thracia; ubi Gothi a quodam duce ad convivium dolo invitati, cum ipsi priusquam venirent dolum praesensissent, eos omnes qui eos invitaverant morte consternunt et, tota ipsa regione igne ferroque destructa, diffunduntur ubique. Contra quos Valens procinctum parans, ab Antiochia movens, poenitentia ductus, episcopos catholicos praecepit ab exsilio revocari. Pugna in Thracia inter Gothos et Romanos conseritur. Ubi dum Romanus fugit exercitus, imperator Valens, sagitta sauciatus, in cujusdam parvissimae villulae casam fugit, ut latens vitam reservet. Quem insequentes Gothi, simul cum casa, igne consumunt, anno imperii sui decimo quinto; post mortem vero fratris sui anno quarto, Mortuo Valente, Gratianus qui cum eo regnabat, cum fratre suo Valentiniano juniore tenet imperium.
 
 ### De Gratiano imperatore, quadragesimo primo ab Augusto.
 
 
-[0893A] {#pl.198.0893a}
+[893A] {#pl.198.893a}
 De Gratiano imperatore, quadragesimo primo ab Augusto.
 Caesar Romanus diadema tenet Gratianus, Tunc erat Ambrosius sub Christi dogmate clarus, Martini Turonis exstitit ampla salus.
 Qui cupit Ambrosii per dogmata sanctificari, Qui sibi Martini miracula vult numerari, Non ego sufficio, viderit ille magis.
 
 
-[0893B] {#pl.198.0893b}
+[893B] {#pl.198.893b}
 Anni bis ternis vixit caesar Gratianus, Tunc Pontianum papam vixisse notamus, Hunc annis quinque menseque, stare patet.
 
 ### De Theodosio imperatore, quadragesimo secundo ab Augusto.
@@ -446,27 +445,27 @@ De Theodosio imperatore, quadragesimo secundo ab Augusto.
 Anno ab Incarnat. Domini 383. Gratianus (est autem Gratianus ab Augusto quadragesimus secundus) volens reipublicae suo tempore subvenire, Theodosium, natione Hispanum, virum fortem et religiosum, purpura induit, et imperatorem Orientis creavit. Theodosius tam virtute quam prudentia gentem Gothorum devicit; et Athalaricum regem Gothorum Constantinopolim ad se vocavit. Ibi tunc Athalaricus obiit. Gens autem Gothorum, visa mansuetudine principis, voluntarie seipsam imperio Romano supposuit. Theodosius Arcadium filium suum socium imperii elegit.
 
 
-[0893C] {#pl.198.0893c}
+[893C] {#pl.198.893c}
 Gratianus a Maximo in Britannia imperium usurpante, occiditur; et frater ejus Valentinianus ab Italia fugatur, qui ad Theodosium veniens, benigne receptus est.
 Anno ab Incarnatione Domini trecentesimo octogesimo octavo, Gratiano interfecto, Theodosius quadragesimus primus ab Augusto imperium Romanum solus obtinuit.
 Erant tunc in Ecclesia Dei viri sanctissimi, Martinus Turonensis episcopus, Ambrosius Mediolanensis, Severinus Coloniensis episcopus, Hieronymus presbyter, Augustinus catechumenus, a beato Ambrosio tunc baptizatus.
 
 
-[0893D] {#pl.198.0893d}
+[893D] {#pl.198.893d}
 Theodosius contra praedictum Maximum tyrannum movens exercitum, in partibus Aquilegiensium occidit eum. Deinde cum filio suo Honorio parvulo, Romam venit, ibique rempublicam ordinavit Valentiniano regnum Occidentis reliquit. Ipse autem Constantinopolim remeavit.
 Porro Valentinianus, dum in Galliam revertitur, fraude cujusdam Arbogasti et Eugenii (ut quidam asserunt), laqueo est suspensus. Eugenius ab Arbogasto imperator ibi creatur. Quidam dicunt, Valentinianum prae nimio dolore hoc genus mortis sibimet intulisse. Morte Valentiniani comperta, Theodosius in Eugenium tyrannum parat exercitum. Tunc etiam scripsit in Aegyptum ad Joannem monachum, Eutropium eunuchum, et eventum rei a viro ipso sanctissimo requisivit. Cui vir beatissimus, plenam victoriam promisit. Theodosius, confisus in Deo, pergit, et Gothos contra tyrannos ante se praemittit. Quorum decem millia ab Arbogasto interimuntur: procedit imperator, et cum in Alpibus hostibus occurrisset, ibique Arbogastus in eminentiori loco positus, ut meliorem pugnandi opportunitatem videretur habere, Theodosius tota nocte prostratus in precibus, mane in Domino confisus, congreditur et gloriose triumphat. Ibi Eugenius captus occiditur. Arbogastus interfecit seipsum. Theodosius autem rebus omnibus bene dispositis, anno undecimo post mortem Valentiniani, apud Mediolanum vitam finiens, in Domino requievit. Caetera de Theodosio versibus explicamus.
 
 ### Item de eodem Theodosio imperatore, versifice narratur.
 
 
-[0894B] {#pl.198.0894b}
+[894B] {#pl.198.894b}
 Item de eodem Theodosio imperatore, versifice narratur.
 Fulget Theodosius diademate post Gratianum, Concilium reficit Constantinopolitanum, Arius insanus spernitur ore, manu. Fanaque templa ruunt nunc prorsus, et idola cessant, Aria scriptura perit, igne manuque repressa, Dogmata Catholica caesaris aula parat. Vixit Theodosius annis quasi bis duodenis, Atque duos ultra Lucius tunc papa resedit, Tres annos vivit, mensibus octo sibi; Insuper adde decem pro ratione dies. Constantinopoli fertur caput esse Joannis, Scriptaque Hieronymi, quae multis contulit annis, Bethlehemita domus misit in omne solum.
 
 ### Item de Theodosio et Arcadio imperatoribus.
 
 
-[0894C] {#pl.198.0894c}
+[894C] {#pl.198.894c}
 Item de Theodosio et Arcadio imperatoribus.
 Arcadius cum Theodosio diademate fulget, Ecclesiae nunc Catholicae censura resurget, Ordo bonus cleri nunc caput orbis erit.
 Scribitur Arcadius annis quater octo sedere, Cornelius papa tres annos fertur habere, Insuper adde decem de ratione dies.
@@ -476,14 +475,14 @@ Fama Joannis tunc claruit anachoretae, Ut foret audita defunctis reddere vitam, 
 De Arcadio et Honorio fratribus, imperatoribus, simul regnantibus, quasi quadragesimus tertius ab Augusto.
 
 
-[0894D] {#pl.198.0894d}
+[894D] {#pl.198.894d}
 Anno ab Incarnatione Domini 390, Honorius Occidentis, et frater ejus Arcadius Orientis, post mortem patris sui Theodosii sortiuntur imperium, ab Augusto quadragesimo tertio loco; adhuc Damaso papa Romae, Theophilo in Alexandria, Joanne Hierosolymis, Flaviano Antiochiae, et Nectario Constantinopoli praesidentibus.
 His diebus quidam monachus, nomine Dirimachus, ab Oriente Romam veniens, dum ludum gladiatorum tanquam insaniam sedare voluisset, a circumstantibus est lapidibus obrutus et necatus. Quo comperto, Honorius imperator eum inter beatos martyres censuit computari; et pro eadem causa, ludum gladiorum, ne amplius sic heret, interdixit.
 
 ### De Joanne Chrysostomo.
 
 
-[0895A] {#pl.198.0895a}
+[895A] {#pl.198.895a}
 De Joanne Chrysostomo.
 Eo tempore Joannes Chrysostomus, qui interpretatur os aureum, apud Constantinopolim episcopus est ordinatus. Temporibus Honorii et Arcadii, viri sanctissimi Martinus et Ambrosius de hoc saeculo migraverunt.
 Gothi, cum ab imperatoribus munera quae tempore Theodosii accipere consueverant, habere non possent, consilio Ruffini patricii, discedunt a curia, et regem sibi creant. Ruffinus postmodum detectus, propter commissum dolum, ante portas urbis Constantinopolis decollatur: caput ejus cum manu et brachio ejus dextro, ad improperium et ludibrium per omnes vicos urbis circumfertur. Arcadius vir mitis et quietus, anno decimo quarto post obitum patris sui Theodosii, vitam finivit, et imperium Orientis filio suo octenni Theodosio reliquit, Anthemio praefecto tunc ipsum puerum regente. Ipse etiam Anthemius muro fortissimo regalem cinxerat urbem. Caetera de Honorio et Arcadio versus habent.
@@ -491,33 +490,33 @@ Gothi, cum ab imperatoribus munera quae tempore Theodosii accipere consueverant,
 ### Item de Arcadio, et Honorio imperatoribus versifice narratur.
 
 
-[0895B] {#pl.198.0895b}
+[895B] {#pl.198.895b}
 Item de Arcadio, et Honorio imperatoribus versifice narratur.
 Caesar Honorius imperat omnibus Arcadiusque, Magnus in Epiro legitur tunc signa dedisse Praesul Donatus, forma beata Patrum, Namque sputo datur ille suo superasse draconem, Exspuit in faciem serpentis, ea statione, Ut sibi nec virus, nec modo vita foret. Ponderis in carne serpens datur hic habuisse, Quod satis octo boum juga ducere non potuissent, Tunc Augustini dogmatis hora fuit. Nunc veniunt Hunni, Gothi, veniunt et Alani, Vae fuit Hispanis, Gallia pressa cadit. Tempore quindenis tunc vixit Honorius annis, Simplicius papa totidem tunc vixerat annis, Addeque plus septem de ratione dies.
 
 ### Honorius, defuncto Arcadio, imperat solus, quadragesimus quartus ab Augusto.
 
 
-[0895C] {#pl.198.0895c}
+[895C] {#pl.198.895c}
 Honorius, defuncto Arcadio, imperat solus, quadragesimus quartus ab Augusto.
 Anno ab Incarnatione Domini 412, defuncto Arcadio, Honorius ab Augusto quadragesimus quartus tenet imperium Occidentis. Gothi cum rege suo Alarico, dum Honorius esset Ravennae, per Dalmatiam et Venetiam digressi, in confinio Aemiliae castrametantur; terram ad inhabitandum superbe ad imperatores poscentes. Addunt etiam, quia si gratis habere non possent, ipsi ultro tollerent. Imperator accepto consilio, terram circa fines Hispaniae, quae tunc imperio erat rebellis, tradidit eis. Ad quam possidendam dum Gothi proficiscuntur, Stilicus patricius, socius Honorii, eos fraudulenter insequitur, praelioque cum eis commisso, militem perdit: ipseque aufugit.
 
 
-[0895D] {#pl.198.0895d}
+[895D] {#pl.198.895d}
 Hac de causa Gothi ad iram permoti, ad Aemiliam unde venerant, subito revertuntur; totaque ipsa provincia igne ferroque vastata, ad urbem Romam procedunt; quam etiam trepidantem irrumpunt, datisque praeceptis, ne ecclesiae violentur, aliquantis Urbis partibus concrematis, praedam mirabilem tollunt. Interea papa Innocentius, ne poenas ipsius Urbis aspiceret, tanquam Lot justus remotus a Sodomis, Ravennae morabatur.
 
 
-[0896A] {#pl.198.0896a}
+[896A] {#pl.198.896a}
 His diebus pagani improperabant Christianis, dicentes: Romam temporibus paganorum crevisse, Christianorum autem tempore decrevisse, eique propter Christianitatem insolita pericula imminere. Ob quam causam, beatus Augustinus tunc composuit librum De civitate Dei. Orosius tunc historias suas texuit. Hieronymus ecclesiasticam historiam ab Eusebio episcopo Caesariensi compositam transtulit.
 Haec autem tam terribilis irruptio Urbis facta est per Alaricum regem Gothorum, anno ab Urbe condita, millesimo centesimo sexagesimo quarto; anno autem ab Incarnatione Domini quadringentesimo decimo quinto. In eadem praeda Wandalorum, soror Honorii, Placidia, capta est, quam Ataulphus postea est in matrimonium sortitus.
 
 
-[0896B] {#pl.198.0896b}
+[896B] {#pl.198.896b}
 Interea quidam princeps Constantinus imperium Galliarum invadens, Constantem filium suum, monachum, caesarem fecit. Sed paulo post, pater apud Arelatum, filius vero apud Viennam, regno vitaque privantur.
 Gothi autem Romanorum victoria glorificati, per Campaniam, Apuliam et Siciliam, in Africam ire proponunt. Cumque in confinio Brictiorum incaute sese mari committunt, multos ex sociis perdiderunt. Rex Alaricus eorum, tunc ultimum diem clausit; quem Gothi intantum luxerunt, ut amnem nomine Barentum, juxta civitatem Cosentiam, de alveo derivarent; ipsoque rege Alarico cum multis militum copiis ibi sepulto, omnes captivos, qui hujus facti conscii erant, occiderent, et postea amnem ad suum alveum revocarent. Gothi propter mortem Athalarici redire proponunt, atque Ataulphum regem sibi creantes, Romam redeunt, ibique ea quae reliquerant, depopulantur. Ataulphus vero rex Gothorum, amore uxoris suae Placidiae, quae erat soror Honorii imperatoris, a finibus Romanorum discedit, et in Gallia prope civitatem Narbonensem, ubi hodie villa Sancti Aegidii dicitur, in loco qui usque hodie palatium Gothorum vocatur, consedit, supra Rhodanum fluvium; a quo loco per Constantium comitem postea pulsus, in finibus Hispaniae cum Gothis resedit.
 
 
-[0896D] {#pl.198.0896d}
+[896D] {#pl.198.896d}
 His diebus sub Innocentio papa, corpora sanctorum Stephani protomartyris, et aliorum sanctorum revelata sunt Luciano presbytero, sub Joanne episcopo Hierosolymitano. Non multo post tempore, sub Bonifacio, qui Zozimo successori Innocentii fuerat substitutus, Hieronymus presbyter obiit, anno aetatis suae XCI in Bethlehem. Defuncto papa Bonifacio, Coelestinus sedit in Urbe. Hucusque Orosius Chronica sua perduxit.
 Honorius imperator tricesimo primo imperii sui anno (quorum annorum. duos cum patre, tredecim cum fratre, reliquos cum filio fratris sui regnaverat) Romae obiit.
 
@@ -525,7 +524,7 @@ Honorius imperator tricesimo primo imperii sui anno (quorum annorum. duos cum pa
 De Honorio et Theodosio imperatoribus, versifice.
 
 
-[0897A] {#pl.198.0897a}
+[897A] {#pl.198.897a}
 Rursus Honorius et Theodosius imperat aula, Gothica pessima gens rapit omnia flumine Sauna, Wandalus Hispanos opprimit ense malo.
 Occupat, et captam violat gens Gothica Romam, Destruit ecclesias, torpescit in Urbe corona, Omnia diripiunt quae valuere bona.
 Rex triginta tribus Theodosius imperat annis, Tunc non pervixit praesul Sisinnius annum, Praestat parva decem vita duosque dies.
@@ -535,31 +534,31 @@ Item de Theodosio juniore imperatore, quadragesimo quinto ab Augusto.
 Anno ab Incarnat. Domini 426, Theodosius junior, quadragesimus quintus ab Augusto, patruo mortuo solus habet imperium. Hujus virtutes in Tripartita Historia, omnibus suis praedecessoribus praeferuntur. Inter quas et haec commemoratur, quod, ad instar Alexandri Magni, dum in exercitu fervore solis, et pulveris, atque itineris nimietate fatigatus, nimia siti laboraret, poculum aquae jucundissimum sibi oblatum, ne ipse prae aliis solus haberet potandi refectionem, bibere recusavit.
 
 
-[0897B] {#pl.198.0897b}
+[897B] {#pl.198.897b}
 Tempore istius floruerunt Joannes Cassianus eremita, qui collationes, id est Vitas Patrum conscripsit. Et sanctus Germanus Altisiodorensis episcopus.
 Hucusque Theodoricus episcopus, et Socrates, et Sozomenus viri disertissimi, historias produxerunt; quae postmodum in unum volumen redactae, et a Cassiodoro senatore, per Epiphanium Scholasticum, a Graeco in Latinum translatae, a tribus memoratis auctoribus Tripartitae Historiae sunt nominatae.
 
 
-[0897C] {#pl.198.0897c}
+[897C] {#pl.198.897c}
 Tempore istius imperatoris Theodosii junioris, Wisogothi, id est Australes Gothi, habitabant in Galliis. Ostrogothi vero, id est Occidentales Gothi, ex quibus Avares, id est Ungari, Pannonii et Longobardi descenderunt, transeunt Danubium. Ostrogothi prius in Pannonia fuerunt commorati, postea in Thracia per XLVIII annos habitaverunt; deinde ad Occidentem venerunt.
 Wandali autem sociatis sibi Germanis, cum duce Modigisilo, Hispanias occupaverunt.
 Eo tempore Bonifacius comitatum Africae ab imperatore accepit; qui in Hispaniam transiens, Wandalis totam Africam subjecit; qui in universam terram vastantes, urbem Hipponensem, cui tunc praeerat beatus Augustinus, obsidione praecingunt. Beatus autem Augustinus, ne urbis suae videret excidium, migravit ad Dominum, aetatis suae anno septuagesimo sexto. Romani autem tradentes Wandalis tertiam partem Africae, pacem cum eis fecerunt. Rex autem Wandalorum Gensericus Arianus, Christianos affligens, episcopos in exsilium misit; et invadens Carthaginem, multis divitiis et ornamentis ecclesiasticis spoliavit.
 
 
-[0897D] {#pl.198.0897d}
+[897D] {#pl.198.897d}
 Anno imperii Theodosii junioris tricesimo, terraemotus horribilis Constantinopoli fuit; propter quem ibi divinae commutationis cantatum est primitus:Ἅγιος ὁ Θεὸς ἰσχυρὸς, ἀθάνατος, ἐλέησον ἡμᾶς : Hoc est, sanctus Deus, sanctus, fortis, sanctus, immortalis, miserere nobis. Hoc canticum dum a toto populo, cum Proculo suo episcopo caneretur, illico terraemotus cessavit: unde ab imperatore, et sorore ejus Pulcheria, tunc praeceptum est promulgatum, ut hoc canticum per totum orbem de caetero caneretur.
 
 ### De Attila, et ejus origine.
 
 
-[0898A] {#pl.198.0898a}
+[898A] {#pl.198.898a}
 De Attila, et ejus origine.
 His diebus Attila Hunnorum rex, occiso fratre suo Bleda, Thraciam et Illyricum coepit vastare. Cui Theodosius, datis septem millibus libris, promissis etiam singulis annis mille libris, a suis finibus exire persuasit: ipse vero Theodosius, paulo post apud Constantinopolim diem suum finivit, XLI imperii sui anno; anno autem post mortem patrui sui vigesimo sexto. Caetera de Theodosio isto versus narrabit, et alia sibi contemporanea.
 
 ### De eodem Theodosio imperatore, versifice narratur.
 
 
-[0898B] {#pl.198.0898b}
+[898B] {#pl.198.898b}
 De eodem Theodosio imperatore, versifice narratur.
 Theodosio solo regnum retinente minore, Transit ab Hispanis gens Vandala plena furore, Africa conteritur, totaque capta dolet.
 Catholicus fuerat populus qui dicitur Afer, Afrorumque fidem subvertit Vandalus acer, Unde fides Christi pauca remansit ibi.
@@ -570,7 +569,7 @@ Sub specie Mosi loquitur nunc daemon Hebraeis, Devote qui suscipitur satis a Pha
 Insula Creta fuit, cui praedicat ille futura, Omnia quae narrat, promittit eis valitura, Spondet eis patriam conciliare suam.
 
 
-[0898C] {#pl.198.0898c}
+[898C] {#pl.198.898c}
 Per mare transite, sicco pede (dixit) abite. Atque Hierosolymam, me praeveniente, redite. Omnia quae scribi vultis, habetis ibi.
 Cumque per aequoreos fluctus conducit Hebraeos, Turba simul sequitur, spes magna fovet Pharisaeos Impetus aequoreus quam cito claudit eos.
 Parsque reservata, quam non maris obruit unda, Fit cito Catholica Christi baptismate munda, Caetera quae periit piscibus esca fuit.
@@ -580,43 +579,43 @@ De Martiano et Valentiniano imperatoribus, quadragesimis sextis ab Augusto.
 Anno ab Incarnatione Domini 453 Martianus consilio Pulcheriae sororis Theodosii jam defuncti, XLVI, ab Augusto, imperium Orientis suscepit; adhuc regnante Valentiniano in Occidente, qui erat XLV, ab Augusto. Martiano igitur et Valentiniano imperatoribus, Attila rex Hunnorum, subjugatis sibi fortissimis gentibus Ostrogothorum, et Gepidarum, aliisque diversis populis, totam Macedoniam, Mysiam, Achaiam, et Thraciam pervagatur. Odiebat autem Attila Romanos, propter antiquam eorum dignitatem. Odiebat etiam Wisogothos, propter eorum fortitudinem; utrosque etiam opprimere intendebat. Sed ambas gentes simul invadere, Romanos scilicet, et Wisogothos, non volebat; timebat enim ne adversus eum utrique sociarentur, unde et eos per suam versutiam ab invicem sejungere, et in alterutrum concitare conabatur. Proinde Valentiniano Romanorum imperatori in dolo scribebat, se contra Romanos agere nolle, sed contra Wisogothos. Scribebat etiam Wisogothis, nihil contra eos agere, sed contra Romanos.
 
 
-[0899A] {#pl.198.0899a}
+[899A] {#pl.198.899a}
 Eutius autem tunc patricius Romanorum, fraudem Attilae praecognoscens, Theodorico regi Gothorum ex persona Valentiniani imperatoris scribit monens diligenter, ut contra Attilam immanissimum tyrannum, totius orbis invasorem, ipse cum Romanis conveniret. Igitur Attila indicit Wisogothis bellum. Wisogothi autem per legatos rogantes Romanos, Eutium patricium accipiunt in auxilium. Hic Eutius autem, ascitis sibi Francis, et Sarmatis, et Burgundionibus, Saxonibus, Ripariolis, Brionibus, multisque Celticis ac Germanicis nationibus, Wisogothis succurrit.
 
 
-[0899B] {#pl.198.0899b}
+[899B] {#pl.198.899b}
 Attila vero cum Aldarico rege Gepidarum, et Vialamire rege Ostrogothorum, innumerisque regum nationibus movet procinctum. Itaque in campis Catalauniae uterque exercitus sedet. Attila in interioribus visceribus pecorum per Pythones eventum rei perquirit; seque vincendum intelligit. Sed ex altera parte principem omnium potentiorem esse casurum, in foedissimis praesagiis auguriisque praesensit. Attila pugnam aggreditur, Romani tunc eminentiorem locum habebant. Itaque ab hora nona usque in noctem, acerrimum bellum protenditur. Theodoricus autem rex Wisogothorum, sicut Attila in auguriis praeviderat, in bello occubuit. Attila vero in fugam versus, victum se prodidit, sed noctis beneficio potuit occultari. Mane facto, Wisogothi regem suum requirunt; sed mortuo invento, iterum in hostes irruere cum Thurismundo filio regis occisi disponunt.
 
 
-[0899C] {#pl.198.0899c}
+[899C] {#pl.198.899c}
 Eutius autem patricius, timens, ne forte, si Hunni penitus delerentur, Gothi extunc in nimiam gloriam elevati, Romam opprimerent, dicit ad Thurismundi filium Theoderici: Si fratres tui mortem regis cognoverint, regnum invadent. Tu ergo velociter domum revertere, ne in solio regni debeas a fratribus praeveniri. Taliter a patricio seductus juvenis, relictis hostibus, domum festinanter abivit. Deprehensum est postea quod Attila, viribus suorum destitutus, de subselliis suorum ignem sibi magnum praeparaverit. In quem, si in eum hostes irruerent, volebat immergi. Refert eorum scriptor Jornandes quod in eodem famosissimo praelio ceciderint 165,000, ex utraque parte; exceptis 152 millibus, qui in congressu Francorum et Gepidarum priori nocte corruerunt.
 
 
-[0899D] {#pl.198.0899d}
+[899D] {#pl.198.899d}
 Thurismundus, occiso Theodorici regis filio, a suis rex creatus, consilio Eutii patricii Tholosam civitatem suam ingreditur.
 Attila recedentibus Wisogothis, securus jam factus, versus Romam iter convertit, et in via obsidione cingit urbem Aquilegiam, metropolim Venetiarum. Quam longo tempore obsessam, cum vincere eam se posse non crederet, atque de recessione jam cogitaret, quadam die circa muros urbis deambulans, videt ciconias pullos suos parvulos ex nidis extra civitatem portantes. Ubi advocans milites ait: « Istae aves futuram civitatis cladem perpendunt, propter quod etiam filiolos exportaverunt. » Haec aiens, milites ad eversionem loci fortius animavit. Unde instructis machinis variisque tormentis, urbem repente devicit, et usque adeo desolavit, ut prioris formae aedificii vestigia non valeant inveniri. Asserunt multi quod urbem vacuam invenerit, quia cives per mare, quod est eis contiguum, reliquias sanctorum in Venetias, cum omni supellectile, navigio detulerunt. Ibique deinceps perpetuo habitantes, Veneti, quasi advenae sunt nominati. Unde inter Gradenses, qui priores ipsius loci habitatores, et Aquileienses, de patriarchatu usque hodie controversia versatur.
 
 
-[0900A] {#pl.198.0900a}
+[900A] {#pl.198.900a}
 Exercitus Attilae ibi tantus fuit, quod suis clypeis aggerem ad similitudinem rotundi montis, ob futuram memoriam Attilae, comportavit. Alii vero dicunt eum per caesarem Julium fuisse congestum. Ego Gotfridus montem illum vidi meis temporibus bene munitum et inhabitatum.
 
 
-[0900B] {#pl.198.0900b}
+[900B] {#pl.198.900b}
 Attila postmodum talibus elatus eventibus, omnes Venetias circumeundo vastavit. Atque in Liguriam procedens, Mediolanum et Papiam crudeli animadversione depopulatus est. Attila de Liguria tendit Romam, cui Leo papa longe occurrit; et, ne Urbi noceat, precibus impetravit. Illud etiam Attilam ab Urbis accessu maxime refrenavit, quod Alaricus, prior rex Gothorum, postquam Romam exspoliavit, subitanea morte decessit. His itaque de causis Attila frenum retro convertit, et ad propria remeavit.
 Interea Valentinianus, virtutem Eutii praefecti aemulatus, eum cum Boetio senatore, praecepit occidi. Eapropter et ipse paulo post ab inimicis est interfectus, anno imperii sui tricesimo. Quo mortuo, Maximus uxorem ejus Eudoxiam sibi copulavit, et imperium usurpavit. Deinde Gisericum regem Vandalorum ad Urbem vocat. Romani, Vandalorum adventu perterriti, ulciscuntur in Maximum, eumque necantes in minutissima frusta decidunt. Ipsi autem metu Vandalorum fugientes, Urbem relinquunt.
 
 
-[0900C] {#pl.198.0900c}
+[900C] {#pl.198.900c}
 Gisericus rex, Urbem quasi vacuam ingreditur; papa Leo ingredienti occurrit in porta, eumque ab incendio Urbis, et occisione civium abstinere precatur. Rex barbarus Urbem ingressus, omnem praedam rapuit, Eudoxiam cum duabus filiabus abduxit; atque per dies XV in Urbe moratus, ab incendio et occisione civium abstinuit, sicut papa rogavit. Facta est haec secunda ab Alarico Romanae urbis captivitas, per violentiam Vandalorum, anno ab Urbe condita 1214. Postea Gisericus filio suo Transmundo filiam Valentiniani principis in matrimonium copulavit.
 
 
-[0900D] {#pl.198.0900d}
+[900D] {#pl.198.900d}
 Attila vero ab Italia in patriam reversus, nuptias celebrat, et eadem nocte per fluxum sanguinis de naribus inebriatus exspirat. Iste est Attila, metus orbis, flagellum Dei, superbus incessu, oculos furiosos circumferens, amator belli, manu propria temperatus, consilio validus, supplicantibus exorabilis, propitius cunctis in fide receptis: forma brevis, pectore lato, minutis oculis, capite grandiore, rara barba, canitie conspersus, simus naso, colore tetro.
 
 ### Undecim millium virginum tempus et martyrium.
 
 
-[0901A] {#pl.198.0901a}
+[901A] {#pl.198.901a}
 Undecim millium virginum tempus et martyrium.
 Auctor Jornandes scribit, in exercitu ejus fuisse quinquies centum millia. Attila undecim millia Virginum apud Coloniam simul martyrio coronavit. Nicasium episcopum Rhemis occidit. Martianus imperator paulo post a suis fraude necatur, anno imperii sui septimo.
 
@@ -625,7 +624,7 @@ Item de eodem Martiano imperatore, versifice narratur.
 Nunc caesar Martianus stetit ordine primus, Nunc rex Gothorum dat praelia Theodericus, Quem timet Italicus pro feritate situs.
 
 
-[0901B] {#pl.198.0901b}
+[901B] {#pl.198.901b}
 Obtinet Hispanos, belloque premit Catalanos, Siciliaeque Pharo posuit tentoria pravo, Omnia diripuit vulnere, Marte, manu.
 
 ### De papa Leone.
@@ -638,7 +637,7 @@ Simplicius Romae post primum papa Leonem Suscipit Ecclesiae digne recolendus hon
 Adde dies septem, quibus hic non vixit inepte. Felicis papae post annos exprime septem, Undenos menses, octo decemque dies.
 
 
-[0901C] {#pl.198.0901c}
+[901C] {#pl.198.901c}
 Tempore Felicis fuerat rex Theodericus, Impius, impatiens, Gothorum ductor iniquus, Nomine Christicola, re scelerosus erat.
 
 ### De Gelasio papa.
@@ -652,22 +651,22 @@ Anno ab Incarnatione Domini 440, Leo Bissa apud Constantinopolim Orientis suscep
 ### De Zenone imperatore, quadragesimo octavo, ab Octaviano Augusto.
 
 
-[0901D] {#pl.198.0901d}
+[901D] {#pl.198.901d}
 De Zenone imperatore, quadragesimo octavo, ab Octaviano Augusto.
 
 
-[0902A] {#pl.198.0902a}
+[902A] {#pl.198.902a}
 Anno igitur ab Incarnatione Domini 476, Zenon, natione Isaurus, quadragesimus octavus ab Augusto, imperium sortitur. Porro Occidentale imperium, id est Romanum, nepos ejus tenuit. Quo a regno pulso Orestes patricius filium suum. Augustum dicendum, imperatorem Occidentis creavit.
 Interea Odoacer, natione Rutenus, ex ultimis finibus Pannoniae, cum Turcilinguis, et Cyris, et Herulis gentibus, ad invasionem Romanorum movit exercitum. Cui dum Orestes patricius in terminis Liguriae occurrit, visa manu ejus, perterritus fugit, et in Ticinum se contulit. Quem Odoacer insecutus, capta urbe, occidit, atque inde per totam Italiam milite fuso regium nomen usurpat. Iste Odoacer, a terra sua egressus, dum per inferiores Noricas partes, vel Pannoniae superiores, transiret, virum Dei Severinum, Ravennatem episcopum, qui verbum Dei praedicans, ad radicem montis cellam construxerat, adiit; eumque de eventu rerum consuluit. Qui spiritu prophetiae, omnia quae post evenerunt, ei praedixit.
 
 
-[0902B] {#pl.198.0902b}
+[902B] {#pl.198.902b}
 Augustus (proprium nomen est) praedictus, filius Orestis patricii, patre suo, eodem scilicet patricio, jam occiso, et patria capta ac devastata, imperialem purpuram sponte deposuit, undecimo mense regni sui. Odoacer, jam nullo sibi resistente, urbem Romam ingreditur ut hostis, sibique subjectam tanquam rex ubique disponit. Postremo, tota Italia servitio suo per quatuordecim annos mancipata fuit, et tanquam dominus eam gravi servitute depressit. Caetera de Zenone versus habent:
 
 ### Item de Zenone imperatore, versifice narratur.
 
 
-[0902C] {#pl.198.0902c}
+[902C] {#pl.198.902c}
 Item de Zenone imperatore, versifice narratur.
 Zeno pater patriae dum regna paterna teneret, Inclytus ejus erat Leo filius, unicus haeres, Militia validus, praelia saepe gerens.
 Ille necem quaesisse patris, falso reputatur, Zeno pater cui dicta patent, jubet ut moriatur, Mater ab oppositis obviat arte satis.
@@ -675,7 +674,7 @@ Carcere detento mater tristissima nato, Curat ei similem juvenem supponere fato;
 Aestimat ergo pater morti succumbere natum, Servat eum mater, ficta specie monachatum, Annis ter quinis clausus habetur ibi.
 
 
-[0902D] {#pl.198.0902d}
+[902D] {#pl.198.902d}
 Filius ipse Leo vulgi ratione vocatur. Praecipitur: quicunque Leo dictus moriatur, Permanet edictum cum feritate ratum.
 Annis quindenis dum sic Leo clausus habetur, Astrologus cum grammaticis satis arte docetur, Philosophus juvenis totus in arte fuit.
 Nutrit avem mater, humano more loquentem, Plangere quae didicit juvenem, cum matre dolente: Heu! Leo, mi nate, gloria nostra jacet.
@@ -683,7 +682,7 @@ Victima paschalis Zenone sedente paratur, Psittacus in medio plangit, luctus ren
 Claro sermone dum nominat ipse Leonem, Corda ducum pietate movet, renovatque dolorem, Et regina sedens, plorat ut ante solet.
 
 
-[0903A] {#pl.198.0903a}
+[903A] {#pl.198.903a}
 Zeno miratur, cur turba ducum lacrymatur Quaerit, et iratus, quae causa, quis ille reatus, Qui modo primatum turbat utrumque latus?
 Mater ait: Cognosce magis, te Zeno timeri, Cur plorat, cur turba dolet, timet ipsa fateri, Noscere si mavis, jam tibi narrat avis.
 Zeno refert, tu (quaeso) mihi monstra rationem, Quem juvenem deplorat avis tua, quemve Leonem; Viscera namque mea psittacus iste movet.
@@ -691,7 +690,7 @@ Edictum quod protuleras (ait illa) recedit, Te solum, si forte velis, sententia 
 Nosce tuum natum falso damnasse relatu, Vivere monstratur qui creditur esse necatus, Tu pater, hic natus, me genitrice, datus.
 
 
-[0903B] {#pl.198.0903b}
+[903B] {#pl.198.903b}
 Pulchrior est Venere, sapiens, validissimus armis, Summis principibus charus, spes unica parvis, Quem decet imperium jam retinere tuum.
 Si cupis ergo duces paschalia festa tenere, Me mihi, vel tibi te laetum si quaeris habere, Ablue peccatum, rem pietate gere.
 Esto pater, feritate carens, serva rationem, Mitte, pater, natum dignare vocare Leonem, Ipse Deus jubet hoc, curia tota monet.
@@ -699,7 +698,7 @@ Cessat ut illa loqui, primatum curia surgens, Dat pedibus prostrata preces, rege
 Motus ad ista pater, dum curia tota rogaret, Esse mihi natum, dixit, non ipse putarem, Sileo nunc, vivit, opto petita dare.
 
 
-[0903C] {#pl.198.0903c}
+[903C] {#pl.198.903c}
 Annis bis denis, Zenonis gloria sedit, Alter Anastasius tunc Romae papa resedit. Annus ei spatium solus in orbe dedit, Undenos menses, vicesiesque diem.
 Symmachus est papa cum principe Theoderico, Sedit et Hormisda sub eodem praesul iniquo, Nunc et Anastasii caesaris hora venit.
 
@@ -708,18 +707,18 @@ De Anastasio imperatore, quadragesimo nono ab Augusto.
 Anno ab Incarnatione Domini 491, post primum regem Francorum Pharamundum, regnabat super Francos Clodovaeus, cujus tempore Zeno imperator moritur, anno imperii sui XVII, cui succedit Anastasius XLIX, ab Augusto; conjugem autem accepit Ariadnem.
 
 
-[0903D] {#pl.198.0903d}
+[903D] {#pl.198.903d}
 Regnante igitur Anastasio in Oriente, Theoderico vero Ariano Romam premente, Symmachus et Laurentius pro papatu in Urbe contendunt; cui controversiae cum effusione sanguinis multorum, tam clericorum quam laicorum, tribus annis protelatae, Theodericus, synodo vocata, finem imposuit. Nam Symmachum, saniori consilio electum, in papatu firmavit; Laurentium depositum, in civitate Lucerna fecit episcopum. His temporibus rex Vandalorum Transmundus, Giserici filius, propter fidem Catholicam CCXX episcopos in insulam Sardiniam exsilio tradidit.
 Ipsis diebus in Africa quidam Olympius Arianus, sedens in balneo, dum superbe blasphemaret in Christum, igneo gladio est de coelo percussus. Alius quidam cum ab Ariano quodam episcopo baptizaretur, dicente ipso episcopo: « Baptizo te in nomine Patris, per Filium, in Spiritu sancto; » illico aqua tota de fonte disparuit. Hoc viso, is qui baptizandus erat, ad Catholicam Ecclesiam confugit, et baptismum suscepit.
 
 
-[0904A] {#pl.198.0904a}
+[904A] {#pl.198.904a}
 Interea imperator Anastasius Clodovaeo regi Francorum per epistolas obtulit consulatus ordinis dignitatem. Ipse vero imperator ab haeresi Eutychiana propter admonitionem papae Hormisdae non recedens, imperii sui anno vicesimo octavo fulmine ictus, interiit. Clodovaeus autem rex Francorum, anno tricesimo regni sui, vita decessit, et Lotharium filium suum, cum tribus aliis filiis reliquit, qui regnum inter se diviserunt.
 
 ### Item de Anastasio imperatore, versifice narratur.
 
 
-[0904B] {#pl.198.0904b}
+[904B] {#pl.198.904b}
 Item de Anastasio imperatore, versifice narratur.
 Caesar Anastasius per Gothos bella perurget, Haereticus Theodericus nunc opprimit Urbem, Nec potuit Gothos tollere marte suo.
 Nunc duo pontifices ipsis patuere tyrannis, Laurentius Symmachusque sedent plenis tribus annis, In quibus errorem Gothica turba fovet.
@@ -729,7 +728,7 @@ Transmundus rex ipsorum feritatis amicus, Pontifices dedit exsilio transgressor 
 ### Miraculum in blasphemum Arianum.
 
 
-[0904C] {#pl.198.0904c}
+[904C] {#pl.198.904c}
 Miraculum in blasphemum Arianum.
 Blasphemare Deum dum cernitur Arianista, Fulgure de coelis mox lingua peruritur ipsa, Haec ubi lingua luit, caetera turba fugit.
 
@@ -742,14 +741,14 @@ De Justino imperatore, quinquagesimo ab Octaviano Augusto.
 Anno ab Incarnat. Domini 519, in Francia regnante Lothario, filio Clodovaei, cum tribus fratribus suis, Justinus senex, natione Isauricus, vel Illyricus, quinquagesimus ab Augusto, suscepit imperium, consentiente senatu.
 
 
-[0904D] {#pl.198.0904d}
+[904D] {#pl.198.904d}
 His diebus rex Hildericus, filius Transmundi, quem mater ejus Eudoxia docuit esse Catholicum, universos episcopos in exsilium a patre suo relegatos benigne revocavit.
 Justinus imperator etiam zelo Catholicae fidei haereticos persequebatur: ad quem Theodoricus Arianus Joannem papam transmisit, denuntians, quia nisi Justinus a persecutione Arianorum cessaret, ipse Christianos vellet affligere. Justinus, precibus papae Joannis inclinatus, assensit, ipsumque papam cum honore dimisit; quem Theodoricus et Boetium prius necari praeceperat; propter quae scelera, Theodericus ab hac luce subito raptus, imperii sui XXX, disparuit: et juxta dialogum beati Gregorii, a quodam sanctissimo eremita visus est, a Joanne papa et Symmacho, quos ipse occiderat, in Aetna monte corporaliter in ignem praecipitari. Quod autem quidam dicunt, ipsum Theodericum fuisse Hermenrico Veronensi et Atilae contemporaneum, non est verum. Constat enim Attilam longe post Hermenricum fuisse, Theodericum etiam longe post mortem Attilae, cum esset puer octennis, Leoni imperatori in obsidem datum fuisse. Theodericus dum ei mors immineret, filium filiae suae Amalsiundae, nomine Athalaricum, puerum decem annorum, Gothis principibus commendavit, cui et imperium tunc Romae reliquit; exorans Gothos, ut senatum et populum Romanum diligerent, et principem sororis suae Justiniano relinquens imperium, octavo imperii sui anno migravit a saeculo.
 
 ### Item de eodem Justino imperatore versifice narratur.
 
 
-[0905B] {#pl.198.0905b}
+[905B] {#pl.198.905b}
 Item de eodem Justino imperatore versifice narratur.
 Justinus senior meruit nunc sede levari, Jussit pontifices et ab exsilio revocari, Ecclesias aperit, flumine, rure, mari,
 Justinus septem feliciter imperat annis Tempora nunc veniunt papae numeranda Joannis, Hic annos binos vixit in orbe suo.
@@ -762,7 +761,7 @@ Tertius est Felix Justini tempore papa, Quatuor annorum cui tempora sunt reputat
 ### De papa Bonifacio.
 
 
-[0905C] {#pl.198.0905c}
+[905C] {#pl.198.905c}
 De papa Bonifacio.
 Et Bonifacius est Justini tempore praesul, Annorum cui binorum vix tempus habetur, Vigintique dies dant sibi digna quies.
 
@@ -771,15 +770,15 @@ De Justiniano imperatore, quinquagesimo primo ab Augusto.
 Anno ab Incarnatione Domini 527, Justinianus, ab Augusto quinquagesimus primus, sumpsit imperium, regnantibus in Francia adhuc filiis Clodovaei. Iste Christianissimus, imperium quasi jam mortuum prudentissime suscitavit, rempublicam reparavit, de Persis per Belisarium patricium magnifice triumphavit; leges ante editas, nimietate diffusas, in compendium conformavit: atque, inter alia infinita Ecclesiarum beneficia, ecclesiam Sanctae Sophiae, id est Sapientiae Divinae, quae est Christus Filius Dei, in Constantinopoli, miro opere et ornamento construxit; regem Herulorum, nomine Craten, convertit et baptizavit.
 
 
-[0905D] {#pl.198.0905d}
+[905D] {#pl.198.905d}
 Tunc etiam rex Hunnorum Garda, et cum eo mulier quaedam vidua ex principibus Hunnorum, et alii gentis illius, centum millia baptismi gratiam receperunt. Rex itaque Athalaricus cum matre sua Eudoxia, in tuitionem Justiniani imperatoris suscipitur: at Athalarico post pauca a suis occiso, mater ejus Theodatum suscepit in regnum: qui postea ingratus et perfidus, eam in balneo strangulavit. Justinianus Vandalis ab Africa prorsus eliminatis, Africam in Romanam provinciam reformavit. Theodatus traditor et strangulator uxoris, poenas Justiniani metuens, Agapetum papam ad imperatorem pro petenda indulgentia et pace transmittit; qua impetrata, fecit se ab ipso pontifice ad fidem catholicam revocari: ubi et ipse pontifex diem suum functus, dum per portam regiae urbis, ejus feretrum portaretur, caecus quidam, tacto feretro, fuit illuminatus.
 
 
-[0906A] {#pl.198.0906a}
+[906A] {#pl.198.906a}
 Post haec Belisarius patritius Theodatum, ob commissum in uxore scelus, et Witegesium post Theodatum regnum invadentem, captum ad imperatorem transmisit: atque totum regnum Gothorum, quod Jordanis auctor eorum per duo millia annorum et amplius stetisse commemorat, tunc finivit. Sic per eum sub Justiniano, tam Vandalis ab Africa, quam Gothis ab Italia exstirpatis, utrasque provincias in pristinam Romanorum subjectionem reduxit.
 
 
-[0906B] {#pl.198.0906b}
+[906B] {#pl.198.906b}
 Hucusque Jordanis episcopus (natione Gothus, ut ipse testatur in sua Chronica) Gothorum historias protelavit.
 Belisarius patritius cum Theodeberto filio Clodovaei, fratre Lotharii, qui cum ducentis millibus Italiam invaserat, bellum commisit, et rogantibus Francis, pacem concessit, atque sine damno Romani militis Italia exire persuasit.
 Interea Parthi totam Syriam, et urbem Antiochiam invadunt et depopulantur: quibus occurrens Belisarius patricius, Vandalorum et Gothorum triumphator vicit, et a terminis Romanorum repressit. His diebus Gothi cum rege suo Totila tumultuantes, in Italiam iter deflectunt.
@@ -787,12 +786,12 @@ Interea Parthi totam Syriam, et urbem Antiochiam invadunt et depopulantur: quibu
 ### De Lombardis, et Prisciano grammatico, item de Regula sancti Benedicti.
 
 
-[0906C] {#pl.198.0906c}
+[906C] {#pl.198.906c}
 De Lombardis, et Prisciano grammatico, item de Regula sancti Benedicti.
 His temporibus gens Lombardorum, quae ab insula Scantia, quam alii vocant Scantinaviam, a qua etiam Gothi egressi fuerunt, cum Alboino rege suo, in Pannonia habitando, qui non multo post Italiam occupaverunt (sicut postea dicemus) Belisarius patricius in Italia manens, praecepto Theodorae Augustae, Sylverium papam invitus in exsilium misit. Vigilio quoque successori suo similiter fecit. Priscianus tunc libros grammaticae artis ad Julianum consulem et patricium a Caesarea scripsit. His etiam diebus beatus Benedictus abbas Regulam monasticam scripsit.
 
 
-[0906D] {#pl.198.0906d}
+[906D] {#pl.198.906d}
 Justinianus princeps egregius, republica suo tempore satis sublimata, anno XXXIX, imperii sui diem obiit.
 Hucusque Victor episcopus Turonorum chronica sua perduxit. Caetera de Justiniano et de pontificibus sui temporis, versifice proferamus.
 
@@ -801,7 +800,7 @@ Item de eodem Justiniano imperatore versifice narratur.
 Suscipit imperium pro tempore Justinianus, Cujus et officio legalia jura petamus, Jure suo regimur, nam sua jura damus.
 
 
-[0907A] {#pl.198.0907a}
+[907A] {#pl.198.907a}
 Ejus ab imperio gens Vandala victa fugatur, Omne decus Domini virtute sua reparatur, Gaudet et Ecclesia pace manente sua.
 Per triginta duos vitam deduxerat annos, Hic quoque cum Gothis conflixit saepe tyrannis, Gothorum princeps Athalaricus adest.
 
@@ -814,7 +813,7 @@ Praesul uterque fuit, annis quasi bis duodenis, Gothorum regis Theobaldi copia v
 De Sylverio papa, et Theobaldo rege Gothorum, secta Arianorum.
 
 
-[0907B] {#pl.198.0907b}
+[907B] {#pl.198.907b}
 Vivit adhuc magnus, quem scripsi, Justinianus; Sylverium papam sub eo nunc commemoramus, Octo sibi menses vivere rite damus.
 Sylverius sine decreto fit Justiniani, Theobaldus simul et Gothi nunc haeresiani Ipsum constituunt: Caesaris ira salit.
 Dum Theobaldus obit, commotus Justinianus Imperat ut Gothi quos noverat haeresianos, Cedat ab Italia perniciosa manus.
@@ -827,7 +826,7 @@ Nunc rex Gothorum capitur dictus Vigilogus, Justinianus eum missum sibi morte ma
 ### De Pelagio papa.
 
 
-[0907C] {#pl.198.0907c}
+[907C] {#pl.198.907c}
 De Pelagio papa.
 Pelagius papa fuerat cum Justiniano, Annis bis binis quem vivere commemoramus, Plusque decem menses de ratione damus.
 Pelagius papa cum vellet in Urbe sacrari, Pontifices ad sacra duos peragenda vocavit: Hi duo sufficiunt ad sacra, canon ait.
@@ -838,7 +837,7 @@ De Joanne pontifice, et portento quodam.
 Tertius est cum Justiniano papa Joannes, Hic modo bissenos cum Caesare vixerat annos, Undenos menses, vicesiesque diem.
 
 
-[0907D] {#pl.198.0907d}
+[907D] {#pl.198.907d}
 Nunc acies quasi pugnantes super aethera visa Sunt, velut ignitae, multaeque videntur ubique, Quid sit et unde venit, nec recitare licet.
 
 ### De Justino juniore, imperatore Graecorum, quinquagesimo secundo ab Augusto.
@@ -846,23 +845,23 @@ De Justino juniore, imperatore Graecorum, quinquagesimo secundo ab Augusto.
 Anno ab Incarnatione Domini 567, regnante in Francia Hilperico, filio Clotharii regis cum tribus fratribus; Justinus junior, Justiniani nepos, natione Thrax, quinquagesimus secundus ab Augusto, imperium, ab Eutychio patriarcha coronatus, suscepit. Iste Ecclesias ab antecessore suo institutas multa largitione ditavit. Hujus diebus pax inter Romanos et Persas rumpitur. Imperator autem ad Aretam regem Indorum Julianum transmisit: qui eum (sicut hic describimus) ornatum invenit.
 
 
-[0908A] {#pl.198.0908a}
+[908A] {#pl.198.908a}
 Stabat itaque rex pene nudus, habens circa lumbos tantum cincturam, et linea vestimenta auro contexta, et circa ventrem indumenta scissa, margaritis pretiosis conserta: in brachiis habebat quinos circulos, et aureas armillas: in capite, pannum gemmis ornatum: in collo, torquem aureum. Super quatuor elephantes, rotis quatuor, curru excelso innitebatur stans. Scutum parvissimum deauratum, cum duabus lanceolis, in manu tenebat. Quem cum Julianus contra Persarum regem nomine Eunucho armasset, reversus est.
 Item Justinus, misso Narse, cum auxilio Longobardorum, Totilam regem Gothorum interfecit, et Gothos de Italia radicitus exstirpavit: et Bucelinum principem regis Francorum, ad devastandam Italiam missum, occidit: atque Sindoaldum regem Brendonum, qui de comitibus Odoacri adhuc in Italia supererat, suspendio peremit. Itaque cum Narses, deletis omnibus barbaris, Italiam in statum pristinum reduxisset, Romani, ut assolet, ejus prosperis successibus invidentes, apud Augustum, atque apud uxorem ejus accusabant; quamobrem imperator misit Longinum ad occupandum locum ejus, in Italiam.
 
 
-[0908B] {#pl.198.0908b}
+[908B] {#pl.198.908b}
 Sophia quoque Augusta, furore muliebri succensa, Narsen sicut Eunuchum inter mulierculas suas ponendum, et more mulierum sibi serviturum minabatur. Quae omnia Narses gravissime ferens, Neapolim se contulit, missaque legatione Longobardos in Italiam vocavit: quorum adventum igneae acies in coelo (teste Gregorio) praecesserunt, et visae sunt a multis, quae et futuram effusionem sanguinis indicabant. Ex tunc Roma non solum provincias Transalpinas, sed et ipsam Italiam, quae ab illo tempore a barbaris, quos Longobardos vocamus, inhabitatur, amisit. Porro Justinus imperator Tiberium comitem in filium adoptavit, et Caesarem legit, cum vero se moriturum cognosceret, vocato ad se Eutychio pontifice et senatu, Tiberium ex Caesare fecit Augustum. Ipse autem undecimo imperii sui anno, diem obiit.
 
 ### De eodem Justino versifice, et de papa sui temporis.
 
 
-[0908C] {#pl.198.0908c}
+[908C] {#pl.198.908c}
 De eodem Justino versifice, et de papa sui temporis.
 Justinus minor imperii dum sede sederet, Ungaricos proceres secum decrevit habere, Adversus Ligures praelia multa gerens.
 
 
-[0908D] {#pl.198.0908d}
+[908D] {#pl.198.908d}
 Vigilogus rex Gothorum tunc praelia gessit, Hispanos feritate sua gladioque repressit, Qua multas urbes dissipat atque tenet.
 
 ### De papa Pelagio.
@@ -875,7 +874,7 @@ Nam Lombardorum violenta manus populorum, Igne, fame, gladio, partes premit Ital
 Tantaque nunc orbi pluviarum copia cedit, Quod populus jam diluvium consurgere credit; Destruxit pontes, plurima damna dedit.
 
 
-[0909A] {#pl.198.0909a}
+[909A] {#pl.198.909a}
 Nunc minor undenis Justinus praesidet annis, Tunc primus Benedictus erat praesul venerandus, Uno plus mense sexque decemque dies.
 Mira fames Ligures, et belli copia pressit, Primaque Lombardis super illos gloria cessit. A longis barbis nomina fama trahit.
 
@@ -884,11 +883,11 @@ De Tiberio Constantino imperatore Graecorum, quinquagesimo tertio ab Augusto.
 Anno ab Incarnatione Domini 576, Tiberius Constantinus, natione Thrax, ab Eutychio patriarcha coronatur: qui ab Augusto quinquagesimus tertius imperavit. Iste dum in palatio suo deambularet, et crucem in pavimento sculptam videret, dixit: Elevetur signum crucis hoc a pavimento: crucem enim Domini debemus adorare, non pedibus conculcare. Qua sublata, iterum aliam crucem ibidem sculptam invenit: qua rursus inde sublata, tertiam iterum crucem ibi sculptam aspexit. Quapropter ibidem profundam foveam fieri jussit, ubi fodiendo, multum aurum invenit.
 
 
-[0909B] {#pl.198.0909b}
+[909B] {#pl.198.909b}
 Similiter postea mortuo Narse patricio, in puteo quodam aurum plurimum est inventum: quae omnia imperator more suo pauperibus erogavit. Idem imperator Italia tunc a Lombardis vastata, sub papa Benedicto, multas naves ab Aegypto frumento onustas, Romanis fame laborantibus misit, Persas per ducem Mauricium gloriose devicit, quem postea sibi generum et Caesarem fecit. Item Hilperico regi Francorum mirifica dona transmisit.
 
 
-[0909C] {#pl.198.0909c}
+[909C] {#pl.198.909c}
 His diebus Gregorius Romanae Ecclesiae archidiaconus a papa Pelagio Constantinopolim missus, Moralia Job, Leandro descripsit; atque Eutychium ipsius urbis episcopum, de fide resurrectionis errantem, coram imperatore correxit. Tiberius autem substituto sibi in imperio genero suo Mauricio, anno imperii sui sexto, in pace quievit. Caetera de Tiberio versus habent.
 
 ### De eodem Tiberio imperatore, et de papa sui temporis, versifice narratur.
@@ -896,7 +895,7 @@ De eodem Tiberio imperatore, et de papa sui temporis, versifice narratur.
 Tiberius cum Pelagio nunc praesule sedit. Gothica gens tandem proprio se vulnere caedit, Sic sibi tunc finem turba maligna dedit.
 
 
-[0909D] {#pl.198.0909d}
+[909D] {#pl.198.909d}
 Caesar sex annis, undenis papa quiescit, Undenos menses papae subjunge diesque, Insuper ad requiem jungere quaero diem.
 
 ### De Mauricio imperatore, quinquagesimo quarto ab Augusto, et de papa sui temporis.
@@ -905,17 +904,17 @@ Anno ab Incarnat. Domini 583, Mauricius ex Cappadocia oriundus, primus de genere
 Hujus diebus beatus Gregorius, imperatoris consensu, suscepit pontificatum Romanum. Tunc sanctus Columbanus Scotus, Luxoviensis abbas, persecutione compulsus, in civitatem Italiae Bobium venit, ibique obiit. Tunc Romericus in monte suo Romerico, nobile coenobium sanctimonialium fecit, scilicet in regno Lotharingiae.
 
 
-[0910A] {#pl.198.0910a}
+[910A] {#pl.198.910a}
 Tunc etiam in Suevia sub dioecesi Constantiensi, ecclesia Sancti Galli, valde honorabilis constructa est, eo vivente, cum esset abbas (ut dicitur) quadringentorum monachorum; qui omnes sancti esse creduntur, uno solo excepto Hebruino; qui dimisso tunc ordine monastico factus est majordomus, id est primus post regem in regno Francorum, per Brunihildam reginam, sed nequissimam feminam; cujus instinctu ille Hebruinus Ecclesiam Dei est persecutus, et quosdam martyres fecit. Brunihilda tamen pro his peccatis dignam poenam portavit: ipsa namque a rege Clothario ad caudas equorum indomitorum ligata et tracta, finem miserabilem, sed dignum accepit.
 
 
-[0910B] {#pl.198.0910b}
+[910B] {#pl.198.910b}
 Mauricius imperator, dum beatum papam persequi non cessaret, anno decimo nono imperii sui videt in visione monachum ante se stantem cum gladio vibrato, dicentem sibi: « Ecce, tu morieris. » Quo viso perterritus, culpamque suam cognoscens, papae Gregorio, et episcopis, atque abbatibus religiosis, humiliter scripsit, ut apud Deum suis precibus impetrarent, quo Deus eum pro suis culpis, non in futura, sed in praesenti vita puniret. Ipse quoque idipsum apud Deum multis lacrymis exorabat. Cum ergo Deus ad Ecclesiae petitionem imperatorem vellet audire, videt imperator in somnis se coram crucifixo apud aeneam portam palatii stare, vocemque terribilem audire: « Date Mauricium, date Mauricium. » Et iterum: « Ubi vis, o tu Maurici, reddam tibi mala quae fecisti? hic, an in futuro? » Cumque ille respondisset, dicens: « Non in futuro, » jussit eum cum uxore et liberis, et cum omni sua cognatione ad Phocam duci et tradi. Mane facto, Philippo genero suo ad se vocato, somnioque narrato, ait: « Nunquid Phocam illum cognoscis? » Ille respondens; « Juvenis est, inquit, et temerarius. » Nuntii interea quos ad viros Dei Mauricius miserat, tunc reversi, similia responsa ab eis in somnis visa renuntiabant. Itaque exercitus a Mauricio missus, dum per ejus avaritiam fame laborarent, in seditionem versi Phocam sibi creant imperatorem. Quod audiens Mauricius, praefatae visionis praesagium esse percepit. Phocas insecutus Mauricium juxta Chalcedoniam, eum culpam suam recognoscentem, cum uxore et filiis, secundum visionem praedictam, decollavit. Caetera de Mauricio versus habent.
 
 ### Item de eodem Mauricio, et de papa sui temporis.
 
 
-[0910D] {#pl.198.0910d}
+[910D] {#pl.198.910d}
 Item de eodem Mauricio, et de papa sui temporis.
 Tempore Mauricii Romae diademate functi Catholicae sunt Ecclesiae baptismate juncti, Gothorum populi, munere dante Dei.
 Mauricii tempus viginti perficit annos, Insuper annus erit, recto numero numerandus, Sub quo Gregorii vita beata venit
@@ -925,7 +924,7 @@ Tresque decemque simul regit annis pontificatum, Urbis et orbis honor per eum di
 De Mauricio imperatore, et papa Gregorio, qui scripsit in Job et Ezechielem.
 
 
-[0911A] {#pl.198.0911a}
+[911A] {#pl.198.911a}
 Gregorius cum Mauricio dum sede levatur, Contemnit sedem, devitat pontificatum, Jussu Mauricii, cogitur atque venit.
 Iste Job exposuit, lustravit et Ezechielem, Dogmate pastorum praefulget, et in Daniele, Hujus et Ecclesiae gloria magna sedet.
 
@@ -934,13 +933,13 @@ De Phoca imperatore, quinquagesimo quinto ab Augusto.
 Anno ab Incarnatione Domini 603, Phocas quinquagesimus quintus ab Augusto, imperium sortitur, habens uxorem Leentiam nomine. Iste primo patricii cujusdam strator fuit, postea miles, ad ultimum imperator. Anno imperii ejus secundo beatissimus papa Gregorius migravit ad Dominum. Tunc tertius Bonifacius papa impetravit a Phoca, ut ipsius auctoritate, Romana Ecclesia caput omnium diceretur Ecclesiarum. Nam Constantinopolitana Ecclesia se primam (puto propter regni sedem illuc translatam) inscribebat. Post hunc alius Bonifacius quartus a beato Gregorio, precibus ab eodem Phoca Augusto obtinuit, ut templum a Domitiano imperatore constructum, quod Pantheon vocabatur, Ecclesiae Dei datum, in honorem omnium sanctorum dedicaretur.
 
 
-[0911B] {#pl.198.0911b}
+[911B] {#pl.198.911b}
 His diebus Cosdroas Persarum rex, Orientem pervagatus multas Romanis provincias abstulit, ac vivificae crucis vexillum ab Hierosolymis asportans, in solio suo, ubi se ut Deum adorari fecerat, posuit. Phocas autem cum multa scelera et homicidia perpetraret, ab Heraclio, Heraclii patricii praetoris Africae filio, vocatu Prisci patricii generi sui, octavo imperii sui anno interficitur. Caetera versibus explicentur.
 
 ### Item de eodem Phoca, versifice ponitur.
 
 
-[0911C] {#pl.198.0911c}
+[911C] {#pl.198.911c}
 Item de eodem Phoca, versifice ponitur.
 Phoca sedet Caesar, restaurat et undique laesa, Agmina Lombarda sub eo sunt plurima caesa, Et dedit Ecclesiis pace sedere suis.
 Imperio Phocae Lombardus ab Urbe fugatur, Tuscia Spoletum virtute sua revocatur, Pax erat Italicis, sed recidiva satis.
@@ -949,7 +948,7 @@ Octo sedens annis Phocas tenet imperiatum: Nunc Fabianus praeclarus papa vocatur
 ### De papa Bonifacio, qui a Phoca Imperatore primatum omnium Ecclesiarum obtinuit.
 
 
-[0911D] {#pl.198.0911d}
+[911D] {#pl.198.911d}
 De papa Bonifacio, qui a Phoca Imperatore primatum omnium Ecclesiarum obtinuit.
 Tertius est papa Bonifacius ille benignus, Qui petit a Phoca munus per saecula dignum. Ut sedes Petri prima sit, ille dedit.
 Prima prius fuerat Constantinopolitana, Est modo Romana, meliori dogmate clara; Petrus enim princeps dogmata prima parat.
@@ -960,7 +959,7 @@ Quartus cum Phoca Bonifacius ille notatur, Annos tres, octo menses, cui vita par
 De templo Pantheon, Bonifacio dato.
 
 
-[0912A] {#pl.198.0912a}
+[912A] {#pl.198.912a}
 Phoca Bonifacio dat Pantheon ante sacrari, Qua cuncti statuere Dei sua fana parari, Idola constitui, pinguia thura dari.
 Haec domus immunda sacra benedicitur unda, Daemonis existens fit Sancta Maria Rotunda, Primaque daemonii, nunc manet aula Dei.
 
@@ -974,7 +973,7 @@ Iste fuit Phocas cum seditione levatus, Milite fautore regnat, nolente senatu; T
 Nunc gens Persarum Romanis subdita pridem, Jam transgressa fidem, populus non permanet idem, Praelia permiscet, Roma caduca silet,
 
 
-[0912B] {#pl.198.0912b}
+[912B] {#pl.198.912b}
 Cum fuerit domina, perdit gens Romula Persas, Sic et Hebraeorum sunt praelia prisca reversa, Romanus populus perdit utrumque solum.
 
 ### De Heraclio juniore, imperatore Graecorum, quinquagesimo sexto ab Augusto.
@@ -982,21 +981,21 @@ De Heraclio juniore, imperatore Graecorum, quinquagesimo sexto ab Augusto.
 Anno ab Incarnatione Domini 612, Heraclius, occiso Phoca, a Sergio patriarcha coronatus, quinquagesimus sextus ab Augusto, sortitur imperium, regnante in Francia Lothario, filio Hilperici. Iste anno imperii sui secundo, genuit filium Heraclium Constantinum, ex Eudoxia. Mortua vero Eudoxia, filiam sororis suae Martinam, incestuose sibi copulavit, et ex ea filiam Heraclonam suscepit.
 
 
-[0912C] {#pl.198.0912c}
+[912C] {#pl.198.912c}
 Hucusque Isidorus episcopus historiam suam perduxit. Anno imperii sui octavo dum Heraclius a rege Persarum Cosdroe pacem peteret, nec impetraret: ipse quarto postea anno, qui erat imperii sui duodecimus, exercitum movet in Persidem. Eundo autem in ponte Danubii cum filio Cosdroe habuit singularem conflictum. Quo ibidem occiso et parte exercitus ipsius, tunc ad Christianitatem conversus processit, atque omnem Persidem devastavit. Cosdroem in solio aureo tunc una cum cruce Domini sedentem occidit, et lignum sanctum inde accepit. Inde reversus Constantinopolim cum triumpho, postea crucem Hierosolymam reportavit. Ubi in introitu ipsius portae miraculum magnum apparuit: quod miraculum ego versifice in fine capituli hujus annotavi. Ab illo tempore, Exaltatio sanctae crucis coepit ab Ecclesia celebrari.
 
 
-[0912D] {#pl.198.0912d}
+[912D] {#pl.198.912d}
 His diebus Anastasius quidam in Perside, magus prius, postea Christianus et monachus, cum aliis septuaginta, martyrium sub judice Marzabona pro fide Christi suscepit a Persis. Cujus tunica postea quidam daemoniacus indutus, curatus est. Hujus corpus Heraclius de Perside asportavit.
 Eo tempore Machomet, quem Saraceni hodie colunt, natus de stirpe Ismaelis, patre gentilis, matre Judaeus, legem suam praedicabat.
 Eisdem diebus, mortuo Lothario rege Francorum, Dagobertus filius ejus satis puer erat; quem Arnolphus qui tunc majordomus erat, educavit. Idem Arnolphus postea Metensis episcopus fuit. Iste Dagobertus in Francia solus regnabat, sed fratri suo Heriberto circa Ligerim fluvium paucas urbes et pagos dimiserat. A Clodovaeo enim usque ad istum Dagobertum regnum Francorum inter diversos fratres varie divisum, et inter filios filiorum, confuse et inaequabiliter regnatum erat. Terminus autem regni Francorum erat jam ab Hispania usque Pannoniam, habens in uno fine Aquitaniam, ex alio autem capite ducatum Bavariae, qui protenditur usque Ungariam. Aquitaniam quidem in Occidente, Bavariam in Oriente habebat rex Francorum. Dagobertus itaque unicus rex Francorum, leges Bavaris dedit. Qui dum patre suo Lothario adhuc vivente, cum Saxonibus bellum inisset, ab eis graviter est vulneratus. Unde postulato et accepto a patre auxilio, iterum cum Saxonibus pugna congreditur. Quibus gloriose victis atque fugatis, universam Saxoniam suae ditioni subjecit; omnesque illius gentis masculos, qui gladio Dagoberti statura fuerant longiores, ejus imperio legimus tunc fuisse peremptos. Eo tempore beatus Cunibertus Coloniensis erat episcopus.
 
 
-[0913B] {#pl.198.0913b}
+[913B] {#pl.198.913b}
 Heraclius interea a Sergio patriarcha seductus, haeresi Eutychiana inficitur: insuper fit mathematicus et astrologus. Tunc per constellationes cognovit, quod homines circumcisi essent ejus imperium vastaturi. Existimans autem homines illiusmodi esse Judaeos, missis ad Dagobertum legatis, omnes Judaeos postulat jussu regio baptizari. Quod etiam impetravit. Ipse quoque Heraclius de Judaeis sui imperii similiter fecit. Non multo post Agareni, qui omnes sunt circumcisi, imperium ejus invadunt. Quos dum Heraclius, misso exercitu cogitabat cohibere, quinquaginta millia de suo exercitu perdidit. Nam Heraclius apertis portis Caspios educit, homines saevissimos, quos Alexander Magnus, propter eorum immanitatem, super mare Caspium olim conclusit, et cum istis adversus Agarenos imperator bellum instaurare proponit. Angelus autem Domini, eadem nocte, dum mane fuerant pugnaturi, de imperatoris exercitu quinquaginta millia interfecit. Unde fractus animo imperator, ex dolore fit tumidus; et in hydropisin versus, anno imperii quadragesimo septimo emisit spiritum.
 
 
-[0913C] {#pl.198.0913c}
+[913C] {#pl.198.913c}
 O judicia Dei justissima! quia Heraclius per virtutem et signaculum victoriosissimae crucis gloriosissime triumphaverat: postea Dei et ipsius crucis oblitus, magis in auguriis, quam in divino auxilio confidebat; ab Agarenis, qui nec inter viros fuerant computandi, meruit infeliciter superari. Caetera de Heraclio, et de cruce, atque de Cosdroe, versibus exponamus:
 
 ### Item de Heraclio et de Exaltatione sanctae crucis, et de papa sui temporis.
@@ -1005,7 +1004,7 @@ Heraclius stat magnificus, diademate summus, Gothorum rex mirificus regnat Sigis
 Expedit Heraclii jam Caesaris acta fateri, Qui crucis et cleri studuit loca, jura tueri; Pro cruce quanta gerit, sermo canendus erit.
 
 
-[0914A] {#pl.198.0914a}
+[914A] {#pl.198.914a}
 Urbs bona Davidica, modica sub pace quieta, Fertur ab antiqua Persarum gente petita, Marte requisita, crux latitabat ita.
 
 ### De Cosdroe.
@@ -1018,7 +1017,7 @@ Cosdrois aula fuit, valida testudine plexa, Intus habens latera gemmis auroque r
 Sub specie coeli potuit domus illa videri, Desuper instituit currus quandoque moveri, Unde ferens strepitum fulmina ficta dedit.
 
 
-[0914B] {#pl.198.0914b}
+[914B] {#pl.198.914b}
 Coelibe mentita sedet impius arce petita, Cum cruce quaesita; putat illic vivere vita, Nec metuit mortem, dum resideret ita.
 Filius ex ipsa patris feritate patrissat, Acriter amissa fert praelia, sanguine mixta, Militibusque suis in loca sancta ruit.
 
@@ -1032,7 +1031,7 @@ Cosdroes decollatur.
 Signa jubet Caesar per climata Persa moveri, Cosdroes absconsus memoratis tegmine coeli, Deditus interiit, coelica pompa perit.
 
 
-[0914C] {#pl.198.0914c}
+[914C] {#pl.198.914c}
 Amputat Heraclius regis caput ense malignum. Obsequium dignum recipit venerabile signum, Ad loca Davidica cum cruce signa micant.
 Montis Oliveti, victorum munere freti, Dum portas penetrare putant cum Caesare laeti, Porta fit ut paries, turba repulsa redit.
 Adfuit angelicus pro Caesare sermo venustus: Nolo quod Augustus gemmis procedat onustus, Intrantis Christi sit memor ipse sibi.
@@ -1052,7 +1051,7 @@ Temporis Heraclii Theodorus ordine sedit, Qui post sex annos, et menses quinque 
 ### De Pyrrho patriarcha Constantinopolitano.
 
 
-[0915A] {#pl.198.0915a}
+[915A] {#pl.198.915a}
 De Pyrrho patriarcha Constantinopolitano.
 Constantinopoli tunc Pyrrhus erat patriarcha, Quem probitate sua Theodorus ille coarctat, Romanae sedi quod famulator erat.
 Gesta suae partis anathemate Pyrrhus ademit, Romano se Pontifici supponere venit. Annis perpetuis sponsio talis erit.
@@ -1062,7 +1061,7 @@ Sex annis vivit Mauricius ordine rerum, Et menses, spatio viginti quinque dierum
 ### De pontifice Eugenio.
 
 
-[0915B] {#pl.198.0915b}
+[915B] {#pl.198.915b}
 De pontifice Eugenio.
 Eugenius papa sub eodem tempore sedit, Vita duos annos peragens a sede recedit, Adde duos menses, ter dabis octo dies.
 
@@ -1073,7 +1072,7 @@ Anno ab Incarnatione Domini 639, regnante in Africa Dagoberto, Constantinus Hera
 ### Item de eodem Constantino tertio, et papa sui temporis, versifice narratur.
 
 
-[0915C] {#pl.198.0915c}
+[915C] {#pl.198.915c}
 Item de eodem Constantino tertio, et papa sui temporis, versifice narratur.
 Tertius accedit Caesar Constantinianus, Papaque Romanus residet nunc Vitalianus. Grandis in Ecclesiis fit per utrumque salus.
 Octo tulit Caesar pro vita temporis annos, Papa quater senos annos, ratione notandos, Et menses septem vixit, et octo dies.
@@ -1085,7 +1084,7 @@ Papa Deodatus sub eodem tempore venit, Annis bis binis, et bino mense recedit, Q
 ### De pontifice Dionysio.
 
 
-[0915D] {#pl.198.0915d}
+[915D] {#pl.198.915d}
 De pontifice Dionysio.
 Papa Dionysius sub eodem rege notatur, Annis quinque sedens, et menses quinque notatur, Octo diebus ei, plus quoque vita datur.
 
@@ -1098,16 +1097,16 @@ De Constante imperatore, filio Constantini, quinquagesimo octavo ab Augusto; et 
 Anno ab Incarnatione Domini 642, pulso cum matre Heraclona, Constans Constantiniani filius, quinquagesimus octavus ab Augusto regnavit. Hic cum in eamdem, quam avus suus Heraclius, haeresim fuisset lapsus, Martinum papam, eo quod Paulum patriarcham, Pyrrhum, et Cyrum, habita synodo excommunicasset, apud Chersonam in exsilium misit; ubi multis miraculorum signis refulgens, migravit ad Dominum.
 
 
-[0916A] {#pl.198.0916a}
+[916A] {#pl.198.916a}
 Porro Constans congregata sub Vitelliano papa synodo, haeresim abdicavit, ac beato Petro mirae magnitudinis Evangelia, auro cooperta, gemmis ornata, misit. Ipse vero non multis post diebus Italiam a Longobardorum potestate eripere volens, per aequora navigando, Tarentum applicuit. Post Beneventum veniens, omnes pene civitates quas Longobardi inhabitabant, cepit. At civitatem Luceriam ad solum usque prostravit; deinde accepta obside sorore Rumaldi, scilicet Grimaldi regis filia, Neapolim iter flectit. Inde ad Urbem iter tendens, Vitellianum papam in septimo milliario obvium cum clero et populo habuit. Ac ita honorifice Romam ingressus, beato Petro pallium auro textum obtulit.
 
 
-[0916B] {#pl.198.0916b}
+[916B] {#pl.198.916b}
 Cogitabat autem imperium ad Urbem retransferre, eo quod Constantinopolitanos, qui ei de sacrilegio in Martinum papam commisso, consilium dederant, tanquam haereticorum fautores, exosos haberet.
 Hujus diebus beata Gertrudis virgo, Pipini Grossi filia, beato fine quievit. Dagoberto quoque mortuo. Clodovaeus filius ejus successit. Nam alius filius, Sigibertus scilicet, dum adhuc viveret, Austrasiam reliquerat, eumque Cuniberto Coloniensium praesuli, et Pipino Grosso commendaverat.
 
 
-[0916C] {#pl.198.0916c}
+[916C] {#pl.198.916c}
 Constans imperator Heraclius ab Urbe digressus, Siciliam ingreditur: ubi per sex annos moratus, fraude suorum in balneo occiditur, anno imperii sui octavo. Quo mortuo, milites quemdam, Mitium nomine, imperatorem creaverunt. Hoc comperto, Constantius Constantiniani filius, intravit Siciliam, et Mitium cum interfectoribus patris sui occidit; rebusque in Hesperia compositis, Constantinopolim redit. Caetera de Heraclio Constante, versus habent.
 
 ### Item de eodem Constante, imperatore Heraclio, et de papa sui temporis.
@@ -1117,7 +1116,7 @@ Heraclio regnante datur Leo papa sedere, Annos vita decem mensemque refertur hab
 ### De Benedicto pontifice.
 
 
-[0916D] {#pl.198.0916d}
+[916D] {#pl.198.916d}
 De Benedicto pontifice.
 Temporibus Heraclii nunc papa venit Benedictus, Ter ternos menses vivit, tumuloque relictus, Octo dies tenuit, quos sibi vita dedit.
 
@@ -1128,7 +1127,7 @@ Anno ab Incarnatione Domini 670, Theodosius Constantinus, filius Constantis Hera
 ### De Justiniano imperatore, filio Theodosii, sexagesimo ab Augusto, et chronica sui temporis.
 
 
-[0917A] {#pl.198.0917a}
+[917A] {#pl.198.917a}
 De Justiniano imperatore, filio Theodosii, sexagesimo ab Augusto, et chronica sui temporis.
 Anno ab Incarnat. Domini 686, Justinianus Theodosii Constantini filius, sexagesimus ab Augusto imperatore. Iste composuit pacem cum Saracenis, et Africam ab eis liberatam imperio Romano supposuit.
 
@@ -1137,35 +1136,35 @@ Progenies omnium Carolorum, ab Ansgisio filio Arnoldi episcopi Metensis, qui pri
 Eo tempore Pipinus, filius Ansgisii, factus majordomus, totum regnum administrabat Francorum. Cujus Pipini Grossi, ab hoc loco in antea anni et gesta ponuntur in Catalogo regum Francorum. Reges enim Francorum a temporibus istius Pipini Grossi, qui erat majordomus, omnibus regni negotiis et honoribus denudati, nomine solo regnabant; econtra majoresdomus, curam et fortitudinem regni tenebant.
 
 
-[0917B] {#pl.198.0917b}
+[917B] {#pl.198.917b}
 Justinianus a Leontio patricio, quem ipse per tres annos in vinculis tenuerat, naso et labro mutilatur: qui Leontius per tres annos occupat imperium, ipso imperatore mutilato interim in exsilio detento. Post illos tres autem annos, Tiberius, qui cognominatur Absmarus, eidem Leontio similiter nasum abscidit, eumdemque in monasterium trusit, atque ipse regnum usurpatum septem annis detinuit.
 
 
-[0917C] {#pl.198.0917c}
+[917C] {#pl.198.917c}
 His diebus sub Sergio papa synodus Aquilegiae congregatur. Justianianus quem Leontius patricius prius mutilaverat, per adjutorium regis Bulgariae, urbem Constantinopolim captam recepit, et postmodum per sex annos tenuit. Iste tunc cepit Tiberium et Leontium. Quos etiam in catenis positos, per plateas trahi praecepit, universo populo post eos clamante sic: Super aspidem et basiliscum ambulabis, et conculcabis leonem et draconem (Psal. XC) . Ipse etiam colla eorum calcans, ad ultimum decollavit eos. Alios quoque qui perpetratae factionis erga eum rei exstiterant, diversis poenis fecit cruciari. Item quotiescunque de naribus mutilatis guttam rheumatis stillantis tergebat, toties aliquem illorum necari praecipiebat. Ipse etiam Gallicinum patriarcham, erutis oculis, Romam in exsilium misit, et Cyrum abbatem, qui ei necessaria ministraverat, fecit patriarcham, atque Tiberium filium Cyri, consortem regni sibi constituit. Deinde Philippum, quem ipse in Ponto relegaverat, comprehendere voluit. Philippicus vero ab exercitu imperator creatus, sexto milliario ab urbe Constantinopoli pugna commissa, Justinianum occidit: filium quoque Justiniani fideles Philippici necaverunt.
 
 ### De Philippico Constantinopolitano imperatore et chronica regum Francorum per idem tempus.
 
 
-[0917D] {#pl.198.0917d}
+[917D] {#pl.198.917d}
 De Philippico Constantinopolitano imperatore et chronica regum Francorum per idem tempus.
 Anno ab Incarnatione Domini 713, Philippicus, LXI ab Augusto, imperium accepit. Tunc in Francia solo nomine junior Dagobertus regnabat. Pipinus vero Grossus majordomus omnem regni honorem et potestatem habebat. Eo tempore populus Romanus statuit ne chartae ipsius Philippici in Ecclesia, vel etiam jussa ejus Romae reciperentur, cum esset haereticus; neque nomen ejus inter missarum solemnia recitaretur. Iste cum in die sancto Pentecostes, egressus a balneo, post meridiem lecto cubaret, a Ruffino et Theodoro per Auream Portam ingressis, comprehensus excaecatur post annum et undecim menses, ex quo coeperat regnare.
 
 ### De Anastasio imperatore, sexagesimo secundo ab Augusto, et chronica sui temporis.
 
 
-[0918A] {#pl.198.0918a}
+[918A] {#pl.198.918a}
 De Anastasio imperatore, sexagesimo secundo ab Augusto, et chronica sui temporis.
 Anno ab Incarnatione Domini 714, Artemius, qui mutato nomine dictus est Anastasius, LXII ab Augusto, accepit imperium, et tribus annis regnavit
 
 
-[0918B] {#pl.198.0918b}
+[918B] {#pl.198.918b}
 Tunc mortuo rege Francorum Dagoberto juniore, et Pipino Grosso, Carolus Martellus filius Pipini Grossi ex Alpheida, qui fuit avus Caroli Magni, factus est majordomus, qui regnum Francorum per XXVII annos administravit, regibus adhuc, sed sine honore et utilitate, ibi manentibus. Iste Carolus Martellus, Regunifridum quemdam regnum invadere volentem, multis bellis pressit, Buguariam et Sueviam subjugavit; Guasconiam, Saxoniam et Frisiam devicit, Saracenorum 385 millia occidit. Igitur dum regnum Francorum multis modis sub bellicosissimo principe Carolo Martello augmentaretur, imperium vero Graecorum minueretur, milites adversus Anastasium imperatorem creant Theodosium, licet invitum: qui conserto praelio Anastasium vicit, et presbyterum fecit eum ordinari.
 
 ### De Theodosio secundo imperatore, sexagesimo tertio ab Augusto.
 
 
-[0918C] {#pl.198.0918c}
+[918C] {#pl.198.918c}
 De Theodosio secundo imperatore, sexagesimo tertio ab Augusto.
 Theodosius iste sortitus imperium, LXIII ab Augusto, uno anno imperavit. Cui succedit Leo, LXIV ab Augusto, manente adhuc in Francia Carolo Martello.
 
@@ -1174,21 +1173,21 @@ De Leone imperatore Graecorum, sexagesimo quarto ab Augusto.
 Iste LXIV ab Augusto imperator, vocatus Leo, imagines Domini jussit incendi, et sanctos suae iniquitati resistentes decollari. Inter quos passa est sancta Theodoxia, cujus corpus adhuc integrum, Constantinopoli cum ingenti veneratione servatur.
 
 
-[0918D] {#pl.198.0918d}
+[918D] {#pl.198.918d}
 Gregorius papa cum vidisset imperatorem Leonem iniquum et incorrigibilem, totam Italiam a suo imperio discedere persuasit. Eo tempore reliquiae sancti Augustini de Sardinia in Papiam a Luprando rege Lombardorum deportantur. Tunc etiam Beda venerabilis presbyter in pace quievit. His diebus Saraceni Constantinopolim per triennium obsidione cinxerunt; tandemque sine victoria recesserunt. Romae quoque 300,000 per pestilentiam tunc perierunt. Leo imperator, imperii sui anno quarto, moritur; cui succedit filius ejus Constantius.
 
 ### De ultimo Constantio, imperatore Graecorum sexagesimo quinto ab Augusto.
 De ultimo Constantio, imperatore Graecorum sexagesimo quinto ab Augusto.
 
 
-[0919A] {#pl.198.0919a}
+[919A] {#pl.198.919a}
 Constantius igitur imperat anno ab Incarnatione Domini 742, sexagesimus quintus ab Augusto. Iste maleficus sacrificabat daemonibus, patre suo deterior factus, luxuriae et omni immunditiae deditus, Ecclesiam Dei affligebat: unde etiam suis iniquitatibus ipse, et pater ejus meruisse videntur, ut eorum regnum divideretur. Anno imperii illius Leonis primo, Carolus Martellus filius Pipini Grossi moritur, relictis tribus filiis Carlomanno, Pipino Nano, et Griphone: quorum Gripho minor, inquietus, a fratribus apud Alverniam captus, et detentus in praelio, cum uxore sua Svanichilda, in quodam castello permansit.
 
 ### Caetera versifice pagina nostra refert. Item de Theodosio imperatore, versifice, et de papa sui temporis.
 Caetera versifice pagina nostra refert. Item de Theodosio imperatore, versifice, et de papa sui temporis.
 
 
-[0920A] {#pl.198.0920a}
+[920A] {#pl.198.920a}
 Theodosii vita fuit annis bis duodenis, Cujus et Ecclesiis ornatus tempore venit, Hic et imaginibus ordine stare dedit.
 Gregorius cum Theodosio stat papa secundus, Annis ipse decem fuit Urbis et Orbis alumnus, Ter ternos menses, ter tulit octo dies.
 Tempore Gregorii praesul Bonifacius exstat, Sede Moguntina miracula plurima praestat, Gratia baptismi Teutona regna tulit.
@@ -1199,71 +1198,71 @@ GODEFRIDI VITERBIENSIS PANTHEON.
 ### PARS DECIMA SEPTIMA. IMPERIUM TRANSFERTUR AD FRANCOS.
 
 
-[0919] {#pl.198.0919}
+[919] {#pl.198.919}
 PARS DECIMA SEPTIMA. IMPERIUM TRANSFERTUR AD FRANCOS.
 
 ### Prooemium auctoris.
 Prooemium auctoris.
 
 
-[0919B] {#pl.198.0919b}
+[919B] {#pl.198.919b}
 Superius promisisse me memini narraturum qualiter Franci, quorum facimus hic mentionem, in Galliam venerunt, et qualiter a Romanorum principatu sejuncti, in propria sua auctoritate et potestate manere coeperunt.
 Tempore igitur quo Aeneas post Trojae destructionem in Italiam venit, Priamus junior, nepos magni Priami ex sorore, et cum eo Antenor, Trojanorum princeps, cum 13,000, per mare Illyricum in Venetias venerunt. Ibique Paduam civitatem aedificantes, in qua hodie ipse Antenor honorifice sepultus, more regio invenitur, per Maeotidas paludes in Scythiam regionem sedes suas posuerunt, civitatem Sicambriam aedificantes, unde etiam Sicambri sunt nominati.
 
 
-[0919C] {#pl.198.0919c}
+[919C] {#pl.198.919c}
 Cum autem toto orbe in provinciam Romanorum subacto, ipsi etiam inter alios subacti fuissent, elapso tempore Germaniam occupaverunt, ubi etiam Germani de caetero sunt vocati.
 Deinde cum imperator Valentinianus impugnatos Alanos, et inter Maeotidas paludes receptos, delere non potuisset, edictum protulit, ut gens quaecunque Alanos vinceret ac deleret, per decem annos proximos libera esset ab omni tributo. Quare Germani, ipsius gloriae cupidi, adversus Alanos movent exercitum, eosque vincunt, et omnino exstinguunt, unde per decem annos liberi a tributo fuerunt; et propter eamdem victoriam a Valentiniano imperatore Franci, id est feroces, sunt perpetuo appellati.
 Expletis autem decem annis dum Romani a Francis solita tributa repeterent, Franci ob ipsam libertatem effrenes jam facti, ipsum tributum solvere renuerunt. Habuerunt autem inter se principes antiquos, ut dixi, Priamum et Antenorem. Qua propter dum a Romanis contra eos pugnatur, occiso in praelio Priamo rege eorum, in partes regni Thuringiae se contulerunt cum principibus suis, filiis scilicet Priami, et Antenoris, nomine Marcomede et Sunone. Porro defuncto Sunone, communicato consilio, filium Marcomedis, nomine Pharamundum, regem sibi creaverunt.
 
 
-[0920B] {#pl.198.0920b}
+[920B] {#pl.198.920b}
 Leges quoque per auctores suos Guisogastaldum et Salagastum compositas, extunc habere coeperunt. A Salagasto illo lex Salica nomen accepit; qua lege usque hodie Franci utuntur, qui etiam Salici nuncupantur. Mortuo autem Pharamundo, filius ejus Crinitus successit, a quo Francorum reges Criniti sunt appellati.
 
 
-[0920C] {#pl.198.0920c}
+[920C] {#pl.198.920c}
 His temporibus Francia crescere, Roma autem minui coepit, ut supra dixi. Gentes enim quae subactae Romanis fuerant, jam per se ipsas regnare didicerunt. Romani e converso, qui semper imperaverant, servire gentibus cogebantur. Gothi enim cum ipsam Urbem essent depopulati, ultra Ligerim fluvium in Gallia consederunt. Burgundiones quoque juxta Rhodanum habitaverunt; qui et ipsi paulo post reges habere coeperunt. Sic etiam Franci, Rheno transmisso, Romanos, qui illic habitabant, fugaverunt. Postea captis urbibus Tornaco et Cameraco, atque inde paulatim progressi Remis, Suessonam et Aurelianum, et Coloniam, quae tunc dicebatur Agrippina, Treverim, ac pene totam Galliam, atque Germaniam, ab Aquitania usque in Bavariam sibi vindicant atque subjiciunt. Clodovaeo rege Francorum defuncto, Merovaeus filius ejus, a quo Franci Merovaei sunt appellati, successit in regnum. Quo moriente, Hildericus successit. Qui dum luxuriose viveret, a suis expellitur a regno, et ad regem Thuringorum, Bisinum nomine, secessit: a quo humaniter receptus, uxorem suam Bisinam, reginam pulcherrimam, latenter tetigit. Postea idem Hildericus, iterum in regnum Francorum, per interventum amicorum suorum receptus est. Post cujus vestigia secuta est Bisina regina; quae, interrogante Hilderico rege ad quid venisset, respondit: « Ad te venio, tecum permansura. » Tenuit itaque rex eam pro uxore, genuitque ex ea filium Clodovaeum. Sed dum Hildericus expulsus a regno, in Thuringia, ut diximus, moraretur, Aegidius quidam Romanus loco ejus substitutus est in regno Francorum. Post octo annos Hildericus revocatus in regnum, urbem Agrippinam invadit, et ejectis inde omnibus Romanis, qui Aegidio favere videbantur, suos fautores imposuit Francos: unde et eamdem urbem, quae usque in illud tempus dicebatur Agrippina, praecepit propter incolatum Francorum perpetuo Coloniam appellari. Mortuo autem Aegidio, filius ejus Siagrius in civitate Suessona regnavit.
 
 
-[0921B] {#pl.198.0921b}
+[921B] {#pl.198.921b}
 Hildericus rex, vita decedens, Clodovaeo filio suo regnum dimisit. Iste Clodovaeus primus Christianus fuit inter reges Francorum, a beato Remigio baptizatus. Siagrius filius Aegidii, dum contra Clodovaeum regnare aut certare non posset, secessit ad Alaricum regem Wisigothorum, qui Alaricus, nonus erat ab Alarico Magno rege Gothorum, a quo supra diximus, Romam captam, et depopulatam. Siagrius a Clodovaeo reposcitur. Alaricus ei eum remittit. Qui remissus, necatur; omnesque Romani, qui tunc in Galliis habitabant, ita sunt exterminati, ut nec unus posset in omnibus Galliis reperiri.
 
 
-[0921C] {#pl.198.0921c}
+[921C] {#pl.198.921c}
 Videntur mihi Franci in illis temporibus linguam Romanam, qua usque hodie utuntur, ab illis Romanis qui habitaverant didicisse. Quae autem lingua eis prius fuerit naturaliter, nos ignoramus. Itaque Clodovaeus subjugatis Alemannis, jam Christianus factus, Gothis, et Aquitanis bellum indicit. Quo dum pergeret, votum vovit beato Martino apud Turonum; qui jam CXII, annos post obitum suum habebat. Cumque triumphasset in Gothos, et Alaricum eorum regem occidisset, reversus Turonum, gratias egit Deo et beato Martino. Ditata etiam tunc ecclesia Sancti Martini, equum suum, quem prius iturus ad praelium dederat Sancto Martino, per suam pecuniam redimere volens, centum solidos custodi ecclesiae, pro equi ipsius redemptione transmisit. Equus vero stetit immobilis. Hoc audiens rex, considerat beatum Martinum illud equi pretium parvipendisse. Quare et alios centum solidos insuper pro equi redemptione porrexit: quibus enim datis, velociter secutus est equus, et regi praesentatus. Unde fertur dixisse Clodovaeus: « Sanctus Martinus est bonus auxiliator, sed carus negotiator. »
 
 
-[0922A] {#pl.198.0922a}
+[922A] {#pl.198.922a}
 Haec omnia de origine Francorum ponimus in hoc loco, sub titulo Leonis imperatoris, cujus temporibus Graeci dominium Romae omnino perdiderunt, et Franci imperium Romanum in Occidente habere coeperunt. Primo quidem per Carolum Martellum ducem Francorum, quem Pipinus Grossus majordomus, genuit ex Alpheida ducissa, occulto coitu. Deinde per Pipinum Nanum, filium ipsius Caroli Martelli. Postea per Carolum Magnum, filium Pipini Nani, primum imperatorem Francorum. Deinde per Ludovicum filium Caroli; et deinceps usque in praesentem diem; sicut in posterum per distincta capitula suis locis et temporibus, auctore Deo, referemus.
 
 ### De ultimo Leone imperatore Graecorum, LXVI ab Augusto; cujus temporibus imperium Graecorum ad Francos est devolutum; et de Romanis pontificibus illius temporis, et chronica diversorum.
 
 
-[0922B] {#pl.198.0922b}
+[922B] {#pl.198.922b}
 De ultimo Leone imperatore Graecorum, LXVI ab Augusto; cujus temporibus imperium Graecorum ad Francos est devolutum; et de Romanis pontificibus illius temporis, et chronica diversorum.
 Caesaris imperium nunc fertur adesse Leonis, Sedecies ductis annis fert lora decoris, Ultimus est ipse quem sua Roma colit. Gregorius sedit cum Caesare papa Leone, Annis rite decem Romanum gessit honorem, Menses ter ternos addita vita fovet. Insuper ad requiem pertulit octo dies. Carolus Martellus dux Francorum regna regebat, Pipinus Nanus dux tunc cum patre sedebat, Plurima Gothorum bella frequenter erant. Graecorum reges hucusque licet memorari, Quos loquor Italiae tunc imperio dominari, Nunc et in Italia Graeco corona cadit. Vertimur ad Francos, quorum virtute tueri Itala gens poterit, securaque Roma teneri: Carolus Martellus tutor et auctor erit. Pipinus Nanus fieri rex inde meretur, Qui post Martellum papalia jura tuetur, Fit quoque patricius, fert et in Urbe decus. Carolus imperium poterit post ista mereri Cujus et Ecclesia poterit virtute tueri, Ejus ab imperio Graeca corona perit.
 
 ### De genealogia Caroli Magni, a temporibus atavi sui Pipini Grossi, et qualiter ipsa progenies obtinuit regnum Francorum: quae postea sortita est Romanum imperium, et totum orbem.
 
 
-[0922D] {#pl.198.0922d}
+[922D] {#pl.198.922d}
 De genealogia Caroli Magni, a temporibus atavi sui Pipini Grossi, et qualiter ipsa progenies obtinuit regnum Francorum: quae postea sortita est Romanum imperium, et totum orbem.
 Anno ab Incarnatione Domini 710, mortuo Dagoberto minore, rege Francorum, filius ejus parvulus in tutela Pipini Grossi, qui erat majordomus, remansit. Qui etiam post pauca per insidias quorumdam periit. Tunc Grimoaldus filius legitimus Pipini Grossi, regnum usurpans, a consanguineis Dagoberti regis defuncti captus est, et tandiu in arcta custodia detentus, donec ibi mortuus est.
 Eodem tempore pars illa Galliae, in qua est Sequana fluvius et Ligeris, vocabatur Gaudina: ubi duo reguli fratres, ex consilio matris, invadunt regnum Francorum, id est Theutonicorum, super Rhenum fluvium, cum ibi tunc rex non esset. Et primo impetu urbem Wormatiam invadunt, ubi a Francis bello repressi, iterum reparatis viribus civitatem Moguntiam obsidione cingunt. Ad haec Franci regem non habentes, Carolum Martellum, filium Pipini Grossi, natum ex Alpheida, regem facere decreverunt: qui coronam quidem recipere renuit; sed vexillum eorum contra Gaudinos suscepit, et cum regibus praefatis praelio conserto, utrumque regem manu sua in praelio occidit atque cum ipsa victoria praecedens Remis, et Parisiis, omnem Gaudinam provinciam subjugavit.
 
 
-[0923A] {#pl.198.0923a}
+[923A] {#pl.198.923a}
 Tunc idem Carolus Martellus perpetuo decreto constituit illam provinciam Gaudinam eo nomine non nominari, sed Francigenam appelari, in lingua vero Theutonica, jussit eamdem provinciam vocari nomine suo Carlingam, et eos homines nomine suo vocari Carlingos, sicut a Caesare Caesarea dicitur; quod vocabulum omnes Theutonici usque hodie servaverunt. Dicunt enim: Vado in Carlingam, venio de Carlinga, homo ille Carlingus est, et linguam habet Carlingam. In lingua autem Latina, vocant eos Francigenas, quasi genitos a Francis. Theutonicos vero occidentales, id est cis citraque regnum, Francos vocant. Terram quoque ipsam Franciam a Francis dicunt. Franconiam quoque, a quodam duce eorum Francone, vocare eam consueverunt. Itaque de ipso Carolo Martello, qualis fuerit et quot filios reliquerit, dicamus.
 
 ### De Carolo Martello.
 
 
-[0923C] {#pl.198.0923c}
+[923C] {#pl.198.923c}
 De Carolo Martello.
 Anno igitur ab Incarnat. Domini 714, majordomus erat iste praefatus Carolus, cognomine Martellus, qui pater Pipini Nani fuit, et avus Caroli Magni, qui dux et majordomus Francorum existens, natus ex Alpheida ducissa per concubinatum, ex patre duce Pipino Grosso, sua prudentia omnes Gallias, et Hispanias vicit et subjugavit; et Ecclesiam Romanam, atque Italiam a Gothis liberavit, et ipse primus decimas Ecclesiarum consensu papae Zachariae, militibus dedit in feudum, pro Ecclesiae Dei necessitate. Eo tempore Beda presbyter obiit, nono Kalendas Junii, qui multa scripta Ecclesiis contulit.
 
 
-[0923D] {#pl.198.0923d}
+[923D] {#pl.198.923d}
 Carolus Martellus reliquit duos filios, Pipinum et Carlomannum, qui simul duces et majoresdomus Francorum dicebantur. Sed post annos IV Carlomannus fecit se monachum in Monte Casino. Pipinus vero per papam Zachariam, ex electione Francorum, factus est rex Francorum, Hildrico ignavo rege per Francos tunc monacho in monasterium misso. De Pipino vero natus est Carolus Magnus. Caetera versus habent, de Leone imperatore, et Carolo Martello:
 
 ### De primo adventu Gothorum in Italiam, tempore Leonis, imperatoris Graecorum, quando Carolus Martellus Italiam a Gothis liberavit.
@@ -1271,7 +1270,7 @@ De primo adventu Gothorum in Italiam, tempore Leonis, imperatoris Graecorum, qua
 Caesare Graecorum diadema tenente Leone, Plaga venit Romae, pax deperit a regione, Gothica nam rabies praelia dira movet.
 
 
-[0924A] {#pl.198.0924a}
+[924A] {#pl.198.924a}
 Ad scelus edoctos peperit Guasconia Gothos, Copia Gothorum genus est speciesque malorum, Viribus ipsorum praeda fit omne solum.
 Marte premunt Ligures pariunt hinc inde dolores, Thuscia conteritur, sentit quoque Roma furores, Itala terra dolet, mors erat ante fores.
 Roma requirit opem; Leo non dedit; inde quirites Amodo per Francos satagunt has tollere lites Theutonici veniunt, Francia signa nitent.
@@ -1279,7 +1278,7 @@ Gregorio papa totoque petente senatu, Carolus Martellus committere bella vocatur
 Militis ad pretium decimas respublica donat, Papa vocat proceres, veniant defendere Romam. His dedit Ecclesia tunc decimata bona.
 
 
-[0924B] {#pl.198.0924b}
+[924B] {#pl.198.924b}
 Copia Gothorum Martelli marte fugatur, Roma reformatur, pax Ecclesiae reparatur, Gloria Francorum fulget in Urbe caput.
 
 ### De morte et sepultura Caroli Martelli, et de filio ejus Pipino Nano, cum duobus fratribus suis.
@@ -1289,28 +1288,28 @@ Anno ab Incarnatione Domini 743, defuncto Carolo Martello, et sepulto eo in Ligu
 ### His temporibus Pipinus dux Francorum factus est patricius Romanorum.
 
 
-[0924C] {#pl.198.0924c}
+[924C] {#pl.198.924c}
 His temporibus Pipinus dux Francorum factus est patricius Romanorum.
 Anno ab Incarnatione Domini 751, cum in regno Francorum regibus solo nomine regnantibus, majordomus omnem regni administrationem ac potestatem haberet, et Ecclesia a Gothis, atque a Longobardis afflicta instanter a Francis auxilia postulasset Pipinus, dictus Nanus, cum esset majordomus, ad Zachariam papam legatos suos, Burchardum scilicet Guerzeburgensem episcopum, et Pholradum capellanum suum, gratia sciscitandi transmisit; et quid de regno Francorum ei videretur agendum quaesivit. Papa itaque melius esse illum regem, qui regni totius curam et potestatem habet, quam illum, qui solo nomine rex est, remandavit. Stabat enim in rege sola nominis umbra; in Pipino vero potestas et dignitas efficaciter apparebat. Erat tunc Hildericus rex ignavus et inutilis, ex antiquorum regum Francorum genealogia, qui reges a Mirovaeo, filio Clodii, omnes Mirovaei fuerant appellati, qui etiam inane regis nomen habebant. Reversi sunt igitur Pipini ab Urbe legati, et omnis Gallia consilio papae Zachariae libenter consensit.
 
 ### Pipinus fit rex Francorum.
 
 
-[0925A] {#pl.198.0925a}
+[925A] {#pl.198.925a}
 Pipinus fit rex Francorum.
 Anno igitur ab Incarnat. Domini 752, auctoritate papae Zachariae, Pipinus a Bonifacio Moguntino archiepiscopo, aliisque regni principibus, in civitate Suessiona, in regnum eligitur. Sequenti anno, papa Zacharia defuncto, Stephanus papa successit. Qui cum ab Agistulpho rege Lombardorum multa mala pateretur, Pipino a praelio Saxonum revertenti, ubi etiam de morte fratris sui Griphonis nuntium recepit, occurrit in villa, quae dicitur Carisius, rogans eum ut Ecclesiae Romanae succurrat. Caetera versus habent:
 
 ### De Gothis, et de Lombardis, a quibus Pipinus Ecclesiam Romanam, et totam Italiam liberavit.
 
 
-[0925B] {#pl.198.0925b}
+[925B] {#pl.198.925b}
 De Gothis, et de Lombardis, a quibus Pipinus Ecclesiam Romanam, et totam Italiam liberavit.
 Marte prius Gothis procul a regione remotis, Gens venit Hunnorum, Ligurum contraria votis, Omnibus Italicis perniciosa locis.
 Haec gens bella gerens dum dimicat hoste minante, Femina pugnando crines sibi porrigit ante, Barbaque mentita, pendula pendet ita.
 Mirantur Ligures longas sub pectore barbas, Cumque vident barbas, metuunt, quasi bestia larvas, Gens Ligurum timuit, cessit, et arma dedit.
 
 
-[0925C] {#pl.198.0925c}
+[925C] {#pl.198.925c}
 Sic Longobarda meruit gens illa vocari, Nisa super Ligures hoc ingenio dominari, Vicit et Apuliam, littore, rure, mari.
 Rex Lombardus erat Luprandus in urbe Papia, Qui gravat Ecclesiam, Romam premit usque Sutriam Nec patitur patriam pacis habere viam.
 Papa coarctatur. Leo Caesar ad ista vocatur; Spes ibi nulla datur, rex Francorum rogitatur, Sed neque rex venit, cum foret umbra caput.
@@ -1318,7 +1317,7 @@ Hildericus tunc ignavus regnasse videtur, Qui neque Francorum regnum virtute tue
 Pipinus dux Francorum sua regna tueri Curat, et ipse domusmajor censetur haberi, Rex et patricius qui cito magnus erit.
 
 
-[0925D] {#pl.198.0925d}
+[925D] {#pl.198.925d}
 Pipinus dux Francorum tunc regna regebat, Regis et officium plene sub rege tenebat, Rex ibi tunc vacuo nomine vilis erat.
 Coram principibus dum rex in sede sederet, Nil ibi praeciperet, nisi dux prius ille juberet, Jura, potestatem, dux erat ipse gerens.
 Rex erat Hildricus, qui tunc regnasse putatur, Umbra fuit regis, non rex, si jure notatur, Francia si poterit non erit umbra caput.
@@ -1326,7 +1325,7 @@ Tunc rex Luprandus regnabat in urbe Papia, Opprimit et Romam, simul et papam Zac
 Dum regimen regni Francorum Nanus haberet, Rex tamen Hildricus vacuus vilisque sederet, Nanus apostolico scripserat ista ferens:
 
 
-[0926A] {#pl.198.0926a}
+[926A] {#pl.198.926a}
 « Si cupis Ecclesias regni virtute juvari, Praecipias regem validum fortemque levari, Robur ad haec patriae nos retinemus, ait;
 Nam rex Hildricus, cui nomen Francia praestat, Res quasi funesta, cui non datur ulla potestas, Nudum nomen habet, sed mihi terra favet.
 Scribe, Pater, Francis, pete, suggere praecipe semper, Ut faciant regem patria gladioque potentem, Nam nihil auxilii principis umbra facit. »
@@ -1334,7 +1333,7 @@ Littera papalis Francis celeberrima venit, Erigitur solium, Pipino gloria cedit.
 Hildericus factus monachus, caput ipse totondit, Seque monasterio sub religione recondit, Sic fortuna fuit, sic rota versa ruit.
 
 
-[0926B] {#pl.198.0926b}
+[926B] {#pl.198.926b}
 Sede Moguntina regem Bonifacius ungit, Regis ad obsequium se Francia subdita jungit, Ad regem Nanum cedit ubique salus.
 Sic probitate sua regnum Pipinus adegit, Corpore qui minimus res ad meliora redegit, Et melius reliquis subdita regna regit.
 Ejus sponsa fuit grandis pede nomine Bertha, Venit ab Ungaria, sed Graeca matre reperta, Caesaris Heraclii filia namque fuit.
@@ -1344,7 +1343,7 @@ Ex hac mistura fit summa corona futura, Carolus est Magnus quem Berta fuit parit
 Chronicum.
 
 
-[0926C] {#pl.198.0926c}
+[926C] {#pl.198.926c}
 Trojanam propaginem in duo genera regum quondam fuisse divisam, id est in Aeneam et Priamum juniorem. Aeneas venit in Italiam, a quo omnes Romani reges et imperatores exierunt. Priamus vero junior ivit in Germaniam, a quo omnes Germani, sive Theutonici reges nati sunt. Istae itaque duae progenies, a Troja venientes, in unum Carolum Magnum concurrunt, cum sit Theutonicus patre, et Romanus sive Graecus a matre Berta.
 
 ### Pipini origo.
@@ -1352,7 +1351,7 @@ Pipini origo.
 In duo divisa Trojana propago parentes, Jungitur in Bertae Pipini semine ventre Semine Pipini Troja fit una sibi.
 
 
-[0926D] {#pl.198.0926d}
+[926D] {#pl.198.926d}
 Si modo Theutonica, Romanaque germina quaeres, Gemma parentelae stat Carolus unicus haeres, Romuleus matre, Theutonicusque patre.
 Pipini regis digressio scripta quiescat, Contra Lombardos Pipini gesta patescant, Qualiter Ecclesiam juverit ecce canam.
 
@@ -1363,12 +1362,12 @@ Anno ab Incarnatione Domini 754, Pipinus per Stephanum papam a fidelitate Hilder
 ### Chronicum.
 
 
-[0927A] {#pl.198.0927a}
+[927A] {#pl.198.927a}
 Chronicum.
 Anno autem ab Incarnat. Domini 755, Pipinus rogatus a papa Stephano, contra Astulphum regem Longobardorum movet exercitum, et Italiam intrare disponit. Cum autem Longobardi per angusta montium positis ante se ad tuitionem validis muris, defensionem sibi parassent, Pipinus, occisis ex eis plurimis, murorum claustra confregit, et pertransiens, in plano Lombardiae resedit. Astulphus rex in Papiam se colligit, ubi a Pipino obsessus XL obsides dare, atque insuper jurare compellitur, ne Romanam Ecclesiam amplius infestaret, ubi Stephano papa honorifice cum militia Francorum Romam remisso, ipse in Franciam remeavit. Hoc anno Bonifacius Moguntinus archiepiscopus, qui Ecclesiam Fuldensem, aliasque multas fundaverat, a Frisonibus, quibus praedicaverat, martyrio coronatur.
 
 
-[0927B] {#pl.198.0927b}
+[927B] {#pl.198.927b}
 Caetera, si qua placent, versibus acta patent.
 
 ### De obitu Luprandi regis Lombardorum, et de Astulphi regis exaltatione, et de primo introitu Pipini in Italiam.
@@ -1377,14 +1376,14 @@ Luprandus moritur, Astulphus sede levatur, Cujus et Ecclesia graviore furore gra
 Aurea Romanus sibi ferre tributa jubetur, Romanus praesul nusquam sua jura tuetur, Graeci dissimulant, nec sua regna juvant.
 
 
-[0927C] {#pl.198.0927c}
+[927C] {#pl.198.927c}
 Nunc prece Pipinum repetunt ad praelia primum Vincere Ticinum, regemque repellat ad imum, Liberet Italiam Romuleumque sinum.
 Venit, et obsedit regem, pariterque coegit Reddere Romanis quae tunc Astulphus abegit, Gratia fit regi, qui loca sancta regit.
 Visitat almificam Pipinus in agmine Romam, Nec tamen in Roma voluit gestare coronam, Fit modo patricius, nomen honorque tonat.
 Inde Moguntinas patriae remeavit ad aedes, Regia Francorum quae tunc erat inclyta sedes, Qua Germanorum gloria summa sedet.
 
 
-[0927D] {#pl.198.0927d}
+[927D] {#pl.198.927d}
 Dum rex Luprandus regnaret in urbe Papia. Papa prius dictus sua fata tulit Zacharias, Annis vita decem, bis quoque mense sedet.
 Ter senos numerando dies superaddis ad annos, Erigitur Stephanus Romae praesul venerandus, Cujus et a studiis pax rediviva fuit.
 
@@ -1393,11 +1392,11 @@ De secunda rebellione Astulphi regis, et de secunda victoria Pipini super eum
 Rex Lombardorum Astulphus, post Pipini discessionem, ruptis promissionibus adversus Ecclesiam saevior solito apparebat. Unde Pipinus iterum cum fortitudine Italiam ingreditur; rursusque Astulphus in Papia obsessus, omnia corrigere, fortioribus promissionibus et pluribus obsidibus coarctatur. Insuper Ecclesiae Ravennam cum quibusdam aliis urbibus coactus est resignare. Ipse autem Pipinus in Galliam est reversus.
 
 
-[0928A] {#pl.198.0928a}
+[928A] {#pl.198.928a}
 Sequenti anno, Graecorum regno, sicut supra taxavimus decrescente, Francorum autem regno plurimum jam sublimato, legati Constantini Augusti de Graecia cum magnis muneribus ad Pipinum venerunt, apud Compendium. Thassilo quoque dux Bavarorum cum suis principibus tunc regi Pipino fidelitatem et subjectionem exhibuit. Post haec etiam Saxones gravissimo bello Pipinus devicit, et tributarios fecit. Non multo post Guaifarium magnum Aquitaniae ducem praelio pressit, et obsides dare coegit. Iterum dux Guaifarius ab Aquitania, Thassilo etiam dux ab Aguaria, incipiunt rebellare. Pipinus post diversa praelia, Guaifarium interfecit. Thassilonem quoque sufficienter oppressum subjugavit. Deinde Turonis infirmatur Pipinus, et Parisios deportatus, anno XIV a die qua in regem unctus est, anno vero ex quo post patrem suum acceperat principatum XXIII, diem obiit, relinquens duos filios, Carolum et Carlomannum.
 
 
-[0928B] {#pl.198.0928b}
+[928B] {#pl.198.928b}
 Caetera versifice pagina nostra refert.
 
 ### Item de eodem Pipino, versifice narramus.
@@ -1407,7 +1406,7 @@ Praesul ab Astulpho queritur tormenta moveri, Vita petit cleri Pipini more tueri
 Alpibus evectus celeri Pipinus hiatu, Milite congreditur, Astulphus marte fugatur Urbe sua clausus quaerere pacta datur.
 
 
-[0928C] {#pl.198.0928c}
+[928C] {#pl.198.928c}
 Jurat, et obsidibus sua quaestio tota ligatur, Amodo si papa Lombarda peste gravatur. Auferat obsidibus regia poena caput.
 Pace reformata, Petro datur hostia grata, Francia Brachata, loca visitat illa beata, Et redit in patriam, pace manente rata.
 
@@ -1417,7 +1416,7 @@ Astulphi regis dum vita die breviatur, Rachisius frater monachus regnare paratur
 Divisis populis, et regibus his tribulatis, Arma premunt armis, et pluribus inde necatis Oppositis cuneis pugnat uterque satis.
 
 
-[0928D] {#pl.198.0928d}
+[928D] {#pl.198.928d}
 Nunc Desiderio Stephanus dat papa favorem, Jurat et ille sibi, non laedere prorsus honorem, Quem super Italicos papa tenere solet.
 Rachisius cedit monachus, pars altera sedit, Gens Ligurum Desiderio reverenter obedit, Nam sibi subsidii tempora papa dedit.
 Rara fides Liguris; violat rex foedera pacis, Foederis ante dati jam nexibus evacuatis, Concutitur gratis papa dolore satis.
@@ -1427,25 +1426,25 @@ Haec ubi Roma sapit, doluit rebus variatis, Stat quasi fracta ratis, vel praeda 
 Carolus Magnus, filius Pipini, erigitur in regnum Francorum, mortuo Pipino.
 
 
-[0929A] {#pl.198.0929a}
+[929A] {#pl.198.929a}
 Anno ab Incarnat. Domini 768, imperante adhuc in Graecia Constantino quinto, Carolus Magnus, filius Pipini Nani, regnum dividit cum fratre suo Carlomanno, et incipit regnare. Iste primo loco Hunaldum, qui occiso duce Guaifario, bellum in Aquitania renovabat, ad Lupum ducem Guasconiae fugavit, et postmodum, tam ipsum quam Lupum in deditionem accepit. Inde sequenti anno in Wormatia generali curia celebrata, limina apostolorum causa orationis visitare disponit. Anno tertio regni ejus, Carlomannus frater ejus moritur, et uxor ejus cum filiis ad Desiderium regem Lombardorum confugit.
 Carolus itaque jam solus regnum adeptus, Saxoniam cum exercitu ingreditur, omnibusque ferro et igne vastatis, acceptis inde obsidibus, revertitur; dehinc rogatu Adriani papae Italiam ingreditur, et Desiderium Longobardorum regem Ticini obsidione inclusit. Ibique dimisso exercitu, Romam orationis gratia pergit. Inde reversus urbem fatigatam ad deditionem compulit, regemque captivum abduxit.
 
 
-[0929B] {#pl.198.0929b}
+[929B] {#pl.198.929b}
 Inter haec Saxones, absentia regis elati, fide postposita, contigua terrae sua loca populantur. Porro rex subacta Italia, reversus in Franciam, tripartito ordine militum Saxoniam ingreditur, incendiisque vastata terra, praedam immensam diripuit, et non multo post regressus, denuo ab eis obsides accepit.
 His diebus Constantinus persecutor, trigesimo quinto imperii sui anno mortuus est, eique filius suus Leo successit, et Graecorum monarchiam per sex annos satis debiliter tenuit in Graecia.
 
 ### De Leone imperatore Graecorum sexagesimo primo supra memorato, et chronica ipsius temporis.
 
 
-[0929C] {#pl.198.0929c}
+[929C] {#pl.198.929c}
 De Leone imperatore Graecorum sexagesimo primo supra memorato, et chronica ipsius temporis.
 Anno igitur ab Incarnatione Domini 776, Leo, sexagesimus sextus ab Augusto, imperium Graecorum accepit. Hic primo visus est mitior: unde et principes filium ejus imperatorem postulant.
 Per idem tempus Saxones more suo, non semel, sed saepe pactum mentientes Carolus diversis praeliis pressit, ac plurimis ex eis fidem Christianam accipere persuasit. Porro Leo imperator, sexto imperii sui anno moritur.
 
 
-[0929D] {#pl.198.0929d}
+[929D] {#pl.198.929d}
 Caetera versifice gesta referre placet:
 
 ### Item de Pipino, et de generatione ipsius, versifice narramus; et quomodo Carolus vocatus est in auxilium Romanae Ecclesiae in Italiam.
@@ -1455,7 +1454,7 @@ Dupla fuit juveni mensura pusilla parentis, Major erat probitas, species, audaci
 Nunc moritur Stephanus memoratus papa secundus; Annis quinque suo viguit sub dogmate mundus. Insuper in finem pertulit octo dies.
 
 
-[0930A] {#pl.198.0930a}
+[930A] {#pl.198.930a}
 Tertius accedit Stephanus Romae venerandus, Quem Desiderius perturbat ubique tyrannus, Temporis exigui vir modo papa fuit.
 Nam tribus hic annis et mensis quinque resedit, Ter senos superaddo dies, quibus ipse resedit, Cui Desiderius tempora torva dedit.
 Erigitur post hunc Adrianus papa beatus, Cui Desiderius perturbat pontificatum; Hic et opem Caroli pressus ubique petit.
@@ -1463,7 +1462,7 @@ Vixit Adrianus viginti quatuor annis, Addo decem menses, denosque dies numerando
 Carolus egregius papalia scripta relegit, Scribit ei papa mala quae Lombardus adegit, Et petit ut Christi conferat arma gregi
 
 
-[0930B] {#pl.198.0930b}
+[930B] {#pl.198.930b}
 Francorum proceres pariter cum rege rogantur, Ut simul Ecclesiam virtute sua tueantur, Actaque Pipini commemorantur ibi.
 Fertur ad haec procerum sententia talis haberi Si velit Ecclesia Francorum marte tueri, Carolus imperio praeficiendus erit.
 Nam labor est vacuus sic Italiam superari, Ni maneat princeps, qui possit ei dominari, Gestet et imperii jura colore pari;
@@ -1471,7 +1470,7 @@ Qui tenet archiva, quae saepe cadunt recidiva, Tempora passiva sibi sunt, sed pa
 Sit rex Francorum Romae dominus dominorum, Imperium teneat, terram premat Italicorum, Atque super Danaos auferat omne solum.
 
 
-[0930C] {#pl.198.0930c}
+[930C] {#pl.198.930c}
 Regis opem precibus dum Roma per omnia quaerit, Dum petit ut patriam dignetur ab hoste tueri, Dicit ut imperium tollat ut alter heri.
 Rex ait: « Italicos ego renuo ferre labores, Ni simul Italicos habeam constanter honores, Qui mihi, si fierent, pax valitura foret.
 Praelia Pipini perpendo mei genitoris, Quanta super Ligures probus intulit arma doloris, Nec tamen abstinuit turba renisa dolis. »
@@ -1479,7 +1478,7 @@ Non valet Italica sine principe terra teneri, Si requiem cleri cupitis sine rege
 Nil valet archatus dum nullus eo dominatur, Nec valet imperium nisi Caesaris ense regatur, Subjectam patriam regia norma parat.
 
 
-[0930D] {#pl.198.0930d}
+[930D] {#pl.198.930d}
 Roma potens viguit dum Caesar in Urbe resedit, Publica res crevit, gens Itala pace quievit, Terra suis dominis digna tributa dedit.
 Tempora quae memini, si Roma cupit reparari Aut Desiderii regis scelus evacuari, Expedit imperii quae peto jura dari.
 Rex ubi verba dedit, populus petit arma moveri, Jura sui cleri petit, optat et ipse tueri, Nam Desiderii Roma furore perit.
@@ -1487,14 +1486,14 @@ Curia Francorum precibus consentit eorum, Tollat ut imperium victoria Theutonico
 Signa movent proceres, rex praecipit arma parari, Transit et ad Ligures, quibus a modo vult dominari, Sed Desiderium praelia dira parit.
 
 
-[0931A] {#pl.198.0931a}
+[931A] {#pl.198.931a}
 Campus apud Ligures Mortaria rite vocatur, Rex ubi congreditur, Ligurum pars victa fugatur, Sic Desiderii copia terga dedit.
 Pro nece multorum, quae facta fuit populorum, Dicitur illorum Mortaria nomen agrorum, Quae peregrinorum stat modo grande forum.
 Tunc duo consocii meritis vitaque beati, Amis et Amilius parili sunt marte necati, Carolus his tribuit digna sepulcra satis.
 Obsidet egregiam modo rex cum rege Papiam, Et jubet ut gladiis Francorum subdita fiat, Reddat et Ecclesiae quae male rapta tenet.
 
 
-[0931B] {#pl.198.0931b}
+[931B] {#pl.198.931b}
 Urbs nimis obsessa dolet, igne fameque repressa. Vulnere defessa Lombarda superbia cessat, Et licet invita, clausa remansit ita.
 Dux ibi mirandus tenuit vexilla Rolandus, Sic et Oliverius socia probitate notandus, Hos pro rege duces tunc habuere truces.
 Visitat interea regina potentia Romam, Nec modo Caesaream voluit captare coronam, Orat, et ad Ligures signa reversa volant.
@@ -1502,7 +1501,7 @@ Carolus Italiam, postquam remeavit ab Urbe Visitat et superat, fiscoque subesse 
 Rex Desiderius, quem marte recluserat intus, Traditur exsilio pariter cum conjuge vinctus, Cujus Aquisgrani carcere vita cadit.
 
 
-[0931C] {#pl.198.0931c}
+[931C] {#pl.198.931c}
 Dum Desiderium regem rex Carolus angit, Ante ducentenis et quinque fluentibus annis, Itala Lombardis subdita terra fuit.
 
 ### Historia Lombardorum, qui prius Vinuli vocabantur.
@@ -1510,88 +1509,88 @@ Historia Lombardorum, qui prius Vinuli vocabantur.
 Duo duces Lombardorum ab insula Scatinavia fuerunt, Hibor scilicet et Hangio, quorum mater fuit Gambara, sapientissima. Isti tunc egressi, in finibus Oceani maris, sub rupe quae vocatur Altissima, septem viros a longissimis temporibus ibi positos, inveniunt dormientes. Romano more pretiose vestitos, et tam vestibus quam corpore incorruptos: de quibus cum unum quidam vestibus exspoliare tentasset, tangentis eos manus protinus aruerunt: propter quod alii omnes amplius eos attingere non tentaverunt. Locus autem ille, et ipsa provincia, et populi illi, Vinuli vocantur, et crudis carnibus vescuntur, et sanguinem bibunt, sicut Historia Lombardorum testatur. Crudis etiam et hispidis coriis bestiarum, quasi cervis consimilibus induuntur; et nunquam sine arcu tenso, et sine sagittis incedunt. Omni tempore nives habent, et in quibusdam locis eorum tempore aestivo dies clara in medio noctis nostrae habetur, et quasi tunc sine noctibus esse videntur. Dum apud nos est solstitium, sol tamen ibi non videtur. Dies ibi minores sunt quam alibi: sed noctes longiores, quia scilicet quanto ibi a sole longius disceditur, tanto sol ipse terrae vicinior apparet, et umbrae longiores excrescunt.
 
 
-[0932A] {#pl.198.0932a}
+[932A] {#pl.198.932a}
 Lombardi, a Scantinavia exeuntes cum ducibus supradictis, in regione Scoringa aliquandiu consederunt. Illo tempore Ambrietasius dux Vandalorum, vicinas quasque provincias bellis premebat. Unde multis elati victoriis, nuntios ad Vinulos mittunt, ut vel Vandalis tributa persolvant, aut se praeparent ad bellorum certamen. Sic Hibor et Angio duces Vinulorum, simul cum Gambara matre sua, deliberant, melius esse armis tueri libertatem, quam tributorum solutione libertatem foedare. Mandantque Vandalis per legatos, pugnaturos se potius quam servituros.
 Refert Toclacus historiographus antiquitatis fabulam ridiculosam, quod Vandali accedentes ad idolum suum Godam, victoriam de Vinulis postulaverint. Illeque responderit se illis victoriam daturum, quando primum orientem solem conspexisset. Refert econtra Gambaram ad deam nomine Feriam, uxorem scilicet Godam, tunc accessisse, et pro Vinulis victoriam ab ea postulasse, eamdemque deam Feriam consilium dedisse, ut mulieres Vinulorum crines suos dissolutos ante faciem suam ponerent, et primo mane cum viris adessent, seseque pariter videndas versus fenestram, per quam Godam eas aspiceret, collocaret. Quod et factum ita fuisse refertur. Quos cum Godam solem orientem inspiciens, vidisset dixit: « Qui sunt hi Longibarbi? » Cui dea Feria respondit, dicens: « Ut, quibus ipse nomen tribueret, victoriam etiam condonaret. » Itaque Vinulis, sicut aiunt, sic victoriam concessit. Haec quidem fabulosa dicta videntur.
 
 
-[0932C] {#pl.198.0932c}
+[932C] {#pl.198.932c}
 Verum autem nomen Lombardorum est, a longa barba, ferro intacta, Longobardos eosdem Vinulos appellari. In lingua enim Vinulorum lang, id est longa; bart, id est barba, interpretatur. Votam autem quidam Gotham adjecta littera dixerunt. Ipse est qui apud Romanos dicitur Mercurius, et tunc ab universis Germanis, ut Deus adorabatur, unde usque hodie, Goth in Theutonico, Latine dicitur Deus. Vinuli igitur etiam hodie Longobardi dicuntur.
 Commisso igitur decies cum Vandalis praelio, et pro libertate contendentes Vinuli victores fiunt. Qui magna postmodum fame coacti, in eadem provincia Scoria, animo sunt consternati. De qua egredientes, dum in Moringam provinciam transire disponerent, Assipidi eorum iter impediunt, denegantes eis transitum per terminos suos. Porro cum Longobardi magnas hostium copias cernerent, et pro suorum paucitate cum illis congredi non auderent, tandem necessitas consilium adinvenit. Simulaverunt enim Longobardi se in castris suis habere cynocephalos, id est homines canina capita habentes. Quos etiam divulgant apud hostes pertinaciter praelia gerere, humanum sanguinem bibere; atque si hostem non possint attingere, proprium sanguinem potare. His hostes auditis, credulique effecti, bellum quod indixerant, committere formidabant; habebant tamen apud se virum fortissimum, de cujus viribus omnimodis confidebant. Quem solum pro omnibus objiciunt pugnaturum; mandantes Longobardis ut unum eorum illi opponerent, qui cum eo pro omnibus singulare iniret certamen, ea scilicet conditione, ut si Longobardorum pugilem vinceret, ipsi transitum liberum obtinerent; sin alter illum vinceret, ipsi, sicut venerant, repedarent.
 
 
-[0933A] {#pl.198.0933a}
+[933A] {#pl.198.933a}
 Ad haec homo quidam, de genere servorum Longobardorum, se obtulit pro omnibus pugnaturus, ea quidem conditione, ut si vicerit, libertati donetur. Longobardi gratanter quod postulat pollicentur. Ita cum servus hostem vicisset, Longobardi in Mauringuam pervenientes, transeunt in Rugulandam: ubi modicum commorati, procedunt in provinciam Anthap, et inde in terram Bathaib; deinde in Burgandam, quam per annos aliquot possederunt. Interea mortuis duobus ducibus Longobardorum, Hibor scilicet et Angione, ipsi sibi regem creaverunt.
 
 
-[0933B] {#pl.198.0933b}
+[933B] {#pl.198.933b}
 Regnat igitur Agelmund filius Angionis, de progenie Vinulorum, qui apud eos nobilior habebatur. Iste super Longobardos annis triginta tribus regnavit.
 Hujus temporibus quaedam meretrix uno partu enixa septem infantes, crudeliter omnes in piscinam projecit necandos. Rex autem Agelmund equo residens, dum in piscinam forte venisset, hasta quam ferebat, miseros tangebat infantes. Quorum unus extenta manu, hastam apprehendit. Rex misericordia motus, et rem altius admiratus, mox illum ab aqua levari praecepit, atque per nutricem summo studio mandat alendum, eumque a piscina, quae dicitur Lama, Lamis appellavit. Qui cum crevisset, factus est juvenis bellicosus, multaque virtute notatus, ita ut defuncto rege Agelmundo, ipse regnum laudabiliter gubernaret.
 
 
-[0933C] {#pl.198.0933c}
+[933C] {#pl.198.933c}
 Interea dum Longobardi ab omni hoste securos se esse putarent, Bulgari eos medio noctis invadunt, regem Agelmundum, et magnam partem suorum occidunt, regisque unicam filiam captivam deducunt.
 Longobardi postea resumptis viribus, Lamisionem supra memoratum regem sibi constituunt. Qui mox in Bulgaros arma convertit. Primo igitur bello cum Longobardi terga vertissent, rex Lamisio eos confortat, servis bene pugnantibus libertatem, omnibusque praemia larga promittit. Unde omnes armati in hostes Bulgaros manus convertunt, omnes pene prosternunt, spolia et arma infinita diripiunt, et gloriosissimum habent triumphum. Ex tunc et Longobardi ad exercenda praelia semper audaciores esse coeperunt.
 
 
-[0933D] {#pl.198.0933d}
+[933D] {#pl.198.933d}
 Rege Lamisione defuncto, qui secundus regnavit, Letha pro eo regnavit, qui tertius eorum rex, cum annis quadraginta regnasset, succedit ei filius ejus Gildehoc, quartus a primo rege eorum. Quo defuncto, quintus rex Gildehoc regnum suscepit. Paulo post Longobardi a finibus illius egressi, transeunt in Rugulanda, id est in patriam Rugorum, ubi propter terrae fertilitatem aliquandiu remanserunt. Interea moritur rex Gildehocus, cui succedit Classo filius ejus. Defuncto quoque rege Classone, filius ejus Guado succedit, septimus rex Longobardorum. Tunc egressi de Rugulanda, habitaverunt in campis patentibus, quos lingua eorum Felda vocabant, ibique tribus annis manserunt.
 
 
-[0934A] {#pl.198.0934a}
+[934A] {#pl.198.934a}
 Defuncto Guadone, succedit Gualtarius filius ejus, in regno octavus. Omnes autem reges illi fuerunt Adelingi, id est de nobiliori prosapia, quae apud illos dicitur Adelinga. Gualtarus rex cum septem annis regnasset, obiit. Cui succedit Alduinus nonus in regnum, qui Longobardos in Pannoniam perduxit. Iste Alduinus habuit filium Alboinum, militem audacissimum; qui dum Gepidorum rex contra Lombardos pugnaret, filium regis Gepidorum uno gladii ictu exstinxit, et de eisdem Gepidis gloriose triumphavit.
 
 
-[0934B] {#pl.198.0934b}
+[934B] {#pl.198.934b}
 Eo tempore Justinianus imperator legum multiplicitatem abbreviavit, et imperium in diversis partibus orbis mirifice dilatavit, sicut in tractatu ejus, dum de aliis imperatoribus scriberemus, satis est enarratum.
 His diebus beatus Benedictus abbas erat apud locum qui dicitur Sublacus, et paulo post transiit ad montem Casinum.
 Mortuo Alduino rege Longobardorum, filius ejus praedictus Alboinus, quem genuit Rudulinda regina, vir bellicosissimus, et per omnia strenuus, succedit patri in regnum, decimus regum Longobardorum. Iste accepit in uxorem filiam Clotharii, regis Francorum, nomine Glotsuindam, de qua genuit unam tantum filiam, nomine Abbisindam.
 
 
-[0934C] {#pl.198.0934c}
+[934C] {#pl.198.934c}
 Obiit interea Turisindus rex Gepidorum: cui succedit Cunimundus in regnum, qui rupto cum Lombardis foedere, bellum cum eis potius, quam pacem elegit, ut antiquas patris sui injurias, et fratris sui necem vindicaret. Itaque rex Alboinus cum Avaribus, qui prius Hunni, sed postea Avares a regibus sunt appellati, perpetuum foedus composuit, deinde ad indictum sibi Gepidorum praelium properavit; dum Gepidi ad bellum procedunt, Avares, sicut cum Albuino condixerant, Gepidorum regnum invadunt. Quo audito, Gepidi in angustiis positi, et animo consternati, ex consilio suo eligunt cum Lombardis prius pugnare; deinde Hunnos, id est Avares, a patria removere. Igitur Gepidi et Lombardi bellum committunt. Hoc praelio Gepidi usque adeo sunt exstincti, ut nec unus ex eis nuntius remaneret. Albuinus in eo praelio regem Gepidorum Cunimundum occidit, et de testa capitis ejus scyphum ad bibendum paravit. Hoc genus scyphi, apud illos dicitur scapha, Latine autem dicitur patera.
 
 
-[0934D] {#pl.198.0934d}
+[934D] {#pl.198.934d}
 Albuinus filiam Cunimundi occisi, nomine Rosimundam, deduxit captivam. Quam quia Glotsuinda filia regis Clotarii, prior scilicet uxor sua, jam objerat, ipsam captivam in suam perniciem sicut postea patuit, duxit uxorem. Ex illo tempore Lombardi supra modum ditati et exaltati. Gepidi vero quasi exstincti, perpetuo servituti Hunnorum, id est Avarorum, sunt mancipati.
 
 
-[0935A] {#pl.198.0935a}
+[935A] {#pl.198.935a}
 Igitur cum circumquaque frequens Longobardorum victoriae personarent, Narses chartularius imperialis, qui tunc praeerat Italiae, bellum adversus Totilam regem Gothorum praeparans, cum jam pridem Longobardos confoederatos haberet, legatos ad regem Albuinum direxit, quatenus ei pugnaturo cum Gothis auxilium ministraret. Tunc Albuinus ei exercitum direxit, qui Romanos adversus Gothos juvaret: quibus susceptis, Romani cum Gothis bellum committunt. Quibus usque ad internecionem pariter cum Totila suo rege deletis, honorati multis muneribus, victores ad propria remearunt.
 Ex tunc Romani Longobardorum amici in Pannonia semper fuerunt. Igitur Narses deleta gente Gothorum, et hostibus Romanorum in diversis mundi partibus superatis, invidiam sibi apud Romanos contraxit. Romani eum apud Justinianum imperatorem et apud Sophiam imperatricem, falsis delationibus gravissime accusabant. Justinianus imperat ut Narses ab Italia discedat, et Constantinopolim redeat, Longino praefecto loco ejus in Italia constituto. Sophia quoque regina contra eum gravissime commota, minas ei gravissimas inferebat, dicens eumdem Narsem eunuchum ita se velle deprimere, ut in lanificio et in tela texenda eum cum aliis mulieribus vivere oporteret. Ad quae verba Narses eunuchus dicitur respondisse, quod talem telam ei ordiretur, quam ipsa omnibus vitae suae temporibus complere non posset. Itaque odio metuque exagitatus, in Neapolim Campaniae civitatem secedens, legatos mox ad Longobardorum gentem dirigit, mandans ut pauperrima Pannoniae rura desererent, et ad Italiam cunctis refertam divitiis possidendam venirent: simulque misit multimoda pomorum genera, aliarumque species rerum, quarum Italia fertilitate laetatur. His et aliis dictis Longobardorum animos Narses ad intrandam Italiam vehementer allexit.
 
 
-[0935C] {#pl.198.0935c}
+[935C] {#pl.198.935c}
 Longobardi legationem laeti suscipiunt, de futuris commodis extolluntur, et ad intrandam Italiam praeparantur. Eodem tempore igneae acies in aere apparuerunt, Italiae sanguinem qui postea effusus est coruscantes.
 
 
-[0935D] {#pl.198.0935d}
+[935D] {#pl.198.935d}
 Albuinus rex Lombardorum, intraturus Italiam ab omnibus amicis suis Saxonibus petit auxilium, ut spatiosam Italiam cum pluribus possessurus intraret. Ad quem de Saxonibus viginti millia virorum cum uxoribus et filiis, cum Longobardis perpetuo mansuri venerunt. Hoc audientes reges Francorum, Clotharius et Sigibertus, Suevos, et alias gentes in locis unde Saxones exierant, collocaverunt.
 Albuinus sedes suas, id est totam Pannoniam amicis suis Hunnis, id est Avaribus, ea conditione reliquit, ut si Longobardos aliquo tempore regredi oporteret, liceat eis ad suas possessiones in Pannoniam remeare.
 
 
-[0936A] {#pl.198.0936a}
+[936A] {#pl.198.936a}
 Habitaverant Longobardi Pannoniam annis quadraginta duobus; a qua egressi sunt mense Aprili, indictione secunda, cum uxoribus et liberis Italiam possessuri.
 Anno ab Incarnatione Domini 588, Albuinus ingressus Italiam apud Forumjulii circa Venetias nepotem suum Gilphulsum primo loco ducem constituit, eique illas Italiae partes commisit.
 Eodem tempore moritur Clotharius rex Francorum, et regnum Galliae inter filios ejus quadrifarie dividitur. Quorum primus, Aribertus, sedet Parisiis, secundus Guthrannus sedet Aureliani, tertius Hilpericus, apud Senones tenet sedem Clotharii patris sui, quartus Sigibertus sedet in urbe Metensi. Romae tunc erat papa Benedictus, in Aquilegia vero Paulus erat patriarcha, qui metu Lombardorum ad Gradum, id est Venetiam, cum omni thesauro Ecclesiae suae, et cum supellectili confugit. Eodem tempore Avares qui et Hunni, sive Ungari, audita morte regis Francorum Clotharii, super filium ejus Sigibertum arma convertunt; quibus ille in Thuringia occurens, juxta Albim fluvium de eis optime triumphavit, illisque postulantibus pacem dedit.
 
 
-[0936B] {#pl.198.0936b}
+[936B] {#pl.198.936b}
 Albuinus cum Tervisium pervenisset, episcopus ejus Ecclesiae Felix ei occurrit; cui rex petenti super omnibus bonis Ecclesiae privilegii sui firmamenta concessit. Albuinus Veronam omnesque alias Venetiae civitates, praeter Paduam, et Mantuam, et montem Silicis, vicit. Venetia enim non in paucis insulis, sicut quidam aestimant, constat, sed etiam terminos a finibus Pannoniae usque ad Aldam fluvium tenet Laudensium et Mediolanensium. Probatur hoc per libros Annales, in quibus civitas Bergamum inter alias civitates Venetiae numeratur. Dicitur autem Liguria circa Mediolanum, et circa Papiam, quasi a legendis leguminibus, quibus omni tempore plus quam aliae provinciae abundare videtur. Ligurii usque ad fines Suevorum et Burgundionum terminos suos extendunt.
 
 ### Albuinus rex Lombardorum uxorem suam Rosimundam cogit bibere ex testa capitis patris sui Cunimundi, regis Gepidorum: quam ipse in similitudinem scyphi fecerat praeparari.
 
 
-[0936C] {#pl.198.0936c}
+[936C] {#pl.198.936c}
 Albuinus rex Lombardorum uxorem suam Rosimundam cogit bibere ex testa capitis patris sui Cunimundi, regis Gepidorum: quam ipse in similitudinem scyphi fecerat praeparari.
 
 
-[0936D] {#pl.198.0936d}
+[936D] {#pl.198.936d}
 Albuinus rex in quadam sua magna solemnitate in convivio solemniter residens, cum scypho illo, quem de capite Cunimundi, regis Gepidorum, soceri sui, sibi fecerat praeparari, imperat, ut in praesentia omnium, reginae propinetur: quae dum facti sceleris ignara, poculum bibitura tulisset, dicit ei rex Albuinus. « Bibe cum patre tuo: » Quo dicto, Rosimunda regina, magis quam credi valeat contristata, ingenium et animum ad hujus sceleris ultionem convertit.
 Rogat igitur ad hoc perpetrandum ipsius regis pincernam, nomine Helmegis, et alium militem, nomine Paradeum. Erat autem Helmegis nutritius et collactaneus regis, miles fortissimus; qui dum prima fronte non consensisset, regina, subtiliori usa ingenio, imperat ancillae suae admodum speciosae, ut sese pincernae ad coitum sequenti nocte supponat. Quod cum puella semel aut bis peregisset, regina in ipsa nocte, clam remota puella, se ipsam militi ignoranti subjecit, expletaque cum eo libidine, dixit: « Quam feminam me esse existimas? » Ille respondens, nominavit puellam. Ait illa: « Reginam me esse cognoscas. Unde nisi meis dictis parueris, ipso Albuino te feriente, peribis. Elige igitur magis illum occidere, mecumque regnare feliciter, quam illo vivente, meque te accusante, perire. » Ad hoc Helmegis pincerna in angustiis positus, quasi invitus sequitur mulieris praeceptum, tandemque iniquum consilium pessimum sortitur eventum.
 
 
-[0937B] {#pl.198.0937b}
+[937B] {#pl.198.937b}
 Qualiter autem regina, et Helmegis pincerna regis cum milite Paradeo haec scelera inchoaverint et terminaverint, qualiter etiam ipsi postmodum perierint, subjecta pagina versibus heroicis explicabit: quibus perlectis, ad historias imperatorum iterum convertemur, et de Carolo, suisque successoribus historias proponemus.
 
 ### Item de Albuino, et de Rosimunda versifice, qualiter illa se vindicat, et ipsa tandem veneno moritur.
@@ -1600,7 +1599,7 @@ Anni sexcenti fuerant post tempora Christi, Quando per Italiam Lombardus praelia
 Regibus ante novem jam praeteritis Vinulorum, Venit in Italiam rex Albuinus eorum; Sic Lombardorum scripta priora volunt
 
 
-[0937C] {#pl.198.0937c}
+[937C] {#pl.198.937c}
 Ducta per Ungariam quondam Lombarda corona, Occupat Italiam, sedem tenet urbe Verona; Taliter historiae scripta priora sonant.
 Primus in Italiam rex Albuinus eorum Vicit ab Ungaria bello gentem Gepidorum, Interimens regem, diripiensque forum.
 Tunc Gepidi caput inde tulit regis Cunimundi, Sub specieque scyphi capitis parat ossa rotundi, Victor et inde bibit pocula chara sibi.
@@ -1608,7 +1607,7 @@ Interea sua sponsa prior moritur Glodosunda, Filia regis ei Gepidi fit sponsa se
 Ipse caput soceri, quem fecerat ense necari, Arte scyphum fieri statuens, auroque ligari, Vina suae sponsae praecipit inde dari
 
 
-[0937D] {#pl.198.0937d}
+[937D] {#pl.198.937d}
 Femina nescisset quod testa paterna fuisset, Vina nec hausisset, nisi diceret impius ipse: Testa tui patris est, cum patre nata bibe.
 Dum bibit immunda data vina gemens Rosimunda, Pectora pessundat, lacrymae vehementer inundant, Occisique patris res fit amara satis.
 Crimen inauditum, regemque perhorret iniquum, Praeparat invisum regina necare maritum, Dum caput abscissum comperit esse scyphum.
@@ -1616,7 +1615,7 @@ Instruit ancillam, forma specieque decoram, Ut sibi pincernam coitus conjungat i
 Nocte sequente venit regina, loquens mulieri: Militis hujus ego volo te lecto removeri, Opto mihi fieri quod tibi fecit heri.
 
 
-[0938A] {#pl.198.0938a}
+[938A] {#pl.198.938a}
 Abiit; se prostituit regina latenter, Ignarum tenet ipsa virum perpessa libenter, Expletisque jocis, incipit ipsa loqui:
 Quomodo reginam tu non tetigisse vereris? Ecce tui regis gladio digne morieris, Ni mihi credideris hostia mortis eris.
 Vir putat ancillam, sel vox sonuit Rosimundae, Unde vir expavit, mulier confortat eundem, Coepit et ordiri facta futura viri.
@@ -1624,14 +1623,14 @@ Elige quod cupias, duo sunt quae conspicis in te, Aut regem perimes, inquit, vel
 Te licet invitum, dixit, mihi quaero maritum Rex eris, et regem gladio jugulabis iniquum, Si mihi credideris, quamcito summus eris.
 
 
-[0938B] {#pl.198.0938b}
+[938B] {#pl.198.938b}
 Dum regina dolet nimium pro morte paterna Vindice pincerna cito vindicat acta moderna, Rege soporato sustulit ille caput.
 In pretium mortis tribuit se femina sorti, Thesaurosque suos in eum post pauca retorsit, Indeque post plura praeripuere fugam.
 Namque Ravennatum ratibus rapuere meatum, Dux urbis suscepit eos tribuitque theatrum, Patria tunc illis magna Ravenna fuit.
 Cum duce regina clandestina foedera quaerit Si pincerna perit, si morte potest removeri, Sponsus reginae dux ibi solus erit.
 
 
-[0938C] {#pl.198.0938c}
+[938C] {#pl.198.938c}
 Dum pincerna venit potum parat illa veneni, Potans praebet ei, simul et potare coegit, Femina moecha bibit, nota venena sibi.
 Illa prius moritur, defungitur ille sequenter, Fraus ibi fraude perit, moritur mors morsa decenter, Sic gravis ira Dei digna rependit ei.
 
@@ -1640,11 +1639,11 @@ De Constantino imperatore Graecorum, sexagesimo septimo ab Augusto, regnante in 
 Anno ab incarnat. Domini 781, regnante in Francia Carolo Magno, Constantinus filius Leonis, sexagesimus septimus ab Augusto, in imperium successit Graecorum, cujus filia Carolo Magno a matre desponsata, alii copulatur, cujus imperii anno tertio idem Carolus rex Romam veniens, ab Adriano papa honorifice suscipitur, ibique sancto Pascha celebrato, Pipinus filius ejus in regem Italiae, et Ludovicus alius ejus filius, in regem Aquitaniae unguntur. Ipse autem Carolus, universo Romano populo acclamante, patricius Romanus appellatur.
 
 
-[0938D] {#pl.198.0938d}
+[938D] {#pl.198.938d}
 Circa idem tempus Carolo Pascha Domini in loco qui dicitur Ingelheim, quarto milliario ab urbe Moguntia, celebrante, Tassilo cum majoribus Bavariae principibus venit, ubi dum accusatus a Bavaris, quod fidem Carolo non servasset, imo Avares ad regnum devastandum duxisset, de his et de aliis majestatis reus, et capitali poena plectendus judicatur. Rex tamen misericordia motus, in monasterio Lauracensi, quod ipse construxerat, eum Monasticum habitum assumere, et de peccatis ibi poenitere permisit.
 
 
-[0939A] {#pl.198.0939a}
+[939A] {#pl.198.939a}
 Constantinus interea imperator, consilio matris suae Irenes, ut aiunt, non multo post caecatus, imperii sui anno primo diem obiit; regnavitque post eum mater sua quinque annis; unde postquam in manum feminae devenerat imperium, dignum erat ut ad Francos, viros potentissimos, transferretur.
 
 ### Leo papa Romae fuisse caecatus et lingua mutilatus, et iterum a Deo redintegratus.
@@ -1654,7 +1653,7 @@ Eodem tempore Leo papa, anno ab incarnatione Domini septingentesimo nonagesimo n
 ### Item de eodem Leone papa tertio, versifice, quomodo caecatus est, et lingua truncatus.
 
 
-[0939C] {#pl.198.0939c}
+[939C] {#pl.198.939c}
 Item de eodem Leone papa tertio, versifice, quomodo caecatus est, et lingua truncatus.
 Prorsus ab Ecclesia Ligurum jam peste remota, Plebeque Romulea gaudente per omnia tota, Volvitur ambigua sorte ferente rota.
 Papa Leo capitur, processio dum celebratur, Corpore conteritur, radicitus exoculatur, Caecus et horribili carcere papa jacet.
@@ -1662,7 +1661,7 @@ Sustulit et linguam penitus gens illa maligna, Cum foret indigna papalia tangere
 Mane sub aurora res vertitur ad meliora, Dum populus plorat, dum carcere papa laborat, Carceris e medio tollitur arte foras.
 
 
-[0939D] {#pl.198.0939d}
+[939D] {#pl.198.939d}
 Tristior Ecclesia Dominum cum cernere quaerat, Vulnera mortifera reficit Clementia vera, Lumina participat qui modo caecus erat.
 Praesul habens oculos videt omnia lumine prisco, Gloria sit Christo, qui mira patravit in ipso, Quo meruit caecus frontis habere decus.
 Obtinet et propriam linguam, redeunte loquela, Audit et Ecclesia papa recitante querelam, Pollet in eloquio qui modo mutus erat.
@@ -1672,7 +1671,7 @@ Nomine Paschalis, cantor, papaeque sacrista, Sacrilegas dedit insidias, nam perp
 ### Leonis querela apud Carolum, et de Campulo et Paschali reis.
 
 
-[0940A] {#pl.198.0940a}
+[940A] {#pl.198.940a}
 Leonis querela apud Carolum, et de Campulo et Paschali reis.
 Quae Leo passus erat, populus tormenta revelat, Carolus interea suscepit ab urbe querelam, Et jubet ut veniat praesul, et ille meat,
 Haec ubi papa gerit, solatia regia quaerit, Multaque Romulei secum tulit agmina cleri, Ultio martyrii, quod Leo portat, erit.
@@ -1680,7 +1679,7 @@ Curia Francorum precibus miseretur eorum, Quaerit et ipsorum quae sit modo causa
 Tempus ut exegit, Leo retulit omnia regi, Quae mala collegit, quae Campulus ille peregit, Compatitur miseris qui diadema regit.
 
 
-[0940B] {#pl.198.0940b}
+[940B] {#pl.198.940b}
 Corde dolent mites, plorant pietate quirites, Praesulis horribiles properant exstinguere lites, Castra movent proceres, regia signa nitent.
 Copia primatum suscepit ab Urbe senatum, Suscipit archatum sibi papa reconciliatum, Pax velut optatur rege jubente datur.
 Campulus et reliqui, quos noxia culpa notavit, Traditur exsiliis, quia crimina tetra patravit, Praesul et Ecclesia gaudia longa trahit.
@@ -1690,21 +1689,21 @@ Qualiter et quando Carolus Magnus factus est Romanorum imperator, sexagesimus oc
 Anno ab incarnatione Domini 801 ab Urbe condita 1552, Carolus Magnus XXXIII regni sui anno, a Leone tertio summo pontifice coronatur, omni populo Romano tunc acclamante, et laudes imperiales canente. Est igitur imperator Carolus LXVIII ab Augusto vocatus.
 
 
-[0940C] {#pl.198.0940c}
+[940C] {#pl.198.940c}
 Carolus igitur Augustus, illos qui in papam sacrilegium commiserunt, Campulum scilicet primicerium, et Paschalem sacristam, capitali sententia condemnatos, interventu papae vivere permisit, et ad poenitentiam agendam, exsilio relegavit.
 Porro Irene Graecorum imperatrix, missis legatis pacem inter Graecos et Francos ordinari rogavit. Cum quibus Carolus missis suis nuntiis, Irenen in uxorem sibi postulavit. Cui dum Irene annuisset, Eutius patricius praesentibus legatis Caroli, fratrem suum Nicephorum fecit imperatorem, et Irenen in monasterium trusit. Nicephorus idem factus Imperator, legatos suos cum legatis Caroli transmisit, et foedus tunc inter se litteris ac nuntiis firmavere. Rex quoque Persarum Carolum imperatorem muneribus suis tunc honoravit. Caetera de coronatione Caroli versus habent.
 
 ### Item de coronatione Caroli Magni, versifice narratur.
 
 
-[0940D] {#pl.198.0940d}
+[940D] {#pl.198.940d}
 Item de coronatione Caroli Magni, versifice narratur.
 Undique papali gaudens Leo pace beari. Dum super altari satagit divina parari, Ordine regali regia metra canit.
 Laudat et ecclesia populo plaudente coronam, Imperii zonam satis obtulit inclyta Roma, Laudibus imperii fortiter aula tonat.
 Rex ubi laudatur, dum Caesar in Urbe vocatur, Cantica miratur, quibus a populo reboatur, Istaque principibus dicta referre datur;
 
 
-[0941A] {#pl.198.0941a}
+[941A] {#pl.198.941a}
 Imperii nomen qui vult mihi promere Roma, In vacuum promet, nisi nomine conferat omen. Nil agitur pro me, ni valitura sonent.
 Laudibus imperii tantum nequit orbis haberi, Effectum cum laude geri respublica quaerit, Si laus vana perit, gloria risus erit.
 Ast quia complacuit populo me laude levari, Papaque Caesarea voluit me sorte sacrari, Ne videar pavidus, suscipiamus, ait,
@@ -1712,7 +1711,7 @@ Quod non Roma tenet, gladio mea dextra requiret Opto super Danaos procerum praet
 Imperii nomen non renuo tollere Romae, Namque super Danaos capiemus jura coronae, Tollere sic nomen curia tota monet.
 
 
-[0941B] {#pl.198.0941b}
+[941B] {#pl.198.941b}
 Carolus imperii suscepit in urbe coronam, Cujus et auxiliis reparat sua tempora Roma, Sicut et in titulis pagina nostra sonat.
 
 ### Carolus Romae coronatus, cogitat invadere imperium Graecorum.
@@ -1722,7 +1721,7 @@ Clerus ei cecinit, populus sua jura subegit, Nec tamen imperii tunc plenum culme
 Cumque foret magni terroris fama per orbem, Quod caput Italiae jam Carolus obtinet Urbem, Gliscit, ut et Romam possit habere novam.
 
 
-[0941C] {#pl.198.0941c}
+[941C] {#pl.198.941c}
 Non satis est regem Romae captasse favorem, Nec putat imperium pleno retinere decore, Unde super Danaos protinus arma movet.
 Migrat in Ausoniam, pleno petit ista rigore, Graecus ut imperium sibi deferat absque tenore, Ille necem metuens congrua pacta movet.
 
@@ -1733,23 +1732,23 @@ Anno ab incarnatione Domini 812, Nicephorus Graecorum imperator, a Bulgaris publ
 ### De Leone Graecorum imperatore, jam Carolo Romae imperante.
 
 
-[0941D] {#pl.198.0941d}
+[941D] {#pl.198.941d}
 De Leone Graecorum imperatore, jam Carolo Romae imperante.
 Leo filius Bardi patricii, imperator in Graecia, cum quo rursus Carolus pacem perpetuam hoc modo componit, ut alter alterius semper frater nominetur, et alter ab altero semper juvetur, Graecus autem imperator Orientem, Carolus vero suique successores habeant Romam cum toto Occidente. Quibus omnibus in pacem compositis, Carolus orationis causa, Hierosolymam per Constantinopolim transit. Factaque ibi oratione, per Siciliam, sicut dicitur, remeavit, atque inde per Calabriam et Apuliam Romam rediit, ubi recepta benedictione in Gallias rediens, apud Aquisgranum ecclesiam Beatae Mariae opere mirifico aedificavit.
 
 
-[0942A] {#pl.198.0942a}
+[942A] {#pl.198.942a}
 Item Carolus per admonitionem angeli, in Hispanias parat exercitum, ubi, ut aiunt, per annos quatuordecim laboravit, plurimas gentes convertit, plurimos amisit. Inde Aquisgranum reversus, post infinitas victorias, in palatio Aquisgrani, ubi ipse principalem sedem regni Francorum constituit, finem vitae suscepit, anno quadragesimo sexto regni sui; subactae vero Italiae anno quadragesimo tertio, imperii autem sui, anno decimo quarto, aetatis suae, anno septuagesimo secundo, sepulturam honorabilem in eadem Sanctae Mariae ecclesia, imperiali more sortitus est.
 
 
-[0942B] {#pl.198.0942b}
+[942B] {#pl.198.942b}
 Erat autem Carolus, ut quidam scripserunt, corpore amplo ac robusto, statura eminente, apice capitis rotundo, oculos habuit praegrandes et vegetes, nasum paululum excedentem mediocritatem, canitiem pulchram, faciem laetam et hilarem. Eloquentia erat copiosus et exuberans, in cibo temperatus, in potu temperantior. Regni ejus tunc erat terminus a Bulgaria sive ab Illyrico, usque ad Hispanos; atque a Danis, usque ad Pharum Siciliae, exceptis adjacentibus regionibus, utpote Boemia, Polonia, Dalmatia, Histria, Venetia, Britannia, aliisque provinciis.
 Caetera versifice gesta referre placet.
 
 ### Item de pactione facta inter Carolum et Graecorum imperatorem, versibus explicamus.
 
 
-[0942C] {#pl.198.0942c}
+[942C] {#pl.198.942c}
 Item de pactione facta inter Carolum et Graecorum imperatorem, versibus explicamus.
 Pacta parant reges, ut frater uterque vocetur, Dividit imperium, sed honor communis habetur, Graeca tenet Graecus, fit sibi Roma vetus.
 Unde duae summae gestantur in orbe coronae, Si fuit una prius, binae sunt ordine Romae, Unus erat Caesar, nunc duo jura colent.
@@ -1758,7 +1757,7 @@ Graecia transegit, placuit transactio regi, Consensu Graeci Carolus sibi culmen 
 More suo fratres tali sunt foedere facti, Ut simul imperium teneant, ac pace coacti, Roma vetus nostris, sed nova cessit eis.
 
 
-[0942D] {#pl.198.0942d}
+[942D] {#pl.198.942d}
 Consilio, gladio, spondetur utrumque juvari, Nomine fraterno censetur uterque vocari, Vult sibi jure pari culmen uterque dari.
 
 ### De quatuor principalibus sedibus imperii Romani, in Occidente.
@@ -1768,7 +1767,7 @@ Primus Aquisgrani locus est, post haec Arelati, Inde Modoetiae regali sede locar
 Caesar Romano cum vult diademate fungi, Debet apostolicis manibus reverenter inungi, Percipietque patrem cui loca sancta patent.
 
 
-[0943A] {#pl.198.0943a}
+[943A] {#pl.198.943a}
 Absque manu papae quem protulit aurea Roma, Non decet ut capiat monocrator in Urbe coronam. Coelica tunc dona gratia summa tonat.
 Illud ab imperio fieri de more fatemur, Nam placere Deum sacra suscipiendo solemus, Placat pontificem rex, et honore fovet.
 Talia jure fori nulli tribuuntur honori, Jure poli soli Petri donatur amori, Nam ratione poli, condecet illa coli.
@@ -1776,7 +1775,7 @@ Ungit eum praesul, sed Christus inunctor habetur, De coelis divina manus quae co
 Dum sacra pontificis manus hunc benedicere sistit, Longa manus Christi sua munera dirigit isti, Donaque missa Dei porrigit unctor ei.
 
 
-[0943B] {#pl.198.0943b}
+[943B] {#pl.198.943b}
 Ungitur in Christum Domini, sed eum Deus ungit, Unctio pontificis dat ei diademate fungi, Est vice papa Dei qui benedicit ei.
 Testis enim mihi psalmus erit, qui cantica junxit, Inveni David servum mihi, quem Deus unxi, Unxi, non unxit, littera narrat ibi.
 Ipse quidem Samuel tunc personaliter unxit, Nec legitur, Samuel unxit: sed ego Deus unxi Ex oleo sancto coelitus ipse meo
@@ -1786,7 +1785,7 @@ Si quaeris quid papa gerit, quid honoris habebit? Clavigerum loquor aethereum, c
 ### Carolus pergit peregrinus Hierosolymam, per Constantinopolim, sed revertitur per Siciliam, Calabriam et Apuliam.
 
 
-[0943C] {#pl.198.0943c}
+[943C] {#pl.198.943c}
 Carolus pergit peregrinus Hierosolymam, per Constantinopolim, sed revertitur per Siciliam, Calabriam et Apuliam.
 Carolus Ausoniae tandem lucratus honores, Inde Hierosolymam subiit cum pace labores,
 Jam crucis almificae solvere vota volens. Visitat illorum vestigia sancta locorum, Qua natus, qua passus erat, Deus ipse deorum,
@@ -1796,7 +1795,7 @@ Qua tulit aethereum virgo Maria thorum. Rex ut adoravit, Jordano lavandus hiavit
 Carolus revertitur a Hierosolymis.
 
 
-[0943D] {#pl.198.0943d}
+[943D] {#pl.198.943d}
 Dum rate festina regem vehit unda marina, Urbe Panormita portum capit absque ruina, Omne solum Siculi munera solvit ei.
 Carolus hic Siculum recreat baptismate regem, Quem jubet Ecclesiae Romanae sumere legem, Catholici populi dogma tulere Dei,
 Mons ibi stat magnus, qui dicitur esse Rolandus, Alter Oliverius, simili ratione vocandus, Haec memoranda truces constituere duces.
@@ -1804,7 +1803,7 @@ Mons ibi flammarum quas evomit Aetna vocatur, Quo lapis ignitus cum sulphure pra
 Latrat ibi Scylla, dat plurima damna Charybdis, Inde rates pereunt, homines merguntur in ipsis, Gurgitis unda Pharo damna pericla parit.
 
 
-[0944A] {#pl.198.0944a}
+[944A] {#pl.198.944a}
 Carolus videns loculis, quae damna feruntur ab illis, Miratur patrias, Aetnae rutilare favillis, Urbi Messanae dixit, amica vale.
 
 ### Item de eodem.
@@ -1817,7 +1816,7 @@ Tunc Aaron, rex Persarum, Carolo remeante, Muneribus placavit eum, mittens eleph
 ### Angelus Domini praecepit Carolo pergere contra Hispanos.
 
 
-[0944B] {#pl.198.0944b}
+[944B] {#pl.198.944b}
 Angelus Domini praecepit Carolo pergere contra Hispanos.
 Pace data Romae papa residente Leone, Carolus ex more diadematis auctus honore, In patriam rediit regna paterna colens.
 Carolus imperii dum gaudia vult renovari, Tempore Paschali solio sedet imperiali, Regibus ac ducibus regia dona parit.
@@ -1825,7 +1824,7 @@ Nocte quiescenti loquitur vox coelica regi, Quem jubet Hispanos Christi supponer
 Mane revelata fit regia visio grata, Curia laudata, satis est ad jussa parata, Coelica mandata stant ratione rata.
 
 
-[0944C] {#pl.198.0944c}
+[944C] {#pl.198.944c}
 Dum super Hispanos vult Carolus arma parari, Gaino prior comitum dat consilium variari, Et requiem petiit tunc super arma dari.
 Hinc ait, o Caesar, nunc imber et algor abundant, Flumina sunt valida, pluviae torrentis inundant, Asperitas hiemis est metuenda nimis.
 Parcite principibus, equites hiemando quiescant, Flumina deficiant, glaciesque nivesque liquescant, Solis in ardore tunc tua signa move.
@@ -1833,7 +1832,7 @@ Si placet interea legatum mitte potentem, Qui videat si forte queat convertere g
 Mittere magnificum poteris pro pace Rolandum, Ejus ego sermone reor populum revocandum, Si cum pace redit, laus tibi major erit.
 
 
-[0944D] {#pl.198.0944d}
+[944D] {#pl.198.944d}
 Cessat ut iste loqui, favet inclyta curia votis, Carolus * tamen metuit ventura pericla nepotis, Ne sua mortiferis traderet arma locis.
 Surgit, et infremuit plenus feritate Rolandus, Dixit, ob invidiam satagit me tradere Gainus, Mens inimica latet, jam maledicta patent.
 Ibo, nec horribiles spernit mea dextra labores, Spero quod imperio multos referemus honores, Sit Deus in medio, dux sua signa movet.
@@ -1841,21 +1840,21 @@ Rex timet eventum, sunt namque pericula centum, Turba ducum comitatur eum, coetu
 Dux ubi sumit iter, pergunt sine pace quirites, Undique multiplices peperit via pessima lites, Bella parant gentes in regione sitae.
 
 
-[0945A] {#pl.198.0945a}
+[945A] {#pl.198.945a}
 Nocte sub obscura venit angelus, alma figura, Bella ducis dura praedicit ubique futura, Spondet et auxilium ne ducis arma ruant.
 Coge tuas acies, ait Angelus, ecce potentes, Sex video reges hostilia signa ferentes, Quos ubi marte feris, me duce victor eris.
 Dixit, et auratis clypeis montana refulgent, Agmina Francorum circumdata marte perurgent, Vulnera dant strepitum, corpora caesa cadunt. Agmina mirandi secuit manus apta Rolandi, Ense ducis magni reges periere tyranni, Ense triumphali deperiere mali.
 Quinque ferunt reges aciei fronte fuisse, Quos aiunt quinque ducis ictibus hic cecidisse, Angelus hic lucis protegit arma ducis.
 
 
-[0945B] {#pl.198.0945b}
+[945B] {#pl.198.945b}
 Clarior e coelis ferit angelus agmina telis, Cujus in auxiliis stetit inclyta turma fidelis, Cessit et hostis ei sorte ferente Dei.
 Talia multorum sunt praelia facta locorum, Hoc facit armorum victoria Teutonicorum, Viribus ipsorum vincitur omne solum.
 In Pampilona fuerat tunc summa corona, Cui Barsellona, regioque subest Aragona, Atque Tarascona, sive Girunda bona.
 Summus ab hac Urbe rex David ad arma recurrens, Agmina Francorum belli statione perurgens, Praelia dira gerit, victus ab inde redit.
 
 
-[0945C] {#pl.198.0945c}
+[945C] {#pl.198.945c}
 Pellitur interius rex David in agmine victus, Acriter afflictus quia cum duce pertulit ictus, Ante domum regis dux sua signa regit.
 Dux petit alloquium modica sub pace teneri, Rex favet, et causas cur venerit, ordine quaerit, Seria res agitur, sermo tenendus erit.
 Romulei dux imperii proponit honorem, Et jubet ut tribuat fiscalia jura coronae, Haec ubi jussa movet, rex tumet, atque dolet.
@@ -1863,7 +1862,7 @@ Ira movet regem, quia jussa recepit amara, Ista suis paribus fuerant fiscalia ra
 Solvitur armatis censura brevissima pacis, Hostis ut ante ducis rejicit rex jussa minacis, Utitur insidiis hostis uterque satis.
 
 
-[0945D] {#pl.198.0945d}
+[945D] {#pl.198.945d}
 Lis patet absque mora, redeunt ad bella priora, Rex nequit ire foras, praeclusus ad interiora, Caesaris in patriam Francia signa volant.
 Proelia mirandus tulit infinita Rolandus, Militis officio praecelsus in orbe notandus. Sidus honestatis, dignus honore satis.
 * Carolus revertentis recipit vexilla nepotis, Gens mala Catholicis nimis est contraria votis, Rex parat haereticis bella referre locis.
@@ -1871,7 +1870,7 @@ Rex jubet imperii victricia signa moveri, Nec modo se poterint Hispanica regna m
 Qualiter Hispanos superavit Carolus olim, Hujus ego libri titulis subscribere nolim, Alterius moduli sors dabit illa coli.
 
 
-[0946A] {#pl.198.0946a}
+[946A] {#pl.198.946a}
 Prorsus ab hac caede mecum mea musa recede, Mecum laeta sede, prolem mihi Caesaris ede, Caesaris ad genitos dactyle verte pedem.
 
 ### Ludovicus filius Caroli exaltatur in imperium, sexagesimus nonus ab Augusto.
@@ -1879,31 +1878,31 @@ Ludovicus filius Caroli exaltatur in imperium, sexagesimus nonus ab Augusto.
 Anno ab incarnatione Domini 815, Ludovicus, filius Caroli Magni, quem ipse Carolus adhuc juvenis successorem sibi et imperatorem constituit, comperta morte patris, ad palatium Aquisgrani redire festinat ab Aquitania; ubi, consensu omnium principum imperator creatur, sexagesimus nonus ab Octaviano Augusto. Qui primo regni ejus anno per delationes quorumdam comperit quosdam regni primates adversus Leonem papam conspirantes interfectos fuisse. Ad quod perscrutandum, vocat ad se nepotem Bernardum, regem Italiae; qui Romam pergens; ibique aegritudine tactus, statum rei per comitem Heroldum Augusto mandavit. Leo quoque papa, missis ad Ludovicum nuntiis, de his quae sibi imposita tunc fuerant, se purgavit. Pauco post tempore transacto, Leo moritur, et Stephanus substituitur. Qui statim praemissis nuntiis, qui eum ad imperatorem dicerent esse venturum, illico itinere abrepto, subsequitur. Imperator eum Remis cum honore suscepit, ubi papa celebratis missarum solemnibus, Ludovicum Romanorum imperatorem laudibus imperialibus pronuntiavit.
 
 
-[0946B] {#pl.198.0946b}
+[946B] {#pl.198.946b}
 Imperator postea Aquisgrani, Lotharium filium suum socium imperii legit. Alios filios duos, reges vocatos, unum Aquitaniae, alterum Bavariae praefecit. Sed paulo post Bernardum nepotem suum regem Italiae, cum aliis Italiae civitatibus contra se reperit conjurasse, adversus quem dum Ludovicus parat exercitum, ille animo fractus occurrit, et tradit se imperatori. Imperator tunc Aquisgrani, data sententia in Bernardum, et alios suae factionis conjuratores, cum essent capite puniendi, jussit eos omnes caecari.
 
 
-[0946C] {#pl.198.0946c}
+[946C] {#pl.198.946c}
 Deinde filium suum Lotharium in Italiam mittit, ubi Lotharius rebus ordinatis, in sancto Pascha a Romano pontifice invitatur, et ab eo in imperium coronatur.
 Postea Ludovicus, propter mala uxoris suae opera, ut dicitur, a regno pellitur, et iterum restituitur. Deinde post pauca, anno imperii sui sexto, diem solvit extremum. Anno ab incarnatione Domini octingentesimo quadragesimo primo, dum Lotharius, filius Ludovici, reversus ab Italia monarchiam habere proponit, fratres ejus Carolus et junior Ludovicus, imperii dignitate et nomine carere nolentes, Lothario bellum indicunt. Cunctisque viribus regni simul hinc inde contractis, mirabilem habent congressum apud Fontaniacum, ubi vires totius regni Francorum usque adeo sunt imminutae, ut jam non regnum eorum dilatare, sed sua cogitet vix unusquisque contra gentes circumpositas posse tenere. Ibi Carolo et Ludovico vix victoria cruenta et miseranda concessit. Deinde concordia inter se facta, his tribus fratribus sic dividitur imperium. Carolus a mari Britannico usque ad fluvium Mosam, partem obtinuit, Lothario, a Mosa usque ad Rhenum fluvium, Belgica Gallia cessit, quae usque hodie Lotharingia, suo nomine solita est appellari: Ludovicus autem a Rheno versus Orientem omnem Germaniam, Alemanniam, et Bavariam in sorte suscepit.
 
 ### Item de eodem Ludovico imperatore versifice narramus.
 
 
-[0947A] {#pl.198.0947a}
+[947A] {#pl.198.947a}
 Item de eodem Ludovico imperatore versifice narramus.
 Carolus egregium genuit regem Ludovicum, Quem Deus almificum sibi conformavit amicum, Lege sua clerus jure vocatur herus.
 Hic pater Ecclesiam vario praevenit honore, Veste, domo, cerere, cujus fuit aucta favore, Jure suo legitur grandis ubique fore.
 
 
-[0947B] {#pl.198.0947b}
+[947B] {#pl.198.947b}
 Hic proprias habitare domos, equitesque tenere, Nos facit, et veste varia griseaque nitere, Nisus et accipiter hac quoque lege sedet.
 Talis honor clero nisi Caesare dante veniret, Grande genus comitum cleri juga nulla subiret, Rustica ne fieret, nobilitate viget.
 Rex homo Catholicus, fovet, auget, amatque beatos, Suscipit et ternos divino munere natos, Quos facit et regno participare suo.
 Dividit hic proles, subdividit et regiones, Attamen imperii summos habet unus honores, Sed duo reliqui sede carere dolent.
 
 
-[0947C] {#pl.198.0947c}
+[947C] {#pl.198.947c}
 Climate sejuncti sunt, non diademate functi, Sed neque pontificis manibus scribuntur inuncti, Ita gravis pueris guerraque magna fuit.
 Unus apud Francos Lotharius orbe resedit, Carolus est alter, cui Sequana Gallia cedit, Climata Bavariae sic Ludovicus habet.
 
@@ -1912,41 +1911,41 @@ De Lothario imperatore, filio Ludovici, septuagesimo ab Augusto.
 Diviso Francorum regno, Lotharius, cui ut dixi, cum Lotharingia Romanum imperium devenerat, septuagesimus ab Augusto imperavit. Theophilo mortuo, filioque ejus Michaele apud Graecos in urbe regia imperante, Normanni per Ligerim fluvium intrantes, civitates quasdam irrumpunt, et in Sabbato sancto Paschae episcopum ex more generale baptismum celebrantem, cum clericis interficiunt; ac circumquaque diffusi, cunctam ferro flammaque vastantes provinciam, Andegavensem quoque, ac Turonensem occupantes urbes, Beati Martini ecclesiam cremare non verentur.
 
 
-[0947D] {#pl.198.0947d}
+[947D] {#pl.198.947d}
 Eo tempore Carolus, cui, ut supra dixi, Occidentalia regna in divisione cesserant, capit Carolum regem Aquitaniae, ac episcoporum consilio, tonsum monachum Suessione in monasterio Sancti Medardi fecit.
 Porro Lotharius imperator tribus filiis suis regnum quod eum contigerat, partitur: Ludovico Italiam cum nomine imperatoris, Lothario Lotharingiam, Carolo Provinciam tradens; ipse vero ordinatis omnibus in Promiansi monasterio, decimo sexto imperii sui post mortem patris anno, monachus efficitur.
 
 
-[0948A] {#pl.198.0948a}
+[948A] {#pl.198.948a}
 Vide ad quantum defectum Romanum imperium devenerit, scilicet, ut in tres partes diviso regno Francorum, tertiae partis tertia pars esset ejus imperium.
 Cum igitur Lotharius, deposito cingulo militiae, monachus fieret, anno ab incarnatione Domini 845, Ludovicus filius ipsius Lotharii serenissimus sexagesimus tertius ab Augusto Octaviano, suscepit imperium, tunc in Constantinopoli regnante Basilio, qui occiderat Michaelem.
 Tunc Lotharius frater ejus, qui Lotharingiam pro parte regni susceperat, accepit uxorem Theobirgam, sororem abbatis Huguberti. Non multis post diebus, Carolus frater ipsius Lotharii, qui Provinciam pro parte regni susceperat, moritur. Unde Lotharius frater ejus, qui regnum tenebat Lotharingiae, contra patruum suum Carolum, qui tenebat Aquitaniam, contendit. Interea idem Lotharius abbati Huguberto, fratri scilicet reginae uxoris suae, ducatum inter Montem-Jurum et Montem-Jovis commisit.
 
 
-[0948B] {#pl.198.0948b}
+[948B] {#pl.198.948b}
 Porro rex Ludovicus, alter patruus ipsius Lotharii, qui Germaniam et Bavariam tenebat, multa praelia contra Slavos magnifice gessit, captumque principem eorum, Rastil, luminibus privavit. Deinde idem Ludovicus rex, scilicet Germanorum, et Bavarorum, ad regnum Galliae, quod Carolus frater ejus in divisione regni acceperat, a quibusdam principibus ipsius Galliae vocatus, in partes illas cum exercitu transiit, et regnum Caroli fratris sui invasit, et usque Senonas processit. Cumque, relicto ibi exercitu, in Germaniam, Bavariamque redisset, principes, qui eum illuc invitaverunt, in gratiam regis sui redierunt. Unde exercitus Ludovici, qui ibi remanserat, a Gallia exire compellitur.
 
 
-[0948C] {#pl.198.0948c}
+[948C] {#pl.198.948c}
 His diebus, Saraceni ex Africa progressi, Beneventanorum regionem, quae olim vocabatur Samnitum, devastabant. Contra quos imperator Ludovicus, viribus repente undecunque contractis, Lotharium fratrem suum in adjutorium invitat. Qui cum exercitu ingressus Italiam, cum inique et enormiter iret, tam ex calore, quam morsibus aranearum, in poenam culparum suarum, de gente sua multos amisit. Ipse quoque Lotharius in via morbo correptus, apud Placentiam obiit.
 
 
-[0948D] {#pl.198.0948d}
+[948D] {#pl.198.948d}
 Carolus autem rex Galliae, audita morte Lotharii, regnum ejus, scilicet Lotharingiam, invadit. Ad haec imperator Ludovicus, ipsum regnum Lotharingiae, cum Carolo patruo suo, habita inter se pactione divisit. Ita tamen quod Ludovicus imperator, Aquisgrani palatium cum sua portione haberet. Non multo post tempore transacto, Adalgisius dux Beneventanus, sub fiducia Graecorum, adjunctis sibi Campanis, Lucanis, atque Samnitibus, Ludovico imperatori rebellare proponit. Imperator itaque collatis copiis Beneventum bello invadit. Cui Adalgisius, ad id dolo datis muneribus, a finibus suis discedere persuadet. Imperator rediens, omnes civitates Campaniae et Lucaniae, praeter Capuam, sine gravibus laboribus cepit. Capua etiam deinde capta, et episcopo cum clero portante reliquias ante pedes ejus, cum lacrymis veniam postulante, in gratiam eos recepit, totamque Campaniam et Apuliam a Graecis mundavit.
 
 
-[0949A] {#pl.198.0949a}
+[949A] {#pl.198.949a}
 Paulo post imperator ex consilio Adalgisii ducis, dimisso exercitu, Beneventum ingreditur; dux et cives circa meridiem in imperatorem dormientem faciunt insultum, ipsumque cum palatio comburere minantur, nisi jurejurando promittat se fines eorum amplius non ingressurum. Imperator post hanc ignominiosam pactionem Romam venit; ibique coram Joanne pontifice, qui Adriano successerat, praesente senatu, causam suam exponit, propter quod Adalgisius dux a senatu hostis judicatur. Imperator a juramento, quod non sponte, sed pro vita servanda [fecerat, absolvitur per Apostolicum. Quamvis tamen esset absolutus, ad evitandum scandalum non ivit Beneventum, verumtamen reginam illuc cum exercitu destinavit, Adalgisius perterritus in Sardiniam fugit, et ab ira Caesaris declinavit. His diebus Franci creant sibi regem Othonem filium Roberti.
 
 ### Item de eodem Lothario imperatore, versifice narramus.
 
 
-[0949B] {#pl.198.0949b}
+[949B] {#pl.198.949b}
 Item de eodem Lothario imperatore, versifice narramus.
 Solus in imperii Lotharius arce resedit, Jureque Theutonicis Romana monarchia cedit, Juraque Theutonicus Caesar in Urbe dedit.
 
 
-[0949C] {#pl.198.0949c}
+[949C] {#pl.198.949c}
 Tunc rex Danorum baptisma recepit Heroldus, Filius ipsius cum matre puer Manigoldus, Et reliqui populi chrisma tulere sui.
 Imperium cum patre suo Ludovicus adeptus, Italiae sub patre tenet moderamina receptus, Usque Pharum Siculi regia signa tulit.
 
@@ -1955,23 +1954,23 @@ De Carolo secundo, imperatore Romanorum, septuagesimo primo ab Augusto.
 Anno ab incarnat. Domini 874, Ludovicus, suavissimus imperator, ultimum diem clausit, anno imperii sui decimo nono. Eodem anno Carolus, patruus ejus senior, occidentalis Franciae rex, cum suis Francigenis Romam veniens, imperium a Romanis, ut dicitur, pecunia impetravit. Regnavit itaque ab Augusto septuagesimus primus.
 
 
-[0949D] {#pl.198.0949d}
+[949D] {#pl.198.949d}
 Non multo post frater ejus Ludovicus rex Germanorum et Bavarorum in castro Francofurt diem obiit, qui tres filios reliquit, scilicet Carlomannum, Ludovicum et Carolum.
 Porro Carolus imperator, morte fratris sui Ludovici audita, regnum Lotharingiae molitur invadere. Primo itaque loco Aquisgrani palatium occupavit, et usque Coloniam progreditur. Interea Carlomannus primogenitus Ludovici, Bavarorum et Germanorum regis defuncti, Italiam ingreditur, et tentat tollere imperium. Verumtamen frater ejus Ludovicus apud Germanos et Bavaros coeperat jam regnare; qui cum audisset patruum suum Carolum in fines regni ejus, scilicet Aquisgrani et Coloniae, introisse, missa legatione, a regno eum cedere monet. Quo non cessante ad pugnam progreditur; et ambo juxta Rhenum, apud Andrenacum praeliantur. Carolus in fugam convertitur, multis ex utraque parte prostratis.
 
 
-[0950A] {#pl.198.0950a}
+[950A] {#pl.198.950a}
 Post hoc, Ludovici filii tres, conventione inter se facta, regnum Theutonicum a patre sibi relictum, dividunt hoc modo: Carlomannus accipit in portionem Bavariam, Pannoniam, Carinthiam, Bohemiam, et Moraviam; Ludovicus accipit Orientalem Franciam, scilicet circa Rhenum, et Thuringiam, Saxoniam, et Phrysiam, et Lotharingiam; Carolus accepit in portione Alemanniam, id est Sueviam, et quasdam civitates Lotharingiae, propter vini copiam.
 Carolus interea secundus, imperator praedictus, a Galliis Romam petiit; indeque rediens, contulit se Papiam. Ibi nuntiatur ei Carlomannus, filius fratris sui Ludovici, qui tenebat Bavariam, cum magno exercitu Italiam intrasse. Tunc imperator in Franciam redire volens, veneno interiit.
 
 
-[0950B] {#pl.198.0950b}
+[950B] {#pl.198.950b}
 Anno secundo, Ludovicus, filius Caroli junioris, qui dicebatur Baldus, obiit, relictis duobus filiis, scilicet Ludovico et Carlomanno, quoniam tertium eorum fratrem, qui postea dictus est Carolus, mater ejus tunc in utero gestabat. Cujus regnum Provinciam, quam pater ejus Carolus, filius imperatoris Lotharii, in divisione regni pro parte acceperat, Boso, cui Carolus imperator Gallis illam nuper tradiderat, invadit, et primo loco Lugdunum venit: ibique a Lugdunensi archiepiscopo in regem Burgundiae et Provinciae ungitur: qui a dictis adolescentibus Ludovico et Carlomanno arcetur.
 
 ### De nativitate regis Francorum Arnulphi septuagesimi secundi ab Augusto.
 
 
-[0950C] {#pl.198.0950c}
+[950C] {#pl.198.950c}
 De nativitate regis Francorum Arnulphi septuagesimi secundi ab Augusto.
 Anno ab incarnatione Domini octingentesimo octuagesimo, Carlomannus Ludovici filius, cui Bavaria in sortem devenerat, post multos triumphos quos peregerat, moritur, et in loco Odino in Bavaria sepelitur, relinquens filium ex nobili femina, sed non legitima: quem tanquam de origine Carolorum progressum, Arnulphum vocaverunt. Isti Arnulpho postea monarchia cessit.
 Sed Ludovicus orientalis Franciae rex, audita morte fratris, Bavariam adiit, eamque sibi subjecit, Arnulpho praedicto ducatum Carinthiae cum castro quod dicitur Moseburg, donavit.
@@ -1979,48 +1978,48 @@ Sed Ludovicus orientalis Franciae rex, audita morte fratris, Bavariam adiit, eam
 ### De illo rege Carolo, qui a fratribus suis acceperat Alemaniam in portionem, septuagesimus tertius ab Augusto.
 
 
-[0950D] {#pl.198.0950d}
+[950D] {#pl.198.950d}
 De illo rege Carolo, qui a fratribus suis acceperat Alemaniam in portionem, septuagesimus tertius ab Augusto.
 Anno ab incarnatione Domini octingentesimo octuagesimo primo, Carolus, qui Alemanniam pro portione acceperat, in Italiam movet exercitum, totaque Lombardia in deditionem accepta, Romam venit, ubi a Joanne papa in imperium consecratur, septuagesimus tertius ab Augusto imperatore.
 Ea tempestate Northmanni regnum Ludovici per fluvium Guala navigio ingressi, palatium Noviomagi incendunt: deinde Coloniam et Aquisgranum cum tota illa provincia devastant. Inter haec Ludovicus ipse obiit apud Francofurt, et in monasterio Lauracensi sepultus est.
 
 
-[0951A] {#pl.198.0951a}
+[951A] {#pl.198.951a}
 Northmanni autem regis Ludovici morte comperta, securiores effecti, urbem nobilissimam Galliarum Treverim invadunt, et in ipsa Coena Domini cum adjacente provincia, igne consumunt, et episcopum ipsius urbis occidunt; deinde praeda Francorum onusti ad naves revertuntur.
 Haec dum in Galliis agerentur, Carolus tertius imperator in Italia morabatur. Principes autem, tam Galliae quam Germaniae, omnes eum precibus pulsant, quatenus fratre suo Ludovico rege Germanorum jam mortuo, redeat accipere regnum paternum, et patriam liberet a Northmannorum incursione, qui festinans revertitur, assumptisque Lombardis, et Bavaris, Saxonibus, et Phrysonibus, Alemannis atque Thuringis, aliisque pluribus, contra Northmannos, qui adhuc in regno morabantur, movet exercitum.
 
 
-[0951B] {#pl.198.0951b}
+[951B] {#pl.198.951b}
 Itaque Gotfredus rex Northmannorum, Christianus efficitur, et ab imperatore de sacro fonte suscipitur. Filiam quoque Lotharii uxorem accipit Gislam, et totam terram Phrysonum in dotem; et sic a finibus regni, cum suis discessit.
 Anno sequenti, Ludovicus filius Caroli regis Francigenarum obiit, et in monasterio Sancti Dionysii sepultus est; et fratrem suum Carlomannum haeredem regni reliquit. Non multo post Carlomannus in venatione ab apro percussus, diem obiit.
 Occidentalis ergo Galliae principibus jam amissis, Carolum imperatorem, qui tunc solus de stirpe Carolorum superesse videbatur, ultro invitant, eique venienti omnes subjiciuntur. Paulo post autem idem Carolus imperator, corpore et animo in tantum aegrotat, ut ab hominibus inutilis habeatur. Propter quod Arnulphus supra memoratus, ad imperium ab omnibus est electus, anno ab incarnatione Domini 886.
 
 
-[0951C] {#pl.198.0951c}
+[951C] {#pl.198.951c}
 Infirmus autem imperator Carolus ad tantam penuriam devenit, ut etiam pane carens ab Arnulpho paucos redditus ad vitae solatium gratanter accepisset. Ab hoc tempore usque ad primum Othonem imperatorem, invenimus, in imperio confuse fuisse regnatum. Carolo enim isto mortuo, qui septem annis regnavit, et septimo anno privatam vitam, relicto imperio, vixerat, imperium diversis modis scindebatur, cum singulae provinciae, singulos reges nitebantur creare. Arnulpho tamen pars maxima cessit.
 
 
-[0951D] {#pl.198.0951d}
+[951D] {#pl.198.951d}
 Tunc Italia et Lombardia sibi regem Berengarium Forojuliensem constituit, et alium regem fecit, Guidonem Spoletanum. Rex Berengarius tunc a rege Guidone pulsus, ad Arnulphum confugit.
 His diebus gens Ungarorum ex Scythia egressa, et a Pincenatis propulsa, in Pannoniam primitus venit, et ejectis inde Avaribus, perpetualiter ibi permansit. Ista gens Ungarorum illo tempore tam belluina, tam inculta fuisse narratur, ut carnibus crudis ad cibum, humano vero sanguine uterentur ad potum, quemadmodum et Phalagi. Pincenates usque hodie sanguinem bestiarum appetunt, et carnibus equorum, et vulpium, luporum etiam et catorum crudis utuntur.
 
 
-[0952A] {#pl.198.0952a}
+[952A] {#pl.198.952a}
 Porro Arnulphus totam orientalem Franciam, quae hodie Theutonicum regnum vocatur, id est Bavariam, Sueviam, Saxoniam, Thuringiam, Phrysiam et Lotharingiam rexit, et totum Rhenum; occidentalem Franciam vero Odo tenuit, Arnulphi auctoritate
 Post haec Northmanni Arnulphi regnum invadunt, et duces sibi occurrentes exstinguunt. Arnulphus autem eos postea tanta virtute prostravit, ut viventes pauci remansissent. Deinde anno ab incarnatione Domini 854 compositis omnibus rebus in Germania, Arnulphus cum exercitu Lombardiam ingreditur, captaque civitate Bergamo, comitem Ambrosium in furca suspendit, unde tota Italia perterrita, suae se ditioni subjecit. Arnulphus, in Galliam per Montem-Jovis rediit.
 
 
-[0952B] {#pl.198.0952b}
+[952B] {#pl.198.952b}
 Ea tempestate Guido, qui regnum Italiae usurpaverat, moritur. Cujus filius Lambertus, Romam veniens, fecit se imperatorem vocari. Arnulphus filio suo Cendebuldo spurio, tunc donavit Lotharingiam. Deinde Arnulphus a papa Formoso vocatus, iterum Italiam ingressus, Romam venit, quam et armis tunc cepit, et ab ipso pontifice coronatus est et Augusti nomen sortitus. Postea eos qui adversus pontificem seditionem moverunt, decollari praecepit. Reverso ab Urbe Arnulpho, Lambertus, filius Guidonis Spoletani, qui imperium invaserat, moritur, et Ludovicus filius Bosonis, a Longobardis ad imperium invitatur.
 
 
-[0952C] {#pl.198.0952c}
+[952C] {#pl.198.952c}
 Reperi ego Gotfridus, in quibusdam gestis Romanorum, post Carolum tertium, tanquam imperio a Francis ad Lombardos translato, Arnulphum in catalogo imperatorum non nominari, et Ludovicum, caeterosque post ipsum, in numero Augustorum poni. Alii autem Arnolphum in catalogo ponunt; eos autem qui post eum confuse usque ad Othonem regnaverunt, non imperatores et Augustos, sed invasores et Augustos appellare consueverunt. Non multo post, mortuo Othone rege Francorum occidentalium, et in ecclesia Sancti Dionysiii sepulto, Carolus ibi rex creatur. Arnulphus duodecimo regni sui anno, imperator, secundum quae supra taxatum est, diem suum obiit, et juxta patrem suum Ludovicum, apud Odinum in Bavaria sepelitur. Monstratur tamen sepulcrum ejus in monasterio Sancti Heimerani Ratisbonae.
 
 ### De Rege Cendebuldo filio Arnulphi imperatoris.
 
 
-[0952D] {#pl.198.0952d}
+[952D] {#pl.198.952d}
 De Rege Cendebuldo filio Arnulphi imperatoris.
 Cendebuldus erat rex, de non conjuge natus, Filius Arnulphi regis, regni dominator, Nec tamen imperii tunc diadema tulit.
 Vir fuit impatiens, super omnia deditus irae. Fertur Agrippinum dominum sic fuste ferire, Praesul ut exanimis nocte sit atque die.
@@ -2029,27 +2028,27 @@ Cendebuldus obit, pravae veritatis amicus, Legitimus puer erigitur, dictus Ludov
 ### De Ludovico puero rege Francorum, filio Arnulphi regis, septuagesimo quinto ab Augusto.
 
 
-[0953A] {#pl.198.0953a}
+[953A] {#pl.198.953a}
 De Ludovico puero rege Francorum, filio Arnulphi regis, septuagesimo quinto ab Augusto.
 Anno ab Incarnatione Domini noningentesimo primo, Ludovicus filius Arnulphi, in loco qui dicitur Phoreim, rex creatur, atque a principibus Lotharingiae, qui offensi erant Cendebuldo, invitatur ad regnum totius Belgii. Regio enim illa, Belgica Gallia appellatur. Quo comperto, Cendebuldus, dum multa mala committeret, regnumque multa praeda et incendio et caede cruentaret, tandem a comitibus Stephano, Gerardo, et Mafrido, in bello occiditur. Itaque Ludovicus Arnulphi filius regno libere potitur.
 His diebus Ungari Lombardiam pervagantes, incolas terrae sibi occurrentes sagittis suis occidunt, atque provincia crudeliter depopulata, in patriam suam revertuntur. Anno ab Incarnatione Domini noningentesimo quinto, Ludovicus filius Bosonis, imperium adeptus, Berengarium expulit. Cumque totius regni pro suo arbitrio potiretur, dimisso milite, Veronam cum paucis se contulit; ubi a civibus captus per traditionem, revocato Berengario, caecatus est. Berengarius extunc regnum Italiae cum imperio Romano obtinuit.
 
 
-[0953B] {#pl.198.0953b}
+[953B] {#pl.198.953b}
 Circa idem tempus Albertus nobilissimus comes Francorum, nepos scilicet Othonis ducis Saxonum, ex filia, Conradum occidit, qui a quibusdam dicitur Ludovici regis fuisse filius; propter quod rex praedictum Albertum, in castro Babenberg, ubi nunc episcopatus nobilis est, bello invadit. Ille vero impotens, cum regi resistere se non posse videret, consilium ab Othone Moguntino archiepiscopo postulavit. Archiepiscopus in castrum tunc munitissimum Babenberg adiit Albertum ipsum, eumque ad regis praesentiam venire persuadet, data ei dextra quod eum securum et indemnem in ipsum castrum suum reduceret. Albertus comes, recepta fide et promissione Othonis archiepiscopi, cum eo pergens, a castro suo aliquantulum egressus, ait ad archiepiscopum: « Domine, debuimus in castro prius prandium sumere, quam pergeremus ad curiam regis. Oportebit enim nos tota die hac jejunare. » Cui archiepiscopus: « Recte, inquit, locutus es. Revertamur in castrum, et modicum comedamus. » Albertus comes verba sacerdotis, quae dicebantur in dolo, simplicibus auribus more antiquorum accepit, et in castrum cum episcopo velociter rediens, accepto datoque prandio, nulla alia securitate ab episcopo requisita, in conductu ejus ad regem perrexit: ubi positus in causa, capitali sententia condemnatur. Condemnatus autem monet archiepiscopum de facta securitatis suae promissione. Archiepiscopus respondit se fidei promissionem servasse, ipsumque e castro egressum, sanum et indemnem in castrum suum reduxisse. Tali fraudi circumventus ipse Albertus, in eadem curia decollatur. De cujus bonis ecclesia Babenbergensis, ut dicitur, postea constructa, divitiis ampliatur.
 
 
-[0953D] {#pl.198.0953d}
+[953D] {#pl.198.953d}
 Si autem Otho archiepiscopus, qui pro salute regni hoc fecisse asseritur, in hac causa peccaverit, non meo, sed auditorum judicio reservetur. Ego tamen si fecissem, aestimarem me, etiam Saracenum conducendo, peccasse. Ex istius Alberti sanguine alius Albertus originem traxisse narratur, qui postea marchiam orientalem, id est vulgariter dictam Osterich, quam alii dicunt Pannoniam superiorem, ab Ungaris ereptam, Romano imperio adjecit.
 
 
-[0954A] {#pl.198.0954a}
+[954A] {#pl.198.954a}
 Ludovicus rex Franciae orientalis, anno regni sui XII sine haerede decessit. Secundum scripta quorumdam, in isto rege Ludovico, et in fratre suo Cendebuldo supramemorato, Carolorum genealogia finem accepit ad tempus. Unde quidam sic scripsit: « Ultimus Augustorum Romae fuit Augustulus; ultimus vero Carolorum in Francia fuit Cendebuldus. » Igitur, Ludovico jam defuncto, Otho dux Saxonum ab omnibus petitur. Princeps autem clarissimus Otho, tanquam senio gravatus, rex fieri recusabat.
 
 ### Item de eodem Rege Ludovico puero versifice narratur.
 
 
-[0954B] {#pl.198.0954b}
+[954B] {#pl.198.954b}
 Item de eodem Rege Ludovico puero versifice narratur.
 Iste puer pietate valens, tribus imperat annis, Ultimus est iste Carolorum germine sanguis, Attamen a latere germina Carlus habet.
 
@@ -2058,21 +2057,21 @@ De primo Conrado rege post Ludovicum puerum, septuagesimo septimo ab Augusto.
 Anno ab Incarnatione Domini noningentesimo decimo tertio, Conradus primus, filius Conradi illius quem occiderat praedictus comes Albertus, consilio praedicti ducis Othonis, qui regnum accipere renuit, consensu omnium Francorum rex creatur. Quem quidam asserunt fuisse filium fratris regis Ludovici, tunc defuncti, et propterea eum ponunt novissimum omnium Carolorum. Anno regni sui primo, Ungari ad depopulandam terram rursus effusi, a Suevis et Bavaris juxta Henum fluvium sternuntur. Postea dux Bavarorum Arnolphus, Conrado regi rebellans, cum uxore et filiis ad Ungaros fuga lapsus est.
 
 
-[0954C] {#pl.198.0954c}
+[954C] {#pl.198.954c}
 Conradus rex, anno regni sui septimo, diem obiit, ejusque consilio Henricus, filius ducis Othonis, in regnum subrogatur, anno ab Incarnatione Domini noningentesimo et vigesimo. Ab illo tempore dicunt quidam post Francorum fuisse Theutonicorum imperium. Unde etiam a Leone papa dicunt istum Othonem primum Theutonicorum regem dictum esse. Nam iste de quo agimus Henricus dux, oblatam sibi a summo pontifice imperii dignitatem renuisse perhibetur: propter quod etiam non numeratur in catalogo imperatorum Theutonicorum. Mihi autem ex multis scripturarum auctoritatibus patuit regnum Theutonicorum, quod imperator Fridericus nostro tempore possidet, partem esse regni Francorum. Ibi enim primi Franci fuerunt cis citraque Rhenum, quae hodie Francia orientalis, usque ad terminos Bavariae appellatur. Francia vero occidentalis est regnum illud quod est cis citraque Sequanam et Ligerim fluvios; quae provincia prius dicebatur Gaudina; sed a Carolo Martello, avo Caroli Magni, primum Francia, vel Francigena, id est a Francis genita, est appellata. In lingua vero Theutonica, unde ipse Carolus Martellus fuerat oriundus, vocavit eam nomine suo Carlingam, sicut a Caesare Caesarea, et ab Alexandro Alexandria nuncupatur. Hoc autem ideo fecit, quia ipse eos suo gladio subjugavit, et regno Francorum adjunxit. Alia quaedam ratio ad haec satis manifesta monstratur. Denique, sicut in superioribus patet, tempore Caroli Magni, regis Francorum, tota Gallia, id est Celtica, et Belgica Lugdunensis, omnisque Germania, quae est a Rheno usque ad Illyricum, una Francia fuit. Postea vero, regno inter filios filiorum diviso, aliud orientale, aliud occidentale regnum Franciae dicebatur. Utrumque tamen vocabatur regnum Francorum.
 
 
-[0955A] {#pl.198.0955a}
+[955A] {#pl.198.955a}
 In orientali ergo regno Francorum, quod usualiter dicitur Theutonicum, deficiente stirpe Carolorum, Henricus primus de gente Saxonum, successit in regnum, manente adhuc in occidentali Francia, id est Parisiis et Rhemis, rege Carolo quodam, de progenie similiter Carolorum. Istius Henrici filius, Otho, postea imperium Romanum reduxit ad Francos, quod jam a Longobardis fuerat usurpatum. Et propterea idem Otho forsitan primus rex vel imperator Theutonicorum dictus est, quia ipse primus, extra progeniem Carolorum, rex de sanguine Saxonum factus, non quidem primus apud Theutonicos regnavit, sed primus imperium Romanum a Lombardis ad Theutonicos revocavit, quod a Lombardis fuerat usurpatum.
 
 
-[0955B] {#pl.198.0955b}
+[955B] {#pl.198.955b}
 Notanda est autem hic varietas in nominibus regum Francorum, quomodo primitus a Merovaeo rege, successores ejus dicti sunt Merovaei; postea a Carolo Magno, successores ejus vocati sunt Caroli, vel Carlini; ab Othone vero imperatore dicti sunt Othones; deinde ab Henrico Henrici.
 
 ### Item de eodem Conrado rege primo, ultimo autem Carolorum, versifice.
 
 
-[0955C] {#pl.198.0955c}
+[955C] {#pl.198.955c}
 Item de eodem Conrado rege primo, ultimo autem Carolorum, versifice.
 Semine Carlorum jam deficiente virorum, Surgit Conradus lateris cognatus eorum, Obtinet imperium Theutonicumque solum.
 Conradus rex eximius sedet ordine primus, Hostibus ingeritur, contraria pellit ad imum, Subjugat Ungaricos, Illyricosque sinus.
@@ -2081,12 +2080,12 @@ Conrado primo natus non exstitit haeres. Mirantur proceres, quis sceptra meretur
 ### De Henrico primo, rege Francorum, qui cognominatur Auceps.
 
 
-[0955D] {#pl.198.0955d}
+[955D] {#pl.198.955d}
 De Henrico primo, rege Francorum, qui cognominatur Auceps.
 Anno ab Incarnatione Domini 920, Henricus, Othonis dictus filius, in Francia orientali regnavit, occidentalem Franciam tunc Carolo quodam rege Parisiis regente. Quidam Celtici scriptores asserunt eum primo ducem Saxonum tantum fuisse, et tunc Carolo subjecisse. Et postea consilio Giseberti ducis generis sui, qui Belgicam tenebat, a regno ipsius Caroli, cum omnibus orientalibus discessit, et regium nomen assumpsit. Alii dicunt eum, post mortem Conradi primi, in regnum ab omnibus orientalibus fuisse electum, nec unquam aliquid eum de manu illius Caroli suscepisse.
 
 
-[0956A] {#pl.198.0956a}
+[956A] {#pl.198.956a}
 Post haec ipse Henricus rex Ungaros in Saxoniam violenter ingressos incredibili caede prostravit. Iste Henricus rex sacram lanceam imperii, quae coram imperatoribus fertur, a Rodulpho rege Burgundiae multis extorsit. Alii dicunt a Bosone rege provinciae fuisse eam ad imperium translatam. Ipse autem Henricus rex, post multa virtutis suae opera, dum ad obtinendum imperium Romam pergeret, antequam Romam pervenisset, diem ultimum clausit, relicto filio Othone primo, qui factus est imperator, anno regni ejus decimo septimo.
 
 ### Item de eodem Henrico primo, versifice subnotatur.
@@ -2094,7 +2093,7 @@ Item de eodem Henrico primo, versifice subnotatur.
 Henricus dux Saxonicus regnare vocatur, Legati mittuntur ei, qui saepe rogatus Noluit imperium sumere, rite datum.
 
 
-[0956B] {#pl.198.0956b}
+[956B] {#pl.198.956b}
 Invenere ducem veterano more sedentem, Aucupis officio sua retia perficientem, Ut modicas caperet insidianter aves.
 Et quia simpliciter fuit his praesentibus auceps, Amodo perpetuo cognomine dicitur Auceps, Cum tamen egregium mundus haberet eum.
 Dux igitur cum plus petitur sibi sumere Romam, Jurat in aeternum capiti non ferre coronam, Cum sibi sufficiant quae tenet ampla bona.
@@ -2102,7 +2101,7 @@ Cogitur Henricus regnantis numine fungi, Cogitur in regem tandem reverenter inun
 Coram rege secus ferri diadema jubetur, Ut bene servetur quidquid jurasse videtur Signa tamen plene regis ubique tenet.
 
 
-[0956C] {#pl.198.0956c}
+[956C] {#pl.198.956c}
 Ex hoc Henrico rex primus nascitur Otho Cujus et egregia nunc gesta referre peropto, Jam tres Othones promere Musa monet.
 
 ### De primo Othone, imperatore Romanorum, septuagesimo octavo ab Augusto.
@@ -2110,48 +2109,48 @@ De primo Othone, imperatore Romanorum, septuagesimo octavo ab Augusto.
 Anno ab Incarnatione Domini 936, Otho primus, nobilis haeres Henrici primi, in regnum succedens, in palatio Aquisgrani, a Moguntino Hildeberto archiepiscopo coronatur. Iste Sclavos Boemos sibi resistentes compescuit; Belgicos, dum ei transitum Rheni prohiberent, vertit in fugam, totaque terra Belgica igne ferroque vastata, castrum situm in Monte-Capri, obsedit: unde Ludovicus, filius Caroli regis occidentalis Galliae, terram Belgicam, quam pater suus perdiderat, sub hac occasione recuperare intendens, Alsatiam provinciam ingreditur. Quo audito, Otho rex solvit Capri-Montis obsidionem, et expulso ab Alsatia rege Ludovico, Bresecam obsedit.
 
 
-[0956D] {#pl.198.0956d}
+[956D] {#pl.198.956d}
 Interea dux Gisibertus, qui sororem Othonis regis habebat uxorem, adversus Francos, tanquam hostis regis Othonis, usque ad Andernacum procedit: ubi a Francis victus, fugiens in Rhenum submergitur, suis omnibus caesis, aut fuga delapsis. Rex autem Otho iterum Belgicam ingressus, totam in deditionem redegit, et extunc omnes Theutonici reges sine contradictione Belgicam semper tenuerunt.
 
 
-[0957A] {#pl.198.0957a}
+[957A] {#pl.198.957a}
 Post haec rex Ludovicus, uxorem ducis Gisiberti, quae erat soror regis Othonis, et vidua, in matrimonium accepit. Ipse vero non post multo a suis a regno suo expulsus, ad Othonem veniens, petit auxilium. Quo habito, devictis suis hostibus, in regnum per Othonem est restitutus.
 Post haec apud Ingelheim, in praesentia amborum regum, Marino sedis apostolicae legato adjuncto, synodus celebratur.
 Eo tempore Berengarius Italiam nimia feritate premebat, et Adilinda vidua Lotharii imperatoris defuncti, ab eo captiva tenebatur. Otho autem Italiam potenter ingressus, reginam liberat, eamque sibi in uxorem consociat, atque Berengario depulso, Natalem Domini Papiae celebravit, ibique Conradum ducem contra Berengarium relinquens, ipse in Galliam Theutonicam remeavit. Berengarius, consilio ducis Conradi, ad Othonem pergit; et per ipsum Conradum, et per filium regis Othonis Letulphum, veniam impetraturus. Ubi cum per triduum ei rex audientiam denegasset, vix tandem per ducem et per regiam prolem obtinuit, quod ei Otho apud Regium in Lombardia diem illuc veniendi praefixit: ubi postea praesentatus, regnum Italiae de manu Othonis suscepit excepta marchia Veronensium, et Aquileiensium. Reversus in Italiam Berengarius, per suam tyrannidem totius in se odium Italiae concitavit. Tunc Letulphus filius regis adversus patrem moliri tentavit, sed cito conversus, gratiam regis recepit.
 
 
-[0957C] {#pl.198.0957c}
+[957C] {#pl.198.957c}
 Eo tempore Ungarorum gens erupit, totamque terram quasi locusta cooperuit, atque super fluvium Lichum, juxta civitatem Sueviae Augustam, consedit. Quibus Otho, precibus et hortatione Uldarici, sanctissimi illius urbis episcopi, in Domino confisus, occurrit, tantaque illos virtute prostravit, ut non solum ab infestatione aliorum quiescerent, sed pro se timentes terram suam vallo et palude munirent. Cecidit in eo praelio gener regis Conradus, et dux Vormatiensis; Barbari autem, exceptis sex viris residuis, omnes gladio narrantur exstincti. Hujus mali auctor dicitur quidam comes de Stira in Bavaria exstitisse; quem Ungari tanquam eum qui eos in mortem eduxerat, occiderunt: terra autem ejus redacta est in regium fiscum.
 
 
-[0957D] {#pl.198.0957d}
+[957D] {#pl.198.957d}
 Eo tempore ab apostolica sede veniunt legati, de tyrannide Berengarii conquerentes, et defensionem Othonis in Italia postulantes. Guabertus etiam episcopus Mediolanensis, Gualdo Cumanus episcopus, cum aliis Italiae principibus, pro eadem causa ad regem venerunt.
 Otho autem Aquisgrani in palatio filium suum Othonem tunc in regnum sublimavit: deinde, collecto exercitu, in Italiam, per vallem Tridentinam, intravit, totaque sibi Italia subjugata, ad Urbem progressus, a Joanne papa et toto populo dignissime receptus, et imperatoris nomen ac dignitatem sortitus. Iste Otho imperator, secundum illos historiographos, qui Arnolphum in catalogo imperatorum posuerunt, et alios qui interim in Italia imperium tenebant, a catalogo excluserunt, LXXVII est ab Augusto Octaviano; secundum Romanos vero historiographos, qui Arnolphum a catalogo imperatorum excludunt, et Ludovicum, atque duos Berengarios, et Hugonem, et Berengarium, et Albertum, in numero et catalogo priorum ponunt, iste Otho est LXXXIV ab Augusto.
 
 
-[0958A] {#pl.198.0958a}
+[958A] {#pl.198.958a}
 Ab eo tempore regnum Romanorum, post Francos et Longobardos imperatores praedictos, ad Theutonicos reversum est, et ad Francos orientales, unde jam quodammodo videbatur elapsum. Ego autem tunc imperium a Francis non dico aliquando fuisse sublatum, sed eclypsim passum, quandiu tot et tam diversi invasores imperium confuse tenuerunt.
 
 
-[0958B] {#pl.198.0958b}
+[958B] {#pl.198.958b}
 Otho Imperator ab Urbe rediens, Papiae Pascha celebravit; sed Berengarius imperatorem fugiens latitavit. Anna sequenti Otho in monte Sancti Leonis obsidet Berengarium, cujus filius Albertus in Corsicam insulam fugit: qui postea ad Joannem pontificem Romanum accedens, in partem suam multis promissionibus inclinavit. Quo audito, Otho imperator, dimissa obsidione, Romam ducit exercitum; ubi quidam Romani timentes, una cum pontifice Joanne fugiunt: alii, datis obsidibus, Othoni subduntur. Imperator postea missa legatione scribit Joanni papae ut redeat; quo redire nolente, Otho congregata synodo substituit Leonem: quod videns Albertus, filius Berengarii, iterum Corsicam fugit. Haec omnia utrum licite an illicite facta tunc fuerint, ad hoc opus non pertinet explicare; proposui enim res gestas describere, non rerum gestarum reddere rationem. Imperator Berengarium in deditionem accepit, quem in Bavariam exsilio relegavit.
 
 
-[0958C] {#pl.198.0958c}
+[958C] {#pl.198.958c}
 Othone tunc Romae manente, Romani communicato consilio cum vicinis castellis statuunt occidere eum. Sed dum proditio consilia praevenisset, imperator insidias satagit praecavere, et de Romanis multos nece prostravit; deinde centum obsides ab eis, interpositis sacramentis, accepit. Postea tamen ad Spoletum papa rogatus, obsides relaxavit, Othone recedente.
 
 
-[0958D] {#pl.198.0958d}
+[958D] {#pl.198.958d}
 Romani papam Joannem recipiunt in Urbem, expulso Leone. Leo apud Camerinum imperatorem velociter adiit, ibique cum eo Pascha celebravit. Interea Joannes moritur, cui a Romanis Benedictus est subrogatus. Otho, tam pro Leonis expulsione, quam pro Stephani substitutione, iratus, ad Urbem festinat: quam obsidione constrictam et fame incredibili fatigatam, ad deditionem coegit, tali duntaxat conditione inserta, ut apertis portis eum susciperent, et Benedictum suae jussioni repraesentarent. Tunc imperator Leonem in cathedram restituit, et inde Benedictum depositum secum deducens, in suam Franciam remeavit. Non multo post, deficientibus a se Italicis, imperator Alpes transcendit, et Natale Domini Romae celebrato, tredecim ex majoribus, praeter praefectum, Romanis, qui erga papam Leonem moverant factionem, patibulis una die suspendit. Deinde filium suum Othonem fecit a Leone pontifice coronari, et Augustum vocari, eique filiam Constantinopolitani imperatoris, Theophaniam, in matrimonium junxit. Deinde trigesimo septimo regni sui anno, imperii vero decimo tertio, diem ultimum clausit. Iste est ille Otho, qui Graecos in Apulia et Calabria superavit, et Romanorum imperium ad Francos orientales reduxit.
 
 
-[0959A] {#pl.198.0959a}
+[959A] {#pl.198.959a}
 Ipse primus in Goslaria Saxonica argentifodinas invenit. Metropolim etiam Magdeburg, ubi sepultus est, ornamentis et thesauris plurimis decoravit. Berengarius exsul et uxor ejus apud Babenberg mortui sunt. Denarii qui vocati sunt Otholini, ab hoc Othone sunt in Italia constituti.
 
 ### Item de eodem Othone primo versibus subrogatur.
 
 
-[0959B] {#pl.198.0959b}
+[959B] {#pl.198.959b}
 Item de eodem Othone primo versibus subrogatur.
 Otho coronatus paschalia festa peregit, Adfuit et celebris primatum curia regi, Fercula quae docuit, regia mensa vehit.
 Mensa cibos coctos tenuit prius illa paratos, Quam veniant domini, vel more ducum sedeatur, Ille cibus miseris pauperibusque datur.
@@ -2159,7 +2158,7 @@ Dux puer accedens, magni ducis unicus haeres, Cum foret esuriens, dum fercula pr
 More suo dapifer vitio variabilis irae, Non timuit puerum graviori fuste ferire, Inde puer cecidit, vulnere stratus humi.
 
 
-[0959C] {#pl.198.0959c}
+[959C] {#pl.198.959c}
 Miles adest, puero custos datus atque magister, Vindicat egregie dominum quem percutit iste, Vulnere nam dapifer mortuus ipse jacet.
 Turba gemit, rex Otho venit, causamque requirit, Ille jacet, dum turba tacet, mandat aperiri, Quae fuerit pueri, quae modo causa viri.
 Quaerit et auctorem mortis, quisnam foret ille, Ille stetit medius, animo quasi major Achille, Nec negat hunc ipsum fuste necasse virum.
@@ -2167,7 +2166,7 @@ Rex ait: « Ergo mori dignus ratione videris, Criminis actorem, dum te satis ore
 Miles ait: « Discerne magis quid juris habetur, Judicio ne praecipiti res acta putetur, Est quia Pascha Dei, rex, miserere mei.
 
 
-[0959D] {#pl.198.0959d}
+[959D] {#pl.198.959d}
 Ira movet regem, timet ille mori sine lege, Cum rex justa neget, miles rapit illico regem, Rex prostratus humi, justa negasse luit.
 Dum tenet Othonem, barbam trahit, atque granonem, Guttur et ora premens, gravior feritate leone, Ni foret auxilium mortuus Otho foret.
 Sub loculo scamni regem crudeliter angit, Unguibus infixum guttur conanime frangit, Nunc pede, nunc manibus turba retraxit eum.
@@ -2175,7 +2174,7 @@ Otho sedet stupidus, turpi statione levatus, Barba pilis caruit, guttur dolet ex
 Turba dolens, stans ante fores cupit hunc cruciari. Otho reum defendit eum, jussitque vocari, Vir stetit et siluit, incipit Otho loqui:
 
 
-[0960A] {#pl.198.0960a}
+[960A] {#pl.198.960a}
 « Judicio sisti legum ratione petisti, Dum tibi non licuit, tetigit me dextera Christi, Non tua, sed Domini verbera digna lui.
 Digna lui, quia Pascha fuit, cum parcere possem, Me libuit, quod non licuit, dedit ultio nosse, Porto furore mei digna flagella Dei.
 Parcius ista tamen punire tibi potuisses, Quam sine rasore barbam manibus rapuisses Amodo quae cupias ordine dicta feras. »
@@ -2183,7 +2182,7 @@ Miles ut exponit quae sit modo causa furoris, Mitigat Othonis symptomata vi rati
 Nec datur hinc ire quod debeat ipse redire, Laesor enim si quando redit, reminiscimur irae, Si mala deliteant livor et ira silent.
 
 
-[0960B] {#pl.198.0960b}
+[960B] {#pl.198.960b}
 Post rediit tempus, quo rex foret ipse peremptus Aut male detentus, sed militis ense redemptus, Corpore stat sano, cujus et acta cano.
 Quando sub arce poli, Canis est adjuncta Leoni, Ut placet Othoni castrum datur obsidioni, Clausos lege fori judicat Otho mori.
 Dum media dormire die rex ipse soleret, Et proceres somni requies hinc inde teneret, Vir sedet in lavacro balnea rite gerens.
@@ -2191,7 +2190,7 @@ Rege soporato, cito prosilit hostis ab urbe, Ut perimant regem, cursum latitando
 Ex lavacro saliens, clypeum rapit, atque mucronem, Praevenit hostiles Othone jacente furores, Clamat, et ex more praelia dira movet.
 
 
-[0960C] {#pl.198.0960c}
+[960C] {#pl.198.960c}
 Regia pars crescit, timet hostis, et inde recessit, Miles ut insequitur nudus, vera pugna calescit, Aspicitur late nudus, et acta patent.
 Miratur Caesar, nudum praecedere fortes, Nam solum nudum cernit superare cohortes; Laus equitis nudi grandis ubique fuit.
 Mane sequente jubet equitem rex Otho venire, Miles adire timet, ne si reminiscitur irae, Pristina culpa viri sit memoranda sibi.
@@ -2199,7 +2198,7 @@ Dumque venit compulsus eques, rex haec ait illi: « Nonne tuis manibus nostri pe
 Miles ait: « Fateor; sed erat mihi culpa remissa; Non decet ut culpas iterum rex suscitet ipsas; Securus venio rege vocatus ego. »
 
 
-[0960D] {#pl.198.0960d}
+[960D] {#pl.198.960d}
 Surgit in amplexus equitis mirabilis Otho, Dicit ei: « Gaudere, meis te rebus adopto; Regia facta geris, semper amicus eris. »
 
 ### De secundo Othone, imperatore Romanorum, septuagesimo nono ab Augusto.
@@ -2207,7 +2206,7 @@ De secundo Othone, imperatore Romanorum, septuagesimo nono ab Augusto.
 Anno ab Incarn. Domini 975 Otho secundus, Magni Othonis filius, qui a Leone Romano pontifice fuerat coronatus, patri in imperium successit, octogesimus quintus ab Augusto imperavit. Iste dum Graecos incaute per Calabriam persequitur, amisso milite, de navi exsiliens, natando evasit. Qui postea nono imperii sui anno Romae obiit, et ante ecclesiam Sancti Petri in concha marmorea honorificam habuit sepulturam.
 
 
-[0961A] {#pl.198.0961a}
+[961A] {#pl.198.961a}
 Tradunt de eo Romani quod ipse Otho, capta Benevente, ossa sancti Bartholomaei inde asportaverit, et ea Romae in insula Tiberis, quae dicitur Lycaonia, in ecclesia, quae nunc vocatur Sancti Bartholomaei, in concha porphyretica collocaverit, et postmodum easdem reliquias cum eodem sarcophago, per Tiberim in mare, et per mare in suam Franciam deducere cogitasset: eo autem morte praevento, reliquiae Romae sic remanserunt.
 
 ### Item de eodem Othone secundo, imperatore, versifice subnotamus.
@@ -2215,7 +2214,7 @@ Item de eodem Othone secundo, imperatore, versifice subnotamus.
 Otho secundus adest, Romae diademate functus, Laetus apostolicis manibus discedit inunctus, Jus dedit Italicis undique pace frui.
 
 
-[0961B] {#pl.198.0961b}
+[961B] {#pl.198.961b}
 Rex ubi discessit, gens Itala bella capessit, Jussio vilescit, procerum discordia crescit, Regia delituit pax quia nulla fuit.
 Terra perit, gens pressa gemit, belloque gravatur, Rex venit iratus, concurrit ab Urbe senatus, Suscipit imperii regia Roma caput.
 Imperii vocat Otho duces comitesque potentes, Pontifices simul Ecclesiae recipit venientes, Et queritur populos pace carere suos.
@@ -2223,7 +2222,7 @@ Judicis officio numerat, quos culpa notavit, Poenaque praecipitur ducibus condig
 Ante gradus Romae mensas jubet Otho parari, Multaque circuitu jubet ordine scamna locari, Et loca principibus undique more dari.
 
 
-[0961C] {#pl.198.0961c}
+[961C] {#pl.198.961c}
 Dum cibus astruitur, dum potus et esca paratur, Dum proceres comedunt, dum laetior hora putatur, Otho per armatos cingit utrumque latus.
 Praeco jubet taceant, et ne quis abhinc moveatur, Qui loquitur, qui se moveat, gladio feriatur: Turba timet, procerum terror ubique datur.
 Crimina scripta ducum, quae jusserat ante notari, Ante suas mensas jubet Otho sibi recitari, Damnat et obtentos crimine lege pari.
@@ -2231,7 +2230,7 @@ Qui meruit, damnatur ibi poena capitali, Sanguine nobilium jam mensa potest macu
 Humani capitis dum mensa cruore madescit, Non minus ante datis rex imperat undique vesci, Mittit et ingratis fercula cocta satis.
 
 
-[0961D] {#pl.198.0961d}
+[961D] {#pl.198.961d}
 Taliter alludit sceleri, sic corpora fudit, Sic scelus excludit, sic pacis commoda cudit, Sic sua pax viguit, sic reus acta luit.
 
 ### De Othone, tertio imperatore, octuagesimo ab Augusto.
@@ -2242,14 +2241,14 @@ Otho imperator tertius, anno imperii sui XVII diem ultimum clausit, et Aquisgran
 ### Item de tertio Othone imperatore versibus subrogatur.
 
 
-[0962A] {#pl.198.0962a}
+[962A] {#pl.198.962a}
 Item de tertio Othone imperatore versibus subrogatur.
 Est juxta Mutinam Comitis domus, Amula dicta, Imperii tunc obsequiis jussisque relicta, Qua vacat hospitiis crebrius Otho suis.
 Corpore glorificum comitem, vultuque decorum, Dum regina videt, stimulis urgetur amorum, Et cupit hunc regis clam violare thorum.
 In vitium regina virum dum flectere credit, Veste trahit comitem, tractus sine veste recedit, Spreta dolens mulier, vota nefanda dedit.
 
 
-[0962B] {#pl.198.0962b}
+[962B] {#pl.198.962b}
 Protinus ascito queritur regina marito, Suggerit ut comitis caput amputet ense petito, Crimine mentito credidit Otho cito.
 Dum comes in culpa domina testante putatur, Jam dolus astruitur, cito mors indigna paratur, Nec locus insonti pandere vera datur.
 Indicat uxori propriae comes acta pudoris, Dicens: « Opto mori, quam regis abesse decori, Se mihi prostituit femina digna mori.
@@ -2257,14 +2256,14 @@ Et quia delitui, fugiens luxum mulieris, Judicor ad mortem, mihi non licet acta 
 Si dubium videatur eis, quod teste probabis, Judicio candentis eos ferri superabis, Sic mihi post mortem gaudia fama dabit. »
 
 
-[0962C] {#pl.198.0962c}
+[962C] {#pl.198.962c}
 Uxor ait: « Fuge cum poteris, ne sic moriaris; » Ille refert: « Magis opto necem, quam sons reputari Qui fugit, ille magis suspiciosa trahit. »
 Dixit, et in fatum praecone trahente vocatur; Insequitur comitissa virum, quia fraude necatur, Morte data comitis detulit ipsa caput.
 Judicii causas dum praecipit Otho parari, Imperat et viduas celebri praecone vocari, Hisque piis studiis jura cupita dari.
 Astitit occisum plorans comitissa maritum, Et queritur, quia judicium dat Caesar iniquum, Cui pro more loci nititur arte loqui.
 
 
-[0962D] {#pl.198.0962d}
+[962D] {#pl.198.962d}
 Dicit ei: « Dic poena reis quo jure paratur, Si rupta quandoque fide vir fraude necatur? » Rettulit Otho: « Caput perdere jure datur. »
 Intulit haec: « Tua te, Caesar, sententia damnat, Fraude meum jugulasse virum te crimine pandam, Si vis jura coli, te decet inde mori. »
 Haec tacuit. Rex obstupuit, dicens mulieri: « Nescio quid quaeris, neque vera tulisse videris, Hujus enim sceleris quis tibi testis erit?
@@ -2272,7 +2271,7 @@ Haec tacuit. Rex obstupuit, dicens mulieri: « Nescio quid quaeris, neque vera t
 Rex ait: « Iste comes meruit pro crimine mortem. » Illa negat, cupiens ignitam sumere sortem; Rex parat ignita, femina vincit ita.
 
 
-[0963A] {#pl.198.0963a}
+[963A] {#pl.198.963a}
 Dum laqueo juris se conspicit Otho ligari, Mira viri bonitas ratione potest superari, Femineis manibus se sinit ipse dari.
 Dum regem comitissa tenet, dat regis honestas Ut capitis sit plena sibi collata potestas, Sic, ut et arbitrio stet, cadat ipse suo.
 Cogitat illa modum, quo regem perdere possit, Inducias tunc rex modicas pro tempore poscit, Addunt et proceres cum pietate preces.
@@ -2280,7 +2279,7 @@ Innumeris precibus procerum simul et mulierum, Regia vita decem spatio datur ess
 Jam decima veniente die, casumque minante, Otho redit, comitissa venit, quae venerat ante. Rex ubi dixit: « Ave, » rettulit illa: « Cave. »
 
 
-[0963B] {#pl.198.0963b}
+[963B] {#pl.198.963b}
 Tollit eum comitissa reum, miranda leaena; Dum trahitur, dum praecipitur succumbere poena, Femina victa prece distulit ipsa necem,
 Distulit, et dixit: « Ita nunc tristissima parco, Ut post octo dies gladio sit poena monarcho, » Sic data tunc vita, pendula pendet ita.
 Pace dies octo rediens dum perficit Otho, Tunc precibus cum principibus rursus petit octo; Septima dat requiem post numeranda dies.
@@ -2288,7 +2287,7 @@ Septima praeteriit, rursus cupit octo mereri, Ut sex ipse dies habeat cum pace t
 Nec tamen illa dedit, nisi rex promitteret illi, Quod prius ignitis pereat regina favillis, Hoc ubi convenit vita redempta redit.
 
 
-[0963C] {#pl.198.0963c}
+[963C] {#pl.198.963c}
 Pro tribus induciis tribuit tria castra monarchus, Nec fuit in reliquis concedere plurima parcus, Nomina castrorum novimus atque solum.
 Si cupis illorum confinia nosse locorum, Climate Tuscorum, populus monstratur eorum, Me quoque non latuit saepe videre solum
 
@@ -2297,21 +2296,21 @@ De secundo Henrico, scilicet Claudo, imperatore Romanorum octuagesimo septimo ab
 Anno ab Incarnatione Domini millesimo primo, Othone tertio sine haerede defuncto, Henricus Claudus, filius Hezilonis, natione Noricus, et dux Noricorum, id est Bavarorum, ab omnibus regni principibus electus, octuagesimus septimus ab Augusto, rex creatur.
 
 
-[0963D] {#pl.198.0963d}
+[963D] {#pl.198.963d}
 Iste multis bellis prospere gestis, in Germania, Bohemia, Italia et Apulia, postremo a Domino data sibi requie, cum esset Christianissimus, episcopatum nobilissimum Babenbergensem gloriose fundavit et locupletavit. Regi quoque Ungarorum Stephano sorore sua copulata, tam ipsum regem, quam totum ipsius regnum vocavit ad fidem. Hunc Stephanum omnes Ungari ut sanctum venerantur, pro eo quod per eum initium fidei acceperunt.
 Henricus imperator piissimus anno regni sui vigesimo quarto, imperii autem anno undecimo, die functus, in ecclesia Babenbergensi humatur: ubi sepulcrum ejus crebris miraculis saepe et manifeste ornatum tota illa provincia magnifice veneratur. Caetera de ipso Henrico imperatore, et de civitate et Ecclesia Babenbergensi, ego qui ibi prima documenta grammaticae artis didici, tanquam eorum alumnus versibus explicavi.
 
 ### Item de eodem secundo Henrico imperatore Romanorum, Claudo: et de civitate et gloriosa ejus ecclesia, quae vocatur Babenberg, id est Mons Pavonis, versifice dicamus.
 
 
-[0964A] {#pl.198.0964a}
+[964A] {#pl.198.964a}
 Item de eodem secundo Henrico imperatore Romanorum, Claudo: et de civitate et gloriosa ejus ecclesia, quae vocatur Babenberg, id est Mons Pavonis, versifice dicamus.
 Bavaricus fluvius vulgo Radiantia dictus, Norica rura fovens, varieque vagando relictus, Montis Pavonis urbis amoena colit.
 Nomine vulgato mons Babenberga vocatur, Flumine crassatur, vicinaque terra rigatur, Ponsque super stratus cingit utrumque latus.
 Urbs laudanda nimis, montis succrescit ab imis, Indeque sublimis fit turribus insita primis, Montis in urbe tamen culmina clerus habet.
 
 
-[0964B] {#pl.198.0964b}
+[964B] {#pl.198.964b}
 Agmine murorum series praecincta domorum Exclusis laicis munitio fit dominorum, Clericus illorum spernit adire forum.
 Dogmate grammatico clerus solet ille beari, Nullaque vulgaris vox audet in urbe sonari, Sola solet cunctis lingua Latina dari.
 
@@ -2324,7 +2323,7 @@ Fulget in ecclesia mirandi ponderis aurum, Quo minus est Danais solitus persolve
 ### De Monte Pavonis, et ejus forma situque.
 
 
-[0964C] {#pl.198.0964c}
+[964C] {#pl.198.964c}
 De Monte Pavonis, et ejus forma situque.
 Mons Pavonis habet colles sibi collaterales, Tres quasi consimiles, urbis quoque participales, Ipse nitens medius, praeminet absque pare.
 Pulchrior illorum loca maxima dat monachorum, Templaque multorum reliqui dant canonicorum, Quartaque pars fluvio praebet utrinque forum.
@@ -2334,7 +2333,7 @@ Stat medius Petrus, Stephanus sibi dexter habetur, Vertice stat Jacobus, laeva M
 ### De sepultura Caesaris Henrici.
 
 
-[0964D] {#pl.198.0964d}
+[964D] {#pl.198.964d}
 De sepultura Caesaris Henrici.
 Caesaris Henrici sancti, cognomine Claudi, Lector opes audi, quo possunt munere claudi? Haec et majora sunt sua multa bona.
 Cujus et ossa bona sunt ad miracula prona, Hoc opus, haec dona sua contulit alma corona, Unde per Ecclesias cantica digna sonant.
@@ -2348,7 +2347,7 @@ Reddere non potui quantum, sed reddere quale. Ecce meae volitant alias properant
 Item de eodem Henrico Claudo laudes scribuntur.
 
 
-[0965A] {#pl.198.0965a}
+[965A] {#pl.198.965a}
 Henrici Claudi meritum solemniter audi, Cui decet applaudi, cujus metra porrigo laudi, Sumptus ab arce soli regnat in arce poli.
 Conjuge virginea virgo permansit et ille, Catholicas dedit ecclesias numero quasi mille, Pauperibus, viduis, spes, via, vita fuit.
 Nunc et in altari sua cernimus ossa sacrari, More salutari solemnia digna parari; Corpora debilium plurima sana dari.
@@ -2358,32 +2357,32 @@ De secundo Conrado, imperatore Romanorum, octuagesimo secundo ab Augusto.
 Anno ab Incarnatione Domini 1020, defuncto Henrico imperatore Claudo sine filiis, Conradus dux, natione Francus, consilio ipsius Henrici imperatoris (cujus tamen gratiam non habebat) ab omnibus electus est in imperium, octuagesimus secundus ab Augusto Octaviano. Iste ex matre, de primis Francorum regibus, qui a Troja venerant et a sancto Remigio fuerant baptizati, originem traxerat: et praedecessoris sui Henrici imperatoris Claudi neptem, quam nolente imperatore acceperat, uxorem habebat nomine Gisilam, de genere Carolorum. Sicut illo tempore quidam per istos versiculos insinuavit: Quando post decimam numeratur in linea quarta, De Carolo magno processit Gisila prudens.
 
 
-[0965B] {#pl.198.0965b}
+[965B] {#pl.198.965b}
 Ista Gisila primum Arnulpho duci Suevorum nupta fuit, et ex eo geminos peperit, Hernestum scilicet et Hermannum; quo mortuo, accepit istum Conradum, de quo in praesentiarum narramus.
 
 
-[0965C] {#pl.198.0965c}
+[965C] {#pl.198.965c}
 Erat itaque Conradus iste armis strenuus, consilio providus, sapientia florens, peritus in jure civili, et in religione Christiana devotus. In principio regni sui dux Polonorum Boleslaus, quem praedecessor suus Henricus noviter regno subjecerat, per seipsum rex vocari intendit, et ab imperio dividi omnino proponit; qui cum morte propositum praevenisset, Misiconem filium suum successorem relinquit. Ille dum patrem imitari cogitat, et insuper fratrem suum Othonem a patria expulisset: rex tam expulsum ejus fratrem in patriam reducturus, quam de contumacia Misiconis se et regnum vindicaturus, in Poloniam transit.
 
 
-[0965D] {#pl.198.0965d}
+[965D] {#pl.198.965d}
 Misico, cum non posset resistere, ad Ulricum Boemorum ducem, qui etiam tunc hostis imperii erat, confugit. Quem cum Ulricus regi reddere, et per hoc in gratiam cogitasset redire, rex eum sub perfidia illiusmodi recipere contempsit. Misico autem accepto a rege ducatu Poloniae, coronam quam pater ejus sibi imponere contra imperium cogitaverat, Conrado resignavit, seque ditioni suae supposuit. Ipse vero Misico post haec a suo armigero occisus est.
 Ab illo tempore provincia Polonorum imperio nostro solvit tributum Conradus filium suum post se ordinat regnaturum, nomine Henricum, adhuc puerum. Quo facto, Italiam ingreditur, ad quem Ernestus privignus ejus, dux, consilio matris suae Gisilae reginae, venit, et gratiam regis obtinuit, promittens se cum eo in Italiam transiturum.
 
 
-[0966A] {#pl.198.0966a}
+[966A] {#pl.198.966a}
 Conradus Romam venit, et in die Paschali procedens inter duos reges, Cutonem scilicet Anglorum, et Rodulphum regem Burgundionum, avunculum Gisilae reginae suae, a Joanne summo pontifice est coronatus, et imperii dignitatem, toto populo plaudente, sortitus. Eadem hebdomada bellum inter rixantes Romanos et Theutonicos oritur; fugatis autem caesisque ibi multis Romanis, imperator triumphavit.
 Conradus imperator per montem Pirenaeum in Franciam suam rediit, ubi cum Ernestum privignum suum ducem praedictum regno rebellare jam velle audisset, viribus imperii terra marique propulsum, in silvis conversari coegit, ubi postmodum a fidelibus imperii occisus fuit, cujus ducatum frater suus Hermannus suscepit.
 
 
-[0966B] {#pl.198.0966b}
+[966B] {#pl.198.966b}
 Eo tempore Radulphus Burgundiae rex moriens, Henrico, filio imperatoris Conradi, nepoti suo, regnum cum corona, aliisque insignibus, sub testamento reliquit. Unde comes Celticus Otho asserens ad se regnum Burgundiae, seu Lugdunensis Galliae pertinere, invadit illud. Imperator ad haec indignatus, cum exercitu in regnum illud intravit, et Othonem ad deditionem coegit, et omnes principes illos in suam fidelitatem suscepit.
 Deinde populo Italiae contra imperium machinante, venit Mediolanum, captumque ipsius civitatis episcopum, qui factionis illius reus dicebatur, apud Aquilegiam in exsilium misit; qui tamen postea clam aufugit. Imperator Cremonam pergens, Romanum ibi obvium habet pontificem. Quo cum multo honore dimisso, ipse propter calorem ad montana secedit. Interea Otho comes, ruptis juramentis, in Burgundia iterum rebellat, ubi a fidelibus imperii occiditur, et vexilium ejus imperatori in signum victoriae transmittitur. Conradus causa orationis Romam vadit, et inde in Apulia multis civitatibus visis, per mare Adriaticum redire disposuit, ubi a distemperantia aeris principes multos amisit. Deinde reversus in Franciam, ad civitatem Trajectum inferiorem pervenit; ibique infirmatus obiit, anno regni sui decimo septimo, Imperii vero decimo quarto. Caetera de imperatore Conrado secundo versibus exponamus.
 
 ### Item de eodem Conrado imperatore versifice narratur.
 
 
-[0966D] {#pl.198.0966d}
+[966D] {#pl.198.966d}
 Item de eodem Conrado imperatore versifice narratur.
 Dux erat ex villa quam rite vocant Guebelingam, Inclyta nobilitas regum generatur ab illa, Militis officio summus in orbe suo.
 Hostibus infesta fuit ejus ubique potestas, Magna ducis gesta fuerant, sed major honestas, Clarus in eloquio, dignus honore suo.
@@ -2391,7 +2390,7 @@ Henrici cognata fuit, quem jam memoravi, Ipsaque pulchra ducem clandestine tunc 
 Hanc rapuit, sponsam tenuit dux pluribus annis, Caesareis tunc subjacuit pro tempore bannis, Proscriptus latuit, damnaque longa luit.
 
 
-[0967A] {#pl.198.0967a}
+[967A] {#pl.198.967a}
 Caesar ut agnoscit sua proxima tempora morti, Edocuit proceres, regem praeferre cohorti, Et simul inducit tradere regna duci.
 « Sit licet in bannis, inquit, proscriptus ab annis, Hic valet a validis defendere regna tyrannis, Et bene Romuleum continuare solum. »
 Rex Claudus moritur, dux a dominis revocatur; Conveniunt proceres, ut rex alius statuatur, Cum quibus hic juvenis plebe petente fuit.
@@ -2403,13 +2402,13 @@ Cuano dux erat summus inter principes, sperans sine dubio imperium obtinere; qui
 ### Item de eodem Cuano duce, et nepote ejus Conrado.
 
 
-[0967B] {#pl.198.0967b}
+[967B] {#pl.198.967b}
 Item de eodem Cuano duce, et nepote ejus Conrado.
 Dux erat in patria praecelsus, nomine Cuno, Ille procul dubio confidit habere coronam, Sed de Conrado spes modo nulla sonat.
 Consedere duces, electio vult agitari, Conrado dux ille petit diadema parari; Fraude quidem petiit, nec cupit illud agi.
 
 
-[0967C] {#pl.198.0967c}
+[967C] {#pl.198.967c}
 Dum petit, hi laudant; laudantibus ipse resistit; Sed prohibente duce regnum contraditur isti, Vox ita fraudata stat ratione rata.
 
 ### De edicto Conradi imperatoris et Lupoldi casu.
@@ -2419,14 +2418,14 @@ Conradus secundus imperator nulli violatori pacis parcebat. Unde comes Lupoldus 
 ### Item de eodem Conrado imperatore, et de pace sui temporis, versibus explicamus.
 
 
-[0968A] {#pl.198.0968a}
+[968A] {#pl.198.968a}
 Item de eodem Conrado imperatore, et de pace sui temporis, versibus explicamus.
 Conradus pro pace duces deponit honore, Et pacis sancita facit constare favore, Quisque ducum metuit, ne sibi poena foret.
 Unus erat comitum pacem violasse notatus, Cui domus in latebris nemorum clam parva paratur, Nam regem metuit, dum latitabat ibi.
 Uxor et ipse comes, dum sic latuere dolentes. Regem Conradum videt ipse comes venientem, Dispersis sociis solus et ipse fuit.
 
 
-[0968B] {#pl.198.0968b}
+[968B] {#pl.198.968b}
 Hospitium petiit, quia vespera tetra coegit, Quae possunt miseri referunt solatia regi, Quidquid equus voluit hospita larga dedit.
 Filius est comiti sub eadem nocte creatus, Suscipiunt puerum forma specieque beatum, In somno regi visio magna fuit.
 Vox ait: « Ecce tuus puer hic erit unicus haeres, Omnia percipiet quaecunque videris habere, Hunc tibi tu generum posteritate feres.
@@ -2434,7 +2433,7 @@ Mane sub aurora rex pergit ad ulteriora, Et dolet et plorat generum sic tollere 
 Protinus ex nemore vestigia nocte sequentes, Ecce canes famulique manent, regem repetentes, Mirantes dominum nocte perisse suum.
 
 
-[0968C] {#pl.198.0968c}
+[968C] {#pl.198.968c}
 Rex vocat inde duos juvenes, aliisque relictis. Utitur astrictis sceleroso pectore dictis: « Ite simul, pueri, cor cito ferte mihi. »
 Dum puerum quaerunt, curat Deus ipse tueri, Nam puero pueri pietate volunt misereri, Judicio coeli salvificandus erit.
 In manibus dum plasma suum tenuere parentes Armigeri venere viri puerum rapientes, Ut medio nemorum vita relinquat eum.
@@ -2442,7 +2441,7 @@ In puerum dum respiciunt animus variatur, Nam ridet quocunque videt, risuque pre
 Armigeri cum jam puero cupiunt misereri, Incipiunt quae concipiunt ex ore fateri. « Respice, natus heri quomodo pulcher erit? »
 
 
-[0968D] {#pl.198.0968d}
+[968D] {#pl.198.968d}
 Unus ait: « Concedo magis vivere vita, Quam gladio tua parva meo sint membra petita, Morteque mentita tu remanebis ita. »
 Alter ait: « Totum cupio dissolvere votum, Ponamus puerum nemorum statione remotum, Ne lupus hunc comedat nidificabo locum.
 Signa tamen mortis qua calliditate feremus? » Ille refert: « Canibus leporem campo capiemus, Cor quoque tollemus quo simulabo scelus. »
@@ -2450,7 +2449,7 @@ Dixit: et ecce lepus juvenum per crura resurgens, Armiger insequitur clamando, c
 Arboris in ramo puerum lacrymando relinquunt, Cor leporis demonstrantes mendacia fingunt, Juxta mandatum jam scelus esse datum.
 
 
-[0969A] {#pl.198.0969a}
+[969A] {#pl.198.969a}
 Caesar habet grates, et gaudia magna duobus Praestat et ambobus sceleris pro munere robur, Nam bene complacuit perditionis opus.
 Contigit hinc transire ducem qua nunc jacet infans, Audit et obstupuit, pueri vox altius instat, Cumque videt puerum dux cito tollit eum.
 Suscipit infantem nimium gavisa ducissa, Noctis in obscuro dum cum duce luderet ipsa, Se queritur sterilem magna ducissa fore.
@@ -2458,14 +2457,14 @@ Dux ait: « Hunc puerum poteris ibi fingere natum, Finge, precor, partum, de te 
 Annuit audito mulier formosa marito. « Hinc, ait exito, thalamo properanter abito, Omnibus insinua me peperisse cito.
 
 
-[0969B] {#pl.198.0969b}
+[969B] {#pl.198.969b}
 Sic ego de more partus simulabo laborem, Tu dictis moderare meis, praestaque favorem, Ut reputent puerum me generante fore. »
 Fama volat genuisse ducem, peperisse ducissam, Aspectu facieque puer formaque patrissat, Crescit, et inducit gaudia magna duci.
 Cum puer Henricus quindenum scanderet annum, Militis officio censetur honore levandus, Prorsus enim species corpus et acta placent.
 Interea rex ipse venit, puer astitit illi, Forma recens faciesque nitet, flavique capilli, Dum quasi flos lucet, rex vocat ipse ducem:
 
 
-[0969C] {#pl.198.0969c}
+[969C] {#pl.198.969c}
 « Dic mihi, quis puer est? » « Meus est » dux intulit illi. Caesar ait: « Totus forma simulatur Achilli, Hunc, ait, obsequiis continuabo meis. »
 Dux ait: « Oro, pater, tenero nunc parcite nato, Cum fortis, cum miles erit, juvenem revocato, Ut vacet obsequio tunc meliore dato. »
 Dum pater implorat, dum sic retinere laborat, Rex ferus evacuat penitus quaecunque perorat, Atque sibi puerum detulit absque mora.
@@ -2473,14 +2472,14 @@ Anxia mens regis juvenem solerter adegit, Quis pater aut mater sibi sit, narrare
 Rex quia jam sterilem cognoverat esse ducissam, Aestimat enixa puerum quia non foret ipsa, Et quia sic dubitat, noxia corde parat.
 
 
-[0969D] {#pl.198.0969d}
+[969D] {#pl.198.969d}
 Nam putat hunc puerum, quem jusserat ante necari, Hunc et ad imperii metuit diadema vocari, Unde cito puero morte pericla parit,
 Ipse manu propria properat cum scribere chartam, Qua puerum portare necem sub fraude coarctat, Fit puer Urias arripit ergo vias.
 Fertur Aquisgrani septem properasse diebus, Ipse caret sociis, nec abundat ad omnia rebus, Presbyter hunc recipit, ut jubet ipse Deus.
 Fessus et esuriens scamno capit ipse soporem, Presbyter aspiciens juvenem fulgere decore, Prandia disposuit deliciosa fore.
 
 
-[0970A] {#pl.198.0970a}
+[970A] {#pl.198.970a}
 Charta boni pueri bursa retinente pependit, Presbyter hanc aperit, et eam cognoscere tendit, Forte necem pueri quamcito cernit ibi.
 Presbyter ut potuit pueri perpendere mortem, Protinus in melius satagit convertere sortem, Noxia rasit; abhinc haec bona scripsit ibi:
 « Haec regis dum scripta legis, regina, videbis Hunc puerum, facies generum, charumque tenebis; Si dare distuleris, hostia mortis eris. »
@@ -2488,7 +2487,7 @@ Mane puer surgens ait: « Hospes, chare, valeto. » Ille refert: « Domine famul
 Risit ad haec juvenis, risumque fuisse putavit, Versus Aquisgranum festinus iter peragravit, Nescius in scriptis quid sibi charta parit.
 
 
-[0970B] {#pl.198.0970b}
+[970B] {#pl.198.970b}
 Aspiciens regina videt juvenem venientem, Miratur formam, faciem, vultumque nitentem, Mox puer ut venit, regia scripta dedit.
 Ipsa legit, sed lecta tegit, secreta reponens: Nata videns, vagabunda silet, perhibente rubore. Mater eam citius cernere scripta monet
 Regia mandata nimio perplexa rigore Lecta docent dominam regis metuisse furorem, Et species juvenis haec peragenda monet.
@@ -2496,7 +2495,7 @@ Non erat ut possent regis praecepta negari, Curia dat juveni thalamum de more pa
 Altera post pauca regis data littera, quaerit Si jussis regina suis reverenter obedit: Illa refert: Cuncta perficienda dedi.
 
 
-[0970C] {#pl.198.0970c}
+[970C] {#pl.198.970c}
 Aspera scripta quidem, te praecipiente, relegi, Sed quia pertimui cito contradicere regi. Omnia contribui quae tua charta vehit.
 Nata maritata, sponsalia sunt celebrata, Curia laetata, solemnia magna parata, Filia nostra parem gaudet habere marem.
 Legit et obstupuit reputans haec omnia Caesar, Urget equos, festinat iter, cursumque coaequat, Commotusque satis sede resedit Aquis.
@@ -2504,7 +2503,7 @@ Filia cum matre procerum turba comitante, Astitit, et generum praefert, quem pra
 Turgidus ille sedens, quid agat, quid dicat in illam, Nescit, et intumuit, ardensque furore favillat, Stant furor et ratio pectore tusa suo.
 
 
-[0970D] {#pl.198.0970d}
+[970D] {#pl.198.970d}
 Ira, furor cordis, contraria stant rationi, Obviat et ratio socia pietate furori; Stans gener in medio credit abinde mori.
 Filia cum matre fervente patris feritate, Plena timore tacet, vultu variante minacem, Mors et vita simul regis in ore latent.
 Ira recens inferre necem poenamque laborat, Parce pater, differre placet, natura perorat, Naturae precibus vincitur absque mora.
@@ -2512,7 +2511,7 @@ Dum gravis in rege fieret luctatio mentis, Obtinet in causa ratio, fugit ira pot
 Dicit ei: « Sancita Dei nequeunt vacuari, Quod volui, jam non potui, Deus ipse negavit, Quae Deus instituit, nos patiemur. » Ait.
 
 
-[0971A] {#pl.198.0971a}
+[971A] {#pl.198.971a}
 Uxor ad haec instat: « Deus, inquit, contulit ista, Prorsus ab humana coeli sapientia distat, Haec sunt acta Dei, mens tua cedat ei.
 Si generum tamen ingenuum natura notaret, Nec fortuna mihi, neque filia damna pararet, Si secus est gener, gaudia nulla daret. »
 Cogitur hinc regi dux insinuare quod egit, Inde duos juvenes verum recitare coegit, Compulit et comitem, quem Nigra Sylva tegit.
@@ -2520,7 +2519,7 @@ Dum comes adductus credit sibi crescere luctus, Cognitus esse pater, recipit pro
 Caesar ubi potuit de nobilitate doceri, Pace frui regis valet et gener ipse mereri, Iste mihi socius et gener, inquit, erit.
 
 
-[0971B] {#pl.198.0971b}
+[971B] {#pl.198.971b}
 Cumque videt quod et ipse fidem puero violavit, Plaudit ei quem dextra Dei servavit, amavit, Tu gener imperii, tu mihi natus, ait.
 Rex cadit in fatum, regis gener ille vocatur, Ordine laudatur, socero gener associatur: Sic rota fortunae rem variasse datur.
 Ille locus nemorum quo vir fuit ille creatus, Nobilis Ecclesia monachis Hirsaugia vocatur, Magna Creatori nunc ibi pompa datur.
@@ -2530,19 +2529,19 @@ De tertio Henrico imperatore, filio Conradi secundi imperatoris, octuagesimo ter
 Anno ab Incarnatione Domini millesimo quadragesimo, Henricus tertius supra memoratae imperatricis Gisilae filius, qui coeperat patre vivente regnare, patre mortuo, ab Augusto octuagesimus tertius coepit imperare. In ipso dignitas imperialis, quae per longum tempus extra Carolorum genealogiam deducta jam exsulaverat, ad nobilissimum germen Carolorum, per matrem ejus Gisilam, est revocata.
 
 
-[0971C] {#pl.198.0971c}
+[971C] {#pl.198.971c}
 Iste Henricus, patri suo aequalis in virtutibus, et praecelsior fuisse perhibetur. Primo quidem Bohemorum ducem, imperio tunc offensum, in deditionem accepit. Petrum autem regem Ungarorum a regno expulsum, et exsulem suscepit, atque inserto praelio cum Ungaris innumerabilem eorum multitudinem fudit, Pannoniamque ingressus, Petrum ipsum regno suo restituit. Accepit postea nobilissimi principis Galliarum, Pictaviae et Aquitaniae ducis Wilhelmi sororem Agnetem in uxorem. Cumque more regio apud Ingelheim nuptias celebraret, universos joculatores abire permisit inanes; atque ea omnia quae eis fuerant largienda, pauperibus dedit.
 
 
-[0971D] {#pl.198.0971d}
+[971D] {#pl.198.971d}
 Circa idem tempus in Ecclesia Romana est confusio gravis exorta, tribus invasoribus sedem illam occupantibus. Quorum unus Benedictus vocabatur. Atque ad majoris miseriae cumulum, divisis inter se patriarchiis, earumque reditibus, unus apud Sanctum Petrum, alter apud Sanctam Mariam Majorem; tertius, id est Benedictus, in palatio Lateranensi sedebat. Omnes vitam turpem, ut accepimus, et flagitiosam habebant. Tunc quidam presbyter, nomine Gratianus, Ecclesiae Dei in tanta confusione compassus, praefatos viros adiit, eisque a sancta sede cedere, pecunia persuasit. Benedicto, qui inter illos majoris videbatur auctoritatis, reditibus Angliae, pro pacis compositione, relictis. Propter quod, Romani eumdem Gratianum presbyterum, tanquam Ecclesiae liberatorem, ad summum pontificium communiter elegerunt, eumque Gregorium septimum vocaverunt.
 
 
-[0972A] {#pl.198.0972a}
+[972A] {#pl.198.972a}
 Imperator, his auditis, Romam pergere festinavit. Cui Gratianus apud Sutrium occurrit, eique coronam pretiosam, ad captandam ejus benevolentiam, donavit. Imperator eum tunc benigne suscepit, sed postmodum collecta synodo, propter notam simoniae cedere persuasit; eique Suidegerum Babenbergensem episcopum, consensu Ecclesiae substituit; quem etiam Benedictum placuit nominari.
 
 
-[0972B] {#pl.198.0972b}
+[972B] {#pl.198.972b}
 Extunc canonica electio Romanorum pontificum usque adeo suffocata fuisse narratur, ut iste Benedictus, et Aldibrandus, et alii quatuor sequentes, ab imperatore constituti in catalogo Romanorum pontificum scripti reperiantur Qualiter autem Ecclesia Dei partim sub Leone juniore, ad plenum vero sub Alexandro, liberam electionem rehabuerit, sicut probatorum virorum assertione didicimus, postea auctore Domino referemus. Caetera de Henrico tertio versibus explicamus.
 
 ### De eodem Henrico tertio.
@@ -2550,7 +2549,7 @@ De eodem Henrico tertio.
 Henricum dixere Nigrum, barba nigricante, Romuleum tulit imperium papa mediante, Prospexit populis cum probitate suis.
 
 
-[0972C] {#pl.198.0972c}
+[972C] {#pl.198.972c}
 Theutonicus dictus tunc papa fuit Benedictus, Romanis qui principibus cum pace relictis, Ad patriam rediit, nobilis unde fuit.
 Curia Romana pariter cum Caesare pergit, Copia Theutonica digno moderamine servit, Urbeque Wormatiae fit sibi prima quies.
 Pluribus alloquiis cum Caesare papa vagatur, Papa loco moritur qui Babenberga vocatur, Tunc Leo Theutonicus papa recepit onus.
@@ -2560,24 +2559,24 @@ De quarto Henrico imperatore Romanorum, LXXXIV ab Augusto.
 Anno ab Incarnatione Domini 1047. Henricus quartus, rex victoriosus, Romae in die Natalis Domini, a Clemente papa coronatus, LXXXIV ab Augusto, imperii nomen dignitatemque suscepit. Inde per Apuliam ducto exercitu, ad patriam cum honore revertitur.
 
 
-[0972D] {#pl.198.0972d}
+[972D] {#pl.198.972d}
 Eodem anno, mortuo Suidegero, id est Clemente papa, Popio Aquileiensis patriarcha, in locum ejus Romae subrogatur. Non multo post, rex Ungarorum Petrus, a quodam suo cliente, nomine Andrea, oculis regnoque privatur. Tunc mortuus est Popio, id est Damasus papa. Cui Bruno Tullensis episcopus, id est Leo papa, Romae succedit. Ille nobili Francorum prosapia oriundus, auctoritate imperiali ad sedem beati Petri fuerat destinatus: qui cum assumpta purpura per Gallias iter ageret, contigit eum Cluniacum venire, ubi Aldibrandus papa supra memoratus, prioratus officium ministrabat. Ipse eum adiens, aemulatione Dei plenus, constanter de incoepto redarguit, illicitum asserens summum pontificem per manum laicam ad gubernationem universalis Ecclesiae introire. « Verumtamen, inquit, si meis consiliis te credere volueris, efficere poteris, quod neque regis animum exacerbabis, neque sanctae Ecclesiae auferes in electione pontificis, libertatem. » Inclinatur ille ad admonitionem Aldibrandi prioris, et purpuram deponit, et habitum peregrini assumit, et iter arripiens, eumdem Aldibrandum secum deducit. Igitur cum ambo Romam simul venissent, consilio Aldibrandi Bruno in summum pontificem eligitur. Qua causa, Romana Ecclesia qualitercunque tunc coepit ad electionem sui pontificis noviter informari.
 
 
-[0973B] {#pl.198.0973b}
+[973B] {#pl.198.973b}
 Interea imperator ingressus Belgicam, Gotfridum et Balduinum duces ad deditionem coegit. Post haec, synodus Moguntiae celebratur, in praesentia ipsius papae Leonis, et Henrici quarti imperatoris.
 Ad haec imperator adversus Andream, qui, ut supra narravimus, dominum suum Petrum, regem Ungarorum, oculis regnoque privaverat, exercitum movet, et Pannoniam ingreditur. Sed incolis terrae undique latitantibus, cunctisque Ungariae victualibus vel absconditis, vel contaminatis, aut veneno infectis, exercitum illic sustentare non valens, Pannonia devastata, reversus est. Item sequenti anno Pannoniam hostiliter aggrediens, Leonem papam secum deducit, et Andream fugavit, atque omnia feliciter ordinavit.
 
 ### Terra Roberti Guiscardi in Apulia.
 
 
-[0973C] {#pl.198.0973c}
+[973C] {#pl.198.973c}
 Terra Roberti Guiscardi in Apulia.
 Eo tempore gens Northmanniae consurgens, sub Roberto Guiscardo, viro strenuissimo, et magnae recordationis duce, Apuliam ingreditur, ubi incolas terrae, variis modis, nunc potentia, nunc dolo et fraude afflixit. Quos dum Leo papa, Romam cum militia a Gallia rediens, incipit coercere, et ab Apulia intendit expellere, conserto cum eis praelio, multisque prostratis, victus cogitur fugere Beneventum. Tanta autem ibi ex utraque parte cecidit multitudo, ut acervus ibi postea factus ex ossibus mortuorum, usque hodie ab indigenis soleat viatoribus ostentari.
 Anno extunc proximo papa Leo moritur, et in ecclesia Sancti Petri sepultus, miraculis coruscare monstratur. Cui succedit Gebehardus Aestetensis episcopus, qui Victor papa est nominatus. Illi quoque successit Stephanus, Theutonicus natione.
 
 
-[0973D] {#pl.198.0973d}
+[973D] {#pl.198.973d}
 Imperator rursus Italiam ingressus, comitissam Beatricem, matrem scilicet comitissae Mathildae, consanguineam suam, viduam Bonifacii marchionis secum deduxit.
 
 ### De recuperatione sancti sepulcri, anno Domini millesimo sexagesimo septimo.
@@ -2585,51 +2584,51 @@ De recuperatione sancti sepulcri, anno Domini millesimo sexagesimo septimo.
 Defuncto Gregorio VII, papa apud Salernum, Gilberto autem Romae per imperatorem cathedram et urbem possidente, pauci Romani propter metum imperatoris abbatem Desiderium de Monte Casino, invitum ad papatum traxerunt; qui etiam dato pretio custodibus occulte, qui civitatem Leoninam custodiebant, sub silentio noctis eum apud Sanctum Petrum in cathedram posuerunt, et Victorem eum nominaverunt. Ipse vero fluxu ventris statim detentus, vitam finivit. Cujus loco episcopum Hostiensem Othonem, id est Urbanum papam constituerunt.
 
 
-[0974A] {#pl.198.0974a}
+[974A] {#pl.198.974a}
 Eodem tempore civitas Jerusalem a paganis conculcata erat, atque detenta; sepulcrum autem Domini ab eis quaestus causa venerabiliter habebatur, vivente adhuc imperatore Henrico quarto et Alexio rege Graecorum. Tunc praefatus Urbanus papa, propter miseriam Jerosolymorum transiens in Galbas, ad defensionem sancti sepulcri Christianorum arma commovit, atque ex diversis nationibus centum millia hominum ad arma collegit, eisque duces subscriptos praefecit, ducem Lotharingiae Gotfridum de Boillon, comitem Sancti Aegidii, Reinmundum comitem Flandriae, Robertum et Hugonem fratrem Philippi regis Franciae. Curam autem omnium eorum in Christo episcopo Fodiensi commisit. Rumores istos alii Christiani audientes, ex omnibus regionibus et linguis et insulis Christianorum homines cum inaestimabili multitudine affluxerunt, asserentes se apostolos et praedicatores Christi esse, atque adversus inimicos crucis Christi pugnatores.
 
 
-[0974B] {#pl.198.0974b}
+[974B] {#pl.198.974b}
 Gotfrido igitur duce, per Bulgariam cum magna difficultate Constantinopolim pervenerunt, ubi multum dolum et impedimentum a rege Alexio perpessi, commissa cum Graecis pugna pontem urbis regiae expugnant, et transeuntes suburbium succendunt. Ibi recensitis trecentis millibus bellatorum in Nicaenam turrim quondam Christianorum venientes, eam a paganis expugnaverunt, et imperatori eam dederunt. Deinde per maritimam Ruthenorum progressi, tantam rerum abundantiam invenerunt, ut bos pro siclo, et aries pro nummo, teste Roberto comite, venderetur; principes etiam Saracenorum sibi occurrentes bello presserunt. His elati successibus, obsidione Antiochiam cingunt, ubi per novem menses morantes, deficientibus copiis, et exercitu debilitato, valde humiliati sunt. Deus autem eorum misertus, urbem cum omni copia Turcorum tradidit in manus eorum.
 
 
-[0974D] {#pl.198.0974d}
+[974D] {#pl.198.974d}
 Cum igitur rumor eorum universum Orientem terreret, rex Babyloniorum dirigit ad eos legatos, poscens confoederationem eorum in dolo, cum quibus legatis pergunt in Babyloniam legati Francorum, et honorifice suscepti, dum proceritas, et pulchritudo eorum aspicitur, dum virtus et magnanimitas ipsorum consideratur, dum magis esse quam homines ab illius terrae indigenis asseruntur, rex Babyloniae, accepto a suis consilio, movet illico exercitum, et Jerusalem cingit obsidione, dicens eis se cum Francis foedus et amicitiam contraxisse; cum quibus etiam eos vellet destruere, nisi se et urbem regi Babyloniae subditos exhiberent. Turci itaque urbem tenentes, propter metum Christianorum, se et urbem in manus regis dederunt. Qui ejectis omnibus Turcis, urbem cum Saracenis munivit, et sic Christianorum propositum suo ingenio praepedivit.
 
 
-[0975A] {#pl.198.0975a}
+[975A] {#pl.198.975a}
 Inter haec Christiani, capta, ut diximus, Antiochia, quia Deum non digne glorificasse videntur, tanta cinguntur multitudine Saracenorum, ut priorem ubertatem fames tam intolerabilis sequeretur, ut etiam vix ab humanis carnibus abstinerent. Respiciens autem Dominus populi sui contritionem, lanceam, qua Christi sanctissimum latus legitur perforatum, in locis illis per revelationem eis monstravit; cujus virtute Christiani confisi, quamvis debiles et famelici, cum Saracenis bellum committunt, fusisque viriliter omnibus, non sua, sed Christi fortitudine, hostes vicerunt. Inde procedentes in Syriam, Barram et Martam urbes ceperunt, ubi moram facientes, tanta iterum inopia narrantur attriti, ut etiam humana corpora foetida famelici aliqui devorarent. Post haec ad civitatem sanctam, jam a Sarracenis inhabitatam atque munitam, acies direxerunt. Quam obsessam cum capere non possent, habito religioso consilio, Christum humilitatis magistrum imitantes, nudis eam pedibus circuire disponunt. Igitur in die, quae dicitur Divisio apostolorum, civitas capitur, et hostes ibidem comprehensi, tanta sunt occisione prostrati, ut in porticu Salomonis sanguis occisorum usque ad nostrorum equorum genua perveniret. Extunc civitas Jerusalem usque nunc, auctore Deo, a nostris possidetur.
 
 
-[0975B] {#pl.198.0975b}
+[975B] {#pl.198.975b}
 Porro admiratus * Babyloniorum, qui et rex Mempheorum, et Alexandrinorum vocatur, apud Ascalonam manens, innumerabilem collegit exercitum, tanquam Jerusalem et Antiochiam, per suam potentiam recepturus. Legatos autem Francorum adhuc in Ascalona apud se retinebat. Ad haec Christiani, sarcinis suis et infirmis in urbe relictis, exercitui Babyloniorum in campo occurrunt. Cumque infinitam hostium multitudinem conspexissent, fusis ad Dominum precibus, cum paucis contra hostes procedunt; et mirum in modum per divinum auxilium, cum quinque millibus equitum et quindecim millibus peditum, Saracenorum centum millia equitum, et trecenta millia peditum, vertere terga compellunt, et spolia immensa diripiunt. Ceciderunt ex Saracenis in eo praelio plus quam centum millia gladio exstincti, sed circa portam Ascalonae ducenta millia in introitu civitatis sunt suffocata. Innumeri quoque submersi et spinis irretiti, periisse referuntur.
 
 
-[0975D] {#pl.198.0975d}
+[975D] {#pl.198.975d}
 Peracta victoria, principibus ad propria remeantibus, dux Gotfridus exercitum qui remansit, strenue sapienterque conduxit. Ipse etiam Romanos et Theutonicos invicem saepe ob invidiam rixantes, tanquam utriusque linguae peritus, ad pacem et concordiam, ut simul commanerent, suis studiis salubriter informavit. Interea Urbanus papa, qui ultra mare exercitum direxerat, celebrato concilio Clarmontem, Romam revertitur, et Gilbertum, qui per imperatorem cathedram Romae tenebat, ab urbe expellit; sola illi domo Crescentii, id est castello Sancti Angeli remanente. Inde cathedra sua recepta, egressus ab urbe, Apuliam, Calabriam atque Siciliam peragravit: unde quamplurima collecta pecunia, Romam reversus, custodes castri Crescentii pecunia corrupit, atque in hunc modum expulso Gilberto, ad ultimum tam Urbe quam cathedra libere potitur. Ipse paulo post in fata concessit, et cathedram Paschali papae reliquit.
 
 
-[0976A] {#pl.198.0976a}
+[976A] {#pl.198.976a}
 Interea Christianis ad sanctum Domini sepulcrum confluentibus, dux Gotfridus in Jerusalem moritur; eique Balduinus frater ejus ibidem subrogatur, et auctoritate summi pontificis rex appellatur anno Domini 1100.
 Eo tempore quo primus Balduinus factus est rex Jerusalem, Gilbertus moriens, horribilissimo schismati, tanquam Aegypti densissimis tenebris, finem imponit.
 
 
-[0976B] {#pl.198.0976b}
+[976B] {#pl.198.976b}
 Anno sequenti Conradus, filius quarti Henrici imperatoris, cui pater Italiam commiserat, obiit, anno scilicet IX, ex quo a patre discesserat, et in civitate Florentia honorifice sepultus est. Post haec imperator pater ejus, apud Moguntiam Nativitate Domini celebrata, Henricum filium ejus, qui fuit quintus Henricorum, regnaturum post se principibus assignavit, seque Hierosolymam iturum devovit, et publice pronuntiavit. Anno secundo iterum apud Moguntiam imperatore existente, Henricus filius ejus contra eum rebellionem molitur apud Ratisbonam, consilio Bavarorum, habens occasionem, quod pater excommunicatus a Romano pontifice haberetur. Assumptisque principibus, Saxoniam contra imperium facile commovendam intravit, ubi apud Quintlineburg universos Saxones suae voluntati conjunxit.
 
 
-[0976C] {#pl.198.0976c}
+[976C] {#pl.198.976c}
 Tunc Ruthardus Moguntinus archiepiscopus a sede sua diu per patrem imperatorem expulsus, filio ejus Henrico quinto adhaesit, et apud villam Northusen concilio celebrato, imperatorem tanquam Simoniacum condemnavit. Inde Henricum Magdeburgensem electum, sed ab imperatore reprobatum consecravit. Inde in Moguntiam per auxilium filii redire proposuit. Sed pater in Moguntia cum militia manens propositum praepedivit. Post haec filius castrum Noricum, id est Nuremberg, expugnavit.
 
 ### Item de eodem Henrico quarto imperatore.
 
 
-[0976D] {#pl.198.0976d}
+[976D] {#pl.198.976d}
 Item de eodem Henrico quarto imperatore.
 Henricus quartus cum esset puer, mortuo patre, sub custodia matris suae Agnetis imperatricis fuit; quae aliquanto tempore prudenter imperium rexit. Postea filius consilio lascivientium a matre alienatus, per se coepit regnare. Haec discessio maximae discordiae seminarium fuit. Imperatrix aspiciens iniquas rerum mutationes, cum fluctibus turbationis nollet involvi, religiosam vitam elegit, et ad monasterium Fructuariense se transtulit. Inde postmodum Romam pergens, ibique aliquantam moram faciens, vita decessit, et in ecclesia Beatae Petronillae, in tumba marmorea honeste sepulta est.
 
 
-[0977A] {#pl.198.0977a}
+[977A] {#pl.198.977a}
 His diebus Alexander, primo Lucensis episcopus, postea communi voto et electione promotus in summum pontificem, Ecclesiam Romanam, diu jam ancillatam, in pristinam libertatem reduxit. Nam Cadulum Parmensem episcopum, Romanam sedem armata manu occupare volentem, constanter repressit. De isto Cadulo, et de isto Alexandro scriptus est versus in camera Lateranensi:
 
 ### Regnat Alexander, Cadolus cadit, et superatur.
@@ -2637,23 +2636,23 @@ Regnat Alexander, Cadolus cadit, et superatur.
 Itaque imperium Henrici in seipsum dividitur, et conspirantibus Saxonibus, rebelliones fiunt. Detractiones et inhonesta plurima de imperatore ad aures summi pontificis referuntur. Hanno Coloniensis archiepiscopus, et Germanus Babenbergensis episcopus, Romam mittuntur. Qui peracta legatione revertentes, litteras apostolicas regi assignant, per quas ad satisfactionem de Simonia aliisque enormitatibus commonetur. Eodem tempore Saxones manifeste rebellant, et urbes et castella, quae rex in Saxonia construxerat, auferunt, et omnino subvertunt.
 
 
-[0977B] {#pl.198.0977b}
+[977B] {#pl.198.977b}
 Anno secundo Alexander papa decedit, et Aldibrando archidiacono suo, qui Gregorius septimus fuit, apostolatum reliquit. Quod quia sine imperatoris concessione actum est, schisma gravissimum narratur exortum. Ipse itaque Gregorius papa ad Simoniam exstirpandam et clericorum incontinentiam reprimendam intendens, imperatorem ipsum ad synodalia pro hujusmodi frequenter vocavit. Connubia clericorum, a subdiaconatu et supra, per totum orbem Romanum, edicto decretali in aeternum prohibuit, ac seipsum athletam Dei pro domo Domini murum constituit.
 
 
-[0977C] {#pl.198.0977c}
+[977C] {#pl.198.977c}
 Imperator Saxones bello petit, et juxta fluvium Hunstrot bello incerto, caesis hinc inde quampluribus, cruentam victoriam vix obtinuit. Cecidit ibi Gebeardus pater ducis Lotharii, qui postea imperavit, et Ernestus pater Alberti Marchionis.
 Eodem anno Wilhelmus comes Northmanniae, majorem Britanniam, quae nunc Anglia nuncupatur, expugnavit, regemque ipsius Eraldum occidit. Deinde, Northmannis ibi positis, totaque provincia in servitutem redacta, ipse ibi regnavit.
 
 
-[0977D] {#pl.198.0977d}
+[977D] {#pl.198.977d}
 Anno sequenti, imperator accepit uxorem filiam Othonis Marchionis Italici, nomine Bertham. Papa tantum imperatorem excommunicavit, ejusque consilio Saxones sibi Rodulphum regem creaverunt; quo postea in bello occiso, et Herimanno principe Lotharingiae sibi substituto, ipse quoque cito interficitur. Ante hunc imperatorem non legimus aliquem a Romano pontifice excommunicatum, aut imperio privatum: nisi forte illud pro excommunicatione reputetur, quod Philippus primus Christianus imperator, ad breve tempus a Romano pontifice inter poenitentes legitur collocatus. Aut illud, quod Theodosius, ob cruentam hominum caedem, a liminibus Ecclesiae legitur sequestratus.
 Interea Gregorius papa septimus, potentia imperiali ab Urbe pellitur. Cujus loco Gilbertus Ravennas intruditur.
 
 ### Item, de eodem Henrico quarto, versibus subnotatur.
 
 
-[0978A] {#pl.198.0978a}
+[978A] {#pl.198.978a}
 Item, de eodem Henrico quarto, versibus subnotatur.
 Henricus quartus Guebelingo semine surgens, Regna per Italiam multa feritate perurget, Ut tribuant Domino digna tributa suo.
 Omnia dum recipit quae rapta vel aucta putavit, Romani bona pontificis plerumque gravavit, Papa dolens factis, non patiemur, ait.
@@ -2661,7 +2660,7 @@ Cur petat illicitum Caesar, cito papa requirit, Ecclesiaeque bonis qua vult rati
 Despicit Henricus papae quamcunque querelam, Nec cupit Ecclesiam aliqua placare medela: Namque potens armis cordeque magnus erat.
 
 
-[0978B] {#pl.198.0978b}
+[978B] {#pl.198.978b}
 Invidia fertur nimia potuisse notari, Et nimia feritate sua nequam reputari, De quibus exempla pagina pauca dabit.
 Si probitate virum, vel equum pollere putaret, Ejus ad interitum quae posset iniqua pararet, Insidias mortis fraude doloque daret.
 Miles erat regi speciosus et altus honore, Ille datur nudo pugno mactasse leonem, Militis officio summus in orbe suo.
@@ -2669,7 +2668,7 @@ Hunc videt invitus rex, insidiator iniquus, Invidus Henricus, probitatis atrox i
 Fertur eques regi talis quandoque fuisse, Cui virtute parem nullum natura dedisset, Hic in aquis Reni, rege jubente, perit.
 
 
-[0978C] {#pl.198.0978c}
+[978C] {#pl.198.978c}
 Prava per imperium dum regia fama notatur, Ira movet proceres, gens Theutona tota gravatur, Et dolet imperium turpe fovere caput.
 Curia Francorum collecta simul dominorum, Crimina gestorum regis condemnat eorum, Expertumque volunt jam reprobare dolum.
 Nunc ab apostolico procerum sententia quaerit: Si princeps scelerum rex jure potest removeri? Papa refert: Merito destituendus erit.
@@ -2677,7 +2676,7 @@ Gregorius papa nunc septimus exstat in Urbe, Post venit Urbanus, qui regia facta
 Henricus male sortitus fit abhinc anathema, Rodulphus cum Saxonibus tulit hoc diadema, Cum quibus Ecclesia regia jura premat.
 
 
-[0978D] {#pl.198.0978d}
+[978D] {#pl.198.978d}
 Junctaque Saxonibus consentit et inclyta Roma, Aurea Rodulpho transmittitur inde corona, Bella per imperium multiplicata tonant.
 Scriptus et insertus fuit in diademate versus, Petra dedit Petro, Petrus diadema Rodulpho; Haec ita Saxonibus missa corona datur.
 Sede Moguntinus tunc praesul in ordine primus, Exstitit Albertus, saevus, feritate ferinus, Nec tamen ingenio vel probitate minor.
@@ -2685,7 +2684,7 @@ Hic super Henricum magis omnibus est inimicus, Sic et Agrippinus praesul, celebr
 Undique conspirant, veniunt certamina mira, Signa, pares Aquilae, veniunt ad proelia dira, Saxo tribus vicibus marte repressit eum.
 
 
-[0979A] {#pl.198.0979a}
+[979A] {#pl.198.979a}
 Pugna redit quarta, regem male Saxo coarctat, Nam quasi jam parta fuerat victoria quarta, Ast ubi bella gerit rex novus ense perit.
 Dum fugit Henricus, comitum fugiente caterva, Miles ei signum media statione reservat, Dicens: « Quo graderis, respice, victor eris.
 Hoc ergo Rodulphum gladio tibi dico peremptum. » Rex negat eventum, sed eum trahit ille retentum. Rex ubi fata gemit, publica fama venit.
@@ -2695,7 +2694,7 @@ Nec tamen ut vivit, victorem poena reliquit, Mortibus addici regem faciunt inimi
 ### Henricus junior tollit imperium adversus patrem suum.
 
 
-[0979B] {#pl.198.0979b}
+[979B] {#pl.198.979b}
 Henricus junior tollit imperium adversus patrem suum.
 Efficit ingratus praesul procerumque senatus, Patris ad interitum quod habet diademata natus, Ex ope pontificis omnia posse ratus.
 Fit pater ut fuerat sub praesule rex anathema, Filius erigitur Henricus habens diadema, Et studet ut penitus jura paterna premat.
@@ -2703,7 +2702,7 @@ Pellitur ergo pater, nimia procerum feritate, Nec penitus natus patris caruit pi
 Henricus Magnus, numero quartus reputandus, Quinquaginta duos vitae praefecerat annos, Bella quibus nati fertur amara pati.
 
 
-[0979C] {#pl.198.0979c}
+[979C] {#pl.198.979c}
 Tunc obiit, tunc Leodii voluit tumulari, Canonici studuere sui corpus venerari, Moreque regali condere membra lari.
 At quia rex voluit vivens anathema mereri, Papa caput celeri jubet hinc corpus removeri Cunctaque Leodii mox anathema ferit.
 Pellit et a sacris corpus: rebus variatis, Filius ossa patris doluit fore cum sceleratis, His cito sublatis longius ire facit
@@ -2711,7 +2710,7 @@ In patriam Spiram, quae Rhenica littora gyrat, Ossa patris minat, nimium commotu
 Rex ita translatus, feretroque novo reseratus, Quinque reservatus annis fuit intumulatus, Omnibus ingratus, ludibrioque datus.
 
 
-[0979D] {#pl.198.0979d}
+[979D] {#pl.198.979d}
 Hoc genus horroris nato fit causa doloris, Tempora moeroris renovat feretrum genitoris, Pulsus ab Ecclesiis dum jacet ipse foris
 Sacra sepultura papa prohibente negatur, Annulus et baculus nisi papae restituatur, Cum quibus ecclesias vendidit ille suas.
 Vendidit ille, quia raro caruit Simonia, Quae nota ne fiat, vetuit divina sophia, Papaque mente tali tollere prorsus hiat.
@@ -2719,7 +2718,7 @@ Henricus vere defuncti Caesaris haeres, Amodo pontificum baculos prohibetur habe
 Vendere pontifices non possunt amodo reges, Illud enim sacrae prohibent per saecula leges, Expedit ut Simonis crimina quisque neget.
 
 
-[0980A] {#pl.198.0980a}
+[980A] {#pl.198.980a}
 Henricus quintus tunc incidit in labyrinthum, Hoc laqueo cinctus, foris est arctatus et intus, Ecclesiae cedit, dona coacta dedit.
 Haec duo duntaxat Caesar repetita relaxat, Ecclesias passas rabiem, non amodo quassat, Guerra dedit requiem, pax rediviva placet.
 Annulus et baculus papalia jura sequuntur, Sic et ab imperio merito mundana reguntur, Jura coaequata stant ratione rata.
@@ -2729,7 +2728,7 @@ Sacra sepultura nunc Caesaris est valitura, Aurea structura patris est, dans gau
 Northmanni invadunt Apuliam tempore quarti Henrici imperatoris.
 
 
-[0980B] {#pl.198.0980b}
+[980B] {#pl.198.980b}
 Henrici Quarti dum gloria vergit ad imum. Sentit et Apulia Northmannica praelia primum, Vincitur et Calaber nunc, Siculusque sinus.
 Dux ibi Northmannus Wilhelmus primo notandus, Postque * Robertus Magnus Viscardus adest memorandus, Cujus et in modico maxima gesta dabo.
 Paganos Siculos hic in sua jura redegit, Apulus et Calaber victus sibi colla subegit, Quos modo Wilhelmus rex probitate regit.
@@ -2739,7 +2738,7 @@ Robertus Viscardus combussit Lateranum, dum imperator papam Paschalem captum Rom
 Non erat Henrico licitum defendere terram, Namque per imperium fuerat validissima guerra. Papaque Paschalis vincula captus adit.
 
 
-[0980C] {#pl.198.0980c}
+[980C] {#pl.198.980c}
 Henricus quintus dum gestat in Urbe coronam, Audet Viscardus partim comburere Romam, Hinc Lateranensis porta perusta sonat.
 Transit ut ad Danaos, referunt sibi proelia Graeci, Regis ibi Danai pars exstitit hostia lethi, Copia fit spolii, miraque massa necis.
 Dux erat in rebus pauper, dives probitate, Addidit ex corio nummos expendere late, Cum quibus et Danai copia victa jacet.
@@ -2747,7 +2746,7 @@ Devictis Danais, post tempora fertilitatis, Reddidit argentum pro denariis coria
 Robertus Viscardus obit tandem sine prole; Rogerius Germanus ei succedit honore, Climata Siciliae possidet atque fovet.
 
 
-[0980D] {#pl.198.0980d}
+[980D] {#pl.198.980d}
 Rogerius paganus erat de more vocatus, Rogerius de Rogerio comes est generatus, Gemma sui generis, et probitate caput.
 Gemma fuit, regnare sui meruit probitate, Apulus, et Calaber fit ei subjectus, et Afer: Quod loquor ecce patet, terra subacta jacet.
 Rogerii regis hic tempus et acta relinquam, Caesaris Henrici quinti rem primitus inquam, Post quoque Rogerio tempus et acta dabo.
@@ -2759,7 +2758,7 @@ Henricus junior contra patrem movet exercitum, et pater contra eum. Utriusque au
 ### De Hierosolymis.
 
 
-[0981B] {#pl.198.0981b}
+[981B] {#pl.198.981b}
 De Hierosolymis.
 Circa idem tempus, Balduimus rex Hierosolymorum Ascalonam obsessam, sibi tributariam fecit. Commissoque praelio cum Saracenis, cum ipse tantum quatuor millia bellatorum haberet, hostium quinquaginta millia Dei magis, quam hominum virtute prostravit, uno Saracenorum principe capto, et altero occiso.
 Tunc Alexius rex Constantinopolitanus, Christianae prosperitatis adversarius, Turcos in desperationem jam positos, in amicitiam suam confoederavit, eisque turrim Nicaeam, Christianorum sanguine conquisitam, concessit.
@@ -2768,39 +2767,39 @@ Interea generali curia Moguntiae congregata, praesentibus apostolicae sedis lega
 ### Auctor.
 
 
-[0981C] {#pl.198.0981c}
+[981C] {#pl.198.981c}
 Auctor.
 Hucusque tam ex libris Orosii, quam Eusebii, et aliorum qui post eos scripserunt auctoritatibus fulti, scripta nostra posuimus. Caetera autem quae sequuntur, quia recentis memoriae, et quasi nostrorum temporum sunt, nos ea nobis a viris probabilibus tradita, et partim a nobis oculata fide conspecta, et auribus nostris audita, quanto veracius possumus, favente Domino, lectoribus proponemus.
 
 
-[0981D] {#pl.198.0981d}
+[981D] {#pl.198.981d}
 Nota me Gotfridum, hujus libri auctorem, capellanum et notarium fuisse regis Conradi tertii, et Friderici imperatoris, et filii ejus Henrici sexti, quorum temporibus haec omnia cis citraque mare per annos quadraginta sum perscrutatus, ex omnibus armariis et Latinis, et Barbaris, et Graecis, et Judaicis et Chaldaeis.
 
 ### De Henrico quarto.
 De Henrico quarto.
 
 
-[0982A] {#pl.198.0982a}
+[982A] {#pl.198.982a}
 Imperator Henricus quartus, omnibus regalibus filio resignatis, et omnium principum suffragio destitutus, et factus egenus, dum per Rhenum fluvium Coloniam pervenisset, ibi, non sicut exsul, sed ut imperator, a civibus suscipitur. Indeque procedens Leodium, insinuavit omnibus tam verbo quam litteris, a principibus se fuisse deceptum, et ad resignanda regalia filio coarctatum. Transacto pauco tempore, pater apud Leodium moritur, et more regio ibi sepelitur. Sed postea mandato Romani pontificis, a coemeterio ejicitur, eique omnis Christiana sepultura denegatur. Corpus autem ejus a Leodio in urbem Spiram, scilicet supra Rhenum, ubi ipse in honorem sanctae Mariae mirabilis structurae ecclesiam fundaverat, sed non perfecerat, est in feretro deportatum, et in capella Sanctae Aphrae, sine sepultura, per spatium quinque annorum in feretro conservatum. Quid autem de eo postea fuerit factum, in fine hujus capituli inferius versifice referemus. Quid igitur filius faciat videamus.
 
 ### Henricus quintus capit papam Paschalem.
 
 
-[0982B] {#pl.198.0982b}
+[982B] {#pl.198.982b}
 Henricus quintus capit papam Paschalem.
 Henricus quintus, mortuo patre, mirabili collecto exercitu, tertio anno post obitum patris, per Montem Jovis transit Pyrenaeum, Romam proficiscens. Cumque supra Padum castrametatus, praeciperet exercitum recenseri, inventa sunt triginta millia militum, exceptis omnibus, qui ad eum de Italia confluxerunt. Inde per montem Apenninum transiens, Bargum Pontis Tremuli turribus et muris valde munitum, qui transitum exercitui prohibere tentavit, expugnavit atque destruxit. Deinde Perusiam procedens usque Aretium, civitatem ipsam destruxit, pro eo quod cives illi ecclesiam Sancti Donati, id est episcopium, quod est extra civitatem, destruxerant, sedem episcopalem infra moenia civitatis ponere intendentes. His ita peractis Romam pervenit, et in gradibus beati Petri papa Paschali, cunctisque cardinalibus, et a populo Romano, cum crucibus in processione, cum tripudio et gaudio magno susceptus est. Ipse autem papam Paschalem, consilio quorumdam sceleratorum, captum detinuit, et Ulrico patriarchae Aquileiensi, cum reverentia custodiendum commisit. Tunc orto ex improviso tumultu, et ornatu Ecclesiae cunctisque rebus clericorum invasis atque distractis, qui exspectabant gaudium, luctum incurrunt.
 
 
-[0982D] {#pl.198.0982d}
+[982D] {#pl.198.982d}
 Occasio autem et causa illius captivitatis talis fuisse narratur, quia imperatore Romam tendente, papa cum eo tali pactione convenerat, ut imperator episcoporum investituras dimitteret, papa autem e converso imperatori omni episcoporum regalia relaxaret. Haec pactio sacramentis et obsidibus inter papam et imperatorem asseritur firmata fuisse. Quam dum renitentibus episcopis papa adimplere non posset, cum per omnia innocens esset, tanquam reus custodiae est mancipatus. Hujus factionis consiliator praecipuus dicitur fuisse Albertus, tunc imperatoris cancellarius, qui postea fuit archiepiscopus Moguntinus, quem tantum imperator postea per divinum judicium, fortissimum sensit inimicum.
 
 
-[0983A] {#pl.198.0983a}
+[983A] {#pl.198.983a}
 Papa aliquandiu capto et detento, imperator a civibus revocatur, et episcoporum investituras, id est, annulum et baculum, a papa recipiens, ipsum papam et cives Romanos muneribus reconciliare curavit: et a papa coronatus, favorem et nomen imperiale sortitur, anno ab Incarnatione Domini millesimo centesimo undecimo, anno vero regni ejus, ex quo pater regalia sibi resignaverat, sexto.
 His ita transactis, synodo episcoporum postea celebrata, privilegium ab imperatore minis et terroribus extortum tanquam pravilegium reprobavit. Imperator ab Urbe in Franciam reversus, filiam Henrici regis Anglorum, Mathildam, in uxorem sibi conjunxit, nuptiasque magnificas Moguntiae celebravit. In ipsa curia Lotharius dux Saxoniae, qui postea fuit imperator, tunica lanea pro poenitentia indutus, et pedibus discalceatus, procidit ante pedes imperatoris. Tantus enim terror omnes invaserat, ut aliquis voluntati suae resistere non auderet. Caeterum in ipsa nuptiarum celebratione, ubi omnes convenerant, factae sunt contra terribilitatem ejus multae principum conspirationes; et ex tunc tam manifeste, quam occulte multi incipiunt rebellare. Ex consilio autem et suggestione archiepiscoporum, Friderici scilicet Coloniensis, et Alberti Moguntinensis, et aliorum quorumdam, Callistus papa, qui post Paschalem, et Gelasium, Romae pontificatum acceperat, imperatorem excommunicationis vinculo innodavit. Schismate itaque renovato, imperator Romam pergens, Burdinum, natione Hispanum, in cathedram, per suam violentiam collocavit, quem Romani apud Sutrium postea captum, et camelo, ut dicitur, superpositum, cum ignominia deportaverunt, et in cavea prope Salernum, perpetuae custodiae tradiderunt. Imperator videns a se regnum paulatim deficere, et exemplum patris sui mente revolvens, atque metu anathematis quo urgebatur; collecta generali curia apud Wormatiam, investituram episcoporum, scilicet annulum et baculum, in manus legati apostolici, nomine Lamberti, qui postea fuit papa Honorius, publice resignavit, per quem etiam ab anathemate est absolutus. Papa quoque imperatori tale privilegium scripsit, ut episcopi omnes tam Cisalpini, quam citra, non prius episcopi ordinentur, quam per manus imperatoris de regalibus sint investiti.
 
 
-[0983D] {#pl.198.0983d}
+[983D] {#pl.198.983d}
 Imperator de Romanis ulcisci desiderans, festinato cursu in Italiam, Urbem obsedit: quibus contra eum incaute progressis, plurimos cepit, quos fere omnes aut caecavit, aut denasavit. Deinde reversus in patriam, morboque correptus, obiit, et in civitate Spira, ubi Ecclesiam supra memoratam complevit atque ditavit, sepultus est juxta patrem et avum et atavum suum, anno regni ejus decimo nono, imperii vero decimo quarto.
 Caetera versifice gesta referre placet.
 
@@ -2808,7 +2807,7 @@ Caetera versifice gesta referre placet.
 Item de captivitate papae Paschalis, et de guerra inter imperium et Ecclesiam versibus subornatur.
 
 
-[0984A] {#pl.198.0984a}
+[984A] {#pl.198.984a}
 Cum foret Henrico subjecta per omnia Roma, Unctus apostolicis manibus, sumptaque corona, Cepit apostolicum, rumor in Urbe sonat.
 Bella parat populus, succurrit ab Urbe senatus Praevalet Henricus, pars praesulis exspoliatur, Papa caret Manto, captus ab hoste suo.
 Quaestio nunc oritur, cur carcere papa tenetur? Respondetur eis: Quia sustulit omnia praesul, Abstulit imperio pontificale decus.
@@ -2816,7 +2815,7 @@ Nam bona Pontificum quae nititur ipse tenere, Contulit imperium, quae debeo Caes
 Annulus et baculus de nostro munere venit, Undique pontifices regum sunt munere pleni, Caesaris officium quomodo papa gerit?
 
 
-[0984B] {#pl.198.0984b}
+[984B] {#pl.198.984b}
 Rettulit Ecclesia: si quaerimus aequa fateri, Annulus et baculus nunquam de Caesare venit, Nam Deus Ecclesiis coelitus ista dedit.
 Omnia quae reges per tempora prisca dederunt, Non modo sunt regum, sed cui data jura fuerunt, Nec Deus hoc patitur, nec tua jura ferunt.
 Cum tua sit regni, tua sit custodia juris, Carceribus nostris mala dat exempla futuris, In sanctum Domini dum feritate furis.
@@ -2824,7 +2823,7 @@ Conditor es juris, qui spernere jura videris, Jam neque jura Dei, neque regia ju
 Dedecus est fontem juris confundere legem, Et magis est timidum, coelorum spernere regem, Cum sacra jura neges, tristia regna reges.
 
 
-[0984C] {#pl.198.0984c}
+[984C] {#pl.198.984c}
 Cur laicus quaerit tradi sibi munera coeli? Ut Deus instituit electio consona cleri, Judicio coeli libera semper erit.
 Tu tua si repetis, repetes quae tu tribuisti, Haec cum non dederis, cur tollere proposuisti? Tradere te decuit, tollere nulla mihi.
 Si quodcunque datur, ratio monet ut repetatur, Dos tua tollatur, nobis quoque nostra feratur, Hoc ita si cupias quaerimus esse ratum.
@@ -2832,7 +2831,7 @@ Imperium dedimus, tu pauca dedisse videris, Ex ope pontificis Caesar Romanus hab
 Quidquid agat praesul, quidquid sacra turba fatetur, Reddere cogetur quod Caesaris esse videtur, Illud et in scriptis firmat uterque secus.
 
 
-[0984D] {#pl.198.0984d}
+[984D] {#pl.198.984d}
 Annulus et baculus, vel caetera quae memorantur, Caesaris ad jussum penitus reddenda parantur, Papaque Paschalis sic spoliatus abit.
 
 ### De excommunicatione imperatoris Henrici quinti, propter papae Paschalis captivitatem.
@@ -2842,7 +2841,7 @@ Tunc ait: o patres, a Caesare scripta notate, Et quodcunque placet super his dec
 Peccatis mala vestra meis venisse notavi, Officiis me destitui dignum reputavi, Me quoque deposui, ne pereatis, ait.
 
 
-[0985A] {#pl.198.0985a}
+[985A] {#pl.198.985a}
 Haec ait, et mitram rejicit, Mantumque relinquit, Ordinet Ecclesia sine me, quidquid placet, inquit, Moreque pontificis judicet ipsa sibi.
 Scripta legunt cleri, rex pontificalia quaerit, Annulus et baculus sub Caesare fertur haberi, Copia pontificum non ita, dixit, erit.
 Extortum papae scriptum contra rationem Uritur, et priscum tibi conciliamus honorem, Tolle pater Mantum, curia tota monet.
@@ -2850,7 +2849,7 @@ Rursus in Henricum quintum nova bella gerentur, Pristina mota patri sibi jam tor
 Littera papalis simul, et papale sigillum, Missa per imperium gravis excommunicat illum, Et cunctos proceres, qui sua jussa tenent.
 
 
-[0985B] {#pl.198.0985b}
+[985B] {#pl.198.985b}
 Nunc Paschalis obit, succedit honore Calixtus, Sede Viennensis regumque propagine mistus, Germine Francigenae Caesaris hostis erat.
 
 ### Disputatio inter imperialem curiam et papalem; quis eorum esset major in illo tempore.
@@ -2862,7 +2861,7 @@ Est quoque par superis, coelum datur ore tenere, Qua ligat, et solvit, qua regna
 ### Allegatio in contrarium de imperatore.
 
 
-[0985C] {#pl.198.0985c}
+[985C] {#pl.198.985c}
 Allegatio in contrarium de imperatore.
 Caesar lex viva stat regibus imperativa, Legeque sub viva sunt omnia jura dativa, Lex ea castigat, solvit, et ipsa ligat.
 Conditor est legis, neque debet lege teneri, Sed sibi complacuit sub lege libenter haberi, Quidquid ei placuit juris adinstar erit.
@@ -2873,7 +2872,7 @@ Responsio curiae Romanae contra imperatorem.
 Pars quoque papalis sic obviat imperiali, Sic regnare damus, quod Petro subjiciaris, Jus etiam nobis Christus utrumque parit.
 
 
-[0985D] {#pl.198.0985d}
+[985D] {#pl.198.985d}
 Spiritus et corpus mihi sunt subjecta potenter, Corpore terrena teneo, coelestia mente, Unde tenendo polum, solvo ligoque solum.
 Aethera pandere, coelica tangere papa videtur, Nam dare, colere, nectere, solvere, cuncta meretur, Cui dedit omne decus lex nova, lexque vetus.
 Annulus et baculus, quamvis terrena putentur, Sunt de jure poli, quae significare videntur, Respice jura Dei, mens tua cedat ei.
@@ -2883,23 +2882,23 @@ Reddit apostolico Caesar, quaecunque rogavit, Pax bona conficitur, sublata Deo r
 De Lothario imperatore, octuagesimo sexto ab Augusto, post Henricum quintum.
 
 
-[0986A] {#pl.198.0986a}
+[986A] {#pl.198.986a}
 Anno ab Incarnatione Domini millesimo centesimo vigesimo quinto, defuncto absque haerede Henrico quinto, principes Moguntiae conveniunt, ibique habito de successore consilio, quatuor regni optimates, Lotharius dux Saxonum, Fridericus dux Suevorum, Leopoldus marchio orientalis, Carolus comes Flandriae ad regnum designantur.
 Tandem Lotharius, natione Saxo, patre Gebehardo, voto omnium, renitens, valde acre clamans, ad regnum tractus, praesente legato sedis apostolicae, nonagesimo secundo ab Augusto regnavit.
 Iste per omnia humiliavit progeniem Henrici imperatoris, contra quem dux Fridericus et frater ejus Conradus, nepotes Henrici imperatoris ex sorore, diu rebellaverunt. Propter quod papa Honorius successor Calixti, eos excommunicavit.
 
 
-[0986B] {#pl.198.0986b}
+[986B] {#pl.198.986b}
 Verumtamen praedictus Conradus, a fratre suo Friderico, et a quibusdam aliis, factus est rex contra Lotharium. Qui cum pauco exercitu intravit Italiam, et Mediolani apud Modoetiam coronam portavit. Deinde ad partes Romanorum processit, et tandem rebus exhaustus in patriam remeavit, pacemque cum Lothario componens, dimisso regno, quievit. Eodem tempore Romae Honorio mortuo, oritur schisma inter Innocentium et Anacletum. Innocentius autem transiens in Galliam, venit Leodium, ubi Lotharius ei occurrit, auxiliumque promittit. Unde Innocentius papa apud Clarum montem, concilio celebrato, Romam rediit, et regem Lotharium, in Lateranensi palatio apud Sanctum Salvatorem coronavit. Non enim poterat apud Sanctum Petrum morari, propter potentiam Anacleti filii Petri Leonis.
 
 
-[0986C] {#pl.198.0986c}
+[986C] {#pl.198.986c}
 Lotharius in patriam rediit, rursusque renovato exercitu, Romam post biennium remeavit. Ubi assumpto secum Innocentio, in Apuliam transiit, et Rogerium Siculum, qui tunc dux Apuliae vocabatur, inde fugavit, et Rainonem comitem ibi ducem constituit, civitatem Barum cepit, et totam Apuliam occupavit. Inde reversus, Veronae morbo correptus, vitam finivit, anno regni sui duodecimo; cui Conradus supra memoratus, per electionem principum in regnum successit.
 
 ### Item de Lothario versifice, et de duce Conrado contra eum erecto, sed tandem pacificato.
 
 
-[0986D] {#pl.198.0986d}
+[986D] {#pl.198.986d}
 Item de Lothario versifice, et de duce Conrado contra eum erecto, sed tandem pacificato.
 Non erat Henrico quinto tunc masculus haeres, Sed soror hunc genuit qui regna meretur habere, Tertius Conradus rex diadema geret.
 Conradus dux imperium captare paratur, Lotharius dux Saxonicus contra relevatur, Sed magis invidia, quam ratione datur.
@@ -2908,7 +2907,7 @@ Transit in Italiam Conradus, ibique receptus, Est Mediolani diadema potenter ade
 Schisma fuit regno, sunt et nova schismata Romae; Nam duo sunt papae, binaeque fuere coronae: Schismatis errores mundus adesse dolet.
 
 
-[0987A] {#pl.198.0987a}
+[987A] {#pl.198.987a}
 Unus Anacletus fuerat sub schismate praesul, Innocentius est, qui contra papa tenetur; Haec duo fert secum schismata Roma vetus.
 Cedit Anacletus, alterque sedere meretur, Regnat Lotharius, Conradus amicus habetur, Summus et imperii signifer ipse fuit.
 Lotharius senuit, Conradi longa juventus, Obtulit obsequium, sed post, sene prorsus adempto, Succedens juvenis regia jura tulit.
@@ -2916,7 +2915,7 @@ Interea juvenis regni vexilla tenebat, Fit prior in ducibus semper, primusque se
 Imperat hinc annis sic Lotharius duodenis, Bis videt Italiam, Romam quoque denuo venit, Et semel Apuliam cum feritate premit.
 
 
-[0987B] {#pl.198.0987b}
+[987B] {#pl.198.987b}
 Rogerius nunc dux Siculus regnare putatur, Pulsus ab Apulia, qui Caesaris ense fugatur, Caesar habet Barum, vincit et usque Pharum.
 Rainonem creat ipse ducem, cui cuncta relinquit, Quem dux Rogerius post hoc certamine vincit, Et facit Apuliae se sine fine ducem.
 Indeque se regem jussit dominumque vocari, Moreque regali regalia signa parari, Atque per Apuliam magna tributa dari.
@@ -2926,34 +2925,34 @@ Hostis ei papa satis Innocentius exstat, Intrat in Apuliam, regi contraria praes
 De exaltatione Conradi tertii post Lotharium imperatorem, octuagesimo septimo ab Augusto.
 
 
-[0987C] {#pl.198.0987c}
+[987C] {#pl.198.987c}
 Anno ab Incarnatione Domini millesimo centesimo trigesimo nono, Conradus supra memoratus, XCIII ab Augusto, apud Confluentiam, inter Moguntiam et Coloniam, in regnum eligitur, praesente Deodevino Portuensi episcopo, apostolicae sedis legato. Statimque Aquisgrani in sede Caroli a principibus constitutus, ab eodem legato est coronatus.
 Saxones tamen et dux Bavariae Henricus tunc in eum non consenserunt. Asserebant etiam eum non regem legitimum, sed per subreptionem creatum. Rex praefigit eis omnibus curiam generalem apud Babenberg, ad quam venientes, simul cum imperatrice vidua Lotharii, in gratiam et pacem regis fuere omnes recepti, excepto solo duce Bavarorum Henrico, qui cognominabatur Superbus, apud quem etiam insignia regalia contumaciter adhuc detinebantur. Erat enim gener defuncti imperatoris Lotharii, et ex hoc tenens regalia, ad regnum quantum poterat, aspirabat. Coactus vero tandem regalia, id est crucem et lanceam et coronam reddidit, gratiam autem regis non impetravit. Postea vero judicio principum a rege proscriptus, ab omnibus suis derelictus, vix quatuor militibus comitatus, in partes Saxoniae miserabiliter cessit. Atque post pauca vitam finivit.
 
 
-[0987D] {#pl.198.0987d}
+[987D] {#pl.198.987d}
 His temporibus, Rogerius Siculus Apuliam rursus ingressus, cum duce Rainone, quem Lotharius ibi praefecerat, habet conflictum victusque fugatur. Interea Anacletus, filius Petri Leonis Romae moritur, et eo mortuo, schisma terminatur. Post pauca, dux Apuliae, Raino vel Rainaldus, moritur. Rogerius in Apuliam revertitur, et terram duce orbatam nec rebellantem occupat. Principem Robertum Capuanum, cum omnibus nobilibus ejicit, et residuos, variisque tormentis affligit. Ad ultimum se regem Siciliae et Apuliae praecipit appellari; princeps Robertus Capuanus cum omnibus comitibus expulsis, ad regem Conradum secessit. Rex benigne omnes recepit, et longo tempore in Alemannia secum tenuit, sed in Apuliam transire non potuit, quia eum gravis imperii necessitas praepedivit.
 
 
-[0988A] {#pl.198.0988a}
+[988A] {#pl.198.988a}
 Ad haec papa Innocentius, vir magnanimus, cum populo Romano contra Rogerium collecto exercitu Apuliam ingreditur, ubi incaute conductus, in loco qui vocatur Galluzu, a Rogerio capitur, eoque cum reverentia coacto, Rogerius nomen et auctoritatem regiam, cum benedictione apostolica, tam in Sicilia quam in Apulia, sicut voluit, plenarie impetravit.
 
 
-[0988B] {#pl.198.0988b}
+[988B] {#pl.198.988b}
 Rogerius ex tunc auctoritate apostolica rex exaltatus, cum jam nullum praeter Conradum regem haberet obstaculum, Velfonem ducem, fratrem scilicet Henrici superbi supra memorati, pecunia sua conductum, contra Conradum in Alemannia concitavit. Quem rex in uno praelio, juxta castrum Winisberg eleganter vicit, suosque grandi occisione prostravit. Altera vice Henricus filius Conradi, qui si vixisset, post eum fuerat regnaturus, eumdem Velfonem bello devicit. Velfo tamen, dum Conradus vixit, pro Rogerio stetit, et regnum pro viribus impedivit.
 
 
-[0988C] {#pl.198.0988c}
+[988C] {#pl.198.988c}
 His temporibus Romani coeperunt innovare senatum, qui longis ante temporum curriculis ita cessaverat, ut nec mentio ejus Romae haberetur; quem papa Innocentius ingenio, pretio, et minis solvere conatus, non potuit; morboque praeventus sub ea discordia diem ultimum clausit; cui sacerdos laudabilis Coelestinus successit, quo infra annum defuncto, in cathedra Lucius papa consedit. Lucius secundus itaque intendens senatum exstinguere, cum ingenti militia capitolium Romae conscendit, ut sedentes ibi tunc senatores cum dedecore removeret. Senatus autem populusque Romanus ad arma conversus, papam cum suis omnibus a capitolio in momento repellunt. Ubi papa, sicut tunc audivimus, lapidibus magnis percussus, usque ad obitus sui diem, qui proxime secutus est, non sedit in sede. Cui tunc successit Eugenius abbas Sancti Anastasii Romae, de ordine Claraevallensium.
 
 
-[0988D] {#pl.198.0988d}
+[988D] {#pl.198.988d}
 Cujus tempore obiit rex Conradus apud Babenbergam, cui successit Fredericus nepos ejus, dux Suevorum. Tunc Constantinopoli Manuel imperabat, habens uxorem Theutonicam, sororem, scilicet uxoris regis Conradi, natam de Sulzbach, filiam nobilissimi comitis, in terra Bavarorum. Caetera de rege Conrado, qualiter ivit ultra mare, et de rege Rogerio, et de filio suo rege Wilhelmo, et item de Wilhelmo rege filio Wilhelmi, versibus adnotamus.
 
 ### Item de Conrado tertio, qualiter rex Rogerius contra eum tollit Apuliam, et per Velfonem ducem infestat regnum Theutonicum.
 
 
-[0989A] {#pl.198.0989a}
+[989A] {#pl.198.989a}
 Item de Conrado tertio, qualiter rex Rogerius contra eum tollit Apuliam, et per Velfonem ducem infestat regnum Theutonicum.
 Lothario moriente, venit Conradus honestus, Hostibus infestus, sapiens, ad cuncta modestus, Quem satis imperium laudat, et omne solum.
 Dum timet hunc Siculus, dum perdere regna veretur, Velfoni dat dona duci, quo saepe tenetur, Hoc duce sustinuit bella ferente decus.
@@ -2961,7 +2960,7 @@ Undique Conradus Siculos arctare minatur, Praemia Velfoni magis ille referre par
 Contra Velfonem mens regia plena furore, Imperii virtute sui defendit honorem, Vultibus oppositis insimul arma movent.
 
 
-[0989B] {#pl.198.0989b}
+[989B] {#pl.198.989b}
 Dextera Conradi gladio conformis Achilli, Signifero veniente ducis caput amputat illi; Hic ubi marte cadit, Velfo repulsus abit.
 Multimoda tunc caede data, sumptoque trophaeo, Conradus virtute datur major Machabaeo, Omne decus Velfo tempore perdit eo.
 Rogerii regis Siculi venit ultima vita, Filius ipsius Wilhelmus regna cupita Suscipit, et vitae tempore regnat ita.
@@ -2971,7 +2970,7 @@ Nulla dedit Siculo Fridericus praelia regi, Nam Mediolani tunc praelia longa per
 ### De duobus Wilhelmis.
 
 
-[0989C] {#pl.198.0989c}
+[989C] {#pl.198.989c}
 De duobus Wilhelmis.
 Wilhelmus post Wilhelmum succedit honore, Formosus, gladioque probus, summusque decore, Qui magis Ausoniae dignus honore foret.
 Dum jam Wilhelmus ter denos perficit annos, Caesar apud Danaos Manuel moritur memorandus, Tunc quoque Francigenis rex Ludovicus obit.
@@ -2982,7 +2981,7 @@ De pace inter imperatorem Fridericum et Lombardos.
 Expedit hic dici, quod et imperio Friderici, Omnes Lombardi sic efficiuntur amici, Sicut ei placuit, res patet acta sibi.
 
 
-[0989D] {#pl.198.0989d}
+[989D] {#pl.198.989d}
 Filius ipsius Henricus, ad alta levatur, Rite coronatur, uxoris honore beatur, Fit regis Siculi filia sponsa sibi.
 Sponsa fuit speciosa nimis, Constantia dicta, Posthuma, post patrem materno ventre relicta, Jamque tricennalis tempore virgo fuit.
 
@@ -2992,7 +2991,7 @@ Consilio Seneca, specie Paris, Hector in armis, Regnum bis senis Conradus rexera
 Unde Cisalpina gens omnis erat peregrina. Quam neque per maria vexit ratis ulla marina, Imo per Ungariam praeripuere viam.
 
 
-[0990A] {#pl.198.0990a}
+[990A] {#pl.198.990a}
 Tunc rex Francigena Ludovicus mente serena, Signa crucis tulerat: numerum si noscere quaeras? Millia millena militis agmen erant.
 Reges et populos latuit fortuna futuri, Nam fuerant nostri pro lege Dei morituri. Constantinopolim miles uterque venit.
 Inde per Iconium via regum recta paratur, Fraudeque Graecorum male per deserta vagatur, Unde fame pereunt, spes bona nulla datur.
@@ -3000,7 +2999,7 @@ Millia Turcorum veniunt ad bella virorum, Copia Maurorum ferit agmina Theutonico
 Nunc rex Francorum comes astat Theutonicorum, Perditur armorum series, ornatus equorum, Plena jacent feretris, prata, platea, forum.
 
 
-[0990B] {#pl.198.0990b}
+[990B] {#pl.198.990b}
 Cum labor infestet, calor irrogat undique, pestes. Qui fuerant equites, pergunt moriendo pedestres, Aeger ubique jacet, praelia nostra tacent.
 Tunc rex Conradus multis tulit arma diebus, Ense regens equites, cessantibus undique rebus, Sic loca pacifica Theuthona signa petunt.
 Adfuit egregius Fridericus dux Suevorum, Aequa suo patruo regit agmina Theutonicorum, Hostibus ingeritur, protegit ipse forum.
@@ -3008,7 +3007,7 @@ Dummodo festinant nimiam vitare ruinam, Inveniunt binas per littora forte carina
 Tunc magis irasci studuit super urbe Damasci, Praelia contraxit, coepit victoria nasci, Urbs obsessa fuit, nam quasi capta fuit.
 
 
-[0990C] {#pl.198.0990c}
+[990C] {#pl.198.990c}
 Ni foret ob pretium res vendita proditione, Urbs peritura foret, nostrisque dedisset honorem, Rex pro fraude dolens, signa reversa movet.
 Ipse suis manibus rex tantus erat gladiator, Ut gladio feriente suo nullus tueatur. Indeque per medium corpora caesa cadunt.
 Ad sua regna redit, modico post tempore vivit, Palmigerique viri pauci redeunt redivivi, Paceque rex obiit, nam requiescit ibi.
@@ -3018,24 +3017,24 @@ Anno milleno, centeno, terque deceno, Atque quater deno, reddit sua tempora coel
 De exaltatione imperatoris Friderici primi, nepotis Conradi tertii, octuagesimi octavi ab Augusto.
 
 
-[0990D] {#pl.198.0990d}
+[990D] {#pl.198.990d}
 Anno ab Incarnat. Domini 1146, anno etiam ab Urbe condita 1918, annis vero ab Adam sex millibus trecentis triginta quinque transactis, Fridericus primus, filius Friderici ducis Suevorum, fratris scilicet Conradi regis, natus ex clarissima progenie Carolorum, post Conradum tertium apud Francofordiam communi voto, et consensu omnium principum, electus est ad imperium, nonagesimus quartus ab Octaviano Augusto. Cujus in hoc loco brevem tractatum ad observandum catalogum imperatorum facimus, ne ordo nominum ipsorum interrumpatur, si forte nomen ejus in hoc catalogo non assignatur. Alibi autem de actibus ejus, omnia fere principalia quae gessit in Italia, versifice dictata posuimus, ubi de Mediolani destructione, et de aliis satis compendiose narramus.
 
 
-[0991A] {#pl.198.0991a}
+[991A] {#pl.198.991a}
 Gratias igitur agimus Creatori, a quo bona cuncta procedunt, quia, sicut in exordio libri hujus spopondimus, universum Vetus et Novum Testamentum in summa complectentes versifice assignavimus, et ab initio mundi usque ad praesentem diem, sub tempore domini imperatoris Friderici, et domini papae Urbani tertii, omnia regna mundi, omnes reges, et acta regum, sub compendio, et nomina, et tempora, et annos eorum, atque omnes Romanos pontifices, et annos et menses, et dies eorum per ordinem descripsimus: qui etiam imperatores cum quibus apostolicis vixerunt. Distinximus Chronica omnia, quae catholicae Ecclesiae inseruimus. In omnibus autem istis nihil fabulosum scienter addidimus, sed auctores catholicos et authenticos secuti sumus, ut Eusebium, Clementem papam, Dionysium Areopagitam, Origenem, Hieronymum, Augustinum, Josephum, Orosium, Aegesippum, Strabum, et Hionium, et Solinum de mirabilibus, et Suetonium de vita imperatorum.
 
 ### Item de eodem Friderico imperatore, versifice notamus.
 
 
-[0991B] {#pl.198.0991b}
+[991B] {#pl.198.991b}
 Item de eodem Friderico imperatore, versifice notamus.
 Regibus antiquis descripsimus omnia late, Tu minor aetate, Friderice, prior probitate, Jam tua gesta patent, quae recitare placet.
 Nam Friderici tempora, praelia, gestaque novi, Indeque maxima, vel magis optima promere vovi, Qui tulit, aut movit, quaeve recepit ob id.
 Dum caninus magni regis, mea musa, cacumen, Sub brevitate suum studeamus tangere numen: Altius incipias; organa nostra tument.
 
 
-[0991C] {#pl.198.0991c}
+[991C] {#pl.198.991c}
 Nunc tibi lingua mea panget, Friderice, trophaea, Acta gigantaea canat omnis in orbe chorea, Tu quoque musa mea, surge, canamus ea.
 Flos fuit ex flore regum Fridericus honore; Sumpsit eum regem Germania plena favore, Imperii dominum semper habere volens.
 Rex ut Aquisgrani Carolorum sede resedit, Ordine legitimo Germania prorsus obedit, Finibus Italiae rex sua signa dedit.
@@ -3045,7 +3044,7 @@ De civitate Mediolani et de guerra ejus cum Friderico imperatore.
 Urbs Melana potens, meritis dicenda leaena, Viribus eximia, populis et milite plena, Saeva, superba, fera, tota rebellis erat.
 
 
-[0991D] {#pl.198.0991d}
+[991D] {#pl.198.991d}
 Urbibus annexa fuit haec, quibus omnia vexat, Quae fuerint urbes, exponere nomina restat, Brixia, Terdona, Crema, Placentia bona.
 Rex ubi Theutonicam meruit captasse coronam, Quaerit et Italicam, quia sic docet inclyta Roma, Per medios Ligures regia signa volant.
 Signa sui regis spernit Melana vereri, Sed propria virtute sua vult rura tueri, Nescia quod sibi mors rex Fridericus erit.
@@ -3053,7 +3052,7 @@ Hanc ubi rex angit regalibus undique bannis, Dissipat et frangit, sex marte flue
 (Rex modo dissimulat mala quae Melana meretur, Ad reliquas urbes exercitus ire jubetur, Et super Astenses arma tulere duces.
 
 
-[0992A] {#pl.198.0992a}
+[992A] {#pl.198.992a}
 Rex abiit, Melana sibi non praebet honorem; Tempus erit quo facta luet, contrita furore; Roma vocat regem, rex sua signa movet.)
 
 ### De Astensi civitate.
@@ -3065,7 +3064,7 @@ Dum rex egreditur melior fortuna paratur, Jurat ei populus sic asta reconciliatu
 ### Item de eadem Asta civitate.
 
 
-[0992B] {#pl.198.0992b}
+[992B] {#pl.198.992b}
 Item de eadem Asta civitate.
 In Ligurum patria manet urbs, quae dicitur Asta, Inclyta divitiis, modico munimine vasta, Quae cito succubuit, nec tamen ipsa ruit.
 
@@ -3077,7 +3076,7 @@ Undique rex arcet, populus secedit ad arcem Nec sibi sic patet * stringens eques
 Hinc cibus arctatur, fons tollitur, inde paratur, Talpa cavans, aries, mangonibus injaculatur, Perforat interius, rumpit utrumque latus.
 
 
-[0992C] {#pl.198.0992c}
+[992C] {#pl.198.992c}
 Proxima jam morti cedit gens subdita sorti, Introitum regi patulis dedit undique portis, Plebis membra tamen vitaque salva manent.
 Insita telluri rex moenia praecipit uri, Inde cadunt muri populi digne perituri, Sic Terdona ruit, qua satis alta fuit.
 Inclyta Terdona nimis irascente corona, Victa ruit prona, capiens tria tristia dona, Quippe tribus vicibus diruta tota domat.
@@ -3087,7 +3086,7 @@ Qualiter a Terdona Romam consecrandus processit.
 Haec ubi complevit, celebris legatio venit, Pergat ut hinc propere papalia jura tueri Ex ope pontificis jam monocrator erit.
 
 
-[0992D] {#pl.198.0992d}
+[992D] {#pl.198.992d}
 Utque moras purget, vehementer papa perurget, Rex bonus exsurgens aquilas direxit ad Urbem, Dantque Placentina rura cremata viam.
 Servit ei Parma, Bononica transiit arva, Alpe satis parva Florentia pertulit arma, Nuntius Achaiae Palaeologus adest.
 Arnaldus capitur, quem Brixia sensit alumnum, Dogmata cujus erant quasi pervertentia mundum, Strangulat hunc laqueus, ignis et unda vehunt,
@@ -3095,7 +3094,7 @@ Thuscia devota sese dedit undique tota, Nota vel ignota subduntur regna remota, 
 Ad vitae meritum veniunt vexilla Viterbum, Unde patens erebus fontem facit igne protervum, Fortis ibi populus, miles ad arma probus.
 
 
-[0993A] {#pl.198.0993a}
+[993A] {#pl.198.993a}
 Optimus indigenis fons balnea multa paravit, Fertilis est patria quam copia multa beavit, Nam genus et species fertilitate trahit.
 Illic Roma suos voluit requiescere fessos, Emeritos equites, senio seu vulnere pressos, Sic vitae meritum, res facit ipsa locum.
 
@@ -3106,7 +3105,7 @@ Si praeclara velit Caesar sua gesta foveri, Hoc decus imperii decet omni lege te
 Non haec servorum fit gloria, sed dominorum, Si defectorum stet salvus honor seniorum, Si nitet ipsorum veste platea, forum.
 
 
-[0993B] {#pl.198.0993b}
+[993B] {#pl.198.993b}
 Si miserum praestat famulum, si diva potestas, Dedecus infestat dominum, cui servit egestas, Non sibi, sed Domino stat miser ille suo.
 Regia praeveniunt tentoria plurima Romam, Gestat ut imperium Romana sede coronam. Cui favet Ecclesia publica signa tonant.
 Romanus populus antiquos expedit usus, Rex despexit eum primatum milite tutus, Nil petit, imo jubet, Roma furore tumet.
@@ -3114,7 +3113,7 @@ Spe male frustratus discedit abinde senatus, Acriter iratus Romanus ad arma para
 Rex animo fortis, movet agmina multa cohortis, Papa dedit patulis aditum per devia portis, Tecta beata Petri nocte sub ense petit.
 
 
-[0993C] {#pl.198.0993c}
+[993C] {#pl.198.993c}
 Mane sub aurora sedem tenet atque coronam, Munere basilicam Petri reverenter honorat, Roma dolens plorat, rumor in Urbe sonat.
 
 ### Qualiter imperator ab apostolico Adriano coronatus est apud Sanctum Petrum, sine Romanorum consensu; unde pugnatum est cum Romanis, sed imperator obtinuit.
@@ -3123,7 +3122,7 @@ Decipitur Roma dum sic capit ille coronam, Regia persona recipit papalia dona, U
 Praesul Adrianus Romanaque curia tota, Tunc sine Romanis complevit regia vota, . . . . . . . . . . . . . . .
 
 
-[0993D] {#pl.198.0993d}
+[993D] {#pl.198.993d}
 Acriter iratus consurgit ad arma senatus, Prosilit armatus Caesar, feritate citatus, Marte secus Tiberim fervet utrumque latus.
 Plebs adiit, rex obtinuit, multisque necatis, Unda fuit Tiberis defensio sola fugatis, Sanguine tincta satis turba natabat aquis.
 
@@ -3136,7 +3135,7 @@ Imperat Augustus pereat locus igne perustus: Qui fuerat vacuus miles, remeavit o
 ### De Veronensium traditione inter Alpes, ubi imperatorem, et totum exercitum inter angusta montium conclusum, exstinguere cogitaverunt.
 
 
-[0994A] {#pl.198.0994a}
+[994A] {#pl.198.994a}
 De Veronensium traditione inter Alpes, ubi imperatorem, et totum exercitum inter angusta montium conclusum, exstinguere cogitaverunt.
 Regales Aquilae veniunt ad plana Veronae, Flumina dum transit rex, durius invenit omen, Monte coarctatis bella Verona movet.
 Montibus angustis et fluminis ordine cincti, Rex, proceresque sui fuerant quasi carcere vincti, Conclusique suas non habuere vias.
@@ -3144,7 +3143,7 @@ Arma ruunt, quia saxa pluunt de monte relaxa, Interimunt, quassant proceres a ve
 Quatuor has poenas spatio sensere dierum, Quo sine spe vitae tolerant discrimina rerum, Vulnera suscipiunt nec tamen ulla gerunt.
 
 
-[0994B] {#pl.198.0994b}
+[994B] {#pl.198.994b}
 Passibus occultis super alta cacumina tendunt, Unde Veronensi populo male facta rependunt, Plebsque supercilii montis ad ima redit.
 Nunc pede truncari, nunc funditus exoculari Rex jubet ingenuus, laqueo super alta levari; Talis honor reprobis debet ob ista dari.
 
@@ -3154,7 +3153,7 @@ Praesul Romanus tunc mortuus est Adrianus, Venit Alexander, cui restitit Octavia
 Schismate fervente Friderica potentia venit, Quae Mediolanum post multa potenter ademit, Quo satis absorpto, lis recidiva redit.
 
 
-[0994C] {#pl.198.0994c}
+[994C] {#pl.198.994c}
 Conspirant Ligures, profugus rex inde recessit, Omneque jus regis Lombarda superbia pressit, Ipsa sibi dominans tunc quasi Caesar erat.
 Rex rediit, Morianna luit, Cilenia clusa Praebuit introitum regi, pereunte Segusa, Et reliqui Ligures regia signa timent.
 
@@ -3164,7 +3163,7 @@ Burmia cum Tanaro palearum fecerat urbem, Quam subito veniens rex obsidione peru
 Caesar ab opposito mox obsidione relicta, Obviat his, plebs obstupuit, quae stans quasi victa, Pacta petit pacis, plena timore satis.
 
 
-[0994D] {#pl.198.0994d}
+[994D] {#pl.198.994d}
 Nudatos gladios nuda cervice gerentes, Caesaris ante pedes veniunt, veniam repetentes; Caesar amore Dei parcere sanxit eis.
 Regia mandata jurat gens pacificata; Ante dies octo pax decidit evacuata, Guerra velut fuerat stat recidiva rata.
 Urbs Mediolanum melius reparata resurgit, Fortior effecta Lombarda potentia turget, Utraque pars tumida fortis ad arma volat.
@@ -3174,21 +3173,21 @@ Annis ter senis tribulatis schisma recedit; Vincit Alexander tandem, cui Caesar 
 ### De rege Henrico sexto, filio domini Friderici imperatoris, octuagesimo nono ab Augusto.
 
 
-[0995A] {#pl.198.0995a}
+[995A] {#pl.198.995a}
 De rege Henrico sexto, filio domini Friderici imperatoris, octuagesimo nono ab Augusto.
 De domino rege Henrico, filio domini Friderici Augusti, adhuc adolescente, gesta non tenemus. Videmus autem ejus elegantissimam formam, laudabilem militiam, audaciam et largitatem, benevolentiam, pietatem, justitiam, et veritatem; atque omnes regias virtutes, quas ex aetate adolescentum possemus optare. Qui licet natura et litteratura super omnes coaetaneos, sapientia et sensuum subtilitate videatur pollere, nos quidem si plura nescimus, plura tamen temporum ratione conspeximus, plura etiam experti sumus, salva ejus majestate, cogitavimus, ut ei aliquas admonitiones in medium proponamus; per quas admonitiones ad laudabiles mores, et ad justitiam et judicium informetur, et ad regias virtutes, quibus sibi concessum gloriose et honeste regat imperium, versibus heroicis animetur.
 
 ### Item de rege Henrico sexto, adhuc adolescente, proponitur quaedam forma regnandi, qualiter imperium debeat laudabiliter gubernare.
 
 
-[0995B] {#pl.198.0995b}
+[995B] {#pl.198.995b}
 Item de rege Henrico sexto, adhuc adolescente, proponitur quaedam forma regnandi, qualiter imperium debeat laudabiliter gubernare.
 Henrico sexto sacra sunt diademata praesto. Tu pater, hoc festo, Friderice, monarchus adesto, O pater, o nate, regia metra patent.
 Regibus antiquis, Henrice monarche, cohaeres, Tu diadema feres, Romani culminis haeres, Romula signa geres, saecula nostra tenes.
 Imperii sidus, plaudunt tibi mensis et idus, Metra tibi fidus regalia dat Godefridus, Quae tibi saepe legas, ut bene regna regas.
 
 
-[0995C] {#pl.198.0995c}
+[995C] {#pl.198.995c}
 O juvenis juvenum flos mundi, gloria regum, Urbis et orbis honor, cui plaudunt tempora rerum, Suscipe consilium, quod mea metra ferunt.
 Sordibus implicitos pravosque cavebis amicos. Omnibus equus eris; sed castigabis iniquos. Prospice, quidquid agis, te tibi nosce magis.
 Lautius est tibi te solum constringere legem, Quam varios populos, aut magnos vincere reges. Haec si mente leges, rex, bene regna reges,
@@ -3196,7 +3195,7 @@ Si tua nolueris, neque publica vota vereri, Qua fore te regem poteris ratione fa
 Doctor Alexandri magni pravos sibi mores Finxit, et incessus inhonestos absque decore; Rex puer haec didicit: sed didicisse dolet.
 
 
-[0995D] {#pl.198.0995d}
+[995D] {#pl.198.995d}
 Vicit Alexander Darium, simul et Babylonem: Sed nequit impressum sibimet devincere morem: Quo semel imbuitur testa tenere solet.
 Tu puer explora, si te nota prava colorat, Prorsus et absque mora vitium removere labora, Namque vetus vitium nescit abire foras.
 Dum tibi cuncta licent, non quaeras cuncta licere, Nam quae saepe licent, poterunt tentata nocere; Res etenim licitae noxia saepe ferent.
@@ -3204,7 +3203,7 @@ Legum fraena tenens freno te fortiter arce, Plus aliis, minus ipse tibi pro temp
 Vita Pharaonis, scelerosaque gesta Neronis, Et transgressoris monstrant culpae Salomonis, Quae mala sint reprobis, quae bona nata bonis.
 
 
-[0996A] {#pl.198.0996a}
+[996A] {#pl.198.996a}
 Has tibi tam duras veterum propono figuras, Ut sacra Scriptura tibi sit doctrina futura: Hac poteris patrias arte fovere tuas.
 Judicis officio loca sacra decenter honora, Pace frui, punire malos, Henrice, labora, Si scelus exploras, pax erit absque mora.
 Ecclesias jubeas multa pietate foveri, Semper in adversis te subveniente tueri Ecclesiae precibus vult diadema geri.
@@ -3212,7 +3211,7 @@ Si cupias veri regis promissa mereri, Auxilio cleri studeas, Henrice, doceri, Ut
 Pauperis aut viduae dum cernis adesse querelas, Promptius exhibeas plena pietate medelas, Judicium miseri cum pietate geras.
 
 
-[0996B] {#pl.198.0996b}
+[996B] {#pl.198.996b}
 Prima poli, postrema fori sic jura coaequa, Ut jus praevaleat, quantum tua suppetit aetas, Omne malum reseca, noxia cuncta veta.
 Expedit interdum sancita remittere legum, Ne pereat feritate mala clementia regum; Nam puto saepe Deum vivere velle reum.
 Indulgere tuis tua sic dignetur honestas, Ut magis absolvat quam puniat alma potestas, Si miserando feris, rector amandus eris.
@@ -3220,14 +3219,14 @@ Judicio residens animum sic comprime judex, Ne scelerum vindex vultus sit pector
 Et qua sorte bonus causae sit utrinque patronus, Par quoque portet onus extraneus atque colonus, Et nihil arcanum polluat arte manum.
 
 
-[0996C] {#pl.198.0996c}
+[996C] {#pl.198.996c}
 Currant marte suo parili discrimine lites, Nec reprimant miseros sub majestate quirites, Lite cadant lites judicis arte sitae.
 Si varios testes cupiant producere partes, Ne dolus intersit, examine cuncta coarctes, Atque memor pueri tunc Danielis eris.
 Si superest charta, causam per scripta coarcta, Nec sceleri parcas, si falsa prodiit arca, Falso, fraude, dolo, non tibi plaudat homo
 Si scelus ulcisci ratio certissima possit, Rex age quod subito tua debeat ultio nosci; Ultio tarda fovet crimina, damna movet.
 
 
-[0996D] {#pl.198.0996d}
+[996D] {#pl.198.996d}
 Si mea vincla prius subito punita fuissent, Nulla Moguntini tibi captio damna dedisset: Crimina non fieri regia poena facit.
 
 ### Item ad regem Henricum admonitio.
@@ -3240,17 +3239,17 @@ Corpore mortalis, mortalia sic moderaris, Ut rex jure pari cum pauperibus moriar
 De nuptiis Henrici sexti.
 
 
-[0997A] {#pl.198.0997a}
+[997A] {#pl.198.997a}
 Anno ab Incarnatione Domini millesimo centesimo octuagesimo sexto, indictione sexta, sexto Kalendas Februarii, rex Henricus sextus cum regina Constantia, filia Rogerii regis Siciliae, nuptias gloriosas celebravit Mediolani apud Sanctum Ambrosium, anno aetatis suae vigesimo primo, anno autem regni sui decimo septimo.
 
 
-[0998A] {#pl.198.0998a}
+[998A] {#pl.198.998a}
 Partis decimae septimae finis.
 
 ### GODEFRIDI VITERBIENSIS PANTHEON.
 
 
-[0997] {#pl.198.0997}
+[997] {#pl.198.997}
 GODEFRIDI VITERBIENSIS PANTHEON.
 
 ### PARS DECIMA OCTAVA. DE ANGLIS ET SAXONIBUS.
@@ -3260,7 +3259,7 @@ PARS DECIMA OCTAVA. DE ANGLIS ET SAXONIBUS.
 De nonnullis Ecclesiae persecutoribus.
 
 
-[0997B] {#pl.198.0997b}
+[997B] {#pl.198.997b}
 Chronica quae perhibent regnasse Diocletianum, Cum regnasse sibi referunt tunc Maximianum, Climata Britaniae quem tenuisse canunt.
 Fecerat hunc apud hos regionis Roma patronum, Quem perhibent sat pacifice tenuisse colonum, Hunc patriae dominum semper habere volunt.
 Attamen in sanctos exarserat ille furore, Undeque Christicolas deleverat a regione, Omnia Catholica scripta cremare volens.
@@ -3269,7 +3268,7 @@ Attamen in sanctos exarserat ille furore, Undeque Christicolas deleverat a regio
 De Maximiani prole.
 
 
-[0997C] {#pl.198.0997c}
+[997C] {#pl.198.997c}
 Maximianus obit, scelerum scelerosus amator, Deserit et geminos propria de conjuge natos, Uter et Aurelius nomen habere datos.
 Mater habens pueros, procul a regione recedit, Pars ubi Britaniae sibi clam reverenter obedit, Conscia quod pueris terra paterna redit.
 Hostibus amotis tali moderamine totis, Securi vivunt pueri, procul inde remoti, Sed nova sors oritur perniciosa locis.
@@ -3280,7 +3279,7 @@ De Voltigerno Anglorum duce.
 Voltigernus dux Anglorum summus habetur, Carus apud proceres tota regione tenetur, Cujus ob auxilium regna tenet monachus.
 
 
-[0997D] {#pl.198.0997d}
+[997D] {#pl.198.997d}
 Ille docet, quod multa voce rex arma virorum, Ut valeat punire malos quoscunque suorum, Et sibi subjiciens stringat ubique solum.
 Charta vocat quos merce locat per regna Quirites Utque solet commota movet Britannia lites, Bella fovent gentes in regione sitae.
 
@@ -3291,7 +3290,7 @@ Miratur jam rex cur copia tanta veniret. Saxo refert, quia tota domi remanere ne
 Plena viris terra, jam pene carebat et herba, Haec tua nos terra cum sit ditissima servat, Tu tibi belligeros nos retineto viros.
 
 
-[0998B] {#pl.198.0998b}
+[998B] {#pl.198.998b}
 Turba sumus quam pellit humus sortita parentum, Sorte pari remanere lari vult turba potentum, Nos quoque sors misit regna tenere tibi.
 
 ### Saxones a Voltigerno duce humaniter recepti.
@@ -3299,7 +3298,7 @@ Saxones a Voltigerno duce humaniter recepti.
 Voltigernus ait: « Nova sint tibi gaudia regi, Cui fortuna truces sortis bonitate subegit, Sic modo tu tua, rex, regna quieta regis.
 
 
-[0998C] {#pl.198.0998c}
+[998C] {#pl.198.998c}
 Da tua Saxonibus fortissima castra foveri, Jura, potestates, sub Saxonis arce teneri, Saxonis officio dat tua bella geri.
 Cordis amicitia quam Voltigernus habebat, Insita Saxonibus sic Saxonis acta fovebat, Sic quoque Saxo duci corde fidelis erat.
 Saxo tenens patriam regis bonitate levatus Occulta feritate ducis subito variatur, Rex ducis ingenio perdidit ense caput.
@@ -3307,7 +3306,7 @@ Cum duce tunc equites ficto gemuere dolore, Ulciscique necem falso statuere colo
 Arce trucis statuere ducem consistere regem, Saxonica virtute sedens tenet omnia lege, Enseque Saxonico regnat in orbe suo.
 
 
-[0998D] {#pl.198.0998d}
+[998D] {#pl.198.998d}
 Hujus erat regis miles de semine natus, Dux Volgimerus, vulgi ratione vocatus, Militiae princeps clarus, ad arma potens.
 Ille dolet quod regna solet sua Saxo tenere, Nam fieri si Saxo perit, vult regius haeres, His et ob invidiam tunc gravis hostis erat.
 
@@ -3318,7 +3317,7 @@ Dum movet introrsus dux Volgimer arma seorsum Restitit his prorsus saliens Engis
 Volgimer et Saxo, sua dum certamina taxant, Utraque pars passa, Britannica praedia quassat, Vulneribusque datis mors fit utrinque satis.
 
 
-[0999A] {#pl.198.0999a}
+[999A] {#pl.198.999a}
 Volgimer ut regnum satagit vexare paternum, Saxonibusque locum cupit annihilare modernum, Saxo movet pacis dicta, favore patrum.
 Rex vocat iratum patria dulcedine natum, Et quasi pacatus sibi sponte reconciliatur, Talibus alloquiis rem moderatur ei.
 
@@ -3328,7 +3327,7 @@ Saxonicae gentis cur opprimis agmina, fili? Cum regni sit amica mei custosque cu
 Haec regni diadema mei, me teste, paravit, Hostiles probitate dies satis alleviavit, Quam male persequeris rem bene gessit, ait.
 
 
-[0999B] {#pl.198.0999b}
+[999B] {#pl.198.999b}
 Pacificos largire dies, depone furorem, Saxonibus tu redde tuum constanter amorem, Haec tibi proficuo me moriente foret.
 Cum regni sis, nate, mei spectabilis haeres, Saxonica probitate potes tua jura tenere, Hi tua jura ferent, et tua bella gerent.
 Volgimer acta patris non suscipit ordine pacis, Saxo quasi gratis juvenis fert bella minacis, Attamen iratis restitit ense satis.
@@ -3336,7 +3335,7 @@ Orsus et Engistus Saxo non sustinet istud, Undique per patriam contraria praelia
 Dum furit introrsus tellus Britannica prorsus, Transiit oceanum mare dux Engistus et Orsus, Et redit in patriam frater uterque suam.
 
 
-[0999C] {#pl.198.0999c}
+[999C] {#pl.198.999c}
 Angria Saxonicos dominos rediisse revelat, More Macedonico proponitur alta querela, Quam mala Volgimeri praelia Saxo ferat.
 Undique per patriam sonitu fervente querelae, Femina cum maribus sua nititur arma movere, Insula Britonum jam nova bella feret.
 Orsus et Engistus propriam duxere sororem, Quae specie formaque datur meruisse decorem, Regis ad accubitum digna Corinna foret.
@@ -3347,7 +3346,7 @@ Angria regina nomen tulit a regione, Femina Theutonica roseo suffulta colore, Cu
 Plena per aequoreos fertur ratis inclyta fluctus, Insula Britonica parcos videt undique luctus, Dum ratis arma gerit, subdita terra perit.
 
 
-[0999D] {#pl.198.0999d}
+[999D] {#pl.198.999d}
 Saxonicae gentis rex Voltigernus amator, Pacis utrinque dator, cupit esse reconciliator, Et petit alloquio bella silere dato.
 Bella silent, dum pacta vident, vexilla quiescunt, Colloquiis hinc inde datis fera corda tepescunt. Rex parat iratis foedera stricta satis.
 Pacis ab hac hora dum rex dare pacta laborat, Rixa scelus renovat, rixantur in ulteriora, Miles ad arma volat, pax perit absque mora.
@@ -4559,5 +4558,5 @@ Lucius papa, imperante Friderico, et filio ejus Henrico regnante, sedit annis tr
 Urbanus tertius, papa, sedit similiter imperante Friderico, et regnante filio ejus Henrico: sedet nunc feliciter. Amen.
 
 
-[198] {#pl.198.198}
+[198] {#pl.198.198.2}
 Sub Antonino Helagabalo Julius Africanus vixit. Hunc Antoninum alii de Marco praeter rem accepere Antonino. Aliis, ut nostro, Marcum legentibus, Marcus Crassus in mentem venit. Lege Hestiaeum e Josepho. Ordo hic confusus. F. per hyperbaton: sit latus ut nomen, etc. The following two texts appear in parallel in Migne

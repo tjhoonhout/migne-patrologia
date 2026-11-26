@@ -1,17 +1,17 @@
 ---
-id: pl.005.1745
-sigla: pl.5.preface
+id: pl.005.1745.la
+work: pl.005.1745
 title: "Preface"
-work: "Preface"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 5"
+authority-type: father
+edition: "PL 5"
 columns: "5–1322D"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1745.xml)"
 status: current
-anchors: "sigla.reference — {#pl.5.colN}"
+anchors: "migne-column — {#pl.5.colN}"
 ---
 
 # Preface
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.5.colN}"
 **Author**: Uncertain author  
 **Series**: PL 5  
 **Columns**: 5–1322D  
-
 [5] {#pl.5.5}
 Praefatio
 PRAEFATIO.

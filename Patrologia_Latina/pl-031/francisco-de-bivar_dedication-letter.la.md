@@ -1,17 +1,17 @@
 ---
-id: pl.031.3246
-sigla: pl.31.dedication-letter
+id: pl.031.3246.la
+work: pl.031.3246
 title: "Dedication Letter"
-work: "Dedication Letter"
 creator: "Francisco de Bivar"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 31"
+authority-type: father
+edition: "PL 31"
 columns: "31"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3246.xml)"
 status: current
-anchors: "sigla.reference — {#pl.31.colN}"
+anchors: "migne-column — {#pl.31.colN}"
 ---
 
 # Dedication Letter
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.31.colN}"
 **Author**: Francisco de Bivar  
 **Series**: PL 31  
 **Columns**: 31  
-
 [31] {#pl.31.31}
 Epistola dedicatoria
 EPISTOLA DEDICATORIA BIVARII EDITORIS.

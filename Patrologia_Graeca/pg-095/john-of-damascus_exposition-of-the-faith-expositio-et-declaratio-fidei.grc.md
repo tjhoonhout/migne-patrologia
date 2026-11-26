@@ -1,17 +1,17 @@
 ---
-id: pg.095.4071
-sigla: pg.95.exposition-of-the-faith-expositio-et-declaratio-fidei
+id: pg.095.4071.grc
+work: pg.095.4071
 title: "Exposition of the Faith (Expositio et Declaratio Fidei)"
-work: "Exposition of the Faith (Expositio et Declaratio Fidei)"
 creator: "John of Damascus"
 language: grc
 original-language: yes
-authority-type: patristic
-volume: "PG 95"
+authority-type: father
+edition: "PG 95"
 columns: "419–439"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Graeca (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pg/4071.xml)"
 status: current
-anchors: "sigla.reference — {#pg.95.colN}"
+anchors: "migne-column — {#pg.95.colN}"
 ---
 
 # Exposition of the Faith (Expositio et Declaratio Fidei)
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pg.95.colN}"
 **Author**: John of Damascus  
 **Series**: PG 95  
 **Columns**: 419–439  
-
 [419] {#pg.95.419}
 
 

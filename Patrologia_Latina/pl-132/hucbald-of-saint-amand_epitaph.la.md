@@ -1,17 +1,17 @@
 ---
-id: pl.132.5882
-sigla: pl.132.epitaph
+id: pl.132.5882.la
+work: pl.132.5882
 title: "Epitaph"
-work: "Epitaph"
 creator: "Hucbald of Saint-Amand"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 132"
+authority-type: father
+edition: "PL 132"
 columns: "132–1049B"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5882.xml)"
 status: current
-anchors: "sigla.reference — {#pl.132.colN}"
+anchors: "migne-column — {#pl.132.colN}"
 ---
 
 # Epitaph
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.132.colN}"
 **Author**: Hucbald of Saint-Amand  
 **Series**: PL 132  
 **Columns**: 132–1049B  
-
 [132] {#pl.132.132}
 Epitaphium
 HUCBALDI EPITAPHIUM DUPLEX.( Histoire littéraire de la France, tom. VI.)

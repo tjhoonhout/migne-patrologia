@@ -1,35 +1,34 @@
 ---
-id: pl.089.5193
-sigla: pl.89.short-preface
+id: pl.089.5193.la
+work: pl.089.5193
 title: "Short preface"
-work: "Short preface"
 creator: "Joannes Allen Gillesius"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 89"
-columns: "89–0682D"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 89"
+columns: "89–682D"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5193.xml)"
 status: current
-anchors: "sigla.reference — {#pl.89.colN}"
+anchors: "migne-column — {#pl.89.colN}"
 ---
 
 # Short preface
 
 **Author**: Joannes Allen Gillesius  
 **Series**: PL 89  
-**Columns**: 89–0682D  
-
+**Columns**: 89–682D  
 [89] {#pl.89.89}
 Praefatiuncula
 DOCTORIS J. A. GILES PRAEFATIUNCULA.
 Propter raritatem codicum Epistolarum sancti Bonifacii, fateor me imprimis de corrigendo textu omnino desperasse. Tandem librum unum, sequioris quidem aevi, qui in Bibliotheca Regia Parisiensi sub numero 3859 A servatur, nactus, ad corrigendum textum in sexaginta epistolis, quas iste codex continet, non omnino nihil profeci. Quaenam sint istae epistolae, lector, inspecta tabula quae sequitur, epistolarum, facile videbit. Notas Wurdtweinianas fere omnes retinuimus, necnon ea quae identidem adnotavit de vita et gestis sancti Bonifacii, inter epistolas inserta.
 
 
-[0681D] {#pl.89.0681d}
+[681D] {#pl.89.681d}
 Dedimus praeterea epistolam Cuthberti Abbatis, quam de obitu Bedae ad Cuthwinum direxit: id quidem, ut omnes epistolae, quae sub istius nomine Abbatis circumferuntur, in unum colligerentur. In omnibus illis aeque de gloriosissimo illo Beda agitur. Similiter quoque epistolae, a beato Aldhelmo sive ad Aldhelmum ab aliis scriptae, quas inter opera Aldhelmi [Oxonii, in-8o 1844] nuper edidimus, hic non apparent.
 
 
-[0682D] {#pl.89.0682d}
+[682D] {#pl.89.682d}
 S. BONIFACII EPISTOLARUM ORDO ALPHABETICUS. A. Ordinem hujus editionis designat. B. Ordinem editionis Würdtweia. C. Ordinem editionis Serrarii. D. Ordinem cod. MS. Paris.
 Quae epistolae sub lit. A asterisco sunt notatae, eas quia inter Opera Aldhelmi supra editae sunt, non necesse duximus hic repetere A. B. C. D. Acceptis tuae beat. pa. exe. lit. 118 128 99 -- Admonemus vos, ut ro. om. 96 107 62 -- Ad referendas grat. amp. et di. 30 30 38 49 Aestivi ig. tem. cur. quo im. * 149 65 -- Agnoscere cup. alm. tu. cle. 35 35 5 -- Aliae usq. ad asc. et us. ad col. 137 147 71 -- Almitatis tu. clem. int. obs. pre. 16 16 7 -- Almitatis tuae cle. int. obs. pre 61 71 10 27 Almitatis tuae cle. int. pre. fla. ut. 90 101 4 -- Almitatis ves. cl. int. obs. pre. ut. 40 40 15 35 Ante pauc. na. an. ven. Abb. no. 73 84 40 50 Aperto Scr. div. tes. dec. ve. es. 99 110 87 -- Apostolicum prae. est Osw. ut. 102 113 47 -- Audio de te, qu. it. vis. inc. hor. 141 152 61 -- Benedictus De. pa. Do. no. Je. Ch. 76 87 142 -- Benedictus. De. qui vu. om. ho. 70 80 53 -- Carissimam sor. rem. aet. just. 18 18 14 31 Caritas, qu. des. nes. nun. vet. 123 133 111 -- Caritatis tuae cop. fat. du. per. 33 33 101 58 Caritatis tu. mu. et li. sus. er. 52 54 8 22 Caritatis ves. cle. me. et int. pr. 89 100 24 -- Caritatis vest. clem. int. obs. 27 27 16 33 Catholica et san. pa. auc. ju. ut. 45 45 129 -- Celsitudinis ves. cle. mag. gr. ag. 80 91 104 -- Clementiam fra. ves. int. fla. pre. 87 98 23 -- Cognitum sci. sa. ves. qu. pie. et 98 109 96 -- Cognoscat ves. alm. de. bap. so. me * 156 57 -- Cognoscatis qual. Apos. vir in Ch. 11 11 32 19 Comperientes te, in Ch. dil., re. 5 5 -- -- Confitemur cor. Deo. et sa. an. 62 72 19 36 Confitemur, Do. Pa. qu. post. per 49 51 132 -- Consuetudo ap. hom. esse dign. 12 12 3 22 Creditae spec. so. per. Ev. qu. in 15 15 125 -- De caetero no. sit. pie. ves. qu. in. 125 136 113 -- Deprecor te ergo ut mi. min. 142 153 60 -- Desiderabilem mi. a te mis. Den. 24 24 126 -- Desiderabiles li. exc. ves. su. qu. 28 28 43 51 Diebus vi. tuae tan . . . . fra. am. 153 167 -- -- Dies mu. el. sunt, ex quo sol. prae. 120 130 103 -- Dignitatis tu. cl. obs. pr. ut hu. m. 47 47 29 -- Dilectionis ves. cl. int. imp. pre. 17 17 13 30 Direximus ita fr. no. nu. def. 134 144 108 -- Doctoris. gen. eg. et be. Pau. ap. 46 46 130 -- Dominationi ves. Do. mi. qu. lo. 131 141 107 -- Dom. coop. et ser. con . . . sa. 43 43 127 -- Domino coop. et ser. con. ad di. 51 53 131 et 133 -- Dominum omn. ret. et. rem. 19 19 28 42 Dominus Jes. Ch. fili. Dei ver. 7 7 120 -- Dona ac lib. dulc. Beat. ves. a vo. 38 48 85 55 Dum te praest. inq. fac. que Ro. * 164 41 -- Dum univ. fidel. devot. sin. Dei. 1 1 33 18 Egregie n. ad. be. ap. Pa. in eo qu. 64 74 139 7 Ex quo nos f. ves. sa. ab. ad. 152 166 51 -- Exigit man. nob. relig. prop. tui. 2 2 118 -- Fateor car. tu. qu. nun. fa. v. 146 153 55 -- Fateor ca. V. pos. Bri. tel. in. * 81 69 -- Fateor o be. ant. me du. 133 143 68 -- Fido gest. ger. mu. lar. tuae. 93 103 45 -- Fraternae dil. tu. spi. am. qu. 79 90 92 56 Fraternitatis am. ac. fi. que ant. 154 168 -- -- Fraternitatis ves. cl. in obs. pre. 36 36 6 -- Fraternitatis ves. pie. in obs. pre. 37 37 9 et 150 26 Gaudio mag. gan. in. Dom. add. 65 75 -- -- Gratanter qu. mu. tuae car. sus. 114 124 89 -- Gratias ago Deo Pa. Om. et Do. 68 78 136 -- Humilibus med. me. ap. illus. 4 4 1 20 Ideo omn. Do. gra. ref. ut om. 110 121 84 -- In colloq. nu. ven. fra. tuae co. 116 126 94 -- In D. nom. ac. li. fr. car. N. de 149 151 -- -- In nom. D. n. J. C. ego huic. 143 154 59 -- Inprimis ita. sc. te vol. o di. 29 29 76 -- Insinuatam nob. mag. fid. con. 8 8 119 -- Inter amoena pr. fra. odo. 84 95 147 14 Interdum en. et ju. me. ple. 135 145 73 -- Inter sua. qu. pe. du. aeni. sic. 83 94 146 13 Intimae car. ob. pre fl. ut m. 147 159 54 -- Jam fateor ti. car. qu. lic. te. 34 34 -- -- Lectis lit. a tua frat. trans. 13 13 -- 23 Legimus in li. act. Apo. Spi. Sa. 54 59 144 11 Libenter er. sus. fra. a te ad nos. 111 122 86 -- Libenter na. at. gr. ve. sal. mu. 148 160 52 -- Literae auc. tu. qu. cum. Div. pi. 108 119 82 -- Literae namq. pru. tu. et mu. 19 102a 39 -- Literas qu. hu. su. ma. 129 130 117 -- Literas qu. sa. me. Aq. 156 169 -- -- Magna nos hab. gra. lec. 25 25 122 -- Magno et rep. s. gau. 122 132 110 -- Mando tibi car. de pr. pu. 88 99 30 44 Memorem te es. fi. car. 41 41 22 39 Multo qui. gau. del. 115 125 93 -- Multum gra. ac. li. si. 117 127 95 -- Munusculum qu. mis. lib. acc. 113 -- -- -- Nam tem. Ser. ap. se. 94 105 97 -- Non incog. es. re. plu. 66 76 -- -- Non imm. tu. sag. in. 92 102b 46 -- Notum sit ca. ve. et 42 42 27 41 Notum sit ti. qu. ve. ad 139 150 64 -- Notum sit tibi, s. car. de il. con. 32 32 20 37 Notum sit alm. tuae auc. 3 3 35 45 Notum tuae sit sa. di. 23 23 31 46 Nuper quum essem in concil. * 163 44 -- Obsecramus. ae. tu. cle. 52 55 12 29 Obsecro et pr. qu. fi. 22 22 25 40 Obsecro et adj. pie. ves. 81 92 26 -- Omnium hu. vir. or. am. 128 138 114 -- Paternae pi. ves. sa. sub. pre. 75 86 141 9 Paternam sa. ves. cl. 39 39 11 28 Paterno am. dil. V. ob. ut eo ma. 69 79 17 34 Perlectis li. a tu. sa. 104 115 74 -- Piissimis au. ve. cle. que 132 142 115 -- Postquam a tua pr. et a con. cor. 106 117 78 -- Postquam dig. fu. V. liq. pat. ap. 155 169* -- -- Postquam me an. an. pr. tri. sub. 57 67 135 1 Praesens Lul. ven. pr. pat. sanc. 74 85 145 12 Primitus sub. pr. ac si 26 26 49 52 Probabilibus desid. ni. 10 10 124 -- Profitemur ig. ca. sin. 103 114 70 -- Propter hoc om. D. bo. 130 140 81 -- Puto en. cog. am. Sa. 151 165 34 -- Qualiter Dom. De nos. ecc. suae. 72 83 -- 9* Quamvis, mi fr. con. 14 14 67 -- Quare non trans. vest. qu. deb. 67 77 42 -- Quia ven. pat. tua 95 106 151 -- Quid e. fr. qu. ta. S. 145 157 56 -- Quod nos ta. am. ac. 127 137 116 -- Quomodo pe. m. qu. 144 155 58 -- Quoniam de. no. sa. 44 44 128 -- Quoniam se. su. con. quae rat. 77 88 -- 10 Quorundam ve. s. D. re. di. 150 162 48 -- Quum ad li. be. pr. 126 135 75 -- Quum nob. sa. fr. tu. 60 70 138 -- Referente no. rev. 48 50 137 6 Recitatis su. no. al. lit. 138 148 66 -- Rogabas me sor. car. ut adm. 20 20 21 38 Rogo te, o dil. fr. sic. op. 112 123 88 -- Rogo tu. cle. ut me. 21 21 36 -- Sacra Scr. adm. ne si. con. inc. 85 96 98 57 Sacris li. bea. Ap. Pr. Pe. et nos 71 82 140 -- Saepe sp. car. jun. qu. co. lon. in. 86 97 18 35 Sancta et re. in. can. auc. conf. ta. 101 112 100 -- Sanct. tu. rev. hum. obs. ut am. 121 131 109 -- Sanctitatis ve. cle. in. ac vis. ob. 78 89 91 17 Sapientibus et ins. deb. sum, fr. ca. 9 9 121 -- Scit pl. su. V. pru. qu. con. di. m. 100 111 80 -- Scripta bea. tu. si. cum mu. 97 108 90 -- Scriptum est en. in li. Sa. Be. ho. 63 73 105 59 Sollicitudinem nim. ger. pro spe. 6 6 123 -- Soror car. post. nos. ti. Ch. et. 31 31 2 21 Summis et Deo ama. api. acc. 58 68 148 15 Suscepta ves. al, sa. cu. con. mo. 109 120 83 -- Susceptis sanc. fr. tu. li. per Den. 50 52 142b -- Suscipientes sa. fr. tu. li. per pr. 55 60 143 10* Taedet an. me. vi. me pr. am. 140 151 63 -- Tempore nu. tra. ve. alm. lit. 107 118 79 -- Tibi testif. qu. jux mo. nos. pos. 124 134 112 -- Venerabilibus sa. pa. ve. syl. sus. 59 69 149 16 Venerandam san. ve. cl. int. obs. 82 93 106 -- Veniente ad nos fa. ve. vi. re. Ni.13614672-- Veracium ig. soc. in. al. am. me.10511677-- Vestris orat. me. que suff. ut.119129102-- Virgilius et Sed. re. vi. ap. Ba.5662134--

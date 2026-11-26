@@ -1,17 +1,17 @@
 ---
-id: pl.141.759
-sigla: pl.141.annals-of-saint-emmeram
+id: pl.141.759.la
+work: pl.141.759
 title: "Annals of Saint Emmeram"
-work: "Annals of Saint Emmeram"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 141"
+authority-type: father
+edition: "PL 141"
 columns: "141"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/759.xml)"
 status: current
-anchors: "sigla.reference — {#pl.141.colN}"
+anchors: "migne-column — {#pl.141.colN}"
 ---
 
 # Annals of Saint Emmeram
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.141.colN}"
 **Author**: Uncertain author  
 **Series**: PL 141  
 **Columns**: 141  
-
 [141] {#pl.141.141}
 Annales S. Emmerammi
 II. ANNALES SANCTI EMMERAMMI RATISPONENSIS.(Apud PERTZ, Monumenta Germaniae hist., Script. I, 91.)
@@ -37,5 +36,5 @@ ANNALES SANCTI EMMERAMMI RATISPONENSIS MAJORES.
 ANNI A NATIVITATE DOMINI. 772. Carolus in Saxonia conquesivit Eresburc et Irminsul, 748. Pippinus Grifonem de Baiowaria expulit, et Tasiloni ducatum dedit. 749. 750. Pippinus rex factus est. 751. 752. 753. Stephanus papa in Frantiam venit. 754. Bonifacius martyrizatur. 755. 756. 757. 758. 759. 760. 761. 762. 763. Hiemps magnus erat. 764. 765. 766. 767. 768. Pippinus rex obiit, et Carolus et Carolomannus reges facti sunt. 769. 770. 771. 788. Tassilo captus est, et Huni ad Furgali 7 note 786. Hartrat malum consilium fecit; et signum in vestimentis hominum. Arn episcopus 785. Pugna Baiowariorum cum Hrodperto ad Pauzana 784. Hiltigart regina et Arpeo et Tassilo Carentanus, Adrianus papa factus est. 773. 774. Carolus Papiam cepit. Sanctus Hrodpertus translatus est. 775. 776. 777. 778. 779. 780. 781. 782. 783. Huni ad Enisam venerunt, sed ibi nocuerunt nihil. episcopus obierunt, et Atto episcopus factus est. . Virgilius episcopus et Oportunus abbas obierunt. ordinatus est. 787. Domnus Carolus rex Romae fuit, et inde ad Leh; obsidem Tassilonis filium Theodonem tulit. et in Baiowaria; et Carolus primo in Baiowaria. 789. 790. 802. Cadaloc et Goterhammus seu ceteri multi interfecti fuerunt ad castellum Guntionis 792. Synodus contra Felice in Reganesburc; et malum consilium 791. Carolus primo in Huniam. contra Carolum. 793. Carolus per fossatum Alhmonem. 794. Synodus ad Franchonovadam. 795. 796. Adrianus papa obiit. Huni se reddiderunt. Leo papa factus est. 797. 798. Arn archiepiscopus factus est. 799. Leo papa martyrizatur. 800. Liutgardis regina obiit. 801. Carolus imperator factus est. . 813. Domnus Carolus imperator Hludowico filio 805. Leo papa ad Carisiaco noster domnus habuit. Cabuanus 804. Saxones ab ultra Albium 803. Carolus ad Salzburc monasterium fuit. expulsi. Athwinus obiit. venit ad domno Carolo, et Abraham cagonus baptizatus super Fiskaha. 806. Carolus regnum divisit inter filios suos in Theodonis villa. 807. 808. 809. 810. Pippinus obiit 8. Id. Iul. Magna mortalitas animalium fuit. 811. Carolus junior obiit, 2. Non. Decembr. 812. Bernhardus a domno Carolo rex factus est. suo coronam imperii imposuit. 814. Domnus Carolus imperator obiit 5 Kal Febr. etatis suae anno 71o, et domnus Hludowicus imperare coepit. 815. 816. Leo papa obiit. Stephanus papa factus est et in mense Octobr. in Remis civitate domnum Hludowicum ad imperatorem benedixit. 819. Pernhardus interiit. Hiltipaldus episcopus 818. Pernhardus rex carmalum 817. Pascualis papa factus est, et Baturicus episcopus . levavit. obiit et Odolfus comis. Liudwit carmulam levavit. 823. Hiemps magnus, similiter siccitas grandis et tamis valida 820. Hostis magna contra Hliudwitum. 821. Alia hoste. 822. Domnus Hludowicus ad Franconovadam, et Hludharius in Langobardiam. . ANNALES SANCTI EMMERAMMI RATISPONENSIS MINORES ANNO INCARNATIONIS DOMINI. 975. Ramuoldus a sancto Wolfkango ordinatur abbas 948. Heinricus dux 947. Berachtoldus dux 945. Occisio paganorum 907. Exercitus Baiowariorum occisus fuit 890. Sic cremata est Radisbona. Ambricho episcopus, Ethico abbas obierunt. Aspertus 814. Karulus imperator obiit 732. Gaubaldus ordinatur episcopus. 743. Karolus imperator natus est. 756. Sintpertus ordinatur episcopus. 792. Adalwinus ordinatur episcopus. . 817. Baturicus episcopus ordinatur. 844. Salzpurc cremata est. 845. Pattavia crematur. 848. Erchanfridus ordinatur episcopus. 858. Ambricho ordinatur episcopus. 862. Erchanfrid obiit. 865. Terrae motus fuit. ordinatur episcopus. 893. Asperht episcopus obiit. 894. Tuto ordinatur episcopus. 895 Zuendipalc dux obiit. 896. Terrae motus secundus fuit. 906. Radasbona igne cremata. . 933. Isangrim ordinatur episcopus. 942. Guntharius ordinatur episcopus, post 30 hebdomadas obiit. 944. Michael accepit ferulam. ad Weles. obiit. effectus est. Et Otto rex Radasponam venit . Et ingens thonitruum factum est. Occisio paganorum ad Norrun . 951. Perahtold filius Arnulphi expulsus est de Norica. 972. Sanctus Wolfkangus ordinatur episcopus. . 995. Gebehardus primus ordinatur episcopus. 1000. Wolframmus ordinatur abbas. 1006. Wolframmus injuste deponitur, et Richoldus substituitur. 1023. Gebehardus secundus ordinatur episcopus. 1024. Heinricus imperator obiit, Chuonradus successit. 1028. Richoldus caecitate percussus sancto Hartwico abbatiam reliquit. Is anno secundo sponte regimen monasterii deseruit, cui Burchard successit. 1036. Gebehardus tertius ordinatur episcopus. 1037. Burchard abbas apud Romam in pascali die defunctus est; cui successit Oudalricus. 1044. Beringerus ordinatur abbas. 1048. Reginwardus ordinatur abbas. 1052. Translatio sancti Wolfkangi episcopi, et dedicatio criptae ejus. 1060. Otto ordinatur episcopus. 1062. Conbustio coenobii sancti Emmerammi idibus Aprilis.
 
 
-[141] {#pl.141.141}
+[141] {#pl.141.141.2}
 Frisingensis; alias Arbo, Aribo; cf. Meichelbek Hist. Frising. I. 82. Frisingensis. Botzen. Salzburgensis. Lunaelacensis. Salzburgensis. I. e. in Friuli, Forojulio. Pippini. Num Günzburg in Alamannia? Num natale Domini? I. e. cabcanus, caganus, Theodorus nomine cf. ann. Einhardi ad h. a. Caganus, Theodori successor, supra in ann. Juvavensibus paganus. Fluvius in confinio Austriae et Ungariae. Ratisbonensis. I. e. tumultum, vox Slavica. Coloniensis et abbas Manseensis. Traditt. Manseenses apud Ekhart Franc. Orient. II. 155. Bajoariae post Geroldum rector. Meichelbck Hist. Frising. dipl. nro. 373. Numeri annorum 824-845 a prima manu eodemque atramento praenotati sunt; numeri sequentes usque ad 941 mum non longe post ab alia manu additi sunt, nulla praeterea apposita rerum gestarum memoria. [DOCEN.] legendum videtur gausbaldus vel gauzbaldus, quamvis et Andreas Ratisponensis gaubaldus scribat. Ratisponensis, uti et qui sequuntur episcopi. hic et in sequentibus nonnunquam Oefele Fin. et Finit scripsit; codicem habere existimo, quod obiit legendum esse constat. Notissimus Arnulfi cancellarius. Cf. ann. Alamannicos supra pag. 54. Ungarorum; cf. Reginonis continuatorem a. 944. Bajoariae, cf. Reginonis cont. a. 945. Bajoariae, cf. Reginonis cont. a. 945. Anno 954. Anno 955 ad Lechum. S. Emmerammi, ut etiam abbates sequentes; eo usque episcopi Ratisponenses simul abbatiae S. Emmerammi praefuerant.

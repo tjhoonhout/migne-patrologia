@@ -1,25 +1,24 @@
 ---
-id: pl.042.7794
-sigla: pl.42.letters
+id: pl.042.7794.la
+work: pl.042.7794
 title: "Letters"
-work: "Letters"
 creator: "Quodvultdeus"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 42"
-columns: "42–0019"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 42"
+columns: "42–19"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7794.xml)"
 status: current
-anchors: "sigla.reference — {#pl.42.colN}"
+anchors: "migne-column — {#pl.42.colN}"
 ---
 
 # Letters
 
 **Author**: Quodvultdeus  
 **Series**: PL 42  
-**Columns**: 42–0019  
-
+**Columns**: 42–19  
 [42] {#pl.42.42}
 Epistolae
 De eodem libro epistolae quatuor.
@@ -31,7 +30,7 @@ Domino merito venerabili, et vere beatissimo patri AUGUSTINO episcopo, QUODVULTD
 2. Nonnullos in clero hujusce etiam amplissimae civitatis esse imperitos, ex me ipso conjicio; et quantum universo illi ordini profuturum sit quod expeto, considerationi Sanctitatis tuae discutiendum offero. Privilegio namque cunctorum qui hoc de spiritualibus tuis laboribus promerentur, etiam me indignum consecuturum esse praesumo, domine merito venerabilis, et vere beatissime pater. Precor igitur Beatitudinem tuam, ut ex quo christiana religio haereditatis promissae nomen accepit, quae haereses fuerint, sint; quos errores intulerint, inferant; quid adversus catholicam Ecclesiam senserint, sentiant, de fide, de Trinitate, de Baptismo, de poenitentia, de homine Christo, de Deo Christo, de resurrectione, de Novo et Vetere Testamento, et omnia omnino, quibus a veritate dissentiunt: quae etiam Baptismum habeant, quaeve non habeant; et post quas baptizet, nec tamen rebaptizet Ecclesia, qualiter suscipiat venientes, et quid singulis lege, auctoritate, atque ratione respondeat, digneris exponere.
 
 
-[0017] {#pl.42.0017}
+[17] {#pl.42.17}
 3. Nec me tantae Beatitudo tua credat ineptiae, ut non inspiciam quantis et quam ingentibus voluminibus opus sit, ut possint ista dissolvi. Verum hoc ego fieri non expeto; id enim multipliciter factum esse non dubito: sed breviter, perstricte atque summatim, et opiniones rogo cujuslibet haeresis exponi, et quid contra teneat Ecclesia catholica, quantum instructioni satis est, subdi: ut volut quodam ex omnibus concepto commonitorio, si quis aliquam objectionem aut convictionem uberius, plenius ac planius nosse voluerit, ad opulenta et magnifica volumina transmittatur, quibus a diversis, et praecipue a Veneratione tua in hoc ipsum constat elaboratum. Sufficiet autem admonitio talis, ut puto, doctis et imperitis, otiosis et occupatis, et ad cujuslibet gradus ministerium Ecclesiae undecumque promotis; dum et ille qui multa legit, eadem breviter recordatur, et compendio ignarus instruitur, ut noverit quid teneat, quid evitet; quid aversetur ne faciat, quid ut faciat assequatur. Fortassis autem, si tamen quod arbitror verum est, etiam adversus calumniantium malignas mentes et dolosa labia opus hoc parvum inter caetera mirifica testimonio coronae tuae non deerit: ut quibus patet campus calumniandi profusior, validis et ex omni parte conclusis fidei limitibus coarctati, omnibusque veritatis telorum generibus circumacti, etiam uno multiformi jaculo repente prostrati, morticinos spiritus non audeant anhelare.
 4. Video quam onerosus existam meliora cogitanti, et disponenti majora sancto seni, et querelas corporis sustinenti. Sed per Christum Dominum rogo, qui te participem sapientiae suae sine invidia esse concessit, ut hanc gratiam dones indoctis Ecclesiae, qui te agnoscis sapientibus atque insipientibus debitorem (Rom. I, 14) , merito ac jure dicturus: Videte quoniam non mihi soli laboravi, sed omnibus exquirentibus veritatem (Eccli. XXIV, 47, et XXXIII, 18) . Potui adhuc offerre supplices et multiplices preces, et mecum imperitorum classes adsciscere: sed malui jam audire dictantem, quam occupare legentem.
 
@@ -48,7 +47,7 @@ Domino merito venerabili, ac beatissimo sacro patri AUGUSTINO episcopo, QUODVULT
 1. Unum quidem Reverentiae tuae commonitorium, quod per ecclesiasticum dignatus es destinare, suscepi. Nam quod prius directum esse Beatitudo tua significavit, per virum honorabilem Philocalum, necdum ad me pervenit. Verum quamvis conscius propriorum semper fuerim peccatorum, nunc tamen evidenter agnovi, adipiscendo illi quod exoravi muneri, meam toti Ecclesiae impedimento esse personam. Sed omnino confido, quoniam qui per Unici sui gratiam humani generis dignatus est delere facinora, nec mea in perniciem cunctorum praevalere permittet, potiusque ubi abundavit peccatum, gratiam faciet redundare (Rom. V, 20) , domine merito venerabilis, ac beatissime pater. Difficultatem operis, quod instruendis imperitissimis nobis per tuam beneficentiam praestari suppliciter exoravi, nec ipse ignorans ante praedixi; sed de divini fontis ubertate, quam tibi Dominus tribuit, veraci corde praesumpsi.
 
 
-[0019] {#pl.42.0019}
+[19] {#pl.42.19}
 2. Nam etsi Philastrius et Epiphanius venerandi episcopi tale aliquid scripsisse memorantur, quod procul dubio me inter caetera, imo sicut omnia, latet; non tamen arbitror eos hanc curam diligentiamque adhibuisse, ut singulis quibusque opinionibus contrarias etiam opiniones adjungerent, ritusque subjicerent; tum denique opus illud utriusque qualecumque sit non habet fortassis eam, quam desidero brevitatem. Frustra etiam homini, qui latina non didicit, graeca facundia delegatur; quia non ego tantummodo consilium, sed et auxilium postulavi. Quid autem Venerationem tuam de interpretum non solum difficultate, sed etiam obscuritate admoneam, cum ipse hoc magis ac plene dijudices? Accedit ad causam, quod nonnullae etiam post illorum obitum haereses emersisse doceantur, quarum nullam illi fecerint mentionem.
 3. Quamobrem ad peculiare patrocinium pietatis tuae confugio, et voce mea, sed universali desiderio, paratum ad misericordiam sacrosanctum pietatis pectus appello; sequestratis saporibus peregrinis, considerate textu prioris epistolae, panem Afrum, quem nostra provincia solet habere praecipuum, coelesti etiam manna conditum, sero pulsanti et famem patienti non deneges. Profecto enim nec ego pulsare cessabo, donec ipse concedas: ut quod non impetrat privilegium, ubi nullum est meritum, saltem indefessa importunitas mereatur.
 

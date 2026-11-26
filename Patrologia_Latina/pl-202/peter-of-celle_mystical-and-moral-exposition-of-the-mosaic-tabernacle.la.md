@@ -1,17 +1,17 @@
 ---
-id: pl.202.7504
-sigla: pl.202.mystical-and-moral-exposition-of-the-mosaic-tabernacle
+id: pl.202.7504.la
+work: pl.202.7504
 title: "Mystical and moral exposition of the Mosaic tabernacle"
-work: "Mystical and moral exposition of the Mosaic tabernacle"
 creator: "Peter of Celle"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 202"
+authority-type: father
+edition: "PL 202"
 columns: "202"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7504.xml)"
 status: current
-anchors: "sigla.reference — {#pl.202.colN}"
+anchors: "migne-column — {#pl.202.colN}"
 ---
 
 # Mystical and moral exposition of the Mosaic tabernacle
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.202.colN}"
 **Author**: Peter of Celle  
 **Series**: PL 202  
 **Columns**: 202  
-
 [202] {#pl.202.202}
 Mystica et moralis expositio Mosaici tabernaculi
 PETRI CELLENSIS ABBATIS MOSAICI TABERNACULI MYSTICA ET MORALIS EXPOSITIO.
@@ -316,5 +315,5 @@ Sequitur: Quatuor quoque circulos aureos praeparabis, et pones in quatuor anguli
 Quatuor quoque circulos habeat aureos, ut humiliter audiat doctores, fideliter et firmiter retineat sensum, et ingenium vehementer exerceat, nova de veteribus cum lucro excutiat. De primo Salomon: Audi, fili mi, praecepta patris tui, et ne dimittas legem matris tuae (Prov. VI, 20) . De secundo: Liga eam in corde tuo jugiter (ibid.) . De tertio, Psalmista: Meditatus sum nocte cum corde meo, et exercitabar et scopebam spiritum meum (Psal. LXXVI, 7) . De quarto, Dominus in Evangelio reprehendit servum pigrum: Quare, inquit, non dedisti pecuniam meam ad mensam, et ego veniens cum usuris utique exegissem illam? (Luc. XIX, 23.) Circuli isti aurei sint, ne saecularis doctrina te occupet, quae tanquam lutum aestimabitur in comparatione verae sapientiae. Quaecunque enim doctrina aut mores non componit, aut fidem non instituit, aut charitatem non accendit, vana est nec ut aurum ditat, sed ut lutum sordidat. Morales denique circuli sunt obedientia usque ad mortem, charitas usque ad sanguinem, castitas usque ad carnalium desideriorum mortificationem, humilitas usque ad extremam dejectionem. In circulo obedientiae revocamur, in circulo castitatis reformamur, in circulo humilitatis exaltamur. Non scindat circulum obedientiae inobedientia, non dividat circulum charitatis invidia, non contaminet circulum castitatis immunditia, non rumpat circulum humilitatis superbia. Aurei ergo sint circuli isti, ut pro vera non pro vana gloria obedias, diligas, castiges et humilies animam tuam. Hoc de circulis. De angulis vero memoriae satis arbitror fuisse dictum, ubi de angulis arcae tractavimus.
 
 
-[202] {#pl.202.202}
+[202] {#pl.202.202.2}
 Locus mendosus

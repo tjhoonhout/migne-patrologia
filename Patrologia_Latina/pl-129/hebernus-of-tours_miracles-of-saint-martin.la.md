@@ -1,17 +1,17 @@
 ---
-id: pl.129.5485
-sigla: pl.129.miracles-of-saint-martin
+id: pl.129.5485.la
+work: pl.129.5485
 title: "Miracles of Saint Martin"
-work: "Miracles of Saint Martin"
 creator: "Hebernus of Tours"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 129"
+authority-type: father
+edition: "PL 129"
 columns: "129–1051A"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5485.xml)"
 status: current
-anchors: "sigla.reference — {#pl.129.colN}"
+anchors: "migne-column — {#pl.129.colN}"
 ---
 
 # Miracles of Saint Martin
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.129.colN}"
 **Author**: Hebernus of Tours  
 **Series**: PL 129  
 **Columns**: 129–1051A  
-
 [129] {#pl.129.129}
 Miracula B. Martini
 ANNO DOMINI DCCCLV. HEBERNUS ARCHIEPISCOPUS TURONENSIS. MIRACULA B. MARTINI Post ejus reversionem sive corporis ipsius depositionem facta; edita ab HEBERNO, prius abbate Majoris Monasterii, post archiepiscopo Turonis civitatis. (Apud Baluz., Miscellanea sacra, tom. II, pag. 300.)

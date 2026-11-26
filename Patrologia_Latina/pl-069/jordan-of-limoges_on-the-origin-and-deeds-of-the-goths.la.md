@@ -1,17 +1,17 @@
 ---
-id: pl.069.6220
-sigla: pl.69.on-the-origin-and-deeds-of-the-goths
+id: pl.069.6220.la
+work: pl.069.6220
 title: "On the Origin and Deeds of the Goths"
-work: "On the Origin and Deeds of the Goths"
 creator: "Jordan of Limoges"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 69"
+authority-type: father
+edition: "PL 69"
 columns: "69"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6220.xml)"
 status: current
-anchors: "sigla.reference — {#pl.69.colN}"
+anchors: "migne-column — {#pl.69.colN}"
 ---
 
 # On the Origin and Deeds of the Goths
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.69.colN}"
 **Author**: Jordan of Limoges  
 **Series**: PL 69  
 **Columns**: 69  
-
 [69] {#pl.69.69}
 De origine et rebus gestis Gothorum
 JORNANDIS seu JORDANI EPISCOPI RAVENNATIS DE GETARUM SIVE GOTHORUM ORIGINE ET REBUS GESTIS, AD CASTALIUM
@@ -461,7 +460,7 @@ Postquam ergo firma pax Gothorum cum Romanis effecta est, videntes Gothi non sib
 ### CAPUT LIV. Suevorum reges Hunimundus et Alaricus cum Sarmatis et Sciris, Gepidis et Rugis in Ostrogothas, moventes, maxima clade afficiuntur.
 
 
-[1290D] {#pl.69.1290d}
+[1290D] {#pl.69.1290d.2}
 CAPUT LIV. Suevorum reges Hunimundus et Alaricus cum Sarmatis et Sciris, Gepidis et Rugis in Ostrogothas, moventes, maxima clade afficiuntur.
 
 
@@ -511,5 +510,5 @@ CAPUT LX. Belisarius a Justiniano imp. adversus Gothos cum exercitu mittitur. Si
 Quod dum Justinianus imperator Orientalis audisset, quasi susceptorum suorum mors ad suam injuriam redundaret, sic est commotus. Eodem namque tempore de Africa a Wandalis cum per fidelissimum suum Belisarium [ al., Betramum] patricium reportaret triumphum, nec mora, in ipso tempore madentibus adhuc armis cruore Wandalico, contra Gothos per cundem ducem movit procinctum. Qui dux prudentissimus haud secus arbitratur Getharum subigere populum, si prius nutricem eorum occupasset Siciliam; quod et factum est; Trinacriamque ingresso, mox Gothi, qui Syracusanum oppidum insidebant, videntes se nihil praevalere, cum suo duce Sinderich ultro se Belisario dediderunt. Cumque ergo Romanus ductor Siciliam pervasisset, Theodatus comperiens Evermor [ al., Evermundum] generum suum cum exercitu ad fretum quod inter Campaniam Siciliamque interjacet, et de Tyrrheni maris sinu vastissimus Hadriaticus aestus evolvitur, custodiendum dirigit. Ubi cum Evermor accessisset, ad Rhegium oppidum castra composuit. Nec mora, deterioratam causam cernens suorum, ad partes victoris cum paucis et fidelissimis famulis consciis movit, ultroque se Belisarii pedibus advolvens, Romani regni optat servire principibus. Quod Gothorum exercitus sentiens, suspectum Theodatum clamitat regno pellendum, et sibi ductorem suum Witigim, qui armiger ejus fuerat, in regem levandum; quod et factum est. Et mox in campis barbaricis Witigis in regnum levatus Romam ingreditur, praemissisque Ravennam fidelissimis sibi viris, Theodati necem demandat. Qui venientes, imperata sibi perficiunt, et occisum Theodatum regem [ al., occiso Theodahato rege], qui a rege missus adveniebat, ut adhuc in campis barbaricis erat, Witigim populis nuntiat. Inter haec Romanus exercitus emenso freto, Campaniam accedens, subversaque Neapoli, Romam ingreditur; unde ante paucos dies rex Witigis egressus, Ravennam profectus. Mathasuentam filiam Amalasuenthae, Theoderici quondam regis neptem, sibi in matrimonium sociarat. Cumque his novis nuptiis delectatus, aulam regiam fovet Ravennae, Roma egressus imperialis exercitus, munita utriusque Thusciae loca invadit. Quod cernens per nuntios Witigis, Cumunilam ducem Gothorum manu armis conferta mittit Perusiam. Ubi dum magnum comitem cum parvo exercitu residentem, obsessione longa evellere cupiunt; superveniente Romano exercitu, ipsi evulsi, et omnino exstincti sunt. Quod audiens Witigis, ut leo furibundus, omnem Gothorum exercitum congregat, Ravennaque egressus, Romanas arces obsidione longa fatigat. Sed frustrata ejus audacia, post 14 menses ab obsidione Romanae urbis aufugit, et se ad Ariminensem oppressionem praeparat. Unde pari tenore frustratus, fugatusque Ravennam se recepit; et obsessus, nec mora, ultro se ad partes dedit victoris, cum Mathasuentha jugali regiisque opibus. Et sic famosum regnum fortissimamque gentem, diuque regnantem, tandem deinde millesimo et trecentesimo anno victor gentium diversarum Justinianus imperator per fidelissimum consulem vicit Belisarium, et perductum Witigim Constantinopolim patricii honore donavit. Ubi plus biennio demoratus, imperatorisque in affectu convictus, rebus excessit humanis. Mathasuentam vero jugalem ejus fratri suo Germano patricio conjunxit imperator. De quibus posthumus patris Germani natus 425 est filius, item Germanus. In quo conjuncta Anitiorum gens cum Amala stirpe, spem adhuc utriusque generis, Domino praestante, promittit. Huc usque Getarum origo, ac Amalorum nobilitas, et virorum fortium facta, ac laudanda progenies laudabiliori principi cessit, et fortiori duci manus dedit: cujus fama nullis saeculis, nullis silebitur aetatibus. Sic victor ac triumphator Justinianus imperator et consul Belisarius, Wandalici, Africani, Geticique dicuntur. Haec qui legis, scito me veterum secutum scripta, ex eorum spatiosis pratis paucos flores collegisse, unde inquirenti pro captu ingenii mei coronam contexerem. Nec me quis in favorem gentis praedictae, quasi ex ipsa trahentem originem, aliqua addidisse credat, quam quae legi, aut comperi. Nec si tamen cuncta, quae de ipsis scribuntur aut referuntur, complexus sum: nec tantum ad eorum laudem quantum ejus laudem qui vicit exponens.
 
 
-[69] {#pl.69.69}
+[69] {#pl.69.69.2}
 Sic et Plinius eam vocat. Jacobus Ziegl. Scondaniam appellatam fuisse ait; Scondiae vero nomen mansisse, quod amoenitatem pulchritudinemque significat: quoniam nulli cedit beatae regioni. [B. VULCANIUS.] Al., In Cal. meatarumque concessisse nomina, etc., Forte legendum Memmatanum. Forte, pungunt. Sic Amm. Marcell. p. 432. [JUR.] B. Rhenanus in Castigat. ad Tacit. pag. 174, scritofennae. Locus corruptus; nec quid sibi velit vox intaphis scio, nisi forte ab Italico intopo, quod occursum illis significat: tametsi et hanc ipsam vocem Italos, ut et Hispanos topar a Gothis mutuatos existimarim.[B. VULC.] Bellagines Gothicum vocabulum esse nemo mihi persuaserit; sed ex Gothico corruptum. Id vero fuisse crediderim Wel-hagen brevitatis causa ita contractum a Wel-behagem, quod significat beneplacitum, ita ut bellagines, mea quidem sententia, nihil aliud sint quam placita principum. [B. VULCAN.] Semideos, interpretor heroas, quos et Hesiodusἡμιθέους sive hemideos vocat, sed heroas de quibus hic sermo, non in media aeris regione, ut Hesiodus, constituimus, ἀέρα ἑσσαμένους, ut ille ait; neque, ut Apuleius lib. de Deo Socratis, internuntios atque interpretes deorum facimus; sed primariae in gente Gothica nobilitatis ac dignitatis homines. Eadem fere ratione Galli vocant les pairs de France. Hispani, los grandes del reyno. Vide autem an ab hoc vocabulo anses dicta sit Ansa Teutonica, et civitates Ansiaticae foederatae, tametsi non ignoro alios aliam hujus vocis intepretationem sive etymologiam affere. B. VULC. Alias Aliorunas, quae et hodie vocantur Alrunae, Hisp., Bruxas. [B. VULC.] Al., Alpidzyros, Aiobridzuros, Itimaros, Tuncarcer et Bairchos. Hinc collige morem priscum. Olim enim turba et pompa funus praecedebat, ut liquet ex Am. Marcellino pag. 440. [JURET.] Leuga verbum Gallorum est, et mere Francicum, ut constat ex D. Hieronymo in Joclem, Paulo Diacono lib. XV, Amm. Marcell. lib. XV, pag. 68, et lib. XVI, pag. 91; ex legibus Bajomar, et Rutello lib. II Itiner.; ut enim Romani milliaribus, sic Galli leugis metiri soliti sunt. [JURET.] Forte legendum, aut in potestatem hostium, tantarum gentium dominus, etc. Strava Gothicum vocabulum quid significet, non immerito dubitetur. Commentator Statii, in locum illum Thebaid. 2: Hostiles super ipse it, ita enim legendum, non ut, victor acervos: Acervos, inquit, exuviarum moles. Exuviae enim hostium regibus exstruebantur mortuis sepultura. Quem ritum sepulturae hodie quoque barbari servare dicuntur, quem strabam dicunt sua lingua. Ego vero stravam vocabulum mere Gothicum straffam ab illis dictam fuisse contenderim; quod vocabulum supplicium et poenam significat, ut et hodie apud Germanos et Belgas, a verbo straffen, quod punire, sive poenam ab aliquo exigere significat. Verisimile itaque est, Hunnos Attilae non hostilium tantum exuviarum acervis ad tumulum congestis, sed captorum caede parentasse. Judicent docti an conjectura mea sit εὔστοχος.[B. VULCAN.] Hunnivar, id est Trajectum Hunnorum. [B. VULCAN.] Forte Sicariis, nisi idem utrumque Gothis significet.

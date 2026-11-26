@@ -1,17 +1,17 @@
 ---
-id: pl.078.8946
-sigla: pl.78.diary
+id: pl.078.8946.la
+work: pl.078.8946
 title: "Diary"
-work: "Diary"
 creator: "Paride de Grassi"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 78"
+authority-type: father
+edition: "PL 78"
 columns: "78–1406B"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/8946.xml)"
 status: current
-anchors: "sigla.reference — {#pl.78.colN}"
+anchors: "migne-column — {#pl.78.colN}"
 ---
 
 # Diary
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.78.colN}"
 **Author**: Paride de Grassi  
 **Series**: PL 78  
 **Columns**: 78–1406B  
-
 [78] {#pl.78.78}
 Diarius
 V. EX DIARIO PARIDIS DE GRASSIS. 587 Contra electum Corcyrensem, qui praedictum Augustini librum sub suo nomine vulgavit.

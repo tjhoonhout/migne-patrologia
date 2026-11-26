@@ -1,17 +1,17 @@
 ---
-id: pl.147.1951
-sigla: pl.147.paschal-table
+id: pl.147.1951.la
+work: pl.147.1951
 title: "Paschal Table"
-work: "Paschal Table"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 147"
+authority-type: father
+edition: "PL 147"
 columns: "147"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1951.xml)"
 status: current
-anchors: "sigla.reference — {#pl.147.colN}"
+anchors: "migne-column — {#pl.147.colN}"
 ---
 
 # Paschal Table
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.147.colN}"
 **Author**: Uncertain author  
 **Series**: PL 147  
 **Columns**: 147  
-
 [147] {#pl.147.147}
 Tabula paschalis
 TABULA PASCHALIS Anno Domini 1678. Ex cereo paschali cathedr. ecclesiae Rotomagensis.

@@ -1,17 +1,17 @@
 ---
-id: pl.189.8865
-sigla: pl.189.appendix-to-the-letters-of-wibald
+id: pl.189.8865.la
+work: pl.189.8865
 title: "Appendix to the letters of Wibald"
-work: "Appendix to the letters of Wibald"
 creator: "Wibald of Corvey"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 189"
+authority-type: father
+edition: "PL 189"
 columns: "189"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/8865.xml)"
 status: current
-anchors: "sigla.reference — {#pl.189.colN}"
+anchors: "migne-column — {#pl.189.colN}"
 ---
 
 # Appendix to the letters of Wibald
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.189.colN}"
 **Author**: Wibald of Corvey  
 **Series**: PL 189  
 **Columns**: 189  
-
 [189] {#pl.189.189}
 Appendix ad epistolas Wibaldi
 APPENDIX AD EPISTOLAS WIBALDI
@@ -562,5 +561,5 @@ THEODERICUS abbas, monasterii sanctorum martyrum Stephani atque Viti in Corbeia 
 Datum in abbatia nostra imperiali anno gratiae 1337, ipso die beatae Veronicae.
 
 
-[189] {#pl.189.189}
+[189] {#pl.189.189.2}
 Non multo post factus abbas Stabulensis, deinde Casiensis, tum Corbeiensis; quatuor imperatoribus, Henrico IV, Lothario II, Conrado II et Frederico I in deliciis fuit. S. Poppo vita excessit anno 1048; ac proinde instrumentum istud anno circiter 1130 datum est. Azo abbas fuit monasterii S. Urgidii Monte publico extra civitatem Leodium, ordinis canonicorum regularium S. Augustini, quod monasterium fundatorem primarium habuit Beringerum abbatem S. Laurentii, ut constat ex Wibaldi abbatis epistolis infra edendis. Et si secundus proprie hoc nomine imperator fuerit Lotharius, tertium nihilominus se nominat, quia tertius ex regibus Alemannis, Lotharii nomine usignitis, ipse ad imperium fuit assumptus, id quod in multis aliis chartis observatum deprehendimus; tametsi secundus Lotharius rex duntaxat, nunquam vero imperator exstitit. Similem chartam eadem continentem dederunt Fredericus, Leodiensis Ecclesiae praepositus, Reinzo decanus, et totum capitulum: quam proinde edere supervacaneum ducimus. Ordinis S. Benedicti in ipsa civitate Coloniensi. Ordinis item S. Benedicti extra civitatem ad alteram Rheni ripam. Ordinis S. Benedicti, quod monasterium duabus a Colonia horis distat. Ordinis Cisterciensis et plurium in Germania monasteriorum Patris. Hunc Wibaldi fratrem conjicio fuisse Conradi regis cancellarium, qui cum ipso ad Terrae sanctae expeditionem profectus est, ut vidimus in Wibaldi epistolis. Adalberoni hujus nominis II, filio comitis Gueldriae, qui ex primicerio Metensi anno 1136 electus est episcopus Leodiensis, praefuitque ad 1146. Hujus instrumenti mentionem fecit Reinhardus in opusculo de fundatione sui monasterii Reinehusensis a Libnitio edito tom. I Scriptorum rerum Brunswic p. 703. Dominus Conradus Romanorum rex secundus, inquit, monete percussuram, telonii usum, nundinarum institutionem, immunitatem monasterio meo contulit. Verumtamen in his plus detrimenti quam emolumenti accepi. Haec ille, e quibus conjicimus opusculum illud scriptum fuisse post annum 1144. Si scriptum supponatur anno 1146 vel sequenti, creatus fuit abbas Reinehusensis anno 1126 vel 1127, scripsit quippe regiminis sui anno vigesimo, uti ipse ibidem insinuat his verbis: Hildenesheimenses etiam fratres mei amicissimi donationem, quam Elika abbatissa contulit, revocare volentes, mihi decrepito et pauperi, ut aiunt, parcunt. Quod ego cum omni gratiarum actione libentissime suscipio, et obsequio meo id mereri studeo. Sed frustra nunc primum id nituntur, quia Reinehusensis Ecclesia hoc ante meum introitum viginti annis, et totidem ex tunc sine interruptione, justo titulo, et bona fide, quiete possedit. At vero cum esset decrepitus anno 1146, aetatis certe jam erat provectae anno 1126, idque ipse confirmat eodem in opusculo: Quia vero a primo tempore meae villicationis, inquit, senio et auxilio sum destitutus. Potuit itaque sub initium hujus saeculi e monasterio Helmwardisehusen. ubi religionem professus fuerat, si fides sit Hofamno, accersiri, ut scholas Stabulensium regeret, uti alibi diximus. Vide supra epistol. ipsius Reinhardi, col. 1135. Eresburg dedit Corbeiae Ludovicus Pius anno 826. Meppiam vero anno 834 ex Annal. Paderborn. lib. II. Rasta Saxonica designat certum viarum spatium. Duae autem leucae seu millaria tria rastam faciunt, ut habet Beda de numerorum divisione.

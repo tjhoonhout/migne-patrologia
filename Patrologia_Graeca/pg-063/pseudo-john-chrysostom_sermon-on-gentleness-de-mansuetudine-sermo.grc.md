@@ -1,17 +1,17 @@
 ---
-id: pg.063.3463
-sigla: pg.63.sermon-on-gentleness-de-mansuetudine-sermo
+id: pg.063.3463.grc
+work: pg.063.3463
 title: "Sermon on Gentleness (De mansuetudine sermo)"
-work: "Sermon on Gentleness (De mansuetudine sermo)"
 creator: "Pseudo-John Chrysostom"
 language: grc
 original-language: yes
-authority-type: patristic
-volume: "PG 63"
+authority-type: father
+edition: "PG 63"
 columns: "555–557"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Graeca (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pg/3463.xml)"
 status: current
-anchors: "sigla.reference — {#pg.63.colN}"
+anchors: "migne-column — {#pg.63.colN}"
 ---
 
 # Sermon on Gentleness (De mansuetudine sermo)
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pg.63.colN}"
 **Author**: Pseudo-John Chrysostom  
 **Series**: PG 63  
 **Columns**: 555–557  
-
 [555] {#pg.63.555}
 τητι κοσμοῦντες ἐφάνησαν, καὶ τοὺς ἄλλους ἀνθρώπους ἐπὶ ταύτην παρακαλοῦντες. Ἐπεὶ καὶ τὸν Στέφανον ἐν τοῖς ὑπὲρ τῆς εὐσεβείας κινδύνοις ὑπὲρ τῶν ἐχθρῶν ὁρῶντες εὐχόμενον, ὁμοίως ἐπί τε τῇ πραότητι καὶ τοῖς ἀγῶσι θαυμάζομεν. Ἐπειδὴ τοίνυν τοσούτους καὶ τοιούτους ἡγεμόνας ἐπιεικείας ἔχομεν, παρακαλέσωμεν ἑαυτοὺς καὶ ἀλλήλους τοῖς ἐκείνων ἴχνεσιν ἕπεσθαι, καὶ διὰ πραότητος τῷ Θεῷ λειτουργεῖν, ὡς ταύτην μᾶλλον ἀσμένως δεχομένῳ τὴν λειτουργίαν, ἢ τὰς ἄλλας ἁπάσας ἀρετάς. Καὶ γὰρ ὁ θειότατος Παῦλος ἀρετὴν ἀποστόλου δεῖξαι βουλόμενος, ἐκ τῆς ἡμερότητος μάλιστα βούλεται τὸν τοῦ Χριστοῦ διάκονον φαίνεσθαι· καίτοι πολλὰ εἶχεν εἰπεῖν, εἴ γε λέγειν ἐβούλετο τὰ κοσμοῦντα τὸν ἀπόστολον, δαιμόνων ἔλασιν, νεκρῶν ἀνάστασιν· ἀλλ' ὅμως πάντα ὑπερβὰς ἐκεῖνα, τὴν ἐν τοῖς ἤθεσιν ἐπιείκειαν ἄνω καὶ κάτω διεξέρχεται, ὅπως ἡμέρως προσενήνεκται τοῖς ἐχθροῖς διεξιών τε καὶ λέγων, ἵνα πείσῃ καὶ ἡμᾶς τοῖς οἰκείοις ἴχνεσιν ἕπεσθαι, καὶ χρηστοὺς εἶναι καὶ πράους. Δίκαιον οὖν τοῖς ἁγίοις ἐκείνοις ἀκολουθεῖν, κἀκείνους ποιεῖσθαι τοῦ βίου παράδειγμα, ἵνα πᾶσι τοῖς καλοῖς ἐκλάμποντες, τῶν ἐπηγγελμένων τύχωμεν ἀγαθῶν παρὰ τοῦ μεγάλου Θεοῦ καὶ Σωτῆρος ἡμῶν, δι' οὗ καὶ μεθ' οὗ τῷ Πατρὶ σὺν τῷ Πνεύματι ἁγίῳ πᾶσα δόξα, τιμὴ, καὶ κράτος εἰς τοὺς αἰῶνας τῶν αἰώνων. Ἀμήν.
 

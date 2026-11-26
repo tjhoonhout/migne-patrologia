@@ -1,17 +1,17 @@
 ---
-id: pl.166.5906
-sigla: pl.166.letters-and-diplomas
+id: pl.166.5906.la
+work: pl.166.5906
 title: "Letters and diplomas"
-work: "Letters and diplomas"
 creator: "Hugh of Grenoble"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 166"
+authority-type: father
+edition: "PL 166"
 columns: "166–1574A"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5906.xml)"
 status: current
-anchors: "sigla.reference — {#pl.166.colN}"
+anchors: "migne-column — {#pl.166.colN}"
 ---
 
 # Letters and diplomas
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.166.colN}"
 **Author**: Hugh of Grenoble  
 **Series**: PL 166  
 **Columns**: 166–1574A  
-
 [166] {#pl.166.166}
 Epistolae et diplomata
 SANCTI HUGONIS EPISTOLAE ET DIPLOMATA.

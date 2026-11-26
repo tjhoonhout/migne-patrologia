@@ -1,17 +1,17 @@
 ---
-id: pl.204.8443
-sigla: pl.204.rule
+id: pl.204.8443.la
+work: pl.204.8443
 title: "Rule"
-work: "Rule"
 creator: "Stephanus de Mureto"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 204"
+authority-type: father
+edition: "PL 204"
 columns: "204–1162C"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/8443.xml)"
 status: current
-anchors: "sigla.reference — {#pl.204.colN}"
+anchors: "migne-column — {#pl.204.colN}"
 ---
 
 # Rule
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.204.colN}"
 **Author**: Stephanus de Mureto  
 **Series**: PL 204  
 **Columns**: 204–1162C  
-
 [204] {#pl.204.204}
 Regula
 REGULA SANCTI STEPHANI CONFESSORIS AUCTORIS ET FUNDATORIS ORDINIS GRANDIMONTENSIS.(Divione, apud Petrum Palliot, typographum, regis bibliopolam et calcographum, sub signo Reginae Pacis, ante cameram rationum regiarum, 1645.)
@@ -536,7 +535,7 @@ Ut autem praedicta Regula perpetuis temporibus illibata consistat, ipsam prout a
 Datum Laterani V Kalend. Jul., pontificatus nostri anno II, anno Domini 1188 23 .
 
 
-[204] {#pl.204.204}
+[204] {#pl.204.204.2}
 Haec verba et caetera hujus religionis instituta sublata sunt ab Innocent. IV in conc. Lugdunensi. Ab hoc verbo, certum est reliqua hujus capituli sublata sunt ab Inn. IV. Totum hoc capitulum est sublatum ab Innoc. IV. Hoc sublatum est ab Inn. IV. Hoc totum sublatum est ab Inn. IV. Sed vos reliqua sublata sunt ab Inn. IV. Totum hoc capitulum sublatum est ab Inn. IV. Sed nobis fortasse. Reliqua hujus capituli sublata sunt ab Inn. IV. Inn. IV dicit consulimus. Totum sublatum est per Inn. IV. Totum sublatum est ab Inn. IV. Totum sublatum est ab Inn. IV. Totum hoc capitul. sublatum est ab Innocent. IV. Innoc. IV ponit, consulimus. Haec quae sequuntur sublata sunt per Innocent. IV. Hoc vocabulum vestra sublatum est per Innoc. IV. Ab hoc nec non usque ad ergo correxit Innoc. IV. Istud capitulum quatenus loquitur de cura conversorum sublatum est a Joan. II. Innoc. IV addidit exceptis omnino debilibus et aegrotis. Innoc. IV sustulit ab hoc verbo Verumtatamen usque ad Nullus aliquid. Hoc correctum fuit per Joannem XXII. Terras, etc. sunt sublata per Innoc. IV.
 
 

@@ -1,17 +1,17 @@
 ---
-id: pl.206.2543
-sigla: pl.206.letters-to-celestine-iii
+id: pl.206.2543.la
+work: pl.206.2543
 title: "Letters to Celestine III"
-work: "Letters to Celestine III"
 creator: "Various authors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 206"
+authority-type: father
+edition: "PL 206"
 columns: "206"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2543.xml)"
 status: current
-anchors: "sigla.reference — {#pl.206.colN}"
+anchors: "migne-column — {#pl.206.colN}"
 ---
 
 # Letters to Celestine III
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.206.colN}"
 **Author**: Various authors  
 **Series**: PL 206  
 **Columns**: 206  
-
 [206] {#pl.206.206}
 Epistolae ad Coelestinum III
 VARIORUM AD COELESTINUM III EPISTOLAE
@@ -146,5 +145,5 @@ Venerabili domino et Patri COELESTINO summo pontifici PHILIPPUS Belvacensis epis
 Supernae dignitatis favor felicitatem vestram et multiplices successus evexit in altum, ad memoriam reducens illud legale: Insontes invitat ad culpam, qui sontes praeterit impunitos. Universis Ecclesiis jam quasi notorium habetur, quam irreverenter, quamque inhumaniter in dominum suum regem Francorum rex Angliae jampridem insurrexerit, similis homini qui montem magnum fune circumligatum tentat dejicere. Afferens igitur secum ignem et gladium, subnixus etiam apostaticis Braibancenorum cohortibus, patriam nostram irruerat, circumquaque depopulando. Quod cum vidissem, illius legalis non immemor: Vim vi repellere licet, et illius: Pugna pro patria, militum et civium cuneis, et aciei procerum immistus, hostibus irruentibus obviam exivi. Sed humanis noverca fortuna consiliis, propositum rei sinistro mancipavit effectui. Captus quidem ibi sum, et vinculis gravibus et catenis addictus; nec ordinis dignitas, nec Dei reverentia, remedii aliquid vel mitigationis mihi contulerunt. Taliter ergo rex Angliae in christum Domini more lupino saevire non formidavit; nec vestris auribus incognitum existimamus. Quid ergo dissimulatis? Quis pater videret filium errare, et taceret? Quis virga filium non percuteret, ut gladium non incurreret? Desperat pater de filio, cum comminatione non corripit vel flagello. Luce quidem clarius clucescit quod rex Angliae, caeterique complices sui, qui violenter manus in nos injecerunt, dictae sententiae canonem inciderunt. Injurias nobis et molestias enormiter illatas vestrae paternitati lacrymabiliter insinuamus lacrymis nostris: et petitioni clementer condescendatis. Indignum est siquidem subjectorum petitionem ad vos directam, vacuam reverti et inanem, quae et humilitatem redolet, et rationis subnixa est praesidio. Nec immunis est a culpa, qui cum potest corrigere, dissimulat emendare; nec caret scrupulo societatis occultae, qui manifesto facinori desinit obviare. Licet igitur verba doloris toties multiplicaverim, Pater sancte, ne miremini. Nescit, imo nequit, pectoris claustro dolor assiduus sepeliri. Valeat paternitas vestra.
 
 
-[206] {#pl.206.206}
+[206] {#pl.206.206.2}
 Nimirum Lucius III, qui tantum annis 4, mensibus 2, et diebus 18 sedit; Urbanus III, qui anno I, mensibus 2, et diebus 25; Gregorius VIII, qui 2 tantum mensibus, et Clemens III, qui 3 annis, 2 mensibus, 10 dieb. pontificatum tenuerunt.

@@ -1,17 +1,17 @@
 ---
-id: pl.089.4702
-sigla: pl.89.historical-notice-on-ceolfrith-of-wearmouth
+id: pl.089.4702.la
+work: pl.089.4702
 title: "Historical notice on Ceolfrith of Wearmouth"
-work: "Historical notice on Ceolfrith of Wearmouth"
 creator: "Johann Albert Fabricius"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 89"
+authority-type: father
+edition: "PL 89"
 columns: "89"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4702.xml)"
 status: current
-anchors: "sigla.reference — {#pl.89.colN}"
+anchors: "migne-column — {#pl.89.colN}"
 ---
 
 # Historical notice on Ceolfrith of Wearmouth
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.89.colN}"
 **Author**: Johann Albert Fabricius  
 **Series**: PL 89  
 **Columns**: 89  
-
 [89] {#pl.89.89}
 Notitia historica
 NOTITIA HISTORICA IN CEOLFRIDUM.(Fabric., Biblioth. med. et infim. Lat.)

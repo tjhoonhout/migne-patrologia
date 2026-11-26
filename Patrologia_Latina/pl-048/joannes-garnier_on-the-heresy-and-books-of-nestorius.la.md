@@ -1,17 +1,17 @@
 ---
-id: pl.048.5044
-sigla: pl.48.on-the-heresy-and-books-of-nestorius
+id: pl.048.5044.la
+work: pl.048.5044
 title: "On the Heresy and Books of Nestorius"
-work: "On the Heresy and Books of Nestorius"
 creator: "Joannes Garnier"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 48"
+authority-type: father
+edition: "PL 48"
 columns: "48–1168A"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5044.xml)"
 status: current
-anchors: "sigla.reference — {#pl.48.colN}"
+anchors: "migne-column — {#pl.48.colN}"
 ---
 
 # On the Heresy and Books of Nestorius
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.48.colN}"
 **Author**: Joannes Garnier  
 **Series**: PL 48  
 **Columns**: 48–1168A  
-
 [48] {#pl.48.48}
 De haeresi et libris Nestorii
 DISSERTATIO PRIMA DE HAERESI ET LIBRIS NESTORII, Ad haec verba Marii Mercatoris: In eo igitur Paulo Samosateno (Nestorius) conjungitur, in quo habitatorem et habitaculum pro meritis separat, dividens quod unicuique eorum sit proprium, ex diversitate naturae, quod quidem illis ambobus cum Ebione et Photino et Galata Marcello commune est (Epist. de Discrim., n. 17) .

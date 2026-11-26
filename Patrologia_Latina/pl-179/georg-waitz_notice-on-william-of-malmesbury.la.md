@@ -1,17 +1,17 @@
 ---
-id: pl.179.8750
-sigla: pl.179.notice-on-william-of-malmesbury
+id: pl.179.8750.la
+work: pl.179.8750
 title: "Notice on William of Malmesbury"
-work: "Notice on William of Malmesbury"
 creator: "Georg Waitz"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 179"
+authority-type: father
+edition: "PL 179"
 columns: "179"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/8750.xml)"
 status: current
-anchors: "sigla.reference — {#pl.179.colN}"
+anchors: "migne-column — {#pl.179.colN}"
 ---
 
 # Notice on William of Malmesbury
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.179.colN}"
 **Author**: Georg Waitz  
 **Series**: PL 179  
 **Columns**: 179  
-
 [179] {#pl.179.179}
 Notitia
 NOTITIA.(Ex prooemio D. Georgii WAITZ, prof. publ. Gott., ad Excerpta ex Willelmi scriptis Malmesburiensis historicis, Monumenta Germaniae historica, Script. t. X, p. 449.)
@@ -28,9 +27,9 @@ Willelmus, inde a pueritiae annis litteris opera navata, non vulgarem scribendi 
 Tria exstant opera historica ab Willelmo conscripta, Gesta regum Anglorum, Gesta pontificum Anglorum, Historia novella; praeter quae ipse Chronicam affert libris tribus digestam, qua nunc caremus 2 . Quadragesimo aetatis anno nondum exacto, majorem horum partem Willelmus confecisse videtur 3 . Sed neque postea hac cura se abdicavit. Nam cum regum Anglorum Gesta inter annos 1119-1124 scripserit, Historiam novellam usque ad a. 1142 deduxit, eamque longius continuandam sibi proposuerat 4 . Quod quominus faceret, ipsum morte impeditum esse verisimile est. Praeterea de Willelmi vita nihil fere constat, qui annos in monasterio Malmesburiensi deguisse videtur, ubi primum librarii, postea praecentoris officium susceperat, abbatis dignitate sibi oblata sed non recepta. Verum etiam in aliis Angliae ecclesiis libros et notitias collegit, quibus in historia conscribenda uteretur; cum viris dignitate conspicuis non raro conversatus est, ex quorum ore quaecunque de rebus apud exteros gestis narraverunt in schedas retulit 5 ; et quamvis « volaticas famas » se sprevisse dicat, his nimis fisus esse videtur 6 .
 
 
-[0941] {#pl.179.0941}
+[941] {#pl.179.941}
 Cum Willelmus, historia suae gentis antiqua elegantius et ornatius descripta, rebus vero suo tempore gestis satis fideliter et candide narratis, magnam sibi laudem comparaverit, multis in eo tamen vituperabilis videbatur quod nimia crudelitate res miraculosas et fabulosas memoriae tradiderit. Et sane negari nequit multa apud Malmesburiensem legi quae a vera historia longe recedant, eaque maxime in illa libri parte qua aliena regna tetigit. His enim locis plerumque non scriptos libros aliave monumenta fide digna adhibuit, sed rumorem populi, monachorum aliorumque hominum narrationes secutus est, id fortasse studens ut his illecebris propositis clerici et laici ad libros legendos allicerentur. Quae opinio ipsum certe non fefellit. Nam posterioris temporis scriptoribus haec praecipue se commendarunt, a multis exscripta et latius propagata. Neque nobis prorsus displicebunt. Nam si verae historiae minus conferant, ad traditionem et vulgi narrationes medio aevo per gentes circumlatas cognoscendas faciunt.
 
 
-[179] {#pl.179.179}
+[179] {#pl.179.179.2}
 Gestorum libr. II, prol. Historiae novellae prologus Roberto, filii regis Heinrici et comiti Gloecestrensi, inscriptus: Pleraque gestorum praecellentis memoriae patris vestri stylo apponere non neglexi, et in quinto libro regalium actuum et in tribus libellis quibus Chronica dedi vocabulum. Nunc ea quae moderno tempore . . . acciderunt in Anglia ut mandentur posteris, desiderat animus vestrae serenitatis. Chronicon illud fortasse historiam annorum 1120-1128 exposuit. In illo enim anno Gesta regum desinunt, inde ab hoc Historia novella incipit. Hardy ex Willelmi commentariis in Lamentationes Jeremiae ineditis affert (Praef. p. I, n. 3) , hos quadragesimo aetatis anno scriptos esse ibique Willelmum se juventutis diebus in historia scribenda delectatum esse profiteri. Liber III his verbis finit: Sed haec in volumine sequenti Deo volente latius expedientur, quorum loco in aliis codicibus, nonnullis additis, haec ejusdem sententiae leguntur: Quae tamen latius persequi fert animus, si unquam dante Deo ab his qui interfuere veritatem accepero. Cf. quae infra leguntur c. 170: dicam quod a quodam loci nostri monacho, genere Aquitanico, aetate provecto, arte medico, in pueritia audire me memini; c. 263: seria relatione ejus audivi qui se illa ex ore Hugonis abbatis Cluniacensis audisse juraret; c. 290: Audivi virum veracissimum referentem, c. 293: dicam quod ibidem accidisse vir reverendus mihi narravit. Ita c. 167: non absurdum, inquit, erit, ut opinor, si litteris mandemus quae per omnium ora volitant. Cf. tamen c. 194: Occurrunt hoc loco quae de illo viro feruntur magna miracula--quibus ideo supersedeo, quia aestimationem lectoris supergredi nolo, et verba quibus in Gestorum fine c. 445 gloriatur: Ego enim veram legem secutus historiae, nihil unquam posui nisi quod a fidelibus relatoribus vel scriptoribus addidici.

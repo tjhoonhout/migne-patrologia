@@ -1,17 +1,17 @@
 ---
-id: pl.149.6613
-sigla: pl.149.authors-and-books-in-the-decree-of-anselm
+id: pl.149.6613.la
+work: pl.149.6613
 title: "Authors and books in the Decree of Anselm"
-work: "Authors and books in the Decree of Anselm"
 creator: "Angelo Mai"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 149"
+authority-type: father
+edition: "PL 149"
 columns: "149"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6613.xml)"
 status: current
-anchors: "sigla.reference — {#pl.149.colN}"
+anchors: "migne-column — {#pl.149.colN}"
 ---
 
 # Authors and books in the Decree of Anselm
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.149.colN}"
 **Author**: Angelo Mai  
 **Series**: PL 149  
 **Columns**: 149  
-
 [149] {#pl.149.149}
 Auctores et libri in Decreto Anselmi
 AUCTORES ET LIBRI Qui in Anselmi Decreto ejusque interdum additamentis laudantur, hi fere sunt:

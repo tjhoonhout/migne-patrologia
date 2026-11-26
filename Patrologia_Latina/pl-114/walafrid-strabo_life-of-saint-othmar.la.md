@@ -1,17 +1,17 @@
 ---
-id: pl.114.8839
-sigla: pl.114.life-of-saint-othmar
+id: pl.114.8839.la
+work: pl.114.8839
 title: "Life of Saint Othmar"
-work: "Life of Saint Othmar"
 creator: "Walafrid Strabo"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 114"
+authority-type: father
+edition: "PL 114"
 columns: "114"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/8839.xml)"
 status: current
-anchors: "sigla.reference — {#pl.114.colN}"
+anchors: "migne-column — {#pl.114.colN}"
 ---
 
 # Life of Saint Othmar
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.114.colN}"
 **Author**: Walafrid Strabo  
 **Series**: PL 114  
 **Columns**: 114  
-
 [114] {#pl.114.114}
 Vita S. Othmari
 VITA SANCTI OTHMARI ABBATIS SAN-GALLENSIS.
@@ -189,5 +188,5 @@ CAPUT XVII. Quae ostensio in eodem oratorio cuidam fratri manifestata sit.
 Paucis deinde diebus exactis, quidam frater dum nocturnas vigilias praeveniens idem oratorium orandi gratia quadam nocte fuisset ingressus, totoque affectu precibus insistens ad altare direxisset intentum, nescio quam a dextris altaris in angelicae claritatis nitore vidit stare personam, sacerdotali quidem habitu praefulgentem, facie autem ad orientem versa, gestu corporis intentissimae orationis specimen exhibentem: vestimenta vero ipsa tanti fuisse nitoris asseruit, ut humanae infirmitatis reverberarent obtutus. Cumque haec diu conspiceret, et utrum propius deberet accedere anxia mentis agitatione trutinaret, persona quae apparuerat se subtrahens, eum miraculo et stupore consternatum reliquit. Non est igitur incredibile eumdem venerabilem virum praesentiae suae visione declarare voluisse, digne circa translationem suam fraternae devotionis iteratam fuisse solertiam.
 
 
-[114] {#pl.114.114}
+[114] {#pl.114.114.2}
 Graece ἐργοδιώκτην, id est exactorem operis monitorem: qua voce usus est Hieronymus in Epitaphio Nepotiani. Raetia Curiensis, seu prima, cujus caput urbs Curia, Chur, ad Rhenum, comitatum Tirolensem complectitur: alia, secunda dicta, ab urbe Curia ad Danubium usque porrigitur, a Bajoaria Lico fluvio discreta. Imo ad Carolum Pippini regis patrem, ut patet tum ex ipso Walafrido in lib. de Mirac. sancti Galli, cap. 11, tum ex Hepidanno monacho in libro de casibus sancti Galli, et Hermanno Contracto in Chronico ubi Othmarus « anno 720 cellae sancti Galli primus Abbas constitutus, coenobialem inibi vitam instituisse, et quadraginta per annos nobiliter rexisse » dicitur. Porro Victor « consilio cujusdam ducis nomine Nebi persuasus ad praefatum principem Carolum cum eodem duce properavit, ipsique eamdem cellam proprietatis jure contradidit, et ut Othmarum presbyterum eidem loco praeficeret exoravit, » inquit Walafridus. Quanquam ex libro I Isonis de Miraculis sancti Othmari, cap. 5, discimus Othmarum per Victorem primo quidem ad Carolum, deinde, Carolo mortuo, ad Pippinum filium fuisse deductum, ut in concessi loci possessione confirmaretur. Id est cuculla, uti discimus ex epistola Theodemari, abbatis Casinensis, ad Carolum Magnum. Walafridus in libro de Miraculis S. Galli, cap. 11, auctor est Pippinum rogatu Carolomanni fratris multa S. Othmaro donaria concessisse, in his codicem Regulae S. Benedicti et campanum: et coenobii S. Galli praedia diplomate confirmasse. Litterae Scalcomanni cujusdam relatae apud Goldastum in tomo II Rerum Alamannicarum, ordine 45, datae leguntur « in anno primo Carlomanni regis sub Roadharto comite; » et aliae Winiberti, ordine 43, datae « die Dominico, VI Idus Octob., anno X, regnante domno Pippino rege Franc. sub Warino comite. » Itidemque aliae ordine 67. Warinus comes adhuc erat anno IV Caroli Magni, ex charta 29. Confer caput 15 Walafridi de Miraculis S. Galli ( supra ). Stumpfius Warinum Hegoviae, Ruadhardum Turgoviae comites facit; Goldastus in notis ad Ratperti caput 2, Camerae nuntios appellat, ex Ekkehardo de casib. S. Galli, cap. 1 ante medium. Nempe anno 745, testante Hepidanno his verbis: « Sidonius episcopus Constantiensis et abbas Augiae B. Othmarum de adulterio accusavit, mox missum in exsilium. » Potamum olim oppidum, teste Ekkehardo infra citando, palatio regio illustre (a quo Potamicus lacus nomen traxit, alias Acronius et Brigantinus dictus), destructum est ab anno 917, quo in loco postea ibi reaedificata arx Bodmen seu Podmen, quam hodie incolunt nobilissimi Bodmeni, uti Goldastus in Ekeehardi caput 1 adnotavit. Hinc non longe distat locus Stein, situs juxta emersum Rheni e lacu Veneto, ubi Othmarus diem supremum obiit. Apud Goldastum in tomo III Rerum Alamannicarum, pag. 54 et 55, legitur donatio Gautzperti facta Audomaro abbati Durgauginsi de monasterio S. Gallonis VI Kalend. Novemb., anno III regnante Pippino. Expletis non minus quadraginta annis regiminis sui, inquit Walafridus cap. 15 de Miraculis S. Galli; et quidem anno septimo regni Pippini, ex Ivone infra lib. I cap. 5, proinde anno Christi non 758, ut apud Hepidannum, non 760, ut apud Albertum Stadensem abbatem; sed anno 759, ut recte apud Hermannum Contractum legitur. Certe Joannem Othmari successorem, ex monacho Augiensi, coenobio S. Galli praefuisse anno 761, immo anno 760, patet tum ex charta 44 apud Goldastum, data die Dominico, V Nonas Maias regnante Pippino, id est anno 761; tum ex alia charta 59, data anno octavo Pippini regis, die 15 Januarii, in gratiam Joannis abbatis, quod convenit anno 760. Omittit hoc loco Walafridus interitum Sidonii Constantiensis episcopi, ob direptas res monasterii S. Galli, ex cap. 18 de Miraculis S. Galli repetendum. Id factum anno 769 recte statuit Hermannus Contractus. Nota morem antiquum asservandi sanctorum reliquias. Sic monachi Lindisfarnenses corpus sancti Cuthberti e terra levatum, « novaque in theca reconditum, supra pavimentum sanctuarii posuerunt, » inquit Beda in lib. IV Hist., cap. 30. Legendus idem auctor, lib. IV, cap. 3, ubi describit locum sepulcri S. Ceaddae episcopi, « tumba lignea in modum domunculae facta coopertum, habentem foramen in pariete, per quod solent hi qui causa devotionis adveniunt, manum mittere, » etc. Eadem fere de tumulo S. Venerandi episcopi scribit Gregorius Turonensis episcopus in lib. de Gloria conf., cap. 37, ibidemque cap. 44. Tranquillus episcopus sepulcrum super terram habuisse perhibetur. In hunc fere modum hactenus visuntur monumenta S. Bernardi et S. Malachiae apud Claramvallem. Corpus S. Othmari ad dextram partem altaris fuisse collocatum, tradit Iso monachus in lib. I Miraculorum, cap. 5, quod Beda etiam de SS. Aidani et Ceaddae reliquiis affirmat in Hist. lib. III, capp. 17 et 23. Nempe anno, non 729, ut Hepidanno videtur, sed insequente, ut colligitur ex consecuta translationis historia. Certe basilicae sancti Galli instaurationem anno 830 fuisse inchoatam docet Ratpertus cap. 6; et Iso monachus in lib. I de Mirac. S. Othmari, cap. 5 scribit hanc translationem factam fuisse « XVII Kalend. Maii, in die sancto Parasceves, » id est anno 830, quo Pascha in XV Kalend. Maii incidebat.

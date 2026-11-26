@@ -1,17 +1,17 @@
 ---
-id: pl.101.2602
-sigla: pl.101.sacred-prayers
+id: pl.101.2602.la
+work: pl.101.2602
 title: "Sacred Prayers"
-work: "Sacred Prayers"
 creator: "Various authors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 101"
+authority-type: father
+edition: "PL 101"
 columns: "101"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2602.xml)"
 status: current
-anchors: "sigla.reference — {#pl.101.colN}"
+anchors: "migne-column — {#pl.101.colN}"
 ---
 
 # Sacred Prayers
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.101.colN}"
 **Author**: Various authors  
 **Series**: PL 101  
 **Columns**: 101  
-
 [101] {#pl.101.101}
 Preces sacrae
 APPENDIX QUARTA. LITURGICA ET HISTORICA. LIBELLUS SACRARUM PRECUM Ex ms. Floriacensi annorum circiter 900, apud Marten., de antiquis Ecclesiae Ritibus.
@@ -525,5 +524,5 @@ Pars altera, an. 788-797, ex Ann. Juvavensibus. 782. In Carisiaco. 783. In Theud
 Manus saeculi IX ineuntis in cod. S. Germ. addit: 814. V Kal. Febr. obiit Carolus [Magnus 5 note 790. Ad Wormatiam. 791. Carolus in Pannonia. 792. Ad Ragenesburc. 793. Ad Franchonofurt. 794. Ad Aquis. 795. Ad Aquis. 796. Ad Aquis. 797. Ad Aquis. ] imperator.
 
 
-[101] {#pl.101.101}
+[101] {#pl.101.101.2}
 Locus mancus. Locus corruptus. Ex codice bibliothecae Regiae, n. 989, manu saeculi noni ineuntis scripto. Id est notae locorum quibus Carolus rex Pascha celebravit. Vox Magnus manu saeculi X ineuntis addita.

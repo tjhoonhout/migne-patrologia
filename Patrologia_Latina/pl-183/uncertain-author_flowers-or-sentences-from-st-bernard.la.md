@@ -1,17 +1,17 @@
 ---
-id: pl.183.1169
-sigla: pl.183.flowers-or-sentences-from-st-bernard
+id: pl.183.1169.la
+work: pl.183.1169
 title: "Flowers or Sentences from St. Bernard"
-work: "Flowers or Sentences from St. Bernard"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 183"
+authority-type: father
+edition: "PL 183"
 columns: "183–1204B"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1169.xml)"
 status: current
-anchors: "sigla.reference — {#pl.183.colN}"
+anchors: "migne-column — {#pl.183.colN}"
 ---
 
 # Flowers or Sentences from St. Bernard
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.183.colN}"
 **Author**: Uncertain author  
 **Series**: PL 183  
 **Columns**: 183–1204B  
-
 [183] {#pl.183.183}
 Flores seu sententiae ex S. Bernardo
 FLORES SEU SENTENTIAE EX S. BERNARDI OPERIBUS DEPROMPTAE.

@@ -1,17 +1,17 @@
 ---
-id: pl.047.7023
-sigla: pl.47.dissertation-on-the-nature-of-the-law-of-moses
+id: pl.047.7023.la
+work: pl.047.7023
 title: "Dissertation on the Nature of the Law of Moses"
-work: "Dissertation on the Nature of the Law of Moses"
 creator: "Charles Merlin"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 47"
+authority-type: father
+edition: "PL 47"
 columns: "47"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7023.xml)"
 status: current
-anchors: "sigla.reference — {#pl.47.colN}"
+anchors: "migne-column — {#pl.47.colN}"
 ---
 
 # Dissertation on the Nature of the Law of Moses
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.47.colN}"
 **Author**: Charles Merlin  
 **Series**: PL 47  
 **Columns**: 47  
-
 [47] {#pl.47.47}
 Dissertation sur la nature de la loi de Moise
 TRACTATUS TERTIUS. Dissertation SUR LA NATURE DE LA LOI DE MOISE.
@@ -54,7 +53,7 @@ Tout le fond et tout le corps de la doctrine de saint Paul sur la nature de l' a
 L' Apôtre se sert de deux raisons pour prouver que les Juifs n' ont point reçu la grâce de l' Evangile comme une récompense des oeuvres de la loi. La première est que la loi ne les a pas rendus meilleurs, puisqu' ils s' en sont tenus à l' honneur de l' avoir reçue, sans se mettre en peine de l' observer. C' est pourquoi il fait de justes reproches à ces prévaricateurs, en ces termes: Vous donc qui enseignez les autres, vous ne vous enseignez pas vous-mêmes? Vous qui prêchez qu' il ne faut pas dérober, vous dérobez, etc.? Qui ergo alium doces, te ipsum non doces? Qui praedicas non furandum, furaris, etc. (Rom. II, 21) ? Et ensuite: Vous qui faites gloire de la loi, vous déshonorez Dieu par la transgression de la loi? Car, comme il est écrit, le nom de Dieu est blasphémé à cause de vous parmi les gentils? Qui in lege gloriaris, per praevaricationem legis Deum inhonoras? Nomen enim Dei per vos blasphematur inter gentes, sicut scriptum est (Ibid., 23, 24; Isai., LII, 5; Ezech., XXXVI, 20) ?
 
 
-[1056A] {#pl.47.1056a}
+[1056A] {#pl.47.1056a.2}
 La seconde raison est que ni la justification, ni le bienfait de la foi et de l' Evangile de Jésus-Christ ne peut être le salaire des pratiques et des observances légales; et saint Paul le prouve par l' exemple d' Abraham, dont la justification ne fut pas le fruit des oeuvres de la loi, mais de la foi en Dieu, qui lui fut imputée à justice, avant que la circoncision lui fût donnée. Vous voyez que l' Apôtre, dans cette Epître, attaque surtout la première erreur des Juifs qui avaient reconnu Jésus-Christ pour le Messie. Dans celle qui est adressée aux Ephésiens, il annonce aux gentils la consolante vérité qu' il avait soutenue en leur faveur, savoir, qu' ils étaient appelés à l' Evangile et à l' espérance de la vie éternelle aussi bien que les Juifs.
 
 
@@ -954,5 +953,5 @@ Peut-on parler de l' Ancien Testament et de Dieu son auteur avec une irrévéren
 Car, comme dit fort bien Maxime de Tyr, présenter une chose infâme pour servir d' allégorie à une chose bonne et honnête, et donner en spectacle ce qui est nuisible pour faire entrevoir ce qui est utile, cela ne convient point à qui veut faire le bien, mais plutôt à qui veut faire le mal, parce que dans ce procédé l' utilité est obscure et cachée, le dommage est présent et assuré: Rem bonam et honestam sub re turpi subjicere, et quae utilia sunt per ea quae detrimentosa sunt ostentare, non est ejus qui prodesse velit (quippe utilitas est ibi latens et obscura), sed potius obesse cupientis: hoc enim est in promptu (Maxim. Tyrius, orat. 8, edit. Henr. Stephan., pag. 50, in Graec.) .
 
 
-[47] {#pl.47.47}
+[47] {#pl.47.47.2}
 Tertul., lib. II contra Marc., cap. 21, 22, 24, 25; S. Aug., lib. I contra Adim., cap. 22; contra adversar, legis et proph., cap. 20. S. Irenaeus, lib. III, cap. 7, n. 1; lib. IV, cap. 29, n. 21; S. Aug., lib. contra Faustum, c. 2. Epist. 157, olim 89, n. 2; epist. 190, olim 157, n. 7; serm. 26, olim 11, de Verbis Apost., cap. 8, n. 9; serm. 155, olim 6, de Verbis Apost., cap. 4, n. 4; serm. 156, olim 13, de Verbis Apost., cap. 2, n. 2; et tract. 3 in Joan., n. 2. Lib. de Perf. just., cap. 5, n. 11. In psalm. LXXXIII, n. 10; in psalm. CII, n. 15; in psal. CXVIII, serm. 27, n. 2. Lib de Spir. et litt., cap. 6, n. 9. Lib. II Oper. Imp., n. 219; lib. 6 Oper. imp., n. 15. Lib. 83 Quest., q. 66, n. 1. Lib. XIX contra Faustum, c. 7. Lib. II contra Advers. legis, etc., cap. 7. Lib. I de Actis cum Felice, cap. 11.

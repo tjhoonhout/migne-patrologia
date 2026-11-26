@@ -1,17 +1,17 @@
 ---
-id: pg.046.617
-sigla: pg.46.on-the-soul-de-anima
+id: pg.046.617.grc
+work: pg.046.617
 title: "On the Soul (De Anima)"
-work: "On the Soul (De Anima)"
 creator: "Gregory of Nyssa"
 language: grc
 original-language: yes
-authority-type: patristic
-volume: "PG 46"
+authority-type: father
+edition: "PG 46"
 columns: "235"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Graeca (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pg/617.xml)"
 status: current
-anchors: "sigla.reference — {#pg.46.colN}"
+anchors: "migne-column — {#pg.46.colN}"
 ---
 
 # On the Soul (De Anima)
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pg.46.colN}"
 **Author**: Gregory of Nyssa  
 **Series**: PG 46  
 **Columns**: 235  
-
 [235] {#pg.46.235}
 
 ### ΤΟΥ ΑΥΤΟΥ ΠΕΡΙ ΤΗΣ ΑΓΙΑΣ ΤΡΙΑΔΟΣ ΚΑΙ ΚΑΤΑ ΤΩΝ ΠΝΕΥΜΑΤΟΜΑΧΩΝ, ΟΤΙ ΘΕΟΣ ΤΟ ΠΝΕΥΜΑ ΤΟ ΑΓΙΟΝ, ΠΡΟΣ ΕΥΣΤΑΘΙΟΝ.

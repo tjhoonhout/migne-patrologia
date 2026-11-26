@@ -1,17 +1,17 @@
 ---
-id: pl.099.1324
-sigla: pl.99.index-of-all-chapters
+id: pl.099.1324.la
+work: pl.099.1324
 title: "Index of All Chapters"
-work: "Index of All Chapters"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 99"
+authority-type: father
+edition: "PL 99"
 columns: "99"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1324.xml)"
 status: current
-anchors: "sigla.reference — {#pl.99.colN}"
+anchors: "migne-column — {#pl.99.colN}"
 ---
 
 # Index of All Chapters
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.99.colN}"
 **Author**: Uncertain author  
 **Series**: PL 99  
 **Columns**: 99  
-
 [99] {#pl.99.99}
 Index omnium capitum
 INDEX OMNIUM CAPITUM COLLECTIONIS CODICIS HEROVALLIANI, Ex quo licet perspicere quaenam a nobis praetermissa sunt.

@@ -1,17 +1,17 @@
 ---
-id: pl.047.3421
-sigla: pl.47.variants-of-the-genuine-sermons-of-st-augustine
+id: pl.047.3421.la
+work: pl.047.3421
 title: "Variants of the genuine sermons of St. Augustine"
-work: "Variants of the genuine sermons of St. Augustine"
 creator: "Caillau, Armand Benjamin; Saint-Yves, Benjamino"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 47"
+authority-type: father
+edition: "PL 47"
 columns: "47"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3421.xml)"
 status: current
-anchors: "sigla.reference — {#pl.47.colN}"
+anchors: "migne-column — {#pl.47.colN}"
 ---
 
 # Variants of the genuine sermons of St. Augustine
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.47.colN}"
 **Author**: Caillau, Armand Benjamin; Saint-Yves, Benjamino  
 **Series**: PL 47  
 **Columns**: 47  
-
 [47] {#pl.47.47}
 Variantes sermonum genuinorum S. Augustini
 LECTIONES VARIANTES SERMONUM GENUINORUM SANCTI AUGUSTINI A BENEDICTINIS EDITORUM. COLLECTAE EX CODD. CASSINENSIBUS ET FLORENTINIS AB A. B. CAILLAU ET B. SAINT-YVES.
@@ -68,7 +67,7 @@ N. 9. Sine operibus legis. Latro qui, etc.
 CODEX.
 
 
-[1157A] {#pl.47.1157a}
+[1157A] {#pl.47.1157a.2}
 Cod. Potissima patris nostri Abrahae fides. Vide variant. Maurin.
 Id. Et est quidem ita mirabile. Vide ibid.
 Id. Quia de summa eum desperatione.
@@ -78,7 +77,7 @@ Id. Devotioni obtemperantis.
 Id. melius, ipse ergo mihi.
 
 
-[1157B] {#pl.47.1157b}
+[1157B] {#pl.47.1157b.2}
 Id. Exigit ut occidatur.
 Id. melius, jam enim in suscepto.
 Id. Quam Deus jubendo? Male, sed et male editi; evidens est legendum esse quia.
@@ -90,7 +89,7 @@ Id. Si faciamus.
 Id. ut in variant. Maurin., diverso opere, sed arte una.
 
 
-[1157C] {#pl.47.1157c}
+[1157C] {#pl.47.1157c.2}
 Id. Talis ergo viros.
 Id. Christus intelligatur: alia desunt. Vide var. Maurin.
 Id. Quidquid scriptum est de Abraham.
@@ -198,12 +197,12 @@ Ibid. In eleemosynis propter minuta peccata.
 Cod. IV. Sed quid ad me pertinet? fortem me faciet.
 
 
-[1158A] {#pl.47.1158a}
+[1158A] {#pl.47.1158a.2}
 Id. Hoc vitium late serpens plures occupavit.
 Id. Virum ad forum qui inventus est.
 
 
-[1158B] {#pl.47.1158b}
+[1158B] {#pl.47.1158b.2}
 Id. ut fere omnes codd., et nullam. Vide var. Maurin.
 Id. Creaturam aliquam, cum per ipsum.
 Id. Quia vero ipse unus Deus.
@@ -212,7 +211,7 @@ Id. Quod diximus, quia carnaliter.
 Id. Nam propterea septimum diem sanctificavit Deus, quando inter omnia opera sua ipsum tantummodo sanctificavit, in quo requievit. Non enim, etc.; et deinde requievit, nec legitur ab operibus suis.
 
 
-[1158C] {#pl.47.1158c}
+[1158C] {#pl.47.1158c.2}
 Id. Et sicut dicitur, Requievit.
 Id. habet solummodo: de septimo dictum est, Factum est mane. Cod. autem II, septimus iste dies non habet vesperam. Nam et in prima die dicitur, Factum est vespere; et in secundo, et in tertio, et in quarto, et in quinto, et in sexto die dicitur, Factum est vespere. Venitur ad septimum, ubi Deus sanctificavit requiem. Dicitur ibi, etc.
 Cod. IV, quidquid boni facimus, si tamen facimus.
@@ -221,7 +220,7 @@ Id. Pertinens ad dilectionem proximi.
 Id. Cantemus in psalterio decem chordarum, si volumus cantare canticum novum.
 
 
-[1159A] {#pl.47.1159a}
+[1159A] {#pl.47.1159a.2}
 Id. Et quisquis obtemperabat, timore poenae id agebat.
 Id. Amanti enim voluptas, timenti onus.
 Id. Nondum illum delectat castitas.
@@ -231,7 +230,7 @@ Id. Dicendo sibi.
 Id. solummodo habet: O si indulgeret Deus, et non mitteret in gehennam.
 
 
-[1159B] {#pl.47.1159b}
+[1159B] {#pl.47.1159b.2}
 Id. Id est Deus verbum Dei.
 Id. Sed aliter impressa est in nummo, aliter habetur in filio; caetera desunt, et quidem bene.
 Id. Te ut imiteris hortatur.
@@ -243,7 +242,7 @@ Id. Illa erubescit viros, tu non erubescis Christum.
 Id. Si quis voluptatus fuerit.
 
 
-[1159C] {#pl.47.1159c}
+[1159C] {#pl.47.1159c.2}
 Id. Et carus accipitur.
 Id. Victus libidine.
 Id. addit in amphitheatro. Vide var. Maurin.
@@ -255,7 +254,7 @@ Cod. II. Societate versaris. Nulla bestia subrepit in humanitatem; humana enim s
 Id. Quot bestias occidi et capita diximus? Cod. IV. Nam multae bestiae sunt sub his capitibus.
 
 
-[1159D] {#pl.47.1159d}
+[1159D] {#pl.47.1159d.2}
 Cod. IV. Adhuc uxorem non habeo.
 Cod. II. Quo cervum istum ligemus?
 Id. Per diffluentias libidinis, cui fit injuria nisi Deo. Attendis, etc.
@@ -263,7 +262,7 @@ Id. Meliorem habeas tu servum, quam te Deus. Meliorem si vis habere servum, quam
 Cod. IV. Non possunt non subrepere.
 
 
-[1160A] {#pl.47.1160a}
+[1160A] {#pl.47.1160a.2}
 Id. Bestiae multae minutae hominem occidunt.
 Id. Non sunt quidem bestiae majores.
 Id. Ex eo quod tibi abundat.
@@ -273,7 +272,7 @@ Id. addit, nec sic descendas de templo non justificatus.
 Id. Et nondum erat redemptus. Et quid dico, nondum erat redemptus? Nondum erat fusus, etc.
 
 
-[1160B] {#pl.47.1160b}
+[1160B] {#pl.47.1160b.2}
 Id. Et tu aliquid facis, sed quia illo nihil faciente, magnum aliquid te fecisse arbitraris; et quia sic gaudetur, etc. Cod. IV. Quid gaudetur ob quaedam, etc.
 Cod. IV. Servavit tibi pater tuus.
 Id. Filiis tuis patrimonium tuum. Vide var. Maurin.
@@ -281,7 +280,7 @@ Id. Illi debetur, ad quem perrexit; Christo debetur, quia ipse dixit, etc.
 Id. An non potest mitti in coelum? Potest prorsus, sicut dixit Dominus. Cod. II. An non potest mitti in coelum? Potest prorsus. Audi quia quod das, in coelum mittis, etc.
 
 
-[1160C] {#pl.47.1160c}
+[1160C] {#pl.47.1160c.2}
 Cod. IV. Non teneatur hic ubi potest perire, sed illuc mittatur, ubi sine periculo servetur.
 Cod. II. Praecessit. Partem illius Christo commenda. An idoneus, etc.
 Cod. IV. Ecce nunc jubet Christus.
@@ -315,12 +314,12 @@ Ibid. Ut faciant homines quidquid volunt, promissa venia, promissa impunitate, c
 Cod. XVI. In ejus gratia ministrabimus vobis.
 
 
-[1161A] {#pl.47.1161a}
+[1161A] {#pl.47.1161a.2}
 Cod. XXIII. Nam idem oravit quodam in psalmo.
 Codd. Pone, Domine, custodiam ori meo, et ostium circumstantiae labiis meis, vel continentiae circa labia mea.
 
 
-[1161B] {#pl.47.1161b}
+[1161B] {#pl.47.1161b.2}
 Cod. XVI. Si persuasum est, non excusetur.
 Sic et nostri codd., sed potius legendum videretur cum ipso Augustino Enar. in psalm. L, n. 14, Si advertit, animadvertit.
 Iid. Quoniam ante me est, non sit ante te.
@@ -330,7 +329,7 @@ Iid. Rursus recreatur anima in his verbis; liberata a desperationis malo, inveni
 Cod. XVI et XXIV. Quid dicimus? quia non quando se converterit, curat Deus poenitentiam, et dimittit Deus omnia peccata?
 
 
-[1161C] {#pl.47.1161c}
+[1161C] {#pl.47.1161c.2}
 Iid. Ut faciant homines quidquid volunt. Promissa venia, promissa impunitate, cum se converterint, laxant, etc.
 
 ### SERMO XXVI.
@@ -357,12 +356,12 @@ N. 5. Si potuit hoc facere intellectus meus de voce mea. Ecce enim, etc.
 Cod. Est lumen cordi nostro, cui dicimus: In lumine tuo videbimus lumen. Est sonus cordi nostro cui dicimus: Auditui, etc.
 
 
-[1161D] {#pl.47.1161d}
+[1161D] {#pl.47.1161d.2}
 Rom. Nusquam deest, non de aquis praeparatur nobis, nec de transmarinis, etc.
 Id. Totum divideretis vobis, quod posuissem, et quanto plures essetis, tanto minus haberetis.
 
 
-[1162A] {#pl.47.1162a}
+[1162A] {#pl.47.1162a.2}
 Id. Si potuit hoc facere intellectus meus de voce mea, non potuit verbum Dei de carne sua.
 Hic adjungimus quasdam alias variantes ex cod. Romano CST, quem citant edit. Gaume.
 N. 1. Ventribus. Jejuni sumus.
@@ -377,14 +376,14 @@ Ibid. Assumpto quasi sono ei impono intellectum.
 Cod. Rom. Ventribus jejunamus.
 
 
-[1162A] {#pl.47.1162a}
+[1162A] {#pl.47.1162a.3}
 Id. Esuriamus. Cum aliqua, etc.; reliqua desunt.
 Id. Et lux est, et vox est, et odor est.
 Id. A negotiatoribus apportatur.
 Id. Ecce enim sonum profero; sed cum protulero, jam non revoco; sed si volo audiri, etc.
 
 
-[1162B] {#pl.47.1162b}
+[1162B] {#pl.47.1162b.2}
 Id. Et assumo sonum, et quasi impono intellectum.
 
 ### SERMO XXX.
@@ -424,7 +423,7 @@ Ibid. Pauperem se ille cognovit.
 Cod. Compunctio cordis de scelere.
 
 
-[1162C] {#pl.47.1162c}
+[1162C] {#pl.47.1162c.2}
 Id. Sic humilis plus gaudeat, etc.
 Id. Non infletur, si extollatur.
 Id. In gremio Abrahae operabatur.
@@ -436,7 +435,7 @@ Id. Ubi sint veri divites. Vide ibid.
 Id. Non habeant thesaurum justitiae.
 
 
-[1162D] {#pl.47.1162d}
+[1162D] {#pl.47.1162d.2}
 Id. Quando illam exigunt reddi sibi.
 Id. Sed plus mente perpenditur. Vide var. Maurin.
 Id. Non est thesaurus intus solidatus et plenus.
@@ -446,7 +445,7 @@ Id. Ubi sit illo donante dives impletus.
 Id. Oculos suos. Homo peccator attendebat, etc.
 
 
-[1163A] {#pl.47.1163a}
+[1163A] {#pl.47.1163a.2}
 Id. Pauperem se ille cogitavit.
 
 ### SERMO XXXVII.
@@ -462,12 +461,12 @@ N. 29. Fecit, fecit digna est recipere.
 Cod. Mulieris hujus. Quantum enim pertinet ad doctrinam et eloquium unde fulget lapis pretiosus (doctrina enim Dominica fulget), lapis pretiosus erat Cyprianus.
 
 
-[1163A] {#pl.47.1163a}
+[1163A] {#pl.47.1163a.3}
 Id. Et tunc dedit escas domui in noctibus.
 Id. Ipsa sequitur. Audiamus; ita vivatis in illa et cum illa; audiamus quemadmodum. Vide var. Maur.
 
 
-[1163B] {#pl.47.1163b}
+[1163B] {#pl.47.1163b.2}
 Id. Fecit, digna est recipere.
 
 ### SERMO XLII.
@@ -522,13 +521,13 @@ Ibid. Sic ergo ista monuerim . . . qui peccaverint . . . diligamus, de corde nos
 Cod. VII. Cum enim hoc dixisset Dominus Jesus, Petrus subjecit.
 
 
-[1163D] {#pl.47.1163d}
+[1163D] {#pl.47.1163d.2}
 Cod. XVI. Omnis ejus familia et ipse venderentur.
 Codd., excepto cod. XVI. Non decem millia talenta.
 Codd. VII et XVI. Coepit suffocare eum, trahere, etc. Caeteri ut in editis.
 
 
-[1164A] {#pl.47.1164a}
+[1164A] {#pl.47.1164a.2}
 Iid. Omne debitum dimisi tibi.
 Iid. Ecce, fratres, res in aperto est; admonitio utilis est valde et salubris; obedientia debetur.
 Codd. Quisquis incipit a baptismo liber esse.
@@ -538,7 +537,7 @@ Cod. XVI et XXIII. A septenario tamen numero non recedunt.
 Iid. Illud undecim ducta septies (sic ).
 
 
-[1164B] {#pl.47.1164b}
+[1164B] {#pl.47.1164b.2}
 Cod. XXIV. Melius est enim cum clamas ore.
 Codd. Corripiamus verbis, si opus est, verberibus.
 Iid. Sic ergo ista monui . . . qui peccaverunt . . . diligamus de corde nostro, charitatem in eos non dimittamus.
@@ -570,13 +569,13 @@ Ibid. Vivus redditur. Potuit progredi.
 Cod. Quotidie resuscitatis gaudet.
 
 
-[1164C] {#pl.47.1164c}
+[1164C] {#pl.47.1164c.2}
 Id. Mors invisibilis alibi nec quaerebatur. Vide var. Maur.
 Id. Dicti sunt saepe dormientes, morientes visibiliter.
 Id. Nam nemo tam facile . . . quam Christus.
 
 
-[1164D] {#pl.47.1164d}
+[1164D] {#pl.47.1164d.2}
 Id. Tres enim mortuos.
 Id. Mirati sunt tantum quae facta sunt.
 Id. Esuriens poma quaerebat in arbore.
@@ -616,7 +615,7 @@ N. 8. Ego sano quemcumque baptizo.
 Cod. Malae utique famae.
 
 
-[1165A] {#pl.47.1165a}
+[1165A] {#pl.47.1165a.2}
 Id. Illum ad sanandum idoneum esse.
 Id. Fudit lacrymas, et lavit.
 Id. Hoc apud se cogitans dicebat.
@@ -625,7 +624,7 @@ Id. Concupiscentias suas carnales faciunt.
 Id. Quid ergo, inquis, facere debui?
 
 
-[1165B] {#pl.47.1165b}
+[1165B] {#pl.47.1165b.2}
 Id. Sed quia haec Dominus vera proposuit.
 Id. Noverat quod sanaretur.
 Id. Petra est refugium herinaceis
@@ -635,7 +634,7 @@ Id. Jam nunc quantum potuimus quaestionem profundam in tantilla temporis brevita
 Id. Illi autem noverant hominem peccata non posse dimittere.
 
 
-[1165C] {#pl.47.1165c}
+[1165C] {#pl.47.1165c.2}
 Id. Solvit quaestionem et motus ipsorum. Vide var. Maur.
 Id. Ergo sano quoscumque baptizo.
 
@@ -675,11 +674,11 @@ Ibid. Forte hoc non dicis. Unde non dicis? Vivere vis: plus vis vivere, quam Deu
 Cod. XXIII. Tollo illud: cavete ab omni avaritia. Vide var. Maur.
 
 
-[1166B] {#pl.47.1166b}
+[1166B] {#pl.47.1166b.2}
 Cod. XXIV. Numerata sunt: et ille qui tanta sustinuit dicit tibi: cave ab omni avaritia. Parum est ab avaritia pecuniae: cave ab avaritia vitae.
 
 
-[1166C] {#pl.47.1166c}
+[1166C] {#pl.47.1166c.2}
 Id. Nudus foris, intus vestitus. Nudus foris a pannis, et imputribilibus pannis intus vestitus; perfecte.
 Id. Quid si dicat, si contempseris.
 Id. Melius tu carnem meam. Vox occides, quae ab omnibus codd. abest, male addita est a Benedictinis. Vide var. Maur
@@ -729,7 +728,7 @@ N. 8. Veniant de sepibus haeretici, hic inveniunt pacem.
 Cod. Nescientes paraverunt. Sic enim constitutum fuerat, ut immolaretur Christus. Parata jam, etc.
 
 
-[1167B] {#pl.47.1167b}
+[1167B] {#pl.47.1167b.2}
 Id. Prophetae. Dixerunt apostoli: Venite ad coenam.
 Id. Cras enim moriemur. Talia in epulis suis dives ille superbus dicebat: Manducemus et bibamus, cras enim moriemur. Quis huc inde, etc.
 Id. Attende et vide quam candidum est. Audi, etc.
@@ -739,7 +738,7 @@ Id. Veniant de sepibus haeretici et schismatici; coge intrare; hic pacem inveniu
 ### SERMO CXIII.
 
 
-[1167C] {#pl.47.1167c}
+[1167C] {#pl.47.1167c.2}
 SERMO CXIII.
 Habetur in cod. Cass. II; folii indicatio deest in nostris chartis.
 Edit. n. 2. Et veniret tecum ad judicem hominem quemlibet.
@@ -823,17 +822,17 @@ Ibid. Ecce nascitur, ecce de femina procedit.
 Cod. Quam sint perversi et improperandi vitiosi.
 
 
-[1170C] {#pl.47.1170c}
+[1170C] {#pl.47.1170c.2}
 Id. Sperandarum substantia.
 Id. Nisi ex illo quem non vides.
 
 
-[1170D] {#pl.47.1170d}
+[1170D] {#pl.47.1170d.2}
 Id. Interiorem habitatorem oculorum.
 Id. Nam quando aliunde nimis cogitas.
 
 
-[1171A] {#pl.47.1171a}
+[1171A] {#pl.47.1171a.2}
 Id. Intende facturam, et quaere factorem.
 Id. Quae facta sunt, intellecta conspiciuntur.
 Id. Sed assiduitate viluerunt.
@@ -844,7 +843,7 @@ Id. Qui aquam viderunt vinum factam, viderunt et obstupuerunt.
 Id. Unde est ipse qui miratur? videat unde processit?
 
 
-[1171B] {#pl.47.1171b}
+[1171B] {#pl.47.1171b.2}
 Id. Venit ille ad istum locum, cui dictum est: Mirifica, etc.
 Id. Aequum potest esse quod ille non vult.
 Id. Hominem, qui non erat in luce.
@@ -901,7 +900,7 @@ Ibid. Timere non debuit. Videbat enim, etc.
 Codd. Omnium apostolorum, fratres charissimi, meministis.
 
 
-[1172A] {#pl.47.1172a}
+[1172A] {#pl.47.1172a.2}
 Iid. Dictum est autem, quoniam, etc.
 Iid. Modo quid interrogat eum Dominus?
 Cod. CXLIII. Dicit ei.
@@ -915,7 +914,7 @@ Iid. Timere non debuit, quia videbat, etc.
 ### SERMO CLIV.
 
 
-[1172B] {#pl.47.1172b}
+[1172B] {#pl.47.1172b.2}
 SERMO CLIV.
 Legitur in cod. Cassin. II, fol. 160, ubi n. 7, pro his verbis, quia nondum erant in perfectione, habetur, quia nondum erant securi, nondum erant in perfectione.
 
@@ -949,14 +948,14 @@ Ibid. Deposita tunica veteri, peccatis pannosa.
 Codd. Secundum. Vasis electionis confessionem atque doctrinam, quoniam fides misericordiae Dei donum est, lectionibus, canticis, etc.
 
 
-[1172C] {#pl.47.1172c}
+[1172C] {#pl.47.1172c.2}
 Iid. Non sic gloriatus est Abraham; ex fide gloriatus est.
 Iid. Misericordiam consecutus sum, ut fidelis essem. O confessio!
 Cod. Mugell. Spectemus, fratres, magnum spectaculum.
 Codd. Erat infidelis; parum est infidelis. Erat, etc.
 
 
-[1172D] {#pl.47.1172d}
+[1172D] {#pl.47.1172d.2}
 Iid. Orare fide non potestis, nisi fidem habeatis.
 Iid. Quomodo praedicabunt, nisi mittantur.
 Iid. Et addere bona quae non habemus. Vide var. Maur.
@@ -967,7 +966,7 @@ Cod. Fesul. Deposita tunica veteris peccati pannosa.
 ### SERMO CLXXVIII.
 
 
-[1173A] {#pl.47.1173a}
+[1173A] {#pl.47.1173a.2}
 SERMO CLXXVIII.
 Hic sermo reperitur in cod. Cass. XI, fol. 11, et a n. 7 in duobus Florentinis, nemque Bibl. Mugell. cod. XI, fol. 31, et in Bibl. Fesulan. cod. XI, fol. 229 b. Pulcherrimus hic sermo ita scribitur in codicibus Florentinis, ut in eo citetur ipsemet Augustinus, cui tamen certe tribuendus est; unde concludi potest aliquando sermonem posse legitime auctori tribui, licet ipse auctor citetur in opere; hoc autem aliquando fieri potuit amanuensis incuria aut ignorantia.
 Edit. n. 2. Ubi poneret consulebat, non de cujusquam vicini agris.
@@ -1041,24 +1040,24 @@ Ibid. Fena consumit.
 Cod. Cass. Ubi poneret cogitabat, nulli violentiam facere, non de, etc.
 
 
-[1173A] {#pl.47.1173a}
+[1173A] {#pl.47.1173a.3}
 Id. Quod relicturus es? Praecedant ergo magis quo secuturus es. Ecce increpatus est.
 
 
-[1173B] {#pl.47.1173b}
+[1173B] {#pl.47.1173b.2}
 Id. Numquid enim Deus stultis daturus est regnum coelorum? Probant hoc illae quinque virgines quae extra januam leguntur exclusae. Quibus autem, etc.
 Cod. Cass. Conjicere hoc videmur: considerare autem attentius debemus, ut hoc apertius videre possimus.
 Id. Quod immisericors erat, non quia aliena rapuit, sed quia de propriis erogare noluit. Numquid enim, etc.
 Id. Cogitas spoliare haereticum vel Judaeum, et non vestire Christianum.
 
 
-[1173C] {#pl.47.1173c}
+[1173C] {#pl.47.1173c.2}
 Codd. Florent. In Scripturis divinis legimus, fratres charissimi, quod beatus sit qui post aurum, etc.
 Iid. Et non fecit. Fratres, interrogemus conscientias nostras, et videamus si ita cupiditatem contemnimus, ut istius beatitudinis participes esse possimus. Forte aliquis intra se cogitat et dicit: Nec furtum nec violentiam facio, nec rapinam exerceo, nec res alienas aliquando negavi. Forte ideo non negasti, quia tibi nemo commendare voluit, aut si commendavit, sub testibus commendavit. Dic mihi, si reddidisti, etc.
 Iid. Mortuo eo qui commendavit.
 
 
-[1173D] {#pl.47.1173d}
+[1173D] {#pl.47.1173d.2}
 Iid. Quia post aurum non abisti; qui, etc.
 Iid. Aut si forte alienum saccalum.
 Iid. Verbum Dei libenter audis.
@@ -1068,14 +1067,14 @@ Iid. Quam priori populo dedit.
 Iid. Nondum Christus erat mortuus, ut quicumque rem cujuscumque invenerit, tanquam alienam cito restituat, quia sine dubio et ipse si perdidisset, hoc sibi de alio fieri voluisset, secundum illud quod scriptum est: Omnia quaecumque vultis ut faciant vobis homines, et vos illis facite similiter. Si quisquam.
 
 
-[1174A] {#pl.47.1174a}
+[1174A] {#pl.47.1174a.2}
 Iid. Debet reddere.
 Cod. Fesul. Quomodo Dei dona sunt? Cod. Mugell. Quoniam, ut in edit.
 Iid. Dicam quid fecerit homo quidam pauperrimus, eo tempore quo sanctus Ambrosius Mediolani erat episcopus, ubi tunc praesens erat etiam Augustinus nondum episcopus; tam pauper ille ut proscholasticus. Additio scribentis. Cod. Fesul. habet proscalus; melior vox proscholus, ut in edit.
 Iid. Sed plane verus et perfectus Christianus. Sed melior fuit ille qui ad velum stabat, quam qui in cathedra sedebat. Pauper ergo iste invenit sacculum ducentorum solidorum: memor tamen divinae legis proposuit, etc.
 
 
-[1174B] {#pl.47.1174b}
+[1174B] {#pl.47.1174b.2}
 Iid. Et ne forte quaereret alienum, non suum, quaesivit. Sic legendum, quamvis codd. habeant sed pro non.
 Iid. Saltem rogavit ut vel quinque acciperet.
 Cod. Mugell. Ille stomachatus.
@@ -1083,17 +1082,17 @@ Cod. Florent. Quod offerebatur accepit, et continuo, etc.
 Iid. Considerate, fratres, tam gloriosum exeplum, et tam mirabile factum. Egi aliquid in cordibus vestris, si verbum Dei requievit in animis vestris. Facite hoc, fratres mei. Nolite putare vos damnum pati, si quod a vobis inventum fuerit reddideritis. Credite quia magnum lucrum est, si feceritis quod suggero. Forte aliquis veniens in domo tua perdidit solidos. Terra, etc.
 
 
-[1174C] {#pl.47.1174c}
+[1174C] {#pl.47.1174c.2}
 Iid. Posuit ille, oblitus est, vel cecidit ab illo; invenisti, qui in lege audisti inventionem esse reddendam. Qui invenisti, qui cum audires verbum Dei laudasti, redde quod invenisti. Si autem non reddideris quod invenisti, quando laudasti, testimonium contra te dixisti. Estote, etc. Sic ambo codd., excepto quod cod. Fesul. habet, quis invenisti pro qui invenisti, et cod. Mugell., non reddes pro non reddideris.
 
 
-[1174D] {#pl.47.1174d}
+[1174D] {#pl.47.1174d.2}
 Iid. Nam si invenisti et non reddidisti, rapuisti.
 Iid. Quantum potuisti, fecisti; quia plus non invenisti, ideo plus non rapuisti.
 Iid. Qui alienum negat. si posset, et tolleret. Vide var. Maur.
 
 
-[1175A] {#pl.47.1175a}
+[1175A] {#pl.47.1175a.2}
 Cod. Mugell. Timor te cohibet.
 Iid. Sed malum metuis. Et latro, etc.
 Iid. Sed desideres videre Deum.
@@ -1101,12 +1100,12 @@ Iid. Quid dictum est? dilectissimi.
 Iid. Si amas videre Deum tuum, in hac peregrinatione illum toto amore suspira, illum desidera. Ecce (addunt codd. male, fac quo) te probare vult Deus tuus, ut appareat pro quibus rebus diligas eum, utrum pro seipso, an pro rebus terrenis, quas tibi praestitit, et dicat tibi, Fac quod vis, etc.
 
 
-[1175B] {#pl.47.1175b}
+[1175B] {#pl.47.1175b.2}
 Iid. hic multa habent quae non leguntur in edit.; sic: Gratis amasti. Hoc ideo diximus, fratres, quia sunt homines ita negligentes et tepidi, et, quod pejus est, etiam infideles, qui dicunt: Utinam hic mihi Deus in hoc saeculo omnia bona tribuat! Non ad me pertinet quid in futuro de me fieri velit. O infelix anima! Etiamsi te Deus mittat in poenam, et tantummodo faciem suam te videre non permittat, numquid non melius fuerat te non fuisse natum? Cum vero fieri non possit, ut qui faciem ejus non meruerit videre, ignem aeternum evadere possit, quare sic amas praesentis saeculi voluptatem, ut non expavescas aeterni ignis ardorem.
 Iid. Advocate prece humilitatis, dolore poenitentiae. Sic Lovan., et quidem bene. Vide var. Maur.
 
 
-[1175C] {#pl.47.1175c}
+[1175C] {#pl.47.1175c.2}
 Iid. Hanc scintillam boni amoris, de qua Dominus dixit: Ignem veni mittere in terram, et quid volo, nisi ut ardeat, flate in vobis.
 Iid. Ligna consumet.
 
@@ -1138,11 +1137,11 @@ Ibid. Et virginitas perseveret.
 Cod. Qui per eum tanta accepimus dona. Sed humilitas ejus nostra sublimitas est, et crux ejus nostra victoria est, illius patibulum noster triumphus est, illius mors nostra vita est. Propter hoc, etc.
 
 
-[1176B] {#pl.47.1176b}
+[1176B] {#pl.47.1176b.2}
 Id. Exhibere Christo. Timeo autem ne sicut serpens Evam fefellit astutia sua, corrumpantur mentes vestrae a simplicitate et castitate quae est in Christo. Ecclesia ergo, etc.
 
 
-[1176C] {#pl.47.1176c}
+[1176C] {#pl.47.1176c.2}
 Id. Si alterum habere velitis.
 Id. Et virginitas perseveret in Christo Jesu Domino nostro.
 
@@ -1200,14 +1199,14 @@ N. 3. Tractavimus de sacramento orationis dominicae, quomodo petant; et de sacra
 Cod. In illis nova vita. Vera et perfecta lectio.
 
 
-[1178C] {#pl.47.1178c}
+[1178C] {#pl.47.1178c.2}
 Id. Noli peccare, baptizatus es.
 Id. Tractavimus de sacramento orationis dominicae, quem, et quomodo, et quales debeant invocare, tractavimus de sacramento fontis et baptismi.
 
 ### SERMO CCXXX.
 
 
-[1178D] {#pl.47.1178d}
+[1178D] {#pl.47.1178d.2}
 SERMO CCXXX.
 Legitur in cod. Florent., Bibl. Fesul., cod. XX, fol. 122 b.
 Edit. N. unic. Ita illo adjuvante faciamus.
@@ -1222,14 +1221,14 @@ Ibid. Et habebitis lucem veritatis, quae nunquam occasum faciet.
 Cod. Ita illo juvante facimus.
 
 
-[1178D] {#pl.47.1178d}
+[1178D] {#pl.47.1178d.3}
 Id. Non tamen sine causa de aliquo die praecipue.
 Id. Ne feceritis in desideriis.
 Id. Hoc si facitis, toto corde cantate.
 Id. Si vultis esse dies quam feci.
 
 
-[1179A] {#pl.47.1179a}
+[1179A] {#pl.47.1179a.2}
 Id. Et habete lucem veritatis, quae nunquam occasum faciat. Vid. var. Maur.
 
 ### SERMO CCXXXV.
@@ -1247,13 +1246,13 @@ N. 5. Fit numerus decem et septem. Si computes, etc.
 Cod. Capiuntur ergo pisces magni. Quot? centum, etc.
 
 
-[1179A] {#pl.47.1179a}
+[1179A] {#pl.47.1179a.3}
 Id. Fit numerus decem et septem. Jam iste numerus quid est decem et septem? Si computes, etc.
 
 ### SERMO CCLXV.
 
 
-[1179B] {#pl.47.1179b}
+[1179B] {#pl.47.1179b.2}
 SERMO CCLXV.
 Legitur in cod. Cass. VII, fol. 254.
 Edit. N. 2. Alii non credentes irriserunt. Non enim omnium est fides.
@@ -1266,7 +1265,7 @@ Ibid. Colligere, non dividere. Quia habeo, etc.
 Cod. Alii videntes irriserunt. Non enim de tali facto quod ascendit in coelum omnium est fides.
 
 
-[1179B] {#pl.47.1179b}
+[1179B] {#pl.47.1179b.3}
 Id. Ut ab hac charitate proximi proficiamus ad ejus charitatem qui in coelis est, de coelo misit Spiritum sanctum.
 Id. Congregat nos ipsa charitate plena gallina illa propter pullos infirmata.
 Id. Colligere, non dividere. Qui enim extra colligit, dividit, et qui mecum, inquit, non colligit, spargit. Colligere, non dividere; quia habeo, etc.
@@ -1274,7 +1273,7 @@ Id. Colligere, non dividere. Qui enim extra colligit, dividit, et qui mecum, inq
 ### SERMO CCLXVI.
 
 
-[1179C] {#pl.47.1179c}
+[1179C] {#pl.47.1179c.2}
 SERMO CCLXVI.
 Legitur in cod. Cassin. VII, fol. 254.
 Edit. N. 4. Crediderunt multi in Samaria, credentes baptizati sunt. Ut autem audierunt apostoli, miserunt ad eos Petrum et Joannem, ut baptizatis manus imponerent, et eis manus imponendo, impetrarent Spiritum sanctum invocantes. Simon admiratus, etc.
@@ -1292,7 +1291,7 @@ N. 7. Posset enim a calumnaintibus vel non intelligentibus dici Petro: Male feci
 Cod. Crediderunt multi in Samaria, credentes baptizati sunt. Ut autem manus imponeret Philippus, et eis manus imponendo, impetraret Spiritum Sanctum, plus erat ad diaconi ministerium. Proinde consequens erat ut fides Samariae ab apostolis nuntiaretur. Nuntiata est; venerunt, et baptizatis manus imposuerunt; benedictione sua super illos Spiritum sanctum invitaverunt. Venit ad manus impositionem apostolorum super illos Spiritus sanctus, sed voluntarius, non coactus. Tunc Simon admiratus, etc.
 
 
-[1179D] {#pl.47.1179d}
+[1179D] {#pl.47.1179d.2}
 Id. Ille qui in Samaria praedicaverat, qui in Samaria baptizaverat, et nemini, etc.
 Id. Legant textum lectionis, et videant eumdem Philippum nominari, qui proprie, etc.
 Id. Eumque accersendum, et quod praeciperet faciendum. Tunc autem, etc.
@@ -1302,7 +1301,7 @@ Id. Posset enim a calumniantibus vel non intelligentibus dici Petro: Male fecist
 ### SERMONES CCLXXX, CCLXXXI, CCLXXXII.
 
 
-[1180A] {#pl.47.1180a}
+[1180A] {#pl.47.1180a.2}
 SERMONES CCLXXX, CCLXXXI, CCLXXXII.
 Legitur sermo CCLXXXI magna ex parte in duobus codd., uno Cass., nempe XII, fol. 1282, altero Florentin., Bibl. Fesulan., cod. XX, fol. 262. In utroque titulus habet De sancta Victoria, aut, In Natali sanctae Victoriae. Plura assumuntur ex sermone CCLXXX, plura etiam ex serm. CCLXXXII, plura in Edit. non leguntur. Hic differentias annotare curavimus, nec impossibile est sanctum Augustinum, notas quas de SS. Perpetua et Felicitate scripserat, sanctae Victoriae laudandae accommodasse, cum praecipue in cod. Theodoricensi citetur quidam sermo de sancta Victoria his verbis: Item sermo B. Aur. Augustini episcopi de Natali sanctae Victoriae virginis, ut videre est in notis Operum sancti Augustini, edit. Bened. tom. V.
 
@@ -1330,12 +1329,12 @@ Ibid. Eamdemque amplectimur unitatem. Sic terminatur.
 Codd. Et victoriae vestigio. Quae adduntur beatae Perpetuae propria desunt usque ad haec verba: Ita caput.
 
 
-[1180B] {#pl.47.1180b}
+[1180B] {#pl.47.1180b.2}
 Iid. Feminae cadentis . . . ascendentis.
 Cod. XII. Tunc certe cum bestiis.
 
 
-[1180C] {#pl.47.1180c}
+[1180C] {#pl.47.1180c.2}
 Codd. Quorum voces in carne martyrum.
 Iid. post haec verba, non habent plura, quae desunt usque ad has voces n. 4: Martyres Christi pro nomine ac justitia Christi, et deinde, praetermissis duobus verbis, utrumque vicerunt, pergunt dicendo, nec mori, etc.
 Iid. Post haec verba praetermittunt multa usque ad has voces, Quid, cum resolutae, etc.
@@ -1343,7 +1342,7 @@ Iid. Quamvis jam nullis possit saeculi hujus festivitatibus vel suavitatibus com
 Sic et cod. XX; cod. XII, ubi in corpore.
 
 
-[1180D] {#pl.47.1180d}
+[1180D] {#pl.47.1180d.2}
 Cod. XII. Quod ejus corporis membra sumus, cujus sunt et illi, etc.
 Codd. Eamdem amplectimur unitatem (Cod. XII, male, humanitatem ). Deinde sic pergunt: In hoc ergo tanto agone sancta Victoria non sexu invalido retardata, non feminea cogitatione enervata, non mundo blandiente mollita, non minante perterrita, non saeviente devicta, certavit fortiter, spiritu carnem, spe timorem, diabolum fide, mundum charitate vincens. His armis exercitus nostri regis invictus est; his armis accincti milites Christi, non conservatis, sed trucidatis corporis membris, nec occidendo, sed moriendo triumpharunt, et victoriam de diabolo meruerunt.
 
@@ -1365,7 +1364,7 @@ Ibid. Per virum eam superare tentavit.
 Codd. Nomen sanctae Victoriae, Domini famulae; et sic deinceps mutato nomine, singularique modo adhibito.
 
 
-[1181A] {#pl.47.1181a}
+[1181A] {#pl.47.1181a.2}
 Iid. In femina.
 Iid. Femina non defecit.
 Iid. Delectat autem piam mentem tale spectaculum contueri, beatam Victoriam in virum perfectum adversus diabolum in illo certamine currere, etc.
@@ -1373,7 +1372,7 @@ Iid. Merito et ille vetus.
 Iid. Per feminam vicerat virum.
 
 
-[1181B] {#pl.47.1181b}
+[1181B] {#pl.47.1181b.2}
 Cod. XII post haec verba addit: Per judicem scilicet saevum, cui beata Victoria nec ad tempus cessit; opitulabatur enim ei quem virgo pepererat. Et ideo illa inferioris hominis cautissimo et firmissimo robore omnes ejus obtudit insidias, impetusque confregit. Cod. XX, prima praetermissa sententia, ultimam phrasim habet, excepto quod horum verborum loco, Et ideo illa, scribit, Sed illa. Deinde duo codd. fragmentum assuunt sermonis CCLXXX, n. 1, Et victore vestigio, ut videre est supra.
 
 ### SERMO CCXC.
@@ -1404,13 +1403,13 @@ N. 3. Venit angelus Gabriel ad Zacharium, non ad Elisabeth uxorem ejus, matrem J
 Cod. Quem diem celebremus hodiernum a nobis dici non opus est, quia omnes, cum legeretur Evangelium, audivimus. Hodie accepimus natum sanctum Joannem.
 
 
-[1181C] {#pl.47.1181c}
+[1181C] {#pl.47.1181c.2}
 Id. Implebitur, inquit, Spiritu sancto.
 Id. Nascitur filius, natus reddit patri vocem.
 Id. Quid enim aliud quam gratiam?
 
 
-[1181D] {#pl.47.1181d}
+[1181D] {#pl.47.1181d.2}
 Id. Nam manus Domini est cum illo.
 Id. Jacob erant. Ante Joannem Adam erat. Ante Joannem certe coelum et terra erant. Quid erit qui in principio erat Verbum?
 Id. Et Verbum erat, non ubicumque, sed apud Deum; et Verbum erat non qualecumque, sed Deus erat Verbum.
@@ -1420,7 +1419,7 @@ Id. Venit angelus (desunt male in cod.) Gabriel ad Zachariam, non ad Elisabeth. 
 ### SERMO CCXCII.
 
 
-[1182A] {#pl.47.1182a}
+[1182A] {#pl.47.1182a.2}
 SERMO CCXCII.
 Legitur in cod. Cass. XI. fol. 193, et cod. CXI, fol. 74.
 Edit. N. 3. Iniquitatem. Dominus Christus quare est baptizatus? Dominus Christus Dei Filius unigenitus, quare est baptizatus? Inveni quare est natus, et ibi invenies quare est baptizatus. Ibi quippe, etc.
@@ -1435,11 +1434,11 @@ Ibid. Et audit eum, et ideo stat, etc.
 Cod. CXI. Iniquitatem. Dices mihi: Dominus Christus quare est baptizatus? Dominus Christus natus ex virgine venit, quare? Et ibi invenis quare baptizatus. Ibi quippe, etc.
 
 
-[1182A] {#pl.47.1182a}
+[1182A] {#pl.47.1182a.3}
 Cod. XI. Quia a Domino est salus, id est, a Domino datur salus. Nam vana, etc.
 
 
-[1182B] {#pl.47.1182b}
+[1182B] {#pl.47.1182b.2}
 Id. Neque enim Joannes non erat salvandus. Salvator ergo Christus. Nam hoc dicit ipse, etc.
 Cod. CXI. Ecce qui baptizat inferior est; qui baptizatur, dicturus sum, melior? Si nec qui baptizat inferior est, nec qui baptizatur melior, dicturus sum quia Creator quam creatura (non) sit melior. Hoc forte, etc.
 Id. Sed non in hoc se discipulum demonstravit. Et ubi se discipulum demonstravit? Qui de coelo, inquit, etc.
@@ -1491,14 +1490,14 @@ N. 20. Quia postea diligenda.
 Cod. V. Disputationes quorumdam, qui modo, etc.
 
 
-[1182C] {#pl.47.1182c}
+[1182C] {#pl.47.1182c.2}
 Cod. VII. Parumper attendite. Quid dicant, dico. Parvulus, inquiunt, merito, etc.
 Cod. V. Si quidem vitam aeternam habebunt, inquiunt. Quare habebunt? Quia nullum peccatum habuerunt.
 Id. Hinc regnum nominat, hinc cum diabolo damnationem.
 Id. Recede de medio, sed noli sinistram.
 
 
-[1182D] {#pl.47.1182d}
+[1182D] {#pl.47.1182d.2}
 Id. Et hoc quidem fuistis. Et vide, jam non sunt.
 Cod. VII. Damnas eum quem separas a regno coelorum. Damnas quem dissocias a societate sanctorum. Jam non eum percutis.
 Cod. V. Ergo prorsus exclamo.
@@ -1506,7 +1505,7 @@ Cod. VII. Sed scio, inquis. Quid scis? Non iturum parvulum in regnum coelorum. U
 Cod. V. Unde eum vicisti bono illius.
 
 
-[1183A] {#pl.47.1183a}
+[1183A] {#pl.47.1183a.2}
 Id. Nam eum quem vicisti.
 Id. Ita dividendo duos induceremus.
 Id. Noli, inquit, separare, quod volo copulare.
@@ -1517,7 +1516,7 @@ Id. Adam primo accepit morsum.
 Id. Ut de peccato damnaret peccantem in carne: de peccato peccantem.
 
 
-[1183B] {#pl.47.1183b}
+[1183B] {#pl.47.1183b.2}
 Id. Nisi qui natus est sine vitio homo. Ab hac etc.
 Id. Unum aliud acutissimum.
 Id. Respondeo: Prorsus non primus peccavit Adam.
@@ -1526,7 +1525,7 @@ Id. Sanctificatur mulier infidelis in fratre fideli. Numquid, etc.
 Id. Quia in veteri lege non licebat.
 
 
-[1183C] {#pl.47.1183c}
+[1183C] {#pl.47.1183c.2}
 Id. Ut in var. Maur. Quia postea diligentia.
 
 ### SERMO CCXCV.
@@ -1545,14 +1544,14 @@ Ibid. Sed quis in eis? Ille qui dixit: Sine me nihil potestis facere.
 Cod. Vis nosse de qua petra Petrus? Dicat Paulus; audite.
 
 
-[1183C] {#pl.47.1183c}
+[1183C] {#pl.47.1183c.3}
 Id. Sic Dominus cor tangit, ut peccati confessio foras (Cod. male foris) exeat. Sed parum adhuc prodest confessio peccati hominis adhuc ligati. Dominus, etc.
 Id. Numquid enim Petrus et Paulus pro vobis crucifixus est?
 Id. Te laedis, non me; Ecclesia, etc.
 Id. Trepidabat fama lupi.
 
 
-[1183D] {#pl.47.1183d}
+[1183D] {#pl.47.1183d.2}
 Id. Quid quaerunt? Si aliquid quaerunt, minus habent. Si adhuc laudes hominum quaerunt, non mundum vicerunt. Vide var. Maur.
 Id. Sed quid in eis? Dominus noster Jesus Christus, qui dixit: Sine me nihil potestis facere; qui vivit et regnat cum Patre, in unitate Spiritus sancti, Deus, per omnia saecula saeculorum. Amen.
 
@@ -1644,7 +1643,7 @@ N. 12. Dico charitati vestrae, torta sunt, torta sunt ex hoc viscera nostra. Fat
 Cod. Praesens evangelica lectio.
 
 
-[1184A] {#pl.47.1184a}
+[1184A] {#pl.47.1184a.2}
 Id. Tam amator quam negator.
 Id. Sed tunc non potuit sequi passum.
 Id. Dominus post resurrectionem docet Petrum.
@@ -1657,7 +1656,7 @@ Id. Tergit lacrymis pietatis sordes negationis.
 Id. Ut ter confiteatur amor; quia ter negaverat timor.
 
 
-[1184B] {#pl.47.1184b}
+[1184B] {#pl.47.1184b.2}
 Id. Et commendatis Petro ovibus suis, jam praenuntiat.
 Id. Non pretio emptas, non auro.
 Id. Idoneum esset pretio.
@@ -1668,7 +1667,7 @@ Id. Ibi sunt, ibi sunt, sed in te non sunt.
 Id. Utinam in te essent, quisquis ista loqueris, quisquis ista desipis, quisquis vocatus in spiritu adhuc carnem sapis, quisquis talis es, utinam in te essent memoriae apostolorum! Utinam tu cogitares apostolos! Videres utrumnam eis terrena felicitas promissa fuerit an aeterna. Audi Apostolum, si vivit in te memoria ipsius. Etenim quid est? Quod enim temporale est leve tribulationis nostrae, in incredibilem modum, et supra incredibilem modum, aeternum gloriae pondus operatur in nobis, non respicientibus quae videntur, sed quae non videntur; quae enim videntur, temporalia sunt, quae autem non videntur, aeterna sunt (II Cor. IV, 17, 18) . In ipso Petro temporalis fuit caro, et non vis ut temporalis sit lapis Romae? Petrus apostolus cum Domino regnat; corpus apostoli Petri quodam loco jacet. Memoria est excitans amorem ad aeterna, non ut terrae inhaereas, sed ut cum Apostolo coelum cogites. Dic mihi, si fidelis es, recole memorias apostolorum, memoriam etiam Domini Dei tui, certe jam sedentis in coelo. Audi quo te mittat Apostolus. Si resurrexistis cum Christo, quae sursum sunt sapite, ubi Christus est in dextera Dei sedens; quae sursum sunt quaerite, non quae super terram. Mortui enim estis, et vita vestra abscondita est cum Christo in Deo. Cum Christus apparuerit, vita vestra, tunc et vos cum ipso apparebitis in gloria (Col. III, 1-4) . Uno verbo hoc audis: Sursum cor. Doles ergo et ploras, quia ruerunt ligna et lapides, et quia mortui sunt morituri? Da mihi aliquem mortuum semper victurum. Doles quia ceciderunt ligna et lapides, et quia mortui sunt morituri? Si sursum habes cor, quid ibi mortuum est? Quid ibi cecidit? Si sursum habes cor, ubi est thesaurus tuus, ibi est cor tuum. Deorsum caro tua est, et si expavescit caro tua, non moveatur cor tuum. Sed tamen, inquis, nolebam. Quid nolebas? Nolebam ut Roma tanta pateretur. Ignoscimus, quia nolebas. Noli tu Deo irasci, quia volebat. Tu homo es, et ille Deus. Tu dicis, Nolo, ubi ille dicit, Volo? Non te ille damnat propter Nolo tuum; et tu blasphemas Volo ipsius? Sed quare hoc Deus voluit? Quare hoc Deus voluit? Interim servi voluntati Domini Dei tui; amicus factus, scies consilium Domini Dei tui. Quis tam superbus sit servus, cui Dominus cum aliquid jusserit ut fiat, dicat ille, Quare? Dominus apud se habet consilium. Paret obsequium; si profecerit, si bene egerit, si de servo amicus factus fuerit, sicut dixit ipse Dominus: Jam vos non dicam servos, sed amicos (I Joan. XV, 15) , forte et consilium Domini sui discet. Interim antequam sciat consilium, libenter ferat arbitrium. Prorsus adhuc patientiam doceo, nondum sapientiam; patiens esto. Dominus vult. Quaeris quare velit? Differo studium cognitionis, differo strenuitatem. Obedire para; ferre te vult, quod vult; ferto quod vult, etc.
 
 
-[1185B] {#pl.47.1185b}
+[1185B] {#pl.47.1185b.2}
 Id. Si habitat in vobis lenis et mitis patientia.
 Id. Dominicam voluntatem. Non solum lenem; lenem quippe non ferimus.
 Id. Asperam toleramus, ad lenem gaudemus.
@@ -1678,7 +1677,7 @@ Id. Roma affligitur, aut afflicta est.
 Id. Quis hoc dicis? Christianus.
 
 
-[1185C] {#pl.47.1185c}
+[1185C] {#pl.47.1185c.2}
 Id. Quia voluit Deus.
 Id. Ut illo careas; caeterum tibi alia meditatio sit.
 Id. Cum in tentationes varias incideritis. Quando tibi talia in templo recitata sunt, Dii praesules Romae non servaverunt, quia non sunt, diceres, tunc servaverunt quando erant.
@@ -1687,14 +1686,14 @@ Id. Mala futura, quando accedet aetas mundo, quando propinquabit finis.
 Id. Ait quare modo plus vastatur.
 
 
-[1185D] {#pl.47.1185d}
+[1185D] {#pl.47.1185d.2}
 Id. Oculum ad nos convertamus.
 Id. Evangelium praedicatur; totus mundus plenus est. Antequam, etc.
 Id. Vapulabit paucis.
 Id. Ecce quid erat ante mundus. Servus nesciens voluntatem domini sui, et non faciens digna plagis, vapulabit paucis. Servus autem sciens voluntatem domini sui; ecce qualis est modo mundus. Jam quod sequitur vobis dicite, imo nobis dicamus: Servus sciens voluntatem domini sui, et non faciens digna, plagis vapulabit multis. Et utinam multis vapulet, et non semel damnetur. Quid recusas vapulare multis, etc.
 
 
-[1186A] {#pl.47.1186a}
+[1186A] {#pl.47.1186a.2}
 Id. Thesaurum in coelo, ubi neque tinea, neque aerugo, etc.
 Id. Tu in terra, ille in coelo, dicens.
 Id. Quid servas? Quod custodit Christus, numquid tollit Gothus?
@@ -1703,7 +1702,7 @@ Id. Sursum te condere voluit ille. Ergo in terra condens, paratus esto vapulare 
 Id. Dicis quia quod facit Dominus.
 
 
-[1186B] {#pl.47.1186b}
+[1186B] {#pl.47.1186b.2}
 Id. Ut tu defluas, ille vero mentiatur.
 Id. Iniquitatibus nostris et murmuri nostro.
 Id. Poenitens iram exercet in se.
@@ -1713,7 +1712,7 @@ Id. Vidi felicem peccatorem, vidi quotidie mala facientem, et in Spiritu sancto 
 Id. Provocavit Dominum; pro magnitudine irae suae non exquiret. Hoc sequitur: irritavit Dominum peccator; pro magnitudine irae suae non exquiret. Ideo non exquiret, etc.
 
 
-[1186C] {#pl.47.1186c}
+[1186C] {#pl.47.1186c.2}
 Id. Nam si exquireret, flagellaret: si flagellaret, emendaret.
 Id. Quod praestabat et Petrus.
 Id. Dico charitati vestrae, torta sunt ex hoc viscera nostra. Fatemur vobis, non nobis placuit talis diligentia. Scio quia zelo Dei fecerunt; scio, non dubito, quia zelo Dei fecerunt, sed et illud debent attendere apostoli Pauli, quomodo plangit eos etiam qui zelum Dei habent, sed non secundum scientiam (Rom. X, 2) . Ecce non est admissus hodie; cras morietur. De cujus manibus exigitur? Dicturus es: Sed fingit. Respondeo: Sed petit. Ego ostendo quod petit; tu ostende quia fingit. Christiane, jam volo doceas et me. Unde scis quia fingit? Quia rebus suis timet. Novimus multos timuisse rebus suis, et ideo factos catholicos; cum accepissent libertatem, redierunt ad illos quidam, quidam vero manserunt. Quamdiu non intraverunt, rebus suis timuerunt, et cum intraverunt, discendo manserunt. Unde scis ergo, ne iste qui timet rebus suis, inter illos erit qui ficti inventi sunt, maxime accedente tanta luce veritatis, tanta convictione falsitatis? Quid vis de corde judicare, homo? Ideo sudavimus, ideo laboravimus, ideo veritas demonstrata est invicta, ut sit quaerentibus inimica? Laboravimus ut veritas ostenderetur, falsitas convinceretur. Adjuvit Dominus: factum est. Forte pro quo factum est, quadam consideratione mutatus est. Quare de corde vis judicare? Ego video petentem, et tu accusas fingentem? Christiane, quod vides admitte, quod non vides Deo dimitte. Breviter caritati vestrae dico: pascendas oves Domini ab ipso Domino audivimus, et scimus quod de ovibus per Ezechielem dicat: Ne ovis ovem impingat, ne ovis ovem impellat; ne fortis languidam premat (Ezech. XXXIV, 1 seqq.) . Attende quod Apostolus dicat: Corripite inquietos, consolamini pusillanimes, suscipite infirmos (I Thess. V, 14) . Corripite inquietos, fiat hoc; Consolamini pusiltanimes; fiat hoc; Suscipite infirmos, fiat hoc. Patientes estote ad omnes (Ibid.) , fiat hoc: Ne quis malum pro malo alicui reddat (Ibid., 16) fiat hoc. Tanta dicit. Non ibi attendimus, nisi, Corripite inquietos. Attendite: Corripite inquietos. Numerate: Consolamini pusillanimes, suscipite infirmos, patientes estote ad omnes. Videte ne quis malum pro malo alicui reddat. Tu non attendis, nisi, Corripite inquietos. Vide ne tu sis inquietus, ne, et quod est pejus, et inquietus esse velis, et corripi nolis. Rogamus vos, per Christum, obsecramus, ne fundatis laborem nostrum. An putatis quia inde nobis habemus placere quia vicimus falsitatem? Victoria semper veritatis est. Nos quid sumus? Victa falsitas; olim victa est. Sed Deo gratias quia aperte victa est, et manifestata hominibus. Abundavit cultus; quare impeditur fructus? De caetero, fratres, ista non fiant. Nemo sic amet Ecclesiam, ut invideat lucris Ecclesiae. Nudius tertia aut nudius quarta factum est hoc quod dico, et non levites sonuit ad omnes, quia non admittantur Donatistae, quando veniunt ad Ecclesiam. Putatis quia nihil mali factum est, quia hoc ad omnes sonuit? Rogo, ideo sonuit hodie vox ista, ut illud quod male sonuit, obruat ea res quae bene sonuerit. Date operam, hoc diximus, hoc praedicamus. Veniant, admittantur, etc.
@@ -1743,19 +1742,19 @@ N. 11. Non respicientibus quae videntur. Quae enim videntur, etc.
 Cod. VII. Animam meam pro te ponam. Praesumptione fervebat.
 
 
-[1187C] {#pl.47.1187c}
+[1187C] {#pl.47.1187c.2}
 Id. Petrus etiam senex nolebat mori; alter eum cinxit, et abstulit quo ipse nollet. Mori quidem, etc.
 Id. Respondebis, Volo. Cohibe linguam tuam a malo. Modo dic, Volo. Labia tua non loquantur dolum. Modo dic, Volo. Declina a malo, et fac bonum. Dic, Volo. Si autem hoc non vis, quaero quid velis? Opus praetermittis, et ad mercedem curris.
 
 
-[1187D] {#pl.47.1187d}
+[1187D] {#pl.47.1187d.2}
 Cod. XXX. Et donatorem gratiae debitae sua confessione laudantem. Melius legeretur debita, ut in var. Maur. quas videsis.
 Codd. ambo. Sed plus omnibus illis laboravi. Quasi rependit gratiae Dei. Gratia Dei, inquit, sum quod sum, et gratia ejus in me vacua non fuit; sed plus omnibus illis laboravi. Rependisti ergo gratiae Dei?
 Cod. XXX. Quo juvante? Quo? dic. Dico, inquit, cursum, etc.
 Cod. VII. Primo quam fidem? quam tibi ipsi dedisti? Si fidem tu tibi dedisti, falsum est, etc.
 
 
-[1188A] {#pl.47.1188a}
+[1188A] {#pl.47.1188a.2}
 Id. Nam custodire te non sufficis. Custodis, sed si derelictus fueris, dormitabis et dormies; non autem dormiet, neque dormitabit, qui custodit Israel.
 Id. Captivus ductus est ab homine. Rem magnam psalmus optavit: Libera me, Domine, ab homine malo.
 Id. Non respicientibus quae videntur, si dantur, sed quae non videntur. Quae enim videntur, etc.
@@ -1828,7 +1827,7 @@ Id. ibid. Abstuleritis.
 Codd. Non saeviret, et honorabat.
 
 
-[1188D] {#pl.47.1188d}
+[1188D] {#pl.47.1188d.2}
 Cod. XV. Quando autem parturiit.
 Id. Filiam saltatricem. Rex, etc.
 Id. Locutus est enim ei angelus.
@@ -1836,7 +1835,7 @@ Cod. XXIII. Per memetipsum juravi.
 Cod. XV. Obaudisti voci meae.
 
 
-[1189A] {#pl.47.1189a}
+[1189A] {#pl.47.1189a.2}
 Cod. XXIII. Exhibetur verax.
 Cod. XV. In psalmis vere de Domino.
 Codd. ambo. Non quia est peccatum verum jurare, sed quia, etc.
@@ -1847,7 +1846,7 @@ Cod. XXIII. Temere juravit, quia nescivit. Tamen lapsus est, qui juravit. Vid. v
 Id. Hominis sanguine implesse.
 
 
-[1189B] {#pl.47.1189b}
+[1189B] {#pl.47.1189b.2}
 Id. Commemoro ergo charitati vestrae.
 Id. Malam, malam, valde malam.
 Id. Quid dixit Dominus Jesus?
@@ -1884,13 +1883,13 @@ Ibid. Lectionis: alacres celebremus hunc diem, et ita omnes unanimiter supplicem
 Cod. Gloriosissimi martyris Cypriani sacratissimam passionem in memoria nobis revocat hodierna solemnitas. Natalem quippe ejus hodie celebramus.
 
 
-[1189C] {#pl.47.1189c}
+[1189C] {#pl.47.1189c.2}
 Id. Id est, ut Natales.
 Id. Hoc nomen frequentat, ut, etc.
 Id. Sed quando natus sit, etiamsi sciremus, non celebraremus. In illo enim die, etc.
 
 
-[1189D] {#pl.47.1189d}
+[1189D] {#pl.47.1189d.2}
 Id. Isto die finivit omne peccatum.
 Id. Ex occultissimo ac profundissimo sinu.
 Id. In honorem Cypriani bibit.
@@ -1901,7 +1900,7 @@ Id. Quando (aut melius quomodo) nos celebraremus.
 Id. Ad alia loca.
 
 
-[1190A] {#pl.47.1190a}
+[1190A] {#pl.47.1190a.2}
 Id. Lectionis. Alacres ergo celebremus hunc diem, et cujus triumphum honoramus in terra, meritum cognoscamus in coelo.
 
 ### SERMO CCCXVII.
@@ -1918,11 +1917,11 @@ N. 5 ad calcem. Domino commendavit.
 Codd. Coronatus, factus est in martyrio primus, qui videbatur in ecclesiastico ordine esse postremus. Illas terras, etc.
 
 
-[1190A] {#pl.47.1190a}
+[1190A] {#pl.47.1190a.3}
 Codd. XII. Caeci crucifigebant, et postea quam crucifixerunt, de sanguine suo Christus collyrium illis fecit.
 
 
-[1190B] {#pl.47.1190b}
+[1190B] {#pl.47.1190b.2}
 Codd. Sic luceat lumen vestrum coram hominibus. Ecce lucet lumen Stephani, ut videant omnes qui in domo sunt. Domus, mundus est.
 Id. Et ego mundo. Caetera differunt, sed incuria amanuensium non fuerunt transcripta.
 Cod. XII post haec verba, Domino commendavit, addit quae sequuntur: « Dilexit ergo Stephanus inimicos suos. Nam qui pro se rogans stetit, pro illis genua fixit 41 . Utique quod scriptum est, hoc implevit verus imitator dominicae passionis, et perfectus est Christi discipulus approbatus, quia quod ex magistro audierat, in sua passione complebat. Dominus enim cum penderet in cruce, ait: Pater, ignosce illis, quia nesciunt quid faciunt (Luc. XXIII, 34) . Et beatus Stephanus, cum jam pene lapidibus obrueretur, sic ait: Domine Jesu, ne statuas illis hoc peccatum (Act. VII, 59) . O apostolicum virum, jam ex discipulo magistrum! Oportebat enim primum martyrem Christi doctrinam sequi magistri. Rogat pro impiis, rogat pro blasphemis, pro lapidatoribus suis. Quia ergo difficile erat pro talibus exaudiri, accessit infirmitas, ut firmaretur charitas. Genua fixa extorsit. Putatis illum non exauditum, quando ait: Domine, ne statuas illis hoc peccatum? Exauditus est, multi ex ipsis crediderunt. Sed non vos mitto longe. Saulus ille qui in omnium manibus lapidabat, qui lapidantium vestimenta servabat, exauditus est pro illo Stephanus. Postea saeviebat acceptis scriptis in Christianos, pergebat saeviens, sanguinem sitiebat; caedes anhelabat; et Dominus, qui pro illo exaudiebat Stephanum: Saule, Saule, inquit, quid me persequeris (Act. IX, 4) ? Quem occidisti, rogavit pro te, et eligo te, ut confitearis me, et moriaris pro me. Sancti ergo Stephani Natalem cum debita veneratione colamus. Celebravimus Natalem Domini, celebremus et servi; frequentavimus Nativitatem Salvatoris, frequentemus et Natalem martyris; Dominum enim nostrum peperit incorrupta Maria, et Stephanum gloriosum ad palmas martyrii sancta mater provexit Ecclesia. »
@@ -1944,11 +1943,11 @@ Ibid. Ad calcem. Cum bona causa hinc exeamus.
 Cod. Natale beatissimi martyris Stephani cantavimus Deo voce martyrum.
 
 
-[1190D] {#pl.47.1190d}
+[1190D] {#pl.47.1190d.2}
 Id. Victus est promittens mundus magna munera.
 
 
-[1191A] {#pl.47.1191a}
+[1191A] {#pl.47.1191a.2}
 Id. De gente non sancta. Latronum, homicidarum, scelestorum omnium gens est non sancta. Pati talia, etc.
 Id. Discipuli mei dimiserunt me, discipuli mei despexerunt me.
 Id. Cum bona causa hinc exeamus. Sanctus admirabilis martyr Stephanus, cujus hodie solemnitatem celebramus, quam bonam fidem habuit! Israelita mutavit causam, dimisit synagogam Satanae, in Christo credidit, catholicae ordinatus est Ecclesiae diaconus, manus capiti ipsius imposuerunt apostoli; coronam in capite a Christo accipere meruit, cui est honor et gloria in saecula saeculorum.
@@ -1968,14 +1967,14 @@ N. 4. Audistis, quid beatus Petrus responderit.
 Cod. Qui tribuit voluntatem, et augens in cordibus nostris causam nostram, gratiam suam inseminet, nutriat, constabiliat charitatem. In hoc, etc. Forte, legendum virtutem, aut aliquid simile pro causam, et loco horum verborum, nutriat, constabiliat, ponendum sic, nutriatque et stabiliat.
 
 
-[1191B] {#pl.47.1191b}
+[1191B] {#pl.47.1191b.2}
 Id. Populo dico, non uni homini; non dico uni, sed humano generi; etsi me omnes audire possent, omnibus dico. Redi ergo, etc.
 Id. Audistis, et, quantum existimo, meministis, quid beatus Petrus responderit.
 
 ### SERMO CCCLII.
 
 
-[1191C] {#pl.47.1191c}
+[1191C] {#pl.47.1191c.2}
 SERMO CCCLII.
 Legitur in cod. Cassin. XI, fol. 106 et seqq.
 Edit. N. 5. Miratur enim interrogari se a praescio, sed etiam toties interrogari.
@@ -2002,7 +2001,7 @@ Ibid. Ad illum pertinuit propter nos nasci, ad nos pertineat, etc.
 Cod. Mansit virgo post partum, et illibata post filium. Exultent viduae.
 
 
-[1191D] {#pl.47.1191d}
+[1191D] {#pl.47.1191d.2}
 Id. Octoginta namque gerens annos exspectabat infantiam Salvatoris.
 Cod. C. Quantum desiderium habebant antiquitus sancti.
 Codd. Putas hic me inveniet ista nativitas? putas isti oculi, etc.
@@ -2010,7 +2009,7 @@ Id. Salutare Dei, Dominus Jesus Christus. Ideo salutare Dei se vidisse gratuland
 Id. An inveniet quod ad Christum pertineat?
 
 
-[1192A] {#pl.47.1192a}
+[1192A] {#pl.47.1192a.2}
 Id. Ad illum pertinuit pro nobis nasci, de quo Joannes in Evangelio dixit, Hic est agnus Dei, hic est qui tollit peccata mundi, qui cum Patre et Spiritu Sancto vivit et regnat Deus in saecula saeculorum. Amen.
 
 ### SERMO CCCLXXI.
@@ -2025,11 +2024,11 @@ N. 4. Possit ascendere.
 Cod. CVII. Hodie lux incrementum accipit; quo nobis sol verus illuxit, recte tenebras noctis imminuit, qui nobis hunc, etc.
 
 
-[1192A] {#pl.47.1192a}
+[1192A] {#pl.47.1192a.3}
 Id. Quomodo animae corpus, et anima corpori miscetur, ut homo fiat.
 
 
-[1192B] {#pl.47.1192b}
+[1192B] {#pl.47.1192b.2}
 Cod. XCIX. Possit ascendere, per Dominum nostrum Jesum Christum, qui ex virginali utero carnem sumens hodie mundo apparuit, cui sit laus, honor, virtus, decus et imperium per infinita saecula saeculorum. Amen.
 
 ### SERMO CCCLXXII.
@@ -2100,13 +2099,13 @@ Ibid. Suscitandum fratris ad fratris nomen.
 Cod. Florent. Omnibus sanum sapientibus liquet quod quietis et parva vox sufficere potest.
 
 
-[1192C] {#pl.47.1192c}
+[1192C] {#pl.47.1192c.2}
 Id. Hodierno die beati Joannis Baptistae solemnitatem illuxisse tradit et credit Ecclesia.
 Id. Octavo kalendas januarii esse, etc.
 Id. Ut crearet temporales . . . , ut praestaret aeternas. Vide var. Maur.
 
 
-[1192D] {#pl.47.1192d}
+[1192D] {#pl.47.1192d.2}
 Id. Sed tumor. Quod autem tumet, videtur magnum, sed non est sanum. Ut ergo istum tumorem humani generis sanaret, etc.
 Id. Quia ergo nondum erant homines qui Deum viderent in homine, nec poterant videre nisi hominem, nec tamen spem suam ponere debebant in homine, quid fieret?
 Id. Factus est homo. Igitur tu, o homo, etc.
@@ -2114,7 +2113,7 @@ Id. Vermis, et non homo.
 Id. Veritati credimus de Joanne.
 
 
-[1193A] {#pl.47.1193a}
+[1193A] {#pl.47.1193a.2}
 Id. Cum posset dicere ita.
 Id. Non sonus inaniter.
 Id. Ecce ego prius tibi dedi terram.
@@ -2124,7 +2123,7 @@ Id. Vellem, quidquid sic (cod. sit) de imo loquereris, ut (cod. et) sursum cor t
 Id. Quod de humana nativitate dicit Joannes, et Verbum caro factum est, dicat et Paulus.
 
 
-[1193B] {#pl.47.1193b}
+[1193B] {#pl.47.1193b.2}
 Id. Si potuero dicam: si dicere non potuero, etc.
 Id. Quid est hoc, qui post me venit, et ante me factus est?
 Id. Non intelligis, nisi formatum esse quod non erat.
@@ -2134,7 +2133,7 @@ Id. Sequitur quare, quia prior me erat.
 Id. Quid enim si se dignum diceret?
 
 
-[1193C] {#pl.47.1193c}
+[1193C] {#pl.47.1193c.2}
 Ibid. Reperitur eadem interruptio, quae verbis praecedentibus male alligabatur hac sententiola: hic modo imminutus est, et crevit ille.
 Id. Crescit enim aliquid ut perficiatur.
 Id. Redeamus fortassis ad gloriam, ut intelligamus.
@@ -2143,12 +2142,12 @@ Id. Testimonium veritatis Domino suo quod habebat de Domino suo.
 Id. Tamen lucerna non sunt dicti apostoli. Attende forte dici.
 
 
-[1193D] {#pl.47.1193d}
+[1193D] {#pl.47.1193d.2}
 Id. Tanquam cujus vox praecesserat.
 Id. Quas tenebras (Cod., male tenebitis) Christus illuminavit in apostolis, et per apostolos in nobis. Fuimus enim et nos aliquando in obscuro loco. Quapropter necessarium videtur et justum, ut secundum apostoli Petri dictum, Attendamus prophetico sermoni quasi lucernae lucenti in obscuro, donec dies elucescat et lucifer oriatur in cordibus nostris. Deinde sequitur, ut in codd. Benedictinis, et leguntur numeri 2 et sequentes usque ad quinti mediam partem, nempe ad haec verba contempturus eras forte qui nasceretur. Postea redit ad serm CCCLXXX, n. 8, praeceptum namque jam fuerat, etc.
 
 
-[1194A] {#pl.47.1194a}
+[1194A] {#pl.47.1194a.2}
 Id. Paulus quondam reprobus et blasphemus, quia sicut ipse ait: Prius fui blasphemus, etc.
 Id. Ecce duo: Dominus et Joannes.
 Id. Ut non obesset sibi.
@@ -2189,12 +2188,12 @@ Ibid. Conversatio illius. Si amatores.
 Cod. Mox enim, ut homo secundum Adam nascitur.
 
 
-[1194C] {#pl.47.1194c}
+[1194C] {#pl.47.1194c.2}
 Id. Veneno suadenti serpentis, minus bene.
 Id. Nulla species vel coelestis corporis.
 
 
-[1194D] {#pl.47.1194d}
+[1194D] {#pl.47.1194d.2}
 Id. Nullus quarumlibet faucium, quarumlibet chordarum.
 Id. Voluptas, nulli amplexus.
 Id. Conversatio illius, nec taedium convictus illius. Si amatores.
@@ -2230,7 +2229,7 @@ Ibid. Et noster animus in recordatione tanti viri, etsi habet humanum moerorem, 
 Cod. Qui fecit, et reficit, et recreabit.
 
 
-[1195A] {#pl.47.1195a}
+[1195A] {#pl.47.1195a.2}
 Id. Nobiscum vivere vellemus, at in hac asperrima via a comitibus deseri nollemus; sed qui nos praevenientes, etc.
 Id. Hortantur et exemplo suo.
 Id. Ivit enim ubi non parum vivitur, ubi quod dicitur multum, non habet finem. Nam hic etiam quod, etc.
@@ -2238,7 +2237,7 @@ Id. Pro nihilo computabitur.
 Id. Quantum alii fortasse per multos annos non mediarent.
 
 
-[1195B] {#pl.47.1195b}
+[1195B] {#pl.47.1195b.2}
 Id. Nos ergo habemus.
 Id. Sed quid audivimus de lectione divina.
 Id. Tempora longa. Longa ergo illi tempora computemus, sicut computat Deus.
@@ -2248,7 +2247,7 @@ Id. Vivit sepultus, si vivit sepultura. Sepultura enim, etc.
 Id. Vix loqui permitteremur.
 
 
-[1196A] {#pl.47.1196a}
+[1196A] {#pl.47.1196a.2}
 Id. Donavit nobis Dominus.
 Id. Ut funus ejus comitaremur.
 Id. Et vester animus in recordatione tanti viri habeat humanum moerorem, sed non habeat infidelem desperationem.
@@ -2259,5 +2258,5 @@ Legitur cum nomine sancti Augustini in cod. XII, fol. 31; quaesivi illud apud be
 « Omnes Scripturae, quas nunc audivimus, carissimi, laetitiam nobis publicam, et commune gaudium nuntiarunt. Psalmista enim dicit: Exsultate Deo adjutori nostro (Psalm. LXXX, 2) . Apostolus vero: Gaudete in Domino semper (Phil. IV, 4) . Evangelista autem ait: Evangelizo vobis gaudium magnum (Luc. II, 10) . O beatam diem hanc in qua juxta auctoritatem scripturarum gaudentes et exultantes natalem Domini nostri Jesu Christi et cum psalmista agimus, et cum evangelista colimus, et cum apostolis prophetisque celebramus. Magnum utique hodie Christiani populi exultatio quae scripturarum sacrarum exemplo agitur, et ideo beatum est hoc die gaudium nostrum, quia hoc fecit gaudens populus, quod jubetur. Quam sancta esset plebs Ecclesiae istius, si semper hoc faceret quod imperatur a Christo. Unde obsecro vos, fratres, ut semper jussionem Domini faciatis, ut possitis in omnibus in aeternitate gaudere. Sicut enim hodie in hac festivitate natalis dominici laeti sumus, sic qui voluntatem Domini sui fecerit in hoc saeculo, Semper festivitatem Domini cum angelis celebravit in coelo.
 
 
-[47] {#pl.47.47}
+[47] {#pl.47.47.2}
 In Migne, for each Sermo , the section referring to the Benedictine edition is printed in parallel with the section referring to the Codices. Hic quaedam deesse videntur, nisi legas, ut sint beati qui audiunt verbum Dei et custodiunt illud. Non legitur in Evangelio haec Simoni Petro fuisse dicta. Sic cod. CX; cod. XXXIX, Christus. Cod. CX, admonemur. Id., tamen. Cod., male, quem. Cod., CX, addit nobis et deinde tollit nos. Cod., XXXIX male, esse. Cod., CX, male, facere. Codd. quod male. Aliqui codd. male, tunicam. Haec desunt in CX, et XXXIX, sed in CV et alibi leguntur. Plerique codd., nam; sed in uno legitur omnis. Codd., nam. Deest tu in CV et CX. Codd., peccato. Codd. XXXIX, CV et CX, Donantes. Sic codd. CV et CX cod. XXXIX, male, nobis, hic et antea. Codd., male, si tamen homo, correximus ex editis. Codd., CV et CX male, quae. Codd., CV et CX mali, indulgeretur. Id., seducimus. Sic. codd. CV et CX; cod. XXXIX male, debemus. Codd., ut ores. Cod., XXXIX male, nonne. Id., veniat. Sic codd. CV et CX; cod. XXXIX, ut caeteri, dimittam. Cod. unus mala, dictavit. Codd. CV et CX, inveniet. Iid., ad te. Cod. XXXIX, dicam, male. Sic codd. CV et CX; deest vox dicis in cod. XXXIX. Edit., hic vitam hominum moresque discernit. Iid., capitur. Iid., peccato. Iid., peccata. Cod., male, ascendit. Cod., male, in Domino. Vid. S. August. Enarr. in psal. CX, n. 1, et in psal. CXLVII, n. 3. Vide serm. CCCXVI, n. 3.

@@ -1,17 +1,17 @@
 ---
-id: pl.017.669
-sigla: pl.17.admonition-on-the-treatise-on-priestly-dignity
+id: pl.017.669.la
+work: pl.017.669
 title: "Admonition on the treatise On Priestly Dignity"
-work: "Admonition on the treatise On Priestly Dignity"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 17"
+authority-type: father
+edition: "PL 17"
 columns: "17"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/669.xml)"
 status: current
-anchors: "sigla.reference — {#pl.17.colN}"
+anchors: "migne-column — {#pl.17.colN}"
 ---
 
 # Admonition on the treatise On Priestly Dignity
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.17.colN}"
 **Author**: Uncertain author  
 **Series**: PL 17  
 **Columns**: 17  
-
 [17] {#pl.17.17}
 Admonitio
 IN LIBELLUM DE DIGNIT. SACERDOTALI ADMONITIO.

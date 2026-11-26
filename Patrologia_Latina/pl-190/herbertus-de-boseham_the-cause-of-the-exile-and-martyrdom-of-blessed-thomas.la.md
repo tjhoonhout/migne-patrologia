@@ -1,17 +1,17 @@
 ---
-id: pl.190.5531
-sigla: pl.190.the-cause-of-the-exile-and-martyrdom-of-blessed-thomas
+id: pl.190.5531.la
+work: pl.190.5531
 title: "The Cause of the Exile and Martyrdom of Blessed Thomas"
-work: "The Cause of the Exile and Martyrdom of Blessed Thomas"
 creator: "Herbertus de Boseham"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 190"
+authority-type: father
+edition: "PL 190"
 columns: "190–1416C"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5531.xml)"
 status: current
-anchors: "sigla.reference — {#pl.190.colN}"
+anchors: "migne-column — {#pl.190.colN}"
 ---
 
 # The Cause of the Exile and Martyrdom of Blessed Thomas
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.190.colN}"
 **Author**: Herbertus de Boseham  
 **Series**: PL 190  
 **Columns**: 190–1416C  
-
 [190] {#pl.190.190}
 Causa exsilii et martyrii B. Thomae
 CAUSA EXSILII ET MARTYRII BEATI THOMAE MARTYRIS ET PONTIFICIS CANTUARIENSIS.

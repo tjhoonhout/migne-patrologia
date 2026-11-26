@@ -1,25 +1,24 @@
 ---
-id: pl.136.2939
-sigla: pl.136.admonition-on-two-documents-pertaining-to-ratherius-of-veron
+id: pl.136.2939.la
+work: pl.136.2939
 title: "Admonition on Two Documents Pertaining to Ratherius of Verona"
-work: "Admonition on Two Documents Pertaining to Ratherius of Verona"
 creator: "Pietro Ballerini; Girolamo Ballerini"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 136"
-columns: "136–0759"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 136"
+columns: "136–759"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2939.xml)"
 status: current
-anchors: "sigla.reference — {#pl.136.colN}"
+anchors: "migne-column — {#pl.136.colN}"
 ---
 
 # Admonition on Two Documents Pertaining to Ratherius of Verona
 
 **Author**: Pietro Ballerini; Girolamo Ballerini  
 **Series**: PL 136  
-**Columns**: 136–0759  
-
+**Columns**: 136–759  
 [136] {#pl.136.136}
 Admonitio
 ADMONITIO IN DUO SEQUENTIA DOCUMENTA.
@@ -27,7 +26,7 @@ ADMONITIO IN DUO SEQUENTIA DOCUMENTA.
 II. In hac notae chronicae invicem pugnant. Anno 968 sola indictio XI convenit: caeterae omnes ab eodem discordant. Etenim mense Maio anni ejusdem non secundus, sed tertius Joannis XIII summi pontificis annus decurrebat; nec annus nonus, sed septimus imperii Ottonis I, nec tertius regni Ottonis filii, sed imperii ejusdem primus; nec lunae aetas, quae in similibus documentis non solebat designari, pridie Idus Maii erat vigesima tertia, sed duodecima. Multo autem magis in anno repugnat tempus, quod in ipsa Notitia enuntiatur. Res enim gesta traditur statim post synodum Ravennatem. Haec autem synodus habita est medio Aprili anni 967. Igitur Rodoaldi judicium, si illico post eamdem synodum Maio mense colebratum fuisset, in annum 967 referendum esset, non vero in annum 968. Adde quod instante Paschate anni 968, quo Ratherius Apologeticum scripsit, apostolicae litterae allatae fuerant, quibus sub anathematis poena praecipiebatur, ne ille, seu alius quispiam ejus successor in res et bona canonicorum cathedralis ecclesiae sese intromitteret, ut in eodem Apologetico n. 7 traditur. Post editam in hoc supremo tribunali sententiam ante Pascha, quod anno 968 incidit in diem 19 Aprilis, Rodoaldi patriarchae, judicis utique inferioris sententiae eadem super re nullus patebat locus mense Maio anni ejusdem.
 
 
-[0759] {#pl.136.0759}
+[759] {#pl.136.759}
 III. Neque vero quispiam existimet, errore aliquo amanuensis scriptum fuisse annum 968 pro anno 967, cui Rodoaldi sententiam affigendam statim post synodum Ravennatem ipsa Notitia docet. Quamvis enim annus 967 cum ejusdem Notitiae contextu videatur conciliari; cum caeteris tamen chronologicis notis, et cum historia rerum gestarum Ratherii, quae ex ejus operibus certo elicitur, omnino pugnat. Enimvero anno 967 mense Maio non congruit indictio, quae esse deberet decima; non annus imperii Ottonis I, qui erat sextus; non annus filii ejus Ottonis, qui eo mense nondum evectus ad imperium, annum regni sextum agebat, non tertium; non aetas lunae, quae pridie Idus Maii erat prima, non vigesima tertia. Unus, vel alter error amanuensis oscitantia in quibusdam legitimis documentis aliquando detegitur; tot autem errorum congeries librario tribui nequit, sed impostori, qui documentum multo post compingens, annos recte computare, et tot chronicas notas a suo aevo remotas conciliare nequivit, quas probe sciunt notarii quicunque etiam minus periti, dum actum sui temporis scribunt.
 IV. Multo autem evidentius Ratherii operibus ipsa Notitiae historia repugnat. Haec enim praefert, in Ravennati concilio imperatorem audita canonicorum legatione praecepisse Ratherio 647-648 episcopo, ne ullo modo sese in eorum res et possessiones intromitteret; Rodoaldo autem patriarchae mandasse, ut Ravenna Veronam proficiscens, causam inter episcopum et canonicos statim cognosceret. Additur Rodoaldum illico Veronae convocatis episcopo atque canonicis, inspectis documentis, quae canonici produxerunt, contra Ratherium tulisse sententiam, cui episcopus ita assensus traditur, ut sese anathemati subjecerit, si quid contra tentasset. « Ad haec conticuit episcopus, et silens inde permansit, et dixit: Qui aliter egerit, anathema sit. » In Ratherii vero operibus nullum aliud imperatoris praeceptum Ravennae editum declaratur nisi de tollenda mulierositate, quod ut Ratherius exsequeretur, statim post Ravennas concilium Veronae synodum dioecesanam coegit, in qua presbyteris et diaconis idem mandatum publicavit. « Celebrata, » inquit in epist. XII ad Ambrosium num. 1, « mediante Aprili universali synodo Ravennae, reversus convocavi ex omnibus nostrae dioecesis plebibus presbyteros et diaconos, relaturus ex praecepto serenissimi imperatoris quae inibi constituta sunt. » Praeceptum autem imperatoris respexisse exsecutionem decreti de mulierositate dimittenda, non solum manifestant, quae ibidem subjicit, sed illa etiam Discordiae num. 6, ubi de laudata dioecesana synodo loquens ait: « Illud me maxime nuper commovit, quoniam quidem, cum de dimittenda mulierositate Augustalis intonuisset adversus illos (clericos) voluntas, omnium pene excusatio exstitit, non posse propter inopiam hoc ullo modo fieri; potuisse vero utcunque, si stipendium debitum ex rebus habuissent ecclesiae. » Duo hic notanda. I. Imperatoris mandatum non circa res, et possessiones canonicorum, sed circa mulierositatem fuisse versatum; II. hac de causa statim post Ravennas concilium a Ratherio celebratam synodum dioecesanam, non vero a Rodoaldo patriarcha convocatos episcopum et canonicos, ut de rebus et bonis capituli cognosceret ac judicaret.
 V. Porro Ratherius intelligens causam a pluribus clericis allatam, ob quam mulierositatem se non posse deserere venditabant, fuisse inopiam, qua ob minus aequam bonorum ac reddituum ecclesiasticorum distributionem afflictabantur; ut omnem excusationem ipsis adimeret, aequiorem eorumdem reddituum divisionem instituendam persentiens. « Hujus rei gratia, » addit in eadem Discordia loco laudato: « Volui agnoscere omnia, quae sive ab antecessoribus meis concessa, sive a Deum timentibus viris sunt eis collata. » Itaque falsum agnoscimus, quod in supposititia sententiae Rodoaldi Notitia traditur, imperatorem in concilio Ravennate, et ipsum patriarcham statim post idem concilium interdixisse, ne Ratherius in bona canonicorum sese ullo modo intromitteret, et huic patriarchae judicio episcopum praebuisse consensum, atque anathemate idem judicium confirmasse; quin potius hoc tempore idem episcopus, ut imperialis mandati de mulierositate tollenda exsecutionem promoveret, inopiae impedimentum, quod opponebatur, sublaturus, in dioecesana synodo cum canonicis egit, ut aequiorem eorumdem bonorum distributionem induceret.

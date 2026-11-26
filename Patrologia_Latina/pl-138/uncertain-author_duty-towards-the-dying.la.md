@@ -1,17 +1,17 @@
 ---
-id: pl.138.1654
-sigla: pl.138.duty-towards-the-dying
+id: pl.138.1654.la
+work: pl.138.1654
 title: "Duty towards the dying"
-work: "Duty towards the dying"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 138"
+authority-type: father
+edition: "PL 138"
 columns: "138–1163A"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1654.xml)"
 status: current
-anchors: "sigla.reference — {#pl.138.colN}"
+anchors: "migne-column — {#pl.138.colN}"
 ---
 
 # Duty towards the dying
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.138.colN}"
 **Author**: Uncertain author  
 **Series**: PL 138  
 **Columns**: 138–1163A  
-
 [138] {#pl.138.138}
 Obsequium circa morientes
 OBSEQUIUM CIRCA MORIENTES.

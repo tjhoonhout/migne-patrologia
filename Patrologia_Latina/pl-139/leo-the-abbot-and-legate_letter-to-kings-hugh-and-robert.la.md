@@ -1,17 +1,17 @@
 ---
-id: pl.139.6380
-sigla: pl.139.letter-to-kings-hugh-and-robert
+id: pl.139.6380.la
+work: pl.139.6380
 title: "Letter to Kings Hugh and Robert"
-work: "Letter to Kings Hugh and Robert"
 creator: "Leo the Abbot and Legate"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 139"
+authority-type: father
+edition: "PL 139"
 columns: "139"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6380.xml)"
 status: current
-anchors: "sigla.reference — {#pl.139.colN}"
+anchors: "migne-column — {#pl.139.colN}"
 ---
 
 # Letter to Kings Hugh and Robert
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.139.colN}"
 **Author**: Leo the Abbot and Legate  
 **Series**: PL 139  
 **Columns**: 139  
-
 [139] {#pl.139.139}
 Epistola ad Hugonem et Robertum reges
 LEONIS ABBATIS ET LEGATI EPISTOLA AD HUGONEM ET ROBERTUM REGES.(Pertz, Monumenta Germaniae historica, Script. tom. III, pag. 686.)

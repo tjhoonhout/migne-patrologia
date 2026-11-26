@@ -1,17 +1,17 @@
 ---
-id: pl.179.8896
-sigla: pl.179.on-the-deeds-of-the-english-bishops
+id: pl.179.8896.la
+work: pl.179.8896
 title: "On the Deeds of the English Bishops"
-work: "On the Deeds of the English Bishops"
 creator: "William of Malmesbury"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 179"
+authority-type: father
+edition: "PL 179"
 columns: "179"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/8896.xml)"
 status: current
-anchors: "sigla.reference — {#pl.179.colN}"
+anchors: "migne-column — {#pl.179.colN}"
 ---
 
 # On the Deeds of the English Bishops
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.179.colN}"
 **Author**: William of Malmesbury  
 **Series**: PL 179  
 **Columns**: 179  
-
 [179] {#pl.179.179}
 De gestis pontificum Anglorum
 WILLELMI MALMESBURIENSIS DE GESTIS PONTIFICUM ANGLORUM LIBRI QUINQUE (Priores libros quatuor edidit SAVILE, Rerum Anglicarum Scriptores post Bedam praecipui, Londini 1596, fol., p. 111; quintum, seu Vitam Aldhelmi, Scireburnensis episcopi, WHARTON, Anglia sacra, II, 1.)
@@ -485,7 +484,7 @@ Baldwine et Hetha, Nortbertus et Astulfus, Netholacus et Edredus, Edelfridus et 
 Humbrith et Weremund, et post eum Wildred, tempore enim Ludecanii regis Merciorum, et Egbrithi regis Westsaxonum Humbrithus et Wilredus fuerunt episcopi Orientalium Anglorum. Sed eodem Ludecano et antecessore ejus Burhredo incursante provinciam, etiam episcopi necessariorum copia destituti sunt. Et quidem utrique reges intra regionem provincialium incursu exstincti, cessarunt tamen episcopatus, et ex duobus unus factus sedem apud Helmaham villam non adeo magnam accepit. Fuerunt ergo hi pontifices.
 
 
-[1518A] {#pl.179.1518a}
+[1518A] {#pl.179.1518a.2}
 Athulf, Affricus, duo Theodredi, Athelstanus, Algarus. De istius sanctitate non minimum indicium dedit scriptor vitae venerabilis beati Dunstani, quod hic ejusdem verbis apponam. Dies, inquit, Ascensionis Christi festivus diem clarificationis beati Dunstani praecessit tertius. Tantae itaque diei surgente aurora sacerdos quidam nomine Algarus doctrinae et actionis merito praecipuus, quem postea nobilem in Helmeham episcopum claruisse accepimus, dum sacros Dominicae Ascensioni honores in ecclesia Salvatoris pervigil impenderet, et mentem ad coelestia contemplanda extenderet, se ipso et omnibus hujus mundi rebus transcensis, Dunstanum pontificali throno conspicit praesidentem, et clero jura canonica dictantem. Et ecce per omnis ecclesiae januas irruentium angelorum infinita ingrediuntur agmina. Qui dum coactis ordinibus sedenti astarent pontifici hujusmodi illi salutationis alloquium persolverunt. Salve, Dunstane noster, si paratus es, veni, et nostro gratiosus contubernio utere. Respondit Dunstanus, scitis, o sancti spiritus, hodie Christum ascendisse, nostrique officii esse tam verbo quam sacramento populum Dei reficere; ideoque hodie venire nequeo. Dixerunt, paratus esto die Sabbati hinc nobiscum Romam transire, et ante summum pontificem sanctus [ al. cum sanctis] aeternaliter manere. Discessere angeli. At sacerdos qui rerum tam evidens contemplator exstiterat, exitum earum stupidus et tacitus explorabat. Et infra: Sacerdos etiam, qui tam mirabilem in ecclesia extasin viderat, cognito quod non in imagine, sed in rerum veritate eamdem sustinuisset, palam omnibus et cum gemitibus magnis, quae viderat, absolvit. Haec ab alieno scripto mutuatus sum, ut ostendatur lecturis quam venerabilis Algarus fuerit, qui tam occulta mysticis intuitus luminibus, foras quoque efferre dignus fuerit. Nec vero credibile putaverim, ut majori suscepto gradu minus sanctitudini advigilaret; imo credendum et propter reverentiam virtutum episcopum factum, et inter angelorum agmina, quae viderat, suo die in coelum receptum.
 
 
@@ -723,7 +722,7 @@ In ejus dioecesi sunt duo duntaxat coenobia e novo facta: Sancti Martini de bell
 ### PROLOGUS LIBRI TERTII.
 
 
-[1552A] {#pl.179.1552a}
+[1552A] {#pl.179.1552a.2}
 PROLOGUS LIBRI TERTII.
 
 
@@ -906,7 +905,7 @@ Edberthus qui pro maximae sanctitatis praerogativa meruit in tumulo sepeliri, qu
 Edfridus, cujus jussu et rogatu idem historiographus, felicem Cuthbertum tam oratione rhetorica, quam dulcedine metrica extulit; Ethelwoldus, Cinewlfus, Higebaldus. Hujus tempore depopulati sunt Dani insulam, ut nec sacrosanctis parcerent altaribus, sicut manifestum facit epistola Alcuini ad eumdem in hunc modum:
 
 
-[1582C] {#pl.179.1582c}
+[1582C] {#pl.179.1582c.2}
 « Beatissimi Patris Cuthberti episcopi in Christo filiis HINGBALDO episcopo et omni congregationi Lindisfarnensis ecclesiae ALCUINUS diaconus salutem.
 « Vestrae charitatis familiaritas me multum laetificare solebat, sed versa vice vestrae tribulationis calamitas licet absentem multum me contristavit quod pagani contaminaverunt sanctuaria Dei et fuderunt sanguinem sanctorum in circuitu altaris, calcaverunt corpora sanctorum in templo quasi sterquilinium in platea. Quae est fiducia Ecclesiis Britanniae, si sanctus Cuthbertus cum tanto sanctorum numero suam non defendit ecclesiam? etc. »
 
@@ -944,7 +943,7 @@ Inaequales dicto libros, quia non aeque affluit nobis ubique dicendorum copia. E
 LIBER QUARTUS DE EPISCOPIS WIGORNENSIBUS
 
 
-[1587] {#pl.179.1587}
+[1587] {#pl.179.1587.2}
 Provincia Merciorum quinque nabet modo episcopatus, olim forsitan plures. Et apud Wigorniam quidem hi fuerunt episcopi:
 
 
@@ -1067,7 +1066,7 @@ Licetfeld est villa exigua in pago Standfordensi longe a frequentia urbium. Nemo
 DE MONASTERIIS.
 
 
-[1603] {#pl.179.1603}
+[1603] {#pl.179.1603.2}
 In urbe fuit ex antiquo, sanctimonialium monasterium, nunc per Hugonem Cestrensem comitem monachis repletum. Praedicatur ibi Wireburga virgo filia Wlferii regis Merciorum, et Ermenilde filiae Sexburgae, quae fuit filia Annae regis Orientalium Anglorum, et uxor Erkomberti regis Cantuariorum. « Wereburga caelibatum professa in illa civitate plurimo temporum curriculo bonis emicuit virtutibus, cujus unum narro miraculum, quod ab incolis celebritate sui famam et memoriam meruit. Rus extra muros habebat, cujus segetes depascebantur aucae sylvestres. Villicus cujus officii intererat omni cura abigere, sed parum promovere. Quare dum herili assisteret obsequio, hujusce rei inter caeteras diei fabulas subintulit querimoniam. Vade, inquit illa, et include omnes in domo. Stupefactus agrestis novitate praecepti ludere putabat dominam; sed illa constanter et serio praecipiente, ad segetem reversus ubi praedictas improbas primum conspicatus est, ut se ex praecepto herae sequerentur, clara edixit voce. Tum omnes grege facto collis demissis hostem secutae tecto inclusae sunt, quarum unam praesumpsit rusticus ad coenam, nullum accusatorem scilicet veritus. Diluculo venit virgo, et de rapina rerum alienarum volucres increpitans, fugam capescere imperavit. Nec defuit alitibus sensus, quae se integras non esse scirent, quin circa dominae pedes circumeuntes, nec usquam prodeuntes, querela, qua poterant, pietatem virginis excitarent. Illa, Deo sibi revelante, intelligens non ex nihilo esse tantam querimoniam avium, villicum sedulo percunctata furtum cognovit. Jubet ossa recolligi; nec mora, signo virgineae manus medicante, cutis et caro ossibus superducta, cutis coepit plumescere, donec ales animata, saltu primo alacri, mox volatu se libravit in aethera. Secutae sine cunctatione caeterae constante jam numero, exhibito prius liberatrici venerationis officio. » Hujus virginis apud Cestram praedicantur merita, extolluntur miracula. Cumque omnium petitioni sit incunctanter favorabilis, tum maxime orationes feminarum et puerorum vicino et contiguo auxilii pede attingit.
 
 
@@ -1097,15 +1096,15 @@ Totta, Edbertus, Unwina, Werenberth, Bethum, Aldred, Celred, Leovinus hic tempor
 ### DE EPISCOPIS DORCECESTRENSIBUS SIVE LINCOLNIENSIBUS.
 
 
-[1606B] {#pl.179.1606b}
+[1606B] {#pl.179.1606b.2}
 DE EPISCOPIS DORCECESTRENSIBUS SIVE LINCOLNIENSIBUS.
 
 
-[1605] {#pl.179.1605}
+[1605] {#pl.179.1605.2}
 Dorcecestria est villa in pago Oxenfordensi, exilis et infrequens: majestas tamen ecclesiarum magna, seu veteri opera, seu sedulitate nova.
 
 
-[1605B] {#pl.179.1605b}
+[1605B] {#pl.179.1605b.2}
 Ibi post Hedhedum hi fuerunt episcopi: Epelpine [ al. Edelwine], Edgar, Kinebert, Alpith [ al. Alwith], Aldulf, Celnulf, Edulf, Bricthred, Leovine. Hic est ille, qui ambos conjunxit episcopatus. Elfnod, Esopi [ al. Escwi], Elfelm, Ednod, Etheweric, Ednod, Wluin, Remigius ex monacho Fiscannensi, qui Wilielmo comiti Normannorum in Angliam venienti auxilium in multis praebuit, episcopatum si vinceret pactus. Nec fuit Willielmus segnior in dando quam Remigius in accipiendo. Cum cum unde Alex. papa, ut jam dixi, convicisset et adjudicasset, rogatu tamen archiepiscopi Lanfranci honori restituit. Ille primis annis egregia apud Dorkecestram meditatus, et aliqua facere ingressus, novissime curam omnem et sedem transtulit ad Lindocolniam civitatem unam ex populosioribus Angliae, emporium hominum terra marique venientium. Ibi Remigius in honorem dominae matris fundatam ecclesiam canonicis multis implevit, et ipsis litterarum scientia et divitiarum affluentia, quas ex suo coemerat, eminentibus, coenobium monachorum apud sanctam Mariam de Stou ex novo fecit: alterum apud Bardenei ex veteri favore suo innovavit. Quod eo jucundius erat, quia ipse pro exiguitate corporis pene portentum hominis videbatur, luctabatur excellere et foris eminere animus, eratque.
 
 
@@ -1573,5 +1572,5 @@ Calna est vicus Melduno ad X milliaria proximus, territoriis abbatiae et vici co
 Ejusdem vici non indigena sed incola femina, lucis inops, postero anno in solemnitate Patris Aldelmi lumen per duosdeviginti annos amissum recepit. Causam caecitatis, quam nescio, nolo contexere, cavens loquacitate me legentium fidem fallere. Hoc constat, quia cum ante crucifixum staret, flavo crine in terga soluto spectabilis, sed tenebris oculorum deformis, crebris punctionibus orbes luce vidui coepere moveri. Quibus mulier irritata, primo levi fricatione cruorem emisit, sed cum majori pruritui atrociore unguium injuria satisfaceret, copiosiori profluente; unde postulata cruorem excepit concha. Ita expeditis obstaculis, concavitatem fenestrarum serenum illustravit luminis. Tunc affines veracissimi, qui adessent, homines et plausere miraculo, et usque nunc eam stipendiario sustentant commodo. Illa sanctioris habitus professa velamen, nullo fraudatur visus dispendio, nisi quantum provectio aetas accedit senio. Vivit ad hunc, quo ista scriptitamus, annum, qui est ab Incarnatione Domini 1125, a transitu sanctissimi confessoris quadringentesimus decimus sextus, in regno Henrici regis XXV, falsariorum qui monetam corruperant per totam Angliam detruncatione notabilis, propter eamdem perinde falsitatem, annonae charitate et edaci fame, tum praeterea indiscreta vulgi clade infamis; eminentissimorum virorum mortibus funestus, praesertim Calixti papae, et quinti Henrici imperatoris Alemanniae; quibus nulli unquam praestantiores fuerant in officiis utrisque; tonitribus et fulminibus per omnes menses infestus, imbrium continuatione nullo pene intermisso die, aestivis etiam mensibus pluvius et luteus.
 
 
-[179] {#pl.179.179}
+[179] {#pl.179.179.2}
 Ejus scripta collegimus Patrologiae tom. CLV initio. [EDIT.] Coscelinus Id est induisset. Alfricum omittit, qui annis XI sedem tenuit, A. D. 995-1005. Vide Gesta regum, supra, § 149, not. Lib. II De pontif. Angl., cap. De episc. Scireburn. Faricius iste ex monacho Malmesburiensi abbas Abendoniensis creatus est anno 1100. Obiit 1117, VII Kal. Martii Additamenta monachi Abendon. ad Florentium Wigorn. in codice ms. vetusto Bibliothecae Lambethanae. Tusco legendum est. Sic enim monachus Abendoniensis supradictus illum genere Italicum fuisse refert. Librum, puto, aliquem ab Alfredo rege doctissimo editum intelligit. Plures enim libros illius seu opera seu auspiciis conscriptos commemoravit lib II. De gestis reg. Angl. cap. 4. Hist. eccl. lib. V, cap. 19. Obiit, vix IV annis episcopatu functus, anno Dominicae Incarn. 709 in vigilia sancti Augustini Anglorum apostoli, VIII Kalend. Junii. [GULIELMUS MALMSBUR.] lib. I De gestis regum Angl. fol. 7. Error in numeris latet. Quae superius enim ponitur Edgari regis, qui Etheldredum praecessit, charta, data est anno 974, et Ethelredus regnum ante annum 978 non adiit. Legendum itaque arbitror, anno 982. Scripta est haec charta, post transitum ejusdem Patris CCLXXIII. Sub initium autem regni Ethelredi regis datam fuisse chartam istam necesse est, eo quod Elfricum episcopum habeat testem; qui, ut supra dictum est, ante regnum ab Ethelredo susceptum ad episcopatum evectus, vix quatuor annis superfuit.

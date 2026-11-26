@@ -1,17 +1,17 @@
 ---
-id: pl.140.7643
-sigla: pl.140.admonition-on-adelbolds-on-finding-the-thickness-of-a-sphere
+id: pl.140.7643.la
+work: pl.140.7643
 title: "Admonition on Adelbold's On Finding the Thickness of a Sphere"
-work: "Admonition on Adelbold's On Finding the Thickness of a Sphere"
 creator: "Bernhard Pez"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 140"
+authority-type: father
+edition: "PL 140"
 columns: "140"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7643.xml)"
 status: current
-anchors: "sigla.reference — {#pl.140.colN}"
+anchors: "migne-column — {#pl.140.colN}"
 ---
 
 # Admonition on Adelbold's On Finding the Thickness of a Sphere
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.140.colN}"
 **Author**: Bernhard Pez  
 **Series**: PL 140  
 **Columns**: 140  
-
 [140] {#pl.140.140}
 Monitum
 IN OPUSCULUM SUBSEQUENS R. P. BERNARDI PEZII MONITUM. Dissertatio isagogica in tom. III Thesauri Anecdot. noviss., pag. III.

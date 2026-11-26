@@ -1,17 +1,17 @@
 ---
-id: pl.050.8613
-sigla: pl.50.epistle
+id: pl.050.8613.la
+work: pl.050.8613
 title: "Epistle"
-work: "Epistle"
 creator: "Turibius of Astorga"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 50"
+authority-type: father
+edition: "PL 50"
 columns: "50"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/8613.xml)"
 status: current
-anchors: "sigla.reference — {#pl.50.colN}"
+anchors: "migne-column — {#pl.50.colN}"
 ---
 
 # Epistle
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.50.colN}"
 **Author**: Turibius of Astorga  
 **Series**: PL 50  
 **Columns**: 50  
-
 [50] {#pl.50.50}
 Epistola
 TURRIBII EPISTOLA

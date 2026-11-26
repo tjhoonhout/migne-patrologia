@@ -1,17 +1,17 @@
 ---
-id: pl.131.7134
-sigla: pl.131.martyrology
+id: pl.131.7134.la
+work: pl.131.7134
 title: "Martyrology"
-work: "Martyrology"
 creator: "Notker the Stammerer"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 131"
+authority-type: father
+edition: "PL 131"
 columns: "131"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7134.xml)"
 status: current
-anchors: "sigla.reference — {#pl.131.colN}"
+anchors: "migne-column — {#pl.131.colN}"
 ---
 
 # Martyrology
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.131.colN}"
 **Author**: Notker the Stammerer  
 **Series**: PL 131  
 **Columns**: 131  
-
 [131] {#pl.131.131}
 Martyrologium
 B. NOTKERI BALBULI SANCTI GALLI MONACHI MARTYROLOGIUM.(Apud Canisium, Lectiones antiquae, tom. II, ex bibliotheca S. Galli.)
@@ -2328,5 +2327,5 @@ Eodem die sanctorum episcoporum Vedasti et Amandi. Qui Vedastus in oppido Tullen
 Reliqua desiderantur.
 
 
-[131] {#pl.131.131}
+[131] {#pl.131.131.2}
 Hoc est, vincula. SCRIVERIUS, not. ms. in CAN. Vide Rabani Martyrologium. Hic videtur numerus anni excidisse. Confunditur hic Philippus apostolus cum Philippo diacono. Vide Baronium. Forte conniventiam. [CAN.] De hac voce vide Goldastum ad edicta de imaginibus. [SCRIVER.] not. ms. in CAN. Ibi quidem Carolus Magnus asserit hoc opus aggressum esse cum cohibentia episcoporum, hoc est, cum collibentia sive assensu. Retinenda igitur haec vox quam emendandam autumabat Canisius, quippe per consensum episcoporum eligentium praefectus.[BASN.] Videtur deesse aliquid. Horum nomina in martyrologio Rom. alia habentur. Etiam superius III. Kalend. Augusti, hac voce usus est. Collega. Vide baron. in Annal. Vide Baronium in Annalibus. Omnia ex Walafrido Strabono desumpta. Opiparae, id est maximis sumptibus exstructae.

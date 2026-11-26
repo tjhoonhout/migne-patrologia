@@ -1,65 +1,64 @@
 ---
-id: pl.151.8611
-sigla: pl.151.preliminary-observations
+id: pl.151.8611.la
+work: pl.151.8611
 title: "Preliminary Observations"
-work: "Preliminary Observations"
 creator: "Octavius Turcius"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 151"
-columns: "151–0830B"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 151"
+columns: "151–830B"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/8611.xml)"
 status: current
-anchors: "sigla.reference — {#pl.151.colN}"
+anchors: "migne-column — {#pl.151.colN}"
 ---
 
 # Preliminary Observations
 
 **Author**: Octavius Turcius  
 **Series**: PL 151  
-**Columns**: 151–0830B  
-
+**Columns**: 151–830B  
 [151] {#pl.151.151}
 Observationes praeviae
 OCTAVII TURCII OBSERVATIONES PRAEVIAE.
 Jam tum, humanissime lector, cum animum ad illustrandum contuli Acta beati Dominici Loricati, quae, ut in votis erat, jam sunt absoluta ac typis etiam vulgata, unum illud spectavi quam maxime, ut ea omnia, quae illorum decori, beati viri gloriae, atque eruditionis amatoribus usui esse possent simul congererem. Ut primum igitur perlatum mihi est in Sanctae Annae castri Frontalis San-Severinatis dioecesis parocchiali ecclesia missalem librum servari, ipsumque sub episcopalibus signis clausum concurrentium populorum cultui quotannis exhiberi, qui ad usum fuerat olim sanctissimi viri Petri Damiani, ac ab eodem postmodum beato Dominico Loricato ad usum Suaviciniensis monasterii seu eremi dono datus, juxta veterem continuatamque incolarum traditionem, episcoporum etiam San-Severinatum litteris firmatam, me operae pretium facturum censui, si tam venerabile vetustatis monumentum e tenebris eruerem, illiusque exemplar ad sacrae liturgiae incrementum vulgandum curarem. Consilia haec mea probavit Dionysius Pieraugustinus, felicis memoriae episcopus, praeclarissimus, meque insuper ad opus exsequendum incitavit. Litteris exinde datis parocho Frontalis mandavit praesul apprime humanissimus, ut fractis signis codicem mihimet traderet exscribendum; prout incunctanter fecit, qui hic idem est quem tuis oculis subjicio, additis quibusdam meis animadversionibus, quas opportune inserendas judicavi.
 
 
-[0826D] {#pl.151.0826d}
+[826D] {#pl.151.826d}
 Vix autem sacrum codicem e custodia protuli cum primo intuitu ex ipsismet tegumentis unum esse deprehendi ex iis sacris diptychis, quae docti viri veterumque rerum studiosi, si forte reperiant, uti pretiosissimos thesauros deosculantur, ac magnum quid se reperiisse putant: Diptychon siquidem generatim loquendo nihil aliud est quam duae plicatiles tabella aptae ad recipiendas sculpturas seu scripturas, ut belle definit cl. Negelein in sua dissertatione De diptycho consulari et ecclesiastico (§ 3, p. 3) , suamque etymologiam ab eadem Graeca voce, quae duplex sonat, ducere tradit in altera sua dissertatione super diptychis eruditissimus Joannes Andreas Schmidt (p. 3) . Kusterus ( De diptych. ) itidem censet quemlibet librum gemma comperimenta diptychon posse vocari, quamvis interior ejus pars pluribus constet foliis seu tabellis, et hujusmodi nomenclaturam pendere magis dicit ab hoc duplici tegumento quam a numero paginarum seu tabellarum, quae ibi continentur. Pretiosiora diptycha erant aurea, argentea, eburnea, et cedrina, et haec quidem varia. Omissis illis quae ad rem non faciunt, quaeque a laudatis viris Negelein et Schmidt recensentur, illa tantum memorare juvat, quae sacra et ecclesiastica appellabantur. Haec sacras praeferebant imagines, variaque sanctissimae religionis nostrae symbola, concludebantque libros sacros et divinos. Erat enim priscis illis temporibus erga sacros codices, et missales libros praesertim ac evangeliaria maximus cultus et reverentia. In capitulari Caroli Magni, ex consilio Aquisgranensi decretum fuit ut missales libros scriberent cum omni diligentia perfectae aetatis viri. Quod observat cardinalis Bona (Rerum liturg. lib. I, c. 25, n. 10) . Hoc praesertim studio detinebantur monachi, exscribendo sacros libros, et operam praeterea dabant, ut extrinsecus etiam libros illos, quanto poterant ornatu ditarent. Idem honor Evangeliorum libris praestabatur, ideoque in antiquo Fontanellensi Chronico statutum legimus: Quatuor evangelia in membrano purpureo ex auro scribere jussit Romana littera (c. 16) .
 
 
-[0827C] {#pl.151.0827c}
+[827C] {#pl.151.827c}
 Hujusmodi membranis purpureis argenteis litteris exaratum lectionarium cum tegumento eburneo refert Cangius in suo Glossario (t. II, p. 513) . In bibliotheca itidem Vaticana codex asservatur, qui Evangelia continet sanctorum Lucae et Joannis, coopertus diptycho eburneo, cujus una tantum medietas superest, ubi insculpti apparent Christus Dominus, cum geminis sibi assistentibus angelis, et sancti tres Magi cum Herode loquentes, natoque Domino munera offerentes, ut per epistolam monuit cardinalis Quirinus dominum de Boze (epist. 24) ; diptycho pariter eburneo opertas fuisse epistolas sancti Pauli ad divi Maximini coenobium apud Treviros servatas refert Wiltemius in Appendice ad Diptychon Leodiense. Hinc credimus morem in Ecclesia viguisse ubique receptum sacros libros vel codices, ad divinum cultum designatos, uti sunt missalia, evangelia et alia hujusmodi, variis ornamentis auro vel argento convestiendi, ipsasque librorum paginas extrinsecus inaurandi. Sacramentarius codex noster Suaviciniensis duobus tegumentis argenteis affabre elaboratis cooperitur, in quibus depictae conspiciuntur plures imagines angelorum, apostolorum, evangelistarum et sanctorum Graecae Ecclesiae, cum lemmatibus pariter Graecis.
 
 
-[0827D] {#pl.151.0827d}
+[827D] {#pl.151.827d}
 Liber est membranaceus et omnino integer, characterem clarum et praegrandem exhibens. Paginas habet, una et altera tantum aliquantulum corrosis, perpolitas, nec usu ullove vitio consumptas aut foedatas. Quae omnia antiquissimi erga illum cultus habitaeque non vulgaris diligentiae sunt indicia. Numerantur in eo paginae 126 in quibus continentur praefationes, missarum orationes, canon ad consecrationem aliquaeque preces; dignus propterea, ut inter nobiliora diptycha recenseatur.
 Nunc ad tempora, queis forte sacer hic codex scriptus fuit, transeo. Antiquitati undecimi saeculi. quo vixit sanctus Petrus Damianus, omnia conveniunt. Propinquiora vero tempora habeo ab invocatione facta in litaniis, quae leguntur in ordine ad dandam poenitentiam, sancti Widonis, quem non alium puto, nisi celeberrimum Pomposianum abbatem, cujus precibus sanctus Petrus Damianus, cum adhuc in Avellanensi coenobio degeret alumnus, ad illius monasterii se contulit coenobitas instruendos. De Widonis glorificatione fidem facit ipsemet sanctus Petrus in epistola ad Henricum archiepiscopum Ravennatem, ubi memorat Romaldum, sive Romualdum Camerinensem, amicum Rombibonensem, seu ut melius legit Philippus Bonarota (Ditt. sacro, p. 28) , Rambonensem, Widonem Pomposianum, Firmanum Firmensem aliosque plures sanctorum fastis ascriptos, more illorum temporum. Cum autem certum sit sanctum Widonem ad Deum evolasse in suburbanis Parmae, anno Domini 1046, ut ex ejus Vita ab anonymo cooevo conscripta et relata a Mabillonio in Actis sanctorum ordinis sancti Benedicti (Saec. VI, p. 509) , ecce tempus propitium, quando liber noster scriptus est, post annum scilicet 1046, quo diem supremum obiit sanctus Guido, et ante annum 1060, quo juxta meam hypothesim, quam sequuntur Annalium Camaldulensium scriptores, vita cessit sanctus Dominicus Loricatus, cui a Damiano liber datus dono est. Quod si, uti rationi consonum, non sit credendum sanctum Widonem ipso suo emortuali anno sanctorum fastis fuisse ascriptum, imo vero nonnihil temporis intercessisse, eadem ratione qua ab obitu sancti Romualdi quinque anni ad ipsius glorificationem intercesserunt, teste ipso Damiano; quod si insuper conjicere liceat monasterium eremi Suavicinii montis circa annum 1049 fuisse constructum, ibique sanctum Dominicum Loricatum priorem ab eodem Damiano eremi fundatae designatum, post hujus eremi constructionem, et non antea beatus Dominicus libri nostri missalis possessionem assecutus est putandus, circa annum 1050.
 
 
-[0828C] {#pl.151.0828c}
+[828C] {#pl.151.828c}
 Certum insuper est hunc sacramentorum librum totum esse monasticum, et ad monachos Benedictini ordinis spectare, tum ab ipsa missa sancti Benedicti et a peculiari ejus transitu praefatione, tum a geminis orationibus in ordine ad induendum monachum, ubi secunda oratione legitur: Precamur te, Domine, ut intercedente beato Benedicto confessore tuo, huic famulo tuo cui habitum sanctae religionis imponimus, etc. Idipsum constat ex litaniis in ordine ad dandam poenitentiam, in quibus invocantur plures sancti monachi Benedictini; atque ab illorum et ab invocatione praesertim sancti Apollinaris, cujus sacrum corpus in Classensi basilica requiescit, qui caeteris martyribus, post sanctum Clementem papam praefertur, vel ipsimet Classensi Ravennati monasterio, vel alteri ejusdem ordinis et Classensi subjecto, hujus libri usum non dubitaverim ascribere. Tale fuit olim judicium Petri Pollidorii viri eruditissimi cui accedit opinio praeclarissimi praesulis Auximani, et Cingulani Pompeii Compagnonii. Argumenti fidem adauget missa quam habemus in dedicatione ecclesiae post festum diem sancto Marco sacrum, et ante natalitia sancti Joannis Baptistae. Porro dedicatio basilicae Classensis Sancti Apollinaris celebratur quotannis septima die mensis Maii, ideoque prope dixerim librum hunc missalem ad Classense coenobium spectasse, et a monachis Classensibus primum sancto Petro Damiano, ab hoc vero sancto Dominico Loricato dono datum.
 
 
-[0828D] {#pl.151.0828d}
+[828D] {#pl.151.828d}
 Sacramentarii hujus initium sumitur a praefatione communi, et procedit ad totam missam, in honorem omnium sanctorum pro vivis et defunctis. Quae praecedunt, quaeque subsequuntur missae, praefationes et preces diverso charactere scriptae nihil aliud sunt quam geminae appendices; eruditorum tamen judicio et Sartii praesertim Camaldulensis doctissimi praesulis harum rerum peritissimi, quorum oculis autographum ipsum subjecimus, eodem undecimo saeculo scriptae.
 
 
-[0829A] {#pl.151.0829a}
+[829A] {#pl.151.829a}
 Habet quaelibet missa tres tantum orationes; prima quae dicitur Collecta, altera quae vocatur secreta, postrema quae postcommunionem appellatur. Collectarum, quibus in missa utimur, primum auctorem fuisse Gelasium norunt omnes rerum ecclesiasticarum scriptores, et antiqua monumenta evincunt, ut scribit Franciscus Pagius in Breviario Romanorum pontificum sub Gelasio (num. 13) . Non habemus hic neque introitum, neque gradualia, sed nec epistolas, nec evangelia, non denique offertoria et versiculos post communionem. Quamobrem suspicari non immerito possum hunc sacramentarium librum missis duntaxat inserviisse sollemnioribus, in quibus celebrans olim recitabat tres illas hic prostantes orationes, praefationem et canonem, et reliqua ministri cantabant. Duos siquidem sacramentarios libros ecclesias in missae sacrificio olim usurpasse dicendum; alterum plenarium dictum, quem Leo IV tenendum esse praecepit in qualibet ecclesia (hom. 13, De cura pastorali) : Missale plenarium, inquit, et lectionarium, et antiphonarium unaquaeque ecclesia habeat; et forte illud est missale plenarium, quo nunc sacerdotes utuntur ad privatas missas celebrandas, plenarium ideo appellatum, quia quidquid in lectionariis et antiphonariis libris seorsim continetur, collectum ibi est, et plene reperitur; et alterum ejusdem generis cum nostro, pro solemnibus tantum missis assignatum, ultra quem etiam lectionarium, in quo epistolae et evangelia, et antiphonarium, ubi introitus, gradualia, offertoria et versiculi post communionem continerentur, essent comparanda.
 
 
-[0829B] {#pl.151.0829b}
+[829B] {#pl.151.829b}
 Ut autem hujus vetusti moris veritas magis clarescat, memoria repetendum est, sanctum Gregorium Magnum ex his psalmis, quos Coelestinus papa alternatim ante missam cantandos decreverat, aliquos selegisse versiculos pro introitu et responsoriis, alios pro offertorio et communione, aliosque in unum congessisse librum, quem antiphonarium nuncupavit, Gregorianum propterea dictum, et a piae memoriae cardinali Thomasio typis vulgatum. Quia vero nonnullae ex illis antiphonis, quae post epistolam dicuntur, in eminentiori loco cantari solebant, ad quem per gradus cantores ascendebant, vocatae sunt graduales, ut sentit cardinalis Bona (lib. II, cap. 3, n. 4) contra quosdam, qui censent sic appellatos a gradibus altaris.
 
 
-[0830A] {#pl.151.0830a}
+[830A] {#pl.151.830a}
 Olim pariter tam epistolae, quam evangelia cantabantur semper in ambone seu pulpito, et evangelia quidem altiori loco, epistola inferiori ex praescripto Romani ordinis. Libri vero, ubi epistolae et evangelia continebantur, lectionaria sunt appellati, quorum unum titulo comitis jussu Damasi compaginavit Hieronymus.
 Lectionaria alio nomine passionaria vocabantur, in quibus acta etiam sanctorum et eorum martyria erant scripta. Libri in quibus exaratae erant epistolae canonicae, epistolaria dicebantur; ex iis unum Desiderius abbas Casinensis, inde summus pontifex Victor III, ornatum voluit gemmis tabellis, argentea una, aurea altera, ut in Chronico Casinensi legitur (lib. III, cap. 3) . Erat et liber evangeliorum evangeliarium vocatum, erga quem is fuit apud fideles cultus et honor, ut testibus Baronio et Bona, quoties generalia concilia habebantur, sub regali solio in medio Patrum assessorum poneretur.
 
 
-[0830B] {#pl.151.0830b}
+[830B] {#pl.151.830b}
 Reliquae preces, quae in missae sacrificio dicuntur, et hic desiderantur, velut Kyrie eleison, Gloria in excelsis, Symbolum apostolicum, aliaeque orationes ante canonem et ante communionem, scriptae forte erant in illis tabellis, quae juxta morem hodiernum in altari sunt positae ante oculos celebrantis, quasque episcopi, aliique episcopalia jura habentes legunt modo ex libro, quem vulgo canonem vocant.
 Tandem animadverto missalem hunc librum in pluribus convenire cum sacramentario sancti Gregorii quamvis frequentes varietates observentur juxta undecimi saeculi usum. Quidquid vero nota dignum in missali reperi, suis infra locis breviter appono.

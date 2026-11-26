@@ -1,17 +1,17 @@
 ---
-id: pl.134.2912
-sigla: pl.134.historical-notice-on-wibold-of-cambrai-and-his-clerical-play
+id: pl.134.2912.la
+work: pl.134.2912
 title: "Historical notice on Wibold of Cambrai and his Clerical Play"
-work: "Historical notice on Wibold of Cambrai and his Clerical Play"
 creator: "Balderic"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 134"
+authority-type: father
+edition: "PL 134"
 columns: "134"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2912.xml)"
 status: current
-anchors: "sigla.reference — {#pl.134.colN}"
+anchors: "migne-column — {#pl.134.colN}"
 ---
 
 # Historical notice on Wibold of Cambrai and his Clerical Play
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.134.colN}"
 **Author**: Balderic  
 **Series**: PL 134  
 **Columns**: 134  
-
 [134] {#pl.134.134}
 Notitia historica
 NOTITIA HISTORICA.( Chronicon Cameracense, auctore Balderico.--Vide infra adnotationes D. Leglay, hujus Chronici editoris novissimi.)

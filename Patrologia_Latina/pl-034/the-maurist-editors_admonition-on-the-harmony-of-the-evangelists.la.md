@@ -1,17 +1,17 @@
 ---
-id: pl.034.6848
-sigla: pl.34.admonition-on-the-harmony-of-the-evangelists
+id: pl.034.6848.la
+work: pl.034.6848
 title: "Admonition on the Harmony of the Evangelists"
-work: "Admonition on the Harmony of the Evangelists"
 creator: "The Maurist Editors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 34"
+authority-type: father
+edition: "PL 34"
 columns: "34–1041"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6848.xml)"
 status: current
-anchors: "sigla.reference — {#pl.34.colN}"
+anchors: "migne-column — {#pl.34.colN}"
 ---
 
 # Admonition on the Harmony of the Evangelists
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.34.colN}"
 **Author**: The Maurist Editors  
 **Series**: PL 34  
 **Columns**: 34–1041  
-
 [34] {#pl.34.34}
 Admonitio
 ADMONITIO IN LIBROS DE CONSENSU EVANGELISTARUM.

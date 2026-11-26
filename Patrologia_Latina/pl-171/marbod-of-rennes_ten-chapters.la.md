@@ -1,17 +1,17 @@
 ---
-id: pl.171.6716
-sigla: pl.171.ten-chapters
+id: pl.171.6716.la
+work: pl.171.6716
 title: "Ten Chapters"
-work: "Ten Chapters"
 creator: "Marbod of Rennes"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 171"
+authority-type: father
+edition: "PL 171"
 columns: "171"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6716.xml)"
 status: current
-anchors: "sigla.reference — {#pl.171.colN}"
+anchors: "migne-column — {#pl.171.colN}"
 ---
 
 # Ten Chapters
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.171.colN}"
 **Author**: Marbod of Rennes  
 **Series**: PL 171  
 **Columns**: 171  
-
 [171] {#pl.171.171}
 Decem capitula
 INCIPIT LIBER MARBODI EPISCOPI DECEM CAPITULORUM.
@@ -90,5 +89,5 @@ CAPITULUM X. DE RESURRECTIONE CORPORUM.
 Quod latuit priscos hujus mundi sapientes, Qui coeli terraeque plagas et tempora mensi, Rerum naturas se comprehendisse putarunt, Nobis certa fides visuque probata revelat, Ipso qui mortem destruxit testificante, Quod nova post cineres humana cadavera surgent, Et reparata caro jam finis nescia surget. Primitiae Christus, dux et caput ipse piorum, De Patris ad dexteram prius ascendendo levavit. Et rediviva polo tandem sua membra locabit. Neve quis haec aliis contingere posse negaret, Quod sibi concessit, qui solus criminis expers, Et Deus est et homo, vitae mortisque magister, Jusserat exstinctos reduces ad munera vitae, Dum mortalis adhuc mistus mortalibus esset, Testari populo, quod spiritus et caro jungi Ut potuere prius, cum nondum juncta fuissent, Sic etiam post fata queunt disjuncta reduci; Nec stat in alterutro gravior labor Omnipotenti. Filius haec viduae proles docet unica matri, Quem Deus a feretro, turba spectante, levavit. Lazarus haec clamat, dum prosilit a monumento 1615 Velatus faciem, manibus pedibusque ligatis; Instita nec retinet, cui jussio fortior instat. Et ne desperet fragilis quoque talia sexus, Clausa puella domi verum rediviva fatetur; Testis uterque parens, et turba domestica testis. Haec igitur spes est, haec exspectatio sola, Quae consolatur multos magnosque labores, In quibus a miseris sub tempore vivitur isto. Ipsa metum mortis, poenamque fidelibus aufert Excusatque, Domini ne sua videatur imago In nihilum redigi, frustraque fuisse creata, Si finis noster cinis est, vilisque favilla. Haec nobis sancti tradunt credenda prophetae. Job quoque vir patiens, contemplatorque futuri. Hac spe solatur percussae vulnera carnis, Quod sua de tumulo caro, pellis et ossa resurgent, Viventemque Domini [ f. Viventemque Deum] redivivus et ipse videbit. Ad secreta poli semel et bis raptus, idipsum Affirmat Paulus, perhibens sermone fideli Mundo terribilem tuba quod dabit ultima cantum; Nec mora, defuncti scissa tellure resurgent, Occurrensque Deo pars in sublime feretur, Altera devexum captiva trahetur in orbem. Credere quid dubitem fieri quod posse probatur? Quodque refert factum sacra pagina, quidni futurum, In quo consistit fidei vis maxima nostrae? Cujus et ipse typum, naturae munere gesto, Quaque die somno, ceu mortis imagine pressus, Rursus et evigilans veluti de morte resurgo, Ipsa mihi sine voce loquens natura susurrat: Post somnum vigilas, post mortis tempora vives, Clamat idem mundus, naturaque provida rerum, Quas Deus humanis sic condidit usibus aptas, Ut possint homini quaedam signare futura. Mutat luna vices, defunctaque lumine rursum Nascitur, augmentum per menstrua tempora sumens. 1616 Sol quoque per noctem quasi sub tellure sepultus, Surgens mane novus reditum de morte figurat. Signat idem gyros agitando volubile coelum, Aera distinguens tenebris et luce sequente. Ipsa parens tellus, quae corpora nostra receptat, Servat in arboribus vitae mortisque figuram. Et similem formam redivivis servat in herbis, Nudatos foliis brumali tempore ramos, Et velut arentes mortis sub imagine truncos In propriam speciem frondosa resuscitat aestas; Quaeque peremit hiems nova gramina vere resurgunt, Damnaque temporibus restaurant pristina certis, Semina jacta manu sulcis moriuntur operta, Quae velut e tumulis cito vivificata resurgunt, Ut suus incipiat labor arridere colonis. Nos quoque spes eadem manet et reparatio vitae, Qua revirescat idem, sed non resolubile corpus. An mihi subjectis data sit renovatio rebus, Totus et hanc speciem referens mihi serviat orbis, Me solum premat irreparabile damnum; Et quid erit causae modico cur tempore vivens Optima pars mundi, vitaeque datoris imago, Post modicum peream, sublata spe redeundi? At pro me factus duret per saecula mundus, Nonne putas dignum magis inferiora perire Irreparabiliter, quam quae potiora probantur? Sed tamen illa manent, ergo magis ista manebunt. Praeterea quaenam ratio sinit ut bonus auctor, Cujus propositum fuit immortalia nobis Corpora largiri, supplendis apta ruinis Angelici casus, aut defecisse putetur, Aut quasi mente levis, quod tunc voluit, modo nolle? Absit utrumque Deo, cujus tam fixa voluntas Ad bona quae coepit semel, estque plena potestas. Ergo nihil restat cur jam dubitare velimus Nos cum corporibus fruituros perpete vita.
 
 
-[171] {#pl.171.171}
+[171] {#pl.171.171.2}
 Hildebertum amicum forte alloquitur. Forte insipidus; c. cibus. Per genesim intelligi voluit auctor nativitatem, seu tempus et momentum nativitatis uniuscujusque. Forte Arctatur, nisi forte melius ansatur, id est ansatus efficitur, ut homo qui utrinque prae ebrietate titubat, quique quasi e duabus ansis apprehensus, ninc inde pellitur et repellitur.

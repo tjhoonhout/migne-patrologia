@@ -1,17 +1,17 @@
 ---
-id: pl.040.2768
-sigla: pl.40.on-the-destruction-of-the-city
+id: pl.040.2768.la
+work: pl.040.2768
 title: "On the Destruction of the City"
-work: "On the Destruction of the City"
 creator: "Augustine of Hippo"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 40"
+authority-type: father
+edition: "PL 40"
 columns: "40"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2768.xml)"
 status: current
-anchors: "sigla.reference — {#pl.40.colN}"
+anchors: "migne-column — {#pl.40.colN}"
 ---
 
 # On the Destruction of the City
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.40.colN}"
 **Author**: Augustine of Hippo  
 **Series**: PL 40  
 **Columns**: 40  
-
 [40] {#pl.40.40}
 De excidio urbis
 S. AURELII AUGUSTINI HIPPONENSIS EPISCOPI DE URBIS EXCIDIO SERMO.
@@ -31,13 +30,13 @@ CAPUT PRIMUM.
 ### CAPUT II.
 
 
-[0717] {#pl.40.0717}
+[717] {#pl.40.717}
 CAPUT II.
 Cur Deus non pepercit Urbi propter justos. Justi duobus modis. Et mirantur homines, et utinam tantum mirarentur, et non etiam blasphemarent, quando corripit Deus genus humanum, et flagellis piae castigationis exagitat, exercens ante judicium disciplinam, et plerumque non eligens quem flagellet, nolens invenire quem damnet. Flagellat enim simul justos et injustos: quanquam quis justus, si Daniel peccata propria confitetur?
 2. Lecta est ante dies lectio libri Geneseos, quae nos, nisi fallor, multum fecit intentos, ubi Abraham dicit Domino, utrum si inveniat in civitate quinquaginta justos, parcat civitati propter eos, an cum ipsis perdat civitatem. Et respondit ei Dominus, quod si inveniat in civitate quinquaginta justos, pareat civitati. Deinde Abraham adjecit ad interrogationem, et quaesivit utrum si minus fuerint quinque, et remaneant quadraginta quinque, similiter parcat. Respondit Deus, parcere se et propter quadraginta quinque. Quid multa? Paulatim interrogando, et ex illo numero detrahendo pervenit ad decem, et quaesivit a Domino, utrum si decem justos in civitate compererit, perdat eos cum reliquis innumerabilibus malis, an propter decem justos parcat potius civitati. Respondit Deus, etiam propter decem justos non se perdere civitatem (Gen. XVIII, 23-32) . Quid ergo dicimus, fratres? Occurrit enim nobis quaestio valida et vehemens, praesertim ab hominibus qui Scripturis nostris impietate insidiantur, non qui eas pietate perquirunt; et dicunt, maxime de recenti excidio tantae urbis: Non erant Romae quinquaginta justi? In tanto numero fidelium, tanto numero sanctimonialium, continentium, tanto numero servorum et ancillarum Dei, nec quinquaginta justi inveniri potuerunt, nec quadraginta, nec triginta, nec viginti, nec decem? Si autem incredibile est, quare non Deus propter quinquaginta, vel etiam propter decem justos pepercit illi civitati? Scriptura non fallit, si se homo non fallat. Cum de justitia quaeritur, et Deus de justitia respondet; justos quaerit ad regulam divinam, non ad regulam humanam. Cito ergo respondeo: Aut invenit ibi tot justos, et pepercit civitati; aut si non pepercit civitati, nec justos invenit. Sed respondetur mihi, manifestum esse quod Deus non pepercit civitati. Respondeo ego: Imo mihi non est manifestum. Perditio enim civitatis ibi facta non est, sicut in Sodomis facta est. De Sodomis enim quaestio erat, quando Deum Abraham interrogavit. Deus autem dixit, Non perdam civitatem: non dixit, Non flagello civitatem. Sodomis non pepercit, Sodomam perdidit: Sodomam penitus igne consumpsit, quam ad judicium non distulit, sed in eam exercuit quod aliis malis ad judicium reservavit. Prorsus nullus de Sodomis evasit; nihil hominis relictum est, nihil pecoris, nihil domorum: cuncta omnino ignis absorbuit. Ecce quomodo Deus perdidit civitatem. Ab urbe autem Roma quam multi exierunt et redituri sunt, quam multi manserunt et evaserunt, quam multi in locis sanctis nec tangi potuerunt! Sed captivi, inquiunt, multi ducti sunt. Hoc et Daniel, non ad supplicium suum, sed ad solatium caeterorum. Sed multi, inquiunt, occisi sunt. Hoc et tot justi Prophetae a sanguine Abel usque ad sanguinem Zachariae (Matth. XXIII, 35) : hoc etiam toto Apostoli, hoc ipse Dominus Prophetarum et Apostolorum. Sed multi, inquiunt, tormentis variis excruciati sunt. Putamusne quisquam tantum quantum Job?
 
 
-[0718] {#pl.40.0718}
+[718] {#pl.40.718}
 3. Horrenda nobis nuntiata sunt; strages facta, incendia, rapinae, interfectiones, excruciationes hominum. Verum est, multa audivimus, omnia gemuimus, saepe flevimus, vix consolati sumus; non abnuo, non nego multa nos audisse, multa in illa urbe esse commissa.
 
 ### CAPUT III.
@@ -47,26 +46,26 @@ In vastatione Urbis nihil gravius accidit calamitate Job. Verumtamen, fratres me
 ### CAPUT IV.
 
 
-[0719] {#pl.40.0719}
+[719] {#pl.40.719}
 CAPUT IV.
 4. Cruciatus temporales cum gehenna comparati quam leves. Cogita quoslibet cruciatus, extende animum in quaslibet in hac vita poenas humanas; compara ad gehennam, et leve est omne quod cogitas. Hic temporalis, ibi aeternus est, et qui torquet et qui torquetur. Numquid adhuc patiuntur, qui illo tempore passi sunt, quo Roma vastata est? Dives autem ille adhuc apud inferos patitur (Luc. XVI, 19-26) . Arsit, ardet, ardebit; vivet usque ad judicium: recipiet carnem, non ad beneficium, sed ad supplicium. Illas poenas timeamus, si Deum timemus. Quidquid hic passus fuerit homo, si corrigatur, emendatio est: si nec sic corrigatur, duplex damnatio est. Et hic enim fuit poenas temporales, et ibi experietur aeternas. Dico Charitati vestrae, fratres: martyres certe sanctos laudamus, glorificamus, admiramur; dies eorum pia solemnitate celebramus, merita eorum veneramur, et, si possumus, imitamur. Est profecto, est magna martyrum gloria; sed nescio utrum minor gloria fuit sancti Job: nec tamen ei dicebatur, Thus pone idolis, sacrifica diis alienis, nega Christum; dicebatur tamen, Blasphema Deum. Nec dicebatur, ut intelligeretur, Si blasphemaveris, putredo omnis abscessura sanitasque reditura est: sed, Si blasphemaveris, dicebat inepta et insulsa mulier, morieris, et moriendo tormentis carebis. Quasi vero morienti blasphemo non aeternus dolor succederet. Mulier fatua praesentis putredinis horrebat molestiam, aeternam flammam minime cogitabat. Ferebat ille praesens malum, ne incideret in futurum. Tenebat cor a mala cogitatione, linguam a maledicto; servabat animae integritatem in putredine corporis. Videbat quid in futurum evadebat; ideo quod patiebatur, ferebat. Sic, sic unusquisque christianus quando aliquam afflictionem corporis patitur, gehennas cogitet, et videat quam leve est 6 quod patitur. Non murmuret adversum Deum, non dicat: Deus, quid tibi feci, quare ista patior? Imo dicat quod dixit ipse Job quamvis sanctus: Exquisisti omnia peccata mea, et ea tanquam in sacculo signasti (Job XIV, 16, 17) . Non se ausus est dicere sine peccato, qui patiebatur, non ut puniretur, sed ut probaretur. Hoc dicat unusquisque cum patitur.
 
 ### CAPUT V.
 
 
-[0720] {#pl.40.0720}
+[720] {#pl.40.720}
 CAPUT V.
 5. Justi Romae an non exstiterint, ut propter ipsos Urbi parceretur. Peccata quae non ficte confiteantur omnes habent. Fuerunt Romae quinquaginta justi, imo si modum humanum consideres, millia justorum: si regulam perfectionis, nemo justorum existit. Quicumque Romae qui se audeat justum dicere, a me non audit 7 : Numquid tu sapientior quam Daniel (Ezech. XXVIII, 3) ? Audi ergo illum confitentem peccata sua (Dan. IX, 20) . An forte cum confitebatur, mentiebatur? Hinc ergo habebat peccatum, quia de suis peccatis Deo mentiebatur. Sed aliquando argumentantur homines, et dicunt, Debet et homo justus Deo dicere quia peccator est: quamvis sciat nullum se habere peccatum, tamen dicat Deo, Habeo peccatum. Miror si ista consilii sanitas appellanda est. Quis te facit non habere peccatum? nonne Deus qui sanat animam tuam? Si tamen non habes peccatum. Nam considera; et invenies, non peccatum, sed peccata. Tamen si prorsus non habes peccatum, nonne illius beneficium est, cui dixisti: Ego dixi, Domine, miserere mei; sana animam meam, quoniam peccavi tibi (Psal. XL, 5) ? Si ergo sine peccato est anima tua, sanata est omni modo anima tua: si sanata est omni modo anima tua, quare ingratus es medico tuo, ut dicas vulnus esse adhuc, ubi omnem sanitatem ille jam fecit? Si corpus tuum languidum aut vulneratum medico ostenderes, et rogares ut tibi adhiberet curandi diligentiam, atque ille faceret, sanumque et incolumem redderet, et tu adhuc diceres, Non sum sanus; nonne esses medico ingratus? nonne esses in medicum contumeliosus? Si et Deus sanavit te, audes dicere, Adhuc vulnus habeo? nec times ne tibi respondeat, Ergo ego nihil egi, aut totum quod egi effudi; non accipio mercedem, non mereor vel laudem? Avertat Deus hanc amentiam, et hanc argumentationem vanam. Dicat homo, Peccator sum, quia peccator est: dicat, Peccatum habeo, quia peccatum habet. Non enim si non habet, sapientior est quam Daniel. Ergo, fratres mei, illam quaestionem aliquando determinem. Si justi sic appellandi sunt, sicut modo quodam humano justi appellantur, secundum quamdam conversationem qua inter homines vivunt sine querela: multi tales Romae; et propter hos pepercit Deus, multi evaserunt: sed et eis qui mortui sunt, pepercit Deus. Mortui enim in bona vita et vera justitia, in bona fide, nonne aerumnis rerum humanarum caruerunt, et ad divinum refrigerium pervenerunt? Mortui sunt post tribulationes, quomodo pauper ille ante januam divitis. Sed passi sunt famem? passus est et ille. Passi sunt vulnera? passus est et ille: forte minus eos canes linxerunt. Mortui sunt? mortuus est et ille: sed quo fine audi: Contigit, inquit, mori inopem illum, et auferri ab Angelis in sinum Abrahae. (Luc. XVI, 20-22) .
 
 ### CAPUT VI.
 
 
-[0721] {#pl.40.0721}
+[721] {#pl.40.721}
 CAPUT VI.
 6. Quomodo Urbi Deus pepercit propter justos. Constantinopolis terrore imminentis sibi incendii emendata divinitus et servata. Utinam videre possemus oculis animas sanctorum qui in illo bello mortui sunt; tunc videretis quomodo Deus pepercerit civitati. Millia enim sanctorum in refrigerio sunt, laetantium et dicentium Deo: Gratias tibi, quia nos a carnis molestiis et tormentis eruisti. Gratias tibi, quia jam nec barbaros, nec diabolum formidamus; non timemus in terra famem, non timemus grandinem, non timemus hostem, non timemus lictorem, non timemus oppressorem: sed sumus in terra mortui, apud te, Deus, non morituri, in regno tuo salvi, dono tuo, non merito nostro. Qualis civitas est humilium 8 quae ista dicit? An putatis civitatem in parietibus deputandam? Civitas in civibus est, non in parietibus. Denique si diceret Deus Sodomitis, Fugite, quia incensurus sum locum istum: nonne magnum meritum eos habere diceremus, si fugerent, et flamma de coelo descendens moenia parietesque vastaret? Nonne Deus pepercerat civitati, quia civitas migraverat, et perniciem illius ignis evaserat?
 
 
-[0722] {#pl.40.0722}
+[722] {#pl.40.722}
 7. Nonne ante paucos annos, Arcadio imperatore Constantinopoli (quod dico, audiunt nonnulli forsitan qui noverunt, et sunt in hoc populo qui et illic praesentes fuerunt), volens Deus terrere civitatem, et terrendo emendare, terrendo convertere, terrendo mundare, terrendo mutare, servo cuidam suo fideli, viro, ut dicitur, militari, venit in revelatione, et dixit ei civitatem venturo de coelo igne perituram; eumque admonuit ut episcopo diceret. Dictum est; non contempsit episcopus, et allocutus est populum: conversa est civitas in luctum poenitentiae, quemadmodum quondam illa antiqua Ninive (Jonae III, 5) . Tamen ne putarent homines illum qui dixerat vel falsitate deceptum vel fallacia decepisse, venit dies quem Deus fuerat comminatus: intentis omnibus et exitum cum timore magno exspectantibus, noctis initio tenebrante jam mundo, visa est ignea nubes ab oriente, primo parva, deinde paulatim ut accedebat super civitatem ita crescebat, donec toti urbi ignis 9 terribiliter immineret. Videbatur horrenda flamma pendere, nec odor sulphuris deerat. Omnes ad ecclesiam confugiebant, non capiebat multitudinem locus, Baptismum extorquebat quisque a quo poterat. Non solum in ecclesia, sed etiam per domos, per vicos ac plateas salus Sacramenti exigebatur; ut fugeretur ira, non praesens utique, sed futura. Tamen post magnam illam tribulationem, ubi exhibuit Deus fidem verbis suis, et revelationi servi sui, coepit, ut creverat, minui nubes, paulatimque consumpta est. Populus securus paululum factus, iterum audivit omnino esse migrandum, quod civitas esset proximo sabbato peritura. Migravit cum Imperatore tota civitas; nemo in domo remansit, nemo domum clausit: longe recedens a moenibus, et dulcia tecta respiciens, relictis charissimis sedibus voce miserabili valefecit. Et aliquot millibus tanta illa multitudo progressa, uno tamen loco fundendis ad Deum orationibus congregata, magnum fumum subito vidit, et vocem magnam emisit ad Deum: tandemque tranquillitate conspecta, missis qui renuntiarent, sollicita quae praedicta fuerat hora transacta, et renuntiantibus quod salva universa moenia et tecta consisterent, omnes cum ingenti gratulatione redierunt. Nemo de domo sua quidquam perdidit, patentem omnis homo sicut dimisit invenit 10 .
 
 ### CAPUT VII.
@@ -76,10 +75,10 @@ CAPUT VII.
 ### CAPUT VIII.
 
 
-[0723] {#pl.40.0723}
+[723] {#pl.40.723}
 CAPUT VIII.
 9. Tribulationis temporalis utilitas. Atque utinam valeat ad exemplum timoris, et mala concupiscentia sitiens mundum, et appetens perfrui perniciosissimis voluptatibus, demonstrante Domino quam sint instabiles et caducae omnes saeculi vanitates et insaniae mendaces, potius refrenetur, quam sub flagellis dignissimis adversus Dominum murmuretur. Sed unam tribulam sentit area, ut stipula concidatur, granum mundetur; unum ignem patitur fornax aurificis, ut palea in cinerem pergat, aurum sordibus careat: sic et unam tribulationem Roma pertulit, in qua vel emendatus vel liberatus est pius; impius autem damnatus est, sive ab hac vita raptus sit ubi magis poenas justissimas lueret, sive hic remanserit ubi damnabilius blasphemaret, aut certe pro ineffabili clementia sua Deus, quos novit salvandos, poenitentiae reservaret 12 . Non ergo nos moveat labor piorum; exercitatio est, non damnatio. Nisi forte horremus cum videmus indigna et gravia in hac terra perpeti aliquem justum, et obliviscimur quae pertulerit justus justorum sanctusque sanctorum. Quod passa est universa illa civitas, passus est unus. Sed videte quis unus: Rex regum et Dominus dominantium (Apoc. XIX, 16) , comprehensus, vinctus, flagellatus, contumeliis omnibus agitatus, ligno suspensus et fixus, occisus. Appende cum Christo Romam, appende cum Christo totam terram, appende cum Christo coelum et terram: nihil creatum cum Creatore pensatur, nullum opus artifici comparatur. Omnia per ipsum facta sunt, et sine ipso factum est nihil (Joan. I, 3) ; et tamen a persequentibus deputatus est nihil. Feramus ergo quod nos Deus ferre voluerit; qui nobis curandis atque sanandis, quis etiam dolor sit utilis, sicut medicus novit. Certe scriptum est, Patientia opus perfectum habet (Jacobi I, 4) : quod autem erit opus patientiae, si nihil adversi patiamur? Cur ergo mala temporalia perpeti recusamus? An forte perfici formidamus? Sed plane oremus et ingemiscamus et ploremus ad Dominum, ut servetur erga nos quod Apostolus dicit: Fidelis Deus, qui non vos sinet tentari supra id quod potestis; sed faciet cum tentatione etiam exitum, ut sustinere possitis (I Cor. X, 13) .
 
 
-[40] {#pl.40.40}
+[40] {#pl.40.40.2}
 Citatur a Beda in I Cor. X. Sermo de Utilitate Jejunii non repertus est nisi in editis. Sermo de Urbis excidio recognitus est ad veteram codicem abbatiae S. Michaelis in Periculo maris, et ad editiones. Er. et Lov. Comparavimus praeterea eas omnes editiones initio Retr. et Confess., t. 1, memoratas. M. Nonnulla hic restituuntur ex Michaelino Ms. Er. Lugd. Ven. Lov., sustinuit tamen. [M.] Michaelinus codex, et lucidius pervidebit quam leve est, etc. In eodem Ms., nemo justorum. Existat quicumque Romae qui se audeat justum dicere. A me audiet, Numquid tu, etc. Er. et Ms. Mich., millium. Editi, ingens. Melius Ms. Mich., ignis. Meminerunt Marcellinus et Prosper in Chron. et Paulus diaconus, lib. 13. Refert Baronius ad annum 396. Sic idem Ms. At editi, praesentia calamitatis. Hic nonnulla in editis omissa restituuntur ex Ms. Mich.

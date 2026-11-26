@@ -1,17 +1,17 @@
 ---
-id: pl.026.6786
-sigla: pl.26.admonition-on-the-preface-to-the-book-of-psalms
+id: pl.026.6786.la
+work: pl.026.6786
 title: "Admonition on the Preface to the Book of Psalms"
-work: "Admonition on the Preface to the Book of Psalms"
 creator: "Jean Martianay"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 26"
+authority-type: father
+edition: "PL 26"
 columns: "26"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6786.xml)"
 status: current
-anchors: "sigla.reference — {#pl.26.colN}"
+anchors: "migne-column — {#pl.26.colN}"
 ---
 
 # Admonition on the Preface to the Book of Psalms
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.26.colN}"
 **Author**: Jean Martianay  
 **Series**: PL 26  
 **Columns**: 26  
-
 [26] {#pl.26.26}
 Admonitio
 J. MARTIANAEI ADMONITIO AD CONSEQUENTEM PRAEFATIONEM IN PSALMORUM LIBRUM.

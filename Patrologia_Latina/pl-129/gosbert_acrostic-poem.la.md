@@ -1,17 +1,17 @@
 ---
-id: pl.129.5243
-sigla: pl.129.acrostic-poem
+id: pl.129.5243.la
+work: pl.129.5243
 title: "Acrostic poem"
-work: "Acrostic poem"
 creator: "Gosbert"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 129"
+authority-type: father
+edition: "PL 129"
 columns: "129"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5243.xml)"
 status: current
-anchors: "sigla.reference — {#pl.129.colN}"
+anchors: "migne-column — {#pl.129.colN}"
 ---
 
 # Acrostic poem
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.129.colN}"
 **Author**: Gosbert  
 **Series**: PL 129  
 **Columns**: 129  
-
 [129] {#pl.129.129}
 Carmen acrostichum
 GOSBERTI CARMEN ACROSTICHUM AD GUILLELMUM BLESENSIUM COMITEM.(Ansberti Familia rediviva, auctore M. Ant. Dominici; Paris., 1648.)

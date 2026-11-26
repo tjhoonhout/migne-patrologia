@@ -1,17 +1,17 @@
 ---
-id: pl.089.4628
-sigla: pl.89.notice-on-pope-gregory-ii
+id: pl.089.4628.la
+work: pl.089.4628
 title: "Notice on Pope Gregory II"
-work: "Notice on Pope Gregory II"
 creator: "Johann Albert Fabricius"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 89"
+authority-type: father
+edition: "PL 89"
 columns: "89"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4628.xml)"
 status: current
-anchors: "sigla.reference — {#pl.89.colN}"
+anchors: "migne-column — {#pl.89.colN}"
 ---
 
 # Notice on Pope Gregory II
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.89.colN}"
 **Author**: Johann Albert Fabricius  
 **Series**: PL 89  
 **Columns**: 89  
-
 [89] {#pl.89.89}
 Notitia
 FABRICII NOTITIA IN S. GREGORIUM PAPAM II.

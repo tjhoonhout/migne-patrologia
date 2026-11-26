@@ -1,17 +1,17 @@
 ---
-id: pl.188.6924
-sigla: pl.188.notice-on-fastred-of-clairvaux
+id: pl.188.6924.la
+work: pl.188.6924
 title: "Notice on Fastred of Clairvaux"
-work: "Notice on Fastred of Clairvaux"
 creator: "The Maurist Editors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 188"
+authority-type: father
+edition: "PL 188"
 columns: "188"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6924.xml)"
 status: current
-anchors: "sigla.reference — {#pl.188.colN}"
+anchors: "migne-column — {#pl.188.colN}"
 ---
 
 # Notice on Fastred of Clairvaux
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.188.colN}"
 **Author**: The Maurist Editors  
 **Series**: PL 188  
 **Columns**: 188  
-
 [188] {#pl.188.188}
 Notitia
 NOTITIA( Histoire littéraire de la France par des religieux bénédictins, tom. XII, p. 625)
@@ -32,5 +31,5 @@ Lambert, abbé de Cîteaux, qui avait été l' un des coopérateurs de Fastrède
 Il ne reste d' autres productions de sa plume que les deux lettres que nous venons de rapporter. L' une et l' autre pièce font voir qu' il savait écrire, et qu' il était capable d' enfanter des ouvrages en forme.
 
 
-[188] {#pl.188.188}
+[188] {#pl.188.188.2}
 Gall. Chr. nov., t. III, p. 171. Gall. Chr. nov., t. V, p. 800. Gall. Chr. nov., t. IV, p. 987; Manr. Ann. Cist., ad ann. 1163, c. 1; Dubois, Hist. eccl. Paris, l. XIII, c. 4, n. 4; Mir. Chr. Cist., n. 317.

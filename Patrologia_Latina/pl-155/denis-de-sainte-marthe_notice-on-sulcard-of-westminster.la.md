@@ -1,17 +1,17 @@
 ---
-id: pl.155.8121
-sigla: pl.155.notice-on-sulcard-of-westminster
+id: pl.155.8121.la
+work: pl.155.8121
 title: "Notice on Sulcard of Westminster"
-work: "Notice on Sulcard of Westminster"
 creator: "Denis de Sainte-Marthe"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 155"
+authority-type: father
+edition: "PL 155"
 columns: "155"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/8121.xml)"
 status: current
-anchors: "sigla.reference — {#pl.155.colN}"
+anchors: "migne-column — {#pl.155.colN}"
 ---
 
 # Notice on Sulcard of Westminster
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.155.colN}"
 **Author**: Denis de Sainte-Marthe  
 **Series**: PL 155  
 **Columns**: 155  
-
 [155] {#pl.155.155}
 Notitia
 NOTITIA( Histoire littéraire de la France, VIII, 138)

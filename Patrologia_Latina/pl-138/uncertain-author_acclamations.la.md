@@ -1,17 +1,17 @@
 ---
-id: pl.138.599
-sigla: pl.138.acclamations
+id: pl.138.599.la
+work: pl.138.599
 title: "Acclamations"
-work: "Acclamations"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 138"
+authority-type: father
+edition: "PL 138"
 columns: "138"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/599.xml)"
 status: current
-anchors: "sigla.reference — {#pl.138.colN}"
+anchors: "migne-column — {#pl.138.colN}"
 ---
 
 # Acclamations
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.138.colN}"
 **Author**: Uncertain author  
 **Series**: PL 138  
 **Columns**: 138  
-
 [138] {#pl.138.138}
 Acclamationes
 LAUDES SEU ACCLAMATIONES Quae in Ecclesia Remensi, juxta antiquum morem, Orationem inter et Epistolam decantabantur. ( Histoire de la province ecclés. de Reims, tom. II, pag. 657.)

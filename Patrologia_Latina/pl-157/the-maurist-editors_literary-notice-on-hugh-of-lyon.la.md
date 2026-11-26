@@ -1,25 +1,24 @@
 ---
-id: pl.157.6971
-sigla: pl.157.literary-notice-on-hugh-of-lyon
+id: pl.157.6971.la
+work: pl.157.6971
 title: "Literary notice on Hugh of Lyon"
-work: "Literary notice on Hugh of Lyon"
 creator: "The Maurist Editors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 157"
-columns: "157–0507"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 157"
+columns: "157–507"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6971.xml)"
 status: current
-anchors: "sigla.reference — {#pl.157.colN}"
+anchors: "migne-column — {#pl.157.colN}"
 ---
 
 # Literary notice on Hugh of Lyon
 
 **Author**: The Maurist Editors  
 **Series**: PL 157  
-**Columns**: 157–0507  
-
+**Columns**: 157–507  
 [157] {#pl.157.157}
 Notitia litteraria
 NOTITIA LITTERARIA.( Histoire littéraire de la France, t. IX, page 315.)
@@ -28,7 +27,7 @@ Le recueil où il s' en trouve le plus sont les Miscellanea de Baluze, qui en a 
 Dans la seconde des trois, Hugues donne avis au même prélat de la mort d' une religieuse, qui avait passé d' Arras à Lyon, où elle avait fini ses jours le vingt-quatre janvier, apparemment de l' année suivante 1095, par où l' on peut conjecturer la date de la lettre. Elle est écrite avec de grands sentiments de piété et de foi aux prières pour les morts.
 
 
-[0501] {#pl.157.0501}
+[501] {#pl.157.501}
 La troisième est en faveur de celui qui s' était chargé de la rendre à l' évêque Lambert. Cette personne ayant un différend avec l' évêque d' Amiens, qui était alors Gervin, et avec Foulques, archidiacre de la même église, avait prié le légat Hugues d' engager l' évéque d' Arras à Ini faire rendre justice. Hugues, en le chargeant de cette commission, lui enjoint, au cas qu' il refuse de s' en acquitter, de prier de sa part Renaud, archevêque de Reims, de faire droit aux plaintes du porteur de la lettre. Celle-ci semble avoir été écrite la même année que la précédente. Dans l' une et l' autre l' auteur prend, par une humble modestie, la qualification de serviteur de l' Eglise de Lyon, ce qu' il fait encore dans plusieurs autres.
 Entre celles que contient le VIc volume du recueil dont il est question, il y en a quatre qui furent écrites dès que Hugues n' était encore que simple évêque de Die. La première est adressée à Raoul, archevêque de Tours, pour l' inviter à une conférence, où il se devait agir d' affaires qui feraient voir si ce prélat était autant attaché au pape qu' il le voulait paraître. Hugues n' y prend d' autre titre que celui d' apocrisiaire de la sainte Eglise romaine. L' éditeur en marque la date en 1075: par où l' on voit que Hugues commença dès lors, c' est-à-dire l' année d' après qu' il fut ordonné évêque de Die, à exercer les fonctions de légat en France.
 Les trois suivantes sont écrites au même archevêque, pour l' inviter à autant de conciles, auxquels il était prié d' amener avec lui les suffragants de sa province. Elles sont courtes, mais elles disent beaucoup de choses en peu de mots. La première surtout contient une vive description du triste état auquel l' Eglise se trouvait alors réduite, et qui devait piquer le zèle des bons évèques. Elle fut écrite aussitôt après que le légat eut terminé le premier concile qu' il tint à Anse, et indique à Raoul celui qu' il devait tenir à Dijon le 2 janvier de l' année suivante 1077. Par la seconde des trois, il lui indique un autre concile à Clermont, en Auvergne, pour le 9 août de la même année; et par la dernière, celui qui devait s' assembler à Autun le 10 septembre suivant, et auquel le légat souhaitait que se trouvassent aussi les abbés et les plus habiles clercs de la province de Tours avec tous les évêques. Ces lettres, au reste, sont les seuls monuments qui nous fournissent l' époque précise de la tenue de tous ces conciles.
@@ -40,7 +39,7 @@ Quant à la réconciliation des seigneurs du Puiset, dont l' évêque de Chartre
 Vient ensuite dans le recueil de Baluze, qui nous sert ici de guide, une autre lettre de Hugues à Daïmbert même, alors ordonné et faisant les fonctions d' archevêque de Sens. Dom Martène, ne la croyant pas encore imprimée en la trouvant dans un manuscrit de Saint-Victor de Paris, l' a donnée de nouveau au public. L' auteur, après avoir témoigné à Daïmbert son juste étonnement de n' avoir encore reçu aucune réponse de sa part à plusieurs autres de ses lettres, touchant les accusations intentées contre lui par les abbés de son diocèse, lui enjoint avec beaucoup de politesse, en lui faisant néanmoins sentir l' autorité dont il était revêtu, de se trouver au concile qu' il avait indiqué à Troyes après l' octave de la Pentecòte. Les éditeurs de la lettre sont partagés entre eux au sujet du temps de ce concile. L' un prétend qu' il fut tenu en 1104, et l' autre soutient que ce ne fut que l' annec suivante. S' il y en eut effectivement quelqu' un à Troyes, ces deux années-là, il est certain qu' il ne s' agit ici ni de l' un ni de l' autre. La raison est sans réplique: Hugues était encore légat du saint-siége lorsqu' il convoqua ce concile, comme il est visible, et par le pouvoir qu' il avait de l' assembler hors de sa province, et par le titre qu' il en prend dans l' inscription de sa lettre. Or, il cessa d' en exercer les fonctions dès le mois d' août 1099, que Pascal II fut élevé au souverain pontificat, comme on l' a vu dans son histoire. On ne peut point non plus entendre par ce concile celui dont fait mention Manassé I, archevêque de Reims, dans son apologie à notre légat, puisqu' il n' était point encore parvenu à l' archevêché de Lyon, ni Daïmbert à celui de Sens. Reste donc à dire que c' est un concile tenu, on au moins indiqué à Troyes la pénultième ou dernière année du pontificat d' Urbain II, et qui nous est inconnu d' ailleurs.
 
 
-[0503] {#pl.157.0503}
+[503] {#pl.157.503}
 Baluze a publié dans le même recueil deux actes de donation: l' un de l' année 1094, et l' autre de 1106, par lesquels notre archevêque cède à l' abbaye de Cluny deux on trois églises qui y sont nommées. Ces actes, au reste, ne sont pas autrement intéressants, sinon pour faire connaître la piété du bienfaiteur. Elle éclate principalement dans le premier, dont une des conditions est que les moines de cette abbaye prieront pour la rémission des péchés de l' archevêque, pour le bien de l' Eglise de Lyon, et pour le salut de tous ses chanoines et de leurs parents. Nous apprenons du même acte deux traits qui ne sont pas à omettre: le premier, que Hugues avait alors un neveu de même nom que lui entre les chanoines de son église; l' autre, que ce fut un moine de Saint-Bénigne de Dijon, aussi nommé Hugues, qui écrivit l' acte en l' absence du chancelier, quoique cela se passât à Lyon.
 Revenons à la suite des lettres de notre archevêque légat. On en a quatre d' une juste étendue, et fort importantes, dans la Collection générale des conciles (t. X, p. 364, 365) . La première, dans laquelle l' auteur se qualifie très-inutile serviteur et prêtre de l' église de Die, est adressée au pape Grégoire VII, à qui il y rend compte de tout ce qui s' était passé au concile d' Autun, tenu en septembre 1077. Elle ne fut cependant écrite qu' au commencement de janvier de l' année suivante: ce qui est visible en ce que Hugues y faisant mention du concile de Clermont, qui précéda environ d' un mois celui d' Autun, en parle comme ayant été célébré l' année précédente. Hugues différa de faire ce détail au pape, sur ce qu' il avait chargé un clerc de Paris, affidé à ce pontife, de l' en instruire de vive voix, lorsqu' il serait auprès de lui, où il se devait rendre bientôt à la sortie du concile, auquel il avait assisté. Mais ce clere était de retour, et Hugues ne recevant ni de ses nouvelles ni de celles du pape, prit le parti de lui écrire la lettre dont il est question. L' on y voit le caractère disgracieux de plusieurs évèques de France accusés, on meme convaincus de différents vices à ce concile d' Autun. C' est dans la même lettre que le légat Hugues rend à Manassé II, depuis archevêque de Reims, et à saint Bruno ces glorieux témoignages que nous avons recueillis dans leur histoire. A la fin, l' auteur annonce au pape le concile qu' il devait tenir â Poitiers le 15 janvier. Autre preuve de la date que nous assignons à cette lettre.
 Le concile se tint au temps marqué, et c' est ce qui s' y passa qui fait l' objet de la seconde lettre du recueil, qui contient les quatre que nous entreprenons de discuter. Hugues, abbé de Flavigny, qui a eo soin de nous instruire de ce qu' il savait de l' histoire de notre légat, a cru devoir faire entrer cette même lettre dans sa chronique. Elle y figure à merveille, étant tout historique. On y a un triste détail des contradictions que le légat et ceux qui lui étaient attachés eurent à suoffrir dans ce concile, qui fut plein de trouble et de violence, et où quelques-uns coururent risque de la vie. L' archevêque de Tours et l' évêque de Rennes, qui en furent cause en partie, y sont représentés d' une manière qui ne leur est pas honorable. Hugues termine sa lettre par des plaintes de ce que les coupables qu' il condamnait en France couraient à Rome, où, au lieu d' être traités plus rigoureusement, comme ils l' auraient mérité, on leur faisait grâce, et ils en devenaient plus insolents.
@@ -49,7 +48,7 @@ Enfin la quatrième lettre du recueil, qui avait été déjà publiée par dom d
 Outre toutes ces lettres du légat Hugues, il y en a encore deux autres qui lui appartiennent entre celles de saint Anselme de Cantorbéry. Ce sont la soixante-quatrième et la cent vingt-quatrième du troisième livre, où l' ordre qu' elles tiennent est renversé. La seconde a été effectivement écrite avant celle qui est la première, et n' est point à sa place par une autre raison. On lui a donné le rang qu' elle tient, sur ce qu' on a supposé que c' est la réponse à la cent soixante-troisième, qui la précède immédiatement, au lieu que c' est la réponse à la vingt-quatrième du même livre, dans laquelle saint Anselme consulte l' archevêque son ami, touchant la perplexité qui l' agitait; savoir: si, en conséquence des raisons qu' il lui expose, il devait abdiquer l' épiscopat où il était entré depuis peu, ou y demeurer. Il n' y a qu' à lire ces deux lettres de saint Anselme pour se convaincre de ce que nous établissons ici.
 
 
-[0505] {#pl.157.0505}
+[505] {#pl.157.505}
 Hugues détermine son ami à l' affirmative, c' est-à-dire à retenir son archevêché, et lui en apporte des motifs pressants. Mais en lui donnant cet avis il ajoute qu' il va contre sa propre inclination, par la raison qu' il sera privé par là de voir celui qui après Dieu fait sa plus chère consolation. Ce trait semble supposer que les deux archevêques s' étaient déjà vus, et qu' ils se connaissaient autrement que par lettres. Celles qu' ils se sont écrites l' un à l' autre respirent une pieuse et tendre union. Ils s' y donnent mutuellement le titre de sainteté, qui n' était pas encore, comme on voit, réservé au seul souverain pontife.
 L' autre lettre de Hugues à saint Anselme est pour lui apprendre son retour de Palestine, où il était allé visiter les saints lieux, ainsi qu' il a été dit plus haut. De sorte qu' elle n' a été écrite que dans le cours de l' année 1103, avant le plus long séjour que saint Anselme vint faire à Lyon à la fin de la même année, lorsqu' il y passa plus d' un an entier. C' est dans cette lettre que notre archevêque le presse avec une affection merveilleuse d' y revenir habiter la maison archiépiscopale, qui était entièrement à lui. Cette lettre n' est point non plus à sa place. Saint Anselme y répond par la dix-huitième de son quatrième livre, où elle devait être placée immédiatement avant la réponse, et faire ainsi la dix-septième du même livre.
 Il ne nous reste, que l' on sache, de toutes les lettres de notre archevêque légat à saint Anselme, que les deux dont on vient de rendre compte. Nous en avons cependant cinq de celui-ci à l' autre, sans compter les autres qui se seront perdues, comme celles de Hugues, dont il est visible que trois au moins ont subi ce sort.
@@ -61,5 +60,5 @@ L' auteur de l' histoire de l' abbaye de Saint-Hubert en Ardennes, qui a été a
 Autre lettre qui appartient encore à l' archevêque Hugues, et que Jean-Baptiste Souchet a pris soin de publier dans ses observations sur les lettres d' Ives de Chartres, après l' avoir tirèe des manuscrits. Hugues l' adresse à cet évêque, qui gouvernait alors le diocèse de Sens à la mort de Richer son archevèque, pour lui enjoindre de faire observer l' interdit prononcé contre Ursion, maître d' hôtel du roi, et ses complices, en conséquence de ce qu' Ursion avait pris et emprisonné un homme du diocèse d' Evreux qui allait en pèlerinage à Sainte-Marie-Madeleine de Vézelai, et à Saint-Gilles en Languedoc. La lettre est de l' année 1096, comme le montre le temps de la mort de l' archevêque Richer; et dès lors au moins on était persuade dans le public, que les reliques de sainte Madeleine étaient à l' abbaye de Vézelai, ce qui ne favorise pas la prétention des Provençaux.
 
 
-[0507] {#pl.157.0507}
+[507] {#pl.157.507}
 Encore une autre lettre de notre archevêque, imprimée dans divers recueils indiqués à la marge. Celle-ci est circulaire, étant adressée à tous les archevêques, évêques, abbés et autres fidèles, pour leur notifier la sentence d' absolution que l' archevêque légat, assisté d' Aldebert de Bourges, d' Hoël du Mans et de plusieurs abbés, avait prononcée à l' abbaye de Saint-Florent de Saumur, le jour de la fête de Saint-Jean-Baptiste, 1094, en faveur de Foulques Rechin, comte d' Anjou, excommunié depuis longtemps pour les raisons détaillées dans la lettre.

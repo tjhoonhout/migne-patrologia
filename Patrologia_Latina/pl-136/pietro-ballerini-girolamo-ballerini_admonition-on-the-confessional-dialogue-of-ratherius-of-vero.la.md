@@ -1,25 +1,24 @@
 ---
-id: pl.136.2933
-sigla: pl.136.admonition-on-the-confessional-dialogue-of-ratherius-of-vero
+id: pl.136.2933.la
+work: pl.136.2933
 title: "Admonition on the Confessional Dialogue of Ratherius of Verona"
-work: "Admonition on the Confessional Dialogue of Ratherius of Verona"
 creator: "Pietro Ballerini; Girolamo Ballerini"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 136"
-columns: "136–0393"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 136"
+columns: "136–393"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2933.xml)"
 status: current
-anchors: "sigla.reference — {#pl.136.colN}"
+anchors: "migne-column — {#pl.136.colN}"
 ---
 
 # Admonition on the Confessional Dialogue of Ratherius of Verona
 
 **Author**: Pietro Ballerini; Girolamo Ballerini  
 **Series**: PL 136  
-**Columns**: 136–0393  
-
+**Columns**: 136–393  
 [136] {#pl.136.136}
 Admonitio
 ADMONITIO IN EXCERPTUM EX DIALOGO CONFESSIONALI.
@@ -27,6 +26,6 @@ ADMONITIO IN EXCERPTUM EX DIALOGO CONFESSIONALI.
 II. Ut tempus statuatur, observamus in primis hunc librum Confessionis Ratherium scripsisse, dum alicui monasterio praesideret, quod cum a Leodico non multum aberat, tum vero Leodicensi episcopo suberat, ut in Vita fusius explicavimus § 2. Porro episcopatus duos, id est Veronensem et Leodicensem, abs se amissos tradit. num. 2. E Leodicensi episcopatu exclusus fuit anno 955. Igitur ante hunc annum hic Confessionum liber collocari nequit. Ter autem amisit episcopatum Veronensem, bis ante annum laudatum, tertio vero anno 968. Cum porro in Qualitatis conjectura, quae Veronae lucubrata fuit, antequam hunc episcopatum tertio desereret, isthaec Confessio bis allegetur; palam fit hanc rejici non posse in id tempus, cum Veronensi sede tertio derelicta, sese in monasterium recepit. Igitur collocanda est inter annum 955, cum praeter Veronensem episcopatum jam secundo amissum etiam Leodicensem perdiderat, et annum 961, quo exeunte Veronensem sedem tertio recuperavit. 245-246 Cum vero haec scripserit, dum alicui abbatiolae esset praefectus; aliquod sane non exiguum spatium exigunt ea, quae se abbatiolae praefecto contigisse commemorat. Itaque hoc opus scriptum non prioribus, sed posterioribus annis, quibus indicatae abbatiolae praefuit, id est anno 960 aut 961. Hoc quidem posterius tempus magis multo confirmatur ex num. 21 et 31, in quibus se pene septuagenarium esse fatetur. Cum natus fuerit circa annum 896, anni septuagesimi initium incidit in annum circiter 965. Cum vero hoc opus scripserit, antequam in Veronensem sedem tertio restitueretur, id est, ante finem anni 961; aetas ejus pene septuagenaria aequius anno 960 vel 961, quam annis anterioribus congruit. Scripsit autem hoc opus partim sub Quadragesimae finem ex num. 37, partim diebus paschalibus; et paulo post festum sanctorum Philippi et Jacobi, quod memoratur num. 34, ipsum opus confectum.
 
 
-[0393] {#pl.136.0393}
+[393] {#pl.136.393}
 III. In hoc autem opere, quod ipsius Ratherii Confessionem praefert, ea vel maxime animadvertenda sunt quae de se a quopiam sui ipsius censore dicta refert in Qualitatis conjectura num. 8. Quid amplius? Qui vult eum (Ratherium) cognoscere, studeat librum Confessionis illius totum perlegere. Nam si talis, ut illic recitat, est; pejor illo nemo in saeculo est. Si vero mentitur se talem esse, mendacissimus convincitur fore. Haec dubitationem injiciunt, num de ipso Ratherio vera sint omnia quae in hac Confessione referuntur. Certe ex contextu ac serie vitae ejus, qui a pueritia Deo oblatus, et in monasterio educatus, ac subinde aetate legitima monasticam regulam professus, in studiis tum profanis, tum sacris, diu multumque versatus est, demum vero ad episcopatum evectus, severiorem disciplinam secutus plures calamitates pertulit, pleraque saltem, quae in hoc opere describuntur, de eodem incredibilia videntur. In ejus epitaphio illa ipsi laus inter caetera tribuitur, quod fuerit pro tempore morigeratus. Si autem vera de ipso essent omnia quae in eadem Confessione sibi tribuit, non pro tempore morigeratus, sed omnium temporum et omnium fere hominum immorigeratissimus et scelestissimus fuisset. Nullum enim ferme crimen est cujus se reum non accuset. Quid quod Everaclus episcopus Leodicensis, qui Ratherium eo ipso tempore, quo haec Confessio exarata fuit, familiari usu cognoverat, in ea epistola, quam ad ipsum postea Veronam direxit, non sapientiam solum, sed praesertim eximiam ejus probitatem atque innocentiam sibi perspectas testatur. Quis enim vobis est, inquit, aut sapientia, aut probitate, aut optimarum artium studio, aut innocentia, aut ullo laudis genere praestantior? Quid quod Rotgerus coaevus et ipse auctor in Vita S. Brunonis num. 34, et Fulcuinus in Gestis abbatum Lobiensium cap. 23, tradiderunt. Ratherium Verona ejectum, ea de causa ab eodem S. Brunone archiepiscopo Coloniensi, qui eum inter familiares suos diutius noverat, ad Leodicensem cathedram fuisse promotum, quia tantae erat virtutis, ut a nemine posset seduci; et quia sperabat fore ut os obloquentium episcopis posset obstruere, si nulla occasio scandali posset in eorum episcopo (Ratherio scilicet) reperiri. Hae laudes delictis in Confessione recensitis haudquaquam conveniunt.
 IV. Quid ergo? Haec non vera et propria Confessio esse videtur, sed Confessionis nomine inusitata quaedam species censurae, cui fervidum et acerbius Ratherii ingenium ita indulgebat, ut non tam in alios quam in semetipsum identidem inveheretur. Hinc, dum sua describit crimina, aliena carpit, ut vel ex ipso initio patet, ubi Confessarii crimen perstringit, qui idcirco num. 37, Cum tua, inquit, narrare, ut praetendebas, proponeres crimina, a meis coepisti. Et similiter cum antea, postquam Ratherius alia monachorum vitia coarguisset, idem Confessarius num. 22, subdidit: Dum tibi ipsi non parcis, me, imo nos omnes acriter rodis. Apostrophae et invectivae, quibus dialogo insertis nonnullos acerbius proprio etiam quandoque nomine exagitat, nonne consilium a confessionis natura alienum declarant? Sua autem peccata ita exaggerare et augere solet, ut gravissima appareant, quae nonnunquam, si quaenam fuerint explicetur, vel nulla esse, vel levissima deprehendentur. Ita, dum num. 5 adulterium se perpetrasse ait illorum motibus, quos in adulterium vagandus impuleram, velut adulteros Manassem et Milonem, Veronensis sedis invasores, traduxit. Hos vero se in adulterium impulisse significat vagando, quia nimirum ab ea sede exsul et vagus ipsis locum dederat. Quod autem in hoc crimen, si non sponte, sed vi, e sede pulsus vagari coactus est? Exoculationum, exmembrationum, homicidiorum, incendiorum, caeterarumque id genus calamitatum, quas Veronenses passi sunt abjurata Hugoni regi fide, se reum traducit num. 2, quia defectionis ab Hugone aliqua ratione particeps visus est. 247-248 Confessionis generalem formulam inserit num. 4, cui aliae similes in libris poenitentialibus occurrunt. Hos cum legerent poenitentes, non idcirco dici poterant peccasse in omnibus quae in eis continentur. Exaggeratorum criminum exempla non pauca invenientur, quorum quaedam in notationibus detegemus. Inter multa autem plane incredibilia illud vel maxime est incredibile, eum, qui non veritus est sua crimina exaggerare, et in publicum etiam scripto proferre, ad id usque tempus nemini nisi soli Deo fuisse confessum, uti de se num. 10, tradit. Haec interim, lector, attigisse sufficiat. Plura in ipsa Confessione annotabis.

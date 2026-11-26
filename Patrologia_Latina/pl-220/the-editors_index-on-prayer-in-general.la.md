@@ -1,25 +1,24 @@
 ---
-id: pl.220.4043
-sigla: pl.220.index-on-prayer-in-general
+id: pl.220.4043.la
+work: pl.220.4043
 title: "Index on prayer in general"
-work: "Index on prayer in general"
 creator: "The Editors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 220"
-columns: "220–0959"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 220"
+columns: "220–959"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4043.xml)"
 status: current
-anchors: "sigla.reference — {#pl.220.colN}"
+anchors: "migne-column — {#pl.220.colN}"
 ---
 
 # Index on prayer in general
 
 **Author**: The Editors  
 **Series**: PL 220  
-**Columns**: 220–0959  
-
+**Columns**: 220–959  
 [220] {#pl.220.220}
 Index de oratione in genere
 CLXXIII. INDEX DE ORATIONE IN GENERE, IN QUO LOGICE DISSERITUR DE ORATIONIS NECESSITATE ET CONDITIONIBUS, DE EFFECTIBUS, TEMPORE ET LOCO, DE ORATIONE MENTALI ET VOCALI, ET DE ILLIUS OBJECTIS, PRO QUIBUS ORANDUM, ETC.
@@ -30,13 +29,13 @@ HILARIUS (S.)--Oratio officium est infirmitati nostrae conveniens, IX, 538 .--Or
 AMBROSIUS (S.)--Oratio, obsecratio, postulatio, gratiarum actio quae sint, XIV, 307 .--Orationum varia genera referuntur, XVII, 843 .
 
 
-[0942] {#pl.220.0942}
+[942] {#pl.220.942}
 JUVENCUS.--De oratione, XIX, 64 .
 HIERONYMUS (S.)--Oratio discursus mentis, XXIII, 32 .
 AUGUSTINUS (S)--Oratio locutio est hominis ad Deum, XXXVI, 1028 .--Sacrificium est, 575 .--Orationis nomine omnes regulae sanctae desiderii intelliguntur, XLIV, 300 .--Oratio argumentum necessitatis gratiae, 314 .--Clarissima gratiae testificatio, XXXIII, 766 .--Cum oramus, nihil aliud dicimus quam, Da quod jubes, 154 .--Oratio duplex, interior et exterior, XXXVI, 404 .--Orationes obsecrationibus qui differunt, XXXIII, 635 .--Fiunt precationes antequam id quod est in mensa, incipiat benedici; orationes, cum benedicitur; postulationes, cum populus benedicitur; et post haec omnia gratiarum actiones, 636 .--Oratio quid sit, XXXIX, 1884 ; XL, 997 .
 
 
-[0943] {#pl.220.0943}
+[943] {#pl.220.943}
 CASSIANUS (S.)--Orationes sunt quibus offerimus aliquid vel vovemus Deo, XLIX, 783 , 784.--Quatuor orationum species, obsecratio, oratio, postulatio, gratiarum actio, 783 et seq.
 PROSPER (S.)--Oratio recta Dei donum est, LI, 349 .--Orare Deum gratiae spiritualis munus, 79 .
 EUGYPPIUS--Obsecrationes, orationes, postulationes, gratiarum actiones, LXII, 867 .
@@ -56,7 +55,7 @@ GODEFRIDUS.--Tunc obsecramus, cum pro necessaria virtutum acquisitione assiduis 
 HUGO DE S. VICTORE.--Oratio est mentis devotio, id est conversio in Deum per humilem et pium affectum, fide, spe, charitate subnixum, CLXXVI, 979 .--Tres sunt species orationis, supplicatio, postulatio, insinuatio: supplicatio est sine determinatione petitionis humilis et devota precatio; postulatio est determinatae petitionis incerta narratio. Insinuatio est sine petitione per solam narrationem, voluntatis facta significatio, ibid. --Postulatio tribus fit modis, obsecrando, rogando, simpliciter postulando, 980 .--Triplex est oratio: vocis sine devotione; devotionis sine voce; vocis cum devotione, 751 , 752 .
 
 
-[0944] {#pl.220.0944}
+[944] {#pl.220.944}
 HERVAEUS.--Obsecratio est oratio cum adjuratione vel obtestatione: oratio autem simpliciter facta est rogatio, CLXXXI, 1277 .
 BERNARDUS (S.)--Obsecratio consistit in verecundo affectu, CLXXXIII, 608 ; oratio, in affectu puro; postulatio, in amplo affectu et fiduciae latitudine; gratiarum actio in devotione suavissima, ibid.
 THOMAS Cisterc.--Obsecrationes fiunt pro remittendo peccato, orationes pro acquirendo bono, postulationes pro proximo, gratiarum actiones Deo, CCVI, 306.
@@ -73,11 +72,11 @@ HIERONYMUS (S.)--Orandum flexo corpore et mens erigenda ad Dominum, XXII, 592 .-
 AUGUSTINUS (S.)--Oratio optima, vita justa, XLI, 653 .--Quam celeriter accipiuntur preces bene operantium, XXXVI, 482 .--Orationem fides praecedit, XXXIII, 878 .--Si fides deficit, oratio perit, XXXVIII, 655 .--Fides, spes et charitas orantem perducunt ad Deum, XXXIII, 504 .--Oratio semper jejunet ab odio, semper dilectione pascatur, XXXVIII, 1044 .--Fides in Christum, ratio impetrandi, XXXV, 1328 .--In nomine Christi nihil petit, qui de Christo sentit, quod non est sentiendum; vel qui petit aliquid ad salutem non pertinens, 1896 .--Petitur in nomine Salvatoris, quod pertinet ad rationem salutis, XXXV, 1852 .--Oratio non est justa, nisi per Christum, XXXVII, 1436.--Oramus ad illum, per illum, in illo, 1082.--Supplicantibus congruens situs, genua figere, extendere manus, solo prosterni, XL, 597 .--Fronte terram percutere, XXXVIII, 1419 .--Orandum est perseveranter, XXXVI, 801 .--Orationis instantia commendatur, XXXVII, 1539.--Famelici Dei esse debemus, ante januam conspectus illius mendicemus in orationibus, 1895, 1896.--Orationes justorum cum lacrymis et gemitu, XXXVIII, 195 .--Orantis gemitus, XXXVI, 224 .--Oratio munda quaenam, XLIV, 302 , 304 .--Orationis alae duae, jejunium et eleemosyna, XXXVI, 482 .--Oratione sua humiles contingunt Deum, XXXVIII, 267 .--Oratio sit casta, ut non quod cupiditas, sed quod charitas quaerit optemus, 1044 .--Cor quod recte petit, pulsat et quaerit, pium esse debet, 568 .--Vita pulsat, vitae aperitur, ibid. --Orandum non voce sonante, sed conscientia ad Deum clamante, XXXIX, 2281 .--Utilius est saepius orare breviter, quam semel nimis prolixe, nisi orationi devotio inspirata, ipso nesciente qui orat, prolongaverit, XXXII, 1456 .--Oratio qualis esse debeat, 1316 .--Oranti humilitas necessaria, XLV, 1865 .--Qualiter ante orationem et in oratione affecti esse debeamus, XL, 1057 .--Oratio sit perseverans, XXXIX, 1909 .--Orando quid observandum, XXXVII, 1351.--Quomodo orandum, XXXIV, 1274 .--Quid oremus sicut oportet nescimus, XLIV, 531 .--Oranti duo cavenda, ne aut quod non debet, aut a quo non debet petat, XXXVIII, 378 .--Sic orandum est quomodo docuit Christus, XXXVII, 1352.--Oratio incipere debet a laude Dei, 1882.--Multiloquium in oratione vitandum, XXXVIII, 358 .--Orare in clausis cubiculis quid, XXXII, 1195 .--Quando oras, claude ostium, ne tentator ingrediatur, XXXVII, 1834.--Magna in oratione intentio magnum exprimit orantis affectum, 1585.--Qui orationem suam tepidam, frigidam et pene nullam dolet, jam orat, XL, 127 .--Orantes quosnam Deus exaudiat, XXXVII, 1390.--Quis fiduciam habere possit, quod accipiat quod petit, XLIV, 311 .--Qui manent in Christo, accipiunt quod petunt, XXXV, 1842 .--Deus solos pauperes exaudit, XXXVIII, 864 .--Qui vult audiri a Deo, prius audiat eum, 126 .--Non accipiunt homines quod petunt, quia male petunt, XXXV, 1824 .--Aliquando Deus iratus dat quod petis, et Deus propitius negat quod petis, XXXVIII, 1567; XLIII, 429 .--Nonnullis impatientibus Deus quod petebant concessit iratus, XXXIII, 173 .--Exaudiuntur multi et multis modis, non solum Christiani, sed et Pagani, Judaei, Haeretici, XLIII, 429 .--Preces improborum quomodo exaudiuntur, XXXV, 2024 .--Multi clauso ore exaudiuntur a Deo, et multi in magnis clamoribus non exaudiuntur, XXXVII, 1604.--Deus alios exaudit, alios non, prout cuique novit expedire, 1088.--Superflua petens non propitio Deo exauditur, XXXVIII, 203 , 498 .--Deus non exaudit ad temporalia, ut intelligamus ab ipso desideranda sempiterna, XXXVI, 438 .--Male usurus homo eo quod vult accipere, Deo potius miserante non accipit, XXXV, 1824 .--Pater est Deus, et quod male cupiunt filii non dat, XXXVII, 1899.--Non est petendum aliquid quasi fixum, sed quod nobis Deus expedire scit, XXXVI, 624 .--Cum id amamus quod vult Deus ut amemus, procul dubio daturus est nobis, 202 .--Deus forte aliquid dare differt, sed neminem relinquit esurientem, XXXV, 1557 .--Deus si non dat horam, exercet quaerentem, non contemnit petentem, ibid. --Vult orationibus desiderium nostrum exerceri, quo possimus capere quod praeparat dare, XXXIII, 502 .--Fidelis multa deprecatur secundum saeculum, et non exauditur, ad vitam autem aeternam semper exauditur, XXXVI, 718 .--Quorum preces Deus exaudiat aut respuat, XL, 1041 .--Precibus Saul veniam negat Deus, quam David deprecanti concedit, quia non idem utrique cordis affectus, XXXV, 2325.
 
 
-[0945] {#pl.220.0945}
+[945] {#pl.220.945}
 CASSIANUS (S.)--Attentio et devotio in oratione quomodo habetur, XLIX, 839 .--Oratio brevis et frequens Deo accepta, 817 , 818 .--Altissimum silentium oratio requirit, 99 .--Secreto et in abscondito quomodo facienda, 800 .--Qualis esse debeat ex sententia S. Antonii, 807 .--Orationis perseverantia, seu constantia requiritur, 773 .--Orationes nostrae cur non semper exaudiantur, 909.
 
 
-[0946] {#pl.220.0946}
+[946] {#pl.220.946}
 PROSPER (S.)--Oratio quae non fit per Christum, non potest delere peccatum, sed etiam ipsa fit ad peccatum, LI, 303 .--Quomodo petamus quae accepimus, ibid. --Quod preces Ecclesiae non exaudiantur pro omnibus, ad occulta Dei judicia referendum, 665 .--Cito oblinentur preces quae hoc petunt quod vult ille qui petitur, 379 .
 PETRUS CHRYSOLOG. (S.)--De perseverantia orationis, LII, 309 , 310, 311.--Oratio optima cum jejunio et eleemosyna. Haec tria conjunctim esse debent, 319 et seqq.
 SALVIANUS (S.)--Oratio qualis esse debeat, LIII, 65 .
@@ -91,7 +90,7 @@ GREGORIUS MAGNUS (S.)--Mens immunda orationi inepta, LXXV, 935 .--Oratio execrab
 ISIDORUS (S.)--Nunquam est sine gemitu orandum, LXXXIII, 673 .--mens qualem se in oratione offert, talem post orationem conservet. Nihil proficit oratio, si denuo committitur unde jam iterum venia postuletur, ibid. --Pura est oratio quam in suo tempore saeculi non interveniunt curae, ibid. Mens quae ante orationem vacans a Deo in illicitis cogitationibus occupatur, dum in orationem venerit. confestim illi imagines rerum quas nuper cogitavit occurrunt. ibid. --Purgandus est animus, atque a temporalium rerum cogitationibus segregandus, ut pura acies cordis ad Deum vere et simpliciter dirigatur, 674 .--Sicut nullum proficit in vulnere medicamentum, si adhuc in eo ferrum sit, ita nihil proficit oratio illius cujus adhuc dolor in mente, vel odium manet in pectore, ibid. --Tardius exaudiuntur quorumdam orationes, ut, dum differuntur, fortius excitatae majoribus praemiis cumulentur, LXXXIII, 677 .--Quoties orantes non cito exaudimur, nostra nobis facta in oculis proponamus, ibid. --Non in multiloquio exaudiuntur homines, 678 .
 
 
-[0947] {#pl.220.0947}
+[947] {#pl.220.947}
 ALCUINUS.--Oratio, ut si efficax, per Christum mediatorem Deo offerri debet, C, 1135.
 AGOBARDUS (S.)--Oratio debet fieri cum tota fiducia et spe, CIV, 286 .--Sine ira et disceptatione, et haesitatione, ibid.
 CHRISTIANUS DRUTHMARUS.--Domini est praeceptum ut inclusa pectoris cogitatione labiisque compressis, oremus eum, CVI, 1313 .--Christianos non est necesse multum loqui in orationibus, 1314 .
@@ -106,7 +105,7 @@ BRUNO (S.)--Sine ira, id est, sine odio proximi, sine diffidentia orandum, CLIII
 RADULPHUS.--Cum fide, fiducia et simplicitate petendum est, CLV, 1524 .--Petamus omnia propter Deum, 1691 .--Cum fide, desiderio, perseverantia, humilitate, bonum aeternum quod poscimus, Deum potentem dare credamus, 1802.--Non oremus solis labiis, non tepide, non multiloquio, ibid. --Cum perseverantia. Deus enim non spernit preces pauperum; cum humilitate reputantes nos immundos canes, et ad vomitum sordium nostrarum saepe reversos, ibid. --Oratio debet esse pia, 1901.--Quae fit sola corde, etsi non labiis, Deo accepta est. Susanna tacens dicitur clamasse propter vehementem mentis intentionem, et a Deo audita fuisse, ibid. --Oratio quae solis labiis fit, non est ante Deum acceptabilis, ibid. Bene vigilamus in orationibus, si non solum corpore, sed etiam mente et operibus vigilemus, 1930 .--Qui solo corpore in oratione vigilat, et opere vel mente in peccato dormit, talis non vigilare, sed dormire dicendus, ibid.
 
 
-[0948] {#pl.220.0948}
+[948] {#pl.220.948}
 GUIBERTUS.--Non verba orationis, sed mentem pensat Deus, CLVI, 628 .
 GOFFRIDUS.--Qui ore Deum precatur, et cor ejus quae mundi sunt cogitat, hujus orationem improbat Deus, CLVII, 196 .
 ANSELMUS LAUD.--Orando removenda falsa intentio gentilium, CLXII, 1304 .--Vitandum multiloquium, ibid.
@@ -121,7 +120,7 @@ ROBERTUS PULLUS.--Oratio corde contrito et humiliato prodire debet, CLXXXVI, 915
 ADAMUS SCOTUS.--Necesse est ut cor ab omni phantasmatum inanitate, ante ipsum orationis tempus, praeparetur, CXCVIII, 763 .--Si volumus ut oratio nostra suave aliquid Deo redoleat, abjicere debemus vanas aut pravas cogitationes, 764 .--Orans diligenter in mente attendat quis est ille qui orat, quis ille quem orat, quid sit illud pro quo orat; quomodo orat, ibid. --In nos delinquentibus condonandum, 765 .
 
 
-[0949] {#pl.220.0949}
+[949] {#pl.220.949}
 MARTINUS (S.), Legion.--Tam pura, tamque devota et ab omni sterpitu saeculari remota sit oratio, ut et mente et corpore infirmis obtinere possit salutem, peccatoribus remissionem et cunctis fidelibus aeternam beatitudinem, CCIX, 313 .--Qui veraciter ac devote orat, cum Deo loquitur, ibid.
 ALANUS DE INSULIS.--Inaniter oramus, si spei fiduciam non habemus, CCX, 168 .--Petendum pie, ut informetur oratio; perseveranter, ut eradicata sit intentio; non ex rancore animi cavendum ne pravae cogitationes, sese immisceant, ibid.
 GUNTHERUS.--Si fidelis non est qui petit, nec orare dicitur, nec exaudiri putandus est, quoniam Deus, praeter fidem, nec orari potest, nec orantem exaudire, CCXII, 156 .--Orans si aliud quam bonum, nec orare nec exaudiri dignus est, quia oratio non est nisi de bonis, ibid. --Parcimouia oranti necessaria est, quia venter saginatus et stomachus turgens subtilem et puram orationem non possunt intendere, 206 .--Castrimonia, ut pura et munda Deo praesentetur oratio, quia nihil turpius est quam orationis puritatem libidinis feditate polluere. Humilitas or anti adesse debet, ibid.
@@ -149,7 +148,7 @@ ISIDORUS MERCATOR.--Orationibus est invigilandum, CXXX, 15 .
 PETRUS Cellens.--Necessaria oratio ad praeterita delenda et futura cavenda, CCII, 1129 .
 
 
-[0950] {#pl.220.0950}
+[950] {#pl.220.950}
 ALANUS DE INSULIS.--Orationibus vacandum, CCX, 168 .--Sicut militi sine armis exire ad bellum non convenit, ita Christiano cuilibet sine oratione procedere non expedit, ibid.
 
 ### IV.-- De orationis effectibus.
@@ -174,7 +173,7 @@ Vita Patrum. --Oratio futurae beatitudinis praeludium, LXXIII, 520 .--Contra dae
 GREGORIUS MAGNUS (S.)--Orationis nostrae efficacia, unde nobis suspecta, LXXVI, 42.--Si id quod praecipit Deus facimus, id quod petimus, obtinebimus, ibid. --Non verba, sed desideria cordis exaudit Deus, 238.--Oratio dicitur virgula fumi, 1071 .--Orationis instantia Deus in corde figitur, et lux mentis amissa reparatur, 1083 .--Vis orationis monachorum qua Theodorus juvenis in extremis a daemone oppressus liberatur, 1159 .--Orationis effectus mirabiles, LXXVII, 257 .
 
 
-[0951] {#pl.220.0951}
+[951] {#pl.220.951}
 ISIDORUS (S.)--Oratio pro remedio peccatorum effunditur, LXIII, 679.--Orationibus mundamur, ibid.
 PAULINUS (S.)--Cogitationes hujus saeculi malae et sordidae per orationes puras et vigilias sanctas depelluntur ab anima, XCIX, 225 .--Oratio munitio est animae. Per orationes purissimas omnia nobis utilia tribuuntur a Domino et cuncta noxia effugantur, ibid. --Sicut ex carnalibus escis alitur caro, ita ex divinis eloquiis et orationibus interior homo nutritur et pascitur, ibid.
 BENEDICTUS (S.), Anian.--Oratio vitae nostrae auxilium, conversatio cum Deo, oblivio terrenorum, via ad coelum, CIII, 803 .--Est mater omnium virtutum, ibid.
@@ -196,7 +195,7 @@ MARTINUS (S.), Legion.--Efficacia orationis ostenditur, CCIX, 212 .
 ALANUS DE INSULIS.--Oratio sacrificium est boni odoris, CCX, 168 .--Penetrat paradisum et ascendit usque ad Dei thronum, 169 .--Dicitur virgula, et directa, quia sicut virga ex directo in altum dirigitur, sic oratio in terrena non curvatur, sed ad coelestia inflexibiliter dirigitur. Comparatur fumo, quia sicut fumus ex igne nascens tendit in altum, sic oratio fructuosa ex camino charitatis, orta, ascendit in altum. Per desertum dicitur ascendere, quia animus per quem oratio talis effunditur, ab omni pravarum cogitationum strepitu separatur, ibid.
 
 
-[0952] {#pl.220.0952}
+[952] {#pl.220.952}
 GUNTHERUS.--Apparet quam sit utilis et efficax oratio, quae et in hac vita remissionem accipit peccatorum, et futurae beatitudinis confert securitatem, et tandem ad vitam perducit aeternam, CCXII, 206 .
 
 ### V.-- De orationis tempore et loco.
@@ -217,7 +216,7 @@ GREGORIUS TURON. (S.)--Oratio refectionibus praemittenda, LXXI, 375 .
 ISIDORUS HISPAL. (S.)--Oratio privatis locis opportunius funditur, majusque obtentum impetrat, dum Deo tantum teste depromitur, LXXXIII, 678 .
 
 
-[0953] {#pl.220.0953}
+[953] {#pl.220.953}
 ALCUINUS.--Cum tribulationes a falsis fratribus patimur, invocemus eum, qui nos ut invocemus hortatur, CII, 481 .--Vigilet ad Dominum mane spiritus oretque in ortu surgentis aurorae; ut a luce prima in vesperam sint oculi ejus super nos, et aures ejus ad preces nostras; nostrosque dirigat gressus in viam pacis, ut absque omni errorum scandalo gradientes, non dominetur nostri omnis injustitia, ibid. --Orandum est nobis quotidie cum lacrymis pro diversis plagis quas patimur, 486 .--Non solum diebus singulis, sed et vespere, mane, meridie, imo singulis quibusque horis diei, tota cordis intentione laudem Domino offeramus, 485 .--Post decursum totius diei spatium, cum ad lectulos accedimus dormitum, votis omnibus rogemus dormitum, 490 .
 SMARAGDUS.--Sine intermissione orandum, CII, 651 .
 BENEDICTUS ANIAN. (S.)--Oratio ante et post cibum, CIII, 1153.--Ante et post opus manuum, 1195 .--In exita monasterii, 1227 .--Ante somnum, 911.
@@ -239,7 +238,7 @@ HIERONYMUS (S.).--Nullus dignus orare pro peccatoribus, XXIV, 775 .--Stultum est
 AUGUSTINUS (S.).--Orandum pro persecutoribus Ecclesiae, XXXIII, 637 .--Pro inimicis et persequentibus, XXXVIII, 120 , 806 .--Orare pro inimico tuo si didiceris, ambulas in viam Domini, XXXV, 1985 .--Injuriam Deo facit qui eum orat, ut inimicum suum premat, XXXVI, 436 .--Oratio nostra facit eleemosynas, cum pro inimicis ut pro amicis profunditur, XXXVIII, 1044 .--Quare nunc Ecclesia orat pro inimicis, et in novissimo judicio non orabit, XLI, 737 .--Gratior est Deo pro fratre deprecatio, ubi sacrificium charitatis offertur, XXXIII, 87 .--Orent pro se invicem omnia membra; caput pro omnibus interpellat, XXXV, 1985 .--Oratur pro infidelibus ut credant, XXXVIII, 914 , 915 .--Qui sacerdos stans ad altare exhortetur populum orare pro infidelibus, catechumenis, fidelibus, XXXIII, 978 , 988 .--Orat sacerdos Deum clara voce ad altare, ut incredulas gentes ad fidem suam venire compellat, 988 .--Oratio pro quibus et contra quos impendenda, XXXVI, 248 , 438 .--Orare contra quemquam non licet, XXXIV, 1265 .--Oratio pro mortuis ad altare, XXXII, 780 .--Oratio pro defunctis, XLI, 737 , 738 .--Orationis formula ad Deum per merita omnium sanctorum pro se et universis, XL, 939 .--Preces in toto mundo uniformiter celebratae pro idololatris, Judaeis, etc., XLV, 1759 .--Orandum pro omnibus, XXXIX, 2287 .--Orandum ut Deus det, quod ut habeamus jubet, XL, 443 .--Ut datum conservet, ac nondum datum suppleat, 444 .--Ut Dei dona in vobis augeantur, XXXVII, 1048.--Quod nondum accepimus, nos accepturos esse fidamus, XL, 444 .--Nolite aliquid a Deo quaerere, nisi Deum, XXXVIII, 1481 .--Quid erit mihi, quidquid mihi dederis praeter te, 1469 .--Orationis remedium contra peccata accepimus post integritatem remissionis, 752 .--Orandum est a Domino ne peccemus, XXXIII, 775 .--Oranda beata vita, caetera propter ipsam, 497 , 499 , 503 , 505 .--Beneficia aeterna et temporalia quomodo petenda, XXXVIII, 497 --Temporalia a Deo petentes, nihil petunt, 794 .--Multi clamant ad Dominum pro temporalibus rebus, vix quisquam propter ipsum Dominum, XXXVI, 1974.--Necessaria corporis a solo Deo petenda, non a daemoniis, 752 , 753 .--Orandum est ut incolumitas, amicitia, sufficientia habeantur, aut si jam adsint, teneantur, XXXIII, 499 .--Oremus ut valeamus quod voluerimus. cum Deo donante recte sapuerimus. 990 .--Quae mala sunt non postulanda a Deo, XXXV, 1824 .--Toto corde, tota mente peccatorum indulgentia et gratia Dei expetenda, XXXIX, 2281 .--Petitur quod Deum audire delectet et nobis expediat, XL, 939 .
 
 
-[0954] {#pl.220.0954}
+[954] {#pl.220.954}
 PROSPER (S.).--Deus vult pro omnibus orari, LI, 664 .--Ecclesia pro omnibus orat, ibid.
 PETRUS (S.) CHRYSOLOGUS.--Orandum ut aeterna bona credere, videre; tenere possimus, LII, 374.
 SALVIANUS (S.).--Orandum pro inimicis nostris, LIII, 58 .
@@ -258,7 +257,7 @@ LANFRANCUS.--Orare Dominum propter temporalia, non est orare Deum, CL, 717 .
 JOANNES Carth.--Petenda est indulgentia peccatorum, non eorum tantum quorum nobis conscii sumus, sed in quibus ignoranter lapsi sumus, CLIII, 914.--Agnitio et operatio divina voluntatis, salus aeterna, ibid. --Orandum est pro universis Ecclesiae rectoribus, pro quibuslibet vel in nostro proposito, vel in sancta conversatione degentibus, 918 .--Pro universis Ecclesiae gradibus; pro his qui in spiritali vel corporali tribulatione positi sunt; pro infidelibus, ibid.
 
 
-[0955] {#pl.220.0955}
+[955] {#pl.220.955}
 BRUNO (S.).--Orandum esse pro omnibus demonstratur, CLIII, 437 .
 RADULPHUS.--Pro fratribus orandum, CLV, 1901.--Pro haereticis et infidelibus, et in Spiritum sanctum peccantibus, non ita orare tenemur, ibid. --Non petendum nisi quod ad charitatem Dei et ejus mandata pertinet, 1505.--Otiose et male petunt, qui res temporales quibus abundant, sibi multiplicari petunt, et qui res non sibi necessarias, imo sibi inutiles, et honores, et administrationes petunt, 1523 .--Postulanda praecipue sapientia, ibid. --Petamus non transitoria, sed aeterna, non terrenam substantiam, sed tantum animae nostrae salutem, 1801.--Qui vana postulat et vane, vanus est. Qui mortem vel damnum aut ultionem inimici sui petit, malus est, ibid. --Non petamus mala a Domino, nec vana; ut quidam faciunt petentes divitias, gloriam, honores, voluptates, et gaudia mundana, sed potius petamus bonum immutabile, ut gaudium nostrum sit plenum, 1895.--Qui sine conditionis discretione petit temporalia, stulte petit, nec exaudiri meretur, 1896.
 ANSELMUS (S.).--Non inconvenienter fiunt in Ecclesia preces pro schismaticis et haereticis, Judaeis et Gentilibus, CLVIII, 581.
@@ -276,7 +275,7 @@ AMBROSIUS (S.).--Est interioris clamor affectus, qui auditur e coelo, XV, 1542 .
 AUGUSTINUS (S.).--Orandum in templo mentis, XXXII, 1195 .--Non recte oratur, nisi in intimis cordis, XL, 144 .--Multorum oratio sonum habet, vocem non habet, XXXVII, 1809.--Orat desiderium, etsi lingua taceat, XXXVIII, 498 , 820 .--Dignior ex oratione sequetur effectus, quem ferventior praecedit affectus, XXXIII, 502 .--Ipsius desiderium, oratio est; et si continuum desiderium, continua oratio, XXXVI, 404 .--Meditatio, quasi mentis dilatio, XL, 987 .--Quid sit, 802 , 803 , 816 , 997 .--Meditationis officium, 997 .--Utilitas, 943 .--Effectus, 816 .--Quae nobis sint meditanda, 846 , 943 .--Meditetur quae Dei sunt fidelis cum vacat, XLV, 1877 .--Meditationum liber, XL, 901 .--Contemplationis cum meditatione et oratione collatio, 998 , 1002 .--Contemplationes multae, 955 , 984 .--Contemplantis animi varii affectus, 1003 .--Contemplationis pennas hic interim anima Deum sitiens postulat, 935 , 953 .--Contemplatione homo fit totus spiritualis, 1000 .--Contemplationis meritum, XXXIX, 1941 .--Suavitas, XL, 791 , 804 , 826 , 922 .--Gustus ejus non est perpetuus, 1001 .--Contemplationis impedimenta, 1004 .--Contemplatio, XXXVIII, 925 .--Contemplationis rerum coelestium excellentia, XXXIII, 128 .
 
 
-[0956] {#pl.220.0956}
+[956] {#pl.220.956}
 PROSPER (S.)--Qui in secreto cordis orat, in conspectu Dei orat, LI, 404 .
 LEO MAGNUS (S.).--Meditationibus sacris frequenter vacandum, LIV, 186 .
 BENEDICTUS (S.).--Oratio mentalis, LXVI, 484.
@@ -290,7 +289,7 @@ HILDEBERTUS.--Contemplatio et sacra Scriptura cella vinaria unde spiritualiter a
 HUGO A S. VICTORE.--Meditatio quid sit, CLXXVI, 399 .--Ejus tria genera, 993 et seqq. --Contemplatio Dei multiplex. CLXXVII, 545 . 546 .--Contemplativorum ordines tres, 649 .
 
 
-[0957] {#pl.220.0957}
+[957] {#pl.220.957}
 BERNARDUS (S.).--Meditatio doctrinae evangelicae commendatur, CLXXXIII, 313 .--Meditatione et oratione ascendimus, 509 .--Meditari coelestia quam jucundum, CLXXXII, 792 .--Meditatio mysteriorum Christi, CLXXXIII, 553 .--Meditatio quid, CLXXXIV, 475 .--Est conscientiae aegrotantis medicamentum, 969 .--Meditationis pia suspiria coram Deo quam efficacia, 975 .--Meditationis officium, 476 .--Contemplatio quid, CLXXXII, 744 .--Ejus vis et natura, CLXXXIII, 1188 .--Ejus objectum, 671 .--Reparatio ad contemplationem quae necessaria, 1006 .--Contemplationis duo genera, 1076 .--Impedimenta, quae, et quomodo removenda, CLXXXII, 950 .--Suavitas, CLXXXIII, 170 .--Somnus et quies, 62 .--Effectus 550 .--Utilitas, 497 .--Contemplatio triplex, 229 .--A contemplatione quae nos avertant, 483 .--Eam impediunt tenebrae peccatorum, recordatio eorum, cura terrenorum, 1005 .--Eorum remedia, ibid.
 WOLBERO.--Contemplatio intellectibilis ad naturam et intelligibilem incomparabilis est, CXCV, 1071 .--Contemplationis tres sunt partes, ibid.
 RICHARDUS.--Meditatio quomodo surgat in contemplationem, et contemplatio desinat in meditationem, CXCVI, 62 .--Quid sit, 67 --Cur sit ferculum, 499 .--Meditatio et contemplatio quae sint, 1102 .--Meditatio quem fructum pariat, 1301 .--Contemplationis gratiam obtinere quam sit arduum, 52 .--Contemplationum genera duo, 61 .--Contemplatio divinorum quam sit suavis et jucunda, 274 .--Contemplatio fervorem excitat, 506 .
@@ -311,7 +310,7 @@ LAURENTIUS (S.).--Perseverantia in oratione mulieris Chananaeae, quae magis apor
 Vita Patrum. --Orat jugiter Posthumius, LXXIII, 429 , 430 .--Orat extensis manibus Josaphat, 588 .--Certis horis Zosimus, 676 .--Orat Arsenius a solis occasu usque ad ortum, 806 --Orat quidam manducans, 941 .--Orat centum vicibus flexis genibus in nocte Christophorus, LXXIV, 172 .--Orandum quomodo docent Lucius et Macarius, LXXIII, 806 .--Oratio Abraham pro gentilium conversione, 285 .--Manum barbari se occidere conantis obrigescentem sanitati restituit, LXXIV, 153 .--Adelphii monacham liberat, 185 .--Apollo reddit idolum colentes cum suo deo immobiles, LXXIII, 1158 .--Eosdem solvit, ibid. --Antonii diabolum superat, 128 .--Astionis et Epicteti etiam pro inimicis, 404 .--Barlaam ad Deum pro Josaphat, 599 .--Basilii leprosum sanat, 306.--
 
 
-[0958] {#pl.220.0958}
+[958] {#pl.220.958}
 Besarionis aquam maris dulcem reddit, 808.--Besarionis per quatuordecim dies jugiter orantis manibus in coelum extensis, 941.--Cyriaci lasso et aestuanti nubem impetrat, LXXIV, 146 .--Eumdem amicis quos fugit invisibilem facit, ibid. --Davidis ignis exstinguitur, 213 .--Jacobi Nisibitae irritas reddit hostium molitiones, 184 .--Joanni solvit navem incantatam, 160 .--Josaphat pro patris anima, LXXIII, 584 .--Ejusdem ad Deum, 599 .--Innocentii furtum detegit, 1190 .--Juliani febrem pellit, LXXIV, 817 .--Militis cujusdam septies in die repetita, 154 .--Nautae cujusdam religiosi pluviam miraculosam impetrat, ibid. --Nicolai salvat quem Sarraceni interimere conantur, 1198 .--Pachomii pro se affligentibus monachis, LXXIII, 252 .--Ejusdem expostulatoria cum Deo, 262 .--Ejusdem curat ictum a scorpione, 268.--Posthumii catervas daemonum fugat, 438.--Publii diabolum emissarium Juliani sistit, 1002 .--Senis pluviam impetrat, 1165 .--Idem Simeonis Stylitae, 330 .--Suri navem et secundum ventum impetrat, 1165 .--Theodori nobilis adolescentis ad Deum, 248 .--Theodosii fontem in scopulo impetrat, LXXIV, 156 .--Theoni latrones reddit immobiles, LXXIII, 1154 .--Zachaei pestem avertit, LXXIV, 187 .--Zebinae assidua, 94 ,--Oratione Theodori aqua maris dulcescit, 207 .
 Orationes Antonii, LXXIII, 130 .--Orationes plurimas omni die Simeon Stylita Deo offert, LXXIV. 109 .--Orationes virgo fundit, quotidie DCC, LXXIII, 1122 .--Orationes facit Macarius eundo XXIV, et totitem redeundo, 1110 .--Orationes Paulus de Pherne recitat trecentas et totidem calculis utitur, 1122 ,--Orationibus vacat Josaphat, 558 .
 ALCUINUS.--Orationes monachorum, CII, 502 ; S. Augustini, 543 ; Aurelii Prudentii, ibid.; S. Ambrosii, 545 ; S. Benedicti, 552 ; S. Cypriani, 567 ; S. Eugenii Toletani, 579 ; S. Gregorii papae, 585 ; S Hieronymi, 605 ; S. Columbani, 608; Alcuini in nocte; Salomonis, in dedicatione templi, C, 720 .--Poetae ad duodecim apostolos, CII, 769 .
@@ -332,7 +331,7 @@ IX.-- De paganorum et haereticorum precibus.
 TERTULLIANUS.--Orabant Judaei ter per diem. I, 193.--Eorum litterales orationes, 579.--Orabant ethnici deos suos, praevio monitore, 443.--Precabantur expansis manibus, 412.--Ad Orientem conversi, 371.--Sed idolalatria et quolibet scelere polluti, 465.
 
 
-[0959] {#pl.220.0959}
+[959] {#pl.220.959}
 HIERONYMUS (S.).--Quid de Pelagii oratione, XXIII, 585 .
 AUGUSTINUS (S.).--Orationes quas facit Ecclesia pro infidelibus, ut convertantur, aut pro fidelibus, ut augeatur in eis fides et perseverent, destruunt Pelagiani, XLII, 748 .
 EUGYPPIUS.--Orationem Dominicam quomodo interpretantur Pelagiani, LXII, 986.

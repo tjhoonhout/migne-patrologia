@@ -1,17 +1,17 @@
 ---
-id: pl.149.1195
-sigla: pl.149.genealogy-of-the-dukes-of-normandy
+id: pl.149.1195.la
+work: pl.149.1195
 title: "Genealogy of the Dukes of Normandy"
-work: "Genealogy of the Dukes of Normandy"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 149"
+authority-type: father
+edition: "PL 149"
 columns: "149"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1195.xml)"
 status: current
-anchors: "sigla.reference — {#pl.149.colN}"
+anchors: "migne-column — {#pl.149.colN}"
 ---
 
 # Genealogy of the Dukes of Normandy
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.149.colN}"
 **Author**: Uncertain author  
 **Series**: PL 149  
 **Columns**: 149  
-
 [149] {#pl.149.149}
 Genealogia ducum Northmannorum
 APPENDIX PRIMA. GENEALOGIA DUCUM NORTHMANNORUM. Ex veteri codice Ms.

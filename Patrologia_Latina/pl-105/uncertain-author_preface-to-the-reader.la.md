@@ -1,100 +1,99 @@
 ---
-id: pl.105.1799
-sigla: pl.105.preface-to-the-reader
+id: pl.105.1799.la
+work: pl.105.1799
 title: "Preface to the Reader"
-work: "Preface to the Reader"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 105"
-columns: "105–0022B"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 105"
+columns: "105–22B"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1799.xml)"
 status: current
-anchors: "sigla.reference — {#pl.105.colN}"
+anchors: "migne-column — {#pl.105.colN}"
 ---
 
 # Preface to the Reader
 
 **Author**: Uncertain author  
 **Series**: PL 105  
-**Columns**: 105–0022B  
-
+**Columns**: 105–22B  
 [105] {#pl.105.105}
 Praefatio ad lectorem
 PRAEFATIO AD LECTOREM.
 I. Qui diu latuit Liber Diurnus Romanorum pontificum, in lucem prodit: cur enim latere pergeret, cum nihil eo sit, aut opportunius ad studiosorum cupiditatem explendam, aut utilius ad veterem Historiam Ecclesiasticam, aut necessarium magis ad maledicorum ora obstruenda, aut honorificentius ad sedis Apostolicae dignitatem adversus Honorii calumniatores?
 
 
-[0011A] {#pl.105.0011a}
+[11A] {#pl.105.11a}
 II. Romani Diurni nomine appellatur Codex, in quo, praeter formulas scribendi, quibus sexto septimoque et octavo saeculo, atque etiam nono, summi pontifices uti solerent: continentur insuper ordinationes summi pontificis et episcopi suburbicarii, cum suis omnibus adjunctis; professiones fidei; privilegia, praecepta, concessiones, aliaque hujuscemodi non pauca.
 
 
-[0011B] {#pl.105.0011b}
+[11B] {#pl.105.11b}
 III. Ignotus non fuit veteribus recentioribusque, sive canonum collectoribus, sive aliis illustribus Scriptoribus. Olim certe meminerunt Yvo Carnotensis, Gratianus, Anselmus Lucensis, cardinalis Deusdedit: meminerunt etiam nostra patrumque aetate Antonius Augustinus, Baronius, Labbeus, et qui ab ipso acceperunt.
 IV. Yvo Carnotensis parte IV. sui Decreti capite CXXXII. quod inscribitur de octo universalibus Conciliis, refert ex Libello Diurno partem professionis fidei Romani pontificis: « Sancta octo universalia Concilia, id est, I. Nicaenum, II. Constantinopolitanum, III. Ephesinum, IV. Chalcedonense, V. item Constantinopolitanum, VI. item Nicaenum, VII. et VIII. quoque Constantinopolitanum, ad unum usque apicem immutilata servare, et pari honore et veneratione digna habere, et quae praedicarunt et statuerunt, omnimodis sequi et praedicare; quaeque condemnaverunt, ore et corde condemnare profiteor. »
 
 
-[0011C] {#pl.105.0011c}
+[11C] {#pl.105.11c}
 V. Eadem habentur lib. II. Panormiae capite CIII. atque etiam apud Gratianum distinct. XVI. ubi in notis legitur: « Integram professionem fidei, quando quis in Romanum pontificem promovebatur, refert Deusdedit cardinalis in Collectione Canonum, quae servatur in Bibliotheca Vaticana. »
 VI. Hunc locum cum vocaret ad examen dial. 20. Antonius Augustinus, haec addit: Is liber (Diurnus Romanus) non exstat, quod sciam, hoc titulo, professionis tamen vidi aliquot exempla. Quin etiam in Epitome juris pontificii veteris libro V. tit. X. cap. 54. maximam ejusdem professionis partem exhibet. Integram ex ejusdem Augustini chartis Baronius in Annales ad annum 869. contulit, multis tamen interpolatis, quibus etsi caret in Diurno, opus erat nihilominus, ut ad noni saeculi usum aptaretur.
 
 
-[0011D] {#pl.105.0011d}
+[11D] {#pl.105.11d}
 VII. Vetustissimi Codicis quaternionem unum, aut alterum viderat eruditus Labbeus, fragmentumque inde cum illustrissimo Marca et Joanne Launoio communicaverat; eratque Marca, quod acceperat, inserturus Dissertationi quam de Honorio scribere meditabatur. Launoius accepto usus est in Epistolis, aliisque passim scriptis.
 
 
-[0012A] {#pl.105.0012a}
+[12A] {#pl.105.12a}
 VIII. Jamdudum expetitus est ab eruditis, quamvis ex minima parte notus: pars nempe desiderium totius fecit, et illud quidem eo majus, quod neque levi, neque temeraria opinione creditum est, ex monumento tanti momenti, tamque celebrato et antiquo, erui posse plura, quae Ecclesiasticam Historiam illustrent, remque Fidei juvare possint.
 IX. Nunc primum in lucem nostra qualicumque opera, integer, meo quidem judicio, producitur. Cur diu suppressus sit, fecit vehemens aliunde occupatio, qua sum impeditus: cur tandem prodeat, fecit haec una, vel sola, vel potissima causa, ut motam de Honorio quaestionem, magnaque animorum contentione non tam agitatam, quam vexatam ostenderem ita componi posse, vel ipso centum fere summorum pontificum judicio, ut neque sedis Apostolicae, cujus meum colendae studium nulli velim esse impar, fides unquam vitiata dicatur; neque incredibiles fingantur actorum sextae synodi, aliorumque veterum monumentorum corruptiones, quod ab historica doctrina mirum quantum abhorret; neque sexta synodus, cui legati sedis Apostolicae praefuerint, erroris arguatur; neque Honorius, quamvis omnino fuerit purus Monothelismi, culpa caruisse putandus sit.
 
 
-[0012B] {#pl.105.0012b}
+[12B] {#pl.105.12b}
 X. Manuscriptus porro Codex, unde accuratur editio, praeterquam quod optimae notae est, suam insuper nongentorum circiter annorum aetatem proprio Latini caracteris modo loquitur; et ut caracter sileret, suadent tamen reliqua, nam cum recensentur summi Pontifices, Concilia et Imperatores, in eo sistitur, unde facile aetas innotescat. Inter Pontifices postremi appellantur Martinus I. et Agatho, ex quibus ille anno 665. iste anno 682. obiit: inter generalia Concilia ultimum memoratur sextum, quod habitum anno 680. etsi aliorum meminisse opus erat, vel maxime, si jam exstitissent. Inter imperatores Constantinus Pogonatus extremum locum occupat, diciturque nuper coegisse sextum concilium; Pogonatus vero obiit anno 685.
 
 
-[0012C] {#pl.105.0012c}
+[12C] {#pl.105.12c}
 XI. Collectus est igitur Diurnus post annum 685. sed quo tempore? cum de ordinatione summi pontificis inter formulas numerentur duae, quibus ad exarchum scribebatur. Cumque exarchi instituti sint anno 567. pulsi anno 752. necesse est fateri, collectum esse eo temporis intervallo, quod ab anno 567. ad annum 752. effluxit.
 
 
-[0012D] {#pl.105.0012d}
+[12D] {#pl.105.12d}
 XII. Si vera essent duo, quae Baronius ex Anastasio bibliothecario prodit; alterum a Constantino Pogonato restitutam fuisse Ecclesiam Romanam in jus suum eligendi ac ordinandi pontificis, remissumque debitum petendae ab imperatore et exarcho assensionis: alterum, Joannem V. aliosque consequentes successores, ea libertate postmodum ad usque tempora Caroli Magni consecratos, affirmandum esset, collectionem hanc factam esse ante annum 685. quando quidem Joannes V. in sedem Apostolicam ascendit anno 685. die 22. aut 23. Julii. Verum quae Baronius tradit, explicatione egent, et epocha inde collecta a veritate Historiae abhorret: nam fidei professiones duae Constantini jam defuncti meminerunt. Defunctus vero est anno 685. mense Septembri, duobus fere mensibus post Joannis ordinationem.
 
 
-[0013A] {#pl.105.0013a}
+[13A] {#pl.105.13a}
 XIII. Nihil probabilius dici posse reor, nihil definiri certius, quam quod ad Gregorii II. prima tempora pertineat, sitque compositus paulo post annum 714. id enim si ponatur, congruent omnia, consentientque tum inter se, tum Historiae, ut in observationibus annotabitur, prout sese res et temporis notae offerent.
 
 
-[0013B] {#pl.105.0013b}
+[13B] {#pl.105.13b}
 XIV. Est iste porro Liber Marculfi Formulis aetate posterior, si modo vere affirmetur Marculfus anno 660. scripsisse; argumento tamen praestat: nam formulas continet Marculfianis regalibus et pagensibus eo commendabiliores, quod Ecclesiasticae sint, quod pontificiae, quod ad historiam conducibiliores, quod non contrahantur angustiis unius regni, quod Latinitatis magnam partem melioris, quod ex antiquioribus excerptae. Plures enim desumptae sunt ex epistolis Gregorii Magni aliorumque pontificum, aliquando integrae, aut paucis immutatis, aliquando ex parte tantum: quod in notis indicabimus.
 
 
-[0013C] {#pl.105.0013c}
+[13C] {#pl.105.13c}
 XV. Quod autem dixi de formulis, quoad locum unde haustae sunt, non perinde intelligi debet de professionibus fidei, aliisque ad ordinationem, tum summi pontificis, tum episcopi pertinentibus: id enim aut fere totum, aut magnam partem, desumptum videtur ex iis, quae in ordinatione pontificum, paulo post sextam synodum, contigerunt: nam professiones fidei a superioribus pontificibus emissae, cum pontificatum capesserent, multum differunt ab iis, quas edimus, ut ex collatione patebit.
 XVI. Quantum laboris poni debuerit in emendando Codice, quem imperita manus describendo vitiaverat, vix ego ipse mihi credo; religiose tamen cavi, vie quid corrigerem, praeter soloecismos, ineptasque vocum, vel transpositiones, vel distractiones, vel conjunctiones, vel repetitiones, vel etiam omissiones: correxi vero, quoties licuit, non aliunde quam ex libris, unde formulae desumptae sunt, praesertim ex Regesto Gregorii Magni aliorumque pontificum epistolis.
 
 
-[0013D] {#pl.105.0013d}
+[13D] {#pl.105.13d}
 XVII. Notas addidi, quibus erat opus; quod nemo qui legerit non est facile fassurus: eas vero non rejeci in alteram voluminis partem, quod quidam solent, doctus experientia, rejectas procul a textu, aut laboriose legi, atque ita lectorem, vel exoptatum fructum non capere, vel cum obscura offendit, fastidiose librum abjicere.
 
 
-[0014A] {#pl.105.0014a}
+[14A] {#pl.105.14a}
 XVIII. Visa sunt autem tria in notis potissimum exponenda, Historica, Dogmatica, et quae dicuntur Critica. Historica dico, quaecunque ad afferendam Historiae lucem conducunt; Dogmatica, quae fidem Apostolicae sedis conceptis expressisque verbis exponunt; Critica, quae ad intelligentiam vocum rituumque veterum conferunt.
 XIX. Tam pretiosis tamque utilibus venerandae antiquitatis monumentis ausus est, ut quidem suspicor, interpolator aliquis recentiora quaedam et vilia, aut inserere, aut saltem addere. Hujusmodi sunt aliqua Apostolicae auctoritatis privilegia, non longe distantia ab iis, quae eruditis non admodum probantur: nam interminationes damnationis, cum Satana ejusque Pompis, et proditore Juda, factae a summis pontificibus, adversus ipsos quoque sedis Apostolicae successores, pro rebus non gravissimis, vel supposititiae sunt, vel sequioris aevi. Sed de singulis sigillatim in notis.
 
 
-[0014B] {#pl.105.0014b}
+[14B] {#pl.105.14b}
 XX. Complectitur Liber Diurnus, quem integrum, opinor, edimus, titulos omnino centum et quatuor. In Codice manuscripto describuntur illi continua serie, sine ulla vel divisione operis in partes, vel distributione partium in capita, vel capitum distinctione pro diversis argumentis. Id vero non mirum, siquidem veteribus ejusmodi rebus non raro accidit: quis enim, ut sileam confusissimas plurimas canonum collectiones, quis, inquam, in Marculfianis Formulis ordo? quae dispositionis ratio?
 
 
-[0014C] {#pl.105.0014c}
+[14C] {#pl.105.14c}
 XXI. Verumtamen qui videtur ordo deficere, facile potest suppleri, si Diurnus totus divisus fuerit, ut revera est, quamvis non indicetur, in duas partes; parsque prior sex capita complectatur; posterior unum, sed prolixum, atque ita septem omnino capita existant.
 Primum. De superscriptionibus et subscriptionibus, sub quo duodecim tituli.
 Secundum. De ordinatione summi pontificis, sub quo undecim tituli.
 Tertium. De ordinatione episcopi a summo pontifice, sub quo tituli novemdecim.
 
 
-[0014D] {#pl.105.0014d}
+[14D] {#pl.105.14d}
 Quartum. De usu pallii, sub quo tituli quatuor.
 Quintum. De personis et locis sacris, sub quo novemdecim pariter tituli.
 Sextum. De rebus Ecclesiae procurandis et alienandis, sub quo tituli unus et viginti.
@@ -102,7 +101,7 @@ Septimum. De diversis privilegiis apostolicae auctoritatis, sive de eximendis, d
 XXII. Ad id autem quod dixi de continua serie, qua, sine idonea partitione, formulae in MS. Codice describuntur, addendum est, magna etiam confusione permisceri plura, quae quod nullam habeant affinitatem, ratio jubet separari, suoque ordini restitui: id vero praestare conatus sum, nec ullus, opinor, improbabit factum, qui perturbationem fuerit intuitus: ea vero ut pateat, duos exhibeo diversos pugnantesque libri Diurni syllabos, alterum Romani Codicis, alterum nostri.
 
 
-[0015A] {#pl.105.0015a}
+[15A] {#pl.105.15a}
 XXIII. Apographum ex Urbe multis abhinc annis transmissum sic se habet.
 
 ### INDEX FORMULARUM CODICIS MS. ANTIQUISSIMI.
@@ -110,7 +109,7 @@ INDEX FORMULARUM CODICIS MS. ANTIQUISSIMI.
 Principio quatuor folia corrosa perierunt; principium tamen in reliquiis adhuc agnoscitur. Indiculum epistolae faciendae . . . . . Superscriptio ad princip . . . . . Domino piissimo, etc. Petitio episcopi. Ad laudem summi certum est pertinere, Petitio dedicationis oratorii. Domino sancto et Victori ac triumphat . . . . Caeterorum capitum, aut formularum vestigia nulla supersunt. Incipit deinde folium quintum ab hisce verbis. Ordines praetendentes nulla ratione suscipiant, etc., quae videtur esse forma vel indiculum de officio episcopi. Sequuntur deinde ordine hic infrascripta capita. Formata quam accipit episcopus. Illis presbyteris diaconibus, etc. Synodale, ut episcopus alterius civitatis in alia Ecclesia possit incardinari. Praeceptum de adunandis Ecclesiis. Postquam hostilis, etc. beatissimo, etc. Responsum oratorii dedicandi. Ill. petitorii nobis insinuatione. Responsum de sperando sanctuaria. Ill. sanctuaria beati, etc. De levandis sanctuariis. Ill. in oratorio. De dando beneficia S. Angeli. Ill. ut Beneficia. Responsum de dedicando oratorio intra monasterium monachorum. Religiosis desideriis. De condendis reliquiis intra monasterium. Religiosis desideriis, etc. De recondendis reliquiis intra episcopium. Quoniam dilectio tua. etc. Responsum. Basilicam, quam dilectio tua, etc. Item responsum. Oblationem dilectionis tuae, etc. Episcopo de levandis sanctuariis. Noverit fraternitas tua, etc. Item responsum. Basilicam quam dilectio, etc. Item responsum. Ill. et Ill. in solo sibi concesso, etc. Item responsum. Petitionem dilectionis tuae, etc. De altari dedicando. Relationis tuae, etc. De recondendo corpore Sanctorum. Ille filius noster, etc. Basilica quae post incendium reparatur. Basilicam quam, etc. Basilica quae post ruinam juxta ipsam alia constructa est. Quoniam beati, etc. Petitio de dedicando Baptisterio. Votiva solemnitas, etc. Responsum dedicandi Baptisterium. Ille filius noster, etc. Item responsum. Ille petitoria nobis, etc. Privilegium. Quoniam semper sunt concedenda, etc. Praeceptum de commutando loco. Quanquam rei commutatio, etc. Praeceptum auctoritatis de faciendis chartulis. Quaecunque ad Ecclesiam, etc. Item aliud de facienda chartula. Quamvis ea, quae legaliter, etc. Praeceptum de commutando mancipio. Ille abbas monasterii, etc. Praeceptum de donando puero. Nihil sibi subtrahit, etc. Praeceptum libertatis. Domino credimus Deo nostro, etc. Episcopo de ordinando presbytero. Presbyter qui Basilicae, etc. Item de ordinando presbytero. Filius ille noster postulavit, etc. Invitatorium ad episcopum in natale papae. Dei nostri misericordia, etc. Excusatoria. Scripta fraternitatis tuo, Excusatoria quando episcopus infirmatur. Et natalis nostri, etc. De usu pallii. Si pastores ovium, etc. Item aliud. Officium sacerdotis assumere, etc. Item aliud. Pallii usum, quem ad sacerdotalis, etc. Item aliud episcopis Siciliae. Apostolicae sedis benevolentia, etc. Tractoria. Ecclesiasticae causae non recepit, etc. Item Tractoria. Praesentium latores pro sua devotione, etc. Praeceptum eunte ordinatore in patrimonio. Salubri providentia, etc. Item aliud eunte rectore in patrimonnio. Quoniam in ordinando, etc. Colonis et familiae massarum, sive fundorum in provincia illa constitutae Ad sollicitudinem vos illius sedis nostrae, etc. Praeceptum commendatitium eunte rectore in patrimonio, ad judicem provinciae. Qui in actione positus, etc. Item ad Patricium. Qui illos protegit, etc. Item ad Episcopos. Illi notario sanctae nostrae Ecclesiae, etc. De ordinatione Pontificis. Psallunt secundum consuetudinem, etc. De electione Pontificis ad Principem. Cum non sine divinae, etc. Nuntius ad Exarchum de transitu. Superscriptio. Domino excellentissimo. Novit humanis rebus, etc. Judicibus Ravennae. Superscriptio. Domino eminentissimo, Si beneficia, etc. Praeceptum de concedendo puero in Monasterio. Ad Apocrisiarium Ravennae. Superscriptio. Dilectissimo fratri . . . . Dudum obitum, etc. Praeceptum de concedendo Monasterio. Convenit Apostolico, etc. Item aliud. Semper in religiosis, etc. Praeceptum de concedendo Xenodochio. Petentium desideriis, etc. Item aliud. Qui in commissis sibi, etc. Praeceptum de Praepositatu. Quantum nos fidelium, etc. Praeceptum, quando fiet absens Subregionarius ac Regionarius. Qui in commissis, etc. Praeceptum, quando laicus tonsuratur, et fit Regionarius. Quos bonae vitae, etc. Nihil credimus minui, etc. Praeceptum de concedendo puero. Exemplo pastoralis benignit., etc. Promissio fidei Episcopi. In nomine Domini, etc. Promitto, etc. Ego, etc. Cautio Episcopi. In nomine Domini Dei salvatoris nostri, etc. Indiculum Episcopi. In nomine Domini. Imperante, etc. Indiculum Episcopi de Langobardia. In nomine Domini, etc. Privilegium Monasterii in alia provincia constituti. Si semper sunt, etc. Decretale, quod legit Diaconus quando Episcopus discutitur. Destitutis, etc. Ad hoc Apostolicae sedis officium, dilectissimi filii, Item aliud, quod legit Diaconus. Electio in qua, etc. Item aliud ejusdem. Desideria venerandorum canonum, etc. Praeceptum aliud de concedendo puero. Credimus ad augmentum, etc. Decretum Pontificis. Inter caetera quae summae divinitatis, etc. Indiculum Pontificis. Ille misericordia Dei diaconus et electus, etc. Sub hoc capite continentur alia duo sine titulo. Primum continet professionem fidei. Ille episcopus sanctae Catholicae, etc. etc. Alterum continet sermonem, sive alloquium. Ille Episcopus sanctae Catholicae, etc. Hodierni diei festiva jucunditas invitat nos, dilectissimi, etc. Diversa privilegia Apostolicae auctoritatis. Ille Episcopus servus servorum, etc. Privilegium Monasterii. Creditae speculationis impellimur, etc. Privilegium. Spiritalium praemiorum munificentia, etc. Privilegium. Cum magna nobis sollicitudine insistit cura, etc. Privilegium. Convenit Apostolico moderamini, etc. Privilegium. Cum exarandis Dei laudibus, etc. usque ad ea verba, cum propriis congregationibus quae Item Privilegium. Tanto plus Ecclesiasticae res, etc. Aliud Privilegium. Divina nos saluberrima praecepta, etc. Privilegium. Cum piae desiderium voluntatis, etc. Prologum judicatum Privilegii. Dum pro exequendis justitiae, etc. Privilegium de Diaconiis. Dum pro adipiscendis, etc. Privilegium. Supernae miserationis respectu, etc. Privilegium. Summam gerentes sollicitudinem, etc. Privilegium confirmationis. Quaeque intuitu pietatis gerimus, etc. regulariter in Psalmis.
 
 
-[0018B] {#pl.105.0018b}
+[18B] {#pl.105.18b}
 Caetera desunt, nihil autem praeter ultimum illud folium deesse videtur.
 
 ### In codice nostro MS. sic legitur.
@@ -118,6 +117,6 @@ In codice nostro MS. sic legitur.
 Superscriptio ad regem. Incipit superscriptio ad Principem. Domino piissimo, etc. Superscriptio ad Augustam. Dominae piissimae filiae, etc. Superscriptio ad Patritium. Domino excellentissimo, etc. Subscriptio ad Comitem Imperialis obsequii et Exarchum. Incolumem excellentiam, etc. Superscriptio ad Consulem. Domino eminentissimo filio, etc. Decretale, quod legit Diaconus designato Episcopo. Superscriptio ad Patriarcham. Dilectissimo fratri, etc. Superscriptio ad Episcopum forensem. Dilectissimo nobis, etc. Superscriptio ad Archiepiscopum Ravennae. Reverentissimo et sanctissimo fratri, etc Superscriptio ad Episcopum, ut supra, etc. Superscriptio ad Presbyterum, Diaconum, Primicerium, et Secundicerium. Dilectissimo filio, etc. Subscriptio constituti. Ill. Episcopus sanctae Ecclesiae, etc. Decretum de electo Episcopo, quod leget Notarius Regionarius. Domino sancto merito, etc. Domino beatissimo Papae, etc. Item aliud. Desiderio facile credimus, etc. Item aliud. Paschalis festivitas, etc. Synodale, quod accipit Episcopus. Clero, Ordini et Plebi consistenti, etc. Formata, quam accipit Episcopus. Ill. Presbyteris, Diaconibus, etc. Synodale, ut Episcopus alterius civitatis in alia Ecclesia possit incardinari. Clero, Ordini, et Plebi, etc. Praeceptum de adunandis Ecclesiis. Postquam hostilis impietas, etc. Petitio dedicationis oratorii, Domino sancto et beatissimo Patri Patrum, etc. Petitio Episcopi. Ad laudem summi certum est pertinere Responsum oratorii dedicandi. Petitoria Ill. nobis insinuatione suggessit, etc. Responsum de sperandis sanctuariis. Sanctuaria beati Ill. oblata petitione, etc. De dandis sanctuariis. In oratorio ab Ill. constructo, etc. De dando beneficio Angeli. Beneficia sancti Archangeli, etc. Responsio de dedicando oratorio intra Monasterium Monachorum. Religiosis desideriis, etc. De recondendis reliquiis intra Monasterium. Religiosis desideriis, etc. De recondendis reliquiis intra Episcopium. Quoniam dilectio tua, etc. Pontificis, etc. Item responsum. Basilicam, quam dilectio tua, etc. Item responsum. Ill. in Ill. solo sibi concesso, etc. Item responsum. Petitionem dilectionis tuae, etc. De altari dedicando. Relationis tuae, etc. De recondendo corpore Sanctorum. Ille filius noster Ill. etc. Basilica, quae post incendium reparatur. Basilicam quam in castro Ill. etc. Basilica, quae post ruinam juxta ipsam constructa est. Quoniam beati Ill. etc. Petitio de dedicando Baptisterio. Votiva solemnitas animorum exigit, etc. Responsum dedicandi Baptisterii. Filius noster in fundo Ill. etc. Item responsum. Petitoria Ill. nobis suggessit insinuatione, etc. Privilegium. Quoniam semper sunt, etc. Praeceptio de sancto mutando loco. Quamquam rei commutatio, etc. Praeceptum auctoritatis de faciendis chartulis. Quaecunque ad Ecclesiasticarum rerum locationes, etc. Item aliud de faciendis chartulis. Quamvis ea, quae legaliter geruntur, etc. Praeceptum de commutando mancipio. Constat strenuitatem tuam, etc. Item aliud de commutando mancipio. Abbas Monasterii Ill. etc. Praeceptum de donando puero. Nihil sibi subtrahit, etc. Item praeceptum de concedendo puero. Exemplo pastoralis benignitatis, etc. Item praeceptum de concedendo puero. Credimus ad augmentum, etc. Praeceptum libertatis. Domino credimus Deo nostro, etc. Episcopo de ordinando Presbytero. Presbyter qui Basilicae, etc. De ordinando Presbytero. Filius noster Ill. postulavit, etc. Item aliud fundi Rectori. Quoniam in ordinando, Invitatoria ad Episcopum in natali Papae. Dei nostri misericordia favente, etc. Excusatoria. Scripta fraternitatis tuae, etc. Excusatoria quando Episcopus infirmatur. Et natalis nostri festivitas, etc. De Usu pallii. Si pastores ovium, etc. Item aliud. Officium sacerdotis adsumere, etc. Item aliud. Pallii usum, quem, etc. Item aliud Episcopis Siciliae. Apostolicae sedis benevolentia, etc. Tractoria. Ecclesiasticae causae, etc Item Tractoria. Praesentium latores, etc. Praeceptum eunte Ordinatore in patrimonium. Salubri providentia, etc. Nuntius ad Exarchum de transitu Pontificis. Superscriptio. Domino excellentissimo. Quanquam non etc. Colonis et familiae massarum, sive fundorum, in provincia constitutae. Ad sollicitudinem vos Ill. etc. Praeceptum ad commendationem euntis Rectoris in patrimonium, ad judicem provinciae. Qui in actione positus, etc. Ad patricium provinciae. Qui illa protegit, etc. Item ad Episcopos. Notario Ill. sanctae nostrae Ecclesiae, etc. De ordinatione Pontificis. Psallunt secundum consuetudinem, etc. De electione Pontificis ad Principem. Cum non sine divinae misericordiae nutu, etc. sine gravi gemitu, etc. De electione Pontificis ad Exarchum. Superscritio. Domino excellentissimo. Novit humanis rebus, etc. Ad Archiepiscopum Ravennae. Superscriptio. Domino sanctissimo. Inter caetera quae summae divinitatis consilio, etc. Judicibus Ravennae. Superscriptio. Domino excellentissimo. Si benefacta, etc. Ad Apocrisiarium Ravennae. Superscriptio. Dilectissimo fratri. Dudum obitum, etc: Incipit decretum de electione Pontificis. Inter caetera, quae summae divinitatis, etc. Indiculum Pontificis. In nomine Domini Dei Salvatoris nostri, etc. Diversa privilegia Apostolicae auctoritatis. Si quis autem, quod non optamus, etc Item alia professio fidei. Ill. Episcopus. Hoc Apostolicae sedis officium, etc. Item alia. Ill. Episcopus. Hodiernae diei festiva jocunditas, etc. Promissio fidei Episcopi. In nomine Domini, etc. promitto ego Ill. Episcopus, etc. Cautio Episcopi. In nomine Domini, etc. Inter caetera salubris instituta doctrinae, etc. Indiculum Episcopi. In nomine Domini, etc. promitto ego Ill. Episcopus, etc. Indiculum Episcopi de Langobardia. In nomine Domini, etc. promitto ego Ill. Episcopus, etc. Privilegium Monasterii. Creditae speculationis impellimur cura, etc. Item privilegium. Spiritualium praemiorum munificentiam, etc. Item privilegium. Cum magna orbis sollicitudine, etc. Item Privilegium. Convenit apostolico moderamini, etc. Item privilegium. Tanto plus Ecclesiasticae res, etc. Item privilegium. Divina nos ac saluberrima praecepta, etc. Item privilegium. Cum piae desiderium voluntatis, etc. Prologus in Judicatum. Cum pro exeauendis justitiae, etc. Privilegium. Convenit Apostolico moderamini, etc. Item aliud. Semper religiosis, etc. Privilegium Monasterii in alia provincia. Si semper sunt concedenda, etc. Praeceptum de concedendo Xenodochio. Petentium desideriis, etc. Item aliud. Qui in commissis sibi, etc. Praeceptum de Praepositura. Quantum nobis fidelium, etc. Praeceptum, quando Clericus fiet absens. Qui in commissis sinceriter, etc. Praeceptum, quando la cus tonsuratur, et fit Regionarius. Quos bonae vitae opinio, etc. Praeceptum de concedendo puero in Monasterio. Nihil credimus minui, etc. Privilegium Diaconias. Dum pro adipiscendis, etc. Item privilegium. Supernae miserationis respectu, etc. Item privilegium. Summam gerentes sollicitudinem, etc. Privilegium firmationis loci. Quaecumque intuitu pietatis, etc. Privilegium, quando suo proprio loco conceditur. Dum magna nobis cura, etc. Privilegium ad confirmationem Monasterii. Desiderium, quod ad religiosum, etc. Privilegium, quando loca, quae ablata sunt a Monasterio, in usus pristinos restituuntur. Divinae praeceptiones monent, etc. Securitas. Justitiae consentaneum, etc. Securitas. Constat magnitudini, etc. Epistola ad Episcopum adhortandum. Miratur nimis, etc. Epistola consolatoria. Apostolici sermonis sumentes principium, etc. Epistola vocatoria. Dilectissimis fratribus.
 
 
-[0022B] {#pl.105.0022b}
+[22B] {#pl.105.22b}
 Si tanta est, quanta hic exhibetur, utriusque exemplaris discrepantia, si tanta etiam utriusque propria perturbatio, fuit, opinor, necesse, ex ea confusione evadere, et naturam sequi ducem, quae et singulis titulis ordinem tribuit, et ad quae capita sint quique revocandi, praemonstrat: idque praestitimus, nisi fallor, probabiliter, capitibus septem quae exposita sunt, complexi.
 Ea porro confusio nihil detrahit de pretio libri, quandoquidem antiquae omnes fere collectiones ejus modi rerum hoc vitio laborant. Marculphi formulae vix habent quidquam ordinis, vix codices Canonum, sive qui Ecclesiae universae vulgo dicuntur, sive qui Romanae. In eo certe, qui nuper editus est, et pro antiquissimo suppositus, nullus fere est ordo temporis, non magnus rerum delectus, indocta nonnunquam titulorum ratio, ut videatur merito, quod ait Editor pag. 670. II. tom. Rudior imperiti consarcinatoris opera.

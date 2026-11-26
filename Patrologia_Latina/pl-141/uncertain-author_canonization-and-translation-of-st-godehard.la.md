@@ -1,17 +1,17 @@
 ---
-id: pl.141.833
-sigla: pl.141.canonization-and-translation-of-st-godehard
+id: pl.141.833.la
+work: pl.141.833
 title: "Canonization and Translation of St. Godehard"
-work: "Canonization and Translation of St. Godehard"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 141"
+authority-type: father
+edition: "PL 141"
 columns: "141"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/833.xml)"
 status: current
-anchors: "sigla.reference — {#pl.141.colN}"
+anchors: "migne-column — {#pl.141.colN}"
 ---
 
 # Canonization and Translation of St. Godehard
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.141.colN}"
 **Author**: Uncertain author  
 **Series**: PL 141  
 **Columns**: 141  
-
 [141] {#pl.141.141}
 Canonizatio et translatio S. Godehardi
 CANONIZATIO ET TRANSLATIO S. GODEHARDI. Quomodo beatus Godehardus in sanctorum numerum sit relatus, et de miraculis subsequentibus.
@@ -201,5 +200,5 @@ Data Remis IV Kalendas Novembris.
 48. Fuit vero circa idem tempus vir mercatoriae arti deditus, qui negotiando diversas terras pertransibat, et sibi suisque victum difficulter quaerebat. Contigit vero ut hic quodam tempore causa mercaturae cum pluribus aliis inter paganos tenderet, et possessionem non modicam secum deferret. Qui dum prosperato itinere pergerent, contigit eos vastam solitudinem introire, ubi non modicam multitudinem paganorum obviam habuere. Quod videntes ad arma cucurrerunt, defensacula undique sibi praeparaverunt; sed multitudini illorum resistere non valuerunt. Tunc vero quosdam ex ipsis morti dederunt, quosdam corpore truncaverunt, quosdam captivaverunt, bonaque ipsorum diripuerunt. Inter quos captivos praedictus vir, cum quodam puero filio fratris sui captivatur, et in remotissimas partes paganorum deducitur; ibique in quadam insula Oceani 21 detinetur, ubi cum diu servili opere desudaret, et unde eriperetur non haberet, utpote ubi mare undique circumflueret, nec ullum locum evadendi inveniret, tandem se ad patrocinium beati Godehardi patroni nostri iturum devovet, si per quam partem manus illorum effugere posset, illi demonstraret. His ita gestis, quadam die dum circa littus maris angustiando, et orationibus insistendo deambularet, cymbam parvam in obscuro loco littoris invenit, in qua se mare transire, Dei adjutorio, speravit; sed quia mare magnum et spatiosum fuerat, tantum periculum attentare trepidabat, seseque orationibus beati Godehardi commendabat, petens ut animo illius inspiraret, et competentia adminicula ei praepararet, quibus tantam tribulationem evadere potuisset. His finitis, jam nox advenerat cum jam fixo animo se ad fugam praeparabat. Acceptis igitur duabus lanceolis et panno de culcitra abstracto, ad puerum filium fratris sui, qui in alia villa morabatur, pergit, eumque secum abduxit. Sed cum ad naviculum venisset, lanceolis et panno quem secum portavit, velum adaptavit, et sic se misericordiae Domini et beati Godehardi commendavit. Quod videntes qui in insula commorabantur, eum subito prosecuti sunt; sed, Deo adjuvante, eum comprehendere nequibant, domumque infecto negotio remigabant. Praedictus vero vir, non immemor quod Deo voverat, sine mora ad patrocinium beati Godehardi veniebat, et lanceas et pannum unde velum fecerat, in memoriam tanti miraculi in ecclesia nostra suspendi rogabat.
 
 
-[141] {#pl.141.141}
+[141] {#pl.141.141.2}
 Ex hoc loco etiam probatur beatum Godehardum anno 1038 obiisse. Si enim annos 90 aliis 1038 addideris, annum 1128, quem hic auctor assignat, reperies. Bertholdus hanc sedem quindecim annis obtinuit, obiitque anno 1130. Erexit monasterium Bertholdirodense pro canonicis regularibus non longe ab urbe Hildeshemio, quod postea Cisterciensibus cessit. Boll. habet: quam tamen nunquam viderat; quod an rectius, incertum. Si enim Bertholdus octogenarius aut nonagenarius obierit, sanctum Godehardum adhuc viventem videre potuisset. Bernardus ab anno 1130 ad 1157 Ecclesiae Hildesheimensi praefuit, cum tamen 9 annis ante mortem caecus factus fuisset, Brunonem Ecclesiae suae decanum coadjutorem habuit, qui postea ipsi in episcopatu successit. Quantum Ecclesiae Hildesheimensi et ordini nostro profuerit, ex translatione sancti Godehardi, et monasterii Sancti Godehardi erectione facile est judicare. Hic est celebris Norbertus Praemonstratensis ordinis institutor. Michaelem appellat Henschenius in notis ad hunc locum. Ingra ab incolis dicitur, qui tribus circiter leucis infra Hildeshemium Leinae miscetur. Insigne monasterium Saxoniae, quod sancto Adhelardo suam originem debet, ut in ejusdem sancti Vita Saeculo IX. Thuringia amplissima olim regio, quae etiam Regni titulum habuit sub prima regum nostrorum stirpe: nunc valde imminuta, provincia est Germaniae in Saxonia superiori, quae diversis subest principibus. Urbs Thuringiae praecipua, celebrem habet academiam. Monasterium Thuringiae a Paulina comitissa erectum sub Henrici IV imperatoris principatu, advocatis e monasterio Hirsaugiensi monachis: de hoc consule Trithemium in Chronico Hirsaugiensi ad annum 1107, ubi primus abbas dicitur fuisse Gerungus monachus Hirsaugiensis. Hassia Germaniae provincia ex circulo Rheni, cujus principes Lantgravii dicuntur. Minda urbs Westphaliae Anzeatica, olim sub dominio proprii episcopi, pace Monasteriensi, electori Brandeburgico data est. Monasterium in dioecesi Mindensi a Theoderico ejus urbis episcopo conditum. Goslaria urbs est inferioris Saxoniae sui juris, ad fontes Okrae fluvii, in ducatu Brunswicensi, haud procul ab Hildeshemio dissita. Hervordia urbs imperialis et Anzeatica Westphaliae, sub electore Brandeburgico non longe a Monasteriensi civitate distat. Havelberga urbs episcopalis sub metropoli Magdeburgensi ad Havelam fluvium, a quo nomen sumpsit, ditioni electoris Brandeburgici subjacet. Bollandiani putant esse legendum Prussiam quod inter Saxoniam et Russiam tota Polonia interjiciatur. Wisurgis fluvius apud Germanos notissimus. Spira urbs olim Nemetes dicta, episcopalis sub metropoli Moguntina in palatinatu inferiori sub proprii episcopi dominio. Insulam maris Baltici mallet legere Henschenius, verosimiliter Rugiam, terrarum a Slavis detentarum ultimam.

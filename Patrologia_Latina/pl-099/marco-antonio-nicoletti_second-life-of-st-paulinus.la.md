@@ -1,25 +1,24 @@
 ---
-id: pl.099.7122
-sigla: pl.99.second-life-of-st-paulinus
+id: pl.099.7122.la
+work: pl.099.7122
 title: "Second Life of St. Paulinus"
-work: "Second Life of St. Paulinus"
 creator: "Marco Antonio Nicoletti"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 99"
-columns: "99–0149"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 99"
+columns: "99–149"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7122.xml)"
 status: current
-anchors: "sigla.reference — {#pl.99.colN}"
+anchors: "migne-column — {#pl.99.colN}"
 ---
 
 # Second Life of St. Paulinus
 
 **Author**: Marco Antonio Nicoletti  
 **Series**: PL 99  
-**Columns**: 99–0149  
-
+**Columns**: 99–149  
 [99] {#pl.99.99}
 Vita altera S. Paulini
 Lvii SANCTI PAULINI VITA ALTERA, Excerpta ex prolixiori ms. Marci Antonii Nicoletti, asservata apud Patres societatis Jesu Graecii in Styria, transcripta anno 1736, mense Januario, ab Andrea Foramitti canonico et theologo insignis Collegiatae civitatis Austriae.
@@ -30,102 +29,102 @@ PRAEMONITUM.
 Jam supremam manum operi nostro circa sancti Paulini Aquileiensis Vitam et scripta imposueramus, imo jam typographo ms. nostrum commissum praelum subibat, cum D. Laurentius a Turre decanus capituli Forojuliensis certiores nos fecit, tandem aliquando a D. Andrea Foramitti canonico suae ecclesiae, ob res forenses ejusdem Graecii commorante, detectam fuisse apud Patres societatis Jesu Vitam inscriptam sancti Paulini a Marco Antonio Nicoletti confectam. Curavimus, ut quantocius ejus exemplar ad nos mitteretur: quod non nisi Aprili hujus anni 1736 ineunte nacti sumus. Putabam, lector optime, me tibi munus eximium oblaturum. Sed male omnino et tibi, et mihi consultum issem, si eam vitam, ut ab auctore prodita est exhibere voluissem. Centum enim triginta quatuor paginas vulgaris folii transcriptor non indiligens implevit. Hinc collige, quam multa nihil ad rem facientia auctor consarcinaverit, qui tamen nullam quaestionem criticam expendit, non chronologiam discutit, non concilia profert, non scripta Paulini ulla producit, aut iudicat. Conciones plures et quidem longas effingit, quibus non quid dixerit vere Paulinus, vel alius quispiam, quem loquentem inducit, sed quid dicere potuisset, comminiscitur. Hujusmodi commentis ferme tota res agitur. Non inficias tamen eo, aliquando nonnulla hic legi et memoratu digna, et quae frustra aliunde requiras. Omissis igitur supervacaneis et ad libitum effictis concionibus, quae mere Paulinum attingunt ex ejus mente exhibemus, iis tantummodo fidem habituri, quae se vidisse vel legisse testatus est. Pro caeteris sibi vadem inquirat.
 
 
-[0143A] {#pl.99.0143a}
+[143A] {#pl.99.143a}
 Marcus Antonius Nicoletti Forojuliensis saeculo XVI floruit, et quidem post annum 1578, ut in postrema nota nostra ad hanc vitam advertimus, in vivis erat. Plura de patriarchis Aquileiensibus, de scriptoribus illustribus, de vetustioribus Forojuliensium legibus, de bello inter Forojulienses ab anno 1360 ad an. 1367 acto scripsit, et nonnulla praeterea, quae mss. inter comprovinciales nostros circumferuntur. Dolebamus aliquando vitam Paulini non superesse: quandoquidem uti ardenter efflagitabamus, ita diligentissime conquisieramus frustra. Nunc a Patre Antonio Sponno Utinensi, societatis Jesu Universitatis Graecensis, ut dicunt, cancellario voti compotes facti, qui illam communicavit canonicis Forojuliensibus, ab eorum humanitate facile impetravimus, ut ea nobis uti liceret. Hanc, ut supra dixi, contractam et compendio expressam damus, quam et ex Itala Latinam fecimus, non interpretes verborum, sed sensuum, ut plurimorum utilitati consuleremus.
 
 ### INCIPIT VITA.
 
 
-[0144A] {#pl.99.0144a}
+[144A] {#pl.99.144a}
 INCIPIT VITA.
 
 
-[0143] {#pl.99.0143}
+[143] {#pl.99.143}
 I. Quo tempore res Longobardorum protritae, et Desiderius eorum rex regno a Carolo Magno exauctoratus fuerat, Signoaldus episcopus, sive patriarcha Aquileiensis, in civitate Forojulii ex sanguine Grimoaldi regis progenitus, fato concessit, munere pontificio quadraginta duobus annis sanctissime functus. Per cleri 2 populique suffragia electum, successorem habuit Paulinum.
 
 
-[0143B] {#pl.99.0143b}
+[143B] {#pl.99.143b}
 II. Putatur Paulinus ex earum illustriorum una familia exortus, quas Alboinus rex apud Gisulfum Forojuliensium priorem ducem reliquerat. Alii Praemariaci oriundum autumant, ubi praedia possederat. Visuntur etiam nunc aedium protritarum maceries, quas incoluerat, campusque quo tunc inerat, cum nuntium electionis suae in patriarcham accepit; qui manu baculum tenens dixit: Cum lignum hoc flores frondesque proferet, tunc electum me in praesulem credam. Quod statim gemmis turgentibus flores frondesque eduxit. Quo viso vocationi credidit, et manus dedit, accedente brevi temporis intervallo assensu Adriani I pontificis, et placito Caroli regis.
 
 
-[0143C] {#pl.99.0143c}
+[143C] {#pl.99.143c}
 III. Turbas interim seditionis movet dux Rotgandus in regem, a quo victus captusque extremo supplicio multatus est. Ceciderunt etiam eo in bello Felix 3 frater Rotgandi, Joticausus, et Guiselpertus, inter vivos servatis eorum uxoribus Gorimberga, Beralda, et Brunichilda. Lupo, filius Felicis, in Franciam ductus in carcere obit. Carolus supremis officiis iis, qui in bello ceciderant, persolutis, Aquileiam tendit, exceptus a patriarcha, cleroque, ibique legatos provinciae universae, qui ei gratulatum venerant, recipit. Audit concinnam Paulini orationem de excellentia [lviii] et officio principis, cujus eloquentiam admiratus Carolus Labariani villa eum donat, et postea ejus electioni ad patriarchalem sedem an. 776 4 ultro assentitur.
 
 
-[0143D] {#pl.99.0143d}
+[143D] {#pl.99.143d}
 IV. Sublato Rotgando, caeteri Longobardorum (Ildebrandum ducem Spoletinum si exceptes) ad Caroli devotionem revertuntur. Qui paschalibus diebus Tarvisium invisens, ibi ducatum Forojuliensem regno adnectit unitque, comitibus per singulas civitates ad regimen designatis. Quod aegrius Forojulienses ferentes, rati decori patriae officere ducis dignitate privari, veterem gubernationis normam exoptant. Vota populi, ut creditur, Paulinus exponit; quorum compotes facti sunt, suffecto 5 in ducem post Rotgandum Henrico, et additis Carinthia Styriaque, nondum Christo baptismate regeneratis, Forojuliensi ducatui.
 
 
-[0144B] {#pl.99.0144b}
+[144B] {#pl.99.144b}
 V. Saxonum novae rebellioni occurrit Carolus, qui eos vincit, manus auxiliares praebentibus sub Henrico duce etiam Forojuliensibus. Victi veniam et baptisma expetunt. Quibus in fide firmandis Paulinus, qui gratulaturus Carolo advenerat, multum allaborat. Is ad sedem suam revertens, per menses aliquot Carinthiam excolit praedicatione et exemplis, non sine vitae quandoque discrimine, et tantum sanguine non martyr. Multos Christo lucrifacit, cujus rei certiorem apostolicam sedem fecit, primum datis epistolis, dein oretenus, cum non multo post Romam adiit; ubique Carolum e praelio ad Pyrenaeos, ubi Saracenos fugaverat, reversum salutavit. Ab eo benigne exceptus, astitit, ipso volente, coronationi Ludovici filii ejus in regem Aquitaniae, quae illis diebus per manus pontificis facta est.
 
 
-[0144C] {#pl.99.0144c}
+[144C] {#pl.99.144c}
 VI. Post haec Paulinus ad sedem suam regressus animum ad pravos mores tollendos convertit. Erat tunc in contractibus, pactionibus et hujusmodi, consuetudo exprimendi contrahentium nationem et testium: insuper qua lege, sive romana papali, sive Longobardica, sive Bavarica nati essent et viverent. Hujus rei exemplum in chartulario capituli civitatis Forojuliensis non semel perspicue videri potest. Unicum tantummodo sufficiat pro multis, quod est hujusmodi: « Nos quidem in Dei nomine Ugo et Acella, mater et filius, et Leuza uxor ejusdem Ugonis, qui professi sumus mater et filius ex natione nostra lege vivere Bavarorum, et ego ipsa Leuza, quae professa sum ex natione mea lege vivere Longobardorum, sed nunc pro ipso viro meo lege videor vivere Bavarorum, praesentibus promittimus et spondemus nos quidem mater et filius et conjux una cum nostris et prohaeredibus, tibi quidem Corado ac tuis haeredibus et prohaeredibus, aut cui jus dederitis, infrascriptas casas, massaritias, ac vineas, et caetera.
 
 
-[0144D] {#pl.99.0144d}
+[144D] {#pl.99.144d}
 « Signum manus. . . . . suprascripti Ugonis et Acellae matris et filii jugalium et Leuzae uxoris ejusdem Ugonis, qui hanc chartulam promissionis scribere rogaverunt, et latine acceperunt, ut supra.
 
 
-[0145A] {#pl.99.0145a}
+[145A] {#pl.99.145a}
 « Signum manus . . . Sigepoti et Goveni lege Bavarorum ex earum natione viventium, et Rantuli, Sfrederici, Cazilini, Egili, Droponis, Ardenei, et Varneri q. Lutoni ex eorum natione viventium lege romana papali. »
 Usus hic igitur, cum inter homines varios ritus, moresque et habitus induceret, simultates dissidiaque fovebat, et litium quaestionumque seminarium Paulino videbatur. Ea propter tanquam charitatis pestem eliminare studuit. Et quidem diebus suis mos fuerat abolitus, qui postea supervenientium negligentia denuo inolevit.
 VII. Interim noviter turbas Saxones cientes noviter a Carolo domantur, intervenientibus ad praelia Forojuliensibus sub eorum duce Henrico. Qua clade exterritus Ildebrandus Spoleti dux properat se Carolo submittere, veniam et pacem vitamque humaniter exoraturus. Forumjulium pertransiens humaniter excipitur a Longobardis gentilibus suis, et a Paulino, sibi orationibus et benedictionibus fausta apprecante dimissus, Germaniam penetrat, et a Carolo quod exoptat, et petit et impetrat.
 
 
-[0145B] {#pl.99.0145b}
+[145B] {#pl.99.145b}
 VIII. Decreto pontificis Constantinus et Irenes 350 episcoporum concilium Nicaeae convocant, in quo impietas cultum imaginum Christi sanctorumque, et eorum reliquiarum tollentium sepelitur. Quare Paulinus supra modum laetatus est, et in omni Ecclesiae suae ditione gratias agendas Deo decernit.
 IX. Tassilo Bajoariae dux in Carolum arma urget ad Alpes usque Forojulienses Tirolum versus. Victus filium Theodonem duodecimque proceres Bavaros oppignoratae fidei exhibet obsides. Liutberga virum ad evocandos Hunnos in Francos sollicitat, et nova implicat rebellione. Quo de crimine accusatus convictusque poenam subiit, bonitate principis et intercessione Paulini aliorumque episcoporum, mitissimam. Ipse etenim filiusque in coenobio monachum induunt. Interea Hunni, sive Hungari evocati aderant duplici exercitu, altero Bajoariam, Carinthiam altero Forumque Julium igne ferroque vastantes. Carolus a Gallia progressus e Bavaria, Henricus e Forojulio hostes pellunt. Hujus rei in parva sancti Pantaleonis ecclesia prope civitatem Forojuliensem aetate 6 Nicolai Maccheropii, in poeticis uti dulcis carminis, ita noti nominis viri, et in antiquitatibus peritissimi, visebantur icones duae, tanquam rei testes, rudi quidem pennicillo antiquitus effictae, nunc longa annorum serie consumptae: in quarum altera Paulinus considens in throno suo exercitum in hostes proficiscentem benedicebat, in altera praelium et congressio cum hostibus exprimebatur. Subtus vero barbara quidem scriptura verba haec legebantur: Forojulienses a Paulino benedicti Hungaros superant.
 
 
-[0145D] {#pl.99.0145d}
+[145D] {#pl.99.145d}
 X. Carolus autem occurrens novis Bajoariae seditionibus in provinciae formam variis sub praesidibus eam redigit. Hortatur insuper Virgilium episcopum Salisburgensem, et Paulinum Forojuliensem conversioni Styriae Carinthiaeque incumbere. Ille trans Savum Bavariam versus, hic cis, versus Forojuliensem regionem, fidem rusticis tantum hominibus suaserunt, nobilibus conversionem detrectantibus. Manebat Ingonem ducem hujus facti gloria: qui convocatis ad mensam provincialibus suis, coram se rusticis quidem auro argentoque ministrari, exquisitasque epulas apponi praecipit, proceribus a se remotis in figlinis ligneisque, communibus cibis appositis, causam discriminis interroganti respondit: mundiores sibi esse rusticos plebeiosque aquis lustralibus ablutos, sordidiores contemptibilioresque magnates baptismate recusato. Quo audito et hi quoque nomen Christo per lavacrum regenerationis dedere. Hac opera, ut creditur, factum est, ut mercedis veluti loco laboribus Paulini, patriarchali sedi Aquileiensi jurisdictiones spirituales, quas hodie quoque circa Savum et Muram sub lege canonica per suos archidiaconos administrat, et temporalia insuper quamplura in Forojulio, Histria, et Germania a Carolo concederentur.
 
 
-[0146B] {#pl.99.0146b}
+[146B] {#pl.99.146b}
 XI. Cum vero copiae quaedam Italicae in Hunnos directae stationem Aquileiae haberent, militari licentia res Aquileiensis pessum ibat. Retimburchum Paulinus recta contendit, apud Carolum conqueritur de militum arrogantia, a quo diploma obtinet privilegium continens variarum immunitatum, et praecipue exemptiones ab iis, quae dicebant foderum et mansionaticum.
 XII. Ad sua Paulino reverso, haeresis, antea in Hispaniis exorta, extulit caput. Nam Felix episcopus Urgelensis in Pyrenatis quaesierat ab 7 Elifando solutionem dubii, videlicet an Christus credendus esset adoptivus an naturalis et proprius Dei Filius. Elifandus adoptivum respondit. Quam blasphemiam in concilio Francofordiensi jussu Caroli regis Paulinus confutavit, cujus sententiae Patres concilii subscripsere. Captus deinde Elifandus missusque Romam, ibi in ecclesia sancti Petri coram pontifice errorem suum confessus est. Finito concilio, patriarcha comitatus est Carolum Lutetiam Parisiorum, sedem principem regni, ubi una cum Albino Flavo, Isuardo 8 monacho, Paulo Diacono concive suo, aliisque doctissimis viris Universitati studiorum normam dedit et leges.
 
 
-[0146D] {#pl.99.0146d}
+[146D] {#pl.99.146d}
 XIII. Post haec Carolus Rhenum inter et Mosam, in loco, cui Aquae Grani nomen, unde praesens urbis Aquisgranum, vel Aquisgrana dictum est, templum aedificat magnis sumptibus. Paulinus nedum e ruderibus Aquileiensibus erutos lapides affabre scalptos, sed ex omnibus ecclesiarum sacrariis extractas sanctorum reliquias 9 Carolo ad decus et ornatum templi transmittit. Moritur inter haec Adrianus papa sibi succedente Leone III, cujus coronationi Paulinus interfuit. Post quae ad sua reversus datis epistolis suffraganeos, quos vocant, episcopos in concilium cogit in ecclesia Forojuliensi, Virgini tunc ut hodie sacra, anno 796 10 .
 XIV. Irringo Hunnorum 11 dux Carinthiam Styriamque populatur. Cui Pippinus Italiae rex Henricum Forojuliensem ducem cum suis aciebus opponit. Paranti se obviam ire hostibus Paulinus benedicit, et [lix] cum clero pro ejus sospitate preces Deo dirigit, longaque oratione ducem militesque ad bellum proficiscentes confirmat. Vincit Henricus, Ringumque Hunnorum nobilem regiam occupat, spolia multa diripit, quae Carolo Aquisgranum incolenti remitti, ipse vero Carolus per Angilbertum eorum partem Romam anathema ad altare Apostolorum appendit. Novum praelium in Hunnos, nova exorta belli causa, Pippinus cum Henrico instaurat. Hic hostium non levem manum Teusati in Liburnia receptam dum persequitur obsidetque, a Teusatensibus dolo occiditur. In fragmentis perantiqui arcus marmorei, operis Longobardici, quae in majori civitatis Forojuliensis templo visuntur, in quibus brevia ducum Forojuliensium elogia non jam multis ab hinc annis legebantur, Henrici quoque inerat; sed incuria eorum, qui caeteris negligentiores esse haud deberent, vel latent clam subtracta, vel confracta dispersaque sunt. Interim Paulinus suprema funeris sacris precibus Henrico in tota provincia mandat sacerdotibus persolvi, ejusque pro animae requie eleemosynas elargitur, et pro rostris meritum ducis commendat, memorans videlicet charitatem ipsius in captivis redimendis, et ab infidelium manibus compeditis solvendis, ingenti auri copia ad eorum levandam miseriam pluries erogata.
 
 
-[0147B] {#pl.99.0147b}
+[147B] {#pl.99.147b}
 XV. Leone III, male habito a gentilibus decessoris sui Paschali et Campulo, Carolus vindictam immanis sceleris meditatus Italicum iter disponit. Quod cum novissent Paulinus et Forojulienses, accelerant reparationem aedium sacrarum profanarumque, ut condigno honore eum recipiant. Differtur negotiis supervenientibus discessio: quo temporis intervallo Bajoarii res Forojulienses pessumdant, sublato duce, qui eas tueretur, animosiores. Paulinus patriae infortuniis occurrens Alpes transmigrat, et Moguntiam ad Carolum pergit, a quo perhumaniter excipitur. Iter is statuit mense Augusto anni 800 Italiam versus, quod autumni tempore tantummodo complet. Ab instituta via aliquantum declinans Liburniam petit, de Teusatensibus ob Henrici necem poenas capturus, quorum aliquos capite plectit; et diriora aggressus fuisset, ni Paulinus a sententia eum submovisset. Impetrat interea loco Henrici in ducem Forojuliensem suffici Cadolacum: excipitque regem Histriam Forumque Julium pertranseuntem magnifice. Adsunt etiam Mauritius pater et Joannes filius Venetorum duces honore Carolum in itinere prosequentes. Paulinus Romam Carolo petenti comes adjungitur, qui in causa Leonis multa dicit de privilegio primae sedis a nemine judicandae. Insuper ne Longobardi omnino exterminentur prolixa oratione disserit, cujus suffragium pontifex et Carolus amplectuntur. Preces et supplicationes ante triduum Ascensionis ab Mamerto episcopo Viennensi institutas, ob metum terraemotus, qui sub illis diebus valde Italiam concusserat, Romano episcopo ritum amplectente, Paulinus regressus ad suos instituit quotannis pariter fieri.
 
 
-[0148A] {#pl.99.0148a}
+[148A] {#pl.99.148a}
 XVI. Belli motus Hunnis adhuc cientibus, Gerardus cum manu Bavarorum in fines eorum transilit, pluresque neci dat, sed tandem in praelio occumbit. Accurrunt interim, consilio Paulini et Cadolaci, sive Cadoli ducis, Forojulienses minitantibus Barbaris, obstruentes Alpium aditus, sed frustra. Nam vastata Bajoaria regionem Forijulii aggrediuntur igne ferroque, aetati non parcentes nec sacris. Paulinus in civitatem Forojuliensem se recipit 12 . Carolus ad dividendas hostium vires Carolum item filium suum (erat tertius imperii ejus annus) in Hungariam cum lecta militum manu mittit. Post nonnullas hinc inde velitationes tandem Francus de hostibus triumphat, et spoliis opimis ditatur, eorum partem militibus distribuit, partem Patri amandat, quae in pauperes dividit, et in sartatecta Romanarum et Aquileiensium ecclesiarum.
 
 
-[0148B] {#pl.99.0148b}
+[148B] {#pl.99.148b}
 XVII. Ut querulas procerum populorumque voces sedaret Carolus Imperator, conventum, quem parlamentum dicunt, convocat, filiosque Carolum ab Hungaria, Pippinum ab Italia, ab Hispaniis Ludovicum accersit, et comitiis generalibus interesse jubet. A quibus Pippinus recedens, et Italiam repetens ob res ibi non satis tutas, a Carolo epistolam, 13 qua legum custodiam commendat, recipit. Qui ratus praesentiam legislatoris efficaciorem esse quam verba, in Italiam descendit, Romamque advenit. Ibi ad res ecclesiarum tuendas non semel episcopis congregatis cum pontifice et imperatore, Paulinus adest lamentabilem Ecclesiae suae conditionem commiserans, incursiones et clades Hungarorum exponens. Carolus papae et episcoporum consilio sex episcopatus Aquileiensi Metropolitae concedit: qui quondam provinciae Aquileiensi accensebantur: « Unum videlicet 14 Concordiensem, alium Cenetensem, tertium illum qui apud civitatem novam Histriae constitutus esse noscitur, quartum vero Ruginensem, quintum Renetensem, sextum Tersatiensem. His ditatus ad ecclesiam suam Paulinus remeat, reliquum vitae spatium operibus pietatis et episcopali sollicitudini donans. Ter saltem in anno monasteria mulierum sub regula sancti Benedicti invisit, qua de re seniorum ab atavis tritavisque accepta traditio est, eum insignia his beneficia contulisse, praecipue monasterio sancti Quirini et Monasterio Majori, quem vocant, civitatis Forojuliensis, in quo usque in praesens reliquiae ejus non paucae asservantur. Ex conterminis provinciis Carinthiae Styriaeque multos paganorum miraculis et exhortationibus ad fidem convertit. Commercia litterarum cum Guilelmo 15 Aquitaniae duce, cum Turpino 16 episcopo, cum Paulo diacono, et cum aliis insignioribus habuit sui saeculi viris.
 
 
-[0148D] {#pl.99.0148d}
+[148D] {#pl.99.148d}
 XVIII. Cum hujusmodi esset Paulini vita et conversatio, Christo complacuit ad felicitatem eum aeternam vocare. Correptus non tam morbo quam senio, in aede patriarchali, quam Callisti palatium dicebant decumbit. Ingravescente autem mala valetudine sacramentis Ecclesiae munitus die 11 17 Januarii an. 804 in Domino requiescit. Ossa celebri pompa marmoreo sepulcro, non quidem caelato, sed simplici conduntur. Ejus fragmentum cernitur vel hodie in ecclesia majori cum hac nuda inscriptione 18 :
 
 
-[0149A] {#pl.99.0149a}
+[149A] {#pl.99.149a}
 PAULINUS PATRIARCHA AQUILEIENSIS.
 XIX. Vivus mortuusque miracula operatus est. Quare supremae 19 sedis decreto sanctorum confessorum catalogo ascribitur. Coeptum est, ea die recurrente, quotannis in universa patriarchali ditione natale ejus coli, ejus nomini et honori altaria dicari. Successores patriarchae in eodem Callisti palatio in sinistro latere sacellum concameratum et altare struxerunt, barbara quidem structura, sed lecto lapide et affabre elaborato, praecipue crustato variegatoque multicolori marmore pavimento.
 
 
-[0149B] {#pl.99.0149b}
+[149B] {#pl.99.149b}
 XX. Sacellum hoc, quod horum ego scriptor, antequam anno 1553 una cum palatio Callisti solo aequaretur, multoties vidi, et devote veneratus sum, satis longum erat, et aequa proportione latum, semicircularique ambitu in capite procedens, undique ornatum, nedum electis lapidibus, minutissimis insuper picturis, ut prope et procul aspicientes eamdem elegantiam, diligentemque artificis manum cognoscerent, non secus ac opera Giotti suspiciuntur. Creduntur fuisse operum Paulini omnium verissima simulacra. Hujus sancti confessoris devota admodum erat sancta Elisabeth Lantgravia. Gregorius de Montelongo patriarcha, sanctissimae mentis vir, adeo magni fecit Paulinum, ut prope ejus suum sepulcrum eligeret. Successores ejus adeo ipsum reveriti sunt, ut in peculiarem patriarchatus apud superos patronum haberent, quotidianasque hostias laudis Deo super altare ejus offerrent. Capitulum denique civitatis Forijulii elogium 20 ejus satis longum, vitae et actuum illius rationem exprimens, in officio recitari solitum his verbis in peroratione concludit:
 
 
-[0149C] {#pl.99.0149c}
+[149C] {#pl.99.149c}
 XXI. « Paulinum huic terrae nostrae admisit Dominus, ut actuum illius informaremur exemplis, et animarum nostrarum facies ad eum respicientes tanquam ad speculum componamus, et tanquam boni filii similitudinem patris excolamus in nobis. Sicut autem aliquis magnus paterfamilias splendidissime cupiens pingere domum suam, perquirit formas et imagines, quas ante studiosi pictoris proponat aspectum, et pictor ille figuris diligenter inspectis, in artis suae meritum sollicitus rapiat opus alienum, et de tam docta manu transferat in parietem nitentem faciem, personarum viventium dignitatem, ita ille verus hujus paterfamiliae Deus noster ad pingendam domum suam, id est ad exornandas animas vestras in Ecclesia sua curam maximam gerens, videtur huic civitati quaedam vivendi, tanquam pingendi exemplaria, Paulini sancti gesta et merita protulisse et demonstrasse, vestris cordibus imprimenda: nimis cito ad se revocando imaginem suam. Secundum haec ergo animarum vestrarum vultibus Paulini unusquisque vestrum virtutum quam pretiosos superinducat colores: rapiat sibi alter gratiam, spiritum compunctionis; alter pigmentum candidissimum nitidae castitatis; pallorem ille abstinentiae; ruborem iste, verecundiam spiritualem; ille [lx] ardentem in Dei rebus fidem, velut auri splendorem radiantem: atque hoc modo spiritualia interioris hominis sui membra, quasi in unum corpus plebis suae compaginata transeat ad coelum, et ad unam illius faciem omnes ornemus domum, id est universam pingamus Ecclesiam Dei; et videns nos vel de aeterni tremore judicii, vel de futura beatitudine cogitantes, illam evangelicam Christi vocem possit assumere: Pater, rogo, ut ubi ego sum, et illi sint mecum. Et nos quandoque ex hoc saeculo migraturos, patronus vester beatus Paulinus in sedem suam et sinum suum, velut Abraham, peculiares accipiat, et in illa die incolumes oves suas laetus pastor agnoscat, ipso adjuvante, qui vivit et regnat in saecula saeculorum. Amen. »
 
 
-[0150C] {#pl.99.0150c}
+[150C] {#pl.99.150c}
 XXII. Patriarchatum annis 27 et aliquot mensibus sanctus Paulinus gubernavit. Cujus ossa diebus meis 21 a collegio canonicorum ejus patriae, in altari majori, quod in choro est positum ecclesiae majoris, recondita fuerunt, supra quae sicut quotidie Deo sacrificium offertur, ita quotidie, imo perpetuis precibus Deum pro suorum sospitate Paulinus exorat.
 
 
-[0149] {#pl.99.0149}
+[149] {#pl.99.149}
 NOTAE IN VITAM SANCTI PAULINI.
 Quae notanda aggredimur consulto pauca sunt, et ea tantummodo, quae examini quasi sponte se sistunt. Jam enim diximus fere omnium, quae hic dicuntur, fidem esse penes scriptorem. Quia autem aliqua admittimus, non ideo caetera probamus; nec quia multa reprobamus, ideo omnia respuimus. Per cleri populique suffragia electum Paulinum. Non est ita: quippe ipse Paulinus impetrat clero Aquileiensi hanc facultatem; non ergo ante habebat. Vide diploma anni 792 datum Paulino in concilio Ratisponensi in 1 nostra appendice n. 3, et quae dicimus in ejus Vita cap. 6. Nicoletti ipse habet hoc diploma in Vita ms. Paulini insertum, neque tamen hoc advertit. Felix frater Rotgandi, Joticausus. De hoc Felice aliqua diximus in Vita Paulini nostra cap. 3, n. 5 ex eo loco et ex diplomate dato Maxentio patriarchae in append 2, n. 7. Vide num aliquod lumen afferri possit ad viros hosce cognoscendos. Ejus electioni anno 776 assentitur. Optima epocha, quam nos quoque sequimur. Suffecto in ducem post Rotgandum Henrico. Vide dissert. 1, n. 5, et ibi quae dicimus de Mercario duce inter Rotgandum et Henricum. Nicolai Macheropii. Hic mansionarius fuit, et cancellarius capituli Forijuliensis ab an. 1534 ad an. 1574, quo decessit. Ex notis archivii capituli Forijuliensis. Felix quaesierat ab Elifando. Non sic, sed vice versa. Vide quae dicimus in dissert 4, n. 18. Isuardo monacho pro Usuardo, sed tamen Trithemius Isuardum dicit. Hic floruit non sub Carolo Magno, sed sub Carolo Calvo, cui suum martyrologium nuncupavit. Carolus autem hic ab scriptoribus saeculi IX non raro dictus est Magnus, unde error processit apud Bellarminum, Baronium, et alios, credendi Usuardum floruisse sub Carolo Magno, et tempore Paulini nostri. Vide hac de re supplementum de Scriptorib. Eccles. Casimiri Oudin in Usuardo. Reliquias Carolo transmittit. Guicciardinus in descriptione Belgii de Aquisgrani templo a Carolo erecto: « In quo variae etiamnum ostenduntur reliquiae, ab eodem imperatore partim auctoritate et jussu, partim etiam magno sumptu atque impensis in hoc oppidum comportatae. » Non igitur negarim, Paulinum quoque a sacrario Aquileiensi, satis semper hac in re locupleti, extractas reliquias Carolo obtulisse. Episcopos in concilium cogit an. 796. Justissima temporis consignatio, quam cum vidimus, laetati sumus sententiam nostram hujus etiam scriptoris auctoritate fulciri. Irringo Hunnorum dux, etc. Ut litem componat inter eos qui Ringum ducem, et eos qui Ringum regiam Hunnorum dicunt, ut dicimus in dissert 1, n. 18, hic scriptor utrumque admittit. Sed optabile esset hujus rei, sicuti aliarum nonnullarum, prolatum testimonium. Paulinus in civitate Forijulii se recipit. Videtur ex his verbis colligi non Forijulii, sed alibi patriarchas tunc commoratos. Sed alium fuisse patriarchis habitationis locum, ex quo Callistus a Cormone Forumjulium eam transtulit, non apparet. Epistolam, qua legum custodiam commendat. Non eam integram auctor noster habet. Vide totam apud Baluzium in Capitular. tom. I, pag. 461. Unum Concordiensem, etc. Verba ut sunt in diplomate apud Nicoletti retulimus, circa quae consule ipsum diplomatis exemplar in appendice 2, et cap. 10 Vitae sancti Paulini. Hic tamen scribentis festinationi errorem dona, si pro Penitensi, vel Petinensi, Renitensi scriptum invenies. Cum Guillelmo Aquitaniae duce. Ne confundas cum hoc alium hujus nominis Aquitaniae ducem, ob insignem conversionem, opera sancti Bernardi, famosum. Hic, de quo sermo, filius Theodorici et Aldanae a Carolo Magno titulo comitis decoratur, et postquam Saracenos Occitania expulit, Aquitaniae dux dicitur. Saeculo tamen an. 806 valedicens in monasterium a se constructum, uxore consentiente, se recipit. Moritur 28 Maii an. 812 odore sanctitatis illustris. Vide Baillet Vies des saints ad diem 10 Februarii, et Mabil. saec. IV, Bened. p. 1. Cum Turpino. Tilpinus etiam dicitur, de quo Flodoardus Histor. Rhem. lib. II, c. 17: « Ex monasterio sancti Dionysii in episcopum Rhemensem assumptus fuit, cui Carolus Magnus ab Adriano papa impetrasse pallium reperitur. » Post 47 episcopatus annos mortuus sepelitur ad pedes sancti Rhemigii, cui epitaphium scripsit Hincmarus, ut ex clausula patet: Hincmar Huic fecit tumulum, composuit titulum. Haec apud Flodoard l. c. Januarii 11, an. 804. Optime. Auctor hic pauca ex Chronica habet, sed quae habet, exacte quidem procedunt. Hac Inscriptione: PAULINUS, etc. Non videtur idem lapis ac is de quo nos in vita, cap. 17, n. 8, siquidem noster T ante Paulinus habet, et post Patriarcha, non habet, ut hic, Aquileiensis. Supremae sedis decreto. Hoc non credimus propter rationes allatas cap. 17, n. 1 et 2 ejus Vitae. Utinam loca, a quibus haec et alia profert, scriptor iste indicasset, fidem promptiorem apud legentes invenisset. Elogium ejus. Non est elogium Vitae Paulini; sed est homilia 2 sancti Maximi episcopi in natali sancti Eusebii episcopi Vercellensis, quae pro parte nunc etiam legitur in officio de communi confessorum pontificum. In calce autem totius homiliae, quae aptatur Paulino nostro, inserto hinc inde, uti res ferebat, nomine ipsius, et quae, quanta est, in plures lectiones distribuitur; post haec postrema verba: « qua eum sequeremur ostendit, » subditur: « Idcirco enim illum huic terrae nostrae admisit Dominus, » etc. Vidi legendarium, sive lectionarium civitatis Forijulii ecclesiae, et non solus vidi, et ita quidem res est inventa. Cujus ossa diebus meis. An. 578 ibi reponuntur. Post hoc tempus ergo Nicoletti haec scripsit.

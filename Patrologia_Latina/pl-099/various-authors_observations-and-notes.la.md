@@ -1,17 +1,17 @@
 ---
-id: pl.099.2593
-sigla: pl.99.observations-and-notes
+id: pl.099.2593.la
+work: pl.099.2593
 title: "Observations and Notes"
-work: "Observations and Notes"
 creator: "Various authors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 99"
+authority-type: father
+edition: "PL 99"
 columns: "99"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2593.xml)"
 status: current
-anchors: "sigla.reference — {#pl.99.colN}"
+anchors: "migne-column — {#pl.99.colN}"
 ---
 
 # Observations and Notes
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.99.colN}"
 **Author**: Various authors  
 **Series**: PL 99  
 **Columns**: 99  
-
 [99] {#pl.99.99}
 Observationes et notae
 OBSERVATIONES ET NOTAE.
@@ -28,20 +27,20 @@ OBSERVATIONES ET NOTAE.
 IN TITULUM CONCILII SEVERINI BINII NOTAE.
 
 
-[0301D] {#pl.99.0301d}
+[301D] {#pl.99.301d}
 a Concilium. Qua occasione haec synodus in Italia auctoritate Paulini congregata fuerit, indicat ipse Paulinus sermone quem habuit ad Patres concilii his verbis: « Nunc autem divina opitulante clementia attritis utique ferocium barbarorum superbiae typho erectis cervicibus, auxilio per omnia adminiculante de coelo, reddita jam quietissima pace terris, superna prorsus largiente gratia, paululumque respirantibus regalibus jussis, necessarium duximus summopere festinantes dilectissimam fraternitatem vestram, juxta priscorum canonum inviolabiles sanctiones, in uno collegio aggregari. » Haec ad synodum dicebat Paulinus, cum in praecedentibus se de intermissis conciliorum celebrationibus per tumultus bellicos et frequentes peregrinationes excusaret.
 
 
-[0303A] {#pl.99.0303a}
+[303A] {#pl.99.303a}
 b Forojuliense. Sic dictum a Forojulio, quod, juxta acta hujus concilii, est municipium Aquileiensis provinciae, hodierno tempore Venetis subjectum. Olim insignis ibi urbs fuit Aquileia, ab Attila Hunnorum rege destructa, quemadmodum annis fere ducentis postea Forumiulii ab Avaro rege eversum fuit.
 c A Paulino. Wilfridus Strabo, qui sub Ludovico filio Caroli Magni claruit, de Rebus ecclesiasticis, cap. 25, haec de Paulino: « Traditur si quidem Paulinum Forojuliensem patriarcham saepius, et maxime privatis missis, circa immolationem sacramentorum hymnos vel ab aliis vel a se compositos celebrasse. » Eumdem sanctitate et doctrina insignem fuisse, plurimumque synodalibus sub Carolo Magno coactis, adeo ut suae ipsius provinciae curam eam, quam optabat, habere non posset, interfuisse acta concilii ostendunt.
 
 
-[0303B] {#pl.99.0303b}
+[303B] {#pl.99.303b}
 d In causa sacrosanctae Trinitatis. His temporibus duae diversae haereses Ecclesiam devastabant. Una de processione Spiritus sancti, altera de incarnatione Domini nostri Jesu Christi. De Spiritu sancto controvertebatur, an is a solo duntaxat Patre, vel a Patre simul et Filio procederet. Antiquam controversiam adversus haereses saepius antehac damnatas Paulinus doctissime decidit, ostendens Patrem, et Filium unum esse principium processionis Spiritus sancti, adeoque impium et blasphemum videri, contra sententiam ab universa Ecclesia temporibus sancti Leonis Magni receptam, novos errores concitare. De incarnatione Verbi divini, Elipandus Toletanus episcopus in Hispania, et cum eo is a quo seductus fuerat, quem ipse seduxerat, Felix Urgellitanus episcopus asserebant, Dominum nostrum Jesum Christum secundum naturam divinam dicendum esse Dei Filium naturalem; secundum humanitatem vero eumdem Filium Dei adoptivum esse nominandum. Quae doctrina cum duos Dei filios assereret, adeoque Nestorianismum jam diu ante condemnatum resuscitaret, Paulinus recitatione symbolorum Nicaeni et Constantinopolitani eamdem solidissime refutavit, explosit et condemnavit. Demum vero in hac eadem synodo post tractationem dogmaticarum disputationum absolutam, sanciti sunt quatuordecim canones ad disciplinam ecclesiasticam spectantes.
 
 
-[0303C] {#pl.99.0303c}
+[303C] {#pl.99.303c}
 e Anno Domini 791. Hic annus Domini cum 23 Caroli Magni, qui ponitur initio actorum synodalium, concurrit.
 Huc usque Binius: quae omnia clarius patebunt ex dissertatione nostra de concilio Forojuliensi. Interim notulas nostras in reliquum concilii subjungimus.
 
@@ -52,18 +51,18 @@ NOTAE COLLECTORIS.
 § II.
 
 
-[0303D] {#pl.99.0303d}
+[303D] {#pl.99.303d}
 a Residentibus ex more. Servatus est ordo in concilio Forojuliensi a Paulino qui a concilio Toletano IV praescriptus est. Quippe ea in synodo, can. 4, sic statuitur. « Hora itaque prima diei ante solis ortum ejiciantur omnes ab ecclesia, obseratisque foribus, cuncti ad unam januam, per quam sacerdotes ingredi oportet, ostiarii stent: et convenientes omnes episcopi pariter introeant, et secundum ordinationis suae tempora resideant. Post ingressum omnium episcoporum atque consessum, vocentur deinde presbyteri, quos causa probaverit introire, etc. » Ubi vides post consessum episcoporum vocari reliquos sacerdotes. Quod factum esse etiam a Paulino consideranti manifestum est. Subdit enim post pauca.
 b Per secretioris januae aditum vocante archidiacono intromissus est ad brevem sacerdotalis coetus. Quid est intromitti ad brevem? Puto significare ex scheda, seu juxta schedam: vocante enim archidiacono ut hic dicitur ac ex scheda legente nomina admittendorum, intromissos eos fuisse existimo ad brevem, id est, ad normam indiculi, ex quo vocabantur. Breve enim vel brevis quandoque dicebatur regestum cujuscunque rei. Capitular. lib. III, cap. 82: « Ut non solum beneficia episcoporum, sed etiam fisci nostri describantur in Breve; » quod vocabulum et saecula minus barbara in usu habuere. Flavius Vopiscus in Aureliano, cap. 36: « Mnestheus . . . breve nominum conscripsit . . . ac breve legit singulis quorum nomina continebat. » Lampridius in Alexandro Severo, cap. 21: « Milites suos sic ubique scivit, ut in cubiculo haberet breves et numerum et tempora militantium. » Dicit autem, vocante archidiacono, quia diaconorum id munus erat. Sanctus Athanasius, Apolog. II: « Qua fronte talem conventum synodum appellare audent, ubi commentariensis pro diaconis ecclesiae adventantes introducebat? »
 
 ### III.
 
 
-[0304A] {#pl.99.0304a}
+[304A] {#pl.99.304a}
 § III.
 
 
-[0304B] {#pl.99.0304b}
+[304B] {#pl.99.304b}
 a Nihilominus suffugare. Nihilominus sequioris Latinitatis scriptores pro et jam, ut hoc in loco Paulinus et alii scriptores alibi. Sedulius in epistola ad Macedonium de V lib. Operis Paschalis. « Cognoscant peritissimum divinae legis Originem tribus nihilominus editionibus prope cuncta quae disseruit, aptavisse, » id est, tribus etiam editionibus; ita nihilominus suffugare est etiam suffugare. Suffugare vero non est Latinum, de quo Ducange in Glossario hunc concilii locum afferens, « Videtur, ait, vox usurpata pro suffundere, vel certe pro offuscare: » suspicor tamen suffugare pro suffocare irrepsisse, allusione facta ad semen spinis suffocatum, de quo est illud Luc. VIII, 7, Et aliud cecidit inter spinas, et simul exortae spinae suffocaverunt illud. Vide etiam not. in lib. I contra Felicem, cap. 4, lit. a.
 
 ### IV.
@@ -71,7 +70,7 @@ a Nihilominus suffugare. Nihilominus sequioris Latinitatis scriptores pro et jam
 a Superbiae typho, Τύφος fumus est. Frequenter pro arrogantia usurpatur, et animi elatione. Augustinus, lib. XI, cap. 33, de Civitate Dei, sine additione superbiae utitur verbo, sed tamen allegorice pro superbia fumo figurata. Et quidem hujus vocis licet peregrinae significationem fuisse eo tempore omnibus cognitam, atque adeo communi in usu vel ex eo liquet, quod tam frequenter apud Augustinum occurrit, ut lib. III Confess., cap. 3; lib. XIII pariter Confess., cap. 25; epist. 93, cap. 6, edit. noviss. Venetae 1729, olim 48; 78 et epist. 187, cap. 21, alias epist. 57. Sed et ab Arnobio plures sine additamento usurpatam videmus, praecipue lib. II: « si non mentis elatio et typhus qui appellatur a Graecis obstaret, etc.; et quater adhuc eodem libro. Ab Augustino igitur et Arnobio ponitur typhus pro superbia. Paulinus vero ad majorem significationem typhum superbiae dicit, sicuti etiam lib. II contra Felicem, cap. 6: « cujus te jactantiae inflat superbiae typhus? » Eodem modo loquitur et Gregorius Magnus epist. 23, lib. VI, Cyriaco Constantinopolitano episcopo scribens. « Tunc enim ostensa charitas vera est, si per typhum superbiae inter nos schisma non fuerit. »
 
 
-[0304D] {#pl.99.0304d}
+[304D] {#pl.99.304d}
 b Et enormi statione persistentia. Id est extra normam et rectam rationem adhuc durantia. Enormis enim est extra normam. Vide notam sequentem.
 
 ### VI.
@@ -79,7 +78,7 @@ b Et enormi statione persistentia. Id est extra normam et rectam rationem adhuc 
 a Quasi lineam in directum normulatim. Allegorice quidem, sed satis propria ex norma ducta allegoria; ut paulo post: coaequata juxta illius rectitudinis normulam. Norma enim (inventum, si Plinio fides lib. VII, cap. 56, Theodori Samii, sicut et libella) est instrumentum fabrile architectonices, duabus regulis in rectum angulum concurrentibus constans, qua utrum anguli convenientes sint, probamus; sicut altitudines perpendiculo, longitudines regula. Victruvius, lib. VIII, cap. 3: « Longitudines ad regulam et lineam, altitudines ad perpendiculum, anguli ad normam respondentes exigantur. Vulgo squadra nunc dicitur. » Usus verbi frequentior in metaphoricis quam in significatione propria, sicut et regulae. Regula enim et norma dicitur passim quicunque ordo, formula, praeceptum, vel directio agendi, studendi, orandi, scribendi, vivendi. Plinius Junior, lib. IX, epist. 26, Demosthenem normam et regulam oratoris appellavit quasi diceret verum et proprium oratoris exemplar. Hinc abnormis quod absque norma, et enormis quod sit extra normam, dicitur. Praecipue autem monachorum instituta dicta sunt regulae et normae mediae infimaeque Latinitatis scriptoribus. Charta Chrodegangi episcopi Metensis an. 770: « Turbam monachorum sub sanctam normam vitam degentes coacervavit. » Carmen de Orig. gentis Francorum. Hic decreta Patris Benedicti lege verenda Sancit, et antiquae renovat legalia normae. V. Ducange. Usurpat autem diminutivum normae normulam et normulatim Paulinus hic; sicut et lib. I, cap. 37, contra Felicem, religionis formulam regulamque intelligens, sed una explicans officium normae metientis laterum rectitudinem, dum ait: « Cum simplex sincerae fidei ratio aliter in directum normulam suae religionis in nullo prorsus curvante errore extendat utrique lateris rectitudinem mensam. »
 
 
-[0305B] {#pl.99.0305b}
+[305B] {#pl.99.305b}
 b Persistente tricamerata structura aureum suspendatur decus ornamentorum. Videtur respexisse ad veterum morem Paulinus a quibus camerae (quae a curvitate sic dicebantur: teste Nonnio de propriet. ser.) etiam inaurabantur. Quod tanquam nimiam luxuriam sapiens tollere Aurelianus cogitabat. Vopiscus, in Aurel., cap. 46: « Habuit in animo, ut aurum neque in cameras, neque . . . mitteretur. »
 
 ### VII.
@@ -87,39 +86,39 @@ b Persistente tricamerata structura aureum suspendatur decus ornamentorum. Videt
 a Verborum phaleras. Phalerae equorum primum ornamenta, ut innuit Plinius de gemmis quibusdam, lib. XXXVII, cap. 12: « tantae magnitudinis, ut equis regum . . . pro phaleris pensilia facerent; » ad ornatum dein hominum significandum translatae. Livius, lib. IX, dec. I, cap. ult.: « tantumque Flavii comitia indignitatis habuerunt, ut plerique nobilium annulos aureos et phaleras deponerent. » Hinc ad orationis ornamenta significanda allegorice verbum translatum, qua de re vide notas in cap. 3, lib. I contra Felicem.
 
 
-[0305C] {#pl.99.0305c}
+[305C] {#pl.99.305c}
 b In quibusdam synodalibus foliis. Sanctus Athanasius, epist. ad Antioch. de statuto synodi Sardicensis anni 37, sic ait: « Quamvis certi homines nonnulla, quasi quae deessent, Nicaeno concilio ascribere vellent, idque acriter contenderent, sancta tamen synodus quae Sardis convenit, indigne id tulit, decretoque sancivit ne quid ulterius de fide scriberetur, et sese contentos esse Nicaena fide declaraverunt. » Patres quoque concilii Constantinopolitani anni 381, licet aliquid addidissent Nicaeno symbolo ad novas Macedonii aliorumque haereses retundendas, nihil tamen se immutasse, nec novam formulam constituisse profitentur canone 1 his verbis: « Trecentorum decem et octo Patrum, qui Nicaeae convenerunt, fidem non abrogari, sed firmam ac stabilem manere oportere, et omnem haeresim anathematizari, » etc. Quod et concilium Ephesinum anni 431 statuit decreto, actione 6 inserto: « Satuit sancta synodus alteram fidem nemini licere proferre, aut conscribere, aut componere, praeter definitam a sanctis Patribus qui in Nicaea cum Spiritu sancto congregati fuerunt. »
 
 
-[0305D] {#pl.99.0305d}
+[305D] {#pl.99.305d}
 c Plurimorum virorum fidei compositum opus. Praeter symbolum enim apostolicum habemus Nicaenum, item Constantinopolitanum, Aquileiense, et illud quod sancti Athanasii nomine vulgatum est: exstat etiam symbolum episcopi sancti Amphilochii Iconii, et Pelegrini episcopi Laureacensis in Germania, et si qua sunt alia, aliis quidem verbis resonantia, ut hic ait Paulinus, sed eumdem sensum concorditer retinentia
 
 ### VIII.
 § VIII.
 
 
-[0306A] {#pl.99.0306a}
+[306A] {#pl.99.306a}
 a Saepe etenim a nobis nostrisque majoribus. Hic innuit Paulinus se alias disseruisse de Trinitatis mysterio, et communione operationum in divinis, quorum operum nihil ad nos usque pervenire temporum injuria potuit; sed solum desiderium superest, et dolor ex communi jactura. Quod autem addit nostrisque majoribus, fortasse sanctum Chromatium in sede Aquileiensi quondam praedecessorem suum innuit, qui circa finem Tractatus in illud: Ego a te debeo baptizari, haec habet: « Nec Pater sine Filio intelligi potest, nec Filius sine Spiritu sancto cognosci. » Cognoscitur autem Deus, ut ait Apostolus Rom. I, 20, per ea, quae facta sunt. Ergo inseparabilia sunt. Quod prae omnibus Augustinus prosequitur argumentum, et luculenter exponit tract. XX in Joan., n. 3. « Catholica fides hoc habet firmata spiritu Dei in sanctis ejus, contra omnem haereticam pravitatem, quia Patris et Filii opera inseparabilia sunt. » Et infra: « Non dicit catholica fides quia fecit Deus Pater aliquid, et fecit Filius aliquid: sed quod fecit Pater, hoc et Filius fecit, hoc et Spiritus sanctus fecit. » Hoc repetit tract. XCV, n. 1, tract C, n. 3. Cyrillus Alexandrinus, in Apologet. ad anathemat. IX, Orientalibus reponebat: « Itaque quod sancta Trinitas ejusdem sit substantiae, ejusdem roboris et operationis, non per vestrum didicimus sermonem, sed sumus edocti potius ex sacris Scripturis. »
 
 
-[0306B] {#pl.99.0306b}
+[306B] {#pl.99.306b}
 b Intelligentiae nostrae infantiam erudire non cessat. Infantiam, id est tenuitatem; vel potius abludit ad illud Petri I, II, 2: sicut modo geniti infantes rationabile sine dolo lac concupiscite.
 c Sed neque subtilis angelica natura. Subtilitas est dos non spiritus, sed corporis gloriosi. Sed eo sensu hic posuit Paulinus quo Sapientiae VII, 22, dicitur de spiritu intelligentiae, quod sit sanctus, unicus, multiplex, subtilis: et (vers. 23) qui capiat omnes spiritus: intelligibilis, mundus, subtilis; vel, ut hic advertit Emmanuel Sa, ex Graeco mundos, subtilissimos, ut ad spiritus referatur angelicos. Quod multi Latinorum sic legunt, « quasi dicat, ait Cornelius hic, Spiritus sanctus capit, id est perficit spiritus intelligibiles, puta primae hierarchiae: mundos, secundae; subtilissimos, tertiae. » Haec in summa a Lapide. Cui astipulatur sanctus Gregorius Nazianzenus orat. 37: « Per omnes spiritus penetrans intellectuales puros, tenuissimos. hoc est per angelicas, ut opinor, copias. »
 
 
-[0306C] {#pl.99.0306c}
+[306C] {#pl.99.306c}
 d Infuso ferrugineo stylo. Duobus verbis plura tangit Paulinus: materiam quidem styli, quae quondam et ab initio ferrea fuit. Job XIX, 23, Quis mihi det ut scribantur sermones mei . . . ut exarentur in libro stylo ferreo? Althelmus Heptastic. I, de litteris. Nascimur ex ferro, rursus ferro moribundae; quia cum una parte acutus esset qua scribebatur in cera; altera tamen obtusus erat, qua quod scriptum fuerat, arbitrio scribentis delebatur. Unde Symposius aenig. I, Graphium: De summo planus, sed non ego planus in imo Versor utrinque manu, diverso et munere fungor, Altera pars revocat quidquid pars altera fecit.
 
 
-[0306D] {#pl.99.0306d}
+[306D] {#pl.99.306d}
 Sed ferrugineus non modo materiam, sed et allegorice obscuritatem, pravitatem, malitiam orationis designat. Ferrugineus enim color pro atro malique ominis saepe accipitur. Virgilius Georg. lib. I, V. 467: Cum caput obscura nitidum ferrugine texit. Et Aeneid. lib. VI, V. 303, de Caronte: Et ferruginea subvectat corpora cymba. Id est, nigra, tristi, ait Servius hic. Stylum autem pro ipsa oratione, quae stylo scribitur, usurpari nemo 79 est qui ignoret. Igitur ferrugineus stylus est Paulino idem ac malus, et qui male, scriptoris vitio, scripserat; ut illud Tullii, Orat. de Arusp. Respons.: « Cum caetera scelera stylo impuro Sex. Clodius conscripsisset, » etc. Quod autem ait Paulinus stylum infusum in tinctorio falsitatis, est transitus ab una ratione scribendi ad aliam. Nam proprie stylus non intingebatur, qui cereis tabulis exarandis in usu erat. Calamus vero, ut nunc avium pennae in tinctorio, id est atramentario tinguntur. Condonanda tamen usurpatio, quae non destituitur exemplo. Nam de Augusto scripsit Suetonius, cap. 85: « Tragoediam magno impetu exorsus non succedente stylo abolevit: quaerentibus amicis, quidnam Ajax ageret, respondit Ajacem suum in spongiam incubuisse. » Ubi vides usurpatum quoque stylum ea ratione scribendi, quae delet spongia scripturam, quae alia non esse potest quam quae atramento utitur, qualis est calamorum, aut arundinum, vel pennarum. Vide notas in lib. II, cap. 1, contra Felicem, et infra in § 16.
 
 
-[0307A] {#pl.99.0307a}
+[307A] {#pl.99.307a}
 e In ultionem petulci. Id est rei petulcae et fornicariae, de qua ex Num. cap. XXV loquitur Paulinus. Petulcus enim adjectivum est: Virgil. Georg. lib. IV, v. 10: . . . neque oves haedique petulci Floribus insultent. Ad quem locum Servius: « Petulci, lascivi, exsultantes, et petulci dicti ab appetendo, unde et meretrices petulcas dicimus. »
 
 
-[0307B] {#pl.99.0307b}
+[307B] {#pl.99.307b}
 § XI
 a Ausi sunt elinguare. Elinguare proprie est linguam extrahere. Plautus, Aulul., v. 269, act. I. sc. IV: Si hercle ego te non elinguandam dedero ab radicibus. At Paulinus nova significatione verbum usurpat pro obloqui et male dicere; quasi sicut a loquela loquor, et hinc obloquor, ita a lingua, linguo et elinguo.
 b Et germano imprecamur affectu. Alloquebatur episcopos provinciales Paulinus, idcirco hoc verbo utitur quod maxime inter episcopos honoris causa in usu erat. Augustini epist. 186 edit. novis. hunc habet titulum: « Domino beatissimo et in Christi visceribus germanitus amplectendo, plusquam dici potest desiderabili fratri et coepiscopo Paulino, Alypius et Augustinus. » Et epist. 45, sic habet: « Dominus germanissimis, dilectissimis et in Christo laudabilibus Paulino et Therasiae, Alypius et Augustinus in Domino salutem. » Quandoque etiam in non episcopos usurpatum, ut ipse Augustinus Hieronymo, epist. 92, scribens in corpore epistolae: « Quod non feci reprehendendo germanitatem tuam. »
@@ -127,14 +126,14 @@ b Et germano imprecamur affectu. Alloquebatur episcopos provinciales Paulinus, i
 ### XIII.
 
 
-[0307C] {#pl.99.0307c}
+[307C] {#pl.99.307c}
 § XIII.
 a Et si legitur oculus Domini, etc. Videmus frequenter in Scriptura membra et affectus humanos Deo tribui. Sed quomodo spiritaliter sint haec accipienda, praeter ea quae habet hic Paulinus, consule Joannem Cassianum de Institut. coenobior., lib. VIII, cap. 3 et 4; Cassiodorum lib. de Anima, cap. 19; sanctum Gregorium Magnum, lib. Moral. XX, cap. 23; prae caeteris autem, quia singillatim membra cuncta et passiones humanas percurrit, et de Deo explicat, ad sanctum Eucherium Lugdunensem episcopum, lib. Formularum, cap. 1 et 2.
 
 ### XIV.
 
 
-[0307D] {#pl.99.0307d}
+[307D] {#pl.99.307d}
 § XIV.
 a Ecclesiasticas ferulas. Ferula hic ponitur pro poena, quae ferulis infligebatur. Ferula frutex est, sive herba adeo assurgens et durescens, ut ligni naturam aemuletur. Plinius, lib. XIII, cap. 22: « Nulli fruticum levitas major: ob id gestata facilius baculorum usum senectuti praebet. » Ob eamdem rationem et a puerorum magistris in schola adhibebatur ad continendos in officio discipulos. Martialis Apophoreta epig. LXXX, cujus epigraphe Ferulae. Invisae nimium pueris, grataeque magistris Clara Promethaeo munere ligna sumus,
 Transiere deinde ferulae in insignia dignitatum, et quidem non modo abbatum et episcoporum, sed et paparum et imperatorum. Carolus du Fresne, dominus du Cange, in Dissert. de infer. aevi numismat., n. marg. 21: « Quod veteres e Latinis perinde ac Byzantinis scriptoribus Labarum vocabant, νάρθηκα, seu ferulam appellavere: siquidem imperatorum idem fuit gestamen, quod revera videtur, etsi postmodum non eadem omnino forma ac figura, » et infra: « Scribit Codinus (de Of. c. 17, n. 37) moris esse, ut quando imperator gestat stemma, dextra crucem, sinistra νάρθηκα teneat. Symeon vero Thessalonicensis ferulam gestari ab imperatoribus tradit, in potestatis iis indultae populos subditos castigandi symbolum. » Haec de ferula imperatorum apud du Cange. De papali autem ferula sufficit locus Liutprandi, lib. VI, cap. 11, Historiae suae, prope finem, post haec (Benedictus antipapa) « pallium sibi abstulit, quod simul cum pontificali ferula, quam manu gestabat, domino papae Leoni reddidit. Quam ferulam idem papa fregit et populo fractam ostendit. » Ferula vero in manu episcopi vel abbatis eadem est ac virga seu baculus pastoralis, ut docet Honorius Augustodunensis, lib. I Gemmae animae, cap. 217, cujus titulus: De baculo episcopali. Ait autem: « Baculus. . . qui et virga pastoralis, et capuita, et ferula, et pedum dicitur, etc. » De abbatibus vero testis est Desiderius abbas Cassinensis apud Leonem Ostiensem in Chronico Cassinensi, lib. III, cap. 65, qui oratus ut novum pontificem eligendum in suo Cassinensi monasterio reciperet, sicut quondam receperat Gregorium, « libentissime facere repromisit, et per ferulam quam manu gestabat eos in fide sua de hoc investivit. » In Ecclesia Mediolanensi Ambrosii tempore, ut refert Landulfus senior Histor. Mediol. lib. I, cap. 8, ministrorum ordinibus in classes decem distributis, totidem « qui praeerant ferulas superius et inferius ornatas corio ad ostendendum officia aut dignitatem in manibus quotidie deportabant, ut unusquisque subditos suos in virga et baculo corrigeret et emendaret. » Nec inanis fuit, aut ad ostentationem inducta tantum consuetudo; ait enim idem Landulfus, lib. II, cap. 35; quod « si eorum unus inhoneste aut cantaret, aut legeret, aut staret, aut mussitando in choro alterutrum verbosaret; aut sese a vitio in quo peccabat, emendabat, aut extracta interula in secretario virgis ab archidiacono, vellet nollet, emendabatur. » Sed et delinquentes monachos castigari consuevisse Regula monachorum, n. 11, et auctor Vitae sancti Woltani docet, ut notat du Cange in Glossario. Optime igitur ab Ecclesia inferendas poenas Paulinus ferulas ecclesiasticas figurate appellavit.
@@ -142,21 +141,21 @@ Transiere deinde ferulae in insignia dignitatum, et quidem non modo abbatum et e
 ### XV.
 
 
-[0308C] {#pl.99.0308c}
+[308C] {#pl.99.308c}
 § XV.
 a Symbolum vero et orationem Dominicam omnis memoriter sciat. Quod § superiori dixerat de regula fidei memoriter tenenda, et posteris, puta filiis, nepotibus inculcanda, hoc idem de symbolo et oratione Dominica reponit. Quod quidem si non causa, exemplum certe fuit cur non multo post, id est anno 813, ita statueret concilium Moguntinum, can. 45, relatum quoque inter Capitul. lib. V, cap. 161, videlicet: « Symbolum, quod est signaculum fidei, et orationem Dominicam discere semper admoneant sacerdotes populum Christianum; volumusque, ut disciplinam condignam habeant, qui haec discere negligunt ( sic ); sive in jejunio, sive in alia castigatione emendentur. Propterea dignum est, ut filios suos donent ad scholam, sive ad monasteria, sive foras presbyteris, ut fidem catholicam recte discant et orationem dominicam, ut domi alios edocere valeant. Qui vero aliter non potuerit, vel in sua lingua hoc discat. » Theodulphus quoque in suo capitulari, cap. 22: « Commonendi, ait, sunt fideles ut generaliter omnes a minimo usque ad maximum orationem dominicam, et symbolum discant; et dicendum eis, quod in his duabus sententiis omnis fidei Christianae fundamentum incumbit, et nisi quis has duas sententias et memoriter tenuerit, et ex toto corde crediderit, et in oratione saepissime frequentaverit, catholicus esse non potest. »
 
 ### XVI.
 
 
-[0309A] {#pl.99.0309a}
+[309A] {#pl.99.309a}
 § XVI.
 a Salubri promulgata mucrone. Mucro in stylo scriptorio est pars acuta, qua scribebatur incidendo litteras in ceratis tabellis. Pignorius, commentar. de servis, cap. 15: « Mucrone scribebant: planitie scriptum abradebant. » Quod indicat versus PrudentiiΠεριστεφάνων, sive de Coronis, v. 2136, in passione sancti Casiani martyris. Inde alii stimulos et acumina ferrea vibrant, Qua parte aratis sulcis scribitur. Et qua secti apices abolentur et aequoris histri Rursus nitescens innovatur area. Hinc pro stylo ipso usurpata vox tanquam pars pro toto: Columella, lib. X, de hort. Cult., post medium: 80 . . . Ceu littera proxima primae Pangitur in cera docti mucrone magistri. Paulinus ipse lib. II, cap. 1, contra Felicem acumine arundinum, seu calamorum usui scriptoris inservientium, dixit Arundinis mucronem. Vide supra in § X, lit. d.
 
 ### NOTAE IN CANONES CONCILII.
 
 
-[0309B] {#pl.99.0309b}
+[309B] {#pl.99.309b}
 NOTAE IN CANONES CONCILII.
 
 ### PRAEFATIO.
@@ -166,27 +165,27 @@ Duo sunt quae a summo vero et a summo bono homines avellunt, error et malitia; q
 ### OBSERVATIO IN CAN. I.
 
 
-[0309D] {#pl.99.0309d}
+[309D] {#pl.99.309d}
 OBSERVATIO IN CAN. I.
 I. Exorditur Paulinus, ut par est, a divinis, arcendo scilicet simoniacam pestem ab Ecclesia. Hic enim est scopus hujus sanctionis, quae videtur prorsus explicatio ejus regulae, seu canonis, cui stabiliendo ipse Paulinus interfuit in Aquisgranensi concilio septem annis ante quam hunc Forojuliensem haberet conventum, nempe anno 789. In ejus autem capitulari primo, n. 21, sic legitur: « In concilio Chalcedonensi (sup. habetur) ut non oporteat episcopum aut quemlibet ex clero per pecunias ordinari, quia utrique deponendi sunt, et qui ordinat et qui ordinatur, nec non qui mediator est inter eos. Item de eadem re in canonibus apostolorum legitur. Quam haeresim jam ipse princeps apostolorum in Simone Mago terribiliter damnavit. » Quam necessarium esset ut huic malo occurrerent totis viribus Patres et concilia, patet ex eo quod longe lateque haec pestis circa tempora Paulini grassaretur in Gallia, Germania et Italia quoque. Gregorius enim Magnus, lib. IV, epist. 51, mense Augusto, indict. 13, quae incidit in annum 595, scribebat Virgilio episcopo Arelatensi: « Quibusdam narrantibus agnovi quod in Galliarum vel Germaniae partibus nullus ad sacrum ordinem sine commodi datione perveniat. » Et postquam detestatus est etiam eum pravum morem, qui tunc inibi vigebat, ordinandi scilicet ex laicis actutum sacerdotes et episcopos, subdit: « Qua de re necesse est ut vestra fraternitas praecellentissimum filium nostrum Childebertum regem admonere studeat, ut hujus peccati maculam a regno suo funditus repellat. »
 
 
-[0310A] {#pl.99.0310a}
+[310A] {#pl.99.310a}
 II. Saeculo autem sequenti, imo ipsa aetate Paulini, Adrianus papa I scribebat Carolo Magno se non desistere praecepta Dominica praedicare contra Simoniacas clericorum ordinationes, quae tunc Italiam, praecipue Tusciam, et Ravennatensem ditionem foedabant. Exstat epistola tom. VIII Concil. edit. Venetae 1729, pag. 534, et est ordine 7; in Codice autem Carolino est 85: « Nos omnium Ecclesiarum pastoralem curam habentes divina praedicare praecepta non sinimus de consecrationis vitio, quod in partibus Italiae et Tusciae per haeresim simoniacam fit. Attamen multis locis non sinitur, imo et in Ravennatium ecclesia, civitatis sicut missi vestri, ut fertur, retulerunt, assolet fieri. Unde et multae pecuniae per talem nefandam dationem alienatae esse cernuntur. » Demortuo autem Adriano, et Leone III in ejus locum suffecto, idemmet Carolus Magnus dirigens ad Leonem Angelbertum abbatem in Commonitorio rerum cum pontifice gerendarum, quod inter Capitularia anno 796 inseritur, inter caetera hoc quoque et inculcat: « Et de simoniaca subvertenda haeresi diligentissime suadens illi, quae sanctum Ecclesiae corpus multis male maculat in locis. » Et quidem cum synodus Vernensis, an. 755 habita sub Pipino, cap. 24, statuat « ut nullus per pecunias ad honorem vel gradum ecclesiasticum accedere debeat, quia haeresis simoniaca esse videtur 1 » manifeste evincit, hac peste ea tempora laborasse.
 
 
-[0310C] {#pl.99.0310c}
+[310C] {#pl.99.310c}
 III. Saeculo item sequenti Paschasius Ratbertus abbas Corbeiensis, qui decessit VI Kal. Maias an. 851, de Gallia hoc morbo adhuc infecta scribebat lib. IX Exposit. in Matth., ad illud: Ejiciebat omnes vendentes, et ementes in templo: « Simoniaca haeresis multoties est propugnata in Galliis, sed nunquam expugnata, quia latrones facti sunt et qui emunt quae propriae ecclesiae sunt, et qui vendunt. Quae nimirum haeresis etsi damnari potuit, ideo non potuit hactenus expugnari, quia latro sicut a latendo dictus est, ita et isti quam saepe latenter faciunt, aut ita tamen audenter, quamvis impudice 2 , ut nullus audeat contraire. Quod factum hodie, ut ita fatear, tota Gallia sentit et dolet. » Conjice ergo ex his quam rationi consentaneum fuerit, ut concilii sui primo canone intestino et latenter serpenti morbo se opponeret Paulinus.
 
 ### NOTAE IN CAN. I.
 
 
-[0310D] {#pl.99.0310d}
+[310D] {#pl.99.310d}
 NOTAE IN CAN. I.
 a Sub canone constituti. Du Cange, V. Canon, id est, sub ecclesiastica regula. Concilium Nicaenum I. c. 16: Quicunque omnino in canone recensentur. Graeceἐν τῶ κάνονι ἐξεταζόμενοι. Canonis enim nomen non uno semper modo accipitur; importat aliquando discrimen a legibus et statutis saecularium principum, ut patet ex l. Privilegia, cap. de Ecclesiis, ubi sic habetur: Omnes pragmaticas sanctiones, quae contra canones ecclesiasticos, etc., ubi vides sanctiones distingui a canonibus, et vice versa. In concilio Aquisgranensi an. 789, c. 71: « Qui ad clericatum accedunt, quod nos nominamus canonicam vitam. volumus ut canonice vivant. »
 
 
-[0311A] {#pl.99.0311a}
+[311A] {#pl.99.311a}
 b Quinimo et apostolicas. Vel quia et in canonibus dictis apostolorum, simonia prohibetur, vel quia Petrus apostolorum caput in Simone ipso damnavit, ut ibi subdit Paulinus his verbis: « Hanc quippe pestiferam simoniacam haeresim primus pastor Ecclesiae in ipsa, ut ita dicam, originali cupiditatis radice anathematis ferro funditus resecare curavit. »
 
 ### OBSERVATIO IN CAN. II.
@@ -194,85 +193,85 @@ OBSERVATIO IN CAN. II.
 I. Ad imitationem eorum quae de sale dixit sanctus Gregorius Magnus, hom. 7 et hom. 13 in Evang., de sale et de luce haec dicit etiam Paulinus. Verba sunt Gregorii hom. 7: « Debemus namque pensare continuo quod sanctis apostolis dicitur, et per apostolos nobis, Vos estis sal terrae (Matth. V, 13) . Si ergo sal sumus condire mentes fidelium debemus. . . sal etenim terrae non sumus, si corda audientium non condimus. Quod profecto condimentum veraciter proximo impendit, qui praedicationis verbum non subtrahit. » De luce autem altera hom. « Lucernas quippe ardentes in manibus tenemus, cum per bona opera proximis nostris lucis exempla monstramus, de quibus profecto operibus Dominus dicit: Luceat lux vestra coram hominibus, ut videant opera vestra bona, et glorificent Patrem vestrum qui in coelis est (Ibid., 16) . » Quod et inculcatur can. 70 concilii Aquisgran., anno 789. « Sed et hoc flagitamus vestram almitatem, ut ministri altaris. . . bonam et probabilem vitam et conversationem habeant, sicut ipse Dominus in Evangelio praecipit: Sic luceat lux vestra, etc., ut eorum bona conversatione multi pertrahantur ad servitium Dei. »
 
 
-[0311C] {#pl.99.0311c}
+[311C] {#pl.99.311c}
 81
 OBSERVATIO IN CAN. III.
 I. Notabile omnino est id quod in fine hujus canonis seu capituli additur a Paulino. Siquidem sic ait: « Unde et in ecclesiastico canone sententialiter constat decisum aut cessare ab hujusmodi vitii ingurgitatione, aut certe perseverantes honoris jactura periclitari debere. Quorum hujus ultricis sententiae dictatorum nos complices ac fautores esse fatemur. » Quis iste canon fuerit, cujus se complicem ac fautorem fatetur Paulinus, diu incertus dubitavi, donec longo studio mihi visus sum rem assecutus.
 II. Est igitur ille, ut ego quidem existimo, qui inseritur lib. VII Capitul., n. 218. In eo enim sic legitur: « Sancitum est ut a presbyteris vel diaconibus seu a reliquis clericis omni modo vitetur ebrietas, quae omnium vitiorum fomes ac nutrix est. Itaque eum quem ebrium fuisse constiterit, ut ordo patitur, aut quadraginta dierum spatio a communione statuimus submovendum, aut corporali subdendum supplicio. » Idem repetitur n. 270. Sciendum est autem (quod et alibi monemus) ultimos tres libros Capitularium, nempe quintum, sextum et septimum, a Benedicto levita fuisse collectos, qui de tertio a se collecto, qui est ordine septimus, sic scribit in praefatione: « Tertio siquidem in libello quaedam ex canonibus a Paulino episcopo, et Albino magistro reliquisque, jussione Caroli invictissimi principis sparsim collecta sunt inserta capitula. » Unum ex Paulinianis hunc canonem in clericos ebriosos putamus.
 
 
-[0311D] {#pl.99.0311d}
+[311D] {#pl.99.311d}
 III. Quo autem anno latus fuerit hic canon, vel quo in conventu, ibi non indicatur. Nam etsi apponatur in margine illius: Capitulare II, an. 803, c. 5, nihil tamen hujusmodi in citato capitularis loco apparet, nec in quoquam capitularium illius anni. Est autem satis probabile hunc emanasse an. 789, in Aquisgranensi conventu. Eo enim tempore vitium hoc longe lateque serpebat, praesertim inter ecclesiarum ministros, ut colligitur ex capitulari Admonitionis, quinto inter ea quae incerti anni vocat Baluzius: Qui tamen tomo II, pag. 1075, in notis de eo sic ait. ( Capitulare Admonitionis ) « edita pridem fuerunt haec capitula a Joanne Cordesio tanquam essent Jesse episcopi Ambianensis. Non sunt autem Jesse, sed Caroli Magni, data, ut opinor, missis dominicis. » Missos autem suos ad reformationem morum ecclesiasticorum direxerat Carolus ex Aquisgranensi conventu an. 889, ut patet ex praefatione Caroli. Igitur ad id tempus haec videntur referenda. Numero autem 2 ipsius capitularis Admonitionis sic habetur: « secundo, ut ipsi sacerdotes talem ostendant suam conversationem subjectis sibi populis, quae imitabilis sit, videlicet sicut Apostolus dixit, in castitate, in sobrietate, ut non deserviant gulae et cupiditati hujus saeculi, ut quod alios monent observare, in se ipsos ostendant. » Numero vero 4 fusius exponitur hoc malum sic: « Quarto, ut ipsi presbyteri a comessationibus, potationibus, ut Apostolus monet, se subtrahant, cum quidam illorum cum quibusdam vicinis suis utantur usque ad mediam noctem, et eo amplius cum ipsis bibendo morantur, et qui religiosi et sancti esse videntur. Nam quidam tunc ibi manent, sed tamen saturati vel ebrii revertuntur ad ecclesias suas, et neque in die, neque in nocte officium Deo in ecclesia sibi credita persolventur [persolvitur vel persolvunt]. Nonnulli vero in eodem loco, ubi ad convivium pergunt dormiunt. » Haec igitur omnia, cum ad concilium Aquisgranense an. 789 sint referenda (cui concilio, imo omnibus quotquot eo anno coacta sunt, interfuisse Paulinum, manumque validam reformandis moribus adhibuisse ostendimus in dissert. II, n. 10, et in Vita Paulini, cap. 5, n. 5), satis ostendunt quare Paulinus hic dixerit, se horum fuisse complicem et fautorem.
 
 ### NOTAE IN CAN. III.
 
 
-[0312B] {#pl.99.0312b}
+[312B] {#pl.99.312b}
 NOTAE IN CAN. III.
 a Ab hujusmodi vitii ingurgitatione est hypallage, pro, ab hujusmodi vitio ingurgitationis, frequens in Scripturis, ut, odorem suavitatis, pro suavitatem odoris, et illud Ecclesiastici IV, vers. 1, Eleemosynam pauperi ne pro Eleemosyna pauperem ne defraudes.
 
 
-[0312C] {#pl.99.0312c}
+[312C] {#pl.99.312c}
 b Quorum sententiae dictatorum. Dictatorum substantivum est a dictator. Dictare autem est aliquid docere quod alius excipiat, ut ex Britannico in satyr. VIII Juvenalis docet Du Cange in Glossar. Adeoque dictator est qui sic tradit quod docet, vel dicit, ut alius excipiat. Sed et dictator quandoque idem est ac scriptor. Lucifer Calaritanus, lib. Moriendum esse pro Filio Dei, Constantem imperatorem alloquens, « Quandoque ipse, cum sis, ut tibi videtur, peritus, habeasque dictatorum signatum numerum, etc.; » de quibus paulo infra: « Tu ac tui adjutores litterarum, » ut indubium sit dictatores pro scriptoribus positos. Ut et dictares pro scribere. Zeno l. dictantibus, c. de Testamentis, dictantes pro scribentes manifeste usurpat. « Dictantibus, ait, testamenta. . . quodcunque. . . testatorem posse relinquere, minime dubitandum est. Testibus etiam. . . relinquere non prohibetur. » Eorum ergo qui sententiam dictaverunt, aut qui scripserunt, se fuisse consortem ait Paulinus.
 
 
-[0312D] {#pl.99.0312d}
+[312D] {#pl.99.312d}
 c Nos complices. Complex verbum dubiae significationis, nam saepe in malam, sed et in bonam partem usurpatur et accipitur. Isidorus, lib. X Orig.: « Complex qui in uno peccato vel crimine alteri est applicatus ad malum: ad bonum vero nunquam dicitur. » Arnobius vero, lib. III adversus Gentes, Deos quorum nomina ait Varro non esse cognita. Complices ab Etruscis asserit appellari. « Varro, qui sunt introrsus atque in intimis penetralibus, coeli deos esse censet quos loquimur, nec eorum numerum et nomina sciri. Hos consentes et complices Etrusci aiunt et nominant, quod una oriantur et occidant una. » Quem ad locum Desiderius Heraldus, in Animadversionibus, sic ait: « De iis complicibus diis nihil legi. Et existimavi aliquando glossema esse hoc loco: ut imperitus aliquis consentes interpretari voluerit complices, quasi scilicet ejusdem criminis conscios. . . Sed quod addit Arnobius, quod una oriantur et occidant una, lectionem confirmare videtur, ut sint scilicet complices, quasi simul conjuncti, et arctissimis nodis colligati. » Igitur complex societatem criminis aliquando non importare hinc desumitur, sed consortium et connexionem indifferenter. Hoc autem in sensu se dicit Paulinus complicem, id est unitum et conjunctum fuisse iis qui dictaverunt vel scripserunt in ebriosos sententiam.
 
 ### OBSERVATIO IN CAN. IV.
 
 
-[0313A] {#pl.99.0313a}
+[313A] {#pl.99.313a}
 OBSERVATIO IN CAN. IV.
 I. Duo hic statuit Paulinus: alterum de tollenda clericorum cum mulieribus quibuscunque cohabitatione; alterum de sublevandis cognatis mendicitate et egestate pressis, ita tamen ut nullo modo vel propinquae feminae domi recipiantur. Hoc autem secundum tantummodo ex occasione proponit, ne forte clerici, ex eo quod etiam cum cognatis femmis habitare vetentur, omnino curam earum negligant, et charitatem sub velamento honestatis infringant, dicente Apostolo I Tim. V, 8, Si quis autem suorum et maxime domesticorum curam non habet, fidem negavit, et est infideli deterior. Quem in locum videndus Chrysostomus, qui inter caetera ad hanc rem illud quoque Isaiae LVIII, 7, tanquam Domini praeceptum inculcat. Ubi enim Vulgata nostra habet. Et carnem tuam ne despexeris, legit: Domesticos seminis tui ne despexeris. Quomodo autem his sit a clericis consulendum docet can. 3 concilium Nannetense: « Si quis de his habuerit talem necessitatem patientem, cui sit necessaria sustentatio presbyteri, habeat in vico aut villa domum longe a presbyteri conversatione, et ibi ei subministret quae necessaria sunt. »
 
 
-[0313B] {#pl.99.0313b}
+[313B] {#pl.99.313b}
 II. Praecipuus igitur hujus canonis scopus honestas est ecclesiastici ordinis; idcirco a Philippo Brietio loquente de hoc concilio Forojuliensi ad an. 791 vocatur Paulinus acerrimus disciplinae et castimoniae in clericis vindex. Non enim satis ipsi, experientia edocto, visum fuit, quod Nicaenum statuerat concilium, nimirum licere « nulli penitus eorum qui sunt in clero introductam habere mulierem praeterquam utique matrem vel sororem vel amitam, vel eas solas personas quae omnem suspicionem effugiunt, » in quem canonem (tertium vel quartum prout varie canones recensentur) vide notas Severini Binii, et versionem ex Arabico cum notis Francisci Turriani soc. Jesu. Proposuerat forte sibi Paulinus sancti Augustini doctrinam et exemplum, de quo Possidius in ejus Vita, cap. 26, sic scribit: « Feminarum intra domum ejus nulla unquam conversata est, nulla mansit, nec quidem germana soror, quae vidua Deo serviens multo tempore usque ad diem obitus sui praeposita ancillarum Dei vixit. Sed neque patrui sui filiae, et fratris sui filiae, quae pariter Deo serviebant: quas personas sanctorum episcoporum concilia in exceptis posuerunt. Dicebat vero quia etsi de sorore et neptibus secum commorantibus nulla nasci 82 possit mala suspicio, tamen quoniam illae personae sine aliis necessariis secumque manentibus feminis esse non possent, et quod ad eas etiam aliae a foris intrarent, de iis posse offendiculum aut scandalum inferioribus nasci, et illas, quae cum episcopo, vel quolibet clerico forte manerent, ex illis omnibus feminarum personis una commorantibus aut adventantibus, tentationibus humanis posse perire, aut certe malis hominum suspicionibus pessime diffamari. »
 
 
-[0313D] {#pl.99.0313d}
+[313D] {#pl.99.313d}
 III. Hoc factum dictumque Augustini ob oculos habebat Joannes Sarisberiensis episcopus Carnotensis, cum scriberet, epist. 68, cuidam (cujus nomen non apponitur, sed videtur ex epistolae contextu is fuisse Lincolnensis episcopus) consulenti se in casu cujusdam Renieri, quem cum quadam quondam fornicaria sua sub paterni famulitii imagine habitare scripserat. Sic enim respondit Sarisberiensis: « Licet plerique canones matrem, sororem, aviam, materteram, neptes, domesticamque familiam et personas quas conciliant primi gradus affectionis, ex cohabitatione noluerint esse suspectas: beatus tamen Augustinus nec cum sorore clericum habitare consentit, eo quod cum sororibus interdum habitent non sorores, ubi sicut ait ethnicus: Cognato poterit nomine culpa tegi. »
 
 
-[0314A] {#pl.99.0314a}
+[314A] {#pl.99.314a}
 IV. Eodem rationabili scrupulo angebantur corda Patrem concilii Braccarensis III, qui matris tantummodo contubernium clericis indulgent, semotis ipsis quoque sororibus. « Omnimoda, aiunt, sancimus auctoritate tenendum, ut nullus sacerdotum, sive quisquis ille de clero, absque honesto et competenti testimonio, excepta sola matre, cum quibuslibet feminis secrete se praesumat adjungere, non solum cum extraneis mulieribus, sed nec cum ipsis etiam sororibus vel propinquis, ne licentia sororum vel propinquarum mulierum quisque ille solutus, familiarior habeatur ad perpetrandum scelus. »
 
 
-[0314B] {#pl.99.0314b}
+[314B] {#pl.99.314b}
 V. Verum enim vero tandem eousque excrevit humanarum sordium pravitas, ut sacrosancta consanguinitatis vincula infestis fornicationibus infringerentur, et sacrilega pollutione a clericis Dei et sanguinis jura foedarentur. Id quod in causa fuit cur concilia nonnulla, ut in suo hic facit Paulinus, consortia vel proximarum feminarum ecclesiae altarique inservientibus omnino interdicerent. Sic enim ait concilium Nannetense supra laudatum eodem can. 3: « Sed neque illas (subintellige in domo sua habeat ) quas canones concedunt (quia instigante diabolo, etiam in illis scelus frequenter perpetratum reperitur, aut etiam in pedisequis illarum), scilicet matrem, amitam, sororem. » Quod et concilium Moguntinum quaerebatur, an. 813, can. 10. Sic enim habet: « Ut clericis interdicatur mulieres in domo sua habere, omnimodis decernimus. Quamvis enim sacri canones quasdam personas feminarum simul cum clericis in una domo habitare permittant; tamen, quod multum dolendum est, saepe audivimus per illam concessionem plurima scelera esse commissa, ita ut quidam sacerdotum cum propriis sororibus concumbentes, filios ex eis generassent. Et idcirco constituit haec sancta synodus, ut nullus presbyter ullam feminam secum in domo propria permittat, quatenus occasio malae suspicionis vel facti iniqui penitus auferatur. »
 
 
-[0314C] {#pl.99.0314c}
+[314C] {#pl.99.314c}
 VI. Ingeniosa quidem hac in re, et idcirco non praetereunda, sagacitas sanctissimi patriarchae nostri Philippi Nerii, quem cum ex consilio Patris Angeli Velli juvenis quidam licentius quam par erat, non tamen ex vitio, cum sorore colludens, nec sibi hujus rei scrupulum creans, adiret, audiit sanctum senem se interrogantem cui facultati studeret; cum logicae respondisset, Philippus, Cave, inquit, fili, ne daemon peritus logista abstractionem malam te doceat, feminam tandem et non sororem in tuis lusitationibus jocisque dicendo. Ita in Vita ejusdem ex P. Jacobo Bacci, lib. II, cap. 7, n. 12. Usque eo procedit quandoque hominum malitia; quare, nihil mirum si Paulinus noster prohibuerit cujuscunque mulieris clericis provinciae suae cohabitationem et consortium.
 
 ### NOTAE IN CAN. IV.
 
 
-[0314D] {#pl.99.0314d}
+[314D] {#pl.99.314d}
 NOTAE IN CAN. IV.
 a Subintroductas mulieres. Hac appellatione passim vocantur mulieres quarum conversationis communitas clericis a conciliis prohibetur. Concilium Nicaenum I, can. 3, quo respexit Paulinus, statuit « licere nulli penitus eorum qui sunt in clero introductam habere mulierem. » In concilio Romano I, sub Zaccharia papa, can. 2: « Ut presbyteri vel diaconi subintroductas mulieres nullo modo secum audeant habere. » Item Romanum aliud tempore Nicolai II, an. 1059, can. 3: « Ut nullus missam audiat presbyteri quem scit concubinam indubitanter habere, aut subintroductam mulierem. » Item Rothomagense an. 1072, tempore Alexandri II, can. 15: « Archidiaconi non permittantur aliquam habere nec concubinam nec pellicem. » Has concilia Carthagin. I, c. 3; Ilerden., c. 15; Bracaren. III, c. 5, et l. Eum qui probabilem, c. de episcopis et clericis, vocant extraneas. Vide sis disquisitionem de Synisactis et Agapetis Lud. Antonii Muratorii inter Anecdota Graeca, pag. 218.
 
 ### OBSERVATIO IN CAN. V.
 
 
-[0315A] {#pl.99.0315a}
+[315A] {#pl.99.315a}
 OBSERVATIO IN CAN. V.
 I. Clara et perspicua per se satis sunt ea quae hic proponit Paulinus, et omnino consona iis quae in capitulari Aquisgranensis conventus an 789, cui ipse interfuit, ex concilio Chalcedonensi, et ex sancti Leonis papae sanctionibus proposita fuerant cap. 22 sic: « Item in eodem concilio (scilicet Chalcedonensi de quo antea) infra duo capitula, nec non et in decretis Leonis papae, ut nec monachi, nec clerici, nec presbyteri in saecularia negotia transeant, » subintellige, statutum est. Quae autem negotia saecularia clericis interdicantur, breviter exponit sanctus Coelestinus papa V, opusc. VIII, part. V, sect. 3, cap. 19, his verbis: « Negotia saecularia, ut sunt emptio et venditio, locatio, conductio, tutela, cura, negotiatio, judicium, exercitium omnium artium mechanicarum, ut et ars sutoria, textoria, et similes, omnibus clericis et religiosis prohibita sunt. Unde Hieronymus: Negotiatorem clericum quasi quamdam pestem fuge, ex inope divitem, et ex ignobili gloriosum. »
 
 ### NOTAE IN CAN. V.
 
 
-[0315B] {#pl.99.0315b}
+[315B] {#pl.99.315b}
 NOTAE IN CAN. V.
 a In castris Dominicis militamus. Militiae frequens occurrit translatio ad clericatus munia. Petrus Blessensis Bathoniensis archidiaconus epist. 6 haec habet: « Causamini quod inaniter expendam dies meos, qui in castris scholaribus poteram fructificare quamplurimis. Magister bone! Castra Dei sunt haec, in quibus habitamus, et sciatis quia non est hic aliud nisi domus Dei et porta coeli. » Paulus non semel mentionem facit militiae, cum de clericali officio sermonem habet. Hinc ad Timoth. II, II, 3: Labora sicut bonus miles Christi. Nemo militans Deo implicat se negotiis saecularibus. Et in I ad eumd., I, 18. Hoc praeceptum commendo tibi, fili Timothee. . . ut milites in illis bonam militiam. Et II Cor. III: In carne ambulantes non secundum carnem militamus, nam arma militiae nostrae non carnalia sunt, etc. Augustinus quoque epist. 60, alias 76: « Si desertores monasteriorum, ait, ad militiam clericatus eligantur. » In ecclesiis Gallicanis quidam ex praebendatis erant titulo militis. Decem Ecclesiam Lugdunensem habuisse charta Philippi regis Franciae mense Septembri an. 1307, apud Du Cange, V. Milites ecclesiastici, nos docet, in qua sic legitur: « Ad quas militias nos et successores nostri Francorum reges nominabimus clericos homines providos, litterarum scientia insignitos. » Et infra: « quos tres milites fideles et familiares nostros esse volumus clericos. » Ne confundas hos cum advocatis Ecclesiarum, quos scimus aliquando vere milites fuisse, ut jura Ecclesiarum non modo verbis et scripto, sed et armis quoque contra invadentium potentiam tuerentur. Advocatum suum quondam habuit Aquileiensis Ecclesia, ut patet ex charta quam profert Ughellus in Voldarico patriarcha, et ex testamento Chacellini monasterium sancti Galli fundantis, ubi pro advocatia Aquileiensi commemoratur, Henricum ducem fortasse Carantanum aream in Carinthia Ecclesiae Aquileien. concessisse. Testamentum habebis in Append. II, n. 12. Inscriptionem quoque hac in re ibid. damus n. 16. Vide etiam Documentum Peregrini I patriarchae, n. 14.
 
 
-[0315D] {#pl.99.0315d}
+[315D] {#pl.99.315d}
 b Intrepidi in prima acie. Vegetius de Re militari lib. III, c. 14. « Acies dicitur exercitus instructus . . . Instructionis lex est, ut in primo ordine exercitati et veteres milites collocentur, quos antea principes vocabant. » Hinc ducta metaphora in prima acie dicuntur stare, qui propter dignitatem loci aliis debent exemplo suo praeire. Seneca, lib. de Constantia sapientis, cap. 19: « Quo quisque honestior genere, fama, patrimonio est, hoc se fortius gerat: memor in prima acie altos ordines stare. »
 
 
-[0316A] {#pl.99.0316a}
+[316A] {#pl.99.316a}
 83
 OBSERVATIO IN CAN. VI.
 I. Pergit hoc canone Paulinus vitam clericorum instituere: et primo quidem removet eos ab illicitis rebus et clericali statui haud consentaneis; deinde in licitis et statui convenientibus quemadmodum gerere se debeant, commonstrat. Hic autem videtur compendio posuisse quae fusius exposita sunt c. 452, lib. VII Capitular., cujus libri canones ex Paulini operibus confectos jam supra monuimus. Eo autem in canone sic habetur: « Clerici lege Patrum monentur, ut a vulgari vita seclusi, a mundi voluptatibus se abstineant, non spectaculis, non pompis intersint, convivia publica fugiant . . . non vanis oculis, non infrenata lingua, aut petulanti tumidoque gestu incedant, sed pudorem ac verecundiam mentis simplici habitu et incessu ostendant. Obscenitatem etiam verborum, sicut et operum penitus exsecrentur . . . postremo in doctrina, in lectionibus, psalmis, hymnis, canticis spiritualibus exercitio jugi incumbant. » Quanta districtionis severitate haec omnia prohibita fuerint clericis tempore Caroli Magni, quod est Paulini, videsis Thomasinum de vet. et nov. Eccles. Disciplina, tom. III, lib. III, cap. 45; quae autem speciatim hic a Paulino vetantur, ex capitularibus circa tempora Paulini habitis excerpta esse in notis mox sequentibus indicabimus.
@@ -280,117 +279,117 @@ I. Pergit hoc canone Paulinus vitam clericorum instituere: et primo quidem remov
 ### NOTAE IN CAN. VI.
 
 
-[0316B] {#pl.99.0316b}
+[316B] {#pl.99.316b}
 NOTAE IN CAN. VI.
 a In venationibus. In capitul. Carolomanni an. 742, c. 2: « Venationes et silvaticas vagationes cum canibus, omnibus servis Dei interdicimus. Similiter ut accipitres et falcones non habeant. » Item in capitul. Suessionem. sub Pippino an. 744, c. 3: « Omnes clerici . . . nec habeant canes ut venationes faciant, nec accipitres portent. » Item in capitul. 1 Caroli Magni an. 769, c. 3: « Omnibus servis Dei venationes et silvaticas vagationes cum canibus, et ut accipitres et falcones non habeant, interdicimus. » Quamvis autem huic venaticae clericorum evagationi ita consultum fuerit, attamen nova censura eguit amputari, ut ii etiam qui, cum in dignitate constituti essent, majori cum subditorum scandalo id peragebant, coercerentur, ideoque in capitul. 3 an. 789, cui interfuit Paulinus, c. 15, sic statutum legimus: « Ut episcopi, abbates et abbatissae, cuplas canum non habeant, nec falcones nec accipitres nec joculatores. » Ita et feminas aliis praeeminentes hujusmodi studium invaserat, ut eas quoque compescere necesse fuerit. Cupla autem est per syncopen copula: de qua Ovid. Trist. lib. V, V. 508, eleg. IX: Utque canem pavidae natum vestigia cervae Luctantem frustra copula dura tenet. Et Metamorph. lib. VII, V. 767: Copula detrahitur canibus . . .
 
 
-[0316D] {#pl.99.0316d}
+[316D] {#pl.99.316d}
 b Vel in canticis saecularibus, etc. In capitul. an. 802, c. 23: « Presbyteri clericos quos secum habent, sollicite provideant, ut canonice vivant, non inanis lusibus, vel conviviis saecularibus, vel canticis vel luxuriosis usum habeant, sed caste et sobrie vivant. » Item additione IV Capitul. c. 66: « Clericos scurriles et verbis turpibus joculares ab officio detrahendos. » et cap. 67 seq.: « Clerici inter epulas cantantes supradictae sententiae severitate coerceantur. »
 c De sacris Scripturarum voluminibus, etc. Probat hic Paulinus, ut laudes divinae ex Scriptura hauriantur: non tamen negat alias etiam, licet ex Scriptura non excerptas, cantari posse. Ipse enim « hymnos vel a se compositos, vel ab aliis, saepius et maxime in privatis missis celebravit, » ait Walafridus Strabo de Reb. eccles. cap. 25. Videtur tamen eo tempore non ab omnibus mos iste probatus: nam quasi in facti excusationem statim addit: « Ego vero crediderim tantum tantaeque scientiae virum nec sine auctoritate, nec sine rationis ponderatione fecisse. » Vide quae dicimus in praefatione ad hymnos Paulini, n. 1, et praecipue perpende faventem Paulino auctoritatem ibi allatam n. 1 concilii Toletani IV, can. 13. Caeterum Agobardus Lugdunensis episcopus in libello de divina Psalmodia, et in alio de correctione Antiphonarii, omnibus nervis conatur explodere ab Ecclesia quoscunque hymnos vel cantica quae ab Scripturarum fonte non petantur. In primo inter caetera haec habet: « In templo Dei et coram divino altari divinorum tantummodo eloquiorum melodia celebretur. » Alterum autem sic concludit. « In divinae laudis honore, non humanis, sed divinis et spiritualibus, juxta Apostolum, psalmis, et hymnis, et canticis personemus. Superfluo namque alia quaeruntur, ubi ista sufficere et superabundare noscuntur. » Verum voluit in hoc esse multum justus, quod vetat Scriptura Eccle. VII, 17, et ut ait Brietius ad an. Christ. 831: « Agobardus Lugdunensis cum nihil admittere vellet praeter Scripturae verba, id egit scrupulosius quam accuratius. »
 
 ### OBSERVATIO IN CAN. VII.
 
 
-[0317B] {#pl.99.0317b}
+[317B] {#pl.99.317b}
 OBSERVATIO IN CAN. VII.
 I. Coercet hoc canone Paulinus episcopos qui in gravioribus causis inferioris ordinis ministros sententia condemnationis percellunt. Huic consentaneum est quod lib. VII Capitular., forte auctore ipso Paulino, ponitur c. 102: « Canones Africanae provinciae, vel etiam decreta Nicaena inferioris gradus clericos sive ipsos episcopos suis metropolitanis apertissime commiserunt. » Quandoque etiam provincialis synodi deliberatio requirebatur. Ibid., c. 109: « Si quae causae vel contentiones inter laicos, vel inter clericos tam majoris ordinis quam etiam inferioris, fuerint exortae, placuit ut secundum synodum Nicaenam congregatis omnibus ejusdem provinciae episcopis jurgium terminetur. » Imo nec in minoribus quidem causis, et ubi honoris dispendium non intercedebat, id est depositionis, licebat episcopo soli causam cognoscere dirimereque. Capitular. lib. VI, c. 358: « Placuit ut unus episcopus non vindicet sibi cognitionem. » Et concilium Carthagin. IV, c. 23, statuit, « Ut episcopus nullius causam audiat absque praesentia clericorum suorum: alioquin irrita erit sententia episcopi, nisi clericorum praesentia confirmetur. » Anastasius in vita Nicolai I papae, n. 596, edit. Romanae an. 1718, inter causas quibus motus pontifex diaconum Peponem, a Pandulfo episcopo depositum, officio suo restitui jussit, primam recenset, « quia sine certo numero episcoporum judicatus fuerat. »
 
 ### NOTAE IN CAN. VII.
 
 
-[0317C] {#pl.99.0317c}
+[317C] {#pl.99.317c}
 NOTAE IN CAN. VII.
 a Vel archimandritam. Graece Ἀρχιμανδρίτης, quasi princeps mandrae. Titulus abbatum, ut archimandritissae abbatissarum. (Capitul. lib. II, c. 29 , « monasterium tam monachorum quam sanctimonialium, archimandritam habens vel archimandritissam. » ) Vide notas nostras in cap. 2, lib. I contra Felicem, ad illa verba: procul a mandrilibus. Aliquando episcopis attributum ostendit du Cange in Glossario, praecipue ex charta an. 990, in qua Dagobertus archiepiscopus Bituricensis « primae sanctae Bituricensis Ecclesiae sedis archimandritam » se inscribit; et ex tabulario Ecclesiae Gratianopolitanae, ubi Amblardus Lugdunensis archimandrita dicitur. Et Macer in Hierolex. quandoque archiepiscopum sic dictum probare intendit ex novella V Justiniani, his verbis: « Hoc prohibeant dilecti Dei episcopi et archimandritae. » Verum locus novellae Justiniani constitutionis de abbatibus non de archiepiscopis videtur intelligendus. Primo, quia si de archiepiscopis loqueretur, poneret archimandritas ante episcopos. Secundo, quia ibi loquitur de monachis a monasterio in monasterium sine causa discurrentibus. Sic enim habet: « Erronea namque est talis vita, et nullatenus monasticae tolerantiae proxima, neque constantis et persistentis animi, sed judicium habet circumlatoris, et aliud de alio requirentis. Et propter etiam hoc prohibeant Deo amabiles episcopi et archimandritae nuncupati, monasticam honestatem secundum regulas sacras conservantes. »
 
 
-[0318A] {#pl.99.0318a}
+[318A] {#pl.99.318a}
 b In dispendio honoris, et infra, de sui honoris periculo. Honor. pro gradu seu ordine ecclesiastico hic accipiendus est. Nam Cyprianus, epist. 34, edit. Baluzii, de ordine sacerdotali sic ait: « Caeterum presbyterii honorem designasse nos illis jam sciatis. » Et epistola 65: « Oportet Diaconum de quo scribis, agere audaciae suae poenitentiam et honorem sacerdotis agnoscere. » Et infra: « Si ultra contumeliis suis te exacerbaverit et provocaverit, fungeris circa eum potestate honoris tui. » In concilio Arelatensi IV, can. 1, habes clericatus honorem. Hinc Carolus Magnus in charta divisionis regni Francorum, quae est Capitular. I, an. 806, ecclesiasticos homines honoratos vocat cap. 7: « Quilibet homo peccans . . . vel ad loca sancta vel ad honoratos homines confugiat. » Igitur dispendium vel periculum honoris est depositio, vel saltem, ut modo dicimus, suspensio ab officio vel beneficio, ad minimum comminata.
 
 
-[0318B] {#pl.99.0318b}
+[318B] {#pl.99.318b}
 84
 OBSERVATIO IN CAN. VIII.
 I. Occurrit Paulinus hoc canone matrimoniis clandestinis, et iis malis quae ex matrimoniis ita contractis oriri consequens est. « Sancta Dei Ecclesia, ait Tridentina synodus, sess. 24, de Reform., cap. 1, ex justissimis causis illa (clandestina matrimonia) semper detestata est atque prohibuit. » Causa prohibitionis Paulino ea est, quod cum occulte matrimonia celebrantur, deprehendi non possit facili manu gradus consanguinitatis vel affinitatis qui inter sponsos intercedere potest; quod fuse Paulinus persequitur. Nota tamen ab eo non appellari haec matrimonia in valida quia clandestina; sed tantum illicita, quia viam sternant ad ea quae vere invalida etiam suo tempore erant, cum scilicet inter consanguineos vel affines contraherentur. Invalida vero tantum, quod clandestina, non nisi post Tridentinum habita sunt. Hac in re videndus Lancellotus Instit. Jur. Can., tit. 13, de clandest. desponsat., et ibi Gloss.; praecipue autem Joannes Solerius, qui de suis Gallis loquens sic habet: « Apud nos triplex est clandestinitatis matrimonii species: prima est cum filii familias contrahunt absque consensu parentum, aut minores absque consensu tutorum vel curatorum, deficientibus parentibus; secunda quando omittuntur publicationes; tertia ubi non celebratur coram parocho et testibus.
 
 
-[0318C] {#pl.99.0318c}
+[318C] {#pl.99.318c}
 II. Haec quidem recens auctor docuit Solerius, innixus veterum temporum consuetudinibus. Supponunt enim capitularia regum Francorum subjectionem parentibus debitam etiam ad matrimonii contractum se extendere, et ad ejus validitatem, arbitrium eorum auctoritatemque per praesentiam saltem exhibitam necessario requiri. Nam in tractatu seu libro regis Salicae, jussu Caroli Magni anno 798 conscripto, tit. 70: « Si quis filiam alienam ad conjugium quaesierit praesentibus suis et puellae parentibus. » etc. Ubi vide non nisi parentibus arbitris matrimonia contracta. Et quidem epistola 2, quae in Decretalibus Evaristi nomine, etsi falsa circumfertur, hoc idem quod nunc dicimus, testatum facit. Sic enim habet: « Similiter custoditum et traditum habemus, ut uxor legitime viro jungatur. Aliter enim legitimum (ut a Patribus accepimus et a sanctis apostolis eorumque successoribus traditum invenimus) non sit conjugium nisi ab his qui super ipsam feminam dominationem videntur habere, et a quibus custoditur, uxor petatur, et a parentibus aut propinquioribus sponsetur. » Collector Pseudo-Isidorus nono saeculo haec concinnabat, hoc est paulo post tempora Paulini. Igitur esto, non esse hanc epistolam Evaristi; probat tamen consuetudinem tempore Paulini jam acceptam, et in praxim deductam.
 
 
-[0319A] {#pl.99.0319a}
+[319A] {#pl.99.319a}
 III. Quod attinet ad publicationes praemittendas conjugio, supplebat his tempore Paulini examen seniorum loci. Ipse enim aiebat: « Interventis pactis sponsalibus per aliquam dilationis moram, requisiti quin etiam diligenti cura vicini vel majores natu loci illius, qui possint scire lineam generationum utrorumque, sponsi scilicet vel sponsae. » Quiddam non dissimile Nicolaus I papa, qui anno 867 decessit, respondit ad consulta Bulgarorum, cap. 3: « Nostrates siquidem, tam mares quam feminae, . . . post sponsalia quae futurarum sunt nuptiarum promissa foedera, quaeque consensu eorum qui haec contrahunt, et eorum in quorum potestate sunt, celebrantur; et postquam arrhis sponsam sibi sponsus per digitum fidei a se annulo insignitam desponderit, dotemque utrique placitam sponsus ei cum scripto pactum hoc continente coram invitatis ab utraque parte tradiderit: aut mox aut apto tempore, ne videlicet ante tempus lege definitum tale quid fieri praesumatur, ambo ad nuptialia foedera perducuntur. » Hinc in Inst. Jur. can. Lancelotus, tit. 14, de clandest. desponsat., sic habet: « Cum matrimonia contrahenda fuerint, per presbyterum proponantur publice competenti termino praefinito, intra quem qui voluerit et valuerit, legitimum impedimentum apponat, et ut ipse quoque presbyter per se investiget, utrum aliquod futuro matrimonio obsistat impedimentum. » Et hoc est fieri matrimonia publice, videlicet quod ita vulgata sint, ut possint in cujuscunque cognitionem venire et sic patere possint impedimenta si quae intercedant. Id vero etiam ante tempus Paulini statutum fuit: nam in capitul. Pippini an. 755, c. 15, statuitur, « ut omnes homines laici publicas nuptias faciant, tam nobiles, quam ignobiles. »
 
 
-[0319B] {#pl.99.0319b}
+[319B] {#pl.99.319b}
 IV. Praecipua autem ratio cur improbata semper fuerint clandestina matrimonia, est defectus praesentiae sacerdotis, qui auctoritate Ecclesiae ratum habet quod sponsi inter se contraxerunt. Num autem haec sacerdotis praesentia ejusque benedictio sacramentum constituat; an pondus tantummodo auctoritate Ecclesiae det contractui per mutuum sponsorum consensum et mutuam corporum traditionem verbis expressam celebrato, digladiantur veteres recentioresque theologi. Et quamvis communior sententia sit ea quae asserit praesentiam parochi non esse necessariam ad confectionem sacramenti, sed confici sacramentum hoc per sponsorum assensum promiscuum; nobis tamen semper arrisit illorum placitum qui dicunt confectionem quorumcunque sacramentorum non laicis hominibus, sed sacerdotibus Dominum credidisse, baptismo tantummodo propter ejus necessitatem excepto. Sed videant ipsi: nos ad nostra. Paulinus quidem interventum sacerdotis exposcebat. Sic enim ait: In eo autem, ut sine notitia sacerdotis nullatenus fiat. In epistola supra allata, Evaristi nomine quondam insignita, « suo tempore sacerdotaliter, ut mos est, cum precibus et oblationibus a sacerdote benedicatur . . . ac solemniter accipiatur, ut bonae soboles generentur. »
 
 
-[0319D] {#pl.99.0319d}
+[319D] {#pl.99.319d}
 V. Quod hic dicitur, ut bonae soboles generentur, fusius exponitur lib. VII Capitul., c. 179, quod placet diu exscribere, quia canoni huic oppido convenit: « Sancitum est ut publicae nuptiae ab his qui nubere cupiunt, fiant: quia saepe in nuptiis clam factis gravia peccata tam in sponsis aliorum quam in propinquis sive adulterinis conjugiis, et quod pejus est dicere, consanguineis accrescunt vel accumulantur. Ex his autem procreari solent caeci, claudi, gibbi et lippi, sive alii turpibus maculis aspersi. Et hoc ne deinceps fiat omnibus cavendum est. Sed prius conveniendus est sacerdos in cujus parochia nuptiae fieri debent in ecclesia coram populo. Et ibi inquirere una cum populo ipse sacerdos debet, si ejus propinqua sit an non, aut alterius uxor, vel sponsa, vel adultera. Et si licita et honesta omnia pariter invenerit, tunc per consilium, et benedictionem sacerdotis et consultu aliorum bonorum hominum eam sponsare et legitime dotare deberi. »
 
 
-[0320A] {#pl.99.0320a}
+[320A] {#pl.99.320a}
 VI. Prospiciebant, ut vides, Patres et concilia his sanctionibus reverentiae et decori consanguinitatis: Dedecus enim semper visum fuit semine commisceri jam sanguine commistos. Idcirco Dominus per Moysen Levit. XVIII, 6, inhibet, Omnis homo ad proximam sanguinis sui non accedat, ut revelet turpitudinem ejus. Et quidem aliquando ad septimum usque gradum inhibitio extendebatur, ut patet ex 35, q. 1 et 2, c. nullum, c. progeniem de consanguinitate; et lib. Capitul. VI, c. 130, sic habetur: « Christiani ex propinquitate sui sanguinis usque ad septimum gradum connubia non ducant. » Canone autem 32 concilii Wormaciensis an. 868 indeterminate consanguineorum conjugia vetantur quousque tempus memoriam cognationis aboleverit: « In copulatione fidelium generationis numerum non definimus, sed id statuimus ut nulli Christiano liceat de propria consanguinitate sive cognatione accipere, usque dum generatio recordatur, cognoscitur, aut memoria retinetur. » Visum tandem est Ecclesiae propter gravissimas causas opportunum, ad quartam tantummodo generationem prohibitionem restringere, uti decrevit in concilio Lateranensi IV Innocentius III, an. 1215, c. 50: « Non debet, aiebat pontifex, reprehensibile judicari, si secundum varietatem temporum statuta quandoque varientur humana, praesertim cum urgens necessitas vel evidens utilitas id exposcit. » Et infra: « Prohibitio copulae conjugalis quartum consanguinitatis et affinitatis gradum de caetero non excedat: quoniam in ulterioribus gradibus jam non potest absque gravi dispendio hujusmodi prohibitio generaliter observari; » et adhuc infra: « Cum ergo jam usque ad quartum gradum prohibitio conjugalis copulae sit restricta, eam ita esse volumus perpetuam, non obstantibus constitutionibus super hoc dudum editis vel ab aliis vel a nobis. »
 
 
-[0320B] {#pl.99.0320b}
+[320B] {#pl.99.320b}
 VII. Nec nisi gravissimis de causis episcopi dispensationes inter hos prohibitos gradus concedebant. Quin imo, ut de se scribit epist. 34 Hildebertus primum Cenomanensis, postea Turonensis episcopus, qui floruit circa an. 1125; ipse Gauterio de Meduana dispensationem petenti, ut sibi liceret filiam suam tradere in uxorem comiti de Mortorico, ut bellum quod inter ipsos exarserat exstingueretur, denegandam existimavit: « Petenti assensum, ait, dissensum nuntiari nullius dispensationis intuitu permittens consanguineos aut affines inhibitarum foedera contrahere nuptiarum. » Paschalis II pontifex, ut colligitur ex Ivonis epist. 69, apud Baronium, ad an. 1104, n. 3, 85 dispensationem indulsit Philippo I Franciae regi, amoribus Bertradae implicito. « Convenimus . . . Balgenciacum . . . Convenit etiam rex et lateralis sua, et secundum praeceptum vestrum, tactis sacrosanctis Evangeliis, parati fuerunt abjurare absolute omnem carnalis copulae consuetudinem . . . usque ad vestram dispensationem . . . Dispensationis autem modus nulli unquam sapientum displicuit. . . Et quia hoc suggerendo dicimus, non docendo: nostrae suggestionis summa est ut imbecillitati hominis amodo, quantum cum salute ejus potestis, condescendatis, » etc. Haec scribebat Paschali Ivo una simul innuens quantum a dispensationibus abhorreat Ecclesia.
 
 
-[0320D] {#pl.99.0320d}
+[320D] {#pl.99.320d}
 VIII. Aegre autem admittendum videtur quod ait Thomasinus Vet. et Nov. Eccles. Discipl. II, lib. III, cap. 29, n. 10, de hac Paschalis cum Philippo dispensatione. « Prima id genus dispensatio, inquit, a Paschali II existimatur concessa fuisse Philippo I Franciae regi, qui Bertradam duxerat. » Et paulo post: « Postquam autem Paschalis papa januam aperuit dispensandi in gradibus cognationis, mirum postea in modum id genus dispensationes increbuere. » Non primus dispensator Paschalis: non ipse januam dispensationibus aperuit. Nam Gregorius Magnus interrogatus ab Augustino Anglorum episcopo, interrog. VI, ex Regist. lib. XII, in fine, « usque ad quotam generationem fideles debeant cum propinquis sibi conjugio copulari, » respondit, « Tertia vel quarta generatio fidelium licenter sibi jungi debeat. Nam secunda quam dicimus, a se omnimodo debet abstinere. » Viden jam in tertiam et quartam generationem dispensantem cum Anglis Gregorium? Qua de re interpretatus a Felice Siculo episcopo, quasi purgare se volens rescripsit, eod. lib. XII, epist. 31: « Quod autem scripsi Augustino Anglorum gentis episcopo, alumno videlicet, ut recordatus es, tuo, de consanguinitatis conjunctione, ipsi et Anglorum genti, quae nuper ad fidem venerat, ne a bono quod coeperat, metuendo austeriora recederet, specialiter, non generaliter caeteris me scripsisse cognoscas. Unde et mihi omnis Romana civitas exstitit testis; nec ea intentione haec illis scriptis mandavi, ut postquam firma radice fuerint in fide solidati, si infra propriam fuerint consanguinitatem inventi, non separentur, aut infra affinitatis lineam, id est usque ad septimam generationem conjungantur. » Quod pro causa adducit, erat argumentum legitimae dispensationis. Alter quoque Gregorius, epist. 13, ad Bonifacium episcopum, cum Germanis in quinto gradu dispensandum pariter censuit. Sic enim primo capite respondit: « Igitur in primis legebatur in quota progenie propinquorum matrimonium copulatur. Dicimus quod oportuerat quidem, quandiu se agnoscunt affinitate propinquos, ad hujus copulae non accedere societatem. Sed quia temperantia magis, et praesertim in tam barbara gente, plus placet quam districtio censurae, concedendum est ut post quartam generationem jungantur. » Non ergo Paschalis II primum dispensavit, nec januam matrimoniorum dispensationibus aperuit, ut habet Thomasinus, cui primus et secundus Gregorius exemplo praeivit.
 
 
-[0321B] {#pl.99.0321b}
+[321B] {#pl.99.321b}
 IX. Quanquam vero quandoque pro publico pacis bono, vel aliis gravibus de causis, Ecclesia his in gradibus cognationis remissiorem indulgentioremque se dispensando praestiterit; attamen ut notum omnibus faceret se ab hujusmodi concessionibus summopere abhorrere, et scandalum, si quod esset pusillorum animis forte creatum, quantum in se esset, omnino auferret, non sine alicujusmodi poenitentia gratiam conferre consuevit. Illustre hujus rei exemplum est matrimonium Ottonis Germaniae regis, quod refert Otto a sancto Blasio in Chron. cap. 51. Annuerat Innocentius III ut pro reconciliandis subditorum animis propter partium studia nimium inter se dissidentibus, quod alii Philippo, Ottoni alii faverent. Otto ipse Philippi anno superiore occisi, filiam licet cognatione sibi conjunctam, sibi copularet uxorem. « Pater enim Ottonis avunculus fuerat Friderici imperatoris, patris Philippi, » ait laudatus chronista: poenitentiam tamen imposuit. Nam subdit idem auctor: « Rege ad hoc devoto animo consentiente, abbas Morimundensis, Cisterciensis ordinis, surrexit, omniumque abbatum aliorumque claustralium utriusque ordinis, Cluniacensis videlicet et Cisterciensis, personam assumens, delictum hoc connubio contra consuetudinem Ecclesiae quamvis dispensatorie committendum, monastico ordini auctoritate apostolica imposuit: regi per hoc injungens poenitentiam, ut monasteriorum, ecclesiarum, pro posse defensor existeret, viduis et pupillis justo judicio praeesset, monasteriumque Cisterciensis ordinis in fundo proprio aedificaret, ac post haec Ecclesiae Hierosolymitanae in propria persona subveniret. His omnibus rege obediente, etc. » Vetus enim Ecclesiae praxis fuit etiam in ea quae vera carent culpae, sed quae tamen praeseferunt oculis hominum culpae speciem, canonica poenitentia animadvertere. Sic dist. 50, c. Clerico, Urbanus II semper in poenitentia permanere vult clericum, qui casu, non culpa, jaciens lapidem puerum interemerat. Sic, de Consecr., d. 2, c. Si per ebrietatem, septem diebus poenitere jubetur qui prae nausea non prae crapula eucharistiam vomuerit. Sic et Paulinus eos etiam quos bona fide contraxisse et sine culpa constiterit, si tamen consanguinitas detegatur, praeter separationem, poenitentiae facit obnoxios. « Segregentur quidem, ait, ab invicem, et agant poenitentiam. » Notandum insuper hic est, canonicarum poenitentiarum pensum solvendum monachis impositum, qui facile praestare poterant quod aegre vel omnino rex per se non posset: et redimere regem quod a se esset peragendum vicaria aliorum operum regiae dignitati magis consentaneorum substitutione.
 
 
-[0322A] {#pl.99.0322a}
+[322A] {#pl.99.322a}
 X. Hanc tamen, quam redemptionem poenitentiarum vocabant, cum coepit introduci, severiores Patres improbabant, ut videre est ex can. 27 concilii Cloveshoviensis II in Anglia an. 747, ubi cujusdam divitis exsufflatur poenitentia, « qui per aliorum psalmodiam, et jejunium, et eleemosynas » delicto suo satis esse factum obtendebat. De redemptione poenitentiarum vide Morinum de Poenit., lib. X, cap. 17, du Cange in Glossar., V. Poenitentiarum Redemptiones, ubi deargentatam vocari poenitentiam ex Guigone in Vita sancti Hugonis. episc. Gratianopol., n. 20, eam quae pecunia in pauperes erogata redimebatur, invenies.
 
 ### NOTAE IN CAN. VIII.
 
 
-[0322B] {#pl.99.0322b}
+[322B] {#pl.99.322b}
 NOTAE IN CAN. VIII.
 a In prisco canone. Vel decimo nono inter eos qui apostolorum vocantur; vel capite tertio sanctionum Patrum concilii Nicaeni, et praecipue cap. 5 in fine, ubi excommunicationis infligitur poena eis qui contra decreta superioribus capitibus allata matrimonium contraxissent: « Quicunque ita huic contradixerit legi in hoc sancitae libro, sanctorum discipulorum coetus, et haec sancta synodus anathemate illum percellunt, et maledictionis feriunt mucrone. » Huc fortasse respiciebat synodus Agathensis an. 506, dum post poenas in hujusmodi matrimonia contrahentes statutas can. 61, subdit: « Quod ita praesenti tempore probibemus, ut ea quae sunt hactenus constituta non dissolvamus.
 b Ex tali matrimonio filii legitimi habeantur. Hoc matrimonium apud jurisconsultos putativum dicitur, quando scilicet « consanguinei ignorantes, in gradu prohibito contrahunt matrimonia. Nam comperto impedimento, jam matrimonium diremptum est, » ex Zasio, Instit. de action., apud Joan. Calv., Lexic. Jur. De prole autem hujusmodi matrimonio genita eadem habet sanctus Coelestinus V papa opusc. VIII, cap. 24, quae hic Paulinus. Vide etiam cap. cum inter virum in Decretis Gregorii, lib. IV, tit. 17, Qui filii sint legitimi. « Sancimus, ait Alexander III, ut filii eorum qui ante divortium habuerunt, et qui concepti fuerint ante latam sententiam, non minus habeantur legitimi, et quod in bona paterna haereditario jure succedant. »
 
 
-[0322C] {#pl.99.0322c}
+[322C] {#pl.99.322c}
 c Sub poenitentiae lamento. Cap. Hi ergo, 27, q. I, c. 13, « et in poenitentiae lamentis se vehementer dum vivunt, afficiant. » Item Siricius papa, epist. 1, ad Himerium, c. 6, « tantum facinus continua lamentatione deflentes. »
 d Filii qui, . . . improbi habeantur. Id est illegitimi. Coelestinus l. c.: « Postquam vero ambo perceperunt (id est se esse consanguineos vel affines) filii, qui nascuntur, illegitimi sunt. » Liber legis Salicae, tit. 14, de Ingenuis, c. 16, de hujusmodi conjugibus: « etiamsi filios habuerint, non habeantur legitimi haeredes, sed infamia sint notati. » Sed et Augustinus in Levit. q. 6, ad illud Levit. XX, 20, Quicunque dormierit cum cognata sua, turpitudinem cognationis suae revelavit: sine filiis morientur; sic habet: « Sed quid est sine filiis morientur, cum filii ex hujusmodi conjunctionibus et ante nati sint hodieque nascantur? An hoc intelligendum est lege Dei constitutum ut quicunque ex eis nati fuerint, non deputentur filii, id est nullo parentibus jure succedant? »
 
 ### OBSERVATIO IN CAN. IX.
 
 
-[0322D] {#pl.99.0322d}
+[322D] {#pl.99.322d}
 OBSERVATIO IN CAN. IX.
 I. Hic canon quasi ad verbum refertur inter Leges Longobard. Caroli Magni, n. 145, a collectoribus palatinis, Rer. Italic. scriptor. tom. I, p. II, pag. 3, fortasse Paulino 86 suggerente: qui plura hic improbat, quia plura incommoda ex talibus conjugiis consequuntur. Improbat primo matrimonia ante pubertatem; secundo etsi post pubertatem inita, attamen in dissimili aetate contracta. Exigit autem praeter convenientiam aetatis, libertatem consensus. Singula peculiari observatione prosequemur.
 
 
-[0323A] {#pl.99.0323a}
+[323A] {#pl.99.323a}
 II. Quae ante pubertatem contracta matrimonia incommoda pariant, quibusve tentationibus periculisque incontinentia sint obnoxia, fuse prosequitur Paulinus in canone. Quo in ferendo eum non scrupulosius egisse, quam rei ratio satis lubrica postulat, prudenti viro et rerum humanarum non ignaro consideranti manifestum esse potest. Astruunt fidem rationabili timori quae narrat Innocentius III scribens archiepiscopo Magdeburgensi, in Decr. Greg. lib. IV, tit. XIII, c. Veniens 2: « Veniens, ait, ad apostolicam sedem E. laicus nobis proposuit, quod cum tempore infantiae suae quamdam puellam se ducturum juraverit quam cito ad legitimam pervenisset aetatem: pater puellae confoederatione hujusmodi fidejussorum, obligatione hinc inde firmata, eum in propriam domum recepit et nutrivit insimul cum puella: deinde ex conversatione diuturna sorori puellae carnaliter se conjunxit: tandem amicorum suorum devictus instantia, quam juraverat in uxorem accepit: et nuptiis celebratis, quando se illi opportunitas ingerebat, cognoscebat utramque. » Etenim consuetudo concinnat amorem inquit Lucretius lib. IV, v. 1276. Quae pericula cum in impuberum matrimoniis magna sint, ideo eorum conjugia improbantur non modo hic a Paulino nostro, et ab ecclesiasticis canonibus, ut videre est in Decr. Greg. de Desponsat. impub., lib. IV, tit. 2, praesertim cap. Puberes, cap. Attestationes, et cap. ex litteris; sed et a civilibus legibus, quas vide apud Tiraquellum de LL. Connub., leg. VI, glos. 1, part. VI. Tertullianus, lib. de Virgin. veland., c. 11, ait: « Tempus etiam ethnici observant, ut ex lege naturae jura sua aetatibus reddant. Nam feminas quidem a duodecim annis, masculum vero a duobus amplius ad negotia mittunt: pubertatem annis, non sponsalibus aut nuptiis decernentes. » Et hanc esse aetatem judicandae pubertatis Justinianus, C. Quando tutor esse desin., l. alt., decrevit, ut, « quemadmodum feminae post impletos duodecim annos omnino puberes judicantur, ita et mares post excessum quatuordecim annorum puberes existimentur, indagatione corporis inhonesta cessante. »
 
 
-[0323C] {#pl.99.0323c}
+[323C] {#pl.99.323c}
 III. Sed et aetatis disparitas etiam inter puberes non vacat incommodo, praecipue si vetulae adolescens jungatur, vel longaevae aetatis viro adolescentula. Scite Leonidas in Ἀνθολ. Graec. Epigr. lib. II, c. 9, epig. 4, de Phileno, qui juvenis anum, senex postea juvenculam duxerat, stylum sic acuit. Γρῆυν ἔγημε Φιλῖνος, ὅτ ἦν νέος ἤνικα πρέσβυς Δωδεκέτιν Παφίη δ ὥριος οὐδέποτε. Καὶ γὰρ ἄπαις διέμεινε τότε σπείρων ἐς ἄπλεπα. Νῦν δ ἑτέροις γήμας, ἀμφοτέρον στέρεται. Quod sic nobis visum est verti posse. Duxit anum juvenis, juvenem duxitque Philenus Duodennem vetulas, Nullibi dextra Venus. Tunc caruit natis, sterilem quia duxerat; at cum Nunc aliis sponsam ducat; utrisque caret. Quod et Theognides salsa quidem allegoria alio epigrammate prosequitur, quod est hujusmodi. Οὔ τι σύμφρονόν ἐστι γυνή νέα ἀνδρὶ γέροντι, Οὐ γὰρ πεδαλίω πείθεται, ὡς ἅκατος. Οὐ δ ἄγκυραν ἔχουσιν ἀποῤῥηξασα δέ δέσμα Πολλάκις ἐκ νυκτῶν ἄλλον ἕχει λιμένα. Apud Stobaeum, ser. 71, Quod in nuptis utriusque aetas consideranda sit, interpretationem invenies. Nos sic vertimus ad metri leges. Non tibi conveniens vetulo si sponsa puella est; Nam haud temone reges navis ad instar eam, Funibus abruptis non morsibus anchora sistet, Extera quin noctu littora saepe petat.
 
 
-[0324A] {#pl.99.0324a}
+[324A] {#pl.99.324a}
 IV. Postquam vero Paulinus nuptias damnavit impuberum et aetate disparum, vult sponsos esse coaetaneos et sibi consentientes. Primum sic est intelligendum, ut non ejusdem aetatis et annorum uterque esse debeat, sed ejus quae propria et idonea sit oneri subeundo respectu viri et puellae, et par judicetur. De aetate utriusque sponsi matrimonio congrua vide placita philosophorum apud Tiraquellum laudatum, a n. 39 usque ad finem, qui n. 46 prudentissime sic ait: « Aequalitatem in aetate conjugum non ita accipi volumus, ut sint ejusdem per omnia aetatis; sed ut pariter atque eodem tempore desinant posse generare, quod is (Aristoteles) ita demum fieri autumat, si mas feminam viginti annis aut plus minusve praecedat. »
 V. Addidit Paulinus nuptias ineuntes debere sibi esse consentientes. Non enim raro evenit ut parentes, qui filiorum matrimoniis familiam vel divitiis augeri volunt, vel nobilitate clarescere, liberos ad eas adigunt nuptias, queis minus afficiuntur; unde multa mala atque etiam scandala saepe exoriuntur. Liber igitur spontaneusque ex utraque parte consensus adesse debet, qui est forma et constitutiva ratio contractus. Cui libertati officiunt, non modo vis aut gravis metus, qui consensum omnino perimit, sed etiam dolus, et fraudes, quibus non semel inops consilii facilisque falli juventus circumvenitur. Matrimonium contractus est; et quidem aliquando sub quadam venditionis et emptionis forma institutus. Venditio autem et emptio, imo contractus quilibet, mutuo partium consensu perficitur. Et hinc de contractu matrimonii dicitur 30, q. 2, c. 2, « Ubi non est consensus utriusque, non est conjugium. » Consensus autem esse non potest ubi violentia aut fraus intercesserit. Et de violentia quidem seu coactione plures canones in Decr. Greg., lib. IV, tit. I, de sponsal. et matrim., praesertim c. 14, ubi legitur: « Cum locum non habeat consensus, ubi metus vel coactio intercedit, necesse est ubi assensus cujusque requiritur, coactionis materia repellatur. Matrimonium autem solo consensu contrahitur. »
 
 ### NOTAE IN CAN. IX.
 
 
-[0324C] {#pl.99.0324c}
+[324C] {#pl.99.324c}
 NOTAE IN CAN. IX.
 a Infra aetatem. Formula non infrequens apud legislatores. In LL. Longobard., lib. VI, Liutprandi (Tom. I, part. II, Rer. Ital. Scriptor., pag. 77) l. 76: « Si puer post mortem patris aut avi intra aetatem remanserit, et ei si qualiscunque femina, antequam ipse puer annum 14 compleat, copulare praesumpserit . . . irrita sit ipsa conjunctio. » Ubi codex Estensis habet infra aetatem, quod melius est; nec aliud significat nisi infra aetatem pubertatis: qui vero annos pubertatis compleverant, intra aetatem constituti dicuntur. Cod. Theod., lib. III, tit. de sponsal.: « Si futuris conjugibus tempore nuptiarum intra aetatem constitutis res fuerint donatae, » etc. Hanc Tertullianus, lib. de veland. Virg., cap. 12, vocat aetatis auctoritatem.
 
 
-[0324D] {#pl.99.0324d}
+[324D] {#pl.99.324d}
 b Nec a publicis sit immunis judiciis. Publicum judicium opponebatur ecclesiastico. Idem erat ac laici magistratus sententia. Capitul. lib. V, c. 16: « Ut omnes justitias faciant tam publici, quam ecclesiastici. » lib. VI, c. 107: « Ut episcopi judices publicos commoneant. » lib. VII, c. 153: « Ut episcopum apud judices publicos nemo audeat accusare. » Bignonius in notis ad lib. I, cap. 3, Formularum Marculfi: « Putavi aliquandiu, ait, publicos ad privatorum distinctionem dici, ut publici fuerint, qui regii essent, regiamque justitiam exercerent: privati autem, qui privatorum dominorum loco jus dicerent . . . Quae etsi non aliena viderentur, mutavi tamen sententiam, succurrente altera, veraque ni fallor, interpretatione. Publicus enim judex ecclesiastico judici opponitur in Capitularibus Caroli Magni. »
 
 ### OBSERVATIO IN CAN. X.
@@ -398,253 +397,253 @@ OBSERVATIO IN CAN. X.
 I. Doctrinam hujus canonis nemo catholicorum vertit in dubium. Est enim evangelica, et suffragiis sanctorum Patrum satis superque roborata, ut videre est 32, q. 7, praecipue Augustini et Hieronymi. Pro omnibus sit canon primus, qui est Augustini, de Bono conjugali, c. 7: « Interveniente divortio non aboletur illa confoederatio nuptialis, ita ut etiam sibi conjuges sint, etiam separati: cum illis autem adulterium committant, quibus etiam fuerint post suum repudium copulati. » Quod et Tertullianus, lib. de Monogamia, cap. 9, asseruit, dicens: « Nobis etiamsi repudiemus, ne quidem nubere licet. »
 
 
-[0325A] {#pl.99.0325a}
+[325A] {#pl.99.325a}
 II. Capitularia regum Francorum sunt omnino consona ecclesiasticis canonibus. In Suessionensi enim Pipini regis an. 744, c. 9: « Similiter constituimus ut . . . marito vivente suam mulierem nullus accipiat, nec mulier vivente viro suo alium accipiat. » Et lib. VI, c. 87: « Quod si quisque propriam expulerit conjugem legitimo sibi matrimonio conjunctam, si Christianus esse recte voluerit, nulli alteri copuletur, sed aut ita permaneat, aut propriae reconcilietur conjugi. » Insuper lib. VII, c. 73: « Qui interveniente repudio alio se matrimonio copularunt, eos in utraque parte adulteros esse manifestum est. Qui vero vel uxore vivente, quamvis dissociatum videatur esse conjugium, ad aliam copulam festinarunt, nec possunt 87 adulteri non videri, in tantum ut etiam hae personae quibus conjuncti sunt, adulteri esse monstrentur. » Vide etiam lib. eod., c. 382.
 
 ### NOTAE IN CAN. X.
 
 
-[0325B] {#pl.99.0325b}
+[325B] {#pl.99.325b}
 NOTAE IN CAN. X.
 a Poenitentiae tormentum luere debet. Quae poenitentia temporibus Paulini hujusmodi feminae imponeretur, etsi hic non dicat Paulinus, conjicitur tamen ex Capitular. lib. VII, c. 382: « septem annos poeniteat, tres in pane et aqua; caeteros quatuor erit in providentia sacerdotis qualiter eam viderit posse, et ita ei ciborum abstinentia imponatur. » Illustre hujus poenitentiae exemplum affert Hieronymus epist. 30, ad Oceanum, commendans Fabiolam, quae dimisso priore marito, vitioso quidem et scelesto, alii nupserat satis incaute: « Fabiola, inquit, quia persuaserat sibi, et putabat a se virum jure dimissum, nec Evangelii vigorem noverat, in quo nubendi universa causatio, viventibus viris, feminis amputatur; dum multa diaboli vitat vulnera, unum incauta vulnus accepit. Sed quid ego in abolitis et antiquis moror, quaerens excusare culpam, cujus poenitentiam ipsa confessa est? Quis hoc crederet, ut post mortem secundi viri in semetipsam reversa . . . errorem publice fateretur, et tota urbe spectante Romana, ante diem Paschae in basilica quondam Laterani . . . staret in ordine poenitentium, episcopo, presbyteris et omni populo collacrymantibus: sparsum crinem, ora lurida, squalidas manus, sordida colla subnecteret? . . . Aperuit cunctis vulnus suum, et decolorem in corpore cicatricem flens Roma conspexit. Dissuta habuit latera, nudum caput, clausum os. Non est ingressa ecclesiam Domini, sed extra castra cum Maria sorore Moysi separata consedit, ut quam sacerdos ejecerat, ipse revocaret, etc. »
 
 
-[0325D] {#pl.99.0325d}
+[325D] {#pl.99.325d}
 b Nec mortuo. Non licet, nec valet quidem, consorte vivente, etsi fornicationis causa separatio accidat, alteri sociari conjugio. Qui autem causam separationis dederit, altero licet mortuo, in poenam violati thori jugalisque fidei violatae ab omni connubio deinceps abstinere cogebatur, quod hoc verbo nec mortuo indicat Paulinus. Poenitentialibus veterum ademptam facultatem matrimonii ineundi ob varia crimina reperies apud Morinum de Poenit. lib. V, c. 21 et seq. Placet hic Pauliniani saeculi ad hujus rei comprobationem unum alterumve canonem exscribere. In Compendiensi conventu, an. 757, c. 8: « Si quis homo habet mulierem legitimam, et frater ejus adulteraverit cum ea, ille frater vel illa femina qui adulterium perpetraverunt; interim quo vivunt, nunquam habeant conjugium. » Libro autem Capitul. VII, c. 381: « Si duo fratres cum una femina fornicati fuerint, nescientes alter alterius fornicationem, statim ut cognoverit adulterium, qui eam habet uxorem dimittat. Et ille quidem post actam poenitentiam, si uxor defuncta fuerit, potest alteri sociari; illa vivente nequaquam. Illa vero nunquam alterius poterit in conjugium assumi, et jugi poenitentiae submissa, ad exitum vitae communionis gratiam percipiat. »
 
 
-[0326A] {#pl.99.0326a}
+[326A] {#pl.99.326a}
 c Ambiguus interponitur sermo. Olim quidem dubitatum fuit a nonnullis, etiam catholicis, num ob adulterium alterius conjugis matrimonii vinculum dissolveretur, ut constat ex Gratiano causa 32, quaest. 7, c. 17; item ex nono canone Photii, tit. XIII, c. 4, De iis qui divortium faciunt, et ex Balsamonis allecto scholio. Omitto leges imperatorum Christianorum, quae huic sententiae suffragabantur, ut videre est in Cod. Theod. De repudiis. Concilium Aquisgranense tertium, anno 862 congregatum, permisit Lothario Francorum regi, ut abjecta Theutberga legitima uxore ob causam fornicationis, Waldradam duceret in uxorem; et multis rationibus et auctoritatibus hanc suam sententiam jure latam esse probare conantur illius conciliabuli episcopi, quos omnes Nicolaus pontifex postea excommunicavit. Graeci vero et hodie tenent matrimonium etiam quoad vinculum dissolvi. Qua de re divus Basilius epistola 2, ad Amphilochium, c. 21: « Τούτων δὲ ὁ λόγος οὐ ῥάδιος, ἡ δὲ συνήθεια οὔτω κεκράτηκε, id est, Atque istorum quidem ratio minime est facilis, consuetudo vero sic invaluit. Hanc tamen consuetudinem, seu potius abusum, aperte improbat Eugenius IV et tota Occidentalis Ecclesia in concilio Florentino. Vide Collect. Labbeanam Ven. edit., tom. XVIII, pag. 535 et seq. Contrarium tamen semper senserunt gravissimi quique Ecclesiae Patres, Hieronymus, Augustinus, Ambrosius, etc. (V. Gratianum loco supra citato), quin imo Ecclesia ipsa. Novissime autem omnem dubitationis ansam abscidit concilium Tridentinum, sess. XXIV, c. 7, De sacram. matrimonii, in quo sic definitum est: « Si quis dixerit Ecclesiam errare cum docuit (ergo hanc fuisse semper Ecclesiae doctrinam dicendum est) cum docuit et docet juxta evangelicam et apostolicam doctrinam, propter adulterium alterius conjugum matrimonii vinculum non posse dissolvi, et utrumque vel etiam innocentem, qui causam adulterio non dedit, non posse, altero conjuge vivente, aliud matrimonium contrahere, moecharique eum, qui dimissa adultera aliam duxerit, et eam, quae dimisso adultero alii nupserit; anathema sit. »
 
 ### OBSERVATIO IN CAN. XI.
 
 
-[0326C] {#pl.99.0326c}
+[326C] {#pl.99.326c}
 OBSERVATIO IN CAN. XI.
 I. Duo feminarum continentiam profitentium genera hic canon respicit: alterum earum quae velum consecrationis accipientes ab episcopo, ejusque in manibus votis nuncupatis solemnibus, vitam in asceterio erant exacturae; alterum earum quae, nulla solemnitate votorum interposita, propriis in aedibus castitatem profitebantur, pulla tantummodo veste in continentiae signum assumpta. Harum quidem vetustior est institutio quam illarum: nam sicut virorum monasteria Antonius Aegyptius communiter creditur instituisse, ita feminarum soror ejus, qui non nisi circa dimidium saeculi IV floruere. Thomasinus vet. et nov. Eccl. Discipl. p. I, lib. III, c. 44, nec ambigendi hac in re vult esse locum ex verbis ipsius Athanasii. Verum ipsa verba expendantur in Vita Antonii, quae sunt: Ἔχαιρεν οὐν καὶ αὐτὸς, βλέπων τήν τε . . . ἀδελφὴν γηράσασαν ἐν παρθενία, καθηγμένην τε καὶ αὐτὴν ἄλλων παρθένων. Quae Thomasinus sic vertit: Sororem quoque jam vetulam virginem videns, et aliarum puellarum magistram mira exultatione sustollitur Antonius. Nobis sic brevius et magis ad verbum verti posse videtur: Gaudebat igitur et ipse videns . . . sororem in virginitate consenuisse, aliarumque virginum magistram, seu mavis institutricem factam. Ex quibus verbis nihil aliud colligere licet quam divi Antonii sororem praepositam caeteris in educatione seu institutione puellarum; non autem fuisse institutricem inventricemque vitae monasticae feminarum. Nam, ut ex eodem Vitae Antonii auctore constat, Antonius annos natus 18 vel 20 cum primum saeculo valedixit, cogitaverat de sorore admodum parva quid faceret; et monasterio virginum eam alendam et educandam tradidit. Τὴν δ ἀδελφὴν παραδεδόμενος γνωρίμοις καὶ πιστοῖς παρθένοις, δούς τε αὐτὴν εἰς παρθενῶνα ἀνατρέφεσται, id est sororem servandam commendans cognitis fidisque virginibus alendam dat monasterio. Igitur monasterium quod recepit Antonii sororem, ab ipsa institutum fundatumque esse non potest.
 
 
-[0327A] {#pl.99.0327a}
+[327A] {#pl.99.327a}
 II. Ex hoc tamen ipso evincitur veterem morem fuisse in Ecclesia Dei, et ferme ab ipsius incunabulis institutum, vovendae virginitatis sive in monasterio, sive extra monasterium. Patet id ex Act. apost. c. XXI, v. 9, ubi dicitur de filiabus Philippi diaconi. Huic autem erant quatuor filiae virgines prophetantes. Idem quoque dicendum est de viduis continentiam profitentibus ex non uno loco Apostoli, ut illud I Tim. V: Viduas honora, quae vere viduae sunt; et infra, vers. 9: Vidua eligatur non minus sexaginta annorum. Hinc in ecclesiastica hierarchia gradum peculiarem consecutae sunt, ut colligitur ex sancti Ignatii martyris epist. 7 ad Tarsenses: « Eas quae in virginitate degunt in pretio habete velut Christi sacerdotes: viduas in pudicitia permanentes ut altare Dei. » Et epist. 10 ad Smyrnenses: « Saluto . . . eas quae in perpetua degunt virginitate, et viduas. » Tertullianus etiam quadam gradatione status Ecclesiae varios recensens, virgines viduasque comprehendit lib. de Praescript., cap. 3: Quid ergo si episcopus, si diaconus, si vidua, si virgo, si doctor, si etiam martyr lapsus e regula fuerit, ideo haereses veritatem videbuntur obtinere? » Hae autem domi degebant, asceteriis nondum inductis.
 
 
-[0327B] {#pl.99.0327b}
+[327B] {#pl.99.327b}
 III. Has vero sive virgines sive viduas, aliquando alebat suis eleemosynis Ecclesia; et quidem de viduis satis vetus est testimonium ex Act. apost. VI, 1, cum factum est murmur Graecorum adversus Hebraeos eo quod despicerentur in ministerio quotidiano viduae eorum. Et hinc ansam ceperunt apostoli curam earum septem diaconis demandandi. Regestum autem earum, sive virginum sive viduarum, servabant Ecclesiae, ut exacte opportuneque opem omnibus ferrent. Ingentem numerum pascebat illa cui praeerat Chrysostomus, qui hom. 67 in Matth. scribebat: « Cogita tecum quot viduis, quot virginibus quotidie (ecclesia) succurrat. Jam enim numerus earum in catalogo ascriptus ad tria millia pervenit. » Quod aliquando ex lege 88 Constantini Magni praestitam ab aerario publico docet Sozomenus, lib. V, cap. 5, quam legem non modo abrogavit Julianus, verum « a virginibus et viduis, quae in clerum erant propter egestatem ascriptae, ea exigi mandavit quae ante ab aerario publico acceperant. »
 
 
-[0327C] {#pl.99.0327c}
+[327C] {#pl.99.327c}
 IV. Cum autem hujusmodi viduae viderent e re sua esse, si publica continentiae vidualis signa praetenderent, quod eleemosynis largioribus iis succurreretur, eveniebat quandoque ut statim a morte conjugis viduitatem praeseferrent, a qua, mutato deinde consilio, saepe recedebant. Unde lege Longobardorum lata per Luitprandum (Lib. II, tit. VI, l. 1 legg. Longobard.) ne ante anni spatium a funere conjugis uxor velamen sibi viduitatis imponeret, cautum fuit. Quoniam vero ferventiores hanc dilationem sibi duriorem putabant, petierunt a Carolo Magno et obtinuerunt, ut quae fervidiore spiritu impellerentur ad suscipiendum velamen vidualis continentiae, libere possent viduitatis statum et impune amplecti (Ibid., l. 2: « De feminis, quas defunctis viris lex Longobardorum prohibet ante anni spatium vestem religionis mutare, velumque suscipere, petierunt nostram licentiam, ut mox dum divina pietas inspiraverit, eas indemnes liceret suscipere. Nos autem considerantes quia praeterito tempore pro ipsa dilatione multae raptae intra idem spatium ad aliam partem distractae fuerunt, ideo petitionem earum, quia censuimus esse justam, suscepimus et eis fieri ita concedimus. » Sed modum hac in re ponendum episcopis visum est, ne scilicet intra triginta dierum spatium, cum adhuc fervor doloris exaestuans confusionem creat, consiliumque prudens subvertit, vota sua nuncuparent, nec sine episcopi arbitrio velum susciperent. Capitul. Aquisg. an. 816, sub Ludovico Pio, cap. 21: « De feminis quae viros amittunt, placet, ne se sicut hactenus indiscrete velent, sed ut triginta dies post decessum viri sui exspectent, et post tricesimum diem per consilium episcopi sui, vel si episcopus absens fuerit, consilio aliorum religiosorum sacerdotum suorumque parentum atque amicorum id quod eligere debent, eligant. »
 
 
-[0328A] {#pl.99.0328a}
+[328A] {#pl.99.328a}
 V. Verum cum huic devotioni non semel aditum reseraret egestas, cujus levandae gratia velum viduae assumebant, ut sic ad ministerium templi, quo sibi proventuum vel eleemosynarum copia daretur, admitterentur; et hinc non levia incommoda ecclesiastica politia pateretur, concilium Parisiense VI, c. 42, hujusmodi malis prudenter occurrit hoc canone: « Invenimus quod quaedam feminae, maxime hae quae valde censu tenues sunt, sine consensu sacerdotum idcirco sibimetipsis velum imponant, ut sub praetextu hujus velaminis, ecclesiarum excubatrices et administratices fieri possint. Haec autem incauta velatio, unusquisque episcopus, provideat, ne in parochia sua fiat. Et quia in plerisque locis hujuscemodi velatas laqueum sacerdotibus exstitisse cognovimus, prohibemus, ne quisquam presbyterorum hujusmodi personas in basilicis sibi commissis pro hujuscemodi obsequio admittere praesumat. »
 
 
-[0328B] {#pl.99.0328b}
+[328B] {#pl.99.328b}
 VI. Si vero virgines et proximae earum, id est viduae (sic enim B. Bruno Herbipolens. episcopus interpretatur illud Psal. XLIV, 16, Adducentur regi virgines post eam; proximae ejus afferentur tibi) , a proposito continentiae virginalis vel vidualis resiliissent, et vel nuptias tentassent, vel clanculo, ut ait Paulinus, se corrupissent, districtae animadversionis poenas pendebant, ut ex hoc canone quem exponimus constat. Cui consonum omnino est quod legitur in Capitul. lib. VII, c. 338, sic: « De viduis et puellis, quae sibi in habitu religionis in domibus propriis tam a parentibus quam per se vestem mutaverint, et se postea contra instituta Patrum vel praecepta canonum conjugia crediderint copulanda, tandiu utrique habeantur a communione suspensi, quousque quod illicite perpetraverunt, emendent. Quod si emendare neglexerint a communione vel omnium Christianorum convivio in perpetuo sint sequestratae. » Gratianus affert hunc canonem in secunda parte Decreti, c. 27, q. 1, cap. 7, sub nomine concilii Toletani IV. Sed nec nos reperimus, nec ante nos qui exposuit ad Gratiani locum haec verba: In conciliis Toletanis non est inventum. Est autem lib. VII Capitul., c. 338.
 
 ### NOTAE IN CAN. XI.
 
 
-[0328C] {#pl.99.0328c}
+[328C] {#pl.99.328c}
 NOTAE IN CAN. XI.
 
 
-[0328D] {#pl.99.0328d}
+[328D] {#pl.99.328d}
 a Cujuscunque conditionis, omnes comprehendit Paulinus, sive nobiles sive ignobiles. Concilium vero Parisiense VI, c. 44, cum nobilibus feminis, quae amissis viris velantur, humanius agit, adhortans, et non imperans, ut expletis a funere conjugis 30 diebus, « aut nubant, aut si potius Deo se sacrari expostulaverint, admoneantur, et instruantur, ut non in domibus propriis, sed in monasteriis, sub spiritualis matris regimine Deo se servituras subdant. »
 b Spontanee pollicentes. Verum Capitul. lib. V, c. 180, etiam eas quae invitae velum acceperunt, in eo statu perseverare jubet. « Qualicunque modo mulier, permittente canonice viro suo, aut eo defuncto, velum sanctum in caput acceperit aut sponte aut invita, in eo permaneat omnino, nec dimittat. » Quod durum nimium videtur. Aequius procedit synodus apud Vermeriam an. 762, sub Pipino, can. 4: « Ut quolibet modo femina velum acceperit, in hoc permaneat, nisi se invitam aut reclamantem velaverit aliquis. Tamen praedicandum est, ut cum velo suo permaneat, si voluerit. Quod si presbyter eam invitam reclamantemque velaverit, gradum suum pro hac causa perdat. Quod si contigerit ut mulier sine convenientia viri sui se velare praesumat, in potestate viri ejus erit, ut in hoc permaneat, aut non. » Ubi inferre potes quandoque ipsas conjugio junctas feminas continentiam professas, maritorum accedente consensu. Si vero ad tempus velum se suscepisse vidua testaretur, ut eo exacto ad nuptias secundas transiret, ipsi non credebatur, cogebaturque propositum conservare. Concilium Tiburiense an. 895, c. 25: « Judicamus quod si sponte velamen, quamvis non consecratum sibi imposuerit, et in ecclesia inter velatas oblationem Deo obtulerit, velit, nolit, sanctimoniae habitum ulterius habere debebit: licet sacramento confirmare velit eo tenore et ratione velamen sibi imponere, ut iterum possit deponere. »
 
 
-[0329A] {#pl.99.0329a}
+[329A] {#pl.99.329a}
 c Deo emancipatae fuerint. Festus, in lit. E: « Emancipati duobus modis intelliguntur: aut ii qui ex patris jure exierunt, aut ii qui aliorum fiunt dominii. » Hinc ille Pistoclerus Plautinus, Bacchid. v. 69: . . . Nunc ego mulier tibi me emancupo. Tuus sum; hoc sensu utitur Paulinus.
 
 
-[0329B] {#pl.99.0329b}
+[329B] {#pl.99.329b}
 d Nigram vestem, etc. Ex dictis has feminas propriam habuisse vestem satis liquet; quae aliquando sanctae Mariae vestis dicebatur. Luitprandus in LL. Longobard., lib. III, tit. XXXVII, leg. 1: « De his feminis quae . . . . quanquam a sacerdote consecratae non sint, sic nobis justum apparuit esse . . . . ut quae tale signum super se habent, idest velamen vel vestem sanctae Dei genitricis Mariae, quocunque ingenio in se suscipiunt, postea ad saecularem vitam vel habitum transire nullatenus praesumant. » Idem habet leg. seq., quae consona omnino sunt canoni Pauliniano; ex quo probabile fit, ea verba: sicut antiquus mos fuit in his regionibus, de universa Longobardorum ditione esse intelligenda. Nisi dicere malis antiquum fuisse morem regionis, et ante Longobardorum irruptionem introductum, postremo transiisse in leges Longobardorum.
 
 
-[0329C] {#pl.99.0329c}
+[329C] {#pl.99.329c}
 Colorem vestium nigrum fuisse, qui et pullus dicitur; hinc habes cujusmodi vestes ab antiquis adhiberi solebant in luctu. Item erant vestes pullae infimae sortis hominum. Lampridius in Commodo, c. 16: « Quod funeribus solebat ipse in pullis vestimentis praesidens, etc. » Suetonius de Augusto in eumd., c. 44, secernente plebem a nobilibus in theatro: « Sanxitque ne quis pullatorum media cavea sederet. » Calpurnius, vers. 702, eclog. VII, de spectaculis: Venimus ad sedes, ubi pulla sordida veste Inter femineas spectabat turba cathedras. et v. 754: O utinam nobis non rustica vestis inesset! Vidissem propius numina: sed mihi sordes Pullaque paupertas, et adunco fibula morsu Obfuerant.
 
 
-[0329D] {#pl.99.0329d}
+[329D] {#pl.99.329d}
 Jure ergo istiusmodi vestis luctui et humilitati conveniens ab iis feminis sumebatur, quae deliciis et mundi pompis nuntium remisissent, seu virgines essent, seu viduae. Hinc scitissime Vincentius Lirinensis Commonitor. I, cap. 6, viduas quas haeretici a proposito deturbaverant, depullatas appellat: « Tunc temeratae conjuges, depullatae viduae, profanatae virgines, etc. »
 Apud Hispanos, apud quos sub Sisenando rege, aera 671, id est, an. 633. concilium Tolet. IV, c. 55, viduis et virginibus peculiarem habitum assignaverat, qui poenitentiam colore praeseferret. Viduae velum album gestant, teste Garsia in can. seq.: « Inde existimo, ait, viduas saeculares Hispaniae etiam nunc prolixum atque album velum pro capitis tegumento gestare, quasi professionis viduitatis antiquae indicium. » Verum aera 694, id est an. 656, decimum concilium pariter Toletanum habitum sub Reccesvintho, c. 4, non album, sed nigrum 89 aut purpureum et quidem unicolorem his feminis destinavit. « Vestis careat varietatibus colorum, et diversitatibus partium . . . . Ut autem deinceps nihil devocetur in dubium, pallio purpurei vel nigri coloris caput contegat. » Purpureum non eum arbitror accipiendum colorem, qui arte fit. Non enim viduis, humilitatisque suae sarcinam gestantibus, ut ait Tertullianus de Cor. mil., c. 14, purpura magistratuum insigne et pomparum saeculi altrix convenit; sed color is qui prope accedit ad purpureum, id est subrutilus, qui in lanis Baeticis laudabatur, natura colorante, ut idem inquit Tertullianus lib. de pallio, c. 3. Plinius, lib. VIII, cap. 48, sicuti Asiae, ita et Baeticae rutilas, imo erythreas, id est rubras lanas attribuit. « Hispania, inquit, nigri velleris praecipuas habet. Pollentia juxta Alpes cani. Asia rutili, quas erythreas vocat; item Baetica. » Igitur verosimile est Patres Toletani concilii per pallium purpurei coloris, intellexisse velum nativi coloris purpurei, seu rutili, cujusmodi color lanis Hispaniae, et Baeticae praesertim, a natura inditus erat, caeterum et extra provinciam nostram et saeculis Paulinum sequentibus viduitatis continentiam profitentibus nigrum velum impositum evincitur ex visionibus Flotildae, quas du Chesne tom. II script. histor. Franc., pag. 625, inseruit: « Item vidit sese in quodam amoeno loco, velumque nigrum super caput habere, de quo cum requisivisset, audivit quod fieri nonna deberet. » Nonnas autem viduas appellatas testis est sanctus Hieronymus, epist. 22 ad Eustochium: « Et quia maritorum expertae dominatum, viduitatis praeferunt libertatem, castae vocantur et nonnae. » De hujusmodi velis pluribus disserentes vide Baronium in notis ad Martyrol., 7 Maii, lit. C, et Paulum Aringhi in Roma subterran., lib. IV, cap. 37, § 23: duo clara lumina congregationis nostrae; nec omittas Fontaninum de sancta Columba disserentem.
 
 
-[0330B] {#pl.99.0330b}
+[330B] {#pl.99.330b}
 e Mundano judicio Ad discrimen ecclesiastici. Vide quae notavimus ad can. 9, lit. b, de judiciis publicis. Mundanum enim idem erat quod saeculare sive profanum. In capitulari Aquisgranensi an. 816, c. 21, sub Ludovico Pio, leges mundanae dicuntur quae a principe feruntur, ut ecclesiasticae, quae ab episcopis fiunt. Sic Ansegisus abbas, in praefatiuncula lib. III Capitul., profitetur se duobus libellis prioribus capitula ecclesiastica Caroli Magni et Ludovici descripsisse; in tertio autem illa ad mundanam legem pertinentia adunasse. Sic et Prudentius Περιςέφανων v. 81, profanam aulam mundialem dixit: Ductor aulae mundialis ire ad aram jusserat.
 
 
-[0330C] {#pl.99.0330c}
+[330C] {#pl.99.330c}
 f Vestem mutare. Idem est ac relicta profana vestem sumere professionis alicujus; puta continentiae, vel poenitentiae. Lib. VII Capitul., c. 338, tit. De feminis, quae religionis vestem in domibus propriis mutaverunt, si postea concubitum elegerint, quid agendum sit. Mutaverunt, ut patet ex contextu, idem est ac assumpserunt. De poenitentibus, lib. V pariter Capitul., c. 116, Si comam dimiserit, aut habitum mutaverit, manus ei imponat.
 
 
-[0330D] {#pl.99.0330d}
+[330D] {#pl.99.330d}
 g Absque sui episcopi conscientia. Haec interdictio, ne velentur virgines vel viduae inconsulto episcopo, est lib. VII Capitul., c. 172, cujus capitula saltem ex parte, opus sunt Paulini, unde forte concilium Parisiense VI desumpsit sua, nempe 40 et 41, huic sanctioni consonantia.
 Conscientia autem hic ponitur pro notitia, seu cognitione, vel scientia. Innocentius I, epist. 2, ad Victricium, c. 1: « Ut extra conscientiam metropolitani episcopum nullus audeat ordinare. » Quo sensu utitur Phoebadius lib. contra Arianos, non longe a principio, cum haeresim in conscientiam publicam se posse proferre dixit. Quem locum in suis Adversariis, lib. XXIX, cap. 1, perpendens Barthius, confirmat exemplo Vegolae, quem corrupto a barbaris nomine, Vegetium dicit, De limitibus: « Si servi faciant dominio, mutabuntur in deterius; sed si conscientia dominica fiet, celerius domus exstirpabitur. » Sed et Cicero, lib. II De finibus, eadem significatione hoc vocabulum usurpat: « Ut hominum conscientia remota nihil tam turpe sit, quod voluptatis causa non videatur esse facturus. »
 
 ### OBSERVATIO IN CAN. XII.
 
 
-[0331A] {#pl.99.0331a}
+[331A] {#pl.99.331a}
 OBSERVATIO IN CAN. XII.
 I. Tria hoc canone statuuntur: 1. Ut claustra sanctimonialium custodiantur. 2. Ne liceat illis sub devotionis praetextu Romam adire vel alia loca. 3. Poenae statuuntur in transgressores.
 II. Quod attinet ad primum: Bonifacius VIII, cap. periculoso, in VI Decretal., lib. III, de stat. regular., tit. 16, districte prohibet accessus laicorum ad claustra monialium, et monialium a claustris recessus. « Sancimus, ait, universas et singulas moniales praesentes atque futuras, cujuscunque religionis sint vel ordinis, in quibuslibet mundi partibus existentes sub perpetua in suis monasteriis debere de caetero manere clausura: ita quod nulli earum sit monasteria ipsa deinceps egrediendi facultas: nulliusque aliquatenus inhonestae personae, nec etiam honestae ingressus vel accessus pateat ad easdem. » Hoc est primum statutum latum sub praecepto de perpetua monialium clausura, ut dicitur, si credimus Franscisco Pellizario Tract. de monial., cap. 5, sect. 1, qu. 2, confirmatum a Tridentino, sess. XXV, cap. 5, de regularibus et monialibus, a sancto Pio V per constitutionem Circa pastoralis, et a Gregorio XIII per aliam Deo sacris. Exhinc apparet nonnisi XIV saeculo universim sub praecepto septa monialium occlusa, communionemque locorum cum laicis Deo dicatis feminis interdictam fuisse.
 
 
-[0331B] {#pl.99.0331b}
+[331B] {#pl.99.331b}
 III. Verum quod universali rescripto antea non fuerat sancitum a particularibus conciliis et Patribus, quandoque concilio, quandoque praecepto ad propriarum dioeceseon disciplinam jam in pluribus provinciis fuerat invectum. Praeter id, quod habemus ex hoc canone Paulini, sunt in capitularibus regum Francorum nonnullae sanctiones circa ipsa Paulini tempora editae, quarum aliquas placet exscribere, ut pateat statutum concilii Forojuliensis non fuisse sine praecedenti exemplo, nec sine subsequenti imitatione. Igitur sub Pipino, in synodo Vernensi an. 755, c. 6, sic statuitur: « Constituimus ut nulla abbatissa . . . extra monasterium licentiam habeat exire, nisi hostilitate cogente. Sed domnus rex quando aliquam de ipsis abbatissis ad se venire jusserit, semel in anno per consensum episcopi in cujus parochia est, ut tunc ad eum aliqua veniat ex sua jussione, si necessitas fuerit; et alibi omnino non debeat, nec per villas, nec per alia loca demorari, nisi tantum quam celerius poterit ambulare et reverti; et ante non moveat de suo monasterio, priusquam suum missum transmittat ad domnum regem. Et si jusserit rex venire, veniat; sin autem, in monasterio permaneat interim quod in antea hoc plenius secundum canones emendaverit. Similiter nec illae monachae extra monasterium exire debeant, etc. » In capitulari 3, an. 789, cui adfuisse Paulinum in ejus Vita, cap. 5, n. 5, dicimus, cap. 3, sic habetur: « Ut nulla abbatissa foras monasterio exire praesumat sine nostra jussione, nec sibi subditas facere permittat, et earum claustra sint bene firmata. » In capitulari 1, an. 802, c. 20, statuitur: « Ut abbatissa una cum sanctimonialibus suis unanimiter ac diligenter infra claustra se custodiant, et nullatenus foris claustra ire praesumat. »
 
 
-[0331D] {#pl.99.0331d}
+[331D] {#pl.99.331d}
 IV. Haec quidem statuta fuerant ne feminae devotae e coenobiis suis egrederentur. Ne vero viri ad earum septa accederent, pari sollicitudine cautum fuit. In lib. VII Capitul., c. 272, sic praecipitur: « In monasterium puellarum non nisi probatae vitae et aetatis provectae ad quascunque earum necessitates vel ministrationes permittantur intrare. Ad faciendas vero missas clerici, qui ingressi fuerint, statim peracto ministerio regredi festinent. Aliter autem nec clericus nec monachus juvenis ullum ad puellarum congregationem habeat accessum, nisi hoc paterna aut germana necessitudo probetur admittere. » Hoc idem mandatur in capitulari ad Salz, an. 804, c. 5, cum hac tantummodo restrictione: « Salva necessitate monasterii secundum canonicam institutionem et juxta quod episcopus ipsius parochiae ibidem ordinaverit. » Sed et cap. seqq. 6 et 7 interdicitur detentio puellarum in monasterio, nisi earum quae ibidem admittendae erunt ad vitam regularem suscipiendam. Puerorum autem admissio, quamvis sanguine junctorum, omnino vetatur. Concilium autem Parisiense VI, lib. I, c. 46, non modo ingressus, sed accessus quoque ad monasteria et collocutionem cum monialibus prohibet clericis monachisve, excepta praedicationis vel confessionis sacramentalis audiendae causa, atque etiam expetita episcopi licentia, videlicet: « Quod si sermo praedicationis faciendus est, congruo in loco coram omnibus fiat. Si vero colloquendum cum aliqua sanctimonialium ratio expostulat, id non alicubi, nisi in constituto loco, id est in auditorio, sub testimonio virorum religiosorum et religiosarum feminarum fiat. » Et infra: « Porro si sacerdotibus sanctimoniales peccata sua confiteri voluerint, id non nisi in ecclesia coram sancto altari, astantibus haud procul testibus, faciant. Si autem 90 infirmitas praepedierit, ut in ecclesia eadem confessio fieri nequeat, in quacunque libet domo facienda est, non nisi testibus similiter haud procul astantibus fiat. » Haec fuit disciplina Ecclesiae saeculo Paulini circa monasteria feminarum.
 
 
-[0332B] {#pl.99.0332b}
+[332B] {#pl.99.332b}
 V. Verum qui egressum a coenobio devotis feminis vetuerat Paulinus, nominatim et expresse Romanam peregrinationem prohibuit, et quamcunque aliam pietatis causa susceptam. Invaluerant adeo piae devotionis ergo peregrinationes ea tempestate, ut opus fuerit episcopis modum imponere iis quos vel cura aliorum, ut parochos, vel ratio proprii status, ut monachos, et eo magis moniales detinere debebat. Hinc in eorum temporum conciliis crebra occurrunt statuta in monachos gyrovagos, uti vocantur in capitul. II, an. 789, c. 1, et clericos, qui, asceteriis et ecclesiis suis posthabitis, peregrinationes suscipiunt. Peculiariter autem in synodo Vernensi sub Pipino, ann. 755, ab episcopis interdicitur monachis peregrinatio Romana, inconsultis abbatibus. Sic enim habetur cap. 10: « Ut monachi qui veraciter regulariter vivunt, ad Romanam sedem vel alicubi vagari non permittantur, nisi obedientiam abbatis sui exerceant. » In concilio Cabillonensi II, ann. 813, c. 44 et 45, decretum fuit de presbyteris caeterisque de clero viris: « Romam sive Turonum absque licentia episcopi sui adire penitus decrevimus inhibendum. Nam et a quibusdam, qui Romam Turonumve et alia quaedam loca sub praetextu orationis inconsulte peragrant, plurimum erratur. » Hi ergo met Patres, qui de clericis sic staetuerunt de sanctimonialibus quoque eodem concilio sic decreverunt, c. 57: « Abbatissa quae in civitate monasterium habet, nequaquam de monasterio egrediatur, nisi per licentiam episcopi sui. » C. 62: « Sanctimoniales, nisi forte abbatissa sua pro aliqua necessitate incumbente illas mittente, nequaquam de monasterio egrediantur. Hae vero quae famulos aut famulas non habent ad exercenda negotia, ad mediam portam monasterii perveniant, et ibi coram testibus negotium suum exerceant. » C. 64: « Portaria non eligatur nisi quae aetate matura sit, et testimonium habeat bonum, et vitae probabilis sit. »
 
 
-[0332D] {#pl.99.0332d}
+[332D] {#pl.99.332d}
 VI. Porro peregrinantium pericula, et animae damna, quae peregrinationes pariunt, late prosequitur sanctus Hieronymus epist. 13, ad Paulinum, improbans monachorum hujusmodi excursiones, etiam ad loca sancta Hierusalem, ubi ipse tunc degebat, praesensque cernebat ea quae avertere tentabat mala. « Si crucis, aiebat, et resurrectionis loca non essent in urbe celeberrima, in qua curia, in qua aula militum, in qua scorta, mimi, scurrae et omnia quae solent esse in caeteris urbibus, vel si monachorum turbis solummodo frequentaretur; expetendum revera hujusmodi cunctis monachis esset habitaculum. Nunc vero summae stultitiae est renuntiare saeculo, dimittere patriam, urbes deserere, monachum profiteri, et inter majores populos periculosius vivere quam eras victurus in patria. De toto huc orbe concurritur: plena est civitas universi generis hominum: et tanta utriusque sexus constipatio, ut quod alibi ex parte fugiebas, hic totum sustinere cogaris. » Haec, quae movebant Hieronymum, rationum momenta, Paulino ut monachum ab Hierosolymitana peregrinatione deterreret, multo sunt validiora, ubi de sanctimonialibus agitur. Itaque et Gregorius Nyssenus in epistola sua vel libello, ad loca sancta accessum monachis virginibusque interdicit, ut interpretantur prudentissime Baronius ad an. Christi 386, n. 39, et Bellarminus Controv. tom. II, lib. III, de cultu sanctor., cap. 8, contra Magdeburgenses Centuriatores, qui ex hac epistola ansam capiunt improbandi ac damnandi catholicorum pium studium loca sancta invisendi. « In ea oratione, ait Bellarminus, non reprehendi absolute peregrinationem in Hierusalem, sed reprehendi in certis personis, id est monachis et sanctimonialibus; nam de talibus solum eo loco agitur. » Vel, ut volunt du Pinius in Gregor. Nyss. et G. Cave, qui certe a catholicis non stat, mali Hierosolymitanorum mores effecerunt, ut Gregorius eo tempore iter, alioquin sancte susceptum, suscipiendum improbaret. « Hierosolymam invisit, ait Cave, et loca sancta pia mente contemplatus est: verum vitiis ac dissidiis Hierosolymitanorum offensus, pedem subito retraxit: quin et epistolam adversus Hierosolymam pietatis ergo adeuntes paulo post exaravit. » Hoc testimonium ab adversario petitum malam Magdeburgensium Centuriatorum fidem obiter demonstrat.
 
 
-[0333C] {#pl.99.0333c}
+[333C] {#pl.99.333c}
 VII. Tandem Paulinus ad poenas in transgressores saluberrimae sanctionis progreditur, videlicet « aut juxta modum et qualitatem culpae excommunicatione multetur, aut anathematis vinculo punitus vinciatur, aut honoris proprii amissione nudatus reus ab Ecclesiae gremio tollatur. » Tria hic notantur poenarum genera, quae, quamvis inter se differre non admodum videantur, attamen distincta fuisse ex variis locis discimus. Nam in concilio Turonensi II, an. 587, c. 24, dicitur de quodam praevaricatore, ut non solum excommunicatus, sed etiam anathematizatus moriatur. Igitur hic per excommunicationem, quae videtur posse confundi cum anathemate, non nisi minorem quam dicunt, quae vere ab anathemate differt; per anathema majorem excommunicationem et propriam; per honoris amissionem, suspensionem, vel depositionem ab officio censerem intelligendam. Equidem impraesentiarum nostri theologi unam tantummodo excommunicationis minoris speciem agnoscunt, quam incurrit qui communicat cum excommunicato majori excommunicatione. Verum olim, ut observat Morinus de sacramento Poenit., lib. VI, cap. 25, n. 11, cum Sylvestro decem, cum Antonino novem, cum Innocentio et Henriquez octo in casibus ea incurrebatur. Nunc quia unico casu incurritur, unici tantum gradus est, et unicum effectum habet, nempe ut privet participatione passiva, ut aiunt, sacramentorum. Antiquitus autem varios gradus admittebat, quos recenset Morinus l. c., n. 13, his verbis: « Compendio dicam minoris excommunicationis, species, sive gradus apud antiquos fuisse frequentissimos . . . Primus peccatorem a sola eucharistiae participatione excommunicabat sive interdicebat; secundus priore gravior ab eucharistia et precibus ecclesiasticis sive fidelium; tertius duobus his gradibus addebat expulsionem sive excommunicationem a precibus super catechumenos et poenitentes substratos factis: Quartus ab omni ecclesiae ingressu eos excommunicabat, sive submovebat: vel quod idem est, quatuor erant excommunicatorum minori excommunicatione gradus, consistentes, substrati, audientes, flentes. » Igitur aliquem ex his gradibus Paulinum ob oculos habuisse puto, cum praevaricatorem sui canonis excommunicandum decernit. Quod satis aperte colligi videtur ex ipsius verbis. Cum enim remissior vel intensior possit esse haec poena, ut modo vidimus: ipse quoque dixit, « Juxta modum et qualitatem culpae reum excommunicatione multandum. »
 
 
-[0334A] {#pl.99.0334a}
+[334A] {#pl.99.334a}
 VIII. Anathema gravioris culpae index est, majorque excommunicatio dicitur, fulmen omnium horrendissimum non levi de causa intorquendnm, ut in capitul. an. 846 Caroli Calvi, tit. VI, c. 56, statuitur his verbis, quibus etiam differre anathema ab excommunicatione supra explicata evincitur: « Ut nemo episcoporum quemlibet sine certa et manifesta peccati causa communione privet ecclesiastica. Anathema autem sine consensu archiepiscopi aut coepiscoporum, praelata etiam evangelica admonitione, nulli imponatur, nisi unde canonica docet auctoritas: quia anathema aeternae mortis est damnatio, et non nisi pro mortali debet imponi crimine, et illi qui aliter non potuerit corrigi. » In synodo autem Vernensi an. 755, c. 9, explicatur latius quibus beneficiis privetur qui hac censura meruerit feriri ab Ecclesia: « Et ut sciatis qualis sit modus istius excommunicationis: in ecclesiam non debet intrare, nec cum ullo Christiano cibum vel potum sumere: nec ejus munera quisquam accipere debet, vel osculum porrigere debet, nec in oratione se jungere, nec salutare, antequam ab episcopo fuerit reconciliatus. » Causas hujus excommunicationis, ritus caeremoniasque et absolutionis formam apud Hebraeos si vis scire, vide Seldenum de Jure Nat. et Gent. juxta disciplin. Hebr., lib. IV, cap. 8 et seqq. Hoc autem vinculo eos tantum astringi volebat Paulinus, qui praevaricationi contumaciam addidissent. Extrema enim remedia tantummodo extremis malis adhibenda.
 
 
-[0334C] {#pl.99.0334c}
+[334C] {#pl.99.334c}
 IX. Suspensio autem seu depositio, quae hic honoris amissionis nomine veniunt, leviores poenae levioris quoque reatum culpae praeseferunt. Quae honoris amissio quomodo sit accipienda dictum est jam supra in not. ad can. 7, hujus concilii.
 X. Hic in fine unum notandum superest, has sive excommunicationis, sive anathematis, sive honoris amissionis censuras non latas esse a Paulino et synodo Forojuliensi, ut ipso facto reum innodarent, sed sub comminatione ferendae condemnationis: id est non latae (formula utar scholasticorum et canonistarum), sed ferendae sententiae, ut indicant termini illi coerceatur, multetur, vinciatur, evellatur. Verum concilium Parisiense VI, lib. I, c. 46, eos qui accedunt ad devotarum asceteria feminarum, monachos clericosque latae sententiae, ut nobis videtur, excommunicatione 91 multavit. « Transgredientem vero, inquit, hanc definitionem nostram excommunicatum esse decrevimus. » Videat Van Espen, qui part. III Juris eccles., tit. XI, cap. 6, n. 19, per decem saecula ignotam fuisse excommunicationem latae sententiae asseverat, num haec sit hujusmodi.
 
 ### NOTAE IN CAN. XII.
 
 
-[0334D] {#pl.99.0334d}
+[334D] {#pl.99.334d}
 NOTAE IN CAN. XII.
 a Quem morum gravitas ornat. Excludit hac phrasi, quae quidem vere Latina est et optima, juvenes ephebosque et imberbes, quibus levitas vel inconstantia tribuitur. Cicero in Catone Majore: « Ego Q. Maximum, eum qui Tarentum recepit, senem adolescens ita dilexi ut aequalem; erat enim in illo viro comitate condita gravitas. » Et infra: « Cuique parti aetati tempestivitas est data. Ut enim infirmitas puerorum est, ferocitas juvenum, gravitas jam constantis aetatis; sic senectutis maturitas naturale quiddam habet. »
 
 
-[0335A] {#pl.99.0335a}
+[335A] {#pl.99.335a}
 b Angelicus ordo. Virgines. Ambrosius, lib. I de Virg.: « Nemo miretur si angelis comparentur, quae angelorum Domino copulantur. » Cyprianus de habitu virginum, circa finem: « Cum castae perseveratis et virgines, angelis Dei estis aequales. » Chrysostomus de Virginit. c. 79: « Qua enim, quaeso, re differebant ab angelis Elias, Elisaeus, Joannes, veri hi virginitatis amatores? nulla, nisi quod mortali natura constabant. » Vide eumdem quoque, lib. III de Sacerdotio, ante finem, et cap. 12 ejusd. lib. de Virginib. Sanctus Petrus Chrysologus, serm. 143: Semper est angelis cognata virginitas. In carne praeter carnem vivere non terrena vita est, sed coelestis. « Et si vultis scire, angelicam gloriam acquirere majus est quam habere; esse angelum felicitatis est, virginem esse virtutis; virginitas enim hoc obtinet viribus, quod habet angelus ex natura. Angelus ergo et virgo divinum officium, non humanum. » Sanctus Amphilochius Iconii episcopus orat. 3: « Et sane est mirabilis (virginitas) velut angelis cognata, velut sodalis supernarum virtutum, velut comes incorporearum naturarum. » Et sic uno ore caeteri Patres. Accedit tamen prae reliquis Paulinianae phrasi Cyrillus Hierosolymitanus, qui gradum virginum in ecclesia; Catech. IV, § de corpore, appellat « ordinem virginum vitam aequalem angelis ducentium. »
 
 
-[0335B] {#pl.99.0335b}
+[335B] {#pl.99.335b}
 c Romam adire. Nonnisi Romanam peregrinationem speciatim nominat, caeteras generatim, quia illa excellebat caeteris, ut aliquando saeculis posterioribus hoc nomine quaelibet peregrinatio, et peregrinus quicunque designaretur. Joannes Sarisberiensis De Nugis curial. lib. VI, cap. 1: « Quis numerare potest. . . quot apud nos licentia istorum suis nudatos bonis sub imagine religionis aliove praetextu non tam Romipetas et peregrinos quam exsules fecerit? » Concil. Lateran. an. 1122, sub Calisto II, c. 16: « Si quis Romipetas et peregrinos et apostolorum limina, vel aliorum sanctorum oratoria visitantes capere. . . . . tentaverit, communione careat Christiana. » Ubi vides Romipetas non praecise qui Romam ad limina apostolorum pergunt, intelligi, a quibus potius distinguuntur, sed eos omnes qui quocunque religionis causa proficiscuntur. Dicti quoque et Romei. Sanctus Odo abbas Cluniacensis, in Vita sancti Geraldi Aurelianensis comitis, lib. II, c. 17: « Tempore quo Romei transire solent. » Et cap. 23: « juxta burgum sancti Martini, quo Romei castrametari solent. » Hinc non raro apud Etruscos Scriptores Romei dicuntur peregrini, et Romeggio peregrinatio. Jacobus Passaranti, Spechio della vera penitenza, dist. 5, cap. 4, § 2: L' altro caso è de' Romei e de' peregrini, e de' Mercatanti che vanno in diversi paesi e luoghi. Ibique non semel repetit. Joan. Villan., lib. VI, c. 92, Arrivò in sua corte un Romeo che tornava da S. Jacopo. Matthaeus Villan., lib. I, c. 56: Ando il pellegrino in romeaggio. Et Novell. Antiq.: Un Borghese di Bari andò in romeaggio.
 
 ### OBSERVATIO IN CAN. XIII.
 
 
-[0335D] {#pl.99.0335d}
+[335D] {#pl.99.335d}
 OBSERVATIO IN CAN. XIII.
 I. Paulinus hoc canone exponit excellentiam diei Dominicae, et modum quo et is et caeteri dies festi colendi. Sanctus Ignatius, ep. 7, ad Magnes., « reginam et principem omnium dierum; » sanctus Gaudentius, tract. III, ad neophytos, « natalem reparationis mundi, » et tract. X, « primum diem saeculi; » Sophronius, orat. I de Natal. Dom., « dierum dominam; » Theodorus Studita, serm. 11, « pacis diem; » sanctus Chrysostomus, hom. 5 de Resurrect., « diem Dominicam, diem lucis, diem panis, diem regalem; » et hom. de Eleemosyna ex l. ad Corinth., « Natalitium totius humanae naturae » appellant, ex resurrectionis mysterio petitis nominibus; siquidem « omnes dies Dominici sunt octavae hujus festi, » ait Durandus Rational. l. VI, c. 86, n. 6, quod forte hauserat a sancto Leone serm. 10 de Quadrag., qui de resurrectione Dominica ait: « Per quam in Ecclesia Dei universarum solemnitatum dignitas consecratur. » Haec dies sabbati Judaici loco substituta est ab Ecclesia, cujus rei rationem affert sanctus Athanasius, lib. de Sabb. et Circumcis., sic: « Finis prioris creationis sabbatum; secundae autem creaturae initium Dominicus dies, in quo veterem hominem renovavit et instauravit. Sicuti igitur prioribus temporibus sabbati diem servari voluit in monumentum priorum; ita Dominicum diem veneramur ut monumentum exordii secundae reparationis. »
 
 
-[0336A] {#pl.99.0336a}
+[336A] {#pl.99.336a}
 II. Hinc laetum semper transigere diem hunc solet Ecclesia, remoto quolibet poenitentiae opere diei festo importuno. Epiphanius, lib. de Exposit. fidei, n. 22: « Dominicas omnes festas hilaresque catholica esse sanxit Ecclesia. . . nec ulla jejunia celebrat. » Contra errores autem Eustathii Sebasteni episcopi, et asseclarum ejus hoc die jejunium indicentium, est can. 13 concilii Gangrensis: « Si quis . . . in Dominica jejunet, sit anathema. » Contra Manichaeos vero lege sis epist. 36, edit. noviss., Augustini, praecipue, cap. 12; nec omittas epist. 5 sancti Ignatii ad Philippenses, ubi interfectoribus Christi jejunantes coaequat. Tertullianus, lib. de Cor. milit., cap. 3: « Die Dominico jejunium nefas ducimus, vel de geniculis adorare. » Quod « ob reverentiam resurrectionis Dominicae majores fieri tradiderunt, » ait abbas Theonas apud Cassianum, collat. XXI, cap. 20, cui consonat quod scribebat sanctus Nilus Ursacio epist. 112: « Dominica die stantes oramus, erectum in felicitatem futuri saeculi statum praefigurantes. Aliis vero diebus genua flectimus, lapsum humani generis per peccatum significantes. Surgentes autem a genuflexione resurrectionem Christi nobis communicatam innuimus, mox exsecutioni mandandam Dominica die. »
 
 
-[0336B] {#pl.99.0336b}
+[336B] {#pl.99.336b}
 III. Multis privilegiis donatur haec dies jure divino humanoque. Et quidem ab jure divino ea omnia collata sunt quae quondam sabbato attributa, quae ab Scriptura peti possunt. Longioris quoque, quam par esset, operis foret recensere quae statuunt Ecclesiae jura in canonibus, videndis cuilibet de Consec. dist. 3, per totum, praecipue c. 1, 4, 9, 10, 12, 14 et 15. Nil mirum autem a Deo, qui praecipit, et ab Ecclesia ejus sponsa, quae decus sponsi tueri debet, hanc diem maximi factam. Quid potius statuerint de ea legum latores saecularium attende. Honorius et Theod. Caeciliano scribebant, ut in Cod. Theod., lib. IX, tit. 2, De custod. reor., l. III: « Judices omnibus Dominicis diebus productos reos e custodia carcerali videant: interrogent ne iis humanitas clausis per corruptos carceris custodes negetur. Victualem substantiam non habentibus faciant ministrari. . . quos ad lavacrum sub fida custodia duci oportet. » Cui cohaeret Constantini decretum eod. Cod., lib. II, tit. 8, De feriis, l. 1: « Sicut indignissimum, ait, videbatur, ut diem solis (id est Dominicum) venerationis suae celebrent altercantibus jurgiis in noxiis partium contentionibus occupati; ita gratum ac jucundum est eo die quae sunt maxime votiva compleri. Atque ideo emancipandi et manumittendi die festo cuncti licentiam habeant, et super his rebus actus non prohibeatur. » Quod hic ait indignissimum die Dominico litibus jurgiisque occupari, a pluribus quoque vetitum patebit in notis.
 
 
-[0336D] {#pl.99.0336d}
+[336D] {#pl.99.336d}
 IV. Interim modum hujus diei caeterorumque festorum colendi proponit Paulinus, ut videlicet, praeter cessationem ab operibus servitutis peccati et carnis, nec non a litibus actisque forensibus, detur opera divinis rebus, praesertim audiendo verbo Dei quod a pastoribus proponitur populis. Quod vel ab ipsis incunabulis Ecclesiae actitatum patet ex Actibus apostolorum mutata scilicet praedicatione Mosis, quae per omne sabbatum in synagogis fiebat, ut habetur Act. 13, 14, 15, in una sabbati, id est prima, quae Dominica est, in Evangelii annuntiationem, ut evincitur ex cap. XX, 7: Una sabbati cum convenissemus ad frangendum panem, Paulus disputabat cum eis. Clariusque ritus apparet ex Apolog. II, sancti Justini martyris ad Antoninum Pium, paulo ante finem, dum ait: « Solis, qui dicitur, die, omnium qui vel in oppidis vel ruri degunt in eumdem locum conventus fit: et commentaria apostolorum aut scripta prophetarum, quoad tempus fert, leguntur. Deinde lectore quiescente, praesidens orationem, qua populum instruit et ad imitationem tam pulchrarum rerum cohortatur, habet. » Quod commendatur in Capitul. regum Francorum, lib. VI, c. 205: « Placuit ut fideles diem Dominicum. . . . . omnes venerabiliter colant. . . ne in illo sancto die vanis fabulis aut locutionibus sive cantationibus vel saltationibus, stando in biviis et plateis, ut solet, 92 inserviant. Sed ad sacerdotem aut ad aliquem sapientem et bonum veniant, et eorum praedicationibus et bonis locutionibus quae ad animam pertinent, utantur. »
 
 ### NOTAE IN CAN. XIII.
 
 
-[0337B] {#pl.99.0337b}
+[337B] {#pl.99.337b}
 NOTAE IN CAN. XIII.
 a Inchoante noctis initio, id est vespere sabbati. Quod de sabbato dictum erat Levit. XXIII, 32: A vespera usque ad vesperam celebrabitis sabbata vestra, transiit in cultum Dominicae diei. Capitulare 1 an. 789, c. 15, ex concil. Laodiceno, c. 29: « Ut a vespera usque ad vesperam dies Dominica servetur. » Idem habet concil. Francoford. an. 794, c. 21. Legitimum fuisse ritum miracula comprobarunt, teste Gregorio Turonensi, lib. III de Miracul. sancti Martini, c. 31; qui narrat mulierem andegavensem, pia consuetudine contempta, dexterae contractione fuisse multatam: « Quia, ait, die sabbati post solis occasum, qui nocti Dominicae adjacebat, panem voluit conformare. » Quid simile de alia sabbati vespere panem in clibano coquente addit cap. 56. Causam mysticam praecepti affert Anastasius Sinaita Anagogicar. contemplat. in Hexamer., lib. I, de prima die creationis. « Prior est vespera, deinde dies. Hinc lege constitutum est, ut inciperetur a vespera Domini ea, quoniam a morte obscura processimus ad lucem resurrectionis. »
 
 
-[0337C] {#pl.99.0337c}
+[337C] {#pl.99.337c}
 b Quae in prima lucescit sabbati. Ex illo Matth. XXVIII, 1: Vespere autem sabbati quae lucescit in prima sabbati. Sanctus Augustinus, epist. 36, cap. 12: « Dies resurrectionis Domini prima sabbati a Matthaeo, a caeteris autem tribus una sabbati dicitur, quem constat eum esse qui Dominicus postea appellatus est. » Vide quoque Seldenum, de Jur. natur. et gent. juxta discip. Hebraeor., lib. III, cap. 17.
 c Quando signum insonuerit. Puta aere campano, quod capitul. 789, III, cap. 18, cloca verbo Gallico dicitur. Videtur idem fuisse cum signo vesperarum. Nam in plerisque veteribus statutis mss. pro artificibus Parisiensis civitatis id potissimum cavetur, ne operi scilicet intendant au samedi depuis le dernier coup des Vespres soné en la paroisse, ou aucuns desdits mestiers demeurront. Apud du Cange, V. Dominica. Verum oppositum suadet ritus adhuc nostris in regionibus perseverans. Nonnullis enim in ecclesiis, praecipue pagorum, pridie diei festi, etsi ibi Vesperae haud persolvantur, neque sono campanarum indicentur, hora circiter altera ante solis occasum, solent pulsari campanae ecclesiae in imminentis crastinae festivitatis argumentum: quod signum Latine vigiliae ex ritu vigiliarum veteri adhuc dicitur. Et quidem eo audito ab opere quocunque non cessare adhuc rudibus quibusdam religio est. Quod autem toto vacarent sabbato improbat tanquam Judaicam sapiens superstitionem in suis quoque rusticis Paulinus ipse, ut patet ex verbis hujus canonis inferius positis: « Porro si de illo sabbato diceret quod Judaei celebrant, quod est ultimum in hebdomada, quod et nostri rustici observant, » etc.
 
 
-[0337D] {#pl.99.0337d}
+[337D] {#pl.99.337d}
 d Abstinere primum omnium ab omni peccato. Opus servile, quod prohibetur die festo, Num. XXVIII, 18, etiam peccatum dici potest dicente Domino Joan. VIII, 34, Qui facit peccatum, servus est peccati. Et opus peccati servile esse interpretatur infra ipse Paulinus. Peccare autem die festo utrum novum peccatum ex circumstantia temporis sacri emergat, disputant morales theologi, quos vide apud. de Lugo de Sacr. Poenit., disp. 16, sect. 12, n. 55 et seq.; et Dianam, p. I, tract. VII, De circumst. aggravantib., resol. 32, qui probabilius negant saltem mortale. Et hanc esse mentem Paulini patet ex nota sequenti.
 
 
-[0338A] {#pl.99.0338a}
+[338A] {#pl.99.338a}
 e Etiam a propriis conjugibus. Sanctus Augustinus serm. 244 de temp. (ed. vet.), seu potius sanctus Caesarius, in Append. tom. V sancti Augustini serm. 292, edit. noviss., populum monet, ut quoties solemnitas aliqua celebratur in ecclesia, et Christi sacramenta percipere voluerit, cum uxore ne misceatur. Objicientibus autem leve esse peccatum ita respondet: « Nec nos dicimus quia capitale peccatum est. » Sanctus Gregorius, ad decimam interrog. Augustini haec dicens, addit: « Nec haec dicentes deputamus culpam esse conjugium. » Et sic communiter doctores moralis theologiae. Igitur si nullum, vel ad summum leve tantum peccatum est non abstinere a consortio maritali die festo, et tamen Paulinus sub eadem formula et peccare die festo, et misceri conjugibus vetat, dicendum restat, neutrum sub gravi culpa Paulinum prohibuisse.
 
 
-[0338B] {#pl.99.0338b}
+[338B] {#pl.99.338b}
 f Et ab omni opere terreno. Quae sint opera quae die festo vetantur, ex praxi fidelium satis notum; praecipue autem quae ad terrae culturam pertinent jure hic terrena dicuntur. Capitul. Aquisg. I, an. 789, c. 79, hujusmodi opera saltem partim recenset, « quod nec viri ruralia opera exerceant, id est nec in vinea colenda, nec in campis arando, nec in metendo, vel foenum secando, vel sepem ponendo, nec in silvis stirpare, vel arbores caedere, vel in petris laborare, nec domos construere, nec in horto laborent, nec ad placita conveniant, nec venationes exerceant. Et tria carraria opera licet fieri in die Dominico, id est, hostilia carra, vel victualia, vel si forte necesse erit corpus cujuslibet duci ad sepulcrum. Item feminae opera textrilia non faciant, nec capulent vestitus, nec consuant, vel acu pictile faciant: nec lanam carpere, nec lignum battere, nec in publico vestimenta lavare, nec berbices tondere habeant licitum, ut omnimodis honor et requies diei Dominici servetur. » Similia passim in Capitularibus invenies. Quam vacationem aeque ab opere carnali et terreno debitam diei festo indicebat ethnicis ipsis ipse ethnicus Tibullus lib. II, v. 5, eleg. I: Luce sacra requiescat humus, requiescat arator; Et grave suspenso vomere cesset opus. Solvit vincla jugis, nunc ad praesepia debent Plena coronato stare boves capite, Omnia sint operata Deo: non audeat ulla Lanificam pensis imposuisse manum. Vos quoque abesse procul jubeo: discedite ab aris, Queis tulit hesterna gaudia nocte Venus.
 
 
-[0338D] {#pl.99.0338d}
+[338D] {#pl.99.338d}
 g Cessante omni causarum strepitu. Cod. Theod., de feriis, tit. VIII, l. 2, inter feriatos dies solis inseritur; et lib. VIII, tit. III, de exsecutor. et ex actionib.: « Solis die, quem Dominicum merito edixere majores, omnium omnino litium, negotiorum, conventionum quiescat intentio. Debitum publicum privatumque nullus efflagitet, vel sponte delecta ulla sit agnitio jurgiorum. Et non modo notabilis, verum etiam sacrilegus judicetur, qui a sanctae religionis instituto vel ritu deflexerit. » Sic emendandum censeo quod male legitur religionis instincto ritu vel deflexerit. Adde illud Ulpiani ff. de fer. et dilationib., l. 6: « Si feriatis diebus fuerit judicatum, lege cautum est ne his diebus judicium sit, » id est pro non judicato et irrito habendum. Vide quoque in tomo I Capitular., pag. 9, praeceptionem Guntramni regis an. 555, Capitul. lib. V, c. 153; lib. VI, c. 318; Leges quoque Longobard., lib. II, tit. 50, l. 2. Sed et Naso hoc idem advertit lib. I Fast., v. 73, de die festo. Lite vacent aures, insanaque protinus absint Jurgia: differ opus livida turba tuum.
 
 
-[0339A] {#pl.99.0339a}
+[339A] {#pl.99.339a}
 h Omnium pene dona charismatum. His quae recenset Paulinus, addi possunt quae habet Augustinus serm. 251 de temp., vel potius Alcuinus, lib. de divin. Offic., c. 7, in appendice Augustini, tom. V, serm. 280, edit. noviss.: « Ipse est primus dies saeculi: in ipso formata sunt elementa mundi, in ipso creati sunt angeli. » Sanctus Leo, epist. 81, ad Dioscorum, c. 1: « In hac apostoli praedicandi omnibus gentibus tubam sumunt, et inferendum universo mundo sacramentum regenerationis accipiunt. » Can. 8, inter novem adjectos VI synodo, qui etsi ejusdem non sint, ut praemonet ibi Surius, attamen ut pii recipiuntur, additur: « In eo nasci dignatus est: in eo stella Magis refulsit: in eo de quinque panibus et duobus piscibus quinque millia hominum pavit: in eo baptismum in Jordane a Joanne suscepit. »
 
 
-[0339B] {#pl.99.0339b}
+[339B] {#pl.99.339b}
 i Quas cunctas longum est per ordinem recenseri. Sanctus Augustinus, vel qui alius serm. 136 de temp., in edit. noviss. serm. 159, in append. tom. V: « Dies me deficiet si voluero omne diei istius exponere sacramentum. » Sanctus Leo l. c.: « Quae tantis divinarum dispensationum mysteriis est consecrata, ut quidquid est a Domino insignitius constitutum, in hujus diei dignitate sit gestum. . . . . ut noverimus in illa die celebranda nobis esse mysteria sacerdotalium benedictionum, in quo collata sunt omnia dona gratiarum. »
 j Caeterae vero principales festivitates. Quae eo tempore fuerint festivitates agi solitae libet excerpere ex Capitul. reg. Francor. lib. VI, cap. 189: « Has quidem praecipuas festivitates annuntient presbyteri ut diebus Dominicis sabbatizare, id est Natale Domini dies quatuor VIII Kal. Januar. in Circumcisione Domini Kal. Januar. diem unum: in Epiphania VIII Id Januar. diem unum: in Purificatione sanctae Mariae IX Febr. diem unum: in Pascha Domini usque in octabas paschae post Dominicam dies tres: in Ascensione Domini diem unum: in natali sancti Joannis Baptistae VIII Kal. Jul. diem unum: in passione sanctorum apostolorum Petri et Pauli III Kal. Jul. diem unum: in assumptione sanctae Mariae XVIII Kal. Septemb. diem unum: in transitu sancti Martini III Id Novemb. diem unum: 93 in passione sancti Andreae apost. II Kal. Decemb. diem unum. » In capitul. Aquisgranen. an. 717, c. 46, adduntur post Natale Domini nominatim sancti Stephani, sancti Joannis evang. et natale infantium, et generaliter beatorum apostolorum festa et specialiter natale sancti Laurentii, sicuti universim natalitia cujuslibet sancti, cujus honor in qualicunque parochia specialiter celebratur, l. I Capitul., cap. 158, additur Letania major, et lib. II, cap. 35, additur, Pentecostes sicut in Pascha; dedicatio sancti Michaelis, et natalis sancti Remigii; et in fine: « Et illas festivitates martyrum vel confessorum observare decrevimus, quorum in unaquaque parochia sancta corpora quiescunt. »
 
 
-[0339D] {#pl.99.0339d}
+[339D] {#pl.99.339d}
 k Et illa festa quae sacerdotes in ecclesia praedicant. Presbyteris festa annuntiare mandatur ex concil. Lugdun., dist. 3, de consecr., c. 1: « Pronuntiandum est laicis, ut sciant tempora feriandi per annum. » Tempus hujus annuntiationis et modus habetur ead. dist., c. 25, ex concil. Bracharen., c. 9, nimirum, « breviculo subnotantes unusquisque in sua ecclesia, adveniente natalis Domini die, astante populo post evangelicam lectionem annuntient. » Hoc nunc fit in Epiphania ex concil. Aurel. IV, c. 1, et Tolet. IV, c. 4, et habetur forma in pontificali Romano. Nostris diebus et regionibus ex synodis an. 1660, sub Joan. card. Delphino c. 2, § 4, et sub Dionysio patriarcha ejus nepote (uti circa dimidium XIII saeculi jam in Aquileien. Ecclesia fiebat, ut patet ex Evangeliario ejusdem aetatis), Dominica quacunque indicuntur populo festa per hebdomadam occurrentia. Statuisse quandoque nova et solemnia sanctorum officia patriarchas Aquileienses patet ex charta in appendice II, n. 15, apponenda.
 
 ### OBSERVATIO IN CAN. XIV.
 
 
-[0340A] {#pl.99.0340a}
+[340A] {#pl.99.340a}
 OBSERVATIO IN CAN. XIV.
 I. Decima ea dicitur quae ex decem partibus una segregatur. Primitiae sunt quae primo colliguntur ex quocunque proventu. Has quondam sacerdotibus et levitis indulsit Dominus pro officio sacerdotali, et pro ministerio, quo serviebant in tabernaculo foederis, ut dicitur Num. XVIII, 8 et 21: forte ab Hebraeis ritum hausere gentiles, quos inter Camillus praedae decimam se Apollini vovisse dicebat, apud Livium, dec. 1, lib. V, cap. 23.
 
 
-[0340B] {#pl.99.0340b}
+[340B] {#pl.99.340b}
 II. Qui in Ecclesia invectas decimas non nisi paulo ante Caroli Magni tempora asserunt, nugari prorsus videntur. Nam concilium Matisconense II an. 585, c. 5, de legibus decimarum inquit: « Quas leges Christianorum congeries longis temporibus custodivit intemeratas . . . Unde statuimus ac decernimus, ut mos antiquus a fidelibus reparetur, et decimas ecclesiasticis famulantibus caeremoniis populus omnis inferat; » et patet etiam ex sancto Augustino serm. 219 de temp., edit. vet., seu potius ex sancto Caesario Arelatensi, scriptore tamen VI saeculi, in appendice sancti Augustini, tom. V, serm. 277, edit. noviss., de decimis fusius disserente.
 III. Eo autem decimarum primitiarumque dandarum aliquando religio progressa fuit, ut non modo de fructibus terrae eas tribuendas fideles putarent, sed etiam de omnibus aliis proventibus, qui ex quacunque industria sibi obvenissent. De militia, de negotio, de artificio redde decimas, dicebat Caesarius l. c.; et Antiochus abbas, hom. 120, monachis quoque de eleemosynis acceptis decimas imperabat: « Praecipue autem monachi offerre Deo debent primitias et decimas . . . ex iis quae aliorum munere ipsis distribuuntur, aut ex opere manuum resiliunt commoda. »
 
 
-[0340C] {#pl.99.0340c}
+[340C] {#pl.99.340c}
 IV. Verum quia qui sacrario operantur, quae de sacrario sunt edunt; et qui altari deserviunt, de altari participant, ut ait Apostolus fuse hoc pertractans I Cor. IX, 13, jure in proprium commodum sacerdotes decimarum proventum vertere possunt, sed non omnem. Quomodo enim decimae dividendae sint statuitur in capitul. episcopor. an. 801, c. 7, « ut et ipsi sacerdotes suscipiant decimas populi, et nomina eorum quicunque dederint scripta habeant, et secundum auctoritatem canonicam coram testibus dividant. Et ad ornamentum ecclesiae primam eligant partem, secundam autem ad usum pauperum vel peregrinorum . . . dispensent, tertiam vero partem semetipsis soli sacerdotes reservent. » Differt aliquantulum divisio quam de decimis profert Walafridus Strabo de Reb. eccles., c. 27: « Quatuor partes juxta canones fieri de fidelium oblationibus debent: ut una sit episcopi, altera clericorum, tertia pauperum, quarta restaurationi ecclesiarum. »
 
 
-[0340D] {#pl.99.0340d}
+[340D] {#pl.99.340d}
 V. Promovet Paulinus pensitationem decimarum producto argumento ex munificentia divina in obsequentes, et poenae comminatione in contumaces prolata verbis Domini per Malachiam, quo utitur quoque Caesarius serm. laudato. Et quidem Patres concilii Francoford. an. 794, quos inter erat ipse Paulinus, c. 25, decimas imperantes addebant: « Experimento enim didicimus in anno quo illa valida fames irrepsit, ebullire vacuas annonas a daemonibus devoratas, et voces exprobrationis auditas. » Annus is est 779, ut probat in notis ad concilium Sirmondus ex decretali precum dato hoc anno 779; ostendit autem decretale tunc fame ingenti populos laborasse.
 
 
-[0341A] {#pl.99.0341a}
+[341A] {#pl.99.341a}
 VI. Nil autem mirum si principes, quibus cordi est felicitas populi, gravioribus poenis in praevaricatores animadverterent. Capitul. Metense, cap. 4: « Qui hoc non fecerit, res ipsas perdat. » Capitul. Wormat. an. 829, c. 5: « Beneficium, unde haec nona et decima persolvi debuit, amissurum se sciat. » Nec ecclesiae cuicunque libitum erat erogare decimas vel nonas fructuum partes, sed cui de jure. Ea propter, cap. 6 seq.: « Quicunque decimam abstrahit de ecclesia, ad quam per justitiam debet dari, et eam praesumptiose vel propter munera, aut amicitiam, vel aliam quamlibet occasionem, ad alteram ecclesiam dederit, a comite vel a misso nostro distringatur, ut ejusdem decimae quantitatem cum sua lege restituat, » id est cum multa a lege constituta.
 VII. Episcopi tamen in exigendis decimis non rigore legum principum procedebant, qui mansuetudini suae vocationis studebant. Inter capitula Herardi archiepiscopi Turonensis, n. 132, sic habetur: « Nullus sacerdotum decimas cum lite et jurgio suscipiat, sed praedicatione et admonitione; » et antecedenter, nempe c. 42, « Ut qui decimas non dant, non constringantur per gladios vel sacramenta, sed ecclesiastice corrigantur. »
 
 
-[0341B] {#pl.99.0341b}
+[341B] {#pl.99.341b}
 VIII. Hinc ne, omissis Ecclesiae censuris, et saeculari potestate in partes vocata, scandali inter pusillos oriretur occasio, vel quodcunque praejudicium rebus fidei imminens putaretur, abstinere potius ab exactione, quam hujusmodi periculis rem exponere religiosiores Patres malebant. Idcirco Alcuinus Carolo suadebat, epist. 7, cum ipsi gratularetur de victoria Avarica, ut ab exigendis decimis supersederet, ne incremento fidei in animis adhuc imparatis neophytorum impedimentum aliquod crearetur; libentius obsecuturis, cum in fide adolevissent: « Vestra sanctissima pietas, aiebat, sapienti consilio praevideat, si melius sit populis in principio fidei jugum imponere decimarum . . . Scimus quia decimatio substantiae nostrae valde bona est. Sed melius est illam amittere, quam fidem perdere. Nos vero in fide catholica nati, nutriti et edocti, vix consentimus substantiam nostram pleniter decimare. Quanto magis tenera fides, et infantilis animus, et avara mens illarum largitati non consentit? Roborata fide, et confirmata consuetudine Christianitatis, tunc quasi viris perfectis fortiora danda sunt praecepta, quae olida mens religione Christiana non abhorreat. »
 
 ### NOTAE IN CAN. XIV.
 
 
-[0341C] {#pl.99.0341c}
+[341C] {#pl.99.341c}
 NOTAE IN CAN. XIV.
 a Salvis allegoriarum rerum mysticis sacramentis. Allegoriam decimarum praecipuam, quae est ex facto Abrahae, qui decimas Melchisedech dedit, Gen. XIV, 20, late prosequitur Chrysostomus orat. 13 in cap. VII Epist. ad Hebraeos, ubi et Apostolus mystice de excellentia sacerdotii Christi disserit. Caeterum Radulphus Flaviacensis, lib. XX in Levit. c. 7, sic breviter habet: « Numeri sui plenitudinem denarius continet: et sicut numerus ab uno incipitur, sic in decimo consumatur. Cum igitur Dominus et primogenita et decimas suas esse testatur, mystice nos docet ab ipso esse quod ad bonum surgimus, et ab ipso si usque in finem perseveramus. Hoc est enim quod etiam Psalmista pronuntiat dicens: Misericordia ejus praeveniet me, et misericordia tua subsequetur me omnibus diebus vitae meae. » Si tropologicam aliam intelligentiam cupis, vide Riberam in Malach. III, n. 39 et seqq.; estque locus prophetae idem, quem affert Paulinus.
 
 
-[0342A] {#pl.99.0342a}
+[342A] {#pl.99.342a}
 b De suis non de tuis donis. August. seu verius Caesarius serm. 219 de temp. supra allato: « Audi indevota mortalitas. Nosti quia Dei sunt cuncta quae percipis, et de suo non accommodas rerum omnium conditori? . . . non de tuo aliquid exigit quod refundas. » Concilium Trosleianum an. 909, c. 6, « eas (decimas) dando fideliter, nihil Deo . . . conferunt, sed sua reddunt. »
 
 
-[0342B] {#pl.99.0342b}
+[342B] {#pl.99.342b}
 94 c Quia omne quod sumus, vivimus, et habemus, etc. Sumit ex illo Pauli Act. XVII, 28: In ipso enim vivimus, movemur et sumus; quod confirmat Apostolus ex Arato in Phoenomenis: ipsius enim et genus sumus. Hinc Arnobius, lib. I adversus Gentes. « Nonne huic (Deo) omnes debemus hoc ipsum primum quod sumus, quod esse homines dicimur? . . . Nonne quod incedimus, quod spiramus et vivimus ab eo ad nos venit, vique ipsa vivendi efficit nos esse, et animali agitatione motari? »
 d Qua mente non quantum. Tritum inter ascetas dictum: Deus non respicit quantum, sed quale. Eusebius, vel quis alius sub nomine Eusebii Emesseni circumferri solitus, non uno loco, nempe hom. in fer. IV Ciner, et hom. de Confessor., laudat cujusdam Christiani sophi sententiam: « Unde, inquit, et quidam sapiens ait: Non magnopere considerandum est quid aliquis agat, sed qua intentione hoc faciat. » Cui consonum est illud Chrysostomi, hom. 3, circa finem, in cap. I Epist. I ad Corinth.: « Non enim ex exitu eorum quae recte fiunt, sed ex mente eorum qui recte faciunt, solet Deus coronas definire. » Hoc quidem pressius, sed tamen nervosius Hildebertus Cenomanensis episcopus, epist. 62: « Deus non quid, sed qualiter offeras attendit. »
 
 
-[0342C] {#pl.99.0342c}
+[342C] {#pl.99.342c}
 Et haec quidem observanda et notanda visa sunt in canones concilii Forojuliensis auctore sancto Paulino patriarcha Aquileiensi celebrati.
 
 
-[99] {#pl.99.99}
+[99] {#pl.99.99.2}
 Videtur pro est, phrasi saepius illis temporibus occurente. Forte pro impudenter. Vide notam in cap. 7 libri I contra Felicem, litt. b.

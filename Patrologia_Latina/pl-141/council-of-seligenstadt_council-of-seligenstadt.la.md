@@ -1,17 +1,17 @@
 ---
-id: pl.141.2503
-sigla: pl.141.council-of-seligenstadt
+id: pl.141.2503.la
+work: pl.141.2503
 title: "Council of Seligenstadt"
-work: "Council of Seligenstadt"
 creator: "Council of Seligenstadt"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 141"
+authority-type: father
+edition: "PL 141"
 columns: "141"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2503.xml)"
 status: current
-anchors: "sigla.reference — {#pl.141.colN}"
+anchors: "migne-column — {#pl.141.colN}"
 ---
 
 # Council of Seligenstadt
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.141.colN}"
 **Author**: Council of Seligenstadt  
 **Series**: PL 141  
 **Columns**: 141  
-
 [141] {#pl.141.141}
 Concilium Salegunstadiense
 CONCILIUM SALEGUNSTADIENSE. In causa disciplinae ecclesiasticae celebratum anno Redemptoris nostri 1022, tempore Benedicti papae et Henrici imperatoris, praesidente ARIBONE.

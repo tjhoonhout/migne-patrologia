@@ -1,25 +1,24 @@
 ---
-id: pl.221.4108
-sigla: pl.221.index-of-geography
+id: pl.221.4108.la
+work: pl.221.4108
 title: "Index of geography"
-work: "Index of geography"
 creator: "The Editors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 221"
-columns: "221–0510"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 221"
+columns: "221–510"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4108.xml)"
 status: current
-anchors: "sigla.reference — {#pl.221.colN}"
+anchors: "migne-column — {#pl.221.colN}"
 ---
 
 # Index of geography
 
 **Author**: The Editors  
 **Series**: PL 221  
-**Columns**: 221–0510  
-
+**Columns**: 221–510  
 [221] {#pl.221.221}
 Index geographiae
 CCXIV. INDEX GEOGRAPHIAE ALPHABETICE REFERENS OMNES ET SINGULAS NATIONES, REGIONES, CIVITATES, ET VARIOS LOCOS, DE QUIBUS MENTIO FIT IN PATROLOGIA.
@@ -56,7 +55,7 @@ Aeoli.--Chronic. anon., III, 664.
 Aesculani.--Tertull., I, 596, 621.
 
 
-[0484] {#pl.221.0484}
+[484] {#pl.221.484}
 Aestus.--De aestibus vel fretis, apud Rabanum Maurum, CXI, 315 .
 Aethiopes.--Chronic. anonymi III, 662, 664; Arnob, V, 1170 ; Lactant., VI, 483 ; Euseb., VIII, 72 .
 Aethiopia.--Tertull., I, 635; II, 962 ; Chronic. anonym., III, 663; Anob., V, 761 ; Honor. Augustod., CLXXII, 131 .
@@ -81,7 +80,7 @@ Albani.--Chron. anonymi, III, 664, 665; Constant., VIII, 581 .
 Alexandria.--Tertull., I, 380; II, 614, 692; Conc. Rom., V, 131; S. Felix papa, ibid., 143; Euseb., VIII, 46 , 50 , 75 ; Constant., ibid., 513, 545 ; S. Julius I, papa, ibid., 878 , 879 , 884 , 885 , 897 , 900 , 901 , 908 , 924 , 938 , 968 , 968 , 982; Osius Cordub., ibid., 1314, 1316, 1317 ; Liber. papa, ibid., 1341 , 1345 , 1353 , 1369 , 1376 , 1377 ; In Vita S. Hilarii, IX, 152 , 154 , 167 , 168 ; S. Hilar., X, 588 , 614 , 635 , 636 , 638 , 642 , 658 , 663 , 676 , 681 , 685 ; S. Adamannus, LXXXVIII, 805 ; Guillelm. Tyr., CCI, 216, 774 .
 
 
-[0485] {#pl.221.0485}
+[485] {#pl.221.485}
 Alfaeus (fluvius).--Chron. anonymi, III, 665.
 Alimales.--Chron. anonymi, III, 664.
 Allia.--Marc. Minut, III, 255 .
@@ -143,7 +142,7 @@ Aquae (civitas).--Constant., VIII, 373 ; S. Silvester papa, ibid., 848 .
 Aquae (in Dacia Ripensi).--S. Julius I, papa, VIII, 924 ; S. Hilar., X, 642 .
 
 
-[0486] {#pl.221.0486}
+[486] {#pl.221.486}
 Aquae Tibilitanae.--Monumenta vetera, VIII, 673 , 745 ; S. Optat., XI, 776 , 777 , 911.
 Aquenses regii.--Coll. Carth., XI, 1288.
 Aquensis (in Mauritania Caesareensi), Coll. Carth., XI, 1313.
@@ -183,7 +182,7 @@ Aser.--Anonym., VIII, 790 .
 Asia.--Tertull., I, 481, 704; II, 49 , 143, 153 , 366 , 610, 611, 727, 728, 1034, 1040 ; Chron. anonymi, III, 612 , 664; Arnob., V, 737 , 828 ; Lactant., VI, 787 ; Euseb., VIII, 51 , 52 , 81 ; Constant., ibid., 505 , 582 ; Eumen., ibid., 643 ; Liber papa, ibid, 1344 : S. Hilar., X, 506 , 659 ; S. Opt., XI, 966 ; Guillelm., CCI, 257 .--De Asia apud S. Isidorum., LXXXII, 496 .--De Asia apud Dudonem, decanum S. Quintini ubi agitur de divisione orbis cujus Asia est pars, CLXXII 123 .--De Asia apud Honorium Augustodunensem in libris tribus de imagine mundi, ibid., 123 .--De regionibus Asiae, ibid., 127 .--Asia minor, ibid., 127 ; Guillelm. Tyr., CCI, 225 .--Asiae pars major mari Atlantico erepta, Tertull., I, 481 ; 577 ; II, 1034.--In Asia soli ingluvies, Tertull., II, 1034.--Asiam Cyrus mersit et pressit, ibid., 727.--Asia ab Alexandro devicta, sed non retenta, ibid., 611.
 
 
-[0487] {#pl.221.0487}
+[487] {#pl.221.487}
 Asiam.--Chron. anonymi, III, 664.
 Asiatici.--Incert., VIII, 658 .
 Asopus (fluvius.)--Chron. anonym., III, 665
@@ -246,7 +245,7 @@ Barbares.--Chron. anonymi, III, 664.
 Barcilona.--S. Julius I, papa, VIII, 924 ; S. Hilar.; X, 642 .
 
 
-[0488] {#pl.221.0488}
+[488] {#pl.221.488}
 Bartanae.--Coll. Carth., XI, 1290.
 Bartinisiae.--Coll. Carth., XI, 1315 .
 Barum.--Guillelm., CCI, 229 .
@@ -308,7 +307,7 @@ Britanni.--Tertull., II, 610, 611; Chron. anonym., III, 664.--Britanni intra Oce
 Britannia.--Euseb., VIII, 13 ; Constant., VIII, 505 ; Eumen., VIII, 626 , 627 , 628 , 629 ; Incert., ibid., 672 ; S, Silvester. papa, ibid., 817 ; Osius Cordub., ibid., 1318 ; S. Hilar., ibid., 479 ; S. Optat., VI, 786 ; Arnulf., CCI, 189 .--De Britannia insula apud Cassiodorum, LXIX, 1252 ; apud Venerab. Bedam., in Historia ecclesiastica, de situ Britanniae vel Hiberniae et primis earum incolis, XCV, 23 ; apud Winfredus diaconum, in historia Longobardica, De duobus umbilicis Oceani maris qui sunt ex utraque parte Britanniae, XCV, 444 .--De Britannia et partibus ejus, Honor. Augustod., CLXXII, 130 .--Descriptio Britanniae insulae, apud Henricum archidiaconum, CXCV, 801 .--Britannia sole deficitur, sed circumfluentis maris tepore recreatur, Marc. Minucius Felix, III, 187, 288 .--Britannicae insulae, Chron. anonymi, III, 602 .--Britannicum mare conchae genus praefert, Tertull., I, 1311 .
 
 
-[0489] {#pl.221.0489}
+[489] {#pl.221.489}
 Britones.--Tertull., II, 903 ; Arnulf., CCI, 63 .
 Brittii vel Bruttii.--Constant., VIII, 93 , 127 , 134 .
 Brixa.--Anon., VIII, 785 ; S. Julius I, papa, VIII, 925 ; S. Hilar., X, 643 .
@@ -358,7 +357,7 @@ Cappadoces.--Chron. anonym., III, 661 , 665.
 Cappudocia.--Tertull., I, 702; II, 610; Chron. anonym., III, 661 ; S. Cyprian., ibid., 1152 , 1153 , 1163 ; Sixtus II, papa, V, 89; Lactant., VII, 267 ; Euseb., VIII, 51 , 52 , 81 ; Constant., ibid., 545 ; Anonym., ibid., 789 ; S. Hilar., X, 506 ; S. Optat., XI, 942; Guillelm., CCI, 225 .
 
 
-[0490] {#pl.221.0490}
+[490] {#pl.221.490}
 Capsae.--Monumenta vetera, XI, 1189 ; Coll. Carth., XI, 1289.
 Capua.--Monumenta vetera, VIII, 747 ; Anonym., ibid., 794 ; S. Sylvest., ibid., 816 ; S. Jul., papa, ibid., 924 ; Liber., papa, ibid., 1342 ; S. Hilar., X, 642 , 688 ; S. Optat., XI, 787 .
 Caralae.--Constant., VIII, 118 , 150 .
@@ -415,7 +414,7 @@ Cercenna insula.--Chron. anonym., III, 663.
 Cercyna.--Chron. anonym., III, 665.
 
 
-[0491] {#pl.221.0491}
+[491] {#pl.221.491}
 Ceresiacum.--Guillelm., CCI, 236 .
 Cesena.--Anonym., VIII, 795 .
 Chaeronea.--Arnob., V, 1053.
@@ -477,7 +476,7 @@ Corduba.--Dionys., papa, V, 134; S. Sylvest., papa, VIII, 822 ; S. Julius I, pap
 Corinthus--Tertull., I, 481; II, 49 , 366 , 1036 ; S. Victor, V, 320 ; Constant., VIII, 153 , 155 ; S. Optat., XI, 966 , 1070.
 
 
-[0492] {#pl.221.0492}
+[492] {#pl.221.492}
 Corsica.--Chron. anonym., III, 665; Winfred., XCV, 495 .
 Corsola insula.--Chron. anonym., III, 663.
 Corsuna insula.--Chron. anonym., III, 663.
@@ -541,7 +540,7 @@ Emerita.--S. Sylvest., papa, VIII, 817 ; S. Julius I, papa, VIII, 924 ; S. Hilar
 Emesa.--S. Julius I, papa, VIII, 968 .
 
 
-[0493] {#pl.221.0493}
+[493] {#pl.221.493}
 Emilia.--Chron. anonym., III, 665.
 Emona.--Anonym., VIII, 785 .
 Enerensis.--Coll. Carth., XI, 1307.
@@ -599,7 +598,7 @@ Fraxinetum castellum.--Luitprandus, CXXXVI, 789 .
 Fretum.--De aestibus vel fretis apud Rabanum Maurum, CXI, 315 .
 
 
-[0494] {#pl.221.0494}
+[494] {#pl.221.494}
 Fulginae.--Anonym., VIII, 795 .
 Fundi.--Anonym., VIII, 794 .
 Furmi.--S. Optat., XI, 776 .
@@ -645,7 +644,7 @@ Gergesei.--Chron. anonym., III, 664.
 Germani.--Tertull., I, 583; II, 611; 661 ; Chron. anonym., III, 663, 664; Eumen, VIII, 627 , 644 ; in Vita S. Hilarii, IX, 142 , 182 .
 
 
-[0495] {#pl.221.0495}
+[495] {#pl.221.495}
 Germania.--Tertull., I, 583; II, 692; Arnob., V, 1129 ; Incertus, VIII, 615 , 669 ; in Vita S. Hilarii, IX, 139 , 205 .--De Germania, apud Winfredum diaconum, XCV, 433 .--Situs Germaniae, apud Aimoinum monachum, CXXXIX, 629 .--Agitur de Germania apud Dudonem, CXLI, 619 .--De Germania superiore et de Germania inferiore, apud Honorium Augustodunensem, CLXXII, 128 .--Germania prima, S. Hilar., X, 479 .--Germania secunda, ibid.
 Germanicia.--S. Hilar., X, 676.
 Getuli.--Tertull., II, 610, 611; Arnob., V, 737.
@@ -692,7 +691,7 @@ Hetruria.--Tertull., I, 636; II; 95.-- Vide Etruria.
 Hiberi qui et Tyrreni ex Tharse.--Chron. anonym., III. 661 .
 
 
-[0496] {#pl.221.0496}
+[496] {#pl.221.496}
 Hiberia.--Chron. anonym., III, 662.
 Hibernia.--Eumen., VIII, 627 ; Arnulf., CCI, 45 .
 Hiera insula.--Tertull., I, 480, 571.
@@ -729,7 +728,7 @@ Indus, qui et Fison.--Chron. anonym., III, 665.--Pro imbribus pensat; Indus et s
 Insulae.--De insulis apud Isidorum, LXXXII, 512 .--De insulis et novo, ut dicunt, orbe, apud Honorium Augustodun., in libris tribus De imagine mundi, CLXXII, 131 .
 
 
-[0497] {#pl.221.0497}
+[497] {#pl.221.497}
 Insulae Aquilonis.--Descriptio insularum Aquilonis apud Adamum, canonicum Bremensem, CXLVI, 619.
 Insula Malleacensis.--De coenobio Malleacensis insulae Petrus, Malleacensis monachus, CXLVI, 1249 .
 Interamna--Anonym., VIII, 795 .
@@ -779,7 +778,7 @@ Laudunum.--Monument. veter., VIII, 759 .
 Legensis vel Legis Voluminis civitas.--S. Sylvest., papa, VIII, 817 ; S. Optat., XI, 787 ; Coll. Carth., XI, 1284, 1329.
 
 
-[0498] {#pl.221.0498}
+[498] {#pl.221.498}
 Lemellense castellum.--S. Optat., XI, 969 .
 Lemnos insula.--Lactant., VI, 195 .
 Lemnus.--Chron. anonym., III, 665.
@@ -836,7 +835,7 @@ Magone.--Chron. anonym., III, 665.
 Magontia.--Guillelm., CCI, 248 .
 
 
-[0499] {#pl.221.0499}
+[499] {#pl.221.499}
 Majorica.--Chron. anonym., III, 665.
 Matarita.--Coll. Carth., XI, 1309.
 Malavilla.--Guillelm., CCI, 238, 239 , 253 .
@@ -898,7 +897,7 @@ Metensis.--Coll. Carth, XI, 1289, 1328.
 Miditensis.--Coll. Carth., XI, 1317 .
 
 
-[0500] {#pl.221.0500}
+[500] {#pl.221.500}
 Migirpa.--Coll. Carth., XI, 1292 .
 Mignenia (f. Magniensia).--S. Hilar., X, 677.
 Miletum.--Tertull., II, 1039; Marcus Minucius Felix, III, 293 ; Lactant., VI, 309 ; S. Hilar., X, 678 .
@@ -956,7 +955,7 @@ Nicomedia.--Lactantius, VII, 250 , 266 , 267 , 275 ; Eusebius, VIII, 63 , 83 ; C
 Nicopolis.--Anonym., VIII, 792 , 793 .
 
 
-[0501] {#pl.221.0501}
+[501] {#pl.221.501}
 Nigrenses Majores.--Coll. Carth., XI, 1302.
 Nilus.--Tertullianus, I. 479, 571; Chron. anonym., III, 660 , 663, 665; Arnobius, V, 1029 ; Eusebius, VIII, 75 , 76 ; Constant., ibid, 517 ; Eumen., ibid., 628 ; in Vita S. Hilarii, IX, 186 , 205 .--De Nilo apud S. Isidorum in Quaestionibus ad geographiam attinentibus, LXXXIII, 1013 .--De Nilo apud S. Adamannum in libris tribus De locis sanctis, LXXXVIII, 805 .--De Nilo apud Venerab. Bedam, XC, 261 .--De Nilo apud Honorium Augustodunensem, in libris tribus De imagine mundi, CLXXII, 124 .--Describitur insula Nili apud Guillelmum Tyrensem, CCI, 768 .
 Ninive.--Tertullianus, II, 313, 962 ; in Append. ad Tertullianum, II, 1107 -1114.
@@ -990,7 +989,7 @@ Osterich.--Guillelmus, CCI, 251 .
 Ostia.--Monumenta vetera, VIII, 747 ; S. Sylvester papa, ibid., 817 ; Arnulfus, CCI, 37 .
 
 
-[0502] {#pl.221.0502}
+[502] {#pl.221.502}
 Oudenburg.--Situs Oudenburg, in App. ad Hariulfum, CLXXIV, 1451 .
 Pactolus amnis.--Eumen., VIII, 652 .
 Padus.--Incert., VIII, 662 , 664
@@ -1039,7 +1038,7 @@ Philippi.--Tertull., II, 49 , 366 , 728; Anonym., VIII, 793 ; S. Julius I, papa,
 Philippopolis.--Osius Cordub., VIII, 1315; S. Hilar., X, 678 ; Guillelm., CCI, 255 .
 
 
-[0503] {#pl.221.0503}
+[503] {#pl.221.503}
 Phlegeton.--Honor. Augustodunens., in libris tribus De imagine mundi, CLXXII, 133 .
 Phrygia.--Tertull., I, 425; II, 155, 610; Chron. anonymi, III, 663; S. Cyprian., III, 1161 ; Arnob., V, 1088 ; Lactant., VI, 1022 , 1024 ; Euseb., VIII, 51 , 52 ; in Vita S. Hilarii, 137, 143 , 146 , 151 , 184 , 189 ; S. Hilar., X, 507 , 659 ; S. Optat., XI, 942.
 Picenum.--De Piceno, apud Winfredum diaconum, in Historia Longobardica, XCV, 494 .
@@ -1096,7 +1095,7 @@ Rhinocoruri, Rhinocorura.--Chron. anonym., III, 660 , 662, 664.
 Rhodanus.--Tortull., I, 583; Chron. anonym., III, 666; Anonym., 535 , 643 , 644 , 796 ; in Vita S. Hilarii, IX, 205 ; Arnulf., CCI, 96 .
 
 
-[0504] {#pl.221.0504}
+[504] {#pl.221.504}
 Rhodopea.--Anonym., VIII, 793 .
 Rhodos insula.--Tertull., I, 480, 571.
 Rhodus insula.--Chron. anonym., III, 662, 664, 665; Lactant., VI, 238 , 1030 .
@@ -1134,7 +1133,7 @@ Sardica.--Monum. vetera, VIII, 751 ; S. Julius I, papa, ibid., 920 , 924 , Liber
 Sardinia.--Tertull., II, 733 ; Chron., anonym., III; Constant., VIII, 233 ; S. Sylvest. papa, ibid., 817 , 922 , 924 ; S. Hilar., X, 562 ; S. Optat., XI, 786.--De Sardinia apud Winfredum diaconum in Historia Longobardica XCV, 495 ; apud Honorium Augustodun., CLXXII, 132 .
 
 
-[0505] {#pl.221.0505}
+[505] {#pl.221.505}
 Sarmatia.--Chron. anonym., VII, 662 .
 Satafensis.--Collat. Carthag., XI, 1296, 1327 .
 Saturnia civitas.--Tertull., I, 330.
@@ -1189,7 +1188,7 @@ Sion.--De monte Sion, apud S. Adamannum in libris tribus De Locis Sanctis, LXXXV
 Sirmium.--Constant., VIII, 94 , 99 , 123 , 131 , 153 , 156 , 160 , 162 , 181 , 182 , 194 , 204 , 206 , 207 , 214 , 216 , 218 , 220 , 226 , 229 , 233 , 235 , 236 , 240 , 254 , 283 , 302 , 306 , 310 , 327 , 337 ; Anonym., ibid., 786 ; Liber., papa, ibid., 1367 ; in Vita S. Hilar., IX, 146 , 147 ; S. Hilar., X, 482 , 486 , 534 , 599 , 600 , 645 650 , 690 .
 
 
-[0506] {#pl.221.0506}
+[506] {#pl.221.506}
 Sitifa.--Coll. Carth., XI, 1318 .
 Smyrna.--Chron. anonym., III, 665; Liber., papa, VIII, 1374 , 1377 , 1380 .
 Sodoma.--Tertull., I, 482; II, 169, 339, 418 , 435, 602 , 620, 962 , 1034; In appendice ad Tertull., II, 1101 , 1106, 1108; Novat., III, 921, 936 ; S. Hilar., X, 372 , 466 , 483 ; X, 517 ; S. Optat., XI, 1024.
@@ -1249,7 +1248,7 @@ Taprara, Taparura.--Coll. Carth., XI, 1314.
 Tarentum.--Tertull., II, 1029 , 1039; Guillelm., CCI, 262 .
 
 
-[0507] {#pl.221.0507}
+[507] {#pl.221.507}
 Tarracona.--S. Silv., papa, VIII, 817 ; S. Optat., XI, 787 .
 Tarsus.--Append. ad Tertull., II, 1095 ; Lactant, VII, 271 ; Liber., papa, VIII, 1374 ; in Vita S. Hilarii, IX, 154 .
 Tasfalte, Thasbalte, Thaswalte, Tabalta.--Coll. Carthag., XI, 1294.
@@ -1309,7 +1308,7 @@ Tigisita.--Monum. veter., VIII, 674, 676, 742 , 744 , 784 ; S. Optat., XI, 913, 
 Tignica.--Coll. Carth., XI, 1301.
 
 
-[0508] {#pl.221.0508}
+[508] {#pl.221.508}
 Tigris.--Chron. anonym., III, 665; S. Optat., XI, 990 .--Tigris dividit Mediam et Babyloniam, Chron. anonym., III, 660 , 662.--De Tigride, apud Honorium Augustodunensem, CLXXII, 124 .
 Tiguala.--Monum. veter., XI, 1189 ; Coll. Carth., VIII, 1286 , 1328 .
 Tijucensis.--Coll. Carth, XI, 1292 .
@@ -1375,7 +1374,7 @@ Tyrrenum mare.--Tertull., II, 1034.
 Tyrus.--Tertull., I, 387; II, 822 ; S. Cyprianus, III, 1153 ; Arnob., V, 760 ; Lactant., VI, 341 ; Anonym., VIII, 789 , 790 ; Osius Cordub., ibid., 1313 ; Liber., papa, ibid., 1361 ; S. Hilar., IX, 1004 ; X, 664 , 676 ; S. Optat., XI, 1001, 1002; Guillelm., CCI, 209 .--De Tyro apud S. Adaman., in libris tribus De locis sanctis. LXXXVIII. 805 .--Describitur Tyri antiquitas et nobilitas simul, apud Guillelmum Tyrensem, CCI, 547 .
 
 
-[0509] {#pl.221.0509}
+[509] {#pl.221.509}
 Tysedis.--S. Optat., XI, 973.
 Ucimajor.--Coll. Carth., XI, 1309.
 Ucula.--Coll. Carth., XI, 1295.
@@ -1419,7 +1418,7 @@ Venusium.--Monum. veter., VIII, 193.
 Vera in Africa.--S. Optat., XI, 787 .
 
 
-[0510] {#pl.221.0510}
+[510] {#pl.221.510}
 Vercellae.--Liber. papa, VIII, 1343 , 1377 ; In Vita S. Hilarii, IX, 152 , 167 , 171 , 188 ; S. Hilar., X, 562 .
 Verensium civitas.--S. Silvest., papa, VIII, 817 .
 Vergamo.--Anonym., VIII, 785 .

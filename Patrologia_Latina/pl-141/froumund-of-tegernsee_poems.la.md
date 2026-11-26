@@ -1,17 +1,17 @@
 ---
-id: pl.141.4928
-sigla: pl.141.poems
+id: pl.141.4928.la
+work: pl.141.4928
 title: "Poems"
-work: "Poems"
 creator: "Froumund of Tegernsee"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 141"
+authority-type: father
+edition: "PL 141"
 columns: "141"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4928.xml)"
 status: current
-anchors: "sigla.reference — {#pl.141.colN}"
+anchors: "migne-column — {#pl.141.colN}"
 ---
 
 # Poems
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.141.colN}"
 **Author**: Froumund of Tegernsee  
 **Series**: PL 141  
 **Columns**: 141  
-
 [141] {#pl.141.141}
 Poematica
 FROUMUNDI POEMATICA.(R. P. PEZIUS, ubi supra. )
@@ -212,5 +211,5 @@ Nomen ut herbarum tenet haec urbs proficuarum, Qualibus imbuti reparant sua memb
 ( Caetera deesse videntur. )
 
 
-[141] {#pl.141.141}
+[141] {#pl.141.141.2}
 Vide Mabil., tom. IV Analectorum, pag. 357. &rbAtigr;ιμα, sanguinem. Continetur eo codice, quem sub nomine Froumundi hactenus citavi. Exstant in eod. cod. Ex cod. Froumundi, etsi ob manus, quae tamen perantiqua est, diversitatem, non omnino certum sit, cui hoc poema tribuendum.

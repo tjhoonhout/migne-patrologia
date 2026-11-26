@@ -1,17 +1,17 @@
 ---
-id: pl.139.1416
-sigla: pl.139.the-council-of-saint-basle
+id: pl.139.1416.la
+work: pl.139.1416
 title: "The Council of Saint-Basle"
-work: "The Council of Saint-Basle"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 139"
+authority-type: father
+edition: "PL 139"
 columns: "139"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1416.xml)"
 status: current
-anchors: "sigla.reference — {#pl.139.colN}"
+anchors: "migne-column — {#pl.139.colN}"
 ---
 
 # The Council of Saint-Basle
@@ -19,23 +19,22 @@ anchors: "sigla.reference — {#pl.139.colN}"
 **Author**: Uncertain author  
 **Series**: PL 139  
 **Columns**: 139  
-
 [139] {#pl.139.139}
 Le concile de Saint-Basle
 LE CONCILE DE SAINT-BASLE
 La ville de Laon, dans laquelle Arnoul s' était réfugié avec Charles de Lorraine, fut livrée à Hugues Capet par l' évêque Adalhéron-Ascelin. Charles et Arnoul furent envoyés prisonniers à Orléans. Le roi convoqua un concile pour faire juger l' archevêque. Cette assemblée se tint, au mois de juin 991, dans l' abbaye de Saint-Basle 1 , près de Reims 2 . Il s' y trouva deux archevéques: Séguin de Sens et Dacbert de Bourges, et onze éveques: Gui de Soissons, Adalhéron de Laon, Hervée de Beauvais, Gotesman d' Amiens,, Ratbode de Noyon, Odon de Senlis, Gauthier d' Autun, Brunon de Langres, Milon de Mâcon, Arnoul d' Orléans, Herbert d' Auxerre, et un grand nombre d' abbés. Arnoul, tiré de sa prison, fut amené pour être jugé par le concile.
 
 
-[0189] {#pl.139.0189}
+[189] {#pl.139.189}
 La présidence fut déférée à l' archevêque de Sens, le plus ancien des métropolitains; Arnoul d' Orléans fut désigné comme promoteur. Après quelques préliminaires, le promoteur exposa la cause. Le président déclara que, selon les canons 3 , il ne procéderait au jugement qu' autant qu' on promettrait de faire grâce de la vie à l' accusé, s' il etait convaincu; alors commenç le procès. On produisit contre Arnoul le serment de fidélité qu' il avait souscrit; le témoignage du prêtre Adalger, qui assurait n' avoir ouvert les portes de Reims que par les ordres de l' archevêque; la sentence d' excommunication qu' il avait portée contre les auteurs du pillage, et qui n' était plus, d' après sa conduite, qu' un stratagème pour cacher sa trahison. Les défenseurs: Jean, écolâtre d' Auxerre; Roaul he, abbé de Senones, et Abbon, abbé de Fleury, firent valoir en faveur d' Arnoul: 1o qu' il ne pouvait répondre, ni par conséquent ètre jugé avant d' être rétabli; 2o qu' il fallait faire les sommations canoniques; 3o que la cause devait être notifiée au Saint-Siége; 4o que les accusateurs et l' accusé devaient paraître devant un concile plus nombreux. A ces moyens de défense on répondit: que les accusateurs étaient de caractère à n' etre pas récusés: qu' Arnoul avait été cité plusieurs fois, et qu' il avait toujours refusé de comparaître: qu' il pouvait être jugé sans être ratabli, on en avait usé ainsi à l' égard d' Ebbon de Reims et d' Hildeman de Beauvais: qu' enfin le pape avait été consulté, et on produisait comme preuves les lettres du roi et des evèques. Le promoteur chercha à établir la compétence du concile dans une déclamation fort peu mesurée contre la cour de Rome 4 .
 Ensuite Arnoul fut introduit, et prit place au rang des éveques. Le promoteur lui reprocha son infidélité au roi; l' archevêque essaya de nier et de taxer d' imposture les témoins qui déposaient contre lui. Sur la proposition de quelques abbés, il se retira dans un lieu séparé, pour conférer avec quelques prélats qu' il choisit pour conseils: c' étaient l' archevêque de Sens, et les évèques d' Orléans, de Langres et d' Amiens. Là, à genoux devant eux, il s' avoua coupable: aveu qui fut réitéré en présence des éveques et des abbés. Telle fut la première session.
 Le lendemain on se réunit de nouveau; les esprits étaient mieux disposés en faveur d' Arnoul: sa naissance, sa jeunesse, intéressaient les uns; les autres voyaient en sa personne tout le corps épiscopal compromis; tout annonçait une sentence favorable. Mais les deux rois, Hugues et Robert, se rendirent au concile, et se firent rendre compte de ce qui avait été fait. Arnoul, qu' on fit paraître devant eux, intimidé par leur présence, ne répondit qu' avec embarras aux questions qui lui étaient adressées, et finit par confirmer ses aveux de la veille. « Prosternez-vous donc, lui dit l' évèque d' Orléans, prosternez-vous devant vos maîtres, que vous avez offensés. » Arnoul se prosterna les bras étendus en croix, et demanda la vie avec des gémissements qui tirèrent des larmes des yeux de tous les assistants. L' archevèque de Bourges se jeta aux pieds du roi et demanda grâce. Hugues se laissa fléchir, sous la réserve que l' accusé resterait sous sa garde. Alors les éveques procédérent à la déposition: on le depouilla des insignes de sa dignité, et on lui fit souscrire un acte d' abdication copié sur celui d' Ebbon 5 ; et après qu' il l' ent signé, on lui répéta ce qui avait été dit également à Ebbon: Secundum professionem tuam et subscriptionem, cessa ab officio 6 .
 Adalger voulut implorer la clémence royale, et rejeter sur son archevêque la faute dont il avait été l' instrument et le moteur: les évêques lui reprochèrent avec indignation d' avoir perdu Arnoul par ses conseils. On ne lui laissa que le choix de la déposition ou de l' excommunication perpétuelle. Il choisit la déposition, et il fut réduit à la communion laïque. Enfin le concile prononça de nouveau l' excommunication contre les auteurs du pillage, qui n' avaient pas encore donné satisfaction 7 .
 
 
-[0191] {#pl.139.0191}
+[191] {#pl.139.191}
 Arnoul déposé, il fallait élire un autre archevêque. Hugues Capet fit tomber le choix sur Gerbert, qui avait été le précepteur de son fils. Il fut dressé acte de l' élection du nouveau prélat, qui fit aussitôt sa profession de foi.
 
 
-[139] {#pl.139.139}
+[139] {#pl.139.139.2}
 L' abbaye de Saint-Basle, à Verzy, près de Reims, fut detruite après la suppression des ordres religieux en France. Nous avions eu la pensée de rapporter textuellement les actes de ce concile, rédigés par Gerbert. Mais plus on lit ces actes, plus ils paraissent suspects. D' abord l' écrivain est celui qui a pris la place du prélat déposé, et qui est intéressé à présenter les décisions du concile sous un jour favorable: et cet écrivain avoue dans sa préface qu' il a fait des additions, des suppressions dans les actes originaux; qu' il a commenté, paraphrasé les discours, etc. . .; ce qui ne prévient pas en faveur de sa fidélité. Ensuite les seules éditions que nous ayons de cette oeuvre de Gerbert ont été données par des héretiques: les continuateurs de Magdebourg et les héritiers d' A. Wechel; et ces éditeurs ne sont pas à l' abri du soupcon d' interpolation. Nous nous contentous alors d' une simple analyse. Concil. de Tolède, de l' an 633, can. 31. Ce discours seul trahit l' infidélité de la relation. Quelques auteurs ont voulu voir dans cette diatribe les maximes de l' Eglise gallicane; celle-ci repousse avec force une telle imputation: jamais catholique n' a pu prononcer ce qu' on met ici dans la bouche d' un évêque; et Gerbert lui-même, quelque intéressé qu' il pût ètre à exagerer les torts de la cour de Rome, n' pas pu écrire les maximes hérétiques dont ce discours est rempli. Sans donte l' Eglise entière a gémi sur les scandales donnés par certains pontifes, mais il n' est venu dans la pensée d' aucun catholique de dire qu' un pape vicieux perd son autorité, et n' a plus les prérogatives de S. Pierre. Cette doctrine sent trop bien Wiclef et ses pareils pour ne pas laisser deviner la source d' ou elle émane. Nous ne citons pas cette pièce qui est la reproduction de l' acte de démission d' Ebbon. Il est vrai qu' Arnoul avait manqué à la fidélité qu' il avait promise à Hugues Capet, pour embrasser le parti de la légitimité; mais une telle faute etait bien excusable dans un prélat qui était lui-mème de la famille déchue. On ne peut donc attribuer la rigueur de la sentence qu' à l' influence du roi; et l' assemblée de Saint-Basle doit ètre regardée comme une faction politique plutôt que comme un véritable concile. Nous croyons devoir rapprocher de la narration de Gerbert, que nous avons anaysée, le récit du continuateur d' Aimoin touchant le meme concile: « In illis diebus in Remensium civitate erat archiepiscopus, vir bonus et modestus, frater (filius) Lotharii regis ex concubina, nomine Arnulfus. Hugo autem rex invidebat ei, volens exterminare progeniem Lotharii regis. Congregansque in urbe Remensi synodum, in eum locum idem Hugo rex invitavit archiepiscopum Senonicae urbis, nomine Seguinum, cum suffraganeis suis. In quo concilio fecit degradari dominum Arnulfum archiepiscopum Remorum dolo nepotis sui (patrui), quem tenebat in carcere, dicens non debere esse episcopum natum ex concubina. In loco autem ejus consecrari fecit dominum Gerbertum monachum philosophum: qui Gerbertus magister fuit Roberti regis, filii istius Hugonis; et domini Leutherici archiepiscopi successoris venerabilis Seguini: Arnulfum autem mancipari custodiae in Aureliana civitate. Venerabilis autem Seguinus archiepiscopus non consensit in degradationem Arnulfi, neque in ordinationem Gerberti: jussio autem regis urgebat. Alii vero episcopi, licet inviti, tamen propter timorem regis degradaverunt Arnulfum, et ordinaverunt Gerbertum. Seguinus autem, plus timens Deum quam terrenum regem, noluit consentire nequitiae regis: sed magis quantum potuit redarguit ipsum regem; propter quam causam ira regis contra eum efferbuit. Cum magno itaque dedecore expelli jussit Arnulfum de ecclesia B. Mariae virginis Remensis, et sic alligatum retrudi in carcerem. »

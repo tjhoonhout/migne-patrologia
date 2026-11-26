@@ -1,17 +1,17 @@
 ---
-id: pl.179.6646
-sigla: pl.179.notice-on-pope-lucius-ii
+id: pl.179.6646.la
+work: pl.179.6646
 title: "Notice on Pope Lucius II"
-work: "Notice on Pope Lucius II"
 creator: "Giovanni Domenico Mansi"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 179"
+authority-type: father
+edition: "PL 179"
 columns: "179"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6646.xml)"
 status: current
-anchors: "sigla.reference — {#pl.179.colN}"
+anchors: "migne-column — {#pl.179.colN}"
 ---
 
 # Notice on Pope Lucius II
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.179.colN}"
 **Author**: Giovanni Domenico Mansi  
 **Series**: PL 179  
 **Columns**: 179  
-
 [179] {#pl.179.179}
 Notitia
 NOTITIA(MANSI, Concil. t. XXI, col. 607)

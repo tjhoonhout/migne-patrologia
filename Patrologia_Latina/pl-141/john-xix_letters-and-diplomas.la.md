@@ -1,17 +1,17 @@
 ---
-id: pl.141.6188
-sigla: pl.141.letters-and-diplomas
+id: pl.141.6188.la
+work: pl.141.6188
 title: "Letters and diplomas"
-work: "Letters and diplomas"
 creator: "John XIX"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 141"
+authority-type: father
+edition: "PL 141"
 columns: "141"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6188.xml)"
 status: current
-anchors: "sigla.reference — {#pl.141.colN}"
+anchors: "migne-column — {#pl.141.colN}"
 ---
 
 # Letters and diplomas
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.141.colN}"
 **Author**: John XIX  
 **Series**: PL 141  
 **Columns**: 141  
-
 [141] {#pl.141.141}
 Epistolae et diplomata
 JOANNIS XIX PAPAE EPISTOLAE ET DIPLOMATA.
@@ -398,5 +397,5 @@ JOANNES episcopus, servus servorum Dei, omnibus bonum facientibus in Ecclesia Ma
 Supradictam Magalonensem ecclesiam, peccatis exigentibus, ad nihilum redactam audivimus, unde valde dolemus, quia Ecclesiarum desolatio Christianorum detrimentum esse dignoscitur. Ob hoc quidem tam Ecclesiae supradictae quam et omnibus circumcirca degentibus suggerere volumus Christianis ut in restauratione hujus ecclesiae laborent: peccatorum namque suorum veniam et indulgentiam promereri a justo judice apostolica auctoritate spondemus, quicunque de propria haereditate vel de propriis bonis offerendo, aut de beneficiis reddendo, ecclesiam supradictam relevare nisus fuerit. Nam unam et similem mercedem accipiet qui propria offeret, et qui beneficia ecclesiastica reddet in commune, et benedictione pariter et absolutione apostolica fruetur. Quod si aliquis episcopus, vel cujusque dignitatis honore, quod ibidem ablatum fuerit, pravo ingenio alienare, usurpare vel vendere voluerit, maledictione anathematis percellatur, habeaturque extraneus a Christianorum consortio et regno Dei. Hoc vero decretum firmari ab omnibus volumus episcopis, quos Arnaldus invitaverit, sicut nos fecisse inferius cognoscent +. Bene valete. Aldericus Dei gratia Vercellencis episcopus. Reynaldus Dei gratia Papiensis episcopus. Petrus, quem dicunt episcopum sanctae Ruffinae, subscribens firmavit. Ismundus archiepiscopus Ebredunensis firmavit. Oldericus episcopus Aurelianensis Ecclesiae +. Raymundus episcopus de Rende. Deodatus episcopus Lunensis firmavit. Alcuius Astensis firmavit. Vaudinus Taurinensis firmavit. Bernardus Aggenensis firmavit. Deodatus episcopus Tholonensis firmavit. Petrus episcopus Massiliensis firmavit.
 
 
-[141] {#pl.141.141}
+[141] {#pl.141.141.2}
 Hic loco indictionis decimae reponenda est indictio XI. Ughellus enim tom. I, recitat aliud privilegium Silvae Candidae episcopo datum, scriptum per manum Georgii notarii regionarii atque scriptoris S. R. E. in mense Decembri, ind. X, post suscriptionem vero praesulum XX in eo nominatorum: Datum XII Kal. Januarii per manus Benedicti episcopi Portuensis, et vice Peregrini, etc., anno pontificatus D. N. Joannis summi pontif. et universalis XIX papae in sacratissima sede B. Petri apostoli tertio, mense Decembri, ind. X, anno scilicet Christi 1026. Cum itaque eo Christi anno die 17 mens. Decemb. tertium sedis annum attigisset, in praecedenti subscriptione loco indict. X, reponenda indictio XI, alioquin an. 1026, mense Septemb. annum IV pontificatus, et mense Decemb. ejusdem anni an. III, numeraret. Pagius in Annal. Baron. tom. IV, p. 123. Quod ait Hugo Flaviniacensis, Odilonem a Gregorio VI nominatum esse Lugdunensem archiepiscopum, satis hac Joannis epistola refellitur. Deinde certum est honorem hunc oblatum Odiloni post Burchardum archiepiscopum, qui anno 1033 obiit. Quo tempore adhuc sedebat Joannes. Rem narrant Glaber libro V, cap. 4, et Hugo in Chronico. Uterque missum Odiloni a pontifice maximo pallium et annulum testatur, virumque sanctum honorem renuisse; pallium autem et annulum accepisse, ut futuro archiepiscopo reservaret. Addit Hugo ea Cluniaci ad aetatem suam servata esse. Quantum ex gestis pontificum Antissiodorensium intelligere possumus, idcirco absolvi se Hugo hic noster a pont. max. voluit, quia cum et episcopus Antissiodorensis esset, et comes Cabilonensis, bella susceperat confeceratque, ex quo episcopus ordinatus fuerat.

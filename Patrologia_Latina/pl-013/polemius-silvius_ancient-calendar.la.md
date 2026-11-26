@@ -1,25 +1,24 @@
 ---
-id: pl.013.7708
-sigla: pl.13.ancient-calendar
+id: pl.013.7708.la
+work: pl.013.7708
 title: "Ancient Calendar"
-work: "Ancient Calendar"
 creator: "Polemius Silvius"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 13"
-columns: "13–0688"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 13"
+columns: "13–688"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7708.xml)"
 status: current
-anchors: "sigla.reference — {#pl.13.colN}"
+anchors: "migne-column — {#pl.13.colN}"
 ---
 
 # Ancient Calendar
 
 **Author**: Polemius Silvius  
 **Series**: PL 13  
-**Columns**: 13–0688  
-
+**Columns**: 13–688  
 [13] {#pl.13.13}
 Kalendarium antiquum
 KALENDARIUM ANTIQUUM POLEMEI SILVII ANNO CCCCIIL CONSCRIPTUM.
@@ -35,7 +34,7 @@ Dictus a numero: dies XXVIII. Dictus a fibro verbo, quod purgamentum veteres nom
 ### MARTIUS.
 
 
-[0678] {#pl.13.0678}
+[678] {#pl.13.678}
 MARTIUS.
 Dies XXXI. Vocatur apud Hebraeos, Nisan; apud Aegyptios, Famenod; apud Athenienses, Antestion; apud Graecos, Distros. Kalendae. Aliquando grando. VI. Non. Septentrionales venti. V. IV. Interdum hyemat. III. II. Aquilo. Non. VIII. Idus. VII. VI. V. Natale Favonii. IV. Septentrionales venti. III. II. Flatus Aquilonis. Idus. XVII. Kal. Apr. Hyemat. XVI. Circenses. Favonius aut Chorus. XV. XIV. Quinquadria. XIII. Pelusia. XII. Septentrionales venti. XI. Dies pluvius, interdum ningit. X. IX. Natalis calices. VIII. Aequinoctium, principium veris. Cruci. Missio gentilium. Christus passus hoc die. VII. Interdum tempestas. VI. Lavationem veteres nominabant. Resurrectio. V. IV. III. II. Natalis Constantini. Circenses.
 
@@ -46,7 +45,7 @@ Dies XXX. Vocatur apud Hebraeos, Jar; apud Aegyptios, Farmotin; apud Athenienses
 ### MAIUS.
 
 
-[0680] {#pl.13.0680}
+[680] {#pl.13.680}
 MAIUS.
 Dictus a numero: Dies XXXI. Vocatur apud Hebraeos, Sivan; apud Aegyptios, Pachon; apud Graecos, Artemisios. Kalend. VI. Non. Septentrionales venti. V. Tempestatem significat. IV. Ludi. III. Pluvia. II. Ludi. Non. Ludi. Favonius. VIII. Idus. Ludi. Interdum pluvia. VII. VI. Natales Claudii. Interdum tempestas. V. IV. III. Ludi. Tempestatem significat. II. Ludi, et dies humidus. . . . . . . . . . . . . . . . . XVII. Kal. Junias. Dies, ut supra. XVI. Pluvia. XV. XIV. XIII. XII. Interdum pluvia. XI. Tempestatem significat. X. Ut supra. IX. VIII. Ven VII. VI. V. IV. Ludi. Interdum pluvia. III. II.
 
@@ -57,7 +56,7 @@ Dictus a junioribus. Dies XXX. Vocatur apud Hebraeos, Amir; apud Aegyptios, Pasi
 ### JULIUS.
 
 
-[0682] {#pl.13.0682}
+[682] {#pl.13.682}
 JULIUS.
 Dictus a Julio Caesare, cum Quintilis antea diceretur. Dies XXXI. Vocatur apud Hebraeos, Jur; apud Aegyptios, Episi; apud Athenienses, Sciroforion; apud Graecos, Panemos. Kal. VI. Non. Natalis genuinus Domini Valentiniani. V. Favonius. IV. III. II. Ludi. Non. Ancillarum feriae quarum celebritas instituta est ideo, quia capta Urbe a Gallis cum fi . . . prius victi, tradi sibi Romanorum procerum conjuges postularent, consilium Philotedis ancillae famulae dominarum vestibus adornatae, datae illis fuissent, his nuntiantibus praedictus somno sopitus Volyrius posse superari. Facta victoria sic. VIII. Idus. Natalis Julii Caesaris. VII. Tempestatem significat. VI. Ludi. V. Ludi. Aetesiae venti flare incipiunt. IV. Ludi. III. II. Idus. XVIII. Kal. August. XVII. . . . . . . . . . . . . . . . . XV. XIV. XIII. XII. XI. X. IX. Favonius et Auster, tempestatem significat. VIII. Nat. Constantini. VII. VI. Dies canicularis. V. IV. Initium tempestatum. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
@@ -68,7 +67,7 @@ Prius Sextilis; dictus ab Octaviano Augusto. Dies XXXI. Vocatur apud Hebraeos, D
 ### SEPTEMBER.
 
 
-[0684] {#pl.13.0684}
+[684] {#pl.13.684}
 SEPTEMBER.
 Dictus a numero. Dies XXX. Vocatur apud Hebraeos, Thisri; apud Aegyptios, Thovis; apud Athenienses, Metadigmon; apud Graecos, Gorpitos. Kalend. IV. Non. Favonius aut Chorus. III. Ludi. II. Non. VIII Idus. VII. Tempestas. VI. V. IV. III. Favonius et Africus. II. Interdum tempestas. Idus. Hoc die Romae in aede Minervali per magistratum annis singulis ex aere clypei figebantur. XVIII. Kal. Octob. XVII. Favonius interdum sive Vulturnus. XVI. XV. XIV. Favonius et Chorus. XIII. XII. Ludi. XI. Favonius et Chorus cum pluvia. X. Tempestatem significat. IX. VIII. Aequinoctium. VII. VI. Initium autumni. V. Favonius interdum. IV. Tempestatem significat. III. Ludi. II.
 
@@ -79,7 +78,7 @@ Dictus a numero. Dies XXXI. Vocatur apud Hebraeos. Maresuari; apud Aegyptios, Fa
 ### NOVEMBER.
 
 
-[0686] {#pl.13.0686}
+[686] {#pl.13.686}
 NOVEMBER.
 Dictus a numero. Dies XXX. Vocatur apud Hebraeos, Cislau; apud Aegyptios, Atur; apud Athenienses, Denespion; apud Graecos, Dios. Kalend. IV. Non. Hiemat. cum pluvia. III. II. Non. VIII. Id. Nat. Juliani. VII. Hiemat. VI. Nat. Nervae. Tempestas. V. Ut supra. IV. Interdum rorat. III. II. Idus. XVIII. Kal. Decembr. XVII. XVI. Aquilo. XV. Natale Vespasiani . . . locum pluvia. XIV. Tempestas. XIII. Aquilo frigidus. XII. XI. Hiemat. X. Tempestas. IX. VIII. Bruma. VII. VI. V. Ludi. IV. III. Ut supra. II. Auster cum pluvia.
 
@@ -88,5 +87,5 @@ DECEMBER.
 Dictus a numero. Dies XXXI. Vocatur apud Hebraeos, Tebet; apud Aegyptios, Ciac; apud Athenienses, Memacterion; apud Graecos, Apelleos. Kalend. IV. Non. III. II. Non. VIII. Id. Tempestas. VII. Interdum Auster et rorat. VI. V. IV. III. Interdum pluvia. II. Septem montium. Idus. Hiemat. XIX. Kal. Januarias. XVIII. Natalis Veri. Tempestas. XVII. XVI. Feriae servorum. XV. Aquarius. XIV. XIII. XII. XI. X. Tempestas. IX. VIII. Natalis Domini corporalis. Solstitium et initium hiberni. VII. Nat. S. Stephani mart. VI. V. Natalis Titi. Tempestas. IV. III. II. Ut supra.
 
 
-[0688] {#pl.13.0688}
+[688] {#pl.13.688}
 Habes hic, Lector, Kalendaria duo antiqua cum suis vitiis, prout in codicibus mss. legebantur. Nihil putavi in illa annotandum. Tute id praestato per te, ubi usus fuerit. Bucherius in margine editionis suae notas pauculas adjecit, quem qui volet, consulere potest.

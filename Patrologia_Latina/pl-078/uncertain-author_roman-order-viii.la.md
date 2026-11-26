@@ -1,17 +1,17 @@
 ---
-id: pl.078.1704
-sigla: pl.78.roman-order-viii
+id: pl.078.1704.la
+work: pl.078.1704
 title: "Roman Order VIII"
-work: "Roman Order VIII"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 78"
+authority-type: father
+edition: "PL 78"
 columns: "78"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1704.xml)"
 status: current
-anchors: "sigla.reference — {#pl.78.colN}"
+anchors: "migne-column — {#pl.78.colN}"
 ---
 
 # Roman Order VIII
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.78.colN}"
 **Author**: Uncertain author  
 **Series**: PL 78  
 **Columns**: 78  
-
 [78] {#pl.78.78}
 Ordo Romanus VIII
 ORDO ROMANUS VIII,
@@ -27,7 +26,7 @@ ORDO ROMANUS VIII,
 I. Quomodo in sancta Romana Ecclesia acolythi ordinentur.
 
 
-[0999C] {#pl.78.0999c}
+[999C] {#pl.78.999c}
 1. Dum Missa celebrata fuerit, induunt clericum illum planetam et orarium. Dumque venerit episcopus, aut ipse domnus apostolicus ad communicandum, faciunt eum venire ad se, et porrigit in ulnas ejus 1 sacculum super planetam; et prosternit se in terram cum ipso saeculo, et dat ei Orationem sic: Intercedente beata et gloriosa semperque virgine Maria, et beato apostolo Petro, salvet et custodiat et protegat te Dominus. Amen.
 
 
@@ -60,5 +59,5 @@ II. Item quomodo episcopus ordinatur.
 9. Dum vero venerit ad communicandum, domnus apostolicus porrigit ei formatam atque sacratam oblationem; et eam suscipiens episcopus ipse ex ea communicat super altare, et sibi caeterum ex ea reservat ad communicandum usque ad dies 7 quadraginta, et postmodum ex praecepto domini apostolici communicat omnem populum.
 
 
-[78] {#pl.78.78}
+[78] {#pl.78.78.2}
 Ejusmodi sacculus erat ad recipiendam et deferendam Eucharistiam, quod officium olim fuisse acolythorum vidimus in superioribus. Quatuor haec capitula explicantur infra num. 5, continentque quatuor genera vitii carnalis. Confer editum Ordinem Romanum, a pag. 97, et vulgatum Alcuinum, apud quem eadem fere leguntur, pag. 73, itidemque apud Morinum, pag. 325. Ejusmodi decreti formulam habes in libro Diurno pontificum Romanorum. Haec leguntur in edito Ordine Romano, pag. 104, sed multo prolixiora. Forte legendum surgent, et tunc benedicet, ut notavimus in commentarii praevii cap. 15. Idem ritus legitur tum in vulgato Ordine Romano, pag. 102, tum in Fulberti secunda epistola ad Einardum, tum apud Morinum, pag. 324, et 326.

@@ -1,17 +1,17 @@
 ---
-id: pl.117.6520
-sigla: pl.117.epistle
+id: pl.117.6520.la
+work: pl.117.6520
 title: "Epistle"
-work: "Epistle"
 creator: "Ottmar Luscinius"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 117"
+authority-type: father
+edition: "PL 117"
 columns: "117"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6520.xml)"
 status: current
-anchors: "sigla.reference — {#pl.117.colN}"
+anchors: "migne-column — {#pl.117.colN}"
 ---
 
 # Epistle
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.117.colN}"
 **Author**: Ottmar Luscinius  
 **Series**: PL 117  
 **Columns**: 117  
-
 [117] {#pl.117.117}
 Epistola
 OTTOMARUS LUSCINIUS JURIS PONTIFICII DOCTOR SIXTO HERMANNI, parocho Divi Thomae Argentinensis, S. D.

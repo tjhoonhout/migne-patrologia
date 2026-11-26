@@ -1,17 +1,17 @@
 ---
-id: pl.017.4251
-sigla: pl.17.order-of-things
+id: pl.017.4251.la
+work: pl.017.4251
 title: "Order of things"
-work: "Order of things"
 creator: "The Editors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 17"
+authority-type: father
+edition: "PL 17"
 columns: "17–1256"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4251.xml)"
 status: current
-anchors: "sigla.reference — {#pl.17.colN}"
+anchors: "migne-column — {#pl.17.colN}"
 ---
 
 # Order of things
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.17.colN}"
 **Author**: The Editors  
 **Series**: PL 17  
 **Columns**: 17–1256  
-
 [17] {#pl.17.17}
 Ordo rerum
 ORDO RERUM QUAE IN HAC POSTERIORIS TOMI PARTE CONTINENTUR. AD OPERA S AMBROSII APPENDIX.

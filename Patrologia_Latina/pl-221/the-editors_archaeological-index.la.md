@@ -1,25 +1,24 @@
 ---
-id: pl.221.3943
-sigla: pl.221.archaeological-index
+id: pl.221.3943.la
+work: pl.221.3943
 title: "Archaeological Index"
-work: "Archaeological Index"
 creator: "The Editors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 221"
-columns: "221–0594"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 221"
+columns: "221–594"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3943.xml)"
 status: current
-anchors: "sigla.reference — {#pl.221.colN}"
+anchors: "migne-column — {#pl.221.colN}"
 ---
 
 # Archaeological Index
 
 **Author**: The Editors  
 **Series**: PL 221  
-**Columns**: 221–0594  
-
+**Columns**: 221–594  
 [221] {#pl.221.221}
 Index archaeologiae
 CCXXVI. INDEX ARCHAEOLOGIAE EXHIBENS SCILICET ALPHABETICE QUIDQUID SCRIPSERE PATRES CIRCA ARCHITECTURAM, SCULPTURAM, PICTURAM, ETC.
@@ -31,12 +30,12 @@ De restauratione monasterii Centulensis, S. Angilbertus, abbas S. Richarii Centu
 ### Aedes civiles.
 
 
-[0584] {#pl.221.0584}
+[584] {#pl.221.584}
 Aedes civiles.
 Descriptio urbis Romae, Publius Victor, XVIII, 437 - 438 .--Obelisci, XVIII., 449 , 450.--Pontes, fora, basilicae, thermae, aquae, etc. ibid., 451 - 453 ; Victor Vitensis, LVIII, 184 .--Columnae marmoreae et lapides ad urbem Ravennam devehendae, Cassiodorus, LXIX, 581 .--Horrea publica reaedificanda, ibid., 592 .--Cloacae reparandae, ibid., 592 , 760 .--Trabes devehendae ad Alsuanum, ibid., 616 .--Quadrati lapides Ravennam devehendae, ibid., 651 .--Moenia, munia, murus, turres, propugnacula, promurale, porta, plateae, quintana, cloacae, imboli, S. Isidorus, LXXXII, 538 .--Forus, curia, praetorium, gymnasia, capitolium, arces, circum, theatrum, amphitheatrum, labyrinthus, ibid., 539 .--Pharus, cochleae, thermae, balnea, apodyterium, popina, tabernae, ibid., 540 .--Macellum, mercatum, telonium, carcer, ibid., 541 .--Habitacula, habitatio, aedes, aedificium, aula, atrium, ibid. --Palatium, thalamum, coenaculum, triclinium, cella, cubiculum, cubile, secessus, diversorium, hospitium, ibid, 542 .--Hypogaeum, solarium, ibid., 543 .
 
 
-[0585] {#pl.221.0585}
+[585] {#pl.221.585}
 Repositoria. --Sacrarium, donaria, Isidorus, LXXXII, 545 .--Aerarium, armarium, bibliotheca, promptuarium, cellarium, apotheca, ibid., 546 .
 Operaria. --Ergasterium, ergastula, gynecaeum, pistrinum, Isidorus, LXXXII, 546 .--Clibanus seu clivanus, furnus, torcular, calcatorium, lacus, ibid., 547 .
 Aditus. --Vestibulum, porticus, janua, Isidorus, LXXXII, 547 .--Ostium, ibid. --Fores, valvae, claustra, fenestrae, cardo, limina, postes, antae, ibid., 548 .
@@ -57,7 +56,7 @@ Lignarii. --Carpentarius, navicularius, sarcitector, tignarius, Isidorus, LXXXII
 ### Altaria.
 
 
-[0586] {#pl.221.0586}
+[586] {#pl.221.586}
 Altaria.
 Altaria Christianorum. --Altarium ornatus, S. Paulinus, Notanus episc., LXI, 467; S. Isidorus, LXXXII, 545 .--De aris beatae Mariae et duodecim apostolis dedicatis, S. Aldhelmus, LXXXI, 291 .--De restauratione monasterii Centulensis, S. Angilbertus, Centul. abbas, XCIV, 842 seq.
 Arae ethnicorum. --Arae deorum, Tertullianus, I, 347 seq. --Tituli eorum quibus dedicabantur aris inscripti, ibid., 347.--Ara Victoriae, S. Ambrosius, XVI, 972 .--Ara victoriae, Symmachus, XVIII, 390 seq.
@@ -98,7 +97,7 @@ Thermae, Balnea, Apodyterium, S. Isidorus, LXXXII, 540 .--Balneum Baianum, Cassi
 ### Baptisterium.
 
 
-[0587] {#pl.221.0587}
+[587] {#pl.221.587}
 Baptisterium.
 Ex libello de munificentia Constantini, Constantinus Magnus, VIII, 804 .--Descriptio Baptisterii, in quo baptizatus est Constantinus, ibid. --Baptisterium S. Agnetis, ibid., 808 ; S. Isidorus, LXXXII, 545 .--Baptisterium Moguntiae, Venantius Fortunatus, LXXXVIII, 105 ; Liber decimus Romanorum Pontificum, CV, 94 .
 
@@ -133,7 +132,7 @@ Samia vasa, Tertullianus, I, 430, 607.--De vasis escariis, S. Isidorus, LXXXII, 
 ### Cerei.
 
 
-[0588] {#pl.221.0588}
+[588] {#pl.221.588}
 Cerei.
 Lychnorum descriptio, S. Paulinus Nolanus, LXI, 467, 491, 535, 536 . (Videsis Indicem Liturgicum. )
 
@@ -185,7 +184,7 @@ De cultu feminarum; Angeli mali metalla denudarunt, Tertullianus, I, 1306.--Ferr
 Fontes.
 
 
-[0589] {#pl.221.0589}
+[589] {#pl.221.589}
 Jubet Theodoricus Aponem fontem refici, Cassiodorus, LXIX, 568 .--Fontis Arethusae descriptio, ibid., 762 .--Fontis Marciliani descriptio, ibid., 765 .
 
 ### Fornaces fabrorum.
@@ -224,7 +223,7 @@ Bibliothecarum exercitatio, Tertullianus, I, 610.--Bibliotheca Pisistrati ac Pto
 Lignarii.
 
 
-[0590] {#pl.221.0590}
+[590] {#pl.221.590}
 Carpentarius, navicularius, sarcitector, tignarius, S. Isidorus, LXXXII, 680 ; Rabanus Maurus, CXI, 565 .
 
 ### Ludi.
@@ -258,7 +257,7 @@ De partibus navis. --Puppis, prora, cumba, carina, fori, columbaria, agea, austr
 De velis. --Genera velorum; Ἀκάτιον, Ἐπίδρομος, Λόλον, Ἀρτέρων, Σίπαρον, mendicum, S. Isidor., LXXXII, 667 , 668 .
 
 
-[0591] {#pl.221.0591}
+[591] {#pl.221.591}
 De funibus navium. --Funes, restes, rudentes, spirae, propes, tormentum, saphon, opisphora, prymnesium, mitra, anquina, remulcum, struppi, S. Isidor., LXXXII, 668 .--Catapirates, 669 .
 De relibus. --Retes, simplagium, funda, tragum, nassa, cassis, conopeum, S. Isidorus, LXXXII, 669 .
 De navibus, Rabanus Maurus, CXI, 554 .--De partibus navium et armamentis, ibid., 555 .--De velis, ibid., 556 .--De funibus, de retibus, ibid
@@ -300,7 +299,7 @@ De lectis et sellis. --Stratus, storia, cama, cubile, grabatum, bajonola, pulvin
 De vehiculis. --Carrum, rota, rheda, carpentum, plaustrum, caracutium, capsus, pilentum, vel petoritum, basterna, S. Isidorus, LXXXII, 724 .
 
 
-[0592] {#pl.221.0592}
+[592] {#pl.221.592}
 De reliquis quae in usu habentur. --Forfices, novacula, pecten, calamistrum, clavis, catenatum, horologium, S. Isidorus, LXXXII, 724 , 725 .
 De instrumentis rusticis. --Vomer, aratrum, buris, dentale, cultelli, falx, falcastrum, serrula, rastra, ligones, scudicia, sarculi, pastinum, cylindrus, tribula, pala, furcillae, tesserae, trapetum, prelum, lacus, verennes, qualus, fisclum, S. Isidorus, LXXXII, 725 , 726 .
 De instrumentis hortorum. --Rota, haustra, girgillus, telon, lupus, canicula, harpax, S. Isidorus, LXXXII, 726 , 727 .
@@ -352,7 +351,7 @@ Excidium urbis Hierosolymor., S. Ambrosius, XV, 218 seq.; Sulpitius Severus, XX,
 Templa paganorum. Templa deorum nulla olim apud Romanos, Tertullianus, I, 430.--Imperatoribus viventibus aut mortuis condita, 347.--Custodia Caesarum excubiis, 438 seq., II, 92.--Eorum lacunaria colebant gentiles, I, 418 .--Eorum januis laurus et lucernae appensae, 458, 684 .--Arboribus obumbrabantur, 315 .--Templa sua ethnici ingredi non poterant nisi data pecunia pro solo templi, pro aditu sacri et pro stipibus, 346, 493, 574 .--Earum stips imminui, quinam conquesti sint, 494 .--Ac vectigalia ob Christianos ea non adeuntes imminuta, 493 seq. --Quantum desolata, 306 , 494 .--Lenociniis et adulteriis polluta, 373 .--Templa sua despoliabant ethnici, et per ea jurabant, 699 .--Ea curare Christianis non licebat, 687 .
 
 
-[0593] {#pl.221.0593}
+[593] {#pl.221.593}
 De vanitate Idolorum, S. Cyprianus, IV, 563 - 564 ; Arnobius, V, 718 seq.; Minucius Felix; Octavins, passim III, 232 seq., Lactantius, VI, 268 seq.
 Templorum partes, etc.--De aedificiis sacris, S. Isidorus Hispal., LXXXII, 543 .--Sancta, sancta Sanctorum, ibid. --Propitiatorium, oracula, penetralia, oratorium, monasterium, coenobium, templum, fana, delubra, fons, basilicae, martyrium, ara, altare, pulpitum, tribunal, analogium, LXXXII, 543 et 544 .
 
@@ -384,7 +383,7 @@ Vestes.
 Vestes, Tertullianus, I, 1305.--Milesii oves eximias tondebant, ibid. --Seres arbores nere credebantur, ibid. --Tyrii lanas tingebant, ibid. --Phryges insuebant, ibid. --Babylonii intexebant, ibid. --Vela tyria, hyacinthina pro picturis, ibid., 1312.--Lanae purpureae, aerinae, ibid., 1312.--Lanae incoctae, succis herbarum et concharum salivis ibid., 1327.--Arachnae officina, id., II, 1039.--Carthaginensium vestes et lunicae, ibid., 1030, 1031.--Stola puellarum vestis, id., I, 688.--Toga pura, ibid., 685 .--Toga candida, ibid., 688.--Appellatione virilis est, ibid., 685 .--Ejus descriptio, id., II, 1046.--Qui ea utebantur, id., I, 685 .--A pelasgis ad Lydos, a Lydis ad Romanos; a Romanis ad Carthaginenses transmeavit, id., II, 1031.--Vestes praetextae, palmatae, trabeatae, laticlavi, fasces, id., I, 687 .--His etiam idola induebantur, ibid., 687 .--Mulierum vestimenta olim qualia, id, II, 911 .--Vestes matronarum ac meretricum diversae erant, id., II, 301 .--Postea indistincta, ibid. --Puellis stola, pueris praetextata vestis, ibid., I, 688.--Pallium, id., II, 1031.--Nihil eo expedetius etiamsi duplex, ibid., 1046.--Vestes consulares, Decius Ausonius, XIX, 942 seq. --Vestes Francorum, Sidonius Apollinaris, LVIII, 666.--Purpura regum, Cassiodorus, LXIX, 505 seq. --Tegmen, indumentum, vestimentum, amictus, perizoma, tunica talaris, pectoralis, manicleata, dalmatica, russata, quam vocamus phoenceam et coccineam, laculata, hyacinthina, molochinia, bombycina, S. Isidorus, LXXXII, 684 , 685 .--Apocalama serica, holoserica, tramoserica, holoporphyra, byssina, fibrina, aprina, masticina, mena, linea, linostema, recta, segmentata, levidensis, pavitensis, citrosa, velensis, exotica, polymina, acupicta seu phrygia, trilicis, ralla, vulgo rasilis, interpola, pannutia, colobium, lebitonarium, lumbare, seu venale limus, licinum, armetausa, camisa, femoralia, brachae, tubrucos, tubraci, ibid., 686 687 .
 
 
-[0594] {#pl.221.0594}
+[594] {#pl.221.594}
 De proprio quarumdam gentium habitu. --Sarabara, lenae, rhenones, mastrucae, S. Isidorus, LXXXII, 688 .
 De palliis virorum. --Chlamys, toga, toga palmata, toga candida, seu cretata, cinctus gabinus, trabea, paludamentum, circumtextum, diplois, sagum, poenula, lacerna, mantum, praetexta, casula, cuculla, deauratus, birrus, melotes, fimbriae, orae vestimentorum, S. Isidorus, LXXXII, 689 seq.
 De palliis feminarum. --Regillum, peplum, palla, stola, ricinium, seu mavors, amiculum, theristrum, Anaboladium, S. Isidorus, LXXXII, 693 .

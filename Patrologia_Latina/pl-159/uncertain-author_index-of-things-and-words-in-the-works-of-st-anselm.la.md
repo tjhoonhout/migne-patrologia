@@ -1,17 +1,17 @@
 ---
-id: pl.159.1343
-sigla: pl.159.index-of-things-and-words-in-the-works-of-st-anselm
+id: pl.159.1343.la
+work: pl.159.1343
 title: "Index of things and words in the works of St. Anselm"
-work: "Index of things and words in the works of St. Anselm"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 159"
+authority-type: father
+edition: "PL 159"
 columns: "159"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1343.xml)"
 status: current
-anchors: "sigla.reference — {#pl.159.colN}"
+anchors: "migne-column — {#pl.159.colN}"
 ---
 
 # Index of things and words in the works of St. Anselm
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.159.colN}"
 **Author**: Uncertain author  
 **Series**: PL 159  
 **Columns**: 159  
-
 [159] {#pl.159.159}
 Index rerum ac verborum in operibus S. Anselmi
 INDEX RERUM AC VERBORUM QUAE IN S. ANSELMI OPERIBUS LEGUNTUR. Revocatur Lector ad numeros crassiores textui insertos.
@@ -111,5 +110,5 @@ W 409, 421 Maxime in ordine Cluniacensi, 421. Et praelatus ea mutare potest, 421
 Z WARNERIUS. Vide GUARNERIUS. Werburgae (S.) coenobium, 385, 386. Illud instituit S Anselmus, 385. Wigornienses episcopi, 373. Vide Wlstanus. Wigorniensis episcopus, 428. WILLELMUS abbas consulit Anselmum de comite excommunicato, et de presbyteris concubinariis, et de lapsis sacros ordines habentibus reconciliandis, 332. WILLELMUS et ROGERIUS monachus, 318. Willelmum Anselmus hortatur ut germen bonae voluntatis quod in eo coepit germinare, non arescat per amorem saeculi, 326. Bajocenses illi duo, et litteris imbuti, 334. De Anselmi religione et pietate Durando abbati casae Dei plura retulerunt, 334. WILLELMUS monachus: ex Angliae Bec um venit, 373. Murmurationes inter monachos Cantuarienses fovet, 377. Et indulgetur ei propter infirmitatem ejus, et propter Lanfranci memoriam, 377. WILLELMUS monachus Cestrensis: carmen Anselmi laudes eo vivente composuit, 378. Eum ut magis semper proficiat Anselmus hortatur, 378. Vide Guillelmus. WIMUNDUS. Vide GUIMUNDUS. Wintoniensis episcopus Guillelmus, 393. Vide Guillelmus. Wintoniae episcopus a Cantuaria archiepiscopus consecrandus, 429. Wintoniensis abbatissa, Attelis, 393. Wlfricus monachus claustrum deseruit, 404. Ejus poenitentia, 404. WLGARUS DE LIMINGES Anselmi serviens, 438, 439. WLSTANUS Wigorniensis episcopus, 428. Ab eo Anselmus archiepisc. consilium et auxilium quaerit contra episcopum Londinensem, 373. ZACHARIAS. Silentium Zachariae non credentis, 180. ZOROBABEL. Secundum naturam ortus ex Phadaia et secundum legem filius Salathiel, 174.
 
 
-[159] {#pl.159.159}
+[159] {#pl.159.159.2}
 This index refers to the works of Anselmus Cantuariensis in PL 158 and 159. In this index, Arabic numbers refer to column numbers printed in the text in bold type.

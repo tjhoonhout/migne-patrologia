@@ -1,17 +1,17 @@
 ---
-id: pl.058.8361
-sigla: pl.58.dedication-letter
+id: pl.058.8361.la
+work: pl.058.8361
 title: "Dedication Letter"
-work: "Dedication Letter"
 creator: "Jacques Sirmond"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 58"
+authority-type: father
+edition: "PL 58"
 columns: "58"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/8361.xml)"
 status: current
-anchors: "sigla.reference — {#pl.58.colN}"
+anchors: "migne-column — {#pl.58.colN}"
 ---
 
 # Dedication Letter
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.58.colN}"
 **Author**: Jacques Sirmond  
 **Series**: PL 58  
 **Columns**: 58  
-
 [58] {#pl.58.58}
 Epistola dedicatoria
 EPISTOLA DEDICATORIA. JACOBUS SIRMONDUS D. RUPIFUCALDIO RANDANO, S. R. E. cardinali episcopo Silvanectensi.

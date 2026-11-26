@@ -1,17 +1,17 @@
 ---
-id: pl.070.803
-sigla: pl.70.authors-cited-by-cassiodorus
+id: pl.070.803.la
+work: pl.070.803
 title: "Authors cited by Cassiodorus"
-work: "Authors cited by Cassiodorus"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 70"
+authority-type: father
+edition: "PL 70"
 columns: "70"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/803.xml)"
 status: current
-anchors: "sigla.reference — {#pl.70.colN}"
+anchors: "migne-column — {#pl.70.colN}"
 ---
 
 # Authors cited by Cassiodorus
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.70.colN}"
 **Author**: Uncertain author  
 **Series**: PL 70  
 **Columns**: 70  
-
 [70] {#pl.70.70}
 Auctores a Cassiodoro citati
 AUCTORES A CASSIODORO CITATI.

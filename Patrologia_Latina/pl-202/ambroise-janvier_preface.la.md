@@ -1,17 +1,17 @@
 ---
-id: pl.202.6090
-sigla: pl.202.preface
+id: pl.202.6090.la
+work: pl.202.6090
 title: "Preface"
-work: "Preface"
 creator: "Ambroise Janvier"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 202"
+authority-type: father
+edition: "PL 202"
 columns: "202"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6090.xml)"
 status: current
-anchors: "sigla.reference — {#pl.202.colN}"
+anchors: "migne-column — {#pl.202.colN}"
 ---
 
 # Preface
@@ -19,47 +19,46 @@ anchors: "sigla.reference — {#pl.202.colN}"
 **Author**: Ambroise Janvier  
 **Series**: PL 202  
 **Columns**: 202  
-
 [202] {#pl.202.202}
 Praefatio
 DE PETRO EJUSQUE SCRIPTIS PRAEFATIO.
 1. Petrus Cellensis, primum coenobii Trecis, deinde Remis S. Remigii abbas, ac demum episcopus Carnotensis, notior est nomine ac scriptis suis, quam alienis elogiis. Quippe se ipse ad vivum expressit, maxime in epistolis suis, in quibus elucet eximia pietas cum eruditione haud vulgari conjuncta, honestas morum, animi candor ac sinceritas, amicitia non fucata, zelus prudens, maturum judicium, vividum ingenium, aliaeque dotes, quae magnum virum efficere solent. Epistolas illas jam dudum typis vulgavit Jacobus Sirmondus, alii alia ejus opera praeter Sermones, quos tandem ex Remigiano codice manu descripto cum caeteris Petri lucubrationibus hic exhibemus, ut Petrum, si fieri potest, integrum habeamus. Hinc in antecessum praemittere juvat quaedam de ejus vita, quaedam item de lucubrationibus ab eo scriptis.
 
 
-[0399A] {#pl.202.0399a}
+[399A] {#pl.202.399a}
 2. Petro nostro patrium solum Gallia, natale Campania fuisse videtur. Neptem habuit Hawidem ex ep. 74, cujus connubium cum Petro de Tornella ab incesti criminatione vindicat tum apud Hugonem Senonensem episcopum epist. 9, tum apud Alanum Antisiodorensem epist. 10. Hugonem Remensis Ecclesiae canonicum cognatum et amicum suum appellat, epist. 119. Et epist. 97, Berneredo Suessionici monasterii S. Crispini abbati scribens, meminit cujusdam dominae cognatae suae. Caetera de ejus parentibus ac genere incomperta.
 
 
-[0399B] {#pl.202.0399b}
+[399B] {#pl.202.399b}
 3. Quo in loco vitae monasticae rudimenta didicerit Petrus noster, non obvium est definire. Verisimile apparet id factum in Cella Trecensi; tametsi eum adolescentem in Parisiaco monasterio S. Martini de Campis aliquantum exegisse temporis, ex epist. 159, intelligitur. Ego ipse, inquit, ad S. Martinum de Campis adolescentulus verissimis experimentis quod dico gustavi et vidi, et epist. 145, Theobaldo abbati Cluniacensi electo gratulatur in hunc modum: Nam et ipse servus et filius sum Cluniacensis Ecclesiae. Quo tempore vitae religiosae se addixerit, postea expendemus.
 
 
-[0399C] {#pl.202.0399c}
+[399C] {#pl.202.399c}
 4. Monasterio Cellensi, de quo legenda Sirmondi adnotatio in epistolam primam, praefectus est Petrus circiter annum 1150. Certe ante obitum S. Bernardi, quem recens mortuum laudat epist. 14, ad Joannem Macloviensem episcopum, et ipse tum abbas Cellensis. Exstat et alia ejus epistola ad Eugenium papam III nomine conventus S. Mevennii edita. Nullas vero litteras antequam esset abbas scripsisse reperitur. Porro Bernardus et Eugenius ad superos abierunt anno 1153. Petro abbate quantum Cellae floruerit monastica disciplina, patet ex epist. 9 et 99.
 5. Anno 1162 migravit Petrus in abbatiam S. Remigii, quae tum in suburbio Remorum erat. Nec tamen curam Cellae suae penitus abjecit, quin successoris sui pravis moribus indignatus, eum aut corrigi aut removeri sategit. Exstat ea de re epistola 991 ad Berneredum abbatem, in qua haec verba: Successor ille noster Cellensis abbas, quia non bene multiplicavit, imo non fovit ova quae illi reliqueram, sed conculcavit imperfecta, destruxit autem perfecta, ultra dissimulare non possum; sed aggredior tentare et probare, utrum Deus respicere dignetur priores meos labores, illum vel prorsus removendo ab abbatia, vel saltem corrigendo a stultitia sua, et in melius commutando. Ejusdem est argumenti epistola 100. In regimine coenobii Remigiani multa praeclare gessit, in his caput monasterii sui, id est superiorem apsidis ecclesiae ambitum novo opere construxit ex ep. 166. Caetera persequi non est hujus loci.
 
 
-[0400A] {#pl.202.0400a}
+[400A] {#pl.202.400a}
 6. Demum in sedem Ecclesiae Carnotensis successit Joanni de Sarisberia, amico suo, non anno 1182, sed 80 desinente, aut sequenti ineunte. Nam Joannem decessisse die 25 Octobris, anni 1180 constat ex Necrologio monasterii Josaphatensis prope Carnotum. Astipulatur Chronologia Hugonis monachi Antisiodorensis, ejus temporis aequalis, qui praedicto anno 1180, Joannis obitum reponit. Certe Petrum nostrum Ecclesiae Carnotensi praefuisse annos 7, et anno 1187 obiisse legitur in quodam indice episcoporum istius Ecclesiae, et muros urbis stratasque instaurasse. In praecitato Necrologio Josaphatensi commendatur his verbis: X Kalend. Martii depositio domni Petri Carnotensis episcopi, summi et nostris temporibus incomparabilis viri. Hic enim ad ornamentum collatarum sibi a Domino virtutum, etiam virgineae perhibetur munditiae gratia floruisse. Jacet in choro nostro, ubi epistola legitur. Haec tantum de Petri vita et gestis. Jam de ejus lucubrationibus quaedam observanda.
 
 
-[0400B] {#pl.202.0400b}
+[400B] {#pl.202.400b}
 7. Primum in editione nostra locum obtinent epistolae tum Petri nostri, tum Alexandri papae III, a Sirmondo anno 1613 vulgatae, et notis illustratae 1 .
 
 
-[0400C] {#pl.202.0400c}
+[400C] {#pl.202.400c}
 8. Secundum locum obtinent Sermones, quos vel ipse ad discipulos habuit, vel composuit rogatu amicorum. Theobaldus ex priore coenobii S. Martini de Campis episcopus Parisiensis, Sermones de Adventu ab ipso postulavit. Respondet ipse ep. 19. Sermones de Adventu Redemptoris ut componerem vobis, in mandato acceperam; sed malitiae sollicitudinis suae etiam raritatem lucis dies praesens adjunxit. Porro sermones ejus tanto in pretio sunt habiti, ut per quatuor, ait ipse, ventos coeli spargerentur, et monachus quidam Bertinianus eorum copiam sibi fieri postulaverit. Ad quem ipse modeste in ep. 167: Sermones nostros quos tanquam plumas inutiles et superfluas quatuor venti coeli per diversa projecerunt, habere desideras. Si legisti, nonne exsangues sensibus sententiarum et enerves tenuitate verborum invenisti? Si non vidisti, quis persuasit tantopere te quaerere, quos inventos statim habeas respuere? Denique in epist. 34, ad Mathildem abbatissam: De componendis quibusdam sententialis sermonis tui non sum oblitus; sed tam cito implere non potui pluribus impeditus. Petri sermones hactenus ineditos nunc primum vulgamus, ex codice Remigiano acceptos. Atque ut de iis ingenue dicam quod sentio, sunt illi quidem piis sensibus referti, respersi floribus Scripturarum, ac sanctiori vitae componendae accommodi: attamen exiles nonnunquam, et uni argumento non satis inhaerentes, sed in varia subjectae materiae capita (qui mos fere illorum temporum erat) volitantes; mutili et imperfecti aliquando. Digni tamen omnino sunt qui legantur ab iis qui avitam pietatem amant, digni qui emittantur in lucem ob auctoris optimi memoriam. Caeterum in sermone VIII de Coena Domini usus est verbo transsubstantiavit, quod vocabulum eodem saeculo usurpavit Stephanus episcopus Aeduensis in libro De sacramento altaris, cap. 13.
 
 
-[0401B] {#pl.202.0401b}
+[401B] {#pl.202.401b}
 9. Sequitur liber De panibus, Joanni Sarisberiensi amico suo nuncupatus, in Bibliotheca Patrum jam editus, uti et duo tractatus sequentes. Opusculi De panibus mentionem facit Petrus in epist. 168.
 10. Subsequuntur alia duo opuscula, nempe De tabernaculo Moysi libri duo, et liber De conscientia ad Alcherum monachum, de quibus nihil adnotandum occurrit, nisi quod liber De conscientia pressior et nervosior alio opusculo esse videtur.
 11. Deinde succedit liber De disciplina claustrali, Henrico Campaniae comiti nuncupatus, quem librum Petrus composuit jam senex, utpote annum trigesimum agens monasticae professionis; uti ipse in Praefatione testatur, ubi sciaticae guttae qua pungebatur meminit. Quem locum si conferas cum epistola 83, ad Alexandrum papam, in qua se excusat a concilio Romano propter eamdem (ut vocat) guttam; non obscure colliges, hunc librum scriptum esse circiter tempus concilii, quod celebratum est anno 1179. Quod si ita placet, Petrus non multo ante annum 1158 vitam religiosam professus est. Quanquam nihil obstat, Petrum saepius eadem passione affectum fuisse. Certe si adolescentulus (ut superius observatum) vixit in monasterio S. Martini de Campis, longe ante praedictum annum nomen dedit Ordini nostro, ut qui anno 1180 jam aetatis erat exactae. Lege ipsius epistolas 151 et 166. Istum porro tractatum primus in lucem edidit Acherius noster in Spicilegii tomo III.
 
 
-[0401C] {#pl.202.0401c}
+[401C] {#pl.202.401c}
 12. Epistolam ad fratres de Monte-Dei, quae S. Bernardo perperam ascripta est a multis, Petro nostro tribuendam esse conjectavit eruditus vir, qui nuper epistolam illam Gallice reddidit. Jam omnium animi in eam sententiam, quae exquisitis fulta erat conjecturis inclinabant; cum Praefationis istius epistolae posterior pars, in editis eatenus resecata, e mss. codicibus eruta prodiit tum in tomo II Bibliothecae Cisterciensis a Bertrando Tissierio concinnatae, tum in nova editione S. Bernardi operum, in cujus Praefationis calce auctor instruit indicem operum suorum, quae Guillelmi abbatis monasterii S. Theodorici genuina esse compertum est. Ex quo conficitur, epistolam illam verum esse fetum Guillelmi abbatis, cujus nomen utique, tametsi decurtatum, legitur in salutatione epistolae praemissa hunc in modum, qui in omnibus quos viderim libris manu exaratis exprimitur: Dominis et fratribus H. priori et H. W. Sabbatum delicatum, id est Haimoni priori et alteri monacho Carthusiano, cujus nomen incipiebat littera H. Willelmus. Non ergo Petro nostro, sed Guillelmo adjudicandam esse eam epistolam, evincit tum salutatio epistolae, tum enumeratio illa Guillelmi operum, quae in fine Praefationis ab auctore ipso condita est. Accedit auctoris aetas quae Petro competere non potest. Illa siquidem epistola ab auctore jam sene inscripta est Haimoni priori Carthusiae Montis Dei. Auctor enim in Praefatione ad Haimonem jam senem se et deficientem esse ait. Atqui Petrus virilem aetatem agebat Haimone priore, qui Gaufredo priori primo successit anno 1144 in annos septem: quo tempore Petrus noster necdum annos triginta attigerat. Certe eam epistolam scriptam esse initio institutae Carthusiae Montis-Dei intelligimus ex quaestione novitatis ab aemulis objectae, quos auctor a principio revincit. Carthusia vero haec anno 1136 condita, Gaufridum priorem primum habuit; secundum Haimonem anno 1144, tertium Gervasium anno 1151, cui suffectus Simon, ad quem duae exstant Petri nostri epistolae. His adde styli et orationis discrepantiam magnam, quae inter legitimas Petri epistolas aliaque opera, et epistolam ad fratres de Monte-Dei intercedit. Nam hac in epistola stylus turgentior, sententiae magis pingues, sublimes et fortes; orationis consequentia major, quam in Petri nostri operibus elucent. Ea porro omnia ex aequo respondent aliis Guillelmi abbatis lucubrationibus, quae ingenium grave, solidum et apprime eruditum spirant. Quae dotes equidem in Petri nostri scriptis satis apparent, non tamen (ut quidem ego censeo) ad Guillelmi comparationem. Haec sunt argumenta, quae praedictam epistolam non Petro nostro, sed Guillelmo abbati restituendam esse persuadent, nomen scilicet Willelmi in salutatione expressum, index Guillelmi operum in fine Praefationis, auctoris aetas et stylus, quae in Petrum convenire non possunt. Neque his obstat, quod enumeratio illa Guillelmi lucubrationum desit in plerisque exemplaribus mss. Ea siquidem exstat in nonnullis optimae notae, signanter in Thuaneo, quod olim fuit Bibliothecae Montis-Dei. Cur vero Guillelmus abbatis nomen ea in Praefatione non assumpserit, inde factum est quod eam epistolam scripsit post abdicatam praefecturam, cum ad Cistercienses transierat Signiaci monachus factus, ubi et sepultus est. Verum hac de re et de Petro nostro satis ad hunc locum.
 
 
-[202] {#pl.202.202}
+[202] {#pl.202.202.2}
 De Sirmondiana Petri Cellensis epistolarum editione haec adnotat D. Brial in Histoire littéraire de la France (t. XIV, p. 241) : « On ne voit pas sur quel motif le P. Sirmond a partagé ces lettres en neuf livres. Cette division n' existait pas dans le ms., et puisqu' il voulait les partager en livres, il était plus naturel de n' en former que deux, en placant d' abord celles que Pierre a écrites étant abbé de Moutier-la-Celle, ensuite les lettres dans lesquelles il prend le titre d' abbé de Saint-Remi, et en dernier lieu celles qu' il écrivit étant évèque de Chartres. » Quem hic indigitat ordinem novum, et certe potiorem, vir doctissimus, in hac editione sequimur, initio tamen cujusque epistolae editionis Sirmondianae notis numeralibus inter uncos positis.--Huic novissimae recensioni accedunt Petri Cellensis epistolae sex, nondum inter ejus opera editae: prima et secunda, ad S. Thomam Cantuar.; tertia, ad Alexandrum papam in causa S. Thomae; quarta, ad Hugonem abbatem S. Amandi, pro Joanne Saresberiensi; quinta, ad Grandimontenses quosdam, ut in proposito perseverent; sexta, ad Ludovicum regem. Interseruntur praeterea Nicolai Claraevallensis et variorum ad Petrum epistolae. ([EDIT. PATR.])

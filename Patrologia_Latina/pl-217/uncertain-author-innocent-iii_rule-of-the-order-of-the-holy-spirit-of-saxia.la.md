@@ -1,17 +1,17 @@
 ---
-id: pl.217.2312
-sigla: pl.217.rule-of-the-order-of-the-holy-spirit-of-saxia
+id: pl.217.2312.la
+work: pl.217.2312
 title: "Rule of the Order of the Holy Spirit of Saxia"
-work: "Rule of the Order of the Holy Spirit of Saxia"
 creator: "Uncertain author (Innocent III?)"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 217"
+authority-type: father
+edition: "PL 217"
 columns: "217–1158D"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2312.xml)"
 status: current
-anchors: "sigla.reference — {#pl.217.colN}"
+anchors: "migne-column — {#pl.217.colN}"
 ---
 
 # Rule of the Order of the Holy Spirit of Saxia
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.217.colN}"
 **Author**: Uncertain author (Innocent III?)  
 **Series**: PL 217  
 **Columns**: 217–1158D  
-
 [217] {#pl.217.217}
 Regula ordinis S. Spiritus de Saxia
 REGULA ORDINIS S. SPIRITUS DE SAXIA, AB INNOCENTIO III, UT VIDETUR, FUNDATI.(BROCKIE, Codex Regularum, t. V, p. 495.)
@@ -122,7 +121,7 @@ Romae, in sacra hospitali aede Sancti Spiritus. Kal Aprilis, 1564.
 EJUSDEM SACRI ORDINIS SANCTI SPIRITUS FUNDAMENTUM.
 
 
-[1137] {#pl.217.1137}
+[1137] {#pl.217.1137.2}
 Lectio S. Evangelii secundum Matthaeum, cap. XXV.
 
 
@@ -802,7 +801,7 @@ Fratribus ejusdem ordinis B. Cyrillus generalis praeceptor.
 Vivendi Regulam, veteribus a Patribus nobis traditam vidistis, dilectissimi fratres. Quam quisque nostrum non precario, clam, aut vi, professus est. Suapte enim sponte nos ipsos obtulimus, et sancto Dei Spiritui, beatae Virgini et dominis infirmis tradidimus, ut perpetui essemus eorum servi. Castitatem, paupertatem, obedientiam, et humilem patientiam actu libero, nemine cogente, jurejurando, solemni voto, sumus polliciti. Ad quorum observationem nedum ex Regula ipsa, et veterum Patrum institutis, sed observantia mandatorum Dei, et Domini nostri Jesu Christi exemplo, ante emissam professionem tenebamur, et modo magis atque magis tenemur. Etenim ea omnia ipse Deus noster fecit, et docuit, ut nos ejus actione instruemur.
 
 
-[1156D] {#pl.217.1156d}
+[1156D] {#pl.217.1156d.2}
 Castitatem, quam cum Dei adjutorio servare promisimus, nos ipse Dei Filius servare praecepit, et docuit, matrem castam, et virginem sibi elegit; virgo ipse permansit, et virginum Sponsus dici voluit, nec baptizari nisi a virgine, nec matrem nisi virgini commendare sibi placuit. Visus supra montem Sion est Agnus, et vox citharizantium ante sedem Dei audita est, neque poterant dicere canticum nisi empti de terra, et qui cum mulieribus non sunt coinquinati; qui Agnum sequebantur, quocunque ibat (Apoc. XIV) . Haec et similia castitatem servantibus a Domino proponuntur.
 
 

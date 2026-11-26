@@ -1,17 +1,17 @@
 ---
-id: pl.021.5638
-sigla: pl.21.letter-to-the-widow-celantia
+id: pl.021.5638.la
+work: pl.021.5638
 title: "Letter to the Widow Celantia"
-work: "Letter to the Widow Celantia"
 creator: "Jerome"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 21"
+authority-type: father
+edition: "PL 21"
 columns: "21"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5638.xml)"
 status: current
-anchors: "sigla.reference — {#pl.21.colN}"
+anchors: "migne-column — {#pl.21.colN}"
 ---
 
 # Letter to the Widow Celantia
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.21.colN}"
 **Author**: Jerome  
 **Series**: PL 21  
 **Columns**: 21  
-
 [21] {#pl.21.21}
 Epistola ad Celantiam viduam
 OPUS DUBIUM. EPISTOLA AD CELANTIAM VIDUAM.

@@ -1,17 +1,17 @@
 ---
-id: pl.202.7506
-sigla: pl.202.treatise-on-cloistral-discipline
+id: pl.202.7506.la
+work: pl.202.7506
 title: "Treatise on Cloistral Discipline"
-work: "Treatise on Cloistral Discipline"
 creator: "Peter of Celle"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 202"
+authority-type: father
+edition: "PL 202"
 columns: "202"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7506.xml)"
 status: current
-anchors: "sigla.reference — {#pl.202.colN}"
+anchors: "migne-column — {#pl.202.colN}"
 ---
 
 # Treatise on Cloistral Discipline
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.202.colN}"
 **Author**: Peter of Celle  
 **Series**: PL 202  
 **Columns**: 202  
-
 [202] {#pl.202.202}
 Tractatus de disciplina claustrali
 PETRI CELLENSIS TRACTATUS DE DISCIPLINA CLAUSTRALI AD HENRICUM I CAMPANIAE COMITEM.
@@ -64,7 +63,7 @@ DE DISCIPLINA CLAUSTRALI.
 ### CAPUT PRIMUM. De auctoribus disciplinarum.
 
 
-[1101] {#pl.202.1101}
+[1101] {#pl.202.1101.2}
 CAPUT PRIMUM. De auctoribus disciplinarum.
 
 
@@ -384,5 +383,5 @@ ADHORTATIO AD CLAUSTRALES.
 Induite vos armatura Dei, ut possitis resistere in die malo, et in omnibus perfecti stare (Ephes. VI, 11) . Unde: Pulchra es et decora, terribilis ut castrorum acies ordinata (Cant. VI, 3) . Estote acies, estote terribiles. Omnis acies quae ordinata non est, terribilis non est; et si terribilis non fuerit, acies Domini esse non poterit. Quae enim a Deo sunt, ordinata sunt. Scitis qui de rebus militaribus agunt, funditores, sagittarios in suis locis disponunt, signiferos in sibi competentibus, robur belli in subsidiis, debiliores in locis tutioribus, quia impetum adversantium ferre non valent; et propter hoc ipsa acies ita ordinata, terribilis erit hostibus, quia ingrediendi ei aditum in se non relinquit. Sic acies castrorum Dei per plana et aspera hujus mundi ordinata incedere debet, ne aditum hosti incursare cupienti ullatenus relinquat; quem si relinquat, captiva victori manus praestabit. Haec cura aciem instruendi ad praelatos pertinet, qui omnium possibilitates cognoscere [ supp. debent] benigne paternae affectiones instinctu, non superbae dominationis obtentu, unumquemque in suo competenti loco disponere. Quos validos, et bona conversatione probatos viderint, ad exteriora mittere debent, non rudes, non cupidos, non vagos, non iracundos; sed mansuetos et humiles. Debiles quosque et saecularium aestu succensos, in sinu claustri fovere. Si quis tentationum jaculo sauciatus fuerit, salutaribus monitis curare. Sic ordinata erit terribilis illi qui circuit quaerens quem devoret. Sed et unusquisque nostrum ordinare se debet, ut ipse sit pulcher in interiori, ut sit gloria ejus ab intus, decorus et ordinatus in moribus, pius, pudicus, patiens, humilis, affabilis, compatiens et charitativus; quos enim diabolus charitate compactos et unitos videt, vehementer abhorret, quaque carentes secure invadet. Unde Gregorius: Quaelibet bona in nobis fuerint, si charitas desit per malum discordiae, locus reperitur in acie, ubi hostis valeat intrare. Ipse castitatem sine charitate non timet, quia ipse carne non praesumitur; abstinentiam non timet, quia cibo non utitur; distributionem rerum non timet, quia divitiis non eget. Veram autem charitatis unitatem si in nobis invenerit, hanc timet, et nimis concordiae invidet; quia hanc videt tenere in terra quam ipse perdidit in coelo. Bene ergo dicitur: Terribilis ut castrorum acies ordinata, quia numerum electorum spiritus nequam pertimescunt, quem concordia munitum aspiciunt.
 
 
-[202] {#pl.202.202}
+[202] {#pl.202.202.2}
 Alludit ad versus 11 et 12 cap. XXI Deuteronomii. Hic sua Petrum memoria fefellit; imo, quod facilius credam, Apostoli verba, ut sententiae magis consonarent, immutavit; in Vulgata enim legitur: Ei autem qui operatur, merces non imputatur secundum gratiam, sed secundum debitum. Gregorius, homil. 27 in Evang.

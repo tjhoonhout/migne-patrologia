@@ -1,17 +1,17 @@
 ---
-id: pl.139.758
-sigla: pl.139.annals-of-fleury
+id: pl.139.758.la
+work: pl.139.758
 title: "Annals of Fleury"
-work: "Annals of Fleury"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 139"
+authority-type: father
+edition: "PL 139"
 columns: "139"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/758.xml)"
 status: current
-anchors: "sigla.reference — {#pl.139.colN}"
+anchors: "migne-column — {#pl.139.colN}"
 ---
 
 # Annals of Fleury
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.139.colN}"
 **Author**: Uncertain author  
 **Series**: PL 139  
 **Columns**: 139  
-
 [139] {#pl.139.139}
 Annales Floriacenses
 ANNALES FLORIACENSES.(PERTZ, Monum. Germ. hist. Scr. II, 254.)

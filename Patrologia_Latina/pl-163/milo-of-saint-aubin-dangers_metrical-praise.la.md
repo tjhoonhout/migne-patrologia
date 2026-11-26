@@ -1,17 +1,17 @@
 ---
-id: pl.163.7039
-sigla: pl.163.metrical-praise
+id: pl.163.7039.la
+work: pl.163.7039
 title: "Metrical Praise"
-work: "Metrical Praise"
 creator: "Milo of Saint-Aubin d'Angers"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 163"
+authority-type: father
+edition: "PL 163"
 columns: "163"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7039.xml)"
 status: current
-anchors: "sigla.reference — {#pl.163.colN}"
+anchors: "migne-column — {#pl.163.colN}"
 ---
 
 # Metrical Praise
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.163.colN}"
 **Author**: Milo of Saint-Aubin d'Angers  
 **Series**: PL 163  
 **Columns**: 163  
-
 [163] {#pl.163.163}
 Laus metrica
 LAUS METRICA PASCHALIS II PAPAE AUCTORE MILONE CARDINALI S. ALBINI ANDEGAVENSIS MONASTER MONACHO. (Dom MARTENÈ, Voyage littéraire de deux reliqieux Bénédictins, tom. II, pag. 24.

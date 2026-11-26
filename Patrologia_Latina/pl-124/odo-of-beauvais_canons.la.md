@@ -1,17 +1,17 @@
 ---
-id: pl.124.7162
-sigla: pl.124.canons
+id: pl.124.7162.la
+work: pl.124.7162
 title: "Canons"
-work: "Canons"
 creator: "Odo of Beauvais"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 124"
+authority-type: father
+edition: "PL 124"
 columns: "124–1128A"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7162.xml)"
 status: current
-anchors: "sigla.reference — {#pl.124.colN}"
+anchors: "migne-column — {#pl.124.colN}"
 ---
 
 # Canons
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.124.colN}"
 **Author**: Odo of Beauvais  
 **Series**: PL 124  
 **Columns**: 124–1128A  
-
 [124] {#pl.124.124}
 Canones
 CANONES ODONIS In synodo Pontigonensi editi. (Apud Baluzium, Capitularium tom. II, pag. 245.

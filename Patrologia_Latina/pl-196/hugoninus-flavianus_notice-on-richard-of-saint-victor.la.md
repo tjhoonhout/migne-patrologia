@@ -1,17 +1,17 @@
 ---
-id: pl.196.5977
-sigla: pl.196.notice-on-richard-of-saint-victor
+id: pl.196.5977.la
+work: pl.196.5977
 title: "Notice on Richard of Saint-Victor"
-work: "Notice on Richard of Saint-Victor"
 creator: "Hugoninus, Flavianus"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 196"
+authority-type: father
+edition: "PL 196"
 columns: "196"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5977.xml)"
 status: current
-anchors: "sigla.reference — {#pl.196.colN}"
+anchors: "migne-column — {#pl.196.colN}"
 ---
 
 # Notice on Richard of Saint-Victor
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.196.colN}"
 **Author**: Hugoninus, Flavianus  
 **Series**: PL 196  
 **Columns**: 196  
-
 [196] {#pl.196.196}
 Notice sur Richard de Saint-Victor
 NOTICE SUR RICHARD DE SAINT-VICTOR PAR L' ABBÉ HUGONIN Licencié ès lettres de la Faculté de Paris. ancien élève de l' école ecclésiastique des Carmes.
@@ -85,7 +84,7 @@ I.
 La première partie comprend quatorze traités. Le premier, qui a pour titre Benjamin minor, est un traité de morale mystique à l' occasion de ces paroles du Ps. LXVII: Benjamin in mentis excessu. Benjamin est le dernier et le plus cher des enfants de Rachel; il est l' ouvrage de la contemplation. Rachel et Lia représentent, la première la raison, la seconde l' amour; l' une la vérité possédée, l' autre la vertu conquise; de l' une naissent les bons desseins, de l' autre les bons désirs. De même que Jacob doit recevoir Lia avant Rachel, de même les bonnes actions conduisent à la vraie science, de même la raison s' unit à l' imagination, et la sensibilité à l' amour.
 
 
-[XVIIIA] {#pl.196.xviiia}
+[XVIIIA] {#pl.196.xviiia.2}
 La suite n' est qu' un développement de ces pensées. Les enfants de Lia et de Rachel, ce sont les facultés qui se rapportent à l' intelligence ou à l' amour. Richard les étudie psychologiquement; il apprend à les régler et à les conduire de concert au même terme, qui est la contemplation, ou le repos de l' âme dans la possession et l' amour de la vérité. Il n' est pas difficile de reconnaître les doctrines de Hugues sur la distinction profonde de la sensibilité et de la connaisance du monde physique et du monde spirituel, et sur les rapports de l' un à l' autre. Toutefois ces principes sont plutôt indiqués que nettement exprimés dans cet écrit.
 
 
@@ -287,5 +286,5 @@ Cette dernière observation est trop générale. Si nous trouvons dans quelques 
 Nous terminerons en disant que si Richard est le disciple et le continuateur de Hugue, si la doctrine de ces deux Victorins est la même, si leur méthode se ressemble, Richard semble avoir été doué d' un esprit moins étendu, il a possédé une érudition moins vaste et moins variée. Plus encore que Hugues, il est avant tout théologien mystique et contemplatif; tous ses ouvrages décèlent cette tendance, et la plupart sont exclusivement consacrés à la théologie mystique. Il faut bien remarquer cependant que la mysticisme de Richard, non plus que celui de son illustre maître, n' exclut ni la philosophie ni la spéculation; c' est un mysticisme spéculatif qui abonde souvent en pensées profondes: mais toujours la science s' y montre accessoire, et l' esprit ne passe par elle que pour arriver à l' amour qui est la pleine vie de l' àme.
 
 
-[196] {#pl.196.196}
+[196] {#pl.196.196.2}
 Voyez Hist. litt. de France, t. XIII, 472-488; Vita Richardi, à la tête de l' édition de 1650; Pagi ad ann. 1134, no 41, et 1140, no 8; Henric. Gand. Descrip. eccl., c. 26; Pitseus, p. 311; Alberic. Chron. ad ann. 1156; Cent. Magdeb. XII, c. 10; Du Boulay, Hist. Univ. Par. t. II, p. 160, 260 et passim; Duchesne Scr. rer. Gall., t. IV, p. 757, 747, 745 et passim; Dubois, Hist. Paris. Eccl. lib. III; Corrozel, Antiq. de Paris, liv. IX, fol. 57. Coup d' oeil sur l' histoire de la théologie dogmatique, par M. Laforêt, docteur en théologie, professeur à la Faculté de philosophie ès lettres et président du collége du pape à l' Université cahtolique de Louvain. Louvain, 1851. Specul. Hist. lib. XXVIII, c. 58. De script. eccl. c. 375. Bibl. Bibl., t. I, 523. Appar. S. t. II, p. 322, 327. De script. eccl. c. 26. Bibl. S. I p. 275. Bibl. mss. Belg. part. I, 32, 67, 112, 117, 223, 245, 254, 325. Cat. mss. Angl. p. III, n. 727, 4077, 6160. XIIe siècle, p. 727.

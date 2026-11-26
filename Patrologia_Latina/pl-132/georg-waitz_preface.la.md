@@ -1,17 +1,17 @@
 ---
-id: pl.132.8756
-sigla: pl.132.preface
+id: pl.132.8756.la
+work: pl.132.8756
 title: "Preface"
-work: "Preface"
 creator: "Georg Waitz"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 132"
+authority-type: father
+edition: "PL 132"
 columns: "132"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/8756.xml)"
 status: current
-anchors: "sigla.reference — {#pl.132.colN}"
+anchors: "migne-column — {#pl.132.colN}"
 ---
 
 # Preface
@@ -19,50 +19,49 @@ anchors: "sigla.reference — {#pl.132.colN}"
 **Author**: Georg Waitz  
 **Series**: PL 132  
 **Columns**: 132  
-
 [132] {#pl.132.132}
 Praefatio
 D. G. WAITZ PRAEFATIO.
 Virduenensis episcopatus historiam plures diversi temporis conscripserunt monachi, quorum primi Bertarius et continuator ejus jam hoc loco edendi, Laurentius vero et qui eum secutus est alii tomo sunt inserendi. Bertarius, presbyter 1 et canonicus S. Vitoni 2 , episcopo Hattoni, qui annis 846-878 Ecclesiae Virdunensi praefuit, conjunctus 3 , ab ejus successore Berhario « in humanis, et in divinis libris » eruditus 4 , etiam Dadoni, qui huic successit, familiaris 5 fuit. Nam cum ejus tempore principalis ecclesia Virdunensis incensa librique et Vitae sanctorum essent combusta, Bertarius « licet infirmitate et tristitia attritus » brevem episcoporum Historiam componere suscepit, quam Dadoni inscripsit 6 . Qui cum primis anni 880 diebus episcopus sit electus 7 , tricesimus septimus annus, quo incendium illud contigerat 8 , in annum cadit 916 vel 917, et paulo post Bertarium Historiam suam conscripsisse verisimile est, quam tamen non ultra Arnulfi regis tempora deduxit.--Fontibus uberioribus destitutus, nonnisi brevissimam 9 rerum Virdunensium notitiam potuit exhibere, quippe qui fabulas, quales in posterioris aevi scriptoribus de primis episcopis Virdunensibus legimus, aut nesciisse aut sprevisse videatur. Plures tamen sanctorum Vitas antiquiores consuluit, Dionysii 10 , Servatii 11 , Lupi Trecensis 12 et Maximini Miciacensis 13 . Ipse « Gesta Francorum » affert 14 , sed hoc nomine non opus vulgo ita inscriptum, in quo haec minime leguntur 15 , sed Gregorii Turonensis indicavit Historiam. Sed etiam ab hac in quibusdam discrepat 16 , neque omnia quae ille de episcopis Virdunensibus narrat, repetiit 17 , ita ut, quamvis interdum ipsa Gregorii verba exscripserit 18 , ejus narrationem potius memoria tenuisse quam librum evolvisse videatur. Fortunati carmina ad episcopum Agericum scripta operi suo inseruit 19 . Etiam episcoporum catalogum ad manus habuisse videtur 20 , eorum Vitas vero, quas exstare audierat, aegre desideravit 21 ; diplomata quoque in ecclesiis servata saepius consuluit 22 .--Quae Hattonis, Bertharii et Dadonis tempore gesta sunt, ipse vidit, sed etiam haec brevissime perstringit, de Dadone paucis tantum lineis conscriptis, fortasse eo permotus quod ipse Dado horum episcoporum suique temporis notitiam reliquerat, cujus fragmentum a Wasseburgio servatum quod hic inseratur dignum duxi 23 .
 
 
-[0504A] {#pl.132.0504a}
+[504A] {#pl.132.504a}
 « Anno ab incarnatione Domini nostri Jesu Christi octingentesimo nonagesimo tertio, regnante vero domino Arnulpho gloriosissimo rege anno quinto, nostrae autem ordinationis decimo tertio, indictione nona 24 , ego Dado Virdunensis Ecclesiae episcopus coepi tractare in animo meo varios praesentis saeculi casus, et priorum pontificum facta ad memoriam reducere, et eorum a nostrae Ecclesiae fidelibus sedulo ac salubriter investigare. Idcirco etenim facta orthodoxorum praesulum litteris adnotavi, ut eorum memoria sit nobiscum aeterna, quorum nomina in coelo credimus aeternaliter esse scripta.
 « Dominus igitur Hatto antecessor noster fuit temporibus Lotharii imperatoris, et item Lotharii filii ejus, ei pervenit usque ad annum primum Caroli regis. Qui pontifex venerandus multa memoria digna contulit Ecclesiae; de quibus pauca stylo commendare commodum duximus. Obtinuit namque apud regem Lotharium res per multa loca jacentes, id est in comitatu Virdunensi Alberevillam, etc. Idem etiam venerabilis episcopus istam novam basilicam inchoavit; sed a successore ejus, avunculo videlicet nostro domino Berhardo episcopo, honorifice perfecta est. Qui etiam temporibus Caroli regimen istius ecclesiae suscepit, et usque ad tempus Ludovici Germanici regis eam feliciter gubernavit. Nam, ut pauca de felicibus ejus actibus ad memoriam reducamus, iste inclytus pastor dominus Bechardus, avunculus videlicet noster, in ecclesiasticis disciplinis ultra quam credi vel fieri possit ferventissimus exstitit, et episcopale ministerium et religiosam vitam admodum diligens, quam plurima isti Ecclesiae contulit, quae nunc zelo ejus aeternaliter testimonium perhibent. Dedit, etc. In basilica etiam sancti Petri et sancti Vitoni posuit canonicos octo, et dedit illis res quae ad ipsam Ecclesiam pertinent, sicut eas tunc in suo dominatu habebat, decimam quoque arietum, qui ad nostrum opus ex Brasensi centena congruis temporibus accipiuntur. Dedit etiam ad ipsum altare unum sacerdotale vestimentum auro ornatum, platenam scilicet, id est ex dirotano cum guttis, etc. Pallium quoque unum super ipsius sancti patroni posuit glebam, etc.
 
 
-[0504C] {#pl.132.0504c}
+[504C] {#pl.132.504c}
 Nos etiam, qui divina dispositione ejus successor et tempore 25 domini Lodoici regis post avunculum nostrum istam Ecclesiam gubernandam suscepimus, et post mortem ejusdem dominum Carolum fratrem ipsius imperatorem suscepimus, et usque ad tempus domini Arnulphi gloriosissimi regis, nepotis scilicet eorum, jam pervenimus, quidquid mihi commissae ecclesiae in rebus et familiis, in omnibus ornamentis ecclesiasticis, Domino adjuvante, addere potui, huic operi addere saluberrimum duxi. Dedit, etc. Haec omnia solemni more supradictae ecclesiae dominus Carolus imperator delegavit, atque ad habendum perenniter concessit. Arnulphus quoque gloriosissimus rex dedit in proprium per auctoritatis suae praeceptum supradictae ecclesiae abbatiam, quae vocatur Montisfalconis, quae est in honore sancti Germani constructa et in comitatu Dolinensi est sita, cum omnibus et sibi pertinentibus, » etc.
 
 
-[0505A] {#pl.132.0505a}
+[505A] {#pl.132.505a}
 Cum catalogus episcoporum Virdunensium, cui Dado haec addidisse dicitur, deperditus esse videatur, Bertarii breve historiae compendium eo majoris est faciendum. Pauca tantum suo aevo Laurentius illius operi addenda invenit. Hugo Flaviniacensis, Bertarii narratione fundamento posita 26 , multa quidem undique collegit et uberiorem rerum Virdunensium segetem posteris tradidit, sed plerumque falsa, fabulosa et historiae nomine indigna consarcinavit. Etiam Vitae S. Pauli scriptor Bertarium antiquitatis non spernendae auctorem laudat, sed et negligentiae arguit, quippe qui non omnia sibi comperta scripserit 27 .--Bertarius quo anno obierit non constat. Fortasse etiam sub Barnoino, qui anno 925 episcopatum suscepit, in vivis erat. Hoc enim apud Wasseburgium polyptici Virdunensis ipsius tempore confecti initium legimus:
 
 
-[0505C] {#pl.132.0505c}
+[505C] {#pl.132.505c}
 « Fratribus Virdunensis ecclesiae sub canonica auctoritate in domo beatae virginis Christo servientibus salus continua. Cum multae tribulationes temporibus nostris istud Virdunense praegravarent episcopium, maxime tamen duo immanissimi casus, nostris pravis exigentibus meritis, a proprio dejecerunt statu. Quorum unus accidit, quando tempore venerabilis memoriae Dadonis episcopi ignis exosus totam pene civitatem concremavit, et ecclesiam sanctae Mariae solotenus prostravit. Et proh dolor! omnia ornamenta ecclesiastica, cum armario et apostolicorum privilegiis et episcoporum decretis et chartarum rerum ecclesiasticarum instrumentis atque scriptis, vulgo pulegiis nominatis, flamma consumpsit. Ad cumulum vero tanti mali, succedente in eodem loco nepote domini Dadonis, venerabili episcopo Barnoino, primo ejus ordinationis anno, crudelissima gens Hungarorum improvisa ipsum adiit episcopum, et incensis pene omnibus villis, homines extra oppida repertos aut neci dedit aut captivitati destinavit. His gravibus duabus pressa calamitatibus, congregati simul ejusdem venerabiles et majores natu canonici, scilicet Ewenardus praepositus, Bertarius decanus, cum archidiaconus Leutfredo et Odilone, et cum paucis villanis, qui in fratrum villis de praedicta vastatione remanserant, ne institutio antiqua et redditus villarum atque census earum prorsus ignorando aboleretur, ad communem utilitatem praesentium et futurorum solerti indagatione hoc pulegium super res canonicorum condere operae pretium duxerunt. Pulegium autem, ut mihi videtur, nil aliud significat aut latialiter sonat quam publica lex vel popularis lex. Si quis rectius hoc commentatus fuerit, ego Sarovardus cancellarius jussis praeceptorum meorum obtemperans, qui huic operi me praefecerunt, intellectui ejus humiliter concedo. »
 
 
-[0506A] {#pl.132.0506a}
+[506A] {#pl.132.506a}
 Si Bertarius decanus hic memoratus idem est qui historiographus 28 , quem jam Hattonis tempore adultum vidimus, senex diem obierit necesse est. Sepultus est in coemeterio sancti Vitoni 29 .
 
 
-[0506B] {#pl.132.0506b}
+[506B] {#pl.132.506b}
 Historiam a Bertario incoeptam monachus S. Vitoni 30 usque ad annum 1047, Theoderico episcopo sedente 31 continuavit. De primis saeculi X temporibus nihil fere compertum habuisse videtur, postea vero res Virdunenses, quamvis non copiosa et per partes deducta, satis accurata tamen narratione exposuit, et quae ab aliis audivit 32 aut ipse vidit, florido dicendi genere usus, retulit, sed pariter atque Bertarius rerum gestarum tempora adnotare 33 prorsus fere neglexit. Fontes scriptos praeter diplomata ecclesiis concessa se habuisse, nusquam indicat, neque alia historiae Virdunensis monumenta ipsius tempore exstitisse, verisimile est. Laurentius ejus narrationem postea excepit, Hugo Flaviniacensis partim descripsit, partim auxit. Etiam qui Vitam S. Richardi abbatis composuit 34 ex hoc opere plura hausisse videtur 35 . Cum enim ipse minime Richardum viderit, sed se scripturum esse dicat « quae ab ipsis qui ea viderunt et certissime cognoverunt fideli narratione didicimus, » post Richardi tempora vixisse videtur; continuationis scriptor vero duobus tantum post illius obitum annis Historiae finem imposuit, ita ut Vita illa uti nequiverit.
 
 
-[0506C] {#pl.132.0506c}
+[506C] {#pl.132.506c}
 In hoc opere edendo usus sum codice.
 1) Virdunensi n. 3, mbr., fol. maximi, olim S. Vitoni Virdun., cui 6 folia s. XII, exeuntis inserta sunt, quae fol. 159-162 Bertarii et continuatoris Historiam inter se conjunctam et nullo titulo distinctam continent. Hunc librum optimum, ab urbis Virdunensis bibliothecario viro clarissimo Clouet ejusque filio viro doctissimo et humanissimo, gymnasii et seminarii professore, qui summa liberalitate et singulari urbanitate laboribus meis favit, mecum communicatum, ipse Virduni constitutus accuratissime cum editis contuli et textum genuinum ex ipso restitui.
 
 
-[0507A] {#pl.132.0507a}
+[507A] {#pl.132.507a}
 2) Virdun. n. 36, mbr., s. XIII, fol. min., f. 116 sqq. idem Bertarii et continuatoris opus continet, sed valde mutatum 36 , erroribus et mendis depravatum, ita ut verbis emendandis vix singulis quibusdam locis adhiberi potuerit. Codex, qui monasterii S. Pauli fuisse videtur, ad finem quaedam de ecclesia S. Agerici, monasterio illi subtracta, addit, quae praetermittere nolui.
 
 
-[0508A] {#pl.132.0508a}
+[508A] {#pl.132.508a}
 Bertarii Historiam a Wasseburgio saepius allatam primus D' Achery Spicileg. vol. XII, p. 251) a Barth. Senocq Virdunensi ex codice S. Vitoni descriptam sibique transmissam edidit ipsique continuationem subjecit. Inde Calmet (Hist. Loth. tom. I, Probatt. p. 194) et de la Barre in secunda Spicilegii editione (II, p. 234) utrumque opus repetiverunt. Gallica versio, a J.-J. Caiot confecta, anno 1775 Virduni prodiit 37 .
 
 
-[132] {#pl.132.132}
+[132] {#pl.132.132.2}
 Praef. Hugo Flav. ap. Labbeum I, p. 123. C. 2, 3. C. 19. Wassebourg, premier volume des Antiquitez de la Gaule Belgicque, f. 174, ipsum Dadonis capellanum dicit, qua fultus auctoritate nescio. Praef. Eum Dadonis rogatu hoc munus suscepisse, Vitae S. Pauli auctor dicit Mabill. Acta II, p. 272. Annum 893 ipse Dado 13 ordinationis suae numerat; cf. infra. Obiit antecessor ejus die Dec. 31, anno ut videtur 879. Rivet, Hist. litt. VI, 154, Dadonem jam anno 879 electum esse putavit, cum anno 2 suae ordinationis a Ludovico rege, anno 882 mortuo, diploma acceperit (Bert. c. 20) ; sed non duobus annis expletis, sed secundo anno factum esse, Bertarius diserte dicit. Ipsum diploma deperditum dolemus. « Vestro tempore per triginta et sex annos . . . nobis multa venerunt prospera; nunc autem . . . principalis ecclesia nostra igne succensa. » Praef. Hugo Flav., p. 123, per 35 annos legit ideoque pergit: cum 36 anno, etc., Laurentius vero (Praef.) Dadonis a 37 incendium accidisse dicit. Breviato sermone, praef.; mira brevitate, Vita S. Pauli ap. Mabill. Acta II, p. 272. Ideo Laurentius hoc opus catalogum, codices excerptum nominant. C. 1. C. 1. C. 3. C. 4. C. 5. Etiam in Fredegarii historia epitomata nonnisi brevis hujus rei notitia reperitur. Cf. quae notavi ad c. 5, 6. Exempli gratia, quae apud Gregorium IX, 8 sqq. leguntur. C. 7. C. 6. C. 7 fin. C. 4, 12. C. 8, 12. Nullum hujus scripti, si integrum exstaret pretiosissimi, in bibliotheca Virdunensi vestigium reperi; fragmentum vero genuinum esse minime dubito. Annus 893. Arnulfi est sextus, indict. 11. ipse ed. Quae ex illo, cujus « memorialis antiquitas » magnam apud ipsum parabat auctoritatem, descripsit, apud Bert. c. 4 leguntur. « Haec ita se habere, ipsius viri auctoritas et non spernenda antiquitas satis fidei ad id credendum videtur conferre. Sed quod ipse prosequitur (c. 8) , multa se legisse et picta vidisse, quae per negligentiam non sunt scripta, ipse quoque negligentiae nota redarguitur, cum de scriptis vel de visis pictum ad aedificationem posterorum conscribere neglexerit.--Mabill. Acta II, p. 273. Ita Wassebourg f. 174. Hugo Flav., p. 123.--In diplomate Othonis II ecclesiae S. Vitoni molendinum a Bertario canonico datum confirmatur. C. 9. C. 11. « Multis referentibus audivi, » c. 2; « ab abbate istius loci audivi, » c. 3. In his definiendis multum laboravi; quae Wassebourg habet plerumque nullo fundamento nituntur. Calmet haec exscripsit novisque erroribus auxit. Historiam Virdunensem a Roussel conscriptam neque in regia neque in Gottingensi bibliotheca inveni. Mabillon. Acta VI, 1, p. 519. C. 4, 5, 9. Ex Cont. c. 9, 20. Ex Cont. c. 11. Ita c. 2 fin. mutatum legitur: « Ad quod miraculum domnus episcopus Hatto eadem veniens die, simul cum illo vidimus crura ejus et coxam ejus usque ad natem excoriatas, et quasi nil aliud habuisset nisi ossa in crura et in coxa. Et qui vix in vehiculo venerat, jam senex et plenus dierum, pedes et sanus reversus est. » C. 4 initio: « Defuncto autem sancto Firmino, habitatores istius civitatis rebellaverunt contra Lodtharium Francorum regem. Qui cum ab eo, » etc. Almanach historique de la ville et du diocèse de Verdun, 1775, 12o, p. 67.

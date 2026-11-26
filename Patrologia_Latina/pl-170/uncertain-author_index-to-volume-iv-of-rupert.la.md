@@ -1,17 +1,17 @@
 ---
-id: pl.170.1315
-sigla: pl.170.index-to-volume-iv-of-rupert
+id: pl.170.1315.la
+work: pl.170.1315
 title: "Index to volume IV of Rupert"
-work: "Index to volume IV of Rupert"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 170"
+authority-type: father
+edition: "PL 170"
 columns: "170"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1315.xml)"
 status: current
-anchors: "sigla.reference — {#pl.170.colN}"
+anchors: "migne-column — {#pl.170.colN}"
 ---
 
 # Index to volume IV of Rupert
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.170.colN}"
 **Author**: Uncertain author  
 **Series**: PL 170  
 **Columns**: 170  
-
 [170] {#pl.170.170}
 Index in tomum IV Ruperti
 INDEX IN TOMUM QUARTUM RUPERTI. Revocatur lector ad numeros crassiores textui insertos.
@@ -86,5 +85,5 @@ U
 V Terra tremet, et quiescet, id est impii terrebuntur, et nocere desinent, 93. Testimonia Trinitatis in Veteri Testamento, praecipue in Genesi, 134. Thamar de Juda concipiens, Ecclesia de gentibus est mystice, 107. Tobias typus prudentiae, 147. Tractus can us tristitiae; Alleluia jubilus laetitiae, 43. Tractus lugentium, graduale poenitentium lamentum est, 62. Traditiones hominum praeferebant Pharisaei traditionibus Dei, 50. Transitus per mare Rubrum figura baptismi, 84. Tres pueri in fornace, martyrum victorias praefiguraverunt, 58. Triduum Christi in sepulcro, tribus temporibus mundi datum est, 87. Trium personarum appropriata nomina; Pater, vita; Filius, sapientia, S. S. amor, 124. Trinitatis opera personis appropriata quidem, sed indivisa sunt, 85. Trinitatis sacramenta tum in vita, tum in morte Christi, 87. Trinitas unus Deus, et solus quidem, sed non solitarius, 131. Trinitas longe supra dialectico, intellectum, 132. Trinitas effigies in creatura rationali, 135. Trinitatis fides in antiquis patribus, 137. Tunica vestis episcopi non presbyteri rationem sublimium significat, 11. Tunica inconsutilis innuit, ne Scriptura haeresibus scindatur, 11. Typus diaboli Nabuchodonosor, 227. Typus Ecclesiae in Veteri Testamento, 234. Unguentum est Spiritus S., caput Christus, barba apostoli, vestimentum Ecclesia, 11. Unguentum Mariae Magdalenae mysticum, 17. Utiliter mors homini infertur, 236. Urias, id est lux mea Dei, superbum populum Judaeorum praesignavit, 130. Uxor Job Dina filia Jacobi, 246. Vela cur ante altaris dependent in Quadrag., 45. Velata facies Christi a Judaeis, ne videant eam, 72. Venditi fuimus miserabili venditione, redempti gratis a Christo, 62. Veritas defendenda, 248. Nullus nisi ab ipsa Veritate docetur, 358. Vesperarum magna et multa mysteria, 8. Vesperae et Matutinae habent VIII partes, reliqua solum VII, 8. Viduam mortuum plangens filium Ecclesia est, et ordo praelatorum, 144 . Vigiliae nocturnae cur in tres nocturnos dispertiuntur, 8. Virga Aaron et Moysi eadem fuit, 315 . Virga paternae disciplinae, 227 . Virginitas amittitur per sodomiam, 324 . Virginitas salva judicatur, quandiu corporis integritas retinetur, 325 . In superbo animo periclitatur, 326 . Virginitas mentis amittitur per concupiscentiam viri vel feminae, 326 . An illa de cujus corruptione non constat nec infamis est, consecrari possit in monasterio, 330 . Quae per vim corrupta, censetur posse coronari, 330 . Virgineus partus Mariae per cereleos designatur, 4. Viri sancti flagellantur in hac vita, 233 . Vita vera sapientis, 236 . Vitae contemplativae duo ordines sunt, alter justorum, alter poenitentium, 308 . Vita animalis quinque sensibus fungitur, sed haec in sacrificio non est, 19 . Vita divina omnibus subtilior, et simplicior est, ideo nullius capax, 133 . Vita rationabili creaturae capabilis est, 133 . Qui nolunt esse juniores, et humiliores convincuntur non habere vitam sanctam, et sanctos mores, 363 . Multiplex inconvenientia sequitur, si miraculis coruscando, praedicando, baptizando, apostolica vita accipiatur, 364 . Voluntas boni homini, vel angelo non inest naturaliter, sed per gratiam Dei, 284 . Voluntas mala hominis tendit ad nihilum, 283 . Voluntatis Divinae distinctio, qua dicitur una malum approbare, alteram malum permittere rejicitur, 273 . Voluntas Dei coacta non est, 275 . Quaestiones curiosae de ea non movendae, 275 . Vox cujusdam regis Vahae, 238 .
 
 
-[170] {#pl.170.170}
+[170] {#pl.170.170.2}
 In this index, Arabic numbers refer to column numbers printed in the text in bold type.

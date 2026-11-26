@@ -1,17 +1,17 @@
 ---
-id: pl.198.3055
-sigla: pl.198.dedication-letter
+id: pl.198.3055.la
+work: pl.198.3055
 title: "Dedication Letter"
-work: "Dedication Letter"
 creator: "Petrus Bellerus"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 198"
+authority-type: father
+edition: "PL 198"
 columns: "198"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3055.xml)"
 status: current
-anchors: "sigla.reference — {#pl.198.colN}"
+anchors: "migne-column — {#pl.198.colN}"
 ---
 
 # Dedication Letter
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.198.colN}"
 **Author**: Petrus Bellerus  
 **Series**: PL 198  
 **Columns**: 198  
-
 [198] {#pl.198.198}
 Epistola dedicatoria
 EPISTOLA DEDICATORIA.
@@ -30,11 +29,11 @@ Amplectere itaque, amplissime praesul, hunc eximium disciplinae regularis praeco
 Amplectantur et hunc SS. pene Patribus parem magistrum stellae se praeeuntis ductu excitati tui celeberrimi monasterii verbi Dei praecones, ex hoc fonte evocati ad cathedras salubrem hauriant undam, cujus irrigatione multiplicentur genimina, pinguescant speciosa deserti, valles abundent frumento, et exsultatione colles accingantur (Psal. LXIV, 11-13) . Bibant limpidam, quam postmodum foras derivent, et in plateis dividant de cisterna sua aquam et fluentam putei sui (Prov. V, 115, 116) , non mendicato vivere opus quibus copiosum domi penus et largae opes.
 
 
-[0011] {#pl.198.0011}
+[11] {#pl.198.11}
 Patere igitur, praesul amplissime, ut tuo decoratus splendore diem orbi faciat et Ecclesiae firmamentum collustret. Typis meis hoc opus commissum gaudeo quam plurimum, partim quia beneficiis ab amplitudine sua in me collatis gratias referre impari, debitorem me saltem suum publice testando dabatur, ut non omnino ingratus viderer, partim quia novo hoc beneficio haereditarium quasi jus mihi manebat et confirmabatur. Ut taceam enim alios ordinis scriptores quamplurimos, a familia nostra excusos, Philippus Bonae Spei abbas, auctor disertissimus, et notissimus Belleriana Opera, ab hinc annis plus minus triginta diem primitus aspexit. Faxit Deus ut talium praesulum exemplo viri, undequaque doctissimi et in omni scientiarum genere versatissimi, quibus per Belgium Candidus scatet ordo totus, arreptis calamis testatum mundo faciant Praemonstratenses, non solum praeclare agere, sed (quod non nemo negare visus) et olim et modo scribere nosse! Talium sane scripta sub prelo nostro sudare semper fuit et est volupe mihi, non alio nobiliori musto torcularia mea redundare gestiunt. In horum evulgationem libens et gaudens, typis, curas, operam, me totum denique ordini candidissimo addico, offero, consecro. Finem facio cum humili osculo manuum amplitudinis suae, quam Deus et Pater universorum in beato et diutino Ecclesiae suae regimine servet incolumem.
 Quod vovet
 Amplissimae paternitatis suae famulus, Petrus BELLERUS.
 
 
-[198] {#pl.198.198}
+[198] {#pl.198.198.2}
 S. Hieron, tom. I, epist. ad Miner. et Alex.

@@ -1,17 +1,17 @@
 ---
-id: pl.146.8040
-sigla: pl.146.on-diverse-prescriptions
+id: pl.146.8040.la
+work: pl.146.8040
 title: "On Diverse Prescriptions"
-work: "On Diverse Prescriptions"
 creator: "Roger"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 146"
+authority-type: father
+edition: "PL 146"
 columns: "146"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/8040.xml)"
 status: current
-anchors: "sigla.reference — {#pl.146.colN}"
+anchors: "migne-column — {#pl.146.colN}"
 ---
 
 # On Diverse Prescriptions
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.146.colN}"
 **Author**: Roger  
 **Series**: PL 146  
 **Columns**: 146  
-
 [146] {#pl.146.146}
 De diversis praescriptionibus
 ROGERIUS DE DIVERSIS PRAESCRIPTIONIBUS.( Tractatus tractatuum, tom. XVII, folio 48.)
@@ -330,7 +329,7 @@ CATALOGUS PRAESCRIPTIONUM D. ROGERII.
 Est praescriptio trium dierum, ut in advocato, cui licet infra triduum errorem corrigere, ut cap. De erro advoc.
 
 
-[1501C] {#pl.146.1501c}
+[1501C] {#pl.146.1501c.2}
 Est 10 dierum, ut de appellationibus hodie, ut in authen. de ap. in prin. et ff. de iti. actuque pri. l. I.
 Est 15 dierum, ut cum testes producuntur, ut cap. De test., l. Si quando.
 Est 20 dierum in eo qui vult litem contestari, ut in auth. de exhi. et intro re. § illud quoque.
@@ -344,7 +343,7 @@ Est 80 dierum quae marito objicitur jure mariti accusare volenti, ut cap. ad jul
 Est centum dierum ad petendam bonorum possessionem, ut cap. Qui admit. ad bo. poss. l. Si bonorum.
 
 
-[1502C] {#pl.146.1502c}
+[1502C] {#pl.146.1502c.2}
 Est duorum vel quatuor mensium, si promisisti te exhibiturum sine scriptis, ut ff. De re judic. l. Debitoribus.
 Est sex mensium, ut redhibitoria; cap. De aedil. edic. l. II.
 Est octo mensium ad faciendum inventarium, ut cap. De jure del. l. Scimus.
@@ -387,5 +386,5 @@ Sunt et aliae praescriptiones, quae objiciunt volentibus adipisci honorem, ut in
 Sunt et aliae quae longum tempus non habent expressum, ut in usuris, ut de ea dictum est, quae longo tempore stetit, quae non capit certam formam, nisi in libertate, ut ff. De usur. l. Cum in rem verso.
 
 
-[146] {#pl.146.146}
+[146] {#pl.146.146.2}
 Locus mutilus.

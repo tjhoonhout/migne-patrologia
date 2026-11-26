@@ -1,17 +1,17 @@
 ---
-id: pl.063.3277
-sigla: pl.63.on-arithmetic
+id: pl.063.3277.la
+work: pl.063.3277
 title: "On Arithmetic"
-work: "On Arithmetic"
 creator: "Boethius"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 63"
+authority-type: father
+edition: "PL 63"
 columns: "63–1164D"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3277.xml)"
 status: current
-anchors: "sigla.reference — {#pl.63.colN}"
+anchors: "migne-column — {#pl.63.colN}"
 ---
 
 # On Arithmetic
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.63.colN}"
 **Author**: Boethius  
 **Series**: PL 63  
 **Columns**: 63–1164D  
-
 [63] {#pl.63.63}
 De arithmetica
 AN. MANL. SEV. BOETII DE ARITHMETICA LIBRI DUO,

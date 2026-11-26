@@ -1,17 +1,17 @@
 ---
-id: pl.202.942
-sigla: pl.202.on-the-abbots-of-mont-saint-michel
+id: pl.202.942.la
+work: pl.202.942
 title: "On the Abbots of Mont Saint-Michel"
-work: "On the Abbots of Mont Saint-Michel"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 202"
+authority-type: father
+edition: "PL 202"
 columns: "202–1328B"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/942.xml)"
 status: current
-anchors: "sigla.reference — {#pl.202.colN}"
+anchors: "migne-column — {#pl.202.colN}"
 ---
 
 # On the Abbots of Mont Saint-Michel
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.202.colN}"
 **Author**: Uncertain author  
 **Series**: PL 202  
 **Columns**: 202–1328B  
-
 [202] {#pl.202.202}
 De abbatibus Montis S. Michaelis
 DE ABBATIBUS MONTIS SANCTI MICHAELIS IN PERICULO MARIS.

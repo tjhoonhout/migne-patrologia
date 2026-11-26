@@ -1,17 +1,17 @@
 ---
-id: pg.050.752
-sigla: pg.50.note-on-the-two-homilies-on-prayer
+id: pg.050.752.grc
+work: pg.050.752
 title: "Note on the Two Homilies on Prayer"
-work: "Note on the Two Homilies on Prayer"
 creator: "John Chrysostom"
 language: grc
 original-language: yes
-authority-type: patristic
-volume: "PG 50"
+authority-type: father
+edition: "PG 50"
 columns: "773"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Graeca (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pg/752.xml)"
 status: current
-anchors: "sigla.reference — {#pg.50.colN}"
+anchors: "migne-column — {#pg.50.colN}"
 ---
 
 # Note on the Two Homilies on Prayer
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pg.50.colN}"
 **Author**: John Chrysostom  
 **Series**: PG 50  
 **Columns**: 773  
-
 [773] {#pg.50.773}
 
 ### IN DUAS DE PRECATIONE HOMILIAS

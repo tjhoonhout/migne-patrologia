@@ -1,17 +1,17 @@
 ---
-id: pl.143.6344
-sigla: pl.143.sermon-on-the-octave-of-st-mark
+id: pl.143.6344.la
+work: pl.143.6344
 title: "Sermon on the octave of St. Mark"
-work: "Sermon on the octave of St. Mark"
 creator: "Leo of Atina"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 143"
+authority-type: father
+edition: "PL 143"
 columns: "143–1430B"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6344.xml)"
 status: current
-anchors: "sigla.reference — {#pl.143.colN}"
+anchors: "migne-column — {#pl.143.colN}"
 ---
 
 # Sermon on the octave of St. Mark
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.143.colN}"
 **Author**: Leo of Atina  
 **Series**: PL 143  
 **Columns**: 143–1430B  
-
 [143] {#pl.143.143}
 Sermo in octava S. Marci
 DOMNI LEONIS SERMO IN OCTAVA S. MARCI EPISCOPI ET MARTYRIS.

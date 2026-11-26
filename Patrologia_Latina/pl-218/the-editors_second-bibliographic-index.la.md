@@ -1,17 +1,17 @@
 ---
-id: pl.218.3960
-sigla: pl.218.second-bibliographic-index
+id: pl.218.3960.la
+work: pl.218.3960
 title: "Second Bibliographic Index"
-work: "Second Bibliographic Index"
 creator: "The Editors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 218"
+authority-type: father
+edition: "PL 218"
 columns: "218–1184"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3960.xml)"
 status: current
-anchors: "sigla.reference — {#pl.218.colN}"
+anchors: "migne-column — {#pl.218.colN}"
 ---
 
 # Second Bibliographic Index
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.218.colN}"
 **Author**: The Editors  
 **Series**: PL 218  
 **Columns**: 218–1184  
-
 [218] {#pl.218.218}
 Index bibliographicus alter
 XXIII. INDEX BIBLIOGRAPHICUS ALTER SPECIATIM COMPLECTENS AUCTORES QUI DE VITA ET OPERIBUS SS. PATRUM, DOCTORUM ET SCRIPTORUM ECCLESIASTICORUM EGERUNT.

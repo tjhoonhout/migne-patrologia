@@ -1,17 +1,17 @@
 ---
-id: pl.148.3106
-sigla: pl.148.on-avoiding-reordination-and-on-the-salvation-of-infants
+id: pl.148.3106.la
+work: pl.148.3106
 title: "On Avoiding Reordination and on the Salvation of Infants"
-work: "On Avoiding Reordination and on the Salvation of Infants"
 creator: "Bernold of Constance"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 148"
+authority-type: father
+edition: "PL 148"
 columns: "148"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3106.xml)"
 status: current
-anchors: "sigla.reference — {#pl.148.colN}"
+anchors: "migne-column — {#pl.148.colN}"
 ---
 
 # On Avoiding Reordination and on the Salvation of Infants
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.148.colN}"
 **Author**: Bernold of Constance  
 **Series**: PL 148  
 **Columns**: 148  
-
 [148] {#pl.148.148}
 De reordinatione vitanda et de salute parvulorum
 BERNALDI TRACTATUS DE REORDINATIONE VITANDA, ET DE SALUTE PARVULORUM, QUI AB EXCOMMUNICATIS BABTIZATI SUNT, Ad Gebhardum episcopum Constantiensem
@@ -79,5 +78,5 @@ IX. Adhuc fortasse et hoc objicitur quod SS. Patres parvulos in haeresi baptizat
 X. Haec ergo ego vester cliens vestrae paternitati libentissime obediens breviter et fideliter notare festinavi, quae vobis futura in synodo necessaria non dubitavi. Deus autem pacis et solatii iter vestrum in sua prosperitate disponat, vestramque beatitudinem semper incolumem nobis cito reducere dignetur, domine Pater amantissime.
 
 
-[148] {#pl.148.148}
+[148] {#pl.148.148.2}
 Gehbardus hujus nominis tertius, de quo jam col. 1237, dictum, ab Urbano II legati apostolici dignitate auctus fuit, uti refert Bernoldus in Chronico ad ann. 1089, ipsa hac de re Urbani epistola legitur appud Labbeum, t. X, pag. 444. Quale fuerit Romanum hoc concilium, cui interesse voluit Gebhardus, compertum haud est, illum saltem ante annum 1100 Romam venisse nuspiam prodit Bernaldus in Chronico. Forte ad illud anni 1099 ire disposuerat, sed ab Heinricianis impeditus demum Heinrico mortuo et pace reddita ann. 1105 ab Heinrico V Romam missus anno sequente synodo Guastallensi a Paschali II celebratae interfuisse dicitur in Gallia Christiana (t. V, pag. 911) , ubi illa de schismaticis ordinatis in Ecclesiae communionem recipiendis quaestio tractata et ita definita est, prout jam antea Bernoldus in hac sua epistola consuluerat. Hic non erat Novatus Africanus, sed Novatianus presbyter Romanus, quos ab invicem distinguendos esse observat Petavius, in suis ad S. Epiphanium haeresi 59 animadversionibus (EPIPH. Opp., t. II, pag. 226) . Sic a Catholicis appellabantur, qui adhaerebant Guiberto antipapae sub nomine Clementis III, quorum tamen dispar a Novatianis fuit causa; cum hi haeretici quoque essent, isti tantum schismatici. Hic in codice nostro quaedam omissa sint necesse est; quae enim hic sequuntur, neque ad Novatianum neque ad Innocentium pertinent, sed ad Gregorii Magni tempora, et ad ordinationem Maximi Salonitani episcopi, de qua idem Gregorius (l. IV, epist. 20) : Nos consecrationem dicere nullo modo possumus, quia ab excommunicatis hominibus est celebrata. Hunc ipsum tamen Maximum postea cum ordine recepit (l. IX, epist. 81) . Decretalis vero Sicut, dist. 68, c. 1 desumpta est ex ejus epistola (l. II, epist. 46) ad Joannem Ravennatensem. Integrum canonem haud retulit Bernaldus, sequitur enim: Nisi utique constiterit, quod ab haereticis ordinationem habeat; qui enim ab eis baptizati et ordinati sunt, ut fideles vel clerici sint, fieri non potest. Vid. Drouven De re sacram., t. II, pag. 275. Varians haec codicis nostri lectio toti contextui magis apta videtur, ac illa in editis, ubi pro nullis sensu plane contrario legitur omnibus. Can. 14, Labb., t. II, pag. 1644, et can 47, ibid., pag. 1072.

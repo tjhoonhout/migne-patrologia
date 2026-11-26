@@ -1,17 +1,17 @@
 ---
-id: pl.095.7076
-sigla: pl.95.admonition-to-the-reader-on-the-historia-miscella
+id: pl.095.7076.la
+work: pl.095.7076
 title: "Admonition to the Reader on the Historia Miscella"
-work: "Admonition to the Reader on the Historia Miscella"
 creator: "Ludovico Antonio Muratori"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 95"
+authority-type: father
+edition: "PL 95"
 columns: "95"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7076.xml)"
 status: current
-anchors: "sigla.reference — {#pl.95.colN}"
+anchors: "migne-column — {#pl.95.colN}"
 ---
 
 # Admonition to the Reader on the Historia Miscella
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.95.colN}"
 **Author**: Ludovico Antonio Muratori  
 **Series**: PL 95  
 **Columns**: 95  
-
 [95] {#pl.95.95}
 Monitum
 LECTORI MONITUM.

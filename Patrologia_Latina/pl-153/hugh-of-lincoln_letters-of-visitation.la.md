@@ -1,17 +1,17 @@
 ---
-id: pl.153.5911
-sigla: pl.153.letters-of-visitation
+id: pl.153.5911.la
+work: pl.153.5911
 title: "Letters of Visitation"
-work: "Letters of Visitation"
 creator: "Hugh of Lincoln"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 153"
+authority-type: father
+edition: "PL 153"
 columns: "153–1113D"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5911.xml)"
 status: current
-anchors: "sigla.reference — {#pl.153.colN}"
+anchors: "migne-column — {#pl.153.colN}"
 ---
 
 # Letters of Visitation
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.153.colN}"
 **Author**: Hugh of Lincoln  
 **Series**: PL 153  
 **Columns**: 153–1113D  
-
 [153] {#pl.153.153}
 Litterae in visitatione
 BEATI HUGONIS LINCOLNIENSIS EPISCOPI LITTERAE CONSTITUTIONUM IN VISITATIONE.( Monasticon Anglic., I, 924. edit. 1682.)

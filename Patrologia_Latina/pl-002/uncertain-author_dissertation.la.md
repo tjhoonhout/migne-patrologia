@@ -1,17 +1,17 @@
 ---
-id: pl.002.1073
-sigla: pl.2.dissertation
+id: pl.002.1073.la
+work: pl.002.1073
 title: "Dissertation"
-work: "Dissertation"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 2"
+authority-type: father
+edition: "PL 2"
 columns: "2–1208D"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1073.xml)"
 status: current
-anchors: "sigla.reference — {#pl.2.colN}"
+anchors: "migne-column — {#pl.2.colN}"
 ---
 
 # Dissertation
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.2.colN}"
 **Author**: Uncertain author  
 **Series**: PL 2  
 **Columns**: 2–1208D  
-
 [2] {#pl.2.2}
 Dissertatio
 DISSERTATIO, DE AFFINITATE INTER BAPTISMUM ET POENITENTIAM, SEQUENTIS LIBRI AUTHORE, ET EJUSDEM SCRIPTI TEMPORE.

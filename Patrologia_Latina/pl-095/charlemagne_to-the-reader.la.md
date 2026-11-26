@@ -1,17 +1,17 @@
 ---
-id: pl.095.3485
-sigla: pl.95.to-the-reader
+id: pl.095.3485.la
+work: pl.095.3485
 title: "To the reader"
-work: "To the reader"
 creator: "Charlemagne"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 95"
+authority-type: father
+edition: "PL 95"
 columns: "95"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3485.xml)"
 status: current
-anchors: "sigla.reference — {#pl.95.colN}"
+anchors: "migne-column — {#pl.95.colN}"
 ---
 
 # To the reader
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.95.colN}"
 **Author**: Charlemagne  
 **Series**: PL 95  
 **Columns**: 95  
-
 [95] {#pl.95.95}
 Ad lectorem
 Carolus DEI FRETUS AUXILIO REX FRANCORUM ET LANGOBARDORUM AC PATRICIUS ROMANORUM, RELIGIOSIS LECTORIBUS NOSTRAE DITIONI SUBJECTIS.

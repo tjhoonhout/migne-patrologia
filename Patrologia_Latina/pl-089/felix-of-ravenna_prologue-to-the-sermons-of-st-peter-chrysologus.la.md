@@ -1,17 +1,17 @@
 ---
-id: pl.089.4837
-sigla: pl.89.prologue-to-the-sermons-of-st-peter-chrysologus
+id: pl.089.4837.la
+work: pl.089.4837
 title: "Prologue to the Sermons of St. Peter Chrysologus"
-work: "Prologue to the Sermons of St. Peter Chrysologus"
 creator: "Felix of Ravenna"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 89"
+authority-type: father
+edition: "PL 89"
 columns: "89"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4837.xml)"
 status: current
-anchors: "sigla.reference — {#pl.89.colN}"
+anchors: "migne-column — {#pl.89.colN}"
 ---
 
 # Prologue to the Sermons of St. Peter Chrysologus
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.89.colN}"
 **Author**: Felix of Ravenna  
 **Series**: PL 89  
 **Columns**: 89  
-
 [89] {#pl.89.89}
 Prologus ad sermones S. Petri Chrysologi
 FELICIS RAVENNATENSIS EPISCOPI PROLOGUS AD SERMONES S. PETRI CHRYSOLOGI.(Oudin., Comment. de Script. Eccles. tom. I.)

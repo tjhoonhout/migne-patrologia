@@ -1,17 +1,17 @@
 ---
-id: pl.185.7008
-sigla: pl.185.description-of-the-cistercian-journey
+id: pl.185.7008.la
+work: pl.185.7008
 title: "Description of the Cistercian Journey"
-work: "Description of the Cistercian Journey"
 creator: "Joseph Meglinger"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 185"
+authority-type: father
+edition: "PL 185"
 columns: "185–1622A"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7008.xml)"
 status: current
-anchors: "sigla.reference — {#pl.185.colN}"
+anchors: "migne-column — {#pl.185.colN}"
 ---
 
 # Description of the Cistercian Journey
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.185.colN}"
 **Author**: Joseph Meglinger  
 **Series**: PL 185  
 **Columns**: 185–1622A  
-
 [185] {#pl.185.185}
 Descriptio itineris Cisterciensis
 DESCRIPTIO ITINERIS CISTERCIENSIS Quod ad Comitia generalia ejusdem sacri Ordinis, faventibus Superis feliciter expedivit F. JOSEPH MEGLINGER, Religiosus Sacerdos monasterii B. Mariae de Maris Stella, vulgo Wettingen, mense Maio anni 1667. (Lucernae, typis Godofredi HAUTT, in-32.)

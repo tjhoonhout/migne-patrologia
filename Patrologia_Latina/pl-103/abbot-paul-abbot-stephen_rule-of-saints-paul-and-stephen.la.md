@@ -1,17 +1,17 @@
 ---
-id: pl.103.7403
-sigla: pl.103.rule-of-saints-paul-and-stephen
+id: pl.103.7403.la
+work: pl.103.7403
 title: "Rule of Saints Paul and Stephen"
-work: "Rule of Saints Paul and Stephen"
 creator: "Abbot Paul; Abbot Stephen"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 103"
+authority-type: father
+edition: "PL 103"
 columns: "103"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7403.xml)"
 status: current
-anchors: "sigla.reference — {#pl.103.colN}"
+anchors: "migne-column — {#pl.103.colN}"
 ---
 
 # Rule of Saints Paul and Stephen
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.103.colN}"
 **Author**: Abbot Paul; Abbot Stephen  
 **Series**: PL 103  
 **Columns**: 103  
-
 [103] {#pl.103.103}
 Regula SS. Pauli et Stephani
 SANCTORUM PAULI ET STEPHANI ABBATUM REGULA AD MONACHOS.

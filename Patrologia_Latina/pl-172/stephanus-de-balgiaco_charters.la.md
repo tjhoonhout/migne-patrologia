@@ -1,17 +1,17 @@
 ---
-id: pl.172.8438
-sigla: pl.172.charters
+id: pl.172.8438.la
+work: pl.172.8438
 title: "Charters"
-work: "Charters"
 creator: "Stephanus de Balgiaco"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 172"
+authority-type: father
+edition: "PL 172"
 columns: "172"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/8438.xml)"
 status: current
-anchors: "sigla.reference — {#pl.172.colN}"
+anchors: "migne-column — {#pl.172.colN}"
 ---
 
 # Charters
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.172.colN}"
 **Author**: Stephanus de Balgiaco  
 **Series**: PL 172  
 **Columns**: 172  
-
 [172] {#pl.172.172}
 Chartae
 STEPHANI DE BALGIACO CHARTAE.
@@ -82,5 +81,5 @@ Laici: Mainus major, Umbertus cellerarius, Petrus de Ulgus, Tebbaldus Cambosius 
 Acta est indictione sexta, epacta prima, Ludovico rege Francorum regnante, Stephano Aeduorum episcopo pontificatue, amen.
 
 
-[172] {#pl.172.172}
+[172] {#pl.172.172.2}
 Hoc decretum in chartario Ungiaci sequitur ejus fundationem. Dux monachus, de quo hic fit mentio, fuit Hugo I, dux Burgund., qui liberis carens, principatum abdicavit in gratiam fratris sui Odonis, et Cluniaci monachum professus est an. 1097. And. [DUCHESNE.]

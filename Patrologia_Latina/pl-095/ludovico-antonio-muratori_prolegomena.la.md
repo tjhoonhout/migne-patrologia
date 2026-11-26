@@ -1,17 +1,17 @@
 ---
-id: pl.095.7088
-sigla: pl.95.prolegomena
+id: pl.095.7088.la
+work: pl.095.7088
 title: "Prolegomena"
-work: "Prolegomena"
 creator: "Ludovico Antonio Muratori"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 95"
+authority-type: father
+edition: "PL 95"
 columns: "95"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7088.xml)"
 status: current
-anchors: "sigla.reference — {#pl.95.colN}"
+anchors: "migne-column — {#pl.95.colN}"
 ---
 
 # Prolegomena
@@ -19,20 +19,19 @@ anchors: "sigla.reference — {#pl.95.colN}"
 **Author**: Ludovico Antonio Muratori  
 **Series**: PL 95  
 **Columns**: 95  
-
 [95] {#pl.95.95}
 Prolegomena
 AD PAULI DIACONI LANGOBARDICAM HISTORIAM PROLEGOMENA.(Muratori, Rerum Italicarum Script.) L. A. Muratorii praefatio.
 Paulus, quem vulgo Diaconum eruditi appellant, natione Langobardus, patrem habuit Warnefridum; quae causa est, ut etiam Warnefridi cognomento donetur. Ipso teste lib. IV, cap. 39, de Gest. Langob. Ejus abavus Leuphis ex Langobardorum genere cum eis in Italiam venit. Proavus Lupicis in Castro Forojuliensi in provincia Venetiae, cum lares fixisset, inde in captivitatem ab Avaribus ductus, tandem Forum Julii reversus, res et familiam ibi reparavit. « Hic, ait idem Paulus, genuit avum meum Arichim, Arichis vero patrem meum Warnefrid, Warnefrid ex Theudelinda conjuge sua genuit me Paulum, meumque germanum Arichim, qui nostrum avum cognomine retulit. » Forojulii natum et ipsum Paulum, auctor est Herkempertus, uno tantum saeculo ab eo distans, in fusiore Historia Langobardorum apud Camillum Peregrinum, ubi Diaconum Paulum laudat, « qui fuit ortus ex Forojuliensi civitate. » At in ejus epitaphio Hildericus abbas, discipulus olim Pauli ipsius, ipsum genitum dicit, « nitidos ubi saepe Timavi amnis habet cursus; » quae verba Aquileiam potius designare videntur patriam Pauli. Hinc autem factum ut apud plerosque Diaconus Aquileiensis appelletur, quo tamen nomine fortasse non illius patria, sed Ecclesia cujus clero se addixit, indicatur; Forum enim Julii aeque, ac Aquileia uni episcopo, seu patriarchae subest. Adolescens Ticinum profectus, et in regali aula educatus se litterarum studio totum dedit, charus propterea Ratchisio, Cuniberto, et Desiderio Langobardorum regibus. Si fides Leoni Marsicano, in Chronico Casinensi, lib. I, cap. 15, capta a Carolo Magno Papia, et Langobardorum viribus omnino accisis, Paulus in Franciam ductus eidem regi Carolo familiaris admodum fuit. At cum ab aemulis excitata calumnia accusatus deinde fuisset conceptae in Carolum conjurationis, et obduratae fidei in Desiderium olim regem suae gentis, Carolo mandante, in Diomedis insulam relegatus fuit. Post aliquot exsilii annos inde fugiens, apud Arichisium Beneventi ducem magno in honore vixit, atque eo tandem principe e vivis sublato, in sacra Casini montis solitudine monachus factus, ibi reliquum vitae cursum piissime consummavit. Leonem Marsicanum, clausis oculis, in ejusmodi narratione descripserunt subsecuti scriptores. At celeberrimus Mabillonius, in Annal. Benedictin., ad ann., Ch. 777, inter veterum fabellas hocce Pauli exsilium referendum censet. Quod extra dubitationis aleam est, Casinatibus monachis se adjunxit Diaconus, atque in eo monasterio Idibus Aprilis circiter annum Christianae aerae 799 diem clausit extremum.
 
 
-[0420A] {#pl.95.0420a}
+[420A] {#pl.95.420a}
 Variis scriptis Paulus Diaconus suam apud posteros famam propagavit. Nempe reliquit Appendicem ad Eutropii Historias, a Valentiniano et Valente Augustis deductam usque ad Justinianum, de qua jam supra egimus in 1 Praefatione ad Historiam Miscellam. Libellum quoque, seu Historiam episcoporum Metensium, rogatus ab Angelramno ejus urbis episcopo, scripsit. Tum Vitam sancti Gregorii Magni papae; et praeter Homiliam de sancto Benedicto, seorsum editam, Homiliarium prolixum jussu Caroli Magni concinnavit, ad totius anni festa accommodatum, et decerptum ex homiliis sanctorum Ambrosii, Augustini, Hieronymi, Origenis, Leonis, Bedae, etc. Quae omnia publicis typis edita habentur, ut et quaedam epistolarum fragmenta, a Baluzio evulgata. Eidem quoque tribuuntur Vita, sive passio sancti Cypriani, Vitae sanctorum Benedicti, Mauri, et Scholasticae virginis, Carmen de eadem sancta Scholastica, et Hymni quidam, quos inter celebris in honorem sancti Johannis Baptistae nempe, Ut queant laxis, etc. Sed haec incerta. Vita sancti Arnulphi apud Bedam eidem Paulo Diacono tributa, non alia est ac quae legitur in Historia episcoporum Metensium. Dicitur etiam litteris consignasse Commentarium in Regulam sancti Benedicti, qui in quibusdam Codicibus mss. occurrit; verum vir cl. Mabillonius Hildemaro potius tribuendum hoc opus contendit. Si Galesinio credimus, Historiam quoque episcoporum Papiensium Paulus reliquit. Galesinium ego tanti non facio, ut eumdem in hac re judicem idoneum putem. Certe nemo alius hanc aut antea, aut postea vidit, et ne ipsi quidem Ticinenses, quorum tamen intererat aut servare, aut redimere opellam sibi gratissimam. Fragmenta alia operum Pauli Diaconi innuit Joannes Baptista Marus, in notis ad opusculum Petri Diaconi de Viris illustr. Casin.
 
 
-[0421A] {#pl.95.0421a}
+[421A] {#pl.95.421a}
 Quod est ad Historiam, seu libros sex, de Gestis Langobardorum, quam nunc recudimus, certissimum auctorem illa habet Paulum nostrum, eamque ille scripsit postquam monasticam vitam professus fuit. Egregium sane opus, quo sublato, jejuna et manca nimis foret apud Italos Langobardici regni et populi historia. Sunt qui putent eum nil nisi fabulosa enarrasse de origine ac transmigratione Langobardorum, et potissimum Cluverius Pauli Diaconi fidem hic prorsus elevare non dubitat. Et profecto nulla fere populorum, aut familiarum origo est quae fabulis non scateat, et nec ipse Paulus ejusmodi mercibus caret. Attamen tam acri atque ampla sententia minime configenda, et ne in his quidem contemnenda videtur Pauli auctoritas, qui praeterquam quod de gente sua, qua cum floruit, multa rescire potuit, se etiam alibi perquam accuratum, et eruditum exhibet, et prae oculis etiam habuit Historiam Langobardicam, a Secundo Tridentino eodem saeculo scriptam, quo in Italiam Langobardi eruperunt. Prodiit Historia haec Augustae Vindelicae anno 1515, tum Basileae anno 1532, ac deinde Lugduni Batavorum anno 1595. In hisce Editionibus opus in haec verba desiit: Francorum, Avarumque pacem custodiens. At Fridericus Lindenbrogius Editioni Hamburgi anno 1611 fragmentum addidit, quod et Freherus inter Historicos Francicos Hanoviae anno 1613 editos ex Codice ms. Palatino exhibuit. Laciniam eamdem ego quoque in hac Editione attexam, una cum aliis additamentis ab anonymo antiquo factis, et ab eodem Frehero evulgatis. Nihilominus cum in aliis Historiae Langobardicae ms. desideretur fragmentum illud, equidem praestare nolim Paulo nostro sine dubitatione et hoc esse tribuendum. Certe Gruterus de hoc supplemento agens exstare ait ipsum in unico illo ms., « cui tantum quisque tribuat, quantum licet affirmationi testis unius. » Imo eruditissimus Pagius, in Critic. Baron., ad ann. 774, num. 7, « Non dubito, inquit, quin additamentum illud sit alicujus junioris auctoris. » Id autem Pagius ex eo evincit, quod additamenti auctor statuat Papiam debellatam, Desiderium regem captum, finemque habuisse regnum Langobardorum « anno dominicae Incarnationis 773, cum tamen ex communi calculo historicorum veterum ac monumentorum constet ea contigisse anno tantum subsequente, hoc est, 774. Illorum temporum aequalis fuit Paulus Diaconus, imo testis oculatus prostratae gentis suae., ac proinde falli non potuit in assignando anno tam memorabilis excidii. Ad haec Paulus de regibus suis copiose, amice, atque honorifice semper locutus est; fragmenti autem scriptor animo averso ac nimis jejune de postremis regibus scribit; et « Desiderium quemdam ducem Langobardorum, » veluti hominem ignotum, appellat, qui tamen Tusciae dux erat, et novissimus regnum Langobardicum rexit. Tandem, ut hoc moneam, in Bibliotheca sanctorum Patrum, tom. X, impressa legitur Langobardica haec Historia, uti ad calcem Historiae Gothorum a Grotio editae Amstelodami anno 1655, desiderato tamen fragmento Freheriano.
 
 
-[95] {#pl.95.95}
+[95] {#pl.95.95.2}
 Hanc praefationem videsis infra, col. 000.

@@ -1,17 +1,17 @@
 ---
-id: pl.080.3628
-sigla: pl.80.epistle
+id: pl.080.3628.la
+work: pl.080.3628
 title: "Epistle"
-work: "Epistle"
 creator: "Clotaire II of the Franks"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 80"
+authority-type: father
+edition: "PL 80"
 columns: "80"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3628.xml)"
 status: current
-anchors: "sigla.reference — {#pl.80.colN}"
+anchors: "migne-column — {#pl.80.colN}"
 ---
 
 # Epistle
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.80.colN}"
 **Author**: Clotaire II of the Franks  
 **Series**: PL 80  
 **Columns**: 80  
-
 [80] {#pl.80.80}
 Epistola
 EPISTOLA AD ARNULPHUM(Bréquigny Diplom, tom. I.)

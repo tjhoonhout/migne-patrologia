@@ -1,17 +1,17 @@
 ---
-id: pl.078.737
-sigla: pl.78.admonition-on-the-roman-order-xiv-of-giacomo-gaetani
+id: pl.078.737.la
+work: pl.078.737
 title: "Admonition on the Roman Order XIV of Giacomo Gaetani"
-work: "Admonition on the Roman Order XIV of Giacomo Gaetani"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 78"
+authority-type: father
+edition: "PL 78"
 columns: "78"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/737.xml)"
 status: current
-anchors: "sigla.reference — {#pl.78.colN}"
+anchors: "migne-column — {#pl.78.colN}"
 ---
 
 # Admonition on the Roman Order XIV of Giacomo Gaetani
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.78.colN}"
 **Author**: Uncertain author  
 **Series**: PL 78  
 **Columns**: 78  
-
 [78] {#pl.78.78}
 Admonitio in Ordinem Romanum XIV
 ADMONITIO IN SEQUENS ORDINARIUM.

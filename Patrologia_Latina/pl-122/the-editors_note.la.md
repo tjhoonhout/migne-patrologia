@@ -1,17 +1,17 @@
 ---
-id: pl.122.4238
-sigla: pl.122.note
+id: pl.122.4238.la
+work: pl.122.4238
 title: "Note"
-work: "Note"
 creator: "The Editors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 122"
+authority-type: father
+edition: "PL 122"
 columns: "122"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4238.xml)"
 status: current
-anchors: "sigla.reference — {#pl.122.colN}"
+anchors: "migne-column — {#pl.122.colN}"
 ---
 
 # Note
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.122.colN}"
 **Author**: The Editors  
 **Series**: PL 122  
 **Columns**: 122  
-
 [122] {#pl.122.122}
 Nota
 NOTA.

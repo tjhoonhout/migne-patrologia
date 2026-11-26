@@ -1,17 +1,17 @@
 ---
-id: pg.058.4028
-sigla: pg.58.annotations-on-chrysostoms-homilies-on-matthew
+id: pg.058.4028.grc
+work: pg.058.4028
 title: "Annotations on Chrysostom's Homilies on Matthew"
-work: "Annotations on Chrysostom's Homilies on Matthew"
 creator: "John Chrysostom"
 language: grc
 original-language: yes
-authority-type: patristic
-volume: "PG 58"
+authority-type: father
+edition: "PG 58"
 columns: "847–917"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Graeca (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pg/4028.xml)"
 status: current
-anchors: "sigla.reference — {#pg.58.colN}"
+anchors: "migne-column — {#pg.58.colN}"
 ---
 
 # Annotations on Chrysostom's Homilies on Matthew
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pg.58.colN}"
 **Author**: John Chrysostom  
 **Series**: PG 58  
 **Columns**: 847–917  
-
 [847] {#pg.58.847}
 Ibid., lin. 14, βλέπε καὶ τὸ legit etiam D. Infra, γʹ, not. 16, idem codex οὐδέπω habet. P. 381, not. 19. Πάνυ γε. Οὐ γὰρ τὴν εἰρήνην Com Mor. Ben. Καλὴν γε τὴν εἰρήνην Sav. Proba est lectio vulgata, modo scribas: Πάνυ γε (οὐ γὰρ;) τὴν εἰρήνην κ. τ. ἑ. Infra p. 412: Πάνυ γε (οὐ γὰρ;) ὡς ἡμεῖς βιοῦμεν νῦν. Ita enim, ut mihi ipse constent, distinguendus est locus. Ironicum οὐ γάρ; nonne? mediæ verborum structuræ interjectum, quemadmodum apud optimos Scriptores πῶς γάρ; construitur, aliquid animadversionis postulat. Præter loca jam memorata redibit infra p. 792. secundum duorum quidem codicum lectionem: Καλά γε (οὐ γάρ;) τῶν ἱερέων τὰ σκεύη. Nunc alia Chrysostomi loca, ubi eadem formula aut legitur, aut legi debet, recensenda sunt. Tom. XII, p. 148: Πάνυ γε· οὐ γὰρ καλῶς μεριμνῶσιν ἀγωνίσασθαι. Frigide Montef. ἵνα sane: non sunt enim solliciti ut recte certent. Tu lege: Πάνυ γε (οὐ γάρ;) καλῶς μ. ἀ. Tom. VIII, p. 395: Καλά γε τῆς ἑορτῆς τὰ κατορθώματα, φόνοις ἀναμιγνύναι τὴν πανήγυριν. « Alii Οὐ γὰρ τῆς ἑορτῆς τὰ κ. » Montef. quod ex Savilii margine descripsisse videtur. Sed istos, quicumque sint, codices lectionem Καλά γε (οὐ γάρ;) τῆς ἑορτῆς τὰ κ. habuisse, post loca a me allata nemo dubitabit. Ulti-
 

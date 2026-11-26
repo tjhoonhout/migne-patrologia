@@ -1,17 +1,17 @@
 ---
-id: pl.140.5505
-sigla: pl.140.speech-at-the-council-of-frankfurt
+id: pl.140.5505.la
+work: pl.140.5505
 title: "Speech at the Council of Frankfurt"
-work: "Speech at the Council of Frankfurt"
 creator: "Henricus II imperator"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 140"
+authority-type: father
+edition: "PL 140"
 columns: "140"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5505.xml)"
 status: current
-anchors: "sigla.reference — {#pl.140.colN}"
+anchors: "migne-column — {#pl.140.colN}"
 ---
 
 # Speech at the Council of Frankfurt
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.140.colN}"
 **Author**: Henricus II imperator  
 **Series**: PL 140  
 **Columns**: 140  
-
 [140] {#pl.140.140}
 Concio in concilio Francfordiensi
 SANCTI HENRICI CONCIO Habita in concilio Francfordiensi, pro constitutione episcopatus Bambergensis anno 1006 celebrato (Mansi, Conc. XIX, 289.)

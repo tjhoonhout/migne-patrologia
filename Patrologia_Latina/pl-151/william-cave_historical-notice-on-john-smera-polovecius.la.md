@@ -1,17 +1,17 @@
 ---
-id: pl.151.3533
-sigla: pl.151.historical-notice-on-john-smera-polovecius
+id: pl.151.3533.la
+work: pl.151.3533
 title: "Historical notice on John Smera Polovecius"
-work: "Historical notice on John Smera Polovecius"
 creator: "William Cave"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 151"
+authority-type: father
+edition: "PL 151"
 columns: "151"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3533.xml)"
 status: current
-anchors: "sigla.reference — {#pl.151.colN}"
+anchors: "migne-column — {#pl.151.colN}"
 ---
 
 # Historical notice on John Smera Polovecius
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.151.colN}"
 **Author**: William Cave  
 **Series**: PL 151  
 **Columns**: 151  
-
 [151] {#pl.151.151}
 Notitia historica
 NOTITIA HISTORICACAVE, Scriptorum ecclesiasticorum historia litteraria, p. 509.

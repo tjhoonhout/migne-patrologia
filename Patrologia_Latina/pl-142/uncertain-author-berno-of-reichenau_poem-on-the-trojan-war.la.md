@@ -1,17 +1,17 @@
 ---
-id: pl.142.2215
-sigla: pl.142.poem-on-the-trojan-war
+id: pl.142.2215.la
+work: pl.142.2215
 title: "Poem on the Trojan War"
-work: "Poem on the Trojan War"
 creator: "Uncertain author (Berno of Reichenau?)"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 142"
+authority-type: father
+edition: "PL 142"
 columns: "142–1209"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2215.xml)"
 status: current
-anchors: "sigla.reference — {#pl.142.colN}"
+anchors: "migne-column — {#pl.142.colN}"
 ---
 
 # Poem on the Trojan War
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.142.colN}"
 **Author**: Uncertain author (Berno of Reichenau?)  
 **Series**: PL 142  
 **Columns**: 142–1209  
-
 [142] {#pl.142.142}
 Carmen de bello Trojano
 CARMEN DE BELLO TROJANO AUCTORE UT VIDETUR, BERNONAE.(Apud Barthium, Adversaria, lib. XXXI, pag. 1432.)

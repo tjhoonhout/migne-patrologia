@@ -1,17 +1,17 @@
 ---
-id: pl.139.2065
-sigla: pl.139.fragment-concerning-st-martial
+id: pl.139.2065.la
+work: pl.139.2065
 title: "Fragment concerning St. Martial"
-work: "Fragment concerning St. Martial"
 creator: "Uncertain author (Abbo of Fleury?)"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 139"
+authority-type: father
+edition: "PL 139"
 columns: "139"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2065.xml)"
 status: current
-anchors: "sigla.reference — {#pl.139.colN}"
+anchors: "migne-column — {#pl.139.colN}"
 ---
 
 # Fragment concerning St. Martial
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.139.colN}"
 **Author**: Uncertain author (Abbo of Fleury?)  
 **Series**: PL 139  
 **Columns**: 139  
-
 [139] {#pl.139.139}
 Fragmentum de S. Martiali
 FRAGMENTUM DE S. MARTIALI.( Mabill. Act. Bened. VIII, 31, n. 3.)

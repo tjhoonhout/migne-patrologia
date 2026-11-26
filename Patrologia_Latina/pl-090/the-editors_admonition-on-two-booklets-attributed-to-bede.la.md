@@ -1,17 +1,17 @@
 ---
-id: pl.090.4224
-sigla: pl.90.admonition-on-two-booklets-attributed-to-bede
+id: pl.090.4224.la
+work: pl.090.4224
 title: "Admonition on Two Booklets Attributed to Bede"
-work: "Admonition on Two Booklets Attributed to Bede"
 creator: "The Editors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 90"
+authority-type: father
+edition: "PL 90"
 columns: "90"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4224.xml)"
 status: current
-anchors: "sigla.reference — {#pl.90.colN}"
+anchors: "migne-column — {#pl.90.colN}"
 ---
 
 # Admonition on Two Booklets Attributed to Bede
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.90.colN}"
 **Author**: The Editors  
 **Series**: PL 90  
 **Columns**: 90  
-
 [90] {#pl.90.90}
 Monitum
 PATROLOGIAE EDITORIS MONITUM IN DUOS SUBSEQUENTES LIBELLOS.

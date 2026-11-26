@@ -1,17 +1,17 @@
 ---
-id: pl.098.3720
-sigla: pl.98.acts
+id: pl.098.3720.la
+work: pl.098.3720
 title: "Acts"
-work: "Acts"
 creator: "Council of Paris"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 98"
+authority-type: father
+edition: "PL 98"
 columns: "98"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3720.xml)"
 status: current
-anchors: "sigla.reference — {#pl.98.colN}"
+anchors: "migne-column — {#pl.98.colN}"
 ---
 
 # Acts
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.98.colN}"
 **Author**: Council of Paris  
 **Series**: PL 98  
 **Columns**: 98  
-
 [98] {#pl.98.98}
 Acta
 CONVENTUS PARISIENSIS DE IMAGINIBUS, Apud Parisios in palatio Kalendis Novembris habitus anno Christi 824, Eugenii papae II anno 1, Ludovici Pii Augusti 11
@@ -856,5 +855,5 @@ Illud tamen summopere praevidete, ut ea illi de his ostendatis, quae rationi de 
 Postquam vero hanc rationem de earumdem imaginum causa consummaveritis, si tamen hoc ad nihilum Romana pertinacia permiserit, ut ratio inter vos habita, aliquo bono et convenienti fine claudatur, et ille vobis indicaverit, quod legatos suos ob eamdem causam in Graeciam permittere velit, volumus, ut eum interrogetis, si ei placeat, ut nostri legati pariter cum suis in Graeciam pergant. Et si hoc ei melius visum fuerit, seque hoc omnino velle responderit, tunc volumus, ut sub omni festinatione litteris vestris a vobis ad nos directis nos inde certos faciatis, simulque et de vestro adventu ad nos, ut eo tempore, quo vos ad nostram veneritis praesentiam, Halitgarium et Amalarium nobiscum inveniatis. Vos autem cum domino apostolico considerate, ubi ille vel quando velit, ut sui ac nostri legati ad naves conscendendas se jungere debeant, et hoc nobis per vosmetipsos cum, Deo volente, veneritis, annuntiare potestis.
 
 
-[98] {#pl.98.98}
+[98] {#pl.98.98.2}
 Conventus iste seu, prout eum appellat Baronius, collatio Kalendis Novembris anni 825 habita, ut recte censuit idem Baronius, non vero an. 824, ut hic legitur. Episcopi enim Galliarum in illo conventu congregati in suis ad Ludovicum Aug. litteris aiunt: « Fecimus epistolam nobis relegi quam vobis legati Graecorum anno praeterito detulerunt. » Certum est autem Michaelis et Theophili imperatorum Orientalium litteras anno 824 Ludovico Augusto redditas esse (Pagius ad an. Christi 825, num. 1) . Acta pseudosynodi, quae incerto et innominato auctore anno Domini 1596, nulla facta mentione loci ubi inventa vel unde accepta fuerint, in lucem prodierunt, tanquam spuria et illegitima, vel saltem de fide suspecta, nequaquam huic editioni inserenda esse putavi. Refutationem eorum sex capitibus distinctam edidit reverendissimus et illustrissimus cardinalis Robertus Bellarminus in appendice ad tractatum de Cultu imaginum. Quae cum omni ex parte elaboratissima sit, integram hic lectori exhibendam esse judicavi. [SEV. BIN.] De Natali sancti Felicis Nolani. Etymolog. lib. XIX, cap. 16 Ex Nicaen. concil. II, act. 5. Adde Theophan. in Miscel., Damascen. de Haeres., et Zonar. Annal. tom. III.

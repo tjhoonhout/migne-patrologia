@@ -1,17 +1,17 @@
 ---
-id: pl.172.5836
-sigla: pl.172.the-inevitable
+id: pl.172.5836.la
+work: pl.172.5836
 title: "The Inevitable"
-work: "The Inevitable"
 creator: "Honorius of Autun"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 172"
+authority-type: father
+edition: "PL 172"
 columns: "172"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5836.xml)"
 status: current
-anchors: "sigla.reference — {#pl.172.colN}"
+anchors: "migne-column — {#pl.172.colN}"
 ---
 
 # The Inevitable
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.172.colN}"
 **Author**: Honorius of Autun  
 **Series**: PL 172  
 **Columns**: 172  
-
 [172] {#pl.172.172}
 Inevitabile
 INEVITABILE SIVE DE PRAEDESTINATIONE ET LIBERO ARBITRIO DIALOGUS.(Erutus primum e coenobii S. Mariae in Tongerio, ordinis Praemonstratensis, bibliotheca, opera V. P. Joannis CONEN, S. theologiae licentiati, ibidem prioris: editus in Bibliotheca Patrum ed. Lugdun., tom. XX, col. 1129.)
@@ -697,5 +696,5 @@ Decembris, anno 1620.
 Egbertus SPITHOLDIUS S. T. L. canon. et pleb. Antuerpiensis librorum censor.
 
 
-[172] {#pl.172.172}
+[172] {#pl.172.172.2}
 Honorius prologo Comment. in Cantica cantio. Lib. de scrip. Eccl. Patrologiae t. CLXVI. Trithem. supra. Comment. in Cantica. Gem. animae, lib. I, c. 11, et Roder. lib. II Speculi, cap. 17. Vide Indicem librorum prohibitorum auctoritate Pii IV, primum editum, postea a Sixto V, auctum, et demum jussu Clementis VII recognitum et publicatum, ad nomen: Cassander. Petrus Montanus in descript. ad Tabulas geograph. Keerii. Jac. Marchant. assignat annum 1126, mensis Martii die 2. In indice lib. prohibit. Hist. sui temporis ad ann. 1564. In c. XLI Job, cap. 10. Infra in hoc Dialogo. In epistola dedicatoria huic dialogo praemissa. De Praed. SS., c. 14. Cap. citato et prolixius De bono persev., cap. 19 Ambros. in cap. VIII Epist. ad Rom., vers. Spe enim salvi. In cap. 9. Comm. intellige auctoris in Cantica canticorum: praecipue autem B. Mar. Virg. Deiparae Sigillum. II Cor. II, 19, libenter suffertis insipientes. Eodem modo loquitur D. Anselmus lib. De concor. Praesc,, etc. Praedest., circa fin. c. 1, f. 154. col. 2. Eodem modo loquitur de gratia et lib. arb. f. 226, col. 1, vel secundum recentiorem editionem, fol. 1580. Vid. D. Anselmum supra in diversis capitibus. I Cor, IV, 7. Quid autem habes quod non accepisti? etc., Joan. XX, 5. Rom. IX, 16. Haec eadem sed verbis paulo aliter dispositis sunt apud D. Anselmum, tract. De praesc. et praed. concordia, f. 159; col. 2, sub finem. Rom. IX, XI, XII, XIII. Cum nondum nati fuisseut, aut aliquid boni egissent aut mali, ut secundum electionem propositum Dei maneret, non ex operibus sed ex vocante dictum est ei: Quia major serviet minori sicut scriptum est: Jacob dilexi Esau autem odio habui. Rom. IX, 14. Nunquid iniquitas est apud Deum? Vid. D. Anselmum et divers. locis illius libri. Prov. XVI, 4. Universa propter semetipsum operatus est Dominus, impium quoque ad diem malum. Eccli. XXXIX, 21. Opera Domini universa bona valde. Sap. I, 13. Nec laetatur in perditione vivorum. Isa. LV, 8. Non enim cogitationes meae cogitationes vestrae; neque viae vestrae, viae meae, dicit Dominus. Quia sicut exaltantur coeli a terra, sic exaltatae sunt viae meae a viis vestris etc. Eccli. XXXIV, 15. Contra malum bonum est, et contra mortem vita: sic et contra unum justum peccator. Et sic intuere omnia opera Altissimi duo et duo et unum contra unum. Rom. III, 10. Quia non est justus quisquam, etc. Et Rom. V, 12. Sicut per unum hominem peccatum in hunc mundum intravit et per peccatum mors, et ita in omnes homines mors pertransiit in quo omnes peccaverunt. Matth. XXV, 34. Monachi et eremitae. Prov. XIV, 12, et XV, 25. Est via quae videtur homini justa, novissima autem ejus deducunt ad mortem. Rom. XI, 33. O altitudo divitiarum. Philip. II, 13. Operatur velle et percefire, etc I Joan. II, 19. Ex nobis prodierunt. Matth. X, 30 et Luc. XXII, 7. Capilli capitis vestri omnes numerati sunt. II Petr. II, 19. A quo quis superatus est, hujus et servus est. Eccl. VII, 30. Inveni quod Deus fecerit hominem rectum, et ipse infinitis miscuerit quaestionibus. Psal. XLVIII, 13. Homo cum in honore esset, non intellexit; comparatus est jumentis insipientibus et similis factus est illis. Rom. VIII, 28. Diligentibus Deum omnia cooperantur in bonum. Eccli. XI, 14. Bona et mala, vita et mors, paupertas et honestas a Deo sunt. Rom. IX, 18. Cujus vult miseretur, et quem vult indurat. Matth. XVIII, 18. Quaecunque solveritis super terram, erunt soluta et in coelo. Et n. 19: Quia si duo ex vobis consenserint super terram, de omni re quamcunque petierint, fiet illis a Patre meo qui in coelis est. Et XXVIII, 19: Euntes docete omnes gentes. Luc., XVI, 25: Fili, recepisti bona in vita tua et Lazarus similiter mala; nunc autem hic consolatur, tu vero cruciaris. Exod. IX, 16. Idcirco posui te ut ostendam in te fortitudinem meam et narretur nomen meum in universa terra. Et Rom. IX, 17: Quia in hoc ipsum excitavi te ut ostendam in te virtutem meam: et ut annuntietur nomen meum in universa terra. Videri merito debet in hac materia et modo loquendi D. Greg Exposi. moral. lib. XIII in c. 17 Job, c. 12. Et lib. XXXIV, in c. 41, c. 10. Joan. XVI, 18: Qui manducat panem meum, etc. Joan. XVII, 12: Quos dedisti mihi custodivi, et nemo ex eis periit nisi filius perditionis, ut Scriptura impleatur. Psal. CVIII, 8: Fiant dies ejus pauci, et episcopatum ejus accipiat alter. Psal. LXXXVI, 5: Multiplicati sunt super capillos capitis mei qui oderunt me gratis. Nota efficaciam orationis Christi Servatoris in cruce. Luc. XXIII, 34 Vide haec verba apud D. Gregor. Exposi. moral., lib. XIII in cap. 17 Job, c. 11, vel secundum recentiorem editionem.

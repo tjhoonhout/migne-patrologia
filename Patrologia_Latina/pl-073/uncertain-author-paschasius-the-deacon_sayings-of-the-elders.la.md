@@ -1,17 +1,17 @@
 ---
-id: pl.073.2413
-sigla: pl.73.sayings-of-the-elders
+id: pl.073.2413.la
+work: pl.073.2413
 title: "Sayings of the Elders"
-work: "Sayings of the Elders"
 creator: "Uncertain author; Paschasius the Deacon"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 73"
+authority-type: father
+edition: "PL 73"
 columns: "73–1066A"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2413.xml)"
 status: current
-anchors: "sigla.reference — {#pl.73.colN}"
+anchors: "migne-column — {#pl.73.colN}"
 ---
 
 # Sayings of the Elders
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.73.colN}"
 **Author**: Uncertain author; Paschasius the Deacon  
 **Series**: PL 73  
 **Columns**: 73–1066A  
-
 [73] {#pl.73.73}
 Verba seniorum
 VERBA SENIORUM.
@@ -636,7 +635,7 @@ Anachoretae aliquando sapientes, sancti et spiritales, duodecim numero, congrega
 Haec sapientium et spiritualium responsa Patrum. Et veniat et in nos digna memoria, ut narrationem conversationis opere ostendere possimus, ut facti invituperabiles, et perfecti, et irreprehensibiles, placeamus Salvatori nostro. Cui est honor et gloria in saecula saeculorum. Amen. 11
 
 
-[73] {#pl.73.73}
+[73] {#pl.73.73.2}
 686 Pauca hoc libro notanda sunt cum ex antedictis lux affulgeat. Lebetone. ] Pelagius, libello VIII, num. 18, habet sacco. Vide Onomasticon. Eulogius. ] Eadem historia sensu eodem apud Pallad., cap. 26, quem Hervetus Latinam reddidit. Dissentit ab eo Paschasius in quorumdam vocabulorum translatione, uti et vetus Palladii interpres. Ecce locum unum, sed insignem, num. 4. Scholasticus. ] Varia hujus vocis significatio. Fere pro advocato vel declamatore accipitur. Vide Onomasticon. Fugitive, qui propriam domum devorasti, furatusque es alienam substantiam. ] Vetus Palladii interpres: « Multa mala commisisti, fugitive forsitan domini tui, alienas pecunias furatus es. » Hervetus, recentior Palladii interpres: « Abi hinc, scelerate fugitive, suffuratus es alienas pecunias, et dominum spoliasti. » Quae Meursius in Glossario suo ex Graeco ms. sic repraesentat: Σχάτα, γλούττον, φαγοκύρι, ἀλλότρια χρήματα ἔκλεψας. Qui tamen unica dictione et per κ legit σκατογλούττων: vultque Palladio σκατογλούττων idem esse quod σκατοφάγος Aristophani, id est, stercorimanducus. Eidem Meursio φαγοκύρις est dominus helluo. Non potius, domini helluo, si is sensus placet; quod Herveto dominum spoliasti? Paschasius etiam videtur legisse φαγοκύρις, sed alio sensu; nam vertit, propriam domum devorasti. Quare illi φαγοκύρις est, quasi κυρίων φάγος propriarum rerum devorator. Et facilis a suarum rerum dilapidatione ad furtum gradus est, quare et rite haec conjunguntur, sua devorasse, et aliena furatum esse. Vetus Palladii interpres legisse videtur φυγοκύρι: vertit enim, fugitive domini tui. Quod idem Meursius ex σχάτα, γλούττον, facitσκαταγλούττων, nondum probare possum potius dixerim esse ea duo verba probrosa, etsi nunc non ita cognita. Idem in Vita Antonii, c. 38. Ruff., lib. III, n. 199, pene ad verbum; Pelag., libell. XV. num. 11. Ruff., lib. III, n. 206; Pelag., libell. X, n. 63, nomine Moysis; Append. Mart., num. 108. Deut. XV, 9, in quam Moysis praeceptionem exstat homilia Basil. Magni. De meditationibus. ] Quia in tempore ex Augustana Bibliotheca, promptissime submittente Davide Roeschelio, hoc ipsum caput Graece expressum accepi, juvat hic subnectere:
 
 

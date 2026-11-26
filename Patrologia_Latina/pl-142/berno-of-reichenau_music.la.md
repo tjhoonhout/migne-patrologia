@@ -1,17 +1,17 @@
 ---
-id: pl.142.3212
-sigla: pl.142.music
+id: pl.142.3212.la
+work: pl.142.3212
 title: "Music"
-work: "Music"
 creator: "Berno of Reichenau"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 142"
+authority-type: father
+edition: "PL 142"
 columns: "142"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3212.xml)"
 status: current
-anchors: "sigla.reference — {#pl.142.colN}"
+anchors: "migne-column — {#pl.142.colN}"
 ---
 
 # Music
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.142.colN}"
 **Author**: Berno of Reichenau  
 **Series**: PL 142  
 **Columns**: 142  
-
 [142] {#pl.142.142}
 Musica
 MUSICA BERNONIS SEU PROLOGUS IN TONARIUM.
@@ -233,7 +232,7 @@ Authenticus protus constat ex prima specie diapente, et ex prima specie diatessa
 ### NONANNOEANE.
 
 
-[1116D] {#pl.142.1116d}
+[1116D] {#pl.142.1116d.2}
 NONANNOEANE.
 
 
@@ -622,5 +621,5 @@ Haec munera quondam Sion animo exsultante, prout potuimus, concinendo deprompsim
 Sed quid inter haec restat agendum, nisi ut in illo prophetico volumine, in quo scripta sunt lamentationes, carmen et vae, die noctuque meditemur, ut dum filia Babylonis misera (Psal. CXXXVI) , hoc est, iniqua nos persequentium multitudo retribuente Domino recipiet retributionem, quam retribuit nobis ( Ibid. ), scilicet vae perenne, nos per lamentationes dignas potentiae 46 verum mereamur cantare carmen laetitiae, suffragantibus Principis apostolorum meritis, cujus amore tuis, beatissime Pater, in hoc opere studuimus praeceptis obedire.
 
 
-[142] {#pl.142.142}
+[142] {#pl.142.142.2}
 Lips. Bernhardi. Lips. genus. Lips. cito. Lips. quod. Lips. moderamine. Lips. proponantur. Hic usque ad n. 2 deficit Ottoburanus. Hic desinit Ottoburanus. In de. Uncinis inclusa desunt in Lips. Uncinis clausa desunt in Lips. Lips., Ottob. et S. Em., VIII. Inclusa desunt in Lips. Melius in nete hyperboleon, prout in Lips. manu recentiore est correctum. Uncinis clausa Lips., San-Em., Ottob. et Admont., omittunt usque ad n. 7. Hic pergunt iterum codices reliqui. Uncinis clausa desunt in cit. codd. Uncinis inclusa desunt in cit. codd. Addunt cit. Codd. constans ex tono semitonio et tono. Adm. addit: secundum Boetium. Adm. addit: et raro tonum et semitonium. Adm. Idem protus infra finalem descendit in diatessaron, aliquando in diapente, similiter in sonum, etc. Lips. addit: subjugalis ejus ex eadem specie diapente, et ex eadem specie diatessaron inferius. Inclusa omittit. In cit. codd. haec omnia desunt usque infra ad n. 9. Lege ad c. acutam intendas. Forte sicut. Hic rursus ponuntur ea quae supra jam p. 1106 posita sunt, scil., Protus constat ex prima, etc., usque ad primus igitur modus, p. 1107, n. 8. Admont. Animadvertendum nunc est, cum omnis authenticus a suo finali incipiens licenter in nonum sonum ascendat, aliquando in decimum vel in undecimum, quod tantum evenit in deutero, qui in undecimum ascendit, sed nonnisi in quartum, aliquando in quintum descendat; subjugalis vero ejus in quintum locum ascendat, et insuper aliquando in tonum, in quartum autem, nec non quandoque in quintum descendat. Et ex hoc facilis sit cognitio, etc. Hic rursus pergunt codices. Hic desinit Ottoburanus. Clausa desunt. in Lips. et S. Emer. Cum notulis. Cum notis. Cum notulis. Ad. et ultra aliquando ascendere valeat, etc. Hic desinit prologus in cod. Admontensi, sequiturque tonarius nomine Guidonis, paulum a Bernonis tonario diversus. S. Em. et Lips. Noeais, Noeoeane. Lips. ratae. Sic omnes, sed omnino legendum intra. Adm. Hae antiphonae non in finali incipiunt, sed superius tono ac semitonio, id est, in parhypate meson. A. In lege Domini, etc. Adm. secunda. Adm. id est in parhypate meson. Videtur legendum: Authenticus deuterus constat ex secunda specie diapente, et secunda specie diatessaron. Cum notulis. f., varietate. mel., poenitentiae.

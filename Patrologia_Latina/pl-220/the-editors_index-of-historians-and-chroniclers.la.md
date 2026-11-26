@@ -1,32 +1,31 @@
 ---
-id: pl.220.4116
-sigla: pl.220.index-of-historians-and-chroniclers
+id: pl.220.4116.la
+work: pl.220.4116
 title: "Index of historians and chroniclers"
-work: "Index of historians and chroniclers"
 creator: "The Editors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 220"
-columns: "220–0969"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 220"
+columns: "220–969"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4116.xml)"
 status: current
-anchors: "sigla.reference — {#pl.220.colN}"
+anchors: "migne-column — {#pl.220.colN}"
 ---
 
 # Index of historians and chroniclers
 
 **Author**: The Editors  
 **Series**: PL 220  
-**Columns**: 220–0969  
-
+**Columns**: 220–969  
 [220] {#pl.220.220}
 Index historiographorum et chronographorum
 CLXXV. INDEX ALPHABETICUS HISTORIOGRAPHORUM ET CHRONOGRAPHORUM, QUI IN PATROLOGIA LATINA CONTINENTUR ILLORUMQUE OPERUM INDICATIO.
 ABBO Sangerm. monach. (saecul. X.)--De bello Parisiaco libri tres: Invasionis Northmannorum saecul. IX relatio, CXXXII, 721.
 
 
-[0961] {#pl.220.0961}
+[961] {#pl.220.961}
 ADAMANUS (S.), abbas Hiiensis (saecul. VII.)--De locis sanctis ex relatione Arculfi episcopi Galli libri tres, LXXXVIII, 780 .
 ADAMUS BREMENSIS (saecul. XI.)--1. Historia ecclesiastica, seu gesta Hamburgensis Ecclesiae pontificum, a Carolo Magno usque ad imperatorem Henricum IV, CXLVI, 457.--2. Historia et descriptio insularum Aquilonis, seu provinciae Danorum, ibid., 619.--3. Norvegiae historia, de primis ejus episcopis, ibid., 646 et seqq.
 ADELBOLDUS, Trajectensis episc. (saecul. XI.)--1. Fragmentum de rebus gestis, S. Henrici imperatoris, CXL, 88 .
@@ -39,7 +38,7 @@ AIMOINUS, monachus Floriac. (saecul. XI)--Historiae Francorum libri quatuor, ab 
 ALBERICUS Aquensis (saecul. XII).--Historia Hierosolymitanae expeditionis, libri XII, CLXVI, 389 et seqq.
 
 
-[0962] {#pl.220.0962}
+[962] {#pl.220.962}
 ALPERTUS, S. Symphoriani Metensis monachus (saecul. XI.)--1. De episcopis Metensibus libellus, CXL, 445 .--2. De diversitate temporum libri duo, in quibus multa historica, praecipue de rebus in dioecesi Trajectensi gestis, ibid., 452 .
 AMBROSIUS (S.), Mediolan. episc. (saecul. IV).--De excidio urbis Hierosolymitanae, libri quinque, XV, 1962 .
 AMMONIUS Alexandrinus (saecul. VI).--Evangelicae harmoniae Ammonii Alexandrini historia sacra, interprete Victore episcopo Capuano, LXVIII, 256 .
@@ -56,7 +55,7 @@ BALDRICUS, Dolensis archiepisc. (saecul. XII).--Hierosolymitanae historiae libri
 BEDA (Vener.) (saecul. VIII).--1. Martyrologia juxta exemplaria Coloniense et Bolland., XCIV, 797.--2. Chronicon antiquissimum ex Palatinis membranis eductum, ibid., 1161 .--Chronicon breve a mundi exordio usque ad annum Christi, DCCCX.--4. Historia ecclesiastica gentis Anglorum, libri V, a Julio Caesare qui primus Romanorum Britannos bello pulsavit usque ad annum 731 , XCV, 24 et seqq.
 
 
-[0963] {#pl.220.0963}
+[963] {#pl.220.963}
 BENEDICTUS, S. Andreae monachus (saecul. XI).--Chronicon ab anno 330, seu a Juliano Apostata usque ad annum 877, CXXXIX, 19 .
 BERNOLDUS (saecul. XI).--Chronica de sex aetatibus mundi, CXLVIII, 1299.
 BERTARIUS, Virdunensis sacerdos (saecul. X).--Gesta episcoporum Virdunensium, ab anno 379 ad annum 1047, CXXXII, 501 .
@@ -85,7 +84,7 @@ FALCO, Beneventanus (saecul. XII).--Chronicon Mediolanense ab anno 1102 ad annum
 FLODOARDUS, canonicus Remensis (saecul. X).--Historia Ecclesiae Remensis libri quatuor, a conditione urbis Remensis et primis ejusdem episcopis, usque ad annum 949, CXXXV, 28 .--2. Annales ab anno 919 ad annum 966 , ibid., 417 et seqq. --3. De triumphis Christi sanctorumque Palaestinis libri tres, CXXXV, 492.--4. De triumphis Antiochiae gestis libri duo, ibid., 549 .--De Christi triumphis apud Italiam libri quatuordecim, ibid., 596 .
 
 
-[0964] {#pl.220.0964}
+[964] {#pl.220.964}
 FOLCUINUS, abbas Laubiensis (saecul. X).--Gesta abbatum Laubiensium, CXXXVII, 542 .
 FORTUNATUS VENANTIUS, episc. Pictav. (saecul. VI).--1 Vita S. Radegundis reginae duobus libris composita, LXXII, 652 .--2. Vita S. Germani Parisiensis episc., ibid., 56 .
 FRECULPHUS, episc. Lexov. (saecul. IX).--Chronicorum tomi duo, quorum prior ab initio mundi usque ad Octaviani Caesaris tempora et Servatoris nostri J. C. nativitatem posterior de hinc usque ad Francorum et Longobardorum regna rerum gestarum historiam continet. CVI, 920 et seqq.
@@ -111,7 +110,7 @@ HARIULFUS, abbas Aldenburg. (saecul. XII).--Chronicon seu gesta Ecclesiae Centul
 HAYMO, Halberstatensis episc. (saecul. IX.--Historiae sacrae epitome sive de Christianorum rerum memoria libri decem, a tempore nativitatis Christi usque ad imperatorem Theodosium, CXCVIII, 817 .
 
 
-[0965] {#pl.220.0965}
+[965] {#pl.220.965}
 HELGAUDUS, Floriacensis monachus (saecul. XI).--Epitome vitae Roberti regis, CXL, 904 .
 HELINANDUS, Frigidi montis monachus (saecul. XIII).--Chronicon ab anno Christi 634 usque ad annum 1204, CCXII, 477.
 HENRICUS, archidiaconus Huntingdon. (saecul. XII).--1 Historia Anglorum libri octo, ab origine regni Britannici usque ad annum 1154, CXCV, 799.--2. de episcopis et viris illustribus sui temporis, ibid., 980.
@@ -138,7 +137,7 @@ JOANNES, monachus (saecul. XII).--Chronicon Besuense ab anno 600, usque ad annum
 JOANNES, diaconus Venetus (saecul. XI).--1. Chronicon Venetum ab anno 340 ad annum 1007, CXXXIX, 876 et seqq. --2. Chronicon Gradense, ibid., 940 .
 
 
-[0966] {#pl.220.0966}
+[966] {#pl.220.966}
 JOANNES, Wirtzburgensis, presbyter (saeculi XII).--Descriptio terrae sanctae, CLV, 1053 .
 JORNANDES, episc. Ravenn. (saecul. VI).--De Getarum sive Gothorum origine et rebus gestis, LXIX, 1252 .
 JULIANUS (S.), episcopus Toletanus (saecul. VII et VIII).--Historia rebellionis Pauli adversus Wambam, XCVI, 764.
@@ -175,7 +174,7 @@ PETRUS Malleacensis (saecul. XI).--De antiquitate et commutatione in melius Mall
 PETRUS Bibliothecarius (saecul. XI).--Historia Francorum abbreviata, ab anno Christi 715 ad annum 898, CLI, 1280 .
 
 
-[0967] {#pl.220.0967}
+[967] {#pl.220.967}
 PETRUS diaconus monachus Casin. (saecul. XII).--Chronicon Casinense continuatum usque ad saeculum XII, CLXXIII, 764.
 PETRUS COMESTOR (saecul. XII).--Historia scholastica a creatione mundi usque ad mortem Petri et Pauli, CXCVIII, 1056 .
 PETRUS DIVENSIS (saecul. XII).--Gesta septem abbatum Beccensium, CLXXXI, 1709 .
@@ -203,7 +202,7 @@ SICARDUS, Cremonensis episc. (saecul. XIII).--Chronicon a Julio Caesare ad Const
 SIGEBERTUS, Gemblacensis monachus (saecul. XII).--1. Chronicon ab origine Romanorum, Persarum, Francorum, Wandalorum, Anglorum, Langobobardorum, Wisigothorum, Ostrogothorum, Hunnorum; ab anno 381 ad annum 1113, CLX, 57 , 65 et seqq. --2. Liber de scriptoribus ecclesiasticis, ibid., 547 .--3. Gesta abbatum Gemblacensium, ibid., 591 .
 
 
-[0968] {#pl.220.0968}
+[968] {#pl.220.968}
 STEPHANUS (S.), abbas Cisterc. (saecul. XII).--Historia vulgo inscripta Exordium coenobii et ordinis Cisterciensis, CLXVI, 1501 .
 SULPICIUS SEVERUS, (saecul. IV-V).--Chronicorum quae vulgo inscribuntur Historia sacra libri duo a constitutione mundi ad saeculum quartum, XX, 93.
 SUGERIUS, abbas S. Dionysii (saecul. XII).--1. Liber de rebus in administratione sua gestis in quo multa ad historiam Ludovici Grossi et Ludovici Junioris pertinentia adnotantur, CLXXXVI, 1211 .--2. Libellus de consecratione Ecclesiae a se aedificatae et translatione corporum S. Dionysii ac sociorum ejus, ibid., 1239 .
@@ -229,6 +228,6 @@ Saecul. VIII.--Gesta regum Francorum, partim e Gregorii Turonensis historia cuju
 Saecul. IX.--Vita Ludovici Pii imperatoris Augusti, CIV, 927 .--Chronologia consularis et Caesarea Romanorum et pontificia Judaeorum ab annis quinquaginta aeram Christi proxime praecedentibus usque ad sanctum Sylvestrum ejus nominis primum, CXXVII, 395 .--Chronologia a S. Sylvestro ad S. Gregorium Magnum, CXXVII, 601 .--Chronologia a S. Gregor. Magno ad Stephanum III, ibid. 829 .
 
 
-[0969] {#pl.220.0969}
+[969] {#pl.220.969}
 Saecul. X.--Libellus de successoribus S. Hidulphi in Vosago, CXXXVIII, 203 .--De gestis episcoporum Antissiodorensium, CXXXVIII, 219 .--Francorum regum, imperatorum, diviso imperio, Capitularia anno 840 , 921 , CXXXVIII, 525 .
 Saecul. XI.--Annales S. Emmerammi Ratispon. ab anno 748 ad annum 1062.--Chronicon Hildesheimense, CXLI, 1233.--Chronicon Petershusanum, CXLIII, 301 .--Anonymus Haserensis de episcopis Eichstetensibus, CXLVI, 1004--Chronicon Fiscamnense, CXLVII, 479 --Gesta pontificum Cameracensium (saecul. XI), CXLIX, 21 .--Gesta pontificum abbreviata per canonicum Cameracensem, CXLIX, 203 .--Chronicon S. Andreae Castri Cameracesii, CXLIX, 239 .--Chronicon Beccensis abbatiae ab ipsa fundatione ad annum, 1467 , CL, 639 .--Gest-Treverorum, CLIV, 1091.--Chronicon S. Huberti Andaa ginensis, CLIV, 1337 .--Gesta episcoporum Tullensium, CLVII, 445.--Chronicon Polonorum, CLX, 833.--Chronica venerandorum abbatum illustriumque hujus beatissimi athletae Christi Benigni Divionensis monasterii benefactorum atque fundatorum, CLXII, 755 .--Gesta episcoporum Metensium, CLXIII, 575.--Chronicon Aldenburgense parvum, CLXXIV, 1451 .--Chronicon Aldenburgense majus, CLXXIV, 1505 .--De scriptoribus ecclesiasticis anonymus Mellicensis, saeculo XII clarus, CCXIII, 959 .--Historia Romanorum Pontificum a S. Petro usque ad Coelestinum III, id est annum Domini, 1191, CCXIII, 987 .--Chronicon S. Benigni Divionensis, CLXII, 755 et seqq.

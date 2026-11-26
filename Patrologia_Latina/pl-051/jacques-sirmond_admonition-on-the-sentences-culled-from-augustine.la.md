@@ -1,25 +1,24 @@
 ---
-id: pl.051.8347
-sigla: pl.51.admonition-on-the-sentences-culled-from-augustine
+id: pl.051.8347.la
+work: pl.051.8347
 title: "Admonition on the Sentences Culled from Augustine"
-work: "Admonition on the Sentences Culled from Augustine"
 creator: "Jacques Sirmond"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 51"
-columns: "51–0427"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 51"
+columns: "51–427"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/8347.xml)"
 status: current
-anchors: "sigla.reference — {#pl.51.colN}"
+anchors: "migne-column — {#pl.51.colN}"
 ---
 
 # Admonition on the Sentences Culled from Augustine
 
 **Author**: Jacques Sirmond  
 **Series**: PL 51  
-**Columns**: 51–0427  
-
+**Columns**: 51–427  
 [51] {#pl.51.51}
 Admonitio
 ADMONITIO IN S. PROSPERI LIBRUM SENTENTIARUM EX AUGUSTINO DELIBATARUM.
@@ -30,5 +29,5 @@ Iidem viri doctissimi cum hunc Sententiarum Prosperi librum rursus excudi in fin
 Nos autem quibus, praeter codicem illum Colbertinum, fas fuit alios duos, tam per viros ad praestandum studiosis omnibus beneficium paratissimos, quam per nos ipsos consulere, videlicet Remigianum unum, id est, qui est archimonasterii sancti Remigii Remensis ordinis S. Benedicti; alterum Joliensem, qui scilicet alias fuerat viri clarissimi Claudii Joli praecentoris et canonici Ecclesiae Parisiensis, nunc ex ejus legato factus est venerabilis capituli ejusdem Ecclesiae; horum ope numerum sententiarum ad 392 crescere posse judicavimus, annotatis tamen priorum editionum numeris, ne quid lectoribus ex hac mutatione incommodi crearetur.
 
 
-[0427] {#pl.51.0427}
+[427] {#pl.51.427}
 Cum denique, ex dicendis infra in admonitione Epigrammatis S. Prosperi praefigenda, conjici possit haec carmina ab ipso circa tempus concilii Chalcedonensis anno 451 habiti, fuisse composita, in hisque easdem quae hic sunt ut plurimum sententias, strictae orationis limitibus inclusas observare non sit arduum hinc istum quoque Sententarium librum huic, ut verisimile nobis videtur, praevium, circa idem tempus concinnatum arbitramur.

@@ -1,17 +1,17 @@
 ---
-id: pg.091.3483
-sigla: pg.91.fragments-in-maximus-the-confessors-commonplaces-spurious
+id: pg.091.3483.grc
+work: pg.091.3483
 title: "Fragments (in Maximus the Confessor's Commonplaces, spurious)"
-work: "Fragments (in Maximus the Confessor's Commonplaces, spurious)"
 creator: "Maximus Confessor"
 language: grc
 original-language: yes
-authority-type: patristic
-volume: "PG 91"
+authority-type: father
+edition: "PG 91"
 columns: "719–725"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Graeca (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pg/3483.xml)"
 status: current
-anchors: "sigla.reference — {#pg.91.colN}"
+anchors: "migne-column — {#pg.91.colN}"
 ---
 
 # Fragments (in Maximus the Confessor's Commonplaces, spurious)
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pg.91.colN}"
 **Author**: Maximus Confessor  
 **Series**: PG 91  
 **Columns**: 719–725  
-
 [719] {#pg.91.719}
 
 

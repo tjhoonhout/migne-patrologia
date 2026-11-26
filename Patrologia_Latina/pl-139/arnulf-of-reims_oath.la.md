@@ -1,17 +1,17 @@
 ---
-id: pl.139.569
-sigla: pl.139.oath
+id: pl.139.569.la
+work: pl.139.569
 title: "Oath"
-work: "Oath"
 creator: "Arnulf of Reims"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 139"
+authority-type: father
+edition: "PL 139"
 columns: "139–1544C"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/569.xml)"
 status: current
-anchors: "sigla.reference — {#pl.139.colN}"
+anchors: "migne-column — {#pl.139.colN}"
 ---
 
 # Oath
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.139.colN}"
 **Author**: Arnulf of Reims  
 **Series**: PL 139  
 **Columns**: 139–1544C  
-
 [139] {#pl.139.139}
 Juramentum
 JURAMENTUM ARNULFI.

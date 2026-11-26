@@ -1,17 +1,17 @@
 ---
-id: pl.218.3932
-sigla: pl.218.patristic-theological-index
+id: pl.218.3932.la
+work: pl.218.3932
 title: "Patristic-Theological Index"
-work: "Patristic-Theological Index"
 creator: "The Editors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 218"
+authority-type: father
+edition: "PL 218"
 columns: "218–1276"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3932.xml)"
 status: current
-anchors: "sigla.reference — {#pl.218.colN}"
+anchors: "migne-column — {#pl.218.colN}"
 ---
 
 # Patristic-Theological Index
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.218.colN}"
 **Author**: The Editors  
 **Series**: PL 218  
 **Columns**: 218–1276  
-
 [218] {#pl.218.218}
 Index Patristico-theologicus
 XXV. INDEX PATRISTICO-THEOLOGICUS VEL CONCORDIA INTER BINOS THEOLOGIAE ET PATROLOGIAE CURSUS COMPLETOS quos edidit J. P. Migne, logico rerum ordine concinnata.

@@ -1,17 +1,17 @@
 ---
-id: pl.185.2482
-sigla: pl.185.appendix-to-the-book-on-the-village-of-fountains
+id: pl.185.2482.la
+work: pl.185.2482
 title: "Appendix to the book On the Village of Fountains"
-work: "Appendix to the book On the Village of Fountains"
 creator: "Various authors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 185"
+authority-type: father
+edition: "PL 185"
 columns: "185–1660C"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2482.xml)"
 status: current
-anchors: "sigla.reference — {#pl.185.colN}"
+anchors: "migne-column — {#pl.185.colN}"
 ---
 
 # Appendix to the book On the Village of Fountains
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.185.colN}"
 **Author**: Various authors  
 **Series**: PL 185  
 **Columns**: 185–1660C  
-
 [185] {#pl.185.185}
 Appendix ad librum De vico fontanarum
 APPENDICE.
@@ -185,7 +184,7 @@ No VI. 31 DECEMBRE 1652
 ### Lettre du Roy au duc d' Epernon
 
 
-[1653] {#pl.185.1653}
+[1653] {#pl.185.1653.2}
 Lettre du Roy au duc d' Epernon
 Mon Oncle, ayant une dévotion particulière envers le bon saint Bernard, Patron spécial de la Province de Bourgongne et protecteur de ma couronne: et désiderant procurer autant qu' il m' est possible son honneur et gloire, à l' exemple du feu Roy mon seigneur et père: i' escris à mon cousin l' évesque duc de Langres de faire solemniser la feste dudit saint par tout son diocèse, et de s' employer avec affection pour seconder mes bonnes intentions, dont i' ay bien voulu vous informer par cette lettre, et vous dire que vous ayés à y tenir la main dans l' estendue de vostre charge, ce que me promettant de vostre affection, ie prieray Dieu qu' il vous ait, mon Oncle, en sa sainte et digne garde. Escrit à Paris le dernier iour de décembre mil six cens cinquante deux. Signé: LOVIS. Et plus bas. PHELIPPEAUX.
 
@@ -196,7 +195,7 @@ Mon Oncle, ayant une dévotion particulière envers le bon saint Bernard, Patron
 28 FEVRIER 1653 Lettre du Roy a Nosseigneurs du parlement de Dijon.
 
 
-[1653] {#pl.185.1653}
+[1653] {#pl.185.1653.3}
 DE PAR LE ROY.
 
 
@@ -230,7 +229,7 @@ Semblablement, nous leur accordons indulgence plénière et rémission de tous l
 Davantage lesdits confrères, après s' estre communiés et confessés, gaigneront sept ans et autant de quarantaines d' indulgences, en visitant ladite église ou chapelle les dimanches des Rameaux et de Quasimodo, et les jours de S. Joseph et de Sainte Anne.
 
 
-[1656B] {#pl.185.1656b}
+[1656B] {#pl.185.1656b.2}
 Finalement toutes les fois qu' ils assisteront aux processions et autres Divins services, qu' ils assisteront aux enterremens, tant des confrères que des autres fideles chrestiens, qu' ils accompagneront le S. Sacrement lorsqu' on le porte aux malades, ou si estant empeschés de le suivre, entendant le son de la cloche, réciteront une fois le Pater et l' Ave Maria, pour lesdits malades, et cinq fois l' Oraison Dominicale et autant le Salut angéligue, pour les confrères décédés, et qu' ils rappelleront quelque pécheur en la voye de salut, ou qu' ils enseigneron: aux ignorans les commandemens de Dieu ou autre chose qui les peut avancer dans l' amour de Dieu, gaigneront pour chacune de ces bonnes oeuvres soixante iours d' indulgence. Nous voulons que ces présentes lettres soient valables et ayent leur effet jusqu' à la fin du monde. Donné à Rome à Sainte-Marie Majeure sous l' anneau du pescheur, le second iour de may 1653, de nostre Pontificat le neufvième.
 
 
@@ -263,7 +262,7 @@ L' autel de S. Bernard est privilégié les lundis de châque semaine et tous le
 ERECTION DE LA CONFRAIRIE DE SAINT BERNARD, Par Monseigneur SÉBASTIEN ZAMET, évesque de Langres, en la maison des Pères Feuil lans de Fontaines-lez-Dijon:
 
 
-[1657] {#pl.185.1657}
+[1657] {#pl.185.1657.2}
 SEBASTIEN ZAMET, Evesque duc de Langres, pair de France. Quoyque nous soyons obligés d' honorer tous les saints, il semble que nous ayons une obligation toute particulière d' honorer ceux que la France a donnés à l' Eglise, et qui y ont rendu plus de services. Or comme personne ne peut douter que saint Bernard n' ait tenu le premier lieu entre les autres, soit pour les graces qu' il a obtenues du Ciel pour ce royaume, ou pour le nombre des miracles dont Dieu l' a voulu rendre admirable par tout le monde: Nous avons cru ne pouvoir trouver moyen plus favorable pour attirer la miséricorde de Dieu sur son peuple que d' avoir recours à ce grand saint, afin qu' il luy plaise obtenir de la Divine bonté la paix si longtemps désirée en ce royaume, et la délivrance des maux dont depuis tant d' années la France est affligée. Et nous devons d' autant plus espérer cette grace de son intercession, qu' il n' y a point de saint qui ait eu plus de crédit auprès de la Sainte Vierge et de Jésus-Christ son fils bien aimé, qui sont les plus puissants médiateurs que le Père Eternel nous a donnés pour obtenir sa miséricorde. Et parce que l' union des coeurs est ce qui nous rend plus agréable à Dieu et à ses saints, Nous avons iugé à propos d' ériger une confrérie en l' honneur de cet illustre serviteur de Dieu dans le lieu de sa naissance; à laquelle confrérie nous exhortons nos diocézains de vouloir s' enroller, afin d' avoir un si puissant intercesseur dans le Ciel. A quoy ils doivent estre portez par la piété et l' exemple de nostre invincible et très chrestien monarque, Louis XIV qui en a voulu estre le premier confrère, lequel a esté suivy en cette dévotion de la Reyne sa Mère et de Monsieur son Frère. Nous exhortons aussi nos mesmes diocézains qui seront enrollés au nombre des confrères, de garder et observer soigneusement et dévotement les articles et réglemens cy-dessous écrits, afin de se rendre plus dignes de ressentir les effets de l' intercession de ce grand saint, l' ornement et la lumière non seulement de la Bourgongne et de la France, mais encore de toute la chrestienté. Donné en nostre chasteau de Mussy le mardi vingt deuxième iour du mois de juillet, l' an de grace 1653.
 
 
@@ -274,7 +273,7 @@ Signé: SEBASTIEN Evesque de Langres. Par mondit Seigneur, DOVLCET.
 REGLEMENTS DE LA CONFRAIRIE DE SAINT BERNARD.
 
 
-[1657] {#pl.185.1657}
+[1657] {#pl.185.1657.3}
 1. La fin de toutes les associations et de toutes les confrairies étant d' honorer Dieu plus particulièrement sous la protection d' un saint, il faut que tous ceux et celles qui seront aggrégés à celle de saint Bernard luy demandent particulièrement l' esprit de piété et de ferveur, avec lequelle il a servi son Dieu sur la terre.
 
 

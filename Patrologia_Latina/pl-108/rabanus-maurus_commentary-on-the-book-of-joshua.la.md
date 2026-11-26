@@ -1,17 +1,17 @@
 ---
-id: pl.108.7805
-sigla: pl.108.commentary-on-the-book-of-joshua
+id: pl.108.7805.la
+work: pl.108.7805
 title: "Commentary on the Book of Joshua"
-work: "Commentary on the Book of Joshua"
 creator: "Rabanus Maurus"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 108"
+authority-type: father
+edition: "PL 108"
 columns: "108"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7805.xml)"
 status: current
-anchors: "sigla.reference — {#pl.108.colN}"
+anchors: "migne-column — {#pl.108.colN}"
 ---
 
 # Commentary on the Book of Joshua
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.108.colN}"
 **Author**: Rabanus Maurus  
 **Series**: PL 108  
 **Columns**: 108  
-
 [108] {#pl.108.108}
 Commentaria in librum Josue
 INCIPIUNT COMMENTARIA IN JESU NAVE.
@@ -471,5 +470,5 @@ CAPUT XVII. De morte Josue et sepultura ejus, et de morte Eleazar et sepultura e
 (IBID.) « Eleazar quoque filius Aaron mortuus est, et sepelierunt eum in Gabaath Phinees filii ejus, quae data est ei in monte Ephraim. » Quod autem Josue mortuo Eleazari consequenter mors memoratur, significat quod post passionem Redemptoris nostri ac resurrectionem finem accepit vetus sacerdotium, et victimae legales consummatae sunt, cum necessario subsequebatur Novi Testamenti sacerdotium, ubi Agni immaculati caro et sanguis in sacris altaribus quotidie offertur, et fidelium ore in pastum animarum suarum salubriter percipitur; ut, umbra legis recedente, veritas pateat Evangelii, per ipsum Dominum nostrum Jesum Christum.
 
 
-[108] {#pl.108.108}
+[108] {#pl.108.108.2}
 Notanda haec peregrinationis mentio, de qua nihil alias.

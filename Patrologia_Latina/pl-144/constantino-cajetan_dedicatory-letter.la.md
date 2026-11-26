@@ -1,17 +1,17 @@
 ---
-id: pl.144.3428
-sigla: pl.144.dedicatory-letter
+id: pl.144.3428.la
+work: pl.144.3428
 title: "Dedicatory Letter"
-work: "Dedicatory Letter"
 creator: "Constantino Cajetan"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 144"
+authority-type: father
+edition: "PL 144"
 columns: "144"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3428.xml)"
 status: current
-anchors: "sigla.reference — {#pl.144.colN}"
+anchors: "migne-column — {#pl.144.colN}"
 ---
 
 # Dedicatory Letter
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.144.colN}"
 **Author**: Constantino Cajetan  
 **Series**: PL 144  
 **Columns**: 144  
-
 [144] {#pl.144.144}
 Epistola nuncupatoria
 CAJETANI EPISTOLA NUNCUPATORIA.

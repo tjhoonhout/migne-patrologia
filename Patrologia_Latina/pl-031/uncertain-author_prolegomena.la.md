@@ -1,17 +1,17 @@
 ---
-id: pl.031.1839
-sigla: pl.31.prolegomena
+id: pl.031.1839.la
+work: pl.031.1839
 title: "Prolegomena"
-work: "Prolegomena"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 31"
+authority-type: father
+edition: "PL 31"
 columns: "31"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1839.xml)"
 status: current
-anchors: "sigla.reference — {#pl.31.colN}"
+anchors: "migne-column — {#pl.31.colN}"
 ---
 
 # Prolegomena
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.31.colN}"
 **Author**: Uncertain author  
 **Series**: PL 31  
 **Columns**: 31  
-
 [31] {#pl.31.31}
 Prolegomena
 PROLEGOMENA.
@@ -50,5 +49,5 @@ PROLEGOMENA.
 7. Quod superest, Leporiani libelli fragmenta dumtaxat, ex Cassiani libris de Incarnatione descripta, epistola episcoporum Africae praemissa, primus omnium anno 1629 inter concilia Galliae dedit Sirmondus 57 : qui sequente anno 1630 inter dogmatica quinque veterum opuscula integrum ex codice ms. Herivallensis monasterii vulgavit. Exinde autem prodiit in Conciliorum editione regia Luparensi 58 , nec non Labbei 59 . et Harduini 60 Praeterea Garnerius idem opusculum mendis pluribus expurgatum una cum epistola praesulum Africanorum suo Mario Mercatori attexuit 61 . Invectum itidem fuit in bibliothecam Patrum Lugdunensem 62 . Postremo cum Garnerii emendationibus exstat in collectione operum Sirmondianorum 63 : quam quidem editionem reliquis multo nitidiorem typis committendam tradidimus.
 
 
-[31] {#pl.31.31}
+[31] {#pl.31.31.2}
 Gennad. lib. de Vir. illustr. cap. 59. Cassian. lib. I de Incarn. cap. 4, pag. 908, edit. Paris. 1642. Id. ibid. Facund. lib. I, cap. 4, pag. 422, edit. Paris. tom. II opp. Sirmond. Cassian. l. c. cap. 2, pag. 902. Sirmond. opp. tom. I, pag. 345, not. a. Garner. Dissert. 2 ad Mar. Merc. in Append. August. pag. 145. Tillem. tom. XIII, pag. 1040, not. 86 sur S. Augustin. Lepor. Libell. Emend. § 2, infra. Id. ibid. Cassian. l. c. cap. 4, pag. 908. Garner. in Append. cit. pag. 145, not. 2 Quesn. ad epist. S. Leon. 134, tom. II, pag. 508, edit. Lugd. 1700. Tillem. tom. XIII, pag. 884. Baller. ad Noris. opp. tom IV, pag. 889. Leon. opp. tom. I, pag. 1392, edit. Baller. Concil. tom. IV, pag. 1234. Theodor. Dial. II, opp. tom. IV, pag. 108, 2. Lepor. Libell. Emend, § 3, infra. Epist. episc. Afr. infra col. 1231. Sirmond. ad Lepor. in opp. tom. I, pag. 357, not. a, edit. Paris. 1696. Aug. epist. 219, opp. tom. II, pag. 810. Hist. littér. de la France, tom. II, pag. 173 seq. Cassian. de Incarn. lib. I, cap. 6, pag. 912. Lepor. Libell. Emend. § 10 infra. Joan. II epist. III, in collect. Conc. tom. V, pag. 898, edit. Ven. Labb. Concil. Ephes. part. I, cap. 30, in collect. Concil. tom. III, pag. 974. Quesn. l. c. pag. 508. Facund. l. c. pag. 422. Gennad. de Vir. illust. cap. 59. Cassian. l. c. cap. 4, pag. 908. Gennad. l. c. Aug. epist. 213, opp. tom. II, pag. 788. Id. Serm. 356, num. 10, opp. tom. V, pag. 1388. Noris. Hist. Pelag. lib. I, cap. 23, op. tom. I, pag. 235. Hist. littér. de la France, tom. II, pag. 168 seqq. Sirmond. ad Lepor. in opp. tom. I, pag. 345, not. a, sub fin. Baron. ad ann. 420, § 14. Garner. in Append. cit., pag. 141. Tillem. tom. XIII, pag. 1039, not. 85 sur S. Augustin. Baller. ad opp. Noris. tom. IV, pag. 889. Cassian. de Incarn. lib. I, cap. 4, pag. 908. Baron. ad ann. 430, § 90. Noris. Hist. Pelag. lib. I, cap. 23, pag. 235, et lib. II, cap. 12, pag. 212, opp. tom. I. Tillem. tom. XIV, pag. 189 seq. Noris. Hist. Pelag. lib. I, cap. 23, pag. 234, et lib. II, cap. 3, pag. 278. Sirmond. ad Lepor. pag. 345, not. a, opp. tom. I. Garner. in Append. cit., pag. 141. Pagi. ad ann. 420, § 13. Tillem. tom. XIII, pagg. 879 et 1039, not. 85. Baller. ad Noris. opp. tom. IV, pag. 889. Hist. littér. de la France, tom. II, pag. 167 seq. Ibid. pag. 93. Tillem. tom. X, pag. 699. Aug. Enchir. num. 10, pag. 210. Sirmond. ad Lepor. epist. opp. tom. I, pag. 345, not. a. Id. Conc. Gall. tom. I, pag. 52. Conc. reg. tom. IV, pagg. 669-671. Labb. conc. tom. II, pag. 1678, edit. Paris. Hard. conc. tom. I, pag. 1263. Garner. Mar. Merc. tom. I, pag. 224, et in Append. Aug. pag. 142 seqq. Bibl. PP. Lugd. tom. VII, pag. 14. Sirmond. opp. tom. I, pag. 345, edit. Paris.

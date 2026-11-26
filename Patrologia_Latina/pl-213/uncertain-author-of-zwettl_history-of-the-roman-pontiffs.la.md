@@ -1,17 +1,17 @@
 ---
-id: pl.213.2402
-sigla: pl.213.history-of-the-roman-pontiffs
+id: pl.213.2402.la
+work: pl.213.2402
 title: "History of the Roman Pontiffs"
-work: "History of the Roman Pontiffs"
 creator: "Uncertain author of Zwettl"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 213"
+authority-type: father
+edition: "PL 213"
 columns: "213"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2402.xml)"
 status: current
-anchors: "sigla.reference — {#pl.213.colN}"
+anchors: "migne-column — {#pl.213.colN}"
 ---
 
 # History of the Roman Pontiffs
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.213.colN}"
 **Author**: Uncertain author of Zwettl  
 **Series**: PL 213  
 **Columns**: 213  
-
 [213] {#pl.213.213}
 Historia Romanorum pontificum
 ANONYMI ZWETLENSIS HISTORIA ROMANORUM PONTIFICUM. A SANCTO PETRO USQUE AD COELESTINUM III, ID EST ANNUM DOMINI 1191.(D. Bern. PEZIUS, Thes. Anecd., I, III, 325.)
@@ -35,132 +34,132 @@ Romanorum pontificum sibi per ordinem succedentium notitia sanctis Patribus tam 
 ### INCIPIT HISTORIA ROMANORUM PONTIFICUM.
 
 
-[0990A] {#pl.213.0990a}
+[990A] {#pl.213.990a}
 INCIPIT HISTORIA ROMANORUM PONTIFICUM.
 
 
-[0989] {#pl.213.0989}
+[989] {#pl.213.989}
 I. Beatus Petrus apostolus et princeps apostolorum, filius Joannis provinciae Galileae, vico Betsaida, frater Andreae, primo sedit Cathedram episcopatus Antiochiae annos VII. Postea Romae sedit annos XXV, mensibus ferme tribus, usque ad XIV Neronis annum. Hic ordinavit duos episcopos cooperatores, Linum et Cletum, qui populo Romano ministerium sacerdotale, vel supervenientibus exhiberent. Ipse vero orationi, et praedicationi operam dabat, astruente hoc Joanne papa tertio hujus nominis, et scribente episcopis Germaniae. Petrus Princeps apostolorum adjutores sibi ascivit Linum et Cletum, non tamen pontificalem potestatem aut ligandi, aut solvendi normam tradidit eis, sed successori suo Clementi. Linum et Cletum nihil legimus unquam egisse ex pontificali ministerio potestative, sed quantum eis a B. Petro praecipiebatur, tantum solummodo agebant. Passurus autem cathedram Ecclesiae Clementi commisit his verbis: Trado ipsi Clementi a Domino traditam mihi potestatem ligandi atque solvendi, ut de omnibus quibuscunque decreverit in terris, hoc decretum sit et in coelis. Ligabit enim, quod oportet ligari, et solvet quod expedit solvi, tanquam qui ad liquidum Ecclesiae regulam noverit. Ipsum ergo audite, etc. Item: Haec cathedra eum, qui cupit eam, et audacter expetit, non requirit, sed ornatum moribus et verbis eruditum. A beati Petri praesulatu usque ad Constantini imperatoris tempora seu propter raritatem episcoporum, sive propter rabiem persecutorum, aut nulla, aut certe vix ulla creduntur celebrata concilia pontificum. Hic scripsit duas epistolas, quae canonicae nominantur et Evangelium Marci. Crucifixus est a Nerone, XXXVIII anno post passionem Domini, sepultus in Vaticano, in templo Apollinis, juxta locum, ubi crucifixus est. Simonem haeresiarcham condemnavit, a quo Simonia serpere coepit, quem Philippus diaconus baptizasse legitur in Actibus apostolorum.
 
 
-[0990B] {#pl.213.0990b}
+[990B] {#pl.213.990b}
 II. Linus, martyr, natione Italus, ex patre Herculiano, ab ipso B. Petro ordinatus episcopus sedit annis XI, mensibus fere IV usque ad consulatum Capitonis et Rufi, id est, duodecimum Neronis annum. Juxta Chronicam Eusebii, secundo anno Titi regis martyrio coronatur; sepultusque est in Vaticano VI Kal. Decemb. Hic ex praecepto B. Petri constituit, ut mulier velato capite intraret Ecclesiam.
 III. Cletus martyr, natione Romanus, patre Emiliano, a B. Petro episcopus ordinatus, annos XII, mensibus ferme duobus, usque ad consulatum Domitiani IX, et Rufi, id est primum Domitiani annum, juxta Chronicam Eusebii, usque ad XII Domitiani annum. Hic chorepiscopus beati Petri ordinavit in urbe Roma presbyteros XXV, et sub Domitiano martyrio coronatus, sepultusque ( est ) juxta B. Petrum III Idus Julii.
 
 
-[0990C] {#pl.213.0990c}
+[990C] {#pl.213.990c}
 IV. Clemens martyr, item natione Romanus de Coelio monte, ex patre Faustino, a B. Petro, ut aiunt, ordinatus, annos IX, menses ferme tres usque ad consulatum Vespasiani IX et Titi, id est octavum Vespasiani annum; juxta Chronicam Eusebii, usque ad tertium Trajani annum. Sub quo in exsilium missus trans Pontum, jussu ipsius in mare demergitur VIII Kal. Decemb. Cui Petrus ligandi ac solvendi potestatem tradidit. Hic VII regiones divisit notariis Ecclesiae fidelibus, qui gesta martyrum sollicite perquirerent et scriberent. Ipse statuit canones capitulorum XXV, quos, quia hic ponere longum est, lectorem ad decreta pontificum transmittimus.
 
 
-[0991A] {#pl.213.0991a}
+[991A] {#pl.213.991a}
 V. Anacletus, natione Graecus, de Athenis ex patre Antiocho, annos IX, menses II usque ad consulatum Domitiani XVII et Clementis, id est decimum Domitiani annum. Qui etiam sub Domitiano passus est. Hic memoriam B. Petri, et loca, ubi episcopi collocarentur, composuit. Ipse etiam presbyter a B. Petro ordinatus est. Ipse ad sacrificandum idolis ductus, sacrificavit. Postea poenitentia ductus pro confessione verae fidei, capite truncatus est. Canones statuit capitulorum XXIV.
 VI. Evaristus martyr, natione Graecus, ex patre Judaeo, de civitate Bethlehem, annis IX, mensibus X usque ad consulatum Galli et Braduae, id est septimum Trajani annum, sub quo passus, sepultus est in Vaticano VI Kal. Novemb. juxta Chronicam Eusebii usque ad undecimum Domitiani annum. Hic constituit duos in Urbe presbyteros, et septem diaconos ordinavit, qui custodirent episcopum praedicantem. Sex canones statuit.
 
 
-[0991B] {#pl.213.0991b}
+[991B] {#pl.213.991b}
 VII. Alexander martyr, natione Romanus, ex patre Alexandro de regione caput Tauri, annos X, menses X, usque ad consulatum Emilii, et Veteris, id est XV Trajani annum; juxta Chronicam Eusebii, usque ad tertium Trajani annum. Hic sanctitate incomparabilis, fide clarissimus, maximam partem senatorum Urbis convertit ad Dominum. Hic statuit canones IX inter quos unus est de conspersione salis et aquae ad habitacula fidelium omni Dominico die benedicenda. Alius est, quod aqua debeat cum vino misceri in calice. Reliquos pro taedio vitando tacemus. Qui jubente Trajano ab Aureliano, comite utriusque militiae carceri mancipatur. Deinde post innumera tormenta punctis creberrimis per cuncta membra pungebatur, donec deficeret. V Kal. Maii obiit. Hic passionem Domini miscuit in praedicatione sacerdotum, quando missae celebrantur.
 
 
-[0991C] {#pl.213.0991c}
+[991C] {#pl.213.991c}
 VIII. Sixtus martyr, natione Romanus, ex patre pastore, annos X, menses II, usque ad consulatum Veri et Ambigui, id est sextum Adriani annum, cujus etiam temporibus passus obiit VIII Id. April.; juxta Chronicam Eusebii, usque ad XII Adriani annum. Hic de regione Via Lata statuit canones capitulorum IV inter quos unus est, non debere tractari vasa sacra, nisi a sacratis, et Deo dicatis hominibus.
 
 
-[0991D] {#pl.213.0991d}
+[991D] {#pl.213.991d}
 IX. Telesphorus martyr, natione Graecus, ex Anachoretis, annis XI, mensibus ferme IV tempore Antonini et Marci; juxta Chronicam Eusebii usque ad primum Antonini annum. Statuit canones VI. Primus de jejunio clericorum, VII videlicet hebdomadarum ante Pascha; secundus clericos non esse accusandos a laicis; tertius de nocturna missa in Nativitate Domini, et hymno angelico dicendo; quartus de hora missae quotidianae; quintus vulgus non esse recipiendum in accusatione sacerdotum; sextus accusatori non esse credendum, qui absentem accusat. Ipse illustre duxit martyrium, et passus in Vaticano juxta B. Petrum sepelitur IV Non. Januarii.
 
 
-[0992A] {#pl.213.0992a}
+[992A] {#pl.213.992a}
 X. Hyginus, natione Graecus, ex philosopho de Athenis, annis IV, mensibus III usque ad consulatum Orsiti et Prisci; juxta Chronicam Eusebii, usque ad V Antonini annum. Quarto Id. Jan. obiit, sepultusque est in vico Atticano. Hic constituit clerum, et gradum ecclesiasticum distribuit. Canones tres statuit; inter quos primus, irritam esse sententiam archiepiscopi sine assensu coepiscoporum; secundus prohibenda peregrina judicia; tertius non recipiendum eum, qui recedit a proposito.
 XI. Pius, natione Italus, ex patre Rufino, frater pastoris de civitate Aquilegia, annos XIX, menses IV; juxta Chronicam Eusebii, annos XV usque ad XX Antonini annum. Quarto Id. Julii obiit. Canones V capitulorum statuit. Quorum primus de confirmatione Paschae est in hunc modum: Nosse vos volumus, quod Pascha die Dominico annuis temporibus sit celebrandum. Istis ergo temporibus Hermes doctor fidei, et Scripturae effulsit inter nos; et licet nos ipsum Pascha praedicto die celebremus, et quidam dubitarent, ad corroborandas tamen animas eorum eidem Hermae Angelus in habitu pastoris apparuit et praecepit ei, ut Pascha die Dominico ab omnibus celebraretur suo tempore. Unde et nos apostolica auctoritate instituimus omnes eadem servare debere; quia et nos eadem servamus, nec debetis a capite quoquo modo dissidere.
 
 
-[0992C] {#pl.213.0992c}
+[992C] {#pl.213.992c}
 XII. Anicius, sive Anicetus, natione Syrus, ex patre Joanne, annos XI, menses IV usque ad consulatum Praesentis et Rufini; vel juxta Chronicam Eusebii, usque ad VIII Veri annum. Tempore Severi et Marci passus, XVI Kal. Maii obiit. Hujus tempore Egesippus historiographus Romam venit, et perseveravit usque ad tempus Eleutherii papae. Polycarpus etiam tunc Romam veniens, multos ab errore liberavit. Canones statuit VI. Primus est, ne clerici comam nutriant.
 XIII. Soter, natione Campanus, ex patre Concordio, de civitate Fundis, annis IX, mensibus ferme VII usque ad consulatum Cetegi et Olari, id est decimum Veri annum; juxta Chronicam Eusebii annos VIII usque ad XVI Veri annum. Octavo Kal. Junii obiit. Hic statuit II Canones: Ine feminae sacratae sacra vasa aut pallas contingerent, nec incensum circa altaria deferant; item II ut sponsus et sponsa ante nuptias a sacerdote benedicantur.
 
 
-[0992D] {#pl.213.0992d}
+[992D] {#pl.213.992d}
 XIV. Eleutherius, natione Graecus, ex patre Habundio, de oppido Nicopoli, annos XV, menses III usque ad consulatum Materni et Braduae, id est VI Commodi annum; juxta Chronicam Eusebii, usque ad XIII Commodi annum. Fuit autem Aniceti papae quondam diaconus. Hic accepit epistolas a Lucio Britannico rege, ut rex per ejus mandatum Christianus fleret, quod et factum est. XI Kal. Maii obiit. Canones IV statuit. 1. Finitiva tantum judicia clericorum deferri ad apostolicam sedem. 2. Non esse judicandum, donec utrinque sit peroratum. 3. Intra provinciam exercendas pulsati actiones. 4. Non esse judicandum absente judicato, id est eo, cujus causa judicatur.
 
 
-[0993A] {#pl.213.0993a}
+[993A] {#pl.213.993a}
 XV. Victor martyr, natione Afer, ex patre Felice. Annos XV, menses II usque ad consulatum Laterani et Rufini, id est IV Severi annum, sub quo passus obiit XII Kal. Maii; juxta Chronicam Eusebii usque ad octavum Severi annum. Canones capitulorum IV statuit. In uno de die et termino Paschali scribens Theophilo et fratribus Alexandrinis, sicut Pius prius fecerat, discussit ita dicens: Celebritatem sancti Paschatis die Dominico agi debere, et praedecessores nostri statuerunt, et nos illud eodem die celebrare solemniter mandamus, quia non decet, ut membra a capite discrepent et contra gerant. A XIV vero luna primi mensis usque ad XX diem ejusdem mensis eadem celebretur festivitas. Tunc etiam baptismum est celebrandum catholicum, et necessitate faciente sive in flumine, sive in mari, sive in fontibus sub Christiana confessione quicunque hominum ex gentibus veniens baptizetur.
 
 
-[0993B] {#pl.213.0993b}
+[993B] {#pl.213.993b}
 XVI. Zepherinus, natione Romanus, ex patre Habundio. Annos XVIII, menses VII usque ad consulatum Praesentis et Extricati, id est VI Antonini Caracallae annum; juxta Chronicam Eusebii usque ad II Aureliani annum. VII Kal. Sept. obiit. Canones III statuit. 1. Ut praesentibus clericis et laicis ordinatio clericorum celebretur, et certo tempore. 2. Quo modo et quo testimonio faciendum sit judicium super episcopum. 3. Non esse cogendos ad responsionem a suis sedibus pulsos.
 
 
-[0993C] {#pl.213.0993c}
+[993C] {#pl.213.993c}
 XVII. Calixtus martyr, natione Romanus, ex patre Domitto, de regione Urbis Ravennatium. Annos V, menses II; juxta Chronicam Eusebii usque ad III Alexandri annum. Hic jussu Alexandri, quia privatum 2 curavit, per fenestram domus praecipitatus, et ligato ad collum ejus saxo in puteum demersus est. Post dies XIV Asterius presbyter cum clericis sepelivit corpus ejus in coemeterio Calepodii. II Id. Octob. obiit. Canones XIV statuit, Unum de IV temporibus scribens: Benedicto fratri et coepiscopo salutem. Jejunium, quod ter in anno apud nos celebrari didicisti, convenientius nunc per IV tempora fieri decernimus, ut, sicut annus per IV tempora volvitur, et nos sic quaternum et solemne agamus jejunium per anni IV tempora.
 
 
-[0993D] {#pl.213.0993d}
+[993D] {#pl.213.993d}
 XVIII. Urbanus martyr, natione Romanus, ex patre Pontiano. Annos VIII, menses X; juxta Chronicam Eusebii ad XII 3 Alexandri annum. Per hujus doctrinam multi conversi, passi sunt sub Alexandro et B. Cecilia. VIII Kal. Junii obiit. Statuit canones V capitulorum. 1. Inter quos vigere debeat communis vita. 2. Quomodo non debeant res Ecclesiae usibus saecularium applicari. 3. Timendam esse episcopi sententiam. 4. Votum communis vitae non esse frangendum. 5 De manus impositione.
 
 
-[0994A] {#pl.213.0994a}
+[994A] {#pl.213.994a}
 4 Ciriacus martyr, natione de Britannia, passus est cum XI millibus virginum in Colonia.
 XIX. Pontianus martyr, natione Romanus, ex patre Calpurnio. Annos VI, menses V; juxta Chronicam Eusebii usque ad III Maximini annum, sub quo etiam Sardiniam in Buccinam insulam cum Hyppolito presbytero deportatur, ibique fustibus mactatus consummatur. XII Kal. Decemb. obiit. Cujus corpus a Fabiano papa postea relatum, in coemeterio Calixti, quod ante Calepodii dictum est, sepelitur. Unum canonem statuit: eos, qui non sunt bonae conversationis, aut qui sunt suspecti, aut inimici, aut facile litigantes, aut quorum vita est accusabilis, aut qui rectam non tenent, aut docent fidem, accusatores esse non debere.
 
 
-[0994B] {#pl.213.0994b}
+[994B] {#pl.213.994b}
 XX. Antherius martyr, natione Graecus, ex patre Romulo. Annum I usque ad novissimum Maximini annum. Hic martyrum gesta diligenter exquisivit. Passus est autem sub Maximino imperatore. III Non. Jan. obiit, et sepultus est in coemeterio Calixti via Appia. Duos statuit canones. 1. Qua ratione concedenda sit mutatio episcoporum. Alius, merito plebis pravum fieri doctorem.
 XXI. Fabianus martyr, natione Romanus, ex patre Fabio. Annos ferme XV. Super quem Spiritus sanctus in specie columbae coelitus descendens et super caput ejus manens, dignus exinde episcopatu judicatur et consecratur. Hic divisit diacones et notarios per regiones, ut gesta martyrum in integrum colligerent. Qui passus XIII Kal. Febr. obiit, et in coemeterio Calixti sepultus est. Canones XII capitulorum statuit, unus quorum est: Omni anno chrisma conficiendum, et singulis annis innovandum, et vetus in sanctis Ecclesiis cremandum. Cui Origenes confessus errores suos in fide ab eo, ut in epistola quadam Hieronymi reperitur, est correctus, quod Didymum dicunt asserere. Tradunt autem Fabianum Anthero defuncto, cum de agro reverteretur una cum amicis suis, et universus ecclesiae populus pro episcopo eligendo in unum coisset, atque alius de alio, ut fieri solet in talibus, conclamaret, nec tamen vulgi sententia circa aliquid obtineret, astitisse etiam ipsum inter caeteros scire cupientem, qui rei exitus foret, et subito per Dei providentiam columbam coelitus lapsam, figuram ferentem illius, quae in sancti Spiritus imagine super Jesum descenderat apud Jordanem, supra caput astitisse Fabiani; ad quod spectaculum ora cunctorum oculosque conversos, et omnes velut uno spiritu commotos, hunc esse episcopatu dignum per Dei judicium decrevisse, eumque continuo cathedrae impositum, et legitimo sacerdotio confirmatum. Quod alii super hujus, alii super Zeferini nomine gestum tradunt.
 
 
-[0995A] {#pl.213.0995a}
+[995A] {#pl.213.995a}
 XXII. Cornelius martyr, natione Romanus, ex patre Castino. Annos II, menses II. Contra quem Novatus, Romanus presbyter cathedram sacerdotalem est conatus invadere. Qui Novatus haereticus spem salutis idololatris, digne poenitentibus, et in peccato lapsis denegans, concilio LX episcoporum, et totidem presbyterorum de Ecclesia projectus, damnatus est. De electione vero Cornelii B. Cyprianus in epistola, quam Antoniano scribit, sic ait: Factus est Cornelius episcopus de Dei et Christi judicio, de clericorum pene omnium testimonio, de plebis, quae tunc adfuit, suffragio, de sacerdotum antiquorum et bonorum virorum collegio, cum nemo ante se factus esset, cum Fabiani, id est cum locus Petri, et gradus cathedrae sacerdotalis vacaret. Quo occupato, et Dei judicio, atque omnium nostrum consensione firmato, quisquis jam episcopus fieri voluerit, foris fiat, necesse est, nec habeat ecclesiasticam ordinationem, qui Ecclesiae non tenet unitatem. Item in eadem de Novato, unde tota epistola eadem digesta est: Miror quosdam sic obstinatos esse, ut dandam lapsis non putent poenitentiam, aut poenitentibus existiment veniam denegandam, cum scriptum sit: Memento, unde excideris, et age poenitentiam. Cujus etiam et aliae exstant epistolae ad diversas personas, et ad Cornelium papam de persecutione Ecclesiae sese invicem consolantes, in quibus astruit etiam, ab haereticis baptizatos rebaptizari debere. Qui sub Valeriano Centumcellas exsilio deportatus propter fidem decollatur XVIII Kal. Octob. Tres tantum canones statuit. 1. Non esse jurandum, nisi pro fide. 2. Ut nullus causam suam committat alieno judicio. 3. Sententiam in absentem esse cassam. Hic etiam levavit corpora apostolorum de catacumbis. Dionysius etiam Alexandrinus episcopus Novato causanti, quod invitus Romae episcopus ordinatus sit, scripsit in hunc modum, cujus epistolae hoc exordium est: Dionysius Novatiano fratri salutem. Si invitus, ut dicis, ordinatus es, probabis, cum volens discesseris.
 
 
-[0995C] {#pl.213.0995c}
+[995C] {#pl.213.995c}
 XXIII. Lucius martyr, natione Romanus, ex patre Porphyrio. Annos III, menses III, dies III, usque ad consulatum Valeriani tertium, et Gallieni, id est primum Valeriani annum. Qui ipsorum persecutione ob fidem Christi exsilio relegatus, postmodum divino nutu ad ecclesiam suam redire permissus, martyrium capitis obtruncatione complevit, positus via Appia ad Sanctum Sixtum. Tres canones statuit. 1. Quod, qui crimina intendunt, accusare possint. 2. De rebus ecclesiasticis. 3. Quod sacrilegium facit, qui aufert res ecclesiae. Hic praecepit, ut duo presbyteri, et tres diaconi in omni loco non desererent episcopum propter testimonium ecclesiasticum.
 
 
-[0995D] {#pl.213.0995d}
+[995D] {#pl.213.995d}
 XXIV. Stephanus martyr, natione Romanus, ex patre Lobio. Annos VI, menses V, usque ad consulatum Valeriani III et Gallieni II; juxta Chronicam Eusebii mensibus tantum tribus. Qui post multa bona, quae fecerat, jussu principum Valerii 5 et Gallieni ante sanctum altare, dum sacrificium Deo offerret, comprehensus, dum finivit, decollatus est IV Non. Aug. Hic constituit, ut sacerdotes et levitae vestes sacras in quotidiano usu non haberent, nisi tantum in ecclesia. Ordinavit tres presbyteros et septem diaconos et clericos decem, cum quibus assidue de regno Dei docebat. Canones statuit VII. 1. De infamibus personis. 2. De vestimentis ecclesiae. 3. De spoliatis. 4. Quae accusationes recipi debeant. 5. Quod per scriptum nullus sit accusandus. 6. Ante responsionem vocandum episcopum a primate. 7. Primam discussionem debere fieri intra provinciam.
 
 
-[0996B] {#pl.213.0996b}
+[996B] {#pl.213.996b}
 XXV. Sixtus II martyr, natione Graecus et philosophus. Annum I menses ferme XI. Post hunc praefuerunt presbyteri usque ad consulatum Tusci et Bassi. In Chronica Eusebii annos XI usque ad XIII Gallieni annum. Sub Decio imperatore et Valeriano praefecto decollatus est IX 6 Id. Aug.; prius philosophus, postea Christi discipulus et magister magni martyris Laurentii. Duos canones statuit. 1. Injuste damnatos debere restitui. 2. De retractando comprovinciali judicio a sede apostolica.
 XXVI. Dionysius ex monacho prius Romanae Ecclesiae presbyter, cujus cognatio non invenitur. Annos VI, menses II, usque ad consulatum Claudii et Paterni, id est XV Gallieni annum; juxta Eusebium annos VIII usque ad Probi annum primum. Sepultus via Appia in coemeterio Calixti. Quem consecravit Ostiensis episcopus Maximus. Duos canones statuit. 1. De distinctionibus ordinum. 2. Ut singulae parochiae dentur singulis presbyteris. Secundum Eusebium Dionysio successit Palmirienus; secundum vero alios Felix; sed puto, cum prae timore persecutionis cessante pontificatu praefuerint sacerdotes, iste Palmirienus, quia non in Catalogo pontificum ponitur, unus de presbyteris, qui praefuerunt, fuerit. Cui Dionysius Alexandrinus episcopus duas epistolas scripsit, dum adhuc privatus presbyter esset, tertiam, dum esset pontifex, de Novato.
 
 
-[0996D] {#pl.213.0996d}
+[996D] {#pl.213.996d}
 XXVII. Felix martyr, natione Romanus, ex patre Constantio. Annos IV, menses ferme IV usque ad consulatum Aureliani et Capitolini, id est III Aureliani annum. In Chronicis Eusebii, annis V usque V Probi annum. Canones statuit VII: 1. De incertis judiciis. 2. Ubi fieri debeat discussio. 3. Retractandam injustam damnationem episcoporum. 4. Quando adeundi sint primates. 5. Quantum spatii dari debeat restituto. 6. De examinatione accusantium. 7. Quod infames non sint repellendi a propriis causis.
 XXVIII. Euticianus martyr, natione Tuscus, ex patre Marino de civitate Luna. Annum I, mensem I, consulatu Cari II et Carini, id est ( ad ) IV Aureliani annum; juxta Chronicam Eusebii menses tantum VIII, id est V Probi anno. Hic sub Aureliano imperatore martyrio coronatus, sepultus est in coemeterio Calixti. Qui et ipse per diversa loca CCCXLII martyres manu sua sepelivit. Hic constituit tantum fruges, et faba, et uvas super altare benedici. Unum canonem de vinculo inscriptionis statuit.
 
 
-[0997A] {#pl.213.0997a}
+[997A] {#pl.213.997a}
 XXIX. Gaius martyr, natione Dalmatinus ex genere Diocletiani imperatoris, ex patre Gaio. Annos XI, menses IV, dies XII usque ad consulatum Diocletiani V et Constantii II, id est IX Diocletiani annum; juxta Chronicam Eusebii, annis XV usque ad XIII Diocletiani annum, sub quo martyrio coronatus est cum Gabino fratre et presbytero. Hic ordines ecclesiasticos disposuit, ut videlicet per omnes gradus ascenderet primum, si quis episcopus fieri mereretur, ut esset ostiarius, lector, exorcista, subdiaconus, diaconus, presbyter. Canones II statuit. 1. Infamem esse, qui non probaverit illata, et alium supradictum quo ordine accedendum sit ad ordines.
 
 
-[0997B] {#pl.213.0997b}
+[997B] {#pl.213.997b}
 Chrysogoni decreta, qui XXVIII a B. Petro sortitus est cathedram, nusquam reperi nisi quod ad quamdam virginem exhortatorias ad sufferendum martyriam scripsit litteras. Verum cur hoc acciderit, utrum cita morte praeventus sit, vel aliud quid ei contigerit, non satis elucet. Unde et in Catalogo non ponitur pontificum.
 XXX. Marcellinus martyr, natione Romanus, ex patre Praejecto. Annos IX, menses IV, dies XVI, usque ad consulatum Diocletiani VIII et Maximiani VIII, id est XVII Diocletiani annum. Juxta Chronicam Eusebii usque ad XX Diocletiani annum. Qui compulsus a paganis thurificavit daemonibus, sed postea insignis factus est martyr. Concilium siquidem episcoporum non audiens ipsum sicut magistrum judicare dixit ei: Ore tuo causam tuam judica, non nostro judicio. Et iterum: Noli audiri in nostro judicio, sed collige in sinu tuo causam tuam. Et rursus: Quoniam ex te, inquiunt, justificaberis, aut ex ore tuo condemnaberis. A quo etiam B. Mauricius magnus martyr, benedictionem accipiens cum imperatore Maximiano contra inimicos imperii tendit. Canones duos statuit. 1. Quod episcopi pontifici, a quo consecrati sunt, nullum possint inferre praejudicium, et quod clericus a laico non sit accusandus. 2. Quod nulla potestas aliquid agere debeat contra auctoritatem divinam.
 
 
-[0997D] {#pl.213.0997d}
+[997D] {#pl.213.997d}
 XXXI. Marcellus martyr, natione Romanus, ex patre Benedicto de regione via Lata. Annos V, menses fere VIII. Qui, jubente Diocletiano, pro fide Christi cum Claudio, et Cirino, et Antonio capite truncatus est, et post dies XXXV sepultus via Salaria in cubiculo a Marcello presbytero et diaconibus cum hymnis in coemeterio Priscillae. Quo tempore fuit magna persecutio, ita, ut intra unum mensem XVII millia hominum promiscui sexus martyrio coronarentur. Et cessavit episcopatus annos VII, menses VI, dies XXV, persequente Diocletiano imperatore Christianos. Hic fecit coemeteria via Salaria et XXV titulos in urbe Roma constituit propter baptismum, et poenitentiam multorum qui convertebantur ex paganis, et propter sepulturas martyrum. Canonem unum statuit: quod non sit rata sententia provincialis synodi sine consensu sedis apostolicae. Hic in Chronico Eusebii non habetur.
 
 
-[0998A] {#pl.213.0998a}
+[998A] {#pl.213.998a}
 XXXII. Eusebius, natione Graecus, ex medico. Annos VI, mensem I. In Chronicis Eusebii menses VIII vicesimo anno Diocletiani. Hic haereticos invenit in urbe, quos ad manus impositionem reconciliabat. Quatuor canones instituit. 1. Quorum conversatio non est diversa, non debent se invicem accusare. 2. Non posse vocari exspoliatum, donec ei omnia sua sint redintegrata. 3. Qui sint infames? 4. De inventione Crucis Domini nostri Jesu Christi, quae nuper nobis gubernacula sanctae Romanae Ecclesiae tenentibus V Non. Maii inventa est, in praedicto Kalendarum die Inventionis festum vobis solemniter celebrare mandamus. Judaeus, qui ostendit eam, baptizatur, et Ciriacus nominatur.
 
 
-[0998B] {#pl.213.0998b}
+[998B] {#pl.213.998b}
 XXXIII. Melciades, natione Afer. Annos VI usque ad consulatum Volusiani et Aniani, id est quartum Constantini annum. Constituit, ut ex consecratu episcopi oblationes per Ecclesias dirigerentur. Septem canones statuit. 1. Non esse aliquem subito judicandum. 2. Quid baptismus, quid confirmatio conferat? 3. Die Dominica et quinta feria non esse jejunandum; jejunium Dominicae dici et quintae feriae nemo celebrare debet; ut inter jejunium Christianorum et gentilium, et veraciter credentium et infidelium, atque haereticorum vera et non falsa habeatur discretio. Unde B. Gregorius in dispositione officiorum quintam feriam infra Quadragesimam vacantem dimisit, quibus postea secundus Gregorius officia Dominicarum concessit, et caetera disposuit. 4. De primitiva Ecclesia. 5. Quomodo creverit Ecclesia in gentibus? 6. Imperatorem non debere judicare de episcopis. 7. Alia esse negotia saecularia, alia ecclesiastica.
 
 
-[0998C] {#pl.213.0998c}
+[998C] {#pl.213.998c}
 XXXIV. Silvester, natione Romanus, ex patre Rufino et matre Justa. Annos XXIII, menses X usque ad consulatum Constantini et Volusiani. In Chronica Eusebii annos XXII usque ad XXV constantini annum, quem etiam baptizatum de fide Christi instruxit. Cujus industria synodus praeclarissima in toto orbe terrarum trecentorum decem et octo Patrum apud Nicaeam urbem Bithyniae celebratur sub consulatu Constantini et Licinii imperatorum XIII Kalendarum Juliarum Julii, tamen successoris sui tempore consummatur. Haec synodus habita contra Arium Alexandrinum presbyterum, qui tres gradus in Trinitate asserebat, condemnata eadem blasphemia de inaequalitate Trinitatis, consubstantialem Deo Patri Dei Filium per Symbolum, quod adhuc in Ecclesia frequentatur, diffinivit, et LXX canones statuit.
 
 
-[0998D] {#pl.213.0998d}
+[998D] {#pl.213.998d}
 Item consilio ejusdem imperatoris Constantini in urbe Roma congregavit CCLXXXVII episcopos, et damnavit iterum tam Calistum, quam Arium, et Photinum atque Sabellium. Constituit etiam, ut presbyterum Arianum resipiscentem nemo susciperet, nisi episcopus ejusdem loci eum reconciliaret, et sacrosancto chrismate per manus impositionem ( in ) sancti Spiritus gratia, quae ab haereticis dari non potest, eum confirmaret. In qua etiam synodo consensu et subscriptione omnium constitutum est ut nullus laicus clerico crimen audeat inferre, et non tantum de episcopis, sed et de omnibus ordinibus clericorum, nec ullus inferioris ordinis adversus superiorem det accusationem aliquam; et non damnabitur praesul, nisi in LXXII, neque summus praesul a quoquam judicetur; presbyter autem cardinalis, nisi in quadraginta quatuor testibus damnabitur. Diaconus cardinalis nisi XXXVI; subdiaconus, acolythus, exorcista, lector, ostiarius, nisi VI testibus condemnabitur. Testes autem, et accusatores sine aliqua sint infamia, uxores et filios habentes, et omnino Christum praedicantes. Testimonium clerici adversus laicum nemo recipiat. Nemo clericum quemlibet in publico examinare praesumat, nisi in Ecclesia. Nemo etiam clericus vel diaconus vel presbyter propter quamlibet causam intret curiam, nec ante judicem cinctum causam dare praesumat. Et si quis clericus accusans clericum curiam introierit, anathema suscipiat. Inter caetera in praedicta, consilio omnium, statuit synodo, ut sacrificium altaris non in serico panno aut intincto quisquam celebrare praesumeret, sed in puro lineo, ab episcopo consecrato, terreno seu lino procreato atque contexto, sicut corpus Domini nostri Jesu Christi in sindone munda linea sepultum fuit. Constituit etiam, ut baptizatum liniat presbyter. Fecit etiam ordinationes VI die 7 , mense Decembri, presbyteros XLII, diaconos XXV, episcopos per diversa loca LXXX. Colobia, quibus prius apostoli utebantur, absque manicis, commutavit in dalmaticas, appositis manicis. Pridie Kal. Jan. obiit, et sepultus est in coemeterio Priscillae, via Salaria. Dedit etiam decretum, ostendens, qui ordines quibus debeant esse subditi. Dicit, quod presbyter episcopo, diaconus presbytero, subdiaconus diacono, acolythus subdiacono, lector acolytho, exorcista lectori, exorcistae ostiarius, abbas obedire debet ostiario, monachus abbati.
 
 
-[0999D] {#pl.213.0999d}
+[999D] {#pl.213.999d}
 XXXV. Marcus, natione Romanus, ex patre Prisco. Annos II, menses IX usque ad XX Constantini annum. In Chronica Hieronymi menses IX vicesimo quinto Constantini anno. Canonem statuit, ut episcopus civitatis, quando hostias consecrat, pallio uteretur. Obiit Nonis Octob. et sepultus est in coemeterio Balbinae via Ardeatina.
 XXXVI. Julius, natione Romanus, ex patre Rustico. Annos XV, menses II. Qui in Nicaena synodo vocatus a Constantino defuit senio gravatus, sed pro eo Vitus et Vincentius presbyteri interfuerunt. Sub hoc Arius et fautores ejus, qui consubstantialitatis verbo derogaverunt, plenarie damnati sunt. Qui etiam sub Constantio filio Constantini Ariano tribulationes et exsilia per X menses perpessus, post haec cum magna gloria ad sedem suam reversus est. A quo etiam B. Donatus episcopus consecratus est Aricii. Canones statuit VII. 1. Non esse accusandum episcopum, nisi in legitima synodo. 2. Non esse damnandum episcopum sine sententia sedis apostolicae. 3. De peregrinis judiciis. 4. De confessis. 5. Ut, qui crimina intendunt, per se accusent. 6. De appellatione. 7. Ne excommunicati accusent. Constituit praeterea, ut nullus clericus causam quamlibet in publico ageret, nisi in ecclesia, et notitia fideliter per notarios colligeretur, et sive cautiones, sive instrumenta, aut donationes vel commutationes, aut traditiones, vel testamenta, aut allegationes, vel manumissiones a clericis in ecclesia celebrarentur. Juxta Chronicam Hieronymi annos XV, menses IX usque ad vicesimum Constantini annum.
 
@@ -611,5 +610,5 @@ CLXXVIII. Clemens, qui et Paulus prius dictus, Praenestinus episcopus, sedit ann
 CLXXIX. Coelestinus III, qui et Jacinthus, cardinalis diaconus. Ipse 1191 Heinricum regem, filium Frederici imperatoris venientem in Apuliam ad regnum obtinendum, quod ad ipsum pro uxore sua, quam ipse ante duxerat, sorore videlicet Wilhelmi, qui noviter mortuus est, pertinuit, sequenti die Paschae coronavit, et ipsum, ac ipsam imperiali benedictione sublimavit. Eodem siquidem anno post mortem Clementis circa mediam Quadragesimam electus, et Sabbato ante passionem Domini sacerdos factus, in die Paschae et sequenti ipsum imperatorem et uxorem suam consecrat.
 
 
-[213] {#pl.213.213}
+[213] {#pl.213.213.2}
 Id est sancire. Vid. legend. Privatum. Supra hunc numerum aeque antiqua manus notat X. Haec veteri nostrae historiae quaedam saeculi XV manus interseruit. Sic codex hic. Sic codex male. Lege VIII. Sic cod. Alia manus, vix tamen saeculo XIII recentior: iste dicitur esse Ursinus, qui latenter in Siciniensi ecclesia ordinatus est. Addita a dicta manu. Scriptura dubia est XIV et XXIII. Sic codex. Leg. qua. Supple ne. Pro Aquitanico. Hunc versum substituit ipse auctor his verbis in elogio Hilari papae paulo ante incaute positis, et semierasis: Gloria in excelsis dicitur fecisse, patet tamen, quod angeli prius dixerant. Cod. repugnare. In margine haec addit auctor: Laurentius in eadem synodo, cui Theodericus interfuit, dixit: « Non placuit laicum statuendi in Ecclesia habere aliquam potestatem, cui subsequendi manet necessitas, non auctoritas imperandi. » Cod. perficiant. Cod. quae. Ita codex. Caetera erasa sunt. Cod. instructi. Haec verba subjuncta erant elogio Sergii, aeque antiqua, et forte eadem, qua reliqua exarata sunt manu. Ita codex pro Aquitania Sic codex f. defendendas. F. lucidum, vel judicatum. Sic cod. locus corruptus. Aquitanus. Canuti. Paulo ante VIII Corr. deposuit. Sic lego: dti. Hic duo sequentes versus abrasi fuerunt. Haec ab alia manu, saeculo XIV non antiquiore inserta sunt. Supple dissipans vel quid simile. Codex, tinendo. Reliqua subduxit oculis macula, quae dudum hanc paginam foedaverat. Forte, miscerentur. Haec, uti et omnia, quae usque ad finem operis sequuntur, addita sunt a manu alia, coaeva tamen. Leg. egissemus. F. canonice.

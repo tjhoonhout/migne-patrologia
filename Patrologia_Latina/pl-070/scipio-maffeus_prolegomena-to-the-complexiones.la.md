@@ -1,17 +1,17 @@
 ---
-id: pl.070.6609
-sigla: pl.70.prolegomena-to-the-complexiones
+id: pl.070.6609.la
+work: pl.070.6609
 title: "Prolegomena to the Complexiones"
-work: "Prolegomena to the Complexiones"
 creator: "Scipio Maffeus"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 70"
+authority-type: father
+edition: "PL 70"
 columns: "70"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6609.xml)"
 status: current
-anchors: "sigla.reference — {#pl.70.colN}"
+anchors: "migne-column — {#pl.70.colN}"
 ---
 
 # Prolegomena to the Complexiones
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.70.colN}"
 **Author**: Scipio Maffeus  
 **Series**: PL 70  
 **Columns**: 70  
-
 [70] {#pl.70.70}
 Prolegomena ad complexiones
 APPENDIX AD EDITIONEM GARETIANAM. REGIAE CELSITUDINI JOANNIS GASTONIS, MAGNI ETRURIAE PRINCIPIS, SCIPIO MAFFEIUS.
@@ -79,5 +78,5 @@ Cum per epistolas amicos eruditos de hujus operis editione monerem, Apostolus Ze
 Solemne mihi perpetuo fuit, ut doctorum virorum judicio scriptiunculas meas subjicerem, nihilque mihi acceptius accidit, quam cum quid peccarim admoneor. Vir inter amicissimos, Antonius Maria Salvinius, saeculi decus, cum in eum epistolae meae locum, hujus voluminis col. 0000 incideret, quo e regis vocabulo de Romano imperatore non agi, arguere videor; commode docuit, aliis quidem argumentis recte id probari, illo vero nequaquam: cum ex voce βασιλέως qua ad Romanos imperatores significandos Graeci uti solent, Latinis etiam legendis, ut vocantur, regis nomen eadem significatione saepe adhaesisse deprehendatur.
 
 
-[70] {#pl.70.70}
+[70] {#pl.70.70.2}
 Lege cibus. Lege carnem. Lege fient.

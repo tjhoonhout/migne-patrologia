@@ -1,17 +1,17 @@
 ---
-id: pl.171.6727
-sigla: pl.171.life-of-blessed-maurilius
+id: pl.171.6727.la
+work: pl.171.6727
 title: "Life of Blessed Maurilius"
-work: "Life of Blessed Maurilius"
 creator: "Marbod of Rennes"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 171"
+authority-type: father
+edition: "PL 171"
 columns: "171–1642D"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6727.xml)"
 status: current
-anchors: "sigla.reference — {#pl.171.colN}"
+anchors: "migne-column — {#pl.171.colN}"
 ---
 
 # Life of Blessed Maurilius
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.171.colN}"
 **Author**: Marbod of Rennes  
 **Series**: PL 171  
 **Columns**: 171–1642D  
-
 [171] {#pl.171.171}
 Vita B. Maurilii
 INCIPIT VITA BEATI MAURILII EPISCOPI ET CONFESSORIS.

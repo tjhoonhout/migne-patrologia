@@ -1,17 +1,17 @@
 ---
-id: pl.156.5563
-sigla: pl.156.on-the-miracles-of-st-mary-of-laon
+id: pl.156.5563.la
+work: pl.156.5563
 title: "On the Miracles of St. Mary of Laon"
-work: "On the Miracles of St. Mary of Laon"
 creator: "Hermann the Monk"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 156"
+authority-type: father
+edition: "PL 156"
 columns: "156"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5563.xml)"
 status: current
-anchors: "sigla.reference — {#pl.156.colN}"
+anchors: "migne-column — {#pl.156.colN}"
 ---
 
 # On the Miracles of St. Mary of Laon
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.156.colN}"
 **Author**: Hermann the Monk  
 **Series**: PL 156  
 **Columns**: 156  
-
 [156] {#pl.156.156}
 De miraculis S. Mariae Laudunensis
 HERMANNI MONACHI DE MIRACULIS S. MARIAE LAUDUNENSIS DE GESTIS VENERABILIS BARTHOLOMAEI EPISCOPI ET S. NORTBERTI LIBRI TRES
@@ -28,156 +27,156 @@ HERMANNI MONACHI DE MIRACULIS S. MARIAE LAUDUNENSIS DE GESTIS VENERABILIS BARTHO
 EPISTOLA HERMANNI MONACHI AD BARTHOLOMAEUM LAUDUNENSEM EPISCOPUM.
 
 
-[0961] {#pl.156.0961}
+[961] {#pl.156.961}
 526 Venerabli Patri et domino suo, domno BARTHOLOMAEO, Dei gratia Laudunensis urbis episcopo, frater HERMANNUS, omnium monachorum peripsema, summis pontificibus in coelesti sociari curia.
 
 
-[0961B] {#pl.156.0961b}
+[961B] {#pl.156.961b}
 Quam nobili genere ortus Bartholomaeus. --Cum dudum in Hispaniam ad videndum gloriosum regem Hildefonsum, Feliciae materterae vestrae filium, profectus, felicissimum ab eo promissum suscepissetis quod si secundo ad eum videndum reverteremini, daret vobis corpus B. Vincentii levitae et martyris, nec non et casulam pretiosissimam, quam beata Dei Genitrix S. Hildefonso Toletanae civitatis archiepiscopo dederat, ob remunerationem trium libellorum quos de Virginitate sua composuerat, coepistis a mea parvitate quaerere utrum eos denique libellos alicubi vidissem, utque eos ubique perquirerem studiosius praecepistis. Cum vero eos in urbe Catalaunensi forte reperissem et vobis renuntiassem, protinus pergamenum comparatum mihi tradidistis, meque ad praefatam urbem propter eos transcribendos direxistis.
 
 
-[0961C] {#pl.156.0961c}
+[961C] {#pl.156.961c}
 Hermannus Vitam et libros S. Hildefonsi descripsit; quibus Miracula B. Virginis subjunxit.--Quare nomen suum haud praefixerit auctor.--Bartholomaei cura per SS. Norbertum et Bernardum decem monasteria constructa in dioecesi Laudunensi. --Scripsi ergo primo Vitam ejusdem Hildefonsi; deinde praefatos ejus libellos subjunxi. Quibus scriptis, addidi miracula, quae praefata sancta Dei Genitrix in Francia, et Anglia fecerat per reliquias suas, quae in Laudunensi servantur ipsius ecclesia. Haec ergo miracula jussu quidem paternitatis vestrae composui, sed ut majoris auctoritatis essent et a nullo propter dictaminis rusticitatem despicerentur, parvitatis meae nomen illis praetermittere nolui, sed sub nomine canonicorum ejus Ecclesiae ea praetitulavi. Post ipsa quoque miracula subjunxi, quo modo divina misericordia in diebus vestris novem, imo decem monasteria vestro labore construi fecerit per domnum Norbertum, domnumque Bernardum abbatem Claraevallensem, quorum nullum fuerat tempore quadraginta trium episcoporum praedecessorum vestrorum; vos autem singulis constructis abbates praefecistis, nec tamen antiquiora quae invenistis corrigere destitistis. Et si vita mihi comes, Deo volente fuerit, etiam alia quae in diebus vestris contigerunt, vel contingere videro, subnectere proposui. Hunc ergo librum vestrae paternitati et Ecclesiae Laudunensi relinquo in memoriam meae pusillitatis, ut particeps sim bonorum quae in ea facta fuerint.
 
 ### CAPITULA LIBRI PRIMI.
 
 
-[0964A] {#pl.156.0964a}
+[964A] {#pl.156.964a}
 CAPITULA LIBRI PRIMI.
 527 CAP. I. De prosperitate et adversitate Laudunensis Ecclesiae; et interfectione Gualdrici episcopi, et Girardi de Cyrisiaco, et succensione duodecim ecclesiarum. CAP. II. De electione domini Bartholomaei episcopi, et nobilitate ejus. CAP. III. De miraculis sanctae Mariae per Franciam. CAP. IV. De duobus contractis sanatis apud Issuldunum castellum. CAP. V. De juvene surdo et muto curato apud Bucensi castellum. CAP. VI. De pace facta inter duo castella dissidentia. CAP. VII. De muliere aegrota Turonis curata. CAP. VIII. De juvene surdo et muto Turonis curato. CAP. IX. De vindicta sanctae Mariae facta ad Sanctum Laurentium de Cala. CAP. X. De muliere parturiente Andegavis sanata. CAP. XI. De muliere sterili Cenomanis fecundata. CAP. XII. De miraculo apud montem de Guarda castellum. CAP. XIII. De tribus miraculis in urbe Carnotensi factis per sanctam Mariam.
 
 ### LIBER PRIMUS.
 
 
-[0963A] {#pl.156.0963a}
+[963A] {#pl.156.963a}
 LIBER PRIMUS.
 
 ### CAP. I.-- De prosperitate et adversitate Laudunensis Ecclesiae, et interfectione Gualdrici episcopi, et Girardi de Cyrisiaco, et succensione duodecim ecclesiarum.
 
 
-[0963] {#pl.156.0963}
+[963] {#pl.156.963}
 CAP. I.-- De prosperitate et adversitate Laudunensis Ecclesiae, et interfectione Gualdrici episcopi, et Girardi de Cyrisiaco, et succensione duodecim ecclesiarum.
 
 
-[0963B] {#pl.156.0963b}
+[963B] {#pl.156.963b}
 1 Universis sanctae Matris Ecclesiae filiis per totum orbem terrarum dispersis, Beatae Mariae Laudunensis ecclesiae canonici, videre Deum deorum in Sion. Quoniam juxta Beatum Paulum apostolum tota sancta Ecclesia unum Christi corpus est (Col. I, 24) , et hujus corporis membra sunt diversae Ecclesiae, vel singuli fideles, dumque patitur unum membrum, compatiuntur omnia membra, et dum glorificatur unum membrum congaudent omnia membra (I Cor. XII, 26) , tribulationem et dolorem, quem invenit Ecclesia nostra in diebus nostris (Psal. CXIV, 3) , et consolationem, quam per Dominam nostram sanctam Dei Genitricem post tribulationis luctum recepit, vestrae scribendo notificamus dilectioni, quatenus et vos congaudentes nobis, Deo, et piae Matri ejus gratias agatis.
 
 
-[0963C] {#pl.156.0963c}
+[963C] {#pl.156.963c}
 Laudunensem itaque Ecclesiam certum est inter praecipuas regni Francorum Ecclesias antiquitus fuisse celebrem, quam beatus Remigius Remorum archiepiscopus, sicut in ejus Vita legitur, ex propriis 528 redditibus locupletavit, nobilissimumque et strenuissimum virum sanctum Genebaudum in ea primum episcopum consecravit: cumque ab ejus tempore usque ad nostram aetatem, per quingentos fere et eo amplius annos, in magna prosperitate floruisset, ecce in diebus Ludovici regis Francorum, qui fuit filius Philippi regis, pater autem Ludovici Junioris, duram justi judicis Regis regum experta est animadversionem. Sicut enim quondam per David regem filiumque ejus Salomonem omnipotens Deus urbem Hierusalem excellenter glorificavit, sed postmodum propter peccata inhabitantium, per Nabuchodonosor regem Babylonis funditus destrui permisit, sic etiam Ecclesiam nostram, quam, ut praedictum est, per multa tempora insigni gloria sublimaverat, in diebus nostris non quidem ex toto destrui, sed nimia passus est tribulatione vexari, ita ut de ipsa quoque veraciter illud propheticum dici possit: « Quoniam suscepit de manu Domini duplicia pro omnibus peccatis suis (Isa. XL, 2) . »
 
 
-[0964B] {#pl.156.0964b}
+[964B] {#pl.156.964b}
 Hanc autem tribulationem quaedam perturbatio praecessit, quae futurae calamitatis quasi seminarium, et radix, ac praenuntia visa est exstitisse. Quidam si quidem nobilis princeps et castellanus Laudunensis, nomine Gerardus de Cyrisiaco, dum in eadem Sanctae Genitricis ecclesia genibus flexis suppliciter oraret, ab inimicis suis, qui eum aggredi non audebant, dolose circumventus, et ab oratione surgens, diversis gladiorum plagis ibidem est interfectus 2 . Cujus sanguine pavimentum ecclesiae respersum, cum multoties aqua superfusa non posset ad plenum ablui, pluresque spectatum venientes non parum super hoc admirarentur, vir sapientissimus magister Anselmus, tunc temporis Ecclesiae nostrae canonicus et decanus, per totum pene orbem Latinum scientiae et eloquentiae suae fama notissimus, nonnullis secrete colloquens praenuntiasse fertur illam sanguinis effusionem, nonnisi ejusdem ecclesiae concrematione diluendam, quoniam tantum scelus non aqua, sed potius igne foret expiandum.
 
 
-[0965A] {#pl.156.0965a}
+[965A] {#pl.156.965a}
 Nec fefellit virum prudentem sua opinio. Post modicum etenim tempus, Deo permittente, diabolo stimulante, domnus Gualdricus, ejusdem urbis episcopus, seditione subita a civibus concitata, in domo sua cum quibusdam ex militibus suis crudeliter occiditur, praefata Sanctae Mariae ecclesia 3 , cum aliis propinquioribus decem fere ecclesiis, domus quoque adjacentes episcopi atque canonicorum, multorumque civium igne supposito concremantur. Tota insuper urbs Laudunensis civibus per varia loca dispersis, pene usque ad internecionem destrui videtur, ita ut multi per eam transeuntes, ruinasque ejus et cineres aspicientes, prae nimia compassione lacrymas funderent, illam Jeremiae lamentationem super ea non incongrue replicantes: « Quomodo sedet sola civitas plena populo? facta est quasi vidua domina gentium (Thren. I, 1) . » Quemadmodum autem olim Dominus urbem Jerusalem destrui, et filios Israel captivari permittens, ad consolationem tamen paucorum, qui remanserant, Jeremiam prophetam ibidem cum eis reliquit, sic et nobis in tanta calamitate positis, duos sapientissimos viros, praefatum scilicet magistrum Anselmum, germanumque ejus magistrum Radulphum misericorditer reservavit, qui tam clericos quam laicos dulciter consolantes, et diversis sententiis Scripturarum refoventes, ne in tribulationem adversitatibus deficerent, exhortabantur.
 
 ### CAP. II.-- De electione domini Bartholomaei episcopi; et nobilitate ejusdem.
 
 
-[0965B] {#pl.156.0965b}
+[965B] {#pl.156.965b}
 CAP. II.-- De electione domini Bartholomaei episcopi; et nobilitate ejusdem.
 
 
-[0965C] {#pl.156.0965c}
+[965C] {#pl.156.965c}
 Inter consolationum tamen colloquia, cum sapientibus et religiosis viris diligenter et sollicite discutientes, utrumnam aliquem invenire possent, per quem tam miserabilis et horrenda clades reparari valeret. Tandem, inspirante Deo, repererunt salubre consilium, ut ad ejusdem urbis episcopatum eligerent domnum Bartholomaeum, Remensis ecclesiae Beatae Mariae canonicum et thesaurarium, tam generis notabile quam et morum probitate, in Remensi, Laudunensique provincia famosissimum. Cognatorum siquidem ejus excellentia, non solum in Francia, sed et in Hispania, Burgundia quoque, et Lotharingia praedicabatur. Hilduinus namque comes Rociensis avus ejus duxit conjugem Adeladam germanam domni Manasse Remorum archiepiscopi, ex qua genuit Ebalum comitem de Roci, et Andream comitem de Rameruth, patrem Ebali Catalaunensis episcopi, septemque filias. Harum unam, nomine Feliciam, in Hispania duxit conjugem Sanctus rex Arragonensis, et ex ea genuit Hildefonsum regem potentissimum, qui patri succedens in regno, fortissimas urbes, et castella paganis violenter praeliando abstulit, et Christianis tradidit, Caesar-Augustam scilicet beati Vincentii martyris archidiaconatu famosam; Terassonam quoque, et Tudelam, Barbastam, et Burgiam cum aliis multis, totaque pene 529 Hispania sibi subjugata adeo nominis sui opinionem dilatavit ut ab aliis alter Julius, ab aliis secundus Carolus vocaretur, ob memoriam illius praeclari Caroli Francorum regis, qui quondam Hispaniam victor subegit.
 
 
-[0966A] {#pl.156.0966a}
+[966A] {#pl.156.966a}
 Secundam filiam Hilduini comitis duxit conjugem Rotholdus comes Perticensis, de qua genuit Rotholdum comitem et Julianam matrem Margaretae reginae Navarrensis. Tertia, nomine Margareta, nupsit Hugoni comiti Claromontensi, de qua genitus est Rainaldus comes, qui ex Adelada Vermandensi comitissa genuit Margaretam conjugem illius praeclari Caroli Flandrensium comitis. Quarta, nomine Ermentrudis, nupsit Theobaldo comiti de Risnel, de qua genuit Heldiardem matrem Bertranni comitis, qui in Hispania defunctus est, sororisque ejus Beatricis, quae ex Hugone de Montcornet genuit Bartholomaeum Laudunensem archidiaconum et thesaurarium. Quintam, nomine Adam, duxit Godefridus de Gusgia, et ex ea genuit Guidonem patrem Burcardi. Defuncto autem Godefrido, eadem Ada accepit maritum Walterum de Aath. Quo mortuo, accepit tertium maritum Theodoricum de Avesniis, et cum eo exstruxit coenobium quod dicitur de Lesciis in propria possessione sua; defunctoque eodem Theodorico, ipsa se ex toto contulit eidem coenobio, ubi pluribus annis religiose vivens, defuncta et sepulta est. Sextam duxit conjugem Ernulfus comes de Waren; qui genuit Othonem comitem de Cisni; qui Otho genuit Aubertum; qui Aubertus genuit Aubertum comitem, et Ernulfum episcopum de Verduno.
 
 
-[0966C] {#pl.156.0966c}
+[966C] {#pl.156.966c}
 Quidam autem nobilissimus princeps in Burgundia nomine Falco de Jur, vel de Serrata, comperta nobilitate et excellentia praefati comitis Hilduini ambiebat unam ex filiabus ejus sibi conjugio sociari; sed cum id impetrare nequiret, jurante patre nunquam filiam suam Burgundioni dandam, contigit ut Philippus rex Francorum eumdem comitem Hilduinum cum domno Helinando Laudunensi episcopo, aliisque nonnullis principibus, pro communi negotio regni Romam transmitteret ad dominum papam. Quod ubi notificatum est praedicto principi Falconi, insidias redeuntibus per plurima loca paravit, sicque in itinere captos, et omnibus quae habebant spoliatos, non prius dimittere voluit donec idem comes promitteret jurejurando se filiam suam ei daturum. Qua sponsione accepta, omnes liberos dimisit plurimaque eis dona liberaliter contulit, et cum magno honore ad propria remisit. Comes itaque reversus in Franciam, filiam suam nomine Adeladam, cum multis opibus in Burgundiam transmissam, praefato principi conjugio sociavit. De qua idem Falco supradictum episcopum domnum Bartholomaeum genuit, cum aliis filiis et filiabus, quarum una fuit Ermentrudis, quam rursum de Burgundia in Franciam delatam Henricus comes de Grandiprato conjugem duxit; et ex ea aequivocum sibi Henricum comitem genuit; germanamque ejus Adeladem matrem Ricardi Virdunensis ac Laudunensis archidiaconi.
 
 
-[0967A] {#pl.156.0967a}
+[967A] {#pl.156.967a}
 Hic ergo Bartholomaeus adhuc puerulus in Franciam ad Ebalum avunculum suum comitem Rociensem defertur, litterisque traditus a domno Manasse Remorum archiepiscopo, matris suae avunculo, educatur, et primo canonicus Sanctae Mariae Remensis ecclesiae, deinde thesaurarius efficitur. Postea vero cum jam Laudunensis Ecclesiae esset canonicus, Adela Vermandensis comitissa, conjux Hugonis Magni, qui fuit germanus Philippi regis Francorum, cum post mortem ejusdem Hugonis, de quo genuerat Radulfum comitem Vermandensem, et Simonem episcopum Noviomensem, nupsisset Rainaldo comiti Claromontensi, eumdem Bartholomaeum sciret mariti sui esse consobrinum, pro amore ejus fecit eum thesaurarium ecclesiae sancti Quintini Vermandensis; sicque, ut supradictum est, et generis nobilitate, et morum probitate et divitiarum opulentia idem Bartholomaeus famosus habebatur. Electus itaque unanimi totius cleri et populi assensu ad pontificatum urbis Laudunensis, domno Radulfo Remorum archiepiscopo, qui praefato Manasse matris ejus avunculo successerat, praesentatur, et ab eo multisque aliis episcopis, tempore Paschalis papae, et Ludovici regis Francorum, celeberrime consecratus, ovibus desolatis novus pastor transmittitur.
 
 
-[0967B] {#pl.156.0967b}
+[967B] {#pl.156.967b}
 Sed ille Laudunum veniens, et non ecclesiam, non domum episcopalem, imo nil pene praeter favillas et cineres inveniens, dici non potest quantum doluerit, quantum gemuerit, quoniam non se honore sublimatum, sed honore deflebat praegravatum. Ipsi enim illa Scripturae sententia non immerito visa est tunc temporis posse congruere; « Homo nascitur ad laborem (Job. V, 7) . » Nec non et illud quod Dominus de semetipso in Evangelio 530 dicit: « Filius hominis non habet ubi caput reclinet (Luc. IX, 58) . » Illud etiam beati Pauli apostoli: « Si quis episcopatum desiderat, bonum opus desiderat (I Timoth. III, 1) ; » opus, inquit, non honorem. Sic et iste de magna requie, et divitiis, omnimodaque corporis sui voluntate in locum desolatum veniens, non se ad honoris excellentiam gloriabatur promotum, sed ad operandi laborem dicebat vocatum; ideoque etiam si forte episcopatum desideravit, bonum opus desideravit. Protinus ergo, ac si aliquod desertum introisset, ecclesiam simul et domos episcopales coepit renovare et velut a fundamentis reparare.
 
 ### CAP. III.-- De miraculis sanctae Mariae per Franciam.
 
 
-[0967D] {#pl.156.0967d}
+[967D] {#pl.156.967d}
 CAP. III.-- De miraculis sanctae Mariae per Franciam.
 Sed quia, ut praedictum est, non sola major ecclesia Sanctae Mariae, sed et aliae fere duodecim cum multis domibus clericorum et laicorum fuerant combustae, majorque pars civium, per provinciam dispersa erat, et eorum qui remanserant unusquisque de propriae domus reparatione sic occupabatur ut vix aliquis inveniretur qui matris ecclesiae adjutor existeret, consuluerunt nonnulli sapientes et religiosi viri ut electos ex clericis aliquos boni testimonii viros, cum reliquiis Dominae nostrae et aliorum sanctorum, per Franciam ad expetendas fidelium eleemosynas transmitteremus. Eorum itaque consilio elegimus septem canonicos ex fratribus nostris, Bosonem scilicet, Robertum, Anselmum, Herbertum, Robertum, Bonefacium, Amisardum presbyterum, Odonem, qui postea fuit abbas monasterii quod dicitur Bonae Spei, in episcopatu Cameracensi. Sex quoque laicos ex civibus eis addidimus, Ricardum videlicet, Joannem Piot, Odonem, Lambertum, Bosonem, et Theodoricum de Brueriis. Hos itaque cum feretro Dominae nostrae, et aliis capsis reliquiarum transmisimus ad accipienda donaria fidelium.
 
 
-[0968A] {#pl.156.0968a}
+[968A] {#pl.156.968a}
 Ecclesia vero fuerat succensa feria quinta paschalis hebdomadae, ipsique egressi sunt feria quinta ante Pentecostem, id est in octavis Ascensionis, demoratique sunt usque circa festum Matthaei evangelistae. Dominus ergo, cui per Prophetam dicitur: « Deus repulisti nos, et destruxisti nos, iratus es, et misertus es nostri (Psal. LIX, 3) ; » et alibi: « Cum iratus fueris, misericordiae recordaberis (Habac. III, 4) ; » Ecclesiam nostram, quam dure flagellari permiserat, precibus suae piissimae Matris placatus, non distulit misericorditer refovere. Plurima siquidem miracula in eodem itinere per ejus ostendit reliquias, de quibus nonnulla praetereuntes, pauca tantum, sed notissima posterorum notitiae scribendo transmittimus.
 
 ### CAP. IV.-- De duobus contractis sanatis apud Issuldunum castellum.
 
 
-[0968B] {#pl.156.0968b}
+[968B] {#pl.156.968b}
 CAP. IV.-- De duobus contractis sanatis apud Issuldunum castellum.
 
 
-[0968C] {#pl.156.0968c}
+[968C] {#pl.156.968c}
 In pago Buturicensi castellum quoddam vocatur Issuldunum (vulgo, Issoudun ). Hujus castelli dominus vir ditissimus nomine Gaufridus, in domo sua longo tempore pro anima sua duos contractos retinuerat et aluerat, quorum calcanei ita natibus inhaerebant ut nullo modo incedere, vel se possent erigere. Suscepto itaque cum magna processione feretro Dominae nostrae et in ecclesia posito, rogaverunt se illuc deferri, et de limpha, qua reliquiae lotae fuerant, calcaneos suos et crura lavari. Quo facto, statim vidente universo populo, caro quae natibus inhaerebat coepit disrumpi, sanguisque per crura ubertim defluere. Protinus super pedes suos erecti amplexati sunt feretrum, perfecteque sanati, fratres nostros subsecuti sunt redeuntes usque Laudunum, et ad ecclesiae opus ad lapides portandos, ad aquam deferendam, ad caementum praeparandum quotidie exhortabantur populum. Consummata ecclesia unus eorum reversus est in terram suam, id est ad castellum Issuldunum, alter nomine Benedictus, remansit Lauduni, serviens in hospitali fere per duodecim annos, ibique defunctus est.
 
 ### CAP. V.-- De juvene surdo et muto curato, apud Bucensi castellum.
 
 
-[0968D] {#pl.156.0968d}
+[968D] {#pl.156.968d}
 CAP. V.-- De juvene surdo et muto curato, apud Bucensi castellum.
 Egressi de Issulduno venerunt ad aliud castellum, quod dicitur Bucensi (Belgentiacum, vulgo, Beaugency ), cujus dominus tantae rapacitatis et feritatis erat ut multi incolarum dicerent fratribus nostris quod omnia quae habebant eis auferret. Erat autem ei filius fere quindecim annorum a nativitate surdus et mutus. Perterritis ergo fratribus nostris cito misericordiae Mater succurrit. Quidam namque religiosus monachus ibi habitans, auditis miraculis Dominae nostrae, cum magno honore feretrum ejus in ecclesia suscepit, deinde revestitus reliquias ejus in vino et aqua lavit, caput 531 et faciem praedicti juvenis aqua ipsa perfudit, et ex ea potum ei dans sub feretro eum recumbere jussit; ipse vero genibus flexis Dominam nostram suppliciter exorare coepit. Nec mora, juvenis obdormit, cunctisque videntibus prae anxietate sudor ex toto ejus corpore profluit, venae circa aures turgescunt, sanguis ex auribus ubertim exsilit. Protinus evigilans surrexit, et voces quasdam emittere coepit.
 
 
-[0969B] {#pl.156.0969b}
+[969B] {#pl.156.969b}
 Monachus ab oratione surgens laetus accurrit, et juvenem alloquitur. Ille, qui nunquam antea audierat, respondere nesciebat, sed quod audiebat alios dicentes, idem post eos ipse prosequendo imitabatur. Statim monachus signa pulsando populum evocat, juvenem loquentem et audientem ostendit, et cum gaudio lacrymando, Te Deum laudamus incipit. Nuntius e vestigio ad patrem de rapinis venientem dirigitur, quid ejus filio contigerit refertur. Ille continuo discalceatus ad ecclesiam pedes currit, et coram feretro prostratus misericordiae Matri gratias agit, inde quadraginta solidos, quoniam non multa pecunia abundabat, obtulit.
 
 ### CAP. VI.-- De pace facta inter duo castella dissidentia.
 CAP. VI.-- De pace facta inter duo castella dissidentia.
 
 
-[0969C] {#pl.156.0969c}
+[969C] {#pl.156.969c}
 Hinc ad aliud castellum duobus tantum milliariis remotum fratres nostri ire voluerunt, sed, propter feritatem et praedas illius raptoris, nullus inhabitantium cum eis illuc audebat proficisci. Tamen idem raptor, misericordia Dei Genitricis animatus, cum militibus suis et caeteris habitatoribus feretrum et reliquias humeris suis imponunt, nudisque pedibus omnes procedentes, ad inimicorum suorum tendunt castellum. Illi, hoc audientes et miraculum quod ibi sancta Dei Mater de raptoris filio fecerat cognoscentes, protinus et ipsi nudis pedibus omnes inimicis suis obviam ruunt, feretrumque ab eis susceptum cum gaudio in castellum suum deferunt, laudantes Christi misericordiam, qui per suam Matrem hostes hostibus occurrere pacifice fecerat.
 
 ### CAP. VII.-- De muliere aegrota Turonis curata.
 
 
-[0969D] {#pl.156.0969d}
+[969D] {#pl.156.969d}
 CAP. VII.-- De muliere aegrota Turonis curata.
 Inde per Cormeriacum (vulgo Cormery ) Turonos venerunt, et cum magna reverentia suscepti ab archiepiscopo Turonensi, die Sabbati ante vesperas in ecclesia Sancti Mauritii quieverunt. Uxor cujusdam carpentarii in eadem urbe per octo annos infirmitate nimia depressa lectulo decubuerat, ita ut nusquam posset ire nisi portaretur. Eadem nocte dormienti misericordiae Mater apparuit, praecipiens ei ut se ad feretrum suum in ecclesia Sancti Mauritii faceret deferri. Evigilans mulier rogabat maritum ut cito deferretur. Ille non multum dives, lecticam paratam non habens, fecit eam deferri in vili instrumento, quod vulgariter vannum vocamus, in quo annona excussa purgari solet. Supposita ergo feretro protinus obdormivit, et post modicum evigilans sana surrexit. Deinde feretro sociata, vidente populo subsecuta est illud usque ad ecclesiam Sancti Martini.
 
 ### CAP. VIII.-- De juvene surdo et muto Turonis curato.
 
 
-[0970A] {#pl.156.0970a}
+[970A] {#pl.156.970a}
 CAP. VIII.-- De juvene surdo et muto Turonis curato.
 Quo audito canonici Sancti Martini, cum abbate Sancti Juliani, obviam procedunt, et cum honore maximo reliquias Dominae nostrae suscipiunt. Erat in eadem civitate quidam juvenis a matris utero surdus et mutus, quem unus ex fullonibus infantulum repertum nutrierat et educatum arte sua imbuerat. Hic ergo adductus ad Dominae nostrae reliquias, sub feretro recubuit et obdormivit. Nec mora, anxiari et ex toto corpore sudorem emittere coepit, deinde, venis circa aures inflatis, sanguis ubertim ex ejus auribus profluxit. Protinus surrexit et audivit, nec tamen loqui sciebat, quia non didicerat, sed quod alios loqui audiebat, hoc dicebat: Cujus nomen quia nesciebatur, canonici nostri eum appellaverunt Christianum. Sociatus ergo fratribus nostris venit cum eis Laudunum, et fere septem annis mansit in domo Guidonis archidiaconi Laudunensis.
 
 ### CAP. IX.-- De vindicta sanctae Mariae facta ad Sanctum Laurentium de Cala.
 
 
-[0970B] {#pl.156.0970b}
+[970B] {#pl.156.970b}
 CAP. IX.-- De vindicta sanctae Mariae facta ad Sanctum Laurentium de Cala.
 
 
-[0970C] {#pl.156.0970c}
+[970C] {#pl.156.970c}
 Egressi de urbe Turonensi venerunt ad Sanctum Laurentium de Cala, in festo ejusdem martyris. Monachus quidam ibi habitans noluit eis concedere ut poneretur feretrum Dominae nostrae super altare Sancti Laurentii, sed super quondam minus altare in parte ecclesiae fecit illud poni, timens videlicet amittere offerendam consuetam in eodem festo. Sed cum Turonenses qui reliquias nostras prosequebantur, referentes miracula quae viderant, omnes peregrinos 532 supervenientes exhortabantur ut, relicto majori altari, ad feretrum Dominae nostrae offerrent, invidiae livore percussus idem monachus jussit feretrum et omnes reliquias ejici de ecclesia. Praepositus vero castelli, vituperans monachum statim tradidit fratribus nostris tentorium spatiosum quod sibi paraverat. Matronae quoque loci cortinas plurimas deferentes idem tentorium decentissime perornare studuerunt, luminaribus insuper sufficientibus splendidissimum tota nocte fecerunt.
 
 
-[0970D] {#pl.156.0970d}
+[970D] {#pl.156.970d}
 Sed rex justus Jesus Christus noluit injuriam Matri suae illatam dimitti impunitam. Ad vesperas siquidem praefatus monachus, morbo caduco subito depressus, coram omni populo in terram cecidit, magnumque terrorem videntibus incussit. Campana etiam major de turre cadens confracta est, ipsa quoque turris in superiori parte fissa et disrupta crepuit. Quod videns monachus, sero se male fecisse poenituit, nudisque pedibus coram feretro terrae prostratus, Reginae coeli humiliter satisfecit, utque super majus altare feretrum deferretur rogavit, sed fratres nostri noluerunt acquiescere roganti.
 
 ### CAP. X.-- De muliere parturiente Andegavis sanata.
 
 
-[0971A] {#pl.156.0971a}
+[971A] {#pl.156.971a}
 CAP. X.-- De muliere parturiente Andegavis sanata.
 Exinde Andegavis venerunt, et magnifice ab episcopo ipsius urbis suscepti sunt. Ubi mulier quaedam, uxor scilicet Fulberti ditissimi viri cognomento Pellicei, pariens nimio dolore per aliquot dies cruciabatur, jamque mortem sibi vicinam imminere pertimescebat. Audiens ergo miracula Dominae nostrae, petiit reliquias ejus sibi afferri, delatisque cochlear argenteum obtulit, lympham in qua lotae fuerant cum fide bibit; statimque partu edito liberata, Deo et piae Matri ejus gratias egit.
 
 ### CAP. XI.-- De muliere sterili Cenomanis fecundata.
 
 
-[0971B] {#pl.156.0971b}
+[971B] {#pl.156.971b}
 CAP. XI.-- De muliere sterili Cenomanis fecundata.
 Cenomanis matrona quaedam sterilis, cum viro suo ditissimo, fratres nostros suscepit hospitio, et prostrata coram Dominae nostrae feretro, dari sibi prolem oravit. Nec frustrata est fide sua. Post circulum siquidem anni filium genuit; et frequenter postmodum venit Laudunum, agens Dominae nostrae gratias.
 
@@ -188,427 +187,385 @@ Inter urbem Cenomanicam, et castellum quod dicitur ad montem de Guarda, transitu
 ### CAP. XIII.-- De tribus miraculis in urbe Carnotensi factis per sanctam Mariam.
 
 
-[0971D] {#pl.156.0971d}
+[971D] {#pl.156.971d}
 CAP. XIII.-- De tribus miraculis in urbe Carnotensi factis per sanctam Mariam.
 In vigilia Nativitatis sanctae Mariae, ante vesperas Carnotum venerunt, et honorificentissime suscepti sunt a domno Ivone Carnotensi episcopo, totaque canonicorum processione extra urbem usque ad vineas eis occurrente, feretrumque positum est in majori ecclesia super altare sanctae Mariae. Et ecce quaedam mulier contracta erat in urbe quam episcopus idem jam quinque annis in domo, ubi panis suus coquebatur, aluerat. Quae prae nimia infirmitate sic jacebat incurvata ut ne ad communem quidem necessitatem, nisi a duobus portaretur, posset ire. Prima ergo noctis hora apparuit ei in somnis Domina nostra, praecipiens ei ut quantocius surgeret, ad majorem ecclesiam iret, et feretrum suum Laudunense quaereret. Protinus evigilans 533 sana surrexit, et ad ecclesiam currens per plateas cum gaudio vociferabatur clamando: Domina sancta Maria! Domina sancta Maria! Familia episcopi secuta est eam, ipse quoque episcopus somno excitatus, audiens et gaudens egenam suam sanatam. Intravit mulier sana ecclesiam, quaerens cum clamore ubi esset feretrum Sanctae Mariae Laudunensis. Stansque coram eo, gratias ei referebat, et quomodo sibi apparuisset cunctis enarrabat.
 
 
-[0972B] {#pl.156.0972b}
+[972B] {#pl.156.972b}
 Statim episcopus omnia signa jussit pulsari citius, et ipsemet incepit Te Deum laudamus. Quod dum cantaretur, ecce altera contracta, tam ipsi episcopo quam cunctis aliis notissima, ecclesiam sanata intravit, et ad feretrum recto cursu veniens, scabellula duo, quibus rependo et sustentando se ad petendam eleemosynam circumferre solebat, super altare posuit, ipsaque stans coram populo, Deo et piae Matri ejus gratias agebat. Protinus ipse rursum omnia signa praecepit sonari, incipiens secundo praefatum hymnum. Qui antequam finiretur, divinae pietati placuit tertium superaddere miraculum.
 
 
-[0972C] {#pl.156.0972c}
+[972C] {#pl.156.972c}
 Quidam etenim juvenis miles, filius videlicet Carnotensis vicedomini, qui in castello quodam catenis religatus captus servabatur, subito insperatus ecclesiam ingreditur, et matre sua cum militibus et civibus sibi occurrente, laetus ad altare progreditur, genibusque flexis coram feretro, et per Dominam nostram se dicens ereptum, quadraginta solidos ei statim obtulit. Quod cernens episcopus, non solum in majori ecclesia, sed et in omnibus aliis ecclesiis etiam minimis per totam urbem, omnia signa diutius sonari, et Deo laudes directis nuntiis praecepit decantari, ipse tertio incipiens Te Deum laudamus. Quantus per totam urbem signorum strepitus et clangor, quae vox laetitiae, quot dulcium lacrymarum flumina prae nimia exsultatione, ab utroque sexu et diversa aetate sint effusa, etiam nobis tacentibus pius lector facile potest advertere. Sic itaque fratres nostri, beatae Mariae miraculis exhilarati, fidelium donis locupletati, ad nos cum gaudio circa festum sancti Matthaei evangelistae redierunt, totamque urbem Laudunensem hujusmodi relationibus valde laetificantes, post tribulationis luctum, novum gaudium nobis intulerunt. Per omnia benedictus Deus, qui vivit et regnat per omnia saecula saeculorum.
 
 ### CAPITULA LIBRI SECUNDI.
 
 
-[0972D] {#pl.156.0972d}
+[972D] {#pl.156.972d}
 CAPITULA LIBRI SECUNDI.
 CAP. I. De surdo et muto apud Nigellam curato. CAP. II. De aurifice caeco Atrebati. CAP. III. De puella sanata apud Sanctum Audomarum. CAP. IV. De liberatione clericorum sanctae Mariae in mari a piratis. CAP. V. De vindicta super negotiatores facta apud Dobras. CAP. VI. De muliere parturiente liberata Cantuariae. CAP. VII. De caeco illuminato apud Wintoniam. CAP. VIII. De alio infirmo ibidem curato. CAP. IX. De duodecim infirmis ibidem curatis. CAP. X. De puella infirma curata apud Christikercam. CAP. XI. De incredibili vindicta Dei ibidem facta. CAP. XII. De infirmis septemdecim sanatis apud Essecestram. CAP. XIII. De glutino contracto curato in episcopatu Salesberiensi. CAP. XIV. De febricitante curato apud Wiltoniam abbatiam sanctimonialium. CAP. XV. De puella caeca illuminata apud Danavexeriam. CAP. XVI. De surdo ibidem sanato. CAP. XVII. De puella curva apud castrum Bannistaplum curata. CAP. XVIII. De monacho claudo ibidem curato. CAP. XIX. De alio claudo curato apud castrum Totenes. CAP. XX. De mirabili vindicta ibidem facta super eo qui se suspendit. CAP. XXI. De liberatione clericorum per sanctam Mariam apud castrum Bristolth. CAP. XXII. De puero sanato apud Bagejam civitatem.
 
 
-[0973] {#pl.156.0973}
+[973] {#pl.156.973}
 534
 LIBER SECUNDUS. De his quae per Angliam gesta sunt.
 
 ### CAP. I.-- De surdo et muto apud Nigellum curato.
 
-### CHAP. I.-- Concerning a deaf and mute man at the curacy of Nigella.
 
-
-[0973A] {#pl.156.0973a}
+[973A] {#pl.156.973a}
 Ex oblationibus ergo fidelium per Franciam collectis, toto autumnali et hiemali tempore templum Dominae nostrae ex magna parte reparatum est. Sequenti vero Quadragesima, cum adhuc pars operis maxima superesset, pecunia vero paulatim decresceret, consuluerunt nobis nonnulli sapientes, ut denuo ex canonicis aliqui eligerentur, qui tam litterarum scientia quam modulatione canendi et peritia Laudunensi Ecclesiae forent honori, et cum feretro Dominae nostrae sanctorumque reliquiis in Angliam transmitterentur, quae tunc temporis magna divitiarum florebat opulentia, pro pace, et justitia, quam rex ejus Henricus 4 filius Guillelmi regis in ea faciebat. Electi sunt itaque ex canonicis Boso presbyter, neposque ejus Robertus, Radulphus presbyter, Matthaeus, cognatusque ejus Bonifacius, Robertus genere Anglicus, et Helinandus, Joannes presbyter parochiae Sancti Martini, et Amisardus clericus. His ergo electis, feretrum Dominae nostrae tradidimus cum aliis pluribus sanctorum reliquiis, inter quas eminebat et forma et dignitate unum phylacterium, in quo sic sculptum legitur: Spongia, crux Domini, cum sindone, cum faciali Me sacrat, atque tui Genitrix et virgo capilli.
 
 
-[0973B] {#pl.156.0973b}
+[973B] {#pl.156.973b}
 Tantis itaque talibusque fultos praesidiis, praefatos socios nostros in Angliam transmisimus, prospera et illis imprecantes, et cum magna processione aliquantulum eos prosequentes, feria secunda ante Dominicam palmarum ab urbe Laudunensi in pace dimisimus.
 
 
-[0974A] {#pl.156.0974a}
+[974A] {#pl.156.974a}
 Redeuntes autem eodem anno mense Septembri, circa Nativitatem Sanctae Mariae, sic nobis ea quae sibi contigerant retulerunt. Egressi, inquiunt, a vobis venimus ad castrum, quod Nigella ( Nelle ) vocatur, in pago Vermadensi, et honorifice suscepti fuimus a canonicis, et a domno Radulpho patre domni Ivonis, ejusdem castri principe et possessore. Qui videlicet Radulphus habebat in domo sua quemdam a nativitate surdum et mutum, nomine Joannem, quem ab infantia nutrierat usque ad virilem aetatem, ita ut tunc barbam prolixam haberet. Hic ergo videns populum causa sanctarum reliquiarum ad ecclesiam festinantem, nutu signorum a domino suo commonitus, etiam ipse cum aliis cucurrit. Potata deinde aqua, de qua sanctae reliquiae lotae fuerant, ore quoque et auribus ejus diligenter ex ea lotis, sub feretro recubuit et obdormivit. Nec mora, videntibus cunctis, prae nimia anxietate toto corpore sudorem coepit emittere, sanguis etiam ex auribus et naribus atque venis, quae circa guttur et collum prominebant, ac si ruptae forent, ubertim profluere. Evigilans post paululum surrexit, et coram feretro stans clamare coepit in voce exsultationis, sed non confessionis, quoniam loqui nesciebat, quod non didicerat, qui nunquam audierat. Quod tamen alios dicentes audiebat, hoc ipse respondere compellantibus et sibi loquentibus volens, post illos dicebat. Quae tunc populi laetitia, quis clamor fuerit, nullus sufficienter referre valebit. Sic ille, perfecte sanatus, fere usque ad mare nos est prosecutus; nobiscum etiam transisset, nisi eum reverti rogassemus.
 
 
-[0975A] {#pl.156.0975a}
+[975A] {#pl.156.975a}
 
 ### CAP. II.-- De aurifice caeco illuminato Atrebati.
-
-### CHAP. II.-- Concerning a blind goldsmith illuminated at Arras.
 Inde circa Parasceven Atrebatum urbem venientes, non minus honorifice suscepti sumus. Et ecce quidam aurifex senex in eadem urbe manens, qui jam per duodecim annos oculorum lumine privatus fuerat, audiens feretrum Sanctae Mariae Laudunensis advenisse, interrogabat formam, vel qualitatem, seu quantitatem ejusdem feretri. Quam cum didicisset, protinus ex imo pectoris trahens alta suspiria, lacrymasque 535 ubertim profundens: Heu! inquit, hoc feretrum manibus meis composui ego peccator in juventute mea, jussu Domni Helinandi Laudunensis episcopi. In hoc idem episcopus pretiosas reliquias posuit, inter quas fuit caput sancti Walarici abbatis, nec non et caput sancti Montani, qui, sicut ab eodem episcopo audivi, cum oculorum visum amisisset, ortum sancti Remigii beatae Cilniae matri ejus praenuntiavit, sibique de lacte ejus lumen reddendum subjunxit, quod et postea contigit. Sed, o tu piissima Dei genitrix, quam hodierna die huc gaudeo advenisse, faciesne misericordiam tuam in me peccatore, ut instar sancti Montani recepto lumine feretrum tuum, quod composui, rursum possim videre? Talia cum lacrymis dicendo, rogavit ut ex lympha, qua reliquiae lotae fuerant, oculi sui tangerentur. Quo facto, de ipsa aqua bibit, sicque per totam noctem in oratione pervigil coram feretro mansit. Mane facto lumen recepit, Deoque et piae Matri ejus gratias egit.
 
 
-[0975C] {#pl.156.0975c}
+[975C] {#pl.156.975c}
 
 ### CAP. III.-- De puella sanata apud Sanctum Audomarum.
-
-### CHAP. III.-- Concerning a girl healed at Saint-Omer.
 Inde ad Sanctum Audomarum venimus, ubi puella quaedam a nativitate manum aridam habens ex aqua reliquiarum bibit, manusque ejus ex ea lota est, et sic sanata est.
 
 ### CAP. IV.-- De liberatione clericorum Sanctae Mariae in mari a piratis.
-
-### CHAP. IV.-- Concerning the deliverance of the clerics of Saint Mary at sea from pirates.
 Postmodum mare transire sperantes, ventumque prosperum exspectantes, tempore paschali, in festo Marci evangelistae, summo mane apud portum, qui vocatur Wissant, a nautis convocati, navem intravimus. Nobiscum etiam plures negotiatores introierunt, qui propter lanam emendam de Flandria in Angliam ire volebant, seque nobiscum securius transire sperabant, plusquam trecentas marcas argenti secum in sacculis et marsupiis ferentes. Magister navis vocabatur Coldistannus. Cum ergo quasi circa medium maris venissemus, unus ex sociis nostris, a longe prospiciens, vidit procul navem velut in littoris angulo positam. Quod cum praefato Coldistanno indicasset, ille juvenem usque ad summitatem mali, explorandi causa jubens conscendere, ex dictis ejus animadvertit piratarum, qui per mare praedandi causa discurrunt, navem adesse, statimque nimis perterritus indicavit omnibus mortem propinquam imminere.
 
 
-[0976A] {#pl.156.0976a}
+[976A] {#pl.156.976a}
 Protinus omnes timore necis reddimur exsangues, e vestigio enim cernimus navem appropriantem instar volucris advolantis, lanceas et clypeos cum gladiis coruscantes, loricas etiam solis splendore perfusas relucentes. Peccata nostra invicem confitemur; et quia mors jam ad januam adesse videtur, non exspectatur presbyter ad suscipiendam confessionem, sed etiam ipse presbyter rerum imminentium periculo perturbatus laico confitetur 5 . Negotiatores quoque praedicti jam de vita desperantes in tanto positi periculo, sacculos et marsupia sua cum tota pecunia Dominae nostrae offerunt, et super ejus feretrum projiciunt, cum nimio fletu misericordiam ejus implorantes, ut corpora sua tantummodo de piratarum manibus et exitio mortis eripiat, totamque pecuniam eorum propter ecclesiam suam restaurandam ipsa retineat.
 
 
-[0976B] {#pl.156.0976b}
+[976B] {#pl.156.976b}
 Interea piratae fiunt propinquiores paulatim, ita ut jam vix jactu sagittae distare viderentur Sed cum in tanta necessitate positi omnino de vita desperaremus, Bosonem presbyterum, quem caeteris provectiorem videbat Coldistannus, exhortatur ut assumptis sanctae Mariae reliquiis potestatem sibi nocendi piratis interdicat. Illico presbyter ex fide viri animatus, genibus flexis coram feretro, Matrem Domini lacrymis perfusus suppliciter invocat; deinde velociter surgens, supradictum phylacterium capillis ejus pretiosum, cum timore et devotione fidenter accipit, ipsoque Coldistanno viriliter eum utraque sustentante, in eminentiorem puppis locum ascendit, et manu contra hostes elevata, ne ultra veniant, ne nobis nocendi potestatem habeant, ex auctoritate Dei matrisque sanctae Mariae fortiter adjuvando prohibet et interdicit. Et, o mira divinae virtutis potentia! mox ut verba complens signum crucis de eodem phylacterio contra hostes fecit, dicto citius, vento vehementi et contrario, navis eorum impulsa retro propellitur, malus navis eorum frangitur, parsque ejus super unum ex ipsis decidens, eum exterebrat, et in mare mortuum praecipitat.
 
 
-[0976D] {#pl.156.0976d}
+[976D] {#pl.156.976d}
 Jesu pie, Jesu bone, quae nobis tunc adfuit laetitia et exsultatio, quando concidisti saecum perturbationis nostrae, et circumdedisti nos laetitia misericordiae tuae! (Psal. XXIX, 12.) Quantas tibi protinus, Matrique tuae Dominae nostrae laudes erepti de morte persolvimus! Ventus siquidem, qui hostibus nostris erat 536 contrarius, nobis factus est prosper et salubris, ita ut cum gaudio recolentes canticum Moysi tam celeriter nos transvehi miraremur. Brevi itaque mora interposita laeti ad portum pervenimus, disponentes partem pecuniae reddere negotiatoribus, quam ipsi timore mortis Dominae nostrae donantes super ejus feretrum posuerant, imo turbati projecerant. Sed illi mox ut littus attingentes viderunt se necis evasisse periculum, pristini metus obliti, sine nostra licentia unusquisque sacculum suum et marsupium assumpsit, Dominaeque nostrae solo verbo gratias agentes, nihil ei reliquerunt.
 
 
-[0977A] {#pl.156.0977a}
+[977A] {#pl.156.977a}
 
 ### CAP. V.-- De vindicta super negociatores facta apud Dobras.
-
-### CHAP. V.-- Concerning the vengeance taken upon the merchants at Dover.
 Quam tamen exinde vindictam Matri suae judex justus fecerit Filius suus, audiant omnes qui, sua Deo dantes, rursus ea auferunt. Cum enim tota pene Anglia circuita, maximos lanae acervos emendo pecuniam suam expendissent, ipsaque lana quamdam magnam domum super littus maris, quod Dobras ( Douvres ) dicitur, sitam replessent, ecce nocte transitus sui diem praecedente subito incendio domus eadem cum tota lana cremata est; sicque illi, omnibus amissis pauperes effecti, sero poenitentes doluerunt se injuriam fecisse Reginae coeli.
 
 
-[0977B] {#pl.156.0977b}
+[977B] {#pl.156.977b}
 
 ### CAP. VI.-- De muliere parturiente liberata Cantuariae.
-
-### CHAP. VI.-- Concerning a woman in labor delivered at Canterbury.
 Nos itaque non ex umbra mortis, sed ex ipsis faucibus ejus, ut nobis visum est, liberati, gratiarum laudes Dominae nostrae referentes, assumpto ejus feretro atque reliquiis Cantuariam venimus, ubi tunc erat archiepiscopus domnus Guillelmus nobis notissimus, quoniam jam dudum pro audientia lectione magistri Anselmi Laudunum petens, multis diebus in episcopi domo manserat, ibique filios Radulphi cancellarii regis Anglorum docuerat. Hic ergo cum ingenti gaudio nobis occurrens, honorificentissime nos cum monachis Sancti Augustini suscepit, et quandiu voluimus benigne retinuit. Et ecce matrona quaedam ejusdem urbis ditissima, jam per octo dies nimio partus dolore cruciata, omnino fuerat desperata, ita ut de solo ejus funere tractaretur. Haec audiens adventum nostrum misit ad nos virum suum, quaerentem si quis nostrum sciret aliquam pariendi medicinam. Tunc Boso presbyter, cui praecipue cura reliquiarum servandarum commissa fuerat, consuluit ei ut conjugem suam exhortaretur veracem peccatorum suorum confessionem presbytero suo facere, deinde ex lympha qua reliquiae lotae forent fideliter bibere. Rediens maritus quae invenerat conjugi retulit. Sed illa, quae jam penitus non solum loquelam, verum etiam memoriam pro doloris nimietate perdiderat, auxiliante Deo protinus ex ipso calore fidei aliquantulum roborata et recreata, venienti presbytero peccata sua confiteri curavit, deinde subjunxit eamdem nocte sibi in visu quamdam speciosissimam Dominam de Francia venientem apparuisse, et ut peccata sua veraciter confiteretur praecepisse sicque se sanandam fore promisisse.
 
 
-[0977D] {#pl.156.0977d}
+[977D] {#pl.156.977d}
 Cum haec presbyter post confessionem auditam ad nos veniens retulisset, illico nos ab ejus marito rogati, et pro relatione presbyteri de futura ejus sospitate certificati, cum reliquiis ad lectum decumbentis venimus, easque coram ipsa lavantes, et aquam lavationis ei potandam tradentes, continuo discessimus. Et ecce priusquam ad ecclesiam reversi essemus, nuntius post nos accurrens, eam peperisse et sanatam esse retulit. Unde tam ipsa quam maritus ejus exsultantes, multa munera et ornamenta Dominae nostrae contulerunt; post reditum etiam nostrum vestimenta pretiosa sacerdotalia Laudunensi ecclesiae ipsa transmisit.
 
 
-[0978A] {#pl.156.0978a}
+[978A] {#pl.156.978a}
 Hoc autem probatissimum apud nos erat nullum omnino posse sanari, nisi esset de ipso episcopatu in quo eramus, providente, sicut credimus, Domina nostra ne aliquis ignotus aeger de longinquis partibus adveniens diceretur spe quaestus a nobis pretio conductus esse, vel ipse pro accipienda pecunia advenisse, sicque sermonibus imperiti vulgi viliores redderentur. De illis etiam, qui erant ex ipso episcopatu, nemo curabatur, nisi prius peccata sua presbytero suo confiteretur, si tamen aetatis esset idoneae. Quod si infantulus erat, admonebantur parentes vice puerorum facere confessionem.
 
 
-[0978B] {#pl.156.0978b}
+[978B] {#pl.156.978b}
 
 ### CAP. VII.-- De caeco illuminato apud Wintoniam.
-
-### CHAP. VII.-- Concerning the blind man illuminated at Winchester.
 Postmodum ad urbem Wintoniensem venientes, et honorifice ab urbis ipsius episcopo suscepti, per octo dies ibi mansimus, in quibus plurima fieri miracula vidimus. Erat in eadem civitate miles quidam honorabilis, nomine Radulfus, cognomento Buarius, pincerna regis Anglorum, 537 qui jam per octo annos oculorum lumen amiserat, unde et a rege pro ipsa caecitate filiis suis officium suum reddi impetraverat. Hic ergo in die Ascensionis Dominicae compertis miraculis quae fiebant, ad feretrum se fecit adduci, peccatorumque confessione presbytero suo facta 6 , lotarum reliquiarum aquam fideliter bibit, et oculos suos ex ea fecit lavari. Episcopo itaque majorem missam in ecclesia pro tanta solemnitate celebrante, cum post evangelium sermo finitus fuisset, rogante populo, cum reliquiis de ecclesia exivimus, ne molestiam episcopo faceremus. Cum vero in platea coram ecclesiae janua rursum sermo fieret et episcopus canonem inciperet, subito idem Radulfus ad reliquias pro foribus ecclesiae positas lumen recepit, Deumque et sanctam ejus Matrem cum clamore laudare coepit. Quod miraculum in tanta veneratione est habitum ut quinquies ipsa die reverteretur populus ad audiendum verbum, et honorandas reliquias oblationesque repetendas.
 
 
-[0978D] {#pl.156.0978d}
+[978D] {#pl.156.978d}
 
 ### CAP. VIII.-- De alio infirmo ibidem curato.
-
-### CHAP. VIII.-- Concerning another sick man cured in the same place.
 Erat in eadem urbe quidam ditissimus Gualterus, cognomento Kiburs, qui jam sex annis infirmitate gravissima sic depressus fuerat ut nunquam de lecto surgere potuerit. Auditis ergo miraculis Dominae nostrae, per internuntios a nobis poposcit auxilium. Ipse enim cum alia infirmitate etiam fluxu ventris adeo laborabat ut nec etiam competenter in lecto deferri posset. Mandavit itaque ei Boso presbyter ut peccatorum suorum veram confessionem presbytero suo faceret, et quia non solum prius, sed etiam in ipsa aegritudine dicebatur multoties usuras a debitoribus accepisse, promitteret Deo se nunquam ulterius eas sumpturum, et de acceptis congrue debitoribus satisfacturum. Obedivit ille; deinde ut cum reliquiis iremus ad eum humiliter rogavit, quoniam ipse ad nos non poterat deferri. Missi sunt tres ex nostris Boso presbyter, Robertus et Bonifacius. Venerunt ad eum, reliquias coram eo et in aqua laverunt, et ex ea potum illi dederunt, ipsumque ea resperserunt. Mirum dictu! Qui sex annis in lecto decubuerat, illico sanus surrexit, et exsiliens ad Dominae nostrae feretrum gratias agens cucurrit.
 
 
-[0979B] {#pl.156.0979b}
+[979B] {#pl.156.979b}
 Tribus clericis qui ad eum ierant tres annulos aureos dedit, coram feretro tres scyphos argenteos, multamque pecuniam, et alia ornamenta obtulit. Quae cum in platea publice prolata nonnulli videntes, pro multitudine divitiarum ejus dicerent eum pauca obtulisse, nam ferebatur plusquam tria millia libras Anglicae monetae in thesauro ejus repositas esse, respondebat ille se ad praesens nolle amplius dare, donec usuras, quas a debitoribus suis acceperat, redderet, sicut Deo promiserat. Unde protinus per totam urbem fecit clamari ut qui ei usuras dederat veniret, et sua reciperet. Quanta tunc ibi fuerit vox laetitiae et laudationis, dicentibus universis per Dominam nostram sanctam Mariam alterum Wintoniae repraesentatum esse Zachaeum, et plus de usurarum redditione animaeque ejus salvatione quam de corporali curatione Deum laudantibus; nec ipse Tullius, si adfuisset, explicare digne potuisset.
 
 
-[0979C] {#pl.156.0979c}
+[979C] {#pl.156.979c}
 
 ### CAP. IX.-- De duodecim infirmis ibidem curatis.
-
-### CHAP. IX.-- Concerning twelve sick people cured in the same place.
 Plures alii etiam infra octo dies, quibus in eadem urbe Wintoniensi mansimus, curati sunt infirmi, quod propter taedium auditoribus removendum, singillatim enumerare praetermisimus. Hoc tantum fidenter asserimus, palam et publice duodecim sanatos fuisse, quorum alii surdi, alii claudi, quidam caeci, quidam fuerant muti. Quique omnes aut de ipsa civitate, aut de circumjacenti erant regione; ideoque cunctis fuerant noti.
 
 ### CAP. X.-- De puella infirma curata apud Christikercam.
 
-### CHAP. X.-- Concerning a sick girl cured at Christchurch.
 
-
-[0979D] {#pl.156.0979d}
+[979D] {#pl.156.979d}
 Dc Wintoniensi civitate venimus ad villam quae dicitur Christikerca, id est, Christi Ecclesia, ubi in octavis Pentecostes annuum festum, et conventus celeberrimus solebat esse negotiatorum. Appropinquantes ergo eidem villae, tanta subito tamque vehementi depressi sumus inundatione pluviae, ut nunquam antea nos similem vidisse meminerimus. Ecclesiam ipsius oppidi decanus quidam cum duodecim canonicis tenebat, qui rogantibus nobis ut susciperemur, respondit ecclesiam illam necdum ex integro fore constructam, ideoque nos non recipiendos, ne solitam amitteret negotiatorum oblationem. Vix tamen nobis concessit ut, donec nimietas pluviae cessaret, feretrum Dominae nostrae super quoddam minus altare poneretur, in remota ejusdem ecclesiae parte. Sed cum videret quosdam negotiatorum qui miracula Wintoniae gesta audierant, feretrum Dominae nostrae cum oblationibus expetere, et majus altare dimittere, felle commotus iracundiae, jussit illud de ecclesia ejici. Ejecto feretro, non est facile dictu quantam anxietatem patiebamur, quoniam et immensitas pluviae, tam nos quam equos nostros adhuc vehementer deprimebat, et tota villa negotiatoribus repleta, nusquam nobis hospitandi locus patebat.
 
 
-[0980A] {#pl.156.0980a}
+[980A] {#pl.156.980a}
 Sed in tanta miseria citius nos respexit Dominae 538 misericordia. Nam matrona quaedam calamitati nostrae compatiens, virum suum exorat ut domum novam quam aedificaverat, namque [ f., eamque] negotiatoribus pro duobus marcis locaverat, coelesti Reginae quae a decano de ecclesia expulsa fuerat, ipsa die commodet et in ea tam ipsam quam clericos ejus sequenti nocte hospitari permittat, negotiatoribusque mandet ut interim sibi aliud hospitium quaerant. Annuit maritus conjugis precibus, nosque jam pene pluviae vehementia madefactos et deficientes in domum suam novam suscepit, vestesque nostras luto perfusas ablui fecit et exsiccari; feretrum et reliquias Dominae nostrae competenti foco decenter cortinis exornato collocat; deinde nobis omnem hospitalitatis humanitatem exhibere curat.
 
 
-[0980B] {#pl.156.0980b}
+[980B] {#pl.156.980b}
 Unus ex negotiatoribus tres campanas, quas venales habebat, ad domus ejusdem laquearia suspendit, earumque sonitu convocat socios, et locum ascendens eminentiorem, quomodo decanus feretrum nostrum de ecclesia sua ejecerit refert, et ut nullus eorum ad ipsam ecclesiam eat, sed omnes potius ad hospitium nostrum divinum officium audituri conveniant exhortatur. Postremo cuncti, pariter congregati, unanimiter edictum proponunt ut, si quis negotiatorum ecclesiam ingrederetur, quinque solidos sociis persolveret. Erat autem tunc Sabbatum ante octavas Pentecostes.
 
 
-[0980C] {#pl.156.0980c}
+[980C] {#pl.156.980c}
 Tantam itaque hospitis nostri benevolentiam protinus ostendit Domina nostra se gratanter recepisse. Habebat siquidem idem hospes noster prope oppidum unam domum, in qua boves ejus et pecora servabantur, ibique manebat quidam pauper rusticus, eisdem pecoribus custodiendis deputatus. Hujus rustici filia, puella parvula, tortum pedem a nativitate habebat, ita ut calcaneus in anteriori parte, digiti vero pedis in posteriori positi essent. Rogati ergo ab hospite nostro ut de aqua reliquiarum lotarum ejusdem puellulae pes debilis contingeretur, fecimus eam adduci. Bibit ex aqua ipsa, pesque ejus ex ea lotus est. Vigilavit coram feretro illa nocte. Mane autem facto, dum more solito missam coram feretro in eadem domo solemniter cantaremus (altare siquidem portatile, et omnia missae necessaria nobiscum ferebamus) ecce puellula sanata, pedem suum rectum omnibus ostendit, dominosque suos, qui nos benigne receperant, magnifice laetificavit.
 
 
-[0981A] {#pl.156.0981a}
+[981A] {#pl.156.981a}
 
 ### CAP. XI.-- De incredibili vindicta Dei ibidem facta.
-
-### CHAP. XI.-- Concerning the incredible vengeance of God performed in the same place.
 Post prandium eadem die Dominica, licentia ab incolis accepta gratiarumque actione pro beneficio eorum illis reddita, de oppido exivimus. Sed non distulit justus Judex Matri suae factam injuriam vindicare. Vix enim dimidio stadio procul recesseramus, cum ecce post nos cum clamore cursores super equos adveniunt, et ut ardenti villae succurramus exorant. Respicientes post tergum, videmus totam villam succensam cremari. Interrogantes vero quomodo id contigisset, audivimus ab eis draconem de proximo mari egressum, nobis discedentibus in villam advolasse, et primitus ecclesiam, deinde quasdam domos flamma, quam ex naribus suis emittebat, succendisse. Quod audientes et humana curiositate tantum prodigium videre sitientes, deputatis feretro idoneis custodibus, velociter super equos ad vicum recurrimus cernimusque draconem incredibilis longitudinis quinque capita habentem, per nares flammas sulphureas emittentem, et de loco ad locum volantem, domosque singillatim succendentem. Redeuntes vero usque ad ecclesiam jam eam invenimus concrematam, et sic incredibiliter, ut non solum ligna, sed et ipsi parietes, imo maximi lapides, ipsaque altaria in favillam et cinerem funditus essent redacta, ita ut omnibus inspicientibus stupor exinde mirabilis incuteretur.
 
 
-[0981C] {#pl.156.0981c}
+[981C] {#pl.156.981c}
 Decanus vero ubi vidit domum suam et ecclesiam succensam, vestes et supellectilem suam festinanter colligens et circumligans ad navem, quae in proximi maris littore defixa erat, fecit deferri, sperans ea ibi ab igne posse salvari. Sed draco protinus, ac si propter hoc solum venisset, navem volatu petens, cuncta quae in ea erant succendit, deinde, mirum dictu et incredibile auditu! ipsam quoque navem simul cremavit. Ad domum quoque hospitis nostri venientes, et quomodo se haberet scire volentes, invenimus eum, salva domo, et omnibus quae habebat, exsultantem, suamque liberationem bonae hospitae suae coeli Reginae deputantem. Non solum vero ipsa domus ejus, in qua hospitati fuimus, sed et alia procul posita, in qua pecora ejus servari diximus, mansit illaesa, ita ut de omnibus rebus suis nihil omnino perdiderit. Negotiatores etiam, qui multam nobis impenderant benevolentiam, ita superna fovit gratia ut aut nihil aut parum de rebus suis amiserint. Quia enim ibidem consuetudo erat uno tantum die durare nundinas, finito prandio jam omnes sarcinas suas collegerant, et circumligatas antequam draco veniret reposuerant. Terrorem tamen maximum illis incussit aspectus draconis, ita ut eos cursim per diversa videremus fugientes. Decanus vero ille, qui feretrum Dominae nostrae de Ecclesia ejecerat, sera motus poenitentia, nudis pedibus illud prosecutus est, et coram eo prostratus, judiciaque Dei justa protestatus, quod male gesserat, sibi indulgeri exorabat.
 
 
-[0982A] {#pl.156.0982a}
+[982A] {#pl.156.982a}
 539
 CAP. XII.-- De infirmis septemdecim sanatis apud Essecestram.
 Inde venimus ad urbem quae dicitur Essecestra, ubi erat Robertus archidiaconus, qui diu manserat Lauduni pro audienda lectione magistri Anselmi. A quo gratantissime suscepti mansimus ibi per decem dies. In quibus miracula plurima contigerunt, quorum praecipua et excellentiora fuerunt de septemdecim infirmis curatis, quibusdam caecis, aliis surdis, mutis et claudis. Contendebant cives mirabiliter quis eorum nos hospitio susciperet, vel quis susceptis necessaria procuraret. Erat ibi quidam infirmus qui jam per viginti quatuor annos ad portam templi recubuisse jugiter in lecto ferebatur, ita ut nusquam ire posset, nisi a duobus portaretur. Hic, septimo die adventus nostri consilium a nobis quaerens, confessus est peccata sua, bibit ex aqua lavationis reliquiarum et ex ea lotus obdormivit. Protinusque, mirabile dictu! sanatus ex integro, exsiluit de grabato, in quo tantopere jacuerat, et videntibus cunctis ad feretrum currens, et coram eo stans in voce exsultationis et confessionis, Deo et piae Matri ejus gratias referebat.
 
 
-[0982B] {#pl.156.0982b}
+[982B] {#pl.156.982b}
 
 ### CAP. XIII.-- De Glutino contracto curato in episcopatu Salesberiensi.
-
-### CHAP. XIII.-- Concerning the contracted Glutinus cured in the bishopric of Salisbury.
 Erat ibi et alius contractus, nomine Glutinus, qui merito sic vocabatur, quoniam toto corpore sic erat conglutinatus, ut calcanei natibus, et tibiae dorso inhaererent, ita ut velut in unum globum redactus, faciem assidue super genua teneret. Hic ergo, cum peccata sua confessus et aqua lavationis reliquiarum lotus, intra decem dies quibus ibi mansimus non curaretur, mirantibus nobis et unde esset quaerentibus, profitetur se non esse de ipso episcopatu, sed de Salesberiensi. Protinus a nobis acriter objurgatus cur tentasset ibi sanitatem assequi, quam certum et probatum erat nulli extra episcopatum suum donari, cum lacrymis et nimio ejulatu coepit nos miserabiliter adjurare ut, pro Dei sanctaeque Matris ejus amore, ad ipsam urbem Salesberias proficisceremur.
 
 
-[0982C] {#pl.156.0982c}
+[982C] {#pl.156.982c}
 Tam ipsius ergo quam totius plebis id ipsum exorantis satisfacientes precibus, post decem dies egressi de Essecestra, et retrogradum iter arripientes, ad ipsam urbem tendere coepimus. Et ecce ipse itineris peritus vehiculo sedens jam processerat, et in ipso principio episcopatus nos operiebatur. Vix autem nobis ingressis primum stadium episcopatus, ecce ipse qui praecesserat, cum vehiculo occurrit; statimque velut Domina nostra nolente eum ulterius fatigari, perfecte curatus de curriculo exsilivit, et omnibus qui undique cernentibus confluebant, ad feretrum gratias agens in media via cucurrit. In hoc revera probatum est illud, quod supra diximus, nullum extra suum episcopatum potuisse sanari. Inde ergo, sicut dispositum fuerat, ad ipsam urbem Salesberias pervenimus ubi honorifice suscepti sumus ab episcopo ipsius urbis, pro notitia magistri Anselmi, quoniam cognati ejus Alexander et Nigellus ad scholam ejus diu manserant Lauduni.
 
 
-[0983A] {#pl.156.0983a}
+[983A] {#pl.156.983a}
 
 ### CAP. XIV.-- De febricitante curato apud Wiltoniam abbatiam sanctimonialium.
-
-### CHAP. XIV.-- Concerning a feverish man cured at the abbey of nuns at Wilton.
 Postea venimus ad quamdam abbatiam sanctimonialium, quae vocatur Wiltonia, ubi nobis ostenderunt sepulturam venerabilis Bedae presbyteri, egregii doctoris; prope quem sepulta est inclyta versificatrix, quae proprio nomine vocata est Murier. Quidam ex longo tempore febricitans jacebat ad sepulcrum venerabilis Bedae presbyteri, ubi quamplures consueverant sanari. Eadem nocte adventus nostri apparuit ei in somnis Murier illa versificatrix, dicens ei: Non potes hic modo per Bedam sanari, quoniam beata Domini Mater ad nos descendit. Quod cum nobis in crastino retulisset, et ex aqua reliquiarum lotarum bibisset, illico sanatus est. Reversi sumus per Essecestram, non tamen introivimus urbem, quamvis multis rogaremur, ne viliores essemus, quoniam jam decem diebus in ea manseramus.
 
 
-[0983B] {#pl.156.0983b}
+[983B] {#pl.156.983b}
 
 ### CAP. XV.-- De puella caeca illuminata apud Danavexeriam.
-
-### CHAP. XV.-- Concerning a blind girl given sight at Danavexeria.
 Exinde venimus in provinciam quae vocatur Danavexeria, ubi ostenderunt nobis cathedram, et furnum illius famosi secundum fabulas Britannorum regis Arturi, ipsamque terram ejusdem Arturi esse dicebant. Ibi nos plurimum honoravit quidam clericus nomine 7 Agardus, qui jam diu Lauduni manserat, quique postmodum in Northmannia factus est episcopus urbis Constantiniensis. Dum ergo ibi essemus, puella quaedam fere decennis, nomine Kenehellis, caeca a nativitate, in villa quae Bomine 540 vocatur, ad feretrum venit, et lota oculos ex aqua reliquiarum lumen recepit.
 
 
-[0983C] {#pl.156.0983c}
+[983C] {#pl.156.983c}
 
 ### CAP. XVI.-- De surdo ibidem sanato.
-
-### CHAP. XVI.-- Concerning a deaf man healed in the same place.
 Sed et juvenis quidam in eadem villa surdus a nativitate ad feretrum venit, et lotus aures aqua reliquiarum protinus audivit. Quidam etiam vir ibidem manum aridam habens, coram feretro pro sanctitate recipienda vigilabat. Sed sicut Britones solent jurgari cum Francis pro rege Arturo, idem vir coepit rixari cum uno ex famulis nostris, nomine Haganello, qui erat ex familia domni Guidonis Laudunensis archidiaconi, dicens adhuc Arturum vivere. Unde non parvo tumultu exorto, cum armis ecclesiam irruunt plurimi, et nisi praefatus Algardus clericus obstitisset, pene usque ad sanguinis effusionem ventum fuisset. Quam rixam coram feretro suo factam credimus Dominae nostrae displicuisse, nam idem vir manum habens aridam, qui pro Arturo tumultum fecerat, sanitatem non recepit.
 
 
-[0983D] {#pl.156.0983d}
+[983D] {#pl.156.983d}
 
 ### CAP. XVII.-- De puella curva apud castrum Bannistaplum curata.
-
-### CHAP. XVII.-- Concerning a bent girl cured at the castle of Barnstaple.
 Post haec venimus ad castrum, quod dicitur Bannistaplum, ubi manebat quidam princeps, nomine Joellus de Totenes, cujus uxor erat germana Guermundi de Pinkeni ( Pequigny ). Hic ergo partim pro conjugis suae notitia, quae de Ambianensi erat religione, unde et nostra videbatur esse comprovincialis, magis autem pro miraculis quae per Dominam nostram facta didicerat, gratantissime nos suscipiens, per triduum secum retinuit, scyphumque argenteum, et calicem pretiosum, nec non et cortinas, aliaque ornamenta, quae adhuc in Laudunensi servantur ecclesia, sed et equum, qui ea deferret, dedit, multaque alia; quindecim libras Laudunensis monetae valentia superaddidit. Cujus devotionis quasi cita remuneratrix volens esse Domina nostra, evidens ibi miraculum ostendit. Puella namque duodenis in ejus domo manebat, adeo toto corpore incurvata ut nusquam ire valeret, nisi quod solummodo cum scabellulis rependo per terram se trahebat prout poterat. Haec ergo ad feretrum adducta, peccata confessa, aqua reliquiarum lota, quandiu ibi fuimus non est curata, sed cum jam nobis discedentibus cum magno fletu clamaret, Heu! piissima Domina sancta Maria, ergone sic discedes, et me non curatam relinques? protinus videntibus cunctis sanata, projectis scabellulis exsiliens stetit, et ad feretrum gratias agens cucurrit.
 
 
-[0984B] {#pl.156.0984b}
+[984B] {#pl.156.984b}
 
 ### CAP. XVIII.-- De monacho claudo ibidem curato.
-
-### CHAP. XVIII.-- Concerning a lame monk cured in the same place.
 Monachus etiam quidam religiosus de charitate ibidem manebat, in cella quam praefatus princeps Joellus aedificaverat, qui jam per biennium morbo insanabili, quem medici sciam vocant, adeo laboraverat ut nusquam nisi claudicando et baculo substendando posset incidere. Hic ergo per totum triduum nobis in eadem ecclesia remorantibus pro posse suo dulcissime serviens et ex aqua lotarum reliquiarum lotum morbi super femur lavans, quandiu ibi fuimus non est curatus; sed, cum jam de castro egressi licentiam a populo gratias agentes peteremus, et ipse nos cum baculo claudicando prosequeretur, repente curatus baculum projecit, et ad feretrum cursim veniens, videntibus cunctis libenter, et hilariter illud amplexando deosculatus humerum supposuit, et ex una parte longius nobiscum deportavit.
 
 
-[0984D] {#pl.156.0984d}
+[984D] {#pl.156.984d}
 
 ### CAP. XIX.-- De alio claudo curato apud castrum Totenes.
-
-### CHAP. XIX.-- Concerning another lame man cured at the castle of Totnes.
 Post haec ad praefati principis Joelli castrum venimus, quod Totenes dicitur, deducentibus nos quibusdam ex hominibus ejus, ubi honorifice a quibusdam monachis suscepti triduo ibi mansimus. Quidam ergo senex illic manebat a nativitate claudus, et omnibus notus, ut pote praepositi ejusdem castri germanus. Hic, auditis miraculis quae fiebant, cum fide et multa devotione ad feretrum venit, et ex aqua lavationis reliquiarum bibens, eaque lotus protinus coram populo est erectus. Quod miraculum in tanta veneratione est habitum ut confestim germanus ejus ipsius castri praepositus ad feretrum quadraginta solidos Anglicae monetae obtulerit, infinitusque populus post eum multa addiderit.
 
 
-[0985A] {#pl.156.0985a}
+[985A] {#pl.156.985a}
 
 ### CAP. XX.-- De mirabili vindicta ibidem facta super eo qui se suspendit.
-
-### CHAP. XX.-- Concerning a wonderful vengeance wrought there upon one who hanged himself.
 Sed ecce terribile miraculum sequitur, quod a tempore Judae proditoris raro contigisse legimus. Tres siquidem juvenes ejusdem territorii, carnis consanguinitate ad invicem propinqui, videntes tantam pecuniam ad feretrum deferri, detrahere nobis coeperunt, dicentes nos quaestus causa magicis artibus talia facere miracula. Quorum unus alios duos exhortatur ut secum ad feretrum eant, simulantesque se illud osculari, 541 de nummis super altare positis ora sua lambendo repleant. Abnuentibus illis tantum facinus perpetrare sanctamque Domini Matrem offendere, perfidus ille coepta persistens in malitia, dimisso foras equo cui sedebat, ecclesiam intravit, ad feretrum venit, simulansque se illud veneranter deosculari, de acervo nummorum quantum potuit ore rapuit, et protinus exivit, conscensoque equo socios qui eum praestolabantur repetens, nummos quos rapuerat ostendit, usque secum ad proximam tabernam irent potatum invitavit. Respondentibus illis se quidem cum eo ituros, sed de tali furto non bibituros, miser ille tabernam introiit, et, prout libuit, satiatus exiit. Postea illi duo ad populi conventum redeunt; infelix vero ille, conscenso equo, coelesti vindicta eum persequente, proximam silvam, quae vix dimidio milliario procul erat, expetiit, resteque linea collo suo circumligata, in unius arboris ramo se suspendit. Equus cui insederat, vacuus ad populum rediens, mirum intuentibus stuporem praebuit. Statim praefati duo juvenes, comparis sui equum recognoscentes, et quid ei contigisset admirantes, sed nescientes equi vestigia, perscrutando et cursim prosequendo ad silvam celeriter pervenerunt, eumque reste suspensum, et jam mortuum invenerunt. Deponentes autem eum, et marsupium, quod ad ejus balteum pendebat, solventes, nummos quos rapuerat, adhuc recenti saliva oris ejus infectos, repererunt. Quod protinus cum maximo luctu ad feretrum reportantes super altare reposuerunt, terraeque prostrati, et pro defuncti cognati sui anima misericordiam sanctae Dei Genitricis implorantes, coram universis facinus quod miser perpetraverat retulerunt. Videres populi catervas audito tanto scelere stupentes, et pro tam celeri vindicta pectora sua tundendo ubertim lacrymas emittentes.
 
 
-[0985D] {#pl.156.0985d}
+[985D] {#pl.156.985d}
 
 ### CAP. XXI.-- De liberatione clericorum per sanctam Mariam apud castrum Bristolth.
-
-### CHAP. XXI.-- Concerning the liberation of clerics by Saint Mary at the castle of Bristol.
 Inde venimus ad fortissimum illud castrum, quod vocatur Bristolth, quod magno flumine circumdatur, per quod maritimas naves de Ibernia insula variis mercibus onustas, tunc quam plurimi negotiatores illuc adduxerunt. Nos ergo clericis ejusdem castri gratanter suscepti, audientesque naves multas advenisse, gavisi nos emendarum novarum vestium opportunitatem invenisse, ad portum descendimus, navesque introgressi, tantam varietatem diversarum mercium diligenter et avide, utpote novitatis videndae curiosi, perspiciebamus. Quod cernens hospes noster, innotuit nobis consuetudinem Hibernentium negotiatorum esse ut ignotos homines incaute naves suas introgressos, subito et improvise, navibus a littore propulsis, ad exteras nationes transvehebant, et barbaris vendebant, monuitque ut ab eorum insidiis caveremus. Sed, cum ejus monita parvipendentes, rursum naves frequentare non omitteremus, ecce benigna Dei Genitricis provisione, sequenti nocte non dormiendo, sed vigilando, commonitus est idem hospes noster nobis dicere ne ulterius naves illas ingrederemur, quoniam, si quis illa die aliquam illarum intraret, absque omni dubio se protinus transducendum et barbaris sciret esse vendendum. Quod cum nobis mane facto jurejurando notificasset, nos credentes quod verum erat, misericordia scilicet Dominae nostrae nos fuisse praemonitos, ad naves ulterius non ascendimus, sed emptis necessariis discessimus.
 
 
-[0986B] {#pl.156.0986b}
+[986B] {#pl.156.986b}
 
 ### CAP. XXII.-- De puero sanato apud Begeam civitatem.
-
-### CHAP. XXII.-- Concerning a boy healed at the city of Bath.
 Inde venimus ad urbem, quae Begea ( Belga ) vocatur, et honorifice ab episcopo clericisque ac monachis suscepti sumus. In ipsa autem urbe sunt balnea calida, quae ab aliis thermae vocantur. Puer quidam duodenis, eadem die adventus nostri lavandi causa cum sociis suis easdem thermas ingressus, sed minus caute sibi providens, aquae calentis vehementia depressus, usque in profundum thermarum est submersus. Unde tamen a parentibus extractus et cum luctu domum relatus, vitalem spiritum jam funditus emisisse a multis dicebatur. Sed auditis miraculis Dominae nostrae, ad ejus feretrum cum multa fidei devotione eum detulerunt. Nos ergo videntes corpus jam refrigeratum, duos ignes fieri, et in medio eorum propter recipiendos calores illud suspendi, ita ut caput inferius, pedes vero penderent superius, deinde os ejus aperiri lignumque parvum inter superiores et inferiores dentes poni fecimus. Quo facto, et multa aquae abundantia evomita, corpus jam sufficienter calefactum deponitur, et ad feretrum deportatur, aqua lotarum reliquiarum abluitur, in ore etiam ejus aliquantulum ex ea distillatur. Nec mora, ecce puer, Deo miserante, non solum spiritu recepto, sed etiam integra sanitate subsecuta, laetus cum parentibus suis domum rediit
 
 
-[0986D] {#pl.156.0986d}
+[986D] {#pl.156.986d}
 Multa sunt et alia miracula, quae in Anglia fecit Domina nostra, nobis cernentibus, quae singillatim facile non posset explicare cujuslibet facundia. Haec vero de pluribus 542 pauca narrasse sufficiat, quae, teste Deo ejus Filio, sine ulla falsitate retulimus narratione veracissima. Nunc vero rogamus vos sicut fratres et dominos, atque concanonicos nostros, quorum praecepto mare transeuntes, plurimos in itinere labores pertulimus, ut eorum animas, qui vobis per nos suas transmiserunt eleemosynas Domino piaeque Genitrici ejus commendetis, et omnium bonorum quae in ecclesia Laudunensi fiunt, vel deinceps fieri contigerit, eos participes esse concedatis. Centum siquidem et viginti marcas, exceptis cortinis, et aliis ecclesiasticis ornamentis, ex Anglia nobis attulimus, et qui feria secunda ante ramos Palmarum a vobis discessimus, ecce nunc duobus diebus ante Nativitatem Dominae nostrae revertimur ad vos, cum gaudio, laudantes vobiscum Jesum Christum Dominum nostrum ejus Filium, Regem regum, et Dominum dominantium, qui cum Patre et Spiritu sancto vivit et regnat per omnia saecula saeculorum.
 
 ### CAPITULA LIBRI TERTII.
 
 
-[0988A] {#pl.156.0988a}
+[988A] {#pl.156.988a}
 CAPITULA LIBRI TERTII.
 CAP. I. De multitudine populi ad dedicationem ecclesiae Laudunensis CAP. II. Quomodo domnus Bartholomaeus episcopus domnum Norbertum invenerit. CAP. III. De ecclesiola Sancti Martini Laudunensis, et quomodo Bartholomaeus episcopus Norbertum per plurima loca duxerit. CAP. IV. Quomodo Praemonstratensis ecclesia incoepta sit. CAP. V. Quomodo Walterus factus sit abbas ecclesiolae Sancti Martini Laudunensis. CAP. VI. Quomodo Praemonstratensis ecclesiae domnus Hugo praefectus sit. CAP. VII. Multiplex commendatio domni Norberti. CAP. VIII. Quomodo episcopatum Cameracensem renuerit. CAP. IX. Quomodo Magdeburgensis archiepiscopus factus sit. CAP. X. Immutatio ecclesiae Praemonstratensis, et melioratio. CAP. XI. De constructione Fuisniacensis coenobii. CAP. XII. De constructione Spinetensis. CAP. XIII. De constructione Valclarensis. CAP. XIV. De constructione Tenoliensis ecclesiae. CAP. XV. De constructione Clarefontensis. CAP. XVI. De constructione Cuissiacensis. CAP. XVII. De constructione coenobii feminarum quod dicitur monsteriolum. CAP. XVIII. De domno Simone abbate Sancti Nicolai. CAP. XIX. De Domno Gilberto abbate Sancti Michaelis. CAP. XX. De domno Anselmo abbate Sancti Vincentii. CAP. XXI. Quomodo idem Anselmus Romae in episcopum Tornacensem electus sit. CAP. XXII. De correctione Abbatis sancti Joannis, et Drogonis abbatis institutione. CAP. XXIII. De Balduino abbate loci ejusdem. CAP. XXIV. Quam ditata sit major Ecclesia sanctae Mariae sub Bartholomaeo Pontifice. CAP. XXV. De Guidone Catalaunensi episcopo. CAP. XXVI. De Theodorico Ambianensi. CAP. XXVII. De muliere ab incendio liberata Civiaci. CAP. XXVIII. De furto Anselmi.
 
 ### LIBER TERTIUS.
 
 
-[0987] {#pl.156.0987}
+[987] {#pl.156.987}
 LIBER TERTIUS.
 543
 CAP. I.-- De multitudine populi ad dedicationem ecclesiae Laudunensis.
 
 
-[0987B] {#pl.156.0987b}
+[987B] {#pl.156.987b}
 Opitulante ergo divina clementia, ex oblationibus fidelium per Franciam et Angliam collectis, in tantum ecclesiae nostrae opus prosperatum est ut sequenti anno completa aedificationis restauratione dedicaretur. Anno siquidem ab Incarnatione Domini millesimo centesimo duodecimo, feria quinta paschalis hebdomadae, praefata ecclesia combusta fuerat, 8 quo die etiam domnus Gualdricus episcopus Laudunensis crudeliter interfectus est in domo sua, cum quibusdam ex hominibus suis, successitque ei in episcopatu domnus Hugo; qui, cum vix octo mensibus supervixisset, eo defuncto electus est ad pontificatum, ut suprascriptum est, domnus Bartholomaeus. Hic episcopus consecratus adeo templum Dominae nostrae studuit accelerare, ut post duos semi-annos incensionis ejus, rursum fieret solemnis dedicatio ipsius, anno scilicet ab incarnatione Domini millesimo centesimo quarto decimo.
 
 
-[0988B] {#pl.156.0988b}
+[988B] {#pl.156.988b}
 Placuit autem episcopo et canonicis, ut eodem die consecraretur quo celebris ejus dedicatio annis singulis observari consueverat, id est octavo Idus Septembris, tertio videlicet die ante Nativitatem Beatae Mariae. Ad quam dedicationem praefatus domnus Bartholomaeus episcopus accersivit secum Radulphum Remorum archiepiscopum, Guillelmum Catalaunensem episcopum, Lisiardum Suessionensem, Godefridum Ambianensem, Hubertum Silvanectensem. Tanta vero plebis multitudo confluxit ad ipsam dedicationem, ut ducenta millia diversi sexus et aetatis dicantur interfuisse; magna siquidem laetitia cunctorum cordibus inerat, quod post tantam ejusdem Ecclesiae, imo totius Laudunensis urbis desolationem, in tam brevi spatio, id est infra duos semi-annos, de tanta tamque profunda tenebrarum et calamitatis voragine, tantum claritatis per Dei Genitricis misericordiam videbant resplenduisse fulgorem, ut ipsi quoque Ecclesiae nostrae videretur non immerito posse coaptari illa prophetae Aggaei sententia, quam de restaurando post Babyloniae captivitatem in Hierosolymis templo quondam prophetavit, dicens: « Magna erit gloria domus hujus secundae, plusquam prioris (Agg. II, 10) . » Si enim diligens lector attentius inspicere velit, revera facillime poterit conjicere, post desolationis luctum, majorem gloriam et exaltationem in Ecclesia Laudunensi, quam prius fuerat, successisse.
 
 
-[0989B] {#pl.156.0989b}
+[989B] {#pl.156.989b}
 Quis namque digne poterit referre quantus postmodum in episcopatu Laudunensi, et de ipso per totum pene terrarum orbem fulgor religionis et novi luminis refulserit? post paucos siquidem annos, ille novi luminis novaeque conversionis, non solum interioris, sed etiam exterioris candoris novus inventor et incoeptor, domnus scilicet Norbertus, de Lotharingia Franciam adveniens, divina praecedente et comitante gratia, in episcopatu Laudunensi primam illam vineam plantavit, quae, in charitate radicata (Ephes. III, 17) , et fundata jam implevit terram, extendensque palmites suos usque ad mare, et usque ad flumen propagines suas (Psal. LXXIX, 12) , vino fortitudinis suae, quod laetificat cor hominis (Psal. CXLIX, 1) , jam ubertim inebriavit plures principes et judices terrae, juvenes et virgines, senes cum junioribus. (Psal. CXLVIII, 12) , ita ut fortiter inebriati nihil aliud quaerant, nisi laudare nomen Domini, et cantare ei canticum novum, quoniam veterem hominem cum artibus suis exuentes, et novum, qui secundum Deum creatus est, induentes (Ephes. III, IX) , carnales illecebras funditus abjiciunt, et quasi de aqua in nuptiis a Domino in vinum conversi (Joan. II, 9) , quae retro sunt obliviscuntur, et ad ea quae ante sunt extenduntur (Phil. III, 13) ; sicque licet in terris corporaliter consistant, tamen quae sursum sunt sapiunt, non quae super terram (Col. III, 1) , dicentes cum Apostolo: « Nostra autem conversatio in coelis est, ubi Christus est ad dexteram Dei sedens (Phil. III, 20) : » coelestibusque Seraphim mente conjuncti, solo Christi jugiter ardent amore, cui corpora etiam sua exhibent hostiam viventem, sanctam, Deo placentem (Rom. XII, 1) , candorem virtutum, quo intrinsecus nitent, etiam in exteriori veste praeferentes. Hujus tam sublimis et gloriosae institutionis, praefatum Bartholomaeum episcopum fuisse consortem et participem, ex sequentibus facile poterit agnosci.
 
 ### CAP. II.-- 544 Quomodo domnus Bartholomaeus episcopus domnum Norbertum invenerit.
 
 
-[0989D] {#pl.156.0989d}
+[989D] {#pl.156.989d}
 CAP. II.-- 544
 Quomodo domnus Bartholomaeus episcopus domnum Norbertum invenerit.
 
 
-[0990A] {#pl.156.0990a}
+[990A] {#pl.156.990a}
 Paschali siquidem papa Romae defuncto, cum Joannes cardinalis ei succedens Gelasius dictus fuisset, et in Franciam venire volens apud Cluniacum vitam terminasset, cardinales, qui cum eo venerant, et Romam pro electione facienda redire se non posse videbant, necessitate compulsi, protinus elegerunt ad sedis apostolicae praesulatum e proxima civitate domnum Guidonem Viennensem archiepiscopum, virum nobilem et industrium, reginae Francorum conjugis, scilicet Ludovici regis, patruum, eumque in eadem provincia papam consecrantes Calixtum appellaverunt. Hic ergo antequam Romam iret, in Francia generale concilium tenere voluit; universoque pene totius Occidentis episcopos et archiepiscopos, cum abbatibus et aliis ecclesiasticis personis ad urbem Remorum convenire praecepit; cui concilio etiam praefatus rex Francorum Ludovicus interfuit.
 
 
-[0990B] {#pl.156.0990b}
+[990B] {#pl.156.990b}
 Hujus itaque concilii causa supradictus domnus Bartholomaeus episcopus cum clericis suis et hominibus, Remorum urbem expetens, cum jam monasterium Sancti Theodorici praeterisset, supra memoratum virum Norbertum cum duobus clericis non longe ab itinere sedentes conspexit. Audierat si quidem ante paululum idem Norbertus duas voces, sicut postea referre solitus erat, quarum prior ex una parte clamaverat: Hic est Norbertus et socii ejus; altera vero ex alia parte subjunxerat: Hic est Norbertus et socius ejus. Quod quid signaverit, posterius dicetur. His ergo duabus vocibus ex summitate aeris auditis, Norbertus stupefactus ex itinere declinavit, terraeque cum duobus sociis suis residens attonitus circum circa prospiciebat. Nec mora, praefatus episcopus appropinquans, non sicut sacerdos vel levita, viso illo a latronibus vulnerato, praeterivit, sed ab itinere divertens, benigne illos salutavit; deinde quinam essent interrogavit. Respondit Norbertus se de Lotharingia esse, et, relictis parentibus saeculique vanitate, religiosam vitam sequi proposuisse, hujusque religionis norma sedis apostolicae consilio et auctoritate incipienda, jam per tres dies Remis demoratum fuisse, sed quia prae multitudine jugiter confluentium divitum nullus sibi ad papam ingressus patebat, tristem ac desperantem urbe digressum, quo diverteret nescire. Tunc nimia compassione permotus episcopus, hortatur eos ut secum Remis redeant, promittens quod eos ad papam introduceret. Quia vero pedites erant, praecepit hominibus suis de equis descendere, sicque faciens eos ascendere, et secum equitare, in itinere diligentius eos sciscitans, audit eumdem Norbertum genere nobili ortum, in Ecclesia Coloniensi maximas divitias possedisse, sed paupertatem eligendo cunctas ex integro reliquisse.
 
 
-[0990D] {#pl.156.0990d}
+[990D] {#pl.156.990d}
 Remis deinde pontifex perveniens ad papam ingreditur, modeste suggerit ei non esse bonum quod ipse Pater universalis Ecclesiae existens, solis divitibus colloqueretur, pauperes vero ab ejus colloquio repellerentur. Statim annuente papa, Norbertus et socii ejus ab episcopo introducuntur, et apostolico colloquio recreantur: sed quia nimis ibidem papa occupatus, non ex integro desideriis eorum vel colloquiis satisfacere poterat, promittit eidem episcopo, sese, finito concilio, protinus Laudunum iturum, et per aliquot dies ibi requieturum, sufficienterque eis collocuturum, rogatque ut eos praemittat, et ut Lauduni se opperiantur, admoneat. Quandiu ergo postea Remis fuerunt, semper eos episcopus secum retinuit, deinde Laudunum rediens, nunquam eos a suo consortio separari permisit. Venientem postea sicut promiserat dominum papam officiosissime, ut dignum erat, suscepit, tunc et demum Norbertum et socios ejus colloquio ipsius abundantissime satiavit.
 
 ### CAP. III.-- De ecclesiola Sancti Martini Laudunensis: et quomodo Bartholomaeus episcopus Norbertum per plurima loca duxerit.
 
 
-[0991B] {#pl.156.0991b}
+[991B] {#pl.156.991b}
 CAP. III.-- De ecclesiola Sancti Martini Laudunensis: et quomodo Bartholomaeus episcopus Norbertum per plurima loca duxerit.
 Erat tunc extra muros urbis Laudunensis quaedam Ecclesiola in honore sancti Martini constructa, in qua jam idem episcopus multoties clericos religiosos, qui Deo ibi servirent, posuerat; sed nullo ibi proficere valente, eadem Ecclesia in ipsius manu redierat. Videns ergo episcopus praefatum Norbertum religiosam et pauperem vitam velle sectari, suadere coepit ei, ut in eadem Sancti Martini Ecclesiola remaneret; papam etiam rogavit ut exinde eum admoneret. Sed Norbertus intelligens ejus conatus, Non idcirco, inquit, majores divitias Coloniae reliqui, ut minores modo quaeram Lauduni: non in urbibus volo remanere, sed potius in locis desertis, 545 et incultis. Cui episcopus: Deserta, inquit, et inculta loca, religionique congrua in episcopatu isto quamplura vobis ostendam, et ostensa conferam. Dixit et post domni papae discessum assumens eum, ostendit ei non omnia regna mundi, et gloriam eorum (Luc. IV, 5, 6) , sed illam maximam dioecesis suae silvam, quae vocatur Terrascea. Duxit ergo eum ad locum qui dicitur Fuisniacus, demonstrans ei aquarum, et pascuarum, silvaeque, et terrarum congruam opportunitatem religioni. Tunc ille facta oratione: Revera, inquit, hic locus omnino religioni est congruus, sed non est mihi a Deo destinatus. Episcopus exinde duxit eum ad alium ejusdem silvae locum, qui Telonias vocatur, quem sibi ostensum, post factam orationem, sicut prius dixit idem Norbertus, revera satis religioni congruum, sed nec hunc a Deo sibi destinatum.
 
 
-[0991D] {#pl.156.0991d}
+[991D] {#pl.156.991d}
 Tunc episcopus Laudunum rediens duxit eum in silvam Vosagum, ostenditque ei in ipsa locum quemdam, qui Pratum Monstratum, vel Praemonstratus vocatur. Viderit ergo quisquis haec legerit cujus devotionis hic episcopus fuerit, qui, relictis episcopalibus negotiis, hominem ignotum per tot silvestria, et invia loca, non sine magno labore circumducebat, quae, licet etiam hodie, cum jam a multis incoluntur, videantur horribilia, tunc tamen nimis erant asperiora et terribiliora, utpote ab omni hominum habitatione procul remota, solisque lupis et apris contigua.
 
 ### CAP. IV.-- Quomodo Praemonstratensis ecclesia incoepta sit.
 
 
-[0992A] {#pl.156.0992a}
+[992A] {#pl.156.992a}
 CAP. IV.-- Quomodo Praemonstratensis ecclesia incoepta sit.
 Venientes itaque ad praefatum locum Praemonstratum, ingrediuntur orandi gratia quamdam ecclesiam, in honore sancti Joannis Baptistae ibidem constructam. Haec erat de jure coenobii Sancti Vincentii Laudunensis, et aliquis monachus de eodem coenobio illuc pro agendo divino officio nonnunquam dirigebatur; sed quia finita missa panis ibi non inveniebatur, nisi aliunde afferretur, jam cum ipsa ecclesiola locus idem pene remanserat desertus. Cum ergo pontifex oratione finita exiens virum Dei admoneret ab oratione surgere, quoniam jam hora noctis supervenientis urgebat, nullusque remanendi locus erat, servus Dei egressus rogavit eum ut cum hominibus suis discederet, seque ibidem tota nocte sequenti vigilare permitteret. Tunc praesul celeriter conscensis equis, utpote jam nocte incumbente, velociter Avisiacum venit, nec tamen Domini Norberti oblitus, rursum ei per nuntium suum panem et caetera necessaria transmisit.
 
 
-[0992B] {#pl.156.0992b}
+[992B] {#pl.156.992b}
 Facto mane ad eum reversus, quid agere vellet inquirit. Ille prae nimio gaudio exhilaratus, Hic, inquit, domine Pater, remanebo, quoniam ipsum locum istum mihi scio a Deo esse destinatum. Hic requies et sedes mihi erit, hicque per Dei gratiam salvabuntur multi. Nec tamen haec ecclesiola eis principalis sedes erit, sed ex alia parte hujus montis aedificabunt sibi mansionem, in qua requiescent. Vidi enim hac nocte in visu quasi maximam multitudinem albatorum virorum cruces argenteas et candelabra atque thuribula ferentium, ipsumque locum cantando circumeuntium. Pontifex itaque magnifice laetificatus, nec tamen injuriam volens facere coenobio Sancti Vincentii, cujus juris idem locus erat, accersito abbate Sancti Vincentii, utiliorem tunc temporis commutationem dedit ei, sicque locum illum cum ecclesia liberum domno Norberto privilegii sui auctoritate confirmavit. Servus ergo Dei Norbertus ibi remansit. Episcopus vero Laudunum quidem rediit; sed assidue tam ipsius quam sociorum ejus curam habere non destitit.
 
 
-[0992C] {#pl.156.0992c}
+[992C] {#pl.156.992c}
 Post paucos dies vir Dei, Laudunum veniens, scholam magistri Radulphi, qui germano suo magistro Anselmo defuncto successerat, ingreditur, et scholasticus ejus sermonem exhortatorium faciens, protinus septem ex eis ditissimos, qui nuper de Lotharingia venerant, convertit, et cum magna pecunia ad ecclesiam suam duxit. Sed antiquus hostis, qui semper servorum Dei profectibus invidere consuevit, etiam hunc in ipso principio perturbare studuit, et sicut Evam in paradiso seduxit, Judamque inter apostolos depravavit, ita etiam unum ex duobus sociis ejus qui cum eo venerant corrupit. Hic namque praefatam pecuniam, a scholasticis delatam sibique a magistro commendatam, media nocte furtim sumens, et de ecclesia fugiens, latenter discessit, et praefatos scholasticos in multa penuria et necessitate reliquit. Tuncque primum vir Dei recordatus vocum quas prope Remorum urbem eum audisse supra diximus, et ipse intellexit, et domno episcopo sese super hoc consolanti exposuit, secundam vocem quae clamaverat: Hic est Norbertus et socius ejus, hoc significasse quod ex duobus sociis qui cum eo venerant, unus solummodo esset remansurus, alter cum Juda exiturus. Et ipse quidem sic intellexerat.
 
 
-[0993A] {#pl.156.0993a}
+[993A] {#pl.156.993a}
 Domnus autem Leonius abbas Sancti Bertini, vir religiosissimus, et tam gentilium quam divinarum litterarum peritissimus, nuper 546 hunc libellum legens protinus aliter interpretatus est illam vocem, mihique ut ex parte sua sententiam suam hic ponerem praecepit, dicens ex ipsa consideratione temporis et personae appropinquantis palam intelligi posse quod Bartholomaeum episcopum vox illa testata sit socium esse Norberti. Cum enim, inquit, tribus diebus Remis demoratus et papae loqui non valens, tristis ac desperans de urbe exisset, et quid jam ageret vel quo verteret nesciret, nullamque consolationem praeter Deum sibi habere videretur, nisi in duobus sociis suis, quos sibi indivisibiliter adhaesuros quocunque iret, confidebat, vox desuper ei sonuit: Hic est Norbertus, et socius ejus, ac si apertius ei dixisset: Noli desperare, vel in duobus tantum sociis tuis confidere quia ecce prope est episcopus, quem tibi Deus socium dedit, qui te secum reducens faciet papae colloqui, qui in tribulationibus tuis consolator dulcissimus tibi erit, qui tibi sedem et ecclesiam in qua requiescas, et fructum facias, dabit. Haec mihi scribere praecepit domnus Leonius abbas Sancti Bertini, et ego credens eum revera bene et fideliter intellexisse, libenter ei obedivi.
 
 ### CAP. V.-- Quomodo Walterus factus sit abbas ecclesiolae Sancti Martini Laudunensis.
 
 
-[0993C] {#pl.156.0993c}
+[993C] {#pl.156.993c}
 CAP. V.-- Quomodo Walterus factus sit abbas ecclesiolae Sancti Martini Laudunensis.
 Postmodum ergo videns episcopus in eodem loco Praemonstratensi jam non parvum numerum fratrum religiose viventium convenisse, rogavit domnum Norbertum, ut aliquos ex ipsis in supra scripta beati Martini ecclesiola, in qua ipse rogatus remanere noluerat, poneret, qui eam ad Dei honorem construere et augmentare studerent. Acquiescens ille precibus pontificiis, paucos ex fratribus suis ibi posuit abbatemque ejus virum religiosum domnum Gualterum praefecit. Cui Deus, orante, sicut credimus, beato Martino, tantam confestim gratiam contulit, ut de ipso quoque illud videatur posse dici, quod de sacra puella Ragueli, patri ejus angelus dixit: « Propterea nullus potuit habere eam, quoniam huic timenti Deum debetur conjux filia tua (Tob. VII, 12) . » Similiter eam beati Martini ecclesiolam cum plures ab episcopo regendam suscepissent, nullusque eorum ibi proficere potuisset, huic abbati Gualtero, tam bona fortuna per divinam gratiam comes adhaesit ut infra duodecim annos plusquam quingentorum fratrum Deo servientium ibi conventus inveniretur. Unde non immerito dixerim eam illi a Deo roser vatam.
 
 
-[0994A] {#pl.156.0994a}
+[994A] {#pl.156.994a}
 Paupertatem tamen tantam in primis ibi sustinuit ut praeter unum asinum, burdinum nomine, nihil pene aliud haberent, quem in proximam silvam Vosagum mane ducentes, lignaque caesa dorso ejus imponentes, Laudunum reducerent, et ex venditis lignis panem sibi emerent, multoties jam diu jejuni manentes, donec panis ille emptus post nonam eis deferretur. Ipsi tamen consolante abbate Gualtero in tanta penuria non deficientes, sed assidue Deo servientes, et manibus propriis laborando paulatim proficientes, ad tantam jam Deo donante provecti sunt abundantiam ut ex vineis suis tria millia modios vini frequenter habeant, et tam in terrarum et molendinorum quam et in pecorum possessione, cuncta pene Laudunensis episcopatus coenobia praecellant. Charitatis etiam et hospitalitatis tanta ibi affluentia reperitur ut propter hospitum assiduam susceptionem, propter pauperum quotidianam relevationem, mirum in modum videatur ibi Deus omnia multiplicare et augmentare, adeo ut jam inter praecipua et excellentia Franciae monasteria computetur.
 
 ### CAP. VI.-- Quomodo Praemonstratensi abbatiae Domnus Hugo praefectus sit.
 
 
-[0994B] {#pl.156.0994b}
+[994B] {#pl.156.994b}
 CAP. VI.-- Quomodo Praemonstratensi abbatiae Domnus Hugo praefectus sit.
 Postmodum etiam in Praemonstratensi ecclesia domnus Norbertus abbas quidem esse noluit, sed illum ex duobus sociis suis, qui cum eo remanserat, nomine Hugonem, ejusdem loci abbatem constituit. Non solum autem virorum, sed etiam feminarum cohortes idem Norbertus ad Deum convertere studuit, ita ut hodie in diversis ejusdem ecclesiae locis plusquam mille videamus conversas tanto rigore et silentio Deo servire ut in districtissimis coenobiis monachorum vix similem religionem possit aliquis invenire. Nec contentus fuit intra Laudunensis dioecesis terminos fratrum suorum turmas coerceri, sed instar apum, quae de vasculis in quibus mellificaverint exeuntes, ad alia loca mellificaturae transvolant, etiam ipse diversa et deserta loca coepit expetere directisque fratribus nova monasteria aedificare.
 
 
-[0994C] {#pl.156.0994c}
+[994C] {#pl.156.994c}
 Constituit vero ex omnibus monasteriis, quae vel in vita sua, vel post obitum suum institutiones ac regulae suae normam ac propositum sequerentur, universi abbates singulis annis in festo S. Dionysii ad primam matrem, de qua processerant, id est Praemonstratensem ecclesiam, quasi ad fontem 547 potaturi convenirent, et simul positi generale capitulum tenerent, ac si quid vel communiter, vel in aliquo forte corrigendum esset, ibidem corrigerent. Cum ergo necdum triginta anni transierint, ex quo domnus Norbertus per supradictum episcopum ibi adductus est, jam tamen, divina praestante gratia, tot exinde monasteria pullularunt, ut fere centum abbates in praedicto festo ex eis ibi convenisse inveniantur, non solum ex Francia, vel Burgundia, sed ex ipsa quoque Alemannia, Saxonia seu Wasconia. Ut enim de aliis taceam, ex sola praefata Sancti Martini ecclesia, cui adhuc primus abbas domnus Gualterus praeest, jam duodecim alia processerunt monasteria. Nec vero solum vicinae tanto hoc lumine perlustrantur provinciae, sed etiam mare jam hujus novi solis radius transivit, et urbem Hierusalem transmissis aliquot clarissimis stellis irradiando splendificavit.
 
 
-[0995A] {#pl.156.0995a}
+[995A] {#pl.156.995a}
 Quid alii sentiant ignoro, ego corde credo, et fidenter ore pronuntio, omnium bonorum, quae in tot praedictis monasteriis fiunt, vel deinceps fient, domnum Bartholomaeum episcopum consortem esse, participemque et cooperatorem. Cum enim Veritas in Evangelio dicat: « Qui recipit prophetam in nomine prophetae, mercedem prophetae accipiet (Matth. X, 41) , » profecto liquet quod pontifex iste, qui praefatum servum Dei non solum recepit, sed etiam, ut supra scriptum est, intermissis episcopalibus negotiis, per tot silvarum devia et horrida loca circumducere, et ad ultimum in Praemonstratensi solitudine firmiter plantare, plantatumque jugiter rigare studuit, fructus utique illius dulci mercede non carebit. Beatus siquidem Gregorius in homilia Evangelii « anno quinto decimo (Luc. III, 1) » praefatam sententiam subtilius exponens: Notandum, inquit, quod non ait Dominus: Mercedem de propheta accipiet, sed mercedem prophetae, quia mercedem quam propheta de bono opere suo a Deo accepit, eamdem etiam ipse, qui eum recipiendo ei adjutor exstitit, se percepturum noverit (Homil. 20, sub medium) .
 
 
-[0995B] {#pl.156.0995b}
+[995B] {#pl.156.995b}
 Ad cujus rei certitudinem evidentius demonstrandam, idem beatus Gregorius etiam Isaiae prophetae testimonium subjungit, qui inter cedrum, olivam, abietem, caeterasque pretiosiores arbores, etiam ulmi facit mentionem, quae licet per se fructum non ferat, tamen cum vitem cum botro portat, etiam ipsa a Domino computatur inter arbores fructiferas (Isa. XLI, 19) . Quam beati Gregorii sententiam, si quis diligentius velit inspicere, puto quod me non deridebit hoc scripsisse, sed fidenter etiam ipse pronuntiabit, quod praefatus episcopus Bartholomaeus licet ecclesiasticis officiis occupatus, saecularibus negotiis implicari visus fuerit, tamen dum servos Dei mundanam vitam fugientes tantopere semper adjuvare studuit, etiam piae conversationis eorum dulci desiderio per gratiam Dei particeps exstitit, unde et in futuro mercede eorum non carebit. Quod cum ita sit, fateor merito laudari debere illam domni Leonii abbatis S. Bertini superius memoratam sententiam, quia eumdem episcopum domni Norberti socium coelesti voce intellexit fuisse denuntiatum.
 
 ### CAP. VII.-- Multiplex commendatio domni Norberti.
 
 
-[0995D] {#pl.156.0995d}
+[995D] {#pl.156.995d}
 CAP. VII.-- Multiplex commendatio domni Norberti.
 Sed ut jam de eodem Norberto breviter concludam, nullius post apostolos conversationem plurimi testantur in sancta Ecclesia tantum fructum in tam brevi spatio temporis fecisse. Licet enim aliqui dicant domnum Bernardum abbatem Clarevallensem eodem tempore non minus fructificasse, tamen si quis diligentius attendat, puto quod Norbertum praecellere non negabit. Domnus siquidem Bernardus illius religionis non fuit incoeptor, sed jam eadem religio florebat in Cistellensi [ al., Cistertiensi] coenobio, in quo praefatus Bernardus esset clericus, audita ejusdem religionis fama, monasticum habitum sub abbate Stephano sumpsit. De quo etiam coenobio Clarevallense monasterium processit, cujus idem Bernardus, pro sua sanctitate primus abbas est institutus.
 
 
-[0996A] {#pl.156.0996a}
+[996A] {#pl.156.996a}
 Ipse ergo, quamvis sua praedicatione plurimos converterit multaque monasteria de Clarevallensi gratia Dei genuerit, tamen ipsius religionis rigator quidem magnus, et propagator, sed non primus fuit plantator. Norbertus autem suae institutionis primus fuit plantator primusque Dei dono incoeptor, quoniam, licet ejus sequaces beati Augustini dicant se tenere regulam, tamen, ut ejusdem beati Augustini pace dicamus, multo rigidiorem, multoque severiorem videmus esse Norberti quam Augustini institutionem.
 
 
-[0996B] {#pl.156.0996b}
+[996B] {#pl.156.996b}
 Praeterea in Cistellensi coenobio soli viri suscipiuntur, domnus vero Norbertus cum sexu virili etiam femineum ad conversionem suscipi constituit, ita ut etiam arctiorem et districtiorem in ejus monasteriis videamus esse conversationem feminarum quam virorum. Illi autem tam pro necessariis operibus quam pro aliis negotiis post conversionem ad publicum progredientes, ecclesiasticis frequenter, aut etiam saecularibus responsis, vel legationibus implicantur et multoties quos in priori vita novimus, aut 548 rusticos fuisse, aut pauperes, in religionis habitu quasi fastuose cernimus equitantes; feminis autem mox ut conversae fuerint perpetua deinceps lex manet, semper intra domus ambitum clausas retineri, nusquam ulterius progredi, nulli viro, non modo extraneo, sed nec germano, aut propinquo loqui, nisi ad fenestram in ecclesia, duobus viris conversis cum viro exterius, et duabus feminis cum illa interius residentibus, et quidquid dicitur audientibus.
 
 
-[0996C] {#pl.156.0996c}
+[996C] {#pl.156.996c}
 In ipso etiam conversionis initio mox ut suscipiuntur, ad resecandam omnem superbiam et carnalem voluptatem, etiam capilli earum usque ad aures tunduntur, utque magis Christo coelesti sponso placeant, pro ejus amore in fragili et illecebrosa carne omnino deturpentur. Nulli deinceps pretiosam vestem nisi ex lana vel ovinis pellibus licet habere, nulli velum sericum more quarumdam sanctimonialium, sed vilissimum panniculum nigrum super caput portare. Et cum in tanta districtione et vilitate cum silentio sciantur esse reclusae, miro tamen modo, Christi operante virtute, quotidie videmus feminas non modo rusticas, vel pauperes, sed potius nobilissimas et ditissimas, tam viduas juvenculas quam etiam puellulas, ita conversionis gratia spretis mundi voluptatibus, ad illius institutionis monasteria festinantes, et quasi ad mortificandam teneram carnem currentes, ut plusquam decem millia feminarum in eis hodie credamus contineri.
 
 
-[0997A] {#pl.156.0997a}
+[997A] {#pl.156.997a}
 Si ergo nihil aliud domnus Norbertus fecisset, sed, omissa conversione virorum, tot feminas servitio divino sua exhortatione attraxisset, nonne maxima laude dignus fuisset? Nunc vero cum utriusque sexus ejus doctrina tot millia Christo famulentur, cum institutionis ejus tot monasteria per orbem refulgeant, nescio quid alii sentiant, mihi videtur verum esse, quod plurimi asserunt, a tempore apostolorum nullum fuisse qui tam brevi temporis spatio sua institutione tot perfectae vitae imitatores Christo acquisierit. Et si quidem in Praemonstratensi coenobio diutius mansisset, forsitan multa alia fecisset; sed divinae praedestinationi placuit ut honorem quem in vita saeculari fugiendo declinavit, assequeretur in habitu religionis, et qui ante conversionem noluit esse episcopus, post conversionem fieret archiepiscopus.
 
 ### CAP. VIII.-- Quod episcopatum Cameracensem renuerit.
 
 
-[0997B] {#pl.156.0997b}
+[997B] {#pl.156.997b}
 CAP. VIII.-- Quod episcopatum Cameracensem renuerit.
 Domnus siquidem Hugo Praemonstratensis abbas mihi nuper narravit quod in principio conversionis suae cum ecclesiam Coloniensem et parentes suos idem Norbertus reliquisset, Valencenias pedes et discalceatus venit, ibique domnum Burchardum Cameracensem episcopum invenit. Cum ergo mane praefatum episcopum missam celebraturum audisset, veniens ad ecclesiam, rogavit eumdem Hugonem, qui tunc ipsius capellanus episcopi erat, ut se faceret episcopo colloqui. Hugo nesciens quis esset, ingressus nuntiavit episcopo quemdam clericum peregrinum pro foribus esse, et ei loqui velle. Jussu deinde episcopi introductum, cum eum episcopus recognovisset, utpote quem in imperatoris curia multoties familiariter conversantem magnisque divitiis pollentem viderat, protinus admirando stupefactus uberrimisque lacrymis perfusus: O, inquit, domne Norberte, quis credere potuisset te tantas divitias relinquere, et ad tantam paupertatem sponte venire? Domine Deus, quid est quod video de domno Norberto, quem olim tam superbe indutum, tamque pompatico fastu videbam incedere solitum?
 
 
-[0997D] {#pl.156.0997d}
+[997D] {#pl.156.997d}
 Cumque Hugo capellanus episcopi videns eum tam mirabiliter flentem, et prae nimio fletu vix loqui valentem, interrogavit eum quisnam esset idem Norbertus, pro quo tantopere lacrymabatur, episcopus respondens: Si scires, inquit, quis fuerit, mirareris quod nunc talis sit. Quando enim imperator dedit mihi episcopatum Cameracensem, huic Norberto prius eum obtulit, sed ipse eum suscipere vel habere noluit. Hic enim inter canonicos Colonienses honorabilis et ditissimus erat, sed nunc, sicut cernis, omnia pro Deo reliquit, et nudis pedibus Deum quaerere satagit.
 Haec ex episcopi ore audiens Hugo capellanus ejus, et protinus Norberti dilectione succensus, quoniam jam et ipse mundo renuntiare cogitaverat, Deo gratias agere in corde suo coepit, qui sibi talem socium destinaverat. Sicut ergo quondam Andreas a magistro suo Joanne Baptista Dominum audiens laudari, relicto eodem Joanne secutus est Dominum (Joan. I, 40-42) , sic etiam Hugo audiens Norbertum tantopere laudari a domino suo Burchardo episcopo, cujus diu capellanus fuerat, relicto eodem episcopo adhaesit Norberto, ejusque consilio disposita substantia sua, socius ei peregrinationis et praedicationis inseparabilis factus est, et cum eo nudis pedibus ubique proficiscebatur, donec Remis veniens ad concilium papae Calixti, domno Bartholomaeo Laudunensi episcopo, sicut supra retulimus, notificatus est.
 
 ### CAP. IX.-- 549 Quomodo Magdeburgensis archiepiscopus factus sit.
 
 
-[0998B] {#pl.156.0998b}
+[998B] {#pl.156.998b}
 CAP. IX.-- 549
 Quomodo Magdeburgensis archiepiscopus factus sit.
 Quia ergo relatum est quod episcopus Cameracensis esse potuerit, sed noluerit, nunc subjungatur quomodo archiepiscopus factus fuerit. Cum jam plures utriusque sexus, relicta saeculi vanitate, ad Dei servitium convertisset, multisque monasteriis longe lateque constructis, fama ejus ubique protenderetur, transmissus est ab illo magni nominis comite Campaniae Theobaldo, Henrici regis Anglorum germano filio, ad excellentissimum quemdam Lotharingiae principem, cujus filiam idem comes conjugem duxit. Accedit interea ut, archiepiscopo Magdeburgensis defuncto, clerici ejusdem urbis ad faciendam electionem alterius convenirent. Eodem vero anno domnus Norbertus secreto colloquens familiari suo domno Gaufrido Carnotensis urbis episcopo, praedixit ei se per visum cognovisse quod ipso anno futurus esset episcopus, sed nesciebat cujus urbis vel provinciae.
 
 
-[0998C] {#pl.156.0998c}
+[998C] {#pl.156.998c}
 Cum ergo clerici Magdeburgenses plures quidem elegissent, sed in nullius electione unanimiter consentirent, nuntiatur eis duos apostolicae sedis legatos, viros religiosos, ab urbe Roma Maguntiacum venisse, quorum unus Petrus, alter vocabatur Gerardus, qui postea papa factus Coelestino successit, et Eugenium praecessit. Timentes itaque praefati clerici ne pro discordia electionis perniciosa forte inter eos oriretur seditio, inito concilio praedictos sedis apostolicae legatos adeunt, et electionem suam in ore eorum ponunt, et quemcunque elegissent se concessuros promittunt. Legati videntes tantam eorum devotionem, proposuerunt nullam accipere pecuniam, quae ipsis a nonnullis per internuntios offerebatur, ne forte sedes apostolica, et maxime ipsi, super hoc infamarentur. Cum ergo pro tanto negotio decenter, ac laudabiliter, ac sine omni Simoniae nota terminando Domini misericordiam peterent, et cum sapientibus viris in Ecclesia positi exinde diligenter tractarent, ecce insperatus et improvisus de Francia veniens, orandi gratia, eamdem Ecclesiam Norbertus ingreditur, ejusdem negotii omnino ignarus.
 
 
-[0998D] {#pl.156.0998d}
+[998D] {#pl.156.998d}
 Quo viso legati stupefacti et admirantes, precesque suas a Deo exauditas esse gaudentes, clericos Magdeburgenses convocant, et utrum adhuc in sua sententia permanentes, a se electum suscepturi forent interrogant. Illis unanimiter insimul respondentibus se absque ulla contradictione suscepturos quemcunque nominasent, protinus legati subjungentes: Et nos inquiunt, in nomine Patris, et Filii, et Spiritus sancti vobis nominamus et eligimus domnum Norbertum virum religiosum et probatum nobisque ac vobis pro explendo praesenti negotio, sicut credimus, a Domino Deo transmissum. Attonitus super tam incredibili et celeri facto stupet, et admiratur Norbertus, et utrum vigilet an dormiat ignarus, ubi sit, vel unde venerit, secum ipse percunctando miratur. Confestim igitur a clericis capitur, trahitur, ad altare non ducitur, sed violenter portatur, sublimi voce Te Deum laudamus cantatur; deinde obedientiae vinculo coactus episcopus consecratur. Sic ergo dum fugit Cameracensem episcopatum, adeptus est, Deo volente, Magdeburgensem archiepiscopatum, in quo religiose vivens per aliquot annos tandem a laboribus suis beato fine quievit.
 
 ### CAP. X.-- Immutatio ecclesiae Praemonstratensis, et melioratio.
 
 
-[0999B] {#pl.156.0999b}
+[999B] {#pl.156.999b}
 CAP. X.-- Immutatio ecclesiae Praemonstratensis, et melioratio.
 Praefatus autem socius ejus domnus Hugo, Praemonstratensis monasterii ab eodem Norberto abbas electus, et a domno Bartholomaeo episcopo confirmatus, assidue studuit vineam quam domnus Norbertus secum plantaverat, exhortando et collaborando rigare, Deo per omnia misericorditer incrementum ei dante. Videns autem ecclesiolam illam parvam jam non posse sufficere tantae multitudini fratrum quae convenerat, et quotidie per Dei gratiam augmentabatur, sciens etiam domnum Norbertum, ut superius dictum est, in spiritu praevidisse quod ex altera montis parte major ecclesia foret aedificanda, inito cum fratribus suis consilio, domnum Bartholomaeum episcopum, ut pote loci fundatorem, et patrem, advenire rogavit, quatenus disspositis omnibus officinis, ipse primum lapidem in ecclesiae fundamento poneret.
 
 
-[0999C] {#pl.156.0999c}
+[999C] {#pl.156.999c}
 Venienti ergo episcopo totus ille Dei exercitus cum magna processione laetus occurrit, laudans Deum iu voce exsultationis et confessionis. Statim vero episcopus recordatus visionis, quam Norbertus prima nocte adventus sui in eodem loco se vidisse 550 retulerat, multitudinem scilicet albatorum virorum, cruces argenteas cum candelabris et thuribulis ferentium ipsumque locum cantando circumeuntium, multum exsultavit, Deoque gratias egit, quia quod Norbertus in visu viderat, hoc idem episcopus revera corporaliter nunc fieri cernebat.
 
 
-[0999D] {#pl.156.0999d}
+[999D] {#pl.156.999d}
 Cujusmodi ergo ecclesia, dormitorium, refectorium caeteraeque ibi officinae, qualisque murus per circuitum monasterii, per praefatum Hugonem factus fuerit, palam inspicere licet omni supervenienti, quia in ditissimis, et antiquissimis coenobiis Galliae vix inveniri potest opus simile, ita ut omnes advenientes et inspicientes protinus dicant: quoniam in veritate non ab homine, neque per hominem factum est istud, et est mirabile in oculis nostris. Jesu bone! quanto gaudio repletur Bartholomaeus episcopus quoties illuc visitationis gratia veniens, conspicit tam splendidum monasterium, suis diebus, suoque consilio et principio a Domino constructum. Videtur mihi quod et ipse cum apostolo Paulo dicere possit: Abuudantius antecessoribus meis episcopis Laudunensibus feci, « Non autem ego, sed gratia Dei mecum (I Cor. XV, 10) . »
 
 ### CAP. XI.-- De constructione Fuisniacensis coenobii.
@@ -858,5 +815,5 @@ Haec sunt quae tempore domni Bartholomaei episcopi contigerunt Lauduni.
 EXPLICIT LIBER TERTIUS.
 
 
-[156] {#pl.156.156}
+[156] {#pl.156.156.2}
 Hermannus hic loquitur sub nomine canonicorum Laudunensium, ut ipse indicavit in epistola nuncupatoria. Latius haec lib. III Vitae Guiberti attexuntur. Vide Guibertum loco citato. Henricus I rex Anglor. Guillelmi I filius. Videsis (Patrologiae nostrae t. CL, col. 625) animadversiones nostras ad lib. B. Lanfranci De celanda confessione. Nota diversis in locis semper presbytero dicuntur peccata confessa. Algarus vocatur in Gallia Christiana. Ita etiam Guibert. Vitae lib. III, cap. 11. Quia a S. Medardi tempore episcopus Noviodunensis Tornacensem regebat Ecclesiam. Hoc refert miraculum Guibertus lib. De laude B. Mariae, cap. 10. Mulierem hanc vocat Theodebertam. Violatur minime fides dum criminis socius revelatur.

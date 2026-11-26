@@ -1,17 +1,17 @@
 ---
-id: pl.183.1515
-sigla: pl.183.nomenclator
+id: pl.183.1515.la
+work: pl.183.1515
 title: "Nomenclator"
-work: "Nomenclator"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 183"
+authority-type: father
+edition: "PL 183"
 columns: "183"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1515.xml)"
 status: current
-anchors: "sigla.reference — {#pl.183.colN}"
+anchors: "migne-column — {#pl.183.colN}"
 ---
 
 # Nomenclator
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.183.colN}"
 **Author**: Uncertain author  
 **Series**: PL 183  
 **Columns**: 183  
-
 [183] {#pl.183.183}
 Nomenclator
 NOMENCLATOR VOCUM EXOTICARUM IN S. BERNARDO.

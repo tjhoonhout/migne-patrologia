@@ -1,17 +1,17 @@
 ---
-id: pl.014.629
-sigla: pl.14.admonition-on-paulinus-of-milans-on-paradise
+id: pl.014.629.la
+work: pl.014.629
 title: "Admonition on Paulinus of Milan's On Paradise"
-work: "Admonition on Paulinus of Milan's On Paradise"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 14"
+authority-type: father
+edition: "PL 14"
 columns: "14"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/629.xml)"
 status: current
-anchors: "sigla.reference — {#pl.14.colN}"
+anchors: "migne-column — {#pl.14.colN}"
 ---
 
 # Admonition on Paulinus of Milan's On Paradise
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.14.colN}"
 **Author**: Uncertain author  
 **Series**: PL 14  
 **Columns**: 14  
-
 [14] {#pl.14.14}
 Admonitio
 IN LIBRUM DE PARADISO ADMONITIO.

@@ -1,17 +1,17 @@
 ---
-id: pl.212.113
-sigla: pl.212.verses
+id: pl.212.113.la
+work: pl.212.113
 title: "Verses"
-work: "Verses"
 creator: "Giles of Paris"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 212"
+authority-type: father
+edition: "PL 212"
 columns: "212"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/113.xml)"
 status: current
-anchors: "sigla.reference — {#pl.212.colN}"
+anchors: "migne-column — {#pl.212.colN}"
 ---
 
 # Verses
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.212.colN}"
 **Author**: Giles of Paris  
 **Series**: PL 212  
 **Columns**: 212  
-
 [212] {#pl.212.212}
 Versus
 AEGIDII PARISIENSIS VERSUS De numero librorum utriusque Testamenti et modo legendi.(LEYSER, Historia poetarum medii aevi, p. 741).

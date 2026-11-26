@@ -1,17 +1,17 @@
 ---
-id: pl.185.5529
-sigla: pl.185.on-miracles
+id: pl.185.5529.la
+work: pl.185.5529
 title: "On Miracles"
-work: "On Miracles"
 creator: "Herbertus Turrium in Sardinia"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 185"
+authority-type: father
+edition: "PL 185"
 columns: "185"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5529.xml)"
 status: current
-anchors: "sigla.reference — {#pl.185.colN}"
+anchors: "migne-column — {#pl.185.colN}"
 ---
 
 # On Miracles
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.185.colN}"
 **Author**: Herbertus Turrium in Sardinia  
 **Series**: PL 185  
 **Columns**: 185  
-
 [185] {#pl.185.185}
 De miraculis
 HERBERTI TURRIUM SARDINIAE ARCHIEPISCOPI DE MIRACULIS LIBRI TRES.
@@ -1320,5 +1319,5 @@ CAPUT XXXIX. Episcopus ridicula effutire solitus, apparet post mortem ulcerosis 
 Sanctus Hugo abbas Cluniacensis, episcopum quemdam saepe reprehendendo commonuit, ut ridiculosa quae male consueverat verba proponere dimitteret, addens quod nisi in praesenti vitam corrigeret, post mortem tumentibus labiis et spumeo ore deformis appareret. Episcopus non correxit. Defunctus est. Cuidam sacerdoti apparuit, et, ut sanctus praedixerat, ulcerosis tumida labiis ora praeferebat. Petit auxilium Patris flebiliter, quem pie corripientem audire noluit. Sacerdos refert Patri quod viderat: miseretur abbas, et excessum ejus septem fratrum silentio sanare festinat. Septem fratres eligit, quibus septem diebus pro episcopo silere praecipit. Septimus transgreditur, silentium solvit. Redit episcopus ad sacerdotem, fractum silentium accusat, de transgressione conqueritur, de dilata oris sanitate pro inobedientia septimi causatur. Audiens hoc abbas, transgressorem invenit, et septenarium alio silentio instaurat. Quo completo, tertio praesul apparuit, gratias agens abbati, pontificali indutus chlamide, os sanatum ostendens.
 
 
-[185] {#pl.185.185}
+[185] {#pl.185.185.2}
 Aelredus, serm. 2 in c. XIII Isaiae. Petro postea Juliaci priore.

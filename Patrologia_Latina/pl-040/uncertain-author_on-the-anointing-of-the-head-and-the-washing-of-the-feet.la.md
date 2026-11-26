@@ -1,17 +1,17 @@
 ---
-id: pl.040.1039
-sigla: pl.40.on-the-anointing-of-the-head-and-the-washing-of-the-feet
+id: pl.040.1039.la
+work: pl.040.1039
 title: "On the Anointing of the Head and the Washing of the Feet"
-work: "On the Anointing of the Head and the Washing of the Feet"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 40"
+authority-type: father
+edition: "PL 40"
 columns: "40"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1039.xml)"
 status: current
-anchors: "sigla.reference — {#pl.40.colN}"
+anchors: "migne-column — {#pl.40.colN}"
 ---
 
 # On the Anointing of the Head and the Washing of the Feet
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.40.colN}"
 **Author**: Uncertain author  
 **Series**: PL 40  
 **Columns**: 40  
-
 [40] {#pl.40.40}
 De unctione capitis et de pedibus lavandis
 SERMO DE UNCTIONE CAPITIS, ET DE PEDIBUS LAVANDIS.
@@ -35,5 +34,5 @@ Impletis autem omnibus sacramentis, etiam mandatum vobis et exemplo et sermone t
 Commendate ergo firmiter memoriae vestrae quod audistis a nobis, et quod nobis, imo Domino promisistis 3 : nec ulla unquam tribulatio praesentis vitae recordationem vobis vestrae auferat sponsionis. Implete omnia quae audistis imperia: implete omnia vestra quae promisistis. Nolite similes effici populo Judaeorum, qui cum audissent praecepta Dei, recte quidem dixerunt, Omnia quae mandavit nobis Dominus, audiemus, et faciemus ea; sed quod bene promiserant, neglexerunt. Placuerunt enim Deo, quando se mandata ejus servaturos promiserant. Sic quidem legimus dixisse ad Moysen populum Israel: Accede, tu, et audi omnia quanta loquitur Dominus Deus noster ad te, et tu loqueris ad nos. Omnia quanta loquitur ad nos Dominus Deus noster, et audiemus, et faciemus. Et dixit ad Moysen Dominus, Audivi vocem sermonum populi hujus quanta locuti sunt. Quis dabit cor eorum sic esse in eis, ita ut metuant me, et observent praecepta mea omnibus diebus (Deut. V, 27-29) ? Placuerunt ergo, ut diximus, Deo, quando quidem polliciti sunt se mandata ejus esse facturos: sed displicuerunt, quando quidem posita sibi mandata, et quae promiserant servare, transgressi sunt. De ipsis enim propheta loquitur dicens, Dilexerunt eum in ore suo, et lingua sua mentiti sunt ei (Psal. LXVII, 36) . Hoc est enim ore Deum et non corde diligere, quod promittunt se Dei voluntatem esse facturos, mentiuntur lingua sua, et ad faciendam diaboli refugiunt voluntatem, omnipotentem Deum ad iracundiam provocantes, qui se irrideri non patitur. Qui cum et opera hominum quamlibet in occulto facta conspiciat, qui cum verba omnia quamlibet secreto insusurrantes audiat, qui cum omnes omnium cogitationes intelligat et agnoscat, severissime judicabit. Qui hic ideo non semper contemptores suos punit, quia in futuro decrevit esse judicium, ubi aeterna condemnatio et perpetua servatur peccantibus poena. Ibi erit fletus oculorum, et stridor dentium. Ubi, sicut ipse Dominus ait: Vermis eorum non morietur, et ignis eorum non exstinguetur (Isai. LXVI, 24) . Vos autem, fratres dilectissimi, credimus in nomine Domini, quod non transitorie audiatis verba nostra, imo divina: quia quod vobis dicimus, ex sanctis et divinis eloquiis mutuamur. Speramus in Domino, quod facietis omnia quae promisistis, Deo adjuvante vos in sanctis operibus, ipsius Domini nostri Jesu Christi gratia; cui est gloria et honor cum Patre et Spiritu sancto in saecula saeculorum. Amen.
 
 
-[40] {#pl.40.40}
+[40] {#pl.40.40.2}
 Ivo de Baptismo, cap. 195, quae per sacramentum in ipso Baptismate, etc. Hic ritus etiam duodecimo saeculo quibusdam in Ecclesiis servabatur, teste Hugone Vict. in Joan. 13, ubi quosdam ait velle « non remitti peccatum originale nisi in lavatione pedum post Baptismum, » et ejus rei auctorem dicere Ambrosium Mediolanensem episcopum. Cujus vide lib. de Initiandis, cap. 6. Promissam in Baptismo pedum lotionem legimus in Appendice tomi 5, serm. 168, n. 3, et 257, n. 2.

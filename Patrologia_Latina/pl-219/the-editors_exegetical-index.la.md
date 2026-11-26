@@ -1,17 +1,17 @@
 ---
-id: pl.219.4100
-sigla: pl.219.exegetical-index
+id: pl.219.4100.la
+work: pl.219.4100
 title: "Exegetical Index"
-work: "Exegetical Index"
 creator: "The Editors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 219"
+authority-type: father
+edition: "PL 219"
 columns: "219"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4100.xml)"
 status: current
-anchors: "sigla.reference — {#pl.219.colN}"
+anchors: "migne-column — {#pl.219.colN}"
 ---
 
 # Exegetical Index
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.219.colN}"
 **Author**: The Editors  
 **Series**: PL 219  
 **Columns**: 219  
-
 [219] {#pl.219.219}
 Index exegeticus
 XLV. INDEX EXEGETICUS OMNIUM SCRIPTURAE SACRAE VERSICULORUM, A PRIMO GENESIS AD ULTIMUM APOCALYPSIS, JUXTA LIBRORUM ORDINEM CANONICUM DISPOSITUS, COMMENTARIA VARIA ET ELUCIDATIONES PATRUM IN QUOCUNQUE VERSICULO CHRONOLOGICE EXHIBENS.

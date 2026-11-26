@@ -1,17 +1,17 @@
 ---
-id: pl.194.6925
-sigla: pl.194.notice-on-isaac-of-stella
+id: pl.194.6925.la
+work: pl.194.6925
 title: "Notice on Isaac of Stella"
-work: "Notice on Isaac of Stella"
 creator: "The Maurist Editors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 194"
+authority-type: father
+edition: "PL 194"
 columns: "194"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6925.xml)"
 status: current
-anchors: "sigla.reference — {#pl.194.colN}"
+anchors: "migne-column — {#pl.194.colN}"
 ---
 
 # Notice on Isaac of Stella
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.194.colN}"
 **Author**: The Maurist Editors  
 **Series**: PL 194  
 **Columns**: 194  
-
 [194] {#pl.194.194}
 Notitia
 NOTITIA( Histoire littéraire de la France, par des religieux bénédictins, XII, 678)
@@ -65,5 +64,5 @@ Pierre de Roye, en latin, de Roia, fut élevé dans le clergé de Noyon, y obtin
 Soit qu' on regarde cette lettre du côté des sentiments, soit qu' on l' envisage par rapport au style et à l' érudition, on peut dire qu' elle est une des plus belles du temps. Saint Bernard, lui même, ne l' aurait pas désavouée. Dom Tissier l' a communiquée le premier au public dans sa Bibliothèque de Citeaux (t. III, p. 271-276) , sur un manuscrit de l' abbaye d' Aumon. Elle a reparu dans la nouvelle édition de saint Bernard, et se trouve la quarante-quatrième parmi ses lettres.
 
 
-[194] {#pl.194.194}
+[194] {#pl.194.194.2}
 Gall. Chr. nov. t. II, col. 1352. Bibl. Cist. t. VI, p. 20, col. 2. Script. t. II, p. 1485. Patrologiae t. CLXXX. Crit. Sacr. l. IV, c. 12, p. 422.

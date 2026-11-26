@@ -1,17 +1,17 @@
 ---
-id: pl.163.8125
-sigla: pl.163.notice-on-arnaldus-of-saint-pierre-le-vif
+id: pl.163.8125.la
+work: pl.163.8125
 title: "Notice on Arnaldus of Saint-Pierre-le-Vif"
-work: "Notice on Arnaldus of Saint-Pierre-le-Vif"
 creator: "Denis de Sainte-Marthe"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 163"
+authority-type: father
+edition: "PL 163"
 columns: "163"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/8125.xml)"
 status: current
-anchors: "sigla.reference — {#pl.163.colN}"
+anchors: "migne-column — {#pl.163.colN}"
 ---
 
 # Notice on Arnaldus of Saint-Pierre-le-Vif
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.163.colN}"
 **Author**: Denis de Sainte-Marthe  
 **Series**: PL 163  
 **Columns**: 163  
-
 [163] {#pl.163.163}
 Notitia
 NOTITIA( Gall. Christ. nov., tom. XII, pag. 138)

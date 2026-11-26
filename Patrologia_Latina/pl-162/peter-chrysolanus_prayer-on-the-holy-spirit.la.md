@@ -1,17 +1,17 @@
 ---
-id: pl.162.7507
-sigla: pl.162.prayer-on-the-holy-spirit
+id: pl.162.7507.la
+work: pl.162.7507
 title: "Prayer on the Holy Spirit"
-work: "Prayer on the Holy Spirit"
 creator: "Peter Chrysolanus"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 162"
+authority-type: father
+edition: "PL 162"
 columns: "162"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7507.xml)"
 status: current
-anchors: "sigla.reference — {#pl.162.colN}"
+anchors: "migne-column — {#pl.162.colN}"
 ---
 
 # Prayer on the Holy Spirit
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.162.colN}"
 **Author**: Peter Chrysolanus  
 **Series**: PL 162  
 **Columns**: 162  
-
 [162] {#pl.162.162}
 Oratio de Spiritu Sancto
 PETRI CHRYSOLANI MEDIOLANENSIS ARCHIEPISCOPI ORATIO DE SPIRITU SANCTO AD IMPERATOREM ALEXIUM COMNENUM(Edidit Graece ex mss. et Latine ex interpretatione Federici Metii, Thermularum episcopi, Leo ALLATIUS Graeciae orthodoxae tom. I, pag. 379.)
@@ -98,5 +97,5 @@ Petri episcopi Mediolanensis ad imperatorem dominum Alexium Comnenum, oratio pro
 8. Hoc autem intelligendum, aliquando solum nomen Patris ponitur, et solus Pater intelligitur, ut in Evangelio: Vox Patris audita est: Hic est Filius meus dilectus (Matth. III) . Ecce hoc in loco potest Graecus dicere vocem Patris intelligendam, non vocem Filii; vox enim ex Patre audita est, non autem ex Filio. Nihilominus ex ipso hoc dicere non potest, quoniam solum nomen Patris illud loquitur, sed potius ab hoc ipso quod haec vox ea est quae ad solum Patrem refertur: Hic est Filius meus. Diligenter itaque est animadvertendum, in unaquaque propositione et significatione, in qua solum Patris nomen ponitur, qualenam sit illud quod proponitur. Si enim tale est, ut ad solum Patrem referatur, et Graecus, et Latinus, et Christianus omnis debet de solo Patre illud intelligere. Si vero tale exstiterit quod proponitur, ut ad Patrem et ad Filium simul referatur, non debet eo in loco Christianus homo, Patrem a Filio, et Filium a Patre segregare, sed simul intelligere et Patrem et Filium. In hac vero propositione et significatione qua dicitur Spiritum sanctum a Patre procedere, tum Graeco, tum etiam Latino est considerandum utrum processio Spiritus sancti soli Patri, vel simul Patri et Filio tribuatur. Ex ipsa igitur simplici significatione nullus aperte potest intelligere an a Patre solo, vel a Patre et Filio Spiritus sancti processionem intelligere debeat. Si igitur Graecus voluerit ut nos eo in loco a solo Patre intelligamus, necesse est ut auctoritatem aliquam in medium afferat, vel rationem aliquam ostendat congruentem, per quam hoc credere debeamus Si vero auctoritatem nullam, vel te stimonium de hoc poterit demonstrare: aperte patet quod non debet in illo loco a solo Patre procedere Spiritum sanctum intelligere. Non igitur rationi congrua est illa causa quam superius diximus pro Graeco, nisi alia fortasse congruenter afferatur.
 
 
-[162] {#pl.162.162}
+[162] {#pl.162.162.2}
 The Latin and Greek versions of the following text are printed in parallel in Migne.

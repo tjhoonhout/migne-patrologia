@@ -1,32 +1,31 @@
 ---
-id: pl.090.2185
-sigla: pl.90.prognostics-of-the-times
+id: pl.090.2185.la
+work: pl.090.2185
 title: "Prognostics of the times"
-work: "Prognostics of the times"
 creator: "Uncertain author (Bede?)"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 90"
-columns: "90–0951C"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 90"
+columns: "90–951C"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2185.xml)"
 status: current
-anchors: "sigla.reference — {#pl.90.colN}"
+anchors: "migne-column — {#pl.90.colN}"
 ---
 
 # Prognostics of the times
 
 **Author**: Uncertain author (Bede?)  
 **Series**: PL 90  
-**Columns**: 90–0951C  
-
+**Columns**: 90–951C  
 [90] {#pl.90.90}
 Pronostica temporum
 BEDAE PRESBYTERI PRONOSTICA TEMPORUM.
 Si prima feria fuerint Kalend. Januarii, hiems bona erit, ver ventuosum, aestas sicca, vindemia bona, boves crescent, mel abundabit, vetulae morientur, abundantia et pax erit.
 
 
-[0951B] {#pl.90.0951b}
+[951B] {#pl.90.951b}
 Si secunda feria, hiems mista erit, ver bonum, aestas sicca, et ventuosa tempestas, et vindemia non bona, et valetudo hominum, apes morientur, et prodigia quae dabit hominibus Deus.
 Si tertia feria, hiems umbrosa erit, ver tempestuosum, et ventuosum et pluviosum, aestas sicca, vindemia laborabit, et visa erit, et mulieris morientur, naves periclitabuntur, et reges peribunt.
 Si quarta feria, hiems dura et aspera erit, ver malum et ventuosum, aestas bona, vindemia bona et laboriosa, et frumentum bonum, juvenes morientur, et qui navigabunt satis laborabunt.
@@ -34,7 +33,7 @@ Si quinta feria, hiems bona, ver ventuosum, aestas sicca, vindemia bona; abundan
 Si sexta feria, hiems mutabilis, et ver bonum, aestas sicca et bona, dolor oculorum, vindemia bona, et copia magna erit, et oves peribunt.
 
 
-[0951C] {#pl.90.0951c}
+[951C] {#pl.90.951c}
 Si septima feria, hiems turbinosa, ver ventuosum, et fructus laboriosus erit: oves peribunt, homines vetuli morientur, et casae cremabuntur.
 
 ### DE PRAECOGNITIONE COPIAE AUT PAUPERTATIS FUTURAE.

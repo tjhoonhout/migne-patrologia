@@ -1,17 +1,17 @@
 ---
-id: pl.042.687
-sigla: pl.42.admonition-on-augustine-of-hippos-on-heresies
+id: pl.042.687.la
+work: pl.042.687
 title: "Admonition on Augustine of Hippo's On Heresies"
-work: "Admonition on Augustine of Hippo's On Heresies"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 42"
+authority-type: father
+edition: "PL 42"
 columns: "42"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/687.xml)"
 status: current
-anchors: "sigla.reference — {#pl.42.colN}"
+anchors: "migne-column — {#pl.42.colN}"
 ---
 
 # Admonition on Augustine of Hippo's On Heresies
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.42.colN}"
 **Author**: Uncertain author  
 **Series**: PL 42  
 **Columns**: 42  
-
 [42] {#pl.42.42}
 Admonitio
 ADMONITIO IN LIBRUM DE HAERESIBUS.

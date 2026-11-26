@@ -1,17 +1,17 @@
 ---
-id: pl.186.3721
-sigla: pl.186.encyclical-letter-on-the-death-of-suger
+id: pl.186.3721.la
+work: pl.186.3721
 title: "Encyclical Letter on the Death of Suger"
-work: "Encyclical Letter on the Death of Suger"
 creator: "Council of Saint-Denis; William"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 186"
+authority-type: father
+edition: "PL 186"
 columns: "186"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3721.xml)"
 status: current
-anchors: "sigla.reference — {#pl.186.colN}"
+anchors: "migne-column — {#pl.186.colN}"
 ---
 
 # Encyclical Letter on the Death of Suger
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.186.colN}"
 **Author**: Council of Saint-Denis; William  
 **Series**: PL 186  
 **Columns**: 186  
-
 [186] {#pl.186.186}
 Epistola encyclica de morte Sugerii
 SANDIONYSIANI CONVENTUS EPISTOLA ENCYCLICA DE MORTE SUGERII ABBATIS. ACCEDIT CARMEN IN EJUS OBITU AUCTORE GUILLELMO MONACHO EJUSDEM COENOBII.(Dom FÉLIBI N, Hist. de l' abbaye de Saint-Denys, Preuves, p. CCI.)

@@ -1,25 +1,24 @@
 ---
-id: pl.219.3989
-sigla: pl.219.index-on-the-allegories-of-the-old-testament
+id: pl.219.3989.la
+work: pl.219.3989
 title: "Index on the allegories of the Old Testament"
-work: "Index on the allegories of the Old Testament"
 creator: "The Editors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 219"
-columns: "219–0228"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 219"
+columns: "219–228"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3989.xml)"
 status: current
-anchors: "sigla.reference — {#pl.219.colN}"
+anchors: "migne-column — {#pl.219.colN}"
 ---
 
 # Index on the allegories of the Old Testament
 
 **Author**: The Editors  
 **Series**: PL 219  
-**Columns**: 219–0228  
-
+**Columns**: 219–228  
 [219] {#pl.219.219}
 Index de allegoribus Veteris Testamenti
 XLVI. INDEX DE ALLEGORIIS VETERIS TESTAMENTI ORDINE DIGESTUS ANALOGICO ET IN ANALOGIA ORDINEM SERVANS ALPHABETICUM VARIASQUE SS. PATRUM REFERENS EXPLANATIONES.
@@ -34,18 +33,18 @@ INDEX DE ALLEGORIIS VETERIS TESTAMENTI.
 ### PROEMIUM. De Allegoriae natura, divisione et utilitate.
 
 
-[0123] {#pl.219.0123}
+[123] {#pl.219.123}
 PROEMIUM. De Allegoriae natura, divisione et utilitate.
 ALLEGORIA est cum aliud dicitur et aliud significatur: Victorinus Afer, VIII, 1185 ; S. Hieronym. XXIV, 629 ; XXV, 161; XXVI, 389 ; Junilius Afer, LVIII, 19 ; Cassiodor. LXX, 223 , 698 , 1271 ; Raban. Maur. CXII, 330.--Allegoria dicitur cum aliquid aliud videtur sonore in verbis et aliud in intellectu significare: S. Augustin. XXXVII, 1347; Petr. Lombard. CXCI, 147 .--Allegoria est tropus ubi ex alio aliud intelligitur: S. Augustin. XLII, 1068 , 1069 ; Ven. Guibert. abb. CLVI, 25 .--Allegoria ea quae in veritate gesta sunt, alterius sacramenti forma praefigurat: Joannis Cassian. XLIX, 963.--Allegoria est cum per id quod ex littera significatum proponitur aliud aliquid sive in praeterito, sive in praesenti, sive in futuro factum significatur: Hugo de S. Victore, CLXXV, 11 .--Allegoria dicitur quasi alieniloquium, id, ibid. 11 .--Allegoriae plures sunt species in quibus est etiam quod dicitur aenigma: S. August. XLII, 1068 .--Quadruplex est allegoria: historiae, facti, sermonis et sacramenti: id. XXXIV, 166 .--Allegoria quatuor modis cognoscitur: 1o secundum translationem vel metaphoram: Iratus est Dominus. 2o Secundum imaginationem vel hypotyposim: Homo quidam descendebat ab Jerusalem in Jericho. 3o Secundum comparationem vel similitudinem: Simile est regnum coelorum. 4o Secundum proverbialem modum: Bibe aquam de vasis tuis: S. Justus Urgellensis, LXVII, 19 .--Nihil aliud est allegoria quam intelligentia spiritalis, spiritalis autem scientia tria complectitur genera: tropologiam, allegoriam, anagogen; tropologia quae est moralis explanatio ad emendationem vitae et institutionem pertinens actualem; allegoria quando ea quae in veritate gesta sunt alterius sacramenti formam praefigurasse dicuntur; anagoge vero quae de spiritualibus mysteriis ad sublimiora quaedam et sacratiora coelorum secreta conscendit: Raban. Maur. CXII, 331.--Allegoria dicitur quasi alieniloquium, quia aliud dicitur et aliud significatur, quae subdividitur in simplicem allegoriam et anagogen. Allegoria cum per visibile factum aliud invisibile factum significatur; anagoge, id est sursum dictio, cum per visibile invisibile factum declaratur: Hugo de S. Victore, CLXXV, 11 .
 
 
-[0124] {#pl.219.0124}
+[124] {#pl.219.124}
 Omnia quae nobis figurate insinuuntur plus movent et accendunt amorem quam si nuda sine ullis sacramentorum similitudinibus ponerentur et quidquid per allegoricam significationem intimatum est plus movet, plus delectat, plus honoratur quam si verbis propriis diceretur apertissime: S. Augustin., XXXIII, 214 .--In Scriptura quaedam si allegorica explanatione extenuata non fuerint et spiritalis ignis examinatione mollita, nullo modo ad salutarem interioris hominis cibum sine corruptionis clade pervenient: Joannes Cassianus XLIX, 725.--Quod in promptu positum non ita movebat, enudatione allegoriae alicujus eruitur: Eugypp. LXII, 858 .--Allegoria est machina per quam anima levatur ad Deum: S. Greg. Mag., LXXIX. 473 ; Richard. a S. Victore, CXCVI, 405 .--Allegoria per hoc quod non abhorret cognitum, intelligit quoddam incognitum: S. Greg. Mag. LXXIX, 473 .--Rebus nobis notis per quas allegoriae conficiuntur, sententiae divinae vestiuntur, et dum re cognoscimus exteriora verba pervenimus ad interiorem intelligentiam, id. ibid. --Allegoria maxime circa fidei nostrae sacramenta versatur, et qualia creduntur magis quam intelliguntur: Richard. a S. Victore, CXCVI.--Allegoria usus est ipse Christus in Evangelio: S. August. XLII, 70 .
 
 ### ARTICULUS I. Allegoriae quae ad Deum spectant.
 
 
-[0125] {#pl.219.0125}
+[125] {#pl.219.125}
 ARTICULUS I. Allegoriae quae ad Deum spectant.
 ABSCONDERE Deus faciem legitur, cum quibusdam orum ex gentibus cognitionem suam abscondit, sicut in opulo Judaeorum nunc impletum esse videmus: S. Euher. L, 734.
 ABYSSUS, aeternum Dei judicium: Raban. Maur. CXII, 52.--Incomprehensibilitas judiciorum Dei: Garner. e S. Victore, CXCIII, 284 .--Abyssi nomine in Scrituris designantur ineffabilia judicia Dei; Alcuin., C, 23 .
@@ -66,7 +65,7 @@ AURES habere dicitur Deus propterea quod omnia audit et nihil eum in silentio la
 AURUM, divinitas. Raban. Maur. CXII, 870 .--Aurum, claritas divinitatis, Garner. de S. Victore, CXCIII, 303 .--Aurum et argentum significant dona Spiritus sancti. Rupert. abb. CLXVII, 1524.
 
 
-[0126] {#pl.219.0126}
+[126] {#pl.219.126}
 AUSTER, Spiritus sanctus. S. Eucher, Lugdun. L, 739. Raban. Maur. CXII, 869 ; Rupert. abb. CLXVIII, 901 . Garner de S. Victore, CXCIII, 56 ; Alanus, CCX, 82 .--Auster significat gratiam Spiritus sancti. Raban. Maur. CXI, 262 .--Auster sanctum Spiritum significat. Wolbero abb. CXCV, 1175 .--Per austrum qui nimirum calidus ventus est non immerito Spiritus sanctus designatur, quo quisque dum tangitur ab iniquitatis suae tepore liberatur. S. Greg. Mag. LXXVI, 436, 623, 799 , 938 ; LXXIX, 516 .
 BACULUS est misericordia Dei. Raban. Maur. CXII, 873 .--Baculus divini judicii signum. Rupert. abb. CLXX, 339 .
 BASES, consilia divina. Raban. Maur. CXII, 874 .--Bases aureae significant consilium Dei et in judicando inflexibilitatem. Rupert. abb. CLXVIII, 927.
@@ -92,7 +91,7 @@ EPHI mensura trium mensurarum sanctissimae Trinitatis et Incarnationis est typus
 FACIES Dei est cognitio divinitatis ejus ad omnes: S. Eucher. Lugdun., L. 731.--Facies, Deus Pater; praescientia Dei; notitia Dei; benevolentia Dei; scientia Dei; protectio Dei; animadversio Dei: Raban. Maur., CXII, 920 .
 
 
-[0127] {#pl.219.0127}
+[127] {#pl.219.127}
 FALX, divinum judicium: Raban. Maur., CXII, 921 .
 FARETRA, occultum Dei judicium: Raban. Maur., CXII, 919 .
 FIGULI nomen Creatori non inepte affigitur. Vener. Godefrid. abb., CLXXIV, 289 .
@@ -129,7 +128,7 @@ MANE, illuminatio Spiritus sancti: Raban. Maur., CXII, 992 .
 MANUS Dei ejus potestas intelligitur; item flagellum: S. Eucher. Lugdun., L, 732.--Manus Domini, minae vel vindictae ejus: id., ibid. 738.--Manus Domini significat Dei virtutem: Alcuin., C, 607.--Manus consolatio divina; vis supernae virtutis; potestas Dei; dispositiones Dei: Raban. Maur., CXII, 993 .
 
 
-[0128] {#pl.219.0128}
+[128] {#pl.219.128}
 MARE, divinum eloquium: Garner. de S. Victore, CXCIII, 287 .
 MEL, ipsa divinitas: Raban. Maur., CXII, 997 ; Alan., CCX, 81 .
 MODULATIO interioris hominis per septiformem sancti Spiritus gratiam quasi per septem discrimina vocis constituitur: Wolbero abb., CXCV, 1103 .
@@ -161,7 +160,7 @@ PROPITIATORIUM dicitur divina majestas: Alanus, CCX, 240 .
 RECEDERE dicitur Deus et ad alios transire, quod non localiter aut visibiliter, sed invisibiliter occultoque judicio ac justo, facere aliquid consuevit: S. Eucher. Lugdun., L, 735.
 
 
-[0129] {#pl.219.0129}
+[129] {#pl.219.129}
 REFRIGERIUM, protectio Dei: Raban. Maur., CXII, 1007 .
 RIVULI, dona Spiritus sancti: Raban. Maur., CXII, 1040 .
 ROMPHAEA, vindicta, vel sermo Domini: S. Eucher. Lugdun., L, 738.
@@ -197,7 +196,7 @@ UNGUENTUM est Spiritus sanctus: Rupert. abb., CLXX, 23 .--Unguentum, dona Spirit
 UTERUS, substantia Patris: Raban. Maur., CXII, 1086 .--Gratia Dei. id., ibid., 1086 .--Uterus Dei incomprehensibilia judicia quae rimari nequeunt: S. Eucher. Lugdun., L, 733.--Secretum ex quo Filium protulit: id., ibid., 738.--Secretus gratiae Dei sinus; Dei consilium: Garner. de S. Victore, CXCIII, 225 .
 
 
-[0130] {#pl.219.0130}
+[130] {#pl.219.130}
 VAS, intelligentia divinitatis, approbatio Dei: Raban. Maur., CXII, 1073 .
 VENTER Dei secreta origo substantiae ejus accipitur: S. Eucher. Lugdun., L, 733.
 VENTILABRUM, examen justitiae Dei: S. Eucher. Lugdun., L, 742.
@@ -226,7 +225,7 @@ ARGENTUM. Humanitas Christi significata est per argentum: Rupert. abb., CLXVII, 
 ARIES immolatus ab Abrahamo figura fuit Christi: S. Ambros., XIV, 448 : S. Aug., XLI, 511 .--Aries rubricatus figura fuit Christi et martyrum: S. Aug., XXXIV, 635 .--Aries haerens cornibus figura Christi crucifixi: S. Aug. XXXVI, 244 .--Aries, haerens vepribus est Christus inter blasphemas Judaeorum: Rupert. abb., CLXIII, 859 .
 
 
-[0131] {#pl.219.0131}
+[131] {#pl.219.131}
 ASCENDERE dicitur Deus, cum Filius carnem ex nobis assumptam in coelum duxit: S. Eucher., L, 734.
 ASCENSUS. Christi elevatio dicitur ascensus, ipse est ascensor: Raban. Maur., CXII 867 --Ascensus palmae fuit ascensus Christi in crucem: Wolbero, abb., CXLV, 1235.
 ASPERSIO sanguinis secundum legem per fidem populum purificans, sacramentum futurae ex Domini sanguine aspersionis: S. Hilar., IX, 338 .
@@ -253,11 +252,11 @@ CEREUS imago Christi: S. August., XLVI, 819 .
 CHRISTUS dicitur secundus Adam: S. Milar., IX, 669 ; S. August., XLV, 1512 ; S. Maxim. Taurin., LVII, 239 , 249 , 570 ; S. Paulin. Nolan., LXI, 679.--Adeps: Raban. Maur., CXII, 854 .--Aes: Garner. de S. Victore, CXCIII, 315 .--Agnus: S. Cyprian., IV, 561 , 653 ; Lactant., VI, 530 ; S. Zeno, XI, 511 , 517 ; S. Ambros., XIV, 437 , 648 , 1107 ; S. Hieronym., XXV, 462; S. August., XXXIV, 547 ; XXXV, 1839 ; XXXVI, 763 ; XXXVIII, 45 , 133 , 1209 ; XLVI, 828 ; S. Eucher., L, 745 ; S. Paulin. Nolan., LXI, 336 , 339 ; Eugypp. abb., LXII, 675 , 757; S. Gregor. Mag., LXXVI, 560; LXXIX, 209 ; S. Paulin. Aquileiens., XCIX, 432 ; Raban. Maur., CXI, 802; CXII, 855 ; Rupert. abb., CLXVIII, 517, 567, 615, 1336; CLXVIII, 566; S. Bernard, CLXXXIII, 402 : Philipp. de Harveng, CCIII, 1045 --Agnus et Leo: S. August., XLVI, 828 .--Agricola: Rupert. abb., CLXVIII, 800.--Alpha et Omega: S. Paulin. Nolan., LXI, 673 : S. Gregor. Mag., LXXVI, 1179 LXXIX, 626 .--Altare Ecclesiae: Rupert. abb., CLXIX, 1017 .--Amicus: Raban. Maur., CXII, 857 ; Rupert. abb., CLXVIII, 622; CLXIX, 11 .--Amygdalus: Ven. Hildebert. Cenom., CLXXI, 559.--Angelus: S. August., XLII, 772 ; S. Eucher., L, 739 ; Raban. Maur., CXII, 851 ; Rupert. abb., CLXVII, 1505 ; Ven. Godefrid. abb., CLXXIV, 854 ; Garner. de S. Vict., CXCIII, 27 .--Angelus Dei et Deus: S. Hilar., X, 113 , 116 , 119 .--Angelus et Dominus angelorum; S. August., XXXV, 1596 .--Angelus magni consilii: S Hilar., X, 116: S. August., XXXVI, 315 : XXXVIII, 64 , 691 ; S. Gregorius Mag., LXXVI, 285.--Angelus Testamenti: S. Bruno Astens., CLXIV, 300 .--Anima: Raban. Maur., CXII, 852 .--Annona praeliantium de horreis invecta Dominicis: S. August. XXXVII, 1863.--Antemurale: S. Bernard., CLXXXIII, 524 .--Apis: S. Bernard., CLXXXII, 41 .--Aqua: Raban. Maur., CXII, 860 .--Aquila: S. August., XXXIV, 884: S. Eucher., L, 749 : S. Gregor., Mag., LXXVI, 625; Raban. Maur., CX, 694 : CXII, 861: Rupert. abb., CLXVII, 1438: Garner. de S. Victore, CXCIII, 69 .--Arbor: S. Gregor. Mag., LXXVI, 97. Raban. Maur., CXII, 865 : S. Bernard., CLXXXIII, 379 : Garner. de S. Victore, CXCIII, 333 .--Arbor fructifera in cordibus nostris excolenda: S. Gregor. Mag., LXXIX, 495 .--Arbor in passione succisa, in resurrectione multiplicata: Cassiodor., LXX, 990 .--Arca: Raban. Maur., CXII, 864 : Garner. de S. Victore, CXCIII, 455 .--Arca sanctificationis: S. Hilar., IX, 737 ,--Arcus in passione intentus: Ven. Godefrid. abb., CLXXIV, 1150 .--Aries: S. August., XLII, 346 , 772 : Raban. Maur., CXII 863 : Rupert. abb., CLXVII, 1730 : CLXVIII. 859, 1571, 1577 : CLXX, 69: Ven. Godef. abb., CLXXIV, 1072 , 1073 .--Artifex: Raban. Maur., CXII, 865 .--Ascendens de civitate sua statutis diebus: S. Gregor. Mag. LXXIX, 27 .--Ascensus purpureus: Rupert. abb., CLXVIII, 882.--Avis: S. Gregor. Mag., LXXVI, 1218 ; Raban. Maur., CXII, 871 ; Garner. de S. Victore, CXCIII, 65 .--Botrus: S. August., XLII, 271 ; S. Eucher., L, 739 . Raban. Maur., CXII, 876 : Alan. de Insul., CCX, 62 . Botrus uvae pressus in torculari: S. August., XXXVI, 109 .--Brachium Dei: S. Bruno Herbipol., CXLII, 355 . Garner. de S. Victore, CXCIII, 192 .--Cadaver. Raban. Maur., CXII, 878 .--Calamus: id., ibid., 879 .--Calceamentum: Raban. Maur., CXII, 880 .--Caligo: id. ibid., 879 .--Camelus: S. Augustin., XXXV, 1360 : S. Eucher, L, 752: Eugyppius abb., LXII, 844 : S. Gregor. Mag. LXXV, 536 : LXXVI, 770: Raban. Maur., CXII, 882 : Garner. de S. Victore., CXCIII, 92 .--Candelabrum: Raban. Maur., CXII, 882 : Rupert. abb., CLXVII, 856 : CLXVIII, 473 : Adam. Scot., CXCVIII, 697 .--Candidus ex innocentia, rubicundus ex passione: S. Gregor. Mag., LXXIX, 522 .--Candidus sanctitate, rubicundus passione: Rupert. abb., CLXVIII, 921.--Candidus ut Deus, rubicundus uti homo: Adam. Scot., CXCVIII, 699 .--Caprea: Raban. Maur., CXII, 885 .--Caput Ecclesiae: S. Gregor. Mag., LXXV, 612 : Hugo de S. Victore, CLXXV, 570 .--Catulus: Raban. Maur., CXII, 889 .--Catulus leonis: S. Gregor. Mag., LXXIX, 609 .--Caverna maceriae: Wolbero abb., CXCV, 1110 .--Cedrus: Raban. Maur., CXI, 517 : CXII, 891 .--Cervus: S. Eucher., L, 751: Petr. Lombard., CXCI. 201 .--Cibus: Raban. Maur., CXII, 893 .--Cibus salutis: S. Gregor. Mag., LXXIX, 486 .--Beatarum animarum et angelorum cibus: id., ibid., 464 .--Cibus mentis reficiens nec deficiens: S. August., XXXVIII, 183 , 1006 , 1016 .--Cibus qui esurientes saturat et integer manet: id., ibid., 183 .--Cithara: S. Bruno Herbipol., CXLII, 223 .--Civitas: S. Paulin. Nolan., LXI, 309 .--Clavis: Raban. Maur., CXII, 881 .--Coelum: S. Gregor. Mag., LXXIX, 621 : Raban. Maur., CXII, 891 : Adam. Scot., CXCVIII, 278 .--Clypeus fortium: Rupert. abb., CLXVIII, 1120 .--Collis: S. Gregor. Mag., LXXIX, 290 .--Coluber: Raban. Maur., CXII, 900 .--Columba: Raban. Maur., CXII, 898 .--Columna: S. Augustin., XLII, 269 : Eugypp., abb., LXII, 678.--Consiliarius: Raban. Maur., CXII, 901 .--Cornu nostrum: S. Bruno Herbipol., CXLII, 182 .--Cornu olei: Vener. Godef. abb., CLXXIV, 649 .--Corpus: Raban. Maur., CXII, 902 .--Cultor vineae: Alanus de Insulis, CCX, 211 .--Custos: S. Gregor. Mag., LXXVI, 1151: Raban. Maur., CXII, 905 .--Cypressus: Raban. Maur., CXII, 896 : S. Anselmus Cantuariens., CLVIII, 589 .--David: S. Augustin., XXXVI, 646 : XXXVII, 1869, 1870: XL, 168 .--David verus: S. Hilar., IX, 728 --David filius et Dominus David: S. Augustin., XXXVII, 1870--Denarius: Raban. Maur., CXII, 907 .--Dextra: S. Bruno Carthus., CLII, 1152 .--Dextra et brachium Dei: S. Bruno Herbipol., CXLII, 355 .--Diadema: Raban. Maur., CXII, 909 .--Dies: Rupert. abb, CLXVII, 624 : Petr. Lombard., CXCI, 527 , 1190 : Alan. de Insul., CCX, 79 .--Dies de die: S. Aug., XXXVIII, 1005 , 1099 .--Dies noster: S. Aug., XXXVIII, 932 : Cassiodor., LXX, 559 : Raban. Maur., CXII, 909 : S. Bruno Herbipol., CXLII, 433 : Rupert. abb., CLXVII, 621 .--Dies quam fecit Dominus: S. Gregor. Mag., LXXVII, 861 .--Dilectus ex dilecto: S. Gregor. Mag., LXXIX, 522 .--Diluculum: Raban. Maur., CXII, 910 : S. Bruno Herbipol., CXLII, 433 : S. Bruno Carthus., CLII, 750 .--Domus: Rupert abb., CLXVIII, 473 .--Electrum: Raban. Maur., CXII, 915 : Garner., CXCIII, 312 . Species electri: Rupert. abb., CLXVII, 1437 .--Electus ex millibus: S. Gregor. Mag., LXXIX, 522 . Electus ut cedri, id, ibid. --Emmanuel: Tertull., II, 337 : S. Aug., XXXIV, 385 : S. Petr. Damian., CXLIV, 859 .--Eques: S. Gregor. Mag., LXXVI, 595.--Facies: S. Bruno Carthus., CLII, 680.--Favus: Raban. Maur., CXII, 922 : Vener. Godefrid. abb., CLXXIV, 813 .--Ficus: Thomas Cisterciens., CCVI, 205.--Finis: Raban. Maur., CXII, 932 : Finis legis: S. Paulin. Nol. LXI, 207 : S. Gregor. Mag., LXXVI, 981 : S. Petr. Lombard., CXCI, 1472 . Finis legis et prophetarum: S. Bruno Carthus., CLII, 809 , 1062 . Finis prophetarum: S. Paulin. Nolan., LXI, 412 . Finis omnis consummationis: S. Bruno Herbipol., CXLII, 415 .--Firmamentum: Garn. de S. Victore, CXCIII, 36 .--Flos: S. Eucher., L, 744 ; Cassiodor., LXX, 1062 : S. Gregor. Mag., LXXIX, 494 : Raban. Maur., CXII, 929 : Garner. de S. Vict., CXCIII, 347 : Richard. de S. Victore, CXCVI, 1031. Flos campi: S. Bernard., CLXXXIII, 1008 : Alanus de Insul, CCX, 64 . Flos horti, campi et thalami: S. Bernard., CLXXXIII, 1008 : CLXXXIV, 430 . Flos Mariae: S. Ambros., XV, 1561 . Flos ex virga: Tertull., II, 788 . Flos virgae florentis: Alanus de Insul., CCX, 246 .--Fluvius: S. Petr. Damianus, CXLIV, 362.--Folium: Raban. Maur., CXII, 929 .--Fons: S. Eucher., L, 747; S. Paulin. Nolan., LXI, 321 ; S. Gregor. Mag., LXXVI, 627; Raban. Maur., CXII, 929 ; Garner. de S. Victore, CXCIII, 299 .--Fons omnis sanctitatis: S. Bernard., CLXXXIII, 130 ; fons patens domus David: S. Gregor. Mag., LXXIX, 640 ; fons patens in ablutionem peccatorum: S. Gregor. Mag., LXXVII, 878 .--Forceps: Raban. Maur., CXII, 931 .--Framea: Raban. Maur., CXII, 922 .--Fructus: Tertull., II, 788 ; Raban. Maur., CXII, 938 ; fructus benedictus: S. Bernard., CLXXXIII, 74 ; fructus terrae sublimis: S. Gregor. Mag., LXXVI, 938 .--Frumentum: Raban. Maur., CXII, 938 ; S. Bruno Carthus., CLII, 942 ; Rupert. abb., CLXX, 48 ; Walbero, abb., CXCV, 1236 .--Fulgur: S. Eucher., L, 739 ; S. Petr. Damian., CXLV, 980 .--Fundamentum: Raban. Maur, CXII, 935 ; S. Anselm. Cantuar., CLVIII, 637, 638 ; Garner. de S. Vict., CXCIII, 400 ; fundamentum coelestis Jerusalem: S. Paulin. Nolan., LXI, 309 ; fundamentum Ecclesiae: S. Bruno Herbipol., CXLII, 322 ; fundamentum eorum qui etiam ad legem et prophetas pertinent: S. August., XXXVII, 1560.--Fundamentum fundamentorum: S. Gregor. Mag., LXXVI, 456; fundamentum omnium lapidum aedificii., id., ibid., 939 .--Galaad: Raban. Maur., CXII, 939 .--Gallus: S. Eucher., L, 750; Rupert., CLXVII, 1730 .--Gigas: Cassiodor., LXX, 139 ; Raban. Maur., CXII, 946 .--Gigas gigantum: S. August., XXXVII, 1116.--Habitaculum: Raban. Maur., CXII, 948 .--Hasta: Raban. Maur., CXII, 948 .--Hebraeus, id est, transitor: Rupert. abb., CLXVIII, 410 .--Hedera: Thomas Cisterciens, CCVI, 205.--Herba: Raban. Maur., CXII, 950 .--Hinnulus: S. Eucher., L, 752; Cassiodor., LXX, 1067 ; S. Gregor. Magnus, LXXVI, 1243 ; LXXIX, 497 ; Gillebert., CLXXXIV, 69 ; Wolbero abb., CXCV, 1108 .--Hircus: S. Augustin., XXXVIII, 133 ; XLII, 346 ; Eugypp., LXII, 687 ; Raban. Maur., CXII, 954 .--Haedus: Raban. Maur., CXII, 953 ; Rupert. abb, CLXVII, 517 , 615 , 1801 .--Hortus Mariae: Alan. de Insul., CCX, 83 .--Hostia: S. Paulin. Nolan., LXI, 194 ; Rupert. abb., CLXIX, 192 .--Ignis consumens: S. Paulin. Nolan., LXI, 309 .--Imber: Raban. Maur., CXII, 970 .--Indumentum sanctorum: Hugo de S. Vict., CLXXV, 561 .--Janua: S. August., XXXVII, 1102, 1103; S. Gregor. Mag., LXXVI, 941 ; Raban. Maur., CXII, 965 .--Jurisperitus coelestis: S August. XXXVIII, 1849.--Lampas: S. Gregor. Mag., LXXV, 951 .--Garner. de S. Victore, CXCIII, 457 ; lampas contempta: Rupert abb., CLXVIII, 1614 .--Lapis: S. August., XXXIV, 315 ; XXXV, 1839 ; S. Eucher., L, 743; Eugypp. abb., LXII, 675 ; Raban. Maur., CXI, 462 ; CXII, 981 ; Rupert. abb., CLXVII, 490 , 1505 ; CLXX, 75 ; Petr. Lombard., CXCI, 726 ; Philipp. de Harveng, CCIII, 1201 ; lapis super quem septem oculi, id est, septem Spiritus dona fuerunt: Rupert. abb., CLXVIII, 726 .--Lapis adjutorii: Raban. Maur., CVIII, 34 ; lapis adjutorii reprobos confringens et conterens: S. Gregor. Mag., LXXIX, 212 .--Lapis angularis: S. August., XXXV, 1839 , 2080; XXXVI, 534 ; XXXVIII, 41 , 42 , 341 ; S. Maxim.; Taurin., LVII, 820 ; Cassiod., LXX, 831 ; S. Gregor. Mag., LXXVI, 458; LXXIX, 89 , 212 , 617 ; S. Bruno Herbipol., CXLII, 426 ; S. Petr. Damian., CXLV, 49 ; Rupert. abb., CLXX, 75 ; lapis summus angularis post reprobationem assumptus: Tertull., II, 330.--Lapis grandis: S. Gregor. Mag., LXXIX, 384 ; lapis magnus, id., ibid., 196 ; lapis magnus quem accepit Jesus sub terebintho: S. Augustin., XXXIV, 791 ; lapis offensionis omnibus malis S. August. XXXV, 2000 ; lapis offensionis et petra scandali: Tertull., II, 330; lapis parvus de monte abscissus sine manibus: S. Aug, XXXV, 1465 ; S. Gregor. Mag., LXXVII, 772 ; lapis ab aedificantibus reprobatus: S. Gregor. Mag, LXXVII, 861 ; lapis unctus a Jacob: S. August., XXXV, 1449 ; XXXVI, 506 ; XLI, 517 ; XLII, 853 ; lapis unctus et reprobatus: S. August., XXXIV, 376 ; lapis vivus: Raban. Maur., CX, 168 .--Lectulus: Gillebert., CLXXXIV, 1121 .--Lectus sanctorum in quo universa festa saecularibus praeliis corda requiescunt: S. Ambros., XIV, 517 .--Leo: S. Aug., XXXV, 1728 , 1736 , 1839 ; XXXVII, 1153; XXXVIII, 1209 ; XLII, 266 ; XLVI, 828 ; S. Eucher., L, 751 ; S. Paulin. Nolan., LXI, 267 , 611; Eugypp., LXII, 675 , 846; Cassiod., LXX, 67 ; S. Gregor. Mag., LXXVI, 528, 560, 625; LXXVII, 400 ; Raban. Maur., CVIII, 754 ; CXII, 983 ; Rupert. abb., CLXVII, 1438, 1730 ; CLXVIII, 566, 1622 :--Garner. de S. Victore: CXCIII, 108 .--Levitas verus: S. Ambros. XIV, 343 .--Libanus: Raban. Maur., CXII, 985 .--Ven. Godefrid. abb., CLXXIV, 1009 .--Gillebert., CLXXXIV, 197 .--Richard de S. Vict. CXCVI, 516 .--Alan. de Insulis, CCX, 83 .--Liber: Raban. Maur., CXII, 987 .--S. Bruno Carthus CLII, 805 .--Liber scriptus intus et foris: Adam. Scot.; CXCVIII, 774 .--Lignum: Raban. Maur.: CXII, 985 .--Garner. de S. Victore, CXCIII, 329 .--Lignum plantatum juxta aquas: Rupert., CLXVII, 1672.--Lignum viride: S. Gregorius Mag., LXXVI, 131.--Lignum vitae: S. Hilar., IX, 255 , 257 ; S. Aug., XXXIV, 376 ; S. Petr. Damian., CXLV, 641 ; S. Bruno Astens., CLXIV, 162 ; Rupert. abb., CLXVII, 608 ; Richard. de S. Victore, CXCVI, 618 ; Alanus de Insulis, CCX, 65 .--Lilium: S. Eucher., L, 744 ; Raban. Maur., CXI, 528 ; S. Petr Damian., CXLIV, 754 ; Rupert. abb., CLXVIII, 838; Gillebert., CLXXXIV, 141 ; S. Bernard., ibid., 430 ; Wolbero abb., CXCV, 1094 .--Locus: Raban. Maur., CXII, 987 .--Lucerna: S. August., XXXVII, 1567; Raban. Maur., CXII, 989 ; Petr. Lombard., CXCI, 1096 ; Garner. de S. Victore, CXCIII, 362 .--Lucifer: Raban. Maur., CXII, 989 ; Garner. de S. Victore, CXCIII, 43 .--Lumen: Petr. Lombard., CXCI, 1096 .--Lux: S. Eucher. L, 741 ; S. Gregor. Mag., LXXV, 524 , 671 ; LXXVI, 520; Raban. Maur., CXII, 989 ; Rupert. abb., CLXVIII, 976 ; Petr. Lombard., CXCI, 1190 ; Garner. de S. Victore, CXCIII, 361 ; Alan. de Insulis, CCX, 234 .--Maceria: Rupert. abb., CLXVIII, 868.--Malum granatum: S. Gregor. Mag., LXXIX, 361 .--Malus inter ligna: id., ibid., 486 .--Manna: S. Aug., XLII, 269 ; S. Prosper Aquitan., LI, 765 ; Rupert. abb., CLXVII, 1016 .--Manus: Raban. Maur., CXII, 993 ; Garner. de S. Victore, CXCIII, 194 .--Manus Patris: S. Bruno Carthus., CLII, 1223 .--Manus scribens: Rupert, CLXVII, 1505 .--Masculus de grege: id., CLXVIII, 822 .--Medicus: S August., XXXVIII, 725 ; S. Eucher., L, 756 ; S. Gregor. Mag., LXXVI, 287; S. Bernard., CLXXXIII, 108 .--Medicus et medicina: S. Ambros., XIV, 1011 , 1086 ; XV, 1469 , 1718 ; S. August., XXXVI, 353 .--Mercator: S. August, XXXVI, 178 , 866 .--Meridies: Raban. Maur., CXII, 998 .--Minor angelis: Rupert. abb., CLXVIII, 722,--Mons: S. Aug., XL, 52 ; S. Maxim. Taur., LVII, 820 ; Cassiodor., LXX, 468 ; S. Gregor. Mag, LXXVI, 668, 937 , 941 , 1244 ; Raban. Maur., CX, 882; Rupert. abb., CLXVIII, 473 ; CLXIX, 77 ; Ven. Godefrid. abb., CLXXIV, 48 ; S. Bernard., CLXXXIII, 629 ; Garner. de S. Victore, CXCIII, 252 . Mons montium: S. Aug., XXXVII, 1116. Mons et vallis: id., ibid., 1597. Mons Dei, mons pinguis: S. Bruno Herbipol., CXLII, 252 . Mons exiguus et magnus: S. Ambros., XIV, 818 Mons magnus ex lapide parvo: S. Aug, XXXVI, 522 , 533 , 554 , 680 . Mons sine manibus concidentium praecisus, implens omnem terram: Tertull., II, 604; S. Aug., XXXVII, 1294. Mons sacrificiis destinatus: Adam. Scot., CXCVIII, 483 . Mons uber et incaseatus: S. Aug., XXXVI, 827 .--Mors mortis: S. Gregor. Mag., LXXV, 994 .--Mulier: Raban. Maur., CXII, 1002 .--Murus: S. Gregor. Mag., LXXVI, 169; Raban. Maur., CXII, 1003 ; S. Bernard., CLXXXIII, 524 ; Garner. de S. Victore, CXCIII, 392 .--Negotiator coelestis: S. Aug., XXXVI, 231 .--Novacula salutiferae sectionis: S. Paulin. Nolan., LXI, 262 .--Nubes: S. Aug., XLII, 269 ; Eugypp., LXII, 678. Nubes ex virgine: S. Aug., XXXVII, 1124.--Nycticorax: S. Eucher., L, 450; Raban. Maur., CXII, 1006 .--Oleum: S. Aug., XXXIV, 710 .--Onager: S. Greg. Mag., LXXVI, 560, 561; Raban. Maur, CXII, 1012 ; Garner. de S. Victore, CXCIII, 116 .--Oriens: S. Eucher., L, 741 ; S. Gregor. Mag., LXXV, 539 ; LXXVI, 162, 1062 ; LXXIX, 598 ; Raban. Maur., CXII, 1012 ; Vener. Guibert., CLVII, 986 . Garner. de S. Victore, CXCIII, 387 .--Os: Raban. Maur., CXII, 1013 ; Garner. de S. Victore, CXCIII, 173 , 214 .--Os Dei: S. Bruno Herbipol., CLII, 764 ; Wolbero abb., CXCV, 1017 .--Ostium: S. Hieronym., XXX, 462 ; S. Gregor. Mag., LXXIX, 170 , 544 ; Raban. Maur., CXII, 1014 ; Garner. de S. Victore, CXCIII, 406 .--Ovis: S. Aug., XXXIV, 375 ; XXXV, 1839 ; Raban. Maur., CXII, 1015 ; Rupert. abb., CLXVII, 1336 ; Garner. de S. Victore, CXCIII, 105 .--Pacificus: S. Aug., XXXVII, 1655, 1668; S. Gregor. Mag., LXXIX, 545 ; Raban Maur., CXII, 1016 ; Wolbero abb., CXCV, 1255 ; Alanus de Insulis, CCX, 211 .--Panis: S. Paulin. Nolan., LXI, 194 ; S. Gregor. Mag., LXXVI, 281; LXXIX, 108 ; Raban. Maur., CXII, 1021 . Panis angelorum: S. Aug., XXXII, 1286 ; XXXVII, 1863. Panis coeli et angelorum: S. Bruno Herbipol., CXLII, 294 .--Paradisus voluptatis: Adamus Scotus, CXCVIII, 248 , 249 .--Pascua fidelium: Petr. Lombard, CXCI, 1096 .--Passer: S. Eucher., L, 750 ; S. Paulin. Nolan., LXI, 373 , 374 ; S. Gregor. Mag., LXXVI, 128; LXXIX, 609 ; Raban. Maur., CXII, 1022 ; Rupert. abb., CLXVII, 811 ; Garner. de S. Victore, CXCIII, 83 .--Pastor: S. August., XXXVII, 1102, 1403; S Eucher., L, 756; S. Gregor. Mag., LXXVI, 48, 941 ; LXXIX, 464 ; S. Paulin. Aquileiens., XCIX, 376 ; Raban. Maur., CXI, 203 .--Pastor pastorum: S. Aug., XXXVII, 1102.--Pax: S. August., XXXVII, 1655; S. Paulin. Aquileiens., XCIX, 216 , 217, 218 ; Raban. Maur., CXII, 1016 ; S. Bruno Herbipol., CXLII, 270 . Princeps pacis: S. Petr. Damian., CXLV, 275 .--Pelicanus: S. Eucher., L, 749 ; S. Gregor. Mag., LXXIX, 609 .--Peregrinus: Raban. Maur, CXII, 1027 .--Petra: S. Ambros., XIV, 1059 ; S. Aug., XXXII, 618 ; XXXIV, 112 , 375 , 804 ; XXXV, 1839 ; XXXVII, 1153; XLII, 269 , 270 , 772 ; S. Eucher., I., 743; S. Prosper Aquitanus, LI, 327 ; S. Paulin. Nolan., LXI, 334 ; Eugypp., LXII, 846; Cassiodor., LXX, 752 ; S. Gregor. Mag., LXXVI, 559, 627; LXXIX, 598 ; S. Paulin. Aquileiens., XCIX, 483 ; Raban. Maur., CVIII, 1158; CXII, 1028 ; S. Bruno Herbipol., CXLII, 232 ; S. Petr. Damian., CXLV, 771 ; S. Bruno Astens., CLXIV, 271 ; Rupert. abb., CLXVII, 885 ; CLXVIII, 868; Garner. de S. Victore, CXCIII, 349 . Petra ad quam hostis major est occidendus et minor elidendus: S. Aug., XXXVII, 1774. Petra forata: Guerric. abb., CLXXXV, 101 , 140 . Petra scandali: Tertull., II, 330.--Piscis: S. Aug., XLI, 580 ; Raban. Maur., CXII, 1030 ; Vener. Godefrid., CLXXIV, 815 .--Piscis aquae vivae: S. Paulin. Nolan., LXI, 210 .--Piscis ossus: S. Eucher., L. 748 ; Rupert. abb., CLXX, 227.--Porta: S. Paulin. Nolan., LXI, 309 ; S. Gregor. Mag., LXXV, 751 ; CXXVI, 1835, 1063 ; Raban. Maur., CXI, 385 ; CXII, 1031 ; Rupert., CLXVIII, 987 ; Garner. de S. Victore, CXCIII, 402 --Procurator: Raban. Maur., CXII, 1032 .--Propitiatorium: Raban. Maur., CXII, 1032 .--Propugnator: CXII, 1032 .--Psalterium: S. Bruno Herbipol., CXLII, 223 .--Pulcher aspectu: S. Gregor. Mag., LXXIX, 464 , 466 .--Pupilla: Raban. Maur., CXII, 1034 .--Radix: S. Gregor. Mag., LXXV, 990 ; Raban. Maur., CXII, 1036 . Radix David: S. Bernard., CLXXXIII, 279 .--Rector coelorum: Alan. de Insulis, CCX, 538 .--Rector Ecclesiae: id., ibid., 572 .--Rhinoceros: Rupert. abb., CLXVII, 899 .--Rufus et pulcher aspectu: S. Gregor. Mag., LXXIX, 464 , 466 .--Sacerdos: S. Paulin. Nolan., LXI, 194 ; Eugyppius abb., LXII, 582; S. Gregor. Mag, LXXVI, 1160 ; Raban. Maur., CXII, 1042 ; S. Petr. Damian., CXLIV, 461 .--Sagitta: S. Hilar., IX, 649 ; S. Hieronym., XXV, 462.--Salutaris noster: S. Aug., XXXVII, 1728.--Samaritanus vulneratum a latronibus curans: Rupert. abb., CLXX, 321 ; Wolbero abb, CXCV, 1036 .--Sanctus sanctorum: S. Aug., XXXVII, 1102.--Sapphyrus: Rupert. abb., CLXVIII, 1082 .--Saxum: Raban. Maur, CXII, 1047 .--Scarabaeus: S. Gregor. Mag, LXXVI, 560; Rabanus Maur., CXII, 1042 .--Securis: Raban. Maur., CXII, 1047 ; Garner. de S. Victore, CXCIII, 328 .--Semen: Raban. Maur., CXII, 1048 .--Semen et fructus: Guerric. abb., CLXXXV, 199 .--Serpens: S. Gregor. Mag., LXXVI, 560; Raban. Maur., CXII, 1051 .--Serpens aeneus: S. Ambros., XV, 1314 .--Servus Domini: Rupert., CLXVIII, 722.--Sigillum Dei: Alan. de Insulis, CCX, 247 .--Sigillum Patris: id., ibid. --Silex: Raban. Maur., CXII, 1054 .--Sinapis: Garner. de S. Victore, CXCIII, 430 .--Mons Sion: Alcuin., C, 626 .--Sol: S. Aug., XXXVI, 132; XXXVII, 1947; XLII, 266 ; S. Eucher, L, 739 ; S. Prosper Aquitan., LI, 365 ; Eugypp., LXII, 675 ; Cassiodor., LXX, 735 ; S. Gregor. Mag., LXXV, 248 ; LXXVI, 730, 937 , 1218 ; LXXIX, 486 ; S. Bruno Herbipol., CXLII, 270 ; S. Petrus Damian., CXLIV, 719 ; Rupert. abb., CLXX, 196 ; Vener. Godef. abb., CLXXIV, 798 ; Hugo de S. Victore, CLXXV, 638 ; Garner. de S. Victore, CXCIII, 37 .--Sol humani cordis: S. Fulgentius Ruspens., LXV, 544 .--Sol justitiae: S. Maxim. Taur., LVII, 529 ; Rupert. abb., CLXVIII, 361.--Splendor: Alan. de Insulis, CCX, 232 .--Sponsus Ecclesiae: S. Aug., XXXVII, 1784; Justus Urgell., LXVII, 963 ; S. Gregor. Mag., LXXIX, 476 ; Vener. Beda, XCI, 1083 ; S. Bernard., CLXXXIII, 402 ; Adam Scot., CXCVIII, 107 .--Sponsus transiliens montes et colles: S. Bernard., CLXXXIII, 1035 .--Statera: S. Gregor. Mag., LXXV, 767 ; LXXVI, 196; Raban Maur., CXII, 1047 ; Rupert. abb., CLXVIII, 1104 .--Stella: Raban. Maur., CXII, 1052 .--Stella matutina: S. Gregor, Mag, LXXVI, 520; Garner. de S. Victore, CXCIII, 37 .--Taurus: S. August., XXXVIII, 133 ; XLII, 346 ; Eugypp., LXII, 687 .--Templum: Rupert. abb., CLXVIII, 709; Garner. de S. Victore, CXCIII, 398 .--Terra promissionis: S. Petrus Damian., CXLIV, 517 , 624 .--Tonitrus: S. Gregor. Magnus, LXXVI, 503; Raban. Maur., CXII, 1068 ; Garner. de S. Victore, CXCIII, 62 .--Torrens bonus qui Judaeis cessavit ut nobis abundaret: S. Ambros., XIV, 962 .--Turris: S. Paulin. Nolan., LXI, 309 ; S. Bruno Herbipol., CXLII, 232 .--Turris fortitudinis: S. August, XXXVI, 725 .--Turtur: Garner. de S. Victore, CXCIII, 71 .--Pleno cornu unctus: S. Gregor. Mag., LXXIX, 462 .--Unguentum: S. Hieronym., XXV, 462.--Uva: S. Ambros., XIV, 681 ; S. August., XXXVI, 109 ; Rupert. abb., CLXVII, 554 .--Vacca: Raban. Maur., CXII, 1072 . Mons et vallis: S. Aug., XXXVII, 1597.--Vectis: S. Gregor. Mag., LXXVI, 470, 473.--Vectis tabernaculi conjungens utrumque testamentum: Adam. Scot., CXCVIII, 695 .--Vena: Raban. Maur., CXII, 1073 .--Ventus: Raban. Maur., CXII, 1071 .--Verbum absconditum: S. Gregor. Mag., LXXV, 705 .--Verbum bonum: Petr. Lombard., CXCI, 437 .--Vermis: S. Aug., XXXVI, 174 ; S. Eucher., L, 754 ; Raban. Maur., CXI, 236; CXII, 1075 ; S. Petr. Damian., CXLIV, 891 ; S. Bruno Carthus., CLII, 720 ; S. Bernard., CLXXXIV, 671 ; Petr. Lombard., CXCI, 229 ; Garner. de S. Victore, CXCIII, 130 .--Vertex: Garner. de S. Victore, CXCIII, 162 .--Via: S. Hieronym., XXV, 162 ; Raban. Maur., CXII, 1077 ; S. Bruno Herbipol., CXLII, 289 ; S. Bernard., CLXXXII, 1024 ; Garner. de S. Victore, CXCIII, 260 ; Adam. Scot., CXCVIII, 702.--Via juxta quam laqueus ponitur a malis: Petr. Lombard., CXCI, 1244 .--Vinea: Raban. Maur., CXII, 1079 ; Rupert. abb., CLXVIII, 870.--Vir: S. Gregor. Mag., LXXIX, 90 ; Raban. Maur., CXII, 1080 ; S. Bruno Carthus., CLII, 639 ; Garner. de S. Victore, CXCIII, 137 .--Vir a femina circumdatus: S. Gregor. Mag., LXXIX, 23 .--Virga: S. Aug., XL, 698 ; Rupert. abb., CLXVII, 596 ; CLXVIII, 852.--Virga simul et flos: S. Hilar., IX, 283 ; S. Hieron., XXV, 462.--Vitis: S. Ambros., XIV, 681 ; S. August., XXXV, 1839 ; S. Eucher., L, 745; S. Paulin. Nolan., LXI, 367 ; Raban. Maur., CXII, 1081 ; S. Anselm., Cantuariens., CLVIII, 593 ; Vener. Godefr. abb., CLXXIV, 831 , 836 ; S. Bernard., CLXXXIV, 925 .--Vitulus: S. August., XXXVII, 1153; XXXVIII, 45 ; S. Eucher., L, 753 ; S. Gregor. Mag., LXXVI, 625; LXXIX, 463 ; Raban. Maur., CVIII, 1158; CXII, 1082 ; S. Bruno Herbipol, CXLII, 262 ; Rupert. abb., CLXVII, 757 , 1438; CLXVIII, 1577 ; Garner. de S. Victore, CXCIII, 101 .--Vultur: S. Aug., XXXIV, 885 ; S. Gregor. Mag., LXXVI, 67; Raban. Maur., CXI, 266, 1239 ; CXII, 1083 ; Garner. de S. Victore, CXCIII, 83 .
 
 
-[0136] {#pl.219.0136}
+[136] {#pl.219.136}
 Christus comparatur. Agno: Alan. de Insul., CCX, 231 .--Api: S. Bernard., CLXXXIII, 41 .--Arcae Noe: Vener. Godefrid. abb., CLXXIV, 803 .--Bombyci qui sericum texit: Alan. de Insul., CCX, 243 .--Candelabro aureo: Guerrie. abb., CLXXXV, 176 .--Caprae: S. Gregor. Magn., LXXIX, 497 : Alan. de Insul., CCX, 68 .--Carboni ignito et mortuo: S. Bernard, CLXXXIV, 1020 .--Cereo: Guerric. abb., CLXXXV, 65 .--Cervo: S. Ambros., XIV, 811 ; Guerric. abb., CLXXXV, 65 .--Citharae: S. Bernard., CLXXXIV, 655 .--Gallinae: S. August., XXXVII, 1116.--Guttae: Vener. Godefrid. abb., CLXXIV, 329 .--Hinnulo: Alan. de Insul., CCX, 68 .--Haedo: Thomas Cisterciens., CCVI, 384.--Ovi: S. Bernard., CLXXXIII, 41 ; Alan. de Insul., CCX, 231 .--Pani: Thomas Cisterciens., CCVI, 384.--Platano: Anselm. Cantuar., CLVIII, 591 .--Pluviae: Thomas Cisterciens., CCVI, 384.--Rosi: id., ibid., --Terrae opulentae: ven. Godefr. abb., CLXXIV, 1088 .--Tonitruo, id., ibid., 886 .--Tympano: Gillebert., CLXXXIV, 222 .--Unguento: Guerric., CLXXXV, 68 .--Vento: Gillebert., CLXXXIV, 75 .--Violae: S. Bernard., CLXXXIV, 668 .
 
 
-[0137] {#pl.219.0137}
+[137] {#pl.219.137}
 Christus designatus per Arcam Noe: Adam Scot., CXCVIII, 758 ; Alan. de Insulis, CCX, 241 .--Columnam nubis: S. Ambros., XV, 1251 .--Favum mellis: S. August., XXXVIII, 1497.--Virgam Moysis: S. Ambros., XV, 123.
 Christus figuratus in agno jugulato: S. Leo, LVI, 1136 ; S. Bruno Astens., CLXIV, 497 .--In ariete quem vidit Abraham: S. Ambros., XLV, 448, 479; S. August., XXXVI, 244 ; XLI, 511 .--In tribus avibus: S. Aug., XXXVII, 1299.--In botro per exploratores de terra promissionis portato: Wolbero abb., CXCV, 1082 .--In capro emissario: Raban. Maur., CVIII, 420 .--In carnibus ad vesperam et panibus mane praestitis populo Israel: S. Aug., XXXIV, 616 .--In monte Galaad: Gillebert., CLXXXIV, 118 .--In ligno vitae: S. Aug., 701 .--In panibus propositionis: Raban. Maur., CVIII, 517 .--In pisce prehenso in Tigride: S. Optat., XI, 990 .--In serpente a Moyse exaltato: S. Aug., XXXVII, 1578; XXXVIII, 1342 ; XLV, 1138 ; Alcuin., C, 510; S. Petrus Damian., CXLIV, 661 ; S. Bruno Astensis, CLXIV, 492 .--In vitulo in atrio tabernaculi immolato: S. Bruno Astens., CLXIV, 346 .
 Christus repraesentatus in balsamo: Raban. Maur., CIX, 938 .--In haedo occiso: vener. Godef. abb., CLXXIV, 203 .--In hydro: S. Petrus Damian., CXLV, 771 .
@@ -270,7 +269,7 @@ Christi incarnatio dicitur desponsatio: Alanus de Insulis, CCX, 77 .--Fimbria: R
 Christi passio dicitur Fasciculus myrrhae. Raban. Maur., CXII, 920 .--Fragmen, ibid., 922 .--Purpura, ibid., 1034 .--Rubor, ibid., 1041 .--Sanguis, ibid., 1045 .--Torrens, ibid., 1068 .
 
 
-[0138] {#pl.219.0138}
+[138] {#pl.219.138}
 CINIS consummatio passionis Domini, ibid., 895.
 CITHARA significat Christi humanitatem: S. Bruno Carthus., CLII, 901 .--Cithara gloriosam significat passionem, quae tensis nervis dinumeratisque ossibus virtutem patientiae intellectual quodam carmine personabat: Cassiodor., LXX, 404 .--Citharae comparatur Christus cruci affixus: S. Bernard., CLXXXIV, 655 .
 COCCUS, passio Domini: Raban. Maur., CXII, 898 .
@@ -303,7 +302,7 @@ FLOS ex virga, Filius Mariae qui dicitur Jesus Christus: Tertull., II, 788 .--Fl
 FORAMINA PETRAE vulnera Christi: Wolber. abb., CXCII, 1071 ; Alanus de Insulis, CCX, 70 .--Vulnera Christi, figurae videlicet clavorum et lanceae percussurae: Cassiod., LXX, 1066 .--Christi vulnera sunt foramina petrae et caverna maceriae: vener. Hildebert. Cenoman., CLXXI, 615 ; S. Bernard., CLXXXIII, 1071 .
 
 
-[0139] {#pl.219.0139}
+[139] {#pl.219.139}
 GALLINA. Charitas Christi simillima naturae gallinae: Petr. Lombard., CXCI, 543 .
 GENA. Per genas sponsi modestia Christi, pietas, vel severitas, vel habitus vultus illius accipitur: Cassiodor., LXX, 1086 .--Modestia Salvatoris per genas designatur: Raban. Maur., CXII, 943 .
 GIGAS est Christus biformis naturae: vener. Hildebert. Cenoman., CLXXI, 396 .
@@ -332,7 +331,7 @@ MANE adventus Christi; item adventus judicis: Garner. de S Victore, CXCIII, 368 
 MANNA. Per manna absconditum sapientia quae Christus est intelligi potest: S. Ambros., XVII, 781 .--Manna significat carnem Christi: Raban. Maur, CVIII, 869 .--Manna Christi panis coelestis fuit figura: S. Augustin., XXXVIII, 554 ; XXXIX, 1155.
 
 
-[0140] {#pl.219.0140}
+[140] {#pl.219.140}
 MANUS. Per manus dilecti intelligitur omnis virtus potentiae ejus: Wolbero abbas, CXCV, 1185 .
 MAXILLA Christi passionem significat: Rupert. abb., CLXVIII, 486 .
 MERCATOR. Christus mercator qui in sacco ferebat pretium nostrum; percussus est lancea, fusus est saccus et manavit pretium orbis terrarum: S. Augustin, XXXVI, 178 , 179 .
@@ -368,7 +367,7 @@ SACRIFICIA. Christus in sacrificiis veteribus prophetatus: S. August., XCII, 347
 SAGITTAE acutae sunt verba Domini Salvatoris: Cassiodor., LXX, 321 .
 
 
-[0141] {#pl.219.0141}
+[141] {#pl.219.141}
 SANGUIS. Passio Christi, sanguis: Garner. de S. Victore, CXCIII, 212 .
 SAPPHIRUS, miracula Christi: Raban. Maur., CXII, 1044 .
 SEMITA. Intentio incarnationis, semita: Garner. de S. Victore, CXCIII, 264 .--Ascensio Christi semita: Raban. Maur., CXII, 1049 .
@@ -404,7 +403,7 @@ APPENDIX AD ARTICULUM II. Allegoriae quae ad crucem spectant.
 CRUX dicitur altare: Rupert. abb., CLXVIII, 366 .--Arbor malus: Joannes Algrinus, CCVI, 808 ; Alanus de Insulis, CCX, 105 .--Per arborem malum crux signatur: S. Gregor. Mag., LXXIX, 541 .--Crucis arbor fructum salutis et vitae attulit: Rupert. abb., CLXVIII, 953.--Arca Noe: S. Petr. Damian., CXLIV, 770 .--Baculus: Raban., Maur., CXII, 873 .--Hamus: S. Bernard., CLXXXIII, 102 .--Lectulus: Gilbert., CLXXXIV, 655 .--Lignum: Raban. Maur., CXII, 985 .--Lignum dulcescens aquas: Rupert. abb., CLXVII, 655 .--Navicula: Raban. Maur., CXII, 1005 .--Propitiatorium: S. Petr. Damian., CXLIV, 771 .--Quercus Thabor: Vener. Hildebert. Cenoman., 439 .--Regium signaculum: S. Bernard., CLXXXIV, 727 .--Sedes sponsalis in qua Christus Ecclesiam sibi copulavit, ibid., 656 .--Scala et janua coeli: Alanus de Insulis, CCX, 224 .--Scala coeli proprio nomine crux vocatur, quia per ipsam Dominus Jesus Christus mysteria universa conficiens et concludens, Patri et Adam reportavit et iter ad coelum omnibus se sequentibus patefecit: S. Zeno, XI, 433 .--Sola via ad coelum: S. Bernard., CLXXXIV, 740 .--Statera: Rupert. abb. CLXXII, 1612.--Statera corporis Christi, id est Ecclesiae: S. Bernard., CLXXXIV, 672 .--Sycomorus: Raban. Maur., CXII, 1053 .--Sycomorus seu ficus fatua: Vener. Hildebert. Cenoman., CLXXI, 438 .--Vectis: Raban. Maur., CXII, 1073 .--Virga, id., CXII, 1081 ; S. Augustin., XL, 698 .--Virga virtutis: S. Petr. Damian., CXLIV, 761 .
 
 
-[0142] {#pl.219.0142}
+[142] {#pl.219.142}
 Ligni nomine crux sancta designatur: S. Eucher., L, 741; Garner. de S. Victore, CXCIII, 329 .--Nomine palmae: Raban. Maur., CXII, 1017 .--Nomine Torcularis, ibid., 1068 .
 Lignum crucis dicitur altare, ibid., 856.--Arbor, ibid., 865.--Cedrus, ibid., 891.--Crucis figurae fuerunt agnus paschalis, signum sanguinis agni paschalis, signum crucis: Lactant., VI, 530 .--Altare ligneum. Crucis mysterium significatur per altare ligneum: Rupert. abb., CLXVII, 1488 .--Aod. Crux per capulum gladii Aod signata: Vener. Godefrid. abb., CLXXIV, 270 .--Arca Noe: S. Aug., XL, 334 .--Botrus. Christus in cruce, hotrus positus in vecte: S. Petr. Damian., CXLIV, 786 .--Crux Mardocheo parata: Raban. Maur., CIX, 660 .--Gedeon. Crux in Gedeone adumbrata: S. Petr. Damian., CXLIV, 769 .--Isaac. Crucem ferentis Christi figura fuit Isaac bajulans ligna: Rupert. abb., CLXVII, 429 .--Jacob. Crux significatur per transpositionem manuum Jacob super Ephraim et Manassen. Rupert. abb. CLXVII, 548 .--Juniperus sub quo fuit Elias, ibid., 1245 .--Lignum immissum in aquas ut dulces fierent: S. Augustin. XXXIV, 616 ; Raban. Maur., CIX, 1031 .--Bene ligno fructifero comparatus est Dominus Christus propter crucem quam pro hominum salute suscepit: Cassiodor., LXX, 30 .--Christus regnavit a ligno; non ab illo ligno paradisi, unde diabolus genus humanum videbatur tenere captivum; sed ab isto scilicet ligno unde libertas caput extulit, in vita surrexit; in illo siquidem ligno mors transgressionis pependit; in isto fides confessionis emicuit; illud perduxit ad inferos, istud mittit ad coelos: Raban. Maur., CIX, 360 .--Moyses extendens manus: S. Augustin., XLII, 901 .--Moyses quandiu manus tendebat Amalech audacia superba premebatur, praesagens crucem beatissimae passionis: Cassiodor., LXX, 959.--Palma: S. Gregor. Magnus, LXXIX, 536 ; Rupert., abb., CLXVIII, 947 , Alanus de Insulis, CCX, 221 .--Palus quo Jael transadegit cerebrum Sisarae: Raban. Maur., CVIII, 1136.--Samsonis Columnae: Vener. Godefrid. abb., CLXXIV, 285 .--Serpens. Serpens ligno suspensus typus et umbra Christi fuit pro salute nostra in cruce pendentis: S. Ambros., XVII, 34 .--Tabulae Dei digito scriptae, crucis typus: S. Petr. Damian., CXLIV, 606 .--Terebinthus. Crux Christi significabatur per terebinthum ubi Jacob sepelivit deos alienos, quia in carne Christi sepulta sunt nostra peccata: Rupert. abb., CLXVII, 501 .--Tympanum Mariae prophetissae: S. Pet. Damian., CXLIV, 1022 .--Littera graeca Thau (T): S. Augustin, XXXIV, 804 ; Paschas. Radbert., CXX, 1101; Rupert. abb., CLXVII, 1038.--Virga Aaron: S. Petr Damian., CXLIV, 730 .--Virga Moysis: Vener. Hildebert. Cenoman., CLXXI, 686; Wolbero abb., CXCV, 1061 .--Virga qua percussa est petra: Lanfranc. Cantuariens., CL, 188 ; Petr Lombard., CXCI, 1617 .
 Crux significatur per duo ligna quae colligebat vidua Sarepta: Rupert. abb., CLXVII, 1241.--Tauri cornua crucis extima: Tertull., II, 346.--Brachia crucis dicuntur cornua: Raban. Maur., CXII, 903 .--Crucis brachia sunt cornua in manibus Christi: Rupert. abb., CLXVII, 1618 .--Crux habuit duo ligna, unum linguam Judaeorum, alterum manum gentilium: Rupert, abb., CLXXII, 884 .
@@ -413,7 +412,7 @@ Duo ligna crucis per genuinam percussionem petrae sint significata: S. Augustin.
 ### ARTICULUS III. Allegoriae quae ad beatam Mariam spectant.
 
 
-[0143] {#pl.219.0143}
+[143] {#pl.219.143}
 ARTICULUS III. Allegoriae quae ad beatam Mariam spectant.
 ARCA Testamenti nihil aliud quam Mariam praefigurat: S. Ambros., XXII, 689 .
 AROMATA. Aromaticis speciebus comparantur virtutes Mariae: Alanus de Insulis, CCX, 82 .
@@ -440,12 +439,12 @@ MANNA. Maria est manna subtilis splendida, suavis et virgo, quae velut coelitus 
 MARIA, Ager plenus: S. Bernard., CLXXXIV, 1074 .--Aquaeductus, id., CLXXXIII, 439 .--Aurora: Thomas Cisterciens., CCVI, 124 .--Aurora consurgens: Rupert. abb., CLXVII, 936 ; S. Bernard., CLXXXIV, 896 --Castellum: vener. Godefrid. abb., CLXXIV, 32 ; S. Bernard., CLXXXIV, 1083 .--Collis thuris: Alanus de Insulis, CCX, 80 .--Collum: Thomas Cisterciens., CCVI, 122,--Columba dilecta: Alanus de Insulis, CCX, 93 .--Columba mystica: vener. Godefrid. abb., CLXXIV, 37 .--Domus divinae sapientiae: vener. Godefrid. abb., CLXXIV, 957 ; S. Bernard., CLXXXIII, 674 .--Domus sapientiae: Alanus de Insulis, CCX, 261 .--Domus figuli: vener. Godefrid. abb., CLXXIV, 290 .--Electa ut sol: Alanus de Insulis, CCX, 94 .--Fons: vener. Godefrid., CLXXIV, 1008 ; Alanus, CCX, 76 .--Fons signatus: Alanus de Insulis, CCX, 95 .--Fundamentum fidei nostrae: vener. Godefrid. abb., CLXXIV, 1149 .--Hortus aromatum: Alanus de Insulis, CCX, 95 .--Hortus conclusus, ibid., 82 .--Hortus deliciarum: S. Bernard., CLXXXIV, 876 ; Guerric. abb., CLXXXV, 119 .--Hortus nucum: Alanus de Insulis, CCX, 95 .--Inventrix gratiae: S Bernard., CLXXXIII, 415 .--Lenticula: Thomas Cisterciens., CCVI, 35 .--Lilium inter spinas: S. Petr. Damian., CXLIV, 754 ; Alanus de Insulis, CCX, 247 .--Luna: Thomas Cisterciens., CCVI, 124 .--Mater charitatis: S. Bernard., CLXXIII, 922.--Mater gentium: Rupert. abb., CLXVIII, 950 .--Medium terrae: S. Bernard., CLXXXIII, 327 .--Miserico, diae regina, id., CLXXXIV, 1059 .--Mons: Rupert. abb., CLXVIII, 310.--Mons myrrhae: Alanus de Insulis, CCX, 80 .--Mulier fortis: S. Bernard., CLXXXIII, 63 .--Navicula: vener. Godefrid. abb., CLXXIV, 603 .--Negotium saeculorum: S. Bernard., CLXXXIII, 327 .--Oliva campi: Alanus de Insulis, CCX, 247 .--Plantatio rosae in Jericho: Alanus de Insulis, CCX, 247 .--Plena gratia et scientia, ibid., 87 .--Porta coeli: S. Paschasius Radbert., CXX, 1010 .--Porta coeli maxima: Rupert. abb., CLXX, 70.--Porta Ezechielis: S. Petrus Damian., CXLIV, 753 .--Porta Orientalis: Vener. Godefrid., CLXXIV, 905 ; Adamus Scot., CXCVIII, 185 .--Pulchra ut luna: Rupertus abb., CLXVIII, 936; Alanus de Insulis, CCX, 94 .--Pulcherrima mulierum: Philippus, de Harveng, CCIII, 245 .--Puteus: Vener. Godefrid., CLXXIV, 1008 .--Puteus aquae purissimae: S. Bernard., CLXXXIV, 194 .--Rubus incombustus: S. Bernard., CLXXXIII, 64 , 432 .--Sacrarium Scripturarum: Rupert. abb., CLXVIII, 899.--Sacrarium Spiritus sancti, id., CLXX, 63 .--Scala Jacob: Paschas. Radbert., CXX, 1010 ; vener. Godefrid., CLXXIV, 1011 .--Secretorum Dei conscia: S. Bernard., CLXXXIII, 857 .--Soror et sponsa Christi: Alanus de Insulis, CCX, 80 , 81 .--Stella: S. Petrus Damian., CXLIV, 719 ; Thomas Cisterciens., CCVI, 124 .--Stella Maris: S. Petr. Damian., XXLIV, 719; S. Bernard., CLXXXIII, 440 .--Templum Domini: Rupert. abb., CLXX, 63 .--Thalamus sanctitatis, ibid., 67.--Thesaurus Dei: S. Bernard., CLXXXIII, 395 .--Thronus Dei: Guerric. abb., CLXXXV, 189 .--Thronus regius, ibid., -- 117 --Triclinium divini consilii: Rupert., abb., CLXX, 67.--Turris David: Rupert. abb., CLXVIII, 888.--Vellus Gedeonis: S. Bernard., CLXXXIII, 64 .--Vertex montium: Vener. Godefrid. abb., CLXXIV, 47 .--Virga florida: S. Bernard., CLXXXIII, 62 , 432 .--Virga ex qua Jesus flos prodiit: S. Bernard., CLXXXIII, 41 .--Virgo et martyr: Guerric., CLXXXV, 117 .--Virgula ex aromatibus myrrhae et thuris: Vener. Godefrid. abb., CLXXIV, 986
 
 
-[0144] {#pl.219.0144}
+[144] {#pl.219.144}
 Maria Virgo dicitur acies castrorum: Alanus de Insulis, CCX, 91 , 94 .--Arca Noe: ibid., 91 , 94 .--Castellum: Raban. Maur., CXII, 885 .--Civitas: Raban. Maur., CXII, 897 ; Alanus de Insulis, CCX, 200 .--Coelum: S. Petr. Damian., CXCIV, 861.--Ferculum: Raban. Maur., CXII, 925 .--Fiscella: id.; ibid., 929 .--Virtutum Gazophylacium: Alanus de Insulis, CCX, 53 .--Hortus conclusus: Rupert. abb., CLXVIII, 896.--Jerusalem: Rupert. abb., CLXX, 205 .--Alanus de Insulis: CCX, 91 , 94 .--Lana: Raban. Maur., CXII, 980 .--Litium: Alanus de Insulis, CCX, 64 .--Mons: Raban. Maur., CXII, 1001 .--Mons myrrhae: Rupert. abb., CLXX, 205 .--Mulier: Raban. Maur., CXII, 1002 .--Ovum: Rupert. abb., CLXVIII, 1456 .--Palatium: Alanus de Insulis, CCX, 53 .--Coelestis regis Paradisus: Rupert. abb., CLXVIII, 895.--Porta: Raban. Maur., CXII, 1031 .--Porta coeli: Paschas. Radbert, CXX, 1010 .--Porta sanctuarii: Rupert., CLXVII, 1493 .--Prophetissa: ibid., 1307 .--Pulchra et beata, id., CLXVIII, 851 .--Regina angelorum, id., CLXX, 205 .--Rubus: Raban. Maur., CXII, 1041 .--Scala Jacob: S. Paschas. Radbert., CXX, 1010 .--Sol: Raban. Maur., CXII, 1057 .--Soror Christi: Alanus de Insulis, CCX, 107 .--Speculum humilitatis: Rupert. abb., CLXX, 205 .--Stella: Raban. Maur., CXII, 1052 .--Sunamitis: Alanus de Insulis, CCX, 96 .--Tabernaculum: Raban. Maur., CXII, 1062 ; Alanus de Insulis, CCX, 53 .--Terra: Raban. Maur., CXII, 1065 .--Templum: ibid., 1064 .--Thalamus: ibid., 1063 .--Turris: Rupert. abb., CLXX, 205 .--Vellus: Raban. Maur., CXII, 1073 .--Virga, ibid., 1081 ; Richard. de S. Victore, CXCVI, 1031.--Virgula fumi: Alanus, CCX, 74 .
 Maria Virgo comparatur arcae Noe: S. Bernard., CLXXXIV, 1016 , 1019 .--Aurorae: S. Petr. Damian., CXLIV, 719 .--Campo: S. Bernard., CLXXXIII, 41 ; Wobero abb., CXCV, 1093 .--Castello: Alanus de Insulis, CCX, 190, 201 .--Ecclesiae: Alanus, CCX, 60 .--Jerusalem civitati: ibid., CCX, 190, 201 .--Lunae: S. Petr. Damian., CXLIV, 719 .--Rubo ardenti: S. Bernard., CLXXXIV, 1017 .--Soli: S. Petr. Damian, CXLIV, 720 ; vener. Godefrid., CLXXIV, 760 ; S. Bernard., CLXXXIII, 430 .--Terrae: vener. Godefrid., CLXXIV, 748 , 1007 .--Tartari: Alanus, CCX, 60 .--Virgae: Alanus, CCX, 190.--Virgae Jesse: S. Petr. Damian., CXLIV, 720 .--Maria assimilatur palmae: Alanus de Insulis, CCX, 100 .--Maria Domina nostra simpliciter dicta: S. Bernard., CLXXXII, 210 .--Maria fuit magistra apostolorum: Rupert. abb., CLXVIII, 916.--Mariae nomen evolutum de thesauro Divinitatis: S. Petr. Damian., CXLIV, 508 --Maria pariens est moraliter sapientia fructum salutis pariens: Adam Scot., CXCVIII, 310 .--Maria terribilis daemonibus: S. Petr. Damian., CXLIV, 720 .--Maria typum quemdam animarum nostrarum gessit: S. Maximus Taurin., LVII, 269 .--Maria animam fidelem denotat: vener. Godefrid., CLXXIV, 638 .--Maria designat congregationem religiosam: Adam. Scot., CXCVIII, 335 .--Maria rationem, Joseph conscientiam moraliter designant; ibid., 367 .
 
 
-[0145] {#pl.219.0145}
+[145] {#pl.219.145}
 MONILE beatae Mariae obedientia Christi est: Alanus de Insulis, CCX, 60 .
 MONS beatam Virginem Mariam notat: vener. Godefrid., CLXXIV, 1091 .
 MULIERES in libro Generationis recensitae figura Mariae fuerunt: Vener. Godefrid. abb., CLXXIV, 1022 .
@@ -478,7 +477,7 @@ ARTICULUS IV. Allegoriae quae ad angelos spectant.
 ANGELI dicuntur abies: Raban. Maur., CXII, 853 .--Amica: Raban. Maur, CXII, 858 .--Amicus: Raban. Maur., CXII, 857 .--Aqua: S. Eucher. Lugdun., L, 742; S. Gregor. Magnus, LXXVI, 987 ; Raban. Maur., CXII, 860 ; Garner. de S. Victore, CXCIII, 279 .--Astra: Raban. Maur, CXII, 867 .--Astra matutina: S. Gregor. Mag., LXXVI, 467.--Aurum: ibid., LXXVI, 80.--Capilli: S. Eucher. Lugdun., L, 709; Raban. Maur., CXII, 884 .--Capreae: S. Bernard., CLXXXIII, 1031 .--Cardines: Raban. Maur., CXII, 888 .--Castra: Raban. Maur. CXII, 889 .--Cedri: S. Bruno Herbipol., CXLII, 161 .--Cervi camporum: S. Bernard., CLXXXIII, 1031 .--Cherub.: Raban. Maur., CXII, 891 .--Coelum: S. Augustin., XXXII, 830 , 833 ; XXXV, 252, 258; XXXVII, 1748; S. Gregor. Mag., LXXVI, 438; Garner. de S. Victore, CXCIII. 30 ; Adamus Scotus, CXCVIII, 278 , 787 .--Cognati nostri: vener. Godefrid.: CLXXIV, 897 .--Columna: Raban. Maur., CXII, 899 --Columnae: Garner. de S. Victore, CXCIII, 411 .--Columnae coeli: S. Gregor. Mag., LXXVI, 30.--Consiliarii: Raban. Maur., CXII, 901 .--Consules: S. Gregorius Mag., LXXV, 666 ; LXXVI, 19; Garner. de S. Victore, CXCIII, 151 .--Crystallum: Garner de S. Victore, CXCIII, 354 --Custodes Ecclesiae: S. Bernard., CLXXXIII, 1156 .--Decor: S. Gregor. Mag., LXXVI, 659.--Denarius, Garner de S. Victore, CXCIII, 452 .--Dies ibid., 370 .--Dragma: Raban. Maur., CXII, 906 .--Ethera, ibid., 917 .--Filii Dei: S. Gregor. Mag., LXXV, 556 ; Rupert. abb., CLXVIII, 969 .--Firmamentum: Raban. Maur., CXII, 929 .--Fortes: Rupert. abb., CLXVIII, 555--Fratres nostri: vener. Godefrid. abb., CLXXIV, 1139 .--Lapis: Garner. de S. Victore, CXCIII, 350 .--Lignum: Raban. Maur., CXII, 985 .--Lilium: S. Eucher., L, 742.--Lux: Raban. Maur., CXII, 989 ; Vener. Godefrid., CLXXIV, 404 .--Menses: Raban. Maur., CXII, 997 .--Messores: Raban. Maur., CXII, 999 .--Milites: S. Gregor. Mag., LXXVI, 20; Raban. Maur., CXII, 999 .--Ministri divinae voluntatis: S. Bruno Herbipolens., CXLII, 144 .--Montes: S. Hilar., IX, 655 , 682 ; S. August., XXXVII, 1141, 1142, 1650; Raban. Maur., CXII, 1001 ; S. Bruno Carthus., CLII, 1119 ; S. Bernard., CLXXXIII 1035 ; Garner. de S. Victore, CXCIII, 252 .--Nebulae: S. Eucher., L, 739 .--Obryzum: S. Gregor. Mag., LXXVI, 80; Raban. Maur., CXII, 1009 ; Garner. de S. Victore, CXCIII, 306 .--Ornamentum Dei: S. Gregor. Mag., LXXVI, 659.--Ovis: Raban. Maur., CXII, 1015 ; Oves: S Bernard, CLXXXIII, 1035 .--Petrae: Raban. Maur., CXII, 1028 : Garner. de S. Victore, CXCIII, 349 --Platani: Raban. Maur., CXII, 1020 ; Garner. de S. Victore, CXCIII, 337 .--Platea: Raban. Maur., CXII. 1020 .--Virtutum praesides: vener. Godefrid. abb., CLXXIV, 1120 .--Principes: Raban. Maur., CXII, 1029 .--Principes gentium: S. Gregor. Mag., LXXVI, 19.--Protectores nostri: vener. Godefrid., CLXXIV, 897 .--Reges: Raban. Maur., CXII, 1037 ; Rupert., CLXVIII, 969 ; Garner. de S. Victore, CXCIII, 147 .--Rupes: Raban. Maur., CXII, 1041 --Sacerdotes Domini: vener. Godefrid. abb., CLXXIV, 405 .--Sal: Raban. Maur, CXII, 1045 .--Sapphirus: Garner. de S. Victore, CXCIII, 353 .--Saxa: Raban. Maur., CXII, 1047 .--Sedes Dei: S. Eucher. Lugdun., L, 739; S. Bruno Herbipol., CXLII, 193 .--Senatores: Raban. Maur., CXII, 1049 .--Servi, ibid., CXII, 1051 .--Signaculum Dei: Alanus de Insulis, CCX, 247 .--Silices: Raban. Maur., CXII, 1054 .--Silices praerupti: S. Gregor. Mag., LXXVI, 628.--Solium Dei: Raban. Maur., CXII, 1058 ; S. Bernard., CLXXXIII, 355 .--Sorores nostrae: vener. Godefrid., CLXXIV, 647 , 648 .--Stellae: Raban. Maur., CXII, 1052 .--Tabernaculum: Raban. Maur., CXII, 1062 .--Templum: ibid., 1063 .--Throni: S Eucher. Lugdun., L, 739.--Vestimentum Dei: Rupert. alib., CLXVII, 212 .--Vicini nostri: vener. Godefrid., CLXXIV, 897 .--Vigiles: Raban. Maur., CXII, 1078 .--Vir: Garner. de S. Victore, CXCIII, 137 .--Virtutes: Raban. Maur., CXII, 1081 .
 
 
-[0146] {#pl.219.0146}
+[146] {#pl.219.146}
 Angeli significant Deum excelsum: Rupert. abb., CLXVIII, 658.--Fidem: ibid., 778.--Angeli portant orbem: ibid., 1006 .--Significantur per abyssum: Vener. Godefrid., CLXXIV, 1013 ; per altare: ibid., 1091 .--Angeli ventis comparantur: S. Bruno Carthus., CLII, 1348 .--Angeli custodes dicuntur ligna cedrina: S. Bernard., CLXXXIV, 430 .--Angelorum nomine designatur ipse chorus angelicus: S. Eucher. Lugdun., L, 739 .
 AQUAE in coelo dicuntur angelorum agmina, quibus coeli superiora teguntur: S. Gregor. Mag., LXXVI, 987 .
 AURUM dicitur sapientia primi angeli: Raban. Maur., CXII, 870 .
@@ -489,7 +488,7 @@ EXERCITUS. Angelorum multitudo exercitus.
 FIRMAMENTUM, confirmatio angelicae naturae post ruinam malorum: Garner. de S. Victore, CXCIII, 36 .
 
 
-[0147] {#pl.219.0147}
+[147] {#pl.219.147}
 LILIUM, angeli, candore justitiae: S. Eucher., L, 742.
 MENSES. Ordines angelorum, menses: Raban. Maur., CXII, 997 .
 MONTES accipere possumus angelica ministeria et coelorum virtutes et potestates quarum ministerio nobis in sublimia praestatur ascensus: S. Hilar., IX, 655 . Montes in circuitu nostro angelorum sunt munitiones quae nos defendunt, ibid., 682 .--Montis nomine angelorum celsitudo significatur: S. August., XXXVII, 1141, 1142.--Montes in circuitu Jerusalem sunt angeli, ibid., 1650
@@ -532,7 +531,7 @@ CORVUS est symbolum diaboli: S. Paulin. Aquileiens., XCIX, 253 .
 CUBILE, quies diaboli: Raban. Maur., CXII, 904 .
 
 
-[0148] {#pl.219.0148}
+[148] {#pl.219.148}
 CUSTODES, spiritus maligni, ibid., 905.
 DAEMONES merito figurantur a porcis: S. Petr. Chrysol., LII, 198.--Daemones tempestatis nomine signantur: S. Bruno Carthusian, CLII, 854. Daemones dicuntur calumniatores, ibid., 991 .--Daemones per dracones significantur, ibid., 1013 .
 DENTES, persecutiones daemonum: Raban. Maur., CXII, 907 .
@@ -541,13 +540,13 @@ DIABOLUS accusator in Judicio: S. Paulin. Aquileiens., XCIX, 871 .--Adversarius,
 Diabolus dicitur Additamentum: Rupert., CLXVII, 1631.--Alienus qui a regno Domini extraneus: Cassiodor., LXX, 785 .--Aper: S. Eucher, L, 748 .--Antichristus: S. Victore Bruno Herbipol., CXLII, 306 .--Aquila: Garner. de S. CXCIII, 69 .--Aquilo: S. Bruno Herbipol., CXLII, 806 ; Garner. de S. Victore, CXCIII, 59 .--Aspis dum occulte percutit, basiliscus cum palam venena disseminat: Cassiodor., LXX, 654 .--Assur: S. Bruno Carthus., CLII, 1079 .--Avis: Garner. de S. Victore, CXCIII, 65 .--Baculus: Raban. Maur., CXII, 873 .--Basiliscus cum palam venena disseminat: Cassiodor., LXX, 654 .--Bestia: S. Eucher., L, 748 ; S. Gregor. Mag., LXXVI, 428, 581, 670.--Bos in membris suis, id est haereticis: Raban. Maur., CX, 201 , 208 .--Calumniator: Cassiodor., LXX, 508 .--Canis: S. Eucher. Lugdun., L, 752 .--Captivitas: Eugypp. abb., LXII, 925.--Corvus: S. Eucher. Lugdun., L, 748--Dies, ibid., 761.--Draco: Rupert. abb., CLXIX, 1277 .--Draco cum negligentes impia voracitate deglutit: Cassiodor., LXX, 654 .--Draco dicitur propter venenum quod Evae primae mulieri pestiferis suasionibus inspiravit, ibid., 739 .--Exactor cujus vox est tentatio miserae suggestionis: S. Gregor. Mag. LXX, 676 ; LXXVI, 555, 563, 1297 .--Falsus argumentarius: Gillebert., CLXXXIV, 90 .--Fenerator: Cassiodor, LXX, 785 .--Fur: Rupert. abb., CLXVIII, 1442 .--Homo: Garner. de S. Victore, CXCIII, 135 .--Homo in quantum peccatis maculatus: Cassiodor. LXX, 156 --Homo non propter naturam sed propter culpam et infirmitatem: Raban. Maur., CXII, 957.--Homo malus: Cassiodor., LXX, 994 .--Hostis hominis: S. Paulin. Nolan., 294 .--Leo: Eugypp. abb., LXII, 846; S. Gregor. Mag., LXXV, 700 ; Rupert. abb., CLXVII, 290 .--Leo dum persequitur innocentes: Cassiodor., LXX, 654 .--Lupus: S. Eucher. Lugd., L, 748 .--Mendacium: Rupert. abb., CLXVIII, 790 .--Miles: Cassiod., LXX, 331 .--Milvus: Garn. de S. Vict., CXCIII, 82 .--Mors: S. August., XXXVI, 556 ; S. Greg. Mag. LXXVI, 97.--Musca: S. Eucher., L, 748--Nox: Garner. de S. Victore, CXCIII, 376 .--Ostia tenebrosa: S. Gregor. Mag. LXXVI, 490.--Pardus: S. Eucher. Lugdun., L, 748.--Perditio: S. Gregor Mag., LXXVI, 97.--Perdix: S. Eucher., L, 748.--Porta mortis: S. Gregor. Mag, LXXVI, 490.--Rana: S. Eucher. Lugdun., L, 752.--Rex: Garner. de S. Victore, CXCIII, 147 .--Rex stultus: Alcuin., C, 687 .--Serpens: S. Gregor Mag., LXXV, 645 ; Alcuin, C, 709 --Serpens antiquus: S. Paulin. Nolan, LXI, 239 , 471.--Job tentator: S. Hilar., X, 723 .--Ursus: S. Eucher., L, 748 .--Ventus urens: S. Gregor. Mag., LXXVI, 54, 406, 814 .--Vir: Garner. de S. Victore, CXCIII, 137 .--Volucris coeli: S. Gregor. Mag., LXXXVI, 95 --Vulpes: S. Eucher. Lugdun., L, 752 ; S Gregor. Mag., LXXVI, 96.
 
 
-[0149] {#pl.219.0149}
+[149] {#pl.219.149}
 Diabolus vocatur aspis: Garner. de S. Victore, CXCIII, 129 .--Behemot, ibid., 123 .--Bassia, ibid., 106 .--Bos, ibid., 94 .--Coluber: S. Hieronym., XXV, 1052 ; Garner. de S. Victore, CXCIII, 126 .--Coluber tortuosus: S. Gregor. Mag., LXXVI, 35.--Dies et nox, ibid., 641.--Draco: Garner. de S. Victore, CXCIII, 124 .--Leo: S. Hieronym., XXV, 1052 ; S. Gregor. Mag., LXXVI, 36, 646; Garner. de S. Victore, CXCIII, 108 .--Lupus, ibid., 115 .--Myrmicoleon: S. Gregor. Mag, LXXVI, 36, 646.--Nox: S. Gregor. Mag., LXXV, 641 .--Nox solitaria, ibid., 644 .--Regulus: Garner. de S. Victore, CXCIII, 127 .--Securis: S. Hieron., XXXV, 137.--Serpens: Garner. de S. Victore, CXCIII, 124 .--Serra: S. Hieron., XXIV, 137 .--Tigris: S. Gregor. Mag., LXXVI, 36, 646; Garner. de S. Victore, CXCIII, 113 .--Ursus: S. Hieronym., XXV, 1052 .--Virga: S. Hieronym., XXIV, 137 .--Designatur nomine Behemoth. S. Gregor. Mag, LXXVI, 691.--Nomine Pharaonis, id., LXXIX, 187 .--Nomine Philistiim, ibid., 205 .
 Significatur nomine aquilae: S. Bruno Carthusian, CLII, 1181 .--Nomine aquilonis: S. Gregor. Mag., LXXV, 832 .--Nomine bestiae: vener. Guibert. abb., CLVI, 301 .--Nomine fortis et potentis: S. August, XXXVI, 695 , 910 .--Nomine mortis et inferni, id., XLI, 681 ; Alcuin., C, 431 .
 Diabolus figuratur, vel significatur per Aegypti regem: Rupert, CLXX, 73.--Per Ammon: Raban. Maur., CVIII, 1187 .--Aquilam: S. Bruno Carthus., CLII, 1181 .--Aquilonem: S. August. XXXVI, 534 ; Eugypp abb., LXII, 889; Wolbero abb., CXCV, 1175 ; Alanus de Insulis, CCX, 83 .--Ascensorem equi: Rupert., CLXVII, 645.--Assur: S. Petr. Damian., CXLV, 1169 ; Rupert. abb., CLXVIII, 233, 670 ; CLXIX, 1365 .--Babylonis regem: Rupert. abb., CLXVII, 1500 .--Cetum vel Leviathan: S. Gregor. Mag., LXXV, 644 , 824 .--Chaldaeos: Rupert., CLXVIII, 972 .--Chananaeum pugnantem cum Israel, id., CLXVII, 875 .--Goliam: S. August. XXXVI, 302 .--Herodem: Raban. Maur., CXII, 961 .--Leonem: vener. Godefrid. abb., CLXXIV, 1086 , 1097 , 1104 ; Rupert. abb., CLXVIII, 983 .--Leviathan: S. Gregor. Mag., LXXV, 644 , 824 ; vener. Godefrid., CLXXIV, 1102 .--Lupum: Raban. Maur., CXI, 223.--Montes et colles: ven. Godefrid. abb., CLXXIV, 49 .--Montes Gelboe: S. Bernard, CLXXXIII, 1039 .--Nemrod: Rupert. abb., CLXVII, 366 .--Perdicem: Raban. Maur., CXI, 249.--Pharaonem: S. Bruno Carthusian., CLII, 1349 ; Rupert. abb., CLXVII, 569 .--Piscem: vener. Godefrid. abb, CLXXIV, 1102 .--Reptilia: S. Bruno Carthus., CLII, 1186 .--Seon: S. Gregor. Mag., LXXIX, 212 ; S. Petr. Damian., CXLV, 1040 .--Sisara: Rupert., CLXVIII, 1031 .--Syriae regem, ibid., 1263 .--Vulpem: Raban. Maur., CXI, 225.
 
 
-[0150] {#pl.219.0150}
+[150] {#pl.219.150}
 Diabolus comparatur feris quoniam humanis semper delectatur exitiis: Cassiodor., LXX, 162 ; S. Bruno Herbipol., CXLII, 110 .--Ollae quae carnes susceptas decoquit: Cassiodor. LXX, 779 .--Perdici: S. Petr. Damian., CXLIV, 718 .
 DIES. Diabolus sive angelus apostata dies dicitur; imitatio diaboli umbrae: S. Eucher. Lugdun., L, 741.
 ETHAN Hebraea lingua fortis interpretatur, quod diabolum significat: Cassiodor., LXX, 532 , 628 .
@@ -590,7 +589,7 @@ PORCI, immundi spiritus, ibid., 1032--Porci, malignorum spirituum symbolum: vene
 PORTAE mortis sunt diaboli: S. Bruno Herbipolens., CXLII, 71 .--Potestates adversae dicuntur porta: Garner. de S. Victore, CXCIII, 402 .
 
 
-[0151] {#pl.219.0151}
+[151] {#pl.219.151}
 RANAE sunt daemones et spiritus daemoniorum: Raban. Maur., CXI, 228 .
 REPTILIA sunt immundi spiritus, id., CXII, 1039 .
 RUGITUS, saevitia diaboli, ibid., CXII, 1041 .--Suggestio diaboli, ibid.
@@ -621,7 +620,7 @@ ARCA Testamenti figura fuit Ecclesiae circumtecta undique auro, quia hi qui sapi
 ARCTURUS. Arcturi nomine Ecclesiae universalis fulgor exprimitur: S. Eucher., L, 741.--Arcturus in coeli axe constitutus septem stellarum radiis fulgens, semper versans et nunquam mergens, significat Ecclesiam universalem quae in Joannis Apocalypsi per septem ecclesias, septemque candelabra figuratur: S. Gregor. Masn., LXXV, 866 .--In arcturo qui per gyrum suum nocturna spatia non occasurus illustrat, tota simul Ecclesia designatur, id., LXXVI, 517; Raban. Maur., CXI, 273 .--Arcturi gyrus designat militantis Ecclesiae labores: Adam. Scot., CXCVIII, 704 .
 
 
-[0152] {#pl.219.0152}
+[152] {#pl.219.152}
 ATRIUM. Introitus atrii designat ingressum in sancta Ecclesia: Adam. Scot., CXCVIII, 707 .
 AURORA, Ecclesia dicitur quae a peccatorum suorum tenebris ad lucem justitiae permutatur: S. Greg. Mag., LXXV, 648 .
 AUSTER significat sanctam Ecclesiam fidei calore accensam: Raban. Maur., CXI, 262 .
@@ -651,15 +650,15 @@ DOMUS. Piis domus Ecclesia est, piis patria coelum est: S. Ambros., XIV, 1163 .-
 ECCLESIA dicitur ager: S. Augustin., XXXVII, 1279, 1730; XXXVIII, 46 ; S. Gregorius Mag., LXXV, 1150 ; Raban. Maur., CXII, 856 ; Garner. de S. Victore, CXCIII, 256 .--Ager Dei: S. Augustin., XXXVII, 1744; S. Prosper Aquitan., LI, 314 .--Ager Dei fructuosissimus: S. Augustin., XXXIV, 926 ; Eugyppius abb. LXII, 841 .--Ager Domini: S. August. XXXVII, 1440.--Amica: Cassiodor., LXX, 1075 , 1082 , 1092 ; Raban. Maur., CXII, 858 ; Wolbero abb., CXCV, 1086 ,--Amygdalus: Garner. de S. Victore, CXCIII, 336 .--Ancilla: S. Augustin., XXXVII, 1140; Cassiodor., LXX, 823 ; S. Bruno Herbipolens., CXLII, 422 ; Raban. Maur., CXII, 858 .--Angelus: S. Augustin., XXXVIII, 357 .--Arca: S. August., XXXVIII, 119 , 1174 ; S. Eucher, L, 742 ; Alcuin., C, 635 ; Garner. de S. Victore, CXCIII, 455 .--Arca figurata: Tertull., I, 1209 .--Arca Noe: S. Augustin., XXXIV, 1434; S. Gregor. Mag., LXXVI, 756, 982 .--Arca Noe in qua sancti custodiuntur: S. August., XXXVI, 214 .--Arca sanctificationis Domini: Cassiodor., LXX, 950 .--Arca Testamenti: S. Gregor. Mag., LXXIX, 46 .--Arcturus: S. Eucher. Lugdun., L, 741 ; Raban. Maur., CXII, 862 ; Garner. de S. Vict., CXCIII, 47 .--Area: S. Greg. Mag., LXXVI, 576; Raban. Maur., CXII, 864 , 865 ; Petr. Lombard. CXCI, 121 .--Area quae paleam habet et frumentum: S. August., XXXVI, 109 , 115 .--Area sicca: Raban. Maur., CVIII, 1159 .--Asinus: Garner. de S. Victore, CXCVIII, 88 .--Assumpta de aquis multis: S. Bruno Herbipol., CXLII, 94 .--Atrium: Raban. Maur., CXI, 390; CXII, 868 ; S. Bruno Carthusian., CLII, 1147 .--Aurora: Raban. Maur., CXII, 869 ; Garner. de S. Victore, CXCIII, 365 .--Aurora, quae a peccatorum suorum tenebris ad lucem justitiae permutatur: S. Gregor. Mag., LXXV, 648 .--Babylon.: Raban. Maur., CXII, 872 .--Bethel. S. Gregor. Mag., LXXIX, 338, 501 .--Botrus.: S. Eucher., L, 742 .--Candelabrum: Raban. Maur., CXII, 882 .--Caprea, ibid., 885 .--Caro Christi: S. Bruno Herbipolens., CXLII, 86 .--Castra: Raban. Maur., CXII, 889 .--Castrorum acies: Petrus Cantor., CCV, 168 .--Cella: Raban. Maur., CXII, 892 .--Cella vinaria, in qua charitas ordinatur: Cassiodor., LXX, 1062 .--Civitas: S. Gregor. Mag., LXXV, 1153 ; LXXVI, 333, 938 ; LXXIX, 502 ; Raban Maur., CXII, 897 ; vener. Guibert. abb., CLVI, 590 , 591 ; Garner. de S. Victore, CXCIII, 389 .--Civitas Christi: Raban. Maur., CIX, 825 .--Civitas Dei: S. Ambros., XV, 1422 ; Cassiodor., LXX, 336 ; Alcuin., CI, 1072 ; S. Bruno Herbipol., CXLII, 194 , 195 ; Rupert. abb., CLXVIII, 615, 809; Alanus de Insulis, CCX, 200 .--Civitas fidei: Alcuin., CI, 1072 .--Civitas illustris Christi sanguine redempta: S. Hieronym., XXV, 1374.--Circumdata varietate: S. Bruno Herbipol., CXLII, 188 .--Coelum: S. Ambros., XV, 1369 ; S. Augustin., XXXIV, 834 ; XXXVIII, 380 , 388 , 394 ; S. Gregor. Mag., LXXVI, 553, 651; Raban. Maur., CXII, 891 ; Rupert abb., CLXIX, 1232 ; Garner. de S. Victore, CXCIII, 30 ; Adam, Scot., CXCVIII, 275 ; Philippus de Harveng., CCX, 1204.--Columba: S. Gregor. Mag., LXXIX, 529 ; Raban. Maur., CXII, 898 ; S. Bruno Carthusian., CLII, 956 ; S. Bruno Astensis, CLXIV, 944 ; Garner. de S. Victore, CXCIII, 71 ; Wolbero abb. CXCV, 1214 .--Columba deargentata: Cassiodor., LXX, 466 ; S. Bruno Herbipol., CXLII, 251 ,--Columba immaculata: Cassiodor., LXX, 1075 , 1082 , 1092 .--Columna: S. Gregor. Magnus, LXXV, 30 .--Conjux Christi: S. Augustin., XXXIV, 25 ; XXXVII, 1672, 1684, 1784; Eugypp. abb., LXII, 669 ; Rupert. abb., CLXVIII, 61 .--Cornu Annae: S. Greg. Mag., LXXIX, 62 .--Corona gloriae: S. Ambros., XIV, 1413--Corpus Christi: S. Hilar., IX, 714 ; S. Ambros., XV, 1414 ; S. Augustin., XXXIII, 553 ; XXXIV, 25 ; S. Petr. Damian., CXLIV, 779 ; Regino abb., CXXXII, 359; S. Bernard., CLXXXIV, 397 .--Cubiculum: Alanus de Insulis, CCX, 74 .--Cyprus: Raban. Maur, CXII, 896 ; S. Bernard., CLXXXIV, 428 .--Uni viro desponsata: S. Agobard., CIV, 110, 189 .--Diluculum: Garner. de S. Victore, CXCIII, 366 .--Domus: Raban. Maur., CXII 911 ; Garner. de S. Victore, CXCIII, 395 . Domus David: S. Prosper Aquitan., LI, 367 .--Domus veri David, id est Christi: S. Agobard, CIV, 97 .--Domus Dei: S. Hillar., IX, 416 ; S. Prosper Aquitan, LI, 769 ; Alcuin., CI, 1072 ; S. Agobard, CIV, 236 , 312; Raban. Maur., CIX, 133 ; S. Bruno Astens., CLXIV, 956 ; Walbero abb., CXCV, 1091 .--Domus Domini: Cassiodor., LXX, 663 ; S. Gregor. Mag., LXXIX, 46 , 156 , 501 .--Domus fidei: Alcuin., CI, 1072 .--Domus Israel: Alanus de Insulis CCX, 272 , 320 .--Domus regia: S. Gregor. Mag., LXXXIX, 483--Domus sapientiae: Alan. de Insulis, CCX, 261 , 262 .--Electa ut cedri: Wolbero abb., CXCV, 1203 .--Equitatus Domini, ibid., 1060 .--Esebon: ibid., CXII, 917 .--Ferculum: ibid., CXII, 925 ; Wolbero abb., CXCV. 1448. --Ficus: Raban. Maur., CXII, 926 .--Filia: S. Eucher., L, 755; Raban. Maur., CXII, 927 .--Filia multitudinis: Cassiodor., LXX, 1095 .--Filia principis: S. Gregor. Mag., LXXIX, 533 .--Filia prophetarum: S. Bruno Herbipol., CXLII, 188 .--Filia regum, cujus gloria ab intus: S. Gregor. Mag., LXXV, 863 .--Filia Sion et filia Jerusalem: Rupert abb., CLXX, 81 .--Firmamentum: Raban. Maur., CXII, 929 .--Fulmen., ibid., CXII, 933 .--Fons, ibid., 929 .--Fons hortorum: Wolbero abb, CXCV, 1174 .--Fons signatus., ibid., 1171 .--Fumus: Raban. Maur., CXII, 935 .--Funda: S. Gregor. Mag., LXXVI, 729; Raban. Maur., CXII, 935 .
 
 
-[0154] {#pl.219.0154}
+[154] {#pl.219.154}
 Gallina: S. Eucher., L, 748.--Habitaculum: Raban. Maur., CXII, 948 .--Hastile, ibid., 948 .--Haereditas Christi: S. Bruno Herbipol., CXLII, 127 , 346 .--Haereditas Domini: Cassiodor., LXX, 52 .--Jerusalem: vener. Godefrid. abb., CLXXIV, 159 .--Hortus: S. Greg. Mag., LXXV, 799 ; Raban. Maur., CXI, 530 .--Hortus Christi: Cassiodor., LXX, 1105 ; Vener. Godefrid. abb., CLXXIV, 789 .--Hortus conclusus: Cassiodor., LXX, 1078 ; S. Gregor. Mag., CLXXIX, 513; Alcuinus, C, 653; Hugo de S. Victore, CLXXV, 275.--Hortus Dei: S. Gregor. Mag., LXXVI, 799 .--Hortus nucum.: Joannes Algrinus, CCVI, 668 .--Humus: Raban. Maur., CXII, 958 .--Imago coelestium: S. Ambros., XIV, 815 .--Immaculata: S. Ambros., XIV, 1540.--Insula: S. Eucher., L, 742 ; Petr Lombard., CXCI, 886 .--Jerusalem: S. Prosper Aquitanus: LI, 372 ; S. Gregor. Mag., LXXIX, 506 , 526 ; Raban. Maur., CXII, 966 .--Jerusalem coelestis: S. Hilar., IX, 662 .--Jumenta: Garner. de S. Victore: CXCIII, 85 .--De latere Christi egressa: S. Petr. Damian., CXLIV, 779 .--Lapis: Garner. de S. Victore, CXCIII, 350 .--Leaena: S. Gregor. Mag., LXXVI, 68, 537; Raban. Maur., CXII, 983 ; Garner. de S. Victore, CXCIII, 110 .--Lectulus Salomonis: Cassiodor., LXX, 1070 .--Libanus: Raban. Maur., CXII, 985 .--Lilium: Raban. Maur., CXII, 986 .--Lilium inter spinas: Wolbero abb., CXCV, 1094 .--Locus: Raban. Maur., CXII, 987 .--Locus videntium: S. Gregor. Mag., LXXVI, 336.--Lumbare., Raban. Maur., CXII, 991 .--Luna: S. Eucher. Lugdun., L. 739; S. Maximus Taurin., LVII, 488; Eugypp. abb., LXII, 755; S. Gregor. Mag., LXXVI, 936 ; Alcuin., C, 622; Raban. Maur., CXII, 991 ; Rupert. abb., CLXX, 273 ; Garner. de S. Victore, CXCIII, 40 .--Sine macula et ruga: S. Petr. Damian., CXLIV, 565 ; Petr. Lombard., CXCI, 927 .--Mala granata: S. Eucher., L. 742 .--Mater: S. Eucher., L, 755 ; Raban. Maur., CXII, 996 .--Mater nostra: Regino abb., CXXXII, 338 .--Mater cujusque fidelis: Wolbero abb., CXCV, 1125 .--Maxilla: Raban. Maur., CXII, 997 .--Mons: S. August., XXXVI, 70 , 478 , 533 ; S. Eucher., L, 742 ; S. Gregor. Mag., LXXVI, 668; vener. Godefrid., CLXXIV, 1091 ; Garner. de S. Victore, CXCIII, 252 .--Mons sanctus Dei: S. August., XXXIV, 442 .--Mons Domini: S. Hilar., IX. 680 , 682 .--Mons Sion: S. Hilar., IX, 414 .--Mons qui de praeciso lapide surrexit: S. Augustin., XXXVI, 478 . XXXVII, 1270; XXXVIII, 267 .--Mortis conjux et crucis haeres: S. Gregor. Mag., LXXIX, 31 .--Mulier: Raban. Maur., CXII, 1002 --Mulier fortis: id., CXI, 781 ; Rupert. abb., CLXIX, 146 .--Mulier infelix nimis: S. Gregor. Mag., LXXIX, 37 .--Mundus: S. Ambros., XV, 1369 .--Mundi figura: S. Petr. Damian., CXLIV, 907 .--Murus: Cassiodor., LXX, 1103 ; Raban. Maur., CXII, 1003 .--Murus qui habet duodecim portas apostolicas: S. Ambros., XV, 1522 .--Navicula: Raban. Maur., CXII, 1005 ; vener. Godefrid. abb., CLXXIV, 909 .--Navis: Raban. Maur., CXI, 372 ; CXII, 1004 .--Navis cujus rectores apostoli: Rupert., CLXVIII, 404.--Navis tempestate jactata: S. Augustin., XXXVIII, 415 .--Nemus: Raban. Maur., CXII, 1005 .--Nidus: S. Eucher., L, 748.--Nurus: Raban. Maur., CXII, 1008 .--Nurus Synagogae: S. Augustin., XXXVI, 501 .--Orbis: S. Gregor. Mag., LXXIX, 74 ; Raban. Maur., CXII, 1012 .--Orbis terrarum: S. Ambros., XV, 1369 .--Ortus: Raban. Maur., CXII, 1013 .--Os Christi: S. Hilar., IX, 807 .--Ostium: Raban. Maur., CXII, 1014 .--Ovis perdita: S. Bruno Herbipol., CXLII, 461 .--Pallium: Raban Maur., CXII, 1018 .--Pallium Christi: S. Augustin., XI., 733 .--Palma: Raban. Maur., CXII, 1017 ; Garner. de S. Victore, CXCIII, 335 .--Paradisus: S. Optat., XI, 964 ; S. Augustin., XXXIV, 207 , 442 , 478 , 482 ; XLI, 395 ; Raban. Maur., CVIII, 479 ; CXII, 1022 ; Philipp. de Harveng. CCIII, 986 --Paradisus malorum punicorum: S. Gregor. Mag., LXXIX, 514 .--Mulier parturiens: Rupert. abb., CLXIX, 1277 ; CLXX, 42.--Parturienti similis: Alcuin., CI, 1214 , 1215 .--Petra: S. Augustin., XXXIV, 885 , 886 .--Petra de monte praecisa: Tertull., II, 330.--Plaustrum: S. Gregor. Mag., LXXIX, 187 .--Praesepe: Raban. Maur., CXII, 1027 .--Pulchra: Wolbero abb., CXCV 1086 .--Pulcherrima: Gilbert., CLXXXIV, 246 .--Pulcherrima omnium mulierum: Wolbero abb, CXCV, 1190 .--Petrus aquarum viventium: Wolbero abb., CXCV, 1174 .--Regina: S Eucher, L, 754 ; Raban. Maur., CXII, 1038 ; Rupert. abb., CLXVII, 1175 .--Regina quae amicta varietatibus assistit regi: Rupert. abb., CLXX, 53.--Regnum: Raban. Maur, CXII, 1038 .--Regnum coelorum: S. Gregorius Mag., LXXVI, 695.--Rete: Raban. Maur., CXII, 1039 .--Sacrificium Spiritus sancti: S. Petr. Damian., CXLIV, 888 .--Sagena: Raban. Maur., CXII, 1044 ; S. Gregor. Mag., LXXVI, 695.--Sceptrum Fliii Dei: S. Petr Damian., CXLIV, 242.--Sedes: Raban. Maur., CXII, 1048 .--Sion: S. Augustin., XXXVI, 70 , 122 ; XXXVII, 1107; S Prosper Aquitan., LI, 570 ; Cassiodor., LXX, 38 , 696 ; S. Gregor. Mag., LXXIX, 530 ; Alcuin., C, 586 , 589 , 627 , 631; Rupert. abb., CLXIX, 71 .--Sol: Raban. Maur., CXII, 1057 .--Soror: S. Eucher. Lugdun., I, 755; Raban. Maur., CXII, 1060 ; Regino abb, CXXXII, 237 , 470 .--Specula: S. Prosper Aquitan., LI, 283 .--Sponsa Christi: S. Hilar., IX, 708 ; S. Augustin., XXXVIII, 563 , 570 , 991 , 1233 ; XLII, 423 ; S. Eucher., L, 755 ; S. Petr. Chrysologus, LII, 262; S. Fulgentius Ruspensis, LXV, 327 ; Justus Urgellensis, LXVII, 963 ; Cassiodor., LXX, 823 , 1082 , 1092 ; S. Gregor. Mag., LXXIX, 477 ; Beda, XCI, 1083 ; S. Agobard., CIV, 196 ; Regino abb., CXXXII, 237 , 470 ; S. Bruno Herbipol., CXLII, 422 ; S. Petr. Damian, CXLIV, 897 ; Rupert. abb., CLXX, 155.--Sponsa Christi per incarnationem copulata: S. Gregor. Mag, LXXIX, 597 .--Stabulum: S. Gregor. Mag., LXXIX, 582 ; Raban. Maur, CXII, 1046 .--Stola: id., ibid., 1060 --Tabernaculum: S. Ambros., XIV, 460 ; Cassiodor., LXX, 215 , 302 ; Raban. Maur., CXII, 1062 ; Petr Lombard., CXCI, 312 ; Raban. Maur., CVIII, 158 ; S. Petr. Damian., CXLV, 506 .--Tabernaculum Christi: Alanus de Insulis, CCX, 240 .--Templum: vener. Godefrid., CLXXIV, 854 .--Tentorium: Raban. Maur., CXII, 1065 .--Terra: S. Gregorius Mag, LXXVI, 26, 117, 482; LXXIX, 626 ; Alcuin., CI, 1267 ; Raban. Maur., CXII, 1065 ; Garner. de S. Victore, CXCIII, 239 .--Thalamus: Garner. de S. Victore, CXCIII, 413 .--Thronus: Raban. Maur., CXII, 1069 .--Thronus Christi: S. Bruno Herbipol., CXLII, 328 .--Thronus Salomon eburneus, leonibus cinctus: Raban. Maur., CIX, 195 , 477 .--Torcular.: S. Eucher, L, 742 : Cassiodor., LXX, 73 , 394 ; S. Bruno Herbipol., CXLII, 66 ; Petr. Lombard., CXCI, 121 .--Tunica: Raban. Maur., CXII, 1069 .--Tunica Christi: Cassiodor, LXX, 270 .--Turris David: Alcuin., C, 651 ; Rupert. abb., CLXVIII, 480 .--Turtur: S. Gregor. Mag., LXXIX, 499 ; S. Bruno Herbipol., CXLII, 315 ; Garner. de S. Victore, CXCIII, 71 .--Uter: Raban. Maur., CXII, 1086 .--Uxor: Alcuin., C, 630; Raban. Maur., CXII, 1087 .--Vehiculum altissimum: Rupert. abb., CLXVII, 1146 .--Venter: Raban. Maur., CXII, 1071 .--Vestimentum, ibid., 1095 .--Vestimentum Aaron: Alcuin., C, 637.--Vestimentum Dei: S. Bruno Carthus., CLII, 1344.--Vestimentum Domini: S. Eucher., L, 733 .--Vestis: Raban. Maur., CXII, 1076 .--Vestis Christi: S. Petr. Damian., CXLIV, 439 .--Vestis Domini: Cassiodor., LXX, 728 .--Vidua: S. Gregor Mag., LXXV, 1149 ; Raban. Maur., CXII, 1078 ; Rupert. abb., CLXVIII, 1068 ; Garner. de S. Victore, CXCIII, 143 .--Vidua Christi: Cassiodor., LXX, 952 ; S. Bruno Herbipol, CXLII, 482 .--Vidua a saeculo contempta, a Christo vero sponsata: Alcuin., C, 636.--Virgo: S. Eucher., L, 754 ; S. Agobard., CIV, 206 ; Raban. Maur., CXII, 1080 ; S. Paschas. Radbert., CXX, 1000 , 1001; vener. Guibert., CLVI, 590 , 591 ; Hugo de S. Victore, CLXXV, 327 ; Philippus de Harveng, CCIII, 741 .--Vinea: S. Eucher., L, 742 ; S. Gregor. Mag., LXXV, 1150 ; LXXVI, 756; LXXIX, 612 ; Raban. Maur., CXI, 507 ; CXII, 1079 ; S. Paschas. Radbert., CXX, 1011 ; Rupert. abb., CLXVII, 554 ; Garner. de S. Victore, CXCIII, 341 ; Alanus de Insulis, CCX, 108 .--Vinea Christi: Regino abb., CXXXII, 358 .--Vinea Domini: S. Bernard, CLXXXIII, 1056 , 1089 .--Virgula: Raban. Maur., CXII, 1081 .--Vomer: ibid., 1083 .
 
 
-[0155] {#pl.219.0155}
+[155] {#pl.219.155}
 Ecclesiam designant, figurant, repraesentant vel significant aedificatio tabernaculi et templi: vener. Beda, XCI, 737 .--Arca: S. Augustin., XXXIV, 814 ; S. Prosper Aquitan., LI, 699 ; Cassiodor., LXX, 164 ; S. Gregor. Mag., LXXVI, 1286 ; LXXVII, 49 , 773 , 857 , 1142 , 1164 ; Raban. Maur., CXI, 411 ; S. Petr. Damian., CXLIV, 579 , 910 .--Arca Noe: Tertullian., I, 696 ; S. Cyprian, IV, 503; S. Hilarius, IX, 874 ; S. August., XXXVI, 115 ; XXXVII, 1103, 1358; XXXVIII, 1216 ; XLI, 472 , 476 ; XLIII, 196 , 397 , 632 ; S. Prosper Aquileiens., LI, 291 , 738 ; S. Maxim. Taurin., LVII, 722; S. Paulin. Nolan., LXI, 404 ; S Fulgentius Ruspensis, LXV, 544 ; Taio Caesaraugust. episc., LXXX, 759 ; Raban. Maur., CVII, 515; S. Ivo Carnotens., CLXII, 507; S. Bruno Astensis, CLXV, 879 ; Rupert. abb., CLXVII, 312 ; Hugo de S. Victore, CLXXVI, 629 , 630; Eugypp. abb, LXII, 653 .--Arca Testamenti: S. Bruno Astens., CLXIV, 368 ; Rupert. abb., CLXX, 232 .--Arcturi gyrus: S. Gregor. Mag, LXXV, 866 ; LXXVI, 517; Raban. Maur., CXI, 273 ; Rupert. abb, CLXVIII, 317; Adamus Scot, CXCVIII, 704 ; Alanus de Insulis, CCX, 200 .--Area: S. Gregor. Mag., LXXVI, 377.--Area sicca Gedeonis: S. Augustin., XXXIV, 813 ; Raban. Maur., CVIII, 1159 .--Candelabrum: id., CXI, 605 ; vener. Godefrid., CLXXIV, 924 .--Caprea: S. Gregor. Mag., LXXIX, 501 ; S. Bernard., CLXXXV, 180 .--Caulae: Raban. Maur., CXI, 407.--Cedrus: Raban. Maur., CXI, 317 .--Cervae: S. Augustin., XXXIV, 880 .--Cyprus: S. Gregor. Mag, LXXIX, 493 ; S. Bernard., CLXXXIV, 428 .--Diluvium: S. Augustin., XXXVII, 1354.--Ficus grossos suos proferens: S. Gregorius Mag., LXXIX, 499 .--Galaad, id., LXXVII, 77, 94.--Hortus: Raban. Maur, CXI, 530 .--Insulae: Rupert., CLXVIII, 670 .--Jerusalem: Raban. Maur., CXI, 379 ; S. Petr. Damian., CXLV, 60 .--Judaea: Raban. Maur., CXI, 339 .--Luna: S. Ambros., XIV, 204 , 678 ; S. Prosper Aquitan., LI, 365 ; Eugyppius abb., LXII, 755; Cassiodor., LXX, 735 ; S. Bruno Carthusian, CLII, 665 , 992 ; Hugo de S. Victore, CLXXV, 638 .--Mula in qua sedit Salomon: Rupert. abb., CLXVII, 1146 .--Mulier quae parit in dolore filias: Raban. Maur., CVII, 496 .--Naves, id., CXI, 372 .--Paradisus voluptatis: S. Bruno Astensis, CLXIV, 161 .--Mons Pharan: S. Augustin., XXXIV, 775 .--Sacrificium oblatum de Simila: Raban. Maur., CVIII, 258.--Mons Sion: Eugyppius abb., LXII, 758; S. Bruno Herbipol., CXLII, 53 , 70 ; S. Bruno Carthus., CLII, 1345 ; Raban. Maur., CXI, 362 ; Rupert. abb., CLXVIII, 480 , 1287 .--Tabernaculum: Rupert. abb, CLXVII, 708 ; S. Petr. Damian., CXLV, 60 ; Adam. Scot., CXCVIII, 624 ; Philippus de Harveng, CCIII, 669.--Templum quod aedificavit Salomon: S. Ambros., XV, 1585 ; S. Gregor. Mag., LXXIX, 599 .--Terra: vener. Godefrid, CLXXIV, 1014 .--Thronus Salomon eburneus, leonibus cinctus: Raban. Maur., CIX, 195 , 477 .--Tunica Christi inconsutilis: Cassiodor., LXX, 161 .--Tunica Christi indivisa: S. Bruno Herbipol., CXLII, 110 .--Vestis summi sacerdotis: S. Augustin., XXXIV, 687 .--Vinea: S. Bruno Herbipolens., CXLII. 305 .
 
 
-[0156] {#pl.219.0156}
+[156] {#pl.219.156}
 Ecclesia assimilatur aurorae: S. Gregor. Mag, LXXIX, 530 .--Corpori: Wolbero abb., CXCV, 1134 .--Gregi caprarum: S. Ambros., XV, 1432 .--Horto: S. Ambros., XV, 1839 .--Horto concluso: Wolbero abb., CXCV, 1160 , 1170 .--Insulis: Cassiodor., LXX, 683 .--Libano: Wolbero abb., CXCV, 1202 .--Lunae: S. Gaudent., XX, 861 ; S. Augustin., XXXVI, 132; S. Maxim. Taurin., LVII, 488; Cassiodor., LXX, 76 , 1082 ; S. Bruno Herbipolens, CXLII, 374 ; Petr. Lombard., CXCI, 149 ; Alanus de Insulis, CCX, 259 .--Malo granato: S. Ambros, XIV, 180 .--Malo punico: S. Gregor. Mag., LXXIX, 508 .--Mari: Cassiodor., LXX, 663 .--Myrrhae, ibid., 1069 .--Oculis columbae: Cassiodor., LXX, 1072 .--Palmae, ibid., 1096 .--Soli, ibid., 1082 ; S. Gregor. Mag, LXXIX, 530 .--Tunicae Joseph polymitae: S. Bernard., CLXXXII, 901 .--Turturi: Cassiodor., LXX, 1059 ; S. Bernard., CLXXXIV, 1290 .--Utri: Cassiodor., LXX, 228 .--Uvae pedibus conculcatae: id.; ibid., 395 .--Vesti: Rupert. abb., CLXVIII, 1287 .--Vineae quae fossa plus proficit et putata multiplicatur: Cassiodor., LXX, 582 .
 Ecclesia in primordiis mundi desponsata in paradiso, praefigurata in diluvio, annuntia a per legem, vocata per prophetas, Evangelii decorem diu exspectavit: S. Ambros., XV, 1201 .--Ecclesia coepit in hortis esse postquam in hortis passus est Christus, ibid., 1524 .--Ecclesiae fundamentum et caput Christus: S. August., XXXIX, 1615 .--Crescit quotidie Ecclesia in templum Dei et ab ipso capite totum corpus exstruitur: S Prosper Aquitan., LI, 282 .--Ecclesia, sponsa Christi, cujus Thalamus ornatur auro fidei, argento sapientiae, virtutum gemmis, sanctitatis velis, verecundiae rosis, liliis castitatis, pudoris violis: S. Petrus Chrysolog., LII, 262.--Ecclesia in Synagoga, Judaeis obscurantibus fuscabatur, ibid., 412.--Ecclesia soror est Christi, soror, sponsa, amica, columba, immaculata: Cassiodor., LXX, 1075 , 1082 , 1092 .--Ecclesia gentium deserta dicitur: Wolbero abb., CXCV, 1130 .
 FACIES sponsae publicus Ecclesiae conventus est qui varia professionem, dignitatum et ordinum qualitate distinguitur: Wolbero abb. CXCV, 1148 .
@@ -668,7 +667,7 @@ FERCULUM quod sibi fecit Salomon, Ecclesia est: Wolbero abb., CXCV, 1148 .
 FICUS. Christiani falsi sunt ficus valde malae: Petr. Lombard., CXCI, 307 .
 
 
-[0157] {#pl.219.0157}
+[157] {#pl.219.157}
 FIDES, portae Ecclesiae: Alanus de Insulis, CCX, 99 .
 FILIA. Ecclesia dicitur filia multitudinis ob multitudinem confluentium populorum: Cassiodor., LXX, 1095 .--Ecclesiae apostolorum, filiae regum sunt: S. August., XXXVI, 508 --Filiae regum sunt animae seu Ecclesiae apostolorum praedicatione conversae: S. Bruno Herbipol., CXLII, 188 --Filiae Jerusalem Ecclesiae sunt: Alanus de Insulis, CCX, 74 .
 FILII servorum Dei sunt filii . . . . totius Ecclesiae quae corpus est Christi et quae mater est omnium Patrum omniumque filiorum: S. Prosper Aquitan., LI. 284 --Filii Core, id est filii crucis sunt Christiani: S. Bruno Herbipol., CXLII, 314 .--Christiani, filii excussorum, id est, prophetarum, ibid., 473 .
@@ -701,7 +700,7 @@ MULIER. Ecclesia per fidem est illa mulier fortis de qua in Proverbiis, id., CLX
 MUNDUS. Mundi creatio figura formationis Ecclesiae S. Augustin., XXXII, 850 .
 
 
-[0158] {#pl.219.0158}
+[158] {#pl.219.158}
 MURI Hierusalem conventus Ecclesiae sunt toto orbe fundati: S. Ambros., XIV, 883 .
 NAVES sunt Ecclesiae quae ligno crucis mundi istius tempestates navigant: Cassiodor, LXX, 772 ; Raban Maur., CXI, 372 .
 NINIVE imaginem portat Ecclesiae in qua gentium jam inde noster populus morabatur: S. Zeno, XI, 449--Ninive civitas magna, civitas alienigenarum bipartitae Ecclesiae figura est: Tichonnius Afer, XVIII, 39.
@@ -735,7 +734,7 @@ TEMPLUM quod aedificavit Salomon, typus Ecclesiae fuit: S. Ambros., XV, 1585 .
 TEMPUS. Christus et Ecclesia in ipsis Judicum et Regum temporibus figurantur: S. August., XLII, 271 .--Christi nomen et Ecclesiam exhibent praesentia tempora sicut praeterita nuntiarunt, ibid., 285 .
 
 
-[0159] {#pl.219.0159}
+[159] {#pl.219.159}
 TENTORIUM, sanctitas primitivae Ecclesiae: Raban. Maur., CXII, 1065 .
 THUS. Vestimenta Ecclesiae thuri comparantur: Cassiodor., LXX, 1077 .
 TORCULAR. Ecclesia ob tribulationes quas patitur dicitur torcular: S. Eucher., L, 742.
@@ -764,7 +763,7 @@ CARO aliquando sumitur in Scripturis pro uxore: S. August., XXXV, 1395 .
 CASIA significat baptismum et fidem: S. Bruno Carthus., CLII, 659 .
 
 
-[0160] {#pl.219.0160}
+[160] {#pl.219.160}
 CATACLISMUS imago fuit baptismi: S. Optatus Milevitan., XI, 1046.
 CINIS. Poenitentia dicitur cinis: Garner. de S. Victore, CXCIII, 362 .
 CIRCUMCISIO baptismi vicem olim tenuit: S. August., XXXIII, 845 .--Circumcisionis sacramentum praefigurat nostri temporis baptismum, id., XLIV, 403 , 504 , 833 .--Circumcisio carnis lege praecepta est, quia non posset melius significari per Christum regenerationis auctorem tolli originale peccatum: S. Prosper Aquitan., LI, 472 .--Circumcisio typus ac figura baptismi: Raban. Maur., CVII, 561 .
@@ -794,7 +793,7 @@ MISSA figurata per sacrificium vaccae rufae: Adam. Scot., CXCVIII, 705 .
 MYRRHA. Poenitentiae symbolum est myrrha: S. Bern. CLXXXV, 48 .
 
 
-[0161] {#pl.219.0161}
+[161] {#pl.219.161}
 NAAMAN. Baptismi gratia figurata fuit per curationem Naaman a lepra: S. Ambros, XVI, 420 , 421 , 423 ; Rupert., CLXVIII, 1263 .--Baptismus septiformis Spiritus praefiguratus in septem lotionibus Naaman, id., CLXX, 108 .--Poenitentia in Naaman fuit figurata: S. Bernard., CLXXXV, 61 .
 NIVIS nomine baptismus significatur: S. Eucher. Lugd., L, 739.
 OSTIUM. Baptismus est ostium positum in arca Noe: Rupert. abb., CLXVII, 342 .
@@ -824,7 +823,7 @@ ACIES, unitas electorum Raban. Maur., CXII, 853
 ADOLESCENTULAE sunt electorum animae per baptismum renovatae: S. Gregor., Mag.: LXXIX, 482 , 529 .--Sunt animae sanctorum: Raban. Maur., CXII, 854 ; Wolbero abb. CXCV, 1026 ; Thomas Cisterciens., CCVI, 39 .--Apostoli dicuntur adolescentulae: Philippus de Harveng, CCIII, 329. Diligentes Deum nominantur adolescentulae, ibid., 214 .
 
 
-[0162] {#pl.219.0162}
+[162] {#pl.219.162}
 AES, calceamentum apostolorum: S. Petrus Damian., CXLIV, 727 . Aes prophetas signat, ibid., 728 .--Aes, praedicatorum vox, obscura veterum Patrum praedicatio: Garn. de S. Victore, CXCIII, 315 .
 AESTAS adolescentiam designat: Wolbero abb., CXCV, 1223 .
 AESTAS, quilibet perfectus: Raban. Maur., CXII, 91.
@@ -849,7 +848,7 @@ APOSTOLI messuerunt quod patriarchae seminaverunt: Rupert. abb., CLXXIII, 376.
 AQUA populum christianum denotat: Eugypp. abb., LXII, 1041 ; Rupert. abb., CLXVIII, 48.--Aqua cogitationem humanam figurat: Richard. a S. Victore, CXCVI, 189 .--Aqua dicuntur bonae mentes: Garnemus de S. Victore, CXCIII, 279 .--Aqua, animae beatae, sancti, devotiones: Raban. Maur., CXII, 860 .--Aquae mentes fidem sequentium designare solent; S. Gregor. Mag., LXXVI, 100.--Aquae sunt merita in homines: S. Petrus Damian., CXLIV, 408 .--Aquae maris significant doctores ex gentibus: Rupert. abb., CLXVIII, 320.--Praedicatores designantur per aquas: Bruno Carthus, CLII, 941 .--Assimilantur aquis: Petrus Lombard., CXCI, 194 .--Aquae superiores bonos salvandos, aquae inferiores malos damnados significant: Hugo de S. Victore, CLXXV, 637 .
 
 
-[0163] {#pl.219.0163}
+[163] {#pl.219.163}
 AQUILA Joannes evangelista aquilae comparatur; S. Gregorius Magn., LXXVI, 815 ; Alcuin., CI, 1133 ; Raban. Maur., CX, 694 ; CXII, 862 ; S. Petr. Damian., CXLIV, 857 ; Rupert. abb., CLXVII, 1681 .--Aquilae, sancti: S. Eucher., L, 748 .--In Scriptura sacra vocabulo aquilae subtilissimae sanctorum intelligentiae et Joannes apostolus et evangelista designantur: Raban. Maur., CX, 694 .--Aquila, Joannes evangelista, anima, sublimis hujus saeculi potestas, anima electorum, id., CXII, 862 ; Garner. de S. Victore, CXCIII, 69 .--Aquilae comparatur anima: S. Bruno Herbipol., CXLII, 368 .--Aquilae comparantur patres antiqui: S. Gregor. Mag., LXXVI, 623.
 AQUILO aliquando electus ad fidem conversus: Raban. Maur., CXII, 860 .
 ARBOR, homo a frueto operum: S. Eucher., L, 742.--Adam arbori comparatur: Alan. de Insulis, CCX, 246 .--Arbor perfectus quilibet in fide: Rab. Maur., CXII, 865 .--Arbores typus in sanctitate eminemium: yen. Godefrid. abb., CLXXIV, 31 .--Arbor qui sublimia appetunt: Garner. de S. Victore, CXCIII, 333 .--Homo arbor inversa: Guerric., CLXXXV, 107 .
@@ -877,7 +876,7 @@ ASINUS, fidelis anima: Garner. de S. Victore, CXCIII, 88 .
 ASTRA, viri sancti in Ecclesia: Raban. Maur., CXII, 867 .
 
 
-[0164] {#pl.219.0164}
+[164] {#pl.219.164}
 ATRIUM amplitudo fidelium, prophetae et apostoli, ibid., 868.--Atrium tabernaculi significat vitam patriarcharum; Rupert. abb., CLXVII, 746 .--Atrium tabernaculi exterius denolat incipientes et novitios: Adamus Scot., CXCVIII, 706 .--Atria significant cos qui jam in penetralibus sunt Ecclesiae: Raban. Maur., CXI, 390.
 AUCEPS Concionator est apostolicus auceps qui animos juvenum per acta volantes calamo divini sermonis attingit: S. Petrus Chrysolog., LII, 498.
 AURIGA, quilibet praedicator: Raban. Maur., CXII, 871 .
@@ -901,7 +900,7 @@ BUCCINA, praedicatores: Raban. Maur., CXII, 877 .
 BUTYRUM, doctrina patriarcharum, ibid., 878.
 
 
-[0165] {#pl.219.0165}
+[165] {#pl.219.165}
 BUXUM. Per buxum significantur qui quamvis ad alta virtutum non surgant, neque fructum faciant, parentum tamen fide semper virent: Wolbero abb., CXCV, 1275 .
 CALAMUS, quilibet praedicator: Raban. Maur., CXII, 879 .--Calamus, doctorum peritia, scriptores sacri eloquii: Garner. de S Victore, CXCIII, 425 .
 CALCATORES sunt apostoli: Rupert. abb., CLXVIII, 279.
@@ -928,7 +927,7 @@ CATULUS, apostoli: Raban. Maur., CXII, 889 . Apostoli catuli leaenae: S Gregor. 
 CEDRUS, altitudo sanctorum: Raban. Maur., CXII, 891 .--Cedrus prophetas atque apostolos signat, id., CXI, 517 . Cedri apostoli: S. Bruno Herbipol., CXLII, 161 ; Rupert. abb., CLXVIII, 641, 838.--Apostolici viri, ibid., 838.--Doctores, ibid. 641, 838.--Praelati, ibid. 641.--Martyres: S. Bruno Herbipol., CXLII, 306 .--Martyres recte comparantur cedris, in Ecclesia Christi in altissima sunt cacumina constituti: Cassiodor., LXX, 582 .--Cedri excelsioris potentiae viri: S. Eucher., L, 742 .--Cedri Libani dicuntur reges: S. Bruno Herbipol. CXLII, 128 .
 
 
-[0166] {#pl.219.0166}
+[166] {#pl.219.166}
 CERVA, doctores. Raban. Maur., CXII,--Doctores signantur per cervas: Rupert. abb., CLXVIII, 1166 .
 CERVUS, sancti: S. Eucher., L, 748.--Anima fidelis, antiqui patres, magni contemplatores, sancti: Raban. Maur., CXII, 893 .--Cervus fidelem multis rationibus significat: Petr. Lombard, CXCI, 415 .--Per cervos designantur antiqui Patres: S. Greg. Mag., LXXXIX, 501 ; Rupert abb., CLXVIII, 863.--Patriarchae et prophetae. Alan. de Insul., CCX, 68 .--Praedicatores: S. Bruno Herbipol., CXLII, 116 .--Alacres spiritu: Gillebert. CLXXXIV, 68 .
 CILICIUM, typus hominis poenitentis: Rab. Maur. CXI, 343
@@ -945,7 +944,7 @@ COLLUM sponsae significat praedicatores: S. Gregor. Mag., LXXIX, 534 .--Sublimem
 COLOR purpureus designat afflictiones status conjugalis: Adam. Scot., CXCVIII, 729 .--Color sapphirinus clericos significat, ibid., 727 .--Color viridis laicos, ibid.
 
 
-[0167] {#pl.219.0167}
+[167] {#pl.219.167}
 COLUMBA, simplex: Raban. Maur., CXII, 898 .--Columba propter simplicitatem figurat animam Christi sponsam: S. Gregor. Mag., LXXIX, 498 .--Columba in foraminibus petrae designat simplicem animam in volueribus Christi roboratam, ibid., 499 .--Columba emissa a Noe significat praedicatores evangelicos: Rupert. abb., CLXVII, 357 .--Apostoli columbae ad fenestras suas: S. Gregor. Mag., LXXVI, 1006 , 1095 .--Columbae ad fenestras suas sunt praelati Ecclesiae: Wolbero abb., CXCV, 1149 .
 COLUMNA nubis et ignis designat praelatos modo terrore pravos modo lenitate bonos, temperantes: Adam. Scot., CXCVIII, 786.--Columnae dicuntur animae justorum: Wolbero abb., CXCV, 1027 .--Apostoli dicuntur columnae: S. August., XXXVI, 950 ; XXXVII, 1831; Raban. Maur., CXII, 898 ; S. Bruno Herbipol., CXLII, 283 .--Apostoli dicti sunt columnae quae passione Domini nutaverunt, resurrectione firmitae sunt: S. Augusti., XXXVI, 950 .--Apostoli sunt columnae Dei, id, XL, 692 .--Columnae Ecclesiae: S. Ambros., XV, 1264 ; S. August., XXXIII, 853 ; S. Paulin. Aquileiens., XCIX, 483 .--Apostoli signantur per columnas tabernaculi: S. Gregor. Mag, LXXVI, 964 .--Columnis merito apostoli comparantur: Cassiodor., LXX, 357 .--Doctores Ecclesiae columnae sunt: Gillebert., CLXXXIV, 90 .--Doctores designantur per columnas argenteas: Cassiodor, LXX, 1070 .--Columnae argenteae apostolos signant: S. Petrus Damian., CXLIV, 727 .--Patriarchae sunt columnae Judaeorum: Rupert. abb., CLXVII, 1494 .--Columna, praedicatores: Raban. Maur., CXII, 898 .--Columnae in porticu templi Salomonis apostolos et doctores cunctos spiritales significant, fortes nimirum fide atque opere et contemplatione ad superna erectos: Rabanus Maur., CLX, 433 .--Columnae quibus tentorium suspendebatur sancti doctores sunt, quorum caput est Christus, id., CVIII, 178.--Columnae quilibet fortis contra tentamenta diaboli, summi praedicatores, evangelistae: Garner. de S. Victore, CXCIII, 411 .--Columnae in altum sustollentes et sustinentes tentoria sunt Ecclesiae doctores et praedicatores: Adam. Scot., CXCVIII, 695 , 707 .
 COMAE, catervae sanctorum: Raban. Maur., CXII, 900 .--Comae capitis quod est Christus sunt prophetae vel apostoli: Wolbero abb., CXCV, 1192 .
@@ -972,7 +971,7 @@ CURRUS, coetus sanctorum, praelatus mansuetus: Raban. Maur., CXII, 905 .
 CUSTODES. Apostoli dicuntur Ecclesiae custodes: S Bernard., CLXXXIII, 1156 .--Custodes murorum Jerusalem: Philipp. de Harveng, CCIII, 970 .--Doctores, custodes: Raban. Maur., CXII, 905 .--Custodes civitatis: Cassiodor., LXX, 1081 ; Gillebert., CLXXXIV, 236 .--Pastores dicuntur custodes et cultores vineae: Bernard., CLXXXIII, 409 .--Praelati, custodes civitatis, id., CLXXXIV, 1232 .
 
 
-[0168] {#pl.219.0168}
+[168] {#pl.219.168}
 CYATHI, humiles doctrinae: Raban. Maur., CXII, 896 .
 CYPHUS, auditores in Ecclesia Christi, ibid., 895.
 CYPRUS in Ecclesia quaevis sancta est anima: Wolbero abb., CXCV, 1172 .
@@ -999,7 +998,7 @@ EBRIETAS, interna satietas sanctorum, id., CXII, 914 .
 EBUR, vita sanctorum Patrum, ibid., 913.
 
 
-[0169] {#pl.219.0169}
+[169] {#pl.219.169}
 ELIM. Duodecim apostoli figurantur per duodecim fontes Elim: S. Ambros., XVII, 18 ; Raban. Maur., CXI, 367 ; S. Bruno Astensis, CLXIV, 267 ; Rupert. abb., CLXVII, 655 ; Petr. Lombard., CXCI, 1019 .--Duodecim fontes Elim et septuaginta palmae designant Christiani gregis doctores; nempe duodecim apostolos et septuaginta discipulos: S. Ambros., XVII, 18 .
 EQUUS, apostoli: Raban. Maur., CXII, 916 .--Praedicator., ibid., 916 ; Garner., CXCIII, 87 .--Corpora electorum, ibid., CXCIII, 87 .--Vir sanctus: S. Eucher., L, 752 ; Raban. Maur., CXII, 916 .--Equi, concionatores: Rupert. abb., CLXVIII, 1174 .--Praedicatores: Raban. Maur. CXI, 213; Rupert. abb, CLXVIII, 219.--Sancti. Rupert. abb., CLXVIII, 1173 ; Wolbero abb., CXCV, 1064 .
 ERINACIUS, timens Deum: S. Eucher., L, 751.--Erinacii, poenitentes: Raban. Maur., CXII, 917 .
@@ -1029,7 +1028,7 @@ FIRMAMENTUM, apostoli: S. August., XXXIII, 853 ; S. Bruno Herbipol., CXLII, 100 
 FLORES, animae bonum inchoantes: Garner. de S Victore, CXCIII, 347 .--Apostoli boni sunt flores qui diversorum scriptorum atque operum suorum fuderunt odorem: S. Ambros., XV, 1276 .
 
 
-[0170] {#pl.219.0170}
+[170] {#pl.219.170}
 FLUMEN, genus humanum, Raban. Maur, CXII, 933 .--Praedicatores, ibid., Garner. de S. Victore, CXCIII, 295 .--Apostoli, flumina vocem suam elevantia: S. August., XXXVII, 1187.--Per flumina antiquorum Patrum dicta nuncupantur: S. Gregor. Mag., LXXVI, 71.--Flumina dicuntur praedicatores: S. Bruno Carthus., CLII, 656 , 681.--Principes, ibid., 730 .--Flumina significant homines. Rupert., abb., CLXVIII, 1202 .
 FLUVIUS, decursio humani generis, dicta Patrum: Garner. de S. Victore, CXCIII, 291 .--Fluvii terrae sunt sapientes mundi: Rupert., CLXVIII, 637.--Quatuor evangelistae in quatuor fluviis paradisi adumbrati: S. Petrus Damian., CXLIV, 572 , 790 --Fluvio assimilantur S. praedicatores. S. Gregor. Mag., LXXVI, 828 .--Praelati significantur per fluvium Tigrin: Adam. Scot., CXCVIII, 618 .
 FOLIUM. Folio comparatur homo qui ab arbore cecidit in paradiso: S. Eucher., L, 742.
@@ -1051,7 +1050,7 @@ GENAE, sancti martyres, summi sacerdotes, boni operatores, pudibundi praelati, i
 GENUA Christi sunt apostoli: S. Bruno Carthus., CLII. 1223 ; Vener. Godefrid., CLXXIV, 466 .--Adoratores Christi signantur per genua: Rupert., abb., CLXVII, 1497.
 
 
-[0171] {#pl.219.0171}
+[171] {#pl.219.171}
 GIGAS, sanctus, praelati, principes terrae, fortis: Raban. Maur., CXII, 946 .
 GLEBAE, viri sancti, ibid., 945.--Per charitatem uniti, diversi electorum ordines: Garner. de S. Victore, CXCIII, 248 .
 GRAMINA, auditores: Raban. Maur., CXII, 943 .
@@ -1089,7 +1088,7 @@ JANITORES dicuntur apostoli: Vener. Godefrid., CLXXIV, 727 .
 JANUA, omnes electi: Raban, CXII, 965 .
 
 
-[0172] {#pl.219.0172}
+[172] {#pl.219.172}
 JERUSALEM, Ecclesia praesens Christi, ibid., 965--Jerusalem congregationem justorum denotat aut animam: Vener. Godefrid., CLXXIV, 21 , 159 .--Per amorem Dei sanctus quisque Jerusalem civis efficitur: S. Gregor. Mag., LXXIX, 597 .
 JORDANIS, ordo baptizatorum: Raban. Maur., CXII, 971 .
 JUDICES, apostoli: Rupert. abb., CLXVII, 1279 .--Praelati Ecclesiae: Raban. Maur., CXII, 973 .
@@ -1115,7 +1114,7 @@ LEO animal sancti Marci: S. Paulin. Aquileiens., XCIX, 496 ; S. Greg. Mag., LXXV
 LEVITAE fuerunt clericorum figura. S. Ivo Carnotens. CLXII, 513 .
 
 
-[0173] {#pl.219.0173}
+[173] {#pl.219.173}
 LIBANUS significat templum: Rupert. abb., CLXVIII, 927.--Libanus, potentes saeculi, ibid., 897.
 LIGNUM, anima humana: Garner. de S Victore, CXCIII, 329 .--Cor hominis: Raban. Maur., CXII, 985 .--Exempla Patrum: Garner. de S. Victore, CXCIII, 329 .--Justus: S. Eucher., L, 742 ; Raban. Maur., CXII, 985 ; Garner. de S. Victore, CXCIII, 329 .--Fortes mentes Patrum, ibid., 329 .--Poenitentes: Raban. Maur., CXII, 986 .--Viri sancti, ibid., 986 .--Ligna Libani sunt homines sancti: Rupert. abb., CXXVIII, 881.--Doctores Ecclesiae per ligna Cethim significati: S. Petr. Damian., CXLIV, 579 .
 LILIUM, perfecti: Raban. Maur., CXII, 986 .--Lilium bene redolens sanctorum vita: Garner. de S. Victore, CXCIII, 421 .--Lilium inter spinas dicitur fidelis anima inter filias malitiae: Wolbero abb., CXCV, 1094 .--Lilia dicuntur imitatores Christi: Gillebert., CLXXXIV, 141 .--Lilia sunt justi: Guerric. abb., CLXXXV, 182 .--Lilia munditiam bene viventium denotant: Richard., de S. Victore, CXCVI, 474.
@@ -1148,7 +1147,7 @@ MAXILLAE Ecclesiae sunt patriarchae: Rupert. abb., CLXVIII, 1380.--Apostoli nati
 MEDIATOR inter Deum et hominem est praelatus: Petr. Cantor, CCV, 175 .
 
 
-[0174] {#pl.219.0174}
+[174] {#pl.219.174}
 MEDULLA, nobilitas regia: Garner. de S. Victore, CXCIII, 219 .
 MEL, animae sanctae: Raban. Maur., CXII, 997 .--Mel designat fidelium vitam: Alanus de Insulis, CCX, 240 .
 MEMBRA, teneri in Ecclesia: Raban. Maur., CXII, 997 .--Sancti membra Christi: S. Ambros., XIV, 1043 .--Apostoli praestantiora et actuosa sunt membra Christi, ibid., 1159 .--Episcopi sunt membra corporis Christi: S. Agobard., CIV, 267 .
@@ -1172,7 +1171,7 @@ NAVICULA denotat congregationem spiritualem: Ven. Godefrid., CLXXIV, 909 .--Anim
 NAVIS, anima, cor hominis, antiqui Patres, rectores: Raban. Maur., CXXII, 1004.--Navi similis est vita humana: Petr. Cantor, CCV, 40 .--Sancti Patres comparantur navibus poma portantibus: S. Gregor. Magn., LXXV, 884 , 886.--Naves signili ant animas se et alios salvantes: Vener. Guibert. abb., CI VI, 325 .
 
 
-[0175] {#pl.219.0175}
+[175] {#pl.219.175}
 NERVUS, animae virtutes: Raban. Maur., CXII, 1005 .
 NIDUS, requies excelsa sanctis: S. Eucher., L, 748.--Viri sancti, animus: Raban., Maur, CXII, 1006 .
 NIX, vir sanctus, ibid., 1006.--Sublimia corda sanctorum: Garn. de S. Victore, CXCIII, 63 .
@@ -1198,7 +1197,7 @@ OSTIUM, contemplativi, ordo auditorum: Raban Maur, CXII, 1014 .--Praedicatores, 
 OVES, populi fideles: S. Eucher., L, 752.--Simplices et mansueti: Raban. Maur., CIX, 405 .--Electus populus christianus, id., CXI, 201.--Subjecti, id., CXII, 1014 .--Homo redemptus, boni, ibid. 1015 . Simplices quique: Garner. de S. Victore, CXCIII, 105 .--Martyres recte comparantur ovibus: Cassiodor., LXX, 313 .--Fideles sunt oves propter mansuetudinem; S. Bernard; CLXXXIII, 1153 .--Oves domus Israel, innocentes sunt animae: Vener. Godefrid. abb., CLXXIV, 195 .
 
 
-[0176] {#pl.219.0176}
+[176] {#pl.219.176}
 PACIFICUS, sanctus quisque, praedicatores, amatores concordiae: Raban. Maur., CXII, 1016 .
 PALEAE, viri sancti, ibid., 1018.
 PALMA, justus, ibid., 1017; Garner. de S. Victore, CXCIII, 556 .--Septuaginta palmae designant septuaginta discipulos: S. Ambros., XVII, 18 ; S. Maximus Taurin., LVII, 320 .--Martyres significantur per palmam: Rupert. abb., CLXVII, 655 .
@@ -1231,7 +1230,7 @@ PILI, humilitas poenitentium: Raban. Maur., CXII, 1028 .
 PISCATORES, apostoli vel doctores: S. Eucher., I., 756.--Apostoli, piscatores hominum: S. August., XXXVI, 781 .--Piscatores, praedicatores: Raban. Maur., CXII, 1030 .
 
 
-[0177] {#pl.219.0177}
+[177] {#pl.219.177}
 PISCIS, homines fideles, potestas sacerdotalis et regia: Raban. Maur., CXII, 1030 .--Pisces, sancti: S. Euch., L, 742.
 PLANTA, primus justus Abel: Garner. de S. Victore, CXCIII, 258 .
 PLATANI, viri sancti, quilibet contemplativus: Rab. Maur., CXII, 1020 .
@@ -1266,7 +1265,7 @@ RELIQUIAE. Apostoli sunt reliquiae Jacob: Rupert. abb., CLXVIII, 593.
 REX, praedicator, vir sanctus, praelati: Raban Maur., CXI, 1037 .--Apostoli, praedicatores, viri sancti: Garner. de S Victore, CXCIII, 147 .--Reges sunt apostoli sive alii sancti qui et seipsos primum et deinde Ecclesiam sibi subditam bene regere sciunt: Rabanus Maur., CXI, 708 ,--Concionatores dicuntur reges: Rupert. abb., CLXVIII. 980 .
 
 
-[0178] {#pl.219.0178}
+[178] {#pl.219.178}
 RHINOCEROS, fortis quique: S. Eucher., L, 748.--Potens in hoc saeculo: Garnerius de S. Victore, CXCIII, 121 .
 RIVUS, praedicatores: Garn. de S Victore, CXCIII, 296 .--Rivi, praedicatores, populi, fideles: Raban. Maur., CXII, 1040 .
 ROS significat doctrinam apostolorum: Rupert abb., CLXVIII, 494 .--Praedicatorum: Rabanus Maurus, CXI, 328
@@ -1306,7 +1305,7 @@ SILVA, mundus iste, mens humana, ibid. 1054.
 SINAPIS, fidelis viri fortitudo: Garner. de S. Vict., CXCIII, 430 .
 
 
-[0179] {#pl.219.0179}
+[179] {#pl.219.179}
 SINDO, mens pura: Raban. Maur., CXII, 430.
 SINUS, mens nostra, quod nostrum est, ibid., 1054.
 SION. Anima infirma et nondum perfecta Sion vocatur: Adam. Scot., CXVIII, 298 .
@@ -1342,7 +1341,7 @@ TONITRU, quilibet praedicator, ibid., 1068.
 TOPAZION, viri sancti, ibid. --Multis virtutibus plenus: Garner. de S. Victore, CXCIII, 354 .
 
 
-[0180] {#pl.219.0180}
+[180] {#pl.219.180}
 TORRENS, praedicatores: S. Eucher., L, 742; Raban. Maur., CXII, 1068 ; Garner. de S. Victore, CXCIII, 237 .
 TRABS, apostoli: Raban. Maur., CXII, 1063 .
 TRECENTI. Praedicatores significantur per trecentos viros qui erant cum Gedeon: Rupert. abb., CLXVIII, 168.
@@ -1376,7 +1375,7 @@ VIGILES, sunt sancti apostoli et caeteri doctores Ecclesiae: Cassiodor., LXX, 10
 VINEA, populi fideles: Raban. Maur., CXI, 507 , CXII, 1079 ; S. Bernard., CLXXXIII, 934 .--Anima virtutibus fecunda: Garner. de S. Victore, CXIII, 341 .--Vinea florens, novitii in religione: S. Bernard., CLXXXII, 1083 .--Vinea quae floruit designat provectiores: S. Bernard., CLXXXIII, 1083 .--Vineae custodes fuerunt patriarchae et prophetae et reges et duces: Rupert. abb., CLXVIII, 958.--Animae per vineas significantur: S. Bernard, CLXXXIII, 1056 .--Vineis comparantur Spiritu ferventes; ibid., 1070 .--Primi fideles comparantur vineis florentibus, ibid., 1068 .--Apostoli, locata vinea et ab eisdem culta: S. Gregor. Mag., LXXIX, 545 .
 
 
-[0181] {#pl.219.0181}
+[181] {#pl.219.181}
 VINITORES dicuntur praedicatores: Rupert. abb., CLXVIII, 48.--Praelati Ecclesiae, ibid., --Viri apostolici: Rupert., CLXVIII, 48.
 VINUM, contemplativus quisque: Raban. Maur., CXII, 1078 .
 VIOLAE, confessores: S. Eucher, L, 742.
@@ -1410,7 +1409,7 @@ ABENA, populus gentilis: Raban. Maur, CXII, 949 .--Infideles infructuosi, ibid. 
 ARIES, ducatus sequentium populorum: Garner. de S. Victore, CXCIII, 103 .
 
 
-[0182] {#pl.219.0182}
+[182] {#pl.219.182}
 ARMENTA Armentorum nomine possunt Judaicae plebis Synagogae designari quae jugum legis traxere, et lac simplicis doctrinae suis auditoribus praebuere: Raban. Maur., CIX, 404 .
 ARUNDO, gentilis populus: id., CXII, 949 .
 ASINA. In asina figuratur populus gentilium nunc Christo subditus: S Ambros., XIV, 416 --Synagoga, asina: Raban. Maur., CXII, 868 .--Gentiles significantur per asinam: Rupert. abb., CLXVII, 347 .--Asina Balaam sermone humano loquens, figura conversionis gentium: S. Paulin. Nolan., LXI, 200 .--Asina Balaam typum gentilitatis tenet: Raban. Maur., CXII, 731.
@@ -1446,7 +1445,7 @@ CLAUDICANTES Judaei qui Vetus Testamentum carnaliter tenentes, Novi gratiam resp
 COELUM populi Judaici dicuntur: Garner. de S. Victore, CXCIII, 30 .
 
 
-[0183] {#pl.219.0183}
+[183] {#pl.219.183}
 COLUMNA, principes Judaeorum: Raban. Maur., CXII, 899 .
 CONCUBINAE. Judaei per David concubinas designantur: S. Petr. Damian., CXLIV, 287 .
 CONJUX. Gentilitas est virgo et conjux: Rupert. abb., CLXVIII.
@@ -1483,7 +1482,7 @@ GELU. Frigida Synagoga dicitur gelu: Raban. Maur., CXII, 943 .
 GENS, plebs Judaica, gentiles et gentiliter viventes, ibid., 944.
 
 
-[0184] {#pl.219.0184}
+[184] {#pl.219.184}
 GENTILES et Judaei incipientes credere significantur per Tyrum, Sidonem et Gomorrham: Rupert., CLXVIII, 1516 .
 GLACIES Frigida Synagoga dicitur glacies: Raban. Maur., CXII, 940 .
 GLEBAE, dura corda infidelium, ibid., 945.--Collectiones singulorum ordinum in Judaea, glebae: Garner. de S. Victore, CXCIII, 248 .
@@ -1522,7 +1521,7 @@ NAUFRAGUS. Infidelis saepe in Psalmis sub nomine naufragi nuncupatus: S. Hilariu
 NAVIS. Christus Petri navem elegit, Moysis deserit, hoc est, spernit Synagogam perfidam, fidelem assumit Ecclesiam: S. Ambros., XVII, 677 .
 
 
-[0185] {#pl.219.0185}
+[185] {#pl.219.185}
 NEBULA implens domum Domini superbos Judaeorum pontifices ac doctores insinuat: Raban. Maur., CIX, 185 .--Corda infidelium nebula, id., CXII, 1005 .
 NIX, corda infidelium, ibid., 1006.
 OCCIDENS, infidelitas, ibid., CXII, 1010
@@ -1571,7 +1570,7 @@ UBERA. Judaei et gentiles ubera: Garner. de S. Victore, CXCIII, 221 .
 UNICORNES Judaei dicti sunt quia unicum Testamentum accipiunt: Cassiodor., LXX, 200 ; S. Bruno Carthus., CLII, 747 .
 
 
-[0186] {#pl.219.0186}
+[186] {#pl.219.186}
 UTERUS vocatur Synagoga: Raban. Maur., CXII, 1066 .
 VACCA. Vaccae significant plebem Judaeorum: S. August., XXXVII, 1362.--Judaei dicuntur vacca: Raban. Maur., CXII, 1072 .
 VELLUS significat populum Judaeorum: S. Bruno Carthus., CLII, 992 ; Rupert. abb., CLXVII, 1036 .
@@ -1607,7 +1606,7 @@ ANIMAL, homo carnalis: S. Eucher., L, 752.--Animalia brutos homines significant 
 ANTICHRISTUS, caput omnium iniquorum: S. Agobard. Lugdun., CIV, 69 .--Cauda Behemoth.: S. Gregor. Mag., LXXVI, 646.--Cerastes et Coluber, ibid., 596; Alcuin., C, 564.--Homo a diabolo assumptus: S. Gregor. Mag., LXXVI, 648, 700, 709.--Homo damnatus: ibid., 428.--Homo peccator ibid., 486.--Diaboli gladius, ibid., 726.--Leo in cubili suo: Cassiodor., LXX, 88 .--Rex superbiae: S. Gregor. Mag., LXXVII, 741 .--Vas damnatum. ibid., 93.--Vas diaboli, id., LXXVI, 428, 716.--Antichristus capiti aspidis et linguae viperae assimilatus est: id., LXXV, 1090 .
 
 
-[0187] {#pl.219.0187}
+[187] {#pl.219.187}
 APIS, immundus peccator, detractores: Raban. Maur., CXII, 859 .
 AQUA, voluptates reproborum, ibid., 860.--Aquae nomine peccatores populi intelliguntur: S. Augustin., XXXVII, 1644.--Aquae contradictionis sunt populi persequentes: id.; ibid., 1865.--Aquas et abyssos impios debemus accipere: Cassiodor., LXX, 730 .
 AQUILA Philosophos et sophistas signat: Hugo de S. Victore: CLXXV, 378 .
@@ -1631,7 +1630,7 @@ BABEL turris aedificatores typus superborum: Adam. Scot., CXCVIII, 813 .
 BABYLON, mundum istum significat: S. August., XXXVI, 336 ; XXXVII, 1659; Alan. de Insulis, CCX, 248 .--Babylon et Jerusalem figurae justorum et reproborum: S. August., XXXVI, 773 .--Babylon regem diabolum, Jerusalem, regem habet Christum: S. August., XXXVI, 773 .--Babylon incepit a Cain, Jerusalem ab Abel, ibid., 733, 773 .--Quinam ad Babylonem, quinam ad Jerusalem pertinent, ibid., 733.--Babylon, typus societatis iniquorum: S. August., XXXVII, 337.--Babylon civitas diaboli dicitur, id., XLI, 550 ; XLIII, 56 .--Babylon, habitatio terrena et flumina ejus sunt omnes illecebrae temporales, sive in moribus, sive in opinionibus: S. Prosper Aquitan., LI, 390 .--Babylon dicitur civitas reproborum, mens prava, impii: Raban. Maur., CXII, 872 .--Filia Babylonis misera, ipsa est eadem quae Babylon; quae in propagine sua et mater et filia est; mater generando, filia succedendo, infelix utique et misera quae ad perditionem generatur et generat: S. Prosper Aquitan, LI, 392 , 396 .
 
 
-[0188] {#pl.219.0188}
+[188] {#pl.219.188}
 BABYLONIA civitas, societas est omnium perditorum et ipsa regnum habet terrenum: S Augustin., XXXVI, 208 .--Per amorem saeculi omnis iniquus in Babyloniae structura operatur: S. Gregor. Mag., LXXIX, 597 .
 BESTIA, mens irrationabilis, societas reproborum, simplices quilibet, increduli: Raban. Maur., CXII, 875 .--Bestiae, homines feri: S. Eucher., L, 748--Bestiae, turba praedicatorum Antichristi, mens irrationabilis: Garner. de S. Victore, CXCIII, 106 .
 BOS, luxuriosorum dementia: id.; ibid., 94.--Boves, stultorum vecordia; vita unius cujusque operantis: S. Eucher., L, 752.--Bobus comparatur luxuriosorum dementia, vel diabolus in membris, id est, haereticis: Raban. Maur., CXI, 201, 208 .
@@ -1663,7 +1662,7 @@ CIBUS, possessio hypocritarum: Raban. Maur., CXII, 893 .
 CILICIUM, grossae mentes hominum, ibid., 894.--Cilicia, typus hominis poenitentis, id., CXI, 343 .
 
 
-[0189] {#pl.219.0189}
+[189] {#pl.219.189}
 CINIS humanae fragilitatis inanitatem significat, ibid., 280. Cinis peccatorum est figura, ibid., 1222. Cinis, peccator: id., CXII, 895 .
 CISTERNA, mens prava, ibid., 896.--Haeretici cisternae sunt: S. Bruno Astens., CLXIV, 289 .
 CIVITAS dicitur cogitationes pravorum: Garner. de S. Victore, CXCIII, 389 .--Anima peccatrix dicitur civitas sanguinum: Rupert. abb., CLXVIII, 570 .
@@ -1702,7 +1701,7 @@ ELEPHAS significat peccatorem immanem sceleribus, et facinorum deformitate squal
 EQUUS, irrationalis quique: S. Eucher., L, 752.--Carnalis potentia: Raban. Maur., CXI, 213.--Impius, caecus, persecutor, forma haereticorum, Antichristus, libidinosus, superbi et divites, id., CXII, 916 . Equi peccatores intelliguntur et luxuriosi homines, id., CXI, 213.--Equi nomine improborum vita signatur: Rupert. abb., CLXVIII, 1173 .
 
 
-[0190] {#pl.219.0190}
+[190] {#pl.219.190}
 ERINACII, gens invalida qui fecerunt sibi domos in petris: S. Eucher., L, 751.
 EVA nostra, caro nostra: S. Bernard., CLXXXIII, 459 .
 FACIES, praescientia Antichristi: Raban. Maur., CXII, 920 .
@@ -1744,7 +1743,7 @@ GUTTA. Guttae sententiae haereticorum: Raban. Maur., CXII, 947 .--Haeretici rori
 HAERETICI mente corrupti: S Eugypp. abb., LXII, 763 . Semper discordes, ibid., 597. Haeretici sunt Antichristi, ibid., 779.--Ut hydrae capita: Rupert. abb., CLXVIII, 919.--Versipelles et hypocritae: S. Bernard., CLXXXIII, 1091 . 1093 .--Vulpes comprehendendae: Joannes Algrinus, CCVI, 316 .--Haeretici dicuntur aqua turbida: S. Bruno Carthus, CLII, 1392 . Feroces, imo ferae in Ecclesia Dei, ibid., 965 .--Lupi rapaces: Rupert. abb., CLXX, 318 .--Tauri cervicosi: S. Bruno Carthus, CLII, 965 .--Venenum aspidum: Hildebert. Cenoman., CLXXI, 698 .--Vulpeculae vineam Domini demolientes: Rupert. abb., CLXX, 215.--Vulpes: S. Bernard., CLXXXII, 677 ; Wolbero abb, CXCV, 1118 .--Haeretici comparantur adulteris: Rupert. abb., CLXVIII, 1077 .--Serpentibus: S. Bruno Carthus., CLII, 1372 .--Haeretici per Samsonis vulpes designantur: Alanus de Insulis, CCX, 212 .--Haeretici fodiunt puteum calumniae et discidii: Gillebert. abb., CLXXXIV, 196 .
 
 
-[0191] {#pl.219.0191}
+[191] {#pl.219.191}
 HASTA dicitur doctrina haereticorum: Raban. Maur., CXII, 948 --Hastae saeviens pravorum persecutio: Garner de S. Victore, CXCIII, 327 .
 HERBA dicuntur carnales, ibid., 419.
 HERODES, simulatores: Raban. Maur., CXII, 961 .
@@ -1779,7 +1778,7 @@ LEO, crudelis quique Antichristus, ibid., 983.--Antichristus, raptor quilibet: G
 LEPRA. In leprae inspectione varii haeretici figurantur: S. Prosper Aquitan., LI, 774 .--Haereticorum amaritudo significatur per mortem in lepra: Rupert. abb., CLXVII, 1263 .
 
 
-[0192] {#pl.219.0192}
+[192] {#pl.219.192}
 LEPROSI, haeretici: Raban. Maur., CXII, 985 ; Rupert. abb., CLXVII, 803 .
 LEPUS, quilibet iniquus et tamen doctus in lege: Rab. Maur., CXII, 984 .
 LIBIDINOSI peccatores terrae dicuntur: Petr. Cantor, CCV, 46 .
@@ -1810,7 +1809,7 @@ MUSCAE significant Aegyptios propter sordes: Rupert. abb. CLXVII, 1396 .--improb
 MUSTELA, vita pravorum: Rabanus Maurus, CXII, 1004 .
 
 
-[0193] {#pl.219.0193}
+[193] {#pl.219.193}
 MYRICA, vita impii, ibid., 999.
 NAVES dicuntur mundi amatores, ibid., 1004.
 NEMUS, vita pravorum, ibid., 1005.
@@ -1851,7 +1850,7 @@ PISCIS, homines curiosi, ibid., 1030.--Pisces, peccatores: S. Eucher., L, 742.--
 PLATEA, gloriae impiorum: Raban. Maurus, CXII, 1020 .
 
 
-[0194] {#pl.219.0194}
+[194] {#pl.219.194}
 PLUMBUM, peccatorum pondere pressus: Garner de S. Victore, CXCIII, 318 .
 PORCI dicuntur immundi homines atque luxuriosi. Raban. Maur., CXI, 206 .--Contemptores veritatis, homines mali, id., CXII, 1032 .--Libidinosus porco comparatur: Petrus Cantor, CCV, 265 .
 PORTA, doctrinae haereticorum, doctores iniqui: Rab. Maur., CXII, 1031 .--Doctores mali: Garn. de S. Vict., CXCIII, 402 .--Portae nomine haeretici et falsi doctores exprimuntur: Raban. Maur., CXI, 385 ; S. Bruno Herbipol., CXLII, 71 .
@@ -1894,7 +1893,7 @@ SPIRITUS, appetitus peccatoris, superbia hominis, ibid.
 SPOLIA, peccatores, ibid., 1059.
 
 
-[0195] {#pl.219.0195}
+[195] {#pl.219.195}
 STAMNUM, simulator sanctitatis: Garn. de S. Vict., CXCIII, 318 .
 STELLA, hypocritae: Raban. Maur., CXII, 1052 .--Stellae, hypocritarum fictio: Garner. de S. Vict., CXCIII, 41 .
 STELLIO, pravus quilibet: Rabanus Maurus, CXII, 1052 .
@@ -1940,7 +1939,7 @@ VINEA, vita negligentis, hypocrita, ibid., 1079; Garner. de S. Victore, CXCIII, 
 VINUM dicitur damnatorum voluptates: Ven. Guibert., CLVI, 228 .
 
 
-[0196] {#pl.219.0196}
+[196] {#pl.219.196}
 VIPERA, pravi homines: Garner. de S. Victore, CXCIII, 128 .
 VIR, error animae, haeretici: Raban. Maur., CXII, 1080 .
 VIRGO, mens prava, ibid.
@@ -1978,7 +1977,7 @@ AMOR est porta mortis vel vitae: Adam. Scot., CXCVIII, 809 .
 AMPHORA, modus in contemplatione: Raban. Maur., CXII, 858 .--Amphora vini initium designat charitatis: S. Gregor. Magnus, LXXIX, 46 .
 
 
-[0197] {#pl.219.0197}
+[197] {#pl.219.197}
 ANAGLIPHA, varietates bonorum operum: Raban. Maur., CXII, 859 .
 ANIMA humana, doctrina, intentio, ibid., 852.--Anima, id quod charius amatur, mentis intentio: Garner. de S. Victore, CXCIII, 157 .
 ANIMALIA, cogitationes a terra suspensae: Garner. de S. Victore, CXCIII, 93 .
@@ -2007,7 +2006,7 @@ AURORA designat humilitatem: S. Bern., CLXXXIII, 711 .
 AURUM, splendor coelestis patriae, decus bonorum spirituum, virtus charitatis, spiritualis sapientia, sublimitas temporalis, virtus patientiae, fulgor pompae saecularis: Raban. Maur., CXII, 870 .--Aurum; splendor civitatis supernae, charitas, nitor gloriae temporalis, splendor sanctitatis, ingenium: Garner. de S Victore, CXCIII, 303 .--Aurum significat fidem: S. Augustin, XXXVII, 1242.--Perfectionem virtutum: S. Bruno Carthus., CLII, 831 , 832 .--Sanctitatis excellentiam: S. Gregor, Mag., LXXVII, 39 .--Sapientiam: S. Augustin., XXXIV, 633 ; XXXVIII, 331 ; S. Gregor. Mag., LXXIX, 492 ; S. Bernard., CLXXXIV, 427 ; CLXXXV, 46 .--Cognitionem veritatis: Vener. Godefrid, CLXXIV, 684 .--Auro sapientia, argento prudentia figuratur: S. Augustin., XXXVI, 911 .--Aurum fidem significat, argentum vero facundiam sermonis: Rupert. abb., CLXVII, 1346 .
 
 
-[0198] {#pl.219.0198}
+[198] {#pl.219.198}
 AUSTER, fervor charitatis: S. August., XXXIII, 361 .--Calor fidei: S. Eucher., L, 739 .--Devotio sancta, sanctitas religiosae conversationis, secretum coeli: Raban. Maur, CXII, 869 .--Prosperitas: Gillebert., CLXXXIV, 208 .--Lenitas blandimentorum: Wolbero abb., CXCV, 1175 .
 AZIMA, puritas mentis: Raban. Maur., CXII, 872 .
 BACULUS, lex justitiae, curae pastorales, ibid., 873.--Disciplina legis, consolationis sustentatio, cura pastoralis: S. Eucher., L, 738; Garner. de S. Victore, CXCIII, 344 .
@@ -2039,7 +2038,7 @@ CANTUS. Praedicatio per cantum designatur: Wolbero abb. CXCV, 1037 .
 CAPILLUS, subtilitas cogitationum, cogitationum superflua: Rab. Maur., CXII, 884 .--Capilli sunt cogitationes subtilissimae: Rupert. abb., CLXVIII, 885.--Defluentes animi cogitationes, superabundans terrena substantia: Garner. de S. Victore, CXCIII, 163 --Cogitationes: Alan. de Insulis, CCX, 77 , 92 --Capilli capitis sunt consilia cordis: Richard. a S. Victore, CXCVI, 398 . Capilli sponsae, meditationes sanctae, ibid., 451 .
 
 
-[0199] {#pl.219.0199}
+[199] {#pl.219.199}
 CAPRA, contemplatio: Raban. Maur., CXII, 886 .
 CAPREA, contemplationem figurat: Alanus de Insulis, CCX, 92 . Caprea et hinnulus sunt dotes corporis gloriosi, ibid., 71 .--Per cervos et capreas, fides, spes et charitas intelliguntur: S. Gregor. Mag., LXXIX, 496
 CAPUT, fides, principium, initium tentationis, excellentia, intentio: Raban. Maur., CXII, 884 .--Caput mentem designat: Alanus de Insulis, CCX, 77 .
@@ -2075,7 +2074,7 @@ CIVITAS, humana conversatio, corporales sensus, ibid. --Civitas dicitur coelesti
 CLAMOR, desiderium justi · Raban. Maur., CXII, 881 .--Clamor in auribus Dei est desiderium vehemens: S Bern., CLXXXIII, 247 .
 
 
-[0200] {#pl.219.0200}
+[200] {#pl.219.200}
 CLAUSTRUM. Paradisus dicitur claustrum, id., CLXXXIV, 1058 .
 CLAVI, praecepta charitatis, ratio et intellectus: Rab. Maur., CXII, 881
 CLIBANUS, amor bonus, ibid., 894.
@@ -2109,7 +2108,7 @@ CYPHUS, doctrina coelestis, lex, ibid.
 CYPRUS, gratiae coelestis refectio, ibid., 896.
 
 
-[0201] {#pl.219.0201}
+[201] {#pl.219.201}
 DENTES, interni sensus: Raban. Maur., CXI, 1222; CXII, 907 ; Garner. de S. Victore, CXCIII, 178 .--Robora virtutum: Raban. Maur., CXII, 907 .--Dentes significant intelligentiam: Gillebert., CLXXXIV, 124 .--Exercitia spiritualia: Alan. de Insulis, CCX, 92 .
 DESERTUM, sancta conversatio, coelum: Raban. Maur., CXII, 908 .
 DEXTERA, DEXTRA, gratia, salus animae, bona actio, contemplatio, patientia, prosperitas, elatio in virtutibus, vita aeterna, favor: Raban. Maur., CXII, 909 .--Vita perpetua, id quod pro magno habetur: Garner. de S. Victore, CXCIII, 198 .--Dextra significat potentiam vel pietatem: S. Bruno Carthus., CLII, 844 .--Favorem, ibid., 944 .--Aeternalia, resurrectionem: Wolbero abb., CXCV, 1103 .--Prosperitatem: Alan. de Insul., CCX, 56 .--Dextra felicitatem designat: Rupert. abb., CLXVII, 1426 .--Dextera mystice denotat bona opera: Vener. Godefr., CLXXIV, 729 .
@@ -2145,7 +2144,7 @@ FERMENTUM, charitas, ibid.
 FERRUM, donum intellectus, praedicatio, tribulatio, sermo durus, spiritualis fortitudo, necessitas vitae praesentis, ibid., 925.--Fortitudo, jaculum praedicationis: Garner. de S. Victore, CXCIII, 342 .
 
 
-[0202] {#pl.219.0202}
+[202] {#pl.219.202}
 FESTUCA, perturbatio mentis: Raban. Maur., CXII, 925 .
 FETUS gemelli significant duo charitatis praecepta, id est, dilectionem Dei et proximi, id., CXI, 202 .
 FICUS, suavitas mentis, charitas, id., CXII, 926 .
@@ -2178,7 +2177,7 @@ FUNICULUS, fides, cogitatio nostra, subtilitas praedicationis, ibid., 937.
 FUNIS, boni eventus, asperitates saeculi, ibid., 936.
 
 
-[0203] {#pl.219.0203}
+[203] {#pl.219.203}
 GALBANUS, virtus orationis, ibid., 939.
 GALEA dicitur operatio bona, ibid., 940.
 GALILAEA quae interpretatur rota sive transmigratio facta, revelatio, significat aliquando vitae cursum: Raban. Maur., CXI, 340.--Galilaea, commutatio vitae, id., CXII, 947 .
@@ -2219,7 +2218,7 @@ INAURIS, obedientia: Raban. Maur., CXII, 970 .
 INCASTRATURAE in lateribus tabularum, virtutem designant humilitatis in montibus justorum, id., CVIII, 169 .
 
 
-[0204] {#pl.219.0204}
+[204] {#pl.219.204}
 INTESTINA, interiora mentis nostrae, id., CXII, 971 .
 IRA Dei, experientia justae ultionis, ibid., 975.
 JANUA, conscientia, misericordia, ibid., 965.
@@ -2260,7 +2259,7 @@ LINGUA, aperta locutio: Garner. de S. Victore, CXCIII, 176 .
 LINUM, subtilitas, spiritualis intellectus: Raban. Maur., CXII, 987 .
 
 
-[0205] {#pl.219.0205}
+[205] {#pl.219.205}
 LITTUS, finis saeculi, stabilitas immortalitatis, ibid.
 LOCULUS, conscientia bona, ibid., 989.
 LOCUS, innocentia, dilectio vitae praesentis, conversatio sancta, sanctitas vitae, sollicitudines mentis, ibid., 988.
@@ -2293,7 +2292,7 @@ MEL, sapientia spiritualis, contemplatio, dulcedo carnis: Raban. Maur., CXII, 99
 MENSES, termini actionum, bona quies mentis, ibid.
 
 
-[0206] {#pl.219.0206}
+[206] {#pl.219.206}
 MERIDIES, plana doctrinarum factorumque claritas: S. Eucher., L, 741.--Tribulatio, fides, ardor charitatis: Raban. Maur., CXII, 998 .--Meridies dicitur visio beata: S. Bernard., CLXXXIII, 953 .
 MESSIS, operatio aperta, praesens saeculum: Raban. Maur., CXII, 998 .--Donum rectae intelligentiae: Garner. de S. Victore, CXCIII, 432 .
 MILITES, virtutes spirituales: Raban. Maur., CXII, 999 .
@@ -2325,7 +2324,7 @@ NIDUS, bona conscientia: S. Eucher., L, 748.--Fides sancta conversatio: Raban. M
 NIGREDO, humilitas, tribulatio exterior, labor, ibid.
 
 
-[0207] {#pl.219.0207}
+[207] {#pl.219.207}
 NITRUM, exterior carnis mundities, ibid.
 NIX, desiderium coeleste, ibid. --Candor vitae coelestis, animadversio supremi judicii: Garner. de S. Vict., CXCIII, 63 .--Nix interdum malum, interdum bonum significat: Rupert. abb., CLXVIII, 776 .--Nivis, candor justitiae: S. Eucher., L, 739 .
 NOVACULA significat vim divini amoris: Rupert. abb., CLXVII, 857 .
@@ -2359,7 +2358,7 @@ PAPYRUS, scientia saecularis: Raban. Maur., CXII, 1021 .
 PARADISUS, serenitas mentis, gloria temporalis, gaudium coeleste, ibid., 1022.--Paradisus voluptatis designat plenitudinem suavitatis in Christo: Adam. Scot, CXCVIII, 249 .--Vita spiritualis paradiso est similis: Vener. Godefrid., CLXXIV, 145 .--Lacrymarum sive compunctionem quatuor species designatae per quatuor flumina paradisi: Adam. Scot., CXCVIII, 771 .
 
 
-[0208] {#pl.219.0208}
+[208] {#pl.219.208}
 PASCUA, refectio spiritalis: S. Eucher., L, 742.
 PASTUS, instructio, internae sapientiae refectio: Raban. Maur., CXII, 1022 .
 PAX, amor socialis, quies mentis, tranquillitas contemplationis, praedicatio, quies futura, carnalis consensus. Raban. Maur., CXII, 1016 .
@@ -2395,7 +2394,7 @@ PROPUGNACULA, miracula: Raban. Maur., CXII, 1032 .
 PRUINA, abstinentia eo quod per hanc frigescat calor corporis: S. Eucher., L, 739.--Pruina, pulchritudo coelestis, temporalis adversitas, maturitas religionis: Raban. Maur, CXII, 1035 .
 
 
-[0209] {#pl.219.0209}
+[209] {#pl.219.209}
 PRUNAE, consolationes saeculares, ibid.
 PUERI, circumspectiones cordis: Garner. de S. Victore, CXCIII, 145 .
 PULVIS, fecunditas sanctitatis, cogitatio interna, desiderium saeculare, actio mundana, infirma actio, spiritualis infirmitas, interna discretio: Raban. Maur., CXII, 1033 .--Terrena intelligentia, terrenum negotium, subtilitas operum, retractatio: Garner. de S. Victore, CXCIII, 250 .
@@ -2438,7 +2437,7 @@ SEPES, praecepta bona, ibid.
 SEPTENARIUS numerus, perfectionis summa, secutura quies aeternitatis, universitas temporalitatis: Garner. de S. Victore, CXCIII, 448 .
 
 
-[0210] {#pl.219.0210}
+[210] {#pl.219.210}
 SEPULCRUM, secretum contemplationis: Raban. Maur., CXII, 1050 .
 SERPENS. Capiti serpentis fides comparatur: Petrus Cantor, CCV, 266 .
 SIBILUS, admiratio, inspiratio divina, admonitiones: Raban. Maur., CXII, 1053 .
@@ -2485,7 +2484,7 @@ TENEBRAE, adversitates. Garner. de S. Victore, CXCIII, 378 .
 TERNARIUS numerus, tres theologicae virtutes, tria tempora vitae, ibid., 442.
 
 
-[0211] {#pl.219.0211}
+[211] {#pl.219.211}
 TERRA, mens sancta: Raban. Maur., CXII, 1065 .--Terra dicitur soliditas patriae coelestis, terrena actio: Garner. de S. Victore, CXCIII, 239 .
 TESTA, vigor districtionis: Raban. Maur., CXII, 1066 .
 THALAMUS, mens devota, ibid., 1063.
@@ -2519,7 +2518,7 @@ UNGUES, finis rei cujuslibet: Garner. de S. Victore, CXCIII, 240 .
 UNGULA, perfectio, ultima opera, fines hujus mundi: Raban. Maur., CXII, 1085 .--Virtutum perfectio. Garner. de S. Victore, CXCIII, 240 .
 
 
-[0212] {#pl.219.0212}
+[212] {#pl.219.212}
 UNICA, anima nostra: Raban. Maur., CXII, 1085 .
 UNITAS dicitur bene vivendi initium: Garner. de S. Victore, CXCIII, 437 .
 UTER notat temperantiam: Vener. Guibert., CLVI, 162 .
@@ -2553,7 +2552,7 @@ VITIS symbolum est humilitatis et obedientiae: Vener. Godefrid., CLXXIV, 821 .--
 VITREUS. Innocentia significatur per mare vitreum: Rupert. abb., CLXVII, 643 .
 
 
-[0213] {#pl.219.0213}
+[213] {#pl.219.213}
 VITTA, sancta praedicatio, spes coelestium: Raban. Maur., CXII, 1082 .
 VOLUCRES designant spiritualem subtilitatem: Vener. Guibert., CLVI, 104.
 VOMER, praedicationes: Raban. Maur, CXII, 1083 .
@@ -2595,7 +2594,7 @@ AVIS, levitas verborum: Raban. Maur, CXII, 871 .--Aves dicuntur superfluae cogit
 BABYLONIA est civitas diaboli: Rupert. abb., CLXVII, 1510 .
 
 
-[0214] {#pl.219.0214}
+[214] {#pl.219.214}
 BABYLON dicitur peccatum: Raban. Maur., CXII, 872 .--Babylonis rex est typus diaboli: Rupert. abb, CLXVII, 1500 .
 BEL. Luxuria similis est idolo Bel a Daniele destructo: Vener. Godefrid., CLXXIV, 255 .--Per altare idoli Belis signatur omnis simonia.: Petrus Cantor, CCV, 91, 124 , 366
 BELLUM, persecutio, adversitas saeculi, pugna vitiorum: Raban. Maur., CXII, 874 .
@@ -2643,7 +2642,7 @@ CORPUS, peccatum, corruptio: Raban. Maur., CXII, 902 .
 CORVUS, nigredo peccatorum: S. Eucher., L, 748.--Corvus ex arca dimissus malitiam signabat: S. Ambros., XIV, 391 .
 
 
-[0215] {#pl.219.0215}
+[215] {#pl.219.215}
 COTURNIX, voluptates carnales: Raban. Maur., CXII, 904 .
 CRUS, corruptio, ibid., 905.
 CRYSTALLUS, duritia cordis, ibid., 896.
@@ -2699,7 +2698,7 @@ FRUMENTUM, delectatio carnis, ibid., 938.
 FUGA, timor caedis, defectus, ibid., 933.
 
 
-[0216] {#pl.219.0216}
+[216] {#pl.219.216}
 FUMUS, doctrinae malae superbia, ibid., 935.--Fumus significat caecitatem: Rupert. abb., CLXVII, 1291 .
 FUNDAMENTUM, delectationes carnales: Rab. Maur., CXII, 935 .
 FUNICULUS, delectationes pravae, ibid., 937.
@@ -2745,7 +2744,7 @@ LUPUS, fraus et dolus: Raban. Maur., CXII, 991 .
 LUTUM, peccatorum glutinum: S. Eucher., L, 742.--Res mundiales, illecebra carnis, fetor vitiorum: Raban. Maur., CXII, 991 .
 
 
-[0217] {#pl.219.0217}
+[217] {#pl.219.217}
 LUTUS, illecebra desiderii carnalis: Garn. de S. Vict., CXCIII, 276 .
 MACULA est peccatum: Raban. Maur., CXII, 992 .
 MAGI. Hypocrisis per magos figuratur: Ven. Godefrid., CLXXIV, 450 .
@@ -2788,7 +2787,7 @@ PANIS, delectatio carnalis, ibid., 1021.
 PARIES, obstinatio, praeterita peccata, ibid., 1022.--Peccati duritia: Garner. de S. Victore, CXCIII, 401 .--Paries significat peccata nostra: Rupert. abb. CLXVIII, 864--Hypocrisis dicitur paries dealbatus: Petr. Lomb. CXCI, 879 .
 
 
-[0218] {#pl.219.0218}
+[218] {#pl.219.218}
 PECCATUM, poena peccati, fomes peccati: Rab. Maur., CXII, 1024 .
 PECTUS, cogitatio luxuriae, cor: Garner. de S. Vict., CXCIII, 220 .--Superbia: Raban. Maur., CXII, 1023 .
 PELLIS, carnis motus: Garner. de S. Victore, CXCIII, 282 .
@@ -2841,7 +2840,7 @@ SENTES, delectationes pravae, ibid.
 SEPULCRUM, locutio prava, opera, terrena, ibid., 1050.
 
 
-[0219] {#pl.219.0219}
+[219] {#pl.219.219.2}
 SERPENS, incredulitas, detractiones, peccata, ibid., 1051.--Serpens est mala cogitatio: S. Paulin. Aquileiens., XCIX, 231 .--Serpentis typum accepit delectatio corporalis, mulier symbolum est sensus nostri, Adam mentis: S. Ambros., XIV, 311 .
 SIMULACRA. Pompa mundi simulacris comparatur: Gillebert., CLXXXIV, 286 .
 SINISTRA, opus pravum: Raban. Maur., CXII, 1055 .
@@ -2883,7 +2882,7 @@ UNGUENTUM, delectationes carnis: Raban. Maur., CXII, 1085 .
 URTICA, asperitas vitiorum, affectiones pravae, ibid., 1086.--Ardor vitiorum, pruritus terrenorum desideriorum, prurigines cogitationum: Garner. de S. Victore, CXCIII, 424 .
 
 
-[0220] {#pl.219.0220}
+[220] {#pl.219.220}
 UTER, carnalis cordis cogitatio, ibid., 460.
 UXOR, voluptas carnis: Raban. Maur., CXII, 1087 .--Carnalis cogitatio: Garner. de S. Victore, CXCIII, 142 .--Uxor symbolum est concupiscentiae: Ven. Godefrid., CLXXIV, 908 .
 VACCA dicitur sensualitas: Raban. Maur., CXII, 1072 .
@@ -2937,7 +2936,7 @@ CATULUS, homines reprobi, ibid., 889.
 CEDRUS. In Scriptura sacra cedri nomine aliquando alta excellentia gloriae coelestis; aliquando coelestis gloriae celsitudo: S. Gregor. Mag., LXXVI, 649.
 
 
-[0221] {#pl.219.0221}
+[221] {#pl.219.221}
 CELLARIUM vocatur coelum: Alan. de Insulis, CCX, 56 .
 CENTENARIUS numerus qui in computo digitorum de lae a transfertur in dexteram, nonnunquam in Scripturis, vitae coelestis habet figuram: Raban. Maur., CIX, 470 .
 CETUS, mors, id., CXII, 893 .
@@ -2994,7 +2993,7 @@ NOX, mortis acerbitas: S. Eucher., L, 741.
 NUPTIAE, gaudia coelestis patriae: Raban. Maur., CXII, 1008
 
 
-[0222] {#pl.219.0222}
+[222] {#pl.219.222}
 OCTONARIUS numerus designat diem aeterni judicii: Garner. de S. Victore, CXCIII, 450 .
 ORTUS, coelestis patria: Raban. Maur., CXII, 1013 .
 PISCIS, mors, ibid., 1030.
@@ -3037,7 +3036,7 @@ ARCTURUS, Vetus Testamentum: Raban. Maur., CXII, 862 .--Vetus lex: Garner. de S.
 ARCUS, Scriptura sacra: Raban. Maur., CXII 862 ; Garner. de S. Victore, CXCIII, 324 .--Arcus nomine in sacro eloquio ipsa eadem eloquia divina signantur: S. Gregor. Mag., LXXVI, 133.--Arcus Domini Novum et Vetus Testamentum dicitur: S. Bruno Herbipol., CXLII, 65 , 230 .
 
 
-[0223] {#pl.219.0223}
+[223] {#pl.219.223}
 ARGENTUM dicuntur divina eloquia: S. Gregor. Mag., LXXIX, 233 , 506 ; Garner. de S. Victore, CXCIII, 311 .--Sacra Scriptura est aurum et argentum Domini: Rupert. abb., CLXVIII, 248.--Aurum significat interiorem sensum Scripturae; argentum vero exteriorem: Rupert. abb, CLXVIII, 853.--Nitor eloquentiae divinae, argentum: Raban. Maur., CXII, 863 .
 ARUNDO, Scriptura sacra, ibid., 949.
 AURUM legem et prophetas signat: Rupert. abb., CLXVII. 1413 .
@@ -3078,7 +3077,7 @@ CORNU, duo Testamenta: Raban. Maur., CXII, 903 .
 CORUSCATIONES, splendores Evangelii: S. Eucher, L, 738.
 
 
-[0224] {#pl.219.0224}
+[224] {#pl.219.224}
 COTURNIX, duo Testamenta: Raban. Maur., CXII, 904 .--Coturnices legis historicae figuram habent, id., CXI, 250.
 CURRUS Dei dicitur quadriformitas Evangeliorum: S. Eucher., L, 737.
 DELICIAE dicuntur eloquia divina: Raban. Maur., CXII, 907 .
@@ -3120,7 +3119,7 @@ LABIA Christi duo sunt Testamenta: Cassiodor., LXX, 113 ; S. Bruno Herbipol., CX
 LAC. Doctrina sacra designatur per lac: Alanus de Insulis, CCX, 240 .--Doctrina legis vocatur lac: Raban. Maur., CXII, 978 .--Scriptura sacra potus est lactis: S. Paschas. Radbert, CXX, 1208 .--Triplex Scripturae sensus in lacte designatur: Alanus de Insulis, CCX, 240 .
 
 
-[0225] {#pl.219.0225}
+[225] {#pl.219.225}
 LAGENA uncta oleo, propheticos libros designat: Rab. Maur., CVIII, 311 .
 LAPIS dicitur lex, id., CXII, 981 .--Verba Scripturae: Garner. de S. Victore. CXCIII, 350 ,--Quinque lapides David contra Goliath, quinque librorum Moysis typum tenent: Raban. Maur., CIX, 53 .
 LATUS, duo Testamenta, id., CXII, 982 .
@@ -3157,7 +3156,7 @@ PASTUS, sublimitas sacrae Scripturae, ibid.
 PECUNIA dicuntur eloquia divina: Garn. de S. Vict., CXCIII, 308 , 309 .
 
 
-[0226] {#pl.219.0226}
+[226] {#pl.219.226}
 PELLIS, litteralis Scripturae intellectus: Rab. Maur., CXII, 1026 .
 PENNAE, duo Testamenta: S. Eucher, L, 748.--Pennae columbae deargentatae significant Scripturas sacras: Rupert. abb., CLXVIII, 527 .
 PHARETRA Scriptura sacra: Rab. Maur. CXII., 919 .--PHARETRA Patris est Scriptura sacra: S. Paschasius Radbert., CXX, 1158.
@@ -3198,7 +3197,7 @@ STATERA. Scripturae designantur per stateram: S. Bruno Carthus., CLII, 926 .
 SYMPHONIA, Evangelii praedicatio: Raban. Maur., CXII, 1054 .
 
 
-[0227] {#pl.219.0227}
+[227] {#pl.219.227}
 TABULAE Testamenti manu Dei scriptae, fractae et restauratae figura sunt Veteris et Novi Testamenti, id., CVIII, 872.
 TECTUM, subtilitas sacrae Scripturae, id., CXII, 1064 .
 TERRA. Scriptura sacra comparatur terrae: Vener., Godefrid., CLXXIV, 181 .
@@ -3213,7 +3212,7 @@ VACCA rufa signum Novi Testamenti: S. Augustin., XXXIV, 732 .
 VAS, Scriptura sacra: Alanus de Insulis, CCX, 238 .--Scripturae sacrae sunt vasa sacra: S. Bernard., CLXXXIV, 762 .
 
 
-[0228] {#pl.219.0228}
+[228] {#pl.219.228}
 VELUM, obscuritas Scripturae sacrae: Raban. Maur., CXII, 1073 .
 VENA, Scriptura sacra, ibid.
 VESTIS, Scriptura sacra, ibid., 1076.

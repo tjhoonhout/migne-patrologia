@@ -1,17 +1,17 @@
 ---
-id: pl.062.3535
-sigla: pl.62.prolegomenon
+id: pl.062.3535.la
+work: pl.062.3535
 title: "Prolegomenon"
-work: "Prolegomenon"
 creator: "William Cave"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 62"
+authority-type: father
+edition: "PL 62"
 columns: "62"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3535.xml)"
 status: current
-anchors: "sigla.reference — {#pl.62.colN}"
+anchors: "migne-column — {#pl.62.colN}"
 ---
 
 # Prolegomenon
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.62.colN}"
 **Author**: William Cave  
 **Series**: PL 62  
 **Columns**: 62  
-
 [62] {#pl.62.62}
 Prolegomenon
 PROLEGOMENON.(Ex Cave.)

@@ -1,17 +1,17 @@
 ---
-id: pl.217.6006
-sigla: pl.217.prologue
+id: pl.217.6006.la
+work: pl.217.6006
 title: "Prologue"
-work: "Prologue"
 creator: "Innocentius III"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 217"
+authority-type: father
+edition: "PL 217"
 columns: "217"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6006.xml)"
 status: current
-anchors: "sigla.reference — {#pl.217.colN}"
+anchors: "migne-column — {#pl.217.colN}"
 ---
 
 # Prologue
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.217.colN}"
 **Author**: Innocentius III  
 **Series**: PL 217  
 **Columns**: 217  
-
 [217] {#pl.217.217}
 Prologus
 PROLOGUS.

@@ -1,17 +1,17 @@
 ---
-id: pl.023.2283
-sigla: pl.23.book-of-names-of-places-from-the-acts
+id: pl.023.2283.la
+work: pl.023.2283
 title: "Book of Names of Places, from the Acts"
-work: "Book of Names of Places, from the Acts"
 creator: "Uncertain author (Jerome of Stridon?)"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 23"
+authority-type: father
+edition: "PL 23"
 columns: "23"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2283.xml)"
 status: current
-anchors: "sigla.reference — {#pl.23.colN}"
+anchors: "migne-column — {#pl.23.colN}"
 ---
 
 # Book of Names of Places, from the Acts
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.23.colN}"
 **Author**: Uncertain author (Jerome of Stridon?)  
 **Series**: PL 23  
 **Columns**: 23  
-
 [23] {#pl.23.23}
 Liber nominum locorum, ex Actis
 LIBER NOMINUM LOCORUM, EX ACTIS.

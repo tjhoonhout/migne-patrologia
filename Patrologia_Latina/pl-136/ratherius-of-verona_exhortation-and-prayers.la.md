@@ -1,17 +1,17 @@
 ---
-id: pl.136.7890
-sigla: pl.136.exhortation-and-prayers
+id: pl.136.7890.la
+work: pl.136.7890
 title: "Exhortation and Prayers"
-work: "Exhortation and Prayers"
 creator: "Ratherius of Verona"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 136"
+authority-type: father
+edition: "PL 136"
 columns: "136"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7890.xml)"
 status: current
-anchors: "sigla.reference — {#pl.136.colN}"
+anchors: "migne-column — {#pl.136.colN}"
 ---
 
 # Exhortation and Prayers
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.136.colN}"
 **Author**: Ratherius of Verona  
 **Series**: PL 136  
 **Columns**: 136  
-
 [136] {#pl.136.136}
 Exhortatio et preces
 298 EXHORTATIO ET PRECES A RATHERIO, UT VIDETUR Lucubratae et subjectae operi Paschasii Ratberti de corpore et sanguine Domini.
@@ -29,38 +28,38 @@ Quid 2 tibi sit lex, o charissime, adhuc legisti et perlegisti. Quid, quaeso, de
 ### PRECES.
 
 
-[0445B] {#pl.136.0445b}
+[445B] {#pl.136.445b}
 PRECES.
 
 
-[0445C] {#pl.136.0445c}
+[445C] {#pl.136.445c}
 Ecce ego, Domine, ecce ego, qui dignus non fueram miser et infelix ingredi atria ecclesiae tuae, nec per limina sancta intrare domum tuam, accedo ad ministrandum sanctis altaribus tuis, et asto reus et peccator ante conspectum divinae majestatis tuae, sine ullo ornatu boni operis, et sine ullo fructu digno poenitentiae, et sine ulla vel sola cogitatione munda. Indignus enim et sceleratissimus sum nimis; sed de tua ineffabili pietate et misericordia, et de meritis sanctorum tuorum confisus, licet tremens et pavidus, praesumo accedere ad offerenda sancto nomini tuo sacrificia. Et ideo, Domine creator piissime, Redemptor clementissime, qui omnem animam confitentem et poenitentem magis vis emendare quam perdere, et qui non pro justis, sed pro peccatoribus incarnari voluisti, et latroni in cruce pendenti ac tuam majestatem confitenti non solum pepercisti, sed etiam paradisum tecum intrare promisisti, me 299 miserum et peccatorem confitentem, et desidiose licet poenitentem peccata mea, a tua ne repellas pietate et misericordia; nec frustra accipias fidem, spem, ac fiduciam, quam in tua inaestimabili clementia habeo: sed sicut omnibus criminosis et peccatoribus in te credentibus, ac de tua misericordia confidentibus pepercisti; ita mihi misero ad te fugienti [ f., confugienti], et post peccata ac scelera mea multa diabolo renuntianti, atque ad te revertenti parcere et indulgere, atque ad celebrandum injunctum officium paterna pietate dignum me facere et suscipere digneris. Et licet importunius, quam competeret, me ingeram, siquidem interdictum mihi tam veteris, quam novae legis censura ignorare non valeo; cum et exterminatores impiorum atque custodes sacrorum altarium tuorum angelos, vasa interfectionis in manibus gestantes, sacris oraculis tuis non incredulus sciam omnino praesentes (Ezech. IX, 1) ; capta tamen 8 jam olim praesumptionis quadam de tua vera misericordia fiducia, quia scilicet usque etiam ad istud, quo inveteratus dierum malorum perveni te semper irritans, senium, me ultores illi [ subaudi angeli] tuarum, Domine, injuriarum, non, ut dignum fuerat, interfecerunt, scientes forsitan, quia benignitas tua ad poenitentiam me, thesaurizantem licet iram in die irae et revelationis justi judicii tui, patientissime exspectaret, habentibus etiam adversum me multis mala fratribus; quia, Domine, asto, verum suspectus et tremens, ne subito utique, te in corpore et sanguine tuo, cum nusquam per divinitatem desis, praesente, ut justum est, feriar [ al., ferias]: parce tamen, adhuc praesumens deprecor, piissime, parce; differ ictum, suspende vindictam, et non aspiciens ad iniquitates, scelera, et delicta juventutis meae, et, ut pejus, fateor, etiam senectutis; sed ad misericordias et miserationes tuas multas, quibus generi humano semper misereri consuevisti, suscipe preces et hostias, quas pro peccatis meis, et pro peccatis fidelium tuorum tam vivorum, quam mortuorum majestati tuae offerre praesumo. Recordare, quod caro sumus ex fragili materia conditi (Job XV, 15) . Etiam coeli non sunt mundi in conspectu tuo (Job IV, 18) , et angeli tui reprobi inventi sunt coram te: quanto magis homines terreni, indigni, et immundi? Non enim possumus esse mundi, nisi a tua pietate et misericordia quotidie corde et corpore mereamur mundari. Quapropter tu, Domine, tu, qui intentionem et devotionem torpentem, miseram, ac pollutam ad sacrosanctum altaris tui mysterium accipiendum 9 excitare (voluisti), meque indignum et peccatorem ad tibi ministrandum permisisti, impudenter licet, accedere; contine adhuc misericors quam mereor iram, exhibe gratuitam clementiam, et concede propitius, ut celebratio hujus sacri mysterii, ad quod tepidus et pavidus accedo, non ad judicium et ad condemnationem, sed ad remissionem peccatorum et ad salutem mihi proveniat sempiternam.
 
 ### ITEM.
 
 
-[0447B] {#pl.136.0447b}
+[447B] {#pl.136.447b}
 ITEM.
 Ita, Domine, immensi criminis rei conscientia teste confundimur, ut ad officium tuum neque securi possimus venire, nec liberi. Quis enim pensans peccatum suum, non se a facie tua vellet abscondere, si liceret tantae majestatis oculos declinare, si aut evasurus lateret, aut occultatus evaderet? Aut quis non magis videre te cuperet, si non, quod eum peccantem prospicis, plus timeret? Ergo quia tu ubique nos invenis, ad te confugimus, quem fugere nunquam valemus. Restat miseris non latebras intervenire [ f., invenire], sed lacrymas. Foveat indulgentia, quos terret offensa. Minatur potentia, sed misericordia consoletur. Ex te est qui liberet 10 , per te est qui excuset. Parce omnipotens Pater, et quos aspicis humiles per reatum, erectos munerare 11 digneris in praemium; et quos intelligis per confessionem miseros, non facias in examinatione confusos.
 
 ### ITEM ALIA.
 
 
-[0447D] {#pl.136.0447d}
+[447D] {#pl.136.447d}
 ITEM ALIA.
 Dimitte, Deus, quidquid per intemperantiam 12 mordacis linguae incauti [ al. incaute] oris nostri increpatio momordit in subditos. Quidquid minus de boni perfectione diximus, parce; quidquid incongruum, vel minus temperate protulimus, tu ignosce. Non incautum praesumptio puniat; sed agnoscentem me iniquitates meas pietas tuae miserationis absolvat. Et quia non mihi alibi est fiducia nisi in misericordia tua; tu et os meum praeconio veritatis perarma, et opus pleniori ubertate sanctifica, ut et dignum me salves, et 13 commissum mihi gregem pro tua pietate justifices. Quidquid in illis vitiatum respicis, sana; quidquid in me vitiosum inspicis, cura. Si quam vitio tepiditatis meae vel incuria contraxerunt, vel contrahunt labem, omitte [ l. dimitte]. Si quo etiam me ignorante vel cognito deciderunt [ al. deciderint] in crimine, atque si exempli mei offendiculo provenerunt [ al., provenerint] in culpam, ignosce, et pro culpis talibus misero mihi ultionis non restituas vicem. His tamen, quibus increpationis visus sum adhibere judicium, et increpatio ipsa eis proficiat ad salutem, et oratio haec interpellans, commisso eos revocet ab errore, ut non perferant tartareos cruciatus: quibus utpote mortales [ al. mortalis] poenitentiae indiximus leges, quo utrorumque incommodis parcens, et illorum iniquitatibus tribuas veniam, et meam abluas contractam de regendi incommoditate offensam 14 . Praebe, Deus, aurem sacrificiis nostris, me mihique commissos tuis ascribe in paginis, quo cum grege mihi credito et a cuncto eluar crimine, et ad te merear pervenire in pace. Pacatum redde, Deus, nostrorum cordium habitaculum expulsione carnalium vitiorum; et qui in subditis conor jam summam exercere [ f. exerere] virtutum, pacatis mentium corporumque incommodis, pacificus merear, te judicante, coronari cum angelis. Fac ergo, quaesumus, nos pie, Deus aspicientes 15 , in conspectu tuo flammescentes tuae gratiae dono, ut zelus tuae domus nos comedat, atque ita per vigorem sancti spiritus regentes subditos temperemus, ut et disciplinis nostri regiminis obtineant lucrum, et illorum duritia frangatur, ac vita sanctificetur 16 . Suscipe, Domine, votorum nostrorum libamina, ut per haec, quidquid in subditos correctionis verbo vel merito impertimur, non ad discordiam nostri, sed ad perpetuum dulcedinis gaudium nobis et illis profecisse laetemur. Absolve nos, Deus, et alieno et nostro delicto, ut in utroque spiritualis gratiae efficientiam capientes 17 , fiducialius tuo nomini supplicemus. Per Dominum
 
 ### ITEM
 
 
-[0448D] {#pl.136.0448d}
+[448D] {#pl.136.448d}
 ITEM
 Impellit ministrandi officium hostia salutaris populi pro delicto. Terret conscientia indebiti sacerdotii pro reatu. Si a me, omnium sacerdotum peripsema, sacrificium offeratur; pollutae conscientiae crimen augetur. Si tantae majestati, universae carnis judici, non offertur; negligentiae reatus ascribitur. Inter haec tuae, Omnipotens, libramen pietatis imploro, cujus ultionis diem accusante conscientia pertimesco, ut non indignum, quaeso, misericordia tua judices, quem a tempore poenitentiae non excludis. Suspende securim, donec cultor vineae admoveat cophinum stercoris infructuosae arboris ad radicem. Parce mihi, Domine clementissime, poenitenti, qui David post lapsum clementer ad veniam revocasti; qui Petri misericors amare flentis lacrymas respexisti: qui latronem in crucis patibulo tanti facinoris reum divina gratia illustrasti, cui mox obtinuit confessio perspicue Dei Filium cernere, fides praemium, poena veniam, lamenta gaudia sempiterna, dum confessor in cruce, possessor exstitit paradisi post crucem. Sed quia verba venia tuae pietatis indigent, quae indigni sacerdotii opera non commendant; saltem astantium vota suscipe, ut et mihi suis apud te precibus veniam, et eorum meritis sacrificia nostrorum vulnerum salubriter nobis conferant medicinam, ut quia, Omnipotens, pro omnibus factus es hostia pro peccatis, adsis nobis sanctificatio 18 in sacrificio pro delictis, Christe Salvator mundi, qui cum Patre et Spiritu sancto vivis et regnas Deus per omnia saecula saeculorum. Amen.
 
 
-[0450A] {#pl.136.0450a}
+[450A] {#pl.136.450a}
 Qui scripsit, vivat in pace; et qui legit, laetetur in perpetuum 19 .
 
 
-[136] {#pl.136.136}
+[136] {#pl.136.136.2}
 Hunc titulum, quem codex ignorat, perspicuitatis gratia praefiximus. Cum in fine Dialogi confessionalis confessarius Ratherium alloquens, legendum subjecerit opus Paschasii Ratberti De corpore et sanguine Domini; post descriptum hoc opus, qui in codice quidem Lobiensi eidem dialogo subjicitur, idem confessarius in eamdem allocutionis rationem sermonem ad Ratherium convertens, hanc exhortationem adjecit; ex qua ipsum Ratherium esse tum Dialogi confessionalis, tum hujus exhortationis auctorem confirmatur. Mox adhuc emendavimus ex apographo codicis Lobiensis. In edit. Martene et Durand ad haec, mendose. Haec autem editio intra uncos addit quae ante legisti; nec tamen ad sanandum locum videtur sufficere. Si vero initio pro Quid corrigas Quae, sensus satis aequus redibit; cum enim in postremis praemissi Paschasiani operis capitibus lex de esu agni paschalis exposita fuerit, ut modus indicaretur sumendi corporis et sanguinis Domini, haec prima exhortationis verba sic construenda et explicanda videntur. Legisti adhuc et perlegisti, o charissime (in opere Paschasii jam praemisso) quae lex tibi sit servanda, ut sacram eucharistiam recte percipias. Addidimus ut ex nostro apographo. Repetitionem vocum si non vales idem apographum exhibuit. Ita melius ex eodem ms. quam in edit., aliunde. Construe: quia non vales, ut fuerat consultius, extorquere animo cessationem (scilicet a sacrificando); hanc promitte cum lacrymis, si datur; si non, cum singultu interno. Laudatum apographum suggessit verba hanc promitte, cum in edit. deesset hanc, et haberetur praemitte. Idem apographum, intus jaciens orationi piissimo Redemptoris legatione auditui. Construendum videtur: interjaciens legationem orationis auditui piissimi Redemptoris; legationis enim nomen Ratherius precibus frequenter accommodat. Vide loca in indice designata V. Oratio. Construe: capta tamen quadam fiducia jam olim praesumptionis de tua vera misericordia, quia scilicet illi (angeli) ultores injuriarum tuarum, Domine, non interfecerunt me, ut dignum fuerat, usque ad istud senium, quo inveteratus dierum malorum perveni, semper irritans te; non interfecerunt, inquam, me, scientes forsitan, quia benignitas tua patientissime exspectaret me, licet thesaurizantem iram in die irae et revelationis justi judicii tui, multis etiam fratribus habentibus mala adversum me; quia, Domine, asto, verum suspectus et tremens, ne subito utique feriar, ut justum est, praesente te in corpore et sanguine tuo, cum nusquam desis per divinitatem; parce tamen, etc. Haec tam prolixa ac difficilis syntaxis Ratherianum stylum exhibet. Vocem accipiendum, quae in edit. deerat, ex apographo supplevimus. Ita ex nostro apographo Lobiensi. Male in vulg., libet. Sic melius in eodem apographo, quam in edit., numerare. His verbis Ratherius acrioris increpationis vitium, quo ferventius subditorum crimina insectari ac perstringere solebat, videtur respicere. Cum haec scripsit post Dialogum confessionalem Ratherius, monachis praeerat cuidam abbatiae praefectus, quae pertinebat ad monasterium Lobiense, ut ex eodem dialogo in vita probavimus. Vulg., contractandae regendi incommoditatis offensam. Apographi lectionem praetulimus. Ita idem apographum. In edit., minus bene: quod nos Deus aspicientes, et mox ibidem omittitur ut ante zelus. Editi perperam fructificetur. Edit., cupientes. Ita apographus Lob. Vulgati sacrificatio. Hanc clausulam (quae utrum Ratherii sit, nec ne, affirmare non audeo) praefert apographum Lobiense.

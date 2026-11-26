@@ -1,25 +1,24 @@
 ---
-id: pl.149.26
-sigla: pl.149.admonition-on-the-customs-of-cluny-by-ulrich
+id: pl.149.26.la
+work: pl.149.26
 title: "Admonition on the Customs of Cluny by Ulrich"
-work: "Admonition on the Customs of Cluny by Ulrich"
 creator: "Lucas Acherius"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 149"
-columns: "149–0635"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 149"
+columns: "149–635"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/26.xml)"
 status: current
-anchors: "sigla.reference — {#pl.149.colN}"
+anchors: "migne-column — {#pl.149.colN}"
 ---
 
 # Admonition on the Customs of Cluny by Ulrich
 
 **Author**: Lucas Acherius  
 **Series**: PL 149  
-**Columns**: 149–0635  
-
+**Columns**: 149–635  
 [149] {#pl.149.149}
 Monitum
 IN SUBSEQUENTEM COLLECTIONEM MONITUM. UDALRICI AETAS, PATRIA, NATALES, RES GESTAE.(Apud ACHERIUM, Spicileg., tom. I, pag. 639.)
@@ -29,7 +28,7 @@ Et quamvis ad monachos praesertim attineant ordinationes istae, multa nihilominu
 Alius etiam codex scriptus earumdem Consuetudinum, a Bernardo Cluniacensi monacho concinnatarum, ac B. Hugoni abbati dicatarum, subministravit quaedam capita quae in utrisque et Cluniacensi et Camuzatii codicibus desiderabantur, nimirum capita 13, 14 et 15. Bernardi autem praefationis pericopen, ne tota pereat, hoc loco subtexere, Lectori, opinor, haud erit ingratum, vel a propositum alienum. Sic autem exorditur Bernardus:
 
 
-[0635] {#pl.149.0635}
+[635] {#pl.149.635}
 Reverendissimo atque totius religionis praecipuo domno HUGONI abbati. Frater BERNARDUS filiorum ejus ultimus quidquid esse, dici et cogitari potest excellentius.
 « Quoniam, Pater religiosissime, loci Cluniacensis viam universae carnis paulatim ingredientibus, ac novitiis succedentibus, quaedam de consuetudinibus saepissime oriebantur controversiae, diversis diversa sentientibus, ita ut plerumque novitii haec audientes, incertiores de capitulo discederent quam accessissent, operae pretium judicavi, si vestra mihi auctoritas imperaret, ut cum quanta possem diligentia ipsam veritatem investigarem, et sive ex his quae scripta reperirem, sive ex his quae didiceram vel discere possem, sententias veriores atque discretiores, quibus videlicet probabiliores et melius ordinem scientes personae testimonium darent, in unum volumen redigerem; sicque aequitatem eonsideratam, litteris diligentius annotatam posteris derelinquerem. Hoc itaque opusculo pro meae parvitatis modulo a vobis accepta jussione implet, quasi rivulus ad fontem recurro, Vestraeque Excellentiae quod ex ejus plenitudine hausi repraesento, etc. Tantum restat ut vestra mihi succurrat oratio, quatinus sequi possim quod in vobis laudo, et viam quam monstratis, quamque describere jussistis, tenere sufficiam ad salutem meam et gloriam vestram. Obsecro autem fratres nostros ne dedignentur ex ligneo vase potum veritatis sumere, neque propter fistulam plumbeam, per quam fluit, aquam frigidam claramque despiciant, si eos sitire contingat, ut sciant quibus sententiis inniti debeant, ut a sanctarum Consuetudinum tramite non recedant. Omnipotens Deus, in cujus manu consistit omnis profectus loci Cluniacensis, conservet sanctum caput vestrum nobis incolume, ut videatis filios filiorum vestrorum, longoque tempore mundo praebeatis solatium. »
 Hactenus Bernardi Praefatio, qui aequalis exstitit Udalrici, eodemque conscripsit tempore Consuetudines, ut conjicere licet, quo et ipse Udalricus. Cur porro Udalrici potius quam Bernardi collectionem ediderimus, ratio in promptu est, nimirum ob nominis claritatem Udalrici; quodque comptiore stiio ac meliori ordine, dialogis scilicet, digestam ejus collectionem judicaverimus: qui scribendi modus, cum de asceticis rebus ritibusve praesertim agitur, faciliori via animum instruit suadetque.

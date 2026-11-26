@@ -1,17 +1,17 @@
 ---
-id: pl.118.5293
-sigla: pl.118.copy
+id: pl.118.5293.la
+work: pl.118.5293
 title: "Copy"
-work: "Copy"
 creator: "Gregory IV"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 118"
+authority-type: father
+edition: "PL 118"
 columns: "118–1035B"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5293.xml)"
 status: current
-anchors: "sigla.reference — {#pl.118.colN}"
+anchors: "migne-column — {#pl.118.colN}"
 ---
 
 # Copy
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.118.colN}"
 **Author**: Gregory IV  
 **Series**: PL 118  
 **Columns**: 118–1035B  
-
 [118] {#pl.118.118}
 Exemplar
 EXEMPLAR DECRETI VENERANDAE MEMORIAE GREGORII PAPAE IV DE EADEM RE.

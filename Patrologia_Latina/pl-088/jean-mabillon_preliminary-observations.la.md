@@ -1,17 +1,17 @@
 ---
-id: pl.088.6576
-sigla: pl.88.preliminary-observations
+id: pl.088.6576.la
+work: pl.088.6576
 title: "Preliminary Observations"
-work: "Preliminary Observations"
 creator: "Jean Mabillon"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 88"
+authority-type: father
+edition: "PL 88"
 columns: "88"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6576.xml)"
 status: current
-anchors: "sigla.reference — {#pl.88.colN}"
+anchors: "migne-column — {#pl.88.colN}"
 ---
 
 # Preliminary Observations
@@ -19,38 +19,37 @@ anchors: "sigla.reference — {#pl.88.colN}"
 **Author**: Jean Mabillon  
 **Series**: PL 88  
 **Columns**: 88  
-
 [88] {#pl.88.88}
 Observationes praeviae
 J. MABILLONII OBSERVATIONES PRAEVIAE IN LIBRUM SEQUENTEM.(Act. SS. Bened. saec. III.)
 1. A Damnanus seu Adomnanus, quem alii Adamnanum, corrupte Adamandum vocant in monasterio Iliiensi seu sancti Columbae sub finem saeculi VII floruit. Istud monasterium situm erat in insula Hii, contermina Hiberniae ac provinciae Pictorum, quae vulgato Scotiae nomine nostro aevo appellatur. Post Columbam, de quo in saeculo I egimus, locum rexere Baitheneus, Segeneus, aliis Segienus Segenusve, et Failbeus, cui successit Adamnanus. Haec constare videntur ex Actis sancti Columbae, quae Adamnanus tribus libris descripsit, ubi se ipse exprimit Adomnanus non semel, tametsi Adamnanus dicitur apud Bedam, et in libris de Locis sanctis. Baitheneum successorem suum dixit Columba in extrema vitae suae periodo, quae anno 598 accidit. Segienus Baitheneo suffectus est ab anno 622 ad 652, ut ex Annalibus Ultoniensibus probat Usserius in Sylloge Hibernicarum epistolarum. Is est Segenus seu Segeneus, qui in epistola Romani cleri ad Hibernicum nominatur, et cui Ereneus ille famosus per omnes Scotiae Ecclesias quaedam de seipso ab Columba prophetata enarrasse perhibetur in lib. I de Vita sancti Columbae: quo in loco Adomnanus Failbeum decessorem suum memorat.
 
 
-[0775D] {#pl.88.0775d}
+[775D] {#pl.88.775d}
 2. Adamnanus iste laudatur a Beda in lib. V cap. 16 in haec verba: « Quo tempore plurima pars Scotorum in Hibernia, et nonnulla etiam de Britannia, rationabile ecclesiasticum paschalis observantiae tempus Domino donante suscepit. Siquidem Adamnanus presbyter et abbas monachorum qui erant in insula Hii, cum legationis gratia missus a sua gente venisset ad Aldfridum regem Anglorum, et aliquandiu in ea provincia moratus videret ritus Ecclesiae canonicos; sed et a pluribus qui erant eruditiores, esset solerter admonitus, ne contra universalem Ecclesiae morem vel in observantia paschali, vel in aliis quibuscunque decretis cum suis paucissimis in extremo mundi angulo positis vivere praesumeret; mutatus mente est, ita ut ea quae viderat et audierat in Ecclesiis Anglorum, suae suorumque consuetudini libentissime praeferret. Erat enim vir bonus et sapiens, et scientia Scripturarum nobilissime instructus. Qui cum domum redisset, curavit suos qui erant in Hii, quive eidem erant subditi monasterio, ad eum quem cognoverat, quemve ipse toto ex corde susceperat, veritatis callem perducere, nec valuit. Navigavit Hiberniam, et praedicans eis ac modesta exhortatione declarans legitimum Paschae tempus; plurimos eorum et pene omnes qui ab Hiiensium dominio erant liberi, ab errore avito correctos ad unitatem reduxit catholicam, ac legitimum Paschae tempus observare perdocuit. Qui cum celebrato in Hibernia canonico Pascha ad suam insulam revertisset, suo quoque monasterio catholicam temporis paschalis observantiam instantissime praedicaret, nec tamen perficere quod conabatur posset; contigit eum ante expletum anni circulum migrasse de saeculo, divina utique gratia disponente, ut vir unitatis et pacis studiosissimus ante ad vitam raperetur aeternam, quam redeunte tempore paschali graviorem cum eis qui eum ad veritatem sequi nolebant cogeretur habere discordiam. »
 
 
-[0776D] {#pl.88.0776d}
+[776D] {#pl.88.776d}
 3. Aldfridus, ad quem legatus missus est Adamnanus, rex erat Nortanhumbrorum, Egfridi filius ac successor, is qui anno 705 vitam absolvit. Adamnanus, vero catholicis partibus accessit hortante potissimum Ceolfrido abbate Wiremuthensi, uti Ceolfridus ipse testatur in epistola sua ad Naitonum regem scripta apud Bedam in lib. V cap. 22: « Neque vero me haec ita prosecutum existimes, quasi eos qui hanc tonsuram habent, condemnandos judicem, si fide et operibus unitati catholicae faverent; imo confidenter profiteor plurimos ex eis sanctos ac Deo dignos exstitisse. Adamnanus abbas et sacerdos Columbiensium egregius, cum legatus suae gentis ad Aldfridum regem missus, nostrum quoque monasterium videre voluisset, miramque in moribus ac verbis prudentiam, humilitatem, religionem ostenderet, dixi illi inter alia colloquens: Obsecro, sancte frater, qui ad coronam te vitae quae terminum nesciat tendere credis, quid contrario tuae fidei habitu terminatam in capite coronae imaginem portas? et si beati Petri consortium quaeris, cur ejus quem ille anathematizavit, tonsurae imaginem imitaris? et non potius ejus, cum quo in aeternum beatus vivere cupis, etiam nunc habitum te, quantum potes, diligere monstras? Respondit ille: Scias pro certo, frater mi dilecte, quia etsi Simonis tonsuram ex consuetudine patriae habeam, simoniacam tamen perfidiam tota mente detestor ac respuo: beatissimi autem apostolorum principis, quantum mea parvitas sufficit, vestigia sequi desidero. At ego: Credo, inquam, vere quod ita sit, sed tamen indicio sit quod ea quae apostoli sunt Petri in abdito cordis amplectimini, si quae ejus esse nostis, etiam in facie tenetis . . . Haec tum Adamnano dixi. Qui quidem quantum conspectis Ecclesiarum nostrarum statutis profecisset probavit, cum reversus ad Scotiam multas postea gentis ejusdem turbas ad catholicam temporis paschalis observantiam sua praedicatione correxit, tametsi eos qui in Hii insula morabantur monachos, quibusque speciali rectoris jure praeerat, necdum ad viam statuti melioris reducere valebat. »
 
 
-[0777B] {#pl.88.0777b}
+[777B] {#pl.88.777b}
 4. Ex duobus locis istis intelligimus primo, Adamnanum hortatu Ceolfridi (ut jam dicebam) adductum esse ad Romanos ritus, deinde eum aliquandiu moram egisse in monasterio Wiremuthensi, ubi regulae Benedictinae, quae inibi servabatur, mores hausit suscepitque cum ritibus Romanis. Ea enim erat illorum temporum consuetudo penes monachos, ut qui Scotorum tonsura abjecta Romanam suscipiebant cum legitima Paschatis observatione, ii Benedictinis sese institutis conformarent. Testes ea de re sunt monachi Lindisfarnenses in Britannia insula, Landevenecenses in Armorica, Luxovienses in Gallia. Praeterea ex iisdem locis apparet Adamnanum mortuum esse paulo post suam legationem ad Aldfridum, anno 705 defunctum, teste Beda in lib. V cap. 19, anno regni sui vigesimo necdum impleto. Ad haec ipsum Adamnanum a Ceolfrido rectorem Columbiensium monachorum appellari et sanctum; quo etiam nomine appellatur apud Alcuinum in epigrammate quodam: Patricius, Charanus, Scottorum gloria gentis, Atque Columbanus, Congallus, Adamnanus atque, Praeclari Patres, morum vitaeque magistri. Hic pietas precibus horum nos adjuvet omnes.
 
 
-[0777C] {#pl.88.0777c}
+[777C] {#pl.88.777c}
 Quae videtur inscriptio altaris cujusdam fuisse, uti et alia fere epigrammata.
 Certe Adamnanus in fastis nostris colitur IX Kal. Octobris.
 5. Colitur et alius Adamnanus VI Kal. Januarii, qui monachus vixit in coenobio Coludiensi, cui praeerat sancta Ebba abbatissa, amita Egfridi regis, quae sanctimonialis habitum ab antistite Wilfrido, regulae nostrae propagatore eximio, acceperat, auctore Beda in lib. IV cap. 19. Erat monasterium istud, ut caetera sanctimonialium passim, duplex, virorum aeque ac puellarum, positum in loco quem Coludi urbem nominant, inquit Beda, in Merchia Scotiae recentioris regione, Coldingham modo appellatam. Erat in eodem monasterio vir de genere Scotorum, Adamnanus vocabulo, ducens vitam in continentia et orationibus multum Deo devotam, ita ut nihil unquam cibi vel potus, excepta die Dominica et quinta sabbati, perciperet, saepe autem noctes integras pervigil in oratione transigeret. Quae quidem illi districtio vitae arctioris primo ex necessitate emendandae suae pravitatis obvenerat; sed procedente tempore necessitatem in consuetudinem verterat, et caetera quae Beda fuse commemorat in lib. IV cap. 25, ubi Adamnanus Ebbae abbatissae incendium sui monasterii praedixisse perhibetur. Cave ergo confundas istum Adamnanum monachum Coludiensem (ut jam erratum a multis est) cum Adamnano abbate Hiiensi, de cujus lucubrationibus quaedam observanda.
 
 
-[0778A] {#pl.88.0778a}
+[778A] {#pl.88.778a}
 6. Adamnanus abbas, praeter Vitam sancti Columbae abbatis, quam in tres libros digessit, scripsit de Locis sanctis librum legentibus multis utilissimum, ait Beda in lib. V cap. 16, cujus auctor erat docendo ac dictando Galliarum episcopus Arculfus, qui locorum gratia sanctorum venerat Hierosolymam. Quis fuerit Arculfus ille, quisve Petrus ejus socius ac dux itineris, incompertum. Tantum scimus Arculfum episcopum Gallum fuisse; Petrum eremitam e Burgundia ortum. Adamnani librum, id est opusculum de Locis sanctis, in tres libros distinctum, dudum perquisivi, ac reperi tandem in ms. Codice Corbeiensi, sed mutilum ac imperfectum. Revolvendo tomum I Bibliothecae novae Labbeanae, incidi in eum locum ubi Labbeus indicat, ex schedis Sirmondi, exstare libros illos manu descriptos in bibliotheca Vaticana. Scripsi ea de re ad nostrum Antonium Durbanum amicum et popularem meum, qui res congregationis nostrae in curia Romana procurat. Lustravit ille bibliothecam Vaticanam, invenit apographum diu desideratum, et Codicis Corbeiensis lacunas et hiatus supplevit; monuitque insuper Adamnani opusculum de Locis sanctis in bibliotheca Barberina reperiri editum Ingolstadii anno 1619, opera et studio Jacobi Gretseri theologi ac presbyteri Societatis Jesu. Ejus editionis exemplum tandem a V. C. Raimundo Formentino doctore Sorbonico accepi cura ac providentia V. C. Antonii Vionis Herovallii, qui litteratorum studiis invigilare non cessat. At quia istius editionis exempla in his partibus adeo rara sunt, ut vix cuiquam nota esset haec editio, e re litteraria esse existimarunt viri eruditi, si istos Adamnani libros recuderemus. Quod et locus suasit, et Adamnani memoria, his libris illustrior futura. Gretserus e regione textus Adamnani opposuerat textum Bedae, qui librum de Locis sanctis ex Adamnani scriptione collegerat. Nobis sat visum est solum reddere Adamnanum cum figuris quatuor, quarum quarta deest apud Gretserum, aliae imperfectae sunt. Ratus est librorum numerus in exemplaribus, sed non series capitulorum, quae variat apud Gretserum et in Codicibus Vaticano et Corbeiensi.
 
 
-[0778C] {#pl.88.0778c}
+[778C] {#pl.88.778c}
 7. Adamnani libris subjiciendum visum est Itinerarium cujusdam Franci in loca sancta 1 , factum saeculo IX jam inclinante, pontificatu scilicet Nicolai primi. Eo in Itinerario fit mentio ignis illius qui quotannis in sabbato sancto lampadas sepulcri Dominici coelitus accendebat: qua de re nulla mentio in libris Adamnani, frequens tamen apud historicos qui de bello Hierosolymitano postea scripserunt, tametsi nullum qui ejus rei meminerit legi auctorem hoc Anonymo antiquiorem. Id inter consueta miracula commemoravit V. C. Carolus Fresnius Cangii dominus in Notis ad Annam Comnenam, pag. 389, astipulantibus in primis Rodulfo Glabro in lib. IV cap. 6, Willelmo Malmesburiensi in lib. IV de Regibus Anglorum cap. 2 duobus in locis, sectione 35 et 48, Chronico Andrensi in tomo IX Spicilegii, pag. 465, Chronico monasterii de Fontanis cap. 4, in tomo X Spicilegii: quos locos idem vir humanissimus mihi indicavit. Willelmi Malmesburiensis locus primus ascribendus hic est, quo discimus auctorem posterioris Itinerarii esse Bernardum monachum Francum, eumque in loca sancta profectum anno 870. Sic enim habet Willelmus de Hierosolymis agens: « Ibi decenti opere compacta ecclesia sancti Sepulcri capax, a Constantino Magno aedificata, nullam unquam ab inimicis fidei tulit injuriam, metu (sicut conjicio) pro igne coelesti perculsis, qui quotannis in vigilia Paschae serenus infulget. Quod miraculum quando coeperit, vel si ante tempora Saracenorum fuerit, nullius historiae cognitione discernitur. Legi ego in scripto Bernardi monachi quod abhinc annis ducentis quinquaginta, id est anno Incarnationis octingentesimo septuagesimo idem Hierosolymam profectus, ignem illum viderit, hospitatusque fuerit in xenodochio quod idem gloriosus Carolus Magnus construi jusserat, ubi et bibliothecam ingentis expensae compegerat. » Et infra: « Verumtamen quia Bernardus Theodosii tunc patriarchae nomen non tacet, ipsa me monet occasio, ut omnia patriarcharum nomina proponam. » Haec omnia conveniunt in posterius Itinerarium, cujus proinde Bernardum monachum auctorem certo pronuntiare non vereor, tametsi nomen deest in Codice Remigiano quo usus sum. Quis vero fuerit Bernardus ille, forsan aliquando assequi licebit. Jam Adamnani libros videamus.
 
 
-[88] {#pl.88.88}
+[88] {#pl.88.88.2}
 Vid. Mabil., Act. SS. Bened., saec. III, part. II, p. 523. [EDIT.]

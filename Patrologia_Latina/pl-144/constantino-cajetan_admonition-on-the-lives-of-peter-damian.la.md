@@ -1,17 +1,17 @@
 ---
-id: pl.144.3431
-sigla: pl.144.admonition-on-the-lives-of-peter-damian
+id: pl.144.3431.la
+work: pl.144.3431
 title: "Admonition on the Lives of Peter Damian"
-work: "Admonition on the Lives of Peter Damian"
 creator: "Constantino Cajetan"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 144"
+authority-type: father
+edition: "PL 144"
 columns: "144"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3431.xml)"
 status: current
-anchors: "sigla.reference — {#pl.144.colN}"
+anchors: "migne-column — {#pl.144.colN}"
 ---
 
 # Admonition on the Lives of Peter Damian
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.144.colN}"
 **Author**: Constantino Cajetan  
 **Series**: PL 144  
 **Columns**: 144  
-
 [144] {#pl.144.144}
 Monitiuncula ad lectorem
 MONITIUNCULA AD LECTOREM.

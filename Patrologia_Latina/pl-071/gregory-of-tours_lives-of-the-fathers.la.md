@@ -1,17 +1,17 @@
 ---
-id: pl.071.5305
-sigla: pl.71.lives-of-the-fathers
+id: pl.071.5305.la
+work: pl.071.5305
 title: "Lives of the Fathers"
-work: "Lives of the Fathers"
 creator: "Gregory of Tours"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 71"
+authority-type: father
+edition: "PL 71"
 columns: "71–1018D"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5305.xml)"
 status: current
-anchors: "sigla.reference — {#pl.71.colN}"
+anchors: "migne-column — {#pl.71.colN}"
 ---
 
 # Lives of the Fathers
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.71.colN}"
 **Author**: Gregory of Tours  
 **Series**: PL 71  
 **Columns**: 71–1018D  
-
 [71] {#pl.71.71}
 Vitae patrum
 SANCTI GEORGII FLORENTII GREGORII EPISCOPI TURONENSIS VITAE PATRUM, SEU LIBER DE VITA QUORUMDAM FELICIOSORUM.
@@ -530,7 +529,7 @@ IV. Denique hic de labore lapidis submontani, quam assidue caedebat, confractus,
 Explicit liber de Vitis Patrum.
 
 
-[71] {#pl.71.71}
+[71] {#pl.71.71.2}
 Al., religiosorum. Laud. et Ed. Vita . . . . . Vitae. Sic Mss. At Editi habent Aulus Gellius, quae varietas etiam apud alios auctores occurrit. Vide August. lib. IX de Civ. Dei cap. 4, edit. novae. Is est Atticarum Noctium auctor, qui saeculo II floruit circa tempora M. Aurelii imp. Is est Plinius senior, qui Neronis tempore vixit, et scripsit Historiam naturalem, in cujus prologo laudat Artis grammaticae libros. Avunculus fuit Plinii junioris. Editi, superiore. Et quidem supra laudat librum de Gloria confessorum; sed, ut jam monuimus, libros de Gloria confess. scripsit post plerasque Vitas Patrum, licet Vitas Patrum post librum de Glor. conf. recognoverit. Unde hic utraque lectio bona est. Librum de Vitis Patrum post libros septem Miraculorum recenset ipse Gregorius in fine Historiae: illum autem alias praemittit libro de Gloria confessorum, ut ex ejus prologo patet. Bad., quem Vita. Alii Ed., quem de Vita. Dicitur in prologo libri de Gloria conf.: De quorumdam feliciosorum, seu, ut alii Codd. habent, religiosorum Vita. Haec usque ad referant, desunt in Mss. Utriusque, et sancti Eugendi, Vitas scripsit anonymus auctor ejusdem sancti Eugendi discipulus, qui saeculi VI initio vixit. Quas videsis apud Bollandianos et saec. I Act. sanctorum Bened. Sic appellatur a Jura monte, hodieque sub hoc vel sancti Claudii nomine celebre, inter Helvetos et Sequanos situm. De Aventica civitate, cujus sedes episcopalis Lausannam translata est, jam diximus. Fallitur, ut quidem existimo, qui Aventicae urbis rudera se invenisse nuper putavit haud procul a monasterio Jurensi. Alemannorum sedes in Suevia trans Rhenum fuere, sed postea, trajecto Rheno, regionem quae tunc ad Maximam Sequanorum pertinebat, ab illo fluvio ad Juram montem occuparunt. Cui et Alemanniae nomen fecerunt, de qua hic Gregorius. Vide Sirmond; in carm. 7 Apollinaris Sidonii. Edit., perfidia vilis. Vulgo Condatescense appellatur, postea sancti Eugendi (Saint-Oyan) , qui fuit ejusdem loci abbas, ac demum sancti Claudii; quod ille, dimisso Vesontionensi episcopatu, huc secesserit, dictum est. Quod nomen hodieque retinet, ac perseverat celebre sub S. P. Benedicti ordine. Alterum monasterium Lauconnense dictum, jampridem destructum est. Superest ecclesia, quae parochialis est titulus. Denique tertium situm in comitatu Waldensi dioecesis Lausannensis seu Aventicensis, saeculo IX labente, sancti Odonis Cluniacensis abbatis regimini commissum fuit, ut ex litteris Adeleydis patet, quae saeculo V Act. sanctorum Ord. Bened. editae sunt, pag. 135. Dicitur Romanum monasterium in Bibliotheca Cluniac. sub quo nomine hodieque notum est vulgo Romain-Mautier, in pago Bernensi ( le canton de Berne ), in Helvetia, prope Novum Castrum (Neufchâtel) . Is est Chilpericus Gundiuchi Burgundionum regis filius, Clotildis, Clodovei Magni Franc. regis uxoris, pater: quem ejus frater Gundobadus cum uxore occidit, ut narrant Gregorius lib. II Hist. cap. 28 et Fredegarius epitom. cap. 17. Hic regiam habuit apud Genevam, quam Gregorius hic Janubam, Bal., mendose, Lanubam appellat. De hoc Apollinaris Sidon. lib. V epist. 6 et 7. Vide Savaronis et Sirmondi notas. Ed., cum senex provectaeque esset aetatis. Ne quidem in ecclesiam monachorum admittebantur mulieres in plerisque locis, ut probat noster Mabillonius Praef. in saec. I Act. sanctorum Bened., quam consuetudinem Cistercienses initio renovaverunt. Iste locus in anonymo in Vita sancti Romani Balmense monasterium dicitur, cujus hodie sub prisco nomine Balmae sola superest ecclesia, inter saxa et rupes sita. Aliud enim est monasterium virginum ejusdem nominis, quod etiam nunc sub regula Benedictina perseverat inter Vesontionem et Montem Beliardi, sicut et tertium Cluniacensis ord. in eadem dioecesi Vesuntionensi. Haec desunt in Mss. tribus usque ad, sed ille. Colb., sibi persecutoris modo, ut. Laud. ut Ed., sed deest modo. Ed., Christo. Haec in Mss. tribus desunt usque ad occisionis. Desunt et textus psalmi CXVIII et Marci XVI, infra laudati. Bol., studium ecclesiastica sollicitavit scriptura, quibus verbis Henschenius putat epistolam sancti Aviti laudari, quae contineret loca Scripturae superius memorata. At nihil aliud vult Gregorius quam sese a beato Avito educatum, et in litteris ecclesiasticis eruditum fuisse, et sic hic locus exponitur in ejusdem Gregorii Vita huic tomo praefixa. Vide et Fortunati lib. V, carm. 4.
 
 

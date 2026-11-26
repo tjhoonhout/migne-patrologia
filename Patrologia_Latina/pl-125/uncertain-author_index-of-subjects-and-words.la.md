@@ -1,17 +1,17 @@
 ---
-id: pl.125.1247
-sigla: pl.125.index-of-subjects-and-words
+id: pl.125.1247.la
+work: pl.125.1247
 title: "Index of Subjects and Words"
-work: "Index of Subjects and Words"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 125"
+authority-type: father
+edition: "PL 125"
 columns: "125"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1247.xml)"
 status: current
-anchors: "sigla.reference — {#pl.125.colN}"
+anchors: "migne-column — {#pl.125.colN}"
 ---
 
 # Index of Subjects and Words
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.125.colN}"
 **Author**: Uncertain author  
 **Series**: PL 125  
 **Columns**: 125  
-
 [125] {#pl.125.125}
 Index Rerum et Verborum
 INDEX RERUM ET VERBORUM HINCMARI SCRIPTA MAJORIS MOMENTI. ( Revocatur Lector ad numeros crassiori charactere in textu expressos. )
@@ -74,5 +73,5 @@ X
 Y 343. Moguntina, 20. Nicaena mystica, 413, 718. Palaestina, 141, 142. Rhemensis Hincmari, 732. Apud Saponarias, 2. Apud Deucorum civitatem, 353. Suessionensis quinque provinciarum, 323, 452. Apud Theodonis villam, 325. Valentina prior, 326, 622. Valentina posterior, 3, 65. Synodi sex generales, 499. Quinta sub Justiniano, 428. Sexta sub juniore Constantino, 446. Tabula de marmore, vel nigra petra, aut de litio, ad missam celebrandam, 732. Tabula, mensa, 714. Teotgaudus archiepiscopus Trevirensis, 574, 575. Testes in judicio adhibendi, 640, 641, 721. Tetberga uxor Lotharii regis, de stupro accusata, vicario ejus incocto exeunte, absolvitur, 568, 614, 615. Iterum a rege delata per secretam confessionem scelus agnoscit in conventu Aquensi, 568, 569. A regis consortio removenda judicatur, 574. Publicae poenitentiae addicenda decernitur, 577, 578. Quod per secretam confessionem judicari non potuerit, 579, 580, 624, 625. Nec concipere tali modo potuisse, nec virginem post aborsum manere, 626 et seqq Accersendum esse qui vim intulit, 633, 634, etc. Teudericus Camaracensium episcopus, 21, 322, 325. Teutbertus episcopus, 325. Teutboldus Lingonicae civitatis episcopus, 21, 323. Teutgaudus episcopus, 325. Teutmondus episcopus, 325. Theodoricus rex Arianus, 460. Theodorus episcopus in quinta synodo depositus, ut falsator, 448. Theodorus archiepiscopus ad Anglos missus. Theodosiana lex, 323. Theodolfus orthodoxus et insignis poeta, 602. Theophilus Alexandrinus, 182, 213, 214. Ticonii regulae, 233. Timotheana haeresis, 6. Translationes ab Ecclesiis ad ecclesias, 733. Trina deitas an pluralis numeri, 478, 479. Trina vel trinitas numerum habet, 419. Trinam unitatem, sicut et ternam deitatem dici non placuit, 455. Trina majestas, potestas, pietas, in Deo qui dicant, 466, 500. Trinum specimen, 466. Trinum nomen, 500. Trini et terni discrimen, 503, 504, 506. Trinitas quasi triunitas, 471. Trinitatis una essentia, et una substantia, tres personae, 470, 471. Arius tres deitates in Trinitate dogmatizavit, 468. Una trium personarum divinitas, non sua cuique, 485, 489, etc. Una voluntas, una gloria, una operatio, una majestas, 500, 501, 502. Una Trinitati debetur adoratio, gloria, gratiarum actio, et non separata, 332, 335, etc. Trinitatis unitas explicata, 453, 454, etc. Usque ad 465, 479, 480, etc., 505, 527 et seqq. usque 541, etc. Tritheiae, seu trinae deitatis latratores, 505. Tritheoriam male exponit Gothescalcus trinam deitatem, 474, 475. Tullense territorium, 2. Ursicinus Damasi hostis, 416. Vasa irae et misericordiae, 18, 92, 363, 386. Victorinus rhetor ad Candidum Arianum, 474. Vita Caesarum, liber, 693. Vocationis divinae dispensatio, 87, 88. Voluntate sua cadit qui cadit, et voluntate Dei stat qui stat, 131. Walocharius episcopus, 325. Wenilo cum Ragenario patre suo in synodo Carisiaca, 21. Rothomagensis archiepiscopus, 568, 575, 583. Wenilo Sennensium archiepiscopus, 21, 322. Wiladus episcopus, 325. Witaus Camaracensium chorepiscopus, 21. Wlfinus episcopus, 325. Wormatiense placitum Ludovici Pii, 590. Xenium, 734, pro quo exenium supra. Yrminfridus Balvacensium episcopus, 21, 322.
 
 
-[125] {#pl.125.125}
+[125] {#pl.125.125.2}
 In this index, Arabic numbers refer to column numbers printed in the text in bold type.

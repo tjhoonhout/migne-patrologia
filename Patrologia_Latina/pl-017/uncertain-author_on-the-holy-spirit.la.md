@@ -1,17 +1,17 @@
 ---
-id: pl.017.936
-sigla: pl.17.on-the-holy-spirit
+id: pl.017.936.la
+work: pl.017.936
 title: "On the Holy Spirit"
-work: "On the Holy Spirit"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 17"
+authority-type: father
+edition: "PL 17"
 columns: "17–1011A"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/936.xml)"
 status: current
-anchors: "sigla.reference — {#pl.17.colN}"
+anchors: "migne-column — {#pl.17.colN}"
 ---
 
 # On the Holy Spirit
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.17.colN}"
 **Author**: Uncertain author  
 **Series**: PL 17  
 **Columns**: 17–1011A  
-
 [17] {#pl.17.17}
 De Spiritu Sancto
 DE SPIRITU SANCTO LIBELLUS UNUS.

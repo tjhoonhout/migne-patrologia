@@ -1,17 +1,17 @@
 ---
-id: pl.132.7440
-sigla: pl.132.preface
+id: pl.132.7440.la
+work: pl.132.7440
 title: "Preface"
-work: "Preface"
 creator: "Georg Heinrich Pertz"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 132"
+authority-type: father
+edition: "PL 132"
 columns: "132"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7440.xml)"
 status: current
-anchors: "sigla.reference — {#pl.132.colN}"
+anchors: "migne-column — {#pl.132.colN}"
 ---
 
 # Preface
@@ -19,73 +19,72 @@ anchors: "sigla.reference — {#pl.132.colN}"
 **Author**: Georg Heinrich Pertz  
 **Series**: PL 132  
 **Columns**: 132  
-
 [132] {#pl.132.132}
 Praefatio
 PERTZII PRAEFATIO IN CHRONICON REGINONIS.(Monumenta Germaniae historica, tom. I, pag. 537.)
 
 
-[009] {#pl.132.009}
+[9] {#pl.132.9}
 Regino, si Annalibus Prumiensibus, saeculo decimo sexto conscriptis, fides, nobilibus parentibus Altrepii ad Rhenum natus, inde ab anno 892 Prumiensis in Arduenna monasterii regimen tenuit. Quo aemulis agentibus, ut ipse conqueritur, destitutus, anno 899 Richarium, fratrem Gerhardi et Mathfridi, potentissimorum in Lotharingia comitum, « invidiosum sui negotii successorem sustinuit, » et reliquo vitae in monasterio sancti Maximini prope muros Trevericae urbis exacto, ibi etiam diem supremum obiit. Lapis ejus sepulcralis una cum pedo fracto an. 1581 repertus, inscriptis elegis, licet valde mutilatis, annum obitus 915 indicare videtur:
 
 
-[0009A] {#pl.132.0009a}
+[9A] {#pl.132.9a}
 . . . . . FESSA REGINONIS CONTINET OSSA. ABBAS EGREGIUS. PRAEFUIT IPSE PIUS. OENOBIO QUONDAM PRUMIENSI MORIBUS ALMIS POSTQUAM . . . . . . . . . . . . . . . . . . . . . . . . . . . . O DCCCCXV. Otium quo ultimis vitae annis fruebatur, conscripendis tum chronicis, tum, ex jussu Ratbodi Trevirorum archiepiscopi, libris duobus de ecclesiasticis Disciplinis et religione Christiana, atque epistolae de harmonica Institutione ad eumdem Ratbodum, lectionario totius anni praefixae, impendit. Et haec quidem nondum luci data est; libros de ecclesiastica Disciplina, quorum prior de rebus et personis ecclesiasticis, alter de vita et conversatione laicorum agit, post Joachimum Hildebrandum Stephanus Baluzius Parisiis an. 1671 edidit; Chronicorum libri, una cum anonymi continuatione usque ad an. 967, saepius typis dati sunt, quod eos historiae illustrandae multum conferre dudum omnibus persuasum esset. Quibus tamen paulo diligentius inspectis, maximam eorum partem nullam legentibus utilitatem afferre fateamur necesse est. Nam liber primus, Bedae Chronico de sex aetatibus mundi velut fundamento suo superstructus, in rebus enarrandis nihil fere nisi ipsa fontium verba sententiasque profert. Exscribuntur in eo praeter Bedam Martyrologium aliquod antiquum aut Vitae sanctorum, tum gesta regum Francorum, Pauli Diaconi Historia Longobardorum, gesta pontificum Romanorum, gesta Dagoberti, Vitae sanctorum Goaris et Lamberti; sub finem etiam libri, dum Bedae Chronicon rebus in temporum ordinem redigendis non amplius sufficeret, annis Caroli majorisdomus 4, 5, 10, 15, 16, 17, 18, 20, 21, 22, 24, 26, Annales Petaviani adhibiti sunt. In libro secundo triplex scribendi genus distinguas. Annis 741-814 auctor, Annalibus Laurissensibus innixus, praeter ea quae inde desumpsit et haud raro corrupit 1 , clausulam de Pippini regis consecratione 2 , et annis 746 et 753 quaedam ex narratione seniorum audita in rem suam vocavit, quae, dubiae licet fidei, serioris tamen aevi scriptoribus placuerunt, annis 814-870 rerum gestarum ordinem in tantum pervertit, ut omnia ea non monumentis, sed, quas ipse fontem suum esse confitetur, Patrum relationibus et memoriae non satis fidae deberi pateat. Annis tantum 829, 847, 851, 860, necrologium monasterii sui, et in causa Lotharii et Theutbergae enarranda collectionem aliquam epistolarum, qualem hodieque Treveris superesse V. cl. Wyttenbachius refert 3 , consuluisse videtur. Denique post annum 870 ipse, non indiligens temporis sui spectator, plurima alias incognita memoriae servavit; nec tamen vel in iis fieri potuit, ut quidquid suo anno assignaret, cum totum opus post annum demum 900 4 inchoaverit. Absolvit illud anno 907, antequam nuntius de Alani, Brittonum regis, obitu 5 in Germaniam perferretur; praefationem ad Adalberonem, Augustensem episcopum, initio anni 908, Burchardo Thuringorum duce nondum defuncto 6 , addidisse videtur.
 
 
-[0010B] {#pl.132.0010b}
+[10B] {#pl.132.10b}
 Jam igitur, qualis et in quibus Reginoni auctoritas tribuenda sit, dijudicari potest. Quae ex aliis hausit, non apud eum, sed in fontibus ipsis requiras; reliqua quo propius ad annum 900 accedunt, eo majorem fidem merentur; auctorem vero consulto nunquam veritatem adulterasse, tota operis ratio, et ea quae annis 892 et 899 de se ipso profitetur, persuadent.
 
 
-[0010C] {#pl.132.0010c}
+[10C] {#pl.132.10c}
 Annos ab incarnatione Domini numerat, qua tamen voce hic diem Nativitatis intelligi, et annum a die 25 Decembris inchoari, annis 34, 888 et 892 inter se collatis, extra dubitationem venit.
 
 
-[0011A] {#pl.132.0011a}
+[11A] {#pl.132.11a}
 Opus posterioris aevi hominibus ita se acceptum reddidit, ut non solum eodem jam saeculo continuatorem nancisceretur et ab annalista Metensi totum fere transcriberetur, sed postea quoque a principibus historicorum, Hermano Contracto, Sigeberto Gemblacensi et Ottone Frisingensi, in rem suam versum sit. Praeterea in Gesta Treverorum narratio de Treverorum eversione an. 882, plura in Chronographum Saxonem et Hugonem Flaviniacensem, multo tamen plurima in Annalistam Saxonem inde derivata sunt. Quae omnia quantum ad restituendum Reginonis textum conducant, neminem fugiet. Majoribus tamen eam in rem subsidiis usus sum, dum mihi et codices Reginonis antiquos, aut sociorum nostrorum studio repertos, aut Societatis impensis cum editis collatos, consulere licuit. Novae igitur editioni inservierunt:
 1. Codex bibliothecae publicae civitatis Scafhusanae, membranaceus in 4o, saeculi X vel XI, a beatae memoriae Ittnero, serenissimi Magni Ducis Badensis consiliario intimo, quem, dum viveret, inter ardentissimos operis nostri promotores habuimus, detectus, et a V. cl. Carolo Dumge, ejusdem principis tabulario praefecto, an. 1821 diligentissime cum editis collatus est. Plus quam quadraginta scribis, quorum nonnulli scripturae pulchritudine excellant, deberi, V. cl. tradit. Eum omnium quorum usus mihi obvenit, optimum esse perspexi. Ad quem proxime accedit.
 
 
-[0011B] {#pl.132.0011b}
+[11B] {#pl.132.11b}
 2. Codex bibliothecae aulicae Carlsruhanae, membranaceus in 8o majori, foliorum 88, saeculo undecimo exaratus. Detexit eum et diligentissimam collationem a se confectam ultro Societati obtulit V. cl. Molterus, serenissimi Magni Ducis Badensis e consiliariis, et bibliothecae Carlsruhanae praefectus. Codex, inscriptione ad calcem ejus teste, olim Alberti (ni fallor) cujusdam de Kneringen fuisse videtur. Primae lineae ante verba et tocius philosophiae studiis deleta sunt; continuatio nulla adjecta. Folium unum, annorum 901 et 902 historiam continens, excidit; tota quoque annorum 773-794 narratio inde a verbis Tunc rex castra posuit ad easdem clusas usque Cum vero audissent loco suo deest, ita tamen ut inter verba anni 801 Hujus factionis fuere principes et initium anni sequentis omnia quae apud Reginonem inde a verbis an. 783 Post haec (eodem anno) obiit Bertrada usque ad exitum anni 795 leguntur, inserta sint.
 
 
-[0011C] {#pl.132.0011c}
+[11C] {#pl.132.11c}
 3. Codex olim monasterii Prumiensis, jam vero bibliothecae publicae Trevirensis, membranaceus in 4o minori, qui post Reginonem octo priora Thegani capita, Eginhardi Vitam Caroli atque Annales, et tum demum reliqua Thegani capita continet. In fine inscriptionem veterem praefert: Anno dominice incarnationis MLXXXIIII scriptum est hoc volumen ab Arnoldo scolari, praecipiente domno Wolframmo pio ac venerabili abbate Prumiensis cenobii. Totius codicis collatio viro cl. Wyttenbachio debetur, cujus observationem de variis libri fatis legere juvabit. « Codex ms. a me collatus, a quodam Prumiensis coenobii monacho, anno 1084 est exaratus, sed, nescio quo casu, pervenit ad manus cujusdam prioris coenobii Epternacensis saeculo decimo sexto. Iste prior, Pater Henricus, ad instantiam et diligentem petitionem Petri Uren, pastoris in Sefferen, Treveris in monasterio S. Maximini factam, transmisit rursus Prumiam anno 1582. Sed postmodum ad multorum iterum manus successu temporis pertransiit; sic quoque Societatis Jesu collegio, tum in Trevirensis historiae curam incumbenti anno 1589 ab archiepiscopo Joanne concessum fuit hoc exemplar ms., donec tandem ad Prumiensem bibliothecam, ut verum propriumque dominum, ultimo sit reportatum anno 1604. Nostris temporibus a quodam monacho Prumiensis abbatiae conservabatur; quo mortuo, ad meum anno 1820 pertransiit usum. » Codex ab imperitis pro autographo habitus; quamvis bonae certe notae, tamen ne descriptus quidem ex autographo est, sed una cum Scafhusano et Carlsruhano ex codice jam aliquot locis corrupto fluxit, cujus etiam lacunas explere Arnoldus monachus conatus est. Qui tres codices, ut in aliis plurimis, ita in eo praecipue consentiunt, quod nullus eorum continuationem aliquam post annum 906, aut anno 892 sententiam illam, in quo tamen non diutius immoratus, aemulis agentibus, Richarium, fratrem Gerhardi et Mathfridi, invidiosum mei negotii successorem sustinui exhibeat; eam igitur in reliquis quoque codicibus qui nonnisi ad annum 906 porrigantur, deesse existimem; cum econtra codices ultra annum 906 producti quotquot mihi innotuerint, illa sententia servata, proxime sequentem haec de retroactis causis transcursisque temporibus . . . . adversantium calumniosam querelam omittant.
 
 
-[0012B] {#pl.132.0012b}
+[12B] {#pl.132.12b}
 3 b. Praeter hos codicem cui continuatio desit, Cantabrigiae in collegio Clarohallensi asservari, ex Gattereri libro Historische Bibliothek, tom. X, pag. 251, didici, cujus tamen compos fieri nequivi.
 4. Annales Metenses, saeculo X aut XI compilati, Prumiensia omnia ideoque et utramque illam sententiam omittunt; cum tamen iis locis quibus tres codices memorati a reliquis dissentiunt, ad illorum lectionem propius accedant, ex codice cui continuatio non adjecta esset fluxisse censendi sunt.
 5. Editiones Reginonis omnes principi, anno 1521 impressae, innituntur. Ea et continuationem et utramque sententiam quarum alteram in codicibus semper deesse monui, exhibet; quare primo editori duos codices, unum continuatione destitutum, alterum eadem auctum ad manus fuisse existimem. a ) Prima igitur vice Reginonis opus curante Sebastiano de Rotenhan « ope Joannis Huttichii obiter recognitum » Moguntiae mense Augusto anni 1521 hoc titulo praefixo prodiit: Reginonis monachi Prumiensis Annales, non tam de Augustorum Vitis, quam aliorum Germanorum gestis et docte et compendiose disserentes, ante sexingentos fere annos editi. Habentur in eo Reginonis effigies et arma gentilitia, Rotenhanii in genio debita, quae hodie lectorum nulli desiderium sui moveant. Editores aut codices vitiosiores nacti erant aut legendi minus periti fuerunt; de subsidiis tamen suis ne verbum quidem fecerunt. Nec b ) Simon Schardius, cum Rotenhanii librum Chronographis suis quatuor anno 1566 insereret, novas ei curas adhibuit, sed vel in titulo Rotenhaniano vocem sexingentos intactam reliquit. c ) Eadem fere incuria editio princeps tomo I. Scriptorum Germanicorum Pistorii, qui Francofurti annis 1584 et iterum 1669 prodiit, recepta est. d ) Editio Argentoratensis, anno 1609 sumptibus Lazari Zetzneri bibliopolae instituta, locis aliquot ope codicis cujusdam aut Carlsruhani aut Carlsruhano proximi corecta est. e ) Pistoriana tertia Ratisbonae an. 1726 a Burcardo Gotthelff Struvio adnotationibus quidem adornata, et ope Pauli Diaconi, Annalistarum Metensis et Saxonis nonnunquam emendata, vitiis tamen scatet, ita ut nec corrigendo nec illustrando textui multum conduxerit. Meliores certe observationes Bouquetus Annalistae Metensi subjecit, quem Reginonis loco collectioni suae inserendum statuerat.
 
 
-[0012D] {#pl.132.0012d}
+[12D] {#pl.132.12d}
 6. Omnes Reginonis codices in quibus et continuatio aliqua reperitur, cum sententiis nonnullis, tum verborum positione ita haud dubie inter se consentiunt, ut eos ejusdem originis esse dubitari nequeat. Quos inter codex bibliothecae regiae Parisiensis, numero 5016 signatus, propter majorem cum praecedentibus affinitatem praecipuum fere locum obtinet. Est membranaceus in folio, saeculi XI, et olim ad monasterium S. Mariae Ottenburgensis, Moguntinae dioecesis, pertinuisse videtur 7 . Continuationem usque ad illa anni 959 verba Caprimontem obsidione, sententia nondum expleta, producit. Quibus cum et in codice Reginonis Murensi et in tribus qui inde fluxerunt, Engelbergensi, Einsidlensi saeculi XIV, et Augsburgensi Hermanni Contracti Chronicon adnectatur 8 , eos omnes a Paririsiensi originem traxisse opinor. Codex Parisiensis Societatis impensis cum editis collatus est, non tamen ea diligentia, quae minoribus etiam immorari debuisset.
 
 
-[0013A] {#pl.132.0013a}
+[13A] {#pl.132.13a}
 7. Contra codices quinque in Austria asservatos summa cum diligentia in usus nostros vertit D. Josephus Pirsner, jurisconsultus Carniolensis. Quorum primo loco nominandus venit, qui in bibliotheca palatina Vindobonensi inter historicos profanos numero 332 signatur. Est membranaceus in folio, saeculo XI exeunte scriptus, fuitque olim monasterii Admontensis in Styria, quare ex codice aliquo Salisburgensi fluxisse fortasse putandus est. Praeter Reginonem continet Theganum et Victoris Historiam persecutionis Vandalicae. Scriptor ubique fere loco ti ante vocalem ci recepit; exempli gratia, ocium, accio, licium, succedencium; tum, Arnulfus, Haistulfus et Ruodolfus (non Arnulphus, Aistulphus et Rudolphus), adhulterium et adulterium, adhulescens, adulescens et adolescens, iohannes, habundare, actenus (raro hactenus), hac et hubi (raro ac loco et, ubi), Ugo (raro Hugo), hlotharius, hludowicus, michahel, ostis, et lotharius, ludowicus, michael, ostis; exortari, pascha et pasca; nichil et nihil; tum aetiam, aeciam, etiam et eciam, poene et pene, equus et aequus, coepit et cepit eadem significatione, aecclesia et ecclesia, fresia, fresones, sterelitas, longobardi (raro langobardi), nicoforus, eclypsis, paralisis, dionisius, hierosolima, scithia, stilus, elemosina, silva et sylva; radisbona et radasbona, traicere, proicere; belua, milia, litus, litterae et literae, pellex et pelex; quattuor, brittones, affrica et africa; cincxi, extincxi, ascensus (loco assensus), obtimates et optimates, abba et abbas scribere solet. Annis 775 et 944 quaedam singularia exhibet.
 
 
-[0013C] {#pl.132.0013c}
+[13C] {#pl.132.13c}
 8. Annalista Saxo Reginonem ejusque continuationem ita exscribit, ut eum haud raro contractum in usus suos vertat, quare et hic in censum venire debet. Notavi et aliquas lectiones codicis olim in monasterio S. Godehardi Hildesiae conspicui, aut Reginonis aut, u Eccardus contendit, Annalistae Saxonis, margini editionis Pistorianae a Meibomio seniore ascriptas atque in bibliotheca regia Hannoverana asservatas.
 9. 10. Codices bibliothecae palatinae Vindobonensis inter historicos profanos n. 669 et 1068, membranacei in folio, saeculi XII.
 11. Codex bibliothecae monasterii Claustroneoburgensis in Austria membranaceus, in folio, saeculi XII.
 
 
-[0014A] {#pl.132.0014a}
+[14A] {#pl.132.14a}
 12. Codex Vindobonensis hist. prof. n. 1080, chartaceus in folio, saeculi XV, omnes unum eumdemque fontem agnoscunt. Id praeter alia multa eo patet, quod Arnulfum imperatorem non Odingis, sed Ratisbonae in coenobio sancti Emmerammi, sepultum tradunt, et eadem clausula Huc usque Regino. Haec quae secuntur nos addidimus, continuationem Regi noni adnectunt. Cum vero Austria litteras a Bawaria acceperit, et eadem clausula in codice membra naceo saeculi X, olim Frisingensi, jam in bibliotheca regali Monacensi asservato, legatur 9 , eum Austriacorum fontem esse opinatus, Docenium nostrum de aliquot ejus lectionibus consului. Et V. cl. reliquas ut in codicibus illis se habere respondit, de Arnulfi vero sepultura locum, qui jam ut in editis legatur, olim rasura deletum, et ibi in margine ascriptum esse perdes omnes qui loquuntur mendatium. Hinc Frisingensem codicem Austriacorum fontem esse, certo jam asseverare licet. Nihilominus tamen, Austriacis mirum in modum consentientibus, Frinsingensem totum cum editis conferri minime necesse erat.
 
 
-[0014B] {#pl.132.0014b}
+[14B] {#pl.132.14b}
 Haec subsidia sunt, quorum ope novam Reginonis editionem institui. Praeterea Modenae in bibliotheca ducali codicem Reginonis anno 1093 exaratum evolvi, qui tamen nonnisi librum primum continebat, nec ullius nobis utilitatis esse poterat. Codex Gemblacensis Mabillonio teste una cum monasterio conflagravit; Parisiis codices regii n. 5017 saec. XII, et n. 5018 saec. XII cum continuatione, n. 5922 saec. XII, mancus in fine; Londini codex Harleyanus n. 3676, et Cottonianus Tib. c. XI, 1; Cantabrigiae in bibl. S. Benedicti Chronica abbatis Prumiensis monasterii a Christo nato ad a. 1002; alii Gatterero teste in Hollandia exstant, et in abbatia Murensi olim codicem saeculi X fuisse tradunt 10 ; quorum utinam desiderium apud hujus editionis lectores non moveatur.
 
 
-[0014C] {#pl.132.0014c}
+[14C] {#pl.132.14c}
 Caeterum librum primum et partem secundi usque ad an. 814 non nisi ope codicis Schafhusani obiter recognovi, adjectis tamen quae majoris momenti in reliquis occurrere videbantur; annis 814-906 codicem Schafhusanum reliquorum auxilio emendavi.
 Regino opus suum Adalberoni episcopo inscripsit; duo tunc ejus nominis, alter Basiliensi, alter Augustanae ecclesiae, praefuerunt; unum Augustanum Regino an. 887, et magna cum laude, in Chronico suo nominat, eique opus dedicatum esse opinari licet.
 
 
-[132] {#pl.132.132}
+[132] {#pl.132.132.2}
 Exempli gratia, anno 796, Iringum gentis Avarorum principem; a. 799, civitatis quae dicitur Oscaclavis; a. 803, Calistus et Candidatus; a. 806, Geta patricius; a. 808, rex Nortdanibrorum; a. 810, transito Rheno in loco qui Lippa dicitur; et plura ejusmodi. Bouq., t. V., pag. 9, 10. Archiv, etc., t. III, p. 377-380. Post Zuendiboldi Lotharingiorum regis obitum. Cf. a. 888 narrationem de Ruodolfo rege; fortasse et post annum 901, cui Ungarorum irruptio in Italiam, quae jam anno 900 contigerat, ascribitur. Cf. Chron. a. 874: Alanus qui et hanc (Britanniam) strenue hactenus gubernat. Cf. Chron. a. 892: ducatus . . . . . Burchardo comiti committitur, qui eum hactenus strenue gubernat, et praefationem. Cf. Mabillonii Annales Bened. t. III, p. 328. Cf. Prodromum Germaniae Sacrae, p. VIII, IX, XIV; Archiv der Gesellschaft, etc., t. III et V, p. 762; Placidi Braun Notitiam codicum mss. monasterii SS. Ulrici et Afrae, p. 110. Cf. Docenium in V. Aretin Beiträge Bd. VII, p. 239, 242. Cf. Archiv . . etc., t. V, p. 767.

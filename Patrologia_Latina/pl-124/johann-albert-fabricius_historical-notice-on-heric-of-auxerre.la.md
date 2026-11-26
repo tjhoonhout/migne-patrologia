@@ -1,17 +1,17 @@
 ---
-id: pl.124.4739
-sigla: pl.124.historical-notice-on-heric-of-auxerre
+id: pl.124.4739.la
+work: pl.124.4739
 title: "Historical notice on Heric of Auxerre"
-work: "Historical notice on Heric of Auxerre"
 creator: "Johann Albert Fabricius"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 124"
+authority-type: father
+edition: "PL 124"
 columns: "124"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4739.xml)"
 status: current
-anchors: "sigla.reference — {#pl.124.colN}"
+anchors: "migne-column — {#pl.124.colN}"
 ---
 
 # Historical notice on Heric of Auxerre
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.124.colN}"
 **Author**: Johann Albert Fabricius  
 **Series**: PL 124  
 **Columns**: 124  
-
 [124] {#pl.124.124}
 Notitia historica
 NOTITIA HISTORICA.(Apud Fabricium, Bibliotheca med. et inf. Lat.)

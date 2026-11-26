@@ -1,17 +1,17 @@
 ---
-id: pl.032.6915
-sigla: pl.32.admonition-on-this-new-reprint-of-the-benedictine-edition
+id: pl.032.6915.la
+work: pl.032.6915
 title: "Admonition on This New Reprint of the Benedictine Edition"
-work: "Admonition on This New Reprint of the Benedictine Edition"
 creator: "The Maurist Editors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 32"
+authority-type: father
+edition: "PL 32"
 columns: "32"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6915.xml)"
 status: current
-anchors: "sigla.reference — {#pl.32.colN}"
+anchors: "migne-column — {#pl.32.colN}"
 ---
 
 # Admonition on This New Reprint of the Benedictine Edition
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.32.colN}"
 **Author**: The Maurist Editors  
 **Series**: PL 32  
 **Columns**: 32  
-
 [32] {#pl.32.32}
 Monitum
 MONITUM DE HAC BENEDICTINAE EDITIONIS NOVA RECUSIONE.
@@ -31,11 +30,11 @@ Quod de lectionum varietatibus, id de supposititiis operibus dictum esto.
 Vulgo contigit clarissimis antiquitatis scriptoribus, ut, temporum obscuratione, bibliopolarum avaritia, aliisque de causis, foetus eorum genuini indigna spuriorum caterva stiparentur. Haud difficile certe fuisset Augustinianae editionis molem duplicare triplicareve ad libitum, adjunctis supposititiis operibus quae sub magni Doctoris nomine circumferuntur. Nulla prope est bibliotheca quae non istiusmodi thesauris se jactet. Quid vero? nonne liquet zizania debilitari triticum, verarumque gemmarum decrescere famam, si cum adulterinis misceantur? Attamen ne quid in editione nostra desideraretur, nullum ex spuriis vel dubiis operibus quae PP. Benedictini publici juris fecerunt, praetermittendum duximus; quinetiam eorum recensioni nonnulla addidimus recens inventa, quae omnia in Sermonum collectionem incidunt. Verum hac augendi licentia parce usi sumus, non obliti Patribus Benedictinis, prout consiliis opibusque erant circumdati, compertam sane fuisse maximam partem fallacium istarum divitiarum, quas se effodisse nonnulli coaetanei asseverant, meritoque suspicionem et dedecus incurrere quidquid viri tanta doctrina pariter ac judicio commendandi repulerunt.
 
 
-[0007] {#pl.32.0007}
+[7] {#pl.32.7}
 3o Res est utique gravissimi momenti et ad facilem textuum comparationem aptissima, ut lectiones variantes quas PP. Maurini haud unimode distribuere, semper, notarum modo, textui proximae subsint. Nuperrimae exstant editiones Parisienses, quae neque hanc, neque PP. Maurinorum agendi rationem secutae, omnes lectionum varietates procul a textu ad finem uniuscujusque voluminis agglomerant, aut, parum sollicitae, praetermittunt Quantum inde nasceretur incommodi, quantaque temporis jactura, non semel experti, speramus fore ut methodus nostra, sub respectu commoditatis aeque ac utilitatis, potior videatur.
 4o Quod ad chronologicam Augustinianorum operum seriem attinet, paululum ab ordine PP. Maurinorum defleximus, ut eum sequeremur quem rerum analogia, proindeque ratio ipsa suggerebat. In primo itaque tomo duo Soliloquiorum libri, qui apud PP. Benedictinos libris de Ordine proxime succedunt, statim post Confessiones, quibuscum ob manifestam argumenti similitudinem apprime conveniunt, a nobis collocati sunt. Duo etiam libri de Genesi contra Manichaeos e primo tomo in tertium rejecti, eo scilicet loco quo duplex aliud in Genesim opus item instituitur. Praeterea librum de vera Religione, qui in editione Benedictina librum de Moribus Manichaeorum excipit, ad tertium similiter tomum revocavimus, nempe post opus de Doctrina Christiana, cujus absque dubio complementum cuique legenti apparebit. Varia tandem opuscula, qualia Epistolae, Sermones, etc., quae PP. Maurini et post eos caeteri editi ipsis nimium insistentes passim disseminant, ad classem suam primigeniam, prout res postulabat, accurate reducta sunt.
 5o Ambae praefationes quae paulo inferius Mabillonii dedicatoriam Epistolam sequuntur, undecimum ultimumque editionis Benedictinae tomum inchoant; nec mirum, siquidem venerandi editores, curriculum adeo longum ingressuri, quidquid in toto decursu esset peragendum ex ipso limine praevidere non potuerint. Nobis autem opera eorum recudentibus cum nulla sit causa cur talem toleremus anomaliam, utramque praefationem suo loco naturali, id est, initio operis, primi posuimus. Eadem prope ratio nos impulit ut in tomum primum transferremus duas D. Augustini Vitas, quarum prior a PP. Benedictinis ad calcem tomi decimi, posterior vero usque ad tomum undecimum relegata est. Nemo inficiabitur hasce gestorum scriptoris narrationes esse quoddam praefationis genus ea mente contextum, ut anticipata variarum circumstantiarum revelatione, lectores ad intimos et quasi generatores operis sensus jam tum initientur. Haud aliter sentiebant ipsi PP. Benedictini, ut testantur prima verba Admonitionis Confessionum libris praepositae: « Quae causa, inquiunt, fecit ut scriptoris cujusque Vita emittendis in publicum ejus libris solemni more praefigeretur, eadem etiam primos S. Augustini operum editores haud dubie movit, ut Confessiones ipius statim post Retractationum libros . . . in tomo primo collocarent. Nempe interest plurimum ut auctoris genium, studia, mores, probitatem, fidem, aliasque dotes perspectas habeat qui ejus scripta cum voluptate, tum profectu perlegere in animum inducit. » Post talem declarationem, difficile intelligimus quamobrem propriae editioni Vitam S. Doctoris PP. Benedictini non praefixerint, praesertim ex omnibus ejus scriptis concinnatam. Nulli igitur molestum fore putamus si in his et in quibusdam aliis ejusdem naturae, sed perpaucissimis, et de quibus obiter monebimus, discesserimus ab inclytis ducibus, quorum alioquin vestigia nos religiose trivisse gloriamur.
 
 
-[32] {#pl.32.32}
+[32] {#pl.32.32.2}
 N. B. 1o Lectionum varietates quae PP. Benedictinos primum effugerant, textui, ut ipsi suadent, aliquoties intertexuimus, priori eorum lectione hisce uncinis [ ] signata. Quaecumque PP. Benedictinorum editioni addiderimus, hocce signo, M., distinguentur. N. B. 2o Quod si quando textum qualem habemus a PP. Benedictinis concinnatum tantisper immutare visum est, propriam eorum lectionem ferunt adnotationes hisce signis, In B., distinctae. M. 3

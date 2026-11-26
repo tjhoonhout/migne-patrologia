@@ -1,17 +1,17 @@
 ---
-id: pl.178.1583
-sigla: pl.178.historico-literary-notice-on-hilary-disciple-of-abelard
+id: pl.178.1583.la
+work: pl.178.1583
 title: "Historico-literary notice on Hilary, disciple of Abelard"
-work: "Historico-literary notice on Hilary, disciple of Abelard"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 178"
+authority-type: father
+edition: "PL 178"
 columns: "178"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1583.xml)"
 status: current
-anchors: "sigla.reference — {#pl.178.colN}"
+anchors: "migne-column — {#pl.178.colN}"
 ---
 
 # Historico-literary notice on Hilary, disciple of Abelard
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.178.colN}"
 **Author**: Uncertain author  
 **Series**: PL 178  
 **Columns**: 178  
-
 [178] {#pl.178.178}
 Notitia
 NOTITIA HISTORICO-LITTERARIA.( Hist. litt. de la France, XII, 251. )
@@ -46,5 +45,5 @@ C' est à S. Bernard que cette Apologie est adressée comme au dénonciateur d' 
 Pour se soustraire à l' orage qui se formait sur sa tête, Bérenger prit le parti de s' expatrier. Après avoir erré çà et là, il alla se fixer dans les montagnes des Cévennes. Ce fut de là qu' il écrivit à l' évêque de Mende (Guillaume, qui gouverna cette église depuis 1109 jusqu' en 1150) pour implorer sa protection. Cette lettre publiée par Duchesne, ainsi que les deux écrits précédents, parmi les Oeuvres d' Abailard, et par Duboulai dans son Histoire de l' Université de Paris, présente une rétractation des plus équivoques. On y voit l' embarras d' un coupable orgueilleux qui ne veut convenir de sa faute qu' autant qu' il est nécessaire pour éviter la punition. Il dit d' abord qu' étant tombé dans un pays barbare et plein de voleurs, sa vie est néanmoins en sûreté; mais que son esprit n' est point tranquille, assailli, comme il est, par les discours injurieux d' un grand nombre de personnes dont il ne peut s' empêcher de respecter la vertu. Il prie le prélat de le défendre contre les morsures de ces brebis qui lui font des plaies bien plus sensibles que s' il était déchiré par des loups. Il rend hommage à la sainteté de l' abbé de Clairvaux, il avoue qu' il brille dans l' Eglise comme une lampe lumineuse et ardente. « Mais cette lampe, dit-il, est renfermée dans un vase de terre, et avec tout son mérite l' abbé de Clairvaux est un homme sujet, comme les autres, aux faiblesses de la nature. » Il s' excuse d' avoir écrit contre lui avec trop de vivacité, sur ce qu' étant alors dans le premier feu de l' âge et tout frais sorti de l' école, il ne respirait que la dispute, et ne cherchait que l' occasion de se mesurer avec quelque savant de profession. Il ose cependant défier les gens de lettres de montrer, dans son Apologie d' Abailard, quelque chose qu' il y ait avancé témérairement contre S. Bernard. Legant eruditi Apologeticum quem edidi; et si dommum abbatem juste non argui, licenter me redarguant. Néanmoins, quelques lignes après (tant il est peu d' accord avec lui-même), il veut bien passer l' éponge sur cet ouvrage, pourvu qu' on ne prenne point au sérieux, mais pour une simple plaisanterie, tout ce qu' il a dit au désavantage de l' homme de Dieu. Damnabo tali conditione, ut si quod in personam hominis Dei dixi, joco legatur, non serio. Il va plus loin, et déclare qu' étant devenu plus sage avec l' àge il embrasse de tout son coeur le sentiment de l' abbé de Clairvaux, abandonne le parti d' Abailard, et ne veut plus être le défenseur de ses articles, non toutefois qu' ils soient mauvais en eux-mêmes, mais parce qu' ils sont durs et mal sonnants. Processu temporis meum sapere crevit, et in sententiam abbatis pedibus, ut dicitur, ivi. Nolui esse patronus capitulorum objectorum Abaelardo, quia, etsi sanum saperent, non sane sonabant. Venant ensuite aux invectives qu' il avait lancées contre les Chartreux, il convient que ces bons anachorètes amassaient de grandes richesses spirituelles. Mais voyant, ajoute-t-il, qu' ils les mettaient dans un sac percé, par la liberté qu' ils se donnaient d' ouvrir la bouche à tout propos, j' ai voulu fermer le trou du sac en leur imposant silence, afin de conserver la pure farine de la religion. Il tâche aussi de se justifier à l' égard d' un moine de Marseille qu' il avait attaqué par un écrit qui n' est point venu jusqu' à nous. Son moyen de défense est que ce moine distinguant le Dieu souverain du Créateur de l' univers, comme l' atteste, dit-il, la lettre qu' il m' a écrite, méritait la réprimande qu' il lui a faite. Enfin on lui reprochait d' avoir insulté l' ordre monastique en général par ce trait satirique: Apud religiosos patella psalmus est, et pinguis refectio alleluia. (Duchesne dit que ce trait se recontre dans le prologue du Traité de Bérenger sur l' Incarnation, dédié à un chanoine nommé Benoît. Il eût bien fait de nous indiquer le dépôt où cet ouvrage se conserve, car nous avons faït d' inutiles recherches pour le découvrir.) La réponse de Bérenger consiste à dire qu' il n' a parlé que d' une manière vague sans noter personne en particulier. Il finit par demander pardon à ceux qu' il avait blessés, voulant bien s' avouer coupable, mais plutôt par complaisance que par conviction. Veniam rogo innocens; et, si magis placet, veniam postulo reus. Telle est la prétendue rétractation de Bérenger. L' ignorance où nous sommes de tout ce qui le concerne depuis cette lettre, ne nous permet pas de dire quel en fut l' événement. Au reste parmi les défauts de jugement, de droiture et de charité, qui fourmillent dans les écrits dont nous venons de rendre compte, on ne peut s' empêcher de reconnaître un grand feu d' imagination, des saillies vives, une lecture assez étendue des auteurs sacrés et profanes, surtout des poëtes dont Bérenger fait quelquefois des applications heureuses. C' est dommage qu' il ait perverti de si belles dispositions pour les lettres par l' indigne usage qu' il en a fait.
 
 
-[178] {#pl.178.178}
+[178] {#pl.178.178.2}
 Annal., l. LXVIII, n. 69. Vie d' Abail., t. II, p. 27. Poés. du R. de Nav., t. I, p. 212. Lipen, Bib. theol. Bib. Reg. t. l, n. 226. Lipen, ibid. Sand. Mss. Belg. part. l, p. 33-319

@@ -1,17 +1,17 @@
 ---
-id: pl.220.3945
-sigla: pl.220.ascetic-index
+id: pl.220.3945.la
+work: pl.220.3945
 title: "Ascetic Index"
-work: "Ascetic Index"
 creator: "The Editors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 220"
+authority-type: father
+edition: "PL 220"
 columns: "220"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3945.xml)"
 status: current
-anchors: "sigla.reference — {#pl.220.colN}"
+anchors: "migne-column — {#pl.220.colN}"
 ---
 
 # Ascetic Index
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.220.colN}"
 **Author**: The Editors  
 **Series**: PL 220  
 **Columns**: 220  
-
 [220] {#pl.220.220}
 Index asceticus
 CXXXIX. INDEX ASCETICUS SIVE ALPHABETICA SYNOPSIS AUCTORUM OMNIUM QUI DE CHRISTIANA ET RELIGIOSA PERFECTIONE TRACTARUNT ET QUORUM OPERA VEL ETIAM OPUSCULA IN TOTO PATROLOGIAE LATINAE CURSU REPERIUNTUR.

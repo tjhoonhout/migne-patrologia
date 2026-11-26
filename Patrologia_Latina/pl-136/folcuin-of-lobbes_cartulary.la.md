@@ -1,17 +1,17 @@
 ---
-id: pl.136.4882
-sigla: pl.136.cartulary
+id: pl.136.4882.la
+work: pl.136.4882
 title: "Cartulary"
-work: "Cartulary"
 creator: "Folcuin of Lobbes"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 136"
+authority-type: father
+edition: "PL 136"
 columns: "136–1207D"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4882.xml)"
 status: current
-anchors: "sigla.reference — {#pl.136.colN}"
+anchors: "migne-column — {#pl.136.colN}"
 ---
 
 # Cartulary
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.136.colN}"
 **Author**: Folcuin of Lobbes  
 **Series**: PL 136  
 **Columns**: 136–1207D  
-
 [136] {#pl.136.136}
 Chartularium
 FOLQUINI CHARTULARIUM.(Apud D. Guérard, Cartulaire de Saint-Bertin. )
@@ -1274,7 +1273,7 @@ XCII. De terra Humbertusin, in pago Belvacensi, sancto Bertino data.
 Caetera desunt in codice.
 
 
-[136] {#pl.136.136}
+[136] {#pl.136.136.2}
 S. Bertini Vita edita est a Mabill. saec. Bened. III, part. I, pag. 108 et seqq. et a Bollandist. Sept. t. II, pag. 586, et sqq., 590 et seqq. Qua in re uti a Mabillonio adnotatur, Folquinus a vero calculo passim aberravit. Ad Mabill. Saec. Bened. III, part. I, pag. 109, et Bollandist. Sept. tom. II, pag. 587 A. Rectius an. 648 aut insequenti, quocum Chlodovei annus XI convenit. Edidit Miraeus, Oper. diplom. tom. I, pag. 7. De coenobii constructione aliisque rebus post Adroaldi donationem, a Bertino, Mummolino et Ebertranno gestis, vide Mabill. Annal. XIII, 49, tom. I, pag. 400 et seqq. Hic videtur expungendum Sign., ut possit legi: Sign. Baboni sacebaronis. Edidit Mabill. De re diplom. p. 625. In hoc Chlotharii praecepto deest apud Folquinum formula initialis, quam uncis inclusam supplevimus. Desunt etiam regis ac Balthechildis reginae subscriptiones, tametsi uterque signaculo manus suae id affirmavit, eum ad modum quo in subsequentibus Chlodovei tertii litteris etiam Chrodechildis subscribit cum filio suo Chlodoveo sub hac formula, Signum gloriosi Chlodovei regis: et, Signum praecelsae genitricis nostrae Chrodechildis reginae: quae formula etiam servatur in diplomatibus Chlodovei junioris, omnino consentanea formulae Carolinae. In contextum hujus diplomatis mendum irrepsisse videtur ad haec verba, domno Mummolino abbati vel episcopo: nam alias simpliciter episcopus dicitur, nulla mentione facta abbatialis ejus dignitatis, quam ei nonnulli tribuunt ante pontificatum. Caeterum hoc praeceptum laudat in suo Chlodoveus tertius, qui et Childerici avunculi ac Theoderici genitoris sui eam in rem diplomata laudat. Childerici litteras non habemus: Theoderici praeceptum exhibet Folquinus, prout sequitur. De hac ecclesia, quae postea in monasterium, ac demum in cathedralem Audomaropolis ecclesiam conversa est, vid. Mabill. Annal. XIII, 49, tom. I, pag. 401. A. Chr. 662.-- « Actum anno Verbi incarnati sexcentesimo sexagesimo. » Cod. Audom. Hic habet cod. Aud.: Ad hujusmodi signum finit liber veteris Folquini. In cod. Aud.: prima, ut videtur, manu scriptum est hoc monitum: « Ex libro papireo ubi haec littera habetur inserta, continetur tam ea quam immerito delevi, quam hoc: actum anno, etc.; item et in originali, quam ego hodie IX Decembris anno 1512 palpans legi, est mihi testis Deus. » Walbertus a Joanne Iperio nuncupatus Pontivensis, Tornacensis et Arkensis comes, habuit, eodem Joanne auctore, patrem Haugericum, Theoderici regis Burgundionum majorem domus, et matrem Leodegundam. Magna haereditatis suae parte monasterio Sithiensi tradita, saeculum ejuravit, subque S. Bertino abbate monachus est effectus. De quo et Walberto sane altero, qui Luxoviensis abbas fuit conf. Mabill. Saec Benedict. III; part. I, pag. 113, et part. II, pag. 453; Joan. Iper. Chronic. cap. 1, part. X; Bolland. Mai tom. I, pag. 274. Initium regni Theoderici, teste Mabill. sumitur ab ineunte mense Sept. an. 673; ex quo anno X ejusdem regni, eum an. Chr. 682 congruentem esse satis perspicuum est. Vulgatum a Mabil. De re diplom. pag. 625. Theoderici solemnis subscribendi modus is erat, + In Christi nomine Theudericus rex subscripsi, ut ex relatis ejus formulis constat. Unde asserere licet, hic non bene redditam fuisse Theoderici ipsius subscriptionem a Folquino, qui in superiori, uti et in isto, Chlotharii diplomate formulam initialem; ad haec etiam regis ac Baltechildis reginae atque cancellarii subscriptiones praetermisit. Indict. VI non cum an. Chr. 677, sed cum an. 678, convenit; neuter vero horum annorum cum XII Theodorici III, qui annus incidit in an. Chr. 685. Edidit Mabill. De re diplom. pag. 607. Amalfridi litteras ita claudit Folquinus, itemque Iperius in Chronico Bertinensi, qui Iperius prima instrumenti verba, quae praefationis loco sunt, refert in hunc modum: Quantum intellectus sensus humani, etc. Illa vero resecuisse videtur Folquinus, quod nihil ad historicam diplomatis notitiam conferrent: at subscriptiones omittere non debuit, quae sic habent: Amalfridus hoc testamentum a me factum relegi et subs. Ego Auriana abbatissa consentiens subs. Signum Adalfridi, Vulfoaldus, Nivario, Angabertus, Hildramnus, Erchamfridus, Signius, Vuaraulfus Diaconus, Ulitmarus, Crasmarus, Dudonus, Bruno, Ermenfridus, Constantinus, Gislefridus, Centenasius, Gerfridus, Balstrantus, Bladardus rogatus hoc testamentum scripsi et subscripsi. Annus XIV regni Theoderici III mense Aprili, cum a. Chr. 687 convenit. Hanc confirmationem edidit, sed mancam Mabillonius, De re diplom. pag. 607. Supple monasterii De Blangiaco monasterio vid. Gall. Christ. tom. X, col. 1188 et seqq. Corrig. 685. Obiit Theodericus III a. Chr. 691, cum ex supradictis regni sui a. XVIII ageret. Vulg. a Mabill. De re diplom. p. 607. Hic omissus dati privilegii locus a Folquino. Regnare coepit Clodoveus III a. 691 post mortem Theoderici III, patris sui; obiitque a. 695, mense Martio, i. e. regni sui a. IV vel ineunte V. Cf. Joann. Iper. Chronic. col. 473. Vide Joan. Iper. Chronic., col. 474. Ann. VI regni Childeberti in annos Chr. 700 et 701 incidit. Vulgavit Bréq. Diplom., p. 267. Cf. Joan. Iper. cap. 2, col. 477 Cf. cap. 3, ibid. Edidit Bréq. Diplom., pag. 380. Annus XV Childeberti regis convenit cum anno Christi 709. Cf. Mabill. saec. Benedict. III, part. I, pag. 117; Annal. XIX, 45, tom. II, pag. 23; Marten. Thesaur. Anecdot., tom. III, col. 475, in not. A. Chr. 711. Emend. IV. Edit. a Mabill. De re diplom. pag. 608. Hic Folquinus regis atque cancellarii subscriptionem praetermisit, itemque dati privilegii locum: efficto insuper sigillo, quod ab authenticis primae stirpis regum longe diversissimum, saeculi X aetatem atque genium sapit. Vulgat. a Miraeo, Oper. diplom t. I, p. 128; a Mabill. De re diplom. p. 608, 609. Ordo verborum, auctore Cointio, ex superioribus, sic restituendus est: Ipsi avunculi Clotarius et Childericus, vel avi nostri Theodericus et Childebertus. Apud Mabill. De re diplom. p. 609. Erchembodus seu Erchembodo abbas Sithiensis in locum Raveingeri, Taruennensis episcopi, suffectus est a. III regni Theoderici IV, i. e. a. Chr. 723. Vid. Joan. Iper. Chron. cap. 4, part. II; Gall. Christ. tom. III, col. 487. Post mortem Theoderici vita functi a. 737, Francia sine rege fuit usque ad 742, quo rex creatus est Childericus III, Chilperici II filius. Quo anno decesserit Archembodus, utrum 734, an 737, 740 vel 742, incertum est. Edidit Mabillonius, De re diplomat. pag. 610.
 
 

@@ -1,17 +1,17 @@
 ---
-id: pl.184.2206
-sigla: pl.184.formula-for-an-honest-life
+id: pl.184.2206.la
+work: pl.184.2206
 title: "Formula for an Honest Life"
-work: "Formula for an Honest Life"
 creator: "Uncertain author (Bernard of Clairvaux?)"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 184"
+authority-type: father
+edition: "PL 184"
 columns: "184"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2206.xml)"
 status: current
-anchors: "sigla.reference — {#pl.184.colN}"
+anchors: "migne-column — {#pl.184.colN}"
 ---
 
 # Formula for an Honest Life
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.184.colN}"
 **Author**: Uncertain author (Bernard of Clairvaux?)  
 **Series**: PL 184  
 **Columns**: 184  
-
 [184] {#pl.184.184}
 Formula honestae vitae
 FORMULA HONESTAE VITAE.
@@ -70,5 +69,5 @@ BREVIA ET UTILISSIMA MONITA.
 In omnibus cogitationibus, locutionibus sive actibus tuis, dic tibi: Itane ageres, si hanc scires pro certo novissimam vitae tuae horam? Cave tibi, serve Dei, ne quos imitari non vis 2 damnare videaris. Incertum est quo loco te mors exspectat: ideo tu eam omni loco exspecta. Cognosce teipsum: et tempus quod tibi ad agendam poenitentiam, ad promerendam gloriam miseratio Conditoris indulsit, observa. Sis hilaris dator, petitor rarus, acceptor verecundus. Sermo tibi in tempore sit aut serius [ al. serus] aut nullus: aspectus tuus, aut officiosus, aut demissus et cohibitus intra se: oculus tuus sit in capite tuo (Eccle. II, 14) . Risus tuus aut indicans lenitatem animi, aut provocans, rarus tamen. Et ipse sit quidem eductus interdum, effusus nunquam. Sis autem tam modestus, ut non levitatis habearis suspectus. Cunctis esto benignus, nemini blandus, paucis familiaris, omnibus aequus, quod nobis Deus concedat. Amen.
 
 
-[184] {#pl.184.184}
+[184] {#pl.184.184.2}
 Leg. in tergum. [EDIT.] Leg. non renuis. [EDIT.]

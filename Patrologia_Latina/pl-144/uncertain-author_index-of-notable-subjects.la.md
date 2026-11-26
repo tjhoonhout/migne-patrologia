@@ -1,17 +1,17 @@
 ---
-id: pl.144.1375
-sigla: pl.144.index-of-notable-subjects
+id: pl.144.1375.la
+work: pl.144.1375
 title: "Index of notable subjects"
-work: "Index of notable subjects"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 144"
+authority-type: father
+edition: "PL 144"
 columns: "144"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1375.xml)"
 status: current
-anchors: "sigla.reference — {#pl.144.colN}"
+anchors: "migne-column — {#pl.144.colN}"
 ---
 
 # Index of notable subjects
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.144.colN}"
 **Author**: Uncertain author  
 **Series**: PL 144  
 **Columns**: 144  
-
 [144] {#pl.144.144}
 Index rerum notabilium
 INDEX RERUM NOTABILIUM QUAE IN DUOBUS PRIMIS B. PETRI DAMIANI OPERUM TOMIS SEU PARTIBUS CONTINENTUR. Numeri Arabici Lectorem ad ciffras crassiores textui intermistas revocant; numeri Romani tomum seu partem demonstrant.
@@ -94,5 +93,5 @@ X
 Z Viri sancti anima est paradisus, et quomodo, 62, t. I. Viri reprobi anima est infernus, et quomodo, 63, t. I. Vir sanctus est Dei thronus, 61, t. I. Virtus sanctorum in passionibus redolet, sicut aromata in igne, 78, t. II. In adversis ostenditur, ibid. Virtutes post tergum, vitia ob oculos habenda, 74, t. I. Virtutes aliquando possessiones significant, 463 not., t. II. Visio Isaiae prophetae, 274, t. II. Expositio ejus, ibid. Vita irregularis religiosorum saecularibus perniciosa, 227, t. I. Poenis digna, Deo et angelis odibilis, ibid. Angelos custodes offendit. ibid. Vitae Christianae tirocinium, 396, t. II. Vitae instabilitas ante oculos habenda, 126, t. I. Vitalis (S.) martyr, 77, t. II. Ursicinum hortatur ad fidem retinendam, ibid. S. Vitalis mart. sermo, 77 et 84, t. II. Vitia quomodo mortificanda, 31, t. II. Vitia clericorum per episcopum severe punienda, 130, t. I. Vitia quando superentur, 130, t. I. Vitia mundi exsecranda, 29, t. I. Vitiorum remedia, 397, t. II. Vitta coccinea quid signet, 101, t. II. Vituli species cur Lucae evangelistae attributa, 284, t. II. Vitulum aureum comburi quid sit, 12, t. II. Vitulus in cinerem redactus quid signet, 31, t. II. Voluntatem propriam frangens, Dei mater, et frater, et soror est, 229, t. II. Voluntatis abnegatio, haereditatis est recuperatio, 246, t. II. Voluntas in tribus natat, et quibus, 314, t. II. Voluntas cur arbor, 194, t. I. Voluntas superba nunquam vere humilis, ibid. Voluntas propria homini nociva, 43, t. II. Vota facta Deo reddenda, 380, t. II. Votifragus punitur, 423 et seq., t. II. Wiquerius, homo barbarus, Ravennati archiepiscopatu exutus, 241, t. I. X littera, figura crucis, 200, t. II. Zeb interpretatio, 169, t. I.
 
 
-[144] {#pl.144.144}
+[144] {#pl.144.144.2}
 In this index, Arabic numbers refer to column numbers printed in the text in bold type.

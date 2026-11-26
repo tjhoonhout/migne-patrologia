@@ -1,17 +1,17 @@
 ---
-id: pl.143.1448
-sigla: pl.143.miracles-performed-at-benevento
+id: pl.143.1448.la
+work: pl.143.1448
 title: "Miracles performed at Benevento"
-work: "Miracles performed at Benevento"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 143"
+authority-type: father
+edition: "PL 143"
 columns: "143"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1448.xml)"
 status: current
-anchors: "sigla.reference — {#pl.143.colN}"
+anchors: "migne-column — {#pl.143.colN}"
 ---
 
 # Miracles performed at Benevento
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.143.colN}"
 **Author**: Uncertain author  
 **Series**: PL 143  
 **Columns**: 143  
-
 [143] {#pl.143.143}
 Miracula patrata Beneventi
 MIRACULA BENEVENTI PATRATA partim ex Ms. Beneventano a Ferdinando Ughello in episcopis Beneventanis edita, partim ex Ms. Strozziano accepta.
@@ -31,55 +30,55 @@ PRAEMONITIO UGHELLI.
 ### HISTORIA MIRACULORUM.
 
 
-[0542A] {#pl.143.0542a}
+[542A] {#pl.143.542a}
 HISTORIA MIRACULORUM.
 
 
-[0541] {#pl.143.0541}
+[541] {#pl.143.541}
 28. Longe divulgata fama miraculorum beatissimi Leonis, Beneventi coepta est aedificari ad ejus honorem ecclesia: ut, quem Beneventani cives vivum a Normannis carcere detentum aspexerant, jam mortuum et spatiis coelestibus perfruentem venerarentur. Interea accidit 3 ut Nicolaus quidam de Castello Molliniana et Berardus de loco Carrara, quorum alter perdito brachio dextero, retractis poplitibus et nervis; alter vero frigus et febrim usque ad dysenteriam passus; cum uterque se deferre fecissent ad praedictam ecclesiam, quae construebatur Beneventi, illico omnium judicio desperatam recuperarunt sanitatem.
 
 
-[0541B] {#pl.143.0541b}
+[541B] {#pl.143.541b}
 29. Rusticus quidam ex oppido Ordonum 4 , cum annualiter votive festum B. Leonis excoleret, contigit ut prae nimia oppressione laborum quos in agro gerebat, die Dominica, quando festa annuntiantur populo, minime ecclesiam adierat. Erat autem dies festus S. Leonis in quinta feria sequenti 5 , quod praedicto rustico erat incognitum. Ille itaque valde mane surgens, sumpsit secum unum puerulum, quem filium unicum habebat, et securem rastrumque fossorium. Mox ut applicuit suo agro, dimisit praedictum puerulum suum ad sarcinam: ille vero fodere anxie coepit. Ex alia parte lupus ore aperto tulit filium ejus puerulum, et fugam arripuit. Quod a longe cernens pater, currere post lupum coepit, haec clamitans: O Sancte Leo, Patrone mi, adjuva me nunc in praesenti, et redde mihi unicum filium meum. Quae vix locutus fuerat, cum ecce lupus dimisit puerum ita illaesum, ut in vestimentis nec vestigium quidem appareret dentium lupi, in ea parte qua eum lupus arripuerat. Reversus itaque rusticus ad oppidum, haec omnia narravit: sentiensque eam ipsam diem esse anniversariam in memoriam B. Leonis, novo se adstrinxit voto ad eam quotannis solemniter custodiendam. Sicque nedum Beneventi, sed per totam Apuliae oram, celeberrimum evasit Leonis nomen: Deo sic disponente ut is in eisdem locis in quibus paucis ante annis, profligato ejus et Ecclesiae exercitu, ipse captivus detentus fuerat, postmodum, ingruente miraculorum ejus fama, iidem qui adversus eum steterant in praelio, supplices et venerabundi ejus memoriam excolerent, et magis ac magis erga sanctam Ecclesiam fideles se praestarent, ad laudem et gloriam omnipotentis Dei, cujus nomen per cuncta saecula sic benedictum. Amen. 6 .
 
 
-[0542C] {#pl.143.0542c}
+[542C] {#pl.143.542c}
 30. Haec sunt miracula quae Deus fieri voluit per beatissimum Leonem famulum ejus in Benevento. Joannes quidam nomine, ex castello vocabulo Serra 7 , contractus dolore capitis ex quadam occasione, videlicet dum in area discuteret fruges hordei, volatu unius grani ejusdem frugis in oculum caligine obsitus lumen videre non poterat; quem Dei virtus et S. Leonis Papae primum in Benevento curavit, restituto sibi lumine. 8 Item quidam puerulus, habens brachium ad humerum stupefactis nervis spatio septem annorum, veniendo ad praefatam ecclesiam, quae construebatur Beneventi in honorem B. Leonis Papae, Dei misericordia et precibus ipsius, pristinam sanitatem recepit. Alius vero Joannes de cujusdam civitatis regione, vocabulo Vico 9 , dum esset passus paralysin, perdidit officium linguae et brachiorum et aliorum membrorum, tribus annis, in tantum ut nec quoquam posset, nisi reptans cum scabellis per terram, ambulare: sed in ecclesia eadem pristinam sanitatem recepit. Rursum alius Joannes, de castro nomine Celone 10 , dum contra Dei legem percussit matrem suam, divina ultione amissis quatuor digitis pedum et duobus manuum ex morsu cancri, nervis etiam tibiarum contractis (sic ut non bene erectus, sed flexis poplitibus ambularet Beneventum), in via sanatus est.
 
 
-[0543B] {#pl.143.0543b}
+[543B] {#pl.143.543b}
 31. Item mulier quaedam, vocabulo Uzancia ex Benevento, cujusdam Balzani clerici, forte casu e lecto cecidit: ruinae autem lapsu in tantum tibia ejus stupefacta est, ut nullo modo ambulans, in lecto tribus annis aegritudine cubaret: quae tandem cum invocaret auxilium B. Leonis, statim [sanitati] restituta est, atque confestim ad praefatum locum, ubi ecclesia construebatur in honore ejus, perrexit, Deoque et B. Leoni gratias reddidit. Puella quoque nobilis feminae uno anno in lecto infirma cubans, ut nequaquam ingredi, vel egredi, nisi brachiis suorum supportata valeret: quae, dum repertus est sanguis 11 ejus et deportatus cum hymnis et laudibus in ecclesia episcopii; illuc ducta et prostrata ante altare sanctae Dei Genitricis, confestim erecta est et ambulavit. Puer quidam, Dominicus nomine, ex castello Vicari 12 , arreptus a daemonio, venit Beneventum ductus a matre; quem sic ablatum ab officio linguae ut nequaquam loqui vellet nisi nimis fustigaretur, et hoc duo vel tria verba non plus, meritum B. Leonis ita sanus reddidit, ut recte et expedite loqueretur.
 
 
-[0543D] {#pl.143.0543d}
+[543D] {#pl.143.543d}
 32. Ex territorio civitatis vocabulo S. Agathae 13 , quae confinis est Beneventi, narratur quod adolescens, nomine Nicolaus, dum incoleret transacto mense Maii vineas cum patre et fratre, subito cecidit in terram amisso linguae officio aliorumque membrorum omnium: quod accidens pater et frater valde condolentes coeperunt flere: dehinc invento asino imposuerunt illum ibi et deduxerunt eum domum. Die vero alia usi meliori consilio, iterum in lecto illum ponentes, Beneventum duxerunt ad praenominatam ecclesiam, ubi meritis B. Leonis redditus est perfectae sanitati, in tantum ut qui mutus venerat et alienis delatus humeris, Dei loquens magnalia sanus et laetus veloci gressu suis pedibus ad propria remearet, castellum videlicet unde venerat, Torrelicosi 14 vocabulo. Femina quaedam ex regione Murronis 15 civitatis pluribus a daemonibus vexata, audiens rumorem miraculorum B. Leonis, assumpsit spem (quae non frustrata est) quod si ad jam praefatam basilicam veniret, a daemone illo curaretur: quod et fecit; quae dum staret [ante altare], daemonium quod decipere illam erat solitum, instar corvi ab humeris ejus avolavit, et nusquam amplius eam vexavit: [sic] Dei favente gratia et intercessione B. Leonis, curata est a daemone.
 
 
-[0544B] {#pl.143.0544b}
+[544B] {#pl.143.544b}
 33. Quidam oriundus ex civitate Confinia 16 nomine, audita fama signorum ejus, venit cum aliis ejusdem loci Beneventum; et per intercessionem B. Leonis Papae sanitatem quam amiserat consecutus est. Quidam [contractus brachio], cum per dies sex in praefata ecclesia degeret, somno opprimitur: sed a turba hominum coactus est fugere et vigilare. Qui bene vigilans surrexit, opemque divinam sibi attributam sensit: coepit enim extendere brachium. quod contractis nervis ad collum ligatum habuerat, et hac illacque volvere, et quae solitus erat, expedite cum eo agere. Quod cum viderent qui aderant, omnipotenti Deo et S. Leoni benedixerunt. Rursus unus adolescens et duae puellae in festivitate B. Augustini sanitatem ibi consecutae sunt: quorum una puella ex civitate Monopoli erat, altera vero ex Frequentina 17 civitate: adolescens vero ex finibus Apuliae, iste autem et puella quae Frequentina oriunda fuerat, per quinque annos oculorum lumina amiserunt: sed largiente Dei misericordia et intercessione B. Leonis, ambo eodem die coeperunt videre sic ut nunquam melius: illa autem quae ex Monopoli erat, unum latus totum habens perditum, similiter consecuta est sanitatem per merita B. Leonis Papae. Ad quod spectaculum tota civitas Beneventus confluxit, horumque trium miraculorum testis exstitit, dum in laudem Dei hymnos et gratiarum actiones altis vocibus personuit.
 
 
-[0545A] {#pl.143.0545a}
+[545A] {#pl.143.545a}
 34. Quaedam mulier, de finibus Beneventi, habens unicam filiam, quae ab infantia manuum et pedum officio carens nullo modo, contractis omnibus nervis, vel ambulare poterat vel opus manibus operari: haec cum audisset famam miraculorum quae in praefata ecclesia Christus per suum servum Leonem sanctissimum dignatus est operari, a sua matre super asellum posita, deportata est ibi. Cumque per sex dies perseveraret ibidem jacens, et, plurimis sanitati restitutis, ipsa nihil boni consequeretur, dixit matri suae: Mater, quoniam nostra peccata merita Sancti superant, celeriter eamus hinc: indignae enim sumus consequi sanitatem ab illo. Quam mox ejus genitrix asello imposuit, et ad propriam domum ire coeperunt. Vere pius Dominus petentes se nunquam repellit et suos Sanctos omnibus glorificat modis. Nam cum prolongasset ab ecclesia quasi stadiis quinque, matre paululum remorante, cum asellum in quo sedebat ipsa vellet pausare, vehiculum, quod brachium sustentabat cum manu ejus, in terram cecidit: statimque oblita suae infirmitatis, quasi sanus vir, post baculum in terram se dedit, ut eum aufferret rursum et resideret asellum. Sed dum pedes ejus terram tetigissent, virtutem Christi sensit super se in tantum evenisse, ut veniens ejus genitrix reperiret eam totam sanissimam, juxta asellum expeditis pedibus ac toto corpore stantem, et voce clara coelestem medicum collaudantem. Quae mox ad ecclesiam S. Leonis Papae, ex qua egressae fuerant, revertentes palam sibi obviantibus Domini annuntiaverunt virtutem, ibique Christi et S. Leoni gratias et laudes egerunt; admirante populo et collaudante ipsius Christi gratiam et gloriam et virtutem: qui ut voluerit, suos ubique ita glorificat Sanctos, ut et hominum semper laudes consequi mereantur, et cum illo sine fine in coelo inter Angelos glorientur. Amen.
 
 ### MIRACULO DUO. A Desiderio abbate Casinensi, dein Victore papa III, descripta.
 
 
-[0546B] {#pl.143.0546b}
+[546B] {#pl.143.546b}
 MIRACULO DUO. A Desiderio abbate Casinensi, dein Victore papa III, descripta.
 
 
-[0545] {#pl.143.0545}
+[545] {#pl.143.545}
 35. Post obitum beatissimi Pontificis Leonis multa et magna ad ejus tumulum, aliisque in locis, per eum Domino tribuente claruere miracula. E quibus omissis caeteris, duo tantum aedificationis gratia subnectam, sicut a veridicis viris nobis relata sunt. Victor Papa 18 , qui in regimine Sacerdotali ei successerat, audita fama miraculorum ejus, quod per eum Dominus talia operaretur, fidem non accommodabat. Sed quia, ut ait Apostolus, « Linguae in signum sunt non fidelibus, sed infidelibus (I Cor. XIII) , » omnipotens Dominus experimento eum docere voluit quae audita a pluribus minime credere volebat.
 
 
-[0545C] {#pl.143.0545c}
+[545C] {#pl.143.545c}
 36. Curiensis quidam Episcopus, cujus nomen e memoria excidit 19 , cum supra memorato Pontifice Victore a Germania veniens, ejus in obsequio Romae morabatur. Hic puerum ab utero matris mutum habebat, quem pro mercede animae suae pascens ac vestiens, quocumque ibat, secum ducere consueverat, in cujus vacuo ore nec indicium quidem linguae inesse videbatur. Qui etiam episcopus, ex mirabilibus ad B. Leonis tumulum, similiter ut Papa, incredulum animum gerebat. Cum igitur quadam die ad sedem sui episcopatus, jam accepta licentia, reverti decrevisset, ecclesiam B. Petri apostoli orationis gratia ingressus, postquam B. Petro se intentius commendavit suis cum clientibus, equis ascensis, puero in eadem ecclesia oblito, festinus viam quae eum ad suam ducebat patriam, egressus Urbe gradiebatur. Cum itaque longiuscule adhuc esset ab Urbe profectus, repente ei in memoriam rediit quod mutum puerum in ecclesia B. Petri reliquisset. Qui mox substitit, ac famulos suos, a quibus puer reduci deberet, quosdam remisit. Igitur cum illi apostolorum Principis basilicam essent egressi, conspiciunt puerum ante tumulum B. Leonis stantem, atque cum his qui circumstabant loquentem. Illis itaque mirantibus, et qualiter hoc sibi evenisset quaerentibus, puer inquit: Postquam dominus meus, hac in ecclesia me relinquens, discessit, huc ad sepulcrum B. Leonis me contuli; si forte omnipotens Dominus officium, quo carebam, vocis meritis ejus mihi restituere dignaretur. Nec sum meo, quod corde poscebam, voto fraudatus: sed mox ut ante ejus venerandam memoriam lacrymans aliquantulum prostratus jacui, illico recepta voce loquens, ut ipsi videtis, surrexi. Ab illa utique die, quod mirabilius est, coepit in ore ejus lingua, quae defuerat, paulatim crescere, ita ut intra paucos dies pleno ore linguam perfecte reciperet; et verba sine impedimento sonaret. 20 Denique qui missi fuerant, curaverunt puerum ad Episcopum ducere, et quem tacentem reliquerat, B. Leonis suffragantibus meritis ei loquentem adducunt. Regressus igitur episcopus Romanum Pontificem adiit: et quod omnipotens Dominus per B. Leonem operari dignatus fuisset, ostendit. Ex tunc coeperunt ipsi ejus veneranda merita cunctis praedicare, qui aliis antea referentibus non patiebantur audire.
 
 
-[0547A] {#pl.143.0547a}
+[547A] {#pl.143.547a}
 37. Illustris vir Maximus, Romanae urbis civis, nuper retulit mihi de eodem venerabili Praesule quae narro. Bernardus quidam pessimae mentis miles exstitit, qui Apostolicae Sedi contrarium se in omnibus, quibus potuit, modis exhibebat. Sed in bello, quod a vicinis circa Urbem manentibus, conjurantibus cum 21 Cadalao Parmensi episcopo, qui tunc Apostolicam Sedem invadere tentabat, cum militibus qui Romanam Ecclesiam defendebant, commissum est, justo Dei judicio confossus interiit. Hic igitur, audita fama miraculorum quae omnipotens Deus meritis B. Leonis fidelibus populis exhibebat, non solum non credebat, verum etiam ore sacrilego deridebat et blasphemabat. Cum denique quadam die in conventu appareret populi, et sermo inter eos de signis et virtutibus B. Leonis exortus esset, coepit ridere dicens: Si Sanctus est, ut dicis, contrahat mihi digitum meum. Cumque compesceretur ab iis qui astabant, ne de sancto viro talia loqueretur, dimisso conventu, discessit. Cum ecce forte canis, qui eum sequebatur, suem in platea inventum invasit. Ille vero, ne porcus discerperetur, festine cucurrit, et injecta manu canem tenere voluit: sed mox porcus hianti ore digitum ejus momordit, sicque ab illa die omni tempore quo vixit digitum contractum habens, nullatenus eum extendere potuit. Unde factum est ut qui Dei famulum irridere praesumpserat, ipse contracto digito omnibus derisuri haberetur. Haec de tanto Patre B. Leone dicta sufficiant, quia ad aliorum narranda gesta properamus.
 
 
-[143] {#pl.143.143}
+[143] {#pl.143.143.2}
 Valdericus initio Julii anno 1053 in episcopum a S. Leone Papa consecratur apud Ughellum: qui addit illustrem bullam tunc ei concessam pro confirmatione Ecclesiarum subjectarum. Sunt qui scribant cum Baronio ab Henrico II Imperatore Pontifici Leoni IX Romano oblatum Beneventum, ut annua pensio ab Ecclesia Bambergensi Romanae Ecclesiae pendi solita ea ratione compensaretur. Ita Ughellus in Praefatione de Beneventana metropoli, qua de re et nos egimus hic in Prolegom. n. 23. Refertur etiam hoc duplex miraculum in Ms. Strozziano, et prius castellum dicitur Marca, secundum Carre: videntur juxta Beneventum requirenda haec loca: alias Carrara et Modigliana ad Hetruriae ducem pertinent. Forsitan Ortana, quae duplex est: altera ad mare dicta in Aprutio citeriore; altera in ulteriore, dicta Marsorum. Anno forsan 1061 littera Dominicali G, et sic ultimum hoc miraculum post alia, mox ex Ms. Strozziano subjicienda, patratum foret. Hactenus ex Ms. Beneventano: nunc ex Strozziano praedicto. Duplex etiam Serra est in Capitanata, altera cognomento Capriola, altera della Castagna; haec 40, illa 30 circiter P. M. Benevento distans. Hic interserebantur miracula supra relata de Nicolao et Berardo seu Bernardo sanatis. Forsitan Vito; nam in tabulis Chorographicis inter Trojam et Beneventum notant oppidum S. Viti. Eaedem tamen etiam Vicum notant, sed in quadruplo majori distantia ad extimos fines Capitanatae versus mare. An Celano ad locum Fucinum, qui nunc ab eo nomen habet in Aprutio ulteriori? Nihil alibi de hujus sanguinis inventione legimus: ex venae sectione reservatus Beneventi ab aliquo fuerit, et in oblivione aliquandiu manserit. Alias etiam Biccaro juxta Trojam, circiter 18 P. M. a Benevento. Praeter duo hujus nominis oppida in Ulteriori ac Citeriori Calabria, tertium est in Capitanata, haud longe a Lesina vicinum mari, et multo minus quam duo illa Benevento distant, vix tamen minori intervallo quam 40 M. P. Tabulae chorographicae simpliciter Torre nominant, estque jam dicto oppido proximum in ipso littore maris. Vulgo Morrone, trans Apenninum, in Comitatu Molisino. Nicolaus Samson in Tabula Alphabetica locorum Italiae Confidiani castrum nominat, in regno Neapolitano. De Frequentina supra egimus ad num. 11. lit. c. Monopolis urbs quoque Episcopalis est inter Barium et Brundusium ad mare Adriaticum. Hic est Victor II, creatus cum Sedes fere integro anno vacasset, die 13 Aprilis 1055; mortuus 28 Julii anno 1057. At Sede vacante patrata erant miracula supra relata, quando aberat Victor, Eystadii in Germania Episcopus Gebebardus nomine. Diethmarus scilicet apud Rhaetos in Alpibus Germanicis anno 1040 creatus Episcopus, mortuus 1070, cum, teste Bruschio, laudabiliter et utilissime triginta annos praefuisset. Consule etiam Guillimannum lib. IV de rebus Helveticorum, cap. 2, et alios. Idem miraculum narratur a S. Brunone, acceptum ab Episcopo Portuensi. Cadalous contra Alexandrum II fuit anno 1061 electus Antipapa, uti diximus 2 Februarii 3 ad Vitam Beati Petri Damiani § 5.

@@ -1,17 +1,17 @@
 ---
-id: pl.115.7421
-sigla: pl.115.excerpt
+id: pl.115.7421.la
+work: pl.115.7421
 title: "Excerpt"
-work: "Excerpt"
 creator: "Georg Heinrich Pertz"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 115"
+authority-type: father
+edition: "PL 115"
 columns: "115"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7421.xml)"
 status: current
-anchors: "sigla.reference — {#pl.115.colN}"
+anchors: "migne-column — {#pl.115.colN}"
 ---
 
 # Excerpt
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.115.colN}"
 **Author**: Georg Heinrich Pertz  
 **Series**: PL 115  
 **Columns**: 115  
-
 [115] {#pl.115.115}
 Excerptum
 EXCERPTUM EX PERTZII AD ANNALES BERTINIANOS PRAEFATIONE.
@@ -32,5 +31,5 @@ Caeterum Annales non in monasterio sancti Bertini compositos esse, mentio de eo 
 Annum Prudentius atque Hincmarus a nativitate Domini inchoant.
 
 
-[115] {#pl.115.115}
+[115] {#pl.115.115.2}
 In Hincmari Opp. tomo II, p. 292. Dissertations sur l' histoire ecclésiastique et civile de Paris, Paris, 1739, pag. 432-499. Annis 838, 839, 840, 842. Annis 836, 837 bis, 838 bis, 839, 845, 847, 849, 850. Annis, 865, 866, 867, 872, 873, 875, 880. Prudentius semel anno 839 de honoribus beneficiariis loquitur. Annis 865, 866, 869 bis, 872, 882. Annis 839 et 847 de Puotone; 844, 847, 848, 849, 852, 858, 859. Annis 838, 840, 860. Anno 855. Annis 839, 859. Annis 846, 858. Annis 842, 849. Annis 839, 846. Cf. 858. Anno 858. Annis 856, 860. Annis 843. Annis 846, 858. Annis 837, 846, 853, 859. Annis 839, 843, 845, 848, 850, 853, 858. Anno 846 Annis 865, 872. Annis 841, 846, 858, 859. Cf. quae annis 862, 866, 871, 877 de Transsequanis, 870 de Caroli vastationibus in Belgica, et 880 de Ludovici regis itinere ab Aquis in istas partes, usque ad Duziacum, Attiniacum, Ercuriacum et Ribodimontem affert, quorum tria priora in dioecesi Remensi sita, vigintiquinque, undecim et quinque tantum leucis Remis distant.

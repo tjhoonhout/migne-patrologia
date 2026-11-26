@@ -1,17 +1,17 @@
 ---
-id: pl.180.7199
-sigla: pl.180.sermons
+id: pl.180.7199.la
+work: pl.180.7199
 title: "Sermons"
-work: "Sermons"
 creator: "Ogerius Lucedii"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 180"
+authority-type: father
+edition: "PL 180"
 columns: "180"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7199.xml)"
 status: current
-anchors: "sigla.reference — {#pl.180.colN}"
+anchors: "migne-column — {#pl.180.colN}"
 ---
 
 # Sermons
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.180.colN}"
 **Author**: Ogerius Lucedii  
 **Series**: PL 180  
 **Columns**: 180  
-
 [180] {#pl.180.180}
 Sermones
 OGERII SERMONES.

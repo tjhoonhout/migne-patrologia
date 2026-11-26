@@ -1,17 +1,17 @@
 ---
-id: pl.196.7969
-sigla: pl.196.on-the-extermination-of-evil-and-the-promotion-of-good
+id: pl.196.7969.la
+work: pl.196.7969
 title: "On the Extermination of Evil and the Promotion of Good"
-work: "On the Extermination of Evil and the Promotion of Good"
 creator: "Richard of Saint Victor"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 196"
+authority-type: father
+edition: "PL 196"
 columns: "196–1116B"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7969.xml)"
 status: current
-anchors: "sigla.reference — {#pl.196.colN}"
+anchors: "migne-column — {#pl.196.colN}"
 ---
 
 # On the Extermination of Evil and the Promotion of Good
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.196.colN}"
 **Author**: Richard of Saint Victor  
 **Series**: PL 196  
 **Columns**: 196–1116B  
-
 [196] {#pl.196.196}
 De exterminatione mali et promotione boni
 DE EXTERMINATIONE MALI ET PROMOTIONE BONI.
@@ -309,7 +308,7 @@ Libet et illud considerare quid sit quod Dominus jubet de Jordanis medio, de loc
 CAPUT II. De confirmatione mentis in bono et obduratione mentis in malo.
 
 
-[1104A] {#pl.196.1104a}
+[1104A] {#pl.196.1104a.2}
 Assignavimus differentiam locorum, videamus et duo genera lapidum. Puto esse unum genus lapidum bonorum, puto esse et aliud malorum lapidum. Ad lapides bonos pertinet quaelibet mentis confirmatio in bono; ad lapides autem malos, quaelibet mentis obduratio in malo. Quid tibi videtur? Soliditas, stabilitas, firmitas, gravitas et multa in hunc modum, nonne tibi videntur quamdam in se lapidum similitudinem trahere, et pro similitudinis jure sibi tale nomen juste vindicare? Quid dicimus de cordis duritia, tenacia vel obstinatia? quid de asperitate, austeritate et crudelitate? Nonne sibi lapidis nomen defendunt quae in se lapidum similitudinem trahunt? Sed priores illi pertinent ad lapides bonos, sicut et isti posteriores ad lapides malos. Sed puto non esse ejusdem facilitatis bonos vel malos lapides invenire, eo quod difficilius sit bonos lapides quam malorum copiam reperire. Omne enim pretiosum rarum. Boni ergo colliguntur de medio Jordanis, mali autem de quibuscunque locis. De illis Scriptura, ubi eos quaerere vel invenire oporteat, manifeste designat; de his autem adinventionis locum determinare quasi superfluum judicat.
 
 ### CAPUT III. De malo praesumptionis seu desperationis.

@@ -1,17 +1,17 @@
 ---
-id: pl.126.185
-sigla: pl.126.acts-of-the-translation-of-st-savinus-the-martyr
+id: pl.126.185.la
+work: pl.126.185
 title: "Acts of the Translation of St. Savinus the Martyr"
-work: "Acts of the Translation of St. Savinus the Martyr"
 creator: "Aimoin of Saint-Germain"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 126"
+authority-type: father
+edition: "PL 126"
 columns: "126–1054D"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/185.xml)"
 status: current
-anchors: "sigla.reference — {#pl.126.colN}"
+anchors: "migne-column — {#pl.126.colN}"
 ---
 
 # Acts of the Translation of St. Savinus the Martyr
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.126.colN}"
 **Author**: Aimoin of Saint-Germain  
 **Series**: PL 126  
 **Columns**: 126–1054D  
-
 [126] {#pl.126.126}
 Acta translationis S. Savini martyris
 ACTA TRANSLATIONIS S. SAVINI MARTYRIS, AUCTORE AIMOINO. (Apud Marten., vet. Script. et Mon. ampl. Collect. tom. VI, p. 806, ex ms. illustrissimi domini Chauyelin, regiorum sigillorum custodis.)
@@ -52,11 +51,11 @@ AIMOINI PRAEFATIO
 ### INCIPIT TRANSLATIO.
 
 
-[1052A] {#pl.126.1052a}
+[1052A] {#pl.126.1052a.2}
 INCIPIT TRANSLATIO.
 
 
-[1051] {#pl.126.1051}
+[1051] {#pl.126.1051.2}
 2. Ea sane tempestate qua Wandalorum populatio, ut usque nunc ex antiquitate refertur, in vicinas exterasque longe lateque saeviebat nationes, ecclesia quae desuper corpus erat beatissimi martyris Christi Savini, diruta, ipseque locus ita desolationi habitatorum absentia traditus est, ut eremi vastitate obsitus, per multum inhabitabilis desereretur annorum cursum. Quod etsi aliqui, pauci duntaxat, restiterant vicini incolae, et quorum manus ad hoc reparandum minime sufficerent. Tempus namque profusum transiit, sed non memoria oblita est loci: qui licet incultus, priscorum tamen volvebatur per ora sacratus, beatique Savini corpori scientissime dedicatus. Cumque longioris aevi defluxo jam spatio, Omnipotens et locum restaurari, et sanctum manifestius recoli disposuisset, quomodo acciderit gratum in brevi dicere fuit.
 
 

@@ -1,17 +1,17 @@
 ---
-id: pl.151.421
-sigla: pl.151.privilege-for-the-ambrosian-basilica
+id: pl.151.421.la
+work: pl.151.421
 title: "Privilege for the Ambrosian Basilica"
-work: "Privilege for the Ambrosian Basilica"
 creator: "Angilbertus Pusterla"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 151"
+authority-type: father
+edition: "PL 151"
 columns: "151"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/421.xml)"
 status: current
-anchors: "sigla.reference — {#pl.151.colN}"
+anchors: "migne-column — {#pl.151.colN}"
 ---
 
 # Privilege for the Ambrosian Basilica
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.151.colN}"
 **Author**: Angilbertus Pusterla  
 **Series**: PL 151  
 **Columns**: 151  
-
 [151] {#pl.151.151}
 Privilegium pro Ambrosiana basilica
 ANGILBERTI PRIVILEGIUM Pro Ambrosiana basilica(UGHELLI, Italia sacra, tom. IV, pag. 79.)
@@ -38,5 +37,5 @@ Ermaldus.
 Et alii quamplures, sacerdotes, et diaconi, subdiaconi, notarii subscripserunt.
 
 
-[151] {#pl.151.151}
+[151] {#pl.151.151.2}
 Hic misere a transcribentibus veterem membranam monachi luxati sunt characteres temporum, praesertim in numero indictionis; quae si forte scripta originaliter fuit VIII non XIII, ut habeatur annus Christi 829, erratum nihilominus, sed levius, fuerit in annis imperatorum, qui fuissent XVII et XIV. [PAPEBROCHIUS.]

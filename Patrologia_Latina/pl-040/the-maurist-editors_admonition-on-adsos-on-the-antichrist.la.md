@@ -1,17 +1,17 @@
 ---
-id: pl.040.6888
-sigla: pl.40.admonition-on-adsos-on-the-antichrist
+id: pl.040.6888.la
+work: pl.040.6888
 title: "Admonition on Adso's On the Antichrist"
-work: "Admonition on Adso's On the Antichrist"
 creator: "The Maurist Editors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 40"
+authority-type: father
+edition: "PL 40"
 columns: "40"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6888.xml)"
 status: current
-anchors: "sigla.reference — {#pl.40.colN}"
+anchors: "migne-column — {#pl.40.colN}"
 ---
 
 # Admonition on Adso's On the Antichrist
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.40.colN}"
 **Author**: The Maurist Editors  
 **Series**: PL 40  
 **Columns**: 40  
-
 [40] {#pl.40.40}
 Admonitio
 ADMONITIO IN SUBSEQUENTEM LIBELLUM.

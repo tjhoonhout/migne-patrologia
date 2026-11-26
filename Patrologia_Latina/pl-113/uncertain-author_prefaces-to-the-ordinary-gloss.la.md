@@ -1,17 +1,17 @@
 ---
-id: pl.113.1861
-sigla: pl.113.prefaces-to-the-ordinary-gloss
+id: pl.113.1861.la
+work: pl.113.1861
 title: "Prefaces to the Ordinary Gloss"
-work: "Prefaces to the Ordinary Gloss"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 113"
+authority-type: father
+edition: "PL 113"
 columns: "113"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1861.xml)"
 status: current
-anchors: "sigla.reference — {#pl.113.colN}"
+anchors: "migne-column — {#pl.113.colN}"
 ---
 
 # Prefaces to the Ordinary Gloss
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.113.colN}"
 **Author**: Uncertain author  
 **Series**: PL 113  
 **Columns**: 113  
-
 [113] {#pl.113.113}
 Prothemata Glossae ordinariae
 PROTHEMATA GLOSSAE ORDINARIAE.
@@ -27,51 +26,51 @@ PROTHEMATA GLOSSAE ORDINARIAE.
 (Ibid., c. 18.) In rebus obscuris atque a nostris oculis remotissimis, etc., usque ad cum potius eam, quae Scripturarum est, nostram esse velle debeamus.
 
 
-[0062] {#pl.113.0062}
+[62] {#pl.113.62}
 Notandum quia haec Scriptura ita allegoricis verbis texitur, ut allegoricum sensum contineat, et historicam fidem rerum gestarum non amittat. Dicitur autem Genesis a suo principio, secundum morem Hebraeorum, qui ex principiis maxime nomina libris imponunt, sicut Matthaeus evangelicam suam historiam, librum generationis appellat, cum multa utraque Scriptura in sequentibus contineat, in quibus nulla generationis mentio fiat. Introducit quippe haec historia primum hominem futuri formam, ut pote de terra virgine conditum, per quem generandi terreni erant in vitam transitoriam: sicut Evangelium secundum novum hominem inducit de matre virgine genitum, qui filios generaret in vitam aeternam. In hac ergo Scriptura figurae sunt futurorum: in Evangelio vero manifestatio completorum. Liber iste more Hebraeorum a principio Genesis appellatur, quia in eo de coeli et terrae generatione agitur, licet alia multa sequantur: sicut Evangelium Matthaei, « Liber generationis Jesu Christi. » Inducit enim Moyses primum hominem formam futuri de terra virgine conditam, qui generaret terrenos in vitam transitoriam, sic et Evangelium secundum hominem, scilicet Christum de matre virgine genitum, qui generaret coelestes in vitam aeternam. Hic ergo figura, in Evangelio veritas.
 
 
-[0063B] {#pl.113.0063b}
+[63B] {#pl.113.63b}
 (HIERON., lib. Hebr. Quaest. in Gen., tom. III, col. 937.) « In principio creavit Deus coelum et terram. » Plerique autumant, etc., usque ad qui voluminibus ex librorum principiis nomina imponunt.
 Quatuor sunt regulae sacrae Scripturae, id est, historia, quae res gestas loquitur; allegoria, in qua aliud ex alio intelligitur; tropologia, id est moralis locutio, in qua de moribus ordinandis tractatur; anagoge, id est, spiritualis intellectus, per quem de summis et coelestibus tractaturi, ad superiora ducimur. His quatuor quasi quibusdam rotis tota divina Scriptura volvitur; verbi gratia, Hierusalem secundum historiam est civitas, secundum allegoriam Ecclesiam significat, secundum tropologiam, id est, moralitatem, animam cujuslibet fidelis, quae ad pacem aeternam anhelat; secundum anagogen, coelestium omnium vitam, qui revelata facie vident Deum.
 
 
-[0063C] {#pl.113.0063c}
+[63C] {#pl.113.63c}
 Divina Scriptura aliquando aeterna intimatur, ut est: « In principio erat Verbum (Joan. I) . » Aliquando facta narrantur, ut: « Cum venerit filius hominis in majestate sua, » etc. Aliquando quae agenda sunt praecipiuntur, ut: « Diliges proximum tuum, sicut teipsum. » Et est bipartita divina Scriptura: quia alia sunt quae secundum figuram dicuntur, ut est: « Audivit Adam vocem Domini deambulantis in paradiso; » alia secundum rerum gestarum fidem, ut est quod populus exiens de Aegypto per mare pedibus ambulavit; alia sunt quae utroque dicta sunt modo, ut est transitus maris Rubri, et miracula quae Dominus in Evangelio fecit.
 Tribus modis significat haec Scriptura generationem saeculi esse factam. Aut enim sola voluntate aliquid dicitur factum, ut: « In principio creavit Deus coelum et terram. » Aut voluntate simul et voce praeceptiva, ut: « Fiat lux. » Sive deliberativa, ut: « Faciamus hominem ad imaginem et similitudinem nostram. » Aut voluntate, voce et definitione, ut: « Crescite, et multiplicamini et replete terram; » et. « Germinet terra herbam virentem, et facientem semen, » etc. Et ea, quae sola voluntate, et voce dicuntur, novitate facta sunt. Quae vero per definitionem, haec sunt similia illis quae noviter facta sunt, et haec sunt quae post septimum diem usque in finem operatur Deus, et ex illa definitione proveniunt.
 
 
-[0063D] {#pl.113.0063d}
+[63D] {#pl.113.63d}
 Quidam tria principia posuerunt, Deum, exemplar, et materiam, eaque increata et sine initio: Deumque non tanquam creatorem materiae, sed quasi artificem, ad exemplar de praejacenti materia mundum fecisse. Alii duo principia putaverunt, materiam, et speciem, et cum his tertium, quod operatorium dicitur, mundumque semper fuisse et futurum esse. His et hujusmodi erroribus obvians Moyses, in uno spiritu, in uno principio temporis, mundum a creatore Deo factum narrat, tanta velocitate, ut effectu sensum temporis praeveniret; videlicet Deum cognoscens initium universorum, aeternum intelligere dedit et omnipotentem, ex tanta celeritate operis, ut necdum primum nascentis mundi momentum transactum dicatur, quando mundus creatus dicitur, his verbis: « In principio creavit Deus coelum et terram. »
 
 
-[0064A] {#pl.113.0064a}
+[64A] {#pl.113.64a}
 (STRABUS.) « In principio, » etc. Moyses in uno principio temporis a Deo creatore mundum factum refert, ut sensum temporis praeveniret effectu voluntatis, ut Deum sciamus esse ante temporis initium, et ipsum esse initium omnium. Plato enim tria initia vel principia existimabat, Deum, exemplar, et materiam, et ipsa increata sine principio, et Deum quasi artificem, non creatorem. Aristoteles, duo, materiam, et speciem, et tertium operatorium dictum, mundum vero semper esse et fuisse. Contra haec ergo et hujusmodi dicitur: « In principio creavit Deus coelum et terram. »
 
 
-[0064B] {#pl.113.0064b}
+[64B] {#pl.113.64b}
 (AUG.) Sicut Paulus per revelationem didicit Evangelium, ita Moyses, docente Spiritu sancto, conditi mundi exordium.
 Moyses in hoc libro de inferiori mundo ad instructionem hominis agit; et quia homo praeponendus erat mundo visibili, primum, regnum paratum describit, postea rectorem inducit, cui serviat plenitudo regni. Dicit ergo: « In principio creavit Deus coelum et terram. » Coeli et terrae nomine, quidquid Deus fecit, simul factum esse materialiter potest intelligi, sed informiter, sive spirituale, sive corporale sit. Deinde prosequitur quomodo Deus singulorum formas fecerit, et operum distinctiones; et quia nondum erant distinctae formae, addit de terra: « Terra autem erat inanis et vacua, » his, scilicet, quae de ipsa erant processura. « Et tenebrae erant super faciem abyssi. » Per abyssum caetera elementa possunt intelligi, quae adhuc confusa et in certa erant, quas formas essent habitura.
 
 
-[0064C] {#pl.113.0064c}
+[64C] {#pl.113.64c}
 Quatuor modis operatur Deus: primo in verbo, secundo in materia informi. Unde Ecclesiastici XVIII: « Qui vivit in aeternum creavit omnia simul. » Tertio per opera sex dierum varias distinxit creaturas quarto ex primordialibus seminibus non incognitae oriuntur naturae, sed notae, saepius, ne pereant, reformantur.
 (AUG. ISID., BEDA.) Mystice. Primordia generis humani, quibus ipsa luce perfrui coepit, bene comparantur primo diei, quo Deus lucem fecit. Et haec aetas tanquam infantia putanda est ipsius universi saeculi, quod tanquam unum hominem proportione magnitudinis suae cogitare debemus: quia unusquisque homo cum primo nascitur, et exit ad lucem, primam aetatem agit in infantia. Haec tenditur ab Adam usque ad Noe generationibus decem. Quasi vespera hujus diei fit in diluvio, quia et infantia nostra tanquam oblivionis diluvio deletur. Incipit mane secundae diei a temporibus Noe tanquam pueritia, et tenditur haec aetas usque ad Abraham aliis generationibus decem. Et bene comparatur secundo diei, quo factum est firmamentum, inter aquam et aquam: quia et arca, in qua erat Noe cum suis, firmamentum erat inter aquas inferiores, in quibus natabat, et superiores quibus compluebatur. Haec aetas diluvio non deletur, quia nec pueritia nostra oblivione tollitur de memoria. Meminimus enim nos pueros fuisse, infantes non meminimus. Hujus vespera est confusio linguarum in eis qui turrim faciebant, et fit mane ab Abraham. Sed nec ista aetas secunda generavit populum Domini, quia nec pueritia apta est ad generandum. Incipit mane diei tertiae ab Abraham, et succedit tertia aetas similis adolescentiae. Et bene comparatur diei tertio, in quo ab aquis terra separata est. Ab omnibus enim gentibus, quarum error instabilis, et vanis simulacrorum doctrinis, quasi ventis omnibus mobilis (quod bene significatur maris nomine), fidelis populus secernitur. Ab hac ergo gentium vanitate et hujus saeculi fluctibus separatus est populus Dei per Abraham; tanquam terra cum apparuit arida, id est, sitiens imbrem coelestem divinorum mandatorum. Qui populus unum Deum colendo, tanquam irrigata terra, ut fructus utiles posset afferre, sanctas Scripturas et prophetias accepit. Haec enim aetas jam potuit generare populum Dei, quia et tertia aetas, id est, adolescentia, jam filios habere potest. Et ideo ad Abraham dictum est Genesis XVII: « Patrem multarum gentium posui te, augebo te nimis valde, et ponam te in gentes, et reges ex te erunt. Et ponam testamentum, » etc. Haec aetas porrigitur, ab Abraham usque ad David, quatuordecim generationibus. Hujus vespera est in peccatis populi, quibus divina mandata praeteribant, usque ad malitiam pessimi Saulis. Deinde mystice fit mane quartae diei, regnum scilicet David. Haec aetas similis est juventuti. Et revera inter omnes aetates regnat juventus, et ipsa est ipsum firmamentum omnium aetatum: et ideo bene comparatur quarto diei, in quo facta sunt sidera coeli in firmamento. Quid enim evidentius significat regis eminentiam quam splendor solis? et plebis obtemperantiam, lunae splendor ostendit, tanquam Synagogam ipsam; et stellae principes ejus et omnia fundata in stabilitate regni, tanquam in firmamento. Hujus quasi vespera est in peccatis regum, quibus illa gens meruit captivari. Fit deinde mane quintae diei, transmigratio in Babylonem, cum in captivitate populus leniter in peregrino otio est collocatus. Et porrigitur haec aetas usque ad adventum Christi, id est quinta aetas, secundum quam est declinatio a juventute in senectutem, nondum quidem senectus, nec jam juventus: senioris aetas est, quem Graeci πρεσβύτην vocant, nam senex apud eos non πρεσβύτης sed γέρων dicitur. Et revera sic Ista aetas a regni robore est inclinata et fracta in populo Judaeorum, quemadmodum homo a juventute fit senior. Et bene comparatur illi diei quinto, in quo facta sunt animalia in aquis, et volatilia coeli: posteaquam scilicet illi homines inter gentes, tanquam in aquis, coeperunt vivere, et habere incertam sedem et instabilem, sicut aves volantes. Sed plane ibi erant cete, id est magni homines, qui magis dominabantur fluctibus saeculi, quam servirent in illa captivitate: non enim ad cultum idolorum aliquo terrore depravati sunt. Ubi sane animadvertendum quod benedixit Deus illa animalia, dicens: « Crescite et multiplicamini et replete aquam maris, avesque multiplicentur super terram. » Quia revera gens Judaeorum (ex quo dispersa est per gentes) valde multiplicata est. Hujus diei, hoc est, hujus aetatis, quasi vespera est multiplicatio peccatorum in populo Judaeorum, quia sic excaecati sunt, ut Deum et Dominum nostrum Jesum Christum non possent agnoscere. Mystice, mane sextae diei fit praedicatio Evangelii per Jesum, et finito die quinto, id est quinta aetate, incipit sexta, scilicet senectus veteris hominis, in qua homo minus potens est, et quasi ad extremum vitae tendit. Et hoc etiam apparet, quia illud carnale regnum jam est vehementer attritum, quando et templum Dei dejectum est, et sacrificia cessaverunt: et nunc ea gens, quantum ad regni vires attinet, quasi extremam vitam trahit. In ista tamen aetate, tanquam in senectute veteris hominis, homo novus nascitur, qui jam spiritualiter vivit; sexta enim die, dictum est: « Producat terra animam viventem. » Nam quinta die non dictum erat. Producant aquae animam viventem, sed reptilia animarum vivarum. Quomodo enim corpora sunt reptilia, sic tunc adhuc etiam corporali circumcisione et sacrificiis, tanquam in mari, gentium populus ille serviebat legi. Istam vero animam vivam dicit, quia vitam jam incipiunt aeternam desiderare. Serpentes ergo et pecora, quae terra producit, gentes significant, jam stabiliter credituras Evangelio, de quibus dicitur et illud quod Petro demonstratum est in Actibus apostolorum, cap. X: « Macta et manduca. » Et cum ille immunda diceret, responsum est illi: « Quod Deus mundavit, tu commune ne dixeris. » Tunc fit homo ad imaginem et similitudinem Dei, sicut in ista aetate sexta nascitur in carne Dominus noster, de quo dictum est per prophetam: « Et homo est, et quis cognoscet eum? » Et quemadmodum in illa die masculus et femina conjuncti sunt, sic et in ista Christus et Ecclesia. Et praeponitur homo illa die pecoribus, serpentibus et volatilibus coeli: sic et in ista aetate Christus regit animas sibi obtemperantes, quae ad Ecclesiam ejus, partim de populo Judaeorum et partim ex gentibus venerunt, ut ab eo domitae mansuescerent; homines, scilicet vel carnali concupiscentiae dediti, sicut pecora; vel tenebrosa curiositate obscurati, quasi serpentes; vel elati superbia, quasi aves. Et sicut in illa die pascitur homo, et animalia quae cum ipso sunt, herbis seminalibus, et lignis fructiferis, et herbis viridibus: sic in ista aetate homo, quicunque bonus est minister Christi, et eum bene, quantum potest, imitatur, cum ipso populo spiritualiter pascitur sanctarum Scripturarum alimentis et lege Dei: partim ad concipiendam fecunditatem rationum atque sermonum, tanquam herbis seminalibus; partim ad utilitatem morum et conversationis humanae, tanquam lignis fructiferis; partim ad vigorem fidei, spei et charitatis in vitam aeternam, tanquam herbis virentibus, quae nullo aestu tribulationum possunt arescere. Sed spiritualis sic pascitur istis alimentis, ut multa intelligat; carnalis autem, id est, parvulus in Christo, tanquam pecus Dei, ut multa credat quae intelligere nondum potest; tamen eosdem cibos omnes habent. Hujus autem aetatis vespera est, de qua Dominus ait Luc. XVIII: « Putas veniens Filius hominis inveniet fidem super terram? » Post illam vesperam fiet mane, cum ipse Dominus in claritate venturus est. Tunc requiescent cum Christo ab omnibus operibus suis ii quibus dictum est Matth. V: « Estote ergo vos perfecti sicut et Pater vester coelestis perfectus est. » Tales enim faciunt opera bona valde: post talia enim opera speranda est requies in die septimo, qui vesperam non habet. Nullo ergo modo potest dici quemadmodum fecerit Deus coelum et terram, et omnem creaturam quam condidit: sed ista expositio per ordinem dierum sic indicat quasi historiam rerum factarum, ut praedicationem futurorum maxime observet. Si autem aliquem movet quod in istis aetatibus saeculi duas aetates primas denis generationibus advertimus explicari, tres autem consequentes singulae quatuordecim generationibus contexuntur, sexta vero ista nullo generationum numero definita sit: facile est videre etiam in unoquoque homine duas primas aetates, infantiam et pueritiam, corporis sensibus inhaerere: qui sensus corporis quinque sunt, visus, auditus, gustus, olfactus, et tactus; quinarius autem numerus duplicatus (quoniam duplex est sexus humanus, unde generationes tales existunt, masculinus et femininus) denarium numerum facit. Jam vero ab adolescentia, et deinceps, ubi ratio incipit in homine praevalere, accedit quinque sensibus cognitio et ratio, quibus vita regitur et administratur: ut jam septenarius numerus esse incipiat, qui similiter duplicatus, quatuordecim generationibus eminet et apparet, quas habent tres aetates consequentes, adolescentis scilicet, juvenis et senioris. Senectutis vero aetas, sicut in nobis nullo statuto annorum tempore definitur, sed post illas quinque, quantum quisque vixerit, senectuti deputatur: sic in ista aetate saeculi non apparent generationes definitae, ut occultus sit ultimus dies, quem utiliter Dominus latere oportere demonstrat.
 
 
-[0066D] {#pl.113.0066d}
+[66D] {#pl.113.66d}
 (AUG. ubi supra. ) Moraliter. Habet unusquisque nostrum in rectis operibus et recta vita, tanquam distinctos istos sex dies, etc., usque ad servio legi peccati.
 
 
-[0067A] {#pl.113.0067a}
+[67A] {#pl.113.67a}
 (ISID. in Gen., cap. 1 et 2, et initio tertii.) Quarto die, quo jam in illo firmamento disciplinae spiritales intelligentias operatur atque distinguit, etc., usque ad et jucundo otio perfruantur.
 (ISID. ibid., cap. 1.) Mystice. « In principio creavit Deus coelum et terram. » Spirituales, scilicet qui coelestia meditantur, etc., usque ad « magnum est si carnalia vestra metamus. »
 (AUG. de Gen. ad litt. lib. VIII, c. 1, tom. III.) In narratione rerum gestarum, etc., usque ad in quo solo formatur et illuminatur, ne sit tenebrae vel abyssus.
 
 
-[0068A] {#pl.113.0068a}
+[68A] {#pl.113.68a}
 (GREG., lib. XXXII Moral., c. 12, tom. II.) Quaerendum est quomodo Deus cuncta simul condidit, dum idem Moyses ex dierum mutatione variante, distincte creata describit? Sed rerum materia simul creata est, etc., usque ad quae non simul prodeunt per temporis incrementa.
 
 
-[113] {#pl.113.113}
+[113] {#pl.113.113.2}
 Revocatur lector ad tomos Patrologiae nostrae. [EDIT].

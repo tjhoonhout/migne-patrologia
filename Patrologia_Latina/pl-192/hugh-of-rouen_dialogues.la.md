@@ -1,17 +1,17 @@
 ---
-id: pl.192.5921
-sigla: pl.192.dialogues
+id: pl.192.5921.la
+work: pl.192.5921
 title: "Dialogues"
-work: "Dialogues"
 creator: "Hugh of Rouen"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 192"
+authority-type: father
+edition: "PL 192"
 columns: "192"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5921.xml)"
 status: current
-anchors: "sigla.reference — {#pl.192.colN}"
+anchors: "migne-column — {#pl.192.colN}"
 ---
 
 # Dialogues
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.192.colN}"
 **Author**: Hugh of Rouen  
 **Series**: PL 192  
 **Columns**: 192  
-
 [192] {#pl.192.192}
 Dialogi
 HUGONIS ARCHIEPISCOPI ROTHOMAGENSIS DIALOGORUM SEU QUAESTIONUM THEOLOGICARUM LIBRI SEPTEM.(MARTEN., Thesaurus Anecdot., V, 891, ex duobus mss., uno Colbertino, altero Rothomagensi domini Grebovaldi).
@@ -53,7 +52,7 @@ INCIPIT LIBER PRIMUS 3 .
 ### E summo bono.
 
 
-[1141] {#pl.192.1141}
+[1141] {#pl.192.1141.2}
 e summo bono.
 
 
@@ -734,5 +733,5 @@ XV. INT. Quid? Finem loquendi facis, qui ab imis per media ad summa gradum facis
 RESP. Ne molestum te dimittam, ea paucis expediam. Summa quidem, prout sentimus, hoc in loco virtutes esse dicimus, quas a Deo et in Deo habemus, quibus cum Deo unus spiritus nos ipsi sumus. Ima vero dicimus tam corpora quam spiritus et quidquid creaturae nomine designamus. Media autem liberum arbitrium et rationalem intelligentiam hominis et angeli novimus, quibus quamvis et ipsa creata sunt, tanquam mediis ima pariter et summa contingendo sentimus. Per ea enim summis et infimis uti valemus, quibus summa infimis praeponenda videmus, quibus caeteras veluti quodam lumine creaturas praecedimus. De lumine isto Dominus in Evangelio dicit: Vide ergo ne lumen quod in te est tenebrae sint (Luc II, 35) . Lumen quippe tuum quo animantia irrationalia praecellis tunc utique tenebrae fit, cum infima summis amore praeponis. Cum enim virtutes abjicis, non possunt bene fieri quae sine virtutibus agis. Has sane virtutes intelligi lucernas ardentes voluit qui dicit: Sint lumbi vestri praecincti et lucernae ardentes in manibus vestris (Luc. XII, 35) . Lumbos praecingit qui luxuriam carnis castitatis cingulo reprimit. Lucernas ardentes est in manibus tenere, habere virtutes in operatione, quas cum operando tenemus, bene per omnia de imis omnibus operamur. Nemo enim castitate moechatur, nemo veritate mentitur, nemo justitia fraudatur, et sic de caeteris. Cum itaque virtutibus omnia peragis, tunc ab imis per media libero cursu conscendis, sicque in omni tua actione veneranda Trinitatis auspicia mundi cordis oculis repraesentas. Profers in imis ex multitudine numerum, in mediis rationalis intelligentia mensurat judicium, in summis superna veritas pondere proprio trahit omnia secum. Felix operatio, quae tali procedit ordine, quae coram piis oculis insignita refulget Trinitate. Angelorum concivis, Domino similis, homo licet terrenus jam vere procedit, cujus actio tam corporea quam spiritualis praesentis honore virtutis in odorem suavissimum ad coeli summa conscendit. Videat ergo discretio tua, ut cum virtutibus semper agat. Si enim absque virtutibus quaelibet ima tractaveris, sine dubio mox peccabis, mox actio tua Trinitatis decore carebit, tuaque ratio et intelligentia a lumine in tenebras mersa, non erit media, nec ima tantum, sed magis infima. Non quod mala sint ea quae diximus ima et media; fecit enim Deus omnia, bonus bona; sed cum absque virtutibus ima quaelibet dispensamus, mediis abutendo peccamus; et tunc mala dicimus ima, quia male disposita. Media vero pessima non solum imis, sed et seipsis male utentia. In his et aliis praemissis hunc certum suscipe finem, ut cujus tenes imaginem fideliter teneas Trinitatem, in omnibus ejusdem signa requiras, quaesita cognoscas, cognita diligas. Ima simul omnia recte per media semper ad summa referendo quiescas per saecula saeculorum. Amen.
 
 
-[192] {#pl.192.192}
+[192] {#pl.192.192.2}
 Al. redemptionis nostrae Codex Colbertinus: Sed te patria tenuit, me obedientia exsulem in Anglia fecit. Te Parisius apud Sanctum Martinum laetatur habere priorem, me Radingia indignum servat abbatem, Matthaee frater. Codex Colb. Incipit liber Hugonis abbatis Radingensis. Colb. differunt. Colb. rata. Colb. quodlibet. Colb. substantiae. Colb. tres personas pro verbis proferimus. Colb. substantia. Colb. addit et amare. Colb. addit et amare. Colb. prodeuntem. Al. factum homo. Al. incommutabile. Colb Filium. Colb. addit facta. Colb. suscepta. Colb. deest recte. Al. mundi. Al. videt. Al. miratur. Haec, fili, charitas. Colb. polorum. Colb. fiunt. Colb. ista. Colb. scire te convenit quia quisquis in hoc. Colb. sex. Colb. Spiritu omisso sancto Colb. quia eadem superbiae. Colb. posuit. Colb. peccati merito. Al. deest a vitiorum, etc., usque desistat. Colb. solo. Al. in aeterna. Colb. sed causali. Colb. spatiis seu locorum intervallis. Colb. non quidem genita. Colb. ostende. Colb. dicunt. Colb. charissime. Colb. Constat tamen quia summus. Colb. mandata Filii. Colb. Quapropter secundum eamdem providentiam. Colb. certissimae. Colbert. qui suis eam legibus dilexit, quae cum sit aliud praeter ipsum, diligendo aliud non aspexit. Unde nec ad se declinat, sed quod summum est dilectionis stabilitate perenniter amat. Deinde desiderantur omnia quae sequuntur usque ad haec verba libri IV, interrogat. IX: Inde est quod ab initio culpa non tetigit, etc. Colb. actor. Al. quaeris. Colb. absentia. Colb. deest surditas. Colb. quid. Al. designando. Colb. Hinc. Al. quem. Colb. aliquid de jure. Colb. tamen. Colb. meruit. Colb. sive Colb. sciendum. Al. deest servorum. Colb. Etiam qui sunt renati. Colb. sane. Al. deest mali. Colb. omnes. Colb. addit gloriae. Colb. reducit. In codice Colbertino hic tantum desinit libetertius. Colb. qua supra se Deum aspiciunt. Qui igitur, etc. Colb. quia Colb. surget. Colb. videntis. Colb. dissipatur. Colb. miseria. Colb. liberavit cum in se subjecta, etc. Colb. Gemimus. Al. Dominum. Colb. peccatum. Colb. peccatum. Colb. usurpare. Colb. praevaricationis Adae incurrit. Colb. gentium. Colb. Cum ex se nisi se posse peccare videret, et sic convictus non jam superbus, sed humilis Deum quaereret. Al. ad haec et illud accedit quod Dominus in coena paschali. Al. lavandum. Colb. a peccatis per ignorantiam et debilitatem venientibus ex traduce omnino est solutus. Colb. quod et laetamur. Colb. gloriae. Colb. ad peccatum. Al. Dei. Colb. fideliter. Colb. tradetur. In codice Colbertino hic desinit liber quartus Colb. recepit. Colb. moderamine. Colb. addit, fili. Al. traditione apostolica. Al. Nolo te dicere. Colb. vagantem. Colb. diligit. Colb. indigeat. Colb. carissime. Colb. addit mei. Colb. confirmata. Colb. Quae. Hic incipit liber sextus in codice Colbertino. Colb. suorum munerum. Colb. desipiant. Colb. Uunde. Haec epistola in solo existit codice Colbertino. Urbanus II I, q, 7, c. 2, ad Daibertum.

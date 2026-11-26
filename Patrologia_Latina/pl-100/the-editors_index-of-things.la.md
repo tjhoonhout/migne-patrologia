@@ -1,17 +1,17 @@
 ---
-id: pl.100.4184
-sigla: pl.100.index-of-things
+id: pl.100.4184.la
+work: pl.100.4184
 title: "Index of things"
-work: "Index of things"
 creator: "The Editors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 100"
+authority-type: father
+edition: "PL 100"
 columns: "100–1176"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4184.xml)"
 status: current
-anchors: "sigla.reference — {#pl.100.colN}"
+anchors: "migne-column — {#pl.100.colN}"
 ---
 
 # Index of things
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.100.colN}"
 **Author**: The Editors  
 **Series**: PL 100  
 **Columns**: 100–1176  
-
 [100] {#pl.100.100}
 Index rerum
 INDEX RERUM QUAE IN HOC TOMO CONTINENTUR.

@@ -1,17 +1,17 @@
 ---
-id: pl.065.2423
-sigla: pl.65.prolegomena
+id: pl.065.2423.la
+work: pl.065.2423
 title: "Prolegomena"
-work: "Prolegomena"
 creator: "Uncertain authors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 65"
+authority-type: father
+edition: "PL 65"
 columns: "65"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2423.xml)"
 status: current
-anchors: "sigla.reference — {#pl.65.colN}"
+anchors: "migne-column — {#pl.65.colN}"
 ---
 
 # Prolegomena
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.65.colN}"
 **Author**: Uncertain authors  
 **Series**: PL 65  
 **Columns**: 65  
-
 [65] {#pl.65.65}
 Prolegomena
 PROLEGOMENA.
@@ -29,157 +28,157 @@ PRAEFATIO.
 Omnibus quidem Patrum scriptis ea dos inest, ut non solo mentes veritatis fulgore perstringant, sed simul intimum quemdam pietatis sensum cordibus legentium inserant. Haud scio tamen an ullius propria magis laus illa fuerit quam Fulgentii, cujus ex scriptis is caritatis spirat ardor, ea spiritus ubertas exundat, ut pectus Deo plenum non intelligas modo, sed sentias.
 
 
-[0105A] {#pl.65.0105a}
+[105A] {#pl.65.105a}
 Augustini discipulum scias, non magis ex consensione dogmatum quam ex similitudine virtutum, variisque ingenii ac morum ornamentis quibus ille totum Augustinum expressit.
 Est quidem Augustini stylus aliquanto cultior, et a saeculi sui vitiis intactior, cum Fulgentio nunquam curae fuerit abstergere saeculi sui situm, at idem in utrisque mentis vigor, idem acumen, idem sententiarum pondus, eadem ingenii felicitas, eadem in tractandis Scripturis diligentia, dexteritas, affluentia, eadem morum aequitas, suavitas, mansuetudo, idem caritatis ardor ex scriptis emicans, idem pro veritate zelus. Nec dispares utrique hostes. Nam et Augustino frequens cum Arianis luctatio fuit, et Fulgentium haec haeresis per totam vitam exercuit; cum Semipelagianis orientibus conflictus Augustino fuit, cum iisdem adultis Fulgentio, pari utrobique successu. A neutro enim hic error in totum compressus est, sic tamen ab utroque revictus et depressus est, ut utrique tota se Latinorum theologorum cohors semper adjunxerit.
 
 
-[0105B] {#pl.65.0105b}
+[105B] {#pl.65.105b}
 Eum igitur cum inter Ecclesiae scriptores locum merito Fulgentius obtineat, multis ecclesiasticarum litterarum amantibus aegre erat ejus opera tam incuriose adhuc habita, ut alienorum potius scriptorum accessio fuerint quam in proprium collecta volumen suo jure steterint. Quod cum emendatum cuperet vir clarissimus, de tota Gallia ac de litteris praesertim bene meritus, novam Fulgentii editionem, pro ea qua pollebat auctoritate, quamprimum adornari praecepit. Haec illa est quae nunc in lucem prodit: in quam mihi eorum qui editioni praefuerunt rogatu aliquid praefaturo nihil potius visum est, quam ut eorum quae supersunt Fulgentii operum brevem quamdam seriem instituerem, eorumque occasiones et argumenta strictim exponerem.
 
 
-[0105C] {#pl.65.0105c}
+[105C] {#pl.65.105c}
 Fulgentius igitur ex regio procuratore monachus, tum monasterii praepositus, deinde presbyter, mox episcopus, ac continuo cum aliis Africae episcopis in Sardiniam relegatus; atque inde a Trasimundo, nescio quem litterarum amorem prae se ferente, ob singularem ingenii et eruditionis famam revocatus in Africam: post primum illum e Sardinia reditum, pro Ecclesiae tum defensione, tum institutione varia scripsit.
 
 
-[0105D] {#pl.65.0105d}
+[105D] {#pl.65.105d}
 Prima ejus lucubratio ea videtur esse cujus in hac editione hic titulus est: Sancti Fulgentii contra Arianos liber unus ad decem objectiones decem responsiones continens. Ac objectionum quidem mira tum barbaries, tum obscuritas; responsiones nihilominus luculentae, et ad Patrum superiorum doctrinam exactae. Hinc est quod illum Scripturae locum, Dominus creavit me initium viarum suarum, non de aeterna, sed de temporali Christi generatione intelligendum docet; quem tamen non incommode posteriores ad aeternam Verbi generationem referunt, creandi verbo non deterriti, cum Hebraea potius sonent quod habet editio Vulgata, Dominus possedit me initium viarum suarum.
 
 
-[0106A] {#pl.65.0106a}
+[106A] {#pl.65.106a}
 Huic libro subjungendi sunt tres ad Trasimundum, quorum occasionem ipse exponit in limine. Felix quidam regis minister nescio quod scriptum ad Fulgentium a rege detulerat raptim ac festinanter legendum, seu libandum potius, statimque extorserat: huic tamen ut quam primum a Fulgentio responderetur rex nihilominus perurgebat. Nunquam certe iniquius comparata concertatio fuit. Quis enim unquam libro respondere jussus est cujus lectione prohiberetur? Pugnae tamen conditionem accepit Fulgentius, ne, ut ipse loquitur, aut fastidio tumidus, aut taciturnitatis culpa obstrictus putaretur. Et quaecunque ex subitaria illa lectione in memoriam haeserant tribus libris acerrime repulit.
 
 
-[0106B] {#pl.65.0106b}
+[106B] {#pl.65.106b}
 Hos quidam Arianorum episcopus nomine Pinta refellere agressus, a Fulgentio item egregie confutatus est. Caeterum quominus illud scriptum esse credam quod hujus editionis p. 535 hunc titulum praefert: Pro fide catholica adversus Pintam Arianum, multa me deducunt. Primum quod nulla hic Pintae, nec librorum ad Trasimundum, nec totius hujus concertationis mentio. Deinde quod illa quam affertὁμουσίου interpretatio Fulgentio Graece non leviter erudito non satis convenit. Itaque longe probabilius tum Sirmundus tum alii hoc opus Fulgentio abjudicant, tametsi illud et in Africa et in persecutione Vandalica scriptum constet.
 
 
-[0106C] {#pl.65.0106c}
+[106C] {#pl.65.106c}
 Non multo post Arianorum invidia in Sardiniam iterum pulsus, libros ad Monimum aggressus est. Erat is ex praecipuis ejus amicis, virtutis etiam ac eruditionis laude praestans. At cum in sancti Augustini doctrina rudior esset, in eam venerat opinionem, ut ad bonum, sic ad malum homines a Deo praedestinari, in eamque sententiam quaedam Augustini loca torquebat; sed Fulgentio plus quam sibi credens, rem totam ejus judicio permiserat; enixe rogans ut quid de ea re sentiendum esset praescribere non gravaretur. Id Fulgentius primo libro luculenter exsequitur. Negat ex Augustino homines ad malum praedestinari, cum Deus haec tantum praedestinet quae ipse facturus sit; ex quo fit ut sicut mala facere a Deo alienum est, sic item ad malum praedestinare; sed quia malorum poena malum non est, sed mali potius medicina, ad poenam recte homines dici praedestinatos docet, licet Deus ad culpam neminem praedestinet. Atque hoc primi libri argumentum est, quem de Praedestinatione librum Florus appellat. Secundo praeter alia nonnulla, toti Trinitati sacrificium docet offerri, nec verum esse quod Ariani pertendebant soli Patri sacrificari. Tertio varias eorumdem Arianorum refellit argutias.
 
 
-[0107A] {#pl.65.0107a}
+[107A] {#pl.65.107a}
 De Remissione peccatorum libri duo, his ad Monimum subjungendi sunt, quos in exsilio scriptos claret ex ejus Vita. In his Fulgentius veniam peccatorum nec extra Ecclesiam a Deo concedi docet, nec extra vitam; solum enim vitae spatium agendae cum fructu poenitentiae a Deo praestitutum.
 De ea autem venia loqui Fulgentium patet qua quis ex injusto fit justus, ex impio pius. Caeterum utrum justis post hanc vitam poenae quaedam temporariae exsolvendae supersint, quarum liberatio precibus et bonis operibus impetretur, id Fulgentius neutram in partem attingit.
 
 
-[0107B] {#pl.65.0107b}
+[107B] {#pl.65.107b}
 Ad idem secundi exsilii tempus referri debent variae epistolae, quae hoc ordine scriptae videntur.
 Primo loco collocanda est quam ad Probam Romanam virginem dedit, et genere et virtutibus claram. Erat illa ex Aniciorum familia, in qua tam Probae nomen frequens quam consulatus: spretisque quibus innutrita fuerat deliciis, virginitatem Deo sacrarat, Romanisque puellis non castitatis modo laude praelucebat, sed etiam humilitatis exemplo, quarum virtutum studio, saepe cum Fulgentio egerat per quemdam Dei servum ut aliquid sibi tum de virginitate, tum de humilitate scribere dignaretur. Paruit Fulgentius, Christo in fratribus obsequi solitus, et de isto argumento tractatum ad Probam instituit, in epistolarum quidem censum relatum, sed quem tamen ipse libellum appellat.
 
 
-[0107C] {#pl.65.0107c}
+[107C] {#pl.65.107c}
 Ejusdem item hortatu duos de Jejunio et Oratione libros scripserat: quos quidam nihil aliud esse putant quam quartam epistolam, quae de Oratione et Compunctione cordis ad Probam inscribitur. At illa cum in explicanda Christi gratia, humilitate et compunctione cordis tota versetur, nec de oratione quidquam separatim habeat, horum librorum titulo de Jejunio scilicet et Oratione non satis apte respondet.
 Non minus illustre Gallae nomen, quam ut a Fulgentio litteris compellatam, sic a sancto Gregorio laudatam non improbabiliter Baronius existimat. Haec Symmachi consulis filia, et consuli nupta, mox intra annum vidua, mundi illecebras semel experiri satis habuit, ac dissuadentibus licet medicis, et si continentiam sequeretur, ob nimium calorem, barbam non frustra minantibus, statim a viri morte in monasterium se abdidit: quo comperto Fulgentius scriptis ad eam litteris et de viri morte consolatus est, et de viduitatis statu et officiis erudiit.
 
 
-[0107D] {#pl.65.0107d}
+[107D] {#pl.65.107d}
 Simili caritatis ardore Theodorum Romanum senatorem et consulem, qui saeculi fastum Christo posthabuerat, in sancto proposito multis monitis confirmavit. Ex quibus istud merito commendat Baronius: Multum gaudeo quod jam saecularis dilectionis nexibus non teneris, et mundum contemnendo calcas, a quo cum diligeres calcabaris. Quamvis enim Christus aequaliter sit pro cunctis fidelibus mortuus, et aequale cunctis beneficium redemptionis impenderit, dicente Apostolo, Quicunque enim in Christo baptizati estis, Christum induistis, non est Judaeus neque Graecus, non est servus neque liber, non est masculus neque femina; omnes enim vos unum estis in Christo Jesu: tamen conversio potentium saeculi multum militat acquisitionibus Christi. Sicut enim multi fratres, amici, clientes, ac subditi, noti pariter et ignoti, talium auctoritate ad mundanae dilectionis excitantur ardorem, et eo magis igne saecularis concupiscentiae succenduntur, quo sublimes saeculi dilectione mundana libenter captivos teneri conspiciunt, ita quoties ille qui respicit terram, et facit eam tremere, qui tangit montes, et fumigabunt, dum terrenis rebus intenta corda misericorditer respicit, et consideratione judicii sui tremere compellit . . . . . . in talium tremore plurimi contremiscunt, et in talium conversione multi ad subsidium miserationis divinae confugiunt. Ita fit ut qui sunt in culmine constituti, aut plurimos secum perdant, aut secum multos in via salutis acquirant. Magna tales vel poena manet, si multis praebeant malae imitationis laqueum, aut gloria, si multis ostendant sanctae conversationis exemplum. Nec minus notandum quod idem habet de duplici superbia. Damnabilis est, inquit, cordis humani superbia qua facit homo quod Deus in hominibus damnat; sed illa detestabilior qua sibi tribuit homo quod Deus hominibus donat; damnabilis qui substantia saeculi male utitur, sed damnabilior qui spiritualibus donis superbus effertur.
 
 
-[0108C] {#pl.65.0108c}
+[108C] {#pl.65.108c}
 Reliquarum Fulgentii epistolarum tempus incertum, illiusque praesertim quae prima censetur. Cujus argumentum, satis perplexum. Nupta cuidam viro mulier accepta, inquit Fulgentius, in gravi morbo manus impositione, poenitentiam secundum morem quem habet Christiana religio peregerat, cui poenitentiae annexum erat continentiae votum, a mariti tamen voluntate suspensum. Id viro adhuc juveni scrupulum injecerat, de quo ad Fulgentium retulit. Nodum ergo Fulgentius generali doctrina dissolvit. Nec a marito nec ab uxore citra mutuum consensum continentiam rite voveri posse. Caeterum si quis voventi consenserit, ei mutandi propositi jus non esse, praestandumque prorsus cuique esse quod Deo promiserit, aliqua licet necessitate compulsus: nec aliud tunc contra carnis tentationes remedium, quam precum, et strenuae contra concupiscentiam luctae. Nec defuturum divinitus auxilium ubi plena fuerit continentiae voluntas, et ab oratione atque operibus bonis non destiterit vera cordis humilitas.
 
 
-[0108D] {#pl.65.0108d}
+[108D] {#pl.65.108d}
 Subjicienda huic videtur epistola ad Eugyppium sive Egyppium abbatem simul et presbyterum nonnullis lucubrationibus clarum. Ab hoc acceptam benedictionem, hoc est, quemadmodum interpretor, munusculum, multa Fulgentius grati animi testificatione remuneratur; et multo caritatis ardore succensus in commendanda caritate totus est.
 Epistola ad Venantiam externam et ignotam Fulgentio feminam cujusdam Junilii familiaris sui precibus concessa est. Hac peccata post baptismum commissa poenitentia deleri posse docet, ad spem veniae, sed poenitentiae conjunctam hortatur, variisque nos modis ad poenitentiam vocari et allici, in quibus corporis infirmitates non postremo loco esse, ut qui, abutendo sanitate infirmitatem nobis peperimus, per infirmitatem sanitatis beneficia reparemus.
 
 
-[0109A] {#pl.65.0109a}
+[109A] {#pl.65.109a}
 Epistolis accensetur tractatus ad Donatum de Fide. Cujus occasio fuit propositum illi ab Arianis argumentum quo Patrem majorem, Filium minorem efficere tendebant. In hoc primum laudat probatque Fulgentius quod, etsi ei non fuerit respondendi facultas, veritatis tamen firma credulitas in corde ipsius permanserit. Mox fidem catholicam de una in tribus personis natura, deinde Incarnationis doctrinam rejectis erroribus luculenter exponit.
 
 
-[0109B] {#pl.65.0109b}
+[109B] {#pl.65.109b}
 Nil commodius his epistolis subjici potest quam tractatus a Fulgentio in causa Maxentiana elaborati: non illi quidem uno tempore nec continenter scripti, sed propter materiae conjunctionem minime separandi. Horum argumentum ex istius controversiae historia petendum, e qua hic pauca libabimus.
 Quis iste Maxentius et cujas fuerit apud eruditos non satis constat. Neque enim audiendus Usserius, qui illum eumdem esse vult cum Antiocheno Joanne cujus Gennadius in Catalogo meminit, cum nec aetas utriusque nec sententia conveniat. Monachorum certe Scythiae dux fuit sive defensor, iisdem quibus illi sensibus implicatus, non tamen Scytha: eam enim a se opinionem ipsemet amoliri studuit. Abbatis sibi nomen et titulum sumpsit, at id adversariis suis non persuasit, qui tacitum ab ipso monasterii sui nomen itemque abbatis sub quo professionem emisisset invidiose objectaverunt. In Occidente certe natum aut educatum stylus arguit non plane rudis, et genuinam istius aevi Latinitatem referens.
 
 
-[0109C] {#pl.65.0109c}
+[109C] {#pl.65.109c}
 Induxerant autem sibi in animum illi monachi Scythae eorumque fautor Maxentius, haeresim Nestorianam et Eutychianam non satis excludi posse, nisi unus e Trinitate passus assereretur. Multos tamen offendit hujus locutionis novitas, nec conciliorum, nec Leonis Magni, nec ecclesiastici usus auctoritate nixae. Brevique totus Oriens in partes scissus, hanc formulam probantibus aliis, aliis damnantibus. At nihilo segnius Scythae monachi, nihil de vehementia remittere, instigante Maxentio, praefervidi ingenii viro, et in quo moderationem nonnulli desiderarunt, jure an injuria, nihil definio.
 
 
-[0109D] {#pl.65.0109d}
+[109D] {#pl.65.109d}
 Itaque primum ad legatos sub id tempus Constantinopolim ab Hormisda Romano pontifice missos haec causa delata, mox a monachis illos causae suae iniquiores expertis Romam ad ipsum Hormisdam translata est, missique ea de re Romam a monachis legati, quorum Petrus diaconus unus fuit.
 Non est hujus loci referre quem exitum Romae monachorum legatio habuerit, quove pacto illorum doctrina et formula ab Hormisda primum non leviter exagitata, tantumque non haereseos damnata; post, sub Joanne II pontifice, ipsiusmet Joannis et imperatoris assensu, totiusque Ecclesiae conspiratione probata sit. Illud tantum observare nostri est instituti, Scythas monachos omnia sibi Romae infesta nactos, episcoporum Africae in Sardinia exsulantium suffragia sibi conciliare studuisse.
 
 
-[0110A] {#pl.65.0110a}
+[110A] {#pl.65.110a}
 Itaque vertente anno 520 aut 521 reddita est Petri diaconi et sociorum ejus nomine, Datiano, Fulgentio caeterisque confessoribus in Sardinia exsulantibus, quaedam expositio fidei ad epistolae modum concinnata, additis precibus, ut Africani Patres quid de tota hac controversia sentirent rescribere dignarentur. Atque ut qua de re ageretur plenius nossent, suam ipsi sententiam de Christi tum persona, tum gratia accurate exponunt, formulam unus de Trinitate passus est a calumniis vindicant; postremo Pelagium, Coelestium et Julianum simulque Fausti libros anathemate percellunt.
 
 
-[0110B] {#pl.65.0110b}
+[110B] {#pl.65.110b}
 Non defugerunt Africani Patres de fide interrogati de fide respondere, suumque de propositis quaestionibus sensum expromere. Ac de Incarnatione quidem praeclare subtiliterque disputarunt, de illa vero formula, unus de Trinitate passus est, minus acute, cum ejus loco, quasi ejusdem sensus, hanc locutionem usurpent, una de Trinitate persona crucifixa est; quam tamen ita sensu diversam existimabant qui huic formulae unus de Trinitate passus est iniquiores erant, ut cum illam admitterent, hanc funditus repudiarent.
 Atque ut monachorum scriptio magna ex parte in explicando gratiae praedestinationisque mysterio versabatur, sic Africanorum Patrum responsio in iisdem capitibus confirmandis muniendisque multa est. Quod utrique ea de causa opportunum necessariumque putaverunt, quia, delatis Constantinopolim Fausti libris, magnae hinc inter multos exortae lites erant; dum alii Augustini doctrinam quasi novam inauditamque respuerent, alii, in quibus monachi Scythae, strenue illam defenderent, Faustumque vehementer oppugnarent. Ea vero dogmata quo loco habuerint ostendit totius responsionis clausula, in qua sic loquuntur episcopi: Hujus praedestinationis veritatem qua nos ante mundi constitutionem praedestinatos in Christo testatur Apostolus, si quis detrectat cordis credulitate recipere, vel oris confessione proferre, si ante ultimum diem vitae praesentis impietatis suae contumaciam, qua Deo vivo et vero rebellis obsistit, non abjecerit, manifestum est eum non pertinere ad eorum numerum quos Deus in Christo ante mundi constitutionem gratis elegit ac praedestinavit ad regnum
 
 
-[0110D] {#pl.65.0110d}
+[110D] {#pl.65.110d}
 Nec satis fuit Scythis monachis hanc ab Africanis episcopis scriptionem elicuisse, sed cum nihilominus Constantinopoli hae contentiones effervescerent, ipsos Fausti libros ad eos mittendos curaverunt. Quibus Fulgentius egregiam responsionem opposuit septem libris comprehensam, in quibus profundam viri calliditatem detegebat, et infesta catholicae fidei dogmata pondere Scripturarum ac Patrum elidebat. At hujus praestantissimi operis, et inter Fulgentii libros longe praecipui jacturam tandiu dolebunt ecclesiasticae eruditionis amantes, quandiu tanto et tam expetendo thesauro temporum injuria fraudabuntur.
 
 
-[0111A] {#pl.65.0111a}
+[111A] {#pl.65.111a}
 Vix hoc labore defunctus erat Fulgentius, cum Trasimundi morte, quae anno 523 contigit, episcoporum Africanorum mutata sors est. Eos enim Hildericus in catholicam fidem propensior ab exsilio revocatos sedibus suis restituit, ac novorum ipsis episcoporum in demortuorum locum sufficiendorum facultatem concessit.
 Hic reditus aliam Fulgentio vitam, aliorum laborum occasiones attulit.
 In his primum obtinent locum tres de Veritate praedestinationis et gratiae libri ad Joannem, credo, Maxentium et Venerium Constantinopolim missi, quorum tertium Chiffletius Jesuita, vir de litteris ac de Fulgentio praesertim bene meritus, primus publici juris fecit.
 
 
-[0111B] {#pl.65.0111b}
+[111B] {#pl.65.111b}
 Addiderunt episcopi ante exsules, tum vero in patriam reduces, egregiam epistolam ad eosdem Joannem et Venerium, in qua praecipua Christianae gratiae dogmata ad Augustini mentem et placita diligenter exponunt; hos autem libros in concilio Parisiensi anni 823 et Aquisgranensi anni 836 laudatos reperies.
 Ex prolixo in Fabianum opere duodecim libros complexo nonnulla demum excerpta, sed longiuscula Chiffletius edidit. Erat autem Fabianus non mediocris nominis Arianus, qui cum Fulgentio alicubi congressus, sparsis super eo colloquio falsis rumoribus, eorum refellendorum ipsi necessitatem attulit.
 
 
-[0111C] {#pl.65.0111c}
+[111C] {#pl.65.111c}
 Ad idem tempus referri debet scriptus ad Victorem liber adversus Fastidiosum. Hic quondam catholicus, imo monachus, et in monasterio presbyterii dignitatem adeptus, carnis illecebris turpissime victus, professionem primum, mox fidem quoque penitus abjecerat, et ad Arianos defecerat. Hujus ergo sermonem sibi a Victore missum refellens Fulgentius neutiquam consequens esse docet ex essentiali Patris et Filii et Spiritus sancti conjunctione, ut simul cum Filio Pater et Spiritus sanctus humanae se naturae copularint.
 Postremus Fulgentii labor ille est quo Regini comitis rogatu duo explicare statuerat: primum quid de controversia nuper inter Alexandrinos Eutychianos exorta sentiendum esset, utrum Christi corpus statim ab Incarnatione corruptionis expers exstitisset, an tale demum post resurrectionem factum fuisset; deinde quid militari viro servandum ad retinendam colendamque in eo vitae genere pietatem. At necdum absoluta priori hujus operis parte ad coeleste regnum evocatus est.
 
 
-[0111D] {#pl.65.0111d}
+[111D] {#pl.65.111d}
 Post ejus mortem (ita flagitante Regino) Ferrandus diaconus inchoatum opus absolvit, multis prius indignum se professus qui Fulgentii successor haberetur. Nunquid, inquit, sic repletus sum sapientia sicut ille? Nunquid eadem mihi facultas eloquii? Nunquid similis mihi data est auctoritas dignitatis? Aut vel ipsa saltem conversationis innocentia talis est mihi?
 
 
-[0112A] {#pl.65.0112a}
+[112A] {#pl.65.112a}
 Superiores Fulgentii lucubrationes ut potuimus certis temporibus assignavimus. Sunt aliae in quibus idem praestare non licuit, in quibus primum occurrit egregius tractatus de Fide ad Petrum. Erat autem Petrus non diaconus, ut perperam in titulo hactenus dictus est, non monachus, ut a Blondello (De Primatu p. 412) primum, post incaute a Noricio creditus est, sed vir militaris, qui Hierosolymam profecturus, et ne quid sibi haereticae pravitatis subreperet metuens, fidei regulam a Fulgentio flagitarat. Hujus ergo pietati morem gesturus Fulgentius, sed temporis exclusus angustiis, post uberiorem de Trinitate, Incarnatione, angelorum et hominum creatione lapsuque, ac variis aliis capitibus disputationem; ad extremum fidei dogmata quadraginta articulis astringit, quibus quisquis obloqui ausus fuerit, eum pro haeretico habendum denuntiat. Haec illa est, opinor, fidei regula quam sibi a Fulgentio mitti Ferrandus postulaverat, et quam eodem nomine designat Isidorus. Diu tamen ille tractatus Augustini operibus admixtus est; at postmodum variis argumentis, ac praesertim styli colore Fulgentio eruditorum consensu restitutus, imo sub ejus nomine dudum a Bertramo laudatus est. In Sardinia scriptum putat Noricius, propter eam quam in operis calce habet persecutionum mentionem; sed non satis firma conjectura. Potuit enim et praeteritarum meminisse, et futuras animo praesagire.
 
 
-[0112B] {#pl.65.0112b}
+[112B] {#pl.65.112b}
 Incerti temporis tractatibus accenseri debent tum libellus de Trinitate ad Felicem notarium, tum de Incarnatione Filii Dei ad Scarilam.
 
 
-[0112C] {#pl.65.0112c}
+[112C] {#pl.65.112c}
 Priori occasionem dedit Felicis postulatio, qui haereticorum convictui ac sermonibus expositus, nec satis ad illos refellendos instructus, a Fulgentio doceri voluit quo pacto illis resisti possit. Cui tam pio desiderio obsecutus Fulgentius, non modo catholicam de Trinitate fidem adversus Arianorum argumenta egregie defendit, sed de aliis quoque fidei capitibus praeclare disseruit. In hoc opere cujusdam Patris loca tacito nomine laudata reperies, quorum pleraque saltem Augustini sunt.
 Alterius operis argumentum sic narrat ipse Fulgentius, ipsiusmet Scarilae verbis: Dum ad mensam, inquit, Christiani catholicae Ecclesiae filii Eventi de Dei Incarnatione locutio nasceretur, unus ex convivis hoc de Incarnatione asseruit, quoniam non Deus Pater carnem induit, sed solum Dei Filius. Et alius dixit: Ipse Deus qui unus est in tribus dignatus est carnem assumere, ut nostram servitutem, qua per transgressionem patris nostri Adae obligati detinebamur, ad libertatem perduceret. Hujus concertationis arbitrum placuit eligi Fulgentium, quem affluenti lumine donatum noverant. Addita est alia de vilium et noxiorum animalium, qualia sunt muscae et scorpiones, procreatione quaestio, quam convivarum nonnulli Deo abjudicabant, alii asserebant.
 
 
-[0112D] {#pl.65.0112d}
+[112D] {#pl.65.112d}
 De utroque ergo capite praeclare Fulgentius disputat hoc tractatu cui titulus est de Incarnatione et vilium animalium Auctore ad Scarilam.
 
 
-[0113A] {#pl.65.0113a}
+[113A] {#pl.65.113a}
 Duae supersunt ad Ferrandum diaconum epistolae eu libri, quorum primo Fulgentius respondet propositis a Ferrando quaestionibus de servi Aethiopis baptismo. Is omnibus catechumenorum officiis egregie functus, mox lethali morbo correptus in extremo pene halitu ad baptismi locum delatus est, ibique sine voce, sine motu, ministris quasi pro infante respondentibus, mente absentissimus baptismum acceperat, statimque sine eucharistiae participatione excesserat e vivis. Hinc duplex Ferrando scrupulus obortus est. Primum an adulto sufficere ad salutem posset aliena confessio; deinde an qui accepto sacramento baptismi mortis velocitate praepediti carnem Domini manducare non potuerunt, salutis compotes esse possent, cum nota fidelibus essent verba Salvatoris, Nisi manducaveritis carnem Filii hominis et biberitis ejus sanguinem, non habebitis vitam in vobis. Doceri ergo studebat Ferrandus super isto capite, utrum noceat, quantum noceat, an omnino nihil noceat, si quis baptizatus in nomine Trinitatis sacro cibo potuque fraudetur.
 
 
-[0113B] {#pl.65.0113b}
+[113B] {#pl.65.113b}
 Duplicem hanc quaestionem separatim Fulgentius expendit: ac priori quidem respondet, sincerum baptismi desiderium prius habitum sufficere, dummodo adhuc vivo, tametsi nihil sentienti, baptismus conferatur; alteri vero, nemini baptizatorum fraudi esse quod morte praeventus eucharistiae particeps esse nequiverit, cum per ipsum baptismum, si minus sacramento, saltem re sacramenti donatus sit. Eam enim vim esse baptismi, ut corpori nos cujus caput est Christus inserat, ac verum ejus membrum efficiat: quae incorporatio ipso eucharistiae sacramento significetur.
 
 
-[0113C] {#pl.65.0113c}
+[113C] {#pl.65.113c}
 Altero ad Ferrandum scripto, propositis ab ipso quatuor de Trinitate quaestionibus respondet, et uni de duobus calicibus in coena datis: quod propterea de Quinque Quaestionibus inscribitur.
 Atque haec de Fulgentii scriptis quae librorum aut epistolarum nomine censentur. Addendum aliquid de sermonibus quos magno numero vel scriptos ab eo, vel dictatos oportuit sive ab ipsomet, sive ab aliis pronuntiandos.
 Ex eorum numero sunt qui has inscriptiones praeferunt: De Dispensatoribus Domini, p. 546. De Duplici Nativitate Christi Domini, p. 551. De Sancto Stephano protomartyre, p. 555. De Epiphania deque Innocentum caede, p. 558. De Caritate Dei et proximi, p. 563. De sancto Cypriano, p. 566. Hi sancto Fulgentio plane digni.
 
 
-[0113D] {#pl.65.0113d}
+[113D] {#pl.65.113d}
 Sermo de sancto Vincentio, p. 570, ὁμοιοπτώτοις ita luxuriat, ut licet haec figura satis fuerit Fulgentio familiaris, eum tamen alteri libentius quam Fulgentio tribuerim.
 Sermonis de loco Micheae, quem habes hujus editionis p. 572, clausula his verbis expressa, conversi ad Dominum, Augustinum mire redolet: non indignus ille adeo Fulgentio; nec item qui de Latrone, p. 567, et qui de Pentecoste inscribitur, p. 569.
 
 
-[0114A] {#pl.65.0114a}
+[114A] {#pl.65.114a}
 De duobus ad calcem additis, p. 664, quid sentiendum peculiari nota lectorem monuere qui huic editioni praefuerunt.
 In appendicem conjecti sunt varii, quorum nonnulli Augustini sunt, quidam Chrysologi, alii antiqui auctoris Africani, sed perperam omnes Fulgentio tributi.
 Miras porro pugnas edit Theophylus Raynaudus ut librum de Praedestinatione et Gratia in appendicem pridem conjectum asserat Fulgentio, quasi in Sardinia scriptum. At potior multo Bellarmini, Possevini, Lovaniensiumque doctorum auctoritas hoc opus Fulgentio abjudicantium, imo suspecti auctoris esse contendentium. Parum certe verisimile est ut post librum hoc titulo scriptum, tribus aliis a se scriptis eumdem pene titulum indidisset.
 
 
-[0114B] {#pl.65.0114b}
+[114B] {#pl.65.114b}
 Ex his colligi licet Fulgentii opera tritariam pro trium temporum ratione dividi posse.
 Primum temporis spatium illud est quod a primo in Africam ab exsilio reditu ad secundum exsilium fluxit: huic assignanda sunt ex ante dictis opera sequentia:
 Contra Arianos liber unus, ad decem objectiones decem responsiones continens, p. 51.
@@ -187,7 +186,7 @@ Ad Trasimundum libri tres, p. 69.
 Secundum spatium totum secundi exsilii tempus complectitur: cui ascribenda sunt opera quae sequuntur:
 
 
-[0114C] {#pl.65.0114c}
+[114C] {#pl.65.114c}
 Ad Monimum libri tres, p. 3.
 De Remissione peccatorum ad Euthymium libri duo, p. 360.
 Ad Probam epistolae duae: quarum prima est de Virginitate et Humilitate, p. 163; altera de Oratione et Compunctione cordis, p. 177.
@@ -198,7 +197,7 @@ Ad Eugyppium abbatem de Caritate una, p. 182.
 Ad Venantiam de Recta Poenitentia una, p. 190.
 
 
-[0114D] {#pl.65.0114d}
+[114D] {#pl.65.114d}
 Tractatus de Fide ad Donatum, p. 197.
 Fulgentii et aliorum quorumdam episcoporum Africanorum, ad Petrum diaconum et alios qui ex Oriente in causa fidei Romam missi sunt, de Incarnatione et Gratia Domini nostri Jesu Christi liber seu epistola 17, p. 286.
 Tertium tempus, a secundo in Africam reditu post Trasimundi mortem ad vitae Fulgentii finem extenditur; huic assignanda sunt illa:
@@ -207,7 +206,7 @@ Epistola episcoporum Africanorum de gratia Dei et humano arbitrio ad Joannem et 
 Contra Fabianum libri duodecim quorum fragmenta exstant, p. 577.
 
 
-[0115A] {#pl.65.0115a}
+[115A] {#pl.65.115a}
 Contra sermonem Fastidiosi Ariani ad Victorem liber unus, p. 340.
 Epistola ad Reginum, p. 323.
 Incerti sunt temporis opera sequentia.
@@ -219,14 +218,14 @@ Ejusdem ad eum Ferrandum de quinque quaestionibus, p. 229.
 Atque hae quidem e Fulgentii laboribus reliquiae adhuc supersunt. Caeterum multo plura ab illo scripta non conjecturis modo, sed certis indiciis constat. Nam praeter eximium illud contra Faustum opus, quod alicubi fortasse in bibliothecarum angulis delitescit, sunt alia quorum inveniendorum vix ulla spes est.
 
 
-[0115B] {#pl.65.0115b}
+[115B] {#pl.65.115b}
 Primum nuspiam exstat vera illa responsio adversus Pintam, quam tamen ab ipso scriptam constat.
 Nuspiam exstat liber Altercationis quo de fide cum Trasimundo rege disputavit, a sancto Isidoro memoratus.
 Nuspiam exstat liber de Spiritu sancto ad Abragilam, quo multis Scripturarum locis Spiritum sanctum unum cum Patre et Filio Deum probabat.
 Nuspiam exstat praeclara epistola ad Carthaginenses, sublimi, ut habet ipsius Vitae scriptor, exhortatione perspicua, ubi pene cunctos dolos et fallacia blandimenta, quibus infelices animae seducebantur ad mortem, gravissima conquestione digessit.
 
 
-[0115C] {#pl.65.0115c}
+[115C] {#pl.65.115c}
 Nuspiam exstant duo de Jejunio et Oratione libri quos ad Probam ab eo scriptos constat.
 Nuspiam exstant duae ad Stephaniam nobilem feminam et suo et episcoporum nomine in Sardinia scriptae. Ex quibus locum Arianus quidam in suum sermonem transtulerat.
 Nuspiam exstat epistola ab ipso scripta ad quemdam Joannem episcopum; qua luculenter probabat criminum reum saeculari judici non esse tradendum.
@@ -234,412 +233,412 @@ Nuspiam exstant libri decem ad Fabianum, ex quibus nonnisi fragmenta supersunt.
 Haec de operibus Fulgentii praefari visum. De quibus quis fuerit antiquorum sensus ex Isidoro sciri potest, a quo dicitur in Scripturis divinis copiose eruditus, in loquendo dulcis, in disserendo subtilis. Eruditis certe noni saeculi viris non leve studium fuit magnas ex ipso lacinias excerpendi; tota vero Ecclesia Lugdunensis hoc ipsum elogio dignatur: Beatus antistes et gloriosus confessor, qui ob admiranda et veneranda scripta semper ab Ecclesia fideliter receptus, et inter scriptores ecclesiasticos laudabiliter numeratus est.
 
 
-[0115D] {#pl.65.0115d}
+[115D] {#pl.65.115d}
 Est certe singularis in ipso vis ingenii, non vulgari suavitate condita. Sunt tamen qui ipsum astrictiorem vellent et in iisdem sententiis versandis repetendisque minus crebrum. At hoc ipso sensus suos altius animis et clarius infigit.
 
 
-[0116A] {#pl.65.0116a}
+[116A] {#pl.65.116a}
 His praenotatis, ea nunc breviter indicanda quae postremam hanc editionem commendant.
 Primum non parvi referre visum est omnia summi viri scripta separatim jam haberi posse, nec ut antea vel in variis demum voluminibus dispersa reperiri, vel in immensum postremae Patrum Bibliothecae pelagus immersa latere.
 Deinde, quod majoris etiam momenti est, cum in caeteris editionibus, dum errata priorum posteriores inconsulte sequerentur, mendarum numerus auctus potius esset quam imminutus, in hac certe in iis emendandis repurgandisque multum laboris impensum est, multa sensu plane carentia in integrum restituta: cujus curae fidem faciunt appositae ad paginarum calcem notulae. Atque utinam in hoc labore amplius progredi licuisset, eaque mss. copia praesto fuisset, quibus permulta quae obscura manserant illustrari potuissent! Est tamen aliquid caeteris in hac emendandi diligentia praeivisse, eosque ad hanc operam majoribus adjumentis praestandam excitasse.
 
 
-[0116B] {#pl.65.0116b}
+[116B] {#pl.65.116b}
 Capitum partitiones aliquoties immutatas lector offendet, sed mutationis causam facile deprehendet: tanta enim incuria sectiones illae olim factae fuerant, ut non raro eadem periodo in duas partes scissa, prior praecedentis capitis clausulam, altera sequentis exordium faceret, ac sic tota sententia lucis prorsus et intellectus expers esset.
 Sicubi vero operum tituli nonnihil vel mutati, vel aucti, tum vel ratio simul addita, ne temere factum videri possit; quod animadvertere est in tractatu de Fide ad Petrum, ubi expunctum recte diaconi nomen novumque additum titulum in nota probatum est ex ipso Fulgentio; vel si hoc quandoque praetermissum est, ipsa se legentibus ratio prodet, et quasi in oculos incurret. Sic enim libro de Incarnatione Filii Dei additum est in titulo et vilium animalium auctore; tum quia istius operis pars fere dimidia in hoc argumento versabatur, tum quia clarius hac accessione tractatus ille ab alio distinguebatur hunc titulum praeferente, de Incarnatione et Gratia.
 
 
-[0116C] {#pl.65.0116c}
+[116C] {#pl.65.116c}
 Erunt forte qui mirentur ex mediocri volumine tot opera in appendicem relegata. Sed id non sine justis evidentibusque causis factum in cujusque operis fronte demonstratum est; nec id privato judicio tentatum, sed eruditorum suffragiis diligenter expensis.
 
 
-[0116D] {#pl.65.0116d}
+[116D] {#pl.65.116d}
 De duobus sermonibus additis et quid videretur expositum, et res tota ad lectorum arbitrium remissa est.
 Additus est mss. impressorumque codicum ex quibus haec editio emendata est index ad hujus voluminis calcem.
 Nec omittendum hic est debitum Chiffletio Jesuitae eximiae eruditionis viro, grati animi testimonium, ob singulare ejus de Fulgentio et de hac praesertim editione meritum. Quas enim ex variis olim codicibus bibliothecae Cartusiae ad Portas exscripserat variantes in omnia fere Fulgentii opera lectiones, eas ille benignissime cum iis communicavit qui postremae isti editioni emendandae operam dabant: ex quibus illi quae excudenda restabant Fulgentii scripta correxerunt, serius acceptas in variarum lectionum syllabum accurate retulerunt.
 
 
-[0117A] {#pl.65.0117a}
+[117A] {#pl.65.117a}
 Haec sunt quae ad publicam utilitatem promovendam vel tentata, vel effecta sunt. Quae si minus rerum ipsarum pretio, voluntatis certe ac studii merito, aequis judicibus probatum iri non immerito sperare nobis videmur.
 
 ### S. FULGENTII EPISCOPI RUSPENSIS VITA, A quodam ejus discipulo conscripta AD FELICIANUM EPISCOPUM SANCTI FULGENTII SUCCESSOREM.
 
 
-[0118A] {#pl.65.0118a}
+[118A] {#pl.65.118a}
 S. FULGENTII EPISCOPI RUSPENSIS VITA, A 1 quodam ejus discipulo conscripta AD FELICIANUM EPISCOPUM SANCTI FULGENTII SUCCESSOREM.
 
 ### PROLOGUS. Duo doctoribus catholicae Ecclesiae necessaria, vita bona et sana doctrina. B. Fulgentius praecessor Feliciani episcopi.
 
 
-[0117A] {#pl.65.0117a}
+[117A] {#pl.65.117a.2}
 PROLOGUS. Duo doctoribus catholicae Ecclesiae necessaria, vita bona et sana doctrina. B. Fulgentius praecessor Feliciani episcopi.
 
 
-[0117B] {#pl.65.0117b}
+[117B] {#pl.65.117b}
 1. Omnis Novi Testamenti fidelissimus dispensator, in quo loquitur Christus, sancte Pater Feliciane, ut exemplo suo credendum sibi facile persuadeat, operum bonorum curam maximam gerit, et quidquid aliis faciendum dicit, ipse primitus facit. Sine causa quippe nititur docere sapienter, nisi vixerit innocenter. Duo igitur Ecclesiae catholicae doctoribus necessaria judicantur: vita bona et sana doctrina. Vita enim bona commendat sapienter docentem, doctrina sana ornat bene viventem. Vita bona facit amabilem, doctrina sana laudabilem. Vita bona continuo creditur imitanda, doctrina sana nunquam judicatur esse repudianda. Vita bona tollit occasiones detrahentibus, doctrina sana resistit contradicentibus. Propterea mihi diutissime beati Fulgentii pontificis (tui scilicet praecessoris, a quo simul nutriti sumus), et nomen et gratiam cogitanti, dum frequenter ante oculos cordis mei magister egregius versaretur, dolebam tanti viri solatio caruisse populos Africanos. Et quamvis ille gaudiis coelestibus oblectandus ad meliora migraverit, apud nos tamen modo similem deesse doctorem, sapientiae ejus bene conscius suspirabam.
 
 
-[0117C] {#pl.65.0117c}
+[117C] {#pl.65.117c}
 2. Dabatur sane flebili recordationi quaedam respiratio, quotiens dulcissimos libros ejus, aut epistolas, aut quos dedit populo praesente sermones, vel ego legebam, vel legentes alios audiebam. Verumtamen in illis praeclaris opusculis ingenium viri sapientiamque posse agnosci tacitus considerabam: cujus autem justitiae, probitatis et misericordiae fuerit, et quomodo laudabiliter vitam suam (quod tu bene nosti) cum familiaribus suis transegerit, sicut docuit vivens, scire plerosque non dubitabam, latere tamen plurimos sentiebam. In posterum vero, ne oblivione longa conversationis ejus bona nescirentur, semper et vehementius formidabam. Dixi ergo diu cogitans: Ecce fulget beati Fulgentii sana doctrina, quoniam leguntur ab omnibus libri ejus. Quasi ille loquitur, quando codex ejus titulatus nomine legitur: qui autem fiet ut similiter nota sit omnibus vita ejus bona? Quandiu vivunt adhuc qui noverunt eum vel a certissimis testibus aliquid de ejus virtutibus audierunt, potest illi praesens memoria verum testimonium perhibere. Quid aget ventura progenies? Quid in transmarinis partibus longe constituta fidelium turba? Cum pervenerint ad notitiam lectionis, in qua idem beatissimus pontifex absens loquitur, mortuus vivit, admirabuntur profecto sapientiam: unde cognoscent innocentiam? Sicut ergo clara est ejus doctrina, sic clarior fiat etiam vita. Loquamur et narremus fratribus nostris quomodo tantus pontifex vixerit.
 
 
-[0118B] {#pl.65.0118b}
+[118B] {#pl.65.118b}
 3. Nec timendum est ne minore facundia sacerdotem, qui per universas orbis Ecclesias magnum nomen obtinuit, ego faciam parvum. Cujuslibet enim sit meriti oratio mea, nec augere poterit tanti viri merita, nec minuere: sed proficere tantummodo ad testimonium caritatis, in qua illi semper inhaerere desiderans, salutiferis ejus monitis ad suscipiendam professionem monachorum conversus, in illo parvissimo monasterio quod sibi apud Sardiniam pro Christi nomine relegatus effecerat, ubi jam tu presbyter 2 habitas, diebus ac noctibus, ante eum positus vixi, quando me super mel et favum dulciora coelestis ejus eloquii flumina frequenter 3 irrigabant. Et nisi sterilitas arentis ingenii praepediret, centesimum fructum gleba nostri pectoris attulisset. Sed indignus ego de tanta plenitudine vix exiguam capere valui portionem. Tuae tamen paternitatis orationibus fretus, libelli praesentis laborem suscipere cogitavi: in quo omnia quae memoriter nobis audientibus ipse referebat, et illa insuper quae oculis nostris aspeximus, aut ut jam positi in doctrina illius quemadmodum sint gesta non ignoramus, breviter explicabo: notam falsitatis incurrere nullatenus timens, cuncta quippe senilem tuam paternitatem minime latent. Nec tibi nunc aliqua quasi nescienti dicuntur, sed tuo potius testimonio confirmanda simpliciter 4 digeruntur.
 
 ### CAPUT PRIMUM. Genus Fulgentii. Mariana mater Fulgentii. Fulgentii institutio. Paternam domum gubernat. Procurator ordinatur.
 
 
-[0118D] {#pl.65.0118d}
+[118D] {#pl.65.118d}
 CAPUT PRIMUM. Genus Fulgentii. Mariana mater Fulgentii. Fulgentii institutio. Paternam domum gubernat. Procurator ordinatur.
 4. Beatus igitur et vere Fulgentius, nobili secundum carnem genere procreatus, parentes habuit ex numero Carthaginensium senatorum. Avus 5 enim ejus nomine Gordianus, dum rex 6 Geysericus memoratam Carthaginem victor invadens, senatores plurimos, imo cunctos, amissis omnibus bonis, ad Italiam navigare compelleret, inter caeteros etiam ipse impositam peregrinationem libenti voluntate suscepit: volens saltem facultatibus perditis, non perdere libertatem (Vide lib. I B. Victoris de Persecutione Vandalorum) . Post cujus obitum duo ex filiis ejus, spe recuperandae haereditatis, Africanam provinciam repetentes, manere 7 tamen intra Carthaginem minime potuerunt, domo propria donata sacerdotibus Arianis. Sed possessionibus suis ex parte per auctoritatem regiam repetitis 8 ad Bizacium perrexerunt. Ibique in Tellepte civitate unus eorum nomine Claudius, ex conjuge nomine 9 Mariana, Christiana scilicet et honesta femina, istum, cui tanta gloria debebatur, feliciter genuit; eumque statim, quasi 10 praescius qualis esset futurus, Fulgentium nominavit. Quem religiosa mater moriente celeriter patre Graecis litteris imbuendum primitus tradidit: et quandiu totum simul Homerum memoriter reddidisset, Menandri quoque multa percurreret; nihil de Latinis permisit litteris edoceri: volens eum peregrinae linguae teneris adhuc annis percipere notionem, quo facilius posset, victurus inter Afros, locutionem Graecam, servatis aspirationibus, tanquam ibi nutritus exprimere.
 
 
-[0119B] {#pl.65.0119b}
+[119B] {#pl.65.119b}
 5. Nec fefellit matrem piam cauta provisio. Sic enim quotiens ei Graece loqui placebat, post longam 11 desuetudinem locutionis ejus et lectionis, non inconditis sonis verba proferebat, ut quasi quotidie inter Graecos habitare putaretur. Litterarum proinde Graecarum percepta scientia, Latinis litteris (quas magistri ludi docere consueverunt) in domo edoctus, artis etiam grammaticae traditur auditorio: magnitudine ingenii cuncta sibi tradita memoriter et veraciter retinens. Inde tamen domesticorum negotiorum urgente necessitate cito sublatus, paternae domus gubernationem suscepit adolescens, ita se maternis imperiis subdens, ut ibi quoque Christi existeret imitator, de quo sacra Evangelia contestantur, Et erat subditus illis (Luc. II, 51) , id est parentibus. Gaudebat venerabilis mater, et praeclara indole sapientis filii moerorem viri amissi consolabatur. Coeperat in illa familia esse, qui amicis obsequium benevolus redderet, inimicos 12 rationabiliter repelleret, servos mansuetus et severus regeret et corrigeret, patrimonium diligens coleret, sublimioribus potestatibus carissimus fieret. Cujus rei gratia, crescente per singulos dies fama ejus, repente procurator ordinatur, hinc initium sumens imperandi, et consulendi, ac gubernandi quamplurimos.
 
 ### CAPUT II. Felicitas monachorum.
 
 
-[0120A] {#pl.65.0120a}
+[120A] {#pl.65.120a}
 CAPUT II. Felicitas monachorum.
 6. Accepta tamen hac potestate dum clementer utitur, et neminem laedere pro ingenita sibi pietate ( al. bonitate) desiderat, atque in exigendis pensionibus crudelitatem jubetur exercere, coepit saecularium negotiorum gravis apparere sarcina, et displicere felicitas vana; paulatimque laudabili patientia succedente, coepit vitae spiritalis amor exsurgere, desiderium lectionis insuper, et orationis indefessum crescere studium. Monasteriorum proinde suavissimos greges frequentius visitans, servorum Dei mores propositumque discebat. Inter abstinentes, nulla esse gaudia saeculi, sed nulla esse etiam taedia sentiebat. In summa abstinentia viventes, videbat neminem calumniatorem timere, sed se invicem diligere. Considerabat etiam multos adolescentes perpetuae continentiae deditos, ab omni posse abstinere concubitu. Talibus apud semetipsum cogitationibus fluctuabat, atque in haec verba prorumpens, Cur obsecro, aiebat, sine spe futurorum bonorum laboramus in saeculo? Quid nobis aliquando praestare poterit mundus? Si gaudere desideramus, licet sit melius bene flere, quam male gaudere: quanto melius tamen gaudent quorum sic in Deum tranquilla est conscientia, quos minime terret exactoris improbi violentia, qui nihil timent nisi peccata, nihil agunt nisi unde possunt divina implere mandata! Non fatigantur publicis excursibus, non damna rei familiaris coguntur aut flere miserabiliter, aut timere deformiter. Operantes manibus suis non adversantur utilitatibus alienis: vivunt inter sese pacifici, sobrii, mites, humiles atque concordes. Nulla illis cura libidinis: imo magna sollicitudo et jugis custodia castitatis. Imitemur tam laudabiles viros, arripiamus hanc bene vivendi constantiam. Sit nobis utile quod revelante gratia meruimus meliora cognoscere. Abjiciamus pristinos mores, et mutemus labores. Nitebamur prius inter amicos nobiles apparere nobiliores, nitamur modo inter servos Dei pauperes effici pauperiores. Si coacti sumus exigere debitores, conemur modo convertere peccatores. Solet etiam de publicis exactoribus efficere Christus Dominus noster magistros Ecclesiae: de telonio enim vocatus est Matthaeus, ut apostolus fieret. Neque nos 13 huic honori personam convenire credimus nostram: sed si ille, deposito officio exactionis, accepit officium praedicationis, mihi non licebit, post depositam procurationem, poenitentis assumere lamentationem? Refugium nostrum Deus est. Nulla de aetatis imbecillitate nascatur excusatio: potens est quippe Deus, qui dat continentiam tantis adolescentibus, quos videmus in 14 monasteriis vivere, mihi quoque peccatori similem gratiam donare.
 
 ### CAPUT III. Meditatur monasticam vitam. B. Augustinum legens convertitur.
 
 
-[0121A] {#pl.65.0121a}
+[121A] {#pl.65.121a}
 CAPUT III. Meditatur monasticam vitam. B. Augustinum legens convertitur.
 7. Post haec verba diutius in suo pectore ruminata, decrevit, Spiritu sancto revelante, saecularibus omnino renuntiare deliciis, et illius vitae socius fieri quam laudabat. Prius tamen cogitans ne subita mutatio mentem simul corpusque perturbans, inter ipsa conversionis initia, gravissimum sibi vel impedimentum vel scandalum gigneret, occulte arripuit rara exercere jejunia; dehinc paululum progrediens, antiquorum sodalium tentabat vitare consortia. Segregatus frequenter a turbis, in possessione propria, nescientibus parentibus et clientibus, quasi propter actionis laborem tristis sedebat, et ibi orabat, legebat, jejunabat, epularumque immoderatam copiam minuebat, ad balneas penitus non accedens; et sub ipsa adhuc professione laica, plenus jam monachus conversabatur. Stupebant omnes qui noverant eum, 15 delicati viri mirabilem parcimoniam, causamque mutationis hujus interpretabantur ex angustia natam pusillanimitatis. Apud illum vero per singulos dies amor sanctae professionis et mortificationis impensior cura crescebat.
 
 
-[0121B] {#pl.65.0121b}
+[121B] {#pl.65.121b}
 8. Aliquando igitur ubi omnia quae sibi dura videbantur expertus, adjutorio gratiae spiritalis voluntati suae sensit suppetere facultatem, beati Augustini exponentis tricesimum sextum psalmum disputatione commonitus et compunctus, publicare suum statuit votum: mutare gestiens habitum, ne vel amicabiliter ad se venientes pati cogeretur, cum quibus diu saeculariter 16 vixerat. Cogitabat autem vir prudentissimus conversionem sui cordis sibi soli utilem futuram, si latere potuisset; publicatam vero, multis aliis exemplum bonum dimittendi peccata pristina praestituram. Quis enim mediocris aut pauper fieri monachus erubesceret, dum Fulgentium videret genuini fastus arrogantia recedente, duras abstinentiae vias patientiae gressibus ambulantem?
 
 ### CAPUT IV. Ad Faustum episcopum se confert. Fit monachus. Imitantur . . . alii exemplum ejus.
 
 
-[0121C] {#pl.65.0121c}
+[121C] {#pl.65.121c}
 CAPUT IV. Ad Faustum episcopum se confert. Fit monachus. Imitantur . . . alii exemplum ejus.
 9. Fuit autem tunc temporis episcopus quidam laudabiliter praedicandus, nomine Faustus, qui pro fide catholica non longe a cathedra sua jussus fuerat relegari. De multis enim sacerdotibus hoc 17 Hunerici tyranni persecutoris astuta malignitas ordinaverat, ut juxta patriam propriam peregrinationis incommodum sustinentes, ad negandum Deum facile flecterentur. In eodem proinde loco ubi relegatus tenebatur, monasterium sibi construxerat, in quo spiritaliter vivens, apud omnes Christianos honorabiliter habebatur. Ad hunc ergo sanctus Fulgentius (fuit quippe ei notissimus) alacriter venit, eique votum sui cordis fideliter indicavit. 18 Ille autem sciens saecularem omnino juvenem, verebatur talia credere pollicenti, dicens ei, Quare, fili, mentiris, ut servos Dei fallere delecteris? Tune eris monachus, aut antiquam deliciarum tuarum consuetudinem sic repente mutabis, ut escarum vilium negligentior apparatus, et vestium sordidarum 19 tuum animum non offendat abjectio? Prius est, ut sis saltem laicus minus deliciosus, et tunc forsitan credibile putabo, quod renuntiare saeculo aut velis, aut valeas. Ad haec ille juvenis magis ac magis inflammatus, repellentis manum suppliciter osculatus, sic oculis in terram depositis precabatur: Potens est, domine pater, dare volenti facultatem, qui nolenti tribuit voluntatem. Permitte me tantum tuis inhaerere vestigiis; aperi mihi januam monasterii, praebe sanctae aedificationis adjutorium, fac me unum de discipulis tuis: et Deus novit quomodo me liberet ab iniquitatibus meis. Haec audiens beatissimus senex, gravissimum putavit supplicantem diutius spernere; tandemque flexus ad consentiendum, Mane, inquit, nobiscum, fili, sicut vis: experiamur paucis diebus, utrum verbis facta concordent. Utinam superfluus sit timor meus, et professio tua inveniatur stabilis!
 
 
-[0122B] {#pl.65.0122b}
+[122B] {#pl.65.122b}
 10. Postquam igitur supplicanti consensum praebuit sanctus Faustus episcopus, sonuit illico per affines et notos, Fulgentium monachum factum. Gratulabantur boni, confundebantur mali. Quosdam faciebat vita ejus transacta in deliciis desperare; quosdam singularis ingenii notissima scientia magnum aliquid suadebat de profectu ejus velociter sperare. Quidam vero familiares ejus, quibus ab infantia carissimus amicus et fidelissimus fuerat, eum imitari cupientes, ipsi quoque saeculum contempserunt, et se monasteriorum gregibus mortificata voluntate junxerunt.
 
 ### CAPUT V. Mater ejus proposito excruciatur. Matri illum videndi copia negatur. Constantia Fulgentii.
 
 
-[0122C] {#pl.65.0122c}
+[122C] {#pl.65.122c}
 CAPUT V. Mater ejus proposito excruciatur. Matri illum videndi copia negatur. Constantia Fulgentii.
 11. Audit hoc mater referentibus multis, ad consortia monachorum fugisse Fulgentium, totiusque domus regendae atque gubernandae curam penitus dimisisse, nec omnino jam posse de tali proposito revocari. Turbatur, expavescit, et amoris nimii desiderio concitante, quasi jam Fulgentius moreretur (quamvis bene moreretur, qui sic moriebatur), coelum nimiis lamentationibus pulsat, et sicut solent matres in funeribus filiorum, modum nescit habere lacrymarum. Rapitur inconsideratis cursibus ad monasterium furibunda, contumeliis et conviciis sanctum Faustum nihil dubitans aggreditur. Redde, inquiens, filium matri, redde dominum servis. Sacerdotes semper multa beneficia viduis praestant, quare nunc domus viduae per te perit? Cui patienter ( al. sapienter) respondebat episcopus: Si tu mihi filium tulisses, ego te, mulier, deberem quantum dolor imperaret arguere; modo tu mihi juste contumeliam facis, quia ego tibi filium tuli. Quando enim tibi displicet quia serviturus est Christo, bene facis contumelias inferens Fausto. Sub his etiam sermonibus equanimiter tolerans, et 20 affabiliter arridens, videndi saltem filium nullam prorsus dat licentiam. Illa sciens quantum diligeretur a filio, magnis ante januam monasterii clamoribus ejulabat; et Fulgentii nomen frequentius inclamans, desolationem suam miserabiliter allegabat.
 
 
-[0123A] {#pl.65.0123a}
+[123A] {#pl.65.123a}
 12. Haec prima beatum Fulgentium tentatio multis viribus impulit, dum 21 suam genitricem, quam semper amaverat, cui maxima devotione servierat, audiret suis auribus flere. Sursum tamen corde positus, audiebat, et non audiebat; nec illius preces advertere dignum putabat, quia pietatem solitam religiosa crudelitate vincebat. Ibi jam futurae patientiae in laboribus multis exemplum fidelissimum praebebat, et similis ebrio per spiritalem gratiam factus, utrum mater esset quodammodo ignorabat. Hic eum beatus Faustus episcopus ex toto corde conversum primitus approbavit, et cum gaudio caeteris fratribus dixit. Facile poterit hic juvenis tolerare quemcunque imposuerimus laborem, qui potest maternum jam despicere dolorem. Illa mater dum se plangere saepius, nec ad se filium prodire cognosceret, in eodem loco eum jam non esse credebat; quia si ibi esset, 22 non ferre posse dolorem matris, adhuc virtutis ejus nescia putabat. Saepe ergo iens ac rediens, et episcopo molestias, et filio plurimas afferebat insidias, donec taedio victa propriam reverteretur ad domum.
 
 ### CAPUT VI. Abstinentia ejus incredibilis. Proficiendi desiderium.
 
 
-[0123B] {#pl.65.0123b}
+[123B] {#pl.65.123b}
 CAPUT VI. Abstinentia ejus incredibilis. Proficiendi desiderium.
 13. Beatus ergo Fulgentius supra credibilem modum laboribus abstinentiae se cruciabat, sine vino et oleo manducans et bibens, sic parce et tenuiter, ut inediae magnitudo siccatam corporis cutem fatiscere diversis ulceribus cogeret, ac superducta quam dicunt impetigine delicati corporis pulchritudo foedaretur. Putabant plurimi tunc beatum Fulgentium, sub occasione ipsius infirmitatis, aut recessurum simul a proposito sanctitatis, aut reddendum deinceps tepidum, ne vel regulae communis parcimoniam custodiret. Ille vero contra spem omnium, misericordiae Dei praevenientis auxilio gubernatus, ex infirmitate corporis ampliores animi vires capiebat, et tanto abstinentior, quanto debilior, de salute perpetua jugiter cogitabat, salutem vero corporis arbitrio Domini committebat, hoc plerisque dicens: Scimus omnes ex epulis vitam solere servari, non sanitatem posse conferri. Nam ut sanetur infirmitas, si explenda videtur gulae cupiditas, quare infirmantur etiam illi qui conviviis lautioribus quotidie saginantur? Tolerabat ergo infirmitatem patienter, exercebat abstinentiam satis humiliter. Parvum namque putans omne quod faciebat, de die in diem melior fieri gestiebat. Hoc propositum cordis ejus miserator et misericors Deus adjutorio superni juvaminis fulciens, velociter ei corporalem restituit sanitatem.
 
 ### CAPUT VII. Portionem substantiae donat matri.
 
 
-[0124A] {#pl.65.0124a}
+[124A] {#pl.65.124a}
 CAPUT VII. Portionem substantiae donat matri.
 14. Tunc animus viri sapientis altiori pietate commotus, cum tota mente mundum sibi crucifigeret, et ipse mundo crucifixus, iter rectum a juventute sua (Eccli. LI, 20) , sicut scriptum est, ambularet; portionem substantiae propriae, quamvis haberet fratrem juniorem nomine Claudium, per donationem soli contulit matri, ut a matre postmodum, si bene servisset, donaretur et fratri. Sic salubri consilio superbiam junioris fratris edomare desiderans, ut qui nolebat esse humilis propter pietatem, disceret humilis esse propter haereditatem; mater quoque sanctissima post discessum dulcissimi filii, cujus jam non poterat obsequio ( al. praesentia) laetificari, ejus meruisset beneficio consolari. Quantas tunc ibi universi laudes et gratias Domino retulerunt! cum viderent beatum Fulgentium, saeculari cupiditate calcata, rebus quas distrahere et donare pauperibus non poterat, ne offenderet bonam matrem, renuntiasse penitus, ut Christum invenire mereretur doctorem.
 
 ### CAPUT VIII. Propter persecutionem de priori monasterio migrat. Coabbas eligitur.
 
 
-[0124B] {#pl.65.0124b}
+[124B] {#pl.65.124b}
 CAPUT VIII. Propter persecutionem de priori monasterio migrat. Coabbas eligitur.
 15. Finita jam erant cuncta quae eum in conversionis primordio videbantur affligere. Sed quia haec vita nunquam potest sine suis tentationibus praeteriri, nascitur rursus talis persecutio fidei, quae sanctae memoriae Faustum episcopum cogeret per diversas latebras commigrare, nec in ipso monasterio jugiter sineret requiescere. Tunc beatus Fulgentius timens aut in illo loco solus remanere, aut de loco in locum frequentius transmigrare, consulto prius episcopo Fausto, vicinum monasterium petiit, ubi paucis, sed simplicibus fratribus Felix nomine abbas praeerat, amicus ejus ab adolescentia, cum quo semper etiam laicus familiariter vixerat. Tunc igitur eum Felix abbas cum gaudio suscipiens, imparemque se ejus virtutibus sciens, et nomen et potestatem ei tradidit abbatis. Ille plenus studio humilitatis, 23 excusat privilegium potestatis: et post multa certamina pietatis, ex consensu totius congregationis, passus violentiam caritatis, vix consentit esse collega boni consortis. Ita duo viri sanctissimi, diligentes aequaliter Deum et proximum, ambo moribus similes, ambo meliores proposito, conversatione aequales, unus scientia superior, jugum bonum gubernandae congregationis excipiunt.
 
 
-[0124D] {#pl.65.0124d}
+[124D] {#pl.65.124d}
 16. O quam felix servorum Dei numerus fuit, quibus coeperat praeesse Fulgentius! O quantum fulgebat illud monasterium, cui dispensator permanserat Felix! Dabant sibi mutuis nominibus etiam ipsi non minoris laudis auspicium. Felix vocabatur Fulgentius viam Domini currens, et fama 24 crescente Fulgentii, capiebat fructum sui culminis Felix. Unus tamen eorum, beatus videlicet Fulgentius, docendis fratribus peculiariter vacabat, alter in quotidiano ministerio sollicitius laborabat. Supervenientibus fratribus, unus verbum Dei singulariter praedicabat, alter hospitalitatem diligenter praeparabat, et hilariter offerebat. Nihil alter sine consensu alterius faciens, sed sic ambo caeteris erant imperantes, ut sub unius se regula crederent constitutos. Ita dum timebat Fulgentium offendere Felix, Felicemque Fulgentius, mortificatis voluntatibus propriis uterque vivebat, et de fratrum quibus consulebant utilitate laudabiles, et de mutua quam sibi reddebant invicem subjectione sublimes. Quis istius affectus explicare possit loquendo virtutem? Quos quieta pax adunaverat, nec bella valuerunt feralia separare.
 
 ### CAPUT IX. Cogitur fugam capessere cum Felice.
 
 
-[0125A] {#pl.65.0125a}
+[125A] {#pl.65.125a}
 CAPUT IX. Cogitur fugam capessere cum Felice.
 17. Sed cum subito 25 barbaricae gentis provincia turbaretur incursu, videntes salutem temporalem fugae praesidio vindicandam, labores illico perferendae peregrinationis excipiunt, limatoque consilio procul abscedunt, ubi nulla belli nascentis opinio construendi monasterii praeberet integram facultatem. Promovent igitur castra spiritalia duces inclyti coelestis exercitus, et per ignotas Africae regiones monachorum suorum caterva comitante pariter gradiuntur, ubique facientes gaudium bonis, invidiam malis. In territorio denique Siccensi dum cogitant certas sedes statuere, regionis fecunditate delectati, virorum etiam fidelium 26 devotione suscepti, presbyter quidam sectae Arianae in fundo Gabardilla perfidiam praedicans, cui nomen quidem fuit inter homines Felix, sed voluntas adversus Deum semper infelix; natione barbarus, moribus saevus, facultatibus potens, catholicorum persecutor acerrimus, 27 beati Fulgentii nomen in illis regionibus clarum fieri sentiens, reconciliandos multos quos occulte deceperat, suspicatur. Nec virum dignum sacerdotio, vere adhuc esse monachum credidit, sed eum sub habitu monachi, sacerdotis officium implere putat. Et revera sacerdotis officium laudabiliter etiam tunc implebat, 28 non aliquos reconciliando, sed omnes quos attingere poterat, ad reconciliationem salutaribus monitis invitando. Cujus sermo dulcis et rectus, quia dura quoque corda molliebat, nec immerito hunc presbyterum sic timere pro sua perfidia compellebat.
 
 
-[0125C] {#pl.65.0125c}
+[125C] {#pl.65.125c}
 18. Arripit igitur presbyter, insani furoris stimulis concitatus, servos Dei crudeliter persequi, et per omnes vias custodibus 29 distributis ambulantium simpliciter obsidet itinera. Necessarium quippe fuerat athletas fortissimos voluntariis abstinentiae laboribus ad omnem tolerantiam praeparatos persequentium tradi paululum manibus, ut martyrialis agonis participes effecti, illata discerent supplicia tolerare; probaturi quid profecissent, si flagellis membra omnia dissipantibus a fide vera minime defecissent. Nescientes ergo cogitationes maligni serpentis, habentesque fiduciam conscientiae, nihil timentes, ambo simul gradiebantur secum loquentes.
 
 ### CAPUT X. Sistuntur Ariano presbytero. Mira crudelitas Ariani. Vehemens caritas Felicis abbatis. Caeditur Felix.
 
 
-[0126A] {#pl.65.0126a}
+[126A] {#pl.65.126a}
 CAPUT X. Sistuntur Ariano presbytero. Mira crudelitas Ariani. Vehemens caritas Felicis abbatis. Caeditur Felix.
 Et ecce subito quasi violentia saevissimae tempestatis invadit incautos, dividit junctos, ligat divisos, et feralibus vinculis oneratos perducit ad presbyterum vinctos. Efficiuntur subito sine crimine rei, sine belli sorte captivi. Quibus enim fugientibus nihil nocere potuerunt Mauri, poenas ingerunt Ariani. Tunc antequam tenerentur, Felix abbas paucos solidos, unde fratrum sustentabatur inopia, simpliciter ubi metus suaserat ( al. invaserat) projecit, et custodiendos Dei servis, ipsi Deo committit. O divini singularis potentia miraculi! Nemo valuit solidos illos projectos aspicere, nullus permissus est victum pauperum pauperibus tollere: sed illi soli qui sic probandi fuerant tenentur, ligantur, ad presbyterum perducuntur. Quibus ore terribili violentus presbyter intonat, Cur ex vestris regionibus occulte venistis Christianos reges evertere? Bene enim miser Christianos reges esse dicebat, in quibus Christum Regem regum miserabiliter exsufflaverat, et quos Filium Patri aequalem negare similis Antichristo docuerat. Illis 30 ad haec veracissimae responsionis verba parantibus, inferri praecepit verbera primitus.
 
 
-[0126B] {#pl.65.0126b}
+[126B] {#pl.65.126b}
 19. Igitur Felix abbas vehementi caritate commotus, Parcite, ait, fratri Fulgentio, qui non potest tormenta perferre. Nolite istum caedere inter vestras manus forsitan moriturum. Convertatur in me vestra crudelitas: ego scio quid confitear, in me est omnis causa. Tunc dilectionis admiratione stupefactus, removeri paulisper beatum Fulgentium jubet, atque illum gravius caedi ministris saevissimis imperat. Tunc hilari animo Felix abbas verberibus subditur. Dolorem quippe cum gaudio sustinebat, quia beatum Fulgentium nihil adhuc pati videbat. Ecce qualis fuit beatus Fulgentius circa amicos, ut usque ad mortem diligi mereretur. Ista quippe caritas beati Felicis, vitae illius sanctae magnum perhibet testimonium. Neque enim salutem suam pro illius salute despiceret, nisi sibi primitus, et multis utilem jocundumque sentiret. Imitentur utrosque qui placere Deo desiderant. Alios doceat beatus Fulgentius sic vivere inter fratres, ut amentur, foveantur, et in summis necessitatibus adjuvandi, etiamsi periculum non defuerit, judicentur. Sumant alii de bono facto Felicis abbatis exemplum, melioribus fratribus et in Dei timore plus proficientibus omnem gratiam bonae voluntatis impendere. Quando enim talis caritas inter fratres fuerit, qualis inter sanctissimos viros fuit, vis totius tentationis facile superatur, inimicorum vero pertinacia continuo frangitur. Quamvis tunc saevissimus presbyter etiam de Felicis abbatis injuria minime satiatus, nec beato Fulgentio parcendum putavit.
 
 ### CAPUT XI. Verberatur etiam Fulgentius. Post verbera cum aliis ignominiose dimittitur.
 
 
-[0127A] {#pl.65.0127a}
+[127A] {#pl.65.127a}
 CAPUT XI. Verberatur etiam Fulgentius. Post verbera cum aliis ignominiose dimittitur.
 20. Beatus vero Fulgentius, vir omnino delicati corporis, ut pote ex familia natus illustri, violentos impetus fustium repentini doloris acerbitate crescente vix tolerans, sicut ipse nobis postea referebat, cogitavit presbyteri furentis insaniam vel mollire si posset, vel certe paululum donec recuredesceret avocare, quo facilius inter ipsas moras inveniret spatium respirandi, ne continuata poena omnino intolerabilis fieret. Dico aliquid, si loquendi potestas tribuitur, dum caederetur, exclamat. Tunc presbyter putans eum confiteri velle, jubet quiescere caedentes, et sic adhuc ad flagella suspensum loqui praecipit quod volebat. Ubi dum beatus Fulgentius eloquentiae solitae sermonibus blandis suae peregrinationis est narrare aggressus historiam, presbyterum facit attonitum, diuque nimia verborum suavitate delinitum, pene totius crudelitatis reddit oblitum. Miratur presbyter beati Fulgentii facundiam, probat sapientiam, magnumque aliquem virum conjiciens, erubescit inferre violentiam. Sed ne suis proderet suam superatam fuisse 31 saevitiam, Caedite, ait, iterum fortiter, et multiplicatis flagellis lacerate verbosum. Etiam me, puto, seducere cogitat; longoque inanis fabulae circuitu quid conficere moliatur ignoro. Recrudescit iterum manus 32 vesana tortoris, flagellisque innumeris beatus Fulgentius exaratur.
 
 
-[0127C] {#pl.65.0127c}
+[127C] {#pl.65.127c}
 21. Tandem presbyter de illata caede confusus, virorum laudabilium merita sentit, nec apud se eos tenere diutius ausus est, sed deformiter decalvatos, ablatis etiam omnibus vestimentis, ex domo sua nudos inanesque projecit. Sed nec illa decalvatio viris sanctissimis turpitudinem, nec nuditas attulit confusionem: quia ( al. quos) tolerata 33 propter amorem religionis injuria primae jam confessionis decoraverat ornamento superna gratia fulciendos. Processerunt itaque de domo presbyteri tanquam de loco gloriosi certaminis, insignis victoriae laureis coronati. Reversique per campum ubi fuerant capti, solidos quos abbatem Felicem projecisse diximus, integro ibi numero servatos inveniunt, et quasi ex divina manu restitutos hilariter accipiunt, agentesque ineffabiles gratias Deo, qui consolatur humiles in omni tribulatione eorum, revertuntur ad proximos fratres. Hujus autem crudelissimi facti detestabilis opinio cunctam simul moestificat regionem; nuntiatur etiam Carthagine fama.
 
 
-[0127D] {#pl.65.0127d}
+[127D] {#pl.65.127d}
 22. Inter alios quoque Arianorum episcopus dolet mactatum gravi caede beatum Fulgentium. Et quia parentes ejus cognitos habebat idem episcopus, ipsumque beatum Fulgentium singulariter adhuc laicum dilexerat, adversus presbyterum suae religionis et parochiae, qui caedis auctor exstiterat, graviter commovetur, vindicare beatum Fulgentium parans, si querelam de memorato presbytero deponere voluisset. Sed beatus Fulgentius, multis ut hoc faceret suadentibus, Non licet, ait, in hoc saeculo vindictam quaerere Christiano. Novit Dominus quomodo servorum suorum defendat injurias. Iste presbyter si gravissimi sceleris inter homines me agente receperit ultionem, patientiae nos apud Deum perdidimus retributionem; maxime quia multos parvulos scandalizare poterit, si episcopi Ariani judicium qualiscunque peccator, tamen catholicus et monachus quaeram. Nolens ergo retribuere mala pro malis, et vitam suam sciens necessariam bonis, ne quam forsan haereticorum violentiam denuo paterentur, ex illa provincia rursus egrediuntur, et ad vicina provinciae suae loca celeriter revertuntur, magis eligentes vicinos habere Mauros quam pati molestissimos Arianos.
 
 ### CAPUT XII. Fulgentius meditatur iter in Aegyptum. Appellit Syracusas. S. Eulalius Syracusanus episcopus. Monasterium S. Eulalii. Ab itinere coepto revocatur propter Aegyptiorum monachorum schisma. Hospes hospitalitatem exercet.
 
 
-[0128B] {#pl.65.0128b}
+[128B] {#pl.65.128b}
 CAPUT XII. Fulgentius meditatur iter in Aegyptum. Appellit Syracusas. S. Eulalius Syracusanus episcopus. Monasterium S. Eulalii. Ab itinere coepto revocatur propter Aegyptiorum monachorum schisma. Hospes hospitalitatem exercet.
 23. Juxta civitatem proinde quae 34 Ididi nuncupatur, fundare monasterium incipiunt, ubi parvo tempore Domino servientes insistebant operibus caritatis, donec subito beatus Fulgentius Aegyptiorum monachorum vitas admirabiles legens, institutionum simul atque collationum spiritali meditatione succensus, memoratas terras navigio petere statuit: duabus videlicet ex causis, ut vel ibi deposito nomine abbatis, sub regula viveret in humilitate, vel districtioris abstinentiae legibus subderetur. Et quia desiderium suum impediri poterat publicatum, quaerit primitus occasionem proficiscendi Carthaginem. Dehinc veniens ad ipsius moenia civitatis, uno tantum fratre, cui nomen erat Redemptus, socio peregrinationis electo, navim conscendit, Alexandriam petiturus: nullos forte sumptus tantae peregrinationi necessarios secum ferens, sed in Deo qui dives est, spem suam firmiter ponens, suaviter canebat cum David, Dominus pascit me, et nihil mihi deerit (Psal. XXII, 1) . Ventis itaque flatu prospero consequentibus, Syracusanum contigit feliciter portum, Deique summi providentia gubernante ductus est ad hanc civitatem, ubi tunc Ecclesiam catholicam beatus papa Eulalius gubernabat, vir eximiae sanctitatis, admirabilis hospitalitatis, perfectissimae caritatis, in cujus corde thesaurus sapientiae spiritalis absconditus, multos talentorum dominicorum negotiatione ditabat. Virtute enim discretionis super omnia decoratus, monachorum professionem singulariter diligebat: habens etiam ipse monasterium proprium, cui semper adhaerebat, quoties ab ecclesiasticis actibus vacabat.
 
 
-[0129A] {#pl.65.0129a}
+[129A] {#pl.65.129a}
 24. Ad hunc ergo beatus Fulgentius veniens, inter alios peregrinos hospitalitatis officio libenter excipitur; neque tamen diu latere permittitur. Mox enim (sicut moris est in convivio 35 sacerdotum), dum de divinis rebus ortus est sermo, virum singularis scientiae locutio sua continuo prodidit. Intellexit episcopus ex ornatu sermonis, et responsionum moderatione, sub monachico habitu magnum latere doctorem; distulit tamen eumdem vel quis esset, curve advenisset, convivis praesentibus inter epulas quaerere. Post prandium vero cum meridianis horis ante vesperam in domo sua deambularet, episcopus per fenestram respiciens, obversantem sibi sicut caeteros beatum Fulgentium vidit. Quem continuo peculiariter vocans, De institutionibus, ait, et collationibus loqui coeperas, dum pranderemus. Affer, obsecro, mihi codicem, si portas. Ille sine mora jussis obediens codicem detulit, in quo quid contineretur verbis propriis jussus exponit. Admiratur sanctus Eulalius scientiam juvenis, et tali hospite delectatus, cur ex Africa venerit, diligenter inquirit. Ille metuens arrogantiae notam, si desiderium suum fateretur, incurrere: Parentes, inquit, meos requiro, quos illis in partibus vivere peregrinos audivi. Vere enim parentes suos requirebat, quorum suavissimos mores imitari cupiebat. Intellexit episcopus responsum non manifestum, totiusque itineris ejus per alterum fratrem 36 qui fuit simplex, investigat causas. Ibi tunc beatus Fulgentius salubriter proditus, veritatem simpliciter confitetur, iturumque se ad ultimam Thebaidae regionis eremum dicit, ut illic, sicut lectio monebat, mundo mortuus viveret, ubi major abstinentium numerus assumptioni suae nullum gigneret impedimentum, sed forte potius praeberet exemplum. Recte facis, respondit episcopus, cupiens meliora sectari: sed scis quoniam Deo sine fide impossibile est placere (Hebr. XI, 6) . Terras ad quas pergere concupiscis, a communione beati Petri perfida dissensio separavit. Omnes illi monachi, quorum praedicatur mirabilis abstinentia, non habebunt tecum altaris sacramenta communia. Quid ergo proderit affligere jejuniis corpus, ubi solatiis spiritalibus indigebit anima, quae multo melior est corpore? Revertere, fili, ne vitae melioris intuitu periculum rectae fidei patiaris. 37 Ecce et ego quondam juvenis, antequam me pontificalis honoris gratia praeveniret indignum, diu cogitavi sanctissimae hujus professionis in ipsius provinciae monasteriis adimplere propositum: sed haec causa me prohibuit assumpta perficere.
 
 
-[0129D] {#pl.65.0129d}
+[129D] {#pl.65.129d}
 25. Consentit beatus Fulgentius monentis patris consilio salutari, suaeque intentionis fervore deposito, suadetur ibi apud Syracusam paucis mensibus degere, sancto Eulalio praebente victum et hospitium congruum. Sed quia bonae mentis 38 indoles nunquam vacat caritatis opera semper exercens, in ipso parvissimi hospitii quod acceperat habitaculo, coepit hospitalitatem multis supervenientibus exhibere peregrinis, et alterius indigens solatio consolandos suscipere peregrinos. Miratur sanctus Eulalius affluentem sancti animi libertatem, magnoque gaudio saginatur, dum per manum beati Fulgentii, cui victum quotidianum nihil habenti ministrabat, alimenta ministrari non habentibus videret; et si fas est dicere comparatione minorum crescere solere majores, quamvis esset sanctus Eulalius in pauperibus gubernandis omnino perfectus, opera tamen beati Fulgentii considerans, de die in diem plus misericors efficiebatur et largus
 
 ### CAPUT XIII. Rufinianum episcopum adit. Romam petit religionis causa. Martyrum monumenta invisit.
 
 
-[0130B] {#pl.65.0130b}
+[130B] {#pl.65.130b}
 CAPUT XIII. Rufinianum episcopum adit. Romam petit religionis causa. Martyrum monumenta invisit.
 26. Peracto itaque praesentis hiemis tempore, cura vehemens beatum Fulgentium commovet, episcopum quemdam Rufinianum nomine, qui persecutionis violentiam fugiendo declinans ex Byzaceno concilio navigarat, ibique provinciae Siciliae vicinus in quadam brevissima commorabatur insula, vitam monachi laudabiliter gerens, videre indifferenter, ut ejus admonitione secundo firmatus, quid facere deberet agnosceret. Hoc autem volebat, non quia Eulalio pontifici minus credebat, sed in rebus dubiis utilissimum semper esse multorum consilium sentiebat. Per ( al. Post) multos itaque pedestris labores itineris ad illum Siciliae veniens locum cui plus propinquior illa insula fuerat ubi sanctus Rufinianus episcopus habitabat, modica navicula deportatus, sacerdoti venerabili velociter praesentatur. A quo similiter ne in Aegyptum proficisci perseveraret admonitus, redire protinus ad proprium monasterium, neque tamen apostolorum memoriam praetermittere statuit.
 
 
-[0130C] {#pl.65.0130c}
+[130C] {#pl.65.130c}
 27. Occasione igitur navigii felicioris inventa, Romam venit, et auctorum saecularium consono semper ore laudatam, caputque mundi veraciter appellatam, festinus ingreditur civitatem. Fuit autem tunc in Urbe maximum gaudium, 39 Theoderici regis praesentia Romani senatus et populi laetificante conventum. Unde contigit ut beatus Fulgentius, cui mundus olim fuerat crucifixus, postquam sacra martyrum loca venerabiliter circuivit, omnesque servos Dei, quorum in brevi capere notitiam potuit, humili obsequio salutavit, in loco qui Palma Aurea dicitur, memorato Theoderico rege concionem faciente, Romanae curiae nobilitatem, decus ordinemque distinctis 40 decoratam gradibus aspectaret, et favores liberi populi castis auribus audiens, qualis esset hujus saeculi gloriosa pompa cognosceret. Neque tamen in hoc spectaculo aliquid libenter intuetur, 41 nec nugis illis saecularibus superflua illectus delectatione consensit; sed inde potius ad illam 42 supernae civitatis Hierusalem desiderandam felicitatem vehementer exarsit, salubri disputatione praesentes sic admonens: Fratres, QUAM SPECIOSA potest esse Hierusalem coelestis, si sic fulget Roma terrestris! Et si in hoc saeculo datur tanti honoris dignitas diligentibus vanitatem, qualis honor et gloria et pax praestabitur sanctis contemplantibus veritatem?
 
 ### CAPUT XIV. In Africam redit. Construit monasterium. Clam aliud petit coenobium, posito abbatis nomine. Exercitia S. Fulgentii.
 
 
-[0131A] {#pl.65.0131a}
+[131A] {#pl.65.131a}
 CAPUT XIV. In Africam redit. Construit monasterium. Clam aliud petit coenobium, posito abbatis nomine. Exercitia S. Fulgentii.
 28. Multa his similia beatus Fulgentius illo die salubriter disputavit, et jam toto corde monasterium suum revisere cupiens, ad Africam velociter per Sardiniam navigavit, vix credentibus prae nimio gaudio monachis suis beatum Fulgentium rediisse. Nesciebat plane sancta fraternitas quid primitus ageret, utrum de absentia Patris quereretur, an potius de praesentia laetaretur. Nullus tamen ausus est eum quia discesserat culpare, sed cuncti potius satagebant pro reditu ejus Deo gratias agere. Junguntur servorum Dei gaudiis etiam laici; laetantur omnes honesti ac nobiles viri quod beatus Fulgentius Africanae Ecclesiae doctor praedestinatus, non diu defuisset transmarinis regionibus occupatus. Certatim denique singuli properant ampliora praebere solatia pietatis ( al. caritatis), quibus foveretur animus revertentis. Offertur denique a quodam nomine 43 Sylvestro, bene Christiano et provinciae 44 Byzacenae primario, locus aptus monasterio fabricando, cujus gleba pinguis ac fertilis instituendis hortis optabili fecunditate congrueret, et quod plus eligendum videbatur, longe adhuc a furore bellico constitutus, quietissimae pacis securitatem plenissimam daret: honestis plurimis per vicinas possessiones commanentibus, quorum frequens oblatio transactionem facillimam monachis promittebat, ut regnum Dei quaerentibus nulla cura saecularis transactionis obstreperet.
 
 
-[0131C] {#pl.65.0131c}
+[131C] {#pl.65.131c}
 29. Libenter itaque beatus Fulgentius hominis religiosi devotam suscipiens oblationem, sine mora in loco sibi concesso monasterium fundat, plurimosque ad conversionem piis monitis invitando, monachorum numerum multiplicat, et magnae 45 congregationis efficitur pater. Qui quamvis spiritalia meditari jugiter concupisceret, ampliori tamen sollicitudine 46 distendi compellitur, OTIUM SANCTUM quaerens ex dilectione veritatis, negotia multa suscipiens ex necessitate caritatis. Unde victus aliquando contemplatione meliorum, lectioni et orationi tantum vacare desiderans, cogitavit diu quomodo sarcinam praesentis oneris abjiceret, et sub aliorum regimine constitutus ipse potius sub regula viveret quam vivendi regulam caeteris traderet, secundum praeceptum Domini magis utile judicans imperantibus obedire quam obedientibus imperare. Cogitanti vero ista diutius, talis subito sententia nascitur. Est in medio vadosi maris 47 sinu monasterium Vivecensi littori proximum, 48 Bennefensi autem maxima ex parte contiguum, ubi neque hortos colere parvissimi scopuli limes sinit angustus, neque ligni vel potabilis aquae consolatio saltem ministratur exigua; sed rei utriusque per brevissimas naviculas quotidie sufficientia praeparatur. In hoc monasterio rigidi propositi disciplina antiqua servatur, ab infantia sua plurimis usque ad decrepitam senectutem sanctissime ibi viventibus, sanctaeque professioni opera congrua laudabiliter exercentibus. Ubi tunc duo presbyteri peculiares et merito mirabiles, et immaculatae senectutis honore venerabiles, abbatis officio fungebantur, nunquam de coenobio recedentes, sed ecclesiasticae dignitati multos viros idoneos nutrientes.
 
 
-[0132B] {#pl.65.0132b}
+[132B] {#pl.65.132b}
 30. Ad hoc ergo monasterium clam beatus Fulgentius proficiscitur, ibique in congregatione tam maxima nomen deponit abbatis: et adunatus multitudini monachorum, fulget quidem super caeteros mirabili scientia eloquentiaque speciali; sed subjicitur omnibus laudabili humilitate atque obedientia singulari. Memor quippe illius evangelicae sententiae, qua Dominus noster dicit, Non veni facere voluntatem meam, sed voluntatem ejus qui misit me (Joan. VI, 38) ; omnes suas mortificat voluntates, jejuniis insuper, orationibus. vigiliis et abstinentiae vacans, totumque se cum vitiis et concupiscentiis saecularibus crucifigens, manibus suis etiam delectabiliter operabatur. Nam et scriptoris arte laudabiliter utebatur, et ex palmarum foliis flabellos saepissime contexebat (cui operi, etiam cum fuisset abbas, in suo monasterio vacabat), lectioni autem in cellula frequenter coram fratribus insistebat, apud omnes amabilis, honorabilis et jocundas.
 
 ### CAPUT XV. Cogitur redire ad abbatis officium. Presbyter consecratur.
 
 
-[0132C] {#pl.65.0132c}
+[132C] {#pl.65.132c}
 CAPUT XV. Cogitur redire ad abbatis officium. Presbyter consecratur.
 31. Sed quanta in eodem monasterio laetitia, tanta in illius 49 proprio exorta est repente tristitia. Gaudebant isti qui eum susceperant, dolebant illi qui amiserant. Nascitur inter eos nova pugna caritatis. Isti novum socium tenaciter amplectuntur, illi antiquum patrem reddi sibi suppliciter deprecantur. Isti se ornari de praesentia ejus, illi de absentia deficere confitentur. Beatus vero Fulgentius magis volens discere quam docere, consentit hic esse ubi fuit inferior; et trepidat illuc redire, ubi cunctis possit esse superior. Tunc abbatis Felicis et omnium fratrum quos reliquerat dolor ex necessitate consilium sumens, patrocinio sancti Fausti episcopi insulanos monachos pulsat. Ille protinus episcopali auctoritate suum esse monachum Fulgentium allegat, sibique reddi, et ubi ipse jusserit vivere debere confirmat. Minatur excommunicationem contradicentibus; ipsum vero Fulgentium, nisi consentiat, inobedientibus similem pronuntiat judicandum. Quid multa? Deponitur rursus beatus Fulgentius ad monasterium proprium, subire praecipitur abbatis officium. Et ne iterum a desiderio spiritali mutabilis fieret, repente eum sacerdos consecrat presbyterum, ut abbatis et presbyteri decoratus officio, nec monasterium relinquere, nec in alia Ecclesia posset ordinari.
 
 
-[0133A] {#pl.65.0133a}
+[133A] {#pl.65.133a}
 32. Victus igitur et honoris compedibus vinctus, coepit jam beatus Fulgentius aequanimiter monasterium suum regere, famaque crescente laudabili, super omnes Africae provincias innotescere, in ipso autem 50 Nuntorum territorio tanquam proprius episcopus honorari, paratis omnibus, quandocunque facultas ordinandi episcopum concessisset, beato Fulgentio primum 51 sacerdotium vocibus et mentibus petere, nec alterum nisi beatum Fulgentium sibi consecrari permittere. Desiderium deinde populorum Deus videbat, ipsum quoque beatum Fulgentium non latebat.
 
 ### CAPUT XVI. Interdicto regio cavetur ne ordinentur episcopi. Fugit episcopatum. Post factam episcoporum ordinationem revertitur.
 
 
-[0133B] {#pl.65.0133b}
+[133B] {#pl.65.133b}
 CAPUT XVI. Interdicto regio cavetur ne ordinentur episcopi. Fugit episcopatum. Post factam episcoporum ordinationem revertitur.
 
 
-[0133C] {#pl.65.0133c}
+[133C] {#pl.65.133c}
 Sed quia tunc regalis auctoritas episcopos ordinari prohibuerat, nec viduatis plebibus providere pastores licebat, securus interdictionis hujus tempora transigebat, superfluum judicans honorem fugae praesidio recusare, quem nec dare alicui fas erat, nec accipere.
 33. Postquam vero sacra turba pontificum qui remanserant, communicato inter se consilio, definierunt adversus praeceptum regis in omnibus locis ordinationes celebrare pontificum, cogitantes aut regis iracundiam, si qua forsitan existeret, mitigandam, quo facilius ordinati in suis locis vel plebibus viverent, aut si persecutionis violentia nasceretur, coronandos etiam fidei confessione quos dignos inveniebant promotione, ministerium vero suum facilius impleturos, atque inter ipsas tribulationes propriis plebibus solatia praestituros; fit repente communis assumptio, presbyteros, diaconos, et si quos inveniret electio, rapere, benedicere, consecrare certatim 52 locis singulis properantibus; ne in tali studio aliquis, aut tardus aut novissimus inveniretur. Tunc beatus Fulgentius eligentium vota velociori praeveniens fuga, latebris incertis absconditur, nec quaesitus ullatenus invenitur. Plebs ipsius loci ubi fuerat monasterium constitutum, differre suam prorsus electionem, donec inveniret beatum Fulgentium, cogitabat. Verumtamen timens ne, dum diu beatus Fulgentius quaeritur, fama haec Carthaginem perveniret, atque inde rursus regalis interdictio nasceretur, ita compellente festinationis necessitate, suadentur sibi de suis clericis alterum quaerere. Sic per multa loca ubi beatus Fulgentius aut primus, aut solus electus est, postquam minime potuit inveniri, dedit aliis honoris 53 summi licentiam.
 
 
-[0134A] {#pl.65.0134a}
+[134A] {#pl.65.134a}
 34. Repleta jam fuerat provincia Byzacena novis sacerdotibus, et pene vix paucarum plebium cathedrae remanserant destitutae. Regis quoque commota saevitia, cunctos jam decreverat exsilio mancipandos, in ipsum primitus ordinatorem, id est primatem nomine Victorem, procedente sententia, qui jam a servis regis exeuntibus captus, ad Carthaginem ducebatur. Et omnino succedente majore tristitia, versa fuit in publicos luctus ordinationis assumptae laetitia. Tunc occultis nuntiis edocentibus transisse tempus faciendae ordinationis, beatus Fulgentius putans cathedris quam maxime proximis episcopos haberi proprios, ipse rursus monasterii sui congregationem gubernare revertitur, nihil dubitans neque formidans, sed omnino se pontificalis dignitatis evasisse sarcinam gaudens.
 
 ### CAPUT XVII. Felix diaconus Ruspensem sedem ambit. Fulgentius cogitur episcopatum Ruspensem suscipere. Felix diaconus repulsus Fulgentio parat insidias.
 
 
-[0134B] {#pl.65.0134b}
+[134B] {#pl.65.134b}
 CAPUT XVII. Felix diaconus Ruspensem sedem ambit. Fulgentius cogitur episcopatum Ruspensem suscipere. Felix diaconus repulsus Fulgentio parat insidias.
 35. Verumtamen altiori consilio Deus noster praedestinata perficiens, cui dederat docendi salubriter facultatem, doctrinae salutaris dare jam volebat auctoritatem, ne deesset fidei catholicae contra Arianos fidelissimus praedicator. In tempore ergo tribulationis abscondere noluit ( al. voluit) vas electionis, per quem disposuerat implere officium praedicationis. Erat adhuc Ruspe nobile oppidum, clarissimis habitatoribus prorsus illustre, cui nullus fuerat episcopus ordinatus, quia diaconus quidam Felix nomine, qui ambire voluerat honorem pontificis, repudiatus, in illo loco nec ipse merebatur, nec alterum recipere patiebatur. Frater quippe ejus germanus amicus procuratoris, per potentiam saecularis actionis ministrabat vires ambitionis. Dolor honestorum civium mentes 54 vehemens exagitabat, cur soli remansissent sine patre spiritali, qui videbantur super caeteros excellere nobilitate carnali, 55 cum repente fama verax dolentibus nuntiat beatum Fulgentium, quem tot loca primo sacerdotio judicaverant dignum, nullatenus tempore ordinationis inventum, remansisse presbyterum, gloria majore vestitum, quod honoris superioris sic calcaverat appetitum. Illis quibus displicebat superbus ambitor, placet iste laudabilis excusator. Consentitur ab omnibus ipsum sibi esse servatum, propterea minime tantis plebibus ambientibus ordinatum. Nesciente igitur beato Fulgentio, Victor primas in itinere petitur a Ruspensibus 56 ut vicinis episcopis ordinandi Fulgentium licentiam donaret. Tunc eo annuente, aggregata violentae multitudinis manu, repente beatus Fulgentius, dolens oculos, in cella propria reperitur, invaditur, tenetur, ducitur, et pontifex esse non rogatur, sed cogitur. Inde ad episcopum, qui admonitus fuerat ordinationem celebrare, perductus, ignoti populi constituitur pater, ita ut in illo propheticum illud compleri videretur oraculum: Populus quem non cognovi servivit mihi (Psal. XVII, 45) .
 
 
-[0135A] {#pl.65.0135a}
+[135A] {#pl.65.135a}
 36. Nimis autem 57 gratissimus viri sapientis aspectus, et favores populi suffragantis augebat; et a quocunque tunc videbatur incognitus, humilitate vestium blandus, modestoque incessu venerabilis habebatur. Cum vero loqui quidpiam cogente interdum ratione voluisset, in ore ejus omnis turba pendebat, ex locutione familiari considerans qualis esset spiritalis magistri futura doctrina. Propter quod ex omnibus possessionibus ubicunque transibat, populus confluebat ad favendum, Ruspensi Ecclesiae, quanto serius, tanto meliorem confitentes provenisse pontificem. Diaconus porro videns suae ambitionis conatus vanissimos defecisse, quod solum remanere deluso poterat, saevit, 58 et traditoribus innumeris congregatis, venienti filio pacis scandalum (sicut sacer loquitur psalmus [CXXXIX, 6]) juxta semitam ponit. Viam igitur per quam veniebat Dei servus electus obsedit ambitor infestus. Sed ubique simplicibus subvenit Christus, nec impediri potest ab homine sacerdotis electio quam non praecedit ambitio. Nescio quo sancti Spiritus admonentis imperio per alteram viam populus qui praecedebat ambulavit, et beatum Fulgentium, dum adhuc hostis sederet in via, super suam cathedram collocavit. Celebrata sunt eodem die divina solemniter sacramenta, et de manibus beati Fulgentii communicans omnis populus laetus abscessit. Quod postea diaconus audiens, divinae voluntati, licet tardius, cessit. Hunc illico revertentem B. Fulgentius benigne, affabiliter clementerque excepit, ita ut eum postea presbyterum ordinaret. Sed ultionem debitam divina justitia demonstravit omnino velociter. Etenim ipse diaconus jam presbyter intra annum mortuus, et procurator ei consentiens ad penuriam est redactus. Dederunt enim poenas temporalis audaciae, quibus potens est Deus praeparare in futuro gratiam coelestis indulgentiae. Nos istud propterea vel commemorandum putavimus, ut ostenderemus hinc beato Fulgentio majorem crevisse circa singulos auctoritatem, dum cognoscerent in istis vigilasse divinam severitatem.
 
 ### CAPUT XVIII. Honores Fulgentio non mutant mores. Vestitus ejus. Carnibus perpetuo abstinet.
 
 
-[0135D] {#pl.65.0135d}
+[135D] {#pl.65.135d}
 CAPUT XVIII. Honores Fulgentio non mutant mores. Vestitus ejus. Carnibus perpetuo abstinet.
 37. Suscepit interim beatus Fulgentius episcopatum, sine aliqua ambitione, cum maxima devotione, manente in contradictoribus divina ultione. Nec ita factus est episcopus, ut esse desisteret monachus; sed accepta pontificis dignitate, professionis praeteritae servavit integritatem. Servata vero professionis 59 integritas plus ornavit pontificis dignitatem. Nunquam denique pretiosa vestimenta quaesivit, aut quotidiana jejunia praetermisit, aut conditos suaviter cibos, vel inter hospites manducavit, aut discumbendo saltem requiescere, et resolvere rigidum propositum voluit; sed una tantum vilissima tunica, sive per aestatem, sive per hiemem patienter indutus, orario quidem, sicut omnes episcopi, nunquam utebatur, pelliceo cingulo tanquam monachus utebatur ( forte cingebatur). Sic studio humilitatis ambitionem vestium fugiebat, ut nec ipsa calceamenta suscipiens clericorum, aut 60 ultimis caligis in tempore hiemis, aut caligulis in tempore aestatis uteretur. Intra monasterium sane interdum soleas accipiebat, frequenter nudis pedibus ambulabat. Casulam pretiosam, vel superbi coloris, nec ipse habuit, nec monachos suos habere permisit. Subtus casulam nigello vel lactinio 61 pallio circumdatus incessit. Quando temperies aeris invitabat, solo pallio intra monasterium est coopertus. Scapulis vero nudis nunquam a nobis visus est, nec deposito saltim cingulo somnum petivit. Suae autem 62 continentiae, Deo teste, fiduciam gerens, in qua tunica dormiebat, in ipsa sacrificabat; et tempore sacrificii, mutanda esse corda potius quam vestimenta dicebat.
 
 
-[0136B] {#pl.65.0136b}
+[136B] {#pl.65.136b}
 38. Huic beatissimo sacerdoti nullus aliquando extorsit cujuslibet generis carnes accipere, sed sola simpliciter olera, ptisanas et ova, quandiu fuit juvenis, sine oleo; postquam vero senuit, superfuso oleo manducavit; 63 deo oleum persuasus accipere, ne caligo praevalens oculorum lectionis impediret officium. A vino autem sanus semper abstinuit. Si quando vero compellente infirmitatis necessitate vino modico uti compulsus est, calicibus plenis aqua, superfundens quidpiam meri, nec saporis ejus, nec odoris jocunditate fruebatur. Antequam vigiliae nuntiarentur a fratribus, ipse semper corde et corpore vigilans, aut orabat, aut legebat, aut dictabat, aut cuicunque spiritali meditationi solus vacabat, quia se per diem filiorum Ecclesiae necessitatibus occupari jugiter sciebat. Ad agendas cum servis Dei vigilias interdum descendebat, sed privatas apud se vigilias, studiis quibus dixi, multo laudabilius exercebat.
 
 ### CAPUT XIX. Nusquam degit sine monachis.
 
 
-[0136C] {#pl.65.0136c}
+[136C] {#pl.65.136c}
 CAPUT XIX. Nusquam degit sine monachis.
 39. In nullo autem loco visus est sine monachis habitare: propter quod a civibus Ruspensibus hoc primum beneficium ordinatus episcopus postulavit, ut fabricando monasterio locum congruum darent. Tunc ex pluribus civibus obedire festinantibus, optimo sacerdoti quidam nomine Posthumianus, Christianissimus, et inter suos nobilissimus civis, agellum proprium fideliter obtulit, non longe ab ecclesia constitutum: ubi pinis surgentibus in excelsum, speciosi nemoris virebat amoenitas. Excepit beatus Fulgentius libentissime locum, cujus etiam ligna necessaria futurae fabricae conspiciebat, protinusque beatum abbatem Felicem venire velocius persuasit, cum maxima pene totius congregationis multitudine, nisi quod paucissimos fratres in illo monasterio dereliquit, quibus unum e fratribus nomine Vitalem praeposuit: tali 64 caritatis lege monasteria utraque praecipiens vivere, ut quasi non fuissent locis divisa, sic essent unanimitate conjuncta. Si quos autem novos monachos, vel in isto, vel in illo monasterio Christus acquireret, tempus inter se conversionis ordinemque servarent. Et si quando ad se videndos jubentibus duntaxat prioribus venirent, non ut hospites, sed quasi unius congregationis homines susciperentur; beati vero Fulgentii episcopi provisionibus communiter gubernati, patrem spiritalem simplici venerarentur affectu: sic beato Fulgentio singula disponente, ne suscepta regendorum sarcina clericorum 65 consolationem perderet monachorum.
 
 ### CAPUT XX. Protruditur in exsilium. Ejus sententiam quanti fecerint episcopi. Nomine omnium episcoporum reddit responsa litteris. Efficacia scriptorum Fulgentii. Monachi et clerici simul degunt.
 
 
-[0137B] {#pl.65.0137b}
+[137B] {#pl.65.137b}
 CAPUT XX. Protruditur in exsilium. Ejus sententiam quanti fecerint episcopi. Nomine omnium episcoporum reddit responsa litteris. Efficacia scriptorum Fulgentii. Monachi et clerici simul degunt.
 40. Interea repente diriguntur ministri regalis furoris, ut detentus etiam ipse cum caeteris in exsilium Sardiniam confessor Christi nobilis truderetur. Abductus ergo velociter, licet doleret Ecclesiam suam nullis adhuc eloquiorum suorum monitis eruditam, remansuramque protinus destitutam, sapienter tamen tristitiam gaudio majore vincebat, quod tam gloriosae confessionis esse particeps inchoabat. Comitantibus ergo monachis simul et clericis, magister egregius utriusque professionis exit flentibus omnibus laicis de cathedra honoris ad locum beati certaminis, paratus fidem catholicam mente libera, voce forti, coram regibus et potestatibus confiteri. Suscepit eum Carthago venientem, fructumque notitiae ejus in paucis 66 diebus fideliter gustans, multa obtulit munera, quae beatus Fulgentius monasterio illi quod fabricari delegaverat profutura mandavit. Ipse vero navim crucifixo corde et corpore nudus ascendit, habens secum plurimas divitias scientiae singularis, quibus omnes, ubicunque veniebat, indeficiente largitate pascebat.
 
 
-[0137C] {#pl.65.0137c}
+[137C] {#pl.65.137c}
 41. Inter alios sane episcopos cum quibus exsilium commune susceperat, tempore ordinationis erat inferior, sed patientiae et caritatis virtute non inferior. In rebus enim dubiis, ubi quam maxime consilium petebatur, si quando inter se confessores beatissimi de communi utilitate tractabant, ultimus quidem sedebat; verumtamen ipsius sententiam primas vel omnes qui primatem sequebantur audire et facere cupiebant, quamvis ille, nihil per inanem gloriam sibi vindicans, deferret honorem congruum prioribus suis. 67 Sic enim cogebatur respondere consulentibus, ut paratus esset semper obedire jubentibus, nec praesumeret aliquid extorquere nolentibus. Post deliberationis autem longissimas moras, quidquid definitio communis invenerat, eloquenter allegandum sensibus caeterorum, beato Fulgentio dimittebatur. Huic etiam quandocunque transmarinis litteris de fide, vel de diversis quaestionibus interrogabantur episcopi, respondere pro omnibus ab omnibus imponebatur. Ita sicut sanctae memoriae Aurelius Carthaginensis Ecclesiae antistes inter sua privilegia meruit ut litteras ex Africano concilio dandas ipse solus scriberet; sic iste meruerat ut litteras ex illo concilio dirigendas solus ipse dictaret. Sexaginta quippe et eo amplius episcopos tunc catena ligabat exsilii, quorum lingua et ingenium beatus Fulgentius episcopus fuit. Propterea quandocunque rescribebant consulentibus, episcoporum cunctorum nomina dicebantur in titulo, sed solius beati Fulgentii sermo tenebatur in stylo.
 
 
-[0138B] {#pl.65.0138b}
+[138B] {#pl.65.138b}
 42. Praeter istas quoque publici tractatus epistolas, si quis forte ex ipsis episcopis absentem plebem suam corrigere vel monere voluisset, ad beatum Fulgentium suppliciter accedebat, et per ministerium linguae ejus officium suae dispensationis implebat. O mirabilem virum non sibi soli, sed omnibus natum! Sola eum Ruspensis Ecclesia doctorem meruerat, et pars maxima concilii Byzaceni de ipsius sermone vivebat. Quicunque in qualibet sacerdotum exsulantium plebe tentabat inquietus existere, vel episcopi proprii jussa contemnere, beato Fulgentio dictante sic corripiebatur absens, ut satisfactionis remedium quaerens, enavigato mari continuo fieret praesens, et per ipsum beatum Fulgentium, cujus eloquentiam senserat excommunicatus; impetraret veniam salubriter humiliatus. Ipse namque beatus Fulgentius erat ultor, ipse intercessor: cum collega ultor, pro ministro intercessor. Ab ipso procedebat gladius, unde superborum cervix dura caederetur; et per ipsum rursus benevolentiae medicina praebebatur, donec supplicum fratrum pusillanimitas sanaretur.
 
 
-[0138C] {#pl.65.0138c}
+[138C] {#pl.65.138c}
 43. Inter ipsa plane primordia gloriosi exsilii, monasterium congregare, paucos secum ducens monachos minime potuit: sine fraterna tamen congregatione vitam ducere nesciens, coepiscopos suos, Illustrem scilicet et Januarium, habitare secum persuasit volentes. Quibus unico serviens caritatis affectu, similitudinem magni cujusdam monasterii monachis et clericis adunatis sapienter effecit. Erat quippe eis communis mensa, commune cellarium, communis oratio, simul et lectio. Nullus se super alterum insolenter efferebat, neque propriis fratribus amplius aut peculiarius consulebat, nisi quod magis illi monachi qui beatum Fulgentium sequebantur, districtioris abstinentiae regulam custodientes, nihil omnino proprium possidebant, 68 nec inter alios clericos clericorum more vivebant. Talis erat beati Fulgentii eruditio, quae spiritalibus monitis ita subjectorum sibi corda transferret a terrenis voluptatibus ad spiritales coelestesque delicias, ut boni propositi manente censura, non seducerentur infirmorum fratrum inertia, nolentium imitari quae quotidie ante oculos eorum gerebantur exempla. Quis illius habitationis digne explicet laudes? Domus illa tunc Caralitanae civitatis oraculum fuit. Illuc enim veniebat afflictus percipere remedium consolationis, ibi gerebantur inter discordantes pacis et concordiae pacta fidelia, divinam volentibus audire diligentius lectionem ministrabat ibi Dominus plenissimae expositionis aedificationem. Delectabat nobiles viros, si fieri posset, quotidie beatum Fulgentium cernere disputantem: libebat indigentiam sustinentes inde petere suppliciter eleemosynam corporalem, unde doctrinam quoque sumerent spiritalem. Frequenter enim beatus Fulgentius quos multa largiendo de temporali fame liberabat, renuntiare saeculo, sapienter admonendo, faciebat; et quamvis nihil habentes, habendi voluntatem contemnere suadebat, ita cupidus semper acquirendae ad coenobium fraternitatis, ut quamvis omnia omnibus nosset esse, monachorum tamen professioni sociare cunctos et optaret et vellet. Haec fama per dies singulos crescens, Carthaginensis quoque Ecclesiae populos ad majora gaudia provocabat, et certissimis testibus ex illa provincia venientibus beatum Fulgentium commendabat absentibus.
 
 ### CAPUT XXI. Persecutio regis Trasamundi. Trasamundus accersit Fulgentium. Fructus doctrinae S. Fulgentii.
 
 
-[0139B] {#pl.65.0139b}
+[139B] {#pl.65.139b}
 CAPUT XXI. Persecutio regis Trasamundi. Trasamundus accersit Fulgentium. Fructus doctrinae S. Fulgentii.
 44. Interea Trasamundi regis adversus religionem catholicam mens implacabilis et ira terribilis, inter asperas persecutiones subdolasque factiones, quibus aequalem Deo Patri negare Christum catholicos nunc terroribus cogebat, nunc promissionibus invitabat, sub intentione plus decipiendae multitudinis simulare coepit rationem se simpliciter inquirere catholicae religionis, reperiri neminem putans cujus posset in suis erroribus assertione convinci. Proponebat denique 69 multas ineptarum tendiculas quaestionum, nec si quis ei respondere voluisset, aut despiciebat, aut repellebat, imo quasi patienter audiens, satis fieri sibi non posse jactabat. Et revera quis homo tam obdurato cordi valuisset lumen ostendere veritatis? Efficiebat tamen plurimos religiosos 70 audax fidei suae constantia per occasiones a Domino praeparatas studiosi regis convincere blasphemias. Dicitur tamen requirenti diutius quis plenissime posset testimoniis evidentibus vindicare veritatem catholici dogmatis, 71 esse inter episcopos exsulantes beatum Fulgentium, cui nihil deesset in scientia, plurimum redundaret in gratia, qui sapienter et eloquenter roganti regi satisfaceret.
 
 
-[0139D] {#pl.65.0139d}
+[139D] {#pl.65.139d}
 45. Protinus rex probare cupiens sacerdotem, cui generaliter testimonium bonum tota religionis nostrae perhibebat Ecclesia, servum strenuum celeriter dirigit, a quo sine mora ductus atque perductus, pervenit Carthaginem laetus. Ubi tanquam fidelissimus dispensator, erogandi talenta sibi credita reperiens occasionem, coepit in hospitiolo proprio venientes ad se catholicos orthodoxos diligenter docere, rationem reddens quomodo Pater et Filius et Spiritus sanctus, manente trium personarum differentia, Deus unus a fidelibus praedicetur. Tanta autem fuit beato Fulgentio facundi sermonis suavitas, tanta in vultu ejus micabat hilaritas, ut certatim fideles universos sancta caritas traheret, vel interrogare doctissimum virum, vel audire, quoties ad interrogata respondebat. Ille vero verbum Dei sine invidia tabescente communicans, occurrebat interrogationibus omnium, neminem despiciens, nullum judicans improbum, paratus etiam ipse, si cui forte Deus per Spiritum sanctum melius revelasset, audire vel discere, tenere, sequi, approbare, sub officio doctoris humilitatem discipuli benignus et mitis exercens. Unde contigit ut multo doctior et seipso melior fieret, lucra Christo majora perquirens. Alios enim jam rebaptizatos errorem suum plangere docebat, et reconciliabat; alios autem, ne suas animas pro terrenis commodis perderent, admonebat. Et quos jam perditioni proximos sentiebat, ita blandis sermonibus leniebat, ut propter ejus benevolentiam verecundarentur cogitatam implere malitiam, reversique velociter agerent poenitentiam. Confortati alii verbis ejus et doctrinae ejus sale conditi, redarguebant Arianos haereticos cum omni fiducia. Sic mirabili gratia factum fuit ut per unum sacerdotem, cujus sapientiam rex voluerat experiri, sapientum numerus apud Carthaginem cresceret, et per ministerium persecutionis fides catholica incrementum potius quam defectum acciperet.
 
 ### CAPUT XXII. Responsio B. Fulgentii ad decem objectiones Arianorum.
 
 
-[0140C] {#pl.65.0140c}
+[140C] {#pl.65.140c}
 CAPUT XXII. Responsio B. Fulgentii ad decem objectiones Arianorum.
 46. Haec omnia rex per occultos nuntios discens egregii sacerdotis ingenium, sapientiam, doctrinam, fidem, pietatem, mansuetudinem, continentiam probat, et convenienter famae suae praeconiis, talem esse qualis praedicabatur agnoscit. Dicta proinde quaedam, veneno perfidiae plena, legenda ei celeriter dirigit, responsionem sibi flagitans reddi. Suscepit haec doctissimus pontifex, et longissimae narrationis ineptias per objectionum capitula dividens, responsiones subjecit breves, probabiles, necessarias, auctoritate testimoniorum graves, et totius rationis lumine radiantes. Quas cum multis sapientibus viris diu multumque collatas, et ad populi fidelis notitiam perductas, regi quoque longa exspectatione suspenso tradidit ingerendas. Quas rex ille barbarus intentissime perlegens, QUIA NUNQUAM praedestinatus fuerat ad salutem, laudat sapientiam, miratur eloquentiam, praedicat humilitatem, neque tamen meretur intelligere veritatem. Carthaginensis autem populus triumphi spiritalis interpres, propositiones regis fuisse convictas laeto murmure confitetur, et catholicam fidem semper esse victricem, conjunctis beati Fulgentii laudibus, gloriatur.
 
 ### CAPUT XXIII. Libelli tres ad Trasamundum regem. Liber B. Fulgentii adversus Pintam episcopum Arianum.
 
 
-[0141A] {#pl.65.0141a}
+[141A] {#pl.65.141a}
 CAPUT XXIII. Libelli tres ad Trasamundum regem. Liber B. Fulgentii adversus Pintam episcopum Arianum.
 47. Adhuc tamen rex virum doctissimum probare desiderans, de aliis eum quaestionibus rursus interrogat et interrogationem suam semel tantum beato Fulgentio praecepit legi, neque meditandi, neque describendi tribuens facultatem. Timebat enim ne verba ejus convincenda sicut prius sermonibus ejus insererentur, totiusque judicio civitatis victus esse iterum probaretur. Beatus vero Fulgentius semel sibi lecta vix recolere praevalens, respondere differebat; sed respondere eum rex magis ac magis imperabat, responsionis arguens moras, et cautelam viri sanctissimi diffidentiam judicans. Unde idem pontifex discretionis virtute subnixus, ne qua forsitan per populum mendacia spargerentur, quibus fingeretur aut non potuisse, aut noluisse beatum Fulgentium regalibus quaestionibus obviare, tres libellos mirabiles facit, ubi memoratum regem simpliciter alloquens, totius quaestionis 72 seriem quam tenui auditu perceperat, late reventilabat, docens animam rationalem Christo Domino in susceptione carnis minime defuisse. Tunc rex admiratione maxima repletus, nihil est amplius interrogare 73 ausus, nisi quod unus ex episcopis ejus, Pinta nomine, quasi respondere conatus, tacere potius noluit quam respondere aliquid potuit. Cui tamen illico beatus Fulgentius, alterius operis, quod adversus Pintam titulavit disputatione veridica restitit, et in prima defensione sua victos adversarios temere satis ostendit repetiisse certamen.
 
 ### CAPUT XXIV. Liber seu commonitorium de Spiritu sancto ad Abragilam presbyterum.
 
 
-[0141C] {#pl.65.0141c}
+[141C] {#pl.65.141c}
 CAPUT XXIV. Liber seu commonitorium de Spiritu sancto ad Abragilam presbyterum.
 48. De Spiritu sancto interroganti presbytero Abragilae per commonitorium parvissimum testimonia protulit plura, docens eum cum Patre et Filio unum Deum simpliciter confitendum. Cujus etiam commonitorii sententias inter utrumque illius temporis opus ordinavit oportere describi; legentibus omnibus fidelibus catholicis et mirantibus, erubescentibus Arianis et dolore 74 contra ipsum murmurantibus: donec malae suggestionis occasione reperta, volenti eum regi intra Carthaginem diutius retinere, diceretur ab impiis et malis hominibus: Sine causa, rex, laboras; nihil tua diligentia proficit. In tantum quippe jam doctrina Fulgentii episcopi praevaluit, ut de sacerdotibus tuis reconciliet aliquantos: proinde nisi cito subveneris, 75 religio nostra deficiet; et quicunque a nobis est baptizatus, homousion iterum praedicabit publice reconciliatus; nec si persecutionem volueris concitare, timeri poterit regalis saevitia. Multum quippe confortat stabilesque facit omnes episcopos Fulgentii praesentia.
 
 ### CAPUT XXV. Iterum relegatur Fulgentius. Praedicit celerem reditum suum.
 
 
-[0141D] {#pl.65.0141d}
+[141D] {#pl.65.141d}
 CAPUT XXV. Iterum relegatur Fulgentius. Praedicit celerem reditum suum.
 
 
-[0142A] {#pl.65.0142a}
+[142A] {#pl.65.142a}
 49. Suggerentibus talia rex quasi magna necessitate constrictus assentit, et beatum Fulgentium rursum ad exsilium Sardiniae revocare compellit. Intempesta igitur nocte (sic enim rex fieri delegaverat) ad navim beatus Fulgentius populo ignorante perducitur. Sed contrario flatu resistentibus ventis, super littus tantas passus est moras, ut per dies plurimos omnis pene illuc civitas conveniret, et de manu ejus valefaciens communicaret. Ibi autem prophetica gratia per Spiritum sanctum repletus, 76 Juliateo viro religioso nimis afflicto graviterque pro discessu beati pontificis ingemiscenti, Diutius, ait, flere noli, cito revertemur ad vos; catholicae Ecclesiae libertate reparata videbitis nos. Hoc autem, quaeso, secretum sit apud te, quod nimia caritas indicare me compulit. Sic sollicite semper beatus Fulgentius jactantiam fugit, nec in donis spiritalibus humanam gloriam quaesivit, testimonio conscientiae suae contentus, et de sola misericordia Dei fretus. Unde etiam mirabilia facere nunquam delectatus, hanc gratiam dari sibi nullatenus desideravit. Sed si quando petebatur pro infirmis et laborantibus, vel necessitatem temporalium tribulationum tolerantibus, Dominum deprecari, preces suas sub hac devotione fundebat: SCIS, DOMINE, quid animarum nostrarum saluti conveniat. Poscentibus ergo nobis quod monet necessitas, hoc misericordia tua concedat, unde spiritalis non impediatur utilitas. Oratio igitur nostrae humilitatis, si expedit, tunc ita a te exaudiatur, ut voluntas tua 77 principaliter compleatur. Et frequenter quidem Deus omnipotens oranti sacerdoti suo multa concessit; sed ille nihil propriis tribuens meritis, eorum potius fidei pro quibus exaudiebatur omnia deputabat, neque sibi, sed illis concessum hoc esse dicebat.
 
 ### CAPUT XXVI. Redit in Sardiniam cunctis laetantibus.
 
 
-[0142C] {#pl.65.0142c}
+[142C] {#pl.65.142c}
 CAPUT XXVI. Redit in Sardiniam cunctis laetantibus.
 50. Sed ne diu moras longissimas faciamus, unam ejus sententiam de faciendis mirabilibus inseramus. Mirabilia, aiebat, non conferunt homini justitiam, sed hominum notitiam. Quisquis autem hominibus fuerit notus, nisi fuerit justus, ad aeterna perveniet supplicia condemnatus. Ille vero qui misericordiae coelestis opera justificatus, in conspectu Dei solius vixerit justus, etiamsi parum sit hominibus notus, beata sanctorum gaudia percipiet coronatus. Vir igitur mirabilis timuit habere laudem de mirabilibus, quamvis 78 ampliori quotidie miraculo faceret exhortatione sanctissima multos infideles credere, multos haereticos reconciliari, multos pessimis moribus deditos continentiae faciens leges excipere; dum per ejus saluberrima monita sobrietatem discerent ebriosi, castitatem sectarentur adulteri, distribuere omnia pauperibus avari rapacesque docerentur; et mutato proposito, superbis humilitas, litigiosis pax, inobedientibus obedientia fieret dulcis. Talibus plane mirabilibus beatus Fulgentius piam semper operam dedit, quibus secum comitantibus, in omni loco et tempore gloriosus, favente aliquando sereni aeris tranquillitate Sardiniam reportatus, exsulantium coepiscoporum laetos animos reddidit, ipsamque provinciam, cui tantorum praesentia sacerdotum tribuebat ornatum, praesentiae suae luce fecit splendidam; concurrentibus undique cum gaudio Christianis hominibus videre athletam Christi fortissimum, qui certamine singulari saevientis impetum regis fregerat, ad divina castra rediisse insignibus laureis adornatum, et antiquis commilitonibus junctum, tanto amplius singulis exhibuisse laudabiliter humilitatem, quanto sciebat suam plus enituisse virtutem, memor sine dubio Scripturae monentis: Fili, quanto magnus es, humilia te in omnibus, et coram Deo invenies gratiam (Eccli. III, 20) .
 
 ### CAPUT XXVII. Novum ibi construit monasterium. Veri monachi qui sint.
 
 
-[0143B] {#pl.65.0143b}
+[143B] {#pl.65.143b}
 CAPUT XXVII. Novum ibi construit monasterium. Veri monachi qui sint.
 51. Noluit plane jam beatus Fulgentius in priore domo multis fratribus comitantibus diutius habitare: sed juxta basilicam sancti martyris Saturnini, procul a strepitu civitatis vacantem reperiens locum, 79 Brumasio 80 Calaritanae civitatis antistite venerabili prius, sicut decuit, postulato, novum propriis sumptibus monasterium fabricavit. In quo quadraginta et amplius fratribus congregatis, disciplinae coenobialis ordinem custodivit illaesum, nemini dans licentiam professionis sanctae regulam praeterire, sed principaliter hoc observandum monachis tradens, ut nullus eorum quidquam proprium sibi vindicaret, sed essent omnibus omnia communia. Dicebat enim frequenter, nec debere, nec posse monachum judicari, cui voluntas habere privatum peculium persuaserit. Ut enim monachus lautioribus forsitan cibis utatur, interdum cogit infirmitas corporis; ut autem cupiat in quamlibet exiguis rebus juris proprii dominium vindicare, superbae voluntatis et avarae cupiditatis evidens testimonium est. Distribuebat plane ipse cum summa discretione servis Dei necessaria vitae subsidia, singulorum vires infirmitatemque considerans. Verumtamen quibuscunque plus caeteris consulebat, eos humilitatem custodire amplius admonebat, dicens eis, DE SUBSTANTIA communi quisquis aliquid plus accipit, omnium fit debitor, quorum est illa substantia: porro debitorem sola juvat humilitas. Sic efficiebat ne quis scandalum pateretur, quando uni propter infirmitatem plus dare videbatur.
 
 
-[0143D] {#pl.65.0143d}
+[143D] {#pl.65.143d}
 52. Erat quoque ei nimia sollicitudo praevenire cunctorum monachorum petitiones, ante tribuendo quidquid tribuendum cuilibet vel necessitas, vel ratio manifesta monstraret. Si quis autem praesumpsisset priusquam acciperet petere, negabat ei continuo, etiamsi mereretur accipere, dicens monachos debere iis quae acceperint esse contentos. Caeterum qui sibi 81 antequam accipiant petunt, desideriis adhuc carnalibus serviunt, et omnino non perfecte de coelestibus cogitant, quandiu quid sibi necessarium sit, ipsi sibi, quia non possunt negotiando, petendo saltem providere festinant. Illos quoque veros esse monachos dicebat qui, mortificatis 82 voluntatibus suis, parati essent nihil velle aut nolle; sed abbatis tantummodo consilia vel praecepta servare. Propterea sine suo consilio nec eum fratrem qui praepositi gerebat officium, sinebat aliquid agere. Laborantes fratres et opera carnalia indefessis viribus exercentes, lectionis autem studium non habentes, minus diligebat, nec honore maximo dignos judicabat. In quo autem fuisset scientiae spiritalis affectus, etiamsi virtute corporis destitutus operari manibus nunquam posset, ab eo peculiariter habebatur dilectus et gratus.
 
 
-[0144B] {#pl.65.0144b}
+[144B] {#pl.65.144b}
 53. Amabat autem quando coram fratribus disputabat, si quis ei quaestiones proposuisset acerrimas, in quibus excellentissimo laboraret ingenio, licebatque generaliter omnibus fratribus etiam natura simplicibus, parumve intelligentibus, unde vellent interrogare; nec priusquam satisfactum sibi confiterentur rationem reddere victus taedio vel labore cessabat. Erat enim maxima ei et mirabilis gratia, corripere inquietos corde tranquillo, ita ut tunc magis quando putabatur ab aliis vehementer irasci, summa in eo vigeret regnaretque placiditas, et sine perturbatione perturbato similis multos male agentes salutari impetu perturbabat. Odiens enim vitia, diligens homines, tandiu severus apparebat, quandiu disciplinae spiritalis utilitas exigebat. Alias autem circa singulos ita mansuetus fuit, et communis et facilis, ut neminem fratrum puro nomine clamitaret, neque cum typho saecularis dominationis aliquibus quamvis parvulis imperaret.
 
 ### CAPUT XXVIII. Quae scripserit Fulgentius. Hildericus rex catholicus episcopos ab exsilio revocat.
 
 
-[0144C] {#pl.65.0144c}
+[144C] {#pl.65.144c}
 CAPUT XXVIII. Quae scripserit Fulgentius. Hildericus rex catholicus episcopos ab exsilio revocat.
 54. Scripsit eodem tempore 83 Carthaginensibus epistolam sublimi exhortatione perspicuam, ubi pene cunctos dolos et fallacia blandimenta, quibus infelices seducebantur animae ad mortem, gravissima 84 conquestione digessit. Tunc etiam de remissione peccatorum consulenti Euthymio viro religioso duobus libellis sine mora respondit. Testimonia quoque praedestinationis et gratiae 85 differentias cupientem nosse salubriter disputans docuit. Jam familiares epistolas, in quibus tamen spiritalis aedificatio continetur, et ibi apud Sardiniam commanentibus, et in Africa degentibus, et Romanis, praecipue senatoribus, viduisque ac virginibus, quarum fama laudabilis habebatur, frequenter direxit. Ad Probam virginem Christi, de Jejunio et Oratione duos libellos conscripsit. 86 Ita namque notior fuit pene omnibus gentibus ut etiam illi duo libri quos Faustus episcopus Galliarum contra gratiam subdolo sermone composuit, favens occulte Pelagianis, sed catholicus tamen volens videri, Constantinopoli offensis plurimis fratribus, ad beatum Fulgentium probandi dirigerentur. Quibus, ne occultum serperet virus, septem libris ipse respondit, plus laborans exponere quam convincere, quia dubios sermones ejus exponere, hoc erat delirantis argumenta convincere.
 
 
-[0145A] {#pl.65.0145a}
+[145A] {#pl.65.145a}
 55. Magnus plane hujus operis labor mercedem debitam cito suscepit. Mox enim ut est dictatio ipsius finita, protinus est longissimae captivitatis catena disrupta. Mors enim Trasamundi regis, et mirabilis bonitas Hilderici regnare incipientis, Ecclesiae catholicae per Africam constitutae libertatem restituens, Carthaginensi plebi proprium donavit antistitem, cunctisque in locis ordinationes pontificum fieri clementissima auctoritate mandavit.
 
 ### CAPUT XXIX. Fulgentius honorificentissime suscipitur et deducitur. Carthagine egreditur. Oblata gloria reddit Fulgentium humiliorem. Monachos ministeriis ecclesiasticis adhibet. Insignis ejus humilitas. Plurimas scripsit homilias ac habuit sermones ad populum. Libri decem contra Fabianum. Libri tres de Veritate praedestinationis et gratiae. Sub mortem maxime se dat poenitentiae. Precatio Fulgentii in summis et acerrimis doloribus. Fulgentius moriturus distribuit omnia pauperibus. Moritur S. episcopus. Ejus honorificum monumentum. Mauri Ruspense territorium populantur.
 
 
-[0145B] {#pl.65.0145b}
+[145B] {#pl.65.145b}
 CAPUT XXIX. Fulgentius honorificentissime suscipitur et deducitur. Carthagine egreditur. Oblata gloria reddit Fulgentium humiliorem. Monachos ministeriis ecclesiasticis adhibet. Insignis ejus humilitas. Plurimas scripsit homilias ac habuit sermones ad populum. Libri decem contra Fabianum. Libri tres de Veritate praedestinationis et gratiae. Sub mortem maxime se dat poenitentiae. Precatio Fulgentii in summis et acerrimis doloribus. Fulgentius moriturus distribuit omnia pauperibus. Moritur S. episcopus. Ejus honorificum monumentum. Mauri Ruspense territorium populantur.
 Beatus itaque Fulgentius, postquam sapienter expugnasset Pelagianos, laetificatos meruit videre catholicos. Inde, secundum quod per eum Spiritus sanctus praedixerat, reversus est Carthaginem cum omnibus consacerdotibus, unde solus exierat. Invenit laetos, quos reliquerat moestos. Invenit nimia exsultatione ferventes, quos reliquerat persecutionis violentiam sufferentes. Invenit habentes spiritalem patrem, quos reliquerat dolentes viduatam Ecclesiam matrem. Invenit exspectantes se cum gaudio, quos reliquerat gementes in taedio.
 
 
-[0145C] {#pl.65.0145c}
+[145C] {#pl.65.145c}
 56. Tanta autem fuit devotio Carthaginensium civium, beatum Fulgentium revisere cupientium, sic universus populus exspectabat ardenter quem viderat in conspectu suo pugnasse viriliter, ut aliis episcopis ante ipsum descendentibus, silens multitudo super littus staret, oculis et mentibus inter omnes episcopos beatum Fulgentium (quem familiariter noverat) quaerens, et eum a cunctis navibus expetens. Ubi vero facies ejus apparuit, immensus nascitur clamor, altercantibus omnibus quis primo salutaret 87 agnoscendum, quis caput benedicenti supponeret, quis extremis vel saltem digitis mereretur tangere gradientem, quis videre vel oculis procul stantem. Resonabat divina laus ex omnibus linguis. Ad Sancti quippe Agilei basilicam sequens populus et praecedens, confessorum beatorum triumphum nobilem celebrabat. Multitudo autem maxima populi beatum Fulgentium, quem plus caeteris honorabat, concurrens alacriter comprimebat: donec sancta quorumdam Christianorum provisio rotam in circuitu faciens aestuanti liberum praeberet iter in medio transeunti. Probare tamen adhuc Dominus cupiens virorum fidelium caritatem, copiosis imbribus ambulantes mirabiliter inundavit. Et quis opera pietatis ( al. caritatis) enarrare valeat absque dispendio veritatis? Immensa pluvia neminem terruit, aut obsequium 88 sacerdoti religioso praebere prohibuit; imo potius, velut benedictione coelesti desuper descendente, tantum fides nobilium crevit, ut planetis suis super beatum Fulgentium gratanter expansis, repellerent imbres, et novum tabernaculi genus artificiosa caritate componerent: imitatores eorum effecti qui, prioribus temporibus, Salvatori super pullum asinae considenti, et Hierosolymam venienti, vestimenta sua (sicut Evangelium loquitur) in via sternebant (Matth. XXI, 8) . Tale quippe aliquid et isti faciebant, qui propriis indumentis beati Fulgentii nudum caput unanimiter protegebant. Vix ergo appropinquante vespere, sanctae memoriae Bonifacio episcopo repraesentati, benedixerunt omnes et laudaverunt communiter Deum. Tunc beatus Fulgentius per omnes vicos Carthaginensis civitatis ubicunque transibat manibus et oculis demonstrabatur, laudibusque innumeris praedicabatur.
 
 
-[0146B] {#pl.65.0146b}
+[146B] {#pl.65.146b}
 57. Postquam vero domos omnium diligentium se 89 concitus visitavit, benedixit, et gaudere dignatus cum gaudentibus, qui prius fleverat cum flentibus, cunctorum desideria satiavit, vale faciens fratribus egressus est de Carthagine: per omnes prolixi itineris vias gaudia majora reperiens, in occursum suum populis undique tendentibus, cum lucernis et lampadibus et arborum frondibus, 90 reddentibus gratiam ineffabili Deo qui beatum Fulgentium mirabiliter in conspectu omnium fecerat gratiosum. Per omnes Ecclesias tanquam proprius episcopus suscipiebatur, et sic de reditu ejus omnis Byzacena provincia velut plebs una gaudebat. Quem obsecro gloriae hujus non attolleret magnitudo? Beatum tamen Fulgentium ad majoris humilitatis studium provocavit. Veniens namque cum gloria populari, et dignitatem pontificis privilegio specialis venerationis accumulans, postquam cathedram sedit, inter monachos adhuc habitare desideravit. Et ne videretur abbatis Felicis adventu suo minuere potestatem, imperandi monachis omnem sibi ademit voluntarie facultatem, non suam, sed alterius volens ipse quoque sequi voluntatem. Et qui adhuc monachus dispensationem susceperat fratrum, jam episcopus dominari noluit in proprio monasterio: sic sollicite cavens ne Felicem contristaret abbatem, ut exhibens supervenientibus hospitalitatem, si quando vel multiplicari panem, vel aliquid amplius exhiberi necessitas expetisset, abbatis primo Felicis consilium requireret. In omni denique concilio Byzaceno, de rebus majoribus ipse primus consulebatur; in monasterio proprio de rebus minimis abbatem Felicem suppliciter consulebat.
 
 
-[0147A] {#pl.65.0147a}
+[147A] {#pl.65.147a}
 58. Parum fuit beato Fulgentio verbis et operibus hanc humilitatem sequi ac retinere, nisi per scripturam quoque firmaret nihil se in illo monasterio proprium vindicare, nec pro potestate, sed pro caritate inter monachos habitare. Considerans enim vir providus ne quod servi Dei simplices praejudicium postea paterentur, obicem contradictionis in hac scriptura successoribus suis apposuit, quia utilitati monachorum Deo servientium nihil praeposuit. Emit tamen juxta ecclesiam domum, cui fabricandae curam maximam diligenter impendit ne futuro successori suo deesset hospitium. Clericorum vero si qua defuerunt ministeria reparans, probatos sibi multos ex fratribus monachis ad ecclesiasticam militiam transtulit; ibi quoque caritati consulens, ut dum pene omnes clericos ex illo monasterio ordinat, antiquae familiaritatis monente notitia, nulla lis aliquando inter monachos et clericos ventilaretur.
 
 
-[0147B] {#pl.65.0147b}
+[147B] {#pl.65.147b}
 59. Summam quoque diligentiam praebuit ne quis clericus ambitiosis vestibus ornaretur, ac negotiis saecularibus occupatus ab officio ecclesiastico diutius vagaretur: jubens omnes non longe ab ecclesia domos habere, manibus propriis hortum colere, psallendique suaviter aut pronuntiandi curam maximam gerere. Per singulas septimanas omnes clericos ac viduas, et quicunque potuisset ex laicis, quarta et sexta feria statuit jejunare, quotidianis vigiliis, jejuniis, matutinis et vespertinis orationibus adesse praecipiens omnes. Aliquantos inquietos verbis, aliquantos verberibus coercebat, quos culpa manifesta flagellari coegerat. Ita vitia cunctorum salubri disputatione mordebat, ut nullius interserens nomen omnes cogeret metuere, et latentia quoque peccata salubriter timendo deserere. Verumtamen quomodo inter proprios clericos minorem posset habere cautelam, qui diuturnas etiam finitimarum plebium rixas et contentiosa certamina dirimebat? Ipse denique Maximianensis animositatem plebis, ordinatum sibi episcopum recipere nolentis, salubri admonitione sedavit, debitumque finem gravissimo scandalo statuens, cuncta inter eos modeste et salubriter pacificans ordinavit.
 
 
-[0147D] {#pl.65.0147d}
+[147D] {#pl.65.147d}
 60. In concilio quoque 91 Vincensi, judicio sacerdotum omnium qui convenerant, episcopo cuidam nomine Quodvultdeo, qui priorem se illius existere confirmabat, antepositus et praelatus, ipso die et tempore tacuit, nec auctoritatem concilii excusando minuere voluit. Sed ubi post concilium dolere sensit episcopum, timens propter suum honorem generari fratri scandalum, meliusque judicans per caritatem se fieri minorem quam sine caritate majorem, Suphetani postea concilii gloriosum respiciens adesse conventum, precem supplicem coram omnibus fudit, ut, sibi rursum se volente, Quodvultdeus episcopus praeferretur, ut nomine suo posterius recitato, laetus deinceps viveret consacerdotis animo reconciliato. Mirati sunt episcopi humilitatem talia postulantis, nec contristare voluerunt offerentem Deo sacrificium humilitatis, ad custodiendam spiritus societatem in vinculo caritatis. Ubi sunt nunc illi quibus eminendi super caeteros dominatur affectus, qui se etiam suis prioribus anteponunt, indebita sibi privilegia vindicantes? Ecce beatus Fulgentius, nec primatum quem meruit defendere voluit, quia sine caritate prior esse alicui minime concupivit.
 
 
-[0148A] {#pl.65.0148a}
+[148A] {#pl.65.148a}
 61. Catholicae Ecclesiae singularis magister et doctor, licet inter varias occupationes hic in Africa parum vacaret, plurimos tamen ecclesiasticos sermones, quos in populis diceret, scribendos dictavit: et ubicunque sermonem faciebat, omnium animos demulcebat, nec inanes et vanissimos plausus, sed compunctionem generans cordis. Exspectavit eum sanctae memoriae Bonifacius episcopus Ecclesiae Carthaginensis apud Burnos ( al. Furnos) Ecclesiam dedicans, duobus diebus se praesente tractantem, quoniam tantum delectatus est audire verbum Domini de ore ejus, ut donec ille sermonem finiret, ipse 92 terram lacrymis irrigaret, gratias agens Deo, cujus gratia semper in Ecclesia catholica summos excitat praeclarosque doctores. Multa jam reversus de exsilio condidit nova, decem libros Fabiani mentientis falsa gesta convincens; de veritate praedestinationis et gratiae libellos tres confecit, aliaque multa digessit, quae si quis scire voluerit, in ejus monasterio veraciter scripta reperiet.
 
 
-[0148C] {#pl.65.0148c}
+[148C] {#pl.65.148c}
 62. Nobis autem jam tempus est dicere quomodo post omnia bona opera sua requieverit, ad coeli regna translatus. Ante annum ferme quam de isto saeculo reperetur, profunda cordis compunctione permotus, reliquit subito ecclesiasticas occupationes. Et de ipso quoque monasterio suo secreto recedens, ad insulam Circinam paucis comitantibus fratribus navigavit, ubi in quodam brevi scopulo, cui nomen est Chilmi, ubi jam monasterium fabricari mandaverat, lectioni et orationi et jejuniis vacans, veluti sciret appropinquare sibi novissimum diem, sic ex toto corde suo poenitentiam gessit. Et quamvis tota vita ejus, ex quo monachorum professionem conversus ex toto corde suscepit, poenitentiae fuerit tempus, in hac tamen insula multo amplius ac multo diligentius, inchoanti similis, membra sua mortificavit, et in conspectu solius Dei flevit. Inde jam plurimis de absentia sacerdotis murmurantibus, caritatis necessitate constrictus iterum descendit ad monasterium suum, consueta hominibus religiosis exhibere solatia, laboresque durissimos pro utilitatibus proximorum longanimiter sustinere.
 
 
-[0148D] {#pl.65.0148d}
+[148D] {#pl.65.148d}
 63. Non multi autem fluxerant dies, et ecce servum fidelem bonus Dominus requirebat. Incidit enim repente in corporalis infirmitatis acerrimas passiones, ubi septuaginta prope diebus aegritudine fatigatus, hoc solum frequenter dicebat: Domine, da mihi modo hic patientiam, postea indulgentiam. Nec ab isto sermone aliquantulum ( al. aliquando) cessavit, sive dolor affligeret, sive febris incenderet, sive lassitudo dissolveret. Persuadentibus autem medicis ut lavacris balnearibus uteretur: Nunquid balneae, inquit, facere poterunt ne homo mortalis expleto vitae suae tempore moriatur? 93 Si vero proximam mortem nec aquarum calidarum possunt fomenta repellere, cur mihi, obsecro, persuadetis ut rigorem diu servatae professionis in fine dissolvam? Sic salutem suam supernae voluntati fideliter credens, postquam se sensit sine aliqua dubitatione dissolvendum, vocans universos clericos suos praesentibus monachis, allocutus est eos dicens, Ego, fratres, animarum vestrarum saluti prospiciens, molestus apud vos forsitan et difficilis exstiti; et ideo obsecro vos ut ignoscat mihi quisquis aliquid dolet. Et si forsitan severitas nostra modum transgressa est debitum, orate ne mihi hoc Dominus imputet ad peccatum. Cumque talia beato Fulgentio lacrymosis singultibus exprimente, cuncti simul super genua ejus caderent, semper bonum, semper affabilem, pro omnium salute, sicut decuit, invigilasse clamantes, Provideat ergo vobis, ait, Dominus Deus meus pastorem dignum se.
 
 
-[0149B] {#pl.65.0149b}
+[149B] {#pl.65.149b}
 64. Tunc imperato silentio, paululum requievit. Et deinde pauperum curam gerens, requisita summa pecuniae, de qua fidelissimus dispensator quotidie egentibus ministrabat, totum jussit expendi; per seipsum memoriter recolens viduarum, pupillorum, peregrinorum, cunctorumque illic indigentium nomina, quibus quid singulatim daretur propria deliberatione constituit; haeredes in hoc saeculo non habens, haereditatem hujus benevolae sollicitudinis pauperibus derelinquens. Sed nec suos clericos debita benedictione fraudavit; ipsorum quoque paupertati misericorditer consulens; ac secrete omnia praeordinans, orans jugiter, et intrantes singulos benedicens, usque ad extremam horam sana mente permansit. Postremo die kalendarum Januariarum post peractam vesperam, beatum spiritum feliciter in manus Domini tradidit, annum sui episcopatus agens vicesimum quintum, vitae autem totius sexagesimum quintum, sicut multis ante fratribus morti proximus indicavit.
 
 
-[0149D] {#pl.65.0149d}
+[149D] {#pl.65.149d}
 65. Ipso autem die sanctum corpus ejus sepeliri minime potuit; sed in oratorio monasterii constitutum, tota nocte illa in psalmis, hymnis et canticis spiritalibus vigilare monachos simul et clericos invitavit. Mane vero postquam multitudo maxima populorum de locis finitimis ad exsequias venit, sacerdotum manibus ad ecclesiam civitatis, quae Secunda dicitur, ubi etiam reliquias apostolorum constituerat, deportatus, sortitus est honorabile monumentum. Primus plane in eadem basilica pontifex poni meruit, ubi nullum mortuum, neque sacerdotem, neque laicum sepeliri consuetudo sinebat antiqua. Sed magna vis dilectionis removebat impedimentum consuetudinis, ambientibus universis civibus, et cum summa devotione quaerentibus, ut ubi vir sanctus et Deo amabilis fuerat consecratus, ibi orationibus singulorum semper etiam localiter videretur adjunctus. Probaverunt quippe saepius quanta bona illis oratio beati Fulgentii praestiterat, et quanta mala repulerat, sicut postea manifestis indiciis evidenter apparuit, quando non post plurimos dies accersitionis ( al. decessionis) ejus, inimica gens Maurorum Ruspense territorium repente vexavit, rapinis, caedibus, incendiis, multa devastans, atque intra ipsos ecclesiae parietes quos invenire potuit jugulans. Quis beati Fulgentii gratiam non miretur? Quandiu vixit furorem belli civitas illi commissa non sensit. Et cum tota pene provincia captivitatem sustineret horribilem, Ruspa fuit incolumis, propter sacerdotem venerabilem, cujus vita propriis civibus murus fuit.
 
 
-[0150B] {#pl.65.0150b}
+[150B] {#pl.65.150b}
 66. Nec hoc interim praetereundum silentio judicavi, quod dum ei successor idoneus quaereretur, discordantibus laicis et clericis, annum prope integrum prolixitas contentionis exegit; et illo die sanctitas tua super cathedram ejus sedit, quo ipse defunctus est. Ornari quippe hoc privilegio meruit prima solemnitas ejus depositionis, ut multo amplius venerabilis fieret per gaudia tuae ordinationis. Vis autem nosse quomodo non fortuitis motibus ista provenerunt, sed illius orationibus demonstrantur esse concessa? Recole visionem fidelissimam beati Pontiani episcopi Thenitani, quam sic ipse narravit: Eunti mihi secundum praeceptum Datiani primatis, ut Ruspensi Ecclesiae eligeretur antistes, idem beatissimus Fulgentius per tempus quietis apparuit; et affabili, sicut solebat, aspectu salutans amicabiliter, Quo, inquit, nunc sanctitas tua velociter ambulat? Cui respondi, Ut episcopus Ruspensi Ecclesiae eligatur. Ille vero subridens, Jam, inquit, ordinatus est. Nonne apparet illius orationibus fuisse perfectum, quod est visitante praedictum? Qui ergo confirmationem noverat necdum electi vel ordinati, diem quoque quo in cathedra consedere poterat ordinatus jam orando scire meruerat. Votis itaque continuis et fideli devotione semper optamus ut gloriae illius factus particeps in aeternum, non indignus tanto praecessore, feliciter vivas, operisque hujus de perfectione nobiscum Domino gratias agas, et pro his quae minus forte dicta sunt eloquenter ab omnibus sapientibus lectoribus veniam petas.
 
 
-[65] {#pl.65.65}
+[65] {#pl.65.65.2}
 P. Chiffletio aliisque videtur quod a Ferrando Ecclesiae Carthaginensis diacono, propter rationes ab ipso allatas in praefatione ad opera Fulgentii Ferrandi Divione edita anno 1649. Alios tamen hae non convincunt, cum Vitae auctor videatur a latere Fulgentii non discessisse, nec id de Ferrando possit affirmari. V. Bolland. 1 Jan., p. 32, § 3. In ms. Colb. nec non in Vita a Chiffl. edita inter opera Ferrandi, ubi presbyter habitabas. In Antuerp. editione, habitas. Hinc Joannes Molanus in sua ad eamdem editionem praefatione, scriptam arbitratur hanc Vitam ad Felicianum S. Fulgentii successorem in monasterii regimine, non vero in episcopatu. Ms., rigabant, additque haec, velut paradisi rivus aquae abundantius effluebant verba ex ore ejus, et in modum lacrymae oculorum ejus rigabant. In posterioribus editionibus, diriguntur. Sic ms. In reliquis, denique. Ms., Honoricus. Ant., Hunericus et Gensericus, et in margine, Geisericus. Ms. et Chiffl., manere jam. Ms. et Ant., Byzantium. Apud Chiffl. vero, ad Bizacium. Idem habetur in margine apud Ant. edit. additurque Bythyniam. Ant., Marriana. Ms. et Ant., praescia. Chiffl., praescius. Sic ms. At Chiffl. et Ant. in margine, consuetudinem. Ms., rationabilis. Sic ms. cum Chiffl. In Ant. vero, Neque nos hujus exactoris honori. Ms., in monasterio. Ita ms. At reliqui, et tam delicati viri, etc. Ms., Cum quibus nequiter diu vixerat. Ms., Honorici. Ms., Ille vero sciens eum saeculariter omnino viventem. In ms., tui animi propositum. Ms., affabiliter irridens. Ms., sanctissimam. In ms., non dolere, adhuc virtutis ejus nescia, non putabat. Ant. recusabat. At Chiffl. cum ms. et Ant. in margine, excusat. Ant., crebrescente. Sic Ant. Chiffl., barbaricae multitudinis; ms. vero, Maurorum. Ms. noster cum aliquot aliis a Chiffl. visis, favore. Idemque praefert Ant. editio in ora libri. Sic ms. Caeteri sic distinguunt, persecutor acerrimus. Hic, etc. Sic ms., et quidem rectius, ut videtur, quam caeteri in quibus habetur, non tantum aliquos reconciliando, sed, etc. Ita ms. et codices in notis a Chiffl. laudati. Editi vero, deputatis; in margine, distributis. Ms., adhuc. Ms. nequitiam. In aliis, manus saeva. Ms. et Bollandus, et Ant. in margine, propter odium. Utrumque bene: quia etsi illata est propter odium religionis, tamen propter ejusdem amorem tolerata est injuria. In quibusdam, Ydidi; in aliis, Indidi. Vide notam Chiffl. ad hunc locum in Ferrando. Apud Chiffl. et ms., Sacerdotis. Ms. paulo aliter, per alterum fratrem, fuit enim simplex, etc. Sic apud Chiffl. In Ant., Ego etiam. Ms., Ego enim. Chiffl., bonae indolis mens. Ant., Theodorici. Emendamus ex ms. et Chiffl. propter rationem ab eodem in notis allatam. Sic ms. referendo ad nobilitatem; caeteri, decoratum. Apud Chiffl., intuitus, nugis illis saecularibus, etc. Sic Chiffl. cum ms., a quo abest vox civitatis. Ant., ad illam supernam Hierusalem feliciter desiderandam. Ms. cum nonnullis a Chiffl. laudatis, Sylvestrio. Ms. cum Ant. in textu, Byzantinae. In marg. vero, Byzacenae, conformiter Chiffl. Ms., conversationis. Sic Chiffl., excepto quod pro discendi emendamus distendi ex ms. qui paulo aliter legit sic, efficitur pater: quamvis, etc. Ampliori sollicitudine distendi compellitur. Ant. autem, Quamvis sane, etc. Hic variant codices. Nam Ant. in margine, situm monasterium Vincensi, etc. Ms., Juncensi, Chiffl., Vicensi. Quidam codices (ex Chiffl.), Vivecensi; plerique, Vincensi. Sic ms. cum aliis a Chiffl. laudatis. In Ant., Vennefensi, conformiter nonnullis codd. ab eodem visis. Chiffl. ipse, Benefensi. Sic apud Chiffl., Ant., in illius discessu. Ms. vero utraque voce caret. Ant. in marg., Vintorum. Vide notam Chiffl. Ant., Beatum Fulgentium primum sacerdotem. Ant., in locis. Ms. cum Chiffl. caret hac particula in. Chiffl., honoris sumendi. Ant., vehementer angebat. Sic ms. Caeteri, Tum repente. In Ant., et vicinis . . . licentia datur, desuntque, haec, eo annuente. Ms., Nimis autem gravissimus vir sapiens aspectu. In ms., saevit et tardus. Innumeris denique congregatis venienti filio pacis, etc. Ant., innumeris de viis congregatis. Ms., integritate. Ita codices nostri. Alii quidam a Chiffl. laudati, vilissimis. Ms., lactinio pallido. Forte non male. Ant., conscientiae. Chiffl., ideo plus suasus oleum accipere. Ant., Tali vero, in marg., praecipiebat uniri. Apud Chiffl., curam vel consolationem postponeret monachorum. Chiffl. cum ms., in paucis suis. In ms., Si enim . . . . ita paratus erat semper obedire jubentibus, ne praesumeret, etc. Ant., Si enim . . . erat paratus . . . nec praesumebat. Non legimus quae sequuntur in ms. nec apud Chiffl. Ms., multis. Ant., audaces. Ms., Dicitur tandem requirere . . . . . Dicitur esse inter. Ms., totius quaestionis, quam tenui auditu perceperat, latera ventilabat. Ms., nisus. Ms., in ipso. Ms., religioni nostrae, deficiet. Apud Chiffl. codd. alii, Juliteo; alii, Viliateo, alter Villeo. Ant., feliciter. Sic ms. At Ant., ampliora quotidie miracula faceret exhortatione. Ex Chiffl. Brimasio ferunt nonnulli; alii, Viliateo; alter, Villeo. Chiffl., Caralitanae. Ant., qui sibi plus quam indigeant. Ms., voluntatibus suis. De hoc opere in Ant. editione in ora libri scribitur, Puto eam esse quam ad Donatum habemus. Ms., cum quaestione. In ms., differentia. Ita Chiffl. At vero Ant., Ita erat notior omnibus gentibus ut duo libri . . . . . Constantinopoli offensi a plurimis fratribus ad beatum Fulgentium probandum dirigerentur. Ms., agnoscendo, quis caput supponeret ad benedicendum. Ms., sacerdotibus gloriosis. Sic ms.; caeteri, petitus. Chiffl., agentibus Deo gratias ineffabiles. Ms., Juncensi. Ant., Vivecensi. Apud Chiffl., ipse lacrymis genas rigaret. Ms., si vero proximat mors, etc.

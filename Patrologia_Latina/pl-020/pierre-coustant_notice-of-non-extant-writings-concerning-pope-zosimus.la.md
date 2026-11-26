@@ -1,17 +1,17 @@
 ---
-id: pl.020.3733
-sigla: pl.20.notice-of-non-extant-writings-concerning-pope-zosimus
+id: pl.020.3733.la
+work: pl.020.3733
 title: "Notice of non-extant writings concerning Pope Zosimus"
-work: "Notice of non-extant writings concerning Pope Zosimus"
 creator: "Pierre Coustant"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 20"
+authority-type: father
+edition: "PL 20"
 columns: "20"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3733.xml)"
 status: current
-anchors: "sigla.reference — {#pl.20.colN}"
+anchors: "migne-column — {#pl.20.colN}"
 ---
 
 # Notice of non-extant writings concerning Pope Zosimus
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.20.colN}"
 **Author**: Pierre Coustant  
 **Series**: PL 20  
 **Columns**: 20  
-
 [20] {#pl.20.20}
 Notitia
 APPENDIX AD OPERA S. ZOSIMI PAPAE. NOTITIA SCRIPTORUM NON EXSTANTIUM, QUAE AD ZOSIMUM PAPAM ATTINENT.(D. Coustant. Epist. Rom. Pont. tom. I.)
@@ -28,7 +27,7 @@ APPENDIX AD OPERA S. ZOSIMI PAPAE. NOTITIA SCRIPTORUM NON EXSTANTIUM, QUAE AD ZO
 I.
 
 
-[0685B] {#pl.20.0685b}
+[685B] {#pl.20.685b}
 Hic recolere satis est Pelagii litteras una cum libello fidei ipsius, necnon epistola Praylii Hierosolymitani episcopi ad Innocentium missas, sed eo defuncto successori illius Zosimo redditas, nec opus est repetere, quae de illis ad calcem epistolarum Innocentii disseruimus.
 
 ### II.
@@ -36,97 +35,97 @@ II.
 2. Innocentio pontifice, uti jam observavimus, Coelestius Carthagine accusatus, ibique communione ecclesiastica privatus, ab hac sententia credidit appellandum. Sed appellatione sua neglecta (Mar. Merc. Common., c. I) , Ephesum primum, ubi presbyterii locum per obreptionem petiit, tum Constantinopolim contendit. Tandemque fere post sexennium Romam se conferens, Zosimo pontificatum ineunti libellum obtulit, ab eoque petiit audiri. Hoc in libello cum fidem suam a Trinitate unius deitatis ad mortuorum resurrectionem, qualis futura est, explicuisset, ubi ad id, de quo agebatur, ejus pervenit sermo, praemisit: Si quae vero praeter fidem quaestiones natae sint, de quibus esset inter plerosque contentio, non ego quasi auctor alicujus dogmatis definita hoc auctoritate statui, sed ea quae de Prophetarum et Apostolorum fonte suscepi, vestri apostolatus offerimus probanda esse judicio; ut, si forte ut hominibus quispiam ignorantiae error obrepsit, vestra sententia corrigatur. Eodem in libello, teste Augustino lib. de Gratia Christi c. 33, Coelestius parvulos et baptizari in remissionem peccatorum confessus est, et negavit ullum habere originale peccatum. Ipsa verba, quibus id professus est, idem Doctor lib. de Pecc. Orig. c. 5 et 6 refert in hunc modum: Infantes autem baptizari in remissionem peccatorum, secundum regulam universalis Ecclesiae et secundum Evangelii sententiam confitemur: quia Dominus statuit regnum coelorum nonnisi baptizatis posse conferri. Quod, quia vires naturae non habent, conferri necesse est per gratiae libertatem. In remissionem autem peccatorum baptizandos infantes non idcirco diximus, ut peccatum ex traduce firmare videamur; quod longe a catholico sensu alienum est: quia peccatum non cum homine nascitur, quod postmodum exercetur ab homine: quia non naturae delictum, sed voluntatis esse monstratur. Et illud ergo confiteri congruum, ne diversa baptismatis genera facere videamur; et hoc praemunire necessarium est, ne per mysterii occasionem, ad Creatoris injuriam malum antequam fiat ab homine, tradi dicatur per naturam.
 
 
-[0686B] {#pl.20.0686b}
+[686B] {#pl.20.686b}
 3. Reliqua libelli hujus verba excidisse eruditorum, qui Joannem Garnerium praecesserunt, eommunis est sententia. Is tamen Dissert. 5 in Mar. Mercatorem, pag. 313, primam ac maximam ejus partem haberi putat Sermoni Augustini alias 190 (leg. 191) de Tempore insertam; adeo ut si huic parti subjungatur verba ex Augustino proxime descripta, nihil jam ipsi ad integritatem totius libelli desiderandum videatur. Alii quidem praedictam citati Sermonis partem ad Pelagii libellum pertinere censent: sed ille inter hanc portionem ac Pelagii libellum eas deprehendit diversitates, quibus, nec unum opus, nec unius esse judicat. Et ut id ipsum aliis persuadeat, libellum Pelagii in una columna, et quod Augustini Sermoni 191 de Tempore insertum est in altera e regione posita repraesentat, ac varietates utrobique occurrentes Italico charactere distinguit. Verum hae adeo leves raraeque sunt, ut in uno specimine purum Pelagii libellum, in altero vero eumdem libellum minus purum, et ab eo qui Sermonis memorati exordium composuit, interpolatum exhiberi merito quisque sentiat.
 
 ### III.
 
 
-[0686D] {#pl.20.0686d}
+[686D] {#pl.20.686d}
 III.
 4. Cum hunc Coelestii libellum ac praedicta Pelagii scripta Zosimus accepisset, convocato clero, accitoque Coelestio, ipsius ac Pelagii causam examinari atque ea de re acta confici praecepit. Gesta illa exinde Basilisco tradita, ut ea deferret in Africam, quo hunc subdiaconum anno 417, ante 2 Novembris diem pervenisse ex epistola 8, n. 4, certum est. De his gestis Marius Mercator (Common. c. 1) , qui eorum exemplaria penes se fuisse testatur, istud tradit: Coelestius interrogatus, cum ab illo cognitore (Zosimo) aliquatenus terreretur, crebris responsionibus et prosecutionibus suis spem praeseminavit condemnare se capitula, de quibus apud Carthaginem (a Paulino) fuerat accusatus, promittens. Id enim et instantius jubebatur, ab eoque vehementius exspectabatur. Eamdem rem pluribus prosequitur Augustinus lib. de Pecc. orig., c. 7. Sed ipsa gestorum verba, ad quae uterque respicit, a Paulino diacono in superiori epistola 8, n. 2, referuntur, ubi cum unicuique illa consulere facile sit, ea hic repetere supersedemus.
 
 ### IV.
 
 
-[0687B] {#pl.20.0687b}
+[687B] {#pl.20.687b}
 IV.
 5. Hilarius Narbonensis episcopus iniquo animo ferens quod Zosimus Patroclo Arelatensi antistiti non in Viennensi tantum provincia, sed et in duabus Narbonensibus episcopos ordinandi potestatem attribuisset, relationem ad eum misit (Epist. 6, n. 1) , qua suum esse obtendebat, in Narbonensi I provincia sacerdotes ordinare. Neque tamen hoc jus veteri, ut exigebatur, consuetudine sibi vindicabat, sed quadam decoris et honestatis specie, asserens in aliena provincia ab alio non debere fieri sacerdotes. Hanc relationem Zosimus epistola 6, anno 417, Septembris 29 die data, refutat.
 
 ### V.
 
 
-[0687C] {#pl.20.0687c}
+[687C] {#pl.20.687c}
 V.
 6. Aurelius aliique Africae episcopi, anno 417, circa mensis Novembris initia Carthagine congregati, de Coelestio ad Zosimum papam rescripserunt, cum eo sic expostulantes, quasi haeretico huic in omnibus accommodasset fidem, atque illius verbis non discussis ad omnem syllabam assensum praebuisset. His in litteris sibi, utpote apud quos accusatus sit Coelestius, notas esse memorabant illius artes. Tum praemonentes sinceram non esse illius fidem, Zosimum obtestabantur, ne illum praepropere absolveret, sed res in eo relinqueret statu, in quo ante novissimam cognitionem erant, hoc est, a communione, qua privatus ab Innocentio fuerat Coelestius, alienum remanere interim sineret. Quod cum edisseruerint tam copiose ut eorum litteras voluminis nomine donare Zosimus non dubitarit, hoc tamen modeste adeo praestiterunt, ut hujus papae animum in Coelestii gratiam quantumvis propensum a praeconcepta de illo opinione avocarent, ut ex epistola 13, qua ipsis rescripsit, liquet.
 
 
-[0687D] {#pl.20.0687d}
+[687D] {#pl.20.687d}
 7. Nonnulli, quorum eruditioni deferimus plurimum, uni Zosimi epistolae secundae duas ab Afris redditas esse opinantur, unam videlicet e Carthaginensi concilio, quod Aurelius, ne duorum mensium a Zosimo praescriptum intervallum sine epistola elabi sineret, festinato congregarit; alteram vero ex altero concilio, in quo item Carthagine plures episcopi e diversis provinciis, ineunte mense Novembri anni 417 convenerint. Verum varios Augustini aliorumque Patrum locos, quibus sententiam suam fultam putant, si quis diligenter excusserit, nullum, qui ei reipsa faveat, deprehendet. Et ex iis quidem, quos ad concilium anno 417 habitum accommodant, nullus est, qui non ad concilium anno sequenti kalendis Maiis celebratum commodius referatur (Epist. al. 47, nunc 215, n. 2) . Nominatim vero illud memorant Augustini: Quod papae Zosimo de Africano concilio scriptum est, ejusque rescriptum ad universos totius orbis episcopos, et quod posteriori concilio plenario totius Africae contra ipsum errorem breviter constituimus, legimus. Ubi negandum non est duo ab Augustino distingui concilia, quorum unum Africanum, alterum plenarium vocet. Sed ex his ne unum quidem, nedum ambo, ad annum 417 referri queat. Id certe, quod plenarium nuncupat, celebri illo Zosimi ad totius orbis episcopos rescripto posterius fuisse aperte docet. Neque ambiguum est, quin Africani concilii nomine synodum anno 418 kalendis Maiis habitam, quae praedictum Zosimi rescriptum antecessit, idem Doctor intelligat. Quod confirmare licet cum ex his lib. de Pecc. Origin. cap. 7: Postea quam ex AFRICANO episcoporum concilio rescripta directa sunt, quid fuerit consecutum ut justissime in eum sententia proferretur, cuncta legite, tum ex istis ejusdem libri cap. 21: Post rescripta quippe AFRICANI concilii . . . . . cura fidelium patuerunt quae litteris suis, quas conscripsit per orbem perferendas, papa Zosimus exsecranda adtexuit. Augustino concinit Prosper lib. contra Collatorem, c. 10, seu 5, n. 15. Quippe quod ibi velut in Africano concilio constitutum laudat in hunc modum: Erraverunt Africana episcoporum concilia, quae decretis suis constituerunt utrumque Dei donum esse, et scire quid facere debeamus, et diligere ut faciamus, totidem verbis definitum legere est in synodo Carthaginensi anno 418 kalendis Maiis habita, can. 4, seu 5. Nec movere quemquam debet quod ibidem subjicit Prosper: Erraverunt CCXIV sacerdotes, qui in epistola, quam suis constitutionibus praetulerunt, etc., quasi jam aliud concilium, memorare incipiat. Non enim his verbis aliud concilium, sed ejusdem concilii aliud scriptum, puta epistolam praedicti concilii decretis praefixam commemorat.
 
 
-[0688C] {#pl.20.0688c}
+[688C] {#pl.20.688c}
 8. Sed et intra illud tempus, quo Zosimi de Coelestio litterae Afris traditae sunt, et quo illi conscripserunt eas, quibus idem papa epist. 12 respondet, vix octo dierum excogitare licet intervallum. Nempe Basiliscus subdiaconus eas Zosimi litteras, quibus Coelestii accusatores Romae, ut eum ibi praesentem arguerent, intra secundum mensem sistere se jubebantur, in Africam perferendas suscepit. Nec dubium quin iste subdiaconus statim ab adventu suo specialem Coelestii accusatorem Paulinum convenire non distulerit. Atqui Paulinus sese 2 Novembris die a Basilisco conventum ac verbo tenus Romam citatum testatus, sexto post die, hoc est Novembris 8, libellum ad Zosimum per Marcellinum Carthaginensis ecclesiae subdiaconum misit. Cum igitur Zosimus epistola 13, n. 2, respondere se significet Afrorum litteris sibi per eumdem Marcellinum datis, consequens nobis videtur, ut hae Afrorum litterae una cum libello Paulini eodem 8 Novembris die Marcellino traditae fuerint. Jam vero intra paucos illos dies, quibus et Basiliscus in Africam advenit, et Marcellinus inde Romam profectus est, in eadem civitate duas celebres synodos, a quibus seorsim litterae ad Zosimum missae sint, habitas esse quis sibi persuadeat? Et istud quidem observasse juverit, non modo ut historica illustraretur veritas, sed maxime ne crederetur Zosimus de rebus summi momenti, de quibus duo concilia copiose ipsi scripsissent, jejune omnino ac non sine quadam negligentiae aut etiam superbiae ac fastus nota rescripsisse. Ea enim suspicio prorsus evanescit, ubi una tantum admittitur Afrorum epistola, cui accurate pro tempore respondet. Fieri demum potuit, ut Afri, qui concilia frequenter celebrabant, Carthagine jam congregati, aut propemodum congregandi essent, cum secundam Zosimi epistolam acceperunt. Unde factum est ut ipsi citius rescriberent, quemadmodum anno sequente contigit.
 
 ### VI.
 
 
-[0689B] {#pl.20.0689b}
+[689B] {#pl.20.689b}
 VI.
 9. Tunc opportune accidit, ut Zosimi epistola 12 ab Afris III kalendas Maias anni 418 acciperetur. Ipsi enim triduo post, hoc est ipsis kalendis Maiis, Carthagine in basilica Fausti celeberrimum eadem de causa concilium habuerunt. In eo consederunt Aurelius episcopus Carthaginensis, Donatianus Teleptensis provinciae Byzacenae primas et alii CCII, tam ex provincia Byzacena, quam Mauritania Sitifensi, Tripolitana, Numidia, Mauritania Caesariensi et Hispania congregati, ut in exemplaribus Codicis a Quesnello vulgati c. 13 legimus. Concilio huic Prosper lib. cont. Collat. c. 5, n. 15, et resp. ad object. 8 Gallorum, Prosperi item Chronico consentiente, episcopos quatuordecim supra ducentos, Photius vero codice 53 quatuor supra ducentos viginti interfuisse tradunt. Quamvis autem in codice Quesn. plenarium inscribatur, non aliud tamen ab eo esse jam probavimus, quod Augustinus lib. de Pecc. orig., c. 8 et 21, necnon lib. II ad Bonifacium c. 3 Africanum nuncupat.
 
 
-[0689C] {#pl.20.0689c}
+[689C] {#pl.20.689c}
 10. Episcopi illic congregati octo canones, quales Codex Quesn. c. 13 exhibet, Milevitano II concilio perperam tribui solitos, condiderunt, eosque ad Zosimum praefixa illis epistola miserunt. Canones illos ipse adoptavit Zosimus. Certe in Tractoria, de qua mox dicturi sumus, tertium, quartum et quintum velut propria sedis apostolicae decreta haberi voluit. Epistolae autem eis adjunctae fragmentum Prosper lib. cont. Collat. c. 5, n. 15, nobis asservavit et commendavit his verbis: « Erraverunt CCXIV sacerdotes, qui in epistola quam suis constitutionibus praetulerunt, ita ad apostolicae sedis antistitem B. Zosimum sunt locuti: Constituimus in Pelagium atque Coelestium per venerabilem episcopum Innocentium de beatissimi apostoli Petri sede prolatam manere sententiam, donec apertissima confessione fateantur, gratia Dei per Jesum Christum Dominum nostrum non solum ad cognoscendam, verum etiam ad faciendam justitiam, nos per actus singulos adjuvari: ita ut sine illa nihil verae sanctaeque pietatis habere, cogitare, dicere, agere valeamus. »
 
 
-[0690A] {#pl.20.0690a}
+[690A] {#pl.20.690a}
 11. De eadem epistola loqui videtur Augustinus lib. II ad Bonifac., c. 3, ubi ait: Ex Africa Romam litterae postea venerunt id continentes: Non sufficere hominibus tardioribus et sollicitioribus, quod se generaliter Innocentii episcopi litteris consentire (Coelestius) fatebatur: sed aperte eum debere anathematizare quae in suo libello prava posuerat; ne si id non fecisset, multi parum intelligentes, magis in libello ejus illa fidei venena a sede apostolica crederent approbata, propterea quod ab illa dictum erat eum libellum esse catholicum, quam emendata propter illud, quod se papae Innocentii litteris consentire ipse responderat: Eodem spectare credimus quod idem Doctor ibid. cap. 4, ad calcem numeri 6, docet, Afros videlicet ad Zosimum rescribentes flagitasse, ut Coelestius ipsa omnino de hac quaestione ( originalis peccati ) verba commemorare et anathematizare, quae in libello suo posuit (quaeque supra § 1, n. 2, retulimus) , cogeretur.
 
 
-[0690B] {#pl.20.0690b}
+[690B] {#pl.20.690b}
 12. Notat denique Augustinus lib. de Pecc. Orig. c. 8, istud in his litteris, quibus venerabili papae Zosimo synodus Africana respondit, commemoratum, quid nimirum de Palaestinae synodi gestis, quibus se Pelagius absolutum esse gloriatur, sanctus papa Innocentius judicarit. Unde et Africanae synodi patres operam dedisse colligitur, ut latebras ac dolos, quibus haereticus ille impietates suas operire solebat, retegerent. Marius Mercator de litteris illis hoc tantum indicare satis habet, episcopos ex Africa rescribentes omnem causam, quae apud eos ( de Coelestio ) facta fuerat, missis etiam gestis quae fuerant tunc cum illo vel de illo confecta, exposuisse.
 
 ### VII.
 
 
-[0690C] {#pl.20.0690c}
+[690C] {#pl.20.690c}
 VII.
 13. Omnibus Zosimi epistolis celebrior est ea, quam idem Marius Mercator edit. Baluz. pag. 138 Tractoriam nuncupari, ac per totum orbem missam esse observat. De eadem epistola Augustinus ad Optatum epist. 190, n. 22, sic scribit: Exempla recentium litterarum, sive quae specialiter ad Afros, sive quae universaliter ad omnes episcopos de memorata sede manarunt, ne forte ad vestram sanctitatem nondum pervenerint, vobis curavimus mitti. Quae Augustini verba duplici ratione intelligere est: una nimirum, qua litteris a Zosimo universaliter ad omnes episcopos missis, quaedam speciales ad Afros adjunctae sint; idque per se sonant allata hujus Doctoris verba, atque historica veritas confirmat: altera vero, qua quae Afris specialiter inscriptae fuerant (quia ipsis scribendis e Carthaginensi synodo kalendis Maiis habita rescribentes occasionem dederant), postmodum universaliter ad omnes episcopos missae sint. Rei ordinem Mar. Mercator, pag. 134, narrat his verbis Episcopis vero ex Africa ( ubi kalendis Maiis convenerant ) rescribentibus, omnemque causam quae apud eos facta fuerat exponentibus, missis etiam gestis exinde quae fuerant tunc cum illo vel de illo (Coelestio) confecta, vocatus ad audientiam pleniorem, ut quae promiserat (Zosimo anno 417) festinaret implere, id est, ut damnatis praedictis capitulis ( quae Paulinus ei objecerat ) sententia Afrorum qua fuerat (anno 412) communione privatus, absolveretur, non solum non adfuit, sed etiam ex memorata urbe profugit. Tunc ergo, ut his annectamus verba Augustini lib. II ad Bonifacium, c. 3, eum ejus praesentia posceretur ut certis ac dilucidis responsionibus vel astutia hominis vel correctio dilucesceret, et nulli ambigua remaneret, se subtraxit examini, Atque ob hoc, prosequitur M. Mercator, a beatae memoriae Zosimo episcopo scriptis amplissimis vel longissimis perdamnatus est, in quibus et ipsa capitula, de quibus ( a Paulino diacono ) fuerat accusatus, continentur, et omnis causa tam de Coelestio suprascripto, quam de Pelagio magistro ejus praviore videtur esse narrata. Quorum scriptorum et nos hic habemus exemplaria, et ad Orientales ecclesias, Aegypti dioecesim, et Constantinopolim, et Thessalonicam, et Hierosolymam, similia eademque scripta ( hoc est quod vocant a pari) ad episcopos transmissa esse suggerimus. His autem litteris Pelagius et Coelestius necdum absolute ac citra omnem veniae spem, sed nisi correcti etiam egerint poenitentiam, toto christiano orbe damnati ab Augustino epist. 190, n. 22, dicuntur. Unde et de iis idem Doctor lib. de Pecc. Orig., cap. 22, loquitur, ut prius aut in locum poenitentiae redactis, aut, si id recusaverint, omnino damnatis.
 
 
-[0691B] {#pl.20.0691b}
+[691B] {#pl.20.691b}
 14. Sententiam illam Zosimus non solus, sed cum clero Romano, cum quo etiam anno superiore Coelestium audierat, tulit. Quocirca Pelagiani praevaricationis notam modo clericis Romanis, ut apud Augustinum lib. II ad Bonifac. c. 3 videre est, modo Zosimo ut idem Augustinus lib. VI contra Julianum tradit, inurebant, quasi de Pelagio et Coelestio aliud hoc anno, quam quod superiore, judicium per praevaricationem protulissent.
 
 
-[0691C] {#pl.20.0691c}
+[691C] {#pl.20.691c}
 15. E clericis autem Romanis primum Xystum seu Sixtum tum presbyterum, ac Zosimi post Bonifacium et Coelestinum successorem judicio huic subscripsisse Augustinus epist. 194, olim 105, n. 1, innuit. Idque eum fecisse notat, cum, inquit ipsum alloquens, fama jactaret inimicis christianae gratiae te favere. Sed ut haec tristitia de nostris cordibus tergeretur, primo te priorem anathema eis in populo frequentissimo pronuntiasse eadem fama non tacuit. Deinde cum litteris apostolicae sedis ( id est Zosimi ) de illorum damnatione ad Africam missis, tuae quoque litterae ad venerabilem senem Aurelium consecutae sunt. Has autem Xysti litteras per Leonem acolythum transmissas fuisse idem Augustinus epist. 191, olim 104, n. 1, auctor est. Ex quo et litteras Zosimi, siquidem simul missae sunt, ejusdem Leonis opera pertatas fuisse conficitur.
 
 
-[0691D] {#pl.20.0691d}
+[691D] {#pl.20.691d}
 15. Notae non desunt, quibus dignoscatur tempus, quo illae Zosimi litterae vel Roma missae, vel in Africa receptae sint. Cum enim Carthaginensis concilii kalendis Maiis ann. 418 habiti scriptis rescribantur, primo computandum est tempus, quo hujus concilii scripta Carthagine Romam potuerint perferri, et inde Zosimi litterae Carthaginem referri. Istud porro certius, quod Augustinus Carthagine, memorati Carthaginensis concilii mandato delegatus (Cod. can. Eccl. Afr., c. 127) , tum versabatur, cum eo Zosimi litterae pervinerunt; iisque acceptis libros de Gratia Christi et de Peccato originali ante adornavit, quam inde in Mauritaniam Caesaviensem provinciam proficisceretur. Quapropter et hos libros in Retractationibus proxime ante Gesta, quae ipso praesente apud Caesaream Mauritaniae civitatem hoc anno 418 Septembris 20 die confecta consignataque sunt, recenset. Si igitur tempus, quod huic itineri conficiendo ac praedictis libris concinnandis suffecerit, subtrahamus; litteras illas non serius Augusto mense in Africa acceptas esse, ac medio illo intervollo, quod a kalendis Maiis ad exitum Augusti excurrit, hoc est vel exeunte Junio, vel Julio ineunte conscriptas esse facile dabimus. Idipsum et quod § 8 sequenti in epistolam alteram, quae cum hac Tractoria ad Afros missa est, dicturi sumus, confirmabit.
 
 
-[0692B] {#pl.20.0692b}
+[692B] {#pl.20.692b}
 16. Celebris illa Zosimi epistola, per totum orbem Christianum missa, non ab Augustino tantum aut Mar. Mercatore, sed et a Prospero lib. contra Collat. c. 5, n. 15, in Coelestini papae epistola 21, c. 8 et 9, in Prosperi Chronico ad ann. 418, et a Gennadio lib. de Script. eccl. memoratur. Cum autem scriptum tam authenticum tamque necessarium, tanto studio per orbem transmissum, tantaque omnium Catholicorum laetitia ubique exceptum intercidisse nescio quo fato audimus: tot alia monimenta vetera eamdem fortunam subiisse minus miramur. At si totum exhibere minime licet, vel saltem quasvis ejus particulas legere, et in unum collectas hic repraesentare aut indicare operae pretium fuerit.
 
 
-[0692C] {#pl.20.0692c}
+[692C] {#pl.20.692c}
 17. Marius Mercator, edit. Baluz. pag. 134, capitula sex, de quibus Coelestius a Paulino accusatus fuerat, in Zosimi Tractoria contineri docet. Sed ea cum apud eumdem Mercatorem pag. 3 et 133, necnon apud Augustinum lib. de Gestis Pelagii, c. 11, n. 23, cuique obvia sint, hic reticemus. Alia quoque, teste Augustino lib. de Pecc. Orig., c. 21, n. 24 , cura fidelium fratrum, qui Romae versabantur, ubi Pelagius diutissime vixerat, ex ipsius Pelagii scriptis prolata sunt, quae litteris suis, quas conscripsit per orbem catholicum perferendas, papa Zosimus exsecranda attexuit. Plura vero ex illis Mar. Mercator a pagina 135 ad 138 profert, tum ex Pelagii commentariis in Paulum apostolum, tum ex alio quodam ejusdem Sermone excerpta, quae Tractoriae Zosimi inserta fuisse pag. 138 prodit his verbis: Quae omnia suprascripta capitula, ut jam superius dictum est, continet illa beatae memoriae episcopi epistola, quae Tractoria dicitur, qua Coelestius Pelagiusque damnati sunt. Inter ea autem quae Mercator ibi ex commentariis Pelagii in Paulum describit, exstat ista hujus haeretici argumentatio, quae et ab Augustino epist. 190, ad Optatum, n. 22, inter alia ejus damnabilia etiam litteris apostolicae sedis adjuncta praedicatur. Si anima, inquit, ex traduce non est, sed sola caro tantum habet traducem peccati, sola ergo poenam meretur. Injustum est enim, ut hodie nata anima, non ex massa Adae, tam antiquum peccatum portet alienum: quia nulla ratione conceditur, ut Deus, qui propria peccata dimittit, imputet alienum.
 
 
-[0693A] {#pl.20.0693a}
+[693A] {#pl.20.693a}
 18. Hanc Pelagii argumentationem ideo referimus, quia praecipuum e tribus epistolae Zosimi fragmentis, quae supersunt, in eam maxime cadit. Nempe Augustinus in eadem epistola 190, n. 23, haec praefatus: Non est enim falsa etiam in parvulorum baptismate remissio peccatorum, nec verbo tenus dicitur, sed veraciter agitur, subdit. Nam ut jam verbis utar, quae in epistola beatissimi antistitis Zosimi leguntur; eaque verba profert in hunc modum.
 
 ### FRAGMENTUM I Tractoriae Zosimi.
 
 
-[0693B] {#pl.20.0693b}
+[693B] {#pl.20.693b}
 FRAGMENTUM I Tractoriae Zosimi.
 Fidelis Dominus in verbis suis, ejusque baptismus re ac 1 verbis, id est opere, confessione et remissione vera peccatorum, in omni sexu, aetate, conditione generis humani eamdem plenitudinem tenet. Nullus enim, nisi qui peccati servus est, liber efficitur, nec redemptus dici potest, nisi qui vere per peccatum fuerit ante captivus; sicut scriptum est: Si vos Filius liberaverit, vere liberi eritis (Joan. VIII, 36) . Per ipsum enim renascimur spiritaliter, per ipsum crucifigimur mundo. Ipsius morte mortis ab Adam omnibus nobis introductae, atque transmissae universae animae, illud propagine contractum chirographum rumpitur, in quo nullus omnino natorum, antequam per baptismum liberetur, non tenetur obnoxius.
 
 
-[0693C] {#pl.20.0693c}
+[693C] {#pl.20.693c}
 Quibus dictis Augustinus istud ad sententiae hujus laudem et apostolicae sedis commendationem subjungit: In his verbis apostolicae sedis tam antiqua atque fundata certa et clara est catholica fides, ut nefas sit de illa dubitare Christiano.
 
 ### FRAGMENTUM II.
@@ -135,83 +134,83 @@ FRAGMENTUM II.
 Quod ergo tempus intervenit, quo ejus non egeamus auxilio? In omnibus igitur actibus, causis, cogitationibus, motibus adjutor et protector orandus est. Superbum est enim, ut quidquam sibi humana natura praesumat, clamante Apostolo: Non est nobis colluctatio adversus carnem et sanguinem, sed contra principes et potestates aeris hujus, contra spiritalia nequitiae in coelestibus (Ephes. VI, 12) . Et sicut ipse iterum dicit: Infelix ego homo, quis me liberabit de corpore mortis hujus (Rom. VII, 24) ? Gratia Dei per Jesum Christum Dominum nostrum (I Cor. XV, 10) . Et iterum: Gratia Dei sum id quod sum, et gratia Dei in me vacua non fuit, sed plus illis omnibus laboravi; non ego autem, sed gratia Dei mecum. Illud etiam, quod intra Carthaginensis synodi decreta constitutum est, quasi proprium apostolicae sedis amplectimur, quod scilicet tertio capitulo definitum. His adjiciuntur ejusdem synodi capitula 4 e 5 velut ejusdem apostolicae sedis propria.
 
 
-[0694A] {#pl.20.0694a}
+[694A] {#pl.20.694a}
 20. Generatim vero omnia concilii Carthaginensis kalendis Maiis anni 418 habiti decreta ad Zosimum perlata, et ab eo in Tractoria fuisse approbata Prosper in Chronico memoriae mandavit his verbis: Concilio apud Carthaginem habito CCXIV episcoporum ad papam Zosimum synodalia decreta perlata; QUIBUS PROBATIS, per totum mundum haeresis Pelagiana damnata est. Quapropter ad eamdem Tractoriam ut Carthaginensia decreta approbantem Augustinus lib. II de Anima et ejus Origine, c. 12 n. 17, respicere non immerito videatur, ubi scribit: Novellos haereticos Pelagianos justissime conciliorum catholicorum et sedis apostolicae damnavit auctoritas, eo quod ausi fuerint non baptizatis parvulis dare quietis et salutis locum etiam praeter regnum coelorum. His enim verbis, quae Augustinus sub anni 419 exitum scribebat, notari pene non ambigimus hoc decretum, quod Binius inter caetera Milevitani concilii edidit; licet paucis in codicibus inveniatur: Placuit, ut si quis dixerit, ideo dixisse Dominum: In domo Patris mei mansiones multae sunt, etc., ut intelligatur quia in regno coelorum erit aliquis locus medius, vel ullus alicubi locus, ubi beate vivant parvuli, qui sine baptismo ex hac vita migrarunt, sine quo in regnum coelorum, quod est vita aeterna, intrare non possunt, anathema sit. Nam cum Dominus dicat: Nisi quis renatus fuerit ex aqua et Spiritu sancto, non intrabit in regnum coelorum (Joan. III, 5) , quis catholicus dubitet participem diaboli fore eum, qui cohaeres non meruerit esse Christi? Qui enim dextera caret, sinistram procul dubio incurret. Quod si ita est, mutandus est ordo, quem idem canon apud Quesnellum Cod. cap. 13 inter Carthaginenses obtinet. Apud illum enim tertius est; quamvis alius sit ab eo, quem ipse Zosimus Carthaginensis concilii tertium capitulum vocat.
 
 ### FRAGMENTUM III.
 
 
-[0695A] {#pl.20.0695a}
+[695A] {#pl.20.695a}
 FRAGMENTUM III.
 21. Tertium ejusdem Tractoriae fragmentum Prosper lib. contra Collat. c. 10, seu 5, n. 15, ac Coelestini epistola 21, c. 5, suppeditant. Istud relaturus Prosper ita praefatur: Erravit sacrosancta beati Petri sedes, quae ad universum orbem papae Zosimi ore sic loquitur. Eidem in epistola Coelestini praemittitur haec alia praefatio: In quam nos sententiam dirigit beatae recordationis papae Zosimi regularis auctoritas, cum scribens ad totius orbis episcopos ait. Tum subjiciuntur Zosimi verba: Nos autem instinctu Dei (omnia enim bona ad auctorem suum referenda sunt unde nascuntur) ad fratrum et coepiscoporum nostrorum conscientias universa retulimus. Quae sententia quantum Afris placuerit, eadem epistola ibid. testificutur.
 
 
-[0695B] {#pl.20.0695b}
+[695B] {#pl.20.695b}
 22. Nec siluit Mar. Mercator qua ratione totum illud Zosimi scriptum in universa Ecclesia exceptum fuit. Beatae, inquit edit. Baluz. pag. 138, memoriae episcopi Zosimi epistola, quae Tractoria dicitur, qua Coelestius Pelagiusque damnati sunt, et Constantinopolim, et per totum orbem subscriptionibus sanctorum patrum est roborata. Quod eleganter Prosper in libro contra Collat., n. 57, expressit his verbis: Africanorum conciliorum decretis beatae recordationis papa Zosimus sententiae suae robur annexuit, et ad impiorum detruncationem gladio Petri dexteras omnium armavit. Verum, ut verbis utamur Marii Mercatoris eamdem rationem prosequentis, ei Julianus caeterique complices ejus subscribere detrectantes, consentaneosque se nolentes iisdem Patribus facere, non solum imperialibus legibus, sed et sacerdotalibus statutis depositi atque exauctorati, ex omni Italia expulsi sunt. Quod licet maxime sub Zosimi successore Bonifacio contigerit, uti suadet illud Prosperi citato loco, Papa Bonifacius piissimorum Imperatorum catholica religione gaudebat, et contra inimicos gratiae Dei non solum apostolicis, sed etiam regiis utebatur edictis: hoc tamen factum esse constat, ut Zosimi Tractoriae tota in Ecclesia receptae auctoritas vindicaretur. Sed et hac de re, infra num. 30, paulo enucleatius tractandi erit locus.
 
 ### IX.
 
 
-[0695D] {#pl.20.0695d}
+[695D] {#pl.20.695d}
 IX.
 23. Cum praedicta Zosimi epistola simul missae sunt et aliae speciales ad Afros litterae, quibus Augustino aliisque in Mauritaniam Caesariensem legatio propter alias quasdam Ecclesiae necessitates injungebatur. Qua de re Augustinus epist. alias 157, nunc 190, ad Optatum n. I haec scribit: Litterae, quas ad Mauritaniam Caesariensem misisti, me apud Caesaream praesente venerunt, quo nos injuncta nobis a venerabili papa Zosimo apostolicae sedis episcopo ecclesiastica necessitas traxerat. Quaenam autem fuerit ecclesiastica illa necessitas, nihilo magis idem Doctor in epistola 193, in qua eam rursus commemorat, aperit. Meminit et Possidius legationis hujus, atque collationis Augustinum inter et Emeritum Donatistam Caesareae in Mauritania anno 418 Septembris 20 die ex legationis hujus occasione habitae: sed quae illum necessitas huc traxerit, pariter tacet. Sic porro rem cap. 14 narrat: Omnipotentis Dei praestitit auxilium, ut postea in Caesariensi Mauritaniae civitate constitutus ( sit ) venerabilis memoriae Augustinus, quo eum venire cum aliis coepiscopis sedis apostolicae litterae compulerant, ob terminandas videlicet alias Ecclesiae necessitates. Hac ergo occasione provenit, ut Emeritum ejusdem loci Donatistarum episcopum . . . videret. Atqui ante haec cum Emerito gesta Augustinus in Retractationibus lib. II, c. 50, libros proxime collocat de Gratia Christi et de Peccato originali, de quibus haec habet: Postea quam Pelagiana haeresis cum suis auctoribus ab episcopis ecclesiae Romanae, prius Innocentio, deinde Zosimo, cooperantibus conciliorum Africanorum litteris, convicta atque damnata est, scripsi duos libros adversus eos, unum de Gratia Christi, alterum de Peccato originali. Ex quo sequitur, ut litterae illae speciales, quibus Augustino ac sociis in Mauritaniam legatio demandata est, litteris quibus Pelagius atque Coelestius a Zosimo damnati sunt, non sint anteriores. Nec quomodo posteriores censeri queant, ulla ratione apparet.
 
 ### X.
 
 
-[0696B] {#pl.20.0696b}
+[696B] {#pl.20.696b}
 X.
 24. Episcopi Africae, qui post concilium Carthaginense kalendis Maiis habitum, ipsius concilii decreto, terni ex singulis provinciis Carthagine permanserant, cum ibi accepissent proximas Zosimi epistolas, adjunctis sibi ut videtur episcopis quos festinato vocare potuerunt, gratulatorias ad eumdem papam litteras rescripserunt, quarum fragmentum unum superest in epistola 21 Coelestini sic laudatum: Hunc autem (Zosimi in Tractoria) sermonem sincerissimae veritatis luce radiantem tanto Afri episcopi honore venerati sunt, ut ita ad eumdem virum scriberent: Illud vero quod in litteris tuis, quas ad universas provincias curasti esse mittendas, posuisti dicens: Nos tamen instinctu Dei (omnia enim bona ad auctorem suum referenda sunt unde nascuntur) ad fratrum et coepiscoporum nostrorum conscientiam universa retulimus, sic accepimus dictum, ut illos qui contra Dei adjutorium extollunt humani arbitrii libertatem, districto gladio veritatis, velut cursim transiens, amputares. Quid enim tam libero fecisti arbitrio, quam quod universa in nostrae humilitatis conscientiam retulisti? Et tamen instinctu Dei factum esse fideliter sapienterque vidisti, veraciter fidenterque dixisti. Ideo utique, quia praeparatur voluntas a Domino (Prov. VIII, sec. LXX) , et ut boni aliquid agant, paternis inspirationibus suorum ipse tangit corda filiorum. Quotquot enim Spiritu Dei aguntur, hi filii sunt Dei (Rom. VIII, 14) , ut nec nostrum deesse sentiamus arbitrium, et in bonis quibusque voluntatis humanae singulis motibus magis illius valere non dubitemus auxilium. Idem fragmentum totidem verbis refert ac laudat Prosper lib. contra Collatorem, n. 15. Ipsa autem epistola, ex qua excerptum est, ante videtur scripta, quam Augustinus ac socii in Mauritaniam se conferrent adeoque ante exitum Augusti.
 
 ### XI.
 
 
-[0697A] {#pl.20.0697a}
+[697A] {#pl.20.697a}
 XI.
 25. Sub idem tempus Julianus Eclanensis episcopus duas ad Zosimum papam epistolas scripsit, quae ab ipsomet Juliano apud Augustinum lib. Op. imperf. c. 18 memorantur his verbis: Ad Zosimum quondam illius urbis episcopum super his quaestionibus duas epistolas destinavi; sed eo tempore quo adhuc libros exorsus non eram. Una vero ex illis a Mario Mercatore non semel notatur. Et is quidem lib. subnotat. cap. 6, edit. Baluz. pag. 15, Julianum sic alloquitur: Audi nunc quae olim ipse pronuntiaveris in epistola videlicet tua, quam ad sedem apostolicam illo tempore ausus es mittere, quando conventus detrectasti cum universa Ecclesia Pelagium Coelestiumque damnare. Unde evidenter docemur, epistolam illam tunc fuisse scriptam, cum Julianus conventus ut Zosimi Tractoriae per orbem missae subscribens, Pelagium Coelestiumque damnaret, id praestare detrectavit. Neque igitur multo postquam Zosimus mox dictam Tractoriam edidit, scripta est: sed paulo tardius huic papae fuit reddita. Nam antequam in manus sanctae illius Romanae ecclesiae veniret antistitis, te agente, inquit loco citato ad ipsummet Julianum Mercator, a nonnullis a te deceptis per totam pene Italiam circumlata, et tamquam magnum aliquid multorum auribus insinuata cognoscitur. Quocirca et Augustinus ait (Lib. I Op. imp., c. 18) : Haec epistola non est ad Zosimum, sed ad eos seducendos qui Romae possent tali suasione seduci.
 
 
-[0697C] {#pl.20.0697c}
+[697C] {#pl.20.697c}
 26. Et in ea quidem epistola nondum haereticum palam prodebat sensum, sed sub catholicis verbis, uti solent qui perversam doctrinam praedicare vel fovere incipiunt, ita velabat, ut famosa sex capitula Caelestio objecta respuere ac damnare videretur. Ibi namque, Mario Mercatore teste, inter caetera aiebat (Ibid. paulo post) .
 Qui est igitur assertor, quod neque per mortem Adae omne genus hominum moriatur, neque per resurrectionem Christi omne genus hominum resurgat, contra Apostolum sentit dicentem: Sicut in Adam omnes moriuntur, ita in Christo omnes vivificabuntur (I Cor. XV, 22) . Jure igitur improbatur, qui huic sententiae contradicit, quae ait: Per hominem mors, et per hominem resurrectio mortuorum (Ibid., 21) . Item quod peccatum Adae ipsum solum laesit, et non genus humanum. Et haec sententia a nobis merito refellitur: non enim soli ipsi, sed generi humano obtuisse credendum est. Item, quod infantes in eo statu sint in quo Adam fuit ante praevaricationem, inter indisciplinatas reputo quaestiones. Non enim per omnia in eo statu sunt qui nascuntur hodie in quo Adam fuit ante peccatum, quamvis et istos opus Dei esse, sicut et ille, negari non possit. Item, Adam etiam mortalem factum, qui sive peccaret, sive non peccaret, fuisset moriturus, nec hoc esse ratione subnixum. Credendum est enim immortalem quidem factum, sed qui si non peccasset, per gustum ligni vitae, virtutem posset immortalitatis adipisci. Male igitur dictum est, sive peccaret, sive non peccaret, fuisse moriturum.
 
 
-[0698A] {#pl.20.0698a}
+[698A] {#pl.20.698a}
 27. Ex his nonnulla rursum repetens ac perstringens idem Mercator ibid. cap. 9, pag. 30 et 31 ait: In epistola tua, quae, ut memoravimus, ad sanctae memoriae papam Zosimum missa est, displicet tibi, eumque condemnas, qui sentit Adam mortalem factum, qui sive peccaret, sive non peccaret, fuisset moriturus: et ais, nec hoc esse ratione subnixum. Credo enim esse, inquis, immortalem factum quidem, sed qui si non peccasset, per gustum ligni vitae, posset virtutem immortalitatis adipisci. Adjungis etiam jure improbandum, qui praedicanti Apostolo contradicit dicenti: Sicut in Adam omnes moriuntur, ita omnes in Christo vivificabuntur. Sed quam fallaciter ista depromeret, idem scriptor his ad eum verbis statim indicat: Quae cum simplex Christianus audit, nihil doli, nihil credens afferri fallaciae, more quo ab Apostolis doceri solita est Ecclesia, optimum et suum arbitratus magistrum, intentusque ad reliqua ejusdem Apostoli, quae in hac causa prosequeris, audienda decernit. Quis enim, subdit paulo inferius, te in superiore sententia tua vel suspicari posset aliud sentire, quam illi omnes, qui, sanctae memoriae papa Zosimo praesidente, Dei sacerdotes Pelagium, Coelestiumque, damnarunt, super his omnibus de Adam capitulis, quae a te antea improbata sunt et condemnata? At eum aliud clausum pectore, aliud promptum in lingua tunc habuisse, ex alio opere, quod longe post Julianus elaboravit, Mercator ibidem demonstrat, utpote in quo ille doceat mortem in eos tantum pervadere (Mar. Merc. pag. 31) , quos praevaricationem Adae viderit aemulatos: quae praevaricatio licet non sit facta naturalis, fuit tamen forma peccati; atque ob hoc licet non aggravet nascentes, tamen accusat imitantes; denique (Subnot. c. 6, pag. 12) in omnes homines non peccatum transisse, sed mortem, illatam utique severitate judicii, praevaricationis ultricem. Nec tacet ejus fallaciam, qua cum infantes, qui nascuntur hodie, non in eo per omnia statu in quo fuit Adam ante peccatum, esse fatebatur (Ibid., pag. 17) , id recondito sensu praedicabat, nec statum Adae ante peccatum, sed exiguitatis et parvitatis in qua nascuntur infantes, intelligebat.
 
 
-[0698D] {#pl.20.0698d}
+[698D] {#pl.20.698d}
 28. De altera Juliani epistola nihil novimus, nisi forte haec ipsa sit fidei expositio, quam a Jacobo Sirmondo e veteri codice Veronensi erutam Joan. Garnerius in editione Mar. Mercatoris part. I, pag. 319, in lucem emisit, quaeque in appendice tom. X, nov. edit. Augustini pag. 110 recusa est. De titulo nihil in archetypo superest praeter quasdam evanescentium litterarum figuras, quas ex eo explicare licet, quod ad calcem subjicitur in hunc modum: Explicit libellus fidei S. J. C., id est, ut in Augustini nova editione exponitur, sacerdotum Jesu Christi. Haec enim interpretatio magis probatur, quam Garnerii, qui tribus illis litteris S. J. C. vocem Siculorum designari existimavit. Tituli autem oblitterati loco Garnerius laudatus hunc substituit: Libellus fidei a Juliano Eclanensi missus ad sedem apostolicam nomine XVIII episcoporum detrectantium subscribere damnationi Pelagii atque Coelestii. Nec apparet alia causa, cur hunc libellum nomine XVIII episcoporum oblatum vir eruditus affirmarit, nisi quia Augustinum legerit lib. I ad Bonifacium n. 3 respondere se testantem duabus Pelagianorum epistolis, uni scilicet, quam dicitur Romam misisse Julianus . . . alteri autem, quam decem et octo velut episcopi participes ejus erroris non ad quoslibet, sed ad loci ipsius episcopum (Rufum) sua calliditate tentandum, et ad suas partes, si posset fieri, traducendum, ausi sunt Thessalonicam scribere. Ex eo tamen, quod epistolam ad Rufum Thessalonicensem episcopum scripserint octodecim episcopi Pelagio addicti, non sequitur ut qui ad apostolicam sedem missus est libellus, a totidem episcopis fuerit conscriptus. Verum cum plurium nomine missum esse constet, hinc octodecimne, an plures vel pauciores fuerint, compertum habere aut nihil aut parum interest.
 
 
-[0699B] {#pl.20.0699b}
+[699B] {#pl.20.699b}
 29. Certiora sunt argumenta, quibus hunc libellum epistolae formam prae se ferre idem vir eruditus probat: neque obscurum est libellum seu epistolam istam episcoporum esse ad apostolicae sedis praesulem scribentium, a quibus idem praesul et pater propter primae sedis dignitatem, et frater propter episcopatus consortium compellatur. Si etiam vel cum paucis epistolae Juliani ad Zosimum fragmentis, quae ex Mario Mercatore proxime descripsimus, conferatur; ea sese offeret styli consensio, qua utrumque scriptum ex eodem fonte prodiisse non immerito censeatur. Certe ut in his fragmentis Apostolo is adversari scribitur, qui est assertor quod neque per mortem Adae omne genus hominum moriatur, neque per resurrectionem omne genus hominum resurgat; ita in libello illo damnatur, quicumque asserit quod neque per Adam omne genus hominum moriatur, neque per Christum omne genus resurgat. Tum quod his statim subjicitur: Vel si qua sunt alia, quae vel contra catholicam fidem veniant, vel ad INDISCIPLINATAS pertineant quaestiones, simili exsecratione damnamus, eumdem sapit stylum atque ista Juliani superius n. 26 relata: Quod infantes in eo statu sint, in quo fuit Adam ante praevaricationem, inter INDISCIPLINATAS puto quaestiones. Neque minus apertum est hoc eos scripsisse, cum ab eis exigeretur ut Pelagii ac Coelestii damnationi subscriberent, idque detrectarent. Quocirca non sine industria in libello suo omnia exscribunt Scripturarum testimonia, quibus Zosimus epist. 3, ad Afros, n. 5, sententiam in absentes et inauditos minime dicendam esse probaverat. Tantum illud mirum, quod ea in re sese ab ipsomet Zosimo edoctos fuisse non jactitaverint. Verum id quod obtendebant, ne subscriberent, merum effugium fuit. Cum enim Pelagius atque Coelestius saepe fuissent auditi, eisque sive coram sive libellis in Palaestina, in Africa, in ipsa urbe Roma datus fuisset sese defendendi atque purgandi locus; post multas tergiversationes, quibus in unum contendisse convicti sunt, ut imponerent ac judicium eluderent, tandem eos a fide catholica alienos et damnatione dignos esse constitit. Tam solemni autem judicio subscribere dum Julianus ac socii eo obtentu nolebant, quod sibi in absentes, quos non audierant ipsi, sententiam dicere non liceret; quis eos optima aequitatis lege perperam abuti non judicet? In hoc quoque Juliani ac sociorum deprehenditur ingenium, quod expositioni fidei suae in praedicto libello subjiciunt: Haec, ut nobis secundum catholicam fidem visum est, vestrae sanctitati conscripta transmisimus; quae si aliter putatis tenenda, rescribite: sin autem . . . certa sit sanctitas vestra nos ad audientiam plenariae synodi provocare. Ibi enim loquela dignoscitur ipsorum, qui et apostolicae sedis judicium et orbis subscriptionem contemnentes, paulo post ad Rufum Thessalonicensem scripserunt: Simplicibus episcopis, sine congregatione synodi, in locis suis sedentibus, extorta subscriptio est. Quos refutans Augustinus inter alia dicit (Lib. IV, cont. Duas epist. Pelagian. c. 12, n. 34) : Istorum superbia, quae tantum se extollit adversus Deum . . . . hanc etiam gloriam captare intelligitur, ut propter illos Orientis et Occidentis synodus congregetur. Nil itaque repugnat, quominus praedictus libellus e duabus epistolis, quas Julianus a se ad Zosimum missas esse memorat, una censeatur post Pelagii quidem atque Coelestii damnationem, sed antequam Julianus cum sociis e sedibus suis pelleretur, adeoque anno 418 conscripta.
 
 ### XII.
 
 
-[0700C] {#pl.20.0700c}
+[700C] {#pl.20.700c}
 XII.
 30. An Julianus a Zosimo nominatim damnatus sit quaeritur. Joan. Garnerius quominus illum ab hoc papa nominatim damnatum sentiat, libello fidei, epistolaque ad Rufum Thessalonicensem aliisque pene infinitis sive Juliani, sive Augustini operum locis prohiberi se scribit. Inficiari tamen nequit Julianum cum sociis Tractoriae Zosimi subscribere nolentem ab episcopatu fuisse dejectum; cum perspicua sint ea de re Mar. Mercatoris verba (Pag. 138 ed. Baluz.) : Cui ( Tractoriae ) Julianus et reliqui complices subscribere defrectantes . . . non solum imperialibus legibus, sed et sacerdotalibus statutis depositi atque exauctorati, et omni Italia deturbati sunt. Ista autem, sacerdotalia statuta, quibus Julianus ac socii depositi sunt, in concilio cui Romanus pontifex praeerat, sancita esse aperte docet idem Mar. Mercator praefat. in tractatus Nestorii (Edit. Baluz. pag. 33) , ubi Julianum ex episcopo Eclanensi cum participibus suis olim AB APOSTOLICA SENTENTIA exauctoratum atque depositum memorat. Ibi quidem legit Garnerius (Pag. 58) ab ecclesiastica sententia: sed Baluzius, ab apostolica sententia ex archetypi fide restituit. Quocirca cum idem scriptor Julianum sic alloquatur (Edit. Baluz. p. 119, Garner. p. 73) : Quis enim te in superiore sententia vel suspicari posset aliud sentire, quam illi omnes, qui sanctae memoriae papa Zosimo praesidente, Dei sacerdotes Pelagium, Coelestium, TEQUE damnarunt, eum apostolicae sedis praesulem, cujus sententia Julianum depositum dixit, non alium a Zosimo intelligere se satis significat. Quod tamen non eo sensu dictum, ut iisdem synodalibus statutis Pelagius, Coelestius ac Julianus fuerint damnati; sed ut idem Zosimus, qui Pelagium Coelestiumque damnarat, ac missa Tractoria damnari a caeteris praeceperat, postmodum Julianum Tractoriae huic ne subscriberet recusantem, ab episcopatu dejecit.
 
 
-[0701A] {#pl.20.0701a}
+[701A] {#pl.20.701a}
 31. Quapropter et Augustinus (Lib. I, cont. Julian., c. 12, n. 13) , Mario Mercatori concinens, Zosimum Juliani damnatorem nuncupat. Ipsi quippe Zosimum praevaricationis accusanti respondet: Innocentii successorem crimine praevaricationis accusas: quia doctrinae apostolicae et sui decessoris sententiae noluit refragari. Sed de hoc interim taceo; ne animum tuum, quem sanare potius cupio, laudibus TUI DAMNATORIS exulcerem. Sane pia illa Augustini affectio, qua Juliani animum demulcere ac sanare cupiens, eum exulcerare metuebat, ut ab invidioso damnatoris tui vocabulo se abstineret, exigebat, nisi judicii alicujus reipsa prolati veritas illud ab eo extorsisset. Ex iis autem, qui cum Juliano tunc condemnati sunt, nonnullos, Perfidium scilicet, Florum, Marcellinum atque Orontium Coelestini papae epistola 20 indicat. Hi porro primum Romana in synodo, Zosimo praesidente, statutis synodalibus de episcopatu dimoti, postmodum Bonifacio Zosimi successore agente, legibus imperialibus ex omni Italia deturbati sunt. Quae duo Marius Mercator non satis distinguit.
 
 ### XIII.
 
 
-[0701B] {#pl.20.0701b}
+[701B] {#pl.20.701b}
 XIII.
 
 
-[0701C] {#pl.20.0701c}
+[701C] {#pl.20.701c}
 32. Zosimus anno 418 Octobris 3 die ad legatos, quos Ravennae habebat, scribens, quorumdam rebellium clericorum suorum injuriosas adversus se memorat litteras, necnon sua ipsius scripta quibus olim litteris illis responderat (Zos. epist. 14) . Sed quia illi, rebellione non absistentes, ad Comitatum praeter canones perrexerant; idem papa, decreto edito, eos a communione sua submovit, atque hanc sententiam a se subscriptam una cum scriptis, quibus contumeliosas illorum epistolas olim refutarat, Ravennam ad praedictos legatos misit. Hae autem clericorum rebellium epistolae, Zosimi apologetica scripta, ejusdemque adversus illos prolata sententia interierunt.
 
 ### XIV.
 
 
-[0702A] {#pl.20.0702a}
+[702A] {#pl.20.702a}
 XIV.
 33. Neque ambigendum, quin aliquam Zosimus scripserit epistolam de Maximi Valentini episcopi causa, cujus cognitionem provinciali synodo a successoribus suis delegatam esse Bonifacius ipsius successor meminit (Bonifac. I, ep. 3, n. 1) .
 
@@ -222,10 +221,10 @@ XV.
 ### XVI.
 
 
-[0702B] {#pl.20.0702b}
+[702B] {#pl.20.702b}
 XVI.
 35. Demum haec Zosimo decreta Pontificalis liber attribuit: Ut diacones laevas tectas de pallis linostimis haberent, ut per parochias licentia esset benedicendi cereum paschalem, ut nullis clericis poculum in publico propinaretur, nisi tantum in cellis fidelium, maxime clericorum.
 
 
-[20] {#pl.20.20}
+[20] {#pl.20.20.2}
 Hinc colligitur cum in Romana tum in Africana ecclesia eam tunc temporis usitatam fuisse baptismi formam, qualis in antiquo Missali Gothico-Gallicano, quod Thomasius vulgavit, praescribitur his verbis: Baptizo te ill. in nomine Patris et Filii et Spiritus sancti in remissionem peccatorum, ut habeas vitam aeternam. Hinc, ut Augustinus lib. de Pecc. Orig., c. 5, scribit, coactus est Coelestius confiteri, infantes debere baptizari in remissionem peccatorum secundum regulam universalis Ecclesiae. Idem et profiteri compulsus est Pelagius: quem cuidem Pinianus, Albina, et Melania cum audissent respondentem, quod eisdem, quibus et majores, sacramenti verbis (adeoque in remissionem peccatorum), baptizantur infantes, non mediocriter se laetatos esse, teste Augustino lib. de Pecc. Orig., c. 1, scripserunt. Verum subinde idem Doctor c. 21 observat hoc eum fallaciter respondisse, tamquam infantibus remissio peccatorum verborum sonitu diceretur, non rerum ageretur effectu. Cui fallaciae Carthaginense concilium, Milevitani II nomine vulgatum, cujus decreta, uti jam observavimus, Zosimus approbavit, in Cod. Quesn. cap. 13 sic occurrit: Placuit ut quicumque parvulos recentes ab uteris matrum baptizandos negat. aut dicit IN REMISSIONEM quidem PECCATORUM eos baptizari, sed nihil eos ex Adam trahere originalis peccati, quod lavaero regenerationis expietur; unde fit consequens ut in eis forma baptismatis, IN REMISSIONEM PECCATORUM, non vere sed false intelligatur, anathema sit. Eidem fallaciae nunc quoque Zosimus omnem aditum claudit.

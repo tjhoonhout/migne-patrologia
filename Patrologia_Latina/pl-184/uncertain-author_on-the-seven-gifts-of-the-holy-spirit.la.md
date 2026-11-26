@@ -1,17 +1,17 @@
 ---
-id: pl.184.1030
-sigla: pl.184.on-the-seven-gifts-of-the-holy-spirit
+id: pl.184.1030.la
+work: pl.184.1030
 title: "On the Seven Gifts of the Holy Spirit"
-work: "On the Seven Gifts of the Holy Spirit"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 184"
+authority-type: father
+edition: "PL 184"
 columns: "184–1117B"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1030.xml)"
 status: current
-anchors: "sigla.reference — {#pl.184.colN}"
+anchors: "migne-column — {#pl.184.colN}"
 ---
 
 # On the Seven Gifts of the Holy Spirit
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.184.colN}"
 **Author**: Uncertain author  
 **Series**: PL 184  
 **Columns**: 184–1117B  
-
 [184] {#pl.184.184}
 De septem donis Spiritus Sancti
 758 DE SEPTEM DONIS SPIRITUS SANCTI SERMO.

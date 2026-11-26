@@ -1,25 +1,24 @@
 ---
-id: pl.158.4366
-sigla: pl.158.order-of-things
+id: pl.158.4366.la
+work: pl.158.4366
 title: "Order of things"
-work: "Order of things"
 creator: "The Editors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 158"
-columns: "158–0182C"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 158"
+columns: "158–182C"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4366.xml)"
 status: current
-anchors: "sigla.reference — {#pl.158.colN}"
+anchors: "migne-column — {#pl.158.colN}"
 ---
 
 # Order of things
 
 **Author**: The Editors  
 **Series**: PL 158  
-**Columns**: 158–0182C  
-
+**Columns**: 158–182C  
 [158] {#pl.158.158}
 Ordo rerum
 ORDO RERUM QUAE IN HOC TOMO CONTINENTUR.
@@ -42,59 +41,59 @@ EPISTOLARUM LIBRI QUATUOR.
 ### EPISTOLARUM LIBER TERTIUS EAS CONTINENS QUAS SCRIPSIT CANTUARIENSIS ARCHIEPISCOPUS
 
 
-[158] {#pl.158.158}
+[158] {#pl.158.158.2}
 EPISTOLARUM LIBER TERTIUS EAS CONTINENS QUAS SCRIPSIT CANTUARIENSIS ARCHIEPISCOPUS
 
 ### EPISTOLA PRIMA. ANSELMI AD MONACHOS BECCENSES.
 
 
-[0009A] {#pl.158.0009a}
+[9A] {#pl.158.9a}
 EPISTOLA PRIMA. ANSELMI AD MONACHOS BECCENSES. 1
 Se quantumvis reluctantem electum esse Cantuariae archiepiscopum. Cui electioni ut consentiant ipse suadet.
 362 Suis dilectissimis et desideratissimis domnis fratribus et filiis, servis Dei Becci commanentibus, frater ANSELMUS, post Deum corde suus illorum: sancti Spiritus semper regi consilio et consolatione gaudere.
 Quaecunque scripta vel dicta communiter, vel singuli de affectu cordis vestri mittitis dilectissimo et desideratissimo vestro, et quae nec lingua potest exprimere, nec calamus, omnia expresse et aperte scripta sunt in corde meo. Insuper et multa alia ex affectu et intellectu meo, quae utinam similiter scripta et expressa essent in corde vestro. Ibi, scilicet, in intimis meis, ibi ea lego et relego, volvo et revolvo saepe coram Deo. Quod quo affectu faciam, videt ipse intus et foris; testantur lacrymae meae, et voces, et rugitus a gemitu cordis mei, quales nunquam de me illo dolore memini exiisse ante diem illam, in qua sors illa gravis archiepiscopatus 2 Cantuariae visa est super me cecidisse. Quas voces, gemitus, ut puto, non simulaverunt confectiones, sed gladii doloris animam meam 3 penetrantes 4 extorserunt, et adhuc extorquent confixiones. Quod ignorare nequiverunt illi qui ea die vultum meum inspexerunt, quando me episcopi et abbates, aliique primates ad ecclesiam trahentes reclamantem et 5 contradicentem rapuerunt, ita ut dubium videri posset utrum sanum insani, an insanum traherent sani; nisi quia illi canebant et ego magis mortuo quam viventi colore similis stupore et dolore pallebam; et illi, qui postea ipsa die me inusitate lugentem, dolore rationem superante, cum intente mihi licuit cogitare et vestram dilectionem, et onus quod meae imbecillitati impedebatur, de longe audientes accurrerunt, et videntes me aut animam aut sensum amissurum timuerunt; et hoc timore aqua benedicta me aspergentes, eam mihi potandam porrexerunt. Forsitan mihi erubescendum est, quia vulnera doloris sic animam meam totam intentam in scissuram sui ab animabus vestris et in grave periculum suum superaverunt, et adhuc sic superant, ut gemitus profundos fluentibus lacrymis saepe toleret. Sed certe non erubesco confiteri quia timor Dei et charitas hominum, maxime vestra, sic eam vulneraverunt et vulnerant. Quae omnia testimonium perhibent conscientiae meae, quo desiderio quave procuratione exspectavi celsitudinem et onus archiepiscopatus, et quo gaudio suscipio. Quod si aliqui de me aliter suspicantur, quam mea de se conscientia coram Deo judicet, consolatur me quia pro minimo mihi debet esse ut ab illis dijudicer, aut ab humano die. Et quia hanc vitam transituri sumus per infamiam, et bonam famam, ut seductores 6 et veraces, sicut qui ignoti, et cognoti, tantum conscientia mea non me accuset 7 ante Deum. Huic autem de me electioni imo violentiae, hactenus quantum potui, servata veritate, reluctatus sum; sed jam velim, nolim, cogor fateri quia quotidie judicia Dei magis ac magis conatui meo resistunt, ut jam nullo modo videam me ea posse fugere, nec sine gravi malo corporali et spirituali ex utraque parte, nec sine ira Dei intentionem conceptam me posse, aut ullum alium, aliquatenus impedire. Unde jam non tam hominum quam Dei, contra quem non est prudentia aut fortitudo, victus violentia, hoc solo intelligo me uti debere consilio, ut postquam oravi quantum potui et conatus sum ut, si possibile esset. calix iste transiret a me, ne biberem illum, et orationem meam videns repelli conatumque frangi, jam dicam Deo Verumtamen non sicut ego volo, sed sicut tu vis. Cum enim ex utraque parte Deum timeam; nec aliquid nisi Deum, et homines propter Deum, utrinque 8 , diligam, nihil mihi puto tutius in re tam periculosa quam ut, meum sensum et voluntatem postponens, me sensui et voluntati Dei penitus committam.
 
 
-[0011A] {#pl.158.0011a}
+[11A] {#pl.158.11a}
 Et quamvis in hac re mihi nimis sit grave date et vobis accipere 9 consilium quod contra meum 10 et vestrum affectum sit, tamen quia ego et vos magis sumus Dei quam ego vester, aut vos mei : sive enim vivimus sive morimur, Domini sumus (Rom. XIV, 8), non audeo in causa Dei, et in tanta necessitate mihi commissis ad consulendum, quidquid homines suspicentur, meum coram Deo subtrahere consilium. Consulo igitur dilectissimis dilectoribus meis ut nulla res faciat vos pertinaciter ordinationi Dei obviare, quia quasi peccatum hariolandi est, nolle acquiescere (I Reg. XV, 23); et : Durum nimis est, contra Dei stimulum calcitrare (Act. IX, 5). Ad hoc enim res ista indubitabiliter judicio Dei perducitur, ut necesse sit me, si quid boni Deus dignatur 11 per me operari, servire et prodesse vobis, et multis aliis; aut omnino nec mihi, nec vobis, nec aliis; non deficiente voluntate, sed potestate.
 
 
-[0011B] {#pl.158.0011b}
+[11B] {#pl.158.11b}
 Quod si ob vestram pertinaciam contigerit, facietis senectutem meam in inconsolabili tristitia deduci et 363 deficere, propter magna et multimoda mala quae inde sequentur, et mihi et vobis juste videbuntur imputari, etiam ab iis qui modo ea non praevident. Si enim sciretis ipsa sola dilatio quanta mala jam fecit corporibus et animabus, et quam exsecrabilis illa sit, et illi pariter per quos fit, melioribus et prudentioribus, ipsi quoque populo Angliae, puto quia et vos (si inhumani non estis) eamdem dilationem exsecraremini 12 . Mirum forsitan vobis videtur quod dico; et multi qui me intus non vident et praecipites sunt alienas conscientias, quas ignorant, judicare; de me perversum aliquid jubicabunt, quia sic vobis de hac re loquor. Sed coram Deo loquor, cui revelo viam meam, et spero in eo, ut ipse faciat (Psal. XXXVI, 5) quia non me accusat coram eo conscientia mea quod me concupiscentia terrenarum divitiarum, aut celsitudinis, ad haec dicta trahat.
 
 
-[0011C] {#pl.158.0011c}
+[11C] {#pl.158.11c}
 Si quis deinceps aliter de me senserit, puto quia adversus veritatem erit, et Deus mihi testis adversus illum erit. Valete; et Dominus, qui dirigit mansuetos in judicio, et docet non rigidos 13 (Psal. XXIV, 9), sed mites, vias suas, dirigat sensus vestros et voluntates in hujus negotii judicio.
 
 ### EPISTOLA II. OSBERNI AD ANSELMUM.
 
 
-[0011D] {#pl.158.0011d}
+[11D] {#pl.158.11d}
 EPISTOLA II. OSBERNI AD ANSELMUM.
 Ei consulit humiliter subire onus Cantuariensis archiepiscopi.
 Domino sanctissimo, charissimo electo Anglorum archiepiscopo ANSELMO, suus quod semper erat, et semper esse desiderat servus, et filius, frater OSBERNUS; ita rectis consiliis agi, ut Deum recta consilia dantem valeat promereri.
 
 
-[0012A] {#pl.158.0012a}
+[12A] {#pl.158.12a}
 Cum te, charissime domine, in omni veritatis cognitione scientissimum esse sciam, mirum valde quod in hac sola re sic omnimoda veri cognoscendi scientia aufugerit, ut quod Deo placitum sit in eo, quod communis de te sanctae ecclesiae sententia tulit, ignorare possis. Aut si animus tuus in hanc potissimum sententiam vergit, ut quod generalis electio, vel omnium, vel certe quam multo maxime plurium, et eorum sapientissimorum, Deo placere clamat, solus tu displicere contendas, verendum, pretiosissime domine, ne prae omnibus hominibus melior sanctiorque videri velle videaris, dum quod illi rectissime intelligunt, rectius quasi a te intellectum defendere coneris.
 
 
-[0012B] {#pl.158.0012b}
+[12B] {#pl.158.12b}
 Ut enim in offenso dulcissimo mihi amore tuo loquar, aut cunctis, quod non credimus, meliorem te fateberis, quippe cui soli revelatum est quod universae Anglorum Ecclesiae fas non erat revelari; ant facias necesse est quod universalis Anglorum Ecclesia 14 suadet, hoc est, ut pontificalis infulae principatum inter beatos apostolos suscipere non renuas.
 Sed forte exspectas Deum majoribus, quod coepit, induciis probaturum : non ausim dicere, propterea quod te sapientissimum scio; sed timeo ne talia quaerenti ex obliquo respondeatur : Non tentabis Dominum Deum tuum (Matth. IV, 7). Quid namque insignius ad te eligendum ostenderet Deus, quam, ut tu promovereris, regem triumphis nobilem, severitate cunctis formidabilem, lecto decubuisse, ad mortem usque aegrotavisse; te autem provecto, statim eumdem respiravisse, convaluisse, atque ex fero et immani mitissimum pariter ac mansuetissimum redditum fuisse ? Quid, inquam, aut effectum dulcius, aut ad innocentiam praestantius, quam te ante lectem aegrotantis violenter pertractum; dextram aliorum dextris impudenter de sinu extractam sinistram 15 , ne sororem juvaret, fortiter retentam virgam, caeteris digitulis pertinaciter occlusis, pollici atque indici crudeliter impactam, post haec toto corpore e terra te elevatum, episcopalibus brachiis ad ecclesiam deportatum, ibique, adhuc te reclamante, et importunis nimis obsistente, Te Deum laudamus esse cantatum ?
 
 
-[0012D] {#pl.158.0012d}
+[12D] {#pl.158.12d}
 Quid, inquam, vel ad divinas laudes magnificentius, vel ad humana spectacula gaudentius, quam quod in tua electione, exclusis omnibus transactae tempestatis afflictionibus, omnia ad proprii juris possessionem veluti jubileo termino cucurrerunt 16 , dum vincti ad expeditionem, carcerati ad lucem, captivi ad libertatem, oppressi dirissimis exactorum furoribus redierint ad erectionem.
 
 
-[0013A] {#pl.158.0013a}
+[13A] {#pl.158.13a}
 Omnia haec te loquuntur, tibi famulantur, tuis meritis ascribuntur. Quod si omnes hae divinae blanditiae ad consentiendum te non excitaverint, profecto noveris districta animadversione aequissimum judicem tecum acturum, taliterque in die extremi judicii 17 adversum te propositurum : O homo meis uberibus nutrite, meis virtutibus ditate, meis doctrinis illuminate, meis honoribus sublimate, quam tibi molestiam ingessi, ut me praeceptorem fugeris, monitorem contempseris, imponentis mei jugum erecta cervice abjeceris ? Nonne satius erat nihil mihi de tuo contulisse, quam quae mea fuere crudeliter abstulisse? Annon constabat per tuam negligentiam ablatum, quod per tuam mihi diligentiam non est allatum? Cur non cogitabas 18 infinita hominum millia te occidisse, dum paucorum volebas saluti consulere? Ecce etenim sponsa mea, sancta Cantuariensis Ecclesia, apostoli mei Petri benedictione a principio sanctificata, piissimo piissimi Gregorii studio nobiliter fundata, SS. Bonifacii, Honorati, Vitaliani, Agathonis 19 , et caeterorum orthodoxorum Patrum singulari semper privilegio donata; ad quam, salva Romanae et apostolicae sedis auctoritate, omnium circa regionum Ecclesiae in suis oppressionibus confugere, atque ab ea tuendae 20 libertatis praesidia expetere simul ac suscipere solebant; ecce illa talis omnium peripsema effecta, omnium pertranseuntium pedibus conculcata, non solum nulla perditae libertatis, jura 21 caeteris restituere, sed nec sua multo tempore valuit illibata custodire. Homines autem, quos ei ad custodiam castitatis deputavi, a quibus servandae integritatis illius fidem accepi, non modo ipsi nihil defensionis adversus alios incaesti cupidos paravere, imo ipsi flagitiosissimum corruptionis negotium meditati sunt. Cumque illa, non immemor quam fuerit magno acquisita, quam legibus convincta 22 , quam denique 23 muneribus dotata, reluctando succlamasset, illi, abreptis ornamentorum suorum vestibus, nudam, venalem et confusione plenam eamdem reliquerunt. Exclamat itaque multiplex filiorum caterva, quos in lavacro secundae nativitatis ipsa mihi genuerat, et intra gremium sanctae dilectionis tenerius nutrierat, maternae cupiens verecundiae mederi, ejusque nuditatem oppanso velamine tueri. Ecce qui matrem afflixerant, gravioribus in filios molestiis desaeviunt, dum hunc ab uberibus raptum miseranda caede discerpunt, illum ferrugiendo stridore premunt, alter caeca latibula inhabitat; alius longa exsilia deplorat. Quodque ad scelus praecipuum fuerat, dum se adulteri homines scelerata calliditate innocentes prodere vellent, in tantum apud terrenas potestates odium matrem cum prole adduxerunt, ut quicunque eos interficeret, obsequium se praestare Deo arbitraretur. Ultimum vero et quasi palmare totius mali flagitium exstitit, cujus radix si in lucem solis hujus perlata fuisset, non solum hanc exhorreret Christianus, verum etiam omnis exsecraretur paganus, Judaeus, atque haereticus. Ego autem ultra non ferens tantam sponsae meae calamitatem ex tota 24 hominem plenitudine te, Anselme, elegi, atque ad zelandum pro 364 me amicum sponsi exhibui, doctrinam contuli, virtutem largitus sum. Praemonstravi oraculis, comprobavi miraculis; verum tu mihi praetulisti Normanniae comitem, Deo vermem, viventi mortalem, latitudini Anglorum angustae solitudinis nidum. Excessit ne animo Petrum apostolum Antiochiae intronisatum, nec tamen ullorum singultibus, ne Romanos experiretur 25 furores, praepeditum ? Cur te fugit Pauli caput Miletinorum atque Ephesiorum fletibus irroratum; nec tamen a sulcando aequore, quod eum ad exteras transmitteret nationes, prohibitum ? Rogo, hominum sapientissime, si talibus te sententiis judex impeteret, nonne, rationum pondere pressus, Parce, judex, clamares 26 ? Jam vero, si illam, cui tu noviter attitulatus es, Ecclesiam non tanti apud Deum meriti esse dixeris, grande ejus meritum licet agnoscas 27 . Laurentium namque archiepiscopum multo verbere a praefato apostolo novimus flagellatum, propterea quod, paganorum metu conterritus, fugam inierit, et eamdem Ecclesiam adhuc in fidei perceptione rudem, derelinquere tentaverit. Idem beatissimo confessori Christi Dunstano 28 idem apostolus cum coapostolis Paulo et Andraea splendens apparuit, eique tradens gladium verbo Dei inscriptum, futurum illum, ut postea evenit, ejusdem Ecclesiae pontificem praefiguravit. Quod si tanta Christi et apostolorum dignatio super eamdem Ecclesiam ab initio fuisse perhibetur, magno tibi providendum est opere, qui sanctissimam scientiam habes, ne hujus dignationis participium refugias, cum neque sis privata gratia. exhibitus, neque mercenarius, neque Simonis discipulus, sed quem et divina vocavit electio, et apostolica informavit institutio. Praeterea, quamvis monitore non egeas, pro affectu tamen monere te audebo, ut nihil inconsulte agas, nec alieno multum a nobis consilio, sive id consecratione tua sit, sive in rebus Ecclesiae dandis aut mutandis, ideo quod novimus sanctissimum praedecessorem tuum multa primo adventus sui tempore ordinasse, quae omni tempore postmodum sibi displicuere. Sunt enim plures qui circa destructionem Ecclesiae semper laboraverunt, qui nunc putant quam maxime se regnaturos, dicentes te cum Deo semper acturum, res Ecclesiae non curaturum, quasi res Ecclesiae curare non sit cum Deo agere. Sed, Deo auxiliante, cum te cognoverint, quemadmodum ego, puto illos secus dicturos ac sensuros. Jam nunc repeto omnibus medullis quod promisi salutando, orans Deum ita te rectis consiliis agi, ut Deum recta consilia dantem valeas promereri, Domine sanctissime, sapientissime, et super omnes animo dulcissime.
 
 ### EPISTOLA III GONDULFI EPISCOPI AD MONACHOS BECCENSES.
 
 
-[0017B] {#pl.158.0017b}
+[17B] {#pl.158.17b}
 EPISTOLA III GONDULFI EPISCOPI AD MONACHOS BECCENSES.
 Ut non tristentur de erepto sibi abbate Anselmo.
 GONDULFUS gratia Dei Roffensis episcopus, dominis et amicis suis charissimis, servis Dei, Becci consistentibus, salutem et fideles orationes.
@@ -103,67 +102,67 @@ Charissimi, vestrae dilectioni cognitum est quantum temporis sit ex quo Anglica 
 ### EPISTOLA IV. ANSELMI AD MONACHOS BECCENSES.
 
 
-[0018A] {#pl.158.0018a}
+[18A] {#pl.158.18a}
 EPISTOLA IV. ANSELMI AD MONACHOS BECCENSES.
 Ut ipsi Anselmo et regi scribant se ultro consentire electioni illius in archiepiscopum Cantuariensem.
 Dominis, et fratribus, et filiis dilectissimis monachis Beccensibus, dilectissimus et abbas eorum, frater ANSELMUS : continua Dei protectione, et consolatione gaudere.
 Quod humiliter per dominum Balduinum et dominum Tesonem petivistis, et si praesens essem, supplici devotione per vos petivissetis, paterno et pio affectu 29 omnibus petentibus, ut filiis dilectissimis, concedo quod ex me est, et oro Deum ut ipse misericorditer concedat quod ex ipso est. Cum de sorte archiepiscopatus, quae super me divina cecidit dispositione, loquor vobiscum, valde alienum et a me et a vobis videtur, si consideretur mutuus noster affectus 30 , me vobis inde consulere, et vos mecum consilium accipere. Si quis consideret quia plus Deo quam nobismetipsis debemus, non ei mirum videbitur, si ego in causa Dei commissis mihi ad consulendum, quos nullo modo eisdem ipsis testibus, a recto volo deviare, consulo contra meum 31 et illorum affectum, secundum voluntatem Dei. Benefecistis, quia concessionem vestram mihi per domn. Tesonem mandastis, quandoquidem res nec per me vos mutari potest; sed melius facietis, si per epistolas unam regi, alteram mihi mandabitis quia quod Deus dignabitur de me disponere, et idem rex et omnes qui Domini sunt Ecclesiae nostrae ordinaverint secundum timorem Dei, et archiepiscopus noster religiosa et ecclesiastica ratione jusserit, et mihi videbitur, humili devotione propter timorem Dei conceditis, et me Deo et Ecclesiae ejus committitis. Hoc retento, ut, in quantum possibile vobis erit, nostro semper fruamini, quamdiu vivam, consilio. Hoc consulo, hoc hortor, quia sic oportet fieri, ut et vos plus voluntati Dei quam vestrae subditos esse ostendatis; et regis gratiam, quae vobis necessaria est, sine omni proficuo, imo cum damno maximo non perdatis, et mentem meam multis molestiis onustam, onustiorem dissensione vestra non faciatis. Comitissae Lermendensi, quae ad vos venit 32 , ut audivi, larga et benigna voluntate honorifice omnibus modis, quibus potestis, secundum voluntatem ejus servite. Grandis enim vester honor est, et multum hoc nostrae profuturum est Ecclesiae, sicut spero; illam ex nostra parte dulciter salutate 33 . Valete.
 
 
-[0018D] {#pl.158.0018d}
+[18D] {#pl.158.18d}
 365
 EPISTOLA V. OSBERNI AD ANSELMUM.
 Ut acceleret suam inaugurationem.
 Domino sanctissimo, Patri dulcissimo, jam nunc, quod non sine desperatione dico, Anglorum archiepiscopo ANSELMO, servus et filius suus OSBERNUS: salutes luctu et lacrymis plenas.
 
 
-[0019A] {#pl.158.0019a}
+[19A] {#pl.158.19a}
 Quousque, dulcissime domine, desideria nostra suspendis? quousque animas nostras tollis? Si tu es qui venturus es, veniendo ad nos, ostende; nec velis diutius bonum differre, quod ab aeterno consilio profectum humano generi Christus dignatus es impertiri. Alioquin, mi dulcissime, commovisti terram et conturbasti eam; potiusque esset mortis non dispendia sustinuisse, quam super tuo nomine aliquid unquam accepisse. Quid enim putas, qui luctus, quae lacrymae adversum te hodie funduntur 34 , quae ante hoc tempus in conspectu Dei profundebantur? Quae major potest esse miseria, quam homines, quibus quasi noxiis humoribus corpus Ecclesiae gravabatur, nuperrime vidisse exclusos; et nunc eosdem non modo exclusos, verum etiam videre corpori Ecclesiae incorporatos? Puta, mi dulcissime omnium, adversum te istas esse querelas. Hiccine est ille, de quo tantum gaudebamus, de quo tam magna audiebamus? Ecce quomodo nos decepit, quomodo animas nostras interfecit. Expectavimus 35 pacem, et non est bonum; tempus medelae, et ecce clamor. Hiccine est ille, quem Osbernus hos tredecim annos ad populum tantopere laudavit, quem in omni sermone magistrum et sanctissimum et sapientissimum praedicavit? Ecce quomodo fecit novissima nostra pejora prioribus. Credas, nunquam haec desinent dici, nisi desieris elongari. Veni ergo, tantummodo invocetur nomen tuum super nos, aufer opprobrium nostrum; festinandum tibi 36 est, princeps esto noster. Erit hoc Deo ad laudem, tibi ad mercedem, nobis ad vitam. Recuperemus in te quod in mortuo sanctissimo Patre Lanfranco nos cum toto mundo perdidimus : quem mortuum semper dolebimus, quoad usque illum in te viderimus. Deus omnipotens, quicunque Anselmum ab incepto praepedierit, anathema in medio hominum sit. Credas me in maxima lacrymarum alluvione ista scripsisse et usque ad mortem sollicitum de te esse. Mater et omnes filii te salutant.
 
 ### EPISTOLA VI. MONACHORUM BECCENSIUM AD ANSELMUM.
 
 
-[0019C] {#pl.158.0019c}
+[19C] {#pl.158.19c}
 EPISTOLA VI. MONACHORUM BECCENSIUM AD ANSELMUM.
 Beccenses Anselmum concedunt Ecclesiae Cantuariensi.
 Dulcissimo domino, et Patri suo, divinitus sibi olim dato, abbati ANSELMO, humiles Beccensis Ecclesiae servi, et filii sui : continua Dei in omnibus viis suis protectione dirigi semper et muniri.
 
 
-[0019D] {#pl.158.0019d}
+[19D] {#pl.158.19d}
 Audita concessione domini nostri Northmanniae principis, et archiepiscopi nostri Rothomagensis, quam de vobis ad petitionem regis Anglorum et omnium fere ejusdem gentis principum fecerunt, ut ad culmen, scilicet, promoveamini archiepiscopatus, pro ea etiam quae ad nos de vobis pertinebat, et a nobis expetebatur concessione 37 , omnes in unum congregati sumus, unusquisque nostrum de sua sententia ab eo qui praesidebat nominatim est requisitus. Multa hinc et diversa nobis sensa et dicta sunt, quae modo replicanda et exponenda vobis minime 38 sunt : finem tantum ipsius rei propter quam convenimus, breviter vobis intimabimus. Pars quaedam nostrum, quamvis pro dulci et unico pietatis erga vos affectu valde dolens atque tristis, propter Dei tamen metum, cujus id nutu atque consilio agi creditur, libenter ad honorem et commodum Ecclesiae Dei, secundum quod vos etiam consulitis, quod de vobis petitur concedit; pars vero nostrum altera, suo potius quam vestro utens atque fidens consilio ardentiori; atque, ut sibi videtur, rectiori 39 , amoris vestri zelo, minime id concedit, nec ad concedendum ulli majorum se sive minorum persuasionibus aliquo modo acquiescit. Quae autem pars alteram, aut numero aut ratione praeponderet, domnus Lanfrancus, qui interfuit, et omnia hic apud 40 nos gesta sive dicta et vidit et audivit, plenissime per seipsum et sufficienter vobis dicet. Nos enim ista succincte et celeriter multum dictamus, quia urget nos 41 festinans lator praesentium, ut sic agamus. Omnipotens Deus vitam vestram in beneplacito suo recte disponat, et ad communem fidelium suorum utilitatem et gaudium, diu eam in praesenti custodiat. Amen.
 
 ### EPISTOLA VII. ANSELMI AD MONACHOS BECCENSES.
 
 
-[0020B] {#pl.158.0020b}
+[20B] {#pl.158.20b}
 EPISTOLA VII 42 . ANSELMI AD MONACHOS BECCENSES.
 
 
-[0020C] {#pl.158.0020c}
+[20C] {#pl.158.20c}
 Aegerrime fert se a Beccensibus esse distractum, nec juxta quorumdam malevolorum calumnias ficta humilitate recusasse archiepiscopatum.
 Suis dilectissimis domino priori BALDRICO, et aliis servis Dei in Beccensi coenobio commanentibus; servus et conservus eorum frater ANSELMUS divino semper regi consilio, et protegi auxilio.
 Quamvis divina dispositio me a vobis corporaliter non sine gravi pioque cordis mei dolore separet, oro tamen Deum, ut dilectio, qua ipso dante 43 anima mea vos in utero suo complectitur, indissolubiliter perseveret : per quam, Deo propitiante, semper vester ero servus; quia semper, quantum Deus mihi dabit, ero vestris utilitatibus 44 intentus. Nam etsi tanta sit ipsa dilectio, ut saepe cum intente cogito amicos vestros de tam inseparata et contra voluntatem nostram separatione, statim sua quadam tempestate, velut mare ventis, intumescat et conturbetur cor meum, et pluant oculi mei, dulcius tamen mihi est hoc ab illa me tolerare, quam illam a me separare. Novit enim Deus, ante cujus conspectum secundum conscientiam meam loquor, quia plus vos dilexi Deo et vobis, et meipsum vobis, quam vos mihi sive praelationem, aut dominationem, aut possessionem terrenam, quas habebam pro vobis. Quamobrem plus me gravat vestra tristitia de qualicunque, si apud vos est, mei indigentia, quam me consoletur aliqua terrena celsitudo vel opulentia. Ecce nunc in hac ipsa locutione, qua vobis absens loquor dictando, testes mihi sunt lacrymae, quas continere nequeunt oculi mei, et vim mihi facientes singultus gutturis mei inundantes a gemitu cordis mei, obturantes et interrumpendo tardantes scriptori verba oris mei. Quamvis sint quidam, ut audio, qui autem sint, Deus sit, qui aut fingunt malitia, aut suspicantur errore, aut coguntur dicere indiscreto dolore, quod magis trahar ad archiepiscopatum vitiosa cupiditate, quam cogar 45 religiosa necesitate. Quibus nescio quomodo possim persuadere quae sit in hac re conscientia mea, si illis non satisfacit 46 vita et 366 conservatio mea. Sic enim vixi jam per triginta tres annos in habitu monachico 47 , tribus scilicet sine praelatione, quindecim in prioratu, totidem in abbatia annis, ut omnes boni me deligerent qui me noverunt, non mea industria, sed gratia Dei faciente, et magis illi qui me interius et familiarius noverunt; nec aliquis in me videret 48 aliquod opus, unde me praelatione delectari cognosceret. Quid ergo faciam? Quomodo propulsabo et exstinguam hanc falsam et odibilem suspicionem, ne animabus eorum noceat qui me propter Deum diligebant, charitatem illis minuendo; aut eorum quibus qualecunque consilium aut exemplum parvitatis prodesse poterat, me pejorem quam sim illis persuadendo; aut etiam horum et aliorum 49 qui me non noverunt et hoc audient, malum illis exemplum 50 proponendo? Deus, tu qui omnia scis, non me justifico secundum examen districti judicii tui, quia ille magnus Apostolus tuus, qui dicere potuit : Nihil mihi conscius sum (I Cor. IV, 4), cum hoc dixisset, subdidit : Sed non in hoc justificatus sum, qui autem judicat me Dominus est. Et vir ille simplex et rectus, timens Deum et recedens a malo, cui te ipso teste, non erat similis in terra, dixit, verebar omnia opera mea (Job IX, 28 ) : sed secundum quod anima mea comprehendit conscientiam suam, coram te dico eam, ut omnes qui hanc meam epistolam legent aut audient, sub tuo testimonio sciant et credant eam. Tu, Domine, vides, et tu esto testis meus, quia nescio, sicut mea mihi conscientia dicit, quid me rapiat 51 aut alliget ad consensum archi episcopatus, ad quem subito raptus trahor, amor alicujus rei quam servus tuus contemptor mundi debeat contemnere; et quia, si mihi liceret servata obedientia et charitate, quas propter te, quantum dedisti, volo custodire, potius eligerem sub praelato, sicut monachus, servire et obedire, et ab illo consilium animae meae et necessaria corporis mei accipere, quam aliis hominibus dominari aut praeesse, sive ad animarum gubernationem, sive ad corporalem sustentationem, aut terrenas divitias possidere. Tu vides, et tu esto testis meus, quia, sicut mea mihi conscientia dicit, nescio quomodo me sine peccato possim evolvere ab hac me eligentium intentione; et quia timor tuus, et charitas, et obedientia, quas tibi et Ecclesiae tuae debeo, me cogunt, me ligant, ut non audeam religiosis precibus eorum, et magno sicut mihi ostendunt, desiderio pertinaciter contradicere. Domine, si fallit me conscientia mea, ostende mihi meipsum et corrige me, et dirige in conspectu tuo viam meam (Psal. V, 9 ). Et sive mihi placeat, ut quod inceptum est ab hominibus de hac 52 mea electione fiat, sive potius ut non fiat, Deduc me in via tua, et ingrediar in veritate tua (Psal. LXXXV, 11 ). Domine, tu vides, sicut dixi, conscientiam meam, tu esto mihi testis ad eos qui aliter de me suscipiantur; et ostende illis eam, ne laedant suas aut aliorum animas, male eam judicantes. Ecce, dilectissimi fratres mei, audistis vere conscientiam meam de archiepiscopatus desiderio, sive contemptu. Si enim Deo sciens mentior, nescio cui verum dicam. Si quis deinceps contra hoc, quod de hac re sub testimonii Dei invocatione dixi, me voluerit aperte vel callide male alicui 53 commendare, puto quia Deus erit mecum adversus eum, et pro me respondebit ei; ego vero consolabor me sub testimonio Dei. Certus autem sum quia quidquid haec falsa suspicio alicui animae vel nocebit, peccatum hoc super se suscipient, si plures sunt, auctores ejus; et sive unus sive plus sint, maxime super eum erit qui maxime auctor ejus est. Ad ea vero quibus quidam vestrum putant me potuisse rationabiliter electioni praedictae resistere, breviter respondeo. Dicunt enim : Quando coactus est ut noster abbas fieret, tradidit se nobis in servum in nomine Domini. Bene, quia hoc feci in nomine Domini. Quid hic intelligunt? An putant me jurasse vobis servitutem per nomen Domini? utique non hoc feci. An quod Dominus dicit : Si quid petieritis in nomine meo (Joan. XVI, 24 ) sic intelligendum est, ac si diceret : Si juraverit Patri, petendo aliquid per nomen meum ; aut quando dicimus : Adjutorium nostrum in nomine Domini (Psal. CXXIII, 8), aut quoties facimus aliquid, sive dicimus 54 in nomine Domini, toties juramus per nomen Domini? Nequaquam : quomodo autem illa intelligatur. nihil nunc ad me; quod vero ego tunc 55 dixi in nomine Domini, intellexi et intelligo, in Domino, hoc est in Deo. Quae in Deo fiunt, secundum Deum, id est, recte fiunt. Cum ergo tradidi me vobis in servum in nomine Domini, tradidi me vobis in servum, quantum potui, secundum Deum. Judicate nunc, si hoc modo abnegavi; aut si potui secundum Deum abnegare dispositionem Dei de me, cui vellem, nollem, recte subjacebam; aut obedientiam, cui me penitus tradideram. Cum enim professus sum monachum, abnegavi meipsum mihi, ut deinceps meus non essem, id est non viverem secundum propriam voluntatem, sed secundum obedientiam : vera autem obedientia aut est Deo, aut Ecclesiae Dei, et post Deum maxime praelatis. Hanc ergo non abjuravi, nec abnegavi; sed potius servavi, cum dixi, ln nomine Domini. Discite itaque quid vobis tunc dedi. Hoc utique, ut me vestro non possem subtrahere propria voluntate servitio; nec quaerere ut subtraherer, nisi ea cogente dispositione et obedientia, quarum prius secundum Deum servus eram. Quod autem feci, si aliter fecissem quam dixi, certe vos monachi non essetis, si quod contra Deum vobis promisissem, exigeretis. Nunquam antequam concederetis me ad archiepiscopatum promoveri, hanc meam vobis factam deditionem alicui exposui, sed objiciebam eam quasi firmissimum obstaculum, ne promoverer; donec intellexi me volentes promovere in tanta suae voluntatis persistere constantia, ut et ad hoc 56 nihil obesse intelligerent, et ab incepto se nullatenus 57 , aut velle, aut debere desistere assererent. Dicunt etiam quidam quia et vobis secundum Deum datus eram; et quibus recte praelatus eram, non recte me posse auferri ab illis, nec me debere concedere 58 . Beatus Martinus 59 secundum Deum abbas erat, et tamen monachis est ablatus, et clericis, et monachis et laicis viris, et mulieribus est praelatus. Petrus apostolus, puto quia secundum Deum Antiochiae cathedram episcopalem tenebat; nec tamen dicit aliquis quia peccavit, cum deserendo eam, studio majoris fructus Romam migravit. An ideo dicendum est quia non diligebant priores discipulos suos, aut quia postea minus eos dilexerunt; aut quia Deus comtempsit et deseruit eos, quia isti eos corporaliter deseruerunt? utique non est dicendum, fratres. Non me comparo magnitudini eorum; sed tamen non ideo sum damnandus, si de me facit Deus aliquid ad similitudinem eorum. Forsitan dicit aliquis : Non es homo, cui tanta res conveniat 60 . Hoc ipsum de me corde et ore judico. Sed dicunt mihi, qualiscunque sis, te volumus, te non dimittimus. Reminiscuntur quidam quia dicere solebam quod nollem vivere nisi vobis, et quia nunquam aliam praelationem haberem quam Beccensem. Sed hoc secundum affectum meae voluntatis dicebam, et secundum hoc, quod in defensione et responsione mea, si ad aliam praelationem vocarer, confidebam. Sed quid si Deus ordinat ut etiam aliis vivam et serviam ? An debeo superbe resistere? Et ego et vos plus sumus Dei quam ego vester, et vos mei. Princeps apostolorum dixit Domino : Non lavabis mihi pedes in aeternum (Joan. XIII, 8). Talis erat voluntas ejus. Sed quid Dominus? Si non lavero tibi pedes, non habebis partem mecum (ibid.). Et Petrus quid? Domine, non tantum pedes, sed et manus et caput (ibid., 9 ). Tamen non ideo illum Deus damnavit, quia sententiam suam pro divina mutavit, imo ad pedes ejus se humiliavit. Praesumebam 61 367 de fortitudine et ingenio meo ad me defendendum; sed fortior et ingeniosior me Deus fuit, et ideo praesumptio mea nihil fuit. Insipienter me locutum esse forsitan dicet aliquis, quasi me justificando et dignum archiepiscopatu probando; sed falsi calumniatores mei me coegerunt, ne vos aut aliquem alium veneno suae falsitatis inficiant. Nec nitor me dignum archiepiscopatu probare, sed falsum crimen expurgare 62 . Sed de his, unde hactenus locutus sum, nunc ista sufficiant. De consolatione vero vestra pauca subjicio. Precor itaque vos, fratres mei dilectissimi, ut non contristemini ultra modum propter absentiam meam. Certe tristitia vestra mea est tristitia et consolatio vestra mea consolatio est. Non sit in homine spes vestra, sed in Deo; quia si quid vobis profui, non a me fuit, sed ab eo. Multi propter me, et fere omnes, Beccum venistis, sed nullus propter me monachus factus est; nec propter spem retributionis meae vos Deo vovistis; ab illo cui totum dedistis quod habuistis, ab illo exspectate totum quo indigetis. Jactate cogitatum vestrum in Domino, et ipse vos enutriet. Convertite totam curam ad illi serviendum; et ipse suscipiet totam curam vestram ad vos nutriendum. De me vos precor, ne minus me diligatis, si Deus de me facit voluntatem suam; et ne propter hoc perdam, si aliquando volui facere voluntatem vestram, quia non audeo, nec debeo, nec possum Deo resistere, nec adhuc video quomodo me possim Ecclesiae Anglorum subtrahere, nisi Deo resistendo.
 
 
-[0024D] {#pl.158.0024d}
+[24D] {#pl.158.24d}
 Appareat quia non me vobis solummodo dilexistis, sed et Deo, et mihi. Orate pro me, ut quidquid fiat de me, bono fine per gratiam Dei consummetur. Abbatem vestrum ex hac hora nolite me exspectare; sed dilectorem vestrum et sollicitum pro vobis, quandiu vivam, Deo servante voluntatem quam mihi de vobis dedit, scitote. Nunquam tamen dimittam potestatem ligandi et solvendi, et vobis consulendi, quam habui in vobis, quandiu abbas, qui post me erit, et vos, qui sub illo eritis, hoc mihi concedetis : flendo et vix dico. Domino nostro Jesu Christo, et piae genitrici ejus Mariae, et beato Petro, cui ipse commendavit oves suas, et beato Benedicto (secundum cujus regulam obedientiam professi 63 estis) et aliis sanctis Dei vos commendo, dilectissimi fratres mei, et eorum meritis et intercessionibus ipse qui vos redemit sit vester 64 abbas, sit vester custos, ipse faciat vos post hanc vitam beate vivere in regno suo. Ibi sua pietate tribuat mihi vos videre, et vobiscum sine fine gaudere, qui est Deus benedictus in saecula. Amen. Mirantur multi ex vobis, quos tam dulci et familiari dilectione amplectebar, ut unicuique videri posset me nullum alium pariter dilexisse, cur non illis singulis aliquam nostrae dilectionis commemorationem scribo. Sed sciant quia non hoc facit oblivio mea, sed multitudo eorum. Et forsitan faciam, cum magis opportunum erit; et si non omnibus, saltem aliquibus. Hoc tantum ad praesens illis dico, ut reminiscantur quia non ob aliud eos sic dilexi, nisi ut ipsi Deum et animas suas diligerent. Ipsi sunt mihi testes, hoc de illis semper et de omnibus vobis desidero, hoc precor, hoc moneo, hoc consulo : hoc faciant, et sic semper dilectionem meam inviolabilem erga se servabunt. Abbatem vobis sustinere festinate, expedit enim vobis. Valete. Hanc epistolam nostram, quibuscunque potestis, pro excusatione falsae de me suspicionis 65 ostendite; et maxime reverendis dominis et Patribus meis, qui me propter Deum sua gratia dilexerunt, episcopis et abbatibus, de quibus me magis gravat si de me aliquid suspicando 66 perversum, falluntur. Nolo enim dilectionem eorum ullatenus perdere, sed semper, eos venerando et diligendo, illam mereri et custodire
 
 ### EPISTOLA VIII. ANSELMI AD MONACHOS BECCENSES.
 
 
-[0026A] {#pl.158.0026a}
+[26A] {#pl.158.26a}
 EPISTOLA VIII 67 . ANSELMI AD MONACHOS BECCENSES.
 Ut Guillelmum qui apud Pexeium prior fuit in abbatem eligant; et ut hanc curam suscipiat, ei praecipit; Baldrico autem ne prioratum dimittat, ipse inhibet.
 Dulcissimis et dilectissimis suis, domno priori BALDRICO, et aliis monachis Beccensibus, frater ANSELMUS, qui hactenus eis sub abbatis nomine servivit 68 , a Deo semper custodiri et protegi.
 
 
-[0026B] {#pl.158.0026b}
+[26B] {#pl.158.26b}
 Deo, de me quod vult, ut de creatura sua, velim, nolim, disponente, et reverendo domino nostro principe Northmannorum Roberto concedente; et archiepiscopo nostro Guillelmo praecipiente, et vobis a Deo coactis, faventibus, a vestra cura sum absolutus, et majori involutus. Si Deus vobis dederit eam gratiam praedicti domini nostri principis, ut de Ecclesia nostra vobis velit dare abbatem, et nostrum inde dignetur audire consilium, illi et vobis dico quia 69 de nullo mihi melius videtur quam de domno Guillelmo, qui prior fuit apud Pexeium. Et si jussio gloriosi domini nostri principis in hoc fuerit, quod utinam ita fiat, ego quoque tibi, frater Guillelme, in nomine Domini per sanctam obedientiam praecipio, ut hanc curam in spe auxilii Dei, tuam postponens requiem, pro fratrum tuorum utilitate humiliter suscipias. Istas litteras congruo tempore, et domino nostro, et congregationi, et quibus oportebit, volo praesentari. Tibi quoque, Baldrice prior, per sanctam obedientiam praecipio, ut quicunque sit abbas, prioratum non deseras, nisi ejus et meo consensu, dum vivo. Valete.
 
 ### EPISTOLA IX. ANSELMI AD ROGERUM ABBATEM.
 
 
-[0027A] {#pl.158.0027a}
+[27A] {#pl.158.27a}
 EPISTOLA IX 71 . ANSELMI AD ROGERUM ABBATEM.
 Commendatio Beccensium.
 Domino Patri reverendo, abbati ROGERO, frater ANSELMUS, in hac vita prospere vivere in sanctitate, in futura feliciter in aeternitate.
@@ -172,7 +171,7 @@ Sic nobis invicem conscii sumus ego et vos mutuae dilectionis in Deo, ut nec put
 ### EPISTOLA X. ANSELMI AD GISLEBERTUM EBORACENSEM EPISCOPUM.
 
 
-[0029B] {#pl.158.0029b}
+[29B] {#pl.158.29b}
 EPISTOLA X 75 . ANSELMI AD GISLEBERTUM EBORACENSEM EPISCOPUM.
 Se non honoris aut alicujus rei terrenae cupiditate suscepisse onus archiepiscopi.
 Suo dilectissimo Patri, reverendo domno Eboracensi episcopo GISLEBERTO, frater ANSELMUS, quod fidelis servus et filius.
@@ -181,19 +180,19 @@ In principio meae epistolae apud reverendam mihi Paternitatem vestram me excusar
 ### EPISTOLA XI. ANSELMI AD FULCONEM EPISCOPUM BELVACENSEM.
 
 
-[0032D] {#pl.158.0032d}
+[32D] {#pl.158.32d}
 EPISTOLA XI 86 . ANSELMI AD FULCONEM EPISCOPUM BELVACENSEM.
 Ejusdem est argumenti ac praecedens.
 Dulcissimo et dilectissimo suo dilectori, episcopo Belvacensi FULCONI, frater ANSELMUS : aeterna Dei protectione et consolatione gaudere.
 
 
-[0033A] {#pl.158.0033a}
+[33A] {#pl.158.33a}
 Scio, mi dulcis amice, quantum dilectio vestra de illius (quem super omnes homines diligit 87 ) insperata corporali omissione contristaretur, nisi se sapienter divinae dispositionis consideratione consolaretur. Sicut enim in cordibus diligentium sese invicem 88 spes et opportunitas confruendi se nutrit quamdam delectabilem dulcedinem, ita ejusdem rei desperatio ingerit molestam amaritudinem. De qua re vestra 89 Prudentia meam potest cognoscere conscientiam. Sic enim cognosco vestrae dilectionis erga me sinceritatem, ut certus sim vos non ignorare meae dilectionis erga vos et erga illos 90 , quibus illam ostendebam, et maxime erga monachos Beccenses 91 , veritatem. Nam nullus sic cognoscit animi veri conscientiam, sicut ille qui veram gerit amicitiam. Considerate ergo quae possit esse in corde meo integra laetitia, quem tot amicorum me desiderantium et a me desideratorum contristat irreparabiliter perdita in hac vita praesentia. Unusquisque eorum de mei solius amissione corporali dolet, et anima mea de omnibus, quia ab eorum praesentia invita tam inopinate scinditur, dolet. Nam etsi major multitudo similem exhibentium dilectionem in Anglia me videatur laetificare, nullatenus tamen tam longo tempore radicatam et nutritam priorem dilectionem de corde meo valet eradicare. Vera enim charitas non diligit minus priores amicos interius, etiamsi exterius pariter nequeat operari, cum ad plures extenditur; sicut nec a prioribus, si veri amici sunt, minus non timet diligi, cum a pluribus diligitur. Et quidem si qua mihi consolatio est multitudinis amicorum praesentium ad angorem quem gero de priorum absentia, illud utique efficere nequit, ut non contrister de illorum qui quanto me magis diligunt, tanto magis contristantur de absentia dilecti et dilectoris 92 sui tristitia. Delectat me, cum 93 dulci amico meo scribo de charitatis sinceritate, et de ejus efficacia diu tractare; sed quoniam epistolaris brevitas hoc non patitur, cum et aliud velim dicere, necesse est me jam materiam mutare. Quidam, ut audivi, suspicantur me archiepiscopatus concupiscentia, ad quem dolens et timens trahor, detineri. Quod, sive suo errore, sive aliena persuasione faciant, parcat illis Deus, qui videt quia falluntur et peccant. Non me excuso apud vestram fraternitatem mihi dilectissimam, quae ex quo me cognovit familiarissima et longa conversatione, meam indubitanter didicit et credidit de saecularis honoris ambitione conscientiam. Quam tanto verius cognovistis, quanto securius vos et totam vitam vestram sensui meo judicioque meo commisistis. Sed apud eos me excuso, quicunque hanc lecturi sunt epistolam, ut sciant quid mihi dicat conscientia mea coram Deo; et aliis ignorantibus, cum opus erit, respondeant pro me, si non propter me, vel propter Deum. Multum enim nocet infirmis in Ecclesia Dei opinio alicujus vitii, sive vera, sive falsa sit, de aliquo homine; et maxime de eo qui sic est in Ecclesia catholica constitutus, ut et verbo et exemplo vitae aliis debeat et possit prodesse. Sciant ergo omnes, sicut mea conscientia mihi dicit coram Deo, quem invocare testem mendacii 94 nefas esse scio, quia non me rapit aut alligat ad archiepiscopatum Anglorum cupiditas alicujus rei, quam servus Dei contemptor mundi contemnere debeat, sed timor Dei me cogit pati, ut quamvis dolens et timens ab Ecclesia Dei trahar 95 ; et quia si mihi liceret 96 servata obedientia et charitate, quas Deo debeo et Ecclesiae ejus matri meae propter eum, potius et libentius eligerem sub abbate et sub regulari disciplina in monachica paupertate et humilitate esse, et obedire, et servire, quam regnare in hoc mundo saeculariter, aut dominari, aut archiepiscopatum sive episcopatum possidere, vel abbatiam, aut hominibus quibuslibet praeesse 97 ad animarum gubernationem, sive ad corporum sustentationem, in magna terrarum et rerum terrenarum possessione et opulentia. Quod ego ipse non imputo mihi tantum ad virtutem, quantum ad hoc, quia talem me scio tam parum utilem, parum fortem, parum strenuum, parum prudentem, parum justum, ut potius mihi congruat et expediat eligere subesse 98 praelato, quam aliis praeesse, obedire quam praecipere, servire quam dominari, ministrare quam ministrari. Cogor haec de me confiteri; sed malo haec in simplicitate mea, ut puto, sine omni duplicitate de me dicere, quam pati ut alii homines peccent in me, aut ut malum exemplum sumant per ignorantiam 99 suam et errorem suum de me. Qui mihi haec de me confitenti credit 100 , certus sit quia hoc credendo non fallitur, si mea me conscientia 101 coram Deo non fallit, et qui non credit, verum est 102 quia ipse falso et temerarie de me judicando se fallit. Omnipotens Dominus faciat vos in hac vita et in futura indeficienti sua protectione et consolatione gaudere 103 . Amen.
 
 ### EPISTOLA XII ANSELMI AD GOFFRIDUM EPISCOPUM PARISIENSEM.
 
 
-[0035A] {#pl.158.0035a}
+[35A] {#pl.158.35a}
 EPISTOLA XII 104 ANSELMI AD GOFFRIDUM EPISCOPUM PARISIENSEM.
 Ut cantorem Ecclesiae Parisiensis qui in monasterio sancti Martini de Campis habitum monachi suscepturus, inde vi ab eo fuerat abstractus, liberum dimitteret; nec religaret in mundo qui Christum elegerat.
 Domino et Patri reverendo, episcopo Parisiensi GOFFRIDO 105 106 , frater ANSELMUS Dei disponentis omnia dispositione electus archiepiscopus Cantuariae : praesentis vitae Deo placitam sanctitatem, et futurae aeternam felicitatem.
@@ -202,27 +201,27 @@ Quamvis divina dispositio valde longe a Reverentia vestra meam separet parvitate
 ### EPISTOLA XIII. ANSELMI AD WALERANNUM CANTOREM PARISIENSIS ECCLESIAE.
 
 
-[0037B] {#pl.158.0037b}
+[37B] {#pl.158.37b}
 EPISTOLA XIII 135 . ANSELMI AD WALERANNUM CANTOREM PARISIENSIS ECCLESIAE.
 Ut arreptum vitae monasticae propositum strenue persequatur.
 Domino, et amico charissimo WALERANNO, olim cantori Parisiensis Ecclesiae, frater ANSELMUS archiepiscopus Cantuariae : semper ad meliora proficere, et nunquam deficere.
 Audivi, amice charissime, quia propositum sanctae conversationis eligens monasterium sancti Martini sub clarissimo amico meo domno priore Ursone ingressus fueras, et valde de tanto bono amici mei laetatus sum. Sed postea didici quia Dominus noster episcopus tuus te inde vi retraxerit, et tristis factus sum. Et quoniam honestatem tuam, de cujus dilectione certus sum sine figmento dilexi et diligo, reprehendit mea 136 conscientia, si te visitare meis litteris et, pro possibilitate mea, in tanto periculo tibi consulere charitative non studeo. Timeo enim ne diaboli calliditas animam tuam dilectam mihi decipiat, ne tibi, quoniam vi abstraheris et nolens a sancto proposito, posse in clericatu licite et sine culpa, ut olim, permanere persuadeat. Certus esto, charissime, quia nullo modo hoc potest anima tua sine sui reprobatione suscipere, quamvis hoc episcopi sui auctoritate velit defendere. Christus enim dicit : Nemo mittens manum suam ad aratrum, et retro respiciens aptus est regno coelorum (Luc. IX, 64 ). Mens tua ab aratro Christi retro respicit, si a proposito, ad quod te vocavit Christus, et quod incepisti, aliqua occasione tepescendo deficit. Sicut enim episcopi servant sibi auctoritatem, quandiu concordant Christo, ita ipsi sibi eam adimunt, cum discordant a Christo. Omnis episcopus qui habet vocem Christi, Christus est, et oves illum sequuntur, quia sciunt vocem ejus. Lege in Evangelio post haec verba : Alienum non sequuntur, sed fagiunt ab eo, quia non noverunt vocem alienorum (Joan. X, 6) 137 . Si persecutio corporis fugienda est de civitate in civitatem, quanto magis persecutio animae? An non est animae fugienda persecutio, animam prohibere sequi Christi consilium? Amice charissime, si multa non legisses et rationabilis ingenii non esses, multa tibi dicerem, ut quam bonum sit quod incepisti, et quam malum si ab incepto deficis, ostenderem. Breviter dico, nihil salubrius potuisti incipere, nihil periculosius potes relinquere. Nihil igitur separet animam tuam a proposito monachico, quod incepisti. Lege in concilio Toletano quarto de clericis petentibus vitam monachicam, et in libro XIV Registri epistolam ad Desiderium episcopum, de clerico facto monacho. Omnipotens Dominus dirigat et corroboret, et consoletur cor tuum. Amen.
 
 
-[0038C] {#pl.158.0038c}
+[38C] {#pl.158.38c}
 371
 EPISTOLA XIV 138 . ANSELMI AD FUDONEM.
 Ut Ecclesiae Beccensi praeficiatur domnus Guillelmus jam se respondisse significat, et Ecclesiam Beccensem ejus charitati commendat.
 Domino et amico charissimo FUDONI, frater ANSELMUS : salutem et fideles orationes.
 
 
-[0039A] {#pl.158.0039a}
+[39A] {#pl.158.39a}
 Diu est quod litteris vestris de elingendo abbate in Beccensi Ecclesia respondi; sed, sicut audio, lator mearum litterarum in mari captus, ad vos venire prohibitus est. Quod tarde sciens iterum mando domino nostro comiti et vobis de ea re praedicta nostrum, secundum jussionem ejus, consilium. De nullo fratrum ejusdem Ecclesiae volo aut consulo tantum ut abbas fiat in illa, quantum de domno Willelmo, qui prior fuit apud Pexeium, quamvis plures 139 alii sint inter eos, Dei gratia, hac praelatione non indigni. Vobis autem gratias ago, quantas possum, ut verissimo amico, pro eleemosyna vestra, et propria cura quam habetis de Ecclesia Becci, quam vobis commendo sicut animam meam, quia plus eam diligo quam praesentem vitam meam. Nulli enim confidentius commendo rem tam charam cordi meo, quam vere dilecto dilectori meo. Precor, obsecro, ut non solum per vos eam vestro consilio et auxilio adjuvetis, sed et alios 140 ad ejus miserationem et sustentationem et dilectionem, quantum potestis, convertendo, eam sustentetis. Et si contigerit ut aliquando aliter aliquo modo sese habeat, quod Deus avertat, quam oportet, confidenter eam, ut verus amicus, corripite et arguite, et donec corrigatur, charitative insistite. Dilectionem meam et fidelitatem, quas erga vos habui, ex quo vos cognovi, et quae tanto magis in corde meo creverunt, quanto magis vestram erga me dilectionem veriorem probavi, scitote, Deo annuente, quandiu vivam, perseveraturas. Omnipotens Dominus vos sub sua continua protectione sic in hac vita custodiat, ut ad vitam aeternam perducat. Amen.
 
 ### EPISTOLA XV. ANSELMI AD MONACHOS BECCENSES.
 
 
-[0039C] {#pl.158.0039c}
+[39C] {#pl.158.39c}
 EPISTOLA XV 141 . ANSELMI AD MONACHOS BECCENSES.
 De suavissimis litteris Roberti Northmannorum ducis ad se missis; et quod ejus consecratio futura esset pridie nonas Decembris.
 Dilectissimis suis domno priori BALDRICO, et aliis monachis Becci, frater ANSELMUS : semper velle et facere quae Deo placent, et quae sibi expediunt 142 .
@@ -231,7 +230,7 @@ Gratia Dei faciente, dominus noster princeps Northmannorum misit mihi litteras p
 ### EPISTOLA XVI. ANSELMI AD MONACHOS BECCENSES.
 
 
-[0040B] {#pl.158.0040b}
+[40B] {#pl.158.40b}
 EPISTOLA XVI 147 . ANSELMI AD MONACHOS BECCENSES.
 Ipsi abbati a Beccensibus in suum locum subrogato gratulatur, praecipiens ut monachis sit pater, et ut monachi ipsi obediant ut filii.
 ANSELMUS servus servorum Dei, vocatus archiepiscopus, dilectissimis in Christo filiis WILLELMO, abbati et caeteris Beccensis Ecclesiae monachis, salutem.
@@ -240,39 +239,39 @@ Gloria in excelsis Deo, et in Ecclesia Beccensi pax fratribus bonae voluntatis. 
 ### EPISTOLA XVII. ANSELMI AD MONACHOS BECCENSES.
 
 
-[0041D] {#pl.158.0041d}
+[41D] {#pl.158.41d}
 EPISTOLA XVII 149 . ANSELMI AD MONACHOS BECCENSES.
 Horum litteris respondens eos consolatur de sua absentia; eosque absolvit a peccatis, ut petierant.
 ANSELMUS vocatus archiepiscopus, dulcissimis et dilectionis filiis suis juvenibus et adolescentibus Beccensibus, qui ei suas 150 in Angliam miserunt epistolas : Dei, et suam, quantum valet, si quid valet, benedictionem.
 
 
-[0042A] {#pl.158.0042a}
+[42A] {#pl.158.42a}
 Legi in litteris vestris dilectissimum et dulcissimum affectum vestrum erga dilectum dilectorem vestrum : quas saepe legi et saepe interiora 151 cordis mei, vestrae dilectionis consideratione, pie commoverunt, et faciem meam lacrymis fluentibus 152 perfuderunt. Ad quod cum unius vestrum sola sufficeret dilectio, tanto plenius tamen et vehementius hoc fecerunt, quanto in vestris dictis similem animum et affectum aliorum cogitabam, qui litteras non miserunt. Sic enim Dilectio vestra conglutinata est animae meae, ut eam intente cogitare nequeat sine quadam magna sui vulneratione, de dilectorum filiorum suorum violenta ablatione et separatione. Quod autem significatis 153 vos mecum desiderare semper esse, certe et ego desidero. Sed quoniam aliter disponit Deus quam desideremus, nec video opportunum esse animabus vestris, quas sicut meam, teste vestra conscientia, diligo, ut mecum possitis conversari : precor, moneo, consulo, quatenus mecum supernam dispositionem patienter toleretis, et vestram tristitiam tolerando mitigantes, meam quoque mitigetis : vestra namque tristitia mea est, et vestra consolatio mea est. Quod non solum vobis dico, filii dulcissimi 154 , sed et omnibus qui eamdem molestiam vobiscum ferunt pro absentia dilectoris sui dilectissimi. Scio quia si speraretis vos adhuc in hac vita aliquanto tempore mecum conversaturos, magnae consolationis vobis esset. Quanto ergo majorem consolationem habere debemus, si in futura vita nos in aeternum simul victuros et congratulaturos speramus? Consolamini igitur, filii mei, consolamini, et vos subjicite voluntati Dei, qui melius scit quid vobis expediat, quam vos ipsi; quatenus aliquid major vobis retribuat Deus pro hac patientia, quam vobis provenire posset ex mea praesentia. Certi estote quia nulla locorum distantia, nulla temporum diuturnitas dulcedinem amoris vestri, sicut spero in Deo, a corde meo poterit separare. Et illis qui meam in litteris suis se significaverunt velle absolutionem, et illis qui, quamvis eam per litteras non petierunt, tamen eam volunt, mando meam coram Deo absolutionem et benedictionem, et oro ut Deus omnipotens illos ab omnibus peccatis absolvat, et in vitam aeternam benedicat. Amen.
 
 ### EPISTOLA XVIII. ANSELMI AD COMITISSAM IDAM.
 
 
-[0042D] {#pl.158.0042d}
+[42D] {#pl.158.42d}
 EPISTOLA XVIII 155 . ANSELMI AD COMITISSAM IDAM.
 Hortatur comitissam ad sanctimoniae perseverantiam.
 ANSELMUS, servus servorum Dei, vocatus archiepiscopus, reverendae et diligendae vitae merito comitissae IDAE : sic in hac vita Deo servire, ut in futura mereatur cum Deo regnare.
 Scio, et certus sum (domina mihi in Deo charissima, soror dilectissima, filia dulcissima) quia sancta tua dilectio, qua me semper in corde tuo praesentem, quasi Patrem spiritualem, reverenter et delectabiliter amplecteris, incessanter desiderat ea quae de me et erga me sunt cognoscere; et ex mea parte aliquid audire aut legere 156 , quatenus mihi secundum verae charitatis regulam congaudeat aut compatiatur. Cui tuae dilectioni 157 cor meum utique simul respondet affectu. Quoniam ergo et per epistolam congruum non est 158 narrare nunc quae de me facta sunt hoc anno, sive qualiter cor meum illa sustineat : et domnus Rainerius dilectus amicus noster, clericus vester multa per se vidit, et plura, me narrante, didicit; illum precatus sum ut ea quae de me interius et exterius cognovit, sicut qui ad hoc ipsum se a vestra reverentia missum fatetur, viva voce vivis vocibus notificet. Et quoniam jam olim certissime expertus sum, filia in Deo mihi dilectissima, monita mea cor tuum delectabiliter suscipere, atque animam tuam curae meae penitus te commisisse memini, aliquid necesse est, quod ad exhortationem tuam pertineat, subjungere. Amica charissima in Deo. Dominus dicit : Multi sunt vocati; pauci vero electi (Matth. XX, 16 ). Nunquam ergo secura sis te inter electos computari debere, donec ita vivas, ut pauci sint quibus vita tua debeat comparari : et cum te in numero paucorum esse cognoveris, adhuc time; quia adhuc dubium erit si inter paucos electos fueris, donec te de illis paucis videas, de quorum electione nulla manet dubietas. Qui enim dixit, pauci sunt electi, non utique dixit, quam pauci: ut quantumcunque nobis videamur profecisse, semper judicemus nos nondum nisi ad initium proficiendi pervenisse. Hortor igitur et consulo filiae meae, quae se meo commisit consilio, ut bene vivendi studium, quod olim incepit, nullatenus languescat; sed, quasi quotidie incipiat, per singulos dies fervescat. Omnipotens Deus ab omnibus peccatis te clementer absolvat, et benedicat in aeternum; et quantum mihi divina gratia concedit, meam semper habeas absolutionem et benedictionem. Amen.
 
 
-[0044B] {#pl.158.0044b}
+[44B] {#pl.158.44b}
 373
 EPISTOLA XIX 159 . ANSELMI AD WLSTANUM WIRGONIENSEM EPISCOPUM.
 Petit consilium contra Londoniensem episcopum, qui intra suam dioecesim dedicare volebat ecclesias villarum archiepiscopi Cantuariensis.
 ANSELMUS, servus servorum Christi, vocatus archiepiscopus, dilecto et reverendo episcopo Wigorniensi 160 WLSTANO, 161 sic in arrepto sanctitatis proposito perseverare, ut mereatur in aeterna beatitudine sine fine regnare.
 
 
-[0045A] {#pl.158.0045a}
+[45A] {#pl.158.45a}
 Sanctitas et sapientia vestra, quae in diuturna aetate per Dei gratiam in vobis multum creverunt, et certitudo Dilectionis vestrae, quam erga me indubitanter cognovi, hortantur me ut in negotiis nostris (cum res exigit) ad vestrae reverentiae recurram consilium. Quapropter de quadam calumnia, quam quidam coepiscopus noster, Londinensis scilicet, contra antiquam consuetudinem quam Ecclesia nostra libere et quiete possedit in praeteritis et antiquis temporibus usque ad praesens tempus, ingerit mihi, vestrum quaero consilium. Quippe, testante omni genere hominum qui sunt in Cantuariensi dioecesi, et in aliis episcopatibus, qui sunt circa eamdem dioecesim, semper archiepiscopus Cantuariae hanc habuit potestatem et consuetudinem, ut intra cujuscunque episcopi dioecesim haberet Ecclesia Cantuariae villam aut ecclesiam quae ejusdem archiepiscopi proprii juris essent quidquid de eadem villa vel ecclesia pertineret ad episcopale officium, sive dedicatio, sive aliquid aliud. Adhuc vivunt innumerabiles homines qui 162 qui viderunt antecessorem meum, venerabilis memoriae Lanfrancum archiepiscopum dedicare ecclesias villarum suarum intra dioeceses aliorum episcoporum, ipsis scientibus sine calumnia. Quod etiam sanctus Dunstanus, et alii praedecessores mei fecisse probantur, ipsis ecclesiis, quas dedicaverunt, adhuc stantibus. Hanc dignitatem et potestatem tandiu inconcusse ab Ecclesia Cantuariensi possessam conatur hoc nostro tempore praedictus episcopus, suffraganeus scilicet, archiepiscopo et primati suo, filius matri suae 163 auferre, et annihilare. Quamobrem in hac re vestrum peto consilium et auxilium, quatenus ut fidelis filius, matri vestrae contra filium, non dicam infidelem, sed volentem eam exhaeredare, subveniatis, et si quid scitis quod ad defensionem nostram valeat 164 , litteris vestris nobis studiose intimetis. Valete.
 
 ### EPISTOLA XX. ANSELMI AD OSBERNUM EXONIENSEM EPISCOPUM.
 
 
-[0047A] {#pl.158.0047a}
+[47A] {#pl.158.47a}
 EPISTOLA XX 165 . ANSELMI AD OSBERNUM EXONIENSEM EPISCOPUM.
 Ut Exonienses clerici non sint monachis graves, eosque sinat episcopus divina campanarum sono distinguere.
 ANSELMUS Dei dispositione vocatus archiepiscopus Cantuariensis, reverendo episcopo Exoniensi Osberno, salutem.
@@ -281,46 +280,46 @@ Episcopalem decet dignitatem quoscunque potest, ad servitium Dei invitare, et vo
 ### EPISTOLA XXI. ANSELMI AD WILLELMUM ABBATEM ET AD MONACHOS BECCI.
 
 
-[0048A] {#pl.158.0048a}
+[48A] {#pl.158.48a}
 EPISTOLA XXI 167 . ANSELMI AD WILLELMUM ABBATEM ET AD MONACHOS BECCI.
 Qui valeat, ex ore nuntiorum accipiendum esse.
 Dominis et fratribus charissimis, domno abbati WILLELMO, et servis Dei Becci commanentibus, frater ANSELMUS, vocatus archiepiscopus, deduci in via Dei, et ingredi in veritate ejus.
 Scio, dilectissimi mei, quia semper quae erga me sunt, desideratis cognoscere; nec puto esse in hac vita, qui mihi fidelius compatiantur aut congaudeant. Sed quoniam per domnum Willelmum fratrem nostrum, et per Ansfridum 168 servientem nostrum plenius potestis discere quid mihi sit, quam per brevem epistolam, et puto quia jam magna ex parte audistis per domnum Farmannum, et alios qui nuper a me ad vos venerunt, existimo non opus esse in praesenti epistolam longius de hac re perducere. Ut autem pro me dilecto dilectore vestro, in majori quam unquam habui necessitate, ut puto, oretis, spero quia precibus non indigetis. Ad quod mihi sufficere videtur, ut sciatis quia nimis indigeo. Dulcissimos filios, ante tempus ablactatos (meos adolescentes dico) qui propter aetatis teneritudinem et naturalem mobilitatem, saepe sui memoria affectuose movent cor meum, illos specialiter moneo, precor, et obsecro ut in tota vita sua mei, et dilectionis quam erga 169 se in me experti sunt, memores, nulla unquam perversitate contristent cor meum; et sciant pro certo quia, si secundum desiderium meum, et secundum admonitiones 170 quas a me perceperunt, vixerint, in qualibet tribulatione multum consolabuntur animam meam; et si aliter fecerint, nimis peccabunt, contristando eam. Spero enim, adjuvante Deo, quia non me latebit vita eorum, quoniam semper sollicitus ero inquirere conversationem illorum. Omnipotens Deus sic vos deducat ut ad conspectum gloriae suae perducat.
 
 
-[0048C] {#pl.158.0048c}
+[48C] {#pl.158.48c}
 374
 EPISTOLA XXII 171 . ANSELMI AD BOSONEM.
 Non esse pigritiae vertendum quod ad ipsum litteras non dederit.
 
 
-[0048D] {#pl.158.0048d}
+[48D] {#pl.158.48d}
 ANSELMUS archiepiscopus vocatus, dilectissimo fratri et filio Bosoni 172 , Dei et suam benedictionem.
 
 
-[0049A] {#pl.158.0049a}
+[49A] {#pl.158.49a}
 Mirari potest homo forsitan, cujus conscientiam sic novi ut nullum hominem supra me diligat, et quem tantum diligo, ut nesciam quem plus diligam, cur tanto tempore absens eum dolentem de mea absentia, aliqua per litteras visitatione non sum consolatus. Sed certus esto quia non negligentia nec oblivione tui factum est. Sicut enim certus sum quia tu semper velles esse mecum, ita ne dubites quia ego semper vellem esse tecum. Si autem Deus pacem et opportunitatem mihi dare dignabitur, ut tuae dilectionis nihil liceat frui praesentia, scito quia, hoc ut fiat, curabo libentissime; et si non semper, vel tantum quantum permittet ratio. Quidquid vero fiat, serva dilectionem meam, charissime, quia ego tuam servare desidero. Saluta dulcissimum filium meum fratrem tuum 173 Rainaldum. Conforta quoscunque potes de fratribus tuis saepe, et maxime adolescentes et novitios. Omnipotens Deus te semper ab omni malo custodiat.
 
 ### EPISTOLA XXIII. ANSELMI AD RODULFUM ABBATEM ET EJUS MONACHOS.
 
 
-[0051A] {#pl.158.0051a}
+[51A] {#pl.158.51a}
 EPISTOLA XXIII. ANSELMI AD RODULFUM ABBATEM ET EJUS MONACHOS.
 Monachus, qui ab episcopo interdicto ordinatus fuerat, perpetuo interdicto subjicitur. Et quod is qui mulieri quaesivit herbas quibus virum suum interficeret, si illis interfectus est, nunquam debeat ordinari.
 Dominis et fratribus charissimis, reverendo abbati Sagiensi, RODULFO 174 , et aliis servis Dei, sub illo commanentibus, frater ANSELMUS vocatus archiepiscopus : ad altiora virtutum, et monachici propositi semper proficere, et nunquam deficere.
 
 
-[0052A] {#pl.158.0052a}
+[52A] {#pl.158.52a}
 De fratre illo quem dicitis esse ordinatum a quodam episcopo, qui a nobis est interdictus, hoc respondeo, quia si ordinatus est ab episcopo de Walis, qui vocatur Herewardus, nec illis ordinibus, quos ab illo accepit, nostra concessione aliquando utetur, nec ab ullo episcopo reordinari debet. De altero vero fratre, qui herbas quaesivit mulieri, quibus virum suum interficeret, quamvis prope vos habeatis de hac re in Northmannia sufficiens consilium, tamen quia a me hoc petitis, nostrum negare non debeo sensum. Si monachus noster esset, et vir ille cujus morti quaesivit herbas, ipsis interfectus esset, nunquam ad diaconatum per me, vel ad sacerdotium ascenderet. Multa dilectioni vestrae, si cordis affectum sequerer, scriberem. Sed quoniam (ut puto) illis loquor, qui ex conscientia sua meam cognoscunt, breviter dico quoniam sicut propter Deum nos invicem dileximus, ita desidero et oro Deum, et vos rogo ut in eadem dilectione propter Deum perseveremus. Quatenus, sicut causa propter quam charitas ipsa incoepta est, nunquam deficiet, ita charitas inviolata permaneat. De statu vitae nostrae scio quia desideratis ut amici cognoscere. Nescio quid in futuro Deus de me sit facturus; sed adhuc non sensi, ex quo suscepi nomen archiepiscopi, unde cor meum audeat gratulari. Quapropter oro supplex et obsecro, ut mihi in necessitate mea orationibus vestris subveniatis, donec, ad quid Deus me a vobis et aliis amicis nostris qui in Northmannia sunt, non sine gravi dolore adhuc perseverante, separaverit, cognoscatis. Omnipotens Dominus sua vos gratia et benedictione semper laetificet, et in animabus vestris virtutes multiplicet.
 
 ### EPISTOLA XXIV. ANSELMI AD HUGONEM LUGDUNENSEM ARCHIEPISCOPUM.
 
 
-[0053B] {#pl.158.0053b}
+[53B] {#pl.158.53b}
 EPISTOLA XXIV 175 . ANSELMI AD HUGONEM LUGDUNENSEM ARCHIEPISCOPUM.
 
 
-[0053C] {#pl.158.0053c}
+[53C] {#pl.158.53c}
 Quid in multis adversis suis facto sit opus, consulit Lugdunensem primatem. De schismate inter Urbanum, cui favebat, et Guibertum. Promittit regi multam pecuniam, quam Deo miserante non solvit: unde rex irascitur.
 Domino, et amico charissimo, reverendo Lugdunensi archiepiscopo HUGONI, frater ANSELMUS, sive jubente Deo, sive permittente, vocatus archiepiscopus Cantuariae : diu in hac vita lucere, et semper in futura gaudere.
 Si omnia facienda sunt cum consilio, illa maxime facienda sunt cum diligenti consilio, in quibus nihil, nisi quod obediat voluntati Dei, quaerendum est. Precor igitur sanctitatem vestram, ut 176 propter Deum, et propter charitatem, quam scio in illo erga me, petat a Deo consilium quod mihi det. Ut breviter loquar, audistis, ut puto, qualiter subito raptus sim ad archiepiscopatum. Antequam praeberem assensum, palam dixi me favere domino papae Urbano, et Guiberto adversari : et feci, et dixi per sex menses, quod potui sine peccato, ut dimitterer. Tandem timore Dei, ob multas rationes, coactus subdidi me dolens praecepto archiepiscopi mei, et electioni totius Angliae, et sacratus sum : forsitan illic trepidavi timore, ubi non erat timor; sed nescivi, Deus scit, et adhuc nescio. Paulo post rex noster iturus in Northmanniam, multa pecunia indiguit. Antequam a me quidquam peteret, consilio amicorum promisi illi pecuniam non parvam : novit Deus, qua intentione. Sprevit quasi modicam, ut plus darem; sed nolui. Gratias Deo, quo miserante simplicitatem cordis mei hoc factum est, ne, si nihil aut parum promisissem, justam videretur habere causam irascendi; aut si accepisset 177 , verteretur mihi in gravamen, et in suspicionem nefandae emptionis. Ex illa hora visus est quaerere occasiones adversum me 178 . Locutus sum de pallio; noluit ut illud peterem, quandiu ipse nullum reciperet apostolicum; aut ut saltem hujus dilationis excusationem domino papae intimarem. Sustinui usque 179 nunc, consilio episcoporum, propter vitandam infructuosam dissensionem, si forte Deus aliquid interim operaretur, unde illi domini papae receptio persuaderetur. Petivi ut concilium convocaretur, quod per multos annos in Anglia factum non fuerat, quatenus corrigerentur quaedam in eodem regno, quae nullatenus toleranda videbantur. Ipsum quoque monui ut quaedam, quae mihi aliter quam oporteret facere videbatur, corrigeret : ex his aperte iratus me amorem suum perdidisse manifestavit. Respondi me malle ut ipse mihi irasceretur, quam ut Deus illi, et sic a praesentia ejus discessi. Postera die rediens ad eum, dixi me libenter facturum illi rectitudinem, si qua culpa in me adversus illum inveniretur, quam tamen ego nesciebam; et rogavi ut amorem suum mihi redderet. Respondit se nec rectitudinem tunc recepturum, nec amorem redditurum, nisi dicerem 375 cur illum mihi reddere deberet. Visus est mihi velle pecuniam quam dare nolui, ne culpam, quae non erat, viderer fateri 180 . Iratus intantum ut diceret quae non debuisset, et quasdam terras non parvas, quas archiepiscopus Lanfrancus tempore patris ejus, et tempore ipsius quiete usque in diem sui obitus tenuit, militibus partim daret, partim dare disponat, sub occasione cujusdam voluntariae justitiae, secundum quam de terris eisdem me vult placitare : cum ego dicam quia non me debet ad placitandum 181 cogere de terris quas archiepiscopus antecessor meus tandiu quiete tenuit; et ipse mihi dedit, sicut ille tenuit. Haec autem est illa quam dixi voluntaria justitia. Quoniam terras easdem, antequam Northmanni Angliam invaderent, milites Angli ab archiepiscopo Cantuariae tenuisse dicuntur, et mortui sunt sine haeredibus, vult asserere se posse juste quos vult eorum haeredes constituere. Intendat igitur prudentia vestra et consideret quid ex praedictis sentiam, quatenus sententiam meam litteris vestris aut approbetis, aut ostensa 182 ratione infirmetis; et me in eo quod magis tenendum est, confirmetis. Haec enim est cogitatio mea : Rex mihi dedit archiepiscopatum sicut eum archiepiscopus Lanfrancus 183 usque in finem suae vitae tenuit; et nunc aufert Ecclesiae et mihi quod illa et idem archiepiscopus quiete tandiu tenuit, et ipse mihi dedit. Certus autem sum quia archiepiscopatus iste nulli dabitur post me, nisi quemadmodum ego illum in die obitus mei tenebo; nec si alius rex, me vivente, venerit, concedet mihi nisi quod tenentem inveniet. Si ergo ita tenuero archiepiscopatum imminutum usque ad obitum meum, hoc modo perdet Ecclesia per me. Si quis enim alius, ad quem Ecclesiae custodia non pertineret, hanc faceret ei violentiam, aut factam patienter sustineret, palam esset quia in futuro nihil dici posset cur res Ecclesiae ad eam redire non deberent. Nunc autem cum et ipse rex advocatus ejus sit, et ego custos, quid dicetur in futuro nisi quia rex fecit, et archiepiscopus sustinendo confirmavit, ratum esse debet. Melius igitur mihi est coram Deo, ut possessionem terrarum Ecclesiae non sic teneam, et officium episcopi, more apostolorum, pauper faciam in testimonium illatae violentiae, quam ut illam imminutam tenendo, irrestaurabilem faciam ejus imminutionem. Est et aliud quod similiter cogito. Si metropolitanus sacratus episcopus per totum primum unnum nec papam viventem, nec pallium requiro, cum possum, juste 184 ab ipso honore removendus cum. Quod si hoc facere nequeo sine amissione archiepiscopatus, melius mihi est ut mihi violenter auferatur, imo melius est ut ego archiepiscopatum rejiciam quam apostolicum abnegem. Sic cogito, et sic facere volo, si mihi non scribitis cur hoc facere non debeam. Omnipotens Dominus sic sanctitatem vestram in hac vita sua gratia custodiat, ut ei in futura aeternam felicitatem tribuat. Amen.
@@ -328,7 +327,7 @@ Si omnia facienda sunt cum consilio, illa maxime facienda sunt cum diligenti con
 ### EPISTOLA XXV. ANSELMI AD BOSONEM.
 
 
-[0056A] {#pl.158.0056a}
+[56A] {#pl.158.56a}
 EPISTOLA XXV 185 . ANSELMI AD BOSONEM.
 Quod non scribat frequentius ob iram dissidiumque regium. Et de libro, Cur Deus homo, quem Eadmerus transcribebat.
 Quod pater filio, frater fratri, dilectissimus dilectissimo, A. B. quod ille, illi.
@@ -337,19 +336,19 @@ Gratias ago, sicut ego tibi, pro epistolari visitatione tua, pro consilio, pro c
 ### EPISTOLA XXVI. AD WILLELMUM ABBATEM ET FRATRES BECCENSES.
 
 
-[0056D] {#pl.158.0056d}
+[56D] {#pl.158.56d}
 EPISTOLA XXVI 190 . AD WILLELMUM ABBATEM ET FRATRES BECCENSES.
 Ut pro eo indesinenter orent, et in sancto proposito constanter perseverent, maxime vero extra claustra non vagentur. Ut eleemosynam minui non permittat.
 Suis dilectissimis et desideratissimis domno abbati WILLELMO, et aliis servis Dei in Beccensi coenobio commanentibus, frater ANSELMUS, professione et corde Beccensis, Dei dispositione vocatus archiepiscopus Dorobernensis, praesentis vitae continuam prosperitatem, et futurae aeternam felicitatem.
 
 
-[0057A] {#pl.158.0057a}
+[57A] {#pl.158.57a}
 Quoniam nec novum, nec inseparatum [ f., insperatum], nec extraneum est quod fraterna vestra charitas 191 , pia compassione succensa, suis orationibus assidue mihi in assiduis necessitatibus divinum implorat auxilium, nec ignoratis quia cor meum vestra dilectio totum implet et possidet, non puto opus esse gratiarum actiones me vobis in epistola depingere, quas non ignoratis me semper in cordis scrinio servare. Ubi enim tanta cordis est 192 et animarum unitas, plus ipsae sibi invicem sunt notae conscientiae quam lingua aut stylus possit exprimere. Et ut in hoc, quod assidue facitis, perseveretis, majores preces non habeo, quam ut repetam quod scitis, ut videlicet animam meam, ubicunque corpus sit, vestram semper esse, et ad vos, quantum in ipsa est, desiderare, et absentia vestra tabescere nullatenus dubitetis. Nisi enim ejus tristitiam divinae dispositionis consideratio temperaret, nullatenus immensitatem ejus sine gravissima laesione toleraret. Nihil igitur me modo magis dilectioni vestrae delectat scribere, quam 376 ut in sancto proposito, ad quod convenistis, studeatis proficere, et ex nulla parte clam vel palam antiqui hostis insidias in vos permittatis irrumpere. Quod ut efficacius efficere valeatis, invicem vos charitative custodite, monete, corrigite, et haec ab invicem velut magna beneficia vobis impendi benigne sustinete. Praelati subditos studiosos benignitate sustineant, tepidos exhortatione accendant; si qui sunt pervicaces, disciplina coerceant. Subditi, praelatis non ficta obedientia, et maxime abbati, subjacete; et vos non graves, sed faciles ad portandum exhibete; valde namque subditi coram Deo peccant, si praelatos non metuunt suis moribus gravare, qui eos solo Dei timore et fraterna charitate suscepere portare. Occasiones equitandi 193 claustrales, nisi cogente obedientia, non solum non exquirant, sed nec occurrentes suscipiant. Qui enim claustra monasterii libenter excunt, non solum sibi, sed et aliis suo exemplo noxii sunt, quoniam aut murmurationis aut vagationis illis auctores sunt. Nec domnus abbas ullatenus hoc concedere debet, si rigorem ordinis vult servare. Hospites cum gaudio suscipientes, illis secundum facultatem vestram cum omni hilaritate ministrate. Constitutionem nostram et vestram de eleemosyna pauperum nullo modo minui permittatis, sed potius, si poteritis intelligere qualiter eam rationabiliter augere possitis, augete. Omnipotens Deus voluntates 194 et actiones vestras dirigat in beneplacito suo, et faciat vos ab invicem videri in regno suo. Amen.
 
 ### EPISTOLA XXVII. AD BALDRICUM PRIOREM.
 
 
-[0058A] {#pl.158.0058a}
+[58A] {#pl.158.58a}
 EPISTOLA XXVII. AD BALDRICUM PRIOREM.
 Laudat ob bonam famam, et serio prohibet ne subditi facta praelatorum dijudicent.
 ANSELMUS vocatus archiepiscopus, dilectissimo fratri, domno priori BALDRICO, salutem et benedictionem Dei, et suam, si quid valet.
@@ -358,19 +357,19 @@ Gratias ago Deo, a quo est omne bonum et dulcissimae dilectioni vestrae pro omni
 ### EPISTOLA XXVIII. AD ROBERTUM FLANDRIAE COMITEM.
 
 
-[0058C] {#pl.158.0058c}
+[58C] {#pl.158.58c}
 EPISTOLA XXVIII 195 . AD ROBERTUM FLANDRIAE COMITEM.
 Hortatur ad justitiam magis magisque sectandam.
 Dilectissimo domino reverendo Flandriae principi ROBERTO, ANSELMUS, servus servorum Christi Jesu, vocatus archiepiscopus Cantuariae, fideles orationes.
 
 
-[0058D] {#pl.158.0058d}
+[58D] {#pl.158.58d}
 Quoniam chara mihi est excellentiae vestrae benignitas, quam mihi, quoties vobiscum locutus sum, dignati estis ostendere, debeo vel litteris aliquando significare ejus memoriam apud me nunquam veterascere, et me Deum orare quatenus ipse vos sua benignitate dignetur ab omni malo defendere. Et quoniam mihi injunctum est ut in hujus vitae exsilio, quos valeo, ad coelestem patriam non desinam exhortari, hoc certe servitium illis non debeo subtrahere, quibus scio me dilectionis debito copulari. Suggerit igitur vestrae sublimitati non corripiendo, sed de bonis ad meliora invitando, mea humilitas, ut assidue cogitet illud quod sacra jubet auctoritas : Diligite justitiam, qui judicatis terram (Sap. I, 5). Quanto enim 196 illorum quibus terra commissa est ad regendum; praeeminet potentia, tanto magis, si a justitia deviant, non regunt, nec adjuvant humanum genus, sed perturbant et gravant sua violentia. Talibus utique 197 terribilis illa comminatio intenditur: Potentes potenter tormenta patientur; et fortioribus fortior instat cruciatus (Sap. V, 7, 9 ). Semper igitur in actibus suis servet justitiam vestra prudentia, et in offensionibus quae sibi fiunt, indulcet eam sua misericordia. Nam et hoc justitia imperat, ut qui sibi vult misereri, misericordiam aliis impendat. Breviter monui quod cor meum assidue desiderat, sed omnipotentem Deum precor ut sic ipse vobis terrenum principatum gubernare tribuat, quatenus in futura vita regnum coeleste vobis retribuat. Salutant vos, ut fideles servi Dominum, fratres nostrae Ecclesiae, pro quorum necessitatibus in Flandriam latores praesentium mittimus 198 ; qui mecum vestram pietatem flagitant ut sicut ipsi in his quae Deo in se placent, si qua sunt, vos fratres esse desiderant, sic vos hoc dignari, cum opus et opportunum erit, in vestra tuitione percipiant. Salutamus pariter ego et illi uxorem vestram, ut dominam charissimam, quam sic adjutricem nostram vobiscum esse, cum res exiget, deposcimus, sicut eam vobiscum in dilectione et orationibus complectimur. Valete.
 
 ### EPISTOLA XXIX. AD HENRICUM PRIOREM, ANTONIUM SUBPRIOREM, ERNULFUM, OSBERNUM ET ALIOS MONACHOS CANTUARIENSES.
 
 
-[0059C] {#pl.158.0059c}
+[59C] {#pl.158.59c}
 EPISTOLA XXIX 199 . AD HENRICUM PRIOREM, ANTONIUM SUBPRIOREM, ERNULFUM, OSBERNUM ET ALIOS MONACHOS CANTUARIENSES.
 Ut Cantuarienses coenobitae sic obediant priori et subpriori ac sibi.
 ANSELMUS, gratia Dei archiepiscopus, dominis et filiis suis charissimis, domno priori HENRICO, et subpriori ANTONIO, domno ERNULFO, et domno OSBERNO, et aliis servis Dei in Christi Ecclesia 200 commanentibus, semper delectari in Domino, et ejus perpetua benedictione tueri.
@@ -379,31 +378,31 @@ Audio inter vos esse scandala et murmurationes, quia quidam sunt inter vos qui s
 ### EPISTOLA XXX. AD MATHILDAM ABBATISSAM ET MONIALES WINTONIENSES.
 
 
-[0060B] {#pl.158.0060b}
+[60B] {#pl.158.60b}
 EPISTOLA XXX. AD MATHILDAM ABBATISSAM ET MONIALES WINTONIENSES.
 Obsecrat preces suo inchoatas nomine perpetuari, et moniales pietati assidue vacare.
 ANSELMUS, vocatus archiepiscopus Cantuariae, sororibus et filiabus charissimis, reverendae abbatissae Wintoniensi MATHILDAE, et aliis ancillis De sub illa commanentibus, electo sponso Christo semper placere.
 
 
-[0060C] {#pl.158.0060c}
+[60C] {#pl.158.60c}
 Gratias ago sanctitati vestrae quia, sicut audio, pro me assidue orare non cessat. Et precor supplex ut quod charitative incoepit, perseveranter faciat, donec appareat quid divina dispositio de me intendat, quatenus vestris orationibus exoratus Deus mihi in tribulationibus meis sit clementior, et vobis pro impensa charitate sit benignior. Praeterea et officium a me injunctum exigit, et dilectio quam in vobis erga me sentio, me invitat, et charitas qua vos diligo mihi persuadet, ut secundum vestrum studium ac propositum mea exhortetur commonitio semper ad meliora proficere, et nunquam ab his ad quae, gratia Dei adjuvante, attingitis, negligentia vestra gravante deficere. Quod utique efficaciter implere poteritis, si illud considerantes quod scriptum est: Qui modica despicit, paulatim decidit (Eccli. XIX, 1) 201 . Et : Qui timet Deum, nihil negligit (Eccli. VII, 19 ), etiam minima ordinis vestri non neglexeritis. Tanto enim vigilantius a minimis excessibus debemus cavere, quanto eos frequentius cognoscimus se nobis ingerere, et quanto callidius deceptor noster nullam in eis esse culpam, aut contemnendam, si qua est, nititur nobis persuadere. Quod non solum in exterioribus operibus, sed etiam in intimis cogitationibus debetis servare, nec minus Deo displicere indecentem cogitationem quam hominibus reprobandam actionem debetis judicare. Denique sicut sponsae carnalium vitiorum exteriorem foeditatem exsecrantes, per pulchritudinem carnis et vestium aptitudinem student placere; ita sponsae spirituales Regis regum Filii Dei foeditatem interiorem detestantes, per mentis pulchritudinem et ornamenta virtutum ut illi placeant semper debent studere. Pulchritudo certe mentis et nutrimentum virtutum est, cordis munditia, cui visio Dei spiritualiter promittitur; ad quam munditiam nullus nisi per magnam cordis custodiam perducitur. Unde scriptum est: Omni custodia serva cor tuum (Prov. IV, 23 ). Ad quam custodiam, post gratiam Dei, quantum ad humanum studium pertinet, hoc est singulare et efficacius consilium, ut semper cor vestrum et ubique, quandiu vigilatis, aut lectione, aut oratione, aut psalmis, aut aliqua utili cogitatione sive intentione sit occupatum. Vos, domina abbatissa, precor ut matrem, moneo ut sororem, hortor ut amicam, praecipio ut filiae charissimae, quatenns R. 202 episcopo Osmundo omni benignitate sanctam et Deo placitam obedientiam, sicut decet, exhibeatis, et ejus dilectionem et familiarem amicitiam atque consilium et auxilium in corporalibus et in spiritualibus habere, et illi quod ex vobis est exhibere in Christi charitate studeatis. Omnipotens Deus, Sponsus vester, sit semper custos vester. Amen.
 
 ### EPISTOLA XXXI. AD LANFRIDUM ABBATEM COENOBII S. WLMARI.
 
 
-[0062A] {#pl.158.0062a}
+[62A] {#pl.158.62a}
 EPISTOLA XXXI 203 . AD LANFRIDUM ABBATEM COENOBII S. WLMARI.
 Ut gregem non deserat ob varias molestias
 ANSELMUS, vocatus archiepiscopus, fratri charissimo, domno abbati coenobii Sancti Wlmari LANFRIDO, divino regi consilio et adjuvari auxilio.
 
 
-[0062B] {#pl.158.0062b}
+[62B] {#pl.158.62b}
 De petitione vestra, qua mihi infatigabiliter instatis quatenus ab episcopo vestro consilio et precibus meis tentem impetrare vobis licentiam abbatiam, in qua vos divina constituit dispositio, deserendi, saepe multumque 204 mecum cogitavi, et cum aliis in quibus consilium spirituale speravi, sum locutus; et intellexi, quamvis propter compassionem qua tristitiae fraternitatis vestrae compatior valde vobis congauderem si Dei miseratione, consilio et permissione archiepiscopi et episcopi 205 vestri, desiderium vestrum assequeremini; periculosum tamen mihi esse tam inusitatam rem petere et consulere. Timeo enim me non parum peccare, si mea instantia locus vobis commissus omni rectore destituitur atque et rerum et morum et ordinis, majori, imo omnimoda vastatione destruitur. Si enim ad aliud ibi vestra non prodesset praesentia, nisi quia non ibi regnare potest nec libere exerceri sine aliqua reprehensione malitia, ita nec male ibi est, sicuti esset, si esset sine rectore, aut in ordinis aut in rerum destructione, non tamen possetis conqueri quasi ibi inutiliter viveretis, ubi tantum malum et corporale et spirituale, ne locum praedictum destrueret, comprimeretis. Quanto magis tunc se vestra consolari potest prudentia, cum sint aliqui sub illa qui ejus consilio et gubernatione uti desiderant, et voluntaria subjectione illi obediunt. Est et aliud unde in tribulatione vestra debetis gaudere, quia non est dubium vos illam bono zelo Dei habere, et timore Dei cujus consideratione illam fugere non audetis, sustinere. Certe ubi tot rationes sunt consolationis et spiritualis laetitiae, non magnum pondus habere debet amaritudo tristitiae. Quippe non solum considerat Deus, quantum studium alicujus in aliis proficiat, sed etiam, aut forsitan magis, quantum laborem in intentione proficiendi, et dolorem quia non proficit secundum intentionem, sustineat. Nostrum enim est laborare et seminare, Dei vero est incrementum et effectum dare. Quod nostrum est, quamvis eo adjuvante sit, nobis retribuit; quod autem suum est, sibi attribuit. Quod si haec mens vestra non vult aut non valet suscipere, 378 non prohibeo, si per episcopum vestrum, et per eos ad quos res haec pertinet, Deo disponente, ad desiderium vestrum ordinate potestis pertingere. Valete.
 
 ### EPISTOLA XXXII. AD GERVINUM AMBIANENSEM EPISCOPUM.
 
 
-[0064A] {#pl.158.0064a}
+[64A] {#pl.158.64a}
 EPISTOLA XXXII 206 . AD GERVINUM AMBIANENSEM EPISCOPUM.
 Non posse monachum in abbatem ordinari, qui clam inscio praelato abscesserit.
 ANSELMUS, vocatus archiepiscopus Cantuariae, re verendo episcopo Ambianorum GERVINO, salutem.
@@ -412,7 +411,7 @@ Frater ille Northmannus Ecclesiae nostrae professus quem abbatem electum esse mi
 ### EPISTOLA XXXIII. AD RICARDUM MONACHUM.
 
 
-[0064B] {#pl.158.0064b}
+[64B] {#pl.158.64b}
 EPISTOLA XXXIII 208 . AD RICARDUM MONACHUM.
 Monachum professum non teneri voto peregrinationis a se facto in saeculo.
 ANSELMUS, gratia Dei archiepiscopus, fratri et filio RICARDO monacho salutem, et benedictionem.
@@ -421,14 +420,14 @@ Audivi, Frater mi, quia antequam monachus fieres, in aegritudine vovisti te itur
 ### EPISTOLA XXXIV. AD WILLELMUM MONACHUM CESTRENSEM.
 
 
-[0065A] {#pl.158.0065a}
+[65A] {#pl.158.65a}
 EPISTOLA XXXIV 212 . AD WILLELMUM MONACHUM CESTRENSEM.
 Profitetur se non esse tantum virtute quantum carminibus eum monachus depinxerat.
 ANSELMUS gratia Dei archiepiscopus, fratri et filio charissimo, monacho Cestrensi Willelmo, salutem.
 Quamvis me talem nesciam qualem me suis carminibus tua praedicat benevolentia, non tamen ingratus esse debeo quoniam hoc facit dilectionis abundantia. Saepe enim solet dilector dilecti vitia aut non sentire, aut levia judicare; bona vero, quae non sunt, epinari; et quae sunt, exaggerare. Quod quando sola facit charitas nec error est suscipiendus propter affectum moris, nec amor est contemnendus propter culpam erroris. Sed sic debet amor nutriri ut error corrigatur, sic error debet expelli ut amor retineatur. Gratias tibi ago quia me talem diligis esse qualem me praedicas; et hortor ne me talem opineris, sed potius ores ut talem Deus faciat qualem esse me diligis et existimas. Cum enim scriptum sit : Ne laudes hominem in vita sua (Eccli. XI, 30 ); et a.ibi : Orate pro invicem ut salvemini (Jac. V, 16 ); non debet homo hominem in hac vita magno conatu laudare, sed magis ut laudabilis fiat pio affectu orare : laudem vero Deo committere, cui proprium est merita judicare. Non dico bonorum virorum virtutes ad exemplum bene vivendi aliis non esse monstrandas, sed eisdem ipsis non esse exaggerandas. Quoniam autem opus charitatis non debet esse sine retributione, pro carminibus prosam, pro laude reddo exhortationem. Certe, fili mi, cum in me amas et laudas bona quae in me opinaris esse, ipso tuo opere testaris quia amabilis est et laudabilis omnis qui studet bonus esse. Cum ergo omnes velimus non dico laudari, sed amabiles et laudabiles esse, nihil tantum studere debemus quam ut boni in conspectu ejus qui non fallitur, judicemur esse. Bonus autem quisque fidelis ab eo judicatur, qui in suo ordine perfectionem attingere conatur. Nam etsi omnes ad perfectionis summam pariter pervenire non possumus, non tamen erimus extra numerum bonorum, sicut scriptum est : Imperfectum meum viderunt oculi tui, et in libro tuo omnes scribentur (Psal. CXXXVIII, 16 ), si ad eam perfectionem incessanter et fortiter conari velimus. Conentur igitur laici in suo ordine, clerici in suo, monachi in suo, viriliter semper proficere, ut illi qui superioris propositi sunt eos qui inferioris sunt superent humilitate 213 , in qua quantum 214 homo magis proficit, tanto magis sublimatur et aliis virtutibus excellit. Quapropter, fili charissime, semper memor esto cujus propositi gradum ascenderis, nec unquam tibi vitae tuae sanctitas sufficiat, nisi ea illos 215 qui inferiorum graduum sunt, transcenderis. Sicut enim illi qui inferioris propositi sunt, laudabiliter ad virtutes superioris ascendunt, ita illi qui majora sectari proposuerunt, vituperabiles sunt si ad aequalitatem minora eligentium descendunt. Quoniam ergo monachum te habitu profiteris, hortor, precor, consulo ut semper in conspectu Dei intus studeas esse quod foris in conspectu hominum videris. Non autem hic loquor quasi hoc non facias, sed ut semper ad meliora paterna exhortatione succensus proficias. Vale.
 
 
-[0066B] {#pl.158.0066b}
+[66B] {#pl.158.66b}
 379
 EPISTOLA XXXV 216 . AD WALTERUM CARDINALEM.
 Se cum illo de Ecclesiae necessitatibus non posse sine ejus assensu et aliorum episcoporum consilio agere aut eis providere, eo maxime tempore quo hostes in Angliam irruerent.
@@ -438,7 +437,7 @@ Quod mandat mihi prudens vestra sollicitudo, ut aliquo in loco 217 conveniamus d
 ### EPISTOLA XXXVI. AD EUMDEM.
 
 
-[0067B] {#pl.158.0067b}
+[67B] {#pl.158.67b}
 EPISTOLA XXXVI 223 . AD EUMDEM.
 Calumnias impositas excutit, et se nec schismati favere, nec rebus Ecclesiae tunc posse consulere significat.
 Domino et reverendo episcopo Albanensi et cardinali WALTERO, Cantuariensis 224 divina dispositione archiepiscopus ANSELMUS, orationum fidelitatem cum servitio.
@@ -447,14 +446,14 @@ Litteris a vestra sanctitate mihi directis, si liceret, plenius quam epistolaris
 ### EPISTOLA XXXVII. AD URBANUM PAPAM.
 
 
-[0071A] {#pl.158.0071a}
+[71A] {#pl.158.71a}
 EPISTOLA XXXVII 234 . AD URBANUM PAPAM.
 Cur hactenus papam non adierit, quidque facto sit opus ab eodem moneri supplicat.
 Reverendo ac reverenter suscipiendo catholicae Ecclesiae summo pontifici URBANO, ANSELMUS, non suis meritis, sed nutu divino, Cantuariae vocatus metropolitanus episcopus, debitam subjectionem cum servitii devotione.
 Gratias ago sanctae munificentiae vestrae quod dignos apostolicae sedis legatos ad nos direxistis; quod pallii beneficium, sola gratiae vestrae largitate, mihi porrigi praecepistis. Nostri quippe, fateor, ordinis et ofticii intererat et praesentiam vestram ex more visitare, et eam ut fieri decet condigna reverentia honorare. Et id quidem ex quo gradum episcopalem suscepi summo desiderio facere concupivi, tum quia ratio id fieri postulabat, tum quia consilio et alloquio vestro frui desiderabam, ut me de rebus necessariis tam publicis quam privatis interrogantem vestra prudentia doceret, et auctoritas roboraret. Quod me non exegisse rogo ne aegre sancta eminentia vestra nec meae negligentiae aut arrogantiae ascribat. Testis enim mihi est conscientia mea quia postquam in cacumine sanctae Ecclesiae sublimatos vos esse cognovi, gavisus sum, et reverenter dilexi et diligo, et quotidianum provectum vestrum fieri optavi et opto, et factum audiens exsulto. Sed quia bellis undique quatimur, hostiles impetus indesinenter et insidias adversantium metuimus, dominus noster rex extra regnum me procedere hactenus non permisit, nec adhuc procedere posse ullatenus assensit. Praeterea si nullae aliae causae concurrerent quae me faciem vestram hoc tempore quod valde moleste fero, videre prohiberent, sufficit quod aetas, quod aegritude, quod debilitas corporis mei impatientem me agunt et prolixi itineris et immensae viarum asperitatis. Sed inter haec, quo labore, quaque anxietate gravatus, iter arripere conarer, si omnipotens Deus et in regno Anglorum bella sedaret, et in regnis et regnorum provinciis, per quas ad vos est eundum, illam pacem tribueret, ut quemadmodum oporteret et expediret, iter ipsum expiere liceret. Sed quandiu id 235 fieri non potest, tandiu impossibilitas me retinet. Divina clementia juvante, ubicunque fuero 236 , vobis obedire ac servire, et celsitudinem vestram honorare paratus ero. Et quia, sicut desidero, quotidianas miseriae 237 meae querelas non licet mihi coronam posito effundere in conspectu vestro, sanctas serenitatis vestrae aures paucis questibus et scriptis inquietare praesumo. Sancte Pater, doleo me esse quod sum, doleo me non esse quod fui. Doleo me esse episcopum, quia peccatis meis facientibus, non ago episcopi officium. In loco humili aliquid agere videbar, in sublimi positus praegrandi onere pressus nec mihi fructum facio, nec utilis alicui existo. Oneri quidem succumbo, quia virium, virtutum, industriae, scientiae, tanto officio competentium inopiam, plus quam credibile videatur, patior. Curam importabilem cupio fugere, pondus relinquere : Deum e contrario timeo offendere. Timor Dei illud me suscipere compulit, timor idem onus idem me retinere compellit. Si inter haec voluntatem Dei agnosecrem, procul dubio voluntatem meam et actus meos pro possibilitate ad illam conferrem. Nunc quia voluntas Dei me latet, et quid agam nescio, errabundus suspiro, et quem rei finem imponere debeam ignoro. Postulo itaque sanctam clementiam et clementem sanctitatem vestram ut propter Deum, propter eam charitatem qua Ecclesiam Dei contenditis adjuvare, penuriam consilii nostri vestrarum manu sanctarum orationum pascatis, ne cogitationum talium fluctibus agitatus, aut omnino ruam, aut nihil apprehendam. Rogo etiam, et submissis mentis gemitibus humiliter supplico 238 celsam et piam paternitatem vestram, ut in naufragio positus, si quando procellis irruentibus adjutorii vestri indigens ad sinum matris Ecclesiae confugero, propter eum qui sanguinem suum dedit pro nobis, pium et promptum adjutorium et solamen invenia in vobis. Pro domino Belvacensi Fulcone supplex oro clementiam vestram, prout vestra judicabit prudentia. In munusculo nostro magnitudo vestra, rogo, non solam penset quantitatem, sed et bonam qua missum est voluntatem. Omnipotens Deus diu nobis paternitatem vestram in gratia sua et pace custodiat. Amen.
 
 
-[0072C] {#pl.158.0072c}
+[72C] {#pl.158.72c}
 381
 EPISTOLA XXXVIII 239 . AD LAMBERTUM ABBATEM.
 Ut profugum monachum recipiat poenitentem.
@@ -464,19 +463,19 @@ Frater iste comedens de ligno scientiae boni et mali experimento didicit quanta 
 ### EPISTOLA XXXIX. AD MONACHOS BECCENSES.
 
 
-[0073A] {#pl.158.0073a}
+[73A] {#pl.158.73a}
 EPISTOLA XXXIX 243 . AD MONACHOS BECCENSES.
 Beccenses in ordinis observantia stabiles collaudat. Et ut praelati facta non judicent prae caeteris hortatur.
 
 
-[0073B] {#pl.158.0073b}
+[73B] {#pl.158.73b}
 Dominis et fratribus charissimis in Beccensi coenobio commanentibus, frater ANSELMUS, voluntate Beccensis monachus, necessitate vocatus Cantuariensis archiepiscopus, praesentis vitae continuam sanctitatem et futurae aeternam felicitatem.
 Quamvis nostram raro epistolam videatis, scio tamen quia dilectionem vestram in intimis 244 cordis mei fervere non dubitatis. De qua dilectione tanto esse certiores debetis, quanto eam de praeterito cognoscitis, et hoc propter quod et ad quod vos dilexi, facere contenditis. Audio enim quia, gratia Dei inspirante et cooperante, in studio bene vivendi fervetis, et in paupertatis pressura rigorem vestri ordinis inflexibiliter tenetis. Sic enim decet servos Dei, ut quanto magis eos tribulationes praesentis vitae angustant, tanto ardentius ad quietem aeternae vitae tendant et se ad virtutum profectum extendant. Sed quamvis sanctis moribus et religiosis operibus studio spontaneo insudetis, novi tamen sinceritatem vestrae dilectionis, quia gratanter accipiet si vos monuero ut in hoc in quo estis perseveretis. Quod ut efficacius adimplere valeatis, necesse est ut sancta unanimitate colligati, et corde et voluntate praelato vestro obediatis : facta et dicta ejus non dijudicetis, sed sine omni retractatione, quasi divinitus inspirata venerando mente benigna servetis. Ubi enim subditi praelati 245 judices fiunt, aperte Dei ordinationi, cujus dispositione sibi praelatus est, detrahunt et contradicunt; quibus Deus et suae gubernationis subtrahit auxilium, et eos in proprii erroris praecipitari permittit consilium : ubi vero praelatus cum veneratione, tanquam Christus suscipitur, ibi tota domus Christi regitur consilio et protegitur et sustentatur auxilio. Quanto enim subditi se vicario ejus subjiciunt securius, tanto ille praelato et subditis cuncta procurat benignius. Omnipotens Deus sua vos benedictione in aeternum beatificet, fratres et amici charissimi. Amen.
 
 ### EPISTOLA XL. AD PASCHALEM PAPAM.
 
 
-[0074A] {#pl.158.0074a}
+[74A] {#pl.158.74a}
 EPISTOLA XL. AD PASCHALEM PAPAM.
 246
 Excusat se quod pondum per litterus cum salutaverit. et, calamitatibus suis expositis, causas reddit cur ex Anglia abierit, et ut in Angliam non redeat nisi rebus omnibus Ecclesiae restitutis supplex obtestatur. Lugduni interim ab archiepiscopo austentart se declarat.
@@ -486,7 +485,7 @@ Quod ad vestram celsitudinem tantum moratus sum nuntium mittere postquam de cert
 ### EPISTOLA XLI. HENRICI REGIS ANGLORUM AD ANSELMUM.
 
 
-[0075C] {#pl.158.0075c}
+[75C] {#pl.158.75c}
 EPISTOLA XLI. HENRICI REGIS ANGLORUM AD ANSELMUM.
 256
 Excusat se inauguratum ab aliis episcopis ob ingruentes hostes, ut in Angliam citissime revertatur supplicat.
@@ -496,13 +495,13 @@ Scias, Pater charissime, quod frater meus rex Guillelmus mortuus est; et ego, nu
 ### EPISTOLA XLII. PASCHALIS PAPAE AD ANSELMUM.
 
 
-[0076B] {#pl.158.0076b}
+[76B] {#pl.158.76b}
 EPISTOLA XLII. PASCHALIS PAPAE AD ANSELMUM.
 Ut Ecclesiae Cantuariensi restitutus jam det operam Anglicanoe Ecclesiae restaurationi : et Anglorum Regem cum Normanniae comite conciliet.
 PASCHALIS episcopus, servus servorum Dei, reverendissimo fratri et coepiscopo ANSELMO, Cantuariensium archiepiscopo, salutem et apostolicam benedictionem.
 
 
-[0076C] {#pl.158.0076c}
+[76C] {#pl.158.76c}
 Sicut injuriis tuis et exsilio compassi sumus, etc. Vide in Paschali II, infra, ad an. 1118 .
 
 ### EPISTOLA XLIII. ANSELMI AD BURGUNDIUM ET RICEZAM UXOREM EJUS.
@@ -515,7 +514,7 @@ Sciatis quia filius vester Anselmus, charissimus nepos noster, sanus et laetus e
 ### EPISTOLA XLIV. PASCHALIS PAPAE AD ANSELMUM.
 
 
-[0077C] {#pl.158.0077c}
+[77C] {#pl.158.77c}
 EPISTOLA XLIV. PASCHALIS PAPAE AD ANSELMUM.
 Ut constanter se gerat in tuenda Ecclesiae Anglicanoe libertate.
 PASCHALIS episcopus, servus servorum Dei, venerabili fratri et coepiscopo ANSELMO Cantuariorum, salutem et apostolicam benedictionem.
@@ -524,7 +523,7 @@ Non ignoras divinae voluntatis consilium, etc. Vide in Paschali II ad an. 1118 .
 ### EPISTOLA XLV. EIUSDEM AD EUMDEM.
 
 
-[0077D] {#pl.158.0077d}
+[77D] {#pl.158.77d}
 EPISTOLA XLV. EIUSDEM AD EUMDEM.
 Anselmo eum de aliquot dubiis consulenti respondet.
 PASCHALIS episcopus, servus servorum Dei, venerabili fratri et coepiscopo ANSELMO, salutem et apostolicam benedictionem.
@@ -535,13 +534,13 @@ Consolatoria est et amicis condita affectibus.
 Domino et venerabili Patri ANSELMO, gratia Dei Cantuariensium archiepiscopo, BENEDICTUS, in Domino salutem.
 
 
-[0078A] {#pl.158.0078a}
+[78A] {#pl.158.78a}
 Amor scribere, et dolor cordis mei gemitum charitati vestrae compellit aperire. Et quia sapientibus loquor, et qui de parva materia norunt fercula conficere multa, ideo breviter succincteque sanctitati vestrae dico quoniam Satanas videtur esse solutus. Rex namque superbiae prope est; et, quod dici nefas est, sacerdotum ei praeparatur exercitus, quia cervice elata militant qui praepositi sunt ut praebeant exempla humilitatis : sic ut Danielis vaticinium videatur esse completum. Ergo qui in Judaea est ad montes fugiat, et qui in tecto est, non descendat tollere aliquid de domo (Matth. XXIV, 17), etc. Proinde vos, qui in tecto Domini passer solitarius extitistis, et agrum Dei vomere linguae viriliter conscidistis, ad montes fugere nec oportet de plano aliquid tollere. Etsi Romae non est nunc Gregorius, est tamen Angliae Augustinus; et qui dedit ei signa et prodigia facere, dabit vobis pro Christi fide ad finem usque viriliter certare : Fidelis est enim Deus, qui non patietur vos tentari supra id quod ferre potestis (I Cor. X, 13 ). Benedictionem autem vestram qua debui mente suscepi, bene sapientem, bene redolentem. Deo autem gratias agimus, quia saporosa sunt et odorosa quae agitis, quae dicitis, quae datis. De vita autem vestra dicamus pariter, dicamus omnes : Gloria in excelsis Deo, et in terra pax hominibus bonae voluntatis (Luc. II, 14 ). Rogo vos, orate pro me ut Simon me aliqua parte corrumpere nequeat, et Deus ab hoc pelago ad portam salutis perducat.
 
 ### EPISTOLA XLVII. ANSELMI AD PASCHALEM PAPAM.
 
 
-[0078C] {#pl.158.0078c}
+[78C] {#pl.158.78c}
 EPISTOLA XLVII. ANSELMI AD PASCHALEM PAPAM.
 260
 Auditis decretis Romani concilii, cui Anselmus interfuerat, rex de illis summum pontificem requirit; quid autem papa judicaverit, sibi significari Anselmus petit.
@@ -551,7 +550,7 @@ Postquam revocatus ad episcopatum redii in Angliam, ostendi decreta apostolica q
 ### EPISTOLA XLVIII. ANSELMI AD EUMDEM.
 
 
-[0079A] {#pl.158.0079a}
+[79A] {#pl.158.79a}
 EPISTOLA XLVIII. ANSELMI AD EUMDEM.
 Consilium in adversis quae jam per novem annos passus est exspectat. Precaturque ut pallium electo Eboracensi episcopo concedat.
 Domino et Patri reverendo PASCHALI, summo pontifici, ANSELMUS, servus Ecclesiae Cantuariensis, debitam subjectionem.
@@ -560,18 +559,18 @@ Quanto studio mens mea pro sua possibilitate sedis apostolicae reverentiam et ob
 ### EPISTOLA XLIX. ANSELMI AD MONACHOS CESTRENSES.
 
 
-[0079D] {#pl.158.0079d}
+[79D] {#pl.158.79d}
 EPISTOLA XLIX. ANSELMI AD MONACHOS CESTRENSES.
 263
 De suorum monachorum profectu gaudet, et ad accuratam etiam in minimis observantiam hortatur.
 Anselmus archiepiscopus, fratribus et filiis suis charissimis monachis in Cestrensi coenobio S. Werburgae commanentibus salutem et benedictionem Dei, et suam.
 
 
-[0080A] {#pl.158.0080a}
+[80A] {#pl.158.80a}
 Benedictus Deus in donis suis, et sanctus in omnibus operibus suis, qui et vos 264 facit et numero crescere et augmento religionis proficere. Quamvis enim de omnium servorum Dei profectu gaudeam, in vobis tamen aliquid habeo speciale cur de vestro laetari profectu debeam, quoniam per me Deus congregationis vestrae est dignatus instituere principium, abbatem, dominum scilicet Ricardum, charissimum filium nostrum. Gratias igitur ago Deo pro gratia sua quam ostendit in vobis; et oro ut, sicut eadem gratia vos praevenire dignatus est, ita indesinenter subsequatur, quatenus nunquam vos de hoc ad quod vos provexit, permittat deficere, sed semper ad meliora donet proficere; quod pro certo ipse faciet, si non negligentes fueritis bona ad quae jam pervenistis, servare. Cum enim Dei sit sua gratia semper nos praevenire 265 , nostrum est quod accipimus, ejus auxilio studiose custodire. Nam quamvis nec habere nec servare possimus aliquid, nisi per illum, perdere tamen et deficere non est, nisi ex nostra negligentia, quae saepissime incipit a minimis, in quibus nos callidus hostis solet decipere, cum nobis persuadet ea non magni pendere. Inde namque sequitur illud damnum exsecrabile quod legitur, quia qui spernit modica, paulatim decidet (Eccli. XIX, 1). Certissimum namque est, quod in multis Ecclesiis experimento didicimus, quia in monasterio ubi minima districte custodiuntur, ibi rigor ordinis monachorum inviolabiliter permanet; ibi pax inter fratres, et in capitulo proclamationes conquiescunt; ubi vero minimi excessus negliguntur, ibi totus ordo paulatim dissipatur et destruitur. Si ergo de virtute in virtutem et de profectu ad profectum vultis 266 ascendere, semper timete in singulis minimis Deum offendere. Non debetis considerare quam parva sit res quam contra prohibitionem facitis, sed quantum malum sit inobedientia quam pro parva re incurritis. Sola enim obedientia potuit hominem in paradiso retinere, unde per inobedientiam ejectus est; neque ad regnum coelorum aliquis nisi per obedientiam perducitur 267 . Pensate quia si homo per unam solam inobedientiam in tantam miseriam quam patimur in hoc mundo projectus est, quantum debeamus eam horrere et obedientiae bono studere. In obedientia totus vigor bene vivendi construitur, in ejus negligentia destruitur. Abbati ergo vestro obedientiam non solum in opere, sed etiam in voluntate per omnia exhibete 268 , et ad invicem pacem et concordiam per mutuam dilectionem habete; quam dilectionem sic 269 nutrire et servare poteritis, si unusquisque non ut alius suam, sed ut ipse alterius voluntatem faciat, studuerit. Otiositatem quoque sicut rem inimicam animarum a vobis excludite, et unusquisque consideret quia de singutis momentis vitae nostrae reddituri sumus Deo rationem. Cuicunque ergo Deus dat aliquam gratiam ad quamlibet utilitatem, ea utatur inquantum habuerit opportunitatem. Qui enim non utitur potestate benefaciendi quam habet, in die judicii quasi non habens judicabitur, et ab illo auferetur hoc ipsum quod habere videtur, quia et praemio quod mereri potuit carebit, et deinceps nullam alicujus boni operis potestatem in poenis habebit. Quasi autem alii dabitur quod ab illo auferetur, quando illi qui bene operatur secundum quod 270 accepit, praemium. augebitur, quia juxta illum qui negligenter vixit, ejus exemplo a bono opere non defecit. Gratias ago vobis quia pro me oratis, et oro ut ab hac charitate non desistatis.
 
 
-[0081B] {#pl.158.0081b}
+[81B] {#pl.158.81b}
 386
 EPISTOLA L. ANSELMI AD BERNARDUM MONACHUM. 271
 Pluris esse unicam vapulationem ex obedientia, quam innumeras ex proprio sensu.
@@ -581,7 +580,7 @@ Audivi a domino abbate tuo quod majoris meriti judicas cum monachus se aut verbe
 ### EPISTOLA LI. ANSELMI AD STEPHANUM ARCHIDIACONUM.
 
 
-[0082C] {#pl.158.0082c}
+[82C] {#pl.158.82c}
 EPISTOLA LI. ANSELMI AD STEPHANUM ARCHIDIACONUM.
 280
 Ut abbatissam et sanctimoniales Rumesei a superstitioso hominis defuncti, quem pro sancto habebant, cultu prohibeat.
@@ -591,7 +590,7 @@ Mando vobis ut 282 eatis ad Rumesei, et dicatis, et dicendo praecipiatis domnae 
 ### EPISTOLA LII. ANSELMI AD GERARDUM ARCHIEPISCOPUM EBORACENSEM.
 
 
-[0083A] {#pl.158.0083a}
+[83A] {#pl.158.83a}
 EPISTOLA LII. ANSELMI AD GERARDUM ARCHIEPISCOPUM EBORACENSEM.
 286
 Docet inducias suo assensu fuisse datas sacrilego qui mulierem velatum in uxorem duxerat.
@@ -601,20 +600,20 @@ Notum facio, dilecte mi, reverentiae vestrae, quia induciae de causa illius qui 
 ### EPISTOLA LIII. HILDEBERTI CENOMANENSIS EPISCOPI AD ANSELMUM.
 
 
-[0084B] {#pl.158.0084b}
+[84B] {#pl.158.84b}
 EPISTOLA LIII. HILDEBERTI CENOMANENSIS EPISCOPI AD ANSELMUM.
 290
 Grates persolvit ob tractatum De processione Spiritus sancti contra Groecos scriptum et ad se missum.
 Venerabili Cantuariae archiepiscopo, gloria et honore dignissimo, ANSELMO, HILDEBERTUS 291 , humilis Cenomanorum sacerdos, salutem 292 et orationes in Domino Jesu Christo.
 
 
-[0085A] {#pl.158.0085a}
+[85A] {#pl.158.85a}
 Et dies laetus et vultus solemnes cum tuo mihi Tractatu pariter, sanctissime Pater 293 , accesserunt. Susceperam prius benedictionem tuam servus ego, servus tuus 294 , et egit gratias Domino Deo, et tibi 295 devotus affectus 296 , affectus meus. Humanum quidem fuit subvenire proximo per compassionis affectum 297 ; sed divinum, fidem defendere catholicam per inhabitantem in te Spiritum sanctum. Utrumque autem operatus est unus atque 298 idem Spiritus, volens tibi 387 virtutum exuberare gratiam, quem suae processionis a Filio reservabat defensorem. In malevolam enim animam non poterat introire sapientia, nec habitare in corpore subdito peccatis. Unde dignum fuit ut advocatus veritatis exemplum praetenderet 299 religionis. Talis propterea 300 pastoralibus excubiis congruebat, cui nihil deesset ad 301 plenitudinem justitiae, nihil 302 ad integritatem doctrinae. Beatum sane pectus, quod virtutum conventus reverendum 303 sibi penetrale consecravit. Inde velut ex aditis divina prodeunt oracula, nihilque aliud sacra labia 304 profitentur quam coelestis interpretem voluntatis. Eorum me saepius recordantem stupor opprimit; et dum singula diligenter intueor, omnia Spiritui fateor ascribenda, cum 305 Psalmista dicens : A Domino factum est istud, et est mirabile in oculis nostris (Psal. CXVII, 23 ). Vale, sanctissime 306 Pater, sciens 307 quia desiderio desiderat anima mea te videre, non aegre latura ventos aut pelagus, dummodo liceat consilium salutis accipere 308 abs te, quod nusquam esse credo, nisi sit apud te.
 
 ### EPISTOLA LIV. AD MONACHOS ALBANENSES.
 
 
-[0087A] {#pl.158.0087a}
+[87A] {#pl.158.87a}
 EPISTOLA LIV. AD MONACHOS ALBANENSES.
 309
 Hortatur monachos ad continuam suae regulae observantiam. (Vide epist. 160 , infra.)
@@ -624,7 +623,7 @@ Gratias ago Deo, a quo est omne bonum, et vobis, qui servatis ejus donum, quia d
 ### EPISTOLA LV. MATHILDIS REGINAE ANGLORUM AD ANSELMUM
 
 
-[0088A] {#pl.158.0088a}
+[88A] {#pl.158.88a}
 EPISTOLA LV. MATHILDIS REGINAE ANGLORUM AD ANSELMUM
 311
 Ut modice quotidianum relaxet jejunium.
@@ -634,7 +633,7 @@ Quod quotidianum jejunium jam verteritis in naturam ut nulli 313 fere dubium, it
 ### EPISTOLA LVI. ANSELMI AD IDAM COMITISSAM.
 
 
-[0090C] {#pl.158.0090c}
+[90C] {#pl.158.90c}
 EPISTOLA LVI. ANSELMI AD IDAM COMITISSAM.
 316
 De filio a se commonito, et de prabenda Lamberti sui capellani.
@@ -644,18 +643,18 @@ Charissima, vos salutat mea epistola; sed quotidie vos aspicit mea memoria, et s
 ### EPISTOLA LVII. ANSELMI AD MATHILDAM REGINAM ANGLORUM.
 
 
-[0090D] {#pl.158.0090d}
+[90D] {#pl.158.90d}
 EPISTOLA LVII. ANSELMI AD MATHILDAM REGINAM ANGLORUM.
 318
 Habet gratias pro muneribus et amica commonitione.
 MATHILDAE, gloriosae reginae Anglorum, reverendae dominae, filiae charissimae, ANSELMUS archiepiscopus, debitum honorem, servitium, orationes et benedictionem Dei, et suam, quantum potest.
 
 
-[0091A] {#pl.158.0091a}
+[91A] {#pl.158.91a}
 Gratias magnas ago vestrae largitioni, sed multo majores, de qua munera procedunt, sanctae dilectioni: quae etiam mihi pia sollicitudine instat ut in alimentis sumendis corpori largius indulgeam, ne vox et vires ad curam injunctam mihi deficiant. Nam quoniam auditis me pro jejunio totius diei, etiamsi quotidie fieret 319 , famem non sentire, timetis raucitatem et imbecillitatem mihi corporis evenire. Sed utinam tantum mihi sapientia et potestas quae competit, suppeterent, quantum vox et vires quas habeo ad opus mihi injunctum sufficerent. Licet sic possim sine famis molestia jejunare, satis tamen passum, et volo cum debeo, quantum expedit, corpus alimentis recreare. Memor est benigna vestra dignatio in epistola sua quod per me sit vestra celsitudo in conjugium legitimum desponsata, et ad regni sublimitatem, me sacrante, coronata. Verum cum de me, qui hujus rei minister tantum fidelis, quantum in me fuit, exstitit, hoc tam benigne, tanta gratia recolitis, satis aestimari potest quantas Christo, qui hujus doni anctor et largitor est, grates in mente persolvitis. Quas si recte, si bene, si efficaciter ipso actu vultis reddere, considerate reginam illam, quam de mundo hoc sponsam sibi illi placuit eligere. Haec est quam pulchram, et amicam, et columbam suam vocat in Scripturis, et de qua illi dicitur: Astitit regina a dextris tuis (Psal. XLIV, 10) . Haec est cui de eodem Sponso suo Christo dicitur: Audi, filia, et vide, et inclina aurem tuam, et obliviscere populum tuum, et domum patris tui; et concupisset rex decorem tuum (Ibid., 11 ) . Quanto enim saecularium conversationis, et patris sui, hujus scilicet mundi, habitationem contemnendo obliviscitur, tanto pulchrior conspectui Sponsi sui et amabilior cognoscitur. Hanc quantum dilexerit ipse probavit, cum se ipsum morti sponte tradere pro ejus amore non dubitavit. Hanc, inquam, considerate quomodo exsulet peregrinus, et quasi vidua ad virum suum cum veris filiis gemit et suspirat, exspectans donec ille de regione longinqua ad quam abiit accipere sibi regnum, veniat, et eam ad regnum suum transferendo, omnibus qui eidem amicae bona vel mala fecerint, prout quisque gessit, retribuat. Qui hanc honorant, cum illa honorabuntur; qui hanc conculcant, extra illam conculcabuntur; qui hanc exaltant, cum angelis exaltabuntur; qui hanc deprimunt, cum daemonibus deprimentur. Hanc exaltate, honorate, defendite, ut cum illa et in illa sponsa Deo placeatis, et in aeterna beatitudine cum illa regnando vivatis. Amen. Fiat.
 
 
-[0092A] {#pl.158.0092a}
+[92A] {#pl.158.92a}
 389
 EPISTOLA LVIII. ANSELMI AD IDAM COMITISSAM. 320
 Gratias agit pro liberalitate suis legatis exhibita; et ejus timorem in re salutis laudat, eamque a peccatis absolvit, injuncta poenitentia.
@@ -665,32 +664,32 @@ Gratias ago celsitudini vestrae pro benignitate et largitate quam legatis nostri
 ### EPISTOLA LIX. ANSELMI AD CLEMENTIAM COMITISSAM.
 
 
-[0092B] {#pl.158.0092b}
+[92B] {#pl.158.92b}
 EPISTOLA LIX. ANSELMI AD CLEMENTIAM COMITISSAM.
 323
 Comitem laudat quod nullam daret investituram, quod comitissae consilio et prudentia factum celebrat. Et ut eadem viro suo semper ipsa consulat Anselmus hortatur.
 
 
-[0092C] {#pl.158.0092c}
+[92C] {#pl.158.92c}
 ANSELMUS, quamvis indignus, dictus archiepiscopus Cantuariae 324 , dominae et filiae charissimae, CLEMENTIAE reverendae comitissae, per diuturnam hujus vitae prosperitatem, aeternam futurae mereri felicitatem.
 Relatum mihi est quosdam abbates in Flandria sic constitutos ut comes vir vester nullam eis manu sua daret investituram. Quod sicut non sine ejus prudenti clementia ita non esse aestimo 325 factum absque vestra clementi prudentia. Tanto ergo de hoc vestro bono opere gaudeo, quanto vos ambos verius in Deo diligo. Cum enim ea quae religionis Christianae sunt, concordi voluntate facitis, veros vos esse filios Ecclesiae sponsae Dei et fideles advocatos ostenditis. Non enim debent principes sponsam Dei, matrem suam, si Christiani sunt, aestimare sibi datam 326 in haereditariam dominationem, sed a Deo sibi commendatam, ut ejus cohaeredes mereantur esse ad reverentiam et defensionem. Rex enim erat, et quid ad principes pertineat intelligat, qui principes volentes haereditatem sanctuarium Dei possidere, sic maledicebat: Deus meus, pone illos ut rotam; et sicut stipulam ante faciem venti (Psal. LXXXII, 14); et quae proxime sequuntur. Non haec loquitur David, sed Spiritus Dei Filii David, qui dixit: Coelum et terra transibunt, verba autem mea non transibunt (Matth. XXIV, 15 ) . Ad vos pertinet, reverenda domina et filia charissima, ut haec et hujusmodi viro vestro frequenter opportune, importune suggeratis; et ut non dominum, sed 327 advocatum; non privignum, sed filium se probet esse Ecclesiae, consulatis. Certe sic erit potestas placens Deo, et omnes actus ejus dirigentur ab eo, et contra omnes ejus adversarios erit cum eo. Monete eum ut nunquam adversetur legi Dei, quia qui illi subditi sunt, Scriptura, quae non mentitur, asserit illos indubitanter inimicos esse Dei. Ne credat consilium contra consilium Dei, quia Dominus reprobat consilia principum, consilium autem Domini manet in aeternum (Psal. XXXII, 10) ; et, sapientia hujus saeculi, stultitia est apud Deum (I Cor. III, 19 ) . Consilium autem Domini est sacra Scriptura, et eorum quibus dixit: Qui vos audit, me audit (Luc. X, 16 ) ; et ad Christianam religionem instituta. Haec 328 moneat, haec consulat, rogo, viro suo comitissa Clementia, ut et ilum et illam ad regnum coelorum sublevet divina clementia. Sic fiat. Amen.
 
 ### EPISTOLA LX. ANSELMI AD GERARDUM EBORACENSEM ARCHIEPISCOPUM.
 
 
-[0093B] {#pl.158.0093b}
+[93B] {#pl.158.93b}
 EPISTOLA LX. ANSELMI AD GERARDUM EBORACENSEM ARCHIEPISCOPUM.
 Se non scripsisse litteras unde Angliae episcopi ipsum criminabantur.
 ANSELMUS, servus Ecclesiae Cantuariensis, GERARDO, reverendo archiepiscopo Eboracensi, salutem.
 
 
-[0093C] {#pl.158.0093c}
+[93C] {#pl.158.93c}
 Quamvis me talem nesciat mea conscientia qualem me pingit vestra prudentia, tamen non debeo esse ingratus, quia bona quae me dicitis, quam erga me habetis, vobis persuadet benevolentia. Quod me hortatur vestra dilectio ne patiar neque velim vestram et sociorum vestrorum contumeliam, libenter accipio, nec sentio me aliquando eam aut quaesivisse aut voluisse. Nam litteras illas, de quarum publicatione hoc aestimatis contigisse, nec ego transcripsi, nec transcribendas alicui ostendi, nec aliquis per me. Denique cum vobiscum loquar, confido in Deo quia omnino me in hac re inculpabilem cognoscetis. Vale.
 
 ### EPISTOLA LXI. ANSELMI AD MONACHOS S. EADMUNDI.
 
 
-[0093D] {#pl.158.0093d}
+[93D] {#pl.158.93d}
 EPISTOLA LXI. ANSELMI AD MONACHOS S. EADMUNDI.
 Infractam monachorum in adversis constantiam praedicat.
 ANSELMUS, archiepiscopus Cantuariae, fratribus et filiis charissimis monachis coenobii Sancti Eadmundi, salutem, et in tribulatione misericordiae Dei consolationem.
@@ -699,7 +698,7 @@ Laudo vos et gaudeo quia nulla violentia vobis violentiam ingerentibus restitist
 ### EPISTOLA LXII. ANSELMI AD WILLELMUM ARCHIDIACONUM.
 
 
-[0094C] {#pl.158.0094c}
+[94C] {#pl.158.94c}
 EPISTOLA LXII. ANSELMI AD WILLELMUM ARCHIDIACONUM.
 329
 De non evulgandis Actis concilii Londinensis, nisi prius et iterum episcopis illa communicarit. Capitulorum interim sententias aliquas suggerit.
@@ -709,7 +708,7 @@ Sententias capitulorum concilii expositas nolo vobis aut alicui ad praesens mitt
 ### EPISTOLA LXIII. ANSELMI AD BURGUNDIUM ET UXOREM EJUS RICHERAM.
 
 
-[0098A] {#pl.158.0098a}
+[98A] {#pl.158.98a}
 EPISTOLA LXIII. ANSELMI AD BURGUNDIUM ET UXOREM EJUS RICHERAM.
 335
 Ut futurae vitae sint memores, et ad illius amorem sese invicem accendant.
@@ -717,7 +716,7 @@ ANSELMUS, servus Ecclesiae Cantuariensis, suis charissimis BURGUNDIO, et uxori e
 Qualiter me habeam nuntius vester melius poterit vobis verbis ostendere quam ego scribere. Nihil autem tantum me delectat mandare vobis, quantum ut curam habeatis de vobis. Exoneravit vos Deus, abstulit vobis omnem occasionem amandi hoc saeculum, et dedit vobis omnem opportunitatem amandi salutem vestram. Ponite quotidie ante oculos vestros finem vestrum. Cogitate intentissime cujus erunt et quid vobis proderunt 336 quae post vos remanebunt. Cogitate quo ibitis, quid vobiscum portabitis, quid ibi quod 337 praemissum sit a vobis invenietis. Certe non portabitis vobiscum nec invenietis ibi aliud quam merita vestra, sive bona sive mala. Videte quae merita praemisistis. Si plura bona quam mala, gaudere potestis. Si 338 plura mala quam bona, quod non puto, multum 339 debetis timere, praesertim cum multum necesse sit homini volenti salvari habere multo plura 340 bona merita quam mala. Haec cogitate, haec inter vos die ac nocte, in secreto et in publico, tractate; haec sint colloquia vestra invicem: Domine mi, amica mea, quid facimus? quid tardamus? prope est ultima dies nostra. Quodmodo expendimus vitam nostram? quomodo satisfacimus Deo pro peccatis nostris? Praeparemus nos, quasi videamus in proximo diem vocationis nostrae: et ita aptemus, ut securi eamus ad judicium; quia recepturi sumus sine dubio, prout gerimus in hac vita, sive bonum sive malum. Deus nos junxit in hac vita, faciamus ut nos simul jungat in aeterna vita; et videamus ibi prolem nostram, quam sibi Deus jam assumpsit. Haec sunt vestra studia, haec sollicitudo, haec suspiria vestra. Quod mando vobis per nuntium istum, ne veniatis ad me, nisi a me mandati per 341 sigillum meum; vobis dico, domine et frater charissime Burgundi, suscipite bono animo, si me amatis. Omnipotens Deus regat corda vestra, et dirigat ad gaudia aeterna. Amen
 
 
-[0101B] {#pl.158.0101b}
+[101B] {#pl.158.101b}
 391
 EPISTOLA LXIV. HUGONIS LUGDUNENSIS ARCHIEPISCOPI AD ANSELMUM. 342
 De incolumi suo reditu ex Hierosolymis.
@@ -727,7 +726,7 @@ Sanctitati vestrae notum esse volumus, meritis et intercessoribus vestris id obt
 ### EPISTOLA LXV. ANSELMI AD HUMBERTUM COMITEM ET MARCHIONEM.
 
 
-[0102A] {#pl.158.0102a}
+[102A] {#pl.158.102a}
 EPISTOLA LXV. ANSELMI AD HUMBERTUM COMITEM ET MARCHIONEM.
 347
 Gaudet de acceptis ejus litteris, simulque beneficia ab illo in se collata perstringit. Et ut Ecclesiam tueatur, non vero illi dominetur, admonet.
@@ -737,7 +736,7 @@ Litteras a dignatione vestra mihi directas magno gaudio suscepi, quoniam honore,
 ### EPISTOLA LXVI. ANSELMI AD BURGUNDIUM ET RICHEZAM UXOREM EJUS.
 
 
-[0104A] {#pl.158.0104a}
+[104A] {#pl.158.104a}
 EPISTOLA LXVI. ANSELMI AD BURGUNDIUM ET RICHEZAM UXOREM EJUS.
 355
 Hierosolymam profecturum, quid sit acturus, monet. Ut generalem omnium ab infantia peccatorum confessionem praemittat : et ita res suas disponat ut uxorem non sine auxilio et consilio relinquat.
@@ -747,20 +746,20 @@ Mandastis mihi, domine et amice charissime Burgundi, vos velle ire Hierosolymam 
 ### EPISTOLA LXVII. ANSELMI AD RICHERAM.
 
 
-[0105A] {#pl.158.0105a}
+[105A] {#pl.158.105a}
 EPISTOLA LXVII. ANSELMI AD RICHERAM.
 358
 Quod nec in Angliam tuta conscientia redire possit, nec in ea pacifice vivere. Quodque filius ejus, nepos suus, sacratus sit.
 
 
-[0105B] {#pl.158.0105b}
+[105B] {#pl.158.105b}
 ANSELMUS, archiepiscopus Cantuariae, sorori suae charissimae, RICHERAE, salutem et Dei in omnibus tribulationibus ejus consolationem.
 Scio, soror dilectissima, quia, excepto viro 359 vestro, non est homo in mundo cujus salutem et prosperitatem tantum nosse et audire desideretis, quantum meam, et filii vestri Anselmi qui mecum est; ego enim sum unicus frater vester, et ille unicus filius vester. De his quae erga nos sunt, legati nostri plenius vos docere poterunt viva voce quam ego per litteras. Sciatis tamen quia filius vester, nepos meus charissimus, postquam a vobis discessit, longam et gravem aegritudinem passus, tandem, Deo miserante, integram sanitatem recepit. De me vero dico quia sanus corpore sum; sed in magnis tribulationibus versatur cor meum. Ita ut nec Angliam audeam propter timorem Dei fugere; nec in ea possim in ulla pace, aut tranquillitate, aut quiete vivere. Quotidie ita est cor meum suspensum, velut in proximo sim exiturus; sed quomodocunque sit de me, de vobis gaudeo, quia nuntii vestri mihi retulerunt vestram salutem et prosperitatem. Quoniam autem et prosperitas et adversitas hujus vitae breves sunt et transitoriae, istas contemnamus, et aeternam adversitatem fugere, et perpetuam prosperitatem mereri bene vivendo 360 contendamus. Cum ergo, soror charissima, in hac vita non habeatis in quo cor vestrum possit delectari, convertite illud totum ad Deum, ut in futura vita de illo possit laetari. Vale. Si vir vester redierit, et ad me venire voluerit, mando ut nullo modo veniat.
 
 ### EPISTOLA LXVIII. ANSELMI AD GUILLELMUM ARCHIEPISCOPUM ROTHOMAGENSEM.
 
 
-[0106A] {#pl.158.0106a}
+[106A] {#pl.158.106a}
 EPISTOLA LXVIII. ANSELMI AD GUILLELMUM ARCHIEPISCOPUM ROTHOMAGENSEM.
 361
 Ut revocet abbatem S. Edmundi ab abbate S. Ebrulfi intrusum; et illi Ecclesiae res et homines, quibus injuste spoliata est, restituantur.
@@ -770,7 +769,7 @@ Clamavimus, et iterum clamavimus, et adhuc clamamus ad Deum 362 , et ad vos, et 
 ### EPISTOLA LXIX. ANSELMI AD PASCHALEM II PAPAM.
 
 
-[0106C] {#pl.158.0106c}
+[106C] {#pl.158.106c}
 EPISTOLA LXIX 365 . ANSELMI AD PASCHALEM II PAPAM.
 Protestatur Gualonem abbatem esse dignum episcopatu.
 Reverendo domino et Patri PASCHALI, summo pontifici, ANSELMUS, servus Ecclesiae Cantuariensis, debitam subjectionem, et fideles orationes.
@@ -779,7 +778,7 @@ Ecclesia Belvacensis 366 vestro consilio directa, et auctoritate roborata 367 , 
 ### EPISTOLA LXX. ANSELMI AD ATHELIZ ABBATISSAM WINTONIENSEM.
 
 
-[0108A] {#pl.158.0108a}
+[108A] {#pl.158.108a}
 EPISTOLA LXX. ANSELMI AD ATHELIZ ABBATISSAM WINTONIENSEM.
 369
 Non esse tristandum de Wintoniensi episcopo propter justitiam expulso.
@@ -789,7 +788,7 @@ Qualiter et cur dominus Willelmus electus episcopus de Anglia exeat non est opus
 ### EPISTOLA LXXI.
 
 
-[0108C] {#pl.158.0108c}
+[108C] {#pl.158.108c}
 EPISTOLA LXXI.
 373
 Oratorii villaeque suburbanae monachis Cantuariensibus ab Anselmo redditae, diploma.
@@ -798,7 +797,7 @@ Ego ANSELMUS, sanctae Dorobernensis Ecclesiae archiepiscopus, reddo monachis eju
 ### EPISTOLA LXXII. ANSELMI AD SAMUELEM DUBLINAE CIVITATIS EPISCOPUM.
 
 
-[0109B] {#pl.158.0109b}
+[109B] {#pl.158.109b}
 EPISTOLA LXXII. ANSELMI AD SAMUELEM DUBLINAE CIVITATIS EPISCOPUM.
 376
 Ipsum reprehendit quod res Ecclesiae suae pro libito det extraneis, et monet ut eas restituat.
@@ -808,20 +807,20 @@ Audivi quod libros, et vestimenta, et alia ornamenta Ecclesiae, quae dominus Lan
 ### EPISTOLA LXXIII. ANSELMI AD PASCHALEM PAPAM.
 
 
-[0110A] {#pl.158.0110a}
+[110A] {#pl.158.110a}
 EPISTOLA LXXIII. ANSELMI AD PASCHALEM PAPAM.
 379
 Obnixe deprecatur ut fiat certior de ratione investiturarum ecclesiasticarum.
 Domino et reverendo PASCHALI, summo pontifici, ANSELMUS, servus Ecclesiae Cantuariensis, debitam subjectionem et fidele servitium.
 
 
-[0110B] {#pl.158.0110b}
+[110B] {#pl.158.110b}
 In primis quantas mea potest humilitas celsitudini vestrae gratias agit, quia legatos nostros tam benigne et honorifice suscepistis et tractastis, ut in hoc me de pietate vestra ultra meritum posse confidere, cognoscam. Chartam quam mihi a vestra majestate attulerunt, ea qua debui reverentia suscepi; sed rex Angliae nec eam videre, nec illam quam illi misistis, voluit mihi ostendere. Nam archiepiscopus Eboracensis et alii duo episcopi 380 cum quibus legati nostri vestrae se exhibuere praesentiae, redeuntes aliud viva voce retulerunt quam scriptura chartae mihi praecipiebat. Asserunt enim publice in ea veritate quam servare debent episcopi, vos secrete verbis per eos mandasse regi quia si in aliis recte ageret, investituras Ecclesiarum nec prohiberetis, nec excommunicationi subjiceretis si eas faceret, sed hoc chartae nolebatis committere, ne forte alii principes, quibus hoc ipsum interdicitur, occasionem conquerendi inde possent accipere. Mihi quoque ex vestra parte in eadem episcopali veritate dixerunt ut illis de hac re crederem et eorum consilio me committerem. Ad quod si nollem acquiescere, 394 rex etiam me contradicente ex vestra auctoritate incunctanter, quod non prohibeatis, secundum libitum suum efficeret; et si in hoc quod charta vestra mihi jubebat, persistere vellem, me absque dubio de regno suo expelleret. Tandem cum nec litteris vestris vellem non credere, nec tandem episcoporum assertionem vestram praeferentium auctoritatem auderem contemnere, quoniam in utraque parte gladius mihi vibrabatur inobedientiae, eorumdem episcoporum consilio inducias petii, donec a vestra excellentia hujus rei certitudinem acciperem, me tamen nullatenus assensum praebente ut aliquid contra decretum concilii Romani fiat, sed tantum tolerante, nec aliquem interim inobedientiae nota damnante, si fiat. Sic itaque rex vestra, ut putat, auctoritate episcopatus dat atque abbatias. Mente igitur ad vestra vestigia provolutus, quanto possum affectu, in magna angustia positus obsecro ut apostolicam erga animam meam experiar in vobis esse pietatem, et ad hoc impetrandum totius Romanae religionis supplex invoco charitatem. Non timeo exsilium, non paupertatem, non tormenta, non mortem, quia ad haec omnia Deo confortante, paratum est cor meum pro apostolicae sedis obedientia et matris meae Ecclesiae Christi libertate. Certitudinem tantum quaero, ut sciam absque omni ambiguitate quid auctoritate vestra tenere debeam. Audivi in Romano concilio a venerabilis memoriae domino Urbano excommunicari reges et omnes laicos, investituras et res Ecclesiarum dantes, et ab illis accipientes, et qui propter hoc eorum homines fiunt, et eos qui accipientes consecrant 381 . Aut ergo, si sanctitati vestrae placet, hanc excommunicationem in Anglia absolvite, ut in ea possim manere sine animae meae periculo, aut eam vos servare velle quidquid mihi inde contingat, vestris litteris significate; aut si quid discretioni vestrae placet excipere, eadem certitudine nominatim quid illud sit intimate. De illis quoque qui intra praedictas inducias investituras prohibitas accipiunt et qui eos conseerant, quid mihi faciendum sit vestra instrui jussione desidero. In his quae per latores praesentium extra hanc chartam paternitati vestrae suggero, ut preces nostras dignetur non spernere suppliciter expostulo.
 
 ### EPISTOLA LXXIV. PASCHALIS PAPAE AD ANSELMUM.
 
 
-[0111D] {#pl.158.0111d}
+[111D] {#pl.158.111d}
 EPISTOLA LXXIV. PASCHALIS PAPAE AD ANSELMUM.
 Ad praecedentem responsio.
 PASCHALIS episcopus, servus servorum Dei, ANSELMO Cantuariensi, venerabili fratri et coepiscopo, salutem et apostolicam benedictionem.
@@ -830,7 +829,7 @@ Suavissimas dilectionis tuae suscepimus litteras, etc. Vide in Paschali II, ad a
 ### EPISTOLA LXXV. ANSELMI AD CONNIUM AMICUM SUUM.
 
 
-[0112A] {#pl.158.0112a}
+[112A] {#pl.158.112a}
 EPISTOLA LXXV. ANSELMI AD CONNIUM AMICUM SUUM.
 382
 Tres superbiae modos explicat, et subdividit.
@@ -840,7 +839,7 @@ Exigit charitas vestra ut de tribus illis modis superbiae, de quibus vobis locut
 ### EPISTOLA LXXVI. ANSELMI AD ERNULFUM PRIOREM ET MONACHOS CANTUARIENSES.
 
 
-[0113A] {#pl.158.0113a}
+[113A] {#pl.158.113a}
 EPISTOLA LXXVI. ANSELMI AD ERNULFUM PRIOREM ET MONACHOS CANTUARIENSES.
 Carnoti, ubi a comitissa et ab episcopo exceptus est, scribit de itineris sui prosperitate, et Cantuarienses ut religiosi instituti sint tenaces, hortatur.
 ANSELMUS, gratia Dei archiepiscopus Cantuariae, dilectissimis filiis et fratribus domno ERNULFO priori, et aliis in Ecclesia Christi Cantuariae Deo servientibus, salutem et benedictionem Dei, et suam, quantum potest.
@@ -849,7 +848,7 @@ Qualiter me habeam et quid agam dilectioni vestrae significo. Gratia Dei, postqu
 ### EPISTOLA LXXVII. ANSELMI AD EOSDEM.
 
 
-[0114B] {#pl.158.0114b}
+[114B] {#pl.158.114b}
 EPISTOLA LXXVII. ANSELMI AD EOSDEM.
 389
 Ejusdem argumenti cum praecedente.
@@ -857,20 +856,20 @@ ANSELMUS archiepiscopus, dominis fratribus charissimis, domino priori ERNULFO, e
 Gratia Dei vestris et aliorum amicorum nostrorum orationibus favente, ex quo a conspectu vestro discessi, omnia erga me et socios prospere fuerunt usque in praesentem diem. Precor autem ut, sicut de vobis confido, pro nobis orare non cessetis, quatenus sic nos et actus nostros divina clementia pro tegat et disponat, ut de omnimoda prosperitate nostra, nobis ad vos redeuntibus charitas vestra congaudere valeat. Quantum quidem ad nos pertinet, sicut dixi, omnia nobis prospere sunt; sed si vos in pace, et, sicut spero, in studio bene vivendi et salvandi animas vestras vivitis, secundum desiderium meum, tunc multo magis et verius augetur gaudium meum. Precor itaque quanto affectu possum, ut semper ad meliora solliciti sitis proficere, et nullatenus ab his ad quae vos Dei gratia provexit, deficere. Ad invicem secundum Deum dilectionis et concordiae dulcedinem servate, ordinis vestri districtionem sine simulatione amate, corda vestra ad societatem angelorum 390 , propter quam bene vivitis, sine intermissione levate : in omni difficultate et adversitate temporali, si 391 contigerit, ne bonum studium vestrum aliquatenus 392 perturbetur, consolationem Dei orando sperate. Ubicunque estis, sive in conspectu hominum, sive tantum in conspectu Dei, a quo nunquam abestis, in omnibus actionibus vestris, magnis vel parvis, etiam in cogitationibus cum Psalmista animas vestras in manibus vestris semper portate. Omnipotens Deus sic vos protegat in omnibus, et dirigat, ut ad aeternam beatitudinem per temporalem prosperitatem perducat. Amen. Nepotem meum Anselmum charitati vestrae, sicut carnem meam, commendo, ut et discere valeat, et vitam suam custodiat. Domino Roberto, qui custodit domum nostram praecipio ut totum vinum nostrum quod Cantuariae dimisi, vos tribuat, et secundum voluntatem domini prioris in vestrum usum expendat.
 
 
-[0115B] {#pl.158.0115b}
+[115B] {#pl.158.115b}
 396
 EPISTOLA LXXVIII. ANSELMI AD GONDULFUM ARCNIEPISCOPUM. 393
 Regem non debere a monachis aut Ecclesia vecuniam exigere.
 ANSELMUS archiepiscopus reverendo episcopo GONDULFO salutem.
 
 
-[0115C] {#pl.158.0115c}
+[115C] {#pl.158.115c}
 Audivi quia dominus noster rex 394 a priore et monachis nostrae Ecclesiae petit pecuniam, quam ipsi non habent nec habere possunt, quoniam, sicut mihi mandatum est, creditoribus non modicam debent pecuniam, et propter indigentiam in his quae sibi 395 necessaria sunt, magnam patiuntur 396 angustiam. Ad opus etiam ecclesiae incoeptum, dimidium quod constitueram habere nequeunt; et si haberent, nec regem decet ab illis aliquid 397 exigere, qui nihil nec seipsos habent, sicut monachi, nec ad illos pertinet aliquid dare vel accommodare quod eorum non est. Unde vobis mando et precor ut regi precando suadeatis quatenus omnia nostra in pace, donec redeam, quieta manere jubeat, sicut promisit, quia si Deus, secundum quod proposui, mihi prospere redire concesserit, serviam ei sicut debeo domino et regi meo. Quod si fecerit, gratias agam Deo et illi; si vero preces nostras non audierit, et aliquid 398 unde doleam facere voluerit, faciet, sicut dominus, quod illi placebit 399 , sed non mihi videbitur facere quod debebit 400 . Non enim ego et monachi divisi sumus, sed omnia quae illorum stabilita sunt utilitati, mea sunt, et meae subjacent potestati; et si ipsi indigerent, quidquid haberem, eorum deberem expendere necessitati. Quare cum omnis mundana adversitas pro suo modo et ratione tangat animum meum, illa 401 utique quae illos contristat, profundius laedit cor meum; et vos scitis quia tam inauditae insuetae rei assensum praebere non debeo; et quoniam non debeo, non audeo, ut a monachis 402 , absque praelato suo, pecunia exigatur : et ideo non mihi nec alicui expedit ut haec consuetudo in Ecclesiam Dei aliquo assensu introducatur.
 
 ### EPISTOLA LXXIX. ANSELMI AD HENRICUM REGEM ANGLORUM.
 
 
-[0116B] {#pl.158.0116b}
+[116B] {#pl.158.116b}
 EPISTOLA LXXIX. ANSELMI AD HENRICUM REGEM ANGLORUM.
 403
 Hortatur regem ut coelesti Regi obediat.
@@ -880,13 +879,13 @@ Gratias ago Deo, a quo est omne 404 bonum, de vestra incolumitate et hilaritate,
 ### EPISTOLA LXXX. ANSELMI AD ERNULFUM ET MONACHOS CANTUARIENSES.
 
 
-[0116D] {#pl.158.0116d}
+[116D] {#pl.158.116d}
 EPISTOLA LXXX. ANSELMI AD ERNULFUM ET MONACHOS CANTUARIENSES.
 De clericis in monachos recipiendis.
 ANSELMUS archiepiscopus, domno priori ERNULFO et aliis fratribus Ecclesiae Christi Cantuariensis, salutem et benedictionem Dei, et suam, quantum potest.
 
 
-[0117A] {#pl.158.0117a}
+[117A] {#pl.158.117a}
 De hoc unde mihi mandastis respondeo. Si qui clerici, qui Ecclesiae et sibi utiles esse possunt, se ad ordinem suscipi petunt, et vos ita perpenditis esse, laudo ut eos suscipiatis; nec in hac re volo dubitetis de voluntate mea, quia scitis mihi displicere tales ad vos non ita venire sicut vellem. Vale.
 
 ### EPISTOLA LXXXI. ANSELMI AD MATHILDEM REGINAM.
@@ -896,11 +895,11 @@ De sua incolumitate, et designato tempore itineris Romani.
 Suae charissimae dominae MATHILDI, reginae Anglorum, ANSELMUS archiepiscopus, fidele servitium et supernae gratiae continuam protectionem.
 
 
-[0117B] {#pl.158.0117b}
+[117B] {#pl.158.117b}
 Non ignoro quod dignationis vestrae benignitati placet nosse quid mihi sit et quomodo me habeam. Gaudens igitur et gratias agens de tam bona vestra voluntate notifico vobis quoniam ex quo Anglia exivi, Dei misericordia me, et quae 410 ad me pertinent, in integra disposuit prosperitate. Usque nunc moratus sum Becci, exspectans opportunum tempus iter agendi; sed in proximo, ante Assumptionem sanctae Mariae, inde proficiscar, intentione quod incoepi, Deo annuente, peragendi. Didici nuper quia 411 Deo regni domini mei regis et vestri dignitatem placet exaltare, et ea quae ad placitum ejus et vestrum ac fidelium vestrorum non erant, secundum vestram voluntatem ad honorem et utilitatem vestram reparare : unde sicut fidelis, et sicut bona vestra in praesenti et in futura vita desiderans, gaudeo, et superno Regi a quo vobis haec proveniunt, ago gratias ut debeo ; et ut semper bona quae dedit intemerata custodiens, vos ad majora et meliora sub sua gratia provehat, oro et desidero. Quoniam igitur officii mei est vos exhortari ad coelestis regni desiderium, hortor, precor. consulo, quanto affectu possum, ne plus vos delectet in terreni regni transitoria gloria exsultare quam ad coelestis regni felicitatem aeternam anhelare. Quod utique veraciter et efficaciter facere poteritis, si ea quae vestrae potestati subdita sunt, plus secundum Dei consilium quam secundum consilium hominum disposueritis. Sapientia enim hujus mundi stultitia est apud Deum (I Cor. III, 19 ), ut ait vera Scriptura; et : Sapientia carnis inimica est Deo, quoniam legi Dei non est subjecta (Rom. VIII, 7). Haec consulite, haec secrete et publice intimate domino nostro regi, et saepe repetite, et quantum ad vos pertinet, studiose retractate. Transit enim, ut soletis dicere, gloria mundi. Et utinam Deus vos ambos post transitoriam gloriam transire faciat ad aeternam. Amen.
 
 
-[0118A] {#pl.158.0118a}
+[118A] {#pl.158.118a}
 397
 EPISTOLA LXXXII. ANSELMI AD ARNULFUM ET MONACHOS CANTUARIENSES.
 Ut Cantuarienses monachi non turbentur, sed quieti Deo serviant, quidquid rex egerit.
@@ -910,7 +909,7 @@ De salute et prosperitate nostra, et ubi sim per praesentem nuntium cognoscetis.
 ### EPISTOLA LXXXIII. ANSELMI AD EUSTACHIUM.
 
 
-[0118C] {#pl.158.0118c}
+[118C] {#pl.158.118c}
 EPISTOLA LXXXIII. ANSELMI AD EUSTACHIUM.
 412
 Is, uxore ex ejus consensu reclusa, alteram sibi adjunxerat; de quo peccato illum corripit.
@@ -920,20 +919,20 @@ Domnus Gaufridus, filius vester, sollicitus de salute animae vestrae, et timens 
 ### EPISTOLA LXXXIV. ANSELMI AD MATHILDAM ABBATISSAM CADOMENSEM.
 
 
-[0119B] {#pl.158.0119b}
+[119B] {#pl.158.119b}
 EPISTOLA LXXXIV. ANSELMI AD MATHILDAM ABBATISSAM CADOMENSEM.
 421
 Haec se debiliorem persentiens consulit Anselmum an onus deponere debeat. Respondet ipse quod ex consensu comitis et archiepiscopi Rothomagensis ac sanctimonialium laudabiliter possit; sin autem, partiatur onera sua, et ea sapientioribus sororibus committat quae explere ipsa non sufficit.
 
 
-[0119C] {#pl.158.0119c}
+[119C] {#pl.158.119c}
 ANSELMUS, servus Ecclesiae Cantuariensis, dominae et reverendae matri abbatissae Cadomensi, MATHILDAE, semper divinae gratiae regi consilio.
 Petit sanctitas vestra per domnum Robertum, fratrem Eustachii, nostrum consilium de abbatia vestra, quam idcirco deserere, si vobis liceret ut alii commendaretur, velletis, quoniam eam propter infirmitatem et aetatis imbecillitatem, sicut oportet, regere non valetis. Quod quia fieri non potest, nisi per comitem et archiepiscopum Rothomagensem, et episcopum vestrum, et consensum sanctimonialium vobis commissarum, inde vobis nullum impendere possum auxilium ; sed quoniam hoc petitis 422 , quale possum mando consilium. Tentate si per eos ad quos pertinet, desiderium vestrum, sicut vobis expedire videtur, potestis efficere; et si nequitis, sororibus, quae membra vestra sunt. illis scilicet in quibus majorem prudentiam et religionis fervorem cognoscitis, earum rerum in quibus vires vestrae deficiunt, praecipiendo, rogando, exhortando curam injungite. Nam si 423 etiam contingeret ut tales personas in quibus secundum desiderium vestrum possitis 424 confidere, non haberetis, quod in Ecclesia vestra esse non spero, vestra tamen reverentia, si illas eligeret quas ad hoc meliores et aptiores cognosceret, excusabilis apud Deum, quoniam melius non posset, sicut credo, existeret.
 
 ### EPISTOLA LXXXV ANSELMI AD GONDULFUM EPISCOPUM ROFENSEM.
 
 
-[0120B] {#pl.158.0120b}
+[120B] {#pl.158.120b}
 EPISTOLA LXXXV ANSELMI AD GONDULFUM EPISCOPUM ROFENSEM.
 425
 Eum de Cantuariensis Ecclesiae negotiis sollicitum laudat. Episcopum Eboracensem non vult inauditum et absentem damnare.
@@ -943,7 +942,7 @@ Primum gratias ago Deo quia, sicut mandastis, omnia nostra et vestra ubique pros
 ### EPISTOLA LXXXVI. ANSELMI AD HENRICUM REGEM ANGLORUM. Gratulatur regi de se sollicito.
 
 
-[0123A] {#pl.158.0123a}
+[123A] {#pl.158.123a}
 EPISTOLA LXXXVI 431 . ANSELMI AD HENRICUM REGEM ANGLORUM. Gratulatur regi de se sollicito.
 Suo charissimo domino HENRICO, glorioso regi Anglorum, ANSELMUS, archiepiscopus Cantuariae, fidele servitium cum orationibus.
 Gratias magnas ago celsitudini vestrae pro amore magno quem erga me vos habere ostendistis, et propria sollicitudine quam de me sicut de fideli vestro habetis, scilicet ne in itinere incoepto propter imbecillitatem et infirmitatem corporis mei nimio laboris gravamine deficiam. Sed jam usque in vallem Moriannae 432 progressus eram, quando vestram suscepi epistolam, unde timui ne domino papae displiceret si, tanta parte itineris perfecta, remanerem, et nullum mihi responsum per legatos faceret, nisi ad eum, sicut incoepi, ipse pervenirem 433 . Didici enim per litteras, quas mihi per Tiberium misit, quia si possibile esset libenter mecum loqueretur 434 . Sperans itaque in Deo, secundum quod in me sentiebam et de itinere jam peracto expertus eram, quia laborem itineris possem subsistere; quod quia me non posse timebatis, me remanere volebatis, existimavi bonum esse per meipsum hoc pro quo Anglia exivi, sicut proposui, perficere, nisi forte aliquid obviaverit cui rationabiliter nequeam resistere. Omnipotens Deus sic vestrum regnum terrenum in gaudio vestro diu regat et corroboret super Anglos, ut post 435 hanc vitam vos regnare faciat inter angelos. Amen.
@@ -951,7 +950,7 @@ Gratias magnas ago celsitudini vestrae pro amore magno quem erga me vos habere o
 ### EPISTOLA LXXXVII. ANSELMI AD GERONTONEM ABBATEM.
 
 
-[0123C] {#pl.158.0123c}
+[123C] {#pl.158.123c}
 EPISTOLA LXXXVII 436 . ANSELMI AD GERONTONEM ABBATEM.
 Clericus in duabus Ecclesiis obstrictus sacramento religionis, in qua debeat manere? Expedit propter plures causas eum Carnoti remanere quam ad Gerontonem remeare.
 ANSELMUS, servus Ecclesiae Cantuariensis, reverendo abbati et amico suo GERONTONI 437 salutem.
@@ -960,7 +959,7 @@ Quidam monachus, sicut ab illo didici, alligatus Ecclesiae vestrae per quamdam p
 ### EPISTOLA LXXXVIII. ANSELMI AD HENRICUM REGEM ANGLORUM.
 
 
-[0124B] {#pl.158.0124b}
+[124B] {#pl.158.124b}
 EPISTOLA LXXXVIII 438 . ANSELMI AD HENRICUM REGEM ANGLORUM.
 Quid responderit papa ad consultum de sacerdotiorum collatione; quodque Anselmus papae sit pariturus.
 Suo reverendo domino HENRICO regi Anglorum ANSELMUS Cantuariensis archiepiscopus, fidele servitium cum orationibus.
@@ -969,7 +968,7 @@ Quamvis per Willelmum de Warelwast 439 cognoscatis quid Romae fecerimus, tamen q
 ### EPISTOLA LXXXIX. ANSELMI AD FRATRES CANTUARIENSES.
 
 
-[0125B] {#pl.158.0125b}
+[125B] {#pl.158.125b}
 EPISTOLA LXXXIX 446 . ANSELMI AD FRATRES CANTUARIENSES.
 De suo reditu in Angliam a Cantuariensibus monachis peroptato.
 ANSELMUS, archiepiscopus Cantuariae, dominis 447 fratribus et filiis charissimis in Christi Ecclesia Cantuariae conversantibus salutem et benedictionem 448 Dei, et suam, quantum potest
@@ -978,19 +977,19 @@ De reditu nostro dulce desiderium vestrum, quia de dulcedine dilectionis procedi
 ### EPISTOLA XC ANSELMI AD ERNULFUM.
 
 
-[0127A] {#pl.158.0127a}
+[127A] {#pl.158.127a}
 EPISTOLA XC 453 ANSELMI AD ERNULFUM.
 Ejusdem argumenti.
 ANSELMUS archiepiscopus reverendo et charissimo fratri, domno priori ERNULFO, salutem et gratiam Dei.
 
 
-[0127B] {#pl.158.0127b}
+[127B] {#pl.158.127b}
 Quod vos et amici nostri doletis quia rediens Roma in Angliam non veni, hoc facit dilectio ; sed quod pastoralem curam sine ulla ratione relinquere videor, non hoc aestimant sapientes religiosi quibus rem ostendo, neque ego intelligo. Non enim ego eam, quantum in me est, relinquo, sed ibi ubi eam me exercere oporteret, conversari sicut vos, si diligenter intenditis, cognoscere potestis, nequeo. Audistis enim quibus ex praecepto Apostoli communicare non possim sine animae meae periculo ; quorum communionem regi communicans, dum ipse eis communicat, vitare non valeo. Hic consideret aliquis quid facere possim 454 , cum veniam ad regem coronandum, et missam celebrabo, et ipsi circa me erunt. Certe illos expellere nequeo, cum illis orare non audeo, regi subtrahere solitum officium non debeo, quoniam dominus papa et illi concedit, et mihi, ut faciam si praesens sum, praecipit. Si mihi dixit 455 ut domi maneam, ad curiam non eam, et sic me alia bona officii mei faciens a communione malorum abstineam, conqueretur rex cum omnibus episcopis et principibus suis 456 , quia cum illum coronare nolo, aufero ei coronae suae honorem, quem ei primas regni sui debet per consuetudinem. Unde justum illis videbitur, et opere complebunt, ut dignitas Ecclesiae nostrae ad aliam Ecclesiam transferatur. Quod cum fiat, me vivente, in regno, neque per me aut per alium prohibere potero, confirmabitur Ecclesiae nostrae intolerabilis imminutio. Quod autem dicunt quod non oportuerit eum pro uno verbo fugere, qui suum sanguinem pro ovibus suis et pro Ecclesia Dei debuerit effundere, dico quid non est parvipendendum illud verbum, in quo tam gravia mala continentur quae jam dixi 457 , in quae sine periculo animae meae et sine detrimento Ecclesiae mihi commissae nullatenus me possum ingerere. Denique non timeo sanguinis effusionem, aut quamlibet corporis mei destructionem, aut rerum amissionem. Quae si personae meae evenirent, libenter paterer propter veritatis assertionem. At nihil horum super me cadet; sed Ecclesiam nostram et homines ad eam pertinentes, si in Anglia 458 cum rege contenderem, gravis oppressio frustra contereret, et multitudo vexatorum ad culpam meam aerumnas suas, me exsecrando, converteret. Melius itaque mihi videtur ut me absente quaelibet tribulatio, si vitari nequit, in Anglia debacchetur, quam per meam praesentiam 400 et tolerantiam quaelibet prava consuetudo in futurum confirmetur; aut multitudo hominum, me aspiciente, propter me tribulationem se pati lamentetur. Si objicitur quod majus est damnum animarum quod continget 459 propter meam absentiam, quam malum temporale quod contingeret per meam praesentiam, et ideo istud propter illud esset contemnendum, jam dixi quia, si super me venerit, inconcussam servarem patientiam. Verum quoniam non debemus facere mala ut veniant bona, non debeo attrahere super quoslibet 460 innocentes quaelibet mala ut animabus aliorum eveniant bona. Dixi utique in praeterito anno, cum me minarentur expellere, quia nollem exire propter injunctam mihi curam et obedientiam; sed et hoc dicebam propter illos qui hoc minabantur, ne pro solis verbis illorum exirem, non propter aliquam utiliter remanendi fiduciam. Mox enim ut discordia et contentio inter regem et me appareret, pariter et mala corporalia ferverent, et bona spiritualia penitus frigerent. Quod imponitur mihi, quia quasi astute infamaverim regem et regnum ejus, et episcopum Lincolniensem, non per me manifeste, sed latenter per monachos nostros, certe falsum est, quia nullus homo a me ad hoc monitus est. Sed nec ipsi fratres nostri Eadmerus 461 et 462 Alexander, qui maxime de hoc accusantur, ita sicut de eis dicitur, cognoscunt esse; et vos scitis quia delatores, parvis magna addentes, mendaces solent esse : denique antequam nos veniremus Romam, multa dicebantur de Anglia intra Romam et extra Romam. In his omnibus neque per me, neque per sapientiores me, meliori possum uti consilio quam dispositionem Dei exspectare et rem ejus committere judicio. Hoc autem scitote quia voluntas mea est ut, adjuvante Deo, nullius mortalis homo fiam, nec per sacramentum fidem alicui promittam. Consilium nostrum petitis quid agere debeatis inter eos et cum eis quorum communionem mihi dominus papa interdixit. Quae res ita dubia est, ut minus difficile sit non communicare eis quibus rex communicat, praesertim cum mihi soli Romae a papa ista interdicta sit communio; nec audeo praecipere ut illis communicetis, quibus ego non communico; sed si ita permanseritis sicut vos dimisi, nequaquam vos reprehendo. Non enim potestis a toto regno discordare, nec participes estis eorum malitiae si quis a vobis petierit quod honestatem et religionem vestram non 463 deceat ; praemeditati estote ne aut minae, aut blanditiae, aut aliqua astutia persuadeant vobis aliquid unde vos postea poeniteat. Consilium et curam fratrum, quidquid contingat, propter Deum et charitatem proximi nolite deserere, nisi vos violentia de Ecclesia expulerit. Si ingruerint adversitates et tribulationes, tunc fortiores estote, et in tentatione fratribus vestris nolite deficere. Si quis exegerit ab aliquo monacho Ecclesiae nostrae 464 sacramentum, aut fidei alligationem, aut pactum aliquod quod contra ordinem sit, propter tenendam aliquam potestatem, quam dicimus obedientiam, considerate et in quantum possibile est, et in quantum scitis, avertite malitiam 465 . Quidquid futurum sit, Dei tuitioni vos et omnes fratres nostros cum omnibus quae ad Ecclesiam nostram pertinent commendo.
 
 ### EPISTOLA XCI. ANSELMI AD ANTONIUM SUBPRIOREM.
 
 
-[0130A] {#pl.158.0130a}
+[130A] {#pl.158.130a}
 EPISTOLA XCI 466 . ANSELMI AD ANTONIUM SUBPRIOREM.
 Eum laudat et admonet.
 ANSELMUS archiepiscopus fratri et filio charissimo ANTONIO subpriori, salutem et benedictionem.
@@ -999,7 +998,7 @@ Gaudeo et gratias ago Deo et vobis pro bono zelo quem habetis, et quia ordinem v
 ### EPISTOLA XCII. ANSELMI AD GONDULFUM.
 
 
-[0130C] {#pl.158.0130c}
+[130C] {#pl.158.130c}
 EPISTOLA XCII 468 . ANSELMI AD GONDULFUM.
 Grates persolvit episcopo de se bene merito
 ANSELMUS, Dei dispositione archiepiscopus, reverendo et charissimo coepiscopo GONDULFO, salutem et quod melius sit et potest.
@@ -1008,7 +1007,7 @@ Gratias ago vobis pro bene factis magnas, sed multo majores pro vestra bona volu
 ### EPISTOLA XCIII. MATHILDIS REGINAE ANGLORUM AD ANSELMUM.
 
 
-[0131B] {#pl.158.0131b}
+[131B] {#pl.158.131b}
 EPISTOLA XCIII 470 . MATHILDIS REGINAE ANGLORUM AD ANSELMUM.
 Regio digna pectore et sanctis affectibus plena.
 Domino vere summo et Patri ANSELMO, Dei gratia Cantuariensi archiepiscopo, MATHILDIS, regina Anglorum, humilis ancilla ejus, summae devotionis et servitutis obsequium.
@@ -1017,7 +1016,7 @@ Converte, domine sancte, Pater misericors, planctum meum in gaudium mihi, et cir
 ### EPISTOLA XCIV. HENRICI REGIS ANGLORUM AD ANSELMUM.
 
 
-[0133A] {#pl.158.0133a}
+[133A] {#pl.158.133a}
 EPISTOLA XCIV. HENRICI REGIS ANGLORUM AD ANSELMUM.
 Dolet Anselmum sibi pertinaciter reluctari. Misisse se ad apostolicum significat, et se interim consentire ut de beneficio Cantuariensis Ecclesiae convenienter habeat.
 HENRICUS, rex Anglorum, ANSELMO, Cantuariensi archiepiscopo, salutem et amicitiam.
@@ -1026,7 +1025,7 @@ Mandasti mihi quod ad me venire non poteras, nec mecum esse, sicut Lanfrancus an
 ### EPISTOLA XCV. ANSELMI AD HENRICUM.
 
 
-[0133C] {#pl.158.0133c}
+[133C] {#pl.158.133c}
 EPISTOLA XCV 477 . ANSELMI AD HENRICUM.
 Est ad praecedentem rescriptum.
 HENRICO, Dei gratia regi Anglorum, et domino suo, ANSELMUS, archiepiscopus Cantuariensis, fidele servitium et orationes.
@@ -1035,7 +1034,7 @@ In litteris vestrae celsitudinis quas nuper accepi mandavit mihi vestra dignatio
 ### EPISTOLA XCVI. MATHILDIS REGINAE ANGLORUM AD ANSELMUM.
 
 
-[0134C] {#pl.158.0134c}
+[134C] {#pl.158.134c}
 EPISTOLA XCVI. MATHILDIS REGINAE ANGLORUM AD ANSELMUM.
 Quantum se Anselmi litterae exhilararint exponit.
 Pie recolendo Patri, et digne reverendo domino suo, ANSELMO archiepiscopo, MATHILDIS, Dei gratia regina Anglorum, minima sanctitatis ejus ancilla, perpetuam in Christo salutem.
@@ -1044,14 +1043,14 @@ Indesinenti vestrae bonitati, quae, mei non immemor 482 , litteris praesentatis,
 ### EPISTOLA XCVII. ANSELMI AD MATHILDEM REGINAM.
 
 
-[0136A] {#pl.158.0136a}
+[136A] {#pl.158.136a}
 EPISTOLA XCVII 487 . ANSELMI AD MATHILDEM REGINAM.
 Proximis respondet litteris.
 Dominae reverendae, filiae charissimae, MATHILDI, gratia Dei reginae Anglorum, ANSELMUS, archiepiscopus Cantuariensis, fidele servitium, et orationes, et benedictionem Dei, et suam, si quid valet.
 Gratias ago immensas celsitudini vestrae, amando eam et orando pro ea, pro immensitate sanctae dilectionis vestrae erga parvitatem meam, quam intellexi in litteris vestris. In quibus satis ostenditis quanto me affectu diligatis, cum chartulam meam taliter, sicut scripsistis 488 , suscipitis et tractatis : ubi etiam adeo me dignatio vestra sublimat, ut quod natura mihi negat, gratia vestra tribuat, cum eos qui mei sunt genere, vestros esse adoptione et dilectione pronuntiat. Quod desiderio reditus mei nitimini cor domini mei regis erga me mitigare, facitis quod vos decet 489 et quod illi expedire intelligo. Si enim erga me aliquam cordis amaritudinem habet, nescio me unquam hoc aliquo modo, quantum in me est, meruisse. Et si aliquando illi servivi, ipse scit, et puto quia non tradet oblivioni. Si ergo me aliquatenus odit sine causa, expedit illi ut hunc a se rancorem expellat, ne peccet coram Deo. Promittis mihi quod de redditibus nostris, de quibus aliquantum mihi permittit habere, melius et amplius in futurum permittet; unde benevolentiae non debeo esse ingratus, quia, quantum in vobis est, bona voluntate hoc facitis. Sed non deberet esse opus ut haec mihi fieret promissio, quia contra voluntatem meam nulla debet mihi de illis fieri prohibitio aut diminutio. Et qui illi consulit ut aliquid inde sibi assumat, non leve peccatum, neque tale quod unquam tolerari debeat, illi consulit. Qui enim episcopum suis rebus ita spoliat, nullo modo reconciliari Deo poterit, nisi illi integre omnia sua restituat. Et scitote quia tantumdem est mihi de qualibet parva parte quantum si de toto spoliatus fuero. Non enim hoc dico amore pecuniae, sed amore Dei justitiae. Orat vestra benignitas ut dilectionem meam a rege non avertam, sed pro illo, et pro vobis, et prole vestra, et regni vestri statu intercedam. Quod utique hactenus feci; de futuro autem, Dei me committo dispositioni, apud quem filius non portat iniquitatem patris, nec uxor viri. Et spero in Deo, quia nullum cordis rancorem habeo adversus aliquem unde mecum non habeam Deum. Omnipotens Deus vos et prolem vestram semper in sua gratia custodiat.
 
 
-[0137C] {#pl.158.0137c}
+[137C] {#pl.158.137c}
 403
 EPISTOLA XCVIII 490 . ANSELMI AD GUILLELMUM EPISCOPUM WENTONIENSEM.
 Quod non possit nocere adversario comiti ob injurias sibi ab eodem illatas.
@@ -1061,14 +1060,14 @@ Nuntius vester causam vestram, pro qua ad nos missus est, reverendo domino et Pa
 ### EPISTOLA XCIX. MATHILDIS REGINAE ANGLORUM AD PASCHALEM II PAPAM.
 
 
-[0138C] {#pl.158.0138c}
+[138C] {#pl.158.138c}
 EPISTOLA XCIX. MATHILDIS REGINAE ANGLORUM AD PASCHALEM II PAPAM.
 Gratias agit pro litteris hortatoriis ad conjugem datis.
 Summo pontifici et universali papae PASCHALI, MATHILDIS, Dei gratia Anglorum regina, ita dignitatis apostolicae jura dispensare temporaliter, ut cum justitiae manipulis in perpetuae pacis gaudiis apostolico senatui mereatur ascribi perenniter.
 Sanctitatis vestrae sublimitati, o vir apostolice, etc. Vide in Paschali II, ad an. 1118 .
 
 
-[0138D] {#pl.158.0138d}
+[138D] {#pl.158.138d}
 404
 EPISTOLA C 495 ANSELMI AD ORDUVINUM.
 Gratulatur monacho suae famae studioso, quidque obtrectatoribus suis respondeat, suggerit.
@@ -1078,26 +1077,26 @@ Gratias ago dilectioni tuae quia sollicitus es de mea fama, et quaeris quid resp
 ### EPISTOLA CI. ANSELMI AD FRATRES CANTUARIENSES.
 
 
-[0139B] {#pl.158.0139b}
+[139B] {#pl.158.139b}
 EPISTOLA CI 497 . ANSELMI AD FRATRES CANTUARIENSES.
 Quo debeant esse animo Cantuarienses monachi in calamitatibus quas se absente tolerant.
 ANSELMUS archiepiscopus, fratribus et filiis charissimis in Christi Ecclesia Cantuariae Deo servientibus, salutem et benedictionem Dei, et suam, quantum potest.
 
 
-[0139C] {#pl.158.0139c}
+[139C] {#pl.158.139c}
 Scio desiderium vestrum et tribulationem quam in praesenti sustinetis, et quia majorem in futuro timetis. De qua re nullum vobis melius potest dari consilium quam ut penitus intendatis in Dei servitium. Sive enim vos probet Deus per tribulationem, sive corripiat, sive exerceat, semper ad haec debet respondere vestra ad bene vivendum instantia. Per hanc enim quam fortes sitis, et quam vere illum diligatis, monstratis; per hanc illum pacatis, per hanc exercitari ad majora proficitis, ut altiora dona mereamini sicut purgati. Cessent igitur in vobis vaniloquia, exstirpetur omnis detractio, suffocetur murmuratio, exstinguatur impatientia, evanescat inutilium curiositas, expellatur otiositas, annihiletur mussitatio, evacuetur indignatio, et pro qualibet offensione mentis quiescat commotio, eliminetur negligentia, exterminetur invidentia. Exsecrabile sit quidquid a vestris discordat, amabile sit quidquid monachicis institutionibus concordat; ferveat obedientia, et omnium virtutum, quae supradictis et aliis repugnant vitiis, studium et diligentia. Scrutetur unusquisque diligenter vitam suam secretam et publicam, et si invenit unde, festinet ad condignam satisfactionem, ne forte pro ejus culpa flagellet Deus totam congregationem. Saepe enim hoc faciunt divina judicia ut magna multitudo perturbetur unius culpa. Unde si nimis longum non esset, exempla plura proferri possent. Finem faciam hujus nostrae allocutionis, quia et plures ex vobis Scripturas intelligitis, et habetis dilectissimum fratrem nostrum dominum priorem Ernulfum 498 , qui haec et alia scit, et potest dicere vobis. Omnipotens Deus dignetur vos ab omnibus malis emendare, et faciat bonis omnibus abundare, et post hanc vitam in suo regno exsultare. Sit super vos Dei benedictio, et tribuat vobis omnium vestrorum peccatorum remissionem. Amen. Reditum nostrum ad vos quando futurus sit ad praesens nescio, sed spero in Deo quia non erit in vanum oratio vestra
 
 ### EPISTOLA CII. ANSELMI AD QUOSDAM MONACHOS APOSTATAS.
 
 
-[0140B] {#pl.158.0140b}
+[140B] {#pl.158.140b}
 EPISTOLA CII 499 . ANSELMI AD QUOSDAM MONACHOS APOSTATAS.
 Apostatas monachos in claustrum reversos monet ut non verecundia poenitentiam abjiciant.
 ANSELMUS archiepiscopus, fratribus et filiis charissimis WLFRICO, PHILIPPO, WILLELMO, salutem et benedictionem Dei et suam.
 Audivi quia persuasione serpentis antiqui, cujus astutia primos parentes nostros de paradiso ejecit, claustralem paradisum et religiosam conversationem, quantum ad vos, deseruistis, et valde dolui; sed consolatus sum et laetificatus, quia non clausit Deus vobis ostium paradisi, ne ultra in illud intraretis, sed potius vos misericorditer coegit, ut ad requiem relictam rediretis. Si autem pro hac misericordia quam vobis invitis fecit, gratias illi agitis, et non tantum coram omnibus ore, sed etiam coram Deo corde correctionem 500 promittitis, agam vobiscum gratias Deo, et omnem rancorem quem de culpa vestra concepi, expellam de corde meo. Moneo igitur vos, ut 501 filios meos, quatenus illam pravam et diabolicam voluntatem quam habuistis, poenitendo coram Deo de corde vestro penitus expellatis; neque occasione alicujus verecundiae postquam vos Deus ad se revocavit, mentem vestram indiscrete confundatis; sed sperantes in hoc quia Deus poenitentes benigne suscipit, in bona voluntate et amore vestri ordinis quiescatis. Solet enim contingere ut, quoniam diabolus, Deo miserante et servum suum defendente, non potest de eo quod incoepit perficere, ad aliam se convertat astutiam; et quem, sicut incoepit, dejicere nequit, dejiciat per immoderatae verecundiae impatientiam. Coram Deo tantum admiramini quomodo hoc velle potuistis, et erubescite, et coram hominibus ex bona conscientia confortamini, et confidite. Per bonam conversationem ostendite omnem pravam voluntatem alienam esse a vobis; et sic facietis ut nulla memoria sit aliis de hoc quod fecistis, et nulla prava suspicio de vobis. Omnipotens Deus vos et a praeteritis culpis absolvat, et in futuro sine fine ab omni peccato custodiat. Amen.
 
 
-[0141A] {#pl.158.0141a}
+[141A] {#pl.158.141a}
 405
 EPISTOLA CIII 502 . ANSELMI AD WARNERUM.
 Ut sanctum propositum non despiciat quod timore mortis incoepit, sed sancto amore in illo proficiat; eum curae ac consiliis Ernulphi prioris committit, consulitque ut legat suam ad Lanzonem epistolam.
@@ -1107,29 +1106,29 @@ Benedictus Deus in donis suis, et sanctus in omnibus operibus suis, qui te, fili
 ### EPISTOLA CIV. ANSELMI AD RAYNALDUM.
 
 
-[0141D] {#pl.158.0141d}
+[141D] {#pl.158.141d}
 EPISTOLA CIV 505 . ANSELMI AD RAYNALDUM.
 Solatur pium vexatum, qui episcopatum in quem invitus intrusus fuerat, pro veritate rejecit.
 ANSELMUS, archiepiscopus Cantuariae, RAYNALDO 506 , sapienter veritatem vanitati praeponenti, fortiter gloriam transitoriam pro honestate contemnenti, viriliter paupertatem superanti, salute et gratia Dei semper protegi et 507 confortari.
 
 
-[0142A] {#pl.158.0142a}
+[142A] {#pl.158.142a}
 Petit dilectio tua ut aliquam tibi mandem consolationem : quod ego libenter facio, quemadmodum te magis decere et 508 tibi coram Deo prodesse intelligo. Conscientia tua, virtus tua, perseverantia tua sit in conspectu Dei consolatio cordis tui. Fortiter egisti, quando episcopatum, in quem non secundum Deum invitus intrusus es, pro veritate rejecisti. Non intendat cor tuum ut hoc Deus tibi praemium virtutis retribuat quod pro veritate contempsisti. Pretiosior est valde virtus quam servasti quam quod pro illa respuisti. Valde igitur decoloras pulchritudinem tuam coram Deo, si quod vile et transitorium est, in praemium et consolationem exspectas ab eo. Non dico quod episcopatum habere non debeas, aut illum non merueris, sed moneo ut in conscientia tua de gratia in qua te Deus stare fecit, gaudeas, et tribulationem et consolationem tuam solius Dei dispositioni committas. Memento quod Spiritus sanctus dicit : Exspecta Dominum, viriliter age, et confortetur cor tuum, et sustine Dominum (Psal. XXVI, 14). Cum sentis necessitates et paupertates circa te fervere, tunc certus esto Deum gratiam suam tibi multipliciter augere. Hanc desidero esse consolationem tuam, in hoc desidero ut confirmes spem tuam. Tunc educet Dominus quasi lumen justitiam tuam, et judicium tuum, tanquam meridiem (Psal. XXXVI, 6). Quia nescio quid Deus de me dispositurus sit, nihil ex me in consolationem audeo promittere, sed voluntatem meam quam mihi Deus dedit et tu meruisti, possum ostendere. Certe si, Deo dante, aliquando opportunitatem habuero, et secundum corpus et secundum animam tibi prodesse desidero. Omnipotens Deus continua sua te protectione et consolatione gaudere faciat, frater mi charissime. Amen.
 
 ### EPISTOLA CV. AD GUILLELMUM WINTONIENSEM EPISCOPUM.
 
 
-[0142C] {#pl.158.0142c}
+[142C] {#pl.158.142c}
 EPISTOLA CV. AD GUILLELMUM WINTONIENSEM EPISCOPUM.
 Hortatur eum ut qua coeperat animi firmitate in ecclesiasticarum sanctionum observatione perseveret.
 ANSELMUS archiepiscopus dilecto dilectori suo GUILLELMO, Wintoniensi episcopo, salutem et in omnibus gratia Dei custodiri.
 
 
-[0142D] {#pl.158.0142d}
+[142D] {#pl.158.142d}
 Quamvis per gratiam Dei de vestra confidam constantia, tamen quia indesinenter desidero ut nunquam a rectitudine flectamini, sed semper ad meliora proficiatis, ex abundantia cordis delectat me dilectionem vestram exhortari. Omnes qui contra sinceritatem honestatis et justitiae suggerunt, venenosi serpentes sunt, filii serpentis antiqui. Rogo igitur vos, ut dilectum amicum, et consulo, ut filio charissimo, ut si quis hujusmodi vobis aliquid contra consilium Dei consulere voluerit, nunquam tantum insibilet auribus vestris promittendo, minando, blandiendo, rogando, ut mentem vestram invenenet persuadendo. Vos scitis quia Dominus reprobat consilia principum, consilium autem Domini manet in aeternum. Hoc ideo dico quia non dubito antiquum hostem quem fortiter in rectitudine perseverando confudistis, multimodis astutiis inquirere quomodo statum et famam vestrae honestatis possit subvertere, et laudem quam, Deo adjuvante, adepti estis, in derisum, quod Deus avertat, convertere. Nihil nominatim vobis unde caveatis, significo, quia nihil quod aliquatenus honestatem decoloret, coram Deo parvipendendum existimo. Omnipotens Deus sic vitam vestram semper et ubique in omnibus protegat et muniat, ut nullo modo aliquis hostis vester de aliquo naevo pulchritudinis vestrae rideat. Amen.
 
 
-[0143B] {#pl.158.0143b}
+[143B] {#pl.158.143b}
 406
 EPISTOLA CVI 509 . ANSELMI AD GUNTERIUM CANONICUM S. QUINTINI.
 Eum licet quietis amantissimum, tamen, si electus est, debere fratribus ver obedientiam servire et abbatis onus subire.
@@ -1139,7 +1138,7 @@ Sicut audio, cum fratres vestri Bellovacenses canonici Ecclesiae Sancti Quintini
 ### EPISTOLA CVII. ANSELMI AD MATHILDEM REGINAM ANGLORUM.
 
 
-[0144A] {#pl.158.0144a}
+[144A] {#pl.158.144a}
 EPISTOLA CVII. ANSELMI AD MATHILDEM REGINAM ANGLORUM.
 De benevolo reginae erga se animo.
 Dominae et filiae in Deo dilectae MATHILDI, reginae Anglorum, ANSELMUS, archiepiscopus Cantuariae, salutem et benedictionem Dei, et suam, quantum potest, et fideles orationes cum servitio.
@@ -1148,19 +1147,19 @@ In litteris suis celsitudo vestra tantum me laetificavit quantum de se bonam spe
 ### EPISTOLA CVIII. ANSELMI AD FARMANNUM, ORDUVINUM ET BENJAMIN.
 
 
-[0144C] {#pl.158.0144c}
+[144C] {#pl.158.144c}
 EPISTOLA CVIII 514 . ANSELMI AD FARMANNUM, ORDUVINUM ET BENJAMIN.
 Cur eis non possit concedere ut ad ipsum veniant. Singulis autem eorum difficultatibus respondet.
 
 
-[0144D] {#pl.158.0144d}
+[144D] {#pl.158.144d}
 ANSELMUS archiepiscopus charissimis filiis FARMANNO, ORDUVINO et BENJAMIN, salutem et benedictionem Dei, et suam.
 Scio, filii charissimi, quia dilectionis abundantia facit vos desiderare meam praesentiam, ut et quod corde geritis, sicut filii patri, aperiatis, et consilium singulis angustiis vestris accipiatis. Sed, quamvis bonum sit habere bonum zelum et laudabilem, tamen si non est secundum scientiam, non est Deo acceptabile. Vultis habere a me licentiam ut ad me veniatis, sed pro certo verum est quia difficilius, imo impossibilius hoc est, quam vos 515 cognoscatis; via nimis longa, gens extranea, iter periculosum; monachi de eadem terra capiuntur, male tractantur, equi, et si quid habent, auferuntur. Pecunia magna necessaria, labor gravis, exordinationes multae; utilitas non adeo magna, ut alii me non judicent reprehensibilem, si ad hunc assensum exhibeo me facilem. Si mala quae fiunt in Anglia et in Ecclesia, quae videtis et auditis, mihi vultis notificare, satis scio, nequeo corrigere; Deo dicite, et ut ipse corrigat exspectando orate. Si consilium de animabus vestris vultis quaerere, habetis vobiscum venerabilem fratrem et filium nostrum dominum priorem Ernulfum, virum spiritualem, in quo et bona voluntas, gratia Dei, abundat, et sapientia; quem vobis pro me, quasi alterum me, dimisi. Ad illum quasi ad me recurrite, illi velut mihi vos credite 516 ; illum, sicut me, suscipite. Hoc etiam concedo de 517 domino episcopo Gondulfo, si quis voluerit. Tibi dico, fili Farmanne, qui ideo petis licentiam alibi conversandi, quia in tot perturbationibus animam tuam salvare nequis, ut dicis, non decet ut quandiu vos non possum regere nec colligere, incipiam vos dispergere. Non ergo est consilium ut aut tu hoc petas, aut ego faciam. Denique si uni aut duobus concedo, aut exire de Ecclesia, ut alibi conversetur; aut exire de regno, ut ad me veniat, tot sunt qui similem habent causam, ut non sine magno scandalo, aut sine magna dissolutione fieri possit. Habeat igitur, qui hoc vult, eam discretionem et patientiam quam habent alii, ut pariter in patientia vestra possideatis 407 animas vestras. Tibi quoque fili Benjamin, qui sine me 518 adjuras terribiliter, et obtendis perditionem animae tuae, ostendo ut illi cujus animae debeo et volo consulere, quia tam indiscretam rem non debuisti facere, neque animae meae et animae tuae tam grave periculum opponere. Cum enim animam impellis, quantum in te est, in tantum periculum, certus esto quia non est hoc animae tuae salubre consilium. Quod petis nulla ratione fieri potest. Indiscreta et inordinata temeritate forsitan fieri posset. Non enim est rationabile sequi quocunque nos impetus animi, etiam bona intentione, impellit sine discretione. Nequeo intelligere animam tuam in periculo esse perditionis si mecum loqui non potes. Nam si essem ubi nullatenus accedere posses in hoc mundo, aut in altera vita, non tamen de salute animae tuae tibi desperandum esset. Precor igitur et consulo, fili charissime, ut sustineas sine scandalo animae tuae Dei dispositionem; et secundum quod vides eum nos et quae ad nos pertinent, ordinare, stude te ipsum, sicut discretus et qui spem habet in Deo, salvare. De hoc quod tu, frater et fili Orduvine 519 , obtendis mihi quia non redeo in Angliam, scito quia non fugio mortem, non abscisiones membrorum, non quaelibet tormenta, sed peccatum et ignominiam Ecclesiae Dei, et maxime Cantuariensis. Si enim ita rediero ut apertum non sit quia rex me spoliare, et res Ecclesiae mihi commissas invadere, sicut fecit, non debuit, confirmabo pravam, imo servilem et pessimam consuetudinem mihi et posteris meis, meo exemplo, quod Deus avertat a me. Nisi ergo peccatum suum cognoscere, et Deo satisfacere de hoc quod in me peccavit et peccat, voluerit 520 ; ut nec ipse, nec successor ejus mihi aut successoribus meis, meo exemplo, dicere possit se hoc facere per consuetudinem nullatenus intelligo, neque aliquis rationabilis intellectus, quomodo ei concordare, aut ad eum redire possim ad honorem Dei, et Ecclesiae nostrae, et salutem animae meae. Si fit mihi quod fieri debet, faciam quod debeo ad honorem Dei. Pax Domini quae exsuperat omnem sensum, custodiat corda vestra, et intelligentias vestras (Philip. IV, 7) .
 
 ### EPISTOLA CIX. ANSELMI AD HENRICUM REGEM ANGLORUM.
 
 
-[0146C] {#pl.158.0146c}
+[146C] {#pl.158.146c}
 EPISTOLA CIX. ANSELMI AD HENRICUM REGEM ANGLORUM.
 Corripit regem quod pecuniam inique exigeret a presbyteris Angliae violatoribus concilii Londinensis ab Anselmo habiti, cum hanc culpam vindicare non pertineat nisi ad episcopos.
 HENRICO, suo charissimo domino, gratia Dei regi Anglorum, ANSELMUS, archiepiscopus Cantuariae, fideles orationes cum fideli servitio.
@@ -1169,19 +1168,19 @@ Ad me pertinet, si audio quod faciatis aliquid quod animae vestrae non expediat,
 ### EPISTOLA CX. ANSELMI AD ERNULFUM PRIOREM ET FRATRES CANTUARIENSES.
 
 
-[0147B] {#pl.158.0147b}
+[147B] {#pl.158.147b}
 EPISTOLA CX 522 . ANSELMI AD ERNULFUM PRIOREM ET FRATRES CANTUARIENSES.
 Excusat se quod tardius eos certiores fecerit de conventu inter se et regem, in quo rex revestivit eum de archiepiscopatu, rebus Ecclesiae Cantuariensis omnibus restitutis. Nec tamen Anselmus in Angliam intrare vult donec legatus regis Roma redierit. Interim reddita usus potestate privat omni beneficio ecclesiastico omnes sacerdotes qui feminas tenebant. Et comiti de Mellento, qui Ecclesiae suum favorem promiserat, ecclesiae introitum permittit.
 
 
-[0148A] {#pl.158.0148a}
+[148A] {#pl.158.148a}
 ANSELMUS archiepiscopus, fratribus et filiis charissimis, domno priori ERNULFO, et aliis sub illo Deo famulantibus in Christi Ecclesia Cantuariae, salutem et benedictionem Dei, et suam, quantum potest.
 Quod tam diu distuli scribere vobis, de hoc quod convenit inter regem et me in vigilia festivitatis sanctae Mariae Magdalenae, non fuit negligentia, sed opportunitatis, quam monstrare opus non est, absentia 523 . Scitote quia rex me revestivit de archiepiscopatu nostro, et promittit se redditurum quod de nostris redditibus hactenus accipit. Quod ipse cum magna laetitia et bona voluntate se ostendit facere; et omnes qui cum eo sunt, se clamant inde gaudere. Sperat enim rex inter dominum papam et se tantam concordiam ante diem Nativitatis Domini futuram, ut ego utrique possim in Anglia concordare sine offensione. Qua de re ipse legatum suum Romam mittere disponit, ut ante nominatum terminum rei certitudinem accipere possit. Sed quoniam res nondum est in ea pacis et concordiae inter eos certitudine solidata, ut sine dubietate, si modo in Angliam intravero, confidam me in pace ibi remansurum, elegi potius ad tempus extra Angliam manere, donec legatus praefatus redeat Roma (ita ut interim et res archiepiscopatus in mea sint potestate, et homines nostri sint in quiete), quam ad praesens me in ambiguitatem 524 ingerere, ne forte iterum per discordiam implacabilem necesse sit me de Anglia exire. Equidem existimo hanc mei reditus dilationem nullatenus nocituram ad perfectam concordiam quam speramus futuram. De presbyteris, et quibus rex praecipit ut et ecclesias et feminas habeant, sicut tempore patris sui et Lanfranci archiepiscopi habuerunt, et quia rex me resarcivit de toto archiepiscopatu, et quia tempore patris ejus et ejusdem archiepiscopi in concilio prohibitum est tam exsecrabile conjugium, fiducialiter ea, quam ex archiepiscopatu habeo, auctoritate praecipio non solum in archiepiscopatu, sed etiam per totam Angliam, ut omnes sacerdotes qui 408 feminas tenuerint, ecclesiis et omni ecclesiastico beneficio priventur. Dominus papa nuper mandavit comiti de Mellento salutem et benedictionem suam, hac videlicet conditione si libertati Ecclesiae voluerit favere, cui hactenus visus est resistere. Sin autem ab introitu ecclesiae tantum illum arcebat, sicut fecerat prius de illo et de aliis complicibus ejus consiliariis regis, in litteris quarum exemplar misi vobis. Sed quoniam idem comes promisit mihi se conaturum ut rex papae praeceptis odediat, permisi ei introitum ecclesiae, a quo detinebatur. De aliis vero nec aliquis nominatur in praefatis litteris, nec ego ullum certe possum nominare; et omnes, sicut audio, ad concordiam inter papam et regem nituntur. De his qui investituras acceperunt, et de consecrantibus eos, nulla est mutata sententia. Gratias agimus Deo quia vos, domine prior, sicut mandastis, de aegritudine vestra convalescitis, et oramus Deum ut vos in integram sanitatem restituat. Omnipotens Deus vos semper sua gratia protegat, semper ad meliora crescere faciat, fratres et filii charissimi.
 
 ### EPISTOLA CXI. ANSELMI AD HENRICUM REGEM ANGLORUM.
 
 
-[0149C] {#pl.158.0149c}
+[149C] {#pl.158.149c}
 EPISTOLA CXI 525 . ANSELMI AD HENRICUM REGEM ANGLORUM.
 Non displicere sibi longiorem regii legati moram ultra datum tempus Romae factam, sed suam a grege diuturniorem absentiam : maxime cum rex nullum praestituat terminum.
 Suo charissimo domino HENRICO, glorioso regi Anglorum, ANSELMUS, archiepiscopus Cantuariae, fidele servitium cum orationibus.
@@ -1190,39 +1189,39 @@ Quia vestra magnitudo me in suis litteris tam honorifice, tanto bonae voluntatis
 ### EPISTOLA CXII. ANSELMI AD GUNDULFUM EPISCOPUM, ERNULFUM PRIOREM, ETC.
 
 
-[0150B] {#pl.158.0150b}
+[150B] {#pl.158.150b}
 EPISTOLA CXII. ANSELMI AD GUNDULFUM EPISCOPUM, ERNULFUM PRIOREM, ETC.
 Confirmat anathema in presbyteros feminas habentes juste a suo archidiacono pronuntiatum.
 ANSELMUS archiepiscopus, reverendo GUNDULFO episcopo, et ERNULFO priori, et archidiacono Cantuariensi WILLELMO, et omnibus in sua parochia religionem sui ordinis amore Dei servantibus, salutem.
 
 
-[0150C] {#pl.158.0150c}
+[150C] {#pl.158.150c}
 Nuper relata est mihi Deo exsecrabilis et omnibus Christianis odibilis superba quorumdam (qui se sacerdotes nominant) praesumptio. Scripsit namque mihi archidiaconus noster Willelmus quia nonnulli presbyteri, qui sub ejus sunt custodia, iterum repetentes prohibitas feminas in immunditiam, a qua salubri consilio et jussione abstracti fuerunt, se revolverunt. Quod cum idem archidiaconus vellet corrigere, omnino ejus monitionem et susceptibilem jussionem nefanda superbia contempserunt. Qui convocatis secum pluribus religiosis et obedientibus sacerdotibus, superbos et inobedientes gladio dignae excommunicationis percussit. Quam excommunicationem bestiali insania contemnentes, ministerium sanctum polluere, quantum in ipsis est, non formidant. Quapropter ego Anselmus, quamvis peccator, archiepiscopus, ea auctoritate quam mihi dedit per archiepiscopatum Deus Pater, et Filius, et Spiritus sanctus, confirmo eamdem excommunicationem, quam fecit idem archidiaconus, usque ad satisfactionem ejus judicio suscipiendam.
 
 ### EPISTOLA CXIII. ANSELMI AD GUARNERIUM.
 
 
-[0151A] {#pl.158.0151a}
+[151A] {#pl.158.151a}
 EPISTOLA CXIII 530 . ANSELMI AD GUARNERIUM.
 Eum laudat ob sanctum paterni reditus desiderium, simulque monet esse ordinis observantissimum.
 ANSELMUS archiepiscopus, GUARNERIO, fratri et filio charissimo, salutem et benedictionem Dei, et suam
 Pro dilectione quam in litteris tuis erga me intellexi, et pro desiderio reditus mei gratias ago tibi, sicut fratri et filio dilecto. Reditum quidem, Deo annuente, non differam, quando ipso disponente intelligam me illum posse rationabiliter facere. Te autem, et illum eujus animae curam Deus mihi commendavit, studiose moneo, ut non sis negligens ordinem quem accepisti 531 discere et custodire, sed sis intentus todo corde ad ea quae pertinent ad perfectionem monachi proficere. Verum enim est quia si monachas novitius in suo proposito fuerit tepidus, aut vix, aut nunquam in religione monachica erit fervidus. Qualem igitur te desideras inveniri in diebus obitus tui, talem te quotidie stude exhibere; et semper quasi eras moriturus, hodie te praepara ad reddendam rationem vitae tuae, et sic de virtute in virtutem proficies. Dominus te dirigat et custodiat.
 
 
-[0151B] {#pl.158.0151b}
+[151B] {#pl.158.151b}
 409
 EPISTOLA CXIV 532 . ANSELMI AD HENRICUM REGEM ANGLORUM.
 Ad regem mittit Gislebertum Beccensem, cui tuto possit credere sibi renuntianda. Paschalem pronuntiat canonice electum, et alterum esse sedis apostolicae invasorem.
 HENRICO, charissimo domino 533 suo, gratia Dei regi Anglorum, ANSELMUS archiepiscopus Canturiae, fidele servitium cum orationibus.
 
 
-[0151C] {#pl.158.0151c}
+[151C] {#pl.158.151c}
 Praecepit mihi celsitudo vestra in litteris suis quatenus sibi aliquem de familiaribus nostris mitterem, cui familiariter credere posset ea quae mihi mandare vellet. Mitto igitur fratrem nomine Gislebertum, monachum Beccensem, familiarem meum, cui sicut 534 mihi credere potestis quod mihi mandare placuerit. Qui etiam notificabit vobis quomodo dominus Balduvinus 535 et Willelmus jam iter Romae ingressi fuerant, quando vestram suscepi epistolam; et quod audivimus de apostolico Paschali, et de illo qui sedem ejus per rapinam dicitur invasisse. Hoc tantum dico quia apostolicus Paschalis secundum Deum ecclesiastice est electus, et per totam Ecclesiam catholicam jam susceptus et confirmatus. Ille vero invasor, de quo fama est, nullam habet electionem aut susceptionem, nisi a filiis diaboli inimicis Ecclesiae Dei. Quapropter exspectamus ut super eum cadat, si nondum cecidit 536 , quod dixit Dominus : Omnis plantatio, quam non plantavit Pater meus coelestis, eradicabitur (Matth. XV, 13) . Nec moveri debet aliquis Christianus, si persecutionem patitur Ecclesia Christi, quod idem ipse passus est, et eamdem Ecclesiam passuram praedixit : In mundo, inquiens, pressuram habebitis (Joan. XVI, 33 ) ; quam confortat subjungens : Sed confidite, ego vici mundum 537 (Ibid.). Omnipotens Deus sic vos faciat in hac vita regnare super Anglos ut in futura regnetis inter angelos.
 
 ### EPISTOLA CXV. ANSELMI AD G . . . ABBATEM.
 
 
-[0152A] {#pl.158.0152a}
+[152A] {#pl.158.152a}
 EPISTOLA CXV 538 . ANSELMI AD G . . . ABBATEM.
 Electo in episcopum consulit ut servata obedientia animus ejus tantum onus fugiat. Iis vero qui hunc elegerunt, consulit ut ipsum quia dignior est, cogant ad onus suscipiendum.
 Domino et Patri charissimo, reverendo abbati G. frater ANSELMUS, semper quae Deo placita sunt velle et facere.
@@ -1231,7 +1230,7 @@ Dignatur vestra prudentia meae parvitatis scire consilium de re de qua agitur; u
 ### EPISTOLA CXVI. ANSELMI AD ODONEM.
 
 
-[0152C] {#pl.158.0152c}
+[152C] {#pl.158.152c}
 EPISTOLA CXVI 540 . ANSELMI AD ODONEM.
 Ipsum ad purioris vitae genus sectandum, jam accensum magis accendit. Vota eundi Romam vel Hierosolymam complentur in professione monastica.
 Domino et fratri in Christo dilecto, ODONI, frater ANSELMUS salutem.
@@ -1240,19 +1239,19 @@ Si vestra dilectio, adhuc amore mundi gravata, spinosis sollicitudinibus divitia
 ### EPISTOLA CXVII. ANSELMI AD ERNULFUM PRIOREM ET WILLELMUM ARCHIDIACONUM.
 
 
-[0153B] {#pl.158.0153b}
+[153B] {#pl.158.153b}
 EPISTOLA CXVII 542 . ANSELMI AD ERNULFUM PRIOREM ET WILLELMUM ARCHIDIACONUM.
 Ut Robertum, relicto Judaismo, amplectentem Christianismum perbenigne excipiant et juvent.
 ANSELMUS archiepiscopus, domno priori ERNULFO 543 , et archidiacono WILLELMO, salutem et 544 benedictionem Dei.
 
 
-[0154A] {#pl.158.0154a}
+[154A] {#pl.158.154a}
 Intimo cordis affectu mando vobis et precor religionem vestram ut ea hilari pietate et pia hilaritate qua omnes Christiani debent occurrere et subvenire de Judaismo ad Christianitatem fugienti, curam 545 habeatis hujus Roberti, ne ulla indigentia vel occasione, quam avertere possimus 546 , cogatur poenitere, qui propter Christum parentes suos et legem eorum reliquerit. Valde enim ignominiosum est Christianis, et maxime religiosis personis, ut hoc negligentia et duritia sua fieri patiantur in praesentia sua. Ordinate itaque vos, domne prior, de eleemosyna, non per servientes (qui plus quaerunt quae sua sunt quam quae Dei sunt), sed per monachum eleemosynarium; et vos, domine Willelme, ex his quae mihi ex archidiaconatu servare debetis, quatenus ille cum familiola sua nullam duram patiatur indigentiam, sed gaudeat se de perfidia transiisse ad veram fidem; et probet ex ipsa nostra pictate quia fides nostra propinquior est Deo quam Judaica. Malo enim, si necesse esset, totum in hoc expendi quidquid de archidiaconatus redditibus me contingit, et multo etiam majora, quam ut iste qui ad nos quasi ad servos Dei et veros Christianos de manibus diaboli fugit, misere vivat inter nos. Iterum precor et obsecro ut ostendatis in eos vos habere Christianam pietatem et Christianitatis amorem, valde enim laedit cor meum indigentia illius, sive in victu, 410 sive in vestitu. Facite igitur ut cor meum ab hac laesione quiescat, si illam 547 non amatis. Valete.
 
 ### EPISTOLA CXVIII. ANSELMI AD ALFERUM PRIOREM ET MONACHOS SANCTI EADMUNDI.
 
 
-[0155B] {#pl.158.0155b}
+[155B] {#pl.158.155b}
 EPISTOLA CXVIII 548 . ANSELMI AD ALFERUM PRIOREM ET MONACHOS SANCTI EADMUNDI.
 Invictum in adversis animum laudat. Et ut priori sua peccata confiteantur, et omni custodia servent cor suum, adhortatur.
 ANSELMUS archiepiscopus, dilectis filiis et fratribus domno ALFERO priori, et aliis servis Dei in coenobio Sancti Eadmundi sub illo conversantibus, salutem et benedictionem Dei, et suam 549 quantum valet.
@@ -1261,7 +1260,7 @@ Gratias ago Deo et vobis pro constantia et patientia vestra, quam habetis in tri
 ### EPISTOLA CXIX MATHILDIS REGINAE ANGLORUM AD ANSELMUM.
 
 
-[0156A] {#pl.158.0156a}
+[156A] {#pl.158.156a}
 EPISTOLA CXIX 553 MATHILDIS REGINAE ANGLORUM AD ANSELMUM.
 Quanti faciat Anselmi litteras. Quodque Edulpho abbatiam Malmesberiae 554 concesserit, salvis omnibus archiepiscopi juribus.
 Domino suo et Patri reverendo pariter et colendo, ANSELMO, Cantuariensi archiepiscopo, MATHILDIS regina, devota sanctitatis ejus ancilla, cum Christo suo salutem.
@@ -1270,29 +1269,29 @@ Quoties epistolari beneficio vestrae mihi sanctitatis municipium impertitis, tot
 ### EPISTOLA CXX. ANSELMI AD MATHILDEM.
 
 
-[0156C] {#pl.158.0156c}
+[156C] {#pl.158.156c}
 EPISTOLA CXX 559 . ANSELMI AD MATHILDEM.
 
 
-[0156D] {#pl.158.0156d}
+[156D] {#pl.158.156d}
 Edulphum confirmare in abbatem noluit, quia scyphum ad eum cum litteris per legatos miserat.
 Dominae, filiae charissimae, gloriosae reginae, MATHILDI, ANSELMUS, archiepiscopus Cantuariae, fidele servitium cum orationibus.
 
 
-[0157A] {#pl.158.0157a}
+[157A] {#pl.158.157a}
 Noverit excellentia vestra, dilectissima domina, quia de abbatia 560 Malmesberiensi, et de fratre illo de quo mihi mandastis, libenter confirmarem voluntatem vestram, si possem. Vos enim, quantum ad vos spectat, bene et secundum Deum fecistis quod inde fecistis, sed fecit ipse in hoc quiddam valde insipienter quod facere non debuit. Nam per eosdem legatos qui mihi litteras vestras et aliorum de suo negotio attulerunt, misit mihi scyphum unum. Quem quidem scyphum nullatenus retinere volui, sed inde dolui, quia non video quomodo in hoc possit a culpa excusari. Omnipotens Deus dirigat omnes actus vestros in beneplacito suo, et defendat vos ab omni malo. Amen.
 
 ### EPISTOLA CXXI. GERARDI EBORACENSIS ARCHIEPISCOPI, ROBERTI CESTRENSIS, HEREBERTI NORWICENSIS, RADULFI CICESTRENSIS, SAMSONIS WIGORNIENSIS ET WILELLMI WINTONIENSIS ELECTI AD ANSELMUM.
 
 
-[0157B] {#pl.158.0157b}
+[157B] {#pl.158.157b}
 EPISTOLA CXXI 561 . GERARDI EBORACENSIS ARCHIEPISCOPI, ROBERTI CESTRENSIS, HEREBERTI NORWICENSIS, RADULFI CICESTRENSIS, SAMSONIS WIGORNIENSIS ET WILELLMI WINTONIENSIS ELECTI AD ANSELMUM.
 Anselmum in Angliam invitant, pollicentes opem suam.
 Patri dilectissimo ANSELMO, Cantuariensi archiepiscopo 562 , GERARDUS, Eboracensis archiepiscopus, et ROBERTUS Cestrensis, et HEREBERTUS Norwicensis, et RADULFUS Cicestrensis, et SAMSON Wigorniensis, et WILLELMUS Wintoniensis electus, salutem.
 Sustinuimus pacem, et ipsa longius recessit; quaesivimus bona, et invaluit turbatio. Viae Sion lugent, quia eas conculcant incircumcisi. Templum moeret, quia intra sancta sanctorum et ad ipsam aram irruperunt laici. Exsurge, ut olim senex ille Mathatias, habe in 563 filiis tuis virtutem; vide strenuitatem Jonathae, prudentiam Simonis. Hi tecum praeliabuntur praelium Domini; et si ante nos appositus fueris ad patres tuos, de manu tua suscipiemus haereditatem laboris tui. Sed jam non est tibi pigritandum; ut quid enim peregrinaris, et oves tuae sine pastore pereunt ? Jam apud Deum nulla tibi remanet excusatio. Te enim non solum subsequi, sed et perire, si jusseris, parati sumus. Veni ergo ad nos, veni cito, vel 564 nos, aut ex nobis aliquos ad te venire jube; ne cum sejuncti a te sumus, in sinistram te partem inclinent eorum consilia qui sua quaerunt. Nos enim jam in hac causa non quae nostra sunt, sed 565 quae Dei sunt, quaerimus.
 
 
-[0158B] {#pl.158.0158b}
+[158B] {#pl.158.158b}
 411
 EPISTOLA CXXII. ANSELMI AD EPISCOPOS SUOS.
 De Ecclesiae Anglicanae et episcoporum miseria dolet laetaturque de ope ab eisdem sibi promissa.
@@ -1302,7 +1301,7 @@ Condoleo et mente compatior tribulationibus quas vos et Ecclesiae Angliae sustin
 ### EPISTOLA CXXIII. AD HUGONEM ARCHIEPISCOPUM LUGDUNENSEM.
 
 
-[0159C] {#pl.158.0159c}
+[159C] {#pl.158.159c}
 EPISTOLA CXXIII 566 . AD HUGONEM ARCHIEPISCOPUM LUGDUNENSEM.
 Rogat firmari se prudentibus archiepiscopi responsis.
 Suo domino et Patri HUGONI, reverendo archiepiscopo Lugdunensi, matri Ecclesiae sincere diligendo, ANSELMUS, servus Ecclesiae Cantuariensis, quod altius et quod melius valet intelligere.
@@ -1311,70 +1310,70 @@ Quid fecerim postquam a paternitatis vestrae amabili praesentia discessi, quidve
 ### EPISTOLA CXXIV. HUGONIS LUGDUNENSIS ARCHIEPISCOPI AD ANSELMUM. Respondet ad praecedentem.
 
 
-[0160B] {#pl.158.0160b}
+[160B] {#pl.158.160b}
 EPISTOLA CXXIV 569 . HUGONIS LUGDUNENSIS ARCHIEPISCOPI AD ANSELMUM. Respondet ad praecedentem.
 Optabili et totis visceribus amabili Patri suo et domino ANSELMO, venerabili Anglorum episcopo, HUGO, Lugdunensis Ecclesiae servus, divinae protectionis continuam consolationem.
 Meminit sanctitas vestra, reverende Pater, nos semper desiderasse, et si secundum Deum fieri posset, vobis consuluisse ut commissam vobis Anglicae Ecclesiae curam reciperetis, et tam gravis oneris jugo, pro communi commissi vobis gregis salute, obedientiae collum subdere non recusaretis. Nunc igitur ex domini Balduvini 570 relatione comperio quod illud propter quod assequendum tantopere hactenus laborastis, et non solum vestra, sed et vos ipsum exposuistis, per Dei gratiam jam tandem ex magna parte assecuti estis. Ut ad illud quod restat sperandum animari possitis, consulendo precamur, et precando sanctitati vestrae consulimus ut apostolico praecepto obedire non dissimuletis, ne sententiam vestram pluris faciendo quam apostolicam auctoritatem, non solum saeculo et regno, verum etiam Ecclesiae et sacerdotio resistere judicemini. Licet enim in Anglicae Ecclesiae agro aliud semen supra petram, aliud secus viam, aliud vero cadat inter spinas, sed et bona terra invenitur in eo quae suscepto praedicationis vestrae semine fructum afferet in patientia. Sed, me miserum ! quoniam ipse auctor et incensor fio desolationis meae, qui unicum solamen et gaudium meum, et animae meae post Deum vitam removere contendo a conspectu oculorum istorum, quos jam inaniter 571 gestare videor, dum id quo gratius frui solebant, videlicet dulcissimi Patris mei praesentiam, non solum eis videre 572 , sed etiam ulterius se visuros sperare non relinquitur. Sed absit ut pro temporali commodo meo generali tot tantorumque 573 saluti invideam, imo non quae mea sunt, sed quae Jesu Christi quaeram 574 . Habe me igitur, beatissime Pater, in sinu memoriae tuae, quandoquidem mihi non conceditur inspicere vultum praesentiae tuae. Optamus semper bene valere, et salutis nostrae curam gerere.
 
 
-[0161A] {#pl.158.0161a}
+[161A] {#pl.158.161a}
 412
 EPISTOLA CXXV 575 . ANSELMI AD EULALIAM ABBATISSAM.
 Gratissimas habet antistae filiarumque preces. Et ut obedientes et in minimis fideles sint, adhortatur.
 ANSELMUS archiepiscopus, reverendae abbatissae, EULALIAE et filiabus ejus, salutem.
 
 
-[0161B] {#pl.158.0161b}
+[161B] {#pl.158.161b}
 Gratias ago religiosae dilectioni vestrae quia pro me orastis quandiu extra Angliam fui in exsilio, desiderantes reditum meum; nunc autem desiderantius rogo ut oretis quatenus fructuosus sit reditus meus. Hoc volo ut sciatis, quia dilectio mea erga vos, ex quo vos cognovi et vivit, et perseverat, et quandiu vivam, Deo dante, perseverabit. Quapropter ipsa eadem dilectione manente, quamvis non egeatis, aliquid tamen vobis scribam unde me vos diligere et curam vestri habere cognoscatis. Vos, sorores dilectae, et filiae meae, hortor et moneo quatenus matri vestrae subjectae et obedientes sitis, non tantum ad humanum oculum, sed etiam ad oculum Dei, cui nihil est secretum. Tunc autem est vera obedientia, quando voluntas subjecti obedit voluntati praelati ut ubicunque sit subjectus, hoc velit quod intelligit velle praelatum, quod non sit contra voluntatem Dei. Congregatio vestra templum Dei debet esse; et templum Dei sanctum est. Si ergo sancte vivitis, ut spero, templum Dei estis. Sancte autem vivitis, si ordinem et propositum vestrum diligenter custoditis; diligenter vero hoc facitis, si minima non contemnitis. Vestrum enim propositum semper debet niti ad perfectum, et toto corde horrere defectum. Scriptum est enim: Qui modica despicit, paulatim decidet (Eccli. XIX, 1.) Qui autem decidit, non proficit. Proinde 576 si vultis proficere, et horretis deficere, nolite modica despicere: utique sicut verum est, qui modica despicit, paulatim decidet, ita 577 verum est quia qui modica non despicit, paulatim proficit. Nolite putare aliquod peccatum esse parvum; quamvis aliud alio sit majus. Nihil enim quod fit per inobedientiam, quae sola ejecit hominem de paradiso, parvum dici debet. Quod enim peccatum parvum erit, si testante Veritate, qui irascitur fratri suo reus erit judicio, et qui dixerit, raca, reus erit concilio; et qui dixerit, fatue, reus erit gehennae ignis. Rogo igitur, filiae charissimae, ut nihil negligatis, sed opera vestra et corda vestra sicut in 578 conspectu Dei custodire semper studeatis. Pacem inter vos habete, quia in pace factus est locus Dei, et pax multa diligentibus legem Dei, et non est illis scandalum 579 . Corde et ore vobis benedictionem et absolutionem Dei oro; et meam, si quid valet, quantum possum, do et mando. Valete.
 
 ### EPISTOLA CXXVI. ANSELMI AD HENRICUM ANGLORUM REGEM.
 
 
-[0162B] {#pl.158.0162b}
+[162B] {#pl.158.162b}
 EPISTOLA CXXVI 580 . ANSELMI AD HENRICUM ANGLORUM REGEM.
 Quod translatio episcopi non debeat fieri sine consensu archiepiscopi et episcoporum provinciae, et cum magna consideratione et auctoritate apostolica.
 
 
-[0162C] {#pl.158.0162c}
+[162C] {#pl.158.162c}
 Suo charissimo domino HENRICO, Dei gratia Anglorum regi et duci Northmanorum, ANSELMUS archiepiscopus, fidele servitium cum orationibus.
 Mandavit mihi dignatio vestra per electum episcopum Wintoniensem ut sibi scriberem utrum dominus 581 Hervaeus episcopus Bancorensis possit constitui episcopus in Ecclesia Luxoviensi 582 . Hoc utique facile fieri non intelligo. Sicut enim nullus episcopus sacrari debet alicui Ecclesiae sine assensu et consilio archiepiscopi et aliorum episcoporum totius provinciae, ita qui sacratus est episcopus non potest constitui in alia provincia episcopus canonice sine consilio et assensu archiepiscopi et episcoporum ejusdem provinciae cum auctoritate apostolica, nec sine absolutione archiepiscopi et episcoporum provinciae in qua sacratus est. Quae absolutio fieri nequit sine magna et communi consideratione et consilio eorum sine quibus consecrari, ut dixi, non potuit; et quamvis episcopatus ejus ita videatur destructus, ut in eo manere non possit. Omnipotens Deus dirigat vos in hac et in aliis actionibus vestris. Amen.
 
 ### EPISTOLA CXXVII. ANSELMI AD MABILIAM SANCTIMONIALEM.
 
 
-[0163B] {#pl.158.0163b}
+[163B] {#pl.158.163b}
 EPISTOLA CXXVII 583 . ANSELMI AD MABILIAM SANCTIMONIALEM.
 Ut Deo sacrata saecularium abstineat conversatione.
 ANSELMUS archiepiscopus, filiae suae charissimae, sanctimoniali MABILIAE, salutem et benedictionem Dei, et suam.
 Diligo te, et eo modo quo diligo animam meam, diligo etiam tuam. Meam autem diligo, ut in hac vita mereatur frui Deo et in futura vita fruatur; hoc amo, et desidero de te. Quapropter hortor et moneo te, sicut filiam charissimam, ut non delecteris saecularibus, quia nemo potest diligere simul et 584 saecularia et aeterna bona. Nolo te amare saecularium conversationem, sed claustralem. Nihil tibi et huic mundo. Si vis esse monacha et sponsa Dei, dic cum beato Paulo apostolo: Mihi mundus crucifixus est, et ego mundo (Gal. VI, 14 ); reputa omnia hujus mundi transitoria tanquam stercora, cum eodem Apostolo. Filia mea, in quo indiges visitare aliquos propinquos tuos ? Cum ipsi nullo modo egeant consilio et auxilio tuo, nec tu aliquod consilium aut auxilium accipies ab illis ad propositum et professionem tuam, quod non invenias in claustro. Divisum est propositum vitae tuae a conversatione illorum. Nec illi fient propter te monachi, nec tu redibis propter eos ad saecularem vitam. Quid ergo, dilecta mea, in Deo tibi et illis; si nec tu prodes illis ad vitam quam sequuntur, nec illi tibi ad hoc quod maxime debes diligere ? Si ipsi volunt te videre aut egent aliquo modo consilio tuo aut auxilio, veniant ad te, quia illis licet vagari et discurrere per diversa, tu noli ire ad eos, quia tibi non licet exire de claustro, nisi ea necessitate quam Deus testetur. Noli, filia mea, noli amare saeculum, quia amicus hujus saeculi, inimicus Dei constituitur (Jac. IV, 4). Noli amare familiaritatem saecularium, quia quanto magis illis eris propria voluntate familiaris, tanto minus eris Deo et familiaribus ejus angelis familiaris. Non sis sollicita notificari in saeculo, quia 585 tanto magis dicet tibi Deus: Non novi te. Soli Deo desidera placere: solum Deum, et ea quae 586 te ad hoc juvent, concupisce cognoscere. Illi te quotidie commenda. Illi te, quantum in me est, commendo. Ipse regat et dirigat et custodiat te semper. Amen.
 
 
-[0164A] {#pl.158.0164a}
+[164A] {#pl.158.164a}
 413
 EPISTOLA CXXVIII 587 . ANSELMI AD MATHILDAM REGINAM ANGLORUM.
 De homine sibi ignoto testimonium perhibere recusat, licet a regina rogatus.
 Dominae et filiae charissimae MATHILDAE, gratia Dei gloriosae reginae Anglorum, ANSELMUS archiepiscopus cum fideli servitio, fideles orationes; et gratia Dei in hac vita et in futura semper gaudere.
 
 
-[0164B] {#pl.158.0164b}
+[164B] {#pl.158.164b}
 Lator praesentium detulit mihi sigillum vestrum cum litteris ex vestra parte, quae mihi significabant vos velle ut ejus infamia mearum litterarum testimonio propelleretur, propter quamdam purgationem quam fecerat, et ut mea intercessione a domino meo rege recuperaret quod ejus jussione perdiderat. Voluntatem quidem vestram nec debeo nec volo contemnere; sed certus sum de benignitate celsitudinis vestrae, quia vos non vultis me aliter quidquam quam oporteret facere. Scit utique prudentia vestra quia non pertinet ad me testimonium perhibere de his quae nec vidi nec audivi; sed ad eos qui viderunt: nec meum est pro eo cujus vitam et mores ignoro, intercedere, ut ea quae jussione regia perdiderat, recuperet. Precor itaque ut benignae celsitudini vestrae non displiceat quia dubito facere quod intelligo ad me non pertinere 588 . Omnipotens Deus sua vos benedictione assidue protegat et dirigat. Amen.
 
 ### EPISTOLA CXXIX. ANSELMI AD HELGOTUM ABBATEM S. AUDOENI.
 
 
-[0164C] {#pl.158.0164c}
+[164C] {#pl.158.164c}
 EPISTOLA CXXIX. ANSELMI AD HELGOTUM ABBATEM S. AUDOENI.
 Quo pacto res sibi in Angliam reverso habeant exponit amico id sciendi cupidissimo.
 ANSELMUS, servus Ecclesiae Cantuariensis, vere dilecto dilectori suo, venerando abbati coenobii Sancti Audoeni, HELGOTO, quidquid melius amico desiderari potest.
 
 
-[0164D] {#pl.158.0164d}
+[164D] {#pl.158.164d}
 Verus amicus semper sollicitus est de vero amico, sicut de se altero, ut sciat quae erga illum sunt, quatenus aut congaudeat, aut compatiatur, secundum quod sunt. Et cum nullus amet dolorem, miro tamen modo si est unde condolendum sit, magis tamen desiderat hoc scire, ut condoleat, quam ignorare, ut nihil doleat. Desiderat dilecta et dulcis mihi vestra dilectio scire statum meum, et quidquid mihi sit, ut quemadmodum cor meum sese in me habet, ita et cor vestrum pro me sese habeat. Gratia Dei disponente, et vestris et aliorum servorum Dei amicorum nostrorum orationibus suffragantibus, in Angliam nuper reversus sum: cum magno gaudio et honore, quantum in hominibus fuit, susceptus sum a majoribus et minoribus, a praelatis et subditis. Quod audistis quia dominus meus rex mihi commendavit regnum suum, et omnia sua, ut voluntas mea in omnibus quae sua sunt, fieret, verum est. In quo benignitatem voluntatis suae et magnam dilectionem suam erga me monstravit. Sed quoniam scriptum est: Omnia mihi licent, sed non omnia expediunt (I Cor. VI, 12 ) ; et alibi : Omnia mihi licent, sed non omnia aedificant (II Cor. X, 23 ), non puto esse mihi consilium ut aliquid magnum adhuc per me tentare incipiam, sed cum Deus sua gratia regem nobis cum ea bona voluntate quam intelligo, reduxerit, spero quia Deus sua gratia per illum in nobis operabitur multa ad honorem suum, unde gaudeamus. Secundum quod varietates hujus saeculi permittunt, omnia mihi et in corpore et in aliis rebus, Deo dante, prospera sunt, praeter corporis imbecillitatem quam quotidie mihi crescere sentio. Omnes illae benedictiones, quas mihi oratis in litteris vestris, veniant etiam super caput vestrum. Saluto fratres nostros, dilectissimos filios vestros, et ut memores mei sint, oro.
 
 ### EPISTOLA CXXX. ANSELMI AD P. . ., MONACHUM S. MARTINI SAGII.
 
 
-[0165C] {#pl.158.0165c}
+[165C] {#pl.158.165c}
 EPISTOLA CXXX 589 . ANSELMI AD P. . ., MONACHUM S. MARTINI SAGII.
 Monachi Hierosolymam ire cogitantis desiderium improbat, juxta apostolici sententiam, quam ab eo ipse audierat.
 ANSELMUS, servus Ecclesiae Cantuariensis, dilecto fratri P., monacho coenobii Sancti Martini Sagii, salutem, et gratia Dei semper dirigi et consolari.
@@ -1383,7 +1382,7 @@ Audio, amice 590 mi charissime, quia desideras ire Hierosolymam. Unde in primis 
 ### EPISTOLA CXXXI. PASCHALIS II PAPAE AD GERARDUM EBORACENSEM EPISCOPUM.
 
 
-[0166A] {#pl.158.0166a}
+[166A] {#pl.158.166a}
 EPISTOLA CXXXI. PASCHALIS II PAPAE AD GERARDUM EBORACENSEM EPISCOPUM.
 Ut fidelitatem pro antiqua consuetudine Anselmo faciat.
 PASCHALIS episcopus, servus servorum Dei, venerabili fratri GERARDO, Eboracensi episcopo, salutem et apostolicam benedictionem.
@@ -1394,13 +1393,13 @@ Gratulatur regi in paternum solium evecto.
 ALEXANDRO, gratia Dei Scotorum regi, ANSELMUS, servus Ecclesiae Cantuariensis, salutem, et fideles orationes, et benedictionem Dei, et suam, quantum valet.
 
 
-[0166B] {#pl.158.0166b}
+[166B] {#pl.158.166b}
 Gratias agimus Deo 592 , et gaudemus ego et tota congregatio Ecclesiae Christi Cantuariensis, quia Deus vos in regnum paternum haereditario jure post fratrem vestrum sublimavit, et quia vos moribus dignis regno decoravit. Pro fratre vestro, qui sancte vivendo meruit ut de hac vita bono fine misericordia Dei transiret, sicut pro dilecto dilectore nostro, secundum petitionem vestram, oramus et orabimus ut Deus animae illius gloriae suae cum electis suis gaudium aeternum tribuat, et aeternam beatitudinem concedat. Scio quia celsitudo vestra meum amat et desiderat consilium. In primis igitur oro Deum ut ipse vos sancti sui Spiritus gratia sic dirigat, et in omnibus actibus vestris consilium attribuat, ut ad regnum coeleste post hanc vitam vos perducat 593 . Nostrum autem consilium est ut timorem Dei et bonos ac religiosos mores, quos in adolescentia et ab infantia coepistis habere 594 , ipso adjuvante, a quo accepistis, studeatis tenere. Tunc enim bene reges regnant cum secundum voluntatem Dei vivunt, et serviunt ei in timore; et cum super seipsos regnant, nec se vitiis subjiciunt, sed illorum importunitatem constanti fortitudine superant. Non enim repugnant in rege virtutum constantia et fortitudo regia. Quidam enim reges, sicut David, et sancte vixerunt, et populum sibi commissum cum rigore justitiae et pictatis mansuetudine, secundum quod res exigit, rexerunt. Sic vos exhibete ut mali vos timeant et boni vos diligant, et ut vita vestra semper Deo placeat, semper mens vestra vindictam malorum et praemium bonorum post hanc vitam memoria retineat. Omnipotens Deus vos et omnes actiones vestras nulli alii quam suae piae dispositioni committat. De fratribus nostris quos in Scotiam secundum voluntatem fratris vestri, qui de labore hujus vitae, sicut credimus, ad requiem transivit, misimus, benignitatem vestram rogare necesse non putavimus, quia bonam voluntatem vestram non ignoramus.
 
 ### EPISTOLA CXXXIII. ANSELMI AD ROBERTUM ET SORORES ET FILIAS SUAS.
 
 
-[0167A] {#pl.158.0167a}
+[167A] {#pl.158.167a}
 EPISTOLA CXXXIII 595 . ANSELMI AD ROBERTUM ET SORORES ET FILIAS SUAS.
 Petitam mittit exhortationem, quae eas ad bene vivendum accendat. Ut bonam in omnibus voluntatem habeant: ut importunas cogitationes et motus involuntarios contemnendo vincere studeant, ne illis perturbentur.
 ANSELMUS, archiepiscopus, amico et filio charissimo ROBERTO, et sororibus et filiabus suis dilectissimis SEIT, EDIT et HYDIT, LUVERIM 596 , VIRGIT, GODIT, salutem, et benedictionem Dei et suam, si quid valet.
@@ -1409,7 +1408,7 @@ Gaudeo et gratias ago Deo de sancto proposito et sancta conversatione quam invic
 ### EPISTOLA CXXXIV. ANSELMI AD VALERANNUM.
 
 
-[0169A] {#pl.158.0169a}
+[169A] {#pl.158.169a}
 EPISTOLA CXXXIV. ANSELMI AD VALERANNUM.
 Habetur supra parte I, Patrol. t.CLVIII, col. 511 .
 
@@ -1427,41 +1426,41 @@ Quod mundo vale dixerit, vehementer gaudet.
 ANSELMUS, servus Ecclesiae Cantuariensis, fratri et amico charissimo TUROLDO 603 604 , Dei gratia monacho Beccensi, salutem et boni propositi perserverantiam usque in finem,
 
 
-[0169B] {#pl.158.0169b}
+[169B] {#pl.158.169b}
 Benedictus Deus in donis suis et sanctus in omnibus operibus suis, qui cor vestrum convertit a vanitate ad veritatem. Vanitatem enim sequuntur omnes qui altitudines et honores atque divitias hujus saeculi concupiscunt 605 , quia nullatenus possunt satiare mentem, sicut promittunt; sed quanto plus abundant, tanto magis animam esurientem faciunt, nec ad ullum bonum finem perducunt. Veritatem autem tenent, qui terrena et transitoria toto corde contemnunt, et ad veram humilitatem toto conatu ascendunt. Namque nequaquam videntur spiritualibus oculis, qui se humiliant, descendere; sed ad montem altissimum, de quo ad regnum coelorum ascenditur, conscendere. In viam paradisi vos direxit divina clementia, imo in quemdam paradisum hujus vitae vos introduxit, cum vos in claustralem conversationem monachici propositi introduxit. Caveat igitur vestra prudentia ne cor vestrum retro respiciat. Retro autem monachus respicit cum ea saepe recolit quae deseruit. Quod cum saepe facit, refrigescit in eo amor coelestis, et reviviscit amor mundi, et fastidium taediumque propositi sui. Sicut igitur corpus vestrum est segregatum a saecularium conversatione, sic vestrum cor sit separatum a mundana cogitatione, et sit semper occupatum aliqua utili et spirituali meditatione. Spiritus sanctus semper faciat vos gaudere et gratias agere Deo de bono incoepto. Amen.
 
 ### EPISTOLA CXXXVIII. ANSELMI AD BASILIAM.
 
 
-[0170A] {#pl.158.0170a}
+[170A] {#pl.158.170a}
 EPISTOLA CXXXVIII 606 . ANSELMI AD BASILIAM.
 Mulieri huic piissimae epistolam scribit admodumpiam. Quod homo semper aut in coelum ascendat, aut in infernum descendat. Et quod hoc maxime attendere debeat.
 
 
-[0170B] {#pl.158.0170b}
+[170B] {#pl.158.170b}
 ANSELMUS archiepiscopus BASILIAE amicae, filiae in Domino charissimae, salutem, et benedictionem Dei, ac suam, si quid valet.
 Didici per legatos vestros quia vehementer desideratis litteras nostras; in quo recognosco vestram bonam voluntatem et Christianam intentionem. Nihil enim video cur illas desideretis, nisi ex illis aliquod consilium animae vestrae salubre inde accipiatis. Quamvis ergo tota sacra Scriptura vos doceat qualiter vivere debeatis, si eam vobis exponi facitis, non tamen debeo esse avarus neque inexorabilis religiosae petitioni vestrae. Dicam igitur vobis, filia charissima, aliquid quod si frequenter tota intentione mente pertractaveritis, multum cor vestrum ad timorem Dei et ad amorem bene vivendi accendere poteritis. Semper sit ante oculos mentis vestrae quia vita praesens finem habet; et nescit homo quando ultima dies, ad quam indesinenter die ac nocte propinquat, adveniat. Vita praesens via est. Nam quandiu vivit homo, non facit nisi ire. Semper enim aut ascendit in infernum aut descendit. Cum facit aliquod bonum opus, facit unum passum ascendendo; cum vero aliquo modo peccat, facit unum passum descendendo. Iste ascensus vel descensus tunc cognoscitur ab unaquaque anima quando exit de corpore. Qui sollicite studet dum hic vivit bonis moribus et bonis operibus ascendere, in coelo collocabitur cum sanctis angelis; et qui malis moribus descendit, in inferno sepelietur cum perditis angelis. Hoc utique notandum est quia valde velocius et facilius descenditur quam ascenditur. Quapropter in singulis voluntatibus et actibus suis debet Christianus et Christiana diligenter considerare si ascendat, aut si descendat, et toto corde ea in quibus videt se ascendere amplectatur atque illa in quibus cognoscit descensum fieri in 607 infernum, fugiat et exsecretur. Moneo itaque et consulo vobis, in Deo amica et filia dilectissima 608 , ut in quantum, adjuvante Deo, potestis, ab omni peccato magno vel parvo vos retrahatis, et in sanctis actibus vos exerceatis. Oro omnipotentem Deum ut ipse vos semper et ubique protegat, dirigat et custodiat. Amen.
 
 
-[0171B] {#pl.158.0171b}
+[171B] {#pl.158.171b}
 416
 EPISTOLA CXXXIX 609 . AD LAMBERTUM ABBATEM S. BERTINI.
 Suadet oblatum regimen assumere.
 ANSELMUS, servus Ecclesiae Cantuariensis, charissimo amico suo, reverendo abbati coenobii Sancti Bertini, LAMBERTO, salutem, et dilectionem cum orationibus.
 
 
-[0171C] {#pl.158.0171c}
+[171C] {#pl.158.171c}
 Quia Ecclesia Remensis desiderat et petit reverentiam vestram (sicut 610 scripsisti mihi) ad regimen archiepiscopatus, postulat vestra prudentia a mea parvitate consilium quid sibi faciendum sit in tam magna re, tam onerosa, tamque periculosa. In primis oro Deum ut ipse nihil permittat de vobis fieri nisi quod illi placet et vobis expedit. Consilium autem meum 611 quod petitis, in quantum intelligere possum, hoc mihi videtur salubrius ut voluntas vestra, quantum in vobis est, nullum praebeat 612 assensum, nihil dicatis, nihil faciatis quod ad hoc possit valere 613 , ut ad onus ad quod vocamini aliqua occasione pertrahamini. Nulla vos cogat necessitas, praeter solam et puram obedientiam. Obedientiam vero nullam suscipiatis, nisi a domno abbate Cluniacensi, cui vos subdidistis. Quod autem dicitis vos malle inobedientiae culpam incurrere quam tam onerosum opus et operosum onus suscipere, non est meum consilium. Periculosior namque est inobedientia quam non sequitur poenitentia, quam sit obedientia quae in spe misericordiae Dei aggreditur etiam ea quae videntur impossibilia. Virtus enim et meritum obedientiae, cum sola impellit hominem in pericula, aut defendit hominem a peccato, aut si forte peccat, valde veniale 614 est si comitatur semper poenitentia. Qui autem vivit in inobedientia, nullum bonum ejus facit sine macula.
 
 ### EPISTOLA CXL. PASCHALIS PAPAE AD ANSELMUM.
 
 
-[0172A] {#pl.158.0172a}
+[172A] {#pl.158.172a}
 EPISTOLA CXL. PASCHALIS PAPAE AD ANSELMUM.
 Plurimum gaudet quod Henricus ecclesiasticis obsecundarit praeceptis. Anselmum absolvit ab excommunicatione quam se incurrisse timebat propter investituras regis; dat ei potestatem alios qui investiti a rege fuerint et ipsum regem absolvendi excepto Eliensi abbate.
 
 
-[0172B] {#pl.158.0172b}
+[172B] {#pl.158.172b}
 PASCHALIS episcopus, servus servorum Dei, venerabili fratri ANSELMO, Cantuariensi archiepiscopo, salutem et benedictionem.
 Quod Anglici regis cor ad apostolicae sedis obedientiam etc. Exstat in Registro Paschalis II, infra, ad an. 1118 .
 
@@ -1471,13 +1470,13 @@ Ex morbo laboranti collaborat, et petitum de abjicienda praepositura consilium p
 ANSELMUS, servus Ecclesiae Cantuariensis, dilecto amico suo ARNULFO, reverendo abbati Troarnensi 616 , salutem et gratiae Dei continuam protectionem et consolationem.
 
 
-[0172C] {#pl.158.0172c}
+[172C] {#pl.158.172c}
 Litterae quas domno abbati Rodulfo 617 misistis de aegritudine et de angustiis vestris, graviter cor nostrum charitativa compassione percusserunt; in quibus etiam consilium petit sanctitas vestra a mea parvitate de dispositione Ecclesiae suae, quoniam propter nimietatem aegritudinis desperat se ita, sicut hactenus fecit, et quemadmodum oportet, illam posse 417 gubernare et disponere. De aegritudine quidem magnam debet colligere mens vestra consolationem, quia flagellat Deus omnem filium quem recipit. Et exempla sanctorum virorum, qui multas et gravissimas passi sunt aegritudines, sicut fuit Job, et sicut legitur de quodam sancto viro 618 qui paralysi toto corpore dissolutus, a fratribus, quoniam ipsi illum tractare non poterant, feminis traditus est, multum vos confortare debent. Nusquam enim legimus quod aegritudines sanctorum illis fuerunt ad detrimentum, sed semper legimus eos ad meliora per tribulationes 619 , processisse. Nam etsi bona opera aliquando impediantur in languoribus, gratia tamen Deo non minuitur sed augetur, si bona voluntas in tribulatione non decrescit; nec exigit Deus a servis suis plus quam facere possint. De consilio vero quod petitis de dispositione Ecclesiae vestrae, Deum oramus ut ipse vobis consulat; et vos et Ecclesiam vestram cum filiis protegat atque regat. Quod tamen mihi videtur, in quantum possum intelligere, tacere non debeo. Curam Ecclesiae quam per obedientiam et charitatem eorum ad quos hoc pertinuit, sine propria voluntate suscepistis, sola vestra voluntate non debetis rejicere, sed obedientiam usque ad mortem servare. Sed si assensu et consilio archiepiscopi, quia episcopum non habetis. et fratrum. et eorum qui rei cognoscunt necessitatem, talis electa fuerit persona quae onus vestrum, quod hactenus portastis, digne possit suscipere, tunc utique hoc quod per obedientiam suscepistis, licite si ad salutem vos redire desperatis, potestis dimittere. Filios vestros hortor et consulo quatenus quanto magis ipsi ad praesens vestro nequeunt uti auxilio et consilio, tanto magis solliciti ipsi sint ne religio, quae in vestra sanitate in illis vigebat, deficiat; sed invicem se charitative hortantes, propositum suum inviolabiliter custodiant.
 
 ### EPISTOLA CXLII. ANSELMI AD MURIARDACHUM REGEM HIBERNIAE.
 
 
-[0173C] {#pl.158.0173c}
+[173C] {#pl.158.173c}
 EPISTOLA CXLII 620 . ANSELMI AD MURIARDACHUM REGEM HIBERNIAE.
 Hunc regem depraedicat ob pacati regni felicitatem Et eum admonet ut quae corrigenda sunt corrigat, maxime cognatorum conjugia et irregularium episcoporum ordinationes.
 MURIARDACHO, glorioso, gratia Dei, regi Hiberniae, ANSELMUS, servus Ecclesiae Cantuariensis, salutem cum orationibus, et Dei misericordia semper regi et 621 protegi.
@@ -1486,7 +1485,7 @@ Gratias ago Deo de bonis multis quae de vestra celsitudine audio. Inter quae est
 ### EPISTOLA CXLIII. ANSELMI AD GISLEBERTUM LUNICENSEM EPISCOPUM.
 
 
-[0174C] {#pl.158.0174c}
+[174C] {#pl.158.174c}
 EPISTOLA CXLIII 622 . ANSELMI AD GISLEBERTUM LUNICENSEM EPISCOPUM.
 Gratiam habet praesuli gaudenti quod suis auspiciis res Ecclesiae bene verteret.
 ANSELMUS, servus Ecclesiae Cantuariensis, GISLEBERTO, Lunicensi 623 episcopo, salutem.
@@ -1495,19 +1494,19 @@ Gratias ago reverentiae vestrae quia laetam 624 se significat in litteris suis, 
 ### EPISTOLA CXLIV. AD MONACHUM APOSTATAM.
 
 
-[0175A] {#pl.158.0175a}
+[175A] {#pl.158.175a}
 EPISTOLA CXLIV 627 . AD MONACHUM APOSTATAM.
 Praeceptis, consiliis et minis errantes duas oves ad gregem revocat.
 ANSELMUS, Dei gratia archiepiscopus Cantuariae, ADRIANO, qui fuit monachus Christi Ecclesiae Cantuariensis, et suadente diabolo, reliquit habitum suum, si vult redire ad monasterium suum et 628 ad monachicum propositum, salutem et veram dilectionem.
 
 
-[0175B] {#pl.158.0175b}
+[175B] {#pl.158.175b}
 Fratrem et filium non debeo nominare, donec sciam te poenitentiam peccati et erroris tui agere; 418 et hoc cognoscam per reversionem tuam. Quod si, Deo per gratiam 629 suam inspirante, secundum desiderium meum videro, certus esto quia in me paternam pietatem et fraternam charitatem sine figmento, Deo annuente, invenies. Consulo igitur et consulendo precor ut hominem, cujus animae salutem affectu cordis desidero; et praecipio ea auctoritate quae mihi a Deo et ab Ecclesia Dei tradita est, super omnes viventes professos obedientiam et stabilitatem in praefato monasterio; et adjuro per eamdem professionem et stabilitatem, quam te in eodem loco servaturum coram Deo promisisti, et per utrumque adventum Domini nostri Jesu Christi, sicut vis ut primus sit tibi ad salutem, et secundus non sit tibi ad damnationem, quatenus resipiscas, et redeas ad Ecclesiam in qua monachus fuisti quantum ad habitum, et esse debes secundum veritatem, et ad me, et ad fratres, qui te propter animae tuae salutem desideramus, si non vis in excommunicatione et anathemate mori. Nullus enim homo in praesenti vita vivens potest te absolvere ab his vinculis excommunicationis et anathematis, nisi quod vera dilectione precor et consulo, feceris. Istas meas litteras praecipio tibi, si qua adhuc vena obedientiae vivit in te, ut ostendas, si opportunitatem habes, Airardo, qui tecum ab Ecclesia Cbristi discessit; et quidquid tibi scribo, illi simili charitate et auctoritate mando. Quamvis non mereamini adhuc ut 630 pro vobis orem, tamen oro Deum omnipotentem ut ipse vos convertat ad se, et ad salutem animarum vestrarum, et laetificet me de vestro desiderato reditu. Amen.
 
 ### EPISTOLA CXLV. WALTERI AD ANSELMUM.
 
 
-[0176A] {#pl.158.0176a}
+[176A] {#pl.158.176a}
 EPISTOLA CXLV 631 . WALTERI AD ANSELMUM.
 Exsultat de felici Anselmi in Angliam reditu, simulque ab eo quidpiam expetit piae consolationis.
 Domino desiderabili, et totis viscerum medullis concipiendo matri Ecclesiae catholicae ANSELMO, frater WALTERUS, unus suorum extrema pars devotorum, desideratae pinguedinis, intimae suavitatis haustum sufficientem.
@@ -1516,50 +1515,50 @@ Haeret lingua, sensus haeret, nutat manus, dum revolvit dulcedinem vestrae salut
 ### EPISTOLA CXLVI. ANSELMI AD WALTERUM.
 
 
-[0177A] {#pl.158.0177a}
+[177A] {#pl.158.177a}
 EPISTOLA CXLVI 636 . ANSELMI AD WALTERUM.
 Est rescriptum ad ante positas litteras.
 ANSELMUS archiepiscopus fratri et dilectori suo WALTERO salutem et benedictionem Dei, et suam, quantum valet.
 
 
-[0177B] {#pl.158.0177b}
+[177B] {#pl.158.177b}
 Litteras religiosae dulcedinis tuae suscepi, velut favum pinguem, et exundantem, et stillantem densas et suaves guttas inexplicabilis erga me dilectionis. In quibus sancto referta fervore anima tua diligenda et dilecta animae meae, tanto se significat flagrare desiderio nostri colloquii; et quia hoc fieri posse desperat, saltem per litteras nostrae salutationis et aedificantis admonitionis; ut anima mea miretur unde tua erga me concepit tantum affectum amoris, nisi quia Spiritus ubi vult spirat, et vocem ejus audis; et nescis unde veniat aut quo vadat (Joan. III, 8). Quippe mea merita hoc impetrare apud homines nequeunt, ut sic diligar ab homine; sed Spiritus sanctus, per quem charitas in cordibus servorum Dei diffunditur, ipse animam tuam tali ac tanto fecundavit affectu. Cujus vocem in litteris tuis audio, sed unde hoc inspiret nescio, quia cur hoc faciat in me non invenio. Quem rogo ut nunquam a te vadat, sed semper in te maneat, et totum spiritum tuum indesinenter amore Dei et proximi fervere faciat. Gratias ago Deo qui mihi ut ita a te diligar dedit, sed tibi multo majus donum tribuit cum cor tuum sic amore proximi implevit. Valde namque est gratius Deo diligere proximum quam diligi a proximo. Semper ergo plus debemus studere amare quam amari; et plus gaudere, et majorem quaestum aestimare cum amamus, quam cum amamur. Atque magis dolendum nobis est, et majus damnum credendum, cum perdimus amorem quo amamus 637 , quam cum amittimus illum a quo amamur; amanti enim praemium debetur, non amato. Deum, pro cujus amore me diligis, oro ut ipse te diligat, ipse te ad bene vivendum, quod a me petis, instruat; ipse te ab omnibus peccatis absolvat, et ipse te ad vitam aeternam perducat. Amen.
 
 
-[0178A] {#pl.158.0178a}
+[178A] {#pl.158.178a}
 419
 EPISTOLA CXLVII 638 . ANSELMI AD MURIARDACHUM HIBERNIAE REGEM.
 Etiam atque etiam rogat mederi, aut curare medendum pestilentibus sui regni moribus. Ne amplius viri uxores suas aliorum uxoribus commutent, et episcopus non nisi in uno certo loco constituatur, nec nisi a pluribus episcopis ordinetur.
 
 
-[0178B] {#pl.158.0178b}
+[178B] {#pl.158.178b}
 MURIARDACHO, glorioso regi Hiberniae, ANSELMUS archiepiscopus, servus Ecclesiae Cantuariensis, fidele cum orationibus obsequium, et per regnum terrenum mereri coeleste.
 Quoniam multa de vestra excellentia praedicantur quae regiam decent dignitatem, valde gaudemus; et Deo, a quo est omne bonum, devotas exinde gratias agimus. Confidimus autem quia qui vobis contulit gratiam suam in faciendis bonis quae facitis 639 , conferet quoque affectum perficiendi ea quae super illa quae facitis eum velle cognoscitis. Quapropter, gloriose fili et in Deo charissime, precor ut ea quae in regno vestro secundum Christianam religionem emendanda cognoveritis, omni instantia et sollicitudine emendetis. Ad hoc enim Deus in regali sublimitate vos constituit ut virga aequitatis subditos populos gubernetis, et quidquid in eis justitiae adversatur, eadem virga percutiatis et amoveatis. Et quidem quiddam dicitur fieri in ipso populo quem regendum suscepistis, quod magnopere corrigendum est, quia Christianae religioni omnimodis contrarium est. Dicitur enim quod viri ita libere et publice uxo res suas uxoribus aliorum commutant 640 , sicut quilibet equum equo, aut quamlibet aliam rem re alia ab illo commutat; aut pro libitu et sine ratione relinquunt. Quod quam malum sit, omnis qui Christianam legem novit, intelligit. Si igitur excellentia vestra divinarum Scripturarum sententias quae huic infami negotio obviant per se legere non valet, praecipite episcopis et religiosis clericis qui in vestro regno sunt ut eas vobis edicant, quatenus, eis cognitis, quo studio vobis invigilandum sit, ut hoc malum corrigatur, cognoscatis. Item dicitur episcopos in terra vestra passim eligi, et sine certo episcopatus loco constitui, atque ab uno episcopo episcopum sicut quemlibet presbyterum ordinari. Quod nimirum sacris canonibus omnino contrarium est; et eos qui taliter instituti sunt aut ordinati, cum suis ordinatoribus ab episcopatus officio deponi praecipiunt. Episcopus namque, nisi certam parochiam et populum cui superintendat, habeat, constitui secundum Deum non potest, quia nec in saecularibus nomen vel officium pastoris habere valet, qui gregem quem pascat non habet. Honor quoque episcopalis non parum vilescit, dum is ad pontificatum assumitur qui ordinatus, quo divertat vel cui per episcopale ministerium certo praesideat, nescit. Minus quoque quam a tribus episcopis ordinari non debet, cum propter multas alias et rationabiles causas, quas epistolaris brevitas non admittit, tum ut fides, vita et sollicitudo ejus qui invigilare debet, idoneis et legalibus testibus comprobetur. Precor itaque, hortor et moneo quatenus excellentia vestra operam det ut ista in regno suo corrigantur, quatenus merces, quam a Deo pro aliis bonis expetitis 641 , pro istis vobis augeatur. Caeterum, si quid in vobis aut in his quos regere suscepistis quod ullatenus voluntati Dei adversari queat, perpenderitis, sollicite emendare satagite, ut cum de terreno regno transieritis 642 ad coeleste regnum veniatis. Amen. De fratre nostro Cornelio, quem sibi celsitudo vestra mitti rogavit, dico quia ita occupatus est circa servitium patris sui, ut nec ab eo queat sine periculo vitae illius separari, nec eum, qui jam senio confectus est, secum ullatenus ducere.
 
 ### EPISTOLA CXLVIII. ANSELMI AD ODONEM MONACHUM.
 
 
-[0180A] {#pl.158.0180a}
+[180A] {#pl.158.180a}
 EPISTOLA CXLVIII 643 . ANSELMI AD ODONEM MONACHUM.
 Ut non deserat munus sibi commissum ob ingravescentem aetatem.
 ANSELMUS archiepiscopus fratri charissimo ODONI, monacho et cellerario 644 , salutem, et benedictionem Dei et suam.
 Dicitur quod quia sentis aetate et aegritudine finem tuum propinquare, ideo vis obedientiam tuam, in qua hactenus Deo et conventui ecclesiae in qua vivis deservisti, deserere. Notum tamen volo esse dilectioni tuae quia hoc consilium non est ex bona 645 parte. De malis enim operibus debemus agere poenitentiam, et ea relinquere ante mortem, ne in illis inveniat nos ultima dies. In bonis vero operibus debemus perseverare usque in finem, ut in illis assumatur anima nostra de hac vita. De benefacientibus namque perseveranter dictum est: Qui perseveraverit usque in finem, hic 646 salvus erit (Matth. X, 12 ), non de illis qui ante finem a bono opere deficiunt. Expedit igitur animae tuae, frater et fili charissime, ut in obedientia quam secundum posse tuum ad placitum Dei, in quantum cognoscere possumus, et ad placitum abbatis tui et fratrum tuorum tenuisti, perseveres quandiu vita in te fuerit, et abbas tuus tibi jusserit, bono et laeto animo, sine omni rancore et murmuratione, ut etiam loquendo et disponendo aliquid de eadem obedientia emittas spiritum. Sic enim eveniet tibi illa promissio quae perseverantibus usque in finem promittitur. Nec te terreat quia propter imbecillitatem corporis non vales modo 647 ita efficaciter facere et curare quae facienda sunt in eadem obedientia, sicut olim faciebas in sanitate et juventute. Namque non exigit Deus a te ultra posse tuum. Nec te perturbent quaelibet adversitates, undecunque veniant, quibus te vult inimicus animae tuae vexare et fatigare, ut ante finem deficias et praemium perseverantiae perdas. Hortor igitur et precor quatenus hoc in corde tuo proponas et stabilias ut bonum opus, quod hactenus fideliter Deo adjuvante tenuisti, nequaquam, donec vivas, deseras, nisi hoc abbas tuus et fratres tui non tua importunitate, sed sua spontanea voluntate tibi praecipiant. Et certus esto quia quanto majori difficultate, cum propter imbecillitatem tuam, tum propter quaslibet adversitates, obedientiam tibi injunctam facies 648 , tanto majus praemium a Deo recipies. Oro Deum omnipotentem ut ipse cor tuum dirigat, et quantum in me est, benedictionem et absolutionem Dei tibi mando, frater charissime.
 
 
-[0181B] {#pl.158.0181b}
+[181B] {#pl.158.181b}
 420
 EPISTOLA CXLIX. ANSELMI AD THOMAM EBORACENSEM ARCHIEPISCOPUM.
 Ecclesia ultra tres menses sine pastore non debet esse, unde ipsi praescribit ut VIII Idus Septembris Cantuariae se sistat ab eo consecrandum, et ne ipse electum episcopum S. Andreae de Scotia nondum consecratus consecrare praesumat.
 ANSELMUS, archiepiscopus Cantuariae, THOMAE, electo archiepiscopo Eboracensis Ecclesiae, salutem.
 
 
-[0182A] {#pl.158.0182a}
+[182A] {#pl.158.182a}
 Canonica auctoritas praecipit ut Ecclesia episcopatus ultra tres menses non maneat sine pastore. Quoniam autem regi placuit, consilio baronum suorum, et nostra concessione, ut vestra persona eligeretur ad archiepiscopatum Eboracae, non debet per vos terminus salubriter constitutus diutius differri. Unde miror quia post electionem vestram non requisistis ut consecraremini ad quod electi estis. Mando itaque vobis ut VIII Idus Septembr. sitis apud matrem nostram ecclesiam Cantuariensem, ad faciendum quod facere debetis, et ad suscipiendam consecrationem vestram. Quod si non feceritis, ad me pertinet ut ergo curam habeam et faciam quae pertinent ad episcopale officium in Eboracensi archiepiscopatu. Praeterea audivi quia vos, priusquam consecremini, facere vultis, ut electus episcopus Sancti Andreae de Scotia apud Eboracum consecretur. 649 Quod nec facere debetis, nec ego concedo, sed omnino interdico ne fiat, aut de illo, aut de aliqua persona quae in regimen animarum debet provehi ab archiepiscopo Eboracensi, quia non pertinet ad vos dare vel concedere alicui curam animarum, quam nondum accepistis. Vale.
 
 ### EPISTOLA CL ANSELMI AD GOFFRIDUM
 
 
-[0182B] {#pl.158.0182b}
+[182B] {#pl.158.182b}
 EPISTOLA CL ANSELMI AD GOFFRIDUM
 Virum probum a vitae integritate laudat, et a quo sibi caveat, monet, maxime ne aliorum facta discernens eos contemnat.
 ANSELMUS, archiepiscopus GOFFRIDO salutem et benedictionem Dei, et suam.
@@ -1568,14 +1567,14 @@ Juhel, nepos vester, mihi narravit vitam vestram et rogavit me ex vestra parte u
 ### EPISTOLA CLI. ANSELMI AD JOANNEM PRIOREM, ET CONGREGATIONEM BATENSEM.
 
 
-[0183B] {#pl.158.0183b}
+[183B] {#pl.158.183b}
 EPISTOLA CLI 650 . ANSELMI AD JOANNEM PRIOREM, ET CONGREGATIONEM BATENSEM.
 Eos Dei domum et templum futuros, si matuam servent concordiam, et in minimis observantiam teneant.
 ANSELMUS archiepiscopus JOANNI, priori, et toti congregationi Batensi servorum Dei benedictionem Dei, et suam, si quid valet.
 Dominus Joannes, lator praesentium, petiit a me ut fraternitati vestrae aliquam monitionem scriberem quae esset signum paternae dilectionis. Possum quidem breviter comprehendere quaecunque vitanda sunt, et quae appetenda dicendo: Declina a malo et fac bonum (Psal. XXXVI, 27 ); sed convenientius existimo ut de aliqua virtute nominatim religionem vestram admoneam. Hortor ergo ut pacem servare inter vos toto corde studeatis, quia dicitur de Deo: Factus est in pace locus ejus (Psal. LXXV, 5). Ita ergo domus et templum Dei vere eritis, si pacem inter vos constanter habueritis. Quam hoc modo assequi et servare poteritis, si unusquisque non intendat ut alius faciat suam voluntatem, sed ipse semper, servata rectitudine et voluntate Dei alterius faveat voluntati. Inter saeculares homines est contentio de propria singulorum voluntate, ut unusquisque 651 dicat, non sicut tu vis, sed sicut ego volo; contentio vero 652 monachorum est: Non secundum voluntatem meam fiat, sed secundum tuam. Nec debet unusquisque exspectare ut cum facit alterius voluntatem, ille sibi similiter faciendo retribuat, sed in hoc debet studere ut quidquid alius faciat, ipse nunquam a bono proposito suo deficiat. Est et aliud quod valde pacem et dilectionem inter fratres conciliat: si nullus aliquando fratri suo aliquid dicit de alio unde amicus ejus aliquo modo offendatur; sed semper, si potest, frater de fratre loquatur unde cor ejus ad dilectionem accedatur. Haec, fratres et filii mei charissimi, servate. De ordine quoque vestro ita solliciti esse debetis, ut non in modico illum alicubi, vel aliquando, in secreto, vel in conspectu aliorum, violetis. Scriptum est enim: Qui modica despicit, paulatim decidet (Eccli. XIX, 1). Si ergo coram Deo vultis proficere, nunquam minima mandata velitis despicere. Sicut autem qui modica despicit, paulatim decidit, sic qui modica non despicit, non dico paulatim, sed efficaciter proficit. Fratres, facite ut possitis dicere cum Propheta : Anima mea in manibus meis semper (Psal. CXIII, 15 ). In omnibus enim operibus vestris debetis considerare quasi anima sit in manibus vestris semper; quia quidquid unusquisque faciet, hoc anima ejus recipiet. Omnipotens Deus vos ab omni malo custodiat, et absolutos ab omnibus peccatis in bonis operibus vos perseverare faciat. Amen. Precor ut oretis pro me.
 
 
-[0184C] {#pl.158.0184c}
+[184C] {#pl.158.184c}
 421
 EPISTOLA CLII 653 ANSELMI AD PASCHALEM II PAPAM.
 Ut non mittat pallium arehiepiscopo Eboracensi nondum consecrato, nec Londoniensi episcopo, qui illud nunquam habuit, ne Ecclesiae Cantuariensis primatus a sua dignitate excidat, quod pati neutiquam potest. Inquirit et utrum regi Teutonicorum permittat dare investituras, sicut rex Angliae audierat.
@@ -1585,12 +1584,12 @@ Quoniam fortitudo et directio Ecclesiarum Dei maxime, post Deum, pendet ex aucto
 ### EPISTOLA CLIII. PASCHALIS PAPAE AD ANSELMUM.
 
 
-[0186A] {#pl.158.0186a}
+[186A] {#pl.158.186a}
 EPISTOLA CLIII. 655 PASCHALIS PAPAE AD ANSELMUM.
 Praecedenti respondet se nullatenus dignitati ejus Ecclesiae derogaturum, nec usquam tolerasse a rege Teutonico dari investituras.
 
 
-[0186B] {#pl.158.0186b}
+[186B] {#pl.158.186b}
 PASCHALIS episcopus, servus servorum Dei, fratri ANSELMO, Cantuariensi archiepiscopo, salutem et apostolicam benedictionem.
 Litteras dilectionis tuae recepimus, etc. Vide in Paschali II ad an. 1118 .
 
@@ -1603,7 +1602,7 @@ De voto monachi de quo nostrum vultis audire consilium, qui antequam ad nostrum 
 ### EPISTOLA CLV. ANSELMI AD THOMAM ARCHIEPISCOPUM EBORACENSEM.
 
 
-[0187B] {#pl.158.0187b}
+[187B] {#pl.158.187b}
 EPISTOLA CLV 657 . ANSELMI AD THOMAM ARCHIEPISCOPUM EBORACENSEM.
 Universis archiepiscopi muniis interdicit ante promissam sibi fidelitatem pro more veteri.
 ANSELMUS, servus Ecclesiae Cantuariensis, THOMAE archiepiscopo.
@@ -1612,7 +1611,7 @@ Tibi, Thoma, in conspectu 658 omnipotentis Dei, ego Anselmus archiepiscopus Cant
 ### EPISTOLA CLVI. ANSELMI AD WILLELMUM ABBATEM ET CONGREGATIONEM BECCENSEM.
 
 
-[0188B] {#pl.158.0188b}
+[188B] {#pl.158.188b}
 EPISTOLA CLVI 663 . ANSELMI AD WILLELMUM ABBATEM ET CONGREGATIONEM BECCENSEM.
 Se nihil habere illis antiquius, eorumque obliturum non esse, nisi cum desierit esse.
 Dominis et fratribus charissimis et desideratissimis domno 664 abbati WILLELMO, et sanctae congregationi Beccensi, sub illo Deo servienti, frater ANSELMUS, dictus archiepiscopus, superna semper gratia et benedictione ad bona semper dirigi, et a malis defendi.
@@ -1621,39 +1620,39 @@ Si cor meum dilectioni vestrae de vobis plene exponere volo, magna charta non su
 ### EPISTOLA CLVII. ANSELMI AD QUAMDAM DOMINAM.
 
 
-[0189C] {#pl.158.0189c}
+[189C] {#pl.158.189c}
 EPISTOLA CLVII 668 . ANSELMI AD QUAMDAM DOMINAM.
 ANSELMUS, Dei ordinatione archiepiscopus Cantuariensis, ad quamdam dominam 669 , mundum, non Christum contemnere, et Christum plus quam mundum diligere.
 Libentissime, si possem, tecum loquerer, soror vere mihi 670 in Deo dilecta, quia charitas qua omnem hominem volo salvum fieri et officium mihi injunctum exigunt a me ut te fraterno 671 et paterno affectu diligam, et per eamdem dilectionem sollicitudinem de salute animae tuae geram. Sed quoniam in nobis non evenit 672 opportunitas colloquendi, incumbit mihi necessitas scribendi quem animum de te habeam et quid de te desiderem.
 
 
-[0190A] {#pl.158.0190a}
+[190A] {#pl.158.190a}
 Obsecro igitur te ut non contemnas dilectionem qua te propter Deum et honorem Dei et ad 673 salutem tuam diligo, neque rejicias consilium meum. Si enim mihi acquiescere volueris, certa esto quia valde tibi in fine placebit, et erit super te gaudium magnum angelis Dei. Si vero nolueris, scito quia nimis tibi displicebit, et inexcusabilis eris in districto judicio Dei. Audivi, soror mea, quia diu portasti habitum sanctae conversationis; quem quomodo reliqueris, quidve passa sis, vel quid feceris, non latet, sed multum apertum est.
 
 
-[0190B] {#pl.158.0190b}
+[190B] {#pl.158.190b}
 Considera igitur jam nunc, charissima, quantum distent viriles amplexus et carnalis delectatio ab amplexibus Christi, et a delectatione castitatis et cordis munditia: amplexus quidem Christi dico non corporales, sed quales per amorem et desiderium ejus inter bonam conscientiam facit anima familiaris ejus. Considera, inquam, quae sit differentia inter has duas delectationes : non loquor nunc de legitimo conjugio. Considera, inquam, quanta sit in spirituali delectatione munditia, quanta sit in carnali immunditia; quid spiritalis promittat, et quid carnalis minetur: quanta sit in spiritali spes, et quam delectabilis exspectatio Christi; quanta etiam in hac vita securitas et consolatio, quantus sit in carnali timor judicii Dei, quanta etiam in praesenti vita est confusio. Cogita quale sit Christum sponsum, coelestis regni dotem promittentem, contemnere; et hominem mortalem, nonnisi corruptionem et contemptibilia dantem et pollicentem, Filio Dei, Regi regum, praeponere. Certe ille Rex regum concupivit speciem tuam, ut sponsae legitimae.
 
 
-[0190C] {#pl.158.0190c}
+[190C] {#pl.158.190c}
 Qualiter autem ille, quem scis, carnis tuae pulchritudinem appetiverit, soror mea, quomodo dicam? femina nobilis, quomodo dicam? Sponsa Dei, virgo fueras electa, et Deo habitu et conversatione assignata. Quid dicam modo te esse, filia mea? Deus scit. Non ita loquor, ut gaudeam de confusione tua, sed ut gaudeat Deus et congaudeant 674 angeli de conversione et salubri poenitentia tua. Quid ergo dicam? Si non dico, forsitan non animadvertis; si dico, forsitan irasceris. De electa, et signata, et sponsa Dei, quid facta es? Erubescat esse nobilitas tua quod erubescis audire, et ego, propter nobilitatem et dilectionem, erubesco dicere. Ecce, filia charissima, si haec proponis in conspectu tuo, quantus dolor debet esse 675 in corde tuo de tanto et tam gravi casu tuo! Si enim vehementer doles, condolendo tibi valde gaudeo; si vero non doles, non est unde gaudeam, sed multo magis 423 doleo. Nam si doles, adhuc salutem tuam spero 676 ; si autem non doles, quid nisi damnationem tuam exspectare queo?
 
 
-[0191A] {#pl.158.0191a}
+[191A] {#pl.158.191a}
 Impossibile namque est te ullo modo posse salvari, nisi ad habitum et propositum abjectum 677 redieris. Quamvis enim ab episcopo sacrata non fueris, nec coram ipso professionem legeris 678 , hoc solum tamen est manifesta, et quae negari non potest, professio, quia publice et secrete habitum sancti propositi portasti, per quod omnibus te videntibus Deo dicatam te esse, non minus quam professionem legendo, affirmasti. Nam antequam fieret ista nunc 679 usitata monachici propositi professio et sacratio, multa millia utriusque sexus hominum solo habitu se ipsius esse propositi profitentia, celsitudinem et coronam consecuta sunt. Et qui tunc habitum sine ipsa professione et sacratione assumptum rejiciebant, apostatae judicabantur. Inexcusabilis ergo es, si deseris sanctum propositum quod diu habitu et conversatione professa es, quamvis protessionem nunc usitatam non legeris, et ab episcopo con consecrata non fueris. Certe, filia charissima, adhuc te exspe ctat Dominus, creator et redemptor tuus: rex illi qui concupivit speciem tuam, ut esset legitimus sponsus tuus, adhuc te exspectat et revocat, ut sis legitima 680 sponsa ejus, et si non virgo, saltem casta. Scimus enim plures sanctas mulieres, quae post amissam virginitatem plus placuerunt Deo, et magis illi familiares fuerunt per poenitentiam in castitate, quam plures aliae, quamvis sanctae, in virginitate.
 
 
-[0192A] {#pl.158.0192a}
+[192A] {#pl.158.192a}
 Redi ergo, mulier Christiana, redi ad cor tuum, et considera quem potius debeas diligere, cui potius adgaerere, illi qui te ad tantam honestatem elegit, eligendo vocavlt, vocando habitu sponsali sibi assignavit, et adhuc, quamvis contemptus et rejectus, exspectat et revocat; an illi per quem, ut mitius dicam, in hoc in quo te vides dejectam de tanta celsitudine cecidisti; praesertim cum ipse te jam, sicut puto, contemnat, aut sine dubio contempturus et deserturus sit. Et utinam sic vos invicem contemnatis, ut vos Deus non contemnat; sic vos invicem deseratis, ut vos Deus non deserat; sic vos invicem rejiciatis, ut vos Deus a facie sua non projiciat; sic ab invicem avertamini, ut ad Deum convertamini. Certe melius et valde honorabilius est et illi et tibi ut ab illo sis contempta quam retenta, quia quandiu eris ejus retenta, procul dubio, ut de illo nunc taceam, tu eris Dei contempta; et si, contempta ab illo, propter Deum illum contempseris, utique non contempta, sed suscepta et dilecta Dei eris, velut ejus sanguine proprio redempta.
 
 
-[0193A] {#pl.158.0193a}
+[193A] {#pl.158.193a}
 Intende, filia, cujus salutem desidero; intende benignitatem ejus qui contemptus a te contemnentem revocat, ut te in regalem suum thalamum non terrenum, sed coelestem introducat. Intende et concute cor tuum, dole vehementer casum tuum. Rejice et conculca saecularem habitum quem assumpsisti, et resume habitum sponsae Christi quem projecisti. Nullatenus enim te cognoscet Christus aut suscipiet, nisi in illo habitu quo te sibi signavit et quo te ejus sponsam esse publice et secreto es testata. In hoc habitu redi tu ad benignitatem ejus. Ingere te opportune in conspectu ejus. Accusa 681 tu ipsa conscientiam tuam, lava lacrymis culpam tuam. Ora eum infatigabiliter, adhaere illi inseparabiliter: misericors est, non te rejiciet; sed potius gaudens de reditu tuo, te benigne suscipiet. Si hoc feceris, gaudium erit de te in coelo et in terra, omnibus sanctis angelis et hominibus cognoscentibus. Si vero hoc facere contempseris, omnes tibi adversi erunt, et ego et Ecclesia Dei faciemus quod de tali re faciendum intelligimus. Omnipotens Deus visitet cor tuum et infundat in te amorem suum, filia charissima.
 
 ### EPISTOLA CLVIII. DE NUPTIIS CONSANGUINEORUM.
 
 
-[0194A] {#pl.158.0194a}
+[194A] {#pl.158.194a}
 EPISTOLA CLVIII. DE NUPTIIS CONSANGUINEORUM.
 Habetur parte I Operum, col. 537 .
 
@@ -1664,7 +1663,7 @@ Domino et amico charissimo, reverendo abbati WILLELMO, ANSELMUS, servus Ecclesia
 Quando respondi 682 ad quod quaesivistis de altari et de ecclesia, ita erat cor meum quadam sollicitudine gravatum ut non possem intendere iis quae dicebam, et nuntius vester ita festinabat, ut in aliud tempus hoc differre non possem. De quo quidem neque in decretis neque in canonibus memini me aliquid legisse, sed a quodam episcopo audivi quod in decretis Eugenii papae legitur altare motum 683 iterum consecrandum. De his cum domino papa Urbano locutus sum, assistentibus quibusdam epicopis. Sed papa dicebat mensam altaris motam 684 nec reconciliandam, nec iterum consecrandam, nec amplius in altare reputandam. Alii vero dicebant tuntum reconciliandam, nullam tamen auctoritatem ostendentes. In hoc autem omnes concordant quod, violato principali, tota ecclesia cum altari iterum consecranda est, nec ecclesia consecranda est sine consecratione altaris, aut principalis, aut alicujus alterius in eadem ecclesia. In his autem omnes conconcordant cum quibus locutus sum, excepta altaris mensa. Item si aliqua pars ecclesiae destructa reficitur, aut nova sit altari immoto, aqua tantum ab episcopo benedicta aspergendam dicunt. Ratio autem quam a me quaesivistis, haec mihi videtur super his: Altare non fit propter ecclesiam, sed ecclesia propter altare; et ideo, violato principali altari, jam non videtur esse ecclesia: quia non est illud propter quod ecclesia construitur et consecratur. Quapropter cum illud fit novum, recte videtur cum eo consecrari per quod recipit ut sit ecclesia. De moto altari iterum consecrando haec quoque mihi ratio videtur: altare vicem fidei Christianae tenet ut, sicut non nisi in altari sacrificium nostrum offerimus, ita non nisi recta fide sacrificia bonorum operum offeramus, si et Deo placere volumus. Sicut igitur fides mota a suo fundamento, quod est Christus, et a sua stabilitate, jam non est fides, ita altare motum a suo fundamento jam non est altare; sive quod de eadem materia totum, sive de alia fiat altare novum et aliud quod fuerat, altare videtur ideo consecrandum. Propter nanc rationem cavendum existimo ne altare gestatorium consecretur sine fundamento, quod multi custodiunt, et fere ubique custoditur, quamvis in Northmannia, cum ibi eram, non servaretis, sed nudi lapides nusquam affixi consecrarentur. Quod ego non damno, nec tamen facere volo. Ex his quae dixi sequitur quia si tota ecclesia nova fiat, altari sine violatione manente, quoniam sine consecratione altaris alicujus consecrari non debet, aut altare aliquod est ibi renovandum, ut simul cum ecclesia consecretur, aut aqua ab episcopo ad hoc benedicta intus et exterius simpliciter aspergatur. Quae facienda de his dixerim, ex ore et usu aliorum didici; rationem vero eamdem alios habere non nego, sed ego a nullo accepi. Quapropter quod per me, vel per alios sentio, sanctitati vestrae postulatus simpliciter insinuo, donec vobis certius aut melius patefiat. Valete.
 
 
-[0195D] {#pl.158.0195d}
+[195D] {#pl.158.195d}
 424
 EPISTOLA CLX HILDEBERTI EPISCOPI CENOMANENSIS AD ANSELMUM.
 HILDEBERTUS episcopus ANSELMO, Cantuariensi archiepiscopo.
@@ -1673,7 +1672,7 @@ Familiare est sapienti tolerare nescientem, hinc est quod inscientiam 685 meam a
 ### EPISTOLA CLXI. EJUSDEM AD ANSELMUM.
 
 
-[0196C] {#pl.158.0196c}
+[196C] {#pl.158.196c}
 EPISTOLA CLXI. EJUSDEM AD ANSELMUM.
 HILDEBERTUS episcopus ANSELMO, Cantuariensi archiepiscopo.
 Et dies laetus et vultus solemnes cum tuo tractatu mihi pariter accesserunt. Susceperam prius benedictionem tuam servus ego, servus tuus, et egi 696 gratias Deo et tibi devotus affectus 697 meus. Humanum quidem fuit subvenire proximo per compassionis affectum, sed divinum fidem defendere catholicam per inhabitantem in te Spiritum sanctum: utrumque autem operatus est unus atque idem Spiritus, volens tibi virtutum exuberare gratiam, quem suae processionis a Filio defensorem reservabat; in malevolam enim animam non poterat introire sapientia, nec habitare in corpore subdito peccatis. Unde dignum fuit ut advocatus veritatis exemplum praetenderet religionis. Talis propterea pastoralibus excubiis congruebat, cui nihil deesset ad plenitudinem justitiae, nihil ad integritatem doctrinae. Beatum sane pectus quod virtutum conventus reverendum sibi penetrale consecravit. Inde velut ex adytis divina prodeunt oracula, nihilque aliud sacra labia 698 profitentur quam coelestis interpretem voluntatis. Eorum me saepius recordantem stupor opprimit; et dum singula diligenter intueor, omnia Spiritui sancto confiteor ascribenda, cum Psalmista dicens: A Domino factum est istud et est mirabile in oculis nostris (Psal. CXVII, 23 ). Vicem mihi, Pater sancte, rependes, si tuarum participem me feceris orationum. Vale.
@@ -1681,7 +1680,7 @@ Et dies laetus et vultus solemnes cum tuo tractatu mihi pariter accesserunt. Sus
 ### EPISTOLA CLXII. EJUSDEM AD ANSELMUM.
 
 
-[0197B] {#pl.158.0197b}
+[197B] {#pl.158.197b}
 EPISTOLA CLXII. EJUSDEM AD ANSELMUM.
 HILDEBERTUS episcopus ANSELMO, Cantuariensi archiepiscopo.
 Flabellum tibi misi, congruum scilicet propulsandis muscis instrumentum. Est etiam quod in munusculo nostro te interpretari oporteat. Attende ergo quibus muscis immolantes Domino sacerdotes gravius infestentur, quibus frequenter impediantur salutaria altaris officia. Mille sunt occursantium phantasmata cogitationum, mille diaboli suggestiones, mille mortalium tentationes animorum, quae dum se sacrificantium mentibus inopino 699 ingerunt illapsu, dum eas ad alia atque alia cogitanda abstrahunt, dum haereticam moliuntur inducere pravitatem, quid aliud faciunt quam velut quaedam muscae sacrificantes altaris ministros infestant et impediunt? Talium portenta muscarum patriarcha noster Abraham propulsanda praesignavit cum a sacrificiis aves abegerit incursantes; scriptum est enim: Descenderunt volucres super cadavera, et abigebat eas Abraham. Dum igitur destinato tibi flabello descendentes super sacrificia muscas abegeris, a sacrificantis mente supervenientium incursus tentationum, catholicae fidei ventilabro exturbari oportebit. Ita fiet ut quod susceptum est ad usum, mysticum tibi praebeat intellectum. Et quoniam praefatae volucres super sacrificia tantum descendisse leguntur, non etiam coeptum interrupisse officium, sacerdotes Christi tentationes quas perferunt ita docentur abigere, ut a sacramentis altaris talis eos lapsus non cogat abstinere. Hic enim defectus infirmitas est quae virtutem perficiat, non quae virtutis opera in irritum deducat.
@@ -1689,7 +1688,7 @@ Flabellum tibi misi, congruum scilicet propulsandis muscis instrumentum. Est eti
 ### EPISTOLA CLXIII. ANSELMI AD GELDUINUM ABBATEM AQUICINENSEM.
 
 
-[0198A] {#pl.158.0198a}
+[198A] {#pl.158.198a}
 EPISTOLA CLXIII 700 . ANSELMI AD GELDUINUM ABBATEM AQUICINENSEM.
 ANSELMUS, servus Ecclesiae Cantuariensis, GELDUINO, reverendo abbati Aquicinensis coenobii salutem.
 Unde reverentia vestra me consuluit, paucis respondebo. Quaeritis utrum vobis liceat decimas ad ecclesiam vestram pertinentes de manu laicorum eas tenentium emere. Licet utique vobis secundum concessionem apostolici ab aliis 701 redimere quaecunque ecclesiastica episcopali donatione in jus ecclesiae vestrae devenerunt. Nec quantum in vobis est concedere debetis ut aliquis laicus decimas vel ecclesias aut altaria in feudum de vobis teneat. De hoc quod quaeritis 702 utrum spernendum an suscipiendum sit, si quivis 703 hominum aliquid ecclesiasticum, vobis scientibus, sed neque verbo neque munere rem ordientibus, ad opus ecclesiae vestrae redimere voluerit, mihi videtur quod per consilium et donationem episcopi licite hoc 704 suscipere potestis. De depositis propter Simoniacun crimen, 425 unde me consuluistis, videtur mihi quod nullus abbas sua auctoritate eos potest restituere, etiamsi ad monachicum ordinem conversi fuerint. Quod autem quaeritis si quovis alio crimine praeter homicidium clerici conversi a sacerdotio debent arceri, facile nunc determinare quibus criminibus arceri debeant non praesumo, ne misericordia quae multis rationibus in eadem culpa aliis impenditur, aliis negatur, mea sententia cui debeat impendi obstrui videatur, aut cui non debet impendatur. Quod certius judicatur quando de nominato 705 crimine publico vel occulto et de nota persona agitur. Porro quod de ecclesiasticis rebus vobis responderi epistolari brevitate poscitis, nec tempus nec opportunitatem habeo satisfaciendi vestrae petitioni, nec puto breviter hoc posse fieri. Excommunicatos non consulo ut monachos faciatis, nisi praemissa absolutione sui episcopi. Vale.
@@ -1697,13 +1696,13 @@ Unde reverentia vestra me consuluit, paucis respondebo. Quaeritis utrum vobis li
 ### EPISTOLA CLXIV.
 
 
-[0198C] {#pl.158.0198c}
+[198C] {#pl.158.198c}
 EPISTOLA CLXIV.
 Haec et sequentes epistolae habentur infra in Historia Novorum Eadmeri.
 Reverendissimo. . . ANSELMO archiepiscopo WOLSTANUS, Wigornensis episcopus, etc.
 
 
-[0198D] {#pl.158.0198d}
+[198D] {#pl.158.198d}
 Novit prudentia vestra, etc.
 
 ### EPISTOLA CLXV.
@@ -1714,7 +1713,7 @@ Pater sancte, etc.
 ### EPISTOLA CLXVI.
 
 
-[0199A] {#pl.158.0199a}
+[199A] {#pl.158.199a}
 EPISTOLA CLXVI.
 Domino . . . Summo pontifici URBANO frater ANSELMUS, servus Ecclesiae Cantuariae, etc.
 Novimus, Domine, etc.
@@ -1732,7 +1731,7 @@ Suavissimas dilectionis, etc.
 ### EPISTOLA CLXIX.
 
 
-[0199B] {#pl.158.0199b}
+[199B] {#pl.158.199b}
 EPISTOLA CLXIX.
 PASCHALIS episcopus, servus . . . ANSELMO Cantuariensi, etc.
 Fraternitati tuae, etc.
@@ -1750,7 +1749,7 @@ De illata tibi, etc.
 ### EPISTOLA CLXXII.
 
 
-[0199C] {#pl.158.0199c}
+[199C] {#pl.158.199c}
 EPISTOLA CLXXII.
 Vir quidam non contemnendae auctoritatis sancto Anselmo haec scribit.
 Charissime Pater et Domine, etc.
@@ -1770,13 +1769,13 @@ EPISTOLA CLXXV.
 ANSELMUS, etc., domino et amico ROBERTO, comiti de Mellento, etc.
 
 
-[0199D] {#pl.158.0199d}
+[199D] {#pl.158.199d}
 Vos scitis, etc.
 
 ### EPISTOLA CLXXVI.
 
 
-[0200A] {#pl.158.0200a}
+[200A] {#pl.158.200a}
 EPISTOLA CLXXVI.
 HENRICUS rex, etc., ANSELMO archiep., etc. In die sancti etc.
 
@@ -1798,7 +1797,7 @@ Paternitati et sanctitati vestrae, etc.
 ### EPISTOLA CLXXX.
 
 
-[0200B] {#pl.158.0200b}
+[200B] {#pl.158.200b}
 EPISTOLA CLXXX.
 PASCHALIS episcopus, servus, etc., fratri ANSELMO Cantuar, etc.
 De presbyterorum, etc.
@@ -1820,7 +1819,7 @@ Mandastis mihi, etc.
 ### EPISTOLA CLXXXIV.
 
 
-[0200C] {#pl.158.0200c}
+[200C] {#pl.158.200c}
 EPISTOLA CLXXXIV.
 Dilectissimo . . . ANSELMO . . . archiepiscopo, THOMAS, Eboracae metropolis electus, etc.
 Gratias ago vobis, etc.
@@ -1845,7 +1844,7 @@ EPISTOLA CLXXXVIII.
 THOMAS electus, etc., ANSELMO, etc.
 
 
-[0200D] {#pl.158.0200d}
+[200D] {#pl.158.200d}
 Exstat duntaxat fragmentum hujus epistolae, quod incipit : Causam qua differtur sacratio mea, etc.
 
 ### LIBER QUARTUS EPISTOLAS CONTINENS QUAE HACTENUS SUNT INEDITAE(Ex ms. bibliothecae Cottonianae in Anglia.)
@@ -1859,7 +1858,7 @@ Quia divinitus, etc. Exstat inter epistolas Lanfranci quadragesima septima, Patr
 ### EPISTOLA II. ANSELMI AD PASCHALEM PAPAM.
 
 
-[0201A] {#pl.158.0201a}
+[201A] {#pl.158.201a}
 EPISTOLA II. ANSELMI AD PASCHALEM PAPAM.
 Domino reverendo, et Patri diligendo, PASCHALI summo pontifici, ANSELMUS, servus Ecclesiae Cantuariensis, debitam subjectionem, et orationum fidelitatem.
 Quoniam de sedis apostolicae auctoritate pendent filiorum Ecclesiae directiones et consilia, idcirco ad vestrae paternitatis recurro praeceptum et consilium. Cur autem tantum distuli vestrae celsitudini aliquid scribere, postquam redii in Angliam, per latorem praesentium, si placet, poterit agnoscere. Mortuo rege Guillelmo, cujus violentia per triennium exsulavi ab Anglia, cum magno desiderio sum a domino meo rege Henrico, et a principibus ejus et ab Ecclesia Anglorum revocatus, et cum magno gaudio susceptus. Qui postquam intellexerunt institutionem, quam audivi fieri in Romano concilio a venerabilis memoriae praedecessore vestro papa Urbano, ne scilicet aliquis susciperet investituram Ecclesiae de manu laici, et ne episcopus vel abbas homo ejus fieret, sensi et audivi quia nullo modo eam rex et principes ejus vellent suscipere. Qua de re mihi necessarium vestrae celsitudinis consilium exspecto. Quando Romae fui, ostendi praefato domino papae de legatione Romana super regnum Angliae, quam ipsius regni homines asseverant ab antiquis temporibus usque ad nostrum tempus Ecclesiam Cantuariensem tenuisse, quam necessarie ita esse oporteat, nec aliter nisi contra utilitatem Ecclesiae Romanae et Angliae fieri possit. Rei autem hujus rationes praesenti nuntio ex quadam parte ut vobis referat injunximus. Legationem vero, quam usque ad nostrum tempus, secundum praedictum testimonium, Ecclesia tenuerat, mihi domnus papa non abstulit. Audivi tamen quod, dum eram pro fidelitate sedis apostolicae in exsilio, legationem ipsam archiepiscopo Viennensi vestra commendavit auctoritas. Quod quanta difficultate, imo impossibilitate plenum sit, intelligunt hi qui longum et periculosum intervallum maris et regnorum, Franciae scilicet et Burgundiae, inter Angliam et Viennam noverunt, ut scilicet archiepiscopus Viennensis Angliam, aut Angli Viennam pro suis causis frequentent. Quapropter supplex oro, servus et filius paternitatis vestrae, ne meo tempore Ecclesia, quae mihi compatiendo multa adversa pro fidelitate Romanae Ecclesiae in paupertate me exsulante sustinuit, privetur ea dignitate quam ante me in antecessoribus meis se possedisse a vestra sede pronuntiat. Quando de Anglia exivi, erat ibi quidem professione sacerdos, non solum publicanus, sed etiam publicanorum princeps infamissimus, nomine Ranulphus, propter crudelitatem similem flammae comburenti, pronomine Flambardus; cujus flamma qualis sit, non in Anglia solum, sed in exteris regnis longe lateque innotuit. Hunc rex nuper defunctus contra voluntatem omnium religiosorum, contra omnem justitiam ad episcopatum sine omni ejus correctione sublimare me exsulante praesumpsit. Qualis autem ante episcopatum vel post episcopatum in Simonia et in aliis criminibus exstiterit, chartae praesentis lator intimare poterit. Talis tamen pontifex, sicut ipse inordinate est, ubi non 428 debuit, consecratus, ita extra dioecesim suam ecclesias et personas sua sacratione contaminare non dubitavit. Hunc quando redii in Angliam, inveni captum a rege pro pecunia quam de ministeriis suis, velut publicanus, debebat male retenta, ut plena testatur regis curia, populo gaudente, velut de leone circumquaque vastante compresso. De quo, quando captus est, in audientia regiae curiae archiepiscopus ejus qui postea defunctus est, confessus est se illum non tenere pro fratre vel episcopo, et mentitum sibi esse omnia quae consecrandus promiserat. Qui audiens reditum meum. auxilio meo sibi subveniri ut episcopo postulavit. Misi itaque ad eum quatuor episcopos cum praesentium portitore, dicens quia, si vellet se sic ad episcopatum accessisse ostendere ut tanquam episcopus tractari deberet, facerem ut libertatem hoc faciendi haberet; timebam tamen, fateor, maledictionibus populique lapidibus obrui, qui crudelitatem ejus cohibitam in libertatem inducerem. At episcopi in hoc, quia per eos quaesivi, eum sibi defecisse retulerunt. Qui postea clam de captione fugit in Northmanniam, ac inimicis regis domini sui sociatus, dominum piratarum, quos in mari misit, sicut pro certo dicitur, se constituit. De hoc quoniam Ecclesia sibi commissa, inter barbaros multis periculis exposita, diu pastore carere nequit, et de ecclesiis et personis quos consecravit consilii vestri jussionem postulamus. Mortuo archiepiscopo Eboracensi postquam reversus sum, electus est in ejus locum episcopus Refordensis, vir admodum litteratus, et in ecclesiasticis disciplinis eruditus. In hac electione nos episcopi clero et populo ejusdem Ecclesiae assensum praebuimus. Quem valde desiderantem se vestro praesentare conspectui, ut pallii largitatione a vestra benignitate pro consuetudine honoraretur, rex pro quibusdam causis consilio principum suorum retinuit; atque ut illi pallium mittatis, celsitudinem vestram postulando impetrare desiderat. Cujus petitioni largitatem vestram favere, si preces nostras placet admittere, suppliciter flagitamus.
@@ -1867,7 +1866,7 @@ Quoniam de sedis apostolicae auctoritate pendent filiorum Ecclesiae directiones 
 ### EPISTOLA III. VULSTANI EPISCOPI WIGORNIENSIS AD ANSELMUM.
 
 
-[0202D] {#pl.158.0202d}
+[202D] {#pl.158.202d}
 EPISTOLA III. VULSTANI EPISCOPI WIGORNIENSIS AD ANSELMUM.
 706
 Reverendissimo ac beatissimo vitae sanctitate, et summae sedis dignitate praelato, ANSELMO archiepiscopo, VULSTANUS servorum Dei minimus, Wigorniensis Ecclesiae episcopus merito indignus, orationis obsequia, fideliaque ex charitate servitia.
@@ -1876,7 +1875,7 @@ De iis, unde nobis dignitas vestra scribere et nostrae parvitatis est dignata co
 ### EPISTOLA IV. ANSELMI AD PASCHALEM PAPAM.
 
 
-[0203B] {#pl.158.0203b}
+[203B] {#pl.158.203b}
 EPISTOLA IV. ANSELMI AD PASCHALEM PAPAM.
 707
 Domino reverendo, et Patri diligendo, PASCHALI summo pontifici, ANSELMUS servus Ecclesiae Cantuariensis, debitam subjectionem, et orationum assiduitatem.
@@ -1885,21 +1884,21 @@ Postquam revocatus ad episcopatum redii in Angliam, ostendi decreta apostolica q
 ### EPISTOLA V. ANSELMI AD HENRICUM REGEM ANGLORUM.
 
 
-[0203C] {#pl.158.0203c}
+[203C] {#pl.158.203c}
 EPISTOLA V. ANSELMI AD HENRICUM REGEM ANGLORUM.
 
 
-[0203D] {#pl.158.0203d}
+[203D] {#pl.158.203d}
 Glorioso domino suo HENRICO, gratia Dei, regi Anglorum, ANSELMUS archiepiscopus, fidele servitium et fideles orationes.
 
 
-[0204A] {#pl.158.0204a}
+[204A] {#pl.158.204a}
 Precor vos, mi charissime domine, ut dominum et regem et tutorem Ecclesiae Dei vobis commissae, ut audiatis intente planctum istius monachi de Micelei, et secundum quod intelligetis vos decere et Ecclesiae expedire, sentiat regiam et paternam vestram subventionem et consolationem. Ego vero, fidelissimus animae vestrae et corporis vestri, et veri honoris vestri, consulo vobis et obsecro ne, proponendo Ecclesiis Dei personas quales non debetis et aliter quam debetis, et consilio secundum quorum consilium non debetis, attrahatis, quod absit! iram Dei super vos. Certum enim est quia jam in aliquibus pravi et infideles, quantum ad animam vestram, consiliarii, aliter quam oporteret vobis consuluerunt. Omnipotens Deus sic vobis det regere quae vobis commisit ut ipse vos regat et ab omni malo tueatur.
 
 ### EPISTOLA VI. ANSELMI AD PASCHALEM PAPAM.
 
 
-[0204B] {#pl.158.0204b}
+[204B] {#pl.158.204b}
 EPISTOLA VI. ANSELMI AD PASCHALEM PAPAM.
 Domino reverendo, et Patri diligendo, PASCHALI summo pontifici, ANSELMUS servus Ecclesiae Cantuariensis, debitam subjectionem, et orationum assiduitatem.
 Quanto studio mens mea sedis apostolicae reverentiam et obedientiam pro sua possibilitate amplectatur, testantur multae et gravissimae tribulationes cordis mei soli Deo et mihi notae, quas ab initio episcopatus 429 mei per quatuor annos in Anglia, et per biennium in exsilio passus sum, quia ejusdem sedis subjectionem abnegare nolui. A qua intentione spero in Deo quia nihil est quod me retrahere possit. Quapropter in quantum mihi possibile est, omnes actus meos ejusdem auctoritatis dispositioni dirigendos et ubi opus est corrigendos volo committere. Qualiter ergo sim ad praesens in Anglia, breviter scribo, quia latoribus praesentium plenius hoc viva voce significandum dimitto, postquam revocatus a rege Angliae qui nunc est, ad episcopatum redii, offendi decreta apostolica quae in Romano concilio praesens audivi, ne scilicet laicus investituras ecclesiarum daret, neque aliquis de manu ejus acciperet, aut pro hoc homo ejus fieret, nec aliquis haec praesumentem consecraret; qui vero haec transgrederetur, excommunicationi sancti concilii subjaceret. Quod audientes rex et principes ejus, ipsi etiam episcopi, quanta mala hinc processura, quid potius se facturos quam haec decreta suscepturos acclamaverunt, gravor dicere; dicant legati praesentes qui audierunt. Tandem in me conversi uno sensu pariter omnes affirmaverunt me posse exstinguere omne malum, quod ex his decretis processerit; asseverant, si precibus episcoporum meas vellem associare, quatenus celsitudini vestrae placeret praedictam sententiam mitigare. Quod si facere recusarem, omne malum quod inde eveniret, mihi imputandum sine ulla mea excusatione judicarent. Ne igitur aliquid videar contemnere, aut meo solo sensu vel propria voluntate quidquam facere, nec illos audeo non audire, nec de vestrae sanctitatis dispositione aliquatenus volo exire. Servata igitur apud me reverentia et obedientia sedis apostolicae, precor ut, quantum dignitas vestra secundum Deum permittit, petitioni praedictae, quam vobis legati exponent, juxta sapientiam vestram, condescendatis; et quid me jubeatis in hac re facere, quidquid futurum sit, per legatos praesentes certum me faciatis. Oramus omnipotentem Deum ut paternitatem diu incolumem in integra prosperitate ad Ecclesiae suae robur et consolationem conservet.
@@ -1907,7 +1906,7 @@ Quanto studio mens mea sedis apostolicae reverentiam et obedientiam pro sua poss
 ### EPISTOLA VII. ANSELMI AD GUILLELMUM WINTONIAE ELECTUM EPI SCOPUM.
 
 
-[0205B] {#pl.158.0205b}
+[205B] {#pl.158.205b}
 EPISTOLA VII. ANSELMI AD GUILLELMUM WINTONIAE ELECTUM EPI SCOPUM.
 ANSELMUS archiepiscopus, dilecto dilectori suo GUILLELMO electo episcopo Wintoniae, salutem.
 Mandate mihi si in proximis Quatuor Temporibus venturi estis ad me pro sacerdotio, et si in sequenti die post acceptionem sacerdotii vultis consecrationem episcopalem accipere. Oportet enim me hoc praescire, quia si tunc consecrationem episcopi suscepturi estis, veniam tunc Cantuariam, et invitabo episcopos qui mecum sint, ad tale opus, ut decet, faciendum. Si autem sacerdotium tantum praedicto tempore vultis accipere, non veniam tunc Cantuariam, quia ubicunque fuero illud facere potero. Ubi autem tunc ero, prius charitati vestrae notificabo.
@@ -1915,18 +1914,18 @@ Mandate mihi si in proximis Quatuor Temporibus venturi estis ad me pro sacerdoti
 ### EPISTOLA VIII. ANSELMI AD JOANNEM PRIOREM.
 
 
-[0205C] {#pl.158.0205c}
+[205C] {#pl.158.205c}
 EPISTOLA VIII. ANSELMI AD JOANNEM PRIOREM.
 ANSELMUS servus Ecclesiae Cantuariensis, amico suo JOANNI, priori canonicorum de monte S. Eligii, et congregationi sub illo Deo servienti, salutem.
 
 
-[0205D] {#pl.158.0205d}
+[205D] {#pl.158.205d}
 Clericus iste natione Anglus, nomine Northmannus de quadam ecclesia in qua noviter sunt congregati clerici qui regulariter vestro more vivere volunt, venit ad vos desiderans vobiscum aliquanto tempore, quanto vobis placuerit, conversari, quatenus vestro ordine et vestris consuetudinibus instrui possit in servitio Dei ad suam et aliorum utilitatem. Qui quoniam noster familiaris est, ne aliquis suspicetur eum alia causa peregrinari, rogat litterarum nostrarum testimonio notificari, et nostra notitia et prece apud vos ad hoc quod desiderat adjuvari. Quamvis ergo de vestra religione nihil nisi sola dilectione meruimus, tamen quia de vestra conversatione et benevolentia confido, quoniam religiosorum est ad religionem volentes proficere libenter, cum opportunitas se exhibet, instruere, precor ut ei, quantum vobis opportunum erit, concedatis, sicut postulat, in vestra conversatione remanere.
 
 ### EPISTOLA IX. ANSELMI AD BALDUINUM REGEM HIERUSALEM.
 
 
-[0206A] {#pl.158.0206a}
+[206A] {#pl.158.206a}
 EPISTOLA IX. ANSELMI AD BALDUINUM REGEM HIERUSALEM.
 BALDUINO, gratia Dei, regi Hierusalem, charissimo domino, ANSELMUS, servus Ecclesiae Cantuariensis, per regnum terrenum ad coeleste sublimari.
 Benedictus Deus in donis suis, et sanctus in omnibus operibus suis (Psal. XLIV, 13 ), qui vos ad regis dignitatem sua gratia in illa terra exaltavit in qua ipse Dominus noster Jesus Christus per se ipsum principium Christianitati seminans, Ecclesiam suam, ut inde per totum orbem propagaretur, novam plantavit, quam propter peccata hominum judicio Dei ab infidelibus diu ibidem oppressam sua misericordia nostris temporibus mirabiliter resuscitavit. Ego itaque, memor magnae dilectionis et beneficiorum quae in patre et matre vestra et filiis eorum erga me sum expertus, exprimere scribendo nequeo quantum de gratia Dei quam in fratre vestro et vobis, eligendo vos ad illam dignitatem ostendit, gaudeo, et quanto affectu ut vos qui fratri successistis, non tam vobis quam Deo regnare studeatis, desidero. Unde, mi charissime domine, etiamsi mea exhortatione non egeatis tamen ex cordis abundantia, ut fidelissimus amicus precor vos, moneo, obsecro, et Deum oro quatenus sub lege Dei vivendo voluntatem vestram voluntati Dei per omnia subdatis. Tunc enim vere regnatis ad vestram utilitatem, si regnatis secundum Dei voluntatem. Ne putetis vobis, sicut multi mali reges faciunt, Ecclesiam Dei quasi domino ad serviendum esse datam, sed sicut advocato et defensori esse commendatam. Nihil magis diligit Deus in hoc mundo quam libertatem Ecclesiae suae. Qui ei volunt non tam prodesse quam dominari, procul dubio Deo probantur adversari. Liberam vult esse Deus sponsam suam, non ancillam. Qui eam sicut filii matrem tractant et honorant, vere se filios ejus et filios Dei esse probant. Qui vero illi quasi subditae dominantur, non filios, sed alienos se faciunt, et ideo juste ab haereditate et dote illi promissa exhaeredantur. Qualem illam constituetis in regno vestro, in hac nova resuscitatione talem illam diu 430 suscipient et servabunt in futura generatione. Quod autem ego vobis persuadere desidero, oro Deum omnipotentem ut ipse persuadeat, et sic vos in via mandatorum suorum deducat, et ad gloriam regni coelestis perducat. Amen. Remerium latorem praesentium, qui se de vestra nutritura esse cognoscit, celsitudini vestrae commendo. Et quia mecum diu conversatus de domo nostra, ubi se sua strenuitate et bonis moribus valde amabilem fecit, ad vos vadit; precor, ut Dominum dilectum, quatenus apud vos melius illi sit, propter amorem nostrum. Valete.
@@ -1934,7 +1933,7 @@ Benedictus Deus in donis suis, et sanctus in omnibus operibus suis (Psal. XLIV, 
 ### EPISTOLA X. ANSELMI AD ANHELITEM ABBATISSAM EJUSQUE SANCTIMONIALES.
 
 
-[0207A] {#pl.158.0207a}
+[207A] {#pl.158.207a}
 EPISTOLA X. ANSELMI AD ANHELITEM ABBATISSAM EJUSQUE SANCTIMONIALES.
 ANSELMUS archiepiscopus, filiae charissimae, domnae abbatissae ANHELITI et sanctimonialibus, sub ea Christo famulantibus, salutem et benedictionem.
 Si vos multum non amarem, multum vos increparem, quia postquam vos ipsae ad me nuntium vestrum misistis, et de illo mortuo quem quidam volunt pro sancto haberi quid vobis faciendum esset nostrum consilium requisistis, in consilio nostro non stetistis, sed insuper praecepto nostro inobedientes exstititis. Quapropter mandans praecipio vobis ut, si a divino officio suspendi non vultis, omnem amodo honorem cuivis sancto debitum illi mortuo auferatis, et ei nec oblationem faciatis, nec factam ad opus vestrum suscipiatis. Filium autem ejus qui ad tumbam ipsius decumbit et ibi moratur a villa depellite, nec ei amplius aliquam inibi facultatem manendi relinquite. Valete.
@@ -1942,7 +1941,7 @@ Si vos multum non amarem, multum vos increparem, quia postquam vos ipsae ad me n
 ### EPISTOLA XI. ANSELMI AD HILDEBERTUM CENOMANENSEM EPISCOPUM.
 
 
-[0207B] {#pl.158.0207b}
+[207B] {#pl.158.207b}
 EPISTOLA XI. ANSELMI AD HILDEBERTUM CENOMANENSEM EPISCOPUM.
 708
 ANSELMUS servus Ecclesiae Cantuariensis, HILDEBERTO domino, et reverendo coepiscopo Cenomanensi, salutem temporalem et aeternam.
@@ -1951,7 +1950,7 @@ Litterae vestrae sanctitatis valde me vobis debitorem reddunt, non quia me supra
 ### EPISTOLA XII. ANSELMI AD MATHILDEM REGINAM ANGLORUM.
 
 
-[0207D] {#pl.158.0207d}
+[207D] {#pl.158.207d}
 EPISTOLA XII. ANSELMI AD MATHILDEM REGINAM ANGLORUM.
 Dominae et filiae charissimae MATHILDI reginae Anglorum, ANSELMUS archiepiscopus Cantuariae, fideles orationes, et fidele servitium, et benedictionem Dei et suam.
 Gratias ago Deo et celsitudini vestrae pro bona voluntate, quam erga me habetis et erga Ecclesiam Dei, et oro Deum omnipotentem, ut in sua dilectione vestram augeat devotionem, et sic vos in hoc faciat perseverare ut aeternam ab eo recipiatis retributionem. Oro etiam ut sic faciat vestram bonam intentionem proficere quatenus per vos cor Domini nostri regis avertat a consiliis principum quae reprobat, et consilio suo quod in aeternum manet, adhaerere faciat. Consolationem et exhortationem vestram gratanter sicut a domina et secundum Deum amica accipio, quia de Dei dilectione illam procedere intelligo. Si quid placet vestrae dilectioni mihi mandare, latori praesentium sicut mihi ipsi viva voce secure potestis intimare. Omnipotens Deus omnes actus vestros dirigat, et vos ab omni malo custodiat.
@@ -1959,28 +1958,28 @@ Gratias ago Deo et celsitudini vestrae pro bona voluntate, quam erga me habetis 
 ### EPISTOLA XIII. ANSELMI AD ROBERTUM COMITEM FLANDRIAE.
 
 
-[0208A] {#pl.158.0208a}
+[208A] {#pl.158.208a}
 EPISTOLA XIII. ANSELMI AD ROBERTUM COMITEM FLANDRIAE.
 Domino, et in Deo dilecto, ROBERTO comiti Flandriae, ANSELMUS, servus Ecclesiae Cantuariensis fideles orationes cum servitio.
 
 
-[0208B] {#pl.158.0208b}
+[208B] {#pl.158.208b}
 Audivi quia quosdam de vestris abbatibus concessistis regulari electione ordinari, ut investituram de manu vestra non acciperent. Unde gratias ago Deo cujus gratia cor vestrum ad hoc quod sibi placet direxerit, et gaudeo pro vobis quia ecclesiasticis institutis ad Christianae religionis profectum valentibus sine contradictione favetis. Cum enim hoc facitis, non homini, sed Deo obeditis, et vos verum et fidelem filium Ecclesiae Dei et verum Christianum ostenditis et vos esse de ovibus beato Petro apostolo commendatis, cui Deus claves dedit regni coelorum monstratis. Certum quippe est quoniam qui non obedit Romani pontificis ordinationibus, quae fiunt propter religionis Christianae custodiam, inobediens est apostolo Petro cujus vicarius est, nec est de grege illo qui ei a Deo commissus est. Quaerat igitur ille alias regni coelorum portas, quia per illas non intrabit quarum claves Petrus apostolus portat. Gaudens itaque gratias ago vobis, et oro ut Deus retribuat vobis, quia bonum exemplum aliis principibus datis, et omnes servos Dei hoc modo ut orent pro vobis invitatis et Deum ad amorem et auxilium vestrum in vestris negotiis invocatis. Precor, obsecro, moneo, consulo, ut fidelis animae vestrae, mi domine, et ut in Deo vere dilecte, ut nunquam aestimetis vestrae celsitudinis minui dignitatem, si spousae Dei et matris vestrae Ecclesiae amatis et defenditis libertatem; nec putetis vos humiliari, si eam exaltatis, nec credatis vos debilitari, si eam roboratis. Videte circumspicite, exempla sunt in promptu; considerate principes qui illam impugnant et conculcant, ad quid proficiunt, ad quid deveniunt? Satis patet, non eget dictu. Certe qui illam glorificant, cum illa et in illa glorificabuntur. Inter quos Deus vos et conjugem vestram et prolem vestram in praesenti et in futura vita annumeret. Amen.
 
 
-[0208D] {#pl.158.0208d}
+[208D] {#pl.158.208d}
 431
 EPISTOLA XIV. ANSELMI AD ROGERUM, ROBERTUM ALIOSQUE ABBATES.
 ANSELMUS, gratia Dei, archiepiscopus Cantuariensis, ROGERO abbati, et ROBERTO filio comitis Hugonis et aliis monachis de monasterio Sancti Ebrulfi.
 
 
-[0209A] {#pl.158.0209a}
+[209A] {#pl.158.209a}
 Nimis palam est, nec dissimulari ullatenus potest quomodo ingressi estis coenobium Sancti Edmundi, et qua violentia extorquere conamini electionem fratribus ejusdem Ecclesiae et assensum vestrae inordinatae voluntatis. Quod quam irreligiose, quam contra monachicum propositum, et contra regulam sancti Benedicti, quam professi estis, et contra sacram Scripturam quae dicit : Nemo sibi sumit honorem, sed qui vocatur a Deo (Hebr. V, 4), et contra ipsum Deum faciatis, videt ipse Deus qui discernit inter pastorem et lupum rapacem. Et quidem dominum meum regem prohibere nequeo quin vos constituat super terrena, sed super animas propter quas abbas et dicitur et constituitur, nemo potest quemquam constituere, nisi quibus Deus dedit potestatem ligandi atque solvendi. In meo primatu et archiepiscopatu est illa Ecclesia, et proprie pertinent ejus consecrationes ad archiepiscopum Cantuariae, quem me esse non ignoratis. Nihil igitur eorum quae ad me pertinent alicui vestrum unquam concessi aut concedo; imo oro Deum et conabor, quantum adjuvante Deo potero, ut Deus convertat cor domini mei regis ad hoc quod Deo magis placet, et animae ejus expedit; et faciet eum corrigere secundum voluntatem suam, si quid contra eam facit. Christiani estis sub Christiana lege, et sub monastica professione vos vivere profitemini. Si contra hoc facitis, nec Christianos nec monachos vos esse aperte ipso opere fatemini. Certissimum autem est quia si in hoc perseveratis, contra praedictam professionem facitis. Moneo igitur vos, ut Christianos et monachos, quatenus vos plus Deus timere quam hominem ostendatis, et ab incoepta perversitate constanter desistatis. Quod si magis adversari Deo vultis quam hominibus, annuntio vobis quia Deus adversabitur animabus vestris. Deus cui dicitur: Tibi derelictus est pauper; orphano tu eris adjutor (Psal. X, 14 ), ipse videat et intueatur, si quas tribulationes fratribus ejusdem Ecclesiae deinceps feceritis.
 
 ### EPISTOLA XV. ANSELMI AD GERARDUM EBORACENSEM ARCHIEPISCOPUM.
 
 
-[0209C] {#pl.158.0209c}
+[209C] {#pl.158.209c}
 EPISTOLA XV. ANSELMI AD GERARDUM EBORACENSEM ARCHIEPISCOPUM.
 ANSELMUS, Ecclesiae Cantuariensis servus, reverendo archiepiscopo GERARDO Eboracensi, salutem.
 Sciat charitas vestra quia litteras illas quas queritur legi et transcribi, nec ego alicui ostendi, nec dedi vel misi, nec aliquis per me, nec scio quomodo factum sit quod aliquis eas ut transcriberentur habuit; et cum hoc legi in litteris vestris factum esse, mihi displicuit. Et quamvis vestra prudentia nihil suspicetur de me quod dedeceat, meum tamen est confiteri et asserere, quia non amo contumeliam vestram, aut alicujus coepiscoporum meorum, nec quoquo modo res se habeat de litteris illis, mendacii vos arguendos existimo. Cum autem loquar vobis, cum si quid rescribo non sufficit, viva voce spero me satisfacturum esse, quia nec ego in hac re culpabilis sum, nec a legatis nostris aliqua immissa est falsitas. Capitula concilii solummodo mitto, quia sententiarum eorum expositiones nulli volo transcribere, donec vestro et aliorum episcoporum qui in concilio adfuerunt approbentur judicio.
@@ -1988,7 +1987,7 @@ Sciat charitas vestra quia litteras illas quas queritur legi et transcribi, nec 
 ### EPISTOLA XVI. ANSELMI AD EUMDEM.
 
 
-[0210A] {#pl.158.0210a}
+[210A] {#pl.158.210a}
 EPISTOLA XVI. ANSELMI AD EUMDEM.
 ANSELMUS, servus Ecclesiae Cantuariensis, reverendo archiepiscopo GERARDO Eboracensi, salutem.
 Laetor de vestro bono et religioso studio circa clericorum vestrorum integritatem. Ad ea vero de quibus vestra prudentia nostrum petit consilium, respondeo quia de iis quae in concilio nostro et coepiscoporum nostrorum communi consensu statuta sunt, nihil relaxandum consulo. De iis autem de quibus in eodem concilio non tractavimus, non enim simul omnia necessaria potuimus, ut de ablatione praebendarum ante idem concilium venditarum, et de similibus, quoniam non solum ad meam et vestram personam, et ecclesias nostras pertinent, sed etiam ad multas ecclesias et personas, et in iis multi dissentiunt, conveniens mihi videtur ut in proxima Nativitate Domini nostro et coepiscoporum nostrorum communi consilio Deo dictante sententiam certam statuamus.
@@ -1996,7 +1995,7 @@ Laetor de vestro bono et religioso studio circa clericorum vestrorum integritate
 ### EPISTOLA XVII. HUGONIS ABBATIS CLUNIACENSIS AD ANSELMUM.
 
 
-[0210B] {#pl.158.0210b}
+[210B] {#pl.158.210b}
 EPISTOLA XVII. HUGONIS ABBATIS CLUNIACENSIS AD ANSELMUM.
 Dulcissimo ac venerabili, merito amando venerandoque Patri domino ANSELMO, sanctae Cantuariensis Ecclesiae summo pontifici, frater HUGO abbas Cluniacensis, cum suo pusillo grege, quod praeparavit Deus diligentibus se in veritate.
 Quoniam, vir sanctissime, difficile est optata nos ad invicem satiari praesentia, vel mutua et frequenti collatione corda nostra delectari, bonum arbitramur, si saltem litterali visitatione animos nostros pro tempore pascamus. Quis enim tam gloriosum tamque spiritualem habens in Christo amicum, qualem vos divina nobis concessit gratia, non omnimodis optet saluberrima illius recordatione recreari et relevari sancta renuntiatione. Prius quidem quam faciem vestram videremus, ille suavissimus odor bonae famae, aures nostras reverberans, jam dulcedine sua nostrum interiorem hominem impinguabat. At postquam vestram hilarem praesentiam cernere Deo volente meruimus, non est facile dictu qualiter totus vobis adhaesimus, vestroque cordi quasi partem nostri univimus. Verum non haec nostra sunt, sed illius qui spirat ubi vult (Joan. III, 8). Ipsi gratias agimus, ipsum exoramus ut quos ita junxit in hac vita, non permittat separari in coelesti gloria. Perpendimus satis vos multas et graves postquam a nobis discessistis pertulisse anxietates. Et si voluntas esset summi dispositoris, scimus vos desiderasse multo magis cum Maria sedere ad pedes Domini (Luc. X, 39 ) ejusque vultum contemplari, quam laborare ministrando cum Martha (ibid., 40 ). Verumtamen quia potestas hominis non est in manu ipsius, date manum voluntati illius, cui est cura de vobis, quique luce clarius novit quid sit vobis salubrius. In eo totam spem vestram reponite, ab ipso virtutem et perseverantiam quaerite quantum fieri potest, patiens ad omnia. Adsit vobis ille qui nulli unquam defuit in ipso speranti. Sed cur nos imperiti aquam in mare deferimus, dum sanctitatem vestram quasi docere praesumimus? Non docemus, sed praecordialem amicum nostrum consolari volumus; hoc tantum secure addentes, quia domus Cluniacensis ancilla vestra in vita et morte vestrae non deerit servituti. Filium autem nostrum domnum Gofridum sacristam ad partes illas, sicut ab ipso melius audietis, destinantes vestrae commendare paternitati necesse non arbitrantur, quoniam cum 432 magnis saepius referre solet quantae charitatis consilium auxiliumque ei in praeterito anno contulistis. Nec solum ipse, sed et omnes fratres nostri per vestram transeuntes praesentiam, plurimam vestrae sanctitatis praedicant charitatem. Super quibus, quantas praevalemus gratias persolventes humiliter petimus ut per hunc ad nos remeantem vestrum esse, vestrumque velle, nobis insinuare dignemini, ut gaudere possimus cum gaudente et cum dolente, quod omnipotens Deus avertat a vobis, ut filii condoleamus. Gratia Dei et pax vobiscum, pater gloriose. Memento nostri in sanctis orationibus vestris.
@@ -2004,7 +2003,7 @@ Quoniam, vir sanctissime, difficile est optata nos ad invicem satiari praesentia
 ### EPISTOLA XVIII. ANSELMI AD HUGONEM LUGDUNENSEM ARCHIEPISCOPUM.
 
 
-[0211B] {#pl.158.0211b}
+[211B] {#pl.158.211b}
 EPISTOLA XVIII. ANSELMI AD HUGONEM LUGDUNENSEM ARCHIEPISCOPUM.
 709
 Domino reverendo, et Patri diligendo, HUGONI venerabili primati Lugdunensi, ANSELMUS servus Ecclesiae Cantuariensis, quod servus, quod filius, quod totus suus.
@@ -2013,7 +2012,7 @@ Gaudendo gratias agimus Deo, et gratias agendo gaudemus quia pietas divina vestr
 ### EPISTOLA XIX. ANSELMI AD DIACUM S. JACOBI EPISCOPUM
 
 
-[0212A] {#pl.158.0212a}
+[212A] {#pl.158.212a}
 EPISTOLA XIX. ANSELMI AD DIACUM S. JACOBI EPISCOPUM
 DIACO reverendo Sancti Jacobi episcopo ANSELMUS, servus Ecclesiae Cantuariensis, gratiae supernae auxilium et consolationem.
 Cum semper nos Christiani invicem congaudere debeamus et condolere, tunc utique maxime cum prosperitatem et exaltationem Christianitatis et adversitatem ad ejusdem humiliationem cognoscimus pertinere; vestri itaque timoris atque doloris ex litteris vestris causam cognoscentes, unde timetis, inde timemus, et quod doletis, pariter dolemus. Quia milites nostros contra Sarracenos ad vestrum auxilium commoneri desideratis, libenter pro opportunitate nostra eos commonebimus, et ad subventionem Christianorum commovebimus. Sed noverit sanctitas vestra quia regnum Anglorum bellorum contra se undique surgentium nuntio fere quotidiano commovetur, unde satis vereor ne contingat nos pro vobis minus prodesse, quia nobis hostes timemus obesse. Nam dum quisque curat tueri propria minus potest curare communia. Conabimur tamen, Deo annuente, hoc efficere orationum devotione, quod non valemus militum collectione. Speramus autem in misericordia Dei quia non relinquet virgam peccatorum super sortem justorum (Psal. CXXIV, 3), neque tradet bestiis animas confitentes sibi (Psal. LXXIII, 9). Omnipotens Deus adjutor in opportunitatibus, in tribulatione (Psal. IX, 10 ), subveniat vobis secundum necessitatem vestrae tribulationis. Amen.
@@ -2021,7 +2020,7 @@ Cum semper nos Christiani invicem congaudere debeamus et condolere, tunc utique 
 ### EPISTOLA XX. ANSELMI AD GUILLELMUM ROTHOMAGENSEM ARCHIEPISCOPUM.
 
 
-[0212C] {#pl.158.0212c}
+[212C] {#pl.158.212c}
 EPISTOLA XX. ANSELMI AD GUILLELMUM ROTHOMAGENSEM ARCHIEPISCOPUM.
 Domino et Patri GUILLELMO, reverendo archiepiscopo Rothomagensi, ANSELMUS servus Ecclesiae Cantuariensis, salutem.
 Clamo et queror ad vos, et ad vos et ad omnes episcopos et abbates et totam Ecclesiam Northmanniae pro me et pro congregatione ecclesiae Sancti Edmundi quae est in Anglia, de abbate monasterii Sancti Ebrulfi quod est in Northmannia, et vestram peto justitiam. Injuria, quam nobis nimis inordinate fecit in Anglia, praeter opinionem quam de illo habebamus, haec est. Juvenem quemdam filium comitis Hugonis de Cestre, nimis carentem prudentia et utilitate et virtutibus ad abbatis pertinentibus personam, per potestatem regiam ingessit in ecclesiam Sancti Edmundi cum armis, monachis, quantum in ipsis erat, recusantibus et contradicentibus, et omnino sine nostra concessione, ad quem pertinent omnes ejusdem ecclesiae consecrationes. Qui ibi nititur extorquere ab ipsis monachis obedientiam et electionem, et ut animas suas commendent illi custodiendas, qui quam non idoneus ad hoc sit, aperte cognoscitur, quia ipse nusquam sine laterna et custodia, atque antequam ad hoc assumeretur, sibi ipsi credebatur. Precor igitur ut eumdem abbatem auctoritate vestra monachum suum revocare cogatis, et ecclesiam quam inique opprimit, velut a lupo rapace et oves dispergente liberetis, ne nos aliquid super monachum vestrum nostrae auctoritatis censum, vestra cessante, facere cogamur. Valete.
@@ -2029,36 +2028,36 @@ Clamo et queror ad vos, et ad vos et ad omnes episcopos et abbates et totam Eccl
 ### EPISTOLA XXI. ANSELMI AD ELFERUM ET ALIOS MONACHOS.
 
 
-[0213A] {#pl.158.0213a}
+[213A] {#pl.158.213a}
 EPISTOLA XXI. ANSELMI AD ELFERUM ET ALIOS MONACHOS.
 ANSELMUS archiepiscopus, fratribus et filiis charissimis, priori ELFERO, et aliis monachis coenobii Sancti Edmundi, salutem et benedictionem Dei.
 Misereor et compatior charitati vestrae in longa et nimia tribulatione laboranti. Et tanto magis affectuosius hoc facio, quanto vos non pro terrenae rei cupiditate, sed pro justitia tribulari considero. Justitia enim est, quia non contra ordinem vestrum, non contra regulam S. Benedicti, non contra auctoritatem aliorum sanctorum Patrum, nec sine consilio eorum a quibus religionis regimen et consilium exspectare debetis, abbatem vultis accipere. Quapropter si propter hoc perturbationes et molestias patimini, videbit Deus qui omnia mala aut corrigit, aut punit, et bona nutrit et confortat, et dabit vobis consolationem suam congruo tempore qui adjutor est in opportunitatibus in tribulatione (Psal. IX, 10 ), si tamen flagella Patris sustinere humiliter volueritis, et in spe misericordiae ejus non defeceritis. Ad illum clamate non solum orando, sed et vitam vestram in mandatis ejus et in ordinis vestri custodia toto corde, toto conatu, in omni loco et in omni tempore servando. Gravis est aliquando et ingrata in tribulatione patientibus verborum sine alio auxilio consolatio, sed non debet hoc esse servis Dei, qui spem certam habent in Deo, quia quanto major est tribulatio, tanto major sequitur patientiae retributio. Omnipotens Deus sua vos laetificet consolatione, et in prosperis et in adversis sua vos semper protegat benedictione.
 
 
-[0213C] {#pl.158.0213c}
+[213C] {#pl.158.213c}
 433
 EPISTOLA XXII. ANSELMI AD GUILLELMUM ROTHOMAGENSEM ARCHIEPISCOPUM
 Domino et Patri reverendo GUILLELMO, archiepiscopo Rothomagensi, ANSELMUS, servus Ecclesiae Cantuariensis, cum assiduis orationibus fidele servitium.
 
 
-[0213D] {#pl.158.0213d}
+[213D] {#pl.158.213d}
 Pro injuria et oppressionibus, pro gravaminibus, pro destructione ecclesiae S. Edmundi clamavi ad paternitatem vestram, et nondum exaudistis clamorem nostrum, conquestus sum, et nondum sensi compassionem vestram. Promisistis vos facturos quod rogaveram de monachis monasterii S. Ebrulfi qui praedictam ecclesiam gravant, spoliant, destruunt, sed nimis moratur effectus promissionis vestrae, adhuc clamo intimo doloris corde cogente pro me ad cujus propriam curam pertinet illa ecclesia, et pro fratribus qui in ea conversantur ; propter Deum, si zelum Dei habetis, si episcopalem pietatem habetis, rogo, obsecro, ad vestigia vestra mente me prosterno, succurrite, miseremini orphanis et viduae Ecclesiae, quibus pro parte invehitur privignus, pro pastore lupus, pro ductore caecus, pro doctore nescius, pro abbate fur et latro, quia non intrat per ostium. Revocate monachos vestros, liberate nos ab oppressionibus eorum. Facite ut abbas monasterii S. Ebrulfi revocet monachos suos, quos contra legem Dei et ordinem suum in ecclesiam praedictam ingessit, et res ejusdem ecclesiae quas inde abstulit sacrilega rapina, juste restituat. Valete et succurrite, precor, festinate.
 
 ### EPISTOLA XXIII. ANSELMI AD ROBERTUM, ERNULFUM, RADULFUM, PHILIPPUM, BERNARDUM ET ALIOS.
 
 
-[0214A] {#pl.158.0214a}
+[214A] {#pl.158.214a}
 EPISTOLA XXIII. ANSELMI AD ROBERTUM, ERNULFUM, RADULFUM, PHILIPPUM, BERNARDUM ET ALIOS.
 ANSELMUS Cantuariensis archiepiscopus, ROBERTO comiti, et fratri ejus ERNULFO comiti, et RADULFO DE MORTUO MARI, et PHILIPPO DE BRAJOSA, et BERNARDO DE NOVO MERCATO, et aliis qui terras habent in episcopatu degentibus Vailfridi episcopi, amicis et filiis in Deo charissimis, salutem et benedictionem Dei.
 
 
-[0214B] {#pl.158.0214b}
+[214B] {#pl.158.214b}
 Quamvis vos ipsi solliciti esse debeatis de salute vestra, ad me tamen pertinet ut vos ad hoc quod vos decet coram Deo et animabus vestris expedit, excitem amica exhortatione, et invitem paterna admonitione. Precor itaque vos ut amicos, et consulendo moneo ut filios dilectos, quatenus dilecto Wilfrido episcopo de Sancto David, propter honorem vestrum et propter religionem Christianam, omnem reverentiam et obedientiam quae episcopo in suo episcopatu debetur cum amore exhibeatis, et quaecunque episcopali dispositione fieri debent, ejus consilio faciatis. Sic enim vos ipsos ante Deum exaltabitis, si vos religiosa humilitate episcopo vestro, sicut Deus ordinavit, subjeceritis. Et si in aliquo vestro consilio opus habuerit, promptos vos ut Christianos bonos inveniat, quatenus Deus vobis in omnibus necessitatibus vestris subveniendo retribuat. Hoc quoque maxime moneo et consulo, quia vobis valde necessarium est, si Deum non vultis offendere, ut si terras aut decimas, aut ecclesias, aut aliquid quod ad ecclesiam ejus ecclesiastica rectitudine pertinet, tenetis, ut reddere propter timorem Dei studiose curetis. Nam certum est quoniam qui Deum exhaeredat, vel ecclesias ejus in hac vita, si sine poenitentia et emendatione moritur, a regno Dei exhaeredatur in futura vita. Omnipotens Deus sic vos det haec et alia bona in hoc saeculo operari, ut vos faciat de beata retributione in aeternum gloriari.
 
 ### EPISTOLA XXIV. ANSELMI AD ROBERTUM NORTHMANNIAE PRINCIPEM.
 
 
-[0214D] {#pl.158.0214d}
+[214D] {#pl.158.214d}
 EPISTOLA XXIV. ANSELMI AD ROBERTUM NORTHMANNIAE PRINCIPEM.
 Suo domino, et totius Northmanniae principi ROBERTO, ANSELMUS servus Ecclesiae Cantuariensis, fidele servitium cum orationibus.
 Qualiter domnus Guillelmus electus episcopus Wintoniensis de Anglia exierit, non est opus scribendo ostendere quoniam per ipsum et per alios qui rem ipsam cognoscunt poteritis discere. Sed quoniam ad me maxime pertinet illi compatiendo, et per me et per alios, quantum possum, sicut debeo subvenire, precor celsitudinem vestram si quid apud eam valeo quod deceat impetrare, quatenus in vobis sicut homo vester et sicut illi cognoscitis expedire, auxilium et consilium cum amore inveniat.
@@ -2066,7 +2065,7 @@ Qualiter domnus Guillelmus electus episcopus Wintoniensis de Anglia exierit, non
 ### EPISTOLA XXV. ANSELMI AD GUILLELMUM ROTHOMAGENSEM ARCHIEPISCOPUM.
 
 
-[0215A] {#pl.158.0215a}
+[215A] {#pl.158.215a}
 EPISTOLA XXV. ANSELMI AD GUILLELMUM ROTHOMAGENSEM ARCHIEPISCOPUM.
 Domino et Patri GUILLELMO, reverendo archiepiscopo Rothomagensi, ANSELMUS servus Ecclesiae Cantuariensis, fideles orationes cum servitio.
 Cum semper gaudere et Deo gratias agere debeamus, quoties servos Dei gloriam mundi pro Christi amore contemnere videmus, nec ulla violentia aut blandimentis a rectitudine posse separari, tunc utique hoc maxime facere debemus, cum in filiis et familiaribus nostris hoc cognoscimus operari. Quanta autem virtute, quanta constantia domnus Guillelmus filius vester, et gratia vestra noster, quem canonicum et decanum Ecclesiae vestrae electum canonice episcopum Wintoniensis Ecclesiae nobis charitative concessistis, consecrationem ab iis a quibus eam sicut offerebatur recipere non debeat respuerit, et quomodo propter hoc rebus suis spoliatus et de Anglia expulsus sit, nullius scripto melius quam ejus viva voce, et eorum qui cum illo, quando haec facta sunt, adfuerunt, paternitas vestra cognoscere poterit. Quae res, quantum in ipso est, tam fortiter facta est, tamque patenti honestate se manifestat ut nullius relatione ad laudem ejus augeri valeat. Quapropter, quamvis nostra prece prudentia vestra non egeat, tamen ex cordis abundantia obsecro ut eum benigne sicut filium vestrum et meum pro justitia exsulantem suscipiat, atque cum amore et honore ei auxilium suum et consilium, ubi res exiget, exhibeat. Aliis quoque quod ab illo de hac re reverentia vestra audiet, secure pro veritate testetur, et eos ad ejus amorem et honorem sicut meruit exhortetur. Valete.
@@ -2074,7 +2073,7 @@ Cum semper gaudere et Deo gratias agere debeamus, quoties servos Dei gloriam mun
 ### EPISTOLA XXVI. ANSELMI AD ROGERIUM SUUM AMICUM.
 
 
-[0215C] {#pl.158.0215c}
+[215C] {#pl.158.215c}
 EPISTOLA XXVI. ANSELMI AD ROGERIUM SUUM AMICUM.
 ANSELMUS, archiepiscopus, amico suo ROGERIO, salutem et benedictionem.
 Vulgo solet dici quia amicus, velut medicus, in necessitate probatur. Hoc ideo dico quia si vera fuit amicitia quam domno Guillelmo electo episcopo in prosperitate ostendistis, nunc apparebit, et amor erit constantior [ al., major erit et constantior] in majori necessitate. Ad quod si preces nostrae et monitio nostra bonae voluntati vestrae possunt aliquid addere, obsecro ut propter honestatem vestram et propter amorem vestrum in iis quae hactenus bene et fideliter, illum adjuvando fecistis non deficiatis, sed quanto magis illum indigere cernitis, tanto studiosius strenuitatis vestrae auxilium illi exhibeatis. 434 Quod si feceritis, et me amicum vestrum amiciorem vobis reddetis, et amicitiam vestram omnibus veram esse ostendetis. Valete. Omnipotens Deus tribuat tibi omnium peccatorum tuorum absolutionem et remissionem, et orationum mearum, si quid valent, in vera charitate participationem.
@@ -2082,7 +2081,7 @@ Vulgo solet dici quia amicus, velut medicus, in necessitate probatur. Hoc ideo d
 ### EPISTOLA XXVII. ANSELMI AD MALCHUM WATERFORDIENSEM EPISCOPUM.
 
 
-[0216A] {#pl.158.0216a}
+[216A] {#pl.158.216a}
 EPISTOLA XXVII. ANSELMI AD MALCHUM WATERFORDIENSEM EPISCOPUM.
 ANSELMUS, archiepiscopus Cantuariae, amico et coepiscopo MALCHO Waterfordiensi, salutem et benedictionem.
 Audivi quod domnus Samuel episcopus Dublinensis monachos ecclesiae Dublinae aut nulla aut parva occasione ejicit, nec pro ulla satisfactione, vult recipere, et quia contra consuetudinem crucem facit gestari ante se in itinere, et quia res ecclesiae illius ab archiepiscopo Lanfranco datas velut proprias distribuit. De iis omnibus illi nostras mitto litteras, et populo ejusdem civitatis mando, ut praedictarum rerum distributionem prohibeat. Et quoniam non invenio per quem litteras nostras illi aptius mittam, precor fraternitatem vestram, quatenus eas illi per praesentiam vestram exhibeatis; et eum charitative viva voce ut monitioni nostrae quam illi scribimus assensum praebeat rogando et consulendo moneatis. Valete.
@@ -2090,7 +2089,7 @@ Audivi quod domnus Samuel episcopus Dublinensis monachos ecclesiae Dublinae aut 
 ### EPISTOLA XXVIII. ANSELMI AD GUILLELMUM ROTHOMAGENSEM ARCHIEPISCOPUM.
 
 
-[0216B] {#pl.158.0216b}
+[216B] {#pl.158.216b}
 EPISTOLA XXVIII. ANSELMI AD GUILLELMUM ROTHOMAGENSEM ARCHIEPISCOPUM.
 Domino et Patri reverendo archiepiscopo Rothomagensi GUILLELMO, ANSELMUS, servus Ecclesiae Cantuariensis, quod patri filius.
 Quamvis dominus Guido lator praesentium olim nobis ut domino et patri familiari notitia, ut ait, adhaeserit, tamen quia novit quanta inter vos et me mutua sit dilectio, nostris litteris vestrae commendari petit sanctitati. Sciat igitur vestra paternitas quia cum nostra amicitia et licentia redit de Anglia in Northmanniam ad suam Ecclesiam. Quod precor ut apud quoscunque opus fuerit vestra testetur auctoritas. Precor etiam ut ubi vestro consilio et auxilio eguerit, secundum quod vestram decet reverentiam, ad salutem animae suae promptum inveniat. Valete.
@@ -2098,7 +2097,7 @@ Quamvis dominus Guido lator praesentium olim nobis ut domino et patri familiari 
 ### EPISTOLA XXIX. ANSELMI AD GONDULFUM EPISCOPUM.
 
 
-[0216C] {#pl.158.0216c}
+[216C] {#pl.158.216c}
 EPISTOLA XXIX. ANSELMI AD GONDULFUM EPISCOPUM.
 ANSELMUS, archiepiscopus, reverendo episcopo GONDULFO, salutem.
 Notum sit dilectioni vestrae quod gratia Dei vestris suffragantibus orationibus sanus sum et usque ad Carrotum Romam tendens sine perturbatione ivi. Quo cum pervenissem, et a D. comitissa, et episcopo honorifice susceptus fuissem, mirati sunt quod tali in tempore tam periculosum iter peragendum arripuissem. Affirmaverunt siquidem quod nec Romam videre si coeptum iter tenerem, nec ulterius, prae nimia loci infirmitate caloris angustia redire valerem. Tale quocunque esse hoc in tempore me iter agere, ac si mihi licenter mortem vellem asciscere. Consilio itaque eorum et omnium amicorum meorum in tempus congruum iter agendum distuli, et in Northmannia exspectaturus Beccum redii. Debita igitur mea quae in Anglia debeo, precor et multum precor ut solvatis, et reliquum quod habere potestis de meis redditibus per Ansfredum praesentem nuntium quam citius potestis mihi mittatis. Solutionem Romescoti usque ad festum sancti Michaelis differre potestis. Eleemosyna vero ne aliquam penuriam patiatur, prudentia vestra invigilet. Godefrido de Mellinges dicite ut Guillelmo filio suo det XX solidos denariorum. Guillelmo filio Hionis XX marcas argenti, et Albrito II ad festivitatem S. Michaelis dabitis. Orate pro me ut Deus me et actus meos dirigat, et in beneplacito suo ad salutem meam et omnium mihi commissorum disponat. Salutate filios et fratres nostros nostrae et vestrae congregationis.
@@ -2106,7 +2105,7 @@ Notum sit dilectioni vestrae quod gratia Dei vestris suffragantibus orationibus 
 ### EPISTOLA XXX. ANSELMI AD MATHILDEM REGINAM.
 
 
-[0217A] {#pl.158.0217a}
+[217A] {#pl.158.217a}
 EPISTOLA XXX. ANSELMI AD MATHILDEM REGINAM.
 Reverendae dominae suae MATHILDI gloriosae reginae, ANSELMUS archiepiscopus, fideles orationes cum fideli servitio, et benedictionem Dei, et suam, quantum potest.
 Gratias ago magnas susceptae vestrae largitioni, sed multo majores sanctae quam erga me sum expertus dilectioni. Quas quoniam corporis officio nequeo peragere, cordis affectu cupio indesinenter persolvere, siquidem quantumcunque sit Vestra corporalis absentia; removeri tamen nequit a mente mea fidelis dilectionis vestrae prudentia. Quapropter desideranter oro, et orando desidero ut Deus quod ego per me non valeo, ipse vobis pro me retribuat, et quantum scit expedire, suam erga vos dilectionem et vestram erga se perficiat. Quanto affectu possum et quantum de celsitudine vestra audio praesumere, precor, obsecro, supplico, fideliter consulo, ut Ecclesiarum Angliae paci et quieti pietas vestra studeat, et maxime filiis earum imbecillioribus minusque potentibus, in tribulationibus suis et desolationibus, quasi orphanis Christi subveniat, et ad similitudinem evangelicae gallinae illos sub alis doceat protectionis suae consoletur et foveat. Unctio sancti Spiritus vos in omnibus doceat, et quae sibi magis placent et vobis expediunt persuadeat, et post temporale regnum ad aeternum perducat.
@@ -2114,13 +2113,13 @@ Gratias ago magnas susceptae vestrae largitioni, sed multo majores sanctae quam 
 ### EPISTOLA XXXI. ANSELMI AD ANSELMUM NEPOTEM.
 
 
-[0217C] {#pl.158.0217c}
+[217C] {#pl.158.217c}
 EPISTOLA XXXI. ANSELMI AD ANSELMUM NEPOTEM.
 ANSELMUS, archiepiscopus, ANSELMO, carne nepoti, dilectione filio suo charissimo, salutem et benedictionem Dei, et suam.
 Quoniam singulariter te inter omnes consanguineos meos diligo, ut proficias coram Deo et coram omnibus desidero. Quapropter moneo te et praecipio tibi, sicut filio dilectissimo, quatenus ad hoc pro quo te in Anglia dimisi sollicite perficere studeas, et nullum tempus in otiositate transeas. In declinatione et virtute grammaticae cognoscenda maxime intende, in dictamine, et plus in prosa quam in versibus te exerce. Super omnia mores et actus tuos coram hominibus, et cor tuum coram Deo custodi, quatenus, cum Deo annuente te videro, de tuo profectu gaudeam, et tu de mea laetitia gaudeas. Vale. Deo corpus et animam tuam commenda.
 
 
-[0218A] {#pl.158.0218a}
+[218A] {#pl.158.218a}
 435
 EPISTOLA XXXII. ANSELMI AD ERNULPHUM PRIOREM ET ALIOS ECCLESIAE CANTUARIENSIS.
 ANSELMUS archiepiscopus, dominis fratribus et filiis suis charissimis, domno priori ERNULPHO, et aliis sub illo in Christi Ecclesia Cantuariensi Deo servientibus, divinae gratiae et benedictionis consilio semper regi et consolari.
@@ -2129,7 +2128,7 @@ Priores litteras a vestra fraternitate directas laetus suscepi, quia per omnia v
 ### EPISTOLA XXXIII. ANSELMI AD GONDULFUM ROFENSEM EPISCOPUM.
 
 
-[0218D] {#pl.158.0218d}
+[218D] {#pl.158.218d}
 EPISTOLA XXXIII. ANSELMI AD GONDULFUM ROFENSEM EPISCOPUM.
 ANSELMUS archiepiscopus amico suo reverendo, GONDULFO episcopo Rofensi, salutem.
 De salute et prosperitate nostra per latores praesentium cognoscere potestis, propter quod exivi de Anglia, quantum possum, adjuvante Deo, per me ipsum, quia anter non video me posse, conor perficere. Gratias ago vestrae bonae voluntati et sollicitudini, quia mihi nuper in necessitate succurristis. Nam de CCCXXX marcis argenti quas tuli de Anglia, non habebam nisi XXIV, quando hoc quod nuper misistis, suscepi; multum namque plus me necesse est expendere quam putabam. De nostris rebus quia non magis in me quam in vobis confido et vestram novi bonam voluntatem, ut eas, sicut oportet, custodiatis et tractetis, scio quia prece nostra non indigetis. Gratias itaque agens de iis quae fecistis et facitis, rogo ut, sicut nuper mihi subvenistis, ita in futurum, quam citius potestis, subveniatis, mittendo si quid de praeterito anno de nostris redditibus habetis, et quidquid de futuro, precando, monendo, et necessitatem meam ostendendo, a praepositis nostris colligere potestis. De pauperibus quos apud Cantuariam pascere debeo, rogo multum ne ullam patiantur inopiam. Quod mihi mandastis de terra nostra de Roginges libenter accipio, nec aliam quam me rogastis habere voluntatem, habeo. Audivi quod Hugo filius Mabiliae, terram quam sine ulla donatione eum hactenus tenere permisi, vult vendere. Prohibete itaque ne ipse aut aliquis alius aliquid de terra nostra vendat, aut aliquo modo impediat, sed omnia sicut ea dimisi permaneant, donec redeam. Salutate filios nostros et filias, et ut orent pro me oro. Radulfo filio Herengodi qui mecum fuit, date centum solidos.
@@ -2137,7 +2136,7 @@ De salute et prosperitate nostra per latores praesentium cognoscere potestis, pr
 ### EPISTOLA XXXIV. ANSELMI AD EUMDEM.
 
 
-[0219C] {#pl.158.0219c}
+[219C] {#pl.158.219c}
 EPISTOLA XXXIV. ANSELMI AD EUMDEM.
 ANSELMUS, archiepiscopus, reverendo episcopo Rofensi GONDULFO, salutem.
 Ubi et qualiter sim per praesentium latorem audietis, cur autem ad praesens in Angliam non redeam ex litteris quas regimitto, cognoscere poteritis. Mando autem vobis ut eum fideliter ex nostra parte salutetis, et sigillum nostrum, quod vobis nuntii nostri dant, quod ei mitto, illi detis, et, si illi placuerit per litteras mihi respondere, illas mihi per praesentem legatum mittite. Quod si noluerit, quidquid responderit vestris litteris mihi mandate. Sigillum autem nostrum non prius regi ostendetis quam Guillelmus de Warelwast veniet in Angliam, et eidem Guillelmo exemplum litterarum quas regi mitto, secrete ostendatis. Videte etiam ut nullus praeter ipsum nisi prior noster solus sciat ipsas litteras, antequam regi dentur. Postquam vero rex illas cognoverit, episcopis et aliis eas notificate, reginam ex nostra parte dulcissime salutate 710 , exemplar litterarum quas regi mitto vobis trans mitto.
@@ -2145,7 +2144,7 @@ Ubi et qualiter sim per praesentium latorem audietis, cur autem ad praesens in A
 ### EPISTOLA XXXV. ANSELMI AD EUMDEM.
 
 
-[0220A] {#pl.158.0220a}
+[220A] {#pl.158.220a}
 EPISTOLA XXXV. ANSELMI AD EUMDEM.
 ANSELMUS archiepiscopus, reverendo episcopo GONDULFO, salutem.
 Litteras domini nostri regis suscepi, in quibus, sicut scitis, promisit mihi quia post curiam mihi responderet. Mando ergo charitati vestrae ut ad eum ex nostra parte eatis, et dicatis ita : Domine, archiepiscopus Cantuariensis mandat vobis fidele servitium sicut domino et regi suo, et mandavit mihi ut reducerem vobis ad memoriam quatenus, sicut mihi mandastis, respondeatis. Quod si ipse responsum suum mihi mandare voluerit per sigillum suum, bene. Si autem per litteras suas noluerit respondere, vos per litteras vestras mihi mandate quidquid responderit. Quod si adhuc in alium terminum voluerit differre responsum, accipiam dilationem, et alium terminum respondendi; si me interim saisitum, sicut eram quando exivi de Anglia, permiserit, ut vos mihi de rebus nostris mittere possitis, sicut mando et mandabo. Si autem me dissaiserit ut nostrae res non sint in mea potestate, dicite ei quia ego nullas inducias accipio, sed ita me habebo sicut 436 episcopus dissaisitus, sine judicio quo episcopus dissaisiri debeat. Si vero et respondere voluerit, et tamen me saisitum non dimiserit, responsum ne reticeatis. sed tamen hoc ipsum quod dixi quia me habebo sicut episcopus dissaisitus sine judicio, ne taceatis. Reginam, ut dominam et filiam charissimam dulciter salutate.
@@ -2153,7 +2152,7 @@ Litteras domini nostri regis suscepi, in quibus, sicut scitis, promisit mihi qui
 ### EPISTOLA XXXVI. ANSELMI AD BALDUINUM REGEM HIEROSOLYMITANUM
 
 
-[0220C] {#pl.158.0220c}
+[220C] {#pl.158.220c}
 EPISTOLA XXXVI. ANSELMI AD BALDUINUM REGEM HIEROSOLYMITANUM
 BALDUINO, gratia Dei regi Jerosolymitano, domino charissimo, ANSELMUS, licet indignus, archiepiscopus Cantuariensis, sic regnare super Jerusalem terrenam in hac vita, ut regnet in Jerusalem coelesti in futura vita.
 Quamvis Dei dono scientiam habeatis quae vobis ad bene vivendum, adjuvante Deo, possit sufficere, et licet sciam in vobis bonam esse voluntatem, tamen cogit me abundantia dilectionis quam erga vos habeo, ut de tam longe aliquid scribam vestrae celsitudini. Sicut enim ignis ardens vento magis accenditur, ita bona voluntas amica monitione, ut plus ferveat excitatur. Scitis, mi charissime domine, quoniam civitatem Jerusalem et ante adventum Domini et in ipso ejus adventu elegit Deus quasi propriam sibi et familiarem de toto mundo. Ex ipsa enim fuerunt primi reges quos Dominus dilexit; ex ipsa fuerunt prophetae, in ipsa fuit propria domus Dei, et sanctuaria ejus; ibi facta est nostra redemptio, ibi conversatus est Rex regum; inde per totum mundum diffusa est salus humani generis. Consideret igitur vestra celsitudo quam eminens gratia Dei sit, quod vos in hac civitate regem esse voluerit; et quanto affectu, quanto studio se debeat subdere voluntati Dei et ejus servitio rex quem ille ibi constituit. Precor ergo, obsecro, moneo, ut Dominum, ut dilectum, quatenus et vestram personam, et omnes vobis subditos sic regere secundum legem et voluntatem Dei studeatis, ut lucidum exemplum omnibus regibus terrae in vita vestra praebeatis. Dominus noster Jesus Christus sic regnet in corde vestro et in operibus vestris, ut vos cum rege David antecessore vestro in coelo sine fine regnetis. Amen. Scitote quia quotidie pro vobis oro, quamvis viles sint orationes meae.
@@ -2161,7 +2160,7 @@ Quamvis Dei dono scientiam habeatis quae vobis ad bene vivendum, adjuvante Deo, 
 ### EPISTOLA XXXVII. ANSELMI AD MATHILDEM COMITISSAM.
 
 
-[0221A] {#pl.158.0221a}
+[221A] {#pl.158.221a}
 EPISTOLA XXXVII. ANSELMI AD MATHILDEM COMITISSAM.
 ANSELMUS, servus Ecclesiae Cantuariensis, dominae, et matri in Deo, comitissae MATHILDI, praesentis vitae continua et diuturna laetari prosperitate, et futurae perenni gaudere felicitate.
 Celsitudini vestrae gratias agere volo, sed condignas meritis ejus scribere non valeo. Quippe quod non semel tantum, sed pluribus vicibus me Deus per vos liberavit de potestate inimicorum meorum exspectantium ut in manus illorum caderem, valde magnum beneficium cognosco. Sed cum intueor quam benigno, quam pio, quam materno affectu factum sit, multo magis illud quam proferre possim intelligo. Non enim oblivisci possum quam sollicita prece et obsecratione mihi per fratrem et filium nostrum Alexandrum mandastis ut nullo modo corpus meum ulli exponerem periculo, et quanto studio hominibus vestris mandastis ut me non minori, imo si fieri posset, majori cura quam vestram personam susciperent, et non per breviorem, sed per tutiorem viam, usque ad securitatem deducerent. Quod illi quidem fideliter effecerunt, secundum quod vestram voluntatem cognoverunt. Cordis quidem mei affectus ad agendum gratias non deficit, sed os et stylus ad proferendum quod cor sentit, non sufficit. Quod ergo ego non possum, Deum oro ut ipse vobis retribuat et vos ab omnibus inimicis corporis et animae defendens, ad beatam et aeternam securitatem perducat. Sancti desiderii vestri in corde meo semper servo memoriam, quo ad contemptum mundi cor vestrum anhelat, sed illud sancta et necessaria, quam erga matrem Ecclesiam habetis, pie dilectio retractat. In quo intelligitur reverentia vestra ex utraque parte Deo placere, et ideo debetis aequo animo certum Dei consilium exspectando onus quod portatis in angaria cum bona spe patienter sustinere. Hoc tamen praesumo consulere, ut si certum mortis periculum interim, quod Deus avertat! senseritis imminere, prius vos Deo omnino reddatis, quam de hac vita exeatis, et ad hoc velum semper paratum secrete penes vos habeatis. Quidquid dicam hoc oro, hoc desidero, ut Deus nulli vos nisi suae committat dispositioni et consilio. Mandavit mihi vestra celsitudo per praedictum filium nostrum Alexandrum, quia orationes, sive meditationes, quas ego dictavi, et putabam vos habere, non habebatis, et ideo mitto eas vobis. Omnipotens Deus sua vos semper benedictione regat et protegat.
@@ -2169,7 +2168,7 @@ Celsitudini vestrae gratias agere volo, sed condignas meritis ejus scribere non 
 ### EPISTOLA XXXVIII. PASCHALIS PAPAE II AD GERARDUM EBORACENSEM EPISCOPUM.
 
 
-[0222A] {#pl.158.0222a}
+[222A] {#pl.158.222a}
 EPISTOLA XXXVIII. PASCHALIS PAPAE II AD GERARDUM EBORACENSEM EPISCOPUM.
 PASCHALIS episcopus, servus servorum Dei, GERARDO Eboracensi episcopo.
 Sedis apostolicae benignitas etc. Vide in Paschali II ad an. 1118 .
@@ -2182,7 +2181,7 @@ Mentem veritatis amicam cavere oportet ne in eorum sententiam facile cedat quos 
 ### EPISTOLA XL. ANSELMI AD ERNULFUM PRIOREM
 
 
-[0222C] {#pl.158.0222c}
+[222C] {#pl.158.222c}
 EPISTOLA XL. ANSELMI AD ERNULFUM PRIOREM
 ANSELMUS archiepiscopus domino priori ERNULFO salutem et benedictionem Dei.
 Benefecistis quia in litteris vestris quod sentiebatis mihi scripsistis. Nos quoque idipsum sentimus et aperte videmus; desiderium nostrum et fratrum nostrorum ad praesens non video quomodo de me possit impleri. Litteras tamen nostras mitto regi, quorum exemplar vobis mitto. Quod volo ut sit occultum, donec cognoscatis quid rex mihi respondeat, aut qualiter easdem litteras recipiat. Postquam vero hoc cognoscetis, bonum existimo ut publice exemplar quod mitto ostendatur. De me et de causa nostra nihil aliud nunc vobis possum mandare quod nesciatis. Ad fratres nostros estote vos epistola nostra ad salutandum, ad exhortandum, ad confortandum, secundum prudentiam quam vobis Deus dedit, quibus, quantam possum a Deo impetrare, mando benedictionem et absolutionem. Pro querela, quam mihi fratres scripserunt, de penuria quam patiuntur pro negligentia sicut aestimant domini Rogeri, scripsi illi et praecipi ut omnia quae ad illum pertinent agat vestro consilio et vestra prudentia. Adolescentiores et pueros precor ut singulos secrete et ex nostra parte dulciter salutes, et ut nostrae memores sint monitionis, cordibus eorum sicut scitis, intimetis. Antequam Romam irem, postquam a vobis discessi, dum adhuc Becci morarer, quaesivistis a me quid mihi videretur, si quis clericus qui et litteratus et strenuus existimaretur, ad ecclesiam nostram ut monachus fieret, vellet venire. Ad quod tunc litteris quae nescio si ad vos pervenerunt, respondi quia si videretis personam quam suscipiendam discretio vestra judicaret, mihi quoque ut reciperetur bonum esset et placeret. Privilegium quod dominus papa mihi dedit, vobis mitto ad transcribendum, et diligenter custodiendum. Dixit mihi Everardus vos velle habere concilium quod Londoniae celebravimus. Quod ita mitto vobis ut illud nec in publicum offeratis, nec transcribi faciatis; donec ego et vos cum episcoporum consilio illud retractemus.
@@ -2190,19 +2189,19 @@ Benefecistis quia in litteris vestris quod sentiebatis mihi scripsistis. Nos quo
 ### EPISTOLA XLI. ANSELMI AD EUMDEM.
 
 
-[0223B] {#pl.158.0223b}
+[223B] {#pl.158.223b}
 EPISTOLA XLI. ANSELMI AD EUMDEM.
 ANSELMUS archiepiscopus, reverendo priori domno ERNULFO, salutem et benedictionem Dei, et suam, si quid valet.
 Litteras vestrae reverendae dilectionis plenas prudenti consilio et charitativa sollicitudine pro mea causa et sincerae dilectionis affectu et tribulationum cor vestrum et Ecclesiam nostram prementium conquestione suscepi. Consilium quidem ex parte sequi non potui, quia domnus Everardus non ita venit ad me, ut in festo sancti Michaelis opportune redire posset in Angliam. In aliis vero, Deo adjuvante, tentabo quod consulitis, si potero efficere. Pro sollicitudine vero quam dixi et dilectione gratias ago Deo et vobis. De tribulationibus autem non egetis nostra consolatione, nisi in his quae nostro consilio aut potestate possunt mitigari. Vos enim scitis quia per multas tribulationes et per aquam et ignem transire nos oportet ad refrigerium. Multa et alia sunt quae prudentiam vestram non latent, quae nos hortantur in tribulatione gaudere. Quod Deo consolante vos facere et usque in finem facturos non dubito. De iis ad quae nostrum responsum petitis, primum dico quia placitum quod constituerunt archiepiscopus Eboracensis et episcopus Londoniensis, nec statui nec fieri debet sine archiepiscopo Cantuariae. Nam etsi Ecclesia Cantuariensis viventem episcopum non haberet, exspectari deberet. Si quid autem inde per placitum factum est, stare non debet, et ego irritum facio. De damno quod aut a praepositis aut a cellerario passi estis, quia praeteritum est, consilium nescio, sed tamen si quid aliqua ratione recuperare potestis, gaudeo. In futurum vero consilium vestrum de sociis praepositorum approbo. De Godefrido vobis consulo, et domno episcopo Rofensi mando ut ita per justitiam tractetur, ne aut apud regem, aut apud alios se injuste tractari vos blasphemando conqueratur, quatenus aut de hoc quod debet, vobis sicut justum est satisfaciat; aut villam pro qua debitor est, vobis reddat. De domno Joseph, praefato episcopo mando, ut si opus est, vos adjuvet, quatenus eum de debitis et terris quas tenet, secundum vestram dispositionem tractare possitis, et hoc vestrae committo ordinationi. De pueris et juvenculis suscipiendis, propter multas rationabiles causas consilio vestro faveo, donec Deo disponente redeam, et haec et alia communi agemus consilio. Hoc tamen volo et rogo, ut ubicunque sim, si aliqui hujus aetatis suscipiendi sunt, illi primum suscipiantur quibus concessum est. De hoc autem unde quidam me et vos reprehendunt, de personis scilicet Ecclesiae nostrae, vos scitis qua necessitate fit. Vix enim aliqui ad nos veniunt, nisi quos sponte accipimus.
 
 
-[0224B] {#pl.158.0224b}
+[224B] {#pl.158.224b}
 De laico quem suscepistis misericorditer, Deus disposuit, quia et vos charitatem illi et amicis ejus exhibuistis, et ipse bono fine quievit, quem Deus absolvat ab omnibus peccatis suis. De clerico Belvacensi quem Deus vobis clementer attraxit, gaudeo, et ut saepe colloquio vestro aedificetur de contemptu gloriae mundi et de dubietate humanae vitae, et de periculo animarum de hoc mundo transeuntium in amore saeculi, quamvis hoc vos facere putem, consulo. De clerico Londoniensi quem suscepistis, approbo quod fecistis. De Roberto ministro pauperum, quod mihi consuleretis facite. Si enim in sanitate sua venerit, credo quia ad salutem animae suae in aliquo servitio Ecclesiae utilis erit, et si in morte, salvus erit. De Roberto de Leminges, haec est mea sententia : Si hoc tempore factus fuerit monachus, concedo uxori ejus, dum vivit, terras quas de me habet, et si quis eas ab alio acceperit, non ab archiepiscopo Cantuariensi, vel me vel mihi canonice succedente, ei quam facere possum excommunicationi, et irae Dei quam illi imprecari possum subjaceat. Quandocunque autem ad conversionem veniat, vel sine conversione finem vitae faciat, quod dixi de terris, ratum permaneat. De fratribus qui inordinate de monasterio exierunt, et ordinate Deo reducti sunt, per omnia quod fecistis laudo; et de iis qui remanserunt, si in bona voluntate sunt, Deo gratias ago. Illum vero qui tot modis incorrigibilis cognitus est, sua nequitia Satanae traditum existimo, nec amplius 438 in societate vestra suscipiendum puto. De infamia qua super vos populus insipienter clamat, vestra sapientia consolari vos debet. Non enim est blasphemia, sed laus monasterii, quando aliquid inde fugiunt, quia non meliorem vitam quaerunt, verum bonam conversationem quae ab illis exigitur nequaquam tolerare queunt. De patre suo rogat me dominus Cornelius cui sicut scitis spem suscipienti ego et vos dedimus. Qui ut suscipiatur, si vobis videtur, bonum existimo, quia et de longe solo amore sanctae conversationis venit, et iam ad senilem gravitatem devenit. De presbyteris qui ad mulieres dimissas redierunt, consilium quaesivi a R. P. nostro archiepiscopo Lugdunensi; qui nullatenus consulere voluit ut ad Ecclesias amplius admitterentur, sed ut potius infantes a quibuslibet clericis vel laicis baptizarentur. Nec pro alia aliqua necessitate, quae in absentia sacerdotum solet contingere, laudat recipiendos esse. Verumtamen hoc quod dico et necessitatem quam videtis, considerate, et quid mihi praesenti consuleretis, admisso episcopi consilio, facite. Festivitatum celebrationem de quibus mihi mandastis, vestrae committo dispositioni, et quid inde ordinaveritis ego confirmo, et ratum sit. De octavis quoque Nativitatis sanctae Dei genitricis Mariae, quas plures de fratribus nostris rogant in Ecclesia nostra fieri, quia in pluribus Ecclesiis fiunt, similiter quod melius vobis videtur, facite. Domno Roberto monacho dilecto filio nostro qui res nostras solet custodire, dicite ex nostra parte, ut si potestatem habet, faciat Robertum clericum qui mecum est tenere domum suam quam habent Cantuariae, ita quietam, sicut eam tenuit Rogerus Puntel. Rogatis me ut in tribulationibus vestris compatiar vobis et orem pro vobis, quod utique facio, et scio vos hoc ipsum facere nobis. Omnipotens Deus suam semper det vobis consolationem. Responsum regis in die statuto non est episcopo datum, mandavi ei ut illud quatenus poterit requirat, et illud per Vulgarum de Limminges cum aliquo socio aut per duos alios pedites mihi mittat, quia hoc tam cito per domnum Everardum fieri nequit.
 
 ### EPISTOLA XLII. ANSELMI AD THEODORICUM.
 
 
-[0225C] {#pl.158.0225c}
+[225C] {#pl.158.225c}
 EPISTOLA XLII. ANSELMI AD THEODORICUM.
 ANSELMUS, archiepiscopus, THEODORICO filio charissimo, salutem et benedictionem Dei.
 Gratias habeo tibi pro visitatione litterarum tuarum plena suavi dulcedine exundantis dilectionis; quam utique etiam te tacente in corde tuo semper fervere non dubito. De dilectione vero mea erga te, quia tu eam nosti, multa loqui non egeo. In sententia quarti capituli De conceptu virginali, pone integre verba Apostoli sicut hic reperies. Dicit enim idem apostolus nihil damnationis esse iis qui sunt in Christo Jesu, qui non secundum carnem ambulabunt (Rom. VIII, 1). Vale, fili.
@@ -2213,19 +2212,19 @@ MATHILDI, dominae reverendae, filiae charissimae, reginae Anglorum, ANSELMUS arc
 Magnitudinis vestrae magnae benevolentiae gratias agit cor meum quod, quantum potest. fructificat, et quod non potest desiderare non cessat. Quod qui inspirat, ipse retribuat. Quippe quam pium, quam dulcem affectum, Deo inspirante erga me geratis, in amaritudine et tristitia et sollicitudine quas ex mea absentia contrahitis, apertissime, sicut scribitis, significatis. Quae mea absentia in quantum ego et illi qui rem diligenter considerant, intelligimus, non mea culpa tandiu extenditur. Queritur pio affectu vestra excellentia quod mea intemperies tranquillitatem animi domini mei regis et procerum ejus turbaverit, et hoc desiderii vestri bonum incoeptum, ne ad finem suum perduceretur impediverit; verum in litteris nostris, in quibus illa intemperies esse dicitur, nihil indiscretum, nihil absurdum, quamvis hoc mihi regiis litteris objectum sit, esse cognoscitur, si recto intellectu et mente tranquilla quod ibi dictum est, et prohibitio quam audivi et omnes sciunt, inspicitur. Nihil enim adversus patrem regis et archiepiscopum Lanfrancum, viros magnae et religiosae famae, protuli; cum me in baptismo et in ordinationibus meis legem et consuetudines illorum non promisisse demonstravi, et legem Dei me non abnegaturum esse, significavi. Nam quod a me nunc requiritur, idcirco quia illi fecerunt, ego propter hoc quod auribus meis Romae audivi, facere nequeo absque gravissima offensione. Quam si contemnerem, utique contra legem Dei facerem. Ut ergo ostenderem quam rationabiliter recusem facere hoc quod a me requiritur, secundum illorum consuetudinem, ostendi quomodo potius debitor sim apostolicam et ecclesiasticam cunctis notam servare constitutionem, in qua lex Dei sine dubio intelligitur, cum ad Christianae religionis firmamentum promulgatur, quanto autem periculo contemnatur, supersedeo nunc di cere; quia quotidie Christiani qui habent aures audiendi ex divinis dictis possunt cognoscere. Pravam autem illam interpretationem dictorum meorum, secundum quam absurde locutus esse dicor, non regio sensui, nec vestro imputo. Rex enim benigne sicut audivi primitus chartam nostram suscepit, sed postea nescio quis malevola et non sincera mente per pravam interpretationem illum adversum me concitavit. Quis autem ille sit, nescio; sed quia Dominum suum aut non diligit, aut diligere nescit, non dubito. Omnipotens Deus sic vos et prolem vestram in hujus vitae foveat prosperitate, ut ad futuram vos provehat felicitatem. Amen.
 
 
-[0226C] {#pl.158.0226c}
+[226C] {#pl.158.226c}
 439
 EPISTOLA XLIV. ANSELMI AD GONDULPHUM EPISCOPUM.
 ANSELMUS archiepiscopus, antiquo et semper novo et vero amico, et in Deo dilecto, reverendo episcopo, GONDULFO, salutem.
 
 
-[0226D] {#pl.158.0226d}
+[226D] {#pl.158.226d}
 Quamvis vestra constantia in bonis quae incoepistis non egeat gratiarum actionibus, frequenter sustentari tamen, ne alii aestiment me vestram benevolentiam et vestram sollicitudinem, quas in magnis laboribus pro meo commodo vos habere certum est non considerare, et sicut debeo magnis pendere; gratias ago reverentiae vestrae corde et ore et scripto, in omnibus enim quae ad me et res nostras pertinent, intelligo vos prudenter et fortiter, quantum in vobis est, et sincera admodum dilectione loqui, sicut oportet, et facere. Certus etiam sum quia, Deo adjuvante, quandiu vivetis, vestra bona voluntas erga me sicut ex quo incoepit, non defecit, ita non deficiet. Queritur charitas vestra quia, propter contemptibilia verba unius clerici, non redii in Angliam, sed non ita est. Legite litteras quas alia vice domino priori Ernulfo de hac re misi, quas putabam vos vidisse. Ibi, ut puto, legetis rationabiles causas quare nec debui, nec debeo, secundum quod res nunc est, redire in Angliam. Quas tamen causas nolite publicare. Responsum quod rex distulit mihi dare in festo sancti Michaelis, certus sum quia dominus Everardus, vel aliquis noster nuntius ea die non potest accipere, quia non ita venit ad me ut ad illam diem possit accurrere. Si ergo vos ea die idem responsum non accipitis, precor ut aliud quanto citius et instantius potestis, requiratis, et ut regis litteris scriptum qualecunque sit, mihi mittatur, etsi nullum responsum dare, aut diutius differre voluerit, hoc ipsum sine dilatione vestris litteris mandate. Et quia hoc opportune per dominum Everardum tam cito nequit fieri, per Vulgarum servientem nostrum de Limminges, cum aliquo socio, aut aliquos alios pedites hoc facite; nequaquam enim ulterius volo dare aut accipere inducias, quin consilio Dei et Ecclesiae ejus, quod in tali re oportet facere incipiam. Confido enim in Deo cujus est causa de qua agitur, quia ad honorem ejus quandoque terminabitur, nec Ecclesia ejus semper sicut nunc tribulabitur. Nescio qui malevoli interpretati sunt ex malitia cordis sui litteras quas misi regi, quasi ego me jactem semper servasse legem Dei, et patrem ejus et archiepiscopum Lanfrancum criminer vixisse extra legem Dei. Sed certe illi qui hoc dicunt aut nimis pravum, aut nimis parvum habent intellectum. Quaedam enim fecerunt suo tempore pater regis et archiepiscopus Lanfrancus viri maguae et religiosae famae, quae ego nequeo facere secundum Deum hoc tempore, neque sine animae meae damnatione. Benefecistis, et gratum mihi est, quia in vestris litteris totam rem aperte sicut acta erat significastis. Roberthi qui mecum est, rem et familiam, non mihi sufficit saepe vobis commendasse, sed adhuc propter magnitudinem bonae voluntatis quam erga illum habeo, commendo, et precor ut illas in pace, quantum potestis, custodiatis. Saluto vestros et nostros filios, et filias, et nominatim dominum Ernulfum capellanum vestrum. Omnipotens Deus vos semper et contemnendo ubique custodiat. Amen.
 
 ### EPISTOLA XLV. ANSELMI AD ADRUINUM CHARISSIMUM.
 
 
-[0227D] {#pl.158.0227d}
+[227D] {#pl.158.227d}
 EPISTOLA XLV. ANSELMI AD ADRUINUM CHARISSIMUM.
 ANSELMUS archiepiscopus, fratri et filio charissimo ADRUINO, salutem et benedictionem Dei.
 Dominus sollicitus sit tui quia sollicitus es de fama mea, unde tibi gratias ago. Olim respondi tibi ad quosdam qui contra me garriunt, quidam qui malunt mentiri de me mala dicendo quam verum dicere, bona si qua sunt in me dicendo. Sed adhuc petis charitativa sollicitudine, ut respondeam illis qui dicunt se frequenter vidisse in ecclesiis ad curam meam proprie pertinentibus expulsis presbyteris, laicos altari astantes, eleemosynam colligentes, sepulturas et quaedam alia ad jus sacerdotum pertinentia audacter usurpantes; quae cum inquireres, teste archidiacono nostro, deteriora, ut dicis, quam audivisses, invenisti. Clericos quoque Ecclesiarum audivisti dicentes se saepius privatim et publice in synodo de illis injuriis ad me clamorem fecisse, nullum auxilium accepisse. Unde dico tibi quia haec nunquam, me jubente, aut volente, aut consentiente, facta sunt. Et si inde aliquando clamorem audivi, quod nescio, nunquam sine correptione quam credidi sufficere, dimisi. Denique in Ecclesiis nostris nullatenus hoc fieri existimo; in aliorum vero Ecclesiis si fuit aliquando, aut est, penitus ignoro, et quantum de me pertinet, nec volui unquam nec volo. Quapropter mihi pro minimo est ut ab illis dijudicer qui haec adinveniunt nullo amore veritatis, sed instinctu malignitatis. Ad hoc autem quod dicis te audisse quia non magnopere curo ad vos redire, respondeo, quia postquam de Anglia exivi, nunquam intellexi quomodo rationabiliter redire possem. Et certe curam a Deo mihi injunctam contemnere, et dilectionis fratrum et filiorum mihi commissorum oblivisci nec volo nec debeo. Vale.
@@ -2233,7 +2232,7 @@ Dominus sollicitus sit tui quia sollicitus es de fama mea, unde tibi gratias ago
 ### EPISTOLA XLVI. ANSELMI AD PASCHALEM PAPAM.
 
 
-[0228B] {#pl.158.0228b}
+[228B] {#pl.158.228b}
 EPISTOLA XLVI. ANSELMI AD PASCHALEM PAPAM.
 Domino et Patri PASCHALI, summo pontifici, ANSELMUS, servus Ecclesiae Cantuariensis debitam subjectionem cum orationibus.
 Meminit, ut puto majestas vestra qualiter eam pro dilecto fratre nostro Bituriensi archiepiscopo sum precatus, et quam benigne respondit. Nunc quoque cum vobis se praesentat, eo quo possum affectu precari praesumo, ut pietatem apostolicam se invenire gaudeat. Postquam a vestra discessi praesentia Guillelmus legatus regis Angliae, qui me consecutus est, antequam venirem Lugdunum, dixit mihi ex parte ejus quatenus taliter facerem ut possem esse in Anglia sicut fuit antecessor meus Lanfrancus cum patre ejus. In quo intellexi quia nolebat reditum meum in Angliam, nisi ejus homo fierem et jurarem ei fidelitatem, et sacrarem eos quibus ipse daret investituras Ecclesiarum. Mandavi itaque regi quia haec facere non possem, et quod vos mihi praecepistis ne communicarem cum illis qui ab eo investituras acceperant; sed si mihi liceret, servato ordine meo et vestra obedientia, in Anglia esse paratus essem Deo et illi et populo mihi commisso, secundum meum servire officium, rogavique ut super hoc voluntatis suae responsum mihi redderet; quod nondum fecit. De redditibus tamen episcopatus nostri postquam 440 Guillelmus in Angliam rediit, nihil habere potui. Epistolas quas mihi praecepistis regi et reginae ex vestra parte mittere, quia Romae dictum est Guillelmo eas mea dispositione esse compositas, et quia idem Guillelmus post illas alias editas, ut audivi, a vestra sanctitate suscepit, per me dirigi congruum non aestimavi. Certus enim sum quia si per me dirigerentur, omnino non viderentur, aut contemptui et derisui haberentur, nam, ut audio, rex dixit me solum sibi esse adversarium. De his omnibus vestrae auctoritatis exspecto consilium, paratus Deo dante pro veritate pati quod Christianum non dedeceat. Diu paternitatem vestram nobis Deus incolumem conservet. Amen.
@@ -2241,7 +2240,7 @@ Meminit, ut puto majestas vestra qualiter eam pro dilecto fratre nostro Biturien
 ### EPISTOLA XLVII. ANSELMI AD EUMDEM.
 
 
-[0229A] {#pl.158.0229a}
+[229A] {#pl.158.229a}
 EPISTOLA XLVII. ANSELMI AD EUMDEM.
 PASCHALI Domino et Patri summo pontifici, cum amore reverendo, et cum reverentia amando, ANSELMUS Ecclesiae Cantuariensis vocatus episcopus, debitam subjectionem cum orationibus.
 Quoniam causa inter regem Anglorum et me, pro qua vestram olim adii praesentiam, ex maxima parte nota est vestrae celsitudini, et quae adhuc notificanda sunt per fidelem servum vestrum charissimum fratrem nostrum Baldewinum latorem praesentium possunt intimari, non est mihi necesse inscribenda illa immorari. Eumdem autem fratrem, rerum mearum consilium et libertatis Ecclesiae Dei amatorem ad vestra vestigia tanquam meipsum mitto et ei vicem meam in audiendo et dicendo committo. Hoc tantum scribo quia propter vestram et antecessorum vestrorum obedientiam et libertatem Ecclesiae quas abnegare nolo, exsul sum ab episcopatu, atque rebus omnibus spoliatus. In qua re nec nostra prece nec consilio vestra eget prudentia. Omnipotens Deus diu vestram sanctitatem nobis in prosperitate conservet incolumem. Amen.
@@ -2249,7 +2248,7 @@ Quoniam causa inter regem Anglorum et me, pro qua vestram olim adii praesentiam,
 ### EPISTOLA XLVIII. ANSELMI AD JOANNEM TUSCULANENSEM ET JOANNEM CARDINALEM.
 
 
-[0229B] {#pl.158.0229b}
+[229B] {#pl.158.229b}
 EPISTOLA XLVIII. ANSELMI AD JOANNEM TUSCULANENSEM ET JOANNEM CARDINALEM.
 Dominis reverendis et amicis charissimis, JOANNI episcopo Tusculanensi, et JOANNI cardinali, ANSELMUS vocatus episcopus Cantuariensis, quod fidelis amicus amicis, in quibus confidit.
 Dominum Baldewinum fratrem et filium nostrum charissimum, vere dilectorem vestrum mitto ad vestigia domini papae, pro causa quae inter regem Anglorum et me, imo inter illum et libertatem Ecclesiae Dei pro qua sum exsul ab episcopatu et rebus ejus omnibus spoliatus. Precor igitur sanctitatem vestram ut ei omnibus apud dominum papam pro ea causa, sicut amatores veritatis et praefatae libertatis, assistatis, et me ne unquam religionis ecclesiasticae et apostolicae auctoritatis constantia aliquatenus per me aut propter me debilitetur, defendatis. Malo enim mori, et quandiu vivam omni penuria in exsilio gravari quam ut videam honestatem Ecclesiae Dei, causa mei aut meo exemplo, ullo modo violari. Valete.
@@ -2257,7 +2256,7 @@ Dominum Baldewinum fratrem et filium nostrum charissimum, vere dilectorem vestru
 ### EPISTOLA XLIX. ANSELMI AD PASCHALEM PAPAM.
 
 
-[0229D] {#pl.158.0229d}
+[229D] {#pl.158.229d}
 EPISTOLA XLIX. ANSELMI AD PASCHALEM PAPAM.
 PASCHALI summo pontifici, cum reverentia diligendo, et cum dilectione reverendo, ANSELMUS servus Ecclesiae Cantuariensis : cum debita subjectione fideles orationes.
 De ea quae inter Carnotensem Ecclesiam et comitissam Carnotensem, unde vestrae celsitudini Romae locutus sum, vestra prudentia non eget nostro consilio; sed rei necessitas nostra et omnium pacem et utilitatem ejusdem Ecclesiae amantium, precem ac vestram pietatem expostulat, quantum intelligo, quatenus quod a clericis in grave scandalum factum esse cognoscitur, apostolicae sapientiae discretione ad pacem revocetur. Quam intolerabile namque malum inde nisi correctum fuerit, eventurum sit, ex his cognoscere poteritis, quae a latoribus praesentium rem ipsam cognoscentibus audietis. Quod autem eadem comitissa super principes Galliae vestros legatos honoret, sic notum esse vestrae sanctitati existimo, ut nostra intimatione non egeat. Quapropter si humilitatis meae preces ad aures tantae celsitudinis valent assurgere, rogo quantum possum ut tam noxiae discordiae concordem finem placeat vobis sicut res exigit, et vos decet, imponere. Pariter enim vestrum esse cognoscitur et quae in Ecclesia Dei utiliter statuunt confirmare, et quae pacem et charitatem dissipant, quantum possibile est, emendare. Omnipotens Deus paternitatem vestram diu nobis incolumem in sua gratia conservet. Amen.
@@ -2265,7 +2264,7 @@ De ea quae inter Carnotensem Ecclesiam et comitissam Carnotensem, unde vestrae c
 ### EPISTOLA L. PHILIPPUS REX FRANCORUM AD ANSELMUM.
 
 
-[0230B] {#pl.158.0230b}
+[230B] {#pl.158.230b}
 EPISTOLA L. PHILIPPUS REX FRANCORUM AD ANSELMUM.
 PHILIPPUS, Dei gratia, Francorum rex, ANSELMO, Cantuariensium venerabili archiepiscopo, salutem.
 Quoniam, pastor reverende, audivi vos injuste praegravari, latere nolo vos me vehementer contristari. Et si nostro quolibet auxilio vestra potuisset inhiberi oppressio, in hoc operam dare non differremus. Caeterum quia in loco corporeae sanitati contrario exsulatis, rogamus vos quatenus Galliam nostram vestro adventu visitare dignemini, ibique affectum mentis meae experiemini, et vestrae consuletis sanitati. Valete.
@@ -2273,7 +2272,7 @@ Quoniam, pastor reverende, audivi vos injuste praegravari, latere nolo vos me ve
 ### EPISTOLA LI. LUDOVICUS REX FRANCORUM AD ANSELMUM.
 
 
-[0230C] {#pl.158.0230c}
+[230C] {#pl.158.230c}
 EPISTOLA LI. LUDOVICUS REX FRANCORUM AD ANSELMUM.
 ANSELMO archiepiscopo Cantuariae venerabili, LUDOVICUS Francorum rex designat salutem.
 Vestrae, pater sanctissime, compatior afflictioni, a qua si quo modo per officium potuissetis exonerari, ad reformandam pristinam tranquillitatem, cura propensiore eniterer. Verumtamen pectori nostro dolor altius infigitur, quoniam sapientia quae in vobis est, tam remote a partibus nostris peregrinatur. Accedit et hoc ad cumulum vestrae exterminationis quod loca aegritudini potius quam sanitati facientia ad inhabitandum praeelegistis, vitamque vestram toti mundo conservandam retinere parvipenditis. Rogamus itaque vos ut ad partes nostras venire dignemini, et si inibi 441 vobis inhabitare jucundum videbitur, mitius exsilium patiemini. Valete.
@@ -2281,7 +2280,7 @@ Vestrae, pater sanctissime, compatior afflictioni, a qua si quo modo per officiu
 ### EPISTOLA LII. ANSELMI AD NEPOTEM SUUM.
 
 
-[0230D] {#pl.158.0230d}
+[230D] {#pl.158.230d}
 EPISTOLA LII. ANSELMI AD NEPOTEM SUUM.
 ANSELMUS archiepiscopus, nepoti suo charissimo, salutem et benedictionem.
 Non ego apud te commendare dilectionem meam et curam pro te, quia ipsa natura persuadet tibi pro me. Te hortor, te moneo, tibi praecipio ut bonis moribus et scientiae studeas, et ut ad meliora post gratiam Dei, quantum in te est proficias, et ibi ubi es, donec Deo disponente aliter de te ordinem, permaneas. Magistrum tuum domnum Gualterum, de quo domnum priorem in litteris quas illi mitto rogavi, et domnum Theodorum socium tuum ex nostra parte benigne saluta. « Dominus custodiat te ab omni malo, custodiat animam tuam Dominus (Psal. CXX. 7). » Salutat te multum domnus Eadmerus, qui vere in quantum intelligo, sincero amore diligit te. Vale.
@@ -2289,18 +2288,18 @@ Non ego apud te commendare dilectionem meam et curam pro te, quia ipsa natura pe
 ### EPISTOLA LIII. ANSELMI AD G. CANONICUM SANCTI QUINTINI.
 
 
-[0231A] {#pl.158.0231a}
+[231A] {#pl.158.231a}
 EPISTOLA LIII. ANSELMI AD G. CANONICUM SANCTI QUINTINI.
 
 
-[0231B] {#pl.158.0231b}
+[231B] {#pl.158.231b}
 ANSELMUS servus Ecclesiae Cantuariensis dilecto fratri et amico G. canonico Sancti Quintini, salutem, et Dei semper regi consilio.
 Sicut audio, confratres vestri Belvacenses canonici ecclesiae Sancti Quintini, non temere sed ob multas rationes, domnum O. qui modo vester abbas dicitur, volunt ab hac praelatione removere, et vestram fraternitatem loco ejus substituere, sed timent ne vestra religio propter amorem quietis quam nunc habetis, non velit intentioni eorum facile consentire. Quoniam ergo sciunt vos humanitatem meam diligere; et sperant vos plus meo quam quorumdam consilio credere, rogant me quid inde sentiam, vestrae charitati ostendere. Utique si in corpore Christi invicem sumus alter alterius membra, et maxime in una religiosarum personarum Ecclesia; qui non permittat nec vult ut alia membra et totum corpus se utantur ut suo membro, non video quomodo possit se probare membrum illius corporis, et si corpus illud est corpus Christi. Quomodo se ostendat esse membrum Christi. Est et aliud, quia nemo, si recte se tractat, sibi soli vult vivere; sed sicut desiderat et credit quia si membrum Dei est, omnia commoda aliorum membrorum sua erunt in futura vita, ita debet velle ut si quid boni est in se, aliorum sit in praesenti vita. Consulo igitur, quantum in me est, et precor, frater et amice charissime, ut si tota vestra congregatio vel melior pars, consilio reverendorum episcoporum Carnotensis et Parisiensis qui Patres vestri fuerunt et vos nutrierunt, vos instanter elegerit ad hoc quod supra dixi, ne omnino refugiatis neque impersuabiles existatis. Utilius enim vobis esse existimo si quietem contemplationis per amorem servatis in mente, et obedientiam fraternae charitatis in opere quam si solam contemplationem aliorum contemnendo preces et utilitatem velitis eligere. Valete.
 
 ### EPISTOLA LIV. ANSELMI AD MATHILDEM REGINAM ANGLORUM.
 
 
-[0231D] {#pl.158.0231d}
+[231D] {#pl.158.231d}
 EPISTOLA LIV. ANSELMI AD MATHILDEM REGINAM ANGLORUM.
 MATHILDI gloriosae reginae Anglorum, ANSELMUS archiepiscopus Cantuariae, benedictionem Dei et fidele servitium cum orationibus.
 Breviter, sed ex corde loquar, sicut illi personae quam de regno terreno ad regnum coeleste provehi desidero. Cum audio aliquid de vobis quod Deo non placet et vobis non expedit, si vos monere negligo, nec Deum timeo, nec vos diligo sicut debeo. Postquam exivi de Anglia, didici quia Ecclesias quae in manu vestra sunt aliter tractatis quam illis expediat et animae vestrae. Quod dicere nunc nolo qualiter facitis, secundum quod mihi relatum est, quia nulli melius quam vobis notum est. Precor igitur ut dominam, consulo ut reginae, moneo ut filiam, quod etiam olim feci, ut Ecclesiae Dei quae sunt in vestra potestate vos cognoscant ut matrem, ut nutricem, ut benignam dominam et reginam. Et non solum de illis hoc dico, sed de omnibus Ecclesiis Angliae ad quas vestrum extendi potest auxilium. Qui enim dicit quia unusquisque recipiet prout gessit in corpore sive bonum sive malum (II Cor. V, 10), nullam excipit personam. Iterum rogo et consulo et moneo, domina et filia charissima, ut haec non negligenter mente pertractetis, et si quid vobis conscientia vestra in his corrigendum testabitur, corrigere festinetis, quatenus de futuro Deum quantum vobis per ejus gratiam possibile est non offendatis, et de praeterito si cognoscitis vos deliquisse, placabilem eum vobis reddatis. Non enim alicui sufficit pro certo a malo desistere, nisi curet, si potest pro commissis satisfacere. Omnipotens Deus sic vos semper dirigat, ut vobis vitam aeternam retribuat.
@@ -2308,7 +2307,7 @@ Breviter, sed ex corde loquar, sicut illi personae quam de regno terreno ad regn
 ### EPISTOLA LV. ANSELMI AD PRIOREM ET FRATRES ECCLESIAE CANTUARIAE.
 
 
-[0232B] {#pl.158.0232b}
+[232B] {#pl.158.232b}
 EPISTOLA LV. ANSELMI AD PRIOREM ET FRATRES ECCLESIAE CANTUARIAE.
 ANSELMUS archiepiscopus, domno priori, et fratribus in Ecclesia Christi Cantuariae sub eo conversantibus, salutem, et benedictionem a Deo et peccatorum absolutionem.
 Quaerit vestra fraternitas a me consilium de sua tribulatione, et nominatim de pecuniae, quae a rege vobis fit, exactione. Vos scitis quomodo ipse me spoliavit rebus archiepiscopatus. Nullatenus igitur per me aliquid habebit de tota pecunia totius archiepiscopatus, nisi prius me canonice revestierit, et ea quae abstulit mihi reddiderit, neque vos sponte illi sine mea jussione pecuniam dare debetis. Si autem ipse aut timore ne vobis pejus faciat, aut ulla necessitate vos eam dare coegerit, pariter et de iis quae abstulit, et de iis quae auferet mihi vel vobis, quia vestra mea sunt, ad Deum clamabo et judicium ejus invocabo. Non vos nimis terreant neque perturbent praesentes tribulationes, quia fidelis Deus qui non patietur vos tentari supra quam ferre potestis (I Cor. X, 13 ). « Confortamini in Domino et in potentia virtutis ejus (Ephes. VI, 10 . » Finem dabit Deus his malis, qui non derelinquit sperantes in se. Domnus Baldewinus Roma rediens hoc retulit a domino papa, quia in concilio quod in proxima Quadragesima celebraturus est de nostro negotio faciet quod ab ejusdem concilii accipiet consilio; et hoc ipsum regi mandavit. Precor vos ut faciatis mihi scribi librum Cur 442 Deus homo, et de conceptu virginali, in uno volumine, quia volo eos mittere domino papae, et precor ut talis eos scribat, qui aperte et distincte scribat. Valete. Et quam citius opportune poteritis, haec facite, et mihi mittite.
@@ -2316,7 +2315,7 @@ Quaerit vestra fraternitas a me consilium de sua tribulatione, et nominatim de p
 ### EPISTOLA LVI. MATHILDIS MARCISAE AD PASCHALEM II PAPAM.
 
 
-[0233A] {#pl.158.0233a}
+[233A] {#pl.158.233a}
 EPISTOLA LVI. MATHILDIS MARCISAE AD PASCHALEM II PAPAM.
 Sanctissimo et venerabili in Christo Patri ac domino PASCHALI, primae sedis antistiti, MATHILDIS marcisa, Dei gratia, si quid est, tam debitum quam fidele totius subjectionis obsequium.
 Inter alia ex quibus paternitatem vestram rogare praesumimus, etc. Vide inter epistolas Paschalis II, ad ann. 1118 .
@@ -2324,7 +2323,7 @@ Inter alia ex quibus paternitatem vestram rogare praesumimus, etc. Vide inter ep
 ### EPISTOLA LVII. ANSELMI AD HAIMONEM VICECOMITEM.
 
 
-[0233B] {#pl.158.0233b}
+[233B] {#pl.158.233b}
 EPISTOLA LVII. ANSELMI AD HAIMONEM VICECOMITEM.
 ANSELMUS archiepiscopus, HAIMONI vicecomiti amico suo, salutem et benedictionem.
 Olim mandavi vobis et precatus sum sicut amicum fidelem meum et Ecclesiae nostrae, quatenus mercatum quod de terra nostra mutavistis, ita restitueretis sicut erat quando de Anglia exivi; et teloneum quod accepistis in Fordwick de nostris rebus mihi redderetis, quia nusquam in tota Anglia res nostrae Dominicae debent subjacere hujusmodi exactionibus, et maxime inter propriam parochiam archiepiscopatus nostri : et adhuc sicut audio neutrum fecistis. Insuper postquam res nostrae quietae debuerunt esse usque ad reditum meum ex praecepto regis, homines vestri fregerunt domum nostram in Sandwik, et pisces nostros violenter abstulerunt, et in civitate Cantuaria aliam domum nostram in terra nostra fregerunt, et quod intus erat abstraxerunt. Rogo igitur vos, sicut amicum in quo debeo confidere, ut et nostra quae sicut dixi ablata sunt mihi restituatis, et ne me facere clamorem ad alium cogatis. Non solum enim mihi et Ecclesiae nostrae ex vestra parte injuriae non debent evenire, sed etiam aliunde venientes sicut scitis, cum potestis, debetis repellere. Valete.
@@ -2332,24 +2331,24 @@ Olim mandavi vobis et precatus sum sicut amicum fidelem meum et Ecclesiae nostra
 ### EPISTOLA LVIII. ANSELMI AD ERNULFUM PRIOREM.
 
 
-[0233C] {#pl.158.0233c}
+[233C] {#pl.158.233c}
 EPISTOLA LVIII. ANSELMI AD ERNULFUM PRIOREM.
 ANSELMUS archiepiscopus Reverendo fratri, et supra dilectione amando, domno priori ERNULFO, salutem et benedictionem Dei, et suam quantum potest.
 
 
-[0233D] {#pl.158.0233d}
+[233D] {#pl.158.233d}
 Miseriis et tribulationibus non solum vestris, sed et totius Angliae, quas fama volante multis modis cognosco, meum est secundum praesentem divinam dispositionem solum compati, et solius Dei est subvenire. De his quae erga me sunt, non aliud ad praesens vobis possum scribere quam quod per Odonem Londoniensem vobis mandavi, et quod latori praesentium viva voce referendum dimisi. Malum quod Guillelmus facit de Einesford, certus sum quia si ipse non faceret, ab alio fieret, et forsitan gravius. Exemplaria epistolarum quas misi (de his quatuor mihi notitiam litteris fecistis) vobis mitto. Fratres nostros quos per me Deus vestrae mandavit curae, sicut scitis oportere et ad me pertinere, pio et benigno affectu salutate, et secundum sapientiam a Deo vobis datam consolamini et confortate. Et quia non ipsi sunt primi servi Dei, nec soli nec ultimi quos mundi tribulatio premit; ut exemplo aliorum patientiam amplectantur frequenter intimate. Adolescentibus et infantibus singulis, familiariter affectum dilectionis meae, quam illis solebam ostendere, et quam adhuc servo, commendate; ut memores sint monitionis meae, obsecrando dulciter rogate. Latori praesentium, quia saepe et multum pro legationibus nostris laboravit, benefacietis si paupertatem ejus aliquantulum saltem de veteribus vestibus mitigaveritis, aut alio aliquo modo. Valete.
 
 ### EPISTOLA LIX. ANSELMI AD GUILLELMUM CALVELLUM.
 
 
-[0234A] {#pl.158.0234a}
+[234A] {#pl.158.234a}
 EPISTOLA LIX. ANSELMI AD GUILLELMUM CALVELLUM.
 ANSELMUS archiepiscopus, GUILLELMO CALVELLO, salutem et benedictionem.
 Adhuc te saluto sicut amicum et filium, donec cognoscam an sit pura et sincera amicitia tua, an non. Hactenus enim sic te habuisti erga Ecclesiam nostram et me, ut gratiam Dei inde mereri videreris, et nostram amicitiam haberes. Sed nunc audio quia mercatum nostrum de terra nostra transtulisti, et mihi et Ecclesiae Christi matri tuae abstulisti. Omnia ejusdem Ecclesiae sunt; et quae Ecclesiae sunt, mea sunt. Moneo igitur te et precor sicut amicus amicum, et sicut episcopus Christianum filium, quatenus restituas terrae nostrae mercatum suum, sicut erat quando de Anglia exivi, si non vis iram Dei incurrere; et amicitiam meam, et totius Ecclesiae, quam hactenus habuisti perdere; et gravissimae excommunicationi, cum his quorum hoc agis consilio et auxilio, subjacere. Vale. Et consulo ut quod tibi amabiliter mando, amicabiliter facias et sine excommunicatione.
 
 
-[0234C] {#pl.158.0234c}
+[234C] {#pl.158.234c}
 443
 EPISTOLA LX. ANSELMI AD GUILLELMUM ARCHIDIACONUM.
 ANSELMUS archiepiscopus, GUILLELMO archidiacono, salutem et benedictionem.
@@ -2358,7 +2357,7 @@ Bona quae facitis amo et laudo; si quid vero vos agere audio quod vos non deceat
 ### EPISTOLA LXI. ANSELMI AD GUNDULFUM EPISCOPUM.
 
 
-[0235A] {#pl.158.0235a}
+[235A] {#pl.158.235a}
 EPISTOLA LXI. ANSELMI AD GUNDULFUM EPISCOPUM.
 ANSELMUS archiepiscopus, vero amico reverendo episcopo GUNDULFO, salutem.
 De iis quae erga me sunt non aliud ad praesens possum scribere quam quod per Odonem Londoniensem reverentiae vestrae mandavi, et quod latori praesentium viva voce referendum intimavi. Audio quod Guillelmus filius Rodulfi exigit a priore domno Ernulfo nummos, quos presbyteri solent dare eo tempore quo chrisma accipiunt, quia jam expensi sunt in opus monasterii, et eos qui adhuc dandi sunt, nisi cognoverit me eos in hoc opus concedere. Sciat igitur sanctitas vestra et de hoc dicite Guillelmo quia, quantum in me est, et hos concedo, et si plus possem concederem. Relatum mihi est quia Guillelmus Calvellus mercatum de terra nostra, ubi solet esse, transtulit, et mihi et Ecclesiae nostrae abstulit. Unde illum monui ut quod male egit sine dilatione corrigat, per epistolam, quam petite ab eo ut vobis ostendat. De qua re mando ut vicecomitem ex nostra parte cum uxore sua filia nostra salutando conveniatis, atque, ne hanc nobis injuriam fieri, sicut in illo confidere debemus, permittat, rogando moneatis. Quamvis enim ad praesens violenta mihi fiat injustitia, non tamen judicio Dei mea, quam ipse aliquando requiret, perit justitia. Monete quoque eum ut audiat litteras quas de hac re misi Calvello. Valete.
@@ -2366,7 +2365,7 @@ De iis quae erga me sunt non aliud ad praesens possum scribere quam quod per Odo
 ### EPISTOLA LXII. PASCHALIS PAPAE AD ROBERTUM COMITEM DE MELLENTO.
 
 
-[0235C] {#pl.158.0235c}
+[235C] {#pl.158.235c}
 EPISTOLA LXII. PASCHALIS PAPAE AD ROBERTUM COMITEM DE MELLENTO.
 PASCHALIS episcopus servus servorum Dei, dilecto filio ROBERTO, comiti de Mellento, salutem et apostolicam benedictionem.
 Nos te in familiaritatem ascivimus, etc. Vide in Paschali II.
@@ -2379,7 +2378,7 @@ Notum vobis facio me Guillelmum de Warelwast a festivitate sancti Michaelis ad v
 ### EPISTOLA LXIV. AD EUMDEM.
 
 
-[0235D] {#pl.158.0235d}
+[235D] {#pl.158.235d}
 EPISTOLA LXIV. AD EUMDEM.
 HENRICUS, rex Anglorum, ANSELMO, archiepiscopo Cantuariensi, salutem et amicitiam.
 Mando vobis sicut charissimo Patri meo, ut Baldevuino monacho praecipias quatenus ipse cum Guillelmo de Warelwast Romam in negotium eat, ut per utrumque firma dilectio et pax inter nos fiat. Teste Waldrico cancellario et Roberto comite de Mellento et Eudone dapifero apud Pontefactum.
@@ -2387,13 +2386,13 @@ Mando vobis sicut charissimo Patri meo, ut Baldevuino monacho praecipias quatenu
 ### EPISTOLA LXV. ANSELMI AD GERARDUM EBORACENSEM.
 
 
-[0236A] {#pl.158.0236a}
+[236A] {#pl.158.236a}
 EPISTOLA LXV. ANSELMI AD GERARDUM EBORACENSEM.
 ANSELMUS archiepiscopus, reverendo archiepiscopo GERARDO Eboracensi, salutem.
 Charitati vestrae pro tribulationibus quas passa est, postquam de Anglia exivi, quamvis opere nequeam ad praesens exhibere consolationem, mente tamen debitam gero compassionem. Quod autem et verbis per multos et vestris litteris vestram voluntatem zelo Dei accendi contra mala quae in Ecclesia Dei fervent et pullulant, intelligo, sicut in adversitate condoleo, ita in virtute congaudeo. Precor itaque et moneo ut bono proposito non desit constantia, neque usque ad perfectionem pertingens perseverantia. Ad quid enim sumus episcopi super Dei populum constituti, si quasi canes non valentes latrare, permanemus muti? Spero in Deo quia dominus noster rex, sicut ipse mihi Deo inspirante promittit, ad omne bonum nobis bonus adjutor accedet; neque si Deus concordiam incoeptam inter illum et me dignabitur perficere, aliquatenus a consilio nostro in iis quae ad nostrum Ordinem pertinent, recedet. Quapropter de nostro negotio impraesentiarum nihil aliud faciam, donec apostolicam in proximo cognoscam sententiam. Valete.
 
 
-[0236B] {#pl.158.0236b}
+[236B] {#pl.158.236b}
 444
 EPISTOLA LXVI ANSELMI AD ERNULFUM PRIOREM ET FILIOS ECCLESIAE CANTUARIENSIS.
 ANSELMUS archiepiscopus, domino priori ERNULFO, et fratribus dilectissimis filiis Ecclesiae Christi Cantuariensis, salutem et benedictionem.
@@ -2407,18 +2406,18 @@ Plurium relatione didicimus, et maxime per Robertum clericum cancellarii mei, ru
 ### EPISTOLA LXVIII. GUILLELMI AD ANSELMUM.
 
 
-[0237A] {#pl.158.0237a}
+[237A] {#pl.158.237a}
 EPISTOLA LXVIII. GUILLELMI AD ANSELMUM.
 Domino, et omnium amicorum suorum excellentissimo ANSELMO, unus ex servis suis, et utinam minimus servorum Dei, GUILLELMUS, optatae salutis gaudium.
 
 
-[0237B] {#pl.158.0237b}
+[237B] {#pl.158.237b}
 Non est nostrum de meritis sanctorum virorum extollere, nec laudes eorum atterere, sed Deus qui gloriatur in sanctis suis et cui omne cor patet, novit quanta sit devotio humilitatis nostrae in Deum, quantave animi affectione diligo bonum vestrum. Nec immerito. Non est enim mihi incognitum si quid foret in me vel minimum, quam nimio zelo amplecteremini bonum meum. Sed quoniam de meritorum meorum qualitate diffido, immundi etenim hominis immunda est oratio, genibus ac pedibus vestris quasi advolutus, quam obnoxius possum vos deprecor, si unquam de me gaudere volueritis, orate attentius pro fratre meo Gaufrido. Scio enim per Dei misericordiam illum adepturum remissionem peccatorum quandoque, si ex toto pro eo ad Dominum clamaveritis. Nec id dico sine causa; sed interim sufficiat vobis quod praemissum est, donec conveniamus in unum. Plura etenim de hoc et de aliis quae vellem dicere vobis, supersedeo, quia omnia tempora sua habent; sed quoniam videtis in naufragio fratris me miserabiliter naufragantem, orationum vestrarum tabula sustinete periclitantem, ut qui diu culpis nostris exigentibus naufragium sustinuimus, quandoque vestris precibus portum salutis ingredi tenere mereamur.
 
 ### EPISTOLA LXIX. ANSELMI AD ODONEM EPISCOPUM.
 
 
-[0237C] {#pl.158.0237c}
+[237C] {#pl.158.237c}
 EPISTOLA LXIX. ANSELMI AD ODONEM EPISCOPUM.
 Reverendo et domino dilectissimo, episcopo ODONI, frater ANSELMUS, sic transire per bona temporalia, ut habitet in aeternis.
 711 Litteras quas paterna vestra celsitudo pro suo fideli Osberno defuncto mihi et fratribus nostris misit, humili obedientia, et obedienti humilitate suscepimus. Nihil enim petitioni vestrae decrevimus denegare; sed in quibuscunque dilectissimo domino et dilectissimo Patri obediendum est, jussioni vestrae statuimus obtemperare. Cum enim vos hoc meruisse dilectionis et beneficiorum pretio cognoscamus, nimis nos arguendos ostendimus, si nos obedienter subjicere voluntati vestrae recusamus. In quibus litteris illud quidem gratissimum accepi, quod ibi certitudinem de mutua dilectione vestrae magnitudinis et meae parvitatis legi. Nam quamvis conscientia propria et experimento jam doctus hinc non possum dubitare, dulcis tamen honor et honorabilis dulcedo mihi est, cum tantus tantillo hoc dignatur mandare.
@@ -2426,7 +2425,7 @@ Reverendo et domino dilectissimo, episcopo ODONI, frater ANSELMUS, sic transire 
 ### EPISTOLA LXX. ANSELMI AD THEODORICUM.
 
 
-[0238A] {#pl.158.0238a}
+[238A] {#pl.158.238a}
 EPISTOLA LXX. ANSELMI AD THEODORICUM.
 ANSELMUS archiepiscopus, THEODORICO filio charissimo, salutem et benedictionem Dei.
 Dulcia sunt mihi verba epistolae tuae, quia dulcis est mihi affectus dilectae mihi animae tuae, ad quod demonstrandum non opus est immorari, quia certus sum quod cor meum erga te novit conscientia tua. Litteras quas quaeris regis ad papam non tibi mitto, quia non intelligo utile esse si serventur. Si quid aliud juvante Deo scripsero, suo tempore monstrabitur. Quod autem in libris quos scripsisti, corrigis; fac ut si qui ex illis transcripti sunt, in illis quoque corrigatur. Desideras tu praesentiam meam; ostendat tibi Deus praesentiam suam, et interim habitet in te per gratiam suam. Amen.
@@ -2434,7 +2433,7 @@ Dulcia sunt mihi verba epistolae tuae, quia dulcis est mihi affectus dilectae mi
 ### EPISTOLA LXXI. ANSELMI AD GUNDULFUM EPISCOPUM.
 
 
-[0238B] {#pl.158.0238b}
+[238B] {#pl.158.238b}
 EPISTOLA LXXI. ANSELMI AD GUNDULFUM EPISCOPUM.
 ANSELMUS archiepiscopus, reverendo episcopo GUNDULFO, salutem.
 Precatus sum domnum priorem, et archidiaconum nostrum quanto affectu possum, ut hujus Roberti curam habeant, ne ullam duram patiatur indigentiam in victu vel vestitu; quo de perfidia ad verae 445 fidei misericordiam et pietatem conversus est. Rogo itaque ut litteras quas illis misi legatis, et si illi aliquando quod illis mando, facere neglexerint, quod non credo, vos ex nostris rebus, pia hilaritate huic quod illi deerit suppleatis
@@ -2442,7 +2441,7 @@ Precatus sum domnum priorem, et archidiaconum nostrum quanto affectu possum, ut 
 ### EPISTOLA LXXII. ANSELMI AD GUIDONEM.
 
 
-[0238C] {#pl.158.0238c}
+[238C] {#pl.158.238c}
 EPISTOLA LXXII. ANSELMI AD GUIDONEM.
 ANSELMUS archiepiscopus, dilecto filio suo, GUIDONI, salutem et benedictionem Dei.
 Audio quod in pace et tranquillitate conversaris in claustro et sollicitus es circa servitium Dei et salutem animae tuae, et inde gaudeo valde. Moneo itaque te, charissime, licet opus non sit, quatenus mundum et ea quae mundi sunt ab animo tuo procul abjicias, nec te ad amorem ejus ullatenus flectas. Deum ama eique sollicite servi, quia per gratiam ejus nunquam tantam opportunitatem habuisti, sicut modo habes ei serviendi. Petis absolutionem meam, quam ego mitto tibi.
@@ -2450,29 +2449,29 @@ Audio quod in pace et tranquillitate conversaris in claustro et sollicitus es ci
 ### EPISTOLA LXXIII. ANSELMI AD PASCHALEM PAPAM.
 
 
-[0238D] {#pl.158.0238d}
+[238D] {#pl.158.238d}
 EPISTOLA LXXIII. ANSELMI AD PASCHALEM PAPAM.
 Domino et Patri cum reverentia diligendo, et cum dilectione reverendo, PASCHALI summo pontifici, ANSELMUS servus Ecclesiae Cantuariensis, debitam subjectionem, cum fideli servitio et orationibus.
 
 
-[0239A] {#pl.158.0239a}
+[239A] {#pl.158.239a}
 De causa inter regem Angliae et me quid nuper factum sit, breviter celsitudini vestrae scribo, quia legato ejus et nostro hoc plenius exponendum relinquo. Postquam auctoritas vestra comiti de Mellento et aliis impedientibus apud regem jussionem vestram, introitum Ecclesiae prohibuit, appropinquavi Northmanniae, et factum est per comitissam Carnotensem sororem regis fidelissimam filiam Ecclesiae Dei et vestris praeceptis obedientem, ut ad colloquendum rex et ego cum quadam spe boni eventus conveniremus. Ubi me de archiepiscopatu, unde me spoliaverat revestivit. Et de his in quibus dissentiebamus, scilicet de investituris Ecclesiarum et hominiis praelatorum, de quibus simul et similem in Romano concilio audivi prohibitionem, se apostolicam sedem per legatum suum ante proximam Nativitatem Domini requisiturum constituit. Non autem intellexi me debere aut legationem ejus prohibere, aut revestituram meam respuere. Quid vero ipse de praedictis rebus concedat, vel quid postulet, per eumdem legatum sanctitas vestra cognoscet. Et quoniam totius causae finis de vestro pendet arbitrio, misi simul legatum nostrum, ut cognoscam quomodo vobis et regi conveniat, et quid mihi jussio vestra praecipiat. Comiti de Mellento per auctoritatem chartae vestrae quam illi direxistis, in qua legi quia si vobis obediret, gratiam vestram obtineret, concessi introitum Ecclesiae, quoniam promisit se conaturum ut rex jussionibus vestris ad ubertatem Ecclesiae obtemperet. De aliis autem de quibus auctoritatem vestram per legatos requiro, ejus responsionem, si placet, per eosdem efflagito. Pro reverendo Patre meo archiepiscopo Rothomagensi ad vestra supplex mente me prosterno vestigia, quatenus secundum quod per ejus legatos cognoscetis, supplicationem et humilitatem, Ecclesiae suae necessitatem, apostolicae misericordiae illi impendatis benignitatem. Omnipotens Deus in omni prosperitate vestram diu Ecclesiae suae conservet incolumitatem. Amen.
 
 ### EPISTOLA LXXIV. MATHILDIS ANGLORUM REGINAE AD ANSELMUM.
 
 
-[0239C] {#pl.158.0239c}
+[239C] {#pl.158.239c}
 EPISTOLA LXXIV. MATHILDIS ANGLORUM REGINAE AD ANSELMUM.
 Dilectissimo domino suo et Patri, ANSELMO Cantuariensi archiepiscopo, MATHILDIS Anglorum regina, salutem continuam cum dilectione, et servitium fidele.
 
 
-[0239D] {#pl.158.0239d}
+[239D] {#pl.158.239d}
 Non ignoret, charissime Pater, vestrae sanctitatis consolatrix dilectio animam meam vestra tam longa, tam taediosa absentia graviter fore turbatam. Vestri etenim reditus optati terminus, quanto celerior et propinquior a pluribus mihi promittitur, tanto magis a me vestra frui optante praesentia et locutione desideratur. Nullo itaque, reverendissime domine, perfecto gaudio anima mea laetificabitur, nulla vera dilectione exhilarabitur, quousque vestram, quam totis mentis meae viribus desidero, praesentiam revidere gaudenter valeam. Vestrae siquidem benignitatis mellifluam exoro dulcedinem, ut interim me absentem vestrae amoenitate correptionis et litterarum vestrarum dulcedine consolari et laetificare dignemini. Omnipotens et pius Dominus vos ubique conservet, et de reditu vestro me ad praesens laetificet. Amen.
 
 ### EPISTOLA LXXV. HENRICI REGIS ANGLORUM AD ANSELMUM.
 
 
-[0240A] {#pl.158.0240a}
+[240A] {#pl.158.240a}
 EPISTOLA LXXV. HENRICI REGIS ANGLORUM AD ANSELMUM.
 HENRICUS, Dei gratia, rex Anglorum, ANSELMO Cantuariensi archiepiscopo, charissimo Patri suo, salutem et amicitiam.
 Sciat vestra benigna paternitas quia debeo et nimium intra me contristor prae dolore corporis vestri et infirmitate. Et scitote quia nisi vos operiebar, jam fuissem in Northmannia. Gauderem enim si prius vos reperissem, quam a regione mea recessissem; nunc autem precor vos, sicut patrem filius, ut paulisper plus indulgeatis naturae corporeae vestrae, et ne ita affligatis corpus vestrum. Volo autem et praecipio ut ubique per omnes possessiones meas Northmanniae imperetis sicut per vestras Dominicas, et gaudebit cor meum si hoc ipsum feceritis. Nunc vero operi me in Northmannia Ego enim noviter transibo. Teste Walderico apud Windeles horas.
@@ -2480,19 +2479,19 @@ Sciat vestra benigna paternitas quia debeo et nimium intra me contristor prae do
 ### EPISTOLA LXXVI. MATHILDIS REGINAE AD ANSELMUM.
 
 
-[0240B] {#pl.158.0240b}
+[240B] {#pl.158.240b}
 EPISTOLA LXXVI. MATHILDIS REGINAE AD ANSELMUM.
 Domino suo, et Patri charissimo ANSELMO archiepiscopo, MATHILDIS Anglorum regina, salutis bonae valetudinem.
 Exsultationis opinatae jucunditas vestrae mihi nuper spondens sanctitatis adventum, quanto mihi gaudii solatiique plus collatura fuit, tanto majus praepediente valetudine, desolati moeroris incommodum contulit. Praecognitum igitur mihi vestrae paternitatis affectum miserabili lacrymatione exoratum venio, ut si cura mei apud vos penitus non eviluit, anxietatem sollicitudinis meae de vestra valetudine quolibet internuntio quantocius securam reddatis. Aut enim indilate de vestra eadem quidem et mea salute gaudebo; aut, quod Dei avertat miseratio! communis casus allisionem indifferenter subibo. Convalere vos faciat piissima Dei omnipotentia. Amen.
 
 
-[0240C] {#pl.158.0240c}
+[240C] {#pl.158.240c}
 446
 EPISTOLA LXXVII. HENRICI REGIS ANGLORUM AD ANSELMUM.
 HENRICUS rex Anglorum, dilecto Patri suo ANSELMO Cantuariensi archiepiscopo, salutem et filii dilectionem.
 
 
-[0240D] {#pl.158.0240d}
+[240D] {#pl.158.240d}
 Noscat, reverende Pater, discretio sanctitatis vestrae, quia frater meus comes Robertus ad me venit in Angliam et benigne recessit. Me autem scitote, in die Ascensionis Domini, esse ad mare paratum transire. Et cum transiero, per vos et consilium vestrum, ea quae agenda erunt, agam. Interim autem si Guillelmus de Warelvast caeterique legati nostri Roma redierint, in arbitrio voluntatis vestrae sit, utrum ad me transeant in Angliam, antequam transeam, an vobiscum remaneant, donec ipsi vobiscum mecum loquantur. Teste W. cancell. apud Northamptonem.
 
 ### EPISTOLA LXXVIII. ANSELMI AD ELFERUM PRIOREM ET MONACHOS S. EDMUNDI.
@@ -2503,7 +2502,7 @@ Quod hactenus me substraxi a communione domini Roberti, feci propter praeceptum 
 ### EPISTOLA LXXIX. HUGONIS CLUNIACENSIS ABBATIS AD ANSELMUM.
 
 
-[0241B] {#pl.158.0241b}
+[241B] {#pl.158.241b}
 EPISTOLA LXXIX. HUGONIS CLUNIACENSIS ABBATIS AD ANSELMUM.
 Reverendissimo Patri, et dulcissimo amico ANSELMO Cantuariensi archiepiscopo, suisque omnibus, frater HUGO peccator, Cluniacensis abbas, salutem et sine fine gaudium.
 Quoniam noveramus quanta inter vos et dominum Hugonem Lugdunensem archiepiscopum, Deo volente, exstiterat familiaritas, dignum duximus vobis significare ejusdem obitum, nobis et omnibus bonis viris gravem et irrecuperabiliter dolendum, quatenus et per vos et per vestros, veram quam vivens exhibuit dilectionem, nunc ei defuncto repensare satagatis. Obiit enim in pace Nonis Octobris apud Seusiam, dum iret ad apostolicae vocationis concilium, sepultusque est ibidem satis honeste in abbatia Sancti Justi. Vestram autem reverentiam plenius noscere desideramus, vestraeque prosperitatis nuntio abundantius laetificari, cum sese tempus locusque opportunus extulerit. Christus Jesus, Pontifex summus, in omnibus operetur vobiscum.
@@ -2511,7 +2510,7 @@ Quoniam noveramus quanta inter vos et dominum Hugonem Lugdunensem archiepiscopum
 ### EPISTOLA LXXX. HUGONIS AD EUMDEM.
 
 
-[0241D] {#pl.158.0241d}
+[241D] {#pl.158.241d}
 EPISTOLA LXXX. HUGONIS AD EUMDEM.
 Amantissimo atque glorioso Patri, domino ANSELMO, venerabili Cantuariensium archiepiscopo, frater HUGO peccator, Cluniacensis abbas, salutem mentis et corporis in Christo, et sine fine gaudium.
 Postquam a nobis discessistis, vir Deo dilecte, nequivimus percipere quid acciderit sanctitati vestrae; hoc tamen de Dei misericordia speramus, quia ubicunque vestra religio fuerit, divinum auxilium praesto habuerit. Quis enim unquam tam inhumanus fuerit, qui postquam expertus fuerit dulcedinem vestri colloquii, vos non recipiat et veneretur quasi angelum Dei? Unde nos, licet satis indigni, divinam imploramus clementiam, ut qui vobis tantam gratiam contulit in terris, ipse vobis concedere dignetur aeternam gloriam in coelis. Et nunc, Pater, direximus ad terras illas filios nostros, vestros vero servos et fideles amicos, pro monasterii nostri communi negotio. Quos vestrae sanctitati commendantes volumus ut quod in regionibus illis acturi sunt, vestro exsequantur consilio, vestroque muniantur auxilio. De causa filii nostri domini Theardi, praecipue petimus ut quia dominus papa de ministerio ejus omnem in vestro arbitrio posuit dispositionem, vosque ei dum adhuc esset in clericali habitu sicut ab ipso didicimus, concessistis totius ministerii sui facultatem, nunc nobis cum Deo miserante ad principalem reductus estis dignitatem, per litteras scribere quidquid ei mandaturi sumus non dedignemini. Gaudeat per longum sanctitas vestra memor nostri.
@@ -2519,13 +2518,13 @@ Postquam a nobis discessistis, vir Deo dilecte, nequivimus percipere quid accide
 ### EPISTOLA LXXXI. ANSELMI AD HUGONEM COMITEM.
 
 
-[0242B] {#pl.158.0242b}
+[242B] {#pl.158.242b}
 EPISTOLA LXXXI. ANSELMI AD HUGONEM COMITEM.
 ANSELMUS archiepiscopus, domino et amico charissimo HUGONI comiti, salutem et benedictionem Dei et suam.
 Lator praesentium, monachus Cluniacensis, quaeritur quod vos cepistis et in captione tenetis quemdam monachum Cluniacensem, et alium noviter monachum factum, atque defunctum, ab hominibus vestris sublatum, et ubi eis placuit esse sepultum. Haec si ita se habent, multum doleo inde propter vos, quia valde aliter facta sunt quam vos deceat. Unde mando, precor et consulo vobis, sicut amico, quatenus monachum quem tenetis, reddere non moremini; et quia eum cepistis, offeratis vos ad rectitudinem inde faciendam. Honor enim vester est ut hoc faciatis. Postea vero si aliquid habetis super monachum istum, clamorem inde facite, et fiet vobis inde quod fieri juste debet. De mortuo quoque consulo ut similiter vos ad rectum offeratis, et sicubi justius esse debet. Familiariter autem dico vobis, sicut homini cujus honorem et utilitatem multum amo, quia si non feceritis quod dico, inde blasphemabimini; et ego etiam si non fecero quod ecclesiastica disciplina praecipit inde fieri, a multis blasphemabor. Saluto uxorem vestram filiam charissimam meam.
 
 
-[0242D] {#pl.158.0242d}
+[242D] {#pl.158.242d}
 447
 EPISTOLA LXXXII ANSELMI AD HENRICUM REGEM ANGLORUM.
 HENRICO gratia Dei glorioso regi Anglorum et duci Northmannorum, ANSELMUS archiepiscopus, fidele servitium cum fidelibus orationihus, et semper ad majora et meliora crescere, et nunquam decrescere.
@@ -2534,7 +2533,7 @@ Gaudeo et gratias ago, quanto effectu possum, Deo, a quo bona cuncta procedunt, 
 ### EPISTOLA LXXXIII PASCHALIS II PAPAE AD ANSELMUM.
 
 
-[0243A] {#pl.158.0243a}
+[243A] {#pl.158.243a}
 EPISTOLA LXXXIII PASCHALIS II PAPAE AD ANSELMUM.
 PASCHALIS, servus servorum Dei, venerabili fratri ANSELMO Cantuariensi archiepiscopo, salutem et apostolicam benedictionem.
 Omnipotenti Deo gratias agimus quia tuis plurimis laboribus in Anglica Ecclesia fugatis tenebris antiquum lumen refulsit. Vigilandum tamen est ne in Dominico agro super bonum semen inimicus zizaniam projiciat, atque prava radix pravum virgultum producat. Audivimus denique quod quidam comes Robertus, qui ab Anglico rege in captione tenetur, sub prohibitione consanguinitatis uxorem duxerit, quam ejus propinqui praefato comiti remiserunt. Unde mandamus dilectioni tuae, ut eumdem comitem convenias, et si haec vera esse repereris, adhibitis idoneis testibus ita sapienter disponas, ut utrique a peccatis liberati, libere Deo famulari valeant. Oret pro nobis dilectio vestra.
@@ -2542,18 +2541,18 @@ Omnipotenti Deo gratias agimus quia tuis plurimis laboribus in Anglica Ecclesia 
 ### EPISTOLA LXXXIV. ANSELMI AD HENRICUM REGEM ANGLORUM.
 
 
-[0243B] {#pl.158.0243b}
+[243B] {#pl.158.243b}
 EPISTOLA LXXXIV. ANSELMI AD HENRICUM REGEM ANGLORUM.
 HENRICO charissimo suo domino, Dei gratia regi Anglorum, ANSELMUS archiepiscopus, fidele servitium cum orationibus.
 
 
-[0243C] {#pl.158.0243c}
+[243C] {#pl.158.243c}
 Gratias ago Deo pro bona voluntate, quam vobis dedit, et vobis qui eam servare studetis. Quaerit consilium celsitudo vestra quid sibi faciendum sit de hoc quia pacta est filiam suam dare Guillelmo de Vuarenne; cum ipse et filia vestra ex una parte sint cognati in quarta generatione, et ex altera in sexta. Scitote absque dubio quia nullum pactum servari debet contra legem Christianitatis. Illi autem, si ita propinqui sunt, nullo modo legitime copulari possunt, neque sine damnatione animarum suarum, neque sine magno peccato eorum qui hoc ut fiat procurabunt. Precor igitur et consulo vobis ex parte Dei sicut charissimo domino, ut nullatenus vos huic peccato misceatis, neque filiam vestram eidem Guillelmo contra legem et voluntatem Dei tradatis. Omnipotens Deus dirigat vos et omnes actus vestros in beneplacito suo.
 
 ### EPISTOLA LXXXV. MURIARDACHI REGIS HIBERNIAE AD ANSELMUM.
 
 
-[0243D] {#pl.158.0243d}
+[243D] {#pl.158.243d}
 EPISTOLA LXXXV. MURIARDACHI REGIS HIBERNIAE AD ANSELMUM.
 MURIARDACHUS rex Hiberniae, ANSELMO Anglorum archipraesuli, salutem, et fidele servitium.
 Quam magnas vobis grates, domine, referre debeo, quia sicut mihi relatum est, memoriam mei peccatoris in continuis vestris peragis orationibus, sed et genero meo Ernulfo auxilio et interventione, quantum fuerat dignitati vestrae fas, succurristi. Scias tu quoque me vobis in iis quae mandaveris famulaturum. Vale.
@@ -2566,13 +2565,13 @@ Audiens, Pater, certaminis vestri laborem, et laboris victoriam, subditas esse v
 ### EPISTOLA LXXXVII. ANSELMI AD JOTSERANNUM ARCHIEPISCOPUM LUGDUNENSEM.
 
 
-[0244B] {#pl.158.0244b}
+[244B] {#pl.158.244b}
 EPISTOLA LXXXVII. ANSELMI AD JOTSERANNUM ARCHIEPISCOPUM LUGDUNENSEM.
 JOTSERANNO domino, atque cum dilectione reverendo, et cum reverentia diligendo archiepiscopo Lugdunensi, ANSELMUS Ecclesiae Cantuariensis servus, salutem cum orationibus et servitio.
 Quod vera charitas vestra congratulatur nobis, quia Deus qui non derelinquit sperantes in se, pro diebus quibus nos humiliavit sua nos consolatione laetificavit, gratias agimus, et quia vos congaudere sentimus, magis gaudemus. Quoniam autem multis et immensis tribulationibus, ab iis a quibus auxilium et consolationem in necessitatibus sperabatis vestra pulsatur reverentia, compatimur et condolemus. Sed hoc consolatur nos quia confidimus in Deo quod nullo fluminum, nullo ventorum impulsu vestra concutietur constantia, et quia Deus qui « superbis resistit, humilibus autem dat gratiam (I Petr. V, 5), » superbiam malignantium franget, et auctoritatis vestrae pedibus substernet, et cum virtus vestra probata fuerit, accipiet coronam vitae repromissam. Qualiter autem nostrum esse sit, quod vestra benignitas nosse desiderat, melius per legatos vestros, quam per epistolam poteritis cognoscere.
 
 
-[0244C] {#pl.158.0244c}
+[244C] {#pl.158.244c}
 448
 EPISTOLA LXXXVIII. ANSELMI AD THOMAM EBORACENSEM ARCHIEPISCOPUM.
 ANSELMUS archiepiscopus Cantuariensis, amico suo THOMAE electo archiepiscopo Eboracensi, salutem.
@@ -2581,7 +2580,7 @@ Mandastis mihi in litteris vestris quod termino a me vobis constituto, Deo auxil
 ### EPISTOLA LXXXIX. ANSELMI AD GUILLELMUM ROTHOMAGENSEM ARCHIEPISCOPUM.
 
 
-[0245A] {#pl.158.0245a}
+[245A] {#pl.158.245a}
 EPISTOLA LXXXIX. ANSELMI AD GUILLELMUM ROTHOMAGENSEM ARCHIEPISCOPUM.
 Domino et Patri reverendo archiepiscopo Rothomagensi GUILLELMO, ANSELMUS, servus Ecclesiae Cantuariensis, salutem, et fideles orationes cum servitio.
 Mandastis mihi in litteris vestris quia Guillelmus camerarius et uxor ejus dicunt me sibi dixisse quod ipsi possent eleemosynis redimere peccatum suum, illud scilicet quia ipse Guillelmus in uxorem habet eam quae fuit cognati sui. Quod sciat sanctitas vestra me nunquam eis dixisse, sed potius dico quia neuter illorum, si in hoc peccato mortuus fuerit, videbit gloriam Dei. Valete.
@@ -2591,13 +2590,13 @@ EPISTOLA XC. ANSELMI AD ARCHIEPISCOPUM LINDONENSEM.
 ANSELMUS archiepiscopus Cantuariae, reverendo Lundonis (in Dania) Ecclesiae archiepiscopo, at sero, salutem et veram amicitiam in Christo.
 
 
-[0245C] {#pl.158.0245c}
+[245C] {#pl.158.245c}
 Quod me rogastis de domno Alberico cardinali Romanae Ecclesiae libenter feci, tum propter honorem Romanae Ecclesiae, tum propter vestrum, pro quo libenter facere volo, si quid quod placeat sanctitati vestrae intellexero. Gratias agimus Deo qui in regno Danorum vestram religiosam prudentiam, et prudentem religionem ad archiepiscopatum sublimavit. Confidimus enim quia, gratia Dei cooperante, ea quae corrigenda sunt corrigetis, et quae aedificanda aedificabitis, et quae nutrienda nutrietis. Audivimus namque a praefato cardinali multa bona de vobis; unde istam habemus fiduciam, et oramus ut Deus, qui hoc incoepit in vobis, ad bonum effectum vestram semper perducat voluntatem. Rogo sanctitatem vestram quatenus regnum illud vestro sancto studio emundetis ab apostatis, ut nullus alienigena ibi recipiat aliquem ecclesiasticum ordinem, quia illi qui ab episcopis suis repelluntur, illuc pergunt et exitiabiliter ad diversos ordines sacrantur. Valete, et orate pro me.
 
 ### EPISTOLA XCI. ANSELMI AD ADAM COMITISSAM.
 
 
-[0245D] {#pl.158.0245d}
+[245D] {#pl.158.245d}
 EPISTOLA XCI. ANSELMI AD ADAM COMITISSAM.
 Dominae et matri in Deo charissimae ADAE, venerabili comitissae, ANSELMUS, servus Ecclesiae Cantuariensis, quod melius, quod dulcius, quod affectuosius potest secundum Deum.
 Cum vestrae volo scribere celsitudini, utique nequeo invenire verba quibus affctum, quem servat semper cor meum coram Deo de vobis, possim exprimere, nisi forte per hoc illum melius exprimo, quia me fateor exprimere non posse. Quippe cum mente peracto affectuosam dilectionem quam in vobis propter Deum erga me multis modis sum expertus, nihil in me possum cogitare quod ad ejus retributionem, aut gratiarum actionem, secundum voluntatem meam possit sufficere. Quoniam ergo melius nec scio nec valeo, ad Deum me converto, et oro ut ipse dilectioni vestrae suam pro me dilectionem quae superat omnia merita hominum retribuat. Hoc quotidie facio, hoc quandiu vivam Deo annuento facere non desistam. Nostis desiderium meum de vobis, quod utinam audiam antequam moriar per gratiam Dei completum esse. Verum dico vobis quia laetior exiret anima de corpore. Nostrum esse quod scire desideratis, lator praesentium satis vobis poterit edicere. Spiritus sanctus sit semper custos et director cordis vestri et vitae vestrae. Amen.
@@ -2605,13 +2604,13 @@ Cum vestrae volo scribere celsitudini, utique nequeo invenire verba quibus affct
 ### EPISTOLA XCII. ANSELMI AD HACONEM COMITEM.
 
 
-[0246B] {#pl.158.0246b}
+[246B] {#pl.158.246b}
 EPISTOLA XCII. ANSELMI AD HACONEM COMITEM.
 ANSELMUS gratia Dei, archiepiscopus Cantuariensis, HACONI comiti Orcadensium, salutem et benedictionem Dei.
 Audio quia propter indigentiam doctorum, minus quam expedit, populus qui sub vestra potestate est, cognoscat et colat Christianam religionem. Sed gaudeo quia referente episcopo quem nunc per gratiam Dei habetis, didici quia prudentia vestra libenter suscipit verbum Dei, et consilium quod pertinet ad salutem. Hac igitur fiducia mitto strenuitati vestrae litteras monitionis meae, quatenus se studiose committat praedicationi et doctrinae ejusdem episcopi; et quantum in vobis est studeatis ut populus vester hoc ipsum faciat. Nihil enim facere potestis unde magis remissionem peccatorum, et vitae aeternae gloriam adipisci valeatis quam si populum vestrum ad cultum Christianae religionis monendo, et quibuscunque modis potestis vobis eum attrahitis. Quod efficaciter, Deo dante, implere poteritis, si, quemadmodum supra dixi vobis, vos devote et sancta humilitate et pura voluntate episcopo vestro subditis. Si vos consilio nostro et exhortationi, Deo inspirante, acquiescere volueritis, oro Deum omnipotentem ut ipsa vos et totum populum vestrum sua gratia dirigat et protegat, et suam benedictionem et absolutionem et orationes humilitatis meae ex corde vobis mando. Omnipotens Deus sic vos faciat vivere in hoc saeculo ut in futuro jungamini beato angelorum consortio. Amen.
 
 
-[0246D] {#pl.158.0246d}
+[246D] {#pl.158.246d}
 449
 EPISTOLA XCIII. HENRICI ANGLORUM REGIS AD ANSELMUM.
 HENRICUS, gratia Dei rex Anglorum, ANSELMO Cantuariensi archiepiscopo, charissimo Patri suo, salutem et dilectionem.
@@ -2620,7 +2619,7 @@ Agnosce, Pater mi, quia ego gratia Dei sanus sum et incolumis, et omnia mea salu
 ### EPISTOLA XCIV. ANSELMI AD HENRICUM REGEM ANGLORUM.
 
 
-[0247B] {#pl.158.0247b}
+[247B] {#pl.158.247b}
 EPISTOLA XCIV. ANSELMI AD HENRICUM REGEM ANGLORUM.
 Domino suo charissimo HENRICO, gratia Dei glorioso regi Anglorum, ANSELMUS archiepiscopus Cantuariensis, fidele servitium cum orationibus, et benedictionem Dei et suam, quantum valet.
 Gratias ago omnipotenti Deo ex intimo cordis affectu pro cunctis prosperitatibus et successibus quos Deus per suam gratiam erga vos benigne dignatur operari, et oro eum ut semper celsitudinem vestram ad majora et meliora faciat proficere, et per continuam terreni regni prosperitatem perducat ad coelestis regni felicitatem. Gratias etiam ago dignationi vestrae, quae mihi, sicut fideli et vere dilectori suo, amicabiliter quae circa se sunt, litteris suis significavit, et cor meum de laetitia sua et prosperitate laetificavit. Quod autem meae curae atque dilectioni filium vestrum et filiam tam diligenter commendatis, et quod voluntati meae regnum vestrum et negotia regni vestri committitis, quamvis in me non sit sapientia ad hoc sufficiens, tamen quia benevolentiam vestram immensam, et gratiam erga me intelligo, quantum in me est, gratanter suscipio, et quae mihi committitis, Dei per quem cuncta bene disponuntur, commendo dispositioni et auxilio. De electo Eboracensis Ecclesiae archiepiscopo, quemadmodum se res habet, per domnum Baldeuvinum fidelem et dilectorem vestrum sublimitati vestrae viva voce significo. Ad quam rem vestrum auxilium et fortitudinem toto corde supplico, ut dignitatem Ecclesiae Cantuariensis ab antecessoribus vestris servatam, quam Deus tuitioni vestrae commisit, et cujus honor vester est, minorari non permittatis. De me certe dico vobis quia potius paratus sum mori, ut ejus dignitas integra servetur, quam ut mea negligentia aliquatenus violetur. Omnipotens Deus vos et vestra semper dirigat et protegat. Amen.
@@ -2628,7 +2627,7 @@ Gratias ago omnipotenti Deo ex intimo cordis affectu pro cunctis prosperitatibus
 ### EPISTOLA XCV. ANSELMI AD PASCHALEM PAPAM.
 
 
-[0248A] {#pl.158.0248a}
+[248A] {#pl.158.248a}
 EPISTOLA XCV. ANSELMI AD PASCHALEM PAPAM.
 PASCHALI summo pontifici, cum dilectione reverendo, et cum reverentia diligendo, ANSELMUS servus Ecclesiae Cantuariensis, debitam subjectionem cum orationum assiduitate.
 Quamvis non ex meritis meis, tamen quidam quia vident me in causis meis benignitatem vestram semper habere praesentem, putant me apud celsitudinem vestram in iis quae illam decent sicut fidelem servum aliquid posse. Quapropter aliorum precibus coactus majestati vestrae supplicare praesumo, ut latoris praesentium causam audire dignetur; et de ea quod sapientiae suae placebit, praecipere. Omnipotens Deus in diuturna prosperitate sanctitatem vestram nobis conservet. Amen.
@@ -2636,7 +2635,7 @@ Quamvis non ex meritis meis, tamen quidam quia vident me in causis meis benignit
 ### EPISTOLA XCVI ANSELMI AD SAMSONEM WIGORNENSEM EPISCOPUM.
 
 
-[0248B] {#pl.158.0248b}
+[248B] {#pl.158.248b}
 EPISTOLA XCVI ANSELMI AD SAMSONEM WIGORNENSEM EPISCOPUM.
 ANSELMUS archiepiscopus Cantuariae, SAMSONI episcopo Wigornensi, salutem.
 Vos scitis quid Ecclesia Eboracensis debeat Ecclesiae Cantuariensi, et quomodo illi subjecta debeat esse. Postquam ergo Thomas electus est archiepiscopus Eboracensis, debuit requirere consecrationem suam, et profiteri obedientiam quam debet archiepiscopus Eboracae archiepiscopo et Ecclesiae Cantuariae. Contempsit facere quod facere debuit. Ego tamen ex abundantia charitatis invitavi eum bis per clericos nostros, et tertio per duos episcopos, ut veniret ad matrem suam Cantuariensem Ecclesiam, et ad me cui ministerium ejus commissum est, et faceret et susciperet quod deberet. Qui quod debuit facere neglexit, et respondit se misisse nuntios suos Romam, et in Northmanniam; qui cum redirent, faceret quod consilio suorum acciperet. Quod responsum in hoc negotio intelligimus non esse susceptibile. Mando ergo vobis sicut amico et professo Ecclesiae nostrae, ut contra hanc injuriam, quae non est tantum super me, sed super omnes episcopos et ccclesias archiepiscopatus et primatus nostri, super regnum etiam Angliae, sitis mihi in auxilium ad comprimendam tam intolerabilem praesumptionem. Certa utique sit vestra reverentia quia nihil quod facere possim, aut apud Deum aut apud homines dimittam, ut haec ejus inordinata praesumptio annihiletur. Meminisse deberet quia ordines majores quos habet in archiepiscopatu meo, et sacerdotium mea jussione suscepit, et meo favore ejus electio facta fuit. Quapropter si recte consideraret, non se deberet tam inordinate contra me, imo super me erigere; de hac re vestrum exigo consilium. Et quoniam duos episcopos Rofensem et Tedfordiensem consilio aliorum episcoporum, ad quos pertinet haec injuria, mittam in proximo 450 ad dominum nostrum regem, ex mea parte et eorum, ejus postulare auxilium, ad faciendum quod de hac re canonice debeo et volo facere; mandate eisdem episcopis, ut ex vestra parte sicut aliorum episcoporum legationem suam exsequantur. Valete.
@@ -2644,18 +2643,18 @@ Vos scitis quid Ecclesia Eboracensis debeat Ecclesiae Cantuariensi, et quomodo i
 ### EPISTOLA XCVII. SAMSONIS WIGORNIENSIS ECCLESIAE SACERDOTIS AD ANSELMUM.
 
 
-[0249A] {#pl.158.0249a}
+[249A] {#pl.158.249a}
 EPISTOLA XCVII. SAMSONIS WIGORNIENSIS ECCLESIAE SACERDOTIS AD ANSELMUM.
 Domino suo et Patri charissimo ANSELMO, venerabili Cantuariensi archiepiscopo, SAMSON Wigorniensis Ecclesiae sacerdos, salutem, et servitium, et orationes fideles.
 
 
-[0249B] {#pl.158.0249b}
+[249B] {#pl.158.249b}
 Mandastis mihi, domine, et sicut professum Ecclesiae vestrae et vestrum submonuistis, quatenus de negotio quod est inter vos et Thomam Eboracensis Ecclesiae electum, in auxilio vobis et Ecclesiae vestrae, scilicet Cantuariensi, existerem. Unde precor excellentiam vestram, ne de me dubitetis quod professionem, quam feci et adhuc facio, et per omnia retinere volo, in aliquo vel propter aliquem fraudare velim. Existimo enim quod nullum in causa vestra habebitis fideliorem, et pro posse meo plus devotum adjutorem. De consilio autem quod a me quaesistis, si scirem veraciter quid vobis et nobis magis expediret, dicere non differrem. Hoc tantum dico quia mihi videtur indignum esse pro hac causa vos nimis irasci. Cum enim tot episcopos, tot abbates, tot optimates viros habemus testes, facile mihi videtur tam parvae vel nullius auctoritatis clericos posse refutari. Illorum enim est talis controversia, quorum, mihi videtur, non est grave praesumptivam annihilare audaciam. De ipso vero electo, ut credidi et credo, et sibi credi oportet, veraciter affirmo quia erga vos non habeat animum nisi bonum, et in quantum vixeritis, vobis et Ecclesiae vestrae per omnia devotissime subjectum. Illud autem placet mihi quia fecistis quod facere debuistis, ex bona voluntate suadendo, et ex auctoritate debita praecipiendo, quia si in dilatione consecrationis est peccatum, alterius quam vestrum.
 
 ### EPISTOLA XCVIII. ANSELMI AD ELIAM COMITEM.
 
 
-[0249D] {#pl.158.0249d}
+[249D] {#pl.158.249d}
 EPISTOLA XCVIII. ANSELMI AD ELIAM COMITEM.
 ANSELMUS servus Ecclesiae Cantuariensis, domino et amico, et in Deo dilectissimo ELIAE comiti, salutem, et gratia Dei semper dirigi et protegi.
 Gaudeo et gratias ago Deo omnipotenti a quo est omne bonum, qui cor vestrum bona voluntate et sancta intentione ita implevit ut studiosissime quaeratis consilium, qua via et qua vita securius et efficacius possitis pervenire ad regnum coelorum et ad beatam societatem angelorum. Quod quoniam a me quaeritis, mando illud vobis per dilectum fratrem Hardum amicum et familiarem vestrum, sicut melius possum intelligere; quemadmodum per ejus vivam vocem poteritis aperte cognoscere. Absolutionem nostram, quam per eumdem fratrem, sicut ipse mihi retulit, a me petitis, et corde, et ore, et scriptura dilectioni vestrae mitto, et quotidie pro vobis oro. Omnipotens Deus sanctum desiderium vestrum magis ac magis accendat, et ad beatum effectum perducat. Amen.
@@ -2663,7 +2662,7 @@ Gaudeo et gratias ago Deo omnipotenti a quo est omne bonum, qui cor vestrum bona
 ### EPISTOLA XCIX. ANSELMI AD ROBERTUM COMITEM.
 
 
-[0250A] {#pl.158.0250a}
+[250A] {#pl.158.250a}
 EPISTOLA XCIX. ANSELMI AD ROBERTUM COMITEM.
 ANSELMUS archiepiscopus Cantuariae, domino et amico suo charissimo ROBERTO comiti de Mellento, salutem et benedictionem Dei et suam, quantum potest.
 De causa quae est inter me et Thomam electum Eboracensem, mando vobis et precor, sicut verum amicum et filium matris Ecclesiae Cantuariensis, et consulo, sicut fideli Christiano, et fideliter amanti honorem et dignitatem regis et totius regni Angliae, quatenus diligentissime et studiosissime consideretis pondus tanti mali quod ipse Thomas facere conatur, et omnibus viribus sicut injuriam et ignominiam, et regis et totius regni Angliae, et matris vestrae Ecclesiae, et archiepiscoporum Cantuariae, intentionem ejus reprimatis. De me utique in spe auxilii Dei affirmo, quia nunquam per me erit, et si scirem me cras moriturum antequam ista ejus calumnia exstincta esset, ponerem super eum sententiam quanto graviorem me posse intelligerem. De hoc autem certa sit vestra dilectio quia nullus hanc ejus praesumptionem ullo modo manu tenere potest, sine suo magno peccato et sine ira Dei. Spiritus sanctus dirigat cor vestrum in veritate. Amen.
@@ -2671,7 +2670,7 @@ De causa quae est inter me et Thomam electum Eboracensem, mando vobis et precor,
 ### EPISTOLA C. ANSELMI AD RODULFUM CICESTRENSEM EPISCOPUM.
 
 
-[0250C] {#pl.158.0250c}
+[250C] {#pl.158.250c}
 EPISTOLA C. ANSELMI AD RODULFUM CICESTRENSEM EPISCOPUM.
 ANSELMUS, archiepiscopus cantuariae. RODULFO episcopo Cicestrensi, salutem.
 Audivi quod archidiaconus vester accepit homines meos quasi pro forisfactura fractae festivitatis, et de iis plegios accepit, nec ante eos voluit dimittere quam plegios haberet; quod nec sibi nec alicui personae licet super homines meos. Unde mando vobis ut idem plegii vocentur quieti, et de archidiacono mihi justitiam facite, qui talia praesumpsit super homines meos. Quod autem mihi mandastis ut castigarem homines nostros, ne alii accipiant malum exemplum ab eis, grates refero, et quod inde facere debuero. Deo annuente faciam. Valete.
@@ -2679,13 +2678,13 @@ Audivi quod archidiaconus vester accepit homines meos quasi pro forisfactura fra
 ### EPISTOLA CI. ANSELMI AD R. EPISCOPUM.
 
 
-[0250D] {#pl.158.0250d}
+[250D] {#pl.158.250d}
 EPISTOLA CI. ANSELMI AD R. EPISCOPUM.
 ANSELMUS, archiepiscopus Cantuariensis, dilecto amico suo reverendo episcopo R., salutem.
 Mando et praecipio vobis per sanctam obedientiam quam Ecclesiae Cantuariensi et mihi debetis, ut scilicet quod in subjectis litteris quas Thomae electo Ecclesiae Eboracensi destinari scriptum est, vos erga ipsum Thomam amodo teneatis.
 
 
-[0251A] {#pl.158.0251a}
+[251A] {#pl.158.251a}
 451
 EPISTOLA CII. CUJUSDAM AD ANSELMUM 712
 ANSELMO Cantuariensis Ecclesiae archiepiscopo, quidam Dominicae crucis servus et minister Pratellini coenobii, cursu infatigabili stadium paternae peregrinationis tanquam militi summi Regis feliciter consummare.
@@ -2694,7 +2693,7 @@ Quamvis, Pater venerande et inter membra Christi tanquam amator et cultor verita
 ### EPISTOLA CIII. ANSELMI AD LANFRANCUM
 
 
-[0251D] {#pl.158.0251d}
+[251D] {#pl.158.251d}
 EPISTOLA CIII. ANSELMI AD LANFRANCUM
 713
 Ei opus suum, quod Monologium inscribitur, corrigendum vel approbandum mittit.
@@ -2704,7 +2703,7 @@ Quoniam agenda sunt omnia consilio, sed non omni consilio, sicut scriptum est : 
 ### EPISTOLA CIV. ANSELMI AD BERNARDUM EJUSQUE MONACHOS.
 
 
-[0252D] {#pl.158.0252d}
+[252D] {#pl.158.252d}
 EPISTOLA CIV. ANSELMI AD BERNARDUM EJUSQUE MONACHOS.
 ANSELMUS, Dei gratia archiepiscopus, Domino priori BERNARDO, et aliis fratribus in coenobio Sancti Albani conversantibus, salutem et benedictionem.
 Fratres a vestra dilectione ad me directi retulerunt mihi quamdam dubitationem inter vos ortam esse cum aliqua dissentione, inde quia in catholicorum Patrum scriptis aliquando invenitis Deum et hominem in Christo convenire in unam substantiam, aliquando duas substantias, divinam scilicet et humanam unam esse personam in Christo; videtur enim repugnare quod et una substantia sit humana et divina natura, sicuti esse, una persona et duae substantiae sint in eadem persona, sed si bene intelligatur quomodo 452 dicant unam esse substantiam plures naturas in Christo, aut plures substantias unam personam, nihil ibi repugnans cognoscetur esse. Deum enim unum credimus et confitemur esse Patrem et Filium et Spiritum sanctum. Cum ergo dicimus Deum, non nisi unum dicimus et intelligimus. Cum vero dicimus Patrem et Filium et Spiritum sanctum, plures dicimus et credimus; sed de Deo habemus auctoritatem, quia debemus dicere Deum unum singulariter et non plures, quemadmodum scriptum est : Audi, Israel, Dominus Deus tuus Deus unus est (Deut. VI, 4) . De illis vero tribus, Patre scilicet, Filio et Spiritu sancto, non invenimus in propheta, aut apostolo, aut evangelista, ut uno nomine nominent eos pluraliter, quo significent illam pluralitatem quam in illis intelligimus; nusquam enim dicunt tres personas eos esse, aut tres substantias, aut tres omnipotentes, aut aliquid hujusmodi. Hac necessitate Patres catholici quando loquebantur de illis tribus, elegerunt omnia quibus illos tres nominare possent pluraliter. Graeci quidem nomen substantiae, Latini vero nomen personae; sed ut omnino quod nos ibi intelligimus per personam, hoc ipsi et non aliud intelligant per substantiam. Sicut ergo nos dicimus in Deo unam substantiam esse tres personas, ita illi dicunt unam personam esse tres substantias, nihil a nobis diverse intelligentes aut credentes. Quoniam enim non habeant nomina quibus proprie illos tres significarent ut jam dixi, ut Graeci dicerent esse tres substantias, nos vero tres personas, dederunt in Deo duobus nominibus illam significationem, quam in illis pluribus intelligebant, nec suo nomine proferre poterant. Sicut igitur nos dicimus quia alia est persona Patris, alia Filii, alia Spiritus sancti, et in eo quidem quod alius est Filius Dei a Patre, non est alius a Filio Virginis, sed idem ipse idem est, alia persona est a Patre, et non alia a Filio Virginis, sed eadem persona : ita Graeci dicunt quia Verbum, id est Filius Dei, alia substantia est a Patre, et non alia ab homine assumpto. Quando ergo invenimus in catholicorum Patrum scriptis plures naturas esse, unam substantiam in Christo, et quando invenimus plures substantias esse, unam personam non eumdem sensum in nomine substantiae accipimus; sed cum dicimus unam substantiam, id ipsum intelligimus quod per nomen personae. Cum vero dicimus plures esse substantias in eo, personam unam, hoc significamus per nomen substantiae quod per nomen naturae. Hac igitur consideratione, qua una est fides Graecorum et Latinorum, aliquando nominant personam. quamvis hoc raro Latini faciant. Quod autem Graeci dicant in Domino unam personam, tres substantias, testatur beatus Augustinus in libro De Trinitate. Haec vobis, fratres, petentibus, secundum quod intellexi quaestionem inter vos versari sufficienter puto me respondisse, quamvis dici possint plura de Trinitate et pluralitate, quomodo Verbum unum sit cum Patre et non unus, et cum homine assumpto unus et non unum. Valete
@@ -2712,25 +2711,25 @@ Fratres a vestra dilectione ad me directi retulerunt mihi quamdam dubitationem i
 ### EPISTOLA CV. ANSELMI AD ABBATISSAM F. EJUSQUE CONGREGATIONEM.
 
 
-[0254A] {#pl.158.0254a}
+[254A] {#pl.158.254a}
 EPISTOLA CV. ANSELMI AD ABBATISSAM F. EJUSQUE CONGREGATIONEM.
 ANSELMUS Dei dispositione vocatus archiepiscopus, dominae et matri reverendae abbatissae F. et sanctae congregationi illi commissae in sanctitate semper proficere, et ad beatitudinem [ al. semper] pertingere.
 
 
-[0254B] {#pl.158.0254b}
+[254B] {#pl.158.254b}
 Quamvis vestrum sanctum studium mea monitione non egeat, cogit me tum [ al. tamen] dilectio quam erga vos habeo et officium meum, ut vobis ad [ al., aliquid] exhortando scribam. Considerate incessanter, filiae et sorores meae dilectissimae, quod in coelum proposuistis et jam incoepistis ascendere, ut ibi regnetis, et regnando gaudeatis cum Domino et amico vestro Jesu Christo, qui ibi vos exspectat et exspectando assidue invitat. Quippe quandiu homo vivit, aut ascendit in coelum bene vivendo, aut descendit in infernum male vivendo. Si ergo ad illud proposuistis et vultis pertingere, necesse est vos sanctis actionibus [ al. accusationibus] illuc quasi quibusdam passibus proficere. Diligenter ergo vitae vestrae cursum discutite, ut [ al. omit. ] non solum in operibus, sed etiam in verbis, nec solum in his, sed et in omnibus cogitationibus, ne forte cum in omnibus his semper debeatis sursum tendere [ al. ascendere], aliud ibi inveniatur quod est magis descendere. Quod si bene vultis custodire, expedit ut semper videre [ al. omit. ] cogitetis [ al. illud] quod verissime scriptum est : Qui modica spernit paulatim decidit (Eccli. XIX, 1) , qui paulatim decidit non proficit sed deficit, et qui deficit non ascendit, sed descendit. Hoc ergo curate sollicite, ut nihil tam parvum sit quod de ordine vestro ubi vos Deus posuit negligere velitis et sic sanctis passibus in coelum, quod utinam Deo adjuvante fiat, ascendetis. Quod ut per me [ al. oro ut pro me] oretis, et tanto attentius, quanto scitis me de dilectione vestra confidere, quoniam nunquam cognovi me magis quam nunc orationibus indigere.
 
 ### EPISTOLA CVI. AD GISLEBERTUM.
 
 
-[0254D] {#pl.158.0254d}
+[254D] {#pl.158.254d}
 EPISTOLA CVI. AD GISLEBERTUM.
 De sacramento altaris 714
 Domino G. [Gisleberto] abbati, olim charissimo filio, nunc Deo propitio venerabili Patri, frater A. [Anselmus 715 ].
 De corpore et sanguine Domini jussisti, venerande, etc. Exstat sub nomine Anastasii eremitae recusa Patrologiae tom. CXLIX, col. 433 .
 
 
-[0255A] {#pl.158.0255a}
+[255A] {#pl.158.255a}
 453
 EPISTOLA CVII.
 Sanctus Anselmus, Cantuariensis archiepiscopus, De corpore et sanguine Domini 716
@@ -2739,7 +2738,7 @@ Nota quod tota humana natura in anima et corpore erat corrupta, oportuit ut Deus
 ### EPISTOLA CVIII. GISLEBERTI ABBATIS AD ANSELMUM.
 
 
-[0258A] {#pl.158.0258a}
+[258A] {#pl.158.258a}
 EPISTOLA CVIII. GISLEBERTI ABBATIS AD ANSELMUM.
 Reverendo Patri et domino ANSELMO sanctae Cantuariensis Ecclesiae archiepiscopo, servus et filius suus, frater GISLEBERTUS, West-Monasterii coenobii curator et servus, prosperam in hac vita diuturnitatem, et beatam in futura aeternitatem.
 Paternitati tuae, etc. Est loco Prologi ad Gisleberti abbatis Westmonasteriensis Dialogum contra Judaeos. --Vide in Gisleberto, infra, ad an. 1117 .
@@ -2748,7 +2747,7 @@ Sequentes epistolas hic revocamus ex appendicibus editionis anni 1721.
 ### EPISTOLA CIX. ANSELMI AD RICARDUM MONACHUM.
 
 
-[0257B] {#pl.158.0257b}
+[257B] {#pl.158.257b}
 EPISTOLA CIX. ANSELMI AD RICARDUM MONACHUM.
 Richardum Beccensem monachum hortatur ut indiscretis corporis sui vexationibus obedientium anteponat.
 ANSELMUS gratia Dei archiepiscopus, fratri et filio charissimo RICARDO monacho Beccensi, salutem et benedictionem Dei.
@@ -2757,7 +2756,7 @@ Cum scias quia multum te diligo, non deberes toties tibi datum consilium et prae
 ### EPISTOLA CX. ANSELMI AD ROBERTUM, SEYT, EDIT.
 
 
-[0257D] {#pl.158.0257d}
+[257D] {#pl.158.257d}
 EPISTOLA CX. ANSELMI AD ROBERTUM, SEYT, EDIT.
 Hortatur ad observantiam in minimis, et ut angelos sibi semper astantes cogitent, eorumque conversationem imitentur.
 ANSELMUS archiepiscopus, ROBERTO, SEYT, EDIT, charissimis suis filiis, salutem et benedictionem Dei, quantum potest.
@@ -2766,20 +2765,20 @@ Utinam cognosceretis quanto gaudio cor meum repleverit dilectus filius meus Will
 ### EPISTOLA CXI. ANSELMI AD HUGONEM.
 
 
-[0258D] {#pl.158.0258d}
+[258D] {#pl.158.258d}
 EPISTOLA CXI. ANSELMI AD HUGONEM.
 Hugonem monachum, a quo se multum amari audierat, hortatur ut culpas suas nec celet, nec defendat, ut cor suum abbati suo patere semper velit, et proprios sensus obedientiae posthabeat.
 ANSELMUS archiepiscopus, fratri et filio charissimo HUGONI, salutem et benedictionem
 Domino abbate referente didici quod tantam erga me habeas dilectionem ut cum prospera mea audis, valde gratuleris, et cum adversa cognoscis, multum contristeris, et cor tuum commoveatur adversus eos, a quibus contingere sentis aliquam adversitatem mihi, et quia pro me orare pro possibilitate tua non desinis. Quoniam ergo tanta tui est erga me dilectio, si te non diligo, me ipsum injustum judico. Et quia vera dilectio illum quem diligit semper proficere desiderat, idcirco te hortor, et moneo ut mens tua semper ad meliora se extendere studeat. Quod si quaeris consilium quomodo hoc possis facere, monachicum propositum super omnia dilige. Quod tunc bene custodire poteris, si nunquam culpam tuam aut celare aut defendere volueris; sicut vulpes foveas habent ubi latenter catulos pariunt et nutriunt, et sicut volucres nidos habent patentes in quibus pullos fovent, ita diaboli faciunt foveas, et multiplicant peccata in corde celantis, et aedificant aperte nidos, in quibus similiter peccata aggregant in corde defendentis. Vide igitur si non vis esse fovea, aut nidus diaboli, ne unquam culpam tuam celes aut defendas. Cor tuum semper pateat abbati tuo, et ubicunque sis, non solum corpus tuum, sed etiam cogitationes tuas in conspectu ejus esse existima; et hoc fac et cogita quod coram eo facere et cogitare non erubescas. Si hoc feceris, ita fugiet diabolus habitaculum pectoris tui, sicut fur vitat domum illius qui eum nec celare vult nec defendere. In domum namque illius furta sua fur attrahit, a quo se abscondi aut defendi confidit. Si autem hoc quod dico in usu habueris, tunc Spiritus sanctus in te habitationem suam faciet, nec corripietur, nec expelletur a superveniente iniquitate, sed bonus usus tuus per illum a se repellet iniquitatem. Quae res in tantam convertetur tibi delectationem ut nihil dulcius, nihil unquam existimare possis jucundius. Hoc autem quod dico intelligere non poteris, nisi in quantum ipso opere experiri volueris.
 
 
-[0259D] {#pl.158.0259d}
+[259D] {#pl.158.259d}
 Multa bona domnus abbas mihi de adolescentia tua retulit, sed unum addidit quod mihi placere non potuit : judicas enim melius quod tuus sensus eligit quam quod obedientia exigit. Cum enim scribendi habeas scientiam, majus aliud quid tibi videtur quam scribere per obedientiam. Certus ergo esto, quod melior est una oratio obedientis quam decem millia orationum contemnentis. Moneo itaque ut filium charissimum et dilectorem meum. ut obedientiam in omnibus actibus praeferas, et ea quae supra dixi memoria perpetua teneas, et opere complere efficaciter studeas. Omnipotens Deus suae gratiae benedictione te in omnibus semper dirigat, et ab omni malo custodiat. Amen.
 
 ### EPISTOLA CXII. ANSELMI AD WILLERMUM.
 
 
-[0260A] {#pl.158.0260a}
+[260A] {#pl.158.260a}
 EPISTOLA CXII. ANSELMI AD WILLERMUM.
 Willermum amicum suum monet ut Deo sit semper praesens, et sic servet suam dilectionem, ut omni studio conetur cavere Dei offensionem.
 ANSELMUS archiepiscopus, dilecto filio suo WILLERMO, salutem et benedictionem Dei et suam.
@@ -2788,7 +2787,7 @@ Expertus sum te magno et intimo affectu me diligere, et ideo non possum tui dile
 ### EPISTOLA CXIII. ANSELMI AD HERBERTUM THIOFORDENSEM EPISCOPUM.
 
 
-[0260B] {#pl.158.0260b}
+[260B] {#pl.158.260b}
 EPISTOLA CXIII. ANSELMI AD HERBERTUM THIOFORDENSEM EPISCOPUM.
 Herbertum episcopum Thiofordensem hortatur ut presbyteros concilio inobedientes, et qui feminas nollent dimittere, a sacris prohiberet, et ad ecclesiastica munia alios seu clericos seu monachos illis substitueret.
 ANSELMUS, servus Ecclesiae Cantuariensis, HERBERTO episcopo Thiofordensi, salutem.
@@ -2797,19 +2796,19 @@ De presbyteris, de quibus quaerit vestra prudentia consilium, respondeo quia nih
 ### EPISTOLA CXIV. ANSELMI AD NEPOTEM.
 
 
-[0261A] {#pl.158.0261a}
+[261A] {#pl.158.261a}
 EPISTOLA CXIV. ANSELMI AD NEPOTEM.
 Anselmo nepoti suo commendat bonos mores, ac studiositatem, et Latinae linguae perpetuum usum. De sorore sua, ejus matre, nuntiat admissam illam Marciniaci a monialibus, sed cum eam reposceret, sibi negatam.
 
 
-[0261B] {#pl.158.0261b}
+[261B] {#pl.158.261b}
 ANSELMUS archiepiscopus, dilecto nepoti suo ANSELMO, salutem et benedictionem.
 Sollicitudinem et tristitiam quam tu habes de tua matre, ego quoque tolero. Unde a domino abbate Cluniacensi petii ut eam in monasterio ancillarum Dei in Marcinneio susciperet; quod ipse libenter sua gratia annuit propter nostrum amorem; et ipsae ancillae Dei voluerunt. Litteris igitur et nuntio nostro petii ab abbate Cluniacensi et monachis ejus ut sororem nostram ad hoc mihi concederent, quanto humilius et studiosius potui. Sed ipsi nullatenus assensum praebere voluerunt; imo commoti sunt adversum me, et magnum sibi me fecisse dedecus existimaverunt. Ego autem nondum desistam conari, ut hoc aliqua ratione possim quod incoepi perficere. Quod si non potero, non debemus tamen ego et tu frustra tristitiam inconsolabilem assumere, sed Dei dispositioni nos et illam patienter committere. Spero enim in Deo quia non patietur eam quibuslibet incommoditatibus ita tentari, ut non possit sustinere, sed per multas tribulationes quas ab infantia passa est et (si Deus ita disposuerit) usque in finem patietur, deducet eam, et intrare faciet in requiem suam. Ego vero, in quantum potero, omnibus modis quandiu vivam illi subvenire non cessabo. Quod autem pertinet ad te, mando, et praecipio tibi ut nullatenus sis otiosus, sed in hoc propter quod in Anglia te reliqui in dies statuas proficere. Virtutem grammaticae stude cognoscere; dictare quotidie assuesce, maxime in prosa; et ne multum ames difficile dictare, sed plane et rationabiliter. Semper, nisi cum necessitas te cogit, Latine loquere. Super omnia bonis moribus et gravitati intende. Loquacitatem fuge; plus enim proficit homo tacendo, et audiendo et quid de aliorum dictis et vita possit proficere considerando, quam scientiam suam verbositate, nulla necessitate cogente, ostendendo. Saluta magistrum tuum ex nostra parte amicabiliter; cui (si Deus mihi opportunitatem dederit) et pro te et pro aliis fratribus quos docet, et pro suis moribus bonis vere desidero prodesse. Interim tamen posui super dominum priorem et multum rogavi illum quatenus illi ita bene faciat ut ei se conjunxisse vobis non displiceat. Vale.
 
 ### EPISTOLA CXV. ANSELMI AD WALTERUM CARDINALEM.
 
 
-[0262A] {#pl.158.0262a}
+[262A] {#pl.158.262a}
 EPISTOLA CXV. ANSELMI AD WALTERUM CARDINALEM.
 Walterum cardinalem episcopum Albanensem, apostolicum in Anglia legatum rogat ut, ad sustinendum onus sui archiepiscopatus, opem sibi ac subsidium a pontifice Romano accersat
 Domino et Romanae Ecclesiae legato cardinali episcopo WALTERO, ANSELMUS vocatus metropolitanus Cantuariae episcopus, fidelium orationum cum servitio devotionem.
@@ -2818,31 +2817,31 @@ Quoniam de vestrae sanctitatis charitate confido, precor ut domino nostro papae 
 ### EPISTOLA CXVI. ANSELMI AD DONNALDUM, DONATUM ET ALIOS EPISCOPOS.
 
 
-[0262C] {#pl.158.0262c}
+[262C] {#pl.158.262c}
 EPISTOLA CXVI. ANSELMI AD DONNALDUM, DONATUM ET ALIOS EPISCOPOS.
 Episcopos Hiberniae rogat ut pro se multis aerumnis presso Deum interpellent, simul admonens ut sui quisque officii partes impleant, ac si quid inter eos controversiae ortum fuerit, rem illi totam ad se deferant.
 ANSELMUS Cantuariensis Ecclesiae metropolitanus antistes, reverendis coepiscopis, DONNALDO, DONATO, ac caeteris in Hiberniae insula pontificali eminentibus dignitate a Deo Patre, et Jesu Christo, Filio ejus unico, salutem et perpetuae haereditatis benedictionem.
 Odorem religionis vestrae plurimis indiciis agnoscens, calamitates quas patior decrevi potissimum vobis aperire, ut quanto vicinius assistitis Creatori, tanto familiarius angustias meas in ejus conspectu valeatis indicare, et indicantes compassionis gemitibus ipsius misericordiam mihi impetrare. Defuncto beatae memoriae praedecessore meo Lanfranco archiepiscopo, cum in Northmannia Beccensis monasterii abbas exstitissem (unde et praefatus antecessor meus ad regendam Ecclesiam, cui Deo auctore praesideo, ante me praecesserat), occulto Dei judicio pro utilitatibus ecclesiasticis in Angliam veni ; quo venientem, tam rex quam pontifex regnique optimates, ad cathedram pontificalem non vocando, ut fieri assolet, imo violenter rapiendo pertrahunt, clero et populo acclamantibus in idipsum, ut nec unus cui displiceret quod gerebatur visus fuerit interesse. Denique cum adhuc id nolle nec assentire me debere acclamarem, quod de potestate Northmanni ducis, quod de subjectione Rothomagensis episcopi, ipsis ignorantibus ereptus essem, quorum jure effugere enitebar, eorumdem (praefati videlicet ducis et archiepiscopi) praecepto onus officii coactus et obediens accepi. Quo pacto in gradum pontificalem sublimatus, idcirco assensi quia contraire non potui. Proinde infulatus sedule quid Christo, quid ejus Ecclesiae, pro loco, pro officio deberem cogitare coepi, et pastorali regimine vitia resecare, praesumptores coercere, et quaeque inordinata ad ordinem debitum volui revocare. Qua causa, quos adjutores me oportuerat habere in causa Dei, terribiliter offensos patior, et quae per me crescere debuerat, me praesente deperit causa Dei. Unde (reverendi Patres, gemebunde vobis loquens fateor) invenerunt me amarissimae tribulationes, dum et quietem fructuosam me reminiscor perdidisse, et infructuosum periculum considero me incurrisse. Ita etenim peccatis meis facientibus actum est ut qui nostrae se sponte subdiderant ditioni, a nostra sponte resiliant ditione, et qui illis amabilis exstiteram, omnibus ferme odiosus existam. Quapropter (venerandi fratres, filii charitatis vestrae) obsecro vos in nomine ejus, qui suos inimicos redemit sanguine suo, orate ut omnibus Deus nobis pacem tribuat, inimicos nostros in gratiam convertat, et secundum suam voluntatem nos vivere faciat.
 
 
-[0263C] {#pl.158.0263c}
+[263C] {#pl.158.263c}
 Praeterea, quanquam recte viventem, recteque sapientem pastorali sollicitudine fraternitatem vestram monere compellor, quatenus viriliter, ac vigilantius agat in doctrina Dei, canonica severitate, si quid contra ecclesiasticam doctrinam in provinciis suis inventum fuerit, compescens, et secundum voluntatem Dei cuncta disponens. Si quando vero seu in consecrationibus episcoporum, seu in ecclesiasticorum negotiorum causis, seu quibuslibet aliis rationibus aliquid quod ad sacram religionem pertineat inter vos ortum fuerit, quod per vos canonice nequeat diffiniri, charitatis officio id ad notitiam nostram deferri commonemus, quatenus a nobis potius consilium et solatium accipiatis quam praevaricatores mandatorum Dei in judicium ejus indicatis. Iterum, charissimi, rogamus vos, orate pro nobis, erigite nos de tribulationibus nostris manu vestrae orationis, piis precibus pulsantes auresclementiae Dei. Dominus qui jussit de tenebris lucem splendescere (II Cor. IV, 6), mentibus vestris infundat lucem sapientiae suae, ut quae jubet intelligatis, intelligentes, opere compleatis.
 
 ### EPISTOLA CXVII ANSELMI AD HUGONEM ARCHIDIACONUM.
 
 
-[0263D] {#pl.158.0263d}
+[263D] {#pl.158.263d}
 EPISTOLA CXVII ANSELMI AD HUGONEM ARCHIDIACONUM.
 718
 Significat quanto cum honore et munificentia ab omnibus in exsilio suo susceptus fuerit.
 ANSELMUS, gratia Dei archiepiscopus Cantuariensis, quamvis ex ul, vero et dilecto amico HUGONI archidiacono, salutem et benedictionem Dei, et suam, si quid valet.
 
 
-[0264A] {#pl.158.0264a}
+[264A] {#pl.158.264a}
 Fidelis Dei dilectio non dormit neque dormitat, neque ulla saeculi perturbatio aut ullus casus illam fatigat, et semper ejus quem diligit praesentiam desiderat. Et quoniam de dilectione tua certus sum, quod absens per meam praesentiam non possum, saltem per litteras quid mihi sit aliquatenus significo. Dei gratia disponente, et orationibus servorum Dei, qui in multis locis longe lateque sua gratia propter Deum me diligunt, me prosequentibus, ex quo de Anglia quomodo scit Deus, nec obliviscitur [ al. oblivisceris], exivi, nullam sensi temporalis rei in his quae necessaria mihi fuerunt, indigentiam, nec ullius mali violentia [ al. malevolentia] tantum mihi nocere potuit, quantum benevolentia Dei me juvare voluit. Tantam enim gratiam sua pietate mihi Deus largitur apud multos, quorum numerum modo nescio, episcopos, abbates, principes et divites hujus saeculi, et minoris ordinis, a mari Barensi usque ad mare Bonojense [ al. Boniense], ut plus timeam multos offendere me absentando quam eos frequentando. Inter quos venerabilis archiepiscopus Lugdunensis gaudet ad praesens se suam mihi munificentiam copiose et honorifice exhibere, et desiderat me semper secum, quandiu exsul ero ab Ecclesia nostra, manere. Quod non tam Deus meis meritis facit quam suae bonitatis abundantia. Quid autem de me futurum sit, vel quid facturus sim, nulla certitudine tibi possum scribere, sed divinae benignitatis me committo penitus dispositioni. Tibi autem de me nihil melius ad praesens possum consulere quam ubi nunc es, ibi studeas Deo servire, donec Deus aliter te et vitam tuam velit ordinare sub gratia sua. Saluta domnum Guillelmum archiaconum ut dilectum nostrum. Saluta dilectissimas filias nostras abbatissas cum suis ancillis conversantibus, de Scephtesberia, de Wintonia, et de Wintuna, quibus mando benedictionem Dei et nostram, quantum possum, et roga eas ut orent pro me. Hoc unum scito quia spero in Deo, et haec voluntas mea [ al. nostra] quia sicut propter timorem et amorem Dei, et honorem ejus et Ecclesiae ejus egressus sum de Anglia, ita nunquam ingrediar in illam nisi propter et secundum eamdem causam, in quantum intelligere potero. Huic pauperi precor ut melius sit ex tua parte propter amorem nostrum, quoniam per multa pericula et multo labore portat nuntium nostrum. Vale.
 
 
-[0264D] {#pl.158.0264d}
+[264D] {#pl.158.264d}
 Saluto vos ego frater Eadmerus coexsul domini et Patris nostri archiepiscopi, gratias agens Deo et illi, quia dignus habitus sum hujus exsilii consortio. Rogo etiam ut quos dominus archiepiscopus salutat ex sua parte, ex nostra parte salutetis
 
 ### EPISTOLA CXVIII. ANSELMI AD LAMBERTUM ATREBATENSEM EPISCOPUM.
@@ -2850,7 +2849,7 @@ EPISTOLA CXVIII. ANSELMI AD LAMBERTUM ATREBATENSEM EPISCOPUM.
 ANSELMUS archiepiscopus Cantuariae, amico suo reverendo episcopo Atrebatensi LAMBERTO, salutem.
 
 
-[0265A] {#pl.158.0265a}
+[265A] {#pl.158.265a}
 Precor sanctitatem vestram quatenus, propter domni papae amorem et nostrum, faciatis conduci istum clericum ejus per episcopatum vestrum, quantum vobis placet. Valete.
 
 ### EPISTOLA CXIX. ANSELMI AD EUMDEM.
@@ -2861,7 +2860,7 @@ Gratias ago reverendae dilectioni vestrae pro sollicitudine quam habet erga me i
 ### EPISTOLA CXX. ANSELMI AD HERNOSTUM.
 
 
-[0265B] {#pl.158.0265b}
+[265B] {#pl.158.265b}
 EPISTOLA CXX. ANSELMI AD HERNOSTUM.
 Domino et fratri charissimo HERNOSTO frater ANSELMUS, salutem corporis, quanta expediat, et animae, quanta sufficiat.
 Infirmitatis tuae nimis ingravatam molestiam, mi dilecte pariter et dilector, prius quorumdam narratione, deinde litterarum tuarum lectione cognovi. Qua de re ut taceam quantam assumpserim in animam meam compassionem, testis est mihi conscientia quia libenter ipsam totam transumerem in corpus meum passionem. Sed cum certum sit quia flagellat Deus omnem filium quem recipit (Hebr. XII, 6), miro quodam modo eadem me charitas, et quia flagellis attereris, impellit ad compassionem, et quia ad haereditatem erudiris, invitat ad congratulationem. Pensandum enim nobis est, charissime, quantam secum ferant dolores illi consolationem, qui dum exterius nostra delicta purgant, quibus externi cruciatus intenduntur, ad filiorum Dei nos transferunt sortem, quibus superni regni gaudia promittuntur, ut dum exterior homo noster, quem quotidie necesse est corrumpi, flagellorum pondere pressus gemendo suspirat, interior homo noster, quem de die in diem oportet renovari, peccatorum gravamine relevatus exsultando respiret. Quod nimirum tunc perveniet, si interior homo in exterioris afflictione, non per impatientiam resultaverit, sed per gratiarum actionem caedentis manui consenserit. Cum enim semper placeamus omnipotenti Deo quoties ejus dispositionibus in nullo dissonamus, tum maxime placamus misericordem Dominum, si vapulantes verberanti sponte consonamus. Cum enim omnis ira nonnisi in adversantem se exerat, si se reus offenso per concordem de se sententiam consociet, necesse est ut irascentis motus deferveat, quoniam jam adversarium non invenit quem feriat. Quapropter, charissime cum scriptum sit quia oportet nos per multas tribulationes introire in regnum Dei (Act. XIV, 21 ), cum flagellamur, inter nos et Deum beati Job teneamus sententiam, qui nimiis circumseptus doloribus dicebat: Haec mihi sit consolatio ut affligens me doloribus non parcat (Job VI, 10 ).
@@ -2869,7 +2868,7 @@ Infirmitatis tuae nimis ingravatam molestiam, mi dilecte pariter et dilector, pr
 ### EPISTOLA CXXI. ANSELMI AD ADELIDEM.
 
 
-[0266A] {#pl.158.0266a}
+[266A] {#pl.158.266a}
 EPISTOLA CXXI. ANSELMI AD ADELIDEM.
 Venerabili dominae regia nobilitate, sed nobilius morum probitate pollenti ADELIDI, frater ANSELMUS, sic cum temporali nobilitate virtutum ornamentis decoraris ut in aeterna felicitate merearis regi regum copulari.
 De floribus psalmorum quod dignata est jubere dilecta mihi in Deo vestra sublimitas, nec citius nec melius potuit exsequi fidelis vobis nostra humilitas. Tanto quippe obedientia nostra imperio vestro devotius successit, quanto ipsum imperium a sancta devotione processit. Quam devotionem opto et oro ut omnipotens Deus sic in nobis conservet et nutriat ut mentem vestram in terris suo dulcissimo affectu, et in coelis suo beato aspectu reficiat. Exiguum et vile munus quod vobis mittit nostra pauper parvitas rogo ne despiciat vestra dives nobilitas. Si enim non est auro gemmisque crustatum, est certe totum charitativa fidelitate factum et fideli charitate donatum. Post flores psalmorum additae sunt orationes septem, quarum prima non tantum oratio quantum meditatio dicenda est, qua se peccatoris anima breviter discutiat, discutiendo despiciat, despiciendo humiliet, humiliando terrore ultimi judicii concutiat, concussa in gemitus et lacrymas erumpat. In orationibus vero sancti Stephani et sanctae Mariae Magdalenae, quaedam sunt quae si intimo corde dicantur, cum vacat, plus tendunt ad accendendum amorem. In omnibus vero septem hortor vos ego servus et amicus animae vestrae ut attendere dignemini, etiamsi vos id melius faciatis, qua humilitate et quo affectu timoris et amoris offerendum sit sacrificium orationis. Valete, et nunc et in aeternum in Deo valete, et libellum missum arrham nostrae fidelitatis secundum Deum et nostrarum orationum, qualescunque sint, habere. In fine epistolae profero quod per totam epistolam persuadere desidero. Omne quod amitti necesse est, etiam cum habetis, sublimi mente contemnite; ad id solum quod aeternum beate haberi potest, quandiu non habetis humili mente contendite. Quod persuadere volo, ut Spiritus sanctus persuadeat oro, in quo tertio: Valete.
@@ -2877,7 +2876,7 @@ De floribus psalmorum quod dignata est jubere dilecta mihi in Deo vestra sublimi
 ### EPISTOLA CXXII. ANSELMI AD LANFRANCUM.
 
 
-[0266D] {#pl.158.0266d}
+[266D] {#pl.158.266d}
 EPISTOLA CXXII. ANSELMI AD LANFRANCUM.
 Domino et Patri, Catholicis reverenter amando et amanter reverendo archiepiscopo LANFRANCO, frater ANSELMUS, suus quod suus.
 Quoniam scienti aut tacendum aut breviter est dicendum, cum tacere nolim ne non loquar quod et cui libenter loquor, breviter qualiter noster animus in paternae vestrae sublimitatis fidelitate conversetur intimo. Sicut igitur quotidie desidero ut affectus amoris vestri cordi meo semper augeatur, ita nulla nostra ab invicem absentia efficere valet, ut aliquo modo minuatur. De moralibus Job mandastis, sed domnus abbas Cadumensis Willelmus et domnus Hernostus fideles vestri invenerunt scriptorem, qui jam habens nostrum librum, vestrum, ut puto, incoepit. Ut libros beatorum Ambrosii et Hieronymi habeam, ad hoc quod jussistis, laboravi et laboro. Sed eos nondum habere potui. Quam vero citius potero, quod vos inde velle scio perficiam. Girardum vestrum de Flandria per vestrae pietatis largitatem Deo de mundo nostra suggestione redemptum, unde me, si vester non essem, confiterer servum vobis emptum, die a vobis constituta sciat sanctitas vestra sine gravi jactura esse non potuisse absolutum a creditoribus suis. Venit tamen prima Dominica Quadragesimae, vestram in se magnifice misericordiam praedicans, et qualiter nostrae non tam petitioni quam levi voluntatis significationi in ejus causa dignatio vestra favit et semper se velle favere intimavit. Qui dixit se velle et, quantum attinet ad hoc quod habet posse, sic reddere quod debet ut aliquid quod secum offerret haberet, sed pro quibusdam impedimentis non potuisse secundum condictum ut oporteret. Rediit igitur, promittens se in Pascha Beccum Deo annuente venturum et mansurum, si non quomodo volet, vel sic quomodo poterit. Si quid igitur peccavit quia promissionem vobis factam ad plenum non est exsecutus, quoniam non id admisisse malitiam videtur, peto securus, ut soleo, de vestra benignitate, quatenus filio vestro vice patris liceat eum hoc reatu absolvere cum nobiscum incipiet vivere. In qua re hanc certam praesumam concessionem, si nullam legero prohibitionem.
@@ -2885,7 +2884,7 @@ Quoniam scienti aut tacendum aut breviter est dicendum, cum tacere nolim ne non 
 ### EPISTOLA CXXIII. ANSELMI AD HENRICUM.
 
 
-[0267C] {#pl.158.0267c}
+[267C] {#pl.158.267c}
 EPISTOLA CXXIII. ANSELMI AD HENRICUM.
 Domino et fratri HENRICO, frater ANSELMUS sa lutem.
 Cum Romam tendentes transistis prope nos, mirantes doluimus quia non potius per nos, donec audivimus hoc vobis prohibitum esse in eundo, sed concessum in redeundo. Exspectavimus igitur, domnus abbas, et ego, et alii fratres et dilectores vestri adventum vestrum, spe falsa gaudentes, donec didicimus vos in Anglicam terram pertransisse, desperatione vera dolentes. Quod quanquam ego non sine aliqua rationabili causa factum esse, si bene vestram novi dilectionem, non credam; tamen ne qua, quod absit, vel contemptus vel modici amoris erga monasterium et fratres vestros de vobis maneat suspicio, mandate quid aliis respondeam cur vestra nos in eundo et redeundo non visitatos praeteriit dilectio; sicut enim desidero vos nihil operari quod vobis non expediat, ita nolo quemquam de vobis aliquid opinari nisi quod vos deceat. Innotescat etiam amico vestro si quid de re pro qua animum vestrum, et aliorum verbis et a vestris litteris, valde sollicitum ut parentes inviscretis, agnovi effecistis, quatenus sciam utrum vobis debeam compati vel congaudere.
@@ -2893,7 +2892,7 @@ Cum Romam tendentes transistis prope nos, mirantes doluimus quia non potius per 
 ### EPISTOLA CXXIV. ANSELMI AD G. EPISCOPUM.
 
 
-[0267D] {#pl.158.0267d}
+[267D] {#pl.158.267d}
 EPISTOLA CXXIV. ANSELMI AD G. EPISCOPUM.
 Domino et Patri reverendo episcopo G., frater ANSELMUS, qui dicitur abbas Becci, temporalem prosperitatem et aeternam felicitatem.
 Gratias agimus vestrae sanctitati, quae nostras et fratrum nostrorum orationes postulando suas nobis est dignata per dilectum fratrem nostrum domnum Riculfum concedere et suae benevolentiae auxilia, ubicunque opportunitas exhibebit, promittere. Ad quod quanto minus quod digne recompensare possimus habemus, tanto magis quidquid possumus ad vestrae celsitudinis servitium et opere et voluntate impendere debemus et Deum, propter quem nobis promittitis, orare ut ipse vobis secundum suam copiosam largitatem retribuat quod nos propter nostram parvitatem non valemus. De filio vestro fratre nostro domno Ricoardo, quamvis honestius nobis esset et mallemus prius servire quam aliquid petere, vestram tamen, quia ita res exigit, rogamus benignitatem quatenus illi propter nostrum amorem concedatis si quid de se aut de praebenda sua petierit quod vestram non dedeceat honestatem.
@@ -2901,7 +2900,7 @@ Gratias agimus vestrae sanctitati, quae nostras et fratrum nostrorum orationes p
 ### EPISTOLA CXXV. ANSELMI AD MAINERIUM ABBATEM.
 
 
-[0268B] {#pl.158.0268b}
+[268B] {#pl.158.268b}
 EPISTOLA CXXV. ANSELMI AD MAINERIUM ABBATEM.
 Dilecto et Patri reverendo abbati MAINERIO frater ANSELMUS, salutem.
 Scitote quia quo iterum me vobis mandaveram non ibo ante octavas Epiphaniae Domini. Deinde nescio quando ibo aut si ibo. Interim si vobis placeret ut domnus Serlo ad nos, cum vobis opportunum esset, quantum juberetis moraturus veniret, mihi quidem placeret, et puto quia illi non displiceret. Precor sanctitatem vestram ut, si vobis molestum non est, per vos notum fiat dominis et amicis nostris de Sagiensi monasterio quod de nostro mando itinere. Scio enim eos sicut vos sollicite orare pro me et ejusdem itineris prosperitate. Nec poeniteat charitatem vestram orasse pro itinere nostro, quia modo non eo. Potens est enim Deus servare mihi orationes vestras in opportunam diem. Valete.
@@ -2909,18 +2908,18 @@ Scitote quia quo iterum me vobis mandaveram non ibo ante octavas Epiphaniae Domi
 ### EPISTOLA CXXVI. ANSELMI AD HENRICUM REGEM ANGLORUM.
 
 
-[0268C] {#pl.158.0268c}
+[268C] {#pl.158.268c}
 EPISTOLA CXXVI. ANSELMI AD HENRICUM REGEM ANGLORUM.
 Suo charissimo domino HENRICO, gratia Dei, regi Anglorum, ANSELMUS archiepiscopus Cantuariae, fidele servitium et fideles orationes.
 
 
-[0268D] {#pl.158.0268d}
+[268D] {#pl.158.268d}
 Audivi quia vos Willelmum electum episcopum Wentoniensem praecipitis exire de episcopatu et de Anglia, quia non suscepit consecrationem quam illi voluit facere archiepiscopus Eboracensis et alii episcopi. Unde precor et consulo, et sicut fidelis archiepiscopus domino et regi suo, ne credatis consilio illorum qui hoc vobis consulunt, quia meo sensu non intelligo hoc esse ad vestrum honorem. Nam satis est notum quia ad me pertinet ejus consecratio, nec alius eam debet facere nisi per me; quod paratus sum, si necesse fuerit, rationabiliter ostendere, sicut talis res ostendi debet. Quapropter si illum expellitis de terra vestra ut mihi non liceat eamdem consecrationem canonice facere, videtur mihi quia dissaisitis me de officio meo sine judicio cur facere debeatis. Precor itaque ut illum in pace in episcopatu manere permittatis, saltem usque ad terminum nostri respectus, ut interim mihi liceat illi facere consecrationem quam debeo.
 
 ### EPISTOLA CXXVII ANSELMI AD ATSERUM LUNDENSEM ARCHIEPISCOPUM.
 
 
-[0269A] {#pl.158.0269a}
+[269A] {#pl.158.269a}
 EPISTOLA CXXVII ANSELMI AD ATSERUM LUNDENSEM ARCHIEPISCOPUM.
 719
 ANSELMUS archiepiscopus Cantuariae, reverendo laudis Ecclesiae archiepiscopo Lundensi ATSERO, salutem et veram amicitiam in Christo.
@@ -2929,7 +2928,7 @@ Quod me rogastis de domno Albrico cardinali Romanae Ecclesiae libenter feci, cum
 ### EPISTOLA CXXVIII ANSELMI AD EULALIAM EJUSQUE SANCTIMONIALES.
 
 
-[0269C] {#pl.158.0269c}
+[269C] {#pl.158.269c}
 EPISTOLA CXXVIII ANSELMI AD EULALIAM EJUSQUE SANCTIMONIALES.
 720
 Litteras quas ab eo desideraverat mittens, hortatur ut sinceram erga se dilectionem in amore Dei et aliis piis operibus fervendo demonstret.
@@ -2937,7 +2936,7 @@ ANSELMUS archiepiscopus, sororibus suis in Christo charissimis Domino abbatissae
 Per quemdam servientem regis, qui mihi sigillum ejus detulit, petiit diiectio vestra, sicut ipse dixit, nostris litteris salutari; quod malui facere per legatum meum, quem sciebam me in proximo tunc missurum in Angliam. Scio quia abundantia vestrae et religiosae dilectionis hoc facit ut litteras nostras libenter videre velitis, ut cum meam praesentiam, quam religioso affectu desideratis, secundum voluntatem vestram habere non potestis, saltem per epistolam meam aliquatenus illam vobis exhibeatis, forsitan ut in me memoriam vestri, ne quando obdormiat, exerceretis [ al., excitetis]. Denique sicut scio quia bona voluntas et sincera dilectio in vobis erga me non frigescit, ita scitote quia erga vos in me non tepescit. In hoc autem maxime volo vos nostri memores esse, et me, sicut facitis, diligere, ut sicut scitis desiderium meum in amore Dei omnes studeatis indesinenter fervere, et vos quae subditae estis matri vestrae, obedientiam, non ad oculum, sed intimo corde satagatis exhibere. Scio quia adversitates et tribulationes ex diversis partibus sustinetis, sed tunc magis ad ordinis et vitae veram custodiam studere debetis, quia plus bene vivendo consolationem Dei impetratis quam si aliquatenus, propter aliqua solum impedimenta, a vestri propositi fervore cessatis. In quocunque secreto sitis, certae estote, nec ullatenus dubitetis quia unaquaeque habet angelum suum, qui omnes cogitatus et actus ejus videt, et notat, et invicem ad Deum reportat. Moneo itaque vos, filiae charissimae, ut in occulto et in aperto unaquaeque sic motus cordis et corporis sui custodiat ac si angelum ipsum custodem suis oculis corporalibus praesentem videat. Omnipotens Deus vos sua benedictione protegat, et ad conspectum gloriae suae perducat. Amen.
 
 
-[0270B] {#pl.158.0270b}
+[270B] {#pl.158.270b}
 De reditu nostro scio quia vultis aliquid cognoscere, sed nihil certum vobis ad praesens possum scribere. Orate ut faciam secundum beneplacitum voluntatem Dei.
 
 ### EPISTOLA CXXIX ANSELMI AD EASDEM.
@@ -2947,163 +2946,163 @@ Hortatur eas ad perfectionem et ne minima spernant.
 ANSELMUS, Dei dispositione vocatus archiepiscopus. dominae et matri reverendae abbatissae EULALIAE, et sanctae congregationi illi commissae, in sanctitate semper proficere et ad beatitudinem pertingere
 
 
-[0270C] {#pl.158.0270c}
+[270C] {#pl.158.270c}
 Quamvis vestrum sanctum studium mea monitione non egeat, cogit me tamen dilectio quam erga vos habeo, et officium meum, ut vobis aliquid exhortando scribam. Considerate incessanter, filiae et sorores meae dilectissimae, quia in coelum proposuistis ascendere, ut ibi regnetis et regno gaudeatis cum Domino et amico vestro Jesu Christo, qui ibi vos exspectat et exspectando assidue invitat; quippe quandiu homo vivit, aut ascendit in coelum bene vivendo, aut descendit in infernum male vivendo. Si ergo ad hoc quod proposuistis vultis pertingere, necesse est vos sanctis actionibus illuc quasi quibusdam passibus proficere. Diligenter igitur vitae vestrae cursum discutite, non solum in operibus, sed et in verbis, non solum in his et in minimis cogitationibus, ne forte cum in omnibus his semper debeatis cursum tendere, aliquid ibi inveniatur quod magis sit descendere. Quod si bene vultis custodire, expedit ut semper illud cogitetis quod verissime scriptum est : Qui modica spernit paulatim decidit (Eccli. XIX, 1). Qui enim paulatim decidit, non proficit, sed deficit; et qui deficit, non ascendit, sed descendit. Hoc ergo curate sollicite ut nihil tam parvum sit quod de ordine vestro ubi vos vivere possitis violetis, et sic sanctis passibus in coelum, quod utinam adjuvante Deo, fiat, ascendetis. Oro ut pro me oretis, et tanto attentius quanto scitis me de dilectione vestra confidere, quoniam nunquam cognovi me magis quam nunc orationibus indigere. Tam male enim sum in archiepiscopatu, ut certe, si sine culpa dicere possum, malim de hac vita exire quam sic vivere.
 
 
-[158] {#pl.158.158}
+[158] {#pl.158.158.3}
 Collata, ut sequentes, cum ms. 1 exemplari Victorinis compacto in Codice Ef. 20 Gravis Archiepisc ms. gravius Archiepisc. Animam mea ms. animam meam Penetrantes ms. penetrantis Et contradicentem ms. reclamantem et contradicentem Et seductores ms. ut seductores Excuset ms. accuset Utrumque ms. utrmque Et accipere ms. et vobis accipere Circa meum ms. contra meum Dignatur ms. Deus dignatur Execramini ms. execraremini Rigidas ms. rigidos Universalis Ecclesia ms. universalis Anglorum Ecclesia Extractam, virgam ms. extractam; sinistram, ne sororem juvaret, fortiter retentam; virgam Concurrerunt ms. cucurrerunt Die judicii ms. die extremi judicii Cogitabas ms. cogitabis SS. Bonif. Honor. Agathonis ms. SS. Bonifacii, Honorarii, Vitaliani, Agathonis Tenendae ms. tuendae Cura ms. jura Convincta ms. conjuncta Quamque denique ms. quam denique Ex toto ms. ex tota
 
 
-[0013C] {#pl.158.0013c}
+[13C] {#pl.158.13c}
 Romanos experiretur. D. Anselm. epist. 7, infra, aperte dicit D. Petrum Romam migrasse. Id tamen adhuc nescitur a nostris et Germanis et Anglis Gnosticis. Dolendum profecto homines, sibi Argo oculatiores, in haec caeciores talpa, nondum vidisse apud Iren. lib. VIII, cap. 1 et 3. Tertul. lib. De bapt., De praescription.; Ignat. ad Mariam, Cassiod., Euseb. Caesar. lib. II, Hist. Eccles., Ruffino interprete, cap. 14 , 15 et 25 ; Epiph. haeres. 27 ; Ambros. lib. III De Sac., cap. 1. Hieron. in Catal.; Optat. Milevit. lib. II; August. De haeres. ad Quodvultdeum haer. 1, Cont. lit. Petil. lib. II, cap. 51 , et alios quamplures, quos lubens sileo, ne manifestior fiat eorum caecitas.
 
 
-[0013D] {#pl.158.0013d}
+[13D] {#pl.158.13d}
 Quis igitur non faciat risum plusquam Democriticum de illa ridicula thesi agitata a Germanis, iisque Lutheranis anno 1520, An Petrus Romae fuerit? ut notatum est in Schol. margin. ad abbatem Usperg. ubi de Petro. Et ejus quidem positionis negantem partem propugnat impudenter et (de more) falso Joannes Baleus Anglus Sudolvogius, peregrinusque apud Germanos (ut gloriatur, hancque ob causam Germanis theologastris a me conjunctus) pro Christi (sic Antichristum specioso Christi mentitur nomine) professione.
 
 
-[0014D] {#pl.158.0014d}
+[14D] {#pl.158.14d}
 Porro ipsissima sunt ejus verba, centuria prima Script. Britann. pag. 16 , edit. Basil. 1557 : « Petrus cum ex Christi Domini jussu ac praecepto circumcisionis apostolus fuerit, Gal. II, aequum profecto non erat ut, relicto Judaeorum grege, 25 annis (ut somniant papistae) apud gentes incircumcisas Romae sederet, aut illis gentilium regum more imperaret. In Judaea ergo ac finitimis regionibus, Christi mandato obstrictus permansit, praedicans in maritimis urbibus Evangelium regni Dei, quod et ipsa testantur miracula quae per illum Deus operabatur. Nam Lyddae paralyticum Aeneam sanitati restituit; Tabitham Joppe a mortuis excitavit. In Caesarea Cornelium Centurionem baptizavit, atque alia plura fecit. Quae omnia declarant illum nec sedisse, nec mortem obiisse Romae. Unde Bapt. Mantuanus in VI Fast. libro. Urbibus Assyriis Christi post funera, postquam In coelum reditus, bis septem dicitur annos Impendisse, gravi vexans mala numina bello. Mox maria ingressus, longaque ambage viarum Circumlatus, iter vertit Bithynica versus Littora, Cappadoces, Galatas, Pontumque peragrans : Quotquot erant illis Judaea ab origine regnis Edocuit Christum, veterique retraxit ab usu. Hieronymus etiam atque Lyranus super illa Christi verba : Ecce ego mitto ad vos prophetas ac sapientes, etc., asserunt Petrum fuisse a Judaeis Hierosolymae crucifixum, quod et illis verbis aptissime respondet. » Sic quidem Baleus : sed utrum sic se habeant haec, videamus. Imprimis Evangelium, Petro creditum, non sic conclusit Christus intra Ecclesiae Judaicae parietes, ut ad gentilium aures non pervenerit : Imo Act. X, per vas quadrangulum coelitus allatum refertumque impuris animantibus, jussus est Petrus etiam ipsis gentibus evangelizare. Hinc postea illis audientibus professus est Deum non esse acceptorem personarum, sed cujuslibet gentis justum ei placere : ut qui dominetur universis. Quamobrem ait Lucas ibidem, cap. X, sub finem. Obstupuerunt ex circumcisione fideles, qui venerant cum Petro : quia et in nationes gratia Spiritus sancti effusa est.
 
 
-[0015C] {#pl.158.0015c}
+[15C] {#pl.158.15c}
 Mantuanus vero, a Baleo citatus, ne verbulum quidem habet de Petri morte aut papatu, tantum abest ut neget, praeterquam quod nullam urbium a se recensitarum in Palaestina reperias, quod gravissimo est argumento Petrum reliquisse Judaeam, ut incircumcisas doceret gentes, contra Balei mentem et judicium. Nam ut divino jussu aliquandiu Judaeos, sic et eodem postea ethnicos docuit. Quod autem Mantuanus senserit et scripserit D. Petrum Romae necatum fuisse, liquet ex lib. I De agone D. Dionysii Areopagitae, quem multo labore Romam venisse describens magistri sui D. Pauli visendi ergo, ait : Sed fuit eventu clausus labor ille sinistro, Nam licuit paucis, heu! praeceptore, diebus Et sancto sermone frui, quia fata repente Demersere novi duo maxima lumina mundi, Vidit ab excelso Petrum suprema trahentem (Heu facinus visu horrendum!) suspiria ligno. Rursusque in X Fastorum de eodem Dionysio sic canit : Per freta devenit Romam post funera Petri, Post obitum Pauli, qua tempestate tenebat Naviculam Petri Clemens Romanus, etc. Sed Baleum suis conficiamus armis; nam VI Fastorum citato (vide hominem ipso mendacio mendaciorem) ait Mantuanus de Petro loquens : Multa mari et terris discrimina passus ad urbem Romuleam, mundi dominam rerumque potentem, Venit, ubi aeterni jaceret primordia regni. Hieronymi locus indicatus, et a me integre religioseque exscriptus, iterum traducet Baleum ipsis etiam Cretensibus mendaciorem. Hieronym. lib. IV Comment. in Matth. ad caput XXIII, explanans evangelistae verba : Et ex illis occidetis, et crucifigetis, et flagellabitis, subjungit varia esse dona discipulorum Christi. « Alios, inquit, prophetas, qui ventura praedicant; alios sapientes, qui noverunt quomodo debeant proferre sermonem; alios Scribas in lege doctissimos : ex quibus lapidatus est Stephanus, Paulus occisus, crucifixus Petrus, flagellati in Actibus apostolorum discipuli, et persecuti eos sunt de civitate in civitatem expellentes de Judaea ut ad gentium populum transmigrarent. » Sic Hieronym. qui ne apicem quidem de Petro in Judaea crucifixo scripsit; quin potius, si ejus verba ad unguem exploremus, Petrum a Judaea expulsum, sicque ad ethnicos emigrasse habemus. Quod si quis Balei nomine perfractius inficietur, jure efficiam et D. Paulum in Judaea peremptum fuisse : interea reclamantibus antiquissimis probatisque Historiographis. Stephanum autem saxorum grandine obrutum narrat Act. apostol. lib. Verum nec mihi nec Baleo, sed ipsimet Hieronymo (qui litem videtur excitasse) judicium deferatur : In Scriptoribus ecclesiasticis ait : « Simon Petrus et princeps apostolorum, post episcopatum Antiochensis Ecclesiae, et II Claudii anno, ad expugnandum Simonem Magum Romam pergit, ibique XXV annis cathedram sacerdotalem tenuit, usque ad ultimum annum Neronis. Rursum ad Damasum papam. Mihi cathedram Petri, et fidem apostolico ore laudatam, censui consulendam » Et post pauca : « Cum successore piscatoris et discipulo crucis loquor. Ego nullum primum nisi Christum sequens, beatitudini tuae, id est cathedrae Petri, communione consocior super illam petram aedificatam Ecclesiam scio. » In Comment. in Epist. ad Galat. in illud ipsum caput ex quo Baleus perpetuam in Judaea mansionem constituit, D. Petro, observans D. Hieronym. pleraque desiderari in historia Actuum apostolorum addit illud postremum inquiens : Denique primum episcopum Antiochenae Ecclesiae Petrum fuisse accepimus, et Romam exinde translatum; quod Lucas penitus omisit. Expedit mihi ex catalogo scriptor. ecclesiast. testimonium haud aspernandum, quo Hieronym. ait : Clemens, etc., quartus post Petrum Romae episcop., etc. Lyranum, quia eadem cum Hieronymo dicit, praetereo, contentus detexisse impudentem Balei malitiam. Paria, judex, reclamares ms. parce judex, clamares Ignoscas ms. agnoscas Confessori Dunstano ms. Confessori Christi Dunstano Et pro affectu ms. et pio affectu Vester affectus ms. noster affectus Circa meum ms. contra meum Ad nos venit ms. ad vos venit Salutate ms. salutate. Valete. Funduntur ? Quae major ms. funduntur, quae ante hoc tempus in conspectu Dei praefundebantur ? Quae major Expectamus ms. expectavimus Festinandum tibi ms. vestimentum tibi Expectabatur confessione ms. expetebatur concessione Exponenda minime ms. exponenda vobis minime Rectioris ms. rectiori Hic apud ms. hinc apud Urgebat nos ms. urget nos Collata cum duobus Exemplaribus in uno Codice ms. Vict. Ef. 20 . Ipso dante ms. 1 ipso donante Prospiciente.. voluntatibus ms. propitiante.. utilitatibus Quam cogor ms. quam cogar Non satisfecit ms. non satisfacit Habitu monachi ms. habitu monachico Aliqui in me viderunt.. cognoscerent mss. aliquis in me videret.. cognosceret Aut aliorum mss. et aliorum Illud exemplum mss. illis exemplum Quid me rapiat mss. quod me rapiat Ab omnibus de hac mss. ab hominibus de hac Me noluerit aperte vel callide male alicui etc. ms. 1 me voluerit aperte vel callide, male alicui etc. ms. 2 voluerit, aperte vel callide, male me alicui etc. Quoties aliquid sive dicimus mss. quotiens facimus aliquid sive dicimus Quod vero tunc mss. quod vero ego tunc Ut et hoc etc. ms. 1 ut ad hoc etc. Incepto nullatenus mss. incepto se nullatenus Me concedere mss. me debere concedere Beatus Marcus mss. beatus Martinus Res conveniant mss. res conveniat Praesumam mss. praesumebam Expurgavi mss. expurgare Regulam professi ms. 1 Regulam obedientiam professi Ipse qui vos redemit sanguine suo, eorum meritis et intercessionibus sic vester mss. et eorum meritis et intercessionibus, ipse qui vos redemit, sit vester Falsae suspicionis mss. falsae de me suspicionis Suspicandum mss. suspicando Cum eisdem mss. collata Hactenus sub Abbatis nomine serviunt mss. hactenus eis sub Abbatis nomine servivit Is ex monacho Beccens. factus fuerat abbas coenobii.
 
 
-[0025C] {#pl.158.0025c}
+[25C] {#pl.158.25c}
 De nullo mihi melius videtur quam de domino Guillelmo, etc. Hinc certo certius est Anselmum intus et in cute hunc nosse Willelmum, cum speciale non tantum de eo in sui locum legendo det consilium, sed et votum faciat; quae quidem certissimo sunt argumento probitatis et sanctimoniae Guillelmi. Agedum, videamus illum pusionem, sensimque adolescentem, videamus tironem, cum hic videamus futurum non dico veteranum militem sed ducem. Anonymus Beccens. in prologo Historiae ejusdem pollicetur se ejus successorisque Vitam posteris relicturum : unde est quod certius ei credamus narrationem hoc verborum stamine ordienti.
 « Venerabilis abbas Becci Guillelmus, nobili Northmannorum prosapia originem trahens, in veteri castro super Rullam, quod dicitur Monsfortis, claris parentibus est exortus. Pater ejus Turstinus, mater Albereta dicebatur, Rogerii de Bellomonte, Patris Roberti comitis ex sorore neptis. Qui puer dum adhuc in cunis jaceret, gravi molestia tactus pene visum amisit. Territa mater pro filio lugens cucurrit ad quamdam ecclesiam S. Germani in eodem castro sitam, et obtulit illum super altare ejusdem ecclesiae, vovens Deo, et beatissimae Dei genitrici Mariae, sanctoque Germano, quod si puer illam incommoditatem oculorum, eorum auxilio evaderet, illum servitio Dei nutriret, litterisque imbuendum traderet, simulque rogavit Deum, ut si aliter puerum sanare nollet, in se, id est in matrem infirmitatem illam converteret. Quid plura? Annuit petitioni et voto bonae matris gratia Salvatoris nostri, pietasque ejus sanctissimae Genitricis, nec non et beatissimi confessoris Germani, et infans integrae restitutus est sospitati; matrem vero infirmitas corripuit, nec multo post exstinxit. Crevit puer, et cum ad congruam pervenisset aetatem, traditus est litterarum studiis imbuendus. Coepit itaque bonae indolis esse, amore Dei fervere, cum honestis incedere, ab inhonestis animum revocare. Jam mundi luxum spernebat, jam sermone, actu et habitu talem se exhibebat ut jam tunc quasi monachus ab omnibus haberetur, quantum ad vitae morumque spectabat informationem. Si quando a cognatis et amicis ad scholas aliquid pecuniae sibi mitteretur, quasi rem malam vitabat suscipere; sicut condiscipuli ejus soliti erant referre, ita avaritiam perhorrebat. Cumque vicesimum quintum ageret aetatis annum, desiderans vocem Domini implere, dicentis : Qui non renuntiat omnibus quae possidet, non potest meus esse discipulus : et si quis vult post me venire, abneget semetipsum, et tollat crucem. suam, et sequatur me, renuntians mundo, Becci factus est monachus sub sanctissimo abbate Anselmo. Ingressus monasterium intentissime religioni monasticae operam dabat : lectioni et silentio assiduus vitam suam honeste custodire admodum studebat. Ita Deo placere cupiens, hominibus charus, in castris Domini Sabaoth, ejus signa sequens, per quindecim annos strenui militis officio functus, huic militiae B. Anselmo duce militavit tam strenue ut omnes eum diligerent, et nullus de eo conquereretur, fama bonitatis ejus circumquaque bonum Christi odorem de eo ferebat. Igitur B. Anselmo in Angliam translato, et archiepiscopo facto, cujus fastigium virgae praedictus Willelmus antea cum veneratus fuisset, postea suscipere meruit. » Huc usque Chronic. Beccense de Willelmi incunabulis, pueritia et monachismo; insequentia etenim, quoniam hinc in quartum Anselmi fuere traducta, elogium reticeo, interim mirabundus qui biographus iste praeterierit quod Willelmus fuerit prior Brixiensis, ut Anselmus peculiariter designavit. Sed ut conjungam disjuncta, tandem universorum calculi in Willelmi electionem conglobati sunt. Post haec, ait Chronic. « Vocatus venit, et in ordine suo sedit. Tunc prior dixit ei quod ad regimen Beccensis Ecclesiae illum eligerent; et ut abbatis officium, et curam animarum susciperet ex parte Dei, et sanctae Mariae, atque omnium sanctorum, nec non ex parte reverendissimi Patris Anselmi, praecepit. At ille, in terram prostratus, precor, Domini, aut de hoc quod jubetis omnino absolutum dimittite me, aut quomodo id adimplere possim, docete. Prior ad haec, ut dimittamini, ait, non est opus laborare, sed suscipite hanc curam in nomine Domini, et nos vobis ex animo obedientes erimus. Statim ipsa die abbas Rogerius 70 et prior, et quidam alii fratres cum eis assumpto electo suo ad curiam properarunt, et Roberto Northmannorum duci praesentarunt. Quem alacriter, et cum magno honore suscipiens, dedit ei abbatiam more antecessorum suorum. Aderant enim principes, Robertus comes Mellenti, et Robertus Anschitilli consobrini ejusdem Willelmi electi Becci, qui de ejus promotione valde sunt gratulati. Tunc comes Mellenti praecepit Roberto filio Anschitilli ut novum electum Becci ad monasterium conduceret, mandans omnibus ministris suis ne quis ipsi abbati vel hominibus ejus in aliquo molestus esse praesumeret. Dedit tunc comes Mellenti Roberto, ut res quae ad victum fratrum emebantur, quietae essent ab omni consuetudine; quae usque ad illud tempus de rebus ad cibum monachorum pertinentibus ubicunque emerentur, etiam in coquina Becci a ministris Briodum castri exigebantur. Procedente tempore dedit idem comes Mellenti per totam terram suam, ubicunque suum erat, hoc exigere, vel dimittere, ne omnino Dominicae res monachorum Becci, ad victum vel vestitutum pertinentes, ubicunque monachi essent, ad quorum usus emebantur, sive in claustro, sive extra claustrum in negotiis monasterii quietae forent ab omni consuetudine, quae telonei vel transitus vel alio nomine nuncupatur. Hoc fecit pro amore Dei et Willelmi abbatis Becci cognati sui. Multa quoque alia beneficia Beccensi coenobio contulit dum vixit, causa ejusdem abbatis. Itaque novus electus accepto a duce Roberto, ut dictum est, abbatiae dono, et a Willelmo Rothomagensi archiepiscopo animarum cura, cum gratia principis rediit a curia cum suis. Venit autem Beccum sero post completorium die ante festivitatem Dedicationis : quae festivitas est X Kalend. Novemb., et eo anno Dominica die evenit. Surgens ad matutinas venit novus electus in chorum, et stetit in loco juxta sedem abbatis, et totum officium festivitatis, nocturnum et diurnum decenter ut abbas complevit. Acta sunt haec anno Dominicae Incarnationis 1093 . In ipsa die Willelmus electus, sedit primum ut abbas in capitulo, ab illo die disponens omnia intus et extra convenienter monasterii negotia, gaudentibus cunctis quod talem Deus Anselmo successorem, et sibi dederat pastorem. Tamen ante benedictionem nec in sedem abbatis intravit, nec virgam pastoralem portavit. Sed et de benedictione acceleranda, nullam, ut videbatur, curam habebat; quae benedictio dilata est usque ad Augustum mensem anni insequentis. Verum Anselmus non oblitus quod incoeperat, rogavit Willelmum Rothomagensem archiepiscop. de benedictione abbatis Becci, et hoc ipsum per litteras priori Baldrico, et conventui notificavit. Intrante Augusto mense Baldricus prior, et alii quidam fratres cum eo perrexerunt Rothomagum, cum archiepiscopo locuturi de benedictione abbatis. Qui diem benedictionis constituit in proxima festivitatis sancti Laurentii. Reversus prior dixit conventui quae ab archiepiscopo acceperat. Die festivitatis sancti Laurentii, cum archiepiscopus ad altare staret infulatus, atque electus Becci esset vestibus sacris indutus, et instaret hora ut ad benedicendum praesentaretur, audivit a referentibus quod archiepiscopus non benediceret eum, nisi professionem faceret; sed respondit se nullo modo facturum. Tunc prior Becci Baldricus cum aliquantis monachis perrexit ad comitem Northmanniae Robertum, intimans ei quod archiepiscopus exigeret ab abbate Becci professionem, quam antecessores ejus non fecerant. Illico dux misit Guillelmum de Britolio, et Guillelmum filium Ricardi de Bardivilla cum Ernulpho cancellario suo, mandans et praecipiens Willelmo archiepiscopo ut abbatem Becci sine mora benediceret, nihilque ab eo exigeret, nisi quae constaret a Beccensibus abbatibus antecessoribus ejus factum esse. Audiens hoc archiepiscopus iratus est valde; perfecit tamen quod incoeptum erat; et abbatem benedixit sine professione, quia praeceptum principis illum cogebat. Postea abbas locutus est cum archiepiscopo, atque in tantam gratiam illum praesul accepit ut nullum in Northmannia abbatem chariorem vel familiariorem haberet. Postera die rediit ad monasterium; archiepiscopus vero praecepit Guillelmo Cormeliensi abbati ut simul cum eo pergeret, et in sedem abbatis vice sui introduceret. Venit autem cum majori, qua potuit, humilitate, nudis pedibus, et susceptus est a fratribus cum magno honore et gaudio in Ecclesiam ductus. Tunc abbas Cormeliensis, ut sibi jussum erat, eum in sedem misit, et incipiens Te Deum laudamus, osculatus est omnem conventum. » Huc usque Cod. Beccens. de Guillelmi electione, quem, ut posteri norint, dignissimum Anselmi successorem, dignumque patellam invenisse operculum, citra pii lectoris, ut spero, fastidium. (Nam de probis habitus sermo etiam pullulantem suffocat nauseolam, tantum abest, ut excitet.) Subpingam breviora quaedam et crassiora virtutum ejus lineamenta ex Beccens. eadem tabula : « Iste, inquit, vir bonus de quo loquimur, abbas scilicet Guillelmus magnae sapientiae, bonis moribus ornatus, magnorum virorum propinquus, regi et primoribus regni acceptus, ita se modeste, humiliter et mansuete habebat ut aliquando nescius et pene idiota videretur quibusdam; verum, si propius accederes, et velut perscrutando ejus sensum de rebus dubiis interrogares, altam prudentiam, profundum consilium, et maximae honestatis documentum invenires. Erat quoque Deo devotus, majoribus submissus, subditis benignus, mansuetis bonus, severus indisciplinatis; supra mensuram suam nihil usurpabat, divinis rebus omnem reverentiam exhibebat, Deum timebat, peccatum quasi virus mortale odio habens fugiebat. Si quis benedictionem ab eo posceret, verbo magis quam manu benedicebat, dicens non esse suum manu benedicere, sed episcoporum. Nullus abbas, qui majorem sollicitudinem gereret conventus sui, talem illum fuisse sciunt qui illi familiarius adhaeserunt. Quippe ita compositus homo ut nec turpiloquium ore proferret, scurrilitatis omne genus aborreret, immunditiam mentis et corporis, ut virgo ab utero matris, ignoraret, cibo potuque temperatus, honeste verecundus, indole religiosa decorus, bono ingenio sane intelligebat, blando sermone placebat, doctrina et exemplo utilis erat, » etc. Prope mihi ceciderat locus Gemmet. lib. VIII suae historiae, cap. 6, ubi Guillelmum nostrum agnominat Bellomontanum ex genere materno, ut videre est in exordio hujus narrationis. Cum duobus praefatis mss. collata. Quia nihil mss. qua nihil Quem inceperam mss. quem illam inceperunt Timor, aut charitas, aut obedientia ms. 1 timor et charitas et obedientia Collata cum uno Exemplari ex praedictis duobus in eodem Codice ms. Dilectio earum ms. dilectio eorum In mentis parte ms. in neutra parte Mihi pater ms. mi pater Venire vult ms. vivere vult Distinctio Beccensis ms. destructio Beccensis Consolationem. Quod ms. consolationem, quam ad augmentum meae tristitiae vestram indignationem. Quod Ab hominibus ms. ab omnibus Parvum ms. pravum A praedicta ms. a praedictae Miseratione ms. persuasione Collata cum duobus praefatis mss. in Codice Ef. 20 et cum ms. Bd. 18 ejusdem Bibliothecae Victorinae. Et Edit. Goth. et Col. 1573. Omnem diligit hominem mss. et Edit. omnes homines diligit Se invicem ms. Bd. 18 et Edit. sese invicem De qua vestra mss. et Edit. de qua re vestra Et erga illos ms. Bd. 18 omit. Monachos Beccenses ms. Bd. 18 monachos hic existentes Dilecti et dilectoris mss. dilecti dilectoris Delectat me cum ms. 1 delectat cum Testem mendacii ms. 1 testem monachis Trahat mss. et Edit. trahar Mihi licebit mss. et Edit. mihi liceret Quibuslibet praeesse ms. Bd. 18 quibusdam praeesse Expediat subesse mss. et Edit. expediat eligere subesse Ignorantiam, et ms. Bd. 18 ignorantiam suam et Confiteri credit mss. et Edit. confitenti credit. Mea conscientia ms. Bd. 18 et Ed. mea me conscientia Verum est, et quia ms. Bd. 18 verum est quia Gaudere ms. Bd. 18 gaudere. Amen Cum tribus praefatis Exemplaribus mss. collata; et cum Edit. Goth. et Col. 1573 Goffrido. Alias Gaufredo, Gauffrido, tam variae sunt et discrepantes scriptorum, impressorumque voluminum lectiones. Paulus Aemilius lib. III Annalium habet, Gotofredus; quem Eustachii comitis Bononiensis fratrem fuisse asseruerat, et Franciae cancellarium, virumque non modo in re sacra, sed et prolana potentissimum. Sane de cancellarii dignitate est vetus testimonium in diplomate Philippi Francorum regis dato Aurelianis anno 1075 , in quo vocatur regis cancellarius, et Parisiorum episcopus. Unde palam est illum multos annos Parisiensem Ecclesiam gubernasse. Sed haec impraesentiarum satis sint; nam plura dicturi sumus in Historia episcoporum Parisiensium, quam praemeditamur. Det Deus huic quoque finem. Joiffrido mss. duo et Edit. Gosfrido ms. Bd. 18 tantummodo sic notat G. Mutare deceat ms. Bd. 18 imitari debeat Charitative et humiliter ms. Bd. 18 charitati et in hoc humiliter Ecclesiae Deo mss. et Edit. Ecclesiae vestrae, Deo De Campia mss. et Edit. de campis Quo debent mss. et Edit. quo debuit A vobis quemadmodum ms. Bd. 18 et Edit. a vobis et quemadmodum Cogunt tamen ms. Bd. 18 cogit tamen Quas vobis ms. Bd. 18 quam vobis Me scit ms. Bd. 18 me scitis Pater, omnia ms. Bd. 18 Pater si omnia Et sequentibus deest in ms. Bd. 18 et in Edit. Impleri deest in ms. Bd. 18 Lib. 14 Registri ms. Bd. 18 Lib. 9 Registri Conversationis Edit. Pic. conversionis. Sanctos Patres, dicta ms. Bd. 18 sanctos, dicta Quomodo, sed ms. Bd. 18 quomodo scio, sed Et qui ms. si qui ms. Bd. 18 si quis enim Retrahunt animam adhaerentem post Deum ad ms. Bd. 18 retrahunt adhaerentem consilio Domini ad saeculum Super Episcopum ms. Bd. 18 super episcopos Horrendum est etiam ms. Bd. 18 horrendum enim est etiam Ut quod Christus elegit mss. et Edit. ut quos Christus elegit Et quod Christus trahit ms. Bd. 18 ut quos Christus traxit Retrahat a portu in naufragos ms. Bd. 18 retrahat in naufragos. Alia duo et Edit. retrahat a portu in naufragosos Et quod Christus abscondit ms. 1 et Edit. Ut quod Christus abscondit Rapiat et ms. Bd. 18 et Edit. rapiat de ovili, et Diligere et servire mss. et Edit. diligere et omnibus servire ms. Bd. diligo et omnibus servire Ut consecrationem meam, quae in Dominica, qua cantantur Populus Sion, ordinata est, etc. Haec est Dominica secunda Adventus, quae, cum hoc anno inciderit in 4 Decemb. seu prid. Non. Decemb., ut Anselmus designat epist. 15 sequenti, necessario prima Dominica Adventus celebrata est 27 Novemb. quo principio Adventus nullum habet altius, sicut nec inferius III Non. Decemb. Pridie ergo Nonas Decembris, Anselmus qui sanctus dicitur, et merito, ex confinio Burgundiae ortus, Becci monachus, et secundus abbas, postea Cantuariae archiepiscopus consecratus est a Wakelino Wintoniensi et Mauritio Londoniensi episcopis. His enim verbis tabulae Cantuarienses ms. in Bibliotheca Sancti Victoris Parisiensis recitant Anselmi inaugurationem, quae eodem anno, videlicet 1093 facta est, quo electo, assertoribus Eadmer. lib. II Vitae ejusdem Mamlesber., Rogero Honedeno, Thom. Waisinghamo, Matth. Paris. Non sunt igitur audiendi Matth. Palmer. in addit. ad Chronicon Eusebii scribens, anno 1090 : Anselmus Cantuariensis episcopus bonitate vitae et ingenii acumine claret in Anglia. Nec Georgius Lilius id tradens anno 1095; multo minus Sigisbertus aiens anno 1097 Lanfranco defuncto Anselmum successisse in praesulatu Cantuariensi. Non sunt, inquam, audiendi, ac imprimis Palmerius; tantum enim abest ut Anselmus tum in Anglia clareret, cum ne quidem degeret. Nam ex Lilii supputatione is est annus defuncti Lanfranci; imo illa ultima ejusdem aegritudine, Anselmus erat Becci in Northmannia, ut liquet ex epist. 53 lib. II ad eumdem lecto decumbentem ex dysenteria. Sigiberti et Lilii, errorem prodidisse, vicisse est aliorum testimoniis, qui Eadmerum Anselmi convictorem secuti sunt. Finem vitae ms. Bd. et Edit. finem hujus vitae Collata cum duobus mss. Vict. in uno codice compactis Reprehendit mea mss. reprehendit me mea Post haec verba : alienum non sequuntur, sed fugiunt ab eo, quia non noverunt vocem alienorum. Si mss. post haec verba; quem non sequuntur oves. Et, cujus vocem non noverunt. Si Collata cum uno ex duobus praefatis Exemplaribus in codice ms. Ef. 20 compactis Quatenus plures ms. quamvis plures Et ad alios ms. et alios Cum praedicto Exemplari ms. collata Quae expediunt ms. quae sibi expediunt Litteris et de ms. litteris de Autem de hac ms. autem meum de hac Non minus ms. non nimis Copia ms. consolatione Cum eodem ms. collata Subjicite vos ms subjacete vos Cum eodem ms collata Qui et suas ms qui ei suas Legi interiora ms legi : et saepe interiora Lacrymis meis fluentibus ms lacrymis fluentibus Significasti ms significastis Fratres dulcissimi ms filii dulcissimi Cum eodem ms collata Et egere ms aut legere Cui dilectioni ms cui tuae dilectioni Non esset ms non est Cum praefato ms collata Gorniensi ms Wigorniensi
 
 
-[0043C] {#pl.158.0043c}
+[43C] {#pl.158.43c}
 Vulstano. Non parum dissentanee legitur id nominis, aliquando Vulstanus, alias Wolstanus et Ulstanus; sed creberrime Vulstanus ut hic et in ms. tabulis Wigornensium episcoporum nostrae bibliothecae, ita. Aldredus Vigorniensis episcopus ecclesiam in civitat. Glavornia a fundamentis construxit, et in honorem apostolorum principis Petri aedificavit, et postea regis licentia, Vulstanum Vigorniensem monachum a se ordinatum abbatem constituit. Ibidem 1062 sanctus Vulstanus fit episcopus ab Aldredo, praedicto tunc Eboracensi archiepiscopo, Stigando Cantuariensi interdicto. Hujus S. Vulstani gesta habentur. Cujus festum est XIV Kalend. Febr. Tantum ille. Plura vero Willelmus Malmesber. lib. IV De gestis Anglorum pontificum, obiterque lib. III in Eboracensibus archiepiscopis; Rogerus Honedenus Annalium priori parte ad annum 1062 singularia quaeque commemorat et satis prolixe; et 1095 senatus Bravonius Vigorniensis monachus concinnavit epitome gestorum ejus, apud Surium tom. I, Polydor. Vergil. Histor. Anglic. lib. VIII, IX, X passim et honorifice sanctissimi antistitis meminit, nec non Matthaeus Paris historiae majoris anno 1088 et 1095, ubi prolixiorem texuit narrationem vitae et morum ejusdem. Thomas Walsinghamus, etsi de eo narrarit paucula, dicitur tamen deliria et praestigia in historiis reliquisse, non meo, sed Matthaei Parkeri pseudoarchiepiscopi Cantuariensis, et Anglo - Calviniani judicio; qui Walsinghamo conjungit Matthaeum Paridem in praefatione ad Historias Walsinghami, sua cura et opera Londini editas anno 1574. Et ne adversario me audacius imponere quis existimet, legat ipsissima ejus ad hanc sententiam. « Quis hodie, inquit, putat vel Dunstanum archiepiscopum, diabolum operi illius insidiantem naso suspensum tenuisse, vel Vulstanum Wigorniensem, juxta D. Eduardi sepulcrum, baculum marmoribus ita infixisse ut nec a Lanfranco, nec alio quocunque nisi solo Vulstano evelli posset? Ista omnia antiquitatis deliria cognoscere salus est adolescentulis. » Et post pauca, lectorem monens ait : « Nec antiquissimas istas patriae tuae historias prorsus rejicias, quoniam in illis falsa miracula produntur. »
 
 
-[0044C] {#pl.158.0044c}
+[44C] {#pl.158.44c}
 O hominem emunctae naris et lyncei visus, qui probe noverit purpuram juxta purpuram dijudicare, falsaque miracula a veris secernere! Utinam et adolescentulis, quorum saluti metuit, explanasset discrimen falsorum et germanorum miraculorum, ne pro sole amplecterentur nubem! Quid enim velit, profiteor me non tenere, nisi per falsa miracula, significet ea, quae ante verbis ejusdem descripsimus; in quibus si quidpiam falsitatis delitescat, solus ipse detexit : Si enim horum optimus judex planeque quod dici solet, ἡραχλέα λόγος apponatur Scriptura sancta (quam illi caeterisque Calvinitanis aut Protestantibus, non tamen nobis sufficere exploratum est) nihil tamen fuci aut mendacii arguetur. Nam, ut a sanctissimo Dunstano exordiamur, neminem fugit, sicut ad decipiendos primos parentes serpentis organo et malitia usus est diabolus, ita ad deliniendos quoslibet, potissimumque viros sanctitatis et pudicitiae studiosos assumere fallax mulieris spectrum. Jam vero si contrariorum contraria sunt consequentia, ut sunt, quis ibit inficias, cum Abraham bonos angelos virilem habentes speciem, exceperit hospitio, laverit, allocutus sit (Gen. XVIII); Lot quoque in hospitium suum compulerit (Gen. X); imo Jacob sit cum angelo luctatus (Gen. XXXII), plurimaque alia sacris litteris mandata homines cum bonis angelis virilem ostentantibus speciem egerant, non potuisse D. Dunstanum compresso naso detinere victum, vinctumque diabolum, si Jacob datum sit arctissime bonum angelum constringere. Ad Vulstanum festino, cujus praeclarum facinus, etsi meo nec praeconio nec patrocinio indigeat; saltem illatam breviter retorquebo calumniam, a qua inferenda non potui sacrilegam haeretico manum prohibere. In hoc igitur divino coelestique opere quid deprehendi aut delirii aut praestigii, forsan quod marmor eodem pene tempore et molle et durum fuerit. At quis, nisi divinarum litterarum expers, non videat esse sacris historiis simillimum? Exodi IX enumerantur aliquot plagae, quibus ultionum Deus percussit Aegyptum; iis tamen Gessen Aegypti regio fuit immunis. IV Reg. VI, idem ferrum eodem pene temporis momento fuit grave ut caderet in fundum aquae; leve, ut enatans sursum ascenderet. Daniel III, idem ignis, eodem tempore, et Nabuchodonosoris tortores incendit, et sanctos pueros in fornacem conjectos levissime quidem attigit, imo velut ros matutinus leviter perfudit. Ejusdem maris aquam et stabilem Christo, et Petro instabilem narrat Matth. XIV. Quid ergo his sanctae Scripturae locis obstat, marmor sepulcrale et mollitiem simul et duritiem praebuisse mollitiem, cum lituus pontificius defixus est, duritiem, cum aliquis praeter Vulstanum tentavit revellere? Has vero refutatiunculas ut lector facilius accipiat, brevi utriusque causam dico : Beatus Dunstanus aliquando quidpiam artificiosi operis cudens, vidit ex improviso diabolum puellari specie; qui et muliebri risu et procacibus verbis adorsus est virum Dei. Petulantior autem sermo hostem indicavit. Quamobrem de repente ignitis forcipibus nasum crispantem cachinnos tam fortiter corripuit Dunstanus ut horribilem ejulatum doloris inflicti testem diabolus daret. At si Parkero videatur id operis ridiculum propter novitatem, saltem persimile multa canitie venerandam quamdam conciliavit reverentiam. Illud ipsum de Appelle fabro ferrario Nitriensisque eremi incola referunt Histor. Lausiaca Palladii, cap. 60 ; Tripar. lib. VIII, cap. 1, et Sozom. lib. VI, cap. 28 ; D. Vulstanus anno 1078 adfuit synodo Londini habitae, in qua Willelmo rege agente, et Lanfranco jubente ob imperitiam (etsi aliter senatus Bravonius, Malmesber. et Matth. Paris loquantur) coactus est insignia episcopalia deponere. Et revera deposuit dicens : Honore et onere me indignum profiteor; verum a quo accepi, eidem reddo. Vix ea fatus erat cum se vestimenta pontificia exuit, et ad D. Eduardi monimentum profectus, tam alte pedum in lapidem infixit, ut nullius vi potuerit extrahi nisi ejus qui fixisset. Hoc miraculo et rex et Lanfrancus territi jusserunt ut resumens lituum, et poderem reinduens sacerdotio ab Eduardo collato potiretur. Ecce utriusque rei summarium; judicet lector quid insit delirii. Liberet quidem manifestius ostendere deliria illius scriptoris sic delirantis, ut caetera quaelibet praeclare gesta existimet deliria; verum minime licet. Nam extra chorum saltandum foret. Praeterquam quod idem illic pleraque alia enarret somnia (ut vocat) ad quae explicanda et pluribus paginis et vigiliis opus fuerit. Quoniam autem Dunstani superius et hic incidit cum Vulstano mentio, visum est operae pretium, aut potius necesse breviter haec discutere Porro cum Anselmus jam archiepiscopus factus scripserit ad Vulstanum, crassissimus error, qui in ejus Vitam Surii tom. I insertam irrepsit, facile deprehenditur, deprehensusque facilius potest emendari, scilicet quod obierit anno 1067 reclamantibus Thoma Walsinghamo in Hypodigmate Neustriae, Matth. Paris, Florentio, Wigorniensis Chron. pag. 462 (qui antea pag. 421 amplius de eo scribit) et Rogero Honedeno, nempe mortuum esse anno 1095. Quod certe necessarium est, cum alibi ostenderimus Anselmum sub finem anni 1093 consecratum fuisse archiepiscopum. Quo quidem argumento licet careremus, tamen alia pleraque in Anglorum historias relata coarguerent non esse hunc defuncti Vulstani annum. Et ex his quidem perspicuum est quando has ad Vulstanum litteras Anselmus dederit, nempe anno 1094 , cum superius ostenderimus Anselmum unctum fuisse sub finem anni 1093 , Vulstanum expirasse in initio 1095. Qui viderunt antecessorem meum venerabilis memoriae Lanfrancum. Anselmus quidem generatim dixit et asseruit, ex rumore populari, exercuisse Lanfrancum in villis Cantuariensis Ecclesiae, quidquid ad munia pontificia pertinet, Lanfrancus vero in epistola ad Stigandum Winloniae antistitem paulo subtilius rem hanc disserere videtur, inquiens : Clerici villarum nostrarum, qui in vestra dioecesi existunt, questi sunt nobis quod vestri archidiaconi repertis occasionibus pecunias exquisierunt, et a quibusdam jam acceperunt. Meminisse debet fraternitas vestra quia contra morem antecessorum nostrorum atque vestrorum nobis concessimus, eisque imperavimus quatenus ad synodos vestras irent, et ea, quae ad Christianae religionis notitiam prodesse possunt, sine interpellatione vel discussione aliqua a vobis audirent, si quae in ipsis culpae invenirentur, suspensa interim vindicta ad nostrum examen servarentur, et nobis vel in miserando, vel in ulciscendo obnoxii tenerentur. Mandamus itaque vobis ut male accepta sine dilatione reddi jubeatis, et ministris vestris, ne ulterius id praesumant, servandae charitatis studio prohibeatis. Nos vero presbyteris nostris, qui extra Cantiam constituti sunt, omnino praecipimus ne ad vestram vel alicujus episcopi synodum amplius cant, nec vobis, nec aliquibus ministris vestris pro qualibet culpa respondeant. Nos enim cum ad villas nostras veniemus, quales ipsi vel in moribus, vel in sui ordinis scientia sint, pastorali auctoritate vestigare debemus. Chrisma tantum a vobis accipiant et ea, quae antiquitus instituta sunt, pro chrismatis acceptione persolvant. Sicut namque ea quae antiquitus usque ad nostra tempora antecessores nostri habuerunt, solerti vigilantia cupimus illibata servare, ita aliis debita (quod absit!) aliqua usurpatione denegare nolumus. » Matris suae ms matri suae Ad nostram valeat ms ad defensionem nostram valeat Cum eodem ms collata Monachi in majori ms Monachi in matre Cum eodem ms collata Dominum Willelmum et per Austridum ms Domnum Willelmum fratrem nostrum per Ansfridum Quem erga ms quam erga Admonitionem quas ms admonitiones quas Cum eodem ms collata Bosoni. De hoc Bosone dicam quae offendi, licet brevius, ut fugiam pleraque a suo biographo memorata nullius aut perexigui fructus momenti, ut quae lectori molestas crearent moras. Sane quam dignus sit Boso longiori latiorique memoria, indicat mutuus, et plusquam phyladeus amor, quo Anselmus illum, et ille Anselmum redamaret. Quod etsi ex ejus non agnosceremus litteris, saltem honorificum ejus elogium, quod exstat apud Gemmet. lib. VIII hist. Ducum Northman. cap. 24 , etiam caeco indicaret. Rem igitur sui biographi ordiamur verbis : In diebus Willelmi regis, qui Anglos armis perdomuit, in pago Rothomagensi, fundo, vulgo Montiviliers au pays de Caux, monasterii villaris, Boso parentibus Haimerico et Lezelina genitus est, eorumque cura sit bonis artibus pietateque imbutus ut in mediis fluctibus mundi nihil prorsus immundum contraxerit, et ne contraheret ad Beccum sese contulit, mansitque ea potissimum de causa, quam exponit Eadmerus lib. I Vita D. Anselmi, cap. ultim., quamque hic et iterum in Chronic. Beccensi enodatam minime repetemus; pretereuntes quoque et illud quod de eo simul Anselmi elogia hinc transfusum est, prosecuturi Chronic. Beccens. paralipomena quae sic incipiunt : « Inter haec obeunte Baldrico priore, jubente Willelmo abbate successit ei in prioratu. Erat enim honorabilis vitae et multae prudentiae, humilitate conspicuus, spiritu consilii providus, fortitudine firmus, consolabatur desolatos, omnibus omnia factus. In quantum poterat unicuique subveniebat, benignus erat in exhortando, modestus in corripiendo, pauperibus dapsilis, hospitibus affabilis, fide firmus, spe in Deo certus, charitate diffusus, cum non haberet quod tribueret, monebat spem in Deo ponendam, asserebat in proximo subventionem Dei affore, nondum finem mundi venisse. Talia jocando dicebat, sed corde Deum suppliciter rogabat, qui persaepe illi secundum fidem suam subveniebat. Sapientiam, consilium, atque bonitatem animi ejus non solum subjecti, sed etiam principes terrae, episcopi et abbates, simulque religiosi et saeculares, multi comperientes, quasi thesaurum pretiosum, ac velut divinum oraculum admirabantur. Tanta ei inerat Dei gratia, et sic spiritus consilii in eo vigebat ut ad se venientibus causa consilii subtiliter et sufficienter ad inquisita respondebat. Per idem tempus mandavit rex Henricus Willelmo abbati ut priorem Becci Bosonem daret comiti Theobaldo nepoti suo ad faciendum abbatem in terra sua. Quod utrum amore an cordis rancore sine agrorum immissione rex petierit, ut inde Boso pelleretur de regione, incertum habemus. Audiens hoc abbas, contristatus est non modice, misitque ad regem, mandans et multum deprecans, ut Ecclesiae et sibi parceret, atque a tali jussione animum revocaret, prioremque sibi non tolleret. Jam enim abbas, senio et infirmitate confectus, viribus corporis destituebatur. Pacatus rex hac deprecatione, dimisit priorem. Cumque abbas Willelmus longa aegritudine confectus tam morti proximus videretur, duo Beccenses monachi accesserunt ad regem Henricum, qui tunc Becci et circa Beccum propter incursiones quorumdam, qui contra eum rebellaverant, morabatur, dicentes quia Boso, si succederet abbati Willelmo, (sicut conventus quaerebat) hominium, vel fidelitatis sacramentum nullo modo sibi faceret, ideoque alium, quem nominabant et laudabant, pro eo substituere deberet. Hoc agebant quia priorem nolebant habere abbatem. Verum cur illi infensi erant, nescimus. His auditis rex nimium efferatus est animo, et tunc quidem iram dissimulavit. Illi autem callide agentes, ignorante conventu contra regulam B. Benedicti sine eorum consensu volebant superponere sibi, eum hoc esse constat contra decreta Patrum, qui dixerunt, ut nemo invitus ordinetur, sed conventus Ecclesiae debet sibi secundum timorem Dei pastorem eligere. Sed haec calliditas malignantium, licet aliquantum conventum conturbaverit, tamen quod moliebatur efficere non valuit. Defuncto namque abbate Willelmo totus conventus elegit Bosonem. Omnes episcopi et abbates, clerus et populus, vicini et remotiores, qui eum noverant, hanc electionem laudabant, eumque summo honore dignum affirmabant. Itaque conventus, ut eis assentiretur, obnixe rogabat. Ille suae infirmitatis multas opponebat causas. Illi in terram prostrati deprecabantur; ille toto conamine negando reluctabatur. Perlata est res ad regem, at ille recordatus quod de hominio a duobus monachis audieret. sicut supra retulimus; erat enim inde nimis iratus. Interea Gaufridus Rothomagensis archiepiscopus vir prudens et honorandus, et Joannes Lexoviensis episcopus, qui ad curiam regis venerant; qui tunc obsidebat Bridoum castrum, quod contra eum tenebant homines comitis Mellenti, venerunt Beccum, et locuti sunt cum fratribus de eligendo abbate. Tunc in terram omnes prostrati (nam in capitulo sedebant) rogabant priorem, ut saepedictae electioni assensum praeberet et archiepiscopum, ut illum praecipiendo cogeret. Archiepiscopus admirans fratrum unanimitatem, laudavit eorum religiosam voluntatem, et erga priorem suum tantum amorem. Deinde conversus ad illum, monuit, rogavit, ad postremum praecepit per obedentiam ut acquiesceret voluntati fratrum; et contra ille asserebat hoc se non posse facere propter magnam corporis sui debilitatem, et alia quaedam gravia quasi peccata opponebat, quibus ad hoc indignum se esse dicebat. Esne monachus? Respondit velle esse. Tunc archiepiscopus : Revera, inquit, si viginti homines occidisses, non te dimitterem; quandoquidem tantum ac talem erga te video affectum. Nunquam, ait, hominem occidi. Tunc compulsus est aperire quod latebat, et accipiens archiepiscopum cum episcopis seorsum, dixit papam sibi interdixisse ne unquam laicae personae hominium faceret; et ideo istam obedientiam non audebat suscipere, ne cogeretur, aut prohibitionis apostolicae transgressor existere, aut regem offendere. Archiepiscopus, cum audisset, sapienter tulit; Lexoviensis vero episcopus graviter accepit quia prior Becci dedignabatur facere quod ipsi et omnes praelati Northmanniae faciebant antiquo more patriae. Archiepiscopus praeterea Beccenses juvabat quantum poterat apud regem, loquens cum ipsis et pro ipsis, et sine ipsis. Quadam die cum de hac re loqueretur cum rege, dixit ei rex : Nec mihi faciet hominium, nec vobis professionem. At vero paulo post mitior factus rex duobus Beccensibus forte occurrentibus consuluit ut generali quapiam obtestatione id negotii Deo commendarent. Nec frustra, rex etenim postea jussit priorem venire Rothomagum, ubi ei regimen solo verbo dedit; rogavit praeterea pro duobus monachis, quos electioni ejus fuisse contrarios diximus, ne illis obesset, quod contra eum sensissent. Non erat apud illum gravis labor indulgere delinquenti. Archiepiscopus videns regem tam libere quod petebatur fecisse, sicut promiserat, voluit honorabiliter facere quod de hac re ad se pertinebat. Venit ergo ad festivitatem Pentecostes, et ad tertiam, quando cantor incoepit Veni, Creator Spiritus, ingressus chorum archiepiscopus cum honore misit illum in sedem abbatis. Deinde in octavis Pentecostes jussus perrexit ad benedictionem. Verumtamen ante missam locutus cum archiepiscopo, rogavit ne se cogeret ad professionem quam nullo modo facere vellet, quia, si faceret, magnum scandalum in monasterio generaret. Ad haec archiepiscopus : Sine, ait, bene erit. Cumque tempus missae advenisset, oblatus est ad benedicendum. Tunc archiepiscopus stans sacris altaribus, interrogabat eum juxta morem, donec ad illud ventum est, ut diceret : Vis obediens esse huic Ecclesiae et mihi, et successoribus meis? At ille : Volo. Tunc coeperunt aliqui de circum stantibus clericis urgere ut diceret : profiteor. At ille iterum dixit : Volo. Atque cum instarent, ut profiteor responderet, dixit tertio : Volo et ex corde volo. Tunc Joannes sanctae Romanae Ecclesiae legatus, qui ibi forte aderat, non auditis, inquit, quod dicit : Quid amplius vultis? Sicque archiepiscopus benedixit eum. Altera die abbas reversus est Beccum. Conventus vero sacris vestibus indutus ordinata processione exivit obviam venienti. At ille occurrit humiliter nudis licet infirmus, et susceptus est cum gaudio. » Tantum Chronic. Beccense quaedam alia Latiniosiori contexens oratione, inter quae illud praeterire religio videbatur, nempe quod cum aliquis nuntiasset minime expleri quae jussisset, respondit : Saepe mandata Dei praeterimus, et sustinet, quanto magis nos pati debemus, si nostra contemnantur jussa? Tandem post diuturnos pedum, capitis, viscerumque dolores, caecitatem aliquot annis aequanimiter toleratam, acerbissimos momentaneosque cruciatus ex paralyseos accessione, venit ad mortis limen, ubi praemunitus ecclesiasticorum sacramentorum robore, fratribus alternatim poenitentiales concinnentibus psalmos ad illam civitatem, in cujus plateis, juxta Tobiae vaticinium, alleluia cantatur (Tob. XIII, 22 ), migravit die festo D. Joannis Baptistae, anno Christi 1136 , suae aetatis LXXI, regiminis XII et XXII dierum. Cadaver autem in laevam Herluini humatum est in area capitulari, cum hoc impolitiori elogio Moribus ornatus pastor fuit hic tumulatus Ingenio clarus, sobrius atque pius. Exstitit et mitis, prudens, ad tristia fortis. Nam, donec vixit, multa flagella tulit. Consilio pollens, multis fuit ipse levamen, Solamen miseris, subsidiumque piis Abbas bis senis hic quartus praefuit annis Coenobii Becci forma decusque gregis. Mundi contemptor, verae virtutis amator Christo devotum praebuit obsequium. Annos transierat Pater hic jam septuaginta Cum mortem subiit, qui cinis hic modo fit. Dum sol octavum sub Cancro tendit ad ortum Tristibus hunc nobis ultima sors rapuit Ortus Baptistae colitur, dum deficit iste, Boso fuit dictus : cui Deus esto pius! Mortuus autem Boso reliquit suae doctrinae haeredem epistolam ad quempiam medicum, de monachorum professione blaterantem, ut liquet ex ipsius epistolae textu, quam in ms. Beccensi repertam, ne ab edaci ederetur tempore, huc transtuli his exordientem verbis, Boso, etc. Filium fratrem tuum ms filium meum fratrem tuum Rodulfo. Radulfum habent universi codices impressi, duaeque nomenclaturae archiepiscoporum Cantuariensium ms. in nostra bibliotheca, quorum una Radulfum connumerans, praeter nomen haec habet amplius. « Anno Domini ab Incarnatione 1089 Robertus primus monasterii Sagiensis abbas, vir bonus et simplex, mense januario in lectum cecidit, et perceptis Dominicis sacramentis XIII Kalend. Febr. de saeculo migravit. Cui Radulfus Seisfredi de Scurris filius, ejusdem coenobii monachus in regimine successit. Hic litteris admodum fuit imbutus, eloquens, et jucundus, ideoque amabilis omnibus. In juventute de illustri familia monachilem ad conversationem venit, et decem annis in monasterio per diversorum gradus officiorum humiliter ministravit. Undecimo tandem anno abbatiae curam, jubente et consecrante Girardo Sagiensi praesule suscepit, et sexdecim annis inter saevos bellorum turbines strenue rexit, Deique fretus auxilio pro temporis opportunitate res ecclesiae diligenter auxit, et deinde Roberti Belesinensis saevitia nimis imminente in Angliam confugit. Quem rex Henricus honorifice secum detinuit, et post Gondulfum praesulem Rofensi episcopio praefecit. Inde post aliquot annos promotus, venerabili Anselmo archipraesuli successit, et novem annis Doroberniae metropoli praefuit. Hic Radulfus tempore papae Paschalis ad regem in Neustriam venit, et inde Romam, licet jam tumore pedum infirmaretur proficisci coepit. Auditis de occasu papae rumoribus, legatos Romam destinavit. Ipse vero Rothomagum remeavit et fere tribus annis in Northmannia deguit. Ibi quondam dum moraretur, in translatione sancti Benedicti finita missa, dum exueretur vestimentis, acuta passione subito percussus obmutuit, et post aliquot dies loqui coepit, sed non plene. Duobus annis paralysi aegrotavit, et vehiculo delatus ad sedem suam inter suorum manus decubuit. Anno ab Incarnatione Domini 1123, Radulfus archiepiscopus, XIII Kalend. Novemb., Cantuariae obiit, cui Guillelmus Curbulensis canonic. regular. post aliquot annos successit. » Huc usque Cod. Victoriani narratiuncula de Radulfo, in qua unum observavi, quod lectorem moneam, scilicet de anno mortis ejusdem, quem esse 1122 dicunt una voce Malmesb. Honed. et Matth. Paris. Et librarii incuria suspicor esse additum tertium, ut quemadmodum legerat XIII Kalend. ita festinans scripserit ann. 1123, ut facilius et citius obtineret pallium. Est Ivon Carn. epist. 252 ad Paschal. pap. Monasterium vero Sagiense cui Radulfus praefectus fuit, opinor illud esse, quod Gemmet. lib. VII, cap. 22 , testatur positum fuisse D. Martino in suburbanis Sagiensibus a Rogerio Mongomerio Roberti Belesinensis (cujus supra memoria facta est) patre, tempore Willelmi Nothi ducis Northmanniae ; ad cujus exemplum (is enim D. Stephani nomine Cadomi exstruendum curaverat coenobium) universi Northmanniae reguli sese composuerunt, et sancta quaedam aemulatione plurimas excitavere Ecclesias, quas perstringit Gemmet. adhuc Sagiensis abbas. Eadmer. quoque meminit lib. I Vitae Anselmi. Cum praedicto ms. collata. Sanctitatem ut ms sanctitatem vestram ut Accepissem ms accepisset Occasionem contra me ms occasiones adversum me Sustinuit usque ms sustinui usque Videret fateri ms viderer fateri Debet placitandum ms debet ad placitandum Aut ostensa ms aut approbetis aut ostensa Eum Lanfrancus ms eum Archiepiscopus Lanfrancus Requiro juste ms requiro, cum possum; juste Cum eodem ms collata Deo dilectio ms Deo nostra dilectio Dominus Ermerna ms Domnus Ermerus Et baculus mss et bajulus Codicibus ms cordibus Cum eodem ms collata. Fraterna charitas ms fraterna vestra charitas Cordis esset ms cordis est et Occasione equitandi ms occasiones equitandi Voluntatem et ms voluntates et Cum duobus praedictis Exemplaribus mss in uno Codice Ef. 20 compactis collata. Quanto autem mss Quanto enim Utique fratribus mss utique terribilis Flandriam praesenti mittimus mss Flandriam latores praesentium mittimus Cum uno ex praefatis Exemplaribus ms collata In Ecclesia ms in Christi Ecclesia Qui modica despicit, paulatim decidit. Eamdem sententiam iisdem prorsus verbis Anselmi inculcat ep. 20 hujus libri. Pro verbo despicit, excusa Biblia et sex ms. nostra, habent spernit; sed cum vox sit synonyma, rei non pervertit intellectum. Significantur etenim ad virtutis cyclopaediam esse pernecessariam erratulorum fugam leviorumque praeceptorum diligentissimam observantiam, ut passim et crebro Anselm. commonet, caeterique Patres, nempe D. Chrysost. homil. 27 in Matth., et is ad populum Anthioch. Hieron. ad Rusticum monachum, et Eustachiam de custodia virginitatis, Gregor. Nazianzen. orat. 1 in Julianum, D. Ephrem. tom. II tract. De intemperantia ab his verbis : Vae, illis, qui minimis levissimisque, etc., et Paraenesi tom. XXIX S. Caesarius Arelat. serm. 8. Rursusque noster Anselm. apud Eadmerum lib. I, similitudine sumpta ex vinario, cujus rimae, quantumvis tenues, si non obturentur, confestim aquam totam emittant, unde piscium consequetur interitus. Leonius canonicus noster poeta non contemnendus, qui ante 400 annos parabat heroicum carmen in universa Biblia, sed mors praeveniens jamjam scribentis manum obstupefecit et compescuit. Quam ob causam reliquit tantum libros duodecim finitos in historia Ruth. Is, inquam praeter haec et alia poemata, illud reperi ad rem praesentem, cui titulo est : Quod non sunt negligenda venialia. Carmen sequitur hujusmodi : Qui bene cuncta fugis gravioris crimina noxae, Hoc age ne culpa sub leviore cadas. Culpa gravis, semper levium contemptus habetur : Parvaque quae fuerant, crimina magna facit. Quid vitasse lutum juvat, ut mergaris arena : Forte lutum fetet; non minus illa necat. Sic timidus frustra maris alta pericula fugit Quem necat in tuto fluminis unda vado. Nec satis est gressu foveas vitare patentes, Decipit incautos et via plana pedes. Ut bene, quae sese produnt incommoda, vites, Utilium specie noxia multa latent. Hactenus decastichon, quod antehac in vulgus non exierat, ut caetera sui auctoris poemata, inter quae vidi litteras, unas ad Adrianum IV, alteras ad Alexandrum III, summos pontifices. Eo quoque loci spectant Plutarchi duo ultima capitula ejus tractatus, quem in cripsit : Quomodo videre quis possit an in virtute promovcat. Osmundo episcopo. Sarisberiensi vel Salisberiensi. Ante hunc reliqui episcopi vocabantur Schireburnienses a Schireburnia in Anglia Westsaxonica, vico ignobili, et inamoeno. Unde mirum est tandiu illic episcopos sedisse. Tandem 1075 , synodus auctore Lanfranco Londini est habita, in qua, ut testantur acta ejusdem epistolis Lanfranci admista, et decretis summorum pontificum, Damasi videlicet et Leonis, nec non ex conciliis Sardicensi atque Laodicensi, in quibus prohibetur episcopales sedes in villis existere, concessum est regis munificentia, et synodali auctoritate praefatis tribus episcopis de villis transire ad civitates; Hermanno de Syraburnia ad Serisberiam, etc. Vulgaris autem codicum impressorum lectio habet Sarisberiam et Schereburniam; tabulae quoque Sarisberiensium episcoporum in bibliotheca Sancti Victoris Parisiensis. Hermanus igitur mox ut sedem invexit Sarisberiam, inchoavit ecclesiam primariam, cujus opus mors praeveniens remorata est. Osmundus autem successor operi inchoato colophonem imposuit, ut notavit Malmesberiensis lib. II De gestis pontificum Anglorum. Caeterum juxta Sarisberiam positum est coenobium Wiltoniense ad Wilen flumen in vico non exiguo, cui nomen Wiltuna, a quo et Wiltoniensis Parthemo ut sedem, ita et nomen traxit; originem vero ab Edgaro rege, qui illuc introductis monialibus Benedictinis antistitam praeposuit filiam suam, nomine Editham, anno 974 , ut Lilio placet. Sero quidem, sed non importune (virorum enim sanctorum quolibet tempore memoria solet esse opportuna) in mentem venit adnotare quae D. Antonin. scriptis dedit III part. histor. 24 , cap. 12 ; nempe hunc Osmundum (quem Osimundum nuncupat) ob sanctitatis famam, et miraculorum frequentiam in divos relatum fuisse a Calixto III papa, anno 1457, officiumque praescriptum, in ejus memoriam fiendum nomine unius confessoris episcopi. Quae quidem Osmundi apotheosis a Gegorio IX fuerat tentata, sed insurgentibus variis in Ecclesiam tempestatibus prorogata, donce sereniori die illucescente tam sanctum inscriptionis opus fieri posset religiosus et prudentius. Antonino erat in votis illic attexere epitoma mirabilium, sancti Osmundi precibus et meritis gestorum, sed abstinuit, cum taedii vitandi ergo, tum quod libellum id argumenti continentem jusserit in Ecclesiae Sarisberiensis tabulario servari ; ad quem mittit lectorem cupidum historiae ecclesiasticae. Praeter Antonin. hujus quoque apotheoseos meminere Polyd. Virgil. lib. XXIII histor. Anglor. et ante illum, Matth. Palmer. Pisanus, Petrus a Natalibus lib XII, cap 22 , Schedel. 6 aetate sui registri, Chronic. Bergom. lib. XV, supplement. Chronic. Sabellic. lib. VI, Eadmer. 10, Platina in Calixto III. Sed in his quinque posterioribus mire variata est orthographia, ita ut pro Osmundo, legas Hosimundum, Edimundum, Eadimundum, vel Edmundum. Nec est quod quis Sabell., Plat., Bergomens., Schedel., putet intelligendos de sanctis Edmundo rege aut archiepiscopo, cum ille longe ante, hic vero coelitum numero fuerit ascriptus anno 1246, testibus Walsingh. in Neustria, et Matth. Paris, aut 1248, ut notat Molan. in addit. Usuard. prid. Non. Decemb. His plura refert Malmesb. in episcopis Sarisberiensibus, interumque Polydor. lib. IX, pauca quidem, sed optima et praeclara. Migravit tandem ad superos sanctissimus pontifex anno 1099 , episcopatus sui XXIV, Sarisberiae sepultus (consentientibus Henrico Huntidon. lib. VII, et Matth. Parisio) prid. Non. Decemb. ut Baron. post Molanum advertit. Quibus, haecce exciderant, collecta hic reposuimus. Cum eodem ms. collata Saepe multum ms. saepe multumque Episcopi ms. Episcopi vestri Cum eodem ms. collata Ecclesiae ms. Ecclesiae nostrae Cum eodem ms. collata et cum Edit. Goth. et Col. 1573 Quid placeat Edit. quid magis placeat Quiete Edit. in quiete Illegatione Edit. alligatione Cum eodem ms collata Sunt humilitate Edit. Pic. sunt superent humilitate In quantum ms in qua quantum Ea illo ms ea illos Cum eodem ms collata Aliquo loco ms aliquo in loco De causa ms de causis Laudabile ms valde laudabile Efficiemus ms efficeremus Et ejus .. produceretur ms ut ejus .. perduceretur Abbatem N. ms. Abbatem H. Cum eodem ms. collata. Cantuariensi ms Cantuariensis Summum ms summum Pontificem Non vos Edit. Pic. non nos Quaeritis cur ms quaeritis a me cur Ideo vos offendisse ms ideo non offendisse Mundo nata ms modo nata Indicium eos ms judicium eos
 
 
-[0067D] {#pl.158.0067d}
+[67D] {#pl.158.67d}
 Pallium quod archiepiscopus Cantuariae solet habere, mihi per vestram charitatem, etc. misit. Pallii ad se transmissi rursus meminit in sequenti epistola, Urbanoque gratias scribit eo nomine, qui ut honorificentissime misit (erat enim luculo inclusum argenteo) sic Anselmus devotissime, juxta ac lautissime excepit, nam Walero legato id deferente obviam ivit pontificia indutus vestimenta et nudato pede. Sacrum autem insigne depositum in altare suscepit et humeris composuit, sicque diurna illa decoratus stola rem sacram peregit Dominico die quarto Idus Junias anno 1095 (hunc enim Florentius Vigorniensis, et Honedenus notarunt) et reliquos astantes illud osculatos fuisse pro reverentia sancti Petri. Quem ritum, quia cognoscere operae pretium existimavi, lubult observare. Pallii autem archiepiscopalis formam, aliaque scitu non indigna describit Onufrius in Explicatione vocum ecclesiasticarum, et Joan. Durantus lib. II De ritibus Ecclesiae, cap. 9 , num. 41 , 42 et caeteris. Quid autem mysterii contineat, Jarlandus Chrysopolitanus lib. V sui operis (quod Candelam nuncupavit) docet ex epistola Leonis papae in hane sententiam : « Archiepiscopo pallii honor decernitur, ut purpureo crucis ejusdem vestimenti signaculo a tergo et pectore depicto demonstret populo signaculum redemptionis nostrae, et pia cogitet mente de passione Redemptoris dicens : Mihi autem absit gloriari, nisi in cruce Domini nostri Jesu Christi (Gal. VI, 13 ). » Leoni conjunxerat Amalarium. Verum quia et hunc noster Hugo est imitatus lib. I De officiis ecclesiasticis, cap. ultim., ubi vice auctarii interpretatur spinulas ejusdem pallii missi, praeterquam quod rursus de illo agat lib II De sacramentis, cap. 16 , parte quarta. Paschalis secundus scribens ad Guidonem Viennae Galliarum archiepiscopum singulare quodpiam mysterium advertit a superioribus incogitatum. « Pallio ad missarum tantummodo solemnia illis solummodo diebus uti fraternitas tua meminerit, qui tuis praedecessoribus Romanae auctoritate Ecclesiae concessi sunt; cujus te volumus per omnia gremium conservare. Hujus enim indumenti honor humilitas atque justitia est. Tota ergo mente fraternitas tua se exhibere festinet in prosperis humilem, et in adversis (si quando adveniunt) inveniatur cum justitia erecta, amica bonis, perversis contraria, nullius unquam faciem pro veritate loquente tremens, misericordiae operibus juxta virtutem substantiae insistens et tamen supra virtutem insistere cupiens, infirmis compatiens, bene valentibus congaudens, de alienis gaudiis tanquam de propriis exsultans, in corrigendis vitiis pie saeviens. in fovendis virtutibus auditorum animos demulcens, in ira judicium sine ira tenens, in tranquillitate severitatis justae censuram non deserens. Haec, frater charissime, pallii dignitas; quam si sollicite servaveris, quod foris accepisse ostenderis, intus habebis. » Sic Paschalis in epist. quam Floriacensis Bibliotheca exhibet integram lecturienti. Peculiariter, quandoquidem ita tulit sermo, notabimus, Lanfranco collata fuisse duo pallia, ut ipsemet scribens Alexander III commemorat epist. 3. « Nunquam, inquit, res quaelibet de arca pectoris mei ejicere quavis occasione poterit inauditam illam humanitatem, quam mihi extremo hominum, tantis indigno honoribus Romae exhibuistis, quodque duo pallia, unum de altari ex more, et alterum quo sanctitas vestra missas celebrare consueverat, ad ostendendam circa me benevolentiam vestram mihi impendistis. » Post Lanfrancum id prodiderunt Chron. Beccens. ms. in ejus gestis, et Willelm. Malmesb. lib. III De pontif. Anglis. Caetero de honore, petitione et usu pallii tota est centesima Gratiani distinctio, ex cujus 1 can. cum praecipiatur metropolitanum fidem suam exponere tribus a consecratione mensibus, et ab Ecclesia Romana pallium postulare, merito Roger. Honed. suspectus videtur parum fideliter notati anni, quo Anselmus pallium receperit. Cum enim testimonio suo Anselmus fuerit sublectus et inauguratus pontifex anno 1093 , mihi profecto non fit verisimile eum juris ecclesiastici non inscitum recepisse pallium sesqui anno post consecrationem. Unde seipsum quodammodo damnans, dolensque quod per Anglici regis malignam pervicaciam non daretur aut prorogaretur facultas eundi Romam, dicebat supra ad calcem epist. 24 . Si Metropolitanus episcopus per totum primum annum, nec papam viventem, nec pallium requiro, juste ab ipso honore removendus sunt. Qua de causa Matthaeus Paris exactius supputavit hanc receptionem anno 1094 in Historia majore. Confirmare ms infirmare Utique ms utique nescio Cum eodem ms. collata. Sed tandiu id .. quandiu ms sed quandiu id .. tandiu Ruero ms fuero Miseriae ms miseriae meae Supplico ms humiliter supplico Cum eodem ms collata. Ad oves ms ad ovile Orbatum ms oneratum Superexaltet judicium ms superexultet judicio Cum eodem ms collata In intimis ms in intimis cordis mei Enim praelati ms enim subditi praelati Cum eodem ms collata Vestra Deo ms vestrae sublimationis Deo Rediturum ms Lugdunum rediturum Veni; scitis ms veni, ut scitis Debilis quam habilis ms debens quam habens Lugdunensem ejus ms Lugdunensem detentus ejus Requirere. Quaerunt etc. ms requirere. Quod satis patet quam noxium exemplum sit posteris et execrabile. Quaerunt etc. Contemneretur ms contemneretur et in derisum converteretur Authoritas vestrae prudentiae ms authoritatis vestrae prudentiae Ecclesiam ms Ecclesiam suam Cum eodem ms collata Per mortem ms pro morte Cum eodem ms collata Ego dilectissimi ms ergo dilectissimi Cum eodem ms collata Domino et Patri reverendo Paschali ms Domino reverendo et Patri diligendo Paschali Vestras responsum quod illi sufficeret ms Vestras respondistis, mihi vero minime : sed quoniam illi responsum quod illi sufficeret Collata cum eodem ms et cum Edit. Got. et Col. 1573 Qui suos ms et Edit. qui vos Semper praevenire ms et Edit. semper nos praevenire In virtutem vultis ms et Edit. in virtutem et de profectu ad profectum vultis Perducitur. Abbati, etc. ms et edit. Perducitur. Pensate quia si homo per unam solam inobedientiam in tantam miseriam quam patimur in hoc mundo projectus est quantum debeamus eam horrere, et obedientiae bono studere. In obedientia totus vigor bene vivendi construitur, in ejus negligentia destruitur. Abbati, etc. Voluntate exhibete ms et Edit. voluntate per omnia exhibere quam sic ms et edit. quam dilectionem sic Secundum quod ms et Edit. secundum donum quod Cum eodem ms collata Vapulat deest in ms Quid non ita? sicut ms Quod non ita est sicut Regale. Illud ms regale est : illud Monachicum. Alterum ex ms Monachicum est. Alterum est ex Lenius est ms levius est Alterius jussione ms alterius hominis jussione Ergo qui se humiliat exaltabitur. Quod ms ergo si qui se humiliat exaltabitur, qui se magis humiliat, magis exaltabitur. Quod Appellationem ms vapulationem Cum eodem ms collata Diacono ms Archidiacono Eatis ad Rumesei, et dicatis, etc. Haud levi, fuit labori hic locus fateor. Nam cum inter legendos script. Anglos occurreret passim Rameseia, Ramesiensisque, et in ea degentes monachi, stabam dubius, videns in hac epist. expressum nomen abbatissae. Tabulae vero Lincolniensis ecclesiae ms. in nostra bibliotheca injectum exemere scrupulum in pauculis. Aluvinus consul eo tempore abbatiam Remesetae intra paludes fixit. Quod autem hae tribuant fundationem Ramesiensis coenobii Aluvino consu i ita video accipiendum, quia ille plurimum operae et opum suarum largitus sit ad id operis. Reliqui enim scriptores, ut Malmesber. lib. IV De Pont. Angl. Honed. et Polyd., et Lilius in Chron. ad annum 971 praedicant sanctum Oswaldum Eboraci antistitem, hujus monasterii primarium et praecipuum institutorem. Malmesber. tamen et Honed. Annal. part. I, anno 971 , fatentur communibus utriusque ope et opibus ecclesiam fuisse conditam. In Honedeno autem, quem Aluvinum scriptae tabulae Lincolnienses vocavere Etheluvium; in Malmesb. Egeluvinus appellatur. Rumesei vero de quo Anselmus hoc in loco, est partheno dioeceseos Wintoniensis, excitatus ab Eduardo rege, ut Honedenus testatur hisce verbis : « Anno 967 rex Anglorum pacificus Edgarus in monasterio Rumeseie ( non Rameseie, ut corrupte impressi libri habent ) quod avus rex Eduardus senior construxerat, sanctimoniales collocavit : sanctamque Mervinam super eas abbatissam constituit. » Malmesb. etiam lib. II de P. A. recensens coenobia Wintoniensis dioeceseos, ejus meminit et Rumeseiam vocat, discrepans ab Honedeno, quod Edgarum non Eduardum conditorem asserat. Locorum igitur, temporum et fundatorum varietas aperte distinguunt haec duo coenobia, quib. littera u in a mutata, idem prorsus est nomen. Caeterum homo ille, quorumdam opinione sanctus, a cujus cultu et honore Anselmus praecipit Rumesienses virgines abstinere, est Valdeosus, Valtheofus, Valdefus seu Veldeofus, comes nobilissimus, quem Guillelmus Nothus ob levissimam conjurationis suspicionem capite damnavit. Innocentiam vero ejus multa eaque praeclara miracula significarunt, testib. Malm. l. IV De pont. Angl. et Walsing. in Hypod. Neust. ad an. 1075 . Rumesiensis igitur antistita vel alicujus miraculi permota rumusculo, aut iniqua comitis nece, publicas fundebat preces, votaque nuncupabatur ei quem nondum Ecclesia in divos retulisset. Quamobrem Anselmus merito praecipit eam cessare; neque enim publici sanctorum honores pendent ex ferventiori cujusl bet zelo, sed apostolicae sedis et Ecclesiae catholicae judicio, licet in synodo Pondini, habita an. 1102 , eam ob rem id promulgarit edictum, quod Malm. retuiit l. I De pont. Angl. in hanc sententiam : « Ne quis temeraria novitate corporibus mortuorum aut fontib. aut aliis rebus (quae contigisse novimus) sine episcopali auctoritate reverentiam sanctitatis exhibeat. » Quo interdicto voluit Anselmus compescere subitaneas quasdam plebeculae superstitiones, ex immaturieri pietate genitas, non laudabilem et antiquam Ecclesiae Romanae consuetudinem in apotheosibus servari solitam aspernari. Dominae Abbatissae ms. Domnae Abbatissae Episcopi et vestra ms Episcopi Wintoniensis et vestra Quem quidem ms quem quidam Collata cum eodem ms Ut nullus hoc ms nullius hoc sed male Consenserimus ms consensimus Nullus hoc ms nulla notandum hoc Collata cum eodem ms et cum ms S. Audoeni Rothomag.
 
 
-[0083D] {#pl.158.0083d}
+[83D] {#pl.158.83d}
 Hildebertus. Robertus Cenalis lib. I De re Gallica, perioche 6, scribit Gildebertus; Guillelm. Gemmet. lib. VI Histor. ducum Norman., cap. 10, Idebertus, alii Ildeberdus; quam postremam, hujusque epist. scriptionem promiscue habent mss. codices; excusi autem Hildebertus, sed et in ejusdem Gestis (quae impetravi a V. priore Tuffero, coenobita S. Vincentii Cenomanensis) utramque vicissim reperi. Haeccine vero Gesta, ne diutius lateant posteros, addemus hic : « Venerabilis Hildebertus ex Laverdinensi castro mediocribus, sed tamen honestis ortus parentibus a Domino Hoelo [alias Boello] Cenomanensi episcopo factus magister scholarum, deinde archidiaconus, et post decessum domini Hoeli in ejus loco est substitutus. Hic itaque moribus placidus et modestus, primo initio sui episcopatus satagebat restaurare ea quae antecessorum suorum negligentia vel destructa vel amissa fuerant, infatigabili studio. Continuo namque domum capituli a fundamentis coepit construere, et undique vitreis illustravit, et forniceo opere supertegere curavit. Eodem namque tempore bellum gravissimum exortum est inter Henricum I Anglorum regem, et Heliam comitem Cenomanensem, eo quod ipse rex episcopatum calumniabatur, ideoque ordinationi episcopi moliebatur obsistere. Cum autem audisset ordinatum esse, manifestis bellorum incursibus patefecit. Cujus inceptis comes Helias coepit resistere. Quo comperto, Fulco, comes Andegavensis in civitatem advenit, et consensu civium in munitionibus civitatis custodiam posuit, ibique relicto filio suo ad alia properavit. Interea rex Anglorum videns civitatem sui principis praesidio destitutam, huc accessit; ad Colonias accedit; consedit urbem exercitu magno, postea cremavit Coloniam. Rex autem, videns se esse illusum, cum exercitu suo discessit. Cives autem, cum ad pugnam se praeparassent, comperta regis fuga, ad urbem sunt reversi. Quo audito comes Helias, timens ne Fulco comes Andegavensis proscriptioni ejus intenderet, mandavit ad se episcopum Hildebertum, et quosdam ex primoribus civitatis, et cum eis coepit excogitare quibus modis civitatem regi traderent, ipsumque a vinculis liberarent. Erat enim ipse comes Helias in vinculis regis Anglorum : timebat enim ne comes Fulco, regiis muneribus deceptus, cum eo pacem faceret, et tradita civitate ipse perpetuo damnaretur. Episcopus autem, ejus angustias miseratus, cum eo de ejus liberatione est collocutus. Ipse vero rex paulo post liberum et quietum abire permisit. Rex autem capta civitate, et munitionibus impositis, in Angliam transfretavit.
 
 
-[0085B] {#pl.158.0085b}
+[85B] {#pl.158.85b}
 « Quidam autem ex clericis, invidentes promotioni episcopi, et dolos insidiantes, accusaverunt eum apud regem Angliae, dicentes eum fuisse conscium proditionis, quando comes Helias occupavit civitatem consentientibus omnibus. Unde rex suspectum habens Hildebertum, instanter ab eo exigebat ut turres ecclesiae dirui praeciperet (quibus dicebat sibi damnum illatum fuisse) antequam in Angliam transfretaret. Et ut turres dirueret, obtulit pontifici maximum pondus auri et argenti ad aedificationem sepulcri beati Juliani, ut dicebat. Quod ad ignominiam fieri videns episcopus, consilio accepto ad suam reversus est Ecclesiam. Primum detulit plane duo cymbala pretiosa, et optimam cappam de pallio, et duas pelves argenteas, cum aliis multis ornamentis. Interea praesul de praecepto regis valde anxius, de urbis incendio, de domorum suarum destructione, de civium expulsione, de clericorum dispersione moestissimus, Dei omnipotentis clementiam jugiter precabatur, ut ab Ecclesia et populo iram indignationis dignaretur avertere. Misertus autem Dominus afflictionis illius, indignationem suam, ultra quam sperari poterat, mitigavit, et facies inimicorum ejus confusione et ignominia replevit, ut canticum eorum verteretur in luctum, et organum eorum in vocem flentium. Nam dum quodam die in silvam rex venandi gratia perrexisset, ab uno ex suis militibus (qui secum erant) sagitta percussus interiit. Pacata civitate et hostibus fugatis, Hildebertus Romam proficiscitur, quem Paschalis secundus papa recepit attentius. Deinde illi in Siciliam Apuliamque progresso, universi quasi angelo Dei honorem exhibebant.
 
 
-[0086B] {#pl.158.0086b}
+[86B] {#pl.158.86b}
 « Rogerius autem, dux Siciliae, audita fama et scientia praesulis, illum in maximo honore et reverentia suscepit, et dedit ei idem Rogerius centum uncias auri ad faciendum opus beati Juliani, et ad victum canonicorum decem libras monetae dedit. Postea vero idem episcopus ad Cenomanicam rediit provinciam. Eodem tempore comes Helias liberalis lectum in quo beati Juliani beata membra requiescebant auro decoravit et argento.
 « Deinde anno Domini 1120 ad dedicationem ecclesiae accelerans, multa ibi necessaria ministrans, in octavo die Paschae Hildebertus consecravit eam in honore et nomine sanctae et gloriosae Virginis Mariae, et beatorum martyrum Gervasii et Protasii, ac piissimi Juliani. Postea vero fecit ex proprio suo duas casas auro et argento pulcherrime circumtectas, in quibus reliquias sanctorum Tutilii et Victoris et Innocentii, et sanctae Tenestinae et Odae, et sancti Hilarii presbyteri, solemniter consignavit.
 
 
-[0086C] {#pl.158.0086c}
+[86C] {#pl.158.86c}
 « Post aliquantum temporis Guillebertus Turonensis archiepiscopus moritur, et in sede et in loco illius Hildebertus Cenomanensis episcopus apicem est sortitus, concedente Ludovico Grosso Francorum rege. Anno Domini 1129 .
 « Tandem vero XV Kalend. Januar., id est XVIII Decemb., anno Domini 1136 , in senectute bona obdormivit in Domino, et sepultus est Turonis in ecclesia Sancti Mauritii; rexitque Ecclesiam Turonensem annis septem, et mensibus sex, et Ecclesiam Cenomanensem annis XXII, et fuit vita ejus quasi LXXX annorum. » Hucusque schedula mihi transmissa.
 In quam unum et alterum observare me compellit historicae veritatis amor. Arnoldus Wion. lib. II sui Ligni vitae, cap. 39 , ex Chronic. Cluniacensi ms. refert eum fuisse monachum Cluniacensem, cum tamen haec narratiuncula brevi commemorans Hildeberti cunas, dicat illum egisse postea scholarcham et archidiaconum, et ante audivisse Berengarium praeceptorem, Guillelm. Malmesberiens. caeterique historici, ad quam vitae Hildeberti partem ejus monachatus reduci possit non video.
 
 
-[0087C] {#pl.158.0087c}
+[87C] {#pl.158.87c}
 Praeterea monachus (ut Jacobus de Graflis monachus Cassin. notat parte II Decisionum aurear., lib. III, cap. 20 ) nequit promoveri ad dignitates Ecclesiarum, quae sint diversae professionis et habitus. Ecclesiam vero Cenomanensem tum (nec non hodieque) clericos canonicos habuisse liquet ex superioribus. Imo ab initio clericos regulariter et exemplo apostolorum in ea vixisse, palam est ex cap. 3 Vitae sancti Panacii, Cenomanensis quoque episcopi; quod et Joannes a Bosco notavit ibidem.
 Electionem autem Hildeberti ad Cenomanensem episcopatum cecidisse anno 1106 juxta Chronic. Cluniacense, nex Guillielmi Rufi Anglorum regis superius memorata patrataque anno 1100 (testibus Sigeberto aliisque ad epist. 40 coram notatis) palam obsistit. Ipse quoque eodem libro cap. 22 oscitantissime dixit Hildebertum creatum fuisse archiepiscopum Turonensem anno 1106. Si hunc lapsum tribuas labenti typographo, tribuo. Rem sollicitius videamus. Scheda manuscripta habet Hildebertum anno 1129 Turonensis archiepiscopatus infulam gestasse; Tabulae Cenomanenses apud Democharem et Wion signant sedisse Cenomani annis XXIX et scheda manuscripta Caesareduni Turonum annis VII et mensibus 6.
 
 
-[0088C] {#pl.158.0088c}
+[88C] {#pl.158.88c}
 Priorem quidem chronologiae partem infirmant epistola Honorii papae secundi (qui creatus fuit anno 1124 ) ad Hildebertum jam Turonensem archiepiscopum, et Hildeberti responsum ad Honorium, quae quidem reperies epist. 67 et 68 Hildeberti. Ex adverso occurrit epistola 124 D. Bernardi, eum hortantis ad Innocentii II renuntiati papae anno 1130 , tutandas partes.
 Si tandem dicamus Hildebertum praefuisse Cenomanensi Ecclesiae annis viginti novem, fuit unctus saltem anno 1099 , a quo ad 1100 curaverit aedificium capitulare (ut legimus in principio narrationis) annoque 1123 translatus ad Turones, fato cesserat 1136 , computandosque additionis menses anni integri vice. Cui allubuerit tantum egisse Cenomani duos et viginti annos, cogitur eum facere pontificem anno 1100 , et archiepiscopum 1123, ac postremo defunctum 1130 , paulo post Innocentium II, electum anno 1130 ad XIII Kalend. Martias.
 
 
-[0088D] {#pl.158.0088d}
+[88D] {#pl.158.88d}
 Sed haec supputatio dissideret ab obitu Hildeberti mortui XVIII Decenmb. praeterquam quod coactior apparot violentiorque; unde priorem lubentius amplexor. Haec excussisse et adnotasse coegit aperta tempora repugnantia, quam vel caeci advertissent in superioribus. Salutem. ms salutem, et orationes in Domino Jesu Christo. Sanctissime Pater ms S. And. pariter Ego servus tuus ms servus ego servus tuus Gratias Domino Deo, et tibi ms S. Aud. gratias Deo et tibi Devotus : affectus ms devotus affectus; affectus ms S. Aud. devotus affectus meus. Edit. Pic. devotus effectus est affectus Charitatis affectum ms S. Aud. et Edit. Pic. compassionis affectum Unus ille atque, omittitur, ille in ms S. Aud. Exemplum relinquerat mss exemplum praetenderet Talis etiam ms S. Aud. Talis propterea Nihil deest ad ms S. Aud. nihil deesset ad Plenitudinem, nihil mss plenitudinem justitiae, nihil Quod reverendus virtutum conventus reverendum mss quod virtutum conventus reverendum Sacra labia ms S. Aud. sacra verba Opprimit et mutatus nostri temporis hominem talia posse, calamo scribae velociter scribentis omnia fateor ascribenda, cum ms S. Aud. et ms Vict. in Mary. recentiori manu, opprimit; et dum singula diligenter intueor. omnia Spiritui sancto fateor ascribenda, cum Vale, sanctissime ms S. Aud. et ms Vict. in Mary. recentiori manu : vicem mihi, Pater sancte, rependes, si tuarum me participem feceris orationum. Vale. Sanctissime Pater, sciens ms S. Aud. omittit Consilium accipere ms Vict. consilium salutis accipere Collata cum eodem ms Anselmus vocatus archiepiscopus Cantuariensis fratribus ms Anselmus gratia Dei archiepiscopus, fratribus Cum eodem ms Victorino collata Domino et Patri Reverendo Anselmo ms Venerando Patri Anselmo Verteritis ut nulli ms vertitis in naturam, ut nulli Famulitie ms e famulitio Corporalibus viribus ms corporis viribus Cum eodem ms collata Anselmus archiepiscopus Cantuariensis ms Anselmus servus Ecclesiae Cantuariensis. Cum eodem ms collata Etiam si fieret ms etiam si quotidie fieret Cum eodem ms collata Dominum N. ms Dominum Johannem Tutius in ms Tutius est in Cum eodem ms collata Anselmus volutus archiepiscopus Cantuariae ms Anselmus quamvis indignus archiepiscopus dictus Cantuariae Non aestimo ms non esse aestimo Sibi dare ms sibi datam Ut non solum Dominum sed ms et ut non Dominum sed Religionem. Haec ms Religionem instituta. Haec Cum eodem ms collata. Prolata ms prolatae Decrevisse faciatis ms decrevisse sciatis Et simul erit ms et similis erit De presbyteris quod statutum est in concilio servabitur. Concilium ad Londinum habitum, proximeque memoratum intelligit, cui Anselmus praesidens confidentibus Eboracensi archiepiscopo, caeterisque Angliae pontificibus, nec non archimandritis multa quidem statuit pernecessaria; hocque comprimis : « Ut presbyter quandiu illicitam conversationem habuerit, non sit legalis; nec missam celebret : nec, si celebraverit, ejus missa audiatur. Ut nullus ad subdiaconatum aut supra ordinetur sine professione castitatis; ut nullus archidiaconus, presbyter, diaconus, canonicus uxorem ducat, aut ductam retineat; subdiaconus vero quilibet qui canonicus non est, si post professionem castitatis uxorem duxerit, eadem regula constringatur. » Haec in synodo Londinensi, quam dat integrat Willelm. Malmesber. lib. I De pontif. Anglor., pag. 120 , edit. Londin. 1596. Henricus Hungtidoniensis archidiaconus eodem anno, iisdem typis datus fol. 217 , pag. 1, lib. VII suarum Historiarum, de hoc concilio ita scribit : Eodem anno ad festum sancti Michaelis tenuit Anselmus archiepiscopus concilium apud Londoniam, in quo prohibuit uxores sacerdotibus Anglorum antea non prohibitas. In quibus verbis quis non videat tum superbam hominis temeritatem (qui concilium in Spiritu sancto legitime congregatum ausit reprehendere imprudentiae ob novam, suo judicio, constitutionem), cum in historico summam veri rerumque domesticarum inscitiam seu oblivionem? Adversus quem in primis agam una duntaxat tabella obsignata. Is enim lib. IV suarum Histor. in princip. post Bedam, recenset Acta concilii Halfeldiensis Theodoro Cantuariae archiepiscopo habiti anno 680 , in quo post multa ad orthodoxae fidei puritatem confirmandam tractata, sancta synodus suis litteris haec addidit : Suscipimus sanctas, et universales quinque synodos beatorum et Deo acceptabilium Patrum, id est qui in Nicaea congregati fuerunt CCCXVIII. Atqui III hac synodo manifeste clericis fuit interdictum uxoribus, can. 3, quem Gelasius Cyzicenus, Caesareae Palestinae episcopus, his omnino verbis habet, IX part. Actor., ejusdem concilii, cap. 32 :Ἀγηγθρευσε ξαθόλου ἡ μεγάλη σύνοδος, μὴ ἐπισχόπω, πρεσβυθέρω, διαχόνω μηθ ὅλως τῶν ὲν τω χλήρω πεὶ, ἐξεῖναι συνείσαχτον ἔγειν, εἰ μὴ ἄρα μητέρα, καὶ θείαν, καὶ ἂ μονα πρόσωπα διαπέφευγε πᾶσαν ὑποψίαν; Ὁ δὲ παρὰ ταῦτα ποιῶν κινδυνεῦσει περὶ τὴν ἑαυτοῦ ἀξίαν. Hunc canonem sic Balforeus vertit : Magna synodus plenissime vetat episcopum, presbyterum, diaconum, aut ullum clericorum habere secum mulierem introductam, nisi forte matrem, vel sororem, vel amitam, vel denique eus solas personas quae omni suspicione carere solent. Qui secus facit, dignitate sua periclitabitur. Photius in Nomocanone, Burchard. Wormat. lib. II, cap. 109 . Ivo Carnotens. IX part., cap. 186 . Jatland. Chrysopol. sub fin. lib. VI suae Candelae; Gratian. 32 , Interdixit, hanc sanctionem retulere, et quidem paulo articulatius quam Ruff. lib. I continuat. Histor. Eccles. cap. 6. Quapropter Nicaena synodo tam unanimiter suscepta a primate totius Angliae, nec non episcopis et quinque regibus ibidem considentibus, quidquid Patres Nicaeni sanciverunt, Angli quoque pontifices comprobarunt, simulque decretum illud de caelibatu sacerdotum. Quod hinc amplius et sole meridiano clarius emicat, cum excussis quae ad fidem pertinerent, auctarii instar Nicaenas sanctiones uno ore laudarint. Quae ratio etsi adultam conciliatio auctoritatem ex communi utriusque synodi ecclesiasticae consensu, ita ut acutissima ingenia hebescant ad aciem legum divino Spiritu suggerente promulgatarum, subjiciam tamen quidquid ad hanc rem ex historia Anglicana depromptum venerit in mentem. Quod igitur sacerdotalis caelibatus diutius in Anglia viguerit, posthaec quae supra memoravimus, fidem faciunt Fulconis, Remorum in Gallia Belgica archiepiscopi, litterae missae ad Alfredum Saxonum Occidentalium regem in Anglia, quibus commendatur ob archiepiscopum integerrimum Ecclesiae Cantuariensi praefectum, pestilentissimamque licentiam divini verbi gladio recisam, et ab ethnicorum Danorum turbido fonte haustam, qua episcoporum et presbyterorum plerique non tantum penes se uxores haberent, verum etiam consanguineas; pro scelerum quoque cumulo, virgines Deo sacras impie violarent, concubinamque superinducerent uxori, quo nihil ad explendam deesset libidinem, si tamen expleri queat. Quae omnia et divinis praeceptis et religionis catholicae puritati adversari magnifice docebat Fulco, teste Floardo cap 5 Historiae ecclesiasticae Remensis, ubi interpres Gallicus pro Alfredo seu Aelfredo et Alvredo, vertit Albrado, cap. item 6 ejusdem Historiae pleno laudatur ore Peigmundus Cantuariensis antistes propter sanctissimos conatus expurgandis luxuriae, stupri, incestus et fornicationis sordibus. Porro Fulconem Elfredo regi fuisse notissimum, sciet qui legerit Malmesburiens. cap. 4 lib. II De regibus Anglorum. Contigit autem haec Anglicanae Ecclesiae restauratio annum circiter 890 , Aelfredi regnantis XVIII, Peigmundi (quem Peonicum vocat Gallicus interpres) sedentis II. Quandoquidem effrenatam libidinem in Angliae regnum Ecclesiamque pridem antea irrupisse notum, testatumque est ex epistola S. Bonifacii martyris archiepiscopi Moguntini, quae exstat apud Malmesburiens. lib. I de regibus Anglor., fol. 14 , pag. 2. Rogerius Honedenus ad annum 975 vituperat Alferum, Merciorum principem, et aliquot Angliae magnates, qui clericorum uxoratorum muneribus allecti expellebant probos monachos ex ecclesiis, quibus fuerant ejecti incontinentes clerici. Quorum nobilium furenti avaritiae impietati viriliter restiterunt Etheluvinus, Orientalum Anglorum dux honestissimus atque integerrimus, nec non ejus germanus Elfuoldus Brithnothusque comes. Idem Honedenus anno 957 in Eadgari seu Edgari regis laudes breviter excurrens ait : « Destructas ecclesias renovavit et ditavit, abjectis etiam coenobiis clericorum scholarium venenis, » etc. Quaenam vero haec sint venena, nisi stupri, adulterii et fornicationis, quae sensim ad intima cordis serpunt, et animam, omni gratiae divinae calore expulso, suffocant? Ingulphus in Hist., fol. 302, pag. 2, eadem venena appellat « clericorum naenias. » Ipsemet Edgarus id profitetur et asserit in diplomate suo, quod exstat apud Malmesb. lib. II, cap. 8, fol. 32 , inter caetera haec commemorans : « Idiotis clericis ejectis, nullis regularis religionis disciplinae subjectis, plurimis in locis sanctioris seriei, scilicet, monachici habitus praefeci pastores. » Haec in rem meam regis regioque ore verba dignissima sunt et opera Atheluvodus seu Etheluvodus illo rege sanctissimo, episcopus quoque sanctissimus e sua Wintoniensi Ecclesia expulit clericos mulierosos, testibus Malmesb. supra, et Osberno Cantuariensi praecantore, cap. 39 Vitae sancti Dunstani apud Sur. tom. III. Aliquot autem horum clericorum expulsorum dum expostularent cum rege de sua expulsione, rogatus fuit S. Dunstanus ut iterato parceret; siluit ille ad has preces, animo volutans quid ageret, positus inter incudem et malleum, cum ecce crucifixi Christi imago clara voce id prohibuit, dicens : « Non fiet, non fiet; » quod testantur Osbernus loco praecitato. Vincent. Belvac. hist. Speculi lib. XV, cap. 80 ; D. Antonin., part. II Hist., cap. 6, tit. 16 , § 1; Petrus de Natalibus, lib. VIII Catalog. sanct., cap. 49 . Praeterquam quod id etiam adversariis nostris Anglo-Calvinianis (si Balaeum excucullatum cum sua Dorothea, Polydorumque Virgil. impuditiores hujus facti calumniatores demas) sic in confesso, ut longiori non egeat probatione. Post aliquantum temporis expulsorum clericorum filii litem sopitam exstinctamque redaccenderunt in conventu Talnensi seu Calnensi, cui aderant rex Eduardus et totius Angliae optimates. Quotquot autem sancto Dunstano refragati sunt, et turpi clericorum petitioni annuerunt, e solio tam graviter in terram corruerunt, ut nonnulli exspirarint, alii vix praesentissimae necis manus effugerint, auctoribus Osberno, Vincent., Antonino, Honedeno ad annum 977 , qui casum quidem exprimit non causam, tum quod notissima esset, cum quod comitia non ob id tantummodo haberentur. Caeterum quod Etheluvodus in Wintonia, id S. Osuvaldus et Dunstanus praestiterunt in suis Ecclesiis. Ut autem iterum meus adversarius suo judicetur ore, suisque pareat armis, en quod de Etheluvedo scribit lib. V, fol. 204 : « Hic secundo episcopatus sui anno quosdam canonicos in veteri monasterio Vincestre degentes, et ordinem suum pigre et negligenter observantes, ejecit, et monachos imposuit. » Hucusque Huntidoniensis, qui, etsi hujusmodi pigritiam et negligentiam enucleatius non declararit, tamen ex supradictis patet. Ad annum millesimum accedamus : producet enim nobis Lanfrancum uxoratorum clericorum hostem et insectatorem acerrimum. Is igitur epistol. 2, ad Alexandrum II papam, de Cestrensi episcopo, quem Licifeidensem nuncupat, in hunc modum scribit : « Licifeldensis vero episcopus, qui apud legatos vestros de incontinentia carnis (cui uxor publice habita, filiique procreati testimonium perhibebant) aliisque criminibus accusatus, ad synodum tamen eorum venire noluit. Unde et praedicti legati vestri eum excommunicaverunt, regique substituendi successorem, ut dicitur, concesserunt; in Paschali solemnitate ad curiam venit, de illatis culpis causam inire noluit, regi in conventu episcoporum atque laicorum, episcopatum reddidit; se amplius non habiturum, nec successori calumniam aut damnum illaturum, jurejurando spontanea voluntate firmavit. Dehinc ad monasterium, in quo ab infantia nutritus monachus fuerat, repedavit. » Rursusque in epistola ad Joannem Rothomagi pontificem, apud quem theones quipiam et malevoli postulaverant Lanfranum ceu Joannis obtrectatorem. Quod crimen et imposturam pro falso repudians Lanfrancus ait : « Retulistis vobis a multis fuisse relatum quod ego quaedam facta vestra carpo. Et maxime, quod instituta sanctorum Patrum de servanda clericorum castitate male vos intellexisse redarguo. » Paucisque interpositis, subjungit dissolvens calumniae modum : « Imo vestro aliorumque venerabilium Patrum exemplo provocatus, per totam Anglicam terram pastorali auctoritate prohibui, ne cujuslibet ordinis quisquam canonicus uxorem accipiat : nec sortito antea, si presbyter aut diaconus est (nisi praebenda carere velit) habere ulterius liceat. » Haec Lanfranci verba et instituta de clericali caelibatu ad unguem servando, videamus arctissimam ejusdem decreti custodiam in epistola ad Herfastum Tetfordensem episcopum his verbis : « Lanfrancus gratia Dei, non suis meritis, coepiscopo Herfasto salutem. Clericus iste noviter ad me venit, causam suae infelicitatis mihi dixit; dictam, testimonio vestrarum litterarum veram esse asseruit. Testatus est se inordinate ordinatum; videlicet, cum nullius esset ordinis, a fraternitate vestra factum esse diaconum. Interrogatus a me si uxorem haberet : uxorem se habere, nec eam se velle dimittere respondit. Propterea tali pacto consulendum ei divina fultus auctoritate decerno. Diaconatum ei auferte. Ad caeteros minores ordines congruis eum temporibus promovete. Diaconatus vero ordinem nunquam recipiat, nisi caste vivat, nisi se de reliquo caste victurum canonica attestatione promittat. Si vero caelibem vitam egerit, et acturum se omni tempore spondere voluerit : non quidem eum ad ordinem diaconatus iterum ordinabitis; sed ipsum officium per textum sancti Evangelii, vel in synode, vel in multorum clericorum conventu reddetis. » Hactenus Lanfrancus, cujus testimoniis planum fecimus etiam ante Londinensis synodi canonem sacerdotibus fuisse conjugiis interdictum. Valeat ergo Huntidoniensis inscitia et calumnia; quod enim obtendit in defensionem suae alienaeque opinionis, scilicet, Anselmianum decretum visum fuisse periculosissimum, ne dum munditias viribus majores appeterent, in immunditias horribiles ad Christiani nominis summum dedecus inciderent; id, inquam, ne flocci quidem facio. Si enim tantillum haberet roboris ratiuncula haec, eadem necessario efficeretur, perperam fuisse a Deo vetitum : Non occides, non moechaberis, non furtum facies; et quia in dies fiunt caedes innumerae, eaeque indignissimae et maximae, item adulteria, stupra, sacrilegia, incestus, et alia horrenda scelera quae his omnibus sua praecellunt impietate. In summa, ut Hieronym. Rusticum monachum docet : Non est culpa Christiani nominis, si simulator religionis in vitio sit. Quinimo confusio gentilium (addo, et malorum et haereticorum) cum ea vident Ecclesiis displicere quae omnibus bonis non placent. Caeterum ut sciant posteri quanta animorum consentientium multitudine recepta fuerint Londoniensis synodi statuta, testatur Rogerus Honed. Anselmum Eboracensi archiepiscopo et caeterorum episcoporum Anglicorum grege considente haec renovasse, astante atque audiente Henrico I rege, comitibus atque baronibus, ut vocat, una mente et voce consentientibus, anno 1108 , eodemque saeculo repetita fuerunt in concilio Eboraci coacto anno 1195, cujus acta Honedenus eodem retulit anno 1235. In altera synodo Londinensi id rursus fuisse prohibitum narrat Matthaeus Paris in Historia majore, fol. 436 editionis Tigurinae. Idem ad annum 1225 observat severissimam Stephani de Langetuna Cantuariensis archiepiscopi poenam in concubinas clericorum his verbis decretam : « Concubinae sacerdotum et clericorum, qui infra sacros ordines constituti et beneficiati sunt, ecclesiastica careant sepultura; nisi sane se correxerint, et (quia scriptum est : Vivens, vivens ipse, confitebitur tibi) incolumes, vel tanta earum in extremis appareat poenitentia, propter quam non immerito debet cum eis dispensari. » Item : « Non recipiantur ad osculum pacis, nec panem benedictum percipiant in ecclesia, quandiu concubinarii eas detinent in domibus suis, vel publice extra domos. » Item : « Si peperint, non purificentur, nisi prius sufficientem praestiterint cautionem archidiacono, vel ejus officiali de satisfactione in proximo capitulo, post purificationem earum facienda. » Item : « Sacerdotes in quorum parochiis concubinae talium commorantur, si non hoc ostenderint archidiacono vel ejus officiali, suspendantur. Et priusquam relaxentur, gravi poenitentiae subjaceant. » Item : « Quae convinci poterit, quod sacerdos eam carnaliter cognoverit, publicam agat poenitentiam, et solemnem; ac si de adulterio esset convicta, tanquam pro duplici adulterio puniatur; nec tanti reatus impunitas aliis transeat in materiam delinquendi. » Has in clericos concubinarios clericalesque concubinas (nam et percussae concubinae repercutiuntur concubitores) animadversiones statuit Stephanus de Languetuna, vir eruditus et sanctae memoriae, prius Sancti Chrysogoni cardinalis, sedit annis XXI, diebus 23 . Hic transtulit corpus B. Thomae in capsa pretiosissima. Sic de archiepiscopo mulierarios clericos juste vindicante loquuntur tabulae mss. archiepiscop. Cantuariensis in nostra bibliotheca. Maneat ergo ab omni aevo uxores usurarias fuisse clericis Anglicis, ita ut quod contra rationem juris, addo ecclesiastici (nam Pauli jurisconsulti verba lib. CLXXXIV indig. mutuor) fuit receptum ab aliquibus, non sit producendum ad consequentium. Postquam haec congessissem, occurrit lib. VIII Histor Britannicae Armoricae, cap. 19 , idem locus de uxoribus primum ab Anselmo interdictis sacerdotibus, quem historiae conditor Bertrandus Argentraeus hausit ex Roberti Beccensis monachi Chronologia. Hunc autem retulit Argentraeus postquam memoravit Victorium Rhedonum antistitem filiam habuisse Demnolam nomine, et plusculis de ea scriptis, addit observatum quod episcopi sacerdotesque non tantum Victorii, sed et D. Hieron. Augustinique saeculo libere possent impuneque esse mariti, eo quod Ecclesia catholica nondum vetuisset : vetuerit tamen ob infinitas gravesque causas, et id interdicti postremo in Anglicana fuisse receptum Ecclesia a D. Anselmo archiepiscopo. Quam vero absurde vir eruditus dixerit producens tacite sui dicti testes D. Hieronym. et Augustin. praeter concilii Nicaeni decretum superius allegatum, palam est ex Bellar mini, Gregorii, Valentini et aliorum clericalis continentiae propugnatorum scriptis D. Hieronym., August. mens patet, et illius quidem ex sua confessione edita Paris. apud Nivellium, hujus vero ex ejusdem quoque confess. pag. 467, 468 et 469 , ubi dicitur apostolos caelibatum docuisse, et antiquos servasse. Profiteor igitur quondam plerosque conjugatos in episcopum unctos, sed post unctionem ab uxoribus abstinuisse. Sic in Gallia nostra D. Germanus Altissiodorensis inauguratus uxorem mutavit in sororem, teste Constantio presbytero contemporaneo lib. I Vitae ejusdem, cap. 7. D. quoque Hilarius Pictaviensis : de quo etsi Fortunatus non prodiderit, eximia tamen viri sanctitas, canonum ecclesiasticorum tenax custodiae, et praeclara ad filiam Abram de servanda virginitate epistola, locupletissime testantur. D. Genebaldus, Lauduni Clavati primus pontifex, et Urbicius, ex senatore Claromontis Alverniae episcopus, sic se gessere aliquandiu. Sed cum ad uxores redissent, acerbam incestus senserunt poenam. Ille enim septem annis ergastulo inclusus poenituit, teste Hincmaro in Vita sancti Remigii. « Hic vero lacrymis scelus expiavit, » auctore Gregor. Turon. lib. I Hist. Franc., cap. 44 . et nostram omnium ms et nostram et omnium Cum eodem ms collata et cum Edit. Goth. et Col. 1573. Vobis proderit ms vobis proderunt Quis quod ibi Edit. quis ibi. quod Potestis. Si ms et Edit. potestis : quod non puto. Si Bona quod non puto. multum ms et Edit. bona multum Habere plura ms et Edit. habere multo plura Mandatis per ms mandatus per Edit. mandatum fuerit per Collata cum eodem ms Fore duximus ms fore credimus Vestros sanctae ms vestros immo sanctae Haeredum nomine ms Elvredum nomine et recentiori caractere in eodem ms Lelvredum nomine Usque ad Lugdunum ms usque Lugdunum Collata cum eodem ms Guiberto ms Umberto Sibi et consanguinitate ms sibi consanguinitate Benevolentiam ms benevolentia Prosperitatem ms vestram prosperitatem Apostolici decretis. Id est papae, hoc enim vocabulo reperio plerosque scriptores nuncupare papam Romanum; imo et Nicolaum II papam, dist. 79 , c an. Apostol. et can. Si quis, ubi lepida paronomasia dicit non esse habendum apostolicum, sed apostaticum, qui apostolicam sedem non conscenderit unanimi cardinalium clericorumque suffragio. Ad quem locum videntur respexisse abbas Urspergensis ad annum 1106, et Bibliothecarius Malmesbur. lib. IV De regibus Anglor. loquens de Anselmo : Voce Deo dilectus Urbanum apostolicum, alterum apostatam (scilicet Guibertum antipapam) pronuntiavit. Nec semel tantum hac utitur dictione; nam lib. II, cap. 12 , ita scribit : Sane iste Leo (videlicet IX) de quo epitaphium loquitur, fuerat Romae apostolicus, etc. Praecedenti quoque lib., cap. 3, de Leone V scribens; et lib. I De gestis. pontif. Angl., in Vita Anselmi creberrime, et alibi passim. Henricus Huntidon. lib. IV eamdem usurpat vocem, numerans Romanos papas qui sederunt regnante Adelardo Westsaxonum rege. « Apostolici autem, inquit, ejus tempore fuerunt Sergius papa, Joannes, » etc. Noster Anselmus rursus utitur epist. 24 hujus libri, nec non 87 et 92 infra. Theodorus Studita, scribens ad Paschalem primum, inquit, « Paschali papae Romae in omnibus summa virtute praedito, lumini magno, principi sacerdotum primo, » domino nostro apostolico papae Paschali, etc., apud Baron. tom. IX, anno 817 . His accedunt epistolae Gabrielis patriarchae Alexandrini, et Joannis Conii chorepiscopi Alexandrini missae anno 1395 ad S. D. N. Clementem VIII, apud eumdem Baron. in appendice ad tom. VI. In quibus epistolis Clemens octavus vocatur tertius decimus apostolorum mundanorum. Ob quem locum venit in mentem locutionis majoribus nostris consuetae qua papam vernacule apostolum vocabant. Quod animadverti primo in antiqua precum capitularium apud nos fieri solitarum forma his omnino verbis et litteris : Prion por nostre segnor Lapotoire : por tote la cort de Rome, etc. In codice Victor. ms. qui habet Vitas sanctorum patrio descriptas sermone, in Vita sancti Sylvestri, une bonne fame pris apostoile. Rursus, in festo Cathedrae sancti Petri : Explicit la chaiere seint Pere l' Apostre comment fu Evesques d' Antioche et puis Apostoles de Rome. Helinandus monachus Frigidimontis ita papam appellat, X apostrophe sui poematis De morte, scripti ante 400 annos, de Cardonal ou d' Apostoile. Sic etiam Villarduinus in Hist. et Chron. Franciae in III vol., Carolo VIII Francorum regi dicata. Hinc traxerunt originem pleraeque aliae voces, nempe sedes, cathedra, litterae, decreta apostolica, id est papalia, non aliam profecto ob causam quam quod etsi omnes episcopi fuerint successores apostolorum, ut scribit D. Hieronym. ad Evag. tom. II, attamen in Romana Ecclesia semper apostolicae cathedrae viguit principatus. D. August. epist. 162 , vel, ut placet Ruperto Tuitiensi, lib. I De divin. offic., cap. 27 , quod caeterorum apostolorum successores, patriarchae : Petri autem successor pro reverentia principis apostolorum, apostolicus nominatur. Christi, Christiana ms Christi decreta Christiana In charitate ms in vera charitate Collata cum eodem ms Cognoscetis ms cognoscitis Non sine ms non sit sine Collata cum eodem ms Excepto vestro ms excepto viro vestro Vere vivendo ms bene vivendo Collata cum eodem ms Adhuc ad Deum ms adhuc clamamus ad Deum Sancti N. ms Sancti Edmundi Non verum ms Non est verum Collata cum eodem ms Beccensis ms Belvacensis
 
 
-[0105D] {#pl.158.0105d}
+[105D] {#pl.158.105d}
 Dominum Gualonem. Sic apud Ivonem Carnot., epist. 41 , 220 , 245 ; epist. tamen 49 , 50 , 169 , 171 , legitur Galonem: et in epistola Paschalis papae, missa Adamo, coenobii Dionysiani ad Lutetiam Parisiorum praefecto, quae exstat in ms. Victoriano. Rursus ejusdem Ivonis epist. 120 et 193 , scribitur Gallonem, sed 269 , apud continuatorem Aimoini, lib. V, cap. 50 , ap. Andream, lib. III Histor. Francorum, Eadmerum lib. II Vitae nostri Anselmi. scriptum est, Vualo, non Gualo aut Gallo; adeo fuere inconstantes librarii in eodem nomine. De varietate lectorem monere placuit, ne inter legendum remoraretur aut in bivio relinqueret. Sed horum nominum posterius reor esse germanius, quia idiomati Picardico vicinius. Quod enim Celtae Galli pronuntiant per g Belgae atque adeo Picardi per duplex w. Bellovaci quoque etiamnum perdurat familia ejusdem nominis, les Vualons. Vualoni autem Bellovacus patria fuit, ubi cum puer operam dedisset Ivoni, tum ecclesiae Quintinianae praeposito, canonicorum regularium militiae eodem duce nomen dedit. Postmodum Ivo Carnotum pontifex factus est Vualone in ejus locum subrogato. Mortuo denique Fulcone Belvacensi antistite ab optimis clericis delectus fuerat ad episcopatum : nequiores vero, corrupti muneribus Stephani Garlandi, hominis perditissimi, refragrabantur electioni, quanquam electo nihil haberent adversarii quod objicerent. Tandem post varias altercationes inter electum et improbos clericos habitas integro biennio, perplures ob causas quae in episcopis Parisiensibus propitio Deo sumus enarraturi, Fulconi Parisiorum antistiti suffectus est. Cum autem Parisiensem ageret episcopum, Paschalis litteras a me nuperrime commemoratas dedit ad abbatem Sancti Dionysii his verbis : Paschalis episcopus, servus servorum Dei, venerabili fratri abbati et monachis Sancti Dionysii salutem et apostolicam benedictionem. Et confratris nostri Galonis Parisiensis episcopi relatione comperimus, etc. Vide in Paschali II, infra. Haec Paschalis, quae quia nusquam emissa contigit videre, et ad Galonis praedicationem faciebant, hic addenda existimavi. Obiit autem Gualo anno centesimo decimo quarto supra millesimum, VII Kalend. Mart. Hunc diem legi in Necrologio ecclesiae Quintinianae cujus coenobiarchiam gesserat, in hanc sententiam. Obiit sanctae recordationis dominus Galo secundus abbas hujus Ecclesiae, postea Parisiensis episcopus. Familiaritatem ms familiarem dilectionem Collata cum eodem ms Atheltz ms Atheliz
 
 
-[0108C] {#pl.158.0108c}
+[108C] {#pl.158.108c.2}
 Major est illi gloria, quia expellitur pro justitia. Ne haec legens lector non intelligat, et negligat, meminerit anno 1103 magnum conflagrasse discordiae incendium inter Anselmum et Henricum primum, Anglorum regem. Hic enim pro libitu volebat conferre et investire, ut illius temporis refricem vocabulum, annulo virgaque pastorali, episcopos et abbates. Anselmus reluctabitur constanter, pronuntians non tantum regem posse donare quempiam dignitate ecclesiastica, sed ne quidem esse consecrandum hujusmodi, aut cum illo conversandum. Sub hoc dissidium Henricus dedit episcopatum Wintoniensem Willelmo Giffardio, multum dissentienti refragrantique, sed et electores conviciis incessenti. Unde malens obedire Deo quam homini Henrico, tantam ejus sibi contraxit iram, ut facultatibus spoliatus universis, Anglia exierit; nec redierit quoad Anselmus, qui zelo libertatis ecclesiasticae ignem accenderat, exstinxisset, ipso Henrico primum aquas injiciente
 
 
-[0108D] {#pl.158.0108d}
+[108D] {#pl.158.108d}
 Quamobrem Wintoniensem antistitem de pastore expulso moerentem solatur Anselmus, commonens tum maxime laetandum cum quis justitiae nomine angitur. Quam si omnibus ms quasi omnibus Seu magis diploma Anselmi collatum cum eodem ms Hanno filius ms Haimo filius Filius N. ms filius Watsonis Cum eodem ms collata Samueli Dublinae civitatis episcopo. Dublina. vel Dublinia (sic enim constanter et passim lego apud Sylvestrum Giraldum in Topographia Hiberniae, ejusdemque expugnatione) vulgo Dyuclin in Annal. Rogeri Honed. posteriori parte, est regni Hibernici caput Giraldo Hiberniae Expugn. caput 28 . Haec, ut ex Anselmi potissimum inscriptione liquet, episcopatus titulum sustinebat tantummodo, Anselmo archiepiscopo; qui, ut alias vir disciplinae Christianae consultissimus, unumquemque pro conditione salutabat honorifice, id minime praetermisisset. Unde castigandus venit Parkerus in Antiquit. Ecclesiae Britannicae referens Anselmum inunxisse hunc Samuelem in archiepiscopum Dublinensem, cum, testibus Honedeno supra, et Girald. Silvest., cap. 17 Topograph. Hiberniae, Joannes, Papyrio, alias Paparo vel Papirus, ab Eugen. III legatus in Hiberniam, quatuor attulerit pallia, unum Aramachianae, alterum Dublinensi, tertium Cassiliensi, quartum Connactiensi Ecclesiis. Posterior vero Giraldi articulus videtur repugnare notis ad epistolam 149 , infra, ubi ostendimus Hiberniae et Scotiae episcopos ab archiepiscopo Eboracensi duobusque episcopis, quos debet Cantuariensis archiepiscopus mittere, esse inaugurandos. Primo autem Dublinae archiepiscopo fuit nomen Gregorii, ut speciatim Giraldus observavit, subdens hanc honoris accessionem contigisse anno 1152 , aut, si lubet, 1151 . Illum enim annum ponit Honeden. in Annal. Et horum quidem (qui eodem floruere, scilicet 1130 usque ad 1200 et supra) scriptorumque Anglorum fides, si quidpiam auctoritatis sibi compararit, nescio ut fuerit conciliandus D. Bernardus, qui etsi D. Malachiam appellet modo episcopum 315 , 316, 317 epistol., in ejus Vita nominet archiepiscopum, et quidem fato functum anno 1148 , biennio scilicet ante pallia in Hiberniam per apostolicum legatum delata : ni forsan dicas, quod Baleum de Malachia loquentem scripsisse recolo, nempe quod obtinendi pallii gratia Romam accessisset. Verum penes auctorem sua fides esto Serviendum congregati ms serviendum Deo congregati Cum eodem ms collata Et alii episcopi ms et alii duo episcopi Qui accipiunt consecrant ms qui accipientes consecrant Collata cum eodem ms et cum Edit. Goth. et Col. 1573 Connio Edit. Cuno Aliquis existimat ms et Edit. aliquis altius existimat Qui dixit ms et Edit. qui dicit Est opere ms et Edit. est in opere Tres conjungantur ms et Edit. tres simul conjungantur Romam tendens ea intentione. Quam quidem noverant, ad quos scribebat; sed non omnes qui hunc locum viderint, nisi renexo stamine interruptum historiae filum retexamus. Anselmus igitur, accepta Paschalis epistola penultima, quae impudens regiorum legatorum detexit mendacium, constantius defendit investitutam ecclesiasticarum libertatem et potestatem. Rex autem regnique proceres, videntes Dei virum tam excelso firmoque animo, ut nec blanditiis mollesceret aut minis concuteretur, suaserunt ut ipse Romam proficisceretur, confidentibus atque etiam credentibus totam rem ejus opera felicissimum sortituram exitum. Paruit Anselmus commonitoribus, nihil non moliturus pacis ergo; discessitque Anglia V Kalend. Maias, anno 1104 , ut scribit Lilius in Chronico, cui libentius assentior quam Matthaeo Parisio, Honedeno et Wigorniensi, id recensentibus anno 1103. Nam, ut alias diximus, Anselmus Lugduno revocatus est in Angliam ab Henrico I, anno 1100 , Augusto mense; estque verosimile in Angliam delatum fuisse sub finem ejusdem mensis : imo, si Honedenum sequamur, VII Id. Septemb., Henricus Anselmum invitavit in Angliam, quo mense aut die, mea non refert, cum inter omnes Anglos scriptores constet eo anno Novembri mense Anselmum sacro junxisse connubio Henricum regem et Mathildam, Macolini Scotorum regis filiam. Ast Eadmerus, peregrinantis Anselmi Achates individuus, lib. II Vitae ejus, et Walsinghamus in Hypodigmate Neustriae observant has Henrici et Anselmi inimicitias non nisi post dimidiarum et secundum ejusdem Anselmi reversi annum, natas esse. Quod tempus deest in supputatione Parisii et Honedeni. Quamobrem certior est, imo nulla verior chronographia Eadmeri, cui soli, qui Anselmum vidit, comitatus est euntem et redeuntem, ac permansit ad extremum usque vitae spiritum, fidem promptius accommodo quam alteri cuilibet. Cum eodem ms collata Anglorum ms Angelorum Adversitate si ms adversitate temporali si Studium aliquatenus ms studium vestrum aliquatenus Cum eodem ms collata Vester rex ms noster rex Indigentiam quae sibi ms indigentiam in his quae sibi Patiuntur ms patiuntur angustiam Illis aliquid ms illos pertinet aliquid Et aliud ms et aliquid Quod placebit ms quod illi placebit Quod decebit ms quod debebit Animum illa ms animum meum illa Monachis ms a Monachis Cum eodem ms collata A quo omne ms a quo est omne Melior ms meliora Vos semper ms vos super Aeternitatem ms aeternitate Vestra voluntate ms vestra bona voluntate Cum eodem ms collata Misericordia quae ms misericordia me, et quae Didici quia ms didici nuper quia Cum eodem ms collata Anselmus vocatus archiepiscopus Ecclesiae ms Anselmus archiepiscopus servus Ecclesiae Eustachio ms Eustachico. Matris ejus ms matri ejus Anima, omnino ms anima vestra, omnino Ante judicii ms ante diem judicii Vitam aeternam et satietatem ms gloriam aeternam et societatem In tali differre ms in tali re differre Uxor viveret ms uxor eadem viveret Cum eodem ms collata Quoniam petitis ms quoniam hoc petitis Nam sic ms nam si Desiderium possitis ms desiderium vestrum possitis Cum eodem ms collata.
 
 
-[0119D] {#pl.158.0119d}
+[119D] {#pl.158.119d}
 Ut eum de Romascot adjuvarem. Romascot, Romischeot (Gallice, la taille de Rome, Cujacio ad C. Auditis, De praescript. lib. II). Romscot vel Romescot Anglica est dictio, ut apparet in legibus Guillelmi Nothi Anglorem regis apud Roger. Honed. descriptis in Annal. posteriori parte, pag. 344 . Quarum una hunc titulum habet et statutum. « De denario S. Petri, qui Anglice dicitur Ramescot. Omnis qui habuerit XXX denariatas vivae pecuniae in domo sua de proprio Anglorum lege dabit denarium S. Petri, et lege Danorum dimidiam marcam. Ille vero denarius debet submoneri in solemnitate S. Petri et Pauli ante festivitatem, quae dicitur, Ad vincula S. Petri, ita ut ultra alium diem non detineatur. Si quisquam detinuerit, ad custodiam regis clamor deferatur, quoniam denarius hic eleemosyna regis est; justitia faciat reddi denarium, et forisfactionem episcopi et regis. Et si quis plures domos habuerit, de illa ubi residens fuerit, in festo apostolorum Petri et Pauli reddat. » Sic Guillelmus dictus Conquestor imperavit reddendum Deo quod Dei est, quodque a se imperatum fuerat ad unguem servavit, testibus litteris quas ad Gregorium VII transmisit in hanc sententiam : « Excellentissimo S. Ecclesiae pastori Gregorio, gratia Dei Anglorum rex et dux Northmanniae Guillelmus, salutem cum amicitia Hubertus legatus tuus, religiose Pater, ad me veniens ex tua parte me admonuit quatenus tibi et successoribus fidelitatem facerem, et de pecunia quam antecessores mei ad Rom. Eccles. mittere solebant, melius cogitarem. Unum admisi, alterum non admisi. Fidelitatem facere nolui, nec volo, quia nec ego promisi, nec antecessores meos antecessoribus tuis id fecisse comperio. Pecunia tribus ferme annis, in Galliis me agente, negligenter collecta est. Nunc vero divina misericordia me in regnum meum reverso, quod collectum est per praefatum legatum mittitur; et quod reliquum est, per legatos Lanfranci archiepiscopi fidelis nostri, cum opportunum fuerit, transmittetur. Orate pro nobis, et pro statu regni nostri, quia antecessores vestros dileximus, et vos prae omnibus sincere diligere et obedienter audire desideramus. » Hucusque Guillelmi litterae, quas inter Lanfranci epistolas nactus sum.
 
 
-[0121C] {#pl.158.0121c}
+[121C] {#pl.158.121c}
 Sed Guillelmum scripsisse Gregorii litteris ad parentem in quibus sic eum monuerat anno 1073 XI Nonas Aprilis, indictione XII : « Rebus vero S. Petri, quae in Anglia colliguntur, sic te ut tuis invigilare admonemus, sic liberalitati tuae ut tuae committimus, ut pium et propitium debitorem Petrum reperias, et eum tibi ex debito subvenire admoneas, quem sibi multa te tribuisse non latebit. »
 Huberti vero apostolici in Angliam legati ad colligendum divi Petri vectigal, fit mentio epist. 32 lib. II, et 42 lib. III. Quod autem Guillelmus Danorum lege pendi marcam dimiditatam jubet, videtur intelligendum de regibus Danis, qui per aliquot annos regni Anglici habenas tenuerunt. Quorum unus, nempe Kanutus primus rex Daciae, Norvegiae et Angliae, revertens Roma, quam petierat voti causa, anno 1030 litteras ad Anglos dedit, praecipiens universum aes alienum solvi ante reditum suum : et inquit, denarios, quos Romam ad sanctum Petrum debetis, sive ex urbibus, sive ex villis. Has autem litteras anno 1032 scriptas esse memoriae dedit Ingulphus abbas Croilendensis in sua Historia, ubi integrum earum apographum exscripsit, religiosam quoque Kanuti peregrinationem denarravit; nec non Malmesber. lib. II De regibus Anglor., cap. 11 ; Honed. Annalium priori parte, anno 1031; Polyd. lib. VII Angl. Histor.; Lilius in Chronic.; Henric. Huntid. lib. VI : Rex vero Cunt, inquit, Romam splendide perrexit : et eleemosynam quae vocatur Romscot, quam antecessores sui dederant Ecclesiae Romanae, perenniter assignavit.
 
 
-[0121D] {#pl.158.0121d}
+[121D] {#pl.158.121d}
 Ramoscot igitur, seu Romscot, est annuum vectigal quod reges Angliae pensitabant annuatim summis pontificibus Romanis; eamque ob rem Angli vernacule appellabant Pitrepens vel Petrepence, quasi pensum seu denarium Petri, ut epistol. 32 lib. II, et 42 supra. Petri Blesensis 136 , edit. Parisiens. 1515 (nam edit. Mogunt. separavit ab epistolis, separatamque inscripsit invectivam), et capit. Auditis, De Prescription. lib. II, et capit. Ea quae, De censibus lib. III.
 
 
-[0122B] {#pl.158.0122b}
+[122B] {#pl.158.122b}
 Et hunc quidem denarium etiam cum Angliae regnum teneretur eptarchia, reges pependerunt Ac imprimis Inas, Occidentalium Anglorum rex, annum salutis circiter 740; Aetelvofus vel Adulf (ut scribitur lib. III Chronic. Etheluverdi, cap. 4 (itidem Westsaxonum seu Occidentalium Anglorum anno 855 , ut Asserus Syreburnensis (nunc Saresberiensem dicunt) episcopus, in Historia Elfredi Anglosaxonum regis, tradidit hisce litteris. « Romae quoque omni anno magnam pro anima sua pecuniam, id est CCC mancussas portare praecepit; quae taliter ibi dividerentur : scilicet, C mancussas in honorem sancti Petri specialiter ad emendum oleum, quo impleantur omnia luminaria illius ecclesiae in vespera Paschae; et C mancussas in honorem sancti Pauli, eadem conditione ad parandum oleum in ecclesia Sancti Pauli apostoli, ad implenda luminaria in vespera Paschae, et in galli cantu; C quoque mancussas venerabili papae apostolico. » Pene singula Assiri verba Florentii Wigornensis perscripsit Chronic., pagina 300 Guillel. Malmesberiensis lib. II De Reg. Anglis, cap. 2, rem totam brevius et specialius absolvit : Romam, inquit, composito regno ivit, ibique tributum, quod Anglia hodieque pensitat, sancto Petro obtulit coram Leone papa quarto.
 
 
-[0122C] {#pl.158.0122c}
+[122C] {#pl.158.122c}
 Mancussas autem nunc memoratas Rogerius Honedenus appellant manculas; et Malmesberiensis proxime marcas. At Guillelmus Lamberdus scholiis ad veteres Saxonum leges asserit manculam et marcam eadem esse, nempe nummum valentem XXX denariis. Sed de his nimis, cum Anglicanae historiae studiosis sint notiora quam luculentius explanarem. Necessario tamen explanatius haec observavi propter quosdam, me audiente referentes hanc denarii Romani pensitationem ad Joannis vulgariter appellati sine terra, regis Angliae, tempora, quanquam utraque sit ex diametro opposita : haec enim coacta, illa spontanea fuit, ut prolixe narrat Matth. Paris in Hist. majore. Aut tremae ms aut treviae Rudolpho ms Rodulpho Vos nunc et semper ms vos semper Amen ms omittit Cum eodem ms. collata Morianae ms. Moriannae Incoepi, pervenirem ms incoepi ipse pervenirem Mihi loquerer ms mecum loqueretur Et post ms ut post Cum eodem ms collata Anselmus archiepiscopus Cant . . . Gerontino ms Anselmus servus Ecclesiae Cantuariensis . . . Gerontani Collata cum eodem ms et cum Edmeri Historia Novorum edita. De Warelimast ms et Edm. de Warelwast Manu vestra Edm. manu tua Repraesentarent Edm. praesentarent
 
 
-[0123D] {#pl.158.0123d}
+[123D] {#pl.158.123d}
 Ut autem vobiscum sim sicut antecessor meus fuit cum patre vestro, facere non possum. Girgilius foret hisce verbis extric ndis necessarius. Cum enim sub finem illius saeculia millesimi vocaretur Simonia, sacerdotii, virgae, aut annuli pontificii data potestas a laico principe, sed et homagium (ut vulgo loquar) eidem factum, vel quodpiam obsequium ejusdem rei gratia, videbitur Lanfrancus hac purus macula, imo et ipse Guillelmus Nothus, hujus Henrici (ad quem sunt praesentes Anselmi litterae) genitor. Vidimus enim apud Baronium eum Alexandri papae testimonio laudatum, ob exstinctam a se pestem Simoniae. Malmesberiensis vero, si credamus aienti, lib. III De reg. Anglis, Gregorium VII inventorem fuisse et primum fulminatorem anathematis in laicos investitores et investitos; nihil in his verbis animadverto quod Lanfrancum attingat. Et quidem ejus inauguratio plus regia importunitate, et summi pontificis jussu perfecta fuit quam hujusmodi suspectis favoribus, ut ipsemet testatus est litteris ad eumdem pontificem datis relatisque ad epistolam 23 lib. I. Praeterea, eodem Alexandro praecipiente Thomam Eboraci archiepiscopum et Remigium Lincolniae praesulem suis indignos sedibus (hic quod Guilielmo Notho Angliam venienti tulisset suppetias, episcopium acquisierat, ille, quod presbyteri filius esset) restituit. Verum quia auctore Malmesberiensi lib. I De pontificibus Anglis : « Papa pondus facti a se rejiciens, in Lanfrancum considerationem transfudit, bene an secus fieret, redderet investituras si vellet, si minus, faceret quod commodum sciret. Ita illi, de manu Lanfranci baculos et annulos recipientes, laetum ad patriam cum eodem moliti sunt reditum. Nec minori eum amoris diligentia palpandum curavit Gregorius Alexandri successor, multa illius consilio transigens, multa etiam domesticis suis ignota, illius conscientiae communicans. » Quibus Malmesberiensis verbis apparet, hos duos pontifices habuisse Lanfrancum in Anglia vice sacerrimi cujusdam adyti, ex quo in vulgus ederentur necessario cognoscenda, pro locorum, personarum, et temporum ratione; alia vero aut reticenda prorsus, aut non tam manifesta, fienda, ut videret Lanfranci prudentia, cui fides erat dictorum paparum.
 
 
-[0126C] {#pl.158.0126c}
+[126C] {#pl.158.126c}
 Quamobrem, si quid praestitit Lanfrancus, quod detrectet Anselmus, nemo temerarie vitio dederit probissimo antistiti, cum discipulus praeceptoris non carpat, sed affirmet se non audere quod praeceptori licuit (si res exigeret aliquando) ob interdictum Urbani II et Paschalis II se audiente promulgatum. Caeterum hic animo succedit, Malmesberiensem sui immemorem fuisse libro III De reg. Anglis, ubi de Gregorio VII papa sic scribit : Hic, quod alii inusitaverant, palam extulit, excommunicans electos, qui investituras de manu laici per annulum et baculum acciperent. Graviter, inquam, memoria lapsus est Malmesbita ita scribens : « Cum Nicolaum I papam ducentis ferme annis ante Gregorium et Leonem IV, ante Nicolaum constet idem cavisse sub anathematis poena, quam legere est tomo II conciliorum, his verbis : Ut per laicos nullo modo quilibet clericus aut presbyter obtineat ecclesiam, nec gratis, nec pretio. » Quin et Alexander II Gregorii VII praedecessor probavit, servandamque praecepit hanc caeterasque Nicolai constitutiones. Etenim hanc Gratianus retulit Alexandri nomine, cap. 6, quaest. 7, can. Per laicos. Ubinam vero loci haec statuta renovarit, exprimit ipsemet, scribens in hunc modum : « ALEXANDER episcopus, servus servorum Dei, omnibus episcopis catholicis, cunctoque clero et populo, salutem charissimam, et benedictionem apostolicam. Vigilantia universalis regiminis assiduam sollicitudinem omnibus debentes, quae in Constantiniana synodo nuper celebrata coram centum et amplius episcopis, licet nobis immeritis praesentibus, sunt canonice instituta, vobis notificare curavimus; quia ad salutem nostram eorum exsecutores vos optamus, et apostolica auctoritate jubendo mandamus. Primo namque, inspectore Deo, ut a beato papa Leone et beatae memoriae Nicolao prius statutum est erga Simoniacos nullam misericordiam in dignitate servanda habendam esse decernimus. » Et paulo post sancta synodus hoc capite sub excommunicatione statuit, dicens : « Quicunque sacerdos vel diaconus vel subdiaconus post constitutum beatae memoriae praedecessoris nostri, sanctissimi papae Leonis aut Nicolai de castitate clericorum concubinam duxerit, vel ductam non reliquerit, ex parte omnipotentis Dei, et auctoritate apostolorum Petri et Pauli praecipimus, et omnimodo interdicimus ut missam non cantet, neque Evangelium, neque Epistolam ad missam legat. » Haec carptim ex synodo Lateranensi.
 
 
-[0127D] {#pl.158.0127d}
+[127D] {#pl.158.127d}
 Porro has Anselmi litteras Lugduno fuisse datas anno 1105 inde constat quod observaverimus in epist. 76 Anselmum Romam profecturum excessisse Anglia anno 1104 , et in Galliis supra tres menses esse commoratum, propter nimios aestus similisque corpusculi imbecillitatem, ita ut se dederit in viam Nonas circiter Augustas; hunc enim diem produnt epistolae 81 et 85 . Praeterquam, quod a vero abhorreat, virum multo confectum senio iisse et rediisse tam brevi ut eodem reverteretur anno quo discessisset, maximeque hiberno tempore.
 
 
-[0128C] {#pl.158.0128c}
+[128C] {#pl.158.128c}
 Hanc vero separationem Anselmi regiique legati Guillelmi Guarlenastii contigisse haud procul a Lugduno, Eadmerus, Malmesberiensis, et alii sunt auctores. Diversus igitur Lugdunum Anselmus multas insequentium epistolarum scripsit ad regem, reginam, antistites, coenobiarchas et coenobitas, aliique ad eum. Servati ms et Edm. servata Vobis Edm. votis Amen ms et Edm. omitt. Cum eodem ms collata Anselmus vocatus archiepiscopus Cantuar. Dominis ms Anselmus archiepiscopus Dominis Conversantibus et benedictionem ms conversantibus salutem et benedictionem Dilectionis vestrae procedit ms dilectionis procedit Mens quamvis ms mens humana quamvis Grata et vos ms Dei gratia et vos Sico quia ms scio quia Cum eodem ms collata Possum, cum, ms possim, cum Praecepit, si mihi praecipit ms praecipit, si mihi dixit Quia cum illum coronare nolo. Quo sensu id dicat Anselmus, non video, quia antequam Henricus eum primo revocasset in Angliam, jam insignia regis sumpserat ipsomet teste, epist. 40 supra. Praeterea ut monstravimus ad epistol. 88 , hae litterae fuere scriptae Lugduni intra annum 1105 ; Henricum autem fuisse in regem Angliae unctum anno 1100 , postrid. Kalend. August. uno testantur ore Hontidon. lib. VII Malmesbur. lib. V De reg. Angl., Florent. Wigorn. in. Chronic., Honed. in Annal. I part., Neubrig. lib. I, cap. 3. Quia jam dixi ms quae jam dixi In Angliam ms in Anglia Quod cognoscitur ms quod continget Super me quaslibet ms super quoslibet Et Alexander, qui maxime, etc. Hic Alexander (cujus etiam Willelmus Malmesber. in Cantuariensibus archiepiscopis subinde meminit, ubi maxime de Anselmo scribit) fuit Cantuariensis monachus, et ad Anselmum, Anselmi nostri nepotem destinavit lib. I ex Anselmi archiepiscopi dictis concinnatum, et 19 , capit. distinctum, ex centur. 10 catalog. scriptorum Britanniae. Dinerus ms Edmerus Religionem non ms religionem vestram non Ecclesiae vestrae ms Ecclesiae nostrae Avertere malitiam ms avertite malitiam Cum eodem ms collata Culpae possunt imputari ms culpae imputari Cum eodem ms collata De affectu ms de effectu Cum eodem ms collata Gemitus leni ms gemitus meos leni Vinculis tentus servorum ms nexibus tentus seniorum Circuncidit ms non circumcidit Labentem in ' ms labantem in Rigeas ms riges Amplectar vestigia tua, pedes exosculabor. Lectorem hic velim oratum, ne putet isthaec esse verba et voces; quod enim regina illa modestissima pollicetur Anselmo, eodem prorsus anno et caeteris, ut credibile est, praestitit. Testem habeo Matthaeum Paridem anno 1105 majoris Historiae id referentem. « Eodem, inquit, tempore David frater reginae Anglorum Mathildis, venit in Angliam, ut sororem suam visitaret. Qui cum nocte quadam in thalamum ejus ab ipsa vocatus venisset domum, invenit leprosis plenam, et regina, in medio stans, deposito pallio, linteo se utrisque manibus praecinxit, et aqua imposita, coepit lavare pedes eorum, et extergere linteo, et utrisque manibus constrictos coepit devotissime osculari. Cui frater : Quid est quod agis, o domina mea? Certe si rex sciret ista, nunquam dignaretur os tuum leprosorum pedum tabe pollutum, labiis suis osculari. Et illa subridens, ait : Pedes Regis aeterni quis nescit labiis regis morituri esse praeferendos? Ecce, ego idcirco te vocavi, frater charissime, ut exemplo meo talia discas operari; fac, rogo, quod me facere intueris. » Hucusque Matthaeus Paris, cui nonnulla adjecissemus, si venisset in manus nostras liber de ejus Vita scriptus, cujus mentionem facit Guillelmus Gemmeticensis, lib. VIII Historiae ducum Northmannorum, cap. 10. Ms. Victor. habet 8, in hunc modum. « Quantae autem sanctitatis et scientiae tam saecularis quam spiritualis utraque regina, Margareta scilicet et Mathildis fuerint, liber, qui de Vita ipsarum scriptus est, pleno sermone describit. » Hic autem Gemmeticensis locus ansam praebet monendi lectoris de rerum divinarum humanarumque cognitione, qua excelluit Mathildis, quamque testantur satis haec et aliae ejusdem ad Anselmum epistolae, ne quis existimet suo tantum scriptas nomine. Gemmeticensi calculum adjicit Willelmus Malmesberiensis, lib I De gestis reg. Anglorum in hanc sententiam : litteris quoque femineum pectus exercuit. Cum eodem ms collata A vobis quas ms a vobis discessi, quas Minus est ms nimis est Subtrahet ms subtrahit Et post ms ut post Mei vero immemor. ms mei non immemor Expulsus ms expulsis Investigavit ms investigans
 
 
-[0135C] {#pl.158.0135c}
+[135C] {#pl.158.135c}
 Apud Deum pro ipso, et me, et communi sobole, etc. Communis illa soboles fuit Mathildis filia cognominis hujus Mathildis Anglorum reginae, suscepta ex legitimo et pudico Henrici I toro, non incesto concubitu, ut Matthaeus Paris, Polydorus, et Arnoldus Vuion. lib. IV Ligni Vitae, capite 19 eos secutus imprudentissime, asserunt ex incerto vulgarique rumusculo ; nullum enim habent testimonium certius quam verba : Aiunt nonnulli, perhibent, etc., sicque aiunt « Mathildem inter monachos Wiltonienses et Rumesienses nutritam, virginitate jam dedicata, coactam et agnatorum precibus, et novi regis importuno amore, nupsisse, tumque diris prolem devovisse, si quam ederet; accidisseque ex genitricis voto quod Willelmum filium in Angliam transfretentem mare absorbuerit, et sinistri bellorum eventus eripuerint Angliae regnum Mathildi filiae ab Henrico relictum. » Egregiae profecto divinationes, aut potius ingenia recti devia. Sed ad rem. Quis credat D. Anselmum, virum Matthaei Paridis, Polydori et Vuionis judicio integerrimum, tam nefandas conciliasse nuptias? Quare illos ne pili quidem hac in re facio, tum quod, ut diximus, ex plebeia fama, (quae crebro mendax est) loquantur, tum quod hic quadragintos post Anselmum, ille centum et viginti annos Henrico III rege scripserit. Praestat igitur audire scriptores rerum gestarum synchronos, et primo Malmesburiensem bibliothecarium ita lib. V De regibus Anglorum loquentem : « Nec multo post suadentibus amicis, ac maxime pontificibus, ut remota voluptate pellicum, legitimum amplecteretur connubium, die sancti Martini accepit Mathildem, filiam Malcolini regis Scotorum, cujus amori jampridem animum impulerat, parvipendens dotales divitias, dummodo diu cupitis potiretur amplexibus. » Et rursus pag. 92 , fac 2 et 93 : « Ut ignobiles nuptias respueret (videlicet Mathildis) plusquam semel a patre oblatas, peplum sanctae professionis index gestavit. Quapropter cum rex susciperet eam thalamo, res in disceptationem venit, nec, nisi legitimis testibus productis qui eam jurarent sine professione causa procerum velum gessisse, archiepiscopus adduci potuit ad consentiendum. » Sic ille qui ne verbulum quidem habet voti a Mathilde violati, sed ne praestiti quidem, aut exsecratae sobolis, imo legitimum appellavit connubium, et pepli virginei aliquandiu gestati causam reddens gravem non famam popularem. Florent. Wigorniens., Guillelmus Gemmeticens., Henricus Huntidon, aequales Malmesberiensi ne de somnio quidem hujus fabulae meminere, qui alias de Mathilde breviter et praeclare locuti sunt. Ipsius quoque Mathildis testimonium, ut suam persequatur injuriam, praeterire religio mihi est; poterit enim audiri non ut accusatrix, sed ut testis. Ait ergo epistol. 55 supra : « Cujus (nempe Anselmi) sum benedictione in legitimum matrimonium sacrata, cujus precibus in coelesti gloria Deo annuente coronanda. » Nec horum verborum immemor Anselmus ad eamdem rescribens, inquit : « Memor est benigna vestra dignatio in epistola sua quod per me sit vestra celsitudo in conjugium legitimum desponsata, et ad regni sublimitatem me sacrante coronata. » Sic Anselmus cujus verbis si non accredat quis, impudentiam ipsam illum jure vocitaris.
 
 
-[0136D] {#pl.158.0136d}
+[136D] {#pl.158.136d}
 Sed nec in animum inducere possum virginem sanctissimam et singularis pudicitiae, si voto fuisset obstricta, tam nefando consensuram matrimonio. Jam vero quis credat eam male imprecatum soboli, cum Anselmi preces his litteris efflagitent pro salute ipsius?
 Quod tandem Paris et Polydorus opinantur, ad rem suam facere Willelmi Mathildis filii exitum infelicem, et Angliam Mathildi filiae ereptam nihil moror, cum ea, quibus maxime incumberent, everterim, contentus Mathildis innocentiam in transitu propugnasse. Statu vos intercessorem ms statu pium vos intercessorem Cum eodem ms collata Taliter scripsistis ms taliter, sicut scripsistis Quod decet ms quod vos decet Cum eodem ms collata Guentoniae ms Wentoniae Placebit ms placeat. Religiosis ms religiosis viris Aut fidem ms aut per fidem Cum eodem ms collata Non enim quod ego ms non enim ego Cum eodem ms collata Domnum Ernulphum ms. Domnum Priorem Ernulphum Collata cum eodem ms Deo correctionem ms Deo corde correctionem Igitur ut ms igitur vos ut Collata cum eodem ms Qua dilectione ms qua devotione Amorem a quo ms amorem Dei a quo Cum eodem ms collata Raynalmo Edit. Pic. Reinaldo Protegi et ms semper protegi et Dicere et ms decere et Cum eodem ms collata Amico G. ms amico Gunterio Dominum O. ms dominum Odanem Sed tamen ms sed timent Episcoporum Carnotensis et Parisiensis ms Episcop. Yvonis Carnotensis et Galonis Parisiensis. Cum eodem ms collata Quam vos ms hoc est quam vos Mihi credite ms mihi vos credite Etiam de ms etiam concedo de Qui me ms qui sic me Frater Orduine ms frater et fili Orduine Peccavit. voluerit ms peccavit et peccat, voluerit
 
 
-[0145D] {#pl.158.0145d}
+[145D] {#pl.158.145d}
 Forisfacturam exigit. Forisfactura, forisfactio et forisfactum vulgo synonyma sunt. Hic autem forisfactura significat multam pecuniariam a principe vel judice delinquenti impositam, Amende en punition du forfait. Et sic quidam hic accipi suadent Anselmi verba haec : « Dico enim vobis quod valde timere debetis quia pecunia taliter accepta (ut taceam quantum noceat animae) non tantum, cum expendetur, adjuvabit terrena negotia, quantum perturbabit. » Sic rursus usurpatur in legibus Willelmi Nothi, apud Roger. Honed., pag. 342, fac. 2 : « Quod si, inquit, aliter fecerit, solvat satisfacturam. » Et pag. sequenti : « Reddatur de rebus hominis illius, qui calumniatus est, quod dicitur scapus, et insuper regi forisfactura. » Et folio 345, pag. 2 : « Sacca est, quod si quislibet nominatim aliquem de aliquo calumniatus fuerit, et ille negaverit, forisfactura probationis vel negationis si evenerit, sua erit. » Et in titulo De iis qui pacem per breve regis habent, et proxime apposito titulo : « De istis octo libris rex habeat centum solidos, et consul comitatus, qui tertium habet denarium forisfacturae, quinquaginta solidos. » Iterumque titulo De latronibus pro latrocinio interfectis : Ab ipso vero die in quindecim dies reddat interfector episcopo tres forisfacturas. » In eamdem acceptionem videtur quadrare locus cap. 18 , distinct. 2, Cursus Northmanniae ms. in nostra bibliotheca sic : Ad ducem pertinent omnes forisfacturae mobiles. Forisfacturae autem mobiles sunt catallia, seu mobilia eorum qui per judicium damnati sunt. Sic Northmanni in suo cursu.
 
 
-[0147D] {#pl.158.0147d}
+[147D] {#pl.158.147d}
 Praeterea aliquando forisfactura usurpatur pro ipso scelere, seu peccato aut vi facta alteri, ut titulo De temporibus et diebus pacis domini regis earumdem legum Willelmi : Rex constringet malefactorem, ut emendet, cui forisfacturam fecit.
 Ibidem etiam forisfactum synonymus positum est juxta posterius forisfacturae significatum, his verbis : Si quis forisfactus regis misericordiam pro forisfacto poposcerit.
 Joannes Gerson tractatu contra obscenissimum Joannis Magdunensis carmen, quod vulgo Romantianum de rosa dicitur, et hoc vocabulo utitur, inducens pudicitiam ita supplicantem, ut, inquit, remedium ponatur, et brevis provisio de innumerabilibus forisfactis quae mihi intulit, necdum inferre cessat. Eo quoque accedunt verbum forisfacere, et forisfactus participium, educta ex vernacula nostra lingua forfaict, forfaire, forfaicture, peccatum, peccare. Videtur enim ab adverbio foris deduci, ita ut forisfacere sit quasi extra facere, quod peccatum homines foris vel extra jus et aequum faciat seu ejiciat. Possemus et hujus compositionem referre ad voculam monosyllabam for, quae crebro significat male, et forisfacere, malefacere. Harum autem litterarum et mulctae pecuniariae ab Henrico dictae clericis violatotoribus concilii Londinensis, meminit Malmesburiens in Anselmo. Porro ex Northmannia hanc epistolam fuisse datam anno 1107 colligitur ex Florentio Wigorniensi, et Matthaeo Paride, qui colloquium in Castro Aquilensi (ut Anselmus designat epistolam 112 sequenti) habitum inter regem et archiepiscopum, hoc anno recensent. Confer epistol. 111 , 112 , 115 . Cum eodem ms collata Negligentiae, sed opportunitatis quam monstras, opus non est absentia. ms negligentia, sed opportunitatis, quam monstrare opus non est, absentia. Ad ambiguitatem ms in ambiguitatem Cum eodem ms collata Aliud displicere ms aliquid displicere Satagitis ms satagatis Qua icunque ms qualiscunque Quod Deus ms quam Deus Cum eodem ms collata Quae accepistis ms ordinem quem accepisti Cum eodem ms collata Domino Regi ms Domino suo, Gratia Dei Regi Cui sic ms cui sicut Baldeninus ms Balduvinus Non cecidit ms nondum cecidit Vicinandum ms vici mundum Cum eodem ms collata A vobis ms vobis a Cum eodem ms collata Tuam suae ms tam suae Cum eodem ms collata Domino priori Ernulfo, priori scilicet Ecclesiae Cantuariensis, post Henricum Beccensem monachum, ad quem sunt epistol. 49 , 54 , 58 , 64 , lib I, nec non aliquot lib. II et III. Ernulfus autem, licet sic scribatur epistol. 80 , 82 , 90 , 101 , 110 hujus libri, et lib. II De gestis Anglorum pontif. auctore Guillelmo Malmesberiensi. Attamen in ms. tabulis nostris, Roger. Honed. Annal., Florentii Wigorn. Chronic., et epistol. 31 Ivonis Carnotensis scribitur Arnulfus in hanc sententiam : Arnulfus Belvacensis, monasterii Sancti Symphoriani monachus, vir prudens et religiosus, simili de causa, relicto monasterio (sic enim illic legendum est, non Canturiense, ut constat ex locis superioribus) monasterium regit. D. autem Symphoriani monasterium a Drogone 43 , Bellovacorum pontifice conditum fuit ad austrum in colle, ex adverso portae urbanae, cui D. Joannis nomen est. Porro locus Ivonis patria quidem Bellovaci (sed agnominati Carnotensis ob pontificatum a se Carnuti gestum) et Arnulfi coaetanei expungit quaedam in duobus scriptoribus Anglis, et cumprimis Malmesberiense bibliothecario supra dicente Arnulfum prius egisse monachum in coenobio S. Luciani a Bellovaco passus circiter triginta distanti contra septentrionem in conspectu praeterfluentis Tarae amnis. Sed id perfacile dabitur bibliothecario, qui forte, cum accepisset Arnulfum prius exstitisse monachum Bellovaci, potius in Lucianico, utpote longe antiquiori et celebriori quam Symphorianico suspicatus est, Balaeus cent. II, ut suam Angliam furtivis decoret pennis, praecise negat eum fuisse Bellovacum, refragantibus Ivone et Guillelmo Malmesberiensi, Arnulfi contemporaneis, nec non Anselmo nostro sic finiente epist. 65 , lib. I : Saluta Dn. Arnulphum Belvacensem. Hic igitur prioratu seu decanatu Cantuariensi laute honorificeque administrato, emicuit dignus qui praeficeretur coenobio S. Petri Burgensis in Anglia, tandemque post Gondulfi (de cujus pontificatu est scholion nostrum ad epistol. lib. I) mortem, Rofensi Ecclesiae; ubi quam elegantissime sit functus partibus egregii antistitis enarrat Malmesberiensis in Rofens. episcopis, ubi sub finem computans annos sui pontificatus, ait : Vixit in episcopatu dies aliquot super novennium; decessitque quatuor et octoginta annos natus, multa probitatis suae monumenta relinquens. Malmesber. astipulatur, Continuator Florentii Wigorn., Matth. Paris. in majore Histor., Rogerus Honed. in Annal. Fato tandem cessit anno 1124 , et quidem Romae (si Balaeus frequenter ἑμβαλλάων fidem mereatur), licet allegati scriptores Angli, Balaeoque seniores annis, ne verbulum quidem fecerint. Sed et tam varia versicolorque, ut ita dicam, de Arnulfo Balaei apud historicos narratio texta est, ut cunctis perlectis quid sis lecturus, nescias. Martinus Polon. lib. IV De pontif. Roman. in Paschali II loquitur de quopiam haeresiarcha Arnulpho (sic enim legi in nostro ms. cum edit. Antuerp. 1574 legat Arnulphum ), sed nullius eum dignitatis aut conditionis fecit. Scedelius in registro Chronic. dicit eum ex abbate S. Medardi Suessionensis creatum Lugdunensem archiepiscopum. Supplem. Chronic. lib. XII, fuisse abbatem (sed anonymi apud eum coenobii) posteaque Lugdunensem archiepiscopum, canonicorum regularium magnificum propagatorem, et insignem verbi divini praeconem, adeo ut, cum Romae gravius insectaretur clericorum petulantiam, ab iis fuerit peremptus. Platina in Honorio II postrema haec cecinit, at num is fuerit monachus, eremita vel presbyter, non pronuntiat. Balaeum sola reddidit synonymia audacem et mendacem (quem etenim vidimus impostorem pro assignanda patria, fideliorem in ejus morte dicenda non habebimus), ne vero securum et, ut spero, veracem stabilemque cum probatis scriptoribus Anglis, testes deprehensi, aetuantes et de veritatis gradu dejecti. Hoc unum prodet, nempe de archiepiscopatu Lugdunensi tributo a Jacobo Bergon. et Scedelio, quoniam in duabus archiepiscoporum Lugdunensium nomenclaturis apud Democharem descriptis, ne unum quidem deprehendes hujus nominis pontificem; quod et Balaeus minime ambit. Solum odium, et quidem plus quam Vatinianum, quo Romanam insectabatur Ecclesiam, hocce atramento ejus tinxit pennam. At ne quis putet religionem in Arnulfo solam viguisse, suae doctrinae habebit haec monimenta. Nempe : Solutiones quaestionum a Lamberto coenobiarcha Bertiniano propositarum venerabili ac in gremio charitatis. De corpore et sanguine Domini lib. I : Faciem tuam non velabis. De sex verbis Domini : Ultima Christi in cruce verba. De operibus sex dierum lib. I. Homelias et sermones lib. I. Et gratiam ms et benedictionem Fugientis curam ms fugienti, curam Avertere possumus ms avertere possimus, Illum non ms illam non Cum eodem ms collata Et suam, etc. ms et suam, quantum valet Tribulationibus vestris; hortans ms tributionibus : hortans Ego autem ms Eos autem Et ut omnipotens ms et ut eis omnipotens Cum eodem ms collata Abbatiam Malmesberiae. Lingua Westsaxonica dicitur Maildulfesburch, vulgo Malmesberia, vel Malmesburia, sita in Witensi pago, dioecesi Saresberiensi in Anglia; primo inchoata a Meidulpho Scoto monacho, sed anno 657 maxime aucta ditataque a Leutherio Westsaxonum episcopo, Agilberti Parisiensis antistitis nepote. Sed multo ditior fuit viris cruditis, inter quos non tenet postremas Guilhelmus, a sui coenobii nomine cognominatus Malmesberiensis, proprie tamen Homerset, homo impense doctus diligensque historicus; quem non semel produxi, quique obiit anno 1142 . Porro ex quo Calviniani Angli diruerunt hoc monasterium, suisque ministellis tradiderunt, ut in eo juventutem docerent, nullus illic potuit habitare; aut si quis, vel insanus, vel impius invasit. Ciceronis, Demosthenis aut Quintilliani. ms Ciceronis Fabii aut Quintiliani acumina Elubratio ms elucubratio Obedientia judicat ms obedientiae adjudicat Domno Ernulpho ms Domno Edulpho Cum eodem ms collata De Abbatia ms quia de Abbatia Cum eodem ms collata
 
 
-[0157C] {#pl.158.0157c}
+[157C] {#pl.158.157c}
 Gerardus Eboracensis archiepiscopus, etc. Ad Gerardum sunt epistolae 53 et 60 , supra qui ex Herefordensi episcopo post Thomam Bajocensem archiepiscopii Eboracensis infulas adeptus est. Eboracum vero, Anglice Iortz, Gallice York, est urbs celeberrima, insulae Anglicanae ad aquilonem inter Uscam et Foffam flumina, quae ipsam praeterlabuntur civitatem, ac inde simul juncta Humbrum influunt. Licet autem post annum salutis redditae 182 fuerit sedes archiepiscopalis, tamen a quibusdam translata fuit ad Hangustaldum, ejusdem archiepiscopatus villam, ut scrupulose observavit Malmesberiensis in archiepiscopis Eboracensibus.
 Roberto Cestrensi fuit cognomento de Limmesia, seditque annos supra triginta, ut legi in Tabulis mss. Cestrensium episcoporum nostrae bibliothecae.
 Herebertus inter Orientalium Anglorum episcopos primus, dictus est Norwicensis a vico Norwic, commercio populique frequentia celeberrimo, quo Herebertus cathedram transvexit. Priores enim antistites Domucenses et Helmonenses, tandemque ex duobus sacerdotiis unum effectum est apud Helmacham villam; ex qua Agelmarus, seu Ethelmerus Thedfordum recessit, ut Helmanensium episcoporum tabulae mss. in nostra bibliotheca testantur, quod tamen a Malmesber. lib. II De pontif. Ang. video tribui Herfasto, qui in nostro mss. praeponitur Agelmaro. « Herebertus denique, vir magnanimus et admodum litteratus, pius monachus et prior Fiscannensis, deinde abbas Ramesiensis, et ex abbate Ramesiae empto praesulatu Thedfordensis Ecclesiae factus est episcopus; poenitens vero Romam profectus est, indulgentiaque accepta reversus, sedem transportavit ad Norwic, ibique monachorum congregationem condita ecclesia sancte instituit. » Hucusque de Hereberto noster ms. codex.
 
 
-[0158C] {#pl.158.0158c}
+[158C] {#pl.158.158c}
 Radulfus Cicestrensis. Ita restituimus ex mss. fabulis Cicestrensium praesulum, impressis Florentii Wigor. caeterisque historiis Britanniae excusis. Nam exemplar harum epistolarum calamo exaratum legebat Robertus, forsan ex librarii incogitantia, alterius Roberti nomen ruminantis.
 Samson Guigorniensis, non Satiso, quemadmodum legitur Ivon. Carnot. epist. 76 . Cujus tamen scholion monet in aliis codicibus haberi Sanson, et nos ita legimus ex plurimis scriptoribus Angl. et ms. tabulis Guigor. episcop. in hunc modum : Anno 1096 Sanson Bajocensis consecratus est ab Anselmo archiepiscop. in ecclesia S. Pauli Londoniensis, XXVII Kalend. Julii. Hic fuit frater Thomae Eborac. quem promovit Odo Bajocens. episc.
 Guillelmi Wintonensis meminit Anselmus epist. 70 , 95 et 105 . Has autem Britanni antistites idcirco litteras mittunt Anselmo, quia, etsi ab Henrico rege universa sui archiepiscopii praedia et jura recepisset in conventu Aquilensi, ut apparet ex epist. 110 , 111 , supra distulit tamen reditum in Angliam, quia nolebat cum pontificibus a rege investitis versari. Eam ob rem denuo postremoque Guillelmus Warlevast regis, et Balduinus Anselmi legati Romam contendere; unde tandem litis diutissime contestatae, tamque inique, hoc retulere judicium ab ore Paschalis, scilicet electos praesules ab Anselmo recepturos annulum et virgam. pontificiam, regi vero facturos fidelitatem. Interea dum Romam iretur, crebrae ex Anglia querimoniae et litterae perferebantur ut quam citissime rediret. Videbant enim universi episcopi omnia in pejus ruere et retro sublapsa referri, volebantque mederi, sed non valebant nisi Anselmo praesente. Habe in ms habes in Ad nos, vel ms ad nos, veni cito, vel Nostra, sed ms nostra sunt, sed Cum eodem ms collata Quia praesentium ms quia latores praesentium Non vult ms nondum vult Cum eodem ms collata Baldivini ms Balduvini Quos humaniter ms quos jam inaniter Utile ms videre Tantorum ms tantorumque Christi sunt, quaeram ms Christi, quaeram Cum eodem ms collata Decidit. Proinde ms decidit, non proficit. Proinde Deficit : ita ms decidit : ita Vestra in ms Vestra sicut in Illi scandalum ms illis scandalum Cum eodem ms collata Hervaeus. Polydoro lib. XI Histor. Angl. Henricus. Sed Malmesber., Honed., Matthaeus Paris, mss. schedae episcoporum Helyensium certiorem faciunt fidem, quae eum Hervaeum vocant. Primum fuit Bancoriensis antistes, successor Davidis, illius scilicet egregii hyperaspistae Henrici Quinti imperatoris, ob iniquam probrosamque Paschalis secundi papae captivitatem. Erat autem Bancor (unde et Bancoriensis, Bangoriensis et Bancorensis formantur) tempore Britonis civitas, et Arturo rege sedes pontificia in Wallia, tertia parte insulae Britannicae ad umbilicum Galliae (qui quidem locus in Arnonia Venedotarum terra), haud procul a trajectu in Monam insulam Britannico vocabulo fuit appellatus Banchor, nunc vero Bangora seu Bancora. Illic autem testimonio Bedae lib. II Histor. eccles. Anglic., cap. 2, floruit coenobium duorum millium monachorum, qui eptarchia regebantur. Divus Bernardus in Vita S. Malachiae copiosiorem fuisse gregem insinuat, addens ob majorum primorumque incolarum sanctitatem fuisse illic conditum oratorium ab eodem Malachia, et inhabitatum. Henrico autem primo rege cum solo aequatum fuisset locus episcopatus, ut nec esset in quo episcopus pedem figeret, petiit a rege sibi dari Lexoviensem ecclesiam; sic enim scribo, non Luxoviensem, ut epistol. 174 , 178 , 179 , 181 , Ivon, Carnotens. Alioquin nihil videas discriminis inter ecclesiam Lexoviensem pontificiam Lugdunensis secundae in Neustria et Luxoviense coenobium, Columbano protocoenobiarcha illustre conditum in Burgundia, non in Germania, ut sensit Robertus Caenalis Abrincatum episcopus, lib. II De re Gallica, perioche nona. Burgundiam enim semper Gallici fuisse juris Guillel. Paradius ostendit cap. 10 sui libri De antiquo statu Burgundiae : « Cum igitur ob causas ab Anselmo redditas (sic enim lego factitatum ab Ivone Carnotensi in transferendo Gualone ab Ecclesia Bellovaca, cui sacratus fuerat, ad Parisiensem, epist. 169 , juxta finem et 171 ), Hervaeus Lexoviensem nequiret obtinere sedem, Lincolniensisque dioecesis longius protenderetur, ad minuendam episcopi curam et laborem, concilio habito, novus episcopus positus est in Helyensi coenobio, anno Christi 1109 , Anselmi postremo, Henrici regis IX. Est vero Helys (unde et Helyensi monasterio nomen) insula ad austrum Angliae, dulcibus aquis circumfusa intra limites Cantabrigiensis comitatus, quem Hervaeus impetravit ut sibi posterisque esset abunde quo viverent honeste pro dignitate. » Lexoviensi ms Luxoviensi Collata cum eodem ms Diligere et ms diligere simul et Notificari, quia ms notificari in saeculo, quia Ei quae ms ea quae Collata cum eodem ms Ad me pertinere ms ad me non pertinere Collata cum eodem ms Audivi, amice ms audio, amice Collata cum eodem ms Ago Deo ms agimus Deo Vitam perducat ms vitam vos perducat Coepisti habere ms coepistis habere Collata cum eodem ms Lunerim ms Luverim Recta, et quae ms recta est, et quae Custodire ms custodite Tali voluntas ms talis voluntas In toto nisu ms ut toto nisu Amen . . . Amen. ms omit. Collata cum eodem ms Amico Turoldo ms amico charissimo Turoldo Turoldo. In Chronic. Beccensi habetur prolixa mentio de eo. Quam idcirco sic perstringemus, ut nihil quod ad historiam spectet, excidat. Turoldus igitur, Hugonis Euremondensis germanus, vir non postremae nobilitatis et potentiae, cum ad Ecclesiae Bajocensis regimen fuisset evectus, paulo post divino sic exarsit amore, ut universam saeculi honestatem pro stercore habuerit, et Becci monachum induerit. Nec sine magna fruge. Nam eo tandem ascendit submissionis, modestiae, gravitatis, prudentiae observantiaeque monasticae, ut admirationi foret ipsis optimatibus Beccensibus. At vero, ut magis magisque splendesceret, visum est divinae sapientiae eum diutius excoquere in fornace doloris (quem rupturam dicimus) sic eum excruciantis, ut non parva intestinorum portio in scrotum descendens pene hominem exanimaret, et denuo conscendens, quidquid cruciatus de descensu videbatur defuisse, fenorum fenoribus repeteret. Interea Dei servus fortiter cum interno luctans hoste, semper ejus furorem celabat, sperans divino tandem reprimendum auxilio, sicque nemini (quod clam esse peroptabat) detegere cogeretur, et quidem virginei pudoris studio. Cessit tamen, cum semel intestina sic relaxata et inflata sunt, ut de interiori eorum regressu desperans, abbatem Willelmum ccersierit, qui haud mora cum fratribus advolavit. Conspicatus Turoldum morbo pene enectum, coelestis medici manum implorat. Ipse quoque aegrotus, animo sanus, plurimumque vividus, ad divae Fidis virginis opem celeriter confugit. Nec frustra. Coepit enim meliuscule esse et dormire. Inter somnum vero audivit vocem hujuscemodi : « Surge sanus, et intellige precibus beatae Fidis integrae te redditum sospitati; et ad te accersito hoc ipsum indicabis abbati. Orabis etiam ipsum quatenus fratrem Girardum cognomento Giffardum, Longevillam dirigat, qui salvatori tuo gratias pro salute tibi concessa referat, ac candelas super ecclesiae altare reverentissime offerat. » Ipsissima sunt Chronici Beccensis verba. Turoldus, somno excitus, pudendis admovet manum, deprehendit tactu veritatem coelestis admonitionis restitutionemque tam insperatae sanitatis. Unde in doxologias gratiasque supremo pharmacopaeo nec non ejus ancillae sanctissimae Fidi habendas effunditur. Abbas, hoc audiens, incredibili exsultavit gaudio, Turoldumque una cum Giffardo Longevillam misit reddendi voti ergo. Porro hanc sanctam Fidem, cujus obsecrationibus convaluit Turoldus, videtur esse illa ipsa de qua Martyrolog. prid. Non. Octob. Concupiscunt sicut ms concupiscunt, quae nullatenus possunt satiare mentem, sicut Collata cum eodem ms Sicut in ms fieri in Dulcissima ms dilectissima Collata cum eodem ms Reverentiam sicut ms reverentiam vestram sicut Consilium autem meum, etc. Arnulfus Lexoviensis in epistol. ad Danielem, priorem S. Barbarae, recte, quod quemadmodum ad prioratum non se debuit ingerere, ita vocatus non debeat recusare : « Quia, inquit, non minus delictum tumor inobedientiae quam zelus ambitionis importat. Quod si non ex tumore, sed humilitate potius, sicut putas, et timore desistis, pusillanimitatem haec mihi sapit humilitas. Veni igitur, quoniam cum ipso onere gratia tibi divina concrescet. » Sic ille. Multum praebeat ms nullum praebeat Posset valere ms possit valere Veniale ms valde veniale Collata cum eodem ms Droarnensi ms Troarnensi Domino Rodulpho ms Domino abbati Rodulpho Et sicut legitur de quodam sancto viro, etc. Is (vel allucinor) fuit Paulus abbas eremi Panephisiae, tanta membrorum debilitate constrictus quadriennium, ut eorum functione penitus careret, et a viris curari nequiret; eamque ob rem traditus sanctis virginibus, apud quas et defunctus est. Vide Cassian, collat. VII, cap. 26 , ubi reperies oleum defluens ex unctis sancti viri membris tam fuisse salutare ut infirmis salutem restitueret. Per tribulationem ms per tribulationes Collata cum eodem ms Regi et ms semper regi et Collata cum eodem ms Ludinensi ms Lunnicensi Laetari ms laetam Scriptum est, qui ms scriptum est de eo qui Et de vestris ms ut de vestris Cum eodem ms collata Monasterium et ms Monasterium suum et Deo gratiam ms Deo per gratiam Ut adhuc ms adhuc ut Collata cum eodem ms Respectui ms respectu Consolatione diutius ms consolationi diutius Placidae voluntati ms placidae vestrae voluntati Substernet. ms substernat. Amen. Collata cum eodem ms Perdimus quem amamus ms perdimus amorem quo amamus Cum eodem ms collata Quae fecistis ms quae facitis Dicitur quod viri ita libere et publice uxores suas aliorum uxoribus commutant. Epist. 141 , supra, idem praemonuerat, sed quia, ut liquet, neglectum fuerat, rursus inculcat. Sane ante Anselmum Gregorius papa VII aliquid simile audierat, unde Lanfrancum per litteras (quarum majorem partem retulimus in epistol. 31 , lib. II) monuit serpenti morbo occurrere his verbis : « Tuam vero fraternitatem, etsi monitore non egeat, impellente tamen nos sollicitudine admonemus, quatenus graviora usquequaque vitia resecare studeat, et inter omnia, et prae omnibus, nefas quod de Scotis audivimus, quod plerique videlicet uxores non solum deserunt, sed etiam vendunt, modis omnibus prohibere contendat. Ad haec enim apostolica te auctoritate fultum esse volumus, ut non solum in Scotis, sed etiam in aliis (si quos in Anglorum insula tales esse cognoveris) dura animadversione punias, et radicem tanti mali prudenti sarculo correctionis penitus exstirpare non differas. » Sic Gregorius ad Lanfrancum, qui monitis pontificis continuo morem gessit. Nam post Gregorianas litteras sequuntur proxime aliae ejusdem Lanfranci, ad Gothricum Hiberniae regem, ubi post captatam in limine benevolentiam, haec insunt : « In regno vestro perhibentur homines, seu de propria, seu de mortuarum uxorum parentela conjuges ducere. Alii, legitime sibi copulatas pro arbitrio et voluntate relinquere; nonnulli suas aliis dare, et aliorum infanda commutatione recipere. Haec, et si qua sunt alia crimina, propter Deum et animam vestram in terra potestatis vestrae corrigi jubere, talesque vos cum divino adjutorio vestris subditis exhibere, ut et amatores boni bona amplius diligant, et appetitores mali pravas actiones nequaquam exercere praesumant. » Ita Lanfrancus commonuerat regem. Verum nescio an surda aure isthaec praeteriisset, aut mors irruens sancta ejus praevenisset desideria; saltem constat ex aliis litteris Lanfranci ad Terdelvacum, Gothrici successorem, datis, nihil fuisse adhibitum remedii tam pestilentiae morbo. Substomachans enim, paulo ante medium scribit : « Inter multa quae placent, relata nobis sunt quaedam quae disciplicent, scilicet quod in vestro regno quisque pro arbitrio suo legitime sibi copulatam uxorem nulla canonica causa interveniente relinquit, et aliam quamlibet, seu sibi, vel relictae uxori consanguinitate propinquam, sive quam alius simili improbitate deseruit, maritali seu fornicaria lege punienda temeritate conjungit. » Hactenus Lanfrancus, ex cujus praeteritis adhortamentis si praesentia liceat Anselmi comprobare, ausim dicere non ex Scotorum vel Hibernorum, sed Anglorum longe antea depravatis moribus natam hanc lethalem gangrenam paulatim vires et augmentum sumpsisse. Nam Gildas in Excidio Britanniae supra mille annos dixit : Reges habet Britannia quamplurimas conjuges habentes, sed scortantes. D. Bonifacius martyr et archiepiscopus, legatus Germanicus objicit Ethelbaldo regi Anglorum apud Willelm. Malmesbur., lib. I, De reg. Angl., cap. 4 : Audivimus quod optimates pene omnis gentis Merciorum tuo exemplo legitimas deserant uxores, et adulteras, et sanctimoniales constuprent, etc. Quod autem fuerit Scotis haec libido quasi haereditaria arguit D. Hieronym. lib. II, adversus Jovinianum : Scotorum natio uxores proprias non habet, et quasi Platonis Politicam legerit, et Catonis sectetur exemplum, nulla apud eos conjux est propria, sed ut cuique libitum fuerit, pecudum more lasciviunt. Taceo pudenda et persimilia memoratis libidinibus, quae Sylvester Giraldus centum post Anselmum annis notavit de Hibernis, distinct. 3, Topographiae Hibernicae cap. 19 . Quam vero altas hic morbus egisset radices, adeo ut nec hujus epistolae medicatis evelli potuerit consiliis, palam fit ex concilio Casellis, archiepiscopali Hiberniae civitate, habito anno 1171 , et ab Alexandro III probato; in cujus concilii placitis id potissime jubetur, ut omnes laici qui uxores habere velint eas secundum jus ecclesiasticum habeant. Roger Honedenus retulit in poster. parte Annal. Sed nec hoc decretum (ut liquet in signato Sylvest. Giraldi testimonio) valuit exstirpare : tam piceum est impiae Veneris malum. Expeditis ms expetitis Transibitis ms transieritis Collata cum eodem ms Cellario ms Cellerario De bona ms ex bona Sic salvus ms hic salvus Non modo ms non vales modo Facias : ms facies,
 
 
-[0181C] {#pl.158.0181c}
+[181C] {#pl.158.181c}
 Facere vultis, ut electus episcopus Sancti Andreae de Scotia apud Eboracum consecretur. Quoniam ad Eboracensem archiepiscopum pertinebat consecratio omnium episcoporum, praeficiendorum Ecclesiis insularum Orcadum, id est Hiberniae et Scotiae, Thomas necdum acceptam χειροτονίαν alteri volebat conferre aut curare conferendam. Quod Anselmus probibuit recte dicens non posse quem animarum curam demandare, quam non susceperit. Initiando autem episcopo nomini erat Turgodus, Ecclesiae Dunelmensis prior. Coeterum, quod Scotorum et Hibernorum antistitum initiatio sit pontificis Eboracensis et hujus (de quo fit sermo) fratruelis, ad Lanfrancum, sed non Lanfranci ad ipsum; quas ad litteram subjicio, priores sic habent : « Piissimo, etc. Ecce, Pater sanctissime, filius tuus ad te clamat, sed magis filia, Eboracensis videlicet Ecclesia, ad eam, cui divina dispositione praesides ecclesiam; tanquam ad maternum recurrens sinum, pie postulat ut ex abundantia maternarum deliciarum reparetur inopia suarum se deserentium; imo longe et inter barbaras nationes positarum virium. Siquidem venit ad nos quidam clericus, quem misit Paulus comes cum litteris sigillatis de Orcadum partibus significans in eis episcopatum suae terrae eidem clerico concessisse. At ille antecessorum suorum ordine custodito, postulat a nobis consecrari episcopum, cui, quod juste petit, injuste denegare non possumus. Precamur ergo ut nobis duos episcopos dirigat paternitas vestra, quorum fulti orationibus et auxilio, tantae rei sacramentum canonice compleamus. Illa autem procul arceatur suspicio, quam nuperrime noster frater nobis et coepiscopis subintulit Remigius, me scilicet imposterum quaesiturum Dorcacestrensis vel Wigornensis episcopi subjectionem hac de causa. Dico enim coram Deo me nunquam hoc facturum. Si placet igitur sanctitati vestrae, ut juxta petitionem nostram nobis facere dignemini, locum Eboracum; tempus, V Non. Martias nobis immutabiliter constituimus, et vobis significamus. Ergo vivas et valeas, et spiritualibus incrementis usquequaque proficias. » Hactenus Thomas. Ex cujus verbis perspicuum est, quod altius in Lanfrancum cristas olim erexerat eamdem ob causam quam hic Thomas suus fratruelis, tanto demissius inclinasse; adeo ut non nisi tacito Lanfranci permissu, vereatur se nuncupare archiepiscopum Eboraci. Sed Lanfranci responsum conjungamus, quo et id juris spectans ad Eboracensem cathedram gravius probat.
 
 
-[0182C] {#pl.158.0182c}
+[182C] {#pl.158.182c}
 « Lanfrancus, etc. Insinuavit vobis venerabilis frater noster Thomas Eboracensis archiepiscopus advenisse de Orcadum insulis ad sequendum clericum, quem in episcopatum ipsius terrae, praecipiente et insinuante Paulo comite, testatur esse electum. Et quia ex antiquo more sui juris est praefatarum insularum praesules consecrare, petiit a me ut mittam sibi de nostris suffraganeis duos qui tantae rei sacramentum cum eo valeant celebrare. Rogantes itaque praecipimus, et praecipientes rogamus, quatenus omni excusatione submota illuc eatis et ex nostro praecepto secum, quod justum est, in tantae rei mysterio compleatis. Non enim decet ut qui sacrandus in hanc terram venit, et cum omni humilitate sacrari se postulat, inopia adjutorum a tanto regno non sacratus abscedat. Terminum hujus consecrationis lator praesentium vobis indicabit. Et ne forte solliciti sitis, putantes quod vel ipse vel successores ejus hac occasione super ecclesias vestras jus praelationis quandoque conentur arripere, litteras quas ipse mihi transmisit, fraternitati vestrae, sollicitudinem de futuro gerens, curavit transmittere. Quas et has (quas vobis transmitto) in archivis ecclesiarum vestrarum, ob memoriam futurorum, servatum iri praecipio. » Sic Lanfrancus, qui et profitetur ab Eboracensi archipraesule inungendos esse episcopos Orcadum, ita tamen ut Cantuariensis primas ad eum mittat duos comprovinciales episcopos, qui ei adsint ad inaugurationem sacram peragendam : neque ob rem sibi valeat aliquid in eos juris vindicare. Unde et hic Thomas (ad quem Anselmus) Ecclesiae Scoticae designatum pontificem initiare non poterat. Cum eodem ms collata Voluntate ut unusquisque ms voluntate, unusquisque Contentio volo ms contentio vero Collata cum eodem ms Anselmus Ecclesiae Cantuar. ms Anselmus servus Ecclesiae Cantuariensis Cum eodem ms collata Reverendo abbati Willelmo, etc. Ille ipse Willelmus, Becci tertius archimandrita, de cujus electione scribitur epist. 8, supra, ad quem recensuimus ejusdem Willelmi natales, pueritiam et monachismum, et quidem ex Beccensi ms., quod etiamnum suppeditabit in materiam brevis et apertae narrationis de ejus interitu, ut cujus sancta feliciaque primordia illic exposuimus, hic feliciorem, etsi Beccensibus lugubrem, dicamus ejusdem finem. Anno vicesimo sui muneris, mense Septembri, decidit in aegrotationem, quae lente seniles artus consumens vitalem ejus mortem prorogavit ad insequentis anni mensem Martium. Tum enim gravior solito et potentior eum lecto fortius quam Prometheum Caucaso alligavit. Inter haec Ricardus abbas Pratellensis coenobii (quod Rogerius Bellomontanus Hunfridi filius constituit in fundo suo, sic enim scrupulose Guillelm. Gemmet. lib. VII, Histor. Ducum Norman., cap. 22 , observavit) convisit Willelmum, ac mox Beccenses fratres. Tunc vero et obsecrationibus, et ecclesiastico chrismate roboratus est Willelmus. Boso autem, prior Beccensis (jam enim Baldricus, ad quem sunt epistol. 7 et 8, supra, e vivis excesserat), monuit Willelmum ut moribundus filiis coelestem quamdam legaret benedictionem. Erecta igitur manu illis bene precatus dixit : « Amate claustralem vitam, quia reparatio est ordinis nostri; et non quaeratis habere obedientias in saeculo, quoniam in eis multi perdunt animas suas, et quantocius abbatem eligite, quia non est bonum tale opus differre. » Haec fatus, obnixe rogavit eos suo nomine fundere vota. Erat enim pro more, ut si quempiam virum nosset integerrimae vitae, communionem precationum ejusdem cupidus ambiret. Sub haec propter repentinos tumultus aliquot in Northmannia excitatos Henricus, Nothi filius et rex, advolarat ex Anglia; isque paschalem circiter solemnitatem venit Beccum, ubi Beccenses nonnulli ei supplicarunt ut in morituri locum sufficeretur quispiam Beccensis. Id ut Willelmi auribus insonuit, cavit ne suam exoraret sedem. Henricus autem, cognita Willelmi invaletudine, perhumane invisit, eumque alloquens humi residebat pro hominis observantia. Willelmus contra, futuro sui coenobii prospiciens statui, supplicavit Henrico ut monachum mediae aetatis et integrioris vitae praeponeret Becco. « Quem » inquit? Willelmus contra : « Ecclesiasticae sanctiones universis interdicunt praepositis electione successoris. » Dixerat haec, et dicentis dexteram ori oculisque rex admovit. Quamobrem fratres psalmos legere poenitentiales, sanctorumque litaniam, inter quae animam exhalavit. Mox pro more cadaver sacris indutum vestibus in basilicam delatum, coram maxima collocatum est ara, quo et monachi et laici convicaneique lugubres facturi preces ventilabant. Sed et rex, quem supremo halitantem viserat omni carentem spiritu dignatus est suprema visitatione. Praeter illum, novem abbates, clericorum monachorumque turba innumera, et inter hos praecipuus venit Joan. Lexoviensium pontifex, qui et suprema defuncto persolvit obsequia : mendicorum quoque non defuit multitudo, in quorum gratiam defunctique opem biduo tam largae fuerunt eleemosinae distributae, ut nullus inanis redierit. Interea Willelmi cadaver inhumatum in exedra capitulari, ad dexteram Herluini fundatoris. Willelmus autem anno aetatis XXV, Becci monachum professus est, quindecim annis privatus ibidem vixit, triginta et dimidio praefuit, sicque LXX natus annos obiit anno 1124 , Kalend. Maii, et hoc fuit donatus epitaphio. Abbas Willelmus praeclari generis ortus Tempore primaevo fit religionis amator, Aetatis quinis lustris jam rite peractis, Suspirando Deum coepit contemnere mundum, Terrea divisit, sed Christo totus adhaesit, Ut nudum nudus Dominum famulus sequeretur. Confestim Becci juga sumpsit suavia Christi, Quae per quindenos constanter pertulit annos Anselmo post Anglorum praesule facto, Iste loci curam coepit fratrumque regendam : Quem gravitas morum, vel vita decusque parentum Fecerunt clarum permultis ac venerandum. Doctus erat, blandoque loquens sermone placebat : Actibus et verbis subjectos erudiebat. A puero vitae fuerat servator honestae; Cordis munditiam servans carnisque perennem. Beccum ter denos auxit rexitque per annos : Blandus subjectis rector, durusque superbis. Vir tantus, meritis morum ditatus opimis, Nequaquam valuit nexus evadere mortis, Aprilis sexta decima surgente dieta Complevit cursum vitae praesentis, et actum, Commendans animam coelo corpusque sepulcro. Exspectat tempus quo judicet omnia Christus. Ecce sub hac tumba pulvis sunt membra sepulta, Cui praestet Dominus veniam vitamque rogemus Id vero epitaphii Beccensi ms. insertum non vidi in memorato capituli loco. Existimarim, nec falso, cum instauraretur (instaurationem enim recentiorem ipsa loci facies nova et quodammodo puerilis testatur) tum vel situ obducta seu rubigine, eamque ob rem neglecta. Collata cum eodem ms Tibi, Thoma, in conspectu, etc. Hanc Anselmus scripsit epistolam nullo non noto charitatis lapide. Nam teste Bibliothecario Malmesberiensi, Thomas ab Anselmo primo accitus, ut Cantuariam veniret a se inaugurandus, sibique pro more obedientiam firmaturus sacramento, benignas egit gratias pro invitatione, petiitque inducias ad tam celebris operis apparatum. Secundo accitus, respondit se rationibus suorum clericorum adduci ; tandem per episcopos Londinensem Rofensemque conventus aperte se denegavit venturum. Quamobrem quem privatis monitionibus pellicere nequierat Anselmus, postremo publicavit quasi contumacem hoc programmate exsecrando, quod etiam retulit Willelm. Malmesb. in Eboracens. archiepisc. Post haec dum Henrici summatumque Anglicorum consiliis Thomas commonetur, Anselmus decessit, relinquens eum sua benedictione (quam spreverat arrogantius, spretamque serius doluit) privatum. Coactus igitur tandem episcopo Londinensi Richardo Belmozio pollicitus est et unctus. Post quinquennium, VI Kalend. Mart., desiit esse in vivis eo splendidius, quo vixerat obscurius ob pudendam suae pervicaciae caliginem. Cum enim decubuisset lecto, consulti medici responderunt nunquam convaliturum nisi feminei coitus opera. Quod responsum fetidumque exsecrans pharmacum, congemuit hoc planctu : Vae aegritudini cui competit talis medicina; et sic virgo electus a Domino (inquit Roger. Honeden. in Annalib.) vitam finivit temporalem. Quamobrem jure de eo quod Angelus Politianus de Michaele Verino, cani potest. Sola Venus lento potuit succurrere morba. Ne se pollueret, maluit ille mori. Imo virile laudandumque Thomae responsum fas est Verini aeque laborantis exprimere distichis quorum unum ad Petrum quemdam sic direxit : Cur Petre virgineum hortaris me ponere florem : Non faciam; vel si hoc certa paranda salus. Et rursus ad praeceptorem. Promittunt medici coitu mihi, Paule, salutem : Non tanti vitae sit mihi certa salus. Paroecia ms parochia Britanniae ms totius Britanniae Fueris, ne pro episcopo iidem in aliqua Christiana communione te suscipiant ms fueris pro episcopo vel in aliqua Christiana communione te suscipiat Incoepisti ms suscepisti Cum eodem ms collata Charissimis domino, etc. ms charissimis et desideratissimis domno, etc. Quantumque ms quantumcunque Frater uterinus ms fratres uterinos Semper vos, et ms semper vos extendatis, et Collata cum Edit. Gothica et Coloniensi 1573 Edit. Exhortatio ad virginem lapsam Soror mihi Edit. Soror vere mihi Ut fraterno Edit. Goth. ut te fraterno Nobis non evenit Edit. Goth. nobis evenit Dei ad Edit Goth. Dei, et ad Ut gaudeant Edit. et congaudeant Decet esse Edit. debet esse Salutem spero Edit. Salutem tuam spero Objectum Edit. abjectum Quamvis enim ab episcopo sacrata non fueris, nec coram ipso professionem legeris. Id videtur Anselmus dixisse ex mente D. Leonis papae, ita cap. 13 epist. 90 , ad Rusticum Narbonensem episcopum scribentis : « Puellae, quae non coactae parentum imperio, sed spontaneo judicio, virginitatis propositum atque habitum susceperunt, si postea nuptias eligunt, praevaricantur, etiamsi consecratio non accessit, cujus utique non fraudarentur munere, si in proposito permanerent. » Ante Leonem idem apparet sensisse Innocentium I, cujus in hanc rem decretum Gregor. Magnus papa protulit in epistola ad Bonifacium, relata ab Ivone Carnot. part. III suae Pannoniae, et Petro Lombardo lib. IV Sent., dist. 38 , ad haec verba : « Hae quae necdum sacro velamine tectae, tamen in proposito virginali semper se simulaverunt permanere, licet velatae non fuerint, tamen si nupserint aliquo tempore, his agenda poenitentia est, quia sponsio earum tenebatur a Domino. Si enim inter homines solet bonae fidei contractus nulla ratione dissolvi, quanto magis ista pollicitatio quam cum Deo pepigerunt, solvi sine vindicta poterit? » Item : « Si virgines nondum velatae taliter publica poenitentia puniuntur, et a coetu fidelium usque ad satisfactionem excluduntur, » etc. Ubi Lombardus subjungit : « Ex his apparet virgines vel viduas voto continentiae astrictas, sive fuerint velatae, sive non, nullatenus ad conjugium sortiri posse. » Hactenus Innocentius; a quo cum in virgines nondum velatas tam severe sit animadversum, jure haec ad quam scribit Anselmus, eamdem erat luitura poenam. Hinc est quod Lombardus examussim ejus expendens verba, inferat : « Non est igitur, inquit, praetermittendum quod Innocentius papa de viduis et puellis decrevit, quae Christo spiritualiter nubunt, si postea publice nupserint, non eas admittendas esse ad poenitentiam, nisi hi quibus se junxerant de mundo recesserint. Si enim de omnibus haec ratio custoditur, ut quaecunque vivente viro alteri nupserit, adultera habeatur : nec ei agendae poenitentiae licentia conceditur nisi unus de illis fuerit defunctus, quanto magis de illa tenenda est, quae ante se immortali Sponso conjunxerat, et post haec ad humanas nuptias transmigravit? » Hactenus Magister. Cui lubens addidissem canonem 17 Gangrensis concilii ab Ivone superius adducti, ni viderem hunc in mulieres Eustachianas esse promulgatum, ut illic (velut et in caeteris) docte animadvertit Joan. Quintinus Heduus. Rectius adjungerentur decretum 27 concilii Chalcedonensis, q. Si qua virgo; et concilii Elibertini canones 13 , 14 , concil. Tolet. IV, relati ibidem a Gratiano I, Devotam peccantem; cap. 108 , lib. VI, Capitul. Caroli Magni, et cap. 257 , lib. VII, et in illo quidem praecipitur utrumque, nempe virum et feminam, separatos perpetuo relegari exsilio : « In hoc autem tandiu submovendos esse Christianorum coetu, donec, « inquit Christianissimus imperator, » quod illicite perpetraverint, emendent. Quod si emendare neglexerint, a communione vel omnium Christianorum convivio in perpetuo sequestrati sint. » Iste nunc Edit. ista nunc Ut sit legitima Edit. ut sis legitima Benignitatem ejus. Accusa Edit. benignitatem ejus. Ingere te oportune in conspectu ejus. Accusa Quando respondi, etc. Hinc maxime palam est Anselmum id argumenti alias tractasse, et quidem fortassis paulo ante primum ex Anglia discessum (nempe anno 1097 , quod alibi observavimus), ut insequentia monstrant Anselmi verba dicentis, fuisse tam adeo molesta gravatum sollicitudine, ut vix sibi attenderet, ac procul dubio propter varios angores casusque non leves et publicos ab Eadmero pluribus enarratos Vitae ejusdem lib. II, cap. 12 , 14 , 15 , 19 ; quibus quidem cum non liceret mederi, per contumacem Guillelmi Ruffi Anglorum regis pervicaciam, gravissime vexabatur Anselmus. Porro id rescripti pro foribus epistolae appensi hactenus me fugit, quod tamen Baleum vidisse liquet ex hoc titulo, et verborum principio, de motione altaris : Quod de altari datur occasio, etc. Sed et hanc, quam commentamur epistolam, offendi inter ms. Ivon. Carnotens. epist. Beccensis bibliothecae, adjunctam illi ipsi, in qua eamdem exponit materiam. Anselmus vero cum dicat se Urbano papa nonnullisque pontificibus audientibus cardinem hujus causae vertisse, claret se Willelmo responsasse in Angliam revectum, scilicet sub finem anni 1100 . In decretis Eugenii papae legitur, altare motum, etc. Nomen papae subdititium esse coarguunt primo paucula quae de Eugenio I et II ad nos pervenerunt, nihil ad rem habent; altero quod Burchardus lib. II Decret., cap. 11 , Jarlandus Chrysopolitanus lib. XII suae Candelae; Ivo Carnot. III part., cap. 13 , rursusque Pannoniae II part., et Gratian. De consecrat., distinc. 1, cap. Si motum, Higino papae tribuant his omnino verbis : Si motum fuerit altare, denuo consecretur ecclesia; si parietes mutantur, et non altare, salibus tantum exorcizentur. Attamen Ivo, qui locis modo signatis ex Higini papae sanctionibus hanc allegat sententiam, epist. 32 , producit ex concilio Meldensi, relato a Burchardo. Et quidem canonem de quo impraesentiarum, antecedunt duo placita synodi Meldensis; forsanque Burchardinum exemplar quo usus est Ivo erat ipsum idque amplissimum et locupletissimum de quo Joannes Molinaeus Gandensis in dedicatoria epistola Ivoniani Decreti, ubi testatur quae exstant Burchardi collectanea Coloniae excusa 1548 vix sextam archetypi attingere portionem, licet numero superet libellorum; erat, inquam, forte codex ille auctior, in quo Meldense concilium vice Higini papae citabatur, vel Higini edictum a partibus Meldensis synodi repetebatur. Caeterum per altare de quo Higinus supra, intelligitur majus altare; principale, ut Anselmus; titulatorium ecclesiae, ut Joannes Flaventinus ad dictum cap. Si motum, vocat; eoque moto ecclesia iterum consecranda est : glossa ibidem, Anselmus in hac epist., Ivo epist. 32 , qui ad quodlibet altare id extendit. Mensam altaris motam, nec reconciliandam, nec iterum consecrandam, nec in altare, etc. Contra Alexand. III, lib. III Decretal., tit. 40 , cap. 1 : Si altare motum fuerit, aut lapis ille solummodo superpositus, qui sigillum continet, confractus, aut etiam diminutus, debet denuo consecrari. His astipulatur Joan. Andr. glossa in hunc titulum, Joan. de Turrecremata, et Archidiacon. in cap. Si motum, De consecr., distinct. 1; Astessanus lib. VI suae Summae, tit. 29 , et alii, constanter asserentes quod cum superior altaris tabula, sive mensa in qua fit consecratio, mota fuerit, vel in sua forma mutata; aut lapidum quispiam eam sustentantium et contingentium, illiusve in quo reliquiae continentur, et consecratio est impressa, motus fuerit, altare rursus fore sacrandum. Bernard., Papiens. praepositus, lib. III sui Breviarii paulo aliter clariusque Alexandri placitum retulit sic : Altare in quo tabula cui consecrationis benedictio pontificali ministerio adhibetur, si mota fuerit, vel enormiter fracta, debet non immerito consecrari; nec negamus quin oleum non consecratum, consecrato possit oleo commisceri. al. scientiam al. timui al. Eum al. dementiam al. si quidem al. nobis al. definitur al. poterunt al. Appulsorum al. promulgastis al. quia al. egit al. effectus al. verba al. inopinato Exstat in ms Bibliothecae Aquicinctinae, et in ms. Bibl. S. Martini Tornacensis al. illis al. de hoc quoque quaeritis al. quis al. super hoc al. denuntiato. Respondet Anselmi epist., quae est 19 lib. III. Hanc epistolam cl. V. Henricus Warthon in Angliae sacrae tomo II, pag. 178 , dedit cum hac epigraphe : Epistola Anselmi vitiata in editione Operum Anselmi Parisiis anno 1675 a Gabriele Gerberonio adornata, ex codice ms. vetusto bibliothecae Lamberthanae restituta. Hanc inscriptionem ut legi, non potui non mirari summam viri eruditi oscitantiam (nam malam fidem suspicari prohibet vel ipse libri sui titulus quo, non obscure fatetur Angliam sacram exstitisse ad annum usque 1540, hoc est quandiu Romano pontifici tanquam vero ac legitimo capiti adhaesit). Sane si non perfunctorie et forte praecipiti oculo Gerberonii editionem perlustrasset, illam ipsam epistolam quam restituere se arbitratus est puram putam, qualem ipse typis mandavit, reperisset, a Gerberonio editam lib. IV, epist. 4, pag. 428 . Igitur duas Anselmus ad Paschalem ejusdem argumenti scripsit epistolas : unam quae lib. III exstat. num. 47 ; alteram inter novas lib. IV, epist. 4, quam si legisset Whartonus, procul dubio non recudisset, multo minus malae fidei Gerberonium insimulasset. MARTENE. Responsio est ad Epistolam 161 lib. III et ad epistolam 162 . Est responsio ad epist. 64 lib. III. V. Epist. 83 lib. III. Hanc scripsit abbas. Ex ms. monasterii de Pratellis.--Est Ricardi abbatis de Pratellis suos in Genesin Commentarios S. Anselmo dicantis. Ex ms. Vatic. fol. 100 , et ex ms. Sagiensis monasterii. Ex ms. monasterii Chislemani. Cette lettre n' appartient point à S. Anselme. Ce qui a trompé l' éditeur c' est que le nom de l' auteur n' y est designé que par un A. Sur quoi, conjecturant qu' il signifiait Anselme, il a conjecturé aussi que le G signifiait Gilbert, comme il l' a marqué a la marge, faisant sans doute entendre qu' il s' agit de Gilbert Crispin, abbé de Westminster, qui avait été moine au Bec sous S. Anselme. Seconde conjecture qui serait fort naturelle, si la première était vraie. Mais l' une et l' autre sont fausses, et il faut rendre cette lettre à S. Anastase, moine et ermite, qui en est le veritable auteur. (Hist. litt. de la France, t. IX, p. 439.) Le titre que porte cette lettre ferait juger qu' elle n' est point différente de l' écrit Du corps et du sang du Seigneur, annoncé sous le nom de S. Anselme dans divers manuscrits des bibliothèques d' Angleterre, et que dom Mabillon atteste avoir vu, mais peu correct, dans celle des Cordeliers de Sainte-Croix à Florence. L' éditeur l' a tirée d' un manuscrit de l' abbaye de Saint-Remi de Reims, dans lequel elle porte le même titre, avec le nom de S. Anselme, qualifié archevèque de Cantorbéri, ce qui leve toute équivoque. Le saint y touche trois ou quatre points qui concernent l' Eucharistie. D' abord il y établit la convenance qui se trouve entre son institution dans le pain et le vin, et les besoins de l' homme corrompu dans l' âme et dans le corps depuis sa chute. Après quoi il montre que l' une et l autre espèce, prise séparément, contient Jésus-Christ entier, et rend raison de ce qu' on mêle de l' eau avec le vin avant la consécration, et de ce que les espèces subsistent, quoique la substance du pain et du vin soit changée au corps et au sang de Jésus-Christ. Enfin il copie un passage choisi de saint Augustin pour prouver que les méchants comme les bons reçoivent le corps de Jésus-Christ, quoiqu' ils en tirent un fruit bien différent, et que les mauvais prêtres consacrent comme les autres, parce que c' est Jésus-Christ qui consacre lui-même par leur ministère. ( Hist. litt. ubi supra.) Habito Lonaoniae an. 1102 , praesidente S. Anselmo. Ex. ms. 464 Bibl. regiae. Anno 1094 . Ex veteri codice bibliothecae Colbertinae. Ex ms. Turonensis Ecclesiae et Pruliacensis monasterii. Ex ms. Pruliacensis monasterii ordinis Cisterciensis.

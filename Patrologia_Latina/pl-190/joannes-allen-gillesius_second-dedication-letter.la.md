@@ -1,17 +1,17 @@
 ---
-id: pl.190.5183
-sigla: pl.190.second-dedication-letter
+id: pl.190.5183.la
+work: pl.190.5183
 title: "Second Dedication Letter"
-work: "Second Dedication Letter"
 creator: "Joannes Allen Gillesius"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 190"
+authority-type: father
+edition: "PL 190"
 columns: "190"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5183.xml)"
 status: current
-anchors: "sigla.reference — {#pl.190.colN}"
+anchors: "migne-column — {#pl.190.colN}"
 ---
 
 # Second Dedication Letter
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.190.colN}"
 **Author**: Joannes Allen Gillesius  
 **Series**: PL 190  
 **Columns**: 190  
-
 [190] {#pl.190.190}
 Epistola dedicatoria altera
 EPISTOLA DEDICATORIA ALTERA VOLUMINI EPISTOLARUM S. THOMAE CANTUARIENSIS PRAEFIXA

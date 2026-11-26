@@ -1,17 +1,17 @@
 ---
-id: pl.058.1377
-sigla: pl.58.index-of-subjects-contained-in-the-notes
+id: pl.058.1377.la
+work: pl.058.1377
 title: "Index of subjects contained in the notes"
-work: "Index of subjects contained in the notes"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 58"
+authority-type: father
+edition: "PL 58"
 columns: "58–1196"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1377.xml)"
 status: current
-anchors: "sigla.reference — {#pl.58.colN}"
+anchors: "migne-column — {#pl.58.colN}"
 ---
 
 # Index of subjects contained in the notes
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.58.colN}"
 **Author**: Uncertain author  
 **Series**: PL 58  
 **Columns**: 58–1196  
-
 [58] {#pl.58.58}
 Index rerum quae in notis continentur
 INDEX RERUM QUAE IN NOTIS CONTINENTUR.

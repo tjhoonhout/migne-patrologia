@@ -1,17 +1,17 @@
 ---
-id: pl.207.7486
-sigla: pl.207.on-the-division-and-writers-of-the-sacred-books
+id: pl.207.7486.la
+work: pl.207.7486
 title: "On the Division and Writers of the Sacred Books"
-work: "On the Division and Writers of the Sacred Books"
 creator: "Peter of Blois"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 207"
+authority-type: father
+edition: "PL 207"
 columns: "207"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7486.xml)"
 status: current
-anchors: "sigla.reference — {#pl.207.colN}"
+anchors: "migne-column — {#pl.207.colN}"
 ---
 
 # On the Division and Writers of the Sacred Books
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.207.colN}"
 **Author**: Peter of Blois  
 **Series**: PL 207  
 **Columns**: 207  
-
 [207] {#pl.207.207}
 De divisione et scriptoribus sacrorum librorum
 DE DIVISIONE ET SCRIPTORIBUS SACRORUM LIBRORUM.
@@ -46,5 +45,5 @@ Quatuor autem libros Evangeliorum quatuor evangelistae singulariter conscripseru
 Paulus apostolus suas scripsit Epistolas quatordecim Graece, ex quibus novem septem Ecclesiis scripsit; reliquas discipulis suis Timotheo, Tito et Philemoni. Ad Hebraeos autem Epistola a plerisque Latinis ejus esse incerta propter dissonantiam sermonis; eamdemque alii Barnabam conscripsisse, alii a Clemente suspicantur. Petrus scripsit duas nominis sui Epistolas. Jacobus et Joannes, et Judas suas scripserunt Epistolas; quae canonicae ideo nominantur, quia non uni tantum populo vel civitati, sed universis gentibus generaliter scriptae sunt. Actus apostolorum primordia fidei Christianae in gentibus et nascentis Ecclesiae historiam digerit. Actuum apostolorum scriptorem Lucam esse evangelistam legimus; in quo opere nascentis Ecclesiae infantia texitur, et apostolorum historia retinetur: unde et Actus apostolorum dicitur. Apocalypsim librum Joannes evangelista scripsit eo tempore, quo ab Evangelii praedicatione in insulam Pathmos traditur relegatus. Apocalypsis autem e Graeco in Latinum revelatio interpretatur. Revelatio autem dicitur manifestatio eorum, quae abscondita erant, juxta quod et ipse Joannes dicit, Apocalypsim Jesu Christi, quam dedit illi Deus palam facere servis suis. Hi sunt scriptores sacrorum librorum qui per Spiritum sanctum loquentes, ad eruditionem nostram praecepta vivendi et credendi regulam conscripserunt. Praeter haec alia volumina apocrypha nuncupantur. Apocrypha autem dicta, id est secreta, quia in dubium veniunt. Est enim eorum occulta origo; nec patet Patribus, e quibus usque ad nos auctoritas veritatis Scripturarum certissima et notissima successione pervenit. In his apocryphis etsi invenitur aliqua veritas, tamen propter multa falsa nulla est in eis canonica auctoritas, quae recte a prudentibus judicantur non esse eorum credenda quibus ascribuntur. Nam multa et sub nominibus prophetarum, et recentiora sub nominibus apostolorum ab haereticis proferuntur; quae omnia sub nomine apocryphorum auctoritate canonica diligenti examinatione remota sunt.
 
 
-[207] {#pl.207.207}
+[207] {#pl.207.207.2}
 II Cor. 5. Apoc. 4. Job 3. Job 42. Cap. 3. Jer. 1. Luc. 1. Psal. 109. Cap. 1.

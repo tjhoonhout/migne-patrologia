@@ -1,17 +1,17 @@
 ---
-id: pl.150.5514
-sigla: pl.150.letter-to-stephen
+id: pl.150.5514.la
+work: pl.150.5514
 title: "Letter to Stephen"
-work: "Letter to Stephen"
 creator: "Henry of Pomposa"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 150"
+authority-type: father
+edition: "PL 150"
 columns: "150"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5514.xml)"
 status: current
-anchors: "sigla.reference — {#pl.150.colN}"
+anchors: "migne-column — {#pl.150.colN}"
 ---
 
 # Letter to Stephen
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.150.colN}"
 **Author**: Henry of Pomposa  
 **Series**: PL 150  
 **Columns**: 150  
-
 [150] {#pl.150.150}
 Epistola ad Stephanum
 EPISTOLA HENRICI CLERICI AD STEPHANUM
@@ -212,5 +211,5 @@ Memento, prudens lector, quja solerti cura ( sic ) strenuissimi abbatis Hieronym
 . . . . . Hoc egit ut pro studio et merito suo habeat unusquisque in quibus oblectetur et proprie exerceat ingenium. Hinc et ipsa Veritas ait: In domo Patris mei mansiones multae sunt (Joan. XIV, 2) . Credo ut quanto quis hic erit sanctior, tanto illic beatior. Idem quoque gentilium commentum librorum, si ad puram intentionem, intelligantur [utile est] 2 . Quid enim aliud sonant quam saecularem pompam nihil esse; unde Apostolus: Scimus quoniam diligentibus Deum omnia cooperantur in bonum (Rom. VIII, 28) . Quiescant itaque; argumentosus vero abbas in sancto opere, ut qui bene coeperit, usque in finem perseveret, ut libri posteris profuturi scribantur et pro futuris temporibus ad memoriam retinendum itidem subnotentur.
 
 
-[150] {#pl.150.150}
+[150] {#pl.150.150.2}
 Sic legendum puto, nonnisi vox una deest. Sic suppleto.

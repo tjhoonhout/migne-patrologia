@@ -1,17 +1,17 @@
 ---
-id: pl.104.1303
-sigla: pl.104.index-to-st-agobard
+id: pl.104.1303.la
+work: pl.104.1303
 title: "Index to St. Agobard"
-work: "Index to St. Agobard"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 104"
+authority-type: father
+edition: "PL 104"
 columns: "104–1344"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1303.xml)"
 status: current
-anchors: "sigla.reference — {#pl.104.colN}"
+anchors: "migne-column — {#pl.104.colN}"
 ---
 
 # Index to St. Agobard
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.104.colN}"
 **Author**: Uncertain author  
 **Series**: PL 104  
 **Columns**: 104–1344  
-
 [104] {#pl.104.104}
 Index in S. Agobardum
 INDEX IN S. AGOBARDUM. ( Hujus voluminis col. 9-351.) INDEX ANALYTICUS RERUM ET VERBORUM QUAE TUM IN TEXTU S. AGOBARDI, TUM IN NOTIS TEXTUI SUBJECTIS CONTINENTUR. ( Numeri hujus indicis columnas nostras indicant. )

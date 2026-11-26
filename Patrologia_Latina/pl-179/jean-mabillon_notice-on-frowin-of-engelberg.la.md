@@ -1,17 +1,17 @@
 ---
-id: pl.179.6553
-sigla: pl.179.notice-on-frowin-of-engelberg
+id: pl.179.6553.la
+work: pl.179.6553
 title: "Notice on Frowin of Engelberg"
-work: "Notice on Frowin of Engelberg"
 creator: "Jean Mabillon"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 179"
+authority-type: father
+edition: "PL 179"
 columns: "179"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6553.xml)"
 status: current
-anchors: "sigla.reference — {#pl.179.colN}"
+anchors: "migne-column — {#pl.179.colN}"
 ---
 
 # Notice on Frowin of Engelberg
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.179.colN}"
 **Author**: Jean Mabillon  
 **Series**: PL 179  
 **Columns**: 179  
-
 [179] {#pl.179.179}
 Notitia
 NOTITIA(D. MABILLON., Annal. Bened., t. VI, Append., p. 657)

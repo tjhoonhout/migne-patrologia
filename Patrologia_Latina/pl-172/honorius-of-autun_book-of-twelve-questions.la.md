@@ -1,17 +1,17 @@
 ---
-id: pl.172.5838
-sigla: pl.172.book-of-twelve-questions
+id: pl.172.5838.la
+work: pl.172.5838
 title: "Book of Twelve Questions"
-work: "Book of Twelve Questions"
 creator: "Honorius of Autun"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 172"
+authority-type: father
+edition: "PL 172"
 columns: "172–1184D"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5838.xml)"
 status: current
-anchors: "sigla.reference — {#pl.172.colN}"
+anchors: "migne-column — {#pl.172.colN}"
 ---
 
 # Book of Twelve Questions
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.172.colN}"
 **Author**: Honorius of Autun  
 **Series**: PL 172  
 **Columns**: 172–1184D  
-
 [172] {#pl.172.172}
 Liber XII quaestionum
 LIBER DUODECIM QUAESTIONUM In quibus praecipue quaeritur Num sanctus archangelus Michael beato Petro apostolo, an Petrus Michaeli praecedat.(Ex cod. ms. inclytae carthusiae Gemnicensis in Austria, exprompsit ven. D. P. Leopoldus Wydemann; edidit. R. P. Bern. PEZIUS, Thes. Anecdot. t. II, p. I, col. 199.)

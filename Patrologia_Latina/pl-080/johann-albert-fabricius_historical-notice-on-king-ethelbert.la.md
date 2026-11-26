@@ -1,17 +1,17 @@
 ---
-id: pl.080.4693
-sigla: pl.80.historical-notice-on-king-ethelbert
+id: pl.080.4693.la
+work: pl.080.4693
 title: "Historical notice on King Ethelbert"
-work: "Historical notice on King Ethelbert"
 creator: "Johann Albert Fabricius"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 80"
+authority-type: father
+edition: "PL 80"
 columns: "80"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4693.xml)"
 status: current
-anchors: "sigla.reference — {#pl.80.colN}"
+anchors: "migne-column — {#pl.80.colN}"
 ---
 
 # Historical notice on King Ethelbert
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.80.colN}"
 **Author**: Johann Albert Fabricius  
 **Series**: PL 80  
 **Columns**: 80  
-
 [80] {#pl.80.80}
 Notitia historica
 NOTITIA HISTORICA IN ETHELBERTHUM.(Fabricii Biblioth. med. et inf. aetatis.)

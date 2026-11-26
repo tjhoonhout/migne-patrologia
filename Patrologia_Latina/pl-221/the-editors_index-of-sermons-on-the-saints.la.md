@@ -1,25 +1,24 @@
 ---
-id: pl.221.4196
-sigla: pl.221.index-of-sermons-on-the-saints
+id: pl.221.4196.la
+work: pl.221.4196
 title: "Index of sermons on the Saints"
-work: "Index of sermons on the Saints"
 creator: "The Editors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 221"
-columns: "221–0036"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 221"
+columns: "221–36"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4196.xml)"
 status: current
-anchors: "sigla.reference — {#pl.221.colN}"
+anchors: "migne-column — {#pl.221.colN}"
 ---
 
 # Index of sermons on the Saints
 
 **Author**: The Editors  
 **Series**: PL 221  
-**Columns**: 221–0036  
-
+**Columns**: 221–36  
 [221] {#pl.221.221}
 Index sermonum de Sanctis
 CLXXXVIII. INDEX SERMONUM OMNIUM DE SANCTIS, QUI EXSTANT IN PATROLOGIA, ORDINE SANCTORUM DIGESTUS ALPHABETICO.
@@ -32,7 +31,7 @@ In Purificatione B. M. Virg. --Abaelardus, CLXXVIII, 417 . Absalon, CCXI, 87 , 9
 In Assumptione B. M. Virg. --Abaelard., CLXXVIII, 539 . Absalon, CCXI, 245 , 250 , 256 . Adamus Persen., CCXI, 732 . Aelredus, CXCV, 303 , 309 . Atto, CXXXIV, 856 . S. Augustin., XXXIX, 2129 . S. Bernardus, CLXXXXIII, 415, 417, 421, 425, 429; CLXXXIV, 1001 , 1009, 1013 . Goffridus, CLVII, 269. Guerricus, CLXXXV, 187 , 190 , 193 197 . Helinandus, CCXII, 636 , 646 . Hildebertus, CLXXI, 627 , 631 , 636 . Honorius, CLXXII, 991 . Hugo de S. Victore, CLXXVII, 1024 , 1026 , 1027 . Innocentius III, CCXVII, 575 , 581 . S. Martinus, CCIX, 191. S. Maximus, LVII, 863 , 867 . Petrus Blesens., CCVII, 660 , 663 , 665 , 667 . Petrus Cellens., CCII, 488 , 450 , 451 , 460 , 461 , 463, 464 , 467 , 469 . Petrus Comestor, CXCVIII, 1784 . S. Petrus Damianus, CXLIX, 717 . Radulphus Ardens, CLV, 1421 , 1425 .
 
 
-[0032] {#pl.221.0032}
+[32] {#pl.221.32}
 AEMILIUS (S.), mart.--S. Augustinus, XXXVIII, 1293 .
 AGNES (sancta), virg. et mart.--S. Ambrosius, XVII, 701 . S. Maximus, LVII, 643 .
 ALEXANDER (S.), mart.--S. Maximus, LVII, 695
@@ -47,7 +46,7 @@ AUDOENUS (S.), monach.--Ivo. CLXII, 1154
 AUGURIUS (S), mart.--S. Augustinus, XXXVIII, 1247.
 
 
-[0033] {#pl.221.0033}
+[33] {#pl.221.33}
 AUGUSTINUS (S.), episc.--Absalon, CCXI, 260 . Hugo de S. Victore, CLXXVII, 949 , 1166 , 1203 . Petrus Comestor, CXCVIII, 1788 , 1792 , 1796 .
 BARBATIANUS (S.), confessor.--S. Petrus Damian., CXLIV, 875 .
 BARTHOLOMAEUS (S.), apost.--Petrus Blesens., CCVII, 669 . S. Petrus Damian., CXLIV, 722 , 726 . Radulphus Ardens, CLV, 1430 . Theodorus, CXXIX, 729 .
@@ -84,7 +83,7 @@ JUDA (S), apostol.--Honorius, CLXXII, 1013 .
 LAURENTIUS (S.), mart.--S. Augustinus, XXXVIII, 1385 , 1393 , 1395 , 1397 ; XXXIX, 2127 , 2128 , 2351 ; XLVI, 855 . Innocentius III, CCXVII, 565 , 571 . S. Leo Magnus, LIV, 434 . S. Maximus, LVII, 675 , 679 , 681 , 872 . Petrus Blesens., CCVII, 655 . S. Petrus Damian., CXLIV, 623 . Radulphus Ardens, CLV, 1415 .
 
 
-[0034] {#pl.221.0034}
+[34] {#pl.221.34}
 LUCAS (S.), evangelista.--Honorius, CLXXII, 1013 . S. Petrus Damian., CXLIX, 800 . Radulphus Ardens, CLV, 1509 , 1541 , 1548 , 1555 , 1564 .
 LUCIA (Sancta), virgo et mart.--Honorius, CLXXII, 1037 . Sigebertus, CLX, 811. Petrus Comestor, CXCVIII, 1732 .
 LUCILLA (Sancta), virgo et mart.--S. Petrus Damian, CXLIV, 687 , 691 .
@@ -115,7 +114,7 @@ PERPETUA (Sancta), martyr.--S. August., XXXVIII, 1280 , 1285 ; XXXIX, 1715 .
 PETRUS (S.), apostolus.--Abaelardus, CLXXVIII, 524 . Aelredus, CXCV, 294 , 298 . S. Ambrosius. XVII, 712 , 714 . Atto, CXXXIV, 852 . S. Augustinus, XXXVIII, 1352 , 1359 , 1367 ; XXXIX, 1683 , 2100 , 2101 , 2102 , 2119 , 2120 , 2122 , 2124 , 2125 ; XLVI, 851 . S. Bernardus, CLXXXIII, 403 , 405 , 408 , 412 . Faustus, LVIII, 880 . Guerricus, CLXXXV, 177 , 180 . Garnerius, CCV, 741 , 750 . Hildebertus, CLXXI, 658 , 662 , 665 , 671 , 678 . Honorius, CLXXII, 969 , 985 . Hugo de S. Victore, CLXXVII, 1098 . Innocentius III, CCXVII, 543 , 547 , 555 , 561 . S. Leo Magnus, LIV, 422 , 429 , 433 , 511 , 512 , 515 . S. Maximus, LVII, 663 , 665 , 669 , 671 . S. Odo, CXXXIII, 709 . Petrus Blesens., CCVII, 644 , 648 , 653 . Petrus Cellens., CCII, 817 . Petrus Comestor, CXCVIII, 1782 . S. Petrus Damian., CXLIV, 646 , 649 . Radulphus Ardens, CLV, 1346 , 1384 , 1388 .
 
 
-[0035] {#pl.221.0035}
+[35] {#pl.221.35}
 PLACIDUS (S.), mart.--S. Augustinus, XXXVIII, 1297 .
 PROTASIUS (S.), martyr.--S. August. XXXVIII, 1297 .
 QUADRATUS (S.), mart.--S. August., XLVI, 881 .
@@ -140,7 +139,7 @@ ANGELI (SS.).--Radulphus Ardens, CLV, 1456 , 1459 .
 APOSTOLI (SS.).--S. Augustinus, XXXIX, 2156 . Hugo de S. Victore, CLXXVII, 914 , 971 , 1039 , 1123 . Innocentius III, CCXVII, 595 , 601 . Othlonus, CXLVI, 337. Petrus Cellens, CCII, 882 .
 
 
-[0036] {#pl.221.0036}
+[36] {#pl.221.36}
 EVANGELISTAE (SS.).--Innocentius III, CCXVII, 605 .
 MARTYRES (SS.).--S. Ambrosius, XVII, 724 , 725 , 728 . 729 . S. Augustinus, XXXVIII, 1449 , 1450 , 1454 , 1459 , 1461 , 1463 , 1467 , 1430 ; XXXIX, 2158 , 2159 , 2160 , 2162 , 2163 ; XLVI, 988 S. Bruno, CLXV, 866 . Hugo de S. Victore, CLXXVII, 930 . Innocentius, CCXVII, 609 , 613 , 617 , 621 , 627 , 633 . S. Maximus, LVII, 703 , 705 , 707 , 711 , 714 , 715 .
 VIRGINES (Sanctae).--S. Augustinus, XXXIX, 2164 . S. Petrus Damian., CXLIV, 889 , 892 . Innocentius III, CCXVII, 645 .

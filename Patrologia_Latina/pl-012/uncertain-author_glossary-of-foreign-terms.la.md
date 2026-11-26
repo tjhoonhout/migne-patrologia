@@ -1,17 +1,17 @@
 ---
-id: pl.012.1942
-sigla: pl.12.glossary-of-foreign-terms
+id: pl.012.1942.la
+work: pl.012.1942
 title: "Glossary of foreign terms"
-work: "Glossary of foreign terms"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 12"
+authority-type: father
+edition: "PL 12"
 columns: "12"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1942.xml)"
 status: current
-anchors: "sigla.reference — {#pl.12.colN}"
+anchors: "migne-column — {#pl.12.colN}"
 ---
 
 # Glossary of foreign terms
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.12.colN}"
 **Author**: Uncertain author  
 **Series**: PL 12  
 **Columns**: 12  
-
 [12] {#pl.12.12}
 Syllabus vocum exoticarum
 SYLLABUS VOCUM EXOTICARUM QUAE IN PHILASTRIO OCCURRUNT.

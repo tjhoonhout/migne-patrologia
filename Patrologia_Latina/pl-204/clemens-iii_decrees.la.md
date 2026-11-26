@@ -1,17 +1,17 @@
 ---
-id: pl.204.3618
-sigla: pl.204.decrees
+id: pl.204.3618.la
+work: pl.204.3618
 title: "Decrees"
-work: "Decrees"
 creator: "Clemens III"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 204"
+authority-type: father
+edition: "PL 204"
 columns: "204"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3618.xml)"
 status: current
-anchors: "sigla.reference — {#pl.204.colN}"
+anchors: "migne-column — {#pl.204.colN}"
 ---
 
 # Decrees
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.204.colN}"
 **Author**: Clemens III  
 **Series**: PL 204  
 **Columns**: 204  
-
 [204] {#pl.204.204}
 Decreta
 CLEMENTIS III PAPAE DECRETA.(MANSI, Concilia, tom. XXII, pag. 549.)
@@ -504,5 +503,5 @@ LVI. Ad R. canonicum Coloniensem « in arte physica eruditum. » --Suadet ne ad 
 Ad aures nostras, te significante, pervenit quod cum in arte physica eruditus existas, pluribus circa ipsius artis traditiones medicinas cum diligentia tribuisti, licet pluries in contrarium tibi successerunt, et quibus putaveras adhibere cautelam, medicinis perceptis, mortis periculum incurrerunt. Verum quia [sicut asseris] ad sacros desideras ordines promoveri et nos super hoc consulere voluisti, tibi duximus respondendum, quod si super praemissis conscientia [videtur te quomodolibet] remordere, ad majores ordines de nostro consilio non ascendas.
 
 
-[204] {#pl.204.204}
+[204] {#pl.204.204.2}
 Restituenda sunt haec verba ut legitur in decr. 44, infra. Uncis inclusa desunt in Decret. Eadem, paucis mutatis, ac in decr. 10, supra.

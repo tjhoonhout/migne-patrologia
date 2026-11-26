@@ -1,17 +1,17 @@
 ---
-id: pl.193.7697
-sigla: pl.193.dedicatory-letter
+id: pl.193.7697.la
+work: pl.193.7697
 title: "Dedicatory Letter"
-work: "Dedicatory Letter"
 creator: "Jean Picard"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 193"
+authority-type: father
+edition: "PL 193"
 columns: "193"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7697.xml)"
 status: current
-anchors: "sigla.reference — {#pl.193.colN}"
+anchors: "migne-column — {#pl.193.colN}"
 ---
 
 # Dedicatory Letter
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.193.colN}"
 **Author**: Jean Picard  
 **Series**: PL 193  
 **Columns**: 193  
-
 [193] {#pl.193.193}
 Epistola nuncupatoria
 EPISTOLA NUNCUPATORIA.
@@ -27,9 +26,9 @@ Reverendo in Christo Patri et domino D. Dionysio de COULOMP, S. Victoris Parisie
 Intermortuam avorum memoriam renovare, vitamque ab iis acceptam quadantenus, et pro virili reddere, nemo, nisi Carnabas, Ptolomeus Philopator, Agyrti, caeteraque hujusmodi parricidarum impiorum fex, non asseruerit divinae pietatis esse. Quidni pietatis divinae? Etenim, si vota, sacrificia, supplicationes, obsecrationes, universaque ad Dei optimi maximi cultum facientia, vocemus divina: quantulum quoque honoris habitum parentibus nec inique divino decorabis titulo: cum et D. Gregorio Theologo 1 , pater sit Deus quispiam mortalis et creatus a Deo immortali et increato, liberique eum Dei vice habere debeant. Mitto praeclara in hanc rem elogia ethnicorum 2 , ut verba splendido illustrem exemplo. Scytharum gentem agresti fuisse immanitate efferatam, vetus adagium, « Malus Scytha, » testatur; 3 ferreum tamen inhumanumque pectus, aurea quaedam in proavos humanitas sic obsederat, ut Dario Persarum regi, muliebres quotidianasque eorum fugas et conflictus detrectationem exprobranti per caduceatorem responderit animose rex Indathyrsus inter caetera: « Sunt paterna sepulcra; quae age, dum inveneritis, tentate labefactare; et tunc intelligetis, pugnaturi vobiscum simus pro sepulturis necne: prius autem (nisi nos ratio traxerit) tecum praelium non conferemus. » Sanctum equidem summeque laudandum barbari principis responsum et consilium, qui voluit auspicari certamen a religiosa propugnatione bustorum avitorum, quasi templorum divinis sacratorum numinibus, sapienter prospiciens exitum belli, secundo Marte finiendum, cui religio in parentes, classicum cecinisset. At quanto animi corporibus, tanto honorarii eorum tumuli, nempe libri coelestibus conferti documentis praestant lapideis vel marmoreis sarcophagis nihil praeter cineres ut plurimum habentibus. Illi enim licet exsangues, nunquam tamen viviradicum instar marcescunt: sed latenti quadam, vivacique divini eloquii gratia, religiosis cordibus aut vitam reducunt coelestem, aut producunt. Quidquid igitur studii, benevolentiae humanitatisque exhibemus sepulcris paterna servantibus ossa, nec libris videtur denegandum. Unde Ricardus Aungervileus, Anglus, a solo natali dictus Buriensis, Dunelmensium in Anglia pontifex, insigni in sacra volumina theologicaque scripta religione et affectu quam reverenter modesteque tractanda sint, in suo philobiblo his omnino verbis commonet clericos: « Non solum Deo praestamus obsequium, novorum librorum praeparando volumina; sed et sacratae pietatis exercemus officium, si eosdem nunc illaese tractemus, nunc locis idoneis redditos illibatae custodiae commendemus, ut gaudeant puritate, dum habentur in manibus; et quiescant secure, dum in suis cubilibus reconduntur. Nimirum post vestes et vascula corpori dedicata Dominico, sacri libri merentur honestius tractari: quibus toties irrogatur injuria, quoties eos quis praesumit attingere manu foeda. » Idem in antecedente rubrica, ut eruditi de re libraria bene mereri certatim gestiant, titulum posuit: « Quam sit meritorium novos libros seribere, et veteres renovare. » Et comprimis hac ratione suasit. « Verum, quia quod servit mortalibus, per prolapsum temporis, mortalitatis dispendium patitur, necesse est vetustate tabefacta volumina innovatis successoribus instaurari, ut perpetuitas, quae naturae repugnat individui, concedatur privilegio speciei. Sicut enim librorum corpora ex commistione contrariorum compacta, suae compositionis continuum sentiunt detrimentum, sic per prudentiam clericorum debet reperiri remedium, per quod liber sacer solvens naturae debitum, haereditarium obtineat substitutum, et simile semen fratri mortuo suscitetur, verificeturque statim illud Ecclesiastici XXX: « Mortuus est pater illius, et quasi non est mortuus; similem enim sibi reliquit post se. » Haec Ricardus post 250 annos, in commendandam librariae supellectilis curam. Quamquidem a te (reverende Pater) Garnero nostro impensam, meritissimo commemorabunt, honorificeque commendabunt posteri: ut, qui supra quadringentos vixerit annos, denuoque in saeculi proxime finiti principio tenuem quemdam visus sit, duxisse spiritum, editionis languidulae operula: nunc, tuo permissu, istiusque vividioris typographiae aura, secunda pene spiret anima. Hinc palam est, quod ad te longe jucundior redeat et gratior, quam Virbius Hippolytus Androgeusque Minois filius ad Aesculapium: si tamen, (ut Naso vere cecinit) non Exit in immensum fecunda licentia vatum, Obligat historica nec sua verba fide. Illos siquidem mortuos brevique morituros restituit vitae mortali, aut, (ut nostri Adami refricem scite dictum,) morti vitali 4 . Garnerus autem tua facultate reductus est ad lucem ne cimmeriis quidem tenebris obnubilandam. Verum enimvero, vel si haec abesset causa, Garnerus tibi non adesset non acceptissimus. Cui etenim perplacet D. Gregorius papa, qui displiceant lectiores spirantioresque ejus flores, per hos sexdecim Garneri libellos, ceu areolas circinati et dispositi? Te autem Gregorio familiarissime uti, testatur ipsemet in tuis, iisque accuratis capitularibus concionibus subinde productus, una cum sanctis Patribus tum prioris, tum aetatis intermediae, ita ut non abs re quis te animatam eorum dixerit bibliothecam, ab eo facunde fecundeque ad instar docti scribae evangelici profers de thesauro tuo nova et vetera (Matth. XIII) . Sed et quod D. Hieronymus lugens in suo praedicavit Nepotiano (de more enim inter sermones epulares varias priscorum theologorum sententias proferens, asserebat hanc Tertulliano, istam Minutio, illam Cypriano, etc.). Ut eodem jure, sic necessario eidem, quin praestantiori, tibi vertatur laudi, si quis oculatior et oculatius, dicendi modum, tempus, locum, et quibus dicas norit, composueritque. Pene me praeterierat, nec tamen praetereunda Garneri tibi nuncupati causa, scilicet onus inferius illo, quod nunc invida quidem, et invita debiliori natura, infracto tamen sustines animo. Quam vero gravis sit adducta causa, demonstrat veterum collatio. Nam Aelius Lampridius Augustos Commodum, Antoninum Heliogabalum, Alexandrum Severum; Aelius Spartianus Adrianum, Aelium Verum, Didium Julianum, Severum, Pescennium, Nigrum; Julius Capitolinus, Antoninum Pium, Verum, Maximinos duos obtulere Augustis, probe gnari serenis legenda oculis, ab iis, quibus offerebant propter eamdem, quam ipsi gerebant, imperii Romani majestatem. Taceo scriptores ecclesiasticos et biographos innumeros, ne in sole meridiano ridicule videar gracilem accendere stipulam. Supremo tandem nec ignobili nomine Garnerus sibi tuam conciliaturus est paternam gratiam, quod persaepe magni pendamus illustria proavorum monimenta, quin et tantilla ab iisdem relicta, utpote quae nobis peroptatam reddant eorum vicem, miserrimamque solentur orbitatem. Sed vero, si quid felicissime, longe profecto felicius germaniusque praestant libri, feliciores, vivaciores germanioresque parentum liberi: cum formosiorem, praestantioremque eorum partem, divinam scilicet animam ingeniumque nobile referant. « Nec enim liberi solo vultu patrissant. » His igitur de causis Garnerum tua potestate in suo Gregoriano redivivum, et ad te redeuntem suscipe, R. P. ex ejus manibus, qui est tuus in Christo filius obsequentissimus, tuorumque canonicorum postremus.
 
 
-[0011] {#pl.193.0011}
+[11] {#pl.193.11}
 F. Joannes PICARDUS.
 
 
-[193] {#pl.193.193}
+[193] {#pl.193.193.2}
 Ad Vitalianum. Aristot. 8, Ethic., c. 13 et 9, c. 2; Plato. II De legib., et aliorum. Ex Hero. Melpom. In prosa Octavae Nativitatis Christi.

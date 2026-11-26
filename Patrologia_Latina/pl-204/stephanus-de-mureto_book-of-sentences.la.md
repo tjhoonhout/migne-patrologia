@@ -1,17 +1,17 @@
 ---
-id: pl.204.8442
-sigla: pl.204.book-of-sentences
+id: pl.204.8442.la
+work: pl.204.8442
 title: "Book of Sentences"
-work: "Book of Sentences"
 creator: "Stephanus de Mureto"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 204"
+authority-type: father
+edition: "PL 204"
 columns: "204–1135A"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/8442.xml)"
 status: current
-anchors: "sigla.reference — {#pl.204.colN}"
+anchors: "migne-column — {#pl.204.colN}"
 ---
 
 # Book of Sentences
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.204.colN}"
 **Author**: Stephanus de Mureto  
 **Series**: PL 204  
 **Columns**: 204–1135A  
-
 [204] {#pl.204.204}
 Liber sententiarum
 LIBER SENTENTIARUM SEU RATIONUM SANCTI STEPHANI Institutoris ordinis Grandimontensis, vulgo Bonorum Hominum. ( Maximes de saint Etienne, instituteur de l' ordre de Grandmont, dit des Bons-hommes; traduites des originaux du saint par Adrien BAILLET. Paris, 1707, in-12.)

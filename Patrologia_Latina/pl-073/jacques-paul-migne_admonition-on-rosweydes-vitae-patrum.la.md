@@ -1,17 +1,17 @@
 ---
-id: pl.073.7030
-sigla: pl.73.admonition-on-rosweydes-vitae-patrum
+id: pl.073.7030.la
+work: pl.073.7030
 title: "Admonition on Rosweyde's Vitae Patrum"
-work: "Admonition on Rosweyde's Vitae Patrum"
 creator: "Jacques-Paul Migne"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 73"
+authority-type: father
+edition: "PL 73"
 columns: "73"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7030.xml)"
 status: current
-anchors: "sigla.reference — {#pl.73.colN}"
+anchors: "migne-column — {#pl.73.colN}"
 ---
 
 # Admonition on Rosweyde's Vitae Patrum
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.73.colN}"
 **Author**: Jacques-Paul Migne  
 **Series**: PL 73  
 **Columns**: 73  
-
 [73] {#pl.73.73}
 Monitum
 MONITUM.

@@ -1,17 +1,17 @@
 ---
-id: pl.184.2209
-sigla: pl.184.on-the-words-of-matthew-chapter-13-verse-45
+id: pl.184.2209.la
+work: pl.184.2209
 title: "On the Words of Matthew, Chapter 13, Verse 45"
-work: "On the Words of Matthew, Chapter 13, Verse 45"
 creator: "Uncertain author (Bernard of Clairvaux?)"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 184"
+authority-type: father
+edition: "PL 184"
 columns: "184"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2209.xml)"
 status: current
-anchors: "sigla.reference — {#pl.184.colN}"
+anchors: "migne-column — {#pl.184.colN}"
 ---
 
 # On the Words of Matthew, Chapter 13, Verse 45
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.184.colN}"
 **Author**: Uncertain author (Bernard of Clairvaux?)  
 **Series**: PL 184  
 **Columns**: 184  
-
 [184] {#pl.184.184}
 In verba Matthaei cap. XIII, v. 45
 770 HOMILIA In illud Matthaei, cap. XIII, V\. 45: « Simile est regnum coelorum homini negotiatori quaerenti bonas margaritas.

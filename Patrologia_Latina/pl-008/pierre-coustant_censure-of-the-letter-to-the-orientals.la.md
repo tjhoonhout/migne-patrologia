@@ -1,17 +1,17 @@
 ---
-id: pl.008.3727
-sigla: pl.8.censure-of-the-letter-to-the-orientals
+id: pl.008.3727.la
+work: pl.008.3727
 title: "Censure of the letter to the Orientals"
-work: "Censure of the letter to the Orientals"
 creator: "Pierre Coustant"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 8"
+authority-type: father
+edition: "PL 8"
 columns: "8–1394B"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3727.xml)"
 status: current
-anchors: "sigla.reference — {#pl.8.colN}"
+anchors: "migne-column — {#pl.8.colN}"
 ---
 
 # Censure of the letter to the Orientals
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.8.colN}"
 **Author**: Pierre Coustant  
 **Series**: PL 8  
 **Columns**: 8–1394B  
-
 [8] {#pl.8.8}
 Censura epistolae ad Orientales
 CENSURA EPISTOLAE AD ORIENTALES.( Coust. Append., p. 93.)

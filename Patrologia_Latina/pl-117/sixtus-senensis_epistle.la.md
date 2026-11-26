@@ -1,17 +1,17 @@
 ---
-id: pl.117.5552
-sigla: pl.117.epistle
+id: pl.117.5552.la
+work: pl.117.5552
 title: "Epistle"
-work: "Epistle"
 creator: "Sixtus Senensis"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 117"
+authority-type: father
+edition: "PL 117"
 columns: "117"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5552.xml)"
 status: current
-anchors: "sigla.reference — {#pl.117.colN}"
+anchors: "migne-column — {#pl.117.colN}"
 ---
 
 # Epistle
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.117.colN}"
 **Author**: Sixtus Senensis  
 **Series**: PL 117  
 **Columns**: 117  
-
 [117] {#pl.117.117}
 Epistola
 SIXTUS HERMANNI ARTIUM MAGISTER Consultissimo OTTOMARO LUSCINIO juris pontificii doctori, S. D.

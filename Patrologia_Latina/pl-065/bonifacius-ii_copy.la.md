@@ -1,17 +1,17 @@
 ---
-id: pl.065.3328
-sigla: pl.65.copy
+id: pl.065.3328.la
+work: pl.065.3328
 title: "Copy"
-work: "Copy"
 creator: "Bonifacius II"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 65"
+authority-type: father
+edition: "PL 65"
 columns: "65"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3328.xml)"
 status: current
-anchors: "sigla.reference — {#pl.65.colN}"
+anchors: "migne-column — {#pl.65.colN}"
 ---
 
 # Copy
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.65.colN}"
 **Author**: Bonifacius II  
 **Series**: PL 65  
 **Columns**: 65  
-
 [65] {#pl.65.65}
 Exemplar
 EXEMPLAR PRECUM EJUS, ET JUSTINIANI PRAEDICTI PRINCIPIS.

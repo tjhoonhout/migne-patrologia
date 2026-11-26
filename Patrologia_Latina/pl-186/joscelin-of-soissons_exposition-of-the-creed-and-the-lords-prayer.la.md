@@ -1,17 +1,17 @@
 ---
-id: pl.186.6226
-sigla: pl.186.exposition-of-the-creed-and-the-lords-prayer
+id: pl.186.6226.la
+work: pl.186.6226
 title: "Exposition of the Creed and the Lord's Prayer"
-work: "Exposition of the Creed and the Lord's Prayer"
 creator: "Joscelin of Soissons"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 186"
+authority-type: father
+edition: "PL 186"
 columns: "186"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6226.xml)"
 status: current
-anchors: "sigla.reference — {#pl.186.colN}"
+anchors: "migne-column — {#pl.186.colN}"
 ---
 
 # Exposition of the Creed and the Lord's Prayer
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.186.colN}"
 **Author**: Joscelin of Soissons  
 **Series**: PL 186  
 **Columns**: 186  
-
 [186] {#pl.186.186}
 Expositio symboli et orationis Dominicae
 JOSLENI EPISCOPI SUESSIONENSIS EXPOSITIO SYMBOLI ET ORATIONIS DOMINICAE.(MARTENE, Ampl. Collect., ex ms. Marchianensis monasterii.)
@@ -235,5 +234,5 @@ XII. Septima est: Sed libera nos a malo. Vita praesens sine quocunque peccato no
 XIII. Amen. Amen quasi sigillum est confirmationis, ut si fideliter postulat, repulsam non patiatur. Septem istas petitiones Lucas in quinque comprehendit. Nam Fiat voluntas tua sicut in coelo et in terra praeteriens, in duobus praecedentibus contineri intelligit. Ultimam: Sed libera nos a malo, non apponit, quasi in praecedenti contineatur: Et ne nos inducas; unde non apponitur Et libera nos, imo Sed libera, ut non per se sit petitio, sed de superiori pendens. Nituntur quidam his septem petitionibus septem dona Spiritus sancti et octo beatitudines applicare; sed, quoniam ad eruditionem simplicium non multum prodesse videntur, scienter praeterivimus.
 
 
-[186] {#pl.186.186}
+[186] {#pl.186.186.2}
 Non ergo existimabat Joslenus Lazarum fuisse Massiliensem episcopum. S. Augustinus, Serm. 98, De verbis Luc., cap. VI.

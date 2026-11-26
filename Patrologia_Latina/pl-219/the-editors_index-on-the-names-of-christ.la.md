@@ -1,17 +1,17 @@
 ---
-id: pl.219.4040
-sigla: pl.219.index-on-the-names-of-christ
+id: pl.219.4040.la
+work: pl.219.4040
 title: "Index on the names of Christ"
-work: "Index on the names of Christ"
 creator: "The Editors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 219"
+authority-type: father
+edition: "PL 219"
 columns: "219"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4040.xml)"
 status: current
-anchors: "sigla.reference — {#pl.219.colN}"
+anchors: "migne-column — {#pl.219.colN}"
 ---
 
 # Index on the names of Christ
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.219.colN}"
 **Author**: The Editors  
 **Series**: PL 219  
 **Columns**: 219  
-
 [219] {#pl.219.219}
 Index de nominibus Christi
 LXVIII. INDEX NOMINUM OMNIUM QUIBUS SS. PATRES CHRISTUM DESIGNARUNT IN SCRIPTIS, ORDINE VERBORUM DIGESTUS ALPHABETICO.

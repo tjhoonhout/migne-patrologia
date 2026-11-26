@@ -1,17 +1,17 @@
 ---
-id: pl.162.470
-sigla: pl.162.enarrations-on-the-song-of-songs
+id: pl.162.470.la
+work: pl.162.470
 title: "Enarrations on the Song of Songs"
-work: "Enarrations on the Song of Songs"
 creator: "Anselm of Laon"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 162"
+authority-type: father
+edition: "PL 162"
 columns: "162–1227A"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/470.xml)"
 status: current
-anchors: "sigla.reference — {#pl.162.colN}"
+anchors: "migne-column — {#pl.162.colN}"
 ---
 
 # Enarrations on the Song of Songs
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.162.colN}"
 **Author**: Anselm of Laon  
 **Series**: PL 162  
 **Columns**: 162–1227A  
-
 [162] {#pl.162.162}
 Enarrationes in Cantica canticorum
 ENARRATIONES IN CANTICA CANTICORUM.

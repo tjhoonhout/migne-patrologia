@@ -1,17 +1,17 @@
 ---
-id: pg.101.3709
-sigla: pg.101.fragments-on-hebrews
+id: pg.101.3709.grc
+work: pg.101.3709
 title: "Fragments on Hebrews"
-work: "Fragments on Hebrews"
 creator: "Photius of Constantinople"
 language: grc
 original-language: yes
-authority-type: patristic
-volume: "PG 101"
+authority-type: father
+edition: "PG 101"
 columns: "1253"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Graeca (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pg/3709.xml)"
 status: current
-anchors: "sigla.reference — {#pg.101.colN}"
+anchors: "migne-column — {#pg.101.colN}"
 ---
 
 # Fragments on Hebrews
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pg.101.colN}"
 **Author**: Photius of Constantinople  
 **Series**: PG 101  
 **Columns**: 1253  
-
 [1253] {#pg.101.1253}
 
 ### II. IN EPISTOLAM II AD CORINTHIOS.

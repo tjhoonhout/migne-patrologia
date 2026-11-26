@@ -1,17 +1,17 @@
 ---
-id: pl.184.1729
-sigla: pl.184.panegyric-to-the-blessed-virgin-mother-of-god
+id: pl.184.1729.la
+work: pl.184.1729
 title: "Panegyric to the Blessed Virgin Mother of God"
-work: "Panegyric to the Blessed Virgin Mother of God"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 184"
+authority-type: father
+edition: "PL 184"
 columns: "184"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1729.xml)"
 status: current
-anchors: "sigla.reference — {#pl.184.colN}"
+anchors: "migne-column — {#pl.184.colN}"
 ---
 
 # Panegyric to the Blessed Virgin Mother of God
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.184.colN}"
 **Author**: Uncertain author  
 **Series**: PL 184  
 **Columns**: 184  
-
 [184] {#pl.184.184}
 Panegyricum ad B. Virginem Deiparam
 AD BEATAM VIRGINEM DEIPARAM 687 SERMO PANEGYRICUS.
@@ -55,5 +54,5 @@ Non est Bernardi, nec reperitur inter ejus Sermones in vetustis editis, nec in m
 7. Et quis liberabit nos a corruptela hujus miserrimae pelliculae? Gratia Salvatoris nostri Filii tui, o Maria, qui ut infirma nostra tolleret, sponte infirmatus est: et ut mors mortis nostrae ipse fieret, innocens pro peccatoribus mortuus est. Et quis tam idoneus, ut loquatur ad cor Domini nostri Jesu Christi, ut tu felix Maria, quae in secretissimis amplexibus amantissimi Filii tui recubas in meridie sempiterno, ejusque familiarissimo colloquio cum plena cordis laetitia perfrucris? Loquere, Domina, quia audit Filius tuus; et quaecumque petieris, impetrabis. Invoca bonum nomen ejus super nos, ut eruamur a vetusta hac lepra carnis et spiritus. Exsurge [ manuscripti, exsuge, omisso exinanitura] virus hoc mortiferum exinanitura, quod de pomi sui reliquiis Eva nobis propinavit, quando succi noxialis gustu ebriata est, et reliquias dimisit parvulis suis. Utinam poculum suum ebria illa totum ebibisset, non item in nos diffudisset [ manuscripti, aut totum ebibisset, aut totum effudisset]. Te igitur, Domina, exorante, omne jugum nostrum computrescat a facie olei divinae misericordiae: renovetur, ut aquilae, juventus nostra; ut novi, nova voce, novum canticum, novis civibus aggregati, illic ubi nova sunt omnia, jubilum sempiternum celebrantes in cymbalis jubilationis, concinamus. Tollatur crassa nebula ab oculis nostris, ut revelata facie gloriam Domini speculantes, in immensum illud pelagus divini luminis absorbeamur a Domini Spiritu; ac Deo nostro in vinculis charitatis astricti, unum cum ipso efficiamur [ alias, unus cum ipso spiritus efficiamur]. Praestet hoc nobis tuo interventu, o Maria, Filius tuus Jesus Christus Deus et Dominus noster, cui laus et gloria, et gratiarum actio in sempiterna saecula. Amen.
 
 
-[184] {#pl.184.184}
+[184] {#pl.184.184.2}
 Alias, Ad gloriosam Virginem Mariam deprecatio et laus elegantissima. Sub Justiniano imperatore Theophilus in oppido Ciliciae Adana oeconomus, sive, ut alii volunt, archidiaconus Ecclesiae fuit: multis quidem gratus, et episcopali munere (quod tamen constanter detrectavit) dignus habitus. Qui ab aemulis per injuriam accusatus, et de officio dejectus, in eam animi impotentiam, adeoque impietatem devenit, ut seductori Judaeo, itemque mago obsecutus, Christum Dei Filium, ac matrem ejus Mariam, data syngrapha turpissime abnegaret, seque totum potestati Satanae, qui se conspicuum obtulerat, traderet ac manciparet. Sed totus deinde animo perturbatus, ut nusquam posset consistere, neque enim est pax aut quies impiis, tandem ad sanctissimam Dei Matrem confugit, ac templum ei sacrum petiit: in quo precibus ac jejuniis deditus, quadraginta dies permansit; nullumque orandi ac plorandi finem fecit, quousque demum opitulata Virgine Deipara, scriptam et consignatam diabolo syngrapham recepit, in Dei gratiam rediit, et publice per episcopum Ecclesiae reconciliatus est. Vide Metaphrast. 4 Febr., Honor. Serm. 1 de Assumpt. Mar., Antonin. IV parte Summae, tit. 15. Sed illustre est de eodem testimonium B. Petri Damiani: « Quid tibi, ait, negabitur Maria, cui negatum non est Theophilum de ipsis perditionis faucibus revocare? Infelicem animulam, totum illud quod in te factum est, proprio charactere denegantem, de luto faecis et miseriae sublevasti. Nil tibi impossibile, cui possibile est desperatos in spem beatitudinis relevare. » Ita ille serm. 1 de Nat. beatae Virginis. De Theophilo item agit Nicolaus Clarae-Vallensis in sermone de nativitate B. Mariae.

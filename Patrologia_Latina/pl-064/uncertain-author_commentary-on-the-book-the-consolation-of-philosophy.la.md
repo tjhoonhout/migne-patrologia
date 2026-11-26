@@ -1,17 +1,17 @@
 ---
-id: pl.064.909
-sigla: pl.64.commentary-on-the-book-the-consolation-of-philosophy
+id: pl.064.909.la
+work: pl.064.909
 title: "Commentary on the book The Consolation of Philosophy"
-work: "Commentary on the book The Consolation of Philosophy"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 64"
+authority-type: father
+edition: "PL 64"
 columns: "64"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/909.xml)"
 status: current
-anchors: "sigla.reference — {#pl.64.colN}"
+anchors: "migne-column — {#pl.64.colN}"
 ---
 
 # Commentary on the book The Consolation of Philosophy
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.64.colN}"
 **Author**: Uncertain author  
 **Series**: PL 64  
 **Columns**: 64  
-
 [64] {#pl.64.64}
 Commentarius in librum De consolatione philosophiae
 IN BOETIUM DE CONSOLATIONE PHILOSOPHIAE LIB. III, METR. IX, COMMENTARIUS.
@@ -120,5 +119,5 @@ Quamvis hic sator pro conditore non proprie, sed metaphorice positum videatur, t
 24. Haec sancti Hieronymi dicta, quoniam in aliis nostris auctoribus aliquid tale non legimus, et ipse quoque contraria quosdam sentire non tacuit, contentiose defendenda non arbitror. Nam nullam penitus rationalem creaturam a Deo in principio conditam secundum Scripturarum auctoritatem intelligo, praeter angelos et homines. Porro vel angelicum vel humanum spiritum his sideribus esse permixtum aut in eis conversari, non videtur omnino credibile. Unde sufficiat nobis scire quod Scriptura loquitur a Deo facta esse duo magna luminaria: naturam vero illorum altius velle scrutari, temerarium est. Pauci vero versus qui restant expositione non indigent, quoniam in eis pura et aperta ad Deum oratio funditur. Fateor tamen videri mihi quaedam in his verba philosophorum redolere venenum; sed quoniam ea catholicae aures rectius accipere et in meliorem partem interpretari solent, et ob hoc fidei non nocent, id gratanter accipio, atque de his censui reticere. Habes, domine desiderantissime, qualem tenuitas ingenii mei componete potuit, explanationem super obscuros Boetii versus: in qua si quisquam aliquid utilitatis invenerit, merito gratificabitur jussioni tuae.
 
 
-[64] {#pl.64.64}
+[64] {#pl.64.64.2}
 Vide reliqua tomo praecedenti, col. 758. Sit venia temporibus. In editione mea lib. III, 1. Nostrum tamen auctorem ex Augustino potius referente, quam ex ipso Tullio, sum sisse hunc locum puto Cap. XXX, 26, in libri fine.

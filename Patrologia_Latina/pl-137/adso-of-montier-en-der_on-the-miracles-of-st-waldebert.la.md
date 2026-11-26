@@ -1,17 +1,17 @@
 ---
-id: pl.137.101
-sigla: pl.137.on-the-miracles-of-st-waldebert
+id: pl.137.101.la
+work: pl.137.101
 title: "On the Miracles of St. Waldebert"
-work: "On the Miracles of St. Waldebert"
 creator: "Adso of Montier-en-Der"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 137"
+authority-type: father
+edition: "PL 137"
 columns: "137"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/101.xml)"
 status: current
-anchors: "sigla.reference — {#pl.137.colN}"
+anchors: "migne-column — {#pl.137.colN}"
 ---
 
 # On the Miracles of St. Waldebert
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.137.colN}"
 **Author**: Adso of Montier-en-Der  
 **Series**: PL 137  
 **Columns**: 137  
-
 [137] {#pl.137.137}
 De miraculis S. Waldeberti
 DE MIRACULIS S. WALDEBERTI ABBATIS LUXOVIENSIS TERTII. LIBER Auctore Adsone abbate. (Apud Mabill., Acta SS. Bened. Saec. III, p. 451, ex ms. cod. Luxoviensi erutus a R. P. Constantio Gravellio, tum priore. )
@@ -33,150 +32,150 @@ OBSERVATIONES PRAEVIAE.
 PROLOGUS AUCTORIS.
 
 
-[0687] {#pl.137.0687}
+[687] {#pl.137.687}
 Luxoviensium coenobitarum sacrae concioni 1 . . . qui et HERMIRICUS, nomine abbas, non merito vocatus, perpetuam in Christo Domini salutem.
 
 
-[0687B] {#pl.137.0687b}
+[687B] {#pl.137.687b}
 Consideranti mihi ac saepius ore ac mente revolventi, quid utilitatis et commodi loco conferrem, in quo a parentibus traditus primaevi tirocinii juvenilia rudimenta inter dubia Pythagoricae litterae bicornia peregisse memineram, illud potissimum occurrit, ut ad reparandam succedentium solertiae praeteritarum rerum memoriam, ea quae per egregios Christi Domini confessores sexcentorum ferme monachorum Luxoviensium fundatores atque rectores, Eustasium videlicet atque Waldebertum, etiam nostra aetate gesta esse divina gratia noscuntur, stylo commendarem. Nam inter illa quae jam transierunt, et ea quae ventura sperantur, profundae caliginis quasi quodam nebulo interpolante humana perspicacia liberam notitiae non potest habere facultatem, nisi exterius litteralis industriae traditione juvetur, per quam ea quae cursus anterior absorbuit, prae oculis adducta, quasi praesentia censeantur. Cujus rei studio nos provocante manum misimus, ut ea quae ad honorem divinae majestatis geruntur, quatenus nostra scientia contingere potuit, torporis ignavia non lateant, praecipue cum eos nobis divina providentia tanquam specialis dono privilegii patronos destinaverit, quorum praesens suffragium nos muniret, miraculorum virtus clarius illustraret. Sed cum laudamus viros gloriosos in vita sua, nequaquam illum praetermittimus, imo cunctis omnibus proponendum recta fide censemus, per quem haec omnia eos promeruisse et obtinuisse non dubitamus, qui est gloriosus in sanctis suis, et admirandus in cunctis operibus suis. Ea itaque quae iidem praefati Patres vel in vita, vel certe quae paulo post discessionis suae tempora operati sunt, nequaquam tangimus: sed quod post longe succedentis aetatis excursum, nobis scilicet intuentibus, divina clementia per eos declarare voluit, ex pluribus quae memoriae mandari potuerunt, ad exhibendam tenacius tantorum virorum reverentiam non tacemus. Nam si quis eorum gesta plenius nosse desiderat, eorum actus qui voluminibus propriis ab exordio rerum gestarum latius continentur, diligentius inquirat, ubi perfacile inveniri poterit, quantis et qualibus virtutum uterque eorum insignibus clarescat.
 
 
-[0690A] {#pl.137.0690a}
+[690A] {#pl.137.690a}
 2. Suscipiat ergo vestra sancta paternitas hoc nostrae devotionis opusculum: quae etsi imperitos nos facundiae lepore considerat, tamen dedisse nos operam cognoscat, ne ad glorificandam divinorum operum magnificentiam nostra ignavia torpescat. Ita tamen ista prosequimur, ut si vel rectius vel facetius ad explenda haec scriptorum quilibet emerserit, si quis ex his aut laudis seu mortalis nobis honoris fructus provenire possit, libenter nos hoc profitemur carere privilegio, dum solummodo nos loco cedimus, si alter potior vel facundior subrogetur, tantum pernoscendae materiae viam ostendisse sufficiat. Nec nobis merces laboris, ut speramus, a Domino frustrabitur, si vocis facultas defuerit, cum promptus exstiterit nostrae devotionis affectus.
 
 ### INCIPIT VITA.
 
 
-[0690B] {#pl.137.0690b}
+[690B] {#pl.137.690b}
 INCIPIT VITA.
 
 ### Columbano Luxovio pulso, succedit Eustasius.
 
 
-[0689] {#pl.137.0689}
+[689] {#pl.137.689}
 Columbano Luxovio pulso, succedit Eustasius.
 
 
-[0689B] {#pl.137.0689b}
+[689B] {#pl.137.689b}
 3. Igitur postquam beatissimus pater Columbanus, ut liber historiae de Vita et virtutibus ejus scriptus indicat, sub rege Francorum Sigeberto patriae Hiberniae finibus exsul Burgundiam aggressus locum sibi specialiter delegerat, cui ab antiquo Luxovium (ut illic legitur) nomen erat, tantam a Domino efficiendorum operum gratiam est consecutus, ut in eo loco signis et prodigiis praeeuntibus, sexcentorum ferme monachorum in brevi multitudinem, dispositis per loca sibi exigua (ut usque hodie cernitur) agminibus aggregaret. Quibus in omni sanctitate, sapientia, doctrina et religione optime institutis, ita ut longe lateque per urbes vel monasteria ex disciplinae beati patris Columbani discipulis pastores eligerentur et rectores, instigante diabolo ab impiissima Brunechilde regina expulsus, egressus a Luxovio Italiam petiit, Bobiense monasterium magnifice condidit, in quo tandem multis miraculorum signis clarus beato fine quievit. Cui ad regendam Luxoviensium monachorum congregationem beatus pater Eustasius providus gubernator successit, qui nobiliori Lingonensium genere exortus, praedecessoris sui in omnibus instituta secutus, aeque sapientia et sanctitate ubique locorum fama et virtutibus notissimus migravit ad Dominum, in eodem loco corpore tumulatus.
 
 ### Dein Walbertus ex milite.
 
 
-[0689D] {#pl.137.0689d}
+[689D] {#pl.137.689d}
 Dein Walbertus ex milite.
 4. Cui in regimine sanctus successor exstitit Walbertus. Qui videlicet vir in vita sua gloriosissimus, licet posterior fuerit ordine, non tamen inferior exstitit meritorum qualitate; cujus quoque annos adolescentiae in armis tradunt primum excellentissime floruisse. Qui scilicet cum esset inclyta prosapia clarissimus, in pago qui vulgo Pontivus dicitur, honoribus et rerum dignitate juxta natales suos ditissimus, tamen sub rebus saeculi regni non immemor aeterni, sectabatur sedulus opera misericordiae, agens quae Dei sunt, non quae hominum. Qualis autem et quanta in eo sub illo militari habitu bonorum operum virtus effulserit, sermo nullus explicare sufficit: cum in caeteris quampluribus, tum etiam in his intentissimus, scilicet algentes vestire, inopes alere, imbecillibus praestare solamen, pauperes recreare, refovere moestos, ad pacem revocare discordes. Sic miles optimus inter fasces constitutus et arma, perituris praeponens semper aeterna, sedula versabatur cogitatione, quod postea devotus complevit opere. Cujus quidem sub illo bonorum exercitio initium signorum hoc referunt exstitisse.
 
 ### In pago Meldicensi clarescit adolescens.
 
 
-[0690C] {#pl.137.0690c}
+[690C] {#pl.137.690c}
 In pago Meldicensi clarescit adolescens.
 
 
-[0690D] {#pl.137.0690d}
+[690D] {#pl.137.690d}
 5. Intra fines Franciae, in pago videlicet Meldense, famosi vicus est nominis, prisco nomine Nant [infra n. 14] vocatus: qui scilicet vicus sibi a progenitoribus jure haereditario competebat, ortu quoque ejus et puerilibus incrementis hic locus usque in praesens admodum habetur insignis. Ad laudem etiam ejus nominis fons illic exoritur memorabilis, ex quo perfusa turba popularis laetiorum [ an laetiorem] se arbitratur ad sua referre ob memoriam beati viri lucra incolumitatis. In hoc itaque, ut diximus, vico sui juris ager latissimus fuerat et fecundus. Nam cum in aliis vir iste felicissimus, tum quoque rebus pollebat: et hunc quoque agrum anseres agrestes, quas a candore vel sonitu vocis more rustico gantas 2 vocant, agmine collecto frequenti ruptione ab ipso jactu seminis et sationis incremento vastabant. Minister indignatus, cum eas nulla vi inde posset abigere, familiare damnum domino procurat intimari. At ille imperans: Vade, inquit, citius, et ordine pedestri numero integro subsequens reclude eas domi. Mox servo praecedente videres moestas volucres mirum in globum deposita feritate colligi, ac pro jubentis nutu certo tramite quo ducebantur tectum subintrasse. Ita jam triduum aves illae sine cibo agentes, beati viri tandem indulgentia relaxantur, dempta scilicet una de numero caeterarum, quam unus e familia furto sublegerat, et sibi male conscius in escas vorax temerator absumpserat. Illae tamen volucres solutae de carcere, elato in altum gemitu clamore replentes aera, tecta circumvolant, atque in aures sancti viri damnum sociale resolvunt. Qui mox causam intelligens, depositum inquirit, poenas jussisse debitas pro crimine profitetur, non neces intulisse. Praesumptor ut furti reus pudore deprehensus, plumarum quas forte subduxerat ac quaeque residua profert in medium. Ita vir sanctus facta oratione exanimem reparans, restaurato numero sinit abire laetantes, nunquam post haec infra agrum illum irruptionem facere praesumentes. Haec ergo jam tunc Dominus in servo suo dignabatur ostendere, quem disponebat postmodum sancto illi Luxoviensium monachorum gregi pastorali auctoritate praeficere. Qui etiam si sic in minimis laicus potuit, quanto magis in maximis credendus est sub sancto habitu valuisse!
 
 ### Eustasii monitis Luxovium se recipit. Solitarius vivit.
 
 
-[0691C] {#pl.137.0691c}
+[691C] {#pl.137.691c}
 Eustasii monitis Luxovium se recipit. Solitarius vivit.
 6. Hinc jam cum ad altiora tenderet, saeculo omnino renuntiare desiderat, Dei nutu ac beati patris Eustasii consultu Luxoviense monasterium, quod prae caeteris eo tempore regulari ordine districtius erat, copia rerum et numero monachorum excellentius praepollebat, devotus expetiit: ac traditis rerum suarum illic quae per diversa loca amplissime possederat praediis, armisque depositis, quae usque hodie in testimonium sacrae militiae ejus in eo loco habentur, servorum Dei numero adiit sociandus. Qui sanctae conversionis gratiam tanta est perfectione adeptus, ut etiam sancto Spiritu illustrante signa virtutum ostenderet, cum in alterius dispositione consisteret. Monstratur adhuc 3 denique locus, duobus a monasterio millibus disparatus, sub saxo quidem praeeminenti concavus, aqua vero e terra prodeunte blandius irriguus, ubi cellulam sibi referunt statuisse ac contra vel carnis vel antiqui hostis tentamina non parvo tempore singulariter decertasse.
 
 ### Eustasio sufficitur. Rem optime gerit.
 
 
-[0692A] {#pl.137.0692a}
+[692A] {#pl.137.692a}
 Eustasio sufficitur. Rem optime gerit.
 7. Praeterea pater Eustasius, sicut supra praelibavimus, signis et virtutibus quampluribus, ut in descriptione actuum ipsius sufficienter legitur, comprobatus, cum palma bonorum operum, Domino vocante, coeleste capitolium ingreditur coronandus. Qui etiam post sacram beati Petri apostolorum principis aram intra moenia principalis ecclesiae, quam ipse cum patre Columbano condiderat, magnificam, ut par erat, sepulturam retentat. Nec patitur divina providentia sacrum ovile rectore destitui. Nam in illo sanctorum collegio cum forent plurimi, quos et sapientia et vita commendarat; tamen universi pari voto parique consensu Waldebertum virum aeque sanctissimum loco patris decedentis decernunt, ac loci rectorem constituunt, certi de ejus virtute et meritis: quae etsi in eo poterant augmentari, nulli dubium quin possent fixa deliberatione moveri. Nihil enim a pristino vigore agens remissius, exquisitis arctioris vitae se districtionibus coercebat. Si quid vero in rebus vel caeteris utriusque vitae commoditatibus tempore illorum duorum patrum, Columbani videlicet et Eustasii, imperfectum restabat, hic pastor beatissimus Waldebertus omni industria supplevit, auxit, et ad unguem perfectius elimavit. Villas quoque et praedia copiosa traditione publice facta in usus Monasterii contulit: inter quae vicum quoque, quem superius Nant vocatum diximus, genuinum videlicet ejus 4 solum, cum membris adjacentibus sub interminatione tradidit: ut qui eum a loco auferret, aeternae maledictioni succumberet. In pago quoque Tarnensi 5 vicum Herlerum nomine cum omnibus ad se pertinentibus, seu quidquid in Pontivo solido jure possederat, obtulit: et omnium rerum suarum beatum Petrum apostolum in perpetuum haeredem esse constituit. Inter caetera quoque ejus donaria contulit etiam pretiosissimae gemmae poculum ex uno topazio, miro modo guttulis aureis, ut ejus est natura, interlitum, interposito anathemate, ut quisquis quacunque occasione exinde illud subtraheret, vel subtractum ausu temerario retinere tentaret, cum diabolo et angelis ejus aeternis flammis in perpetuum cruciandus adesset, salva quoque auctoritate Francorum regum et procerum, qui usus admodum eo tempore ferebatur.
 
 ### Nicetio episcopo familiaris, obit. Ab eo sepultus.
 
 
-[0692D] {#pl.137.0692d}
+[692D] {#pl.137.692d}
 Nicetio episcopo familiaris, obit. Ab eo sepultus.
 8. Sancto Nicetio episcopo magnarum virtutum viro familiarius adhaerebat, interposita utriusque conditione pacti, ut quis eorum primus Domino vocante rebus humanis excederet, alter superstes locum sibi sepulturae competentis ordinasset. Quod et ita contigit. Nam cum per quadraginta annorum spatium gloriosus confessor Domini Waldebertus locum sibi delegatum, omni virtutis genere optime dispositum augeret rebus et numero Deo servientium, multis miraculorum virtutibus adornatus migravit, ad Dominum VI Nonas Maias, supernorum civium socius et consors effectus, et ad januam perpetuae jucunditatis feliciter introductus. In cujus obsequium funeris confluentibus undique fidelium turmis, in ecclesia beati Martini 6 quae est constructa ex latere monasterii in parte aquilonari, composita a sancto Nicetio pontifice post aram crypta opere mirifico, Domino disponente dignissima ibidem conditus est sepultura.
 
 ### Corpus ejus praesidium maxime contra paganos.
 
 
-[0693B] {#pl.137.0693b}
+[693B] {#pl.137.693b}
 Corpus ejus praesidium maxime contra paganos.
 9. In quo videlicet loco, post gloriosum vitae ejus excessum, ad honorem divini nominis plurima sunt ostensa miracula, cum caecatis vultibus visus redditur, claudis rupta nervorum compagine gressus restauratur, infirmis aspirat sanitas, a membris aegrotantium pellitur invisa debilitas, moestis solatia, adversis decidentibus praestantur beneficia: inter quae etiam divina sunt virtutis commercia. Id certa ratione prior aetas dicitur comprobasse, quod exhibita pio debito jacenti honoris reverentia, quandiu manu hominis exstiterat sacri corporis sepultura, nec pravitas infidelium, nec ulla illic praevalere potuerit saeva irruptio paganorum. At postquam, seu ob paucioris praeconii meritum, seu etiam aliquo compellente casu, supervenientium rerum sumpta inde reverendi corporis ossa alterius templi sunt illata sacrariis, nec nocitura impietas perversorum, nec defuerunt strages et infortunia crudelium nationum: cum etiam longe post pagani 7 subito illuc irrumpentes, omni conamine nisi fuerunt monasterium incendere, sed relisi manifesta Dei virtute, incassum visi sunt sua incendia admovisse. Quo etiam tempore, ut post dicetur, nonnulli monachorum a paganis inventi sunt interempti.
 
 ### Successores ejus.
 
 
-[0693C] {#pl.137.0693c}
+[693C] {#pl.137.693c}
 Successores ejus.
 10. Decedente itaque ab hac vita, ut praefati sumus, Waldeberto pastore beatissimo, sanctus Ingofredus, omni virtutum genere conspicuus et perfectus, loco ejus est solemniter subrogatus. Deinde prolixa plurimorum temporum serie decurrente, in illo candido nivei monachorum agminis conventu patribus, ut in catalogo eorum facile est inveniri, sibi invicem succedentibus, nec pastoralis auctoritas defuit, et temporalis subsidii copia usque ad ultimum eorum abbatem, nomine Melinum, prospere perduravit. Haec nos siquidem quasi per praeoccupationem materiae breviter praelibantes, cum nobis propositum non fuerit praeteritorum temporum acta replicare, his omissis ad nostrae aetatis tempora, sicut sumus polliciti, redeamus.
 
 ### Drogo etiam abbas Luxoviensis. Quo mortis genere extinctus.
 
 
-[0694A] {#pl.137.0694a}
+[694A] {#pl.137.694a}
 Drogo etiam abbas Luxoviensis. Quo mortis genere extinctus.
 11. Post memorabilem Caroli Magni 8 et gloriosi imperatoris obitum, orta fuisse dicitur inter quatuor reges dissensionis magnae controversia, Carolum scilicet et Pippinum, Lutharium quoque et Ludovicum, rixantibus quoque et vi magna inter se decertantibus, cui eorum solius regni dominatio Franciae specialius obveniret, quod jam quidem germanus eorum junior Carolus nutu patris decedentis singulariter acceperat. Quae fraternae litis impietas cum nulla posset ratione revinci, eo usque deducta est, ut convocatis utrinque regnorum cohortibus, dispositis bellantium cuneis, in fraternas acies vexilla solverentur. In qua acie Lutharii fugiente exercitu, juvante Warino Burgundiae duce potentissimo Carolus victoriae signa reportavit, ac sic regnum Franciae divisis in caeteros regnorum partibus solus accepit. Drogonem 9 vero quintum, aeque regnandi avidum, qui clarissimae utpote ex eodem genere videbatur esse indolis, in clericum attondent, ac in sede Metensis Ecclesiae pontificem constituunt. Hunc etiam ad amplioris supplementum honoris Luxovio pastorem praeesse decernunt. Quem ille locum acceptum ita strenue post priorum studia et potentissime gubernavit, ut aucta rerum copia in quindecim mansorum millia suo tempore recensenda videretur. Hic interdum ille solito commoratus, dum amoenitate locorum fruitur, Lignonem vicinum fluvium gratia piscandi aggressus, dum piscem immanem sequitur, aquis lapsus subito praefocatur, Mettisque delatus in sancti Arnulfi confessoris Christi ecclesia tumulatur. Post haec tempora Ludovicus, cognomento Pius, in Francia papa Stephano coronante imperator efficitur. His diebus per plurima monasteriorum loca regularis ordo defecerat, et rerum temporalium administratio quotidianis malorum casibus deperibat. Hic tamen frequentibus synodalibus conciliis statum Ecclesiarum in pristinum pro viribus reparabat.
 
 ### Ansegisus abbas.
 
 
-[0694D] {#pl.137.0694d}
+[694D] {#pl.137.694d}
 Ansegisus abbas.
 12. Ea tempestate Luxoviensium quoque dignitas inter caetera pristino rigore tabescente jam pene vacillabat. Quod Caesar Ludovicus expertus, Ansegisum 10 virum dignissimum, comptum moribus et sapientiae decore praepollentem, loco praeficit in pastorem. Hic collapsa reparat, dispersa recolligit, situm Ecclesiae longius extendit, circumpositas officinas amplioribus spatiis atque altioribus muris exporrigit, parietes quoque Ecclesiae cum caeteris ornamentis pulchra varietate depingit. Capitula siquidem regum Francorum quae diversis fuerant acta conciliis, excepit, et uno volumine contineri fecit. Cumque inter regni proceres Francorum regibus gratus esset, justis et piis operibus intentus vitae finem fecit, et illic ubi spatiosius Ecclesiam extenderat, dignam accepit sepulturam.
 
 ### Fulbertus abbas. Gibardus. Galliarum infelix status. Reliquiae in rerum invasores delatae.
 
 
-[0695A] {#pl.137.0695a}
+[695A] {#pl.137.695a}
 Fulbertus abbas. Gibardus. Galliarum infelix status. Reliquiae in rerum invasores delatae.
 13. Fulbertus quoque, vir quidam illustris, procedenti tempore in eodem loco constituitur: qui etiam sanctorum oratoria inter duo monasteria pulchro satis decore composuit, rebusque decentibus adornavit. Post haec longe paganis, ut praediximus, irruentibus, monachis fama terroris subiti per diversa reptantibus, Gibardus vir genere et doctrina clarissimus, qui pastor monasterii et abbas eo tempore fuerat constitutus, dum longius ad alias partes fuerat digressus, paganorum 11 sagittis confoditur, atque in loco qui Martini villa dicitur, sepelitur. Tetelmus quoque monachus honorabilis inter suos, non longe a monasterio inventus est cum aliis quibusdam interfectus. Hinc jam usque ad haec nostra tempora pastoribus decedentibus, Richardo 12 magno duce Burgundiae, dum invisi tyranni passim coepissent emergere, ac sese invicem mutua strage collidere, Ecclesia Dei confunditur, jura rumpuntur [ l. violantur], legum statuta rumpuntur, possessiones Ecclesiae pervaduntur, et ab impiis undique rapiuntur. Sacris non est reverentia locis, sed praevalente nequitia impiorum totus pariter concidit honor religionis: quod nimium habitatores Luxoviensis coenobii peccatis exigentibus pleniter sunt experti; nam villas et possessiones eorum in haereditatem sibi diripuerunt manus alienorum. Cumque rex non esset et judex, qui verae intuitu justitiae huic impiorum pravitati vellet ex toto resistere, compulsi sunt quamplurimi clericorum contra temeratam audaciam diripientium suorum pignora circumferre sanctorum, ut quos potestas humana non compesceret, virtus ostensa divine coerceret. Inde est quod loci hujus incolae alibi fiduciam non habentes, contra nequitiam perversorum sancti Waldeberti sui defensoris latis corporis ejus pignoribus soleant inferre virtutem, ut qui quondam temporalis militiae sacramenta servasse visus fuerat, ipse quoque inter casus suorum fidelium pius propugnator assistat. Cujus rei experimentum se ultro ingerit, si consideretur virtutis ejus potentia, quam frequenter ostendit.
 
 ### S. Waldeberti corpus in primis.
 
 
-[0695D] {#pl.137.0695d}
+[695D] {#pl.137.695d}
 S. Waldeberti corpus in primis.
 
 
-[0696A] {#pl.137.0696a}
+[696A] {#pl.137.696a}
 14. Villa marinis littoribus contigua, quae superius Herlerium est vocata, tyrannorum vi sublata fuerat. Monachi ancipiti in discrimine positi, sancti Waldeberti protectoris sui suffragium expetunt, sanctorumque pignorum ejus glebam sibi imponentes, per fines Franciae illuc iter intendunt. Quibus abeuntibus subito Mantne [ l. Materna] fluvius obvius occurrit. Quem cum transmittere cupiunt, plurima praecedente turba populorum sacri pignoris gleba citra littus constiterat. Monachi in articulo positi quid facerent nesciebant. Mira dicturus sum. Mox navis divino impulsu a remige illuc absque humano juvamine sponte perducitur, qua sancti corporis gleba tenebatur. Mirati comites tanta facultate fluvio transducti, quanta eatenus nunquam fuerant experti. Hinc itaque procedentes, paulo post ad praedium perveniunt Nant 13 superius memoratum: ubi videlicet ipse et vitae exordium temporaliter sumpserat, et quibusdam miraculorum signis vivens illustrarat. Hic comperta corporali ejus praesentia, dici non potest, quanta utriusque sexus illuc confluxerit populorum frequentia. Inter quae ob beneficiorum ejus gratiam cum diversa donorum munera cum gleba sancti viri inter frondes arborum prae turba irruente decernerent appendi, quoddam ligneum poculum a quodam contigit offerri. Hoc unus e famulis servandum acceperat. Quod cum quidam lascivus juvenis et petulans ab illo peteret sibi dari, cum forte videretur indignus promereri, ille exempto ense viri Dei obsequio deditum gladio nisus est appetere. Cumque in eum librasset ictum, subito ferientis dextera ligatur in aere. Sic ille sine patibulo coelo suspensus amens redditur, sensu confunditur, fixus tellure tenetur, nec prius potuit sibi reddi, quam oratione illorum, quibus nociturus venerat, mereretur absolvi. Ita plurimorum pectora terror perstrinxerat hujus facti. Denique hic aliquantisper a populo detenti resumunt iter quod coeperant, ad Herlerum veniunt quo tendebant. Insurgunt undique injusti pervasores, volentes eos a finibus repellere, quos sui dispendio cernebant advenisse. Sed sancti viri virtus terrore mentes edomat impiorum, et suis reformat domestica praedia, quae alienorum factionibus fuerant direpta. Ita, licet cum labore, rebus compositis, cum sacris pignoribus monachi obsequentes laetiores redduntur propriis laribus.
 
 ### Invasores puniti.
 
 
-[0696D] {#pl.137.0696d}
+[696D] {#pl.137.696d}
 Invasores puniti.
 15. Vicus est iterum non ignobilis, Provincherias suo vocabulo dictus, pene viginti millibus a monasterio disparatus: quem videlicet vicum quidam miles pervaserat, inter suos nominatissimus. Ad quem angustia imminenti, quia deerat suffragium terreni defensoris, sancti viri glebam imperabat necessitas deportari. Qua in ecclesia illic propria collocata miles indignatus coepit furere, irasci, sancto derogare, bacchari et insanire, affirmans res ecclesiae ditioni suae libere subjugare. Denique cum quadam die tumidus et elatus equo spumanti per subterpositum ecclesiae campum solutis habenis cursu ferretur praepeti, crure fracto equus in praeceps concidit; ipse vix casum evadens, in proximo a milite interfectus, villam usque in praesens sancto Petro libere possidendam reliquit.
 
 
-[0697A] {#pl.137.0697a}
+[697A] {#pl.137.697a}
 16. Alio quoque tempore Rotbertus quidam miles, viribus potens et opibus, cum nepote Berardo in pago Divionensi Caciacum villam apprime viniferam; Hubaldus vero Molisiacum in pago Belnensi, res videlicet Luxoviensis Ecclesiae, satis iniqua dominatione possidebant. Quare monachi cum principibus Burgundiae saepius conquesti, praevalere non poterant. Inito igitur Letoldi comitis consultu eo tempore, quo rex Lotharius 14 pulsa obsidione Burgundiorum sub ditione sua Divionense receperat castrum; monachi notum repetunt suffragium, sancti Waldeberti pignus venerabile illuc constituunt deferendum. Quo cum pervenissent, medio villae tentorium competenter cum sacro loculo statuunt, cum repente hostes armati ferro et animis, Berardus videlicet cum suis, advenientes quidem cum suo defensore non audent contingere. Villam tamen solito more corripiunt, familiam male opprimunt, alimentorum sumptus copiosius ac durius exigunt: sicque cibo rapaciter et vino perfusi, monachis inedia laborantibus, nocte irruente, sopore membra protensa resolvunt. Ecce subito noctis medio eorum princeps, Berardus videlicet, febre corripitur, morbo dysenteriae membra torquentur, fluxu ventris undique coarctatur. Vixque auroram praestolatus monachos adit, ante praesentiam sancti corruit, reatus sui poenitentiam agit: sicque indulta sanitate, villa Caciacus ex tunc et nunc alieno eruitur possessore, domini proprii potitur libertate.
 
 
-[0697C] {#pl.137.0697c}
+[697C] {#pl.137.697c}
 17. Hubaldus vero miles, licet in rebus sanctuarii avidus, alias tamen vir probus, et ut armis, ita etiam moribus modestus, quem in pago Belnensis provinciae apud Molisiacum villam monachorum vini et frugum redditus diximus subjugasse. Visis hujus sancti virtutibus territus et miraculis, in reliquum, licet nolens, possessionem suam ecclesiae dereliquit.
 
 ### Alia miracula.
 
 
-[0697D] {#pl.137.0697d}
+[697D] {#pl.137.697d}
 Alia miracula.
 18. Alio post haec tempore iidem monachi in pago Alsgodiensium, tyrannorum infestatione prorumpente, quarumdam rerum suarum fuerant dispendia passi. Hac perurgente necessitate eas habita deliberatione decernunt partes adire, habentes secum fidei tutamina, sacra videlicet reliquiarum 15 pignora ex membris sancti Eustasii, nec non S. Waldeberti confessoris Domini gloriosi. In quo itinere non longe a monasterio, apud villam quae Sanctae Mariae dicitur, primum sunt hospitati. Deinde locum qui Campaniolas vocatur aggressi, quarto demum die illuc perveniunt, quo fuerant malorum improbitate provocati. Erat in illo comitatu non parvus numerus tam ex monachis quam ex ministrantibus, cum quibus ierat abbas et episcopus, nomine Aaloncus. Pervenientes itaque ad locum destinatum, quia alibi locus aptus non fuerat, in prato quodam quod eis contradicebat, super unius quercus abscisae truncum statuunt. Ad famam igitur tantae novitatis pluribus concitatis, cerneres promiscui sexus infinitam populorum multitudinem illuc repente confluxisse, non solum ex vicinis, sed ex longinquis partibus, locis, villis et oppidis mirum in modum conglobati omnes conveniunt: ac mox campum replentes, una voce, consona devotione omnipotentis Dei nomen et sancti Waldeberti cuncti invocant, suis incommodis opportuna suffragia petunt. Ut autem declararet divina potestas sanctorum suorum etiam corporale adesse beneficium, fit subito tantus de coelo strepitus, tantus terror, ac in modum tonitrui sonus vehemens concitati, ut terra, sicut eis videbatur, tremente, vix praesentes populi supra pedes consisterent, ac quisquis illorum qua parte esset constitutus nescirent. Illi attoniti, et de ea re quae acciderat nimium pavefacti, postquam virtute reddita ad semetipsos sunt reversi (mira dicturus sum), videres avem in figura columbae per serenum aera de sublimibus descendisse, ac blando volatu super loculum sanctum familiariter circumvolasse: quae deinde expleto cursu coeli secreto recipitur, quo manifeste advenisse probatur. Hinc virtus utriusque sancti coepit ostendi. Mox etenim duo propriis diu luminibus orbati, ea hora qua avis praedicta visa est abscessisse, sine ductu alterius recepta luminis claritate ineunt gaudentes ad sua festinanter properare. Deinde quoque alii duo complicita nervorum nodositate catenatis quasi membris toto corpore astricti, aliorum manibus sacris pignoribus illati, divina virtute ostensa in pedes sunt subito erecti, et ad propria absque humano juvamine laetantes sunt reversi, ac terram quam prius calcare nesciebant, novo docti itinere liberis gressibus Dominum glorificantes et sanctum Waldebertum praevium habentes ambulare coeperunt
 
 
-[0698D] {#pl.137.0698d}
+[698D] {#pl.137.698d}
 19. Huic itidem loco castrum cernitur esse contiguum, quod priori tempore Montem Biliardae 16 novimus esse cognominatum. Hujus oppidi incolam nomine Utonem, non ab ignobili genere oriundum, pluribus notum fuisse satis est compertum. Hic nervis coactis et corporis facultate privatus manibus per terram repens ire non poterat, nisi vel equo, vel asino sessore uteretur. Hic itaque ad locum perductus est cum summa devotione, quo sancti hujus venerabile pignus cognoverat constitisse. Venit igitur, lacrymis humum perfudit, sancti nomen invocat, suffragium exposcit: nec ante a loco discedit, donec divina virtute ruptis nervorum nexibus redit ad propria, pristina incolumitate donatus.
 
 
-[0699A] {#pl.137.0699a}
+[699A] {#pl.137.699a}
 20. Et quoniam temporis et ejusdem beneficii se opportunitas dedit, non piget iterum aliud ad laudem divini nominis referre, quod in re simili vir iste sanctus dissimiliter est operatus. In pago siquidem rusticorum usu Warascum 17 nuncupato, aetate priore fuisse quemdam virum novimus, qui proprio fuerat Bernericus nomine dictus. Qui quidem generis erat libertate potitus, sed tamen toto corpore et nervis astrictus, nulla facultate poterat solide terris affigere gressus. Hic biroto carpento impositus quocunque esset ducendus, unius bovis et famuli videbatur esse contentus. Qui audita virtute sancti, juncto bove ac ministro praemisso carpento impositus, pervenit ad locum, quo se duci fuerat deprecatus. Ante praesentiam sancti in terra prostratus diu decubat, cum lacrymis preces miscet, et familiarem bovem sancto Waldeberto non tardans polliceri, si hac corporis incommoditate mereretur absolvi. Cujus quidem vir sanctus non est dedignatus suscipere gemitum supplicantis, sed tamen praesentem distulit impendere sanitatem. Nam non impetrato quod diu rogaverat, moestissimus abscedebat. Cumque aliquantulum itineris rediens peregisset: O sancte, inquit, Waldeberte, placetne tibi quod tristis veni, tristior recedo? Haec dicens plaustrum stare jubet, terram petit, bovemque in pascua resolvit: cum subito sanus factus concitus redit, gratias agit, bovem ductorem obtulit, ac firmatis gressibus ad domum laetissimus redit.
 
 
-[0700A] {#pl.137.0700a}
+[700A] {#pl.137.700a}
 21. Quaedam iterum femina genere nobilis, gravissimo tenebatur morbo ejusdem contractionis, destituta solatio corporeae facultatis. Quae cum jam consequendae salutis commercio desperata videretur, ad locum eumdem 18 se petiit deportari. Ubi cum diutinis precibus et lacrymis insisteret, repente sanata non sine admiratione multorum in pedes constitit. Sed cum adepta sanitate vellet inde recedere, in itinere jam posita subito in terram concidit, et in eumdem contractionis morbum astrictam se esse cognovit. Suspiciens coelum ingemuit, et rursus ad locum se referri fecit. Ubi cum pristinam sanitatem recepisset, quasi aliquantulum jam secura, res necessarias revisere cupiens a loco discedit, et abire jam coepit. Sicque in itinere jam constituta, rursus in unum corporis globum contrahitur, atque denuo ad locum refertur. Sicque factum est, ut quotiescunque inde abire voluisset, in eumdem morbum concideret, donec tandem recepta sanitate animum fixit, et usque ad ultimum vitae suae tempus in eodem loco permansit.
 
 
-[137] {#pl.137.137}
+[137] {#pl.137.137.2}
 Supple Adso. Is enim decessorum suorum seriem et breve chronicon descripsisse memoratur, aequalis Adsonis abbatis Dervensis, de quo in saeculo II. Sic sancta Amalberga virgo ex agro suo fugasse dicitur aves quasdam quas communi vocabulo gantas appellare placet. Cernitur ad hunc usque diem, habeturque in spelunca sacra rigidum saxum jacenti homini aptatum, in quo febricitantes saepissime sanitatem recipiunt. Ex hoc loco intelligitur (quod etiam manifestum est ex Actis S. Bertini abbatis) alium esse Waldebertum hunc a Walberto comite Arcensi, discipulo S. Bertini: nec S. Farae germanum, aut Ecclesiae Meldicensis episcopum fuisse, uti alias probatum. Sic nonnunquam contractis litteris mediae aetatis auctores vocant pagum Tarvennensem, cui contiguus est vicus Herlerus, vulgo jam Herly, situs in comitatu Paulensi ad Romanas vias, inter Agnionis et Ediviniae fluviorum capita, teste Malbranco in lib. IV de Morinis cap. 6. Ecclesia ista hactenus superest in meditullio oppidi Luxovii, estque paroecialis. Saraceni scilicet, et quidem anno (ut videtur) 731 ex dictis ad eum annum. Imo post Ludovici Augusti ejus filii obitum, cujus hi filii fuerunt. Alia etiam hic peccat auctor, ut cum Pippinum Fontanetensi praelio superstitem facit, cum Drogonem Ludovici filiis adnumerat, quem Ludovici Augusti fratrem, et eo vivente Metensem episcopum creatum fuisse constat. Id nemo, quod sciam, de Drogonis morte prodidit. Eo Luxovii abbate Angelomus libros Regum explanavit, uti ipse testatur in epistola nuncupatoria. In vulgato indice abbatum Ansegisus Drogoni praeponitur et Drogo quidem Ansegiso supervixit. Id est Nortmannorum. Quod existimo accidisse anno Domini 888, quo caesi ab eisdem monachi Besuenses, teste Joanne monacho Besuensi in Chronico, Spicilegii tomo II. Richardus Burgundiae dux strenuus adversus Nortmannos, mortuus est anno tertio post obsidionem Carnutum, teste Hugone monacho Floriacensi, quae contigit anno 891. Hinc conjicimus Nantum, Waldeberti natalem locum, esse oppidum Nantogilum, Nantueil, quod e Burgundia Maternam praetervectis obvium est, ubi hactenus est prioratus ordinis Cluniacensis. Lotharius regnavit ab anno 954 in annos triginta. Hinc auctoris aetatem disce, qui successor ponitur Aalonci, aliis Adalonci inferius memorati. Reliquiarum S. Eustasii pars quaedam in coenobio Luxoviensi asservatur, scrinio eburneo et argenteo inclusa. Montbéliard oppidum munitissimum in comitatu Burgundiae. Eustasius abbas et cum eo Agilus Warascos ab erroribus revocasse dicuntur. Reliquiae S. Waldeberti hactenus in ecclesia Luxoviensi coluntur, caput quidem in argentea effigie, reliquae corporis partes in theca ex argento deaurato, ut me monuit jam laudatus R. P. Constantinus Gravellius, cui plurimum in his adnotationibus debemus. S. Waldeberti translatio (forsan elevatio) Luxovii celebratur Maii die 16, uti et SS. Eustasii et Columbani.

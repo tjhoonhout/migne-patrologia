@@ -1,17 +1,17 @@
 ---
-id: pl.155.8122
-sigla: pl.155.notice-on-amatus-of-bordeaux
+id: pl.155.8122.la
+work: pl.155.8122
 title: "Notice on Amatus of Bordeaux"
-work: "Notice on Amatus of Bordeaux"
 creator: "Denis de Sainte-Marthe"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 155"
+authority-type: father
+edition: "PL 155"
 columns: "155–1642A"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/8122.xml)"
 status: current
-anchors: "sigla.reference — {#pl.155.colN}"
+anchors: "migne-column — {#pl.155.colN}"
 ---
 
 # Notice on Amatus of Bordeaux
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.155.colN}"
 **Author**: Denis de Sainte-Marthe  
 **Series**: PL 155  
 **Columns**: 155–1642A  
-
 [155] {#pl.155.155}
 Notitia
 NOTITIA( Gall. Christ. nov. tom. II, pag. 806)

@@ -1,17 +1,17 @@
 ---
-id: pl.016.4170
-sigla: pl.16.index-of-things
+id: pl.016.4170.la
+work: pl.016.4170
 title: "Index of things"
-work: "Index of things"
 creator: "The Editors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 16"
+authority-type: father
+edition: "PL 16"
 columns: "16–1544"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4170.xml)"
 status: current
-anchors: "sigla.reference — {#pl.16.colN}"
+anchors: "migne-column — {#pl.16.colN}"
 ---
 
 # Index of things
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.16.colN}"
 **Author**: The Editors  
 **Series**: PL 16  
 **Columns**: 16–1544  
-
 [16] {#pl.16.16}
 Index rerum
 INDEX RERUM QUAE IN HAC POSTERIORIS TOMI PARTE CONTINENTUR.

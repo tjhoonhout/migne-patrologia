@@ -1,17 +1,17 @@
 ---
-id: pl.097.2224
-sigla: pl.97.testament-and-diplomas
+id: pl.097.2224.la
+work: pl.097.2224
 title: "Testament and Diplomas"
-work: "Testament and Diplomas"
 creator: "Uncertain author (Charlemagne?)"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 97"
+authority-type: father
+edition: "PL 97"
 columns: "97"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2224.xml)"
 status: current
-anchors: "sigla.reference — {#pl.97.colN}"
+anchors: "migne-column — {#pl.97.colN}"
 ---
 
 # Testament and Diplomas
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.97.colN}"
 **Author**: Uncertain author (Charlemagne?)  
 **Series**: PL 97  
 **Columns**: 97  
-
 [97] {#pl.97.97}
 Testamentum et diplomata
 TESTAMENTUM ET DIPLOMATA QUAEDAM CAROLO MAGNO SUPPOSITA.
@@ -81,5 +80,5 @@ In nomine Dei, Amen. Carolus Dei gratia rex Francorum et Longobardorum, vir illu
 Datum Aquisgrani anno Domini 803, primo anno imperii nostri, quinto decimo regni nostri, regnante Domino nostro Jesu Christo in saecula saeculorum. Amen 18 .
 
 
-[97] {#pl.97.97}
+[97] {#pl.97.97.2}
 Diploma hoc inter adulterina merito recensuit Schaepflinus, Alsat. diplomat. tom. I, pag. 104. Illud esse a falsario effictum liquide probavit Grandidier, Histoire de l' Eglise de Strasbourg, tom. I, dissert. 4, pag. 99-101, ad quem lector recurrat. Anno 770 non Thiothbaldus, sed Isenhardus abbatiae Ebersheimensi praefuit. Annis tantum 803, 810 et 830 eamdem rexit abbas Theothbaldus. Damus hoc diploma post Doubletum, qui illud edidit in Antiquités et Recherches de l' Abbaye de Saint-Denys, liv. III, pag. 722, et qui in opere suo typis anno 1625 edito multa falsa veris intermiscuit. Id senserat ipse Felibien, qui in historia sua Gallica abbatiae sancti Dionysii nonnisi authentica allegans ea omnia suppressit, quae falsitatem redolebant. Illud jam interpolatum, aut falsum declaravit Mabillon., de Re diplomatica, pag. 72. De falsitatis notis consulatur Histoire de l' Eglise de Strasbourg, tom. I, dissert. 4, pag. 107-109. Frescinga est vox in antiquis chartis Alemannicis et Gallicis frequens, qua ordinarie designatur porcus anniculus. Apud Aurelianenses, teste Menagio, Gallice Fresangeau appellatur porcus nondum plane additus, porcello tamen lactente fortior. Falsitatis notas hujus diplomatis exhibet jam allatum opus. Histoire de l' église de Strasbourg, tom. I, dissert. 4, pag. 109-111. Ensheim, vicus duabus ab Argentorato leucis. Oppidulum Gemar. Ansolsheim, vicus prope Colmariam. Leimersheim, vicus tribus ab Argentina leucis distans, pertinens ad episcopum Argent nensem. Hodie Ensheim, bihorio Argentina distans. Hodie Wolcksheim, pertinens ad episcopum Argentinensem. Hodie Firdenheim, vicus Alsatiae in terris ordinis equestris. Ingmarsheim, vicus olim prope Oberehuhemium, saeculo decimo tertio destructus. Wittenweiler, vicus trans Rhenum pertinens ad DD. de Boëckel et de Franckenstein. Marckosheim, oppidum pertinens ad episcopum Argentinensem. Grusenheim, vicus pertinens ad dominos de Rathsam hausen. Consule notas superioris diploma is Caroli Magni pro Argentinensi ecclesia, col. 938. Haec praemittit Carolus IV imperator in suo diplomate an. 1348: « Nos vero praedictorum abbatis et conventus sancti Dionysii precibus inclinati, vidimus et perlegimus praeceptum invictissimi principis Carolis regis non ruptum, nec in aliqua sui parte vitiatum, signo suae autoritatis in filo serico signatum in forma subscripta. »

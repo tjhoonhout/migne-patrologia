@@ -1,17 +1,17 @@
 ---
-id: pl.203.4800
-sigla: pl.203.historical-and-literary-notice
+id: pl.203.4800.la
+work: pl.203.4800
 title: "Historical and literary notice"
-work: "Historical and literary notice"
 creator: "Johann Albert Fabricius"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 203"
+authority-type: father
+edition: "PL 203"
 columns: "203"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4800.xml)"
 status: current
-anchors: "sigla.reference — {#pl.203.colN}"
+anchors: "migne-column — {#pl.203.colN}"
 ---
 
 # Historical and literary notice
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.203.colN}"
 **Author**: Johann Albert Fabricius  
 **Series**: PL 203  
 **Columns**: 203  
-
 [203] {#pl.203.203}
 Notitia historico-litteraria
 NOTITIA HISTORICO-LITTERARIA.(FABRIC., Biblioth. med. et inf. Lat., IV, 292.)

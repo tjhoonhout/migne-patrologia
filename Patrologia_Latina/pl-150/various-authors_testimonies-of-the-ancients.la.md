@@ -1,25 +1,24 @@
 ---
-id: pl.150.2682
-sigla: pl.150.testimonies-of-the-ancients
+id: pl.150.2682.la
+work: pl.150.2682
 title: "Testimonies of the ancients"
-work: "Testimonies of the ancients"
 creator: "Various authors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 150"
-columns: "150–0100B"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 150"
+columns: "150–100B"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2682.xml)"
 status: current
-anchors: "sigla.reference — {#pl.150.colN}"
+anchors: "migne-column — {#pl.150.colN}"
 ---
 
 # Testimonies of the ancients
 
 **Author**: Various authors  
 **Series**: PL 150  
-**Columns**: 150–0100B  
-
+**Columns**: 150–100B  
 [150] {#pl.150.150}
 Testimonia veterum
 DE BEATI LANFRANCI SANCTITATE QUORUMDAM AUCTORUM TESTIMONIA.
@@ -28,7 +27,7 @@ Quanquam in Vita B. Lanfranci, et notis ad illam, ejus sanctitas satis superque 
 ### ALEXANDER PAPA II, in privilegio abbatiae S. Stephani Cadomensis concesso supra col. 71.
 
 
-[0097C] {#pl.150.0097c}
+[97C] {#pl.150.97c}
 ALEXANDER PAPA II, in privilegio abbatiae S. Stephani Cadomensis concesso supra col. 71.
 Unde quia, charissime fili Lanfrance abbas, in tantam te excrevisse religionem cognoscimus, ut non solum de propria salute studiosus existeres, verumetiam communem vitam eligentibus monasterium construeres, ac formam religionis provideres, etc.
 
@@ -36,7 +35,7 @@ Unde quia, charissime fili Lanfrance abbas, in tantam te excrevisse religionem c
 GUILLELMUS PICTAVENSIS, De gestis Guillelmi ducis pag. 198.
 
 
-[0097D] {#pl.150.0097d}
+[97D] {#pl.150.97d}
 Illi (Lanfranco) consulta animae suae, illi speculam quamdam, unde ordinibus ecclesiasticis per omnem Nortmanniam consuleret, commisit (Guillelmus). Potuit nempe viri talis vigilans cura, cum maximam auctoritatem sapientiae pariter ac sanctitatis praerogativa comparavit, securitatem non parvam sollicitudini promittere.
 
 ### EDINERUS, libro I Vitae S. Anselmi, post initium.
@@ -46,7 +45,7 @@ Nortmanniam adit (Anselmus), ibi quemdam Lanfrancum virum videlicet valde bonum,
 ### OSBERNUS Beccensis monachus, scribens B. Anselmo ut suam inaugurationem acceleret, lib. III, epist. 5 ejusdem Anselmi.
 
 
-[0098C] {#pl.150.0098c}
+[98C] {#pl.150.98c}
 OSBERNUS Beccensis monachus, scribens B. Anselmo ut suam inaugurationem acceleret, lib. III, epist. 5 ejusdem Anselmi.
 Recuperemus in te, quod in mortuo sanctissimo Patre Lanfranco nos cum toto mundo perdidimus; quem mortuum semper dolebimus, quoadusque illum in te viderimus.
 
@@ -57,14 +56,14 @@ Monasteria, unum in Anglia, alterum in Nortmannia construxit. Primum Cadomi, ubi
 ### ORDERICUS VITALIS, Historiae ecclesiasticae lib. IV.
 
 
-[0098D] {#pl.150.0098d}
+[98D] {#pl.150.98d}
 ORDERICUS VITALIS, Historiae ecclesiasticae lib. IV.
 Anno Dominicae Incarnationis 1070, Lanfrancus Cadomensium primus abbas divinitus Anglis institutor datus est, et honestissima electione, ac fidelissima consecratione Cantuariensis Ecclesiae archipraesul IV Kal. Septembris inthronizatus est, etc. Praesentes et absentes totius Albionis incolae tripudiarent, atque multum laeti Deo gratias agerent, si quantum boni coelitus sibi tunc impartiretur, agnoscerent.
 
 ### PETRUS DE NATALIBUS, in catalogo sanctorum. lib. VI, cap. 47.
 
 
-[0099A] {#pl.150.0099a}
+[99A] {#pl.150.99a}
 PETRUS DE NATALIBUS, in catalogo sanctorum. lib. VI, cap. 47.
 Lanfrancus, relicto saeculo et saecularibus studiis, in praedicto monasterio habitum monachalem assumpsit, et humilem ac despectam vitam ducere coepit: et cum esset omnium doctor, sapientiam suam humiliter occultabat, etc. Quievit in Christo quinto Nonas Julii.
 
@@ -75,14 +74,14 @@ Lanfrancus, ex abbate Cadomensis monasterii archiepiscopus Cantuariensis, vir do
 ### CAESAR BARONIUS cardinatis, Annal. ecclesiast. tom. II, ad an. 1070.
 
 
-[0099B] {#pl.150.0099b}
+[99B] {#pl.150.99b}
 CAESAR BARONIUS cardinatis, Annal. ecclesiast. tom. II, ad an. 1070.
 Haec de ordinatione Lanfranci celebris hujus saeculi in Ecclesia catholica luminis supra tantum candelabrum erecti, ut qui scientia egregie polleret, et sanctitate vitae.
 
 ### ARNOLDUS WION, Ligni vitae lib. III in Martyrologio.
 
 
-[0100A] {#pl.150.0100a}
+[100A] {#pl.150.100a}
 ARNOLDUS WION, Ligni vitae lib. III in Martyrologio.
 Quinto Nonas Julii, Cantuariae in Anglia, sancti Lanfranci archiepiscopi, summae doctrinae et miraculorum gloria clarissimi.
 
@@ -93,6 +92,6 @@ Quinto Nonas Julii, Cantuariae in Anglia, sancti Lantranci episcopi. Et infra in
 ### MARTYROLOGIUM SANCTORUM ORD. D. BENEDICTI, ab Hugone Menardo digestum.
 
 
-[0100B] {#pl.150.0100b}
+[100B] {#pl.150.100b}
 MARTYROLOGIUM SANCTORUM ORD. D. BENEDICTI, ab Hugone Menardo digestum.
 Quinto Nonas Julii, Cantuariae in Anglia, beati Lanfranci episcopi, summae doctrinae et sanctitatis viri.

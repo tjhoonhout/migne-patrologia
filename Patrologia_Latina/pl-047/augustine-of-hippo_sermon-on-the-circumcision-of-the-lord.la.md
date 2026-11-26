@@ -1,17 +1,17 @@
 ---
-id: pl.047.2846
-sigla: pl.47.sermon-on-the-circumcision-of-the-lord
+id: pl.047.2846.la
+work: pl.047.2846
 title: "Sermon on the Circumcision of the Lord"
-work: "Sermon on the Circumcision of the Lord"
 creator: "Augustine of Hippo"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 47"
+authority-type: father
+edition: "PL 47"
 columns: "47"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2846.xml)"
 status: current
-anchors: "sigla.reference — {#pl.47.colN}"
+anchors: "migne-column — {#pl.47.colN}"
 ---
 
 # Sermon on the Circumcision of the Lord
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.47.colN}"
 **Author**: Augustine of Hippo  
 **Series**: PL 47  
 **Columns**: 47  
-
 [47] {#pl.47.47}
 Sermo in circumcisione Domini
 OPUSCULUM QUARTUM, SIVE SERMO IN CIRCUMCISIONE DOMINI.

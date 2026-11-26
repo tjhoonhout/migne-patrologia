@@ -1,17 +1,17 @@
 ---
-id: pl.053.6346
-sigla: pl.53.epistle
+id: pl.053.6346.la
+work: pl.053.6346
 title: "Epistle"
-work: "Epistle"
 creator: "Leo of Bourges; Victor of Le Mans; Eustochius of Tours"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 53"
+authority-type: father
+edition: "PL 53"
 columns: "53"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6346.xml)"
 status: current
-anchors: "sigla.reference — {#pl.53.colN}"
+anchors: "migne-column — {#pl.53.colN}"
 ---
 
 # Epistle
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.53.colN}"
 **Author**: Leo of Bourges; Victor of Le Mans; Eustochius of Tours  
 **Series**: PL 53  
 **Columns**: 53  
-
 [53] {#pl.53.53}
 Epistola
 LEONIS BITURICENSIS, VICTORII CENOMANENSIS ET EUSTOCHII TURONENSIS EPISTOLA AD EPISCOPOS INTRA TERTIAM PROVINCIAM CONSTITUTOS.

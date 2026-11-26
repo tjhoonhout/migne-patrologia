@@ -1,17 +1,17 @@
 ---
-id: pl.140.2266
-sigla: pl.140.treaty-with-benedict-viii
+id: pl.140.2266.la
+work: pl.140.2266
 title: "Treaty with Benedict VIII"
-work: "Treaty with Benedict VIII"
 creator: "Uncertain author (Emperor Henry II?)"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 140"
+authority-type: father
+edition: "PL 140"
 columns: "140"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2266.xml)"
 status: current
-anchors: "sigla.reference — {#pl.140.colN}"
+anchors: "migne-column — {#pl.140.colN}"
 ---
 
 # Treaty with Benedict VIII
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.140.colN}"
 **Author**: Uncertain author (Emperor Henry II?)  
 **Series**: PL 140  
 **Columns**: 140  
-
 [140] {#pl.140.140}
 Pactum cum Benedicto VIII
 S. HENRICI PACTUM CUM BENEDICTO VIII. ( An. 1020, April. )

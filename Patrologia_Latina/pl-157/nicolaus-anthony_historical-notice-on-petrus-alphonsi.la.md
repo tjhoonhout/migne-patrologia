@@ -1,17 +1,17 @@
 ---
-id: pl.157.508
-sigla: pl.157.historical-notice-on-petrus-alphonsi
+id: pl.157.508.la
+work: pl.157.508
 title: "Historical notice on Petrus Alphonsi"
-work: "Historical notice on Petrus Alphonsi"
 creator: "Nicolaus Anthony"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 157"
+authority-type: father
+edition: "PL 157"
 columns: "157"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/508.xml)"
 status: current
-anchors: "sigla.reference — {#pl.157.colN}"
+anchors: "migne-column — {#pl.157.colN}"
 ---
 
 # Historical notice on Petrus Alphonsi
@@ -19,24 +19,23 @@ anchors: "sigla.reference — {#pl.157.colN}"
 **Author**: Nicolaus Anthony  
 **Series**: PL 157  
 **Columns**: 157  
-
 [157] {#pl.157.157}
 Notitia historica
 NOTITIA HISTORICA ET LITTERARIA( Bibliotheca Hispana vetus, auctore D. Antonio, III, 16)
 Moyses, Hebraeus natione sectaque, ab ea ad Christianismum conversus anno 1106, in urbe Osca regni Aragoniae, ac PETRUS ALPHONSI nuncupatus, eo quod in festo SS. apostolorum Petri et Pauli sacro tinctus lavacro Alphonsum Aragoniae simul et Castellae atque Legionis regem, cujus medicus fuit, sponsorem aut susceptorem, sive ut vocat ipse spiritualem patrem, habere meruit. Id quod expressissime idem narrat in prologo ejus dialogi, de quo paulo post dicemus. Hunc esse quem innuimus Alphonsum de quo loquitur, tum ratio temporis, tum Hispaniae imperatoris titulus, quo eum vocat, contra eos evincunt, qui Alphonsum hujus nominis II Aragoniae intelligunt, qui non ante annum sexagesimum tertium ejusdem saeculi regnum suum inchoavit. Nec minus virga censoria dignus est Petrus Amboesius, qui in praefatione Apologiae pro Petro Abailardo, Alphonsum hunc regem optimum et mathematicum doctissimum appellat, confundens eum cum Alphonso X, Castellae rege, Ferdinandi Sancti filio, Sapiente cognominato.
 
 
-[0529A] {#pl.157.0529a}
+[529A] {#pl.157.529a}
 Baptismatis item locum Oscensem urbem ejus regni nobilissimam Sertorii academia, et longe plus sanctissimorum martyrum Laurentii Vincentiique natalibus celeberrimam 1 , unde domo idem forte Petrus noster Alphonsus fuit 2 , corrupte Ostam vocat auctor Magni Chronici Belgici inter Scriptores rerum Germanicarum a Pistorio editi, dum anni 1101 gesta refert; atque eo corrupte magis Vincentius Bellovacensis, et S. Antoninus Florentinus, apud quos Hostia legitur. Male itidem Matthaeus Palmerius in Chronico ad annum 1068 nostri meminit 3 , qui ante sex tantum fuerat natus; anno enim 1106, quo in gremio Ecclesiae fuit susceptus, quartum et quadragesimum, ut ipse ait, in aetate habebat. Quo autem nomine appellandus erit eorum crassissimus in paucis error, qui uno et ultra saeculo antequam Dominicus, Praedicatorum sanctissimus parens, ordinem suum instituisset, Dominicano Praedicatorum ordini Petrum ascribunt? Quem errorem Andreas Schotus in Bibliotheca Hispana, et Valerius Andreas Taxander in Catalogo suo Hispanorum scriptorum inadvertenter admisere. Scripsit, nomen suum a gentilium suorum, qui ejus ad castra Christianorum transitum maligne interpretabantur, calumniis vindicaturus doctissime atque eruditissime:
 
 
-[0529C] {#pl.157.0529c}
+[529C] {#pl.157.529c}
 Dialogos (sive dialogum in XII partes sive titulos distributum) in quibus impiae Judaeorum opiniones evidentissimis, cum naturalis, tum coelestis philosophiae argumentis, confutantur, quaedamque prophetarum abstrusiora loca explicantur. Quomodo nuncupati Coloniae primum ex Gymnici officina anno 1536, in-8o, prodiere, ab Hermanno comite Nuenario Ecclesiae Argentinensis praeposito, viro doctissimo ac doctorum amicissimo sedulo conquisitum, et in bibliotheca tandem Corbeiensi repertum opus. Quod Moyses Judaeus et Petrus Christianus, nempe is qui olim fuerat, cum eo qui jam esse coeperat, accuratissime pertexunt. In eo (auctor ait) omnium aliarum gentium credulitatis destructionem praeposui: post haec Christianam legem omnibus praestantiorem esse conclusi: ad ultimum etiam omnes cujuslibet Christianae legis adversarii objectiones posui, positasque pro meo sapere cum ratione et auctoritate destruxi. Prodiit quoque in editionis Bibliothecae Veterum PP. tomo XII, et in novissima Lugdunensi tomo XXI. Laudat hominem opusque sequentis saeculi scriptor Raymundus Martini, Dominicanus, in Pugione fidei adversus Mauros et Judaeos 4 , fuisse eum, priusquam Christianus fieret, magnum apud Judaeos rabbinum asserens. Vincentius, uti diximus, Bellovacensis 5 , et Antoninus Florentinus, et Matthaeus Palmerius 6 , Alphonsus item Spina Fortalitii fidei auctor 7 , qui sapientissimum et eruditissimum, et Alphonsi imperatoris medicum, et venerabilem vocat: Valerius historiarum noster 8 , Alphonsus Venerus 9 , Jacobus Philippus Bergomensis 10 , Paulus Langius 11 , praeter noviores Bibliothecarum editores, Possevinum, Schotum, Miraeum et Hispanos historicos. Tribuitur quoque eidem a nonnemine 12
 
 
-[0530B] {#pl.157.0530b}
+[530B] {#pl.157.530b}
 De scientia et philosophia lib. I. Qui forsan idem est cum libro Disciplinae, ita ab eo appellati 13 : cujus exemplum veteris valde scripturae codex Vaticanus ms. 4161 conservat; cujus initium: Dixit Petrus Alphonsus servus Jesu Christi, compostor hujus libri: Gratias ago Domino, etc. Et mox: Prologus libri Petri Alphonsi. Deus in hoc opusculo mihi sit in auxilium, qui me librum hunc componere et in latinum convertere compulit. Cum enim apud me saepius, etc. Et paulo inferius: Propterea ego libellum compegi, partim ex proverbiis philosophorum, et suis castigationibus Arabicis, et fabulis, et usibus; partim ex animalium et volucrum similitudinibus, etc. Principium libri: Hoc philosophus qui lingua Arabica cognominatur Edrich, dixit filio suo, etc. Et in fine est: Explicit liber Petri Alphonsi, qui intitulatur Disciplina, prout habetur in prooemio. Character est lectu difficilis ob frequentes abbreviaturas, et aequalis, aut fere saeculo huic quo auctor vixit. Dialogorum ms. codicem Labbeus laudat in Novae Bibliothecae mss. librorum parte secunda, pag. 26 14 .
 
 
-[157] {#pl.157.157}
+[157] {#pl.157.157.2}
 Quae hactenus hoc numero traduntur panegyrin mihi potius quam historiam videntur sapere: certe obrusam desiderant. Et mirandum sane quod Nostro, Catoniani alias supercilii critico, tam facile exciderint. Ita credit Lanuza Hist. de Aragon. Et cum eo Paulus Langius in Chronico Citizen. et ad hunc ann. III par., dist. 3, cap. 4, pag. 540 editionis Parisinae anni 1651. In Spec. histor., par. II. In Chron. ad annum 1068. Lib. I, fol. 39, 65, et lib. III, col. 122, 128, 134, 137. Lib. VIII, tit. 6, cap. 9. In Enchiridio. Supplem. lib. 12, fol. 210. In Chron. Citizensi ad annum 1068. Bergomensi ubi supra, Venero in Enchiridio. Vide infra notitiam libro Disciplinae clericalis praemissam. [EDIT. PATROLOGIAE.] Petri Alfonsi Dialogorum opus adversus Judaeos non raro occurrit in celebrioribus mss. bibliothecis, varieque inscribitur. In Cottoniana, in Galba, cod. XV, pag. 68, col. 1: Judaismus, In Alnensi, Classi IV, Decur. 6, pag. 247, a Bosquiero: De vera amicitia. In Galliarum regis, t. III, pag. 252, cod. 2213: De prophetiis Veteris Testamenti. Non item Liber de scientia et philosophia e quo, num idem sit cum opere ab ipso Petro Alfonso Disciplina, ab Oudino, Fabricio et aliis De clericali disciplina inscripto, Noster ambigit. Mihi utrumque idem videtur opus; nam in Escurialensi bibliotheca Lit. q, plut. 1, sub n. 14, notatum reperi: Petri Aldefunsi, sive Alfonsi Oscensis opus Proverbiorum seu clericalis Disciplinae: quo loco in ejus bibliothecae codicum recensione (tom. III Latinor., pag. 10, init.) haec addidi: Tribus libris: Latino quidem sermone, sed Hebraici aut Arabici saporis. Jure igitur Disciplinae titulo, Proverbiorum titulus praeponitur; nam ex proverbiis philosophorum compactum opus ab ejus auctore dicitur. Exstat in regia Taurinensi tom. II, cod. DCCXXXVII, pag. 236, ac eodem atque apud Nostrum initio: Dixit Petrus Adelfonsus, etc. Itemque in Oxoniensi et Cantabrigiensi apud Oudinum t. II, pag. 993, col. 1, qui et Logicam a Petro Alfonso conscriptam fuisse tradit, exstareque in bibliotheca regis Galliarum cod. 6279, eo tamen numero, atque in IV ejus Bibliothecae tomi indicibus frustra quaesivi; et puto Petri potius Hispani cognominati quam Petri Alfonsi Logica esse. Sanderus apud Fabricium Bibioth. med. et inf. t. V, pag. 239, eidem tribuit: De abundantia in sermonibus ad omnem materiam. In bibliotheca regis Galliarum t. IV, pag. 212, col. 1, cod. 6184, haec legi quasi in eo codice contenta: 7o Fragmentum ex libro Petri Alphonsi contra Judaeos; porro illud fragmentum desinit in haec verba: « Sed inter jam dicta et dicenda, libet hic metricam illam interserere fabulam quam alias ante triennium scripsi; cujus figurae et similitudines plene et perfecte intellectae, proprietates gentium et ordinum, et causas perturbationum universalis Ecclesiae declarabunt. » Et statim subjicitur carmen de pavone figurali, id est . . . . . unde colligas carminis hujus auctorem esse Petrum Alphonsum. Hactenus.

@@ -1,17 +1,17 @@
 ---
-id: pl.089.8414
-sigla: pl.89.letters
+id: pl.089.8414.la
+work: pl.089.8414
 title: "Letters"
-work: "Letters"
 creator: "Stephanus III"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 89"
+authority-type: father
+edition: "PL 89"
 columns: "89"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/8414.xml)"
 status: current
-anchors: "sigla.reference — {#pl.89.colN}"
+anchors: "migne-column — {#pl.89.colN}"
 ---
 
 # Letters
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.89.colN}"
 **Author**: Stephanus III  
 **Series**: PL 89  
 **Columns**: 89  
-
 [89] {#pl.89.89}
 Epistolae
 EPISTOLAE STEPHANI III.
@@ -77,5 +76,5 @@ Dum tantam piae considerationis gratiam, atque efficacem solertiam creator noste
 At vero, quia amoris vestri fervor in nostris firmiter viget praecordiis, magna nobis desiderii ambitio insistit, praecellentissime regum, ut Spiritus sancti gratia, scilicet compaternitatis affectio inter nos adveniat, pro quo obnixe quaesumus Christianitatem tuam, a Deo institute bone rex excellentissimeque fili, ut de praeclaro ac regali vestro germine, quod vobis Dominus pro exaltatione sanctae suae Ecclesiae largiri dignatus est, in nostris ulnis ex fonte sacri baptismatis aut etiam per adorandi chrismatis unctionem, spiritalem suscipere valeamus filium, ut eadem, Deo prosperante, compaternitatis gratia in medio nostrum corroborata, laetitia ex hoc tam nos quamque universus noster populus pariter relevati, exsultare valeamus in Domino. Deus autem omnipotens, per quem reges regnant, et principes imperant, sua vos protegat gratia, et victoriam vobis de coelo pro suae sanctae Ecclesiae defensione tribuat; atque longaevos et sospites in solio regni pariter cum excellentissima et Christianissima filia nostra regina, dulcissima vestra conjuge, et amantissimis natis, conservare, et coelestis regni aeterna gaudia concedere dignetur possidenda. Incolumem excellentiam vestram gratia superna custodiat.
 
 
-[89] {#pl.89.89}
+[89] {#pl.89.89.2}
 Grets. Hujus epistolae summarium recitant Baronius et Centuriatores. Lamb., nobis ingerendum. Idem, adesset. Idem, decideremus. Grets., longaevis. Habent annales Francorum, anno Redemptoris nostri 570, contigisse connubium inter Carolum et Bertram filiam Desiderii regis Longobardorum: apud Aimoinum enim ista leguntur: Bertruda vero mater regum cum Carolomanno minore filio apud Salutias locuta, pacis causa in Italiam proficiscitur. Peractoque propter quod illuc venerat negotio (nam propter filiam Desiderii regis Longobardorum expetendam in matrimonium filio suo regi Carolo ierat) adoratis etiam Romae sanctorum apostolorum liminibus, ad filios in Galliam revertitur Haec Aimoinus. Eadem Eginhartus (sive ejus continuator ex vulgaribus annalium Francorum periochis) in Vita Caroli. Fuisse eosdem voluntate parentis defuncti aliarum connubio destinatos et copulatos, indicat pontifex paulo post initium his verbis: Etenim, mitissimi et a Deo instituti benignissimi reges, jam Dei voluntate et consilio, conjugio legitimo ex praeceptione genitoris vestri copulati estis, etc. Dissuadet ergo conjugium maritis, uxoribus jam ante destinatis. Vide Baronium anno 570 num. 8 et 11. BINIUS.

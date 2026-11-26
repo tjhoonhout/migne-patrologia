@@ -1,17 +1,17 @@
 ---
-id: pl.125.2304
-sigla: pl.125.response-to-the-questions-of-certain-persons
+id: pl.125.2304.la
+work: pl.125.2304
 title: "Response to the Questions of Certain Persons"
-work: "Response to the Questions of Certain Persons"
 creator: "Uncertain author (Hincmar of Reims?)"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 125"
+authority-type: father
+edition: "PL 125"
 columns: "125"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2304.xml)"
 status: current
-anchors: "sigla.reference — {#pl.125.colN}"
+anchors: "migne-column — {#pl.125.colN}"
 ---
 
 # Response to the Questions of Certain Persons
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.125.colN}"
 **Author**: Uncertain author (Hincmar of Reims?)  
 **Series**: PL 125  
 **Columns**: 125  
-
 [125] {#pl.125.125}
 Responsio ad quorumdam quaestiones
 XXIII. RESPONSIO DOMINI HINCMARI AD QUORUMDAM QUAESTIONES, Cur in quodam suae humilitatis scripto posuerit mysticam Nicaenam synodum. (Apud Sirmond., ex codice S. Laurentii Leodiensis.)

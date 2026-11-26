@@ -1,17 +1,17 @@
 ---
-id: pl.166.6645
-sigla: pl.166.notice-on-pope-honorius-ii
+id: pl.166.6645.la
+work: pl.166.6645
 title: "Notice on Pope Honorius II"
-work: "Notice on Pope Honorius II"
 creator: "Giovanni Domenico Mansi"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 166"
+authority-type: father
+edition: "PL 166"
 columns: "166"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6645.xml)"
 status: current
-anchors: "sigla.reference — {#pl.166.colN}"
+anchors: "migne-column — {#pl.166.colN}"
 ---
 
 # Notice on Pope Honorius II
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.166.colN}"
 **Author**: Giovanni Domenico Mansi  
 **Series**: PL 166  
 **Columns**: 166  
-
 [166] {#pl.166.166}
 Notitia
 NOTITIA HISTORICA(MANSI, Concil. XXI, 319)

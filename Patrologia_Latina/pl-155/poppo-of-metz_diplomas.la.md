@@ -1,17 +1,17 @@
 ---
-id: pl.155.7718
-sigla: pl.155.diplomas
+id: pl.155.7718.la
+work: pl.155.7718
 title: "Diplomas"
-work: "Diplomas"
 creator: "Poppo of Metz"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 155"
+authority-type: father
+edition: "PL 155"
 columns: "155"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7718.xml)"
 status: current
-anchors: "sigla.reference — {#pl.155.colN}"
+anchors: "migne-column — {#pl.155.colN}"
 ---
 
 # Diplomas
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.155.colN}"
 **Author**: Poppo of Metz  
 **Series**: PL 155  
 **Columns**: 155  
-
 [155] {#pl.155.155}
 Diplomata
 POPPONIS DIPLOMATA.
@@ -56,5 +55,5 @@ Poppo sanctae Metensis Ecclesiae episcopus. Abbates: Warnerus, Walo, Lauzo, Petr
 Actum Metis publice, Henrico Augusto imperante, Folmaro comite; anno Incarnationis Dominicae 1095, indictione III. Ego Andreas cancellarius dictavi, et sigillavi, ex praecepto serenissimi domni mei Popponis, gratia Dei Mediomatricorum pontificis.
 
 
-[155] {#pl.155.155}
+[155] {#pl.155.155.2}
 Seigneurie, juridiction.

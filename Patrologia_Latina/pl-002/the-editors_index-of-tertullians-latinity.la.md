@@ -1,17 +1,17 @@
 ---
-id: pl.002.4126
-sigla: pl.2.index-of-tertullians-latinity
+id: pl.002.4126.la
+work: pl.002.4126
 title: "Index of Tertullian's Latinity"
-work: "Index of Tertullian's Latinity"
 creator: "The Editors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 2"
+authority-type: father
+edition: "PL 2"
 columns: "2–1384B"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4126.xml)"
 status: current
-anchors: "sigla.reference — {#pl.2.colN}"
+anchors: "migne-column — {#pl.2.colN}"
 ---
 
 # Index of Tertullian's Latinity
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.2.colN}"
 **Author**: The Editors  
 **Series**: PL 2  
 **Columns**: 2–1384B  
-
 [2] {#pl.2.2}
 Index latinitatis Tertullianeae
 INDEX LATINITATIS TERTULLIANEAE.
@@ -65,7 +64,7 @@ ABSOLESCERE. II, 921 C, Seminarium generis absolescit, i. e. ut desinat de solit
 ABSOLVERE. II, 76 B, Speculatoriam morosissimam de pedibus absolvit, h. e. deponit. Apud Romanos militibus, cum exauctorantur, ut militiae privilegiis et honore indigni, inter caetera, calcei solebant detrahi. Balduin. De Calc. cap. 24 . Vid. et SPECULATORIA. I, 572 A, Absolutum est de infirmitate et mediocritate eorum, i. e. apertissime probatum est eos nullarum esse virium.
 
 
-[1252A] {#pl.2.1252a}
+[1252A] {#pl.2.1252a.2}
 ABSTINERE. I, 302 A, Cum mulieres usque adeo a vino abstinerentur, pro abstinerent.
 
 

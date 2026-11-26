@@ -1,17 +1,17 @@
 ---
-id: pl.156.31
-sigla: pl.156.notes-on-the-praise-of-saint-mary
+id: pl.156.31.la
+work: pl.156.31
 title: "Notes on the Praise of Saint Mary"
-work: "Notes on the Praise of Saint Mary"
 creator: "Lucas Acherius"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 156"
+authority-type: father
+edition: "PL 156"
 columns: "156–1020D"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/31.xml)"
 status: current
-anchors: "sigla.reference — {#pl.156.colN}"
+anchors: "migne-column — {#pl.156.colN}"
 ---
 
 # Notes on the Praise of Saint Mary
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.156.colN}"
 **Author**: Lucas Acherius  
 **Series**: PL 156  
 **Columns**: 156–1020D  
-
 [156] {#pl.156.156}
 Notae de Laude S. Mariae
 AD LIBRUM DE LAUDE SANCTAE MARIAE

@@ -1,17 +1,17 @@
 ---
-id: pl.150.7853
-sigla: pl.150.life-of-saint-godeberta
+id: pl.150.7853.la
+work: pl.150.7853
 title: "Life of Saint Godeberta"
-work: "Life of Saint Godeberta"
 creator: "Radbod of Tournai"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 150"
+authority-type: father
+edition: "PL 150"
 columns: "150"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7853.xml)"
 status: current
-anchors: "sigla.reference — {#pl.150.colN}"
+anchors: "migne-column — {#pl.150.colN}"
 ---
 
 # Life of Saint Godeberta
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.150.colN}"
 **Author**: Radbod of Tournai  
 **Series**: PL 150  
 **Columns**: 150  
-
 [150] {#pl.150.150}
 Vita S. Godebertae
 VITA S. GODEBERTAE VIRGINIS NOVIODUNI IN BELGICA SECUNDA AUCTORE UT VIDETUR RATBODO EPISCOPO(BOLLAND. Acta SS., April. tom. II, pag. 33.)
@@ -128,5 +127,5 @@ EPILOGUS.
 22. Nos itaque, fratres, qui licet corporalibus utamur oculis, caeci tamen sumus in anima; qui terrestribus nimis intenti, prave postponimus coelestia: qui temporalibus inhiantes, nihil pendimus spiritualia; jam vel sero hujus patronae nostrae, beatissimae videlicet virginis Godebertae, virginitatem sedulo imploremus: utque apud divinam, cui infatigabiliter deservivit, majestatem, pro nobis suppliciter intercedere dignetur, retractemus devotam in Dei famulatu virginis hujus instantiam; admiremur ejus precibus acclinem, ut ita dicam Salvatoris nostri clementiam. Audivimus modo quia caecus hic Harveus, cum super caecitate sua nihil a sanctis impetrasset apostolis, per hanc tantam virginem visum recepit: credamus et nos per eamdem, cordium nostrorum caecitatem, si bene quaerimus, a Deo vere illuminari. Audivimus paralyticum Gregorium, paralysis suae, hac mediante, suscepisse remedium: credamus et nos, si ex corde poenituerimus, per eam sanandos, qui omnibus, proh dolor! animae destituti officiis, viam incedere pigritamur virtutum. Legimus lampades, quas in ejus exstinxerant oratorio, subito igne inflammatas: credamus et pro certo habeamus, spirituales animarum nostrarum tenebras, hac interveniente divinitus posse inflammari. Jam vero, dilectissimi, corda cum manibus ad Dominum erigamus in vera confessione, et in indissimulata poenitentia precibusque multimodis faciem ejus praeveniamus: quo virginis hujus meritis, quam nobis proposuit in exemplum, quaeque pro ejus vera dilectione carnalium abdicavit foedera nuptiarum, gravi nos exutos corpore, unigenito filio suo Christo Domino nostro concorporari concedat, in coelesti collegio sanctorum angelorum, per eumdem Christum Dominum nostrum. Amen.
 
 
-[150] {#pl.150.150}
+[150] {#pl.150.150.2}
 Fortassis in terra, seu castro Bova, seu de Bovis, vel Bobarum, aut etiam Bothua, vulgo Boves, distante duabus circiter leucis Ambianis, titulo Baronatus olim, nunc etiam marchionatus insigni: unde nata vulgi traditio sit, eam ex familia de Boves ortam. Sane si ibi nata est Sancta, vix dubitamus, qui ipsius loci domini fuerint ejus parentes, quos apparet ex sequentibus admodum nobiles fuisse: an autem familia de Boves, ab Adriano de la Morliere post opus De antiquitatibus Ambianensibus egregie illustrata, tam sit antiqua ut hanc Sanctam sibi arrogare possit, aliis investigandum relinquimus. Palatium regis quidam ibi fuisse putant, ubi nunc est domus Beguinarum: quod absque fundamento ullo proferri censet Montignii. Idem concedit posse credi, quod hae villae fuerint in Vauchelles, quinque circiter leucis Abba villa: eo quod istic Beguinae adhuc habeant aliquas possessiones: ut videatur agnoscere, eas venisse in partem bonorum, monasterio S. Godebertae olim attributorum, et forte sub novo instituto sanctimonialibus exstinctis successisse. Ad portam olim Castelli dictam, quae tunc fuit prope eum locum ubi nunc sunt putei in foro frumentario. Ita ex conjectura correximus: in ms. legitur, « Multoties quidem contigit eos qui quomodo assuetis. » An ergo, si Vitae auctor Ratbodus, fatebimur post ablatum ab illa ecclesia S. Godebertae corpus, ipsam primum coepisse ab ea nominari? Non erit quidem absonum, ut successu temporis collapsa ecclesia postea fuerit sub S. Godebertae nomine restaurata et consecrata, quamvis pridem ibi desiisset asservari corpus: fatemur tamen contrarium videri congruentius: ideoque de prima S. Godebertae translatione dubitavimus, an non esset longe serius facta, puta saeculo XIII cum taederet canonicos suo ex corpore semper allegare quatuor, in diversa ecclesia ministraturos. Ita Ludov. de Montignii, cui in nomenclatione loci, in Noviomensi dioecesi siti magis credendum putaremus, quam Surio, Raugiam scribenti: sed quia ambigua est ecgraphi nostri scriptio, et ipse in annotationibus nusquam indicat ubinam locus hic sit, veremur ne aeque et ignotus is fuerit. Surius, qui miraculorum hujus capitis narrationem valde constrinxerat; deinceps paucas lineas solum habet, et sic totam narrationem absolvit. Idem Surius Harneum vocat: ecgraphum nostrum semel iterumque Haureum.

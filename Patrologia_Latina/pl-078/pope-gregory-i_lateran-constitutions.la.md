@@ -1,17 +1,17 @@
 ---
-id: pl.078.5272
-sigla: pl.78.lateran-constitutions
+id: pl.078.5272.la
+work: pl.078.5272
 title: "Lateran Constitutions"
-work: "Lateran Constitutions"
 creator: "Pope Gregory I"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 78"
+authority-type: father
+edition: "PL 78"
 columns: "78"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5272.xml)"
 status: current
-anchors: "sigla.reference — {#pl.78.colN}"
+anchors: "migne-column — {#pl.78.colN}"
 ---
 
 # Lateran Constitutions
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.78.colN}"
 **Author**: Pope Gregory I  
 **Series**: PL 78  
 **Columns**: 78  
-
 [78] {#pl.78.78}
 Constitutiones Lateranenses
 III. CONSTITUTIONES LATERANENSES.
@@ -141,5 +140,5 @@ IV. Rubrica de numero beneficiatorum, et quae praebendae ipsorum sint presbytera
 25. Ne igitur Lateranensis Ecclesia in divinis officiis defectum aliquem de caetero patiatur, hoc constituto jubemus quod omnes et singuli beneficiati superius nominati, qui ipsorum beneficiatorum possessionem obtinent de praesenti, infra annum a tempore publicationis hujusmodi statutorum computandum; 584 quilibet vero ad . . . . . alioquin de dictis beneficiatibus sint privati; et si postea sic privati fructus alioquin receperint, eo ipso sententiam excommunicationis incurrant, et ab omni beneficiatorum et canonicorum consortio repellantur; neque eis per camerarios aliquid ministretur; et si scienter aliquid ministraverint, ministrantes ipsi tantumdem de eorum proprio camerae restituere teneantur, sub poena praestiti juramenti.
 
 
-[78] {#pl.78.78}
+[78] {#pl.78.78.2}
 Id est, ubi Eucharistia asservatur in viaticum; nam Eucharistia tunc temporis servabatur in cophino, ex Caeremoniali Petri Amelii c. 50 et 131.

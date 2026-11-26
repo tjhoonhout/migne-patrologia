@@ -1,17 +1,17 @@
 ---
-id: pl.074.1280
-sigla: pl.74.preachers-index
+id: pl.074.1280.la
+work: pl.074.1280
 title: "Preachers' Index"
-work: "Preachers' Index"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 74"
+authority-type: father
+edition: "PL 74"
 columns: "74"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1280.xml)"
 status: current
-anchors: "sigla.reference — {#pl.74.colN}"
+anchors: "migne-column — {#pl.74.colN}"
 ---
 
 # Preachers' Index
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.74.colN}"
 **Author**: Uncertain author  
 **Series**: PL 74  
 **Columns**: 74  
-
 [74] {#pl.74.74}
 Index concionatorius
 INDEX CONCIONATORIUS IN VITAS PATRUM.
@@ -142,5 +141,5 @@ IN FESTIS BEATAE VIRGINIS MARIAE. Mariae (B.) Virginis imagini astat sanctus Bas
 IN FESTIS ANGELORUM. quae ardens non consumitur, 817. Praesentiae Dei consideratio meretricem convertit, 168. Deo nos gratos facit, 516. Praesentiae Dei consideratione sanctus Ephraem impudicam a se repellit, 598. Pudicitiae amor miraculo firmatur, 51. Puritas naturalis animae fons virtutum, 41. Puritas animi ex facie noscitur, 149. Puritas mentis in sermone quaerenda, 593. Puritati cedunt serpentes, 650. Virginale conjugium Ammonis, 713. Eucharistii, 652. Nebridii, 779. Cujusdam presbyteri, 894. Virgines et monachos praecipue odit diabolus, 42. Virginitatem amplectuntur desponsatae etiam puellae ad sancti Antonii conspectum, 58. Virginitatem suadet Theclae sanctus Paulus, 72. Virgines plures quam consules in familia Aniciana, ibid. Virginum decem parabola, 262. Ad Virginitatem et martyrium hortatur sancta Eugenia, 347. Virgines plurimas aggregat Christo sancta Eugenia, 349. Virginum decem millia Ancyrae, 776. Angelus verus Assyrios percussit, 44. Angeli boni turbatam hominis sedant mentem, 45. Angelis praesentibus moritur sanctus Antonius, 59. Angelus sancti Onuphrii vires instaurat, 99. Angeli adjutores eremitarum 101. A Sanctis et justis famulantur, ibid. Angelus Custos sanctum Onuphrium in eremum deducit, 101. Ab angelo Dominico die communionem accipit sanctus Onuphrius, 102. Item socii eremitae, ibid. Angelorum concentu anima sancti Onuphrii in coelum fertur, 103, 104. Angelus regulam tradit sancto Pachomio, 120. Angeli animam monachi ducunt in coelum, 130. Angelo conspecto moritur sanctus Pachomius, 138. Angeli praeferunt librum sanctum Ephraem, 167. Angeli contristantur afflictione sancti Simeonis, 171. Angeli deducunt sanctum Simeonem, 174. Angeli ductores nostri, 200. Angelus mortem denuntiat Joanni Eleemosynario, 203. Angelus Raphael comitatur sanctum Macarium, 229. Angelus docet sanctum Posthumium, 233. Eum transfert, 234, et regulam tradit, 236. Angelus diviti praecipit escas monachis deferre, 239, 240. Angelico ductu cameli ferentes cibos perveniunt ad monasterium, 240. Angelus adest tentatis, 575, 638. Angelus sanat pedem cujusdam hortulani poenitentis quod in pecunia spem posuisset, 584. Angelus docet orationem operi jungendam, 584. Angelus aquilae specie juvenem ad eremum ducit, 587. Angelus laboriosa senis vestigia numerat, 589. Angelus infirmo ministrat, 591. Angeli adsunt loquentibus spiritualia, 645. Angeli animam peregrini deducunt, 645. Angeli protegunt monachos, 652. Angeli senem comitantur, 657. Horrent peccati fetorem, ibid. Angelum custodem verere, 685. Angelus Marco eremitae Eucharistiam porrigit, 725. Angelus in amici specie Evagrium solatur, 763. Angelus providentiae arrogantem et sibi placentem deserit, 766. Angelus sanctificato altari adstat, 864.
 
 
-[74] {#pl.74.74}
+[74] {#pl.74.74.2}
 In this index, Arabic numbers refer to column numbers printed in the text in bold type.

@@ -1,17 +1,17 @@
 ---
-id: pl.148.3105
-sigla: pl.148.on-the-prudent-dispensation-of-ecclesiastical-sanctions
+id: pl.148.3105.la
+work: pl.148.3105
 title: "On the Prudent Dispensation of Ecclesiastical Sanctions"
-work: "On the Prudent Dispensation of Ecclesiastical Sanctions"
 creator: "Bernold of Constance"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 148"
+authority-type: father
+edition: "PL 148"
 columns: "148"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3105.xml)"
 status: current
-anchors: "sigla.reference — {#pl.148.colN}"
+anchors: "migne-column — {#pl.148.colN}"
 ---
 
 # On the Prudent Dispensation of Ecclesiastical Sanctions
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.148.colN}"
 **Author**: Bernold of Constance  
 **Series**: PL 148  
 **Columns**: 148  
-
 [148] {#pl.148.148}
 De prudenti dispensatione ecclesiasticarum sanctionum
 BERNALDI TRACTATUS DE PRUDENTI DISPENSATIONE ECCLESIASTICARUM SANCTIONUM.
@@ -70,5 +69,5 @@ IX. Est autem nobis summopere providendum, ut de reparatione virginitatis tam mo
 X. Illud autem satis admirandum, cur tantopere virgines sacrilegas lapsas in gradum suum revocari non posse contendamus, et veras viduas et legitime conjugatas in suis gradibus remanere patienter feramus, cum hae, juxta Apostolum, in amissione virginitatis non tantum peccaverint sicut illae, quae pro magnitudine peccati ad poenitentiam non meruerunt admitti. Sanctissimus papa Leo in decretis suis capitulo 49 (epist. 87, n. 5; LABB. t. III, p. 1394) protestatur, quod nec illae virgines, quae barbaricam vim corpore tantum non animo sunt perpessae, perseverantibus virginibus ullo modo sunt annumerandae 6 juxta illud propheticum: Virgo Israel cecidit, non est, qui resuscitet illam (Amos V) . Hoc plane SS. Patres virginibus lapsis, et pro peccato suo infra maritatas deputatis sufficere voluerunt, si per poenitentiam et ipsis legitime conjugatis praeferri, et veris viduis sive continentibus quandoque meruerunt associari. Sufficiat ergo et hoc nobis, nec libeat eousque disputando procedere, ut terminos SS. Patrum aliquo modo notemur excedere.
 
 
-[148] {#pl.148.148}
+[148] {#pl.148.148.2}
 Pertinent huc responsiones sexta ac sequens S. Gregorii ad consulta S. Augustini Anglorum apostoli de conjugiis consanguineorum (l. XI, epist. 64) , sive de iis, qui ante fidem susceptam in prohibitis gradibus contraxerunt. Quos tamen pro hac re corporis ac sanguinis Domini communione privari non vult, addens haec, quae si observassent ejus post mille ferme annos successores Anglia fortassis adhuc dum in fide illius ope suscepta persisteret: In hoc enim tempore sancta Ecclesia quaedam per fervorem corrigit, quaedam per mansuetudinem tolerat, quaedam per considerationem dissimulat atque portat, ut saepe malum, quod aversatur, portando et dissimulando compescat. Canon hic, quem S. Gregorio Magno suppositum conqueritur Bernaldus, desumptus est ex decretali Gregorii III ad Bonifacium data, quae exstat in Conciliis Germaniae t. I, pag. 33. Hujus quoque meminit Fleurius, Hist. Eccles. l. XLI, § 47 additque: Haec sententia papae in rigore accepta Evangelio et S. Paulo adversatur, sicut Gratianus notavit (causa 32, q. 7, c. 18) unde hodieque hic canon tanquam indulgentia singularis Germanis his neophytis concessa habetur. Cum vero contra Evangelii leges frustra obtrudatur nescio quae indulgentia, omnino praeferenda videtur altera a Bernaldo assignata ejusdem canonis interpretatio, a pluribus quoque modernis adoptata. Et certe verba illa quod si mulier infirmitate correpta, etc., pro genio illius saeculi, quo vocabula non semper naturali sua significatione adhibita leguntur, de tali intelligi possunt, cujus matrimonium ratum quidem erat, sed superveniente aut praecedente jam impotentia necdum consummatum. Vera causa fuit periculum relapsus, quo facto ultra ad poenitentiam admitti non poterat, utpote semel jam peractam, uti infra n. 6 recte explicat scriptor. Audacter loquar: cum omnia possit Deus, suscitare virginem non potest post ruinam. Valet quidem liberare de poena, sed non valet coronare corruptam. S. Hieron., epist. 18, ad Eustoch. Opp. t. IV, p. II, pag. 29. Haec habentur in eorum Vita ad 12 Maii, t. III Bolland., pag. 7. Haud videntur verba Leonis eamdem prae se ferre severitatem, qualem illis attribuit auctor; ita enim habent: Illae autem famulae Dei, quae integritatem pudoris oppressione barbarica perdiderunt laudabiliores erunt in humilitate ac verecundia, si se incontaminatis non audeant comparare virginibus, etc

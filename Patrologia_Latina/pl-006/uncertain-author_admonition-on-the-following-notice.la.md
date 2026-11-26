@@ -1,17 +1,17 @@
 ---
-id: pl.006.744
-sigla: pl.6.admonition-on-the-following-notice
+id: pl.006.744.la
+work: pl.006.744
 title: "Admonition on the Following Notice"
-work: "Admonition on the Following Notice"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 6"
+authority-type: father
+edition: "PL 6"
 columns: "6"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/744.xml)"
 status: current
-anchors: "sigla.reference — {#pl.6.colN}"
+anchors: "migne-column — {#pl.6.colN}"
 ---
 
 # Admonition on the Following Notice
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.6.colN}"
 **Author**: Uncertain author  
 **Series**: PL 6  
 **Columns**: 6  
-
 [6] {#pl.6.6}
 Admonitio in notitiam Assemanni
 ADMONITIO IN SEQUENTEM NOTITIAM.

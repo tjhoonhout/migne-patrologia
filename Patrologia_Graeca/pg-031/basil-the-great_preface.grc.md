@@ -1,17 +1,17 @@
 ---
-id: pg.031.395
-sigla: pg.31.preface
+id: pg.031.395.grc
+work: pg.031.395
 title: "Preface"
-work: "Preface"
 creator: "Basil the Great"
 language: grc
 original-language: yes
-authority-type: patristic
-volume: "PG 31"
+authority-type: father
+edition: "PG 31"
 columns: "7–161"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Graeca (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pg/395.xml)"
 status: current
-anchors: "sigla.reference — {#pg.31.colN}"
+anchors: "migne-column — {#pg.31.colN}"
 ---
 
 # Preface
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pg.31.colN}"
 **Author**: Basil the Great  
 **Series**: PG 31  
 **Columns**: 7–161  
-
 [7] {#pg.31.7}
 
 
@@ -69,7 +68,7 @@ anchors: "sigla.reference — {#pg.31.colN}"
 
 
 [39] {#pg.31.39}
-αὐτός· Ἰησοῦς Χριστὸς ἦλθεν εἰς τὸν κόσμον ἁμαρτωλοὺς σῶσαι, ὧν πρῶτός εἰμι ἐγώ· Τὸ ἴδιον ἐλάττωμα φανεροῖ, ἵνα δείξῃ τὸ μέγεθος τῆς χάριτος· Ἀλλὰ Πέτρος εἰπὼν καὶ εὐλογηθεὶς, εἰπών· ὅτι Υἱὸς εἶ τοῦ Θεοῦ τοῦ ὑψίστου, καὶ ἀκούσας, ὅτι· Πέτρα εἶ, ἐνεγκωμιάσθη· Εἰ γὰρ καὶ πέτρα, οὐχ ὡς Χριστὸς πέτρα, ὡς Πέτρος πέτρα· Χριστὸς γὰρ ὄντως πέτρα ἀσάλευτος, Πέτρος δὲ διὰ τὴν πέτραν· Petrus ter negat, tamen in fundamento collocatur. Paulus ex persecutoribus factus est prædicator. Sed hic quæstio est. Quid autem dicit ipse? « Jesus Christus venit in mundum, ut peccatores salvos faceret, quorum primus sum ego  ⁸ » Declarat suum ipsius vitium, ut gratiæ magnitudinem ostendat. At dixerat Petrus, et benedictionem consecutus fuerat; dixerat: « Filius es Dei altissimi ⁹; » cumque audisset, « Petra es, » præconio nobilitatus est. Quanquam autem petra est, non ut Christus petra, ut Petrus petra. Christus enim vere petra est inconcussa: Petrus vero propter petram. Ubique abjectum est dicendi genus, et humile; sed præterquam quod hoc loco sermo humilis est et abjectus, aliqua dicta sunt ineptissime. Quid enim illa loquendi ratione, ἀλλὰ Πέτρος εἰπὼν καὶ εὐλογηθεὶς, εἰπὼν ὅτι, at Petrus locutus, et benedictionem consecutus, locutus, aut ineptius est, aut absurdius? Fortasse non videbuntur meliora quæ sequuntur, ὡς Πέτρος πέτρα, ut Petrus petra. Scriptorem quæstionem quamdam hic proposuisse, nec tamen imitatum fuisse bonos scriptores, qui, cum quæstionem  aliquam instituunt, ejus rationem paucis explanant, dissimulare volui. Magnus ille dicendi magister quisquis est, aliquando post ita loquitur (p. 607): Μέγας ἦν ὄντως Ἀβραάμ· οὕτως ἦν μέγας, διότι γῆ ἐστι καὶ σποδός· Vere magnus erat Abraham: tantus erat, quoniam terra est et cinis. Ubi non obscurum est vocem διότι positam fuisse pro ὅμως, ut sit, tamen terra est cinis. Cum scriptor talia superius de multiplici justitia dixisse non satis haberet, ita persequitur (ibid.): Τὸ μὲν ἓν λογίζεται κακὸν, τὰ δὲ πολλὰ ἀγαθὰ οὐ λογίζεται Θεός; Πόσοι μάρτυρες πρῶτον ἀρνησάμενοι, τὸ δεύτερον ἀνεκαλέσαντο τὴν ἧτταν; Ἀλλ' ἀρνησάμενοι, οὐχὶ τῇ διανοίᾳ, ἀλλὰ τῇ γλώττῃ· Ἡ σὰρξ γὰρ ἀσθενής· Ἀπαρνούμενος ἐκπίπτει, πάλιν ὁμολογῶν ἀνακαλεῖται· Οὐ  γὰρ τὰ κακὰ φυλάττει ὁ Θεὸς, τὰ δὲ καλὰ ἀθετεῖ· Καὶ βασανιζόμενός τις, πολλάκις ἐνέδωκε μὴ ἐνεγκὼν, οὐ τὴν προθυμίαν, ἀλλὰ τὸν πόνον· ἀλλὰ κατενεχθεὶς καὶ ἄνεσιν λαβὼν ἀνακαλεῖται· Τὸ μικρὸν ῥῆμα φυλαχθήσεται αὐτῷ, αἱ δὲ βάσανοι οὐκ ἀριθμηθήσονται; Ἀλλὰ Θεὸς κριτὴς, οὐκ ἀνθρώπων ἡ τόλμα· Τολμᾷς νομοθετεῖν Θεῷ ὃς οἶδε τὴν ἀσθένειαν, καὶ χορηγεῖ τὴν βοήθειαν, καὶ δώσει τὴν νίκην; Πόσοι οὐκ ἀπὸ καλοῦ βίου ἐμαρτύρησαν; Ἆρα ἐπειδὴ ἐπέστρεψεν ἐπιθυμία, ἀποστερηθήσονται τῶν
+αὐτός· Ἰησοῦς Χριστὸς ἦλθεν εἰς τὸν κόσμον ἁμαρτωλοὺς σῶσαι, ὧν πρῶτός εἰμι ἐγώ· Τὸ ἴδιον ἐλάττωμα φανεροῖ, ἵνα δείξῃ τὸ μέγεθος τῆς χάριτος· Ἀλλὰ Πέτρος εἰπὼν καὶ εὐλογηθεὶς, εἰπών· ὅτι Υἱὸς εἶ τοῦ Θεοῦ τοῦ ὑψίστου, καὶ ἀκούσας, ὅτι· Πέτρα εἶ, ἐνεγκωμιάσθη· Εἰ γὰρ καὶ πέτρα, οὐχ ὡς Χριστὸς πέτρα, ὡς Πέτρος πέτρα· Χριστὸς γὰρ ὄντως πέτρα ἀσάλευτος, Πέτρος δὲ διὰ τὴν πέτραν· Petrus ter negat, tamen in fundamento collocatur. Paulus ex persecutoribus factus est prædicator. Sed hic quæstio est. Quid autem dicit ipse? « Jesus Christus venit in mundum, ut peccatores salvos faceret, quorum primus sum ego ⁸ » Declarat suum ipsius vitium, ut gratiæ magnitudinem ostendat. At dixerat Petrus, et benedictionem consecutus fuerat; dixerat: « Filius es Dei altissimi ⁹; » cumque audisset, « Petra es, » præconio nobilitatus est. Quanquam autem petra est, non ut Christus petra, ut Petrus petra. Christus enim vere petra est inconcussa: Petrus vero propter petram. Ubique abjectum est dicendi genus, et humile; sed præterquam quod hoc loco sermo humilis est et abjectus, aliqua dicta sunt ineptissime. Quid enim illa loquendi ratione, ἀλλὰ Πέτρος εἰπὼν καὶ εὐλογηθεὶς, εἰπὼν ὅτι, at Petrus locutus, et benedictionem consecutus, locutus, aut ineptius est, aut absurdius? Fortasse non videbuntur meliora quæ sequuntur, ὡς Πέτρος πέτρα, ut Petrus petra. Scriptorem quæstionem quamdam hic proposuisse, nec tamen imitatum fuisse bonos scriptores, qui, cum quæstionem aliquam instituunt, ejus rationem paucis explanant, dissimulare volui. Magnus ille dicendi magister quisquis est, aliquando post ita loquitur (p. 607): Μέγας ἦν ὄντως Ἀβραάμ· οὕτως ἦν μέγας, διότι γῆ ἐστι καὶ σποδός· Vere magnus erat Abraham: tantus erat, quoniam terra est et cinis. Ubi non obscurum est vocem διότι positam fuisse pro ὅμως, ut sit, tamen terra est cinis. Cum scriptor talia superius de multiplici justitia dixisse non satis haberet, ita persequitur (ibid.): Τὸ μὲν ἓν λογίζεται κακὸν, τὰ δὲ πολλὰ ἀγαθὰ οὐ λογίζεται Θεός; Πόσοι μάρτυρες πρῶτον ἀρνησάμενοι, τὸ δεύτερον ἀνεκαλέσαντο τὴν ἧτταν; Ἀλλ' ἀρνησάμενοι, οὐχὶ τῇ διανοίᾳ, ἀλλὰ τῇ γλώττῃ· Ἡ σὰρξ γὰρ ἀσθενής· Ἀπαρνούμενος ἐκπίπτει, πάλιν ὁμολογῶν ἀνακαλεῖται· Οὐ γὰρ τὰ κακὰ φυλάττει ὁ Θεὸς, τὰ δὲ καλὰ ἀθετεῖ· Καὶ βασανιζόμενός τις, πολλάκις ἐνέδωκε μὴ ἐνεγκὼν, οὐ τὴν προθυμίαν, ἀλλὰ τὸν πόνον· ἀλλὰ κατενεχθεὶς καὶ ἄνεσιν λαβὼν ἀνακαλεῖται· Τὸ μικρὸν ῥῆμα φυλαχθήσεται αὐτῷ, αἱ δὲ βάσανοι οὐκ ἀριθμηθήσονται; Ἀλλὰ Θεὸς κριτὴς, οὐκ ἀνθρώπων ἡ τόλμα· Τολμᾷς νομοθετεῖν Θεῷ ὃς οἶδε τὴν ἀσθένειαν, καὶ χορηγεῖ τὴν βοήθειαν, καὶ δώσει τὴν νίκην; Πόσοι οὐκ ἀπὸ καλοῦ βίου ἐμαρτύρησαν; Ἆρα ἐπειδὴ ἐπέστρεψεν ἐπιθυμία, ἀποστερηθήσονται τῶν
 
 
 [41] {#pg.31.41}
@@ -100,7 +99,7 @@ anchors: "sigla.reference — {#pg.31.colN}"
 
 
 [59] {#pg.31.59}
-τρυφῶσί τε καὶ ἀῤῥώστοις· τῇ μὲν ἐπιτηδεύσει, καὶ παντὶ  τῷ βίῳ χρησιμεύει μέχρι τῆς ὀσμῆς. Ἡ δὲ μέλισσα τῇ ποικιλίᾳ τῆς τέχνης καὶ μέλι ἐκλέγεσθαι οἶδεν ἀπὸ τοῦ αὐτοῦ ἄνθους· καὶ τὸ μὲν εἰς μέλι ἀποτίθεται, τὸ δὲ εἰς κηρίον, καὶ τὸν κηρὸν περιπάγνυσι τῷ μέλιτι. Τίς ἐδίδαξε τὴν μέλισσαν ἐκείνην ποιεῖν τὰς σύριγγας, ὑφαίνειν δὲ τὸν λεπτὸν ὑμένα; Τίς αὐτῶν παλαιῷ διδασκάλῳ φοιτήσασα, τὰ ἑξάπλευρα καὶ τετράπλευρα ποιεῖν ἐδιδάχθη; Πῶς γωνίαν ἔστησε διὰ τοῦ κηροῦ, καὶ τοίχους διύφανεν; Ἵνα αἱ μὲν γωνίαι τὸ στερεὸν παρασκευάσωσιν, οἱ δὲ τοῖχοι τὸ μέλι φυλάξωσι. Διὰ τί οὐχ ἕνα σύριγγα ἐποίησεν, ἀλλ' ἔνθεν κἀκεῖθεν διέπηξεν τοῦ μέλιτος τὰς ἀποθήκας; Πῶς ἑκάστῳ πυθμένι ἴδιον ἐνίησι μέλι; Εἰ ἓν ἐποίει τὸ πανδοχεῖον, διεῤῥάγη ἂν τῷ βάρει τὸ ὑποκείμενον· ἀλλ' ὑποτίθησι τοὺς πυθμένας, καὶ τοίχους ὑποβάλλει, καὶ γωνίας ἀσφαλίζεται.
+τρυφῶσί τε καὶ ἀῤῥώστοις· τῇ μὲν ἐπιτηδεύσει, καὶ παντὶ τῷ βίῳ χρησιμεύει μέχρι τῆς ὀσμῆς. Ἡ δὲ μέλισσα τῇ ποικιλίᾳ τῆς τέχνης καὶ μέλι ἐκλέγεσθαι οἶδεν ἀπὸ τοῦ αὐτοῦ ἄνθους· καὶ τὸ μὲν εἰς μέλι ἀποτίθεται, τὸ δὲ εἰς κηρίον, καὶ τὸν κηρὸν περιπάγνυσι τῷ μέλιτι. Τίς ἐδίδαξε τὴν μέλισσαν ἐκείνην ποιεῖν τὰς σύριγγας, ὑφαίνειν δὲ τὸν λεπτὸν ὑμένα; Τίς αὐτῶν παλαιῷ διδασκάλῳ φοιτήσασα, τὰ ἑξάπλευρα καὶ τετράπλευρα ποιεῖν ἐδιδάχθη; Πῶς γωνίαν ἔστησε διὰ τοῦ κηροῦ, καὶ τοίχους διύφανεν; Ἵνα αἱ μὲν γωνίαι τὸ στερεὸν παρασκευάσωσιν, οἱ δὲ τοῖχοι τὸ μέλι φυλάξωσι. Διὰ τί οὐχ ἕνα σύριγγα ἐποίησεν, ἀλλ' ἔνθεν κἀκεῖθεν διέπηξεν τοῦ μέλιτος τὰς ἀποθήκας; Πῶς ἑκάστῳ πυθμένι ἴδιον ἐνίησι μέλι; Εἰ ἓν ἐποίει τὸ πανδοχεῖον, διεῤῥάγη ἂν τῷ βάρει τὸ ὑποκείμενον· ἀλλ' ὑποτίθησι τοὺς πυθμένας, καὶ τοίχους ὑποβάλλει, καὶ γωνίας ἀσφαλίζεται.
 Συναγελαστικὸν τὸ ζῶον· οὔτε μύρμηξ ἰδιαστικὸν, οὔτε μέλισσα μοναστική· κατὰ ἀγέλας ζῶσιν, κατὰ ἀγέλας ἵπτανται. Οὐκ εἶδες μέλισσαν ποτε καθ' ἑαυτὴν πετομένην, ἀλλ' ἀλλήλαις κοινωνοῦσι τῆς πτήσεως· οὐ βασκαίνουσιν ἀλλήλαις τῶν ἀνθῶν· κοινῇ ἀπαίρουσιν ἐπὶ λειμῶνας.
 
 

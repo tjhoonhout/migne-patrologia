@@ -1,17 +1,17 @@
 ---
-id: pl.095.2336
-sigla: pl.95.index-of-authors-and-monuments
+id: pl.095.2336.la
+work: pl.095.2336
 title: "Index of Authors and Monuments"
-work: "Index of Authors and Monuments"
 creator: "Uncertain author (Angelo Mai?)"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 95"
+authority-type: father
+edition: "PL 95"
 columns: "95–1712"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2336.xml)"
 status: current
-anchors: "sigla.reference — {#pl.95.colN}"
+anchors: "migne-column — {#pl.95.colN}"
 ---
 
 # Index of Authors and Monuments
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.95.colN}"
 **Author**: Uncertain author (Angelo Mai?)  
 **Series**: PL 95  
 **Columns**: 95–1712  
-
 [95] {#pl.95.95}
 Index auctorum et monumentorum
 INDEX AUCTORUM ET MONUMENTORUM QUAE IN FESTI FRAGMENTO CITANTUR.

@@ -1,17 +1,17 @@
 ---
-id: pl.138.6444
-sigla: pl.138.oath-on-receiving-theutberga
+id: pl.138.6444.la
+work: pl.138.6444
 title: "Oath on Receiving Theutberga"
-work: "Oath on Receiving Theutberga"
 creator: "Lotharius II"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 138"
+authority-type: father
+edition: "PL 138"
 columns: "138"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6444.xml)"
 status: current
-anchors: "sigla.reference — {#pl.138.colN}"
+anchors: "migne-column — {#pl.138.colN}"
 ---
 
 # Oath on Receiving Theutberga
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.138.colN}"
 **Author**: Lotharius II  
 **Series**: PL 138  
 **Columns**: 138  
-
 [138] {#pl.138.138}
 Sacramentum de Theotberga recipienda
 HLOTHARII II SACRAMENTUM DE THEOTBERGA RECIPIENDA. ( An. 865. Aug. 3.)

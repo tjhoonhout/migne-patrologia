@@ -1,17 +1,17 @@
 ---
-id: pl.096.1208
-sigla: pl.96.deeds-of-the-kings-of-the-franks
+id: pl.096.1208.la
+work: pl.096.1208
 title: "Deeds of the Kings of the Franks"
-work: "Deeds of the Kings of the Franks"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 96"
+authority-type: father
+edition: "PL 96"
 columns: "96"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1208.xml)"
 status: current
-anchors: "sigla.reference — {#pl.96.colN}"
+anchors: "migne-column — {#pl.96.colN}"
 ---
 
 # Deeds of the Kings of the Franks
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.96.colN}"
 **Author**: Uncertain author  
 **Series**: PL 96  
 **Columns**: 96  
-
 [96] {#pl.96.96}
 Gesta regum Francorum
 VIII. GESTA REGUM FRANCORUM, Partim e Gregorii Turonensis Historia, cujus et nomen in vetustissimis codicibus praeferunt, partim aliunde desumpta, et usque ad regem Theodoricum II perducta; auctore incerto, sed qui ejusdem Theodorici tempore vixit. (Ex Duchesn., Historiae Francorum Scriptores.)
@@ -511,5 +510,5 @@ Eodem anno Saxones rebellare conati sunt. Qua de causa Pippinus cum exercitu eos
 [ Hactenus codex ms. ]
 
 
-[96] {#pl.96.96}
+[96] {#pl.96.96.2}
 The "Editio Freheri" and the "Codex Cameracensis" are printed in parallel in Migne. Sequentia addita sunt ex cod. illustris viri Francisci Thuani Huc usque codex Cameracensis.

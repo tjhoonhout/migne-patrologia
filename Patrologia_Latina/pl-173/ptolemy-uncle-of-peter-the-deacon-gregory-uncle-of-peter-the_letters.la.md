@@ -1,17 +1,17 @@
 ---
-id: pl.173.7783
-sigla: pl.173.letters
+id: pl.173.7783.la
+work: pl.173.7783
 title: "Letters"
-work: "Letters"
 creator: "Ptolemy, uncle of Peter the Deacon; Gregory, uncle of Peter the Deacon"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 173"
+authority-type: father
+edition: "PL 173"
 columns: "173"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7783.xml)"
 status: current
-anchors: "sigla.reference — {#pl.173.colN}"
+anchors: "migne-column — {#pl.173.colN}"
 ---
 
 # Letters
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.173.colN}"
 **Author**: Ptolemy, uncle of Peter the Deacon; Gregory, uncle of Peter the Deacon  
 **Series**: PL 173  
 **Columns**: 173  
-
 [173] {#pl.173.173}
 Epistolae
 PTOLEMEI ET GREGORII PETRI PATRUORUM EPISTOLAE AD IPSUM.

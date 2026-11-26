@@ -1,17 +1,17 @@
 ---
-id: pl.202.6089
-sigla: pl.202.dedicatory-letter
+id: pl.202.6089.la
+work: pl.202.6089
 title: "Dedicatory Letter"
-work: "Dedicatory Letter"
 creator: "Ambroise Janvier"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 202"
+authority-type: father
+edition: "PL 202"
 columns: "202"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6089.xml)"
 status: current
-anchors: "sigla.reference — {#pl.202.colN}"
+anchors: "migne-column — {#pl.202.colN}"
 ---
 
 # Dedicatory Letter
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.202.colN}"
 **Author**: Ambroise Janvier  
 **Series**: PL 202  
 **Columns**: 202  
-
 [202] {#pl.202.202}
 Epistola nuncupatoria
 EPISTOLA NUNCUPATORIA ILLUSTRISSIMO ECCLESIAE PRINCIPI CAROLO MAURITIO LETELLIER ARCHIEPISCOPO NAZIANZENO REMENSI COADJUTORI, MAGNO REGIAE CAPELLAE PRAEFECTO.

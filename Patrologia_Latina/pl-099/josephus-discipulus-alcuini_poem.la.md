@@ -1,17 +1,17 @@
 ---
-id: pl.099.6222
-sigla: pl.99.poem
+id: pl.099.6222.la
+work: pl.099.6222
 title: "Poem"
-work: "Poem"
 creator: "Josephus discipulus Alcuini"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 99"
+authority-type: father
+edition: "PL 99"
 columns: "99"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6222.xml)"
 status: current
-anchors: "sigla.reference — {#pl.99.colN}"
+anchors: "migne-column — {#pl.99.colN}"
 ---
 
 # Poem
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.99.colN}"
 **Author**: Josephus discipulus Alcuini  
 **Series**: PL 99  
 **Columns**: 99  
-
 [99] {#pl.99.99}
 Carmen
 CARMEN JOSEPHI AD SANCTUM LUDGERUM.

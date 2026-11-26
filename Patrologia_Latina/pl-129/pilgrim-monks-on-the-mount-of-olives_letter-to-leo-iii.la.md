@@ -1,17 +1,17 @@
 ---
-id: pl.129.7057
-sigla: pl.129.letter-to-leo-iii
+id: pl.129.7057.la
+work: pl.129.7057
 title: "Letter to Leo III"
-work: "Letter to Leo III"
 creator: "Pilgrim Monks on the Mount of Olives"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 129"
+authority-type: father
+edition: "PL 129"
 columns: "129–1260A"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7057.xml)"
 status: current
-anchors: "sigla.reference — {#pl.129.colN}"
+anchors: "migne-column — {#pl.129.colN}"
 ---
 
 # Letter to Leo III
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.129.colN}"
 **Author**: Pilgrim Monks on the Mount of Olives  
 **Series**: PL 129  
 **Columns**: 129–1260A  
-
 [129] {#pl.129.129}
 Epistola ad Leonem III
 EPISTOLA PEREGRINORUM MONACHORUM IN MONTE OLIVETI HABITANTIUM AD LEONEM III PONTIFICEM ROMANUM(Apud Baluz., Miscellanea sacra, tom. II, pag. 84.)

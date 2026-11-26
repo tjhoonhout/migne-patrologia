@@ -1,17 +1,17 @@
 ---
-id: pl.089.2698
-sigla: pl.89.testimonies-of-the-ancients
+id: pl.089.2698.la
+work: pl.089.2698
 title: "Testimonies of the Ancients"
-work: "Testimonies of the Ancients"
 creator: "Various authors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 89"
+authority-type: father
+edition: "PL 89"
 columns: "89"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2698.xml)"
 status: current
-anchors: "sigla.reference — {#pl.89.colN}"
+anchors: "migne-column — {#pl.89.colN}"
 ---
 
 # Testimonies of the Ancients
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.89.colN}"
 **Author**: Various authors  
 **Series**: PL 89  
 **Columns**: 89  
-
 [89] {#pl.89.89}
 Veterum testimonia
 VETERUM TESTIMONIA DE S. CHRODEGANGO.
@@ -45,5 +44,5 @@ Anastasius S. R. E. Bibliothecarius, in vita Stephani PP. III.
 Et sub finem: « Et dum in Francia esset positus, Chrodogango sanctissimo viro episcopo pallium tribuit, et archiepiscopum ordinavit. »
 
 
-[89] {#pl.89.89}
+[89] {#pl.89.89.2}
 Ita Marcellus, qui et tudes dicitur ad discrimen Caroli magni ejus nepotis.

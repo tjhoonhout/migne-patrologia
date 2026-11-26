@@ -1,17 +1,17 @@
 ---
-id: pl.082.5327
-sigla: pl.82.admonition-on-the-etymologies-of-isidore-of-seville
+id: pl.082.5327.la
+work: pl.082.5327
 title: "Admonition on the Etymologies of Isidore of Seville"
-work: "Admonition on the Etymologies of Isidore of Seville"
 creator: "Grialius, Joannes"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 82"
+authority-type: father
+edition: "PL 82"
 columns: "82"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5327.xml)"
 status: current
-anchors: "sigla.reference — {#pl.82.colN}"
+anchors: "migne-column — {#pl.82.colN}"
 ---
 
 # Admonition on the Etymologies of Isidore of Seville
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.82.colN}"
 **Author**: Grialius, Joannes  
 **Series**: PL 82  
 **Columns**: 82  
-
 [82] {#pl.82.82}
 Admonitio
 J, GRIALIS AD ETYMOLOGIARUM LIBROS ADMONITIO.

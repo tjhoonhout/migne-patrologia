@@ -1,25 +1,24 @@
 ---
-id: pl.219.3975
-sigla: pl.219.index-of-commentary-on-the-scriptures
+id: pl.219.3975.la
+work: pl.219.3975
 title: "Index of commentary on the Scriptures"
-work: "Index of commentary on the Scriptures"
 creator: "The Editors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 219"
-columns: "219–0114"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 219"
+columns: "219–114"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3975.xml)"
 status: current
-anchors: "sigla.reference — {#pl.219.colN}"
+anchors: "migne-column — {#pl.219.colN}"
 ---
 
 # Index of commentary on the Scriptures
 
 **Author**: The Editors  
 **Series**: PL 219  
-**Columns**: 219–0114  
-
+**Columns**: 219–114  
 [219] {#pl.219.219}
 Index commentarius in Scripturas
 XLIII. INDEX GENERALIS COMMENTARIORUM IN SCRIPTURAS, SECUNDUM ORDINEM SACRORUM LIBRORUM DISPOSITUS, A GENESI AD APOCALYPSIM, CHRONOLOGICE REFERENS OMNES EXPOSITIONES QUAE IN PATROLOGIA LATINA REPERIUNTUR.
@@ -38,21 +37,21 @@ Liber de ortu et obitu Patrum, S. Isidorus Hispal., LXXXIII, 129 , 1275 .--Prooe
 ### DE VETERE TESTAMENTO.
 
 
-[0102] {#pl.219.0102}
+[102] {#pl.219.102}
 DE VETERE TESTAMENTO.
 Quaestiones in Vetus Testamentum, S. Isidorus Hispal., LXXXIII, 207 . Liber testimoniorum ex Veteri Testamento, S. Petrus Dam., CXLV, 987 . Applicatio moralis ex Veteri Testamento, V. Hildebertus, CLXXI, 1263 . Quaestiones in Pentateuchum. S. Augustinus, XXXIV, 485, 547 . Commentarium in Pentateuchum, V. Beda, XCI, 189 .--Quaestiones in Pentateuchum, id., XCIII, 234 . Quaestiones in Octateuchum, Wicbodus, XCVI, 1101. Adnotationes in Pentateuchum, Hugo de S. Victore, CLXXV, 29 .
 
 ### IN GENESIM.
 
 
-[0103] {#pl.219.0103}
+[103] {#pl.219.103}
 IN GENESIM.
 Genesis metrica, in Append. ad Tertullianum, II, 1097 .--Carmen de Sodoma, ibid., 1101 .--De ligno vitae, ibid., 1113. Fragmentum libri de fabrica mundi, S. Victorinus, V, 301 . Liber de opificio Dei, Lactantius, VII, 9 . Opusculum de verbis: Factum est vespere, etc., Victorinus, VIII, 1009 , Tractatus de Genesi, S. Zeno, XI, 386 , 455 . Hexaemeron, S. Ambrosius, XIV, 123 .--De paradiso terrestri, ibid., 275 .--De Cain et Abel, ibid., 315 .--De Noe et arca, ibid., 461 .--De Abraham, ibid., 419 .--De Isaac, ibid., 501 .--De Jacob, ibid., 597 .--De Joseph patriarcha, ibid., 641 .--De benedictionibus patriarcharum, ibid., 673 . Carmen in Genesim, in Append. ad Juvencum, XIX, 345 . Liber de benedictionibus patriarcharum, Paulinus diac., XX, 715 . Liber de benedictionibus patriarcharum, Rufinus, XXI, 297 . Quaestiones Hebraicae in Genesim, S, Hieronymus, XXIII, 935.--Liber de benedictionibus Jacob, ibid., 1307 .--De decem tentationibus populi in deserto, ibid., 1319.--Liber Genesis, id., XXVIII, 147. Liber de Genesi, contra Manichaeos, S. Augustinus, XXXIV, 173 .--Liber imperfectus de Genesi ad litteram, ibid., 219 .--Liber de Genesi ad litteram, ibid., 245 .--Liber de benedictionibus Jacob, id., XXXV, 2199 .--Liber de Genesi, id., XLII, 1171 . Liber instructionum, S. Eucherius, L, 773 .--Commentaria, ibid., 893 . Metrum in Genesim, S. Hilarius, L, 1387. Metaphrasis in Hexaemeron S. Basilii, Eustathius. LIII, 867 . Carmen de initio mundi, S. Avitus, LIX, 325. De genealogiis patriarcharum, Anonym., LIX, 523 . Commentaria in Genesim, Marius Victor, LXI, 937 . Interpretatio libri S. Gregorii de creatione hominis, Dionysius Exiguus, LXVII, 347. Hexaemeron metricum, S. Dracontius, LXXXVII, 369 . Hexaemeron, Ven. Beda, XCI, 9 .--Commentarii, ibid., 189 .--Liber de sex dierum creatione, in Append. ad Ven. Bedam, XCIII, 207 .--Dialogus quaestionum, ibid., 233 .--Hymni Ven. Bedae de operibus Dei, XCIV, 621 . Quaestiones super Genesim, Wicbodus, XCVI, 1166 . Interrogationes et responsiones super Genesim, B. Alcuinus, C, 515 . Epistola de nihilo et tenebris, Fredegisus, CV, 751 . Commentaria in Genesim, Rabanus Maurus, CVII, 439 . Commentaria in Genesim, Angelomus, CXV, 107 . Carmen de creatione mundi, Wandalbertus, CXXI, 635 . Expositio super Genesim, Remigius monac., CXXXI, 51 . Expositio mystica libri Geneseos, Petrus Damian., CXLV, 841 .--Collectanea. ibid., 987 . Fragmenta commentar., Richardus de Dumellis, CLV, 1629 . Moralia in Genesim, Ven. Guibertus, CLVI, 31 . Liber de Arca foederis, Goffridus abb., CLVII, 222 . Expositio in Genesim, S. Bruno Astens, CLXIV, 147 . Liber de operibus Trinitatis, Rupertus abb., CLXVII, 193 .--Commentarius in Genesim, ibid., 199 . Liber metricus de sex dierum operibus, Hildebertus, CLXXI, 1213 .--De ordine mundi, ibid., 1235.--De ornatu mundi, ibid., 1239. Hexaemeron, S. Honorius Augustod., CLXXII, 147 .--Liber de decem plagis Aegypti, ibid., 265 . Opusculum de benedictionibus Jacob, Godefridus, CLXXIV, 1133 . Adnotationes elucidatoriae in Genesim, Hugo de S. Victore, CLXXV, 29 .--Libri IX de Arca Noe morali, id., CLXXVI, 617 .--Liber de Arca Noe mystica, ibid., 681 . Expositio in Hexaemeron, P. Abaelardus, CLXXXVIII, 731. Hexaemeron, Ernaldus abb., CLXXXIX, 1515 . Tractatus in Hexaemeron, Hugo Rothomag., CXCII, 1247 . Benjamin minor, Richardus de S. Victore, CXCVI, 1 .--Benjamin major, ibid., 63 .
 
 ### IN EXODUM.
 
 
-[0104] {#pl.219.0104}
+[104] {#pl.219.104}
 IN EXODUM.
 Tractatus de Exodo, S. Zeno, XI, 510 . Liber de XLII mansionibus in deserto, S. Ambrosius, XVII, 9. Sermones de Exodo, S. Gaudentius, XX, 843 . Liber de tentationibus in deserto, S. Hieronymus, XXIII, 1319.--Libri Exodi versio latina, id., XXVIII, 239 . Quaestiones in Heptateuchum, S. Augustinus, XXXIV, 501 , 597 .--Sermones de decem plagis, id., XLVI, 945. Liber instructionum, L. Eucherius, L, 779 , Carmen de transitu maris Rubri, Avitus, LIX, 355. Liber de Testimoniis, S. Paterius, LXXIX, 723 . Quaestiones, S. Isidorus Hispal., LXXXIII, 287 et 450 . Commentarii, Ven. Beda, XCI, 285 .--Libri III de Tabernaculo, Vasis, etc., ibid., 393 .--Variae quaestiones, in Append. ad Ven. Bedam, XCIII, 303 . Commentarium in Exodum, Rabanus Maurus, CVIII, 9. Glossa ordinaria, Walafridus Strab., CXIII, 183 . Opusculum de decem plagis Aegypti et Decalogo, S Petrus Damian., CXLV, 685 .--Collectanea ex scriptis, S. Petri Damian., ibid., 1011 . Expositio in Exodum, S. Bruno Astens., CLXIV, 233 . Commentarium in Exodum, Rupertus abb., CLXVII, 565 . Liber de X plagis Aegypti spiritualiter, Honorius, CLXXII, 265 . Adnotationes elucidatoriae, Hugo de S. Victore, CLXXV, 61 .--Institutiones in Decalogum, id., CLXXVI, 9 . Expositio in canticum I Moysis, Gerhohus, CXCIV, 1017 .--Expositio in canticum II Moysis, ibid., 1065 .--Commentarium in canticum Annae, ibid., 1009 .
 
@@ -71,7 +70,7 @@ Liber Deuteronomii, S. Hieronymus, XXVIII, 411 . Locutiones et quaestiones, S. A
 ### IN LIBRUM JOSUE.
 
 
-[0105] {#pl.219.0105}
+[105] {#pl.219.105}
 IN LIBRUM JOSUE.
 Liber Josue, S. Hieronymus, XXVIII, 461 . Locutiones et quaestiones, S. Augustinus, XXXIV, 537 et 775 . Liber de testimoniis, S. Paterius, LXXIX, 783 . Quaestiones, S. Isidorus Hispal., LXXXIII, 371 , 442 . Quaestiones super Librum Josue, Ven. Beda, XCIII, 417 . Commentaria, Rabanus Maurus, CVIII, 1001 . Glossa ordinaria, Walafridus Strab., CXII, 505. Collectanea ex S. Petro Damian., CXLV, 1069 . Commentaria, Rupertus abb., CLXVII, 999 .
 
@@ -98,7 +97,7 @@ Fragmentum versionis Gothicae, Ulfilas, XVIII, 863 . Liber Esdrae, S. Hieronymus
 ### IN LIBRUM NEHEMIAE.
 
 
-[0106] {#pl.219.0106}
+[106] {#pl.219.106}
 IN LIBRUM NEHEMIAE.
 Fragmentum versionis Gothicae, Ulfilas, XVIII, 867 . Expositio allegorica, Ven. Beda, XCI, 807 . Glossa ordinaria, Walafridus Strab, CXIII, 713 .
 
@@ -125,7 +124,7 @@ Tractatus super quosdam psalmos, S. Hilarius, IX, 231 .--Expositio in psalmos, X
 ### IN LIBRUM PROVERBIORUM.
 
 
-[0107] {#pl.219.0107}
+[107] {#pl.219.107}
 IN LIBRUM PROVERBIORUM.
 Liber Proverbiorum, S. Hieronymus, XXVIII, 1241.--Praefatio in Libros Salomonis, id., XXIX, 403 . Expositio mystica, Salonius, LIII, 957 . Liber de testimoniis, S. Paterius, LXXIX, 895 . Expositio in parabolas, Ven. Beda, XCI, 937 .--Libellus de muliere forti, ibid., 1039 .--Fragmenta in Proverbia, ibid., 1051 . Expositio in Proverbia, Rabanus Maurus, CXI, 681 . Glossa ordinaria, Walafridus Strab, CXIII, 1079 . Explanatio in ferculum Salomonis, Hincmarus, CXXV, 817. Prologus in Libros morales, Martinianus, CXXXI, 25 . Collectanea ex S. Petro Damian., CXLV, 1133 . Expositio in Proverbia, S. Bruno Astens., CLXIV, 1229 . Quaestiones et responsiones, Honorius, CLXXII, 311 .
 
@@ -140,7 +139,7 @@ Commentarius in Canticum cantic., S. Ambrosius, XV, 1851 . Interpretatio homilia
 ### IN LIBRUM SAPIENTIAE.
 
 
-[0108] {#pl.219.0108}
+[108] {#pl.219.108}
 IN LIBRUM SAPIENTIAE.
 Liber sapientiae, S. Hieronymus, XXIX, 405 . Liber de testimoniis, S Paterius, LXXIX, 917 . Commentarii, Rabanus Maurus, CIX, 671 . Glossa ordinaria, Walafridus Strab., CXIII, 1167 . Collectanea ex S. Petro Damian., CXLV, 1154 .
 
@@ -175,7 +174,7 @@ Commentarius in Osee, Rufinus, XXI, 959 . Commentarius in Osee, S. Hieronymus, X
 ### IN LIBRUM JOELIS.
 
 
-[0109] {#pl.219.0109}
+[109] {#pl.219.109}
 IN LIBRUM JOELIS.
 Commentarium in Joelem, Rufinus, XXI, 1033 . Commentarius, S. Hieronymus, XXV, 947. Liber de testimoniis, S. Paterius, LXXIX, 1005 . Glossa ordinaria, Walafridus Strab., CXIV, 66 . Enarratio in Joelem, Haymo, CXVII, 97 . Commentarius, Rupertus abb., CLXVIII, 205 . Adnotationes elucidatoriae, Hugo de S. Victore, CLXXV, 321 .
 
@@ -218,7 +217,7 @@ Commentarius, S. Hieronymus, XXV, 1417 . Liber instructionum, S. Eucherius, L, 7
 ### IN MALACHIAM PROPHETAM.
 
 
-[0110] {#pl.219.0110}
+[110] {#pl.219.110}
 IN MALACHIAM PROPHETAM.
 Commentarius in Malachiam, S. Hieronymus, XXV, 1543 . Glossa ordinaria, Walafridus Strab., CXIV, 64 . Enarratio super Malachiam, Haymo, CXVII, 277 . Commentarius, Rupertus abb., CLXVIII, 815
 
@@ -245,7 +244,7 @@ Commentarius in S. Matthaeum, S. Hilarius, IX, 917 .--Prooemium expositionis in 
 ### IN EVANGELIUM SECUNDUM MARCUM.
 
 
-[0111] {#pl.219.0111}
+[111] {#pl.219.111}
 IN EVANGELIUM SECUNDUM MARCUM.
 Versio S. Marci Gothica, Ulfilas, XVIII, 525 . Evangelium secundum Marcum, S. Hieronymus, XXIX, 583.--Expositio ejusdem Evangelii, in Append. ad S. Hieronymum, XXX, 560 . Expositio in S. Marcum, Anonymus, XXX, 589. Liber instructionum, S. Eucherius, L, 798 . Liber de testimoniis, S. Paterius, LXXIX, 1031 . Expositio in S. Marcum, Alulfus, LXXIX, 1175 . Commentarius in S. Marcum, Ven. Beda, XCII, 131 . Expositio in eumdem, Sedulius Scotus, CIII, 279 . Collectanea ex S. Petro Damian., CXLV, 895 . Enarrationes in S. Marcum, Anselmus Laudun., CLXI, 1227 . Commentarius in S. Marcum, S. Bruno Astens., CLXV, 313 .
 
@@ -264,7 +263,7 @@ Liber nominum Graecorum ex Actibus, S. Hieronymus, XXIII, 1297 .--Actus Apostolo
 ### IN OMNES EPISTOLAS B. PAULI.
 
 
-[0112] {#pl.219.0112}
+[112] {#pl.219.112}
 IN OMNES EPISTOLAS B. PAULI.
 Commentarium in Epistolas S. Pauli, S. Ambrosius, XVII, 45 . Commentarium in easdem, Hilarius diacon., XVIII, 65 . Epistolae S. Pauli, S. Hieronymus, XXIX, 727 .--Commentaria in easdem, id., XXX, 645 . Commentaria in easdem, Primasius, LXVIII, 417. Complexiones in easdem, Cassiodorus, LXX, 1321. Collectanea in epistolas B. Pauli, Sedulius Scotus, CIII, 9 . Commentarius in easdem, Claudius Taurin., CIV, 837 .--Rabanus Maurus, CXI, 1273 ; CXII, 9.--Haymo Halberstat., CXVII, 359.--Florus diacon., CXIX, 279 .--Atto Vercell., CXXXIV, 125 .--B. Lanfrancus, CL, 101 .--S. Bruno Astens., CLIII, 11 . Quaestiones in Epistolas, Hugo de S. Victore, CLXXV, 431 .--Exceptiones posteriorum, ibid., 635 . Commentarium in easdem, Ven. Hervaeus, CLXXXI, 391 .--Petrus Lombardus, CXCII, 9 . Aliquot loci difficiles Apostoli, Richardus de S. Victore, CXCVI, 665. In abbreviationem expositionis in Epistolas B. Pauli ex S. Augustino, Robertus de Torinneio, CCII, 1319 .
 
@@ -299,7 +298,7 @@ Versio Gothica, Ulfilas, XVIII, 821 . Liber de testimoniis, S. Paterius, LXXIX, 
 ### IN EPISTOLAS AD TIMOTHEUM.
 
 
-[0113] {#pl.219.0113}
+[113] {#pl.219.113}
 IN EPISTOLAS AD TIMOTHEUM.
 Expositio in has Epistolas, S. Hilarius, X, 724. Versio Gothica, Ulfilas, XVIII, 835 . Liber instructionum, S. Eucherius, L, 807. Liber de testimoniis, S. Paterius, LXXIX, 1131 Expositio in easdem, Alulfus, LXXIX, 1365 . Glossa ordinaria, Walafridus Strab., CXIV, 623 . Collectanea ex S. Petro Damian., CXLV, 907 .
 
@@ -326,7 +325,7 @@ Epistolae S. Petri, S. Hieronymus, XXIX, 803 . Complexiones, Cassiodorus, LXX, 1
 ### IN EPISTOLAS S. JOANNIS.
 
 
-[0114] {#pl.219.0114}
+[114] {#pl.219.114}
 IN EPISTOLAS S. JOANNIS.
 Epistolae S. Joannis, S. Hieronymus, XXIX, 841. Tractatus in Epist. ad Parthos, S. Augustinus, XXXV, 1977. Liber instructionum, S. Eucherius, L, 810. Complexiones, Cassiodorus, LXX, 1369 . Liber de testimoniis, S. Paterius, LXXIX, 1099 . Expositio, Alulfus, LXXIX, 1391 . Expositio, Ven. Beda, XCIII, 85 . Glossa ordinaria, Walafridus Strab., CXIV, 693 . Collectanea ex S. Petro Damian., CXLV, 903 . Expositio, S. Martinus Legionens., CCIX, 253.
 

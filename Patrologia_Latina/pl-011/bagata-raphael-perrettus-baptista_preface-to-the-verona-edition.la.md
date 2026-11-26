@@ -1,17 +1,17 @@
 ---
-id: pl.011.2910
-sigla: pl.11.preface-to-the-verona-edition
+id: pl.011.2910.la
+work: pl.011.2910
 title: "Preface to the Verona edition"
-work: "Preface to the Verona edition"
 creator: "Bagata, Raphael; Perrettus, Baptista"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 11"
+authority-type: father
+edition: "PL 11"
 columns: "11"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2910.xml)"
 status: current
-anchors: "sigla.reference — {#pl.11.colN}"
+anchors: "migne-column — {#pl.11.colN}"
 ---
 
 # Preface to the Verona edition
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.11.colN}"
 **Author**: Bagata, Raphael; Perrettus, Baptista  
 **Series**: PL 11  
 **Columns**: 11  
-
 [11] {#pl.11.11}
 Praefatio in editionem Veronensem
 RAPHAELIS BAGATAE ET BAPTISTAE PERETTI PRAEFATIO IN EAMDEM EDITIONEM VERONENSEM AN. 1586.

@@ -1,17 +1,17 @@
 ---
-id: pl.150.7197
-sigla: pl.150.on-the-life-and-writings-of-bonizo
+id: pl.150.7197.la
+work: pl.150.7197
 title: "On the Life and Writings of Bonizo"
-work: "On the Life and Writings of Bonizo"
 creator: "Andreas Felix Oefelius"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 150"
+authority-type: father
+edition: "PL 150"
 columns: "150"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7197.xml)"
 status: current
-anchors: "sigla.reference — {#pl.150.colN}"
+anchors: "migne-column — {#pl.150.colN}"
 ---
 
 # On the Life and Writings of Bonizo
@@ -19,132 +19,131 @@ anchors: "sigla.reference — {#pl.150.colN}"
 **Author**: Andreas Felix Oefelius  
 **Series**: PL 150  
 **Columns**: 150  
-
 [150] {#pl.150.150}
 De vita et scriptis Bonizonis
 PROLEGOMENA BONIZONIS VITA, RES GESTAE, SCRIPTA(OEFELE, Monumenta Boica, II, 780, Aug. Vindel. 1763, fol.)
 De vita, rebus gestis et scriptis Bonizonis 1 episcopi primum Sutriensis, postea Placentini multi multa collegerunt, facem omnibus praeferente Bertholdo Constantiensi, qui fere unus historicorum isque Germanus, viri, aevo suo et rebus motis, et scriptis editis et adversitatibus, atque ipsa cruenta morte celebratissimi in Chronico suo mentionem fecit. Postquam vero quae deperdita videbantur ingenii ejus monumenta paulatim e forulis bibliothecarum, eruditorum indagatione proeminere coeperunt, industria in ipsum auctorem curatius indagandi, simul excitata est.
 
 
-[0783A] {#pl.150.0783a}
+[783A] {#pl.150.783a}
 Inter primos Ferdinandi Ughelli, Antiquitatum ecclesiasticarum Italiae statoris eximii, diligentia emicuit. Secutus est Ughellum indefessae et copiosae eruditionis bibliographus Petrus Lambeccius, qui de Bonizone, occasione reperti in arce Ambrasiana codicis agens, ut ille apud Ciceronem « in eam provinciam sic copiose profectus est, ut domi prorsus nihil relinqueret. »
 Bonizo igitur tempore magni illius dissidii, quod papam iuter Gregorium VII et Henricum IV imperatorem, jura clavium et gladii horrendum in modum conturbavit, aerumnosam vitam egit, et Lambeccii quidem elogio, pietate, eruditione et constantia clarissimus emicuit. Clericalem vitam amplexus dum caelibis vitae officia non solum scriptis sed et sanguine tueri contendit, primus mansuetudine evangelica excidit, et gladio, quem in adversarios stringendum scriptorum suorum et declamationum velut tuba, miseris illis et utrinque pudendis temporibus, persuadere nitebatur, misere tandem et barbarum in modum periit.
 
 
-[0783B] {#pl.150.0783b}
+[783B] {#pl.150.783b}
 Privatus etiamnum et priusquam majoribus Ecclesiae dignitatibus admoveretur, epitomen Augustinianam (de qua postea plenius) ad Joannem Gualberti 2 Vallis Umbrosae in Etruria abbatem, charitatis et mansuetudinis Christianae insignem magistrum, utinam et suum! volumine adhuc superstite perscripsit. « Composuit autem (verba Lambeccii ponimus) hanc epitomen Augustinianam ante initium pontificatus Gregorii VII, hoc est ante annum Christi 1073, uti patet ex epistola dedicatoria, quae Joanni abbati inscripta est 3 . » Cujus obitum ad ejusdem anni diem XII Julii ejus acta referunt, primum interpolata a Surio (tomo IV) , postea vero a morte Lambecii genuine et incorrupte edita.
 
 
-[0783C] {#pl.150.0783c}
+[783C] {#pl.150.783c}
 Hujus igitur Joannis abbatis Vallumbrosiani maxime hortatu Augustinianam istam epitomen scriptam fuisse Lambeccio visum est, eo quod in epistola nuncupatoria expresse legatur « ipsi insudatum esse istud opus, » hoc est, ut ipse interpretatur, « secundum ipsius voluntatem et in ipsius usum non absque sudore illud ex omnibus S. Augustini scriptis collectum et elaboratum esse. »
 
 
-[0783D] {#pl.150.0783d}
+[783D] {#pl.150.783d}
 Erat autem, ut semel hoc moneam, Bonizo vir pro saeculo suo non perfunctorie eruditus, vitae etiam, quae quidem morum et disciplinae puritatem spectat, inculpatae et probae, sed animi praefervidi, iracundi, adversitatibus exasperati, et sub obtentu veritatis asserendae, usque ad Christiani sanguinis effusionem ferocientis. Quae quidem animi impotentia non solum adversitates, inimicitias calamitatesque quamplurimas, sed ipsam denique mortem eamque crudelissimam eidem accersivit. Ejus rei argumentum maxime premens, opus ipsum est, quod primi hic ex antiquissimis membranis edimus De persecutione Ecclesiae ad Amicum. In quo unice in id eruditionis et eloquentiae nervos intendit auctor, ut sacrarum litterarum, Patrum, canonum et historicorum sententiis in rem suam accommodatis, persuaderet suae factionis hominibus, licere homini Christiano religionis veritatem, armis et ferro, ultro asserere. Quod ille quam veraciter quamque pertinenter praestiterit, ipse viderit, et alii arbitrentur. Nobis hoc loco aliud nihil propositum quam calamitosi illius schismatis tenebras nova hac, etsi picea et fumosa face aeque conflagrantis pene Christianae pietatis busto rapta, porro illustrare.
 
 
-[0784B] {#pl.150.0784b}
+[784B] {#pl.150.784b}
 Eo igitur ingenio, turbido et acerbo cum esset Bonizo, privatus etiamnum multorum in se odium concitaverat, adversus quos Joannis abbatis preces implorat, ut scilicet orationis suae scuto ab aemulorum eum latratibus protegeret, quorum dentes potius, quibus dilacerandus erat, mansueto et prudenti consilio caveret oportebat. Aemulorum vero nomine Lambeccio interprete, sacerdotes sine dubio Simoniaci et schismatici intelliguntur, cum quibus uti ipsi sancto abbati Joanni, sic etiam amicis ejus et discipulis et praecipue quidem Bonizoni perpetua fuerat gravissimaque contentio.
 
 
-[0784C] {#pl.150.0784c}
+[784C] {#pl.150.784c}
 Caeterum recte colligit vir ille clarissimus, cum in ea praefatione nihil memoretur, quod Bonizonem vel episcopum vel exsulem indicet, eum opus illud prius quam in episcopum Sutrinum electus fuisset, composuisse.
 An vero Bonizo abbatiae S. Petri de Campo, Perusii, tum temporis praefuerit, et ad ipsum pertineant, quae ex placito anno 1072, inter abbatem hujus nominis et Maurum de praedio quodam in praesentia Beatricis ducis et Mathildis paciscentes refert illustris Muratorius 4 , iis, qui locis controversis et monumentis eorum viciniores agunt discutiendum relinquimus.
 
 
-[0784D] {#pl.150.0784d}
+[784D] {#pl.150.784d}
 Ad Sutrinum vero episcopatum quando pervenerit Bonizo monumenta Ecclesiae illius, parum adhuc feliciter refossa, non satis definiunt. Ughellus 5 ea in sede anno 1078 floruisse tradit: Colettus vero in additionibus ad idem opus, tempus praevertit, et annum 1075 mavult. Ughelli verba haec sunt (i. e., num. XVI) : « Bonizus vir longe doctissimus floruit anno 1078. »
 
 
-[0785A] {#pl.150.0785a}
+[785A] {#pl.150.785a}
 Ejusdem certe anni die XIII Maii, S. Thomae aedem Cremonae a Bonizone episcopo Sutrino legatoque apostolico consecratam fuisse idem Ughellus in episcopis Cremonensibus memorat (tom. IV, fol. 596) .
 Sed quo minus quiete eam sedem obtineret Bonizo, atrocia inter Gregorium VII, cujus partibus mordicus adhaerebat, et Henricum IV imp. non jam gliscentia, sed in apertum Italiae Germaniaeque incendium erumpentia odia efficiebant. Postquam enim imperator anno 1082, primo vere denuo Romam exercitu petiisset, cum eam obtinere non posset, Gregorio urbem et se omni vi et consilio tuente, finitima depopulatus est, omnibus, qui Gregorii partibus addictiores essent, aut fugatis aut captis 6 . Bonizo certe, quod acerbiori odio flagrans timidioribus consiliis minus pateret, Sutrii subsistens, ab Henrico, qui e Farvensi monasterio exercitum moverat, in captivitatem redactus est, uti eam expeditionem plenius persequitur ad illum annum rerum Italicarum illustre sidus, et ab occasu magis adhuc lucens, Ludovicus Antonius Muratorius 7 .
 
 
-[0785B] {#pl.150.0785b}
+[785B] {#pl.150.785b}
 Quandiu in Henrici vinculis haeserit captivus episcopus, non memini hactenus a quoquam memoratum. Neque credibile Bozoni liberum fuisse concilio quod anno 1083, XX Nov. componendis sacerdotii et imperii dissidiis congregatum fuerat, interesse; quod ab eo omnes fere episcopos, qui Gregorii partes acrius fovebant, et in his Hugonem Lugduuensem, Anselmum Lucensem et Rainaldum Comensem, arcuisset Henricus: neque Farvensis monasterii vicinia, quo plerumque se recipere consueverat imperator, credere sinit Bonizoni, vel dimisso vel elapso ad gregem suum redire integrum fuisse. Cui accedit quod ejectus a Roberto ex urbe Henricus anno 1084, Sutrii substiterit, uti ex charta conficitur Ecclesiae Pisanae X Kal. Junii tradita, quam refert Ughellus 8 ubi annum 1095 pro 84 irrepsisse, non advertentibus Ughello et Coleto, recte ex notis reliquis temporis ejusdem diplomatis, observat accuratus notarum auctor in idem Muratorii opus germanico idiomate donatum 9 .
 
 
-[0785C] {#pl.150.0785c}
+[785C] {#pl.150.785c}
 Rediisse forte ad sedem pristinam Bonizonem nostrum Henrico trans alpes represso, etsi de anno ipso reditus non exacte constet, rebus Sutriensibus densa caligine adhuc obnubilatis, vero tamen non est absimile. Sedem denuo suam occupasse videtur tempore obitus Anselmi Lucensis, qui contigit anno 1086, die XVIII Maii, uti patet ex loco Hubaldi, qui beati Anselmi Lucensis Vitam in scripta misisse passim perhibetur. Eum locum, quem et Ughellus et Oudinus ex Sebastiani Tengnagelii collectione sive syntagmate veterum monumentorum pro Gregorio VII aliisque nonnullis Romanis pontificibus contra schismaticos olim conscriptorum (quos inter non infimum locum obtinet Paulus noster Bernriedensis) excerptum retulerunt, nos quoque ex eodem syntagmate repetemus, quod Bonizonem Ecclesiae Sutriensi anno 1086, denuo praefuisse ex exsequiis beati Anselmi Lucensis, eodem anno, prout diximus, rebus humanis exempto, interfuisse exinde pateat. « Rogavit S. Anselmus, quoad vixit, quatenus in capitulo monasterii S. Benedicti, quod est in ripa fluminis Eridani sub obedientia sacri Cluniacensis coenobii, unde frater ipse ac monachus fuit, sepulturae commendaretur. Et cum concedentibus episcopo atque comitissa Mathilda caeterisque omnibus jam deferretur ad monasterium corpus, adfuit subito Sutriensis episcopus nomine Bonizo, quem et Spiritus sanctus suscitavit, ut clamaret dignum esse, ut in episcopio episcopus sepeliretur. Tanta, inquit, lucerna, non decet ut abscondatur; ipse adhuc vivens tanquam indignum se humiliavit, nos autem ut vere dignum exaltare oportet hominem, quem fuisse scimus sanctissimum. Acclamatum est idem statim ab universis, rapiturque a monachorum obsequiis, in episcopium defertur ibique venerabiliter sepelitur. »
 
 
-[0786B] {#pl.150.0786b}
+[786B] {#pl.150.786b}
 Haec D. Anselmi Lucensis biographus, quem Hubaldum episcopum Mantuanum asserit Ughellus. Eumdem locum Baronius quoque, annalium ecclesiasticorum pater, retulit quidem 10 , sed duobus in locis mendose; in quod ante Oudinum alii dudum observaverant: nam Domnizonem pro Bonizone et pro Sutriensi episcopo, episcopum Sabinensem appellavit, deceptus haud dubie notiori sibi Domnizonis nomine, qui de rebus gestis Mathildae ad ipsam Mathildam opus metricum scripsit a Leibnitio editum, cum vero uterque in aula celebratissimae illius matronae gratiosus fuerit, facile quae ad alterutrumque pertinebant in unum fuere collata.
 
 
-[0786C] {#pl.150.0786c}
+[786C] {#pl.150.786c}
 De fictitio hoc episcopo Sabinensi quem Baronii auctoritate inducti Ughellus et Ciaconius cardinalium episcoporum Sabinensium catalogo ad annum 1076 inseruerunt, videndus Oudinus, qui errorem istum ex loco Hubaldi memorato dispungit, et Bollandiani ad d. XVI Sept. in Vita B. Victoris, cap. 10, quorum verba integra hic legi merentur: « Secundum Ciaconium in Gregorio VII, fuisset Domnizo, qui et Regizo, inquit, hic Sabinensis episcopus, cum dicat illum interfuisse exsequiis S. Anselmi Lucensis, anno sequenti 1086 defuncti. At nec Domnizo cum Regizone confundendus est, neque alteruter fuit episcopus Sabinensis, quantum existimo; licet in novissima Ughelli editione uterque in catalogo episcoporum Sabinensium reperiatur. Errori occasionem dedit Baronius in Annalibus ad annum 1086, num. 10. Nam cum in Vita S. Anselmi legatur, Sutriensis episcopus nomine Bonizo, ex ea apud Baronium legitur, Sabinensis episcopus dominus Domnizo. Inde error Ciaconii aeque ac Ughelli. »
 
 
-[0787A] {#pl.150.0787a}
+[787A] {#pl.150.787a}
 Ad eumdem annum 1086 pertinere ait Ughellus honorificam illam mentionem quam de Sutriensi hoc episcopo exstare ait in quodam Mathildis comitissae privilegio, « a qua (sunt verba auctoris nostri) 11 ob egregias animi dotes magno in honore habitus est. »
 Sive igitur ad funebria tanti viri ultro advolaverit Bonizo, sive apud beneficam illam episcoporum exsulantium fautricem altricemque, e vinculis Henrici vel delapsus vel dimissus jam tum haeserit, dum certiora prodeant controversiae hujus monumenta, in medio relinquimus.
 
 
-[0787B] {#pl.150.0787b}
+[787B] {#pl.150.787b}
 Medio certe illo tempore, donec ad Placentinam transferretur Ecclesiam, vagam et extorrem vitam egisse, et subinde apud Mathildam liberalem Guelficae factionis 12 hospitam diversatum, pronum est credere 13 . Bertholdus enim Constantiensis, qui homo, licet Germanus, Itali hujus episcopi memoriam pene unus conservavit, ubi de ejus ad Ecclesiam Placentinam translatione agit, expresse memorat e sede Sutrina pro fidelitate sancti Petri jam dudum ante expulsum, memorat autem ad annum 1089, qui Bonizoni vitae supremus, isque omnium maxime exitiosus exstitit.
 Bertholdi verba quibus omnem de Bonizonis cruenta morte notitiam substruunt magni nominis auctores, haec leguntur: « Bonizo Sutriensis episcopus pro fidelitate sancti Petri jam dudum expulsus, tandem post multas captiones (multas, inquit; saepius ergo in vincula datus), tribulationes et exsilia a Placentinis catholicis pro episcopo recipitur: sed a schismaticis ejusdem loci effossis oculis et truncatus omnibus pene membris, martyrio coronatur. »
 
 
-[0787C] {#pl.150.0787c}
+[787C] {#pl.150.787c}
 Ughellus in episcopis Placentinis, Bertholdi locum paulo copiosius, forte ex aliis monumentis, sequentem in modum deduxit: « S. Bonitius 14 , quem Bertholdus in Chronico Bonizonem appellat. Hic cum libertatem ecclesiasticam contra Henricum Cadaloumque pseudopontificem strenue propugnaret, de Sutrina sede, unde primum jus divinum dicebat, impio imperatore jubente deturbatus est; deinde cum plura aerumnosaque mutasset exsilia pervenissetque Placentiam, ibi a catholicis ejusdem civitatis est dictus episcopus, dimicansque cum impietate ac factiosis schismaticis primum est carcere maceratus, postea truncatis membris atque exoculatus, prope sanctum Domninum 15 , nobili est coronatus martyrio sexto mense quam Placentinam Ecclesiam coeperat administrare, anno 1089, die XIV mensis Julii; ejus sacrum corpus Cremonam delatum, ibidem exceptum tumulo est, apud S. Laurentium, ubi haec subjecta carmina incisa leguntur: NOBILE DEPOSITUM TIBI CLARA PLACENTIA GESSIT ANTISTES BONIZZO CHRISTI PRO NOMINE MARTYR SEPTIMA BIS JULII HUNC LUX COLLEGIT IN URNA.
 
 
-[0788A] {#pl.150.0788a}
+[788A] {#pl.150.788a}
 Causam caedis plerique in Henrici quarti factionem referunt Gregorio VII adversantem: sed propinquiores odii causae ex motibus illis internecinis presbyterorum hinc pro conjugio et sub hujus obtentu saepe pro concubinatu, illinc pro coelibatu, non jam scriptis et voce, sed ferro et igne pugnantium, deducendae veniunt.
 Ipse Bonizo totum hoc bellum inter clericos, PATAREAM vocat, et diserte asserit (etsi postea significatio ejus nominis mutarit, et in victas partes rejecta fuerit) eos qui pro coelibatu Gregorio VII adversus clericos uxoratos concubinarios et Simoniacos adhaerebant, Paterinos dictos, quos inter ipse Bonizo, non tam militis quam ducis officia dum in se suscepisset, exitium sibi denique et mortem crudelissimam in illo furentis populi aestu accersivit, Paterinis a factione sibi opposita urbe ejectis. Non potuit autem non civitatis ordinem turbare tot mulieribus prolibusque, his quidem natalium, illis justarum nuptiarum publicam honestatem, extremo familiarum dedecore seditiose eripi: quo incendio semel excitato, sub specie honestatis publicae et ruptorum societatis civilis vinculorum vindicandorum, illi qui vere concubinarii Simoniacique a justis nuptiis aeque ac a vita caelibe abhorrebant, quorum pro illius aevi nota corruptela numerus longe maximus exstitit, ut dissolutioni suae patrocinarentur, seditionis facem acrius etiam et implacabilius ventilarunt. Usque adeo ut, cum optimo cuique ac Christianae pietatis ac pacis amantissimo sacerdoti in tam turbata republica locus nullus relinqueretur; ii, qui alterius quidem partus impuros et infrunitos, alterius vero feroces et extra omnem Christianam mansuetudinem projectos mores, aequaliter abhorrebant, ultro se ex his fluctibus in tutiora pacatioraque reciperent, et sub D. Augustini regula communem vitae et disciplinae societatem pudendis hisce et cruentis dissidiis praeferrent.
 
 
-[0788D] {#pl.150.0788d}
+[788D] {#pl.150.788d}
 Successu temporis Paterinorum factiosum nomen, presbyteris uxoratis tandem suppressis, victae parti adhaesit, tanquam obscoenum et multa caede ac sanguine foedatum, victoribus ut fit, quidquid in victoria propudiosum fuerat, in victos transferentibus. Uti eam rem cum ex ipso Bonizonis loco a Lambeccio excerpto, tum ex Hugonis Flaviacensis Chronico ad annum 1084 luculenter docet, et ad amussim expendit Baronianae messis vannus critica. Pagius 16 . Sed et locus galvanei flammae, qui historiam Mediolanensium ab V. C. ad annum circiter 1336 conscripsit, hac de re consulendus apud Muratorium 17 qui ejus Manipulum florum (ita opus inscripserat) ex codice membraneo Mediolanensi et altero Ambrosianae dedit.
 
 
-[0789A] {#pl.150.0789a}
+[789A] {#pl.150.789a}
 Caeterum de caede Bonizonis, etsi seditionis illius Placentinae mentionem faciant, uno fere ore obmutescunt rerum Placentinarum scriptores antiquiores. Joannes de Mussis civis Placentinus, qui res patriae suae ab anno 222 ad annum 1402 luculento calamo descripsit, et quem a se editum plurimis verbis commendat Muratorius, de Bonizone tamen pisce magis mutus existit. Idem etiam observamus in aliis Ecclesiae illius scriptoribus, etiam antiquioribus, qui sua quoque e vetustioribus hauserunt, et quos a fide et rerum copia laudat toties laudatus Muratorius (t. XVI Rer. Ital., p. m. 443) : et illi tamen tam uberes, tam locupletes, tam luculenti, Bonizonis ne nomen quidem, nedum res gestas et crudelem caedem memorant. Unius horum, quem Muratorius e codice Estensi edidit, et de quo reperto fortunae gratias agendas putat, jejunum Annalem in medium proferemus, iis firmandis quae asseruimus: « A. C. 1089 fuit discordia inter milites et populares Placentiae; et milites exierunt de civitate, habitantes castra et villas et prohibentes gentes episcopatus venire ad mercatum Placentiae, et tunc populares exeuntes de civitate contra milites, expugnaverunt castra usque ad Trabantianum. Et tunc milites per aliam viam congregati intraverunt civitatem excludentes de civitate populares, qui populares non valentes civitatem intrare steterunt juxta S. Lazarum, et tandem in festo S. Michaelis invicem concordiam fecerunt (l. c., col. 251) . »
 
 
-[0789C] {#pl.150.0789c}
+[789C] {#pl.150.789c}
 Ubi nihil reperias, quod faciem illorum temporum referat, quibus Arialdi et Herlibaldi mali sopiti ignes et incendia atrocius quam unquam antehac saeviebant.
 Caeterum quae Petrus Maria Campius novissimus Historiae ecclesiasticae Placentinae, isque non indiligens sed summorum virorum laudibus notissimus scriptor de Bonizone congessit ex iisdem fontibus, unde nostra hausimus, desumpta percepimus; neque enim ejus vivendi atque evolvendi occasio obtigit; idem sed asseveranter pronuntiare de iis possumus, quae de Ponizone, Joannes Lironus Carnutensis, congregationis S. Mauri monachus, varia eruditione conspicuus tomo I Singularium suorum 18 , ex Lambecio aliisque desultoria tamen brevitate collegit.
 
 
-[0789D] {#pl.150.0789d}
+[789D] {#pl.150.789d}
 Haec sunt, quae de vita et rebus Bonizonis deque ipsius cruento obitu hactenus ad posteros pervenere, quaeque ex parte pro uberrima non modo ecclesiastico sed omnis politioris aeque ac gravioris litteraturae copia collato mecum studio communicare dignati sunt, per epistolas consulti, viri supra laudes meas positi Franciscus Toepselius praepositus Pollinganus et (cujus jam vel nomen elogii instar esse coepit) ejusdem antiquissimae sub regula D. Augustini canoniae decanus, Eusebius Amortus.
 
 
-[0790A] {#pl.150.0790a}
+[790A] {#pl.150.790a}
 De sancti et beati titulo in hunc virum aestu saeculi et factionis suae imprudentius accensum a nonnullis collato Agiographorum Antwerpiensium sententiam, eo referimus lubentius quo aequior nobis, nonnullorum recentiorum, nec auctoritate nec judicio nixa largitate, semper visa est. Ita autem civitatis Christianae tabularii et archivi collectores et custodes perpetui 19 : « Bonizonem Sutriensem primum, deinde Placentinum, ut volunt ( imo velint, nolint ) episcopum, sanctis Italiae in priori suo catalogo adnumerare ausus non fuerat Ferrarius, ast in altero generali paulo liberius pronuntiavit: « Placentiae, « B. Bonizonis episcopi et martyris, » de quo ut sancto et beato, nullus meminit hactenus. In adnotationibus confuse allegat nescio quos Annales urbis Placentinae et Baronium ad annum 1089. Hunc igitur primum consului, in quo de Bonizone nil prorsus reperi praeter ipsissima verba Bertholdi Constantiensis, in appendice Hermanni ad dictum annum 1089. » Refert postea locum Bertholdi, accuratissimus Cuperus (is enim adnotationum harum auctor) et porro pergit: « His ponderis aut auctoritatis nihilum Baronius de suo addidit, ne quidem beati titulum Annales Placentinos alios non vidi praeter eos, quos Italice vulgavit Petrus Maria Campius, alibi a nobis excussus, in Indice operis Bonizonem canonizatum non recte asserens, nec magis vere narrans pag. 358, eum a Baronio vocatum S. Bonizonem, nisi inepte indicem, nescio a quo concinnatum, pro annalium textu substituerit: nec Bucelinus plus roboris adjungit: a quo male refertur tertia Junii. Admitto et suspicio praeclaros Bonizonis labores omnes et gravissima vulnera ei a schismaticis inflicta, at martyrem unquam legitima auctoritate declaratum fuisse, vel ut talem, Sutrii, Placentiae aut Veronae cultum, non probant earum. Ecclesiarum tabulae; nec Ughelli Elogium tomo I, col. 190, ubi Bonizzus vocatur, de ullo cultu meminit; nec mihi licet sedis apostolicae judicium praevertere. » His subjungit epitaphium Cremonae, in quo quidem martyr audit Bonizo, sed id recentius cum sit, nihil firmat reclamante antiquitate. Observat Sandius in notis et animadversionibus ad Vossii de Historicis Latinis opus doctissimorum virorum accessionibus et lima hodie perpolitissimum (pag. 353, edit. Amstel. 1677, in-12) , Bonizonem sive Bonithum a nonnullis « ONYTHONEM dictum quod prima littera B credita fuerit beatitudinis indicium. » Quod obtusi nasi recentius commentum, nemo non qui emunctiori utitur, deprehendit.
 
 
-[0791A] {#pl.150.0791a}
+[791A] {#pl.150.791a}
 Nullam caeterum Bonizonis apud bibliographos insigniores Sigebertum Gemblacensem, Henricum Gandavensem, Joannem Trithemium, cardinalem Bellarminum, Guillelmum Eisengreinium, Aubertum Miraeum, Antonium Possevinum, Conradum Gesnerum et ejus epitomatores, neque apud Gerardum Joannem Vossium, quem de historicis scribentem cura illa propius spectabat, mentionem occurrere, nemo cum Casimiro Oudino valde mirabitur, qui, quam supine argumentum illud vastissimum atque inexhaustum plerique eorum (quos ipsa copia inopes subinde fecit) tractaverint, secum prope perpenderint. Tanta enim tamque immensa cum esset eorum, quorum scripta tum passim exstabant, copia, facile eorum, quorum tum et fama et lucubrationes alta caligine et situ premebantur, oblivio obrepsit.
 
 
-[0791B] {#pl.150.0791b}
+[791B] {#pl.150.791b}
 Non tamen Bonizonis ejusque operum memoria ita omnino exoleverat, ut nullum penitus vestigium exstaret: nam et anonymus Mellicensis, Bonizoni nostro synchronus, a Bernardo Pezio in lucem protractus, ejus mentionem facit 20 his verbis: « Ponizo Sutriensis presbyter Septimi temporibus scribit excerpta de canonibus. » Et apud Muratorium Rerum Italicarum tomo III, qui Acta Pontificum Romanorum et Vitas complectitur a Nicolao Arragoniae S. R. E. cardinale conscriptas, in Leonis IX Vita manifeste apparet Nicolaum Bonizonis historias prae oculis habuisse: adeo non res tantum sed et verba illius, sua facit (p. m. 277) . Nec in Leonis tantum sed et in Stephani IX, Nicolai II et Alexandri II gestis vitulo Bonizonis strenue aravit Nicolaus, etsi ejus interim verbo non meminerit. Quod pluribus conficere, cum conferri jam inter se, opera nostra utriusque scripta possint, hujus loci porro non esse videtur. Sufficiat saltem notasse in specimen Nicolaum in vita Alexandri II mentionem facere statuti a Lombardis episcopis Guiberto Parmensi auctore facti, ut aliunde non deberent papam recipere, nisi ex paradiso Italiae, quae totidem verbis apud nostrum leguntur.
 
 
-[0791C] {#pl.150.0791c}
+[791C] {#pl.150.791c}
 Ricobaldus quoque Ferrariensis, canonicus Ravennas, in Historia imperatorum Romano-Germanicorum a Carolo M. usque ad annum 1298 producta apud laudatum Muratorium (t. IX Rer. Ital.) qui eam pridem a V. cl. Joanne Georgio Eccardo editam, ope codicis Estensis purgatius et locupletius recudi fecit, in Henrico II imp. quaedam e Bonizone affert (col. 121) , nec nisi in solo nomine titubat Deonitum appellando. « In libro tamen Deoniti, inquit, quem misit ad comitissam Mathildam, dicitur quod cum dictus presbyter (de Gratiano papatus emptore sermo est) simplicitate ductus pontificatum sibi per pecuniam acquisivisset, ut schismati obviaret, ipse mox errorem suum cognoscens, suadente imperatore se abdicavit officio. »
 
 
-[0792A] {#pl.150.0792a}
+[792A] {#pl.150.792a}
 Haec autem non apud Domnizonem (quem videri posset sub Deonito suo intellexisse) cujus libri ad Mathildam exstant ab illustri Leibnitio recogniti, sed apud Bonizonem nostrum, et prolixius leguntur. Sed et ipse Muratorius, pro summa sua in edendis monumentis integritate monet loco Deoniti inter lineam ascriptum in codice Bonici. Adeo prope a vero abfuit vir tam perspicax, sed eum notioris Domnizonis nomen a vero abstraxit, quem noverat Mathildi librum nuncupasse, ut reponeret: « an forte Donizi, seu Domnizonis? »
 Sub Henrico IV historiam Hildebrandi (l. c. col. 222) prioris Cluniacensis postea pontificis Gregorii VII, archiepiscopum Ebroniensem Simoniae miro argumento convincentis et ad abdicationem cogentis, iisdem fere verbis narrat, quae hodie Bonizone exstante legimus. Quo loco Riccobaldus auctoris sui nomen non jam truncatum aut deforme, sed vere et genuine refert Bonizonem vocando. Muratorius tamen adeo nihil suspicatur genuini, ut et hic Donizonem reponendum putet.
 
 
-[0792B] {#pl.150.0792b}
+[792B] {#pl.150.792b}
 Bonizonis denique meminit etiam Martinus Polonus in Chronico, etsi nec in omnibus codicibus, nec eodem modo. Juvat ea de re ipsum audire Lambeccium, qui octo ea in re inter se contulit, quos omnes locupletissima illa et vere Augusta (cui praefuit) bibliotheca possidet. Ita autem ille: « Haec igitur sunt illa chronica Bonizonis, sive, ut idem alias corrupte appellatur, Bonisii de gestis Pontificum Romanorum, quorum Martinus Polonus in chronici sui praefatione meminit his verbis: « Compilavi autem praesens opusculum ex scriptis T. Livii, ex chronicis Orosii, ex chronicis Damasi papae De gestis pontificum, ex chronicis Bonisii episcopi Sutrini De gestis pontificum, ex chronicis Pauli Diaconi, » etc. Ita enim hic locus revera legendus est, non autem, ut in Joannis Oporini editione Basileensi anno 1559, in-fol. et in Suffridi Petri editione Antwerpiensi Plantiniana anno 1574 in-8, perperam et mendose legitur: De gestis Bonizii episcopi Sutrini, De gestis pontificum. Quam ob rem merito reprehendendus est Joannes Fabricius, cognomine Caesar, qui in editione sua ejusdem chronici coloniae Agrippinae typis Gerardi Grevenbruch anno 1616 in fol. excusa, verba praefationis Martini Poloni, quibus chronicorum Bonisii, sive Bonizonis De gestis pontificum Romanorum facit mentionem, omnino omisit; nempe haud alia de causa, quam quoniam ipsi Bonizius iste sive Bonizo, prorsus fuit incognitus 21 . » Haec Lambeccius, qui eodem lib. II, cap. 8 22 , variam memoratorum cod. ms. lectionem hisce indicat verbis: « Necessarium arbitror, ut hic corollarii instar addam quomodo idem locus se habeat in octo supra memoratis cod. ms. Aug. Bibl. Caes. In primo igitur et secundo illorum cod. legitur hoc modo: « Item ex chronicis Boniti Sutrini episcopi De gestis pontificum et imperatorum. In tertio legitur: « Item ex chronicis Bobini, » etc. In quarto legitur: « Item De gestis Bonisii episcopi Sutrini De gestis pontificum. » In V, VI, VII et VIII legitur: « Item ex chronicis Bobini Sutrini episcopi De gestis utrorumque. »
 
 
-[0793A] {#pl.150.0793a}
+[793A] {#pl.150.793a}
 Atque haec sunt quae de Bonizone pro argumenti et eruditionis copia, sive inopia potius, colligere potui. De quo vere asserere possumus quod de Servii Sulpitii nobilitate Cicero ( Pro Muraena ), « eam hominibus litteratis et historicis notiorem esse, populo vero et suffragatoribus obscuriorem. » Quod superest, ad ingenii ejus monumenta pertinet, quae singula ordine recensenda.
 
 ### CATALOGUS OPERUM.
 
 
-[0793B] {#pl.150.0793b}
+[793B] {#pl.150.793b}
 CATALOGUS OPERUM.
 
 ### Epitome omnium operum et sententiarum S. Augustini Paradisus Augustinianus inscripta et in libros octo divisa.
@@ -152,26 +151,26 @@ Epitome omnium operum et sententiarum S. Augustini Paradisus Augustinianus inscr
 Primus omnium hujus operis notitiam eruit helluo ille librorum (quemadmodum Cato appellari solebat) Petrus Lambeccius, bibliothecae Augustae Caesareae Vindobonensis praefactus longe dignissimus; is eum una cum aliis codicibus vetustis Caesareo jussu anno saeculi superioris sexagesimo quinto ex arce Ambrasiana in Caesaream bibliothecam a se translatum, libro secundo Commentariorum suorum, quos de eadem locupletissimos etsi ad finem non perductos posteris reliquerat, diligenter et exacte recensuit.
 
 
-[0793C] {#pl.150.0793c}
+[793C] {#pl.150.793c}
 Exstat opus in cod. LXXXV, chartaceo, in-folio, conscripto anno 1439. Nuncupaverat illud Bonizo Joanni abbati, quem illum scientia pietate, et Christiana mansuetudine celebratissimum Joannem Gualberti Vallis Umbrosae fundatorem fuisse inter doctos dudum constat. Epistolam illam notis suis reconditae eruditionis illustratam integram fere inserit Commentariis suis Lambeccius, quod in ea institutum argumentumque operis plane et dilucide explicaretur. Eam hoc tanquam vere suo loco legi, ubi de Bonizonis rebus ex instituto agitur, nec intempestivum nec molestum erudito lectori videbitur 23 .
 
 ### Bonizo in familia Dei minimus Joanni reverendissimo abbati salutem.
 
 
-[0793D] {#pl.150.0793d}
+[793D] {#pl.150.793d}
 Bonizo in familia Dei minimus Joanni reverendissimo abbati salutem.
 « Dominica voce reus agitur, qui talentum sibi creditum maluit humo tegere quam nummulariis ad mensam commodare, cujus admissi culpam sollicite vitare desiderans, deliberavi, Dei juvante gratia, quandiu spiritus vitalis meos vegetaverit artus, quidquid auditu cordis et corporis percipere, intellectu discernere, quidquid palato cordis potero ruminare, fratribus indigentibus libenter communicare. Suscipe igitur, Pater venerande, Excerptum sententiarum mirifici doctoris Augustini, tibi sudatum et per annum vix ad calcem perductum, quod octo voluminibus divisum a me Paradisi nomine est decoratum, et non immerito, » etc.
 
 
-[0794A] {#pl.150.0794a}
+[794A] {#pl.150.794a}
 Refert postea Lambeccius quae de singulorum librorum argumento circa finem ejusdem epistolae suae memorat Bonizo, « Accingere itaque pergens, « Pater charissime et admirabilis doctoris scrutare sententias, et quid sit Deus, et quid non sit Deus, et quid sit Trinitas, quidve unitas subtili indagatione considera, et de diversitate personarum et de uniuscujusque personae proprietate et de missione Filii et de processione S. Spiritus, et qualiter unum tria sit, et qualiter tria unum sint, et de divina providentia in primo lege et investiga viriliter. In secundo vero volumine de rationali quaere creatura et qualiter angelica creata sit creatura qualiterve humana, et cur Deus diabolum creaverit, quem praescierat peccaturum, cur vero hominem, et de libero arbitrio et de gratia quaere diligenter et invenies. In tertio vero de origine Adae et de Pascha et de baptismi Sacramento et de corporis et sanguinis Domini eucharistia et de charitate scrutare viriliter. In quarto vero cur adorandus sit Deus, cum sciat quid nobis sit necessarium, et de septem petitionibus, et de diligendo Deo, et de lege naturali, et quod melius sit ab homine quam a vitio vinci, et de adipiscendis virtutibus et de cavendis vitiis, et de fugiendo mendacio, et de octo generibus ejusdem, et de percipiendis alimentis, et adversus mathematicos et contra Origenistas, si quaesieris naviter, invenies dilucidatum. In quinto vero invenies de doctrina Christiana, et quod inter omnia signa verba obtineant principatum, et de signis ambiguis et de figuratis locutionibus, et qualiter intelligenda sit Sacra Scriptura, et de cavendis barbarismi vitiis et de artium peritia et de eloquentia et de septem Tychonii 24 regulis, et de quinquagesima et quadragesima. In sexto vero de auctoritate LXX interpretum quive fuerint, et ab ipso initio Geneseos usque ad Salomonis tempora multiplices et difficiles, solutas a B. Augustino invenies quaestiones. In octavo vero scriptum reperies, quid sit infernus, et utrum in inferno mali tantum an etiam boni mansuri sint, et an corpora possint esse in ustione ignis perpetua, et quibus sacrificium prosit post mortem, et qualiter mortui in somnis viventibus appareant, et de oblatione et eleemosyna pro defunctis, et quod Adam morte Dominica ab inferno sit liberatus, et de duabus resurrectionibus, et quod peracto judicio ignis fiet conflagratio, et an ad Dominici corporis modum, omnium mortuorum resurrectura sint corpora, et de novitate corporis spiritualis et de possessione aeternae beatitudinis, et de qualitate visionis, qua Deus in futuro videbitur, et de aeternae civitatis Dei felicitate. Talibus deliciarum pomis vescere, his te pasce deliciis, sicque ligni vitae saginatus dulcedine sermones Christi servabis, mortemque non gustabis in aeternum. Meae quoque compatiens infirmitati, mei laboris non immemor ab aemulorum latratibus scuto tuae orationis me protege. »
 
 
-[0795A] {#pl.150.0795a}
+[795A] {#pl.150.795a}
 Refert postea initium libri primi his verbis: « Omne quod est aliud est, quod constat; aliud est quo constat; aliud quo discernitur, aliud quo congruit. Universa igitur creatura, » etc.
 
 
-[0795B] {#pl.150.0795b}
+[795B] {#pl.150.795b}
 In ipsius vero operis commendationem haec porro adjicit indefessus ille bibliothecarius: « Dignissimum profecto est hoc opus adminiculo typographiae publici fiat juris, cum propter enucleationem doctrinae S. Augustini, tum vero etiam respectu ipsius Bonizonis, cujus res ex Bertholdo Constantiensi, Ughello, Baronio, Ferrarioque hoc loco prolixe et laboriose prosequitur. »
 
 ### II. De ecclesiasticis sacramentis.
@@ -179,11 +178,11 @@ II. De ecclesiasticis sacramentis.
 Primus illud opusculum reipublicae litterariae indicavit Joannes Mabillonius, ejusdem ornamentum longe maximum. Repertum et evolutum a se (brevissimum enim est) in Ambrosiana Mediolanensi cum anno 1685 Italiam, litterariae mercis emporium ditissimum, pede impigro percurreret. Ita autem ille in Itinere Italico tomo I Musei Italici praemisso 25 : « In alio codice exstat Bonizonis Sutrini episcopi liber de sacramentis ad Galterium Leonensis monasterii abbatem: quo in libro auctor meminit alterius opusculi sui contra Ugonem schismaticum. » Haec ibidem Mabillonius quasi cursim. Pressius pedem fixit illustris Muratorius, qui opusculum ipsum ex eodem, quem Mabillonius viderat Ambrosiano codice descriptum publici juris fecit in praeclaro opere Antiquitatum Italicarum medii aevi, dissertatione XXXVII 26 . Agens enim ex occasione tabularum antiquarum in loco Leni dioecesis Brixiensis exaratarum, monasterii Leonensis sive ad Leones ut posterioribus temporibus appellatum fuit varia monumenta in lucem producit. Sed ipsum potius audire praestat edendi opusculi occasionem explicantem. « Sed quando, inquit, memorato loco in Leonense monasterium incidimus, veniam mihi a lectoribus polliceor (veniam? imo gratiam) si illud non ante dimisero quam opusculum hactenus luce carens hisce veterum saeculorum monumentis adjicere. Ejus auctor est Bonizo, » de quo, postquam eum ex Bertholdo, Ughello, Lambeccio, Caveo et Oudino notiorem fecit, porro monet, opusculi hujus ante se non solum Mabillonium, sed et ante istum Petrum Mariam Campium historiae Placentinae auctorem tum adhuc ineditum, meminisse tanquam a se Romae visi sub rubro De ecclesiasticis sacramentis. « Hoc igitur opusculum (pergit Muratorius) quod e manuscripto codice Ambrosianae bibliothecae olim ego hausi ad Gualterium Leonensis monasterii non abbatem (uti properanter legerat Mabillonius) sed priorem, scriptum dissertationi huic additum volo. »
 
 
-[0796A] {#pl.150.0796a}
+[796A] {#pl.150.796a}
 Id nos, etsi multis rationibus doctorum virorum meditatione et exercitatione dignissimum cum altioris sit indaginis et jam publici juris factum sit, aliis examinandum et recensendum consulto relinquimus.
 
 
-[0796B] {#pl.150.0796b}
+[796B] {#pl.150.796b}
 Meminit in eo Bonizo alterius cujusdam libri a se scripti in Ugonem schismaticum de quo postea suo loco.
 
 ### III. Decretale, sive syntagma decretorum ecclesiasticorum ex sacra Scriptura probatisque conciliis, ut et ex pontificum Romanorum et sanctorum Patrum aliorumque orthodoxorum auctorum monumentis collectum et secundum locos communes in septem libros divisum.
@@ -191,90 +190,90 @@ III. Decretale, sive syntagma decretorum ecclesiasticorum ex sacra Scriptura pro
 Ita insigne hoc opus recenset Lambeccius ex codice membraneo Augustae Vindobonensis, quem merito propriis verbis rem enarrantem audimus. De Bonizonis enim lucubrationibus agens partim theologicis, partim historicis, « unum, inquit (lib. II Comment., p. 797) , prae caeteris memorabile reperi inter Augustae bibliothecae Caesareae Vindobonensis cod. ms. historicos Latinos, qui nondum certis numeris notati sunt. Volumen, quo illud continetur, membranaceum est in folio minori seu quarto majori, et quantum ex scriptura aliisque circumstantiis judicare licet, non multo post Bonizonis mortem exaratum est. Possessor hujus rarissimi et forsan unici 27 codicis ms. fuit olim, ut ipse primo ejus folio propria manu testatur, Joannes Albertus Widmestadius imperatoris Ferdinand I consiliarius et provinciarum Austriae orientalis cancellarius. » Post cujus litteratissimi viri et saeculi sui Polihystoris ac Poliphemi laudes, ne quidem post reconditae eruditionis plenos de ejus meritis litterariis summorum virorum Schoellornii et Maschii commentarios satis depraedicatos Lambeccius porro ita prosequitur: « Continetur autem jam memorato codice hactenus ineditum Bonizonis decretale, sive syntagma decretorum ecclesiasticorum, ex sacra Scriptura probatisque conciliis, ut et ex pontificum Romanorum et sanctorum Patrum aliorumque orthodoxorum auctorum monumentis collectum et secundum locos communes in septem libros divisum: cui prooemii loco praefixa est epitome historiae pontificum Romanorum a S. Petro apostolorum principe usque ad papam Urbanum II, qui die XII Martii anni 1088 electus est. Titulus jam memoratae epitomes hic est: Chronica Romanorum pontificum edita a Bonithone Sutrino episcopo viro per omnia doctissimo. »
 
 
-[0797A] {#pl.150.0797a}
+[797A] {#pl.150.797a}
 Refert postea principium operis, quod cum in codice Brixiano acephalo desideretur, prout ille e Vindobonensi descripsit, exhibemus: « Scripturus de excellentia Romanae Ecclesiae et de privilegiis ad ejusdem Ecclesiae episcopum pertinentibus, et de constitutionibus ejusdem, solertem rogo lectorem, ne citissime in meam prorumpat sugillationem, dum viderit me in tam profuso opere succinctum, pauca dixisse de magnis. Quod si Moyses omnem scientiam doctus Aegyptiacam, qui erat vir mitissimus super omnes homines qui habitabant in terra, quem Dominus noverat ex homine, incircumsisum se labiis dicit, ne mitteretur ad Aegyptum, et Jeremias se puerum nominat, ne ad regna evellenda et plantanda, aedificanda et destruenda mitteretur excusans: quid ego miserrimus nullius bonitatis vel scientiae mihi conscius, aliud quam me indignum tanto opere judicabo? Sed quia Deus in sentibus locutus est, et cum voluit, linguam rudentis resolvit in verba loquentis accepta fiducia ab illo, a quo omne datum optimum et omne donum perfectum est, supplicabo ei, orans ut meas utinam! non dedignetur invisere sentes. Mihi vero multa voventi ac cogitanti nil melius occurrit, quam quod haec sacrosancta Ecclesia nullis synodicis constituta, sed ipsius Domini est voce fundata, dicentis ad beatum Petrum: Tu es Petrus, et super hanc Petram aedificabo Ecclesiam meam. Cui addita est societas beati Pauli magistri gentium, ut quae erat electa caput gentium, sedes esset apostolorum principis et magistri gentium. Ipsa est enim vertex et firmamentum omnium Ecclesiarum dicente Domino ad beatum Petrum: Ego pro te rogavi, Petre, ut non deficiat fides tua, et tu aliquando conversus confirma fratres tuos. Quid dicam quod omnis Christiana religio, » etc. Hactenus quidem Lambeccius ex codice Vindobonensi. Pleniorem operis hujus notitiam nobis suppeditat codex Brixianus, quem ex archivo ecclesiae illius cathedrali recenset vir non solum ab ea quae a sanguine venit, sed et vera illa quam litterae pariunt nobilitate conspicuus Joannes Hieronymus Gradonicus can. reg. Brixiae sacrae auctor laudatissimus. Constituerat ille absolutae a se pontificum Brixianorum seriei 28 cod. ms. qui in archivo ecclesiae illius custodiuntur Elenchum adjicere; sed mutato postea consilio eruditis spe sua exclusis certe dolendo, intra unius codicis recensionem substitit, qui Bonizonis nostri decretale continet. Sed ipsum potius, cui ante oculos et in genibus codex ille fuit narrantem audiamus 29 . « Placet doctis Brixianis spartam hanc exornandam relinquere, et in unius tantum codicis descriptione aliquantisper immorari. Conscriptus is est saeculo XI. Titulum praefert ora secundae paginae, qui sic se habet: Bonizonis episcopi de sanctorum Patrum authenticis canonibus ad Gregorium presbyterum. »
 
 
-[0798A] {#pl.150.0798a}
+[798A] {#pl.150.798a}
 Post brevem postea de Bonizone et ejus lucubrationibus ac libris notitiam, porro ita prosequitur vir doctissimus: « At ex his nullus illo praestantior cujus ex Brixiano archivo nunc damus descriptionem, sive res attendas quas complectitur, sive raritatem codicis et praestantiam consideres. Alterius enim solum occurrit mentio in Vindobonensis bibliothecae commentariis, quem rarissimum fortasse etiam unicum appellat loco citato Oudinus (t. II, p. 737) . Accedit illum mancum esse, cum septem duntaxat contineat libros, decem vero Brixianus. Prima charta cum desideretur, libri etiam primi initium deest, reliquorum vero initia sunt haec:
 
 
-[0798B] {#pl.150.0798b}
+[798B] {#pl.150.798b}
 « Incipit liber secundus. Quod ante sit docendus omnis quam baptizandus: et quid sit baptismus: et quibus modis fiat: et a quo sumpsit exordium.
 Incipit liber tertius. Clemens episcopo Jacobo in his civitatibus apostolorum princeps primates instituisse ubi primitus archiflamines, etc.
 Incipit liber quartus: Scripturus de excellentia Romanae Ecclesiae et de privilegiis ad ejusdem Ecclesiae episcopos pertinentibus, etc.
 
 
-[0798C] {#pl.150.0798c}
+[798C] {#pl.150.798c}
 Incipit liber quintus: Superioribus tribus libellis, qualis debeat eligi episcopus . . . superest nunc de secundi ordinis sacerdotibus et diaconibus caeterisque ordinibus, prout Deus concesserit, enarrare, et primum ab ordinatione ordiamur, etc.
 Incipit liber sextus: Monachorum quatuor esse genera, beato Benedicto referente, cognovimus, etc.
 Incipit liber septimus: Scripturas de regibus et judicibus, et de his qui in laicali ordine sunt constituti, operae pretium visum est, etc.
 Incipit liber octavus: Quia vero superiori libro de praelatis in laicalique ordine positis . . . Superest nunc in ulteriori libro qualiter subditi vitam debeant instituere, breviter indagare.
 
 
-[0798D] {#pl.150.0798d}
+[798D] {#pl.150.798d}
 Incipit liber nonus: Liber iste medicinalis inscribitur, eo quod aegrotantium varia continet medicamenta animarum.
 Incipit liber decimus: Superiori libro dixisse me memini . . . operae pretium visum est mihi auctoritates et exempla SS. Patrum compendiose colligere et judicia de criminibus qualiter judicavere, huic libello inserere. »
 Ex quibus omnibus non male concludit vir clarissimus plurimum praestare Vindobonensi codici hunc Brixianum.
 Primus ejus operis mentionem fecisse videtur Anonymus Mellicensis superius a nobis adductus, qui ab uno opere Bonizonem videtur novisse. Post Lambeccii vero recensionem « Brixiani codicis notitiam (pergimus in verbis Gradenigi) primus vulgavit in supplementis ad Labbaeanam conciliorum editionem Dominicus Mansius (tom. II, in Praef. ad append., p. 3) , quem de pretiosi codicis inventione reddideramus certiorem. Cl. abbas Trombellius a nobis laudatus eum codicem cum nobiscum ante aliquot annos in citato archivo vidisset, provinciam suscepit in lucem emittendi, obtenta in eum finem illius exscribendi ab illustriss. ac rev. canonicis facultate. »
 
 
-[0799A] {#pl.150.0799a}
+[799A] {#pl.150.799a}
 Optandum sane reverendissimum hodie congregationis S. Salvatoris abbatem generalem, et tot ingenii atque doctrinae eximiae monumentis insignem Joannem Chrysostomum Trombellium, ab ea spe nos non deturbare ob mendosissimum et acephalum codicem Brixiensem, quem obiter inspectum officiose nimis commendaverant alii. Maxime cum spes nondum decollarit ea quae vel hiant vel deficiunt e Vindobonensi, resarciendi, emendandi et redintegrandi. In catalogo ipso cod. Brixiensium Gradonico referente ita recensetur: « Bonizonis episcopi, etc., etc. Collectio canonum est anno 1100 vix elapso, confecta (imo decennio ante et amplius diem suum jam obierat Bonizo) opus ineditum est. Prima pagina desideratur aliaeque nonnullae nonnullis in locis. »
 
 ### IV. Epitome historiae pontificum Romanorum.
 
 
-[0799B] {#pl.150.0799b}
+[799B] {#pl.150.799b}
 IV. Epitome historiae pontificum Romanorum.
 
 
-[0799C] {#pl.150.0799c}
+[799C] {#pl.150.799c}
 Exhibet illam idem ille codex Vindobonensis modo memoratus, qui Bonizonis decretale continet, « cui Prooemii loco praefixa est (sunt verba Lambeccii [loc. cit., p. 797] a S. Petro apostolorum principe usque ad papam Urbanum II, qui die XII Martii anni 1138 electus est. Titulus jam memoratae epitomes hic est: Chronica Romanorum pontificum edita a Bonithone Sutrino episcopo, viro per omnia doctissimo. »
 Illustris Muratorius, quem nihil fugit quod rebus Italiae illustrandis quoque modo faceret, cum Lambecciana haec legeret, nullum non lapidem movit, ut monumentum hoc publici juris faceret, uti ipse testatur his verbis: 30 « cujus postremi libri ( epitomes historiae pontificum Romanorum ), cum ego summopere avidus forem, intellexi tandem nihil aliud illic exhiberi, nisi merum brevem catalogum Romanorum pontificum, quales multos habemus, proptereaque ab eo ultra mihi procurando abstinui. »
 
 
-[0799D] {#pl.150.0799d}
+[799D] {#pl.150.799d}
 Postrema verba hujus epitomes haec sunt: « Hucusque incipiens a beato Petro apostolorum principe usque ad nostra tempora Romanorum pontificum acta compendiose digessimus, superest nunc ut de privilegiis ad Romanum pontificem pertinentibus, et de praerogativa ipsius sedis, non profuse sed succincte, Dei juvante gratia, disseramus. » Post quam velut prosphonesin ad decretale suum, de quo superius egimus, progreditur.
 
 
-[0800A] {#pl.150.0800a}
+[800A] {#pl.150.800a}
 Casimirus Oudinus, qui primus a Lambeccio, et ex illo potissimum Bonizonem scriptoribus Historiae ecclesiasticae inseruit, alium ejusdem epitomes codicem ms. ex Thoma Smito catalogi cod. mss. Cottonianae memorat 31 his verbis: « Exstat aliud ms. exemplar hujus operis in Cottoniana Angliae bibliotheca sub effigie Julii littera A, cod. VII, num. II, his verbis: Chronica Romanorum pontificum edita a Bonithone Sutrino episcopo, viro doctissimo, usque ad Urbanum II, ut habet titulus: Hujus Romani pontificis acta, auctor intime se scripsisse dicit: » Haec ibi, ubi tamen fallitur vir doctissimus, dum existimat Martinum Polonum, dum Bonizonem De gestis pontificum allegat, hanc epitomen prae oculis habuisse, cum constet librum ad Amicum, qui vere hunc titulum gestorum implet, designare voluisse.
 
 ### V. Contra Hugonem schismaticum libellus.
 
 
-[0800B] {#pl.150.0800b}
+[800B] {#pl.150.800b}
 V. Contra Hugonem schismaticum libellus.
 Eum librum, qui Urbani II initia comprehendebat, hodie aut exspectare jubemur latentem aut deplorare deperditum. Meminit ejus ipse Bonizo duobus in locis, semel in opusculo De sacramentis Ecclesiae, quod Muratorius in lucem protraxit, his verbis: « Qualiter vero primus sit (S. Clemens papa) per electionem Petri, et tertius in gradu, si quis gnarus esse voluerit, legat Librum, quem scripsi in Hugonem schismaticum, et ibi inveniet ad plenum dilucidatum 32 . » Et denuo atque copiosius in peroratione epitomes pontificiae Historiae de qua modo, sequentem in modum (apud Lambeccium, l. c. ): Urbani vero pontificis acta, et de ejus victoria, si quis scire voluerit, legat librum quem scripsi in Hugonem schismaticum, et ibi inveniet ad plenum dilucidata.
 
 
-[0800C] {#pl.150.0800c}
+[800C] {#pl.150.800c}
 De Hugone Candido cardinali, qui et Alexandro II apud Agnetem nostram augustam Henrici IV matrem fluctus excitavit, et postea Gregorio VII in gratiam Henrici filii maxime adversatus est, temporum illorum scriptores, pro partium quisque studio plurima memorant. Ipse Bonizo in rebus Alexandri II prolixam mentionem facit, sed uberiorem multo haud dubie in eo scripto, quo hodie caremus, fecerat, quod ipsum forte cum deplorata jamjam auctoris nostri scripta caput proferant, bono eventu emerget.
 
 
-[0800D] {#pl.150.0800d}
+[800D] {#pl.150.800d}
 Ant. Pagius Criticae Historico-Chronologicae in Annal. Baronii t. IV, ad ann. 1044, p. 166 b, cui viro a se sagaci, nasum criticum praeterea finxit, prodigium eruditionis Longueryus, ita de Hugone, occasione hujus ipsius opusculi: « Inscriptus fuit in Hugonem schismaticum, hoc est contra Hugonem cognomento Candidum, cardinalem presbyterum T. S. Clementis, qui anno 1061 post obitum Nicolai papae caput et antesignanus fuit eorum qui novum pontificem Romanum non nisi consulto et consentiente imp. Henrico IV creandum esse contenderunt. »
 
 ### VI. Liber ad Amicum.
 
 
-[0801A] {#pl.150.0801a}
+[801A] {#pl.150.801a}
 VI. Liber ad Amicum.
 Ita eum indigitat ipse Bonizo in fine epitomes Historiae pontificiae, canonum collectioni a se susceptae, in codice Vindobonensi praefixae. Est autem opus istud insigne, ipsum illud quod ex membranis Boicis, novem libros complexis, modo in lucem protrahimus. Argumentum breviter ita adumbravit Bonizo: « Caeterum si quis de Theophilacto Tusculano, qualiter Joanni sacerdoti vendidit papatum, et quomodo uno eodemque tempore Theophylactus et Gregorius et Sylvester Romanum non regebant, sed vastabant pontificatum, et qualiter Henricus rex, Conradi filius, Romanam Ecclesiam a talibus pastibus liberavit, gnarus esse voluerit, legat librum quem dictavi, qui inscribitur Ad Amicum; et ibi inveniet haec ordinabiliter esse digesta. Inveniet autem, et ibi papa Clemens electus qualiter sit, qualiterve Henricus rex imperator ab eodem ordinatus sit, et de Damaso ejus successore quot in papatu duxerit dies, et de praeclaro Leone, quid in papatu egerit, qualiterve vitam finierit, et de Victore ejus successore quid egerit, aut quid ejus temporibus novum evenerit; et de Stephano Godefridi ducis germano, et qualiter ejus temporibus Patarea apud Mediolanum exorta est; et de Nicolao papa et de lite quam habuit cum Benedicto invasore, et quid egerit in papatu, et de Alexandro papa, et de lite quam habuit cum Cadolo Parmense et de ejus victoria, et quid egerit in papatu et de ejus fine, et de septimo Gregorio et de ejus electione, et de vita ejus et moribus, et qualiter ad altare Domini in nativitate a Centio viro crudeli captus sit, et eo die Dei gratia liberatus, et de Werra quam sustinuit ab Henrico imperatore, et de controversia, quam habuit cum Wiberto, et de aerumnis, quas sustinuit, et de obsidione civitatis et sua, et qualiter a Rotberto Romanorum duce sit liberatus, et qualiter beato fine quieverit, aptissime declarata. » Haec Bonizo, quae verba exinde deprompta exacte repetit Baroniani operis insignis commentator Pagius, et more suo insertis notis illustrat ( loc. cit. ), ad quas lectorem remittere placet; quantum autem pretium statuerit ille ipse monumentorum historiae ecclesiasticae probus aestimator, ex verbis quibus jacturam ejus deplorat facile colligimus. « Profecto, exclamat ille, periisse opus, quod annalibus ecclesiasticis maximam lucem effudisset summopere dolendum. Haec tamen sufficiunt ad declarandum quantum is de rebus hoc tempore Romae gestis edoctus fuerit. »
 
 
-[0801D] {#pl.150.0801d}
+[801D] {#pl.150.801d}
 Plenius id praestabit opus ipsum, quod eruditorum oculis subductum et longa oblivione memoria ipsorum exemptum, parum abfuit quin ipso fere in portu naufragium faceret. E bibliotheca enim Boica, ubi latebat et fallebat ignotus codex, in hominis privati bibliothecam (superfluam luxus et potentiae supellectilem) traductus, a morte ejus, in angulo quodam familiae herciscundae commodum tempus, donec ad bractearios iret, praestolabatur, dum manum ducente Minerva in eum incidit vir reverendus et gravioribus aeque ac amoenioribus litteris, pro natalium et instituti dignitate instructissimus Joannes Edelweckius clericor. reg. D. Cajetani apud nos degentium tum praepositus, qui profugum aut raptum familiae restituit.
 
 
-[0802A] {#pl.150.0802a}
+[802A] {#pl.150.802a}
 Codex ipse membranaceus est in quarta quam vocant forma eaque minore et vere quadrata. In Bavaricam ex Schedeliana transiit, toties a nobis memorata. Antiquioris domini nullum ibi vestigium, in postico assere in schedula agglutinata, charactere quem vocant monastico legitur: Libellus Boni Thonis, et est Chronica a Constantino usque, etc.
 
 
-[0802B] {#pl.150.0802b}
+[802B] {#pl.150.802b}
 In antico vero forinsecus: Historia Bonithonis Sutriens. episc. de persecutione Ecclesiae. Adjecta nota veteri bibliothecae Stat. VII, num. LIV A, qui ordo, bibliotheca ex arce Taufkirchensi monachium ab Alberto translata, postea immutatus, codicibus adhuc haeret illitus. Hodie inter cod. ms. Lat. num. DCXVIII signatus est. Ipse codex characterem saeculi duodecimi ita graphice refert, ut paradigmatis loco rei diplomaticae tyronibus esse possit: litterae capitales hodie rubent, sed in quibus vestigia argenti, quo inductae fuerant, adhuc manifesta. De opere ipso nihil est quod ante dictis adjiciam. Testem temporum illorum novum produco, an et veritatis? ii arbitrantur qui veterum elogia, cum recenter repertis testimoniis conferent. Notas non adjeci idque consulto ne mihi coquos iniquiores redderem quam convivas, et quae summa consilii fuit, propter jusculum, piscem perdere nolui: recentem praebui, alii condiant. Rerum Boicarum scriptoribus inseri a me Bonizonem, si qui erunt qui vitilitigent, eos quidem dignos non habeo adversus quos maximorum virorum (quod possim) exemplo me tuear; mihi certe auctor, hactenus deploratus, qui non Germanicas solum res, verum Boicas quoque plurimis in locis illustraret, si alia omnia desint (quo abunde tamen supersunt) dignissimus visus est, qui prima quaque non data tantum verum etiam arrepta occasione ederetur; quod ea contineat, « quae qui legat, non multum desideret contextam historiam illorum temporum; sic enim omnia de studiis principum, vitiis ducum, mutationibus reipublicae perscripta sunt, ut nihil in iis non appareat ( Nepos de epist. Ciceronis ad Atticum ).
 
 
-[150] {#pl.150.150}
+[150] {#pl.150.150.2}
 In ejus nomine mirum, quantum varient auctores. Putes in tenebris micare, Martino Polono Bonisius, anonymo Mellicensi Ponizus, Ptolomaeo Lucensi Bonzo, Bertholdo Const. Bonizo, aliis Bonitho, Bonizus, Benizus, Bobinus, etc. Lambeccius, non malus etymologiarum arbiter, Bonizo (quod ille verum ejus et genuinum nomen ex Bertholdo Constantiensi agnoscit) diminutivum, inquit, a nomine proprio Bonus est, quemadmodum Domnizo a Domnus, Gunzo a Guntherus, Erizo, ab Ericus, et alia ejus generis. Baronius Suriusque Gualbertum perperam vocant observante Lambeccio, et his ducibus error hodie invaluit, patris nomen, Joanni filio tribuendi. Comment. de Aug Caes. bibl. Vindob. lib. II. cap. 8, p. m. 787. In recensione cod. ms. ex Arce Ambrasiana ad Caesaream bibliothecam delatorum Cod. LXXXV. Italiae mediae Antiquitat. t. II, fol. 955, dissert. 131. Italiae sacrae t. I, edit. secundae. Chron. Farvense apud Murator., t. II, p. II Rer. Ital. Annali d' Italia, t. VII, p. m. 274; et Interpr. Germ., p. m. 441. T. III in archiep. Pisan., n. 39, col. 420 P. m. 452, t. VI, not. d. T. XI Annal. ad annum 1086, p. 58. L. c. in episc. Sutriens. add. XX, col. 1275. In qua nihil ei, praeter nomen mariti, displicuit. Ughellus loco mox citato. Ob Ecclesiae Romanae defensionem de Sutrina cathedra depulsus est, postque VARIA DURAQUE EXSILIA, etc. De sancti titulo postea videbimus. Ejectus ergo primum urbe, in vicina demum occisus est. Burgum autem S. Domnini, inter Parmam Placentiamque viae Aemilia situm nomen a S. Domnino traxit, qui saeviente Maximiliano martyrii palmam ibi nactus, uti id pluribus docet Ughellus Ital. sacrae tom. II, p. 62. Crit. Baron., t. IV, ad ann. 1057, IX et seq. T. XI Rer. Ital,, cap. 150, Manipuli florum. Singularités littéraires, t. I, nombre XIII, p. m. 310-313. In adnot. de praetermissis die XIV Julii, quo loco de typographi errore Junium pro Julio ponentis, me monuit cl. Amortus, et per me alios. Cap. 112, p. m. 489, ad calcem ejusdem Bibliothecae Benedicto-Maurianae. In dissert. de cod. ms. Ambrasiano LXXXV. In recens, cod. CCLIV, in quarto majori, qui Martini Poloni Chronicum continet, p. 872 seq. Retulit ante nos Oudinus t. II Commentar. De scriptor. ecclesiast. col. m. 739, seq. De hoc Tychonio natione Afro ad Gennadium lib. De scriptoribus eccles., cap. 18, et auctores ibidem citatos in Auberti Miraei Scholio remittit Lambeccius jectorem. De ipso vero Donatistae hujus scripto, saepius jam edito plura habet cl. Schoetgenius, l. XIX bibliothecae Fabricii mediae et infimae Latinitatis, p. m. 764. Lutet. Paris. 1724, in-4 p. m. 13.--1685, Aprili in descriptione Ambrosianae Mediolanensis. T. III, p. m. 599, seq. dissert. XXXVII, de Hospitalibus peregrinorum, infirmorum, infantium expositorum, etc. Pleniorem multo inter Brixianae Ecclesiae codices ms. latentem mox indicabimus. Est autem Vindobonensis ille membranaceus in-folio minori seu quarto majori, et quantum ex scriptura aliisque circumstantiis judicare licet, non multum post Bonizonis mortem exaratus, ut verba sunt Lambeccii. Brixiae 1755, ex typogr. Joh. Bapt. Bossini in 4 maj. In appendice de cod. ms. memorat, p. m. 443. Antiq. Italiae Medii aevi dissert. XXXVII, col. 599. t. III. T. II, p. 744, 745, ubi mentio catalogi hujus anno 1696, Oxonii in fol. editi, p. 2. Libello de sacramentis, apud Murat. I, c. p. 602.

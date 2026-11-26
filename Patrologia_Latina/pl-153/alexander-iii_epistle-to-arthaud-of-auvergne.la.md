@@ -1,17 +1,17 @@
 ---
-id: pl.153.274
-sigla: pl.153.epistle-to-arthaud-of-auvergne
+id: pl.153.274.la
+work: pl.153.274
 title: "Epistle to Arthaud of Auvergne"
-work: "Epistle to Arthaud of Auvergne"
 creator: "Alexander III"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 153"
+authority-type: father
+edition: "PL 153"
 columns: "153"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/274.xml)"
 status: current
-anchors: "sigla.reference — {#pl.153.colN}"
+anchors: "migne-column — {#pl.153.colN}"
 ---
 
 # Epistle to Arthaud of Auvergne
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.153.colN}"
 **Author**: Alexander III  
 **Series**: PL 153  
 **Columns**: 153  
-
 [153] {#pl.153.153}
 Epistola ad Arthaudum Alveriae
 EPISTOLA ALEXANDRI PAPAE III Ad Arthaudum priorem Alveriae, de schismate illius temporis.(Ex Archivo domus Alveriae, ordinis Carthusiensis.)

@@ -1,17 +1,17 @@
 ---
-id: pl.121.107
-sigla: pl.121.letter-to-nicholas
+id: pl.121.107.la
+work: pl.121.107
 title: "Letter to Nicholas"
-work: "Letter to Nicholas"
 creator: "Adventius of Metz"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 121"
+authority-type: father
+edition: "PL 121"
 columns: "121–1148A"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/107.xml)"
 status: current
-anchors: "sigla.reference — {#pl.121.colN}"
+anchors: "migne-column — {#pl.121.colN}"
 ---
 
 # Letter to Nicholas
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.121.colN}"
 **Author**: Adventius of Metz  
 **Series**: PL 121  
 **Columns**: 121–1148A  
-
 [121] {#pl.121.121}
 Epistola ad Nicolaum
 EPISTOLA EJUSDEM AD NICOLAUM PP. Mittit professionem suam, qua purgans se de causa Lotharii, acquiescere se atque obsequi docet statutis a pontifice in synodo Romana; proinde veniam et pacem implorat. (Apud Mansi, Conc., tom. XV.)

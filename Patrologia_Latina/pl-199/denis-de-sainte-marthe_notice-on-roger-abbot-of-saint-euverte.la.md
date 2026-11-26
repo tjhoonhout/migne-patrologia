@@ -1,17 +1,17 @@
 ---
-id: pl.199.8134
-sigla: pl.199.notice-on-roger-abbot-of-saint-euverte
+id: pl.199.8134.la
+work: pl.199.8134
 title: "Notice on Roger, Abbot of Saint-Euverte"
-work: "Notice on Roger, Abbot of Saint-Euverte"
 creator: "Denis de Sainte-Marthe"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 199"
+authority-type: father
+edition: "PL 199"
 columns: "199"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/8134.xml)"
 status: current
-anchors: "sigla.reference — {#pl.199.colN}"
+anchors: "migne-column — {#pl.199.colN}"
 ---
 
 # Notice on Roger, Abbot of Saint-Euverte
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.199.colN}"
 **Author**: Denis de Sainte-Marthe  
 **Series**: PL 199  
 **Columns**: 199  
-
 [199] {#pl.199.199}
 Notitia
 NOTITIA( Gall. Christ. nov., tom. VIII, col. 1575.)

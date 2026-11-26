@@ -1,17 +1,17 @@
 ---
-id: pg.111.2159
-sigla: pg.111.life-of-saint-clement-bishop-of-the-bulgarians-commentary-on
+id: pg.111.2159.grc
+work: pg.111.2159
 title: "Life of Saint Clement, Bishop of the Bulgarians; Commentary on Paradise (Vita Sancti Clementis Bulgarorum Episcopi. Commentaria de Paradiso)"
-work: "Life of Saint Clement, Bishop of the Bulgarians; Commentary on Paradise (Vita Sancti Clementis Bulgarorum Episcopi. Commentaria de Paradiso)"
 creator: "Leo the Grammarian"
 language: grc
 original-language: yes
-authority-type: patristic
-volume: "PG 111"
+authority-type: father
+edition: "PG 111"
 columns: "479–519"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Graeca (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pg/2159.xml)"
 status: current
-anchors: "sigla.reference — {#pg.111.colN}"
+anchors: "migne-column — {#pg.111.colN}"
 ---
 
 # Life of Saint Clement, Bishop of the Bulgarians; Commentary on Paradise (Vita Sancti Clementis Bulgarorum Episcopi. Commentaria de Paradiso)
@@ -19,10 +19,9 @@ anchors: "sigla.reference — {#pg.111.colN}"
 **Author**: Leo the Grammarian  
 **Series**: PG 111  
 **Columns**: 479–519  
-
 [479] {#pg.111.479}
 Ἡ δὲ μήτηρ · καὶ μὴ δράμῃ τὸ θαῦμα τὰς ἀκοὰς, ἀλλὰ προσεκτέον, εἰρήσεται γὰρ ἤδη τὸ χαριέστατον.
-Ἡ γοῦν μήτηρ οἷα πάντως ἀλγήσασα, καὶ τῷ φιλτάτῳ βοηθῆσαι προθυμουμένη· ὢ καινοῦ πράγματος, ὢ θαύματος ἀποῤῥήτου· οὐκέτι ἄχειρ, οὐδὲ ἄπους ἦν ὡς τὸ πρότερον, ἀλλὰ καὶ λίαν ἐνεργὸς ἐδείκνυτο πρὸς ἀμφότερα· τοῖς τε γὰρ ποσὶν ἤλατο, καὶ ταῖς χερσὶν ὑπερεῖδε, καὶ διανίστη τὸν παῖδα, σώφρονα καὶ αὐτὸν ἤδη, καὶ τοῦ δεινῶς θλίβοντος ἐλεύθερον δαιμονίου. Οὕτω μεγάλης καὶ διπλῆς χάριτος ἡ γυνὴ, μιᾶς ὥρας ἀπολαύσασα παραδόξως, οὐκ εἶχεν ὅ τι καὶ γένοιτο, ἡδονῇ καὶ θαύματι νικωμένη, οὐδέ τινα προσαγαγεῖν εἶχε  τοιαύτης χάριτος ἀμοιβήν. Διὸ τῶν ἄλλων ἀπογνοῦσα, οἴκοθεν καὶ παρ' ἑαυτῆς ἀπεδίδου.
+Ἡ γοῦν μήτηρ οἷα πάντως ἀλγήσασα, καὶ τῷ φιλτάτῳ βοηθῆσαι προθυμουμένη· ὢ καινοῦ πράγματος, ὢ θαύματος ἀποῤῥήτου· οὐκέτι ἄχειρ, οὐδὲ ἄπους ἦν ὡς τὸ πρότερον, ἀλλὰ καὶ λίαν ἐνεργὸς ἐδείκνυτο πρὸς ἀμφότερα· τοῖς τε γὰρ ποσὶν ἤλατο, καὶ ταῖς χερσὶν ὑπερεῖδε, καὶ διανίστη τὸν παῖδα, σώφρονα καὶ αὐτὸν ἤδη, καὶ τοῦ δεινῶς θλίβοντος ἐλεύθερον δαιμονίου. Οὕτω μεγάλης καὶ διπλῆς χάριτος ἡ γυνὴ, μιᾶς ὥρας ἀπολαύσασα παραδόξως, οὐκ εἶχεν ὅ τι καὶ γένοιτο, ἡδονῇ καὶ θαύματι νικωμένη, οὐδέ τινα προσαγαγεῖν εἶχε τοιαύτης χάριτος ἀμοιβήν. Διὸ τῶν ἄλλων ἀπογνοῦσα, οἴκοθεν καὶ παρ' ἑαυτῆς ἀπεδίδου.
 
 ### NOTITIA. (Ex Eusebio Renaudotio in adnotatione ad Liturgiam Mosis Bar-Cephæ.)
 

@@ -1,17 +1,17 @@
 ---
-id: pl.196.7967
-sigla: pl.196.on-the-difference-between-the-sacrifice-of-abraham-and-the-s
+id: pl.196.7967.la
+work: pl.196.7967
 title: "On the Difference Between the Sacrifice of Abraham and the Sacrifice of the Blessed Virgin"
-work: "On the Difference Between the Sacrifice of Abraham and the Sacrifice of the Blessed Virgin"
 creator: "Richard of Saint Victor"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 196"
+authority-type: father
+edition: "PL 196"
 columns: "196–1058B"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7967.xml)"
 status: current
-anchors: "sigla.reference — {#pl.196.colN}"
+anchors: "migne-column — {#pl.196.colN}"
 ---
 
 # On the Difference Between the Sacrifice of Abraham and the Sacrifice of the Blessed Virgin
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.196.colN}"
 **Author**: Richard of Saint Victor  
 **Series**: PL 196  
 **Columns**: 196–1058B  
-
 [196] {#pl.196.196}
 De differentia sacrificii Abrahae a sacrificio B. Mariae Virginis
 DE DIFFERENTIA SACRIFICII ABRAHAE A SACRIFICIO BEATAE MARIAE VIRGINIS.

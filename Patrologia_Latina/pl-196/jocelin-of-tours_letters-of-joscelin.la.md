@@ -1,17 +1,17 @@
 ---
-id: pl.196.6221
-sigla: pl.196.letters-of-joscelin
+id: pl.196.6221.la
+work: pl.196.6221
 title: "Letters of Joscelin"
-work: "Letters of Joscelin"
 creator: "Jocelin of Tours"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 196"
+authority-type: father
+edition: "PL 196"
 columns: "196–1538A"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6221.xml)"
 status: current
-anchors: "sigla.reference — {#pl.196.colN}"
+anchors: "migne-column — {#pl.196.colN}"
 ---
 
 # Letters of Joscelin
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.196.colN}"
 **Author**: Jocelin of Tours  
 **Series**: PL 196  
 **Columns**: 196–1538A  
-
 [196] {#pl.196.196}
 Epistolae Joscelini
 JOSCELINI EPISTOLAE(DUCHESNE, Script. rer. Franc, IV, 640.)

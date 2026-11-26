@@ -1,17 +1,17 @@
 ---
-id: pl.148.3116
-sigla: pl.148.a-useful-debate-between-two-people-concerning-the-incontinen
+id: pl.148.3116.la
+work: pl.148.3116
 title: "A Useful Debate Between Two People Concerning the Incontinence of Priests"
-work: "A Useful Debate Between Two People Concerning the Incontinence of Priests"
 creator: "Bernold of Constance; Alboinus"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 148"
+authority-type: father
+edition: "PL 148"
 columns: "148"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3116.xml)"
 status: current
-anchors: "sigla.reference — {#pl.148.colN}"
+anchors: "migne-column — {#pl.148.colN}"
 ---
 
 # A Useful Debate Between Two People Concerning the Incontinence of Priests
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.148.colN}"
 **Author**: Bernold of Constance; Alboinus  
 **Series**: PL 148  
 **Columns**: 148  
-
 [148] {#pl.148.148}
 Utilis altercatio duorum de incontentia sacerdotum
 INCIPIT UTILIS ALTERCATIO DUORUM SUPER QUODAM CAPITULO, DE INCONTINENTIA SACERDOTUM.
@@ -345,5 +344,5 @@ Ne sit inter nos zelus et contentio, propheticum sonat cum Apostolo (I Cor. III)
 Finis disceptationis de continentia clericorum.
 
 
-[148] {#pl.148.148}
+[148] {#pl.148.148.2}
 Vide concilium Africanum sub Bonifacio I et Coelest. I pontif. can. 37, dist. 32, c. 13. Placuit. Vide etiam dist. 83, c. 4. Cum de quorundam. Ubi verba hujus can. aliter paulum habent, sicut et in conc. recens editis: sensus est alioqui concors. Ruffini ad Eusebium appendicem intelligit. In marg. cod. haec verba adjecta sunt: Nota quod in emendatiorib. exemplarib. non diaconos, sed subdiaconos leguntur. Et sic legendum. Sic enim habetur, lib. I, ep. 42 ad Petrum subdiaconum Siciliae. Decreto de apocryphis Scripturis; epistolarum decretal., Rom. edit. tom. I, pag. 416 et seq. et apud Grat. Vide praefationem Cassiodori in Tripartitam. Fideliter vertit Epiphanius. Fabulae de Paphnutio auctores sunt Sozomenus, lib. I, cap. 22; et Socrates, lib. I, cap. 8, duo ex tribus ex quorum dictis Historia Tripartita consarcinata est. De Alboino, qualis fuerit, diximus supra, in praefat. ad haec opuscula. Calebat nimirum eo spiritu quo hodierni sectarii, sed mentem mutasse videtur, ut apparet ex ultima epistola, et ex principio Apologetici Bernaldi pro decretis Gregorii VII. De hac tota controversia lege Bellarminum, lib. de Clericis, praesertim cap. 20, ubi ex instituto fabulam de Paphnutio refellit. Exordium mendosum et intricatum, simile toti epistolae. Locus, ut videtur, mendosus. Videtur aliquid deesse. Ruffinus transtulit In assertione fidei, quae invenitur post canones Toletanae I synodi. Vivebat ergo adhuc Gregorius VII quando Bernaldus hanc epistolam scripsit. Scripsit ergo hanc epist. Bernaldus anno 1076. De hoc episcopo Spirensi Bernaldus noster in suo chronico anno 1075. Nomen huic episcopo erat Henricus Vide de hoc Romano Concilio, tomo III. Conc., et Baron. tomo XI, anno Christi 1075. Haec Germanica verba claudunt epistolam in cod. manuscripto.

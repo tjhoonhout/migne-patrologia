@@ -1,17 +1,17 @@
 ---
-id: pl.133.3217
-sigla: pl.133.testament
+id: pl.133.3217.la
+work: pl.133.3217
 title: "Testament"
-work: "Testament"
 creator: "Berno of Cluny"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 133"
+authority-type: father
+edition: "PL 133"
 columns: "133"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3217.xml)"
 status: current
-anchors: "sigla.reference — {#pl.133.colN}"
+anchors: "migne-column — {#pl.133.colN}"
 ---
 
 # Testament
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.133.colN}"
 **Author**: Berno of Cluny  
 **Series**: PL 133  
 **Columns**: 133  
-
 [133] {#pl.133.133}
 Testamentum
 VI. TESTAMENTUM DOMNI BERNONIS ABBATIS Cui primo fuit commissum regimen monasterii Cluniacensis per Guillelmum Pium, fundatorem dicti monasterii. (Anno 926.)(Bibliotheca Cluniacensis, pag, 9.)

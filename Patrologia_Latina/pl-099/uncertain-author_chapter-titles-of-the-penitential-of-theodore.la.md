@@ -1,17 +1,17 @@
 ---
-id: pl.099.1958
-sigla: pl.99.chapter-titles-of-the-penitential-of-theodore
+id: pl.099.1958.la
+work: pl.099.1958
 title: "Chapter Titles of the Penitential of Theodore"
-work: "Chapter Titles of the Penitential of Theodore"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 99"
+authority-type: father
+edition: "PL 99"
 columns: "99"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1958.xml)"
 status: current
-anchors: "sigla.reference — {#pl.99.colN}"
+anchors: "migne-column — {#pl.99.colN}"
 ---
 
 # Chapter Titles of the Penitential of Theodore
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.99.colN}"
 **Author**: Uncertain author  
 **Series**: PL 99  
 **Columns**: 99  
-
 [99] {#pl.99.99}
 Tituli capitum Poenitentialis Theodori
 TITULI CAPITUM LIBRI POENITENTIALIS THEODORI Quos Henricus Spelman edidit in Concil. Anglican. tom. I.

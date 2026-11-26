@@ -1,127 +1,126 @@
 ---
-id: pl.068.512
-sigla: pl.68.letter-to-florian
+id: pl.068.512.la
+work: pl.068.512
 title: "Letter to Florian"
-work: "Letter to Florian"
 creator: "Arator"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 68"
-columns: "68–0072B"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 68"
+columns: "68–72B"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/512.xml)"
 status: current
-anchors: "sigla.reference — {#pl.68.colN}"
+anchors: "migne-column — {#pl.68.colN}"
 ---
 
 # Letter to Florian
 
 **Author**: Arator  
 **Series**: PL 68  
-**Columns**: 68–0072B  
-
+**Columns**: 68–72B  
 [68] {#pl.68.68}
 Epistola ad Florianum
 ARATORIS SUBDIACONI EPISTOLA AD FLORIANUM
 
 
-[0063] {#pl.68.0063}
+[63] {#pl.68.63}
 1 1 Domino sancto ac venerabili 2 et in Christi gratia spiritaliter 3 erudito Floriano abbati, Arator subdiaconus S. 2 4 Qui meriti florem, maturis sensibus ortum, Nominis ore tui jam, Floriane, tenes; 5 Nam, primaevus adhuc, senibus documenta dedisti, E quibus in coelum vita pararet iter; 3 6 Ad carmen concurre meum, pedibusque labanti Porrige de placido saepe favore manum. 7 Jejuno sermone quidem, sed pinguia gesta Scripsimus, ac pelagi pondere gutta fluit. 8 Inter grandiloquos per mille volumina libros Maxima cum teneas, et breviora lege. Naturaeque modo, variam quam condidit Auctor, Concordent studiis celsa vel ima tuis. 9 Quae genuit tigres, quae nutrit terra leones, 4 Formicis, apibus praebuit ipsa sinum. Et si respicias, dispenset ut omnia rector, Ingenium mites, vim meruere truces. 10 Ipsaque continuum virtus infracta laborem Deserit, et varias quaerit habere vices. 11 Loricam solitus membris imponere miles, 20 Gymnasii gaudet nudus adire locum. 5 12 Et, qui ferratas acies atque agmina vincunt, Imbelles feriunt per sua tela feras. 13 Ergo gradum retinens, et prisca volumina linquens, Cede dies operi, quod pia causa juvet.
 
 
-[0063A] {#pl.68.0063a}
+[63A] {#pl.68.63a}
 Aratoris. ] Nomen ipsum Aratoris et aliis usurpatum. Nam Arator dux ab Ammiano memoratur, lib. XXVIII. [BARTHIUS], lib. XIII Advers., c. 20.--Locus Ammiani est cap. 2. Sed illic Valesius in aliis Oratorem legi monet. Festinavit vir summus in comment. majori ad Phaedr. IV, I, 8, qui Aratum appellat. Eodem tamen modo Vossius de Analog. III, 30, in fine.
 Subdiaconi. ] In Ecclesia veteri non diaconi solum, sed infimi ministrantium erant, quanquam in Actis apostolorum inferiores non memorentur, sed et diaconorum diaconi, hoc est subdiaconi. Talis in urbe Roma fuit Arator, cujus opusculum inscribitur: ARATORIS SUBDIACONI. In veteribus autem membranis quae apud me sunt, ita praenotatur: Domino sancto, venerabili et in Christi gratia spiritaliter erudito, Floriano abbati Arator subdiaconus. Mentio talis apud Sulpicium Severum, dialog. 3: Et post paulum ingreditur presbyter noster Etherius, cum Callipione diacono et Amatore subdiacono. Ex Aratoris titulo non debuit demere Theodorus Pulmannus, cujus codd. a nobis in Belgio empti sunt. Infra fortassis monebo, opportuniore loco, quis sit Calliopius; nunc hic virile nomen Sulpicio Severo restituendum existimo. Membranae ab eodem Pulmano collatae, quae ad nos redierunt, Calipiane, Calypione, atque aliter habent, unde firmatur Calliopium esse reducendum. [BARTHIUS], lib. II Advers., c. 2.--Graecum διάκονος de pedisequo est apud Aristoph. Avib. 73, de sacrorum ministra apud Antonin. Liberal. Metam. c. 29 generatim designat ministrum vino in conviviis fundendo. Ita Anacreon od. 4, vs. 6, ubi lonicumδιηκονείτω reposuit Barnesius, invito Baxtero, et Tollio in margine edit. quam servo. De ipsa voce conferatur Eisner. ad Lucae XVII, 8; et cum Latino ministrare, hoc sensu, contulit Cerda ad Virgil. Aen. VIII, 181. Segaar Observ. in Lucam, p. 167; inde repetenda inserviendi significatio. Porphyr. de Abstinent. animal. I, § 9, ἐξ ἀρχῆς τῶν τὰ πλήθη διακονησάντων: modo sana sit lectio, quam in διακομησάντων mutabat Reiskius et Rhoerius; ipse malim διαπονησάντων, lenius, si quid video. Inde vox apud Christianos transiit ad illos quibus pauperum cura, et in sanctioribus conviviis datum erat ministerium. Hoc exposuit Caveus in Vit. Stephani, p. 41, et Martinus in Observat. Miscell., vol. X, p. 237: inde diaconissae, de quibus nonnulla protuli in Miscell., p. 34. Praecipue tamen confer Gothofred. ad l. XXVII C. Theod., de Episcop. et Cl.; Van Hoven Antiquit. Evang., p. 67: Diaconium hinc ipsum diaconorum munus. Sulpic. Sever. Vit. Martin., c. 5: Tentavit autem idem Hilarius, imposito diaconii officio, sibi eum arctius implicare, et ministerio (ei) vinciri divino. Ita lege ex utroque cod. Traject.; qui vincire illic exhibent, decepti sunt a librariis, quibus pronomen omissum fraudi fuit. Id et alibi factum ostendi ad lib. II, de In jus voc., c. 8. Diaconorum socius Graecis est συνδιάκονος; Stephano id ex Clemente Alexandrino asseruit Joan. Henr. Maius Observ. sacr. IV, p. 207; est et apud Athanasium, Apol. ad Constantin., Opp. tom. I, p. 783 et 850. B. Minister diaconorum erat ὑποδιάκονος. Ita Ignatius in epistola, si modo ipsius sit, p. 88 ed. Voss. Praepositi hi fuerunt foribus custodiendis; altari praeterea inserviebant. Gothofred. ad l. XLIV C. Theod., de Episcop., et Tribbechovius Continuat. exercit. ad Baron., p. 165. Talis subdiaconus memoratur apud Reines. Inscript. Cl. XX, n. 57; ascribam Isidorum Orig. VII, 11, ut emendem: Hypodiaconi Graece, quos nos subdiaconos dicimus, qui ideo sic appellantur, quia subjacent praeceptis et officiis levitarum. Oblationes enim in templo Dei a fidelibus ipsi suscipiunt, et levitis superponendas altaribus deferunt. Ita locus legendus est ex antiquissimo cod. Groningano. Resecui quae in edit. Gothofr. intermedia leguntur. Ὑποδιακονέω, vox plerisque lexicis ignorata, exstat in columna Dianae; inscriptionem emendavit Cl. Paciaudius Monument. Peloponnens. vol. I, p. 8.--Praeterea in quibusdam editis vidi, subdiaconi, Romanae Ecclesiae cardinalis. Resecui illa, ex arbitrio editorum apposita, nec ulla codd. auctoritate munita. Nec videntur haec Aratoris aevo satis convenire. Caeteroquin diaconi cardinales erant qui peculiariter erant Romanae Ecclesiae astricti, unde sanctae sedis apostolicae diaconi dicuntur. Vid. Gothofr. ad l. VII C. Theod., de Susceptor., et Du Fresne Glossar. voce CARDINALIS.--Locus Sulpicii Severi, quem Barthius excitat, non eodem modo in codd. legitur. Traject. habet Calipione. In commentario inedito Wopkensius propensior est in Callipione, ex libris melioribus Giselini: additque Ausonium ejusdem nominis patruum deflesse Parent. 7.
 
 
-[0064B] {#pl.68.0064b}
+[64B] {#pl.68.64b}
 Domino. ] Ed. Antverp., Prologus Aratoris subdiaconi urbis Romae. Basil., Aratoris subdiaconi, Christiani poetae, ad Florianum abbatem, in sanctissima Apostolorum Acta, praefacio. Pleraeque simplicius: Arator subdiaconus Floriano abbati S. De quo inscribendi more vid. Socer meus dissert. de aetate Avian., c. 5. Adduxi haec, ut appareat quantum suo quisque ingenio indulserit, in hac ἐπιγραφῆ. In codd. inveni: Dno sco ac venerabili et in Xsti graa spiritaliter erudito [Cod. Moreti, praedito] Floriano abbati Arator subdiaconus. Addit Moreti Cod. salutem. Compositis hisce, illud praefixi, quod de more illius aevi verius videbatur. Caeterum ignorant hanc epistolam Vossiani tres.
 
 
-[0064C] {#pl.68.0064c}
+[64C] {#pl.68.64c}
 Spiritaliter. ] Spiritalis pro spiritualis . . . Prud. Stephan.: Et spiritali lacte pectus irriges. In Hymno: Et spiritalis unctio. FABRICIUS in comment., p. 125. Solus Moreti, Spiritualiter. Quid praeferas, flocci non interduim. Utrumque enim sacris Scriptoribus usitatum. Vid. Nolten. Antibarb. p. 732. Vorstius ad Sulpic. Sever., epist. 2, § 13; dial. 2, c. 10, ubi in Traject. est, spiritaliter sale condita; in Isidori cod. Groningano quantivis pretii inveni, lib. VI, c. 2, spiritalia regna; et deinde, certamina spiritalis pugnae: ubi male Gothofredus edidit specialis; lib. VI, c. ult., spiritalis effectus; VII, 3, spiritale signaculum; VII, 8, spiritaliter vidit. Emendes et hinc ex eodem cod. eumdem XI, l, spiritus autem vel pro spiritali natura: ubi Gothofredus itidem male, speciali.
 
 
-[0064D] {#pl.68.0064d}
+[64D] {#pl.68.64d}
 Floriano. ] Memorantur hoc nomine varii, in Prosopographia codicis Theodosiani, tom. VII, part. II, p. 56. Adde rescriptum Antonini Floriano in l. II, c. de Haered. vel act. vend., et Florianum praefectum praetorio in inscriptione l. IV, c. de Precib. imp. off. Glossae Moreti recte notant hunc imperante Justiniano vixisse. Non ausim definire utrum sit idem, de quo varia traduntur in Collectione histor. lib. III, c. 13, apud Canisium Thes. Eccles. tom. II, p. 193. Memoratur et Florianus in inscriptione epistolae apud Cassiod. I Var., 5.
 
 
-[0065A] {#pl.68.0065a}
+[65A] {#pl.68.65a}
 1. Florem. ] Perspicue alludit ad Floriani nomen, quod hujus aevi poetis familiare, nec minus Aratori. Vid. Fabricius comment. ad Poet. Christian., p. 24. Eodem modo in elegia ad Parthenium, in suo nomine elegantiam, si Dis placet, captavit: Et, quia nomen habes, quo te vocitamus, Arator, Non abstrusa tibi sit, sed aperta seges. Sulcavit Arator eadem elegantia Venant. Fortunat. Vit. Martin. init. Lepide Hieronymus in epist. ad Parthenium nomen Vigilantii, in quo ludebat, mutavit in Dormitantium. Vid. Sagittar. de Natalit. Martyr. c. 3, § 6. Cicero pro Rosc. Amer. 43: Venio nunc ad illud nomen aureum Chrysogoni. In nomine Hosii, ab ὅσιος, Athanasius, Apolog. ad Constantin., Opp. tom. I, p. 703. Ad similem formam pertinebit Lactantius de Mortib. Persecutor., c. 9. Ex conjectura Galei et Graevii: Tum demum furere coepit, et contemnere nomen. Diocles, sic enim ante imperium vocabatur: vulgo illic, contemnere omnia, unde ipse effingebam omina. Nunc sequor Heumannum, restituentem contemnere omnia, quia non est allusio ad Diocletiani nomen, cum ad Galerium verba pertineant usque ad Diocles. Similes vero allusiones poetis indignas esse recte judicavit Burmannus Secundus ad Lotich. V Eleg. 13, 17, ubi hinc recte, ob allusionem in nomine Acontii, epistolae Cydippes auctorem negat Ovidium, quod et fecit Stephanus Var. observ. in Horat, diatrib. 4, et Valckenaerius ad Euripid. Phoeniss. 639, qui tamen quibusdam in allusionibus venustatem inesse putat. Haud dubie, hac in allusione, Arator veteres secutus est, qui florem dixerunt de quovis homine eximio. Stratonis epigr. 39. Ἀντίοχον λιπαρῶν ἄνθιμον ἢϊθέων. Sic enim recte emendasse videtur Herelius in Klotzii Actis litterar., vol. II, p. 360. Agathias de imper. Justiniani II, p. 65, Damascium, aliosque appellat ἄκρον ἄωτον, sed, ut addit, κατὰ τὴν ποίησιν. De Latinis vid. Drakenb. ad Livium XXVIII, 35, 7.
 
 
-[0065C] {#pl.68.0065c}
+[65C] {#pl.68.65c}
 Ore. ] Multis millibus melior membranae aetate vix jam legendae lectio, nominis orbe, hoc est ambitu et complexu. [BARTHIUS], lib. XIII Advers. 20. Neque tamen ea scriptura placet, licet orbe pro ore in quibusdam edd. exstet etiam infra, I, 93, et saepius confundantur a librariis. Vid. Drakenb. ad Silium III, 654; notas ad Valer. Flacc. II, 57. Delectatus nimium videtur hac voce Arator, quam ut eam ejiciamus. Os nominis videtur mihi designare consensum, convenientiam cum ipsa re, eo modo quo ore decernentium per consensum exposuit Pitiscus apud Sueton. Caes. 88, invito tamen Oudendorpio, quem magis sequor. Dura tamen est locutio; nec vero in meis aliquid inveni quod Barthio favere posset.
 
 
-[0065D] {#pl.68.0065d}
+[65D] {#pl.68.65d}
 2. Floriane. ] Inepte primam hic corripit, quam mox in florem produxerat. Sed ita solent hujus aevi poetae. Convenit ipsum nomen, et Anthus, quod est apud Gorium Inscript. Florentin. part. I, p. 44; ita et Anthusa, Chrysanthe, ibid. p. 209. Parem Aratori elegantiam captat Althelmus, de Land. virgin., p. 729, tom. I Thes. Canisiani: Praesul erat quondam Narcissus forte vocatus, Virtutum meritis redolens, ut nomine florens; et p. 732: Nec meminisse moror praeconia clara Chrysanthi, Quem merito mundus famosa laude frequentat. Hunc igitur genitor florentem tempore puto. Mallim illic tempore primo. Conjicit Gronovius, tempore proto, Observ. in Eccles. c. 20.
 
 
-[0066A] {#pl.68.0066a}
+[66A] {#pl.68.66a}
 3. Primaevus. ] Frequenter poetae juvenem ab ingenio virili et senili commendant. Vid. ad Sedulium, II, 137; Martinus, Var. Lect. III, 6; Cerda ad Virgilium Aeneid. IX, 234 et 310; Menag. ad Diog. Laert. I, segm. 91; Burmann. ad Lotichium IV, el. 3, 104. Adde et lapidem apud Montfauconium, Antiq. Expl., tom. V, tabul. 61, FILIAE. SVPRA. SEXVS. SVI. CAPTVM. ET. AETATEM. PRVDENTI. Si vera sit Withovii conjectura, in Specim. Guntheri, p. 13, huc referendus est Venantius Fortunatus, Vit. Martini, I, p. 288. Advolat inde senex vetulis juveniliter annis. Retineo tamen illic armis. Ambrosius Offic. II, 20: Nam adolescentem legimus in Evangelio Joannem, et sua voce, licet meritis et sapientia nulli fuerit seniorum secundus. Erat enim in eo senectus venerabilis morum et cana prudentia. Ex codice meo illic deleri malim, et sua voce. Emendandus hinc Paulinus Petrocorius, de Vita Martin., III, 417. Corde humilis, morte excellens. Scribe, mente excellens: magis id placet quam merito excellens, quod reponi jubebat Wopkensius in Observ. Miscell. nov., tom. VII, p. 880.
 
 
-[0066C] {#pl.68.0066c}
+[66C] {#pl.68.66c}
 4. Pararet iter. ] Membranae eaedem, pararetur. Aliae, pareret itum: quam scripturam, ob vocem minus usitatam monachalibus auribus, legitimam arbitramur.[BARTHIUS] , lib. XIII Advers., 20.--Quid in Barthii observatione pareret sibi velit non perspicio. Utique debet esse a pareo, cujus tamen prima longa est. A pario ut derivemus metrum prohibet, licet parere et parare eo sensu nihil differant. Vid. notas ad Florum I, 12, 6. Forte typographus pararet exprimere voluit. Pararet itum facile se posset tueri. Vid. Klockius ad Livium VII, 36, 5. Ammian. Marcell. XXVII, 10, p. 544: Per regiones longo itu porrectas; ubi tamen situ legendum conjicit Freinshem. ad Flor. I, 16, 12. Isidor. Orig. XV, 16; Iter vel itus est via qua iri ab homine quaquaversum potest. Apud Phaedrum III, 6, 6, emendabat Wopkensius: Itum flagello temperat lento meum. Quod proxime accedit Burmanni conjecturae, iter aut cursum. Restituo itionem hoc sensu in l. 37, § I, ff. de Religios., ubi legendum puto, in circum porticus itiones aliter Raevardus Var. III, 7; quem sequitur Gutherius Jure Man. II, 30; aliter Marckartus Probab. part. II, p. 1. Hoc tamen Aratoris loco iter servaverim, cum quia codd. nihil mutant, tum quia itum hic aures poeticae vix ferunt. Sententia est Florianum talia documenta dedisse, propter quae vitae ratio, ab ipso prudenter instituta, in coelum viam pararet. Vitam pro vivendi ratione exposuit Cortius ad Plin. VII, epist. 9, 13, et IX, 19, 6; et de hac voce late confer Nicol. Loensem Miscell. VI, 3; de hoc autem praepositionis ex usu, egit Drakenb. ad Livium IV, 47, 1. Theophrastus Character. ethic. Prooem., παρατεθεαμένος ἐξ ἀκριβείας πολλῆς: in cod. cujus variantes margini editionis meae ascripsit docta manus, est illic, παρατεθραμμένος; id tamen sequentibus parum conveniens.
 
 
-[0067A] {#pl.68.0067a}
+[67A] {#pl.68.67a}
 5. Concurre. ] Ad unum Florianum hoc retulit Barthius Adversar. XLV, 24, ubi et ostendit talia verba, quae ex compositione sua ad plures pertinent, de uno tamen homine adhiberi, ita conferre in aerarium de uno exposuit Oudendorpius ad Sueton. Aug. 29. Isidorus Orig. V, 1: Lycurgus primus Lacedaemoniis jura legum ex Apollinis auctoritate confinxit: ubi legum puto delendum auctoritate Cod. Groningani. Nec tamen illud concurrere hic ad unum Florianum retulerim, sed et ad Vigilium, quem sequenti epistola carminis sui praesidium constituit. Referri huc quoque posset Parthenius, ut ex iis patet quae in epistola ad eum memorat.
 
 
-[0067B] {#pl.68.0067b}
+[67B] {#pl.68.67b}
 6. Porrige. ] Auxilium praesta. Ducta locutio ab iis qui in turba manus jungunt, quo magis penetrent. Lateῥῆσιν exposuit Barthius Advers. XV, 13. De favore est propter favorem, quia mihi faves. Vid. Manut. ad Cicer. ad Divers. VI, 10, apud Ulpianum in l. 37, ff. de Dol. mal. Noodtius, de dolo, exponit per, propter dolum, ad ff. p. 461. Tertullianus de Pall. p. 6: Sic et mari fides infamis, dum et, flabris aeque mutantibus, de tranquillo probum, de flustris temperatum, et extemplo de decumanis inquietat. Locum hunc ita exponit Cerda ad Virgil. Aeneid. VIII, 522.
 7. Jejuno. ] Humili, inani et tenui. Vid. Cl. Ernesti Clavi Ciceron. Paria sunt his quaedam in Sedulii prologo, ubi ad eumdem modum vs. 4: Nec quaeras opus hic codicis artificis. Codicis illic quibusdam videtur depravatum. Id si verum, in corruptum quoque codicem incidit Martinus, Dumiensis episcopus, ita haec imitatus: Nec per multiplices, abaco splendente, cavernas Quaerantur nitidae codicis arte dapes. Totum illud carmen habet Sirmondus ad Sidon., carm. 19.
 
 
-[0067C] {#pl.68.0067c}
+[67C] {#pl.68.67c}
 7. Pinguia. ] Magnifica, ex quibus non summa tantum percipitur utilitas, sed quae tanta etiam sunt, ut ex rei dignitate vix rite queant exponi, ita pinguedo verbi superni inferius lib. I, vs. 572, et pinguedo loquelae in elegia ad Parthenium, quod ex hoc loco effictum esse putabat Barthius Advers. XXIX, 3. Cum sequatur, pelagi pondere gutta fluit, putaverim Aratorem desumpsisse metaphoram ab aquis, ingenti copia profluentibus, quo sensu fons dicitur pinguior ad irrigandum apud Hegesippum Excid. Hierosolym. IV, 17. Alius autem hujus vocis fuit usus apud optimos, quibus sermo pinguis pro duro et insuavi ponitur. Vid. clariss. Ernesti in Clavi Ciceron. Graecumπαχὺς huc recte contulit Elsnerus ad Evang. Matth. cap. 13, § 14.--Caeterum hic tamen omittitur, quod post quidem frequens. Vide Drakenb. ad Livium VIII, 12, 8: adde Muncker. ad Fulgentii Mytholog. I, init. Contra tamen adhibetur, omisso quidem. Confer virum doctum in Observ. Miscell., vol. III, tom. III, p. 389.
 
 
-[0067D] {#pl.68.0067d}
+[67D] {#pl.68.67d}
 8. Ac. ] Veluti, ut recte Cortius in margine editionis suae exposuit. Addatur Menckenius Observ. L. L., p. 7.
 10. Et breviora. ] Cod. Cantabr., haec. Permutationis origo quaerenda in aspiratione a librariis nunc addita, nunc omissa, ubi non opus erat. Vid. Muncker. ad Fulgent. Mythol., p. 596, 610, aliisque locis. Servandum arbitror et, quod vim adversativae hic habet. Apud Martialem VII, epigr. 19, ex optimo Thuani codice rescribendum arbitror: Saecula vicerunt: et quamvis cesserit annis. Vulgatum sed debetur librario, elegantiae parum capaci. Ita mox epist. ad Vigilium, vs. 8. Et mihi legitur in cod. Moreti. Graecis eodem modo καὶ adversativum est. Confer Observ. Miscell. vol. X, tom. III, p. 353, et Mollium ad Longi Pastor., p. 50.
 
 
-[0068A] {#pl.68.0068a}
+[68A] {#pl.68.68a}
 11. Variam quam. ] Quam rerum. Mss. quatuor habent, variam quam condidit auctor. Aptissime ad sententiam. Conspice sequentia. Sed et gignit magis bonum, sequenti versu, quam genuit, arbitror, quod iidem libri nobis suppeditant: in quibus tantam esse varietatem a vulgatis mirum non est, cum, quoties ab indoctis media barbarie descripti singuli versus, toties fere et vulnerati ad nos pervenerint; vulnera, licet vilia visu, cum sanare possimus, cur imputrere patiamur. [BARTHIUS], lib. XIII Advers. 20.--In meis constanter est, quam rerum condidit auctor. Ex codd. nihil Cortius apposuerat, unde et in iis ita lectum fuisse, certum videtur. Reposui tamen id, quod ex quatuor codd. protulit Barthius; ipsa id sententia postulat, et major elegantia, si quis sequentia consuluerit.
 
 
-[0068B] {#pl.68.0068b}
+[68B] {#pl.68.68b}
 11. Auctor. ] Scribitur per et; nec aliter antiqui scripserunt. Rod. Agricola scribit autor, et deducit ab aveo, ut sit autor, qui cupit aliquid. Sunt et qui cum aspiratione scribant author, a Graeco ἀυθέντης; quibus ergo praefero Rodolphi sententiam, et tamen antiquorum orthographiam sequor. FABRICIUS in comment. ad Poet. Christian. p. 13.--Cod. Univers. habet actor; male quidem, sed ex frequenti errore. Vid. Patrem ad Victor.; Caes. 20, 3; Drakenb. ad Livium, I, 26, 5. Auctor creatorem designat. Wopkens. ad Sedulium III, 114, et V, 191. Rerum genitorem dixit Corippus II, 180: Curasque regendi Imposuit rerum genitor, quas ipse creavit. Forte illic rectius distingues, imposuit, rerum genitor quas. Priscianus dixit Naturae genitorem de Situ Orb., vs. 1.--Optime auctor scribitur. Depravatiorem scripturam hoc aliisque locis sequuntur editiones. Praeter Dausquium, Vossium, Cellarium, videatur Sigon. ad Livium, I, 3.
 
 
-[0068C] {#pl.68.0068c}
+[68C] {#pl.68.68c}
 12. Concordent. ] Cantabr., Conveniant, ex glossa, ut videtur.
 12. Vel ima. ] Victor Uticensis lib. I: Jam libros confecerat, exceptis innumerabilibus episcopis, vel expositione totius Psalterii et Evangeliorum. Venantius Fortunatus, lib. I de Martino: Nam Patris ac Geniti aequalem vel Flaminis almi. Paulus Diaconus Histor. Longobard., lib II, cap. 3: In arte grammatica, sive rhetorica, sive etiam metrica clarissimus exstitit. Ita vero et vere Latini scriptores. Censorinus, cap. 4, Ut in Colchide vel in Boeotia dentibus armati partus: utrobique enim ponunt fabulae.[BARTHIUS] , lib. XVII Advers., cap. 1.--Confer et eumdem lib. XIII, cap. 17, et eadem repetentem ad Rutilium, I, 40; quod ipsi in deliciis fuit, quia δὶς καὶ τρὶς τὰ καλὰ, ut fatetur ad Rutil. I, 218; adde ad Claudian. p. 759 et 1314; notas ad Sedulium, V, 428; Annam Fabri ad Eutropium, VIII, 23; Salmasium ad Tertulliani Pallium, p. 403; Wopkensium in Observ. Miscell., vol. X, tom. I, p. 19; Pervigilium Veneris, vs. 23: Ruris hic erunt puellae, vel puellae montium; ubi Weitzius: Eadem ratione sive, medio aevo, ut ostendit Socer meus de Postumo, c. 16, et in epistola ad illustrissimum comitem Lyndenum, p. 16.
 
 
-[0068D] {#pl.68.0068d}
+[68D] {#pl.68.68d}
 13. Genuit. ] Barthius supra ad vs. 12, ex suis malebat gignit. Nostri nil mutant, et vulgatum perplacet, ob sequens praebuit.
 
 
-[0069A] {#pl.68.0069a}
+[69A] {#pl.68.69a}
 15. Dispenset. ] Cod. Moreti, dispensat; alterum verius. De ipsa voce confer Gronov. ad Justin. VII, 6, 4; Schulting. ad Senec. p. 62.
 16. Ingenium. ] Felicitas naturae, ingeniositas. Aldhelmus: Qui brutum inspiras vitali flamine pectus: Qui corda ingeniis ornas, et labra loquelis; hoc est acumine sensuum, pro quibus cor ipsum saepe usurpatur. Sidonius in Burgo: Atque Ithaci ingenio fraudatum luce Cyclopen. Paulinus Celsi obitu: Nec sapiens magno gaudeat ingenio. [BARTHIUS] , lib. XLVI Advers., 10.--Plura idem ad Claudian. R. P., I, 143. Vix hinc distare arbitror, quod Florus elephantis tribuit sensum captivitatis, I, 18, fin.: ubi videantur notae. Atque huc pertinet prudentum jus, quod natura omnia animalia docuit, de quo quaedam dixi in Miscell. c. 15, p. 166.-- Meruere designat consecutae sunt, adeptae. De ea significatione dixi ad Sedulium I, 331. Adde Burman. ad Claudian. Eid. IV, 24.
 
 
-[0069B] {#pl.68.0069b}
+[69B] {#pl.68.69b}
 17. Virtus infracta. ] Cantab. habet virtute, aperto errore. Virtus notat eos qui virtute pollent, quique inter duros belli labores leviora interdum interponunt, ut quemvis magis laborem perferre possint. Abstractum itaque hic est pro concreto, ut occursus pro occurrentibus. Schulting. ad Quinctil. declam. 6, p. 177, mortes pro mortuis. Burmann. ibid., p. 250, redemptio pro redemptore. Venant. Fortunat. de Part. Virg. I, p. 699. Emendetur hinc Isidorus ex codice Groningano, lib. X, p. 1070, Caelebs, connubii expers, qualia sunt nomina in coelo qui absque conjugiis sunt. Male editur, quae absque conjugibus. Mutavit qui librarius, non perspiciens talem constructionem Latinis frequentem, ut inferius ostendam. De abstracto confer plura apud Muncker. ad Fulgent., p. 623; in notis ad Sedul. I, 218 et 237; Wopkens. ibid., II, 220; Observ. Miscell., vol II, tom. I, pag. 93; atque ita industria societas capiendum esse pro socio industrio, in l. 25 ff. Pro socio, ostendi in Miscell. c. 15. Ex Graecis similia protulit Maius Observ. sacr. part. I, p. 44. Contra etiam artifex pro artificio, et similia, quae dedit Salmas. ad Tertulliani Pallium, p. 265.-- Per virtutem vero infractam intelliguntur illi qui nulla arte vinci aut subigi queant. Infractus esse inter eas voces quae contrarias significationes admittunt, ita ut pro non fracto et valide fracto ponatur, scribit Taubman. ad Virgil. Georg. IV, 145, et ad Plautum Captiv. III, 1, 26, quod nollem ita generatim factum. In quidem contrariam significationem, pluribus in compositis, admittit, ut ostendi Specim. Observ. c. 6, et Cl. van Hoven in Otiis litter. fasc. I, p. 67, ubi tuetur l. 52, § 3, ff. Pro socio; quod tamen dudum fecerat, eadem ratione, Marckartus Probab., part. II, p. 89. Wasseus ad Sallust. p. 26, aliique. Ita et implorare per valde plorare exponendum apud Juvencum II, 373, et Sedulium III, 298: ubi tamen ipsum subaudiri malebat Wopkensius. Haec tamen praepositionis significatio, licet analogiae conveniat, non in omnibus est admittenda, sed testibus unice standum arbitror. Infractus, elegantiae Romanae studiosis, designat fractum. Heinsius ad Claudian. Bell. Get. 214, Verheik. ad Eutrop. II, 22; aut valde fractum. Oudendorp. ad Frontin. II, 6, 5; nunquam vero fortem sive non fractum. Cadente Latinitate haec primum significatio admitti coepit, quam ex Symmacho et Hieronymo produxit Cellarius in Curis poster., p. 246, et Antib., p. 182. Quantum igitur illi aberrarunt qui apud Virgilium Aeneid. XII, 1, infractos Latinos exposuerunt per non fractos, ostenderunt late Vorstius de Latin. mer. susp., c. 4, et Reitzius Ambig. p. 304. Neque Servii me movet auctoritas; cum enim in superioribus diversa dixerit, non putaverim illa Servii esse quae deinceps tradidit. Interpolatum esse grammaticum ostendit Emmenessius ad Eclog. I, 12; Justi Specim. Obs. crit., c. 11, p. 33, et Burmannus Secundus in praefat. ad Virgilium; adde ad Sedulium I, 11, licet sciam grammaticos veteres eam sibi licentiam, sumpsisse, ut obvia quaevis ex arbitrio damnarent probarentve. De ipso Servio id docuit Schrader. ad Musaeum Animadv., c. 2. Miror itaque Barthium ad Claudian. p. 406, hanc significationem Virgilio tribuentem, sed et haec Statii Thebaid. X, 199: Dum res infractae, pulsique in terga redimus, exponentem, res non fractae. Ipsa poetae sententia jubet intelligi res fractas. Aevo Aratoris non negem infractus pro forti posse accipi; vel solum id docet Hieronymi testimonium. Si codd. tamen addicerent, mallem virtus invicta; de qua locutione vid. Withof. Specim. Gunther., p. 37.-- Laborem recte addit, vocem fortibus militibusque propriam. Curtius, III, 10, 6. Laborem militiae dixit Justinus, III, 2, 10. Isidorus Orig. V, 7, pro personarum qualitatibus et laboribus [Cod. Groning., laboris, neque id male] justa divisio. Ita vox capienda apud Virgilium Aeneid. XII, 435, ut recte exponit Cortius ad Ciceron. ad Divers. VII, 17. Bellicos sudores dixit Justinianus prooem. Institut., § 1. Labores et pericula hoc sensu jungit Florus in prooem.
 
 
-[0070B] {#pl.68.0070b}
+[70B] {#pl.68.70b}
 20. Nudus. ] Duplici significatu vox hic exponi potest. Si originem vocis praecedentis, Gymnasii, spectes, potest capi de milite vestes et arma deponente, ut ad luctatores et simile genus hominum respiciatur. Notissimam hanc vocis significationem vir doctus confirmavit ex Virgilio Eclog. I, 61, ut pisces nudi designent non vestitos. Nollem factum! Mutata tamen sententia in comment. ad Exodum, p. 147; apud Virgilium interpretatur nudus per inermem. Neque et illud placet. Melius Servius ad Virgil. Aeneid. V, vs. ult., et Idsinga Varior. juris, c. 20. Hoc tamen Aratoris loco malim nudus per inermem exponere, ut miles lorica armatus opponatur illi qui arma deposuit. Cicero de Finib., l. 7, inermem et nudum jungit; etiam Tacitus Histor. IV, 64; Isidorus XV Orig. 2. Confer Burmann. ad Ovid. Amor. I, eleg. 2, 20. Ita expono Curtium VI, 1, 15, ubi nudum pectus est a quo clypeus aliquantum erat remotus, quo Agis corpus protegebat, ut vim telorum retunderet. Nudatum dixit Justinus, III, 1, in fin.: ubi tamen nudantem mihi placet impense, quod in altero cod. Franequerano inveni, propter exuentem, quod praecedit, et quia Art xerxes non videtur Artabanum occidisse, postquam loricam exuisset, sed dum in eo esset, ut eam solveret. Apud Valerium Maxim. II, 10, 2. Wopkensius in Adversar. mss. penes me emendabat, proinde se securum nudis, id est, non armatis, ex Curtio, V, 4, et Sallustio Jugurth. 107. Graecis eodem sensu γυμνός. Aeliani locum produxit Cuperus Observ. II, 7; alium ex lib. II Machab. c. 11, § 12, exponit Perizonius Anim. Histor., p. 238. Addo Homerum Iliad π 815, ubi Patroclus γυμνός. Herodianus memorat γυμνοὺς πρὸς ὡπλισμενους, Hist. II, 13, 8. Contra indutus pro armato, quod exposuit Cerda ad Virgilium Aeneid. XI, 83.--Sententiae Aratoris conveniunt illa Sedulii epist. ad Macedon., p. 9: Saepe belliger miles armis quibus assuetus est dimicare, delectatur et ludere. Confer illic notata. Digni sunt omnino qui ascribantur poetae elegantissimi, Sidronii Hosschii, versus lib. VI, eleg. 7: Ipse tuus miles non semper degit in armis. Saepe caput galea nudat et ense manus. Tu quoque sollicito clypeum de pec ore solve, Et galea vertex et vacet ense manus. Casside deposita, citharam tractabat Achilles, Molle movens plectrum qua prius arma manu.
 
 
-[0071A] {#pl.68.0071a}
+[71A] {#pl.68.71a}
 21. Et qui. ] Cod. Moreti, At qui. Vulgatum sententiae jungendae aptius. Non repeto quae ad hunc locum contuli in Miscell., c. 4, p. 44.
 23. Ergo. ] Ultimam corripit contra morem optimorum poetarum, quibus longa est, cum sit ab ἔργω. Ita sane poetae qui Augusti aetate scripserunt; posteriores egerunt ex arbitrio. Vid. Burmannus ad Lotichium lib. I, eleg. 2, 32; lib. II, eleg. 4, 76; in Antiklotz. p. 97, ad Antholog. p. 357. Grammaticos secutus ita distinguit Isidorus, Origin. I, 17: Vel discernendae ambiguitatis causa, ut ergo. Nam cum producitur go [cod. Groning., ergo], causam significat; cum corripitur, conjunctionem.
 
 
-[0071B] {#pl.68.0071b}
+[71B] {#pl.68.71b}
 24. Cede dies. ] Concede tempus, ut, deposita priscorum voluminum cura, huic operi legendo breve quoque tempus tribuas. Cedere pro concedere in l. 20, § 1, ff. de S. P. V. aliisque, ut exposuit Schroder., Observ. juris III, 4, p. 215. Ambrosius Offic. I, 24: Cum cibum suum fratri cedendum putasset. Apud Sallustium Jugurth. 47, 3, in cod. quem a d' Orvillio accepit Wopkensius, inveni, omnia Metello cedere: vulgo editur, dedere. Hegesippus, III, 22, delicti gratiam volens cessit. Neque audiendus Wasseus ad Sallust. Catil. 55, qui fecit emendabat. Sic infra, lib. I, vs. 301, cedit male mutatum in fecit, et cessa legendum lib. I, vs. 490. Isidorus Origin. V, 25: Cessio est proprie rei concessio, sicut est illud, Cedo jure propinquitatis. Cedere enim dicimus, quasi concedere. -- Cedere proprie dicitur, qui contra veritatem alteri consentit. Posteriora expressi ex cod. Groning. et edit. veteri; veram esse scripturam firmabit Servius ad Virgilium Aeneid. II, 704.
 
 
-[0072B] {#pl.68.0072b}
+[72B] {#pl.68.72b}
 24. Juvet. ] Ita reposui ex Cantabr. Edebatur olim, juvat; sed alterum elegantius. Praesens subjunctivi passim pro futuro indicativi. Disputavit hac de re Perizonius ad Sanctium I, 13. E Graecis exempla dedit Bosius 14 ad Evang. Matthaei, c. XI, § 3, ubi in interrogandi formis id frequentissimum ostendit. Recte hinc apud Sedulium hymn. 1, 86, emendatum est, Quid faciant? atque in ipsius epistola ad Macedon. p. 2, expurgem praevalet, neque opus est ut per age expurgem cum quibusdam exponamus, aut exponam, vel expromam cum aliis ememus.

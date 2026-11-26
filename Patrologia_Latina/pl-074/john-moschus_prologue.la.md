@@ -1,17 +1,17 @@
 ---
-id: pl.074.6140
-sigla: pl.74.prologue
+id: pl.074.6140.la
+work: pl.074.6140
 title: "Prologue"
-work: "Prologue"
 creator: "John Moschus"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 74"
+authority-type: father
+edition: "PL 74"
 columns: "74"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6140.xml)"
 status: current
-anchors: "sigla.reference — {#pl.74.colN}"
+anchors: "migne-column — {#pl.74.colN}"
 ---
 
 # Prologue
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.74.colN}"
 **Author**: John Moschus  
 **Series**: PL 74  
 **Columns**: 74  
-
 [74] {#pl.74.74}
 Prologus
 Prologus.

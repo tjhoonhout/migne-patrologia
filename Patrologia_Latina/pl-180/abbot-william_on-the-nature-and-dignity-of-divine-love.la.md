@@ -1,17 +1,17 @@
 ---
-id: pl.180.5421
-sigla: pl.180.on-the-nature-and-dignity-of-divine-love
+id: pl.180.5421.la
+work: pl.180.5421
 title: "On the Nature and Dignity of Divine Love"
-work: "On the Nature and Dignity of Divine Love"
 creator: "Abbot William"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 180"
+authority-type: father
+edition: "PL 180"
 columns: "180"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5421.xml)"
 status: current
-anchors: "sigla.reference — {#pl.180.colN}"
+anchors: "migne-column — {#pl.180.colN}"
 ---
 
 # On the Nature and Dignity of Divine Love
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.180.colN}"
 **Author**: Abbot William  
 **Series**: PL 180  
 **Columns**: 180  
-
 [180] {#pl.180.180}
 De natura et dignitate divini amoris
 DE NATURA ET DIGNITATE DIVINI AMORIS

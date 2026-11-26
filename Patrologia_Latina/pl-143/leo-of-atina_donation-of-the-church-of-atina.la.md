@@ -1,17 +1,17 @@
 ---
-id: pl.143.6342
-sigla: pl.143.donation-of-the-church-of-atina
+id: pl.143.6342.la
+work: pl.143.6342
 title: "Donation of the Church of Atina"
-work: "Donation of the Church of Atina"
 creator: "Leo of Atina"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 143"
+authority-type: father
+edition: "PL 143"
 columns: "143–1426A"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6342.xml)"
 status: current
-anchors: "sigla.reference — {#pl.143.colN}"
+anchors: "migne-column — {#pl.143.colN}"
 ---
 
 # Donation of the Church of Atina
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.143.colN}"
 **Author**: Leo of Atina  
 **Series**: PL 143  
 **Columns**: 143–1426A  
-
 [143] {#pl.143.143}
 Donatio Atinensis ecclesiae
 DOMNI LEONIS ATINENSIS EPISCOPI Donatio solemnis facta canonicis clericisque Atinensis Ecclesiae. (Apud UGHELLI, Italia sacra, t. VI, p. 432.)

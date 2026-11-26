@@ -1,17 +1,17 @@
 ---
-id: pl.181.6921
-sigla: pl.181.notice-on-the-heretic-ponce-and-the-monk-heribert
+id: pl.181.6921.la
+work: pl.181.6921
 title: "Notice on the Heretic Ponce and the Monk Heribert"
-work: "Notice on the Heretic Ponce and the Monk Heribert"
 creator: "The Maurist Editors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 181"
+authority-type: father
+edition: "PL 181"
 columns: "181"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6921.xml)"
 status: current
-anchors: "sigla.reference — {#pl.181.colN}"
+anchors: "migne-column — {#pl.181.colN}"
 ---
 
 # Notice on the Heretic Ponce and the Monk Heribert
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.181.colN}"
 **Author**: The Maurist Editors  
 **Series**: PL 181  
 **Columns**: 181  
-
 [181] {#pl.181.181}
 Notitia
 NOTITIA( Histoire littéraire de la France, tom. XII, pag. 446)

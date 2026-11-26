@@ -1,17 +1,17 @@
 ---
-id: pg.150.2627
-sigla: pg.150.title-page
+id: pg.150.2627.grc
+work: pg.150.2627
 title: "Title Page"
-work: "Title Page"
 creator: "PG 150 (anthology)"
 language: grc
 original-language: yes
-authority-type: patristic
-volume: "PG 150"
+authority-type: father
+edition: "PG 150"
 columns: "5–7"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Graeca (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pg/2627.xml)"
 status: current
-anchors: "sigla.reference — {#pg.150.colN}"
+anchors: "migne-column — {#pg.150.colN}"
 ---
 
 # Title Page
@@ -19,16 +19,9 @@ anchors: "sigla.reference — {#pg.150.colN}"
 **Author**: PG 150 (anthology)  
 **Series**: PG 150  
 **Columns**: 5–7  
-
 [5] {#pg.150.5}
 
-### TRADITIO CATHOLICA.
-SÆCULUM XIV. ANNI 1345-1350.
-
-ΓΡΗΓΟΡΙΟΥ
-ΑΡΧΙΕΠΙΣΚΟΠΟΥ ΘΕΣΣΑΛΟΝΙΚΗΣ,
-ΤΟΥ ΠΑΛΑΜΑ,
-ΤΑ ΕΥΡΙΣΚΟΜΕΝΑ ΠΑΝΤΑ.
+### TRADITIO CATHOLICA. SÆCULUM XIV. ANNI 1345-1350. ΓΡΗΓΟΡΙΟΥ ΑΡΧΙΕΠΙΣΚΟΠΟΥ ΘΕΣΣΑΛΟΝΙΚΗΣ, ΤΟΥ ΠΑΛΑΜΑ, ΤΑ ΕΥΡΙΣΚΟΜΕΝΑ ΠΑΝΤΑ.
 
 
 [7] {#pg.150.7}

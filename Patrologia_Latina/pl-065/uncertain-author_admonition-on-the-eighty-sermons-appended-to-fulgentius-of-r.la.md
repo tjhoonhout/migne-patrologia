@@ -1,17 +1,17 @@
 ---
-id: pl.065.716
-sigla: pl.65.admonition-on-the-eighty-sermons-appended-to-fulgentius-of-r
+id: pl.065.716.la
+work: pl.065.716
 title: "Admonition on the Eighty Sermons Appended to Fulgentius of Ruspe"
-work: "Admonition on the Eighty Sermons Appended to Fulgentius of Ruspe"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 65"
+authority-type: father
+edition: "PL 65"
 columns: "65"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/716.xml)"
 status: current
-anchors: "sigla.reference — {#pl.65.colN}"
+anchors: "migne-column — {#pl.65.colN}"
 ---
 
 # Admonition on the Eighty Sermons Appended to Fulgentius of Ruspe
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.65.colN}"
 **Author**: Uncertain author  
 **Series**: PL 65  
 **Columns**: 65  
-
 [65] {#pl.65.65}
 Admonitio
 APPENDIX AD S. FULGENTII OPERA. ADMONITIO AD OCTOGINTA SERMONES SUBSEQUENTES.

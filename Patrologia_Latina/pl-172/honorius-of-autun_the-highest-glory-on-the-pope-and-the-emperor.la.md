@@ -1,17 +1,17 @@
 ---
-id: pl.172.5845
-sigla: pl.172.the-highest-glory-on-the-pope-and-the-emperor
+id: pl.172.5845.la
+work: pl.172.5845
 title: "The Highest Glory: On the Pope and the Emperor"
-work: "The Highest Glory: On the Pope and the Emperor"
 creator: "Honorius of Autun"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 172"
+authority-type: father
+edition: "PL 172"
 columns: "172–1270D"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5845.xml)"
 status: current
-anchors: "sigla.reference — {#pl.172.colN}"
+anchors: "migne-column — {#pl.172.colN}"
 ---
 
 # The Highest Glory: On the Pope and the Emperor
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.172.colN}"
 **Author**: Honorius of Autun  
 **Series**: PL 172  
 **Columns**: 172–1270D  
-
 [172] {#pl.172.172}
 Summa gloria de apostolico et augusto
 SUMMA GLORIA DE APOSTOLICO ET AUGUSTO SIVE DE PRAECELLENTIA SACERDOTII PRAE REGNO LIBER.(Ex cod. ms. inclytae Carthusiae Gemnicensis eruit ven. D. P. Leop. Wydemann; edidit R. P. Bernardus Pezius Thes. Anecdot. t, II, p. I, col. 179.)

@@ -1,17 +1,17 @@
 ---
-id: pl.141.416
-sigla: pl.141.life-of-saint-richarius
+id: pl.141.416.la
+work: pl.141.416
 title: "Life of Saint Richarius"
-work: "Life of Saint Richarius"
 creator: "Angelrannus of Saint-Riquier"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 141"
+authority-type: father
+edition: "PL 141"
 columns: "141"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/416.xml)"
 status: current
-anchors: "sigla.reference — {#pl.141.colN}"
+anchors: "migne-column — {#pl.141.colN}"
 ---
 
 # Life of Saint Richarius
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.141.colN}"
 **Author**: Angelrannus of Saint-Riquier  
 **Series**: PL 141  
 **Columns**: 141  
-
 [141] {#pl.141.141}
 Vita S. Richarii
 VITA SANCTI RICHARII ABBATIS CENTULENSIS PRIMI Metrice descripta ab INGELRAMNO scholastico ipsius sancti monacho.(Edidit Dom MABILL. Act. SS. Bened., II, 261.)
@@ -66,7 +65,7 @@ Si quis Francorum studiose gesta priorum Scrutatus fuerit, discet bellando frequ
 ### II. Arripuit callem quibus erudientibus arctum.
 
 
-[1426A] {#pl.141.1426a}
+[1426A] {#pl.141.1426a.2}
 II. Arripuit callem quibus erudientibus arctum.
 Tunc et Pontivus meruit splendescere pagus Forte sacerdotum radians fulgore duorum: Nomen majoris quorum fuerat CAIDOCUS, Egregios meritis quos misit Hibernia nobis. Ex ipsis populus temnens audire salutem, Non recipit digne, digno nec tractat honore, Sed magis a propriis coepit depellere metis. Quorum crudelis sanctum violentia movit Richarium, et justos rapiens a plebe feroci Hospitium tribuit, tenuit, fovitque benigne, Disponente Deo, quo salvarentur utrique. Succensusque diu divino lumine lychnus Nec claudi valuit, radios sed in ampla tetendit. Namque peregrinos postquam suscepit in aedem, Ipsis corporeos sumptus largitur ab ipsis Sollicitus vitae capiens compendia sanctae. Nec tellus sterilis percepit semina verbi: Sed menti inseruit, carnis quod sumpsit ab aure, Quamplura et Christi portavit ad horrea grana.
 
@@ -193,7 +192,7 @@ PROLOGUS. In eo nihil singulare continetur: de scriptore miraculorum haec habent
 Quae quia rhethoricus scriptor numerosa videbat, Cura fuit geminos illi facere inde libellos. CAP. I. Villae Sidrudis quaedam narratio mira. II. De quadam tilia in villa quid contigit ipsa. III. Erupit sancti meritis quod fons in eadem. IV. Sanatur sancti mulier Burgundio vino. V. Contrahitur quaedam meretrix, sanatur et ipsa. VI. Pessima cujusdam miseri piscatio furis. VII. Femina contractis manibus sanatur utrisque. VIII. Qui fur non fuerat quidam pro fure tenetur.
 
 
-[1434B] {#pl.141.1434b}
+[1434B] {#pl.141.1434b.2}
 ( Hic apud Anonumum inseritur contractae feminae curatio. ) IX. Ex utero matris sanatur caeca puella. X. Fratres Danorum tollunt formidine sanctum. XI. Dum referunt sanctum, sanatur languidus unus. XII. Nec non hydropicus reditu salvatur et ejus. XIII. Unius pueri refovetur debile corpus. XIV. De quodam caeco contracto et corpore toto. XV. Donatur visu quaedam muliercula caeca. XVI. Cujusdam vincti rumpuntur vincula ferri. XVII. Luditur illusor quidam dum pervenit ad nos. XVIII. Erigitur sancti in festo contracta puella. XIX. Altera peste pari quaedam fit sana puella.
 
 ### CAPITULA LIBRI III.
@@ -202,7 +201,7 @@ CAPITULA LIBRI III.
 ### PROLOGUS.
 
 
-[1433] {#pl.141.1433}
+[1433] {#pl.141.1433.2}
 PROLOGUS.
 
 
@@ -216,7 +215,7 @@ PROLOGUS.
 ### LIBER QUARTUS SIVE Relatio S. Richarii abbatis ex Sithiensi monasterio in Centulense. (Ex ms. codice Centulensi et Aprili Bollandiano.)
 
 
-[1433] {#pl.141.1433}
+[1433] {#pl.141.1433.3}
 LIBER QUARTUS SIVE Relatio S. Richarii abbatis ex Sithiensi monasterio in Centulense. (Ex ms. codice Centulensi et Aprili Bollandiano.)
 
 ### I. Metrice Richarii descripta relatio sancti.
@@ -268,5 +267,5 @@ IX. Praedones sancti nequeunt accendere lignum.
 Est quodam in pago Ambianense vocatus Mons Desiderii 9 , vicus cui subjacet unus, Ecclesia est cujus sancti sub honore dicata. Contra hoc castellum bellum coepere Royenses: Pluribus et villis populatis, vicus aditur, Qui, sicut dixi, templum sancti retinebat. Hunc furia accensi praedones aggrediuntur, Non dubitaturi templum violare profani. Forte secus templi sed stabat cereus aram: Hunc praesumentes rapere, asportant abeuntes. Sed postquam ad proprias sedes potuere reverti, Quam secum tulerant tentant accendere ceram: Appositum sibi sed prorsus sic reppulit ignem, Ac si in materiam lapidum conversa fuisset. Quod rursum tentant, rursumque frustra laborant. Poenitet hoc pacto sancti violasse secreta Illos, ac celeres templo sublata remittunt. Haec a nonnullis sic gesta fuisse feruntur, Externus quamvis nobis locus ille fuisset.
 
 
-[141] {#pl.141.141}
+[141] {#pl.141.141.2}
 Nimirum liber Vitae ab Alcuino, et duo libri Miraculorum, ab anonymo editi. Hoc est nondum implevisse tres annorum hebdomadas, seu annos unum et viginti, si recte divinamus. Ad oram Chronici Centulensis ms. legitur: Anno Domini 952 ablatum corpus, et IV Kal. Septemb. beati Bertini coenobio illatum, nempe Centulensi abbate Fulcherico, et clericis ibidem existentibus, ut apud Hariulfum in lib. III, cap. 12. Hanc restitutionem instaurato Centulensi monasterio restitutisque monachis factam fuisse, sub Ingelardo abbate Fulcherici post Hugonem ducem successore, tradit ibidem Hariulfus. Eodem abbate contigit translatio sancti Vigoris episcopi, et Madelgisili confessoris, testante eodem auctore. Arnulfus junior. In Chronico Centulensi ms. exstat diploma Lotharii regis, rogante Hugone duce abbate concessum, quo villae monachis ab eodem in pago Targonensi assignatae confirmantur, nempe Botritium et Rolleni-curtis. Actum Compendio palatio, anno Lotharii XXI. Adalbero regis notarius ad vicem Adalberonis Remorum archiepiscopi et summi cancellarii recognovit. Hariulfus: Dominica Palmarum, quam vulgus Pascha floridum vocitat, ex ecclesiastica traditione colebatur, cum ipsa die quidam clericus, etc. Haec quatuor miracula, quae nihil singulare continent, videre licet in Aprili Bollandiano. Mondidier.

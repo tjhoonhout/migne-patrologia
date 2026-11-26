@@ -1,17 +1,17 @@
 ---
-id: pl.137.4483
-sigla: pl.137.historical-notice-on-pope-john-xiv
+id: pl.137.4483.la
+work: pl.137.4483
 title: "Historical notice on Pope John XIV"
-work: "Historical notice on Pope John XIV"
 creator: "Georg Joseph Eggsius"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 137"
+authority-type: father
+edition: "PL 137"
 columns: "137"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4483.xml)"
 status: current
-anchors: "sigla.reference — {#pl.137.colN}"
+anchors: "migne-column — {#pl.137.colN}"
 ---
 
 # Historical notice on Pope John XIV
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.137.colN}"
 **Author**: Georg Joseph Eggsius  
 **Series**: PL 137  
 **Columns**: 137  
-
 [137] {#pl.137.137}
 Notitia historica
 NOTITIA HISTORICA.(Apud Eggs, Pontificium doctum, pag. 283.)

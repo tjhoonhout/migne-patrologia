@@ -1,17 +1,17 @@
 ---
-id: pl.044.2814
-sigla: pl.44.letter-to-valerius
+id: pl.044.2814.la
+work: pl.044.2814
 title: "Letter to Valerius"
-work: "Letter to Valerius"
 creator: "Augustine of Hippo"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 44"
+authority-type: father
+edition: "PL 44"
 columns: "44"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2814.xml)"
 status: current
-anchors: "sigla.reference — {#pl.44.colN}"
+anchors: "migne-column — {#pl.44.colN}"
 ---
 
 # Letter to Valerius
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.44.colN}"
 **Author**: Augustine of Hippo  
 **Series**: PL 44  
 **Columns**: 44  
-
 [44] {#pl.44.44}
 Epistola ad Valerium
 EPISTOLA AD VALERIUM COMITEM, CUI AUGUSTINUS TRANSMITTIT NUNCUPATUM IPSI LIBRUM PRIMUM DE NUPTIIS ET CONCUPISCENTIA.

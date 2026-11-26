@@ -1,17 +1,17 @@
 ---
-id: pl.125.1645
-sigla: pl.125.second-historical-notice-on-hincmar-of-reims
+id: pl.125.1645.la
+work: pl.125.1645
 title: "Second historical notice on Hincmar of Reims"
-work: "Second historical notice on Hincmar of Reims"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 125"
+authority-type: father
+edition: "PL 125"
 columns: "125"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1645.xml)"
 status: current
-anchors: "sigla.reference — {#pl.125.colN}"
+anchors: "migne-column — {#pl.125.colN}"
 ---
 
 # Second historical notice on Hincmar of Reims
@@ -19,95 +19,94 @@ anchors: "sigla.reference — {#pl.125.colN}"
 **Author**: Uncertain author  
 **Series**: PL 125  
 **Columns**: 125  
-
 [125] {#pl.125.125}
 Notitia historica altera
 NOTITIA HISTORICA ALTERA Gallice adornata.( Histoire littéraire de la France, tom. V, pag. 544.)
 HINCMAR, celui de tous les prélats de son temps qui fit le plus grand personnage dans l' Eglise de France, naquit dans les premières années du IXe siècle, et, ce semble, en 806, sans qu' on ait encore pu découvrir le lieu de sa naissance 1 . Il était Français de nation, issu d' une ancienne noblesse, et se trouvait parent de Bernard II, comte de Toulouse, et de Bertrand, comte de Tardenois. Il avait une soeur établie dans le Boulonnois, laquelle fut mère d' Hincmar, depuis évêque de Laon. C' est tout ce que l' on sait des parents de notre archevêque.
 
 
-[0011A] {#pl.125.0011a}
+[11A] {#pl.125.11a}
 2 Dèes son enfance il fut mis au monastère de Saint-Denis, prèes de Paris, pour y être instruit dans la piété et les bonnes lettres, sous l' abbé Hilduin, qu' il honora toujours depuis comme son maître. Cette abbaye étant alors tombée dans le relâchement, le jeune Hincmar n' y prit d' abord que l' habit de chanoine. Il en fut tiré au bout de quelque temps pour la beauté de son esprit et la grandeur de sa naissance, et placé à la cour de l' empereur Louis le Débonnaire. Ce prince lui donna part à son amitié; mais Hincmar ne s' en servit que pour porter l' empereur à rétablir à Saint-Denis la discipline monastique. Le dessein en fut formé au concile de Paris, en 829, et éxécuté peu de temps après.
 
 
-[0011B] {#pl.125.0011b}
+[11B] {#pl.125.11b}
 3 Hincmar se réforma le premier. Il quitta la cour, prit l' habit monastique, embrassa toute la rigueur de la règle, et demeura longtemps en cet état, sans espérance ni désir d' épiscopat ou d' autre prélature. Hilduin, son abbé, étant tombé dans la disgrâce de l' empereur, et ayant été en conséquence relégué en Saxe l' an 830, Hincmar le suivit en son exil, avec la permission de son évêque et la bénédiction de ses frères. Il fit encore quelque chose de plus en sa faveur. Il employa si efficacement son crédit auprès de ce prince et des seigneurs de la cour, que, des l' année suivante, il obtint le rappel d' Hilduin et la restitution de deux de ses abbayes. Dans la suite, lorsque le pape Grégoire IV vint en France pour appuyer le parti de Lothaire contre l' empereur Louis, Hilduin tenta d' engager Hincmar dans le même parti, mais ce fut en vain. Il demeura paisible dans son monastère, jusqu' à ce que ce même prince le rappelât à sa cour, à quoi il se rendit par obéissance. Après la mort de l' empereur, comme il paraît, Hincmar retourna encore à Saint-Denis, et y fut chargé de l' office de trésorier ou garde des reliques.
 
 
-[0011C] {#pl.125.0011c}
+[11C] {#pl.125.11c}
 4 Charles le Chauve voulut ensuite l' avoir à son service; et pour se l' attacher davantage, il lui donna les monastères de Notre-Dame et de Saint-Germain à Compiègne, avec celui de Saint-Germer de Flaix. Il y ajouta aussi une terre qu' Hincmar céda à l' infirmerie de Saint-Denis, lorsqu' il eut été fait archevêque 5 . Une de ses principales fonctions à la suite de la cour était de servir les évêques dans leurs assemblées 6 . En 844, il assista à celle qui se tint à Verneuil au mois de décembre. S' il n' était pas encore revêtu du sacerdoce 7 , il l' était au moins l' année suivante au mois d' avril, qu' il se trouva en cette qualité au concile de Beauvais, composé des évêques des deux provinces, Reims et Sens. Il y avait dix ans que la première était sans métropolitain, depuis la déposition d' Ebbon, en 835. Les évêques, convaincus de la nécessité de lui en donner un, prirent les précautions convenables en pareil cas; et Hincmar fut élu par le clergé et le peuple de Reims pour remplir ce siége. Son élection, faite du consentement de sa communauté et avec l' agrément du roi Charles, fut applaudie des évêques de la province, et consentie par l' archevêque de Sens, l' évêque de Paris et l' abbé de Saint-Denis, ses supérieurs. Hincmar en conséquence fut ordonné le troisième jour de mai de la même année par Rothade, évêque de Soissons.
 
 
-[0012A] {#pl.125.0012a}
+[12A] {#pl.125.12a}
 8 Dès le mois de juin suivant il assista au concile de Meaux, puis à celui de Paris du mois de février 847. En celui-ci fut confirmée son ordination, que l' empereur Lothaire avait voulu troubler en faisant rétablir Ebbon dans le siége de Reims. Dans la suite, il ne se tint presque aucun concile en deçà de la Loire, auquel Hincmar non-seulement ne se trouvât en personne, mais auquel il n' eût encore le plus de part, et dont il ne fût comme l' âme ou même le président. Il s' acquit par là une très-grande autorité dans toute l' Eglise de France, auprès des princes régnants et à Rome même. Cette autorité, jointe à son profond savoir, surtout dans le droit canonique, le rendait l' arbitre de la plupart des affaires délicates et importantes.
 
 
-[0012B] {#pl.125.0012b}
+[12B] {#pl.125.12b}
 Il était comme l' évêque de la cour, et se trouvait presque toujours à sa suite. Il ne s' y faisait point de cérémonie de conséquence qu' il n' y parût avec distinction 9 . Ce fut lui qui fit à Verberie, en 856, la cérémonie du mariage de Judith, fille de Charles le Chauve, avec Edilulfe, roi des Saxons occidentaux, et celle du couronnement de cette princesse 10 . Il occupa aussi, en 866, la première place au couronnement de la reine Hermentrude, qui se fit au concile de Soissons 11 . Au bout de trois ans, il couronna pareillement à Metz Charles le Chauve, roi des Etats de Lothaire, son neveu; et, en 877, au mois de décembre, il fit à Compiègne le sacre de Louis le Bègue 12 . A Coblentz où les princes régnants s' étaient assemblés, en 860, pour faire la paix entre eux, il fut à la tête des treize prélats qu' ils choisirent, avec trente-trois seigneurs, pour dresser le serment qu' ils devaient signer mutuellement, et les articles que leurs sujets devaient observer.
 
 
-[0012C] {#pl.125.0012c}
+[12C] {#pl.125.12c}
 13 Charles le Chauve avait beaucoup d' estime pour notre prélat, et tira de grands avantages de ses services. Aussi n' entreprenait-il rien d' important soit dans les affaires ecclésiastiques, soit dans ses entreprises purement temporelles, qu' il ne le consultât ou par lettre ou de vive voix. Connaissant son zèle pour le bon ordre, il en fit un de ses envoyés ou commissaires pour tenir la main à l' exécution de ses ordonnances. Ce prince toutefois ne lui donna sa confiance que jusqu' à un certain point, c' est-à-dire lorsqu' il était assuré qu' il n' avait aucun intérêt à le tromper 14 . L' affaire de Vulfade lui avait fait voir qu' Hincmar n' était pas esclave de sa parole. Charles d' ailleurs n' ignorait pas que l' empereur Lothaire, avec qui il fut presque toujours en différend, quoique son frère, comptait sur le dévouement de notre prélat. Tout cela, joint au soupçon qu' Hincmar avait favorisé l' invasion que fit en France Louis, roi de Germanie, porta Charles le Chauve à exiger de lui en particulier, an concile de Pontion, un nouveau serment de fidélité. Hincmar le prêta; mais son amour propre en eut beaucoup à souffrir, comme il paraît par un de ses écrits à ce sujet. Charles ne faissa pas néanmoins de le nommer le premier entre ses exécuteurs testamentaires, lorsqu' en 877, il partit pour son dernier voyage d' Italie.
 
 
-[0013B] {#pl.125.0013b}
+[13B] {#pl.125.13b}
 Cinq papes qui gouvernèrent l' Eglise de Rome pendant l' épiscopat d' Hincmar, lui donnèrent tous en differentes occasions des marques de la haute estime qu' ils avaient pour son mérite 15 . Léon IV lui accorda l' usage du pallium, avec le privilége singulier de le porter tous les jours. Ce fut en considération de son savoir et de sa piété que ce pontife lui accorda cette grâce, qu' ancun autre archevêque n' avait encore jamais reçue 16 . Un autre Pape en fit depuis une espèce de crime à notre prélat, qui s' en justitia en l' assurant qu' il n' en avait usé que deux fois dans l' année, à Pâques et à Noël. A sa prière Benoît III, charmé de son zèle pour le maintien de la discipline ecclésiastique, confirma les actes du second concile de Soissons, ce qui était important pour Hincmar. Il est vrai que ce pape en le faisant déclara que ce n' était qu' au cas que les faits fussent tels qu' on les lui avait annoncés; condition qui ent depuis de fâcheuses suites pour l' archevêque de Reims.
 
 
-[0013C] {#pl.125.0013c}
+[13C] {#pl.125.13c}
 Nicolas ler, celui de tous les papes qui eut plus de liaisons avec Hincmar, et qui le connaissait mieux, faisait à la vérité beaucoup de cas de son érudition et de ses autres grands talents, mais il ne le flattait point dans les occasions, et personne n' a relevé avec plus de force ce qu' il y avait de répréhensible dans la conduite de ce prélat. Adrien II et Jean VIII furent deux de ses plus grands admirateurs, et eurent toujours pour lui une estime et une amitié qui ne leur permettaient pas de lui rien refuser.
 Quatre fameux evénements arrivés dans l' Eglise de France au temps d' Hincmar, et auxquels il eut la part principale, concoururent particulièrement à faire connaìtre son esprit, son génie, son adresse, son habileté. Le premier est la grande affaire de Gothescalc. Notre prélat, ayant trop facilement épousé les fâcheux préjugés de Raban, archevêque de Mayence, contre ce moine infortuné, mit tout en oeuvre pour le contraindre a renoncer à ses premiers sentiments. Oubliant, selon la belle remarque de S. Remi de Lyon 17 , que la vérité se persuade et ne se commande pas, il le fit traiter d' une manière horrible. Après quoi il l' enferma dans les prisons d' Hautvilliers, où il le laissa mourir sans aucun secours spirituel.
 
 
-[0013D] {#pl.125.0013d}
+[13D] {#pl.125.13d}
 On ne répétera pas ici tout ce qui se passa pendant la captivité de ce pauvre prisonnier, qui fut d' environ vingt ans. Seulement on dira qu' Hincmar ayant épuisé toute son industrie et les premières forces de sa plume, et se sentant trop faible pour soutenir seul le poids de cette dispute, mendia des secours étrangers. Raban qui l' y avait engagé, ainsi qu' on l' a dit, refusa de lui en prêter. Saint Prudence de Troyes, à qui il eut recours, bien loin d' appuyer ses sentiments, se crut au contraire obligé de le combattre, craignant qu' on n' enveloppât la doctrine de saint Augustin, dans ce qu' Hincmar et ses partisans donnaient pour des erreurs. Loup, abbé de Ferrières (ep. 129) , à qui il semble que notre archevêque s' adressa aussi, lui répondit de manière à le convaincre qu' il ne pensait point autrement sur les matières en question que Gothescalc même. Pardule de Laon, le diacre Amalaire et Jean Scot Erigène furent plus complaisants, et se firent un mérite de venir à son appui. Mais leurs efforts furent bientôt renversés tant par ce qu' y opposèrent saint Prudence et Flore, diacre de Lyon, que par les écrits de Loup et de Ratramne, moine de Corbie.
 
 
-[0014B] {#pl.125.0014b}
+[14B] {#pl.125.14b}
 Hincmar s' adressa encore à Amolon, archevêque de Lyon, qui condamna à la vérité les erreurs qu' on lui exposait, mais qui eut soin de joindre à sa réponse un écrit dont notre prélat ne pouvait être content, puisqu' il se trouvait conforme à la doctrine de Gothescalc 18 . C' est apparemment ce qui l' empêcha de se prévaloir de l' autorité d' Amolon dans son grand ouvrage sur la prédestination, où il cite d' autres écrivains qui ne lui sont pas si favorables en apparence. Il ne se rebuta pas cependant, et tenta une seconde fois d' attirer cet archevêque à son parti. Mais ce fut en vain; et cette seconde démarche eut une suite encore plus fatale pour sa cause que n' avait eu la première. Elle fit effectivement naître à Remi, successeur d' Amolon, l' occasion de réfuter avec avantage l' écrit d' Hincmar, et ceux de ses associés 19 . Les conciles de Valence et de Langres ne tarderent pas à se déclarer contre la même doctrine, et à confirmer par leurs canons ce que ces grands théologiens avaient établi dans leurs doctes ouvrages, conformément à l' Ecriture et aux écrits des Pères de l' Eglise 20 . Le pape Nicolas de son côté en fit autant, ou du moins il passa pour constant dans l' esprit d' Hincmar même et d' un de ses plus zélés panégyristes que ce pontife avait approuvé les sentiments de ses adversaires 21 . De sorte que cette fameuse dispute fit voir à tous ceux qui voulurent ouvrir les yeux que notre prélat, quoique très-habile d' ailleurs, n' entendait point les matières théologiques. Il ne fut pas plus heureux à vouloir interdire l' usage de chanter la strophe: Te trina Deitas.
 
 
-[0014C] {#pl.125.0014c}
+[14C] {#pl.125.14c}
 On était encore dans la plus grande chaleur de la dispute sur la prédestination, lorsqu' il survint à Hincmar une autre affaire qui l' intrigua beaucoup et lui attira de grands sujets de chagrin 22 . Il crut devoir déposer et déposa rellement au second concile de Soissons, en 853, Vulfade et les autres clercs ordonnés par Ebbon son prédécesseur. Ceux-ci en ayant appelé au Saint-Siége, et le roi Charles le Chauve les protégeant en considération de Vulfade, leur cause fut examinée de nouveau en un autre concile de Soissons qui se tint en 866, et auquel Hincmar se trouva. Ce prélat y employa tout ce qu' il avait de sagacité pour empêcher qu' on n' infirmât sa première sentence. Néanmoins le concile renvoya la décision de la cause au pape Nicolas, qui prononça en faveur des clercs. Hincmar n' en fut pas quitte pour cette contradiction. Le Pontife romain, ayant examiné les pièces du procès, crut avoir découvert qu' il y avait employé toutes sortes de ruses et d' artifices. Il lui en fit des reproches sanglants, qui tendent à nous représenter Hincmar comme un caméléon ou un Prothée qui feignait toutes sortes de caractères selon ses vues et ses intérêts. Charles le Chauve ne fut guère plus content de la conduite que tint dans cette affaire l' archevêque de Reims. De même, les prélats qui composaient le concile de Soissons en 866, furent si scandalisés de ce que contenait le quatrième mémoire qu' il y présenta sur le même sujet, qu' ils n' en purent soutenir la lecture jusqu' au bout.
 
 
-[0015A] {#pl.125.0015a}
+[15A] {#pl.125.15a}
 La manière dont Hincmar se conduisit dans l' affaire de Rothade, evêque de Soissons, son propre ordinateur, ne lui fut pas non plus fort honorable, quoiqu' en dise l' Annaliste de Saint-Bertin, son panégyriste 23 . Rothade ayant puni, suivant les canons, un de ses prêtres convaincu d' un crime capital, Hincmar, indisposé depuis longtemps contre Rothade, le priva de la communion épiscopale sous prétexte de désobéissance aux règles de l' Eglise, parce qu' il refusait de rétablir ce prêtre, dont le métropolitain avait pris la défense. Ceci se passa en 861, au concile de Soissons. Le concile, à l' instigation d' Hincmar, confirma la sentence, et Rothade en appela au Saint-Siége. Mais l' archevêque de Reims, ayant trouvé moyen de l' empêcher d' aller à Rome, le fit déposer de l' épiscopat, et renfermer dans un monastère. Cependant le pape Nicolas, instruit de cette injustice, leva les obstacles qui retenaient Rothade et le fit venir à Rome; enfin, après avoir vainement pressé Hincmar de comparaître, il rétablit l' infortuné prélat dans sa première dignité.
 
 
-[0015B] {#pl.125.0015b}
+[15B] {#pl.125.15b}
 24 Hincmar, suivant l' opinion de quelques écrivains, abusa en cette occasion du crédit qu' il avait auprès du roi Charles le Chauve, et n' en fit pas un meilleur usage lors de la grande affaire d' Hincmar de Laon, son neveu, dans laquelle notre archevêque fut bien éloigné de faire prévaloir la miséricorde sur la rigueur. Il y fit paraître au contraire beaucoup de dureté et d' autres passions, qui ne convenaient ni à un métropolitain ni à un oncle. Les sentiments de la nature et l' honneur de l' épiscopat réclameront toujours contre la conduite qu' il garda en cette occasion. Il ne fit pas, il est vrai, crever les yeux à son neveu, comme quelques-uns l' en ont accusé; mais il n' y a pas lieu à douter que, s' il avait voulu employer le crédit qu' il avait auprès du roi pour adoucir l' esprit de ce prince, il eût épargné à cet autre infortuné prélat un châtiment aussi inhumain.
 
 
-[0015C] {#pl.125.0015c}
+[15C] {#pl.125.15c}
 25 Tant de chagrins, tant de traverses qu' il rencontra dans l' épiscopat, lui faisaient quelquefois regretter la paix et la tranquillité dont il jouissait autrefois dans son cloître. Il regardait comme une punition de ses péchés, pour parler d' après lui, de ce que le câble de l' ancre qui le tenait peut-être trop négligemment attaché à ce port salutaire, s' étant rompu, il s' était vu jeté au milieu des tempêtes d' une mer orageuse, sous le spécieux prétexte de sauver les autres. D' un autre côté, la multiplicité des besoins de l' Eglise et de l' Etat, et l' embarras des affaires séculières, auxquelles il ne pouvait se refuser, le faisaient gémir de se voir si souvent éloigné de son propre troupeau. Il avouait alors que, s' il avait bien connu les peines et les dangers inséparables de l' épiscopat, il se fût bien donné de garde de l' accepter.
 
 
-[0015D] {#pl.125.0015d}
+[15D] {#pl.125.15d}
 Il faut pourtant lui rendre la justice que, malgré toutes ces grandes distractions, il ne négligea point le bien spirituel et temporel de son Eglise. On verra par l' énumération de ses écrits le soin qu' il eut de bien instruire le clergé et le peuple de son diocèse 26 . Il n' eut pas moins d' attention à maintenir les droits de son siége, à conserver les terres et les domaines que lui avaient laissés ses prédécesseurs, et à revendiquer ceux qui avaient été ou pillés ou aliénés.
 
 
-[0016A] {#pl.125.0016a}
+[16A] {#pl.125.16a}
 Il étendit ses soins bienfaisants jusque sur le monastère de Saint-Remi, dont il fut abbé, quoique archevêque de Reims 27 . Apres en avoir augmenté l' église, il y fit construire, en 852, une voûte magnifique d' un ouvrage admirable, et y transféra le corps du saint patron avec une pompeuse cérémonie. Il voulut encore marquer sa dévotion et son respect pour le saint par des vers de sa façon dont il orna le lieu et les draps de soie dans lesquels fut enveloppé ce précieux trésor.
 28 Au bout de dix ans, ayant achevé le beau vaisseau de son église cathédrale qu' Ebbon son prédécesseur avait commencé, il l' embellit magnifiquement, et en fit ensuite la dé licace, à laquelle se trouva le roi Charles le Chauve avec grand nombre de prélats. Rien, ce semble, n' échappait à la sollicitude d' Hincmar. Il n' eut garde de negliger d' entretenir les études dans son clergé, lui qui faisait un exercice continuet de sa plume, et qui lui donnait par là l' exemple de la culture des lettres 29 . On avait ouvert précédemment deux écoles, l' une pour les chanoines de la cathédrale, l' autre pour les autres clercs du diocèse. Hincmar eut soin de les soutenir, et veilla pareillement à ce que l' ignorance ne pénétrât point à Saint-Remi. C' est dans cette vue qu' il donna à ce monastere et à son église cathédrale plusieurs livres sur lesquels il voulut qu' on inscrivît son nom 30 . Outre ceux qu' il composait tous les jours, il avait beaucoup de soin de recueillir ceux des anciens. Il portait même ce soin jusqu' à amasser les apocryphes comme les autres. Mais ce qui surprend extrêmement, c' est d' apprendre qu' un prélat occupé de tant d' affaires importantes pût encore trouver du loisir pour copier lui-même les écrits des autres 31 .
 
 
-[0016C] {#pl.125.0016c}
+[16C] {#pl.125.16c}
 Cette foule d' occupations non-seulement nous fait comprendre combien cet archevêque était laborieux, elle sert encore à nous faire connaître qu' elle était sa piété 32 . Car, malgré tous les divers embarras qu' elles lui causaient, il ne laissait pas de penser sérieusement à la mort. Dès les dernières années du pontificat de Nicolas I, il la regardait comme prochaine, et se sentait dès lors des infirmités de la vieillesse. Il vécut néanmoins encore plus de quinze ans depuis.
 Apres avoir présidé au concile qu' il assembla à Fismes au commencement d' avril 881, il passa assez tranquillement le reste de l' année 33 . Mais dans le cours de l' année suivante, les Normands continuant leurs ravages aux environs de la Champagne, et la ville de Reims étant encore alors dénuée de murs de défense, ce sage prélat crut devoir pourvoir à la sûreté du corps de saint Remi pour le soustraire à la fureur de ces barbares. Il prit donc avec lui ce précieux dépôt, et se réfugia au delà de la Marne, dans la ville d' Epernay. Là, sentant au bout de quelque temps son dernier jour approcher, il voulut avant de mourir donner encore quelques marques de son zèle pour l' Eglise, en écrivant aux évêques ses collègues pour les exhorter à fuir la simonie, à s' appliquer à l' étude des canons et à l' instruction des peuples confiés à leurs soins. Telles sont les dispositions dans lesquelles mourut ce grand archevêque, le plus illustre et le plus savant des successeurs de l' apôtre des Français. Son corps fut aussitôt reporté à Reims et enterré derrière le tombeau de saint Remi, avec l' épitaphe suivante, qu' il avait eu soin de faire graver de son vivant sur une plaque de cuivre qui se voit encore à gauche du grand autel. Le jour de sa mort est diversement marqué dans les anciens nécrologes: dans les uns au vingt-unième de décembre, dans les autres au vingt-troisième du même mois. Différence au reste qui ne vient apparemment que du jour précis qu' il mourut à Epernay, et du jour qu' il fut inhumé à Saint-Remi. Pour ce qui est de l' année, elle est marquée, avec le temps de son épiscopat, dans l' addition qui a été faite à son épitaphe.
 
 ### EPITAPHE.
 
 
-[0017A] {#pl.125.0017a}
+[17A] {#pl.125.17a}
 EPITAPHE.
 Nomine non merito, praesul Hincmarus, ab antro, Te, Lector, tituli, quaeso, memento mei. Quem grege pastorem proprio Dionysius olim Rhemorum populis, ut petiere dedit. Quisque humilis magnae Rhemensis regmina plebis Rexi pro modulo, hic modo verme voror. Ergo animae requiem nunc, et cum carne resumpta, Gaudia plena mihi haec quoque posce simul. Christe, tui clemens famuli miserere fidelis: Sis pia cultori, sancta Maria, tuo. Dulcis Remigii sibimet devotio prosit, Qua te dilexit pectore, et ore, manu. Quare hic suppetiis supplex sua membra locari, Ut bene complacuit: denique sic obiit.
 
 
-[0018A] {#pl.125.0018a}
+[18A] {#pl.125.18a}
 Anno Dominicae Incarnationis 882, episcopatus autem sui 37, mense 7 et die quarta.
 34 Ceux qui se sont plus appliqués à étudier l' histoire de ce docte prélat conviennent qu' il était irréprochable en ses moeurs, et qu' il s' était fait une très-grande réputation; mais ils avouent aussi qu' elle ne fut pas sans tache. Il n' y eut presque point en son temps de prélats d' un certain mérite en France avec lesquels il ne fùt en commerce de lettres. Il était même comme l' oracle de la plupart, et consulté de toutes sortes d' endroits, par les princes, les princesses, les grands seigneurs, les abbés et autres personnes de distinction. Outre les liaisons qu' il avait avec les papes 35 , il en contracta aussi avec les gens de lettres des pays étrangers, comme Anastase, bibliothécaire de l' Eglise Romaine, de sorte que, depuis les premiers siècles de l' Eglise, il a paru en France peu d' évêques plus célèbres qu' Hincmar. Il garda jusqu' à la mort l' abstinence de la chair, qu' il avait vouée en professant la règle de Saint-Benoît.
 
 
-[125] {#pl.125.125}
+[125] {#pl.125.125.2}
 Flod., l. III, c. 1, 25, p. 547, 586. Ibid., c. 1, p. 547, 548; Conc. t. VIII, p. 1912. Mab. An., l. XXX, n. 27; Bal., Capit. t. I, p. 676; Flod. ib., p. 548; Conc. ib., p. 1912, 1913; Astr., an. 830; Theg., c. 16. Flod. ib., c, 1, 18, p. 548, 568; Mab. ib. l. XXXIII; n. 15. Conc. ib., p. 1913. T. VII, p. 1805. P. 1811, 1812; Flod. ib., c. 1, 5, p. 547, 550; Lab. Bib. nov. t. I, p. 359; Hinc. t. II, pag. 272, 273, 303. Conc. ib., p. 1813; t. VIII, p. 38, 39; Flod. ib., c. 2, p. 548. Baluz. ib., t. II, p. 310; Bert., an. 856. Conc. t. VIII, p. 832, 836. Bal. ib. p. 302, 306. Ibid., p. 137. Flod. ib., c. 17, 18, 26, p. 567, 587, 586; Baluz. ib., p. 68. Conc. ib., p. 811, p. 31, 32; t. IX, p. 291-294; Hinc. ib., p. 834-837; Bal. ib., p. 264, n. 12. Flod. X., c. 10, p. 552, 2. Conc. tom VIII et IX passim. Rem. de tribus ep., c. 25, p. 680 - Bert., an. 849. Flod. ib., p. 570, 2; Agob., t. II, app., p. 149-171, 179-186. Rem. ib. pr. Conc. ib., pag. 134-139, 690-691. Hinc. ib., p. 292; Bert. an. 859. Flod. ib., c. 11, p. 553; Conc. ibid. passim. Bert. an 861, 863 Conc. ib., p. 736, 761, 775, 785, 791. Mab. An. I. XXXVIII, n. 62. Conc. ib., p. 1913, 1917. Flod. ib., c. 23, p. 580, 2; Bal. ib., p. 1241. Flod. l. I, c. 21; l. III, c. 9; Mab., An. l. XXXIII, n. 24; l. XXXIV, n. 42. Flod. l. III, c. 5, p. 550, I. Mab. ib., l. XXXVIII, n. 62. Flod. ib., c. 5, 21, 23, p. 550, 572, 579; Lup., ep. 76; Hinc., Inst. reg., p. 201. Flod. ib., c. 23, 25, p. 580. I; 583, 2; Conc. ib., p. 1917. Conc. t. IX, p. 337. Flod. ib., c. 30, p. 592. 2; Mab. ib. Mabill. ibid. Flod. ib., c. 21, 33; Hinc. t. II, p. 824.

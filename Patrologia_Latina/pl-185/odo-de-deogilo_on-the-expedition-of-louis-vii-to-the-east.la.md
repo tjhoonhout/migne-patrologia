@@ -1,17 +1,17 @@
 ---
-id: pl.185.7189
-sigla: pl.185.on-the-expedition-of-louis-vii-to-the-east
+id: pl.185.7189.la
+work: pl.185.7189
 title: "On the Expedition of Louis VII to the East"
-work: "On the Expedition of Louis VII to the East"
 creator: "Odo de Deogilo"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 185"
+authority-type: father
+edition: "PL 185"
 columns: "185"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7189.xml)"
 status: current
-anchors: "sigla.reference — {#pl.185.colN}"
+anchors: "migne-column — {#pl.185.colN}"
 ---
 
 # On the Expedition of Louis VII to the East
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.185.colN}"
 **Author**: Odo de Deogilo  
 **Series**: PL 185  
 **Columns**: 185  
-
 [185] {#pl.185.185}
 De profectione Ludovici VII in Orientem
 ODONIS DE DIOGILO DE LUDOVICI VII FRANCORUM REGIS COGNOMENTO JUNIORIS PROFECTIONE IN ORIENTEM Cui ipse interfuit OPUS SEPTEM LIBELLIS DISTINCTUM.
@@ -245,5 +244,5 @@ In nomine sanctae et individuae Trinitatis, Patris, et Filii, et Spiritus sancti
 Actum publice Catalauni, septimo Kalendas Novembris, anno ab Incarnatione Domini 1147, regnante in Galliis gloriosissimo rege Ludovico, Ludovici regis filio. Et ipse eodem anno, inspirante Dei clementia, peregre profectus erat cum uxore sua Helionorae venerabili regina, et maximo exercitu, ad liberationem Hierosolymitanae Ecclesiae 2 .
 
 
-[185] {#pl.185.185}
+[185] {#pl.185.185.2}
 Hic deest transit, vel quid simile. 80 Robertus de Monte in Appendice ad Sigebertum, ad annum 1147: Eclipsis solis fuit octavo Kalendas Novembris, die Dominica, ab hora secunda usque ad horam quintam. Legendum septimo Kalendas, quam et Dominicam fuisse ostendit illius anni littera E. Apud Claudium Robertum in Gallia Christiana, in Bartholomaeo LV episcopo Catalaunensi: Eo praesente Eugenius III, dedicavit majorem basilicam 1147, VII Idus Novembris. Lege VII Kalendas. Sammarthani in Gallia Christiana auctiore annum habent 1148, ex tabulis ut aiunt, Catalaunensibus. At in istis annus notatur 1147. De hora et de quantitate novilunii hujus ecliptici, quod et Catalauni et Constantinopoli observatum legimus, rogatus a me R. P. Petrus Courcier societatis nostrae theologus, et astrologus insignis, sic respondit datis litteris Mussiponti, 11 Junii 1658: Defectionis ejus medium evenire debuit Catalauni hora IX, matutina, minutis XX; cujus ibi quantitas fuit amplius quam decem digitorum et semis. At Constantinopoli contingere debuit ejus medium, summaque obscuratio, hora de meridie prima cum XII minutis: quantitas ibidem sex pene digitorum fuit. Quae omnia belle quadrant cum oculatorum id aevi scriptorum testimoniis. Nam Robertus de Monte, deliquii hujus durationem protendit ab hora secunda ad quintam; nempe horis utens antiquis et inaequalibus (ut in Evangelio) a solis ortu deductis: quarum ideo horarum tertia et semis, medium defectionis obtinuit; secunda initium, sub quo missam solemnem ab Eugenio papa III, Catalauni ad S. Stephani altare primarium inchoari contigit. Hora tum erat a media nocte fere octava. Porro cum refert Odo visum Constantinopoli solem in forma dimidii panis, ac luxisse dimidium, et dimidii circuli radios abscondisse, quantitatem eclipseos senum digitorum distinctius expressisse non potuit.

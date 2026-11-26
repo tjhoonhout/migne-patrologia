@@ -1,17 +1,17 @@
 ---
-id: pl.163.7715
-sigla: pl.163.letter-to-the-abbot-of-chaumes
+id: pl.163.7715.la
+work: pl.163.7715
 title: "Letter to the Abbot of Chaumes"
-work: "Letter to the Abbot of Chaumes"
 creator: "Pons of Saint-Ruf"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 163"
+authority-type: father
+edition: "PL 163"
 columns: "163–1477B"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7715.xml)"
 status: current
-anchors: "sigla.reference — {#pl.163.colN}"
+anchors: "migne-column — {#pl.163.colN}"
 ---
 
 # Letter to the Abbot of Chaumes
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.163.colN}"
 **Author**: Pons of Saint-Ruf  
 **Series**: PL 163  
 **Columns**: 163–1477B  
-
 [163] {#pl.163.163}
 Epistola ad Calmosiacensem abbatem
 EPISTOLA AD CALMOSIACENSEM ABBATEM Respondet propositis quaestionibus, de quotidiano jejunio, de silentio continuo, de vini abstinentia, deque laneis vestibus canonicorum coenobii Calmosiacensis. (MARTENE Anecdot. t. I, col. 359, ex ms. Stamedii.)

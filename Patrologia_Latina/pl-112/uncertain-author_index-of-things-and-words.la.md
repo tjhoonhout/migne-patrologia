@@ -1,17 +1,17 @@
 ---
-id: pl.112.1361
-sigla: pl.112.index-of-things-and-words
+id: pl.112.1361.la
+work: pl.112.1361
 title: "Index of things and words"
-work: "Index of things and words"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 112"
+authority-type: father
+edition: "PL 112"
 columns: "112"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1361.xml)"
 status: current
-anchors: "sigla.reference — {#pl.112.colN}"
+anchors: "migne-column — {#pl.112.colN}"
 ---
 
 # Index of things and words
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.112.colN}"
 **Author**: Uncertain author  
 **Series**: PL 112  
 **Columns**: 112  
-
 [112] {#pl.112.112}
 Index rerum et verborum
 INDEX RERUM MEMORABILIUM ET VERBORUM LOCUPLETISSIMUS Quae in his RABANI MAURI sex tomis continentur.

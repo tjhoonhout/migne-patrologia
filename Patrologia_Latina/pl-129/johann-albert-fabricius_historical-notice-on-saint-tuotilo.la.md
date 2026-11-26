@@ -1,17 +1,17 @@
 ---
-id: pl.129.4743
-sigla: pl.129.historical-notice-on-saint-tuotilo
+id: pl.129.4743.la
+work: pl.129.4743
 title: "Historical notice on Saint Tuotilo"
-work: "Historical notice on Saint Tuotilo"
 creator: "Johann Albert Fabricius"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 129"
+authority-type: father
+edition: "PL 129"
 columns: "129"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4743.xml)"
 status: current
-anchors: "sigla.reference — {#pl.129.colN}"
+anchors: "migne-column — {#pl.129.colN}"
 ---
 
 # Historical notice on Saint Tuotilo
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.129.colN}"
 **Author**: Johann Albert Fabricius  
 **Series**: PL 129  
 **Columns**: 129  
-
 [129] {#pl.129.129}
 Notitia historica
 NOTITIA HISTORICA IN S. TUTILONEM.(Apud Fabricium Biblioth. med. et inf. Lat.)

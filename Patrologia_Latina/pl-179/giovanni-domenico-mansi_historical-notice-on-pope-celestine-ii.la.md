@@ -1,17 +1,17 @@
 ---
-id: pl.179.6689
-sigla: pl.179.historical-notice-on-pope-celestine-ii
+id: pl.179.6689.la
+work: pl.179.6689
 title: "Historical notice on Pope Celestine II"
-work: "Historical notice on Pope Celestine II"
 creator: "Giovanni Domenico Mansi"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 179"
+authority-type: father
+edition: "PL 179"
 columns: "179"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6689.xml)"
 status: current
-anchors: "sigla.reference — {#pl.179.colN}"
+anchors: "migne-column — {#pl.179.colN}"
 ---
 
 # Historical notice on Pope Celestine II
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.179.colN}"
 **Author**: Giovanni Domenico Mansi  
 **Series**: PL 179  
 **Columns**: 179  
-
 [179] {#pl.179.179}
 Notitia historica
 NOTITIA HISTORICA(MANSI, Concil., tom. XXI, col. 591.)

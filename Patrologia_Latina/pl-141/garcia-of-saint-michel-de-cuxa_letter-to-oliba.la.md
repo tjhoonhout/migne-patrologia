@@ -1,17 +1,17 @@
 ---
-id: pl.141.5037
-sigla: pl.141.letter-to-oliba
+id: pl.141.5037.la
+work: pl.141.5037
 title: "Letter to Oliba"
-work: "Letter to Oliba"
 creator: "Garcia of Saint-Michel-de-Cuxa"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 141"
+authority-type: father
+edition: "PL 141"
 columns: "141"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5037.xml)"
 status: current
-anchors: "sigla.reference — {#pl.141.colN}"
+anchors: "migne-column — {#pl.141.colN}"
 ---
 
 # Letter to Oliba
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.141.colN}"
 **Author**: Garcia of Saint-Michel-de-Cuxa  
 **Series**: PL 141  
 **Columns**: 141  
-
 [141] {#pl.141.141}
 Epistola ad Olivam
 GARCIAE MONACHI CUXASENSIS EPISTOLA AD OLIVAM EPISCOPUM AUSONENSEM De initiis monasterii Cuxasensis, et de sacris reliquiis in eo custoditis. (Circa annum 1040.)(Edidit BALUZ. in Append. ad Marcam Hispanicam, p. 1072, ex chartulario monasterii Cuxasensis.)
@@ -90,5 +89,5 @@ Omnes, inquam, pio amore se invicem diligunt, invicem fovent, et quasi unum corp
 Age ergo festivum diem, turba fidelis laetabundis animis induere fortitudinem, et jubila exsultatione, quoniam tui moerores in gaudium sunt mutati, et triste habitum in amictum laetitiae versum est. Parietem enim discordiae quem aedificaverat diabolus, parietem effodit, et petram non commovit, fundamenta Ecclesiae excussit, et turrem immobilem non elisit; lapides dejecit, et radices non evellit; unctionem vidit, et templi fortitudinem mox deseruit. Lugeat ac erubescat veternosus praedo praedam amisisse, quia impletum videmus quod propheta vaticinante audivimus. Equidem inquit, captivitas a forte tolletur, et quod ablatum fuerat, a robusto salvabitur. Dicamus sane omnes: Gloria in excelsis Deo, et in terra pax hominibus bonae voluntatis (Luc. II, 14) . Evigilemus prorsus et nos, qui habitu vel aspectu hanc conversationem angelicam promeruimus, et nullo modo a speranda clementia, quoniam primicerium angelorum et Christi mirabilium primatem de die in diem quisquis nostrum contemplari valet; a quo totius fidei nostrae unius beneficii praemia conquirat, et omnis conquisitionis profligatio in omnium rerum viventium ac non viventium, immobilium quoque et moveri valentium, corpore vel specie, forma vel genere famulantes, concordi definitione optemus ut proprium vigorem, sed proprie vel ordinem magnum, sive honestatis consuetudinem relevet, et angelicae dignitati vel humanae devotioni ubique pax et veritas custodiat. Nostrum etiam posse et necesse in ejus laude et admiratione totum sublevemus, corporisque visus et mentis recessus huc illucque non divertamus, ut diversitas saecularium ab electione unitatis nostrae omnium voluntates atque consensus perdurare cognoscat; hodie quoque celsius quando Rex regum ad Filii sui nuptias invitavit nos. Nuptiae paratae sunt, inquit, et altilia nostra immolata, Sponsus cum claritate et magnificentia in thalamo residet, et cum gaudio intrantes recipit. Priusquam januae claudantur, velocitate pedum apud principem nostrum concurramus, ne nobis foris remanere contingat. Libenter enim splendorem gloriae figuramque substantiae in sanctis suis glorificemus, et ob reparationem panem et vinum aqua mistum assumendum in formam pristinam in divino amore participemus, ac totis desideriis illum in quo sunt omnia amemus, cujus passionis imitatione immolati et coronati sunt illi quorum quotidie praesentiam veneramur. Celebrem in anniversaria templi portemus festivitatem, et distincte choros reboantibus hymnis lampadibusque accensis in laudem sanctorum pulchram vocem levemus et mentem ad eum qui cum Patre et Spiritu sancto, trinus et unus Deus, vivit et regnat in aevum et in omnia saecula saeculorum. Amen.
 
 
-[141] {#pl.141.141}
+[141] {#pl.141.141.2}
 Textus corruptione insanabili non uno in loco laborat.

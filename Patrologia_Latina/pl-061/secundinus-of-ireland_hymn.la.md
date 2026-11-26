@@ -1,17 +1,17 @@
 ---
-id: pl.061.8276
-sigla: pl.61.hymn
+id: pl.061.8276.la
+work: pl.061.8276
 title: "Hymn"
-work: "Hymn"
 creator: "Secundinus of Ireland"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 61"
+authority-type: father
+edition: "PL 61"
 columns: "61"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/8276.xml)"
 status: current
-anchors: "sigla.reference — {#pl.61.colN}"
+anchors: "migne-column — {#pl.61.colN}"
 ---
 
 # Hymn
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.61.colN}"
 **Author**: Secundinus of Ireland  
 **Series**: PL 61  
 **Columns**: 61  
-
 [61] {#pl.61.61}
 Hymnus
 HYMNUS IN LAUDEM S. PATRICII ADHUC VIVENTIS.

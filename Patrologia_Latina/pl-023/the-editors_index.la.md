@@ -1,17 +1,17 @@
 ---
-id: pl.023.3928
-sigla: pl.23.index
+id: pl.023.3928.la
+work: pl.023.3928
 title: "Index"
-work: "Index"
 creator: "The Editors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 23"
+authority-type: father
+edition: "PL 23"
 columns: "23"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3928.xml)"
 status: current
-anchors: "sigla.reference — {#pl.23.colN}"
+anchors: "migne-column — {#pl.23.colN}"
 ---
 
 # Index
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.23.colN}"
 **Author**: The Editors  
 **Series**: PL 23  
 **Columns**: 23  
-
 [23] {#pl.23.23}
 Index
 INDEX VERBORUM, SENTENTIARUM, ET RERUM MEMORABILIUM. QUAE IN TOMO TERTIO CONTINENTUR.
@@ -87,5 +86,5 @@ V Trinitatis confessio apud Christianos, 460. Tullius rex Oratorum, et Latinae l
 Y Vernum tempus anni, tempus electum est, 360. Virago cur Eva dicta sit, 308. Virgilius, compilator veterum dicebatur, 301. Idem philosophus et poeta, 469. Virtutes apud philosophos in meditullio sunt positae, et omne quod nimis est, sive sursum, sive deorsum, reputatur in vitio, 443. In medio sunt; et nimietas omnis in vitio est, 469. Se invicem sequuntur, et qui unam habuerit, habet omnes, 468. Non est aemulatio in virtutibus, 509. Bonos dies viventi faciunt; vitia, malos, 439. Spirant unguenta, 509. Qui post vitia se refraenat, et virtutum est sectator, laudatur ab Ecclesiaste, 398. Vita. Haec pars nostra est, et hic laboris fructus, si in hac vita umbratili, vitam veram invenire valeamus, 463. Vitio nostro ad pejora labimur quotidie, 448. Voluntas. Melius est juxta sensum cuncta agere, qui animae est oculus, quam voluntatem cordis sequi, 435. Voluptas et concupiscentia comparatur Ebrietati, quae evertit animi vigorem, 397. Praeterita voluptas praesentem non juvat, et exhausta non satiat, 396. Quanto crescunt divitiae et voluptates, tanto sapientia deest in hominibus, 397. Homines luxuriae et voluptatibus totos se tradunt, et quaerunt divitias, quae in necessitate non liberant, 467. Y, littera philosophorum, quid significet, 424, 469.
 
 
-[23] {#pl.23.23}
+[23] {#pl.23.23.2}
 In this index, Roman numerals refer to column numbers printed in the text in bold type.

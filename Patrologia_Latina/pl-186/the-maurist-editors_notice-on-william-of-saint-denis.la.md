@@ -1,17 +1,17 @@
 ---
-id: pl.186.6923
-sigla: pl.186.notice-on-william-of-saint-denis
+id: pl.186.6923.la
+work: pl.186.6923
 title: "Notice on William of Saint-Denis"
-work: "Notice on William of Saint-Denis"
 creator: "The Maurist Editors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 186"
+authority-type: father
+edition: "PL 186"
 columns: "186"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6923.xml)"
 status: current
-anchors: "sigla.reference — {#pl.186.colN}"
+anchors: "migne-column — {#pl.186.colN}"
 ---
 
 # Notice on William of Saint-Denis
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.186.colN}"
 **Author**: The Maurist Editors  
 **Series**: PL 186  
 **Columns**: 186  
-
 [186] {#pl.186.186}
 Notitia
 NOTITIA( Histoire littéraíre de la France, t. XII, p. 545.)
@@ -40,5 +39,5 @@ Guillaume, après avoir quitté Saint-Denys, fut, comme on l' a dit, vivement so
 Suivant M. d' Auteuil, ce n' est pas Suger qui est auteur, comme nous l' avons dit ci-devant, du Livre de son administration, mais Guillaume, qui le composa par son ordre et sous sa direction. La preuve qu' il en donne est la différence du style de ce livre et de celui des autres productions de cet abbé. Mais cette différence ne nous paraît pas assez grande pour contrebalancer l' autorité des plus anciens manuscrits, où ce livre porte en tête le nom de Suger, ni celle du livre même, dans lequel Suger parle toujours en son propre nom.
 
 
-[186] {#pl.186.186}
+[186] {#pl.186.186.2}
 Felib. Histoire de Saint-Denys, p. 136. Mart. Anecdot., t. I, p. 441. Ibid. Ex quibus (pinubus) tanta nucum colligitur abundantia, ut in usus infirmantium non quaerantur amygdala.

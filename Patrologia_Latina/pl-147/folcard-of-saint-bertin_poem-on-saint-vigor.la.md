@@ -1,17 +1,17 @@
 ---
-id: pl.147.4877
-sigla: pl.147.poem-on-saint-vigor
+id: pl.147.4877.la
+work: pl.147.4877
 title: "Poem on Saint Vigor"
-work: "Poem on Saint Vigor"
 creator: "Folcard of Saint-Bertin"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 147"
+authority-type: father
+edition: "PL 147"
 columns: "147"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4877.xml)"
 status: current
-anchors: "sigla.reference — {#pl.147.colN}"
+anchors: "migne-column — {#pl.147.colN}"
 ---
 
 # Poem on Saint Vigor
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.147.colN}"
 **Author**: Folcard of Saint-Bertin  
 **Series**: PL 147  
 **Columns**: 147  
-
 [147] {#pl.147.147}
 Carmen de S. Vigore
 CARMEN FOLCARDI DE S. VIGORE.(ACHERY, Spicil. vet. ed. IV, 576.)

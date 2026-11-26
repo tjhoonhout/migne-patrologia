@@ -1,17 +1,17 @@
 ---
-id: pl.171.1494
-sigla: pl.171.admonition-on-hildebert-of-le-manss-theological-treatise
+id: pl.171.1494.la
+work: pl.171.1494
 title: "Admonition on Hildebert of Le Mans's Theological Treatise"
-work: "Admonition on Hildebert of Le Mans's Theological Treatise"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 171"
+authority-type: father
+edition: "PL 171"
 columns: "171–1067"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1494.xml)"
 status: current
-anchors: "sigla.reference — {#pl.171.colN}"
+anchors: "migne-column — {#pl.171.colN}"
 ---
 
 # Admonition on Hildebert of Le Mans's Theological Treatise
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.171.colN}"
 **Author**: Uncertain author  
 **Series**: PL 171  
 **Columns**: 171–1067  
-
 [171] {#pl.171.171}
 Monitum
 IN TRACTATUM SEQUENTEM MONITUM 1005-1006

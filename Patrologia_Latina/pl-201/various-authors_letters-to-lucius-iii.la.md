@@ -1,17 +1,17 @@
 ---
-id: pl.201.2550
-sigla: pl.201.letters-to-lucius-iii
+id: pl.201.2550.la
+work: pl.201.2550
 title: "Letters to Lucius III"
-work: "Letters to Lucius III"
 creator: "Various authors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 201"
+authority-type: father
+edition: "PL 201"
 columns: "201–1380B"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2550.xml)"
 status: current
-anchors: "sigla.reference — {#pl.201.colN}"
+anchors: "migne-column — {#pl.201.colN}"
 ---
 
 # Letters to Lucius III
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.201.colN}"
 **Author**: Various authors  
 **Series**: PL 201  
 **Columns**: 201–1380B  
-
 [201] {#pl.201.201}
 Epistolae ad Lucium III
 VARIORUM AD LUCIUM III PAPAM EPISTOLAE.

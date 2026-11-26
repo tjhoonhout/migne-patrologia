@@ -1,17 +1,17 @@
 ---
-id: pl.141.8754
-sigla: pl.141.notice-on-arnold-of-saint-emmeram
+id: pl.141.8754.la
+work: pl.141.8754
 title: "Notice on Arnold of Saint Emmeram"
-work: "Notice on Arnold of Saint Emmeram"
 creator: "Georg Waitz"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 141"
+authority-type: father
+edition: "PL 141"
 columns: "141"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/8754.xml)"
 status: current
-anchors: "sigla.reference — {#pl.141.colN}"
+anchors: "migne-column — {#pl.141.colN}"
 ---
 
 # Notice on Arnold of Saint Emmeram
@@ -19,29 +19,28 @@ anchors: "sigla.reference — {#pl.141.colN}"
 **Author**: Georg Waitz  
 **Series**: PL 141  
 **Columns**: 141  
-
 [141] {#pl.141.141}
 Notitia in Arnoldum
 NOTITIA IN ARNOLDUM. AETAS, PATRIA, NATALES, RES GESTAE, SCRIPTA.(Apud PERTZ, Monum. Germ. hist., SS. IV, 543.)
 Arnoldus, ex nobili genere ortus, quippe qui avum maternum Berhtoldum marchionem, paternum Arnoldum virum nobilem ipse dicat 1 , in S. Emmerammi monasterio Ratisbonensi educatus et monachum professus, primum Romanae antiquitatis scriptoribus legendis operam navavit, postea vero eodem modo quo Othlonus a litteris saecularibus transiit ad divinas. Quibus studiis imbutus et « venusto sermone delectatus, » Emmerammi patroni sui Vitam inculta et rustica esse scriptam oratione doluit, ejusque emendandae consilium cepit. Sed fratres venerandam antiquitatem ab homine novarum rerum, ut iis videbatur, studioso tangi sacrilegium rati, ut Arnoldus in exsilium mitteretur, apud abbatem egerunt. Itaque in Saxoniam profectus, Magdeburgi Meginfredum 2 scholae magistrum amicitia sibi conjunxit, quem ut Vitam illam de novo scriberet precibus suis permovit; id quod ultimis Heinrici II annis factum est 3 . Post tres annos ad monasterium reversus 4 , opus imperfectumr eliquit; quod a. 1030 demum Burchardo abbate constituto recepit 5 , neque tamen statim cum aliis communicasse videtur 6 . Sancti enim miracula se scripturum esse jam dudum voverat 7 , eaque partim in antiqua Vita narrata, partim postea Ratisbonae acta Vitae illi adjicienda duxit; in quibus conscribendis eum a. 1035 vel 1036. occupatum videmus 8 . Quo finito, utrumque librum Burchardo abbati inscripsit.--Sed mox novum 9 suscepit laborem, et devotionem erga sanctum ut ostenderet, cultores ejus celebrare sibi proposuit. Primum igitur acta Wolfgangi episcopi et Ramuoldi abbatis narravit, et res Ratisbonenses, quas compertas habuit, memoriae tradidit. Postea cum dialogi formam huic libro imposuisset, latius vagatus est, et ab Ammonicio illo, quem secum loquentem finxit, admonitus, res diversas, historias varias et multiplices, ut Collectii nomini sibi imposito responderet 10 , undecunque collegit; nulloque certo ordine ductus 11 , modo haec, modo illa in schedas retulit. Qua in re aliquandiu occupatus fuisse videtur. Nam paulatim et tarde opus processisse, ipse indicat 12 . Cum Burchardo abbate initium fecisset, sub Udalrico, qui illi a. 1037 successit 13 , alteram scripsit partem 14 , alia aestivo tempore 15 , alia festivitate S. Emmerammi die 22 Sept., appropinquante 16 exaravit; re quadam jam relata, Engilmarus episcopus Parentinus, quem a. 1037 Germaniam visitasse constat, advenit scriptaque comprobavit 17 . Multas igitur res notatu valde dignas collegit, quippe qui ex familia nobili oriundus et in itineribus, quae in Saxoniam et Pannoniam 18 suscepit, versatus, alia ipse vidisset 19 , alia ab amicis et hominibus diversis accepisset 20 . Primo libro praeter Aribonem etiam S. Bonifacii Vitam exscripsit 21 et varia monasterii diplomata 22 , chronica 23 aliaque scripta 24 adhibuit, iisque ita usus est, ut inter gravissimos historiae Bajoaricae sit referendus fontes. Sed quod aegre ferimus, per ambages progressus et sermone nimium copioso usus 25 , adeo librum auxit et pretiosas illas narrationes tantis et tam multis interlocutionibus et disquisitionibus, quae ad historiam illustrandam nihil conducunt, obtexit, ut integrum opus hic nemo legere vellet.
 
 
-[0987B] {#pl.141.0987b}
+[987B] {#pl.141.987b}
 Quae praeter hoc Arnoldus scripsit non magni sunt momenti 26 , Antiphonas et responsoria in S. Emmerammi honorem dum in Pannonia morabatur composuit 27 . A. 1031, ipso, qui praepositus constitutus erat, ordinante, bonorum ad S. Emmerammum pertinentium facta est descriptio 28 . Praeterea homilia De octo beatitudinibus et S. Emmerammo ipsi tribuitur 29 , sed rectius ad alium ejus nominis scriptorem referri videtur 30 .
 
 
-[0988A] {#pl.141.0988a}
+[988A] {#pl.141.988a}
 Arnoldus jam ante medium saeculum XI obiit, quamvis, cum libros suos scriberet, juvenili floreret aetate 31 . Nam Othlonus, qui jam antea monasterium intraverat et post annos aliquot Wolfgangi Vitam scripsit, Arnoldi superstitis nullam facit mentionem, imo mortuum aperte eum designat 32 .
 Arnoldi liber monasterii muros nunquam transgressus esse videtur; certe praeter Othlonum nullus medii aevi scriptor, quod sciam, eo usus est. Saeculo XVI vero Aventinus 33 et Laurentius Hochwart 34 plura inde hauserunt. Canisius a. 1602 opus ex codice, nisi valde fallor, autographo luci dedit (Ant. lectt. II. p. 1., repet. Basnage III, 1. p. 88) , post quem fragmenta tantum a Mabillonio (Act. VI, 1, p. 5 et 476) et Suyskeno (Act. SS. Sept. VI, p. 486) edita sunt 35 , et haec quidem ex codice S. Emmerammi, curante abbate Frobenio emendata.
 
 
-[0988B] {#pl.141.0988b}
+[988B] {#pl.141.988b}
 1. Codex ille inter Monacenses (Emmer. O 3) asservatus, a Cl. Foringer in usus nostros versus est. Librum membr. s. XI accurate exaratum Arnoldi esse autographon, emendationes eadem manu saepissime in textum inductae et additiones in margine factae aperte docent. Exhibet f. 9 Arnoldi officium S. Emmerammi, f. 16 breve Arnoldi carmen 36 , cui epistola Burchardo directa subjicitur. Fol. 21 sequitur Meginfredi Vita S. Emmerammi, f. 35o primus Arnoldi liber, cujus ultima verba recentiori manu (s. XV) in ima folii 58 parte adjecta sunt. Nam quod quaternionem complebat folium cum his lineis excisum est; id quod jam s. XV factum fuisse, paginarum numeri hoc tempore ascripti ostendunt 37 . Secundus liber an hoc volumine unquam comprehensus sit, dubitarim; certe Canisius, qui etiam hujus autographon habebat, alibi eum invenerit oportet. Jam medio saeculo XVIII nullum ejus exemplar in S. Emmerammi fuit monasterio 38 . Quae cum ita sint et cum etiam codices Admontenses mbr. s. XI primum tantum librum exhibeant 39 , alterum ex Canisii editione exprimendum feci.
 
 
-[0990A] {#pl.141.0990a}
+[990A] {#pl.141.990a}
 G. WAITZ.
 
 
-[141] {#pl.141.141}
+[141] {#pl.141.141.2}
 I. 13. A. Berhtoldo genus comitum de Cham et Vochburg deducitur, quo factum est ut etiam Arnoldum ad hanc familiam multi referrent.--Ipse I, 13, neptim nominat, quae Adalrammo nobili viro nupserat. Eumdem esse quem Trithemius magistrum Fuldensem fuisse et Chronicon Fuldense aliaque multa scripsisse dicit (Chron. Hirsaug. a. 986. I. p. 128) , Canisius (II. Praef.) , Vossius (de H. L. II, 42.) aliique putarunt; sed C. Suyskenus (Act. SS. Sept. VI. p. 456) recte monet, hunc secundum Trithemii calculos (p. 153) jam a. 1010. obiisse. In Necrologio Fuldensi vero inter a. 1000-1050, nullus Meginfredus occurrit. Nescio an Trithemius sua ex ingenio finxerit. Arnoldi epist. ad Burchardum. Arnoldi epist. ad Burchardum. Ita epistolae verba intelligenda esse puto. Nam tribus annis opus absolutum esse, Arnoldus dicere nequibat, cum id Heinrici II tempore, i. e. ante a. 1024 susceptum anno demum 1030 acceperit. In adventu vestro--venit libellus: ad Burchardum scribit. Hic vero a. 1036, ex Augiensi monasterio ad Ratisbonensem abbas venit; v. Ann. S Emmerammi min. Mon. SS. I, p. 94, Hermann. Contract., a. 1030. II, 52. In secundi libri a. 1036 et 1037. scripti praefatione dicit: quem praeterito anno de miraculis conscripseram libellum. Epist. ad Burchardum. C. 35: nunc restat ut secundum nomen tuum o Collectiti, quae posthinc colligenda sint diligenter subscribantur: cf. c. 69. C. 50: opusculum . . quocunque per varietatem sententiarum vagatum fuerit. C. 7, II, 61. Ann. S. Emmerammi min. l. l. C. 48. C. 21. C. 49. C. 53. II praef. c. 22. I, 5, 12; II, 22, 46 ( Hoc signum ipsi nos vidimus et manibus nostris palpavimus ), 47, 52, 56, 57. Guntharium eremitam, de quo c. 61 sqq. agit, ipse noverat, c. 68. I, 7, 8, 13, 17; II, 12, 23, 28, 34, 45 ( Hujus rei testimonium perhibere solent fratres congregationis nostrae fideles, qui tunc forte aderant ). 53, 61, 68, 75. I, 1. I, 5, 7. II, 24. Fortasse Annales S. Emmerammi minores indicat. I, 1: pitacea, e quibus haec excerpsimus; cf. c. 5. Juvenilem suam verbositatem ipse arguit II, 51. Sed: Neque, inquit (c. 17) , haec aliter describere proposui, nisi ut fidelium prosint aedificationi; cf. c. 56, etc. Anon. Mellic. de SS. eccl. c. 62. nonnisi dialogum affert. Ep. ad Burchardum; praef. libr. II Edit. Act. SS. Sept. VI, p. 512. Ed. Pez I, 3, p. 67: Anno ab Incarnatione Domini nostri Jesu Christi 1031, indictione XIV, rerum coenobii sancti Emmerammi sub abbate Burchardo, ipso jubente, et nihilominus Arnoldo praeposito eas disquirente, fratrum coetu familiaque probante, praesens descriptio facta est. Hunc abbatem misit nobis Augia, quem conservans gratia superna, adaugeat omnia sibi commissa. Pez IV, 2. p. 29. In fine hi versus leguntur: Arnolt abba logon tractat, quem dixerat oon; Mercedem gratis monadem dans octo beatis. Sed Arnoldum non abbatem fuisse, jam Suyskenus monuit l. l. p. 457. Quod Aventinus laudat opus Arnoldi de SS. eccl. librum esse hic editum, jam Pez IV. praef. p. VI. putavit. Nam in epist. ad Burchardum dicit: Tum--collegi qui fuerint scriptores ecclesiastici, quos deinceps recenset.--Arnulfus monachus, cujus Sigibertus de SS. eccl. c. 157. mentionem facit ( Arnulphus monachus, excipiens de Proverbiis Salomonis convenientiores sententias, et litteram et allegoriam metrico lepore scripsit et digessit ) procul dubio alius fuit. Ep. ad Burchardum, II, 51. Praef. supra p. 525. Libro de translatione S. Dionysii epistola ad Leginwardum abbatem a. 1048. constitutum praemissa est (I. B. Kraus de transl. S. Dionysii p. 132.) , in qua abbatem S. Remigii Remensem Ratisbonam venisse ibique de situ hujus urbis plura ex Arnoldi ore accepisse narratur; sed quo factum sit tempore non indicatur. Ceterum de narratione illa, quae inter genuinos historiae fontes nullo modo potest recenseri, alio loco sermo erit Cf. n. 29. Oefele SS. R. Boic. I. p. 161 sqq. 176 etc. Alia Jun. III. p. 415, 420. Hoc Pez IV, 2. p. 37. edidit, I. B. Kraus (de transl. tab. XIII.) aeri incisum exhibuit. Fol. 58. enim signatum est 77, quod excipit 78. nunc 60, in quo Tractatus gente constantis venerandi sacerdotis de passione et gloria beati Emmerammi martyris (Pez IV, 2. p. 23.) incipit, quem f. 66. Arnoldi homilia supra memorata sequitur. Folia 59. 64. 65. et reliqua s. XV. adjecta sunt; v. Archiv. VIII. V. Ratisbona monast. ed. 4. (1752) p. 112. Codd. S. Emm. O. 4. et O. 5., qui primum librum continent, s. XV. ex autographo exscripti sunt. Cod. S. Emm. Y. 4. s. XVII. chart. quaedam ex Canisii editione habet excerpta. Archiv. VI, 172, 174.

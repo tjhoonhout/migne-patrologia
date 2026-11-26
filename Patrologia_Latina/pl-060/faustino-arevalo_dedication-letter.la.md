@@ -1,25 +1,24 @@
 ---
-id: pl.060.524
-sigla: pl.60.dedication-letter
+id: pl.060.524.la
+work: pl.060.524
 title: "Dedication Letter"
-work: "Dedication Letter"
 creator: "Faustino Arevalo"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 60"
-columns: "60–0599"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 60"
+columns: "60–599"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/524.xml)"
 status: current
-anchors: "sigla.reference — {#pl.60.colN}"
+anchors: "migne-column — {#pl.60.colN}"
 ---
 
 # Dedication Letter
 
 **Author**: Faustino Arevalo  
 **Series**: PL 60  
-**Columns**: 60–0599  
-
+**Columns**: 60–599  
 [60] {#pl.60.60}
 Epistola dedicatoria
 Epistola dedicatoria.
@@ -30,7 +29,7 @@ III. Etenim in praestantissimo sublimiorum disciplinarum curriculo ecquae pars e
 IV. Magno exterarum etiam gentium plausu celebratur politicus ille, sed multo magis Christianus heros, cardinalis Franciscus Ximenez de Cisneros, quod Liturgiam Isidorianam, quam Gothicam alii, alii Mozarabicam vocitant, non tam typis quam aeternitati commiserit. Ejus tu vestigiis insistere dum voluisti, longius etiam progressus es; sive missae Mozarabicae Explicationem a te elaboratam, exemplarque absolutum totius missae et Horariarum precum hujuscemodi liturgiae Angelopoli typis expressa perpendamus, sive nitorem, elegantiam, magnificentiam Breviarii Mozarabici, quod Matrici recudendum curasti, tabularum praeterea aeri incisarum artificium consideremus, sive, quod magis tuum est, prolegomena ad novam hujus Breviarii editionem inspiciamus, quibus de veteri divino officio Ecclesiae Hispanae tam docte disseris, ut nihil supra.
 
 
-[0597] {#pl.60.0597}
+[597] {#pl.60.597}
 V. Dicerem hoc quidem loco de academicis consessibus a te, princeps eminentissime, ad illustrandam liturgiam constitutis aut promotis, nisi properantem me ad sese vocaret sumptuosa et magnificentissima editio Patrum qui sedem tuam pontificalem antiquis temporibus obtinuerunt. Quorum scriptis singularem splendorem, et lumen non solum doctis et opportunis praefationibus attulisti, verum etiam subjectis adnotationibus ex intima theologia, ex multiplici antiquitatum ecclesiasticarum notitia, atque exquisita artium reconditarum intelligentia profectis. Quo in genere studiorum silentio praetereundum mihi non est quod opera conterranei tui sancti Martini Legionensis, viri theodidacti, quorum editionem litterati homines jam diu expetebant, nonnulli incassum tentaverant, tu primus ad exemplar ex chirographo auctoris descriptum quatuor magnis voluminibus in publicam lucem emiseris.
 VI. Neque vero praetermittere licet antiquissima novi orbis Concilia, quae, dum archiepiscopatus Mexicani infulis ornatus esses, maxima diligentia summoque studio collecta, catalogis antistitum singularum ecclesiarum provinciae Mexicanae, aliisque insignibus monumentis illustrata, typis mandasti: neque illos egregios duos doctrinae Christianae populo explicandae libros, quos catechismos dicimus, jussu et auctoritate concilii IV Mexicani, cui etiam ipse praefuisti, tua potissimum opera juvante, Mexici divulgatos. Nobiliora ubique sunt, multoque gravioris ponderis vetusta Ecclesiae Hispanae concilia, quae modo in summam redacta, modo perinde disposita et distributa, ut corpus juris canonici digestum est, te nimirum praeclaro auspice, in communem utilitatem prodierunt. Huc etiam referri potest quod tot tamque flagitiosis libris in vulgus contra religionis vel decora, vel fundamenta disseminatis sacrum Tridentinum concilium Hispanice conversum, tuoque patrocinio decoratum peropportune opposueris.
 VII. Illis vero munificam tuam dexteram porrigere nunquam destitisti, qui tuta via ad graviora haec studia adolescentium ingenia amoenioribus politioris litteraturae praeceptis, aut philosophicis institutionibus deducunt. Quanquam hoc in argumento praecipuam laudem merentur illa ipsa quae tu in volumine Epistolarum, aliorumque operum tuorum Toleti formis expresso prudentissime tradidisti, dum scilicet novam editionem Rhetorices sacrae incomparabilis viri Ludovici Granatensis commendas, aut de recta studiorum ratione verba facis, ad majorum utique normam, quoad ejus fieri possit, accommodanda.
@@ -40,5 +39,5 @@ X. His et similibus aliis tuis praeceptis et cohortationibus, princeps eminentis
 XI. Intelligo, princeps optime, tantam dignitatem et magnificentiam in publicis pietatis operibus quae summatim perstrinxi, consistere non posse sine privata illa continentia caeterisque virtutum praesidiis quibus episcopum instructum esse oportet, eum potissimum qui summum honoris gradum in Ecclesia Hispana tenet, et quem potentissimus rex catholicus Carolus IV, aequissimus meritorum aestimator, inter ipsa suscepti regni initia SS. D. N. Pio VI commendavit, ut in sacrum collegium eminentissimorum S. R. E. cardinalium cooptaretur. Verum tantarum laudum praeconium, de quibus nec breviter dicere propositum mihi est, dum aliquis vigebit humanitatis sensus, Hispania celebrare non desistet, et per universum orbem Christianum, dum stabunt sacrae Litterae, tuum dulcissimum et immortale nomen personabit.
 
 
-[0599] {#pl.60.0599}
+[599] {#pl.60.599}
 XII. Hoc unum a te, eminentissime princeps, dum ad sacrae purpurae osculum venerabundus accedo, pro tua mihi cognitissima humanitate non solum exspecto, verum etiam postulo, et, si pateris, omni studio contendo, ut in Dracontii tui gratiam ejus editorem in tuam fidem et clientelam velis recipere. Ex quo profecto fiet ut hic meus quantuluscunque conatus aliquando, si tantum sperare licet, inter argumenta singularis amoris tui, et benevolentiae erga ecclesiasticarum disciplinarum cultores, possit aliquem vel extremum locum nancisci.

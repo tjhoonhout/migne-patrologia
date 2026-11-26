@@ -1,25 +1,24 @@
 ---
-id: pl.072.762
-sigla: pl.72.antiphonary-of-the-monastery-of-bangor
+id: pl.072.762.la
+work: pl.072.762
 title: "Antiphonary of the Monastery of Bangor"
-work: "Antiphonary of the Monastery of Bangor"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 72"
-columns: "72–0606B"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 72"
+columns: "72–606B"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/762.xml)"
 status: current
-anchors: "sigla.reference — {#pl.72.colN}"
+anchors: "migne-column — {#pl.72.colN}"
 ---
 
 # Antiphonary of the Monastery of Bangor
 
 **Author**: Uncertain author  
 **Series**: PL 72  
-**Columns**: 72–0606B  
-
+**Columns**: 72–606B  
 [72] {#pl.72.72}
 Antiphonarium monasterii Benchorensis
 ANTIPHONARIUM MONASTERII BENCHORENSIS.( Murat. anecd. t. IV, p. 121 sqq. )
@@ -29,18 +28,18 @@ In antiphonarium monasterii Benchorensis.
 Ex Codice ms. Ambrosianae Bibliothecae, num. 10, lit. C descriptum per me fuit hoc opusculum. Mutilus est liber non uno in loco; vetustatem autem illius ad annos pene mille ascendere conjeci, charactere ad Saxonicum accedente, litterisque nonnullis minio distinctis. Celebre autem olim fuit in Ultonia Hiberniae Provincia Benchorense, sive Banchorense monasterium diversum ab altero Benchorensi coenobio in Wallia Angliae provincia sito. Usserius in Britannicar. Ecclesiar. Antiquitatibus, pag. 476 et 531, ad Benchorense Hibernicum coenobium refert locum desumptum e lib. II, cap. 2, Hist. Eccles. Bedae, cujus verba sunt: « Erant autem plurimi eorum de monasterio Bancor., in quo tantus fertur fuisse numerus monachorum, ut cum in septem portiones esset cum praepositis sibi rectoribus monasterium divisum, nulla harum portio minus quam trecentos homines haberet, qui omnes de labore manuum suarum vivere solebant. » Similia habet Gotselinus monachus Bertinianus in Vita sancti Augustini Cantuar. episc. At haec potius spectare ad alterum coenobium Benchorense in Angliae provincia Wallia positum, praeter alios clarissimos viros Mabillonius arbitratur in notis ad laudatam Vitam sancti Augustini scriptam a Gotselino monacho Bertiniano, tom. I Act. sanct. ord. sancti Benedicti. Et revera animadvertere hic possumus, Benchorensium monachorum cladem Bedae memoratam in eo Monasterio contigisse, cui praefuerat Dinooth abbas, de quo tamen nullam mentionem habet Catalogus priorum Benchorensium in Hibernia abbatum, qui in Antiphonario nostro occurrit. At Usserii sententiam roborat locus e Vita sancti Comgalli descriptus, quem ipse affert pag. 472. Ita vero scribit ejus Vitae auctor: « In diversis monasteriis et cellis tria millia monachorum sub cura sancti Patris Comgalli fuerunt; sed major et nominatior caeteris praedictum monasterium Beanchor est, » etc. Sanctus itidem Bernardus Clarevallensis abbas in Vita sancti Malachiae, cap. 6, laudes Hibernici Benchorensis monasterii persequitur, eique ascribit quae Britannico tribuere videtur Beda loco citato.
 
 
-[0581] {#pl.72.0581}
+[581] {#pl.72.581}
 Ad usum itaque insignis illius monasterii in Hibernia siti fuit Antiphonarium nunc a nobis evulgatum. E Bobiensis autem coenobii Bibliotheca in Ambrosianam transiit Codex cura amplissimi cardinalis Friderici Borromaei, cui Bibliotheca illa suum ortum debet, urbs, et archiepiscopatus Mediolanensis, omnesque litterati plurima aeternum debebunt. Neque mirum, quod in Bobiensi coenobio monumentum hoc asservaretur. Celeberrimi hujus monasterii institutor fuit sanctus Columbanus abbas, qui ut Jonas Bobiensis monachus in ejus Vita narrat, non alibi monachorum albo nomen primum dederat, quam in monasterio, « cujus est vocabulum Banchor, » illo nempe, quod in Hibernia situm fuisse diximus. Proinde inter Bobienses et Benchorenses monachos magna in posterum quoque necessitudo intercessit, ac amoris commercium. Et quanquam excogitare non possimus, ab ipso sancto Columbano delatum in Italiam Antiphonarium istud fuisse, cum ibi quaedam habeantur quae aliquot duntaxat post ejus mortem annis contigere; attamen ab ejus discipulis, proximisve successoribus id factum non immerito opinor.
 Quando autem in usu Benchorensium fuerit hocce Antiphonarium, conjicere possumus ex ipsius postremis lineis, ubi Memoria abbatum nostrorum exhibetur. Primus Benchorensis monasterii abbas ibi numeratur sanctus Comgillus, qui sancti Columbani magister ac in eruditione pietatis pater fuit. Ita de Columbano laudatus Jonas: « Dedit deinde operam ut monachorum necteretur societati, et monasterium, cujus est vocabulum Banchor, petiit, in quo virtutum praesul ubertate cluebat beatus Commogellus, egregius inter suos monachorum pater. » Quamobrem sanctus Comgillus floruit circiter annum Christi 580, et adhuc Benchorensi monasterio praeerat, cum sanctus Columbanus ex Hibernia in Gallias processit, nova monasteria instituturus: quod paulo ante annum Christi 590 accidisse Mabillonius contendit in notis ad eamdem sancti Columbani Vitam saec. II Act. sanct. ord. sancti Benedicti. Baleus, Centur. I, cap. 53, Script. Britann., sancti Comgilli aetatem nimium anticipat, cum illum coenobio Benchorensi praepositum anno Christi 530 scribit, eique regendum Britannicum, non vero Hibernicum, Benchorense monasterium tribuit. Usserius ejus mortem figit in anno Christi 601, pag. 494 Antiq. Britannicarum.
 Succedunt in Antiphonario abbates Beognous, Aedeus, Simlanus, Fintenanus. Michlaisreus, Seganus, Beracnus, Cumnenus, Columba, Aidanus, Bautherius, Cronanus, Camanus et Cronanus. De postremo haec ibi leguntur: Christo nunc sedet supremus Hymnos canens quindecimus Zoen ut carpat Cronanus, Conservet eum Dominus. Quos convocabit Dominus Coelorum regni sedibus. Quae sane indicare videntur, Cronanum tunc etiam temporis in vivis fuisse, cum ei Zoe, id est, vita, optetur, et dicatur convocandus ad Coelorum regni sedes. Attamen cum scriptum ibi sit quos convocabit, non vero quem convocabit, vehemens oborta mihi dubitatio est, ne convocabit idem sit atque convocavit, quod in superioribus repetitum videas; et praecipue cum postremus etiam ex his abbatibus inter sanctos invocandos enumeretur.
 
 
-[0582] {#pl.72.0582}
+[582] {#pl.72.582}
 Quod si revera Cronanus abbas tunc vivebat, tempus quo Antiphonarium illud concinnatum fuit aut in usu erat, divinare fortasse liceret. In antiquo catalogo sanctorum Hiberniae, quem Usserius publici juris fecit, pag. 473 laudati Operis, Cronanus nescio quis presbyter sanctus enumeratur. Tres vero Cronanos deinde agnoscit Usserius ipse pag. 502. Primus anno Christi 640 vixisse in Hibernia fertur. Secundus anno Christi 665 mortem obiisse dicitur in Hibernicis Annalibus. Tertius abbas fuit magnificique monasterii fundator in Tipperariensi comitatu. Videndus etiam Bollandus ad diem primam Januarii, ubi refert Vitam sancti Mochuae, sive Cronani, quem facit discipulum sancti Comgilli, et abbatem. Nos in catalogo Benchorensium abbatum duos Cronanos reperimus. A vero non abhorret recentiorem inter eos floruisse circiter annum Christi 660; quanquam si recte memini, Gabriel Bucelinus in libro de sanctis Viris ord. sancti Benedicti, quem olim vidi, scribit, Cronanum Benchorensem abbatem vixisse circiter annum Christi 636. Quae tamen ita dicta velim, ut non putem propterea Codicem ipsum quo sum usus ad eam ipsam aetatem esse referendum, cum exemplar in Ambrosiana asservatum, et certe vetustissimum, ex antiquiore tamen Codice describi subinde per monachos Bobienses sive Benchorienses potuerit.
 Quod est ad reliquos abbates, eruditis locus erit inquirendi eorum tempus ac memoriam in antiquis Annalibus, atque Agiologiis, ac potissimum in vastis Bollandistarum libris, eamque in rem plurimum opis conferent quae de sanctis Hiberniae viris vaganti, sed magni tamen facienda, eruditione congessit memoratus Usserius in libro Antiquitatum Britannicarum. Hic interim adnotasse juvabit priorem hymnum, qui in hoc Antiphonario occurrit, tribui sancto Hilario Pictaviensi episcopo, illis verbis: Hymnum sancti Hilarii de Christo. Et profecto compertum est inter eruditos, teste sancto Hieronymo, Hymnorum librum a sancto Hilario fuisse compositum. Ex iis etiam nonnullos in ecclesia decantari solitos fuisse tradit concilium Toletanum IV, anni 633. At in hymno nunc a nobis producto majorem fortasse elegantiam desiderabunt nonnulli, ut eum sancto Hilario ascribant.
 
 
-[0583] {#pl.72.0583}
+[583] {#pl.72.583}
 Ad haec legimus in Antiphonario nostro Hymnum sancti Patricii magistri Scotorum. Memini autem, clarissimum virum P. D. Bernardum de Montefaucon, dum olim Mediolani ageret, conspecta Codicis hujus, ac monumenti vetustate, mihi ostendenti fuisse gratulatum. Narrabat quippe, in Galliis esse eruditum quemdam, cui nata suspicio fuerat non ipsas solum sancti Patricii res gestas, sed eumdem sanctum Patricium inter Fabulas Romanenses esse amandaudum, tantis nempe anilibus commentis deturpata fuerat sancti illius episcopi Historia. At profecto unus hic hymnus satis esse potest ad confirmandam veritatem cum insignium Patricii operum, tum celeberrimae famae, quae de sancto viro ad nostra usque tempora permanavit. Tu uberiora, etsi non paria antiquitate, ab Usserio pete, cap. 17, pag. 425 et seq., Britannic. Antiquitatum.
 
 ### IN NOMINE DEI SUMMI.
@@ -72,7 +71,7 @@ Dicerent Christum negandum; Turbis sanctus traditur; Impiis verbis grassantur; S
 Scandere crucem jubetur Innocens pro noxiis; Morte carnis, quam gerebat, Mortem vicit omnium.
 
 
-[0584] {#pl.72.0584}
+[584] {#pl.72.584}
 Tum Deum clamore magno Patrem pendens invocat . . . . . membra Christi . . . . . . . . . . . . . . . . . .
 Vela templi scissa pendent; Nox obscurat saeculum; Excitantur de sepulchris Dudum clausa corpora.
 Adfuit Joseph beatus; Corpus myrra perlitum Linteo rudi ligatum Cum dolore condidit.
@@ -85,7 +84,7 @@ Mox videtur a beatis, Quos probavit, fratribus, Quod redisset ambigentes, Intrat
 Dat docens praecepta legis, Dat divinum Spritum, Spiritum Dei perfectum, Trinitatis vinculum,
 
 
-[0585] {#pl.72.0585}
+[585] {#pl.72.585}
 Praecipit totum per orbem Baptizari credulos, Nomen Patris invocantes, Confitentes Filium.
 Mystica fide revelat Tinctos sancto Spiritu, Fonte tinctos innovatos, Filios factos Dei.
 Ante lucem turba. . . . . . . . Concinit. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
@@ -121,7 +120,7 @@ Primumque signum Portendit discipulis Aquae conversae In sapore nectaris.
 Tum per prophetam Completur ut dictum: Saliet claudus Ut cervus perniciter.
 
 
-[0586] {#pl.72.0586}
+[586] {#pl.72.586}
 Planaque fatur Absoluto vinculo Lingua mutorum, Imperante Domino.
 Surdi sanantur, Caeci, atque leprosi, Fune retroso Suscitantur mortui.
 Totidem panes Quinque dividit virum Saturaturis Procul dubio millibus.
@@ -139,7 +138,7 @@ Exaltans caput Universi corporis, In Trinitate Locavit Ecclesiae.
 In hoc caelitus Jubet portas principes Regi cum sociis Eternales pandere.
 
 
-[0587] {#pl.72.0587}
+[587] {#pl.72.587}
 Errantem propriis Evehens certissimam Supernis ovem Humeris ovilibus.
 Quem expectamus Adfuturum Judicem Justum cuique Opus suum reddere.
 Rogo quam tantis Talibusque donariis Vicem condigne Possumus rependere?
@@ -182,7 +181,7 @@ Accedant omnes Pura mente creduli, Sumant aeternam Salutis custodiam.
 Sanctorum custos Rector quoque Dominus Vitae perennis Largitur credentibus.
 
 
-[0588] {#pl.72.0588}
+[588] {#pl.72.588}
 Coelestem panem Dat esurientibus De fonte vivo Praebet sitientibus.
 Alpha et omega Ipse Christus Dominus Venit venturus Judicare homines.
 
@@ -205,7 +204,7 @@ Sancto quoque Spiritui; Perfecta enim Trinitas, Uniusque substantiae Laudanda no
 Terrorem tempus hoc habet, Quocum vastator angelus Aegypto mortem intulit, Delevit primogenita.
 
 
-[0589] {#pl.72.0589}
+[589] {#pl.72.589}
 Haec justis hora salus est, Et quos idem tunc angelus Ausus punire non erat Signum formidans sanguinis.
 Aeygptus flebat fortiter Tantorum diro funere; Solus gaudebat Israhel Agni protectus sanguine.
 Nos vero Israhel sumus, Laetamur in te, Domine, Hostem spernentes et malum, Christi defensi sanguine.
@@ -238,7 +237,7 @@ Respice.
 Lumen de lumine Referemus Filium Patris, Sanctumque Spiritum In una substantia,
 
 
-[0590] {#pl.72.0590}
+[590] {#pl.72.590}
 Respice. Unigenitus, et primogenitus, A te obtinemus Redemptionem nostram.
 Respice. Natus es Spiritu sancto, Ex Maria virgine; In idipsum in adoptionem Filiorum, qui tibi Procreati ex fonte vivunt.
 Respice. Haeredes et quohaeredes Christi tui, in quem, Et per quem cuncta creasti, Quia in praedestinatione A saeculis nobis est Deus Jesus, qui nunc coepit.
@@ -255,7 +254,7 @@ Beata Christi custodit Mandata in omnibus Cujus opera refulgent Clara inter homi
 Constans in Dei timore Et fide inmobilis Super quae aedificatur, Ut Petrum Ecclesia Cujusque apostolatum A Deo sortitus est, In cujus portae adversum Inferni non praevalent.
 
 
-[0591] {#pl.72.0591}
+[591] {#pl.72.591}
 Dominus illum elegit Ut doceret barbaras Nationes, et piscaret Per doctrinae retia, Et de saeculo credentes Traheret ad gratiam Dominum qui sequerentur Sedem ad aetheream
 Electa Christi talenta Vendit euangelica, Quae Hibernas inter gentes Cum usuris exigit, Navigiis hujus laboris Tum operae pretium Cum Christo regni coelestis Possessurus gaudium.
 Fidelis Dei minister, Insignisque nuntius Apostolicum exemplum, Formamque praebet bonis, Qui tam verbis quam et factis Plebi praedicat Dei, Ut quem dictis non convertit Fructu provocet bono.
@@ -272,7 +271,7 @@ Quem pro meritis Salvator Provexit pontificem, Ut in coelesti moneret Clericos m
 Regis nuntius invitans Credentes ad nuptias Qui ornatur vestimento Nuptiali indutus, Qui coeleste haurit vinum In vasis coelestibus, Propinansque Dei plebem Spiritale poculum.
 
 
-[0592] {#pl.72.0592}
+[592] {#pl.72.592}
 Sacrum invenit thesaurum Sacro in volumine, Salvatorisque in carne Deitatem pervidet, Quem thesaurum emit sanctis Perfectisque meritis, Israhel vocatur hujus Anima videns Deum.
 Testis Domini fidelis In lege catholica, Cujus verba sunt divinis Candida oraculis, Ne humanae putent carnes Aesseque a vermibus, Sed coelesti alleantur Sapore ad victimam.
 Verus cultor et insignis Agri euangelici, Cujus semina videntur Christi euangelia, Quae divino serit ore In aures prudentium, Quorum quoque corda ac mentes Sancto arat Spiritu.
@@ -286,7 +285,7 @@ Hymnum sancti Comgilli abbatis nostri.
 Recordemur justitiae Nostri patroni fulgide Comgilli sancti nomine Refulgentis in opere. Adjuti Dei Flamine Sancto claroque lumine, Trinitatis celsissimae Cuncta tenentes regmine, Quem Deus ad aetherea Conduxit habitacula, Ab angelis custodita, Permansura in saecula. Audite pantes ta erga Allati ad angelica Athletae Dei abdita A juventute florida Aucta in legis pagina, Alta sancti per viscera Apta fide justitia, Ad Dei ducta gaudia, Alti adlata merita Affatim concordantia,
 
 
-[0593] {#pl.72.0593}
+[593] {#pl.72.593}
 Ab angelis. Bonam vitam, justitiam, Benignitatem floridam, Caritatem firmissimam, Deo primo adhibitam, Juxta mandatum solidam In regno praestantissimam, Proximis saepe debitam Corde sereno placitam Efficiebat cognitam In futuro fructiferam,
 Quem Deus. Contemptum mundialium Voluptatum, praesentium Vitiorum firmissimum Infirmos devastantium Verborum cogitaminum Parte laeva versantium Continebat per viscerum Secreta vigilantium
 Ab angelis. Doctus in Dei legibus Divinis dictionibus Ditatus sanctis opibus, Deo semper placentibus, Dedicatus in moribus, Dei Stephanus agius Docebat sic et caeterus Dicta docta operibus
@@ -299,7 +298,7 @@ Quem Deus. Lampadem sapientiae Constituit in pectore, In thesauro sapientiae Con
 Ab angelis. Magnum adprehendit bradium Aeterna vita condignum Adeptus sanctum praemium Post laborem firmissimum, Cujus perfectum meritum Vocamus in auxilium, Ut mereamur omnium Vitiorum excidium.
 
 
-[0594] {#pl.72.0594}
+[594] {#pl.72.594}
 Quem Deus. Notus sanctorum coetibus Abbatem in ordinibus Monachorum militibus Anachoretarum sensibus Synodum sanctis plebibus Immo vir apostolicus Clarus cunctis in sortibus, Adauctus in sublimibus
 Ab angelis. O petram solidissimam In fundamento positam, O contemptorem omnium Rerum nequam praesentium, O ducem sanctum militum Domino milantium O tyronem fortissimum Domino totum deditum.
 Quem Deus. Positus muri ferrei Vice in luce populi Dissipare, disperdere, Cuncta mala destruere, Aedificare, plantare Bona tota in commune More sancti Hieremiae Constituti in culmine.
@@ -309,7 +308,7 @@ Ab angelis. Sapiens suos internos Sanctos elevans oculos Deducebat ad superos Ca
 Quem Deus. Tulit suam memoriam Ad mansionem supernam Caram Deo, et floridam Suam exercens animam, Contempnens terram subdolam, Vanam omnem insaniam Domans cum Abraham Ad terram illam optimam.
 
 
-[0595] {#pl.72.0595}
+[595] {#pl.72.595}
 Ab Angelis. Vitam aeternam fulgida Adeptus est sub corona, Ubi adsumet praemia Permansura in saecula Comitaturus agmina Angelorum praecipua Inquirens semper talia Vigilans in Ecclesia.
 Quem Deus. Xhristum orabat Magistrum, Summum ornans obsequium, Christi gerens officium Actum per apostolicum. Hujus sequens vestigium Ducens Deo exercitum In sanctum habitaculum Trinitatis lectissimum.
 Ab angelis. Hymnum Deo cum cantico Immolabat Altissimo, Diei noctis circulo Orans saepe cum triumpho, Nunc cantavit sub numero Canticum novum Domino, Junctus choro angelico Summo sanctis in jubilo.
@@ -336,7 +335,7 @@ Tuis parce supplicibus Sexta hora orantibus, Qua fuisti pro omnibus, Christe, in
 ### Ad nonam.
 
 
-[0596] {#pl.72.0596}
+[596] {#pl.72.596}
 Ad nonam.
 Exaudi preces omnium Nona hora orantium, In qua, Christe, Cornelium Visitasti per angelum. Qui regnas.
 
@@ -366,20 +365,20 @@ Deus, qui pulsis tenebris Diei lucem tribuis, Adventum veri luminis Tuis effunde
 Item ad Secundam.
 
 
-[0595] {#pl.72.0595}
+[595] {#pl.72.595.2}
 Exaudi nos, Domine, supplices tuos, qui in hac hora prima diei referimus tibi gratias Domino Deo nostro, qui nos redemisti tuo sancto sanguine, ut preces ac petitiones nostras vice primitiarum tibi oblatas pie clementerque suscipias. Qui regnas.
 Ad horam Tertiam.
 Tibi subnexis precibus Christo Domino supplicamus, qui in hora tertia diei Spiritum sanctum apostolis orantibus emisisti, ejusdem gratiae participationem nobis poscentibus jubeas concedi. Qui regnas.
 
 
-[0596] {#pl.72.0596}
+[596] {#pl.72.596.2}
 Ad horam Sextam.
 Omnipotens aeterne Deus, qui nobis magnalia fecisti, sexta hora sanctam Crucem ascendisti, et tenebras mundi inluminasti, sic et corda nostra inluminare digneris. Qui regnas.
 Ad horam Nonam.
 Nona agitur diei hora. Ad te, Domine, directa supplicatione, qua cultoribus tuis divina monstrantur miracula, nostra quoque eorum imitatione corda inlumina. Qui regnas.
 
 
-[0597A] {#pl.72.0597a}
+[597A] {#pl.72.597a}
 Ad Vespertinam.
 Vespertina oratio nostra ascendat ad aures divinae majestatis tuae, et descendat benedictio tua, Domine, super nos, quemadmodum speravimus in te. Qui regnas.
 Ad initium Noctis.
@@ -388,7 +387,7 @@ Ad initium noctis.
 Evolutis nunc diei temporibus, nocturnisque spatiis supervenientibus, Dei misericordiam deprecemur, ut suppleti divinis sensibus, tenebrarum operibus renuntiare possimus. Qui regnas.
 
 
-[0597B] {#pl.72.0597b}
+[597B] {#pl.72.597b}
 Ad pacem celebrandam.
 Injuste egimus. Redemisti nos, Domine, Deus veritatis, in tuo sancto sanguine, nunc adiuva nos in omnibus Jesu Christe, qui regnas.
 Pax multa diligentibus, pax tua, Domine, rex coelestis, permaneat semper in visceribus nostris, ut non timeamus a timore nocturno. Qui regnas.
@@ -397,7 +396,7 @@ Credo in Deum Patrem omnipotentem invisibilem, omnium creaturarum visibilium, et
 Credo et in Jesum Christum Filium ejus unicum Dominum nostrum, Deum omnipotentem, conceptum de Spiritu Sancto, natum de Maria virgine, passum sub Pontio Pylato, qui crucifixus, et sepultus descendit ad inferos, tertia die resurrexit a mortuis, ascendit in coelis, seditque ad dexteram Dei Patris omnipotentis exinde venturum judicare vivos, ac mortuos.
 
 
-[0597C] {#pl.72.0597c}
+[597C] {#pl.72.597c}
 Credo et in Spiritum sanctum Deum omnipotentem unam habentem substantiam cum Patre et Filio. Sanctam esse Ecclesiam catholicam, abremissa peccatorum, sanctorum communionem, carnis resurrectionem. Credo vitam post mortem, et vitam aeternam in gloria Christi. Haec omnia credo in Deum. Amen.
 Oratio Dominica.
 Pater noster, etc.
@@ -405,7 +404,7 @@ Ad Nocturnum.
 Per horam mediae noctis tunc gavisi sunt angeli de nativitate Domini nostri Jesu Christi. Ita et nos laetari debemus in tua sancta pace omnipotens Deus, qui vivis, etc.
 
 
-[0597D] {#pl.72.0597d}
+[597D] {#pl.72.597d}
 Ad Matutinum.
 Tu es, Domine, inluminator caliginum, conditorque elementorum, remissor criminum; misericordia tua, Domine, magna est super eos qui te toto corde requirunt. Majestas tua, Domine, mane nos exaudiat, et deleat delicta nostra, quae tibi non sunt abdita. Qui regnas, etc.
 Item ad Matutinum.
@@ -413,13 +412,13 @@ Tu es spes et salus. Tu es vita et virtus. Tu es adjutor in tribulationibus. Tu 
 Oratio communis fratrum.
 
 
-[0598A] {#pl.72.0598a}
+[598A] {#pl.72.598a}
 Ne memineris iniquitatum nostrarum antiquarum. Cito anticipent nos misericordiae tuae, quia pauperes facti sumus nimis. Adjuva nos Deus salutaris noster; propter gloriam nominis tui, Domine, libera nos; et propitius esto peccatis nostris propter nomen tuum. Ne tradas bestiis animam confitentem tibi. Animas pauperum tuorum ne obliviscaris in finem. Respice in testamentum, Domine. Deus, in adjutorium meum intende; Domine, ad adjuvandum me festina. Festina, Domine, liberare nos ex omnibus peccatis nostris.
 Pro baptizatis.
 Salvum fac populum tuum, Domine, et benedic haereditati tuae, et rege eos, et extolle, Domine, illos usque in saeculum. Miserere Ecclesiae tuae Catholicae, quam in tuo sanguine redemisti. Qui regnas.
 
 
-[0598B] {#pl.72.0598b}
+[598B] {#pl.72.598b}
 Exurge, Domine, in requiem tuam. Tu es arca sanctificationis tuae. Sacerdotes tui induantur justitiam, et sancti tui, etc. Qui, etc.
 Laetentur in te, Domine, omnes sancti tui, qui sperant in te in omni veritate.
 Pro abbate.
@@ -428,7 +427,7 @@ Custodi nos, Domine, ut pupillam oculi, sub umbra alarum tuarum protege nos
 Protegere et sanctificare digneris omnibus omnipotens. Qui regnas, etc.
 
 
-[0598C] {#pl.72.0598c}
+[598C] {#pl.72.598c}
 Pro fraternitate.
 Tu, Domine, servabis nos, et custodies nos a generatione hac in aeternum.
 Exaudi orationes nostras pro fratribus nostris, ut illis Deus miserearis.
@@ -441,7 +440,7 @@ Domine Deus virtutum, ne statuas illis hoc in peccatum.
 Pro impiis.
 
 
-[0598D] {#pl.72.0598d}
+[598D] {#pl.72.598d}
 Judica illos, Deus, decedant a cogitationibus suis; usque inritaverunt te, Domine.
 Confundantur illi, qui confidunt in se, et non nos, Domine, qui confidimus in te.
 Pro iter facientibus.
@@ -451,7 +450,7 @@ Tibi gratias agunt animae nostrae pro innumeris beneficiis tuis. Qui regnas, etc
 Pro eleemosynariis.
 
 
-[0599A] {#pl.72.0599a}
+[599A] {#pl.72.599a}
 Dispersit, dedit pauperibus. Justitia ejus manet in saeculum saeculi, cornu ejus exaltabitur in gloria.
 Eleemosynas facientibus in hoc mundo retribue, Domine, in regno tuo sancto.
 Pro infirmis.
@@ -463,7 +462,7 @@ Salvare nos digneris per invocationem sancti tui nominis. Qui regnas, etc.
 Deus, qui sanctis martyribus et electis tuis coronam martyrii praestitisti, te oramus, Domine, ut eorum meritis obtineamus veniam, qui tantam gloriam non meremur. Qui regnas, etc.
 
 
-[0599B] {#pl.72.0599b}
+[599B] {#pl.72.599b}
 Ad te, Domine, clamabo. Deus meus ne sileas a me.
 Dominus virtutum nobiscum, susceptor noster Deus Jacob.
 Adjutor noster Deus Jacob miserere nobis, Domine. Qui regnas, etc.
@@ -473,7 +472,7 @@ Ad martyres.
 Aeternum virtutis tuae nomen omnipotens Deus oramus, uti nos martyrum et omnium sanctorum tuorum meritis socios fide pares, devotione strenuos, passione consimiles in resurrectione felicium facias coaequari. Qui regnas, etc.
 
 
-[0599C] {#pl.72.0599c}
+[599C] {#pl.72.599c}
 Miserere mei, Deus, secundum magnam, etc.
 Tribue, Domine, petentibus te ex fide secundum magnam misericordiam tuam, Deus, qui regnas, etc.
 Ad Nocturnum.
@@ -482,46 +481,46 @@ Ad Matutinum.
 Deus Deus noster, ad te de luce vigilare debemus, et tu excita de gravi somno, et libera de sopore animas nostras, et in cubilibus nostris compungamur, ut tui esse memores mereamur. Qui regnas, etc.
 
 
-[0599D] {#pl.72.0599d}
+[599D] {#pl.72.599d}
 Tu es spes et salus. Tu es vita et virtus. Tu es adjutor in tribulationibus. Tu es defensor animarum nostrarum, Deus Israhel, in omnibus. Qui regnas, etc.
 Ad Matutinum.
 O qui in altis habitas, et humilia respicis in coelo et in terra, in mari et in omnibus abyssis, de profundo cordis te deprecamur, ut firmes manus nostras ad praelium, et digitos nostros ad bellum, quo possumus in matutino interficere omnes peccatores terrae nostrae ac nos indefice mereamur et templum sanctum tuum Christe. Qui regnas, etc.
 Ad martyres.
 
 
-[0600A] {#pl.72.0600a}
+[600A] {#pl.72.600a}
 Deus, qui sanctos tuos cum mensura approbas, et sine mensura glorificas, cujus praecepta finem habent, et praemia terminum non habent, exaudi per illorum merita preces nostras, et tribue ut eorum patrocinia adjuvent nos ad fidei profectum, ad bonorum operum fructum, ad prosperitatis bonum, ad salubritatis commodum, ad religionis cultum, ad divini timoris augmentum per Dominum nostrum Jesum Christum Filium tuum, qui est Rex regum, et Dominus dominantium, et gloria futurorum, regnans, et permanens una cum aeterno Spiritu sancto in saecula saeculorum.
 Collectio post canticum.
 Deus, qui exeunti ex Aegypto populo tuo maria divisisti, et suspensis utrinque marginibus in specie muri erigi fluenta jussisti, animas quoque nostras a diluvio peccatorum liberare digneris, ut transire vitiorum gurgitem valeamus hoste contempto, Salvator mundi, qui cum aeterno Patre vivis, dominaris ac regnas cum Spiritu sancto in saecula saeculorum.
 
 
-[0600B] {#pl.72.0600b}
+[600B] {#pl.72.600b}
 Collectio post benedictionem puerorum.
 Exaudi preces nostras, omnipotens Deus, et praesta ut sicut in decantato hymno beata puerorum instituta sectamur, ita tuo munere peccatorum laqueis absoluti aeterni ignis non ambiamur incendiis Salvator mundi, qui cum Patre vivis, etc.
 Collectio post tres psalmos.
 Te, Domine, de coelis laudamus, tibi ut canticum novum cantare mereamur. Te Dominum in sanctis tuis venerabiliter deprecamur, ut omnia nostra vota suscipias, peccata dimittas, Salvator mundi. Qui regnas, etc.
 
 
-[0600C] {#pl.72.0600c}
+[600C] {#pl.72.600c}
 Collectio post Evangelium.
 Exultantes gaudio pro reddita nobis hujus diei luce omnipotenti Deo laudes gratiasque referamus, Ipsius misericordiam obsecrantes, ut diem dominicae Resurrectionis nobis solemniter celebrantibus, pacem et tranquillitatem, laetitiam praestare dignetur, ut a vigilia matutina usque ad noctem clementiae suae favore protecti, exultantes laetitia perpetua gaudeamus per Dominum nostrum Jesum Christum, etc.
 Super hymnum.
 Sancte Domine, inluminatio, et salus vera credentibus, Resurrectio Dominicae claritatis, inlumina cor nostrum, ut trinitatis scientia, et unitatis cognitione, filii lucis, et membra Christi, ac templum sancti Spiritus esse mereamur, qui regnas in saecula saeculorum.
 
 
-[0600D] {#pl.72.0600d}
+[600D] {#pl.72.600d}
 De martyribus.
 Hi sunt, Domine, qui, felici cruore perfusi, dum blandientem mundi hujus inlecebram gloriosa passione despiciunt, mortem morte vicerunt, considerantesque tenebras hujus lucis certo termino, ac fine ruituras, sumpserunt de poena vitam, et de morte victoriam. Rogamus te, Christe, ut eorum precibus adjuvari mereamur, quorum consortes esse non possumus per te, Christe, qui cum Patre vivis dominaris, et regnas.
 Super Cantemus Domino gloriam
 
 
-[0601A] {#pl.72.0601a}
+[601A] {#pl.72.601a}
 Deus, qui cotidie populum tuum jugo Aegyptiae servitutis absolvis, et per fluenta spiritalis lavacri in terram repromissionis devicto hoste transducis. Da nobis de vitiorum impugnatione victoriam, et devictis tenebris nostris deducas haereditatem in Sanctuario, quod praeparaverunt manus tuae, Salvator mundi, qui cum aeterno, etc.
 Super benedictionem trium puerorum.
 Sancte Domine, et gloriose mirabilium virtutum effector, qui tribus pueris inter supplicia constitutis adsistis, cui factum facile est ignium temperare naturam, et vim quodammodo exustantium coercere flammarum, ut inter incendia frigida hymnum tibi canentes cum magna victoria exultarent, eamdem nunc, Domine, ad liberandos, ac protegendos nos dona virtutem, Salvator mundi.
 
 
-[0601B] {#pl.72.0601b}
+[601B] {#pl.72.601b}
 Super Laudate Dominum de coelis.
 Quem cuncta canite elementa Dominum laudent. Cujus confessio sacra eadem in coelo, et terra, et pignora Sion novum tonanti dicite hymnum, facturi judicium nefandiis in fine conscriptum, perstrepite diversis spiritales melodiae modis, ut Christum conlaudent spiritus per saecla omnes, qui cum Patre vivit.
 Super canticum.
@@ -529,7 +528,7 @@ Deus, qui impiam Aegyptum dienniis corruptionibus multas, et diviso mare planum 
 Post benedictionem trium puerorum.
 
 
-[0601C] {#pl.72.0601c}
+[601C] {#pl.72.601c}
 Deus, qui pueris fide ferventibus fornacis flammam frigidam facis, et tribus invictis morte devicta quartus adsistis, precamur nobis aestibus carnis talem virtutem praestes adustis per te, Jesu Christe, qui regnas, etc
 Post Laudate Dominum de coelis.
 Deus noster, Deus omnium animarum, te adoramus, ut in hac vigilia solempnitatis ad missa pervenire praestes, quo usque tenebrae iniquitatis nostrae convertantur in lumine, sicut sol in meridie splendescit, Salvator mundi, qui regnas, etc.
@@ -537,7 +536,7 @@ Post Euangelium.
 Dominicam, nostrae Resurrectionis initium, venerantes, Trinitati Deo nostro debitas laudes, et grates unito referamus affectu, obsecrantes misericordiam ejus, ut nobis Domini et Salvatoris nostri beatae Resurrectionis participium tam in spiritu quam etiam in corpore concedat, qui cum Patre vivit, etc.
 
 
-[0601D] {#pl.72.0601d}
+[601D] {#pl.72.601d}
 Post hymnum.
 Respice, Domine, ad preces nostras, qui infirmitates visitasti humanas, et tuam nobis sanctificationem largire, et immortalitatem, Christe, qui regnas, etc.
 Item post canticum
@@ -545,7 +544,7 @@ Summerso in mari Pharaone liberatur Israhel. Nos quoque per baptismi gratiam et 
 Item post Benedicite.
 
 
-[0602A] {#pl.72.0602a}
+[602A] {#pl.72.602a}
 Deus, qui tres pueros de fornace eripuisti, sic nos eripias de suppliciis inferni, qui regnas in saecula.
 Post Laudate Dominum de coelis.
 Te laudamus, Domine, cum sanctis tuis, ut preces nostras suscipere digneris, qui regnas, etc.
@@ -556,7 +555,7 @@ Resurrectionem tuam, Christe, veneramur, per quam in aeternum salvari mereamur p
 Christe Deus, qui in salutem populi tui Israhel adjutor et protector fuisti, quem per siccum mare ab Aegypto duxisti, salva nos hoc modo ab jugo peccati. Qui regnas in saecula.
 
 
-[0602B] {#pl.72.0602b}
+[602B] {#pl.72.602b}
 Post hymnum trium puerorum.
 Te enim, omnipotens Deus, benedicimus jure, qui tres pueros liberasti ab inge, nos quoque de supplicio mortis aeternae propter misericordiam tuam eripe, qui regnas, etc
 Post Laudate Dominum de coelis.
@@ -565,7 +564,7 @@ Post Euangelium.
 Canticis spiritalibus delectatim nos, Christe, consonantes canimus tibi, quibus tua Majestas possit placari, oblata laudis hostia spiritali, qui tecum vivit, etc.
 
 
-[0602C] {#pl.72.0602c}
+[602C] {#pl.72.602c}
 Item post Euangelium.
 Diluculo lucis Auctore resurgente, exultemus in Domino, devicta morte, quo peccata possimus semper obire, vitaeque ambulemus in novitate, qui tecum vivit, etc.
 Post hymnum.
@@ -574,7 +573,7 @@ De martyribus.
 Triumphalium memores martyrum tuorum, qui pro te toleravere vexilla passionum, precamur, ut per sancta merita ipsorum nostrorum veniam mereamur peccatorum. Qui regnas, etc.
 
 
-[0602D] {#pl.72.0602d}
+[602D] {#pl.72.602d}
 Post Cantemus.
 Plebs Israhel in figuram nostri liberatur in transitu maris. Nos ergo per gratiam baptismi libera tu ab exitiis mundi. Qui regnas, etc.
 Post Benedicite.
@@ -583,22 +582,22 @@ Post Laudate Dominum de coelis.
 Deus, quem exercitus canit coelorum, quemque Ecclesia laudat sanctorum, quem hymnizat spiritus universorum, miserere, obsecro, omnium nostrorum, qui regnas, etc.
 
 
-[0603A] {#pl.72.0603a}
+[603A] {#pl.72.603a}
 Super Cantemus.
 Cantemus tibi, Domine exercituum Christe, orantes, ut quemadmodum exemisti dilectum populum tuum captivitatis acerrimae jugo, iter demonstrante eis nubis columpna per diem, eadem ignis quoque per noctem. Finditur ergo mare dextera, laevaque in abruptum; digestis aggeribus stupens unda solidatur; tuus populus navigat plantis. Mira res! iter ejus nec eques potest sequi, nec ratis. Maria tympanum quatit, hymnus iste canitur, grex peculius tuetur. Ita et.nos ab insectatione veteris inimici, et ab omni periculo mundi liberare digneris, Salvator mundi, qui cum aeterno Patre vivis, dominaris ac regnas una cum aeterno Spiritu sancto in saecula saeculorum.
 Super benedictionem trium puerorum.
 
 
-[0603B] {#pl.72.0603b}
+[603B] {#pl.72.603b}
 Tres Hebrei venerabiles numero, sacramento muniti, aetate teneri, sed fidei soliditate robusti, amore divinae religionis Regis adorare imaginem contempserunt, utpote qui ipsum contempserant Regem, qui ira sufflatus solito septies amplius caminum jussit incendi, ac pice et stupa armatum citari incendium aestuantibus globis. Erubescit quoque ipsum alienis ignibus coelum. Illo praecipitantur insontes, ibidemque te, propter quem praecipitantur, inveniunt, Christe. Taliter et nos ex tyranni intellectualis furore, et ab ingenito igni digneris liberare, Salvator mundi, qui cum aeterno Patre vivis, etc.
 Post Laudate Dominum de coelis.
 
 
-[0604A] {#pl.72.0604a}
+[604A] {#pl.72.604a}
 Laudent te, Domine, angeli, virtutes, sydera, potestates, et quae ortum suum tibi debent officio tuae laudationis exultent, ut per universitatis armoniam tibimet concinnentem fiat, ut in coelo, ita et in terra voluntas tua. Sit tibi, precamur, Domine, beneplacitum in populo tuo, ut per exaltationes tuas in ejus faucibus collocatas, maneat in singulis et verbi tui armatura, qua doceas, et vitae nostrae veritas, qua semper aspicias, et salus, qua mansuetos exaltes, quia secundum multitudinem magnitudinis tuae te laudamus, Domine, gratia laudationis ostensae, immolatione per psalterium, mortificatione per tympanum, congregatione per chorum, exultatione per organum, jubilatione per cymbalum, ut semper misericordiam tuam habere mereamur, Christe Salvator mundi, qui cum aeterno Patre vivis, etc.
 
 
-[0604B] {#pl.72.0604b}
+[604B] {#pl.72.604b}
 Super Cantemus Domino.
 Domine, qui Cinchrim fugientes tueris bis senas per invisa tribus aemulum itinera, prius fluctibus in binis montium utrimque redactis celsorum, ceu jugis abrupte arentibus talis aequore murum quasi et de petra lymphas producens; mergatur ergo ut olim piorum supplicium hostis aeterni, quaesumus, statores currum, quod est cujus affatus, actusque cum cogitatu celeri nequam sit Pharaoni Rex Israhelem verum, quae unda salvat, ut Christo carmina canat, per saecla, qui cum Patre vivit.
 
@@ -606,7 +605,7 @@ Domine, qui Cinchrim fugientes tueris bis senas per invisa tribus aemulum itiner
 Versiculi familiae Benchuir.
 
 
-[0603B] {#pl.72.0603b}
+[603B] {#pl.72.603b.2}
 Benchuir bona regula, Recta, atque divina; Stricta, sancta, sedula, Summa justa, ac mira.
 Munther Benchuir beata Fide fundata certa, Spe salutis ornata, Caritate perfecta.
 Navis numquam turbata, Quamvis fluctibus tonsa, Nuptiis quaque parata Regi Domino sponsa.
@@ -616,26 +615,26 @@ Arca cherubin tecta, Omni parte aurata, Sacrosanctis referta, Viris quatuor port
 Christo regina apta. Solis luce amicta, Simplex, simulque docta, Undecumque invicta.
 
 
-[0604B] {#pl.72.0604b}
+[604B] {#pl.72.604b.2}
 Vere regalis aula, Variis gemmis ornata, Gregisque Christi caula, Patre summo servata.
 Virgo valde foecunda, Haec et mater intacta, Laeta, ac tremebunda, Verbo Dei subacta.
 Cui vita beata Cum perfectis futura, Deo Patre parata, Sine fide mansura. Benchuir bona regula.
 Collectio super hominem qui habet diabolum.
 
 
-[0603C] {#pl.72.0603c}
+[603C] {#pl.72.603c}
 Domine sancte Pater omnipotens aeterne Deus, expelle diabolum, et gentilitatem ab homine isto de capite, de capillis, de cerebro, etc.
 Oratio de Martyribus.
 Deus, qui martyribus tuis largitus es regnum, nobis autem peccatoribus veniam praestare digneris. Hi coronam suam passione per fidem meruerunt; nos vero pro iniquitatibus et praevaricationibus nostris remissionem a te et misericordiam postulamus, per te, Jesu Christe.
 Incipit antiphona in Natale Domini super Domine refugium, ad Secundam.
 
 
-[0603D] {#pl.72.0603d}
+[603D] {#pl.72.603d}
 Ab hodierno die nox minuitur, dies crescit, concutiuntur tenebrae, lumen augetur, et in lucro lucis nocturnae dispendia tranferentur.
 Incipiunt antiphonae super Cantemus et Benedicite.
 
 
-[0604C] {#pl.72.0604c}
+[604C] {#pl.72.604c}
 Educti ex Aegypto Patres nostri et pertransierunt pedibus Rubrum mare, dixeruntque laudem Domino nostro.
 Tres pueri in camino missi sunt, et non timuerunt flammam ignis, dixeruntque laudem Domino nostro.
 Filii Hebraeorum penetraverunt, Israhelitae plebes transierunt per siccum mare, laudemque dixerunt.
@@ -643,12 +642,12 @@ Tres pueri te orabant de medio ignis, ad te clamabant ex una voce, hymnumque dic
 Gloriosus in Sanctis, mirabilis in majestatibus, faciens prodigia.
 
 
-[0604D] {#pl.72.0604d}
+[604D] {#pl.72.604d}
 Benedicamus Deum Patrem et Filium, et Spiritum sanctum Dominum.
 Dextram, laevamque Moyses aspexit viam regalem, polum [ forte populum] eduxit, ad littus maris usque perduxit.
 
 
-[0605A] {#pl.72.0605a}
+[605A] {#pl.72.605a}
 Fornacis flammas pueri contempserunt, Christo jugiter immolaverunt, viam iniquam dereliquerunt.
 Super. Laudate Dominum de coelis.
 De coelis Dominum laudate, psalterium jocundum immolate, laudate eum in sono tubae.
@@ -660,7 +659,7 @@ Super Domine refugium, in Dominicorum die.
 Convertere, Domine, usquequo, et deprecabilis esto super servos tuos.
 
 
-[0605B] {#pl.72.0605b}
+[605B] {#pl.72.605b}
 Item alia.
 Respice in servos tuos et in opera tua, Domine.
 Item alia.
@@ -670,7 +669,7 @@ Sit splendor Domini Dei nostri super nos.
 Ad communicare.
 
 
-[0606A] {#pl.72.0606a}
+[606A] {#pl.72.606a}
 Corpus Domini accepimus, et sanguine ejus potati sumus, ab omni malo non timebimus, quia Dominus nobiscum est.
 Item alia.
 In labiis meis meditabor hymnum, alleluja; cum docueris me, ego justitias respondebo: Alleluja.
@@ -684,7 +683,7 @@ Item alia.
 Hic est panis vivus, qui de coelo descendit. Alleluja. Qui manducat ex eo, vivet in aeternum. Alleluja.
 
 
-[0606B] {#pl.72.0606b}
+[606B] {#pl.72.606b}
 Item alia.
 Refecti Christi corpore et sanguine, tibi semper, Domine, dicamus: Alleluja.
 Ad Vesperum et ad Matutinam.

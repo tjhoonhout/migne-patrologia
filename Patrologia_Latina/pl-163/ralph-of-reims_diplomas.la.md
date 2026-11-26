@@ -1,17 +1,17 @@
 ---
-id: pl.163.7864
-sigla: pl.163.diplomas
+id: pl.163.7864.la
+work: pl.163.7864
 title: "Diplomas"
-work: "Diplomas"
 creator: "Ralph of Reims"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 163"
+authority-type: father
+edition: "PL 163"
 columns: "163"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7864.xml)"
 status: current
-anchors: "sigla.reference — {#pl.163.colN}"
+anchors: "migne-column — {#pl.163.colN}"
 ---
 
 # Diplomas
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.163.colN}"
 **Author**: Ralph of Reims  
 **Series**: PL 163  
 **Columns**: 163  
-
 [163] {#pl.163.163}
 Diplomata
 RADULFI ARCHIEPISCOPI REMENSIS DIPLOMATA.
@@ -110,5 +109,5 @@ Actum Remis anno incarnati Verbi millesimo centesimo vicesimo quarto, indictione
 Fulchradus cancellarius scripsit et subscripsit.
 
 
-[163] {#pl.163.163}
+[163] {#pl.163.163.2}
 Nous omettons les autels précédemment mentionnés dans la charte donnée par l' archevêque Rainold en 1100. Une bulle d' Innocent II donnée en 1139 (Cart. de St Denys p. 30) , porte: « Burgum ipsum a porta Vidule usque ad portam Basilicarum, cum sua immunitate et solita libertate, et consueto jure parochiali. » La charte de Raynold qui contient cette donation se trouve pag. 14 du Cartulaire et porte: « . . . . In Attiniaco fisco quondam regio, et appendiciis ejusdem Attiniaci quod divina misericordia per donum domni Hugonis venerabilis Campaniae comitis, assentiente et probante gloriosissimo Francorum rege Ludovico, Remensi Ecclesiae ad nostram successorumque nostrorum mensam contulit, decimam annonae, feni et omnium justorum reddituum eidem Ecclesiae contradidimus, eo videlicet tenore, ut prima Dominica Septuagesimae inde fratribus refectio pararetur, et obitus nostri anniversaria dies quotannis in eadem ecclesia celebretur, et de eisdem redditibus, si superabundaverint fratres eadem die refectionem habeant. » Voir sur Attigny Marlot, t. II, p. 327. La donation de Givellus est consignée en ces termes dans une charte de l' archevêque Radulphe: « Richerus Balderannus a Givello terram in campo Fiscali aliquandiu tenuit, de qua ei duos solidos pro censu pluribus annis persolvit. Postmodum vero quemdam equum sexaginta solidos aut eo amplius valentem Givello dedit; ita nimirum quod Givellus terram illam quam ad censum tenuerat, sibi in allodium daret. Givellus autem equum recepit, et terram Richero in allodium dedit; qui eam quiete et absque omni calumnia diu possedit. Tandem spiritu poenitentiae ductus, eamdem terram Ecclesiae B. Dionysii in allodium perpetuo possidendum contulit, assentientibus et laudantibus hoc uxore sua Porcia, et filiabus suis, et earum filiis. Porro idem Richerus saeculo abrenuntians, in eadem ecclesiafactus canonicus, ibidem vitam finivit . . . . Actum Remis anno . . . . MCXIX, indict. XI, regnante rege Francorum anno XII, archiepiscopatus nostri anno XIII . . . . (Cart. de S. Denys, p. 18) .

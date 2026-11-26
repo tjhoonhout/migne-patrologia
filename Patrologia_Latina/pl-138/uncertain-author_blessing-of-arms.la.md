@@ -1,17 +1,17 @@
 ---
-id: pl.138.812
-sigla: pl.138.blessing-of-arms
+id: pl.138.812.la
+work: pl.138.812
 title: "Blessing of arms"
-work: "Blessing of arms"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 138"
+authority-type: father
+edition: "PL 138"
 columns: "138"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/812.xml)"
 status: current
-anchors: "sigla.reference — {#pl.138.colN}"
+anchors: "migne-column — {#pl.138.colN}"
 ---
 
 # Blessing of arms
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.138.colN}"
 **Author**: Uncertain author  
 **Series**: PL 138  
 **Columns**: 138  
-
 [138] {#pl.138.138}
 Benedictio armorum
 BENEDICTIO ARMORUM.
@@ -65,5 +64,5 @@ Quando dabuntur capsellae et fustes dicit. Accipite has capsellas et hos fustes 
 Alia. Omnipotens sempiterne Deus, humani generis reformator et auctor, qui Abrahae puero tuo ut iret de terra nativitatis suae, et veniret in terram repromissionis, quam ei daturus promiseras, praecepisti; nec non et populum Israeliticum in deserto te adorandum multis prodigiis venire fecisti: hos quaesumus ad beatorum Petri et Pauli limina te ad orare pergentes a periculis omnibus eruas, et a peccatorum nexibus solvas. Et tu qui es vera via in te confidentibus eorum iter bene dispone, ut inter omnes hujus saeculi perturbationes tuo protegantur auxilio. Mitte eis Domine angelum tuum, quem Tobiae famulo tuo comitem dedisti, ut ubicumque manserint, sit illis defensor contra insidias omnium inimicorum visibilium et invisibilium, quatenus laeti et incolomes ad nos iterum redire praevaleant. Per.
 
 
-[138] {#pl.138.138}
+[138] {#pl.138.138.2}
 De benedictione armorum, ensis, et traditione vexilli bellici formulae habentur, p. II Pont. Rom., tit. 22, 23, 24. Mitti aliquando pontifici solent a strenuis belli ducibus ac principibus ensis, pileus, rosa. Qua de re exstat exegesis card. Poli apud Jos. Catalanum, Comment. in Pont. Rom., t. II, pag. 388, ubi inter alia etiam breve Clementis XI, principi Eugenio a Sabaudia, ejus rei gratia missum aliaque exempla leguntur. Congruunt, quae apud Ed. Martenium lib. II de ant. eccl. Rit. cap. 12, habentur ex ms. Pontificali Guilielmi Durandi de Benedictione novi militis in haec verba, t. II p. 667: In benedictione novi mititis hoc modo proceditur: Pontifex enim priusquam dicatur Evangelium, benedicat ensem ejus: Exaudi, quaesumus, Domine, preces nostras, et hunc ensem, etc. Alia benedictio. Benedic, Domine, sancte Pater, omnipotens aeterne Deus, per invocationem, etc. Prius dixerat Martenius cum Ecclesia abhorreat a sanguine benedictionem novi militis in antiquis pontificalibus libris, quos sibi summa cum diligentia et magno numero perlustrare licuerit, nusquam deprehendisse: nam quae in fine Ordinis Romani edita habetur, extra ordinem ex recentiori aliquo codice desumpta ipsi videtur. Obtinuisse tamen jam ante plusquam 500 annos militum ab episcopis benedictionem probat ex Wilhelmi card. epist., apud Chesnium Histor. Franc., t. IV, p. 765, et aliis. Notavit P. Jos. Bianchini affertque Jos. Catalanus in append., t. I Pontif. Rom. p. 427, ex ms. Vallicellano ann. circ. 800, benedictionem vexilli et ensis eamdem propemodum, quam nos exhibemus; duos item ordines ad benedicendum novum militem ex codd. Vatic. num. 4744 et 4748; posterior est ordo qualiter in sacrosancta beati Petri apostolorum principis basilica de urbe aliquis militetur. Fustes ac capsellae hic baculi et sportae peregrinantium sunt, quales etiam cum gladiis benedictae dabantur cruce signatis pro recuperatione terrae sanctae. Qua de re Conradus Urspergensis abb., in Chron. p. 232: Omnibus, inquit, ultra quam credi potest catervatim concurrentibus ad ecclesias populis novo ritu gladios cum fustibus et capsellis sacerdotalis benedictio dispertivit. Vid. Ed. Marten., lib. II, de ant. Eccl. Rit. C. 25 ad finem. Sed formula haec nostra in gratiam est composita Romam ad limina apostolorum Petri et Pauli pergentium.

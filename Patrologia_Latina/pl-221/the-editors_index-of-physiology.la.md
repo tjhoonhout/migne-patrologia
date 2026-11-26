@@ -1,25 +1,24 @@
 ---
-id: pl.221.4157
-sigla: pl.221.index-of-physiology
+id: pl.221.4157.la
+work: pl.221.4157
 title: "Index of physiology"
-work: "Index of physiology"
 creator: "The Editors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 221"
-columns: "221–0526"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 221"
+columns: "221–526"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4157.xml)"
 status: current
-anchors: "sigla.reference — {#pl.221.colN}"
+anchors: "migne-column — {#pl.221.colN}"
 ---
 
 # Index of physiology
 
 **Author**: The Editors  
 **Series**: PL 221  
-**Columns**: 221–0526  
-
+**Columns**: 221–526  
 [221] {#pl.221.221}
 Index physiologiae
 CCXVII. INDEX PHYSIOLOGIAE. ORDINE RERUM ALPHABETICO REFERENS QUIDQUID DIXERE PATRES DE CORPORIS HUMANI STRUCTURA, ET OMNIBUS ET SINGULIS ILLIUS MEMBRIS AC PARTIBUS, DE VITA ET SENSIBUS, ET DE ILLORUM RELATIONIBUS AD MORALIA.
@@ -28,18 +27,18 @@ CCXVII. INDEX PHYSIOLOGIAE. ORDINE RERUM ALPHABETICO REFERENS QUIDQUID DIXERE PA
 TERTULLIANUS.
 
 
-[0521] {#pl.221.0521}
+[521] {#pl.221.521}
 Auditus, quomodo fallitur, II, 674 .
 Capilli adhuc olentes Carthagine inventi, post annos quingentos, II, 854.--Detrimentum crinibus medicaminum vis inurit, et cerebro perniciem, I, 1322 .
 
 
-[0522] {#pl.221.0522}
+[522] {#pl.221.522}
 Carnis sensus et vita, quid, II, 1014.
 Crescunt in sepulcro ungues et capilli, II, 736 .
 Dentes dati ad pulsus linguae temperandos, ad vocis articulos, offensione signandos, II, 883 .
 
 
-[0523] {#pl.221.0523}
+[523] {#pl.221.523}
 Facies intentionum omnium speculum est, II, 814 .
 Fellis excessus amaris quibusque potionibus corrigere, II, 132.
 Lac quomodo in uberibus formetur, II, 787 .
@@ -86,7 +85,7 @@ Pulmo.--De ejus forma et usu, VII, 48 .
 Semen.--De duobus venis quibus continetur in corpore, VII, 53 .--Unde oriatur, ibid.
 
 
-[0524] {#pl.221.0524}
+[524] {#pl.221.524}
 Sexus.--In diversis sexibus instituendis, mira Dei providentia, VII, 57 .
 Spleen.--De ejus natura et usu, an laetitiae sedes, VI, 689 , VII, 60 .
 Stomachus.--De eo, variisque ejus nominibus, VII, 48 .--Ejus officium, ibid.
@@ -135,7 +134,7 @@ Fames et sitis dolores sunt, I, 797.--Fames morbus cujus medicamentum alimentum,
 Fecunditas ineffabilis verbis suis Deus vim seminis indidit primis hominibus, X, 405.--Fecunditas ante peccatum et peccato non adempta, I, 1297; VII, 788 ; X, 1438.--Fecunditas, non commotio pudenda membrorum, munus est Dei, ibid., 450 .--Fecunditas feminarum, etsi jam aerumnosa facta est, iniquitas, non fecunditas hoc fecit, ibid., 1570.
 
 
-[0525] {#pl.221.0525}
+[525] {#pl.221.525}
 Generationes humanae, cum filiis arborum comparatae, IV, 1311.
 Humores quatuor, quibus carnis naturae temperatur, II, 943 .
 Membra alia ad usum, alia ad decorem, V, 1146.--Membra corporis sunt interioris cujusdam vel habitaculum, vel organum, ibid., 371.--Membra corporis, praeter ea quae libidini serviunt, a voluntate moventur, VII, 427 , 431 , 432 .--Membrorum officia, diversa, vita communis, V, 1231.--Harmoniae membrorum et concordia, ibid., 165 , 502 , 1145.--Eorum mira consensio, IV, 1707.--Membra omnia, propter corporis unitatem, sibi invicem serviunt, III, 1541.--Membra corporis, invicem compatiuntur, IV, 231 , 1296.
@@ -169,7 +168,7 @@ De hominis membris et partibus, 121.--Caput, unde sic dictum, 121.--Vertex est s
 ### GUILLELMUS, abbas S. Theodorici prope Remos. Physica corporis humani, CLXXX, 695.
 
 
-[0526] {#pl.221.0526}
+[526] {#pl.221.526}
 GUILLELMUS, abbas S. Theodorici prope Remos. Physica corporis humani, CLXXX, 695 .
 Istiusce operis partis analysim damus ut clare videatur ope istiusce Tabulae in isto tempore status scientiae physiologicae humanae.
 Corpus humanam.--Omne corpus animale terra formatum est, id est ex quatuor compositum . . . Quatuor sunt elementa ex quibus constat; unumquodque autem elementorum una tantum contentum est qualitate; ignis caliditate. aer humiditate, aqua frigiditate, terra siccitate . . . Secundum Hippocratem, si corpus animale ex uno constaret elemento, nunquam doleret; quia non esset unde doleret, unum exsistens; sed elementa corrumpuntur, et hoc modo fit corruptio . . . Videndum unde corpori quatuor humores nascuntur, vel nutriuntur. Omnis cibus sumptus ex quatuor constat elementis: sed quam multipliciter et dissimiliter in eis quae vesci possunt, natura elementorum se habeat secundum caliditatem et frigiditatem siccitatem et humiditatem liber graduum demonstrat. Cum igitur cibus accipitur, os primum adoptat illum in subtiles et minutas partes cum dentibus et lingua . . . Sic praeparata esca transmittitur stomacho per guttur et merum . . . Est autem meris membrum longum et rotundum et concavum, et intus villosum, habens introrsum pilos longos, alios in transversum, alios sursum ad os directos. Pili sursum directi naturaliter cibum attrahunt, qui vero in transversum, stringunt. Stomachus duo habet ora, alterum superius, alterum inferius.--Superius enim os stomachi, accepto cibo, clauditur donec digeratur. Deinde retinens quod suis aptum nutrimentis invenit, caetera, porta inferiori aperta, egerit in inferiora. Operatur autem haec stomachus per quatuor virtutes quae sunt ei naturales, appetitivam, contentivam, digestivam, expulsivam: quibus virtutibus non carent praesertim cerebrum propter animalem, vel sensualem virtutem, cor propter spiritualem, epar propter naturalem, genitalia propter generativam virtutem . . . Inferiores sub stomacho intestini non carent. Quae per inferiorem portam egeruntur, suscipit duodenum intestinum; quod sic vocatum est, quia ad mensuram est duodecim digitorum. Statim cum facta est digestio, et per digestionem rei digestae alteratio, sequitur eorum quae feculenta sunt egestio. Suscipiunt etalia intestina quae egeruntur, tria subtilia superius, circa os stomachi, tria grossa inferius. Est autem inferius intestinum unum subtile vocatum, in quod cum descenderit quod egestum est, aliquandiu ibi immoratur, donec ibi secunda quadam digestione melius succus ille depuratus et subtiliatus, per venas quas dicunt mesaraicas, quod subtile est et purum, remittit ad epar. Epar praedictum succum suscipiens per venas praedictas, et eam quae dicitur porta, in sui naturam transmutat, iterum digerendum. Quidquid enim in eo igneum est, ad nutrimentum sui assumit cholera rubea; quidquid aereum, sanguis; quidquid aquosum vel humidum, flegma; quidquid grossum et terrenum, melancholia. Sic igitur humores quatuor in epate creati, et ab epate in totum corpus distributi, si secundum rectam naturae regulam incedunt, quamvis diversae sint qualitatis, unam tamen formam operantur sanitatis, invicem cooperando, invicem se adjuvando . . . De digestione etiam ista fumus ascendens lenis et suavis, molliter tangit cerebrum, et ventriculos ejus opprimit, in tantum ut omnes ejus actiones sopiat; hic est somnus. In quo, cessantibus, omnibus animae virtutibus, sola viget virtus naturalis . . . Primum cibi in medio stomachi albi efficiuntur, id est flegmatici; circa inferiora prope epar quasi sanguis aquosus; decoctus in epate sanguis; plus decoctus cholera rubea; nimis decoctus cholera nigra. ( Sequuntur alia hujusmodi ad hominis physiologiam attinentia. )

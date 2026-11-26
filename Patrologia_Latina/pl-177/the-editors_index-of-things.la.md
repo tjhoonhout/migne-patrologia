@@ -1,17 +1,17 @@
 ---
-id: pl.177.4186
-sigla: pl.177.index-of-things
+id: pl.177.4186.la
+work: pl.177.4186
 title: "Index of things"
-work: "Index of things"
 creator: "The Editors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 177"
+authority-type: father
+edition: "PL 177"
 columns: "177–1238"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4186.xml)"
 status: current
-anchors: "sigla.reference — {#pl.177.colN}"
+anchors: "migne-column — {#pl.177.colN}"
 ---
 
 # Index of things
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.177.colN}"
 **Author**: The Editors  
 **Series**: PL 177  
 **Columns**: 177–1238  
-
 [177] {#pl.177.177}
 Index rerum
 INDEX RERUM ANALYTICUS.

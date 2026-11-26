@@ -1,17 +1,17 @@
 ---
-id: pl.158.8949
-sigla: pl.158.admonition-on-the-subsequent-verses
+id: pl.158.8949.la
+work: pl.158.8949
 title: "Admonition on the Subsequent Verses"
-work: "Admonition on the Subsequent Verses"
 creator: "Eugenio de Levis"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 158"
+authority-type: father
+edition: "PL 158"
 columns: "158"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/8949.xml)"
 status: current
-anchors: "sigla.reference — {#pl.158.colN}"
+anchors: "migne-column — {#pl.158.colN}"
 ---
 
 # Admonition on the Subsequent Verses
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.158.colN}"
 **Author**: Eugenio de Levis  
 **Series**: PL 158  
 **Columns**: 158  
-
 [158] {#pl.158.158}
 Monitum
 IN SUBSEQUENTES VERSUS MONITUM.(De Levis, Anecdota sacra , p. 33.)

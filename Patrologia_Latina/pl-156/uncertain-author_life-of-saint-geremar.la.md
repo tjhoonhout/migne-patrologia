@@ -1,17 +1,17 @@
 ---
-id: pl.156.2023
-sigla: pl.156.life-of-saint-geremar
+id: pl.156.2023.la
+work: pl.156.2023
 title: "Life of Saint Geremar"
-work: "Life of Saint Geremar"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 156"
+authority-type: father
+edition: "PL 156"
 columns: "156–1210D"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2023.xml)"
 status: current
-anchors: "sigla.reference — {#pl.156.colN}"
+anchors: "migne-column — {#pl.156.colN}"
 ---
 
 # Life of Saint Geremar
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.156.colN}"
 **Author**: Uncertain author  
 **Series**: PL 156  
 **Columns**: 156–1210D  
-
 [156] {#pl.156.156}
 Vita S. Geremari
 VITA S. GEREMARI ABBATIS ORDINIS S. BENEDICTI, AUCTORE QUIDEM ANONYMO SED PERANTIQUO.

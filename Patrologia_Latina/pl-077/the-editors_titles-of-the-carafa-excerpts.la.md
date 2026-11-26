@@ -1,17 +1,17 @@
 ---
-id: pl.077.4468
-sigla: pl.77.titles-of-the-carafa-excerpts
+id: pl.077.4468.la
+work: pl.077.4468
 title: "Titles of the Carafa Excerpts"
-work: "Titles of the Carafa Excerpts"
 creator: "The Editors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 77"
+authority-type: father
+edition: "PL 77"
 columns: "77–1462"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4468.xml)"
 status: current
-anchors: "sigla.reference — {#pl.77.colN}"
+anchors: "migne-column — {#pl.77.colN}"
 ---
 
 # Titles of the Carafa Excerpts
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.77.colN}"
 **Author**: The Editors  
 **Series**: PL 77  
 **Columns**: 77–1462  
-
 [77] {#pl.77.77}
 Tituli excerptorum Carafae
 Tituli, de quibus in excerptis Em. Card. Carafae juxta b. Gregorii doctrinam pertractatur.

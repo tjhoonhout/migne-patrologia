@@ -1,17 +1,17 @@
 ---
-id: pl.096.3708
-sigla: pl.96.on-the-passion-of-blessed-emmeram-the-martyr
+id: pl.096.3708.la
+work: pl.096.3708
 title: "On the Passion of Blessed Emmeram the Martyr"
-work: "On the Passion of Blessed Emmeram the Martyr"
 creator: "Constans sacerdos"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 96"
+authority-type: father
+edition: "PL 96"
 columns: "96–1370B"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3708.xml)"
 status: current
-anchors: "sigla.reference — {#pl.96.colN}"
+anchors: "migne-column — {#pl.96.colN}"
 ---
 
 # On the Passion of Blessed Emmeram the Martyr
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.96.colN}"
 **Author**: Constans sacerdos  
 **Series**: PL 96  
 **Columns**: 96–1370B  
-
 [96] {#pl.96.96}
 De passione B. Emmerammi martyris
 CONSTANS SACERDOS. CONSTANTIS SACERDOTIS TRACTATUS DE PASSIONE B. EMMERAMMI MARTYRIS.(Ex Pez, Anecdotorum Bibliotheca.)

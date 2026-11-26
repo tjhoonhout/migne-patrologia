@@ -1,38 +1,37 @@
 ---
-id: pl.051.8355
-sigla: pl.51.admonition-on-on-the-promises-and-predictions-of-god
+id: pl.051.8355.la
+work: pl.051.8355
 title: "Admonition on On the Promises and Predictions of God"
-work: "Admonition on On the Promises and Predictions of God"
 creator: "Jacques Sirmond"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 51"
-columns: "51–0731"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 51"
+columns: "51–731"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/8355.xml)"
 status: current
-anchors: "sigla.reference — {#pl.51.colN}"
+anchors: "migne-column — {#pl.51.colN}"
 ---
 
 # Admonition on On the Promises and Predictions of God
 
 **Author**: Jacques Sirmond  
 **Series**: PL 51  
-**Columns**: 51–0731  
-
+**Columns**: 51–731  
 [51] {#pl.51.51}
 Admonitio
 ADMONITIO IN LIBRUM DE PROMISSIONIBUS ET PRAEDICTIONIBUS DEI.
 
 
-[0729] {#pl.51.0729}
+[729] {#pl.51.729}
 Cassiodorus in libro Institut. Divin. Litter. capite primo, hortatur ut assidue et attente legantur libri tres in quibus sanctus Prosper omnes verbi divini auctoritates in centum quinquaginta tribus capitulis, ad instar centum quinquaginta trium piscium quos Evangelica retia de hujus saeculi tempestuosa profunditate traxerunt, complexus est. Quae vix est ullus dubitandi locus ab eo dici de hocce opere cui titulus est, de Promissionibus et Praedictionibus Dei. Hanc enim illius fuisse mentem, inde conjicitur, quod ipsemet, libri ejusdem cap. 17, de historicis Christianis sermonem persequens, de Prospero ita loquatur (Cap. 84) : Sanctus quoque Prosper Chronica ab Adam ad Genserici tempora et urbis Romae depraedationem usque perduxit. Quibus verbis hunc Prosperum qui Chronica scripsit, eumdem se existimare satis innuit quem tres libros totius divinae auctoritatis elucubrasse antea testatus erat: uterque enim sanctus illi reputatur. At Chronica illa Cassiodorum Prosperi nostri opus intellixisse ex eo quisque intelliget, quod Gennadius Chronica ejusdem nomine praetitulata vidisse se testetur in Catalogo, ex quo sua haud dubie mutuatus est Senator, qui jam citato capite, hujus operis lectionem impense commendat.
 Hoc vero opus hodie in quinque partes, ut ab auctore exierat, distributum habetur. Ille autem ad centum quinquaginta tres illos pisces quos apostoli, post Christi resurrectionem, uno retis jactu cepisse referuntur in Evangelio (Joan. XXI, 11) , alludens, sub centum quinquaginta tribus titulis (ut notavit Cassiodorus) omnes Christi Domini promissiones, per totum Scripturae sacrae campum diffusas, voluit contineri: quas ideo ille in unum collegit, ut eas vere a Christo fuisse impletas, aut in posterum certo certius implendas fore demonstraret. Cum autem promissiones illae partim ante legem, partim sub lege factae, tandem tempore manifestatae hominibus gratiae, impletae inveniantur, non defuere qui hocce opus nomine Libri ante legem, sub lege et sub gratia, designarent. Cassiodorus vero locum ex parte tertia petitum tamquam sancti Prosperi dictum producit.
 Doctissimus quoque Annalium Ecclesiasticorum conditor ad annum aerae Christianae 444 auctorem operis de Promissionibus et Praedictionibus Dei Prosperum esse scribit, atque ita illum longis itineribus per Italiam Africamque circumducit; tum illi nova bella contra Pelagianos attribuit, quae omnia ex eodem fonte manant. In utriusque supra memorati auctoris sententiam multi, re maturius non examinata, toti descenderunt. Nec tamen facile definiam an ex sola utriusque auctoritate recte concludi possit hujus operis auctori Prosperi nomen fuisse. Quae conjectura a quibusdam non improbata, ab aliis omnino refutatur. Hos inter eminentissimus cardinalis Norisius, Historiae Pelagianae libro secundo, capite decimo quarto, rem pro verosimili supponens, libri auctorem putat agnosci posse sanctum Prosperum, Rhegiensem episcopum, alium a Prospero Aquitano, quem umquam episcopali dignitate auctum fuisse non credit vir doctissimus.
 At vero de hac conjectura quidquid fuerit, ex ea illud saltem in res nostras accederet, quod et ejus etiam auctoritate confirmari posset, Prosperum nostrum librorum de quibus hic agitur, auctorem dici nullatenus posse, sed alterum iis esse necessario assignandum. Quae res tam ex eruditorum criticorum judicio, quam ex librorum horum lectione et styli eorum gustu non difficile evincitur. Nam, ut optime notarunt jam Philippus Labbeus in libro de Scriptoribus Ecclesiasticis, in Prospero, ac etiam accuratius supra dictus Henricus Norisius, Historiae Pelagianae libro secundo cap. 14, vel ipsomet teste auctore, non Aquitanus, sed Africanus fuit: quippe qui, praeterquam quod inter multos haereticos, de Donatistis praecipue, Maximianistisque loquitur, Ticoniumque hominem inter Donatistas celebrem citat, eventus quoque quosdam singulares qui in Africa contigerunt, ut testis eorum oculatus in medium adducit. Nam Carthagine degebat adolescens adhuc, cum ea in urbe sanctus pontifex Aurelius templum illud deae Coelestis longe lateque diffamatum Christo vero coelesti Regi dedicavit: quod satis indicat rem narrans, parte tertia, Promissione 38, subjungensque statim, Ipse tunc aderam cum sociis et amicis. Atque dum sese, ut adolescentium aetas solet, impatiens circumquaque verteret, et dum singula curiose cum amicis aspiceret, mirum quoddam et incredibile se ingessit aspectui, titulus videlicet aeneis grandioribusque litteris in fronte templi conscriptus: AURELIUS PONTIFEX DEDICAVIT. Cum igitur templum Coelestis, eodem ipso assertore Africano, paucis post lineis, Deo consecratum fuerit occasione legis ab Honorio Theodosii Junioris filio latae, qua templa omnia cum sibi adjacentibus spatiis ecclesiis contulit, simulque idolorum simulacra confringi indulsit, superest ut hoc facinus contigerit post annum 399, quo datum hoc cum aliis istiusmodi edictum, vel talis facultas concessa, idque, ut observat, paschali solemnitate recurrente.
 
 
-[0731] {#pl.51.0731}
+[731] {#pl.51.731}
 Eodem etiam Carthagini constituto, Aspare VI consule (si recta codicum censeri possit lectio), contigit signum, ut ait, monstruosum diabolicumque, quod, inquit (De Promiss. et Praedict. dimid. tempor cap. 6) , quis illius patriae civis ignorat? Hoc deinde fusius narrat, de juvencula quadam Araba natione, quae in poenam aspectus impudici a daemone arrepta, nihil cibi vel poculi per septuaginta ferme dies trajicere valens, in monasterio puellarum a sacerdote collocata est, ubi per duas hebdomadas nihil cibi aut potus sumens cum mansisset, die tandem quinto decimo: Ascendente nobiscum (ait ille) sacerdote, ut matutinum sacrificium illic offerretur, puellam praepositus ad altare perduxit, etc. Quibus verbis insignis facti testem oculatum se praedicat, qui in Africae metropoli tunc temporis degeret, et aliqua forte apud clerum illum dignitate vel officio aliquo cohonestatus esset; quod innuere videntur illa narrationis verba: Ascendente nobiscum sacerdote, etc. Ibi ergo degebat Aspare VI consule, hoc est ad annum 434, quo contra Gensericum invasorem acriter armis decertabatur. Prosper vero hoc eodem anno adversus Massilienses pertinacius in sancti Augustini doctrinam tumultuantes calamum resumens, Cassiani illorum antesignani scripta nervosa responsione percellere tandem coactus fuerat.
 Refert ( Ibidem ) quoque se novisse, cum Carthaginem advenit, quemdam sub specie monachi, qui quaedam signa curationum se operari jactabat circa aegros, quos oleo, nescio cujus mortui osse infuso, liniebat: qui tamen cum fraudem suam proditam cognovit, statim ex illa urbe aufugit.
 Si autem scriptor iste anno circiter 400 in adolescentia constitutus Carthaginem incoluit, et ibi sedem adhuc fixam retinebat anno 434, difficile eum alium quam Carthaginiensem, vel saltem Africanum dixeris; multoque minus in tanto temporis intervallo eumdem, non mediocris nominis virum, Augustino tum in hac metropoli, tum ex provinciae synodorum occasione in his regionibus saepius diversanti, de facie notum fuisse negaveris. At Prosper noster et Aquitanus fuisse omnium hucusque consensione perhibetur, et Hipponensi antistiti de facie ignotus suomet testimonio proditur. Nam ad eumdem scribens, sic habet: Ignotus quidem tibi facie, sed jam aliquatenus, si reminiscaris, animo ac sermone compertus, etc. (Supra col. 67) . Hinc patet eum qui hos libros de Promissionibus et Praedictionibus Dei elucubravit, esse omnino diversum a sancto Prospero Aquitano. Ne dicamus Gennadium in Catalogo Scriptorum Ecclesiasticorum, aliosve qui post ipsum ecclesiasticos scriptores recensuerunt, nusquam eos tractatus Prospero tribuisse.

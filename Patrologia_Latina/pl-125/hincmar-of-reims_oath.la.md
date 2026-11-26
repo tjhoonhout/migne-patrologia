@@ -1,17 +1,17 @@
 ---
-id: pl.125.5808
-sigla: pl.125.oath
+id: pl.125.5808.la
+work: pl.125.5808
 title: "Oath"
-work: "Oath"
 creator: "Hincmar of Reims"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 125"
+authority-type: father
+edition: "PL 125"
 columns: "125–1125B"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5808.xml)"
 status: current
-anchors: "sigla.reference — {#pl.125.colN}"
+anchors: "migne-column — {#pl.125.colN}"
 ---
 
 # Oath
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.125.colN}"
 **Author**: Hincmar of Reims  
 **Series**: PL 125  
 **Columns**: 125–1125B  
-
 [125] {#pl.125.125}
 Juramentum
 XX. JURAMENTUM QUOD HINCMARUS ARCHIEPISCOPUS EDERE JUSSUS EST APUD PONTIGONEM.(Apud Sirmond. ex codice Belvacensi et Leodiensi.)

@@ -1,17 +1,17 @@
 ---
-id: pl.134.8663
-sigla: pl.134.life-of-saint-arbogast
+id: pl.134.8663.la
+work: pl.134.8663
 title: "Life of Saint Arbogast"
-work: "Life of Saint Arbogast"
 creator: "Utho of Strasbourg"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 134"
+authority-type: father
+edition: "PL 134"
 columns: "134"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/8663.xml)"
 status: current
-anchors: "sigla.reference — {#pl.134.colN}"
+anchors: "migne-column — {#pl.134.colN}"
 ---
 
 # Life of Saint Arbogast
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.134.colN}"
 **Author**: Utho of Strasbourg  
 **Series**: PL 134  
 **Columns**: 134  
-
 [134] {#pl.134.134}
 Vita S. Arbogasti
 VITA SANCTI ARBOGASTI EPISCOPI ARGENTINENSIS IN GERMANIA PRIMA, AUCTORE UTHONE ARGENTINENSI ITEM EPISCOPO.(Apud Bolland., Junii tom. V, p, 170, ex ms. S. Maximini Trevirensis, collato cum ms. Wiblingensi, atque exemplaribus olim prelo vulgatis.)
@@ -62,5 +61,5 @@ VITA SANCTI ARBOGASTI EPISCOPI ARGENTINENSIS IN GERMANIA PRIMA, AUCTORE UTHONE A
 10. Cum autem sentiret imminere sibi diem extremum, in monticulo urbi vicino extra civitatem 17 ubi sancti Michaelis est ecclesia constituta, sepulturam sibi fieri praecepit, et eo se ferri ac sepeliri, imitans Salvatorem Christum, qui extra portam elegit sibi sepulcrum 18 . At vero post multos annos inde translatus et ad coenobium Suburcae deportatus, ubi est honorifice reconditus; ubi et nunc famulantibus Deo et hymnis et laudibus multa beneficia patronus [confert] comitante gratia Christi, cui est honor et gloria per omnia saecula saeculorum. Amen.
 
 
-[134] {#pl.134.134}
+[134] {#pl.134.134.2}
 Dagobertum hujus nominis secundum intelligere debemus. Quod . . . . patuit, utrumque exemplar Ms. habet; at omittunt impressa. Haec comparatio est in utroque ms. et Breviario Argentinensi; non item in auctario historiae Lombardicae. Saltus is situs est cis locum, qui sive a copia aprorum, sive (quod vero propius) ab infausto apri laedentis eventu nuncupationem accepit vulgo Ebersheimunster sive Apri-Monasterium, quod est oppidulum in ditione episcopi Argentoratensis, et sedet ad Ellum fluvium, vix uno milliari Germanico distans a Schlestadio in septentrionem: unde ipse saltus dicitur Ebersheimunstermald, teste Coccio in Dagoberto, cap. 15. Singulari, id est apro, ut probat Cangius. Ita utrumque nostrum ms.; sed excusa hanc reflexionem expunxerunt. Dagoberti II regia erat Kirchemium haud procul a Molsheimio, quod Bruscha fluvius aluit. Quae sequuntur usque ad Interea puer sunt in utroque ms. nostro; sed in excusa Vita desunt. Quod sequitur usque ad Quomodo, aut quibus verbis oraverit, desideratur in Vita impressa; conveniunt tamen hic inter se apographa nostra. Ita consonant mss. sed in impressis Actis deest quod sequitur usque ad . . . . ejectis omnibus. Hinc usque ad initium sequentis numeri pleraque omittuntur in impressis; nonnulla etiam variantur: exemplaria tamen mss. conveniunt. Vulgo Rufach, de quo vide Coccium in Dagoberto, cap. 21, ubi et de templo parochiali S. Arbogasti titulo insignito. Cancellario mox accito, non est in Vita impressa; est tamen in utroque apographo nostro; quamvis autem vox cancellarius vix tunc in usu fuerit, communis evenit quando scripsisse putamus auctorem nostrum qui usitata ac nota suis temporibus appellatione officium illud significat, quod alio prius nomine, sed jam exoleto nuncupatum fuerat. Ecclesia cathedralis Argentorati, jam tunc Dei Genitricis erat sacra; nondum adeo tamen augusta, ut modo est. Adi Guillimannum cap. 9, et Morianum in Alsatiae topographia idiomate Germanico scripta pag. 37. Annis scilicet octo circiter, ut in commentario dictum. Impressa habent Bruyscha; ms. Wiblingense Brusen, vernacule Breusch, Latine Bruschius et Brucha dicitur. Fluvius est Alsatiae nobilis qui prope Argentinam cum Illo, Ello, sive Alsa principe Alsatiae flumine, a quo et nomen habet regio, mistus suum deinde nomen retinet, donec se in Rhenum exonerat. Est monticulus ille cum imposito sacello sancti Michaelis modo intra urbis maenia, ut in commentario dicitur. Quae sequuntur solum habet exemplar ms. Trevirense.

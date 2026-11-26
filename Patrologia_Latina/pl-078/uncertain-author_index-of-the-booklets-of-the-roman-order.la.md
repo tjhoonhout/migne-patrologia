@@ -1,17 +1,17 @@
 ---
-id: pl.078.1318
-sigla: pl.78.index-of-the-booklets-of-the-roman-order
+id: pl.078.1318.la
+work: pl.078.1318
 title: "Index of the booklets of the Roman Order"
-work: "Index of the booklets of the Roman Order"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 78"
+authority-type: father
+edition: "PL 78"
 columns: "78"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1318.xml)"
 status: current
-anchors: "sigla.reference — {#pl.78.colN}"
+anchors: "migne-column — {#pl.78.colN}"
 ---
 
 # Index of the booklets of the Roman Order
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.78.colN}"
 **Author**: Uncertain author  
 **Series**: PL 78  
 **Columns**: 78  
-
 [78] {#pl.78.78}
 Index libellorum Ordinis Romani
 INDEX LIBELLORUM ORDINIS ROMANI. Numeri respondent his crassioribus qui videntur in textu a col. 936 hujus voluminis usque ad 1406.

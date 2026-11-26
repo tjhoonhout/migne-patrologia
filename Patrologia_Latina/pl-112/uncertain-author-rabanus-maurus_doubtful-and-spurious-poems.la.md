@@ -1,17 +1,17 @@
 ---
-id: pl.112.2363
-sigla: pl.112.doubtful-and-spurious-poems
+id: pl.112.2363.la
+work: pl.112.2363
 title: "Doubtful and Spurious Poems"
-work: "Doubtful and Spurious Poems"
 creator: "Uncertain author (Rabanus Maurus?)"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 112"
+authority-type: father
+edition: "PL 112"
 columns: "112–1681"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2363.xml)"
 status: current
-anchors: "sigla.reference — {#pl.112.colN}"
+anchors: "migne-column — {#pl.112.colN}"
 ---
 
 # Doubtful and Spurious Poems
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.112.colN}"
 **Author**: Uncertain author (Rabanus Maurus?)  
 **Series**: PL 112  
 **Columns**: 112–1681  
-
 [112] {#pl.112.112}
 Carmina dubia et spuria
 DUBIA ET SPURIA. Anacleta quaedam RABANI et aliorum non dissimilis argumenti et styli, digna quae ad memoriam antiquitatis, dispersa et dissipata, recolligantur.

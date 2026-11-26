@@ -1,17 +1,17 @@
 ---
-id: pl.132.5879
-sigla: pl.132.eclogue-in-praise-of-baldness-eclogia
+id: pl.132.5879.la
+work: pl.132.5879
 title: "Eclogue in Praise of Baldness (Eclogia)"
-work: "Eclogue in Praise of Baldness (Eclogia)"
 creator: "Hucbald of Saint-Amand"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 132"
+authority-type: father
+edition: "PL 132"
 columns: "132"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5879.xml)"
 status: current
-anchors: "sigla.reference — {#pl.132.colN}"
+anchors: "migne-column — {#pl.132.colN}"
 ---
 
 # Eclogue in Praise of Baldness (Eclogia)
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.132.colN}"
 **Author**: Hucbald of Saint-Amand  
 **Series**: PL 132  
 **Columns**: 132  
-
 [132] {#pl.132.132}
 Eclogia
 HUCBALDI MONACHI ECLOGA DE LAUDIBUS CALVITII.(Apud C. Barthium, Adversar. tom. I, lib. LX.)
@@ -119,5 +118,5 @@ Clausula carminis. Carmina clarisonae calvis cantate Camenae. Conveniet claras c
 ( Explicit carmen Hucbaldi monachi ad Carolum de laude Calvorum. )
 
 
-[132] {#pl.132.132}
+[132] {#pl.132.132.2}
 Hic desunt versus tres qui leguntur in fragmentis ejusdem Eclogae editis a cardinali Maio (Classici Auctt. tom. V) . Complures calvos cogunt costissima castra Coelica certatim celebrantes cantica Christo, etc. Componunt chartas, concinnant carmina clara, etc. [EDIT.]

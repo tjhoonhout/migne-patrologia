@@ -1,17 +1,17 @@
 ---
-id: pl.129.2891
-sigla: pl.129.attacker-and-defender
+id: pl.129.2891.la
+work: pl.129.2891
 title: "Attacker and Defender"
-work: "Attacker and Defender"
 creator: "Auxilius of France"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 129"
+authority-type: father
+edition: "PL 129"
 columns: "129"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2891.xml)"
 status: current
-anchors: "sigla.reference — {#pl.129.colN}"
+anchors: "migne-column — {#pl.129.colN}"
 ---
 
 # Attacker and Defender
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.129.colN}"
 **Author**: Auxilius of France  
 **Series**: PL 129  
 **Columns**: 129  
-
 [129] {#pl.129.129}
 Infensor et defensor
 EJUSDEM AUXILII DE EADEM QUAESTIONE TRACTATUS QUI INFENSOR ET DEFENSOR DICITUR.
@@ -320,5 +319,5 @@ CAP. XXXII.-- Quod juramentum etiam per vim datum, si ad peccandum non pertinet,
 INF. Calcata reverentia, velut obtrectator, me perjurium incurrere asseris, in eo quod jurejurando spopondi, et secundum meum posse ordinationem quam Formosus fecit, subvertam. Fateor equidem quia violenter depressus juraveram, et secundum meum scire et posse praefatae ordinationis defensor existerem. Sed quoniam in apostolicis pontificibus una est auctoritas, sicuti papae, Marinus eumdem Formosum de juramento quod invitus dederat, solvere potuit, ita et me apostolicus Pater ab illius sacramenti nexu dissolvit, et juramenti sponsione ligavit, ut eamdem ordinationem secundum meas vires ad nihilum redigam. DEF. Scripturarum testimoniis et Patrum documentis superius definitum est ut ad male faciendum nemo sacramento constringi debeat; et si aliquatenus factum fuerit, non sit observandum, sed magis poenitentiae submittendum. Formosus enim non juravit ut cuiquam laesionem inferret, sed * nequam angustatus jurando promisit ut Romuleam urbem nunquam ingrederetur, ad reconciliationem sui honoris nunquam accederet, suumque episcopatum nunquam reciperet. Hoccine sacramentum apud Christianos cuilibet imponi fas est? Nonne contra sacram religionem contrarium esse convincitur? Contra sacram religionem in quod invitus juravit ut Romuleam urbem nunquam introiret, hoc est, nunquam apostolorum corpora Petri et Pauli adoraret. Contrarium vero in eo quod adjunxit, ut ad reconciliationem sui honoris nunquam accederet, suumque episcopatum nunquam reciperet. Rata ergo compassione Formosum a tali juramenti solvere decreverunt, juxta id quod Dominus ait: Misericordiam volo magis quam sacrificium, et scientiam Dei plusquam holocaustum. Tu autem aperi oculos cordis tui, et vide qualiter in eisdem tuis sacramentis dupliciter praevaricator existas. Jurasti enim licet invitus, ut ipse fateris, ut ordinationem illam secundum tuum scire et posse adversus aemulos defendas; quod utique non ad cujusquam calamitatem, sed ad utilitatem pertinet. Postmodum jam non invitus, sed quibusdam placere desiderans, jurasti ut eamdem ordinationem secundum tuum posse subvertas, quod procul dubio ad malum faciendum attinet. Denique in apostolicis pontificibus unam esse auctoritatem quis ambigat? sed utique ad ligandum, quo merito ligari debet, et ad solvendum quo merito solvi oportet. Alioquin frustra beatus Gregorius dicit: Judicare de subditis nequeunt, qui in subditis suis sua vel odia vel gratiam requirunt. Unde recte per prophetam dicitur: Mortificabant animas quae non moriuntur, et vivificabant animas quae non vivunt (Ezech. XIII) . Non morientem quippe mortificat, qui justum damnat, et non victurum vivificare nititur, qui reum supplicio absolvere conatur. Et Hieronymus tractans illud evangelicum: « Quaecunque ligaveritis super terram (Matth. XVIII) , » ait: Istum locum non intelligentes episcopi et presbyteri, aliquid sibi assumunt de Pharisaeorum supercilio, ut vel damnent innocentes, vel solvere se noxios arbitrentur, cum apud Deum non sententia sacerdotum, sed reorum vita quaeratur. Patenter ergo intelligi datur, quod nemo te a vinculo illius juramenti, quod ad bene faciendum praebueras, solvere potuerit. Juramentum autem quod ad male faciendum dedisti, proculdubio non est observandum sed magis poenitentiae submittendum.
 
 
-[129] {#pl.129.129}
+[129] {#pl.129.129.2}
 Videsis Gelasii papae epist. 9, c. 25. Hoc non exstat in epist. Callixti.

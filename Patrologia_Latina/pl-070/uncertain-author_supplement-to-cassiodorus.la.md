@@ -1,17 +1,17 @@
 ---
-id: pl.070.855
-sigla: pl.70.supplement-to-cassiodorus
+id: pl.070.855.la
+work: pl.070.855
 title: "Supplement to Cassiodorus"
-work: "Supplement to Cassiodorus"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 70"
+authority-type: father
+edition: "PL 70"
 columns: "70"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/855.xml)"
 status: current
-anchors: "sigla.reference — {#pl.70.colN}"
+anchors: "migne-column — {#pl.70.colN}"
 ---
 
 # Supplement to Cassiodorus
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.70.colN}"
 **Author**: Uncertain author  
 **Series**: PL 70  
 **Columns**: 70  
-
 [70] {#pl.70.70}
 Cassiodori supplementum
 CASSIODORI SUPPLEMENTUM.(Ex Maii Spicilegio Romano.)
@@ -39,5 +38,5 @@ Denique alio in loco codex:
 Inveni item de Pythonissa ejusdem praefati viri (S. Augustini) duos sermones habitos ad populum in basilica.
 
 
-[70] {#pl.70.70}
+[70] {#pl.70.70.2}
 Codex nobilis Vaticanus litteris Langobardicis saec. XII scriptus, pag. 142 exhibet compendium primi libri Institutionum div. litter. Cassiodori, intermixtis quandoque, sed raro aliis auctoribus, quos inter Beda non semel occurrit. Unum tamen est praedicti compendii capitulum, pertinens ad Cassiodorii cap. 16, quod ab ipsa editione tam immaniter differt, ut novum potius sit habendum, ideoque a nobis commode hic recitabitur. Est sermo 125 in appendice apud Maurinos editores, qui ipsum fortasse immerito inter spurios relegarunt. Hic item haud scio an immerito a Maurinis in appendice num 245 collocatus sit. Hinc cognoscimus auctorem hujus supplementi partim certe diversum esse a Cassiodoro. Hos ego Nicetae libros ex codice Vaticano ante hos annos edidi.

@@ -1,17 +1,17 @@
 ---
-id: pl.039.4462
-sigla: pl.39.new-order-of-sermons
+id: pl.039.4462.la
+work: pl.039.4462
 title: "New Order of Sermons"
-work: "New Order of Sermons"
 creator: "The Editors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 39"
+authority-type: father
+edition: "PL 39"
 columns: "39"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4462.xml)"
 status: current
-anchors: "sigla.reference — {#pl.39.colN}"
+anchors: "migne-column — {#pl.39.colN}"
 ---
 
 # New Order of Sermons
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.39.colN}"
 **Author**: The Editors  
 **Series**: PL 39  
 **Columns**: 39  
-
 [39] {#pl.39.39}
 Sermonum ordo novus
 S. AUGUSTINI EPISCOPI SERMONUM ORDO NOVUS CUM ORDINE VETERI COMPARATUS.

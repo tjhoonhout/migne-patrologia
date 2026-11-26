@@ -1,17 +1,17 @@
 ---
-id: pl.084.1789
-sigla: pl.84.preface
+id: pl.084.1789.la
+work: pl.084.1789
 title: "Preface"
-work: "Preface"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 84"
+authority-type: father
+edition: "PL 84"
 columns: "84"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1789.xml)"
 status: current
-anchors: "sigla.reference — {#pl.84.colN}"
+anchors: "migne-column — {#pl.84.colN}"
 ---
 
 # Preface
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.84.colN}"
 **Author**: Uncertain author  
 **Series**: PL 84  
 **Columns**: 84  
-
 [84] {#pl.84.84}
 Praefatio
 PRAEFATIO,

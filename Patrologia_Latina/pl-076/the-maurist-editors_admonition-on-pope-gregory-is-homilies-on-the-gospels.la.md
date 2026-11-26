@@ -1,17 +1,17 @@
 ---
-id: pl.076.6894
-sigla: pl.76.admonition-on-pope-gregory-is-homilies-on-the-gospels
+id: pl.076.6894.la
+work: pl.076.6894
 title: "Admonition on Pope Gregory I's Homilies on the Gospels"
-work: "Admonition on Pope Gregory I's Homilies on the Gospels"
 creator: "The Maurist Editors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 76"
+authority-type: father
+edition: "PL 76"
 columns: "76–1075"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6894.xml)"
 status: current
-anchors: "sigla.reference — {#pl.76.colN}"
+anchors: "migne-column — {#pl.76.colN}"
 ---
 
 # Admonition on Pope Gregory I's Homilies on the Gospels
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.76.colN}"
 **Author**: The Maurist Editors  
 **Series**: PL 76  
 **Columns**: 76–1075  
-
 [76] {#pl.76.76}
 Admonitio
 ADMONITIO IN OPUS SUBSEQUENS.

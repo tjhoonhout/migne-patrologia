@@ -1,17 +1,17 @@
 ---
-id: pl.071.1292
-sigla: pl.71.general-index
+id: pl.071.1292.la
+work: pl.071.1292
 title: "General Index"
-work: "General Index"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 71"
+authority-type: father
+edition: "PL 71"
 columns: "71"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1292.xml)"
 status: current
-anchors: "sigla.reference — {#pl.71.colN}"
+anchors: "migne-column — {#pl.71.colN}"
 ---
 
 # General Index
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.71.colN}"
 **Author**: Uncertain author  
 **Series**: PL 71  
 **Columns**: 71  
-
 [71] {#pl.71.71}
 Index generalis
 INDEX GENERALIS OPERUM SANCTI GREGORII EPISCOPI TURONENSIS.
@@ -111,5 +110,5 @@ X
 Z Winidi, 658. Thoringiam vastant, 646, 647. Reprimuntur, 648. Winidorum marcha, 645. Dux Wallucus, 645. Reges, 684. Winidi Sclavi, 627, 641. Francos proterunt, 642. Winidorum Befulcorum rex Samo 627. Winnocus, 234. Vide Vennocus. Winthrio, 485. Dux a suis pulsus restituitur, 390. Ejus uxor et filia Glodesindis, n. Occiditur, 602. An alius a Quintrione, 601, n. Wiolicus Magnacharii filius, 220, n. Dux, 574. Wiomadus Childerici regis amicus, 551. Egidium fallit, 552. Childericum restituit, 553. Wisigardis regina, 134. Theodeberto desponsata, 127, 129. Uxor, 147, n., 565. Moritur, 129. Wisigotthi, 1336. Francis inimici, 127, n. Ad fidem conversi, 248, n. Reges, Theodorus, seu Theodoricus, Thursimundus, seu Thorismodus, 53, 54, n.; Theodoricus II, 56 , n. Vide Gotthi, Hispania. Wistrachia insula Frisionum, 676 Wistrimundus Tattonis, 524 . Witrimundus Atto, 1292 . Wittericus rex Gotthorum, 608 , n. Vide Bettericus. Wldotrada uxor Theodebaldi, 567 , n. Wlfardus abbas Sancti Martini, 697 . Wlfegundis Dagoberti uxor, 637. Wlfilaicus, 432 . Gesta, 386 . Populos ad fidem convertit, 387. Wlfoaldus dux, 664 , 665, 667 Wlfoledus episcodus [Bituricensis], 1352 . Wlfus patricius occiditur, 608 . Wodanus deus Langobardorum, 573 . Wogastisburc castrum, 642 . Xantum oppidum, 794 , n. Xenodochium leprosorum, 741 , 970. Zaban Langobardorum dux, 186 , 574 . Fugatur, 187 . Zabultus legatus Gundovaldi, 357 . Zabulon filius Jacob, 11 . Zachariae sepulcrum, 749. Zachariae vaticinium de clavis dominicae crucis, 727. Zacharias martyr Lugduni, 779 . Zacharias papa Pippini regis in regem electioni concurrit, 991 , n. Zafad civitas, 600. Zara pater Job, 11 . Zatus Lazorum rex, 95 , n. Zelotypiae punitio, 136 . Zoroaster Persarum deus, 10 . Zoroastrei susurri, 769 . Zorobabel typus Christi, 16 . Zotanus legatus Gundovaldi, 357 . Zoticus martyr Lugduni, 779 . Zotimus martyr Lugduni, 779 .
 
 
-[71] {#pl.71.71}
+[71] {#pl.71.71.2}
 In this index, Arabic numbers refer to column numbers printed in the text in bold type.

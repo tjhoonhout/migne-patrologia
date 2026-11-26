@@ -1,17 +1,17 @@
 ---
-id: pl.069.1546
-sigla: pl.69.notice-on-pope-vigilius
+id: pl.069.1546.la
+work: pl.069.1546
 title: "Notice on Pope Vigilius"
-work: "Notice on Pope Vigilius"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 69"
+authority-type: father
+edition: "PL 69"
 columns: "69"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1546.xml)"
 status: current
-anchors: "sigla.reference — {#pl.69.colN}"
+anchors: "migne-column — {#pl.69.colN}"
 ---
 
 # Notice on Pope Vigilius
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.69.colN}"
 **Author**: Uncertain author  
 **Series**: PL 69  
 **Columns**: 69  
-
 [69] {#pl.69.69}
 Notitia
 NOTITIA ( ex libro Pontificali )

@@ -1,17 +1,17 @@
 ---
-id: pg.012.209
-sigla: pg.12.homilies-on-exodus
+id: pg.012.209.grc
+work: pg.012.209
 title: "Homilies on Exodus"
-work: "Homilies on Exodus"
 creator: "Origen"
 language: grc
 original-language: yes
-authority-type: patristic
-volume: "PG 12"
+authority-type: father
+edition: "PG 12"
 columns: "297–395"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Graeca (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pg/209.xml)"
 status: current
-anchors: "sigla.reference — {#pg.12.colN}"
+anchors: "migne-column — {#pg.12.colN}"
 ---
 
 # Homilies on Exodus
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pg.12.colN}"
 **Author**: Origen  
 **Series**: PG 12  
 **Columns**: 297–395  
-
 [297] {#pg.12.297}
 Θεοῦ, τὰ καὶ ὀφθησόμενα τῇ ὄψει τοῦ κτίσαντος, ἀρσενικά ἐστιν, οὐχὶ θήλεα. Οὐ γὰρ τὰ θηλυκὰ, καὶ τὰ σωματικὰ ἀξιοῖ βλέπειν ὁ Θεός.
 

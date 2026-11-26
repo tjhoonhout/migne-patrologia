@@ -1,17 +1,17 @@
 ---
-id: pl.002.1928
-sigla: pl.2.sodom
+id: pl.002.1928.la
+work: pl.002.1928
 title: "Sodom"
-work: "Sodom"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 2"
+authority-type: father
+edition: "PL 2"
 columns: "2"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1928.xml)"
 status: current
-anchors: "sigla.reference — {#pl.2.colN}"
+anchors: "migne-column — {#pl.2.colN}"
 ---
 
 # Sodom
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.2.colN}"
 **Author**: Uncertain author  
 **Series**: PL 2  
 **Columns**: 2  
-
 [2] {#pl.2.2}
 Sodoma
 INCERTI AUCTORIS SODOMA.
@@ -43,5 +42,5 @@ CAPUT III.
 Tunc decreta 11 Dei reserant, dignam adfore poenam De coelo Sodomis, ipsum meruisse salutem Justitiae titulo. Quin ergo accingeris isthinc Festinare fugam, pariterque educere si quid Gentis habes? nos exitium jam inducimus urbi. Loth generos citus adloquitur, sed dura hominum mens, Credere despexit monitum, risitque timorem. Tempore mox quo lux tenebras conscendere tentat, Et bicolor coeli facies de nocte dieque est, Instabant juvenes Chaldaeam educere gentem Ex Sodomis, justamque domum donare saluti: Eia, age, Loth, exsurge tuamque adsume jugalem, Et natas duplices, atque hinc exterminus ito. Praeveniens Sodomum poenas (manibus quoque amicis Producunt trepidos) atque haec tibi caetera mando; Serva Loth animam, ne visum in terga retrorsum Vertere forte velis, coeptum vel sistere gressum, In montem propera. Timuit Loth ardua tardo Ereptare gradu, coelestes ne prius irae Opprimerent, alios igitur deposcere portus Adgreditur, parvam quam contra aspexerat urbem. Huc, inquit, contendo fugas, vix moenibus 12 exstat Nec longe, nec magna. Illi favere petenti 13 , Urbis et ipsius pariter gessere salutem. Inde Segor vico: nomen vox barbara novit. Tunc Loth ingreditur Segor; simul exoritur sol, Ultimus ille quidem, in Sodomamque incendia fervens Infert; nam totos radios armaverat igni, Aemula subsequitur caligo includere lucem Coeptans, atque globos confuso intexere coelo; Fumantes coeunt nubes, novus irruit imber, Sulphura cum flammis flagrantibus aestuat aether, Exustus crepitat liquidis ardoribus aether Hinc habet in falso de vero fabula famam Solis progeniem currus optasse paternos, Nec valuisse levem puerum frenare superbos Ignis equos, arsisse orbem; tunc fulmine raptum Aurigam; illicitum planctum mutasse sorores. Viderit Eridanus, si qua illic populus albet, Aut si quis plumat senio modulatior ales. Hic aliter versae moerent miracula formae. Namque comes conjux, heu me, male tum quoque legis Foemina non patiens, divina ad murmura coeli Audaces oculos nequicquam sola retorsit, Nec habitura loqui quod viderit; et simul illic In fragilem mutata salem stetit ipsa sepulcrum, Ipsaque imago sibi formam sine corpore servans 14 . Durat adhuc etenim nuda statione sub aethram, Nec pluviis dilapsa situ, nec diruta ventis. Quin etiam si quis mutilaverit advena formam, Protinus ex sese suggestu vulnera complet. Dicitur et vivens alio jam corpore, sexus Munificos solito dispungere sanguine menses. Nusquam sunt Sodomi, nusquam illorum impia lucent Moenia; cum dominis domus omnis inops ita nusquam Tota rogus regio est, hinc atro horrore favillae, Hincque situ cano cineres incendia signant, Occidit illa prior feritas 15 quam prospiciens Loth, Nullus arat frustra piceas fulgine glebas. Semiperempta etiam si qua illic jugera laetas Autumni conantur opes, facile optima sese Promittunt oculis, pira, persica, et omnia mala, Donec carpuntur; nam protinus indice tactum Solvitur in cinerem, fit vana favillaque pomum 16 . Sic igitur coelo pariter terraque sepultis, Nec mare vivit ibi, mors est maris illa quieti, Quod nullus animal 17 per anhela volumina fluctus; Quodquod etiam patrio nunquam suspirat ab austro, Quodque nequit proferre aliquam de gurgite gentem Squamigeram, laevive cuti vel cortice septam, Vel crispam concham, aut duplici compagine clausam. Solum illic proprio mentitur fruge bitumen, Exusti fuligo maris; quod vividus ardor Subter stagna coquens, de sulphuris et salis aestu Temperat inque picem dat terrae haerere marinam. Invehitur proprio cum tempore pingue crematae Virus aquae, spumisque cutis super aequora nigra Texitur; appellunt queis est ea captio mercis. Adclinant leves laterum libramine lembos, Ut semel impositam doceant conscendere venam. Nam se sponte levans adnabit mercis ad ora Navigii, pretiumque dabit pro munere largo, Ni plaga contigerit, quam mensis foemina vestit. Ecce aliud monstrum pelagi de clade natatur; Cuncta illic immissa 18 natant; natura recessit Mergendis data corporibus; si denique teste Luciferam narem insistens, qua spiritus igni est, Velificavit apex, flammae si flamma perempta est, Ibit subter aquas destructio naufraga lucis. Hae Sodomum et Gomorum signatae in saecula poenae, Gentibus injustis, queis pectora dura 19 timorem Deseruere Dei; de coelo jura tueri, Inque unum rerum Dominum spectare docebunt.
 
 
-[2] {#pl.2.2}
+[2] {#pl.2.2.2}
 Flammis Fabric. Pamel. fascibus Cauchius, fontibus cod. Vict. facibus Morel. at roribus Baluz. ex cod. Colb. Angelica duo mss. codices. Feras alii. Cum lege pudenda Baluz. ex cod. Colb. cum lege rudendam Vict. congesta rudentum Oxon. Pasta ed. Oxon. Num rector Baluz. conrector cod. Vict. non rector Colbert. Ut ingerat Baluz. ex cod. Vict. et Morel, atque ingerit ed. Oxon. In numeros, sic Baluz. ex cod. Colb. numeros alii. Amnes, sic Baluz. ex cod. Vict. omnes alii, pro fertur, vehitur cod. Vict. Colb. Interdum lumine multant. Morel. et duo codices mss. nisi quod Victorinus habet lumina. Interdiu legendum videtur Baluzio. Secreta Colbert. Fuga, si certe manibus Colb. Mihi est: favere precanti Colb. Vict. Morel, nisi quod iste legit, favete. Carne reservans cod. Colb. forma Morel, pro formam. Occidit ille prior feritas. Obscurus versus, ubi si faritas pro fortitate accipiatur ratione carminis, constabit sensus, uti feritas a ferendo dicatur. Vox eo significatu nunc obsoleta. [PAM.] Corruptum locum sic emendari et expleri posse putat editor Oxonensis: Occidit illa prior species, quam prospiciens Loth Deservisse pii fertur commercia fratris. [BALUZ.] Vacui favillaque pomi duo cod. mss. Quod nullos animat Colb. Morel. Idque anima mullus Fabric. et edit. Oxon. Invita duo cod. mss. Corda obdura Baluz. cod. Colb. corpora dura Morel. cod. Victor. Paulo post jura vereri Colb.

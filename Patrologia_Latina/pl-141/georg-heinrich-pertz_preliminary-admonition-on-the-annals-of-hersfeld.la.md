@@ -1,17 +1,17 @@
 ---
-id: pl.141.7420
-sigla: pl.141.preliminary-admonition-on-the-annals-of-hersfeld
+id: pl.141.7420.la
+work: pl.141.7420
 title: "Preliminary Admonition on the Annals of Hersfeld"
-work: "Preliminary Admonition on the Annals of Hersfeld"
 creator: "Georg Heinrich Pertz"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 141"
+authority-type: father
+edition: "PL 141"
 columns: "141"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7420.xml)"
 status: current
-anchors: "sigla.reference — {#pl.141.colN}"
+anchors: "migne-column — {#pl.141.colN}"
 ---
 
 # Preliminary Admonition on the Annals of Hersfeld
@@ -19,40 +19,39 @@ anchors: "sigla.reference — {#pl.141.colN}"
 **Author**: Georg Heinrich Pertz  
 **Series**: PL 141  
 **Columns**: 141  
-
 [141] {#pl.141.141}
 Admonitio praevia
 ADMONITIO PRAEVIA.
 Monasterium Herolfesfeldense, primis Caroli Magni annis a Lullo archiepiscopo fundatum opibusque plurimis ditatum, Ludovico I imperante Annalibus originem dedit, qui prima sui parte usque ad a. 829 chronicis Isidori 1 et Bedae 2 , Annalibus Murbacensibus quales hodieque in Laureshamensibus 3 et Nazarianis 4 supersunt, Annalibus Laurissensibus minoribus 5 atque Annalibus Laurissensibus 6 et Einhardi 7 superstructi, inde ab anno 830 usque ad a. 973 et 984 ab auctoribus per saecula nonum et decimum sibi succedentibus sunt producti. Priori parti notitias aliquas ex Bedae Historia ecclesiastica desumptas 8 inseri jam Lappenbergius in Annalibus nostris 9 monuit; paucae tantum offenduntur ex notis Fuldensibus desumptae, nec nisi una ad Hersfeldense monasterium pertinens, eaque haud ex fonte antiquo sed ex loco male intellecto in Vita Sturmi abbatis Fuldensis delibata 10 . Laque prioris partis auctoritatem ex fontibus ejus totam pendere facile intelligitur; altera genuina per majorem saeculi noni decimique partem decurrit 11 . Priorem in Annalibus Fuldensibus in bibliotheca Batavorum Lugdunensi a me evolutis, tum in Lobiensibus, Monasteriensibus Alsatiae qui ex Weissemburgensibus fluxerunt, et in Mariano Scoto repetitam vel potius excerptam, monuit Waitzius 12 ; totum vero opus, certe partem ejus quae maximi facienda est, exscripserunt annalista Halberstadensis et Weissemburgensis. Et hujus quidem opus, antea nonnisi excerptis a Wurdtweinio propositis 13 notum, integrum in codice olim Weissemburgensi, a. 1560 ab Joan. Aegolfo a Knörringen bibliothecae Ingolstadiensi illato, et una cum ea jam in bibliotheca universitatis regiae Monacensis condito, inveni atque in usus nostros retuli. Excipit ibi libros Eusebii et Prosperi, atque margini cyclorum decennovennalium Dionysii ab a. 532 incipientium saeculo XI, exeunte, anno circiter 1075, adjectum est; altera tamen manu circa a. 1087 inserta sunt nonnulla, quae littera obliqua describenda curavimus, omissis scilicet nominibus imperatorum Orientis usque ad Basilium et Constantinum cum avo Constantino et patre Romano anno 976 coronatos, necnon imperatoribus Romanis ex catalogo quodam desumptis atque passim pro libitu ascriptis. Ultima quatuor codicis folia Annales Laurissenses 14 minores recensionis Remensis 15 , excisa pagina a. 716, voce Reginfridus incipientes exhibent. Annales usque ad a. 984 ex codice Hersfeldensi fluxisse, reliqua vero in monasterio Weissemburgensi addita, ex a Inotationibus ipsis constat; nomina episcoporum Spirensium saeculo XI exeunte addita sunt.
 
 
-[0445B] {#pl.141.0445b}
+[445B] {#pl.141.445b}
 Alter qui annales Hersfeldenses exscripsit, annalista scilicet Halberstadensis, ut opinor, ipse quidem hucusque latet, sed in parte antiquiori annalium Hildesheimensium et Quedlinburgensium usque ad a. 993, in Thietmaro, in Annalista et Chronographo Saxonibus 16 , apud monachum Sassawensem 17 et in Chronico Halberstadensi 18 atque Staindelii 19 recognoscitur. Quos inter Annales Hildesheimenses in codice autographo, jam regio Parisiensi numero 6114, olim 1031, 1125 et 5993 signato. membranaceo, in-4o, saeculi X exeuntis XI et XII superstites, post Rufi Festi breviarium librum exhibent de ordine temporum, ex Isidori Hispalensis Chronico, Annalibus Laurissensibus minoribus et Annalibus Hersfeldensibus usque ad a. 993 conflatum, atque manu saeculi decimi conscriptum, quem diversae inde continuationes, manibus diversis et se invicem excipientibus exaratae, usque ad Lotharii III imperatoris obitum subsequuntur. Librum a Chesnio primum in SS. Francicis, t. III, 540, publici juris factum indeque a Leibnitio SS. Brunsv. I, 711, repetitum, anno 1827 Parisiis iterum evolvi, mendisque purgatum jam sistimus. Prior ejus pars usque ad a. 993 a scriptore Hildesheimensi composita 20 , ipso tempore exarata, et compluribus locis ab altero saeculi decimi scriptore additionibus aucta, nonnisi inde ab a. 814 exprimenda erat, cum nec Isidorum nec Annales Laurissenses minores hic iterum excudi operis nostri ratio posceret; de auctore ejus minime constat. Nec magis continuationum usque ad a. 1109 auctores novimus, Hildesheimenses certe, sed quorum nomina obscuritate indebita premuntur. Unum tamen fortasse Thangmarum excipias, ecclesiae Hildesheimensis bibliothecarium et notarium, Bernwardi episcopi praeceptorem, amicum, et legatum ad Ottonem III et Sylvestrum II papam, qui cum Bernwardo vivente gesta ejus colligere aggressus sit, et in Vita episcopi, plurima iisdem plane verbis quibus in Annalibus nostris leguntur efferat, eum Annalium quoque inde ab anno 1000 usque ad a. 1022 parentem agnoscere liceret, nisi Annalium hac parte auctor monasterio S. Michaelis se ascriptum diceret, cum tamen Thangmarus se monachum S. Michaelis minime professus sit. Annales Vitae Bernwardi anteriores liber autographus demonstrat. Eodem etiam modo continuatio Annalium usque ad annum 1038 a Wolfhero, Vitae S. Godehardi episcopi auctore, exscripta est; totum vero opus usque ad a. 1040 Lamberto Aschafnaburgensi prae manibus fuisse, in opere ejus inde decerpta produnt. Anni 1041-1101, a viro Heinrici IV partibus favente, ut Udonis episcopi clericum decebat, conscripti, cum Annalibus Wirzeburgensibus, 21 , in plurimis ad litteram conveniunt, atque operi magnam partem ex Hermanni Contracti Chronico ejusque continuationibus decerpto innituntur 22 . Ultima operis pars, annales scilicet annorum 1109-1137, a viro Heinrici IV inimico, atque prout anni 1133 historia testatur Paderbrunnensi, conscripta est, qui et anterioribus annis notas Heinrico IV inimicas adjecit.
 
 
-[0446C] {#pl.141.0446c}
+[446C] {#pl.141.446c}
 Annales Quedlinburgenses in codice tabularii regii Dresdensis chartaceo manu 1) Petri Albini exarato atque 2) a diversis saeculorum XVI et XVII scribis correcto et notulis aucto superstites, a Leibnitio primum in SS. Brunsw., t. II, 272 sqq., sub titulo Chronici Saxonum Quedlinburgensis editi, tum a Menckenio in SS. Saxon., t. III, 170 sqq., cum Chronographo Saxone collati, jam vero in usus nostros a V. Cl. Mauritio Haupt diligentissime evoluti sunt. Prior operis pars usque a. 993 et fortasse a. 1000 23 ex annalibus Halberstadensibus, Beda De sex aetatibus, Gestis regum Francorum, aliisque fontibus incognitis manavit, adhibitis passim Einhardi Vita Caroli, Poeta Saxone 24 , et Annalibus Alamannicis 25 et Augiensibus 26 , insertis quoque notitiis genuinis familiam praecipue Ottonum concernentibus, quas auctorem a Mathilda et Adelheide abbatissis Quedlinburgensibus accepisse, jam Lappenbergius innuit 27 . Quae quidem una cum reliquis usque ad a. 1025, inter praecipuos historiae ejus temporis fontes censenda sunt, auctore coaevo, praesente, et scribendi callido. Opus ultra a. 1025 productum fuisse, ea quae ibi de adventu Beatricis et de profectibus ejus per singula aetatum incrementa memorantur, probant; et opus media in sententia desinit; sed nec continuationis ejus nec prioris partis vestigia in Chronicis Quedlinburgensibus Halae Saxonum et in bibliotheca Regia asservatis reperiri datum est. Editio codici Dresdensi innixa, ope auctorum qui et annales Halberstadenses et nostros exscripserunt, Thietmari, Analistae et Chronographi Saxonis, emendata est.
 
 
-[0447B] {#pl.141.0447b}
+[447B] {#pl.141.447b}
 Pertinet hic etiam prior pars Annalium Lamberti Aschafnaburgensis, ex Annalibus Hersfeldensibus, Hildesheimensibus 28 aliisque in Bajoaria, fortasse Patavii vel Frisingae scriptis 29 , quae et in Staindelii Chronico et apud Aventinum occurrunt, conflata. Proponimus eam post editiones anteriores--scilicet a) principem ex codice PP. Augustinensium Tubingae a Casparo Churrer Tubingae a. 1525 in-8o vulgatam, atque Philippi Melanchthonis praefatione ornatam; b) Tubingensem anni 1533, in-8o, a Ludovico Schradino, ut ipse profitetur, eodem ex codice emendatam; c) Simonis Schardii a. 1566 fol. inter Germanicarum rerum quatuor chronographos et a. 1374, t. I, historici operis; d) Joh. Pistorii in SS. Germ. a. 1583, fol. « ex libro vetustissimo multis locis emendatam; » e) Argentoratensem anni 1609 fol., et f) Burcardi Gotth. Struvii a. 1726, fol., in SS. Germ. Pistorii t. II,--his subsidiis adjuti:
 
 
-[0448A] {#pl.141.0448a}
+[448A] {#pl.141.448a}
 1) C. in tabulario regio Dresdensi primum a me evoluto tum vero a V. cl. Ludovico Hesse, tabulario serenissimi principis Schwarzburgensis, in usus nostros exscripto, chartaceo saeculi XV exeuntis vel XVI ineuntis, qui cum editione principe quam plurimum convenit.
 2) Editione principe a cl. Hesse exscripta.
 3) Codice bibliothecae ducalis Gothanae, membr. in-fol. saec. XII, circa annum 1137 exarato, qui Ekkehardi Uraugiensis chronicon ex Lamberti annalibus adauctum exhibet. Scriptus est in monasterio S. Petri Erfurtensis, atque una cum reliquis codicibus ex eodem monasterio prognatis additamenta quaedam exhibet a genuino Lamberti textu aliena, sed quae commemorare eo magis necesse erat, quod liber haud ultra quinquaginta annos a Lamberti aevo recedit. Evolvendum codicem flagitanti mihi praebuit liberalitate et humanitate qua claret V. ill. Fridericus Jacobs. Ad quem prope accedunt.
 
 
-[0448B] {#pl.141.0448b}
+[448B] {#pl.141.448b}
 4) C. bibl. universitatis Gottingensis, olim Andr. Erasmi a Seidell, postea Salomonis Semleri, de historia patria meritissimi, chartaceus in-fol. saec. XV exeuntis. V. cl. Beneke, bibliothecae amplissimae praefecti, liberalitate mihi oblatus.
 
 
-[0448C] {#pl.141.0448c}
+[448C] {#pl.141.448c}
 5) C. bibl. universitatis Wirzburgensis, chartaceus in-fol. saec. XV exeuntis vel XVI cum editis collatus a cl. Hesse, qui et
 6) Editionis Pistorianae anni 1583 lectiones enotavit.
 Altera Lamberti pars inter scriptores saeculi XI sistenda erit.
 
 
-[141] {#pl.141.141}
+[141] {#pl.141.141.2}
 Origg. lib. V, 39. In fine librorum De temporibus et de t. rat. Cf. e. g. annos 717, 748, 781, 786 usque 791 et 795. Cf. e. g. annos 709, 710, 725, 752. Cf. a. 738, 746, 750, 753, 754, 755, 758, 765, 768, 772, 773, 774, 787, 795, 801, 802, 806, 807, 810, 815. Cf. e. g. 774, 776, 778, 782, 799; et in Ann. Quedlinburgensibus a. 775--780, 782--784, 788, 789, 793, 794, 798--800, 805. Cf. a. 792, 805, 813, 818 sqq. usque 829, et ann. Quedl. a. 790, 795, et alios. A. 708, ex Bedae lib. V, c. 19, a. 727, 729, 732. 735. ex lib. V, c. 74., 24 et app. T. VI, p. 638. A. 736 ex Vita S. Sturmi cap. 5, 6. Quae in aliam sententiam viri docti disputarunt, ea mihi non arrident; nam nec Reginonis continuatorem nec annales Corbeienses inter fontes Hersfeldensium agnosco, et ut rationes productas verbo attingam, dedicatio ecclesiae Trevirensis per totam certe Germaniam celebris, et adventus Ungarorum usque ad Fuldam Hersfeldensibus maximi momenti atque haud dubie notissimus erat. Cf. Annales nostros, t. VI. Subsidia dipl. XII, 134 sqq. A. 807 haec addunt: post quem alius Grimoaldus successit in regnum, atque studuit invadere alia regna sine jussione regis; anno 814 aeque ac Remensis recte habet constituit filios suos duces Pippinum in Aquitania, Hlutharium in Bajoria, ubi t. I, pag. 122, errore typographi duos expressum est. Anno 817 hunc regum Francorum catalogum subjicit. NOMINA REGUM FRANCORUM Hluharius regnavit ann. 43. Dagobertus regnavit annos 17. Sigobertus annos 23. Hildibertus adoptivus annum 1. Grimoaldus annos 6. Hildricus annos 14. Thiodricus annos 17. Pippinus filius Ansgisi major domus (ann. 27). Chlodoveus annos 4, obiit in quinto. Hildibertus annos 17. Dagobertus annos 4, obiit in quinto. Carlus major domus filius Pippini (annis 7). Hilpericus annos 5. Thiodricus annos 17. Carlomannus et Pippinus annos 7. Hildricus annos 9. Pippinus annos 27 1/2. Carlus annos 46. Hludowicus annos 26. Hlutharius annos 16. Annis tamen 744, 764 et 786 Fuldensem codicem sequitur: a. 792 deest vox Prumia, a. 776 Lauresheim, a. 785 semetipsum legit. Loci plurimi in utroque et in monacho Sassawensi exstant, quos Annalibus Quedlinburgensibus ascribendos judicarunt CII. Lappenberg et Waitz; sed cum codex unicus Dresdensis non solum integram annorum seriem, sed a. 961 diversa ab illis quae apud Chronographum leguntur exhibeat, Annalistam, Chronographum et Sassawensem ex fonte Annalium Quedlinburgensium hausisse patet; et descriptio dedicationis ecclesiae Halberstadensis a. 992: Annalibus Quedlinburgensibus ex fonte Halberstadensi illata est, et genuina atque uberior in chronico Halberstadensi legitur. Mencken SS. III, p. 1775 sqq. Leibnitii SS. II Oefele SS. I. V. e. g. notitiam de fundatione civitatis Hildenesheim, quae tota in codice littera majuscula est conscripta, annos 872, 875, etc. Unde Ekkehardi Uraugiensis Chronicon derivatum esse jam authographo ejus ante oculos posito et lectione operis vera stabilita, haud amplius dubitare licet. Hildesheimenses ea parte minime ex Wirzeburgensibus fluxisse, inde patet, quod anni quidem 1041-1100 una manu, annus vero 1101 alia, quae et annorum 1102-1109 historiam subjecit, scriptus sit. Ibi annales Halberstadenses a monacho Sassawensi excerpti desinunt; et hanc annalium Quedlinburgensium partem haud ante annum 1002 scriptam fuisse, Cl. Lappenberg ex verbis rex futurus a. 995 de Heinrico II usitatis probavit. A. 802, 803. Cf. a. 829, 860, 917. E. g. a. 829, 860, 872, 910. Cf. Annales nostros VI, p. 642. V. Annales nostros, t. VI, p. 643, 644. Quos et ubi Hersfeldenses a. 973 et 984 relinquit, constanter usque ad a. 1039 exscribit. An. 974-983.

@@ -1,17 +1,17 @@
 ---
-id: pl.184.1051
-sigla: pl.184.on-the-monastic-life
+id: pl.184.1051.la
+work: pl.184.1051
 title: "On the Monastic Life"
-work: "On the Monastic Life"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 184"
+authority-type: father
+edition: "PL 184"
 columns: "184–1330"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1051.xml)"
 status: current
-anchors: "sigla.reference — {#pl.184.colN}"
+anchors: "migne-column — {#pl.184.colN}"
 ---
 
 # On the Monastic Life
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.184.colN}"
 **Author**: Uncertain author  
 **Series**: PL 184  
 **Columns**: 184–1330  
-
 [184] {#pl.184.184}
 De vita monastica
 RHYTHMI VETERES DE VITA MONASTICA.(FABRIC. Bibliotheca mediae et infimae latinitatis, ad calcem tomi III.--In codicibus nonnullis Bernardo tribuuntur.)

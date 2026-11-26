@@ -1,17 +1,17 @@
 ---
-id: pl.067.8109
-sigla: pl.67.disputation-against-the-acephali
+id: pl.067.8109.la
+work: pl.067.8109
 title: "Disputation against the Acephali"
-work: "Disputation against the Acephali"
 creator: "Rusticus the Deacon"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 67"
+authority-type: father
+edition: "PL 67"
 columns: "67"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/8109.xml)"
 status: current
-anchors: "sigla.reference — {#pl.67.colN}"
+anchors: "migne-column — {#pl.67.colN}"
 ---
 
 # Disputation against the Acephali
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.67.colN}"
 **Author**: Rusticus the Deacon  
 **Series**: PL 67  
 **Columns**: 67  
-
 [67] {#pl.67.67}
 Disputatio contra Acephalos
 RUSTICI CONTRA ACEPHALOS DISPUTATIO.
@@ -968,5 +967,5 @@ Haeret. Sed una eademque est simplex atque composita.
 Rust. Sed etsi sic esset, rursus inerat differentia, quia non se simpliciter habet simplex atque composita; nec simpliciter idem est, quod ex una perfecta, et quod ex duabus est atque perfecta.
 
 
-[67] {#pl.67.67}
+[67] {#pl.67.67.2}
 Gr., κοινοποιοῦντες, communes facere. Sic edit. Cyrilli, Opp. tom. V, part. II, pag, 106. Male Bibl. PP. Paris. tom. IV, part. I, pag. 799, communicantes. Planius ex Graecis: Cum has ergo sacras vestras voces legissemus, et nos ipsos quoque non aliter sentire animadvertissemus . . . . . glorificavimus, etc. Sic ex textu et Vulg. emendavimus editt. lectionem, D. noster. Sic paulo ante citatur hic locus, ut habet Vulg. Deest. sicut in editis. An, ex naturis? Mox infra, operatum. Vulg., Ego mandavi sanctificatis meis, et vocavi fortes meos. Praemittenda videtur conjunctio ET connum., vel delendum verbum substantivum praecedens. Negationem adjecimus quae deest in editis: quam quidem additionem contextus requirit. Edit. Paris., condimus. An suspicitis? De tribus pers. legendum videtur. Mox, eos DICERE aut DIXISSE conseq. forte rescribendum. Sic edit. Lugdunensis. At Parisiensis, substantia. Rescribendum imminutionem, ex contextu. Simpliciter dicendum est, eodem modo procedere a Patre et Filio, cum sint uterque unum simplicissimum principium Spiritus sancti: ad utrumque dici potest Spiritum sanctum non eodem modo procedere a Patre et Filio, quia hoc quod est spirare Spiritum sanctum, Pater non ab alio habet, Filius autem habet a Patre: unde dicitur Spiritus sanctus procedere a Patre per Filium. Vide sanctum Thomam de Potentia q. 101, art. 4, ad 2 et 1, q. 36, art. 3. Verbum in Christo patiebatur non simpliciter, sed suificans et propriificans quae erant humanitatis. Scholastici theologi appellant communicationem idiomatum. D. Thom. 3 part., q. 2, art. 6, in corp. art. Hic deesse videntur nonnulla.

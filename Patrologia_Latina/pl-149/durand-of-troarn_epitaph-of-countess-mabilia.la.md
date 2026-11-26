@@ -1,17 +1,17 @@
 ---
-id: pl.149.3856
-sigla: pl.149.epitaph-of-countess-mabilia
+id: pl.149.3856.la
+work: pl.149.3856
 title: "Epitaph of Countess Mabilia"
-work: "Epitaph of Countess Mabilia"
 creator: "Durand of Troarn"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 149"
+authority-type: father
+edition: "PL 149"
 columns: "149"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3856.xml)"
 status: current
-anchors: "sigla.reference — {#pl.149.colN}"
+anchors: "migne-column — {#pl.149.colN}"
 ---
 
 # Epitaph of Countess Mabilia
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.149.colN}"
 **Author**: Durand of Troarn  
 **Series**: PL 149  
 **Columns**: 149  
-
 [149] {#pl.149.149}
 Epitaphium Mabiliae Comitissae
 EPITAPHIUM MABILIAE COMITISSAE, ROGERII DE MONTEGOMERICO UXORIS, Auctore DURANDO.(ORDERIC. VITAL., Hist. eccles. lib. V, ubi supra, p. 578.)

@@ -1,17 +1,17 @@
 ---
-id: pl.089.4705
-sigla: pl.89.historical-notice-on-st-chrodegang-of-metz
+id: pl.089.4705.la
+work: pl.089.4705
 title: "Historical notice on St. Chrodegang of Metz"
-work: "Historical notice on St. Chrodegang of Metz"
 creator: "Johann Albert Fabricius"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 89"
+authority-type: father
+edition: "PL 89"
 columns: "89"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4705.xml)"
 status: current
-anchors: "sigla.reference — {#pl.89.colN}"
+anchors: "migne-column — {#pl.89.colN}"
 ---
 
 # Historical notice on St. Chrodegang of Metz
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.89.colN}"
 **Author**: Johann Albert Fabricius  
 **Series**: PL 89  
 **Columns**: 89  
-
 [89] {#pl.89.89}
 Notitia historica
 NOTITIA HISTORICA IN S. CHRODEGANGUM.(Fabric., Bibl. med. et inf. aetat.)
@@ -33,5 +32,5 @@ EPITAPHIUM CHRODEGANGI EPISCOPI METENSIS.(Mabill. analect. nov. ad. p. 377.)
 Quisquis ab occasu venis hic, vel quisquis ab ortu, Praesulis hic cineres scito jacere pii. Moribus ornatum, virtutum tramite rectum, Egregium meritis haec tenet urna virum. Cui sancti actus, lex meditatio, dogma fidele, Rotgangus nomen, gloria Christus erat. Romulida de sede sibi data pallia sancta Extulit, huncque Patrum extulit ille Pater. Instituit sanctae clerum hinc munia vitae, Ordine in Ecclesia luxque decusque fuit. Exemplo et verbis animos ad coelica regna Misit, et in tanta floruit arte satis. Virtutes retinens, vitiorum monstraque vitans, Satque in eo viguit pontificalis apex. Solator viduis fuit et tutela misellis, Sensit et hunc sibimet orphana turba patrem. Regibus acceptus, populo venerabilis omni, Vita ejus cunctis norma salutis erat. Post vitae cursum senio veniente peractum, Terram dat terrae, mittit ad astra animam.
 
 
-[89] {#pl.89.89}
+[89] {#pl.89.89.2}
 Vide Carolum le Cointe, tom. V Annal. Francorum, pag. 74.

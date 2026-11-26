@@ -1,17 +1,17 @@
 ---
-id: pl.129.5457
-sigla: pl.129.verses-for-the-tomb-of-st-remigius
+id: pl.129.5457.la
+work: pl.129.5457
 title: "Verses for the Tomb of St. Remigius"
-work: "Verses for the Tomb of St. Remigius"
 creator: "Abbot Halduin"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 129"
+authority-type: father
+edition: "PL 129"
 columns: "129"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5457.xml)"
 status: current
-anchors: "sigla.reference — {#pl.129.colN}"
+anchors: "migne-column — {#pl.129.colN}"
 ---
 
 # Verses for the Tomb of St. Remigius
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.129.colN}"
 **Author**: Abbot Halduin  
 **Series**: PL 129  
 **Columns**: 129  
-
 [129] {#pl.129.129}
 Versus ad tumulum S. Remigii
 ANNO DOMINI DCCCXLIX. HALDOINI ABBATIS VERSUS AD TUMULUM SANCTI REMIGII.(Apud Mabill., Analect., pag. 423.)
@@ -30,5 +29,5 @@ Haldoinus, quondam abbas monasterii Altivillarensis 1 , hoc memoriale disgessit 
 Anno a Nativitate Domini 852, IV Kal. Junii, regni vero Caroli XII, ordinatione quoque episcopatus Hincmari XIII, indictione XV.
 
 
-[129] {#pl.129.129}
+[129] {#pl.129.129.2}
 Monasterium Altivillarense in agro Rhemensi in primis celebratum est retrusione Gothescalci monachi, qui Haldoino ejus loci abbati, superiorum versuum conditori, commissus ab Hincmaro est. Hos versus Hincmarus tumulo sancti Remigii non apposuit, sed alios a se compositos.

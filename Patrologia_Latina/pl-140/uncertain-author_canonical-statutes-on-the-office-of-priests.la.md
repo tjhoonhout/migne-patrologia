@@ -1,17 +1,17 @@
 ---
-id: pl.140.1934
-sigla: pl.140.canonical-statutes-on-the-office-of-priests
+id: pl.140.1934.la
+work: pl.140.1934
 title: "Canonical statutes on the office of priests"
-work: "Canonical statutes on the office of priests"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 140"
+authority-type: father
+edition: "PL 140"
 columns: "140–1084B"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1934.xml)"
 status: current
-anchors: "sigla.reference — {#pl.140.colN}"
+anchors: "migne-column — {#pl.140.colN}"
 ---
 
 # Canonical statutes on the office of priests
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.140.colN}"
 **Author**: Uncertain author  
 **Series**: PL 140  
 **Columns**: 140–1084B  
-
 [140] {#pl.140.140}
 Statuta canonum de officio sacerdotum
 STATUTA CANONUM DE OFFICIO SACERDOTUM. INCERTO COLLECTORE. (Apud Canisium, Lectiones antiquae, editionis Basnagii, tom. III, pag. 396.)

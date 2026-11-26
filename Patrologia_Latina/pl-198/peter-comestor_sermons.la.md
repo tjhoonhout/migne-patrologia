@@ -1,17 +1,17 @@
 ---
-id: pl.198.7525
-sigla: pl.198.sermons
+id: pl.198.7525.la
+work: pl.198.7525
 title: "Sermons"
-work: "Sermons"
 creator: "Peter Comestor"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 198"
+authority-type: father
+edition: "PL 198"
 columns: "198"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7525.xml)"
 status: current
-anchors: "sigla.reference — {#pl.198.colN}"
+anchors: "migne-column — {#pl.198.colN}"
 ---
 
 # Sermons
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.198.colN}"
 **Author**: Peter Comestor  
 **Series**: PL 198  
 **Columns**: 198  
-
 [198] {#pl.198.198}
 Sermones
 PETRI COMESTORIS SERMONES.( Bibliotheca Patrum Lugdun., tom. XXIV, p. 1386, ad calcem Operum Petri Blesensis)
@@ -708,5 +707,5 @@ SERMO LI. DE VIRGINIBUS, AD MONIALES.
 (Vide Hildeberti serm. 125, Patrol. t. CLXXI, col. 905.)
 
 
-[198] {#pl.198.198}
+[198] {#pl.198.198.2}
 Vide Patr. t. CCVII. Ex his etiam quos Busaeus edidit, nonnulli, sermones scilicet 7, 15, 17, 21 22, 23, 25, 26, 28, 34, 35, 40, 51, leguntur inter Hildeberti Cenomanensis Opera. [EDIT. PATR.] P. Comest. cap. 81 Hist. evangel. Hier. in Quaest. Heb. in Gen. P. Com. Histor. Genes., cap. 37. Isid., l. XI Etym., c. 2. S. Bern., serm. 36 in Cant. P. Comest., c. 90 Hist. evangel Vide Baron. tom. 1 Annal, 73. Gregor., lib. III Dial., c. 7 P. Com., cap. 23 Hist. evang. Gregor. Naz., or. I in Julian. Chrysost., contra gentil. Vide Surium, tom. VI. S. Benedictus, et S. August. addidere quaedam regulae religiosorum. P. Com., Hist. evang., cap. 10. Athan. De incar. Verbi. Orig. hom. 3, aivers. Baron., tom. I Annal. Virg., Eclog. II. Isid., lib XI Etym., cap. 7. Beda in cap. X Luc. Aug., l. XIII De Trin., cap. 10. S. Bern., serm. 59 in Cant. Crates Thebanus. --Hieron, l. II in Jovin. Isid., l. XII Etym., cap. 7. S. Bern. serm. 2 De resurr. S. Ambr., l. X in Luc. cap. 96. S. Ambr., lib. cit. S. Bernard., serm, 3 De resurrect. Albin. Flacc., l. De div. offic. Cap. Solent De consecr., dist. 1.--S. Bern., serm. 3 de Quadrag.--Microl. Terent. in Eunuch. Isidor., lib. XI Etym., c. 1. Lib. II De consol. phil., pros. 4. Sulpit. in Vita. Aug., ser. 4 De Petro et Paulo. Prosper., De promiss., p. II, cap. 19. Glossa ord. in Tob. Bar., tom. I Annal., p. 117. Vide Bel., l. I De bonis oper., c. 16, in fine tom. III. In ep. 15 De laudibus Asellae, et 54 secundo significatu accipit.--Leo I, ep. 4, c. Si quis, De consecr. dist. 4. Telesph. in ep. ad omnes episc., dist. 5, c. Statuimus. S. Athan. in Vita ejus. Boet., lib. V De cons. philos. Hieron. in Quaest. Hebr. in Gen. ait esse fabulam P. Comest. c. 41. Hist. Gen. Hieron., tom. II ad Avitum. L. De eccl. hierarchia. Sermo. 39. Ulp. l. Justitia, ff. De just. et jur. In cap. I Nahum. Greg. Turon. lib. X Hist. P. Diac., lib. III c. 11. Microl., cap. 57. Joseph., lib. V De bello Judaico, c. 14. Joan. diac. in Vita B. Greg., lib. I, cap. 36. Gregor., lib. XI Ep., cap. 2. Baron., tom. VIII pag. 6. Aug., Confess. c. 10, citat hunc locum. Hieron. lib. I in Jovin. et in c. LVI Isai. Plutarch, in Vita Demosth. Basil. in Hexaem. Tertull., De praescript., c. 48. Aug., De haeres. Just., l. III. Virg., Georg., l. IV. Horat, od. 10, lib II. Varro, l. IV, De ling. lat. Seneca, epist. 2. Cassian., lib. V Instit., c. 32. Beda, De gestis Angl., l. II, cap. 4; P. Diac., De gestis Longob., l. IV, cap. 11; Anast. in Chron. Varro, l. IV Ling. lat. Cic., De senect. Videtur loqui de S. Aug., l. VIII Confess., c. 11. Isidorus. C. Gesn. l. I Hist. anim. S. Agnetis dicta. Terent. in Eun. Isid., lib. VII Etym., c. 12. Isid., l. X Etym. Manzer, vox Heb., id est de scorto natus. Senec. epist. 36. c. Gesn. l. II De quadrup. Ovid. Isid. l. XII Etym. Plin., l. XXXII, c. 10. Isid., l. XVII. Etym., c. 12. Greg., l. XV Moral., cap. 9. C. Facientis, dist. 86. Hieron. ep. 4, ad Demetr. Gul. Durand., l. XIV Ration., c. 36 S. Bern., lib. I De consil, c. 4. Niceph., l. II Hist. eccles., cap. 36. Forte ab ore patris. Evadit pro incurrit.

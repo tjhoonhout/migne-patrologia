@@ -1,17 +1,17 @@
 ---
-id: pl.137.5114
-sigla: pl.137.letter-to-charles-brother-of-king-lothair
+id: pl.137.5114.la
+work: pl.137.5114
 title: "Letter to Charles, brother of King Lothair"
-work: "Letter to Charles, brother of King Lothair"
 creator: "Gerbert"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 137"
+authority-type: father
+edition: "PL 137"
 columns: "137"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5114.xml)"
 status: current
-anchors: "sigla.reference — {#pl.137.colN}"
+anchors: "migne-column — {#pl.137.colN}"
 ---
 
 # Letter to Charles, brother of King Lothair
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.137.colN}"
 **Author**: Gerbert  
 **Series**: PL 137  
 **Columns**: 137  
-
 [137] {#pl.137.137}
 Epistola ad Carolum fratrem Lotharii regis
 EPISTOLA AD CAROLUM LOTHARII REGIS FRATREM Sub nomine Theoderici a Gerberto scripta.

@@ -1,17 +1,17 @@
 ---
-id: pg.005.96
-sigla: pg.5.fragments-of-serapion-of-antioch-serapion-episcopus-antioche
+id: pg.005.96.grc
+work: pg.005.96
 title: "Fragments of Serapion of Antioch (Serapion Episcopus Antiochenus: Fragmenta)"
-work: "Fragments of Serapion of Antioch (Serapion Episcopus Antiochenus: Fragmenta)"
 creator: "Serapion of Antioch"
 language: grc
 original-language: yes
-authority-type: patristic
-volume: "PG 5"
+authority-type: father
+edition: "PG 5"
 columns: "1371–1375"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Graeca (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pg/96.xml)"
 status: current
-anchors: "sigla.reference — {#pg.5.colN}"
+anchors: "migne-column — {#pg.5.colN}"
 ---
 
 # Fragments of Serapion of Antioch (Serapion Episcopus Antiochenus: Fragmenta)
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pg.5.colN}"
 **Author**: Serapion of Antioch  
 **Series**: PG 5  
 **Columns**: 1371–1375  
-
 [1371] {#pg.5.1371}
 γράμματα (22) κομίζεται αὐτοῖς· καὶ ἡμῖν παρ’ αὐτῶν· ὥστε συμφώνως καὶ ὁμοῦ ἄγειν ἡμᾶς τὴν ἁγίαν ἡμέραν.
 
@@ -29,7 +28,7 @@ anchors: "sigla.reference — {#pg.5.colN}"
 [1373] {#pg.5.1373}
 
 ### Ι.
-Ὅπως δὲ καὶ τοῦτο ἴδητε ὅτι τῆς ψευδοῦς ταύτης  τάξεως τῆς ἐπικαλουμένης νέας προφητείας (10), ἐβδέλυκται ἡ ἐνέργεια παρὰ πάσῃ τῇ ἐν κόσμῳ ἀδελφότητι (11), πέπομφα ὑμῖν καὶ Κλαυδίου Ἀπολλιναρίου τοῦ μακαριωτάτου γενομένου ἐν Ἱεραπόλει τῆς Ἀσίας ἐπισκόπου γράμματα.
+Ὅπως δὲ καὶ τοῦτο ἴδητε ὅτι τῆς ψευδοῦς ταύτης τάξεως τῆς ἐπικαλουμένης νέας προφητείας (10), ἐβδέλυκται ἡ ἐνέργεια παρὰ πάσῃ τῇ ἐν κόσμῳ ἀδελφότητι (11), πέπομφα ὑμῖν καὶ Κλαυδίου Ἀπολλιναρίου τοῦ μακαριωτάτου γενομένου ἐν Ἱεραπόλει τῆς Ἀσίας ἐπισκόπου γράμματα.
 
 ### I.
 
@@ -42,5 +41,4 @@ anchors: "sigla.reference — {#pg.5.colN}"
 [1375] {#pg.5.1375}
 μαθήσεσθε (15) ἐξ ὧν ὑμῖν ἐγράφη. Ἠδυνήθημεν γὰρ παρ’ ἄλλων τῶν ἀσκησάντων αὐτὸ τοῦτο τὸ Εὐαγγέλιον, τουτέστι παρὰ τῶν διαδόχων τῶν καταρξαμένων αὐτοῦ, οὓς Δοκητὰς καλοῦμεν (τὰ γὰρ πλείονα φρονήματα, ἐκείνων ἐστὶ τῆς διδασκαλίας) χρησάμενοι (16) παρ’ αὐτῶν διελθεῖν, καὶ εὑρεῖν τὰ μὲν πλείονα τοῦ ὀρθοῦ λόγου τοῦ Σωτῆρος, τινὰ δὲ προσδιεσταλμένα, ἃ καὶ ὑπετάξαμεν ὑμῖν·
 
-### NOTITIA
-(GALLAND., Vet. Patrum Bibliotheca, I, Proleg., p. XXV.)
+### NOTITIA (GALLAND., Vet. Patrum Bibliotheca, I, Proleg., p. XXV.)

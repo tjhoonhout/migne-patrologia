@@ -1,17 +1,17 @@
 ---
-id: pl.192.4398
-sigla: pl.192.order-of-things
+id: pl.192.4398.la
+work: pl.192.4398
 title: "Order of things"
-work: "Order of things"
 creator: "The Editors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 192"
+authority-type: father
+edition: "PL 192"
 columns: "192"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4398.xml)"
 status: current
-anchors: "sigla.reference — {#pl.192.colN}"
+anchors: "migne-column — {#pl.192.colN}"
 ---
 
 # Order of things
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.192.colN}"
 **Author**: The Editors  
 **Series**: PL 192  
 **Columns**: 192  
-
 [192] {#pl.192.192}
 Ordo rerum
 ORDO RERUM QUAE IN HOC TOMO CONTINENTUR.
@@ -42,7 +41,7 @@ LIBER QUARTUS. Dist. XIII.--Si haeretici et excommunicati hoc sacramentum Dist. 
 MAGISTER BANDINUS THEOLOGUS.
 
 
-[192] {#pl.192.192}
+[192] {#pl.192.192.2}
 SENTENTIARUM LIBRI QUATUOR. 965
 LIBER PRIMUS.--DE TRINITATE. Dist. XVIII.--An eadem ratione Spiritus sanctus dicatur Petrus Colonaeus lectori benevolo. 965 Epistola dedicatoria. 965 Epistola ejusdem ad Sigismundum abbatem. 967 Verba D. Joannis Eckii de magistro Bandino 969 Distinctio prima.--Generalis Scripturae totius materia; res et signa. Quid res, quid signum. 971 Dist. II.--De sacro-sancta Trinitate. 972 Dist. III.--Tribus modis per creaturam Creator nosci potuit. 975 Dist. IV. An Deus recte dicatur genitus. 977 Dist. V.--An essentia divina recte dicatur genita aut genuisse. 978 Dist. VI.--Pater volensne an nolens genuerit. Pater genuit natura. 980 Dist. VII.--Patri et Filio eadem essentia eademque potentia. 980 Dist. VIII.--De veritate divinae essentiae. 983 Dist. IX.--De proprietatibus personalibus Trinitatis et unitatis. 985 Dist X.--De personali processione Spiritus sancti. 987 Dist. XI.--Spiritum sanctum a Patre Filioque procedere. 987 Dist. XII.--An Spiritus sanctus prius vel plenius procedat a Patre quam a Filio. 989 Dist. XIII.--Cur Spiritus sanctus non dicatur genitus vel filius. 989 Dist. XIV.--De gemino processu Spiritus sancti. 990 Dist. XV.--Quod Spiritus sanctus a seipso detur. 991 Dist XVI.--Filius, quatenus est homo, Patre, et Spiritu sancto et seipso est minor. 992 Dist. XVII.--De invisibili Spiritus sancti missione. 993
 
@@ -60,7 +59,7 @@ LIBER QUARTUS.--DE SACRAMENTIS ECCLESIASTICIS. Dist. XXVIII et XXIX.--Angeli pra
 HUGO AMBIANENSIS ARCHIEPISCOPUS ROTHOMAGENSIS.
 
 
-[192] {#pl.192.192}
+[192] {#pl.192.192.3}
 EPISTOLAE HUGONIS.
 DIALOGORUM LIBRI SEPTEM.
 CONTRA HAERETICOS LIBRI TRES.

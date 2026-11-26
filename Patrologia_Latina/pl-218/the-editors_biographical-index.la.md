@@ -1,25 +1,24 @@
 ---
-id: pl.218.3962
-sigla: pl.218.biographical-index
+id: pl.218.3962.la
+work: pl.218.3962
 title: "Biographical Index"
-work: "Biographical Index"
 creator: "The Editors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 218"
-columns: "218–0546"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 218"
+columns: "218–546"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3962.xml)"
 status: current
-anchors: "sigla.reference — {#pl.218.colN}"
+anchors: "migne-column — {#pl.218.colN}"
 ---
 
 # Biographical Index
 
 **Author**: The Editors  
 **Series**: PL 218  
-**Columns**: 218–0546  
-
+**Columns**: 218–546  
 [218] {#pl.218.218}
 Index biographicus
 XII. INDEX BIOGRAPHICUS ORDINE DIGESTUS ALPHABETICO OMNIUM OCCIDENTALIS ECCLESIAE DOCTORUM, PATRUM, SCRIPTORUM ET ALIORUM QUORUM OPERA SCRIPTAQUE VEL MINIMA IN NOVO CURSU PATROLOGIAE LATINAE EXCUDUNTUR, A TERTULLIANO AN. 245, AD INNOCENTIUM III PAPAM AN. 1216.
@@ -35,7 +34,7 @@ INDEX BIOGRAPHICUS.
 A
 
 
-[0399] {#pl.218.0399}
+[399] {#pl.218.399}
 ABAELARDUS (Petrus), monasterii Rugensis abbas, Vir ingenio clarus inter viros mediae aetatis clariores, clarior forte calamitatibus suis et poenitentia, si fides adhibenda sit Petro Venerabili. In Britannia natus est an. 1079. Theologus, philosophus, orator simul et poeta fuit. Obiit an. 1142. De eo habentur epistolae, sermones et varia opera tum philosophica, tum theologica. ( Vide Heloissa), CLXXVIII.
 ABBAUDUS, abbas ignoti cujusdam monasterii. Abaelardo coaevus fuit, contra quem brevem scripsit tractatum de fractione corporis Christi an. 1130, CLXVI, 1340.
 ABBO (S.), Metensis episcopus. Promotus ad episcopatum an. 690, Metensem Ecclesiam sapienter rexit usque ad an. 700, quo vita decessit. Veterem abbatiam S. Felicis quae postea dicta est sancti Clementis in parochiam erexit. Ex hujus scriptis solum superest epistola ad sanctum Desiderium Cadurcens. episc., LXXXVII, 217 , 262 .
@@ -43,7 +42,7 @@ ABBO, Felicis et Rusticae filius, neposque Symphoriani Vapincensis episc., qui m
 ABBO, Gerhardi cujusdam filius, fratribus S. Salvatoris Werthinensis vendidit duos mansos in villa Lopanheldi sitos, et insuper mancipia quinque, pro XXIV libris. Actum est in Werthin. monast. an. 835, XCIX, 805 .
 
 
-[0400] {#pl.218.0400}
+[400] {#pl.218.400}
 ABBO, monachus Sangermanensis. Patria Neustrasius sub Carolo et Odone regibus floruit. Sermones scripsit et Carmina, de bello Parisiaco libros tres an. 923, CXXXII, 721.
 ABBO (S.), abbas Floriacensis. Ortus in pago Aurelianensi primum monasterio Floriacensi traditus litteris imbuendus, postea ejusdem monasterii abbas creatus est. Obiit an. 1004. Ex illo exstant nonnulla diversi generis scripta, CXXXIX, 375 .
 ABEDOC, Hibernus abbas. De eo nihil traditum est nisi quod veterem canonum collectionem, in LXV libros digesserit (saec. VIII), XCVI, 1279 .
@@ -53,7 +52,7 @@ ABSALO, Sprinckirsbacensis abb. Ordinis canon reg. S. Augustini, juxta Treviros.
 ARCHADEUS, comes, proprium filium nomine Hilduinum Deo obtulit ut in monasterio S. Remigii Rhemensis perpetuo maneret, quod tunc temporis non raro fiebat, circa an. 880, CL, 601 not.
 
 
-[0401] {#pl.218.0401}
+[401] {#pl.218.401}
 ACHARDUS, primum abbas S. Victoris Paris. postea Abrincensis episc. fuit. Origine Normannus e comitatu Domni Frontis ortus; multa docte scripsit opuscula. Obiitque an. 1172, CXCVI, 1371 .
 ADALAIS, Ebriaci domina, uxor quondam Hugonis, annualem censum XII Byzantiorum solvere promisit S. Sepulchri capitulo an. 1135, CLV, 1196.
 ADALARDUS, Sithivensis abbas., primum sub Fridegiso canonicus factus est, deinde Hugoni abbati successit an. 861. Habetur de eo charta qua terrae cujusdam praestariam Odwino concessit an. 863. Obiit an. 864, CXXXVI, 1229 .
@@ -74,7 +73,7 @@ ADALUNGUS, archipresb. bona quae habebat in loco Sullactata dicto donavit monast
 ADAMANUS (S.), monasterii cujusdam in Hyensi Scotiae insula abbas, vitae innocentia et simplicitate insignis fuit. Juxta Vossium, florebat circa 690. Vitam scripsit sancti Columbani, LXXXVIII, 721 .
 
 
-[0402] {#pl.218.0402}
+[402] {#pl.218.402}
 ADAMUS, canonicus Bremensis. Peritus fuit historiae et geographiae, in propaganda fide christiana enituit. Historiam contexuit ecclesiarum Hamburg. et Brem. ab an. 788 ad 1072. Anni ortus et obitus incerti, CXLVI, 433 .
 ADAMUS, S. Victoris Paris. canonic. reg. Natione Brito, doctrina et eruditione insignis, circa tempora celebris magistri Hugonis claruit. Prologos sancti Hieronymi exposuit tum in Vetus tum in Novum Testamentum. Insuper summam dedit de vocabulis Bibliorum. Obiit an. 1177, CXCVI, 1422 .
 ADAMUS SCOTUS, canonicus Praemonstrat. Theologiae cathedram diu tenuit. Witherniensis ecclesia quae regularis facta fuerat vacans ipsum elegit abbatem et episcopum. Obiit an. 1180. Opera ascetica reliquit, CXCVIII, 9.
@@ -96,7 +95,7 @@ ADEMARUS, S. Cibardi Engolismensis monachus. Ex nobili Aquitaniae familia ortus 
 ADEMARUS, vicecomes Lemovicensis et ejus uxor Humberga abbatiam S. Martialis regendam dederunt Hugoni Cluniac. abb. an. 1062, CLIX, 957 .
 
 
-[0403] {#pl.218.0403}
+[403] {#pl.218.403}
 ADEMARUS, vicecomes Scalarum et postea Tutelensis abbas. Prius quam habitum sumpserit monachalem, quidquid jure possidebat haereditario S. Martini monasterio tribuit. Saec. X, CXXXII, 469
 ADEMARUS, vicecomes qui una cum vicecomite Arthmanno fundavit Brunechildense monasterium in Caturcensi pago, et regendum commisit Hunaldo Moisiacensi et Hugoni Cluniac. abbatibus an. 1082, CLIX, 971 .
 ADEODATUS (S.), papa, antea monachus pietate et mansuetudine insignis. Obiit an. 676. De eo exstant epistola ad universos Galliae episc. et privilegium monachis Cantuarensibus concessum, LXXXVII, 1139 .
@@ -119,7 +118,7 @@ AEGIDIUS, Parisiensis diaconus. Artes liberales et praesertim grammaticam profes
 AELFRICUS (S.), archiepisc. Cantuar. Nobili genere natus, primum vitam monasticam egit in Abbendoniensi monast. cujus abbas factus est. Ad sedem Wintoniensem evectus est an. 909 et postea ad Cantuar. Multo labore incubuit rebus ecclesiasticis promovendis, ut constat ex ejusdem canonibus. Obiit an. 1006, CXXXIX, 1455.
 
 
-[0404] {#pl.218.0404}
+[404] {#pl.218.404}
 AELREDUS, abbas Rievallensis ord. Cisterc. Vir disertissimus, et vita aeque ac eloquentia spectabilis floruit ab an. 1160 ad 1166. Sermones dedit, tractatum cui titulus: Speculum charitatis et alium De amicitia, CXCV, 195.
 AELIDIS, Cypri regina, dimisit Theobaldo Campaniae comiti quidquid sibi competebat in comitatibus Campaniae et Briae, an. 1234, CCXVI, 988 .
 AEMILIANUS (S.), presb. et abb. Primum in Bilibiense, monast. in Hispania recessit, ex quo egressus ut novum quod exstruxerat in Turiasonensi dioecesi regeret, ibi 40 annis vixit. Episcopus Didymus curam animarum ei commisit. Sed propter calumnias quibus perversi clerici eum impetierunt, iterum rediit in monasterium ubi mox obiit et innumeris miraculis claruit. Coaevus fuit SS. Braulionis et Isidori. De eo exstant epistolae quaedam ad S. Braulionem, LXXX, 674 .
@@ -144,7 +143,7 @@ AGOBARDUS (S.) Lugdunensis episc. Natione Gallus fuit. Leidradus in senectute pr
 AHYTO seu HETTO, Basileensis episc. Ab illustri genere ortus circa 763, monachus primum deinde abbas fuit Augiensis coenobii, denique episcopus est creatus, quo munere abdicato, ad suum reversus est coenobium et obiit an. 836. Ex innumeris operibus fere perpauca exstant inter quae capitulare et libellus de visione et obitu Wetini monachi Augiensis, CV, 762.
 
 
-[0405] {#pl.218.0405}
+[405] {#pl.218.405}
 AIGLIBERTUS, episcop. Cenoman. et Berarii successor sub rege Theodorico III floruit; quasdam immunitates concessit monasterio S. Mariae super Sartham an. 700, de quo duplex exstat charta, sed cum diversis subscriptionibus, LXXXVIII, 1228 , 1240 .
 AILERANNUS (S.), abb. Scoto Hibern. cognomine Sapiens. Floruisse videtur, saec. VII, ineunte: Gesta scripsit, et quae sola aetatem tulit, interpretationem mysticam progenitorum Christi. Valde dolendum quod curiosum illud monumentum non integrum ad nos pervenerit, LXXX, 327 .
 AIMERICUS, Ausciorum comes et frater ejus Bernardus, B. Hugoni Cluniac. abbati monasterium S. Orientii commiserunt reformandum, an. 1068, CLIX, 961 .
@@ -166,7 +165,7 @@ ALANUS, Redonensis episc. Sugerio abbati S. Dionysii scripsit se ad eum venturum
 ALANUS, Antissiodorensis episcop. Primum monachus Claraevallensis, postea abbas Ripatoriensis sub D. Bernardo et papa Eugenio III ad sedem promotus est Antissiodor. Sed an. 14 pontificatus adepti hanc abdicavit dignitatem et in monasterium Ripatorii iterum recessit. Obiit an. 1185. De eo exstant testamentum et nonnullae epistolae, CCI, 1383 .
 
 
-[0406] {#pl.218.0406}
+[406] {#pl.218.406}
 ALANUS de Insulis, dictus Doctor universalis, circa medium XII saec. natus est, plurima opera conscripsit. Obiit an. 1203. Quidam eum cum Alano Antissiodorensi confundunt, CCX, 9 .
 ALBERICUS, episc. Lingon. Floruit circa medium saec. IX De ejus vita nihil nobis constat. Duplicem scripsit epistolam ad Frotharium Tullensem episc., CVI, 880 .
 ALBERICUS diaconus. De eo nihil reperitur nisi sermo in sanctum Benedictum, LXVI, 941 .
@@ -187,7 +186,7 @@ ALDRICUS (S.), Senonensis archiepisc. antea abbas Ferrariensis. In concilio Pari
 ALDRICUS, Cenomanensis episcopus regali progenie ortus saec. IX floruit. Juvenis in aula Caroli Magni admissus postea propter doctrinam et scientiam episcopus est consecratus. Obiit an. 856. De eo exstant tria testamenta et regulae canonicae disciplinae, CXV, 30.
 
 
-[0407] {#pl.218.0407}
+[407] {#pl.218.407}
 ALEXANDER Magnus. Macedonum rex et imperator, quem noverunt omnes, floruit ante Chr. an. 324. De eo exstant epistolae ad Didymum Brachmanorum regem apud Alcuinum, sed haec apocrypha videntur, CI, 1366 .
 ALEXANDER I (S.) papa et martyr S. Evaristo successit. Nihil constat de papae hujus vita. Quaedam de eo exstant epistolae, sed suppositae vulgo reputantur. Obiit anno 119, CXXXIII . . . .
 ALEXANDER II papa. Natione Mediolanensis, an. 1061 cathedram Petri obtinuit. Concilium Lateranense celebravit in quo Simoniacos et concubinarios clericos anathemate percussit. Obiit an. 1073. Exstant de eo epistolae et diplomata, CLXVI, 1275 .
@@ -211,7 +210,7 @@ ALPHANUS (S.) episc. Beneventanus. Pertinere videtur ad VII saec. Ex ejus script
 ALPHANUS, Salernitanus archiepisc. Patria Italus primo Casinensis abbas, tandem an. 1057 in sedem Salernitanam assumptus, synodo interfuit Beneventanae, an. 1050 sub Nicolao II celebratae. Obiit an. 1086. Varia scripta perfecit, CLXVII, 1219 .
 
 
-[0408] {#pl.218.0408}
+[408] {#pl.218.408}
 ALPHONSUS BONUSHOMO, vir peritus in linguarum interpretatione, transtulit de Arabico in Latinum libros rabbini Samuelis ex Judaeo Christiani, ut constat ex epistola quam ad Hugon. ord. Praedicatorum magistrum direxit, saec. XIII. CXLIX, 335 .
 ALPHONSUS VIII, Hispaniarum rex, matri suae Terraquae successit, Mauros saepissime debellavit. Obiit an. 1157. Ex illo exstat epistola ad Hugon. Cluniac. abbatem, CLIX. 938 .
 ALPHONSUS I, primus Portugalliae rex. Filius erat Henrici Burgundiae ducis, insignem post victoriam in Mauros rex proclamatus est: obiit an. 1185. Nonnullae de eo exstant epistolae in variis tomis Patrol. editae, CLXXIX, 935 .-- Vide insuper, CLXXXII, 675 ; CLXXXV, 981 ; CLXXXVIII, 1675 .
@@ -235,7 +234,7 @@ AMBRICHO, episcopus Ratisbonensis simul et abbas S. Emmerammi, S. Adelwini succe
 AMBROSIUS (S.), Mediolanensis archiepisc. et Ecclesiae doctor. E nobili genere ortus, defuncto patre, cum matre sua Romam petiit, ubi artibus liberal. et scientiis operam dedit. Catechumenus adhuc renitens in episcopum electus est a plebe et clero Mediolanensi. Hanc ecclesiam rexit ad an. 397 quo vita decessit. Multa scripta tradidit quae eloquentia et doctrina nitescunt. XIV.-XVII.
 
 
-[0409] {#pl.218.0409}
+[409] {#pl.218.409}
 AMBROSIUS, majordomus Liutprandi regis in Aretina Tusciae civitate. Cum duo episcopi de finibus jurisdictionis suae coram eo contenderent, causam possidenti adjudicavit propter praescriptionem. Actum est in regia curte Senensi ann. 713. LXXXVII, 1399 .
 AMBROSIUS (S.), Cadurcensis episc. In territorio Bituricensi natus est. De ejus parentibus et educatione tacent biographi. Conjicitur ipsum obiisse an. 770. Ex illo supersunt libri II de sacramentis et mysteriis, qui olim ascripti sunt sancto Ambrosio Mediolan. LXXXIX, 1197 .
 AMBROSIUS AUTPERTUS (S.), abbas Beneventanus in monast. S. Vincentii ad Vulturnum, orator et poeta pro tempore conspicuus. Obiit circa an. 778. De eo exstant sermones, homiliae et vitae quaedam. LXXXIX, 1266 .
@@ -257,7 +256,7 @@ ANASTASIA Augusta, salutem imperatoris papae Hormisdae commendat an. 519: ex epi
 ANASTASIUS I (S.) papa. Siricio successit et tres circiter annos sedit, vita functus an. 401. Ex ejus scriptis duae tantum epistolae ad nos pervenere; prior ad Joan. episc. Hierosol., posterior ad Simplicium Mediolanensem, ut eos praemuniret adversus Origenis errores, XX, 51 .
 
 
-[0410] {#pl.218.0410}
+[410] {#pl.218.410}
 ANASTASIUS I, Orient. imperat. Silentiarius cognomine. Dyrrachii natus est. Ariadnam Zenonis viduam uxorem duxit et sic ad thronum pervenit; catholicis multas persecutiones intulit dum Eutychianis faveret. Obiit an. 518, LXIII, 369 et passim.
 ANASTASIUS presbyt. Apocrisiarius Romae, sancti Maximi Constantinop. abbat, causam defendit. Ad Theodosium Gangrens. episc. scripsit, enarrans quae perpessus sit cum sancto Maximo in exsilio, in quo e vita decessit an. 666, CXXIX, 659 .
 ANASTASIUS, Constantinop. monachus et sancti Maximi discipulus, qui cum aliis non est confundendus, duas tradidit epistolas: aliam ad Joannem diaconum, et aliam ad monachos Caralim. Floruit VII saec., CXXIX, 356 , 623 .
@@ -280,7 +279,7 @@ ANDREAS de Calviniaco, dominus castri Radulfi, Romanae Ecclesiae juramentum fide
 ANFREDUS, Castellanus de sancto Abraham, cuidam Martino vendidit unum cortillum. pro duobus byzantiis annuatim persolvendis, an 1149, CLV, 1209 .
 
 
-[0411] {#pl.218.0411}
+[411] {#pl.218.411}
 ANGELOMUS, monachus Luxoviensis ord S. Bened. in Burgundia, commentaria scripsit in Genesim et Enarrationes tum in Lib. Reg. tum in Cantica canticorum. Obiit an. 8547, CXV, 106 .
 ANGELRAMNUS, episc. Metensis. Antea monachus fuerat. Metensem ecclesiam rexit 23 annos. Obiit an. 791, dum comitaretur Carolum regem in expeditione adversus Hunnos. Ex eo habentur chartae et conectio canonum, XCVI, 1032.
 ANGELRANNUS, abbas monasterii S. Richarii in Anglia, XI saec. floruit: metrice scripsit Vitam sancti Richarii primi abb. Cantuariensis, CXLI, 1422 .
@@ -302,7 +301,7 @@ ANSEBERTUS, Augustodune sis episc. qui Autbertus et Amalbertus a diversis dictus
 ANSEGISUS, Fontanellensis abbas. E nobili Franciae prosapia ortus, cum plurimis regendis monasteriis Carolo Magno praepositus in legationem saepissime missus esset, factus est Fontanellensis abbas. Caroli Magni leges collegit, obiit, an. 834, CV, 734 .
 
 
-[0412] {#pl.218.0412}
+[412] {#pl.218.412}
 ANSEGISUS, episcopus, cujus sedes non indicitur Cum aliis episcopis. Compendium adiit apud Ludovicum Pium ad benedictionem filii ejus Caroli, cujus commendationem scripto dedit, an. 877. CXXXV, 1285.
 ANSELLUS, scholasticus et monachus S. Remigii Rhemens, qui dicitur S. Abbonis Floriacensis discipulus, et jussu Addonis abbatis quamdam visionem a se habitam metrice scripsit, ineunte XI saec. CLI, 643 .
 ANSELLUS, cantor ecclesiae S. Sepulcri. Videtur antea fuisse e clero B. Mariae Parisiensis; expeditionem Hierosolymitanam secutus est; et, Christianis Jerusalem ingressis, ecclesiae S. Sepulcri addictus est. Inde Galoni Paris. episc. et clero epistolam scripsit, mittens portionem ligni sanctae crucis, an. 1100. CLXII 729.
@@ -324,7 +323,7 @@ ANTO pro ZANETO. Vide ERFO.
 ANTONINUS HONORATUS, Constantinensis episc. in Africa V saec. floruit tempore persecutionis quam Gensericus Wandalorum rex movit adversus Christianos; Arcadium quemdam Hispanum in exsilium propter fidem pulsum consolatur per epistolam, et ad graviora perferenda hortatur, L, 565.
 
 
-[0413] {#pl.218.0413}
+[413] {#pl.218.413}
 ANTONINUS Placentinus, pertinere videtur ad saec. VI. De eo nihil certi habetur. Ipsi ascribitur relatio quaedam itineris ad loca sancta, LXXII, 898 et seqq.
 ANTONINUS (S.), e Florentia ortus in ordinem S. Dominici ingressus est, et inde tanta pietate et scientia claruit ut archiepisc. Florentinus de communi voto factus sit; Eugenius papa in extremis eum accersivit et Adrianus IV in sanctorum catalogum retulit. Obiit, an. 1450. De eo exstat testimonium tum de sancto Petro Damiano, tum de sancto Gregorio VII papa, CXLIV, 184 ; CXLVIII, 215 .
 ANTONIUS (S.), monachorum parens. Vix adultus, mortuis parentibus omnia bona pauperibus distribuit, et se in Thebaidis desertum contulit, ubi discipulos innumeros habuit, tentationes gravissimas superavit, obiitque in provectissima senectute, an. 356. Epistolas nonnullas Aegyptiace scripsit, LXXIII, 115 ; CIII, 423 .
@@ -346,7 +345,7 @@ AREFASTUS, primum miles sub Richardo Normanniae duce, deinde monachus factus hae
 AREGIUS (S.), Altanensis abbas. Ineunte saec. VI natus est Lemovicis Aquitaniae provinciae in Gallia ulteriore ex parentibus minus claris sanguine patricio quam insigni pietate. Abbas factus est monasterii Altanensis quod ipse fundaverat, post multa miracula obdormivit in Domino, an. 591. De eo exstat testamentum. LXXI, 1119 .
 
 
-[0414] {#pl.218.0414}
+[414] {#pl.218.414}
 ARIALDUS et HERLEMBALDUS (SS.), monachi et martyres quorum acta et vita data sunt ab Andrea Vallumbrosano, quem videsis, CLXIII, 1433 .
 ARIBO, archiepisc. Moguntinus ex illustri genere natus floruit ab an. 1021 ad 1031. Concilio Moguntino praefuit, an. 1023 et Salgunstad., an. 1024 et 1026, quorum acta redegit, cum instructione super modo quo celebrari deceat synodus. Quaedam alia scripta reliquit. CXLI, 1109.
 ARIBO, scholasticus Frisingensis, de quo nihil certi habemus. Quidam putant monachum fuisse Hirsaugiensem. Scripsit tractatum De musica circa finem XI saec. CL., 1307 .
@@ -366,7 +365,7 @@ ARNOLDUS, Halberstatensis episc. De illo perpauca nobis transmissa sunt: obiit a
 ARNOLDUS II, Coloniensis episc. Domnum Wibaldum monet quod de totius cleri et virorum honoratorum consilio suum ad papam iter differendum sit quousque firmetur pax et omnis sedetur tempestas, an. 1151, CXXXXIX, 1377, 1379 et seqq.
 
 
-[0415] {#pl.218.0415}
+[415] {#pl.218.415}
 ARNOLDUS seu ARNALDUS de Solenhoffein, ex cancellario factus est Moguntinus archiepisc. An. 1160 obiit a civibus in seditione occisus. Ad Wibaldum Corbeiens. abb. scripserat an. 1158, conquerens de gestis comitis Palatini Rhenani, precaturque imperatoris adversus eum subsidium. CLXXXIX, 1455 .
 ARNOLDUS, Trevirensis episc. Exeunte saec. XII floruit. Per epistolam suum testatus est affectum erga S. Hildegardem abbatissam, CXCVII, 181 .
 ARNULFUS, eremita Petro Pictaviensi monacho epistolam direxit in qua de quibusdam usibus apud monachos institutis tractat (absque anni mentione), saec. XII., CLXXXIX, 560 .
@@ -388,7 +387,7 @@ ASCHOLFUS, abbas Fuldensis, Wibaldo successit. Sed ob asperam in monachos gubern
 ASPERIUS, episcopus Ratisponensis quasdam complacitationes et commutationes effecit cum diversus ad monasterium S. Emmerammi spectantes, saec. IX, CXXIX, 959 .
 
 
-[0416] {#pl.218.0416}
+[416] {#pl.218.416}
 ASTERIUS (TURCIUS RUFUS), vir clarus, exconsul ordinarius, origine patricius, Sedulii carmina collegit et evulgavit: coaevus videtur fuisse Sedulio. De eo exstat epigramma quo haec nos edocuit, XIX, 486 , 779 .
 ATALARICUS, Gothorum rex, Amalasuinthae filius, pronepos successorque fuit Theodorici; obiit an. 534. De eo plures habemus epistolas apud Cassiodorum, LXIX, 733 , LXXII, 1118.
 ATHANASIUS (S.), Alexandrinus patriarcha. Floruit ab an. 296 ad 376. Arianorum adversarius insignis qui ab imperatorum potestate obtinuerunt ut deponeretur et pelleretur in exsilium. Nonnisi 20 post annos et innumera dira perpessus, ad sedem redire potuit. Multa scripta Graeco sermone edidit. De eo exstant epistolae apud Liberium, VIII, 1397 -- Vide insuper XIII, 1037 ; LXXIII, 125; CIII, 665 .
@@ -407,7 +406,7 @@ AUIULFUS, episc. nobis tantum notus per epistolam quam scripsit ad Desiderium Ca
 AUMARIUS (S.), Antissiodorensis episc. Juventutem in aula Guntramni regis exegit; ad sedem ubi vacans facta fuisset, unanimi voce electus est: quando obierit incertum. Ex eo duae supersunt epistolae et canones synodi quam celebravit, LXXI, 760 .
 
 
-[0417] {#pl.218.0417}
+[417] {#pl.218.417}
 AURELIANUS (S.), episc. Arelatensis, ineunte saec. VI natus est, episcopus vero factus est an. 545 et an. 553 e vivis migravit: praeter nonnullas epistolas et fragmenta quaedam de eo habemus Regulam ad monachos et virgines coenobiorum quae ipse condiderat, LXVIII, 386 .
 AURELIANUS, monachus et postea episc. Remensis, si fides adhibenda sit Sigeberto Gemblac. Hoc tantum de illo certum habemus, vixisse circa an. 900. Librum scripsit de cantu ecclesiastico, et epistolam ad Bernardum archicantorem, CVI, 1521 .
 AURELIUS (S.), episc. Carthaginiensis factus est an. 392. Primus impium Celestium peccatum originale profiteri renuentem anathemate percussit. Annos fere 40, Ecclesiam suam rexit. De eo exstat epistola encyclica ad episcopos Byzacenae provinciae, XX, 1010 .
@@ -434,7 +433,7 @@ BALDRICUS, archiepiscopus Dolensis, patria Aurelianensis, primum monachus deinde
 BALDRICUS, Noviomensis episc., XII vixit saec. De eo superest epistola ad Lambertum Atrebat. illi commendans quemdam nomine Petrum qui apud eum recesserat, CLXII, 676 .
 
 
-[0418] {#pl.218.0418}
+[418] {#pl.218.418}
 BALDUINUS quidam monachus factus est in monasterio S. Petri Carnot. cui praedia nonnulla per hortulos distincta donaverat de consensu uxoris suae et filii, an. 1080, CLV, 342 .
 BALDUINUS I, Hierosolymae rex, Godefridi Bullonii frater et successor, antea Edessenus princeps: Tripolim et alia quaedam loca occupavit: obiit an. 1118. De eo plura exstant diplomata, CLV, 1121 passim.
 BALDUINUS II, Hierosolymae rex, Balduino I propinquo successerat tum in principatu Edesseno, tum in solio Hierosolymit., sed apud Turcas diu captivus retentus est et obiit an. 1131. De eo diplomata nonnulla exstant, CLV, 1122.
@@ -458,7 +457,7 @@ BARTHOLOMAEUS, episc. Catalaun. factus est an. 1147; interfuit concilio Remensi 
 BARTHOLOMAEUS de Sombernone, dominus de Fontanis se in capitulum S. Stephani Divionensis obtulit et D. Herberto abbate atque Warnerio praeposito caeterisque canonicis praesentibus jornalem terrae incultae donavit. Eidem tribuuntur aliae chartae. Circa an. 1154. CLXXXV, 1417 , 1420 .
 
 
-[0419] {#pl.218.0419}
+[419] {#pl.218.419}
 BARTHOLOMAEUS, Laudunensis episc., 38 annis sedit. et postea Claraevallensis humilis factus est monachus, qui cum ecclesiae Laudunensis bona quae multa cum laude gesserat, dissipasse argueretur, apud Remens. archiep. de hoc queritur, crimenque purgat in epistola, an. 1154, CLXXXII, 696 .
 BARTHOLOMAEUS, Exoniensis episc. in Anglia XII saec. floruit. De eo superest epistola ad Alexand. III papam an. 1171, quae praefert quoque Rogeri nomen Wigorniensis episc. CXCIX, 363 ; CC, 1461 .
 BASILIUS (S.), Caesareae Cappadociae episc. Basilii illustris et nobilis viri et Emiliae filius, Gregorii Nysseni et Petri Sebasteni episcoporum frater simul et Gregorii Nazianzeni amicus, Modesto praefecto imperatoris audacter restitit cum ad Arianos eum adducere tentavit. Plurimis in scriptis fidem asseruit, monachis regulam dedit; obiitque an. 379. De eo exstant constitutiones monasticae, CIII, 483 .
@@ -479,7 +478,7 @@ BENEDICTUS, episcopus et sanctae sedis apostolicae vicedominus, receptis Bonifac
 BENEDICTUS (S.), Anianensis abbas. Vir genere nobilis, pietate et doctrina insignis, in aula Pippini regis educatus, monasterii Anianensis quod fundaverat factus est abbas, obiitque an. 821. Codicem redegit regularum monasticarum, epistolas et nonnullas chartas dedit, CIII, 352 .
 
 
-[0420] {#pl.218.0420}
+[420] {#pl.218.420}
 BENEDICTUS III papa. Natione Romanus, successit Leoni papae IV an. 855. S. Sedem tres annos tenuit, obiitque an. 858. Ex eo supersunt epistolae nonnullae et diploma quo Fuldense monasterium sub protectione sedis apostolicae recepit ejusque confirmavit immunitates, CXV, 684 .
 BENEDICTUS, qui levita et diaconus dicitur, jussu Autgarii Moguntini archiepisc. novam incoepit collectionem post Ansegisum constitutionum et capitulaium Caroli Magni, Ludovici Pii et ipsius Lotharii quo regnante videtur floruisse, XCVII, 697 .
 BENEDICTUS IV papa. Roma ortus, post interregnum anni unius suffectus est Joanni IX tempore Lamberti imperatoris an. 901 et post duos annos obiit. De eo habemus nonnullas epistolas et diploma Huoggi Fuldensi abbati concessum, CXXXI, 40 .
@@ -501,7 +500,7 @@ BERMUNDI (PETRUS), dominus de Andusia et de Salve, cum uxorem duxisset filiam le
 BERMUNDUS, episcop. Aquensis. Saec. XIII ineunte floruit. Innocentio III papae suadere nititur ut praesertim neque in sua potestate neque in bonis restituatur impius Raymundus, Tolosanus comes, aut filius ejus, alioquin inde imminerent mala longe pejora prioribus, CCVI, 844 .
 
 
-[0421] {#pl.218.0421}
+[421] {#pl.218.421}
 BERNALDUS et BERNOLDUS, vide BERTHOLDUS.
 BERNARDI (PETRUS), canonicus Ecclesiae S. Sepulcri, XII vixit saec. Bona quaedam possidenda concessit Andreae cuidam pro censu annuali 2 Bizantiorum an. 1136, CLV, 1206.
 BERNARDUS, monachus origine Gallus, vixit IX saec. Exstat de illo Itinerarium ad Loca sancta, CXI, 570 .
@@ -525,7 +524,7 @@ BERNARDUS, Liddensis episc. et Petrus prior S. Sepulcri quasdam inter se subscri
 BERNARDUS, Nivernensis episc. saec. XII floruit. Alexandro III papae scripsit quem deprecatur ut in causa Thomae Cantuar. in regem Anglorum cum indulgentia agat, CC, 1417 .
 
 
-[0422] {#pl.218.0422}
+[422] {#pl.218.422}
 BERNARDUS, Portuensis episc. et cardinalis, XII floruit saec. Ad sanctum Thomam Cantuariensem epistolam scripsit consolatoriam, CXC, 985 ; CXCVI 1393 .
 BERNARDUS, miles de Espiri, pratum quoddam quod Brolium dicitur coempsit monachis Fonteneti per manum domni Bernardi Claraevall. abbatis, CLXXXV, 1463 .
 BERNARDUS, Fontis Calidi abbas, ord. Praemonstrat., XII florebat saec. Librum scripsit adversus haeresim Waldensium quam damnaverat Lucius pap. III, CCIV, 793 .
@@ -548,7 +547,7 @@ BERTHOLDUS, Augiae Divitis monachus. Floruit XI saec. sub Hermanno Contracto cuj
 BERTHOLDUS, vir origine liber et ingenuus, omnia quae in Suevia possidebat dono contulit domno Wilhelmo patriarchae Hierosolymitano et Petro priori S. Sepulcri pro censu annuali decem solidorum quandiu vixerit an. 1142, CLV, 1179.
 
 
-[0423] {#pl.218.0423}
+[423] {#pl.218.423}
 BERTHOLDUS, Zwnieldensis abbas, saec XII, vixit. Cum in tribulatione esset, et persecutiones pateretur a S. Hildegarde abbatissa verba petiit consolatoria. CXCVII, 284 .
 BERTHWALDUS de Sumerford, qui titulum sumit subreguli in subscriptione, multa et magnifica dona confert S. Adhelmo abbati in Anglia, an. 686, quam chartam quoque subscripsit Ethelredus Merciorum rex, LXXXIX, 313 .
 BERTICHRAMNUS, Cenomanensis episc. Ab infantia Dei servitio se totum dedit. Studiorum curriculum emensus, archidiaconi munus implevit in Parisiensi Eccles. unde ad sedem Cenoman. est assumptus. Carmina nonnulla scripsit. Monasterium S. Petri quo sepultus est condidit eique plurima dedit per testamentum an. 623, LXXX, 385 .
@@ -572,7 +571,7 @@ BLOMENVENNA PETRUS. Vide FRANCISC. a Puteo.
 BOCARDUS AIMO, et ASCELINA uxor ejus, monasterio Claraevallensi dedere quidquid habebant apud Petrocinium, in saec. XII, CLXXXV, 990 .
 
 
-[0424] {#pl.218.0424}
+[424] {#pl.218.424}
 BODALUS qui et BODOLUS legitur, Hugonis cujus dam filius, monasterio S. Gregorii in Alsacia contulit quidquid possidebat in villa Hodulseshaim, an. 747, et per aliam chartam quidquid possidebat in insula Hohenhaugiensi, an. 748, LXXXVIII, 1311 , 1318
 BOETIUS (Anic. Manl. Severin.). Romae natus circa 470; ibidem primum, deinde Athenis litteras didicit. Scientiarum et disciplinarum peritus evasit. Ideo quamplurima tradidit opera tum philosophica tum mathematica. Cujus opus praecipuum fuit liber De consolatione philosophiae. Fidem fortiter professus est, tortoribus cum esset traditus, an. 524, LXIII-LXIV.
 BOHEMUNDUS et alias BOHAMUNDUS, Roberti Guichardi filius, Tarentinus, postea vero Antiochenus princeps, unus e celeberrimis crucesignatorum ducibus, multa praeclare gessit in bello sacro. Floruit ab an. 1096 ad an. 1111. De eo exstant epistolae, CLV, 389 et passim.
@@ -592,7 +591,7 @@ BONUSHOMO, canonicus ecclesiae cathedralis Trecensis, dedit descriptionem scutor
 BORONUS, vir illustris Alsaciae praedia quaedam dedit Honaugiensi monasterio cui praeerat Benedictus Tubanus abbas, an. 746. Hujus donationis duplex exstat charta. LXXXVIII. 1280 , 1312 .
 
 
-[0425] {#pl.218.0425}
+[425] {#pl.218.425}
 BOVO, abbas S. Bertini. A puero nutritus et educatus in abbatia S Bertini, cujus postea factus est abbas post mortem Roderici quae contigit an 1045. De eo habemus relationem inventionis et translationis corporis S. Berthini, ob Northmannorum metum reconditi, an. 1052. Decessit, an. 1065. CXLIII, 1367 .
 BOVO, praepositus monasterii Stabulensis, Wibaldum Corbeiens, abbat. certiorem facit de malis quae sibi et monasterio intulerat Namurcensis comes, an. 1148. CLXXXIX, 1155
 BOWINUS, abbas Anglo-Saxo, ad B. Lullum archiepisc. Mogunt. scripsit, quaedam simul munuscula misit, an. 756, XCVI, 836 .
@@ -613,7 +612,7 @@ BRUNO, cujus patriam et vitam nullibi reperimus, collectaneum reparare aggressus
 BRUNO (S.), institutor Carthusianorum. Natione Germanus e claris parentibus natus, primum Rhemensis canonicus fuit et scholarum magister. Inde in Carthusiae eremum secessit juxta Gratianopolim, et monasterio a se condito praefuit sex annos, circiter. Tum Romam adiit jussu Urbani II cujus consiliarius fuit; mox de consensu S. Pontificis in Calabriae eremum se conferens ordinis regulam instituit, ibique obiit, an. 1101. Librum Psalmorum explanavit et epistolas Sancti Pauli, sermonem de mundi centemptu dedit, CLII, CLIII.
 
 
-[0426] {#pl.218.0426}
+[426] {#pl.218.426}
 BRUNO, Trevir. archiepisc., Rodulfum Rhemens. archiepisc. certiorem facit vexationum monialibus B. Mariae Trevir. a quibusdam nobilibus illatarum, an. 1115. CLXII, 1419 .
 BRUNO (S.), Astensis abbas et postmodum episc. Signiensis. Ex illustri genere natus, pietatis et studiorum tyrocinia in monasterio emensus est; postea in Etruliam transiens, inter canonicos Signienses annumeratus est: tandem Signiensis factus episc. superiorum auctoritate hanc rexit ecclesiam ad extremum usque diem, scilicet an. 1125. Commentaria in varios Scripturae libros, homilias, sermones et tractatus conscripsit, CLIV, CLV.
 BRUNO, Argentin. episc. Honaugiensis primum praepositus, deinde Bambergensis canonicus, tandem factus est episcopus Argentinensis, an. 1123. Obiit, an. 1130. De eo exstat epistola ad Gerohum praepositum Reichersperg. CLXVI. 1347 .
@@ -635,7 +634,7 @@ CAESARIUS, Heisterbacensis monachus ordinis Cisterciensis, diu novitiorum praefe
 CAIUS (S.) papa. Vir summae prudentiae et virtutis eximiae, e nobili genere ortus, S. Eutychiano successit, an. 283 et S. sedem tenuit usque ad an. 295 quo e vita discessit Inter martyres recenseri solet in variis martyrologiis; anum tantum de eo decretum superfuit de ordinandis, V, 179.
 
 
-[0427] {#pl.218.0427}
+[427] {#pl.218.427}
 CALDONIUS, presbyter Carthaginensis et confessor, in Scripturarum intelligentia peritus, cujus fidem et integritatem exaltat D. Cyprianus. De eo habemus epistolam ad sanctum Cyprianum quem consulit de pace danda quibusdam lapsis, an 250, IV, 271 .
 CALIXTUS (S.), pap. et mart., successit sancto Zephyrino; coemeterium viae Appiae condidit. Sub Alexandro Severo passus est an. 222. Decreta quae ei attribuuntur apud Isidorum Mercatorem spuria sunt, CXXX, 129 .
 CALIXTUS II pap. Guido antea dictus, patria Burgundus, Guillelmi comitis filius et imper. Henrici consanguineus, primum archiepisc. Rhemensis et sedis apostolicae legatus fuit. Defuncto Gelasio papa in Galliam confugerunt cardinales et Cluniaci eum elegerunt. Rhemis in concilio Henricum imperat. ab Ecclesiae communione exclusit. Obiit an. 1124. Supersunt epistolae ejus et decreta, CLXIII, 1024.
@@ -657,7 +656,7 @@ CAPPIDUS Stauriensis, Frisius sacerdos qui florebat X saec. Auctor est vitae san
 CAPREOLUS, episc. Carthag. S. Aurelio successit. Librum scripsit de una Christi persona adversus Nestorium quo se revera sublimem theologum prodidit juxta Baronium. De anno quo obierit non liquet, ex illius scriptis tres supersunt epistolae, LIII, 844 .
 
 
-[0428] {#pl.218.0428}
+[428] {#pl.218.428}
 CARILEPHUS (S.) Anisolensis abbas primus. Sub rege Clotario florebat cujus germanus fuit. Primum in Arvernensi territorio vixit cum Avito quodam sibi socio; mox pluribus illuc concurrentibus abbas electus est et postea monasterium ipsis exstruxit Childebertus Cenoman. Exstat epistola S. Carilephi ad Innocentem, Cenomanensem episc. an. 540, LXXIV, 1263 .
 CAROLOMANNUS, Caroli Martelli filius, aliquandiu cum fratre Pippino regnavit super Francos, sed abdicata potestate monachus factus est Cassinensis. Viennae obiit an. 753. Quaedam subscripsit diplomata, XCVI, 1501 ,
 CAROLUS, majordomus sacri palatii Martellus dictus, Pippini filius fuit et postea regiam adeptus potestatem villam Clippiacum in pago Parisiensi constitutam an. 741, donavit monasterio S. Dionysii in quo sepultus fuerat pater ejus jam ab annis quinque defuncto rege Theoderico IV absque successore. Item multa contulit Epternacensi monasterio cui praeerat S. Willibrordus, LXXXVIII, 1302 ; LXXXIX, 550 et seqq.
@@ -677,7 +676,7 @@ CEADWALLA, Saxonum rex, dona quaedam contulit coenobio Meldunensi cui praeerat S
 CELER, vir illustris, Hormisdam certum facit an. 519, omnes pacifice vivere Constantinopoli opera legatorum, et ita brevi futurum esse in aliis civitatibus; tunc enim scindebatur in Oriente Ecclesia haeresibus Nestorii et Eutychetis, LXIII, 487.
 
 
-[0429] {#pl.218.0429}
+[429] {#pl.218.429}
 CELERINUS, confessor Africanus, quem S. Cyprianus in epist. 22, vocat bonum et robustum confessorem, presbyter vel saltem diaconus fuisse videtur. Ipse ad Lucianum collegam suum et confessorem epistolam scripsit an. 230, qua de quibusdam eum reprehendit et pro sororibus quae Romam deductae lapsae fuerant, pacem a confessoribus Carthagin. petit, IV, 274 .
 CELLANUS quidam. Ab Anglia patria exsul, ex extremis Franciae finibus ad S. Aldhelmum scribit an. 705, multum laudes ejus celebrat; caeterum nihil de eo scimus quod referre possimus, LXXXIX, 99 .
 CELSUS, scriptor ille cujus aetatem et patriam ignoramus, Christianus fuit et valde eruditus. Graeco-Latine vertit altercationem Jasonem inter et Papiscum de Judaica incredulitate et Vigilio cuidam episc. opus dedicavit: sola ejus exstat praefatio, VI, 49 .
@@ -699,7 +698,7 @@ CHINDASWINTHUS, Gothorum Hispaniae rex, regnavit circa, an. 646. S. Eugenium III
 CHONRADUS, Constantiensis episcop. Ex nobili Alamannorum stirpe ortus, litteris studendis incubuit apud fratres monasterii Constant., et a pio praesule Nothingo ordinatus est, cui propter eximias virtutes postea successit. Obiit an. 976, CLXX, 865 .
 
 
-[0430] {#pl.218.0430}
+[430] {#pl.218.430}
 CHOZIL, comes, monasterio S. Emmerammi tradidit quidquid possidebat in Stromagin. Exstat absque anni mentione, donatio, CXXIX, 924 .
 CHRISTIANUS, in sedem Moguntinam successit Arnoldo qui occisus fuerat, an. 1160. Ad B. Hildegardem abbatissam scripsit cujus precibus se commendat, CXCVII, 158 , 160 .
 CHRISTOPHORUS, antipapa. Hic invasor sedis apostolicae Leonem V legitime electum e sede detrusit et similiter ipse ab alio invasore depositus, nempe a Sergio et in carcerem trusus, an. 903 religiosam amplexus est disciplinam. De eo superest diploma in confirmationem privilegiorum abbatiae Corbeiensis, CXXXI, 46 .
@@ -722,7 +721,7 @@ CLEMENTIA, Flandriae comitissa et quondam uxor Roberti. Cum sibi injuriam fieri 
 CLEOBULUS, Evagorae regis Rhodiorum filius, Patri successit; inter septem Graeciae sapientes reputatus est, et an. 560 ante Christ. e vita decessit. De eo exstat epistola e Graeco translata apud S. Ambrosium, XVII, 1149 .
 
 
-[0431] {#pl.218.0431}
+[431] {#pl.218.431}
 CLICHTOVAEUS (Jodocus), insignis Neoportuensis theologus, et canonicus Carnot., e primis Lutherum refutare aggressus est; obiit, an. 1543. De eo exstat celebre testimonium de S. Bernardo Claraeval. abbate, CLXXXV, 634 .
 CLODOVAEUS I, Francorum rex. Siagrio devicto, Galliam obtinuit, mox a S. Clothilde uxore saepissime admonitus, Tolbiaci Alemannis cum divinitus triumphasset, baptismum a S. Remigio suscepit. Attamen Barbarorum more, multos trucidavit; in extremis regnum quatuor filiis partitus est, an. 511. De eo exstat epistola ad episcopos, et diploma pro coenobio Miciacensi, LXXI, 1158 .
 CLODOVAEUS II, Francorum rex, Dagoberti I filius, Neustriae et Burgundiae regnum obtinuit: obiit, an. 656, vix an. 23 natus. De eodem quaedam exstant diplomata, LXXXVII, 678 .
@@ -745,7 +744,7 @@ COLUMBUS, Numidiae episcopus, Stephanus Bysacenus, Reparatus Mauritaniae episcop
 COMMODIANUS Gazaeus, poeta saec. IV. In Africa floruisse videtur sub sancti Silvestri pontificatu. Quidam tamen eum Italum, imo Romanum existimant. Metrice scripsit stylo non satis limato librum adversus gentiles, erroribus refellendis, quam confirmandis dogmatibus magis idoneum, V, 190.
 
 
-[0432] {#pl.218.0432}
+[432] {#pl.218.432}
 CONANUS II, Britannorum dux, Alani ducis filius et successor. Claruit ab an. 1112, ad 1148. Cum Ludovico Crasso foedus pepigit adversus Anglos. De eo exstat ad Gislebertum Turon. archiep. epistola qua promittit nonnulla reparare damna, et charta de redditione et confirmatione Bellae Insulae, CLXXII, 1325 .
 CONDRAMMUS quidam tria mancipia tradidit Avoni advocato monasterii S. Emmerammi pro tribus aliis quae ab eodem recepit, IX saec., CXXIX, 957 .
 CONO, cardinalis, Praenestinus episc., olim canonicus regularis S. Nicolai de Arvasia, vir fuit sanctitate vitae commendabilis. Cardinalis factus est a Paschali II, qui legatum eum misit in Orientem an. 1124. Ex illo supersunt epistolae, CLXIV, 1431.
@@ -766,7 +765,7 @@ CONSTANTINUS pap. Natione Syrus, sedit 7 annos, regnante Justiniano; obiit an. 7
 CONSTANTINUS antipapa, etsi laicus, auxilio fratris sui. Totonis Nepesini ducis, post Pauli papae decessum sanctam sedem invasit, et mox caedes et scelera adhibuit, sed Christophorus primicerius, cum ad Desiderium regem confugisset, milites ab eo obtinuit, et adversus. Totonem perrexit; quo caeso, dejectoque usurpatore, electus est Stephanus III an. 768. De Constantino exstant epistolae ad Pippinum Francorum regem, XCVIII, 227 , 233 .
 
 
-[0433] {#pl.218.0433}
+[433] {#pl.218.433}
 CONSTANTINUS COPRONYMUS, imperat. Constantinop. Leoni Isaurico successit; orthodoxis multa mala intulit; obiit in praelio adversus Bulgaros an. 775.--De eo et Irene uxore exstat epistola divalis directa ad Adrianum papam, CXXIX, 199 .
 CONSTANTINUS, abbas S. Symphoriani Metensis. Medias inter perturbationes, quibus tota populabatur Lotharingia, abbas Constantinus Vitam Adalberonis Metensis episc. suscepit scribendam. Quo autem anno obierit non constat. CXXXIX, 1539.
 CONSTANTINUS, Casinensis monachus. Patria Carthaginensis, medicus et philosophus praestantissimus florebat circa 1057: varia Orientis loca peragravit singularum gentium disciplinis studens. Multa scripta reliquit, CL, 1559 .
@@ -789,7 +788,7 @@ CYNEWULFUS, Anglo-Saxonum rex, in episcoporum nomine ad B. Lullum Mogunt. archie
 CYPRIANUS, episcopus Carthaginensis, martyr et Ecclesiae doctor. Carthagine natus, ab initio gentilis, Caecilii episc. monitis et precibus devictus baptismum suscepit, postea sacerdos ordinatus est et demum episcopus factus. Plures annos in exsilium pro Christi fide vixit, et vitam martyrio finivit an. 258. Epistolas de eo habemus scriptaque tum dogmatica, tum moralia, III, IV et V.
 
 
-[0434] {#pl.218.0434}
+[434] {#pl.218.434}
 CYPRIANUS, Tolonensis, Firminus Uceticensis et Viventius incertae sedis episcopi coaetanei fuere S. Caesarii Arelat. archiepiscopi, de cujus vita scripserunt circa an. 545, LXVII, 997 , 1253 .
 CYPRIANUS (S.) Antiochenus, magus primum et Justinae cujusdam amasius variis nefariis se implicuerat; mox tamen ad fidem conversus et poenitentia ductus sacerdos et demum episcopus factus est. Justina vero Deo consecrata est et pro fide mortem sustinuit. Quaedam de eo exstant fragmenta inter quae oratio pro martyribus et alia pro die passionis suae, IV, 177 , 905 .
 CYPRIANUS, monachus Casinensis. Sacerdos primum deinde monachus in Casinensi coenobio, claruit circa an. 760. Doctus et poeta fuit pro aetate celeberrimus; hymnum scripsit de miraculis B. Benedicti in ejus festivitate decantandum, LXXXIX, 1050 .
@@ -813,7 +812,7 @@ DAMIANUS (S.) Petrus cardinalis. Ravennae ortus pauperibus sed honestis parentib
 DAMIANUS, Ticinensis episc. Anastasio successit an. 680. Pietate claruit et eruditione sub nomine Mansueti. Nonnullas scripsit epistolas; obiit an. 710, LXXXVII, 1259 .
 
 
-[0435] {#pl.218.0435}
+[435] {#pl.218.435}
 DANIEL, Westsaxonicus episcopus. Temporibus Sigebaldi regis floruit. Ipse Romam misit sanctum Bonifacium cum litteris commendalitiis ad Gregorium II pap. an. 718. De eo exstant aliquot epistolae ad eumdem Bonifacium qui factus erat Moguntinus archiepisc., LXXXIX, 687 , 703 , 707 .
 DARIUS Histaspis filius et Persarum rex. A Graecis devictus est apud Marathonem an. 490 ante Ch. E vivis discessit cum novam adversus Graecos moliretur expeditionem. De eo habetur epistola ad Heraclitum Ephesium, apud sanctum Ambrosium, XVII, 1153 .
 DARIUS, comes Carthaginem missus ad pacem restituendam, a gentilitate ad Christi fidem conversus est lectione librorum sancti Augustini. Discordias si non sedavit, saltem distulit an. 429. Sancto Doctori aegrotanti nonnulla procuravit medicamenta. De eo exstat epistola ad sanctum Augustinum, XXXIII, 1020 .
@@ -834,7 +833,7 @@ DINOTHUS, abbas Bannochorensis. Temporibus sancti Augustini Anglorum apostoli fl
 DIONYSIUS (S.), Areopagita a divo Paulo ad Christi fidam lucratus, et postea martyrio coronatus an. 95. Sub ejus nomine dantur scripta Graeca a J. Scoto translata, CXXII, 1023 .
 
 
-[0436] {#pl.218.0436}
+[436] {#pl.218.436}
 DIONYSIUS Alexand., patriarcha, adversus sui temporis haereticos pugnavit, praesertim Novatianos, an. 265. De eo exstant epistolae, sive fragmenta, III, 1001 .
 DIONYSIUS (S.) papa. Origine Graecus et patria Calaber creditur; Sixto II in persecutione Valeriani exstincto successit, et ad Deum migravit an. 269. De eo exstat epistolae fragmentum adversus Sabellianos et epistola ad Severum episc., V, 99.
 DIONYSIUS, Liddensis episc., notus epistola ad Theophilum Alexand. quae a sancto Hieronymo translata exstat, XXII, 771 .
@@ -861,7 +860,7 @@ DROGO, Burgundiae dux et Aquitaniae, Pippini filius, donavit ecclesiae S. Arnulf
 DROGO, Bellovacensis episcopus an. 1033, fundavit monasterium S. Symphoriani; annoque sequenti duo alia restauravit monasteria. Ad concilium Rhem. vocatus a Leone IX papa quod non adiit excommunicatus est; sed paulo post a censura solutus non desiit suam regere dioecesim. Obiit an. 1058. Exstat de eo epistola ad W. coepiscopum suum, CXLIII, 862 .
 
 
-[0437] {#pl.218.0437}
+[437] {#pl.218.437}
 DROGO, cardinalis episcopus Ostiensis, antea monachus Benedictinus in coenobio S. Nicasii apud Rhemos. Obiit an. 1138. Sermonem seu potius librum scripsit de Sacramento Dominicae passionis, librum de creatione et redemptione hominis. etc., CLVI, 1514.
 DROGO Crassus dictus et uxor ejus Hodierna Claraevallensi abbatiae concesserunt quidquid habebant in Gundriae Hispaniae finagio an. 1147, CLXXXV, 987 .
 DROGO, Claraevallensis abbas monet Garnerium de Fontanis dedisse monasterio tertiam partem eorum quae possidebat in loco Changesium dicto, et illud donum Admodiasse in perpetuum monialibus S. Mariae de Praslon pro uno modio singulis annis solvendo an. 1234, CLXXXV, 1243 .
@@ -884,7 +883,7 @@ EARDULFUS, Rofensis episc. ad B. Lullum Mogunt. archiepisc. epistolam misit, que
 EBALUS. Archiepisc. Rhemensis, primum comes Rociacensis, Beatrici nupserat filiae Rainerii comitis et Harvidis Roberti Francorum sororis. Defuncto Arnulfo, ad sedem Rhem. evectus est, an. 1021, De illo superest charta. CXLI, 1110 .
 
 
-[0438] {#pl.218.0438}
+[438] {#pl.218.438}
 EBBO seu EBO, archiepisc. Rhemensis, Vulfario successit, an. 816. Interfuit concilio in quo Ludovicus Pius depositus est, an. 833: sed et ipse infidelitatis erga imperatorem postea accusatus, postquam restitutus est Ludovicus, a sede depositus est. Demum, recuperata libertate Hildesheimensi ecclesiae praepositus est. Obiit, an. 850. Exstat de eo confessio, Apologeticum, et nonnulli versus. CXVI, 9 .
 EBERHARDUS, abbas Tegerseeusis. floruit XI saec. De eo supersunt epistolae CXLI, 1307 .
 EBERHARDUS, Bambergensis episc., cum invidiam archiepiscopi Mogunt. in se concitasset, minasque ille intendisset ei ac ejus ecclesiae, de gestis queritur apud papam Eugenium III, an. 1147. CLXXX, 1615; CXCVII; 167 .
@@ -907,7 +906,7 @@ EGBERTUS, (S.), Archiepisc. Eboracensis. Floruit ab an 732 ad 767, paulo ante ob
 EGILMARUS, Osnabrugensis. episc. Querimenias misit ad Stephanum V papam adversus quosdam pacis pertubatores qui potestatem usurpare tentabant. CXXIX. 808 .
 
 
-[0439] {#pl.218.0439}
+[439] {#pl.218.439}
 EGINHARDUS et EINHARDUS, cognomine sapiens, Carolo Magno defuncto, an. 814, cujus gener fuit, si fides cuidam adhibenda sit traditioni, per multos annos Lotharium Ludovici Pii filium educavit, variasque rexit abbatias; obiit an. 840. Ex ejus scriptis supersunt Vita Caroli Magni, annales, epistolae et historia translationis BB. Marcellini et Petri et chartae, CIV, 532 .
 EGINO, monasterii S. Udalrici abbas, ab an. 1109. Multa sustinuit ab Hermanno episc. quem damnaverant Paschalis, Gelasius et Calixtus PP. eo quod schismatice promotus fuerat ab imp. Henrico IV. Obiit Egino has inter controversias, an. 1119. De eo plures exstant epistolae ab Udascalco servatae. CLXX, 855 .
 EGWINUS, Wigorniensis episc. In diplomate quo varias fundationes a se factas enumerat, ipse meminit quomodo per visiones ad has peragendas inductus est sub regibus Kenredo et Offa an. 714, LXXXIX, 310 .
@@ -929,7 +928,7 @@ ELIAS de Evesham. monachus ineunte saec. XIII videtur floruisse. Vitam scripsit 
 ELIGIUS (S.), Noviomensis episc. Lemovicis e claris parentibus natus est. Primum aurifex et quidem peritissimus placuit regi et optimatibus ejus, sed mox ob eminentem ejus scientiam et sanctimoniam ad Noviomenses infulas evectus est an. 640, quam sedem tenuit ab an. 640 usque 659 quo obiit pridie Kalendas Decembris. De eo exstant homiliae, LXXXVII, 594.
 
 
-[0440] {#pl.218.0440}
+[440] {#pl.218.440}
 ELIPANDUS, Toletanus episc. Felicis Urgelitani discipulus et sequax cujus varios amplexus est errores; itaque simul cum eo condemnatus est. Obiisse ferunt an. 790. XCVI, 847 .
 ELISABETH magistra in Schonaugia, ab Hildegarde preces flagitat et consolatoria verba, saec. XII exeunte, CXCVII, 213 .
 ELISABETH Hungariae regina Stephani regis filia et Ludovici Magni uxor. Quo mortuo, regnum rexit propter filii minoritatem, multa passa est in carcere detrusa cum filio, postea in aquas ejecta periit an. 1386. De ea exstat epistola ad cives Utinenses ut bene habeant et tractent Andream fratrem ejus apud eos transeuntem, an. 1383, XCIX, 670 .
@@ -953,7 +952,7 @@ EPIMENIDES, poeta et philosphus Cretensis. Solonis temporibus floruit, ante Ch. 
 EPIPHANIUS (S.), Salaminae Cyprorum episc. Sicut Theophilus Alexand. patriarcha Origenistas insecutus est et ipsum Joannem Chrysostom., quasdam ordinationes indebite peregit Hierosolymis, sed haec pensantur multis virtutibus et optimis scriptis. De eo exstant epistolae apud. D. Hieronymum. Obiit an. 403, XXII, 517 , 757 .
 
 
-[0441] {#pl.218.0441}
+[441] {#pl.218.441}
 EPIPHANIUS, Thessalonicensis presb. Infamiam eorum denuntiat qui simul haeresim et munus suum servant per pecuniae copiam, et persecutionem tanquam futuram ubique praedicant; isti ad seditionem plebes excitabant, quod tolerabat Dorotheus episc. testis (an. 520), LXIII, 481 .
 EPIPHANIUS, Constantinop. patriarcha. Joanni successit, concilio Chalcedon firmiter adhaesit adversus Eutychianos: ipsum papa Hormisdas delegavit ut episcopos dissidentes reconciliaret dum haeresi renuntiarent. LXIII, 494. Obiit an. 535.
 EPIPHANIUS, diaconus Catanensis Ecclesiae in Sicilia, an 787., munus Cubuclesii id est Oratoris ipsi commissum est in concilio VIII generali et Nicaeno II, cujus conclusiones concinnat. CXXIX, 379 et passim.
@@ -974,7 +973,7 @@ ERINGIUS, seu potius ERWIGIUS post Wambam callide obtinuit Gothorum regnum: nova
 ERKEMBALDUS, Argentinens. episc. A puero humanioribus litteris imbutus est; ad episcopat. promotus est an. 965; ipse postea 17 episcopos consecravit, inter quos Hatto et Rupertus. Elogium a Joanne XIII papa meruit, obiit an. 391. De eo supersunt, Suspirium Erkembaldi, epigrammata et leges municipales civitatis Argentin., CXXXVII, 581 .
 
 
-[0442] {#pl.218.0442}
+[442] {#pl.218.442}
 ERLEFRIDUS, abbas S. Bertini. Quasdam emit terras Saroadslusta nuncupatas in pagis Noviomensi et Vermandensio a quodam Darmundo, an. 709. CXXZVI, 1199.
 ERMANRICUS, Augiensis monachus qui et Ermenricus dicitur Walatridi Strabonis discipulus; post cujus mortem librum scripsit de grammatica et breve opusc. de inceptione Augiensis coenobii, an 850. CXVI, 23
 ERMENFRIDUS, vide supra ERICUS.
@@ -998,7 +997,7 @@ ETHELWOLDUS (S.), episcopus Vintoniae suae patriae. Sub S. Dunstano Glastoniae e
 EUCHERIUS (S.). Lugdunensis episc. Ex nobili natus prosapia, post acceptam accuratam educationem primum Gallam uxorem duxit; in insulam Leronem juxta Lirinum se recepit cum liberis et uxore ubi anachoreta vixit, filios edocens, dulce cum amicis litterarum commercium agens. Sanctimonia celebris ad episcopatum Lugdunensem evectus est. Obiit an. 454. Epistolas et opuscula reliquit, L, 686.
 
 
-[0443] {#pl.218.0443}
+[443] {#pl.218.443}
 EUCLIDES, illustris mathematicus quem diu cum alio Megarensi philosopho promiscue habuerunt scriptores. Arithmeticam geometriamque docuit in Alexandria sub Ptolemaeo Lagi filio, an. 320 ante Christ. Elementa scripsit in duos libros quos habes e Graeco-Latine translatos apud Boetium, LXIII, 1307 .
 EUDOXIA LICINIA, primum Valentiniani III uxor et deinde ipsius Maximi qui hunc interfecerat; postea in manus Genserici Wandalorum regis se commisit qui apud se captivam retinuit. Saec. V vixit. De ea exstat apud S. Leonem epistola Graeco Latina ad Theodosium imperat. LIV, 861 .
 EUGENIUS (S.) Carthaginensis episc. Gente Afer electus est a sua Ecclesia cum consensu Hunerici Vandalorum regis; ab annis 24 Arianorum malitia vacans erat haec sedes. Luculentam fidei professionem, regi obtulit quae ad silentium hos redegit haereticos, tamen postea ab eodem rege in Tripolitanum relegatus est et haeretico episcopo commissus qui eum excruciaret. Albigensem civitatem Galliarum asportatus, obiit an. 485. De eo exstat epistola ad cives suos de custodienda fide catholica, LVIII, 767.
@@ -1015,7 +1014,7 @@ EUSEBIUS (S.) papa. Juxta Tillemontium eodem anno 310 obiit quo creatus est S. P
 EUSEBIUS PAMPHILUS, episcopus Caesareensis in Palaestina. E celeberrimis Ecclesiae episcopis sed multarum turbarum causa fuit. De eo exstat Constantini imperatoris Vita. Obiit an. 338, VIII, 9 .
 
 
-[0444] {#pl.218.0444}
+[444] {#pl.218.444}
 EUSEBIUS, THEOGNIUS, THEODORUS, BERYNTHUS et alii Orientis episcopi qui in Antiocheno concilio Marcellum Ancyranum damnaverant ad Julium papam scribunt et ipsum accusant eo quod in communionem eumdem Marcellum receperat a se depositum, sed eos refellit Julius et increpat in rescripto et ad Athanasii partes ut redeant hortatur, circa 341, VIII, 977 .
 EUSEBIUS (S.), episcopus Vercellensis. Natione Sardus fuit; primum Ecclesiae Romanae lector; postea episcopus factus est; ipse primus monasticam vitam cum clericali professione conjunxit apud occidentales. Aliquanto tempore exsul exstitit ab Ecclesia sua; synodum Alexand. sub S. Athanasio adiit. Denique ad suos reversus obiit circa 370. Codices Evangeliorum accurate collegit, et transcribi curavit. De eo exstant tres epistolae, XII, 9.
 EUSEBIUS, Mediolanensis episc. Legatis Leonis papae ex Oriente reversis, concilium Mediolani cum episcopis provinciae celebravit circa an. 452 in quo damnatae fuerunt haereses contra Domini Incarnationem, quibus tunc agitabatur orientalis Ecclesia. Hujus concilii acta per epistolam synodicam S. Leoni significavit, LIV, 945 .
@@ -1035,7 +1034,7 @@ EUSTOCHIUS, Ecclesiae Romanae sacerdos. Vitam transtulit sanctae Pelagiae, scrip
 EUTHERIUS Tyanensis episc. Nestorii dioecesis suffraganeus eum in haeresim secutus est. Depositioni Cyrilli et Memnonis subscripsit; Ephesino concilio seu potius latrocinio cum Nestorii fautoribus adfuit. Exstant de eo fragmenta sermonum adversus S. Cyrillum, XLVIII, 1085 ; L, 593 .
 
 
-[0445] {#pl.218.0445}
+[445] {#pl.218.445}
 EUTRANDUS, Toletanus subdiaconus, postea Ticinensis diaconus ut videtur, a patria exsul et a Mauris vexatus; Chronicon Dextri quod in Fuldensi monasterio repererat transcripsit et ad an. usque 630 perduxit et illud exinde usque ad Regismundum Eliberitanum et suum episcopum persecutus est, circa an. 960, LXXX, 633 .
 EUTROPIUS (S.) episcopus, antea abbas fuit monasterii de cujus nomine silent historici, in Hispania natus est V saeculo. De eo duae exstant epistolae a sancto Isidoro Hispalensi laudatae, una ad Licinianum, altera ad Petrum Hurbicensem episc., LXXX, 9.
 EUTROPIUS, presb. Longobard. Exeunte IX saeculo florebat. De eo nihil traditur nisi quod auctor sit libelli de juribus ac privilegiis imperatorum Romanorum in imperio Romano, CXXIX, 961.
@@ -1057,7 +1056,7 @@ EZELO, Cluniacensis monachus, paulo post Hugonis abbatis obitum Vitam hujus sanc
 F
 
 
-[0446] {#pl.218.0446}
+[446] {#pl.218.446}
 FABIANUS (S.), pap. et mart. natione Romanus, S. Anteri in locum suffectus est. Plurimas exstruxit ecclesias et oratoria in variis Romae coemeteriis; episcopos ordinavit quos misit in Gallias: martyr obiit in Decii persecutione an. 250. Exstant decreta falso ei attributa. CXXX, 151 .
 FACUNDUS, Hermianensis episc. In Bysacena Africae provincia, post Basilii consulatum claruit, Justiniano aug. De eo meminit Cassiodorus, quem haereticorum destructorem nuncupat; scripsit lib. XII pro defensione trium capitulorum, unum adv. Marcionem et epistolam de fide catholica. (An. 547.) LXXVII, 520 .
 FALCO, clericus, partem haereditatis donavit Dominico abbati S. Bartholomaei pro ecclesia S. Georgii. (absque anni mentione, inter diplom. Longob.). LXXXVII, 1441 .
@@ -1081,7 +1080,7 @@ FELIX I. (S.), papa et martyr. Patria Romanus, S. Dionysio successit an. 269. Su
 FELIX Aptungitanus in Africa episcopus; ipse Caecilianum ordinavit episcopum Carthag. Postea accusatus est tradidisse sacras Scripturas dum flagraret persecutio. Quomodo autem sese purgaverit vide ejus acta. (an. 305.) VIII, 715 .
 
 
-[0447] {#pl.218.0447}
+[447] {#pl.218.447}
 FELIX II (S.), papa. Natione Romanus, ab Arianis suffectus est in locum exsulantis et relegati Liberii. Sed mox ipse adversus Arianos saeviit excommunicando Constantium, Ursacium, Valentem et ipsorum asseclas et sic ex schismatico legitimus Ecclesiae universalis pontifex haberi coepit et ob eminentes virtutes inter sanctos ascribi. Obiit an. 365. Supersunt de eo epistolae et decreta. XIII, 9.
 FELIX III (S.), papa. Natione Romanus, Felicis exinde presbyteri filius, an. 483 summus factus est Pontifex; anathematizavit impium Zenonem et ejus errores. Obiit an. 492. De eo exstant epistolae et decreta. LVIII, 890 .
 FELIX IV papa. Natione Samnis, ad sedem Romanae Ecclesiae pervenit, favente Theodorico Gothorum rege, an. 526, et papae Joanni I successit. Obiit an. 530. Tres illi tribuuntur epistolae, sed duae priores apocryphae videntur. LXV, 9 .
@@ -1105,7 +1104,7 @@ FIRMILIANUS, episc. Caesareae Cappadociae. Floruit III saec. Coaevus S. Cypriani
 FIRMINUS. Vide CYPRIANUS.
 
 
-[0448] {#pl.218.0448}
+[448] {#pl.218.448}
 FLAVIANUS (S), archiepisc. et patr. Constantinop. Eutychetem anathematizavit Conciliabulo Ephesino in quo impius Dioscorus Alexand. eum ita plagis et ictibus contudit ut triduo postea obierit an. 449, LIV, 723 , 743 .
 FLODOARDUS sive FRODOARDUS, canonicus Rhemensis, Sparnaco oppido ad Matronam, vulgo dicto Epernay, natus est anno 894. Floruit sub regibus Ludovico Transmarino et Lothario. Historiam Rhemensem contexuit, non pauca carmina tradidit, annales et alia opuscula. Obiit an. 966, CXXXV. 9 .
 FLODOINUS quaedam dedit praedia in rivulo Hesepesita episcopo Hildigrim in Germania (saec. IX), XCIX, 813 .
@@ -1127,7 +1126,7 @@ FORMOSUS pap. Origine Ostiensis, vir religione et morum integritate conspicuus, 
 FORTUNATUS (Venantius Honorius), Pictaviensis episc. Tarvisini in Italia natus, Ravennae educatus est. In scientiis et liberalibus artibus peritus factus in Gallias venit ut sancti Martini tumulum inviseret. Mox Pictavum adiit, ubi in clerum susceptus postea episcopus electus est an. 599. Obiit an. 609. De eo supersunt plurimae vitae sanctorum, Miscellanea et versus non spernendi, LXXXVIII, 19
 
 
-[0449] {#pl.218.0449}
+[449] {#pl.218.449}
 FORTUNATUS, Lucensis presb. et filius ejus aeque presb. sua donant praedia monasterio S. Petri Lucensis quo uterque recesserat, cum consensu, tum episcopi sui Telesperiani, tum Walperti ducis an. 713, LXXXVIII, 1351.
 FRANCISCUS A PUTEO, Carthusiensis ord. prior generalis. Circa 1514 florebat; vitam conscripsit S. Patris Benedicti, quam haud multo post Petrus Blomenvenna Carthusiae Coloniensis alumnus multo auctiorem fecit, CLII, 18 , 491 .
 FRANCISCUS CAMENUS. Vide CAMENUS.
@@ -1151,7 +1150,7 @@ FRIDERICUS, Salisburgensis archiepisc. Plurimas direxit epistolas ad Rudolphum G
 FRIDRICUS, Hildibertus et Alperctus dono tradunt ecclesiis S. Salvatoris, S. Mariae et S. Petri, in pago Ripoariorum et in loco Verithina nuncupato super Ruru fluvio, terras quasdam, an. 819. Ludovico Pio imperante, XCIX, 804 .
 
 
-[0450] {#pl.218.0450}
+[450] {#pl.218.450}
 FRIGULUS, cujus scriptis seu verbis saepe utitur Smaragdus, omnino incertus est, adeo ut quidam num exstiterit in dubium revocent. Quae quamvis ita sint, ex verborum contextu referendus est ad tempora quae obscura et inculta fuere, CII, 1119 .
 FROGERIUS BARBA, multa dedit Fontis Ebraldi monasterio, ad sustentationem duarum ejus filiarum, quae monasticam ibidem vitam erant amplexae saeculo XII ineunte, CLXII, 1115 .
 FROLLANDUS, Silvanectensis episc. Electus est an. 1043. Concilio Rhemensi a Leone papa IX habito interfuit. Obiit an. 1065: De eo exstat epistola ad Berengarium, CXLIII, 1370.
@@ -1173,7 +1172,7 @@ FULCO, abbas Corbeiensis, cognomine Magnus, forte propter animi firmitatem quam 
 FULCO IV, Andegavensis comes, pugnavit adv. Guillelmum Aquitanum et fratrem suum Gaufridum quem captivum tenuit quandiu vixit. Uxor ejus Bertrada a Philippo Francor. rege rapta est. De eo exstat diploma pro ecclesia S. Mauricii Andegavensis an. 1096. Obiit an. 1109, CLV, 479 .
 
 
-[0451] {#pl.218.0451}
+[451] {#pl.218.451}
 FULCO, Hierosolymae rex III, antea Andegavensis comes, vicit Anglorum regem: in Palaestinam profectus, successit Balduino II. Obiit an. 1142. De eo plura exstant diplomata, CLV, 1123.
 FULCOIUS, subdiaconus celeberrimus poeta XI saec. Bellovaci e nobili prosapia ortus est. In schola Rhemensi sub illustri Hermanno litteris studuit et poesim praesertim coluit. Factus subdiaconus noluit ad altiores gradus evehi ne libertatem amitteret. Obiit an. 1083, relinquens innumera carmina quae ejus animi fecunditatem demonstrant, sed in quibus patet ignorantia et contemptus regularum poeticae, CL, 1551.
 FULCOIUS FESSARDUS, cum unam e filiabus Deo vovisset, monasterio Fontis Ebraldi dono concessit terram in Borno sitam quatuor bobus arantibus sufficientem, ineunte XII saec., CLXIII, 1115 .
@@ -1193,7 +1192,7 @@ Ad an. 554, ut merito vult biographus (Michaud editore), non autem ad 650 repone
 GALO, Parisiensis episc. Bellovaci e nobili familia natus est; primum discipulus et successor fuit Ivonis Carnotensis in abbatia S. Quintini; eum in Poloniam legatum misit Paschalis II, ad quosdam abusus reformandos; unde reversus Fulconi successor datus est in episcopatu Paris. Obiit an. 1116. Ex illo exstat epistola ad Lambertum Atrebat. et diploma, CLXII, 722 .
 
 
-[0452] {#pl.218.0452}
+[452] {#pl.218.452}
 GALTERIUS SAVEYR, Meldensis episc. Bomero successit, an. 1052; consecrationi Philippi regis interfuit; obiit an. 1082. De eo datur epistola ad Bartholomaeum Turon. episc., CXLVII, 1214.
 GALTERIUS qui se cancellarium dicit, etsi promiscue sumatur cum alio Galterio Tarvannensi canonico, a quo tamen differre constat ex styli diversitate. Verba quaedam Gallum esse testantur; bella Antiochena narravit, quorum ipse oculatus testis fuit. An. 1119, CLV, 993.
 GALTERIUS, Caesareae dominus, Eustachii Granerii filius, canonicis S. Sepulcri dedit casalem quemdam et terras adjacentes quae tum crucibus tum petris in terram defixis limitabantur, an. 1145, CLV, 1169.
@@ -1218,7 +1217,7 @@ GAUFREDUS FULCHREDUS. Vide FULCHREDUS.
 GAUFREDUS MALATERRA, monachus ord. S. Bened. gente Normannus in Apuliam se contulit. Historiam siculam scripsit. an. 1099, CXLIX, 1087 .
 
 
-[0453] {#pl.218.0453}
+[453] {#pl.218.453}
 GAUFREDUS, Normanniae dux et Andegavensis comes Plantageneta dictus, obiit an. 1151. De eo exstant epistolae nonnullae ad Sugerium, CLXXXVI, 1351
 GAUFREDUS, Burdegalensis archiepisc.; exstat ad Sugerium epistola, CLXXXVI, 1359 , 1369 .
 GAUFRIDUS, miles et Hugonis Cluniac. abb. frater, ecclesiam de Marciniaco huic dono contulit et ejus monasterio in Augustodunensi pago, an. 1080, CLIX, 969 .
@@ -1242,7 +1241,7 @@ GEBHARDUS, archiepisc. Salisburg., floruit XI saec. Episcopus factus totus fuit 
 GEBUINUS, archiepisc. Lugdun. Hugonis III comitis Divionens. filius, antea Lingonensis archidiaconus. Obiit an. 1082. De eo exstat epistola ad Rodulfum Turonensem CXLVII, 1210.
 
 
-[0454] {#pl.218.0454}
+[454] {#pl.218.454}
 GELASIUS I (S.) pap. Natione Afer, ex Valerio patre ortus, Felici II successit a. 492. Sub ejus pontificatu primo apparuerunt Romae sectatores Manichaei quos mox deportari jussit; et eorum libros ante fores basilicae S. Mariae comburi. Ex eo pontifice exstant epistolae et de creta. Obiit an. 495, LIX, 9.
 GELASIUS II pap., antea Joannes dictus. Patria Campanus, e genere nobili natus, in monasterio Casinensi sub Oderisio abbate bonis litteris et moribus fuit enutritus. Paschalis II eum cardinalem diaconum instituit titulo S. Mariae. Roma expulsus ab Henrico imperatore, in Galliam se recepit, et an. 1119 in monasterio Cluniac. obiit. De eo exstant epistolae et privilegia, CXLIII, 474 .
 GEMMULUS, diaconus apostolicae sedis sub Zacharia pap ad S. Bonifacium episc. Mogunt. scripsit, illi exponens quidquid fecisset propter eum et quomodo damnatus fuerit impius Aldbertus, LXXXIX, 753 .
@@ -1264,7 +1263,7 @@ GERFRIDUS, episcopus et quidam Frithuardus concambium tractant inter se an. 835,
 GEROHUS (Ven.), Reichersperg. praepositus ordinis canonic. reg. S. Augustini, antea Scholarum Augustae magister; tempore floruit Chunradi Salzburg. episcopi: obiit a. 1169. Librum scripsit de Gloria et honore Filii hominis, librum epistolarem ad Innocent. II, Tractatus adversus Simoniacos, expositionem libri Psalmorum, etc., CXCIII, 480 .
 
 
-[0455] {#pl.218.0455}
+[455] {#pl.218.455}
 GERMANUS et JOANNES episcopi, BLANDUS presb. FELIX et DIOSCORUS diaconi, a papa Hormisda legati missi sunt in Orientem ob turbas a schismaticis et Eutychianis concitas. Ipsi per epistolam suggesserunt quid egerint, nomina impiorum Acacii, Anastasii et Zenonis a diptychis esse erasa nec jam in sacris recitata, multos quoque episcopos ad fidem orthodoxam redire, etc., an. 519, LXIII, 445 et passim.
 GERMANUS (S.), Parisiensis episc., Augustoduni natus est a claris parentibus; a S. Agrippino diaconus et presbyter factus est; ita vitae sanctimonia et miraculorum potentia claruit ut Eusebio in sede episcopali Parisiensi omnium voto suffectus sit. Obiit an. 576. Illius exstant epistola ad reginam Brunichildem, privilegium, brevis expositio antiquae Gallicanae Ecclesiae, LXXII, 54.
 GERMINIUS, Sirmiensis electus est episcop. loco Photini qui propter haeresim damnatus fuerat et postea depositus in synodo Mediol. an. 347 ad 349. Ille autem ad Arianos declinavit cum Valente et Ursacio, a quibus specie tantum discessit, ut videtur ex epistolis quibus fidei professionem praestat circa an. 365, X, 717, 719; XIII, 575 .
@@ -1282,7 +1281,7 @@ GILBERTUS FOLIOT, Londinensis episc. Eximius ille vir primum Glocestriae monaste
 GILDAS, Sapiens dictus, gente Britannus, Hildulfum magistrum habuit, ordinibus initiatus monasterium Bannochorense ingressus est. Librum quem intitulavit Querulum scripsit, in quo excidii Britanniae causas evolvit et maxime clerum increpat. Obiit circa an. 570, CLXIX, 328 .
 
 
-[0456] {#pl.218.0456}
+[456] {#pl.218.456}
 GILDUINUS, vicecomes Carnot. et uxor ejus Emmelina consuetudines (census quoddam genus) concedunt monasterio S. Petri Carnot. an. 1046, CIV, 301.
 GILDUINUS, abbas S. Victoris Paris., se Guillelmo de Campellis socium adjunxit cui postea suffectus est et abbas primus dictus est. Duas ejus habemus epistolas. Obiit an. 1155, CXCVI, 1366.
 GILDUINUS, monasterii Aquicinensis abbas; quo munere sponte dimisso in solitudine quietem quaesivit, et cum iterum expeteretur a monachis, et ab ipso Lamberto episcopo, ut excusatum illum haberent propter corporis varias infirmitates scripsit, XII ineunte saec., CLXII, 688 .
@@ -1305,7 +1304,7 @@ GISLEBERTUS, monachus ordinis Eremitarum, floruit XII saec.; scripsit ad Petrum 
 GISLUINUS quidam partem haereditatis dedit ecclesiae S. Salvatoris quae constructa fuit in pago Riporum, quae donatio recepta est in monasterio Werthinensi absque anni mentione, saec. IX, XCIX, 816 .
 
 
-[0457] {#pl.218.0457}
+[457] {#pl.218.457}
 GISULFUS II, Langobardorum dux, Grimoaldi II filius, ducatu quo privatus fuerat ab avunculo potitus est an. 742, multa dona peregit monasterio Cassinensi an. 768. LXXXVII, 1392 .
 GLABER RODULFUS, vide RODULFUS.
 GLIRIGEOTI, ducissa, cum Guido de Bonavalle unum e suis, Joannem de Alludia convincere vellet de homicidio, ad Theobaldum comitem Blesensem et fratrem suum confugit et ut interveniat deprecatur, an. 1200, CCVII, 476 .
@@ -1328,7 +1327,7 @@ GODEFRIDUS, monachus Claraevall. circa 1256. Ab abbate suo Stephano in Italiam m
 GODEHARDUS (S.), episc. Hildesheim. In villa Bittenbach in dioecesi Pataviensi, a Christianis parentibus natus est. Anno aetatis suae 30 monachus factus est, inde ad episcopatum electus est. Obiit an. 1038. Scripsit epistolas et Chronicon Hildesheimense, CXLI, 1159.
 
 
-[0458] {#pl.218.0458}
+[458] {#pl.218.458}
 GODESCALKUS, de cujus vita et origine plane silent historici, saec. XI, floruit. Sequentias varias scripsit, CXLI, 1324 .
 GODESCHALKUS, auctor Chronici tum episcoporum, tum abbatum Leodiensium. Videtur fuisse monachus Gemblacensis, ut Anselmus et ipse Sigebertus, et floruisse ineunte saeculo XIII, CLX. 627 .
 GOFFRIDUS MARTELLUS, Andegavensis comes, monasterium S. Trinitatis Vindocinensis fundavit et sub tutela sua servavit an., 1150, CLVII, 35 .
@@ -1354,7 +1353,7 @@ GRATIANUS de Clusio, monachus S. Felicis Bononiensis ord. S. Ben. Vir eruditione
 GRATIANUS, subdiaconus Romanus et papae notarius Alexandri III, saec. XII florebat; a quo duplex exstat epistola de morte beati Thomae Cantuar., CXC, 985 .
 
 
-[0459] {#pl.218.0459}
+[459] {#pl.218.459}
 GRATUS, episc. Carthag. Schismaticorum animum continuit et plurimos adduxit ut Ecclesiae potestati obedirent, legibus Constantini fretus, an. 349, Concilio praefuit Carthag. et canones adversus Donatistas decrevit, VIII, 774 .
 GREGORIUS (S.). Turon. episc. Claris ex parentibus, Celtico Galliarum tractu in Arvernia natus est, apud S. Gallum Claromontanum episc. et ejus patruum educatus est; deinde in manus venit piissimi viri Aviti; ita crevit illius eruditionis et sanctitatis fama ut ad sedem Turonensem evectus sit. Historiam ecclesiasticam Francorum conscripsit et vitas veterum Galliae apostolorum. Obiit an. 595, LXXI, 9 .
 GREGORIUS I (S.) papa, Magnus merito dictus, Ecclesiae doctor, Natione Romanus, Gordiani et Silviae filius, de spectabili senatorum familia. Primum monachus factus est, demum pontifex creatus, an. 590. Ad fidem adduxit Britannos et Gottos ex Arianismo retraxit. Ex illo habemus libros Moralium in Job, Pastoralem, et innumeras epistolas quae tot varii videntur tractatus. Obiit an. 604, LXXV-LXXIX.
@@ -1375,7 +1374,7 @@ GRIM (Eduardus) monachus Cantuar. Primus Thomae ab exsilio redeunti obviam fuit 
 GRIMALDUS, Sangallensis abbas. De eo pauca tradunt historici; saeculo IX vixit, librum scripsit sacramentorum, et epistolam ad Regimbertum scholae magistrum in monasterio S. Galli, CXXI, 796 .
 
 
-[0460] {#pl.218.0460}
+[460] {#pl.218.460}
 GRIMAUDUS de Montibus et ejus fratres Pippinus, Rainaldus, Berengarius et Goffridus cum possiderent eclusam in Gaina sitam, contradicente Hersendi Fontis Ebraldi abbatissa, quam ipsa domui suae concesserat ad preces Petri Pictaviensis huic terrae renuntiaverunt in utilitatem ejusdem monasterii, Ludovic. VI super Francos regnante, CLXII, 1103 .
 GRIMLAICUS, sacerdos et, ut videtur, monachus IX saec. Regulam instituit pro reclusis, id est, pro S. viris qui ob perfectioris vitae amorem se libere in cella subterranea et undique murata includebant, CIII, 573.
 GRIMOALDUS, Pippini senioris filius et successor in palatii magisterio sub Sigeberto II; quo defuncto, filium Childebertum in regnum constituere tentavit, sed Clodovaeo II cedere coactus est. Obiit an. 656. Exstat de eo charta qua villam Germiniacam dedit monasteriis Stabulensi et Malmundariensi an. 650, LXXXVII, 325 .
@@ -1397,7 +1396,7 @@ GUDELINA, regina, Theodati uxor post Amalasunthae mortem. Plures scripsit episto
 GUDINUS, Luxoviens, ut videtur, monachus, de cujus vita et anno nihil constat. Carminis auctor est cui titulus Gudini Planctus super morte Constantii monachi, CLI, 636.
 
 
-[0461] {#pl.218.0461}
+[461] {#pl.218.461}
 GUENILO, Senonensis episc. De eo nihil ad nos traditum est, nisi quod duas epistolas scripserit, unam fidelibus suae dioecesis, qua ipsis commendat quemdam peregrinum, alteram ad Nicolaum pap. an. 860, CXIX, 581 , 608 .
 GUENRICUS, Trevirensis scholasticus qui XI saec. floruit. Ad pap. Nicolaum II scripsit sub nomine S. Ulrici, de sacerdotum nuptiis, CXLIII, 1361 .
 GUERRICUS (B.), Igniacens. abbas. Primum canonicus Tornac. et scholae magister, inde monachus Cisterciensis et S. Bernardi discipulus, demum factus abbas Igniac. in dioecesi Remensi, sermones multos reliquit et nonnullas spirituales epistolas. Obiit an. 1157, CLXXXVIII, 983.
@@ -1421,7 +1420,7 @@ GUIDO, archiepisc. Senonensis. Ad papam Gregorium VII scribit ut purgetur Laudun
 GUIDO de Sauz et uxor ejus Elisabeth fundaverunt ecclesiam collegiatam de Sauz an. 1197, CLXXXV, 1437 , 1438 .
 
 
-[0462] {#pl.218.0462}
+[462] {#pl.218.462}
 GUIDO, Alverniae comes, apud Innocent. III pro fratre suo intercedit, qui, etsi Claromontanus episc., se turbis conjunxerat Coterellorum et Basclorum, cum quibus incendia et vastationes ubique exercebat et in terris etiam fratris sui an. 1198, CCXIV, 460 .
 GUIDO, Pontivorum comes, apud Abbatisvillam videre sperans Ludovicum principem regis filium, instat apud Lambertum Atrebat. episc. ut secum veniat et veniam illius non neget. Vixit XII saec., CLXII, 664 .
 GUIDO, Claraevallensis abbas, postea Praenestinus episc. et cardinalis, demum archiepiscopus Remensis factus est. Floruit ab an. 1190 ad 1210. De eo plures chartae surpersunt, CLXXXV, 1415 ; CLXXXIX, 1447 .
@@ -1443,7 +1442,7 @@ GUILLELMUS, de Birontio et uxor ejus Alpaidis multa donaverunt Roberto de Arbris
 GUILLELMUS de Mausiaco, regis senescalcus, Hierosolymam profecturus ad Sugerium scripsit, quem amicum vocat circa an. 1147 CLXXXVI, 1357 .
 
 
-[0463] {#pl.218.0463}
+[463] {#pl.218.463}
 GUILLELMUS, Guarescous de Cowleng, monasterio Claraevall. donavit quidquid habebat in Petrecinii finagio, absque ulla restrictione an. 1147, CLXXXV. 989 .
 GUILLELMUS S. Theodorici abbas juxta Rhemos factus est an. 1120; sed in gratiam S. Bernardi amici sui in coenobium Igniacense ingressus est: obiit an. 1153. Multa eximia scripta reliquit. CLXXX, 185 .
 Vide insuper CLXXXIV, 365 , CLXXXV, 221 , 225 .
@@ -1465,7 +1464,7 @@ GUNDWINUS et ADELBOLDUS, Hildigrim episc. praedia quaedam vendiderunt an. 784, r
 GUNTHARDUS et ALTIWINUS. Altfrido episc. vendiderunt quidquid habebant de Silva Witerowald pro libris tribus: quod actum est in Werthinensi monasterio an. 848, XCIX, 813 .
 
 
-[0464] {#pl.218.0464}
+[464] {#pl.218.464}
 GUNTHARIUS, episc. Coloniensis, Ambitione abreptus in causa Lotharii regis Lotharingiae et Thietbergae uxoris ejus legitimae Nicolai papae sententiam impugnavit, unde depositus est et excommunicatus ille praevaricator Ecclesiae praesul, qui postea poenitens in Italia obiit an. 1073. De eo exstant diabolica advers. Nicolaum pap. capitula, et retractatio data Adriano II. CXXI, 378 .
 GUNTHERUS, Cisterciensis monachus et poeta primum scholasticus, postea monachus in Basileensi monasterio circa 1200. De eo exstant liber sive tractatus de oratione, jejunio et Eleemosyna et poema de rebus et gestis imperat. Frederici, CCXII, 95.
 GUNZO, diaconus Novariensis et grammaticus. Nihil de hujus vita certi constat. De eo nonnullae exstant epistolae. CXXXVI, 1279 .
@@ -1491,7 +1490,7 @@ HAWARDUS, partem proprietatis quam habebat ad Tegarendorf per manum Armimari cog
 HAYMO, Halberstatensis episc. Natione Teuto, Alcuini primum discipulus, deinde Rabani Mauri, qui eum amicum habuit. Ex monacho Fuldensi factus tertius abbas Hersfeldensis, et demum Halberstat. episc., obiit a. 813. Ex illo habemus commentaria biblica, homilias et Miscellanea, CXVI-CXVIII.
 
 
-[0465] {#pl.218.0465}
+[465] {#pl.218.465}
 HAYMO de Marmania, monasterio Fonteneti in quod ingressurus erat et cujus Willelmus abbas erat, prius quamdam donavit terram juxta Saigniacum sitam (absque anni nota). Idem praedium dedit pro fundatione abbatiae Septem Fontium ord. Cisterc. an. 1156, CLXXXV, 1462 , 1479 .
 HAYMO de Asyreio, major communiae Divionensis testatur dominum Milonem de Fontanis burgensem Divionensem, et Joannem ejus filium vendidisse et tradidisse Alaidi Burgundiae ducissae domum et tenementum quod habebant apud Divionem supra ripam Susionis an. 1237, CLXXXV, 1456 .
 HEBERNUS, archiepisc Turon. Floruit medio saec. IX; prius abbas fuit Majoris Monasterii. Scripsit historiam miraculorum S. Martini post corporis ejusdem translationem, CXXIX, 1035.
@@ -1513,7 +1512,7 @@ HENRICUS, Berngeri filius, bona quaedam tradidit Ecclesiae S. Salvatoris in pago
 HENRICUS I, Othonis filius, Conrado I imperatori successit; Danos, Slavos, Hungaros etc. devicit, varia diplomata et constitutiones emisit. Obiit an. 936, XCVIII, 609 , 625 .
 
 
-[0466] {#pl.218.0466}
+[466] {#pl.218.466}
 HENRICUS, Parmensis episc., XI saec. floruit. De ejus vita nihil nobis constat. Sermonem scripsit de Domini Paschate, CXXXIX, 1530 .
 HENRICUS II (S.) Augustus, Germaniae imperat., natus ex Henrico duce an. 972, imper. proclamatus an. 1002, et an. 1024 defunctus est. Ex illo supersunt leges, constitutiones et diplomata ecclesiastica, CXL, 9 .
 HENRICUS III, Germaniae imp., Conradi II frater et successor, papae Gregorio VI restitit, cum Bohemis et Hungaris bellum gessit. Obiit an. 1056. Quaedam de eo exstant diplomata, CXLII, 33 ; CLIX, 931 ; CL.
@@ -1534,7 +1533,7 @@ HENRICUS, monachus Stabulensis, qui Romam missus fuerat ut a S. Pontifice confir
 HENRICUS, Namurcensis comes. Cum causam quamdam haberet cum Virdunensi archidiacono, Eugenio papae scripsit se paratum esse ea servare quae Treviris in curia papae ordinata fuerant, timens ne ipse et res suae interdicto subjicerentur, an. 1148, CLXXX, 1622.
 
 
-[0467] {#pl.218.0467}
+[467] {#pl.218.467}
 HENRICUS, Ludovici regis frater et Claraevallensis monachus factus, cum in episcopum Belvac. expeteretur, Sugerio scripsit, eum hortans ut alius eligeretur, circa 1148 (vide infra Henricus ad an. 1175) CLXXXVI, 1374 .
 HENRICUS, archiepisc. Mogunt. Wibaldo Corbeiensi abbati rationem reddit eorum quae gesserat in Erfordiensi concilio 1149, CLXXXIX, 1214 ; CXCVII, 156 .
 HENRICUS. Mindensis episcopus, olim S. Mauritii abbas ad Wibaldum abbat. Corbeiens. scripsit an. 1149, quem consulit de lite quae dividebat episcopos Paderbornensem et Monasteriensem, CLXXXIX, 1219 et passim.
@@ -1557,7 +1556,7 @@ Vide insuper CXC, 395 et passim; CC, 1383 ; CCVII, 1160 .
 HENRICUS Septimellensis, poeta. Ex Etruria oriundus et e pago Florentino, claruit exeunte XII saec. Genus suum fatetur ipse agreste esse et tenue; litteris operam dedit Boloniae; adeo pauper fuisse proditur ut cum papyrus ipsi deesset versus suos in veteri pellicio describere cogeretur; poeta pro aetate celebris fuit. De eo exstat mirum carmen elegiacum De diversitate fortunae, CCIV, 841.
 
 
-[0468] {#pl.218.0468}
+[468] {#pl.218.468}
 HENRICUS Croylandiae, in Anglia abbas. Ineunte saec. XIII florebat. Epistolam ad Stephanum Cantuar. archiep. misit super vita D. Thomae Cantuar., CXC, 257 .
 HENRICUS, Wintoniensis episc. et apostolicae sedis legatus, XII saec. vixit. Priori et conventui S. Mariae Wigorniensis queritur quod nondum miserint S. Petri denarium, cum alii omnes jam solverint, et interdictionem ab officiis minatur, nisi inter quindecim dies haec solverim, CXC, 1041 .
 HENRICUS de Bevez, sedis incertae episcopus exeunte XII saec floruit; S. Hildegardis Montis S. Roberti abbatissae preces et litteras postulat, CXCVII, 180 .
@@ -1583,7 +1582,7 @@ HERIBERTUS de Campania et ejus uxor Megesinda cum filiis simul tradunt partem bo
 HERIBERTUS, Eichstettensis episc., de quo pauca novimus, episcopus consecratus est an. 1021, et 21 annis rexit suam Ecclesiam: obiit an. 1042. Ejus exstant hymni. CXLI, 1370 .
 
 
-[0469] {#pl.218.0469}
+[469] {#pl.218.469}
 HERIBERTUS, monachus, ut videtur, Petragoricensis, epistolam scripsit quam et ad omnes christianos direxit, ipsis denuntians quosdam haereticos qui hanc Galliarum partem infestabant an. 1150, CLXXXI, 1721.
 HERICUS, Antissiodor. monachus, ord. S. Bened., IX saec. floruit. Scripsit Vitam S. Germani Antissiodor. metrice scriptam regi Carolo Crasso dicatam, CXXIX, 1130.
 HERIGERUS seu HARIGERUS, Lobiensis abbas, ordinis S. Bened. Gesta scripsit episcoporum Tungrensium, Traject. et Leodien. et insuper Vitas S. Berlindis. sanctorum Landoaldi et Ursmari abbatum (an. 1007), CXXXV, 955.
@@ -1606,7 +1605,7 @@ HERVEUS de Sombernone dominus, et ejus frater GAUTERIUS, multa dona fecerunt mon
 HERVINUS, coenobii Steinwaldensis abbas, descripsit varia S. Bernardi miracula quorum testis fuerat oculatus, aut saltem coaevus, saec. XII, CLXXXV, 870 .
 
 
-[0470] {#pl.218.0470}
+[470] {#pl.218.470}
 HESSO, scholasticus qui de pace inter Calixtum II pap. et Henricum V imperat. inita commentariolum scripsit cujus ipse testis oculatus fuit. (an. 1122) CLXIII, 1081 .
 HESYCHIUS, Salonitanus in Dalmatia episc. quasdam D. Augustino posuit quaestiones de fine saec., quibus respondit S. Doctor, an. 419. XXXIII, 901 .
 HETERIUS, Uxamensis episcopus. Antea monachus in quodam Asturiae monasterio simul cum Beato Hispano presbyt., adversus Felicem et Elipandum litteris et sermonibus catholicam veritatem viriliter docuit, (An. 790.) De eo habemus epistolas et sermones qui zelum et pietatem redolent, XCVI, 848 .
@@ -1625,7 +1624,7 @@ HILARIUS, natione Anglus, et Abaelardi discipulus, una cum Berengario floruit. C
 HILDEBERTUS (ven.), Turon. archiep., piis sed mediocris patrimonii parentibus ortus, e Laverdini castro in territorio Vendocinensi an 1057. A puero disciplinis et bonis artibus traditus est sub Berengario magistro; deinde Cluniac. monachus factus est et postmodum episc. Cenoman. Demum ad sedem translatus Turon. an. 1107, obiit an 1135. De eo exstant epistolae, carmina, sermones, opera biographica, moralia et exegetica, CLXXI, 9.
 
 
-[0471] {#pl.218.0471}
+[471] {#pl.218.471}
 HILDEBRANDUS. Vide GREGORIUS VII.
 HILDEBRANDUS Junior, XII saec. floruit. De ejus vita nihil traditum est a biographis. Genuinus auctor est opusculi cui titulus: Libellus de contemplatione, et commentariorum in Matthaeum quae Gregorio VII tribuuntur, eo quod nomen primo Hildebrandi habuerit, an. 1150, CLXXXI, 1691 .
 HILDEFONSUS (S.), Toletanus episc. Ex nobili genere ortus est Toleti, et Eugenii praedecessoris sui nepos, sub Isidoro Hispalensi litteris studuit. Inde vitam monasticam amplexus est, et ordines suscepit, demum avunculi defuncti in locum suffectus est. Obiit an. 669. Plurima scripsit, praecipue de virginitate et cultu B. Mariae Virginis, XCVI, 329 .
@@ -1647,7 +1646,7 @@ HIPPOLYTUS (S.), Portus Romani episc., exsul missus est cum S. Maximo abbate, mu
 HIRPINGUS quidam, a B. Ludgero accepto pretio vineam vendidit in ripa fluvii Melembach sitam an. 803, Carolo Magno imper., XCIX, 801 .
 
 
-[0472] {#pl.218.0472}
+[472] {#pl.218.472}
 HISIMO, Ambroniacensis abbas, cum disceptaret cum domno Petro Cluniac. abbate super locum de Prins, rem detulit, arbitrio D. Hiliarii abbatis S. Justi, an. 1132.
 HLUDWINUS, quidam partem haereditatis suae monasterio Werthinensi et B. Ludgero abbati donavit, an. 793, XCIX, 797 .
 HOELI D' HA, totius Walliae princeps regnavit saec. X. Leges quaedam de eo exstant et ecclesiasticae constitutiones; obiit circ. an. 940, CXXXVIII, 471 .
@@ -1673,7 +1672,7 @@ HUGO monasterio Hohenaugiensi bona quaedam donavit quae a patre Bleono tenebat i
 HUGO CAPETUS, Francorum rex, primus stirpis suae, Hugonis Magni filius, defuncto Ludovico V proclamatus est an. 987, et sequenti an. Robertum filium suum coronari jussit. Obiit an. 996. De eo exstat diploma an. 994 a Roberto subscriptum, CXLI, 945 .
 
 
-[0473] {#pl.218.0473}
+[473] {#pl.218.473}
 HUGO, Lingon. episcopus. Britoglii (Breteuil), in Bellovaci finibus natus, et antea Carnotensis episc. A pio rege Roberto ad episcop. evectus an. 1031. Depositus est an. 1049, ob flagitiosae vitae crimina. Poenitentia ductus in monasterio obiit an. 1051. Ex eo superest tractatus de corpore et sanguine Christi adv. Berengarium, CXLII, 1322 .
 HUGO, Vesuntinus archiepisc., chartam scripsit qua multa dabat ad restaurationem capituli S. Stephani quam confirmavit papa Leo IX an. 1049. Ossa SS. martyrum, Ferrioli et Ferrucii e quodam monasterio ad metropolitanam ecclesiam S. Joannis contulit, ut fert alia ejusdem charta. Obiit an. 1055, LXXX, 421 , 426
 HUGO, Vicecomes Nivernensis, manumittit servum Letaldum et ejus uxorem Amalbergam et Ranulfum fratrem in gratiam S. Petri monasterii Carnot. an. 1061, CLV, 315 .
@@ -1694,7 +1693,7 @@ HUGO, Campaniae comes et Theobaldi comitis filius multa dona contulit monasterio
 HUGO, de S. Maria, Floriac. monachus ordin. S. Benedicti, scientia et pietate claruit. Ex illo supersunt opera historica. Tractatus de regia potestate et sacerdotali dignitate, Epistola ad Ivonem et Vita S. Sacerdotis Lemovic. episcopi. Obiit an. 1119, CLXIII, 975 .
 
 
-[0474] {#pl.218.0474}
+[474] {#pl.218.474}
 HUGO, Cluniac. monachus, qui a S. abbate ejusdem nominis conversus fuerat, in monasterium ingressus est, et postea presbyt. ordinatus. S. Hugonis abbatis Vitam conscripsit saec. XII ineunte (an. 1120), CLIX, 917 .
 HUGO de Cleriis, de quo perpauca didicimus, miles fuit Andegavensis et a comite Fulcone V legatus ad regem Ludovicum. De eo habetur commentariolus de majoratu et senescalcia Franciae, an. 1120, CLXIII, 1034.
 HUGO de Ribodimonte. De eo pauca tradunt biographi. Epistolam scripsit ad quemdam Graphionem Andegavens., de natura et origine animae in qua se prodit vere philosophum simul ac theologum, an, 1125, CLXXVI, 834 .
@@ -1715,7 +1714,7 @@ HUGO de Villa et ejus uxor Heldiardis dederant abbatiae Claraevallensi quidquid 
 HUGO Ambianensis, archiepisc. Rothomagensis, forte Ambianensis dictus eo quod e stirpe fuerit comitum Ambianensium. Primum vitam monasticam Cluniaci professus est, an. 1115. Prior S. Martialis Lemovicensis factus, deinde S. Pancratii in Anglia abbas, unde assumptus est in archiepisc. Rothomag., an. 1129. Obiit an. 1164. De eo exstant epistolae et libri III adversus haereticos sui temporis, CXCII, 1111 . Vide insuper CLXXIX, 670 ; CLXXXVI, 1399 , 1430 .
 
 
-[0475] {#pl.218.0475}
+[475] {#pl.218.475}
 HUGO, Caesareae Palaestinae Dominus et uxor ejus Isabel, canonicis S. Sepulcri concessere casalem Fessiculi ex omni parte liberum et limitibus circumscriptum an. 1166, CLV, 1238.
 HUGO, Pictavinus monachus, Guillelmi Vizeliac. notarius XII saec., an. 1167 floruit. Jussu Pontii abbatis Historiam scripsit Vizeliac. monasterii, CXCIX, 1562.
 HUGO ETHERIANUS e Tuscia oriundus, in aulam Manuelis imper. etsi commoratus esset, Latinorum partes tamen est amplexus in dissensionibus quae illos a Graecis dividebant. Opus composuit ut demonstraret Spiritum S. a Patre Filioque procedere, et alium librum de origine et natura animae. Obiit circa an. 1170, CCII, 165 .
@@ -1737,7 +1736,7 @@ HUGO, Rigensis episc., cum Milone legatione apostolica functus est in bello sacr
 HUGO, Cyprorum rex, patri suo Aymerico successit an. 1205. Privilegium immunitatis concessit Ecclesiae de Lacridon in Cypro et ad canonicos S. Sepulcri pertinenti. Obiit an. 1210, CLV, 1253.
 
 
-[0476] {#pl.218.0476}
+[476] {#pl.218.476}
 HUGO, Lingonens. episc. testatur Guidonem Lingon. et Antissiod. canonicum Bernardi de Spissia domini filium, concessisse ecclesiae et fratribus Fonteneti quidquid habebat in Marmunnia an. 1220, CLXXXV, 1469 .
 HUGO, monasterii S. Sequani abbas, et Joannes de Saulz, decanus dioecesis Lingon., testantur Guillermum de Monte Acuto dominum de Maclaein domicellum concessisse fratribus de Buxeria ord. Claraevall. dimidium modium bladi annuatim solvendum an. 1255, CLXXXV, 1428 .
 HUGO IV, Burgundiae dux et Odonis III filius et successor. In Palaestinam profectus est cum S. Ludovico, Francorum rege, unde reversus obiit an. 1272. Notam facit conventionem inter Blancam Herverti de Sombernone viduam ad fratres de Buxeria factam de dimidio modio bladi quotannis dando et ad sustentandas quinque familias mancipiorum. Idem confirmavit dona quaedam a Joan. Montisbarri monasterio Fonteneti facta, CLXXXV, 1427 , 1474 .
@@ -1761,7 +1760,7 @@ IDA, de Montibus comitissa, calumniis impetita et timens ne ferretur excommunica
 IDATIUS, episc. Aquaeflaviensis Lemicae in urbe provinciae Gallaeciae natus est an. 388, ad episcopalem dignitatem evectus est an. 427. Legatus deputatus est ad Aetium Romanorum ducem an. 431. De eo exstat Chronicon, et consulum descriptio. Obiit an. 450, LI, 870 .
 
 
-[0477] {#pl.218.0477}
+[477] {#pl.218.477}
 IDATIUS, Barcinon. episc. De eo paucissima referunt biographi. Supersunt ejus duae epistolae; altera ad S. Julianum Toletanum, altera ad episc. Narbon., cui simul mittebat librum prognosticorum S. Juliani, an. 690, XCVI, 845 .
 IGINIUS (S.), pap. et mart., S. Telesphoro successit. Sub eo papa Romam adierunt Valentinus et Cerdo, impias docentes blasphemias, quos ille S. Pontifex viriliter impugnavit. Obiit an. 143. Supposititia quaedam ei tribuuntur decreta apud Isidor. Mercat., CXXX, 107 .
 IMBERTUS, monachus Grandimont. De eo nihil scimus nisi quod socius fuerit Guillelmi Dandinae in translatione reliquiarum S. Ursulae e dioec. Coloniensi in ecclesiam Grandimont., an. 1174, CCIV, 1221 .
@@ -1783,7 +1782,7 @@ ISAIAS (S.), Syrus abbas IV saeculi, quaedam scripsit quae exstant inter verba s
 ISARNUS, Tolosanus episc. Commisit Hugoni V Cluniacensi abbati et Hunaldo Moisiac. ecclesiam S. Saturnini in Tolosana urbe (absque an. mentione), CLIX, 982.
 
 
-[0478] {#pl.218.0478}
+[478] {#pl.218.478}
 ISEMBERTUS, Pictav. presb., epistolam scripsit ad episcop. Andegavensem qua excusationem affert ne ad solemnitatem dedicationis cui invitatus erat adeat, an. incert., CXLI, 270 .
 ISIDORUS (S.); Hispalensis episcopus. Nobili prosapia natus an. 570 Carthagine Nova ex Severiano hujus urbis praefecto et SS. Leandri et Fulgentii fratre; restaurator fuit ecclesiasticae disciplinae in Hispaniis, auctor et caput omnium conciliorum quibus praefuit; obiit an. 638. Multa opera reliquit tum dogmatica, tum moralia, tum miscellanea, LXXXI-LXXXIV.
 ISIDORUS MERCATOR seu Peccator. Auctor ille qui et Pseudo-Isidorus dicitur eo quod cum S. Isidoro promiscue olim sumptus est. Multa spuria et supposititia dedit, an. incert., CXXX, 9 .
@@ -1806,7 +1805,7 @@ JEREMIAS, archiepisc. Senon. Primum S. Richerii monachus, inde abbas S. Columbae
 JESSE, Ambian. episc. De ejus ortu, gente et familia nihil traditur; electus est a. 798. Concilio Parisiensi interfuit a. 829. Paulo post depositus est, eo quod adhaesisset rebellioni Lotharii adversus patrem. Redintegratus iterum coactus est Lotharium sequi in Italiam, ubi defunctus est an. 836. De eo exstat tractatus de baptismo, CV, 780 .
 
 
-[0479] {#pl.218.0479}
+[479] {#pl.218.479}
 JOANNES, episc. et patriarch. Hierosol. cum S. Epiphanio, olim propter presb. cujusdam ordinationem rem habuit, sed cum ille ut ipsum excusatum haberet scripsisset, inter eos pax facta est et ad ipsum Epiphanium rescripsit, Origenistas condemnans, circa an. 410, XXII, 769 .
 JOANNES CASSIANUS. Vide CASSIANUS.
 JOANNES, Antiochenus episc. Se adjunxerat episcopis qui Nestorium excommunicaverant et adhaeserant Maximiani ordinationi, circa an. 433, L, 591.
@@ -1829,7 +1828,7 @@ JOANNES, Constantinopolit. patriarcha, cum aliis quibusdam episc., instigante Ba
 JOANNES DAMASCENUS, (S.), presb. Sermone Graecus, natione vero Syrus, a quodam monacho Cosma Damiano nomine a Saracenis in captivitatem deducto edoctus est; deinde ejus provinciae califae minister fuit, quo dimisso munere, ad S. Sabae monasterium se contulit prope Hierosolymam in quo obiit an. 760. De eo exstant plura scripta inter quae notanda est Vita BB. Barlaam et Josaphat Indorum regis, LXXIII, 443.
 
 
-[0480] {#pl.218.0480}
+[480] {#pl.218.480}
 JOANNES, diaconus Constantinopol. et cancellar., adfuit concilio Nicaeno II oecumenic. Refutationem redegit adv. Monothelitas qui Christianos incusare solebant, an. 787, CXXIX, 375 .
 JOANNES (Aurelius Flavius), vir illustris Paulo Alvaro Cordub. familiaris, ad quem plures epistolas misit. Saec. IX an. 860 floruit in Hispania, CXXI, 420 .
 JOANNES SCOTUS, vide SCOTUS Erigena.
@@ -1851,7 +1850,7 @@ JOANNES XIX pap. Ex nobili domo Tusculanorum comitum ortus et Benedicti VIII, pr
 JOANNES de Garlandia, grammaticus, poeta, natione Anglus. Vita nos latet. De eo exstant opus Synonymorum, et quaedam fragmenta metrica de aequivocis, de Ecclesiae mysteriis et de orthographia. Vixit circa an. 1040, CL, 1375 .
 
 
-[0481] {#pl.218.0481}
+[481] {#pl.218.481}
 JOANNES, Sabin. episc. et cardinalis a Leone papa IX electus est. Romano concillo adfuit sub Nicolao II. E vivis decessit a. 1059. Ex eo exstat querimonia contra monachos Farfenses a. 1051, CXLIII, 907.
 JOANNES GUALBERTUS (S.). Vide GUALBERTUS.
 JOANNES LIPRANDUS, B. Petri Damiani discipulus et post eum prior Fontis Avellani constitutus ac demum Eugubinus episcopus factus Vitam conscripsit sancti magistri sui Damiani, circa 1078, CXLIV, 89 , 113 .
@@ -1875,7 +1874,7 @@ JOANNES CIRITTA, Tharaucanus abbas in Hispania. Miles sub Alphonso VI rege, adve
 JOANNES, diaconus Romanus, qui Junior dicitur ut ab alio celebri scriptore qui sub Joanne VIII floruit distinguatur, canonicus erat basilicae Salvatoris Lateran. Scripsit ad Alexandrum III pap. de Ecclesia Romana an. 1149. CXCIV, 1541 .
 
 
-[0482] {#pl.218.0482}
+[482] {#pl.218.482}
 JOANNES, Portarum monachus Carthusianus se fratrem carne et spiritu dicit Stephani ejusdem monasterii monachi. De eo exstant quinque epistolae spirituales, tum Stephano de Chalmeto fratri suo, tum Nepoti Bernardo ejusdem ordinis. Saec. XII floruit, CLIII, 899 .
 JOANNES PATRICII et ejus uxor Bruna duo casalia quae possidebant in Syria commutaverunt cum canonicis S. Sepulcri contra duo alia in eadem regione sub Fulcone rege. Saec. XII, CLV, 1214 .
 JOANNES GOTHMANNUS et ejus uxor Amandala, terram quamdam quam Jerosolymae possidebant vendiderunt canonicis S. Sepulcri: quod actum est a. 1161 sub rege Balduino, CLV, 1200.
@@ -1898,7 +1897,7 @@ JOANNES, prior S. Swithini Winton. Ad Alanum prior. Cantuar. epistolam de spirit
 JOANNES, Neapolitanus, Ecclesiae Romanae cardinalis presbyt. ad titulum SS. Joannis et Pauli, illustrem exsulem archiepiscopum Cantuariensem solatur, saec. XII, CXC, 988 .
 
 
-[0483] {#pl.218.0483}
+[483] {#pl.218.483}
 JOANNES DE CECCANO, militum de Calatrava magister, Romanae Ecclesiae juramentum praestat de tuendis et conservandis regalibus S. Petri, an. 1201, CCXVII, 286 .
 JOANNES, abbas S. Genovefae Parisiensis, de consensu totius conventus, de quibusdam convenit cum Odone Parisiensi episc. super ecclesiis S. Genovefae in Parisiis an. 1202, CCXIV, 1187 .
 JOANNES DE CASEMATE qui legatus missus fuerat in Bosniae regnum ab Innocentio III papa; hunc monet de donatione Sibiliae uxoris potestatis Constantinopolit. Deinde proponit ut novos creet episcopatus, an. 1203, CCXV, 153 .
@@ -1922,7 +1921,7 @@ JOCERANNUS, Lingonensis episc. Initio XII saec. floruit. De Bernardo Claraevalle
 JONAS Elnonensis abbas, SS. Columbani, Attalae et Eustasii discipulus fuit. Juxta quosdam Hibernus sive Scotus, juxta alios Italus Bobiensis seu Livinensis fuit. Vitam conscripsit SS. Columbani et Eustasii abbat. et librum de miraculis S. Joannis Reomensis, an. 670 floruit, LXXXVII, 1010 .
 
 
-[0484] {#pl.218.0484}
+[484] {#pl.218.484}
 JONAS, Aurelianensis episcopus et Theodulfi successor, concilio Paris. interfuit an. 827. Illius cum laude meminit Lupus Ferrariensis abbas; obiit an. 843. De eo exstant libri tres de institutione laicali, et opusculum de regia institutione, CVI, 118 .
 JONAS, canonicus S. Victoris Parisiensis missus es Caesaris Burgum. qui locus ipsi cum minus placuisse ad S. Victorem revocari postulat apud Ervisium hujus abbatiae priorem circa 1170, CXCVI, 1388 .
 JORDANUS DE LORON, Lemovicensis episc. Vir de nobili prosapia ortus, S Leonardi praepositus, Girardo successit in sede Lemovic. an. 1024. Electus est in conventu S. Leonardi praepositus, habito apud S. Julianum a prudentissimo Aquitaniae duce Guillelmo. Obiit an. 1052. De eo exstant epistolae, diplomata et acta concilii II Lemovicens., CXLII. 1347 .
@@ -1944,7 +1943,7 @@ JUSTINIANUS, vir i lustris et Justini imperatoris legatus, narrat quid actum sit
 JUSTINIANUS, Justini imper nepos et successor, quosdam rebelles et praecipue Hypathium necari jussit; eo regnante, victoriis c' aruerunt Narses et Belisarius. Leges et constitutiones expurgavit et meliori ordine digessit, unde nomen ejus ferunt variae juris Romani partes nempe Codex, Digestum, Instituta et Novellae. Obiit an. 565, LXIII, 430 et passim LXVI, 14 passim, LXXX, 30 passim.
 
 
-[0485] {#pl.218.0485}
+[485] {#pl.218.485}
 JUSTINIANUS II, Orientis imperator, Constantino Pogonato patri successit; propter nimiam saevitiam expulsus est, nasusque ipsi exsecatus fuit; sed post annos decem, exsilio reversus, iterum in thronum restitutus est, et cum majori saevierit rigore, seditione facta trucidatus est jussu Philippici Bardanis qui in ejus locum est suffectus. De eo exstant nonnullae epistolae. Obiit an. 711, XCVI, 42 .
 JUSTINUS, Senior dictus, primum ovium pastor in Thracia ejus patria, deinde in bello tum Isaurico tum Persico tanta virtute se gessit ut, an. 518, Anastasio Aug. defuncto imperator proclamatus sit. Ipse catholicos episcopos suis restituit sedibus, Arianos autem expulit, invito Theodorico Gothorum rege. Obiit 527. De eo exstant epistolae, CXIII, 426 et passim.
 JUSTUS (S.), Urgellensis episc. in Hispania, floruit VI saec. Concilio Toletano interfuit. De eo exstat explanatio mystica in Cantica cantic. Salomonis, an 540, LXVII, 962
@@ -1969,7 +1968,7 @@ LAMBERTUS, Ansberti filius, Girvardo cuidam militi alodum vendidit 23 solidis nu
 LAMBERTUS a Legia seu Leodio, monachus S. Mahiae monasterii Treviris, floruit ab an. 1038 ad 1047. Auctor est libelli De inventione corporis et de miraculis S. Matthiae, CLIV, 1279 .
 
 
-[0486] {#pl.218.0486}
+[486] {#pl.218.486}
 LAMBERTUS, Hersfeldensis abbas, e Schafnaburgo ortus, presbyter ordinatus est ab archiepisc. Moguntino Lupoldo. Quando obierit non constat (an. 1077). De eo exstant annales, CXLVI, 1027 .
 LAMBERTUS, abbas monasterii S. Nicolai de Turri ord. Cisterc. fratres suos monet de transitu B. Patris Brunonis, et postulat ut ejus depositio in martyrologio fratrum inscribatur et perpetua memoria recolatur, an. 1101, CLII, 590 , 600 .
 LAMBERTUS, abbas monasterii Pultariensis ad Sequanam ord. Carthusiensis. Patrem Brunonem sibi quondam fuisse magistrum profitetur in litteralis doctrinae scientia et in eruditione catholicae conversationis. Die anniversaria obitus S. Patris ipse et monachi canticis spiritualibus et eleemosynis vacabant. Exstat de eo epistola ad Albericum abbatem., an. 1110, floruit, CLII, 568 ; CVI, 398.
@@ -1990,7 +1989,7 @@ LAURENTIUS, diaconus Pisanus, patria Veronensis claruit an. 1115 sub Petro II ar
 LAURENTIUS Westinensis monasterii abbas ad venerab. Ervisium S. Victoris Parisiensis priorem misit epistolam qua ei commendat Joannem sui prioris cognatum qui scholas regendas quaerebat, an. 1170, CXCV, 1385; CC, 1452 .
 
 
-[0487] {#pl.218.0487}
+[487] {#pl.218.487}
 LAURENTIUS de Leodio, de quo pauca narrantur, XII saec. floruit. Monasticam professionem amplexus est in coenobio S. Laurentii Leodiens. Litteris peritus historiam scripsit gestorum episcoporum Virdunens. quam duxit ad an. 1114, CCIV, 915.
 LEANDER (S.), Hispalensis archiepisc. Gente Hispanus ex familia Carthag. post diuturnam vitae monasticae professionem creatus est archiepisc., sed an. 584 in exsilium missus est a Leuvigildo Gothorum rege: obiit an. 595. Regulam scripsit seu librum De institutione virginum et mundi contemptu. 2. Homiliam in laudem Ecclesiae, LXXII, 870.
 LEBDRUDIS de Gisna vidua, proprietates quas possidebat in pago Bolonens. et in loco Gisna nuncupato ad monasterium Sithivense dono contulit an. 807, CXXXVI, 1218 .
@@ -2009,7 +2008,7 @@ LEO, Atinensis episc. Vir eruditione et divinarum Litterarum notione insignis ab
 LEO VIII antipapa, antea proloscriniarius, in locum Joannis XII depositi dolose est suffectus an. 963 in Romana synodo; sed Joannes XII anno sequente rediens eum fugavit et usurpatam dignitatem dimittere coegit. Demum Joanne defuncto iterum sedem obtinuit usque ad an. 965 quo obiit. De eo exstant privilegia quaedam et constitutiones, CXXXIV, 990.
 
 
-[0488] {#pl.218.0488}
+[488] {#pl.218.488}
 LEO, abbas et legatus Gerberti seu Silvestri II papae, in Gallias missus est ut concilio Mosomensi adesset, epistolamque mandavit ad reges Hugonem et Robertum, qui Arnulfi depositionem obtinuerant in quadam synodo absque sedis Romanae consilio, sed epistola uti acta concilii Mosomensis supposititium opus est, an. 995, CXXXIX, 337.
 LEO Marsicanus dictus a loco nativitatis, sed et notus sub cognomine Ostiensis, juvenis ingressus in monasterium Cassinense et a Desiderio abbate susceptus enutritus et educatus fuit; pietate et scientia adeo profecit ut decanus et bibliothecarius factus sit, et postea cardinalis et episc. Ostiensis creatus a Paschali II pap. Ex eo exstat historia seu chronicon monasterii Casinensis aliaque nonnulla scripta quae hodie adhuc desiderantur, obiit an. 1115, CLXXIII, 439.
 LEO, Armenorum rex, qui a Coelestino pap. et Henrico VI imperat. obtinuit ut rex vocaretur propter victorias in Turcas. Obiit an. 1219. De eo exstat epistola ad Innocentium III qua eum monet de pace reconciliata ipsum inter et Templarios, CCXV, 187 .
@@ -2029,7 +2028,7 @@ LETGARDIS, nobilissima comitissa, domum regalem de Grescico, et aliam de Fontini
 LEUTHERICUS, Senon. archiepisc., tempore sancti Fulberti Carnot. floruit circa an. 1026. De eo exstat epistola ad clericos Parisiens. de poenis quas suus ferebat episcopus, CXLI, 246 .
 
 
-[0489] {#pl.218.0489}
+[489] {#pl.218.489}
 LIBERATUS, Carthaginensis diaconus, unus de Africanis trium capitulorum defensoribus an. 556. Libellum scripsit de haeresibus Nestoriana et Eutychiana quo nos docet quinam fuerint illi haeresiarchae et ipsorum asseclae, LXVIII, 964 .
 LIBERIUS (S.) papa. Natione Romanus, pro fide asserenda multos suscepit labores, in exsilio compulsus nonnisi post tres annos reversus est. Obiit an. 366. Quidam voluere hunc papam subscripsisse verba quae haeresim redolent, sed haec esse spuria et falsa comprobatur. De eo exstant epistolae et decreta, VIII, 1331 .
 LIBERIUS qui Liberatus et Libertus a nonnullis dicitur, poeta fuit V saec. Sed non minus incertus est atque ille Belisarius de quo dantur versus; quidam putant hos unum et eumdem esse auctorem qui vario dabatur nomine. Coaevus fuit Sedulio ut et Asterius de quo nonnulli exstant versus, XIX, 502 , 784 .
@@ -2050,7 +2049,7 @@ LONGINIANUS, paganus philosophus ipsi D. Augustino familiaris, a quo interrogatu
 LOTHARIUS I, imperator, Ludovici Pii filius et successor. Patri rebellis postea cum fratribus regni causa bellum gessit; victus Fonteneti praelio a Carolo fratre an., 841, nomen tantum retinuit imperatoris. Obiit an. 855. De eo exstant diplomata XCVII, 371 ; CXXXVIII, 523 ; CXXI, 371 .
 
 
-[0490] {#pl.218.0490}
+[490] {#pl.218.490}
 LOTHARIUS II, Ludovici Ultramarini regis filius et successor, bellum egit in Germaniam et ipse paulo post ab hostibus in ipsa urbe Lutetia impugnatus est. Obiit an. 986. De eo varia exstant diplomata, CXXXVII, 779 ; CXXXVIII, 544, etc.
 LOTHARIUS II, Germaniae imperator, comitis Gebhardi filius, Henrico V successit, partes Innocentii II papae defendit contra Petrum Leonis. Romae coronatus est an. 1133; obiit an., 1137. De eo habentur diplomata, CLXXIX, 47 , 668 .
 LUCAS, diaconus Legionensis, postea Tudensis episc. Dum esset canonicus regularis S. Augustini in regio coenobio Legionensi, S. Isidori, librum scripsit De miraculis sancti Martini ineunte saec. XIII, an. 1201, CCVIII, 9 .
@@ -2072,7 +2071,7 @@ LUDOVICUS IV, Francorum rex Caroli Simplicis filius, Rudulfo successit; cum Rich
 LUDOVICUS, Landgravius Thuringiae, acceptis litteris a Vulramo, Numburg. episc. quibus eum hortabatur ut partes Romani pontificis desereret et partes sequeretur imperatoris Henrici, has tradidit refutandas Venerabili Stephano Herando Alberstatensi episcopo an. 1110, CLIX, 985
 
 
-[0491] {#pl.218.0491}
+[491] {#pl.218.491}
 LUDOVICUS VII Junior dictus, Francorum rex, Ludovici VI filius et successor. De eo plures exstant epistolae et diplomata. Obiit an. 1180, CXC, 1055 ; CXCIX, 374 .
 LUDOVICUS, primogenitus Philippi Francorum regis, significavit regi Hierosolymae quod comes Theobaldus in causam trahi non debet de terra patris sui, donec impleverit 21 annos. Circa an. 1214, CCXVI, 975 .
 LUDOVICUS IX (S.), Francorum rex, Ludovici VIII, et Blancae Castellae filius, vassallos regni continuit. Albigenses haereticos armis dejecit; omnibus paratis, in Palaestinam profectus est et praeclaras victorias retulit; sed in altera expeditione infelici exitu obiit an. 1270. De eo exstant scripta quaedam. CLV, 1281 .
@@ -2096,7 +2095,7 @@ MACROBIUS, Hipponensis episc. donatista; ipse est cui scripsit D. August. ne que
 MADALGARDA donatrix. Vide HIDDO.
 
 
-[0492] {#pl.218.0492}
+[492] {#pl.218.492}
 MAGINGOZ, presb., qui et videtur fuisse praepositus monasterii cujusdam puellarum, modo consulitur a S. Lullo de Christianorum matrimonio, modo ipse S. Lullum consulit de optione novae abbatissae pro suo monasterio, circa an. 755, XCVI, 824 , 825 .
 MAGISTER, anonymus auctor solo hoc cognomine notus, eo quod quodlibet operis sui opus incipit his verbis: Regula Magistri ad monachos. Ut videtur monachus fuit, et quidem Gallus; utitur enim frequenter verbis huic nationi propriis, saec. VII, LXXXVIII, 943 .
 MAGNES, presb. Hierosolymit. qui et Macarius dicitur, III saeculo an. 280, floruit. Libros V responsionum scripsit adversus Theostenem ethnicum, quorum exstat tantummodo fragmentum de Eucharistia, V, 343.
@@ -2118,7 +2117,7 @@ MAPPINIUS,' Rhemensis episc. Nonnisi pauca novimus de eo. Electus est episc. an.
 MARBODUS, Redonensis episc. Apud Andegavum natus circa 1035, pietate nituit et scientia, praepositus et magister primum factus est Andegavensium scholarum; deinde ab ipso Urbano pap. II in concilio Turon. episcopus creatus Rhedonensis. Obiit an. 1128. De eo exstant epistolae, diplomata, Vitae et praesertim carmina, CLXXI, 1457.
 
 
-[0493] {#pl.218.0493}
+[493] {#pl.218.493}
 MARCELLINUS, tribunus et notarius in Africa. Scripturarum vir studiosissimus, S. Augustino charus fuit. Volusianus eum saepe adiit. Marcellinus collationi Carthaginensi interfuit ut cognitor et notarius, in multis locis ab Augustino laudatur, sed eum proditionis invidi calumniati sunt apud imperat. Cum fratre Apringio comprehensus paulo post trucidatus est a Marino successore an. 413, XXXIII, 514 .
 MARCELLINUS (S.), papa. Natione Romanus, sancto Caio successit. Ferunt terrore perterritum in persecutione Diocletiani idolis sacrificasse, postea autem poenitentia vehementer ductum ad tyrannum rediisse et viriliter fidem professum esse et morte gloriosa culpam cedemisse an. 304. Duae ex eo supersunt epistolae, VI, 9; VII, 1085 .
 MARCELLINUS, presbyt. IV floruit saec. an. 368. De eo nihil tradiderunt historici. Librum De fide obtulit Valentiniano et Arcadio imperat., XIII, 29.
@@ -2139,7 +2138,7 @@ MARIA, Humberti de Molenvilla filia, dona confirmavit quae olim concesserat pa e
 MARIA de Monte S. Joannis, domina Salionis, vidua Jacobi domini Salionis in partibus transmarinis defuncti, 12 minas bladi, partim consiliginis, partim tremisagii ad mensuram de Sauz solvere promisit ecclesiae B. Mariae, ea conditione ut canonici singulis diebus missam unam celebrarent pro defuncto marito, exceptis diebus festivis et Dominicis an. 1249, CLXXXV, 1439 .
 
 
-[0494] {#pl.218.0494}
+[494] {#pl.218.494}
 MARIANUS, presb. et archimandrita cum caeteris Ecclesiae Orientalis archimandritis, libellum scripsit ad papam Agapetum adversus impium Anthimum qui sedem Trapezontinam reliquerat ut Constantinopolitanam invaderet, quod reipsa patravit auxilio perversae mulieris Theodorae Justiniani conjugis. Deposuit autem hunc ipse Agapetus, et Mennam in suum locum suffecit an. 536, LXVI, 49 .
 MARIANUS SCOTUS. Vide SCOTUS.
 MABINUS I pap., Joanni II pap. successit an. 882 temporibus Caroli III et Basilii imperatoris. Obiit an. 884. De eo exstant epistolae ad monachos S. Aegidii et privilegia, CXXVI, 966.
@@ -2160,7 +2159,7 @@ MATHILDIS, comitissa, floruit ab. an. 1046 ad 1115. De ea habemus nonnulla diplo
 MATHILDIS, comitissa de Grinione, confirmavit omnia dona patris sui Raymundi fratribus Fontenetensibus an. 1196. Ipsa autem dedit eidem monasterio vineam quam ab Erardo emerat in parochia Sagniaci sitam, per aliam chartam ejusdem anni, CLXXXV, 1470 , 1471 .
 
 
-[0495] {#pl.218.0495}
+[495] {#pl.218.495}
 MATHILDIS, Anglorum regina, Henrici I uxor, epistolas scripsit ad sanctum Anselmum Cantuar. archiep. XII. saec., CLIX, 239, 240.
 MATHILDIS, imperatrix et Henrici II Anglorum regis mater. Conciliandi causa Henricum filium cum S. Thoma Cantuar. papae scripsit epistolam qua memorat querimonias filii sui de eo et hortatur, ut causam suam plane evolvat archidiacono Laurentio quem ad eum miserat, saec. XII. CXC, 1054 .
 MATTHAEUS, cardinalis episc. Albanensis. Nobili genere natus, primum monachus in Rhemensi provincia, deinde prior Cluniac., ab Honorio II episcopus Albanensis factus est et cardinalis an. 1125. Pietate et doctrina clarus, cum D. Bernardo auxilio fuit ad firmandam S. Petri cathedram; obiit an. 1139. De eo exstant nonnullae epistolae et diplomata. CLXXIII, 1261 .
@@ -2182,7 +2181,7 @@ MAXIMUS (S.), Taurinensis episc. Hujus patria, annus et gesta nos latent; V saec
 MAXIMUS (S.), abbas et confessor Constantinopolit. floruit VII saec. Multa sustinuit a Monothelitis quos debellaverat scriptis. Obiit an. 662. Hujus Librum ambiguorum latine transtulit Scotus Erigena, CXXII, 1193 .
 
 
-[0496] {#pl.218.0496}
+[496] {#pl.218.496}
 MAXIMUS, Caesaraugustanus episc. De eo mentio fit apud S. Isidorum; claruit medio circiter VII saec. Multa scripta reliquit inter quae notandum compendium historiae regum Gothorum. Multis conciliis in Hispania celebratis interfuit: obiit an. 644, LXXX, 610 .
 MECTHILDIS (Beata), monasterii Elpediani ordinis S. Benedicti in Saxonia monialis, et S. Gertrudis abbatissae comes, librum conscripsit De gratia spirituali et laudes D. Bernardi Claraevall. celebravit, an. 1334, CLXXXV 638 .
 MEFFRIDUS, prior monasterii Eberbacensis. Floruit exeunte XII saec.; S. Hildegardi scripsit ejus flagitans preces et epistolam, CXCVII, 259 .
@@ -2204,7 +2203,7 @@ MILO, monachus S. Amandi ad fluvium Elnonem in Belgio, in dioecesi Tornacensi or
 MILO, Crispinus, ex nobili Crispinorum prosapia ortus, monachus et cantor factus est abbatiae Beccensis. B. Lanfranci vitam litteris mandavit necnon et quorumdam abbatum ejusdem monasterii. Coaevus fuit Lanfranco et floruit circa 1089, CL, 19 , 713 .
 
 
-[0497] {#pl.218.0497}
+[497] {#pl.218.497}
 MILO, primum monachus S. Albini Andegay., postea cardinalis sub papa Paschali II, cujus elogium metrice scripsit, floruit XII saec., an. 1118, CLXIII, 27 .
 MILO, Barri comes, monasterium puellarum Juliaci fundavit an. 1145, quod regendum commisit Guidoni Molismensi abbati, ex consensu Joseranni tunc episcopi Lingonensis, CLXXXV, 1408 .
 MILO, Mediolanensis archipresb. quamdam iniit conventionem cum Osmundo S. Mariae Parisiensiscanonico et Aymerico S. Dionysii monacho, an. 1164, CC, 907 .
@@ -2231,7 +2230,7 @@ NECTARIUS, paganus vir et inter suos illust is in gratiam patriae suae Calamensi
 NEMESIANUS, DATIVUS, FELIX et VICTOR, episcopi et confessores Africani, varia propter fidem tormenta patientes, litteris respondent D. Cypriani et ejus vinculis compatiuntur, an. 258, IV, 420 .
 
 
-[0498] {#pl.218.0498}
+[498] {#pl.218.498}
 NESTORIUS, primum monachus Syria ortus sub Theodosio Juniore ad sedem Constantinopolit. pervenit; mox adversus mysterium Incarnationis cum praedicare incepisset denuntiatus est et damnatus plurimis in conciliis et in Thebaide quo relegatus fuerat misere obiit, circa 440. Quaedam de eo scripta exstant apud Marium Mercatorem. XLVIII, 757 , 898, L, 43 , 432 , 499 ,
 NICEPHORUS (S.) Constantinopol. patriarcha cultum S. Imaginum asseruit adversus imp. Leonem Armenum a quo vexatus et e sede ejectus, in monasterio S. Theodori quod ipse fundaverat se recepit. Obiit an. 828. Multa opera Graeco sermone tradidit. De eo exstat apud sanctum Leonem III pap. epistola Graeco-Latine scripta. CII, 1057 .
 NICETAS (S.), Aquileiensis episc. De eo neque familia, neque gens, neque annus certo constant. Ad S. Leonem scripsit super quibusdam quaestionibus quibus locum dederant Attilae depopulationes. Ex ejus scriptis sola epistola haec superfuit. Saec. VI, LII, 837.
@@ -2252,7 +2251,7 @@ NICOLAUS, Aquileiensis patriarcha. De eo exstat charta in qua describuntur caere
 NICOLAUS de Villalta per testamentum manumisit servum quemdam Leonardum et ipsi ut et filiis plenam donavit libertatem, id est jus testandi, vendendi, obligandi, donandi, emendi, recipiendi, contrahendi, etc. Quae charta descripta est apud Aquil. an. 1351, XCIX, 659 .
 
 
-[0499] {#pl.218.0499}
+[499] {#pl.218.499}
 NICOSTRATUS, diaconus confessor. Vide MOYSES.
 NITHARDUS, quem vulgo tradunt biographi abbatem S. Richarii, natus est ex Angelberto et Bertha Caroli Magni filia; merito tamen Benedictini auctores Historiae litterariae Gallicae censent hunc monachum nequaquam fuisse sed militem, et obiisse tempore quo Normanni irruerunt in Galliam. De eo exstant libri IV: De dissensionibus filiorum Ludovici Pii imperat., an. 859, CVI, 36 .
 NIVARDUS, Rhemensis episc. Omnia quae possidebat Altivillarensi dedit monasterio cum ea clausula, ut ipse et successores in hujus monasterii monachos dominatum servarent, et ut monachi facultate praelatum eligendi gauderent. Ex hac charta nonnisi fragmentum superest an. 662, LXXXVIII, 1181 .
@@ -2277,7 +2276,7 @@ ODDO II, Burgundiae dux, Hugonis II filius et successor, obiit an. 1162. Ipse co
 ODILO, monachus sancti Medardi Suessionensis in Gallia, ordinis sancti Benedicti circa an. 930, scripsit ad Ingrandum coenobii sui decanum, postea episcopum Laudun. de translatione reliquiarum sancti Sebastiani mart. an. 926 facta, CXXXII, 575.
 
 
-[0500] {#pl.218.0500}
+[500] {#pl.218.500}
 ODILO, Cluniacensis abbas. In Arvernia natus ex nobili et antiqua familia, a teneris enituit mira pietate et amore studii; mox in monasterium secessit Cluniacense et de manu B. Maioli abbatis habitum recepit qui hunc paulo post successorem sibi elegit, an. 994. Prae humilitate sedem Lugdunens, cum pallio recusavit; obiit an. 1049. De eo exstant vitae SS. Maioli et Adelaidae, sermones, epistolae, etc., CXLII, 831 .
 ODO, Francorum rex (Eudes), Roberti Fortis filius, primum comes Parisiensis dictus, Carolo Crasso successit an. 887; obiit autem an. 898. De eo exstat juramentum quod in ejus consecratione pronuntiavit coram Walterio Senonensi archiepiscopo, CXXXVIII, 797 .
 ODO, Bellovacensis episc. antea Corbeiensis abbas. Permultis interfuit conciliis. Reliquias sancti Vedasti Bellovacum transtulit debita cum veneratione. Obiit an. 881. De eo supersunt sermones in sanctum Lucianum, canones, institutio de rebus sancti Petri congregationi destinatis, CLV, 287 et seqq.
@@ -2295,7 +2294,7 @@ ODO, monachus Astensis Ord. S. Bened. Claruit ab an- 1106 ad 1123 scripsitque ad
 ODO et PETRUS, filii Milonis Debois de consensu matris suae Dameron et sororis suae Agnetis monasterio Claraevallensi dedere quidquid habebant in terra de Jurvilla et de Warancemont absque ulla restrictione, circa 1147, CLXXXV, 991 .
 
 
-[0501] {#pl.218.0501}
+[501] {#pl.218.501}
 ODO, Bellovacensis episc. qui adduxerat Petrum de Miliaco virum turbulentum et excommunicatum ob illegitimum conjugium, ut crucem sumeret et e regno egrederetur, Sugerio scripsit ut absolutus Petrus cito e patria exeat circa 1147, CLXXXVI, 1396 , 1398 .
 ODO, abbas S. Remigii Primum monachus in abbatia Moriniensi, deinde S. Crispini Suession. abbas, unde assumptus est ut succederet Azinario abbati S. Remigii an. 1118, quo monasterium rexit usque ad an. 1151. De eo supersunt epistolae duae et Chartularium, CLXXII, 133 .
 ODO, Morimundensis abbas. De eo tantum novimus scripta sive sermones, an. 1156 floruit, CLXXXVIII, 1643.
@@ -2318,7 +2317,7 @@ OLIVA, Ausoniensis sive Vicensis episc. Olivae Cebretae Bisuldunensis comitis fi
 OLIVERIUS de Grinione. Vide GAUTHERIUS, Aeduensis episc.
 
 
-[0502] {#pl.218.0502}
+[502] {#pl.218.502}
 OODHELMUS, filius Oodwerci partem haereditatis suae notabilem Werthinensi monasterio dedit, sibi et uxori suae Theodelindae usum fructum per vitam reservans, an. 793, XCIX, 798 , 815 .
 OPTATIANUS PORPHYRIUS, poeta Latinus, qui a philosopho ejusdem nominis distinguendus est, IV saec. floruit. Etsi V. Beda putaverit Optatianum gentilem vixisse, fuisse tamen Christianum ejus scripta comprobant. De eo exstant epistola ad Constantinum, et panegyricus metricus et acrostichus eidem Constantino dictus, XIX, 387 .
 OPTATUS (S.), Milevitanus episc. et Ecclesiae doctor, scriptis suis notus magis quam gestis, indefesso zelo Donatistarum haeresim impugnavit. Sub Damaso papa, libros VI adversus Parmenionem scripsit. Obiisse videtur an. 384, XI, 759 .
@@ -2336,7 +2335,7 @@ OTHLONUS, presb. et mon. E dioecesi Frisingensi ortus, ingenio docili et facili 
 OTHO I, Germaniae imperator. Henrico I successit, Hunnos, Hungaros Bohemosque edomuit, in Gallias adversus Ludovicum arma tulit, multa ad subjectorum utilitatem peregit. Obiit, an. 973. De eo exstant varia diplomata, XCVIII, 587 , 603 ; CXXXVIII, 821 .
 
 
-[0503] {#pl.218.0503}
+[503] {#pl.218.503}
 OTHO II, Germaniae imp. Othonis I filius et successor, Henricum Bavaricum dejecit et in Galliis Lothario restitit. Obiit an. 983, et successorem habuit Othonem III. Diplomata de eo supersunt. XCVIII, 587 ; CXXXVIII, 851 .
 OTHO III, Othonis II, imperat. filius et successor, proclamatus an. 983. Arma gessit adversus Slavos et per Italiam: juxta quosdam veneno obiit, an. 1002. De eo exstant duo edicta, CXXXVIII, 853 .
 OTHO (S.), Bambergensis episcopus, apostolus dictus Pomeraniae. E nobili natus est prosopia in Sabaudia circa 1060; a puero totus cultui divino deditus, clericalem vitam amplexus est. Deinde, Henrico promovente, episcopus factus est Bambergensis an. 1112. Obitt autem an. 1139. De eo exstant epistolae et diplomata. CLXXIII, 1267 .
@@ -2357,7 +2356,7 @@ PALLADIUS (S.), episcop. Antissiod. Antea abbas S Germani totus disciplinis edis
 PAMMACHIUS, doctus vir et origine nobilis, Paulinam sanctae Paulae filiam duxerat. Romae partes B. Hieronymi sui familiaris contra pravos detrectatores defendit; sed, defuncta Paulina, de Hieronymi consilio saeculum juxta quosdam abdicavit. Commercium litterarum cum sancto doctore suave habuit. De eo exstat epistola quae et Oceano socio tribuitur, an. 420, XXII, 511 , 568 , 639 , 743 .
 
 
-[0504] {#pl.218.0504}
+[504] {#pl.218.504}
 PAMPHILUS. Vide EUSEBIUS.
 PANCRATIUS et HILARIUS, presbyteri una cum Lucifero Calaritano episc. S. Sedis legati apud Mediolan. concil. an. 355, ad Eusebium Vercellensem conscripsere ut venire non moraretur ad effugandam Arianam pestem, XIII, 765 .
 PANDULFUS Aletrinus, Hugonis de Alatro cardinalis presb. nepos, in palatio Gelasii II papae admissus est, et apud eum familiariter vixit, obiitque circa 1119. Vitam scripsit hujus papae et quorumdam aliorum, CLXIII, 473 , 1079 .
@@ -2376,7 +2375,7 @@ PAULINUS, diaconus Mediolan. juxta sanctum Isidorum ad sacerdotium evectus est. 
 PAULINUS (S.), Nolanus episc. Ex nobili et senatoria domo natus est circa 367. Primum vinculis matrimonii constrictus consulatu et amplissimis honoribus donatus est, sed, amisso filio unico, saeculo valedixit et monachus factus est; mox ad sacerdotium et postea ad episcopatum assumptus est. Ecclesiam tum virtutibus, tum eruditione illustravit. Obiit an. 431. De eo exstant epistolae et poemata, LXI, 9 .
 
 
-[0505] {#pl.218.0505}
+[505] {#pl.218.505}
 PAULINUS, Petricordiensis, gente Gallus, claruit ab an. 461 ad 490 quo obiit. Filius erat Paulini rhetoris de quo meminit Sidonius in epistolis suis. De eo exstat poema de Vita sancti Martini, quod scripsit rogante sancto Perpetuo, et aliud minoris momenti eidem pontifici dicatum, LXI, 1008.
 PAULINUS, patriarcha Aquileiensis. Natus est an. 730, et magna in veneratione fuit apud Carolum Magnum, electus est an. 776. Plurimis interfuit conciliis, in Carinthia et Styria Evangelium praedicavit. Obiitque an. 804. De eo habentur liber Contra Elipandum, libri III Contra Felicem Urgellitan., hymni et epistolarum fragmenta, XCIX, 9.
 PAULINUS, cui tribuuntur versiculi de Herico duce stylo semibarbaro exscripti, omnino incertus nobis videtur. Saec. VIII seu IX vixit, XCIX, 683.
@@ -2397,7 +2396,7 @@ PELAGIUS I, papa. Natione Romanus ex patre Joanne praefecti praetoriani vicatio,
 PELAGIUS II, papa. Origine Gothus, ex patre Vinigildo, electus est an 577, quando Italiam vastabant Langobardi. Obiit an. 590. De eo exstant epistolae et decreta, LXXII, 702.
 
 
-[0506] {#pl.218.0506}
+[506] {#pl.218.506}
 PELAGIUS, S. Romanae Ecclesiae diaconus, Vitarum sanctorum Patrum librum V Latine transtulit. Quidam conjiciunt eumdem esse qui postea sedem Romanam obtinuit ( Vide superius ), saec. VI vixit, LXXIII, 851 .
 PELOQUINUS de insula Buchardi, omnes suas consuetudines per aquam et per terram sanctimonialibus Fontis Ebraldi concessit, XII ineunte saec., CLXII, 1118 .
 PEREGRINUS, presb. ecclesiae Mussitanae in Africa, unus ex antiquis Primianistis adversus Donatum scripsit, Maximianum de haeresi convicit, ab Augustino vir dicitur venerabilis. De eo exstat libellus supplex adv. Maximianistas; forte ille est Peregrinus, de quo mentio fit in concilio Carthagin. anni 408, XI, 1191 , 1201 .
@@ -2420,7 +2419,7 @@ PETRUS, Classensis abbas et Ordinis Camaldul., non aliter nobis innotescit quam 
 PETRUS, archidiaconus, saeculo VIII videtur floruisse, vic pius et eruditus. De quo habemus commentarium sub forma dialogi in prophetiam Danielis, XCVI, 1347 .
 
 
-[0507] {#pl.218.0507}
+[507] {#pl.218.507}
 PETRUS, Bibliothecarius. De eo nihil certi constat, nisi quod historiam abbreviatam scripserit Francorum an. 892, CLI, 1280 .
 PETRUS Malleacensis monachus, ord. S. Bened. Natione Gallus claruit XI saec., an. 1070. Libellum edidit ad Godchramnum abbatem De antiquitate et augmentis insulae Malleacensis, et De translatione sancti Rigomeri libros II, CXLVI, 1247.
 PETRUS DAMIANUS (S.), cardinalis episc. Ostiensis. Apud Ravennam a parentibus honestis etsi modicis opibus natus est, an. 988. Curae derelictus fratris sui natu majoris puer porcos pavit; sed alius frater ipsi fuit qui illius miseratus ad scholam eum misit. Studiorum curriculum emensus, vitam monasticam amplexus est in monast. Fontis Avellanae cujus abbas factus est, an. 1041, postea purpura indutus est a Stephano papa, an. 1062. Obiit autem an. 1072. De eo supersunt epistolae, sermones, vitae sanctorum, hymnus, carmina collectaneaque in Vetus Testamentum, CXLIV et CXLV.
@@ -2440,7 +2439,7 @@ PETRUS LOMBARDUS, Parisiensis episc. e Longobardia oriundus ex humili loco et co
 PETRUS, Tyrensis archiepisc. Capitulo S. Sepulcri et D. Nicolao priori concessit decimam casalis cujusdam simul et Ecclesiam B. Mariae, teste Amalrico patriarcha, an. 1161. De eodem exstat alia charta, CLV, 1167.
 
 
-[0508] {#pl.218.0508}
+[508] {#pl.218.508}
 PETRUS Pisanus, Ecclesiae S. Aniani Aurelianensis decanus, XII saec. florebat, aliquanto tempore partes antipapae Anacleti (Petri Leonis) contra Innocentium tenuit, sed reconciliatio ejus facta est sub Paschali II, an. 1162, Alexandro III pap. scripsit adversus episcopos contumaces. Vitam Paschalis II pap. collegit, CLXIII, 13 ; CC, 1365 .
 PETRUS de Roya, Claraevallensis monachus. Floruit ab an. 1155 ad 1169. Inter clericos Noviodunenses educatus est, et canonicus deinde factus, sed mox a fervore ad vitam dissolutam delapsus est, demum poenitentia ductus ad Claraevallensem abbatiam se recepit, ubi disciplinam monasticam amplexus est, et vitam pre absolvit, an. 1169. Ex illo habetur epistola inter epistolas D. Bernardi inserta, CLXXXII, Job; CLXXXV, 1683 , 1687 .
 PETRUS COMESTOR, canonicus et decanus B. Mariae Trecensis, comestor dictus ob illius studendi et sciendi cupiditatem, natione Gallus, XII saec. floruit, theologus magni nominis, cancellarius factus est Academiae Parisiensis. Obiit circa 1178. Ex ejus scriptis supersunt historia scholastica et sermones, CXCVIII, 1043 .
@@ -2460,7 +2459,7 @@ PETRUS Pictaviensis, Petri Lombardi fidelis discipulus, celeberrimus factus est 
 PETRUS CAMBIUS, Parisiensis episc. Ut averteret clerum suum a quibusdam vulgaribus usibus et jocis sua professione indignis, statuit quamdam retributionem pro celebratione officiorum Circumcisionis Domini et in die festo S. Stephani protomartyris an. 1208, CCVII, 1168 .
 
 
-[0509] {#pl.218.0509}
+[509] {#pl.218.509}
 PETRUS de NEMORE, Parisiensis episc. an. 1208. confirmavit donationes praedecessoris sui Odonis, CCXII, 91 .
 PETRUS, Vallis Cernai monachus in dioecesi Carnot., floruit initio saeculi XIII, an. 1208. Historiam scripsit cruciatae adversus Albigenses haereticos ab Innocentio III suscitatae.
 PETRUS de RIGA, natione Gallus, patria Vindocinensis, floruit ab an. 1191 ad 1208. Primum canonicus fuit regularis B. Mariae Rhemensis. Deinde transiit in abbatiam S. Dionysii ejusdem urbis, multa carmina edidit in variis Scripturae sacrae locis. Ex ejus scriptis tantum supersunt fragmenta libri cui titulus: Aurora, CCXII, 9.
@@ -2483,7 +2482,7 @@ PHILIPPUS. Catalaunensis episcopus. Cum ob quasdam saeculares curas ordinationes
 PHILIPPUS, Flandriae comes, vixit saec. XII; preces a S. Hildegarde efflagitat et ab ea consilium petit utrum potius manere debeat in Terra sancta, quam inde redire post expeditionem, CXCVII, 187 ; CC, 1392 .
 
 
-[0510] {#pl.218.0510}
+[510] {#pl.218.510}
 PHILIPPUS, decanus Coloniensis, floruit exeunte saec. XII. Ad sanctam Hildegardem cujus precibus se commendat scripsit, et eam precatur ut quae visa ipsi verbo revelaverat litteris conscribat, CXCVII, 243 .
 PHILIPPUS, abbas B. Mariae Parcensis in Lovaniensi territorio, S. Hildegardi scripsit Montis S. Roberti in Binga abbatissae, quam laudat et cujus precibus se commendat, saec. XII, CXCVII, 276 .
 PHILIPPUS, Coloniensis archiepisc., saec. XII floruit. De eo exstat epistola ad S. Hildegardem, cui laudem praestat et consilium petit, CXCVII, 183 ; CC, 10 .
@@ -2505,7 +2504,7 @@ PLACIDIA GALLA, imperatrix, Theodosii filia, sub nomine Valentiniani ejus filii 
 PLACIDUS, coenobii Nonantulani ordinis S. Benedicti prior, postea ignotae sedis episc. Anonymus Mellicensis tantum memorat illud coenobium et suum abbat. Scripsit librum De honore Ecclesiae contra investituras et iniquam potestatem Henrici IV, CLXIII, 614.
 
 
-[0511] {#pl.218.0511}
+[511] {#pl.218.511}
 PLACIDUS (D.), monachus et diaconus Casinensis. De eo nihil traditum est nisi quod supplementum scripserit libello Petri diaconi De viris illustribus monasterii Casinensis; saec. XII floruit, CLXXIII, 1049 .
 PLATO, Aristonis filius, inter Graecos philosophos celeberrimus, Academicorum sectae conditor fuit. Athenis philosophiam edocuit circa an. 347 ante Ch. De eo exstat epistola ad Archytam poetam e Graeco Latine translatam apud sanctum Ambrosium. XVII, 1152 .
 POLEMEUS Ann. Silvius. Vide ANNAEUS.
@@ -2529,7 +2528,7 @@ POSSIDIUS, episcopus Calamensis in Africa. Primum S. Augustini discipulus et fam
 POTAMIUS, episcop. Ulyssiponensis. Floruit IV saec. Primum fidem vindicavit, postea pro fundi fiscalis praemio quem habere concupiverat fidem praevaricatus est an. 366. Ex eo supersunt tractatus II quorum unus de Lazaro, alterque de martyrio Isaiae prophetae et ad sanctum Athanasium epistola, VIII, 1409 .
 
 
-[0512] {#pl.218.0512}
+[512] {#pl.218.512}
 PRIMASIUS, Adrumetanus episc. Gente Afer in Bysacena, unus ex iis qui Constantinopolim missi sunt an. 550 ad res Ecclesiae Afric. procurandas; subscripsit Vigilii papae constituto pro tribus capitulis et ideo in carcerem detrusus, demum libertati redditus, Adrumeti mortuus est. Ex eo habentur Commentaria in Epistolas sancti Pauli et in Apocalypsim, LXVIII, 408.
 PRISCIANUS, Grammaticus illustris V saec. Scholam aperuit Constantinopoli celeberrimam, Grammaticae tractatum tradidit in XVIII libros quorum excerptiones tantum exstant apud Rabanum Maurum, CXI, 613 .
 PROBUS (Valerius Marcus), Grammaticus. Vide VALERIUS.
@@ -2553,7 +2552,7 @@ PYTHAGORAS, celebris philosophus et mathematicus. E Samo ortus, multa loca perag
 Q
 
 
-[0513] {#pl.218.0513}
+[513] {#pl.218.513}
 QUODVULTDEUS, Carthaginensis diaconus. Bis ad D. Augustinum scripsit, ut librum perficeret de omnibus haeresibus quae ad sua usque tempora pullularunt in Ecclesia. Non confundatur ille cum alio ejusdem nominis, qui ad Donatistas transivit et adversus quem gravissimam tulerat incusationem Petilianus, neque cum alio Quodvultdeo episcopo qui concilio adfuit Carthag. circa 416. Obiit an. 428, XXXIII, 997 , 1000 .
 
 ### R
@@ -2575,7 +2574,7 @@ RADULFUS, GAUFRIDUS et alii Bituricensis provinciae barones sanctimonialibus de 
 RADULFUS, Tortarius ( de la Tourte ), Floriacensis monachus. Natus est Gennabi in dioecesi Altissiodorensi circa medium XI saec. A prima juventute artibus liberalibus imbutus est. Dein saeculo valedicens monachus factus est in Floriac. monasterio, ubi eruditione, doctrina et pletate claruit, an. 1114. Ex illius scriptis exstant relatio miraculorum S. Benedicti soluto sermone et miracula ejusdem sancti metrice scripta, CLX, 1171 .
 
 
-[0514] {#pl.218.0514}
+[514] {#pl.218.514}
 RADULFUS, Cantuar. archiepisc. Circa 1122 ad Calixtum II pap. scripsit querens de injuria sibi et ecclesiae Cantuar. facta in consecratione Stigandi in archiepisc. Eboracens. qui jam depositus fuerat a sede Wintoniensi, CLXIII, 1341 .
 RADULFUS, archiepisc. Rhemensis electus an. 1106. Eruditione et facundia praeditus studiis bonis deditus pater fuit et institutor tum monachorum tum clericorum, patronus autem et defensor pauperum: obiit an. 1124. De eo exstant epistolae et diplomata, CLXIII, 1415 .
 RADULFUS, Viromandensis comes, qui et major senescalcus factus est sub Ludovico Crasso: obiit an. 1151. Quaedam exstant de eo litterae ad Sugerium, qui ei adjunctus fuerat ad regendum regnum dum Ludovicus rex in Palaestinam peregrinaretur, CLXXXVI, 1351 ,
@@ -2598,7 +2597,7 @@ RAINALDUS, Lugdunensis episc. qui floruit ineunte saec. XIII, an. 1213. Declarat
 RAINALDUS quidam manumisit Constantiam vernaculam suam et in plenam reddidit libertatem, ita ut ire vel agere, libere jam posset (absque anni mentione et ex chartulario Uzersensi in Gallia), CXXXII, 469 .
 
 
-[0515] {#pl.218.0515}
+[515] {#pl.218.515}
 RAINERIUS, Acrimontis dominus, dona patris sui Ulrici sive Odolrici Morimundensibus facta confirmat an. 118, CLXXXV, 1443 .
 RANGERIUS, primum D. Brunonis disicpulus, episc., postea factus est Lucensis. E vivis decessit an. 1112. Titulo funebri nomen suum inscripsit, CLII, 556 .
 RANULFUS de Turri, episcopus ad Gilbertum Foliot London. episcop. misit cum litteris filium Adae quondam sui et ejus magistri dilectissimi, et ei cum magna instantia commendat in necessitate constitutum, saec. XII, CXC, 1063 .
@@ -2620,7 +2619,7 @@ RAYMUNDUS, Aquileiensis patriarcha. Statutum fecit pro emptione domorum ad vitam
 RAYNALDUS, Vezeliacensis primum abbas, postmodum Lugdunensis archiepisc. Ad Petrum Venerab. Cluniac. abbat. et ejus fratrem epistolam scripsit indulgentiam ab eo flagitans pro quodam monacho rebelli, nomine Philippo, an. 1125, CLXXXIX, 471 .
 
 
-[0516] {#pl.218.0516}
+[516] {#pl.218.516}
 RAYNARDUS, Montis Barri castri dominus, S. Bernardi avunculus, Waldricus monachus et Milo conversus fundaverunt abbatiam B. Mariae Fonteneti, vivente S. Bernardo Claraevall. abbate, saec. XII, CLXXXV, 1461 .
 RECCAREDUS, Wisigothorum rex, cognomine Catholicus patri suo Leuwigildo successit; fidem amplexus est christianam ad quam subditos adducere conatus est; pertinet ad finem saeculi VI. De eo habetur edictum de confirmatione concilii Toletani, LXXII, 1122.
 RECESVINTHUS, Gothorum rex, Chindaswinthi successor, obiit circa an. 655. Hujus duae exstant epistolae apud S. Braulionem, LXXX, 685 .
@@ -2642,7 +2641,7 @@ REMIGIUS, Curiensis episc. in Rhetia floruisse videtur ab an. 813 ad 830. Varios
 REMIGIUS (S.), Lugdunensis episc. De cujus nativitate tacent biographi; magnus fuit eleemosynarius imperatoris Lotharii et post mortem Amolonis promotus est an. 852 ad sedem Lugdunensem. In omnibus sese praebuit rebus ecclesiasticis apprime imbutum. De eo habentur: liber de tribus epistolis, alii duo libelli de generali damnatione per Adam et de tenenda Scripturarum veritate, CXXI, 986 .
 
 
-[0517] {#pl.218.0517}
+[517] {#pl.218.517}
 REMIGIUS, monachus S. Germani Antissiodorensis ordinis S. Benedicti. Ortus est, ut credunt, in Burgundia paulo ante medium IX saec. an. 908. Primum scholam tenuit Rhemis quam ei commiserat archiepisc. Fulco et discipulum habuit Odonem qui factus est Cluniac. abbas. Ex illo supersunt opera exegetica, tractatus de ecclesiae dedicatione, homiliae et epistolae, CXXXI, 49 .
 RENALLUS, magister sedis Barcinonensis. De eo nihil comperimus apud historicos scriptores. Versus peregit de corpore Christi in sacramento Eucharistiae quod opus videtur scriptum fuisse adversus errores Berengarii Turonensis an. 1080, CXLVII, 599 .
 REOLUS, Rhemensis episc. Villam Gangiacum concessit Berachario qui eam postulaverat ut ibi puellarum monasterium exstrueret, et facultatem simul tribuit in futurum Altumvillare monasterium repetendi, si opus sit, an. 686, LXXXVIII, 1212 .
@@ -2660,7 +2659,7 @@ RICHARDUS, Constantiensis episc., confirmavit concordiam quae facta fuerat inter
 RICHARDUS, DE GRANDI SILVA dioecesis Tolosanae, monachus ordinis Cisterciensis, theologus et poeta non ignobilis fuit. Circa an. 1160 carmen scripsit de laudo Claravallensis coenobii, CLXXXV, 1563.
 
 
-[0518] {#pl.218.0518}
+[518] {#pl.218.518}
 RICHARDUS, Bristoliensis abbas qui XII saec. an. 1170, florebat; ad Ervisium S. Victoris priorem scripsit, laudans hujus monasterii sanctitatem agitque gratias de impensis fratri suo beneficiis, CXCVI, 1386 .
 RICHARDUS a S. Victore. Natione Scotus sub Gilduino abbate receptus est et professus; sub magistro Hugone litteris ediscendis incubuit et valde profecit. Prior factus est, an. 1159, post Nantherum. Obiit an. 1175, multa relinquens scripta praesertim ascetica. CXCVI, 9 .
 RICHARDUS I, Anglorum rex, Henrici II filius et successor. Ab initio patri restitit; postea in Orientem profectus est ubi armis claruit; sed mox inde reversus, captivus retentus a Saxoniae duce, pecunia tantum libertatem redemit. Obiit an. 1199. De eo exstat epistola ad Clement. papam III, de pace facta inter ipsum et Tancredum regem, CCIV, 1505 .
@@ -2680,7 +2679,7 @@ RISO, presbyter, olim Bohemundi principis capellanus, domos quasdam quas in Anti
 ROBERTUS, episcop. Metens. Ex nobili Alemannorum genere ortus est. In coenobio S. Galli litteras eum edocuit Notkerus; et ob eximias dotes ad infulas episcopales promotus est, a Ratbodo metropolitano consecratus an. 883. Ex eo supersunt epistolae et diplomata. Obiit an. 916, CXXXII, 530 .
 
 
-[0519] {#pl.218.0519}
+[519] {#pl.218.519}
 ROBERTUS PIUS, cognomine, Francorum rex, Hugonis Capeti filius et successor, rex fuit mansuetus et non mediocriter litteratus ac religiosus; praeceptorem habuit Gerbertum, qui postea episcopus creatus est Rhemensis; obiit an. 1031. De eo exstant epistolae, hymni et diplomata, CXLI, 935 .
 ROBERTUS de Tumbalena, abbas S. Vigoris. Natione Gallus primum monachus fuit S. Michaelis in Periculo Maris, postea ab Odone Bayocensi episcopo abbas factus est S. Vigoris an. 1087. Patrono autem ejus in carcerem injecto monasterii sui regimen abdicavit, Romamque adiit, ubi benigne a Gregorio VII exceptus est. Commentaria scripsit in Cantic. cantic. et epistolam ad monachos de Monte S. Michaelis Obiit an. 1093, CL, 1362.
 ROBERTUS, monachus S. Rhemigii in dioecesi Remensi ord. S. Bened., vir in divinis Scripturis valde versatus et litterarum humaniorum non ignarus. Concilio Claromontano interfuit. Scripsit Hierosolymitanam historiam an. 1095, CLV, 667
@@ -2703,7 +2702,7 @@ ROBERTUS FENARDUS, Fulcoiifilius, confirmat donationem patris monasterio Fontis 
 ROBERTUS DE BLODO, per domnum Robertum de Arbrissello consuetudines quasdam monasterio Fontis Ebraldi concessit, saec. XII, CLXII, 1116 .
 
 
-[0520] {#pl.218.0520}
+[520] {#pl.218.520}
 ROBERTUS, monachus forte Cisterciensis sive Claraevall. De eo exstat pulcherrima ad Petrum Pictaviensem monachum ordinis eremitarum epistola. Saec. XII, CLXXXIX, 361 .
 ROBERTUS PAULULUS, cui tribuitur tractatus de caeremoniis, sacramentis et variis Ecclesiae officiis, inter opera B. Hugonis a S. Victore editus, forte idem est ac Robertus Pullus ( vide supra ), an. incerto, CLXXVII, 381 .
 ROBERTUS, Retenensis in Anglia, postea archidiaconus Papilonensis, transtulit Librum legis Saracenorum, seu Alcoran, cui praetationem praeposuit, saec. XII, CLXXXIX, 657 .
@@ -2726,7 +2725,7 @@ RODULFUS. monachus Cluniac. Petri venerab. discipulus et in ejus peregrinationib
 RODWALDUS quidam omnia bona sua contulit monasterio Sithivensi ea conditione ut filius suus Meginfridus victum et vestitum obtineat in eodem monasterio quandiu vixerit, an. 864, CXXXVI, 1240 .
 
 
-[0521] {#pl.218.0521}
+[521] {#pl.218.521}
 ROGERIUS, jurisconsultus, juxta quosdam Frigerius. Natione Italus in jurisprudentia peritus, summam sive compendium juris compilavit, saec. XI, CXLVI, 1486 .
 ROGERIUS, Beccensis monachus. Natione Normannus, a puero se totum Deo dicavit in abbatia Beccensi, sub reg. Bened. Litteras et praesertim poesim excoluit. De eo habemus carmen de mundi contemptu inter scripta S. Anselmi, CL, 1431.
 ROGERIUS, comes Fuxensis et uxor ejus Amica, saec. XI, concesserunt locum S. Saturnini Frodelatensis monasticis institutis informandum, S. Hugoni Cluniac. abbati, CLIX, 940 .
@@ -2752,7 +2751,7 @@ ROMARICUS, primum comes Avendi in Vosago, deinde monachus Luxoviensis monasteriu
 ROMUALDUS (S.), Ordinis Camaldularum fundator Ravennae e nobili familia ducum natus est, studiisque liberalibus imbutus est a pueris, inde solitudinem petiit et disciplinam Ordinis S. Benedicti tunc laxiorem corrigere studuit: floruit ab an. 987 ad 1007. Ex illo exstat fragmentum expositionis Psalmi LXVIII, CXL, 1119 .
 
 
-[0522] {#pl.218.0522}
+[522] {#pl.218.522}
 RORICO, Laudunensis episc. Electus est an. 949; e nobili prosapia ortus fratrem habuit Ludovicum regem qui filius fuit nothus Caroli Simplicis. Obiit paralysi percussus an. 976. De eo superest constitutio de restituendis in monasterio S. Vincentii monachis, CXXXIII, 951.
 RORICO, Moissiacensis monachus apud Cadurcos. Ineunte saec. XI, an. 1104 floruit. Gesta Francorum scripsit ab origine gentis usque ad obitum Clodovaei I, CXXXIX, 587 .
 ROSTANGNUS, Cluniacensis monachus. Floruit exeunte saec. XV, an. 1481. Auctor est brevis tractatus super translatione capitis S. Clementis papae et mart. a Constantinop. ad Cluniacum tempore Hugonis abbatis, CCIX, 905 .
@@ -2772,7 +2771,7 @@ RUSCA (Joan.), potestas Mediolanensis, Innocentium III monet principes Coloniens
 RUPERTUS (Ven.), abbas monasterii S. Heriberti Tuitiensis. Primum monachus S. Laurentii prope Leodium sub Berengero abbate. Ob praeclaram eruditionis famam a Friderico Coloniensi archiepisc. institutus est Tuitiensis abbas. Obiit an. 1135. De eo exstant opera dogmatica, exegetica, historica; chronicon S. Laurentii Leodiensis, dialogus Judaei cum Christiano, CLXVII-CLXX.
 
 
-[0523] {#pl.218.0523}
+[523] {#pl.218.523}
 RURICIUS, Lemovicensis episc. Senior dictus, ut distinguatur ab ejus nepote qui etiam sedem Lemovicensem occupavit. Ex illustri domo ortus est Aniciorum; saeculo primum addictus est, deinde ad meliorem frugem rediens ordines suscepit. Concilio Agathensi interfuit an. 506 et paulo post e vita decessit, an. 508. De eo habentur epistolae, LVIII, 68 .
 RUSTICUS ELPIDIUS, vixit temporibus Symmachi et Boetii, Anastasio imperante et medicus fuit Theodorici regis Gothorum; e nobili stirpe natus munus adimplevit quaestoris; ex ejus scriptis supersunt tantum carmina in historiam Veteris et Novi Testamenti et de Jesu Christi beneficiis an. 520, LXII, 543 .
 RUSTICUS S. Romanae Ecclesiae diaconus, de quo nulla habemus documenta. De eo habetur disputatio adversus Acephalos, an. 549. LXVII, 1165 .
@@ -2794,7 +2793,7 @@ SCOTUS MARIANUS, in Hibernia an. 1028 natus, saeculum reliquit aetatis anno 24. 
 SCOTUS (Joannes) Erigena, monachus theologiae et philosophiae magister. In Hibernia natus circa 828, in Franciam venit sub Carolo Calvo, an. 845, cujus familiaritate gavisus est in ipsa regia aula et in summa versatus est omnium celebritate. Obiisse creditur an. 884. Opera scripsit exegetica, theologica atque philosophica, CXXII, 9 .
 
 
-[0524] {#pl.218.0524}
+[524] {#pl.218.524}
 SECUNDINUS, manichaeus vir, olim familiaris S. Augustino, ad quem epistolam scripsit, qua illum hortatur ut ad eos quos dereliquit revertatur, dogmata manichaeorum exponens quae et defendit. Contra eum librum scripsit S. Doctor cui praemittitur Secundini epistola, an. 405, XLII, 571 .
 SECUNDINUS, Hibernus episc. De eo silent biographi scriptores. De eo habetur Hymnus in laudem S. Patricii adhuc exstans, an. 490, LI, 1081.
 SECUNDUS, Tigisitanus episc. et Donatistarum in Africa defensor acerrimus, Mensurium Carthagin. episc. denuntiavit falso eum arguens tradidisse Scripturas flagrante persecutione, qua accusatione se purgavit Mensurius, an. 305, VIII, 426 , 742 .
@@ -2815,7 +2814,7 @@ SEVERUS, primum concivis et amicus Augustini, postea episcopus factus est Milevi
 SEVERUS, Majoricensis episc. De eo nulla traduntur documenta a biographis; solum innotescit per epistolam seu librum quem scripsit de Judaeis, an. 418, XX, 731 .
 
 
-[0525] {#pl.218.0525}
+[525] {#pl.218.525}
 SEVERUS, rhetor. Quae de eo referuntur admodum obscura et incerta. Carmen scripsit bucolicum de virtute signi crucis, saec. IV vel V, XIX, 795 .
 SIBERTUS, monasterii S. Pantaleonis in dioecesi Coloniensi abbas. Floruit circa an. 1134. Scripsit Rodulfo S. Trudonis abbati de quibusdam quae sibi acciderant ex avaro patre, qui gratis volebat puerum in monasterio suscipi, CLXXIII, 193 .
 SIBYLLA, coenobii S. Crucis abbatissa. Juxta petitionem Hersendis piae mulieris et Fontis Ebraldi priorissae, concessit an. 1104 medietatem fructuum terrae quam possidebat in parochia de Cuseio, monasterio praedicto Fontis Ebraldi et pio Roberto ejus fundatori, et alteram medietatem monasterio S. Crucis, CLXII, 1095 .
@@ -2838,7 +2837,7 @@ SIGIWINUS, Gisleberti filius, B. Ludgero presb. vendidit curtile cum agris tribu
 SIGRANNUS, sacerdos et monachus, monasterium Anisolense suscepit, ab Haldoindo episc. Cenomanensi, circa, an. 637. Sed Charta qua haec didicimus videtur spuria, LXXX, 571 .
 
 
-[0526] {#pl.218.0526}
+[526] {#pl.218.526}
 SIGLOARDUS, monachus S. Remigii Rhemensis, inscriptionem fecit ad perpetuandam miraculi memoriam patrati in translatione corporis S. Remigii ex cathedrali ecclesia ad abbatiam. Exstat quoque ejus rhythmus de morte Fulconis archiepiscopi Rhemensis an. 901, CXXIX, 1146.
 SILVANUS, SOPHRONIUS, NEO, etc, episcopi, synodi Seleuciensis legati, Ariminenses Arianis aurem praestantes docent quae gerere debeant ut orthodoxi habeantur, an. 359, X, 705.
 SILVANUS, episcopus, jam senex ecclesiae Sumenensis in Africa, cum Aurelio Carthag. episcopo, ante collationem cum Donatistis duplicem scripsit epistolam tribuno Marcellino de conditionibus imponendis parti quae vinceretur, an. 411, XXXIII, 487 , 490 .
@@ -2862,7 +2861,7 @@ SIXTUS, Senensis ex Judaeo Christianus factus, ordinem Frat. Praedicat. elegit. 
 SMARAGDUS seu ARDO, abbas S. Michaelis ad Mosam in dioecesi Virdunensi ordinis S. Benedicti. Primo grammaticam docuit. An. 810 missus est Romam cum quibusdam aliis legatis a Carolo Magno ut papam consulerent de processione Spiritus sancti: ipsum hunc elegit judicem Ludovicus Pius in controversia inter Isnardum Mediolan. abbat. et ejusdem monachos orta. De eo habemus collectiones, commentaria, Diadema monachorum, etc. Obiit an. 824, CII, 9 .
 
 
-[0527] {#pl.218.0527}
+[527] {#pl.218.527}
 SMARAGDUS, monachus S. Maximi. A praecedenti distinguendus eo quod paulo recentior sit et diverso in coenobio professus fuerit. De eo superest praefatio in lib. Psalmorum, an. 900, CXXIX, 1022 .
 SMUBURGA, Bernardi cujusdam filia, partem haereditatis suae tradidit ecclesiae S. Salvatoris Werthinensis, an. 839, XCIX, 814 .
 SOFFORDUS, Carthusiae Excubiarum prior, Bernardus Portarum, Stephanus Durbonus et Joannes Alveriae priores, in capitulum coacti suam mandant decisionem ad Falconem Lugdunensem episc. ut eam sanctione sua confirmet, saec. XIII, CLIII, 1123.
@@ -2885,7 +2884,7 @@ STEPHANUS V, papa. Natione Romanus, ex patre Adriano ortus, successit Adriano II
 STEPHANUS VI, papa. Gente Romanus et ex Joanne patre ortus, antea ordinis S. Bened. monachus, Formoso successit. Qui enim sub nomine Bonifacii sedem invaserat post Formosi mortem 15 tantum diebus sedit et inter pontifices non est annumerandus. Stephanus autem post violatum praedecessoris Formosi corpus ab ejusdem parentibus in carcerem injectus est et paulo post strangulatus, an. 897. De eo aliquot exstant epistolae et privilegia, CXXIX, 854 .
 
 
-[0528] {#pl.218.0528}
+[528] {#pl.218.528}
 STEPHANUS VII, pap. Gente et patria Germanus opera Othonis regis, cardinalium habito suffragio, electus est, an. 929 et obiit an. 931. Ex illo exstant epistolae et privilegia, CXXXII, 1050.
 STEPHANUS IX, papa, Germanum fuisse ferunt. Leoni VII successit, an. 939, obiitque an. 942. De eo habentur nonnullae epistolae et privilegia, CXXXII, 1087 .
 STEPHANUS X, papa. Gente Gallus, e nobili domo ducum Lotharingiae, primum fuit canonicus regularis S. Lamberti in Lotharingia, postea cardinalis diaconus et apostolicae sedis cancellarius. An. 1037 ad summum pontificatum assumptus est. Obiit an. 1058. De eo habes epistolas et privilegia, CXLIII, 866.
@@ -2902,7 +2901,7 @@ STEPHANUS, Stabulensis monachus et provisor ad Wibaldum abbat. mandat quae gesse
 STEPHANUS, Metensis episc. Medio XII saec. floruit; ad Wibaldum Corbeiensem abbatem scripsit, an. 1151, ut monachos Hasterienses ad obedientiam compelleret erga Walciodorensem ecclesiam. Scripsit quoque ad Theodericum abbat. Walciodor. quem accusatum dilapidationis citat ad synodum Metensem, eodem anno, CLXXXIX, 1367 , 1431 .
 
 
-[0529] {#pl.218.0529}
+[529] {#pl.218.529}
 STEPHANUS, Anglorum rex. Antea Blesensis comes, post Henrici I obitum, praejudicio Mathildis Henrici filiae coronam usurpavit, sed victus a Davide Scotiae rege, hanc deponere coactus est in gratiam Henrici Plantagenetae, Mathildis filii. Obiit an. 1154. De eo exstat diploma, an. 1136, de donis a patre factis Cluniaco, CLXXXIX, 1063 .
 STEPHANUS de Liciaco, prior IV Grandimont. Patria Lemovicensis, vir discretus, eleemosynarius et devotus, jejuniisque austerus, ordinem valde propagavit. Obiit an. 1161. Scribenda curavit gesta S. Stephani de Mureto fundatoris, CCIV, 1163.
 STEPHANUS, Meldensis episcopus, florebat XII saec., an. 1172. Pro S. Thoma Cantuar. exsule ad pap. Alexand. III scripsit, CC, 1414 , 1415 .
@@ -2921,7 +2920,7 @@ SUSO (Henricus), monachus ord. fratrum praedicatorum. Constantiae natus est. Obi
 SYLVESTER I (S.), papa. Natione Romanus ex patre Rufino natus, papae Miltiadi successit an. 314. Primum exsul in persecutione factus est, postea vero ad sedem suam reversus, Constantinum augustum baptizasse fertur in Pontificali S. Damasi; obiit an. 335. De eo supersunt capitula ac decreta, VIII, 795 .
 
 
-[0530] {#pl.218.0530}
+[530] {#pl.218.530}
 SYLVESTER II, papa. Antea nomine Gerbertus, natione Gallus, humili genere natus, Aureliani primum monachus, deinde abbas Bobiensis, praeceptor fuit vicissim Ottonis III imperat. et Roberti Francorum regis; postea in sedem archiepiscopalem Ravennae sublimatus est, et demum in S. Petri cathedram an. 999. Hanc tenuit ad annum 1003 quo obiit. Ab hoc eruditissimo viro exstant libellus De numerorum divisione; alter De geometria; liber De corpore et sanguine Domini; epistolae, diplomata, et nonnulla carmina, CXXXIX, 58 .
 SYMMACHUS senior et Aurelii Symmachi pater. Summam adhibuit curam ad filiorum instructionem, christianam tamen quam noverat fidem amplecti noluit et in antiquo Gentili cultu filios educavit in quo ad mortem usque isti perseveraverunt. De eo exstat epistola ad filium Aurelium. Obiit circa an. 360, XVIII, 147 .
 SYMMACHUS Aurelius, Roma oriundus, ejusdem urbis factus est senator et praefectus. Consulatum gessit an. 391. Infensum christianae religioni ubique se prodidit, imprimis in relatione pro ara Victoriae, quam imperatori Valentiniano obtulit. Adversarium habuit sanctum Ambrosium qui eum strenue et eleganter refellit. Ex eo supersunt epistolarum libri X stylo et elegantia florentium. Obiit an. 398, XVIII, 141.
@@ -2942,7 +2941,7 @@ TEDUINUS et ARDUINUS militia saeculari addicti terras dono contulerunt monasteri
 TELESPHORUS (S.) papa et mart. Ex Graecia oriundus successit S. Sixto in sede sancti Petri, et martyrii coronam adeptus est an. 139. Decreta quae ei supponuntur exstant apud Isidorum Merc., CXXX, 105 .
 
 
-[0531] {#pl.218.0531}
+[531] {#pl.218.531}
 TERALDUS monachus, ut videtur, Floriacensis, nobis tantum innotescit per epistolam quam scripsit cuidam Guidoni similiter monacho, CXXXVIII, 186 .
 TERRICUS, Templariorum magnus praeceptor, exeunte XII saec. an. 1187 floruit. Duas epistolas scripsit; aliam ad Fratres Templarios de clade christianorum, et alteram ad Henricum Anglorum regem De expugnata a Saracenis Hierosolyma, CCI, 1403 .
 TERTULLIANUS, presbyter, Carthagine natus an. 160 ex gentilibus parentibus, primum in cultu ethnico educatus, postea christianus factus est et presbyter, et ad fidem propugnandam multa conscripsit. Sed austeritate Montanistarum deceptus ad eos transiit, et ideo de hujus magni scriptoris fide dubitatur. Obiit an. 245, I, III.
@@ -2964,7 +2963,7 @@ THEOBALDUS, Blesensis comes. Devicto Odone an. 1125, Campania potitus est, et Lu
 THEOBALDUS IV, Campaniae et Briae comes palatinus et Navarrorum rex, per Blancam uxorem suam et Sanchii VII filiam, in Palaestinam profectus est an. 1239, unde reversus, obiit circa 1253. Quaedam cantilenae ipsi tribuuntur. De eo exstat diploma quo ceram largitur monachis Claraevallensibus an. 1232, CLXXXV, 1761 .
 
 
-[0532] {#pl.218.0532}
+[532] {#pl.218.532}
 THEOBAUDUS, Campaniae comes. De consensu Hugonis Altissiodor. episc., Hattonis Trecensis, D. Bernardi Claraevall. abbatis, et Guillelmi S. Martini abbatis, ecclesiam S. Lupi concessit canonicis sancti Martini ad divinum cultum in ea neglectum an. 1135, CLXXXV, 980 .
 THEOBAUDUS de Saliva, ecclesiae sanctae Mariae de Fonteneto donavit quidquid habebat infra terminos Puteolifranci, testibus Rainerio de Rochia, Gerardo de Castellione, sororio suo et aliis, absque anni nota saec. XII, CLXXXV, 1464 .
 THEODADRA, abbatissa sanctae Mariae Argentoliensis, mancipia quaedam cum Eginhardo abbate commutat an. 834, CIV, 604 .
@@ -2984,7 +2983,7 @@ THEODGRIMUS, diaconus et Aldgrini filius, omnem haereditatem quam a Ricfrido hab
 THEODO quidam, monasterio Morbacensi nonnulla bona vendidit in marca Hamaristodensi juxta Novum Brissacum, an. 730, Theoderico IV regnante, LXXXVIII, 1285 .
 
 
-[0533] {#pl.218.0533}
+[533] {#pl.218.533}
 THEODOLDUS et ejus frater Thrudgerus, filii Wiggeri, partem suae haereditatis dono contulerunt ecclesiae S. Salvatoris Werthinensis in pago Rurrigo, id est pastionem pro 20 porcis, quod actum est in Wertbinensi, an. 837, Ludovico Pio imper., XCIX, 810 .
 THEODORETUS, Cyrensis episc. Antiochiae natus, primum in coenobio prope Apamaeam monachus vixit, litteris ac scientiis colendis totum se dedit vastamque assecutus est eruditionem; aliquando ad Nestorii partes declinavit; sed paulo post eidem anathema dixit; Eutychianis restitit et ipsi imperatori a quo e sede dejectus est, deinde restitutus, multa scripta exaravit. Obiit autem an. 458. In nostris columnis quaedam exstant fragmenta, XLVIII, 1063 ; LIV, 845 ; LXXIV, 9 .
 THEODORICUS, Gothorum rex. Natus erat in Pannonia circa an. 455. Obiit an. 526. De eo exstant nonnullae praeceptiones et epistolae, LXIX, 503 ; LXXII, 1111 .
@@ -3008,7 +3007,7 @@ THEODOSIUS, Caesareae Bithyniae episc. monothelitarum partes secutus est, cujus 
 THEODULFUS, Aurelianensis episc. Natione Italus, et ex illustri Gothorum domo ortus, ut litterarum restaurator habetur. A Carolo Magno in Gallias adductus est, an. 808, sede pulsus est et in carcerem apud Andegavos trusus; sed juxta quosdam redintegratus est an. 821, quo obiit. De eo exstant Capitula ad presbyteros, liber de ordine baptismi, alter de Spiritu sancto, et carmina, CV, 187 .
 
 
-[0534] {#pl.218.0534}
+[534] {#pl.218.534}
 THEOGERUS, Metensis episc. E nobili genere ortus, frater Folcmari comitis, vitam monasticam primum professus est et ad sacerdotium promotus, quo munere tanta reverentia fungebatur ut, cum collo stolam imponeret pene deficeret; abbas deinde factus est S. Georgii in Hercynia silva, et paulo post ad episcopatum evectus. Obiit an. 1120. De musica scripsit, CLXIII, 778 .
 THEOGNIUS, episcopus Graecus. Vide EUSEBIUS.
 THEOPHYLACIAS, archidiaconus S. Sedis, VIII saec., an. 752, floruit. Duplicem conscripsit epistolam ad B. Bonifacium Moguntinum archiepisc. quem summe venerabatur, quem et confortatur adversus tribulationes, LXXXIX, 782 .
@@ -3029,7 +3028,7 @@ THOMAS, quondam abbas Mauriniacensis. Abdicato sponte regimine, ad S. Martinum d
 THOMAS BECKET (S.), archiepisc. Cantuar. Londinii natus an. 1117; a prima aetate litteris humanioribus initiatus est; deinde Parisios adiit, ibique valde profecit in juris canonici scientia; ordines suscepit an. 1138, et ob insigne meritum paulatim pervenit ad sedem Cantuariensem an. 1161. Sed cum rege Henrico rem gravissimam habuit, et demum a sceleratis trucidatus occubuit; an. 1174, ut martyr in Ecclesia colitur De eo supersunt multae epistolae variique tractatus, CXC, 9.
 
 
-[0535] {#pl.218.0535}
+[535] {#pl.218.535}
 THOMAS, monachus de Radolio, cujus pauca supersunt vestigia apud biographos, in fine XII saec. floruit. Vitam scripsit Ven. Petri Claraevall. abbatis quam Walchero abbati Longipontis nuncupavit, circa an. 1200, CCIX, 1007.
 THOMAS, Cisterciensis monachus, vir summe eruditus, praesertim in Scripturis quas solebat omni tempore manibus volvere et mente meditari; diu elaboravit commentarium in Canticum cantic. quem misit cum epistola ad Pontium Claromontanum episc. Exstat apud nos cum Joannis Algrini commentario collatum, circa an. 1200, CCVI, 9 .
 THOMAS Aquinas, Angelicus doctor nuncupatus. Gente Neapolitanus, in ordinem S. Dominici ingressus est. Magistrum habuit Albertum Magnum et scientia profecit praesertim coram crucifixo meditando. Summam theologicam insigne opus cum multo labore edidit. Obiit an. 1274. Hujus opera exstant in supplemento ad 217 tomos Patrologiae Latinae; sed de eo habetur elogium S. Bernardi Claraevall. abb., CLXXXV, 629 .
@@ -3055,7 +3054,7 @@ TUTILO (S), Sangallensis monachus circa finem saec. IX, an. 898 floruit. Itinera
 ### U
 
 
-[0536] {#pl.218.0536}
+[536] {#pl.218.536}
 U
 UDALRICUS (S.), episcopus Augustanus, floruit X saec., an. 973. Ex illo habentur sermo synodalis et charta, CXXXV. 999 , 1074 .
 UDALRICUS, Tegernseensis abbas. Perpauca ad nos de eo pervenerunt; tantum liquet eum scripsisse quatuor epistolas, circa an. 1048, CXLI, 1321 .
@@ -3077,7 +3076,7 @@ URBANUS V pap. Natione Gallus ex nobili domo natus, antea nomine Grimaldus, sext
 URSACIUS, Singidunensis episc., arianus. Vide VALENS.
 
 
-[0537] {#pl.218.0537}
+[537] {#pl.218.537}
 URSUS quidam clericus factus monasterium sanctimonialium in civitate Lucensi condidit, an. 722, cujus prima abbatissa constituta est filia ejus Ursa, LXXXVII, 1366 .
 URSUS, subdiaconus Ecclesiae Romanae, vitam Latine transtulit e Graeco S. Basilii, auctore S. Amphilochio Iconiensi episc. cui praefationem adjecit Ursus. Eodem tempore floruit ac Anastasius Bibliothecarius, scilicet an. 860, LXXIII, 293.
 USUARDUS, monachus Sangermanensis et presb. in coenobio S. Germani a Pratis Lutetiae Parisiorum, floruit sub Carolo Calvo, cui opus suum scilicet Martyrologium dedicavit an. 875; obiit circa 877, CXXIII, 600 .
@@ -3101,7 +3100,7 @@ VALRAMUS, ab aliis Walcrannus et Gualerannus sive item Wal Rabanus, Numburgensis
 VANDEMIRIS, nobilis vir et uxor ejus Erchamberta, variis Parisiorum ecclesiis plurima dona contulerunt circa an. 690. Charta haec, quae characteribus Merovingicis describitur, in multis locis lacera est. Data fuit sub episcopatu Sigefridi, et documenta maximi momenti complectitur, an. 690, LXXXVIII, 1216 .
 
 
-[0538] {#pl.218.0538}
+[538] {#pl.218.538}
 VASO, Leodiensis episc. qui Waso seu Wazo dictus est, primum capellanus fuit, Leodii deinde scholarum magister, capellanus Henrici III imperatoris, Decanus Leodiensis, praepositus et archidiaconus, tandem episcopus factus est an. 1042; obiit an. 1048. Ex eo supersunt epistolae et chartae, CXLII, 763 .
 VENANTIUS, Honorius Fortunatus. Vide FORTUNATUS.
 VERANUS (S.), Cabellitanus episc., cujus ignoramus patriam et genus, floruit VI saeculo exeunte Concilio Matisconensi interfuit an. 585. De eo superest sententia de clericis: non quaerendum quot sint, sed quanti valeant, LXXII, 701.
@@ -3122,7 +3121,7 @@ VICTORINUS MARIUS, gente Afer, teste Hieronymo, rhetoricam Romae docuit, et adeo
 VICTORIUS, Cenomanensis episcopus, concilio Turonensi interfuit an. 460, et una cum Leone Bituricensi et Eustochio Turonensi ad alios misit episcopus Lugdunensis epistolam qua excommunicati declarantur qui praetermisso ecclesiastico judicio, saecularem adierint potestatem clerici, an. 460, LIV, 1259 .
 
 
-[0539] {#pl.218.0539}
+[539] {#pl.218.539}
 VICTRICIUS (S.), Rotomagensis episc. Primum militiae saeculari addictus est. Miro modo ad fidem conversus, et sacerdos factus in Flandriam Christi Evangelium portavit. Ad episcopatum electus est an. 385, eo quod fama ejus de die in diem creverat in Ecclesia; obiit an. 410. Librum scripsit De laude sanctorum, XX, 438 .
 VIGILA, Albeldensis monachus in Hispania, de quo nihil traditur nisi quod continuationem dederit Chronici Albeldensis a Dulcidio incepti saec. IX, CXXIX, 1123 .
 VIGILIUS (S.), episcopus Trident. et martyr. Gente Romanus, Athenas adiit ut liberalibus studiis vacaret; episcopus postea factus est a Valeriano Aquileiensi episcopo. Duplici gloria coronatus est martyrii et virtutum; De eo supersunt duae epistolae an. 381, XIII, 344 .
@@ -3144,7 +3143,7 @@ VOLDARIUS, Aquileiensis patriarcha; statuit solemnitatem B. Mariae Magdalenae ce
 VOLMARUS alias Volkemarus. Complures Claraevall monachi S. Bernardi socii et discipuli narrationem contexuere miraculorum hujus S. Patris, an. 1150, CLXXXV, 385 .
 
 
-[0540] {#pl.218.0540}
+[540] {#pl.218.540}
 VOLUSIANUS, cui scripsit Augustinus, Melaniae Junioris avunculus fuisse creditur et Albinae frater; consulatum in Africa gessit cum tribuno Marcellino curantibus Melania nepti et Proclo Constantinop. episc. In extremis baptizatus est, juxta Photium et Metaphrastem. In epistola quasdam quaestiones S. Augustino posuit, an. 412, XXXI, 1233 .
 VULFADUS, episc. Bituric., in locum Radulphi suffectus est an. 866 a Carolo Calvo imperatore, cujus filium Carlomannum educavit. Pallium archiepiscopi obtinuit ab Adriano II papa an. 869, et vitam clausit an. 876. De eo superest epistola pastoralis ad parochos et parochianos suos, CXXI, 1136 .
 VULGRINUS, LXII archiepiscopus Bituric. Vir fuit nobilis, doctus, consilio providus et omni virtutum decore ornatus, qui D. Sugerium abbatem S. Dionysii consecravit, praesente Ludovico rege; ubi Girardus Engolismensis episc. vir factiosus partes Petri Leonis antipapae defendere coepit, ipse vehementer pro Innocentio II scripsit et omnes Galliae episcopos secum suis epistolis adduxit, an. 1130, CLXXX, 41 .
@@ -3167,7 +3166,7 @@ WALTERIUS PAGANUS, Teduini filius, quasdam dimisit consuetudines in gratiam mona
 WALTERIUS quidam, clericus de Montemirabili, monasterio S. Petri Carnot. remisit medietatem sepulturae, panis atque candelarum ecclesiae Alogiae quam usurpaverat an. 1080, CLV, 326 .
 
 
-[0541] {#pl.218.0541}
+[541] {#pl.218.541}
 WALTERIUS, Flodaldi filius, cum uxore sua et sorore Alodum Piei Villaris quem a Bernardo socero suo tenebat, simul et duos alios alodos dono contulit monast. S. Petri Carnot. an. 1080. De eo exstat et alia charta, CLV, 346 , 356 .
 WALTERIUS, episcop. Cabillonensis seu Gualterius dictus, electus est an. 1080; ad Cisterciensis ordinis fundationem et propagationem omnibus viribus intendit. Obiit an. 1120. Ejus exstant diplomata, CLX, 1166.
 WALTERIUS, Walterii Pineti filius, et ejus frater Henricus Claraevalli dederunt quidquid habebant juxta Petrecinium et in ejus finagio (absque anni mentione), an. 1147, CLXXXV, 988 .
@@ -3188,7 +3187,7 @@ WETZEL, vir irreligiosus et seditionis fautor, instat apud Fridericum imperatore
 WIBALDUS, Stabulensis, postea Corbeiensis abbas. Leodii natus est in Arduenna Silva, e nobilissima familia. Commissus est adhuc puer abbati Stabulensi ut instrueretur; inde Leodium venit ut studiorum curriculum absolveret. Monasticam vitam amplecti jam in mente habens domum Vasonis magistri intravit, et ita profecit ut brevi praepositus sit scholae. Inter Stabulenses monachus et abbas factus est, postea regimen Corbeiae monasterii assumpsit. Ille vir amicus fuit Lucii II papae et in aula imperatoris magna potitus est auctoritate, ita ut merito dictus sit Sugerius suae gentis: Obiit an. 1158. De eo exstant non paucae epistolae, CLXXXIX, 1075 .
 
 
-[0542] {#pl.218.0542}
+[542] {#pl.218.542}
 WIBERTUS, Tullensis archidiaconus, vitam conscripsit S. Leonis IX papae, qui primo Tullensis fuerat episcopus et ipsi coaevus, vixit an. 1055, CXLIII, 457.
 WIBOLDUS, Cameracensis episc., antea Noviomensis archidiaconus. Vir fuit aeque saecularibus et ecclesiasticis disciplinis imbutus. Electus est in episcop. an. 965. Ut clericos averteret a ludo alearum, ludum quemdam cum suis regulis composuit, quo virtutibus vitia domare ediscerent. Ipso anno ordinationis suae obiit, CXXXIV, 1007 .
 WICARDUS, abbas monasterii cujusdam non longe ab oppido Bonna, de reliquiarum dono gratias agit per epistolam, an. 840, CVI, 872 .
@@ -3212,7 +3211,7 @@ WIFREDUS seu Guifredus Narbonensis archiepisc. Ab Oliva Vicensi episcopo invitat
 WIGANDUS, Tharisiensis coenobii abbas, circa 1127. Ad Ottonem Bamberg. episc. scripsit eum exhortans ut e Pomerania quo Evangelium praedicare inceperat cito reverteretur; propter bella et incendia quae tum circa suum furebant monasterium quae et ejus praesentia tantum exstinguere posset, CLXXIII, 1342 .
 
 
-[0543] {#pl.218.0543}
+[543] {#pl.218.543}
 WIGO, Phyuthwangensis decanus, an. 980 floruit. De ejus biographia nihil fere superest. De eo exstant epistolae XIII, CXXXVII, 9 .
 WIGO, comes de Vizilia, juxta Gratianopolim, Hugonem Cluniac. abbat. monet ei et successoribus ejus concessum esse honorem de Vizilia, etsi quidam adversati fuerint, pro quibus indulgentiam expostulat, saec. XI, CLIX, 941 .
 WILFRIDUS (S.), Eboracensis episc. Multas passus est perturbationes propter quorumdam ambitionem; diu exsul exstitit a propria sede; Romam adiit ut papae causam suam committeret; sed Alfredo rege, qui eum deposuerat, jam emortuo, concilium convocavit, et in sedem restitutus est. In pace obiit an. 705. De eo exstat epistola ad Joannem VII papam, LXXXIX, 47 .
@@ -3233,7 +3232,7 @@ WILLELMUS, Petragoricensis episc. Pontio Cluniacensi abbati ecclesiam S. Theodor
 WILLELMUS, monachus Malmesburiensis. Genere Nortmannus, majorem vitae partem egit in monasteriis, tempus devovens litteris atque scientiis quod officiis non expendebatur. Dies ejus ortus et obitus incerti. De illo supersunt libri V Gestorum Anglorum, et libri V de gestis Anglorum Pontificum, liber unus De antiquitate Glastoniensis ecclesiae, et vita S. Vulstani, an. 1143, CLXXIX, 936 .
 
 
-[0544] {#pl.218.0544}
+[544] {#pl.218.544}
 WILLELMUS, Aeduensis ecclesiae decanus, ad Sugerium scripsit ut ratam haberet electionem Henrici ducis Burgundiae fratris et archidiaconi, in abbatem Cisterciens. an. 1147, CLXXXVI, 1371 .
 WILLELMUS, ecclesiae S. Sepulcri in Jerusalem prior factus, quasdam tulit constitutiones pro universis domibus congregationis suae; inde patriarcha factus est, floruit circa 1148, CLV, 1111 et passim.
 WILLELMUS, comes Nivernensis, cujus pater in Carthusiam secessit an. 1147; ibique a cane devoratus est. Ipse autem ab Hierosolymis rediens an. 1149, naufragio in itinere imminente se pluribus votis astrinxit, Sugerioque scripsit et obsecratus est ut apud S. Dionysium ipsum videre queat et cum eo colloqui, CLXXXVI, 1382 .
@@ -3256,7 +3255,7 @@ WILLELMUS, Papiensis cardinalis. Vide OTTO.
 WILLELMUS (S.), abbas S. Thomae de Paraclito in Dania. Ex nobili prosapia ortus, an. 1104, Hugoni abbati S. Germani de Pratis traditus est ut educaretur; fere omnes condiscipulos in studiis liberalium artium superavit. Factus canonicus regularis quae ad eum pertinebant fideliter exsequebatur; an. 1161 in Daniam cum venisset, factus est abbas Roschildensis, deinde S. Thomae Cantuar. Obiit an. 1202. Ex eo supersunt epistolarum libri II et diplomata, CCIX, 589 .
 
 
-[0545] {#pl.218.0545}
+[545] {#pl.218.545}
 WILLELMUS de Campania Ad albas manus dictus, archiepisc. Rhemensis, quartus filius Theobaldi IV comitis et Mathildis Carinthiacae. A juventute clero ascriptus est; deinde episcopus Carnotensis factus an. 1176, unde transiit ad archiepiscopatum Senonensem et demum ad ecclesiam Rhemensem. Obiit an. 1202. Ex illo supersunt epistolae et diplomata, CCIX, 825 .
 WILLIBALDUS, S. Bonifacii discipulus et biographus. In Anglia natus, litteris ediscendis incubuit in monasterio Waltheimensi; inde profectus est in Palaestinam ut loca sancta visitaret, et reversus apud montem Cassinum se recepit. Deinde an. 738 ad S. Bonifacium missus est a Gregorio III papa et presbyter ab eo ordinatus, tandem episcopus Eistetensis. De eo exstat Vita S. Bonifacii, LXXXIX, 536.
 WILLIBRORDUS (S.), Ultrajectinus episc. Gente Britannus, ad inferiorem Germaniam transiens a Sergio Romano pontifice, rogante Pipino Francorum rege, Ultrajecti archiepisc. factus est; quam ecclesiam rexit 40 annos. Obiit an. 739. De illo exstant diplomata, LXXXIX, 537 .
@@ -3274,7 +3273,7 @@ WOLFOALDUS seu Wolfaudus et ejus uxor Adalsinda plurima dona contulerunt monaste
 WOLPHELMUS (B.), Brunswillerensis abbas prope Coloniam in Ripuarensi pago. Ex illustri prosapia ortus adhuc puer liberalium artium disciplinam professus est apud Coloniam, sed mox ruptis voluptatum terrenarum catenis S. Maximinum apud Treviros adiit et monachus effectus est, non multo post abbas electus est Brunswillerensis. Libros scripsit De sacramento altaris, an. 1100, CLIV, 403.
 
 
-[0546] {#pl.218.0546}
+[546] {#pl.218.546}
 WOLSTANUS, monachus Wintoniensis in Anglia. Ethelwoldi fuit discipulus; floruit X saeculo, an. 993, vitam scripsit S. Swithini episcop. Wintoniensis et Ethelvoldi, CXXXVII, 79
 WRACHARIUS, Brunhari cujusdam filius, nonnullas terras donavit B. Ludgero monasterii Werthinensi abbati, quod actum est an. 799, Carolo Magno regnante, XCIX, 815 .
 

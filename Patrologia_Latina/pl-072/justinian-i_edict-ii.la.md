@@ -1,17 +1,17 @@
 ---
-id: pl.072.6260
-sigla: pl.72.edict-ii
+id: pl.072.6260.la
+work: pl.072.6260
 title: "Edict II"
-work: "Edict II"
 creator: "Justinian I"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 72"
+authority-type: father
+edition: "PL 72"
 columns: "72"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6260.xml)"
 status: current
-anchors: "sigla.reference — {#pl.72.colN}"
+anchors: "migne-column — {#pl.72.colN}"
 ---
 
 # Edict II
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.72.colN}"
 **Author**: Justinian I  
 **Series**: PL 72  
 **Columns**: 72  
-
 [72] {#pl.72.72}
 Edictum II
 JUSTINIANI EDICTUM CONTRA THEODORUM MOPSUESTENUM.

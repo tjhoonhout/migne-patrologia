@@ -1,17 +1,17 @@
 ---
-id: pl.141.3077
-sigla: pl.141.letters-and-diplomas
+id: pl.141.3077.la
+work: pl.141.3077
 title: "Letters and diplomas"
-work: "Letters and diplomas"
 creator: "Benedictus IX"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 141"
+authority-type: father
+edition: "PL 141"
 columns: "141"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3077.xml)"
 status: current
-anchors: "sigla.reference — {#pl.141.colN}"
+anchors: "migne-column — {#pl.141.colN}"
 ---
 
 # Letters and diplomas
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.141.colN}"
 **Author**: Benedictus IX  
 **Series**: PL 141  
 **Columns**: 141  
-
 [141] {#pl.141.141}
 Epistolae et diplomata
 BENEDICTI IX PAPAE EPISTOLAE ET DIPLOMATA.
@@ -186,5 +185,5 @@ REVERENDISSIMO Patri patrum gratia et nomine BENEDICTO, POPPO, licet indignus, d
 Superiori tempore, cum, annuente venerandae memoriae domino Joanne, in hac sancta sede apostolica praedecessore vestro, amore visionis sepulcri Dei hominis Jesu Christi, Jerusalem profectus peregre fuissem, in regione nostra pravorum hominum supercrevit iniquitas, ita ut nec adhuc manus possint ab incoepta retrahere nequitia, omnia per circuitum diripientes et devastantes. Super quo saepissime deprecatus sum faciem domini mei regis, quatenus manum mihi porrigeret suae animadversionis, nihil profeci; saepe etiam supra nominato praedecessori vestro, pro eodem supplicavi, nec quidquam usque adhuc consolationis impetravi. Quam ob rem desidero ut vel nunc solatietur mihi Deo amabilis paternitas vestra, mittatque virum de honoratioribus ac prudentioribus vestris, qui mihi in necessitatibus meis consilio simul et auxilio suffragetur: auxilietur, dico, de adversis; consilietur vero de his quae latere non credo aures vestrae sanctitatis. At vero si hactenus vos latuerunt, jam nunc obsecro uti benignum litteris meis accommodare velitis auditum. Vir quidam vitae sanctitate laudabilis apud nos diebus istis ex hac luce migravit; quem, si signis et virtutibus quae per eum Dominus operatur, credere debeamus, procul dubio eum cum sanctis aeternae beatitudinis habere consortium non dubitamus. Sed non tam signa quae fidelibus et infidelibus communia sunt, quam fidei virtus qua fideles ab infidelibus sequestrati sunt, qua ipse dum adhuc in corpore maneret, plurimum viguit, de ejus sanctitate nos certos reddit. Proinde accersivit nos tam clerus quam populus Ecclesiae nostrae, obsecrantes uti litteris nostris ad hanc apostolicam sedem, cui vos, auctore Deo, praesidetis, cum illius viri sancti vita et miraculis missis peteremus, quod petitione dignum credimus; quatenus, si ita vobis cautum videatur, dato nobis vestri apostolatus decreto, nomen ejus liceat cum sanctorum nominibus conscribi, caeteraque honoris sanctis debiti ipsi impendi. Itaque quid solatii, quid consilii super allevatione angustiarum nostrarum hinc et inde obortarum, prudentia vestra mihi ineundum decreverit, sine longa temporis dilatione dignemini insinuare. Honor vester et meritum apud Deum et homines augeatur.
 
 
-[141] {#pl.141.141}
+[141] {#pl.141.141.2}
 Quem quidem et honestas morum, sicut nomen indicat, etc. Quod fuerit viri hujus, ad suffragandum Trevirensi archiepiscopo a summo pontifice missi, nomen, quaeve conditio, nusquam expressum legitur; prudens tamen est et variis suffulta adminiculis conjectura Papebrochii in Actis SS. mensis Junii tom. I, p. 97, lit. A, eum fuisse Gratianum archipresbyterum, laudatissimum virum, qui deinde Benedictum et Silvestrum de pontificatu contendentes, ab ejusdem usurpatione prudenter deduxit; et pontifex electus, ipsemet dictus est Gregorius VI; licet postea pontificatui cesserit, quia voluit. Tam scilicet in opere consecrationis, quam etiam in unctione confirmationis. Sub medium demum saeculi XIII archiepiscopi et episcopi Germaniae suffraganeos titulares, eosque ordinarios paulatim assumpserunt; concilio Lateranensi, gravibus de causis, nuper indulgente, ut ubi publica negotia, valetudo, incursiones hostiles, litterarum ac doctrinae inopia obstarent, episcopis adjutorem in partem curarum asciscere fas esset. Unde Theodericus II, archiep. Trev. omnium primus, quantum quidem constat, circa annum 1241, Henricum Osiliensem episcopum adhibuit suffraganeum. Itaque pro te non vulgaris exempli habendum est, quod jam saeculo XI Romanus pontifex Trevirensi archipraesuli submiserit episcopum titularem, qui eum in opere consecrationis, et unctione confirmationis, aliisque necessitatibus adjuvet. Itaque conventi atque pulsati a charissimo fratre nostro D. Poppone. Multis saeculis sola auctoritate episcopali canonizatio, sive relatio in sanctorum catalogum fiebat. S. Udalrici Augustani episcopi canonizatio (cujus diploma exstat in Bullar. Mag. Rom. tom. I, p. 22, edit. Luxemb.) omnium prima fuisse creditur inter eas quae a sede Romana postulata et a Joanne XV PP. anno 993 solemniter decreta fuit. Vid. Mabillon. tom. IV Annal. Benedict. lib. I, n. 77, p. 82. Hanc vero secunda excepit, praesens nostra S. Simeonis. Papebrochius Act. SS. mensis Junii, tom. I, p. 96, lit. B. Collecta Romani nostri Cleri splendida fraternitate. Cum primitus a Romanis pontificibus canonizationes fierent, eas non nisi comprobante generali synodo decerni consuevisse, tradit Christianus Lupus Scholiorum tom. III, p. 569, usque dum Eugenius III primus sine concilio in solo suo consistorio canonizavit S. Henricum imp. de plenitudine potestatis, hac usus ratione quod Romanae Ecclesiae auctoritas sit omnium conciliorum fundamentum. Vid. bullam canonizationis in Bull. M. Rom. loc. cit. p. 31. Ex quo tempore pontifices sibi hanc auctoritatem privative reservarunt; tandemque generaliter, et ab omnibus Ecclesiis recepta fuit haec pontificia reservatio, potissimum auctoritate cujusdam decretalis Gregorii IX, in cap. 1, X, De reliq. et venerat. sanctorum. Sic in autographo.

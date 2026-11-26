@@ -1,25 +1,24 @@
 ---
-id: pl.139.6899
-sigla: pl.139.on-the-nineteen-year-cycles
+id: pl.139.6899.la
+work: pl.139.6899
 title: "On the Nineteen-Year Cycles"
-work: "On the Nineteen-Year Cycles"
 creator: "The Maurist Editors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 139"
-columns: "139–0573"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 139"
+columns: "139–573"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6899.xml)"
 status: current
-anchors: "sigla.reference — {#pl.139.colN}"
+anchors: "migne-column — {#pl.139.colN}"
 ---
 
 # On the Nineteen-Year Cycles
 
 **Author**: The Maurist Editors  
 **Series**: PL 139  
-**Columns**: 139–0573  
-
+**Columns**: 139–573  
 [139] {#pl.139.139}
 De circulis decennovennalibus
 DE CIRCULIS DECENNOVENNALIBUS BEDAE VENERABILI ASCRIPTIS.( Histoire littéraire de la France, tom. VII, pag. 177, in ABBONE Floriacensi.)
@@ -28,7 +27,7 @@ Sigebert (Script. c. 139) lui rend plus de justice, et ne craint pas de dire que
 Aimoin ajoute qu' Abbon, dans la suite, poussa encore son travail beaucoup plus loin, en dressant des cycles pour mille cinq cent quatre-vingt quinze ans, ou environ. La préface de ce nouvel ouvrage, selon le même historien, était adressée aux moines de Fleury; et l' auteur y parlait de l' année de la mort de S. Benoît du Mont Cassin. C' est cet ouvrage que Trithème, Jacques Philippe de Bergame et autres ont connu sous le titre d' Additions au commentaire du Cycle de Victorius, dont ils savent les distinguer (TRIT. ib.; POSS. ib.) .
 
 
-[0573] {#pl.139.0573}
+[573] {#pl.139.573}
 La notice qu' Aimoin nous en donne, rapprochée de l' écrit sur le même sujet, imprimé au premier volume des oeuvres du Vénérable Bède (t. I, p. 823) , fait voir que c' est là l' ouvrage d' Abbon dont nous entreprenons de rendre compte. Son nom à la vérité n' y paraît pas, non plus que l' inscription par laquelle il l' adressait à ses frères de Fleury, mais il n' y a qu' à lire la préface pour y reconnaître celle dont parle Aimoin, et l' une des lettres manuscrites d' Abbon, que dom Mabillon dit avoir eues entre les mains. Outre que ce sont les mêmes caractères dans l' une et l' autre pièce, comme aussi dans la notice qu' en donne Aimoin, le titre de l' ouvrage, qui est intitulé: Decennovales Circuli, Cycles de dix-neuf ans, annonce, conformément à ce qu' on lit dans Aimoin, qu' ils sont pour mille cinq cent quatre-vingt-quinze ans. On a peine à comprendre comment on a attribué cet ouvrage au vénérable Bède, qui y est cité au moins deux fois. L' expression du chroniqueur d' Anjou, rapportée plus haut: Qui Cyclos XVIIII scripsit, dit-il, en parlant d' Abbon, pourrait bien désigner l' écrit dont il est ici question plutôt que le commentaire sur Victorius. Cet écrivain en effet a pu avoir en vue d' exprimer le terme decennovales par le nombre de dix-neuf qu' il emploie.
 Quoi qu' il en soit, ce qu' Abbon a exécuté dans l' ouvrage précédent par rapport à Victorius, dont il a corrigé les erreurs, il l' entreprend dans celui-ci, à l' égard de Denys le Petit, dont il se propose de rectifier les supputations. Après sa préface, où il parle à deux différentes fois de la mort de S. Benoît, il rapporte en entier le Cycle de ce fameux computiste romain, et donne ensuite deux exemples ou modèles de la façon qu' il aurait dû procéder dans ses opérations chronologiques. Après quoi viennent deux autres exemples pris du Cycle de S. Cyrille d' Alexandrie, qui sont suivis du Cycle entier de dix-neuf ans de la façon de notre auteur. La dernière partie de l' ouvrage sont les supputations, pour trouver chaque année le jour de la lune qui doit fixer la fête de Pâques pendant tout le cours de ce cycle, supputations qui devaient servir, suivant le titre, depuis l' année de l' Incarnation jusqu' à l' an mil cinq cent quatre vingt-quinze.
 A la tête se lit encore, sous le nom du prêtre Bède et le titre de préface, une courte explication de ce qu' on entend par cycle pascal. Mais quelques manuscrits où se trouve cette explication sous le titre de lettre, la donnent à Abbon (MONTF. ib., p. 23) ; ce qui est conséquent et confirme ce que nous venons d' établir. Notre savant abbé y explique clairement les huit colonnes qui entrent ordinairement dans la construction d' un cycle pascal. Suivent après huit grands vers, où il y a de l' art, et qu' Abbon paraît avoir faits pour qu' on retînt mieux les règles de son explication, qu' il a eu le secret d' y faire entrer.

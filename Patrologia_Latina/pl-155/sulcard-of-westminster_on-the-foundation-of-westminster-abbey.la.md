@@ -1,17 +1,17 @@
 ---
-id: pl.155.8454
-sigla: pl.155.on-the-foundation-of-westminster-abbey
+id: pl.155.8454.la
+work: pl.155.8454
 title: "On the Foundation of Westminster Abbey"
-work: "On the Foundation of Westminster Abbey"
 creator: "Sulcard of Westminster"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 155"
+authority-type: father
+edition: "PL 155"
 columns: "155"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/8454.xml)"
 status: current
-anchors: "sigla.reference — {#pl.155.colN}"
+anchors: "migne-column — {#pl.155.colN}"
 ---
 
 # On the Foundation of Westminster Abbey
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.155.colN}"
 **Author**: Sulcard of Westminster  
 **Series**: PL 155  
 **Columns**: 155  
-
 [155] {#pl.155.155}
 De fundatione abbatiae Westmonasteriensis
 SULCARDI MONACHI LIBELLUS DE FUNDATIONE ABBATIAE WESTMONASTERIENSIS.( Monastic. Anglic. I, 57.)

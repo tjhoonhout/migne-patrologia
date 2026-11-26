@@ -1,17 +1,17 @@
 ---
-id: pg.007.2858
-sigla: pg.7.index-of-principal-matters-rerum-præcipuarum
+id: pg.007.2858.grc
+work: pg.007.2858
 title: "Index of Principal Matters (Rerum Præcipuarum)"
-work: "Index of Principal Matters (Rerum Præcipuarum)"
 creator: "Irenaeus of Lyon"
 language: grc
 original-language: yes
-authority-type: patristic
-volume: "PG 7"
+authority-type: father
+edition: "PG 7"
 columns: "1987–2017"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Graeca (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pg/2858.xml)"
 status: current
-anchors: "sigla.reference — {#pg.7.colN}"
+anchors: "migne-column — {#pg.7.colN}"
 ---
 
 # Index of Principal Matters (Rerum Præcipuarum)
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pg.7.colN}"
 **Author**: Irenaeus of Lyon  
 **Series**: PG 7  
 **Columns**: 1987–2017  
-
 [1987] {#pg.7.1987}
 
 

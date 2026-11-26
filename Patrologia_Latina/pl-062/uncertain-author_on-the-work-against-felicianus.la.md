@@ -1,25 +1,24 @@
 ---
-id: pl.062.1223
-sigla: pl.62.on-the-work-against-felicianus
+id: pl.062.1223.la
+work: pl.062.1223
 title: "On the Work Against Felicianus"
-work: "On the Work Against Felicianus"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 62"
-columns: "62–0542C"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 62"
+columns: "62–542C"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1223.xml)"
 status: current
-anchors: "sigla.reference — {#pl.62.colN}"
+anchors: "migne-column — {#pl.62.colN}"
 ---
 
 # On the Work Against Felicianus
 
 **Author**: Uncertain author  
 **Series**: PL 62  
-**Columns**: 62–0542C  
-
+**Columns**: 62–542C  
 [62] {#pl.62.62}
 In Contra Felicianum
 CONTRA FELICIANUM.
@@ -27,11 +26,11 @@ CONTRA FELICIANUM.
 ### Pag. 331. Ad Optatum.
 
 
-[0541] {#pl.62.0541}
+[541] {#pl.62.541}
 Pag. 331. Ad Optatum.
 
 
-[0541C] {#pl.62.0541c}
+[541C] {#pl.62.541c}
 159 Nomen hoc non inveni in mss. nostris codicibus; retinui tamen ex editis, in quos ex antiquo aliquo manu exarato exemplari derivatum esse non dubitavi.
 
 ### Pag. 342. Profanus incorporei praedicator.
@@ -41,7 +40,7 @@ Ita codices Jurensis, Benignianus, Cartusiae Portarum, et Genavensis, ubi prius 
 ### Pag. 349. Demiserit.
 
 
-[0542C] {#pl.62.0542c}
+[542C] {#pl.62.542c}
 Pag. 349. Demiserit.
 Codex Portarum et Genavensis semiserit. In Jurensi et Benigniano, remiserit.
 

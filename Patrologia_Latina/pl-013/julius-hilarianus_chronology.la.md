@@ -1,17 +1,17 @@
 ---
-id: pl.013.6249
-sigla: pl.13.chronology
+id: pl.013.6249.la
+work: pl.013.6249
 title: "Chronology"
-work: "Chronology"
 creator: "Julius Hilarianus"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 13"
+authority-type: father
+edition: "PL 13"
 columns: "13"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6249.xml)"
 status: current
-anchors: "sigla.reference — {#pl.13.colN}"
+anchors: "migne-column — {#pl.13.colN}"
 ---
 
 # Chronology
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.13.colN}"
 **Author**: Julius Hilarianus  
 **Series**: PL 13  
 **Columns**: 13  
-
 [13] {#pl.13.13}
 Chronologia
 Q. JULII HILARIANI CHRONOLOGIA SIVE LIBELLUS DE MUNDI DURATIONE.
@@ -98,5 +97,5 @@ XVIII. Superato igitur et interfecto Antichristo, summa completa annorum sex mil
 XIX. Quapropter omnem animam praemonuit Dominus Christus in Evangelio ad credendum in se ante esse currendum, non eo tempore quo et poena aeterna impiis, et merces bona sanctis reddatur necesse est pro meritis singulorum: Rogate, inquit, ne fiat fuga vestra hieme aut sabbato (Matth. XXIV, 20) . Post septimum et millesimum annum solvetur Satanas de carcere suo, et exiet seducere gentes Gog et Magog; et congregans eas ad castra Sanctorum quasi pugnaturas: et descendet ignis de coelo, et consummabuntur omnes homines: et tunc erit secunda resurrectio omni carni; et judicabuntur omnes judicio Dei justo pro eo quod non crediderunt, sed sibi placuerunt in justitiis. Et post hoc, auferetur coelum hoc et terra ista; et civitas illa quae in Apocalypsi descripta est, parata de coelo descendet cum divitiis Dei, in qua justi habitabunt: et erit coelum novum et terra nova, et utraque in perpetuitate manebunt: impii in ambustione aeterna; justi autem cum Deo in vita aeterna. Amen.
 
 
-[13] {#pl.13.13}
+[13] {#pl.13.13.2}
 Eligere. Suspecta lectio. Ore. Forte ex ore. Vere sapienter. Forte verae sapientiae. Et mox inde pro unde. Qui. Forte quia. Mox vero potest pro potuit. Veritatem. Ita rescripsimus pro varitatem editorum. Aut plene dixerim. Forte haud plene dixerint. Ejus mundi. Forte ejusmodi. Melius 2237, eo enim redit. Et gen. Forte melius, cum gen. Melius 70. Melius 98. Sic. Leg. qui sic. Possit. Forte posset. Melius III M. Anno. Forte annos vel annis. Semergar. Al. Samgar. Godolias. Melius Gotholia, mater Ochoziae. Et exorandas injust. Sec. LXX, καὶ τοῦ ἐξιλάσασθαι ἀδικίας. De proventu, etc. Locum mendosum suspicor. LXX, Ἀπὸ ἐξόδου λόγου τοῦ ἀποκριθῆναι, Ab exitu sermonis ad respondendum. Melius, post 62 hebdomadas occidendum Dominum.

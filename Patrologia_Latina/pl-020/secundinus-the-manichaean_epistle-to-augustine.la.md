@@ -1,17 +1,17 @@
 ---
-id: pl.020.8278
-sigla: pl.20.epistle-to-augustine
+id: pl.020.8278.la
+work: pl.020.8278
 title: "Epistle to Augustine"
-work: "Epistle to Augustine"
 creator: "Secundinus the Manichaean"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 20"
+authority-type: father
+edition: "PL 20"
 columns: "20"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/8278.xml)"
 status: current
-anchors: "sigla.reference — {#pl.20.colN}"
+anchors: "migne-column — {#pl.20.colN}"
 ---
 
 # Epistle to Augustine
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.20.colN}"
 **Author**: Secundinus the Manichaean  
 **Series**: PL 20  
 **Columns**: 20  
-
 [20] {#pl.20.20}
 Epistola ad Augustinum
 ANNO DOMINI CCCCV. SECUNDINUS MANICHAEUS, EPISTOLA AD AUGUSTINUM.

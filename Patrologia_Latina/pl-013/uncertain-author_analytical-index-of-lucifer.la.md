@@ -1,17 +1,17 @@
 ---
-id: pl.013.1265
-sigla: pl.13.analytical-index-of-lucifer
+id: pl.013.1265.la
+work: pl.013.1265
 title: "Analytical index of Lucifer"
-work: "Analytical index of Lucifer"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 13"
+authority-type: father
+edition: "PL 13"
 columns: "13"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1265.xml)"
 status: current
-anchors: "sigla.reference — {#pl.13.colN}"
+anchors: "migne-column — {#pl.13.colN}"
 ---
 
 # Analytical index of Lucifer
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.13.colN}"
 **Author**: Uncertain author  
 **Series**: PL 13  
 **Columns**: 13  
-
 [13] {#pl.13.13}
 Index analyticus Luciferi
 INDEX ANALYTICUS OPERUM LUCIFERI CALARITANI.
@@ -51,5 +50,5 @@ U
 V Syrianus dux, jussu Constantii, Alexandrinos catholicos vexat, 915. Ursacius episcop. Singidunensis, Arianus, Constantii Imp. amicus, 777. Quid egerit cum Valente in concilio Mediolanensi, ibid. Edictum Constantii populo Mediolanensi legendum profert. 780. Similia Georgio Cappadoci, 830. Valens episcopus Mursae, Arianus, comparatur Simoni Mago, 765. Constantio imp. familiaris, 777. Primas gessit in concilio Mediolanensi contra S. Athanasium, ibid. Edictum Constantii populo Mediolanensi legendum profert, 780. Similis Georgio Cappadoci, 830. Velum, quo imperatoris interius cubiculum occludebatur, 1009, 1014.
 
 
-[13] {#pl.13.13}
+[13] {#pl.13.13.2}
 This index refers only to the works of Lucifer Calaritanus on columns 767 to 1050.

@@ -1,17 +1,17 @@
 ---
-id: pl.179.8895
-sigla: pl.179.on-the-antiquity-of-the-church-of-glastonbury
+id: pl.179.8895.la
+work: pl.179.8895
 title: "On the Antiquity of the Church of Glastonbury"
-work: "On the Antiquity of the Church of Glastonbury"
 creator: "William of Malmesbury"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 179"
+authority-type: father
+edition: "PL 179"
 columns: "179–1734B"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/8895.xml)"
 status: current
-anchors: "sigla.reference — {#pl.179.colN}"
+anchors: "migne-column — {#pl.179.colN}"
 ---
 
 # On the Antiquity of the Church of Glastonbury
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.179.colN}"
 **Author**: William of Malmesbury  
 **Series**: PL 179  
 **Columns**: 179–1734B  
-
 [179] {#pl.179.179}
 De antiquitate ecclesiae Glastoniensis
 WILLELMI MALMESBURIENSIS LIBER DE ANTIQUITATE GLASTONIENSIS ECCLESIAE.(Ex codice ms. collegii Trinitatis Cantabrig. edidit GALE, Historiae Britannicae, Saxonicae Anglo-Danicae Scriptores XV. Oxoniae 1691, fol.)

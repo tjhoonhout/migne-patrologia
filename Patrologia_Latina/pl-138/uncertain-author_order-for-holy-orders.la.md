@@ -1,17 +1,17 @@
 ---
-id: pl.138.1713
-sigla: pl.138.order-for-holy-orders
+id: pl.138.1713.la
+work: pl.138.1713
 title: "Order for Holy Orders"
-work: "Order for Holy Orders"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 138"
+authority-type: father
+edition: "PL 138"
 columns: "138"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1713.xml)"
 status: current
-anchors: "sigla.reference — {#pl.138.colN}"
+anchors: "migne-column — {#pl.138.colN}"
 ---
 
 # Order for Holy Orders
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.138.colN}"
 **Author**: Uncertain author  
 **Series**: PL 138  
 **Columns**: 138  
-
 [138] {#pl.138.138}
 Ordo de sacris ordinibus
 ORDO DE SACRIS ORDINIBUS.
@@ -385,5 +384,5 @@ Secreta. Omnipotens sempiterne Deus, altare nomini tuo dicatum, etc.
 Praefatio. VD. et justum est aequum et salutare, nos tibi semper et ubique gratias agere. Dne sce Pater omnipotens aeterne Deus per Christum Dominum nostrum. Per quem te supplices deprecamur, ut altare hoc sanctis usibus praeparatum coelesti dedicatione sanctifices, ut sicut Melchisedec sacerdotis praecipui oblationem dignatione mirabili suscepisti, ita inposita novo huic altari munera semper accepta ferre digneris; ut populus, qui in hanc ecclesiae domum sanctam convenit, per haec libamina coelesti sanctificatione salvatus, animarum quoque suarum salutem perpetuam consequantur. Ad Com. Quaesumus Domine, ut hoc in loco, quem nomini tuo, etc.
 
 
-[138] {#pl.138.138}
+[138] {#pl.138.138.2}
 In msc. bibl. Caes. theol. 277 habetur peculiaris ordo qualiter episcopus in Romana Ecclesia ordinatur, ibique post Introitum, Gloria in excelsis et orationem processionemque jam consecrandi. Incipit examinatio in ordinatione episcopi secundum Gallos, eadem quae in Pontificali Romano habetur; Antiqua sanctorum Patrum institutio docet, etc. In eodem codice immediate ante missas votivas, quarum prima est die Dominica de sancta Trinitate, additur de ordinatione episcopi: Ad pontificem ordinandum quae addi debeant in consecratione, cujus initium est: Deus honorum omnium, ad locum, et idcirco huic famulo tuo quem apostolicae sedis praesulem et primatum omnium qui in orbe terrarum sunt sacerdotum ac universalis Ecclesiae tuae doctorem dedisti et ad summi sacerdotii ministerium elegisti, hanc quaesumus, Domine, gratiam largiaris. Tribuas ei cathedram pontificalem ad regendam Ecclesiam tuam et plebem universam. Nuper Benedictus XIV, qui de synodis lib. II, c. 6, ostendit pontificem R. etiam episcopis potestatem dedisse λόγιον, πολυστάυριον, seu φαινόλιον, ut Graecis pallium dicitur, gestandi, benedictionem etiam solemnem pallii ordinavit. Licet enim, ut singulari bulla eam in rem edita loquitur, non dubitaverit, quin pallii traditioni seu transmissioni solemnis semper praemissa fuerit benedictio, quia tamen hujusmodi benedictionis ritus nonnullas mutationes in evolutione temporum subiisse dignoscitur, officii nostri, pergit, esse judicavimus illius formam perpetuis futuris temporibus observandam constituere, ac praesentium literarum auctoritate firmare. Constitutionem hanc dedit integram Jos. Catalanus t. I Caeremonialis S. R. E., p. 341; legi etiam merentur, quae item in Caeremoniali episc. t. I, c. 16, §, commentatur de forma pallii decurtari coepta Sixti IV aetate. Vid. idem ad Pontificale R., lib. I, tit. 14; Ducangius, de inferioris aevi numismatibus § 6, 7, 9; Jo. Maragonius in proleg. ad chronologiam R. P. basilicae Ostiensis c. 10, Barthelius de Pallio. Quae hodieque in rituali Romano legitur rubrica in ritu celebrandi matrimonii sacramentum, respicit usum antiquissimum, quo veluti benedictionis nuptialis vice erat missa, quam vol. I, p. 258, adduximus eamdem fere, quae in Leonino, Gelasiano, Gregorianis sacramentariis antiquis, et recentioribus seu hodiernis missalibus legitur, tantum quod in nostro sacramentario ea desideretur, rubrica, quae locum et modum benedictionis proprie spectat: Et dicis orationem Dominicam, et sic eam (sponsam) benedicis his verbis: Deus qui mundi crescentis exordium, etc. Sic autem habet rubrica ritualis Romani post benedictionem annuli: His expletis, si benedicendae sint nuptiae, parochus missam pro sponso et sponsa, ut in missali Romano celebret, servatis omnibus quae praescribuntur. In Pontificali Rom. variat. leguntur in eo etiam tres sequentes orationes. Pontificale Rom. alitur. Idem: Ad te revertentem propitius respice. Quae sequuntur partim in Pontificali, partim in missali Rom. leguntur.

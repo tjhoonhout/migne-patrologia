@@ -1,17 +1,17 @@
 ---
-id: pl.090.2180
-sigla: pl.90.interpretation-of-the-sibylline-oracles
+id: pl.090.2180.la
+work: pl.090.2180
 title: "Interpretation of the Sibylline Oracles"
-work: "Interpretation of the Sibylline Oracles"
 creator: "Uncertain author (Bede?)"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 90"
+authority-type: father
+edition: "PL 90"
 columns: "90–1186C"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2180.xml)"
 status: current
-anchors: "sigla.reference — {#pl.90.colN}"
+anchors: "migne-column — {#pl.90.colN}"
 ---
 
 # Interpretation of the Sibylline Oracles
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.90.colN}"
 **Author**: Uncertain author (Bede?)  
 **Series**: PL 90  
 **Columns**: 90–1186C  
-
 [90] {#pl.90.90}
 Interpretatio Sibyllinorum verborum
 SIBYLLINORUM VERBORUM INTERPRETATIO. (Hanc sibyllinorum verborum interpretationem Bedae etiam a nonnullis ascriptam, ne desideraretur, hic apposuimus.)

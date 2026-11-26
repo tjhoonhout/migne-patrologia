@@ -1,17 +1,17 @@
 ---
-id: pl.122.6157
-sigla: pl.122.commentaries-on-the-gospel-according-to-john
+id: pl.122.6157.la
+work: pl.122.6157
 title: "Commentaries on the Gospel according to John"
-work: "Commentaries on the Gospel according to John"
 creator: "John Scottus Eriugena"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 122"
+authority-type: father
+edition: "PL 122"
 columns: "122"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6157.xml)"
 status: current
-anchors: "sigla.reference — {#pl.122.colN}"
+anchors: "migne-column — {#pl.122.colN}"
 ---
 
 # Commentaries on the Gospel according to John
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.122.colN}"
 **Author**: John Scottus Eriugena  
 **Series**: PL 122  
 **Columns**: 122  
-
 [122] {#pl.122.122}
 Commentarii in Evangelium secundum Joannem
 II. JOANNIS SCOTI COMMENTARII IN S. EVANGELIUM SECUNDUM JOANNEM. FRAGMENTUM IV.E codice eodem.
@@ -33,5 +32,5 @@ Sanctus Ambrosius per subjectum ordinem enumerat memoratas orationes: orationes,
 Cetera desunt.
 
 
-[122] {#pl.122.122}
+[122] {#pl.122.122.2}
 Cod., uri; f. nostri, ut paulo post? Cod. omnis. Cod. omnis. Cod. postolatio. Unum aut duo verba desunt - ubi exstabant, membrana abscissa est. Forte legendum ut praedictum est.

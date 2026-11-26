@@ -1,17 +1,17 @@
 ---
-id: pl.165.3374
-sigla: pl.165.letters
+id: pl.165.3374.la
+work: pl.165.3374
 title: "Letters"
-work: "Letters"
 creator: "Bruno of Asti"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 165"
+authority-type: father
+edition: "PL 165"
 columns: "165"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3374.xml)"
 status: current
-anchors: "sigla.reference — {#pl.165.colN}"
+anchors: "migne-column — {#pl.165.colN}"
 ---
 
 # Letters
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.165.colN}"
 **Author**: Bruno of Asti  
 **Series**: PL 165  
 **Columns**: 165  
-
 [165] {#pl.165.165}
 Epistolae
 EPISTOLAE S. BRUNONIS
@@ -60,5 +59,5 @@ IV. AD B. PRAEPOSITUM ET CUNCTOS FRATRES S. GEORGII.( Ex eodem codice Riccardian
 Significastis nobis per litteras vestras, quod S. et venerabilis episcopus Lucensis et Parmensis. et sacrarum congregationum ministri Camaldunensis et Vallisumbrosae nostram voluntatem cognoscere volunt de haeresi, quae dicitur de investitura, et an dominus papa nostrum consilium suscepit, et suscepturus est. Primum autem hoc sciatis, quia dominus papa neque me diligit, neque consilium meum. Voluntas autem bona mutari non debet. Et ego quidem quod dixi, hoc dico, et in Gregorii et Urbani sententia firmissime maneo, et spero de omnipotentis Dei misericordia, quia in hac voluntate usque in finem permanebo. Misi autem vobis hunc parvum libellum, et rogo vos ut, sicut alias litteras nostras supradictis venerabilibus episcopis, caeterisque Christi fidelibus ostendistis, ita istas quoque ostendatis, etc.
 
 
-[165] {#pl.165.165}
+[165] {#pl.165.165.2}
 Huic epistolae sequentia addidit S. Bruno a Baronio et Marchesio relata. Has litteras misi ego Portuensi episcopo, in quibus nullum alium haereticum esse dixi, nisi eos tantum qui haeresim defendunt et tenent, et eos quidem fugiendos esse judicavi, etiam si affectu parentum et oculorum, et manuum eos diligamus. Dictum namque fuerat nobis quod illi qui impii regis proditione capti fuerant, omnes praeter paucissimos, una et consona voce dicebant: quod praedicavimus, praedicamus, et quod damnavimus, damnamus. Hos autem qui hoc dicunt, quis dubitat esse catholicos?

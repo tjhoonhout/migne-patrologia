@@ -1,17 +1,17 @@
 ---
-id: pl.087.3576
-sigla: pl.87.ecclesiastical-precepts
+id: pl.087.3576.la
+work: pl.087.3576
 title: "Ecclesiastical Precepts"
-work: "Ecclesiastical Precepts"
 creator: "Childebert II, King of the Franks"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 87"
+authority-type: father
+edition: "PL 87"
 columns: "87–1290B"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3576.xml)"
 status: current
-anchors: "sigla.reference — {#pl.87.colN}"
+anchors: "migne-column — {#pl.87.colN}"
 ---
 
 # Ecclesiastical Precepts
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.87.colN}"
 **Author**: Childebert II, King of the Franks  
 **Series**: PL 87  
 **Columns**: 87–1290B  
-
 [87] {#pl.87.87}
 Praeceptiones ecclesiasticae
 CHILDERICI II FRANCORUM REGIS PRAECEPTIONES ECCLESIASTICAE. (ANNO 660 ad 673.)
@@ -105,7 +104,7 @@ XI. Childerici diploma de libertate et immunitate ecclesiae Spirensis 25 ( Circa
 Kildericus, rex Francorum, viris illustribus, ducibus seu et comitibus. In hoc regni nostri terrena spatia sub tranquillitate manere censemus, et ad eternam misericordiam nobis pertinere confidemus, si opportunitatibus ecclesiarum aut sacerdotum perducemus ad effectum. Atque ideo agnoscat magnitudo seu utilitas vestra, quoniam nos, ad suggestionem apostolicis viris, patribus nostris Chlodolfo, Chrothario archiepiscopis, vel viris illustribus Amelrico, 26 Bonefacio, ducibus seu [comitibus], et per consilium Emnehilde regine, convenit ut nos ad ecclesiam domne Marie vel domni Stephani Nimetensis ecclesiae, ubi apostolicus pater noster Dragobodus episcopus esse dinoscitur, vellemus concessisse ut nullus judex publicus ex fisco nostro in curtis eccesie sue, ubicunque habere dinoscitur, freda nec 27 sthopha, nec herebanno recipere nec requirere non praesumat, sicut diximus ipsi homines, ecclesie sub omni emunitate debeant consistere vel residere; quapropter presentem jussimus emanare preceptionem, per quam specialius decernimus ac jubemus ut nullus judex publicus de curtis prefate ecclesiae Nimetensis freda, nec sthopha, nec herebanno requirere nec exigere non presumat, sed quantumcunque ad partem fisci nostri reddere debuerant, ipse pontifex sueque ecclesie ex nostra munificentia valeat habere concessum atque indultum. Et, ut hec preceptio pleniore obtineatur vigore, manus nostre signaculis subter eam decrevimus roborare.
 
 
-[87] {#pl.87.87}
+[87] {#pl.87.87.2}
 Ediderunt Miraeus, Opera diplom. t. I, pag. 125, Cointius, Annal. eccl. Franc. t. III, pag. 512; Mabillonius Ann. t. I, pag. 460; Collectores scriptorum rerum Gallic. t. IV, pag. 645. Nos recudimus ex apographo domni Queinsert, congregationis S. Mauri, qui illud deprompsit ex chartulario XIII saeculi, in archivis S. Amandi recondito. Editis simillimum apographum nisi quod Chinechildem reginam appellet quam alii Blidechildem. Corruptum in editis nomen monuerant critici. Cointius, ubi supra, pag. 511, aut Chinechildem, ex charlutario S. Amandi, quod noverat, aut Hymnechildem, ex appendice ad Vitam sancti Amandi a Chesnio editam, legere jubet: quod et Mabillonio, ubi sup., placet. Certe hic male convenit nomen Blidechildis, quam Childericus, adhuc puer, nondum in uxorem duxerat; aut nomen Baltildis vel Baldechildis, matris ejusdem Childerici, ut conjiciunt Labbeus, Miscell. t. II, pag. 431, et Foppenus, netae ad Miraei Opera diplom., ubi supra, quae cum Clotario III regnabat in Neustria, concesso regno Austrasiae Childerico, Clotarii fratri. Alterius diplomatis ejusdem Childerici fragmentum, infra referendum (N. III) , memorat Elmhildem reginam, quam nemo non agnoscit eamdem quae asperiori sono effertur voce Hymnechildis aut Chinechildis, Mabill. Ann. t. I, pag. 456. Ea erat relicta Sigiberti, quae, cum filius suus in Hiberniam se recepisset, mansit in Austrasia apud Childericum, et tunc nihil ausa in gratiam filii sui profugi, contenta fuit nepotis sui Childerici tutelam gerere. De his fuse Pagius, in Baronium, t. III, pag. 37, et Collectores scriptorum rerum Francicarum, ubi supra. Austrasiae rex datus est Chilpericus anno 660, ante sextam diem Septembris, Longueruaeus, Annal. Franc. ad calcem, t. III, Collect. scriptor. rer. Franc. pag. 690; an vero ante initium mensis Augusti incompertum est. Ergo non liquet an prima dies Augusti, anno 2 regni ejus, anno Chr. 661 aut 662 assignandus sit. Vulgavit Mabillonius, Annal. t. I, pag. 692, ex Senonensi archivo depromptum. Recuderunt Calmetus, Hist. Lothar. prob. pag. 258, et Collectores scriptorum rerum Francicarum, t. IV, pag. 641. Renovatum fuit ab Ottone III et Henrico III. Gundelbertus, juxta Senonense chronicon, in Spicil. Acheriano, t. III, pag. 273, XIII saeculo scriptum, Senonensis episcopus fuit anno Chr. 720, quod nec cum regno Childerici II, nec cum catalogo episcoporum Senonensium conciliari potest. Mabillonius, Ann. t. I, pag. 462, conjicit Gundelbertum fuisse regionarium episcopum, et conditum ab ipso monasterium Senonense arbitratur circa annum 661. Quod autem nomine Childerici hic intelligatur Childericus II, Clodovei junioris filius, id liquet ex renovatione diplomatis ubi Childericus vocatur antiquus, ad discrimen Childerici III, Merovingicae stirpis ultimi, ut acute notat Mabillonius, ubi supra, pag. 693. Fragmentum hoc exstat apud Mabillonium, Ann. t. I, pag. 457; Marten. Thes. anecd. t. III, col. 1435; Schoepflinum, Alsat. illustr. t. I, pag. 3, instr. 1; Lunigium, Contin. spicil. eccl. t. V, pag. 1079; Collectores scriptorum rerum Francicarum, tom. IV, pag. 641: ac demum D. Grandidier, Hist. eccl. Argent. t. I, prob. pag. 19, ex chronico membranaceo Gregorianae abbatiae, sub finem XII saeculi scripto, cujus lectionem sequimur. Originale non exstat in hujus abbatiae archivis; sed illud viderat monachus Gregorianus qui Chronicon conscripsit. Hoc Chronicon partim a Martenio editum, integrum et accuratius vulgavit domnus Grandidier. Haec autem ibi leguntur ad annum 661, ibid. pag. 24, et apud Martenium ubi supra. « Circa dominicae Incarnationis 660 annum . . . . . sub Hilderico filio Clodovei . . . . . inceptus hic locus a monachis inhabitari, sicut ejusdem regis scripta testantur, quae apud nos hactenus inviolata conservantur, quae et hic intermiscere ad comprobandam volentibus scire veritatem videbatur utile. » Tum sequitur fragmentum quod exhibemus, et subjicitur locus vacuus caeteris exscribendis destinatus. Hinc sub anno 661 hoc diploma collocamus, quod Cointius, Ann. t. III, pag. 596, ad annum 667, Mabillonius ad annum 660 referendum conjecerant. Rotharius, Strasburgensis episcopus, his temporibus exstitit, teste Nova Gallia Christiana, t. V, col. 780. Bonifacius, Alsatiae dux, jam e vivis excesserat anno 662. Primam hic apud antiquos mentionem urbis Argentinensis, sub nomine Strasburgi, notat domnus Grandidier, jam saepe laudatus, ubi supra, pag. 20. Vulgavit Guicheno, Hist. Sebus. part. IV, pag. 213, ex archivo Nantuacensi depromptum. Hoc Cointius Annal. tom. III, pag. 795, et Mabillonius, Annal. tom. I, pag. 373 et 461, amandaverunt inter instrumenta putidae falsitatis. In eo locus et annus regni minime concordant. Datum dicitur anno 5 regni Childerici, qui computari debet ab adepto regno Austrasiae; nam ab adepto regno Neustriae, post Chlotarii mortem, annos quinque non regnavit Childericus. Ergo annus regni ejus quintus erat annus Christi 664. Dicitur autem diploma datum Parisius, quae civitas nondum hoc anno in ditionem Childerici cesserat, in quam non nisi mortuo Chlotario transiit.
 
 

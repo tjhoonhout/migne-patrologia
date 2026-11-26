@@ -1,17 +1,17 @@
 ---
-id: pl.013.7020
-sigla: pl.13.to-the-reader
+id: pl.013.7020.la
+work: pl.013.7020
 title: "To the reader"
-work: "To the reader"
 creator: "Antonius M. Merenda"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 13"
+authority-type: father
+edition: "PL 13"
 columns: "13"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7020.xml)"
 status: current
-anchors: "sigla.reference — {#pl.13.colN}"
+anchors: "migne-column — {#pl.13.colN}"
 ---
 
 # To the reader
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.13.colN}"
 **Author**: Antonius M. Merenda  
 **Series**: PL 13  
 **Columns**: 13  
-
 [13] {#pl.13.13}
 Ad lectorem
 LECTORI.

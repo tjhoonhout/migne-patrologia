@@ -1,140 +1,139 @@
 ---
-id: pl.143.8657
-sigla: pl.143.introductory-dissertation-on-the-chronicle
+id: pl.143.8657.la
+work: pl.143.8657
 title: "Introductory Dissertation on the Chronicle"
-work: "Introductory Dissertation on the Chronicle"
 creator: "Emilian Ussermann"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 143"
-columns: "143–0054D"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 143"
+columns: "143–54D"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/8657.xml)"
 status: current
-anchors: "sigla.reference — {#pl.143.colN}"
+anchors: "migne-column — {#pl.143.colN}"
 ---
 
 # Introductory Dissertation on the Chronicle
 
 **Author**: Emilian Ussermann  
 **Series**: PL 143  
-**Columns**: 143–0054D  
-
+**Columns**: 143–54D  
 [143] {#pl.143.143}
 Dissertatio praevia de Chronico
 USSERMANNI DISSERTATIO PRAEVIA DE CHRONICO HERMANNI CONTRACTI EJUS EDITIONIBUS, MSS. CODICIBUS, ET NOVAE HUJUS EDITIONIS RATIONE.( Germaniae sacrae Prodromus, tom. I, pag. 10.)
 Hermannum, a membrorum fere omnium paralysi Contractum vulgo dictum, notiorem esse quam ut multa commendatione indigeat, in confesso est inter eruditos, quorum passim encomiis praedicatur. Ex his Joan. Trithemius, in Annalibus Hirsaug. ad an. 1005, illum inter omnes Germaniae doctores sui temporis philosophum, rhetorem, astronomum, poetam, musicum et theologum celeberrimum appellat, In ejusdem Catalogo virorum illustrium Hermannus vir audit in divinis Scripturis eruditissimus, et in saecularibus litteris omnium doctorum sui temporis doctissimus, trium linguarum, Graecae, Latinae et Arabicae peritissimus, atque Hebraicae non ignarus, vita quoque et conversatione devotissimus. In neutro tamen loco inter opera ab ipso composita Chronicon quoddam recenset, bene vero in libro De scriptoribus ecclesiasticis, ubi Hermanno librum De sex mundi aetatibus ascribit, quo nempe titulo illud adhuc in editis praenotatur, quamvis perperam, ut deinceps dicemus.
 
 
-[0031B] {#pl.143.0031b}
+[31B] {#pl.143.31b}
 Jam ante Trithemium Chronici Augustensis scriptor exeunte saeculo XI, quo mediante obiit Hermannus, illum sui saeculi miraculum cunctisque in acumine ingenii praeeminentem vocat ad an. 1054. Anonymus vero Mellicensis, ejusdem ferme temporis auctor, cap. 91 De scriptoribus ecclesiasticis: Hermannus, inquit, Contractus, Suevigena, philosophus in computatione subtilissimus exstitit. Enumeratis dein aliquot ipsius lucubrationibus subdit: Chronicam quoque et gesta Chonradi et Heinrici (Caesarum) composuit, in quibus omnibus virtus illius satis enituit.
 
 
-[0032A] {#pl.143.0032a}
+[32A] {#pl.143.32a}
 Atque hoc quidem Chronicon, uti reliquis ejus operibus ob suam in patria, medii praesertim aevi, historia utilitatem merito praecellit, sic solum fere ex omnibus, si pauca excipias, aetatem tulit, subsequis dein historicis, maximeque chronographis, basin quasi et veluti fontem praebens eorum annalibus; unde temporibus suis antiquiora ut plurimum hauserunt, ac sua quoque sibi magis nota pro locorum et temporum diversitate aut eidem inseruerunt, aut particularia regionibus suis minus congrua omiserunt. Cujusmodi chronica Hermanno quasi superstructa hic recensere, immensum foret aeque ac superfluum, cum id passim in chronicorum collectionibus observare liceat. Nempe uti Hermanno anteriores plerumque Bedae Venerabilis librum De sex mundi aetatibus fundamenti loco posuerunt, sic illo posteriores, in nostris saltem partibus, sua chronica Hermanno superstruenda sibi sumpserunt. Et jure quidem, ut videtur: sive enim facta aetati suae viciniora aut coaeva spectemus, plura sane ignota nobis hodie forent, nisi ejus industria posterorum memoriae fuissent conservata; sive temporum supputationem attendamus, illa plerumque caeteris accuratior est, nisi quando aberrans scribarum calamus falsam temporis seu annorum notam praeposuit. Succincta denique narratione paucis multa complexus genuini chronographi patres, si quis alius, Hermannus praeprimis sustinuit. Verum de his alii judicent; nostrum interim est ut de Chronici hujus editionibus, mss. codicibus, ac nostrae hujus editionis ratione pauca praevie disseramus.
 
 ### I.-- Editiones Chronici Hermanni.
 
 
-[0033A] {#pl.143.0033a}
+[33A] {#pl.143.33a}
 § I.-- Editiones Chronici Hermanni.
 I. Celebratissimi hujus Hermanniani Chronici plures hucusque prodierunt editiones, adeo tamen inter se diversae, interpolatae aut truncatae, ut quaenam illarum genuinum Hermanni partum exhibeat, incertum plane sit ac dubium. Quae quidem tanta diversitas unde potissimum provenerit, postea indicabimus, cum prius de ipsis editionibus nonnulla dixerimus.
 II. Primus Hermannum cum aliis scriptoribus publici juris fecit Joannes Sichardus Basileae an. 1529, ex codice, ut videtur, San-Gallensi, quem vero alteratum fuisse et subin interpolatum multa evincunt. Incipit enim a mundi creatione, totumque opus, De sex mundi aetatibus inscriptum, ad verbum fere ex Venerabili Beda transumptum est usque ad Christi nascentis tempora, unde Chronicon suum nuspicatus dicitur Hermannus in ejus Vita; quod vel exinde quoque eruitur, cum ab eo tempore plurimum a Beda discordet. Unde multum a vero aberrant qui Hermannum Bedae tantum compilatorem existimant, ut postea videbimus. Ut ut vero deinceps Sichardi editio cum codice Augiensi in plerisque conveniat, multa tamen interpolata continet, facta aliis annis recenset, et plura subinde omittit usque ad annum 1040, ubi rursus cum Augiensi concordat.
 
 
-[0033C] {#pl.143.0033c}
+[33C] {#pl.143.33c}
 III. Primam hanc Sichardi editionem ad verbum expressit Joannes Pistorius in sua Scriptorum Collectione, item Basileae an. 1536, ac rursum an. 1613 Francofurti procusa, et ipse tamen alicujus mss. codicis subsidio destitutus: unde par de utraque judicium ferendum est; cui recte adeo Gundlingius parvum pretium statuit. In eo quoque ambae conveniunt quod Chronicon Hermanni a condito mundo usque ad an. 1066 nati Christi perducant, Bertholdi nimirum continuationem absque ulla ejus mentione immediate subjungentes Hermanno, qui tamen jam an. 1054 scribere ac vivere desiit.
 IV. Pistorii Hermannum novis curis emendatum, et ex Urstisii ac Canisii editionibus auctum. Burch. Gotth. Struvius postea Ratisbonae an. 1726 vulgavit, cujus pretium ex citatis et mox indicandis editionibus aestimandum est. Porro et haec, uti prior Pistorii, a condito orbe usque ad an. 1066 decurrit, nulla prorsus alicujus continuationis mentione facta.
 
 
-[0033D] {#pl.143.0033d}
+[33D] {#pl.143.33d}
 V. Tertia, eaque melior, et hucusque optima Hermanni editio debetur Christ. Urstisio, quam tomo I Scriptorum Germanicorum, Francofurti an. 1587 et 1670 vulgato, inseruit, ubi Hermannum sistit a Sichardo excusum ex antiquo exemplari coenobii San-Gallensis, ut ipse quidem existimavit, inductus haud dubie a Sichardo, qui in praefatione sua Hermanni ephemerides in D. Galli coenobio exaratas fuisse, quamvis perperam, asseruit. Id vero singulare praestitit Urstisius, quod priori textui ab anno Christi 378 in altera columna diversum adjungat, desumptum ex saec. XII codice mss. monasterii S. Georgii, quod nunc Villingae est, quive an. 1768 cum nostro D. Blasii monasterio in cineres abiit. Atque hunc quidem codicem, ceu jam impressis multo copiosiorem, magisque emendatum, simul edendum censuit Urstisius; in hoc tamen suo judicio haud parum deceptus, cum Hermanni genuini nonnisi quoddam compendium sit, idque nec integrum, nec cum ipso Chronico satis hinc inde concordans, prout infra de codicibus acturi demonstrabimus. In hoc vero praestat Urstisiana editio quod duplicem pariter Hermanni continuationem subjungat, ab anno 1054 deductam, unam quidem breviorem ad annum usque 1066, ampliorem vero alteram usque ad annum 1100, de quibus in sequentibus acturi sumus.
 
 
-[0034B] {#pl.143.0034b}
+[34B] {#pl.143.34b}
 VI. Mancum igitur hucusque, aut minus saltem exactum in editis videri poterat Hermanni nostri Chronicon, dum illud subito auctius multo magisque completum dedit Henricus Canisius tomo I Antiquarum Lectionum vet. edit. anno 1601, etc., ex cujus editione postea in Bibliothecas Patrum Coloniensem tom. XI, et Lugdunensem tom. XVIII, transiit, recusum a Jac. Basnagio, tom. III novae editionis an. 1725, unde excerpta nuper dedit P. Bouguet sodalis Maurianus in amplissima sua Collectione scriptorum rerum Francicarum, tom. III et seqq. Ipse autem Canisius illud suum Chronicon deprompserat ex ms. codice Augustano monasterii SS. Udalrici et Afrae, quod ipse in ejus fronte asserit esse ab Urstisiano longe diversissimum et locupletius: quae etiam causa fuit quod primo quidem communi eruditorum applausu fuerit exceptum. Nec id sane immerito, quippe quod plurima contineret quae in hucusque impressis desiderabantur. Verum brevi post adverterunt sagaciores molem illam tantopere dilaudatam excrevisse ut plurimum ex interpolationibus codici Augustano absque omni delectu insertis, et sine crisi exinde vulgatis, ac vel Hermanno posterioribus, vel ab ejus saltem manu alienis. Atque hinc factum est ut viri docti non pauci, interque eos Bollandiani agiographi tom. I Sept., pag. 540, et tom. VI Junii in appendice, p. 89, Canisianae editioni, innumeris insuper mendis respersae, minus fidendum rati, eidem priores editiones, etsi minus amplas, praeferendas censuerint, utpote magis sinceras nec tot erroribus obnoxias. Haec porro magis dilucidabit codicum manuscriptorum recensio, quam hic instituimus.
 
 ### II.-- Codices Manuscripti.
 
 
-[0034D] {#pl.143.0034d}
+[34D] {#pl.143.34d}
 § II.-- Codices Manuscripti.
 VII. Omisso hic codice Schardiano, de quo jam diximus, alios examinabimus, praeprimis San-Georgianum breviorem, unde Urstisius ex parte, et Augustanum prolixiorem, unde Canisius integram suam editionem adornarunt. Atque de primo quidem, utpote jam deperdito, nec ab Urstisio satis curate descripto, judicium ferre haud liceret, nisi ex instituta Urstisianae editionis collatione cum alio, qui nunc in electorali bibliotheca Monacensi asservatur, priori per omnia fere simili codice, certiora edoceremur. Hunc describit cl. Oefelius (t. I Script. Boic., p. 652) codicem esse membranaceum in forma quarta, qui praeter Hermanni Chronicon, continuatoris quoque ejusdem Bertholdi Constantiensis ( qui in codice Bernoldus vocatur) continuationem ab anno 1053 ad annum usque 1100 complectitur. Est autem ille auctoribus suis coaevus, ab ipsoque Bernoldo exaratus: id quod ipsa scriptura lituraeque, nec non rasa subinde membrana, omnia quidem ab eadem manu, atramento tamen et tempore diverso aucta, mutata et correcta non obscure videntur innuere. Est hoc ipsum de Bernoldi codice judicium, quod de suo San-Georgiano tulit Urstisius: auctorem hunc fetum illum primo utcunque formatum lambendo deinceps magis politum et exactum reddidisse.
 
 
-[0035B] {#pl.143.0035b}
+[35B] {#pl.143.35b}
 Pergit porro Oefelius de codice suo disserens: Titulus miniatus codicis magis etiam conjecturam firmat, qui ita habet: HAEC SUNT CHRONICA BERN LDI, QUAE CONTRADIDIT MONASTERIO DOMINI SALVATORIS, Schafhusensi nimirum. Quae vero sint illa Chronica a Bernoldo exarata, satis declarant quae ibidem in margine litteris valde minutis expressa leguntur: Insunt auctores chronicorum Eusebius, Hieronymus, Prosper, Dionysius, Jordanes, Beda, et nostri temporis (saeculi nempe XI) Hermannus, et deinceps NOSTER (adeoque ipsius Bernoldi manu exaratus) liber, sui temporis descriptores. Haec quidem omnia sub Chronicorum Bernoldi nomine in autographo isto codice veniunt, partim quod ab ipso in uno volumine sint conscripta, partim vero ac praecipue quod ab eodem in compendium velut redacta ex Hermanno; non enim ipsum Hermanni Chronicon dedit Bernoldus, sed ejus epitomen duntaxat, cui suam dein continuationem, aut proprium potius Chronicon sub uno narrationis filo annexuit, quod hic sub denominatione NOSTRI LIBRI indicat. De quo plura in disquisitionibus ad Bernoldum praeviis occurrent, ubi is monachis S. Blasii vindicabitur.
 
 
-[0035C] {#pl.143.0035c}
+[35C] {#pl.143.35c}
 VIII. Ex hoc vero Monacensi codice Oefelius l. c. variantes dedit lectiones ad San-Georgianum Urstisii, scilicet ab an. 378, a quo hic illum exorsus est, motus haud dubie illis quae in codice Bernoldi autographo post annum 377 leguntur, et forte in San-Georgiano habebantur, verbis: Hucusque chronica Eusebii Hieronymus perduxit. Hinc autem usque ad millesimum LIV annum ab incarnatione Domini dominus HEREMANNUS sua Chronica perduxit.
 
 
-[0035D] {#pl.143.0035d}
+[35D] {#pl.143.35d}
 At vero, cum Hermannus, teste Vitae scriptore, Chronicon suum ab incarnatione Domini ordiatur, etsi ex Eusebio et Hieronymo potissimam partem depromptum, illa etiam quae inde usque ad annum 378 decurrunt, ad Chronicon istud pertinere dubium nullum est, eo videlicet modo quo anno illo posteriora Hermanno tribuuntur, quamvis ex Prospero aliisque Chronicorum scriptoribus desumpta. Ut igitur Hermannum breviorem ex Bernoldo integrum haberemus, variantes quoque dictum annum praecedentes nancisci curae fuit. Has vero summa diligentia a se excerptas, et ad antiquum Urstisii codicem exactas, humanissime submisit plur. rev. et cl. D. Hart, eruditissimus electoralis bibliothecae Monacensis praefecti vices gerens, cui grates hic publico nomine persolvimus. Ex ejus insuper litteris discimus, Bernoldi codicem perinde ac illum Sichardi a sex mundi aetatibus, quae Venerabilis Bedae sunt, ordiri, a nativitate Domini autem usque ad annum 378 plurimum ab eo discrepare, prout ex nostra editione legenti patebit.
 
 
-[0036A] {#pl.143.0036a}
+[36A] {#pl.143.36a}
 In eodem codice San-Georgiano continebatur aliud parvum Chronicon a nato Christo usque ad an. 1153, eadem prima manu descriptum, abinde autem a variis usque ad an. 1627 continuatum. Prior ejus pars, a sequioribus subin interpolata, nonnisi summarium quoddam seu compendium erat, Hermanni Contracti praecipue, ex qua nonnulla adhuc fragmenta in adversariis nostris collecta reperimus, quae quantum ad historiam patriam pertinent, sub titulo Chronici Georgiani suis locis inserentur.
 
 
-[0036B] {#pl.143.0036b}
+[36B] {#pl.143.36b}
 IX. Detecto jam fonte San-Georgiani codicis, qui praeter paucas interpolationes ipsissimus est Bernoldus a nobis edendus, simul etiam Murensis et Engelbergensis codicum natales deprehendisse nobis videmur. Celeberrima ista duo Helveto-Benedictinae congregationis monasteria jure inter religiosas suas colonias recenset nostrum D. Blasii monasterium, quod de Murensi quidem principali ipsa ejudem acta haud diffitentur (Hist. Nigrae Silvae, t. I, p. 247) juxta quae sub Gisilberto S. Blasii abbate Luitfridus, ejusdem coenobii monachus, abbas Murensis constitutus est, referente Bernoldo in Chronico ad an. 1096, defunctus. Sub hoc vero in S. Blasio descriptus videtur iste codex, indeque fratribus Murensibus directus; finit quippe ad annum 1091, circa quae tempora Colonia e S. Blasio istuc deducta est, nec ulla prorsus in eo dicti Murensis coenobii mentio recurrit, quam profecto haud omisisset scriptor si illum in loco isto exarasset.
 
 
-[0036C] {#pl.143.0036c}
+[36C] {#pl.143.36c}
 Ut tamen, quod res est, dicamus, Chronicon in codice isto contentum non tam Hermanni censendum est quam compilatio quaedam ex variis chronographis collecta. Bernoldum quidem arguere videtur ejus initium ab anno 144 post natum Christum (priores enim anni desunt usque ad annum 378), quocum ab illo tempore exacte plerumque congruit adeo, ut quae in Bernoldo Monacensi ad marginem subinde notantur, Murensis ut plurimum ipsi textui inserat, ac ad illum annum allegata etiam Bernoldi verba notet: Hucusque chronica Eusebii Hieronymus perduxit; hinc autem usque ad millesimum LIV annum ab incarnatione Domini dominus Heremannus sua Chronica perduxit.
 
 
-[0036D] {#pl.143.0036d}
+[36D] {#pl.143.36d}
 Quis abhinc non exspectasset textum Hermanni, sive breviorem ex Bernoldo, uti hucusque; vel prolixiorem et genuinum ex Augiensi, uti ab anno 1045 ad finem usque factum est? Et tamen exinde Hermannus vel maxime interpolatus est, praecipue ex Reginone Prumiensi, atque subin aliunde etiam, et quidem a diversis, ut videtur, scriptoribus; saepe enim unum idemque factum aliis verbis diversisque annis illigatur, nulla prorsus habita gestorum seriei aut temporum ratione. Notatur equidem post annum 906 litteris miniatis: Hucusque Chronica Reginonis, et sequuntur Chronicae Hermanni; verum eodem inani promisso: quae enim ab illo anno sequuntur, tam parum Hermanni sunt ac priora, sed anonymi illius scriptoris, quem ceu Reginonis continuatorem eidem subjungit Pistorius. Sed nec ipsum integrum exhibet; nam ad annum 939 in medio textu filum abrumpit, ac deinceps ab anno 940 Hermannum sistit, prout in Gottwicensi codice mox describendo magis adhuc contractus habetur.
 
 
-[0037B] {#pl.143.0037b}
+[37B] {#pl.143.37b}
 Eadem prorsus codicis Engelbergensis ratio est, qui cum Murensi in omnibus congruit, ex eodem ipso, ut videtur, descriptus. Neuter adeo usibus nostris in hac editione inservire potuit, nisi in ultimo Hermanni decennio, quocum tunc primum conveniunt, et sic Hermannum ad ultimum triennium nobis integrum conservarunt, qui in Augiensi codice caeterisque ex illo transumptis, illo tempore mancus est.
 X. Notari vero merentur quae in utroque hoc codice ad an. 741 leguntur, ex Pagio tamen ad an. 725 spectant: Hucusque Beda venerabilis presbyter Chronicam suam in majori de Temporibus libro perduxit . . . Sed multa intermista sunt de chronicis cujusdam Reginonis Bremensis (leg. Prumiensis) abbatis, qui descripsit ab incarnatione Domini incipiens, et pertingens usque ad DCCCCVI. Abhinc (scil. an. 727) autem quae sequuntur, sumpta sunt ex apicibus QUATUOR AUCTORUM, videlicet praenominati Bremonis (Prumiensis) abbatis, domni Hermanni Contracti, et discipuli ejus Bertholdi atque domni Bernoldi presbyteri S. Blasii. Hic fontes simul indicantur unde sua hauserunt codicis istius compilatores, simulque aperte notatur distinctio inter ambos Hermanni continuatores, Bertholdum scilicet ejus discipulum, et Bernoldum S. Blasii presbyterum, ambos in unum Bertholdum Constantiensem presbyterum hucusque perperam confusos.
 
 
-[0037D] {#pl.143.0037d}
+[37D] {#pl.143.37d}
 XI. His demum codices isti subjiciunt quae in fine libri primi chronici Reginonis leguntur ad annum 741: Hucusque regnum Romanorum, ex hinc Francorum supputatur; quae utique rectius ad hunc annum pertinere videntur, quo patre Carolo mortuo Pippinus secundae stirpis regum Francorum parens primum potestate, dein an. 752 nomine quoque regio Francis imperare coepit, quam ad annum 726, quo in plerisque etiam editis notantur, tempore prorsus incompetente, Caroli scilicet Martelli, dum adhuc Merovingici primae stirpis reges praeerant. Quamvis alias Romanorum regnum finem jam an. 484 in Galliis acceperit, devicto per Clodoveum Siagrio, regnoque ad Merovingos inde translato.
 
 
-[0038A] {#pl.143.0038a}
+[38A] {#pl.143.38a}
 Porro a fronte Murensis hujus codicis compactum est aliud breve Chronicon a diversa manu ejusdem tamen saeculi XII charactere exaratum, et decurrens ab anno 398 usque 1175, ita quidem ut velut epitomen contineat primo quidem Hermanni Contracti usque ad an. 1054, abinde vero Bernoldi usque 1100, quem dein usque ad annum 1175 prosequitur.
 Insertum vero est tabulis chronologicis opactarum; unde saepe contigit ut, deficiente ad annum assignatum spatio, reliqua ad alios annos vacuos ante vel retro adnotantur: quae adeo inde extracta suis locis posuimus Illud Chronicon inscripsimus Chronicon S. Blasii, ob ea quae de monasterii hujus rebus maxime post Hermanni aetatem saepius refert, tacito plerumque ejus nomine, quo ipso scriptorem dicti coenobii fuisse alumnum, suumque Chronicon ibidem exarasse satis evincitur; de caeteris enim monasteriis agens, suis ea nominibus indicat.
 
 
-[0038B] {#pl.143.0038b}
+[38B] {#pl.143.38b}
 Multa de eo disserit cels. Gerbertus in Historia Nigrae Silvae, tom. I, p. 390 seq., et clar. P. Mauritium Van der Meer Rhenoviensis coenobii historiographum secutus, auctorem illius conjicit B. Frowinum ex monacho Blasiano ad abbatiam Engelbergensem circa annum 1147 assumptum, ubi etiam, ut ibid., p. 421, notatur, an. 1178 decessit, relictis ibi codicibus sua manu scriptis, quam in Chronico quoque sibi deprehendisse visus est laudatus vir doctissimus.
 Ut ut vero Frowinum istum sibi vindicent Einsidlense et San-Blasianum monasteria, utriusque forte successive alumnum, illum tamen Chronici hujus fuisse scriptorem dubium adhuc remanere potest. Quid enim causae sit cur ipse nullam prorsus sui monasterii, cujus abbas postulatus fuerit, sed unius duntaxat sui San-Blasiani mentionem fecerit? Occurrit ibi quidem ad an. 1120, sed recentiore manu adjecta haec nota: Eodem anno incepta est haec cella ab abbate Adschelino, seu verius ab Adelhelmo, qui an. 1124, Non. April., a Callisto II privilegium confirmationis accepit, itemque an. 1125 ab Heinrico V imp. (HERRGOTT Geneal. Habsb., tom. II, p. 143) , in cujus diplomate regulare hoc monasterium tempore Henrici quarti regis Romanorum honorifice constructum dicitur. Cum ergo ille jam an. 1106 obierit, jam tum haec cella constructa esse debuit, nec adeo primum an. 1120 incoepta, ut male fert dicta interpolatio, quae etiam deest in ipso hujus Chronici exemplari Engelbergensi: ubi tamen alia a secunda manu inseruntur, uti, an. 1125 obitus Conradi de Seldenburen fundatoris; an. 1131, obitus B. Adelhelmi; an. 1178, domnus Frowinus venerabilis abbas noster II decessit; item an. 1197, obitus B. Bertholdi; an. 1125, Heinrici I; an. 1241, Heinrici II, et an. 1250, Wernheri abbatum celebris istius monasterii. Quae igitur postea addita fuisse V dentur huic San-Blasiani scriptoris Chronico a quodam Engelbergensi monacho, sive defuncto jam, sive ad infulas Angelomontanas assumpto Frowino. Certe in memorato Chronico ultima S. Blasii mentio occurit ad annum 1143, quo illum Engelbergensis monasterii regimen suscepisse ex domesticis suis monumentis conjiciunt Einsidlenses nostri eruditissimi sodales, Necrologio maxime, in quo ad dictum annum 1143 Frowiniana seu prior manus desinat.
 
 
-[0039A] {#pl.143.0039a}
+[39A] {#pl.143.39a}
 XII. Recensitis hucusque Chronici Hermanniani codicibus, ut ita dicam, domesticis, adnumerandus quoque venit Gottwicensis, in celeberrimo hujus nominis Austriae inferioris monasterio repertus, in quod pariter e D. Blasio prima fratrum colonia immissa est, ductore Hartmanno abbate, uti Bernoldus in Chronico ad annum 1094 enarrat. Id vero peculiare habet codex iste, quod primum an. 726 incipiat, atque Bernoldo multum adhuc brevius Hermanni compendium sistat, ab anno autem 940 usque 1052, quo finit, cum Murensi ac Engelbergensi fere ad verbum concordet. Fallor, aut hinc transumptus est codex Mellicensis, quem edidit P. Hier. Pez tom. I Script. Austr., p. 163, quo Hermanni Chronicon pariter continetur ab incarnatione Domini. Hic enim cum Gottwicensi ab anno 726 usque 1040, ubi hic fusior esse incipit, idem ad apicem est, exceptis duntaxat particularibus quibusdam, Augiae et S. Galli coenobia spectantibus, quae saepius omittit Mellicensis, eorumque loco specialia quaedam Austriae suae gesta interserit, salvo interim manente reliquo textu. De altero Gottwicensi codice, qui Bernoldum auctiorem complectitur, dicetur alias.
 
 
-[0039B] {#pl.143.0039b}
+[39B] {#pl.143.39b}
 XIII. Dum vero cuncti, quos hucusque recensuimus, Hermanni codices tam apte non in generalibus modo, sed vel maxime in particularibus Constantiensis dioeceseos rebus enarrandis inter sese consentiunt, omnino in eadem quoque dioecesi exarati videntur, et quidem, ut ex jam dictis haud immerito conjicimus, in nostro D. Blasii monasterio, et a pluribus scriptoribus, agmen tamen ducente Bernoldo, chronicon Hermanni in compendium quoddam redigente, quod dein aut magis adhuc contraxerunt, aut ex aliis chronicis plus minus interpolarunt, aut, prout a Bernoldo contractum erat, descripserunt. Eo enim tempore describendis libris et maxime chronicis unice fere vacabant monachi, unde etiam tanta chronicorum, a monachis plerumque concinnatorum, farrago. Ex hac jam litteraria penu fratres ad extera monasteria instituenda dimissi praeter caetera necessaria codicibus quoque instruebantur, quos secum ad novas istas colonias detulerunt. Quales cum e D. Blasio fuerint praedicta monasteria, codices quoque illos exinde accepisse censenda sunt, maxime quod omnes aetatem praeferant qua illa fundata sunt. Inde factum ut quod mater sinistris temporum fatis crebrisque incendiis perdidit, filiarum industria conservaret, ac postliminio eidem liberaliter communicaret.
 
 
-[0039D] {#pl.143.0039d}
+[39D] {#pl.143.39d}
 XIV. Domesticis hisce codicibus et brevibus quasi Hermanni compendiis succedit Augustanus fusior, quem sibi evulgandum sumpsit Canisius. Papyraceus is est, et ex Augiensi codice descriptus saeculo demum XIV jam ad finem vergente. Constat id partim ex ipso charactere, partim et praecipue ex frequentissimis interpolationibus, Hermanno multum posterioribus, quae successive in codicem Augiensem tam in margine quam reliquis spatiis vacuis irrepserunt, atque ex hinc una omnes in Augustanum quoque, et inde sine omni crisi in Canisium migrarunt. Sed et ab ipso suo prototypo Augiensi saepius discrepat ectypon Augustanum, in quo facta crebro ad alium annum referuntur, aliquando integra commata omittuntur, aut perperam etiam exarantur. Rem uno exemplo declarare sufficiat, uti saltem in Basnagii editione legitur. Augiensis ad an. 1021 scribit: Irmentrudis Buochaugiensis abbatissa venerabilis decessit, eique Abarhild abbatissa successit; cujus loco ms. Augustanum, et ex eo Canisius sensu plane contrario ponit: Irmentrudio Rrdchaugiensis abbas obiit, eique Abarhild abbas successit. Quod quidem Mabillonium, et quantum virum? eo usque in transversum egit, ut tom. IV Annal. Bened., p. 279, nescio quod ignotum monasterium exinde conjecerit, cujus memoria jam exciderit. Nec semel idem peccatum peccasse contentus, ad an. 1027, loco Hiltegart Buochaugiae abbatissa efficitur, quod habet Augiensis, rursus crassa negligentia ponit Hiltigart Buchaugiae abbas efficitur. Plures ejusmodi haud tolerandi errores notantur infra § III, n. 19, qui tamen omnes a lectoribus facile deprehendentur. Accessit ad errorum et deceptionis cumulum, quod Canisius codicem suum, aliunde sat depravatum, majoribus adhuc a se mendis respersum vulgaverit, et sic majoris quidem molis, minoris tamen fidei Hermannum orbi litterario obtruserit.
 
 
-[0040C] {#pl.143.0040c}
+[40C] {#pl.143.40c}
 XV. Codici Augustano, si sphalmata excipias, magis quam caeteris editionibus convenit antiquissimus codex San-Emmeramensis principalis Ratisbonae monasterii, saeculo XI haud diu post Hermanni tempora scriptus ibidem, ut patet ex iis quae de S. Emmeramo et Ratisbona occurrunt, omissis nonnunquam illis quae Constantiensem Hermanni dioecesim concernunt. Orditur autem ab anno 378, ut Urstisii San-Georgianus, et ad annum 1054 desinit.
 XVI. Ex eodem quo Augustanus fonte Augiensi profluxit etiam Einsidlensis codex, mediante saeculo XIV in Fabariensi monasterio scriptus, prout in ejus fronte alia manu notatur: Istum librum fieri procuravit Hermannus, genere de Arbona, abbas hujus monasterii Fabariensis, anno Domini millesimo trecentesimo quinquagesimo sexto scriptum in eodem monasterio. Hermannus hic ex Eremo abbas a Fabariensibus postulatus, codicem Augiensem, qui tunc, incertum quo fato, apud Einsidlenses erat, describendum ab illis expetiit, quibus dein transumptum apographum remisit, codice sibi retento, uti ibidem distincto charactere legitur: Ego frater Heinricus de Ligritia humilis thesaurarius monasterii Heremitani eodem anno (scilicet 1356), accommodaveram eidem venerabili abbati (Hermanno) exemplar istius libri ad rescribendum, et retinuit ipse vetustissimum nostrum librum, et dedit nobis istum novum. Nec diu tamen Fabariae haesisse videtur Augiensis codex, jam tum vetustissimus habitus, ad locum originis suae forte jam an. 1361 reversus, quo flammis periit Fabaria. Ante finem saltem saeculi XIV jam Augiae fuisse restitutum, argumento sunt interpolationes ab eo tempore Augiae in codice illo factae, quae non habentur in Einsidlensi Fabariae exarato, bene vero in Augustano, qui adeo Einsidlensi posterior est. Sic, exempli gratia, ante annum 882 in superiori margine vacuo haec notata sunt in Augiensi: Nota: Burkardus episcopus de Hewen fuit introductus Constantiam quarta feria ante Assumptionem beatae Virginis anno [MCCC] LXXXVIII ab incarnatione Domini; et ante proxima tertia feria conferebat mihi Heinrico Leman et . . . . Johanni Casper Ulrico feoda, quae vulgo dicuntur des Mantelars lehen: et pater noster Heinricus Leman piae memoriae moriebatur LXXXVIII in jejunio, ubi cantatur Sitientes, qui emit praedicta feoda pro Willhelmo Gochan. Alia adhuc in vacuis annorum 988 et seq. spatiis ab eadem manu apposita continetur haec Nota, quod [MCCC] LXXXVIII fuit valde mirabilis ab incarnatione Domini. In Alamannia fuerunt multae rixae. Primo Liga traxit ad Bavariam, et destruxit ibi multas villas. Secundo de Wirtemberg habuit bellum cum Liga. Eodem anno duo etiam duces Bavariae Dominica die ante Bartholomaei apostoli et victoriam habuerunt, et de Liga occisi fuerunt quatuor millia hominum. De Constantia evasit unus, de Lindaugia nullus, de S. Gallo unus, de Basilea duo. Et est illud bellum factum penes Richenwil. Studio haec apponenda censuimus, quod etiam laciniae subinde ad historiam patriae illustrandam conferant. Caeterum Einsidlense istud apographum in membrana formae quartae descriptum Augustano multo emendatius est, nec tamen sine erratis chronicis et additamentis Hermanni genuini aetatem minime ferentibus. Singulari autem prorsus fato accidit ut eodem ferme tempore uterque, quem hic edimus, Hermanni codex ad Fabariense monasterium devenerit, Augiensis nimirum, ut mox vidimus, et Monacensis Bernoldi; quod ipsum argumento est litteras inibi adhuc saeculo XIV egregie fuisse excultas.
 
 
-[0041C] {#pl.143.0041c}
+[41C] {#pl.143.41c}
 XVII. Ex his porro codicum Hermanniani Chronici descriptionibus facile jam erit dijudicare unde tanta in editis diversitas suam traxerit originem, ex una nempe codicum, quibus usi sunt editores, varietate. Hanc vero diversis ex causis repetendam arbitramur: partim ex nimium scrupulosa scriptorum diligentia, qua permoti, quae prius exararant, identitem retractare et emendatiora magis magisque reddere allaborarunt, quod Oefelii et Urstisii de Bernoldi codice judicium est, quo ipso priora ex iis apographa a posterioribus et ipso fonte jam correcto discrepare debuerunt; partim quod eruditi qui chronicis his utebantur, ad proprium usum vel aliorum notitiam plura illis adjecerint aut immutarint; quod Basnagius in praefatione ad suum Canisium sentit: partim denique et potissimum quod descriptores variis in locis existentes, factis generalibus, aut quae sibi magis arridebant, retentis aut contractis, et omissis particularibus, aliena loca seu regiones spectantibus, eorum loco inseruerint illa quae provinciis ubi scribebant magis propria videbantur; cujus rei exemplum vel solus Bernoldus cum Hermanno collatus luculentissimum praebet. Atque hinc dum alii vel ex propria notitia nonnulla suis exemplaribus apposuerunt, vel ut scriptum suum augerent, ex diversorum chronicis plura adoptarunt, nova quasi compilatio chronica prodire debuit, uni tamen eidemque saepe auctori ascripta, ut supra in Murensi codice observavimus.
 
 
-[0042A] {#pl.143.0042a}
+[42A] {#pl.143.42a}
 Auxere malum et confusionem editores, aut saepius amanuenses, qui quaecunque in suis codicibus undecunque demum assuta legebant, notas etiam marginales, et quascunque interpolationes, ac si primi auctoris forent cujus nomen praeferebant, nullo aut parvo habito delectu, nulla adhibita sobria crisi, sub ejus nomine vulgarunt, de mole potius quam de veritate et sinceritate solliciti; quod sinistrum fatum Hermanno nostro praecipue obtigit. Ast cui demum bono haec omnia? Nempe ut frustra Hermannus in Hermanno quaeratur, et genuinus a spurio discerni minime possit, ac, quod historiae patriae haud parum officit, in varios errores inducantur aut perturbentur saltem sagacissimi alias ejusdem investigatores. Id supra in Mabillonio et Bollandianis hagiographis testatum dedimus, aliudque exemplum in Hartmanni Annalibus Eremi habemus, quem interpolationes Canisianae editionis ad an. 947 de Thietlando abbate, et ad an. 949: Gregorius II Pater, etc., mire torquebant, cum tamen in Augiensi legatur: Gregorius sanctus Pater.
 
 
-[0042C] {#pl.143.0042c}
+[42C] {#pl.143.42c}
 Sed satis jam de factis hucusque Hermanni Chronici editionibus aeque ac mss. codicibus actum, unde simul novae editionis ex genuino codice adornandae necessitas patet, de qua jam pluribus dicendum.
 
 ### III.-- Novae editionis consilium et fontes.
@@ -142,19 +141,19 @@ Sed satis jam de factis hucusque Hermanni Chronici editionibus aeque ac mss. cod
 XVIII. Hic vero inprimis mirari subit cur nullus eorum qui Hermannum sibi vulgandum sumpserunt, de Augiensi primario fonte cogitarit, sed omnes derivatis duntaxat ex eo rivulis fuerint contenti, qui quo longius a sua scaturigine abeunt, eo amplius alieno eoque subinde lutulento affluxu excrescunt. Primus hac in re eruditorum votis, pro indefesso suo in patriam historiam studio, deferre in se suscepit cl. P. Mauritius Van der Meer de Hochenbaum Rhenaugiensis monasterii polyhistor solertissimus, qui plura jam eum in finem subsidia paraverat. Cum autem a pluribus jam annis in eo esset cels. Martinus Gerbertus, S. Blasii princeps abbas, ut excussis undique scriniis litterariis nova Bernoldi nostri, seu Bertholdi vulgo Constantiensis presbyri Operum, et maxime Chronici illius editio adornaretur, etiam Hermannum continuatori suo praemittendum nobis concessit idem humanissimus P. Mauritius, aliis insuper laboribus ab illo edendo nonnihil praepeditus. Opportune id quidem accidit, ut simul et Hermannus ex codice Augiensi, ceu primaevo quasi nativitatis suae solo, ac Bernoldus ejusdem epitomator ac continuator ex ipsius autographo Monacensi amico quodam nexu conjuncti in lucem denuo prodire possent. De quo ultimo cum in superioribus plura jam dixerimus, restat ut de priori nonnulla hic disseramus, quantum quidem ex diligenti ejusdem perlustratione deprehendere licuit.
 
 
-[0043A] {#pl.143.0043a}
+[43A] {#pl.143.43a}
 Est vero hic ipse Augiensis codex membranaceus in folio, ut vocant, minore, nitido et eleganti charactere exaratus, qui omnino saeculum XI et aetatem Hermanni refert. Hunc quidem sunt qui manu ipsius Hermanni scriptum existiment; dubium tamen de eo haud leve movent imprimis multa calami sphalmata, et orthographia passim neglecta, tum eadem nomina propria alio atque alio modo saepe expressa, ac vel maxime voces inepte saepius conjunctae aut divisae: quae omnia e perito Hermanni calamo fluxisse aegre quis sibi persuadeat. Nobis certe id admodum verosimile videtur, codicem quidem sive ex schedis sive ex ipso Hermanni autographo, si unquam exstitit, fuisse desumptum; id enim satis inununt illa: Ego Herimannus natus sum, et quae alia de seipso narrat: non tamen ex visu, sed ex auditu descriptum, dictante scilicet alio, pro more in coenobiis tunc recepto, ut, ob codicum raritatem et monachorum, numerum unus dictando praeiret, pluresque amanuenses plura simul hoc modo apographa conficerent. Cumque inter tot scribas nonnulli imperitiores haud dubie numerarentur, multa ab illis male intellecta perperam quoque notari pronum fuit. Unde etiam originem petendam esse judicamus tot mendorum quae scriptorum illorum incuria aut imperitia codices primum ac demum editiones quoque contaminarunt, cum cuncta in codicibus contenta religiose sibi retinenda esse duxerint eorum editores.
 
 
-[0043C] {#pl.143.0043c}
+[43C] {#pl.143.43c}
 Accedit in Hermanno alia ratio, haud satis interim observata. Dum enim Bertholdus Hermanni discipulus in eius Vita HUNC libellum Chronicorum a magistro suo undique collectum dicat, is ipse ex ejus tabulis, non autem Hermannus illum conscripsisse videtur. Neque Hermanno tantopere contracto, ut vix digitis itidem dissolutis novi aliquid scriptitare posset, elegans adeo codicis istius character tribui potest; unde de existentia alicujus Hermanni autographi, excepto illo a discipulo ejus exarato, dubitare quis merito possit.
 
 
-[0043D] {#pl.143.0043d}
+[43D] {#pl.143.43d}
 XIX. Praeter indicata vero superius codicis hujus menda, interpolationibus quoque minime caret, a diversis diverso tempore et locis insertis, idque partim in marginibus, partim in spatiis, quae sive ad annos facto aliquo haud notatos, aut inter annum et annum duarum plerumque aut plurium linearum vacua relinquuntur, a diversa tamen manu seu charactere facile cognoscendis. Has vero dum ab editionis nostrae contextu abesse volumus, insigniores, praeter superius notatas, pro notitia historica hic separatim adjicere visum est.
 
 
-[0044A] {#pl.143.0044a}
+[44A] {#pl.143.44a}
 An. 838, erasis quae primaeva manu scripta erant, alia saec. XIV substituit: Sanctus Meginradus venit ad locum Augiensem.
 An. 861, ad eumdem Meginradum in margine recentius notatur: Sanctus Meginradus patronus noster, comes de Sulgen, filius comitis de Sulgen.
 An. 871, post Salomon episcopus obiit, ad oram marginis saec. XIV additur: Cui Pateon successit, praefuit annis III; de quo eodem modo ad an. 875 in margine inferiore: Constantiae Patecho episcopus obiit anno 875 pro quo Gebehardus annis X praefuit.
@@ -162,168 +161,168 @@ An. 911, post ducatum invasit, recens saec. XV in margine additur: Burckard ipse
 Post an. 924, inferius quaedam inseruntur de campanis an. 1393 Augiae fusis; quorsum adeo codex iste ex Fabaria reversus tum erat.
 
 
-[0044B] {#pl.143.0044b}
+[44B] {#pl.143.44b}
 An. 934, ad Eberhardus, etc., in margine saec. XIV sanctus Eberhardus Pater noster; quod indicio est reliqua in textu non esse interpolata.
 An. 941, in vacuo anni istius hiatu haec quoad tempus falsa ponuntur: Nota quod dux Lutpoldus Austriae occisus fuit cum multis militibus anno ab incarnatione Domini [MCCC] LXXXV, quarto Kal. Junii, et fecerunt civitates silvestres, quae dicuntur Walstet: postea anno LXXXVIII multae gentes volebant destruxisse illam provinciam, quae dicitur Glarus, et venerunt per portus; postea illi Glarenses venerunt cum octoginta viris, et occiserunt bene trecentos, qui turpiter dederunt fugam. Haec non leguntur in Einsidlensi, bene vero primaeva manu in Augustano. Quis autem ferat a Canisio suae editioni ad an. 941 fuisse inserta?
 
 
-[0044C] {#pl.143.0044c}
+[44C] {#pl.143.44c}
 An. 945 saec. XIII vel XIV additur: Thietlandus Pater venit (Canisius misere Tietlandus Patuen.) primus abbas hujus loci; et in margine: Tiethlandus abbas monasterii Heremitarum, qui fecit glossam super Epistolas sancti Pauli. Quod Canisius ad an. 947 in sua editione habet, uti et illa quae in Augiensi an. 947 in inferiore folii parte notantur, et ne quidem in Einsidlensi codice reperiuntur: Nota anno ab incarnatione Domini 1390 proxima quarta feria post Nativitatem Domini fuerunt fulgura et tonitrua circa mediam noctem; ubi insuper male legit tetra pro circa. Proh! qualem Hermanni editorem, qui talia ejus Chronico inspergere audeat! Sed necdum finis.
 
 
-[0044D] {#pl.143.0044d}
+[44D] {#pl.143.44d}
 An. 949, manu saec. XIII vel seq., Gregorius sanctus Pater ac nobilissimus venit, ad Einsidlen scilicet. Ubi Canisius rursus vel contra proprii codicis Augustani fidem habet: Gregorius II Pater.
 An. 950, eadem priore manu, Vigilius scriptor obiit, quod in reliquis codicibus plane deest.
 An. 955, ad Reginbaldum in margine saec. XV notatur de Helfenstein.
 An. 960, ex saec. XIII circ., Gregorius abbas efficitur, in Einsidlen nempe, Canisianae editioni insertum.
 
 
-[0045A] {#pl.143.0045a}
+[45A] {#pl.143.45a}
 An 971, Adalberoni ad oram saec. XV ascribitur von Helfenstein.
 An. 972, textui alia sed fere coaeva manu additur: Ratisbonae S. Wolfgangus episcopus factus est; et alia recentiore saec. XV: Hic comes de Pfulingen natus: nobilis de Ridenfels prope Schwebeswerd natus; et in inferiore margine: matre a Veringen.
 An. 973, manu saec. XV aut seq. additur: Nota: ille Burghardus fuit fundator monasterii montis Duelli; deinde anno 1005 illud monasterium a divo Hainrico Rom. imperatore ad Stain nuncupatum translatum est. Vid. infra Chronicon Petershusanum.
 An. 979, ad Gebehardum, saec. XV ad oram notarur, comes de Zeringen; falso, cum fuerit de Bregenz.
 
 
-[0045B] {#pl.143.0045b}
+[45B] {#pl.143.45b}
 An. 987, m. saec. XIII, Ecclesia cellae S. Meginradi aucta est. In reliquis codicibus inde desumptis haec a prima manu sunt, uti et illa an. 996: Gregorius sanctus abbas obiit, quibus in Einsidlensi recentior manus adjecit scilicet monasterii Heremitarum.
 An. 997, post filias reliquit manu saec. XV ad oram una Gisela.
 An. 1008, ad Augiense coenobium saec. XIV notatur: Annus retributionis nequam abbatis venit, Immonis scilicet tunc depositi, quod etiam in Einsidlensi a prima manu habetur.
 An. 1009, Ad Wolferadum Hermanni patrem in margine saec. XV comes de Veringen; ubi rursus nescio quid commentus est Canisius, pro Piligrini et Berthradae filiam legens Piligrim et Bernhardi filiam; qui item anno sequente loco paternus avus meus Clemens intolerando errore ponit paternus avus in censibus clemens.
 
 
-[0045C] {#pl.143.0045c}
+[45C] {#pl.143.45c}
 An. 1031, ad marginem ex saec. XIII, primi lapides ecclesiae cellae S. Meginradi VI Idus Maii positi sunt. In caeteris codicibus primaeva manu exarata Canisius detruncata exhibet.
 An. 1032, manu saec. XV, ad Bertham notatur de Helfenstain nata. Ibidem in margine saec. XIV additur: Warmannus episcopus Constantiensis, quondam monachus hujus loci, Eremitani scilicet, quamvis Einsidlenses inter et Augienses de eo adhuc lis sit. Lacunam quae hoc anno in Augiensi transumptisque inde codicibus observatur, ex Bernoldo Monacensi supplevimus.
 
 
-[0045D] {#pl.143.0045d}
+[45D] {#pl.143.45d}
 An. 1034, ab Augiensi aberrat Augustanus et Canisius, qui pro Brun patruelis imperatoris, filius scilicet ex Mathilde, legunt: Brun patruelis imperatoris filius filiaeque; et mox postea: Episcopatum die Paschae accepit apud sanctum eciam. Theobaldo, etc. pro: accepit. Apud sanctum Gallum etiam Theobaldo, etc.
 An. 1039, manu saec. XIII ascriptum: Ecclesia cellae S. Meginradi III Idus Octobris dedicatur, et reliquiae corporis S. Meginradi ab Augiensibus hactenus retentae redditae sunt. Ita etiam in Einsidlensi primaeva manu; in Augiensi tamen vox ab studiose erasa est, quod controversiam indicat jam tum inter utrumque coenobium motam de possessione corporis S. Meinradi. Similia ex Augustano profert Canisius in fine sic depravata et mutilata: Et reliquiae corpus S. Meginradi. Plura depraedicatae alias hujus editionis errorum monstra producere nimiae molis foret; sed vel haec pauca abunde sufficiunt, ut de ejus pretio sincerum quis judicium ferre possit.
 
 
-[0046A] {#pl.143.0046a}
+[46A] {#pl.143.46a}
 Additamenta vero ista, quantum quidem Einsidlense monasterium concernunt, Augiensi codici pleraque inserta fuere saec. XIV, quo ibidem asservabatur, prout prodit tam character multo recentior, et fere semper idem, quam nomen loci saepius omissum: quod Hermannus genuinus semper exprimit, etiam ubi de ipsa Augia, in qua scribebat, agit. Alia ratio est de iis quae ibidem ad an. 948 et 964 de divina consecratione capellae B. V. facta et confirmata leguntur, non in margine, sed in ipso contextu. Haec enim majorem aetatem praeferunt, nec adeo a primaeva codicis manu discrepant. Character ad similitudinem reliqui textus efformatus est, ut illo tamen aliquantulum compressior appareat, ac nullum insuper spatium inter utrumque annum, prout alias plerumque observatur, vacuum relinquat. Atramentum quoque nonnihil recentius magisque nigrum est. Nec vero inde interpolationem certo evincere audemus; quae si etiam foret, satis antiqua et codici vix non coaeva esset. Idem judicium ferendum censemus de iis quae ad an. 934 et 958 notantur de Eberhardo: quae ideo suis locis intacta reliquimus; non item ad an. 949, 960 et 996 de Gregorio abbate, quae etsi antiqui nonnihil characteris, interpolationem tamen sapiunt, quod ibi nomen loci, seu cella Meginradi expressum haud sit, quae omnia scriptori Einsidlensi tribuenda videntur, uti illa quibus illud additur, adhuc in Augia ascripta censemus, nisi recentior character aliud prodat.
 
 
-[0046C] {#pl.143.0046c}
+[46C] {#pl.143.46c}
 XX. Initium ducit Augiensis codex a Nativitate Domini absque ulteriore titulo, nisi qui a manu saeculi XIV additus est, prout illum in nostra editione notavimus. Pertingit autem continuata serie usque ad an. 1051, quo desinit; non quod Hermannus ibi finem scribendi fecerit, sed quia tunc ipse codex, rescissis aliquot foliis quibus anni posteriores continebantur, mancus est: qui idem defectus in descriptis quoque exinde Einsidlensi et Augustano codicibus habetur; unde sinistrum hoc fatum Augiensi codici saltem jam saeculo XIV obtigisse necesse est, quo illi ex eo fuere transumpti. Dolendum id erat, nisi ex Murensi et Engelbergensi mss., qui jam ab annis prioribus cum Augiensi concordarunt, suppleri potuisset haec trium annorum lacuna usque ad an. 1054, quousque nempe perductum est Hermanni chronicon, uti Bertholdus, ejus discipulus, in Vita superius data testatur, quocum etiam faciunt codices Bernoldi et Murensis ad annum 378.
 
 
-[0046D] {#pl.143.0046d}
+[46D] {#pl.143.46d}
 Etsi vero Murensis dificiente Augiensi per annos 1052, 1053 et 1054 decurrat, istis tamen tribus annis ab edito Urstisii nonnihil discrepat. Utrumque igitur edendum censuimus, dubii utra gennina sit Hermanni lectio; maxime cum post an. 1052 finem habeat San - Georgianus Urstisii codex, quocum etiam tunc Bernoldo finem imponimus, illum ab anno 1053 in tom. II prosecuturi.
 
 
-[0047A] {#pl.143.0047a}
+[47A] {#pl.143.47a}
 XXI. Neque vero exinde firmatur Gundlingii et Vossii (De hist. lat. l II, c. 44, § 19) conjectura, Hermannum suum Chronicon duntaxat ad an. 1053 perduxisse, eo quod Bertholdus Constantiensis jam ab illo anno continuationem suam fuerit exorsus. Facit id quidem Urstisius in sua editione; at in autographo Bernoldus tam priora quam posteriora illo anno 1053 una serie narrare pergit, nulla facta alicujus continuationis mentione, quae adeo a quo anno incipienda sit, determinari hinc nequit; de quo suo loco plura. Hermanni vero adhuc esse annum 1053, ipse prodit scribens: Werinharius frater meus, quod saltem Urstisius habet.
 
 
-[0047B] {#pl.143.0047b}
+[47B] {#pl.143.47b}
 Enormius autem aberravit Trithemius, qui (Annal. Hirsaug. tom. I) obitum Hermanni jam ad an. 1043 consignat. Falluntur et illi qui sibi persuadent, quae in illo Chronico anno 1040 sequuntur, ab alio scriptore fuisse addita, utpote fusius exarata; quasi vero gesta tempori quo scribebat viciniora ceu melius sibi cognita prolixiore quoque calamo describere haud potuerit. Imo illius temporis gesta ipsum magis scriptorem produnt, quo primum clericus seu monachus in Augia factus est circa annum tricesimum aetatis, ut testis est Vitae scriptor; unde et adhuc matris suae Hiltrudis epitaphium scripsit ad annum 1052, ut caetera jam allata testimonia taceamus. Id unum modo superesse posset dubium num annus 1054, ad quem Chronicon suum perduxisse scribitur, in hunc calculum computandus veniat, an ab eo sit excludendus, partim ob codices qui contrarium suadere videntur, de quibus tamen mox diximus, partim quod miracula Leonis IX papae, eodem anno, die 19 Aprilis, defuncti, vix pervenire potuerint in notitiam Hermanni post quinque menses et longam aegritudinem defuncti, ut ea ipse adhuc scribere potuerit. Ex quo autem illud tantum forte quis conjiciat, priora hujus anni 1054 gesta ab Hermanno adnotata, ab ejus discipulo postea fuisse suppleta, ut tamen integer is annus Hermanno tribueretur: id quod disertis verbis facit Murensis codex, quem nobis hac in re sequendum censuimus.
 
 
-[0047D] {#pl.143.0047d}
+[47D] {#pl.143.47d}
 XXII. Discimus porro ex dictis quo tempore Chronicon suum exorsus sit Hermannus quove illud terminarit. Unde Veteris Testamenti Chronicon, eidem in caeteris codicibus, excepto Augiensi, praemissum, non ipsi, sed ejus descriptoribus tribuendum est, qui pro mediae aetatis genio chronica se scribere posse nequaquam putarunt, nisi venerabile Bedae nomen, ejusque De sex mundi aetatibus librum illis praefigerent, forte ut codicum raritati consulerent. Quod etsi scriptoribus, neutiquam tamen eorum editoribus ignoscendum arbitramur, qui toties recoctum Bedae Chronicon identidem publico sine causa obtruserunt.
 XXIII. Id vero speciale habet codex Augiensis, quod facta quae narrat non juxta annos regiminis imperatorum aut regum supputet, uti caeteris codicibus et Monacensi quoque familiare est. Quo ipso id facile contigit ut, dum unus primum cujusdam regis annum ab obitu praedecessoris, alter demum ab anno sequente numeravit, in ipsis regiminis annis sibi haud constarent, adeoque et in assignandis cuilibet anno gestis et temporum computo a se invicem discreparent. Hermannus autem res cum incarnationis Dominicae annis copulare aggressus est. Verum, ut notat Bouquet, tom. III Script. rer. Franc., p. 319, infelici conatu, saltem quantum attinet ad res quae sub prima regum Francorum stirpe gestae sunt; imo saepe alibi quoque, inductus utique ab auctoribus antiquioribus quos secutus est. Quod autem addit idem Bouquet: Veros annos, quoad ejus fieri potuerit, adnotabimus, nullo habito respectu ad annos ab Hermanno notatos, quos tamen cuique articulo praemit emus, nostrum quoque ex parte facimus in hac editione, ut scilicet, ordine Hermanni retento, genuinum cujuslibet facti tempus alio charactere subjiciamus, quantum quidem ex recentioribus et accuratioribus chronologis statuere licuit.
 
 
-[0048B] {#pl.143.0048b}
+[48B] {#pl.143.48b}
 Hos inter imprimis numeramus P. Stephanum Clement, insigne congregationis Benedictino-Maurianae in Gallia decus, qui in praestantissimo opere l' Art de vérifier les dates, tertiis typis Parisiis an. 1783 seqq. tribus hucusque tomis majoribus excuso et aucto, exacte, si quis alius, temporum seriem digessit, cui tamen aeque ac nobis nonnunquam ab aliis accini possit: Quandoque bonus dormitat Homerus.
 
 
-[0048C] {#pl.143.0048c}
+[48C] {#pl.143.48c}
 Qui celebratissimos hucusque chronologos Scaligerum, Petavium, Calmetum aliosque evolverunt, oppido noverint quantae vel nunc operae et difficultatis sit ordinatam semper curatamque temporum rationem inire. Tanto magis indulgendum est medii aevi scriptoribus, si in supputandis subinde aberraverint, rebus enarrandis saepe magis quam discutiendae chronologiae intenti, unde, ne filum narrationis abrumperent, plurium simul annorum gesta in unum congesserunt. Adde quod unus idemque auctor etiam ex antiquis in statuenda chronologia sibi semper haud constet, quod vel ex Eusebio liquet, qui aliter in Chronico, aliter in Historia tempora digessit: quanto minus inter tot tamque diversos auctores exacta semper concordia exspectanda est? Quod praecipue in Hermanno nostro evenit, qui Chronicon suum ex diversis adeo scriptoribus collegit.
 
 
-[0048D] {#pl.143.0048d}
+[48D] {#pl.143.48d}
 Accedit alia tam diversae temporum supputationis ratio ex negligentia seu imperitia amanuensium, qui saepe annum aut praenotare neglexerunt, aut loco incongruo adnotarunt; quo ipso plura diversorum temporum facta ad unum annum conjunguntur, vel ejusdem anni in plures dispertiuntur, unde error semel admissus plures deinceps annos pervagatur, uti in nostro Chronico haud una vice advertimus. Id enim tam in Bernoldi quam in Hermanni codicibus. saepius evenisse eorum collatio monstrabit, et amplius ex Canisiana editione evincitur, quae, etsi ex codice ab Augiensi descripto adornata sit, in adnotandis tamen annis saepius ab eo discordat. Cum igitur discrepantias illas conciliare ac genuinum calculum a scriptoribus depravatum restituere difficillimum fuisset, ne dicam impossibile, consultius annos, prout in codicibus nostris habentur, retinendos, quam temere mutandos esse duximus, ut tamen errorem, ubi manifestus est, notare haud omittamus.
 
 
-[0049A] {#pl.143.0049a}
+[49A] {#pl.143.49a}
 Id denique semel monuisse sufficiat, Hermannum peraeque ac caeteros ejus temporis Germaniae chronographos anni initium non a prima Januarii die, sed a praecedentis Dominicae Nativitatis festo repetere, unde saepe contingit ut res circa Natale Domini gestae modo ad praecedentem, modo ad subsequentem annum referantur, uti Caroli Magni imperatoris coronatio tunc facta ad annum 800, nunc ad annum 801 refertur.
 
 
-[0049B] {#pl.143.0049b}
+[49B] {#pl.143.49b}
 XXIV. Chronica porro non ex proprio auctorum ingenio, sed ex priorum scriptorum testimonio concinnari posse, res ipsa loquitur. Id unum hic refert quo fonte bibatur, et qua fide res gestae enarrentur. De Hermanno Vitae ejus scriptor testatur quod libellum Chronicorum undecunque laboriosa diligentia collegerit. Fontes illos, praecipuos saltem, Monacensis Bernoldi codex his verbis indicat: Insunt auctores Chronicorum Eusebius, Hieronymus, Prosper, Dionysius, Jordanes, Beda. Unde etiam caute per decursum adnotatur quo anno quisque illorum Chronicon suum absolverit. Praeter hos vero plures adhuc esse unde sua deprompsit Hermannus, tam inferius quam in Chronico suis quosque locis adnotatos videbimus. De praecipuis nunc pauca. Primus est Eusebius Caesariensis, scilicet ejus Chronicon a Christo nato usque ad annum 327, unde illud Latine a se redditum prosecutus est S. Hieronymus usque ad annum 379, uti habetur in Scaligeri Thesauro temporum, ed. Lugd. Bat. an. 1606. Nec vero illud simpliciter descripsit Hermannus, sed potiora tantum quae sibi videbantur excerpsit, ac nonnulla subinde alia ex Bedae prae primis Chronico, inseruit. Eusebii tamen chronologia saepius hic alterata est, et uno alterove anno sive promota sive postposita; qua de re legendus Petavius De doctrina temporum, l. IX, cap. 1. Praeter Chronicon Eusebii, illius quoque Historiam ecclesiasticam Hermanno inserviisse pluribus ex locis liquet. Prodiit ex recensione Henr. Valesii Augustae Taurinorum an. 1746.
 
 
-[0049D] {#pl.143.0049d}
+[49D] {#pl.143.49d}
 Alter est Prosper Aquitanus, qui Chronicon ab anno 379, quo desiit Hieronymus, usque ad annum 435 perduxit. Habetur id in eodem Scaligero, et apud du Chesne Script. Franc., tom. I, p. 196, nec non in Graevii Thesauro Antiq. Roman., tom. XI, p. 312, maxime in Prosperi Operibus, edit. Venet. an. 1744.
 Continuatorem is habuit usque ad annum 565 Victorem episcopum Tununensem in Africa, qui una cum continuatione Joannis Biclariensis abbatis usque 590 exstat in eodem Scaligero. Item Marius Aventicensis seu Lausannensis episcopus ab anno 455 usque 591 apud du Chesne l. c. p. 210 et in P. Bouquet novissima Collectione Scriptorum Francicorum, tom. II, p. 12.
 
 
-[0050A] {#pl.143.0050a}
+[50A] {#pl.143.50a}
 Ad Hieronymi continuatores quoque spectat Idacius Lemicensis in Gallaecia episcopus, cujus Chronicon ab anno 379 usque 467 locis citatis continetur. Item Marcellinus comes Illyrici, ab an. 379 usque 566 in Scaligero et Bouquet. Nec praetereundus Cassiodorus, cujus Chronicon usque ad annum 519 legitur inter ejus Opera, tom. II, p. 354, edit. Venet. an. 1729. Exstant hi fere omnes etiam in nova chronicorum editione Patav. an. 1787 a Roncallio adornata.
 Quibus quidem cunctis usum fuisse Hermannum haud semel notavimus, prae primis autem Marcellino, ex quo integra commata ad verbum Chronico suo inseruit.
 
 
-[0050B] {#pl.143.0050b}
+[50B] {#pl.143.50b}
 Tertius in Bernoldo memoratur Dionysius cognomento Exiguus, qui annos a Nativitate Christi computare coepit aerae vulgatae auctor, ordiens cyclum suum paschalem ab anno 531. Scripsit etiam an. 527 codicem canonum ecclesiasticorum e Graeco in Latinum translatum, qui habetur in Justelli Bibliotheca Juris canonici, tom. I, p. 97. Chronicon autem scripsisse non reperio, nec ipse Hermannus aliud nisi ejus Cyclum notat.
 Quartus est Jordanes, aliis Jornandes, episcopus, ut volunt, Ravennatensis, qui scripsit De regnorum ac temporum successione usque ad an. 560; itemque Historiam de Gothorum origine usque ad annum 540. Quae opera exstant in Muratorii Scriptori us Rerum Italicarum, tom. I, p. 187 et 202.
 
 
-[0050C] {#pl.143.0050c}
+[50C] {#pl.143.50c}
 Beda denique Venerabilis praeter opus De sex mundi aetatibus usque ad annum nati Christi 624 (Opp. t. II) scripsit et Historiam ecclesiasticam gentis Anglorum (Opp. t. III) sub cujus nomine habetur quoque breve Chronicon usque ad an. 810 apud du Chesne l. c., tom. III, p. 125.
 Neque tamen omnes scriptores indicavit Bernoldus unde depromptum est Hermanni Chronicon. Alios enim adhuc deteximus, quorum opera est usus. Ex his sequentes potissimum notamus.
 Gregorii Turonensis Historia Francica, quam ab anno 458 usque ad annum 591 excurrentem Parisiis an. 1699 edidit Theodoricus Ruinart; cui subjecit ejus epitomen per Fredegarium Scolasticum factam, hujusque et aliorum continuationes usque ad annum 768, quae omnia in Bouqueti quoque citata Collectione, tom. II, p. 74 seqq., habentur, temporum tamen ratione aliter nonnihil subducta.
 
 
-[0050D] {#pl.143.0050d}
+[50D] {#pl.143.50d}
 Isidori Hispalensis Chronicon usque ad annum 626 exstat inter ejus opera, tom. I edit. Madrit. an. 1778.
 Procopii Caesariensis Historia De bello Gothico ab anno 489 usque 552 habetur in Muratorii Scriptoribus Rer. Ital., tom. I, p. 143, uti et Pauli Diaconi libri VI De gestis Longobardorum ab an. 568 usque 744, l. c., p. 396, et quae sub ejus nomine circumfertur Historia Miscella usque ad annum 813, ibid. pag. 1.
 
 
-[0051A] {#pl.143.0051a}
+[51A] {#pl.143.51a}
 Anastasius S. R. E. Bibliothecarius saeculo IX Vitas Romanorum pontificum scripsisse creditur, quae saepius quidem, optime tamen Romae an. 1718 a Franc. Bianchini editae prodierunt.
 Hepidanni San-Gallensis monachi Annales ab anno 709 usque 1041, si non inter fontes, certe inter subsidia Hermanni connumerandi videntur, cum proxime ad ejus tempora et locorum viciniam accedant, etsi hunc Hepidannus supervixerit. Hos exhibet du Chesne tom. III et Goldstatus l. I Scriptorum rer. Alemannicarum, cum aliis ejusdem monasterii scriptoribus qui pro Hermanno illustrando seu confirmando faciunt.
 
 
-[0051B] {#pl.143.0051b}
+[51B] {#pl.143.51b}
 Principem vero Hermanniani Chronici fontem ab anno 614 usque ad an. 900 facile constituunt Annales Fuldenses, ab anonymo eorum scriptore Fuldensi monacho ita nuncupati; quos ipse presso pede sequitur, et mutato interdum stylo contrahit. Atque ubi isti deficiunt aut desinunt, brevior quoque rursus incipit esse Hermannus, et Reginonis continuatorem usque ad an. 972 passim ita exprimit, ut dubium vix non suboriri possit an non sub hoc continuatore ipse Hermannus lateat; pleraque enim particularia viciniam nostram dioecesimque Constantiensem concernunt.
 Quod ipsum etiam fecit Hermannus, ubi Annales Fuldenses excerpsit, quibus seriem Romanorum pontificum et Constantiensium episcoporum, nec non Augiensium et San-Gallensium abbatum aut de suo aut aliunde haustum addidit, Ediderunt hosce Annales Freherus, Pitthoeus, du Chesne, et omnium optime P. Martinus Bouquet in saepe laudata Collectione per partes, tom. II, V, VI et VII, ubi etiam depravatam saepe chronologiam emendavit.
 
 ### IV.-- Novae editionis ratio.
 
 
-[0051C] {#pl.143.0051c}
+[51C] {#pl.143.51c}
 § IV.-- Novae editionis ratio.
 XXV. Ex his jam satis patere arbitramur novae a nobis susceptae editionis rationem. Hanc ex Augiensi codice, si non Hermanni ipsius autographo (quod, deficiente aliquo ejus operum propria illius manu descripto, unde de characterum similitudine judicari posset, affirmare haud licet), primario saltem et omnium, quod hucusque detectum sit, antiquissimo apographo, ac, quod caput est, hucusque inedito, adornandam suscepimus, aliorum quoque coaevorum fere codicum suffulti subsidio.
 
 
-[0051D] {#pl.143.0051d}
+[51D] {#pl.143.51d}
 Hunc quidem primum fundamenti loco posuimus, resectis inde quibuslibet additionibus sive interpolationibus a posteriore manu indubitato factis, retentis duntaxat illis quae dubiae adhuc sunt, de quibus jam superius actum. Cuilibet anno seu facto, quoad ejus fieri licuit, addimus fontes unde Hermannus hausisse deprehendi potuit. Eum in superiore pagina verbis CODEX AUGIENSIS indicamus. Huic alio charactere subjicimus Hermanni compendium ex autographo Monacensi codice Bernoldi ejus nomine praenotatum, quod quasi lectionum variantium loco inservire possit: in quo insuper anni omissi aut idem habent quod Augiensis, aut ut plurimum vacui sunt. Caeteros vero mss. codices supra indicatos notandos haud censuimus, quod partim innumeris interpolationibus scateant, partim cum illis quos edimus in praecipuis saltem conveniant. Solum ad ultimum Hermanni decennium, quo cum Augiensi concordant, aut mancum supplent, Gottwicensem et Murensem codices primis suis litteris notamus.
 
 
-[0052A] {#pl.143.0052a}
+[52A] {#pl.143.52a}
 Chronologiam porro in codicibus observatam ex supra jam dictis intactam ubique servamus, subnotato, sicubi certo aberraverit, genuino gestorum anno. Orthographiam vero, in nominibus praecipue propriis, nostro tempori congruam adoptavimus, non illam in variis codicibus tantopere diversam, et ex scriptorum saepe imperitorum genio profectam, ne lectoribus fastidium ex tot soloecismis textui alias inserendis, ac dein per subjunctas variantes corrigendis ingeramus. Quae ipsa quoque ratio est quod variationes in hucusque editis occurrentes omiserimus, quippe quae lectores aut gravant aut impediunt, ac insuper libri molem frustra adaugent: editis siquidem exemplaribus instructi, eas ex collata nostra editione facile detegent; qui autem illis destituuntur, earum jacturam haud gravate ferent, quos genuina factorum narratio ex puro fonte magis juvabit quam lectionum tantopere discrepantium, et errorum saepe ex variis editionibus accumulata farrago. Cunctis his demum notae subinde ad calcem adduntur, ubi eis sive ad corrigendum sive ad illustrandum Hermannum opus fuerit, eaeque potissimum strictae duntaxat, ne observationibus textum nimis augendo non tam alterius Chronicon edere quam novum ex variis condere videamur. Utiles tantum esse nostra hac editione optamus, quod quidem si obtinuerimus, et nostris et eruditorum votis factum erit satis.
 
 ### V.-- De Bertholdo, Hermanni continuatore et discipulo.
 
 
-[0052C] {#pl.143.0052c}
+[52C] {#pl.143.52c}
 § V.-- De Bertholdo, Hermanni continuatore et discipulo.
 XXVI. Hic jam de ipso Hermanno Chronici auctore pluribus disserendum foret, quod tamen, ne eadem saepe repetere necesse sit, ad Vitam ejus differenda censemus, quam supra dedimus, a Bertholdo illius discipulo et primo continuatore descriptam, cujus etiam continuatio ab anno 1054 usque 1066 in editis immediate subjicitur Hermanno, omissa tamen ejus Vita, cujus loco parvum elogium ponitur. Solus Urstisius, finito Hermanni Chronico post annum 1054, in sua editione sequentem continuationem distinguit, in eo tamen deceptus quod eam subdubitando tribuat Bertholdo Constantiensi, cujus tamen mox ab initio diversum Chronicon addidit tom. I Scriptor. German., p. 339. Ast miramur viro alias sat perspicaci hoc subrepere potuisse ut, cum duas adeo inter se diversas continuationes prae manibus habuerit, eumdem tamen utriusque auctorem vel dubitando existimaverit. Auctores vero fuisse diversos praeterquam quod alia fere quilibet facta usque ad an. 1066 enarrat, vel id unum extra omne dubium ponit quod prior ad an. 1061 Alexandrum II papam sedis apostolicae usurpatorem nominet, Honorium vero seu Cadolaum ceu legitimum papam habeat. Haud tamen inde Bertholdum hunc schismaticis accensemus, quippe qui ex fama rei tunc in vicina sibi Basilea et suo tempore gestae scripserit, alterius sane mentis futurus si continuationem suam usque ad annum 1067 produxisset, quo Alexander legitimus papa in synodo Mantuana agnitus est. Quod ipsum manifesto argumento est quod anno 1066 scribere desierit hic Bertholdus, cum perperam prius scripta emendare amplius haud potuerit.
 
 
-[0053A] {#pl.143.0053a}
+[53A] {#pl.143.53a}
 Bernoldo autem, etsi eodem tempore, posterius tamen scribenti, rei veritas ex eventu magis patuit; unde etiam eumdem Alexandrum tanquam verum pontificem dilaudat, seque per totum Chronici sui seriem juratum schismaticorum hostem declarat. Quis vero sanus tam diversarum partium studium uni eidemque auctori ascribat? Equidem Bertholdo primam illam et breviorem continuationem tribuit Murensis codex, ita ad calcem Hermanni an. 1054 scribens: Hucusque chronica Hermanni. Abhinc Bertholdus. Quis vero iste? Haud certe alius ac ille ex quo Vitam Hermanni cum dicta breviore ejus continuatione subjungit, et unde praeter caeteros sua hausisse ad annum 741 fatetur codicis illius scriptor, Bertholdus scilicet, Hermanni discipulus; quem ibidem a Bertholdo, S. Blasii presbytero, fusioris scilicet continuationis auctore, nominatim distinguit, quos vero ambos caeteri scriptores hucusque in unum Bertholdum Constantiensem presbyterum perperam conflarunt, vel ex solis mox dictis contrarium edocendi, praeter ea quibus idipsum ad Bertholdum tom. II pluribus declarabitur.
 
 
-[0053C] {#pl.143.0053c}
+[53C] {#pl.143.53c}
 Eumdem quoque Bertholdum satis aperte indicat Anonymus Mellicensis De script. eccles. c. 92 (MIRAEI Biblioth. eccles., p. 155) ita scribens: Bertholdus, qui ejusdem (Hermanni) auditor et discipulus exstitit, Vitam magistri et Chronicam scribit, unde etiam Vitae illius scriptor innotescit, cujus nomen in illa haud legitur. Vitam porro illam Murensis codex subjungit mox post verba: Abhinc Bertholdus, quae etiam in Gottwicensi habetur; quam in dictis codicibus mox excipiunt quae in Urstisio sub continuationis nomine post Hermannum sequuntur, atque eadem ferme sunt, nisi quod quaedam subinde ex altera quoque Bernoldi continuatione inserantur; quae ambae ibidem in unam confunduntur, prout inter alia exinde quoque apparet quod illorum codicum scriptores ad annum 1061 Alexandro II papae faveant, adeoque Bernoldum in eo, non Bertholdum sequantur.
 
 
-[0053D] {#pl.143.0053d}
+[53D] {#pl.143.53d}
 XXVII. Ex iis autem quae in ista Vita de seipso narrat Bertholdus, monachus Augiensis fuisse facile conficitur, Hermanno prae caeteris familiaris; quem insuper in extremo morbo assiduum sibi adjutorem assistere voluit, eique moriturus tabulas suas consignavit, ut quaecunque adhuc scribenda restant in eis, diligenter emendet, et scripta aliis commendet; quae fortassis continuandi illius Chronici occasio fuit. Dum vero Hermannum magistrum suum vocat, non de magistro puerorum, sed virorum in altioribus disciplinis, quibus praefulgebat Hermannus, erudiendorum intelligendus est. Virum certe, non juvenem Bertholdum arguunt, quae mox memoravimus. Nec adhuc juvenem illum prodit quod Hermannus librum suum De mensura astrolabii apud Pez, Thes. Anecd., tom. III, p. II, p. 95, eidem inscripserit, quemque ejus potissimum instantia motus composuit. Et quidem ex illis jam tum presbyter fuisse videri posset, siquidem talis unquam fuerit, cum presbyteri titulum eidem nec Mellicensis Anonymus, nec citati codices, nec ipse Hermannus tribuant, prout tamen Bernoldo faciunt. Quae hic alii comminiscuntur, infra ad Bernoldum examinantur.
 
 
-[0054B] {#pl.143.0054b}
+[54B] {#pl.143.54b}
 XXVIII. Quousque vero continuationem suam perduxerit Bertholdus iste, ex codicibus certo statui haud potest. Qui unicum Hermanni continuatorem agnoscunt, illud ad annum 1100 deductum fateri debent, ut ut inter alia obitus ejus in Bernoldi Chronico ad annum 1088 memoratus illis adversetur; hunc enim ipsum esse judicamus, de quo ille l. c.: Bertholdus, doctor egregius, in sacris litteris apprime eruditus, in senectute bona plenus dierum, migravit ad Dominum IV Idus Martii; quae cum superius dictis optime convenire videntur. Editi, quoscunque habemus, ultra annum 1066 haud progrediuntur; ac post illum annum codices nostri cum altera Bernoldi continuatione conveniunt.
 
 
-[0054C] {#pl.143.0054c}
+[54C] {#pl.143.54c}
 Ut adeo non vana sit conjectura, editorum quoquo codices in Bertholdo ultra dictum annum 1066 haud processisse; quod etiam ex supra (n. 26) allegata utriusque auctoris sentiendi diversitate magis firmatur. Demus enim Bertholdum postea sententiam suam mutasse, correxisset saltem postea quae ad annum illum 1061 contra legitimum papam scripserat, si ad ulteriora schismatis tempora continuationem suam perduxisset.
 
 
-[0054D] {#pl.143.0054d}
+[54D] {#pl.143.54d}
 Tantum de Hermanni Chronico disseruisse sufficiat. Plura desideranti satis abunde faciet Joannes Ego in suo tractatu De viris illustribus monasterii Augiae Divitis an. 1630 conscripto, cap. 28, in Pezii Thesauro Anecd. tom. I, p. III, p. 688.

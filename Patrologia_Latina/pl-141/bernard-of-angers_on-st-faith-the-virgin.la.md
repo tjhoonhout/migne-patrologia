@@ -1,17 +1,17 @@
 ---
-id: pl.141.3117
-sigla: pl.141.on-st-faith-the-virgin
+id: pl.141.3117.la
+work: pl.141.3117
 title: "On St. Faith the Virgin"
-work: "On St. Faith the Virgin"
 creator: "Bernard of Angers"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 141"
+authority-type: father
+edition: "PL 141"
 columns: "141"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3117.xml)"
 status: current
-anchors: "sigla.reference — {#pl.141.colN}"
+anchors: "migne-column — {#pl.141.colN}"
 ---
 
 # On St. Faith the Virgin
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.141.colN}"
 **Author**: Bernard of Angers  
 **Series**: PL 141  
 **Columns**: 141  
-
 [141] {#pl.141.141}
 De S. Fide virgine
 DE SANCTA FIDE VIRGINE.( Gall. Christ. tom. II, Append., p. 894.)

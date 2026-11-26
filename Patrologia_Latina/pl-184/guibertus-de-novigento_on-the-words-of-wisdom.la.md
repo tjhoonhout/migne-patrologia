@@ -1,17 +1,17 @@
 ---
-id: pl.184.5368
-sigla: pl.184.on-the-words-of-wisdom
+id: pl.184.5368.la
+work: pl.184.5368
 title: "On the Words of Wisdom"
-work: "On the Words of Wisdom"
 creator: "Guibertus de Novigento"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 184"
+authority-type: father
+edition: "PL 184"
 columns: "184–1042B"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5368.xml)"
 status: current
-anchors: "sigla.reference — {#pl.184.colN}"
+anchors: "migne-column — {#pl.184.colN}"
 ---
 
 # On the Words of Wisdom
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.184.colN}"
 **Author**: Guibertus de Novigento  
 **Series**: PL 184  
 **Columns**: 184–1042B  
-
 [184] {#pl.184.184}
 In verba sapientiae
 702 SERMO In illud Sapientiae, VII, 30, et VIII, 1: Sapientia vincit malitiam. Attingit ergo a fine usque ad finem fortiter, et disponit omnia suaviter.

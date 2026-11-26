@@ -1,17 +1,17 @@
 ---
-id: pl.175.1856
-sigla: pl.175.prefaces-to-the-1525-edition
+id: pl.175.1856.la
+work: pl.175.1856
 title: "Prefaces to the 1525 edition"
-work: "Prefaces to the 1525 edition"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 175"
+authority-type: father
+edition: "PL 175"
 columns: "175–CLXA"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1856.xml)"
 status: current
-anchors: "sigla.reference — {#pl.175.colN}"
+anchors: "migne-column — {#pl.175.colN}"
 ---
 
 # Prefaces to the 1525 edition
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.175.colN}"
 **Author**: Uncertain author  
 **Series**: PL 175  
 **Columns**: 175–CLXA  
-
 [175] {#pl.175.175}
 Prooemia editionis 1525
 PROOOEMIA EDITIONIS ANNI MDXXV.

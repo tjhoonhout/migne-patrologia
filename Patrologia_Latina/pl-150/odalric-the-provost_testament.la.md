@@ -1,17 +1,17 @@
 ---
-id: pl.150.7144
-sigla: pl.150.testament
+id: pl.150.7144.la
+work: pl.150.7144
 title: "Testament"
-work: "Testament"
 creator: "Odalric the Provost"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 150"
+authority-type: father
+edition: "PL 150"
 columns: "150–1545C"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7144.xml)"
 status: current
-anchors: "sigla.reference — {#pl.150.colN}"
+anchors: "migne-column — {#pl.150.colN}"
 ---
 
 # Testament
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.150.colN}"
 **Author**: Odalric the Provost  
 **Series**: PL 150  
 **Columns**: 150–1545C  
-
 [150] {#pl.150.150}
 Testamentum
 INTRA ANNUM MLXXV-MC ODALRICI PRAEPOSITI REMENSIS TESTAMENTUM( Gallia Christiana, nov. edit. t. X, Append., p. 27, ex ms. cod. bibliothecae cathedralis ecclesiae)

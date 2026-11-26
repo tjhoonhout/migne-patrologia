@@ -1,17 +1,17 @@
 ---
-id: pl.204.6649
-sigla: pl.204.notice-on-pope-clement-iii
+id: pl.204.6649.la
+work: pl.204.6649
 title: "Notice on Pope Clement III"
-work: "Notice on Pope Clement III"
 creator: "Giovanni Domenico Mansi"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 204"
+authority-type: father
+edition: "PL 204"
 columns: "204"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6649.xml)"
 status: current
-anchors: "sigla.reference — {#pl.204.colN}"
+anchors: "migne-column — {#pl.204.colN}"
 ---
 
 # Notice on Pope Clement III
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.204.colN}"
 **Author**: Giovanni Domenico Mansi  
 **Series**: PL 204  
 **Columns**: 204  
-
 [204] {#pl.204.204}
 Notitia
 NOTITIA(MANSI, Concil., tom. XXII, pag. 543)

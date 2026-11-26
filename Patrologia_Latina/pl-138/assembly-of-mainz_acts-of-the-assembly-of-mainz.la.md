@@ -1,17 +1,17 @@
 ---
-id: pl.138.2435
-sigla: pl.138.acts-of-the-assembly-of-mainz
+id: pl.138.2435.la
+work: pl.138.2435
 title: "Acts of the Assembly of Mainz"
-work: "Acts of the Assembly of Mainz"
 creator: "Assembly of Mainz"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 138"
+authority-type: father
+edition: "PL 138"
 columns: "138"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2435.xml)"
 status: current
-anchors: "sigla.reference — {#pl.138.colN}"
+anchors: "migne-column — {#pl.138.colN}"
 ---
 
 # Acts of the Assembly of Mainz
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.138.colN}"
 **Author**: Assembly of Mainz  
 **Series**: PL 138  
 **Columns**: 138  
-
 [138] {#pl.138.138}
 Acta conventus Moguntini
 HLUDOWICI GERMANIAE REGIS CONVENTUS MOGUNTINUS. ( An. 751. Oct. 3.)
@@ -28,91 +27,91 @@ HLUDOWICI GERMANIAE REGIS CONVENTUS MOGUNTINUS. ( An. 751. Oct. 3.)
 Canon Hludowici regis.
 
 
-[0579B] {#pl.138.0579b}
+[579B] {#pl.138.579b}
 Anno Dominicae incarnationis 852, 2 indictione 15, regis vero orthodoxi atque gloriosi et vera clementiae dignitate praecipui Hludowici, anno 18, mense Octobre, die tertio, ex voluntate atque praecepto ejusdem serenissimi principis, sancta synodus habita est in civitate Magontia, metropoli Germaniae, praesidente Rabono, venerabili ejusdem civitatis archiepiscopo, cum ceteris episcopis orientalis Frantiae, et Bajoariae, atque Saxoniae. Hoc est Liuprammo Juvavensi 3 archiepiscopo, Zozbaldo 4 episcopo, Salomone episcopo 5 Essone episcopo 6 , Lantone episcopo 7 , Otkario episcopo 8 , Gebehardo episcopo 9 , Hemmone episcopo 10 , Baturato episcopo 11 , Gozperto 12 episcopo, Erchanfrido episcopo 13 , Hartwigo episcopo 14 , Lantfrido 15 episcopo, Altfrido episcopo 16 , Liutprando 17 episcopo 18 , Diatmaro chorepiscopo, Folchardo chorepiscopo, Albericho chorepiscopo, Reginhario chorepiscopo 19 , Grimaldo 20 abbate, Rathleiho 21 abbate, Hantone 22 abbate, et reliquis aecclesiastici ordinis viris, presbiteris videlicet, monachis atque diaconibus, a quibus statutum est haec synodalium decreta gestorum, quorum capita subter adnexa 23 sunt.
 
 
-[0581A] {#pl.138.0581a}
+[581A] {#pl.138.581a}
 1. De concordia episcoporum comitumque fidelium. Sane opus est ut pax et concordia sit atque unanimitas in populo christiano, quia unum Deum patrem habemus in coelis, et unam matrem aecclesiam, unam fidem, unum baptisma 24 : ideo in una pace et unanimitate concorditer vivere debemus, si ad unam et veram hereditatem regni coelestis cupimus pervenire; quia non est dissensionis Deus, sed pacis, ut ipse ait: Beati pacifici, quoniam filii Dei vocabuntur. Igitur si inter omnes fideles pax, et concordia habenda est, dicente Apostolo: Pacem sequimini et sanctimoniam, sine qua nemo videbit Deum; multo magis inter episcopos et comites esse debet, qui post imperialis apicis dignitatem 25 populum Dei regunt. Ita enim inter se concordiam habent 26 , ut alterutrum sibi ad Dei servitium peragendum, et ministerium suum explendum non solum non noceant, quin potius adminiculo sint 27 .
 
 
-[0581C] {#pl.138.0581c}
+[581C] {#pl.138.581c}
 2. De potestate episcoporum. Ut episcopi potestatem habeant res ecclesiasticas praevidere, regere, gubernare, atque dispensare secundum canonum auctoritatem, volumus: et ut laici in eorum ministerio oboediant episcopis ad regendas aecclesias, viduas et orphanos defensandos; et ut oboedientes sint eis ad eorum christianitatem servandam; consentientesque sint comites et judices praesulibus suis ad justitias faciendas, juxta praecepta divinae legis, et nullatenus per aliquorum mendatium vel falsum testimonium neque perjurium, aut per praemium, lex justa in aliquo depravetur 28 .
 
 
-[0582A] {#pl.138.0582a}
+[582A] {#pl.138.582a}
 3. De decimis exquirendis. Volumus, ut decimae quae singulis dantur aecclesiis, per consulta episcoporum a presbiteris ad usus aecclesiae et pauperum summa diligentia dispensentur. Quatuor autem tam de redditibus 29 , quam de oblatione fidelium, prout cujuslibet aecclesiae facultas admittit, sicut dudum rationabiliter decretum est, convenit fieri portiones. Quarum sit una pontificis, altera clericorum, tertia pauperum, quarta fabricis applicanda juxta constitutionem episcopalem. Admonendum tamen est, ut decima Deo omnino dari non neglegatur, quam ipse Deus sibi constituit dari; quia timendum est, si quis Deo suum debitum abstrait, ne forte Deus per peccatum suum auferat ei necessaria sua. Dicit enim Deus taliter in Levitico 30 de decimis: Omnes decime terre, sive de fructibus, sive de pomis arborum, Domini sint, et illi sanctificantur boves et oves et caprae, quae sub pastoris 31 virga transeunt; quicquid decimum venerit, sanctificabitur Domino. Si quis mutabitur 32 , et quod mutat, et quod mutabitur sanctificabitur Domino. Non eligetur 33 , nec bonum nec malum, nec altero commutabitur, et non redimetur. Sed quia modo multi inveniuntur decimas dare nolentes, statuimus, ut secundum Domini praeceptum, ammoneantur semel et secundo atque tertio; si non emendaverint, anathematis vinculo constringantur usque ad satisfactionem et emendationem congruam. Nam hoc censuimus, quia sacri conones praecipiunt, de decimis fidelium quattuor fieri portiones, ex quibus una ad susceptionem pertineat episcopi. Statuimus ut per aecclesias monachorum vel laicorum et per capellas dominicas seu beneficiatas 34 , ubi decime dantur, episcopi digno honore suscipiantur, ut ecclesiasticum officium ibi persolvere possint 35 Ecclesiae antiquitus constitute 36 propter nova oratoria nec decimis nec possessionibus aliis priventur, nec ullam omnino injuriam patiantur 37 .
 
 
-[0582C] {#pl.138.0582c}
+[582C] {#pl.138.582c}
 4. Ut nullus audeat inmunitates 38 infringere. Quisquis 39 fastu superbie elatus domum Dei ducit contemptibilem, et possessiones Deo consecratas, atque ob honorem Dei sub regia inmunitatis defensione constitutas inhoneste tractaverit, vel infringere praesumpserit, quasi invasor et violator domus Dei excommunicetur. Decet enim ut indignationem Domini atque ipsius regis sentiat, cujus benevolentiae contemptor, et constitutionis praevaricator exstitit. Nihilominus tamen rex sue concessionis inmunitatem ab omnibus dicionis suae subjectis inlaesam conservare praecipiat; assensum vero non praebeat inprovide affirmantibus, non debere esse res dominicas, id est Domino dominantium traditas, ita sub defensione regis, sicut propriae suae haereditates; magis magisque advertat, quia quanto Deus excellentior est homine, tanto praestantior est divina causa mortalium possessione. Quocirca 40 decipitur, quisquis plus in propriis quam in dominicis rebus gloriatur; quarum divinarum defensor, et custos 41 divinitus statutus, diligenti cura non solum eas servare, sed etiam multiplicare debet; magisque illa quae diximus praestantiore quam sua defendere illum oportet et augmentare. Si quis igitur insanus inportunitate inprobitatis suae regem a recto proposito pervertere temptaverit, nullisque remediis mitigare posse visus fuerit, licet obsequiis aliquibus transitoriis sit necessarius, abscidendus ab eo projiciendusque est, juxta illut evangelicum: Si pes, manus oculusque tuus scandalizet 42 te, erue illam et projice abs te.
 
 
-[0583C] {#pl.138.0583c}
+[583C] {#pl.138.583c}
 5. Ut heredes ecclesiam 43 non dividantur. Perlatum ad nos est quod inter heredes ecclesie in rebus propriis constitute dividantur, et tanta per eandem divisionem simultas 44 oriatur, ut unius altaris quattuor partes fiant, et singulae partes singulos habeant presbiteros; quod 45 sine discordia et simultate nullo modo augeri potest. Unde nobis visum est quod hujuscemodi ecclesiae inter heredes dividi non debeant, et si in contentionem venerint, et simultates inter eos surrexerint, per quas sacerdos suo ibi officio canonice fungi non possit, praecipiatur ab episcopo civitatis, ut nullo modo ibi missarum solemnia celebrentur, donec illi ad concordiam redeant ex pari voto, atque consilio ecclesia illa sacerdotem canonice habeat, qui libere suum ministerium ibi peragere possit.
 
 
-[0584A] {#pl.138.0584a}
+[584A] {#pl.138.584a}
 6. Ut episcopi venationem non exerceant. Ut omnis controversia quae de ecclesiasticis rebus fit secundum divinam legem sub duobus vel tribus testibus terminetur, dicente Domino 46 : Non unus stet contra alium; sed in ore duorum vel trium testium fiat omne verbum contra episcopos, qui canes vel cetera joca habere volunt. In psalmo 24 sicut scriptum est: Confundantur omnes inique agentes supervacue, et in 30o: Odisti observantes vanitates supervacue, vel sicut hebraica translatio habet: Odisti custodientes 47 frustra. In Jona quoque propheta: Qui custodiunt vanitates frustra 48 misericordiam suam derelinquunt. Hinc ergo pensandum est, si illi qui adquirendis transitoriis rebus elaborant; quae aliquando necessaria putantur, contra quas necessitates in praedictis psalmis orat: De necessitatibus meis erue me, et salvasti de necessitatibus animam meam, confusione vel odio Dei digni sunt, aut misericordiam suam derelinquunt, Deum videlicet cui dicimus vel cui cantamus: Deus meus, misericordia mea, quanto magis illi, qui ea diligunt quae nullius sunt utilitatis. Item 39o psalmo scriptum est 49 : Beatus vir, cujus est nomen Domini spes ejus: et non respexit in vanitates, et insanias falsas; et secundum ebraicum: Beatus vir, qui posuit Deum confidentiam suam, et non est aversus ad superbias pompasque mendatii. In 118 50 . Averte oculos meos, ne videant vanitatem. In libro Jeremiae prophetae, in verbis Baruch 51 scriptum est: Ubi sunt principes nationum, et qui dominantur bestiarum, quae sunt super terram? qui in avibus ludunt, qui peccuniam thesaurizant et aurum, in quo confidebant homines, et non est finis possessionis ipsorum? qui in argento fabricant, et solliciti sunt, et non est inventio operum ipsorum? Exterminati sunt, et in infernum descenderunt, et alii surrexerunt pro eis. Pensandum omnibus est in hac sententia, quia si principibus et laicis hominibus etiam paganis nihil prodest, quia dominantur bestiarum et in avibus ludunt, quanto magis episcopis obest 52 et quibus portare neque sacculum neque peram licet, neque duabus indui tunicis, et quibus possidere aurum 53 vel argentum vel aes in zona non licet, quomodo possidere canes licebit; et qui in via virgam ferre non debent, quomodo accipitres portare debebunt? Sic rite canones praecipiunt ut episcopus vilem subpellectilem mensae ad victum pauperum habeat, et dignitatis suae auctoritatem fide et vite meritis querat. Nam pastor a pascendis ovibus vocatus est, non a canibus: sicut per prophetam 54 dicitur: Nonne oves pascuntur a pastoribus? Hinc Bonefacius in synodalibus decretis sub Carlomanno duce et principe Francorum habitis 55 ait venationes et silvaticas vagationes cum canibus omnibus servis Dei interdici; similiter ut accipitres et falcones non habeant. In concilio vero Agatensi 56 et reliquis sanctorum Patrum conventibus 57 pari ratione hoc modo diffinitum est: Episcopis, presbiteris atque diaconibus canes ad venandum atque falcones ceterasque ad ludendum aves habere non liceat; quod si quis talium personarum in hac voluntate fuerit detentus, si episcopus est, tribus mensibus a communione suspendatur, presbiter duobus, diaconus uno ab omni officio ecclesiastico et communione removeatur.
 
 
-[0585B] {#pl.138.0585b}
+[585B] {#pl.138.585b}
 7. De continentia presbiterorum. Id 58 etiam ad custodiendam vitam et famam speciali ordinatione praecipimus, ut nullus clericorum extraneae mulieri qualibet collatione aut familiaritate jungatur; et non solum in domo illius extranea mulier non accedat, sed nec ipse frequentandi ad extraneam mulierem habeat potestatem, sed cum matre tantum et sorore, filia et nepte, si habuerit, liberam habeat potestatem. Item in sequente capitulo 59 ancillas vel libertas a cellario vel secreto ministerio et ab eadem mansione in qua clericus manet, placuit removeri. In concilio vero Hilardense 60 capitulo 15 ita praecipitur: Familiaritatem extranearum mulierum licet ex toto sancti Patres antiquis monitionibus praeceperint clericis evitandam, id nunc tamen nobis visum est, ut qui talis probabitur, post primam et secundam ammonitionem si emendare neglexerit, donec in vitio perseverat, officii sui dignitate privetur. Quod si se Deo juvante correxerit, sancto ministerio restauretur.
 
 
-[0585C] {#pl.138.0585c}
+[585C] {#pl.138.585c}
 8. De excusatione prespiterorum et diaconorum. Si quis presbiter vitae suae neglegens pravis exemplis mala de se suspicari permiserit, et populus ab episcopo juramento seo 61 banno christianitatis constrictus, infamiam ejus patefecerit, et ceteri accusatores criminis ejus defuerint, admoneatur primo seorsum ab episcopo, deinde sub duobus vel tribus testibus; si non emendaverit, in conventu presbiterorum episcopus eum publica increpatione admoneat. Si vero nec sic se correxerit, ab officio suspendatur usque ad dignam satisfactionem, ne populus fidelium in eo scandalum patiatur. Si autem accusatores legitimi fuerint, qui ejus crimina manifestis indiciis probare contenderint, et ipse negaverit, tunc ipse cum sociis suis ejusdem ordinis sex viris, si valet, a crimine semetipsum expurget. Diaconus vero, si eodem crimine accusatus fuerit, semetipsum cum tribus examinet.
 
 
-[0586A] {#pl.138.0586a}
+[586A] {#pl.138.586a}
 9. De infantibus obpressis. Si quis infantem suum incaute oppresserit aut vestimentorum pondere suffocaverit post baptisma, proximos 40 dies peniteat in pane et aqua et oleribus atque leguminibus, et a conjugio se abstineat. Postea tres annos in penitentia exigat 62 per legitimas ferias, et tres quadragesimas. Et si ante baptismum oppresserit infantem, proximos dies 40, ut supra. Postea vero quinquennium expleat.
 
 
-[0586B] {#pl.138.0586b}
+[586B] {#pl.138.586b}
 10. De adulterio 63 . Si quis incestum 64 occulta commiserit, et sacerdoti occulte confessionem egerit, indicetur ei remedium canonicum quod subire debuerat, si ejus facinus publicum fuisset; verum quia latet commissum, detur ei a sacerdote consilium, ut saluti animae suae per occultam penitentiam prospiciat; hoc est ut veraciter ex corde peniteat, se graviter deliquisse, et per jejunia et elemosinas vigiliasque, atque per sacras orationes cum lacrimis se purgare contendat, et sic se ad spem veniae per misericordiam Dei pervenire confidat.
 11. De homicidio. Si quattuor vel quinque seu etiam plures contra hominem unum rixati fuerint, et ab his vulneratus mortuus fuerit, quicumque eorum plagam imposuisset, secundum statuta canonum ut homicida judicetur, septem annorum penitentiam subeat; hoc est proximos dies 40 peniteat in pane et aqua et leguminibus et oleribus, abstineat se ab uxore et ingressu ecclesie, deinde 3 annos abstineat se a carne, vino, medone et cervisa mellita, exceptis festis diebus et gravi infirmitate. Reliquos autem quattuor tribus legitimis feriis in singulis hebdomadibus et 3 quadragesimis in annis singulis a carne tantum abstineat. Albgis, qui uxorem Patrichi publice auferens ad extremos fines regni duxit in rudem 65 adhuc christianitatem gentis Maraensium, et crimine adulterii ecclesiam Christi diffamavit, communi consilio decernimus, ut jussu regis in exilium missus, juxta sacrorum canonum statuta penitentiam pleniter agat, id est 3 annos cum pane et aqua et leguminibus atque holeribus, exceptis praecipuis festivitatibus, et postea 4 annos alios per singulas ebdomadas tres dies similiter abstineat, et tres quadragesimas, nisi infirmitas nimia hoc illum prohibeat ita inplere, et deposito militari cingulo omni tempore vitae absque conjugio permaneat. De Battone 66 , qui accusatur homines quinque occidisse, judicavimus eum, et a conjugio se abstinere, et usque ad finem vite sue in penitentia perseverare.
 
 
-[0587A] {#pl.138.0587a}
+[587A] {#pl.138.587a}
 12. De concubinis. Quod si quislibet concubinam habuerit, que non legitime fuit desponsata, et postea desponsatam rite puellam duxerit abjecta concubina, habeat illam quam legitime desponsavit. De hoc Leo papa in decretis suis ita diffinivit dicens: Dubium non est eam mulierem non pertinere ad matrimonium, in qua docetur nuptiale non fuisse mysterium; paterno arbitrio viris junctae carent culpa, si mulieres, que a viris habebantur, in matrimonio non fuerunt, quia aliud est nupta, aliud concubina 67 .
 
 
-[0587B] {#pl.138.0587b}
+[587B] {#pl.138.587b}
 13. Item de homicidiis. Ubi manifestari potest, quemlibet hominem perpetrasse homicidium, secundum canones condignum penitentiae judicium illi ingeratur. Si autem manifestis indiciis non potest probari eum homicidam esse, nec ipse vult confiteri, omnipotentis Dei judicio, cui omnia occulta manifesta sunt, reservetur, eique tamen indicetur, quod communione ecclesiastica indignus sit, donec perpetratum crimen per confessionem et penitentiam condignam ab hoc crimine se absolvere decertet 68 . Si maritus uxorem aut uxor maritum interfecerit, equum judicium sit super eos, dicente Domino 69 : Non facias quod iniquum est, nec injuste judicabis, nec consideras personam pauperis, nec honores vultum potentis; juste judicabis proximum tuum, sive dives sit ille sive peregrinus; nulla erit distantia personarum, ita parvum audietis ut magnum; nec accipietis cujusquam personam, quia Dei judicium est. Idcirco uterque eorum in hujusmodi criminis accusatione si negaverit, pari judicio examinetur.
 
 
-[0587C] {#pl.138.0587c}
+[587C] {#pl.138.587c}
 14. De operibus servilibus que diebus Dominicis non sunt agenda. Statuimus 70 quoque secundum quod in lege Dominus praecepit, ut opera servilia diebus Dominicis non agantur, sicut et bonae memoriae genitor meus in suis synodalibus edictis mandavit, quod nec viri ruralia exerceant, nec in vinea colenda, nec in campis arando, nec in metente vel foenum secando, vel sepem ponendo, nec in silvis stirpando, vel arbores caedere, vel in petris laborare, nec domos struere, nec in orto laborent, nec ad placita conveniant, nec venationes exerceant; et tria carraria opera licet fieri in die dominico, id est hostialia carra, vel victualia, et si forte necesse erit corpus cujuslibet duci ad sepulchrum. Item femine opera textilia non faciant, nec capulent vestitus, nec consuant, vel acupile fiant, nec lanam carpere, nec linum battere, nec in publico vestimenta lavare, nec berbices tondere habeant licitum: ut omnimodis bonorum requies die Dominico persolvatur; sed ad missarum solemnia ad ecclesiam undique conveniant, et laudent Deum pro omnibus bonis, que nobis in illa die fecit.
 
 
-[0588A] {#pl.138.0588a}
+[588A] {#pl.138.588a}
 15. Qui uxorem habet et simul concubinam. De eo qui uxorem habet, si concubinam habuerit, non communicet. Ceterum autem is qui non habet uxorem, et pro uxore concubinam habet, a communione non pellatur, tantum aut unius mulieris, aut uxoris aut concubinae, ut ei placuerit, sit conjunctione contentus. Alias vero vivens, abiciatur, donec desinat aut ad penitentiam revertatur.
 
 
-[0588B] {#pl.138.0588b}
+[588B] {#pl.138.588b}
 16. De parvulis infirmis baptizandis. Si parvulus egrotans ad quemlibet presbiterum baptismi gratia de cujuslibet parrochia allatus fuerit, ei baptismi sacramentum nullomodo non negetur. Si quis hoc munus petenti 71 concedere detractaverit, et ille parvulus absque baptismatis gratia mortuus fuerit, noverit se ille, qui eum non baptizavit, pro ejus anima rationem redditurum in die judicii.
 17. Ut nullus presbyter alii suam parrochiam intervenire praesumat. Nullus presbyter fidelibus sanctae Dei ecclesiae de alterius presbyteri parroechia persuadeat, ut 72 suam ecclesiam concurrant derelicta propria ecclesia, et suas decimas sibi dent. Sed unusquisque sua ecclesia contentus et populo, quod sibi non vult fieri, alteri nequaquam faciat, juxta illud evangelicum 73 : Quecumque vultis ut faciant vobis homines, hec eadem facite illis. Quisquis autem contra haec constituta venerit, aut his monitis nostris reniti temptaverit, aut gradum se sciat amissurum, aut 74 in carcere longo tempore detinendum.
 
 
-[0588C] {#pl.138.0588c}
+[588C] {#pl.138.588c}
 18. Ut nullus alterius 75 clericum sollicitet. Hoc quoque modis omnibus prohibemus, ut nullus vestrum alterius clericum sollicitet aut recipiat, quia gravis de hac re in sacris canonibus sententia est.
 19. Ut nullus presbyter munera dare 76 praesumat alterius ecclesiam subripere. Si quis presbyter inventus fuerit alicui clerico aut laico munera dare aut dedisse, ut ecclesiam alterius presbiteri subripiat, sciat se pro hac rapina et seva cupiditate aut gradum amissurum, aut in carceris erumna longo tempore penitentiam agendo detinendum.
 
 
-[0588D] {#pl.138.0588d}
+[588D] {#pl.138.588d}
 20. De presbiteris qui habuere conjugia. Quicumque discernit a presbitero qui uxorem habuit, quod non oporteat eo ministrante de oblatione percipere, anathema sit.
 
 
-[0589A] {#pl.138.0589a}
+[589A] {#pl.138.589a}
 21. Ut presbyteri honorem habeant. Quod non oporteat diaconum coram presbytero sedere, sed jussione presbyteri sedeat. Similiter autem et diaconus honore habeatur ab obsequentibus, id est subdiaconis et omnibus clericis.
 22. Non licet in quadragesima festa celebrare. Quod non oporteat in quadragesima panem benedictionis offerri nisi sabbato et dominico, id est natalicia vel festa sanctorum celebrare.
 23. Non licere clericis spectaculis 77 ludicris 78 interesse. Quod non oporteat sacerdotes aut clericos quibuscumque spectaculis in coenis aut in nuptiis interesse, sed antequam thimelici 79 ingrediantur, exsurgere eos convenit atque inde descendere 80 .
 
 
-[0590A] {#pl.138.0590a}
+[590A] {#pl.138.590a}
 24. Non licere missam cantare in domo. Quod non oporteat in domibus oblationes celebrari ab episcopis vel presbiteris, id est missam cantare.
 25. In concilio Chalcedonense. Quod non oporteat episcopos aut quemlibet ex clero per peccunias ordinari; qui utique deponendi sunt, et qui ordinet et qui ordinantur, nec non et qui mediator inter eos.
 
 
-[138] {#pl.138.138}
+[138] {#pl.138.138.2}
 Acta haec debemus studio viri de re nostra meritissimi Joachimi Heinrici Jaeck, bibliothecarii publici Babenbergensis, qui documentum in codice bibliothecae ejus, olim montis sancti Michaelis prope Babenberg, m. in 4o, saec. IX vel X, repertum, opera Martini Josephi de Reider, patriae historiae antiquitatum et architecturae cultoris, describi, scripturae specimine adjecto, curavit, atque opus docta praefatione et adnotationibus tam criticis quam historicis adornatum, anno 1821 nobiscum communicavit. Et observavit V. Cl. conventus hujus jam in Annalibus Fuldensibus ad an. 852 mentionem fieri, quos posteriores omnes ea de re scriptores secuti sunt. Et Rudolfus quidem Fuldensis ibi (Mon. Germ. SS. I, 367) narrationi suae ipsa capitulorum subsequentium verba inserens: « Habita est autem et synodus ex voluntate atque praecepto ejusdem serenissimi principis in civitate Mogontia, metropoli Germaniae, praesidente Rhabano, venerabili ejusdem urbis archiepiscopo, cum omnibus episcopis atque abbatibus orientalis Franciae, Bajoriae et Saxoniae, » ita pergit: « Et illi quidem de absolvendis quaestionibus ecclesiasticis tractatum habebant, rex vero cum principibus et praefectis provinciarum publicis causis litibusque componendis insistens, postquam synodalia eorum decreta suo judicio comprobavit . . . Bajoariam reversus est. » Sed illa anno 852 minime congruere inde prodit, quod cum conventus Moguntiacensis mense Octobri inchoatus fuisset, non fieri potuit ut eo absoluto Ludovicus rex reliqua anni parte quatuor praeterea alios conventus in Bajoaria, Coloniae, Mindae, et Erfurdiae pro rebus Bajoariae, Saxoniae et Thuringiae ordinandis atque principibus Lotharii audiendis haberet, et ante diem Natalis Domini Ratisbonam reverteretur. Accedit quod indictio, quam inprimis attendendam liquet, et annus regni in sequentibus indicati anno 852 haud congruant; nam indictio XV mensem Octobrem anni 851, annus XVIII regni Ludovici Octobrem anni 850 indigitant; et in codice Babenbergensi primo DCCCL scriptum, eique numerum II adjectum esse, scripturae specimen demonstrat. Quae ita expedienda judicavi, ut indictionem secutus, conventum anno 851 assignarem, quo facto et tota Ruodolfi narratio, acta ultimorum anni 851 mensium actis anni sequentis adjungens, explicabitur. DCCC. L. superaddito II. codex. juvanensi c. Sive Gotzbaldo, Herbipolensi. Constantiensi. Curiensi. Augustano P. Eichstadiensi. Spirensi. Sive Heinmone, sive Havmone Halberstadensi. Paderbornensi. Sueonum episcopo P. Ratisbonensi. Passaviensi. Sabionensi P. Hildesheimensi. liutbrando corr. liutprando c. Incerto. Moguntino P. Sangallensi P. Seligenstadensi P. Fuldensi P. adnecta c. baptismam c. dignitate c. habent c. Capitulum 1 de verbo ad verbum ex actis synodi provincialis Moguntinae an. 847 (apud Harzheim Collect. Conc. Germ. tom. II, p. 155) desumptum esse videtur, excepto textu: Beati pacifici--vocabuntur. Cap. 2 concordat cum cap. 7 synodi provincialis Mog., exceptis verbis: ad justitias faciendas juxta praecepta divinae legis, cujus textus tamen illic deest. hereditibus c. Cap. XXVII, v. 30. pasto c. lege mutaverit, elietur c. in marg. alienetur. benefaciatas c. Cap. 3 concordat cum 10 synodi prov. Mog., exceptis verbis: hereditibus pro redditibus, quarta fabricis pro quarta ecclesiae fabricis. Additus textus in Levitico cap. XXVII, v. 30, de decimis solummodo hic verbotenus insertus est. constitutef. Haec constitutio ultima concordans cum 11 synodi prov. Mog. sequentibus saeculis regulam induxisse videtur, quod in divisione ecclesiarum filialium decimae plerumque matri servatae sint, quodque in pluribus adhuc ecclesiis post mille annos cernimus. munitates c. in marg. glossa theotisca primis litteris abscisis . . . ut uuegisemi . . . hahtot. glossa in marg. initio truncata . . . idiu . . . siuhan uuirdit. custus c. Cap. 4 concordans plurimum cum 6 synodi prov. Mog. differt tantum in nonnullis verbis: ob pro ad, regia pro regiae, decet enim pro etiam, ditionis suae subjectis inlaesam conservare pro ditioni suae subjectis illaesam conservari praecipiat, traditas pro debitas, quarum divinarum defensor pro quarum div. rerum, praestantiore pro praestantiora, pervertere pro avertere, mitigare pro mitigari, abscidendus pro abiciendus, evangelicum pro evangelium, erue illam pro illa. decimam e. simultatas c. vox deest in c. Deuteron. cap. XIX, 15.--II Pauli ad Cor. XIII, I. Matth. XVIII. Joann. VIII. scil. vanitates. Jonae cap. II, 9. Vers. 37. CVIII. c. Cap. III, v. 16. contra est in marg. Nolite possidere aurum neque argentum, neque pecuniam in zonis vestris: non peram in via, neque duas tunicas, neque calceamenta, neque virgam (Matth. X, 9, 10; Marc. VII, 8; Luc. IX, 3; X. 4) . Ezechiel. XXXIV, 1. Vide supra pag. 17 (Patrol. tom. XCVII, Capitularia Carlomanni ad an. 742) , et apud Benedictum lib. I, c. 2. Concilium Agathense in Gallia Narbonensi an. 506 celebratum est (Harduini Acta II, 995) . convenientibus c. Ut c. Ibidem II, 999. Ibidem II, 1066. se ab anno c. expurget in marg. scribendum: de incestu. inhonest in marg. in novam in marg. Hoc capitulum conferendum est cum cap. 22 et 23 praeced. synodi an. 847. Hoc capitulum errore scriptoris codicis antepositum est sequenti: De homicidiis. coercet c. quod correxi P. Levit. cap. XIX, 15. Ansegisi lib. I, c. 75. penitenti c. Subintelligendum ad. Matth. VII, 12. ut c Scilicet ecclesiae. Fortasse dando. glossa ein uuigi. glossa turpis jocis. in marg. fium. r sclm. discedere legendum.

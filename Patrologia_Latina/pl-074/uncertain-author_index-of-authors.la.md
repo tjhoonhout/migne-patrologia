@@ -1,17 +1,17 @@
 ---
-id: pl.074.1270
-sigla: pl.74.index-of-authors
+id: pl.074.1270.la
+work: pl.074.1270
 title: "Index of Authors"
-work: "Index of Authors"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 74"
+authority-type: father
+edition: "PL 74"
 columns: "74"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1270.xml)"
 status: current
-anchors: "sigla.reference — {#pl.74.colN}"
+anchors: "migne-column — {#pl.74.colN}"
 ---
 
 # Index of Authors
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.74.colN}"
 **Author**: Uncertain author  
 **Series**: PL 74  
 **Columns**: 74  
-
 [74] {#pl.74.74}
 Index auctorum
 INDEX AUCTORUM CITATORUM IN PROLEGOMENIS, PRAELUDIIS ET NOTATIONIBUS PLURES ALII OCCURRUNT IN ONOMASTICO. Numerus Romanus designat Prolegomena.
@@ -71,5 +70,5 @@ X Vincentius, Spec. hist., XIV, XXI, LXXIII, 29 , 61 , 109 , 162 , 169, 329 , 33
 Z Xystus Pythagoraeus, XXIV Zacharias Palthenius, 641. Zenodotus, 340. Zonaras, 150, 350, 392, 935. Zosimus, 140.
 
 
-[74] {#pl.74.74}
+[74] {#pl.74.74.2}
 In this index, Arabic numbers refer to column numbers printed in the text in bold type.

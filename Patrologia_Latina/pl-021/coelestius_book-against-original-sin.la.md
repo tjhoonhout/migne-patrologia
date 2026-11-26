@@ -1,17 +1,17 @@
 ---
-id: pl.021.3646
-sigla: pl.21.book-against-original-sin
+id: pl.021.3646.la
+work: pl.021.3646
 title: "Book Against Original Sin"
-work: "Book Against Original Sin"
 creator: "Coelestius"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 21"
+authority-type: father
+edition: "PL 21"
 columns: "21"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3646.xml)"
 status: current
-anchors: "sigla.reference — {#pl.21.colN}"
+anchors: "migne-column — {#pl.21.colN}"
 ---
 
 # Book Against Original Sin
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.21.colN}"
 **Author**: Coelestius  
 **Series**: PL 21  
 **Columns**: 21  
-
 [21] {#pl.21.21}
 Liber adversus peccatum originale
 LIBER ADVERSUS PECCATUM ORIGINALE.

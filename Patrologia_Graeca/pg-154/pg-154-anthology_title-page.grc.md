@@ -1,17 +1,17 @@
 ---
-id: pg.154.2658
-sigla: pg.154.title-page
+id: pg.154.2658.grc
+work: pg.154.2658
 title: "Title Page"
-work: "Title Page"
 creator: "PG 154 (anthology)"
 language: grc
 original-language: yes
-authority-type: patristic
-volume: "PG 154"
+authority-type: father
+edition: "PG 154"
 columns: "5–9"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Graeca (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pg/2658.xml)"
 status: current
-anchors: "sigla.reference — {#pg.154.colN}"
+anchors: "migne-column — {#pg.154.colN}"
 ---
 
 # Title Page
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pg.154.colN}"
 **Author**: PG 154 (anthology)  
 **Series**: PG 154  
 **Columns**: 5–9  
-
 [5] {#pg.154.5}
 
 ### ΙΩΑΝΝΟΥ ΤΟΥ ΚΑΝΤΑΚΟΥΖΗΝΟΥ ΤΑ ΕΥΡΙΣΚΟΜΕΝΑ ΠΑΝΤΑ.

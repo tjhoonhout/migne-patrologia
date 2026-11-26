@@ -1,17 +1,17 @@
 ---
-id: pl.063.857
-sigla: pl.63.catalogue
+id: pl.063.857.la
+work: pl.063.857
 title: "Catalogue"
-work: "Catalogue"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 63"
+authority-type: father
+edition: "PL 63"
 columns: "63–1074"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/857.xml)"
 status: current
-anchors: "sigla.reference — {#pl.63.colN}"
+anchors: "migne-column — {#pl.63.colN}"
 ---
 
 # Catalogue
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.63.colN}"
 **Author**: Uncertain author  
 **Series**: PL 63  
 **Columns**: 63–1074  
-
 [63] {#pl.63.63}
 Catalogus
 CATALOGUS AUCTORUM TAM GRAECORUM QUAM LATINORUM QUORUM PULCHERRIMA DICTA IN HIS COMMENTARIIS MURMELLII IN LIB. BOETII DE CONSOLATIONE PHILOSOPHIAE VEL RECITANTUR VEL EXPLICANTUR.

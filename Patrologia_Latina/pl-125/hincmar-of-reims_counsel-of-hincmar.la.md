@@ -1,17 +1,17 @@
 ---
-id: pl.125.5786
-sigla: pl.125.counsel-of-hincmar
+id: pl.125.5786.la
+work: pl.125.5786
 title: "Counsel of Hincmar"
-work: "Counsel of Hincmar"
 creator: "Hincmar of Reims"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 125"
+authority-type: father
+edition: "PL 125"
 columns: "125–1119D"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5786.xml)"
 status: current
-anchors: "sigla.reference — {#pl.125.colN}"
+anchors: "migne-column — {#pl.125.colN}"
 ---
 
 # Counsel of Hincmar
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.125.colN}"
 **Author**: Hincmar of Reims  
 **Series**: PL 125  
 **Columns**: 125–1119D  
-
 [125] {#pl.125.125}
 Consilium Hincmari
 XVIII. HINCMARI CONSILIUM DE POENITENTIA PIPPINI REGIS.(Apud eumdem, ex codice S. Laurentii Leodiensis.)

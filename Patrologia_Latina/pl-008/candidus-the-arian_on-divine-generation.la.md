@@ -1,17 +1,17 @@
 ---
-id: pl.008.3438
-sigla: pl.8.on-divine-generation
+id: pl.008.3438.la
+work: pl.008.3438
 title: "On Divine Generation"
-work: "On Divine Generation"
 creator: "Candidus the Arian"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 8"
+authority-type: father
+edition: "PL 8"
 columns: "8"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3438.xml)"
 status: current
-anchors: "sigla.reference — {#pl.8.colN}"
+anchors: "migne-column — {#pl.8.colN}"
 ---
 
 # On Divine Generation
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.8.colN}"
 **Author**: Candidus the Arian  
 **Series**: PL 8  
 **Columns**: 8  
-
 [8] {#pl.8.8}
 De generatione divina
 CANDIDI ARIANI LIBER DE GENERATIONE DIVINA, AD MARIUM VICTORINUM RHETOREM.
@@ -66,5 +65,5 @@ X. Quid autem ex istis omnibus colligitur, mi dulcis Victorine? Quoniam Dominus 
 XI. Quod autem Deus fecerit Jesum Christum, sacra lectio dicit in Actibus Apostolorum: Certissime autem sciat omnis domus Israel, quoniam fecit nobis Deus Dominum Jesum Christum, quem vos crucifixistis (Act. II, 36) . Item apud Salomonem: Fecisti me praepositum ad omnes vias (Prov. VIII, 22) . Hoc autem significat et in Evangelio secundum Joannem, cum dicit: Et quod est effectum, in ipso vita fuit (Joan. I, 3, 4) . Si in ipso ergo aliquid factum, et ipse factus est; magis autem, si ipse vita est. Nullus igitur velut insuave accipiat, Jesum Christum esse opus Dei, omnimodis perfectum Dei virtute: Deum vero ingenitum, Spiritum ingenitum, super omnes spiritus: unigenitum vero, operatione, potentia, filium substantiam factum, non de substantia. Etenim omnis et prima substantia, Jesus: omnis actio, omnis λόγος, initium et finis omnium quae sunt, corporeorum, aut incorporeorum, intellectibilium ac intellectualium, intelligentium ac intellectorum, sensibilium ac sensuum: praeprincipium, praecausa, praestatio, effector, capacitas, plenitudo: per quem effecta sunt omnia, et sine quo nihil: Salvator noster, universorum emendator 9 : ut servus in nostram salutem, Dominus autem in peccatorum et impiorum punitionem: gloria vero et corona justorum atque sanctorum. Amen.
 
 
-[8] {#pl.8.8}
+[8] {#pl.8.8.2}
 (1) An indivisibile? (1) Quod effund. Relativum delendum videtur. (1) Dei est omnis subst. Heic incipit Mabill. editio in Analect., pag. 21, fol. (2) In semetipsum, Mabillon., in se spiritu. (1) Etiam. Mabillon., etiam si. (2) In voluntate patris. Sic recte Mabillon. Deest vox patris in Orthodox. Jo. Heroldi, pag. 461, edit. Basil. 1555, qua utimur. (3) Ut quia iste ind. Mabillon., in eo quod ind. (4) Quod cum sit op. Mabill., Sit opus. Legendum forte, quippe cum sit opus. (1) Emendator. Mabill., emendatio.

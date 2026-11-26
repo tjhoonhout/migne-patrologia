@@ -1,17 +1,17 @@
 ---
-id: pl.091.3012
-sigla: pl.91.on-the-strong-woman
+id: pl.091.3012.la
+work: pl.091.3012
 title: "On the Strong Woman"
-work: "On the Strong Woman"
 creator: "Bede the Venerable"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 91"
+authority-type: father
+edition: "PL 91"
 columns: "91–1052B"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3012.xml)"
 status: current
-anchors: "sigla.reference — {#pl.91.colN}"
+anchors: "migne-column — {#pl.91.colN}"
 ---
 
 # On the Strong Woman
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.91.colN}"
 **Author**: Bede the Venerable  
 **Series**: PL 91  
 **Columns**: 91–1052B  
-
 [91] {#pl.91.91}
 De muliere forti
 DE MULIERE FORTI LIBELLUS.

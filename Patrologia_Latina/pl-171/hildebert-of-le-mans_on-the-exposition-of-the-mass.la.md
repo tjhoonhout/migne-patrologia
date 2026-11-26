@@ -1,17 +1,17 @@
 ---
-id: pl.171.5729
-sigla: pl.171.on-the-exposition-of-the-mass
+id: pl.171.5729.la
+work: pl.171.5729
 title: "On the Exposition of the Mass"
-work: "On the Exposition of the Mass"
 creator: "Hildebert of Le Mans"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 171"
+authority-type: father
+edition: "PL 171"
 columns: "171"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5729.xml)"
 status: current
-anchors: "sigla.reference — {#pl.171.colN}"
+anchors: "migne-column — {#pl.171.colN}"
 ---
 
 # On the Exposition of the Mass
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.171.colN}"
 **Author**: Hildebert of Le Mans  
 **Series**: PL 171  
 **Columns**: 171  
-
 [171] {#pl.171.171}
 De expositione missae
 VEN. HILDEBERTI LIBER DE EXPOSITIONE MISSAE.( E. ms. Colbertino, n. 6101. Nondum editus. )
@@ -347,5 +346,5 @@ Dixerit aliquis non quotidie accipiendam eucharistiam. Quaesieris quare? Quoniam
 Explicit liber expositionis missae.
 
 
-[171] {#pl.171.171}
+[171] {#pl.171.171.2}
 D. AUG. in cap. VI Evang. S. Joan., tract. 36, et in cap. XIII, tr. 71 Enar. in ps. III. Ita pontificale Romanum in ordinatione subdiaconi. De tractu et alleluia vide supra sermonem 111, sub finem. Hom. 34 in Evang. Vide Serm. in Dominica Palmarum. Unde etiam probari potest hunc Tractatum esse Hildebertinum. Error amanuensis, pro nisi imbecillitas ejus corporis obstet. Verba necnon illorum . . . celebratur non habentur in canone quo nunc utimur in missa. Notat autem Martenius noster similia olim in variis canonum libris post sanctorum adnotata nomina, memorata generatim fuisse nomina eorum quorum solemnitas illa die celebratur. Sic in vetustissimo codice bibliothecae Regiae annorum circiter nongentorum, post nomina Dionysii, Rustici et Eleutherii, Hilarii, Martinii Augustini, Gregorii, Hieronymi, Benedicti, additur: Necnon et illorum quorum hodie in conspectu gloriae tuae gloriosus celebratur triumphus. Quae verba, inquit Berno, Augiensis abbas, libello de Ritibus missae, addita sunt a Gregorio III papa, de quo et liber Pontificalis: In canone missae, inquit, hoc adjecit ita a sacerdote dicendum: Quorum solemnitas hodie in conspectu tuae majestatis celebratur. In antiquo sacramentario Gallicano haec adduntur: Et omnium sanctorum tuorum qui per universum munaum passi sunt propter nomen tuum, Domine, seu confessorum tuorum, quorum meritis, etc. Videsis Martenium ipsum lib. I De antiquis Ecclesiae ritibus, cap. 4, art. 8 Hic porro Hildeberti locus non parum ejus assertioni suffragatur. Ex eodem ms.-- De duabus crucibus. Sacerdos facit cruces duas super oblata, juxta calicem, ut doceat Christum esse depositum de cruce, quia pro duobus populis crucifixus est. De cruce quae fit super calicem. Crux quae formatur super calicem, particula oblata, ipsum corpus ante oculos nobis proscribit, quia pro nobis crucifixum est. Ideo tangit sacerdos quatuor latera calicis de corpore, quia per illud humanum genus a quatuor plagis terrae, ad unitatem corporis accessit, et ad pacem Ecclesiae catholicae rediit. Hae notae ex ejusdem ms. margine sunt desumptae. 11 De praesentia angelorum tempore sacrificii. Quomodo posito in sepulcro corpore Salvatoris, angeli astitisse leguntur, ita etiam celebrandis ejusdem sanctissimi corporis mysteriis, tempore consecrationis assistere credendi sunt. De elevatione calicis. Christi depositionem de cruce monstrat elevatio sacerdotis et diaconi. Diaconus qui elevat calicem de altari, et involvit sudario ab aure [ f. ora] calicis, usque ad aurem [ f. oram], repraesentat Joseph, qui audacter introivit ad Pilatum, et petiit corpus Jesu, et mercatus, syndone involvit illud. De his qui portant vasa Domini. Acolythus tenet patenam involutam linteo, subdiaconus nudam; unde liquido apparet quod consecrata vasa a consecratis tantum clericis merito debeant attingi, sicut Esdras antiquitus instituit, et decreta praecipiunt. De erectione subdiaconi. Quando vero subdiaconi erecti in opus presbyteri intuentur, repraesentant amicos et proximos, de quibus, explicata passionis suae serie, Patri conqueritur, dicens: « Elongasti a me amicum et proximum (Psal. LXXXVII, 19) . » Quando praesentant se cum patena, affectum sanctarum feminarum commemorant circa sepulcrum Domini. Ex eodem ms.-- De exaltatione vocis. Quando sacerdos exaltat vocem suam, dicendo: Nobis quoque peccatoribus, repraesentatur centurio, qui ex intimo cordis affectu dixit: Vere hic homo justus erat. Gentiles quippe, moriente Christo, Deum timentes, aperta voce confessionis Deum glorificant. Judaei solum percutientes pectora, silentes redeunt. Tract. 26 in Joan. Ex eodem ms.-- De corpore Domini tripartito. Per particulam oblatae missae in calicem, ostenditur corpus Christi, quod jam surrexit a mortuis. Per comestam a sacerdote, vel a populo, ambulans adhuc super terram. Per relictam in altari, jacens in sepulcro. Nota morem antiquum benedictionis, quam monachi etiamnum plurimi a superioribus suis in accessu et discessu e monasterio solent accipere; unde et monachatus Hildeberti posset probabiliter evinci. Non invenitur apud Jeremiam, nisi forte aequivalenter.

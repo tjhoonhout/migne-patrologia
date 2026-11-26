@@ -1,17 +1,17 @@
 ---
-id: pl.136.2950
-sigla: pl.136.index-to-the-genuine-works-of-liutprand
+id: pl.136.2950.la
+work: pl.136.2950
 title: "Index to the genuine works of Liutprand"
-work: "Index to the genuine works of Liutprand"
 creator: "Pietro Ballerini; Girolamo Ballerini"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 136"
+authority-type: father
+edition: "PL 136"
 columns: "136"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2950.xml)"
 status: current
-anchors: "sigla.reference — {#pl.136.colN}"
+anchors: "migne-column — {#pl.136.colN}"
 ---
 
 # Index to the genuine works of Liutprand
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.136.colN}"
 **Author**: Pietro Ballerini; Girolamo Ballerini  
 **Series**: PL 136  
 **Columns**: 136  
-
 [136] {#pl.136.136}
 Index in opera genuina Liutprandi
 INDEX IN OPERA GENUINA LIUTPRANDI. Revocatur Lector ad columnas editionis nostrae.
@@ -67,5 +66,5 @@ W
 Z ante templi januam, 834. Sanguinis e fonte fluentis prodigium futuram praenuntiavit cladem, 859. Saraceni Fraxinetum oppidum intercipiunt, 792. Montem Maurum communiunt, ibid. Socios ex Hispania advocant, ibid. Varia Italiae oppida vexant, 826. Franixeto per loca vicina grassantur, 881. Eorum naves ab igne Graeco exuruntur, 884. Pacem cum iis init Hugo rex, et qua intentione, ibid. Sarlius mittitur a rege Hugone Camerinum et Spoletum, ad animos civium ab Anscario alienandos, 878. Sex acies in bellum contra Anscarium ducit, 879. Hoc in praelio interfecto, fit marchio Camerinorum, ibid. Seditio Ticinensis et caedes tempore regis Arnulfi, 806. Sergius diaconus fit antipapa contra Formosum verum pontificem, 803. Hoc defuncto, vi fit papa, 804. Hujus in illum defunctum immanitas, ibid. Simeon ex monacho fit rex Bulgarorum. Duos genuit filios, 846. Unus filius ducit neptem Romani imperatoris Constantinopolitani, 847. Solium imperatoris Constantinopolitani mirabile, 895. Stephanus et Constantinus, Romani imperatoris Constantinopolitani filii, nova adversus patrem molientes, eum imperio dejiciunt, 885. Sed Constantinum sororium ejicere conati, ab hoc capiuntur, 886. Et in monasterium apud patrem truduntur, 887. Synodus Romae cogitur coram imperatore Ottone; et qui episcopi ei interfuerint, 903. Quid in ea actum sit contra Joannem pontificem, 904. Syri (S.) reliquiae requiescunt Papiae, 838. Ejus de Papia vaticinium; item de Aquileiae casu, ibid Theobaldus marchio Camerinorum Graecos juxta Beneventum profligat, captos castrat, 861. Ejus mors, 878. Theodorae meretricis impotens dominatio Romae, 827. Fecit ut Joannes Bononiensis episcopus fieret Ravennas, 828. Veronae descriptio, eam pertransit Athesis fluvius, 825. Waldonis episcopi Capuani iniquitas, 890. Walpertus judex Papiensis mire erat potens, et unde, 850. Ab Hugone rege capite plecti jubetur, 852. Walpertus episcopus Mediolanensis convenit Ottonem imperatorem, 899. Wibertus bene consulit Anscario bello petito a rege Hugone, 880. Vulneratur in praelio contra Sarlionem, 881. Moritur, ibid. Wido episcopus Mutinensis, Hugone rege deserto, Berengarii partes fovet, 891. Wido marchio Tusciae ducit Maroziam scortum Romanum, 842. Hi per milites Joannem papam custodiae tradunt, 852. Moritur Wido, ibid. Wido rex, alio nomine dictus Hugo, et Berengarius inter se foedus ineunt, et quale, 800. Romae in regem Franciae ungitur; sed Franci eum rejiciunt, 800. Quare, ibid. Contra foedus Berengario bellum infert, ibid. Eum in fugam agit, 801. Sed mox ab hoc, copiis Arnulfi regis suffulto, fugatur, 801. Uxoris ipsius, Firmi ab Arnulfo obsessae, astus, 805. Moritur ipse Wido ad Tarum fluvium, 806. Willa uxor, et alia filia, Bosonis marchionis Tusciae, 861. Prior maritum instigat ad res novas, 863. Ejus cupiditas: marito ab Hugone rege capto, ejus pretiosum balteum abscondit, ibid. Expellitur in Burgundiam, 864. Willa, neptis regis Hugonis, nubit Berengario marchioni Eporegiensi, 861, 863. Praegnans nihilominus per montes avios in Germaniam pervenit. 881. Arguitur incesti, 892. Ejus calliditas detecta, ibid Zwendebaldus ab Arnulfo rege per Hungaros ditione exuitur, 799.
 
 
-[136] {#pl.136.136}
+[136] {#pl.136.136.2}
 This index refers only to the genuine works of Luitprandus between columns 0787 and 0938. It does not include the works of Pseudo-Luitprandus.

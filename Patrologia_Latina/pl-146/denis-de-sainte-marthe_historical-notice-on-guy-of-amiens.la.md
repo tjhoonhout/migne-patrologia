@@ -1,17 +1,17 @@
 ---
-id: pl.146.8203
-sigla: pl.146.historical-notice-on-guy-of-amiens
+id: pl.146.8203.la
+work: pl.146.8203
 title: "Historical notice on Guy of Amiens"
-work: "Historical notice on Guy of Amiens"
 creator: "Denis de Sainte-Marthe"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 146"
+authority-type: father
+edition: "PL 146"
 columns: "146"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/8203.xml)"
 status: current
-anchors: "sigla.reference — {#pl.146.colN}"
+anchors: "migne-column — {#pl.146.colN}"
 ---
 
 # Historical notice on Guy of Amiens
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.146.colN}"
 **Author**: Denis de Sainte-Marthe  
 **Series**: PL 146  
 **Columns**: 146  
-
 [146] {#pl.146.146}
 Notitia historica
 NOTITIA HISTORICA.( Gallia Christiana, nov. edit., t. X.)
@@ -30,5 +29,5 @@ Ingelranni I comitis Pontivi filius Guido, Hugonis II etiam comitis et Fulconis 
 Virum fuisse poeseos amantem Guidonis opera testantur, quem Guillelmus Gemeticensis lib. VII, Hist. c. 44, elucubrasse dicit de expugnatione Angliae ann. 1066 a Guillelmo conquestore Normanniae duce opus non contemnendum heroico metro exaratum 1 . Ordericus Vitalis, lib. III Hist. de eo sic habet: « Guido metricum carmen edidit, quo Maronem et Papinium gesta heroum pangentes imitatus, Senlacium bellum descripsit, Heraldum vituperans et condemnans, Guillelmum vero collaudans et magnificans. » Ordericus idem describens, lib. IV, pag. 516, accessum Mathildis reginae uxoris Guillelmi Conquestoris in Angliam an. 1068, ait: « In clero qui ad divina ei ministrabat, celebris Guido Ambianorum praesul eminebat, qui jam certamen Heraldi et Guillelmi versifice descripserat. »
 
 
-[146] {#pl.146.146}
+[146] {#pl.146.146.2}
 Deperditum.

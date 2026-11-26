@@ -1,17 +1,17 @@
 ---
-id: pl.105.5051
-sigla: pl.105.dedication-letter
+id: pl.105.5051.la
+work: pl.105.5051
 title: "Dedication Letter"
-work: "Dedication Letter"
 creator: "Joannes Garnier"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 105"
+authority-type: father
+edition: "PL 105"
 columns: "105"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5051.xml)"
 status: current
-anchors: "sigla.reference — {#pl.105.colN}"
+anchors: "migne-column — {#pl.105.colN}"
 ---
 
 # Dedication Letter
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.105.colN}"
 **Author**: Joannes Garnier  
 **Series**: PL 105  
 **Columns**: 105  
-
 [105] {#pl.105.105}
 Epistola dedicatoria
 EPISTOLA DEDICATORIA. ILLUSTRISSIMO DOMINO DOMINO JACOBO NICOLAO COLBERT ABBATI BECCENSI J. GARNERIUS PRESBYTER SOCIETATIS JESU.

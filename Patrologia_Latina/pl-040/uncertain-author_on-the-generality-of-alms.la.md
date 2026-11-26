@@ -1,17 +1,17 @@
 ---
-id: pl.040.988
-sigla: pl.40.on-the-generality-of-alms
+id: pl.040.988.la
+work: pl.040.988
 title: "On the Generality of Alms"
-work: "On the Generality of Alms"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 40"
+authority-type: father
+edition: "PL 40"
 columns: "40–1230"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/988.xml)"
 status: current
-anchors: "sigla.reference — {#pl.40.colN}"
+anchors: "migne-column — {#pl.40.colN}"
 ---
 
 # On the Generality of Alms
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.40.colN}"
 **Author**: Uncertain author  
 **Series**: PL 40  
 **Columns**: 40–1230  
-
 [40] {#pl.40.40}
 De generalitate eleemosynarum
 SERMO DE GENERALITATE ELEEMOSYNARUM. Editus a Sirmundo in Appendice post Augustinianos quadraginta.

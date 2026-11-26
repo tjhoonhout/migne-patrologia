@@ -1,17 +1,17 @@
 ---
-id: pl.155.7993
-sigla: pl.155.fragments-of-a-commentary-on-genesis
+id: pl.155.7993.la
+work: pl.155.7993
 title: "Fragments of a Commentary on Genesis"
-work: "Fragments of a Commentary on Genesis"
 creator: "Richard of Dumellis"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 155"
+authority-type: father
+edition: "PL 155"
 columns: "155–1631A"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7993.xml)"
 status: current
-anchors: "sigla.reference — {#pl.155.colN}"
+anchors: "migne-column — {#pl.155.colN}"
 ---
 
 # Fragments of a Commentary on Genesis
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.155.colN}"
 **Author**: Richard of Dumellis  
 **Series**: PL 155  
 **Columns**: 155–1631A  
-
 [155] {#pl.155.155}
 Fragmenta commentarii in Genesim
 FRAGMENTA COMMENTARII RICHARDI DE DUMELLIS IN GENESIN.(WARTHON, Auctarium ad Historiam dogmaticam J. Usserii 4o, p. 395.)

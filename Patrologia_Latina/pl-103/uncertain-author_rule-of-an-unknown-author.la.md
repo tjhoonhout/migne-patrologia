@@ -1,17 +1,17 @@
 ---
-id: pl.103.1879
-sigla: pl.103.rule-of-an-unknown-author
+id: pl.103.1879.la
+work: pl.103.1879
 title: "Rule of an Unknown Author"
-work: "Rule of an Unknown Author"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 103"
+authority-type: father
+edition: "PL 103"
 columns: "103"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1879.xml)"
 status: current
-anchors: "sigla.reference — {#pl.103.colN}"
+anchors: "migne-column — {#pl.103.colN}"
 ---
 
 # Rule of an Unknown Author
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.103.colN}"
 **Author**: Uncertain author  
 **Series**: PL 103  
 **Columns**: 103  
-
 [103] {#pl.103.103}
 Regula incerti auctoris
 REGULA INCERTI AUCTORIS.

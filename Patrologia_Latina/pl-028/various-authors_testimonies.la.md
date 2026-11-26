@@ -1,25 +1,24 @@
 ---
-id: pl.028.2631
-sigla: pl.28.testimonies
+id: pl.028.2631.la
+work: pl.028.2631
 title: "Testimonies"
-work: "Testimonies"
 creator: "Various authors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 28"
-columns: "28–0142D"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 28"
+columns: "28–142D"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2631.xml)"
 status: current
-anchors: "sigla.reference — {#pl.28.colN}"
+anchors: "migne-column — {#pl.28.colN}"
 ---
 
 # Testimonies
 
 **Author**: Various authors  
 **Series**: PL 28  
-**Columns**: 28–0142D  
-
+**Columns**: 28–142D  
 [28] {#pl.28.28}
 Testimonia
 SELECTA VETERUM SCRIPTORUM TESTIMONIA DE HIERONYMIANIS VERSIONIBUS LATINIS SS. BIBLIORUM.
@@ -28,13 +27,13 @@ SELECTA VETERUM SCRIPTORUM TESTIMONIA DE HIERONYMIANIS VERSIONIBUS LATINIS SS. B
 Augustini ex cap. 43 lib. XVIII de Civitate Dei:
 
 
-[0139A] {#pl.28.0139a}
+[139A] {#pl.28.139a}
 Quamvis non defuerit temporibus nostris presbyter Hieronymus, homo doctissimus et omnium trium linguarum peritus, qui non ex Graeco, sed ex Hebraeo in Latinum eloquium easdem Scripturas converterit. Sed ejus tam litteratum laborem quamvis Judaei fateantur esse veracem: Septuaginta vero interpretes in multis errasse contendant, etc.
 
 ### Ejusdem lib. IV de Doctrina Christiana cap. 7, num. 15:
 
 
-[0139B] {#pl.28.0139b}
+[139B] {#pl.28.139b}
 Ejusdem lib. IV de Doctrina Christiana cap. 7, num. 15:
 Non autem secundum Septuaginta . . . . , sed sicut ex Hebraeo in Latinum eloquium, presbytero Hieronymo, utriusque linguae perito, interpretante translata sunt.
 
@@ -45,7 +44,7 @@ In hac autem epistola hoc addo, quod postea didicimus, ex Hebraeo Job a te inter
 ### Ejusdem ex epist. 82, alias 19, ad Hieronymum:
 
 
-[0139C] {#pl.28.0139c}
+[139C] {#pl.28.139c}
 Ejusdem ex epist. 82, alias 19, ad Hieronymum:
 Ideo autem desidero interpretationem tuam de Septuaginta, ut et tanta Latinorum interpretum, qui qualescumque hoc ausi sunt, imperitia careamus; et hi, qui me invidere putant utilibus laboribus tuis, tandem aliquando, si fieri potest, intelligant, etc.
 
@@ -56,7 +55,7 @@ Proinde non parvas Deo gratias agimus de opere tuo, quo Evangelium ex Graeco int
 ### Prosperi Aquitani lib. de Ingratis, cap. 2:
 
 
-[0139D] {#pl.28.0139d}
+[139D] {#pl.28.139d}
 Prosperi Aquitani lib. de Ingratis, cap. 2:
 Tunc etiam Bethlei praeclari nominis hospes,
 Hebraeo simul et Graio, Latioque venustus
@@ -68,14 +67,14 @@ Dissecuit, etc.
 Idatii episcopi in Chronico:
 
 
-[0140A] {#pl.28.0140a}
+[140A] {#pl.28.140a}
 Hieronymus, qui supra, praecipuus in omnibus, elementorum quoque peritissimus Hebraeorum, in lege Domini, quod scriptum est, diurna nocturnaque meditatione continuus, studia operis sui reliquit innumera.
 
 ### Marcellini comitis in Chronico:
 Marcellini comitis in Chronico:
 
 
-[0140B] {#pl.28.0140b}
+[140B] {#pl.28.140b}
 Hieronymus apud Bethleem oppidum degens, ubi et monasterium sibi condidit, et alia multa ecclesiastica litteris quoque Hebraicis edoctus scripsit . . . . . Catholicis quidem inexpugnabilis Ecclesiae turris, haereticis autem omnibus infatigabilis hostis, tam proposito vitae suae, quam librorum a se editorum assertionibus depugnans.
 
 ### Gennadii in Vita S. Hieronymi ex tom. IV vet. Analect. et ex quampluribus mss. codicibus:
@@ -83,7 +82,7 @@ Gennadii in Vita S. Hieronymi ex tom. IV vet. Analect. et ex quampluribus mss. c
 Verum enimvero hunc ego felicem dixerim, hujus fugae eventum corrigentis, Christi judicio dispensatum, quia pravorum hominum persecutionibus paratum fore existimo: scilicet, ut Romana Ecclesia Petri instituta regimine, omniumque veteris Testamenti librorum edecta veritate, Christo Deo volente, et Hieronymi speciali studio desudante, Hebraicam quoque habeat veritatem, et Graecorum quorumdam levitas, quae sibi Romanos a se omnes Scripturas divinitus inspiratas accepisse plaudebat, eos habere quod non habet, recognoscat.
 
 
-[0140C] {#pl.28.0140c}
+[140C] {#pl.28.140c}
 Christi itaque gratia Hieronymus fidem adeptus, litterisque Graecis ac Latinis atque Hebraicis doctus, cuncta Hebraeorum volumina, quae in Canone continentur ex veteri Testamento, vera editione in linguam latinam vertit, eaque omnia commentatus est.
 
 ### Ejusdem de Viris Illustribus cap. I in ms. Corbeiensi, et tom. II veterum Analectorum:
@@ -91,14 +90,14 @@ Ejusdem de Viris Illustribus cap. I in ms. Corbeiensi, et tom. II veterum Analec
 Hieronymus noster, litteris Graecis ac Latinis Romae apprime eruditus . . . . . . Litteris quoque Hebraicis atque Chaldaicis ita edoctus, ut omnes veteris Testamenti libros, ex Hebraeorum scilicet codicibus, verterit in Latinum: Danielem quoque prophetam Chaldaico stylo locutum, et Job justum Arabico, in Romanam linguam, utrumque auctorem perfecta interpretatione mutaverit. Matthaei nihilominus Evangelium ex Hebraeo fecit esse Romanum.
 
 
-[0140D] {#pl.28.0140d}
+[140D] {#pl.28.140d}
 Idem legitur in ms. codice Colbertino num. 2807, qui post Elogium Hieronymi, quod Epitaphium vocat, subdit ista: Haec sunt verba auctorum de beato Hieronymo presbytero. Explicit Epitaphium.
 
 ### Cassiodori lib. de Institutione div. Lit. cap. 21:
 Cassiodori lib. de Institutione div. Lit. cap. 21:
 
 
-[0141A] {#pl.28.0141a}
+[141A] {#pl.28.141a}
 Beatus etiam Hieronymus, Latinae linguae dilatator eximius, qui nobis in translatione divinae Scripturae tantum praestitit, ut ad Hebraeum fontem pene non egeamus accedere, quando nos facundiae suae cognoscitur ubertate satiasse.
 
 ### Ejusdem eodem libro de Inst. div. Lit. cap. 15:
@@ -112,7 +111,7 @@ Novam vero translationem dissero; sed ut comprobationis causa exigit, nunc novam
 ### Ejusdem lib. XX Moralium cap. 23:
 
 
-[0141B] {#pl.28.0141b}
+[141B] {#pl.28.141b}
 Ejusdem lib. XX Moralium cap. 23:
 Sed quia haec nova translatio ex Hebraeo nobis Arabicoque eloquio cuncta verius transfudisse perhibetur, credendum est quidquid in ea dicitur: et oportet, ut verba illius nostra expositio subtiliter rimetur.
 
@@ -124,7 +123,7 @@ Presbyter quoque Hieronymus trium linguarum peritus, ex Hebraeo in Latinum eloqu
 Ejusdem lib. I de Offic. Eccles. cap. 12:
 
 
-[0141C] {#pl.28.0141c}
+[141C] {#pl.28.141c}
 De Hebraeo autem in Latinum eloquium tantummodo Hieronymus presbyter sacras Scripturas convertit; cujus editione generaliter omnes Ecclesiae usquequaque utuntur; pro eo quod veracior sit in sententiis et clarior in verbis.
 
 ### Bedae venerab. in Martyrologio prid. kalend. octobr.:
@@ -138,11 +137,11 @@ Fixa autem mihi stat sententia, quam a nullo prudentium redarguendam autumo, ut 
 ### Ejusdem lib. eodem de Temp. Ratione cap. 66:
 
 
-[0141D] {#pl.28.0141d}
+[141D] {#pl.28.141d}
 Ejusdem lib. eodem de Temp. Ratione cap. 66:
 
 
-[0142A] {#pl.28.0142a}
+[142A] {#pl.28.142a}
 Haec de cursu praeteriti saeculi ex Hebraica veritate, prout potuimus, elucubrare curavimus, aequum rati, ut sicut Graeci LXX translatorum editione utentes, de ea sibi suisque temporum libros condidere; ita et nos, qui beati interpretis Hieronymi industria, puro Hebraicae veritatis fonte potamur, temporum quoque rationem juxta hanc scire queamus . . . . . Caeterum cunctis in commune suademus, ut sive quis ex Hebraica veritate, quae ad nos per memoratum interpretem pura pervenisse etiam hostibus Judaeis in professo est: sive, etc.
 
 ### Rhabani Mauri lib. II de Instit. Cleric. cap. 54:
@@ -152,7 +151,7 @@ De Hebraeo autem in Latinum eloquium tantummodo Hieronymus presbyter sacras Scri
 ### Ejusdem Praefat. Comment. in libros Regum:
 
 
-[0142B] {#pl.28.0142b}
+[142B] {#pl.28.142b}
 Ejusdem Praefat. Comment. in libros Regum:
 Ibi enim inveniet, quid Pater Augustinus, quidve insignis interpres divinorum Librorum Hieronymus senserint.
 
@@ -164,7 +163,7 @@ Quapropter sciendum est, quod inter Scripturas veteris Testamenti, praesens hist
 Trithemii lib. I de Scriptoribus Ecclesiasticis:
 
 
-[0142C] {#pl.28.0142c}
+[142C] {#pl.28.142c}
 Hieronymus presbyter et monachus . . . . . vir in divinis Scripturis inter omnes doctores eruditissimus, multarum linguarum peritia insignis, sacrae Legis interpres, haereticorum malleus et expugnator fortissimus. Hic est verus dispensator evangelicus, fidelis et prudens, qui proferens de thesauro suo nova et vetera, dansque in tempore spiritalis tritici mensuram conservis suis, Hebraeos superbos spoliavit, humilesque ditavit Latinos.
 Inter omnes enim Ecclesiae doctores nullus plus Hieronymo profuit, qui praeter innumera opuscula, vetus Testamentum de Hebraico in Latinum transtulit, ac novum ad Graecam veritatem correxit, atque legendum Ecclesiae fideliter obtulit.
 
@@ -172,5 +171,5 @@ Inter omnes enim Ecclesiae doctores nullus plus Hieronymo profuit, qui praeter i
 Ecclesiae catholicae Oratione in festo S. Doctoris:
 
 
-[0142D] {#pl.28.0142d}
+[142D] {#pl.28.142d}
 Deus, qui Ecclesiae tuae in exponendis Scripturis beatum Hieronymum, confessorem tuum, Doctorem maximum, providere dignatus es: praesta, quaesumus, ut ejus suffragantibus meritis, quod ore simul et opere docuit, te adjuvante, exercere valeamus. Per Dominum, etc.

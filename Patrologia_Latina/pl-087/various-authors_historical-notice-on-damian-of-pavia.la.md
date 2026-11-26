@@ -1,17 +1,17 @@
 ---
-id: pl.087.2590
-sigla: pl.87.historical-notice-on-damian-of-pavia
+id: pl.087.2590.la
+work: pl.087.2590
 title: "Historical notice on Damian of Pavia"
-work: "Historical notice on Damian of Pavia"
 creator: "Various authors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 87"
+authority-type: father
+edition: "PL 87"
 columns: "87"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2590.xml)"
 status: current
-anchors: "sigla.reference — {#pl.87.colN}"
+anchors: "migne-column — {#pl.87.colN}"
 ---
 
 # Historical notice on Damian of Pavia
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.87.colN}"
 **Author**: Various authors  
 **Series**: PL 87  
 **Columns**: 87  
-
 [87] {#pl.87.87}
 Notitia historica
 NOTITIAE HISTORICAE IN DAMIANUM.
@@ -39,5 +38,5 @@ II.[Ex Ughelli Italia Sacra.]
 Damianus Biscossia Anastasio successit, cum esset civis Papiensis, anno 680. Hic vir doctissimus fuit, annoque antequam eligeretur episcopus, illum narrat Paulus Diaconus, lib. VI, c. 4, nomine Mansueti archiepiscopi Mediolanensis, celebrataeque ibidem synodi contra Monothelitas, ad concilium Constantinopolitanum quasdam litteras scripsisse, ejusdemque sanctitatem extollit. Igitur Damianus cum Papiensis episcopus fuisset allectus, pro se suisque successoribus satis commodum paravit domicilium; reliquiasque sancti Sebastiani a Romano pontifice impetratas, cujus precibus Papiensis civitas, primo anno sui episcopatus, contagium fuerat emolita, solemni pompa in ecclesia sancti Petri in Vinculis honorifice collocavit, eidemque erecto altari, se clerumque voto astrinxit, ut tribus diebus ante festum, ipsoque festo die, episcopus cum clero solemnibus institutis supplicationibus ad ipsum adiret sacrum facturus. An. 30 Papiensem rexit Ecclesiam, postque multos labores, clarus miraculis, evolavit ad coelos, die 12 mensis Aprilis an. 710 1 , sepultusque fuit in cathedrali, ubi adhuc ejus sacrum corpus conditum jacet. Illius meminit Martyrologium Romanum. Baroniusque in suis ad ipsum notis, ubi demiratur Paulum Diaconum Damiano epistolam ascripsisse nomine Mansueti scriptam ad Constantinopolitanum concilium contra Monothelitas, cum in concilio Romano sub Agathone pontifice reperiatur subscriptus Magnus, non autem Damianus episcopus Papiensis. Sed si vir peritissimus rerum ecclesiasticarum rectius ac vice calculos posuisset advertissetque Magnum Popiliensem se subscripsisse, non Papiensem, Anastasiumque, qui ei concilio interfuerat, praecessisse hunc nostrum Damianum Papiensem episcopum, non adeo demiratus fuisset Paulum Diaconum, qui eam epistolam attribuit Damiano episcopo, qui per id tempus tantum presbyter erat, illamque epistolam dictaverat anno antequam succederet Anastasio, qui etiam ipse Romani concilii decretis subscripsisse reperitur. Nec tamen Paulo Diacono dandum vitio est, si duxerit parum referre dixisse, an presbyter, an episcopus Damianus epistolam illam confecerit; gravi enim historico facile fuit, unius anni morulam contempsisse ab exarata epistola.
 
 
-[87] {#pl.87.87}
+[87] {#pl.87.87.2}
 De eo Acta Sanctorum, Aprilis tom. II, pag. 91.

@@ -1,17 +1,17 @@
 ---
-id: pl.087.6659
-sigla: pl.87.historical-notice-on-pope-vitalian
+id: pl.087.6659.la
+work: pl.087.6659
 title: "Historical notice on Pope Vitalian"
-work: "Historical notice on Pope Vitalian"
 creator: "Giovanni Domenico Mansi"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 87"
+authority-type: father
+edition: "PL 87"
 columns: "87"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6659.xml)"
 status: current
-anchors: "sigla.reference — {#pl.87.colN}"
+anchors: "migne-column — {#pl.87.colN}"
 ---
 
 # Historical notice on Pope Vitalian
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.87.colN}"
 **Author**: Giovanni Domenico Mansi  
 **Series**: PL 87  
 **Columns**: 87  
-
 [87] {#pl.87.87}
 Notitia historica
 NOTITIA HISTORICA.Ex Mansi, amplissima Conciliorum Collectio.

@@ -1,17 +1,17 @@
 ---
-id: pl.147.5032
-sigla: pl.147.epistle-to-bartholomew
+id: pl.147.5032.la
+work: pl.147.5032
 title: "Epistle to Bartholomew"
-work: "Epistle to Bartholomew"
 creator: "Galterius Saveyr"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 147"
+authority-type: father
+edition: "PL 147"
 columns: "147–1213A"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5032.xml)"
 status: current
-anchors: "sigla.reference — {#pl.147.colN}"
+anchors: "migne-column — {#pl.147.colN}"
 ---
 
 # Epistle to Bartholomew
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.147.colN}"
 **Author**: Galterius Saveyr  
 **Series**: PL 147  
 **Columns**: 147–1213A  
-
 [147] {#pl.147.147}
 Epistola ad Bartholomaeum
 GALTERII EPISTOLA AD BARTHOLOMAEUM TURONENSEM ARCHIEPISCOPUM De cella Credonensi in concilio Romano sub Nicolao papa Vindocinensibus asserta. (MANSI, Concil., t. XIX, col. 901.)

@@ -1,17 +1,17 @@
 ---
-id: pl.158.464
-sigla: pl.158.ascetic-treatise
+id: pl.158.464.la
+work: pl.158.464
 title: "Ascetic Treatise"
-work: "Ascetic Treatise"
 creator: "Anselm of Canterbury"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 158"
+authority-type: father
+edition: "PL 158"
 columns: "158–1033C"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/464.xml)"
 status: current
-anchors: "sigla.reference — {#pl.158.colN}"
+anchors: "migne-column — {#pl.158.colN}"
 ---
 
 # Ascetic Treatise
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.158.colN}"
 **Author**: Anselm of Canterbury  
 **Series**: PL 158  
 **Columns**: 158–1033C  
-
 [158] {#pl.158.158}
 Tractatus asceticus
 SANCTI ANSELMI TRACTATUS ASCETICUS.

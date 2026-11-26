@@ -1,0 +1,54 @@
+---
+id: pg.031.405.la
+work: pg.031.405
+title: "Orations and Exorcisms"
+creator: "Basil the Great"
+language: la
+original-language: no
+translation-of: pg.031.405.grc
+authority-type: father
+edition: "PG 31"
+columns: "1678–1686"
+source: "Patrologiae Cursus Completus, Series Graeca (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pg/405.xml)"
+status: current
+anchors: "migne-column — {#pg.31.colN}"
+---
+
+# Orations and Exorcisms
+
+**Author**: Basil the Great  
+**Series**: PG 31  
+**Columns**: 1678–1686  
+[1678] {#pg.31.1678}
+
+### ORATIONES SIVE EXORCISMI MAGNI BASILII
+
+### In obsessos dæmonibus et quamlibet infirmationem (23). (GOAR, Euchologum Græcum, p. 729).
+Deus deorum, et Dominator dominantium, igneorum exercituum conditor, et virtutum immaterialium opifex, cœlestium et terrestrium artifex, « quem nullus hominum vidit, sed neque videre
+
+
+[1680] {#pg.31.1680}
+potest 86, » quem timet et tremit universa creatura, qui superbientem quondam ducem perduellemque ejus exercitum in terram dejecisti, et omnes angelos ejusdem defectionis reos, dæmones factos in abyssi tenebras detrusisti: exorcismum hunc tremendo tuo nomine absolvendum nequitiæ præfecto et omnibus cohortibus ejus superno lumine lapsis terrori fieri concede, in fugam illum verte, ipsique et dæmonibus ejus omnino discedere præcipe; ne quid noxium signatæ a te imagini moliatur; sed animum fortem hi virtute consignati, calcandi serpentes, scorpiones, et omnem inimici potestatem 87 assumant. Laudatur enim et magnificatur, et ab omni spiritu in timore celebratur sanctissimum nomen tuum, Patris, et Filii, et Spiritus sancti, nunc et semper et in sæcula sæculorum. Amen.
+
+### Alia ejusdem oratio.
+Dominum precemur.
+Exorcizo te, blasphemiæ auctorem, rebellionis antesignanum, nequitiæ vexilliferum. Exorcizo te, qui e superno lucis consortio ejectus es, et in abyssi tenebras propter elationem detrusus. Exorcizo pariter et omnem virtutem tecum lapsam, tui propositi sequacem. Exorcizo te, spiritus immunde, per Deum Sabaoth, et omnem angelorum Dei, Adonai, Eloi, Dei Omnipotentis exercitum: exi, et a servo Dei hoc discede. Exorcizo te per Deum cuncta verbo creantem, et per Dominum nostrum Jesum Christum unigenitum ejus Filium, ante sæcula ab eo ineffabiliter et absque mutatione genitum, visibilis et invisibilis creaturæ conditorem, qui hominem ad imaginem suam formavit, qui naturæ lege primum eum instruens, et angelorum tutela custodiens, cæli reseratis cataractis, ejus demum peccata diluvio disperdidit; et impiis deinde gigantibus profligatis, profanorumque turre concussa, Sodomorum et Gomorrhæorum terram igne, sulphure et cinere (cujus testis est evaporans perennis fumus) consepelivit; qui virga mari percusso, et siccis pedibus transpretato populo, tyrannum Pharaonem, et adversum Deo exercitum impietatis arma moventem, in æternum fluctibus obruit. Quis posteris temporibus e Virgine pura, salvo pudoris ejus sigillo ineffabiliter incarnatus, vetustas sordes nostras transgressionis delicto contractas in sese abluere sustinuit. Exorcizo te per eum qui in Jordane baptizatus est, et per gratiam incorruptionis exemplar in aquis nobis exhibuit. Cujus ratione angeli et omnes cælorum virtutes viso Deo incarnato obstupuerunt, cum principii exsors Pater, generationem Filii causæ expertem revelavit, et Spiritus sancti descensus Trinitatis unioni testimonium perhibuit. Exorcizo te per eum qui venti procellam increpavit, qui maris tempestatem sedavit, dæmonum catervas
+δοξάζεται τὸ πανάγιον ὄνομα τοῦ Πατρὸς, καὶ τοῦ Υἱοῦ, καὶ τοῦ ἁγίου Πνεύματος, νῦν καὶ ἀεὶ, καὶ εἰς τοὺς αἰῶνας τῶν αἰώνων. Ἀμήν.
+
+
+[1682] {#pg.31.1682}
+fugavit, pupillas oculorum a nativitate lucis expertes luto cæcis ut respicerent coaptavit, et veterem generis nostri massam reformavit, mutis loquelam restituit, lepræ plagas abstersit, mortuos a monumentis excitavit, et ad sepulturam usque cum hominibus est conversatus, et resurrectione deprædatus et infernum, et omnem hominem morti insuperabilem reddidit. Exorcizo te per Deum omnipotentem, homines cœlitus inspirata voce afflantem, apostolis opulantem, et orbem universum pietate replentem. Extimesce, fuge, evola, discede, dæmon impure, sceleste terrene, abysso recluso, seductor, informis, propter impudentiam visibilis, propter simulationem invisibilis, ubicunque reperiaris, aut latites : sive ipse sis Beelzebub, aut commovens, aut draconiformis, aut ferina facie; vel ut vapor, vel ut avis, vel noctiloquus, vel surdus, vel privatus loquela, vel derepente terrens, vel discerpens, vel ponens insidias, vel somnum gravem inducens vel morbum, vel debilitatem, vel risu agitatus, vel dulces lacrymas excitans, vel lascivus, vel fœtidus, vel libidinosus, vel voluptuosus, vel gaudens venenis, vel amore insaniens, vel astrorum inspector, vel reclusus, vel impudens, vel contentiosus, vel inconstans, vel cum luna mutabilis, vel omni tempestate circumactus, vel matutinus, vel meridianus, vel nocturnus, aut intempestivus, aut antelucanus, si sponte occurreris, aut ab aliquo missus fueris, si derepente ingrueris, in mari, in flumine, sub terra, in puteo, in loco præcipiti in fovea, in lacu, in loco calamisto consito, in sylva, in loco a terra remoto, vel immundo, in statu, in querceti, in arbore, in ave, in fulgure, e balnei tecto, e piscina, ex idolorum fano, aut unde novimus vel ignoramus; sive sis notus aut ignotus, ante quocunque incircumspecto loco; dividere, et elongare, imaginem Dei manu efformatam erubesce; similitudinem incarnati Dei extimesce, ne in servo Dei hoc abscondaris, ne virga ferrea, ignis fornax, tartarus, et dentium stridor, inobedientiæ tuæ pœna te maneat. Time, obmutesce, fuge, ne subterfugias, ne abscondaris alia immundorum spirituum versutia : sed abi in terram in aquosam, desertam et incultam, quam homo non habitat, Deus autem solus circumspicit, qui omnes invidentes et insidiantes suæ imagini, tenebrarum vinculis alligatos, et te in malis omnibus expertum malorumque inventorem diabolum in longam diem et noctem perpetuam consfrictum tenebit. Quia Dei timor magnus, et magna est gloria Patris, et Filii, et sancti Spiritus, nunc et semper, et in sæcula sæculorum. Amen.
+
+### 697* Alia ejusdem oratio
+Deus cælorum, Deus luminum, Deus angelorum tuæ potestati subditorum, Deus archangelorum tuæ fortitudini subjacentium, Deus gloriosarum domi-
+
+
+[1684] {#pg.31.1684}
+nationum, Deus sanctorum, Pater Domini nostri Jesu Christi, qui animas morte captivas vinculis solvisti, qui per unigenitum Filium tuum primum hominem tenebris confixum illuminasti, qui doloribus nostris solutis onus omne dissipasti, qui omnem inimici insultum a nobis elongasti : Fili et Verbum Dei, qui morte tua nos immortales, et gloria quoque tua effecisti beatos, et ex hominibus deos evadere concessisti : qui soluto omni peccatorum nostrorum per crucem tuam vinculo, et contritione nostra assumpta et curata, viaque nobis in cœlum strata, corruptionem in immortalitatem convertisti : exaudi me affectu et timore clamantem ad te, cujus timore montes, cum ejus quæ sub cœlo et firmamento, tabescunt, cujus virtute mutæ elementorum formæ terminis suis sistentes tremunt, per quem vindictæ ignis limites sibi præstitutos non excedit, sed stat voluntatis tuæ nutum præstolatus, per quem creatura omnis parturit suspiriis inauditis emissis ad tempus usque præfinitum jussa consistere, quem contraria omnis natura fugit, quo inimici acies domatur, dæmon excidit, serpens conculcatur, draco de medio tollitur ; per quem gentes nomen tuum profitentes illustratæ sunt, et in te, Domine, devictæ sunt ; per quem vita apparuit, spes firmata est, roborata est fides, prædicatum est Evangelium ; per quem homo in te credens reformatus est. Quis enim sicut tu, Deus omnipotens ? Propterea rogamus te, Deus patrum nostrorum, Deus misericordiarum æterne, et super omnem substantiam, accedentem ad te in sancto tuo nomine et dilecti Filii tui Jesu Christi et sancti et omnipotentis, et vivifici tui Spiritus suscipe : ab anima ejus infirmitatem omnem, infidelitatem omnem, omnem spiritum immundum, discerpentem, subterraneum igneum, fœtentem, libidinosum, auri vel argenti cupidum, superbum, fornicarium omnem dæmonem immundum, tenebrosum, informem, impudentem expelle. Ita, Deus noster, amove a servo N. omnem diaboli operationem, omnem magiam, et veneni affectum, idololatriam, divinationem, astrologiam judiciariam, necromantiam, aruspicum et ariolandi artem, voluptuosam passionem, libidinem avaritiam, ebrietatem, fornicationem, adulterium, impuritatem, inverecundiam, iram, con- tentionem, inconstantiam, et suspicionem omnem malignam. Ita, Deus noster, Spiritum tuum pacificum inspira in illum, ut ab eo custoditus fructus producat fidei, virtutis, sapientiæ, puritatis continentiæ, dilectionis, bonitatis, spei, mansuetudinis, longanimitatis, patientiæ, modestiæ, intellectus ; quia servus tuus in nomine Jesu Christi vocatus est, et suffragantibus angelis, archangelis, gloriosis dominationibus, et omni cœlesti exercitu fidem in te habet. Cum illa etiam corda nostra custodi, quia potens es, Domine, et tibi gloriam referimus, Patri, et Filio, et sancto Spiritui, nunc et semper, et in sæcula sæculorum. Amen.
+
+
+[1686] {#pg.31.1686}
+
+### ALIA EJUSDEM ORATIO. (FABRIC. Bibliotheca Græca, ed. Harles, tom. IX, p. 63).
+Malorum tolerator et sempiterne rex, qui in lignum sustulisti condemnationem, quæ per lignum nata erat, atque te ipsum longanimitatis præbuisti exemplum iis, qui vestigia tua sectanda eligunt; tu qui pro Dei hostibus in crucem te agentibus intercessionem obtulisti ipse coæterno Patri; hominum amator, Domine, ignosce illis, quibus exosi sumus quoque insidianter nobis, nos calumniantur, illudunt, aut nobis invident, aut quocunque modo ex insidiis et contumelia dæmonis, odio gaudentis, nos oderunt et aversantur, ignosce illis stoliditatis in nos suæ peccatum, muta animos ipsorum, et ex malitia ad moderationem traducito. Cordibus ipsorum inspira charitatem, alienam ab omni dolo ac simulatione. Constringe nobis illos indissolubilibus benevolentiæ spiritalis vinculis, et nobis tibi rationibus eos vitæ tuæ puræ ac sinceræ participes perfice. His vero, qui nos amant, aut corporalibus necessitatibus propter sanctum nomen tuum ministrant, opulenta dona tua repende, et sorte ac præmio dignare illos fidelium ac prudentium œconomorum. Illos quoque, qui bono animo, infirmitatis nostræ memores, pro nobis orant, larga gratia tua remunerare. Quique miseris nobis et indignis injunxerunt ut pro illis oraremus, his, quæ e re ipsorum sunt, benigne largitor, præbe, quæ salutis suæ causa te orant, et divitem misericordiam ac locupletes miserationes tuas ad illos demitte. Miserere omnium, misericors Domine, qui tibi confidunt, omnes ad divinum amorem tuum attrahe. Tuere omnes ac defende et suscipe, nosque peccatores et inutiles, servos tuos ac regni tui hæredes redde. Tuum enim est misereri, nosque salvare, o Deus noster, quoniam tua est potentia in sæcula. Amen.

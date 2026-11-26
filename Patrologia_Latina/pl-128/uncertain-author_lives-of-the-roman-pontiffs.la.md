@@ -1,17 +1,17 @@
 ---
-id: pl.128.2063
-sigla: pl.128.lives-of-the-roman-pontiffs
+id: pl.128.2063.la
+work: pl.128.2063
 title: "Lives of the Roman Pontiffs"
-work: "Lives of the Roman Pontiffs"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 128"
+authority-type: father
+edition: "PL 128"
 columns: "128"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2063.xml)"
 status: current
-anchors: "sigla.reference — {#pl.128.colN}"
+anchors: "migne-column — {#pl.128.colN}"
 ---
 
 # Lives of the Roman Pontiffs
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.128.colN}"
 **Author**: Uncertain author  
 **Series**: PL 128  
 **Columns**: 128  
-
 [128] {#pl.128.128}
 Vitae pontificum Romanorum
 VITAE ROMANORUM PONTIFICUM A B. PETRO AD S. PAULUM I PERDUCTAE. Quae publici juris fiunt ex praestantissimo codice amplissimi capituli Veronensis.
@@ -299,5 +298,5 @@ XCIV.--STEPHANUS, natione Graecus, sedit annos V, mensem I, dies XX . . . . . . 
 XCV.--PAULUS, sedit annos. . . . . .
 
 
-[128] {#pl.128.128}
+[128] {#pl.128.128.2}
 Emendet felicior aliquis. Supple duas. Forte legendum ut rediens. Lege pallas sacratas. Lege: ut patenas . . . . . in ecclesia essent ministri supportantes. Dum, etc. Et infra, adstarent. Et paulo post pro inter lege interest ut et supple quod ante ex ea. Supple ordinavit. lege vitineis. Supple, circumdat. Lege Constantii. Lege sine consecrato. Supple Duriae. Pro hic lege eo tempore. Lege Nucerina. Lege cecidit. Lege Frusinone. Lege acceperunt. Forte legendum quo. Supple et tunc. Lege Mezentius. Lege commonuit eos . . . ut dimittentes philosophicas assertiones, pura sanctarum Scripturarum Patrumque fide, probata per synodalia. Lege auctoritas exponatur. Supple suscepti sunt. Supple codicibus. Locus hic mendis scatet immanibus. Lege orarium. Mendum cubat.

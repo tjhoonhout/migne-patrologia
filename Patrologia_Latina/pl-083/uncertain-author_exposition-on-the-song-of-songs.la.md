@@ -1,17 +1,17 @@
 ---
-id: pl.083.1162
-sigla: pl.83.exposition-on-the-song-of-songs
+id: pl.083.1162.la
+work: pl.083.1162
 title: "Exposition on the Song of Songs"
-work: "Exposition on the Song of Songs"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 83"
+authority-type: father
+edition: "PL 83"
 columns: "83–1131C"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1162.xml)"
 status: current
-anchors: "sigla.reference — {#pl.83.colN}"
+anchors: "migne-column — {#pl.83.colN}"
 ---
 
 # Exposition on the Song of Songs
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.83.colN}"
 **Author**: Uncertain author  
 **Series**: PL 83  
 **Columns**: 83–1131C  
-
 [83] {#pl.83.83}
 Expositio in Canticum canticorum
 APPENDIX VI. EXPOSITIO IN CANTICUM CANTICORUM SALOMONIS.
@@ -292,7 +291,7 @@ CAP. I.--N. 1. Quid de hac Expositione sentiendum sit, in Isidorianis, dixi, c. 
 CAP. II.--N. 3. Cellae vinariae typo Ecclesiam significari, docent etiam Cassiodorus, Anselmus, Beda, et alii sacrae Scripturae interpretes.
 
 
-[1123D] {#pl.83.1123d}
+[1123D] {#pl.83.1123d.2}
 CAP. IV.--N. 12. Calmetus, ad cap. I, 13, ita cyprum describit: Arbuscula mali Punici altitudine, foliis oleae similibus, albo et odorato flore, fructu instar racemi pendente, odore suavissimo. De aliis arboribus odoriferis conferri potest Isidorus, in Etymo log., lib. XVII, cap. 7 et 8.
 
 
@@ -300,17 +299,17 @@ CAP. IV.--N. 12. Calmetus, ad cap. I, 13, ita cyprum describit: Arbuscula mali P
 5. Frigens charitas, etc. Ita fere sanctus Angustinus, tract. 57 in Joann., et alii Patres, et sacrae Scripturae interpretes ad hunc locum.
 
 
-[1127D] {#pl.83.1127d}
+[1127D] {#pl.83.1127d.2}
 CAP. VI.--N. 9. Quamvis veteres mss. Codices, antiquae Editiones pleraeque, atque Ecclesia in efficio, legant Sunamitis, magis tamen probandum esse Sulamitis cum Vulgata nostra, ex Hebraeo ostendit Calmetus.
 
 
-[1129D] {#pl.83.1129d}
+[1129D] {#pl.83.1129d.2}
 CAP. VII. N. 7. In Vulgata est vincta canalibus. In Mss., saepe, vincta, et juncta confunduntur. Existimant nonnulli Carmelum pro purpura sumi ex Hebraeo carmel, seu carmil, ex quo fortasse est Hispanicum carmin et carmesi.
 
 
-[1130D] {#pl.83.1130d}
+[1130D] {#pl.83.1130d.2}
 CAP. VIII. N. 1. Pro Et inveniam te, legendum videtur Ut inveniam te.
 
 
-[1131C] {#pl.83.1131c}
+[1131C] {#pl.83.1131c.2}
 7. In Vulgata, aquae multae non potuerunt.

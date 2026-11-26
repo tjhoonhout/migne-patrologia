@@ -1,17 +1,17 @@
 ---
-id: pl.040.2122
-sigla: pl.40.dialogue-of-questions
+id: pl.040.2122.la
+work: pl.040.2122
 title: "Dialogue of Questions"
-work: "Dialogue of Questions"
 creator: "Uncertain author (Augustine of Hippo?); Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 40"
+authority-type: father
+edition: "PL 40"
 columns: "40"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2122.xml)"
 status: current
-anchors: "sigla.reference — {#pl.40.colN}"
+anchors: "migne-column — {#pl.40.colN}"
 ---
 
 # Dialogue of Questions
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.40.colN}"
 **Author**: Uncertain author (Augustine of Hippo?); Uncertain author  
 **Series**: PL 40  
 **Columns**: 40  
-
 [40] {#pl.40.40}
 Dialogus quaestionum
 DIALOGUS QUAESTIONUM LXV SUB TITULO OROSII PERCONTANTIS ET AUGUSTINI RESPONDENTIS.
@@ -28,7 +27,7 @@ Licet multi et probatissimi viri diverso quidem stilo, sed non diversa fide innu
 ### QUAESTIO PRIMA.
 
 
-[0733] {#pl.40.0733}
+[733] {#pl.40.733}
 QUAESTIO PRIMA.
 In primis quaero a te, utrum Deus Trinitas sit; et quibus testimoniis approbes, nosse desidero.
 
@@ -39,7 +38,7 @@ Principium Geneseos evidenter ostendit. Ait enim: In principio fecit Deus coelum
 ### QUAEST. II.
 
 
-[0734] {#pl.40.0734}
+[734] {#pl.40.734}
 QUAEST. II.
 De personarum distinctione, vel de geniti Filii persona satisfactum mihi esse arbitror: nunc quaero quid credas de Spiritu sancto; utrum et ipse ingenitus sit, an genitus.
 
@@ -50,7 +49,7 @@ Spiritum sanctum neque ingenitum, neque genitum fides certa declarat. Quia si di
 ### QUAEST. III.
 
 
-[0735] {#pl.40.0735}
+[735] {#pl.40.735}
 QUAEST. III.
 De singulis personis, quod alius sit Pater, alius Filius, alius Spiritus sanctus; vel quod Filius sit genitus, et Spiritus sanctus procedens, secundum Scripturas sanctas advertimus: nunc vero illud scire cupio, si Deus sit Filius aut Spiritus sanctus, vel utrum una sit substantia vel essentia, quam Graeci ὁμουσίαν vocant.
 
@@ -69,7 +68,7 @@ Ista omnia et alia quae a te non sunt dicta, secundum formam servi, quam assumps
 ### QUAEST. V.
 
 
-[0736] {#pl.40.0736}
+[736] {#pl.40.736}
 QUAEST. V.
 Video te, dum de uno Filio Dei inquireres, duos introducere voluisse, ut dicas Filium Dei, et filium hominis.
 
@@ -96,7 +95,7 @@ Nec voluntate, nec necessitate: quia necessitas in Deo non est: praeire autem vo
 ### QUAEST. VIII.
 
 
-[0737] {#pl.40.0737}
+[737] {#pl.40.737}
 QUAEST. VIII.
 Quomodo illud intelligendum est, quod legitur, Sicut Pater vitam habet in semetipso, sic dedit et Filio habere vitam in semetipso (Joan. V, 26) ?
 
@@ -139,7 +138,7 @@ Modus iste locutionis frequenter in Scripturis sanctis invenitur, sicut dicit Do
 ### QUAEST. XIII.
 
 
-[0738] {#pl.40.0738}
+[738] {#pl.40.738}
 QUAEST. XIII.
 Cum Judaei signum peterent a Domino Salvatore nostro, respondit illis: Generatio haec adultera siguum quaerit, et signum non dabitur ei, nisi signum Jonae prophetae. Sicut enim Jonas fuit in ventre ceti tribus diebus et tribus noctibus, ita erit et Filius hominis in corde terrae tribus diebus et tribus noctibus (Matth. XII, 39, 40) . Approba ergo quomodo in inferno fuerit tribus diebus, et tribus noctibus, cum die sexta sabbati quae est parasceve, hora nona emiserit spiritum, et prima sabbati ante lucem quae est Dominica, resurrexerit. Ecce non sunt tres dies pleni, nec tres noctes.
 
@@ -179,7 +178,7 @@ Omnes Angeli aequales an inaequales creati sunt? Et si aequales, cur non omnes f
 RESP.
 
 
-[0739] {#pl.40.0739}
+[739] {#pl.40.739}
 Omnes quidem Angeli aequales creati sunt; sed cadentibus illis per superbiam, caeteri Domino pia obedientia cohaeserunt, accipientes certam scientiam suae stabilitatis, quam illi nunquam habuerunt. Et sic sunt gratia Dei in omnibus circumdati, ut nunquam possint cadere a beata vita, qua fruuntur Domino cohaerentes.
 
 ### QUAEST. XVIII.
@@ -209,7 +208,7 @@ Ex hoc testimonio multi minus intelligentes, ac per hoc haeretice asserunt homin
 ### QUAEST. XXI.
 
 
-[0740] {#pl.40.0740}
+[740] {#pl.40.740}
 QUAEST. XXI.
 Genesis principium est: In principio fecit Deus coelum et terram (Gen. I, 1) . Angeli postmodum facti sunt, an non? Si enim ante Angeli facti sunt, non primo omnium fecit Deus coelum et terram.
 
@@ -237,7 +236,7 @@ Nec in die dixit, nec temporaliter dixit; quia ante omnem profecto creaturam Ver
 QUAEST. XXIV.
 
 
-[0741] {#pl.40.0741}
+[741] {#pl.40.741}
 Si subito Deus vidit lucem, quod esset bona (Gen. I, 4) , an ante nescivit, et visio ei contulit scientiam?
 
 ### RESP.
@@ -263,14 +262,14 @@ Omnis creatura antequam tempore suo fieret, in ipso Dei Verbo prius erat ab Ange
 ### QUAEST. XXVII.
 
 
-[0742] {#pl.40.0742}
+[742] {#pl.40.742}
 QUAEST. XXVII.
 Ordo elementorum et pondus non sinit ut sit aquarum substantia supra coelos. Aqua enim cedit terrae, et aer cedit aquae, et ignis cedit aeri. Nullo modo enim potest fieri ut secundum elementum, quod est aqua, sit supra quartum, quod est ignis. Et quomodo dictum est, Fiat firmamentum in medio aquarum, et dividat aquas ab aquis (Gen. I, 6) ?
 
 ### RESP.
 
 
-[0743] {#pl.40.0743}
+[743] {#pl.40.743}
 RESP.
 Quomodo et qualeslibet sint aquae illae quas Scriptura docet supra coelos esse, eas esse ibidem minime dubitemus. Sicut enim nubes istae quae utique aquae sunt, feruntur supra aera, quod est tertium elementum; ita fieri posse arbitror, ut aquae tenues atque subtiles ferantur supra coelum. Nam ex hoc pondere elementorum multi philosophi resurrectionem carnis illudentes non posse fieri, inquiunt, ut homo qui utique ex terra factus est, sit in coelo. Sed hos veritas convincit, quae facit multa animalia terrena in aere volitare, et aquam esse supra aerem, et ignem quod est utique quartum elementum, esse in terra. Ergo Dei potentia quae haec facere approbatur, facit ut et homo et aqua sint supra coelum.
 
@@ -305,7 +304,7 @@ Tulit ergo Dominus Deus hominem, ait Scriptura, et posuit eum in paradiso volupt
 ### RESP.
 
 
-[0744] {#pl.40.0744}
+[744] {#pl.40.744}
 RESP.
 Ista sententia duplicem intelligentiam parit. Sive enim operaretur homo paradisum, id est in paradiso aliquid operaretur, non necessitate victus, sed ad delectationem 9 operabatur: adhuc enim non peccaverat, nec ei terra spinas et tribulos germinaverat, ut in sudore faciei suae ederet panem suum. Hoc nempe meruit post peccatum. Ante peccatum igitur non indigentia, non necessitate, sed sola, ut diximus, voluptate 10 operabatur paradisum per agriculturam, et custodiebat per disciplinam. Non contra bestias neque contra animalia aliqua paradisum custodiebat, sed sibi, scilicet ne amitteret peccando, quem custodire poterat obediendo. Sive ipsum hominem posuit Deus in paradiso ut operaretur et custodiret: operaretur scilicet ut bonus esset, et custodiret ut tutus esset. Quodlibet horum dicatur, sive homo paradisum operaretur per agriculturam, et custodiret per disciplinam; sive ipsum hominem Deus operaretur ut bonus esset, et custodiret ut tutus esset: quodvis horum intelligas, rationi uterque intellectus congruit.
 
@@ -332,7 +331,7 @@ Adduxit Dominus cuncta ad Adam animalia et volatilia, vidensque ea, nomina impos
 ### RESP.
 
 
-[0745] {#pl.40.0745}
+[745] {#pl.40.745}
 RESP.
 Hoc quippe verum est, quia apertos oculos habebant; et tamen nisi ad aliquid clausi essent, nullatenus Scriptura diceret: Aperti sunt oculi amborum. Aperti sunt, scilicet, non ob aliud nisi ad invicem concupiscendum, ut esset lex in membris repugnans legi mentis (Rom. VII, 23) : ut etiam in ipsis membris esset non voluntarius motus, justa scilicet Dei vindicta, ut homo qui noluit esse subjectus Deo, non haberet subditum corpus. Ergo in eo aperti sunt oculi amborum, ut moverentur concupiscentialiter membra.
 
@@ -375,7 +374,7 @@ Si omnia in numero, et mensura, et pondere Deus disposuit, sicut sancta Scriptur
 ### RESP.
 
 
-[0746] {#pl.40.0746}
+[746] {#pl.40.746}
 RESP.
 Numerus et mensura et pondus ipse Deus est. Ipse est numerus sine numero, a quo est omnis numerus. Ipse est mensura sine mensura, a quo est omnis mensura. Ipse est pondus sine pondere, a quo est omne pondus. Omnia ergo in numero, et mensura, et pondere disposuit, tanquam si diceret, Omnia in se disposuit. Non enim creaturam eam extra se, aut alicubi vidit, ut, sicut homines, memoria retineat quae faceret. Omnis igitur causa creaturae, voluntas est Creatoris. Hoc ibi est voluntas, quod natura. Sic tamen aeterna est illi natura, sic est aeterna voluntas. Non enim accidit Deo nova aliqua cogitatio ad formandas creaturas. Proinde omnia in se Trinitas. Deus disposuit, quia in se cuncta habuit quae fecit. Intelligitur et aliter: omnia in numero, et mensura, et pondere disposuit; id est, omnia quae fecit, numerum, et mensuram, et pondus habent.
 
@@ -398,7 +397,7 @@ Deus qui instituit tempora, et est ante tempora, nihil in eo est praeteritum et 
 ### QUAEST. XLII.
 
 
-[0747] {#pl.40.0747}
+[747] {#pl.40.747}
 QUAEST. XLII.
 Cum requies non sit nisi post laborem, cur Deus requiescere dicitur? An et ipse opere fatigatus est, ut requiescere dicatur?
 
@@ -433,7 +432,7 @@ Poterat Deus etiam aliter facere, sed ideo congruentius judicavit ut sic faceret
 ### QUAEST. XLVI.
 
 
-[0748] {#pl.40.0748}
+[748] {#pl.40.748}
 QUAEST. XLVI.
 Quomodo intelligendum est quod dicit Adam, Quamobrem relinquet homo patrem et matrem, et adhaerebit uxori suae; et erunt duo in carne una (Gen. II, 24) ?
 
@@ -481,7 +480,7 @@ Quid significat quod Noe per aquam et lignum liberatur (Id. VI-VIII) ?
 RESP.
 
 
-[0749] {#pl.40.0749}
+[749] {#pl.40.749}
 Aqua significat Baptismum, et lignum significat crucem. Sicut Noe per aquam et lignum liberatur, ita et Ecclesia Baptismo et passionis Christi signaculo liberatur.
 
 ### QUAEST. LII.
@@ -519,7 +518,7 @@ Sexcenti anni significant sex aetates saeculi. Prima aetas est ab Adam usque ad 
 ### QUAEST. LVI.
 
 
-[0750] {#pl.40.0750}
+[750] {#pl.40.750}
 QUAEST. LVI.
 Quid significat quod de omni genere animalium atque volatilium, immunda bina inducuntur in arcam, et munda septena (Gen. VII, 2, 3) ?
 
@@ -570,7 +569,7 @@ In duobus filiis maximo et minimo, duo populi figurati sunt, unam vestem a tergo
 ### QUAEST. LXII.
 
 
-[0751] {#pl.40.0751}
+[751] {#pl.40.751}
 QUAEST. LXII.
 Quid significat quod dixit Deus ad Abraham, Egredere de terra tua, et de cognatione tua, et de domo patris tui (Gen. XII, 1) ?
 
@@ -589,7 +588,7 @@ Tria. Prima visio est corporalis; secunda, spiritualis; tertia, intellectualis. 
 ### QUAEST. LXIV.
 
 
-[0752] {#pl.40.0752}
+[752] {#pl.40.752}
 QUAEST. LXIV.
 Quot genera sunt Apostolatus, vel quale nomen sit Apostolus, volo cognoscere.
 
@@ -606,5 +605,5 @@ RESP.
 Illum cognosce missum a Deo, quem non paucorum hominum laudatio vel potius adulatio eligit; sed illum quem et vita et mores optimi exornant, et apostolicorum exagio 21 sacerdotum, vel etiam qui universorum populorum judicio comprobatur: qui non appetit praeesse, qui non pecuniam dat ut episcopatus honorem acquirat. Nam de eo qui praeesse festinat, quidam patrum eleganter expressit dicens: Sciat se non esse episcopum, qui praeesse desiderat, non prodesse (Augustinus, de Civit. Dei, lib. 19, cap. 19) .
 
 
-[40] {#pl.40.40}
+[40] {#pl.40.40.2}
 Mss. duo Vaticani, unam tantum. In B., ut si custodisset. Er. Lugd. Ven. Lov. secuti sumus.[M.] In B., cum sit una substantia. Er. Lugd. Ven. Lov. secuti sumus. [M.] Vide lib. de Spiritu et Anima, cap. 34. Mss. Vaticani duo hic addunt, in quo facta est. Mss. Vaticani duo, hic addunt, lucis. Hic versus, nempe a verbis, et in morte, usque ad verba, resurrectione nostra dupla desunt in Mss. Mss., decem. Mss. duo Vaticani, delectatione. Corb., dilectione. Mss. quatuor, voluntate. Unus ex Vaticanis Mss., angelum. Alii, hominem. Ms. Corbeiensis, conspicata. Vaticani tres, conspissata. Sic Er. Lugd. Ven. Lov. In B., et ea audita nihilominus obedirent. [M.] Mss. duo Vaticani, formam et creaturam. Mss. duo, de ovibus. Unus e Vaticanis Mss., dilectione. Corbeiensis delectatione. Mss. duo Vaticani, tricenario numero. Sensus hic claudicat; aliquid deesse videtur. [M.] Ms. Corbeiensis, vinum, id est malitiam passus. Duo Vaticani, vino, id est malitia potatus. Er. Lugd. et Ven. sic legunt hunc locum: Hic et alia explanatio hoc habet: eximus de terra nostra. [M.] Editi, actio commendat. At Ms. Corbeiensis, exagio: id est, examine; et caret verbo, commendat.

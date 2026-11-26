@@ -1,17 +1,17 @@
 ---
-id: pl.047.3420
-sigla: pl.47.variants-of-the-minor-works-attributed-to-augustine
+id: pl.047.3420.la
+work: pl.047.3420
 title: "Variants of the minor works attributed to Augustine"
-work: "Variants of the minor works attributed to Augustine"
 creator: "Caillau, Armand Benjamin; Saint-Yves, Benjamino"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 47"
+authority-type: father
+edition: "PL 47"
 columns: "47"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3420.xml)"
 status: current
-anchors: "sigla.reference — {#pl.47.colN}"
+anchors: "migne-column — {#pl.47.colN}"
 ---
 
 # Variants of the minor works attributed to Augustine
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.47.colN}"
 **Author**: Caillau, Armand Benjamin; Saint-Yves, Benjamino  
 **Series**: PL 47  
 **Columns**: 47  
-
 [47] {#pl.47.47}
 Variantes opusculorum tributorum Augustino
 VARIANTES SERMONUM AUT TRACTATUUM SANCTO AUGUSTINO TRIBUTORUM, QUORUM NOTI SUNT AUCTORES.
@@ -50,7 +49,7 @@ N. 22. Non autem solus Deus, quia hoc, etc.
 Codd. Quia nemo alterum aut praecedit aeternitate.
 
 
-[1244D] {#pl.47.1244d}
+[1244D] {#pl.47.1244d.2}
 Iid. Et quia divina sunt.
 Iid. Quia nisi ex natura Patris natus esset. Vid. var. Maur.
 Cod. XXXIX. In similitudinem hominum factus.
@@ -61,7 +60,7 @@ Id. Eodem autem non habente Filio, firmissima fide retine, quod haec utique omni
 Id. Prout ipse praecipiebat, et verbis et factis.
 
 
-[1245B] {#pl.47.1245b}
+[1245B] {#pl.47.1245b.2}
 Id. Non autem solus Deus Filius, quia hoc etc.
 
 ### SERMO DE ADVENTU.
@@ -106,7 +105,7 @@ Ibid De Booz genuit Obeth, et Obeth genuit Jesse, et de Jesse David.
 Cod. et Cass. CVI. Ex David autem stirpe secundum carnem futurus.
 
 
-[1245C] {#pl.47.1245c}
+[1245C] {#pl.47.1245c.2}
 Cod. I. Et non frustrabitur eum.
 Id. Et sicut luna perfecta in aeternum manebit, et testis.
 Id. Annuntio ergo tibi.
@@ -117,7 +116,7 @@ Id. Salomon namque domum plenam habuit mulieribus.
 Id. Seductus atque dejectus est, qui dum bonus fuisset in initio.
 
 
-[1245D] {#pl.47.1245d}
+[1245D] {#pl.47.1245d.2}
 Id. Ecce apparet promissiones praedictas, non in Salomone, sed in Christo Domino nostro. . . . fuisse completas.
 Id. Et faciet judicium et justitiam in terra.
 Id. Quando Christus signaculum crucis exprimit in frontibus eorum. Sic et codd. Cass. CVI et CXVII.
@@ -126,7 +125,7 @@ Id. Omnem ad se contrahat mundum.
 Id. Sed tota inest plenitudo.
 
 
-[1246A] {#pl.47.1246a}
+[1246A] {#pl.47.1246a.2}
 Id. Et fides cinctorium renum ejus.
 Id. In cujus ovili pardus cum haedo accubat.
 Id. Permixti scilicet subdoli cum peccatoribus. Ibi etiam vitulus ex circumcisione. . . . morantur.
@@ -138,7 +137,7 @@ Id. De Booz genuit Obeth, et de Obeth Jesse, et de Jesse David.
 ### SERMO DE PASCHA.
 
 
-[1246B] {#pl.47.1246b}
+[1246B] {#pl.47.1246b.2}
 SERMO DE PASCHA.
 (Est sancti Maximi serm. de Tempore XXXVI, e lit. Roman.)
 Legitur in Bibl. Laurent., plut. XII, cod, XIV, fol. 262 b, ubi plures sunt et probae variantes lectiones.
@@ -187,7 +186,7 @@ Id. Haec illi coelesti athletae, qui contra Jacob legitur fuisse luctatus, justi
 Id. Ergo cum vicisset Jacob, benedici tamen se a victo posse cognovit.
 
 
-[1247A] {#pl.47.1247a}
+[1247A] {#pl.47.1247a.2}
 Id. Quale mysterium! In certamine infirmior aestimatur.
 Id. Benedicit victus qui, etc.
 Id. Quia et adversariis, si resipiscant, etc.
@@ -230,7 +229,7 @@ Id. Dicit enim et idem Apostolus, ipse vocans Christum Dei virtutem et Dei sapie
 Id. Cum veneris in regnum tuum.
 
 
-[1247D] {#pl.47.1247d}
+[1247D] {#pl.47.1247d.2}
 Id. Et pro alienis sceleribus haec vulnera sustineret.
 Id. Eum esse in dolore, et livore ejus, etc.
 
@@ -259,7 +258,7 @@ Id. Ut peccata ejus gratia praeveniret.
 Id. Sequeris autem postea.
 
 
-[1248A] {#pl.47.1248a}
+[1248A] {#pl.47.1248a.2}
 id. Tanquam properus ille differtur.
 Id. Et jam iste deligitur ad consortium.
 Id. Id impossibile erat Petro sequi Deum, et jam facile est istum esse cum Domino.
@@ -315,7 +314,7 @@ Ibid. Celebremus ergo hunc diem, carissimi fratres, in augmento fidei, spei et c
 Cod. Nullius quippe sancti praeter ipsius celebrat Ecclesia diem, quo carnem assumpsit, quinimo frequentat, quo, etc.
 
 
-[1248A] {#pl.47.1248a}
+[1248A] {#pl.47.1248a.3}
 Id. Sanctus Joannes ex utero in utero salutavit, et per oculos mentis, Spiritu sancto repletus agnovit. Mittitur ecce, fratres carissimi, praeco, etc.
 Id. Qui praecedat Salvatorem.
 Id. Et erunt omnia prava in directa, et aspera in vias planas.
@@ -323,13 +322,13 @@ Id. Videbit omnis caro salutare Dei nostri.
 Id. Humilitas praecipitur montibus [Cod: male omnibus], et asperioribus viis ac semitis tortuosis, mollis planities imperatur. Stratam in hominum cordibus fidei viam praeco componit, et humana fragilitas expavescit. O humana infirmitas, quid factura es in adventu judicis quae non potuisti vocem sustinere praeconis. Nam in hoc tanta sublimitas nascentis apparuit. Dum esset sterilis mater, loquebatur pater; fit foeta sterilis, et efficitur pater elinguis. Subito igitur Gabriel ille secretorum familiarissimus divinorum, aethereis [Cod. male aeternis] vectus in auris, alacriter et placido alludens volatu, astitit coram, sicque alloquitur Zachariam dicens: Ne timeas, Zacharia; ecce auditae sunt, etc.
 
 
-[1249A] {#pl.47.1249a}
+[1249A] {#pl.47.1249a.2}
 Ibid. Et uxor mea processit in diebus suis. O beate Zacharia, ipsa est fides tanti ac venerandi sacerdotii tui, ut non credas nuntio loquenti, crede Zacharia, angelo.
 Id. De sterili filium producere.
 Id. Qui asto ante Deum.
 
 
-[1249B] {#pl.47.1249b}
+[1249B] {#pl.47.1249b.2}
 Id. Ad te loqui, et haec tibi nuntiare.
 Id. In tempore suo. Non credit Zacharias sterilem jussu Dei parituram, et mox perdidit linguam. Tollitur verbum a patre, donec filius generetur a matre, etc.
 Id. Obstupuit nunc in cithara cordis vocabulum vocis.
@@ -340,7 +339,7 @@ Id. Nec solvit quem ligaverat, sed tunc solvitur, etc.
 Id. Adest igitur praefata dies; tener in lucem partus effunditur? Ambigitur de vocabulo; interrogatur pater, qui loqui non poterat. Postulat pugillarem, ut scribat vocabulum Joannis, et vox nodis dirumpitur; vocis janua, quae clausa fuerat, aperitur. Auspicatur, etc.
 
 
-[1249D] {#pl.47.1249d}
+[1249D] {#pl.47.1249d.2}
 Id. Et cui incredulitas linguam fecerat mutam, nativitas filii reddidit absolutam; loquendi quoque contulit beneficium, et taciturnitatis solvit silentium.
 Id. Gignitur vox ex sterili et sene.
 Id. Vigorem reparat juvenilem.
@@ -350,7 +349,7 @@ Id. Celebremus ergo hunc diem, non profanis ritibus paganorum, sed tranquilla de
 ### SERMO IN FESTO SANCTORUM APOSTOLORUM PETRI ET PAULI.
 
 
-[1250A] {#pl.47.1250a}
+[1250A] {#pl.47.1250a.2}
 SERMO IN FESTO SANCTORUM APOSTOLORUM PETRI ET PAULI.
 (Est sancti Leonis, apud Combefis., tom. VII, fol. 231, col. 1) [Patrol. tom. LIV, col. 429] .
 Legitur in tribus codd. Florentinis, nempe Bibl. Laurent., plut. XVII, cod. XXXIX, fol. 154; plut. XXX sinist., cod. II, fol. 126; et plut. XXXIII sinist., cod. IV, fol. 158 b; in duobus primis nomen habet Augustini, in ultimo sancti Leonis.
@@ -473,7 +472,7 @@ Iid. Ostendit qualiter qui in tenebris.
 Iid. Suae gratiae luce illuminati.
 
 
-[1250D] {#pl.47.1250d}
+[1250D] {#pl.47.1250d.2}
 Iid. Populo suo consuluit. Excepto XXII, qui habet ut edit.
 Cod. XXII. De traditione quoque ejus eum vere.
 Codd. Ad aures ejus ascendere Christi orationem.
@@ -482,7 +481,7 @@ Iid. Quodcumque petieritis . . . dabit vobis.
 Iid. Congruit verecundiorem modestis precibus orare.
 
 
-[1251A] {#pl.47.1251a}
+[1251A] {#pl.47.1251a.2}
 Iid. In abditis et semotis locis, in cubiculis nostris.
 Iid. In abdita quaeque et occulta penetrare.
 Iid. Et scient omnes quia ego.
@@ -493,7 +492,7 @@ Iid. Non elevatis in coelum.
 Iid. Unus pharisaeus, alter publicanus.
 
 
-[1251B] {#pl.47.1251b}
+[1251B] {#pl.47.1251b.2}
 Iid. Sicut caeteri hominum.
 Iid. Decimas do omnium quae possideo.
 Cod. XXII. Quia omnis qui se exaltat, humiliabitur.
@@ -503,7 +502,7 @@ Iid. Post ascensum Domini novimus orasse.
 Iid. Et Maria quae fuit mater Jesu.
 
 
-[1251C] {#pl.47.1251c}
+[1251C] {#pl.47.1251c.2}
 Iid. Qualia autem sint . . . apprehendantur animadvertite. Sic, etc.
 Iid. Dedit eis potestatem filios Dei fieri.
 Iid. Idest eorum qui credunt, qui etc.
@@ -514,7 +513,7 @@ Iid. Clarificate, tollite et portate Deum.
 Iid. Sed quod petamus a Deo.
 
 
-[1251D] {#pl.47.1251d}
+[1251D] {#pl.47.1251d.2}
 Iid. Et mundus transit et concupiscentia ejus.
 Iid. Manifesta autem sunt facta carnis.
 Iid. Quia Christus noster, cum corpus ejus attingimus, panis est.
@@ -526,7 +525,7 @@ Iid. Secundum voluntatem magistri sui.
 Iid. Crastinus enim dies ipse cogitabit sibi.
 
 
-[1252A] {#pl.47.1252a}
+[1252A] {#pl.47.1252a.2}
 Iid. Certum est quod nec auferre possimus.
 Iid. Saeculares divitias cogitantem.
 Iid. Hac nocte expostulatur anima tua a te.
@@ -545,7 +544,7 @@ Iid. Gloriam suam dicat.
 Iid. Diliges proximum tuum sicut te.
 
 
-[1252C] {#pl.47.1252c}
+[1252C] {#pl.47.1252c.2}
 Iid. Ecce Satanas expetivit ut vos cribraret sicut triticum.
 Iid. Et cum sepelires tu mortuos similiter.
 Iid. Cum quis miseretur pauperis, Deo foenerat.
@@ -630,7 +629,7 @@ Ibid. Pacem in idipsum.
 Cod. Amare te, frater, ex debito.
 
 
-[1252D] {#pl.47.1252d}
+[1252D] {#pl.47.1252d.2}
 Id. Ut tu qui talia experiendo.
 Id. Mearum judex sis et correptor cogitationum.
 Id. Ut novellae plantationis primitivos fructus colligas, quam de servitute Pharaonis te delicata sollicitudine.
@@ -638,7 +637,7 @@ Id. Animo cogitantis se subito obtulerunt.
 Id. Gradibus quidem distincta paucis.
 
 
-[1253A] {#pl.47.1253a}
+[1253A] {#pl.47.1253a.2}
 Id. Ita ordine et merito sunt distincti. Vide var. Maur.
 Id. Mentis in Deum suspensae quaedam super se elevatio.
 Id. Restat ut eorum circa nos officia videamus.
@@ -649,7 +648,7 @@ Id. Et invenire valeam munditiam hanc.
 Id. Cui visio Dei, quae est vita, etc.
 
 
-[1253B] {#pl.47.1253b}
+[1253B] {#pl.47.1253b.2}
 Id. Incipit hanc uvam masticare.
 Id. Quasi in torcular ponit.
 Id. Quam bonum et delectabile erit.
@@ -659,7 +658,7 @@ Id. Apud se quomodo haberi possit.
 Id. Quia non sentit dulcedinem, quam in cordis munditia meditatio esse monstravit, sed non praestat. Vid. var. Maur.
 
 
-[1253C] {#pl.47.1253c}
+[1253C] {#pl.47.1253c.2}
 Id. Quae animam cui inest.
 Id. Talis sapientia paucis.
 Id. Cui vult et quando vult.
@@ -670,7 +669,7 @@ Id. Ita superantur et absorbentur.
 Id. Et antequam plene sentiatur.
 
 
-[1253D] {#pl.47.1253d}
+[1253D] {#pl.47.1253d.2}
 Id. Sed si vultis plene satiari.
 Id. Habete sursum corda vestra, ubi ego sum in dextera Dei sedens.
 Id. Non longe abit.
@@ -680,7 +679,7 @@ Id. Limites a sanctis patribus constitutos transcendamus.
 Id. Vult ut gratiae suae advenienti ad ostium aperiamus.
 
 
-[1254A] {#pl.47.1254a}
+[1254A] {#pl.47.1254a.2}
 Id. Nisi quae appetenda monstrabantur.
 Id. Quando non vocatus se ingerit, quando non inquisitus se infundit.
 Id. Amare ipsum, ut adjuvet infirmitatem. Vid. var. Maur.
@@ -691,7 +690,7 @@ Id. Qua elevatus fuerat usque ad coelos.
 Id. Leviter et inordinate descendat.
 
 
-[1254B] {#pl.47.1254b}
+[1254B] {#pl.47.1254b.2}
 Id. Secundum motum liberi arbitrii. Vid. var. Maur.
 Id. Tanto, tamen ut mihi videtur, Deo vicinior.
 Id. Quarta culpabilis, et vere culpabilis.
@@ -730,5 +729,5 @@ In libros de Haeresibus.
 Hi versus adsunt in cod. CLXVIII, fol. 46, ubi continentur varia opera, quae omnia divo Augustino adjudicantur, uti videre est in ejus operibus; nescio tamen quomodo adscribi possint sancto doctori. Scriptum hoc carmen videtur, ut ponatur ante duos libros de Haeresibus tractantes, forte librum de Haeresibus ad Quodvultdeum, et librum adversus quinque Haereses. Si quis nosse cupis quantum mendacia vitam Humanam vitient inficiantque malis; Dicere cuncta grave est, tamen adsit viva voluntas, His poteris geminis edidicisse libris. Decipiunt miseros variis malesuada 1 figuris Promittuntque novum posse deum fieri; Aut alios paulo submissius arte nefanda Deponunt, formis ut careant propriis. Hic celat rabiem sub ovina pelle lupinam, Ille tegit sancta calliditate canem. Iste nimis justus frendet [ Cod. frendens] feritate leonis, Hic simulat sanctum, subdola vulpicula. Vitare ut possis contagia tanta malorum, Hunc lege devota sedulitate librum. Nam si nequitius fueris depressus ab istis, Divinae mentis quam male imago peris!
 
 
-[47] {#pl.47.47}
+[47] {#pl.47.47.2}
 Videtur vox quaedam deesse, verbi gratia dicta aut aliqua similis.

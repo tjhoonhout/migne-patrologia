@@ -1,25 +1,24 @@
 ---
-id: pl.220.4058
-sigla: pl.220.index-on-purgatory
+id: pl.220.4058.la
+work: pl.220.4058
 title: "Index on purgatory"
-work: "Index on purgatory"
 creator: "The Editors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 220"
-columns: "220–0255"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 220"
+columns: "220–255"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4058.xml)"
 status: current
-anchors: "sigla.reference — {#pl.220.colN}"
+anchors: "migne-column — {#pl.220.colN}"
 ---
 
 # Index on purgatory
 
 **Author**: The Editors  
 **Series**: PL 220  
-**Columns**: 220–0255  
-
+**Columns**: 220–255  
 [220] {#pl.220.220}
 Index de purgatorio
 CXXX. INDEX DE PURGATORIO, ORDINE LOGICO REFERENS SS. PATRUM SENTENTIAS DE ILLIUS EXSISTENTIA ET POENIS, AC PROINDE OSTENDENS DE HOC DOGMATE PERPETUAM ECCLESIAE CATHOLICAE CONSENSIONEM.
@@ -49,7 +48,7 @@ Purgatorii animae pro peccatis longo dolore cruciatae diu purgantur igne, S. Cyp
 ### III.-- De Purgatorii poenarum gravitate.
 
 
-[0250] {#pl.220.0250}
+[250] {#pl.220.250}
 III.-- De Purgatorii poenarum gravitate.
 S. Augustin. XXXVI, 397 ; XXXIX, 756, 1947 ; XLI, 1328; XL, 800 ; S. Gregorius Magnus, LXXIX, 123 ; S. Bonifacius Magn., ibid., 756 ; Julianus, XCVL, 486; Haymo, CXVII, 938 , 939 ; Remigius Antissiodor., CXXXI, 341 ; S. Petrus Damian., CXLIV, 837 ; S. Bruno Carthus., CLII, 854; S. Bruno Segniens. episc., 18 ; S. Bernardus Claraevallens., CLXXXXIII, 518 ; CLXXXIV, 124 ; CLXXXV, 89 ; Robertus Pullus, CLXXXVI, 326 , Petrus Cantor., CCV, 350 ; Alanus de Insulis, CCX, 174 ; Absalon abb., CCXI, 243 .
 
@@ -58,7 +57,7 @@ IV.-- De poenarum Purgatorii duratione.--Eo major quo majora peccata.
 Mensibus forte vel etiam annis nostra perdurabit purgatio, S. Aug., XXXIX, 1948 .--Tam diu in purgatorio moras habebimus quandiu peccata consumantur, ibid., 1947 , 2212 .--Ignis purgatorius omnem humanam imaginationem duratione superat, S. Isidorus Hipalens., LXXXIII, Julian. Toletanus, XCVI, 485 , minus vel majus extenditur purgatorii supplicium quanto in terra minus vel amplius bona temporalia dilecta fuerunt. Hic qui per ignem purgatorium salvantur, non uno eademque spatio ignis cruciamentum sustinebunt. Haymo, CXVIII, 935 .--Alios tardius alios citius ignis iste transitorius purgat pro diversitate peccatorum, id., CXVII, 330 , 321 .--Animae sunt in purgatorio usque ad plenam satisfactionem. In die judicii ultimi absolvetur ignis purgatorius. Purgatorii animae ante judicium absolventur, S. Ambrosius, XVII, 931 .--Nulla purgatoria poena post judicium ultimum, S. Augustinus, XLI, 730 , 734 .--In die judicii animabus in purgatorio detentis praestabitur refrigerium, S. Bonifacius Mog., LXXXIX, 717 .--Ignem purgatorium non post sed ante judicium ultimum perferent animae, Julian. Toletan., XCVI, 485 .--Ultimi diei judicio evanescet ignis purgatorius, Alcuinus, CI, 53 .--Honorius Augustod., CLXXII, 1157 .
 
 
-[0251] {#pl.220.0251}
+[251] {#pl.220.251}
 Non aeternus sed transitorius ignis purgatorius, S. Aug., XXXIX, 1946 .--Rabanus Maurus, CXII, 38.--Electi post ignis purgationem transibunt ad regnum vitae, Haymo CXVI, 1081 .--Qui in purgatorio sunt exspectant redemptionem, S. Bernard., CLXXXIII, 663 .--Igne purgatorio qui puniuntur se salvos futuros praecognoscunt, Richard., de S. Victore, CXCVI, 1178.
 
 ### CAPUT III.--QUAENAM PECCATA IN PURGATORIO DELENDA SUNT.
@@ -81,7 +80,7 @@ I.-- Per Missae sacrificium et orationes Ecclesiae.
 Pro defunctis supplicare consuevit universa Ecclesia, S. Aug., XL, 592 .--Constans fuit in Ecclesia usus pro mortuis orare et sacrificium offerre, Tertullian., II, 737, 942 , 946; S. Cyprian. LV, 399 ; V, 495 ; Eusebius Pamphilius, VIII, ibid., 91 ; S. Zeno, Veron., XI, 378 ; S. Ambrosius, XVI, 754 , 1099 , 1316 , 1386 ; S. Augustin, XXXII, 777 , 780 ; XXXIII, 92 , 694 ; XXXVIII, 867 , 936 , 937 ; XXXIX, 2101 , XL, 157 , 158 , 283 , 284 , 592 , 593 , 596 ; XLII, 39 ; Cassianus XLIX, 530, 531 ; S. Leo Magnus LV, 133 , 137 ; Victor Vitensis, LVIII, 187 , 233 ; Benedictus, LXVI, III; S. Gregor. Magn., LXXI, 201 , 202 , 303 , 304 , 336 , 337, 773 , 774; S. Germanus, LXXII, 137 , 142 , 143 , 144, 145 , 146 , 211 , 212 , 222, 262 , 264 , 289 , 435 , 436 ; Vitae Patrum, LXXIII, 793 , 794 , 1138 , 1139 ; S. Gregorius Magnus, LXXV, 68 , 69 ; LXXVI, 1279 ; LXXVII, 141 , 416 , 425 ; LXXVIII, 192 , 214 , 280 , 281 , 282, 466 , 470 , 473 , 474 , 538, 562, 563, 594 , 595 . Defunctorum memoria in sacrificio missae Gothicae fieri consueta, LXXXI, 677 . S. Isidorus Hispalens.--Sacrificium pro defunctorum requie offerre, ve pro eis orare, credimus quod ab apostolis traditum sit, id., LXXXIII, 757 .--Missae pro defunctis, LXXXIV, 557, 558, 573 ; Liturgia Mozarabica, LXXXV, 515, 1016 , 1029 ; LXXXVI, 1048 , 1223 , 1239 ; S Thomas XCIX, 145 ; Vener. Beda, XCLX, 734, 735; S Julianus Toletanus, XCVI, 476 ; Carolus Magnus, XCVII, 293 , 294 , 392 ; Alcuin., C, 322 , 321 , 473, 474; CL, 461 , 488 , 829 , 830 , 1277 , 1280 ; S. Benedictus, CIII, 808 , 809; Amalarius, CV, 1161 , 1163 ; Jonas Aurelianens., CVI, 262 , 265 ; Raban. Maurus, CVII, 40 , 93 ; Walafridus Fuldens, CXIV, 948 , 999 , 1000 ; Haymo, CXVIII, 936 , 937; Grimaldus, CXXI, 841 , 847 ; Usuardus, CXXIII, 606 , 607 ; Hincmarus, CXXV, 844 ; Isidorus Mercator, CXXX, 395 ; Ratherius, CXXXVI, 447 ; Monumenta liturgica, CXXXVIII, 942 , 943 , 1327 , 1330 , 1332 ; Burchard., CXL, 686 , 687 , 1008 , 1009 ; S Odilo, CXLII, 837; S. Petrus Damianus, CXLIV, 117, 146; CXLV, 325 , 345 , 578 ; Othlo., CXLVI, 432 , 433 ; Adamus, ibid., 785 ; Joannes Rothomag., 37 , 38, 46 , 56 , 60 , 80 , 83 , 114 , 115 , 190 , 191 , 192 , 203 ; S. Gregorius, CXLVIII, 887 , 892 ; S. Anselmus Lucens. episc., CXLIX, 558 , 566 ; Lanfranc., Cantuariens, archiepisc., CL, 445 , 452 , 569 , 477 , 516 ; Bonizo, ibid., 794 ; S. Guillelmus, ibid., 1017 , 1019 , 1136 , 1146 .--Monumenta liturgica, CLI, 834 , 860 , 869 , 873 ; S. Bruno, CLII, 133 , 218 , 225 , 229 , 604 ; Hugo, CLIV, 347; Godefrid., CLV, 394 , 395 , 645 ; Pibo, CLVII, 457 ; S. Anselmus Cantuar., CLVIII, 858 , 919 , 924 ; Sigebertus, CLX, 642 , 646 , 648 , 652 ; S Ivo Carnotens., CLXI, 191 , 193 , 213 ; S. Stephanus, CLXVII, 1417 , 1418, 1440 , 1476 , 1478 ; Marbodus, CLXXI, 741, 1672 , 1674 ; Honorius Augustodunens., CLXXII, 583 , 798 ; Hugo de S. Victore, CLXXV, 595 ; CLXXVII, 456 ; Willelmus CLXXIX, 1072 ; Eugenius, CLXXX, 1589; Robertus Pullus, CLXXXVI, 913 , 1105 ; Anastasius bibliothecarius, CLXXVIII, 996; Petrus Vener., CLXXXIX, 209, 210 , 241 , 377 , 477 , 893, 1028 ; Petrus Lombard., CXCI, 110 ; Philippus de Harveng., CCIII, 1300 ; Bernard., CCIV, 828 , 832 ; Petrus Cantor., CCV, 105, 186 ; Alanus de Insulis, CCX, 375 , 376 ; Petrus Pictaviens., CCXI, 1270 , 1272 ; Sicard., CCXIII, 101 , 132 , 133, 426 , 430 .
 
 
-[0252] {#pl.220.0252}
+[252] {#pl.220.252}
 Partem istius quaestionis mere liturgicam videsis in Indice de Cultu mortuorum.
 
 ### II.-- Pro defunctis supplicare consueverunt fideles.
@@ -91,12 +90,12 @@ Pro mortuis fidelibus apud antiquos Patres invenitur oratio, S. Gregorius Magnus
 ### III.-- Christi fideles consueverum opera bona facere, scil. jejunia, eleemosynas, etc., tum defunctis, tum sibi post mortem profutura, Tertull., I. 926; II, 737.
 
 
-[0253] {#pl.220.0253}
+[253] {#pl.220.253}
 III.-- Christi fideles consueverum opera bona facere, scil. jejunia, eleemosynas, etc., tum defunctis, tum sibi post mortem profutura, Tertull., I. 926; II, 737.
 Pro mortuis fit oblatio, S. Cyprian., IV, 399 .--Defunctis in purgatorio detentis prosunt merita martyrum et opera justorum, ibid., 480 . Non lacrymis, sed oblationibus Domino commendandam sororis animam putat S. Ambrosius, XVI, 1099 .--Pro defunctis fiunt oblationes, S. Aug., XXXIII, 92 .--Operatio misericordiae in defunctos praescribitur, id., XXXV, 1350 .--Orationibus Ecclesiae, sacrificio salutari, atque eleemosynis adjuvantur spiritus defunctorum, id., CXXXVIII, 936 , 937 .--Pro defunctis fiunt sacrificia altaris et eleemosynarum, id. XL. 158 , 283 .--Pietatis opera sunt pro mortuis valde bonis gratiarum actiones, pro non valde malis propitiationes, ibid., 284 .--Pro mortuis offeruntur sacrificia altaris orationum et eleemosynarum, ibid., 609 .--Precibus aliisque piis operibus adjuvantur defuncti, ibid., 1320, 1329.--Fieri solent pro defunctis oblationes, Cassianus, XLIX, 529 - 531 .--Pro defunctis fiunt oblationes, S. Gregorius Turonens., LXXI, 875 - 877 .--Oblatio pro defunctis instituta, S. Germanus, LXXII, 289 .--Donationes ad oblata pro defunctis peragenda factae, ibid., 435 , 436 .--Donationes oblatae pro defunctis in offertoriis exceptae, ibid., 223 .--Defunctis fit refrigerium per jejunantium preces et per sacrificium, ibid., 262 - 264 .--Qui oblationes defunctorum retinent, excommunicantur, S Isidorus Hispalens., LXXXIV, 259.--Charitatis munuscula post charos nostros defunctos mittamus, Alcuin. Pro defunctis fidelibus orare, jejunare, eleemosynas dare, missas celebrare, bonum est illis atque salubre, Alcuin., C, 321, 322, 473, 474; CI, 488 .--In Ecclesia fiunt pro defunctis eleemosynae, ibid., 1279 .--Non negandum est defunctorum animas pietate suorum viventium posse relevari, cum pro illis offertur Mediatoris sacrificium, vel in Ecclesia fiunt eleemosynae.--Cum de sacrificiis sive altaris, sive quarumcunque eleemosynarum pro defunctis baptizatis offeruntur, pro non valde malis, sunt propitiationes, Amalarius, CV, 1162, 1163 .--Orationibus sanctae Ecclesiae sacrificio salutari, eleemosynis . . . . non est dubitandum mortuos adjuvari, Jonas Aurelianens., CVI, 262 .--Christianorum officium ut mortuorum spiritibus per orationes et eleemosynas opem conferant, ibid., 264 , 265 .--Amicorum precibus, eleemosynis, jejuniis, fletibus . . . . absolvuntur poenis qui in purgatorio detinentur, Haymo, CXVIII, 936 , 937.--Pro his qui in bello fideliter bellantes ceciderunt oblationes eleemosynarum, orationum et hostiae sacrae fiducialiter offerri debent.--Hincmarus, CXXV, 844 .--Sunt mortui qui piis amicorum fidelium precibus, eleemosynis, jejuniis, fletibus et hostiae salutaris oblationibus absoluti poenis ad beatorum requiem perveniunt, ibid., 912 .--Oblationes defunctorum negantes ecclesiis statim excommunicentur, Isidorus Mercator, CXXX, 348 .--Ab ecclesia pellatur defunctorum oblationes defraudans, ibid., 342 , 397 .--Qui defunctorum oblationes retinent et ecclesiis tradere morantur, hi ut infideles ab Ecclesia ejiciantur, Regino Prumiens, CXXXII, 355 ; Burchard., CXL, 701 .--De mortuis contristari non debemus sed potius pietatis officia illis impendere, id., CXL, 1008 , 1009 .--Mansum ecclesiae cedo pro parentibus meis vivis atque defunctis, S. Odilo, CXLII, 834 .--Redarguuntur illi qui orationes, oblationes et sacrificia pro defunctis rejiciunt, S. Petrus Damian., CXLIV, 337 .--Animam viri sui defuncti eleemosyna redimere conatur quaedam mulier, id., CXLV, 568 .--Fuldensis monachus ob negatam in defuncti gratiam praebendam seu eleemosynam flagellis divinitus caesus, Othlo., CXLVI, 371 .--Plures mortuos, ut etiam ante diem judicii liberentur, adjuvant viventium preces, eleemosynae, jejunia et maxime missarum celebratio, ibid., 382 .--Pro excommunicati fratris anima officium atque eleemosynam quasi eodem die obiisset, instanter agere praecipitur, Adamus, CXLVI, 685 , 785 .--Quod non liceat pro defunctis impiis oblata offerre, S. Anselmus, CXLIX, 566 .--Pro defunctis fiunt officia et eleemosynae . . . , Hugo, CLIV, 347.--Apud dominum Basolum aliquid dedit Drogo de Estraines sancto Mansueto pro sua et antecessorum suorum anima, Pibo, CLVII, 434 .
 
 
-[0254] {#pl.220.0254}
+[254] {#pl.220.254}
 Pro animarum suarum salute quoddam praedium tradiderunt, Sigebertus, CLX, 629 .--Pro salute et absolutione defuncti datur decima de culturis, ibid., 652 .--Pro mortuis sive altaris, sive orationum, sive eleemosynarum sacrificiis solemniter supplicamus, S. Ivo, CLXI, 191 .--Qui oblationes defunctorum aut negant ecclesiis aut cum difficultate reddunt tanquam egentium necatores excommunicantur, ibid., 248 .--Accipiendum est quod proximi et amici defunctorum propter nomen et redemptionem ipsorum, gratis dare volunt, ibid., 249 .--Omnibus Christianae religionis modis adjuvanda est anima defuncti, ibid., 1240 .--Pro omnibus defunctis baptizatis offeruntur sive altaris, sive eleemosynarum sacrificia, Hugo a S. Victore, CLXXV, 594 , 595 .--Surgam in adjutorium mortuis, interpellabo gemitibus, implorabo suspiriis. orationibus intercedam, satisfaciam sacrificio, S. Bernard., CLXXXII, 654 .--De oblatione sacrificii pro mortuis atque de eleemosynis pro ipsis faciendis, Petrus Ven., CLXXXIX, 893.--Contra illos qui dicunt, defunctis fidelibus non prodesse vivorum eleemosynas, jejunia, missarum solemnia, aliasve orationes, Bernard., CCIV, 828 .--Quantum prosit oblatio fidelium spiritibus defunctorum, ibid., 832 .--Vir fortissimus Judas drachmas misit Jerosolymam, offerri pro peccatis mortuorum sacrificium, Alanus de Insulis, CCX, 376 .--Quicunque decessit in unitate Ecclesiae particeps est omnium beneficiorum, quae pro uno mortui fiunt, Petrus Pictaviens., CCXI, 1272 .--Mortuorum intuitu fiunt eleemosynae, orationes, jejunia et sacrificia, Sicardus, CCXIII, 430 .
 
 ### IV.-- Oblationes sacerdotum, orationes justorum, eleemosynas charorum, jejunia amicorum aliave hujusmodi bona opera animabus in purgatorio detentis prodesse, constanti fide in Ecclesia catholica creditum est, Tertull., II, 737.
@@ -108,7 +107,7 @@ CAPUT V.--DE RELATIONIBUS INTER ECCLESIAM PATIENTEM ET ECCLESIAM TRIUMPHANTEM.
 Defunctis in purgatorio detentis prosunt merita martyrum et opera justorum, S. Cyprianus, IV, 480 .--Defunctis prodest sanctorum intercessio, S. Leo Magnus, LV, 136 , 137 .--A poena purgatorii nos liberat sanctorum martyrum invocatio, S. Gregorius Turonens., LXXII, 800 .--In suae festivitatis Assumptione a poenis purgatorii innumeros homines liberat Virgo Maria, S. Petrus Damianus, CXLV, 586 . Sancta Dei Genitrix et omnia sancta seraphim et cherubim agmina, intercedite pro nobis atque pro omnibus vivis ac defunctis fidelibus, ibid., 930 .--Sanctorum intercessio efficax pro defunctis, S. Bernard., CLXXXII, 1497.--Pro defunctis invocandi sunt sancti, id., CLXXXIII, 1097 , 1098 .--Orationibus et aliis benefactis amicorum defunctorum animabus subveniunt sancti, Alanus de Insulis, CCX, 376 .
 
 
-[0255] {#pl.220.0255}
+[255] {#pl.220.255}
 Vide Indicem de Cultu sanctorum.
 
 ### CAPUT VI.--QUISNAM DEFUNCTORUM STATUS RESPECTU VIVORUM?

@@ -1,25 +1,24 @@
 ---
-id: pl.096.6428
-sigla: pl.96.admonition-on-doubtful-works-attributed-to-saint-ildefonsus
+id: pl.096.6428.la
+work: pl.096.6428
 title: "Admonition on Doubtful Works Attributed to Saint Ildefonsus"
-work: "Admonition on Doubtful Works Attributed to Saint Ildefonsus"
 creator: "Francisco Antonio de Lorenzana"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 96"
-columns: "96–0207"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 96"
+columns: "96–207"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6428.xml)"
 status: current
-anchors: "sigla.reference — {#pl.96.colN}"
+anchors: "migne-column — {#pl.96.colN}"
 ---
 
 # Admonition on Doubtful Works Attributed to Saint Ildefonsus
 
 **Author**: Francisco Antonio de Lorenzana  
 **Series**: PL 96  
-**Columns**: 96–0207  
-
+**Columns**: 96–207  
 [96] {#pl.96.96}
 Monitum
 MONITUM.
@@ -27,13 +26,13 @@ MONITUM.
 Quae dubia dicimus, lector optime, illa opera velimus intelligas, quae aliquando non sine probabili ratione sancti doctoris credita sunt; quamvis procedente tempore, scriptisque ad justum criterium diligentius examinatis, potiora momenta deprehenderint viri docti, quare ipsa sancto doctori abjudicanda putaverint. In his primum locum damus opusculo de Parturitione beatae Mariae virginis, et ejus perpetua virginitate, pauca de eo praefaturi, quoniam habemus super ejus legitimo auctore animadversiones eruditiss. viri Joannis Mabillonii (Saecul. II Act. SS. ordin. S. Bened. in observ. ad Vitam sancti Hildefonsi) , quem exscribere operae pretium duximus cum Luca D' Achery, tomo I sui Spicilegii, fol. 43 novae Editionis, per Ludovicum de la Barre correctae et expurgatae.
 
 
-[0205] {#pl.96.0205}
+[205] {#pl.96.205}
 « Franciscus (inquit) Feu-ardentius, theologus Parisiensis, in Bibliotheca Patrum nonnulla Hildefonsi opuscula vulgavit: in his librum de Virginitate sanctae Mariae contra tres infideles, cujus hic prologus: Deus, lumen verum, etc., et initium: O Domina mea! Dominatrix mea, etc. Cui libro alium Hildefonso itidem attributum subjecit, de perpetua Virginitate sanctae Mariae, et ejus parturitione cum hoc exordio; Quamvis omnium Ecclesiarum virginitas, etc. Primum libellum esse Hildefonsi, posteriorem vero Ratberti abbatis Corbeiensis certissimis deprehendimus argumentis. Hildefonsus librum de Virginitate testimoniis Veteris ac Novi Testamenti plenum edidit, inquit Cixilanes, qui dicendi modus in priore libro evidenter, non in posteriori, apparet. Praeterea Hildefonsus, auctore Juliano, librum de Virginitate scripsit contra tres infideles, et quidem contra Jovinianum, Helvidium, et Judaeos; quemadmodum ex Quirici epistola, quae praefixa est operibus Hildefonsi in ms. Codice, manifestum est. Atqui Hildefonsus eosdem omnino infideles nomine tenus in priore hocce libro interpellat et exagitat; in posteriore vero libro alius omnino quaestionis status: Patrum testimonia passim in confirmationem adducuntur, quos inter laudantur et citantur Gregorii Magni Moralia, Augustinus, Hieronymus, Cyrillus Alexandrinus, Petrus Ravennas, aliique, quos ne salutat quidem in opere suo Hildefonsus. Denique magna est inter utrumque opus styli diversitas. Hildefonsus conglobatis synonymis adversarios urget; Ratbertus majori sententiarum gravitate, qui modus senem decebat, in posteriori libro procedit, opusque suum dedicat abbatissae et sanctimonialibus beatae Mariae apud Suessionas, ubi educatus fuerat, quod ex operis inscriptione postea referenda patebit. Unde eas matres et matronas charissimas saepe appellat.
 « Non ergo Hildefonsus, sed Ratbertus posterioris istius libri auctor censendus est. Hujus tempore emersit controversia quaedam inter catholicos de modo quo beata Maria Christum peperit. Eum naturali et communi caeterorum hominum via et lege natum asserebant nonnulli; alii contra, quos inter Ratbertus, reclamabant. Quaestio ista in Germania orta est, uti docet Ratramnus Corbeiensis monachus, Ratberti sententiae contrarius, in libello quem de hoc argumento composuit, et cuidam sibi ignoto (non proinde Ratberto monasterii sui abbati) inscripsit. Ratramno respondere videtur Ratbertus fratrum nomine adversarios appellans his verbis: « Sed quia quorumdam nunc fratrum rursus impudica quasi percunctando laborat temeritas, decrevi ad vos, matronae Christi, de iis scribere, quae ipsi curiosius contra ejus pudicitiam quam religiosius conantur explorare. » Et ut statum controversiae intelligas, « Non dico, inquit, quod dicant virginitatem amisisse, quae nesciens virum, virgo concepit, virgo peperit, et virgo permansit; sed quia id ipsum quod confitentur negant, dum dicunt eam communi lege naturae filium edidisse. »
 Hinc apparet magna inter utrumque Hildefonsi et Ratberti opus diversitas. Hildefonsus agit Contra tres infideles; Ratbertus Adversus fratres. Hildefonsus arguit Helvidium, et Judaeos virginitatem Deiparae pernegantes; Ratbertus catholicos theologos eamdem Deiparae virginitatem admittentes, at non recte explicantes, ut qui Mariam dilatatis virginalibus claustris Christum peperisse dicerent, quod certe jam voluerat Jovinianus, quem Hildefonsus impugnat. Ratbertus opus suum in duos partitus est libros, sanctimonialibus Suessionensibus nuncupatos hac inscriptione, qualis in apographis Corbeiensibus reperitur: « Venerabili matronae Christi una cum sacris virginibus Vesona [ Leg. Suessona] monastice « degentibus P. R. (id est, Paschasius Ratbertus) monachorum omnium peripsema. » Hanc inscriptionem si vidisset Feu-ardentius, Ratberto sine dubio proprium ac germanum fetum tribuisset. Post haec sic liber incipit: Quoniam omnium Ecclesiarum, etc., quae in Bibliotheca Patrum habentur ad medium usque libellum. Nam ab eo loco ubi legitur haec nota: Hic aliquid desideratur, Codices mss. ab Editis omnino discrepant, substituuntque partem sermonis Hildefonso ascripti, qui inter editos de Purificatione sanctae Mariae inscribitur; secundus vero Ratberti liber est ipsa Homilia quae in impressis praedicto sermoni subjicitur cum hoc exordio. Inter sanctarum Scripturarum eloquia, etc. »
 Hucusque Acherius ex Mabillonio; quibus satis aperte evincitur hujus opusculi auctorem longe alium fuisse ab Hildefonso nostro; cui nos sententiae libenter subscribimus. Unum tantum habemus quod lectorem hoc loco moneamus: Mabillonii superiora argumenta ex eo pondus praecipue desumere, quod vix in dubium revocari potest, nempe unicum de Virginitate opusculum fuisse ab Hildefonso conscriptum, illudque tot singularibus notis distinctum, prout ex Juliano et Cixila accepimus, ut facile a quocunque alio secerni possit; neque enim si aliud conscripsisset Hildefonsus in Deiparae Virginis defensionem alios sortitus adversarios, credimus ejus Vitae scriptores silentio fuisse praetermissuros. Quo praejacto fundamento, tota ista collatio inter utrumque opus a Mabillonio docte instituta, firmissime constat; continuoque elicitur hoc alterum opusculum quod et propter styli differentiam, et argumenti dissimilitudinem, et adversariorum quos oppugnat diversitatem, nullatenus potest ad illud Hildefonsi tanquam ejus pars aliqua referri, esse alteri adjudicandum.
 
 
-[0207] {#pl.96.0207}
+[207] {#pl.96.207}
 Quod reliqua spectat, postquam Acherii Editionem cum illa Feu-ardentii, et Codice nostro ms. Ameliano (de quo multa jam mentio in praefatione libelli de Virginitate) diligenter contulimus, quanquam Manuscriptum cum Feu-ardentio consentire deprehenderimus, hos tamen deserere, atque Acherii Editionem, uno vel altero loco excepto, sequi decrevimus. Nec temere; est enim hic tractatus in Acherio ut plurimum correctior quam in nostris, in quibus, ut jam indicavit Mabillonius, perturbatus est ordo, et interpollatus contextus. Non ideo tamen Codicis nostri parvipendenda est auctoritas; namque scriptura illius correctissima est, quae saepe saepius cum mss. Corbeiensibus Acherii consentit, eorumque lectionem confirmat contra Feu-ardentium, ut ex variantibus lectionibus apparebit. Deinde in eo ipso Codice secundi libelli conclusionem reperimus, qualis habetur in Feu-ardentio, desideratur vero in Acheriana Editione. Et nostro quidem judicio quicunque attente utramque perlegerit, fatebitur secundam hujus opusculi partem in Acherio esse mutilam, quippe quae in media cujusdam Isaiae sententiae expositione desinit, haerente adhuc et suspensa oratione; in nostris vero perfectam exstare, in quibus non ante finis sermoni imponitur, quam tota sententia explicata ad rem accommodata sit, divi Augustini verbis oratione conclusa. Quare non dubitavimus ex nostro supplere quae Acherianae Editioni deesse cognovimus.
 Interea tamen necessario factum est ut duo fragmenta, quae ex loco non suo merito rejecta sunt, separata remanserint. Quae ne omnino perirent, huic opusculo ante sermones subjecimus, scilicet exordium sermonis (ut est in Feu-ardentio) de Parturitione et Purificatione sanctae Mariae, et mediam partem tractatus de Parturitione, apud ipsum. De iis admonitus, vale.

@@ -1,17 +1,17 @@
 ---
-id: pg.068.1673
-sigla: pg.68.title-page
+id: pg.068.1673.grc
+work: pg.068.1673
 title: "Title Page"
-work: "Title Page"
 creator: "Cyril of Alexandria"
 language: grc
 original-language: yes
-authority-type: patristic
-volume: "PG 68"
+authority-type: father
+edition: "PG 68"
 columns: "5"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Graeca (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pg/1673.xml)"
 status: current
-anchors: "sigla.reference — {#pg.68.colN}"
+anchors: "migne-column — {#pg.68.colN}"
 ---
 
 # Title Page
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pg.68.colN}"
 **Author**: Cyril of Alexandria  
 **Series**: PG 68  
 **Columns**: 5  
-
 [5] {#pg.68.5}
 
 ### ΤΟΥ ΕΝ ΑΓΙΟΙΣ ΠΑΤΡΟΣ ΗΜΩΝ ΚΥΡΙΛΛΟΥ ΑΡΧΙΕΠΙΣΚΟΠΟΥ ΑΛΕΞΑΝΔΡΕΙΑΣ ΤΑ ΕΥΡΙΣΚΟΜΕΝΑ ΠΑΝΤΑ.

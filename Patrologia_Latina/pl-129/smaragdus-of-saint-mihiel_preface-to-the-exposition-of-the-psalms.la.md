@@ -1,17 +1,17 @@
 ---
-id: pl.129.8381
-sigla: pl.129.preface-to-the-exposition-of-the-psalms
+id: pl.129.8381.la
+work: pl.129.8381
 title: "Preface to the Exposition of the Psalms"
-work: "Preface to the Exposition of the Psalms"
 creator: "Smaragdus of Saint-Mihiel"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 129"
+authority-type: father
+edition: "PL 129"
 columns: "129"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/8381.xml)"
 status: current
-anchors: "sigla.reference — {#pl.129.colN}"
+anchors: "migne-column — {#pl.129.colN}"
 ---
 
 # Preface to the Exposition of the Psalms
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.129.colN}"
 **Author**: Smaragdus of Saint-Mihiel  
 **Series**: PL 129  
 **Columns**: 129  
-
 [129] {#pl.129.129}
 Praefatio in expositionem Psalmorum
 ANNO DOMINI DCCCC. SMARAGDI MONACHI S. MAXIMINI PRAEFATIO IN EXPOSITIONEM PSALMORUM. Exponit quam utilis sit psalmorum meditatio. (Apud Marten., Ampl. Coll., tom. I, 63.)

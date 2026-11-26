@@ -1,17 +1,17 @@
 ---
-id: pl.087.3365
-sigla: pl.87.critical-observation
+id: pl.087.3365.la
+work: pl.087.3365
 title: "Critical observation"
-work: "Critical observation"
 creator: "Mariano Brockie"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 87"
+authority-type: father
+edition: "PL 87"
 columns: "87"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3365.xml)"
 status: current
-anchors: "sigla.reference — {#pl.87.colN}"
+anchors: "migne-column — {#pl.87.colN}"
 ---
 
 # Critical observation
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.87.colN}"
 **Author**: Mariano Brockie  
 **Series**: PL 87  
 **Columns**: 87  
-
 [87] {#pl.87.87}
 Observatio critica
 OBSERVATIO CRITICA IN REGULAM SEQUENTEM.(Ex Brockie, Codex regularum.)

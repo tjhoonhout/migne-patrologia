@@ -1,17 +1,17 @@
 ---
-id: pl.039.4537
-sigla: pl.39.sermon-in-the-presence-of-augustine
+id: pl.039.4537.la
+work: pl.039.4537
 title: "Sermon in the Presence of Augustine"
-work: "Sermon in the Presence of Augustine"
 creator: "Heraclius"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 39"
+authority-type: father
+edition: "PL 39"
 columns: "39"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4537.xml)"
 status: current
-anchors: "sigla.reference — {#pl.39.colN}"
+anchors: "migne-column — {#pl.39.colN}"
 ---
 
 # Sermon in the Presence of Augustine
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.39.colN}"
 **Author**: Heraclius  
 **Series**: PL 39  
 **Columns**: 39  
-
 [39] {#pl.39.39}
 Sermo Augustino praesente
 SERMO S. PRESBYTERI ERACLII, DISCIPULI S. AUGUSTINI, IPSO PRAESENTE HABITUS.
@@ -34,5 +33,5 @@ SERMO S. PRESBYTERI ERACLII, DISCIPULI S. AUGUSTINI, IPSO PRAESENTE HABITUS.
 3. Sed ut vobiscum potius, dilectissimi, quam cum ipso loquar, ne in aliquo limites paternae jussionis excedam; qui me ut vobis loquerer, imperavit: in hoc ejus facto Paulum apostolum cogitemus, cujus modo Epistolam, cum legeretur, audivimus. Cum enim divinis mysteriis adolescentem Timotheum praepararet, coelestibusque doctrinis mentem adolescentis imbueret, dicebat, Praedica verbum; et paulo post, Opus fac evangelistae, ministerium tuum adimple (II Tim. IV, 2) . Tunc si diceret ille, Non possum; responderet Paulus, Quare non potes, fili? Nonne ab infantia sacras Litteras didicisti (Id. III, 15) ? Hoc, fratres, mihi non potest dici. Sicut enim noverunt plurimi vestrum, jam durus huc adveni. Per omnia enim tempore puerilis aetatis, quam facilius flectit ac dirigit norma doctrinae, rebus aliis occupabar. Sed plane, quod fatendum est, postquam veni, quantum potuit, in me operatus est sanctus agricola, multumque conatus est nostram expugnare duritiam. Neque imbres unquam mihi, neque semina defuerunt: et ideo nunc qui semen injecit, fructum requirit. Oret ut non degeneraverint grana ejus in nobis: et quidquid vel in sermonibus vel in moribus ipso excolente et Domino incrementum dante processerit, non spina, sed spica sit. Quod ergo jam restat, dilectissimi, ipsum pariter deprecemur. ut quemadmodum ego ultra vires meas praeceptis ejus parui, ita omnium nostrum desiderio se ipse non subtrahat, sed post hunc sermonem nostrum loqui vobis vel pauca dignetur; quae discedentes vos meminisse delectet, et recordando salubriter ruminare non pigeat. Verumtamen, ne toto sermone in excusatione consumpto Sanctitatem vestram monuisse nihil videar, audite me, fratres. Quaecumque a Patre nostro semper audistis, et accepistis, et didicistis, haec cogitate, haec agite; et Deus pacis erit vobiscum (Philipp. IV, 8, 9) . Amen.
 
 
-[39] {#pl.39.39}
+[39] {#pl.39.39.2}
 Ex manuscripto codice Ecclesiae Bellovacensis erutus per V. C. Godefridum Hermant, ejusdem Ecclesiae canonicum. Forte, existentes. Pro, cicada. Forte, affectus.

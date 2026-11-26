@@ -1,17 +1,17 @@
 ---
-id: pl.089.3331
-sigla: pl.89.oath
+id: pl.089.3331.la
+work: pl.089.3331
 title: "Oath"
-work: "Oath"
 creator: "Boniface of Mainz"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 89"
+authority-type: father
+edition: "PL 89"
 columns: "89"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3331.xml)"
 status: current
-anchors: "sigla.reference — {#pl.89.colN}"
+anchors: "migne-column — {#pl.89.colN}"
 ---
 
 # Oath
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.89.colN}"
 **Author**: Boniface of Mainz  
 **Series**: PL 89  
 **Columns**: 89  
-
 [89] {#pl.89.89}
 Juramentum
 II. JURAMENTUM, QUO S. BONIFACIUS SE GREGORIO II PAPAE ASTRINXIT.

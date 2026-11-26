@@ -1,17 +1,17 @@
 ---
-id: pl.184.2252
-sigla: pl.184.to-the-prelates-summoned-to-the-council
+id: pl.184.2252.la
+work: pl.184.2252
 title: "To the prelates summoned to the council"
-work: "To the prelates summoned to the council"
 creator: "Uncertain author (Gilbert Crispin?)"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 184"
+authority-type: father
+edition: "PL 184"
 columns: "184–1102A"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2252.xml)"
 status: current
-anchors: "sigla.reference — {#pl.184.colN}"
+anchors: "migne-column — {#pl.184.colN}"
 ---
 
 # To the prelates summoned to the council
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.184.colN}"
 **Author**: Uncertain author (Gilbert Crispin?)  
 **Series**: PL 184  
 **Columns**: 184–1102A  
-
 [184] {#pl.184.184}
 Ad praelatos in concilio convocatos
 AD PRAELATOS IN CONCILIO CONVOCATOS SERMO In hunc locum: Omnes nos manifestari oportet ante tribunal Christi, ut recipiat unusquisque prout gessit in corpore, sive bonum, sive malum (II Cor. V, 10) .

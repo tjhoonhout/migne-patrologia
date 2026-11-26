@@ -1,17 +1,17 @@
 ---
-id: pl.147.4881
-sigla: pl.147.life-of-st-john-of-beverley
+id: pl.147.4881.la
+work: pl.147.4881
 title: "Life of St. John of Beverley"
-work: "Life of St. John of Beverley"
 creator: "Folcard of Saint-Bertin"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 147"
+authority-type: father
+edition: "PL 147"
 columns: "147"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4881.xml)"
 status: current
-anchors: "sigla.reference — {#pl.147.colN}"
+anchors: "migne-column — {#pl.147.colN}"
 ---
 
 # Life of St. John of Beverley
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.147.colN}"
 **Author**: Folcard of Saint-Bertin  
 **Series**: PL 147  
 **Columns**: 147  
-
 [147] {#pl.147.147}
 Vita S. Joannis Beverlacensis
 VITA S. JOANNIS BEVERLACENSIS ARCHIEPISCOPI EBORACENSIS, AUCTORE FOLCARDO SITHIVENSI MONACHO.(Apud BOLLAND. Maii tom. II, die 7, p. 166, ex ms. Anglicano.)
@@ -196,5 +195,5 @@ CAPUT II. Alia miracula ante et post obitum. Tempus sedis et mortis.
 31. Quodam etiam tempore contigit quamdam sanctimonialem de Esech, cujus manus contractae erant, membraque universa invaletudine detinebantur, ad sancti confessoris tumulum devenisse, ac sui universi languoris sine mora curationem inibi recepisse per intercessionem ipsius sancti Confessoris. Sanitate igitur recepta, ipsa multis hominibus in eodem die quo curata est propinando ministravit, et in ea postea sanitate multis vixerat annis. Et haec per intercessionem hujus sancti confessoris fiebant ad laudem et honorem Creatoris nostri Jesu Christi, qui vivit et regnat Deus per omnia saecula saeculorum.
 
 
-[147] {#pl.147.147}
+[147] {#pl.147.147.2}
 Aldredus ex episcopo Wigorniensi, in Nativitate Christi, anno 1060, electus archiepiscopus, et Romae consecratus. Coenobium SS. Trinitatis Cantuariae fuerat ante a Danis combustum, postmodum coenobium Christi dictum. Regina Editha, uxor S. Eduardi confessoris, de qua ad hujus Vitam egimus 5 Januarii. Ingulphus Croylandensis ejus pietatem, castitatem, doctrinam aliasque virtutes depraedicat. Hoc quasi prologo finito subditur in ms. per modum rubricae. Hic redit Fr. Folcardus ad propositum suum de S. Joanne: ex quo colligas caeteras rubricas, per modum titulorum capitalium consequenter interjectas, non esse auctoris, sed transcriptoris; quas tamen, pro antiquitatis veneratione hic voluissemus subjungere continua serie, nisi eas deprehendissemus satis temere descriptas fuisse, uti mox post num. 8 apparebit. Colitur S. Theodorus 19 Septembris. Is Romae consecratus venit Cantuariam anno 699, mortuus ann. 690. Thomas Stubs asserit ab eo, excellentem in Scripturis ingenii vivacitatem, Joannem, id est gratiam Dei appellatum. De eo plura infra, num. 15, referuntur. Vitam S. Elfledae illustravimus ad diem 8 Februarii, ubi, num. 60, haec S. Joannis ibi residentia e Thoma Stubs adducitur, Beda, lib. IV, cap. 23 asserit, ex hoc monasterio Streneshalensi prodiisse quinque episcopos, et hos omnes singularis meriti et sanctitatis viros, inter quos numeratur Joannes. Hic interponebatur iste tutulus: Qualiter S. Joannes electus est in archiepiscopum Eboracensis ecclesiae. Verum quae sub initio referuntur, pertinent ad ejus episcopatum Hagulstadensem; et ejus episcopatus Eboracensis erat perperam infra, num. 14, insertus, et inde hic sub finem relatus. Hic est Alfridus nothus seu junior, a seniore Alfrido fratre apud Malmesburiensem et alios non distinctus, qui successit Egfrido fratri, anno 684, circa Pentecosten occiso. Consule Ricardum priorem Hagustaldensem, cap. 10. S. Eata, teste eodem Ricardo, mortuus est anno 685, inscriptus Fastis Anglicanis ad diem 26 Octobris. Bedae dicitur, filia carnalis abbatissae. Beda. lib. V, cap. 2, sequentia habet, quae, inquit, dicere solet vir reverendissimus et veracissimus Berhthun, diaconus quondam ejus, nunc autem abbas monasterii quod vocatur Indera-vuda, id est insula Deirorum. Pro his in Vita a Mabillone edita legitur: Nunc autem abbas monasterii quod Beverlick dicitur. In monastici Anglicani tom. I, pag. 170, dicitur obiisse Brithunus primus abbas Beverlacensis Idibus Maii anno Domini 733, et sepultus juxta S. Joannem. Hujus Vitam illustramus 15 Maii. Addit Beda, non longe ab Hagulstadensi ecclesia, id est unius ferme milliari et dimidii spatio. Videtur a Thoma Stubs Arneshange dici, id est Mons aquilae. Beda: Scabiem tantum et furfures habebat in capite, ut nihil unquam capillorum ei in superiore parte capi is nasci valeret, tantum in circuitu horridi crines stare videbantur. Beda. Signum sanctae crucis linguae impressit, ubi et reliqua accuratius profert. Haec ad num. 25, perperam translata culpa amanuensium, reposuimus, uti et habet Vita apud Mabillonem. Ricardus anno uno solum et forte non integro Hagulstadensi Ecclesiae praefuisse asserit. Factus ergo esset archiepiscopus Eboracensis anno 686, scilicet, ut Beda ait lib. V, cap. 5. Cum Wilfridus in episcopatum esset Hagulstadensis ecclesiae receptus, est idem Joannes defuncto Bosa episcopus pro eo Eboraci constitutus. Vitam B. Bosae dedimus 9 Martii, quando eum dicto anno 686 obiisse diximus. Vitam S. Wilfridi illustravimus ad diem 24 Aprilis. Yatadim, Bedae Vetadum aut Wetadum in Vitae apud Mabillonem Humedatum. Bedae cap. 4, villa a monasterio Beverlaco duorum fere millium spatio separata. Eidem comes Puch dictus, cujus filia Yolfrida, monialis facta apud Beverlic, obiit III Idus Martii, anno Domini 742, cujus ossa sepulta sunt Beverlaci. Puch cum filia dedit manerium de Valkingione. Ita Vita S. Joannis in monastico Anglicano. Bedae, cap. 5. Addi dicitur, ubi eadem narrantur. Osredus regnavit ab anno 705 usque ad annum 716, quo belli infortunio interemptus est. S. Sigga, diaconus S. Joannis, dicitur in Monastico Anglicano. Beda haec refert, cap 6 et Herebaldus, inquit, tunc in clero illius conversatus, nunc in monasterio, quod est juxta ostium Tini fluminis, abbatis jure praeest, uti hic sub finem dicitur. Hic interponebatur laus discipulorum, quam transferimus ad finem numeri seq. et electio ad Eboracensem archiepiscopatum, quam dedimus suo loco, num. 11. In episcopatu utroque, sive ab ordinatione in episcopum. Hic est S. Wilfridus junior, cujus Vitam dedimus 27 Aprilis. Beda, ibique Deo digna conversatione complevit, omissa particula diu, pro qua substituunt Thomas Stubs et auctor Vitae S. Brithuni quatuor annos. Ricardus annos tres asserit; at non integros duos reperimus. Nam Easa mortuo anno 685, et forte 26 Octobris, etiamsi paucis solum diebus interjectis fuerit ordinatus episcopus, et in illa administratione permanserit annos 33, menses 8, dies 13, antequam relicta sede migravit Beverlacum, pervenitur ad annum 719 et mensem Julium, et ultra octavum diem; unde ad hunc diem 7 Maii anni 721, vix decem menses ultra annum possunt superesse; quod sufficit ut dicatur ibi adhuc diu perstitisse. Quae sequuntur miracula, ut ex novo apparet exordio, aliunde adjecta sunt. Abbatiae Svviniensis in agro Eboracensi mentio celebratur in monastico Anglicano, pag. 1026, cui ex hoc loco ejus antiquitas adstruitur, cum haec contigerint ante annum 733 quo Brithunus abbas obiit.

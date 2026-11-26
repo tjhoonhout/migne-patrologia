@@ -1,17 +1,17 @@
 ---
-id: pl.182.7454
-sigla: pl.182.chapters-of-the-heresies-of-peter-abelard
+id: pl.182.7454.la
+work: pl.182.7454
 title: "Chapters of the Heresies of Peter Abelard"
-work: "Chapters of the Heresies of Peter Abelard"
 creator: "Peter Abelard"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 182"
+authority-type: father
+edition: "PL 182"
 columns: "182–1054C"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7454.xml)"
 status: current
-anchors: "sigla.reference — {#pl.182.colN}"
+anchors: "migne-column — {#pl.182.colN}"
 ---
 
 # Chapters of the Heresies of Peter Abelard
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.182.colN}"
 **Author**: Peter Abelard  
 **Series**: PL 182  
 **Columns**: 182–1054C  
-
 [182] {#pl.182.182}
 Capitula haeresum Petri Abaelardi
 CAPITULA HAERESUM PETRI ABAELARDI.

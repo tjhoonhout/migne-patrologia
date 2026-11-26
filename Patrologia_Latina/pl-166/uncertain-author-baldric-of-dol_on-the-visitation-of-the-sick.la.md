@@ -1,17 +1,17 @@
 ---
-id: pl.166.2134
-sigla: pl.166.on-the-visitation-of-the-sick
+id: pl.166.2134.la
+work: pl.166.2134
 title: "On the Visitation of the Sick"
-work: "On the Visitation of the Sick"
 creator: "Uncertain author (Baldric of Dol?)"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 166"
+authority-type: father
+edition: "PL 166"
 columns: "166"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2134.xml)"
 status: current
-anchors: "sigla.reference — {#pl.166.colN}"
+anchors: "migne-column — {#pl.166.colN}"
 ---
 
 # On the Visitation of the Sick
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.166.colN}"
 **Author**: Uncertain author (Baldric of Dol?)  
 **Series**: PL 166  
 **Columns**: 166  
-
 [166] {#pl.166.166}
 De visitatione infirmorum
 DE VISITATIONE INFIRMORUM

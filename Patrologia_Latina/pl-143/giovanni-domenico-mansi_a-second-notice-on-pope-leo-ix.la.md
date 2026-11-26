@@ -1,17 +1,17 @@
 ---
-id: pl.143.6650
-sigla: pl.143.a-second-notice-on-pope-leo-ix
+id: pl.143.6650.la
+work: pl.143.6650
 title: "A second notice on Pope Leo IX"
-work: "A second notice on Pope Leo IX"
 creator: "Giovanni Domenico Mansi"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 143"
+authority-type: father
+edition: "PL 143"
 columns: "143"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6650.xml)"
 status: current
-anchors: "sigla.reference — {#pl.143.colN}"
+anchors: "migne-column — {#pl.143.colN}"
 ---
 
 # A second notice on Pope Leo IX
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.143.colN}"
 **Author**: Giovanni Domenico Mansi  
 **Series**: PL 143  
 **Columns**: 143  
-
 [143] {#pl.143.143}
 Notitia altera
 NOTITIA ALTERA.(Apud Mansi, Conciliorum ampl. Collect., tom. XIX, col. 633.)

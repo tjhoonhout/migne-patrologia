@@ -1,17 +1,17 @@
 ---
-id: pl.102.7330
-sigla: pl.102.letters
+id: pl.102.7330.la
+work: pl.102.7330
 title: "Letters"
-work: "Letters"
 creator: "Paschalis I"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 102"
+authority-type: father
+edition: "PL 102"
 columns: "102–1092D"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7330.xml)"
 status: current
-anchors: "sigla.reference — {#pl.102.colN}"
+anchors: "migne-column — {#pl.102.colN}"
 ---
 
 # Letters
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.102.colN}"
 **Author**: Paschalis I  
 **Series**: PL 102  
 **Columns**: 102–1092D  
-
 [102] {#pl.102.102}
 Epistolae
 PASCHALIS PAPAE I EPISTOLAE.(Mansi, ibid.)
@@ -89,7 +88,7 @@ ADNOTATIO COLLECTORIS IN HANC EPISTOLAM.
 Epistolam hanc primum quidem a me evulgari olim putavi; dein fere integram nactus sum in Geroho; tandem cum jam praelo subjiciendam dedissem, integram reperi apud Ivonem Decret. par. II, c. 84, qui illam recitat sub praefixo titulo: Ex decretis Paschalis papae.
 
 
-[102] {#pl.102.102}
+[102] {#pl.102.102.2}
 Proti et Jacinthi , locus titulo proximus ubi erant corpora dictorum martyrum. Hanc epistolam ex Ughellio acceptam dedit quidem Labbeus, sed mutilam adeo et erroribus scatentem, ut vix interdum elici ex ea sensus aliquis congruus possit. Sinceriorem ex autographo in arboris cortice, sive ut aptius arbitraremur in papyro Aegyptia expresso, et in Ambrosiana Mediolanensi bibliotheca servato exhibent Palatini socii, qui rerum Italicarum scriptores a Muratorio collectos dederunt. Ejus pariter exordium legitur totidem verbis in Libro Diurno Romanorum pontificum a Gar nerio edito cap. 7, num. 9; ex illo vero menda nonnulla, quae in bullam hanc Paschalis irrepserunt, emendari posse idem Garnerius monet. Ea vero cura quod a nemine hucusque sit praestitum, nos non manet, daturos bullam ex Mediolanensi autographo. Gratianus caus. 1, quaest. 3, cap. 7, Si quis objecerit , etc., caeterique decretorum collectores fragmentum quoddam canonicum afferunt, Paschalis nomine inscriptum, quod Romani ejusdem operis correctores decerptum esse affirmant ex epistola quadam Paschalis papae, eamque integram vel fere integram exstare asserunt in biblioth. Vatic. in collectione ms. decretorum a Rom. pontif. latorum. Ex quo etiam codice pertinere illam ad Paschalem I deducunt, cum in eadem collectione post Adriani II epistolas ordine succedat; decreta vero Paschalis II statim post Urbanum II juxta ac series pontificum exigit, subjunguntur. Hanc ipsam epistolam ego nactus sum in appendice anonymi ad codicem ms. Burchardi, quem bibliotheca cathedralis ecclesiae sancti Martini Lucensis servat, ex quo hic dandam suscipio, eo libentior quod nondum vulgatam arbitror et integrior est prae illa Romanorum censorum, ut pote quae data inscribitur ad archiepiscopum Mediolanensem , quam inscriptionem deesse in Romano codice ex silentio eorum intelligo. Ex eodem pariter codice meo deduco nonnisi ad Paschalem primum pertinere cum praeferat in titulo Epistola Paschasii papae , etc., ita enim designare consuevisse aetatis illius scriptores (est enim codex saeculi XII ineuntis) Paschalem I demonstrat exemplum Ivonis Carnotensis, qui in epistola 20 ad Reudonem, seu Eudonem Normanniae dapiferum edit. Jureti, eadem appellatione Paschalem I designat.
 
 

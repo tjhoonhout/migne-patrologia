@@ -1,17 +1,17 @@
 ---
-id: pl.105.6825
-sigla: pl.105.preface
+id: pl.105.6825.la
+work: pl.105.6825
 title: "Preface"
-work: "Preface"
 creator: "Papire Masson"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 105"
+authority-type: father
+edition: "PL 105"
 columns: "105"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6825.xml)"
 status: current
-anchors: "sigla.reference — {#pl.105.colN}"
+anchors: "migne-column — {#pl.105.colN}"
 ---
 
 # Preface
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.105.colN}"
 **Author**: Papire Masson  
 **Series**: PL 105  
 **Columns**: 105  
-
 [105] {#pl.105.105}
 Praefatio
 PRAEFATIO. Antistitibus et clero Galliae Papirius Massonus.

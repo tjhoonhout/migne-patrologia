@@ -1,17 +1,17 @@
 ---
-id: pl.153.6555
-sigla: pl.153.a-second-notice-on-guigo-i
+id: pl.153.6555.la
+work: pl.153.6555
 title: "A second notice on Guigo I"
-work: "A second notice on Guigo I"
 creator: "Jean Mabillon"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 153"
+authority-type: father
+edition: "PL 153"
 columns: "153"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6555.xml)"
 status: current
-anchors: "sigla.reference — {#pl.153.colN}"
+anchors: "migne-column — {#pl.153.colN}"
 ---
 
 # A second notice on Guigo I
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.153.colN}"
 **Author**: Jean Mabillon  
 **Series**: PL 153  
 **Columns**: 153  
-
 [153] {#pl.153.153}
 Notitia altera
 NOTITIA ALTERA.Opp. S. Bernardi edit. MABILL., not., pag. XV.

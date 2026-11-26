@@ -1,17 +1,17 @@
 ---
-id: pl.096.7313
-sigla: pl.96.observation
+id: pl.096.7313.la
+work: pl.096.7313
 title: "Observation"
-work: "Observation"
 creator: "Antoine Pagi"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 96"
+authority-type: father
+edition: "PL 96"
 columns: "96–1096D"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7313.xml)"
 status: current
-anchors: "sigla.reference — {#pl.96.colN}"
+anchors: "migne-column — {#pl.96.colN}"
 ---
 
 # Observation
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.96.colN}"
 **Author**: Antoine Pagi  
 **Series**: PL 96  
 **Columns**: 96–1096D  
-
 [96] {#pl.96.96}
 Observatio
 OBSERVATIO P. ANTONII PAGI Ad annum Christi 786, n. 3 et 4.

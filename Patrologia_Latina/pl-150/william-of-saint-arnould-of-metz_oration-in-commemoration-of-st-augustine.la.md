@@ -1,17 +1,17 @@
 ---
-id: pl.150.5402
-sigla: pl.150.oration-in-commemoration-of-st-augustine
+id: pl.150.5402.la
+work: pl.150.5402
 title: "Oration in Commemoration of St. Augustine"
-work: "Oration in Commemoration of St. Augustine"
 creator: "William of Saint-Arnould of Metz"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 150"
+authority-type: father
+edition: "PL 150"
 columns: "150"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5402.xml)"
 status: current
-anchors: "sigla.reference — {#pl.150.colN}"
+anchors: "migne-column — {#pl.150.colN}"
 ---
 
 # Oration in Commemoration of St. Augustine
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.150.colN}"
 **Author**: William of Saint-Arnould of Metz  
 **Series**: PL 150  
 **Columns**: 150  
-
 [150] {#pl.150.150}
 Oratio in commemoratione S. Augustini
 ORATIO DOMNI GUILLELMI In commemoratione S. Augustini ante consecrationem missae dicenda. (MABILL. Analect. p. 460.)

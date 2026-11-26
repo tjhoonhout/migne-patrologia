@@ -1,17 +1,17 @@
 ---
-id: pg.051.2836
-sigla: pg.51.on-future-delights-and-present-worthlessness-de-futurorum-de
+id: pg.051.2836.grc
+work: pg.051.2836
 title: "On Future Delights and Present Worthlessness (De futurorum deliciis et praesentium vilitate)"
-work: "On Future Delights and Present Worthlessness (De futurorum deliciis et praesentium vilitate)"
 creator: "John Chrysostom"
 language: grc
 original-language: yes
-authority-type: patristic
-volume: "PG 51"
+authority-type: father
+edition: "PG 51"
 columns: "347–353"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Graeca (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pg/2836.xml)"
 status: current
-anchors: "sigla.reference — {#pg.51.colN}"
+anchors: "migne-column — {#pg.51.colN}"
 ---
 
 # On Future Delights and Present Worthlessness (De futurorum deliciis et praesentium vilitate)
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pg.51.colN}"
 **Author**: John Chrysostom  
 **Series**: PG 51  
 **Columns**: 347–353  
-
 [347] {#pg.51.347}
 
 ### ΠΕΡΙ ΤΗΣ ΤΩΝ ΜΕΛΛΟΝΤΩΝ Ἀπολαύσεως, καὶ τῆς τῶν παρόντων εὐτελείας.

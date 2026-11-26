@@ -1,17 +1,17 @@
 ---
-id: pl.181.6929
-sigla: pl.181.a-second-notice-on-herveus-of-bourg-dieu
+id: pl.181.6929.la
+work: pl.181.6929
 title: "A second notice on Herveus of Bourg-Dieu"
-work: "A second notice on Herveus of Bourg-Dieu"
 creator: "The Maurist Editors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 181"
+authority-type: father
+edition: "PL 181"
 columns: "181"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6929.xml)"
 status: current
-anchors: "sigla.reference — {#pl.181.colN}"
+anchors: "migne-column — {#pl.181.colN}"
 ---
 
 # A second notice on Herveus of Bourg-Dieu
@@ -19,14 +19,13 @@ anchors: "sigla.reference — {#pl.181.colN}"
 **Author**: The Maurist Editors  
 **Series**: PL 181  
 **Columns**: 181  
-
 [181] {#pl.181.181}
 Notitia altera
 NOTITIA ALTERA.( Histoire littéraire de la France par des religieux bénédictins, t. XII, p. 344).
 Hervé naquit au Mans, et non en Bretagne 1 , comme l' a cru Genébrard 2 ; ni dans le Limousin, comme l' assure le P. le Long 3 . Un esprit vif, pénétrant, et un grand amour pour l' étude furent les premiers traits qui se développèrent en lui, et ceux qui le caractérisèrent durant tout le cours de sa vie. Après d' heureux essais de ses talents, il entra dans l' abbaye du Bourg-Dieu, ou Bourg-Deols, en Berry, vers l' an 1100. Cette époque a pour garant la lettre circulaire sur sa mort, où il est dit qu' il finit ses jours dans sa cinquantième année de religion, sous l' abbé Gilbert; ce qui revient, selon le P. Pagi, à l' an 1149 (n. 4) , ou selon les auteurs du nouveau Gallia Christiana (t. II, p. 151) , à l' an 1150. Depuis son entrée dans le cloître, Hervé n' étudia plus que les livres saints, et ce qui pouvait lui en faciliter l' intelligence, c' est-à-dire les interprètes sacrés, surtout saint Ambroise, saint Jérôme, saint Augustin et saint Grégoire. Il passait tout l' intervalle des exercices réguliers dans cette occupation, sans que rien fût capable de l' en distraire: Nec quolibet impedimento ab inquisitione veritatis avelli potuit. Le riche fonds de savoir qu' il acquit par là le mit en état d' entreprendre des ouvrages considérables sur l' Ecriture, qui lui firent une grande réputation. Ses travaux littéraires étaient ennoblis par les motifs les plus purs du christianisme, et la piété allait de pair chez lui avec l' érudition. C' est le témoignage que lui rendent les auteurs de la lettre circulaire déjà citée. Sa mort arriva le dimanche de l' octave de Pâques, à la suite d' un redoublement de jeûnes, de veilles et d' autres austérités dans lesquelles il avait passé le carême pour se préparer à ce moment terrible, dont, il y a lieu de croire, qu' il avait quelque pressentiment. Le jeudi saint précédent, il avait prêché dans le chapitre, et, le jour de Pâques, il avait encore eu la force de célébrer la grand' messe, et de faire une exhortation à la communauté.
 
 
-[0015] {#pl.181.0015}
+[15] {#pl.181.15}
 La lettre circulaire des religieux du Bourg-Dieu fait honneur à Hervé des ouvrages suivants: une explication du livre de la Hiérarchie céleste, attribué à saint Denys; des commentaires sur toute la prophétie d' Isaïe, sur les Lamentations de Jérémie, sur la dernière partie du prophète Ezéchiel, c' est-à-dire, sur tout ce qui n' avait pas été expliqué par saint Grégoire le Grand; d' autres commentaires sur le Deutéronome, sur l' Ecclésiaste, sur les livres des Juges, de Ruth et de Tobie; une exposition des Epîtres de saint Paul, qui fut regardée comme son chef-d' oeuvre, et lui mérita la réputation du premier homme de son siècle pour l' intelligence des livres saints; des commentaires sur les douze petits prophètes, avec plusieurs explications des leçons des saints Evangiles et des cantiques qui se chantent à l' église.
 Hervé fit encore une espèce de concorde, ou plutôt une critique des différences qui se rencontrent dans plusieurs passages de l' Ecriture, dont les leçons variaient en diverses églises, où quelquefois on avait altéré le texte sacré. Par exemple, il faisait voir qu' au lieu de lire: Oravit Esther ad Dominum, dicens: Domine Deus Rex omnipotens, comme portaient certains Lectionnaires, il fallait lire: Oravit Mardochaeus. Ce Livre avait pour titre: De connexione quarumdam lectionum. Mais ce titre ne serait-il pas lui-même corrompu, et ne faudrait-il pas plutôt lire, de correctione?
 Il composa de plus un recueil de miracles que Dieu opérait de son temps dans l' église du Bourg-Dieu par l' intercession de la sainte Vierge.
@@ -40,12 +39,12 @@ Les explications de quelques évangiles de l' année ont eu longtemps la même d
 Les autres écrits d' Hervé sont demeurés dans l' obscurité. Plusieurs bibliothèques en conservent des exemplaires. Dom Rivet avait vu dans celle de Clairvaux l' explication de la dernière vision d' Ezéchiel, dans un beau manuscrit in-fol. du XIIe siècle avec ce titre: Liber quem Herveus composuit super ultimam visionem Ezechielis prophetae. Il y avait pareillement vu le commentaire sur le Deutéronome, qui commence en cette sorte: Addabarim, id est Deuteronomium liber iste vocatur. Le même ouvrage se rencontre à Saint-Germain des Prés, soûs le titre de Courtes postilles sur le Deutéronome.
 
 
-[0017] {#pl.181.0017}
+[17] {#pl.181.17}
 Les notes d' Hervé sur le livre des Juges, sur celui de Ruth, sur les douze petits prophètes, sur les Lamentations de Jérémie et sur l' Ecclésiastique, font partie des manuscrits de l' abbaye de Vauluisant au diocêse de Sens. Il s' en trouve aussi des portions dans celle de Pontigni.
 A la cathédrale de Tours, un manuscrit de cinq cents ans renferme, à la suite des lettres de saint Cyprien, le commentaire d' Hervé sur le sermon de la Cène attribué à ce Père 9 . C' est le dernier fruit, mais non pas le meilleur, de la plume de notre auteur: ce commentaire se ressent et des défauts du texte, et de l' état de langueur où Hervé le composa. La mort, comme on l' a dit, le surprit dans ce travail, et ne lui permit pas d' y mettre la dernière main. Le même ouvrage est encore à Clairvaux, précédé des notes de notre auteur sur les cantiques d' Anne et d' Habacuc.
 A ces productions littéraires d' Hervé, détaillées dans la lettre circulaire dont on a parlé, dom Gerberon 10 ajoute un commentaire sur saint Matthieu, un autre sur le Cantique des cantiques, et un troisième sur l' Apocalypse. Ce savant homme s' était même proposé de les donner au public avec tous les autres écrits d' Hervé sur les livres saints. Nous ignorons sur quel fondement il attribue ces trois derniers à notre auteur. Pour nous, il nous paraît certain qu' ils appartiennent à Anselme de Laon, et nous en avons donné la preuve dans le dixième volume de cette Histoire 11 .
 Enfin, pour ne rien omettre de ce qui concerne les écrits de notre auteur, nous observerons que la lettre circulaire qui doit servir de règle pour les discerner a été imprimée trois fois, savoir, dans le deuxième tome du Spicilége, dans le deuxième volume des Anecdotes de D. Pez, et dans le sixième volume des Annales Bénédictines.
 
 
-[181] {#pl.181.181}
+[181] {#pl.181.181.2}
 Fabr. Bibl., t. III. Ad. an. 1110. Bibl. Sacr., t. II, p. 773. Singularités historiques, t. III, p. 40. Chron. ad an. 1156, p. 328. Bibl. l. IV, p. 223. Script., p. 289. Exstant etiam in editione Gerberonii quam Patrologiae tomo CLVIII recudimus, sed sub titulo: Homiliae et exhortationes. Vide Censuram Operum S. Anselmi Cantuariensis eidem tomo praefixam, col. 26. « On peut remarquer à cette occasion, dit dom Liron (Sing. Hist., t. III, p. 38) , le peu de critique de ce temps-lá; car c' est un ouvrage pitoyable que ce sermon attribué à saint Cyprien. Il était déjà ancien du temps d' Hervé; car j' apprends qu' un certain Maur (copiste) l' a dédié autrefois à Lothaire, roi de France, mort l' an 986. » Ansel. Opp. praef. Vide Patrologiae tom. CLXII in Anselmo Laudunensi.

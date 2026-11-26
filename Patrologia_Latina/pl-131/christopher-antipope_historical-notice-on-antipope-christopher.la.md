@@ -1,17 +1,17 @@
 ---
-id: pl.131.3581
-sigla: pl.131.historical-notice-on-antipope-christopher
+id: pl.131.3581.la
+work: pl.131.3581
 title: "Historical notice on Antipope Christopher"
-work: "Historical notice on Antipope Christopher"
 creator: "Christopher (antipope)"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 131"
+authority-type: father
+edition: "PL 131"
 columns: "131"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3581.xml)"
 status: current
-anchors: "sigla.reference — {#pl.131.colN}"
+anchors: "migne-column — {#pl.131.colN}"
 ---
 
 # Historical notice on Antipope Christopher
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.131.colN}"
 **Author**: Christopher (antipope)  
 **Series**: PL 131  
 **Columns**: 131  
-
 [131] {#pl.131.131}
 Notitia historica
 NOTITIA HISTORICA IN CHRISTOPHORUM.(Ex Conciliis Mansi.)

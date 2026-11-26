@@ -1,17 +1,17 @@
 ---
-id: pl.129.2332
-sigla: pl.129.on-the-lives-of-the-roman-pontiffs
+id: pl.129.2332.la
+work: pl.129.2332
 title: "On the Lives of the Roman Pontiffs"
-work: "On the Lives of the Roman Pontiffs"
 creator: "Uncertain author (Liutprand of Cremona?)"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 129"
+authority-type: father
+edition: "PL 129"
 columns: "129"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2332.xml)"
 status: current
-anchors: "sigla.reference — {#pl.129.colN}"
+anchors: "migne-column — {#pl.129.colN}"
 ---
 
 # On the Lives of the Roman Pontiffs
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.129.colN}"
 **Author**: Uncertain author (Liutprand of Cremona?)  
 **Series**: PL 129  
 **Columns**: 129  
-
 [129] {#pl.129.129}
 De pontificum Romanorum vitis
 PSEUDO-LUITPRANDI LIBER DE PONTIFICUM ROMANORUM VITIS.
@@ -65,7 +64,7 @@ Linus, natione Italus regionis Tusciae, patre Herculano, sedit annos undecim, me
 III.--S. CLETUS. ( Anno Christi 81.)
 
 
-[1152A] {#pl.129.1152a}
+[1152A] {#pl.129.1152a.2}
 Cletus, natione Romanus de regione Vico patricii, patre Aemiliano, sedit annos duodecim, mensem unum, dies undecim. Fuit autem temporibus Vespasiani et Titi, a consulatu Vespasiani VII, et Domitiani V, usque ad Domitianum IX, et Rufum consulem: sub quibus martyrio coronatur VI Kalend. Maii. Hic ex praecepto B. Petri viginti quinque presbyteros ordinavit in Roma. Nota hos duos, Linum et Cletum, nihil pontificale, nisi ex praecepto B. Petri, egisse: unde constat eos coadjutores ejus, non successores fuisse.
 
 ### IV.--S. CLEMENS. ( Anno Christi 93.)
@@ -1425,5 +1424,5 @@ CXIII.--FORMOSUS.
 Formosus Portuensis episcopus, sedit annos quinque, menses sex 17 . Qui Formosus religiosissimus a Romanis vehementer afflictabatur; cujus et hortatu rex Arnulphus Romam advenerat. In cujus ingressu, ulciscendo papae injuriam, multos Romanorum principes obviam sibi properantes decollari praecepit. Causa autem simultatis inter Formosum papam et Romanos haec fuit: Formosi decessore defuncto, Sergius quidam Romanae Ecclesiae diaconus fuit, quem Romanorum pars quaedam papam sibi elegerat: quaedam vero pars non infima natu Formosum [nominatum Form.] Portuensis civitatis episcopum, pro vera religione, divinarumque doctrinarum scientia papam sibi fieri anhelabat. Nam dum in eo esset, ut Sergius apostolorum vicarius ordinari debuisset, ea quae Formosi favebat partibus pars, non mediocri cum tumultu et injuria Sergium ab altari expulit, et Formosum papam constituit. Descenditque Sergius in Tusciam, quatenus Adelberti potentissimi marchionis auxilio juvaretur: quod et factum est. Nam Formoso defuncto, atque Arnulpho in propria exstincto [reverso], is qui post necem Formosi papa constitutus est 18 , expellitur, Sergiusque papa per Adelbertum constituitur. Quo constituto, ut impius, doctrinarumque divinarum inscius, Formosum extra sepulcrum extrahi, atque in sede pontificatus sacerdotalibus vestimentis indutam collocari praecepit, cui et ait: Cum Portuensis esses episcopus, cur ambitionis spiritu Romanam universalem sedem usurpasti? His expletis, sacratis exutum vestimentis, digitisque tribus abscissis, in Tiberim jactari praecepit, cunctosque quos ipse ordinaverat, gradu proprio depositos iterum ordinavit. Quod quam male egerit, pater sanctissime, animadvertere poteris; quoniam et hi, qui a Juda Domini nostri Jesu Christi proditore ante proditionem salutem, seu benedictionem apostolicam, perceperunt; ea post proditionem, propriique corporis suspensionem minime sunt privati, nisi quos improba forte defoedarant flagitia. Benedictio siquidem quae ministris Christi impenditur, non per eum, qui videtur, sacerdotem infunditur: neque enim qui rigat est aliquid, neque qui plantat, sed qui incrementum dat, Deus (I Cor. III) . Quantae autem auctoritatis, quantaeque religionis papa Formosus fuerit, hinc colligere possumus; quoniam dum a piscatoribus postmodum esset inventus, atque ad B. Petri apostolorum principis ecclesiam deportatus, sanctorum quaedam imagines hunc in loculo positum venerabiliter salutarunt. Hoc namque a religiosissimis Romanae urbis viris persaepe audivi.
 
 
-[129] {#pl.129.129}
+[129] {#pl.129.129.2}
 Ad haec respondet Baronius tom. I, an 69. « Nihil gravius inter peccata, contra proximum in genere. » [D. THOM.] 2-2, q. 73, art. 3. Aug. [BARBOSA] in Colleetan. ad. d., c. Quid in emnibus. Vide tom. I Concil., pag. 703. Vide tom. I Concil., pag. 705. In recessu a perfectiori continentia. De Glycerio vide Baron. ad ann. Domin. 474. De hanc B. Leonis epistola vide Covarruviam lib. IV Variar., c. 16, n. 6. Synod. II. Rom.--Vide tom. II Concil. pag. 329. Immediate ad gloriam. Approbando ad gloriam. Ut ex merito condigno. Concil., tom. II, pag. 764. Gratianus, dist. 100, c. Quoniam, haec tribuit Pelagio. Hildegrino de quo Alb. Krantzius lib. I. Metropolis, c. 2. Locus mendosus. Hermannum. Vide Arantzium lib. II Metrop., c. 19 et 24. Alb. Stadens. in Chron. ad ann. 896; Trith. in Chron. Hirsaug. Verba reliqua sunt Luitprandi lib. I Rerum per Europ., gest. c. 8. Mortem Onuph. in Adnot. ad Platinam putat esse fabulam.

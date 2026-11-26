@@ -1,17 +1,17 @@
 ---
-id: pl.171.5744
-sigla: pl.171.the-mathematician
+id: pl.171.5744.la
+work: pl.171.5744
 title: "The Mathematician"
-work: "The Mathematician"
 creator: "Hildebert of Le Mans"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 171"
+authority-type: father
+edition: "PL 171"
 columns: "171"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5744.xml)"
 status: current
-anchors: "sigla.reference — {#pl.171.colN}"
+anchors: "migne-column — {#pl.171.colN}"
 ---
 
 # The Mathematician
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.171.colN}"
 **Author**: Hildebert of Le Mans  
 **Series**: PL 171  
 **Columns**: 171  
-
 [171] {#pl.171.171}
 Mathematicus
 VEN. HILDEBERTI LIBER DICTUS MATHEMATICUS.(E. ms. codice 500 ad minus ann. Elnonensis olim monasterii, seu S. Amandi in Pabula, nunc bibliothecae Regiae, sub n. 274, qui solus inter mss. hoc habet poema, quod immediate subsequitur historiam Mahumetis.)
@@ -134,5 +133,5 @@ CANTUS XV.
 Argumenta movent perplexaque verba Quirites. Non data quae dederant arte probare volunt. Non decet aut decuit rigidum sanctumque senatum Argumentosa calliditate loqui. Entymema sonat, sonat hinc inductio, Varrus Verba per anfractus fertque refertque vagos. Nescio quid magnum tacite concludere tentat, Et logica sensim me ratione ligat: Sed tamen argutis non est ea lingua sophistis, Ut valeant coepto me removere meo. Eloquitur, vultumque sui sermonis inaurat Pollio, facundi pectoris arma movet. Suadet, adornat, agit, oratoremque colorat Alterat arte modos, alterat arte vires. Non ea depictae venus [ id est venustas] est aut gratia vocis, Quae mea pervertat vota, meumque mori. Agrestis tam voce fuit, quam veste Camillus, Gratus apud superos rusticitate sua. Non pictis nugis rigidi placuere Catones; Sermo patens illis et sine veste fuit. Agresti Latio monstravit Graecia blandum, Graecia perplexum, Graecia grande loqui. O gravis illa dies, qua simplex et rude verum Sorduit, et picti plus placuere soni! Aequor inacessas utinam fecisset Athenas, Non foret eloquii Roma nitore nocens. Quisve, quibusve dabit, si nostras ipsius ibit Tam leve despectum Romula nostra preces? Qui suus illorum Dominus Latiique jacentis, Captivas Aquilas victor ab hoste tuli, Aeternique probri maculas et crimina tersi. Rursus et induitur Roma decore [colore] suo, 1309 Si nihil Ausonios exorans purpura tangit, Personaeque meae gratia surda perit. At mecum faciunt legum decreta, meisque Consensum votis littera praebet anus. Ex olim meus est orator Justinianus, Viventis causam mortua lingua facit. Non actore gravi, neque verbo paupere nitor, 1310 Arbiter in toto maximus orbe fuit. Dux populi victor munus quod quaerit habeto. Dux ego, victor ego, munera, quaero, date: Sed quia muneribus vestri fungatur honoris Rex ideo vester, desinit esse suus. Pono citus trabeam, vestrum citus exuo regem, Liber et explicitus ad mea vota meus 2 .
 
 
-[171] {#pl.171.171}
+[171] {#pl.171.171.2}
 Sacrifici vox Hildebertina. Sic desinit hoc poema ab ipso Hildeberto, ut videtur non absolutum, aut saltem ab amanuensi non integre transcriptum, siquidem non refert quae tandem fuerit eventus hujus catastrophe, quod res ipsa postulabat, quodque lector quilibet jure desiderare, poterat.

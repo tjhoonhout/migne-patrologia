@@ -1,17 +1,17 @@
 ---
-id: pg.016.2860
-sigla: pg.16.title-page
+id: pg.016.2860.grc
+work: pg.016.2860
 title: "Title Page"
-work: "Title Page"
 creator: "Origen"
 language: grc
 original-language: yes
-authority-type: patristic
-volume: "PG 16"
+authority-type: father
+edition: "PG 16"
 columns: "5–7"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Graeca (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pg/2860.xml)"
 status: current
-anchors: "sigla.reference — {#pg.16.colN}"
+anchors: "migne-column — {#pg.16.colN}"
 ---
 
 # Title Page
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pg.16.colN}"
 **Author**: Origen  
 **Series**: PG 16  
 **Columns**: 5–7  
-
 [5] {#pg.16.5}
 
 ### ΩΡΙΓΕΝΟΥΣ ΤΑ ΕΥΡΙΣΚΟΜΕΝΑ ΠΑΝΤΑ

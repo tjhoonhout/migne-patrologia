@@ -1,17 +1,17 @@
 ---
-id: pl.137.4544
-sigla: pl.137.short-poems
+id: pl.137.4544.la
+work: pl.137.4544
 title: "Short Poems"
-work: "Short Poems"
 creator: "Erkembald of Strasbourg"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 137"
+authority-type: father
+edition: "PL 137"
 columns: "137"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4544.xml)"
 status: current
-anchors: "sigla.reference — {#pl.137.colN}"
+anchors: "migne-column — {#pl.137.colN}"
 ---
 
 # Short Poems
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.137.colN}"
 **Author**: Erkembald of Strasbourg  
 **Series**: PL 137  
 **Columns**: 137  
-
 [137] {#pl.137.137}
 Poematia
 ERKEMBALDI POEMATIA.

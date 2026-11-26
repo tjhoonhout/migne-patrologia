@@ -1,17 +1,17 @@
 ---
-id: pl.182.3127
-sigla: pl.182.on-chant
+id: pl.182.3127.la
+work: pl.182.3127
 title: "On Chant"
-work: "On Chant"
 creator: "Bernard of Clairvaux"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 182"
+authority-type: father
+edition: "PL 182"
 columns: "182"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3127.xml)"
 status: current
-anchors: "sigla.reference — {#pl.182.colN}"
+anchors: "migne-column — {#pl.182.colN}"
 ---
 
 # On Chant
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.182.colN}"
 **Author**: Bernard of Clairvaux  
 **Series**: PL 182  
 **Columns**: 182  
-
 [182] {#pl.182.182}
 De cantu
 S. BERNARDI ABBATIS SUPER ANTIPHONARIUM CISTERCIENSIS ORDINIS
@@ -53,7 +52,7 @@ Inter caetera quae optime aemulati sunt patres nostri, Cisterciensis videlicet O
 PRAEFATIO SEU TRACTATUS DE CANTU SEU CORRECTIONE ANTIPHONARII.
 
 
-[1121] {#pl.182.1121}
+[1121] {#pl.182.1121.2}
 1. Cantum quem Cisterciensis Ordinis ecclesiae cantare consueverant, licet gravis et multiplex obfuscet absurditas, diu tamen canentium commendavit auctoritas 1 . Sed quia penitus indignum videbatur, qui regulariter vivere proposuerant, hos irregulariter laudes Deo decantare; ex eorum assensu cantum ita correctum invenies, quatenus eliminata falsitatum spurcitia, expulsisque illicitis ineptorum licentiis, integra regularum veritate fulciatur, aliorumque cantibus, quibus erat deterior, ad notandum et cantandum commodior habeatur. Dignum siquidem est, ut qui tenent Regulae veritatem, praetermissis aliorum 695 dispensationibus, habeant etiam rectam canendi scientiam, repudiatis eorum licentiis, qui similitudinem magis, quam naturam in cantibus attendentes, cohaerentia disjungunt, et conjungunt opposita; sicque omnia confundentes, cantum prout libet, non prout licet, incipiunt et terminant, deponunt et elevant, componunt et ordinant. Unde nemo miretur aut indignetur, si cantum aliter quam huc usque audierit, in plerisque mutatum invenerit. Ibi enim aut irregularis est progressio, aut progressioni sive dispositioni reclamat oppositio [ al. compositio], aut oppositionem dissolvit oppositio. Haec omnia cum vitia sint regularum, perfectionem magis exterminantia, quam determinantia, omnino procul sunt ab illis qui vitia magis abscindere, quam dispensare noverunt. Denique cum musica recta sit canendi scientia, omnes hujusmodi cantus a musica excluduntur, qui nimirum non recte, sed irregulariter et inordinate canuntur. De mutatione namque litterae facilis est, nisi fallimur, excusatio. Eam nimirum in plerisque adeo parcam et restrictam reperimus, ut in eadem historia idem versus ter repeteretur aut quater, ac si in toto Veteri ac Novo Testamento reperiri non posset quidpiam, quod adeo commode posset apponi. In multis etiam historiis Postcommuniones ab iis, qui simplicitatem cantus ignorant Antiphonarii, pro Responsoriis appositas invenimus: quibus versus subjuncti ita misere cohaerentes, ut notari non posset, secundum quod eos pronuntiari necessarium erat.
 
 
@@ -97,5 +96,5 @@ PRAEFATIO SEU TRACTATUS DE CANTU SEU CORRECTIONE ANTIPHONARII.
 702 11. His et aliis rationum probabilitatibus contra usum omnium Ecclesiarum Antiphonarium hoc corrigere coacti sumus: magis nimirum naturam, quam usum aemulantes. Nec hoc unique suggessit praesumptio, sed injunxit obedientia. Si ergo opus singulare et ab omnibus Antiphonariis diversum fecisse reprehendimur, id nobis restat solatii, quod nostrum ab aliis ratio fecit diversum: alia vero inter se diversa fecit casus, non ratio, vel aliud quidpiam, quod in causa casui non praeponderat. Licet enim in vitiis omnia fere conveniant, in quibus tamen rationabiliter convenire possent, adeo disconveniunt, ut idem Antiphonarium nec duae canant provinciae. Mirum proinde videri potest, quare majoris fuerint auctoritatis atque communioris notitiae falsa quam vera, vitiosa quam sana. Ut enim de comprovincialibus loquar Ecclesiis, sume Remense Antiphonarium, et confer illud Belvacensi, vel Ambianensi seu Suessionensi Antiphonario, quod quasi ad januam habes; si identitatem inveneris, age Deo gratias. Nolumus autem latere posteros, quod hortatu dominorum et Patrum nostrorum multa retinuimus de veteri Antiphonario, quae quidem tolerabilia, sed multo melius possent haberi. Duo tamen incorrecta reliquimus, digna penitus correctione, videlicet, metrum quarti toni, metrumque septimi: quae licet in graduali correximus, propter usum tamen psalmorum in Antiphonario non potuimus corrigere, reclamantibus eisdem Patribus nostris, quorum assensu et benedictione caetera pro viribus exsecuti sumus. Praedicta metra quare vitiosa sint ratio in promptu est. Cantus enim psalmorum quarti toni, impediente solo metro, nullis Antiphonis potest aptari quae terminentur B quadrato; metrum vero septimi toni in ea littera pausat in qua tonus ille nullum principium sumit, quod nulli tono licet. In illis enim litteris debet pausare quilibet tonus, in quibus habet frequentius incipere.
 
 
-[182] {#pl.182.182}
+[182] {#pl.182.182.2}
 Non posse mutari cantum sine morum mutatione docent Cicero II. De legibus, Plutarch., lib. De musica, etc. Negant recentiores posse tertium et quartum tonum terminari in B molle, quia obstant tritonus et semidiapente. In manuscripto est haec littera H, quae significat E, id est E la in monochordo Guidonis. Hemiolia est proportio sesquialtera, epitritus sesquitertia. Hujusmodi toni dicuntur misti. Ita in manuscripto. Alias, noe. anc; et noe ais.

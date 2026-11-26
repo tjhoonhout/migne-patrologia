@@ -1,17 +1,17 @@
 ---
-id: pl.194.2558
-sigla: pl.194.letters-on-the-venerable-sacrament-of-the-eucharist
+id: pl.194.2558.la
+work: pl.194.2558
 title: "Letters on the venerable sacrament of the Eucharist"
-work: "Letters on the venerable sacrament of the Eucharist"
 creator: "Various authors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 194"
+authority-type: father
+edition: "PL 194"
 columns: "194"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2558.xml)"
 status: current
-anchors: "sigla.reference — {#pl.194.colN}"
+anchors: "migne-column — {#pl.194.colN}"
 ---
 
 # Letters on the venerable sacrament of the Eucharist
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.194.colN}"
 **Author**: Various authors  
 **Series**: PL 194  
 **Columns**: 194  
-
 [194] {#pl.194.194}
 Epistolae de venerabili sacramento Eucharistae
 EPISTOLAE SEPTEM DE VENERABILI SACRAMENTO EUCHARISTIAE, Ex quibus senae refellunt delirium Folmari praepositi Trieffensteinii, seu Petrae Stillantis, epistola prima propositum et expositum.--Nunc primum in lucem editae, ex ms. C. monasterii Raittenhaslacensis.(Opp. Gretseri, t. XII, parte II, p. 100.)
@@ -141,5 +140,5 @@ Adhuc enim timeo pro vobis. Quo semel est imbuta recens servabit odorem Testa di
 Si fides vera mundat corda, non est fides vera ubi non est charitas sincera, mundi cordis incola. Nam charitas benigna, non invida, non nutrit odia, sed parit concordiam, quod totum vobis est contrarium. Videte ergo an fidem vestram perfecte correxeritis. Nisi correxeritis, quod adhuc indiget correctione, timete vel expertus illud justum judicium Dei: Qui fodit foveam, incidit in eam (Prov. XXVI) . Haec legite, et dicite: Sicut feci, sic reddidit mihi Dominus (Jud. I) .
 
 
-[194] {#pl.194.194}
+[194] {#pl.194.194.2}
 Quia caro Christi dat vitam.

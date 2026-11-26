@@ -1,17 +1,17 @@
 ---
-id: pg.011.191
-sigla: pg.11.book-two-liber-secundus
+id: pg.011.191.grc
+work: pg.011.191
 title: "Book Two (Liber Secundus)"
-work: "Book Two (Liber Secundus)"
 creator: "Origen"
 language: grc
 original-language: yes
-authority-type: patristic
-volume: "PG 11"
+authority-type: father
+edition: "PG 11"
 columns: "181–247"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Graeca (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pg/191.xml)"
 status: current
-anchors: "sigla.reference — {#pg.11.colN}"
+anchors: "migne-column — {#pg.11.colN}"
 ---
 
 # Book Two (Liber Secundus)
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pg.11.colN}"
 **Author**: Origen  
 **Series**: PG 11  
 **Columns**: 181–247  
-
 [181] {#pg.11.181}
 
 
@@ -87,7 +86,7 @@ anchors: "sigla.reference — {#pg.11.colN}"
 
 
 [225] {#pg.11.225}
-[Ἐν τῇ ἐπινοουμένῃ (74) ἀρχῇ τοσοῦτον ἀριθμὸν τῷ βουλήματι αὑτοῦ ὑποστῆσαι τὸν Θεὸν νοερῶν οὐσιῶν, ὅσον ἠδύνατο διαρκέσαι· πεπερασμένην γὰρ εἶναι καὶ τὴν δύναμιν τοῦ Θεοῦ λεκτέον, καὶ μὴ προφάσει εὐφημίας τὴν περιγραφὴν αὐτῆς περιαιρετέον. Ἐὰν γὰρ ᾖ ἄπειρος ἡ θεία δύναμις, ἀνάγκη αὐτὴν μηδὲ ἑαυτὴν νοεῖν· τῇ γὰρ φύσει τὸ ἄπειρον ἀπερίληπτον. Πεποίηκε τοίνυν τοσαῦτα ὧν ἐδύνατο περιδράξασθαι, καὶ ἔχειν αὐτὰ ὑπὸ χεῖρας, καὶ συγκροτεῖν ὑπὸ τὴν αὑτοῦ πρόνοιαν· ὥσπερ καὶ τοσαύτην ὕλην κατεσκεύασεν ὅσην ἠδύνατο κατακοσμῆσαι. Id est: In illo quod mente percipitur initio, tantum numerum intelligibilium substantiarum voluntate sua constituit Deus, quanto poterat sufficere. Dicendum enim finitam esse Dei potentiam; nec sub obtentu laudis, tollenda ejus circumscriptio est. Etenim si infinita sit divina potentia, necesse est eam ne seipsam quidem intelligere: natura enim infinitum comprehendi non potest. Tanta igitur fecit, quanta poterat apprehendere, ac sub providentia sua continere; quemadmodum et tantam materiam  apparavit, quantam poterat exornare.]
+[Ἐν τῇ ἐπινοουμένῃ (74) ἀρχῇ τοσοῦτον ἀριθμὸν τῷ βουλήματι αὑτοῦ ὑποστῆσαι τὸν Θεὸν νοερῶν οὐσιῶν, ὅσον ἠδύνατο διαρκέσαι· πεπερασμένην γὰρ εἶναι καὶ τὴν δύναμιν τοῦ Θεοῦ λεκτέον, καὶ μὴ προφάσει εὐφημίας τὴν περιγραφὴν αὐτῆς περιαιρετέον. Ἐὰν γὰρ ᾖ ἄπειρος ἡ θεία δύναμις, ἀνάγκη αὐτὴν μηδὲ ἑαυτὴν νοεῖν· τῇ γὰρ φύσει τὸ ἄπειρον ἀπερίληπτον. Πεποίηκε τοίνυν τοσαῦτα ὧν ἐδύνατο περιδράξασθαι, καὶ ἔχειν αὐτὰ ὑπὸ χεῖρας, καὶ συγκροτεῖν ὑπὸ τὴν αὑτοῦ πρόνοιαν· ὥσπερ καὶ τοσαύτην ὕλην κατεσκεύασεν ὅσην ἠδύνατο κατακοσμῆσαι. Id est: In illo quod mente percipitur initio, tantum numerum intelligibilium substantiarum voluntate sua constituit Deus, quanto poterat sufficere. Dicendum enim finitam esse Dei potentiam; nec sub obtentu laudis, tollenda ejus circumscriptio est. Etenim si infinita sit divina potentia, necesse est eam ne seipsam quidem intelligere: natura enim infinitum comprehendi non potest. Tanta igitur fecit, quanta poterat apprehendere, ac sub providentia sua continere; quemadmodum et tantam materiam apparavit, quantam poterat exornare.]
 
 ### 97 CAPUT IX.
 

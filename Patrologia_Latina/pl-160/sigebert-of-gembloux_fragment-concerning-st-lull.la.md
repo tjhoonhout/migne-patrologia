@@ -1,17 +1,17 @@
 ---
-id: pl.160.8313
-sigla: pl.160.fragment-concerning-st-lull
+id: pl.160.8313.la
+work: pl.160.8313
 title: "Fragment concerning St. Lull"
-work: "Fragment concerning St. Lull"
 creator: "Sigebert of Gembloux"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 160"
+authority-type: father
+edition: "PL 160"
 columns: "160"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/8313.xml)"
 status: current
-anchors: "sigla.reference — {#pl.160.colN}"
+anchors: "migne-column — {#pl.160.colN}"
 ---
 
 # Fragment concerning St. Lull
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.160.colN}"
 **Author**: Sigebert of Gembloux  
 **Series**: PL 160  
 **Columns**: 160  
-
 [160] {#pl.160.160}
 Fragmentum de S. Lullo
 FRAGMENTUM DE S. LULLO(Apud MABILL. Acta SS. Ord. S. Bened., tom. IV, pag. 392, in Elogio S. Lulli.)

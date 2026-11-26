@@ -1,17 +1,17 @@
 ---
-id: pl.040.979
-sigla: pl.40.on-the-eating-of-the-lamb
+id: pl.040.979.la
+work: pl.040.979
 title: "On the Eating of the Lamb"
-work: "On the Eating of the Lamb"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 40"
+authority-type: father
+edition: "PL 40"
 columns: "40"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/979.xml)"
 status: current
-anchors: "sigla.reference — {#pl.40.colN}"
+anchors: "migne-column — {#pl.40.colN}"
 ---
 
 # On the Eating of the Lamb
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.40.colN}"
 **Author**: Uncertain author  
 **Series**: PL 40  
 **Columns**: 40  
-
 [40] {#pl.40.40}
 De esu agni
 SERMO IN PERVIGILIO PASCHAE DE ESU AGNI. Inter supposititia Hieronymi opera etiam reperitur.
@@ -43,5 +42,5 @@ Sic autem comedetis illud: Sint lumbi vestri accincti, et calceamenta vestra in 
 Quod autem sequitur, et calceamenta in pedibus vestris, et baculum in manibus vestris: hoc jubetur, ut quamdiu in eremo hujus saeculi gradimur, calceati simus calceamentis pacis, necubi in deserto scorpius et coluber obrepat, necubi serpens plantam gradientis invadat. Quod si forte adversum nos consurrexerit, habeamus virgam in manibus, et percutiamus eum et dicamus, Virga tua et baculus tuus ipsa me consolata sunt (Psal. XXII, 4) . Videte mysterium Scripturarum. Quamdiu per solitudines ambulamus, necesse est ut habeamus calceamenta, quibus nostri tegantur pedes: quando vero terram repromissionis intramus, dicitur nobis cum Jesu Nave, Solve corrigiam calceamenti tui; locus enim in quo stas sanctus est (Josue V, 16) . Et nos ergo quando intraverimus in regna coelorum, non habebimus opus calceamentis; non his praesidiis, quibus custodimur in saeculo: sed ut novum dicam, agnum illum qui pro nobis occisus est sequemur. Sed videte ut de nobis dicat Joannes, Isti sunt qui vestimenta sua non coinquinaverunt; virgines enim permanserunt, qui sequuntur agnum, quocumque vadit (Apoc. XIV, 4) , Christum Jesum, cui est honor et gloria in saecula saeculorum. Amen.
 
 
-[40] {#pl.40.40}
+[40] {#pl.40.40.2}
 Apud Hieronymum, ne extra Ecclesiam. Id., dogmataque. Apud Hieronymum, Christus enim non ex haedis fit quos a sinistris, etc., omissis aliis. Abest apud Hieronymum, perversorum. Hieronymus, effundamus. Alias, lucet.

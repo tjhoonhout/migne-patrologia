@@ -1,17 +1,17 @@
 ---
-id: pl.088.2050
-sigla: pl.88.life-of-venantius
+id: pl.088.2050.la
+work: pl.088.2050
 title: "Life of Venantius"
-work: "Life of Venantius"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 88"
+authority-type: father
+edition: "PL 88"
 columns: "88"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2050.xml)"
 status: current
-anchors: "sigla.reference — {#pl.88.colN}"
+anchors: "migne-column — {#pl.88.colN}"
 ---
 
 # Life of Venantius
@@ -19,397 +19,396 @@ anchors: "sigla.reference — {#pl.88.colN}"
 **Author**: Uncertain author  
 **Series**: PL 88  
 **Columns**: 88  
-
 [88] {#pl.88.88}
 Vita Venantii
 VITA VENANTII HON. CLEM. FORTUNATI EPISCOPI PICTAVIENSIS.
 1. Venantius Honorius Clementianus Fortunatus, episcopus Pictaviensis, origine ac natione Italus fuit. Praeter haec quatuor nomina, quibus fere notior esse solet, quintum sibimet aliud attribuere videtur, ut animadvertit vir eruditissimus Joan. Josephus Liruti in Opere quod inscripsit: Notizie delle Vite ed opere scritte da Letterari del Friuli, vol. I, cap. 12. Is namque scribens epitaphium Leontii, anterioris episcopi Burdegalensis, lib. IV, cap. 9, sic illum alloquitur ad extremum: Haec tibi parva nimis, cum tu merearis opima, Carmina Theodosius praebet, amore tuus. Nisi dicendum fortasse Fortunatum scripsisse carmen illud alterius sub persona ac nomine, praesertim cum aliunde non constet eumdem id nominis praeter ea quibus notus est habuisse. Sane hoc factitatum a Fortunato, ut poemata sua alterius personae interdum commodaret, ex pluribus ejusdem carminibus intelligere possumus; ac ne abeamus longius, quod sequitur mox citatum carmen, lib. IV, cap. 9, scriptum in funus Leontii junioris, episcopi item Burdegalensis, haud multo secus concluditur, Placidinae, Leontii quondam uxoris, inducta persona ac nomine, hoc modo: Funeris officium, magni solamen amoris, Dulcis adhuc cineri dat Placidina tibi 1 .
 
 
-[0021B] {#pl.88.0021b}
+[21B] {#pl.88.21b}
 2. P. Christophorus Browerus, in Vita Fortun., cap. 1, censet eumdem nomen Venantii a sancto Venantio Bituricensi, qui magna quondam in Galliis sanctitatis laude floruit, mutuatum fuisse, itemque nomen Fortunati a sancto Fortunato, Aquileiensis Ecclesiae martyre, quem ille praecipua semper pietate ac religione fuerit prosecutus. Sed haec, et id genus alia, quae curiosius Browerus investigat, haud vacat pluribus exquirere.
 3. Porro ex hoc nominum quibus Fortunatus praeditus fuit numero, sunt qui conjiciant ( Lirut., loc. cit. ) eumdem ex prisca Romanorum gente ac stirpe ortum fuisse, cum id veteribus Romanis solemne fuerit, plura sibi nomina, cum ad familiae insigne, tum ad virtutis alicujus et habitus significationem, usurpare, de quibus Appianus Alex., in Praef. ad Bella Rom., haec scribit: Nomen olim cuique Romano unum erat, ut caeteris hominibus; post accessit alterum, nec ita dudum etiam tertium coeptum est addi quibusdam, quo magis agnoscerentur ex aliqua nota corporis, aut virtute animi, quemadmodum et Graeci aliquot nominibus adjuncta habebant cognomina.
 
 
-[0021C] {#pl.88.0021c}
+[21C] {#pl.88.21c}
 4. Etsi autem, adhuc stante Rom. rep., cum plura assumebant singuli nomina, hoc quod primo ponebatur loco (ut animadvertit vel Brow.) vocaretur praenomen, quod inde proprium esset gentis aut familiae, tertium cognomen, et huic interdum quarto loco agnomen adderetur, citeriore tamen aevo haec promiscue adhiberi coeperunt, ac plerumque quod ultimo ponebatur loco praenominis vim habebat, sive quo a caeteris ejusdem domus ac gentis hominibus singuli secernebantur. Qua de re legere praestat cl. Sirmondum, in diss. praefixa Op. Sidonii Apollinaris, in qua de more inferioris aetatis hominum in assumendis pluribus nominibus disserit fusius. Ex hac ipsa consuetudine factum est ut hic noster, quamvis multis nominibus sit insignis, Fortunati vocabulo et sua et consequente aetate fuerit fere notior.
 
 
-[0022A] {#pl.88.0022a}
+[22A] {#pl.88.22a}
 5. Erat autem eidem soror, Titiana nomine, de qua is mentionem facit lib. XI, cap. 6, scribens ad Agnetem abbatissam his verbis: Te mihi non aliis oculis animoque fuisse Quam soror ex utero tu, Titiana, fores. Hinc porro conjicit cl. Liruti Fortunatum habuisse Patrem Titium, seu Titianum, ex vetere scilicet Rom. more, quo solemne erat eisdem filias paterno ex nomine appellare; atque addit illud proprium generis seu familiae ex qua is ortus fuerat nomen exstitisse. Sed miror, si illud erat proprium familiae cognomen, ex illo sororem potius quam Fortunatum vocatum fuisse, nec saltem utrique fuisse commune: Quamobrem Sirmondo assentior, qui citato supra loco ex testimoniis veterum monumentorum ostendit posterioribus saeculis hanc imponendorum nominum consuetudinem viguisse: Ut tum propria cujusque, tum adjuncta, seu cognomina, seu pronomina (quae omnia in singulis prope capitibus variabant), a parentibus ut plurimum, cognatisque, patribus, patruis, avis, proavis, reliquisque affectibus, mutuarentur . . . Neque enim certa et stata, ut olim, generis et familiae vocabula in usu tunc fuerunt, quae et matribus communia essent et ad posteros transirent, ut cum Cornelii aut Julii omnes dicebantur qui a gente Cornelia aut Julia nati essent, et Scipiones item, aut Cicerones, qui in domo et familia Scipionum aut Ciceronum, sed omnia mox cum occasu reipubl. mutari sensim ac labi coeperunt, ut quanquam initio antiqui moris aliqua haeserint vestigia in gentilitiis nominibus, quae a nonnullis familiis retinebantur. . . postmodum tamen hoc ipsum quoque neglectum fuit, adeo ut nullum tandem familiae, nullum generis certum nomen fuerit. Filii etiam a patribus et fratribus inter se, omnibus saepe nominibus, aut fere omnibus, discreparint.
 
 
-[0022C] {#pl.88.0022c}
+[22C] {#pl.88.22c}
 6. Quod vero attinet ad patriam Fortunati, is Tarvisino in agro natus est eo in loco qui Duplavilis, sive Duplabilis, aut Duplavenis nominabatur, idque constat ex apertis cum Fortunati ipsius, tum aliorum, testimoniis. Is certe, lib. IV Vitae sancti Martini, librum suum, quem ex Gallia in Italiam mittebat, alloquens poetico more, se Duplavili natum esse testatur, his verbis: Qua mea Tarvisus residet, si molliter intras, Illustrem socium Felicem, quaeso, require. Per Cenetam gradiens, et amicos Duplavilenses, Qua natale solum est mihi sanguine, sede parentum, Prolis origo patrum, mater, soror, ordo nepotum, Quos colo corde, fide, breviter, peto, redde salutem, Paulus quoque Diaconus, lib. II Hist. Longob., cap. 13, eumdem natum Duplavili diserte profitetur, inquiens: Fortunatus, natus quidem in loco qui Duplavilis dicitur fuit, qui locus haud longe a Cenitensi castro vel Tarvisiana distat civitate.
 
 
-[0022D] {#pl.88.0022d}
+[22D] {#pl.88.22d}
 7. Itaque Fortunatus Tarvisino in agro natus est Duplavili, sive ille pagus aut oppidum fuerit, sive regionis tractus aliquis, ad Plavim fluvium exporrectus, a quo etiam nomen videtur accepisse. Hodieque iis in locis pagus, sive oppidum, jacet, quod vulgari sermone Valdebiadena nominatur. Hoc sibi Fortunatum nostrum ut civem suum et indigenam vindicat, honestissimorum virorum domicilium.
 
 
-[0023A] {#pl.88.0023a}
+[23A] {#pl.88.23a}
 8. Cluverius, t. I Ital. antiq., cap. 18, censet Duplavilem eo in loco fuisse ubi nunc, inquit, oppidum in edito loco conspicitur ad laevam amnis ripam, vulgari appellatione S. Salvadore. Sed vir eruditissimus, ornatissimusque, comes Rambalbus de Azzoniis, Tarvisinae Ecclesiae canonicus (quem alias laudavi), in dissert. in qua Ven. Fortunatum patria Tarvisinum esse ostendit (quamque mihi benignissime, ut etiam alia, commodavit), gravissimis momentis evincit Duplavilem haud potuisse eamdem esse ac oppidum illud de quo Cluverius, cum Fortunatus, ubi libro suo iter ex Gallia in Italiam commonstrat, ex Aquileia Concordiam, atque inde Tarvisium, tum Cenetam et Duplavilem, veniendum ostendat, Patavium versus proficiscenti, ut proinde Duplavilis, patria Fortunati, non esset media Tarvisium inter ac Cenetam, sed ultra Cenetam, Patavium versus, iter agenti, cujusmodi non est oppidum illud S. Salvadore, quod utrumque, Tarvisium scilicet ac Cenetam, intermedium jacet. Deinde istud oppidum nullum erat saeculo VI et ad annum usque 1245 solus ac desertus montis clivus permansit. Quocirca minime is dubitat quin Duplavilis, in qua natale Fortunati solum, eadem sit ac quae Valdebiadena vulgo appellatur, posita in Tarvisino agro, cum et similitudo nominis (ut ex antiquis monumentis quae ab ipso proferuntur magis constat) huic sententiae admodum favere deprehendatur.
 
 
-[0023C] {#pl.88.0023c}
+[23C] {#pl.88.23c}
 9. At Joan. Josephus Liruti cum assentitur Cluverio hac in re, tum illud de suo addit, Duplavilem nonnisi avitum aut paternum Fortunati praedium fuisse, in quod ejus parentes, aut avi, cives (ut ipse opinatur) Aquileienses, secesserant, quo Attilae, ac caeterorum Barbarorum, qui suis saepe exercitibus Aquileiam infestarunt, immanitatem et armorum furorem declinarent.
 10. Sed haud scio quantum huic singulari viri caeteroquin doctissimi opinioni tribuendum sit, cum tam perspicue in allato superius carmine Fortunatus, non solum Tarvisum suam esse dicat, et amicos inter Duplavilenses natale solum esse sibi sanguine sede Parentum, sed etiam prolis originem patrum, quo haud scio an evidentius aliquid ad patriam cujusque regionem indicandam possit proferri.
 
 
-[0023D] {#pl.88.0023d}
+[23D] {#pl.88.23d}
 11. Illud tamen haud invitus dem, eumdem haud diu paterna in domo ac regione subsedisse, qui primaevis ab annis spatium temporis aliquod, vel Aquileiae, potentissimae quondam civitatis, vixisse deprehendatur, ut ipse de se affirmat, lib. IV Vitae sancti Martini, hisce verbis, quibus item librum suum alloquens, inquit: Aut Aquileiensem si forte accesseris urbem, Cassianos Domini nimium venereris amicos: Ac Fortunati benedictam martyris urnam, Pontificemque pium Paulum cupienter adora, Qui me primaevis converti optabat ab annis.
 
 
-[0024A] {#pl.88.0024a}
+[24A] {#pl.88.24a}
 12. Hisce postremis e verbis infert Joan. Joseph. Liruti Fortunatum Aquileiae a Paulo, ejus urbis pontifice, baptismum accepisse, quod sententiae suae, qua illum civem Aquileiensem opinatur fuisse, in primis suffragari arbitratur.
 13. Verum, ut illud omittam, ex eo quod Paulus optaret Fortunatum a primaevis annis converti, haud posse concludi vel fuisse conversum, illud mihi multo verisimilius videtur, Paulum, Aquileiensem Antistitem, id optasse potius, ut idem, puer adhuc, vel adolescens, abjectis caeterarum rerum curis, monasticam vitam Aquileiae amplecteretur, cum tamen is, ob illam forte causam, quod Ravennam proficisci cogitaret, ut ea in urbe, tanquam scientiarum omnium Lycaeo, studiis litterarum daret operam, votis pontificis minime obsequendum censuerit. Certe id erat usitatum iis temporibus, ut qui monasticen amplecteretur, is diceretur converti. Ac, ut omittam sancti Bened. c. 58 Reg., et sancti Gregor. magni testimonia, lib. II, epist. 4 et 66 Edit. Paris., Baudonivia, coaeva Fortunato, ac sanctimonialis monasterii Pictaviensis, in Vita beatae Radegundis, num. 3, sic de ipsa loquitur: Postquam, inquit, operante divina potentia, a rege terreno discessit, quod sua vota poscebant, dum Suaedas in villa, quam ei rex dederat, resideret, in primo anno conversionis suae, etc. Jam vero certum est Radegundem, Christiana in pietate ab extrema pueritia educatam, cum a Clotario rege, conjuge suo, discessisset, ut infra dicetur (Fortun., in Vita S. Rad., n. 12) , confestim Noviomagi a beato Medardo episcopo monasticum velum accepisse, atque hic proinde annus ejus conversionis primus a Baudonivia appellatur. Haud secus Fortunatus, lib. IV, cap. 23, loquens de quodam Juliano, qui antea mercaturam exercuerat, tum, hac relicta, se totum Deo consecraverat, parta tribuens egenis, inquit: Mercator quondam, conversus fine beato, Raptus ab hoc mundo crimine liber homo. Collegit nimium, sed sparsit egentibus aurum, Praemittit cunctas quas sequeretur opes.
 
 
-[0024C] {#pl.88.0024c}
+[24C] {#pl.88.24c}
 14. Erat autem percelebre Aquileiae monasterium, vel ipsa Rufini aetate, qui monachus in eo vixerat, cum interea, si unum Vercellense excipias, aliud fere in Italia esset nullum 2 . Credibile itaque est ad hoc Aquileiense monasterium Fortunatum tunc a Paulo invitatum fuisse, quo forte et clero (qui fere semper adjunctam tunc temporis monasticae vitae professionem habebat) ascitus, majora deinceps Aquileiensi Ecclesiae officia, pro illa qua erat vitae innocentia, et ingenii acie, praestaret 3 .
 
 
-[0024D] {#pl.88.0024d}
+[24D] {#pl.88.24d}
 15. Quanquam, cum illud animadverto, Paulum, sive Paulinum (de quo plura Ughellus in Italia Sacra ) Aquileiensis Ecclesiae sedem non ante tenere coepisse quam anno 558, vel 559, facile adducor, ut credam, Fortunatum non tam immatura aetate Aquileiae commoratum fuisse 4 . Nam si ipse natus creditur circa annum 530, jamque senex Pictavis obiit, saeculo septimo ferme ineunte, is vigesimum octavum, aut undetrigesimum annum agebat, cum, sub Paulino pontifice, Aquileiae habitabat 5 . Quod si idem narrat, quod primaevis ab annis se invitarit Paulus ut converteretur, aut id poeta scripsisse dicendus est eo spectato tempore quo illos de sancti Martini Vita libros conscribebat, ante annum videlicet 576 6 , aut vero Paulus, antequam Aquileiensis pontifex esset creatus, cum idem tamen forte Ecclesiae illius clericus, aut monachus esset, ad parem vitae rationem amplectendam Fortunatum, adhuc puerum, vel adolescentem, dicendus invitasse.
 
 
-[0025B] {#pl.88.0025b}
+[25B] {#pl.88.25b}
 16. Neque tamen in eo repugnem, Aquileiae Fortunatum in pietate et earum rerum scientia quae ad colendam religionem pertinent proficere potuisse, ac Paulini opera ad eam rem usum fortasse fuisse. Quod vero ejus rei indicium illud profert clariss. Liruti, quod Expositio Symboli, quam edidit ipse Fortunatus, plane sententiis congruat cum illa quam Rufinus, Aquileiensis Ecclesiae presbyter ac monachus, ante ediderat, id mihi declarare videtur potius (ut dicam suo loco) Fortunatum, cum ejus in manus illa Rufini Expositio Symboli venisset, eamdem ad Ecclesiae Pictaviensis plebem erudiendam accommodasse quam ut inde evinci possit utrosque eadem in Ecclesia prima Christianae religionis rudimenta accepisse. Praesertim cum Symbolum Aquileiense (uti testis est Rufinus, lib. I, Invect. in sanctum Hieronymum) ex Ecclesiae illius traditione et consuetudine haberet, et carnis hujus resurrectionem, cujus verbi indicium nullum in Symbolo quod exponit Fortunatus.
 
 
-[0025C] {#pl.88.0025c}
+[25C] {#pl.88.25c}
 17. Is itaque (ut eo unde defleximus revertamur) Pauli voluntati ac votis minime acquievit ob eam, ut dixi, causam verisimiliter, quod ipse aliud sibi domicilium ac sedem, in qua litterarum studiis liberius et opportunius vacare posset, cogitaret. Erat autem, ea aetate, aptissima inter caeteras illam ad rem Ravenna, celeberrima civitas, in qua jampridem Honorius, Occidentis imper., regiam sedem constituerat, tum, Romanis victis, ac pulsis imper., Odoacer rex Gothorum, ac rursus, hoc pulso, Theodoricus, Gothorum una et Roman. rex, et alii deinceps, sua domicilia habuerunt. Solent vero regiae civitates cum caeterarum rerum opportunis copiis abundare, tum fere vel litteratorum hominum numero ac scientiarum cultura caeteris antecellere, quos nimirum regum liberalitas, et honorum ambitio, et commoda alia ex omnibus fere terris accersere consueverant, praesertim vero si is qui rerum summam tenet non alienus a litteris videatur. At si quispiam alius, certe Theodericus, quamvis interdum saevus ac vehemens, cum doctis hominibus favit, tum ipse litterarum studiosissimus fuit. Ut enim is de se profitetur, scribens ad Cassiodorum: Gratus est nobis eorum semper aspectus, qui nostris animis, gloriosis actionibus, insederunt, quoniam perpetuum obsidem dederunt amoris sui, qui apud nos probati sunt studere virtuti (Epist. 28, l. III) . Ejusdem vero in colendis litterarum studiis diligentiam et assiduitatem Athalaricus, qui illum in regno excepit, commendat, his verbis scribens ad eumdem Cassiodorum: Cum esset publica cura vacuatus, sententias prudentum a tuis fabulis exigebat, ut factis propriis se aequaret antiquis. Stellarum cursus, maris sinus, fontium miracula, rimator acutissimus, inquirebat, ut, rerum naturis diligentius perscrutatis, quidam purpuratus videretur esse philosophus. Quocirca minime mirandum est sub talibus regibus scientiarum studia Ravennae in primis floruisse, eaque publicis in gymnasiis praeclare constituta, vel ad citeriora tempora pervenire potuisse, ad quae addiscenda homines, litterarum cupidi, undique convenirent.
 
 
-[0026B] {#pl.88.0026b}
+[26B] {#pl.88.26b}
 18. Huc itaque se Fortunatus contulit, ibidemque tandiu commoratus est, quoad uberem pretiosamque liberalium artium supellectilem inde exportaret. Ut enim de ipso scribit Paulus Diac., lib. II, cap. 13, Hist. Long.: Ravennae, inquit, nutritus et doctus in arte grammatica, sive rhetorica, seu etiam metrica, clarissimus exstitit. Ipse etiam, modestissime de se loquens, quibus artibus in primis Ravennae studuerit, narrat lib. I. de Vita sancti Martini his verbis: Ast ego sensus inops, Italae quota portio linguae? Faece gravis, sermone levis, ratione pigrescens, Mente hebes, arte carens, usu rudis, ore nec expers, Parva grammaticae lambens refluamina guttae, Rhetoricae exiguum praelibans gurgitis haustum, Cote ex juridica, cui vix rubigo recessit, Quae prius addidici, dediscens, et cui tantum Artibus ex illis odor est in naribus istis: Non praetexta mihi rutilat toga, pennula nulla; Jam mea nuda fames superest de paupere lingua.
 
 
-[0026C] {#pl.88.0026c}
+[26C] {#pl.88.26c}
 19. Hinc opinatur Browerus, c. 2 Vitae Fort., ita illum leviter litteris imbutum fuisse, ut neque togam praetextam, publice gesti muneris insigne, unquam adeptus sit, neque pennulam docendi causa sumpserit. At multo verisimilius est Fortunatum, prae animi modestia ac propositae vitae instituto, ultro ab illis, si qui erant, honoribus abstinuisse, quam hominem non vulgari ingenio nec mediocri doctrina praestantem illa honorum insignia, quae plerisque patebant, pro scientiae tenuitate et litterarum inopia assequi non potuisse. Praesertim vero cum aliunde constet eumdem laudes suas extenuandi semper studiosissimum fuisse, ut propterea mirandum non sit id quod suo quodam instituto et animi sententia adipisci neglexisset, ad illam quae de ipso erat ingenii famam et doctrinae imminuendam traduxisse.
 
 
-[0026D] {#pl.88.0026d}
+[26D] {#pl.88.26d}
 20. Is igitur Ravennae cum grammaticae, sive rhetoricae, sive metricae sedulo operam navavit, cujus deinde artis ope plura scripsit praeclare, sive soluta, sive ligata, oratione, tum ne juris quidem scientiae expers fuit, quamvis, pro singulari modestiae studio, illa se attigisse leviter tantummodo ac veluti delibasse fateatur.
 
 
-[0027A] {#pl.88.0027a}
+[27A] {#pl.88.27a}
 21. In hisce vero studiis habuit Fortunatus (quod pene erat necesse in illo litterarum domicilio) alios, eosque scientia et ingenio claros, socios, quos ipse universos invitans ad sancti Martini Turonensis pontificis laudes celebrandas, sic per libellum suum affatur: Promptius affectu, precor, inde require sodales; Si sociis loqueris, veniam pietate mereris. Porrigo materiam quibus hanc ego, ut ore rotundo, Martini gestis florentia carmina pangant, Et claro ingenio texant spargenda per orbem.
 22. Porro cum ipse adhuc esset Ravennae, graviter oculis laborare coepit, ut jam eorum lumen sensim prope amitteret. Erat ea in urbe basilica sanctorum martyrum Joannis et Pauli, in ipsaque altare in quo memoria colebatur sancti Martini, episcopi Turonensis, toto jam orbe fama sanctitatis et prodigiorum splendore percelebris, ac in pariete ejus imago erat depicta. Hanc in basilicam cum is festinus, opem imploraturus, venisset, ac forte lychnus, ad altare positus sub quadam fenestra, arderet, litis ex oleo lychni oculis, illa aegritudine confestim est liberatus. Sed praestat Fortunatum ipsum audire, rem totam, ut gesta est, enarrantem, supra citato libro IV, Vitae Sancti Martini, hisce versibus: Inde Ravennatem placitam pete dulcius urbem: Et pete Martini loculum, quo, jure sacelli, Jam desperatum lumen mihi reddidit auctor, Munera qui tribuit, saltem, rogo, verba repende, Est ubi basilicae culmen Pauli atque Joannis, Hic paries retinet sancti sub imagine formam, Amplectenda ipso dulci pictura colore. Sub pedibus justi paries habet arte fenestram: Lychnus adest, cujus vitrea natat ignis in urna. Huc ego dum propero, valido torquente dolore, Diffugiente, gemens, oculorum luce fenestris; Quo procul ut tetigi benedicto lumen olivo, Igneus ille vapor marcenti fronte recessit, Et praesens medicos blando fugat unguine morbos.
 
 
-[0027C] {#pl.88.0027c}
+[27C] {#pl.88.27c}
 23. Una cum Fortunato Felix, ejusdem familiaris, et in studiis litterarum socius, cum et ipse simili aegritudine oculorum laboraret, ex sancti Martini patrocinio, et ejus olei virtute, liberatus est. Ut enim narrat de utrisque Paulus Diac., lib. II, cap. 13, Histor. Long.: Hic (Fortunatus) cum oculorum dolorem vehementissimum pateretur, et nihilominus Felix iste, ipsius socius, pari modo oculos doleret, uterque ad basilicam beatorum Pauli atque Joannis, quae intra eamdem urbem sita est, perrexerunt; in qua etiam altarium in honorem beati Martini confessoris constructum propinquam habet fenestram, in qua lucerna, ad exhibendum lumen est constituta, de cujus oleo mox sibi isti, Fortunatus scilicet et Felix, dolentia lumina tetigerunt, illico dolore fugato, sanitatem quam optabant adepti sunt. Idem narrat Greg. Turon., l. I de Mir. sancti Martini, c. 15.
 
 
-[0027D] {#pl.88.0027d}
+[27D] {#pl.88.27d}
 24. Hic ille Felix fuit non multo post creatus Tarvisinus episcopus, Alboino, Longobardorum regi, cum magnis copiis in Italiam irrumpenti, ad Plavim fluvium obviam processit: Eique Alboinus (uti citato loco refert Paulus Diaconus), ut erat largissimus, omnes Ecclesiae suae facultates postulanti concessit, et per suum prammaticum postulata firmavit. Hujusce Felicis mentionem facit Fortunatus lib. IV Vitae sancti Martini, his verbis: Qua mea Tarvisus residet, si molliter intras, Illustrem socium Felicem, quaeso, require, Cui mecum lumen Martinus reddidit olim.
 
 
-[0028A] {#pl.88.0028a}
+[28A] {#pl.88.28a}
 25. Ex hujusce autem, quod impetraverat, beneficii magnitudine et gratia Fortunatus majore quam ante pietate ac religione in beatum Martinum coepit exardescere, ac suum in Galliam iter meditari, quo ipsius divi Martini sepulcrum adiret, ac praesens veneraretur, votaque exsolveret. Ut enim de ipso narrat Paulus, loco saepius citato: Qua de causa Fortunatus in tantum beatum Martinum veneratus est, ut, relicta patria, paulo ante quam Longobardi Italiam invaderent, Turonis ad ejusdem beati viri sepulcrum properaret. Eamdem et ipso itineris sui causam fuisse refert, lib. I de Vita sancti Martini, paulo post initium. Interea vero et bellicos tumultus, qui undique jam, miserae Italiae ex Barbarorum armis impendebant, aut quibus dudum vexabatur, exitum aliquem habituros sperare potuit, ut, reddita deinde tranquillitate, et pacatis rebus, ad patriam regionem atque ad suos remigraret.
 
 
-[0028B] {#pl.88.0028b}
+[28B] {#pl.88.28b}
 26. Quem vero ad annum Fortunatus Italia digressus sit, et profectus in Galliam, non una est omnium sententia. Browerus eumdem anno 565 in Gallias pervenisse affirmat. Idem sentit Pagius, in notis ad Baron., ad an. 564. Certe in non multo antequam Longobardi Italiam invaderent, profectus est in Gallias, uti testis est Paulus Diac. loco saepius citato. At Longobardi in Italiam irrupere, ad an. 568, eodem Paulo Diac. teste, lib. II Hist. Long., cap. 33.
 
 
-[0028C] {#pl.88.0028c}
+[28C] {#pl.88.28c}
 27. Haec vero sunt quae Broweri et Pagii sententiam confirmare videntur. Fortunatus quippe erat in Gallia, cum Sigibertus, rex Austrasiae, nupsit Brunichildi, Athanagildi, regis Gothorum in Hispania, filiae, quippe qui iisdem cecinit epithalamium, quod legere est cap. 2, lib. VI. At Sigibertus iniit has nuptias anno quinto regni sui cum an. 561 regnare coepisset, Clotario patre, eodem anno, vita functo, ut testis est Greg. Turon. lib. IV Hist. Franc., c. 21. Quocirca an. 566 erat jam in Gallia Fortunatus, ac fruebatur regis Sigiberti patrocinio et gratia 7 .
 
 
-[0028D] {#pl.88.0028d}
+[28D] {#pl.88.28d}
 28. Praeterea idem Pictavis jam habitabat, cum Gelesuintha, Brunichildis soror, illac pertransiit, Chilperico, fratri Sigiberti, nuptura, de qua idem haec scribit lib. VI, cap. 7. Post aliquas urbes, Pictavas attigit arces, Regali pompa praetereunte viam. Hanc ego nempe novus conspexi praetereuntem, Molliter argenti turre rotante vehi. At hae nuptiae ad annum alterum postea quam Sigibertus duxerat Brunichildem referuntur, cum quidem Fortunatus non ante Pictavum fuisset profectus quam aliquod tempus apud Sigibertum vixisset, ac suum votum, Turonis, ad sepulcrum sancti Mart. exsolvisset ( Paulus loco saepius citato ).
 
 
-[0029A] {#pl.88.0029a}
+[29A] {#pl.88.29a}
 29. Addit Browerus laudari Sigibertum a Fortunato l. II, c. 17, quod is basilicam sancti Medardi, a Clotario coeptam exaedificari, summo studio compleret atque eidem fastigium jam imposuisset. Ipsum enim sanctum Medardum alloquitur poeta ad extremum carminis, hoc modo: En tua templa colit nimio Sigibertus amore, Insistens operi promptus amore tui. Culmina custodi, qui templa in culmine duxit, Protege pro meritis qui tibi templa dedit. At credibile est, inquit, Sigibertum non multo post Clotarii obitum in illud operis incubuisse, de quo patrem tam sollicitum et ejusdem perficiendi studiosum noverat, et quo in loco humari voluerat.
 30. At cl. vir Joan. Josephus Liruti a Browero aliquid et Pagio dissentit, dum vult adventum Fortunati in Gallias ad an. 567, minimum vero ad 566, esse referendum. Neque alienum est hujusce sententiam, quam vel aliis communem esse video, paucis expendere, quae ad eam rem de qua agimus illustrandam luminis aliquid afferre possunt. Ipse igitur dubitat primum utrumne Fortunatus paulo antequam Longobardi Italiam invaderent in Gallias proficisci potuerit. Nam cum, eodem Paulo Diacono teste, Felix socius Fortunati, et quidem (ut ipse existimat) itineris socius, creatus jam Tarvisinus episcopus, Alboino, regi Longobardorum, ad Plavim, ut supra dicebamus, occurrerit, vix fieri potuit ut tam perbrevi spatio Felix iret in Galliam, ac inde in Italiam reverteretur, tum creatus Tarvisinus episcopus Alboino obviam procederet. Quocirca opinatur Paulum in rebus a sua praesertim aetate remotis narrandis saepe minus diligentem, vel hac in re a temporum veritate aberrare potuisse.
 
 
-[0029C] {#pl.88.0029c}
+[29C] {#pl.88.29c}
 31. Sed, ut nihil hic Paulum Diac. purgem et defendam, certe non erat cur laudatus scriptor propter eam causam quam affert de ejusdem diligentia aut fide dubitaret. Nullo quippe ex testimonio aut litterarum monumento constat (quantum equidem assequi potui) Felicem una cum Fortunato in Gallias profectum fuisse: non Paulus Diaconus id affirmat, licet narret utrumque, Felicem ac Fortunatum, eadem oculorum aegritudine afflictos fuisse, et simili modo ex patrocinio D. Martini liberatos; sed potius de Fortunato et ejus voto in Galliam proficiscendi ita loquitur, ut Felicem plane sejungere videatur; non Greg. Turonensis, licet eamdem rem narret quam Paulus Diac., lib. I de Mirac. sancti Mart., c. 15; postremo non Fortunatus ipse id uspiam indicat, licet saepius locus in ejusdem scriptis ac tempus id significandi (si quidem actum contigerat) incidisset. Quinimo, in epistola ad Greg. Tur., lib. I, c. 1, nullum se habuisse itineris sui, quod ex Italia in Galliam contenderat, socium, satis declarat iis verbis: Quid inter haec extensa, viatica consulte dici potuerit, censor ipse mensura, ubi non urgebat vel metus ex judice . . . nec invitabat favor ex comite, etc.
 
 
-[0029D] {#pl.88.0029d}
+[29D] {#pl.88.29d}
 32. Quod vero idem addit, minime credendum esse Felicem, aequalem Fortunato, atque adeo juvenili aetate, iis temporibus creatum fuisse Tarvisinum episcopum, quibus ad illum supremum honoris gradum nonnisi matura jam aetate ascensus pedetentim per omnes honorum gradus patebat, ut nihil dicam de illorum temporum disciplina, quibus saepe virtus magis quam aetas spectabatur, ut pluribus exemplis possem ostendere, ut illud etiam concedam, Felicem plane aequalem Fortunati fuisse, hinc potius evincitur hunc haud ita juvenem in Gallias migrasse, ut is si, ut creditur, anno circiter 530 natus est, annum ageret trigesimum quintum, aut trigesimum sextum, cum in Galliam est profectus.
 
 
-[0030A] {#pl.88.0030a}
+[30A] {#pl.88.30a}
 33. Cur autem iter Fortunati in Galliam ad an. 567 referendum sit, hac ratione potissimum vir clar. ducitur, quod narret Fortunatus se tunc novum Pictavis fuisse, cum illac pertransiit Gelesuintha, Chilperico nuptura. Id vero anno contigit 567, ut supra indicavimus. At statim atque Fortunatus pervenit in Galliam, ad sancti Martini sepulcrum perrexisse dicendus est, inde vero statim Pictavum venisse, qui (ut de ipso scribit Paulus Diac.) postquam Turonis juxta votum proprium advenit, Pictavis pertransiens illic habitavit. Quocirca Fortunatus nonnisi an. 567, aut minimum, an. 566, in Gallias pervenit. Haec ille.
 
 
-[0030B] {#pl.88.0030b}
+[30B] {#pl.88.30b}
 34. Verum non video cur hac Pauli auctoritate moveri vir cl. debeat, qui, ipso teste, in rebus referendis ab aetate sua remotis nonnunquam errore labitur, ut si is in definiendo tempore quo Fortunatus in Galliam profectus circiter est errare potuerit, multo magis in statuendo quandonam Pictavum, ut illic habitaret, concesserit. Sed ut hoc omittamus, cum illud credibile est, Fortunatum non continuo post adventum suum in Galliam Turonis perrexisse, sed temporis spatium aliquod apud Sigibertum regem, Mettis, aut Rhemis (quibus in urbibus sedebant reges Austrasiae) substitisse, quippe cui epithalamium cecinit, et a quo itineris, quod per Galliam erat suscepturus, comitem (ut infra dicetur), et ducem accepit; tum ex illo Pauli testimonio non videtur saltem luculenter ostendi posse Fortunatum statim atque Turonis abscessit Pictavum venisse, cum id solum Paulus asseveret, eumdem, posteaquam Turonis votum suum jam absolverat, Pictavum, itineris causa, accessisse, atque illic habitasse, quin certum statuat tempus quod utrumque interfuerit. Jam vero et illud incertum est, quantum temporis Turonis permanserit, cum erga sancti Martini cineres pietatis ac religionis causa, tum vel Euphronii, episcopi Turon. (cui ipse conjunctissimus fuit), officiis et humanitate detentus. Quanquam quid vel illud prohibet scripsisse Fortunatum se tunc novum fuisse, cum illac Gelesuintha pertransiit, eo spectato tempore quo funebre carmen scribebat in ejus mortem, quae sane aliquanto post accidit? Quod vero magnum his momentum addit, illud est, quod ante annum 567 necessario in Gallia Fortunatus fuit, qui et nuptias Sigiberti cum Brunichilde, an. 566, ut saepius diximus, initas, carmine celebrarit, et cum Nicetio Trevirensi episcopo conjunctus amicitia fuerit, ad quem adhuc superstitem scripsit carmen 11 lib. III. Jam vero Nicetius an. circiter 566 labente obiit, ut conjicit Cointius ad hunc annum, n. 60.
 
 
-[0031A] {#pl.88.0031a}
+[31A] {#pl.88.31a}
 35. Ex his igitur omnibus statuendum videtur iter Fortunati in Galliam in annum 565 conjiciendum esse; certe nec ante annum 564, nec post 566, esse ponendum. Quam autem ipse viam, in Gallias proficiscens, tenuerit, quae loca adierit, satis idem enarrat, scribens ad Greg. Tur., lib. I, cap. 1, his verbis: Praesertim quod ego imperitus de Ravenna progrediens, Padum, Athesim, Brintham, Plavem, Liquentiam, Tiliamentumque tranans, per Alpem Juliam pendulus montanis anfractibus, Dravum Norico, Oenum Breonis, Liccam Bojaria, Danubium Alemannia, Rhenum Germania transiens, ac post Musellam, Mosam, Axonam, et Sequanam, Ligerim et Garomnam, Aquitaniae maxima fluenta, Pyrenaeis occurrens, Julio mense nivosis, pene aut equitando, aut dormitando, conscripserim. Brevius adhuc Paulus Diac. hoc iter Fortunati complectitur, inquiens: Qui sibi (Fortunatus), ut in suis ipse carminibus refert, illuc properanti per fluentilia menti [Forsan, fluenta Tiliamenti] et Rounam, perque Osupum, et per Alpem Juliam, perque Aguntum Castrum, Dravumque, et Byrrum fluvios, et Briones, et Augustam civitatem, quam Virdo et Lech (id est, Vindo et Lychus) fluentant, iter fuisse describit.
 
 
-[0031B] {#pl.88.0031b}
+[31B] {#pl.88.31b}
 36. Ex his igitur perspicuum est eumdem, Ravenna digressum, Patavium, continuato itinere, atque inde Tarvisium, venisse (cum, ut verisimile est, Duplavilim divertisset ad suos invisendos), tum per Alpes Noricas, Germaniam ingressum, hinc in Gallias (quod tunc erat tritum et usitatum in regnum illud iter) trajecisse. Quocirca idem, lib. IV Vitae sancti Martini, libello suo eamdem viam, e Gallia in Italiam proficiscenti, commonstrat his versibus: Si tibi barbaricos conceditur ire per amnes, Ut placide Rhenum transmittere possiset Histrum, Pergis ad Augustam, quam Vindo, Lycusque fluentant, Si vacat ire viam, neque te Bajoarius obstat, Qua vicina sedent Breonum loca, perge per Alpem, Ingrediens rapido qua gurgite volvitur Oenus. Inde Valentini Benedicti templa require, Norica rura petens, ubi Birrus vertitur undis. Per Dravum itur iter, qua se castella supinant. Hic montana sedens in colle superbit Aguntus. Hinc pete rapte vias, ubi Julia panditur Alpes, Altius assurgens, et mons in nubila pergit. Inde Foro Julii de nomine principis exi Per rupes, Osope, tuas, qua labitur undis, Et super instat aquis Reunia Tiliamenti. Hinc Venetum saltus, campestria perge per arva (etc.), Aut Aquileiensem si forte accesseris urbem (etc.), Qua mea Tarvisus residet, si molliter intras, Per Cenetam gradiens, et amicos Duplavenenses (etc.), Si Patavina tibi pateat via pergis ad urbem (etc.); Inde Ravennatum placitam pete dulcius urbem (etc.).
 
 
-[0031D] {#pl.88.0031d}
+[31D] {#pl.88.31d}
 37. Hoc autem itineris, quod per sola plerumque ac deserta loca faciebat Fortunatus, carminibus pangendis, quasi quodam Musarum condimento ac temperatione, solabatur. Id de se profitetur, scribens ad Greg. Turon., lib. I, cap. 1, inquiens: Inter Barbaros, longo tractu, gradiens, aut via fessus, aut crapula, brumali sub frigore, Musa hortante, nescio gelida magis an ebria, novus Orpheus Lyricus silvae voces dabam, silva reddebat. A barbaris etiam et agrestibus hominibus, per quos iter faciebat, invitatus, et hospitio exceptus, eorum saepe in conviviis carmina fundebat, ubi, ait, sola saepe bombicans barbaros leudos harpa relidebat. Atque is hanc in causam refert cur quaedam sua poemata minus eleganter scripta essent, ac minus limata et perpolita. Quid enim, inquit, tibi affabre dictum sit, ubi quis sanus non creditur, nisi secum pariter insanitur, quo gratulari magis est si vivere licet post bibere?
 
 
-[0032A] {#pl.88.0032a}
+[32A] {#pl.88.32a}
 38. Atque in hoc ipso per Germaniam et Galliam itinere cum nobilissimis ac virtute et honore praestantibus viris amicitiam inire, ac eorum sibi gratiam promereri, facile potuit, cum ob vitae innocentiam, ac morum suavitatem, tum ob laudem litterarum et ingenii, in primis vero ex quadam Musarum commendatione, quae vel peregrinos et ignotos homines exteris nationibus probare semper consuevit. Certe quamplurimi occurrunt, de quibus Fortunatus suis in carminibus mentionem facit, qui eumdem per Germaniam hospitio excepisse, et sua amicitia dignum judicasse, et officiis aliis prosecuti esse, videntur: quos inter eminent Lupus et Gogo, principes apud regem Austrasiae dignitate viri, Magnulphus, Lupi frater, Jovinus praefectus, Bodigisilus dux, et alii, quos in Germania se vidisse, et apud eos fuisse diversatum, nonnunquam testatur. Itaque ad Lupum scribens, lib. VII, cap. 8: Cum peregrina (ait) meos tenuit Germania visus, Tu pater, et patriae consuliturus eras. Conserui quoties vestro sermone loquelas, Credidi in ambrosiis me recubare rosis. Idem scribens ad Jovinum, cap. 12, inquit: Non ita rebar ovans, postquam Germania nostros Contulerat visus, ut resiliret amor.
 
 
-[0032C] {#pl.88.0032c}
+[32C] {#pl.88.32c}
 39. Sigismundum quoque et Aregisilum fratres in se liberales ac beneficos iis in locis fuisse testatur, quos propterea non dubitat parentibus suis pro charitate ac beneficentia exaequare. Sic enim ad eosdem scribit, lib. VII, cap. 21: Nomina amicorum mihi dulcis epistola pandit, Hinc, Sigimunde nitens, hinc Aregisle decens. Post Italas terras mittis mihi, Rhene, parentes; Adventu fratrum, non peregrinus ero.
 40. Ex his autem proclive est conjicere eumdem aliquod spatium temporis in Germania et proximis regionibus commoratum fuisse, quoad scilicet clarissimos, quos saepe suis carminibus celebrat, viros invisere et commode adire, et frequentibus officiis eorum in se amicitiam conciliare, posset, tot praeterea urbes et regiones, quarum diligens et accurata in ejusdem poematibus descriptio occurrit, cognosceret ac peragraret.
 
 
-[0032D] {#pl.88.0032d}
+[32D] {#pl.88.32d}
 41. Porro Fortunatum in Gallias venientem excepit is cujus saepe meminimus, Sigibertus, Austrasiae rex, ac omni liberalitate et officio est prosecutus, cum plurimorum, ut credibile est, praestantium dignitate virorum (quos sibi per Germaniam devinxerat) litteris ac testimoniis commendatum, tum ex ingenii doctrinaeque fama satis insignem et cognitum.
 
 
-[0033A] {#pl.88.0033a}
+[33A] {#pl.88.33a}
 42. Cl. vir Joan. Josephus Liruti, quaerens ac secum admirans qua fieri ratione potuerit ut is tot regum ac principum virorum amicitiam inire, atque eorum animos sibi devincire potuerit, arbitratur eam qua erat praeditus generis ac stirpis nobilitatem in causa fuisse cur ad principum atque regum amicitias facilis eidem aditus patere potuerit. Qua in re ut vel ipse aperiam quod sentio, plane difficile mihi videtur hominem qui humili, nec satis celebri in loco (Duplavili dico), paternam sedem ac domum, quin, ut ipse de se profitetur, majorum originem haberet, nullum publicum gessisset magistratum, nullum certum honoris ac dignitatis insigne fuisset adeptus (ut superius declaravimus), tam claram et gloriosam generis nobilitatem nancisci potuisse, qua non solum in Italia, sed etiam in Germania extremaque Gallia inclaresceret, praesertim cum turbulentis adeo temporibus, quibus jam bellis ac seditionibus omnia miscebantur, vel nobiliorum virorum generi, nisi quorum opera in bellis administrandis aut gerenda domi rep. praestitisset, tenebrae offundi facile potuissent. Malim itaque cum Hincmaro sentire, qui, in praef. ad Vitam sancti Remigii scribit de Fortunato, quod a multis potentibus et honorabilibus viris in his Gallicis et Belgicis regionibus per diversa loca tunc vitae, ac scientiae suae merito invitabatur.
 
 
-[0033B] {#pl.88.0033b}
+[33B] {#pl.88.33b}
 43. Quoniam vero magna et praecipua Sigiberti in eumdem humanitatis ac beneficentiae officia exstitere, de ipsoque et fuit, et erit saepius sermo, haud alienum sit de eodem ejusque regno, nec non regia stirpe ac cognatione, aliquid hoc loco dicere. Is itaque filius fuit Clotarii I, Francorum regis, omnium sua aetate potentissimi, qui post Clodovei patris obitum regnare coeperat, paterno regno aequas in partes diviso cum tribus fratribus (Greg. Turon., l. III Hist. Franc., c. 1) ; quibus vita functis, universum sibi Francorum imperium, partim haereditate, partim armis ac potentia, vindicaverat. Ipse vero Clotarius moriens quatuor post se filios reliquit, Charibertum, Guntramnum, Chilpericum, Sigibertum, qui regnum inter se, jacta sorte, diviserunt, ac Sigiberto (ut verbis utar Gregorii, l. IV Hist. Franc., c. 22) regnum Theuderici (Clotarii fratris) obtigit, sedemque habere Rhemensem. Porro regum Austrasiae, qui Rhemis sedebant, imperium vel in Germaniam longe procurrebat; de quo lege Fort., lib. VI, c. 2, et Ruin., in notis ad Greg. Tur., l. IV Hist., c. 22.
 
 
-[0033D] {#pl.88.0033d}
+[33D] {#pl.88.33d}
 44. Interea Sigibertus, cum fratres suos reges vidisset infima et servili conditione mulieribus nupsisse, oblitos generis ac dignitatis suae, regio ipse animo et consilio uxorem regali e stirpe ducendam censuit. Quam ad rem legatos misit in Hispaniam, qui Brunichildem, Athanagildi regis in Hispania filiam, sibi peterent ad nuptias, puellam cum forma corporis, tum industria et morum honestate, consilii prudentia ac sermonis suavitate, praestantem. Quam cum impetrasset, eidem nupsit regia pompa et apparatu, totiusque regni cum summa laetitia ac gratulatione (Greg. Tur., l. IV, c. 27) . Hisce nuptiis epithalamium cecinit Fortunatus, de quo supra, n. 34, locuti sumus; idemque scribens ad Gogonem, rem recens gestam declarat his verbis: Nuper ab Hispanis per multa pericula terris, Egregio regi gaudia summa vehis.
 
 
-[0034A] {#pl.88.0034a}
+[34A] {#pl.88.34a}
 45. Chilpericus, Sigiberti frater, ejus nuptias aemulatus, misit et ipse in Hispaniam qui Gelesuintham, Brunichildis sororem, sibi peterent, cui nuberet, quam anno fere post quam Sigibertus Brunichildem sibi copulaverat duxit uxorem, Fredegunde, cujus amoribus tenebatur, infimi generis ac servili ex conditione muliere rejecta. At non multo post, cum Gelesuintha, Chilperici perfidia offensa, reditum in Hispaniam pararet, ejus jussu, dum in lectulo cubaret, interfecta est; atque paucos post dies Chilpericus Fredegundem recepit, cujus deinde fraude et insidiis cum Sigibertus, tum Chilpericus ipse, occisi sunt. Gelesuintham, pertranseuntem Pictavis, vidit Fortunatus, cum adhuc ea in urbe novus esset, et ejus funus acerbissimum lugubri carmine expressit, quod legere est l. VI, c. 7.
 
 
-[0034B] {#pl.88.0034b}
+[34B] {#pl.88.34b}
 46. Sigibertus itaque (ut ad id unde defleximus revertamur) nobilissimus iis temporibus, ac prudentissimus rex (cujus virtutes passim celebrant Fortunatus et Greg. Tur., aliique plures) eumdem Fortunatum, in Galliam venientem, perhonorifice excepit, atque illi Sigoaldum comitem pro socio ac duce itinerum quae per Galliam agenda ipsi fuerant dedit, quo scilicet operam suam, et assiduitatem, et tutelam eidem, sive Turonos adeunti, sive urbes alias, ac regiones Galliae peragranti, praestaret. Hoc ex ipso novimus Fortunato, qui, l. X, c. 20, ad Sigoaldum scribit his verbis: Finibus Italiae cum primum ad regna venirem, Te mihi constituit rex Sigibertus opem, Tutior ut graderer, tecum comitando, viator, Atque pararetur hinc equus, inde cibus. Implesti officium (etc.) . . . . .
 
 
-[0034C] {#pl.88.0034c}
+[34C] {#pl.88.34c}
 47. Eumdem vero Turonis confestim, cum per regem Sigibertum licuit, ad sancti Martini sepulcrum venerandum perrexisse, credendum est, ut quem Ravennae tam praeclare de se meritum noverat, cujusque causa in Galliam advenerat, ejus cineres praesens coleret, ac votum suum exsolveret. Praeerat tunc temporis Ecclesiae Turonensi 8 Euphronius, nepos sancti Greg., episcopi Lingonensis, vir cum genere nobilissimus, tum sanctitate clarissimus, quem deinceps Fortunato singulari benevolentia et amicitiae necessitudine fuisse cunjunctum, testantur hujusce ad illum scriptae epistolae, l. III, c. 1 et 2. Eumdem itaque tunc convenisse Fortunatus, et ejus amicitiae fundamenta quaedam jecisse, quae postea, mutuis officiis culta et aucta, eo pervenit, ut ipse illum parentis in loco haberet, dicendus est.
 
 
-[0034D] {#pl.88.0034d}
+[34D] {#pl.88.34d}
 48. Interea Turonis digressus, cum, itineris causa, Pictavum venisset, ea in urbe domicilium suum ac sedem constituit. Id cum ex Pauli Diaconi testimonio discimus, tum ipse Fortunatus de se profitetur, l. VIII, c. 1, sic scribens: Fortunatus ego hinc humili prece, voce saluto: Italiae genitum Gallica rura tenent. Pictavis residens, qua sanctus Hilarius olim Natus in urbe fuit, notus in orbe Pater. Quinimo id deinceps promeruit, ut illius Urbis clero, quamvis advena, ascriberetur, ac sacerdotio initiaretur, quod sane magno est illius virtutis ac vitae integritatis et innocentiae argumento. Quo vero anno Pictaviensis Ecclesiae presbyter factus sit, haud ita facile est statuere. Paulus Diaconus, dum narrat de eodem quod novissime in eadem civitate (scilicet Pictavis) primum presbyter, deinde episcopus ordinatus sit, videtur ad extremum ejus aetatis tempus id factum referre. At cum Greg. Turon. Fortunatum suis in libris presbyterum passim appellet, aliter videtur judicandum. Nam l. I de Mirac. sancti Martini, c. 13, eumdem aperte conservum suum, Fortunatum presbyterum vocat. At Gregor. Turon. libros de Mirac. sancti Martini conscripserat, antequam Fortunatus suos illos IV de Vita sancti Martini versibus exararet, cum in epistola illis praefixa scribat Gregorio, ut, cum jussisset opus illud quod ipse Gregorius de virtutibus sancti Martini explicuerat versibus exprimi, sibi illud transmitteret, quod carmine complecteretur. Jam vero Fortunatus elucubravit libros IV de Vita sancti Martini, sancto Germano, Parisiensi antistite, adhuc superstite, qui an. 576 supremum diem obiit, uti adnotavimus ad lib. IV Vit. sancti Martini, pag. 470. Ex quibus conficitur jam ex illo tempore Fortunatum presbyterum fuisse. Quin ut hac in re quod sentio proferam, videtur mihi Fortunatus jam tunc clericus fuisse, cum ab Italia est profectus; idque ex eo conjicio, quod ab ejus coaevo Greg. Tur. Presbyter Italicus passim nominetur, quem titulum vel ejus opera prae se ferunt.
 
 
-[0035C] {#pl.88.0035c}
+[35C] {#pl.88.35c}
 49. Multo vero difficilius est statuere quonam tempore idem ipse hospitio usus fuerit Agricolae, seu Agroeculae, episcopi Cabillonensis, sive, ut verisimilius videtur, Nivernensis, sicut adnotavimus ad cap. 24 lib. III Op. Fort. Is enim scribens ad eumdem, non solum se cum illo vixisse prae se fert, sed etiam ab optimo ejusdem parente doctum, institutum ac pastum fuisse, testatur hisce versibus: Cum mea terra manu meruit genitoris arari, Reddatur nati vomere culta sui. Nam pater, affectu dulci, memorabilis orbi, Me vobiscum uno fovit amore duos. Corde parens, pastu nutrix, bonus ore magister, Dilexit, coluit, rexit, honesta dedit. Ille pio studio sulcata novalia sevit; Quod Pater effudit, hoc mihi semen ale. Hoc itaque hospitio usum crediderim Fortunatum antequam Radegundi (de qua mox erit sermo) et ejus negotiis conficiendis se penitus daret, a qua deinde haud diutius videtur abfuisse.
 
 
-[0035D] {#pl.88.0035d}
+[35D] {#pl.88.35d}
 50. Illud vero hoc loci quaeri solet, quibusnam de causis Fortunatus, posteaquam votum suum Turonis exsolverat (quae praecipua fuerat causa ex Italia in Galliam veniendi), adhuc substiterit in Gallia, nec ad suos remearit. P. Browerus, cap. 2 de Vita Fortunati, ejus rei causam refert in bellicos tumultus quibus Italia Longobardorum armis tunc maxime afflicta est. Quo sane tempore Tarvisium, Fortunati patria, et propinquae regiones, positae in ipsius Germaniae ore ac faucibus, hostilibus excursionibus et injuriis in primis patuere. Is interea sibi in Gallia subsidendum duxit, donec, pace et tranquillitate Italiae reddita, tuto paternam ad regionem atque domum remigrare posset. Sane haud ipse aequo animo in Gallia commorabatur, nec propterea videtur ex animi proposito alienam regionem patriae ac suis anteposuisse, qui scribens ad Lupum, lib. VII, cap. 9, haec de se loquitur: Exsul ab Italia nono, puto, volvor in anno, Littoris Oceani contiguante salo. Tempora tot fugiunt, et adhuc per scripta parentum Nullus ab exclusis me recreavit apex. Adhuc vero miserabilius suum ab Italia digressum lamentatur lib. VI, cap 10, his verbis? Tristius erro nimis, patriis vagus exsul ab oris, Quam sit Apolloniis naufragus hospes aquis.
 
 
-[0036B] {#pl.88.0036b}
+[36B] {#pl.88.36b}
 51. Neque altera praetereunda causa est ob quam is in Gallia permanserit, nec ad suos amplius reversus sit. Hanc autem ipse nobis declarat lib. VIII, cap. 1, inquiens: Martinum cupiens, voto Radegundis adhaesi, Quam genuit coelo terra Toringa sacro. id est, cum eo consilio in Galliam venisset, quo sancti Martini sepulcrum inviseret, ac suae erga illum pietati satisfaceret, Radegundis, piissimae feminae, precibus ac votis retentus est, quominus in Italiam reverteretur; ac inde factum ut in Gallia reliquum vitae suae spatium traduceret.
 
 
-[0036C] {#pl.88.0036c}
+[36C] {#pl.88.36c}
 52. Quoniam vero de Radegunde mentio est facta, cujus maxime opera id praestitum fuit, ut Fortunatus in Gallia remaneret, quemque illa coluit semper, atque omnibus liberalitatis et benevolentiae officiis est prosecuta, haud erit alienum de regio ejus genere ac fortuna, nec non de egregia virtute ac sanctimonia, nonnulla dicere, e quibus ad Vitam Fortunati et pleraque ejus poemata illustranda plurimum lucis addi possit. Fuit itaque Radegundis Bertharii, regis Thuringorum, filia, quem cum Hermenefridus, germanus ejusdem frater, oppressisset, Radegundis, adhuc puella, patre orba, patrui in tutela relicta est (Greg. Turon. III Hist. Franc., c. 4) . Postea vero Hermenefrido ipso a Francorum regibus Clotario et Theodorico superato et devicto, eadem in Galliam adducta captiva est; de qua cum Theodoricum inter ac Clotarium contentio fuisset exorta, utri uxor obtingeret, vicit Clotarius, ac eidem, statim atque per aetatem puellae licuit, nupsit, cum eam interea regia in villa educandam ac nutriendam custodibus tradidisset (Fort., n. 2 Vitae Rad.) . Verum regales nuptiae deliciaeque aulae potentissimae illud pietatis ac religionis studium quod in puellula jam eluxerat, solita suis manibus imam altarium partem tergere, et puerorum choros, divinas laudes celebrantium, ducere, nihil imminuerunt, sed potius illustrarunt, ut jam diceretur Clotario a suis aulicis habere eum potius jugalem monacham quam reginam, unde erat in illam nonnunquam asperior. Interea vero Radegundis frater, injuste a Clotario occiditur, ex aulicorum fraude ac perfidia. Hoc illa tempus et occasionem nacta, sibi a Clotario recedendum censuit, ac monasticam vitam, cujus studio in primis tenebatur, cogitavit amplecti. Itaque ad beatum Medardum, Noviomensem antistitem, directa a rege conjuge, cum venisset, ab eodem coepit contendere, ut sese, mutata veste, Domino consecraret. Quod ille primo recusans, veritus ne Clotarii indignationem in semet excitaret, postremo cessit precibus, ac velum ejus capiti imposuit, quo eam sanctimonialem declararet. Illa autem inde digressa Turonis ad basilicam sancti Martini venit, tum Suedas accessit, villam agri Pictaviensis, atque illic, monasterio exstructo, ad extremum usque vitae diem sanctissime vixit (Fort., ibid., c. 12) . De qua uti scribit Greg. Tur., lib. III Hist. Franc., cap. 7: Mutata veste, monasterium sibi infra Pictaviensem urbem construxit; quae orationibus, jejuniis, vigilis atque eleemosynis, praedita, in tantum emicuit, ut magna in populis haberetur.
 
 
-[0037B] {#pl.88.0037b}
+[37B] {#pl.88.37b}
 53. In hoc autem Pictaviensi monasterio Agnetem, virginem singulari pietate ac virtute praestantem, quam olim ancillam habuerat, et quam a prima aetate loco filiae (ut ipsius Radegundis verbis utar) coluerat, et educaverat, abbatissam constituit, ac se post Deum ejus ordinationi regulariter obedituram commisit. Id enim de se ipsa fatetur, apud Greg. Tur., lib. IX, cap. 42. Quocirca canit de illa Fortunatus, lib. VIII, cap. 1: Regia lactineo commutans pallia cultu, Vilior ancillae vestis amata tegit. Splendida serraco quondam subvecta superbo, Nunc ferit obsequio planta modesta lutum. Quae prius insertis onerata est dextra smaragdis, Servit inops famulis, sedulitate, suis. Aulae celsa regens quondam, modo jussa ministrat, Quae dominando prius, nunc famulando placet. Idem scribens ad Agnetem, lib. VIII, cap. 4, sic eam alloquitur: Sed tibi prae reliquis Mater pia charior instat, Eligit excelso consociare choro. Res probat ipsa tamen, quoniam quae filia constas, Te matrem votis optat habere suam; Quamque suis genibus charam nutrivit alumnam, Praeficit ecce suo constituenda loco. Et quae te semper baculi moderamine rexit, Prompta sub imperio vult magis esse tuo.
 
 
-[0037D] {#pl.88.0037d}
+[37D] {#pl.88.37d}
 54. Summa vero Radegundi facultas et opportunitas fuit, pro regia ejusdem cognatione ac genere, illud suum Pictaviense monasterium pretiosis muneribus ditare, inter quae ea praecipue numerantur quae ipsa a Justino imper., anno circiter 569, missa ad eumdem legatione, impetravit, plurimum conferente ad eam rem Sigiberti opera et gratia. Scilicet, ut de ipsa scribit Baudonivia in ejus Vita, num. 8: Quod sua vota poscebant obtinuit, ut beatum lignum crucis Domini, auro et gemmis ornatum, et multas sanctorum reliquias, quas Oriens retinebat, uno residens loco, se habere gloriata est. Ad petitionem sanctae misit imper. legatarios cum Evangeliis auro et gemmis ornatis.
 
 
-[0038A] {#pl.88.0038a}
+[38A] {#pl.88.38a}
 55. Haec autem occasio fuit Fortunato ut hymnos nonnullos et poemata alia elucubraret in honorem sanctae crucis, quae inter celeberrimum illud est quod incipit Vexilla Regis prodeunt, Ecclesiae ipsius usu jampridem consecratum. Idem praeterea scripsit prolixum poema, quo, Radegundis nomine, gratias agit Justino et Sophiae Augg. pro missis ad se pretiosissimis muneribus, quibus totum Occidentem illustratum et ornatum fuisse affirmat.
 56. Quae vero et quanta Fortunatum inter et Radegundem Agnetemque interesset summae pietatis, benevolentiae, charitatis, necessitudo, eaque ab omni aliena petulantiae suspicione ac periculo, ipse nobis Fortunatus testis sit, lib. XI, cap. 6, scribens ad Agnetem hisce versibus: Mater honore mihi, soror autem dulcis amore, Quam pietate, fide, pectore, corde colo, Coelesti affectu, non crimine corporis ullo, Non caro, sed hoc quod Spiritus optat, amo. Testis adest Christus, Petro Pauloque ministris, Cumque piis sociis sancta Maria videt, Te mihi non aliis oculis animoque fuisse, Quam soror ex utero tu, Titiana, fores, Ac si uno partu mater Radegundis utrosque Visceribus castis progenuisset, eram.
 
 
-[0038B] {#pl.88.0038b}
+[38B] {#pl.88.38b}
 57. Suam vero praecipuam charitatem in Radegundem declarat lib. XI, cap. 2, his versibus, quibus, cum illa se includeret (ut infra dicentur), suum in ipsam desiderium exprimit, inquiens: Quo sine me mea lux oculis errantibus abdit, Nec patitur visu se reserare meo? Omnia conspicio simul aethera, flumina, terram; Cum te non video, sunt mihi cuncta parum. Quamvis sit coelum, nebula fugiente, serenum, Te celante, mihi stat sine sole dies.
 
 
-[0038C] {#pl.88.0038c}
+[38C] {#pl.88.38c}
 58. Harum vero in se munificentiam ac liberalitatem suis saepe carminibus celebrat, quibus, pro missis munusculis, iisdem gratias agit; quod quam crebro fieret, satis indicant haec ejus verba, quibus ad Agnetem scribit, lib. XI, cap. 9: Portitor ad tantos missus non sufficit unus, Lassarunt toties qui rediere pedes. Singula nec refero, quia me tua munera vincunt (etc.). Idem se pluries convivio ab eisdem exceptum ac laute pastum fuisse significat, ac inter caetera, lib. XI, cap. 11, prandium commemorat, ac describit, quod sibi ab Agnete instructum, ac variis floribus et frondibus, ad speciem horti viridantis, pictum et ornatum fuerat, ex quibus illarum erga Fortunatum diligentia ac sedulitas perspici potest.
 
 
-[0038D] {#pl.88.0038d}
+[38D] {#pl.88.38d}
 59. Haec vero inter illos mutua charitas et necessitudo monet ut quaeramus quo officio maxime, seu munere, apud religiosissimas feminas Fortunatus fungeretur. Sed ante quaedam notanda sunt. Ac primum illud animadverto, singulare semper Radegundis studium in his colendis et audiendis exstitisse, a quibus ad pietatem ac religionem institui poterat: quae, ut scribit Fortunatus in ejus Vita, num. 8: Ad ejus opinionem si quis servorum Dei visus fuisset, vel per se, vel vocatus, occurrere, videres illam coelelestem habere laetitiam . . . sequenti die curam domus committens creditariis, ipsa se totam occupabat juxta viri justi verba circa salutis instituta, et circa adipiscendae vitae coelestis commercia retentebatur per dies. Atque haec de Radegunde, dum ea in regia aula adhuc viveret.
 
 
-[0039A] {#pl.88.0039a}
+[39A] {#pl.88.39a}
 60. Deinde multa jam erant Pictaviensis monasterii sanctimonialibus negotia gerenda, sive quae ad privatas earum curas et officia spectarent, sive quae ad totius monasterii rem ac statum pertinerent, quibus in procurandis alterius qui extra monasterii septa viveret diligentia desiderabatur ac fides. Ita, quo unum aut alterum exemplum proferam, exstat apud Gregor. Tur., lib. IX Histor. Franc., cap. 42, exemplar epistolae quam Radegundis mittit ad episcopos Galliae, quo illorum patrocinium et auctoritatem adversus eos qui monasterii Pictaviensis jura vel bona laedere voluissent aliquid impetraret. Item, cap. 39, legitur quoddam rescriptum episcoporum ad Radegundem, in quo moniales illae feriuntur anathemate, quae unquam e monasterio egredi aut nubere voluissent. Haec itaque, et id genus alia, saepe cum episcopis, aut regibus, et aliis principibus viris, communicanda, et per ipsos interdum transigenda, aliquem, praestantem consilio solertiaque virum requirebant, qui eadem gereret ac procuraret.
 
 
-[0039B] {#pl.88.0039b}
+[39B] {#pl.88.39b}
 61. Quae cum ita sint, illud mihi videor primo affirmare posse Radegundem et Agnetem totius vitae moderatorem ac praeceptorem Fortunatum habuisse, cujus judicio atque consilio cum in rebus suis privatis dirigendis, tum monasterii totius disciplina temperanda uterentur. Quod sane et tantae necessitudini, quantam inter ipsum et illas interfuisse ostendimus, consentaneum videtur, et Fortunati religioni, doctrinae, prudentiae; idque Radegundis illa vota fuisse facile dixerim, quibus Venantius ipse se adhaesisse fatetur, quominus ad suos in Italiam regrederetur. Atque etiam adsunt indicia aliqua ex scriptis Fortunati quae hoc ipsum confirment. Ita lib. XI, cap. 4, auctor est Radegundi ut ad stomachum corroborandum ac recreandum vini aliquid sumeret, proferens Apostoli exemplum et auctoritatem, Timotheo ad ipsum suadentis. Item, cap. 7, ad Agnetem scribens, rogat ut quod ipse obsequium seu famulatum absens Radegundi impendere non poterat, pro se ipsa praestaret. Idem, cap. 8, gratias agit Agneti quod monialibus epulum; rogatu suo, indulsisset, et optat ad extremum, quo Agnes et Radegundis diu essent superstites, quo earum freno, seu auctoritate, Pictaviensis monasterii status, sive disciplina, diu floreret ac staret incolumis. Postremo, lib. VIII, cap. 17, scribens ad Gregor. Turon., cum grave scandalum ad dissidium, post obitum sanctae Radegundis, in eodem Pictaviensi monasterio excitatum fuisset, eidem causam abbatissae commendat his verbis: Memor sis commendationis beatae domnae meae filiae, vel jam matris vestrae, domnae Radegundae, pro loci sui, vel personae, totiusque regulae, stabilitate quod petiit, et verborum vel viscerum supplicatione commisit, ita praecipiatis infatigabiliter laborare, qualiter ipse vobis in retributione sempiterna restituat, qui providet auxilium indigentibus. Quibus ex verbis potest intelligi quo in loco is esset apud Radegundem, et Agnetem, et quae iisdem officia praestaret.
 
 
-[0040A] {#pl.88.0040a}
+[40A] {#pl.88.40a}
 62. Atque etiam ex itineribus tam frequentibus quae Fortunatum per Galliam Germaniamque habuisse comperimus, conjicere licet plura ad monasterium Pictaviense spectantia negotia per ipsum solita transigi. Ita lib. XI, cap. 27 et 28, scribens ad Agnetem et Radegundem, sua quaedam itinera enarrat, quorum in altero diu procella jactatus fuerat, unde in grave vitae amittendae discrimen venerat; in altero vero hiemale frigus ac pruinas se perpessum fuisse describit, cum nive et glacie late omnia tenerentur. Atque ipse indicat quaedam habuisse quae praesens cum illis conferret, nec tum epistolae committeret, iis verbis: Post referenda simul murmura corde tego.
 
 
-[0040B] {#pl.88.0040b}
+[40B] {#pl.88.40b}
 Item lib. VI, cap. 10, cum Mettin accessisset, narrat lintrem quo vehebatur a regio coquo sibi fuisse abductum; cumque venisset Nauciacum, vel Nasium, a Sigiberto rege perliberaliter exceptum, necnon ab ejus ministris Papulo et Gogone, cum lintrem, tum caeteras copias ad iter suum prosequendum necessarias, refert se accepisse. Idem, lib. X, cap. 10, iter suum, aliud quod circa Rhenum et Mosellam confecerat, describit cum quidem regiae domui, id est, Childeberto et ejus matri Brunichildi obvius factus, et ab ipsis retentus, et exceptus perhumaniter, eosdem deinde, regia pompa et apparatu iter facientes, fuisset prosecutus. Haud inverisimile itaque est Fortunatum isthaec loca, non tam solatii sui causa, aut privati negotii, adiisse, sed ut earum voluntati ac sollicitudini, quibus se et operam suam addixerat, satisfaceret.
 
 
-[0040C] {#pl.88.0040c}
+[40C] {#pl.88.40c}
 63. Ex hisce autem itineribus (quaecunque tandem eorum suscipiendorum causa et ratio fuerit) per magnam ipse nactus opportunitatem est percelebres Galliae ac Germaniae episcopos adeundi, et cognoscendi quibuscum amicissima benevolentia conjunctus fuisse ex ejusdem carminibus passim deprehenditur. Atque ut ex iis nonnullos commemorem, quorum ex amicitia et consuetudine non vulgaris commendatio innocentiae ac virtutis Fortunati sumi potest, sanctus Germanus, episcopus Parisiensis, propensissima in eumdem voluntate ac benevolentia exstitit, ut constat inter caetera ex lib. VIII, cap. 2, Op. Fortunati, qui cum ad eumdem proficisci vellet, et a Radegunde retineretur, haec inquit: Me vocat inde pater, radians Germanus in orbe, Hinc retinet mater, me vocat inde pater. Dulcis uterque mihi, voto amplectente cohaesit; Plenus amore Dei, dulcis uterque mihi.
 
 
-[0040D] {#pl.88.0040d}
+[40D] {#pl.88.40d}
 Hic ille fuit Germanus a quo Agnes, Pictaviensis monasterii abbatissa, consecrata est, ut constat ex testimonio Radegundis apud Gregor. Turon., lib. IX, cap. 42, ex quo intelligi potest magnam inde necessitudinis ac benevolentiae causam vel cum Fortunato interfuisse.
 64. Felici etiam, episcopo Namnetensi, viro cum nobilitate generis, tum virtute animi conspicuo, acceptus in primis ac jucundus fuit: idque indicant scripta ad illum Fortunati carmina, et illius ad hunc litterae quas legere est l. III, cap. 4, 5 et seq. Idem apud Leontium, episcopum Burdigalensem, et Placidinam, ejus olim uxorem, mulierem ex imperatoria familia, in primis vero singularis pietatis laude praestantem, non infimum locum tenuit benevolentiae et gratiae, ut aperte testantur carm. 15, 16 et 17, l. I. Libro vero IV, cap. 10, exstat poema, quod ipse scripsit in funus ejusdem Leontii, in quo ipsius generis nobilitati, ac virtuti, et in gregem suum sedulitati, tum apud reges auctoritati et gratiae refert egregium testimonium.
 
 
-[0041A] {#pl.88.0041a}
+[41A] {#pl.88.41a}
 65. Quid vero de Euphronio dicam, antistite Turonensi? quid de Nicetio, episcopo Trevirensi, aut, qui illum excepit, Magnerico? ad quos singulos exstant scriptae Fortunati epistolae, seu carmina, l. III, capp. 1, 2, 3, 11, 12 et 13. Nec vero praetereundus sanctus Martinus, Galliciae episcopus, ille qui Suevos, Galliciae incolas, a paterna superstitione ad Christianam religionem amplectendam convertit, ad quem item Fortunatus epistolam scripsit, plenam amicissimi desiderii, et poema, in quo ejusdem virtutes, et erga gregem suum merita commendat. Habes illa l. V, c. 1 et 2.
 
 
-[0041B] {#pl.88.0041b}
+[41B] {#pl.88.41b}
 66. Addendus his Avitus, episcopus Arvernensis, a quo Gregor. Turon. ad studium divinarum rerum se excitatum fuisse ac provocatum commemorat in libro de Vitis Patrum, cap. 2. Is igitur in primis dilexit Fortunatum, uti jam conjuncta utrique cum Gregorio necessitudo efflagitare videbatur. Porro cum Avitus, sacro Pentecostes die, plusquam quingentos Hebraeos ad Christum convertisset, hoc ejus factum, prolixo carmine, prosecutus est Fortunatus, Gregorii hortatu.
 
 
-[0041C] {#pl.88.0041c}
+[41C] {#pl.88.41c}
 67. Sed ne singulos commemorem, qui Fortunatum benevolentia et officiis humanitatis complexi fuisse deprehenduntur, sit unus pro omnibus is, de quo supra mentionem fecimus, Gregorius, Turonensis antistes, vir cum sede ac loco, tum pietate ac doctrina clarissimus. Quam vero ipse diligeret Fortunatum, ac quanta inter utrosque amicitia ac familiaritas intercederet, tam multae et crebrae ad illum scriptae hujusce litterae seu carmina declarant in quibus is haud secus quam in parentem se affectum esse ostendit, ac vicissim illius praecipuum erga se studium et benevolentiam contestatur. Cum autem, regionum intervallo sejunctus, minus quam vellet ipsi adesse et ejus praesentia frui posset, desiderium suum litterarum frequentia compensabat. Ut enim ipse de se profitetur, l. V, c. 14, scribens ad eumdem Gregorium: Jugiter opto libens, sacer amplectende Gregori, Cernere vos oculis, quaerere litterulis. Dulce videre mihi, ac si desit copia cerni, Spes erit oranti vel dare verba Patri.
 
 
-[0041D] {#pl.88.0041d}
+[41D] {#pl.88.41d}
 68. Hujus suasu plura scripsit aut edidit Fortunatus, quae, nisi ejus hortatus et impulsus accessisset, fortasse perpetuis in tenebris ac oblivione posteritatis jacuissent. Quanti vero Gregorius faceret scripta Fortunati, ac quanti interesse arbitraretur eadem publicam in lucem proferri, inde intelligi potest, quod non leviter cum ipso agendo, sed obtestando et adjurando ab eo contenderit, quo carmina sua et alia Opuscula in unum volumen colligata evulgaret. Id ex ipsius Fortunati testimonio discimus, ita scribentis ad Greg., lib. I, cap. 1: Unde, vir apostolice, praedicande papa Gregori, quia viriliter flagitas ut quaedam ex opusculis imperitiae meae tibi transferenda proferrem, mearum nugarum admiror te amore seduci; ac rursus: Sed quoniam humilem impulsum, alacriter acrius renitentem, sub testificatione divini mysterii, et splendore virtutum beatissimi Martini, conjurans, hortaris sedulo ut contra pudorem meum deducar in publicum, etc. Libro vero V, cap. 5, se item ab eo ad scribendum incitatum scribit iis verbis: Instigas, Pater optime, seria curiositate, sincera tamen dulcedine, carmine elinguem proloqui, et currere pinguem versu pedestri. Eadem fere scribit, l. IX, c. 6.
 
 
-[0042B] {#pl.88.0042b}
+[42B] {#pl.88.42b}
 69. Atque haec inter carmina quae tunc edidit Fortunatus plura sunt quae ad Gregorium ipsum scripta fuerunt, atque ejus virtutum laudem et commendationem complectuntur. Ac inter caetera illud eminet in primis, quod exstat lib. V, cap. 3, scriptum ad cives Turonenses, quo iisdem Venantius gratulatur, quod Gregorius Ecclesiae illius episcopus creatus fuisset, ac bona iis omnia ex pontificis sui adventu ac praesentia ominatur.
 70. Qua vero in se munificentia ac liberalitate idem Gregorius esset, passim suis in carminibus declarat, atque ut de caeteris taceam, lib. VIII, cap. 25, memorat sibi ab illo agellum praestitum fuisse ad alimoniam ac caeteros sumptus, in quo munificentiam ejusdem confert cum liberalitate sancti Martini, cum hic de parte chlamydis suae nudum et egentem contexit, his versibus: Munifici reparans Martini gesta, Gregori, Texit ut ille habitu, nos alis ipse cibo. Ut chlamydem ille prius, sic tu partiris agellum; Ille tegendo potens, tuque fovendo decens. Cujus quidem agelli situm et amoenitatem describens, c. 24 ejusdem libri, haec ait: In qua sorte loci facta est collatio doni, Qua Vigenna procax littore frangit aquas. Lapsibus et tumidis dum fertur nauta carinis; Jugera culta videt, quando celeuma canit.
 
 
-[0042D] {#pl.88.0042d}
+[42D] {#pl.88.42d}
 71. Ejusdem vero in se collata munera ac beneficia summatim complectens, l. VIII, c. 23, eorum magnitudinem ac numerum exprimit, inquiens: Gurgitis in morem si lingua fluenta rigaret, Turbine torrentis vel raperetur aquis, Ad tua praecipue praeconia summa, Gregori, Dum non explerem flumine, gutta forem. Munificumque Patrem aequaret nec Musa Maronis, Fers bona quanta mihi, quis valet ore loqui!
 72. Quid autem reliquos enumerem quos sui amicos ac patronos habuit in Gallis Fortunatus? Reges dico ac principes viros, quibus tam acceptum atque omni tempore jucundum et charum eumdem fuisse, permagnum, meo quidem judicio, cum ingenii ejus et doctrinae, tum vitae integritatis, atque etiam cujusdam in familiari consuetudine urbanitatis ac festivitatis, est testimonium. Supra jam diximus quam is Sigiberto, regi Austrasiae, gratus esset et jucundus: cui addendi ejusdem fratres, Charibertus, Guntramnus, Chilpericus, et Sigiberti filius (qui postea Austrasiae regnum tenuit), Childebertus, cum reginis suis Brunichilde, Gelesuintha, Fredegunde, ac regiis familiis, apud quos Fortunatum in honore ac pretio fuisse, tot de his atque ad ipsos scripta poemata passim testantur.
 
 
-[0043A] {#pl.88.0043a}
+[43A] {#pl.88.43a}
 73. Jam vero praeter Gogonem, Lupum, Magnulphum, Jovinum, et alios de quibus supra mentionem feci, Mummulenus etiam, vir illis temporibus dignitate praestans, et inter suos nobilissimus, amicissimus Fortunati fuit. Hic illum egregie laudat l. VII, c. 14, ac l. IX, c. 2, scribit ad eumdem consolatoriam epistolam pro morte puellae filiae. Item Papulus, vir apud Sigibertum potentissimus, Berulfus, Condo, Gundoarius, Boso, Galactorius, Chrodinus, Mummolus, et alii cum virtute ac dignitate praecellentes viri, tum apud reges suos honorati et gratiosi, praecipua benevolentia eumdem prosecuti deprehenduntur. Quod autem ad ejus commendationem, meo quidem judicio, valere plurimum debet, illud est, quod cum illorum quos nominavi plerique varia fortuna usi interdum sint, ac nonnulli vel in reges ipsos conspiraverint, aut ab iisdem defecerint, alii gravibus de causis suspecti et offensi locum suum et gradum amiserint, et exsilio aut morte multati miserrime interierint, unus pene Fortunatus, nulla unquam de causa accersitus aut suspectus legitur fuisse, nec eorum quos amicissimos et conjunctissimos habebat calamitas illi qua apud Reges fruebatur gratiae offecit aliquando: quod magno indicio est ita eumdem nobilissimorum virorum amicitias coluisse, ut idem alienis a persona sua et gradu negotiis sese non immisceret, atque, ab omni partium studio alienus, quod suum erat opus persequeretur, pacis atque otii amicus.
 
 
-[0043C] {#pl.88.0043c}
+[43C] {#pl.88.43c}
 74. Spatium vero temporis aliquod habitavit Fortunatus in ea Britanniae minoris parte quae ad Oceanum posita, ejus fluctibus alluitur ac cingitur. Sic enim ipse scribit ad Felicem Namnetensem, l. III, cap. 4: Oscitante me prope finitima pelagi blandimento naturalis torporis in lecto, et littorali diutius in margine decubante, subito per undifragos vestri fluctus eloquii, quasi scopulis incurrentibus elisa, salis spargine me contigit irrorari. Idem scribens ad Druconem Diac., lib. III, cap. 33, haec ait: Nos maris Oceani tumidum circumfluit aequor, Te quoque Parisius, chare sodalis, habet. Sequana te retinet, nos unda Britannica cingit. Divisos terris, alligat unus amor. Non furor hic Pelagi vultum mihi subtrahit illum, Nec Boreas aufert nomen, amice, tuum.
 
 
-[0043D] {#pl.88.0043d}
+[43D] {#pl.88.43d}
 75. Quaerendum autem videtur quanam maxime de causa idem in oras illas ac littora secessisset? Qua in re si licet conjicere aliquid, illud primum animadverto, solemne tunc temporis plerisque viris religiosissimis fuisse ut per annum, ac sacro maxime quadragesimali tempore, in locum quempiam ab hominum frequentia remotum secederent, in quo precibus soli ac jejuniis vacarent. Ita de sancto Senoch narrat Greg. Tur., lib. de Vitis Patrum, cap. 15, quod a die sancti Martini, usque ad Natalem Christi diem, et rursus quadraginta ante Pascha diebus cellula vivebat inclusus; itemque de Berecundo 9 , pontifice Ambianensi narrat auctor Gregorio coaevus, quod secretum in locum recedebat, ut sacro quadragesimali tempore divinarum rerum contemplationi vacaret impensius.
 
 
-[0044A] {#pl.88.0044a}
+[44A] {#pl.88.44a}
 76. Porro eam ad rem aptissimae occurrebant insulae, quae, mari undique circumfusae, frequentiores hominum arcebant accessus. Hinc de Palladio, Santonensi episcopo, narrat Gregorius, lib. VIII Hist. Franc., cap. 43, quod ipse Quadragesimae tempore in insulam maris, orationis causa, secessisset. Sanctus Marculfus etiam, abbas Nantensis, in quamdam insulam quotannis confugiebat, quatenus ibi super illud sacrum tempus quadragenarium corpus rigidius solito maceraret, et quo ab hominum conspectu esset remotior, eo ad vigilias, orationem, jejuniaque exercenda aptior, atque expeditior esset, ut legitur in ejusdem Vita, n. 12, quae relata est saec. I Bened., pag. 128. Porro vel aetate divi Ambrosii quam frequentari insulae solerent ab his qui, pietatis causa, sola ac secreta in loca cupiebant secedere, indicat ipse Ambrosius in Hexam. l. III, c. 5, iis verbis: Quid enumerem insulas . . . in quibus ii qui se abdicant intemperantiae saecularis illecebris, fide continentiae proposito, eligunt mundo latere, et vitae hujus declinare dubios anfractus? Mare est ergo secretum temperantiae, exercitium continentiae, gravitatis secessus, portus securitatis, tranquillitas saeculi, mundi hujus sobrietas, tum fidelibus viris atque devotis incentivum devotionis, ut cum undarum leniter alluentium sono certent cantus psallentium, plaudant insulae tranquillo fluctuum sanctorum choro, hymnis sanctorum personent.
 
 
-[0044C] {#pl.88.0044c}
+[44C] {#pl.88.44c}
 77. Quae cum ita sint, adducor ut credam vel Fortunatum in quampiam insulam secedere aliquando consuevisse, idque forte sacro Quadragesimae tempore, in qua, ab hominum turba remotus, atque omnibus vacuus negotiis, jejuniis ac precibus studiosius instaret. Quod enim ipse in aliqua insula vixerit, ex ejusdem verbis intelligi potest, quibus ad Placidinam scribit, lib. I, cap. 17, hoc modo: Munera parva nimis, pia, suscipe, quaeso, libenter, Quae magis ipsa decens, munus in orbe micas. Fluctibus e mediis haec ut daret insula vobis, Oceanus tumidis murmure praestat aquis.
 
 
-[0044D] {#pl.88.0044d}
+[44D] {#pl.88.44d}
 78. Quanquam vel ea fortasse fuit causa cur Fortunatus insulas, sive alia maritima loca, peteret aliquando, quod is sanctissimorum hominum, qui illis in regionibus habitaverant, ac rerum ab iisdem gestarum monumenta quaereret, quibus cum ad pietatem accenderetur, et acueretur ad imitationem similitudine exemplorum, tum actas ab iisdem Vitas conscriberet. Quod in primis solemne eidem fuisse, cum tot ab ipso elucubratae Vitae sanctorum testantur, tum haec ejus verba confirmant, quibus ipse de se profitetur, lib. II, cap. 12: Laudibus humanis reliquorum corda resultent, At mihi de justis commemorare placet. Nam pietatis opus, victores texere libris, Admonet ingenium res ratione duplex. Una quod est habilis de magnis magna fateri, Nam bona qui reticet criminis auctor erit. Altera causa monet, quoniam successus amatur, Et meliora cupit qui sua facta legit.
 
 
-[0045A] {#pl.88.0045a}
+[45A] {#pl.88.45a}
 79. Ac sane non obscurum ejus rei indicium ipse nobis praestat Fortunatus, l. I, c. 17, ad Placidinam scribens hisce verbis: Quae loca dum volui properans agnoscere ponti, A Borea veniens, reppulit unda furens. Prosperitas ut vestra tamen se plena probaret, Obtulit in terris quod peteretur aquis. Quibus postremis versibus id mihi maxime indicasse videtur, quod cum eo consilio navigaret ut relicta quibusdam maritimis in locis a piissimis viris pietatis suae ac sanctimoniae vestigia cognosceret, inde rejectus tempestate, et ad Placidinam delatus, in ejus persona ac vitae ordine id expressum repererit quod aliis in locis navigando quaerebat.
 
 
-[0045B] {#pl.88.0045b}
+[45B] {#pl.88.45b}
 80. P. Browerus (cui et cl. vir Joseph. Liruti assentitur) arbitratur Radegundem secutam Fortunatum fuisse, ac in eadem cum ipso aut certe proxima insula interea habitasse. Ea vero ratione ducitur, quod scribens Fortunatus ad Felicem, episcopum Namnetensem, in eadem epistola, in qua dicit se oscitari prope finitima pelagi, refert ipsius Felicis verba, quibus antea ad sese scripserat: Ipsum Radegundis muro charitatis inclusum vivere.
 
 
-[0045C] {#pl.88.0045c}
+[45C] {#pl.88.45c}
 81. Sed id mihi tanti esse non videtur quamobrem credamus Radegundem, ejus regulae ad quam mores suos conformaverat ac sui propositi oblitam, unquam e monasterio egressam esse, ut alio concederet. Ipsa siquidem regulam sancti Caesarii Arelatensis episcopi sequebatur, in qua, art. 5 recapit., diserte cautum fuerat: Ut nulla ex vobis (monialibus) usque ad mortem suam de monasterio egredi permittatur, aut per se ipsam praesumat exire. Hinc de Radegunde scribit Baudonivia in ejus Vita, num. 28, quod instituerat ut nulla vivens foras monasterii januam egrederetur. Quin ipsamet Radegundis, in epistola ad episcopos Galliae (quam legere est apud Greg. Tur., l. IX Hist. Franc., c. 42) , implorat eorum auctoritatem adversus moniales illas quae extra regulam exinde (e monasterio) egredi tentavissent. Postremo eadem in libro de Excidio Thoringiae sic a Fortunato loquens ad Hamalefredum, patruelem suum, inducitur: Sacra monasterii si me non claustra tenerent, Improvisa aderam, qua regione sedes. Nullo itaque modo credibile est Radegundem unquam a monasterio recessisse, quo Fortunatum sequeretur, sive religionis ac pietatis gratia, sive ulla alia de causa loca maritima petentem.
 
 
-[0045D] {#pl.88.0045d}
+[45D] {#pl.88.45d}
 82. Porro ex illa quae Radegundem inter ac Fortunatum interfuit necessitudine, Browerus conjicit eumdem monasticem amplexum fuisse, ac fortasse regulam sancti Caesarii, episcopi Arelatensis, secutum esse, in quam praecipuum exstitisse Radegundis studium testatur idem Fortunatus, de illa scribens, lib. VIII, cap. 6: Concipiente fide Christi Radegundes amore, Caesarii lambit regula quidquid habet. Cujus pontificis refluentia pectore mella, Colligit, et rivos insatiata bibit.
 
 
-[0046A] {#pl.88.0046a}
+[46A] {#pl.88.46a}
 83. Addit Browerus eumdem, more veterum anachoretarum, fiscellas texere solitum, e quibus unam mittens ad Radegundem et Agnetem, l. XI, c. 13, sic eas alloquitur: Ista meis manibus fiscella est vimine texta, Credite, mi charae, mater et alma soror. Item eodem in libro, c. 17, aliud operis, suis manibus confectum, ad easdem mittit his verbis: Composui manibus propriis hoc munus amoris, Sed tibi, vel dominae sit, rogo, dulce meae. Quis autem ignorat id maxime monachorum proprium fuisse, ut manibus suis quotidiano operi instarent, ac fiscellas, vel id genus alia, elaborarent atque contexerent?
 
 
-[0046B] {#pl.88.0046b}
+[46B] {#pl.88.46b}
 84. Atque his Broweri conjecturis vel illud addere placet, quod a cl. Ruinart animadversum est in praef. ad Op. Greg. Tur., n. 35, inquiente: Monasticus ordo, jam tempore Gregorii, ita erat clericatui conjunctus, ut idem fuerit monachum esse ac clericum. Aliquam etiam ex eo conjecturam facere possumus, quod, cum is, lib. IV Vitae sancti Martini, de Paulo, Aquileiensi episcopo, scribat: Qui me primaevis converti optabat ab annis, innuere videtur, se, etsi non primae vis ab annis, postea tamen conversum fuisse, id est, monasticen fuisse amplexum, ut ostendimus supra, num 13.
 85. Sane Radegundis praeter illud suum monasterium mulierum, quod Agneti regendum tradiderat, et in quo ipsa vivebat, aliud virorum apud Turonos exstruxerat. Quin et Pictavis basilicae sanctae Radegundis aliud monasterium virorum adjunctum fuisse constat ex Baudonivia, lib. Vitae sanctae Radeg., num. 19 et 31, in quo credibile est Fortunatum etiam, sive exemplo ac imitatione, sive incitamento et hortatu Radegundis, monachum egisse ut et illi praesto esset, si quid ejus consilio et opera indigeret, et vitae consuetudine ac instituto ad ejus vitae similitudinem propius accederet.
 
 
-[0046C] {#pl.88.0046c}
+[46C] {#pl.88.46c}
 86. Quamvis autem plurima exstiterint Fortunati officia in Agnetem ac Radegundem, quibus nunquam ejus diligentia ac sollicitudo videtur defuisse, non minora tamen pietatis ac sedulitatis officia Ecclesiae Pictaviensi, cujus clero (ut ante diximus) ascriptus fuerat, praestitisse dicendus est. Neque vero sine praeclaris illam in Ecclesiam meritis vir, praesertim advena, supremam ipsius Ecclesiae sedem aliquando adipisci potuisset.
 
 
-[0046D] {#pl.88.0046d}
+[46D] {#pl.88.46d}
 87. Mirandum est autem nonnullos exstitisse qui inficiati sint Venantium Fortunatum episcopum fuisse unquam, aut alium Fortunatum comminiscantur, ad quem munus illud delatum fuisse asserant, a nostro plane diversum. Qui ea maxime ratione ducuntur, quod Gregorius Turonensis, quoties ejus mentionem facit nonnisi presbyterum illum nominet. At duo gravissima ac certissima monumenta evincunt Fortunatum nostrum episcopum, et quidem Pictaviensem fuisse. Nam primo Baudonivia, monialis monasterii Pictaviensis, coaeva Fortunato, sic de ipso scribit in prolog. Vitae sanctae Radegundis: Non ea quae vir apostolicus, Fortunatus episcopus, de beatae Vita composuit iteramus. Quis autem asserat Vitam beatae Radegundis, quae alteri scriptae a Baudonivia solet praefigi, a nostro Venantio Fortunato non fuisse conscriptam? Deinde Paulus Diac., lib. II Hist. Long., cap. 13, sic de ipso scribit: Novissimeque in eadem civitate (Pictavis) primum presbyter, deinde episcopus ordinatus est. Jam vero Paulus diaconus a Carolo Magno, postquam hic Longobardorum regnum in Italia exstinxerat, abductus in Gallias, cum et Pictavum ad tumulum Fortunati venisset, ex certis monumentis rem omnem discere potuit.
 
 
-[0047B] {#pl.88.0047b}
+[47B] {#pl.88.47b}
 88. Quod vero Greg. Turonensis nonnisi presbyterum eum appellet, nihil negotii ea res facit, cum Fortunatus nonnisi extremo vitae suae tempore, ut infra dicemus, Pictaviensis episcopus creatus sit, quo tempore Gregorius non solum ediderat libros suos, sed etiam vita functus fuerat, ut suo loco ostendemus. Atque isthaec fuit causa cur ejus opera Gregorio Turon. nuncupata presbyteri Italici, non episcopi Pictaviensis, nomen praeferant.
 89. Quo vero anno Fortunatus sedem Pictaviensem conscenderit, difficile est definire 10 . Quo scilicet tempore decessit Radegundis (quae obiit an. 587, teste Gregor. Turon., lib. IX Hist. Franc., cap. 2) Pictaviensem Ecclesiam adhuc regebat Mauroveus, ex testimonio ipsius Gregorii, qui cap. 106 lib. de Gloria conf., testatur se, Mauroveo absente, curasse funus ac sepulturam beatae Radegundis. Mauroveum excepit Plato an. 592, qui ad illam sedem evectus est, adhuc superstite Gregorio, cujus fuerat discipulus. Hinc quo die Plato Pictaviensis episcopus constitutus est, sic de illo cecinit Fortunatus lib. 10, cap. 18. Gaudia laeta paret praesentia sancta Gregori, Et geminas urbes adjuvet una fides. Qui modo discipulo Platone, antistite summo, Solemnem Ecclesiae hic dedit esse diem. Sunt qui huic Platoni Placidum suffectum fuisse asserunt in sede Pictaviensi; sed hic non alius fuit a Platone ipso, ut adnotat cl. Ruin., ad Op. Greg. Turon., lib. IV de Mir. sancti Martini, cap. 32. Platoni itaque vita functo, non alius successit quam Fortunatus; cumque obitus Platonis referatur ad annum circiter 599, eodem ferme tempore Fortunatus episcopus Pictaviensis creatus fuisse dicendus est, cum Greg. Tur. ad an. 595 diem suum jam obiisset.
 
 
-[0047D] {#pl.88.0047d}
+[47D] {#pl.88.47d}
 90. Exstat lib. IV Op. Fort., cap. 25, poema scriptum ab eo in funus Theodechildis reginae, quae ad an. 598 fato exstincta est, ut ostendit cl. Pagius, ad illum annum, num. 4. Non multo itaque postquam illud epithaphium scripsit, renuntiatus est episcopus Pictaviensis, jam inclinata ad senectutem aetate. Cum enim is annos circiter triginta sex natus venerit in Gallias, ac triginta quatuor alios exegerit in hoc regno, antequam episcopus fieret, constat ad illum pervenisse dignitatis gradum, cum jam devexus esset ad senectutem.
 
 
-[0048A] {#pl.88.0048a}
+[48A] {#pl.88.48a}
 91. Locum illum adeptus Fortunatus, cum vitae innocentia et virtutum exemplo, tum doctrina plurimum, gregi suo profuit. Exstant jam ejusdem Expositiones in Symbolum et Orationem Dominicam (L. X, c. 1, 2) , quas ille ad eum finem elucubrasse videtur, ut eas plebi suae recitaret, quarum in altera haec ait inter caetera: Inde retinentes ejus (Orationis Dominicae) mysteria, et quam multa sint in brevitate collata, propter aedificationem Ecclesiae, paucis docemur explicare, quia tunc nobis melius placebunt auditu, cum patuerint intellectu. Itaque ad ipsum veniamus sanctae Orationis sermonem, etc. Quibus in verbis Pastoris gregem suum instituentis persona satis ostenditur.
 
 
-[0048B] {#pl.88.0048b}
+[48B] {#pl.88.48b}
 92. Non multos vero annos Pictaviensi Ecclesiae praefuit Fortunatus, cum eidem jam demortuo successerit Caregisilus, et hunc Ennoaldus exceperit, qui ad an. 615 Pictaviensem Ecclesiam regebat, de quo legendus Cointius ad hunc annum, num. 27. Fortunatus itaque, septimo ineunte saeculo, e vita excessisse dicendus est; ac Pictavis in basilica sancti Hilarii (ut narrat Paulus Diac. loco saepius citato) digno tumulatus honore quiescit. Cujus ad tumulum cum idem Paulus, venerationis ac pietatis causa, accessisset, sequens epithaphium, rogatu Apri, ejus loci abbatis (ut ipse refert de sese) scribendum contexuit: Ingenio clarus, sensu celer, ore suavis, Cujus dulce melos pagina multa canit. Fortunatus apex vatum, venerabilis actu, Ausonia genitus, hac tumulatur humo. Hujus ab ore sacro sanctorum gesta priorum Discimus: haec monstrant carpere lucis iter. Felix, quae tantis decoraris, Gallia, gemmis, Lumine de quarum nox tibi tetra fugit. Hos modicos prompsi plebeio carmine versus, Ne tuus in populis, sancte, lateret honor. Redde vicem misero, ne judice spernar ab aequo, Eximiis meritis posce, beate, precor.
 
 
-[0048C] {#pl.88.0048c}
+[48C] {#pl.88.48c}
 93. Porro Fortunatus cum ob pietatem ac sanctimoniam, tum ob ornamenta ingenii atque doctrinae, commendari plurimum consuevit, ut tot pene habuerit virtutis suae praecones, ac testes, quot de illo scripsere. Certe tot in Gallia Germaniaque clarissimi sanctitate viri, inter quos celeberrimi illius aetatis episcopi, cum Fortunato intima amicitia ac familiaritate conjuncti, in primis vero Radegundis et Agnetis, quae tam singularis pietatis laude illis temporibus floruerunt, tanta cum Fortunato necessitudo et charitas, satis declarant qua is existimatione esset in Galliis, quaeque de ejusdem virtute esset omnium opinio.
 
 
-[0048D] {#pl.88.0048d}
+[48D] {#pl.88.48d}
 94. Itaque mirandum non sit Baudoniviam apostolicum illum virum appellasse: Paulum Diaconum, cum venisset in Gallias, ejusdem tumulum, ut ipse de se profitetur, orationis causa invisisse, atque eumdem sanctum et beatum in illo carmine quod ad ejus sepulcrum elucubravit nominasse, ac implorasse ut sibi apud aequum judicem eximiis meritis patrocinaretur. Ex quibus intelligi potest eam quae tunc de Fortunati sanctitate opinio in Galliis fuit, vel ad posteriores aetates, perpetua hominum consensione, pervenisse.
 
 
-[0049A] {#pl.88.0049a}
+[49A] {#pl.88.49a}
 95. Ipsum deinde Fortunatum inter imagines sanctorum Augustanorum relatum legimus iis verbis: Sanctus Fortunatus ex presbytero Italico, episcopus Pictaviensis; quem honorem eidem tributum censent nonnulli, quod eam ad urbem, in suo illo per Germaniam itinere, accesserit, ut cineres sanctae Afrae ibi conditos veneraretur; ac forte, spatium temporis aliquod ea in civitate commoratus, egregiae virtutis specimen aliquod dederit (L: 4 Vitae S. Mart.) . Idem invocatur in litaniis sancti Cypriani extra muros Pictavienses, ut ex illius Ecclesiae sacris monumentis ostendit Andreas Suassaius ad calcem Martyrologii Gallicani. Qua de re legendus Cointius, ad an. 599, num. 28, et Pagius, ad an. 568, num. 4. In vetustissimis etiam precibus, seu litaniis, solitis a Carolo Calvo recitari, inter caeteros sanctos episcopos vel Fortunati nomen expressum reperitur his verbis: Sancte Fortunate, ora pro nobis, uti apparet ex antiquissimo Ms., quod edidit Stephanus Balutius in app. ad Cap. Regum Franc., cap. 94. Postremo ejusdem Festum in Ecclesia Pictaviensi sub ritu duplici celebratur ad diem 14 Decembris, ut referunt Sammarthani in Gall. Christ., t. II, p. 1151. Legendus et Suassaius in Mart. Gall. II, p. 13, Kal. Jan.
 
 
-[0049B] {#pl.88.0049b}
+[49B] {#pl.88.49b}
 96. Atque haec externa sunt de pietate ac religione Fortunati testimonia. Si autem ejus scripta, sive prosa, sive versu, elucubrata, legantur, nihil fere aliud illa quam egregiam in Deum ac beatam Mariam, Divosque omnes, pietatem et reverentiam prae se ferunt, tum in virtutibus hominum ac praeclaris meritis celebrandis alienum ab omni invidentia singulare studium ac sedulitatem. In iisdem ubique digna Christiano homine, ingenuitas ac morum simplicitas apparet, in colendis amicitiis singularis innocentia ac fides, tum praecipuus aequitatis honestatisque amor ubique expressus perspicitur. De se quoties loquitur, non modo verbis non effert ea ornamenta quae alii in ipso admirabantur, sed etiam totus est in eisdem occultandis, aut extenuandis, idem in caeteris ornandis, quos ulla virtutis laude praestare cognoverat facilis ac liberalis ostenditur.
 
 
-[0049D] {#pl.88.0049d}
+[49D] {#pl.88.49d}
 97. Ejusdem vero in scribendo pietatem Ecclesia testimonio suo ac facto comprobavit, cum plures hymnos ab ipso concinnatos ad divina officia et sanctorum festa celebranda adhibuerit, et usu suo consecrarit, quos permultos fuisse (quamvis alii fortasse adhiberi desierint, alii auctoris sui ex incuria hominum et oblivione nomen amiserint) ex Paulo Diac. et Joanne Trithemio discere possumus, quorum alter hymnos singularum festivitatum compositos a Fortunato fuisse refert, alter hymnos ab eodem elucubratos septuaginta septem enumerat, quorum primus ille statuitur, qui incipit: Agnoscat omne saeculum, etc., qui exstat lib. VIII, cap. 3, Op. Fort.
 98. Quod vero attinet ad ingenium et doctrinam Fortunati, etsi illud dem, ejusdem poemata iis leporibus ac venustatibus lita saepe non apparere quas delicatuli nonnulli persequi ac desiderare consueverunt, imo et quamdam interdum barbariem, ex temporum indole, prae se ferre concedam, idem tamen illud affirmo, cum aptis concinnisque sententiis tota fere illa contexta esse (quod plurimi faciendum est, non solum in soluta oratione, sed etiam in poesi), tum ne rude quidem, saltem in locis pluribus, aut impolitum dicendi genus ab eo adhiberi, quinimo tale quod interdum vel delicatiores aures delectare possit. Idem in affectionibus animi, pro temporum ac personarum natura, exprimendis (quod in primis artis et ingenii vim ostendit) maxime antecellit; nec salis quidem et leporis expers, cum locus expostulat, deprehenditur.
 
 
-[0050B] {#pl.88.0050b}
+[50B] {#pl.88.50b}
 99. Quod si quis forte id desiderat, ut elegantior interdum ac diligentior esset, idem meminerit oportet, ea in tempora illum incidisse, quibus diutinis bellis ac frequentibus Barbarorum incursionibus non solum Italia, in qua doctus et educatus fuerat, sed etiam, in qua deinceps vixit, Gallia vexata et afflicta saepius fuit, ut mirandum potius sit, si quid, ea aetate, cum caeteris in rebus, tum in Musis ac litteris, barbariem ac feritatem non redoleret. Si quid vero aliud, Musae certe quietem et otium desiderant, ac quamdam vacuitatem ab angoribus. Quocirca quid tandem festivum, ac laetum, et suis absolutum numeris, canere is poterat, qui, anxius ac sollicitus, illud saepe quaereret: Si gravis arma tenens, Italas terit hospes arenas? quique ab Italia diu exsul, secum illud et cum aliis conquerebatur: Cur mihi tam validas innectis cura querelas? Tristius erro nimis, patriis vagus exsul ab oris, Quam sit Apolloniis naufragus hospes aquis.
 
 
-[0050C] {#pl.88.0050c}
+[50C] {#pl.88.50c}
 100. Hisce adde quod is pleraque carminum non domi scripsit otiose, ut eadem seria cura ac diligentia elucubrare, ac, si quid minus commode exciderat, refingere ac limare subtilius posset, sed in itinere, aut navigans, aut equitans, fere effudit, aut inter barbaros homines, invitatus ad convivia, ex tempore profudit. Ut enim ipse de sese scribit ad Gregor. Turon., lib. I, cap. 1: Praesertim, inquit, cum ego imperitus de Ravenna progrediens Padum, Athesim, etc., tranans, pendulus montanis anfractibus, Pyrenaeis occurrens, Julio mense nivosis, pene aut equitando, aut dormitando conscripserim. Ubi inter Barbaros longo tractu gradiens, aut via fessus, aut crapula brumali, aut frigore, Musa hortante, nescio gelida magis an ebria, novus Orpheus Lyricus, silvae voces dabam, silva reddebat. Quibus propterea se excusat ad Gregorium, quominus carmina sua ederet. Item in alia epistola ad eumdem Gregor., quae praefixa est quatuor libris de Vita sancti Martini, suum quoddam poema ad eumdem dicit mittere: quod in opere messium, id est, in ipsa messe, ait, ut praesens explicare portitor poterit, nec expedire licuit, nec tentare singula. Et addit: Totum illud opus (nempe quatuor libros de Vita sancti Martini) versu intra hoc bimestre spatium, audax magis quam loquax, nec efficax, cursim et impolite, inter frivolas occupationes, sulcavi. Idem veniam rogat ad extremum, quod magnam lituram, in messe scribenti, pluvia superfudisset. Item prolixum poema, quod exstat lib. V, cap. 5, scriptum rogatu ejusdem Gregorii in laudem Aviti, pontificis Arvernensis, intra duos nec integros dies, se absolvisse scribit, cum instans portitor (ut ipse ait) per verba, sigillatim hianti fauce cadentia, quasi gravis exactor, non in me tam fenera solvere cogeret, quam pensare.
 
 
-[0051A] {#pl.88.0051a}
+[51A] {#pl.88.51a}
 101. Ex quibus facile perspici potest Fortunatum, dum aliis fere negotiis distineretur, aut cum premeretur temporis angustia, poemata sua fudisse. Quocirca hinc quisque facile conjecturam facere debet qualis et quantus poeta exstitisset, si melioribus temporibus fuisset natus, ac vacuus negotiis Musas domi colere otiose potuisset, cum in tanta barbarie vitaque tam occupata non modo non vulgaris, aut mediocris, sed plane bonus poeta ac sua aetate facile princeps evaserit.
 
 
-[0051B] {#pl.88.0051b}
+[51B] {#pl.88.51b}
 102. Quid autem veteres senserint de ingenio doctrinaque Fortunati, ex corum testimoniis intelligi potest, quae suo loco a nobis ponenda sunt. Hic solum ejusdem amicissimi et aequalis Gregorii Turonensis testimonium liceat afferre, qui in epistola, quam praetexit quatuor libris de virtutibus sancti Martini, cum tanto operi quod aggressus fuerat perficiendo semet imparem dixisset: Utinam, ait, Severus aut Paulinus viverent, aut certe Fortunatus adesset, qui ista describerent. Idem Fortunatum adjuravit sub testificatione divini mysterii, et splendore virtutum beatissimi Martini, ut poemata sua in unum collecta volumen ederet, utique plurimi interesse existimans ne diutius in silentio ac tenebris laterent, sed in communem fructum proferrentur. Eidem addendus Felix Namuetensis episcopus, qui scripserat ad Fortunatum ejus vocem nec acclamatione laudum superatam in ultimo orbis angulo personasse. Quibus ex verbis intelligi potest quaenam in tota Gallia esset de ingenio ejus ac litteris communis fama et existimatio.
 
 
-[0051C] {#pl.88.0051c}
+[51C] {#pl.88.51c}
 103. Neque vero ejusdem opera in carminibus pangendis tantummodo aut sanctorum Vitis describendis praestitit, sed idem ne a theologicis quidem studiis alienus fuit. Sane ejusdem in Orationem Dominicam explanatio prae caeteris declarat quo is sensu ac judicio esse theologicis in rebus. Item carmen 7 lib. VIII, quod . . . laudem sanctae Mariae virginis et Matris Domini scriptum est, satis ostendit quam is versatus esset in theologicis disciplinis. Is tamen videtur hujusce scientiae laudem a se removere, scribens ad Martinum Galliciae episcopum, lib. V, cap. 1, his verbis: Plato, Aristoteles, Chrysippus, vel Pittacus, cum mihi vix opinione noti sunt, nec legenti Hilarius, Gregorius, Ambrosius, Augustinus, quos, si vel in visione noti fierent dormitanti, nec ego vere cognoscerem. Sed quid mirandum est hominem laudes suas occultandi sagacissimum haec scripsisse ad Martinum, qui in sua quadam ad eumdem epistola scripserat de Fortunato quod post stoicam peripateticamque censuram theologiae ac theoriae studio mancipatus fuisset? Certe is presbyter primum, deinde vel episcopus renuntiatus, diutius illa scientia carere non potuit ad quam sibi comparandam vel exemplo Radegundis incendi poterat, de qua, ut refert Baudonivia in ejus Vita, num. 9, assidua rerum divinarum in meditatione assiduaque lectione diu noctuque versabatur.
 
 
-[0052B] {#pl.88.0052b}
+[52B] {#pl.88.52b}
 104. Idem etiam (ut censet Joan. Joseph. Liruti) Graecarum litterarum expers non fuit quas forte Ravennae, in illo scientiarum omnium Lycaeo, didicerat, ac in Galliam deportarat. Ejus vero rei argumentum ab ipso profertur, quod is scribens ad Felicem, Episcopum Namnetensem, cujus eloquentiae admiratione se perculsum fuisse narrat, haec dicat: Credebam quasi sono Pindarico compactos tetrastrophos pedestri glutine suggilatos (Epistola praefix. lib. I Vitae S. Mart.) . Ac profecto is qui, scribens ad Gregor. Turon., sic exorditur epistolam: Apud pietatis animum, quod opere minus inscribitur, dilectionis intuitu dilatatur. Nam Ε ΠΙΧΕ ΙΡΗ ΜΑΤΑ ΛΕ ΖΙ ΔΙΑΕ ΡΕ Ι ΠΑΡΑΙΝΕ Ι et reliqua cratoribus et dialecticis permittantur, etc., haud videtur Graecarum litterarum ignarus fuisse. Postremo, quod meo judicio maxime facit ad rem, plura sunt in ejus scriptis quae Graecum dicendi leporem ac modum passim referant. Merito itaque reprehendendus Hilduinus abbas, qui, in epistola ad Ludovicum Pium, idcirco illum de natione Dionysii Areopagitae, de quo hymnum pulcherrimum scripserat, et ordinatione episcopatus mentionem non fecisse narrat, quia Graecae linguae penitus expers fuit. Atque haec de pietate, tum scientia Fortunati et ingenio, satis a me dicta existimo.
 
 
-[0052C] {#pl.88.0052c}
+[52C] {#pl.88.52c}
 Ut autem illa quae in ejus Vita retulimus, vel hominum doctissimorum qui de Fortunato, omni fere aetate, aliquid scripserunt auctoritate ac testimoniis comprobentur, placet hic elenchum eorum subjicere.
 
 
-[88] {#pl.88.88}
+[88] {#pl.88.88.2}
 Vide quae diximus in notis ad car. 9, l. IV. Vide Vitam Rufini praefixam ejusdem Op. Edit. Veron. 1745, l. I, n. 5. Vide Ruin., in praef. Op. S. Greg. Tur., n. 35. Lege Pagium, ad an. 559, n. 9, et Murat., ad an. 550 et 570; Paulum Diac., l. II, de Bell. Long., c. 25. Auctor. Hist. Litter. Francor. Lege quae adnotavimus ad l. IV, Vitae sancti Martini, pag. 470. Vide Pag., ad an. 564. et ad an. 567, n. 9. Lege et Ann. Franc. praefixos Op. Gregor. Tur. Male Brow. in Vita Fort. ponit tunc temporis Turonis sedisse Gregorium, qui nonnisi an. 573 illam sedem est adeptus. Lege praef. ad sacc. I, n. 111. Vide Pag., ad an. 590. Lege Greg. Tur.; de Gl. conf., c. 96., et l. IV de Mir. S. Martini, c. 32; et Coint., ad an. 592, n. 3; et Ruin., in notis ad Greg. Tur., cit. loco.

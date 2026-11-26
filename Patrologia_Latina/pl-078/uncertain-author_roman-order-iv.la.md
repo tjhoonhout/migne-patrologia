@@ -1,17 +1,17 @@
 ---
-id: pl.078.1699
-sigla: pl.78.roman-order-iv
+id: pl.078.1699.la
+work: pl.078.1699
 title: "Roman Order IV"
-work: "Roman Order IV"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 78"
+authority-type: father
+edition: "PL 78"
 columns: "78"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1699.xml)"
 status: current
-anchors: "sigla.reference — {#pl.78.colN}"
+anchors: "migne-column — {#pl.78.colN}"
 ---
 
 # Roman Order IV
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.78.colN}"
 **Author**: Uncertain author  
 **Series**: PL 78  
 **Columns**: 78  
-
 [78] {#pl.78.78}
 Ordo Romanus IV
 ORDO ROMANUS IV, VEL FRAGMENTUM VETERIS ORDINIS ROMANI DE MISSA PONTIFICALI

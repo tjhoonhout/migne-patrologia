@@ -1,17 +1,17 @@
 ---
-id: pl.188.7113
-sigla: pl.188.epistle-to-amedeus
+id: pl.188.7113.la
+work: pl.188.7113
 title: "Epistle to Amedeus"
-work: "Epistle to Amedeus"
 creator: "Nicholas of Cluny"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 188"
+authority-type: father
+edition: "PL 188"
 columns: "188–1347B"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7113.xml)"
 status: current
-anchors: "sigla.reference — {#pl.188.colN}"
+anchors: "migne-column — {#pl.188.colN}"
 ---
 
 # Epistle to Amedeus
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.188.colN}"
 **Author**: Nicholas of Cluny  
 **Series**: PL 188  
 **Columns**: 188–1347B  
-
 [188] {#pl.188.188}
 Epistola ad Amedeum
 EPISTOLA NICOLAI Cluniacensis primum, deinde Claraevallensis monachi, S. Bernardo a secretis, AD B. AMEDEUM.(MANRIQUE, Annal. Cisterc., ad an. 1144, t. I, p. 464.)

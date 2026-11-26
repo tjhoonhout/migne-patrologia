@@ -1,17 +1,17 @@
 ---
-id: pl.185.2513
-sigla: pl.185.diplomas
+id: pl.185.2513.la
+work: pl.185.2513
 title: "Diplomas"
-work: "Diplomas"
 creator: "Various authors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 185"
+authority-type: father
+edition: "PL 185"
 columns: "185"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2513.xml)"
 status: current
-anchors: "sigla.reference — {#pl.185.colN}"
+anchors: "migne-column — {#pl.185.colN}"
 ---
 
 # Diplomas
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.185.colN}"
 **Author**: Various authors  
 **Series**: PL 185  
 **Columns**: 185  
-
 [185] {#pl.185.185}
 Diplomata
 DIPLOMATA DUO HUCUSQUE INEDITA.
@@ -46,5 +45,5 @@ Actum est hoc anno ab Incarnatione Domini nostri Jesu Christi MCXLIII, epacta XI
 ( Original en parchemin. Au dos est écrit: « Scriptura Hattonis episcopi de Ecclesia et minori decima de Lusiniaco, » et en caractères du XVe siècle: « Lettre de la donation de l' église de Lusigny et des mesmes dismes. » Le sceau qui pendait, par double queue, manque.--Archives de l' Aube, fonds de Saint-Loup. )
 
 
-[185] {#pl.185.185}
+[185] {#pl.185.185.2}
 Dedit D. de Jubainville. Les églises dont il s' agit sont celles de Clerey et Faux-Fresnay.

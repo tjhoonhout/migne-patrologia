@@ -1,17 +1,17 @@
 ---
-id: pl.134.1067
-sigla: pl.134.diatribe-on-the-attoni
+id: pl.134.1067.la
+work: pl.134.1067
 title: "Diatribe on the Attoni"
-work: "Diatribe on the Attoni"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 134"
+authority-type: father
+edition: "PL 134"
 columns: "134"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1067.xml)"
 status: current
-anchors: "sigla.reference — {#pl.134.colN}"
+anchors: "migne-column — {#pl.134.colN}"
 ---
 
 # Diatribe on the Attoni
@@ -19,32 +19,31 @@ anchors: "sigla.reference — {#pl.134.colN}"
 **Author**: Uncertain author  
 **Series**: PL 134  
 **Columns**: 134  
-
 [134] {#pl.134.134}
 Diatriba de Attonibus
 DE ATTONIBUS DIATRIBA. Auctore erudito saeculi XVIII viro. (Apud Mai, Veterum Scriptorum Collectio nova ex codice Vaticano.)
 I. Cum multa sunt quae facile inducere in errorem prudentes etiam et acutissimos viros potuere, tum maxime ejusdem nominis in pluribus hominibus iteratio. Huic malo, ut remedium aliquod afferretur, fuere qui disquisitiones, dissertationes, diatribas, vel simile aliquid scriberent de cognominibus viris. Quo in genere celebres sunt viri eruditissimi Joannis Alberti Fabricii in bibliotheca praesertim Graeca elenchi illi sui, et viri pariter docti Leonis Allatii de Simeonibus de Psellis diatribae. Atque utinam alias, quas paraverat his similes, vel ad umbilicum ille perduxisset, vel perductas evulgasset? 1 quod nunc a viro similis doctrinae, et ejusdem patriae avide exspectamus 2 . Mihi Attonum diversorum capitularia vulganti constitutum est et si laudem illorum non possum, consilium tamen imitari et de Attonibus pluribus, ut lux aliqua edendis monumentis accedat, diatribam scribere.
 
 
-[0901B] {#pl.134.0901b}
+[901B] {#pl.134.901b}
 II. Et primo quidem de nomine ipso dicendum est, quod varie multum afferri solet. Nam « Hatto, Haddo, Hetto, Hayto, Haydo, Haitho, Otto » idem nomen est, ut adnotavit quem modo laudavi Joannes Albertus Fabricius 3 , et alibi 4 quoque adjunxit pronuntiationes ejusdem nominis alias « Ahytho, Haito, Heito, Haido, Hatto, itemque 5 Adto, Atto. » Papebrochius 6 , de sancto Attone Vallisumbrosae olim abbate loquens, admonet antiquioribus scriptoribus dici « Attus, Actus, Actius; ex sui temporis, ait, Latino usu; aliis vero ex vulgaris linguae Italicae forma Atto, sive Attho. » Vellem dixisset vulgaris linguae formam id tulisse potius, ut Azzo diceretur: quod celebre sit Italis hoc nomen; ut vel in una Estensi familia Muratorius 7 novem sic nuncupatos principes numeraverit, quorum non nemo dictus etiam Azzolinus. Et fortasse non aliud nomen est Aszo, quod legitur in veteri charta apud Edmundum Martenium 8 . Esse vero idem nomen Attus, seu Atto, et Azzo, vel etiam Actis, Actius etc., monuit quem modo laudavi Muratorius ad chartam Azzonis episcopi Pisani anni 1017 9 , qui 10 de marchione Alberto Estensi ait: « Chiamato ancora con altro nome, o sopranome Azzo, Ato, Azo, Atho, Aczo, Acto; » et postea 11 de bisavo comitissae Mathildis Adalberto seu Alberto: « Era anco detto con secundo nome Attone, che è lo stesso che Azzone, e Azzo » quanquam 12 contra Leibnitium negat idem nomen fuisse Adelbertum et Azzonem 13 . Nihilominus celeberrimi auctores annalium Camaldulensium admonet 14 sequioribus aetatibus promiscua fuisse nomina Azonis et Arnaldi, ut Cononis et Conradi. Illud autem est verissimum, quod Papebrochius addebat, ex idiomatum diversitate atque ex unius idiomatis alia apud aliam gentem pronuntiatione multiplex hoc nomen esse factum, idemque in aliis nominibus contigisse. Nam, e. g., commutationem litterarum tt et dd, quam potest hic animadvertere, in aliis etiam nominibus videbis, atque observavit alibi 15 Muratorius. Addas ex Mabillonio 16 varietatem aliam Heido, et ex Francisco Zacharia in catalogo abbatum Vallisumbrosae Acto 17 . Nescio vero an idem ac Hatto sit Hatta nomen monachi Blandiniensis apud Gandavum, et abbatis Nobiliacensis, de quo Mabillonius 18 . Idem est Hetti, de quo infra erit sermo.
 
 
-[0902C] {#pl.134.0902c}
+[902C] {#pl.134.902c}
 III. Utilis est haec nominis ejusdem in scribendo vel pronuntiando dissimilitudo, ne ad diversos homines distinguendos hoc quasi indicio seu argumento utamur. Exempli causa, auctor Germaniae sacrae, Marcus Hansizius 19 , ut probet Attonem Pataviensem episcopum alium esse ab Attone Frisingensi. « Nam, inquit, Frisingensis in tabulis Frisingensibus non appellatur Hatto, sed Atto. » Miror etiam virum eruditum, et in mss. codicibus tractandis versatissimum, Lucam Dacherium 20 , postquam de Ahytone (ut ipse vocat) Basileensi dixit: « Qui aliis Hatto, Heito, Haido nuncupatur, » scribere paulo post in chronico Sanctigallensi: Hatto, corrupto nomine, appellatur pro Haito vel Heito. Peraeque enim illa nomina a veteribus usurpantur. Caeterum facile erit in eodem Attone Frisingensi errare non attendentibus aliter atque aliter hoc nomen efferri in unius Anastasii codice. Nam in Vita Leonis III « et post aliquantos dies, ait, fidelibus missis, qui cum eo venerunt in pontificale obsequium, videlicet Haldivaldo et Arno, reverendissimis archiepiscopis, et Cuniberto Bernhardo, Hattone et Jesse reverendiss., et sanctissimis episcopis, » etc. Ita prima Anastasii editio Velseriana, necnon Fabrotiana 21 , Blanchiniana 22 , Muratorii 23 . At in editione Vignolii 24 Cuniperto, Bernardo, Ottone, et Jesse; aliosque mss. codd. allegat, ubi Otto et Jesse. Magis etiam in eodem erratum a Cl. Cointio, qui Attonem hunc esse Pataviensem episcopum censuit, qui, eo anno 799, nondum erat episcopus; est vero Atto Frisingensis, ut recte Pagius statuit 25 , et Hansizius, etc. 26 . Non erit ergo sine ullo fructu Attones saltem celebriores recensere.
 
 
-[0903A] {#pl.134.0903a}
+[903A] {#pl.134.903a}
 IV. Praetereo martyres duos, Attonem diaconum, de quo Bollandiani in Actis sanctorum 27 , et Attonem martyrem Alexandrinum, de quo pariter iidem Bollandiani 28 . Primum in his occurrere videtur hoc nomen saeculo circiter IV. Sed acta eorum incerta sunt. Profecto multo frequentius factum est, consequentibus saeculis, in saecularibus viris vel ecclesiasticis. Ex prioribus illis celebris maxime est Atto ille, Attici ducis filius, qui monasterium condidit Attonis, ab eo dictum, de quo Mabillonius 29 . Attonem, vicecomitem Odonis ducis Tolosani narrat idem Mabillonius 30 . Hoc recentior, alius Atto vicecomes in veteri charta apud Martenium 31 ; item alius Atto apud eumdem 32 , Bernardi vicecomitis Biterrensis pater. Atto comes, qui bellavit apud Tarentum cum Saracenis anno 991, nominatur in chronico Cavensi. Sed nihil hi ad propositum nostrum faciunt, et Attones, viri laici nobiles tam multi sunt, ut in uno monumento plures quandoque occurrant. Itaque de ecclesiasticis duntaxat viris agemus: quod ut facilius fieri possit, elenchum eorum, quos celebriores invenimus, hic attexemus, quem quidem a saeculo VIII ordimur. Nam ante Gothorum, et Longobardorum tempora difficile est reperire qui ita nominarentur. Itaque barbarae originis videri posset nomen Atto, praesertim cum prima syllaba in pluribus earum gentium nominibus aliis reperiatur: ti vero barbarorum lingua habitationem designare aiunt; sed ludere in voculis non placet.
 
 
-[0903C] {#pl.134.0903c}
+[903C] {#pl.134.903c}
 V. Anno 740, Atto abbas sancti Vincentii ad Vulturnum successor Tatonis ex Mabillonio 33 . Hunc a Stephano II missum legatum ad Aistulphum constat ex iisdem Annalibus Mabillonii, aliisque.
 754. Hatto, Strasburgensis episcopus, nominatur in epistola Zachariae P P. in Vita sancti Bonifacii apud Mabillonium 34 ; ab aliis vocatur Heddo.
 760. Ante annum 761, quo Rodulphus, Vercellensis episcopus, concilio Romano interfuit sub Paulo I, ponitur ab Ughello 35 Atto I, Vercellensis episcopus ex Cortinello: de quo tamen nulla exstare monumenta testatur celeber editor operum Attonis Vercellensis. (Fictitium existimo hunc Attonem. MAI.)
 
 
-[0904A] {#pl.134.0904a}
+[904A] {#pl.134.904a}
 769. Atto, abbas Bauzani, cui Tassilo Bajoariae dux, cum Roma rediret, magnum terrae tractum concessit « in aedificationem monasterii atque ipsius servitium, » ut Tassilo ipse loquitur in diplomate suo apud Mabillonium 36 ; qui an idem sit cum episcopo Frisigensi sollicite disquirit 37 .
 772. Atto abbas concilio apud Dingalvingam interfuit ex monumentis veteribus, a Velsero collectis 38 .
 784. Atto, episcopus Ratisponensis, ex annalibus Ratisponensibus 39 .
@@ -52,7 +51,7 @@ V. Anno 740, Atto abbas sancti Vincentii ad Vulturnum successor Tatonis ex Mabil
 799. Atto, episcopus unus ex missis Caroli magni, qui quaestionem habuerunt de aggressoribus Leonis III 41 . Fuit hic Frisigensis episcopus, de quo Hansizius 42 ; sed omnium uberrime in historia Frisigensi 43 . Carolus Meichelbeck, eique successit Hitto. In carmine de episcopis Frisigiensibus, apud Mabillonium 44 Hatto hic quintus episcoporum Frisigensium recensetur.
 
 
-[0904B] {#pl.134.0904b}
+[904B] {#pl.134.904b}
 810. Hatto monachus, de quo in indice abbatum Fuldensium 45 « Ratgarius . . . Harbanum et Hattonem Turonis direxit ad Albinum magistrum, gratia liberales discendi artes. »
 811. Atto, episcopus Basileensis, legatione functus jussu Caroli magni ad Nicephorum imperatorem 46 . Fuit episcopus Basileae, et abbas Augiae. De eo nos postea.
 Hatto, episcopus Augustensis, memoratur in chronico Saxonico 47 .
@@ -60,33 +59,33 @@ Hatto, episcopus Augustensis, memoratur in chronico Saxonico 47 .
 818 Atto, episcopus Cremonensis, hoc anno suffectus dicitur Valfredo 50 . Idem, anno 842, nominatur in placito apud Muratorium 51 .
 
 
-[0904C] {#pl.134.0904c}
+[904C] {#pl.134.904c}
 821. Hetto, Trevirensis 52 interfuit concilio apud Theodonis villam: memoratur etiam in fragmento de episcopis Trevirensibus 53 , ubi vocatur Hetti. Exstant ejus epistolae ad Frotarium Tullensem episcopum 54 .
 830. Ato, episcopus Santonensis, in diplomate apud Mabillonium, 55 ubi illum Ludovicus Pius « parentem suum » vocat.
 833. Atto, Nannetensis episcopus, in diplomate apud eumdem Mabillonium 56 subscripsit conventui Wormatiensi, anno 833 57
 840. Ante hunc annum, quo floruisse ponitur, sanctus Adelgisius, Novariensem Ecclesiam rexit Atto 58 .
 
 
-[0905A] {#pl.134.0905a}
+[905A] {#pl.134.905a}
 856. Atto Fuldensis, abbas Bonosus dictus, hoc anno decessit 59 . Exstat ad eum Lupi Ferrariensis epistola LXXXVI.
 859. Atto Virdunensis interfuit concilio Tullensi 60 , et, sequenti anno, capitula pacis inter reges Francorum excussit; quae Atto laicus confirmavit 61 . Anno 862, legatus Romam mittitur 62 . Hic est de quo mota quaestio « quod oblatione regulari in monasterio sancti Germani Antisiodorensium exstiterit, et, contra regulas ecclesiasticas inde discedens, ad ordinem episcopalem pervenerit » ut narrat synodus Tullensis ad Saponarias hoc anno congregata. Ab anno 859 ad 870 sedit; ejus epitaphium protulit Mabillonius 63 qui de eo fuse in annalibus 64 . Inventio corporis, et translatio narratur in Vita B. Richardi abbatis 65 .
 876. Atto, Eporediensis episcopus 66 .
 877. Azzio Regiensis subscripsit concilio Ravennatensi sic: « Azzio Regiensis episcopus subscripsi 67 . » Quare corrigendus Ughellus, qui Azium (ut vocat) Regii Lepidi episcopum Aaroni decessori suffectum dicit anno 890. In diplomate Berengarii regis apud eumdem Ughellum, anno 898 vocatur « Azzo, venerabilis, sanctae Regien. Ecclesiae praesul, » nominatur ab Adelardo, qui diu post ei successit, in placito apud Muratorium 68 , anno 944.
 
 
-[0905B] {#pl.134.0905b}
+[905B] {#pl.134.905b}
 890. Sunzoni archiepiscopo Moguntino suffectus Hatto, Augiensis abbas, cujus ingenium describit Mabillonius 69 , et mortem 70 de eodem ex Reginone Baronius 71 Triburiensi concilio subscriptus invenitur 72 et archiepiscopatus Magdeburgensis in concilio Ravennatensi institutioni 73 . Habetur etiam ejusdem, et suffraganeorum epistola ad Joannem IX 74 .
 903. Azo, diaconus sanctae Ravennatis Ecclesiae, et abbas praepositus sancti Vitalis 75 .
 
 
-[0905C] {#pl.134.0905c}
+[905C] {#pl.134.905c}
 912. Ahyto, archiepiscopus Mediolanensis, in veteri charta apud Muratorium 76 .
 927. Cluniacensis monasterii fundationi a Willelmo comite factae subscriptus invenitur « Atto peccator, episcopus » quin sedes exprimatur 77 .
 933. Azzo, episcopus Cumanus seu Comensis, apud quem Ratherius exsul detentus, narrante Mabillonio 78 .
 935. Atto Vercellensis nominatur in placito apud Muratorium hoc anno 79 , et in placito alio anni 942 80 . Item in alio anni 948 81 . De eo Ughellos 82 . Vide Burontium, editorem ejus operum, anno 1768.
 
 
-[0906A] {#pl.134.0906a}
+[906A] {#pl.134.906a}
 943. Azzo, S. R. E. scriniarius, in diplomate apud Mabillonium 83 .
 964. Atto, Ausonensis episcopus, de quo Mabillonius 84 .
 967. Atto, Senogalliensis episcopus, interfuit concilio Romano 85 .
@@ -94,7 +93,7 @@ Azzo, abbas montis Aventini Romae 86 .
 968. Atto, abbas Fuldensis, ab Ottone Romam anno 962 praemissus 87 ejus diplomati pro Ecclesia Romana subscripsit 88 ; postea archiepiscopus Moguntinus subscribit concilio Ravennatensi, et loca quaedam ditionis suae Magdeburgensi subjicit: « Ego Hatto sanctae Moguntinae Ecclesiae archiepiscopus manu propria confirmavi, et subscripsi 89 . » Fuerat abbas Fuldensis factus anno 956, 90 et anno 968. archiepiscopus Moguntinus; altero anno exstinctus « parum secunda fama, ait Mabillonius 91 , ex commentis recentiorum, qui ejus clarissimo nomini perperam illuserunt. »
 
 
-[0906B] {#pl.134.0906b}
+[906B] {#pl.134.906b}
 970. Atto, Tudertinus episcopus, apud Ughellum 92 , qui hoc anno Ottonis imperatoris legato constantissime restitit, ne corpus sancti Fortunati episcopi deportaret in Gallias.
 972. Atto, abbas sancti Basoli 93 , subscribit decreto Adalberonis archiepiscopi Rhemensis.
 Atto, reclusus, cujus mentio in Vita sancti Udalrici, cui moriens vestium partem donavit 94 .
@@ -103,7 +102,7 @@ Atto, reclusus, cujus mentio in Vita sancti Udalrici, cui moriens vestium partem
 996. Azzo, episcopus Ostiensis S. R. E. card. nominatur inter eos qui subscripsere Gregorii V diplomati, dato Romae VI Kal. Jun. pontif. A. I., monachis coenobii Amiatini contra Arialdum, seu Esvaldum episcopum Clusinum.
 
 
-[0906C] {#pl.134.0906c}
+[906C] {#pl.134.906c}
 Atto, episcopus Senogalliensis, ex veteri charta apud Muratorium 97 .
 1000. Azolinus, Laudunensis episcopus, ad quem exstat epistola Silvestri II 98 : aliis autem Ascelinus.
 1010. Atto, abbas sancti Victoris de Clusis O. Camaldulensis in veteri charta 99 .
@@ -111,7 +110,7 @@ Atto, episcopus Senogalliensis, ex veteri charta apud Muratorium 97 .
 1014. Atto, primus Bobiensis episcopus 101 , cujus mentio habetur in privilegio Conradi imperatoris Bobiensi Ecclesiae.
 
 
-[0907A] {#pl.134.0907a}
+[907A] {#pl.134.907a}
 1015. Azzo, Civitatisnovae episcopus synodo Aquileiensi interfuit 102 .
 1017. Azzo, episcopus Pisanus ex charta apud Muratorium 103 , memoratur etiam in diplomate, anno 1188, Clementis III 104 .
 1026. Acto II, abbas sancti Victoris de Clusis 105 .
@@ -121,7 +120,7 @@ Atto, episcopus Senogalliensis, ex veteri charta apud Muratorium 97 .
 Atto, episcopus Centumcellensis, interfuit eidem concilio Romano 110 .
 
 
-[0907B] {#pl.134.0907b}
+[907B] {#pl.134.907b}
 1039. Azzo, abbas Farfensis 111 .
 1049. Actius, episcopus Firmanus, cujus permutationem bonorum hoc anno factam cum Adelberto Arduino refert Ughellus. Hic videtur esse Azzo, cujus mentio in veteri charta apud auctores Annalium Camaldulensium 112 .
 1050. Atto, episcopus Camerinensis.
@@ -131,11 +130,11 @@ Atto, episcopus Fulinensis [ al. Fulginensis] una cum Attone Centumcellensi subs
 1058. Azo, episcopus Arretinus, ecclesiam Camaldulensium consecravit 116 .
 
 
-[0907C] {#pl.134.0907c}
+[907C] {#pl.134.907c}
 1059. Conventui Mediolanensi subscribunt Atto presbyter; Atto diaconus; Atto subdiaconus 117 . Concilio Romano sub Nicolao II subscribunt Atto, episcopus Novariensis; Atto, episcopus Fulinensis 118 . Invenitur etiam nomen Attonis episcopi Reatinus. Verum cum ibidem subscriptus inveniatur « Girardus, episcopus Reatinus » dubius est Atto iste Ughello 119 . Dubitationem etiam majorem injicit antiquus Vaticanus codex, ubi, qui huic synodo interfuit, appellatur. Secundus episcopus Reatinus; cujus Secundi mentio exstat in donatione quadam Ecclesiae Reatinae facta. Atto, episcopus Reatinus, cum Attone Novariensi subscriptus invenitur concilio Romano sub Gregorio VII, anno 1081. Suspicor ergo concilia ista duo Romana confusa, et subscriptiones ab uno ad aliud translatas.
 
 
-[0908A] {#pl.134.0908a}
+[908A] {#pl.134.908a}
 1061. Atto, Bergomensis episcopus, hoc anno electus archiepiscopus Mediolanensis 120 .
 1063. Azo, presbyter et monachus atque abbas monasterii sanctae Reparatae Camaldulensis O 121 .
 1067. Atto sive Panzo, Adriensis episcopus, Mediolanensis, cui cathedrale templum absolvit, e vivis exemptus anno 1078 122 .
@@ -143,7 +142,7 @@ Atto, episcopus Fulinensis [ al. Fulginensis] una cum Attone Centumcellensi subs
 1071. Atto, archiepiscopus Mediolanensis qui in summa ejus Ecclesiae perturbatione, cum Guidone archiepiscopo mortuo ab Henrico imperatore intrusus esset, Gothofredus studio Erlambandi Ecclesiae defensoris canonice electus est, ejusque electio a Romano Pontifice probata. Quia tamem nunquam episcopalem ordinationem accepit, locum non invenit in catalogo archiepiscoporum Mediolanensium apud Papebrochium 124 .
 
 
-[0908B] {#pl.134.0908b}
+[908B] {#pl.134.908b}
 1075. Atto, episcopus Lucerinus, interfuit concilio Beneventano, eique subscripsit: « Ego Azzo Lucerinus episcopus 125 . »
 1078. Atto, cardinalis Mediolanensis apud Martenium 126 .
 1079. Azo monachus, in monumentis celebris Patris, abbatis Galletti 127 .
@@ -154,7 +153,7 @@ Atto episcopus Novariensis, et Atto episcopus Reatinus concilio Romano interfuer
 1092. Azzo, ex subdiacono S. R. E. diaconus, cardinalis sub Urbano II 132 .
 
 
-[0908C] {#pl.134.0908c}
+[908C] {#pl.134.908c}
 1102. Atto de monte Burranzonis, testis donationis a Mathilda factae E. R. 133 .
 1103. Azzo Aquensis 134 interfuit concilio Romano 135 . Invenitur etiam in placito anni 1125 apud Muratorium 136 .
 1115. Atto Arelatensis epistolam scripsit hoc anno, quam refert Martenius 137 .
@@ -163,7 +162,7 @@ Atto episcopus Novariensis, et Atto episcopus Reatinus concilio Romano interfuer
 1119. Atto, archipresbyter sanctae Mariae in via Lata subscribit electioni Callixti II: « Ego Atto archipresbyter in via Lata sanctae Mariae cum omnibus clericis ejusdem ecclesiae laudo et confirmo 140 . »
 
 
-[0909A] {#pl.134.0909a}
+[909A] {#pl.134.909a}
 1119. Atto Vivariensis interfuit concilio Rhemensi 141 .
 1120. Atto, Arelatensis episcopus, interfuit concilio Tolosano 142 , ex quo Callixtus II, epistolam dedit Pontio Anianensi abbati adversus illum et monachos Casae Dei. Subscribit concilio Viennensi anni 1124 143 : « Ego Atho, Arelatensis archiepiscopus, laudo et subscribo. » Ejusdem epistolam ad G. Ademarium profert Martenius 144 .
 1120. Atto, archidiaconus Placentinus, eligitur archiepiscopus Pisanus, decessitque anno 1122 145 .
@@ -171,7 +170,7 @@ Atto episcopus Novariensis, et Atto episcopus Reatinus concilio Romano interfuer
 1125. Atto, episcopus Pistoriensis, antea abbas Vallisumbrosae, celebris est scriptor Vitae sancti Joannis Gualberti, quam Mabillonius edidit 147 , et Bollandiani 148 . Celebrior etiam vitae sanctitate: quare fuse de eo in Actis sanctorum Papebrochius 149 . In serie abbatum Vallisumbrosae apud Zachariam 150 octavus recensetur. Ughellus episcopum Pistoriensem vigesimum facit 151 , et Innocentii II ad eum diploma refert.
 
 
-[0909B] {#pl.134.0909b}
+[909B] {#pl.134.909b}
 1128. Azzo, Camaldulensis abbas sanctorum Justi et Clementis Volaterrarum 152 .
 1129. Atto Trecensis 153 interfuit concilio Parisiensi. Memoratur in bulla Innocenti II, anno 1142 154 .
 1120. Actus, seu Azzo, Placentinus praepositus Ecclesiae collegialis sancti Antonini Placentiae, renuntiatus ab Inncentio II cardinalis sanctae Anastasiae 155 mense Decembri, anno 1130 vel 1133. Reperitur subscriptus in diplomate anni 1137 Innocentii II 156 .
@@ -181,45 +180,45 @@ Azo, prior Camaldulensis 159 .
 1143. Actius, seu Atus, aliis sanctus Atto secundus, Florentinus episcopus, cujus exstat 160 epistola Oprando abbati sancti Salvii in ejus monasterii et monachorum gratiam, quorum expertum se esse charitatem dicit in necessitate sua, qua gravabatur pro expensis, « quas pro ecclesiastico officio recuperando Romam saepe eundo et redeundo fecerat. » Ex quo colligunt censuris ipsum fuisse irretitum, quibus ut se exueret, Romam petere coactus est.
 
 
-[0909C] {#pl.134.0909c}
+[909C] {#pl.134.909c}
 1149. Azo Camaldulensis, abbas sanctae Mariae, Florentiae 161 .
 1174. Atto, abbas sancti Salvatoris de Sexto, nominatur in sententia Pisanorum judicum in controversia inter ipsum et Ubaldum archiepiscopum Pisanum 162 .
 1174. Atto. archipresbyter sancti Flaviani, episcopus Aprutinae Ecclesiae seu Terami, qui sancti Bernardi corpus in decentiorem locum transtulit 163 .
 
 
-[0910A] {#pl.134.0910a}
+[910A] {#pl.134.910a}
 1193. Atto, ejusdem Ecclesiae episcopus, post Guidonem successorem Attonis, cujus mentio in privilegio Henrici VI imperatoris Asculanae Ecclesiae concesso. Memoratur quoque in donatione ejusdem Henrici Berardo, archidiacono Asculano, mox Messanensi archiepiscopo 164 .
 1197. Atto, episcopus Camerinensis 165 .
 Ultra hoc saeculum XII non progredimur; quod nimirum ultra non assurgant hoc nomine ecclesiastici viri, quos scripsisse capitularia comperimus, et quorum causa duntaxat alios recensere aggressi sumus. Caeterum ita usitatum praesertim saeculo XII coepit esse hoc nomen, ut in cognomen familiae nobilis Pisanae transierit, cujus capita dicebantur de domo Azzonis, de quibus exstant vetera monumenta 166 . Nunc ergo de Attonibus dicemus, qui ad propositum nostrum maxime conducunt, et fuerunt capitularium auctores.
 VI. Incipimus ab Haytone Basileensi; cujus plura opera feruntur; sed maxime capitulare quod Lucas Dacherius « nobilissimum ejus fetum » vocat 167 , ediditque primus. Cum enim indicium operis hujus ei fecisset Emericus Bigotius, Roma reversus Parisios, Dacherius a Joanne Bona (postea S. R. E. cardinale tunc Fuliensium abbate generali) postulavit impetravitque descriptum ex codice Barberino. Addidit 168 , cum illud ederet Dacherius, exstare etiam in codicibus Vaticanis 1146, 1147, 1148. Exstat et in codice nostro Holsteniano eodem titulo, quem repraesentavit Dacherius. Hinc translatum est in collectionibus conciliorum Labbeana 169 , Harduini 170 etc. Labbeus testatur ultra anni 822 differri hoc posse. Ad annum 816 retulit illud Mabillonius 171 , speciminis etiam loco recitans capitula nonnulla. Obiit enim anno 836. At ex Hermanno Contracto, Augiae monacho, idem 172 et ante annos tredecim ad Augiae monasterium redierat, Erlebaldo discipulo antea suo monasterii cura commissa, anno scilicet 822, aut 823. Bene ergo illud a Labbeo constitutum est: nam quo praecise anno dederit, pro certo constitui non potest. Fuisse jam episcopum, anno 811, cum missus est in Orientem constare videtur: nam episcopus nominatur. Hinc auctores incerti a Pithoeo editi 173 : « 811. Imperator legatos suos Constantinopolim misit Haydonem Basileensem episcopum, et Bug. comitem Turonicum, et Aio Longobardum de Aquileia ad confirmandam cum Nicephoro pacem. » De hac legatione laudatur Mabillonius 174 ostendens prosperum ejus exitum, contra quam scripserat Sangallensis monachus, qui tamen Hattonem vocat, praecellentissimum mente et corpore virum. Haec est legatio cujus Hatto Hodoeporicum scripsit; qui nondum lucem vidit: de quo alioque opere anonymus Mellicensis a Pezio editus 175 . « Hetto, venerabilis Augiensis coenobii presbyter temporibus Ludovici, mirabilem visionem cujusdam Augiensis monachi, nomine Wettini, quam eductus e corpore vidit, qui et reductus post triduum obiit, prosa describit. Idem, postmodum Basileae episcopus factus, cum Bugone et Aione comitibus Constantinopolim missus, suum describit hodoeporicum. » De hoc pariter opere Hermannus ad annum 824: « Augiae Wettinus monachus e corpore ductus et reductus post triduum obiit, cujus visiones Heito episcopus prosa, et Walachfridus heroico metro scripsit. » Wettini visum ab Hettone nostro descriptum editum est cum visionibus sancti Methildis, Hildegardis, etc., Parisiis, 1513, typis Henrici Stephani, et cum Walafridi Strabonis ejusdem descriptione hexametro versu a Mabillonio 176 cum Balutii epistola. Sed maxime legendum ejusdem Mabillonii de ea et similibus rebus judicium in auctoribus 177 . Obiit Hetto Basileensis, anno 836, quemadmodum laudatus Mabillo statuit 178 , et Pagius 179 ex auctoribus Wingartensibus, Augiensibus et sancti Galli. Floruit Herto magna apud Carolum magnum gratia: quare inter episcopos, quos Caroli testamento subscripsisse legimus, invenitur Hetto, episcopus Basileensis, idemque Augiensis abbas. Hanc gratiam virtutibus sibi suis collegit. Quinquennis venerat ad coenobium Insulanense, seu Augiense (utroque enim nomine vocatur); in quo ex Walafrido 180 sub abbatibus praesertim Joanne, Petro, et Waldone, velut aurea stella, fulgebat. Cum ejus fama ad Caroli aures pervenisset, ab eo in palatium vocatus est, et invitus ad Basileensem episcopatum promotus: eo postea relicto, ad monasterium suum rediit, ut diximus. Laudatur in Vita sancti Menginradi eremitae 181 . « Fuit autem tunc temporis in ipsa insula abbas, nomine Hatto, vir valde in doctrina, et operibus bonis morumque nobilitate fulgens, qui et Basileensis Ecclesiae praesul exstitit, quo actuosae vitae negotia respuente, atque ad contemplativae vitae pulchritudinem se transferente, » etc. Veterum de eo scriptorum loca retulit Dacherius 182 , et crebra ejus mentio in Benedictinorum auctoribus. Addo nihil aliud videri, quam hujus capitulare quod in catalogo mss. Augiae divitis apud Legipontium 183 inscribitur Hattonis nomine « ordinationes pro presbyteris suae dioeceseos. »
 
 
-[0911C] {#pl.134.0911c}
+[911C] {#pl.134.911c}
 VII. Alterius Attonis capitulare codice Holsteniano nostro continetur, nimirum Vercellensis 184 , quod capitula habet centum hoc titulo: « Incipiunt capitula canonum excerptorum de diversis conciliis, decretalibus, statutis atque epistolis congruentium ad forense judicium, collecta tempore domini Attonis episcopi. » Edidit haec capitula Dacherius 185 titulo alio, nimirum: « Attonis II Vercellensis episcopi, capitulare; » quae ex Vaticano codice sibi misit Joannes Bona, ut in praefatione narrat Dacherius scripta anno 1664. Cum vero male mulcatus vitio temporis fuisset Vaticanus codex, obtinere non potuit exemplum codicis Vercellensis, ut emendaret. Sed Vercellensem expressit nuper clarus vir Carolus Burontius del Signore editis Attonis operibus et capitulari hoc eodem illo Dacheriano titulo, anno 1768. Capitula uti sunt in codice nostro, ita etiam in memorata editione 186 , et apud Dacherium. Sed mirum est priora capitula duo « 1. Admonitio pontificis ad presbyteros, qualiter erga subditos agant. Obsecro vos, fratres dilectissimi, ut erga subjectarum plebium profectum et emendationem vigilantissima cura laboretis, etc. 2. Retractio ejusdem, et de ordinis discretione, bonaeque vitae exhortatione. Veraciter nosse debetis, » etc., edita a Baronio 187 nomine Theodulphi Aurelianensis, cum aliis Theodulphi capitulis, quae ab Attonis capitulis prorsus discrepant. Ex Baronio eadem vulgavit cum Hincmari epistolis Joannes Busaeus 188 , illata deinde in collectiones conciliorum Labbei 189 , Harduini 190 , etc. Quod confirmat virorum eruditorum opinionem, quae ad usum ecclesiarum erant ex diversis scriptoribus selecta, omniaque unius insignioris auctoris nomine data. Cum vero Dacherius ejusdem Attonis opera alia vulgasset, libellum scilicet de Pressuris ecclesiasticis, et epistolas cum frequentioribus lacunis ob codicis Vaticani vitium, eadem integriora Vercellensis editor repraesentavit, et praeterea Commentarium, quem Attoni huic tribuit, in omnes Pauli Epistolas. Verum nec, ut ipse narrat, posteriores partes duas tractatus de Pressuris ecclesiasticis integras, quibus ea supplerentur quae desunt apud Dacherium reperire potuit, nec aliud Attonis opus quod Polypticum et Perpendiculum 191 appellavit quo noxia redarguere, et honesta sancire decet. Clarus Mazzucchellus 192 annotat a Piccinello 193 aliud opus Attoni tribui adversus libidinosos, helluones, et aleatores, sed simul animadvertit simile opus ascribere Rossottum Attoni Avogadro, Vercellensi pariter episcopo.
 
 
-[0912B] {#pl.134.0912b}
+[912B] {#pl.134.912b}
 VIII. Atto II, in Dacherii titulo hic vocatur quod alius praecesserit in eadem Vercellensi Ecclesia episcopus ex Ughello, quod pariter sensit Rossottus 194 ; « at unius tantum memoria, scribit Vercellensis editor 195 , apud nos exstat Attonis scriptis factisque celeberrimi; alterius autem cujusvis, qui hinc vel praecesserit annis vel subsecutus sit. nihil in monumentis habemus. » Caetera Attonis hujus obscura sunt, quemadmodum idem vir eruditus probat: qui tamen suspicatur a Longobardia Vercellas venisse: atque indubitatum esse asseverat ad episcopatum pervenisse anno 924 et 196 Ragemberto successisse. Itaque a vero aberravit Dacherius Ughellum secutus, et annum episcopalis cathedrae assignans 945. Hoc manifeste refutatur ex placito Papiae habito ab Hugone rege apud Muratorium 197 , ubi una cum Ratherio, Epoderiensi episcopo interfuit Atto episcopus, anno 935. Ejus virtutes, et quanto calamitosissimis temporibus plebi suae subsidio fuerit demonstrat del signore, edito diplomate quo ad subveniendum egentibus praedia possessionesque suas liberalissime cessit: cui diplomati dato anno 945 ipse subscribit sic: « Atto, gratia Dei episcopus a me facto subscripsi. » Donatus vero ipse quoque est, id est ejus ecclesia, alveis fluminum cum insulis, ripis, etc., a regibus Hugone et Lothario, ex alio diplomate ab eodem auctore recitato. Adhuc in vivis fuisse Attonem anno 948 colligitur ex diplomate apud Muratorium 198 eo anno dato, cui ipse subscriptus invenitur. Quo anno obierit non constat. Hoc solum scimus anno 964 Ingonem ejus successorem episcopum fuisse. Addo exstare ad Attonem epistolam Ambrosii presbyteri Mediolanensis (qui ex claro Saxio 199 floruit circa annum 850), editam in spicilegio Dacherii, cum hunc Atto consuluisset de conjugio eorum, qui ob baptismum cognationem spiritualem contraxerant: consuluerat etiam eumdem Atto de canonibus quibusdam Patrum orientalium. Capitularia Attonis utriusque, de quo hactenus dixi, Basileensis et Vercellensis, jampridem in lucem prolata fuerant, et cum minima sint ea, in quibus codex noster ab editis differt, non existimavi facturum operae pretium si iterum edidissem.
 
 
-[0913B] {#pl.134.0913b}
+[913B] {#pl.134.913b}
 IX. Tertius est Atto, cujus capitulare nondum vulgatum habet Holstenianus codex hoc titulo: « Attonis cardinalis presbyteri capitulare. » Quis hic Atto fuerit non pronum est dicere, cum nihil aliud quam quod hoc titulo habetur eum nobis patefaciat. Quinque sunt hoc nomine (nam, ut diximus, Atto, Hatto, Azzo, idem valent) qui recensentur cardinales ab iis, qui eorum res gestas seu nomina colligere (non enim ad cardinales S. R. E., de quibus nunc loquimur pertinet « Azo canonicus et cardinalis » qui, anno 1023, memoratur in monumentis, quae clarus Pater abbas Gallettus de Gabio Latinorum oppido collegit 200 ; fuere enim, qui canonici ecclesiarum quarumdam cum essent, « canonici cardinales » dicerentur; quorum septem Ecclesiae Bisuntinae indulsit anno 1051 Leo IX 201 , « qui cum dalmatica, mitra, sandalis, chirothecis ad altare illud ordinati missas ibi facerent, quorum unus loci illius decanus annulo etiam ad missarum solemnia uteretur. » Hinc scriptor historiae fundationis archiepiscopatus Magdeburgensis editus a Meibomio narrat jus hoc attributum ejus Ecclesiae archiepiscopo « ut inter cardinales episcopos Romanae sedis consortium haberet; praeterea duodecim presbyteros, septem diaconos, sexdecim subdiaconos cardinales ad morem S. R. E. ordinare posset: qui ad principale altare ministrantes quotidie, excepto jejunio, dalmaticis, festis vero sandalis uterentur. » Ex veris propriisque Romanae Ecclesiae cardinalibus, qui huc pertinent, primus est Azzo, qui sub Gregorio V vixit, et anno hujus pontificis primo, id est, vulg. aer. 996, subscripsit pontificis illius diplomati Romae dato VI Kal. Jun., pro monachis coenobii Amiatini contra Arialdum, seu Esualdum episcopum Clusinum 202 ; quod diploma legitur apud Ughellum 203 : « Azo episcopus sanctae Ostiensis Ecclesiae. » Celeberrimi auctores annalium Camaldulensium 204 annotant Azonem hunc in episcopis Ostiensibus praeteritum ab Ughello esse, nec praeteriri debuisse. « Ipsi vero diploma producunt 205 Benedicti VIII, pro abbatia Burgensi, datum per manus Azzonis episcopi sanctae Ostiensis Ecclesiae, et bibliothecarii sanctae apostolicae sedis anno 1013. »
 
 
-[0914A] {#pl.134.0914a}
+[914A] {#pl.134.914a}
 Alter est Atto, cujus titulum ignoravit Ciacconius 206 et Panvinius 207 . Sed ab Alexandro II creatum dixit, perhibetque acerrimum fuisse vindicem adversus schismaticos Gregorii VII; dubitatque an Praenestinus episcopus fuerit. Hunc et Palatius memoravit 208 .
 Tertius est Azzo ex subdiacono S. R. E. diaconus cardinalis ab Urbano II creatus, quem Ciacconius ait 209 diplomatibus pro monasterio Cassinate, et Ecclesia Salernitana subscripsisse. Ex Palatio 210 interfuit concilio Vastallensi celebrato a Paschali II.
 Quartus est Actus seu Azzo, Placentinus praepositus Ecclesiae collegialis sancti Antonini Placentiae, ab Innocentio II renuntiatus cardinalis sanctae Anastasiae mense Decembri anno 1130, vel 1133. Consecrata ecclesia cathedrali Ferrariensi sancti Gregorii, obiit sub eodem Innocentio: atque hic de ejus decessu ad canonicos sancti Antonini Placentiae scribit 211 : « De morte quidem charissimi filii nostri Azonis, presbyteri cardinalis praepositi vestri, tanto amplius condolemus, quanto magis personam ejus amabamus, atque in ejus obitu majora sanctae Romanae Ecclesiae, et nobis obsequia sunt subtracta. »
 
 
-[0914B] {#pl.134.0914b}
+[914B] {#pl.134.914b}
 Quintus est Azo, presbyter cardinalis sanctae Anastasiae; quem Tudertinum ex familia de Actis (infirmo ex nomine argumento capto) facit Jacobillus 212 . Hic Innocentii II diplomati anni 1135, XIII Kal. Jul. dato Petro praeposito Bergomensi subscriptus invenitur apud Ughellum 213 : « Ego Azo, presbyter cardinalis titulo sanctae Anastasiae. »
 X. Videamus nunc utrum ex his aliquis sit Atto capitularis nostri auctor. Planum est neminem ex tribus postremis esse posse: nam quem ultimo loco nominavi, titulum habuit sanctae Anastasiae; reliqui duo fuere diaconi; noster vero presbyter tituli sancti Marci. Dubitari ergo potest an unus sit ex duobus primis, vel alius nobis hactenus ignotus. Dubitantibus tamen opportune occurrit vetus monumentum apud Martenium 214 ; in quo cum Gregorius VII, anno ejus pontificatus 9, id est, 1081, convenientibus simul episcopis, cardinalibus, abbatibus, archipresbyteris, ut dicerent utrum bona ecclesiarum possint poni in pignore, pro pecunia colligenda ad resistendum Wiberto archiepiscopo Ravennati, Romanam sedem invadere conanti, statutum est sacras res ecclesiarum nullatenus in militia saeculari expendendas, nisi in alimenta pauperum, in sancto usu rerum divinarum, et redemptione captivorum. Huic decreto subscribit inter caeteros « Atto cardinalis sancti Marci 215 . » Vivebat ergo anno 1081, et secundus est ex iis, quos nominavi. Patriam etiam ex vetere alio monumento elicere me posse puto apud eumdem Martenium 216 , cui hic est titulus: « juramentum Berengarii Turonici factum Romae in ecclesia Lateranensi de Eucharistia tempore Gregorii VII papae. » Est autem fragmentum concilii Romani anno 1078, in quo, quod alias fecerat, fecitque postea renovatum a se errorem ejuravit, et Papae satisfecit, si quod hic dicitur audimus: quare additur: « mecum sentientibus in eis qui cum papa erant episcopo Portuensi, episcopo Sutrinensi, episcopo Terracinensi, cardinalibus Attone Mediolanensi, monacho Tudensi Romanae Ecclesiae cardinali, nomine Deusdedit, Petro ancellario, etc. » Nam si temporum rationem habeamus, haec congruere videntur, nec credibile est duos fuisse eodem tempore Attones cardinales.
 
 
-[0915A] {#pl.134.0915a}
+[915A] {#pl.134.915a}
 XI. Dubitatum est an Atto hic cardinalis episcopus fuerit Praenestinus. Asseruit Panvinius, Ughellus eum praeterivit. Sed Julius Ambrosius Lucentius 217 scripsit: « Atto, presbyter cardinalis creatus ab Alexandro secundo, Gregorii VII in tuendo jure constans contra schismaticos, a Panvinio episcopis Praenestinis inseritur, praeteritur ab Ughello, nullam de eo fortassis notitiam habuit; haesitans non deliberat Oldoinus. Nos, cum ad annum usque 1092, nullum habeamus post Ubertum, alterius Praenestinorum episcopi mentionem, nescio cur non deferendum sit tanto viro, qui Attonem ex presbytero cardinali Praenestinum episcopum enuntiat, nostro non contradicente Ughello. » Lucentio subscribere videtur Leonardus Cecconius in Historia Praenestina 218 Uberto episcopo Praenestino subjiciens hunc Attonem; cui anno 1092 jam successerat Berardus seu Bernardus. Tempore ergo episcopatus, Praenestinis sacerdotibus suis hoc capitulare dedisse credo, nuncupans se cardinalem sancti Marci vel quod titulus dimitti tunc non soleret, vel quod nuncupationis loco illa denominatio prior retineretur.
 
 
-[134] {#pl.134.134}
+[134] {#pl.134.134.2}
 Leonis Allatii diatribae tres ineditae de Nicetis, de Philonibus, et de Theodoris, a me vulgabuntur ex codice mihi extra Vaticanam bibliothecam cognito. [A. MAIUS.] Intelligit, puto, auctor N. Vernatiam, Graecum linguae patriae in bibliotheca Vaticana scriptorem, ad quem multa Allatii scripta pervenerant. [A. MAIUS.] Biblioth. med. latin., V. Hatto. Ib., V. Ahytho. Ib., V. Adto. Ad d. 22 maii, tom. V, pag. 194, edit. Antuerp. Antichità Estensi tom. I, II. Tom. I, Thesaur. anecd., pag. 5. Antiquit. med. aev., tom. III, col. 1073. AA. Estens. sub. init. Cap. 21, pag. 197. Dissert. XII, tom. 3, col. 728. V. eumdem annal., ad A. 365. Ad A. 109. Antiq. med. aev., tom. 3, col. 1073. Ib., dissert. 33, V. addizzare. Anecd. med. aev., pag. 176. AA. Bened. ad A. 672, num. 20, et Act. SS. saec. II, part. 2. pag. 985, et saec. III, part. I, pag. 472. Tom. I, pag. 153. In praef. tom. VI, Spic. Pag. 125. Tom. I, pag. 281. Tom. III, part. I, pag. 199. Num. 20, tom. II, pag. 251. Ad. A. 799, num. 5. Tom. I, Germ. sacr., pag. 152. Ad d. 27 Aprilis, tom. III, pag. 488. Ad d. 10 Jul. tom. III, pag. 33. AA. Bened., ad. A. 667, num. 61. Ib., ad. A. 840, num. 26. Tom. I, Thesaur. anecd., pag. 149. Ib., pag. 335. In AA. Bened., ad A. 740, num. 52. Saec. IV, part. 2. pag. 63. In Epp. Vercellens., tom. IV, Ital. sacr., num. 26. In Annal., ad A. 769, num. 1. Ib., ad A. 783, n. 41. Ap. Baronium, ad. A. 722. Ap. Mabillon., tom. IV. Anecd. Ex epist. C. Caroli 90 et 91. col. 92 et 83. Ex Anastas. ap. Baron., ad h, A., numer. 8. In episc. Part. 1, Lalisb. in Arnon., pag. 84. Tom. IV., Analect., pag. 526. Ap. Baronium. A A. Pithoeani, et Baronius, ad A. 812, num. 12, 14. V. Mabillon. Hansizius, Germ. sacr. tom. II, pag. 122. Id., tom. I, pag. 152. Ap. Zachar., de epp. Cremonens., pag. 62. Dissert. 31, tom. II Antiquit. med. aev., pag. 977. Collect. Hard., tom. IV, col. 1237. Mabill., saec. III, Ben. part. 2, pag. 613. Tom. VII, CC. Labbe, col. 1865. Saec. IV. Ben. part. I. p. 431. Ib., pag. 578. Tom. IV., coll. Hard., col. 1373. Ughell. in epp. novar., num. 31. Mabillon. ad h. A., num. 5. Collect. Hard., tom. V., col. 490. Baron. ad A. 860, num. 14. Id., ib., num. 23. Analect., tom. II. Ad h. A., num. 567. Saec. IV, Ben., pag. 522, 541. Collect. Hard., tom. VI, col. 159. Id., ib., tom. IV, col. 192. AA. med. aev., diss. 62, col. 203, tom. V. AA. Bened., ad. A. 890, num. 57. Ib., ad A. 912, num. 71. Ad. A. 891, num. 8. Collect. Hard., tom. V, col. 436. Ib., col. 654. Ib., col. 481. In diplom. apud Murator., tom. III, col. 143. Dissert. 72., AA. med. aev., tom. VI, pag. 193. Ap. Mabillon. saec. V., Bened., pag. 80. AA. ad h. A., num. 40. Diss. 31, tom. II Antiquit. med. aev., pag. 5. Ib., pag. 942. Diss. 66, tom. V, pag. 559. In. epp. Vercellens., num. 44. AA. Bened., ad h. A., num. 56. Ib., ad h. A,, num. 86. Mansius, tom. I, supplem., col. 1155. Cl. P. Gallett. Gab., pag, 49. Baronius, ad A. 961, num. 1. Collect. Hard., tom. VI, part. I, col. 626. Mansius, tom. I, supplem., col. 1157. Mabillon. ad h. A., num. 97. Ad A. 968. In epp. Tudert., num. 19. Collect. Hard., tom. VI, col. 690. Mabillon., in AA. Bened., ad h. A., num. 81. Ughellus ex Fayno. AA. med. aev., tom. VI, pag. 349. In AA. Estens. Collect. Hard., tom. VI, col. 759. Apud. annal. Camald., pag. 196, V. ibid. pag. 225. Vid. annal. Camald., ad h. A., p. 344. Ughellus, tom. IV. Mansius, supplem. tom. I, col. 1232. AA. med. aev., tom. III, col. 1073. Vid. AA. Camald., ad. A. 1002, num. 1, et in app., tom. IV, n. 97. Ex vet. charta, in app., AA. Camald., tom. I, pag. 277. Tom. II, AA. Camald., ad h. A. Vit. sancti Romuald., cap. 72. In epp. Florentinis, num. 23. Collect. Hard., tom. VI, col. 916. Ib. Gallett. Gab., pag. 141. App., tom. IV, num. 84. Mans., supplem. tom. I, col. 1293, et Mabillon. saec. V, Bened. p. 895. Ap. Ughell. in epp. Teatin., num. 13. Ughell., loc. cit. Breve record., in app. tom. II, AA. Camaldul., num. 89, V. AA. ad h. A. Mans. supplem., tom. I, col. 1328. Collect. Hard., tom. VI, col. 1067. In epp. Reat., num. 16. Ughellus, t. IV, in epp. Bergomens. Ita subscribit diplomati. App., tom. III, AA. Camald., num. 105. Ughellus, in epp. Adriens. Mans. supplem., tom. I, col. 1374. In exegesi de epp. Mediolanens., tom. VII, actor. Mai. Collect. Hard., tom. VI, col. 1554. Tom. IV Thes. anecd., col. 103. Vesterar., pag. 20, et Gab., pag. 24, A. 1077. Tom. I, col. 841. Ap. Marten., loc. cit. In vet. charta, tom. III, AA. Camald., pag. 44. In vet. charta, ib., num. 68, pag. 99. Ciaccon. Baronius, ad h. A., num. 21. Collect. Hard., tom. VI, part. II, col. 1872. Ex Landulpho in chron. Tom. V, AA diss. LXX, col. 1027. Ampliss. collect., tom. I, col. 634. In vet. diplomate ap. AA. Camald., ad h. A., num. 21. Brocchi descriz. del Mugel., pag. 67, et AA. Camald., ad h. A. Mans. supplem., tom. II, col. 347. In collect. Hard., tom. VI, part. II, sub init., col. 1980. Mans., supplem., tom. II, col. 342. Marten. Thesaur., tom. IV, col. 130. Ampliss. collect., tom. I, col. 634. Ex chronico apud Murator., tom. VI scriptor., col. 110. Collect. Hard., tom. VI, part. II, pag. 1115. Saec. VI, part. II, pag. 266. Ad d. 12 Jul., tom. III, pag. 365. Ad d. 22 Maii, tom. V, p. 194. Anecd. med. aev., pag. 176. Ughellus in epp. Pistoriens., t. III, p. 294. In vet. charta, app., tom. III, AA. Camald., num. 218. Collect. Hard., tom. VI, part. II, pag. 1148. Marten., tom. III, Thes., col. 1229. Ciaccon. Append. AA. Camald., num. 236. Ciaccon. In diplomat., tom. III, AA. Camald., App., num. 247. Ibid. Ap. Ughellum, in epp. Florentinis, num. 29. AA. Camald., ad h. A., num. 42. Excerpt. arch. Pisan., ap. Murat., tom. III, AA. col. 1173. Ughellus in epp. Aprutinis. Apud Ughellum. Ughellus in epp. Camerinens. V. AA. Camald. ad A. 1059. tom. II, pag. 215, et ad h. A. tom. IV, pag. 16. V. AA. Camald. ad A. 1186. In praefat. tom. VI. Spicil. Praefat. Tom. VII, col. 1522. Tom. IV, col. 1241. Ad h. A. num. 42. Ad h. A. num. 55. Inter scriptor. XII. Ad A. 811. num. 87. Ad calc. biblioth. Saec. IV, Bened. part. I, pag. 263. Ad A. 824, num. 67. Ad h. A., num. 55. Ad h. A., num. 14. In carm. de vis. Wett. Ap. Mabill. saec. IV, Ben. part. 2, pag. 65. In praefat. Histor. litter., O. S. Ben. part. I, pag. 576. De Attone Vercellensi ejusque operibus Natalis Alex. in S. IX et X, cap. 3, art. 36. Tom. VII, spicil. init. Tom. II, pag. 267. Ad A. 835, num. 5. Moguntiae A. 1602, in 4. Tom. VII, col. 1137. Tom. IV, col. 913. Perpendiculi secundam editionem vulgavit Mansius, primam ego, ut suo loco dixi, MAI. Tom. I, pag. 1221. In Athen. In syllab. script. In praefat. De duobus Attonibus Vercellarum episcopis, recte distinguendis, videsis quae ego dixi ad illorum scripta, et in praefatione, MAI. AA. med. aev., diss. 31. AA. med. aev., diss. 65. Tom. I, bibl. med., col. 44. Pag. 97. In constit. ap. Chifflet. Ciaccon., tom. I, pag. 750. In epp. Clusin., tom. III, col. 618. Ad A. 106, num. 8. App. tom. I, num. 92. T. I, pag. 841. Pag. 68. Tom. I, fast. card., col. 81. Tom. I, pag. 895. Tom. I, pag. 119. Ciaccon. tom. I, pag. 986, et AA. Camald., tom. III, ad A. 1136. In annal. Umbr. In epp. Bergomat., tom. IV, col. 455. Monumentum hoc a Martenio editum, occurrit etiam in calce codicis Vaticani. Unde nos Attonis cardinalis capitulare edidimus, cum his optimis lectionibus, quibus turpia Martenianae editionis menda objurgantur: alimonia pro alimenta, corbonam pro corbanam, Heliodorus pro Eliodorus, portuensis pro portunensis, S. Chrysogoni, pro Chrysogonius, Conon pro Cono, Atto pro Ato, Sabae pro Sabbae, Mauritius pro . . . us. [MAI.] Ampliss. collect., tom. VII, col. 16. T. IV, Thesaur. anecdot., col. 103. In Praenest. epp., num. 22, col. 168. edit Rom. 1704, et in 2. edit Ughell., tom. I, col. 196. Lib. IV, cap. 2., num. 15, pag. 239.

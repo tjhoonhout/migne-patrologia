@@ -1,17 +1,17 @@
 ---
-id: pl.074.1322
-sigla: pl.74.index-of-proper-names
+id: pl.074.1322.la
+work: pl.074.1322
 title: "Index of Proper Names"
-work: "Index of Proper Names"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 74"
+authority-type: father
+edition: "PL 74"
 columns: "74"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1322.xml)"
 status: current
-anchors: "sigla.reference — {#pl.74.colN}"
+anchors: "migne-column — {#pl.74.colN}"
 ---
 
 # Index of Proper Names
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.74.colN}"
 **Author**: Uncertain author  
 **Series**: PL 74  
 **Columns**: 74  
-
 [74] {#pl.74.74}
 Index nominum propriorum
 INDEX NOMINUM PROPRIORUM VIRORUM AC MULIERUM.
@@ -69,5 +68,5 @@ X
 Z 890.--Theodosius monachus, 825, 826.--Theodosius solitarius, 879, 880. Theodotus patriarcha Antiochenus, 854.--Theodotus patriarcha Jerosolymitanus, 870.--Theodotus ex Armenia, 815.--Theodotus Hierapolitanus episcopus, 808. Theodulus, 867. Theognia Anastasii uxor, 158. Theon, sive Theonas abbas cui cohabitabat Serapion, 553, 569.--Theon, sive Theonas abbas, 746. Theonas abbas Alexandriae, 930. Theopemptus, Vide Theoctistus et Theopistus, 510, 637, 665. Theophanes, 868. Theophiles, 792. Theophilus archiepiscopus Alexandrinus, 565, 572, 623, 625, 924.-- Theophilus abbas Laurae Turrium, 873. Theophilus monachus, 224. Theopistus, alias Theoctistus et Theopemptus, 665, 666. Theosebius Cosmetor Antiochenus, 724, 953. Theotecnus, 815. Theudas magus, 311. Thomas abbas, 887. Tiberius imp., 889, 896. Timotheus abbas, 170.--Timotheus anachoreta, 520, 672.--Timotheus, 947.--Timotheus Cappadox, 975.-- Timotheus episcopus, 716. Titianus consul, 983. Toxotius Paulae maritus, 775.-- Toxotius Paulae filius, 971. Traianus magister militum, 786, 978. Troilus episcopus, 193. Tychon martyr, 205. Ursus subdiaconus, 151. Usia, 775, 971. Valens imp., 152, 772, 798, 819, 827, 973.--Valens Palaestinus, 765, 960, 974.--Valens qui excidit, 733. Varus Panos episcopus, 129, 130. Venerea, 775, 971. Victor abbas solitarius, 911. Vigilantius quaestionarius, 217. Vindemius abbas, 651. Vitalius abbas, 197, 198. Xerxes, 814. Zachaeus abbas in Sion, 902.--Zachaeus monachus, 137. Zacharias abbas, 562.--Zacharias discipulus Silvani, 570, 603, 644.-- Zacharias discipulus Moysis, 513, 623, 668, 1005.--Zacharias discipulus Serapionis, 622.--Zacharias monachus, 180. Zardan paedagogus Josaphat, 289. Zareas magus, 341. Zebinas, 845, 846. Zeno Basilii discipulus, 825. Zenobia, 809. Zenon abbas, 494, 569, 598.--Zenon abbas in Syria, 517, 670.--Zenon abbas in Scythi, 531, 637.--Zenon Silvani discipulus, 592.--Zenon imp., 914, 915. Zoilus discipulus Arsenii, 62.--Zoilus emptor Petri Telonearii, 190.-- Zoilus lector Alexandriae, 913. Zosimas monachus in Palaestina, 382. Zosimus Cilix in Sina, 899, 900, 912.
 
 
-[74] {#pl.74.74}
+[74] {#pl.74.74.2}
 In this index, Arabic numbers refer to column numbers printed in the text in bold type.

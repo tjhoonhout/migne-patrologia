@@ -1,17 +1,17 @@
 ---
-id: pl.211.8964
-sigla: pl.211.index-to-stephen-of-tournai
+id: pl.211.8964.la
+work: pl.211.8964
 title: "Index to Stephen of Tournai"
-work: "Index to Stephen of Tournai"
 creator: "Claude du Molinet"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 211"
+authority-type: father
+edition: "PL 211"
 columns: "211"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/8964.xml)"
 status: current
-anchors: "sigla.reference — {#pl.211.colN}"
+anchors: "migne-column — {#pl.211.colN}"
 ---
 
 # Index to Stephen of Tournai
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.211.colN}"
 **Author**: Claude du Molinet  
 **Series**: PL 211  
 **Columns**: 211  
-
 [211] {#pl.211.211}
 Index in Stephanum Tornacensem
 INDEX IN STEPHANUM TORNACENSEM Revocatur Lector ad numeros crassiores.
@@ -55,5 +54,5 @@ W
 X Possessio jurium quae sit, 355. Reginae Ingelburgis encomium, 379. Regula S. Augustini manat ab apostolis, 75. Remensis Ecclesia regularis, 202. Ripatorium abbatia, 149. Robertus Clemens, 111. Salicosa can. reg., 136. Samsonis (S.) Aurel. prioratus can. reg. S. Sepulcri, 19. Sarcocello (abbas de), 154. Sarneio (abbas de), 337. Scholae publicae S. Genovefae Parisiensis, 119, 120. Septimaniae provinciae mores, 112. Signa monachorum tempore silentii, 311. Simoniae labes in archiepisc., 61. Soisiacum villa S. Genovefae, 171. Spinolium villa S. Genovefae, 143. Stallum in choro, 293. Stephanus educatus apud S. Crucem Aurel., 76. Stephanus missus apud Tolosates contra haereticos, 108. Operam dedit studiis cum Urbano S. P. 176. Missus a rege Romam et alibi, 181. Episcopus Tornacensis designatur, 284. Per XV circiter annos abbas S. Genovefae, 309. Interdicto subjicit terram Flandriae, 342, 345, 348. Stephanus sexagenario major, 368. Subditi detrectantes correctionem superiorum Reg. non sunt facile audiendi, 370. Sunebecca (de) priori, 390. Superpelliceum talare, 151. Theobaldus comes Blesensis, 88. Thesaurarius Noviomensis factus monachus apud Ursicampum, 253. Thomas (S.) Cantuariensis martyr, 33. Tituli pro susceptione ordinum, 276. Tornacensis communia Stephano infesta, 358, 359, 360, 361. Trecensem episcopum Stephanus suspendit ab officio, 412. Treugae inter regem Galliae et comitem Fland., 343. Turonensis arch. controversia cum episc. Dolensi, 51, 56, 111, 152, 155, 199. Vexillum ecclesiasticum, 46. Victoris (S.) abbas, 59. Victoris (S.) abbatia celebris, 234 Vita ascetica, 244. Willelmus abbas in Dania, 119. Xenia devotionis, 46.
 
 
-[211] {#pl.211.211}
+[211] {#pl.211.211.2}
 The following index applies only to the works of Stephanus Tornacensis found between columns 0309 and 0580 of this volume. Its citations are to the boldface numbers in text rather than to column numbers.

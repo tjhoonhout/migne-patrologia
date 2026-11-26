@@ -1,17 +1,17 @@
 ---
-id: pl.083.1922
-sigla: pl.83.sermons
+id: pl.083.1922.la
+work: pl.083.1922
 title: "Sermons"
-work: "Sermons"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 83"
+authority-type: father
+edition: "PL 83"
 columns: "83–1220D"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1922.xml)"
 status: current
-anchors: "sigla.reference — {#pl.83.colN}"
+anchors: "migne-column — {#pl.83.colN}"
 ---
 
 # Sermons
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.83.colN}"
 **Author**: Uncertain author  
 **Series**: PL 83  
 **Columns**: 83–1220D  
-
 [83] {#pl.83.83}
 Sermones
 APPENDIX XII. SERMONES.
@@ -188,21 +187,21 @@ SERMO IV.-- De corpore et sanguine Domini in Pascha.
 16. Quid autem mirum est, si ea quae verbo potuit creare, verbo possit creata convertere? Imo jam minoris videtur esse miraculi, si id quod ex nihilo agnoscitur condidisse, jam conditum in melius valeat commutare. Require quid ei possit esse difficile, cui facile fuit visibilia et invisibilia voluntatis imperio suscitare; cui facile fuit hominem de limi materia figurare, imagine etiam suae divinitatis induere; cui promptum est eum sursum revocare de inferis, restituere de perditione, reparare de pulvere, de terra in coelum levare, de homine angelum facere, corpus humanum conforme corpori claritatis suae reddere, et figmentum suum in regni sui consortio sublimare. Ut qui corpus nostrae fragilitatis sumpserat, nos in 320 corpus suae immortalitatis assumat. Ad quam gloriosam resurrectionem piis vos operibus praeparare dignetur, qui regnat in saecula saeculorum. Amen.
 
 
-[1217D] {#pl.83.1217d}
+[1217D] {#pl.83.1217d.2}
 SERMO I. n. 1. De hoc sermone dixi in Isidorianis, cap. 72, n. 8 et seqq. Quibusdam in locis librariorum incuria corruptus est. Pro sacratissimo die praestiterit legere sacratissimo tempore.
 
 
-[1218D] {#pl.83.1218d}
+[1218D] {#pl.83.1218d.2}
 2. Excusus, jejunare praevalet. Sed addendum non, Reliqua, etsi correctione indigent, satis tamen intelliguntur. In Impresso erat non valere, pro quo posui non velle. Quid sit adlucet, non intelligo.
 
 
-[1219D] {#pl.83.1219d}
+[1219D] {#pl.83.1219d.2}
 4. Forte, sufficit sine jejunio.
 6. Videretur legendum, ignorantes . . . non credentes, aut certe, ignorantibus nobis . . . non credentibus, quae locutio apud Isidorum et alios occurrit. Vide not. ad Sedulium, lib. IV, vers. 8.
 9. Aut ego, etc. Corrupta haec sunt, nec sine Mss. ope facile sanari possunt.
 10. Forte, interim vero quod ad praesens, etc. Paulo post reposui ne in terra pereat, pro quo in breviario est, ne inter pereat.
 
 
-[1220D] {#pl.83.1220d}
+[1220D] {#pl.83.1220d.2}
 11. Fortasse, ac sicut corpori vestro nihil, etc.
 13. Secum fieri cupiebat. Sic legendum, vel sibi fieri cupiebat. In Breviario est se fieri cupiebat. Ex aliis sermonibus, de quibus dixi in Isidorianis, cap. cit. 72, tres tantum subjiciam: nam alii aut Isidori non sunt, ut tunc dixi, aut excerpti sunt ex aliis Isidori operibus, etiam homilia quae incipit: Brevis est hujus mundi felicitas, scilicet ex Synonymis, lib. II, num. 91. Quod autem Editor Matritensis ad sermonem 4, num. 11, notaverat, verba, nisi manducaveritis, etc., in congrue baptismo aptari, ut ipsi videbatur, id omittendum censui; nam auctor ejus sermonis non ea baptismo aptat, sed ex eis colligit baptismum conferri parvulis non solum propter gloriam, sed etiam ut vitam spiritualem in se habeant.

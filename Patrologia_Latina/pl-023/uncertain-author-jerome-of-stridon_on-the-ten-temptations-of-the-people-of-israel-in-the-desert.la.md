@@ -1,17 +1,17 @@
 ---
-id: pl.023.2273
-sigla: pl.23.on-the-ten-temptations-of-the-people-of-israel-in-the-desert
+id: pl.023.2273.la
+work: pl.023.2273
 title: "On the Ten Temptations of the People of Israel in the Desert"
-work: "On the Ten Temptations of the People of Israel in the Desert"
 creator: "Uncertain author (Jerome of Stridon?)"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 23"
+authority-type: father
+edition: "PL 23"
 columns: "23"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2273.xml)"
 status: current
-anchors: "sigla.reference — {#pl.23.colN}"
+anchors: "migne-column — {#pl.23.colN}"
 ---
 
 # On the Ten Temptations of the People of Israel in the Desert
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.23.colN}"
 **Author**: Uncertain author (Jerome of Stridon?)  
 **Series**: PL 23  
 **Columns**: 23  
-
 [23] {#pl.23.23}
 De X tentationibus populi Israel in deserto
 DECEM TENTATIONES POPULI ISRAEL IN DESERTO.

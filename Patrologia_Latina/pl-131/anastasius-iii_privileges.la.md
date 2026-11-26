@@ -1,17 +1,17 @@
 ---
-id: pl.131.395
-sigla: pl.131.privileges
+id: pl.131.395.la
+work: pl.131.395
 title: "Privileges"
-work: "Privileges"
 creator: "Anastasius III"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 131"
+authority-type: father
+edition: "PL 131"
 columns: "131–1186B"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/395.xml)"
 status: current
-anchors: "sigla.reference — {#pl.131.colN}"
+anchors: "migne-column — {#pl.131.colN}"
 ---
 
 # Privileges
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.131.colN}"
 **Author**: Anastasius III  
 **Series**: PL 131  
 **Columns**: 131–1186B  
-
 [131] {#pl.131.131}
 Privilegia
 ANASTASII PAPAE III PRIVILEGIA DUO.

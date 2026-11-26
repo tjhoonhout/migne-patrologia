@@ -1,17 +1,17 @@
 ---
-id: pl.210.8956
-sigla: pl.210.to-the-reader
+id: pl.210.8956.la
+work: pl.210.8956
 title: "To the reader"
-work: "To the reader"
 creator: "Charles de Wisch"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 210"
+authority-type: father
+edition: "PL 210"
 columns: "210"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/8956.xml)"
 status: current
-anchors: "sigla.reference — {#pl.210.colN}"
+anchors: "migne-column — {#pl.210.colN}"
 ---
 
 # To the reader
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.210.colN}"
 **Author**: Charles de Wisch  
 **Series**: PL 210  
 **Columns**: 210  
-
 [210] {#pl.210.210}
 Ad lectorem
 AD LECTOREM BENEVOLUM DE SUBSEQUENTI LIBRO.

@@ -1,17 +1,17 @@
 ---
-id: pl.142.6219
-sigla: pl.142.epistle-to-benedict-viii
+id: pl.142.6219.la
+work: pl.142.6219
 title: "Epistle to Benedict VIII"
-work: "Epistle to Benedict VIII"
 creator: "Jordan of Limoges"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 142"
+authority-type: father
+edition: "PL 142"
 columns: "142"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6219.xml)"
 status: current
-anchors: "sigla.reference — {#pl.142.colN}"
+anchors: "migne-column — {#pl.142.colN}"
 ---
 
 # Epistle to Benedict VIII
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.142.colN}"
 **Author**: Jordan of Limoges  
 **Series**: PL 142  
 **Columns**: 142  
-
 [142] {#pl.142.142}
 Epistola ad Benedictum VIII
 JORDANI EPISTOLA Ad Benedictum VIII Romanum pontificem, cui, defuncto Benedicto, responsum dedit Joannes XIX.

@@ -1,25 +1,24 @@
 ---
-id: pl.172.5827
-sigla: pl.172.on-the-passions-alone
+id: pl.172.5827.la
+work: pl.172.5827
 title: "On the Passions Alone"
-work: "On the Passions Alone"
 creator: "Honorius of Autun"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 172"
-columns: "172–0114D"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 172"
+columns: "172–114D"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5827.xml)"
 status: current
-anchors: "sigla.reference — {#pl.172.colN}"
+anchors: "migne-column — {#pl.172.colN}"
 ---
 
 # On the Passions Alone
 
 **Author**: Honorius of Autun  
 **Series**: PL 172  
-**Columns**: 172–0114D  
-
+**Columns**: 172–114D  
 [172] {#pl.172.172}
 De solis affectibus
 DE SOLIS AFFECTIBUS SEU AFFECTIONIBUS LIBER.
@@ -29,21 +28,21 @@ CAP. I. De hemisphaerio. CAP. II. De ortu et occasu solis. CAP. III. De horis ar
 ### CAP. I.-- De hemisphaerio
 
 
-[0102B] {#pl.172.0102b}
+[102B] {#pl.172.102b}
 CAP. I.-- De hemisphaerio
 Hemisphaerium nullus videt, quia si visus super terram dirigitur, et recta linea in firmamentum, tunc non videt dimidium coelum. Respondemus - licet plana sit terra, tamen linea secus terram protensa, etsi sit directa, non tamen est inclinata, sed tumor est, et ubi terra deest, visus adhuc per eamdem lineam descendit usque in coelum, cum nunquam visus possit esse tortuosus; ideoque si plana esset terra, sicut aliqui putant, videret polum utrumque, ita modo cum sit rotunda.
 
 ### CAP. II.-- De ortu et occasu solis.
 
 
-[0102C] {#pl.172.0102c}
+[102C] {#pl.172.102c}
 CAP. II.-- De ortu et occasu solis.
 Quare sol in aestate videtur oriri, et occidere in septentrione, meridie autem esse in austro, sic collige: Cujuscunque vertici immineret polus, ei sol ambiret terram, quasi circa pedes. Recedenti tamen versus austrum, tantum quod aestivi tropici retro aliquid abscondantur, nihilominus tamen in angulo versus septentrionem videmus, quasi acumina ejus paralleli, qui aequaliter undique distat a polo. Ergo et sol in illo existens, non potest hinc et hinc polo esse vicinior. Si enim per lineam quae videtur, deberet sol ab oriente ad ortum pervenire, tunc in meridie polo esset vicinior, quod esse non potest. Hinc enim quaestio, quae sequitur, soluta est: quomodo in ortu solis diametros investigetur, cum videatur oriri per rectam lineam, et umbra orientis solis illic videatur [esse] debere eadem qua etiam insidentis horisonti. Sed notandum est quod oblique oritur, quasi per arcum.
 
 ### CAP. III.-- De horis artificialibus.
 
 
-[0103A] {#pl.172.0103a}
+[103A] {#pl.172.103a}
 CAP. III.-- De horis artificialibus.
 Omni die praeter aequinoctium, sunt artificiales horae, et semper viginti quatuor aequales inter se, sic, ut totum spatium dividas inter se aequaliter in duodecim partes aequales, sive breve sit, sive longum. Naturales autem tantum in aequinoctio.
 
@@ -54,21 +53,21 @@ Est autem altitudo alia climatis, alia solis. Altitudo solis quotidie deprehendi
 ### CAP. V.-- De terra et magnitudine solis.
 
 
-[0103B] {#pl.172.0103b}
+[103B] {#pl.172.103b}
 CAP. V.-- De terra et magnitudine solis.
 Cum philosophi terram centrum esse asserunt, verum dicunt; sicut enim punctum in circulo nullam habet proportionem usitatam, sic nec terra ad superiora. Ideoque cum dicit Macrobius, quod terra sit punctum ad circulum solis, sol autem octies major terra, patet quomodo se habeat terra ad circulum solis; sed tamen quia non est usitata, ideo dicitur centrum illius circuli, utpote multo mitior in comparatione in eum quam sol.
 
 ### CAP. VI.-- De aquae tumore.
 
 
-[0103C] {#pl.172.0103c}
+[103C] {#pl.172.103c}
 CAP. VI.-- De aquae tumore.
 Quaeritur de aqua, si tumorem habeat, quod videtur esse non posse, cum liquida, et descendit usque ad planitiem, sed videndum est quod hoc non est: quippe ejus natura est semper in tumorem descendere, ut videtur in gutta, et ubicunque est aqua, pone oculum in uno littore, jam prae tumore medio aliud littus non videbis
 
 ### CAP. VII.-- De solis vicinitate
 
 
-[0103D] {#pl.172.0103d}
+[103D] {#pl.172.103d}
 CAP. VII.-- De solis vicinitate
 Quanto sol est vicinior, tanto facit longiores dies, verum est, sed radiis est vicinior quam nolim, verum est; ergo facit longiores dies quam nobis? falsum est. Sic determina: longiorem diem facit ejus vicinitas Rhodiis quam prius habuerunt, sed non longiorem respectu aliorum, sed respectu sui.
 
@@ -79,35 +78,35 @@ Item ad hoc quod dicimus plusquam hemisphaerium in ortu directorum signorum. Opp
 ### CAP. IX.-- Quomodo fiat eclipsis
 
 
-[0104A] {#pl.172.0104a}
+[104A] {#pl.172.104a}
 CAP. IX.-- Quomodo fiat eclipsis
 Quare vel totus sol inest eclipsi? Ad hoc dicimus, quod vel visum judicabit: fit autem, ut aiunt, eclipsis sic: etsi nullus homo esset in mundo, tamen necesse est ut luna tamen inferior sit sole, cum fuerit in centro solis, ita quando sit in centro terrae, id est in aequinoctiali circulo, id est in Ariete vel Libra, tunc sua oppositione facit tenebras toti mundo. Aliter autem mihi videtur, sic enim fieri eclipsin non credo posse, quippe cum in hoc septentrionali luce [ for. loco vel limite] simus positi, et luna soli subsit nobis inspicientibus, ad austrum non oboritur luna, nec aliquid impedit, ergo non fit ibi eclipsis. Sic factis tenebris, in eclipsi videntur stellae in die. Nec etiam potest fieri in illo latere zodiaci, sed tantum in hoc, quia dum luna evagatur ad finem latitudinis zodiaci, tunc tantum nostris visibus opponitur. Est autem major luna, quam terra: quia si tota terra esset ignis unus, et aliquis esset, ubi modo est luna, non tanta appareret ei terra inde, quanta nobis videtur luna hinc, id est a terra. Sed opponitur: luna ubicunque sit, potest in omni loco facere eclipsin toti terrae, quia ita magna est, quod totam terram tegit? Ad hoc respondemus: Quia magna res et lata aliqua, prope aufert alicui totum visum, sed remota minus. Videtur mihi: si sol patiatur eclipsim, quod oporteat eum in ecliptica linea pati, licet luna non. Si luna autem patiatur, oporteat eum esse in eclipsi, licet solem non, et hanc secundum nostram rationem, non secundum publicam.
 
 ### CAP. X.-- De lunae saltu.
 
 
-[0104C] {#pl.172.0104c}
+[104C] {#pl.172.104c}
 CAP. X.-- De lunae saltu.
 Saltus lunae nihil aliud est quam detractio unius diei a decemnovennali circulo; quia quod debet contrahi in singulis lunationibus, illud reservatur. Et quia plus in singulis computatur, ergo in una aufertur, unde videre potest per contrarium. In anno bissextili sunt trecenti sexaginta sex dies, hoc non habet de sui solius augmento, cum omnes anni sint aequales, sed quod prius dimissum erat, per singulos annos, hoc in quarto corrigitur, eodem modo ultimus annus embolismatis minus habet uno die aliis annis embolismatibus; quod non est illius anni damnum solius, sed quod in singulis lunationibus prius nimis computatum est, hic corrigitur. Ergo cum dicit auctor, lunam accendi post viginti novem dies, et hora duodecima nondum completa, bene dicit, ut de his minutis dies unus colligatur De oriente in occidentem notantur climata.
 
 ### CAP. XI.-- De oriente et aliis.
 
 
-[0104D] {#pl.172.0104d}
+[104D] {#pl.172.104d}
 CAP. XI.-- De oriente et aliis.
 Ratio videtur, ut qui habent eumdem orientem, habeant et eumdem occidentem, et qui habent eumdem meridiem, habeant et orientem, sed utrumque falsum est, quod habet modo liquebit. Constituamus primo climate virum unum, vel in quarto unum, vel in septimo, in linea directa a septentrione in austrum, tunc ei qui septentrionalis est, prius sol orietur, ut pote longiores dies habeant. Item constituamus a latere australis viri, contra orientem virum, tantum ut cum eo solem videat oriri, qui est septentrionalis, ecce eumdem habent orientem, sed non eumdem occidentem.
 
 ### CAP. XII.-- De meridie.
 
 
-[0105A] {#pl.172.0105a}
+[105A] {#pl.172.105a}
 CAP. XII.-- De meridie.
 Eadem quoque positione hominum videbis eos qui habent meridiem unum, non eumdem habere orientem. Constituti enim in linea a septentrione in austrum, duo priores quos dixi, cum sol ad lineam illam venerit, meridies erit utrique, sed tamen unum orientem non habuerunt. Quippe septentrionalior prius videt solem oriri, utpote productiores dies habiturus.
 
 ### CAP. XIII.-- De cancro et capricorno.
 
 
-[0105B] {#pl.172.0105b}
+[105B] {#pl.172.105b}
 CAP. XIII.-- De cancro et capricorno.
 Dicitur cancer nobis esse vicinior quam capricornus, quod quidam non esse asserere conantur, sic: terra est centrum, sed ad quamcunque partem circuli a centro ducatur linea, aequalis erit; ergo quae a terra ducitur ad capricornum similis est ei, quae ducitur ad cancrum. Tota terra centrum est, superior non quaelibet ejus pars.
 
@@ -118,42 +117,42 @@ Horizon alius terrae, alius coeli. Sed brevis et longus homo differentes habet h
 ### CAP. XV.-- De aequinoctio.
 
 
-[0105C] {#pl.172.0105c}
+[105C] {#pl.172.105c}
 CAP. XV.-- De aequinoctio.
 Affirmant quidam aequinoctium habere illos, supra quorum capita est parallelus aestivus; sic omnis circulus in modum coluri ductus, super caput alicujus videtur ab eo dimidius, verum est; ergo super cujus caput ducitur, aestivus tropicus, tantum videt ejus medietatem, et ita aequinoctium est in illo. Hoc ita esse quidam vere affirmant, sed non est ita, quia propter nostram positionem quodammodo in finibus videtur elevari, et in medio versus Austrum deflecti, et conjungitur ei circulo qui ducitur recte super caput alicujus, ab oriente in occidentem. Sed dicit: super caput cujus aliqua pars sit ejus circuli; quod totus super eum volvatur, quod probare potest: verte globum pro placito tuo, et tene aliquid supra parallelum, et verte, semper circulus opponetur ei qui supra se est. Item est aliud quod obest, scilicet quando plus videt de parallelo; sed dicunt talem esse illius loci naturam, quod hic plus operatur una sexagena quam ibi tres, propter solis vicinitatem.
 
 ### CAP. XVI.-- De die et nocte.
 
 
-[0106A] {#pl.172.0106a}
+[106A] {#pl.172.106a}
 CAP. XVI.-- De die et nocte.
 Dies est sol lucens super terram, vel aer illuminatus, sed in aequinoctio ante solis ortum, et post solis occasum, aer est illuminatus, ergo nox non est aequalis diei. Sed notandum est, quod in talibus locutionibus per causam non attenditur natura rei expressae: gnomonicae enim arti studentes, ab umbra orientis, usque ad umbram insidentis horizonti, tantum diem numerant, et verum est, dum dies est, quando aer illuminatus est: sed aer et in lumine est antequam sit dies, per distinctionem horarum incipiat computari. Item cum de naturali die agitur, viginti quatuor horarum, scilicet diem vocamus, ab ortu ad ortum, quod est conversio firmamenti: sed si quis dicat, quod interea sol gradum unum transierit, et ita in die naturali plusquam firmamentum convertitur, verum est, sed non notatur: quia in tam magno quasi nihil est hic. Itaque propter gradum illum quotidianum fit in anno, ut plures sint coeli conversiones, quam dies, id est, trecenti sexaginta quinque dies, et trecentae sexaginta sex conversiones. Verbi gratia, hodie sol oritur cum primo gradu arietis, cras in secundo, et ita in uno die convertitur totum firmamentum et gradus unus. In secunda die tantumdem. Ita in duobus diebus convertitur firmamentum bis, et duo gradus.
 
 ### CAP. XVII.-- De parallelis.
 
 
-[0106B] {#pl.172.0106b}
+[106B] {#pl.172.106b}
 CAP. XVII.-- De parallelis.
 Forsitan quaerat aliquis, et dignum quaestione videtur, cum ille qui cum esset in medio perustae, videret omnes parallelos in dimidia parte, et inde recederet commutatio loci, mutaret etiam ei parallelos, scilicet ut de quibusdam plus assumeret, de aliis tantumdem amitteret. Quod si est tunc etiam illius aequinoctialis, aut plus assumit, aut aliquid perdidit, quod si fit, tunc non potest in eo fieri aequinoctium. Sed notandum quod fere omnes paralleli mutantur, praeter aequinoctialem. Hoc enim natura facit medietatis.
 
 ### CAP. XVIII.-- Horologiorum diversitas.
 
 
-[0106C] {#pl.172.0106c}
+[106C] {#pl.172.106c}
 CAP. XVIII.-- Horologiorum diversitas.
 Horologiorum varietates scire non est inutile. In concavo enim stante, in terra, in modum pedis, ut mihi videtur: pro varietate dierum, erit et variatio ortuum; sed et umbra, ut reor, in illo per superius labrum vagatur. Impendente vero super terram, non potest, ut aestimo, deprehendi, nisi verus meridies, sed et umbra inferius pervagatur.
 
 ### CAP. XIX.-- Ad inveniendum intervallum in horologio.
 
 
-[0106D] {#pl.172.0106d}
+[106D] {#pl.172.106d}
 CAP. XIX.-- Ad inveniendum intervallum in horologio.
 Tertium decimum intervallum in horologio ad mensuras rerum distinctum, sic invenito: gnomonem in octo partire, et ipsas partes in Horologio aequa mensura divide. Ad unum igitur mensura erit octuplus gnomo, ad duas quadruplus, ad tres duplus, super partiens tertias, ad quatuor duplus, etc. Ad octo partes aequales. Deinde umbra vincit gnomonem, ergo adjecta ad umbram una mensura, umbra ad gnomonem erit sesqui octava, duabus erit sesqui quarta, tribus erit super partiens octavas, et ita in infinitum. Eodem modo si quodlibet intervallum in duo aequalia divisum erit, gnomon est, sed sescuplus ad primum, etc.
 
 ### CAP. XX.-- Quod sol medius numero dicatur.
 
 
-[0107A] {#pl.172.0107a}
+[107A] {#pl.172.107a}
 CAP. XX.-- Quod sol medius numero dicatur.
 Cum sol dicatur medius numero, non spatio, videtur quod jure deberet medius spatio; unde Ovidius dicit de Phaetonte: Utque ferant aequos et coelum, et terra calores, Inferius terras: medio tutissimus ibis. Metam. l. XI, 134.
 Sed cum sit vicinior terrae, non fert aequum calorem superis et inferis. Respondeo: natura caloris est, ascendere, et omni licet sit remotior a superis, tamen recompensatur per naturam ascensus, ut hic operetur vicinitas, illic natura ascensionis.
@@ -161,7 +160,7 @@ Sed cum sit vicinior terrae, non fert aequum calorem superis et inferis. Respond
 ### CAP. XXI.-- De stellarum lumine.
 
 
-[0107B] {#pl.172.0107b}
+[107B] {#pl.172.107b}
 CAP. XXI.-- De stellarum lumine.
 Si a sole lumen accipiunt omnes stellae, et eamdem lucem, tam in die quam in nocte non amittunt, cur in die sicut in nocte non videntur, vel non in nocte sicut in die obscurantur? Respondeo: claritas diurna impedit; in nocte autem videntur, per obscurum aera existentes in lucido.
 
@@ -172,28 +171,28 @@ Sphaeras esse distinctas, et distinctum esse eclypsim, taliter ut sit interstiti
 ### CAP. XXIII.-- Terra unde frigida.
 
 
-[0107C] {#pl.172.0107c}
+[107C] {#pl.172.107c}
 CAP. XXIII.-- Terra unde frigida.
 Licet auctoritatis verba sint, temperari temperatam vicino calore et frigore, hinc inde tamen sic est accipiendum, ut totam nostram frigidam naturaliter esse sciatis, sed a frigida zona, quia multum recessit sol, ideo multum permittit suae naturae, et quae multum habet frigoris, videtur temperare calorem, cum potius calor imminuat intemperata naturalem frigus terrae, minus autem frigida. Sol autem octo sexagenas collustrans perustae, cum in tropico aestivo fuerit, calorem facit his, qui sunt sub hiemali tropico, etsi non adeo vehementem ut prius, ergo videtur ut per totidem sexagenas versus septentrionem aequum calorem sit fusurus; quod si est jam frigida, non est aliqua. Solutio: aer ille perustae solaris corporis praesentia ita incenditur, ut cito calefiat diei praesentia; sed posito sole in capricorno, cum per tredecim sexagenas distet a frigida, ita solaris absentia corporis permittit aerem naturalem terreno frigere consolidare et frigere, ut licet ad eum vicinius quandoque accedat: tamen minus ei dominetur, quam illi remotiori, quoniam praesens accendit, vicinitas enim non tantum confert, quantum diuturnitas et frequentia accensionis, ut de sole videmus in leone remotior, quam in cancro viciniori, plus calido.
 
 ### CAP. XXIV.-- De linea zodiaci.
 
 
-[0107D] {#pl.172.0107d}
+[107D] {#pl.172.107d}
 CAP. XXIV.-- De linea zodiaci.
 Zodiaci lineam utpote obliquam, aiunt longiorem, quam aequinoctialem, quod non est; quia quaecunque linea quocunque modo ducatur, tantum ut transeat centrum, aequalis est aliis. Quod autem ista videtur obliqua, hoc evenit ex parallelorum diversa sectione: tam recta enim in sui natura est ecliptica linea, sicut aequinoctialis.
 
 ### CAP. XXV.-- Zodiacus quo ducatur.
 
 
-[0108A] {#pl.172.0108a}
+[108A] {#pl.172.108a}
 CAP. XXV.-- Zodiacus quo ducatur.
 Quoniam zodiacus oblique ducitur per perustam, quaeritur si sol singulas partes perustae accingat, cum zodiacus nunquam exeat? Solutio: perustam terrae haud dubio peragrat, non perustam coeli. Quod si quis conetur ostendere sic: Sol est longe sub firmamento, et rapitur ab eo contra omnes partes perustae coeli, falsum est. Cum enim ipsa quoque perusta coeli rapta trahat solem, non potest contra ejus partes rapi. Verum autem hoc esset, sed si raptato sole, staret, perusta coeli itidem.
 
 ### CAP. XXVI.-- Planetae quo vadant.
 
 
-[0108B] {#pl.172.0108b}
+[108B] {#pl.172.108b}
 CAP. XXVI.-- Planetae quo vadant.
 Utrique sententiae, sive contra firmamentum vadunt planetae, seu cum firmamento, potest opponi. Contra firmamentum non vadunt, quia nulla res dum rapitur ab alia, potest suo motu praecedere eos sua celeritate, non praecederet eos obliqua, sed directa linea. Et sic sol, aliqua extra zodiacum esset. Quia omnes stellae sunt igneae naturae, ideo ne cesse est ut moveantur, ignis enim semper in motu est.
 
@@ -204,7 +203,7 @@ Hi qui essent in perusta, semper haberent aequinoctium, nec sic dico, quod tantu
 ### CAP. XXVIII.-- De solstitio in cancrum.
 
 
-[0108C] {#pl.172.0108c}
+[108C] {#pl.172.108c}
 CAP. XXVIII.-- De solstitio in cancrum.
 Si in primo gradu cancri sit solstitium, ille nullum habet similem. Altrinsecus autem aequipollent sibi viginti novem gradus cancri, et viginti novem geminorum, et ita respondent sibi primus geminorum et primus leonis, et sic per caetera: nec tamen haec signa sibi sunt opposita invicem, sed a solstitiali loco aequaliter distantia.
 
@@ -212,46 +211,46 @@ Si in primo gradu cancri sit solstitium, ille nullum habet similem. Altrinsecus 
 CAP. XXIX.-- Unde visus recidat.
 
 
-[0108D] {#pl.172.0108d}
+[108D] {#pl.172.108d}
 Proprium est et naturale ut de levigata superficie, visus recidat in conspicientem, certum quod est, sed opponitur de baculo; tango umbram alicujus in aqua, nec tamen eum. Solutio: imo in illo loco ubi videor tangere imaginem, ibi impeditur visus, ne cadat in altum. Visum a levigato relabi, in aliqua sic argumentum astrue: facies posita in luce videtur, visu relabente a speculo. Item averte faciem a luce, ut sint tenebrae in faciem, etiamsi speculum sit in luce, tamen non inspicies faciem tuam, quia dum visus relabitur in tenebris faciei, non videt faciem, tenebris impedientibus. Ideo et Plato tractat de natura speculorum ad probandam sententiam suam de visu; quia dicit, quod ignis exeat per oculos, quia apparet in speculis.
 
 ### CAP. XXX.-- De signis duodecim obscurantibus solem.
 
 
-[0109A] {#pl.172.0109a}
+[109A] {#pl.172.109a}
 CAP. XXX.-- De signis duodecim obscurantibus solem.
 Duodecim signa obscurare solem sic astrue: pone aliquod in mundi umbilico, in superiori hemisphaerio, unum hominem oppositum illi, similiter in umbilico inferioris hemisphaerii, deinde solis medio corpore super horizontem exorto, claritate sua statim sex signa superiora impedit, similique modo in inferiori sua sex, ita duodecim. Ad quod dicendum sic: quod fieri, ut et illi, et huic homini auferat, nec tamen eo minus sex videntur. Sol enim semper totam sphaeram coeli illuminat, utpote in quo est lumen omnium, corporis vero terrae medietatem etiam illuminat tunc, quae in umbra sunt posita, quia per umbram vident, sex signa vident; et ita aliquis habet partem hemisphaerii nostri super suum horizontem. Et ego quia per illuminatum aerem nullum signum video? Ille alter ejusdem hemisphaerii signa videt, sed per umbram: aliud est enim per claritatem videre post umbram, aliud per umbram ad claritatem.
 
 ### CAP. XXXI.-- Quod planetae non semper sint aeque celeres.
 
 
-[0109B] {#pl.172.0109b}
+[109B] {#pl.172.109b}
 CAP. XXXI.-- Quod planetae non semper sint aeque celeres.
 Cum planetae dicantur aeque celeres, hoc esse non potest. Quippe si contra firmamentum vadunt, hi qui sunt superiores plus impediuntur, quam inferiores, et ita aequale spatium non potest conficere eodem tempore superior et inferior. Ideo si dicas: Aeque celeres sunt ad motum, ubi una tantum laboret, quantum alia, si non aeque permoveatur: si enim rapitur, dum contra firmamentum movetur, necesse est vel impediatur; uec enim in ulla duci posset, et non retardari.
 
 ### CAP. XXXII.-- De sole ascendente, et quid efficiat.
 
 
-[0109C] {#pl.172.0109c}
+[109C] {#pl.172.109c}
 CAP. XXXII.-- De sole ascendente, et quid efficiat.
 Notandum est, cum sol versus coelum elevetur, ut in geminis duos dies supra triginta ponat, descendendo recompensat, ita ut opposita signa dividat inter se, quidquid fuit supra triginta. Nam cum unumquodque signum divisum sit in triginta partes, et sol in uno quoque ponere dicatur secundum aequalem divisionem triginta dies, quidquid in geminis plus ponit quam triginta, hoc datur sagittario, et erunt unde duobus sexaginta dies, sicut et caeteris oppositis signis. Item notandum, quod aequinoctialis circulus dividit aequaliter zodiacum, sed non in duo aequa, absides planetarum. Ergo solaris absis minus est a libra ad arietem, quam ab ariete ad libram. Ideoque plures dies ponit in hemisphaerio dextro, quam sinistro.
 
 ### CAP. XXXIII.-- In ariete sol multiplicat dies.
 
 
-[0109D] {#pl.172.0109d}
+[109D] {#pl.172.109d}
 CAP. XXXIII.-- In ariete sol multiplicat dies.
 Item ab ariete in tribus signis duos dies plus ponit quam in reliquis tribus. Nam minutis sedecim horis in cancro, aequipollet cancer tauro in numero dierum et horarum et, ita duo illi dies in geminis supersunt. Aequipollent autem gradus, proximus ante solstitium, et proximus post solstitium, in aequali remotione, si non sol in illis, quippe ab ariete usque ad cancrum sunt nonaginta quatuor dies, a cancro ad libram quatuordecim. Ergo dici non potest, quod solita descendat, sicut ascendit, quia tunc tot dies poneret hic, quot ibi. Item dici non potest, quod ante aequinoctium duos ibi dies praetermittamus: quia tunc oporteret, quod aequinoctialis circulus declinaret ad solem; sed hoc est dicendum: Sol ascendens, prae nimio ascensu parum spatii transit de gradu, descendens autem plus spatii de gradu transit, ita scilicet ut capita hujus sphaerae longius a se distent, quam illius, quam facit ascendens, et ita dies proximus post solstitium non omnino similis est illi, qui fit ante solstitium, sed tamen parum deest, quod tunc in omnes gradus divideretur illud spatium, quod sol consummavit per dies duos ascendens. Quod autem in dextro hemisphaerio plures dies ponit, non nocet ad aequinoctium, quia in paucitate vel pluritate dierum non est vis, sed in medietate. Potest autem in confinio geminorum et cancri, esse et altitudo versus vel erga coelum, et altitudo vicinitatis nobis. Attamen altitudo versus coelum geminis ascribitur, quia ibi finitur altitudo versus nos cancro datur, quia ibi incipit descendens.
 
 ### CAP. XXXIV.-- De linea tendente per centrum.
 
 
-[0110B] {#pl.172.0110b}
+[110B] {#pl.172.110b}
 CAP. XXXIV.-- De linea tendente per centrum.
 Oppositionibus et quaestionibus faciendis, illud praemittas, et scias visum admitti in plano ut terra, et ubi non adhaeret terrae, secundum hoc quod ab oculo descendit, adhuc usque decidat in firmamentum, quod est causa quare hemisphaerium videatur. Item sciendum, lineam tendi per centrum terrae, de polo ad polum, eodemque modo ab oriente in occidentem per centrum terrae in firmamentum. Porro sit unus in medio perustae, et alter in inferiori hemisphaerio oppositus illi, visus illorum non incidet, lineis sic ductis per centrum terrae, in modum crucis, nisi in fine linearum, id est ubi incidit firmamentum. Sol igitur cum venerit ad lineam ductam per centrum terrae, nequaquam adhuc videtur: cum autem venerit ad lineam visus, tunc primum oritur, ergo longius spatium est per quod non videtur, quam per quod videtur. Ergo his, qui sunt in perusta, non potest esse aequinoctium. Adhuc et aliud inconveniens, quod gradus prius oritur quam planeta. Harum oppositionum talis est enodatio: duos horizontes esse, in plano unum, alterum in alto, nullus unquam dubitavit philosophorum. Dimersio ejus quae habetur in plano, per Macrobium innotuit, ejus qui sit in alto dimersio, comprehensioni non subjacet. Sciendum autem autem est hemisphaerium terrae videri non posse, tumore terrae interveniente, hemisphaerium vero firmamenti visu in altum directo videtur. De lineis vero quae se in centro terrae secant, et per terram de polo ad polum, de ortu ad occasum protendi intelliguntur, hoc habeto, quod locum, ubi exire intelliguntur, non vides nec quidquam de ipsa linea, nisi tantum ubi capita earum gradibus junguntur, in ipso firmamento, ut praesens figura docet. Sed dices: Ergo prius videtur gradus solis, quam ipse sol? Ad hoc ita respondemus: Non negamus, nec est inconveniens sane intelligenti, si pars ipsius gradus prius videatur quam sol: nam magnitudo gradus magnitudinem solis infinita et incomprehensibili quantitate vincit, etsi affixus esset ipsi gradui, saepe hoc continget.
 
 
-[0111A] {#pl.172.0111a}
+[111A] {#pl.172.111a}
 Sed non concedo, ubi totus prius emergatur, eodem modo intelligas in occidente partem gradus adhuc apparere, quamvis sole visui jam subtracto. Quare diem naturalem dices, non de ortu solis ad ortum, sed de ortu gradus ad ortum ejusdem,
 
 ### CAP. XXXV.-- An sol diutius sub terra sit, quam super in aequinoctio.
@@ -261,24 +260,24 @@ Quod autem solem dicunt diutius esse sub terra, quam supra in aequinoctio, falsu
 ### CAP. XXXVI.-- De lucifero et hespero.
 
 
-[0111B] {#pl.172.0111b}
+[111B] {#pl.172.111b}
 CAP. XXXVI.-- De lucifero et hespero.
 
 
-[0111C] {#pl.172.0111c}
+[111C] {#pl.172.111c}
 Necessaria igitur ratione probatur, si Venus sit supra solem, quod sit eadem die lucifer et hesperus simul. Nec aliquid inconveniens inde incurrimus, quam hoc quod duos luciferos et duos hesperos habemus. Aliquando namque in una die habemus vel vicinius ad terram, scilicet cum uterque supra solem vagatur, et duos luciferos et unum hesperum, cum unus fuerit supra solem, et alter ante: quandoque duos hesperos et unum luciferum, cum unus fuerit supra solem, et alter retro. Si firmamento longius a terra accessisset, non videremus hemisphaerium. Si solem videremus in linea orientali, tunc plus videremus, quam hemisphaerium, quia oporteret ut per solem dirigeretur visus in coelum, infra quam modo, ubi jungitur lineae orientali in coelo. Cum sol venit ad lineam orientalem, non statim videtur, sic etiam ante occidit quantum ad visum conveniat sub lineam occidentalem; secundum quod igitur dicemus habere aequinoctium? Per solem dici non potest, quia per longius tempus non videtur quam videatur? Respondeo: secundum solem dicitur aequinoctium, quia dum adhuc quasi insideret lineae orientali, pervenit ad ortum ejus canthus, et nec per aquam, nec per horologium posse deprehendi, per majus spatium latere quam videri; quoniam cum sol sit major terra, tam magnum in tam parvo non subito facit notabilem differentiam, regio vero gradus videtur ante solis ortum, stellae vero ejus hebetantur. Venus autem licet raro, tamen quandoque est super solem, prius venit ad lineam visus quam solare corpus, etsi Venus sit minor sole, tamen non tantum, quantum terra. Porro de hoc investigando sagacius non erit inutile.
 
 ### CAP. XXXVII.-- Quod horologium in prima et ultima hora non habeat partes.
 
 
-[0112A] {#pl.172.0112a}
+[112A] {#pl.172.112a}
 CAP. XXXVII.-- Quod horologium in prima et ultima hora non habeat partes.
 In horologio prima hora et ultima non habent partes quia neque primae initium, sed finis tantum attenditur, nec finis ultimae sed initium. Sed quomodo novies in hora sol volvitur, cum aliquid pertinet primam ad horam? De hoc quod sol vadit de linea orientali, inquam, quae oritur, sed oriens non videtur? vel quomodo sibi respondere possunt, circulus coelestis et astrolabii, vel horologii, gnomonem habentes, cum sol in linea praedicta non videatur oriri? Respondetur: Tantae est magnitudinis sol, quod in parvo nullam facit diversitatem, insidente enim alhidada lineae orientali, penetrat radius utrumque foramen: sol enim magnus est, et a terra remotus. Et ideo licet ipse canthus ejus in linea orientali non videatur, tamen non obest instrumentis, quia rationes datae sunt secundum quod deprehenduntur res in instrumento, et ideo etiam secundum solem bene dicitur aequinoctium: quia in instrumento per tantum tempus medietatem circuli percurrit, per quantum tempus non videtur. Et ita ratio, quod aliud habere videtur quam res, sed nos sequamur actum, sicut est deprehensum.
 
 ### CAP. XXXVIII.-- Quod sol ducentesima sexta decima pars circuli sui dicatur.
 
 
-[0112C] {#pl.172.0112c}
+[112C] {#pl.172.112c}
 CAP. XXXVIII.-- Quod sol ducentesima sexta decima pars circuli sui dicatur.
 Cum sol dicitur ducentesima sexta decima pars circuli sui, videtur non esse verum, quia si totidem soles ponerentur ab oriente ad occidentem et inferius, non impleret totum circulum? Respondetur: alius est ille circulus, cujus ipse est ducente sima decima sexta pars, et visus noster fallitur: quia non potest habere in illo circulo, in quo sol volvitur in aethere, sed in ipsum firmamentum cadit; sol autem non est pars circuli firmamenti, sed sui in quo rapitur, qui est terrae vicinus.
 
@@ -289,14 +288,14 @@ An fiat in alto per aequam remotionem mutatio quae fit in plano? Respondetur: si
 ### CAP. XL.-- De gradibus et climatis.
 
 
-[0112D] {#pl.172.0112d}
+[112D] {#pl.172.112d}
 CAP. XL.-- De gradibus et climatis.
 Deprehenso uno gradu in terra per umbram omnes trecentos quadraginta constat investigandos. Item et climata per umbrae variationem inveniuntur. Igitur videtur gradus unus clima unum continere, sed habitabilis nostra quandoque habet sexagenas, unaquaeque habet septem gradus, ideo non quaelibet mutatio umbrae facit clima, sed in unoquoque climate notabilis variatio umbrae in principio, et in medio, et in fine. Quare ergo septimo climate potius quam quadragesimo, duodecim esse dicuntur, de hoc quaerendum est. Planetae omnes dicuntur esse ejusdem celeritatis, quod esse non videtur, quia quanto sunt altiores, tanto magis impediuntur firmamento? Respondetur: vere magis impediuntur superiores, quam inferiores et tamen aequa est omnium celeritas, quia quanto superiores, tanto leviores; quanto leviores, tanto celeriores. Sed firmamentum plus impedit superiores nec mirum, quia naturaliter sunt celeriores, et sic attemperantur inferioribus.
 
 ### CAP. XLI.-- De sole hiemali.
 
 
-[0113B] {#pl.172.0113b}
+[113B] {#pl.172.113b}
 CAP. XLI.-- De sole hiemali.
 Quando sol habet nostrum parallelum, ab hiemali distat octo sexagenas, a septentrionali quinque. Igitur qui sunt in frigida, debent plus habere caloris, quam aliqui qui sunt in perusta? Solutio: nulla pars perustae, super quam sol in anno bis non eat. Ad has autem partes semel tantum venit, non igitur vicinitas sed assiduitas calorem facit.
 
@@ -307,14 +306,14 @@ Non omnes qui possunt habere eumdem ortum, eumdem habere possunt occasum. Proba:
 ### CAP. XLIII.-- Quod non sint aequales meridies et occasus.
 
 
-[0113C] {#pl.172.0113c}
+[113C] {#pl.172.113c}
 CAP. XLIII.-- Quod non sint aequales meridies et occasus.
 Non omnes qui habent eamdem meridiem, eumdem habent occasum. Proba: dicimus qui sunt sub linea quae protenditur de polo ad polum, eamdem habent meridiem, sed non eumdem occasum: quia quando sol habet cancrum, tunc Rhodiis citius occidit, quam nobis, et tardius oritur quam nobis.
 
 ### CAP. XLIV.-- Quod sol sit administrator aethereae lucis.
 
 
-[0113D] {#pl.172.0113d}
+[113D] {#pl.172.113d}
 CAP. XLIV.-- Quod sol sit administrator aethereae lucis.
 Quaeritur cum sol administrator sit totius aethereae lucis, quare non in medio positus sit? Respondetur: sol superior et inferior a luce et calore illustrare debet, sed cum natura sit totius caloris semper ascendere, et nunquam descendere, necesse erat ut vicinior inferioribus, quam superioribus esset.
 
@@ -325,27 +324,27 @@ Quando solare corpus dimidium super horizontem nostrum venit, sex signa in nostr
 ### CAP. XLVI.-- De mediis perustae.
 
 
-[0114A] {#pl.172.0114a}
+[114A] {#pl.172.114a}
 CAP. XLVI.-- De mediis perustae.
 Quaeritur de illis qui sunt in medio perustae, si semper habeant aequinoctium? Respondetur: habent, quia semper dimidios parallelos vident. Item quaeritur: quando sol aequinoctialem habet parallelum, si tunc longior sit dies et nox quam tunc, quando habet tropicus? Respondetur: non, quia non citius volvitur parvissimus circulus in sphaera quam et longissimus. De aequinoctio poteris hoc modo probare: quod si in medio perustae esset positus, omnes parallelos ex dimidia parte videret, quorum unusquisque totus infra viginti quatuor horas evolvitur, dimidius infra duodecim, quamcunque illorum servat sol oriendo et occidendo, in quanto spatio illi evolvitur, in tanto et Sol. Ἀνώμαλοι sunt illi planetae, qui non vadunt in sequenti anno ut in priori, quod maxime Mars facit. Anomale enim sonat, sine regula.
 
 ### CAP. XLVII.-- De ortu matutino et vespertino
 
 
-[0114B] {#pl.172.0114b}
+[114B] {#pl.172.114b}
 CAP. XLVII.-- De ortu matutino et vespertino
 Notandum quod alius ortus matutinus, alius vespertinus. Matutinus, ubi aliqua stella orientem solem praecedit, post mediam noctem. Vespertinus ubi post occasum solis aliqua stella apparuit. Est autem praeterea ortus alius mundanus, alius heliacus, alius achronicus. Mundanus cum de inferiori hemisphaerio quaelibet stella in superius Hemispherium emerserit. Heliacus cum recedente sole ab aliqua stella, permittit eam videri. Achronicus est cum sole occidente vagarum quaelibet per diametrum soli apposita exierit. Ἀχρόνικος etenim est, intempestivus, sive sine tempore. Occasus alius mundanus, alius heliacus. Mundanus cum de superiori hemisphaerio in inferiori quaelibet stella descendens. Heliacus est cum accedente sole ad aliquam stellam videri eam non posse, efficit.
 
 ### CAP. XLVIII.-- Quid statio matutina et vespertina.
 
 
-[0114C] {#pl.172.0114c}
+[114C] {#pl.172.114c}
 CAP. XLVIII.-- Quid statio matutina et vespertina.
 Est statio alia matutina, alia vespertina. Matutina, cum ante ortum sol est in statione in legitimo termino. Vespertina est cum occidente sole apparet aliqua in statione. Ipsorum quoque planetarum alii sunt hypolitici, id est, transitorii, alii stationarii, alii retrogradi, alii anomali. Hypolitici sive transitorii sunt, qui e priori signo tendunt ad posterius, cumque hoc omnes faciant, praecipue tamen sol et luna. Ita enim hi duo de prioribus ad posteriora tendunt, quod nunquam obsistunt, nunquam retrogradantur. Si solem aliquis opponat subsistere, quod in geminis tardius movetur, quam in sagittario, dicite ipse nunquam subsistit. Nam ubique aequaliter celer est, sed quia majus spatium ibi complere habet, dicitur ibi subsistere, quod patet in extremitate.
 
 ### CAP. XLIX.-- Unde stellaria creata sint.
 
 
-[0114D] {#pl.172.0114d}
+[114D] {#pl.172.114d}
 CAP. XLIX.-- Unde stellaria creata sint.
 Quod vero stellaria ex aquis materialiter facta sunt isto argumento probari potest. Nam cum duo superiora elementa, ignem et aera ex sua natura, ita absque omni spissitudine esse manifestum est, ut nihil horum ex sua natura nisi ex accidente, visui pervium sit. Nam cum hoc, quod quidam rudes dicunt se coelum videre, quando aer purus est, cum aliquid videre se fingunt, conspicere illud falsissimum est. Nam ubi visus deficit, ibi error; sensus dat imaginationem videndi, quod non videt. Sicuti aliquis clausis oculis videtur sibi tenebras videre. Nam quamvis visus ex luce oculorum sumit exordium, nihil tamen valet, nisi ex obstaculo alicujus spissitudinis repercutiatur. Si vero aer iste inferior, qui est inter nos et parietem, vel materiam, vel aliquid tale, non potest visui ad sentiendum obstare, multo minus qui superior et purior est, unde proprie aer coelum dicitur, eo quod a visibus nostris celetur. Unde constat quod omne corpus visibile alicujus densationis est quod ex spissitudine aquae vel terrae contingit. Nam nubes ex vapore aquarum densatae visibiles apparent; etiam flammae quae in nubiloso aere, vel in aliqua materia quae comburitur, fiunt ex vaporibus,

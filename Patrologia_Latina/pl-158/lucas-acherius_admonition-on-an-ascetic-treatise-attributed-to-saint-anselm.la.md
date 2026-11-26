@@ -1,17 +1,17 @@
 ---
-id: pl.158.27
-sigla: pl.158.admonition-on-an-ascetic-treatise-attributed-to-saint-anselm
+id: pl.158.27.la
+work: pl.158.27
 title: "Admonition on an Ascetic Treatise attributed to Saint Anselm"
-work: "Admonition on an Ascetic Treatise attributed to Saint Anselm"
 creator: "Lucas Acherius"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 158"
+authority-type: father
+edition: "PL 158"
 columns: "158"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/27.xml)"
 status: current
-anchors: "sigla.reference — {#pl.158.colN}"
+anchors: "migne-column — {#pl.158.colN}"
 ---
 
 # Admonition on an Ascetic Treatise attributed to Saint Anselm
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.158.colN}"
 **Author**: Lucas Acherius  
 **Series**: PL 158  
 **Columns**: 158  
-
 [158] {#pl.158.158}
 Monitum
 MONITUM IN OPUSCULUM SUBSEQUENS.(Apud ACHERIUM, Spicileg ., tom. I, pag. 443.)

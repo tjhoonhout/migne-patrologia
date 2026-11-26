@@ -1,17 +1,17 @@
 ---
-id: pl.058.7408
-sigla: pl.58.preface
+id: pl.058.7408.la
+work: pl.058.7408
 title: "Preface"
-work: "Preface"
 creator: "Suffridus Petri"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 58"
+authority-type: father
+edition: "PL 58"
 columns: "58"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7408.xml)"
 status: current
-anchors: "sigla.reference — {#pl.58.colN}"
+anchors: "migne-column — {#pl.58.colN}"
 ---
 
 # Preface
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.58.colN}"
 **Author**: Suffridus Petri  
 **Series**: PL 58  
 **Columns**: 58  
-
 [58] {#pl.58.58}
 Praefatio
 SUFFRIDI PEIRI LEOVARDIENSIS Praefatio.

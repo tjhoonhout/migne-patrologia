@@ -1,17 +1,17 @@
 ---
-id: pl.096.15
-sigla: pl.96.irish-canons
+id: pl.096.15.la
+work: pl.096.15
 title: "Irish Canons"
-work: "Irish Canons"
 creator: "Abedoc; Ethelwulf"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 96"
+authority-type: father
+edition: "PL 96"
 columns: "96"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/15.xml)"
 status: current
-anchors: "sigla.reference — {#pl.96.colN}"
+anchors: "migne-column — {#pl.96.colN}"
 ---
 
 # Irish Canons
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.96.colN}"
 **Author**: Abedoc; Ethelwulf  
 **Series**: PL 96  
 **Columns**: 96  
-
 [96] {#pl.96.96}
 Canones Hibernenses
 CANONES HIBERNENSES ADDENDI EDITIS SPICILEGII.Ex Marten., Thesaurus anecd., tom. IV.
@@ -508,5 +507,5 @@ Qui cum cane vel cum quo animali peccaverit, II annis et dimidium.
 Qui facit scelus virile, ut sodomitae, IIII annis poeniteat; qui vero inferioribus III annis poeniteat in pane et aqua totum si post votum perfectionis: si autem ante, annus diminuitur de omnibus his tribus
 
 
-[96] {#pl.96.96}
+[96] {#pl.96.96.2}
 Androna est compitum, seu locus ubi viri invicem confabulantur. Vide Cangii Glossarium. Hic videtur esse verborum transpositio ita restituenda: Si casu negligens quis sacrificium aliquod perdat, relinquens illud feris et alitibus devorandum, per III quadragesimas poeniteat. Id est post orationem. Missa enim olim dicta est oratio, eo quod ad Deum mittatur, vel post missam, id est post dimissionem ab officio divino. Id est, moechator; nam veteres litteram u pro o frequenter usurpabant. Quaenam fuerit synodus ista utcunque colligimus ex fragmento synodi Hiberniensis, ubi percussorem episcopi, Sapientes crucifigi judicant. Itaque synodus Sapientia et Hiberniensis unicam constituere videntur, celebratam tempore sancti Patricii, cujus sententia de furto facto episcopo subjicitur. Bidubium est ferramenti genus quod falcastrum vocant, quod in falcis similitudine curvum sit. Lessa apud Anglos est terra seu tenementum locatione acceptum. Alga vero est herba nascens in aquis.

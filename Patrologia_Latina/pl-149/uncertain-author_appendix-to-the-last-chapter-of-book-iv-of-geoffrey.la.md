@@ -1,17 +1,17 @@
 ---
-id: pl.149.792
-sigla: pl.149.appendix-to-the-last-chapter-of-book-iv-of-geoffrey
+id: pl.149.792.la
+work: pl.149.792
 title: "Appendix to the last chapter of Book IV of Geoffrey"
-work: "Appendix to the last chapter of Book IV of Geoffrey"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 149"
+authority-type: father
+edition: "PL 149"
 columns: "149"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/792.xml)"
 status: current
-anchors: "sigla.reference — {#pl.149.colN}"
+anchors: "migne-column — {#pl.149.colN}"
 ---
 
 # Appendix to the last chapter of Book IV of Geoffrey
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.149.colN}"
 **Author**: Uncertain author  
 **Series**: PL 149  
 **Columns**: 149  
-
 [149] {#pl.149.149}
 Appendix ad ultimum capitulum libri IV Gaufredi
 APPENDIX EX CODICE MARCHIONIS JARRATANAE AD ULTIMUM CAPITULUM LIBRI IV HISTORIAE GAUFREDI MALATERRAE.
@@ -160,5 +159,5 @@ Anno ejusdem Incarnationis 1265, indictione nona, comes Carolus cepit pontem Cip
 Item anno dictae Incarnationis, ejusdem nonae indictionis, die Sabbati, decimo tertio mensis Martii, civitas Messanae elevavit vexillum praedicti comitis Caroli; et die Jovis primo mensis Aprilis ejusdem indictionis, comes Philippus de Monteforti venit vicarius in Siciliam pro parte ipsius comitis Caroli.
 
 
-[149] {#pl.149.149}
+[149] {#pl.149.149.2}
 Appendix altera, sive brevis Chronologia ex supra citato codice Jarrataneo. [CARUSIUS.]

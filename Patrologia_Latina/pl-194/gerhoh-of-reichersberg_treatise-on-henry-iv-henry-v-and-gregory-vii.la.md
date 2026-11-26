@@ -1,17 +1,17 @@
 ---
-id: pl.194.5149
-sigla: pl.194.treatise-on-henry-iv-henry-v-and-gregory-vii
+id: pl.194.5149.la
+work: pl.194.5149
 title: "Treatise on Henry IV, Henry V, and Gregory VII"
-work: "Treatise on Henry IV, Henry V, and Gregory VII"
 creator: "Gerhoh of Reichersberg"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 194"
+authority-type: father
+edition: "PL 194"
 columns: "194"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5149.xml)"
 status: current
-anchors: "sigla.reference — {#pl.194.colN}"
+anchors: "migne-column — {#pl.194.colN}"
 ---
 
 # Treatise on Henry IV, Henry V, and Gregory VII
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.194.colN}"
 **Author**: Gerhoh of Reichersberg  
 **Series**: PL 194  
 **Columns**: 194  
-
 [194] {#pl.194.194}
 Syntagma de Henricis IV et V et Gregorio VII
 VEN. GERHOHI PRAEPOSITI REICHERSPERG. DE HENRICIS IV ET V IMPP ET GREGORIO VII Nonnullisque consequentibus Romanis pontificibus SYNTAGMA.(Apud Jacobum GRETSERUM S. J. theologum, Opp. t. VI, p. 235.)
@@ -460,5 +459,5 @@ Sed dum angelo pes superbiae venit, hominem quoque superbientem manus peccatoris
 Igitur, ut dicere coepimus, sicut senarius creaturae, ita septenarius Creatoris numerus est; ac proinde statua illa aurea recte in sui altitudine ac latitudine senarium non excessit. Siquidem diabolus eam ad serviendum creaturae potius, quam Creatori erexit.
 
 
-[194] {#pl.194.194}
+[194] {#pl.194.194.2}
 De his consule libros Machabaeorum, praesertim secundum. De hoc vide Commentariolum meum de impp. regum ac principum in sedem apostolicam munificentia. De hoc investiturarum privilegio vide, quae scripsi in apologia Baroniana c. 1, et in basilico Doro cap. 5. Gerhohus Adrianum II et Leonem III nominat. Alii Adrianum I, et Leonem VIII pseudopapam. Ex quo apparet commenti vanitas. Recitat hos versus Aventinus lib. V Annal. Bojorum. In ms. desideratur. Haec eadem verbatim ferme leguntur in Chronico Reicherspergensi nuper a D. Gewoldo evulgato ad annum 1080. Citat. Avent. lib. V. Lege Baron. Tom. XII. Ann. 1100 et 1101. Lege Baron., tom. XII, ann. 1111 et 1112. Anno Christi 1118. Lege Baronium hoc anno. Vide edictum Constantini Magni. Lege librum Esther.

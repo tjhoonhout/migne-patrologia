@@ -1,17 +1,17 @@
 ---
-id: pl.179.5903
-sigla: pl.179.on-the-miracles-of-the-blessed-virgin-mary
+id: pl.179.5903.la
+work: pl.179.5903
 title: "On the Miracles of the Blessed Virgin Mary"
-work: "On the Miracles of the Blessed Virgin Mary"
 creator: "Hugh Farsitus"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 179"
+authority-type: father
+edition: "PL 179"
 columns: "179–1799B"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5903.xml)"
 status: current
-anchors: "sigla.reference — {#pl.179.colN}"
+anchors: "migne-column — {#pl.179.colN}"
 ---
 
 # On the Miracles of the Blessed Virgin Mary
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.179.colN}"
 **Author**: Hugh Farsitus  
 **Series**: PL 179  
 **Columns**: 179–1799B  
-
 [179] {#pl.179.179}
 De miraculis B. Mariae virginis
 HUGONIS FARSITI LIBELLUS DE MIRACULIS B. MARIAE VIRGINIS IN URBE SUESSIONENSI(D. Michel GERMAIN, Histoire de Notre-Dame de Soissons, p. 481, ex ms. Corb.)
@@ -40,7 +39,7 @@ INCIPIUNT MIRACULA S. MARIAE SUESSIONENSIS.
 ### I. De ordine initiali miraculorum.
 
 
-[1777] {#pl.179.1777}
+[1777] {#pl.179.1777.2}
 I. De ordine initiali miraculorum.
 
 

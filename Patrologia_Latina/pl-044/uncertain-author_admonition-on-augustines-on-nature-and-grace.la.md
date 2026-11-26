@@ -1,17 +1,17 @@
 ---
-id: pl.044.695
-sigla: pl.44.admonition-on-augustines-on-nature-and-grace
+id: pl.044.695.la
+work: pl.044.695
 title: "Admonition on Augustine's On Nature and Grace"
-work: "Admonition on Augustine's On Nature and Grace"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 44"
+authority-type: father
+edition: "PL 44"
 columns: "44"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/695.xml)"
 status: current
-anchors: "sigla.reference — {#pl.44.colN}"
+anchors: "migne-column — {#pl.44.colN}"
 ---
 
 # Admonition on Augustine's On Nature and Grace
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.44.colN}"
 **Author**: Uncertain author  
 **Series**: PL 44  
 **Columns**: 44  
-
 [44] {#pl.44.44}
 Admonitio
 ADMONITIO IN SUBSEQUENS OPUSCULUM.

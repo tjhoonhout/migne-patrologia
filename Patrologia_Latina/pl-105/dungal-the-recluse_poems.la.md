@@ -1,25 +1,24 @@
 ---
-id: pl.105.3847
-sigla: pl.105.poems
+id: pl.105.3847.la
+work: pl.105.3847
 title: "Poems"
-work: "Poems"
 creator: "Dungal the Recluse"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 105"
-columns: "105–0532C"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 105"
+columns: "105–532C"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3847.xml)"
 status: current
-anchors: "sigla.reference — {#pl.105.colN}"
+anchors: "migne-column — {#pl.105.colN}"
 ---
 
 # Poems
 
 **Author**: Dungal the Recluse  
 **Series**: PL 105  
-**Columns**: 105–0532C  
-
+**Columns**: 105–532C  
 [105] {#pl.105.105}
 Carmina
 DUNGALI CARMINA.(Marten., ampliss. Collect., tom. VI, pag. 811.)
@@ -28,7 +27,7 @@ DUNGALI CARMINA.(Marten., ampliss. Collect., tom. VI, pag. 811.)
 CARMINA I, II, III, IV. DE CAROLO MAGNO.
 
 
-[0529B] {#pl.105.0529b}
+[529B] {#pl.105.529b}
 ( Vide Patrologiae tom. XCVIII, col. 1443.)
 
 ### V. Versus ad ecclesiam.
@@ -42,7 +41,7 @@ Hic fons irriguus vitalia dona ministrat, Et renovans populos mittit ad astra De
 ### VII. Versus ad fenestram.
 
 
-[0529C] {#pl.105.0529c}
+[529C] {#pl.105.529c}
 VII. Versus ad fenestram.
 Ne David grabatum tentator callidus intret, Signetur Domini ista fenestra manu; Quadrus evangelii defendat numerus omne Corpus et interius cunctipotens animam.
 
@@ -57,14 +56,14 @@ Qui ex duro latices jussit producere saxo, Hic jubeat purum fundere saepe merum.
 ### X. Epitaphium Folradi (abbatis S. Dionysii).
 
 
-[0529D] {#pl.105.0529d}
+[529D] {#pl.105.529d}
 X. Epitaphium Folradi (abbatis S. Dionysii).
 Felix illa hominum est mors et pretiosa bonorum, Gloria quam sequitur, vita, salusque, quies. Qui patriam repetunt linquentes extera mundi, Post miseros luctus gaudia longa tenent. Ex quorum numero clarus jam jure sacerdos Corpore deposito hoc jacet in tumulo. Clarus qui meritis vitae, spe, nomine fulsit, Virtutum radiis, splendor ubique suis. Qui probitate pater fuit omnibus atque magister, Illos arte monens, hos pietate regens. Ecclesiae cultor, fautor peregrum, ultor egentum. Proderat ore cunctis hic pietate pari: Eloquio dulcis, factis probus, ore serenus, Pectore nectareo, promptus ad omne bonum. Sed quia certum est te palmam meruisse patrone, Pro peregrino me posco precare tuo.
 
 ### XI. Epitaphium Fardulfi (abbatis S. Dionysii).
 
 
-[0530C] {#pl.105.0530c}
+[530C] {#pl.105.530c}
 XI. Epitaphium Fardulfi (abbatis S. Dionysii).
 Qui pietate pater, pastor, curaque magister, Tranquillus, placidus, promptus ad omne bonum, Ecclesiae cultor, largus miserator egenum Fardulfus fuerat; hoc jacet in tumulo, In hac aede Dei tolli qui nomine claro Aeternis meruit laudibus et precibus.
 
@@ -75,7 +74,7 @@ Egregii proceres Clotharius ac Dagobertus, Filius et pater hic memorantur laude 
 ### XIII. Item alii versus.
 
 
-[0530D] {#pl.105.0530d}
+[530D] {#pl.105.530d}
 XIII. Item alii versus.
 Effigies regum hic et nomina clara refulgent Praecipui Caroli et Pippini fortis alumni, Optimus Augustus summo quo patre coruscat Caesar, quem peperit Berta pulcherrima mater.
 
@@ -86,14 +85,14 @@ Hoc jacet in tumulo Pippinus rex venerandus, Hesperiam rexit, hoc jacet in tumul
 ### XV. Epitaphium Motharii.
 
 
-[0531B] {#pl.105.0531b}
+[531B] {#pl.105.531b}
 XV. Epitaphium Motharii.
 Qui manibus librum, lector, comprenderis istum Hic praecepta Dei discere sacra potes. Scriptorem forsan operis si noscere curas, Illius nomen nolo latere tibi. Edidit hunc librum Motharius ipse sacerdos, Conscripsit digitis hoc opus ex propriis, Atque in honore dedit sanctae sacer ille Mariae, Ut posset requiem prendere perpetuam. Quisquis es, o lector, librum qui legeris istum, Det sibi dic Dominus perpetuam requiem.
 
 ### XVI. Item aliud.
 
 
-[0531C] {#pl.105.0531c}
+[531C] {#pl.105.531c}
 XVI. Item aliud.
 Hoc recubat tumulo Motharius ille sacerdos, Qui prius in mundo vixit amore pio. Felix ille fuit, mundi terrena reliquit, Eligit et sanas discere litterulas, Plenius ut Domini potuisset dicere jussa, Ante fuit humilis plenus amore Dei.
 
@@ -104,6 +103,6 @@ Quisquis es hunc cernens titulum, dic pectore puro, Sit requies illi, lector opi
 ### XVIII. Epitaphium Authelmi monachi.
 
 
-[0532C] {#pl.105.0532c}
+[532C] {#pl.105.532c}
 XVIII. Epitaphium Authelmi monachi.
 Authelmi monachi busto sunt membra sub isto, Mors inimica annis quem tulit in teneris. Principio vitae felix terrena reliquit, Despexit mundum, nunc super astra micat. Nobilis in genere, placidus, bonus, omnibus aequus. Nobilior meritis, quam valet ore loqui. Atque fuit sapiens, humilis, pietate repletus, Ingenio fortis, fulsit in orbe potens. Quisquis, o lector, titulum qui perlegis istum, Perpetuam requiem det sibi, posce, Deus.

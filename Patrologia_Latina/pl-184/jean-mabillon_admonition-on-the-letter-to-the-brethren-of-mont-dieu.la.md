@@ -1,32 +1,31 @@
 ---
-id: pl.184.6523
-sigla: pl.184.admonition-on-the-letter-to-the-brethren-of-mont-dieu
+id: pl.184.6523.la
+work: pl.184.6523
 title: "Admonition on the Letter to the Brethren of Mont-Dieu"
-work: "Admonition on the Letter to the Brethren of Mont-Dieu"
 creator: "Jean Mabillon"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 184"
-columns: "184–0299"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 184"
+columns: "184–299"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6523.xml)"
 status: current
-anchors: "sigla.reference — {#pl.184.colN}"
+anchors: "migne-column — {#pl.184.colN}"
 ---
 
 # Admonition on the Letter to the Brethren of Mont-Dieu
 
 **Author**: Jean Mabillon  
 **Series**: PL 184  
-**Columns**: 184–0299  
-
+**Columns**: 184–299  
 [184] {#pl.184.184}
 Admonitio
 ADMONITIO D. MABILLONII IN SEQUENTEM EPISTOLAM.
 196 1. De auctore sequentis Epistolae jamdudum coepit dubitari: at eam Guillelmo seu Willelmo, monasterii Sancti-Theoderici prope Remos abbati, tribuendam esse constat.
 
 
-[0297] {#pl.184.0297}
+[297] {#pl.184.297}
 2. Dubitationem exprimit vetus codex viri doctissimi et humanissimi Leonorii Foy canonici Bellovacensis, ante annos circiter quadringentos scriptus, in quo ista epistola hanc praefert inscriptionem: « Incipit Epistola ad Cartusienses, quae licet intituletur nomine abbatis Guillemi, tamen Bernardo a pluribus adscribitur. » Et quidem hanc ipsam epistolam sub nomine Bernardi laudarunt Joannes Gerson cancellarius Parisiensis in sermone de Coena Domini; eodemque tempore Joannes de Ragusio apud Henricum Canisium, in tomo III Antiq. lect. pag. 240, aliique passim post eos: cui sententiae codices scripti non pauci suffragabantur. Nihil tamen ex hac epistola excerptum est in Bernardino, seu in libro Florum ex Bernardo.
 3. Dubitandi de auctore occasio potissimum nata est ex amanuensium vitio, qui genuini auctoris, id est Willelmi, nomen initio epistolae praefixum decurtarunt, vel etiam penitus expunxerunt; imo et praefationis magnam partem, in qua Auctor texit catalogum suorum operum, quae omnia Willelmi abbatis esse exploratum est. Hanc vero praefationem primus ad vetustos codices integram edidit, suoque auctori restituit religiosus ac pius vir Bertrandus Tissier, in tomo IV Bibliothecae Cisterciensis. Praeter codices ab eo laudatos, qui hanc epistolam Willelmo tribuunt, nempe Signiacensem, Caroli-Locensem, Longi-Pontis et Fulcardi-Montis, alios insuper invenimus idem attestantes, scilicet Flaviacensem, modo regiae Bibliothecae; Thuaneum, nunc Colberbertinae; et Ratisponensem Sancti-Emmerammi: in quibus omnibus epistola haec ita inscripta est: « Dominis et fratribus H. Priori, etc. W. sabbatum delicatum. » Ubi vides Willelmi nomen primis tantum elementis expressum, uti et Haimonis Prioris, qui tunc Cartusiae Montis-Dei praeerat. Est autem Cartusia Montis-Dei in dioecesi Remensi, sub praefectura Mosomensi, ab Odone S. Remigii abbate fundata anno 1136, Gaufrido Priore primo, cui Haimo iste anno 1144 197-198 successit: Haimoni vero tertio loco Gervasius, cujus suppresso nomine mentio est in Bernardi epistola 290, successorem sortitus quarto loco Simonem, ut ex venerabili patre Francisco Ganerone olim accepimus. Caeterum hanc epistolam ab ipsis conditae Montis-Dei Cartusiae initiis scriptam fuisse intelligitur ex eo, quod « novitatis nomine » notantur primi ejus incolae ex num. 3.
 4. Hanc epistolam Guillelmus an abbas scripserit, an ex abbate factus monachus Signiacensis, non ita exploratum. Posteriori sententiae illud favet, quod jam tum affectae esset aetatis, cum istam epistolam scripsit. Accedit quod eadem epistola sub nomine « Guillelmi Clarae - Vallis de Vita solitaria » laudata est ante annos fere quadringentos a quoquam canonico regulari Sancti-Salvatoris apud Bononiam, nempe in libro primo Sermonum ad Eremitas, cap. 23. Quo de auctore in Itinere nostro Italico, pag. 197.
@@ -35,7 +34,7 @@ ADMONITIO D. MABILLONII IN SEQUENTEM EPISTOLAM.
 7 Denique in brevi ejus vitae compendio, quam ex veteri membrana Radoliensis monasterii habemus, eadem epistola cum aliis eidem auctori vindicatur. Membranae verba huc referre non pigebit. « Porro ingenii sui ac studii monumenta non contemnenda reliquit, ex quibus ea solum notabo quae visu et lectione probavi. Vitam sancti Bernardi scribere aggressus, opus consummare non potuit: librum tamen unum, et ipsum primum, et non modicae quantitatis, absolvit. Contra magistrum Petrum Abaelardum, qui quaedam fidei non consona suis operibus inseruerat, librum unum edidit eloquio venustum, fide catholicum, ratione nervosum. Fecit quoque duos libellos: quorum unum, Aenigma fidei; alterum, Speculum fidei nominavit: in quibus breviter et aperte quid sit credendum ostendit. Super Cantica canticorum moralem expositionem composuit: cujus operis meminit in Vita sancti Bernardi. Est alius ejusdem liber de Natura et dignitate amoris, quem secundum ipsius materiam Anti-Nasonem possumus appellare. In eo enim verum instruit philosophum, quibus gradibus et modis possit et debeat in Dei dilectione proficere. Libellum etiam unum direxit Fratribus Cartusiae habitantibus in Monte-Dei: qui licet eis loquatur specialiter, cunctis tamen est commodus in Religione perfici cupientibus. De physica, id est natura corporis et animae, brevem compilationem formavit: ut quia se ipsum cognoscere fructus est dicendi praecipuus juxta illud, quod de coelo descendit Γνῶθι σεαυτόν, simplices lectores ad aliquam vel inchoativam sui cognitionem instrueret. Est et libellus ipsius, cui tiulus est De contemplando Deo: in quo sine dubio propter aedificationem legentium de sua loquitur contemplatione his verbis: « Et nonnunquam, Domine, quasi clausis oculis ad te hianti, « mittis mihi in os cordis, quod non licet mihi scire quid sit. Saporem quippe sentio dulcem, adeo confortantem, ut si perficeretur in me, nihil ultra quaererem. » Composuit et tractatum non parvum, cujus est epigramma, Meditativae orationes, in quo non una utitur materia, sed diversa disserit capitula; et in plerisque Deum alloquens, propriam, multiformem discutit conscientiam. In hoc opere apparet praecipue viri istius in Deum non amor, sed ardor. Et revera, ut reor, quisquis hoc pie et sobrie leget quantumlibet religiosus et sciolus, in timore tamen Domini, in sui majori cognitione et minori aestimatione proficiet. Non dubito quin alia cuderit opuscula: sed praeter haec hactenus nulla potui reperire. »
 
 
-[0299] {#pl.184.0299}
+[299] {#pl.184.299}
 8. Hactenus vetus membrana, in cujus principio « Guillelmus apud Leodium claro genere natus, » fratrem habuisse perhibetur Simonem: cum quo Remos profectus, in abbatia Sancti-Nicasii, in qua « odor bonae opinionis » tunc erat, « sacrae religionis habitum » sumpsit. Processu temporis Simon factus est abbas Sancti-Nicolai de Bosco, ubi cum fratribus « diu et religiose praefuisset, plenus dierum et virtute consummatus beato fine quievit. At vero domnus Willelmus in abbatem Sancti-Theoderici, qui lacus urbi Remensi imminet, assumptus est, » nempe anno 1120, post annos sexdecim factus monachus Signiacensis Ordinis Cisterciensis, ut in Notis fusioribus ad Bernardi epistolam 85, tom. I, col. 860.
 8. Ex his omnibus apparet, non solum epistolam ad fratres de Monte-Dei, sed etiam tractatus De contemplando. Deo, ac De natura et dignitate amoris, qui Bernardo suppositi fuerunt, esse ipsiusmet Guillelmi: cui proinde eos restituere, atque praedictae epistolae hac in editione subjicere visum est. Alia ejusdem Guillelmi opuscula, superius indicata, exstant in tomo IV Bibliothecae Cisterciensis
 Nunc exhibenda est Epistola ad fratres de Monte-Dei, quae veluti quoddam absolutissimae vitae monasticae exemplar censetur ab iis qui in eodem vitae genere excellunt: tametsi Joannes Gerson in sermone de Coena Domini lectorem monet, « ut de hac materia, » nempe de unione perfectorum cum Deo, « caute legatur Bernardus ad fratres de Monte-Dei libro secundo, » hic num. 62. Ubi vides, hanc epistolam in duos libros aliquando fuisse distinctam.

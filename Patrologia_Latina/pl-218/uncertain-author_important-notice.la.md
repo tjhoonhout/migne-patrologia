@@ -1,17 +1,17 @@
 ---
-id: pl.218.806
-sigla: pl.218.important-notice
+id: pl.218.806.la
+work: pl.218.806
 title: "Important notice"
-work: "Important notice"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 218"
+authority-type: father
+edition: "PL 218"
 columns: "218"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/806.xml)"
 status: current
-anchors: "sigla.reference — {#pl.218.colN}"
+anchors: "migne-column — {#pl.218.colN}"
 ---
 
 # Important notice
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.218.colN}"
 **Author**: Uncertain author  
 **Series**: PL 218  
 **Columns**: 218  
-
 [218] {#pl.218.218}
 Avis important
 AVIS IMPORTANT.

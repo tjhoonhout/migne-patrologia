@@ -1,17 +1,17 @@
 ---
-id: pl.017.3786
-sigla: pl.17.admonition-on-the-hymns-attributed-to-saint-ambrose
+id: pl.017.3786.la
+work: pl.017.3786
 title: "Admonition on the hymns attributed to Saint Ambrose"
-work: "Admonition on the hymns attributed to Saint Ambrose"
 creator: "Adalbert of Daniel"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 17"
+authority-type: father
+edition: "PL 17"
 columns: "17"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3786.xml)"
 status: current
-anchors: "sigla.reference — {#pl.17.colN}"
+anchors: "migne-column — {#pl.17.colN}"
 ---
 
 # Admonition on the hymns attributed to Saint Ambrose
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.17.colN}"
 **Author**: Adalbert of Daniel  
 **Series**: PL 17  
 **Columns**: 17  
-
 [17] {#pl.17.17}
 Admonitio
 ADMONITIO IN HYMNOS SEQUENTES S. AMBROSIO ATTRIBUTOS.
@@ -181,5 +180,5 @@ Faxit autem Dominus Ecclesiae Christianae O. M., cujus honorem omnes hymni celeb
 Scribebam Halis in Paedagogio Regio die 21 Mai 1841.
 
 
-[17] {#pl.17.17}
+[17] {#pl.17.17.2}
 Rarissimum librum ejusdem auctoris De hymnorum et sequentiarum auctoribus generibusque carminum quae in hymnis inveniuntur, quem multum nos adjuturum esse speramus, vir praecl. Ullmannus ex bibliotheca Palatina nobis liberalissime misit. Ein vielfach beim Unterricht eingeführtes Lehrbuch, eine Art Grammatik mit dem sonderbaren Titel Mammetrachus od. Mammotreptes war zu einem Ansehen und Einflusse gekommen, die unvertilghar schienen. Sie auszurotten, war Bebel mit aller Kraft bedacht. Ersch. Gruber Encyclopaedie. s. v. Bebel.

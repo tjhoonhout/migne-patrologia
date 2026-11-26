@@ -1,17 +1,17 @@
 ---
-id: pl.017.674
-sigla: pl.17.admonition-on-the-acts-of-st-sebastian
+id: pl.017.674.la
+work: pl.017.674
 title: "Admonition on the Acts of St. Sebastian"
-work: "Admonition on the Acts of St. Sebastian"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 17"
+authority-type: father
+edition: "PL 17"
 columns: "17–1022A"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/674.xml)"
 status: current
-anchors: "sigla.reference — {#pl.17.colN}"
+anchors: "migne-column — {#pl.17.colN}"
 ---
 
 # Admonition on the Acts of St. Sebastian
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.17.colN}"
 **Author**: Uncertain author  
 **Series**: PL 17  
 **Columns**: 17–1022A  
-
 [17] {#pl.17.17}
 Admonitio
 ADMONITIO IN ACTA S. SEBASTIANI.

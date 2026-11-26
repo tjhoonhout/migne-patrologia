@@ -1,17 +1,17 @@
 ---
-id: pl.061.1842
-sigla: pl.61.prolegomena
+id: pl.061.1842.la
+work: pl.061.1842
 title: "Prolegomena"
-work: "Prolegomena"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 61"
+authority-type: father
+edition: "PL 61"
 columns: "61–1009C"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1842.xml)"
 status: current
-anchors: "sigla.reference — {#pl.61.colN}"
+anchors: "migne-column — {#pl.61.colN}"
 ---
 
 # Prolegomena
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.61.colN}"
 **Author**: Uncertain author  
 **Series**: PL 61  
 **Columns**: 61–1009C  
-
 [61] {#pl.61.61}
 Prolegomena
 PROLEGOMENA

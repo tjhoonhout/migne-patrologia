@@ -1,25 +1,24 @@
 ---
-id: pl.004.3747
-sigla: pl.4.to-demetrianus
+id: pl.004.3747.la
+work: pl.004.3747
 title: "To Demetrianus"
-work: "To Demetrianus"
 creator: "Cyprian of Carthage"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 4"
-columns: "4–0564B"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 4"
+columns: "4–564B"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3747.xml)"
 status: current
-anchors: "sigla.reference — {#pl.4.colN}"
+anchors: "migne-column — {#pl.4.colN}"
 ---
 
 # To Demetrianus
 
 **Author**: Cyprian of Carthage  
 **Series**: PL 4  
-**Columns**: 4–0564B  
-
+**Columns**: 4–564B  
 [4] {#pl.4.4}
 Ad Demetrianum
 LIBER AD DEMETRIANUM.
@@ -29,257 +28,257 @@ ARGUMENTUM.
 Demetriano, Africae proconsuli, contendenti Christianis imputari debere bella, famem et pestem quibus tum orbis divexabatur, quod ab ipsis dii non colerentur; pulchre respondet (ubi deduxit mundi senio omnia deteriora fieri) ipsos potius ethnicos tantarum cladium causam esse, quod Deum non colerent et Christianos praeterea injustis persecutionibus agitarent. Deinde, ubi illi exprobravit tormentorum inusitata genera quibus Christianos prae aliis reis torquebat, non ad confessionem, sed ad negationem, deorum impotentiam arguit; tum quod ipsi se defendere nequeant, atque adeo Demetrianus qui illos vindicabat, ab ipsis potius coli quam ipse eos colere deberet; tum quod a Christianis de obsessis corporibus ejecti, quid sint ipsi confiteantur. Neque vero ruinas regum, jacturas opum et similia mala quae persecutiones Christianorum divinitus in vindictam comitabantur, ideo vindictas non censeri, quod illis etiam communes essent, quandoquidem gaudium iis potius sint omnia illa, quam poena. Proinde, dum tempus est, ad mentem redeat hortatur, vel saltem metu judicii et semper ardentis gehennae ignis. Imitatur autem ipse partim Tertulliani Apologeticum et librum ad Scapulam, partim Minutii Felicis Octavium. [PAMEL.]
 
 
-[0544A] {#pl.4.0544a}
+[544A] {#pl.4.544a}
 2 I. OBLATRANTEM te et adversus Deum, qui unus et verus est, ore sacrilego et verbis impiis obstrepentem frequenter, Demetriane, contempseram, verecundius ac melius existimans errantis imperitiam silentio spernere, quam loquendo dementis insaniam provocare. Nec hoc sine magisterii divini auctoritate faciebam, cum scriptum sit: In aures imprudentis noli quicquam dicere, ne, quando audierit, irrideat sensatos sermones tuos (Prov. XXIII, 9) . Et iterum: Noli respondere imprudenti ad imprudentiam ejus, ne similis fias illi (Prov. XXVI, 4) . Et sanctum quoque jubeamur intra conscientiam nostram tenere, nec inculcandum porcis et canibus exponere, loquente Domino et dicente: Ne dederitis sanctum canibus, neque miseritis margaritas vestras ante porcos, ne inculcent eas pedibus 3 , et conversi elidant vos (Matth. VII, 6) . Nam, cum ad me saepe, studio magis contradicendi quam voto discendi, venires, et, clamosis vocibus personans, malles tua impudenter ingerere quam nostra patienter audire, ineptum videbatur congredi tecum, quando facilius esset et levius turbulenti maris concitos fluctus clamoribus retundere quam tuam rabiem tractatibus coercere. Certe et labor irritus et nullus effectus, offerre lumen caeco, sermonem surdo, sapientiam bruto; cum nec sentire brutus possit, nec caecus lumen admittere, nec surdus audire.
 
 
-[0545A] {#pl.4.0545a}
+[545A] {#pl.4.545a}
 4 II. Haec considerans, saepe conticui, et impatientem patientia vici, cum nec docere indocilem possem, nec impium religione comprimere, nec furentem lenitate cohibere. Sed enim, cum dicas plurimos conqueri quod bella crebrius surgant, quod lues, quod fames saeviant, quodque imbres et pluvias serena longa suspendant nobis imputari, tacere ultra non oportet; ne jam non verecundiae sed diffidentiae esse incipiat quod tacemus, et dum criminationes falsas contemnimus refutare, videamur crimen agnoscere. Respondeo igitur et tibi, Demetriane, pariter et caeteris quos tu forsitan concitasti, et adversum nos odia tuis maledicis vocibus seminando, comites tibi plures radicis atque originis tuae pullulatione fecisti; quos tamen sermonis nostri admittere credo rationem: nam qui ad malum motus est mendacio fallente, multo magis ad bonum movebitur veritate cogente.
 
 
-[0546A] {#pl.4.0546a}
+[546A] {#pl.4.546a}
 5 III. Dixisti per nos fieri et quod nobis debeant imputari omnia ista quibus nunc mundus quatitur et urgetur, quod dii vestri a nobis non colantur. Qua in parte, quia 6 ignarus divinae cognitionis et veritatis alienus es, illud primo in loco scire debes, senuisse jam mundum, non illis viribus stare quibus prius steterat, nec vigore et robore eo valere quo 217 antea praevalebat. Hoc etiam, nobis tacentibus et nulla de Scripturis sanctis praedicationibusque divinis documenta promentibus, mundus ipse jam loquitur et occasum sui rerum labentium probatione testatur. Non hyeme nutriendis seminibus tanta imbrium copia est, non frugibus aestate torrendis solis tanta 7 flagrantia est, nec sic vernante temperie sata laeta sunt, nec adeo arboreis foetibus autumna foecunda sunt. Minus de effossis et fatigatis montibus eruuntur marmorum crustae, minus argenti et auri opes suggerunt exhausta jam metalla, et pauperes venae breviantur in dies singulos et decrescunt, deficit in arvis agricola, in mari nauta, miles in castris, innocentia in foro, justitia in judicio, in amicitiis concordia, in artibus peritia, in moribus disciplina. Putasne tantam posse substantiam rei senescentis existere quantum prius potuit novellu adhuc et vegeta juventa pollere? Minuatur necesse est quicquid fine jam proximo in occidua et extrema devergit. Sic sol in occasu suo radios minus claro et igneo splendore jaculatur; sic, declinante jam cursu, exoletis cornibus luna tenuatur, et arbor quae fuerat ante viridis et fertilis, arescentibus ramis fit postmodum sterili senectute deformis; et fons qui, exundantibus prius venis, largiter profluebat, senectute deficiens, vix modico sudore distillat. Haec sententia mundo data est, haec Dei lex est, ut omnia orta occidant et aucta senescant, et infirmentur fortia, et magna minuantur, et cum infirmata et diminuta fuerint, finiantur.
 
 
-[0547A] {#pl.4.0547a}
+[547A] {#pl.4.547a}
 8 IV. Christianis imputas quod minuantur singula, mundo senescente. Quid si et senes imputent Christianis quod minus valeant in senectute, quod non perinde ut prius vigeant auditu aurium, cursu pedum, oculorum acie, virium robore, succo viscerum, mole membrorum; et cum olim ultra octingentos et nongentos annos vita hominum longaeva procederet, vix nunc possit ad centenarium numerum perveniri? Canos videmus in pueris, capilli deficiunt antequam crescant; nec aetas in senectute desinit, sed incipit a senectute. Sic in ortu adhuc suo ad finem nativitas properat; sic quodcumque nunc nascitur, mundi ipsius senectute degenerat: ut nemo mirari debeat singula in mundo coepisse deficere, quando totus ipse jam mundus in defectione sit et in fine.
 
 
-[0547B] {#pl.4.0547b}
+[547B] {#pl.4.547b}
 9 V. Quod autem crebrius bella continuant, quod sterilitas et fames sollicitudinem cumulant, quod, saevientibus morbis, valetudo frangitur, quod humanum genus luis populatione vastatur, et hoc scias esse praedictum, in novissimis temporibus multiplicari mala et adversa variari, et appropinquante jam judicii die magis ac magis in plagas generis humani censuram Dei indignantis accendi. Non enim, sicut tua falsa querimonia et imperitia veritatis ignara jactat et clamitat, ista accidunt quod dii vestri a nobis non colantur, sed quod a vobis non colatur Deus. Nam, cum ipse sit mundi dominus et rector, et cuncta arbitrio ejus et nutu gerantur, nec quicquam fieri possit nisi quod aut fecerit aut fieri ipse permiserit, utique quando ea fiunt quae iram Dei indignantis ostendunt 10 , non propter nos fiunt, a quibus Deus colitur, sed delictis et meritis vestris irrogantur, a quibus Deus omnino nec quaeritur nec timetur, nec, relictis vanis superstitionibus, religio vera cognoscitur, ut, qui Deus unus est omnibus, unus colatur ab omnibus rogetur.
 
 
-[0548A] {#pl.4.0548a}
+[548A] {#pl.4.548a}
 VI. Ipsum denique audi loquentem, ipsum voce divina instruentem nos pariter ac monentem: Dominum Deum tuum adorabis, inquit, et illi soli servies (Deut. VI, 13) . Et iterum: Non erunt tibi dii alii absque me (Exod. XX, 3) . Et iterum: 218 Nolite ambulare post deos alienos ut serviatis eis, et ne adoraveritis eos; et ne incitetis 11 me in operibus manuum vestrarum ad disperdendos vos (Hierem. XXV, 6) . Propheta item Spiritu sancto plenus contestatur et denuntiat iram Dei dicens: Haec dicit Dominus omnipotens: Eo quod domus mea deserta est, vos autem sectamini unusquisque in domum suam, propterea abstinebit coelum a rore, et terra subtrahet 12 procreationes suas, et inducam gladium super terram et super frumentum et super vinum et super oleum, et super homines et super pecora, et super per omnes labores manuum eorum (Agg. I, 9-11) . Item Propheta alius repetit et dicit: Et pluam super unam civitatem, et super aliam 13 non pluam. Pars una compluetur, et pars super quam non pluero arefiet. Et congregabuntur duae et tres civitates in unam civitatem potandae aquae causa, nec satiabuntur; et non convertimini ad me, dicit Dominus (Amos IV, 7, 8) .
 
 
-[0549A] {#pl.4.0549a}
+[549A] {#pl.4.549a}
 14 VII. Indignatur ecce Dominus et irascitur, et quod ad eum non convertamini comminatur; et tu miraris aut quereris, in hac obstinatione et contemptu vestro, si rara desuper pluvia descendat, si terra situ pulveris squaleat, si vix jejunas et pallidas herbas sterilis gleba producat, si vineam debilitet grando caedens, si oleam detruncet turbo subvertens, si fontem siccitas statuat, aerem pestilens aura corrumpat, hominem morbida valetudo consumat, cum omnia ista peccatis provocantibus veniant, et plus exacerbetur 15 Deus quando nihil talia et tanta proficiant? Fieri enim ista vel ad disciplinam contumacium vel ad poenam malorum declarat in Scripturis sanctis idem Deus dicens: Sine causa percussi filios vestros, disciplinam non exceperunt (Hierem. II, 30) . Et Propheta devotus ac dicatus Deo ad haec eadem respondet et dicit: Verberasti eos, nec doluerunt; flagellasti eos, nec voluerunt accipere 16 disciplinam (Hier. V, 3) . Ecce irrogantur divinitus plagae, et nullus Dei metus est: ecce verbera desuper et flagella non desunt, et trepidatio nulla, nulla formido est 17 . Quid si non intercederet rebus humanis vel ista censura, quanto adhuc major in hominibus esset audacia, facinorum impunitate secura?
 
 
-[0549C] {#pl.4.0549c}
+[549C] {#pl.4.549c}
 18 VIII. Quereris quod minus nunc tibi uberes fontes et aurae salubres et frequens pluvia et fertilis terra obsequium praebeant, quod non ita utilitatibus tuis et voluptatibus elementa deserviant. Tu enim Deo servis, per quem tibi cuncta deserviunt; famularis illi cujus nutu tibi universa famulantur. Ipse de servo tuo exigis servitutem, et homo hominem parere tibi et obedire compellis. Et cum sit vobis eadem sors nascendi, conditio una moriendi, corporum materia consimilis, animarum ratio communis, aequali jure et pari lege vel veniatur in istum mundum vel de mundo postmodum recedatur, tamen nisi tibi pro arbitrio tuo serviatur, nisi ad voluntatis obsequium pareatur, imperiosus et nimius servitutis exactor, flagellas, verberas, fame, siti, nuditate, ferro etiam frequenter et carcere affligis et crucias; et non agnoscis, miser, Dominum Deum tuum, cum sic exerceas ipse dominatum?
 
 
-[0550A] {#pl.4.0550a}
+[550A] {#pl.4.550a}
 19 IX. Merito ergo incursantibus plagis non desunt Dei flagella nec verbera: quae cum nihil istic promoveant, nec ad Deum singulos tanto cladium terrore convertant, manet postmodum carcer aeternus et jugis flamma et poena perpetua. Nec audietur illic rogantium gemitus, quia nec hic Dei indignantis terror auditus est, qui per Prophetam clamat et dicit: Audite sermonem Domini, filii Israel, quia judicium est Domini adversus incolas terrae, eo quod neque misericordia, neque veritas, neque agnitio Dei 20 sit super terram, sed execratio, et mendacium, et caedes, et furtum, et adulterium diffusum est super terram; 219 sanguinem sanguini supermiscent. Idcirco terra lugebit cum universis incolis suis, cum bestiis agri, cum serpentibus terrae, cum volucribus coeli, et deficient pisces maris, ut nemo judicet, nemo revincat (Ose. IV, 1, 4) . Indignari se Deus dicit et irasci quod agnitio Dei non sit in terris, et Deus non agnoscitur nec timetur. Delicta mendaciorum, libidinum, fraudium, crudelitatis, impietatis, furoris Deus increpat et incusat, et ad innocentiam nemo convertitur. Fiunt ecce quae verbis Dei ante praedicta sunt, nec quisquam fide praesentium ut in futurum consulat admonetur. Inter ipsa adversa, quibus vix coactata et conclusa anima respirat, vacat malos esse et in periculis tantis non de se magis sed de altero judicare. Indignamini indignari Deum, quasi aliquid boni male vivendo mereamini, quasi non omnia ista quae accidunt minora adhuc sint et leviora peccatis vestris.
 
 
-[0551A] {#pl.4.0551a}
+[551A] {#pl.4.551a}
 21 X. Qui alios judicas, aliquando et tu esto tui judex; conscientiae tuae latebras intuere, immo, quia nullus jam delinquendi metus vel pudor est, et sic peccatur quasi magis per ipsa peccata placeatur, qui perspicuus et nudus videris a cunctis, et ipse te respice. Aut enim superbia inflatus es, aut avaritia rapax, aut iracundia saevus, aut alea prodigus, aut vinolentia temulentus, aut livore invidus, aut libidine incestus, aut crudelitate violentus: et miraris in poenas generis humani iram Dei crescere, cum crescat quotidie quod puniatur? Hostem quereris exsurgere, quasi, etsi hostis desit, esse pax inter ipsas togas 22 possit. Hostem quereris exsurgere, quasi non, etsi externa de barbaris arma et pericula comprimantur, ferocius intus et gravius de calumniis et injuriis potentium civium domesticae impugnationis tela grassentur. De sterilitate et fame quereris, quasi famem majorem siccitas quam rapacitas faciat, quasi non de captatis annonarum incrementis et pretiorum cumulis flagrantior inopiae ardor excrescat. Quereris claudi imbribus coelum, cum sic horrea claudantur in terris. Quereris nunc minus nasci, quasi quae nata sunt indigentibus praebeantur. Pestem et luem criminaris, cum peste ipsa et lue vel detecta sint vel aucta crimina singulorum, dum nec infirmis exhibetur misericordia, et defunctis avaritia inhiat ac rapina. Iidem ad pietatis obsequium timidi, ad impia lucra temerarii, fugientes morientium funera, et appetentes spolia mortuorum, ut appareat in aegritudine sua miseros ad hoc forsitan derelictos esse, ne possint, dum curantur, evadere: nam perire aegrum voluit qui censum pereuntis invadit.
 
 
-[0552A] {#pl.4.0552a}
+[552A] {#pl.4.552a}
 23 XI. Tantus cladium terror dare non potest innocentiae disciplinam 24 , et inter populum frequenti strage morientem, nemo considerat se esse mortalem. Passim discurritur, rapitur, occupatur. Praedandi dissimulatio nulla, nulla cunctatio. Quasi liceat, quasi oporteat, quasi ille qui non rapit damnum et dispendium proprium sentiat, sic unusquisque rapere festinat. In latronibus est utcumque aliqua scelerum verecundia; avias fauces et desertas solitudines diligunt, et sic illic delinquitur, ut tamen delinquentium facinus tenebris et nocte veletur. Avaritia palam saevit, et, ipsa audacia sua tuta, in fori luce abruptae cupiditatis arma prostituit. Inde falsarii, inde venefici, inde in media civitate sicarii, tam ad peccandum praecipites quam impune peccantes. A nocente crimen admittitur, nec innocens qui vindicet invenitur. De accusatore vel judice metus nullus 25 . Impunitatem consequuntur mali, dum modesti tacent, timent conscii, veneunt judicaturi. Et idcirco per Prophetam divino Spiritu et instinctu rei veritas promitur 26 , certa et 220 manifesta ratione monstratur Deum posse adversa prohibere, sed ne ille subveniat merita peccantium facere: Numquid, ait, non valet manus Domini ut salvos vos faciat? aut gravavit aurem ut non exaudiat? Sed peccata vestra inter vos et Deum separant, et propter delicta vestra avertit faciem suam a nobis, ne misereatur (Isa. LIX, 1, 2) . Peccata itaque et delicta reputentur, conscientiae vulnera cogitentur; et desinet unusquisque de Deo vel de nobis conqueri, si quod patitur intelligat se mereri.
 
 
-[0553A] {#pl.4.0553a}
+[553A] {#pl.4.553a}
 27 XII. Ecce id ipsum quale est unde nobis vobiscum maxime sermo est, quod nos infestatis innoxios, quod in contumeliam Dei impugnatis atque opprimitis Dei servos. Parum est quod furentium varietate vitiorum, quod iniquitate feralium criminum, quod cruentarum compendio rapinarum vita vestra maculatur, quod superstitionibus falsis religio vera subvertitur, quod Deus omnino nec quaeritur nec timetur; adhuc insuper Dei servos et majestati ac nomini ejus dicatos injustis persecutionibus fatigatis. Satis non est quod ipse tu Deum non colis; adhuc insuper eos qui colunt sacrilega infestatione persequeris. Deum nec colis, nec coli omnino permittis; et, cum caeteri, qui non tantum ista inepta idola et manu hominis facta simulacra, sed et portenta quaedam et monstra venerantur, tibi placeant, solus tibi displicet Dei cultor. Fumant ubique in templis vestris hostiarum busta et rogi pecorum, et Dei altaria vel nulla sunt vel occulta. Crocodili et cynocephali et lapides 28 et serpentes a vobis coluntur, et Deus solus in terris aut non colitur, aut non est impune quod colitur: innoxios, justos, Deo charos domo privas, patrimonio spolias, catenis premis, carcere includis, gladio, bestiis, ignibus punis. Nec saltem contentus es dolorum nostrorum compendio et simplici ac veloci brevitate poenarum; admoves laniandis corporibus longa tormenta, multiplicas lacerandis visceribus numerosa supplicia; nec feritas atque immanitas tua usitatis potest contenta esse tormentis; excogitat novas poenas ingeniosa crudelitas.
 
 
-[0554A] {#pl.4.0554a}
+[554A] {#pl.4.554a}
 29 XIII. Quae haec est insatiabilis carnificinae rabies? quae inexplebilis libido saevitiae? Quin potius elige tibi alterum de duobus: Christianum esse aut est crimen, aut non est; si crimen est, quid non interficis confitentem? si crimen non est, quid persequeris innocentem? Torqueri enim debui, si negarem. Si, poenam tuam metuens, id quod prius fueram et quod deos tuos non colueram, mendacio fallente celarem, tunc torquendus fuissem, tunc ad confessionem criminis vi doloris adigendus; sicut in caeteris quaestionibus torquentur rei qui se negant crimine quo accusantur teneri, ut facinoris veritas, quae indice voce non promitur, dolore corporis exprimatur. Nunc vero, cum sponte confitear et clamem et crebris ac repetitis identidem vocibus Christianum me esse contester, quid tormenta admoves confitenti et deos tuos, non in abditis et secretis 30 locis, sed palam, sed publice, sed in foro ipso, magistratibus et praesidibus audientibus, destruenti; ut, etsi parum fuerat quod in me prius criminabaris, creverit quod et odisse et punire plus debeas, quod, dum me Christianum celebri loco et populo circumstante pronuntio, et vos et deos vestros 31 clara et publica praedicatione confundo?
 
 
-[0554B] {#pl.4.0554b}
+[554B] {#pl.4.554b}
 32 XIV. Quid te ad infirmitatem corporis vertis? quid cum terrenae carnis imbecillitate contendis? Cum animi vigore congredere, virtutem mentis infringe, fidem destrue, disceptatione, si potes, vince, vince ratione: vel si quid diis tuis numinis et potestatis est, ipsi in ultionem suam surgant, 221 ipsi se sua majestate defendant; aut quid praestare se colentibus possunt qui se de non colentibus vindicare non possunt. Nam si eo qui vindicatur pluris est ille qui vindicat, tu diis tuis major es. Si autem iis quos colis major es, non tu illos colere, sed ab ipsis potius coli debes et timeri ut dominus. Sic illos laesos ultio vestra defendit, quomodo et clausos, ne pereant, tutela vestra custodit. Pudeat te eos colere quos ipse defendis, pudeat tutelam de iis sperare quos tu ipse tueris.
 
 
-[0555A] {#pl.4.0555a}
+[555A] {#pl.4.555a}
 33 XV. O si audire eos velles et videre quando a nobis adjurantur et torquentur spiritalibus flagris, et verborum tormentis de obsessis corporibus ejiciuntur, quando ejulantes et gementes voce humana, et potestate divina flagella et verbera sentientes venturum judicium confitentur! Veni et cognosce vera esse quae dicimus. Et quia sic deos colere te dicis, vel ipsis quos colis crede; aut si volueris et tibi credere, de te ipso loquetur 34 , audiente te, qui nunc tuum pectus obsedit 35 , qui nunc mentem tuam ignorantiae nocte caecavit. Videbis nos rogari ab eis quos tu rogas, timeri ab eis quos tu times, quos tu adoras; videbis sub manu nostra stare vinctos et tremere captivos quos tu suscipis et veneraris ut dominos. Certe vel sic confundi in istis erroribus tuis poteris quando conspexeris et audieris deos tuos quid sint interrogatione nostra statim prodere et, praesentibus licet vobis, praestigias illas et fallacias suas non posse celare.
 
 
-[0556A] {#pl.4.0556a}
+[556A] {#pl.4.556a}
 36 XVI. Quae ergo mentis ignavia est, immo quae desipientium caeca et stulta dementia, ad lucem de tenebris nolle venire et mortis aeternae laqueis vinctos spem nolle immortalitatis excipere, non metuere Deum comminantem et dicentem: Sacrificans diis, eradicabitur, nisi Domino soli (Exod. XXII, 19) . Et iterum: Adoraverunt eos quos fecerunt digiti eorum, et incurvatus est homo et humiliatus est vir, et non laxabo illis 37 (Isa. II, 8) . quid te ad falsos deos humilias et inclinas? Quid ante inepta simulacra et figmenta terrena captivum corpus incurvas? Rectum te Deus fecit; et cum caetera animalia prona et ad terram situ vergente depressa sint, tibi sublimis status et ad coelum atque ad Deum sursum 38 vultus erectus est. Illuc intuere, illuc oculos tuos erige, in supernis Deum quaere. Ut carere inferis possis, ad alta et coelestia suspensum pectus attolle. Quid te in lapsum mortis, cum serpente quem colis, sternis? quid in ruinam diaboli per ipsam et cum ipso cadis? Sublimitatem serva qua natus es; persevera talis qualis a Deo factus es. Cum statu oris et corporis animum tuum statue. Ut cognoscere Deum possis, te ante cognosce. Relinque idola quae humanus error invenit. Ad Deum convertere; quem si imploraveris, subvenit. Christo crede, quem vivificandis ac reparandis nobis Pater misit. Laedere servos Dei et Christi persecutionibus tuis desine, quos laesos ultio divina defendit.
 
 
-[0557A] {#pl.4.0557a}
+[557A] {#pl.4.557a}
 39 XVII. Inde est quod nemo nostrum, quando apprehenditur, reluctatur, nec se adversus injustam violentiam vestram, quamvis nimius et copiosus noster sit populus, ulciscitur. Patientes facit de secutura ultione securitas. Innocentes nocentibus cedunt: insontes poenis et cruciatibus acquiescunt, certi et fidentes quod inultum non remaneat quodcumque perpetimur; quantoque major fuerit persecutionis injuria, tanto et justior fiat et gravior pro persecutione vindicta; nec umquam impiorum scelere in nostrum nomen exsurgitur, ut non statim divinitus vindicta comitetur. Ut memorias taceamus 40 antiquas, et ultiones pro cultoribus Dei saepe repetitas nullo vocis praeconio revolvamus, documentum recentis rei satis est quod sic celeriter quodque 222 in tanta celeritate sic granditer nuper secuta defensio est, ruinis rerum, jacturis opum, dispendio militum, diminutione castrorum. Nec hoc casu accidisse aliquis existimet aut fuisse fortuitum putet, cum jam pridem Scriptura divina posuerit et dixerit: Mihi vindictam, ego retribuam, dicit Dominus (Deut. XXXII, 35) ; et iterum Spiritus sanctus praemoneat et dicat: Ne dixeris, Ulciscar me de inimico meo; sed exspecta Dominum, ut tibi auxilio sit (Prov. XX, 22) . Unde clarum est atque manifestum quia non per nos, sed pro nobis 41 accidunt cuncta ista quae de Dei indignatione descendunt.
 
 
-[0558A] {#pl.4.0558a}
+[558A] {#pl.4.558a}
 42 XVIII. Nec ideo quis putet Christianos iis 43 quae accidunt non vindicari, quod et ipsi videantur accidentium incursione 44 perstringi: poenam de adversis mundi ille sentit cui et laetitia et gloria omnis in mundo est; ille moeret et deflet, si sibi male sit in saeculo, cui bene non potest esse post saeculum, cujus vivendi fructus omnis hic capitur, cujus hic solatium omne finitur, cujus caduca et brevis vita hic aliquam dulcedinem computat et voluptatem, quando istinc excesserit, poena jam sola superest ad dolorem. Caeterum nullus iis dolor 45 est de incursione malorum praesentium quibus fiducia est futurorum bonorum. Denique nec consternimur adversis, nec frangimur nec dolemus, neque in ulla aut rerum clade aut corporum valetudine mussitamus. Spiritu magis quam carne viventes, firmitate animi infirmitatem corporis vincimus. Per ipsa quae nos 46 cruciant et fatigant, probari et corroborari nos scimus et fidimus.
 
 
-[0558B] {#pl.4.0558b}
+[558B] {#pl.4.558b}
 47 XIX. Putatis nos adversa vobiscum aequaliter perpeti, cum eadem adversa videatis a nobis et vobis non aequaliter sustineri? Apud vos impatientia clamosa semper et querula est; apud nos fortis et religiosa patientia, quieta semper et semper in Deum grata est; nec quidquam istic laetum aut prosperum sibi vindicat, sed mitis et lenis et contra omnes fluctuantis mundi turbines stabilis 48 , divinae pollicitationis tempus exspectat. Quamdiu enim corpus hoc permanet, commune cum caeteris sit necesse est et corporalis conditio communis; nec separari generi humano 49 ab invicem datur, nisi si istinc de saeculo recedatur. Iutra unam domum boni et mali interim continemur. Quicquid intra domum evenerit pari sorte perpetimur, donec, aevi temporalis fine completo, ad aeternae vel mortis vel immortalitatis hospitia dividamur. Non ergo idcirco compares vobis et aequales sumus quia, in isto adhuc mundo et carne hac constituti, mundi et carnis incommoda vobiscum pariter incurrimus: nam, cum in sensu doloris sit omne quod punit, manifestum est eum non esse participem poenae tuae quem tecum videas aequaliter non dolere.
 
 
-[0559A] {#pl.4.0559a}
+[559A] {#pl.4.559a}
 50 XX. Viget apud nos spei robur et firmitas fidei; inter ipsas saeculi labentis ruinas erecta mens est et immobilis virtus, et numquam non laeta patientia, et de Deo suo semper anima secura, sicut per Prophetam Spiritus sanctus loquitur et hortatur, spei ac fidei nostrae firmitatem coelesti voce corroborans: Ficus, inquit, non afferet fructum, et non erunt nascentia in vineis. Mentietur opus olivae 51 , et campi non praestabunt cibum. Deficient a pabulo oves 52 , et non erunt in praesepibus boves. Ego autem in Domino exultabo, et gaudebo in Deo salutari meo (Abac. III, 17-20) . De Dei hominem et cultorem Dei, subnixum spei veritate et fidei stabilitate fundatum, negat mundi hujus et saeculi infestationibus commoveri. Vinea licet fallat et olea decipiat, et herbis siccitate morientibus aestuans campus arescat, quid hoc ad Christianos? quid ad Dei servos, quos paradisus invitat, quos gratia omnis et copia regni coelestis exspectat? Exsultant semper in Domino, 223 et laetantur et gaudent in Deo suo, et mala atque adversa mundi fortiter tolerant, dum dona et prospera futura prospectant 53 . Nam qui, exposita nativitate terrena, spiritu recreati et renati sumus, nec jam mundo sed Deo vivimus, non, nisi cum ad Deum venerimus, Dei munera et promissa capiemus. Et tamen pro arcendis hostibus et imbribus impetrandis, et vel auferendis vel temperandis adversis, rogamus semper et preces fundimus, et pro pace ac salute vestra propitiantes ac placantes Deum diebus ac noctibus jugiter atque instanter oramus.
 
 
-[0560A] {#pl.4.0560a}
+[560A] {#pl.4.560a}
 XXI. Nemo itaque sibi blandiatur quod nobis et profanis Dei cultoribus et Deo adversantibus sit interim, per aequalitatem carnis et corporis, laborum saecularium conditio communis, ut ex hoc opinetur non omnia ista quae accidunt vobis 54 irrogari, cum Dei ipsius praedicatione et prophetica 55 contestatione ante praedictum sit venturam super injustos iram Dei et persecutiones quae nos humanitus laederent non defuturas, sed et ultiones quae laesos divinitus defenderent secuturas.
 56 XXII. Et quanta sunt quae istic pro nobis interim fiunt? In exemplum aliquid datur, ut Dei vindicis ira noscatur. Caeterum retro est judicii dies, quem Scriptura sancta denuntiat dicens: Ululate, proximus est enim dies Domini, et obtritio 57 a Deo aderit. Ecce enim dies Domini venit insanabilis indignationis et irae, ponere orbem terrae desertum, et peccatores perdere ex eo (Isa. XIII, 6) . Et iterum: Ecce dies Domini venit ardens velut clibanus 58 , eruntque omnes alienigenae et omnes iniqui stipula 59 ; et succendet illos adveniens dies, dicit Dominus (Malach. IV, 1) . Succendi et cremari alienigenas praecinit Dominus, id est alienos a divino genere et profanos, spiritaliter non renatos nec Dei filios factos. Evadere enim eos solos posse qui renati et signo Christi signati fuerint alio in loco Deus loquitur, quando, ad vastationem mundi et interitum generis humani Angelos suos mittens, gravius in ultimo comminatur dicens: Vadite et caedite, et nolite parcere oculis vestris. Nolite misereri senioris aut juvenis, et virgines et parvulos et mulieres interficite, ut perdeleantur. Omnem autem super quem signum scriptum est ne tetigeritis (Ezech. IX, 5, 6) . Quod autem sit hoc signum, et qua in parte corporis positum, manifestat alio in loco Deus dicens: Transi per mediam 60 Hierusalem, et notabis signum super frontes virorum qui ingemunt et maerent ob iniquitates quae fiunt in medio ipsorum (Ezech. IX, 4) . Et quod ad passionem et sanguinem Christi pertineat hoc signum, et ille salvus atque incolumis reservetur quisquis in hoc signo invenitur, item Dei testimonio comprobatur dicentis: Et erit sanguis in signo 61 vobis super domos in quibus vos 62 eritis; et videbo sanguinem, et protegam vos, et non erit in vobis plaga diminutionis cum percutiam terram Aegypti (Exod. XII, 13) . Quod ante occiso agno praecedit in imagine, impletur in Christo, secuta postmodum veritate. Ut illic, percussa Aegypto, Judaicus populus evadere non nisi sanguine et signo agni potuit, ita et, cum vastari coeperit mundus et percuti, quisquis in sanguine et signo Christi inventus fuerit, solus evadet.
 
 
-[0561A] {#pl.4.0561a}
+[561A] {#pl.4.561a}
 XXIII. Respicite itaque, dum tempus est, ad veram et aeternam salutem; et quia jam mundi finis in proximo est, ad Deum mentes vestras Dei timore convertite. Nec vos delectet in saeculo inter justos et mites 63 impotens ista et vana dominatio, quando et in agro inter cultas et fertiles segetes lolium et avena dominetur. Nec dicatis mala accidere quia dii vestri a nobis non colantur, sed sciatis hanc irae Dei 64 esse censuram, ut qui beneficiis non intelligitur, vel plagis intelligatur. Deum vel sero quaerite, quia 224 jam pridem per Prophetam Deus praemonens hortatur et dicit: Quaerite Deum, et vivet anima vestra (Psal. LXVIII, 33) . Deum vel sero cognoscite, quia Christus adveniens hoc admonet et docet dicens: Haec est autem vita aeterna, ut cognoscant te solum verum Deum et quem misisti Jesum Christum (Joan. XVII, 3) . Credite illi qui omnino non fallit; credite illi qui haec omnia futura praedixit; credite illi qui credentibus praemium vitae aeternae dabit; credite illi qui incredulis aeterna supplicia gehennae ardoribus irrogabit.
 
 
-[0561C] {#pl.4.0561c}
+[561C] {#pl.4.561c}
 65 XXIV. Quae tunc erit fidei gloria, quae poena perfidiae, cum judicii dies venerit? quae laetitia credentium, quae moestitia perfidorum, noluisse istic prius credere, et ut credant jam redire non posse? Cremabit addictos ardens semper gehenna, et vivacibus flammis vorax poena 66 ; nec erit unde habere tormenta vel requiem possint aliquando vel finem. Servabuntur cum corporibus suis animae infinitis cruciatibus ad dolorem. Spectabitur illic a nobis semper qui hic nos spectavit ad tempus, et in persecutionibus factis oculorum crudelium brevis fructus perpetua visione pensabitur, secundum Scripturae sanctae fidem dicentis: Vermis eorum non morietur, et ignis eorum non extinguetur; et erunt ad visionem universae carni 67 (Isa. LXVI, 24) . Et iterum: Tunc stabunt justi in magna constantia adversus eos qui se angustiaverunt et qui abstulerunt labores eorum. Videntes turbabuntur timore horribili, et mirabuntur in subitatione insperatae salutis, dicentes inter se, poenitentiam habentes et prae angustia 68 spiritus gementes: Hi sunt quos habuimus aliquando in derisum 69 et in similitudinem improperii. Nos insensati viam illorum aestimabamus insaniam et finem illorum sine honore. Quomodo computati sunt inter filios Dei, et inter sanctos sors eorum est! Ergo erravimus a via veritatis, et justitiae lumen non luxit nobis, et sol non ortus est nobis. Lassati sumus in iniquitatis via et perditionis, ambulavimus 70 solitudines difficiles, viam autem Domini ignoravimus. Quid nobis profuit superbia, aut quid divitiarum jactatio contulit nobis? Transierunt omnia illa tamquam umbra (Sap. V, 1-9) . Erit tunc sine fructu poenitentiae dolor poenae, inanis ploratio et inefficax deprecatio. In aeternam poenam sero credent qui in vitam aeternam credere noluerunt.
 
 
-[0562B] {#pl.4.0562b}
+[562B] {#pl.4.562b}
 71 XXV. Securitati igitur et vitae, dum licet, providete. Offerimus vobis animi et consilii nostri salutare munus. Et quia odisse non licet nobis, et sic Deo plus placemus dum nullam pro injuria vicem reddimus, hortamur, dum facultas adest, dum adhuc aliquid de saeculo superest, Deo satisfacere et ad verae religionis candidam lucem de profundo tenebrosae superstitionis emergere. Non invidemus commodis vestris, nec beneficia divina celamus. Odiis vestris benevolentiam reddimus, et pro tormentis ac suppliciis quae nobis inferentur salutis itinera monstramus. Credite et vivite; et qui nos ad tempus persequimini, in aeternum gaudete nobiscum. Quando istinc excessum 72 fuerit, nullus jam poenitentiae locus est, nullus satisfactionis effectus. Hic vita aut amittitur aut tenetur; hic saluti aeternae cultu Dei et fructu fidei providetur. Nec quisquam aut peccatis retardetur aut annis quominus veniat ad consequendam salutem: in isto adhuc mundo manenti poenitentia nulla sera est; patet ad indulgentiam Dei aditus, et quaerentibus atque intelligentibus veritatem facilis accessus est. Tu, sub ipso licet exitu et vitae temporalis occasu, pro delictis roges et Deum, qui unus et verus est, confessione et fide agnitionis ejus implores, venia confitenti datur, et credenti indulgentia salutaris de divina pietate conceditur, et ad immortalitatem sub ipsa morte transitur. 225 Hanc gratiam Christus impertit, hoc munus misericordiae suae tribuit, subigendo mortem trophaeo crucis, redimendo credentem pretio sanguinis sui, reconciliando hominem Deo Patri, vivificando mortalem regeneratione coelesti. Hunc, si fieri potest, sequamur omnes, hujus sacramento et signo censeamur. Hic nobis viam vitae aperit, hic ad paradisum reduces facit, hic ad coelorum regna perducit. Cum ipso semper vivemus, facti per ipsum filii Dei; cum ipso semper exultabimus, ipsius cruore reparati. Erimus Christiani cum Christo simul gloriosi, de Deo Patre beati, de perpetua voluptate laetantes semper in conspectu Dei, et agentes Deo gratias semper. Neque enim poterit nisi laetus esse semper et gratus 73 , qui, cum morti fuisset obnoxius, factus est immortalitate 74 securus.
 
 
-[0543C] {#pl.4.0543c}
+[543C] {#pl.4.543c}
 AD DEMETRIANUM.--Nihil est facilius, nihil magis obvium quam reprehendere studia aliorum, cum ingenia humana, ut lib. IV Epist. XXII ait Symmachus, prompta ad arguendum esse omnibus liqueat. Cujus rei exemplum ex Augustino retulimus in initio notarum nostrarum 560 ad Cyprianum. Lactantius lib. IV, cap. 4, reprehendit seu potius, ut Hieronymi verbo utar, mordet Cyprianum quod in hac oratione, quae scripta est adversus inimicum christianae religionis, utatur testimoniis sacrae Scripturae, quam ille utique vanam, fictam, commentitiamque putabat, cum potius argumentis et ratione refellendus fuisset, id est humanis testimoniis, philosophorum videlicet et historicorum, ut suis potissimum refutaretur auctoribus. Contra, Tertullianus in initio libri de Testimonio animae ait: Magna curiositate et majore longe memoria opus est ad studendum, si quis velit ex litteris receptissimis, quibusque philosophorum vel poetarum vel quorumlibet doctrina sapientiae saecularis magistrorum testimonia excerpere christianae veritatis, ut aemuli persecutoresque ejus de suo proprio instrumento et erroris in se et iniquitatis in nos rei revincantur. Exstitere qui crederent sanctum quoque Hieronymum in eadem cum Lactantio sententia fuisse, quia is in Epistola ad Magnum refert istud judicium Lactantii de hoc opere sancti Cypriani adversus Demetrianum. Verum illi vehementer, meo quidem judicio, erraverunt. Hieronymus enim non refert illud Lactantii judicium tamquam approbans, sed ut ostenderet Lactantium putasse melius facturum fuisse Cyprianum, si in refellendo Demetriano usus esset testimoniis philosophorum et poetarum, quam cum usus est testimoniis sacrae Scripturae adversus hominem ethnicum. Id vero Hieronymus ita faciebat ut etiam testimonio Lactantii ostenderet posse scriptores ecclesiasticos uti testimoniis saecularium litterarum in lucubrationibus suis. Idem in Epistola ad Ctesiphontem adversus Pelagianos ait posse cum paucis sententiolis Scripturarum haereticorum et per eos philosophorum argumenta convinci. Luciferianus apud eumdem Hieronymum ait: Oro te ut philosophorum argumentatione deposita, christiana mecum simplicitate loquaris. Caeterum Baronius anno 256 optimis argumentis ostendit censuram Lactantii non esse legitimam. ( Cf. D. Le Nourry dissertationem de hoc S. Cypriani opere, infra in hoc tomo ex integro recusam ).
 
 
-[0544C] {#pl.4.0544c}
+[544C] {#pl.4.544c}
 I.-- Ad Demetrianum. In codice Corbeiensi sic inscriptus est hic liber: Incipit Epistola sancti Cypriani ad Demetrianum paganum episcopum. Proconsulem Africae fuisse censuit Nicolaus Vignierius in sua historia ecclesiastica. Quis autem ille fuerit recte disputatum est in notis editionis Anglicanae, ubi scriptum est vesimilius esse illum fuisse judicem in civitate Carthaginensi aut aliquem et consiliaris qui praesidi solebant in judiciis assistere.
 
 
-[0544D] {#pl.4.0544d}
+[544D] {#pl.4.544d}
 Nec hoc sine magisterii divini Post haec Pamelius adjecit et nominis, quod additamentum ego reperi in tribus antiquis codicibus. Deest autem in antiquis editionibus, in XXI libris nostris, et in quatuor Anglicanis. In aliis duobus nostris legitur, sine magisterio divinae auctoritatis. Quo etiam modo scriptum est in margine editionis quae dicitur Gravii. Hanc vero lectionem magis probat Pamelius. Rigaltius et Angli retinuerunt in contextu additionem Pamelii. Ego delevi, quia superflua est, et major pars veterum exemplarium eum non habet.
 Inculcent. Praefero hanc lectionem, quia illam inveni in antiquis editionibus et in septemdecim codicibus manuscriptis. Eam quoque praetulerunt Angli. Eo vocabulo frequenter utuntur Tertullianus et Cyprianus. Concilium Arelatense primum canone 17. Ut nullus episcopus alium episcopum inculcet. Vide Jacobi Gothofredi notas ad librum I Tertulliani ad Nationes cap. 10.
 
 
-[0545C] {#pl.4.0545c}
+[545C] {#pl.4.545c}
 Et conversi elidant vos. Quamvis ista exstent in omnibus editionibus et in quinque antiquis exemplaribus, facile delerem, cum desint in quindecim libris nostris et quatuor Anglicanis, tum etiam quia nullius momenti sunt ad adstruendum id quod Cyprianus insinuare volebat. Pedibus suis Bod. 1, 2, 3, 4. Suis. Nam cum Ar. Lam. Ebor. Woss. 2.
 II.-- Patientia vici. Sic Hieronymus in Epistola ad Pammachium adversus Joannem Hierosolymitanum: Noluimus tibi occasionem dare. Videbamus enim strophum dilectionis tuae. Injuriam patientia vicimus.
 Quod bella crebrius. Prudentius, lib. II adverus Symmachum: Et sunt qui nobis bella exprobare sinistra Non dubitant postquam templorum sprevimus aras.
 
 
-[0545D] {#pl.4.0545d}
+[545D] {#pl.4.545d}
 Imbres et pluvias. Novella Theodosii de Judaeis et Samaritanis: An diutius perferimus mutari temporum vices, irata coeli temperie, quae paganorum exacerbata pefidia nescit naturae libramenta servare? Unde enim ver solitam gratiam abjuravit, unde aestas messe jejuna laboriosum agricolam in spe destituit aristarum, unde hyemis intemperata ferocitas 561 ubertatem terrarum penetrabili frigore sterilitatis laesione damnavit, nisi quia ad impietatis vindictam transit lege sua naturae decretum?
 Serena longa. Matthaei XVI: Screnum erit, rubicundum est enim coelum. Hieronymus lib. II contra Pelagianos, in sereno patimur tempestatem. Prudentius, lib. I adversus Symmachum: Turbidus aer ponebat liquidum ex arca serenum. Idem in hymno matutino: Haec lux serenum conferat.
 
 
-[0546C] {#pl.4.0546c}
+[546C] {#pl.4.546c}
 Verecundiae. Hieronymus in Epistola ad Theophilum Alexandrinum; Macte virtute, macte zelo fidei. Ostendisti quod huc usque taciturnitatis dispensatio fuit, non consensus. Idem, lib. I adversus Rufinum: Et ostendam quod huc usque silentium modestiae fuerit, non malae conscientiae. Sanctus Ambrosius, in Epistola adversus relationem Symmachi, dissimulationem pro consensu interpretantes.
 Respondeo. Codex sancti Arnulphi et editio Morelliana Respondemus.
 III.-- Quod dii vestri. Lactantius lib. V, cap. 8. Discite igitur homines ideo malos esse quia dii coluntur.
 Vernante temperie. Antea legebatur verna de temperie sua sata laeta sunt. Veram lectionem invenimus in quatuor antiquis exemplaribus, eamque se in antiquo libro invenisse scribit Morellius. Etiam falsa ostendit istam esse veram. Nam cum habeat verna de temperie, manifestum est errorem ortum esse ex voce vernante, quam librarius non intelligens posuit vernade unico vocabulo pro vernante. Supra, Epist. XV, pag. 25: Successit hiemi verna temperies.
 
 
-[0546D] {#pl.4.0546d}
+[546D] {#pl.4.546d}
 Arvis. Tamenetsi sciam lectionem vulgatam, quae habet agris, esse optimam, istam praefero, quia illam inveni in quindecim libris nostris, etiam in Seguieriano, et in quatuor Bodleianis. Sic etiam habebat Veronensis. Ita etiam editio Morelliana.
 Juventa. Facile est praeferre hanc lectionem, cum illam habeant viginti libri nostri et sex Anglicani, tum etiam omnes editiones Pameliana antiquiores. Pamelius posuit juventute, professus se ita invenisse in quatuor antiquis codicibus. Memoriae autem lapsu factum est ut monuerit Morellium ita quoque posuisse. Qui ignarus Bod. 1, 3, 4. Thu. Vict. Solita flagrantia Bod. 1, 2, 3, 4. Lam. Ebor. Thu. Foss.
 
 
-[0547C] {#pl.4.0547c}
+[547C] {#pl.4.547c}
 IV.-- Quod minuantur singula. Et tamen eadem mala evenisse in imperio Romano ante quam christiana religio in eo fundata esset certum est et facile probari posset. Utar tamen ad eam rem probandam testimonio unius Columellae, qui vicinus erat nostrorum temporum. Is ergo in praefatione librorum suorum de Rerustica ait saepenumero civitatis Romanae principes culpasse sua aetate modo agrorum infoecunditatem, modo coeli per multa jam tempora noxiam frugibus intemperiem, quosdam etiam praedictas querimonias velut ratione certa mitigasse, quod existimarent ubertate nimia prioris aevi defatigatum et effoetum solum nequire pristina benignitate praebere mortalibus alimoniam; idque lib II, cap. 1, ait non ex fatigatione terrae, quemadmodum plurimi crediderunt, sed hominum inertia evenisse. Et haec quidem ante fundatam religionem Christi; quae cum introducta esset in rempublicam, et gravis odiosaque esset gentilibus, illi eas calamitates imputabant nostris hominibus, ob eam rationem quod ab illis dii eorum non colerentur. Apud Rufinum lib. IV, cap. 13, refertur rescriptum Anonini Pii ad Asianos pro Christianis, in quo Imperator ait: De motibus autem terrae qui vel facti sunt vel etiam nunc fiunt absurdum non erit moerorem vestrum justa commonitione solari, quoniam quidem comperi quod in hujusmodi rebus ad illorum invidiam communes casus transfertis. Postea cum desiisset idololatria, suscepta apud omnes ubique gentes Dei religio, et tota respublica facta esset christiana, cum ea mala eveniebant quae nobis gentiles imputare solebant, ut est humana natura prompta ad arguendum et accusandum, sequentibus saeculis ea translata sunt alio, ut aevo Theodosii A. imputabantur Judaeis, Samaritis, et Paganis, ut patet ex Novella ejus tertia, et aevo Karoli M. Tempestariis, adversus quos exstat liber Agobardi archiepiscopi Lugdunensis. At sequentibus temporibus ea imputabantur culpis sacerdotum in Dania. Hujus rei testis est Gregorius Papa VII qui, lib. I Epist., XXI, scribens ad regem et gentem Danorum ait: Illud interim non praetereundum, sed magnopere apostolica interdictione prohibendum videtur quod de gente vestra nobis innotuit, scilicet vos intemperiem temporum, corruptiones aeris, quascumque molestias corporum ad sacerdotum culpas transferre.
 
 
-[0548D] {#pl.4.0548d}
+[548D] {#pl.4.548d}
 Aetas incipit a senectute. Seneca Epist. XIII: Quid est autem turpius quam senex vivere incipiens? Item Epist. XXIII: Male vivunt qui semper vivere incipiunt. Quidam vivere incipiunt cum desinendum est. Item cap. 4 de Brevitate vitae: Audio plerosque dicentes, a quinquagesimo in otium succedam, sexagesimus annus ab officiis me dimittet. Quam serum 562 est tunc vivere incipere, cum desinendum est. Censorinus, cap. XIV, ait anno sexagesimo tunc primum senescere corpus incipere. Et Cicero in Oratione pro Roscio Amerino ait: Senes sexagenarii more majorum de ponte in Tyberim dejiciebantur. Tacitus ait Agricolam, qui anno quinquagesimo sexto aetatis suae extinctus est, medio in spatio integrae aetatis ereptum fuisse. Idem alibi ait quindecim annos esse grande mortalis aevi spatium.
 V.-- Deus omnino nec quaeritur. In codice Seguieriano scriptum est colitur. Accendunt Ar. Ben. Irritetis NC. 2. Retrahet Ar. Unam Lam. Ebor. Pem. Lin. NC. 1. Woss. 2. Bod. 1, 2, 3, 4.
 
 
-[0549C] {#pl.4.0549c}
+[549C] {#pl.4.549c.2}
 VII.-- Nec voluerunt accipere. Veteres editiones, etiam Manutiana, et quatuor libri veteres addunt nec voluerunt credere nec accipere disciplinam. Verum omnes alii libri veteres habent uti nos edidimus.
 Facinorum impunitate. Cicero in Oratione pro Milone: Quid, quod caput audaciae est, judices, quis ignorat maximam illecebram esse peccandi impunitatis spem. Vide notas nostras ad Lupum Ferrariensem, pag. 472. Exacerbetur offensis Pem. Voss. 2. Et non accipiunt Bod. 3. Nulla cunctatio est Voss. 1, 2. Grav.
 
 
-[0549D] {#pl.4.0549d}
+[549D] {#pl.4.549d}
 VIII.-- Tu enim Deo servis. Ita tredecim libri veteres. Alii et vetustiores editiones praeferunt Deo non servis, Gratianopolitanus Domino non servis.
 Famularis. Haec est scriptura novemdecim veterum exemplarium. Eamdem habet editio Morelliana. Vetustiores et quinque vetera exemplaria: Tu non famularis.
 Animarum ratio communis. Vide Vettii Praetextati dissertationem de Servis apud Macrobium lib. I Saturnal., cap. 11.
 Ipse dominatum. Haec tantum veteres editiones, viginti et duo libri nostri, et decem Anglicani. Ita etiam legit Goulartius in libro episcopi Acconensis. Manutius primus omnium invexit lectionem quae habet ipse in homine dominatum. Retinuit illam Pamelius, admonens tamen solum Manutium habere has voces in homine, et malle se legi in hominem. Joannes Saresberiensis, lib. VIII Policratici, cap. 12: Domi enim nobis animos induimus tyrannorum, et non quantum decet, sed quantum licet, exercere volumus in servos. Juvenalis Satira VI: Pone crucem servo. Meruit quo crimine servus Supplicium? Quis testis adest, quis detulit? Audi. Nulla unquam de morte hominis cunctatio longa est. O demens, ita servus homo est? Nil fecerit, esto. Hoc volo, sic jubeo, sit pro ratione voluntas.
 
 
-[0550D] {#pl.4.0550d}
+[550D] {#pl.4.550d}
 IX.-- Manet postmodum. Tres libri veteres, manet ergo necesse est postmodum. Ita etiam legisse se in duobus libris antiquis tradit Morellius.
 Cum volucribus. Veteres editiones et quinque vetera exemplaria legunt cum volucribus et volatilibus. Fuxense, cum volatilibus. Sed haec desiderantur in omnibus aliis veteribus et in iis quos Morellius vidit et in Osee.
 Et irasci. Ista exstabant in antiquis editionibus. Manutiana sustulit. Morelliana reposuit. Rursum Pamelius expunxit. Ego repono, quia quamvis desint in multis libris veteribus, habentur tamen in septemdecim. Nam Cyprianus paulo ante dixit: Indignatur ecce Dominus et irascitur. Neque auditio Dei NC. 2.
 
 
-[0551C] {#pl.4.0551c}
+[551C] {#pl.4.551c}
 X.-- Metus. Hanc vocem nos addidimus ex uno codice regio. Fuxensis habet locus vel pudor. Morellius ait se in uno antiquo legisse pavor. Quamquam vero codex Fuxensis dissentiat a regio, indicat tamen defieri istic aliquid. In uno veteri legitur metus vel pudor. In codice sancti Arnulphi vel pudor tantum absque metus. Sic etiam editio Morelliana. Quod indicat deesse heic aliquid.
 In poenas. Editio quae dicitur Gravii et duo libri veteres praeferunt in plagas. Sic etiam habebat Veronensis. Paulo supra scriptum est magis et magis in plagas generis humani censuram Dei indignantis accendi.
 
 
-[0551D] {#pl.4.0551d}
+[551D] {#pl.4.551d}
 Sterilitate ac fame. Prudentius lib. II, adversus Symmachum: Hinc ait et steriles frugescere rarius agros Et tristem saevire famem, totumque per orbem Mortales pallere inopes ac panis egenos. Dixerat enim Symmachus: Secuta est fames publica et spem provinciarum omnium messis aegra decepit. Contra cum sub imperio Maximini magna fertilitas evenisset in republica, 563 gentiles illam referebant ad deorum benignitatem testantium sibi placere quae fiebant adversus Christianos. Hinc gloriam captans Maximinus constitutionem edidit qua hanc ubertatem jactanter satis ac superbe, ut ait Rufinus, extollebat. Et mox saevitum est atrociter in Christianos. Sed statim Deus famem et pestem vehementissimas et acerrimas immisit in rempublicam, ut constaret bona quae in ea eveniebant non ideo tribui a diis velut praemium persecutionum, sed contra Deum Christianorum vindicare eos qui pro nomine ejus injusta patiebantur. Vide Eusebium, lib. IX, cap. 7, 8. Togas, cultum pacis Bod. 1.
 
 
-[0552C] {#pl.4.0552c}
+[552C] {#pl.4.552c}
 XI.-- Nulla cunctatio. Postea Pamelius adjecit ex codice Camberonensi, nulla formido est. At ego delevi, quia additamentum hoc nuspiam inveni nisi in codice Beccensi. Qua in re secutus sum exemplum Pamelii; qui cum in editione quae dicitur Gravii videret scriptum esse nulla cunctatio pro eo quod ipse posuit trepidatio nulla, id se expunxisse ait quia manuscripti non habent. Sane haec duo vocabula quae a me expuncta sunt exstant in editione illa, sed minutiore charactere cusa, ut daretur intelligi dubitari posse an sint Cypriani. Caeterum vetustiores editiones praeferunt: Praedandi simulatio nulla, nulla cunctatio est. Pro quo in codice Pithoeano et in quibusdam aliis, in editione etiam Erasmi et in Manutiana, legitur dissimulatio. Vocem trepidatio, quam huic lectioni substituit Pamelius, nuspiam inveni. Neque ipse annotat ubi invenerit.
 
 
-[0552D] {#pl.4.0552d}
+[552D] {#pl.4.552d}
 Veneunt judicaturi. Ita ediderunt Erasmus, Manutius et Morellius; hancque lectionem inveni in undecim codicibus antiquis. Aliam quae habet veniunt, inveni in tredecim. Et in tribus istorum tredecim legitur perversi veniunt judicaturi. In codice sancti Arnulphi scriptum primo fuit veneunt. Sed manus recentior emendavit ut veniunt legeretur. Potest disciplinam Ar. Ben. Nullus, quod potest redimi non timetur Bod. 3. Cernitur Bod. 2. MR.
 
 
-[0553C] {#pl.4.0553c}
+[553C] {#pl.4.553c}
 XII.-- Unde nobis vobiscum. Veteres editiones ante Pamelianam et tredecim libri veteres habent unde nobiscum maxime sermo est. Pamelius posuit unde nobis vobiscum ex quatuor manuscriptis suis et uno Morelliano. Gronovius, cap. 14, Observationum suarum in Scriptoribus ecclesiasticis, ait ita scribendum esse hunc locum, unde nobis cummaxime sermo est. Scio cummaxime apud veteres auctores qui latine scripserunt sumi solere pro valde. Et tamen ego puto editionem Pamelii, quae nititur auctoritate plurium veterum librorum, esse praeferendam conjecturae Gronovii.
 
 
-[0553D] {#pl.4.0553d}
+[553D] {#pl.4.553d}
 Persecutionibus fatigatis. In quatuor antiquis exemplaribus scriptum est flagitatis et supra lineam vel fatigatis. Sed fatigatis tantum est in aliis septem et in quibusdam ex illis quae Pamelius vidit. Ipse edidit agitatis absque ullius libri veteris mentione. In duobus veteribus legitur flagitatis tantum. Infra in hoc ipso libro, pag. 222: Per ipsa quae nos cruciant et fatigant probari et corroborari nos scimus. Et liberides Bod. 3.
 XIII.-- Dolore corporis exprimatur. Minutius Felix: Exercentes in his perversam quaestionem, non quae verum erueret, sed quae mendacium cogeret. Hieronymus in Epistola de Muliere septies icta: Dum dolor quaereret veritatem. Cyprianus in extremo libro de Vanitate Idolorum, pag. 228: Dolor, qui veritatis testis est, admovetur. Quintilianus, lib. V, cap. 4: Sicut in tormentis quoque, qui est locus frequentissimus, cum pars altera quaestionem vera fatendi necessitatem vocet, altera saepe etiam causam falsa dicendi, quod aliis patientia facile mendacium faciat, aliis infirmitas necessarium. Item cap. 10: Mentietur in tormentis qui dolorem pati potest, mentietur qui non potest. Apuleius, lib. III Metamorphoseon: Tormentis veritas eruenda, ut per quaestionem sceleris sui participes indicet. Q. Curtius, lib. VII: Si certiora oraculis creditis esse tormenta, ne hanc quidem exhibendae vanitatis fidem deprecor. Caeterum tormenta interdum extorquere pro veritate mendacium pluribus exemplis ostensum a nobis est in notis ad Vitas Paparum Avenionensium, pag. 599, et hujus rei exstat aliud exemplum memorabile in capite X Matthaei Bossi de gerendo Magistratu, aliud etiam apud Petramellarium continuatorem, Onuphrii Panvinii, pag. 225, ubi agit de Paulo Aretio. Vide etiam Simonem Goulartium in Thesauro Historiarum memorabilium, tom. I, pag. 293.
 
 
-[0554D] {#pl.4.0554d}
+[554D] {#pl.4.554d}
 Cum sponte confitear. Cicero in Oratione pro Milone: Id quod tormentis invenire vis id fateor.
 Praedicatione. Ita editiones Manutii et Morellii et sexdecim libri veteres. Editiones antiquae et octo alii praeferunt praeconatione, et unus praeconizatione. Vide glossarium latinum Cangii. Semotis Bod. 3. Et deos et deas Bod. 1.
 
 
-[0555B] {#pl.4.0555b}
+[555B] {#pl.4.555b}
 XIV.-- Timeri ut Dominus. Ista primus in contextum Cypriani intulit Pamelius 564 ex observationibus Morellii, qui ita se invenisse ait in bono codice. Ego quoque idem additamentum inveni in quinque antiquis codicibus. Non exstat tamen in Seguieriano. Hieronymus in Epistola ad Nepotianum de Vita Clericorum: Amare filiorum, timere servorum est. Idem in Epistola ad Rusticum monachum: Praepositum monasterii timeas ut dominum, diligas ut parentem. Rufinus in Psal. XXVII: Servus est qui servit ex timore, filius est qui obedit ex amore. Lactantius, cap. 26 Epitomes in antiquis editionibus: Quid enim tam justum quam Deum agnoscere ut parentem, eumque metuere ut dominum. Pro quo Pfaffius edidit metuere ut deum, quia ita legebat in codice Taurinensi. Sed praeterquam quod necesse est retinere vocem dominum ut sensus constet, idem Lactantius in capite 59 ejusdem Epitomes scribit: Primum autem justitiae officium est Deum agnoscere ut parentem, metuere ut dominum. Recte profecto. Sic enim loqui amat Lactantius, ut patet ex libro IV, cap. 4, et lib. V, cap. 19. Eucherius episcopus Lugdunensis in Epistola ad Valerianum; Dominum, quia dominum vocas, metue, quia patrem, dilige. Primasius in Epistolam Pauli ad Romanos: Qui timet servus est, qui autem diligit filius. Vettius Praetextatus apud Macrobium, lib. I Saturnal. cap. 11: Colant ergo te potius servi quam timeant. Joannes Saresberiensis, lib. VIII Policratici, cap. 12: Colant te potius servi tui quam timeant. Ennodius in Panegyrico ad Theodoricum: Habes hanc Deo inspirante mansuetudinem ut te plus credas posse diligentia quam timore. Excellentia bona sunt gloriae tuae inserta monumentis ut cum te reges metuant, ament famuli. Adnotat Velleius Paterculus Caesarem dixisse amari se quam timeri malle. Cicero in libro de Senectute ita scribit de Appio: Metuebant eum servi, verebantur liberi. Vide supra notas in Epistolam ad Donatum, pag. 384.
 
 
-[0555D] {#pl.4.0555d}
+[555D] {#pl.4.555d}
 XV.-- Verborum tormentis. Sic apud Petronium lego fabulosum sententiarum tormentum.
 Quos tu times. Nescio cur haec omissa sint in posterioribus editionibus. Nam licet desint in pluribus antiquis exemplaribus, exstant in pluribus aliis optimis, et praeterea optimum sensum constituunt. Manutius primus expunxit. Angli reposuerunt. Ipsi loquentur Bod. 1, 3. Obsident Ibid.
 
 
-[0556B] {#pl.4.0556b}
+[556B] {#pl.4.556b}
 XVI.-- Quid te ad falsos Deos. Ista Claudius episcopus Taurinensis tamquam sua, alicubi tamen immutata, protulit scribens ad Theodemirum abbatem Casinensem. Nam pro eo quod Cyprianus dixit falsos deos, Claudius inepte posuit falsas imagines, quia contendebat nullum honorem deberi imaginibus Sanctorum. Quia vero ille haec scripserat tamquam sua, nulla Cypriani mentione, Jonas episcopus Aurelianensis illum monuit esse beatissimi Cypriani martyris.
 
 
-[0556C] {#pl.4.0556c}
+[556C] {#pl.4.556c}
 Captivum. Ita omnes libri veteres, si Moyssiacensem excipias, in quo scriptum est captiva, et omnes veteres editiones. Pamelius, cujus editionem secutus est Rigaltius, posuit captiva, quia videbat in libro Jonae episcopi Aurelianensis de Cultu imaginum, ubi locus iste refertur a Claudio Taurinensi, legi captiva, per errorem videlicet. Nam apud Dungalum, ubi refertur etiam hic locus, recte scriptum est captivum.
 Incurvas. Ita etiam in editione fragmentorum Epistolae Claudii. Sed in veteri libro legitur inclinas. Habeo enim exemplar horum fragmentorum cum codice ms. collatum manu viri clarissimi Joannis Cordesii, ubi legitur inclinas. Quo etiam modo scriptum est in codice Gratianopolitano.
 
 
-[0556D] {#pl.4.0556d}
+[556D] {#pl.4.556d}
 Animalia prona. Notum est illud Ovidii ex libro I Metamorphoseon: Pronaque cum spectent animalia caetera terram, Os homini sublime dedit, coelumque tueri Jussit et erectos ad sidera tollere vultus. Cicero, lib. II de Legibus: Nam cum caeteras animantes abjecisset ad pastum, solum hominem erexit, ad coelique quasi cognationis domiciliique pristini conspectum excitavit. Prudentius, lib. II adversus Symmachum: Condideram perfectum hominem, spectare superna Mandaram, totis conversum sensibus in me, Recto habitu, celsoque situ, et sublime tuentem. Possent plurima loca similia proferri. Sed ista sufficiunt. Vide Maximum Tyrium, Dissert. XXXVIII, et notas nostras ad librum Lupi Ferrariensis de tribus Quaestionibus.
 
 
-[0557C] {#pl.4.0557c}
+[557C] {#pl.4.557c}
 565 Pater misit. Pamelius interserit Filium ex quinque codicibus et ex uno quem laudat Morellius. Ego quoque ita inveni scriptum in quinque antiquis. Glossema. certo est, quod desideratur in viginti et uno libris nostris et in octo Anglicanis. Illis, dicit Dominus NC. 1. Lam. Ebor. Bod. 2. Deum, suum Lam. Ebor. Voss. 1. Bod. 1, 2, 3. Thu. Foss.
 
 
-[0557D] {#pl.4.0557d}
+[557D] {#pl.4.557d}
 XVII.-- Ruinis rerum. Ita omnia fere vetera exemplaria, etiam Veronense. Nonnulla tamen habent regum, manifesto errore. Itaque supervacanea est eorum cura qui has regum ruinas referunt ad tempora Deciana. Similis error sublatus olim a nobis est apud Agobardum in Epistola Gregorii IV papae. Sic in Epistola sancti Ambrosii ad Chromatium, primo scriptum fuit in vetustissimo codice Ecclesiae Lugdunensis, dat consilium rei dicens, sed statim emendatum est supra lineam et positum regi. Item pro eo quod in tomo IV Conciliorum Labbei, pag. 920, in Epistola episcoporum Phoeniciae maritimae ad Leonem Imp. legitur hujus rei gratia, quae est vera lectio, vetustissimi codices Ecclesiae Bellovacensis et monasterii Corbeiensis habent hujus regi gratia. Vide etiam Notas ad Capitularia, pag. 1060, 1105. Addam quoque alia loca similia, ut ea usui esse possint hominibus eruditis cum in libros inciderint in quibus iidem errores fuerint, et in quibus emendandis defuerit auctoritas librorum veterum. In Epistola Caelestini papae ad Clerum et Plebem CP. pro eo quod editiones recte habent cum a se commissa sibi rei ratio requiretur, codex ecclesiae Bellovacensis habet regi. In eodem codice cum refertur Epistola papae Vigilii ad Aurelianum episcopum Arelatensem, et illic legitur Dignum est et catholico rei conveniens, cum legendum sit regi, ut in editionibus. Ex eodem fonte fluxit quod in canone 40 concilii Meldensis, ubi laudatur canon synodi Arvernensis, regiculam scriptum est in veteri codice Aurelianensi, cum legendum sit reiculam. In capite 8 libri Agobardi contra Legem Gundobaudi legebatur olim resculas pro reiculas, ut illic monui. In tomo II Capitularium, pag. 1426, in Praecepto Ludovici Pii scriptum est rex pro res. Non teneamus Vet. innom. Pro vobis Bod. 1.
 
 
-[0558D] {#pl.4.0558d}
+[558D] {#pl.4.558d}
 XVIII.-- Mussitamus. Veteres quidam libri et veteres editiones habent musitamus. Atque ego putabam ita scribi debere, quia legebam apud Juvencum: Nec inter sese musitanti voce volabant. Sed postea deprehendi hoc vocabulum de cendere ex verbo mussare, adeoque scribendum esse credidi mussitanus, uti scriptum est in codice Seguieriano. Nam et apud Sidonium, lib. VI, Epist. 16, reperitur versus iste sapphicus: Mussitans quamquam chorus invidorum. Grammatici praeterea afferunt multas auctoritates quae facile probant ita scribendum esse uti ego scripsi. In iis quae Voss. 1. Incursione Bod. 1, 2, 3, 4. Nullus hic dolor Bod. 3, 4. His Bod. 1, 2. Vos cruciant Oxon.
 
 
-[0559D] {#pl.4.0559d}
+[559D] {#pl.4.559d}
 XIX.-- Videas aequaliter. Ita veteres editiones. Quo etiam modo legitur in novem codicibus antiquis. Manutius expunxit aequaliter. Ita etiam Morellius et editio Anglicana. Non video autem cur expungi debuerit. Sane videtur eam vocem non esse necessariam. Sed non est propterea tollenda. Nam Cyprianus dixit paulo ante: Putatis nos adversa vobiscum aequaliter perpeti. Et mox: Carnis incommoda vobiscum pariter incurrimus. Et tamen vox aequaliter deest istic in septemdecim libris veteribus. Mens stabilis Voss. 3. Stabile Vict. 3. Separari humanitus Pem. Voss. 2.
 XX.-- Non erunt nascentia. Veteres editiones et sex libri veteres habent non erit generatio. Lectionem sumptam ex editione quae dicitur Gravii, quam Manutius et alii post eum secuti sunt, quam nos etiam retinuimus, praeferunt novemdecim exemplaria manuscripta. Morellius posuit nascentiae, forte per errorem typographi. Nam hic scribendi modus non est latinus. Et tamen ea scriptura multum placuit Pamelio. In libro Fuxensi et in Lamoniano legitur non erit nascentia. Vide glossarium latinum Cangii.
 
 
-[0560D] {#pl.4.0560d}
+[560D] {#pl.4.560d}
 Cibum. Veteres editiones et novem libri veteres praeferunt frumentum. Alii duo et quinque Anglicani escam. Sed major pars codicum manuscriptorum habet lectionem quam ego retinui. Oleae Bod. 1. Voss. 1. Thu. Vict. Grav. Morell. A stabulo Foss. Spir. Vet. Innomb. Grav. Morell. Fortiter tolerando, bona et prospera futura expectant Lam. Ebor. Dum bona Oxon. ex 4. cod. Voss. 1. Thu. Foss. Vict. Nobis Voss. 2. Ar. Bod. 1, 2, 4. Et apostolica Pem.
 XXII.-- Senioris aut juvenis. Retinui hanc lectionem, quam inveni in aliquot antiquis exemplaribus, propter rationes allatas a Pamelio, qui vere adnotat mire variare codices. In quibusdam enim legitur ut istic, alibi seniori aut juveni, alibi senioribus atque junioribus, alibi seniores et juvenes, denique alibi seniorum neque juvenum et virginum. Vide lib. II Testimoniorum, cap. 22. Et retributio Ar. Ignis Voss. 1. Ut stipula Bod. 3. Quasi Ar. Lam. Bod. 2. NC. 1. Transi mediam Lam. Ebor. NC. 2. Voss. 2. Erit hic sanguis Voss. 1. In signum Lam. Ebor. Foss. Vict. Ibi eritis Bod. 1, 2, 4. Habitaveritis Lin. Inter injustos et immites Bod. 3, 4. Sic 4 codd. Angl. Sciatis iram Dei Oxon.
 
 
-[0561D] {#pl.4.0561d}
+[561D] {#pl.4.561d}
 XXIV.-- Addictos. Id est judicatos, damnatos. Apud Optatum, lib. I, addictus significat subjectum, subditum, sicut addictus glebae in jure civili. Utar autem hac occasione ut moneam videri mihi optimam emendationem fuisse tentatam a Guillelmo Fornerio, lib. VII, Epistola ultima Cassiodori, ubi Mariangelus Accursius edidit: Non dici potest proprium quod liberare dominum non videtur additum; pro quo Fornerius conjecit ponendum esse 566 addictum, monens interim se legisse in veteri manuscripto a debito. Conjectura Fornerii hinc bona esse censeri potest quod bona debitoris addicta sunt creditori, adeoque etiam ipse debitor.
 Servabuntur cum corporibus. Vide notas nostras ad librum III Salviani de Gubernatione Dei.
 Subitatione. Sic etiam in eodem capite Epistolae ad Fortunatum. Pontius diaconus in Vita sancti Cypriani: Proconsulis jussu ad hostes ejus cum militibus suis princeps repente subitavit. A. Gellius, lib. IX, cap. 15, dixit subitariam dictionem. Quo verbo usus est etiam T. Livius. Boëtius, lib. II, de Consolatione Philosophiae: Verum omnis subita mutatio rerum non sine quodam fluctu contigit animorum. Vide notas ad Epistolam LVII, pag. 466.
 
 
-[0562D] {#pl.4.0562d}
+[562D] {#pl.4.562d}
 Poenitentiam habentes. Ita reposuimus pro eo quod in vulgatis editionibus habetur agentes, quia ita invenimus scriptum in quindecim libris nostris et in quatuor Anglicanis. Vide Epistolam ad Fortunatum de Exhortatione Martyrii, cap. 12. Poena decerpet Voss. 1. Carnis Pem. Voss. 2. Per angustiam Lam. Ver. In derisu Ar. Lam. Vict. Vat. In risu Manut. Et ambulavimus Lam. Ebor. Bod. 1, 2, 3, 4.
 XXV.-- De profundo. Coactus sum ita scribere propter auctoritatem veterum editionum. Pamelius posuit de profunda et tenebrosa nocte superstitionis, quia videbat Morellium monuisse vetustum librum ita habere. At Morellius non posuit hanc lectionem in editione sua, sed eam quam ego revocavi. Lectionem Pamelii non reperi nisi in tribus libris.
 Odiis vestris. Prosper in calce libri contra Collatorem: Nobis Deo adjuvante sit studium quieta modestaque patientia odiis dilectionem reddere.
 Salutis itinera monstramus. Hieronymus in Epistola ad Pammachium adversus Joannem Hierosolymitanum: Blasphemantibus Deum clementem porrigimus manum.
 
 
-[0563B] {#pl.4.0563b}
+[563B] {#pl.4.563b}
 Poenitentia nulla sera. Hieronymus in Epistola ad Laetam de Institutione filiae: Numquam est sera conversio. Joannes Saresberiensis, lib. VII Policratici, cap. 21: Poenitentia quoque numquam sera est, si tamen vera. Seneca Agamemnone: Sera numquam est ad bonos mores via. Q. Curtius, lib. IX: Crudelitatem sera poenitentia secula est. Symmachus, lib. X, Epist. 54: Sera et contumeliosa est emendatio senectutis. Sanctus Ambrosius in responsione ad Relationem Symmachi: Verum certe est quia nulla aetas ad perdiscendum sera est. Erubescit senectus, quae emendare se non potest. Cicero, lib. II Epistolarum ad Familiares, Epist. VII, ait seram gratulationem reprehendi non solere.
 
 
-[0564B] {#pl.4.0564b}
+[564B] {#pl.4.564b}
 Factus est. Ita omnes libri veteres praeter unum. Editio quae dicitur Gravii habet, factus est de immortalitate securus. Hoc secutus est Pamelius, et deinde Rigaltius. Recessum Bod. 1, 2, 3, 4. Ver. Laetus et gratus Thu. Factus est de immortalitate Oxon.

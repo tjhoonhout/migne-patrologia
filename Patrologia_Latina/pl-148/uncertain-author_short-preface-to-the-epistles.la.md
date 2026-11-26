@@ -1,17 +1,17 @@
 ---
-id: pl.148.1806
-sigla: pl.148.short-preface-to-the-epistles
+id: pl.148.1806.la
+work: pl.148.1806
 title: "Short Preface to the Epistles"
-work: "Short Preface to the Epistles"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 148"
+authority-type: father
+edition: "PL 148"
 columns: "148"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1806.xml)"
 status: current
-anchors: "sigla.reference — {#pl.148.colN}"
+anchors: "migne-column — {#pl.148.colN}"
 ---
 
 # Short Preface to the Epistles
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.148.colN}"
 **Author**: Uncertain author  
 **Series**: PL 148  
 **Columns**: 148  
-
 [148] {#pl.148.148}
 Praefatiuncula in epistolas
 PRAEFATIUNCULA IN TRES SEQUENTES EPISTOLAS.

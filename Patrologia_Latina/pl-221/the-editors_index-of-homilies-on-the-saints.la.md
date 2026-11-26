@@ -1,25 +1,24 @@
 ---
-id: pl.221.4117
-sigla: pl.221.index-of-homilies-on-the-saints
+id: pl.221.4117.la
+work: pl.221.4117
 title: "Index of homilies on the Saints"
-work: "Index of homilies on the Saints"
 creator: "The Editors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 221"
-columns: "221–0048"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 221"
+columns: "221–48"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4117.xml)"
 status: current
-anchors: "sigla.reference — {#pl.221.colN}"
+anchors: "migne-column — {#pl.221.colN}"
 ---
 
 # Index of homilies on the Saints
 
 **Author**: The Editors  
 **Series**: PL 221  
-**Columns**: 221–0048  
-
+**Columns**: 221–48  
 [221] {#pl.221.221}
 Index homiliarum de Sanctis
 CXCII. INDEX HOMILIARUM OMNIUM DE SANCTIS, QUAE EXSTANT IN PATROLOGIA, ORDINE SANCTORUM ALPHABETICO DIGESTUS.
@@ -36,7 +35,7 @@ De sancta virg. Maria. --S. Bernard., CLXXXIV, 1059 , 1065 , 1068 , 1072 , 1077 
 In Nativitate B. Mariae virg. --Alcuinus, CI, 1300 . Beda, XCIV, 413 . S. Bruno, CLXV, 840 . Godefridus, CLXXIV, 1003 , 1006 , 1010 , 1012 , 1028 . Paulus Winfrid., XCV, 1514 , 1519 . Rabanus Maurus, CX, 54 .
 
 
-[0046] {#pl.221.0046}
+[46] {#pl.221.46}
 In Annuntiatione B. Mariae virg. --Alanus de Insulis, CCX, 200 . Beda, XCIV, 9 , 421 , 422 . Godefridus, CLXXIV, 147 , 758 , 762 , 763 , 767 . Ivo, CLXII, 583 . S. Leo Magnus, LIV, 508 Paulus Winfr., XCV, 1470 , 1475 . S. Petrus Chrysolog. LII 575 . Radbodus, CL, 1527 .
 In Visitatione B. M. virg, --Beda, XCIV, 13 .
 In purificatione B. Mariae virg. --Beda, XCIV, 79 . S. Bruno, CLXV, 768 . Godefridus, CLXXIV, 708 . Honorius, CLXXII, 849 . Ivo, CLXII, 575 . Paulus Winf., XCIV, 1200, 1461, 1463.
@@ -44,7 +43,7 @@ De martyrio B. Mariae virg. --Amedeus, CLXXXVIII, 1325.
 In Assumptione B. Mariae virg. --Amedeus, CLXXXVIII, 1336. Beda, XCIV, 420 . S. Bruno, CLXV, 839 . Godefridus, CLXXIV, 959 , 964 , 971 , 974 , 977 , 979 , 985 , 988 . Haymo, XCVIII, 765 , 767 . Paulus Winfr., XCV, 1490 , 1497 , 1505 , 1565 . S. Petrus Chrysol. LII, 577 , 579 , 582 , 585 . Rabanus Maurus, CX, 55 , 433 , 435 .
 
 
-[0047] {#pl.221.0047}
+[47] {#pl.221.47}
 ADOLPHUS (S.), pontif.--S. Petrus Chrysolog., LII, 567 .
 ADVENTIUS (S.), mart.--S. Maximus, LVII, 427 .
 AGATHA (sancta), virgo et mart.--Godefridus, CLXXIV, 719 .
@@ -87,7 +86,7 @@ MATTHIAS (S.), apostol.--Godefridus, CLXXIX, 739 , 744 .
 MICHAEL (S.), archangel.--Beda, XCIV, 441 , 502 . S. Bruno, CLXV, 817 . Godefridus, CLXXIV, 1040 . Haymo, CXVIII; 770 . Paulus Winfridus, XCV, 1322 , 1525 . Rabanus Maurus, CX, 60 .
 
 
-[0048] {#pl.221.0048}
+[48] {#pl.221.48}
 NICOLAUS (S.), episc.--Beda, XCIV, 471 . Nicolaus abb., CLXXXIV, 1054 .
 OMNES SANCTI (La Toussaint).--Alcuinus, CI, 1309 . Beda, XCIV, 447 , 450 , 452 . Godefridus, CLXXIV, 1043 . Paulus Winfridus, XCV, 1533, 1536 . Petrus Venerab., CLXXXIX, 998 .
 OCTAVIUS (S.), mart.--S. Maximus, LVII, 427 , 429 .

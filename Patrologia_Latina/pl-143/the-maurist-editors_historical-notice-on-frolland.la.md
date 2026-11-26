@@ -1,17 +1,17 @@
 ---
-id: pl.143.6960
-sigla: pl.143.historical-notice-on-frolland
+id: pl.143.6960.la
+work: pl.143.6960
 title: "Historical notice on Frolland"
-work: "Historical notice on Frolland"
 creator: "The Maurist Editors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 143"
+authority-type: father
+edition: "PL 143"
 columns: "143"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6960.xml)"
 status: current
-anchors: "sigla.reference — {#pl.143.colN}"
+anchors: "migne-column — {#pl.143.colN}"
 ---
 
 # Historical notice on Frolland
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.143.colN}"
 **Author**: The Maurist Editors  
 **Series**: PL 143  
 **Columns**: 143  
-
 [143] {#pl.143.143}
 Notitia historica in Frollandum
 NOTITIA HISTORICA IN FROLLANDUM.( Histoire litt. de la France, VIII, 17.)

@@ -1,25 +1,24 @@
 ---
-id: pl.034.6844
-sigla: pl.34.admonition-on-augustine-of-hippos-on-christian-doctrine
+id: pl.034.6844.la
+work: pl.034.6844
 title: "Admonition on Augustine of Hippo's On Christian Doctrine"
-work: "Admonition on Augustine of Hippo's On Christian Doctrine"
 creator: "The Maurist Editors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 34"
-columns: "34–0015"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 34"
+columns: "34–15"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6844.xml)"
 status: current
-anchors: "sigla.reference — {#pl.34.colN}"
+anchors: "migne-column — {#pl.34.colN}"
 ---
 
 # Admonition on Augustine of Hippo's On Christian Doctrine
 
 **Author**: The Maurist Editors  
 **Series**: PL 34  
-**Columns**: 34–0015  
-
+**Columns**: 34–15  
 [34] {#pl.34.34}
 Admonitio
 ADMONITIO IN LIBROS DE DOCTRINA CHRISTIANA.
@@ -30,5 +29,5 @@ In tertio libro transit S. Doctor ad considerationem ambiguitatis, quae cum in p
 Hactenus de investigando Scripturae sensu. Jam autem in quarto libro tractat de disserendo, ibique partes et officia christiani oratoris persequitur; cui sacrarum Litterarum auctores et doctores ecclesiasticos imitandos proponit, ex eorum scriptis sanae eloquentiae exempla in vario dicendi genere subjiciens. Postremo ipsum ecclesiasten hortatur, ut in primis orationi det operam; et quod verbis docet alios, id omnino vita et moribus exhibeat.
 
 
-[0015] {#pl.34.0015}
+[15] {#pl.34.15}
 Hoc ipsum opus olim Angilbertus Corlbeiae Abbas in usum Ludovici Francorum Regis, fratris Carolomani, describi curavit, uti contestantur versus in Corbeiensis codicis fronte praefixi, in quibus hi praeter alios leguntur: Hunc Abbas humilis jussit fabricare libellum Angilbertus enim vilis et exiguus: Quem daret ille pio coelesti numine fulto Hlodoico Regi, qui est pius atque humilis.

@@ -1,17 +1,17 @@
 ---
-id: pl.009.5695
-sigla: pl.9.life-of-st-hilary
+id: pl.009.5695.la
+work: pl.009.5695
 title: "Life of St. Hilary"
-work: "Life of St. Hilary"
 creator: "Jerome"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 9"
+authority-type: father
+edition: "PL 9"
 columns: "9"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5695.xml)"
 status: current
-anchors: "sigla.reference — {#pl.9.colN}"
+anchors: "migne-column — {#pl.9.colN}"
 ---
 
 # Life of St. Hilary
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.9.colN}"
 **Author**: Jerome  
 **Series**: PL 9  
 **Columns**: 9  
-
 [9] {#pl.9.9}
 Vita Sancti Hilarii
 VITA SANCTI HILARII, AUCTORE HIERONYMO.( Lib. de Script. eccl. )

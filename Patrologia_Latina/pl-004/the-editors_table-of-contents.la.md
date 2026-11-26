@@ -1,17 +1,17 @@
 ---
-id: pl.004.4464
-sigla: pl.4.table-of-contents
+id: pl.004.4464.la
+work: pl.004.4464
 title: "Table of contents"
-work: "Table of contents"
 creator: "The Editors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 4"
+authority-type: father
+edition: "PL 4"
 columns: "4–1248"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4464.xml)"
 status: current
-anchors: "sigla.reference — {#pl.4.colN}"
+anchors: "migne-column — {#pl.4.colN}"
 ---
 
 # Table of contents
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.4.colN}"
 **Author**: The Editors  
 **Series**: PL 4  
 **Columns**: 4–1248  
-
 [4] {#pl.4.4}
 Syllabus rerum
 SYLLABUS RERUM QUAE IN HOC TOMO CONTINENTUR.

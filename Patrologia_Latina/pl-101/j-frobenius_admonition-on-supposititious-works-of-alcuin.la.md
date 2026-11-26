@@ -1,17 +1,17 @@
 ---
-id: pl.101.4918
-sigla: pl.101.admonition-on-supposititious-works-of-alcuin
+id: pl.101.4918.la
+work: pl.101.4918
 title: "Admonition on Supposititious Works of Alcuin"
-work: "Admonition on Supposititious Works of Alcuin"
 creator: "J. Frobenius"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 101"
+authority-type: father
+edition: "PL 101"
 columns: "101"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4918.xml)"
 status: current
-anchors: "sigla.reference — {#pl.101.colN}"
+anchors: "migne-column — {#pl.101.colN}"
 ---
 
 # Admonition on Supposititious Works of Alcuin
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.101.colN}"
 **Author**: J. Frobenius  
 **Series**: PL 101  
 **Columns**: 101  
-
 [101] {#pl.101.101}
 Monitum
 369 MONITUM PRAEVIUM.
@@ -43,5 +42,5 @@ Demum etiam ab hoc loco amandamus libellum de Partibus orationis, quem sub nomin
 Primo ergo loco damus solidam et eruditam Disquisitionem Mabillonii, quae exstat inter vetera ejusdem Analecta edit. 1723, pag. 490. Duo vero hic egit vir doctissimus. Primo demonstrat cod. ms. quo Confessio illa fidei sub nomine Albini continetur, adeo antiquum esse, ut aevum Caroli Magni proxime attingat. Secundo ostendit illam Confessionem ad Alcuinum magis, cujus etiam nomen praefert, quam ad alium aliquem illius aevi scriptorem pertinere; nullamque causam seu rationem proferri posse, ob quam vetusto codicis scriptori, qui Albinum seu Alcuinum auctorem nominat, fides denegetur. Quae duo momenta D. Mabillonius tam gravi argumentorum ac testimoniorum pondere libravit, ut mirum sit virum alias doctum ac eruditum D. Basnagium adeo potuisse partium studio abripi, ut illa tomo II Hist. Eccles., lib. XV, cap. 7, alleviare conaretur responsionibus certe levibus atque infirmis, quas suis locis diluemus.
 
 
-[101] {#pl.101.101}
+[101] {#pl.101.101.2}
 Vide Hist. lit. Galliae, tom. IV, p. 326.

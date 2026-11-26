@@ -1,17 +1,17 @@
 ---
-id: pl.141.1063
-sigla: pl.141.description-of-the-rents-revenues-and-fruits-of-st-emmeram
+id: pl.141.1063.la
+work: pl.141.1063
 title: "Description of the Rents, Revenues, and Fruits of St. Emmeram"
-work: "Description of the Rents, Revenues, and Fruits of St. Emmeram"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 141"
+authority-type: father
+edition: "PL 141"
 columns: "141–1104A"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1063.xml)"
 status: current
-anchors: "sigla.reference — {#pl.141.colN}"
+anchors: "migne-column — {#pl.141.colN}"
 ---
 
 # Description of the Rents, Revenues, and Fruits of St. Emmeram
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.141.colN}"
 **Author**: Uncertain author  
 **Series**: PL 141  
 **Columns**: 141–1104A  
-
 [141] {#pl.141.141}
 Descriptio censuum, proventuum ac fructuum S. Emmerammi
 I. DESCRIPTIO CENSUUM, PROVENTUUM AC FRUCTUUM EX PRAEDIIS MONASTERII S. EMMERAMMI, Tempore abbatis Burchardi (1031) et Arnoldo praepositi munus agente. (Apud R. P. PEZ. Thesauri Anecdot. I, III, col. 67.)

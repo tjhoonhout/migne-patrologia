@@ -1,17 +1,17 @@
 ---
-id: pl.093.2197
-sigla: pl.93.sermon-on-psalm-52
+id: pl.093.2197.la
+work: pl.093.2197
 title: "Sermon on Psalm 52"
-work: "Sermon on Psalm 52"
 creator: "Uncertain author (Bede?)"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 93"
+authority-type: father
+edition: "PL 93"
 columns: "93–1128B"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2197.xml)"
 status: current
-anchors: "sigla.reference — {#pl.93.colN}"
+anchors: "migne-column — {#pl.93.colN}"
 ---
 
 # Sermon on Psalm 52
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.93.colN}"
 **Author**: Uncertain author (Bede?)  
 **Series**: PL 93  
 **Columns**: 93–1128B  
-
 [93] {#pl.93.93}
 Sermo in Psalmum LII
 VENERABILIS BEDAE PRESBYTERI Sermo de eo quod legitur in psalmis, Dominus de coelo prospexit super filios hominum, ut videat si est intelligens aut requirens Deum.

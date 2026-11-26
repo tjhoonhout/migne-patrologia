@@ -1,17 +1,17 @@
 ---
-id: pl.055.3914
-sigla: pl.55.on-the-grace-of-god
+id: pl.055.3914.la
+work: pl.055.3914
 title: "On the Grace of God"
-work: "On the Grace of God"
 creator: "The Editors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 55"
+authority-type: father
+edition: "PL 55"
 columns: "55"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3914.xml)"
 status: current
-anchors: "sigla.reference — {#pl.55.colN}"
+anchors: "migne-column — {#pl.55.colN}"
 ---
 
 # On the Grace of God
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.55.colN}"
 **Author**: The Editors  
 **Series**: PL 55  
 **Columns**: 55  
-
 [55] {#pl.55.55}
 De gratia Dei
 PRAETERITORUM SEDIS APOSTOLICAE EPISCOPORUM AUCTORITATES. DE GRATIA DEI.

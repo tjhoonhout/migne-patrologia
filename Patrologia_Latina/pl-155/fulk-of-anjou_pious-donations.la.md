@@ -1,25 +1,24 @@
 ---
-id: pl.155.4944
-sigla: pl.155.pious-donations
+id: pl.155.4944.la
+work: pl.155.4944
 title: "Pious donations"
-work: "Pious donations"
 creator: "Fulk of Anjou"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 155"
-columns: "155–0484A"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 155"
+columns: "155–484A"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4944.xml)"
 status: current
-anchors: "sigla.reference — {#pl.155.colN}"
+anchors: "migne-column — {#pl.155.colN}"
 ---
 
 # Pious donations
 
 **Author**: Fulk of Anjou  
 **Series**: PL 155  
-**Columns**: 155–0484A  
-
+**Columns**: 155–484A  
 [155] {#pl.155.155}
 Donationes piae
 FULCONIS ANDEGAVENSIS COMITIS DONATIONES PIAE.
@@ -28,16 +27,16 @@ FULCONIS ANDEGAVENSIS COMITIS DONATIONES PIAE.
 I. Ecclesiae S. Mauritii Andegavensi praedia quaedam concedit. (Anno. 1096.)[ Gall. Christ. ed. 1, t. II, p. 128.]
 
 
-[0479B] {#pl.155.0479b}
+[479B] {#pl.155.479b}
 In nomine sanctae et individuae Trinitatis, FULCO Andegavensis comes.
 Inter alia suae sollicitudinis studia quibus peccatorum sibi providere remedia humanam miseriam oportet, illud non postremum est, si juxta Domini nostri Jesu Christi salutare monitum dando eleemosynam de transitoriis hujus mundi rebus lucra facere perennia satagamus: et quidem id multis misericordiae itineribus adiri posse videtur, sed haec compendiosior esse via existimatur, si per Ecclesiae sacrosanctae universorum fidelium matris manum terrena facultatis temporalis possessio in aeternam transferatur possessionem, ita procul dubio et jugibus Dei laudibus pariter et pauperum Christi usibus collatura subsidium. Quae profecto res hoc potissimum tempore magni potest esse et exempli et meriti, cum mundo tam vehementer in maligna prolapso instant tempora periculosa, et sunt homines nequam, seipsos ut arbitrantur, amantes, sed revera odientes, ac si Dei direptores parati sunt innumeri, sustentatores vero vix inveniuntur paucissimi. Igitur in nomine Dei Salvatoris mundi, ego Fulco divina dispensante clementia, Andegavensis comes de Creatoris nostri misericordia non desperans, notum fore cupio tam praesentibus quam futuris ad quorum notitiam pertinere videbitur, quoniam aliquid, Deo placente, et S. Mauritio et S. Maurilio eorumque servitoribus constituere divina deliberatione desideravit, ac demum ad effectum, Deo propitiante, et filiis meis, Gaufrido scilicet et Fulconello, et filia mea Ermingarde concedentibus et confirmantibus, produxi. Dono ergo Deo et S. Mauritio, Matri Ecclesiae Andegavensi, cui dominus Gaufridus de Meduana Deo ordinante praeest episcopus, totum quod habeo in insula Calonnae solutum et quietum, sicut habeo, in perpetuum habendum, tenendum, vendendum, seu donandum cui voluerit, vel successores ejus, sed et aquam juxta decurrentem de parte Septentrionali quae vocatur Meduanilis totam sicut habeo cum omni integritate, et omnibus quae ad ipsam insulam vel aquam pertinent, excepto quod si forte homines mei per eamdem aquam transeuntes inter se seditionem quoquo modo fecerint, foris factum erit meum, quod si homines episcopi inter se seditionem fecerint, foris factum erit episcopi, si vero homines mei cum hominibus episcopi, vel homines episcopi cum meis, seditionem fecerint, inter me et episcopum erit foris factum, sed episcopus distringet eos vel praepositus ejus et accipiet de districtione 11 solidos et dimidium. Itaque, sicut supradictum est, donamus et firmam fore hanc donationem in perpetuum volumus tam ego, quam filii et filiae, acceptis tamen quinque mille solidis Andegavensis monetae ab ipso episcopo Gauffrido. Et ut haec donatio et concessio firmum et inviolabile in perpetuum robur habeat, advocatis tam de parte mea, quam de parte episcopi et videntibus et audientibus legalibus ac probabilibus personis, quorum nomina subscripta sunt, propria manu donum per cultellum super altare Dominicum fecimus et scribi jussimus, et S. Crucis hanc chartam subter firmavimus. Quod si quis successorum vel haeredum meorum, quod absit! aut vi, aut malo confisus ingenio hanc chartam aliquando cassare tentaverit, centum libras auri purissimi damnatus persolvat, et conatus ejus effectum non habeant, et ante tribunal Christi rationem redditurus assistat, et Judae Iscariotis, vel omnium qui impias manus in Dominum injecerunt socius perpetuo et indissolubili anathemate condemnetur.
 
 
-[0480D] {#pl.155.0480d}
+[480D] {#pl.155.480d}
 Actum Andegavis in camera episcopi, IX Kal. Julii, vigilia S. Joannis Baptistae anno Domini 1096, indictione IV, epacta XXIII, anno quo innumerabilis populus ibat in Hierusalem ad depellendam Pincenatorum perfidiae persecutionem, scilicet secundo anno quo Urbanus papa Andegavum visitavit, Philippo regnante super Francos, Fulcone juniore dominante super Andegavinos, anno dominationis ipsius XXIX, sub Gauffrido de Meduana Andegavorum episcopo, anno I ordinationis ipsius, quod viderunt praesentes et audierunt isti canonici et clerici; de parte episcopo, Gosbertus decanus, Hubertus cantor, Bernardus abbas S. Sergii, Petrus monachus, Guillelmus Transligerensis archidiaconus, Guarnerius Transmeduanensis archidiaconus; Eudo archipresbyter, Gaufridus Girbanei, Vuillelmus de S. Laudo, Radulphus de Valle, Richaldus, Gaufridus Guid Gedeon, Willelmus Musca, Bernerius Macondus canonicus cellarii, Alberius capellanus episcopi, Willelmus de Camiliaco, Juhellus, Gofridus de Castro Gonterii, Benedictus presbyter, Gosbertus S. Maurilii canonicus, Laurentius S. Maurilii canon., Goffridus Cosin, Radulphus clericus, Rosocelinus presbyter, Joannes de Ramorforti canonicus S. Joannis; et isti laici: Goffridus filius Eudonis de Calonna, Paganus frater ejus, Eudo filius ejus, Americus clericus; de parte comitis, Leo de Brioledo, Fulco filius Ursonis, Segebrandus comes stabuli, Petrus Rubiscallus, Giraldus praepositus, Cericus filius ejus, Herveus Rosondelli, Richardus de S. Quintino, Gauffridus Trevis, Hugo de Vado, Ranulfus de Credone.
 
 
-[0481B] {#pl.155.0481b}
+[481B] {#pl.155.481b}
 Signum Fulconis comitis; S. Gofridi filii ejus; Falconis filii ejus, Ermingardis filiae.
 
 ### II. Charta donationis pro monasterio S. Nicolai. ( Breviculum fundationis et series abbatum S. Nicolai Andegavensis auctore Laurentio LEPELLETIER, pag. 5.)
@@ -47,10 +46,10 @@ Priscis temporibus nonnulli reges ac principes ecclesias in Christi nomine aedif
 ### III. Altera donatio pro eodem monasterio S. Nicolai ( Ibid., p. 7).
 
 
-[0482C] {#pl.155.0482c}
+[482C] {#pl.155.482c}
 III. Altera donatio pro eodem monasterio S. Nicolai ( Ibid., p. 7).
 Quantum intellectus sensusque humanus potest mente sagaci pensare, atque solerti indagatione perpendere, nihil amplius valet inter hujus saeculi fugitiva gaudia, ad aeternam retributionem promerendam, quam si res proprias locis divinae venerationi praeparatis in alimoniam curemus impendere, quatenus terrena bona per manum pauperis Christus ipse suscipiat, et nos de caduca substantia mercimonia conficiamus aeterna. Quocirca in Dei nomine, ego quidem Fulco Andegavorum comes et uxor mea Hildegardis, filiusque noster Gauffredus notum fieri cupimus sanctae Ecclesiae fidelibus, qualiter auctore Deo monasterium in honore beati Nicolai confessoris, in prospectu urbis Andegavae fundantes, monasticum inibi ordinem secundum beati patris Benedicti regulam instituimus, ipsumque locum ex rebus possessionis nostrae disponimus. Itaque pro divinae majestatis honore, et spe retributionis aeternae, peccatorum quoque remissione, ac animarum salute, per hanc concessionis scripturam, donamus, donatumque in perpetuum esse volumus coenobio sancti Nicolai et congregationi monachorum inibi degentium de facultate nostra; hoc est, in Andegavo pago, non longe a civitate, terram quae dicitur ad Accisarias totam integre et quiete, sicuti eam ab Alberico dominico vallo nostro Quidone sancti Mauritii aedituum tenuisse, nosque a Vuidone thesaurario per concambia commutasse constat. Donamus in alio loco juxta monasterium, interfluente tantummodo fluvio Brionello, de terra arabili ad stationem modiorum duodecim: et in ea viridegarium et vinearum arpennos duos. Item in loco qui nominatur Lupellus, in ripa Meduanae pratorum arpennos duodecim. Item apud villam Lanariam, inter saltum Captiae, terram ad stationem modiorum trium. In terra sancti Petri, vinearum arpennos undecim ad censum et decimam.
 
 
-[0484A] {#pl.155.0484a}
+[484A] {#pl.155.484a}
 Signum + firmitudinis a comite Gauffredo manu propria impositum. Hujus autem constitutionis seu donationis auctoritas ut in Dei nomine, per succedentia tempora, firmiorem obstineat rememorationis et conservationis vigorem, manibus propriis eam signo crucis insignivimus et fideles nostros roborare rogavimus.

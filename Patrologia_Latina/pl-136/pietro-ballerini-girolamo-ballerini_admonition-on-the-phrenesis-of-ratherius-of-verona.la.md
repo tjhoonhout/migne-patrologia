@@ -1,25 +1,24 @@
 ---
-id: pl.136.2932
-sigla: pl.136.admonition-on-the-phrenesis-of-ratherius-of-verona
+id: pl.136.2932.la
+work: pl.136.2932
 title: "Admonition on the Phrenesis of Ratherius of Verona"
-work: "Admonition on the Phrenesis of Ratherius of Verona"
 creator: "Pietro Ballerini; Girolamo Ballerini"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 136"
-columns: "136–0365"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 136"
+columns: "136–365"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2932.xml)"
 status: current
-anchors: "sigla.reference — {#pl.136.colN}"
+anchors: "migne-column — {#pl.136.colN}"
 ---
 
 # Admonition on the Phrenesis of Ratherius of Verona
 
 **Author**: Pietro Ballerini; Girolamo Ballerini  
 **Series**: PL 136  
-**Columns**: 136–0365  
-
+**Columns**: 136–365  
 [136] {#pl.136.136}
 Admonitio
 ADMONITIO IN PHRENESIM.
@@ -29,5 +28,5 @@ II. In hac Leodicensi causa Ratherius viginti libellos scripserat (Phrenes., n. 
 IV. Unum tandem in hac admonitione peculiarem animadversionem requirit. Cum Ratherii stylus atque syntaxis aliquam identidem difficultatem et obscuritatem praeferant; hoc tamen opere nihil difficilius, obscurius nihil invenitur. Obscuritatem nimirum auctor se in ipso studiose affectasse profitetur: unde in prooemio num. 3, ait: Generat praeterea et hoc difficultatem eis, quos fecit, libellis, quod creberrime posita illic cernitur parenthesis, et, ut liquidam faciat orationem, mirabilem dictionum facit saepius ordinationem, difficillimam quae pariat, optimam licet intelligentibus, constructionis materiem. Et sub ejusdem prooemii finem num. 9: Nosque cognoscat obscure quaedam meis serio posuisse (libellis), quae tamen dilucidare actutum valebit, si constructorem industrium ac studiosum habebit. Hinc non pauca, quae non ita facile prima lectione intelligi queunt, nec sine studiosa animadversione assequi potuimus, constructione in notationibus explicanda fuerunt. At alia multa praeter constructionis difficultatem negotium facessere. Nam materiae ignorantia, ut ibidem auctor monuit, plerumque, ut in caeteris libris, hic reddit intelligentiae difficultatem. Quaedam enim facta, quae aliunde perspecta non sunt, identidem ita leviter indicat, ut quid paucorum verborum indicio significetur, plane non liqueat. Accedit ad difficultatem mendosa scriptura: quod vitium adeo frequens hoc in opere occurrit, ut in nonnullis periodis nunc duo, nunc tria, aut plura etiam menda detecta fuerint. Multa quidem ex contextu, vel sententia aliunde cognita sustulimus. At alicubi cum res ipsa, seu auctoris mens prorsus lateret, nihil in textu corrupto audere satius duximus, quam in incertum divinare. Hisce de causis cum non pauca adhuc implexa et obscura supersint, quorum sensum, constructione etiam subjecta, elicere nequivimus; num ipsum opusculum edendum esset, aliquandiu dubitavimus. Cum vero in ea nonnulla suppetant ad Ratherii Vitam digerendam utilia, ibidemque alleganda, quae aliunde frustra quaererentur; ipsum haud praetermittendum credidimus.
 
 
-[0365] {#pl.136.0365}
+[365] {#pl.136.365}
 V. Haec cum scripsissemus, doctus et antiquitatis studiosissimus comes Josephus Garampius, ab honore cubiculi summi pontificis, in Germaniam profectus, huic editioni aliquid opis praestaturus, monuit se, dum Coloniae esset, in bibliotheca monasterii S. Pantaleonis codicem reperisse membranaceum saeculi XIII, in quo Vita inedita S. Brunonis archiepiscopi Coloniensis, scripta ab anonymo, integrum caput praefert de nostro Ratherio. Ipsum autem caput, cui titulus: De episcopo expulso et in sedem ab ipso domino (Brunone) reducto, accurate transcriptum a Josepho Antonio Pinzio, cui de litteris bene merenti ille alio migraturus id commendaverat, subinde accepimus. Incipit autem his verbis, quae Ratherii elogium non reticendum praeseferunt: « Veronensi Ecclesiae intra Italiam praeerat vir strenuus nomine Ratherius, habitu monachus, totius religionis cultor praecipuus et divinarum Scripturarum tractator luculentissimus. » Quae porro idem anonymus mox de ipso narrat, ex numero primo Phrenesis in partem maximam sumpta noscuntur, adeo ut non modo eaedem sententiae, sed identidem etiam verba ingerantur. At mira plane hallucinatione Veronensi episcopatui Ratherii tribuit quae in Phrenesi episcopatui Leodicensi conveniunt; quod hoc loco monendum credidimus, ne, si quando isthaec Vita S. Brunonis proferatur in lucem, quae in ea dicuntur de Ratherio uti Veronae episcopo, minus cautis difficultatem et fucum faciant.

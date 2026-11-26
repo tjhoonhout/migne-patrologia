@@ -1,17 +1,17 @@
 ---
-id: pl.061.1391
-sigla: pl.61.index-of-words-with-unusual-meanings
+id: pl.061.1391.la
+work: pl.061.1391
 title: "Index of words with unusual meanings"
-work: "Index of words with unusual meanings"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 61"
+authority-type: father
+edition: "PL 61"
 columns: "61"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1391.xml)"
 status: current
-anchors: "sigla.reference — {#pl.61.colN}"
+anchors: "migne-column — {#pl.61.colN}"
 ---
 
 # Index of words with unusual meanings
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.61.colN}"
 **Author**: Uncertain author  
 **Series**: PL 61  
 **Columns**: 61  
-
 [61] {#pl.61.61}
 Index vocum quarum insolita significatio 1
 INDEX VOCUM QUARUM INSOLITA SIGNIFICATIO.
@@ -295,5 +294,5 @@ Z
 Zabulus et Zabolus, idem qui diabolus. E. 6. 125.
 
 
-[61] {#pl.61.61}
+[61] {#pl.61.61.2}
 In this index, Arabic numbers refer to column numbers printed in the text in bold type.

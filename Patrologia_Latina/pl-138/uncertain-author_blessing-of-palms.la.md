@@ -1,17 +1,17 @@
 ---
-id: pl.138.820
-sigla: pl.138.blessing-of-palms
+id: pl.138.820.la
+work: pl.138.820
 title: "Blessing of palms"
-work: "Blessing of palms"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 138"
+authority-type: father
+edition: "PL 138"
 columns: "138–1062D"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/820.xml)"
 status: current
-anchors: "sigla.reference — {#pl.138.colN}"
+anchors: "migne-column — {#pl.138.colN}"
 ---
 
 # Blessing of palms
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.138.colN}"
 **Author**: Uncertain author  
 **Series**: PL 138  
 **Columns**: 138–1062D  
-
 [138] {#pl.138.138}
 Benedictio palmarum
 BENEDICTIONES PALMARUM.
@@ -130,7 +129,7 @@ Vere dignum et justum est, etc. aeterne Deus. Conditor mundi, omniumque creatura
 Te Domine suppliciter deprecamur: ut qui annua devotione ejusdem Redemptoris nostri sacratissimam passionem praevenire nitimur; ipso adjuvante palmam victoriae tenentes, atque oleo misericordiae intrinsecus refulgentes, in ejus sancta resurrectione praemium vitae et immortalitatis coronam percipere mereamur. Per eund. Dom.
 
 
-[138] {#pl.138.138}
+[138] {#pl.138.138.2}
 Ad latus in codice hic legitur: Beata Dei genitrice Maria cui beatissimae virgini dicatum fuit monasterium S. Margarethae ord. S. Ben. in Waldkyrch ad quod ex monasterio S. Albani extra muros Moguntiae putamus pervenisse hunc codicem theol. 685, bibl. Caesar., ex quo multa descripta referimus. In eo missa S. Margarethae eadem quidem manu habetur extra ordinem posita, SS. Scholasticae et Margarethae nomina in canone post consecrationem addita Anastasiae, Euphemiae. Ante consecrationem post verba Cosmae et Damiani add. Albani, Sergii, et Bachi, Dionysii et Bonifacii, Martini, Benedicti; nec non et illorum sanctorum, quorum solemnitas hodie in conspectu majestatis tuae celebratur, Domine Deus noster in toto orbe terrarum, et omnium sanctorum, etc. Post orationem Dominicam in oratione libera nos, etc. post S. Andream additur: Sed et sanctis martyribus tuis Albano et Sergio, Cyriaco, Pancratio, Vincentio; nec non et sanctis confessoribus tuis Martino, Bothardo, Benedicto cum omnibus sanctis, da propitius pacem, etc. Sic in litaniis postremis Rogationum: O Bodarte confessor, Martineque pariter nos cum confessoribus adjuvale precibus. Et paulo ante: Martyr Christe Theodole, patroneque Albane, etc. Eodem ordine in primis litaniis separatim ponuntur SS. Theodolus, et Albanus; hic vero omnium frequentissime in omnibus litaniis alicubi etiam nomine Albani litteris uncialibus distincto cum cifra ad repetendum. Bis etiam S. Margaretha ultimo inter virgines occurrit loco. Notanda porro verba: Ut Ottonem regem et ejus exercitum Dominus conservet. Et: Ut rex noster Otto ejus et exercitus hinc et inde servetur oramus, Christe, audi nos. Ut saeviens gladius, et paganus populus depellatur a nobis, etc. Quod ad Hungaros saec. X. Alemanniam cum aliis regionibus continuo incursantes ac monasteria passim depopulantes pertinet.
 
 

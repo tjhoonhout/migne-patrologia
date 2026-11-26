@@ -1,17 +1,17 @@
 ---
-id: pl.013.1815
-sigla: pl.13.profession-of-faith-of-saint-lucifer
+id: pl.013.1815.la
+work: pl.013.1815
 title: "Profession of Faith of Saint Lucifer"
-work: "Profession of Faith of Saint Lucifer"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 13"
+authority-type: father
+edition: "PL 13"
 columns: "13"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1815.xml)"
 status: current
-anchors: "sigla.reference — {#pl.13.colN}"
+anchors: "migne-column — {#pl.13.colN}"
 ---
 
 # Profession of Faith of Saint Lucifer
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.13.colN}"
 **Author**: Uncertain author  
 **Series**: PL 13  
 **Columns**: 13  
-
 [13] {#pl.13.13}
 Professio fidei S. Luciferi
 DE PROFESSIONE FIDEI S. LUCIFERI EP. CALARITANI.
@@ -64,5 +63,5 @@ Nos Patrem credimus, qui 7 non sit Filius, sed habeat Filium de se sine initio g
 Nam qui nos putant esse 10 Apollinaristas, sciant quod non minus Apollinaris haeresim exsecramur, quam Arianam. Miramur autem illos catholicos probari posse, qui Patris, et Filii, et Spiritus sancti tres substantias confitentur. Sed et si dicunt non se credere Filium Dei, aut Spiritum sanctum creaturam; tamen contra 11 impiam fidem sentiunt, cum dicant tres esse substantias: consequens est enim, ut tres Deos confiteantur, qui tres substantias confitentur. Quam vocem semper catholici exsecrati sunt.
 
 
-[13] {#pl.13.13}
+[13] {#pl.13.13.2}
 Haec verba, Incipit Fides S. Luciferi Episcopi, minio depicta sunt in Codice. The Incipit fides S. Luciferi episcopi and the Fides Faustini presbyteri are printed in parallel in Migne. De hisce locutionibus satis dictum est in praefatis. Id est Nicaena. Excusationem praemittit, cur novam Fidei Formulam edat contra Alexandrinum decretum; quod usum praesertim trium ὑποστάσεων spectat hisce verbis: quos enim, id est, qui cum Arianis communicaverant, nonnulli incusabant, quod tres hypostases affirmarent, cum hujusmodi voces in Scriptura non reperiantur, ac proinde suspectae esse possint, auctores fuimus neque id amplius praeter Nicaenam confessionem inquirant. Codex Thuanens. miscent. Forte confessionem. Personam Patris a persona Filii aperte distinguit, ut Sabelliano errori adversari se ostendat: unde conjicias Fidem hanc potius ut illam haeresim damnet, quam ut Arianam, scriptam fuisse. Substantiam unam dicit, non minus, ut catholicum dogma profiteatur, quam ut vocis significationem ingerat adversariis. Haec ex Synodica Alexandrina fere verbo tenus. De Apollinaris haeresi, et de tribus substantiis, vide quae praefati sumus. Nisi mendum inest utrique editioni tum Quesnellianae tum Venetae, et legendum sit ipsam, sensus erit, tamen e contrario impiam fidem sequuntur, impie sentiunt.

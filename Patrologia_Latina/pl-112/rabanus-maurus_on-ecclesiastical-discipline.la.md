@@ -1,17 +1,17 @@
 ---
-id: pl.112.7813
-sigla: pl.112.on-ecclesiastical-discipline
+id: pl.112.7813.la
+work: pl.112.7813
 title: "On Ecclesiastical Discipline"
-work: "On Ecclesiastical Discipline"
 creator: "Rabanus Maurus"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 112"
+authority-type: father
+edition: "PL 112"
 columns: "112"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7813.xml)"
 status: current
-anchors: "sigla.reference — {#pl.112.colN}"
+anchors: "migne-column — {#pl.112.colN}"
 ---
 
 # On Ecclesiastical Discipline
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.112.colN}"
 **Author**: Rabanus Maurus  
 **Series**: PL 112  
 **Columns**: 112  
-
 [112] {#pl.112.112}
 De ecclesiastica disciplina
 BEATI RABANI MAURI FULDENSIS ABBATIS ET MOGUNTINI ARCHIEPISCOPI DE ECCLESIASTICA DISCIPLINA LIBRI TRES AD REGINBALDUM EPISCOPUM.
@@ -444,5 +443,5 @@ De bona perseverantia.
 Ut ergo longanimes perseverare possimus in bono quod coepimus, imploranda est misericordia divina, ut misericordia quae nos praevenit subsequatur nos omnibus diebus vitae nostrae. Cogitandum quippe valde est quantum nobis erit terribilis hora nostrae resolutionis, qui pavor moeroris, quanta tunc omnium malorum memoria, quae oblivio transactae felicitatis, quae formido et consideratio judicis. Quid ergo esse nobis de praesentibus ad delectationem debet, quando cunctis simul transeuntibus non valet transire quod imminet, quando et hoc funditus finitur quod diligitur, et illud incipitur ubi dolor nunquam finitur? Tunc maligni spiritus, egrediente anima, sua opera requirunt, tunc mala quae suaserunt replicant, ut sociam ad tormenta trahant. Sed cur hoc de perversa solummodo anima dicimus, cum ad electos quosque egredientes veniant, et suum in illis si praevaleant aliquid requirant. Unus enim in omnibus exstitit, qui ante passionem suam libera voce dixit: « Jam non multa loquar vobiscum. Venit enim princeps mundi hujus, et in me non habet quidquam (Joan. XIV, 30) . » Quia enim hunc mortalem hominem vidit, suum in illo mundi princeps aliquid invenire posse se credidit. Sed sine ullo peccato a mundi corruptione exiit, qui sine peccato in mundum venit. Hoc de se contra mundi principem nec Petrus dicere praesumpsit, qui audire meruit: « Quaecunque ligaveris super terram, ligata erunt et in coelis: et quodcunque solveris super terram, erit solutum et in coelis (Matth. XVI, 19) . » Hoc nec Paulus dicere praesumpsit, qui priusquam mortis debitum solveret, ad coeli tertii secreta pervenit; hoc nec Joannes dicere ausus est, qui pro amore praecipuo in redemptoris sui pectore in coena recubuit. Nam cum Propheta dicat: « Ecce enim in iniquitatibus conceptus sum, et in delictis peperit me mater mea (Psal. L, 7) , » sine culpa in mundo esse non potuit, qui in mundum cum culpa venit. Hinc namque idem Propheta ait: « Non enim justificabitur in conspectu tuo omnis vivens (Psal. CXLII, 2) . » Hinc Salomon ait: « Non est homo in terra qui faciat bonum et non peccet. » Hinc Joannes dicit: « Si dixerimus quia peccatum non habemus, ipsi nos seducimus et veritas in nobis non est (I Joan. I, 8) . » Hinc Jacobus ait: « In multis enim offendimus omnes (Jac. III, 2) . » Constat enim nec negare possumus, sed veraciter fatemur, quia princeps hujus mundi habet in nobis multa. Sed tamen mortis nostrae tempore jam nos rapere non valet, quia ejus membra sumus in quo non habet quidquam. Sed quid prodest quod eidem redemptori nostro per fidem jungimur: si ab eo moribus disjungamur? Ipse etenim dicit: « Non enim qui dicit mihi in illa die. Domine, Domine, intrabit in regnum coelorum (Matth. VII, 21) . » Recta ergo opera fidei rectae jungenda sunt. Mala quae fecimus per quotidiana lamenta defleamus, transactas nostras nequitias surgentia ab amore Dei et proximi recta opera superent, nulla quae possumus fratribus impendere bona recusemus. Neque enim aliter redemptoris nostri membra efficimur, nisi inhaerendo Deo, et compatiendo proximo. Ille nimirum aptus est regno coelorum, qui dilectionem Dei in custodia mandatorum ejus ante omnia usque ad finem vitae habere satagit, et dilectionem proximi, in necessitatibus ejus quantum praevalet consulendo, manifeste per opera ostendit. Haec ergo considerantes bonum certamen certemus, cursum agonis nostri consummare studeamus, fidem servare curemus. Nullus nostrum de justitia sua praesumat: sed ea quae retro sunt obliviscens in anteriora se semper extendat, sequens supernae vocationis praemium, quoadusque illud consequatur. Nemo ergo scit quid de se in occultis Dei judiciis agitur, quia multi vocati, pauci vero electi. Quia igitur nulli de se certum est electum se esse, restat ut omnes trepident, omnes de sua actione formident, omnes in sola divina misericordia gaudeant, nullus de suis viribus praesumat. Est qui perficiat fiduciam nostram: ille scilicet qui in se dignatus est assumere naturam nostram
 
 
-[112] {#pl.112.112}
+[112] {#pl.112.112.2}
 a In duobus prioribus libris sunt aliquot capita quae cum libris de institutione clericorum conveniunt, uti suo loco notatur. a Agit de sacramentis illis duntaxat in quibus homo Christianus efficitur, sicuti ipse auctor infra testatur initio libri III.

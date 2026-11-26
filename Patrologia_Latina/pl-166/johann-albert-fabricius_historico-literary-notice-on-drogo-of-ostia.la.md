@@ -1,17 +1,17 @@
 ---
-id: pl.166.4644
-sigla: pl.166.historico-literary-notice-on-drogo-of-ostia
+id: pl.166.4644.la
+work: pl.166.4644
 title: "Historico-literary notice on Drogo of Ostia"
-work: "Historico-literary notice on Drogo of Ostia"
 creator: "Johann Albert Fabricius"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 166"
+authority-type: father
+edition: "PL 166"
 columns: "166"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4644.xml)"
 status: current
-anchors: "sigla.reference — {#pl.166.colN}"
+anchors: "migne-column — {#pl.166.colN}"
 ---
 
 # Historico-literary notice on Drogo of Ostia
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.166.colN}"
 **Author**: Johann Albert Fabricius  
 **Series**: PL 166  
 **Columns**: 166  
-
 [166] {#pl.166.166}
 Notitia
 NOTITIA HISTORICO-LITTERARIA(FABRIC. Biblioth. med. et inf. lat., II, 65)

@@ -1,17 +1,17 @@
 ---
-id: pg.039.3544
-sigla: pg.39.fragments-from-catenae
+id: pg.039.3544.grc
+work: pg.039.3544
 title: "Fragments from Catenae"
-work: "Fragments from Catenae"
 creator: "Didymus the Blind"
 language: grc
 original-language: yes
-authority-type: patristic
-volume: "PG 39"
+authority-type: father
+edition: "PG 39"
 columns: "1113–1115"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Graeca (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pg/3544.xml)"
 status: current
-anchors: "sigla.reference — {#pg.39.colN}"
+anchors: "migne-column — {#pg.39.colN}"
 ---
 
 # Fragments from Catenae
@@ -19,12 +19,11 @@ anchors: "sigla.reference — {#pg.39.colN}"
 **Author**: Didymus the Blind  
 **Series**: PG 39  
 **Columns**: 1113–1115  
-
 [1113] {#pg.39.1113}
 
 ### FRAGMENTA IN EXODUM.
 
-### ΚΕΦ. ΚΔʹ, στ. ιʹ. Καὶ εἶδον τὸν τόπον οὗ ἑστήκει ἐκεῖ ὁ Θεὸς τοῦ Ἰσραήλ·  καὶ τὰ ὑπὸ τοὺς πόδας αὐτοῦ ὡσεὶ ἔργον πλίνθου σαπφείρου, καὶ ὥσπερ εἶδος στερεώματος τοῦ οὐρανοῦ τῇ καθαριότητι.
+### ΚΕΦ. ΚΔʹ, στ. ιʹ. Καὶ εἶδον τὸν τόπον οὗ ἑστήκει ἐκεῖ ὁ Θεὸς τοῦ Ἰσραήλ· καὶ τὰ ὑπὸ τοὺς πόδας αὐτοῦ ὡσεὶ ἔργον πλίνθου σαπφείρου, καὶ ὥσπερ εἶδος στερεώματος τοῦ οὐρανοῦ τῇ καθαριότητι.
 Διδύμου. Δηλοῦται γὰρ καὶ ἐν τῇ λέξει ταύτῃ, ὡς ἔνθα Θεοῦ παρουσία νόησιν ἔσχε, τόπον εἰρῆκασιν εἶναι τῶν ποδῶν αὐτοῦ, βεβαίως ἱδρυμένων ἔνθα ἀρετὴ πρακτική. Ἡ δηλοῦται, διὰ τῆς πλίνθου τῆς σαπφειρίνης, καὶ σοφία, ἥτις, διὰ τῶν νοητῶν θεωρίᾳ ὑπάρχειν, τῇ καθαριότητι παραβάλλεται.
 
 ### CAP. XXXIII, vers. 13. Si ergo inveni gratiam in conspectu tuo, ostende mihi faciem tuam ut per cognitionem videam te et inveniam gratiam ante oculos tuos, et cognoscas quia populus tuus est gens ista.

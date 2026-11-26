@@ -1,17 +1,17 @@
 ---
-id: pl.139.7642
-sigla: pl.139.admonition-on-benedict-of-st-andrews-on-imperial-power-in-th
+id: pl.139.7642.la
+work: pl.139.7642
 title: "Admonition on Benedict of St. Andrew's On Imperial Power in the City of Rome"
-work: "Admonition on Benedict of St. Andrew's On Imperial Power in the City of Rome"
 creator: "Bernhard Pez"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 139"
+authority-type: father
+edition: "PL 139"
 columns: "139"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7642.xml)"
 status: current
-anchors: "sigla.reference — {#pl.139.colN}"
+anchors: "migne-column — {#pl.139.colN}"
 ---
 
 # Admonition on Benedict of St. Andrew's On Imperial Power in the City of Rome
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.139.colN}"
 **Author**: Bernhard Pez  
 **Series**: PL 139  
 **Columns**: 139  
-
 [139] {#pl.139.139}
 Monitum
 R. P. PEZII MONITUM.( Dissertatio isagogica in tom. I Thesaur. Anecd. )

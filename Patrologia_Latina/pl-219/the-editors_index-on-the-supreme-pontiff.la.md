@@ -1,25 +1,24 @@
 ---
-id: pl.219.4074
-sigla: pl.219.index-on-the-supreme-pontiff
+id: pl.219.4074.la
+work: pl.219.4074
 title: "Index on the Supreme Pontiff"
-work: "Index on the Supreme Pontiff"
 creator: "The Editors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 219"
-columns: "219–0696"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 219"
+columns: "219–696"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4074.xml)"
 status: current
-anchors: "sigla.reference — {#pl.219.colN}"
+anchors: "migne-column — {#pl.219.colN}"
 ---
 
 # Index on the Supreme Pontiff
 
 **Author**: The Editors  
 **Series**: PL 219  
-**Columns**: 219–0696  
-
+**Columns**: 219–696  
 [219] {#pl.219.219}
 Index de summo pontifice
 LXXXI. INDEX DE SUMMO PONTIFICE, ORDINE CHRONOLOGICO REFERENS CONSTANTEM PATRUM TRADITIONEM DE ILLIUS PRIMATU, POTESTATE ET INFALLIBILITATE.
@@ -35,7 +34,7 @@ Prima omnium Ecclesia Petri, a quo omnes fidem et doctrinam acceperunt, Tertull.
 ### SECTIO SECUNDA. De infallibilitate summi Pontificis.
 
 
-[0692] {#pl.219.0692}
+[692] {#pl.219.692}
 SECTIO SECUNDA. De infallibilitate summi Pontificis.
 Fidem beati Petri non defecturam promisit Christus, et confirmare eum fratres suos admonuit: quod apostolicos Pontifices, meae exiguitatis praedecessores, confidenter fecisse semper cunctis est cognitum, Lucius papa, III, 982 . Ecclesia illibata finetenus manet, secundum pollicitationem Christi Petro dicentis: Petre, ecce Satanas expetivit ut cribraret vos, etc. Ego autem rogavi pro te ut non deficiat fides tua; et tu aliquando conversus confirma fratres tuos, Innoc. III, CCXVII, 981 , 982 .
 Una Ecclesia a Christo Domino super Petrum origine unitatis et ratione fundata, Conc. Carthag., III, 1033 .
@@ -46,7 +45,7 @@ Ubi ergo Petrus, ibi Ecclesia; ubi Ecclesia, ibi nulla mors, sed vita aeterna. E
 Petrus stabilis, Petrus fortis vocatur, Juvencus, XIX, 237 . Ut super Petrum aedificatam Ecclesiam esse intelligatur, ibid., not. 371 .
 
 
-[0693] {#pl.219.0693}
+[693] {#pl.219.693}
 Super unum fundatur Ecclesia, S. Gaudentius. XX, 995.
 In quo (Petro) Ecclesiam universalem certum est esse fundatam, S. Bonifacius I papa, XX, 781 .
 Super illam Petram aedificatam Ecclesiam scio, S. Hieronymus, XXII, 355 . Princeps apostolorum super quem Ecclesia Domini stabili mole fundata est, quae nec impetu fluminis, nec ulla tempestate concutitur, id., XXIII, 506 . Unde et super unum montium Christus fundat Ecclesiam, et loquitur ad eum: Tu es Petrus, etc., id., XXIV, 43 , 44 . Sed si consideret qui hoc quaerit, Petro illam benedictionem ac beatitudinem, ac potestatem et aedificationem super eum Ecclesiae, in futuro promissam, non in praesenti datam intelliget, id., XXVI, 120 .--Jam enim de hac causa duo concilia missa sunt ad Sedem apostolicam: inde etiam rescripta venerunt. Causa finita est; utinam aliquando finiatur error! S. August., XXXVIII, 734 . Petrus fundamentum Ecclesiae nominatus, id., XXXIX, 2100 . Et ideo digne fundamentum hoc Ecclesia colit, supra quod ecclesiastici aedificii altitudo consurgit, ibid. Ut qui antea infirmus fuerat, fieret omnibus firmamentum, et qui interrogationis tentatione nutaverat, caeteros fidei stabilitate fundaret, ibid., 2102 . Petra enim dicitur, eo quod primus in nationibus fidei fundamenta posuerit, et tanquam saxum immobile totius operis Christiani compagem molemque contineat, ibid.
@@ -59,7 +58,7 @@ Quia veritas mentiri non potuit, nec fides Petri in aeternum quassari poterit ve
 Pontifex est supra concilium et Ecclesiam, S. Paulinus, XCIX, 181. Ut aeterni templi aedificatio mirabili munere gratiae Dei in Petri soliditate consisteret, S. Agobard., CIV, 295 ; Hincm. Laud., CXXIV, 10 , 6.--Christus super solidam fidem apostolorum principis (Petri videlicet) soliditatem constituens, Nicolaus I, papa, CXIX, 773 . Petrus a firmitate petrae, quae Christus est, structuram universalis Ecclesiae inconcussam, et fidei robore solidatam, ita precibus suis munire non cessat, ut errantium vesaniam rectae fidei norma reformare festinet, ibid. Supra soliditatem fidei suam sanctam dignatus est stabilire Ecclesiam, secundum illius veridicam vocem dicentis: Amen dico tibi, tu es Petrus, etc., ibid., 785 .
 
 
-[0694] {#pl.219.0694}
+[694] {#pl.219.694}
 Nec igitur mirum si Petrus a petra dictus eo quod firmus futurus erat per Spiritum sanctum firmitate fidei, S. Paschasius Radbertus, CXX, 560 . In eo (Petro) omnium est responsio una, supra quam fundatur Ecclesia, et contra quam portae inferorum non praevalebunt. ibid., 561 . Quia seu dicas contra hanc fidem eas non praevalere, seu dicas contra Ecclesiam, quae hac fide supra Christum fundata est, et firmatur, unum est, eo quod nec fundamentum dissolvitur, nec fides, ibid. Quaeritur cur ei vel adversus quam portae inferi non praevalebunt? . . . . Indubitanter credendum est, quia nec adversus petram, supra quam aedificatur Ecclesia, nec adversus Ecclesiam quae aedificatur supra hujusmodi petram, ibid.
 Quem cum Petram dicit, firmamentum Ecclesiae indicavit, Aeneas Paris., CXXI, 687 .
 Tu es enim, sicut divinum pronuntiat verbum, veraciter Petrus, et super firmamentum tuum Ecclesiae columnae, quae episcopi intelliguntur, confirmatae sunt, Hincmarus Laudun., CXXIV, 1051 . Firmamentum a Deo fixum et immobile, atque titulum lucidissimum suorum sacerdotum, id est, omnium episcoporum, apostolicam Sedem esse constitutam scitis, et verticem Ecclesiarum, ibid. Quia immobile est istorum fundamentum, ac inconcussum inconcutiendumque, indiscutiendum quoque permanet aedificium in quibus est spiritus unus, et una fides, cor unum et anima una, ibid., 1052 . Ut aeterni templi aedificatio mirabili munere gratiae Dei in Petri soliditate consisteret, ibid., 1066 .--Ipse supra fundamentum apostolicae petrae suam fundavit Ecclesiam, quam beato Petro et in illo suis commisit vicariis. Hincmarus Rhemensis, CXXVI, 33 . Ecclesia in apostolorum Principis soliditate confirmata, ibid., 337 .
@@ -72,7 +71,7 @@ Petri sedem ideo obtinet Romanus Pontifex, ut portas inferni praevalere adversus
 In fide Petri, quae hactenus nec defecit, nec usque in finem deficiet, S. Leo IX, papa, CXLIII, 748 . Ego rogavi pro te, Petre ut non deficiat, etc. Quo dicto demonstravit fidem fratrum vario defectu periclitandam, sed inconcussa et indeficiente fide Petri, velut firmae anchorae subsidio figendam, et in fundamento universalis Ecclesiae confirmandam, ibid., 765 . Sicut cardine totum regitur ostium, ita Petro et successoribus ejus totius Ecclesiae disponitur emolumentum, ibid. Ego autem rogavi pro te, etc. Quae venerabilis et efficax oratio obtinuit quod hactenus fides Petri non defecit, nec defectura creditur in throno illius usque in saeculum saeculi; sed confirmabit corda fratrum variis concutienda fidei periclitationibus, sicut usque nunc confirmare non cessavit, ibid., 770.
 
 
-[0695] {#pl.219.0695}
+[695] {#pl.219.695}
 Septem igitur oculos habet haec petra, quia totidem sancti Spiritus donis sancta praefulget Ecclesia, S. Petrus Damianus, CXLIV, 255. Ne fides ejus (Petri) tanquam totius Ecclesiae fundamentum quandoque deficeret, oravit Christus, ibid., 577 .
 Petrus est fundamentum cui innititur Ecclesia, Joan. Rotomag., CXLVII, 222 . Dominus dedit ei ut esset fundamentum fidei Ecclesiae, dicens: Tu es Petrus, etc., ibid.
 Quod super unum, id est Petrum, aedificavit Dominus Ecclesiam, S. Anselmus Luc. CXLIX, 555 .
@@ -88,7 +87,7 @@ Super petram fidei, quam confessus est Petrus, Ecclesiam suam aedificavit. Ruper
 Oportet ergo ut aliquando conversus ad nos, cum periclitabimur nos confirmet. Pro eo enim rogavit Dominus ne deficeret fides ejus, Hildebertus, LXXI, 795 --Petrus super quem Dominus aedificavit Ecclesiam, Petrus Abaelardus, CLXXVIII, 524 . Ipsum Petrum quasi fundamentum Ecclesiae Dominus collocavit, ibid. Quanta autem firmitas et constantia Petri esset in fide ut hinc ipse merito petra vocaretur, Dominus ipse alibi protestatur, dicens, Ego pro te rogavi, Petre, ut non deficiat, etc, ibid., 525 . Hic est Petrus, ut dictum est, tanquam unicum caeterorum firma mentum et confirmatio, ibid. Petrus super quem posuit et fundavit Ecclesiam, ibid., 1481. Petrus super quem fundatur Ecclesia, ibid. Ut aeterni templi aedificatio mirabili munere gratiae in Petri soliditate consisteret, ibid., 1482 ; Gratianus, CLXXXVII, 109 ; Henricus, CCIII, 317 .--Ex qua quidem fidei firmitate et ipse Petrus fratres confirmare admonetur, Petrus Abaelardus, CLXXXVIII, 525.
 
 
-[0696] {#pl.219.0696}
+[696] {#pl.219.696}
 Quod ab eo (Romano pontifice) decretum fuit, irrefragabiliter observatur, innocentius II, papa, CLXXIX, 226 . Petrus audire meruit: Tu es Petrus, etc. Petram utique firmitatem fidei et catholicae unitatis soliditatem manifeste designans, ibid., 516; S. Bernardus, CLXXXII, 360 . Oportet ad vestrum referri apostolatum pericula quaeque et scandala emergentia in regno Dei, ea praesertim quae de fide contingunt. Dignum namque arbitror ibi potissimum resarciri damna fidei, ubi non possit fides sentire defectum, haec quippe hujus praerogativa Sedis, S. Bernardus, CLXXXII, 1053 . Cui enim alteri aliquando dictum est: Ego pro te rogavi, Petre, etc. Ergo quod sequitur, a Petri successore exigitur, et tu aliquando conversus confirma fratres tuos. Id quidem modo necessarium, ibid.
 Ut qui sibi antea infirmus fuerat, fieret omnibus firmamentum, et qui ipse interrogationis tentatione nutaverat, caeteros fidei stabilitate fundaret, Gratianus, CLXXXVII, 281 . Petra dicitur, eo quod primus in nationibus fidei fundamenta posuerit, et tanquam saxum immobile totius corporis Christianitatis compagem molemque contineat, ibid. Quemadmodum enim turbari poterat (navis) cui praeerat is, in quo est Ecclesiae firmamentum, ibid., 1267 . In Sede apostolica extra maculam semper est catholica servata religio, ibid., 1268 .
 Petre, qui hanc gratiam accepisti, ut in fide naufragantibus semper in fide immobilis et constans permaneas, alios vacillantes confirma et corrige, Anselmus Havelbergens., CLXXXVIII, 1215. Qui in conservanda integritate fidei prae omnibus privilegium a Domino susceperat, ibid. --Hoc ipsius sanctae Sedis irrefragabilis sanxit auctoritas, Petrus Venerabilis, CLXXXIX, 138.--Ex hoc fides Petri firmamentum est Ecclesiae praesentis, Hugo Rothomag., CXCII, 1310 .

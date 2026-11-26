@@ -1,17 +1,17 @@
 ---
-id: pl.139.5891
-sigla: pl.139.to-the-reader
+id: pl.139.5891.la
+work: pl.139.5891
 title: "To the reader"
-work: "To the reader"
 creator: "Alphons Hueber"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 139"
+authority-type: father
+edition: "PL 139"
 columns: "139"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5891.xml)"
 status: current
-anchors: "sigla.reference — {#pl.139.colN}"
+anchors: "migne-column — {#pl.139.colN}"
 ---
 
 # To the reader
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.139.colN}"
 **Author**: Alphons Hueber  
 **Series**: PL 139  
 **Columns**: 139  
-
 [139] {#pl.139.139}
 Ad lectorem
 LECTORI.

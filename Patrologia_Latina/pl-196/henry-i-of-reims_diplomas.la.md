@@ -1,17 +1,17 @@
 ---
-id: pl.196.5503
-sigla: pl.196.diplomas
+id: pl.196.5503.la
+work: pl.196.5503
 title: "Diplomas"
-work: "Diplomas"
 creator: "Henry I of Reims"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 196"
+authority-type: father
+edition: "PL 196"
 columns: "196–1582C"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5503.xml)"
 status: current
-anchors: "sigla.reference — {#pl.196.colN}"
+anchors: "migne-column — {#pl.196.colN}"
 ---
 
 # Diplomas
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.196.colN}"
 **Author**: Henry I of Reims  
 **Series**: PL 196  
 **Columns**: 196–1582C  
-
 [196] {#pl.196.196}
 Diplomata
 HENRICI I DIPLOMATA.
@@ -80,7 +79,7 @@ Nos itaque tam villam de Sampegniaco quam omnia appendentia ejus quae, ut praeli
 Actum anno Incarnati Verbi 1171, regnante domino et fratre nostro Ludovico anno XL, archiepiscopatus nostri X.
 
 
-[196] {#pl.196.196}
+[196] {#pl.196.196.2}
 Sesterlagio, droit de mesurage. Banno, amendes. Viatoria, voirie. Thoagio pour taulagio, tonlieu, droit de place à la foire. Nous ne pensons pas que cette pièce ait encore été publiée; M. Varin l' a seulement indiquée dans les Archives adm. de la ville de Reims. Nous l' avons prise sur l' original qui se trouve à la bibliothèque de Reims, dans les archives du chapitre, lay. 10, liasse 18, no 1. Elle est accompagnée de trois bulles: la première d' Alexandre III, confirmative du décret de Sanson; la seconde, du même pontife, confirmant le statut de Henri; la troisième d' Innocent IV, qui veut que ce statut soit exécuté, et que les chanoines opposants soient contraints de s' y soumettre.
 
 

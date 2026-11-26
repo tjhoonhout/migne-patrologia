@@ -1,17 +1,17 @@
 ---
-id: pg.004.52
-sigla: pg.4.petrus-lansselius-petri-lanselii
+id: pg.004.52.grc
+work: pg.004.52
 title: "Petrus Lansselius (Petri Lanselii)"
-work: "Petrus Lansselius (Petri Lanselii)"
 creator: "Petrus Lansselius"
 language: grc
 original-language: yes
-authority-type: patristic
-volume: "PG 4"
+authority-type: father
+edition: "PG 4"
 columns: "509–525"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Graeca (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pg/52.xml)"
 status: current
-anchors: "sigla.reference — {#pg.4.colN}"
+anchors: "migne-column — {#pg.4.colN}"
 ---
 
 # Petrus Lansselius (Petri Lanselii)
@@ -19,38 +19,37 @@ anchors: "sigla.reference — {#pg.4.colN}"
 **Author**: Petrus Lansselius  
 **Series**: PG 4  
 **Columns**: 509–525  
-
 [509] {#pg.4.509}
 
 
 [511] {#pg.4.511}
-quare vel Pachymeres alio exemplari usus vel hæc  delenda.
+quare vel Pachymeres alio exemplari usus vel hæc delenda.
 (7) Καὶ παρ’ ἑκάτερα... ἐπίτασιν. Tilm. : Utrovis se acclinans quemadmodum remissionem malitiæ dicimus et intentionem. Verto : Et utrinque habet tanquam vitia remissionem et intentionem : sequitur enim ἔνθεν, scilicet ex remissione nascitur peccatum cognitionis quod dicitur ignorantia ; ἐκεῖθεν, scilicet ex intentione, oritur aliud peccatum cognitionis quod dicit περίνοια. Ex versione Tilm. ponendum esset ante κακίας, articulum τῆς, et addendum λέγομεν, vel potius scribendum ἧς κακία.
 (8) Τὴν περίνοιαν... λέγοιτ’ ἄν. Tilm. : Vafritiem atque malitiam quæ multa utique, etc. Verto : Curiositatem sciendi quæ multa, etc.
-(9) Καὶ αἱ πολλαὶ περίνοιαι τὴν πονηρίαν. Tilm. : Sed et multiplex excogitatio malitiæ unam conciliat improbitatem sive malitiam. Verto : Et multæ curiositates vafritiem ; quia ostenditur gradatio quæ in  ista versione periit. Dicitur enim quod sicut multæ ignorantiaæ pariunt stultitiam, sic multæ curiositates vafritiem. Quemadmodum igitur stultitia crast sior est cognitionis privatio quam ignoratio, sic πονηρία gravior scientiæ intentio inordinata quam curiositas.
+(9) Καὶ αἱ πολλαὶ περίνοιαι τὴν πονηρίαν. Tilm. : Sed et multiplex excogitatio malitiæ unam conciliat improbitatem sive malitiam. Verto : Et multæ curiositates vafritiem ; quia ostenditur gradatio quæ in ista versione periit. Dicitur enim quod sicut multæ ignorantiaæ pariunt stultitiam, sic multæ curiositates vafritiem. Quemadmodum igitur stultitia crast sior est cognitionis privatio quam ignoratio, sic πονηρία gravior scientiæ intentio inordinata quam curiositas.
 
 ### EPISTOLA II.
 293 (10) Ἐνδεκάτῳ κεφαλαίῳ. S. Maxim. : Κεφαλαίῳ ιε’, cap. 15, sed corrige ια’, quia ibi habentur. In S. Maxima adde post ἀγαθότης (ἀγαθότητος ; quia sensus et Pachymeres id exigunt.
 (11) Περὶ τὸ τέλος λέγων. Tilm. : Sub finem in hunc scribens modum. Verto : Sub finem dicens. Nam in illa non sunt verba S. Dionysii, sed tantum mentem ejus complectuntur : et verborum argumentum.
-(12) Ἀρχὴ θεότητος. Tilm. : Principatum deitatis.  Verto : Principium : ex sequentibus enim clarum Deum dici supra θεαρχίαν, quia θεότης divinitas nostra ab illo procedit, et principium sumit.
+(12) Ἀρχὴ θεότητος. Tilm. : Principatum deitatis. Verto : Principium : ex sequentibus enim clarum Deum dici supra θεαρχίαν, quia θεότης divinitas nostra ab illo procedit, et principium sumit.
 (13) Οὐ μὴν αὐτὸς ὁ θεός. Tilm. : Nec tamen id quod ipse Deus est, assequimur. Verto : Non vero ipse Deus.
 (14) Ὅ τι ποτέ ἐστι λέγω. Tilm. : Etiam si alibi visus sit id voluisse dicere. Falsum est S. Dionysium alicubi illud dixisse. Verto itaque etiam quæ præcedunt : Nec enim, inquit, secundum substantiam, divinitatem et bonitatem quid sit dico, verum gratiam bonos, et deos efficientem.
-(15) Καὶ κατὰ τοῦτον... νοουμένην. Tilm. : Juxta hanc disserendi formam asserit dici Deum transcendere primariam illam atque eminentissimam originem deitatis et bonitatis, sicque debere intelligi significat. Verto : Et juxta hanc rationem ait dici supra principium divinitatis, et supra principium ista scilicet ratione conceptæ. Quasi dicat : Si divinitatem in sua substantia concipias, non est supra divinita-  tem in sua substantia ; quamvis enim Filius a Patre gignatur, tamen divinitas Filii non est minor divinitate Patris, quia una est. Sed divinitas in substantia est supra divinitatem a creaturis per imitationem quodammodo acquisitam.
+(15) Καὶ κατὰ τοῦτον... νοουμένην. Tilm. : Juxta hanc disserendi formam asserit dici Deum transcendere primariam illam atque eminentissimam originem deitatis et bonitatis, sicque debere intelligi significat. Verto : Et juxta hanc rationem ait dici supra principium divinitatis, et supra principium ista scilicet ratione conceptæ. Quasi dicat : Si divinitatem in sua substantia concipias, non est supra divinita- tem in sua substantia ; quamvis enim Filius a Patre gignatur, tamen divinitas Filii non est minor divinitate Patris, quia una est. Sed divinitas in substantia est supra divinitatem a creaturis per imitationem quodammodo acquisitam.
 (16) Ἀλλ’ ἀσχέτως ἔχει· Tilm. : Sed indetente eam possidet. Verto : Sed sine habitudine seu qualitate habet, quia scilicet Deus simplex et immutabilis.
 (17) Ἐπεὶ δὲ... λέγεται. Tilm. : Nam quando non vere dii ipsi efficimur, præterquam quod imitari utramque conceditur divini numinis perfectionem : hinc qualiscunque ejusmodi imitatio deificatio dicitur. Verto : Quandoquidem enim non bene deificemur, nisi numen divinum imitando, ideo imitatio dicitur.
 (18) Τοίνυν καὶ μίμησιν μὲν... καὶ ἡ ἀγαθότης. Tilm. : Itaque et imitatio et habitus qualescunque res ejusmodi sunt, deitas talis et bonitas. Verto : Ipse igitur res deitas et bonitas (scilicet nostræ) sunt imitatio et habitus, scilicet gratia.
 
 
 [513] {#pg.4.513}
-secundum totam substantiam homo prædicatur hu-  mana circumdatus substantia, 1° omnia obscura ; 2° falsa ; quia vere Christus tota humana circumdatus est substantia ; 3° ex S. Max. corrigendus est textus isto modo : Οὐχ ὡς αἴτιος ἀνθρώπων, ἀλλ’ ὡς κατὰ τὴν οὐσίαν ὅλην οὐσιωθεὶς ἄνθρωπος λέγεται. Ergo hic, loco δὲ, ponendum fuerat ἀλλά ; 4° sic vertendum : Non tanquam auctor seu creator hominum, verum tanquam secundum totam substantiam humana circumdatus carne homo dici videtur.
-(32) Καὶ ἔχων μὲν εἰπεῖν... τὴν ἀλήθειαν. Tilm. : Ut qui poterat propriam huic quæstioni reddere rationem, quia sic prædicatur humana carne vestitus, ut veritatem ipsam carnis nulla ex parte imminuerit, aut corruperit. V rto : Et cum posset propriam hic rationem dixisse, quod tanquam vere humana carne vestitus homo dicatur, neque veritatem corrupisse, scilicet sic respondendo. Verba Græca et sequentia nullum alium admittunt sensum, quia  λυμήνασθαι non potest attribui Christo, sed scribendum fuisset λυμηνάμενος, quare refertur ad ἔχων, scilicet sanctus Dionysius.
+secundum totam substantiam homo prædicatur hu- mana circumdatus substantia, 1° omnia obscura ; 2° falsa ; quia vere Christus tota humana circumdatus est substantia ; 3° ex S. Max. corrigendus est textus isto modo : Οὐχ ὡς αἴτιος ἀνθρώπων, ἀλλ’ ὡς κατὰ τὴν οὐσίαν ὅλην οὐσιωθεὶς ἄνθρωπος λέγεται. Ergo hic, loco δὲ, ponendum fuerat ἀλλά ; 4° sic vertendum : Non tanquam auctor seu creator hominum, verum tanquam secundum totam substantiam humana circumdatus carne homo dici videtur.
+(32) Καὶ ἔχων μὲν εἰπεῖν... τὴν ἀλήθειαν. Tilm. : Ut qui poterat propriam huic quæstioni reddere rationem, quia sic prædicatur humana carne vestitus, ut veritatem ipsam carnis nulla ex parte imminuerit, aut corruperit. V rto : Et cum posset propriam hic rationem dixisse, quod tanquam vere humana carne vestitus homo dicatur, neque veritatem corrupisse, scilicet sic respondendo. Verba Græca et sequentia nullum alium admittunt sensum, quia λυμήνασθαι non potest attribui Christo, sed scribendum fuisset λυμηνάμενος, quare refertur ad ἔχων, scilicet sanctus Dionysius.
 (33) Τέως δὲ καὶ τοῦτο θέλων... φησίν· Ἡμεῖς. Tilm. : Et hoc sane cum prius instituisset, juxta proportionem mediumque aliorum nominum explicare, nimirum juxta causam (hoc enim unicus erat illi scopus) hinc ait nos. Verto : Prius vero volens etiam hic (scilicet nomen) juxta definitionem aliorum nominum (scilicet Christi) explicare, nimirum secundum causam et principia (hoc enim sibi proponit) ait : Nos. Sensus est clarus, si cum immediate præcedenti periodo conferatur.
-(34) Ἀλλὰ ἄνθρωπος... τὸ φιλάνθρωπον. Tilm. : At profecto vero homo erat benignissimus ille hominum amator ; hoc enim perspicue indicat dictio διαφερόντως, id est excellenter, quod videlicet cæteros anteiret sua præcellenti erga nos charitate. Sensus est intricatus ; dubium enim est num velit dictionem διαφερόντως afferre tanquam rationem præ-  cedentium : quia periodum finit. Verto : At profecto vere homo ille valde hominum amans ; hoc enim est excellenter, nempe omnibus creaturis excellens benevolentia erga homines. Quare hic solum dicitur διαφερόντως idem esse quod λίαν.
+(34) Ἀλλὰ ἄνθρωπος... τὸ φιλάνθρωπον. Tilm. : At profecto vero homo erat benignissimus ille hominum amator ; hoc enim perspicue indicat dictio διαφερόντως, id est excellenter, quod videlicet cæteros anteiret sua præcellenti erga nos charitate. Sensus est intricatus ; dubium enim est num velit dictionem διαφερόντως afferre tanquam rationem præ- cedentium : quia periodum finit. Verto : At profecto vere homo ille valde hominum amans ; hoc enim est excellenter, nempe omnibus creaturis excellens benevolentia erga homines. Quare hic solum dicitur διαφερόντως idem esse quod λίαν.
 294 (35) Ἃ τέλει... ἄνθρωπος Tilm. : Denique in exuberantissima opulentia divinæ suæ naturæ vere factus homo. Male separat hæc a præcedentibus : hic enim dicitur ratio præcedentium. Verto : Videlicet in divinitatis opulentia, et vere factus homo. Ratio enim eminentissimæ ipsius substantiæ, potestatis, virtutis, et divinæ naturæ quam habet. opulentia.
 
 ### EPISTOLA V.
 (36) Οὔτε κατὰ ἄνθρωπον, τὰ ἀνθρώπινα. Tilm. : Non quatenus homo humana gessit, falsum est. Verto igitur : Non secundum humanam naturam, id est humanas vires humana gessit, scilicet ambulare super aquam, etc.
-(37) Κιρναμένων ὥσπερ τῶν φύσεων. . . . . τῆς  συμφυΐας Tilm. : Dominum constitisse naturis veluti contemperatis, sic nimirum vocabulis concordi naturarum fœdere in sese utrovis recurrentibus. Verto : Sicut naturis commistis, unttis sic videlicet etiam appellationibus mutuo quoque recurrentibus ratione conjunctionis naturarum. Quasi dicat : Sicut in Christo duæ naturæ in eadem subsistentia uniebantur, sic appellationes utriusque erant communes, et quæ homini tribuebantur, etiam Deo conveniebant ; v. g sicut dicebatur pati, esurire. sic Deus pati, esurire propter communionem idiomatum ; et sicut Deus omnipotens, creatur, sic Christus homo, omnipotens, creator.
+(37) Κιρναμένων ὥσπερ τῶν φύσεων. . . . . τῆς συμφυΐας Tilm. : Dominum constitisse naturis veluti contemperatis, sic nimirum vocabulis concordi naturarum fœdere in sese utrovis recurrentibus. Verto : Sicut naturis commistis, unttis sic videlicet etiam appellationibus mutuo quoque recurrentibus ratione conjunctionis naturarum. Quasi dicat : Sicut in Christo duæ naturæ in eadem subsistentia uniebantur, sic appellationes utriusque erant communes, et quæ homini tribuebantur, etiam Deo conveniebant ; v. g sicut dicebatur pati, esurire. sic Deus pati, esurire propter communionem idiomatum ; et sicut Deus omnipotens, creatur, sic Christus homo, omnipotens, creator.
 (38) Οὕτω καὶ ἐκ τοῦ ἐναντίου τὰ αὐτὰ, οὐ γὰρ κατὰ ἄνθρωπον. Tilm. : Ad eumdem modum, quæ cum his e regione pugnant. Verto : Ad eumdem modum, eadem scilicet opera, a contrario, non enim secundum humanæ naturæ vires. Hoc igitur mem-
 brum est contrarium præcedenti in quo dicebatur Christus sua fecisse οὐ κατὰ θεόν : hic dicitur οὐ κατὰ ἄνθρωπον.
 (39) Hic pone sequentia quæ desunt in Pachymere : μηδείς εἰς μωρολογίαν τραπεὶς λεγέτω, ὅτι θεανδρίτην τὸν Κύριον Ἰησοῦν φησιν· οὐ γὰρ θεανδριτικὴν εἶπεν ἀπὸ τοῦ θεανδρίτης σχηματίσας, ἀλλὰ θεανδρικὴν ἐνέργειαν, οἷον θεοῦ καὶ ἀνδρὸς συμπεπλεγμένην ἐνέργειαν. Verto : Nullus in stultiloquium conversus dicat quod θεανδρίτην Dominum Jesum vocet ; non enim θεανδριτικὴν dixit a θεανδρίτης formans, verum θεανδρικὴν ἐνέργειαν, quasi Dei et hominis commistam operationem.
@@ -69,15 +68,15 @@ brum est contrarium præcedenti in quo dicebatur Christus sua fecisse οὐ κα
 
 
 [515] {#pg.4.515}
-omnes norint absque prævia demonstratione, quia  altera visione etiam alia miracula præter hæc quæ tempore passionis contigerunt, vidisse. Deus ipse incomprehensibilis est. Cæterum scito. Verto: Tanquam hac cognitione communi existente, et omnibus nulla prævia demonstratione scientibus quod Deus est incomprehensibilis : verum sciat. Debuit poni comma post ἀνεξερεύνητος, et κοινῆς cum reliquis genitivis, reddenda per abbativos absolutos. Κοινῆς oppoenitur præcedenti ὑπὲρ νόησιν.
+omnes norint absque prævia demonstratione, quia altera visione etiam alia miracula præter hæc quæ tempore passionis contigerunt, vidisse. Deus ipse incomprehensibilis est. Cæterum scito. Verto: Tanquam hac cognitione communi existente, et omnibus nulla prævia demonstratione scientibus quod Deus est incomprehensibilis : verum sciat. Debuit poni comma post ἀνεξερεύνητος, et κοινῆς cum reliquis genitivis, reddenda per abbativos absolutos. Κοινῆς oppoenitur præcedenti ὑπὲρ νόησιν.
 (50) Τῶν ἀξιωθέντων γνώσεως θείας. Tilm. : Qui se præstiterunt dignos divina hac cognitione.Verto, ut supra : Qui digni habiti sunt: quia multi assumuntur nullis præviis meritis, et revelatio est sæpissime donum gratis datum.
 
 ### EPISTOLA VI.
-(51) Καὶ πλάνην ἐμποιοῦν τῷ ὀρθῷ λογισμῷ ἄλλως τε καὶ τοὺς λόγους ἐν κρίσει ποιούμενος καὶ εἰδώς. Tilm.: Erroremque instillaret animis auditorum prætextu rectæ ratiocinationis : sermones texit severitatis admodum plenos ut qui perspicue nosset. Verto:  Et errorem indere rectæ ratiocinationi, aliaque ratione sermones cum judicio instituens et sciens. Ex contextu patet hæc referenda ad S. Dionysium, non ad Soputrum, quia post periodum sequitur διὰ τοῦτο τίθησι τὴν ἐπιστολήν.
+(51) Καὶ πλάνην ἐμποιοῦν τῷ ὀρθῷ λογισμῷ ἄλλως τε καὶ τοὺς λόγους ἐν κρίσει ποιούμενος καὶ εἰδώς. Tilm.: Erroremque instillaret animis auditorum prætextu rectæ ratiocinationis : sermones texit severitatis admodum plenos ut qui perspicue nosset. Verto: Et errorem indere rectæ ratiocinationi, aliaque ratione sermones cum judicio instituens et sciens. Ex contextu patet hæc referenda ad S. Dionysium, non ad Soputrum, quia post periodum sequitur διὰ τοῦτο τίθησι τὴν ἐπιστολήν.
 (52) Καὶ ὅπερ ἐγκαλεῖ πρὸς ἐκείνους, αὐτὸς πείσεται. Tilm. : Ipss pateretur quod aliis vitio vertit : et improbat. Verto : Et quod in aliis reprehendit, ipse credit. Πείσεται est a πείθομαι, accipitur passive sicut apud Homerum. Probatur ex fine capitis.
-(53) Ἐξ ὧν ἐλέγχει ἐκείνους αὐτὸς περιπίπτων καὶ βλασφημῶν. Tilm. : Ut qui amarulentius cum illis expostulet ipse in pudendum prolapsus errorem, cum interim alios exsecraretur et incesseret maledictis. S. Dionysius nullibi Sopatrum dicit lapsum. Verto igitur: In ea de quibus illos arguit delapsus, et male de Deo sentiens ; quasi dicat : Cave ne tu aliquando a Deo propter arrogantiam de-  relictus in istos errores, de quibus alios carpis, incidas et impie de Deo sentias. Origo erroris est quod præcedentem sententiam male ceperit.
+(53) Ἐξ ὧν ἐλέγχει ἐκείνους αὐτὸς περιπίπτων καὶ βλασφημῶν. Tilm. : Ut qui amarulentius cum illis expostulet ipse in pudendum prolapsus errorem, cum interim alios exsecraretur et incesseret maledictis. S. Dionysius nullibi Sopatrum dicit lapsum. Verto igitur: In ea de quibus illos arguit delapsus, et male de Deo sentiens ; quasi dicat : Cave ne tu aliquando a Deo propter arrogantiam de- relictus in istos errores, de quibus alios carpis, incidas et impie de Deo sentias. Origo erroris est quod præcedentem sententiam male ceperit.
 (54) Τότε γοῦν προηγουμένως μὲν τὸν τῆς ἀληθείας ἐκτίθεσθαι χρὴ λόγον καὶ ἠκριβωμένως. (S. Max. διδασκαλικῶς τὸν τῆς ἀληθείας ἐκτίθεσθαι λόγον ἠκριβωμένως·) μετέπειτα δὲ καὶ τῇ ἀντιῤῥήσει κατὰ τῆς τῶν ἀσεβῶν ἐπαναστάσεως χρῆσθαι. Tilm. : Tunc sane vel in primis convenit verbum veritatis expromere omni cum diligentia. Ad hæc contradictione etiamnum adversus insolentem impiorum rebellionem utendum fuerat. Verto : Tunc sane vel in primis, veritatis ratio expromenda omni cum diligentia , postea vero, vel secundario, refutatione etiam adversus impiorum oppugnationem utendum.
-(55) Θέλει γοῦν ἀναλογίζεσθαι... καὶ νικᾷ. Tilm. : Vult itaque ut hic cum adversus eos texit sermones qui quadantenus nostræ fidei adversantur, si quando contingat victoria . In Græcis sic construendum, θέλει γοῦν ἀναλογίζεσθαι ὡς ὅτε δὴ καὶ νικᾷ. Verto :  Vult itaque ut quando superior evadit qui adversus aliquo modo contrarios disputat, secum cogitet. Vel servando verborum ordinem verto : Debet itaque qui contra quadantenus adversarios disputat cogitare quod quando contingit.
+(55) Θέλει γοῦν ἀναλογίζεσθαι... καὶ νικᾷ. Tilm. : Vult itaque ut hic cum adversus eos texit sermones qui quadantenus nostræ fidei adversantur, si quando contingat victoria . In Græcis sic construendum, θέλει γοῦν ἀναλογίζεσθαι ὡς ὅτε δὴ καὶ νικᾷ. Verto : Vult itaque ut quando superior evadit qui adversus aliquo modo contrarios disputat, secum cogitet. Vel servando verborum ordinem verto : Debet itaque qui contra quadantenus adversarios disputat cogitare quod quando contingit.
 
 ### EPISTOLA VII.
 (56) Ἐν τρίτῳ τῶν Κατὰ τῆς ψευδωνύμου γνώσεως. Tilm. : In tertio asserit adversus falsi nominis scientiam. Verto : In tertio eorum quos adversus falsi nominis scientiam scripsit alteri.

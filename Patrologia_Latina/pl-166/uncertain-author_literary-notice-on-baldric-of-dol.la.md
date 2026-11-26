@@ -1,17 +1,17 @@
 ---
-id: pl.166.1649
-sigla: pl.166.literary-notice-on-baldric-of-dol
+id: pl.166.1649.la
+work: pl.166.1649
 title: "Literary notice on Baldric of Dol"
-work: "Literary notice on Baldric of Dol"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 166"
+authority-type: father
+edition: "PL 166"
 columns: "166"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1649.xml)"
 status: current
-anchors: "sigla.reference — {#pl.166.colN}"
+anchors: "migne-column — {#pl.166.colN}"
 ---
 
 # Literary notice on Baldric of Dol
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.166.colN}"
 **Author**: Uncertain author  
 **Series**: PL 166  
 **Columns**: 166  
-
 [166] {#pl.166.166}
 Notitia litteraria
 NOTITIA LITTERARIA.( Histoire littéraire de la France, t. XI, p. 103.)
@@ -80,5 +79,5 @@ Le second de ces trois écrits, qui est imprimé dans la Neustria pia 37 , est d
 11o On conserve dans la bibliothèque de Lambeth 46 un manuscrit dans lequel' se trouve un traité De la visite des malades, attribué à Baudri. On voit encore le même traité, sans nom d' auteur, dans un manuscrit de la bibliothèque de Vienne en Autriche. Le lecteur est en état de juger de la personne et des écrits de Baudri par ce que nous en avons rapporté.
 
 
-[166] {#pl.166.166}
+[166] {#pl.166.166.2}
 An. l. LXV, n. 68. Mab. c. 11, n. 8, p. 51. Le Long. Bibl. Fr., p. 747. Mart. Thes. Anec., c. IV, p. 102. Diss. sur l' Hist. de Paris, t. II, p. 61. Hist. lit. t. I. Gest. Dei per Fr. p. 80 et seq. Ibid. An. l. LXXV, n. 95. Ord. l. IX, p. 776. Le Baud, c. XXIV, p. 170. Tom. IV, p. 777. Mesn. Hist. ms., p. 219. Le Long, Bibl. Fr. p. 203. Gest. Dei per Fr. p. 82. Puto si quidem quod, postquam mihi in hoc acquieveris, studiosum me parturies, et de jacto semine messem multiplicem recipies. Apponam si quidem et sententias interlineares, et excerpam, sicubi latent, medullas interiores, etc. Glossulas super Pentateuchum, quas irrequietus indagator pulsando quaerit, quam citius poterimus transcriptas illius venerandae paternitati transmittemus. Le Baud, p. 70, 74, 112, 115, 118, 119, 120, 150, etc. Guyon Saec. XI, p. 337. Le Long. Bib. Fr., p. 203. Mab. Act. SS. Ben., p. 166. Bail. 28 juillet. Bar. an. 559, n. 33. Cosn. in not. ad Bala., p. 125. Bolland., epist. dedic., ep. Cosn. Boll. ibid. Boll. 25 fev. p. 603; Bail. Cosn. Pag. 603. Langl. Meth. hist. t. III, p. 146. Le Long. Bib. Fr., p. 280. Bibl. Fontebr. Possev. ap. t. I; Neust. pia, p. 282; Mab. Act. SS. t. III, p. 498; Pomeraye hist. des Arch. de Rouen, p. 189. Mab. Act. SS. t. III, p. 499. Chr. Font. Spicil., t. III, p. 495. Boll. ad diem 14 Feb., p. 758. Cang. ed. nov. sur le mot Colonia, t. II, ad 14 Feb., p. 758. Monachorum Gemeticensium non discredendam sinceritatem, antiquam simplicitatem puramque relationem pro auctoritate recompensans, et pro miraculis testimonia. Bail., 14 fev. Duchesne in Serie auct., p. 152. Neust., p. 193. Du Cang. nov. ed., t. IV, p. 491. Ord. lib. XII. an. 1118. An. l. LXXI, n. 33. Page 227. Lib. V, p. 102-205. T. II, p. 33. Bail. ad 4 sept.; Till. t. III Hist. eccl., p. 602. Juen. I part., p. 11. Cave, p. 568.

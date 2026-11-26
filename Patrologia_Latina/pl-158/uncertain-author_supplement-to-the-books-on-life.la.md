@@ -1,17 +1,17 @@
 ---
-id: pl.158.1937
-sigla: pl.158.supplement-to-the-books-on-life
+id: pl.158.1937.la
+work: pl.158.1937
 title: "Supplement to the Books on Life"
-work: "Supplement to the Books on Life"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 158"
+authority-type: father
+edition: "PL 158"
 columns: "158"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1937.xml)"
 status: current
-anchors: "sigla.reference — {#pl.158.colN}"
+anchors: "migne-column — {#pl.158.colN}"
 ---
 
 # Supplement to the Books on Life
@@ -19,28 +19,27 @@ anchors: "sigla.reference — {#pl.158.colN}"
 **Author**: Uncertain author  
 **Series**: PL 158  
 **Columns**: 158  
-
 [158] {#pl.158.158}
 Supplementum ad libros de vita
 AD EADMERI LIBROS DE VITA S. ANSELMI SUPPLEMENTUM.(WARTHON, Anglia sacra , tom. II, pag. 181.)
 
 
-[0117B] {#pl.158.0117b}
+[117B] {#pl.158.117b}
 1 Quaedam autem quae non per somnium accidisse elapso post obitum ejus non longo temporis spatio, sed in gravi discrimine constitutis per memoriam pii nominis ejus provenisse feruntur, vis amoris quo erga eum quidam meorum adhuc ardent, paucis me notare compellit.
 [CAP. LXVI.] Arnulfus quidam nomine, filius comitis Rogeri de Monte Gummeri, et ipse comes, de Northmannia Angliam rediens, marini itineris medium prospero cursu peregerat; et ecce contra spem omnium in navi consistentium subito nebula nimiae densitatis exsurgit, supercrescit, quin et ventus omnis quo vehebantur, cadit, evanescit, deperit. Navis in medio pelagi nullum quo in ulteriora raperetur ventum habens, nec quae in ea consistebat hominum multitudo prae densitate nebulae quam teneret viam dignoscere valens, huc et illuc inter undarum cumulos navis nullum iter explicans fluctuabat; et consistens in ea taedio vehementi afflicta virorum turba animo deficiebat. Mare siquidem eos per dies duos tali modo sibi haud grato obsequio vindicabat; et in diversa vota mentes illorum, quo a suo retinaculo solverentur, et ora concitabat. Tandem memoratus comes, memorandae memoriae Patris Anselmi recordatus, vota omnium rupit; et ut sibi paucis intenderent, brevi alloquio cunctos admonuit: « Omissis, ait, omnibus aliis, in causa praesenti convertamus cor et linguam nostram ad patrem et pontificem nostrum sanctum Anselmum, quem saepe vidimus, cui adhaesimus, cujus sacra doctrina imbuti, et beata sumus benedictione saepius perfuncti, implorantes notam nobis pietatem pectoris ejus quatenus sanctis meritis suis impetret a creatore nostro et omnium Domino Jesu Christo nobis et peccatorum remissionem, et hujus gravissimae incommoditatis, quam pro eis juste patimur, celerem absolutionem. Assenserunt omnes admonitioni ejus. Magna Dei pietas, magna potentia. Necdum eam, quam statim ad verbum comitis coeperant, Dominicam Orationem perduxerant cum subito evanescente nebula, coeli seneritas tota redit, et littus ad quod primo festinarant non longe abesse laeti conspiciunt. Gratias igitur Deo et fideli famulo ejus agentes, animi aequiores effecti, oppanso velo prosperrime sunt in portum desideratum evecti. Inde petentes curiam Henrici, regis Anglorum, cuncta quae illis acciderant ordine supra digesto ipsi regi, praesentibus episcopis regnique primoribus, exposuerunt. Quod auditum multis multum placuit, non dubitantibus vitam ejus in mundo talem exstitisse, quod et hoc et multo majora debuerit a Deo mundo sublatus merito obtinuisse.
 
 
-[0118C] {#pl.158.0118c}
+[118C] {#pl.158.118c}
 Item monachus erat, Robertus nomine, assiduus in servitio Radulphi, Rofensis episcopi, cujus in superioribus habita memoria est. Hic per pontem Londoniae eo fere tempore pergens, infortunio quodam subito percussus est ex casu equi qui manticam suam ferebat. Idem etenim equus minus caute per pontem hinc inde diruptum a famulo tractus in fluvium cecidit ubi major vis undarum et aquae profunditas exstitit. Licet igitur nominatus frater, cujus haec omnia erant, damno animalis et rerum quae in mantica servabantur, contristatam aliquatenus mentem haberet, tamen quasi eorum omnium immemor, pro uno de libris beatae memoriae Patris Anselmi, qui inter alia inibi habebatur intrusus, valde erat sollicitus. Pergebat igitur per pontem quomodo poterat, pro libri custodia et restitutione ob merita illius qui eum fecerat Dominum orans; et equus in profunditate tumidi fluctus tendebat ad ripam forti conamine natans. Quid dicam? Utrique emenso itinere, iste pontis, ille fluminis, altrinsecus sese consecuti sunt. Mox deposita mantica et reserata, ut qua plena timebatur aqua excuteretur, reperiuntur omnia quae intus erant praeter unam solam lineam vestem ita ab humore vacua, quasi eadem mantica nunquam tincta fuisset in aqua. Reversus ad episcopum, rem gestam me praesente retulit, et in laudem Dei audientium ora resolvit.
 
 
-[0119A] {#pl.158.0119a}
+[119A] {#pl.158.119a}
 Hinc fini praesens opusculum subdam; dum omnes id legere vel audire dignantes prius brevi commoneam quatenus nulla incredulitate ex iis quae descripta sunt mentem vulnerent. Talibus enim in eis scribendis auctoribus usus sum in quorum relatione omnem falsitatis suspicionem procul abesse dubius non sum. Siquidem plurima quae primi libri series continet, ex verbis ejusdem Patris Anselmi collegi. Solebat enim nonnunquam, ut homo jocunditate praestantissimus, inter alia dicta sua quasi ludens, quid puer, quid juvenis, quid ante susceptum monachi habitum, quid in ipso habitu positus, quid prior, quid abbas egerit, simplici sermone referre, autumans audientes eadem qua ferebantur intentione et perfunctorie illa suscipere. Ea vero quae inter miracula in ipso libello computantur, quaedam a Baldwino, quaedam a Bosone, quaedam a Riculfo, monachis Beccensibus, quorum me Eadmerum monachum Ecclesiae Salvatoris Cantuariae inibi meminisse recordor, accepi: quibus, sicut ipsi narrabant, aut interfuere, aut in seipsis ea experti fuere, aut ab illis qui testati sunt se dum fierent praesentes fuisse, accepere. Quae autem libro secundo notantur, pene omnia aut propriis oculis intuitus sum, aut auditu aurium sensi, aut alio aliquo modo, utpote qui ejus praesentia jugiter ex quo pontificatu functus est potitus sum, per memetipsum Eadmerum addicere merui. Falsa vero scienter aliquem in sacris historiis scribere nefas esse pronuntio. Nam quoties ea vel leguntur, vel audiuntur, anima scriptoris occiditur, eo quod omnibus per ea quae falso scripsit infando ore mentitur.
 
 
-[0119C] {#pl.158.0119c}
+[119C] {#pl.158.119c}
 2 [CAP. LXVII.] Praeterea cum operi manum primo imposuissem et quae in cera dictaveram, pergamenae magna ex parte tradidissem quodam die ipse Pater Anselmus secretius me convenit, sciscitans quid dictarem, quid scriptitarem. Cui cum rem magis silentio tegere quam detegere maluissem, praecepit quatenus aut coepto desistens aliis intenderem, aut quae scribebam sibi ostenderem. Ego autem qui jam in nonnullis quae scripseram ejus ope fretus et emendatione fueram roboratus, libens parui, sperans eum insita sibi benevolentia quae corrigenda correcturum, quae aliter se habebant singula loco sibi competenti ordinaturum. Nec aut spes aut opinio mea fefellit me. Siquidem in ipso opusculo nonnulla correxit, nonnulla subvertit, quaedam mutavit, quaedam probavit. Unde cum nonnihil corde laetarer, et quod edideram tanta ac tali auctoritate suffultum forte plus aequo penes memetipsum Eadmerum gloriarer post paucos correcti operis dies vocato mihi ad se pontifex ipse praecepit quatenus quaterniones in quibus ipsum opus conjeceram, penitus destruerem: indignum profecto sese judicans cujus laudem secutura posteritas ex litterarum monimentis praetii cujusvis haberet. Quod nimirum aegre tuli. Non audens tamen ipsi praecepto funditus inobediens esse nec opus, quod multo labore compegeram, volens omnino perditum ire, notatis verbis ejus quaterniones ipsos destruxi, iis quibus scripti erant aliis quaternionibus primo inscriptis. Quod tamen factum meum inobedientiae peccato forte non caret. Aliter enim impleri praeceptum ejus ac illum intellexisse sciebam. Quapropter ab omnibus in quorum manus forte ista ceciderint, siquidem isthic quidquam quod non omnino quantum ad fatuitatem narrationis displiceat, repererint, petitum iri summopere postulo quatenus pro hoc et pro aliis peccatis meis dignentur intercedere, ne moles eorum me tantum deprimat ut ad illum cujus Vitam et actus qualicunque stilo digessi, pertingere posse non sinat. Nec enim animo elabi potest qualiter mihi responderit, cum quadam vice illum rogarem ut sicut in imis me consortem laboris habuerat, ita et in superis participem suae retributionis efficeret. Ait nempe id se quidem libenter ac laete facturum, providerem solummodo ne in hoc nimii ponderis facerem. In quo si peccatorum meorum pondus justi judicis aequitas pietate remota appenderit profecto anima mea non sursum sed in profundum abyssi praeceps ibit. Unde quemadmodum ego Eadmerus coepi, adhuc quibus possum precibus insisto quatenus quam sibi impendi desiderant, mihi secum a Deo levamen et veniam delictorum obtineant ne nimiis me peccatis oneratum quo pollicitus est pius Pater sublevare non valeat. Quod sua clementia procul avertat qui super omnia Deus vivit, dominatur et regnat. Amen.
 
 
-[158] {#pl.158.158}
+[158] {#pl.158.158.2}
 In editis duo haec posteriora Vitae S. Anselmi capitula desiderantur, quamvis ea in omnibus quae vidi codicibus manuscriptis reperiantur, et ab Eadmero in prologo ad librum de miraculis S. Anselmi laudentur. Inibi enim Eadmerus dicit se de miraculis Arnulfi comitis et Roberti monachi in calce librorum De Vita S. Anselmi egisse. [WARTHON] Habetur in margine alterius codicis isthaec nota: Eadmerus qui hunc librum II composuit, hic finem ponit. Qui vidit, testimonium perhibuit. Et praecepto Radulphi pontificis perfecit .

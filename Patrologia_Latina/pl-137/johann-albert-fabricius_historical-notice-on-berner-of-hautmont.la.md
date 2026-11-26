@@ -1,17 +1,17 @@
 ---
-id: pl.137.4754
-sigla: pl.137.historical-notice-on-berner-of-hautmont
+id: pl.137.4754.la
+work: pl.137.4754
 title: "Historical notice on Berner of Hautmont"
-work: "Historical notice on Berner of Hautmont"
 creator: "Johann Albert Fabricius"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 137"
+authority-type: father
+edition: "PL 137"
 columns: "137"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4754.xml)"
 status: current
-anchors: "sigla.reference — {#pl.137.colN}"
+anchors: "migne-column — {#pl.137.colN}"
 ---
 
 # Historical notice on Berner of Hautmont
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.137.colN}"
 **Author**: Johann Albert Fabricius  
 **Series**: PL 137  
 **Columns**: 137  
-
 [137] {#pl.137.137}
 Notitia historica
 NOTITIA HISTORICA.(Apud Fabricium, Bibliotheca med. et inf. Lat.)

@@ -1,17 +1,17 @@
 ---
-id: pl.150.7854
-sigla: pl.150.life-of-saint-medard
+id: pl.150.7854.la
+work: pl.150.7854
 title: "Life of Saint Medard"
-work: "Life of Saint Medard"
 creator: "Radbod of Tournai"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 150"
+authority-type: father
+edition: "PL 150"
 columns: "150"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7854.xml)"
 status: current
-anchors: "sigla.reference — {#pl.150.colN}"
+anchors: "migne-column — {#pl.150.colN}"
 ---
 
 # Life of Saint Medard
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.150.colN}"
 **Author**: Radbod of Tournai  
 **Series**: PL 150  
 **Columns**: 150  
-
 [150] {#pl.150.150}
 Vita S. Medardi
 VITA SANCTI MEDARDI NOVIOMENSIS ET TORNACENSIS EPISCOPI AUCTORE RADBODO.(BOLLAND. Acta sanctorum, Junii tom. II, die 8, pag. 87.)
@@ -193,5 +192,5 @@ CAPUT V. Ecclesia illi constructa. Alia miracula. Warimberti episcopi, monasteri
 39. Ibi saepe per beatissimi pontificis Medardi meritum gloriosa fiunt miracula: ibi qui fideliter precantur, grata consequuntur remedia: ibi certa vere poenitentibus non denegatur indulgentia, quam nobis quoque peccatoribus, de ejusdem tamen gratia non desperantibus, per ejusdem S. Medardi largiatur intercessionem, qui fidelibus suis aeternae felicitatis repromisit consolationem, Jesus Christus Filius Dei, qui cum Deo Patre et Spiritu sancto vivit et regnat Deus, per omnia saecula saeculorum. Amen.
 
 
-[150] {#pl.150.150}
+[150] {#pl.150.150.2}
 In Vita altera ista adduntur: « Si quando vero subulci sues ejusdem agerent in glandem, quoties furtim subducebantur, toties ad proprium revertebantur dominum. Nam nullo praeduce ad beatum virum de longinqua repedabant intereapedine » In eadem Vita dicitur « hujus consecrationis caput exstitisse B. Remigius Remorum archiepiscopus, qui B. Medardum sanctificationis perungens oleo, super gregem Christi pastorem instituit, cooperante Spiritu sancto. » Haec ibi. De aetate et anno obitus S. Remigii egimus 6 Februarii, et ostendimus vixisse saltem ad annum 530, ulterius progressuri ad Kalendas Octobris, quando ex professo de ipso agemus. Wandali, anno 407 duce Gunderico; Hunni, anno 451 duce Attila, Gallias vastarunt. Quibus Radbodus adjecit Hungaros, ut ab Hunnis distinctos, qui subsecutis saeculis idem fecerunt. Maxime propter domestica bella, quibus saepe immiscebantur pagani. S. Eleutherium ex hac vita decessisse anno 531 diximus ad illius Acta 20 Februarii. Est σφἀλμα auctoris, vel interpolatoris. Nam, S. Hormisdas mortuus est anno 523, 6 Augusti, quo colitur. Quod idem de S. Remigio dicendum videtur. In Vita altera ait, « a S. Medardo S Radegundi impositum fuisse velum, eamque sanctae professionis primitiis initiatam, et quaeque sequenda forent, quaeque evitanda, edoctam. » Quae poterunt ad hujus Vitam 13 Augusti accuratius examinari. Ibidem: « Funalia vincebant tenebras prae immensitate luminis, omnisque illa basilica multis cereorum adornata lucernis resplendebat. » In Vita per monachum Suessionensem longa paraphrasi dicuntur sanati caeci, surdi, contracti, claudi, leprosi, amentes, paralytici, energumeni. Hic in Vita altera, ut apud nos ms. habetur, apponebatur fabulosa promotio privilegii monasterii S. Medardi, quae apud Boscium est omissa. Duo haec miracula in eadem Vita sic fusius distinguuntur, ut quod de prima muliere hic dicitur, dividatur inter ambas, hoc modo: « Alio nihilominus tempore, quaedam admodum paupercula exstitit mulier, cui arida manus omni exhausta dependebat humore, ut ramale vetus. Haec enim marcida, arescente nervorum compage, tantum torpebat ad otia; imposque laboris, solo inhaerebat brachio, plenitudine viroris effeta. Cum autem relatu multorum comperisset, ad Sancti memoriam, creberrime aegrotantes concurrere, ejusdem amoris facibus accensa, ad locum toto orbe venerandum pervenit anhela. Inter promiscuas vero turmas, sacras, eadem qua advenit nocte, vigilias continuavit, et sequentem diem cum pluribus festivum in divinis exegit laudibus. Sed dum fraterna caterva sacrosancta publice missarum solemnia percoleret, ecce nervi protendi, et ex improviso acsi inanimata coepit species animari. Ventilatis namque digitorum articulis, continuo manus illi, obtentu reviruit sancti pontificis; rediensque in florem, muliebrem denuo pidicit inire laborem. Accedens ergo ad altare, cunctis intuentibus incolumen protulit manum: ibique suo satisfaciens desiderio, sospes ad propria cum ingenti remeavit laetitia. Altera item mulier tenuissimis suarum rerum facultatibus pauper, a primaevae aetatis vagitibus, eodem agebatur infortunio in annis procul dubio senilibus. Nam arefacta illius dextra, spem ei, salutem, auxilium, consilium subduxerat; et ab ipso genuinae ortu nativitatis, perplexis in vola digitis, effectum pariter ademerat laboris. Confidens autem sibi posse Sancti virtutem succurrere, quae profectum salutis aliis consueverat inferre; cum copiosa manu debilium, ad eumdem, ubi aegris frequens patebat medicina, suppliciter accessit locum. Ubi cum aliquot invigilasset diebus, in continuis piae obsecrationis persistens precibus: quod pene ex materno utero amiserat, diu optato sanctissimi confessoris Christi meruit patrocinio. Siquidem post diuturna nimiae aegritudinis tempora, aridis in momento articulis, redivivae juventutis gratia resplenduit; et cutis superducta manui, grandaevo consumptae situ, maxima pars miraculi revirescentibus exstitit nervis. Eadem insuper dextra, ita in oculis cunctorum apparuit sanissima, ac si in ea nihil periculi, in transacto tam longo vitae suae spatio, pertulerint. Tunc primum compos lanificii, muliebria feliciter exercere opera didicit; et quae prius diurnam sibi ostiatim providebat stipem, postmodum colo, fuso et filo superstitem vegetavit senectutem. Incolumis ergo effecta, in jubilos vocis collata sibi attollebat beneficia; repetensque domum, divinum, quibuscunque potuit, revelavit sacramentum.

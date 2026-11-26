@@ -1,17 +1,17 @@
 ---
-id: pl.178.5719
-sigla: pl.178.elegy
+id: pl.178.5719.la
+work: pl.178.5719
 title: "Elegy"
-work: "Elegy"
 creator: "Hilarius discipulus Abaelardi"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 178"
+authority-type: father
+edition: "PL 178"
 columns: "178–1856B"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5719.xml)"
 status: current
-anchors: "sigla.reference — {#pl.178.colN}"
+anchors: "migne-column — {#pl.178.colN}"
 ---
 
 # Elegy
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.178.colN}"
 **Author**: Hilarius discipulus Abaelardi  
 **Series**: PL 178  
 **Columns**: 178–1856B  
-
 [178] {#pl.178.178}
 Elegia
 ELEGIA Qua Hilarius, Petri Abaelardi discipulus, plangit recessum praeceptoris sui ex Paracleto

@@ -1,17 +1,17 @@
 ---
-id: pl.062.2987
-sigla: pl.62.appendix
+id: pl.062.2987.la
+work: pl.062.2987
 title: "Appendix"
-work: "Appendix"
 creator: "Jacques Basnage"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 62"
+authority-type: father
+edition: "PL 62"
 columns: "62–1200D"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2987.xml)"
 status: current
-anchors: "sigla.reference — {#pl.62.colN}"
+anchors: "migne-column — {#pl.62.colN}"
 ---
 
 # Appendix
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.62.colN}"
 **Author**: Jacques Basnage  
 **Series**: PL 62  
 **Columns**: 62–1200D  
-
 [62] {#pl.62.62}
 Appendix
 APPENDIX AD SANCTI SEVERINI VITAM SIVE OBSERVATIONES BASNAGII IN ILLIUS VITAE SCRIPTOREM.(Canis. Thesaur. monum.)

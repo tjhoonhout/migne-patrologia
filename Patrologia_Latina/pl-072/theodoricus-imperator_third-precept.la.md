@@ -1,17 +1,17 @@
 ---
-id: pl.072.8548
-sigla: pl.72.third-precept
+id: pl.072.8548.la
+work: pl.072.8548
 title: "Third Precept"
-work: "Third Precept"
 creator: "Theodoricus imperator"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 72"
+authority-type: father
+edition: "PL 72"
 columns: "72–1115C"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/8548.xml)"
 status: current
-anchors: "sigla.reference — {#pl.72.colN}"
+anchors: "migne-column — {#pl.72.colN}"
 ---
 
 # Third Precept
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.72.colN}"
 **Author**: Theodoricus imperator  
 **Series**: PL 72  
 **Columns**: 72–1115C  
-
 [72] {#pl.72.72}
 Praeceptio tertia
 THEODORICI, GOTHORUM REGIS, PRAECEPTIO TERTIA.

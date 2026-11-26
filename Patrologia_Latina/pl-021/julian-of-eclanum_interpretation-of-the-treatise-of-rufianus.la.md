@@ -1,17 +1,17 @@
 ---
-id: pl.021.6233
-sigla: pl.21.interpretation-of-the-treatise-of-rufianus
+id: pl.021.6233.la
+work: pl.021.6233
 title: "Interpretation of the treatise of Rufianus"
-work: "Interpretation of the treatise of Rufianus"
 creator: "Julian of Eclanum"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 21"
+authority-type: father
+edition: "PL 21"
 columns: "21"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6233.xml)"
 status: current
-anchors: "sigla.reference — {#pl.21.colN}"
+anchors: "migne-column — {#pl.21.colN}"
 ---
 
 # Interpretation of the treatise of Rufianus
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.21.colN}"
 **Author**: Julian of Eclanum  
 **Series**: PL 21  
 **Columns**: 21  
-
 [21] {#pl.21.21}
 Interpretatio Rufiani libelli
 RUFINIANI LIBELLI INTERPRETATIO.

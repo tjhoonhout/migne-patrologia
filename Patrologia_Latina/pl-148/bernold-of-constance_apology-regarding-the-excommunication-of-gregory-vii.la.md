@@ -1,17 +1,17 @@
 ---
-id: pl.148.3101
-sigla: pl.148.apology-regarding-the-excommunication-of-gregory-vii
+id: pl.148.3101.la
+work: pl.148.3101
 title: "Apology regarding the excommunication of Gregory VII"
-work: "Apology regarding the excommunication of Gregory VII"
 creator: "Bernold of Constance"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 148"
+authority-type: father
+edition: "PL 148"
 columns: "148"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3101.xml)"
 status: current
-anchors: "sigla.reference — {#pl.148.colN}"
+anchors: "migne-column — {#pl.148.colN}"
 ---
 
 # Apology regarding the excommunication of Gregory VII
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.148.colN}"
 **Author**: Bernold of Constance  
 **Series**: PL 148  
 **Columns**: 148  
-
 [148] {#pl.148.148}
 Apologeticus super excommunicationem Gregorii VII
 EJUSDEM BERNALDI CONSTANTIENSIS PRESBYTERI APOLOGETICUS SUPER EXCOMMUNICATIONEM GREGORII VII.
@@ -123,5 +122,5 @@ Simoniaci non admittuntur ad judicium, si probabiles personae, etiam laicorum ve
 Per multos jam annos regni Teutonici latitudo ab apostolicae sedis unitate divisa est. In quo nimirum schismate tantum periculi factum est ut, quod cum dolore dicimus, vix pauci sacerdotes aut clerici catholici in tanta terrarum latitudine reperiantur. Tot igitur filiis in hac strage jacentibus, Christianae pacis necessitas exigit ut super hos materna Ecclesiae viscera aperiantur. Patrum itaque nostrorum exemplis et scriptis instructi, qui diversis temporibus Novatianos, Donatistas, et alios haereticos in suis ordinibus susceperunt, praefati regni episcopos in schismate ordinatos, nisi aut invasores aut Simoniaci aut criminosi comprobentur, in officio episcopali suscipimus. Idipsum de clericis cujuscunque ordinis constituimus, quos vita scientiaque commendat.
 
 
-[148] {#pl.148.148}
+[148] {#pl.148.148.2}
 Vide c. 17, q. 4, c. 30. Nemini. Ubi hoc scholiolum apponitur. Epistola ex quo hoc cap. sumptum est, non exstat; aliquid tamen simile habetur epist. I ad Michaelem, imp. B. Gelasius I. De hoc vide 9, q. 3, c. 107 et 108, Cuncta. Est alioquin epist. X editionnis Romanae. Quoniam quorumlibet sententiis ligata pontificum, sedes B. Betri apostoli jus habeat resolvendi, utpote quod de omni Ecclesia fas habeat judicandi neque, etc. sic Rom. editio. Vide S. Gregor. lib. X, epist. 35. Scripsit ergo Bernaldus hanc apologiam, mortuo jam Gregorio VII. Id est, authentica declaravit, et ab apocryphis se unxit. Sequebantur haec in ms. cod., quae nec ad antecedentia nec ad subsequentia pertinent. Non omisimus tamen, ut omnia codicis bona fide repraesentaremus. Omnes istae probationes a sacris canonibus prohibentur, ut patet in decretalibus, tit. de purgatione vulgari.

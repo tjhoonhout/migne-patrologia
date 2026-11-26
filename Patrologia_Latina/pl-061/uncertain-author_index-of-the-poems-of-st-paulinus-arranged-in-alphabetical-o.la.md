@@ -1,17 +1,17 @@
 ---
-id: pl.061.1893
-sigla: pl.61.index-of-the-poems-of-st-paulinus-arranged-in-alphabetical-o
+id: pl.061.1893.la
+work: pl.061.1893
 title: "Index of the Poems of St. Paulinus arranged in alphabetical order"
-work: "Index of the Poems of St. Paulinus arranged in alphabetical order"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 61"
+authority-type: father
+edition: "PL 61"
 columns: "61–1100"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1893.xml)"
 status: current
-anchors: "sigla.reference — {#pl.61.colN}"
+anchors: "migne-column — {#pl.61.colN}"
 ---
 
 # Index of the Poems of St. Paulinus arranged in alphabetical order
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.61.colN}"
 **Author**: Uncertain author  
 **Series**: PL 61  
 **Columns**: 61–1100  
-
 [61] {#pl.61.61}
 S. Paulini poematum index iuxta ordinem litterarum digestus
 S. PAULINI POEMATUM INDEX JUXTA ORDINEM LITTERARUM DIGESTUS

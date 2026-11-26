@@ -1,17 +1,17 @@
 ---
-id: pl.166.5849
-sigla: pl.166.letters-and-privileges
+id: pl.166.5849.la
+work: pl.166.5849
 title: "Letters and privileges"
-work: "Letters and privileges"
 creator: "Honorius II"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 166"
+authority-type: father
+edition: "PL 166"
 columns: "166"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5849.xml)"
 status: current
-anchors: "sigla.reference — {#pl.166.colN}"
+anchors: "migne-column — {#pl.166.colN}"
 ---
 
 # Letters and privileges
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.166.colN}"
 **Author**: Honorius II  
 **Series**: PL 166  
 **Columns**: 166  
-
 [166] {#pl.166.166}
 Epistolae et privilegia
 HONORII II PONTIFICIS ROMANI EPISTOLAE ET PRIVILEGIA.
@@ -1267,5 +1266,5 @@ Harum rerum omnium testes per aurem attracti sunt: Fridricus advocatus, duo fili
 Datum est Laterani in palatio, anno Dominicae Incarnationis 1126, indictione III, XI Kal. Aprilis, Ottone cancellario sanctae Romanae sedis.
 
 
-[166] {#pl.166.166}
+[166] {#pl.166.166.2}
 Duplex inscriptionis clausula in pontificiis rescriptis usuvenit, nempe in perpetuum et salutem et apostolicam benedictionem: prior quidem in bullis majoris momenti, et quae in longum tempus valiturae erant: posterior vero in aliis brevioribus rescriptis, quae in praesens exsequenda. Ita Mabill. De re diplomatica, lib. VI. Substitue indictionem quartam. Qua de re Mabill. citat. lib. II, cap. 25, n. 9, scribit: « Inveniuntur quaedam bullae quarum calculus recentiorem nostrum praevertit, » ubi exempla circa hos ipsos annos affert. Ailmericus seu Emericus cardinalis saepius in bullis subscriptus reperitur, nunquam tamen cum titulo bibliothecarii, alias consueto, prout fit in praesenti bulla, Moderin, Medera dicitur, non longe a Wiesenfelda in Franconia. Signa chronologica sunt corrupta. [JAFFÉ]. Discordiae pro investituris, Virduni tempore Richardi episcopi agitatae, longam texuit historiam Laurentius de Leodio in Historia Virdunensium episcoporum, tom. II Spicilegii in-fol., p. 247 et seqq. Vide Laurentii abbatis libellum supplicem ad Adelbertum Moguntinum archiepiscopum, apostolicae sedis legatum, apud Martenium, t. 1 Anecd., col. 374. Frater legerem. Conradus electus fuerat anno 1107 Tullensis episcopus a quibusdam canonicis, dum ab aliis Riquinus de Commerceio eligeretur, qui mox utriusque partis suffragia sibi conciliavit. Conradus vero absque consecratione mansit usque ad Calixti II tempora, prout ex hac epistola discimus. Fulconem de Grassa, Guillelmi fratrem. Un privilége d' Eugène, donné en 1148, et qui se trouve Cart. de Saint-Thierry, fol. 391, ajoute ici de Puteolis. Voir l' indicat. de ce même privilége dans Morlot, n. 358. Le privilége de 1148 ajoute: . . . « Cum capella de Vosiers, cum duabus partibus decimae et tribus molendinis. » Le privilége de 1148 ajoute: . . . « Cum manso indominicato et tribus partibus totius terrae adjacentis ipsi villae. » La bulle de 1148 ajoute: « . . . de Dotheniis cum capella de Coengio; ecclesiam de Petengio. » La bulle de 1148 ajoute: de Scalnasia. En iteratam cellae S. Reginberti confirmationem S. Blasii monasterio factam. Ponendus hic est annus 1126, ubi indictio IV et annus secundus pontificatus Honorii II, 21 decemb. an. 1124 electi, currebat. Sc. in Creuzlingen; cujus collegii canonicorum regularium O. S. A. extra muros urbis Constantiae memoriae eorumdem sanctorum ecclesia dedicata est. Ecclesia S. Stephani, prima post cathedralem Constantiae. Controversia erat de cellis Clarimontis et Vangionis rivi ( Vignori ). Qua de re vide notitiam compositionis factam anno 1129 apud Perardum, p. 224, et litteras Wilenci Lingonensis episcopi, rei gestae seriem describentis ibid., p. 228. Verba pontificatus nostri, etc., manus aliena addidit. [JAFFÉ]. De conjectura additum est: pontificatus nostri v. [JAFFÉ]. Eadem verba in suos commentarios retulit Laurentius a Leodio, qui addit: « Honorius a venerabili Laurentio (abbati S. Vitoni), qui et ipse praesens aderat, requisivit: Tu pater, quid dicis de criminibus episcopo illatis? Et ille: Domine, ait, ego non vidi, sed populus clamat. Rapuit papa verbum ex ore ejus, et quia faventibus episcopo cardinalibus, et lite nihil certi sinente, nullam poterat determinare sententiam, causam ipsam discutiendam Matthaeo Albanensi episcopo, legato suo in Galliis, mandavit. » Porro quid Matthaeus in hac causa Catalauni egerit, scriptis mandavit Laurentius idem a Leodio. Ratam habuit hanc restitutionem an. 1129, indictione VII, apud Remos, in solemni unctione D. Philippi gloriosi regis, filii Ludovici. Signa chronologica sunt corrupta, nec fides bullae explorata. [JAFFÉ] Deest aliquid Vide Laurent Hochwart in Catalogo Ratispon. episcop. lib. II, cap. 22, apud Oefele Script. Rer. Boic. t. I, p. 186, 6.

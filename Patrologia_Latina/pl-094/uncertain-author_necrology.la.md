@@ -1,17 +1,17 @@
 ---
-id: pl.094.1513
-sigla: pl.94.necrology
+id: pl.094.1513.la
+work: pl.094.1513
 title: "Necrology"
-work: "Necrology"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 94"
+authority-type: father
+edition: "PL 94"
 columns: "94–1160D"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1513.xml)"
 status: current
-anchors: "sigla.reference — {#pl.94.colN}"
+anchors: "migne-column — {#pl.94.colN}"
 ---
 
 # Necrology
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.94.colN}"
 **Author**: Uncertain author  
 **Series**: PL 94  
 **Columns**: 94–1160D  
-
 [94] {#pl.94.94}
 Necrologium
 APPENDIX II. NECROLOGIUM INSERTUM VEN. BEDAE MARTYROLOGIO.Eckarht. Comm. de rebus Franciae Orient.

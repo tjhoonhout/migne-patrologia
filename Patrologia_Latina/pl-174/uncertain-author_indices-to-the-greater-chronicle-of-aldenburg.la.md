@@ -1,17 +1,17 @@
 ---
-id: pl.174.1393
-sigla: pl.174.indices-to-the-greater-chronicle-of-aldenburg
+id: pl.174.1393.la
+work: pl.174.1393
 title: "Indices to the Greater Chronicle of Aldenburg"
-work: "Indices to the Greater Chronicle of Aldenburg"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 174"
+authority-type: father
+edition: "PL 174"
 columns: "174"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1393.xml)"
 status: current
-anchors: "sigla.reference — {#pl.174.colN}"
+anchors: "migne-column — {#pl.174.colN}"
 ---
 
 # Indices to the Greater Chronicle of Aldenburg
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.174.colN}"
 **Author**: Uncertain author  
 **Series**: PL 174  
 **Columns**: 174  
-
 [174] {#pl.174.174}
 Indices in Chronicon Aldenburgense majus
 INDICES IN CHRONICON ALDENBURGENSE MAJUS
@@ -101,5 +100,5 @@ W Rogerus praep. Brugensis, 91, 93. Salisberiae comes, 71. Salvius (sanctus), 19
 Z Walterus de Formensela, 102. Walterus de Heines, 92, 94, 96. Walterus de Jabecca, 97 Walterus de Lisweg, 93. Walterus de Locres, 50. Walterus Nordaker, 106. Walterus de Vlaerdesloo. 93. Walterus de Nevela, 102. Walterus de Tenremonde, 96. Walterus subdiaconus, 104. Walterus Tornacensis, 88. Weitin de Jabecca, 101. Wenzelaus filius regis Bohemiae, 33. Werembald Werric, 91. Willelmus abbas S. Bavonis, 102. Willelmus archiep. Remorum, 65. Willelmus Brugensis decanus, 106. Willelmus Castellanus, 102. Willelmus comes Sedunensis, 42. Willelmus Cortheose comes Flandriae, 50. Willelmus de Rus, 96. Willelmus de Straten, 102. Willelmus Hollandiae comes, 33. Willelmus longa spada, 71. Willelmus Malet, 87. Willelmus Malisberensis, 17. Willelmus rex Angliae, 34. Willus, 23. Wilramnus, 93. Winethmarus, 26. Winocus (sanctus), 26, 27. Winomarus subdiaconus, 105. Zannekin (Nicolaus), 78.
 
 
-[174] {#pl.174.174}
+[174] {#pl.174.174.2}
 In these indexes, Arabic numbers refer to column numbers printed in the text in bold type.

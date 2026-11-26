@@ -1,30 +1,29 @@
 ---
-id: pl.137.8180
-sigla: pl.137.historical-notice-on-theodoric-of-metz
+id: pl.137.8180.la
+work: pl.137.8180
 title: "Historical notice on Theodoric of Metz"
-work: "Historical notice on Theodoric of Metz"
 creator: "Denis de Sainte-Marthe"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 137"
-columns: "137–0362B"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 137"
+columns: "137–362B"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/8180.xml)"
 status: current
-anchors: "sigla.reference — {#pl.137.colN}"
+anchors: "migne-column — {#pl.137.colN}"
 ---
 
 # Historical notice on Theodoric of Metz
 
 **Author**: Denis de Sainte-Marthe  
 **Series**: PL 137  
-**Columns**: 137–0362B  
-
+**Columns**: 137–362B  
 [137] {#pl.137.137}
 Notitia historica
 NOTITIA HISTORICA IN THEODERICUM.(Gall. Christ. tom. XIV.)
 Mortuo Adalberone, Bruno Coloniensis tantisper Metensem rexit Ecclesiam, unde baculum sancti Petri ad Coloniensem Ecclesiam transferri curavit. Exeunte tamen anno 964, Theodericus seu Diedericus, canonicus Alberstadiensis et praepositus Vormatiensis, proclamatus est episcopus ab imperatore Ottone I, cui sanguinis vinculo obstrictus erat, item et Brunoni archipraesuli Coloniensi ex genere materno, necnon imperatori Conrado I et comiti Eberhardo ex genere paterno. Scriptor fere aequalis de illo haec tradit: « Deodericus vir imperatorii generis, ingenii singularis, ad episcopatus cathedram communi omnium acclamatione accessit. » Litteris operam dedit in monasterio sancti Galli sub celebri Keroldo magistro. Fertur dixisse, ubi cognovit ex antiqua traditione primas nominum episcoporum Metensium litteras, metallis magis minusve pretiosis, pro uniuscujusque meritis, scriptas, tanta bona facturum ut sua argento scripta, auro adnotaretur. Sacrum diem Pentecostes exegit an. 965 Aquisgrani in comitatu Ottonis imperatoris et Brunonis archiepiscopi Coloniensis, qui paulo post in morbum lapsus, Remos voluit deportari, ubi de vita cessit, testamentum suum relinquens in manibus Theoderici Metensis et Vicfridi Virdunensis episcoporum, qui ejus funera curarunt. Astitit etiam hoc anno episcoporum conventui Coloniae habito, in quo firmata est fundatio ecclesiae collegiatae sancti Martini Leodiensis. Circa id tempus villam Vigiacum et alia quaedam restituit monasterio sancti Arnulfi. Ecclesiam monasterii de Vergavilla, nuper fundati in honorem beatae Virginis ac sanctorum apostolorum, dedicavit anno 966. Imperatorem consobrinum secutus in Italiam, illic per triennium versatus est. Hac occasione usus, multas hinc inde reliquias collegit et transferri curavit an. 970 in sancti Vincentii monasterium, quod ipse in illius urbis insula ante biennium exstruxerat, et praeclaris aedificiis exornaverat. Recepto in eodem sancti Vincentii coenobio sanctae Luciae corpore, oratorium ibidem in ejus honorem, statim aedificare coepit, dedicavitque VII Idus Augusti an. 972, cooperantibus sibi comprovincialibus episcopis, Gerardo Tullensi et Vicfrido Virdunensi. In pago Calvomontensi locum quemdam inter Mosellam et montem vicinum, qui vernacule Spinal vocatur, divino famulatui aptum reperiens, monasterium illic construxit ac reliquias sancti Goerici episcopi Metensis transtulit. Suae etiam munificentiae testimonia exhibuit monasteriis sancti Arnulfi et sancti Petri Metensis. Fautor fuit ac tutor Parthenonis de monte sancti Romarici, quo nomine subscripsit cuidam chartae Gislae, tunc temporis abbatissae. Cum multis aliis tam episcopis quam abbatibus ab Ottone II curam accepit restituendae regularis disciplinae in monasterio sancti Galli. Factus est an. 976 arbiter una cum Hildebodo Wormatiensi episcopo motae, super navigatione et usu amnis Hursillae, controversiae inter Werinherium Fuldensem et Gozbertum Hersfeldensem abbates. Jura regalia in urbem Metensem, interventu Theophaniae imperatricis, ab ipso principe accepit anno 977. Astitit anno 980 Ingelheimiensi conventui, in quo statutum est ut monasteria Stabulense et Malmundariense coadunata remanerent. Dum rex Otto adversus Graecos et Saracenos in Calabria praeliaretur an. 982, Theodericus et Theophania Augusta pugnae eventum Rossanae praestolabantur, ubi resciverunt exercitum imperialem profligatum fuisse, ipsumque imperatorem natatu salutem quaesivisse. Cui opem ferre Theodericus mox properavit. Habita sunt anno 983 Veronae comitia in quibus Otto II successorem suum renuntiavit Ottonem III, astantibus imperii magnatibus, praesertim Theoderico, qui apud principem gratia plurimum valebat, sanctioribusque ei erat a consiliis. Eodem anno imperatoris ejusdem Romae defuncti 7 Decembris funeribus interfuit. Perquam promotioni Adalberonis, in Virdunensem episcopum nuper electi, contrarius, gravem habuit controversiam cum Carolo a Francia inferioris Lotharingiae duce partibus Adalberonis addicto, ad quem epistolam scripsit acerrimam; vicissimque Gerbertus Caroli nomine atrocissimas litteras rescripsit, ut constat ex epistolis Gerberti, cujus duae aliae sunt epistolae ad Theodericum, quem vocat Diedericum. Nuncupatur Theodericus d' Homelant in litteris Ricuini Tullensis episcopi pro monasterio Spinalensi. Hillinus Trevirensis in confirmatione bonorum ejusdem loci eum nominat Theodericum de Hamolo, cognominatur etiam Sixtus. De vita migravit die 7 Septembris, anno 984, sepultusque est in monasterio sancti Vincentii quod condiderat. Cum post trecentos annos tumulus ejus reseratus fuisset, reperta, sunt ejus ornamenta pontificalia integra, ejusque ossa recondita fuerunt in capsam ligneam, quae in choro exponitur die ejus anniversarii, pro cujus celebratione eadem ornamenta in usum adhibentur.
 
 
-[0362B] {#pl.137.0362b}
+[362B] {#pl.137.362b}
 EPITAPHIUM THEODERICI. Hic Deodericus generoso sanguine natus Regum progenie, nomen habens celebre. Caesaris Ottonis tetigit quem linea carnis, Cujus consiliis jura dedit populis. Luxit enim mundo ceu sidus lumine pleno, Actibus eximiis, moribus egregiis. Unde Mettensem meruit conscendere sedem Qui rexit digno praesulis officio. Aulam hanc coelesti struxit pro munere Regi Rebus quam miris compsit et innumeris. Idibus ebdenis Septembris jam revolutis, Decessus sorte clauditur hoc silice.

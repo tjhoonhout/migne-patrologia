@@ -1,17 +1,17 @@
 ---
-id: pl.207.2465
-sigla: pl.207.ancient-acts-pertaining-to-the-letters-of-peter-of-blois
+id: pl.207.2465.la
+work: pl.207.2465
 title: "Ancient Acts Pertaining to the Letters of Peter of Blois"
-work: "Ancient Acts Pertaining to the Letters of Peter of Blois"
 creator: "Various authors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 207"
+authority-type: father
+edition: "PL 207"
 columns: "207"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2465.xml)"
 status: current
-anchors: "sigla.reference — {#pl.207.colN}"
+anchors: "migne-column — {#pl.207.colN}"
 ---
 
 # Ancient Acts Pertaining to the Letters of Peter of Blois
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.207.colN}"
 **Author**: Various authors  
 **Series**: PL 207  
 **Columns**: 207  
-
 [207] {#pl.207.207}
 Acta vetera pertinentia ad epistolas Petri Blesensis
 AD OPERA PETRI BLESENSIS APPENDIX Continens chartas quorumdam episcoporum et regum quae conferunt ad elucidationem epistolarum ejus et notarum.(Opp. Petri Blesensis curante Petro de Gussanvilla.)
@@ -510,5 +509,5 @@ XXXI. Praeterea excommunicandi sunt tam clerici quam laici, qui redditus domini 
 XXXII. Placuit ut quicunque sacerdos suspensus scienter celebraverit, cesset per annum a divino officio; si excommunicatus scienter celebraverit, mittatur Romam.
 
 
-[207] {#pl.207.207}
+[207] {#pl.207.207.2}
 Serm. in Kal. Jan. sub. med.; serm. 40, a Sirmondo edit. Haec clausula revocata fuit postea ab eodem Stephano cujus diploma ibidem habetur consequenter. Ad cujus epistolae elucidationem multum facit caput Per venerabilem, Decretal. lib. IV, tit. 17, Qui filii sint legitimi.

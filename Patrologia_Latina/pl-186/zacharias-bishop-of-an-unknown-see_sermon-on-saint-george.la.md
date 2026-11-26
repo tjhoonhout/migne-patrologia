@@ -1,17 +1,17 @@
 ---
-id: pl.186.8939
-sigla: pl.186.sermon-on-saint-george
+id: pl.186.8939.la
+work: pl.186.8939
 title: "Sermon on Saint George"
-work: "Sermon on Saint George"
 creator: "Zacharias, bishop of an unknown see"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 186"
+authority-type: father
+edition: "PL 186"
 columns: "186"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/8939.xml)"
 status: current
-anchors: "sigla.reference — {#pl.186.colN}"
+anchors: "migne-column — {#pl.186.colN}"
 ---
 
 # Sermon on Saint George
@@ -19,40 +19,39 @@ anchors: "sigla.reference — {#pl.186.colN}"
 **Author**: Zacharias, bishop of an unknown see  
 **Series**: PL 186  
 **Columns**: 186  
-
 [186] {#pl.186.186}
 Sermo de S. Georgio
 SERMO ZACHARIAE EPISCOPI DE SANCTO GEORGIO.(R. P. Bernardus PEZIUS, Thesaurus Anecdot., noviss., t. IV, p. 17, ex codice emmeramensi.)
 I. Hodierna festivitas, dilectissimi, Paschalis gloriae laetitiam geminat, et velut pretiosa gemma aurum, cui imprimitur, decore proprii splendoris illustrat. Aptum nimirum hoc potissimum tempore beato Georgio concessum est triumphare, quando transacta hiemalis inclementia turbinis Austri fomite resoluta, laeta terra alacriter parturit, et erumpentibus diversis herbarum atque arborum floribus, tanquam adolescente, ut ita loquar, aetate pubescit. Georgius siquidem Graece terrae cultor Latino sonat eloquio. Qui nimirum juxta praesagium nominis non modo suae mentis agrum spiritalis exercitii disciplinis excoluit; sed et sanctae exhortationis, et piae correptionis vomere terrena multorum corda proscidit, vitiorumque vepribus erutis fecunda in eis virtutum arbusta plantavit. Merito igitur beati hujus martyris hodie anima post cruentam furiosi principis rabiem, post carnificum feraliter saevientium immanitatem, post dilacerati corporis exquisita supplicia, post ignis ac ferri, picis et sulphuris iniqua tormenta, post verberum denique plagas, post carcerum tenebras, tanquam post hibernas furentium ventorum, niviumque procellas, oraculum hoc divinae meruit vocationis audire: « Veni, inquit, columba mea, sponsa mea, formosa mea; jam hiems transit, imber abiit, et recessit; flores apparuerunt in terra nostra, tempus putationis advenit (Cant. II, 10) . »
 
 
-[0621B] {#pl.186.0621b}
+[621B] {#pl.186.621b}
 II. Plane de militia translatus est in militiam, quia terreni tribunatus, quo fungebatur, officium, Christianae militiae professione mutavit, et ut revera strenuus miles prius omnia sua pauperibus tribuens, sarcinam terrenae facultatis abjecit, sicque liber, expeditus, ac fidei lorica praecinctus, in ipsius densi certaminis aciem fervidus Christi bellator immersit, servato scilicet ordine, ut rerum pondus ante deponeret, atque ita postmodum ad campum certaminis imperterritus prosiliret. Unde est, quod in lege praecepitur, ut homo formidolosus, et corde pavido non egrediatur ad bellum, sed « Vadat, inquit, et revertatur in terram suam, ne pavere faciat corda fratrum suorum sicut et ipse perterritus est. (Deut. XX, 8.) » Quibus nimirum verbis liquido perducemur, quia pro defensione fidei dimicare fortiter, et idonee nequeunt, qui adhuc nudari terrenis operibus pertimescunt. Tolerabiliusque est, ut domum quodammodo redeuntes ignobiliter, et imbelles vivant, quam secum et alios a triumphandi gloria per degeneris exempla timoris avertant
 
 
-[0622A] {#pl.186.0622a}
+[622A] {#pl.186.622a}
 III. Beatus vero Georgius sancti Spiritus igne succensus, et vexillo crucis inexpugnabiliter praemunitus sic cum iniquo rege congressus est, ut et iniquorum omnium principem in satellite vinceret, et ad agendum fortiter Christi militum animos incitaret. Et quidem Diocletianus tunc imperator, sicut in descripta passionis ejus reperitur historia, « cujus os, juxta Psalmistam, maledictione plenum erat, et amaritudine, et sub lingua ejus labor, et dolor, qui sedebat cum divitibus in occultis, ut interficiat innocentem, insidians quasi leo in spelunca sua (Psal. X, 7) , » primo quasi vestimentum ovis subdolus induit, et sic quadam arte versutiae, ac fucatis blandimentorum coloribus illum suadere tentavit. Sed, cum insignis athleta Christi spumantia ex antiqui serpentis ore venena contemneret, et non jam primi parentis originem, sed secundi potius in se vivere titulos demonstraret, protinus ille, tanquam sagitta de Satanae pharetra prodiens, immanem lupum, qui latebat, aperuit, et ad inferenda diversa poenarum supplicia cruenta bestia feraliter ebullivit. Glomeratis itaque carnificibus beatus Martyr extenditur, verberibusque tunditur, duris caedibus laniatur. Dehinc rota gladiis armata praefertur in medium, ut circumligatum martyris corpus tanto crudelius, quanto multiplicius perforetur. Artifex nimirum feritas nova, et exquisita poenarum invenit argumenta, et ad satiandum sui furoris rabiem philosophatur in excedenda crudelitatis humanae mensura, ignorans scilicet, quia pretiosum nitoris conspicui margaritum vivis atque supernae Hierusalem lapidibus inserendum, quanto asperioris limae scabredine, vel mallei tunsione politur, tauto praeclarius redditur.
 
 
-[0623A] {#pl.186.0623a}
+[623A] {#pl.186.623a}
 IV. Aderat plane supernus et invisibilis arbiter, qui ad suae dispensationis arbitrium et hinc manus impiorum saevire permitteret, et inde gemmam suam inviolata propriae soliditatis integritate servaret. Qui etsi martyris sui membra carnificum manibus tradidit, animam tamen inexpugnabili fidei arce subnixam, indefesso protectionis suae munimine custodivit. Nec ad hoc eos permisit attinere, quod latebat, idolum eis objiciens, quod intrinsecus apparebat, et tanquam aquae diluvii in arcam quidem undique circumfluere, nec tamen poterant intima penetrare. Dicat itaque beatus Georgius, dicat: « Nisi quia Dominus erat in nobis, cum exsurgerent homines in nos, forsitan vivos deglutissent nos: cum irasceretur furor eorum in nos, forsitan aqua absorbuisset nos (Psal. CXXIII, 2 et seq.) » Hae sunt videlicet aquae, de quibus per Psalmistam Salvator ait: « Salvum me fac, Deus, quoniam intraverunt aquae usque ad animam meam (Psal. LXVIII, 2) . » Et per Jonam: « Projecisti, inquit, me in profundum in corde maris, et flumen circumdedit me: omnes gurgites tui, et fluctus tui super me transierunt (Jon. II, 4.) » Sed his aquis, et mari juxta Scripturam Dominus terminum circumposuit, quia secundum dispensationis suae mensuram, non secundum perversitatis humanae concupiscentiam reprobos in electos suos saevire permittit. Hinc est enim, quod in mundi nascentis exordio mare Deus divisit ab arida. Quid enim per mysterium mare, nisi reprobos homines, et infideles insinuat? Qui nimirum quadam carnatis ingenii salsugine calidi, sed odiis, et simultatibus invicem inveniuntur semper amari, et velut mare diversis tentationum flatibus intumescunt, cupiditatumque carnalium procellis, ac tempestatibus quatiuntur. Quid vero arida, nisi animam designat, fontem fidei sitientem, vel ad Creatorem suum ardenti desiderio, tanquam sitibundis faucibus anhelantem? Unde et quaedam anima siti hac feliciter arida, aestuans clamat: « Sitivit anima mea ad Deum vivum: quando veniam et apparebo ante faciem Dei (Psal. XLI, 3.) » Ab arida ergo mare dividitur, quando Deus omnipotens a se sitientibus reproborum impetus reprimit, et tanquam littus marinis fluctibus objicit, dum conatibus fervescentis insaniae sui moderaminis limitem figit. Quod profecto illa Dei vox probat, qua dicit: « Quis conduxit ostiis mare, quando erumpebat quasi de vulva procedens? » (Job XXXVIII, 8) . Et paulo post: « Circumdedi illud terminis meis, et posui vectem, et ostia, et dixi: Usque huc venies, et non procedes amplius, et hic confringes tumentes fluctus tuos (ibid. 10) . »
 
 
-[0623D] {#pl.186.0623d}
+[623D] {#pl.186.623d}
 V. Enimvero recte per mare cor pravi hominis designatur, quod videlicet furore est turbidum, rixis amarum, elatione superbiae tumidum, et caligine malitiosae fraudis obscurum. Separavit ergo tunc Deus mare, et minaces fluctus ab inundatione terrae compescuit, ut terra virentes herbas, et ligna pomifera germinaret, ac deinde segetum fructus afferret. Separat etiam nunc ab electis suis reproborum turbines persequentium, et quasi furentes coercet impetus tempestatum, quos, etsi furere usque ad infligenda corporis tormenta concedit; ne tamen animas laedant, invicta eos atque pervigili brachii sui protectione custodit, quodammodo dicens mari: « Hucusque venies, et non procedes amplius, et Lic confringens tumentes fluctus tuos; » ac si patenter dicat: Usque ad inferenda corporibus tormenta relaxo; ne autem usque ad animam cumulis intumescentibus profluas, legis meae tibi littus oppono; ut dum furori fluctuum tuorum mina 1 libera relinquatur. Et quia Georgius, ut superius diximus, terrae cultor exprimitur, recte hoc allegoricae figurae mysterium eidem beatissimo martyri coaptatur. Cui scilicet, etsi hucusque ad littus carnis persecutionis fluctus efferbuit, solidissimam ejus animae terram procella tempestuosi turbinis non involvit, nec eum vorago pelagi furentis absorbuit, qui spei suae non in putris arenae subsicivio, sed in soliditate petrae, quae Christus est (I Cor. X) , fixit. Hinc est profecto, quod Veritas ait: « Qui audit verba mea, et facit ea, similabo eum viro prudenti, qui aedificavit domum suam supra firmam petram; venerunt flumina, flaverunt venti, et impegerunt in domum illam, et non cecidit; fundata enim erat supra petram (Matth. VII, 24) . » Vere insignis hic miles Christi supra petram fidei suae fundamenta constituit, qui praemii coelestis intuitu minas principum sprevit, male blandientium promissiones irrisit, carnificum tormenta contempsit, ferrum, ignes, gladios, ac diversa suppliciorum genera invictae patientiae majestate calcavit.
 
 
-[0624C] {#pl.186.0624c}
+[624C] {#pl.186.624c}
 VI. Hunc coelestis militiae bellatorem, fratres charissimi, non tantum admiremur, sed etiam imitemur; in illud coeleste praemium jam spiritus erigatur; ut, dum in ejus contemplatione cor figimus, non moveamur, utrum mundus lenocinator arrideat, an certaminum adversitatibus fremat, dicentes cum Psalmista: « Sicut tenebrae ejus, ita et lumen ejus (Psal. CXXXVIII, 12) . » Mundemus itaque nos, juxta Pauli praeceptum, ab omni inquinamento carnis et spiritus (II Cor. VII, 1) , » ut in illud beatitudinis templum, cui nunc aciem mentis intendimus, quandoque etiam ingredi mereamur. Hinc est, quod Aaron prius aqua lavatur, et sic postmodum tabernaculum sacrificaturus ingreditur. De quo nimirum bene ad Moysen divina voce praecipitur: « Tunica, inquit, vestietur, feminalibus lineis verenda celabit, accingetur zona linea, cidarim lineam imponet capiti. Haec enim vestimenta sunt sancta, quibus, cum lotus fuerit, induetur (Lev. XVI, 4) . » Quisquis enim in tabernaculo Christi, quod est Ecclesia, semetipsum Deo sacrificare contendit, necesse est ut, postquam lavacro sacri fontis abluitur, diversis etiam virtutum vestibus induatur. Sacerdotes tui induantur justitia (Psal. CXXXI, 9) ; quatenus qui in Christo per baptismum novus homo renascitur, non jam pelliceas tunicas, mortalitatis videlicet indices vestiat; sed deposito veteri homine novum induat, et in eo per mundae conversationis studium innovatus vivat.
 
 
-[0625A] {#pl.186.0625a}
+[625A] {#pl.186.625a}
 VII. Et notandum quod omnes illae vestes lineae describuntur. Linum quippe ad candorem cum labore perducitur, et virtutum vita non acquiritur sub torpore desidite, sed in laboriosae potius exercitio disciplinae. Purificati igitur, dilectissimi, per novi baptismatis sacramentum, induamus nos linea tunica, ut candor nos sanctae conversationis exornet; feminalibus verenda tegantur, ut dum honestae vitae tegmen assumitur, praeteritorum criminum ante Dei oculos turpitudo celetur. Unde David: « Beati, inquit, quorum remissae sunt iniquitates, et quorum tecta sunt peccata (Psal. XXXI, 1) . » Zona, inquit, linea constringamur, capiti quoque cidaris imponatur, ut praecincti in veritate lumbos mentis protegamur, galea salutis. Si sic nimirum et veteris peccati squalore purgati, et novae conversationis nitore conspicui digne celebramus paschale mysterium, et beatorum martyrum veraciter imitamur exemplum. Nec desperetis, frater mei, licet adhuc infirmi, licet exterioribus fortassis adhuc actibus implicati, non desperetis ad martyrum vos consortium pertinere, qui martyrum victorias recognoscitis vos ex corde diligere. Quinque certe Salfaath filiae inter fratres suos noscuntur haereditatem, Moyse constituente, sortitae (Num. XXVII) . Quinque nimirum et feminae, ut per quinarium numerum filiarum exterior occupatio; per muliebrem vero sexum infirmitas designetur. Jonatha quoque in quodam inter utrumque meditullio positus, nec cum Saul remansit in malis; nec David aequiparari potuit in bonis. Sed, quia dilecto Dei Prophetae fuit amicus, et de futuro ejus gavisus est fraterna benignitate successu; hic creditur ab ejus consortio nunc in spiritu non esse divisus, cui, dum in carne viveret, unanimiter exstitit in amore conjunctus.
 
 
-[0626A] {#pl.186.0626a}
+[626A] {#pl.186.626a}
 VIII. Nos autem, dilectissimi, qui exagitantem Saul spiritum malum, auxiliante Deo, post terga dimisimus, imo, qui Pharaonis exercitu in mari Rubro dimersum per virtutem paschalis sacramenti evasimus, pro carnis tamen infirmitate adhuc versamur in eremo, transeamus ad vitae perfectionem, ad terram scilicet lacte et melle manantem; egressi de Sodomis non in Segor diutius immoremur; sed liberati cum Lot montis verticem celeriter ascendamus, quatenus qui inter ipsa tirocinii rudimenta jam beatorum martyrum coepimus adgaudere triumphis, quandoque ad hoc etiam provehamur, ut discamus et ipsi triumphare cum sanctis; et ipse sit fortitudo nostra, dum protegit, cum factus est pretium, cum redemit, Jesus Christus Dominus nostor, qui cum Deo Patre, et Spiritu sancto vivit, et regnat in saecula saeculorum. Amen.
 
 
-[186] {#pl.186.186}
+[186] {#pl.186.186.2}
 L. anima; deest aliquid.

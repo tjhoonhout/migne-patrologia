@@ -1,17 +1,17 @@
 ---
-id: pl.189.4550
-sigla: pl.189.commentary-on-psalm-132
+id: pl.189.4550.la
+work: pl.189.4550
 title: "Commentary on Psalm 132"
-work: "Commentary on Psalm 132"
 creator: "Arnald of Bonneval"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 189"
+authority-type: father
+edition: "PL 189"
 columns: "189"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4550.xml)"
 status: current
-anchors: "sigla.reference — {#pl.189.colN}"
+anchors: "migne-column — {#pl.189.colN}"
 ---
 
 # Commentary on Psalm 132
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.189.colN}"
 **Author**: Arnald of Bonneval  
 **Series**: PL 189  
 **Columns**: 189  
-
 [189] {#pl.189.189}
 Commentarius in Psalmum CXXXII
 ERNALDI ABBATIS COMMENTARIUS IN PSALMUM CXXXII: Ecce quam bonum et quam jucundum habitare fratres in unum, etc.(GALLAND., Biblioth vet. Patr., t. XIV, pag. 487.)
@@ -155,5 +154,5 @@ X. Audita voce nuntii hujus, statim revixit spiritus meus, et quasi de gravi som
 XI. Et vidit Deus lucem quod esset bona (ibid.) , lucem visitationis suae, lucem illuminationis meae, et divisit eam a tenebris, ut jam nulla sit participatio Christi ad Belial, nulla societas lucis ad tenebras. Et hanc lucem appellavit diem, in ea qui ambulat, non offendit; et illas tenebras vocavit noctem, quoniam in ea nemo potest operari. Et sic factus est dies unus, dies primus: unus, quia binarius ille, qui primus recessit ab unitate, non pertinet ad hanc diem; primus, quia in ordine profectus poenitentialis, cum sex dies sint divinae operationis, per quas quis transit ad Sabbatum contemplationis; earum prima dies ista, quae habet vespere timoris et mane consolationis; et hac prima die, incipit homo ingredi locum illum intellectibilem, quem lucidum appellavi. Jam ne forte simplicitatem meam exponam risui eorum qui videntur sibi aliquid esse, et cum aliquid novum audierint, pro qualitate dicentis aut subsannant et detorquent, aut rumore secundo ferunt ad astra, non quia bene aut male sit dictum, sed quia a tali et tali sit editum. Noverit qui ejusmodi est quoniam loca ista quae gratia Divinitatis, ad quam et in quam per ista tenditur, vocavi intellectibilia. Idcirco non debent videri absurda aut insolenter posita, quoniam Christum Dominum invenio apud doctores ecclesiasticos quamdam beatam regionem vocari, in qua pro diversitate animorum diversa utique possit intelligi qualitas mansionum. Inde est illud Augustini: Sine omni controversia quaedam regio est beatitudinis animi, ipse Deus. Jam igitur miserante Christo locum hunc ingressus itinere unius diei, festinare cupio et velle mihi adjacet ordinate incedere per reliquas dies, usque ad Sabbatum, ubi solum et maxime datur vacare, sabbatizare, et videre quoniam suavis est Dominus, qui vivit et regnat per omnia saecula saeculorum. Amen.
 
 
-[189] {#pl.189.189}
+[189] {#pl.189.189.2}
 Ex mss. codicibus abbatiarum Longipontis et Cistercii. Ita Ernaldi temporibus.

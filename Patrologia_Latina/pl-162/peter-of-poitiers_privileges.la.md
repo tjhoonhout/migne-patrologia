@@ -1,17 +1,17 @@
 ---
-id: pl.162.7613
-sigla: pl.162.privileges
+id: pl.162.7613.la
+work: pl.162.7613
 title: "Privileges"
-work: "Privileges"
 creator: "Peter of Poitiers"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 162"
+authority-type: father
+edition: "PL 162"
 columns: "162–1094D"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7613.xml)"
 status: current
-anchors: "sigla.reference — {#pl.162.colN}"
+anchors: "migne-column — {#pl.162.colN}"
 ---
 
 # Privileges
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.162.colN}"
 **Author**: Peter of Poitiers  
 **Series**: PL 162  
 **Columns**: 162–1094D  
-
 [162] {#pl.162.162}
 Privilegia
 PETRI PICTAVIENSIS EPISCOPI PRIVILEGIA PRO ORDINE ET CONGREGATIONE FONTIS EBRALDI.

@@ -1,17 +1,17 @@
 ---
-id: pl.162.1593
-sigla: pl.162.a-second-notice-on-anselm-of-laon
+id: pl.162.1593.la
+work: pl.162.1593
 title: "A second notice on Anselm of Laon"
-work: "A second notice on Anselm of Laon"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 162"
+authority-type: father
+edition: "PL 162"
 columns: "162"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1593.xml)"
 status: current
-anchors: "sigla.reference — {#pl.162.colN}"
+anchors: "migne-column — {#pl.162.colN}"
 ---
 
 # A second notice on Anselm of Laon
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.162.colN}"
 **Author**: Uncertain author  
 **Series**: PL 162  
 **Columns**: 162  
-
 [162] {#pl.162.162}
 Notitia altera
 NOTITIA ALTERA.( Histoire littéraire de la France par des religieux bénédictins, t. X, p. 170.)
@@ -155,5 +154,5 @@ On voit à Oxford, parmi les manuscrits du collége de Sainte-Madeleine 62 , et 
 Du Cange cite un écrit sous ce titre: Anselmi Peripatelici Rhetorimachia, mss. cod. Thuan. 589. Cet Anselme peripatéticien serait-ille même que Anselme de Laon? Si ce n' est pas le même, il nous est entièrement inconnu. Si c' est le même, nous ignorons ce qui a pu lui faire donner le nom de Péripatéticien, car nous ne voyons pas qu' il se soit distingué par son zèle pour la philosophie d' Aristote.
 
 
-[162] {#pl.162.162}
+[162] {#pl.162.162.2}
 Petrus Cantor., Verb. abbrev., c. 47, p. 125. Not. in Guibert., p. 641, c. 60. Pagi, t. IV, ad an. 1117; Bul. an. 1116, p. 47; Marlot, Metrop. Rem. t. II, p. 285, 286. Marlot., ibid. Journal des savants, t. I, p. 196; Marten. t. V, ampl. Coll. p. 877. Praef. in lib. V, Chron. Rech. l. III, c. 29, p. 263. Ad an. 1089. Mab. Annal. t. III, p. 387. Angl. sac. t. II, p. 300 Prol. ad Genes. Mab. ibid. Otto Fris. De gest. Freder. l. I, c. 7. Pez, Anec. t. II, p. 514. Lib. de quatuor quaest. Philip. abb. Bonae Spei. Hist. Slav. apud Boll. 17 Maii, c. 58, p. 42, 43. Morin. De poenit. c. 22, n. 8. Lib. II, ad an. IV. Gall. Christ. t. I. Mart. Anecd. t. V, p. 897. Mab. Analec. t. III. Gall. chr. t. II. Otto Fris. De gest. Fred. l. 1, c. 46, 50; Bib. Cisterc. t. III, p. 136. Pandulphus, Hist. Mediol. apud Muratori, Rer. Italic. t. V, c. 17, p. 487. Boll. 17 Maii, p. 41, 42. Bull. t. II, p. 138; Angl. sac. t. I, p. 7 et 110; t. II, p. 209. Chron. Laud. a D. Duchesne, in not. ad Abael., p. 1163; Ant. Belotte, in cat. decan. Laud. apud Guib., p. 819. Verb. abbrev., c. 45, p. 105. Guib. l. III. De vita sua. Apud Guib. Novig., p. 528. Prolog. ad Genes. Bul. an. 1113; Otto Fris. De gest. Freder. l. I, c. 47; Guib. Nov. De vita sua, p. 449; Mab. Ann. t. III; Helm. Hist. Slav. Phil., abbé de Bonne-Espér., ep. 5, 6, 7; Mart. ampl. Coll. t. II, p. 334. Lib. III, c. 4. Pagi ad an. 1117, n. 28. Rup. l. I in Reg. S. Bened. Hic fere per totam vitam Lauduni sacras litteras docuit. MARLOT, Metrop. Rem. t. II, p. 285. Bibl. sacr. p. 610. Henr. Gand.; Sixt. Sen. Apparat. t. I, p. 86. Dissert. sur l' Hist. de Paris, t. II, p. 140. Vincent. Bellov. Specul. hist., t. III, c. 1. Apud Murat. in Vita Anastas. Hist. litt. t. V, p. 62. Commentariorum in Joannem nullus praeter hujus notitiae scriptorem meminit. [EDIT.] Sander. part. I, p. 46. Ibid. p. 94. Ibid. p. 104. Part. II, p. 17. Catal. ej. script. apud Eadm.; Theoph. Rayn. edit. Op S. Ans., Lugd. 1630; Mir. in Mantissa ad calcem auctuarii De script. eccles. T. II, p. 486. Spicil. t. II, p. 514. Edit. Op. S. Anselmi, Lugd. 1630. Gall. Chr. t. VII, p. 99. Sander Bibl. mss. Belg., part. I, p. 2, in mss. 121. Thes. anecd. t. V, p. 1570, p. 1594; Bern. Pez. Isag. in t. V, Anecd., p. 12: id. part. II. p. 52. Magister Anselmus Laudunensis in sententiis suis transitum, de uno monasterio in aliud districtius probat licere autoritate sancti Augustini dicentis: Qui de uno monasterio transit ad aliud districtius, non frangit votum, sed abundanter implet. Dat tamen idem magister consilium transire volenti, ut petat licentiam a praelato suo. Verba consilii sunt ista: Pete licentiam a praelato tuo, qui, si dare noluerit, scias eum charitatem non habere, et tu vade cum licentia Dei. His verbis magistri subjungimus, quod non solum contra charitatem facit, sed etiam contra praeceptum. Pag. 612 et suiv. Gall. chr. t. III, p. 989. Part. II, p. 171. De script. eccles. Cat. mss. Angl., part. II, n. 2197 Ib., part. III, n. 1411.

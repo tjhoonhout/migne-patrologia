@@ -1,17 +1,17 @@
 ---
-id: pl.180.8644
-sigla: pl.180.testament
+id: pl.180.8644.la
+work: pl.180.8644
 title: "Testament"
-work: "Testament"
 creator: "Ulger of Angers"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 180"
+authority-type: father
+edition: "PL 180"
 columns: "180–1655C"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/8644.xml)"
 status: current
-anchors: "sigla.reference — {#pl.180.colN}"
+anchors: "migne-column — {#pl.180.colN}"
 ---
 
 # Testament
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.180.colN}"
 **Author**: Ulger of Angers  
 **Series**: PL 180  
 **Columns**: 180–1655C  
-
 [180] {#pl.180.180}
 Testamentum
 ULGERII TESTAMENTUM( Gall. Christ. vet. t. II, p. 134.)

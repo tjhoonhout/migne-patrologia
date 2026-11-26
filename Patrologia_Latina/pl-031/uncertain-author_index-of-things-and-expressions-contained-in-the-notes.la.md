@@ -1,17 +1,17 @@
 ---
-id: pl.031.1346
-sigla: pl.31.index-of-things-and-expressions-contained-in-the-notes
+id: pl.031.1346.la
+work: pl.031.1346
 title: "Index of things and expressions contained in the notes"
-work: "Index of things and expressions contained in the notes"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 31"
+authority-type: father
+edition: "PL 31"
 columns: "31"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1346.xml)"
 status: current
-anchors: "sigla.reference — {#pl.31.colN}"
+anchors: "migne-column — {#pl.31.colN}"
 ---
 
 # Index of things and expressions contained in the notes
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.31.colN}"
 **Author**: Uncertain author  
 **Series**: PL 31  
 **Columns**: 31  
-
 [31] {#pl.31.31}
 Index rerum et locutionum quae in notis continentur
 INDEX RERUM ET LOCUTIONUM QUARUMDAM QUAE IN NOTIS CONTINENTUR.

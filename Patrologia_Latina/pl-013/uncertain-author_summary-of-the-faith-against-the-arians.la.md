@@ -1,17 +1,17 @@
 ---
-id: pl.013.829
-sigla: pl.13.summary-of-the-faith-against-the-arians
+id: pl.013.829.la
+work: pl.013.829
 title: "Summary of the Faith against the Arians"
-work: "Summary of the Faith against the Arians"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 13"
+authority-type: father
+edition: "PL 13"
 columns: "13"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/829.xml)"
 status: current
-anchors: "sigla.reference — {#pl.13.colN}"
+anchors: "migne-column — {#pl.13.colN}"
 ---
 
 # Summary of the Faith against the Arians
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.13.colN}"
 **Author**: Uncertain author  
 **Series**: PL 13  
 **Columns**: 13  
-
 [13] {#pl.13.13}
 Breviarium fidei adversus Arianos
 BREVIARIUM FIDEI ADVEBSUS ARIANOS HAERETICOS, IN QUO TRIUM DIVINARUM PERSONARUM AEQUALITAS PLURIMIS SCRIPTURAE SACRAE LOCIS ET ARGUMENTIS LIQUIDO COMPROBATUR. AUCTORE INCERTO, SED ANTIQUISSIMO.

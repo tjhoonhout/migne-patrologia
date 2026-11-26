@@ -1,17 +1,17 @@
 ---
-id: pl.143.539
-sigla: pl.143.two-sermons-to-the-clergy-of-milan
+id: pl.143.539.la
+work: pl.143.539
 title: "Two sermons to the clergy of Milan"
-work: "Two sermons to the clergy of Milan"
 creator: "Arialdus the Deacon"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 143"
+authority-type: father
+edition: "PL 143"
 columns: "143"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/539.xml)"
 status: current
-anchors: "sigla.reference — {#pl.143.colN}"
+anchors: "migne-column — {#pl.143.colN}"
 ---
 
 # Two sermons to the clergy of Milan
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.143.colN}"
 **Author**: Arialdus the Deacon  
 **Series**: PL 143  
 **Columns**: 143  
-
 [143] {#pl.143.143}
 Conciones II ad clericos Mediolanenses
 SANCTI ARIALDI CONCIONES II AD CLERICOS MEDIOLANENSES. De continentia sacerdotum.

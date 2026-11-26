@@ -1,17 +1,17 @@
 ---
-id: pl.121.6521
-sigla: pl.121.addition-to-the-life-of-st-amandus
+id: pl.121.6521.la
+work: pl.121.6521
 title: "Addition to the Life of St. Amandus"
-work: "Addition to the Life of St. Amandus"
 creator: "Jean Mabillon"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 121"
+authority-type: father
+edition: "PL 121"
 columns: "121"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6521.xml)"
 status: current
-anchors: "sigla.reference — {#pl.121.colN}"
+anchors: "migne-column — {#pl.121.colN}"
 ---
 
 # Addition to the Life of St. Amandus
@@ -19,51 +19,50 @@ anchors: "sigla.reference — {#pl.121.colN}"
 **Author**: Jean Mabillon  
 **Series**: PL 121  
 **Columns**: 121  
-
 [121] {#pl.121.121}
 Additio ad Vitam S. Amandi
 ADDITIO AD LIBELLUM VITAE SANCTI AMANDI.(Apud Mabill. Acta SS. ord. S. Bened.)
 1. Praelato libello de virtutibus Sancti edito, sciendum est quantus vir idem, et cujus honoris habitus est apud homines, licet ipse declinare honores mundi semper desideraret. Nam reges et reginae pluresque illustres viri ei venerationem et gratiam plurimum impendere studuerunt, et de facultatibus suis vivo adhuc illum in corpore manentem non modice ditaverunt; villas quoque et praedia ac proprias haereditates, cognoscentes eum esse servum Domini, fidelissima devotione ei se conferre gaudebant. Ubi ipse vir Domini Amandus sagacissima industria fidelibus viris et Christo sincere desiderantibus militare, monasterio construendo studiosissime elaborabat. Nam monasterium quod dicitur Blandinium, in Castro Gandavo situm, 1 aliudque quod vocatur Marcianas, necnon et illud cui ipse sanctus vir Lotosa nomen imposuit; seu Rotnace, quod est praefato pene contiguum; cellulamque quae nuncupatur Barisiacus 2 , quem locum cum adjacentibus sibi appendiciis Hildericus rex 3 et Himnechildis regina visi sunt condonasse: cuncta haec ab ipso Dei viro aedificata fuisse pene omnibus notum est, in quibus loci Fratribus vel monachis sub regulari norma constitutis, superpositisque abbatibus et omnibus bene ordinatis, ad postremum Helnone coenobio aedificato, ipse ibidem cum suis usque ad sanctissimi obitus diem Christo feliciter militavit.
 
 
-[0969A] {#pl.121.0969a}
+[969A] {#pl.121.969a}
 Ergo et apud Martinum sanctissimum ac beatissimum papam sanctae et apostolicae sedis urbis Romae, qui septuagesimus quintus post Petrum apostolum Romanam rexit Ecclesiam, plurimam familiaritatis ac reverentiae gratiam obtinuit. Cui etiam praefatus apostolicus inter caetera tantae dilectionis digna exenia, direxit volumen synodalium decretorum quae ipse edidit, utpote pastor vigilantissimus, custodiens cum summa sollicitudine in nocte hujus saeculi vigilias supra gregem Dominicum sibi creditum adversus lupos ac praedatores Ecclesiae haereticos Cyrum Alexandrinum episcopum, Sergium Constantinopolitanum episcopum, Pyrrhum, Paulumque patriarcham, successores ipsius, concurrentes sibi vicissim in hoc certamen, unam operationem in Christo Domino nostro Deo divinitatis et humanitatis profiteri audentes: cum orthodoxa fides Ecclesiae catholicae pio sensu confiteatur duas in Christo convenientes naturas et operationes. Operatur itaque utraque forma divina atque humana in una Salvatoris nostri persona cum alterius communione quod proprium est, Verbo quidem operante quod Verbi est, carne autem exsequente quod carnis est; et unum horum coruscat miraculis, aliud autem succumbit injuriis: ut sit proprietas divinae naturae Christi, divinitus eum velle et operari divina; proprietas vero humanae naturae, humana velle et operari humane, ut approbetur in una quidem persona, sed in duabus naturis Deus et homo naturaliter esse. Quam columnam orthodoxae fidei sancta synodus Chalcedonensis statuit, universorumque chorus Patrum catholicorum confirmavit.
 
 
-[0969C] {#pl.121.0969c}
+[969C] {#pl.121.969c}
 In destructionem itaque suprascriptae haereseos atque expugnationem superbiae contra scientiam Dei se elevantis, seu et confirmationem dogmatum divinorum, supra nominatus Martinus pietatis advocatus, sicut in Gestis pontificalibus legitur, misit et congregavit in urbe Roma episcopos centum et quinque, et fecit. synodum secundum instituta Patrum orthodoxorum juxta episcopium Lateranense, residentibus episcopis, presbyteris astantibus diaconibus ac clero universo: et condemnaverunt Cyrum, Alexandrinum episcopum, et Sergium, Constantinopolitanum episcopum, Pyrrhum etiam successorem ejus, Paulum quoque ejusdem urbis patriarcham, qui, inflati superbiae spiritu, adversus recta sanctae Dei Ecclesiae dogmata audacter praesumpserunt paternis definitionibus contraire, atque novitatis commentum contra immaculatam fidem conati sunt innectere. Quippe quoniam ipsam excludere properantes, haereticorum dogmatum contra catholicam Dei Ecclesiam confusionem concinnaverunt, anathematis ultione percussi sunt.
 
 
-[0970A] {#pl.121.0970a}
+[970A] {#pl.121.970a}
 Praeterea Martinus papa beatissimus faciens exemplaria praedicti voluminis synodalis, per omnes tractus Orientis et Occidentis direxit, eaque per manus orthodoxorum fidelium disseminavit. Cujus etiam exemplar in papyreis schedis editum Patri nostro sibi dilectissimo pontifici direxit Amando, quatenus ipsius industriosa sollicitudine ejusdem sacrosanctae et intemeratae fidei promulgationes Galliarum ecclesiis vulgarentur. In hujus insuper fine voluminis, quod uno quidem corpore, sed quinque incisionibus librorum divisum est, saepedictus Martinus episcopus sanctae sedis apostolicae etiam specialem epistolam viro Dei transmisit Amando, per quam decreta synodalia, suamque erga ipsum benignam dilectionem satis abundeque monstravit, ac ne afflictionum angoribus coarctatus a pio mentis proposito recederet admonuit, et sermonibus insuper exhortatoriis ad tolerantiam tribulationum quibus a contrariis divinae religioni presbyteris seu diaconibus, aliisque sacerdotalis officii ministris gravabatur, animare studuit. Pro quorum postea augescentibus in deterius sceleratorum actuum incorrigibilibus excessibus (sicut librum vitae ejus legentibus liquet) etiam cathedram episcopii sibi commissi deseruit, pulveremque pedum suorum super contemptores suae praedicationis juxta evangelicum Domini praeceptum in testimonium illis excutiens, ad loca alia demigravit. Praeterea etiam jam dictus apostolicus ejusdem Patris curae Sigebertum Dagoberti filium, regem videlicet Francorum commendare studuit, qui olim adhuc infans, necdum adhuc quadragenarium dierum excedens numerum, dum a B. Amando benediceretur, Amen dulce quod necdum corporis usu didicerat, pro tanti paedagogi merito declarando, clara voce post sacrae finem orationis pronuntiavit. Ut vero praedictae locutionis nostrae assertio deterso dubietatis nubilo confirmetur, praefatam epistolam ejusdem papae ad B. Amandum directam huic nostro sermoni subjungere placuit, cujus iste modus est:
 
 
-[0970C] {#pl.121.0970c}
+[970C] {#pl.121.970c}
 « Dilectissimo fratri AMANDO MARTINUS.
 « Fraternitatis tuae, » etc. ( Vide hanc epistolam inter Opera S. Martini papae I, Patrol. tom. LXXXVII, col. 135.)
 
 ### TITULUS DE OBITU BEATI AMANDI CONFESSORIS.
 
 
-[0970D] {#pl.121.0970d}
+[970D] {#pl.121.970d}
 TITULUS DE OBITU BEATI AMANDI CONFESSORIS.
 Anno incarnationis Domini nostri Jesu Christi sexcentesimo sexagesimo primo 4 , indictione quarta, epacta quinta decima, concurrente quarto, termino duodecimo Kalendas Aprilis, Pascha quinto Kalendarum Aprilium, luna vicesima prima, octavo Idus Februarii, die Dominica, luna prima, obiit S. Amandus annorum circiter nonaginta.
 
 ### ARGUMENTUM QUO TEMPORE BEATUS CONFESSOR AMANDUS VEL NATUS VEL DEFUNCTUS SIT.
 
 
-[0971A] {#pl.121.0971a}
+[971A] {#pl.121.971a}
 ARGUMENTUM QUO TEMPORE BEATUS CONFESSOR AMANDUS VEL NATUS VEL DEFUNCTUS SIT.
 De tempore nativitatis et cursu vitae atque obitu beati pontificis Christi Amandi, aliqua lectioni inserere ob plenam cognitionem legentium necessarium duximus: qui sicut probabili argumento historiis ac chronicis sibi concinentibus investigavimus, anno ab Incarnatione Domini nostri Jesu Christi quinquagentesimo septuagesimo primo, Nonis Maii mensis, in provincia Aquitaniorum, et pago praefatae regionis vocabulo Herbatilico, ex patre Sereno, genitrice Amantia; nativitatis initium habuit, anno scilicet septimo quo Justiniani successor Justinus minor, cum Sophia conjuge jure publico arcem imperii tenebat, quo videlicet tempore Joannes pontifex Romanae Ecclesiae in ordine pontificum sexagesimus tertius cathedram ejusdem urbis anno sui praesulatus octavo strenue gubernabat. Computantur autem ab anno nativitatis praefati viri Dei Amandi usque ad obitum ipsius pontifices Romanae sedis sexdecim, a Joanne scilicet incipientes numerari, cujus octavo anno pontificatus natus est, hoc modo: primus idem Joannes, secundus Benedictus, tertius Pelagius, quartus mirabilis doctor Ecclesiae Gregorius, in cujus ordinationis initio vir Dei Amandus vicesimum secundum aetatis agebat annum, in obitu vero ipsius prope trigesimum quintum, qui erat annus a nativitate Domini sexcentesimus quintus, regni autem Phocae Caesaris annus secundus, sicut Beda Venerabilis presbyter in chronicis suis refert. Et ut coeptum persequar calculum, successor Gregorii pontificis quintus Sabinianus, sextus Bonifacius, septimus alter Bonifacius, octavus Deusdedit, nonus Bonifacius, decimus Honorius, undecimus Severinus, duodecimus Joannes, tertius decimus Theodorus, quartus decimus Martinus, B. Amando familiarissimus, quintus decimus Eugenius, sextus decimus Vitalianus, cujus tertio anno pontificatus B. Amandus est defunctus, octavo Idus mensis Februarii: atque ita computati ab anno Incarnationis Dominicae quingentesimus septuagesimus primus, qui erat annus octavus praesulatus Joannis papae, usque ad annum Domini sexcentesimum sexagesimum primum, qui erat annus episcopatus Vitaliani papae tertius 5 , quo S. Amandus obiit, inveniuntur anni vitae praefati patroni nonaginta, quibus praesentis vitae munus explevit.
 
 
-[0971D] {#pl.121.0971d}
+[971D] {#pl.121.971d}
 Simili etiam modo si reipublicae imperatores revolvas, septem in tempore vitae praefati Patris Amandi regio officio functos invenies hoc ordine: primum Justiniani successorem Justinum juniorem, cujus septimo anno regni natus est; secundum Tiberium, tertium Mauricium, quartum Phocam, cujus secundo anno imperii, ut jam diximus, qui erat annus Domini sexcentesimus quintus, Gregorius papa obiit, post quem B. Amandus, vixit annis quinquaginta sex; quintum Romani imperii principem Heraclium, sextum Constantinum 6 , septimum ejusdem nominis Constantinum, cujus anno regni vigesimo tertio 7 , qui erat annus Dominicae Incarnationis sexcentesimus sexagesimus primus ultimum praesentis aevi tempus saepe dictus Pater explevit.
 
 
-[0972A] {#pl.121.0972a}
+[972A] {#pl.121.972a}
 Quod si et principes regni Francorum qui tempore vitae ejus jus regium tenuerunt, aliquis quaerere voluerit (quanquam id non facile propter historiarum semiplenam indaginem videatur fieri posse), diligentius animi vivacitate perspiciens, reperiet tempore vitae ejus hos apud Francos honore functos regio hoc ordine: primum Chilpericum, secundum Lotharium, tertium Dagobertum, quartum Sigebertum, ejusque fratrem Lodoveum quintum, cujus filii fuerunt hi, Lotharius, Hildericus, ac Theodoricus: sed Lothario in juventute mortuo, ac deinde Hilderico a Francorum primatibus interfecto, regalem, quam nuper tonsoratus amiserat, Theodoricus recepit dignitatem: ad cujus usque tempora beatum vixisse Amandum chartarum instrumentis quae apud nos hactenus habentur docemur. Quibus etiam diebus Ebroinus majordomus nefandas regno Francorum fraudes inferebat calamitates, augens de die in diem usque ad seram scelerata piacula mortem; qui regibus cum omni populo perturbatis ad ultimum omnium malorum suorum cumulum B. Leodegarium diversis tormentorum poenis excruciatum Christi martyrem fecit. Si quis vero hunc sermonem ab exiguitate ingenioli nostri depromptum quasi minus idoneum ac veritate suffultum probabili argumento investigare voluerit, hunc monemus, ut primo annum obitus praefati confessoris Christi Amandi, qui fuit a nativitate Domini sexcentesimus sexagesimus primus diligenter memoriae figat, quia in eo, sicut priores nostri nobis non solum in libris, sed etiam lapidibus ne obliterari posset scriptum reliquerunt, ab hoc mundo ad Dominum transiit. Unde hoc numero quasi fundamento in animo stabiliter collocato, ab ipso demum ad superiora calculando nonaginta annorum quibus vixit numerum computet, et sic ad quingentesimum septuagesimum primum nativitatis Dominicae annum quo natus est saepe dictus Pater gradatim perveniet. His igitur duobus calculis, uno ortus, et altero obitus diligenter animo commendatis, adhibeat sibi historias regum qui eo tempore jus regium tenuerunt, insuper et chronicas veneralium Patrum, necnon et librum de Pontificibus apostolicae sedis editum: eosque quasi ante et retro oculatus hinc et inde sensus vivacitate circumspiciat, atque qui apostolici, quive imperatores vel principes B. Amando in corpore adhuc vivente fuerint solerter consideret. Etsi post nullam laboris operam rei veritatem invenire quiverit, nequaquam haec nostra dicta qualiacunque sunt, ut opinor, reprobabit.
 
 
-[121] {#pl.121.121}
+[121] {#pl.121.121.2}
 Praeter monasterium Blandinium S. Amandus in castro Gandavo construxit coenobium Gandam appellatum, postea S. Bavonis dictum. De Marcianensi in Actis S. Rictrudis, de Lutofano in Hannonia et Rotnascensi in Bracbanto constitutis, quae nunc sunt collegia canonicorum, legendus Baldericus episc. in Chron. Camerac. et Atreb. lib. II, cap. 43 et seq. His insuper S. Amandi consilio et instinctu S. Vincentius seu Madelgarius Sogniense in Bracbanto ad fluvium Sennam; S. Gertrudis Nivialense itidem in Brabantia; S. Gistenus Cellense in Hannonia, nunc conditoris sui nomine decoratum; S. Waldetrudis Castrilocense; S. Vicentius ejus maritus Altimontense; S. Aldegundis Melbodiense, et alii alia monasteria condiderunt, ut in propriis eorum Actis legitur. In vico Barisiaco, Barysy, dioecesis Laudunensis ab oppidis Cociaco et Calneio ac fluvio Oesia una fere leuca disparato exstat etiam nunc prioratus abbatiae Elnonensi seu S. Amandi attributus: cui Andreas S. Amandi discipulus, postea Elnonensis abbas, ab ipso Amando primus praefectus est. Quis sit Hildericus iste et Himnechildis regina lis est inter eruditos. Henschenius in Comment. in Vitam S. Amandi, num. 10 et alibi, censet Childericum istum esse Sigiberti filium, qui cum Himnechilde matre post Sigiberti obitum Austrasios rexerit. Alii Childericum esse volunt Chlodovei secundi filium: et Himnechildis loco reponendam esse vel Balthildem matrem vel Blidechildem Childerici ipsius uxorem. Hic calculus, quantumvis studiose ab auctore indagatus, stare haud quaquam potest. Cum enim ex Baudemundo ( vide Patrologiam ad an. 679), et ex ipso Milone infra, Amandus ad Theodorici principatum pervenerit, supervixeritque Childerico haud ante annum 613 interfecto, omnino Amandi obitus ultra istum annum producendus est. Sic igitur Amandi aetas componenda. Mortuus est Amandus regnante post Childericum Theodorico, ex dictis, et quidem die Dominica in diem sextum Februarii littera B praeditum incidente, ut praelaudati auctores scribunt. Toto Theodorici regis principatu dies Dominica in sextum Februarii incidit annis duntaxat 679 et 690. Posterior annus Amandi obitum serius differt: proinde retinendus posterior, quemadmodum Carolus Le Cointe recte statuit. Vitaliani pontificatus initium illigat auctor anno 658. Baronius vero anno 655. Heraclonam Constantini filium, Constantini alterius seu Constantis fratrem omittit. Ergo Constantinus ex mente auctoris anno Christi 639 regnum iniit. Cui calculo favet Fredegarius in Chron. cap. 81, qui Heraclona ob regni brevitatem similiter expuncto, Constantinum Constanti locum dedisse anno regni Chlodovei junioris secundo affirmat: tametsi Baronius Constantis principatum ab anno 641 orditur.

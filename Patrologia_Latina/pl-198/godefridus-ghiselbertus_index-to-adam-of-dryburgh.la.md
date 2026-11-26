@@ -1,17 +1,17 @@
 ---
-id: pl.198.5160
-sigla: pl.198.index-to-adam-of-dryburgh
+id: pl.198.5160.la
+work: pl.198.5160
 title: "Index to Adam of Dryburgh"
-work: "Index to Adam of Dryburgh"
 creator: "Godefridus Ghiselbertus"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 198"
+authority-type: father
+edition: "PL 198"
 columns: "198"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5160.xml)"
 status: current
-anchors: "sigla.reference — {#pl.198.colN}"
+anchors: "migne-column — {#pl.198.colN}"
 ---
 
 # Index to Adam of Dryburgh
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.198.colN}"
 **Author**: Godefridus Ghiselbertus  
 **Series**: PL 198  
 **Columns**: 198  
-
 [198] {#pl.198.198}
 Index in Adamum Scotum
 INDEX IN ADAMUM SCOTUM. Revocatur lector ad numerales notas crassiori charactere textui insertas

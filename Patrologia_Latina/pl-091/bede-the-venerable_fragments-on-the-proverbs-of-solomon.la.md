@@ -1,17 +1,17 @@
 ---
-id: pl.091.3027
-sigla: pl.91.fragments-on-the-proverbs-of-solomon
+id: pl.091.3027.la
+work: pl.091.3027
 title: "Fragments on the Proverbs of Solomon"
-work: "Fragments on the Proverbs of Solomon"
 creator: "Bede the Venerable"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 91"
+authority-type: father
+edition: "PL 91"
 columns: "91–1066B"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3027.xml)"
 status: current
-anchors: "sigla.reference — {#pl.91.colN}"
+anchors: "migne-column — {#pl.91.colN}"
 ---
 
 # Fragments on the Proverbs of Solomon
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.91.colN}"
 **Author**: Bede the Venerable  
 **Series**: PL 91  
 **Columns**: 91–1066B  
-
 [91] {#pl.91.91}
 Fragmenta in Proverbia Salomonis
 IN PROVERBIA SALOMONIS, ALLEGORICAE INTERPRETATIONIS FRAGMENTA, IN ANTIQUO CODICE REPERTA.

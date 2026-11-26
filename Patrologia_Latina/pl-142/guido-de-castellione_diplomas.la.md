@@ -1,17 +1,17 @@
 ---
-id: pl.142.5385
-sigla: pl.142.diplomas
+id: pl.142.5385.la
+work: pl.142.5385
 title: "Diplomas"
-work: "Diplomas"
 creator: "Guido de Castellione"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 142"
+authority-type: father
+edition: "PL 142"
 columns: "142"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5385.xml)"
 status: current
-anchors: "sigla.reference — {#pl.142.colN}"
+anchors: "migne-column — {#pl.142.colN}"
 ---
 
 # Diplomas
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.142.colN}"
 **Author**: Guido de Castellione  
 **Series**: PL 142  
 **Columns**: 142  
-
 [142] {#pl.142.142}
 Diplomata
 GUIDONIS DIPLOMATA.
@@ -116,5 +115,5 @@ Laicorum vero signum Manassae comitis. Signum Rogeri comitis. Signum Rainoldi Su
 Acta est haec Remis, in ecclesia Sanctae Mariae, anno incarnationis Domini 1053, indict. VI, regnante Henrico rege Francorum anno XXIV, archiepiscopatus autem Widonis an. XX. Odalricus cancellarius scripsit.
 
 
-[142] {#pl.142.142}
+[142] {#pl.142.142.2}
 Impersonaliter tenendum concedit, hoc est sine persona quae vere titularis succedat, et sic forsan altare cum onere datur. An. 2 regni Henrici, numerando a die coronationis ejusdem. Altaria monasteriis primum sub vicaria personarum constitutione tribuebantur, ut Wido hic Remigianis dat Crusciniacum: postea vero ab episcopis libera ab omni personatu data sunt in gratiam religiosorum, ut patet ex charta Elinandi Laudun. episcopi in Historia Dionysii fol. 463. Item ex altari de S. Thoma per Manassem archiep. ann. 1096 concessa. « Altare, inquit, beati Thomae S. Remigio contradidi, et ut ibidem fratres Deo militantes aggregentur, absque persona tenendum concessi. » In sigillo praestat effigies archiepiscopi media parte corporis cum hac inscriptione: [SICILLUM WIDONIS ARCHIEPISCOPI REMENSIS.]

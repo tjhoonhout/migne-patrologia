@@ -1,17 +1,17 @@
 ---
-id: pg.064.1586
-sigla: pg.64.brief-judgment-on-chrysostom-the-orator-fr-matt-i-de-chrysos
+id: pg.064.1586.grc
+work: pg.064.1586
 title: "Brief Judgment on Chrysostom the Orator (Fr. Matt i de Chrysostomo Oratore breve Judicium)"
-work: "Brief Judgment on Chrysostom the Orator (Fr. Matt i de Chrysostomo Oratore breve Judicium)"
 creator: "John Chrysostom"
 language: grc
 original-language: yes
-authority-type: patristic
-volume: "PG 64"
+authority-type: father
+edition: "PG 64"
 columns: "115–207"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Graeca (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pg/1586.xml)"
 status: current
-anchors: "sigla.reference — {#pg.64.colN}"
+anchors: "migne-column — {#pg.64.colN}"
 ---
 
 # Brief Judgment on Chrysostom the Orator (Fr. Matt i de Chrysostomo Oratore breve Judicium)
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pg.64.colN}"
 **Author**: John Chrysostom  
 **Series**: PG 64  
 **Columns**: 115–207  
-
 [115] {#pg.64.115}
 
 

@@ -1,17 +1,17 @@
 ---
-id: pl.124.6020
-sigla: pl.124.canons
+id: pl.124.6020.la
+work: pl.124.6020
 title: "Canons"
-work: "Canons"
 creator: "Isaac of Langres"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 124"
+authority-type: father
+edition: "PL 124"
 columns: "124"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6020.xml)"
 status: current
-anchors: "sigla.reference — {#pl.124.colN}"
+anchors: "migne-column — {#pl.124.colN}"
 ---
 
 # Canons
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.124.colN}"
 **Author**: Isaac of Langres  
 **Series**: PL 124  
 **Columns**: 124  
-
 [124] {#pl.124.124}
 Canones
 ISAACI EPISCOPI LINGONENSIS CANONES.(Apud Sirmond., concil. general. tom. VIII, col. 598.)
@@ -1029,5 +1028,5 @@ CAP. XXXIII. Qualiter haec statuta servanda sint: et de his qui haec contempseri
 Has omnes constitutiones ecclesiasticas, quas summatim breviterque perstrinximus, sicut plenius in canonibus continetur, manere perenni stabilitate sancimus. Si quis ergo clericus, aut laicus, harum sanctionum inobediens esse voluerit, si clericus fuerit, excommunicationi subjaceat; si vero laicus, et honestioris loci persona, medietatem facultatum suarum amittat fisci viribus profuturam: si vere minoris loci persona est, amissione rerum suarum multatus in exsilio deputetur.
 
 
-[124] {#pl.124.124}
+[124] {#pl.124.124.2}
 Titulus in veteri codice nullus est. Eum indidimus quem suggerebat Chronicum sancti Benigni, ubi huius operis fit mentio his verbis: Composuit idem B. Isaac episcopus librum qui dicitur Canones Isaac, eoque ex libris canonum utiliora quaeque eligendo in unum volumen coarctavit. Excerpsit autem ex libris Capitularis, ut vocat, praecipue vero ex tribus libris posterioribus, quos Benedictus Levita ad Ansegisi abbatis collectionem adjecit. Et quanquam quae in his libris continentur, omnia, ut idem Benedictus sub finem libri VII tradit, per sedis apostolicae legatos fuerant confirmata, constat tamen, ad Bonifacium et Zachariam non omnia, quod innuere sequens praefatio videtur, sed ea tantum pertinere, quae initio libri V descripta sunt. [SIRMOND.]

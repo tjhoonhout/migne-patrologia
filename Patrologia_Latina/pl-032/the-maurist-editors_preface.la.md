@@ -1,17 +1,17 @@
 ---
-id: pl.032.6976
-sigla: pl.32.preface
+id: pl.032.6976.la
+work: pl.032.6976
 title: "Preface"
-work: "Preface"
 creator: "The Maurist Editors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 32"
+authority-type: father
+edition: "PL 32"
 columns: "32"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6976.xml)"
 status: current
-anchors: "sigla.reference — {#pl.32.colN}"
+anchors: "migne-column — {#pl.32.colN}"
 ---
 
 # Preface
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.32.colN}"
 **Author**: The Maurist Editors  
 **Series**: PL 32  
 **Columns**: 32  
-
 [32] {#pl.32.32}
 Praefatio
 IN PRIMUM TOMUM Praefatio.
@@ -29,9 +28,9 @@ Neque vero propterea strictim, ut pluribus in mentem venire solet, praetereunda,
 Jamvero qui Augustinianae doctrinae animum assuefacere, ejusque praeceptis et institutis penitus imbuere voluerit, per eosdem necesse est ut proficiat gradus, et ad absolutam illius perfectionem pedetentim assurgat. Non pigeat eamdem incedere viam, quam tenuit Augustinus, vir tantus. Eo invitat aut argumenti dignitas, aut modus tractandi res, ubique summo et plane christiano homine dignus: ubique quid discas, aut quomodo discas invenies. Sane in his de quibus agimus libris graves passim occurrunt sententiae, studiosis instituendis perutiles, quarum vel una cuivis fuerit pro integri libri compendio. Accedit quod in iis, quae juvenes scribimus, pinguior incedat oratio, ac plenior eloquentiae succo; plusque habeat vivacioris ingenii, quam ea quae torpente jam aetate meditamur. Id experimento constat in primis hisce libris, quos Rhetoricae praeceptis perfecte imbutus elimavit Augustinus ante pauloque post baptismum suum. Habent ergo plurimum momenti haec opera, sive ingenium et eloquentiam, sive doctrinam ac pietatem spectes. Quod de omnibus dicimus, id de eo quod de Libero arbitrio inscripsit Augustinus, expertus est Odo, postea episcopus Cameracensis, qui dum forte fortuna a quodam clerico hunc librum coemisset, in scrinii angulum projecit, utpote qui adhuc mundanae sapientiae deditus, magis delectabatur lectione Platonis, quam Augustini. Cum vero post duos ferme menses Boetium de Consolatione Philosophiae discipulis praelegens, ad quartum librum, in quo de libero arbitrio disserit, pervenisset; recordatus empti libri, vocato ministro suo jussit eum sibi deferri. Lectis duabus tribusve paginis, convocatis scholaribus suis, Vere, inquit, hactenus ignoravi Augustinum tantae tamque delectabilis fuisse facundiae. Perlegendo tertium librum, in virum alterum mutatus, scholas paulatim deserit, ecclesiam frequentat, ac demum saeculo nuntium remittit. Haec ex Herimanno Tornacensi monacho discimus 2 . Idem expertus fuerat Paulinus (Epist. 25, n. 1) jam a nobis laudatus, qui easdem Augustini contra Manichaeorum haeresim scriptiones primas, et de scholasticis facultatibus affluentes, et de coelestibus favis dulces, ut animae suae medicas, et altrices avidissime lectitare solebat. Hos igitur libros, inquit, lectioni habeo, in his me oblecto, de his cibum capio, non illum qui perit, sed qui operatur vitae aeternae substantiam. Tum in Augustini laudem exclamat: O vere sal terrae, quo praecordia nostra, ne possint saeculi vanescere errore, condiuntur, etc.
 
 
-[0581] {#pl.32.0581}
+[581] {#pl.32.581}
 Caeterum quantum operae in emendando hocce tomo posuerimus, nihil interest explicare per partes. Admonitiones in opusculorum fronte praefiximus, atque argumentum cujusque libri ascripsimus initio. Capitulationum lemmata saepius inconcinna mutavimus passim, earumdemque numericas notas marginibus affixas, ne receptis citationibus confusio gigneretur, retinuimus, mutatis tamen interdum et multiplicatis sectionibus, quas in numeros etiam distinguere visum est, ut facilior esset Augustini lectio. Notulas in margine inferiori apposuimus, ubi insigniorum correctionum rationem reddidimus. Comparavimus rerum Scripturaeque Indicem 3 in hujus tomi opuscula, studiosis nonnihil utilitatis, uti speramus, allaturum. Alia praestitimus demum, quae superius in praefatione generali abunde explicantur.
 
 
-[32] {#pl.32.32}
+[32] {#pl.32.32.2}
 Hic incipit tomus primus Benedictinae editionis, praeposita solum epistola dedicatoria. [M.] Herim. in Narrat. Restaurationis Abb. S. Mart. Tornac., n. 4, Spicileg. tom. 12. Patrum Maurinorum rationem non omnino sequi nobis visum est. Inutilis enim est index analyticus particularis cuique tomo suffixus, cum indice generali claudendum sit totum opus; saltem multo magis proderit indicem rerum, prout in quolibet volumine veniunt, ad fidem uniuscujusque posuisse. Quod in Benedictina editione a multis, nec immerito, desideratur. [M.]

@@ -1,17 +1,17 @@
 ---
-id: pl.053.3521
-sigla: pl.53.notice-on-leo-of-bourges
+id: pl.053.3521.la
+work: pl.053.3521
 title: "Notice on Leo of Bourges"
-work: "Notice on Leo of Bourges"
 creator: "William Cave"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 53"
+authority-type: father
+edition: "PL 53"
 columns: "53–1013A"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3521.xml)"
 status: current
-anchors: "sigla.reference — {#pl.53.colN}"
+anchors: "migne-column — {#pl.53.colN}"
 ---
 
 # Notice on Leo of Bourges
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.53.colN}"
 **Author**: William Cave  
 **Series**: PL 53  
 **Columns**: 53–1013A  
-
 [53] {#pl.53.53}
 Notitia
 NOTITIA EX CAVE.

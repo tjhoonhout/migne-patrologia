@@ -1,17 +1,17 @@
 ---
-id: pl.146.8202
-sigla: pl.146.historical-notice-on-hugh-i-of-troyes
+id: pl.146.8202.la
+work: pl.146.8202
 title: "Historical notice on Hugh I of Troyes"
-work: "Historical notice on Hugh I of Troyes"
 creator: "Denis de Sainte-Marthe"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 146"
+authority-type: father
+edition: "PL 146"
 columns: "146"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/8202.xml)"
 status: current
-anchors: "sigla.reference — {#pl.146.colN}"
+anchors: "migne-column — {#pl.146.colN}"
 ---
 
 # Historical notice on Hugh I of Troyes
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.146.colN}"
 **Author**: Denis de Sainte-Marthe  
 **Series**: PL 146  
 **Columns**: 146  
-
 [146] {#pl.146.146}
 Notitia historica
 NOTITIA HISTORICA.( Gallia Christiana, novae editionis tom. VIII.)

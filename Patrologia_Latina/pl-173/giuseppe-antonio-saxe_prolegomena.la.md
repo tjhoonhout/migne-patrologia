@@ -1,17 +1,17 @@
 ---
-id: pl.173.8232
-sigla: pl.173.prolegomena
+id: pl.173.8232.la
+work: pl.173.8232
 title: "Prolegomena"
-work: "Prolegomena"
 creator: "Giuseppe Antonio Saxe"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 173"
+authority-type: father
+edition: "PL 173"
 columns: "173–1434B"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/8232.xml)"
 status: current
-anchors: "sigla.reference — {#pl.173.colN}"
+anchors: "migne-column — {#pl.173.colN}"
 ---
 
 # Prolegomena
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.173.colN}"
 **Author**: Giuseppe Antonio Saxe  
 **Series**: PL 173  
 **Columns**: 173–1434B  
-
 [173] {#pl.173.173}
 Prolegomena
 LECTORI BENEVOLO JOSEPH ANTONIUS SAXIUS Collegio et bibliothecae Ambrosianae praefectus.

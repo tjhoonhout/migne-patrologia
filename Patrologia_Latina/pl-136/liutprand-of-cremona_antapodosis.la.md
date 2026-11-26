@@ -1,17 +1,17 @@
 ---
-id: pl.136.6414
-sigla: pl.136.antapodosis
+id: pl.136.6414.la
+work: pl.136.6414
 title: "Antapodosis"
-work: "Antapodosis"
 creator: "Liutprand of Cremona"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 136"
+authority-type: father
+edition: "PL 136"
 columns: "136"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6414.xml)"
 status: current
-anchors: "sigla.reference — {#pl.136.colN}"
+anchors: "migne-column — {#pl.136.colN}"
 ---
 
 # Antapodosis
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.136.colN}"
 **Author**: Liutprand of Cremona  
 **Series**: PL 136  
 **Columns**: 136  
-
 [136] {#pl.136.136}
 Antapodosis
 LIUTPRANDI CREMONENSIS EPISCOPI HISTORIA GESTORUM REGUM ET IMPERATORUM SIVE ANTAPODOSIS.(Apud Pertz Monumenta Germaniae historica, Script. tom. III.)
@@ -32,7 +31,7 @@ CAPITULA.
 In nomine Patris, et Filii, et Spiritus sancti, incipit liber ανταποδόσεως antapodoseos id est 1 retributionis, regum atque principum partis Europae, a Liudprando Ticinensis eclesiae diacone ἒν τῆ ἐχμαλοσία αὐτοῦ en ti echmalosia autû, id est in peregrinatione ejus 2 , ad Recemundum, Hispaniae provintiae Liberritanae ecclesiae episcopum, editus.
 
 
-[0789A] {#pl.136.0789a}
+[789A] {#pl.136.789a}
 1. 3 Prohoemium.
 2. De castello Fraxineto 4 et situ ejus.
 3. Qualiter Saraceni Fraxinetum prius adepti sint.
@@ -43,7 +42,7 @@ In nomine Patris, et Filii, et Spiritus sancti, incipit liber ανταποδόσ
 8. De genealogia Basilii, et qualiter imperator Michahel in palatio eum receperit
 
 
-[0789B] {#pl.136.0789b}
+[789B] {#pl.136.789b}
 9. De infirmitate Michahelis 5 imperatoris, et qualiter a Basilio sit interfectus, et ipse imperator effectus.
 10. De eo quod Basilius in somnis dominum nostrum Jesum Christum se interpellantem pro morte Michahelis vidit, et de elimosina quam isdem Basilius fecit.
 11. Qualiter Leo imperator a suis sit noctu captus, et non agnitus custodie 6 traditus atque flagellatus, et qualiter custos carceris eum dimiserit, et quod ipse imperator se non flagellantes 7 , flagellaverit, et flagellantes honoraverit.
@@ -51,7 +50,7 @@ In nomine Patris, et Filii, et Spiritus sancti, incipit liber ανταποδόσ
 13. Cur Arnulfus rex clusas fregerit, et Hungarios 8 exire permiserit.
 
 
-[0789C] {#pl.136.0789c}
+[789C] {#pl.136.789c}
 14. De Widone et Berengario, qui juramento amicitiam firmaverunt quam non observaverunt, et quod hujusmodi amicitia servari non possit.
 15. De Berengario in Italia post mortem Karoli rege constituto.
 16. Qualiter Wido culpa dapiferi sui a Francis sit repudiatus.
@@ -62,7 +61,7 @@ In nomine Patris, et Filii, et Spiritus sancti, incipit liber ανταποδόσ
 21. Qualiter in duello Langobardus Bagoarium occiderit.
 
 
-[0790A] {#pl.136.0790a}
+[790A] {#pl.136.790a}
 22. De Arnulfo rege, qui, invitante Berengario, in Italiam venit.
 23. Quod isdem Arnulfus Pergamum ceperit, et comitem Ambrosium suspenderit.
 24. De Mediolanensibus et Papiensibus, qui ad Arnulfum venerunt.
@@ -74,7 +73,7 @@ In nomine Patris, et Filii, et Spiritus sancti, incipit liber ανταποδόσ
 30. De Sergio papa, qui Formosum de sepulcro jussit extrahere mortuumque deponere.
 
 
-[0790B] {#pl.136.0790b}
+[790B] {#pl.136.790b}
 31. De corpore Formosi a Sergio in flumen projecto, atque a piscatoribus invento, et ab imaginibus sanctorum salutato.
 32. Qualiter Arnulfus castrum vocabulo Firmum obsederit, et a Widonis uxore mortiferum potum acceperit.
 33. De malicia quam Arnulfi homines fecerant.
@@ -85,7 +84,7 @@ In nomine Patris, et Filii, et Spiritus sancti, incipit liber ανταποδόσ
 38. De expulsione Lamberti et revocatione Berengarii.
 
 
-[0790C] {#pl.136.0790c}
+[790C] {#pl.136.790c}
 39. De Maginfredo comite, qui decollatus est a Lamberto ob rebellionem.
 40. 10 De Adelberto marchione atque Ildeprando comite, qui contra Lambertum venerant ut pugnarent.
 41. De eo quod Lambertus rex noctu super Adelbertum atque Ildeprandum irruit 11 , illorum milites occidit, eosque vivos cepit
@@ -97,162 +96,162 @@ In nomine Patris, et Filii, et Spiritus sancti, incipit liber ανταποδόσ
 INCIPIT LIBER PRIMUS.
 
 
-[0789] {#pl.136.0789}
+[789] {#pl.136.789}
 1. Reverendo tociusque sanctitatis pleno, domno Recemundo 14 , Liberritanae eclesiae episcopo, Liudprandus 15 , Ticinensis eclesiae, suis non meritis, levites, salutem. Biennio ingenii parvitate petitionem tuam, pater karissime, distuli, qua totius Europae me imperatorum regumque facta, sicut is, qui non auditu dubius sed visione certus, ponere compellebas. Hae siquidem res animum, ne id inciperem, deterruere meum, copia cujus sum poenitus expers dicendi, detrectatorum invidia, qui supercilio tumentes, lectionis desides, ac secundum eruditi viri sententiam Boetii 16 philosophye vestis particulam habentes totamque se habere putantes, haec mihi sunt insultantes dicturi: Tanta decessores nostri scriptitarunt, quod multo amplius lectores quam lectiones deficient. Illudque comicum garrient: Nich. dicetur, quod non fuerit dictum prius. Quorum latratibus hoc respondeo, quia phylosophy ydropicorum more, qui quo amplius bibunt eo ardentius sitiunt, quo sepius legunt eo avidius nova queque perquirunt. Quod si perplexa faceti Tullii lectione fatigantur, talibus saltem neniis animentur. Nam, ni fallor, sicut obtutus, nisi alicujus interpositione substantiae, solis radiis reverberatus obtunditur, ne pure ut est videatur, ita plane mens achademicorum, peripatheticorum, stoicorumque doctrinarum jugi meditatione infirmatur, si non aut utili comoediarum risu aut heroum delectabili historia refocilatur. Quod si priscorum ritu execrabilis paganorum, non solum inquam non proficuus, verum auditu ipso non parum nocuus, tomis memorandus inscribitur, quid istorum imperatorum bella, Jullii, Pompeii, Hannibalis, fratrisque ejus Asdrubalis, ac Scipionis Africani 17 , insignum imperatorum, laudibus coequanda silebitur? cum praesertim in his sit domini nostri Jesu Christi, dum sancte vixerint, bonitas recitanda, tum si quid deliquerint, salubris ab eodem correctio memoranda? Nec moveat quempiam, si enervorum facta regum principumve effeminatorum huic libellulo inseruero. Una est enim justa Dei omnipotentis, Patris scilicet, Filii et Spiritus sancti, virtus, quae hos juste suis pro sceleribus comprimit, illos dignis pro meritis extollit. Haec inquam est vera domini nostri Jesu Christi sanctis promissio: Observa et audi vocem meam, et inimicus ero inimicis tuis, et affligentes te affligam, et praecedet te angelus meus (Exod. XXIII) . Per Salemonem quoque sapientia, quae Christus est, clamat: Pugnabit pro eo orbis terrarum contra insensatos (Sap. V) . Quod cottidie fieri 18 , etiam qui stertit, animadvertit. Ut autem evidens ex innumeris subdatur exemplum, me tacente loquetur 19 opidum vocabulo Fraxinetum 20 , quod in Italicorum Provintialium que confinio stare manifestum est.
 
 
-[0791D] {#pl.136.0791d}
+[791D] {#pl.136.791d}
 2. Cujus ut cunctis liquido pateat situs, quemadmodum temet latere minime reor, immo melius scire, sicut ab ipsis qui vestri sunt tributarii regis, Abderahamem scilicet, potestis conjicere, mari uno ex latere cingitur, caeteris densissima spinarum silva munitur. Quam si ingressus quispiam fuerit, ita sentium curvitate tenetur 21 , acutissima rectitudine perforatur, ut neque progressionis neque reditus, nisi magno cum labore, habeat facultatem.
 
 
-[0792A] {#pl.136.0792a}
+[792A] {#pl.136.792a}
 3. ( An. 891). Sed oculto, et quoniam secus esse non potest justo Dei juditio, 20 tantum Saraceni lintre parvula ex Hispania egressi, nolentes istuc vento delati sunt. Qui pirate noctu egressi, villamque clam ingressi, christicolas, pro dolor! jugulant, locumque sibi proprium vendicant, montemque Maurum villulae coherentem contra vicinas gentes refugium parant; spineam silvam hoc pacto majorem et spissiorem sua pro tuitione fatientes, ut si quis ex ea vel ramum incideret, mucronis percussione hominem exiret: sicque factum est, ut omnis praeter unius angustissimae viae aditus demeretur. Loci igitur asperitate confisi, vicinas gentes clam circumquaque perlustrant. Accersitum quam plures in Hispaniam nuntios dirigunt, locum laudant, vicinasque gentes nichili se habere promittunt. Centum denique tantummodo secum mox 22 Saracenos reducunt, qui veram rei hujus caperent assertionem.
 
 
-[0792B] {#pl.136.0792b}
+[792B] {#pl.136.792b}
 4. Interea Provincialium, quae illis gens erat vicinior, invidia coepit inter sese dissidere, alius alium jugulare, substantiam rapere, et quicquid mali excogitari poterat facere. Sed quia pars partem, ut invidia et dolor postularant, satis sibi facere non poterant, hos quos praediximus Saracenos, non minus callidos quam perfidos, in auxilium rogat; cumque his una proximum conterit. Nec juvat solummodo proximum 23 trucidare, verum terram fructiferam in solitudinem reddere. Sed videamus quid justa 24 secundum quendam profuerit invidia, quam ita describens ait: Justius invidia nichil est, que protinus ipsum Auctorem rodit excruciatque animum. Quae dum decipere conatur, decipitur; dum extinguere molitur, extinguitur. Quid igitur? Saraceni cum suis hoc viribus minime possent, alteram alterius auxilio partis debellantes, suasque copias ex Hispania semper augentes, quos primo defendere videbantur modis omnibus insecuntur. Seviunt itaque, exterminant, nil reliqui faciunt. Trepidare jam vicinae caeterae gentes, quoniam secundum prophetam horum unus persequebatur mille, et duo fugarunt decem milia (Deut. XXXII) . Et quare? Quia Deus suus vendidit eos et Dominus conclusit illos.
 
 
-[0792D] {#pl.136.0792d}
+[792D] {#pl.136.792d}
 5. ( An. 886-912.) Hac itaque tempestate Leo Porphyrogenitus, Basilii imperatoris filius, Constantini hujus pater qui nunc usque superest et feliciter regnat 25 Constantinopolitane civitatis regebat imperium. Simeon fortis bellator Bulgariis praeerat, christianus, sed vicinis Grecis valde inimicus ( An. 883-927). Ungariorum gens, cujus omnes poene nationes experte sunt sevitiam, quae miserante Deo sanctissimi 26 atque invictissimi regis OTTONIS potentia, ut latius dicturi sumus, mutire 27 non audet exterrita, nobis omnibus tunc temporis habebatur 28 ignota. Quibusdam namque difficillimis separata a nobis erat interpositionibus, quas clusas 29 nominat vulgus, ut neque ad meridianam neque ad occidentalem plagam exeundi habuerit facultatem. ( An. 887-Dec. 900 Aug. ) Per idem tempus Arnulfus rex potentissimus, defuncto Karolo praenomine Calvo 30 , Bagoariis, Suevis, Francis Teutonicis 31 , Lotharingis, audacibusque principabatur 32 Saxonibus. Cui Centebaldus, Maravanorum dux, viriliter repugnabat ( An. 892-893). Berengarius et Wido imperatores ob regnum Italicum conflictabantur ( An. 888-894). Formosus Portuensis civitatis episcopus, Romane sedis summus et universalis papa habebatur ( An. 891 Sept. 19, 896, Apr. ). Sed nunc, quid sub unoquoque horum gestum sit, prout brevius possumus explicemus.
 
 
-[0793B] {#pl.136.0793b}
+[793B] {#pl.136.793b}
 6. ( An. 886-912.) Leo igitur, Grecorum piissimus imperator, cujus supra fecimus mentionem, Constantini scilicet hujus Porphyrogeniti pater, undique pace habita sancte et juste Grecorum regebat imperium. Porphyrogenitum autem non in purpura, sed in domo que Porphyra dicitur, natum apello. Et quoniam res processit in medium, quid de hujus Porphyrogeniti genesi audivimus, proferamus.
 
 
-[0793C] {#pl.136.0793c}
+[793C] {#pl.136.793c}
 7. Constantinus imperator augustus, ex cujus nomine Constantinopolis est sortita vocabulum civitas,τόν οἴκον τούτον, ton icon touton, id est domum istam, edificare jussit, cui Porphyra nomen inposuit; voluitque successuram nobilitatis suae sobolem istic in lucem prodire, quatinus, qui suo ex stemate nascerentur, luculenta hac apellatione Porphyrogeniti dicerentur. Unde et hunc Constantinum, Leonis imperatoris filium, ex ejus sanguine nonnulli dicunt originem ducere. Veritas autem rei hujus ita se habet.
 8. Basilius imperator augustus, avus hujus, Macedonia humili fuerat prosapia oriundus, descenditque Constantinopolim τῆς πτοχείας, tis ptochias, quod est paupertatis, jugo, ut cuidam serviret igumeno, id est abbati. Igitur imperator Michahel qui tunc temporis erat, cum orationis gratia ad monasterium istud, in quo hic ministrabat. descenderet, vidit hunc forma praeter ceteros egregia, accitumque τόν ὴγουμένον, ton igumenon, id est abbatem, rogavit, ut se donaret hoc puero; quem suscipiens in palatio, cubicularii donavit officio. Tante denique post paululum potestatis est factus, ut alter ab omnibus imperator sit apellatus
 
 
-[0794A] {#pl.136.0794a}
+[794A] {#pl.136.794a}
 9. Verum quia omnipotens Deus servos suos justa visitat vult quacumque censura, hunc imperatorem Michahelem sanae mentis ad tempus non esse permiserat, ut quo hunc gravius premeret in infimis, eo misericordius remuneraret in summis. Nam, ut fertur, hujus tempore passionis familiares etiam capitis jusserat damnare sententia. Quos tamen ad sese rediens hoc pacto requirebat, ut nisi quos jugulare jusserat redderentur, pari ipsi qui hoc effecerant sententia damnarentur. Hoc igitur terrore quos damnare jusserat, servabantur. Sed cum hoc sepius et iterum Basilio faceret, hujusmodi a sibi obsequentibus, pro nefas, accepit consilium: « Ne forte insana regis jussio aliquando ex industria a te non diligentibus, immo odio habentibus, impleatur, eum tu potius occidito, atque imperialia sceptra suscipito. » Quod sine dilatione, cum terrore compulsus, tum et regnandi cupiditate deceptus, complevit. Hoc itaque interfecto, factus est imperator Basilius.
 
 
-[0794B] {#pl.136.0794b}
+[794B] {#pl.136.794b}
 10. ( An. 886-912). Denique parvo transacto tempore, huic dominus noster Jesus Christus per visionem apparuit, domini hujus imperatoris, cujus hic necis auctor extiterat, dexteram tenens, eumque ita conveniens: ίνα τί ἔσφαζες τὸν δεσπότην 33 σοῦ βασιλέα? « ina ti esfases ton despotin su basilea, » quod est: « ut quid interfecisti dominum tuum imperatorem? » Expergefactus itaque, tanti se reum novit esse reatus; moxque ad sese rediens, quid super hoc faceret cogitabat. Confortatus itaque hac Domini nostri per prophetam salubri et vere acceptabili promissione, quia « in quacumque die peccator ingemuerit, salvus erit (Ezech. XXXIII, 12) , » cum lacrimis et gemitibus se peccatorem, se reum, se sanguinis innocentis effusorem esse confitebatur. Bono autem consilio accepto, amicos sibi de mamona iniquitatis effecerat, ut quos hic temporalibus subsidiis consolaretur, eorum precibus ab aeterno gehenne incendio liberaretur. Fabricavit autem praecioso et mirabili opere justa palatium, orientem versus, aecclesiam quam Nean, hoc est novam, vocant, in honore 34 summi et celestis militie principis, archangeli Michahelis, qui Grece archistratigos apellatur.
 
 
-[0794D] {#pl.136.0794d}
+[794D] {#pl.136.794d}
 11. Nunc autem non pigeat libellulo huic res duas, quas ejusdem Basilii filius, memoratus Leo imperator augustus, memoria risuque dignas egit, inserere. Constantinopolitana urbs, quae prius Bizantium, nova nunc dicitur Roma, inter ferocissimas gentes est constituta. Habet quippe ab aquilone Hungarios, Pizenacos, Chazaros, Rusios quos alio nos nomine Nordmannos apellamus, atque Bulgarios nimium sibi vicinos; ab oriente Bagdas; inter orientem et meridiem Egipti Babiloniaeque 35 incolas; a meridie vero Africam habet et nominatam illam nimium vicinam sibique contrariam insulam Crete. Caetere vero quae sunt sub eodem climate nationes, Armeni scilicet, Perses, Chaldei, Avasgi, huic deserviunt. Incolae denique civitatis hujus, sicut memoratas gentes divitiis ita etiam sapientia superexellunt. Moris quippe eorum est, ne a vicinis gentibus obprimantur; singulis quibusque noctibus per totius civitatis bivium, trivium, quadruviumque armatos milites causa custodiendae civitatis, qui eam invigilent, ponere. Fitque, ut si post crepusculum quemquam deambulantem aliquo custodes offenderint, captus protinus verberibusque cesus, custodia pervigili, compedibus in carcere strictus, usque in crastinum ad publicum producendus servetur. Hoc denique pacto non solum ab hostibus, verum etiam a latronibus inlesa civitas custoditur. Leo itaque imperator augustus vigilum fidem constantiamque probare volens, solus post crepusculum e palatio descendens, ad primam pervenit custodiam. Quem ut vigiles fugientem et quasi metu se declinantem viderunt, comprehensum, quis esset quove pergeret, interrogarunt. Qui, e multis unum se esse et lupanar petere, dixit. Cui mox: « Cesum te acriter, inquiunt, compedibusque strictum usque in crastinum reservabimus. » Quibus respondit: « Μὴ, ἀδελφοῖ, μὴ, mi, adelfi, mi, quod interpretatur: nequaquam, fratres, nequaquam; accipite quod porto, permittite ire quo volo. » Qui duodecim acceptis aureis, eum protinus dimiserunt. Inde vero transiens, ad secundam venit custodiam. Quo quemadmodum et in prima captus, datisque 20 aureis est dimissus. Ad tertiam deinde dum venisset, est captus: verum non ut primo ac secundo datis aureis est dimissus; sed ablatis omnibus, compedibusque graviter strictus, pugnis flagrisque diu verberatus, custodia usque in crastinum producendus servatur. His itaque discedentibus, custodem imperator ad sese carceris vocans: « Φίλε μου, file mu, quod est amice mi, inquit, Leonem imperatorem nostin?--Qui, infit, noscere possim, quem vidisse me non meminerim? Ad publicum sane, raro quamquam, dum procedit, a longe, quia propter nequeo, cum intueor, mirabile quiddam et non hominem videre videor. Dare autem te operam, quo hinc inlesus exeas, quam id percontari, tibi commodius est. Non aeque vos, σὲ εἰς 36 τὴν φιλάκην καὶ αὐτὸν εἰς τὸ χρυσοτρίκλινον, se is tin filakin ke auton is to chrisotriclinon, te in carcere, et illum in aureum triclinium, fortuna fovet. Parva sunt haec, graviora addantur vincula, ne sit spatium de imperatore meditandi. » Cui: « Desine, inquit, desine; ipse enim sum Leo imperator augustus, qui de palatii dignitate non bono omine prodii. » Carceris autem custos, sperans non vera esse quae dixerat: « Egon' , inquit, hominem inpurum, bona sua cum meretricibus abligurrientem, imperatorem credam? Quoniam temet tu neglexisti pro te ego dispitiam mathesin. Mars trigonus, Saturnus Venerem respicit, Juppiter quadratus, Mercurius tibi iratus, Sol rotundus, Luna in saltu est, mala Fortuna te premit. » Imperator vero: « Ut, inquit, vera probes esse quae dico, dum matutinale dederint signum, ante enim non ausi sumus, mecum ad palatium potiori quam ego descenderim omine venito. Si me ut imperatorem non istic recipi videris, occidito. Non minoris quippe criminis erit, me imperatorem dixisse si non sum, quam aliquem occidisse. Si vero te ob id mali quicquam pati formidas, haec fatiat mihi Deus et haec addat, si non potius praemium quam pro hac re sumes supplitium. » Igitur credulus carceris custos effectus, dato, ut imperator dixerat, matutinali signo, eum ad palatium usque comitatur. Cumque eodem venisset, mirabiliter sicut a se noscentibus susceptus, comitem suum exanimatum admiratione nimia reddidit. Sane dum dignitates omnes huic occurrere 37 , laudes reddere, adorare, soccos detrahere, alia atque alia pro se quemquam facere contemplaretur, emori ei tunc atque vivere satius esset. Cui imperator: « Contemplare, inquit, nunc mathesin et si vere quo huc adveneris omine dixeris, veram te augurandi scientiam habere probabis. Prius tamen quaeso, quid morbi sit, proferas, quod te tam pallidum reddidit. » Cui: Parcarum 38 , infit, obtima Cloto jam nere desinit; Lachesis vero in torquendo laborare amplius non cupit, sevissima autem harum Atropos articulos jam in condilum 39 solam 40 imperii tui sententiam expectat, ut fila contrahens rumpat. Palliditatis autem vultus mei causa est, animam a capite descendisse, secumque in inferiorem corporis partem sanguinem perduxisse. » Subridens igitur imperator: « Recipe, inquit, animam, recipe, et cum hac bisbinas aureorum libras adsume; nulli vero de me, nisi aufugisse, respondeas. » His ita gestis, imperator vigiles, qui se captum dimiserant, quique caesum custodiae manciparant, venire praecepit. Quibus et ait: « Vigilantibus vobis custodiamque civitati praebentibus, numquid fures aliquando adulterosque offenditis? » Qui eum praetio accepto dimiserant, nil se vidisse responderant 41 ; qui vero caesum illum custodiae manciparant, ita responderant 42 : « Praecepit δεσποτία σοῦ ἡ ἅγια, despotia sui agia, id est dominatio tua sancta, ut si vigiles post crepusculum quemquam aliquo deambulantem offenderent, captum protinus verberibusque caesum custodiae traderent. Tuis itaque, dominator sanctissime 43 , jussionibus nos parentes, hac, quae praesentem praecessit diem, nocte quendam lupanaria percurrentem cepimus, flagellavimus, carcerique impositum imperio tuo sancto producendum servavimus. » Quibus imperator: « Cito, inquit, ut in medium producatur, potestas imperii mei etiam atque etiam imperat. » Nec mora, vinctus ut ducatur, percurrunt. Quem dum aufugisse audirent, semivivi ad palatium sunt reversi. Quod cum nuntiassent imperatori, mox imperator se exutum nimisque iis cesum ostendens: « Δεύτε, deute, id est venite, inquit, μὴ διληασέται, mi diliasete, nolite formidare; ipse ego sum quem flagellastis, quemque e carcere nunc aufugisse confiditis. Scio enim et vere credo, quod non imperatorem sed imperatoris inimicum tundere cogitastis. Hos qui me non ut imperatorem, sed ut latronem viteque meae insidiatorem dimisere, mortetenus verberatos urbe expelli, bonisque omnibus privari, mea non solum cupit, verum etiam jubet auctoritas. Vos autem meis non solum, sed horum etiam perversorum divitiis dono. » Quod quam prudenter egerit, paternitas tua in hoc animadvertere poterit, quoniam caeteri extunc civitatem diligentissime custodire, hunc etiam absentem quasi praesentem sperare. Sicque factum est ut et imperator amplius de palatio noctu non descenderet, et sui omnia fideliter custodirent.
 
 
-[0797C] {#pl.136.0797c}
+[797C] {#pl.136.797c}
 12. Alium quem ipse egit ludum, silentio tegi absurdum esse dijudico. Constantinopolitanum palatium ob imperatoris salutem multorum praesidiis militum custoditur. Custodientibus vero victus censusque cottidianus non parvus inpenditur 44 . Contigit itaque, 12 post corporis refectionem in ipso diei fervore una in domo quiescere. Mos denique imperatoris erat, cunctis quiescentibus totum perreptare palatium. Qui cum eodem, die quadam quo 12 memorati loethoeo 45 sese dederant, pervenisset, ligno modico, ut non incallidus, ostii pessulo projecto ingrediendi sibi aditum praebuit. Undecim vero dormientibus, ut ars artem falleret duodecimus pervigil stertere ceu dormiens ceperat, contractisque in faciem brachiis, totum quod imperator faceret diligentissime considerabat. Ingressus igitur imperator, dum obdormire cunctos perspiceret, aureorum numismatorum libram pectori uniuscujusque apposuit 46 ; moxque clam regressus, ostium, ut prius fuerat, clausit. Eo autem hoc egit, quatinus exitati 47 et de lucro gratularentur, ac qualiter hoc accideret non mediocriter mirarentur. Denique discedente imperatore, qui vigil solus extiterat surrexit, dormientiumque nummos aureos sibi adsumpsit atque reposuit; postea vero quieti sese dedit. Imperator igitur pro hoc ludo sollicitus, post nonam horam 12 hos quos nominavimus ad se venire praecepit, eosque ita convenit: « Si forte vestrum quempiam somnii visio deterruit aut hilarem reddidit, ut in medium proferat mea jubet auctoritas; nec minus etiam si quid novitatis expergefactus quisquam vidit, ut detegat, imperat. » Hi itaque, quemadmodum nihil viderant, nil se vidisse responderant 48 . Magis autem super hoc admirati, Conticuere . . . intentique ora tenebant 49 . Sperans igitur imperator, hos non rei inscitia sed calliditate aliqua reticere, suscensus 50 est ut qui magis, cepitque nonnulla terribilia reticentibus comminari. Quod qui omnium conscius erat ut audivit hujusmodi humillima et supplici voce imperatorem convenit: « Φιλάνθροπε βασιλεῦ, filanthrope vasileu, id est humanissime imperator, hi quid viderint, nescio; ego tamen delectabile, atque utinam quod persaepe mihi contingeret, somnium vidi. Undecim his conservis meis hodie vere sed 51 non oportune dormientibus, visus sum, quasi non dormiens, vigilare. Ecce autem magnitudo imperii tui quasi occulte ostium reserans, clanculumque ingressa, libram auri adposuit supra pectus omnium nostrum. Cumque imperium tuum quasi repedare, sotiosque hac in visione cernerem dormitare, continuo ceu letus exurgens, undecim dormientium aureorum numismatorum libras tuli, meoque in marsupio, in quo una erat, apposui, quatinus ob transgressionem decalogi, ne solum essent 11, verum ad memoriam apostolorum mea una adhibita essent et ipse 12. Visio haec, imperator auguste, bonum sit, usque modo me non deterruit, sed hilarem reddidit. O utinam interpretatio alia imperio tuo non placeat. Nam et me μάντην καὶ ὀνιρόπολον mantin ke oniropolon, id est divinum et somnii venditorem, esse liquido patet. » His auditis, magno est imperator cachinno inflatus; verum prudentiam hujus atque sollicitudinem plus admiratus, protinus infit. « Antehacσὲ οὐτὲ μἁντην οὐτε ὀνιρόπολον, se 52 ute mantin ute oniropolon, id est te neque divinum neque somnii venditorem esse, audivi. Hanc vero rem nunc ita aperte dixti, ut nihil circuitionis usus esses. Sed quia vigilandi facultatem sive auspicandi scientiam habere non posses, nisi divino tibi esset munere datum, seu verum sit, ut speramus, immo credimus, seu falsum, καθὼς ὁ Λουκιανος, cathos o lukianos, id est sicut Lucianus de quodam dicit, quod dormiens multa reppererit, atque a gallo exitatus nihil invenerit, tu tamen quicquid videris, quicquid senseris, quicquid etiam inveneris, tuum sit. » His auditis, quanta caeteri sint confusione repleti, quantoque hic sit gaudio plenus, eorum quisque in se personas suscipiens, animadvertere poterit.
 
 
-[0799A] {#pl.136.0799a}
+[799A] {#pl.136.799a}
 13. Arnulfus interea ( an. 892), earum quae sub arcturo sunt gentium rex fortissimus, cum Centebaldum Maravanorum ducem, quem supra memoravimus, sibi viriliter repugnantem debellare nequiret, depulsis his, pro dolor! munitissimis interpositionibus, quas vulgo clusas nominari praediximus, Hungariorum 53 gentem, cupidam, audacem, omnipotentis Dei ignaram, scelerum omnium non insciam, caedis et rapinarum solummodo avidam, in auxilium convocat; si tamen auxilium dici potest, quod paulo post, eo moriente, cum genti suae, tum caeteris in meridie occasuque degentibus nationibus, grave periculum, immo exitium fuit. Quid igitur? Centebaldus vincitur, subjugatur, fit tributarius; sed non solus. O cecam regnandi Arnulfi regis cupiditatem! o infelicem amarumque diem! Unius homuntii dejectio fit totius Europae contricio. Quot mulieribus viduitatem, patribus orbitatem, virginibus corruptionem, sacerdotibus populisque Dei captivitatem, ecclesiis desolationem, terris inhabitantibus solitudinem 54 , ceca ambitio paras! Legistin' , obsecro, ipsius Veritatis verba dicentis. Quid prodest homini, si totum mundum lucretur, anime vero suae detrimentum 55 patiatur; aut quam dabit homo cummutationem pro anima sua? (Matth. XVI.) Quod si te veri judicis non terruit severitas, ipsa saltem furorem tuum humanitatis temperaret communitas. Eras enim inter homines homo, si dignitate sublimis, non tamen natura dissimilis. Flebilis hec miserabilisque conditio, cum illa bestiarum serpentium seu alitum genera quae intollerabilis feritas ac loetale virus ab hominibus separata esse facit, ut sunt basilisci, reguli 56 , vel rinocerotes, seu gripes, quae etiam aspectu ipso cunctis pernitiosa esse videntur, inter sese tamen pro origine ipsius affectionisque consortio pacata et innoxia perseverant; homo autem, ad imaginem similitudinemque Dei formatus, legis Dei conscius, rationis capax, non solum proximum non amare juvat, sed et odisse plurimum valeat. Videamus igitur, quid Johannes, non quilibet, sed virgo ille egregius, secreti celestis conscius, cui Christus in cruce matrem Virginem virgini commendavit, super talibus dixerat: Qui odit fratrem suum, homicida est; et scitis quia omnis homicida non habet vitam aeternam in se manentem 57 (I Joan. III) . Sed redeamus ad rem. Devicto namque Centebaldo Maravanorum duce 58 , Arnulfus, pace habita, regno potitur. Hungarii interim observato exitu, contemplatique regionem, cordibus malum, quod post in propatulo aparuit 59 , machinabantur ( an. 893).
 
 
-[0800A] {#pl.136.0800a}
+[800A] {#pl.136.800a}
 14. Dum haec aguntur, rex Gallie Karolus, qui cognominatus est Calvus 60 , praesentem moriendo an. 888, Jan. XIII) mutavit vitam. Cui dum viveret, nobiles duo ex Italia praepotentes 61 principes serviebant, quorum Wido alter, alter dictus est Berengarius. Hi sane tanto sunt amicitiarum foedere glutinati 62 , ut hoc sibi jurejurando promitterent, quod si regi Karolo superstites forent, alterius alter ordinationi coniveret 63 , scilicet ut Wido quam Romanam dicunt Franciam, Berengarius optineret Italiam. Sed cum nonnulla sint incerta et instabilia amicitiarum genera, quae diversis modis humanum genus dilectionis societate conectunt, ut quosdam praecedens commendatio postmodum amicitiae facit inire commertia, alios negociationis seu militiae vel artis ac studii similitudo, quae etiam, sicut ex diversis, vel lucri, vel libidinis, vel necessitudinum variarum 64 sotietatibus adquiruntur, ita intercedente qualibet divortii occasione solvuntur: hoc tamen est, hoc inquam amicitiae genus, quod multis experimentis est saepissime comprobatum, nullo modo eos qui amicitiarum foedus conjurationis iniere principio, indiruptam quivisse servare concordiam. Sane quidem callidissimus ille humano generi inimicus, ut homines praevaricatores sui faciat sacramenti, celerius sagatiusque ad inrumpendam amicitiam laborat. Quod si a minus recte sapientibus de vero amicitiarum genere percontamur, respondebimus, concordiam veramque amicitiam 65 nisi inter emendatos mores ejusdemque virtutis et propositi 66 viros stare non posse.
 
 
-[0800C] {#pl.136.0800c}
+[800C] {#pl.136.800c}
 15. Contigit itaque, utrumque, Widonem scilicet atque Berengarium, Karoli regis funeri deesse. Cujus tamen interitum Wido ut audivit, Romam profectus, absque Francorum consilio totius Franciae unctionem suscepit imperii ( an. 887 ex., 888 in. ) Franci itaque Oddonem, quoniam Wido aberat, regem constituunt. Berengarius vero Widonis consilio, quemadmodum ei jurejurando promiserat, Italici regni suscepit imperium. Wido autem Franciam petit ( an. 888, Jan. XIII).
 
 
-[0800D] {#pl.136.0800d}
+[800D] {#pl.136.800d}
 16. Cumque Burgundionum regna transiens, Franciam quam Romanam dicunt ingredi vellet, Francorum nuntii ei occurrunt, se redire nuntiantes, eo quod longa expectatione fatigati, dum sine rege diu esse non possent, Oddonem cunctis potentibus elegerunt. Fertur autem hac occasione Francos Widonem regem sibi non adsumpsisse. Nam dum ad Metensem venturus esset urbem, quae potentissima in regno Lotharii claret, praemisit dapiferum suum, qui alimenta illi more regio praepararet. Metensis vero episcopus 67 dum cibaria ei multa secundum Francorum consuetudinem ministraret, hujusmodi a dapifero responsa suscepit: « Si equum saltem mihi dederis, faciam ut tercia obsonii 68 hujus parte sit rex Wido contentus. » Quod episcopus audiens: « Non decet, inquit, talem super nos regnare regem, qui decem dragmis vile sibi obsonium praeparat. » Sicque factum est ut Widonem desererent, Oddonem autem eligerent.
 
 
-[0801A] {#pl.136.0801a}
+[801A] {#pl.136.801a}
 17. Francorum igitur non parum Wido perturbatus legationibus, nonnullis coepit cogitationibus aestuari, tam ex Italico regno Berengario jurejurando promisso, quam ex Francorum praesertim, quod poenitus se non posse sciverat adipisci. Inter utramque autem hanc aestuationem, quoniam Francorum rex esse nequibat, frangere quod Berengario fecerat jusjurandum deliberat; collectoque prout potuit exercitu--traxerat sane et a Francis quandam affinitatis lineam,--Italiamque concite ingressus, Cammerinos atque Spoletinos fiducialiter ut propinquos adit, Berengarii etiam partibus faventes, ut infidos pecuniarum gratia adquirit; itaque Berengario bellum parat.
 
 
-[0801B] {#pl.136.0801b}
+[801B] {#pl.136.801b}
 18. Copiis denique utraque ex parte collectis, juxta fluvium Triviam, qui quinque Placentia miliariis extat, civile praeparant bellum. In quo cum partibus ex utrisque caderent multi, Berengarius fugam petiit, triumphum Wido obtinuit.
 
 
-[0801C] {#pl.136.0801c}
+[801C] {#pl.136.801c}
 19. Nec mora, diebus interpositis paucis, multitudine Berengarius collecta, in Brixiae latissimos campos Widoni bellum preparat. Ubi cum maxima strages fieret, fuga sese Berengarius liberavit.
 20. Jam vero Berengarius, cum Widoni resistere copiarum paucitate nequiret, potentissimum, quem praediximus, Arnulfum 69 regem in auxilium rogat, promittens se suosque ejus potentiae servituros, si virtutis suae amminiculo Widonem superaret regnumque sibi Italicum vendicaret. Hujus plane tantae promissionis gratia accitus rex Arnulfus, filium suum Centebaldum, quem ex concubina genuerat, valido cum exercitu hujus in auxilium dirigit, veneruntque pariter omni sub celeritate Papiam. Wido vero ita fluviolum qui Papiam uno ex latere alluit, Vernavola 70 nomine, tam sudibus quam exercitu munierat quatinus altera alteram, ipso medio discurrente, pars partem oppugnare nequiret.
 
 
-[0801D] {#pl.136.0801d}
+[801D] {#pl.136.801d}
 21. Unus et vigesimus dies jam transierat, cum, sicut diximus, altera pars alteram nocere non posset; et Bagoariorum unus cottidie agminibus exprobrans Italorum, inbelles eos atque equitandi inscios clamitabat. Ad augmentum etiam dedecoris eos inter prosiliit, hastamque uni de manu excussit, sicque letus in suorum castra repedavit. Hubaldus igitur Bonefatii pater, qui post tempore nostro Camerinorum et Spoletinorum extitit marchio, tantum gentis suae cupiens dedecus vindicare, clipeo accepto, praedicto mox obviam Bagoario tendit. Is autem triumphi praeteriti non solum non immemor, sed eo factus audatior ceu e victoria jam securus, hunc contra properat laetus. Cepitque vertibilem equum modo impetu vehementi dimittere, strictis modo habenis retrahere. Memoratus vero Hubaldus recta se cepit adire. Cumque in eo esset, ut mutuis sese vulneribus figerent, more solito Bagoarius equo versili varios perplexosque per anfractus cepit discurrere, quatinus iis argumentis Hubaldum posset decipere. Verum cum hac arte terga verteret, ut mox rediens Hubaldum ex adverso percuteret, equus cui Hubaldus insederat vehementer calcaribus tunditur, et per scapulas, antequam reverti Bagoarius posset, lancea ad cor usque perforatur. Hubaldus igitur freno Bagoaricum percipiens equum, ipsum in medio fluvioli alveo exutum hominem dereliquit; sicque suorum injuriae ultor, de triumpho ad suos redit hilarior. Hoc sane factum non mediocrem Bagoariis terrorem, Italicis audatiam contulit. Inito quippe 71 Bagoarii consilio, nonnullisque Centebaldus a Widone argenti acceptis ponderibus, in propria remeavit.
 
 
-[0802C] {#pl.136.0802c}
+[802C] {#pl.136.802c}
 22. Igitur Berengarius dum ubi prospera sibi adversari prospiceret, cum Centebaldo pariter Arnulfi regis adit potentiam, orans ac pollicens, ut si ipsum adjuvaret, se totamque Italiam, ut ante promiserat, dicioni suae supponeret. Tantae siquidem ut praediximus promissionis gratia excitus, copiis collectis non minimis, Italiam adit ( An. 894). Cui Berengarius, ut promissionis suae fidem daret, credulitatis arrabone clipeum portat.
 23. Susceptus itaque a Veronensibus, ad urbem proficiscitur Pergamum. Ubi dum firmissima loci munitione confisi, immo decepti, homines ei occurrere nollent, castrametatus 72 eodem, belli fortitudine urbem cepit, jugulat, trucidat ( Jan. ). Civitatis etiam comitem, Ambrosius nomine, cum ense, balteo, armillis, ceterisque pretiosissimis indumentis. suspendi ante porte januam fecit. Quod 73 factum caeteris omnibus urbibus cunctisque principibus terrorem parvum non attulit; quicumque hoc audierat, utraque auris ejus tinniebat.
 
 
-[0802D] {#pl.136.0802d}
+[802D] {#pl.136.802d}
 24. Mediolanenses 74 igitur atque Ticinenses hac fama perterriti, ejus non passi sunt praestolari adventum, verum praemissa legatione, jussioni suae se obtemperaturos promittunt. ( An. 894.) Ottonem itaque, Saxonum potentissimum ducem,--hujus 75 gloriosissimi atque invictissimi regis Ottonis, qui nunc superest et feliciter regnat, avus 76 ,--Mediolanium defensionis gratia dirigit; recta ipse Ticinum tendit.
 
 
-[0803A] {#pl.136.0803a}
+[803A] {#pl.136.803a}
 25. Wido denique hujus impetum ferre 77 non valens, Camerinum Spoletumque versus fugere 78 cepit. Quem sine dilatione acriter rex insequitur, urbes et castella omnia sibi resistentia vi debellans. Nullum siquidem fuerat castrum natura etiam ipsa munitum, quod virtuti hujus saltem resistere moliretur. Quid autem mirum, cum ipsa civitatum omnium regina, magna scilicet Roma, hujus impetum ferre nequiverit? ( An. 896.) Enimvero dum a Romanis ingrediendi urbem huic fidutia negaretur, convocatos ad sese milites ita convenit ( April. ):
 
 
-[0803B] {#pl.136.0803b}
+[803B] {#pl.136.803b}
 Versus. 26. Magnanimi proceres et clari Marte secundo, Arma quibus studium fulvo radiare metallo, Romulidae sueti vacuis quod condere scriptis; Sumite nunc animos, vobis furor arma ministret! Non Pompeius adest, non Julius ille beatus, Qui nostros domuit proavos mucrone feroces; Indolis hujus enim summos 79 deduxit ad Argos 80 , Protulit in lucem quem 81 sancta Britanica mater. His torta studium pingues captare siluros Cannabe 82 , non clipeos manibus gestare micantes!
 27. His eroes dictis animos accensi, vitam laudis aviditate contempnunt. Clipeis denique cratibusque catervatim operti, muros adire contendunt; plurima etiam bellorum paraverant instrumenta, cum inter agendum, populo considerante, contingit lepusculum clamore ejus exterritum urbem versus fugere. Quem dum exercitus, ut adsolet, vehementi impetu sequeretur, Romani putantes se impugnari, de muro sese projiciunt. Quod populus cernens, sagmatibus sellisque quibus equis insederant juxta murum projectis, per eorum acervum murum ascendunt. Pars vero populi quedam, accepta mox trabe quinquaginta pedum procera longitudine, portam quatiunt, et Romam quam Leonianam dicunt, in qua beati Petri apostolorum principis praetiosum corpus quiescit, vi capiunt. Ceteri vero qui trans Tiberim erant, hoc timore compulsi, hujus dominatui colla submittunt.
 
 
-[0803C] {#pl.136.0803c}
+[803C] {#pl.136.803c}
 28. Hoc 83 in tempore Formosus papa religiosissimus a Romanis vehementer aflictabatur, cujus et hortatu Romam rex Arnulfus advenerat. In cujus ingressu, ulciscendo papae injuriam, multos Romanorum principes obviam sibi properantes decollare praecepit.
 
 
-[0803D] {#pl.136.0803d}
+[803D] {#pl.136.803d}
 29. Causa autem simultatis inter Formosum papam et Romanos haec fuit: Formosi decessore defuncto, Sergius quidam Romanae ecclesiae diaconus erat, quem Romanorum pars quaedam papam sibi elegerat. Quaedam vero pars non infima nominatum Formosum, Portuensis civitatis episcopum, pro vera religione divinarumque doctrinarum scientia papam sibi fieri anhelabat. Nam dum in eo esset, ut Sergius apostolorum vicarius ordinari debuisset, ea, quae Formosi favebat partibus, pars Sergium non mediocri cum tumultu et injuria ab altari expulit, et Formosum papam constituit.
 
 
-[0804A] {#pl.136.0804a}
+[804A] {#pl.136.804a}
 30. Descenditque Sergius in Tusciam, quatinus Adelberti, potentissimi marchionis, auxilio juvaretur; quod et factum est. Nam Formoso defuncto, atque Arnulfo in propria extincto, is qui post Formosi necem constitutus est expellitur, Serguisque papa per Adelbertum constituitur. Quo constituto, ut impius doctrinarumque sanctarum ignarus, Formosum e sepulcro extrahere atque in sedem Romani pontificatus sacerdotalibus vestimentis indutum collocare praecepit. Cui et ait: « Cum Portuensis esses episcopus, cur ambitionis spiritu Romanam universalem usurpasti sedem? » His expletis, sacratis mox exutum vestimentis digitisque tribus abscisis, in Tiberim jactare praecepit, cunctosque quos ipse ordinaverat, gradu proprio depositos, iterum ordinavit. Quod quam male egerit, pater sanctissime, in hoc animadvertere poteris, quoniam et hi, qui a Juda, domini nostri Jesu Christi proditore, ante proditionem salutem seu benedictionem apostolicam perceperunt, ea post proditionem propriique corporis suspensionem minime sunt privati, nisi quos improba forte defaedarunt flagitia. Benedictio siquidem quae ministris Christi impenditur, non per eum qui videtur, sed qui non videtur, sacerdotem infunditur. Neque enim qui rigat est aliquid, neque qui plantat, sed, qui incrementum dat, Deus (I Cor. III, 7) .
 
 
-[0804C] {#pl.136.0804c}
+[804C] {#pl.136.804c}
 31. Quantae autem esset auctoritatis, quantaeque religionis papa Formosus fuerit, hinc colligere possumus, quoniam dum a piscatoribus postmodum esset inventus atque ad beati Petri apostolorum principis ecclesiam deportatus, sanctorum quedam imagines hunc in loculo positum venerabiliter salutarunt. Hoc namque a religiosissimis Romanae urbis viris persepe audivi. Sed, his ommissis, ad narrandi ordinem redeamus.
 
 
-[0804D] {#pl.136.0804d}
+[804D] {#pl.136.804d}
 32. Rex Arnulfus desiderii sui compos effectus, persequi Widonem 84 non desiit, profectusque 85 Camerinum, castrum vocabulo et natura Firmum 86 , in quo Widonis uxor erat, obsedit ( Maio ). Wido autem in incertis latuit locis. Igitur praefatum castrum, nomine et natura Firmum, vallo circumdatur, omnia bellorum instrumenta, quibus capi possit, parantur 87 . Cumque Widonis uxor magnis undique angustiis premeretur, et evadendi spes illi omnimodis negaretur, causas mortis regiae vipperina cepit calliditate exquirere. Accitum namque ad se quendam Arnulfi regis familiarissimum, magnis eum muneribus rogat, ut se adjuvet. Qui cum se non aliter posse testaretur, nisi civitatem domini sui traderet dicioni, illa etiam atque etiam auri pondera non solum pollicens, verum etiam in praesentiarum tribuens, orat, ut poculo quodam ab ea sibi collato dominum suum regem potaret; quod non mortis periculum daret, sed mentis feritatem mulceret. Quae etiam, suis ut fidem dictis praeberet, ante sui ipsius praesentiam hoc unum suorum potat servorum; qui unius horae spatio conspectui hujus adstans, sanus abscessit. Verum veridicam Maronis 88 , inquam, illius sententiam in medium proferamus: Auri sacra fames, quid non mortalia pectora cogis? Sumptum namque loetale poculum festinus regi propinat. Quo accepto tanta hunc confestim somni virtus invasit, quatinus tocius exercitus strepitus eum triduo evigilare nequiret. Fertur autem, quoniam dum familiares hunc modo strepitu, modo tactu inquietarent, apertis oculis nil sentire, nil loqui posse perfecte. Positus tamen in mentis exessu 89 , mugitum reddere, non verba edere, videbatur. Hujus quippe rei accio repedare omnes compulit, non pugnare.
 
 
-[0805C] {#pl.136.0805c}
+[805C] {#pl.136.805c}
 33. Credo autem, Arnulfum regem justa severi judicis hujusmodi pestem incurrisse censura. Secundae enim res dum imperium hujus ubiubi magni facerent, virtuti suae cuncta tribuit, non debitum omnipotenti Deo honorem reddidit. Sacerdotes Dei vincti trahebantur, sacrae virgines vi obprimebantur, conjugatae violabantur. Neque enim ecclesiae confugientibus poterant esse asylum. In his namque simbolam faciebant, gestus turpis, cantus ludicres, dibachationes. Sed et mulieres eodem publice, pro nefas, prostituebantur.
 34. Denique redeuntem regem magna cum valetudine Arnulfum palatim rex Wido persequitur. Cumque Arnulfus Bardonis montem conscenderet, hoc suorum consilio definivit, quatinus Berengarium lumine privaret, sicque securus Italiam obtineret. Cognatorum vero Berengarii unus, qui non parva Arnulfo regi familiaritatis gratia inherebat, hujusmodi consilium ut agnovit, absque mora Berengario patefecit. Qui mox ut sensit, lucerna quam ante Arnulfi regis praesentiam tenuerat alii tradita, fugiit, atque Veronam percitus venit.
 
 
-[0806A] {#pl.136.0806a}
+[806A] {#pl.136.806a}
 35. Omnes extunc Italienses Arnulfum floccipendere, nichili habere. Unde cum Ticinum veniret, non modica horta est in civitate sedicio; tantaque istic exercitus strages facta est, ut cripte civitatis, quas alio nomine cloacas dicunt, horum cadaveribus replerentur. Quod Arnulfus cernens, quoniam per Veronam non potuit, per Hannibalis viam, quam Bardum 90 dicunt, et montem Iovis repedare disponit. Cumque Eporegiam pervenisset, Anscarius marchio istic aderat, cujus et hortatu civitas rebellabat. Verum hoc Arnulfus jurejurando promiserat, nunquam se a loco eodem discessurum, quoad praesentiae suae praesentarent Anscarium. Is autem, ut erat homo valde formidolosus, ei omnino similis quo de Maro ait: 91 : Largus opum, lingua melior, sed frigida bello Dextera, de castello exiit, et juxta murum civitatis in cavernis petrarum latuit. Hoc autem eo fecit, quatinus licite possent regi Arnulfo satisfacere, Anscarium in urbe non esse. Itaque jusjurandum rex istud accepit, atque iter quod ceperat abiit.
 
 
-[0806B] {#pl.136.0806b}
+[806B] {#pl.136.806b}
 36. ( An. 899, Dec. 8.) Profectusque in propria, turpissima valetudine expiravit. Minutis quippe vermibus quos pedunculos aiunt vehementer affictus, spiritum reddidit. Fertur autem, quod praefati vermes adeo scaturrirent, ut nullis medicorum curis minui possent. Utrum vero pro tam immenso scelere, Hungariorum scilicet emissione, secundum prophetam duplici sit contricione attritus, an ex presenti supplicio consequeretur veniam in futuro (Jer. XVII, 13) , soli illius scientiae dimittamus, quo de Apostolus dicit: « Nolite ante tempus judicare, donec veniat Dominus, qui et inluminabit abscondita tenebrarum et manifestabit consilia cordium; et tunc laus erit unicuique a Deo (I Cor. IV, 5) . »
 
 
-[0806C] {#pl.136.0806c}
+[806C] {#pl.136.806c}
 37. ( An. 896.) Justus igitur Deus uxori Widonis, quae huic paraverat mortem, parat viduitatis dolorem. Sicut enim praefati sumus, dum redeuntem Arnulfum Wido rex e vestigio sequeretur, justa fluvium defunctus est Tarum. Cujus obitum Berengarius ut audivit, festinus Papiam venit, regnumque potenter accepit. Fideles vero fautoresque Widonis, veriti ne ab eis inlatam Berengarius ulcisceretur injuriam, et quia semper Italienses geminis uti dominis volunt, quatinus alterum alterius terrore coherceant, Widonis regis defuncti filium, nomine Lambertum, elegantem juvenem, adhuc ephoebum nimisque bellicosum, regem constituunt. Cepit denique hunc adire populus, Berengarium deserere. Cumque Berengarius Lamberto, magno cum exercitu Papiam tendenti, copiarum paucitate obviare nequiret, Veronam petiit, isticque securus deguit. Non post multum vero temporis Lambertus rex cum esset vir severus, principibus gravis est visus. Unde et legatos Veronam dirigunt, regem Berengarium ad se venire, Lambertum vero expellere petunt.
 
 
-[0807A] {#pl.136.0807a}
+[807A] {#pl.136.807a}
 38. Magimfredus praeterea, praedives Mediolanensis urbis comes, quinquennio huic rebellis extiterat; qui non solum urbem in qua rebellis erat, Mediolanium scilicet, defenderat, verum etiam vicina circumquaque loca Lamberto servientia nimis depopulabat. Quod factum rex non passus est abire inultum 92 , psalmographum 93 illud persepe ruminans: « Cum accepero tempus, ego justitias judicabo (Psal. LXXIV, 3) . » Nam post paululum capitis hunc jusserat damnare sententia. Quae res terrorem cunctis Italiensibus non minimum adtulit.
 
 
-[0807B] {#pl.136.0807b}
+[807B] {#pl.136.807b}
 39. ( An. 898.) Denique hoc eodem tempore Adelbertus, illustris Tuscorum marchio, atque Ildeprandus, praepotens comes, huic nisi sunt rebellare. Tantae quippe Adelbertus erat potentiae, ut inter omnes Italiae principes solus ipse cognomento diceretur Dives. Huic erat uxor nomine Berta, Hugonis, nostro post tempore regis, mater; cujus instinctu tam nefaria cepit ipse facinora. Nam collecto exercitu, cum Ildeprando comite constanter Papiam tendere festinat.
 40. Lambertus interea rex, harum rerum inscius, in Marinco, 40 ferme milibus Papia distans, venationibus occupatur. Cumque praefati marchio et comes cum immenso sed invalido Tuscorum exercitu Bardonis montem transirent, Lamberto regi medio in nemore venanti, ut sese res habuerat, nuntiatur. Is vero, sicut erat animi constans viribusque potens, suos non passus est milites prestolari; sed collectis quos secum habuerat, centum ferme militibus, cursu prepeti eis obviare festinat
 
 
-[0807C] {#pl.136.0807c}
+[807C] {#pl.136.807c}
 41. Jamiam Placentiam venerat, cum hi 94 justa fluvium Sesterionem ad burgum 95 , in quo sanctissimi 96 et praetiosi martyris Domini corpus positum veneratur, castra metasse nuntiantur. Ignorantes itaque quid superventura nox pareret, temetolenti post nonnulla inutilia tragodimata, id est cantiones, somno sese dedere, stertere; nauseam alii sumptus intemperantia facere. Rex igitur, cum animi ferox tum ingenio callens, in ipso eos noctis conticinio opprimit, dormientes ferit, oscitantes jugulat. Ventum denique ad ipsos est, qui hujus ductores exercitus erant. Cumque iis non ex multitudine alius, sed rex ipse praeclari hujus facinoris nuntius esset, non dico pugnandi, verum fugiendi terror ipse abstulit facultatem. Verum Ildeprandus, fuga lapsus, Adelbertum intra animalium praesepe latitantem dereliquit. Qui dum repertus esset atque ante regis praesentiam ductus, eum ilico ita convenit: « Sibillino spiritu uxorem tuam Bertam prophetasse credimus, quae te scientia sua regem aut asinum facturam promisit. Verum quia regem noluit, aut, ut magis credendum est, non potuit, asinum, ne mentiretur, effecit, dum te cum Arcadiae pecuaribus ad praesepe declinare coegit! » Preterea hoc cum isto nonnulli capiuntur, vinciuntur, Papiam ducuntur, custodie mancipantur.
 
 
-[0808B] {#pl.136.0808b}
+[808B] {#pl.136.808b}
 42. His ita gestis, rex iterum Lambertus praefato in loco Marinco venationibus occupatur ( Oct. Nov. ) quoad omnium principum decreto, quid super captis agendum esset, deliberaretur. Sed o utinam venatio haec feras, non caperet reges! Aiunt sane, hunc, dum, sicut moris est, apros efreni 97 sectaretur equo, cecidisse collumque fregisse. Verum 98 assertioni huic fidem prebere non absurdum esse non dico. Est enim alia mortis hujus, quae mihi verisimilior videtur, atque omnibus a populis narratur, assertio. Magimfredus Mediolanensis urbis comes, cujus paulo superius fecimus mentionem, dum pro scelere in rem publicam atque in regem commisso capitis juditio damnaretur, unicum possessionis suae vicarium, Hugonem filium, dereliquit. Quem dum Lambertus rex cum forma egregia tum nonnullos superare videret audatia, animi sui non parvum pro patris morte dolorem collatis nisus est beneficiis mulcere quamplurimis. Unde et eum praeter ceteros familiaritatis privilegio dederat. Factum est autem, dum Lambertus rex nominato in loco Marinco venaretur 99 ,--est enim eodem mirae magnitudinis et amoenitatis lucus adeo venationibus aptus--huc illucque cunctis, ut moris est, discurrentibus, hoc cum uno scilicet Hugone ipsum solummodo in nemore remansisse. Cumque rex aprum in transitu praestolaretur, diuque multum remorante longa expectatione lassaretur, paululum sese quieti dedit, vigiliae custodiam huic infido, quasi fido, commitens. Igitur absentibus cunctis, Hugonis mens custodis, immo proditoris atque carnificis, collatorum beneficiorum immemor plurium, patris mortem animo cepit revolvere. Non consideravit genitorem suum justam incurrisse necem; jusjurandum, regi quod fecerat, violare non metuit; vicarium se Judae, domini nostri Jesu Christi proditoris, appellari non erubuit; et quod est gravius, sempiternum suplicium subiturum sese non timuit; verum conamine toto virium, ligno non modico dormienti collum fregit. Gladio 100 quippe ferire timuit, ne peccati hujus auctorem res eum manifesta probaret. Eo namque mens perversa ita egit, ut non gladii cicatrix, sed ligni manifesta collisio, hunc repperientibus fidem darent equo cecidisse, collique fraccione hominem exivisse. Latuitque per annos res quam plurimos. Sed dum processu temporis Berengarius rex, nullo sibi resistente, regnum viriliter obtineret, ipse reatus proprii, sicut fuerat auctor, extitit proditor, implevitque 101 illud quod rex et propheta canit: « Quoniam laudatur peccator in desideriis animae suae, et iniqua gerens benedicitur (Psal. X, 3) . » Sed et aliud fecisse minime potuit propter haec ipsius Veritatis verba dicentis: « Nichil opertum, quod non reveletur, et occultum, quod non in publicum veniat (Matth. X, 26) . »
 
 
-[0810A] {#pl.136.0810a}
+[810A] {#pl.136.810a}
 43. His ita gestis, rex Berengarius ampliori pristina dignitate regia honoratur; Adelbertus marchio et ceteri ad propria destinantur.
 44. Juvat autem, pater karissime, tanti hujus obitum regis et deflendo scribere et scribendo deflere. Inerat namque illi honesta morum probitas, sancta et formidolosa severitas, et quem juventus ornabat in corpore splendida, mentis canities decoraverat sancta. Plane plus ipse rei publicae, quam res publica decoris ei contulerat. Quod si non cita mors hunc raperet, is esset qui post Romanorum potentiam totum sibi orbem viriliter subjugaret.
 
 
-[0810B] {#pl.136.0810b}
+[810B] {#pl.136.810b}
 EXPLICIT LIBER PRIMUS.
 
 ### LIBER SECUNDUS.
@@ -262,17 +261,17 @@ LIBER SECUNDUS.
 INCIPIUNT CAPITULA LIBRI SECUNDI.
 
 
-[0809] {#pl.136.0809}
+[809] {#pl.136.809}
 1. De eo quod post mortem Arnulfi Hlodoicus filius ejus rex constituitur.
 
 
-[0809B] {#pl.136.0809b}
+[809B] {#pl.136.809b}
 2. Hungarii audita nece Arnulfi Bagoariam petunt.
 3. Hulodoicus bellum Hungariis parat juxta Lemannum.
 4. Hungarii positis insidiis Hulodoici milites vincunt.
 
 
-[0809C] {#pl.136.0809c}
+[809C] {#pl.136.809c}
 5. Fugiens Hulodoicus: Hungarii Francorum Saxonum et Suevorum terram depraedantur.
 6. De rebellione Adelberti comitis, et qualiter decipiente Hattone archiepiscopo sit decollatus.
 7. Exploratores regressi quod consilium dederint.
@@ -282,19 +281,19 @@ INCIPIUNT CAPITULA LIBRI SECUNDI.
 11. Fugientes pagani christianis pacem petunt, quam non adquirunt.
 
 
-[0809D] {#pl.136.0809d}
+[809D] {#pl.136.809d}
 12. De proludio pugnae, in quo vincerunt Hungarii postquam fugerunt.
 13. De eo quod propter defatigatos 102 equos super fluvium Brentam pagani christianos praestolarentur, eisque pacem quaererent 103 , quam non dederunt.
 14. Quod consilium Hungarii ob desperationem invenerint, et quid dixerint.
 15. Quomodo Hungarii positis insidiis super christianos irruunt 104 et vincunt.
 
 
-[0810B] {#pl.136.0810b}
+[810B] {#pl.136.810b.2}
 16. Quod victoriam non pro eorum fortitudine, sed pro christianorum peccato habuerint.
 17. Quod eo tempore Hulodoicus rex Francorum moritur, et Chunradus pro eo ordinatur
 
 
-[0810C] {#pl.136.0810c}
+[810C] {#pl.136.810c}
 18. Qui sub eo principes erant, inter quos et Heinricus Saxonum dux erat.
 19. De eo quod Heinricus et caeteri principes Chunrado rebellaverint regi, et ab eo victi fuerint, et quia Arnaldus in Hungariam fugerit 105 .
 20. Chuonradus rex moriens principes omnes de pace, et ut Heinricum regem constituant, exhortatur, cui et regalia ornamenta transmittit.
@@ -304,7 +303,7 @@ INCIPIUNT CAPITULA LIBRI SECUNDI.
 24. Audita Hungarii morte Chuonradi, Saxoniam ingrediuntur.
 
 
-[0810D] {#pl.136.0810d}
+[810D] {#pl.136.810d}
 25. Rex Heinricus, quamquam infirmus, eis occurrit.
 26. Qualiter ad pugnam suos exhortatus sit milites.
 27. De bono voto Heinrici regis.
@@ -312,7 +311,7 @@ INCIPIUNT CAPITULA LIBRI SECUNDI.
 29. Hungarii, sciscitatis captivis de bello, exploratores mittunt.
 
 
-[0811A] {#pl.136.0811a}
+[811A] {#pl.136.811a}
 30. De pugna cum Hungariis commissa.
 31. De bono consilio Heinrici regis et victoria ejus, et ubi sit ipsa depicta victoria.
 32. De Hulodoico quodam, quem Italici super se regnare invitant.
@@ -322,7 +321,7 @@ INCIPIUNT CAPITULA LIBRI SECUNDI.
 36. Quod Adelbertus, Tusciae provinciae potens marchio, instinctu Bertae uxoris sue Berengarium deserit, et propter Hulodoicum, ut veniat, mittit.
 
 
-[0811B] {#pl.136.0811b}
+[811B] {#pl.136.811b}
 37. Hulodoicus ab Italiensibus suscipitur, et Veronam Berengarius fugiit, a qua et expulsus a Hulodoico est.
 38. Hulodoicus Luccam proficiscitur et decenter ab Adelberto suscipitur.
 39. Hulodoicus ob Adelberti potentiam invidia tangitur, ob quam ab ejus fidelitate Adelbertus separatur.
@@ -331,7 +330,7 @@ INCIPIUNT CAPITULA LIBRI SECUNDI.
 42. De Hungariis qui eo tempore Italiam laniabant.
 
 
-[0811C] {#pl.136.0811c}
+[811C] {#pl.136.811c}
 43. De Saracenis de Fraxeneto, qui partem Italiae vastabant et usque Aquas pervenerant.
 44. De Africanis Saracenis, qui Appuliam, Calabriam, Beneventum occupaverant et Garelianum montem pro munitione habebant.
 45. Qua occasione Saraceni ab Africa 106 exierint.
@@ -341,14 +340,14 @@ INCIPIUNT CAPITULA LIBRI SECUNDI.
 49. De quodam Africano, qui ad papam venit, eique, quomodo cum Africanis pugnare posset, consilium dedit.
 
 
-[0811D] {#pl.136.0811d}
+[811D] {#pl.136.811d}
 50. Quod idem Africanus insidiis positis ceteros occiderit.
 51. De consilio Landulfi, Beneventanorum principis.
 52. De eo quod papa Constantinopolim directis nuntiis adjutorium ab imperatore acceperit, et cum Poenis pugnaverit.
 53. Quod Greci mox ut veniunt, castrum juxta montem constituunt.
 
 
-[0812A] {#pl.136.0812a}
+[812A] {#pl.136.812a}
 54. Quod omnes Poeni sint interfecti et capti, et quia visi sunt in bello Petrus et Paulus apostoli gloriosi.
 55. Adelbertus Tuscie 108 provinciae marchio moritur, cujus filius Wido pro eo ponitur; mater vero ejus a Berengario capitur.
 56. Quod 109 suspicati sunt homines Bertam Adelberto filios peperisse.
@@ -357,14 +356,14 @@ INCIPIUNT CAPITULA LIBRI SECUNDI.
 59. Quod eundem Berengarius requisierit, et cur eum habere non possit.
 
 
-[0812B] {#pl.136.0812b}
+[812B] {#pl.136.812b}
 60. De Rodulfo rege Burgundionum, qui filiam ducis Bruchardi 110 acceperat uxorem, et ab Italicis invitatur, ut ad eos veniat et rex eorum fiat.
 61. Qualiter Hungarii, Berengarii regis amici, Odelricum occiderent, Adelbertum vero regis generum et Gislebertum comitem vivos caperent.
 62. Qua calliditate Adelbertus marchio Hungarios deluserit, et vili praetio ab eis redemptus aufugerit.
 63. De Gisleberto capto, flagellato et ante regem ducto, atque ab eo misericorditer dimisso et honorato.
 
 
-[0812C] {#pl.136.0812c}
+[812C] {#pl.136.812c}
 64. De eodem qui ad Rodulfum regem abiit et eum adduxit.
 65. De pugna civili inter Berengarium et Rodulfum exhorta.
 66. Quod Rodulfus victoriam per Bonefatium cognatum suum obtinuit.
@@ -374,7 +373,7 @@ INCIPIUNT CAPITULA LIBRI SECUNDI.
 70. De sciffo aureo a rege Flamberto tradito.
 
 
-[0812D] {#pl.136.0812d}
+[812D] {#pl.136.812d}
 71. Quod Flamberti consilio Berengarius rex sit interfectus.
 72. De regis sanguine usque in praesens tempus in lapide permanente.
 73. De Milone milite qui regem Berengarium vindicavit, et post triduum ejus interfectores suspendit.
@@ -383,261 +382,261 @@ INCIPIUNT CAPITULA LIBRI SECUNDI.
 INCIPIT LIBER SECUNDUS.
 
 
-[0811] {#pl.136.0811}
+[811] {#pl.136.811}
 1. ( An. 900. Jan. 21.) Postquam vitalis calor Arnulfi regis membra deserens, reddidit corpus exanime, suus ipsius filius Hulodoicus rex cunctis a populis ordinatur. Tanti denique casus viri vicinos Hungarios, sicut nec in toto orbe degentes, latere non potuit. Siquidem laeti dies ejus iis fuit omni festivitate jucundior, gazis omnibus praestantior. Quid igitur.
 
 
-[0813A] {#pl.136.0813a}
+[813A] {#pl.136.813a}
 2. Primo namque mortis hujus gnatique sui ordinationis anno, permagno collecto exercitu, Maravanorum gentem, quam virtutis eorum amminiculo rex Arnulfus subdiderat, sibi vendicant; Bagoariorum etiam fines occupant; castra diruunt, eclesias igne consumunt, populos jugulant, et ut magis magisque timeantur, interfectorum sese sanguine potant.
 3. ( An. 910.) Hulodoicus itaque rex, gentis sue depopulationem hujusque intellegens crudelitatem, suorum omnium animos hac formidine inflammat, ut si quemquam bello eodem, quod cum iis acturus esset, deesse contingeret laqueo procul dubio vitam finiret. Innumerabilis denique illa gentis 112 pessime multitudo copiis hujus maximis obviam properare festinat. Nec videas sitientem animam ardentius haustum laticis gelidae, quam praelii diem gentem hanc crudelem appetere; neque enim hanc aliud quam dimicasse juvat. Ut autem ex libro, qui de origine hujus inscribitur 113 didici, horum matres mox pueris editis ferro acutissimo 114 faciem secant, scilicet ut, antequam lactis nutrimenta percipiant, vulnerum tolerantiam subire cogantur. Dant huic assertioni fidem vulnera quae pro deficientium dolore propinqum 115 vivorum corporibus infliguntur. Sanguinemque 116 prout ἄθεοι καὶ ἀσεβοῖς ἄντι τῶν δακρείων athei ke asevis anti ton dacrion, id est sine Deo et impii pro lacrimis, fundunt. Jamjam rex Hulodoicus collecta multitudine Augustam venerat, quae est in Suevorum, Bagoariorum, seu orientalium Francorum confinio civitas, cum insperata, magis autem non optata, gentis hujus nuntiatur vicinitas. Sequenti igitur die secus Lemanni 117 fluminis campos, Martio operi capacitate sui aptos, utraeque acies convenere.
 
 
-[0813C] {#pl.136.0813c}
+[813C] {#pl.136.813c}
 4. Prius itaque ac Titoni croceum linqueret Aurora cubile 118 , Hungariorum gens, necis sitiens, belli avida, hos, videlicet christianos, adhuc opprimit oscitantes; nonnullos namque spicula prius quam clamores evigilarunt, alios vero cubilibus confossos neque strepitus neque vulnera exitarunt 119 ; citius enim ab iis spiritus recessit, atque somnus. Gravis itaque hinc indeque oritur pugna, versique terga ceu in fugam Turci, directis acriter boelis, id est sagittis, plurimos sternunt.
 
 
-[0814A] {#pl.136.0814a}
+[814A] {#pl.136.814a}
 Versus. Nubibus omnipotens Heloim cum condere phoebi Lumina chrisocomi venerandus ceperit atris, Vertice cumque polus summo clangore remugit, Fulgura crebra volant throno demissa Tonantis Ignea: mox trepidant, qui nigrum in candida vertunt, Conscia tum metuunt scelerum sulcare suorum Pectora, vulno 120 pariter ruitura superno:-- Haud secus e vacuis volitant concussa pharetris Spicula, scinduntur validae 121 quîs terga loricae. Concutit ipsa ruens segetes cum grando superba, Fit sonitus, clangorque simul per tecta sonorus, Sic galeae strictis reboant tunc ensibus ictae, Corpora sicque cadunt mutuis confossa sagittis.
 
 
-[0814B] {#pl.136.0814b}
+[814B] {#pl.136.814b}
 Jam septimam descendens Phoebus occupaverat horam, et serenus adhuc Hulodoici partibus Mars favebat, cum Turci, sicut non incallidi, positis ex adverso insidiis, fugam simulant. Quos dum regis populus, doli ignarus, impetu validissimo sequeretur, omni prodeunt ex parte insidiae, et quasivicti ipsi victores interimunt. Rex ipse e victore se victum esse miratur; fitque illi non opinatus gravior casus. Videres equidem saltus, agros, passim cadaveribus stratos, rivos et flumina sanguine permixta rubere; tunc hinnitus equûm, clangorque tubarum, fugientes etiam atque etiam terrere, persequentes magis magisque hortari.
 5. Hungarii praeterea compotes 122 sui effecti, christianorum hac tam inmensa 123 nece propriae non satisfecere nequiciae; sed rabiem ut perfidiae satiarent, Bagoariorum, Suevorum, Francorum, Saxonum omnia deflagrando regna percurrunt. Nec quisquam erat, qui horum praesentiam, nisi labore non parvo naturave munitissimis praestolaretur in locis, factusque est per nonnullos populus hic tributarius annos.
 
 
-[0814C] {#pl.136.0814c}
+[814C] {#pl.136.814c}
 6. 124 Hujus tempore Adelbertus quidam, non quilibet sed magnus ille heros, simultatem non modicam in castello 125 vocabulo Bavemberg contra rem publicam exercebat ( an. 906). Sepe etenim rex Hulodoicus congregatis omnibus super eum irruerat. Cui nominatus heros non juxta castellum, ut a plerisque assolet, sed procul a munitione praeparat bellum. Regis etenim milites priusquam re ipsa hujus audatiam mirarentur, regem praeeuntes pugnae proludio hunc extra castrum illicere atque interficere cogitabant. Adelbertus itaque proludii hujusmodi non solum gnarus, verum etiam debriatus, obviam his tam longe a castro processerat, ut non hunc milites eousque ex adversariis esse cognoscerent, quoad eorum cervicibus istius mucro caedis inpaciens deseviret. Igitur cum septennio ferme Adelbertus heros rebellionem hujusmodi exerceret, sciens Hulodoicus istius audatie fortitudinem haudquaquam se nisi tergiversatione quadam posse devincere, Hattonem Magontinae sedis archiepiscopum, quid sibi super hac re faciendum esset, consuluit. Qui, ut erat versutie pollens: « Desine, ait; ego te securum iis sollicitudinibus reddam. Ego, ut tete adveniat, providebo; tu, ne redeat, curato. » Hatto itaque animi confidentia, qua nonnullas res ex infortunio secundas effecerat, animatus, Bavemberg quasi Adelbertum adiit compassurus. Cui et ait: « Si et non aliam vitam praeter instantem putares, tamen injuste faceres, quod domino tuo rebellis existeres, praesertim cum et quod agis, facias gratis; eo enim quo ferocitate animi vinceris 126 , quantum ab omnibus, praecipue a rege diligaris, non intellegis. Consulenti itaque mihi fidem admitte; jusjurandum accipe, quo sine animi vacillatione de castello exire valeas et redire. Si sacerdotii mei promissionibus minime credis, juramento saltem ne diffidas, quoniam ut te salvum et incolumem de castello hoc eduxero, ita et reducere procurabo. » Adelbertus igitur hujusmodi melle dulcioribus elogiis delibutus, immo deceptus, jusjurandum ab Hattone accepit, eumque, ut secum pranderet, protinus invitavit. Hatto vero tergaversationis, quam exercere post paululum ceperat, non inmemor, eodem se haudquaquam pransurum omnimodis interdixit. Nec mora, Hatto de castello egreditur. Cujus dexteram Adelbertus tenens, mox eum prosequitur. Quem cum extra castellum Hatto conspiceret: « Poenitet, infit, me, heros egregie, quod secundum tuum consultum, praesertim cum perlongum iter immineat, corpus edulio aliquo non refecerim. » Ignorans denique Adelbertus, quantum incommodi quantumve infortunii haec sententia habeat: « Revertamur, ait, domine mi, et ne jejunii 127 maceratione corpus tabescat, cibo saltem paululum recreato. » Conivens itaque ejus peticionibus Hatto, per quam eum eduxit 128 , repedavit et reducens dextera tenens. Haud mora, cibus sumitur, atque ab eis die eadem usque ad regem properatur. Clamor in castris oritur, fit tumultus non modicus, quoniam quidem Adelbertus regem advenisse 129 nuntiatur. Rex praeterea hujus ob adventum non parum exhilaratus, proceres ad se venire atque in juditio residere praecepit. Quibus et ait: « Jam fere septennio Adelbertus quantas strages dederit, quas nobis turbas egerit, quot rapinarum et incendiorum infortunia nobis intulerit, re ipsa potius quam fama deferente percepimus. Unde et sententiam vestram, pro hoc tam praeclaro facinore quid recompensationis inpraesentiarum accipiat, expectamus. » Qui omnium decreto, secundum priscorum instituta regum, majestatis reus adjudicatus, capite truncatur. Verum dum vinctus traheretur ad mortem, Hattonem intuitus: « Perjurii, infit, reus eris, si memet necem incurrere 130 sinis. » Cui Hatto 131 : « Sanum te, inquit, e castro educturum, ita et reducturum promisi; quod me tunc complesse intellexi, cum te e castello eductum, salvum et incolumem 132 quam mox in castellum reduxi. » Tum se istuc advenisse dolens et Hattonis 133 dolum tarde intellexisse suspirans, tam invitus spiculatorem sequitur, quam libenter viveret, si liceret.
 
 
-[0816B] {#pl.136.0816b}
+[816B] {#pl.136.816b}
 7. Paucis igitur interpositis annis, cum nullus esset, qui in orientali australive plaga Hungariis resisteret--nam Bulgariorum gentem atque Grecorum tributariam fecerant--ne quid inexpertum his esset, quae sub meridiano atque occidentali degerent climate visere satagunt nationes. Inmenso itaque innumerabilique collecto exercitu, miseram petunt Italiam. Cumque juxta fluvium Brentam defixis tentoriolis, immo centonibus, triduo exploratoribus directis, terrae situm gentisque multitudinem seu raritatem conciderarent 134 , repedantibus nuntiis hujusmodi responsa suscipiunt: « Planities hec nonnullis plena colonobus, uno, ut cernitis, ex latere montibus asperrimis atque fertilibus, altero mari cingitur Adriatico; opida vero cum nonnulla, cum munitissima. Et gentis quamquam ignoretur inbecillitas aut fortitudo, inmensa tamen conspicitur multitudo. Neque enim tam copiis paucis aggredi hanc hortamur. Verum cum nonnulle sint res quae nos pugnare compellant, triumphus scilicet assuetus, animi fortitudo, pugnandi scientia, opes praesertim quarum desiderio fatigamur, quae hic tot insunt, quot toto in orbe nec vidimus nec videre speravimus; nobis tamen consultis--neque enim longum arduumve remeandi iter est, quod decem potest et eo minus diebus perfici--revertemur, venturo quatinus vere omnibus gentis nostrae collectis fortissimis redeamus, sitque his cum in fortitudine tum noster in multitudine terror. »
 
 
-[0816D] {#pl.136.0816d}
+[816D] {#pl.136.816d}
 8. Nec mora, his auditis, ad propria revertuntur, totamque hiemis asperitatem in fabricandis armis, in acuendis spiculis, in docendis juvenibus belli noticiam, ducunt.
 9. Sol necdum Piscis 135 signum deserens, Arietis occupabat, cum inmenso atque innumerabili collecto exercitu Italiam petunt ( an. 899), Aquilegiam, Veronam, munitissimas pertranseunt civitates, et Ticinum, quae nunc alio excellentiori Papia notatur vocabulo, nullis resistentibus veniunt. Rex igitur Berengarius tam praeclarum novumque facinus--antehac enim neque nomen gentis hujus audierat--satis mirari non potuit. Italorum igitur, Tuscorum, Volscorum, Camerinorum, Spoletinorum, quosdam libris, alios nuntiis directis, omnes tamen in unum venire praecepit, factusque est exercitus triplo Hungariorum validior.
 
 
-[0817A] {#pl.136.0817a}
+[817A] {#pl.136.817a}
 10. Cumque sibi rex Berengarius tot adesse copias cerneret, superbiae spiritu inflatus magisque triumphum de hostibus multitudini suae quam Deo tribuens, solus ipse cum paucis quodam in opidulo degens, voluptati operam dabat. Quid igitur? Tantam mox ut Hungarii contemplati sunt multitudinem, animo consternati, quid facerent deliberare non poterant. Praeliari poenitus formidabant, fugere omnino nequibant. Verum inter utramque hanc aestuationem fugere magis quam praeliari juvat; persequentibusque christianis, Adduam fluvium natando, ita ut nimia festinatione plurimi necti submergerentur, pertranseunt.
 
 
-[0817B] {#pl.136.0817b}
+[817B] {#pl.136.817b}
 11. Hungarii denique, consilio non malo accepto, internuntiis christianos rogant, quatinus, praeda omni cum lucro reddita, ipsi incolumes remeare possent. Quam peticionem christiani funditus abdicantes, his, pro dolor! insultabant, potiusque vincula quis Hungarii vincirentur, quam arma quibus necarentur, exquirunt. Cumque pagani christianorum animos hoc pacto mulcere nequirent, vetus rati melius consilium, cepta sese liberare satagunt fuga, sicque fugiendo in Veronenses latissimos campos perveniunt.
 
 
-[0817C] {#pl.136.0817c}
+[817C] {#pl.136.817c}
 12. Christianorum primi horum jam novissimos insecuntur; fitque eodem pugnae proludium, in quo victoriam habuere pagani. Validiore vero propinquante exercitu, fugae non immemores, ceptum iter percurrunt.
 13. Veneruntque christicolae cum idololatribus pariter juxta fluvium 136 Brentam; equi enim nimium defatigati 137 fugiendi copiam negabant 138 Hungariis. Simul igitur utraeque acies convenere, memorati tantummodo fluvii alveo separatae. Hungarii denique nimio terrore coacti, omnem suppellectilem, captivos, arma omnia, equos, singulis tantum quibuscum remeare possent retentis, dare promittunt; hoc praeterea in honore suae petitionis adjungunt, ut si vita tantum comite datis omnibus illos remeare permitterent, se numquam amplius Italiam ingressuros, filiis suis obsidibus datis, promitterent. Verum heu! christiani superbiae tumore decepti, minis paganos, ceu jam victos, insecuntur, eisque continuo hujusmodi apologiam ἀπολογείαν, id est responsionem, remittunt: « Si contraditum nobis, praesertim a contraditis jamque canibus mortuis, munus reciperemus, foedusque aliquod iniremus. » Insanos capite non sanus juraret Orestes!
 
 
-[0818A] {#pl.136.0818a}
+[818A] {#pl.136.818a}
 14. Hac igitur Ungarii legatione desperati, collectis in unum fortissimis, tali sese mutuo sermone solantur: « Si hac, quae inpraesentiarum cernitur, luce perdita, nichil est quod deterius proveniri possit hominibus, et quia locus praeci nullus, fugiendi spes omnis ablata, colla summittere mori est, quid verendum nobis est, tela inter ipsa ruere, morte mortem inferre? Numquid non fortunae, et non imbecillitati casus deputandus est noster? Viriliter enim pugnando occumbere, non est mori, sed vivere. Hanc famam tantam, hanc κλιρονομείαν, clironomian, id est hereditatem, ut a patribus nostris accepimus, nostris etiam relinquamus heredibus. Nobis debemus, nobis saltem credere expertis, qui copiarum paucitate nonnunquam plurimos stravimus. Invalidae plebis sane congregatio plurima ad cedem est tantum exposita. Sed et Mars fugentem 139 saepissime perhimit, dimicantem fortiter protegit. Hi enim qui nobis supplicantibus non miserentur, ignorant, neque mente percipiunt, quia vincere quidem bonum est, supervincere nimis invidiosum. »
 
 
-[0818B] {#pl.136.0818b}
+[818B] {#pl.136.818b}
 15. Hac itaque ex horatione utcumque animos recreati, tres in partes insidias ponunt, recta ipsi fluvium transeundo hostes in modios ruunt. Christianorum enim plurimi longa propter internuntios exspectatione fatigati, per castra, ut cibo recrearentur, descenderant; quos tanta Hungarii celeritate confoderant, ut in gula cibum transfigerent aliis, quibusdam equis fugam negarent ablatis, eoque illos levius perhimebant, quo sine equis eos esse conspexerant. Ad augmentum denique perditionis christianorum non parva inter eos erat discordia. Nonnulli plane Hungariis non solum pugnam non inferebant, sed ut proximi caderent anhelabant; atque ad hoc perversi ipsi perverse fecerant, quatinus dum proximi caderent, soli ipsi quasi liberius regnarent. Qui dum proximorum necessitatibus subvenire neglegunt eorumque necem diligunt, ipsi propriam incurrunt. Fugiunt itaque christiani, seviuntque pagani, et qui prius supplicare muneribus nequibant, supplicantibus postmodum parcere 140 nesciebant. Interfectis denique fugatisque christianis, omnia Hungarii regni loca saeviendo percurrunt. Neque erat qui eorum praesentiam nisi munitissimis forte praestolaretur in locis. Illorum sane adeo praevaluerat virtus, quatinus eorum pars quedam Bagoariam, Sueviam, Franciam, Saxoniam, quedam vero depopularetur Italiam.
 
 
-[0818D] {#pl.136.0818d}
+[818D] {#pl.136.818d}
 16. Neque enim hoc eorum meruerat virtus, sed verus Domini sermo, terra coeloque durabilior, mutari non poterat, quemadmodum per Hyeremiam prophetam omnibus nationibus in persona domus Israel comminatur dicens: « Ecce ego adducam super vos gentem de longinquo, gentem robustam, gentem antiquam, gentem cujus ignorabis linguam, nec intelleges quid loquatur. Pharetra ejus quasi sepulcrum patens, universi fortes, et comedet segetes tuas, et panem tuum devorabit; filios tuos et filias tuas comedet, gregem tuum; et armenta tua comedet, vineam tuam et ficum tuam; et conteret urbes munitas tuas, in quibus tu habes fidutiam, gladio. Veruntamen in diebus illis, ait dominus Deus, non fatiam vos in consummatione (Jer. V, 15-17) . »
 
 
-[0819A] {#pl.136.0819a}
+[819A] {#pl.136.819a}
 17. Hac igitur eadem tempestate Hulodoicus rex moritur ( an. 911, Nov. 8). Chunradus Francorum ex genere oriundus, vir strenuus bellorumque exercitio 141 doctus, rex cunctis a populis ordinatur.
 
 
-[0819B] {#pl.136.0819b}
+[819B] {#pl.136.819b}
 18. Sub quo potentissimi principes Arnaldus in Bagoaria, Bruchardus in Suevia, Everardus comes potentissimus in Francia, Giselbertus dux in Lotharingia, erant. Quos inter Heinricus, Saxonum et Turingiorum praepotens dux, clarebat.
 19. Secundo itaque regni hujus susceptionis anno (913) memorati principes huic, praesertim Heinricus, rebelles extiterant. Quos Chuonradus rex tam sapientiae vigore quam fortitudinis robore superavit suamque ad fidelitatem perduxit. Arnaldus autem ejus nimio, terrore coactus, cum uxore et filiis ad Hungarios fugit ( an. 917), deguitque eodem, quoad vitalis aura Chuonradi regis rexerat artus.
 
 
-[0819C] {#pl.136.0819c}
+[819C] {#pl.136.819c}
 20. Septimo denique regni sui anno vocationis suae ad Deum tempus agnovit ( an. 918, Dec. 23). Cumque 142 memoratos principes se adire fecisset, Heinrico solummodo non praesente, ita convenit: « Ex corruptione ad incorruptionem, ex mortalitate ad immortalitatem vocationis meae tempus, ut cernitis, praesto est; proin pacem vos concordiamque sectari etiam atque etiam rogo. Me hominem exeunte, nulla vos regnandi cupiditas, nulla praesidendi ambitio inflammet. Heinricum, Saxonum et Turingiorum ducem prudentissimum, regem eligite, dominum constituite. Is enim est et scientia pollens, et justae severitatis censure habundans. » His ita prolatis, propriam coronam non auro, quo poene cujuscumque ordinis principis pollent, verum gemmis praeciosissimis, non solum inquam ornatam, sed gravatam, sceptrum etiam cunctaque regalia indumenta, in medium venire praecepit, ac prout valuit hujusmodi verba effudit: « Heredem regiaeque dignitatis vicarium regalibus his ornamentis Heinricum constituo; cui ut obediatis, non solum consulo, sed exoro. » Quam jussionem interitus, et interitum mox est oboedientia prosecuta. Ipso namque mortem obeunte, memorati principes coronam cunctaque regalia indumenta Heinrico duci contulerunt; atque ut rex Chuonradus dixerat, cuncta per ordinem enarrarunt. Qui regiae dignitatis culmen et prius humiliter declinavit, ac paulo post non ambitiose suscepit. Verum nisi pallida mors, quae pauperum tabernas regumque turres aequo pulsat pede 143 , Chuonradum regem tam citissime raperet, is esset, cujus nomen multis mundi nationibus imperaret.
 
 
-[0820A] {#pl.136.0820a}
+[820A] {#pl.136.820a}
 21. Hoc eodem tempore Arnaldus cum uxore et filiis Hungaria rediens, honorifice a Bogoariis atque ab orientalibus suscipitur Francis. Neque enim solum suscipitur, sed ut rex fiat, ab iis vehementer hortatur. Rex Heinricus cum obtemperare suis omnes jussionibus, Arnaldum solummodo resistere cerneret, pervalido collecto exercitu, Bagoariam tendit. Quod Arnaldus ut audivit, ejus non passus est in Bagoaria praestolari adventum; verum collectis, quibus valuit, copiis, huic obviam 144 properat ( an. 921). Cuperat sane et ipse rex fieri. Cumque in eo esset, ut bellum pariter inire deberent, sicut vir sapiens et Dei timens rex Heinricus cogitans ex utraque parte inrecuperabile posse damnum accidere Arnaldo 145 , quatinus cum solo solus loquatur, denuntiat. Putans igitur Arnaldus, quo singulari se acciret certamine, ad condictum locum solus hora statuta pervenit.
 
 
-[0820B] {#pl.136.0820b}
+[820B] {#pl.136.820b}
 22. Quem sibi obviam properantem rex Heinricus tali est sermone adgressus: Insana Domini jussis quid mente resistis? Quod populus regem me cupit esse, scias, Imperio Christi, quo constat machina mundi; Tartarus hunc metuit, hunc Flegeton timuit; Conterit hic nitidos reges dudumque tremendos Sublimesque volens; erigit hic miseros, Quo meritas Domini laudes per secula solvant. Tune, superbe, reus, perfide, dure, ferox, Invidiae stimulis sevaque cupidine tactus, Corpora christicolum perdere valde sitis? Si regem populus cuperet praeponere temet, Protinus is essem, qui magis hoc 146 cuperet. Hoc igitur quadrifario dicendi genere, copioso scilicet, brevi, sicco et florido, rex Heinricus, ut erat animi prudens, Arnaldi animum mulcens, ad suos rediit.
 
 
-[0820D] {#pl.136.0820d}
+[820D] {#pl.136.820d}
 23. Arnaldus vero, cum suis haec omnia retulisset, hujusmodi ab eis audivit ἀπόκρισην, apocrisin, id est responsionem: « Sapientis illius, immo sapientiae verae sententiam, quae ait: Per me reges regnant, principes imperant, et prudentes justitiam decernunt (Prov. VIII, 15) , illamque Apostoli dicentis 147 quod omnis ordinatio a Deo est, et qui potestati resistit, Dei ordinationi resistit (Rom. XIII) , quis ambigit? Neque enim in hujus electione totius populi posset esse animus unus, si a Trinitate summa, quae Deus unus est, ante mundi constitutionem non esset electus. Si bonus fuerit, diligendus erit, Deusque in eo laudandus; si vero malus, equanimiter tolerandus. Subditorum namque plerumque exigunt merito, quatinus nonnumquam a praelatis graventur, non regantur. Aequum autem justumque nobis videtur, ut a caeteris non dissentiens, hunc regem eligeres, ipse vero te, ut tam fortunatum et praedivitem virum hoc pacto bearet, animique tui furorem mulceret, ut quod decessores non habuere tui, tibi concedatur, scilicet quatinus totius Bagoariae pontifices tunc subjaceant dicioni, tueque sit potestati, uno defuncto, alterum ordinare. » Conivens igitur Arnaldus suorum hoc optimo bonoque consilio, Heinrici regis miles efficitur, et ab eo, ut jam dictum est, concessis totius Bagoariae pontificibus honoratur.
 
 
-[0821B] {#pl.136.0821b}
+[821B] {#pl.136.821b}
 24. Per idem tempus dum Chuonradi regis interitum atque Heinrici in regnum successionem audirent Hungarii ( an. 919), tali sese sunt mutuo sermone adgressi 148 : « Rex forte novus novis uti legibus cupit. Copiis igitur collectis non minimis, ascendamus; scrutemurque, debita utrum rex Heinricus velit tributa persolvere. Quod si non, ut credimus, regibus dissentit a ceteris, regnum ejus cede atque inmensis depopuletur 149 incendiis. Non Bagoariorum, sed Saxonum, ubi rex ipse est, primo fines occupemus; ut, si forte, quod non speramus, congregare exercitum velit, neque de Lotharingia, neque de Francia, neque de Suevia, neque de Bagoaria, ei mature occurrere 150 possit. Sed et Saxonum ac Turingiorum 151 terra facile depopulatur, quae nec montibus adjuta nec firmissimis oppidis est munita. »
 
 
-[0821C] {#pl.136.0821c}
+[821C] {#pl.136.821c}
 25. Rex Heinricus gravissima valetudine detinetur ( an. 933), et Hungariorum ei adventus proxime nuntiatur. Vix finetenus nuntiantis 152 verba audierat, cum directis per Saxoniam nuntiis, post quatriduum quotquot poterat capitali sententia se adire commendat. Validissimo igitur per quatriduum congregato exercitu,--est enim Saxonum mos 153 laudandus atque immitandus, quatinus annum post unum atque duodecimum nemini militum bello deesse contingat--etsi corporis invalidus viribus, mentis tamen vigore animatus, prout valuit aequum conscendit, atque collectis in unum copiis, hujusmodi eas verbis ad pugnandi rabiem exitavit 154 : 26. Inclita Saxonum Ceu leo frendens Bella per innumera Gens erat olim. Restitit haec Karolo Ense cruento, Qui sibimet totum Straverat orbem 155 ; Fugiit hic victus Victor ubique Quod sibi nos rediens Subdidit 156 omnes, Id Domini pietas Gessit, ob hoc quod Participes voluit Esse salutis. Nunc mala Turcorum Nescia Christi Gens, inimica Deo, Gaudet in omnem Eclesiae populum Ducere ferrum. Pro dolor, heroes, Heus mage, quod nunc Subdere nostra volunt Colla tributo! Sumite nunc animos More virili! Membra secare praecor Vique ferire! Sit furor heus ardens, Sancta cupido; Hec Stigias 157 referant Munera ad undas, Et calidos numerent Igne trientes!
 
 
-[0822A] {#pl.136.0822a}
+[822A] {#pl.136.822a}
 27. Talibus itaque rex exhortationibus ad pugnam suorum accendi animos videns, indicto cunctis silentio, haec iterum divini munere flaminis tactus adjecit: « Priscorum facta regum, sanctorum scripta Patrum nobis, quid agere debeamus, insinuant. Non enim est Deo difficile paucis plures sternere, si tamen horum qui id agere cupiunt, fides meretur; fides, inquam, non professionis tantum, sed operis, non solummodo oris, set etiam cordis. Voveamus itaque, ac secundum Psalmistam vota reddamus, ego, inquam, ego prius, qui dignitate videor et ordine primus. Simoniaca heresis Deo invisa, et a beatissimo apostolorum principe Petro damnata, quae a decessoribus nostris hactenus est temere custodita, modis omnibus a nostro sit regno expulsa. Conectet invicem unitatis caritas, si quos diaboli divisit calliditas. »
 
 
-[0822C] {#pl.136.0822c}
+[822C] {#pl.136.822c}
 28. Rex nonnulla his similia dicere cuperat, cum volipes nuntius Hungarios in Meresburg, quod est in Saxonum, Turingiorum 158 , et Sclavorum confinio castrum, esse nuntiabat. Adjecerat etiam, eos non modicam parvulorum ac mulierum habere praedam, virorum vero inmensam fecisse stragem; condixerant enim a decimo et deinceps anno neminem se superstitem relicturos, quatinus per hoc terrorem non parvum Saxonibus adhiberent. Rex igitur, ut erat animi constans, talibus non terretur; verum magis magisque, ut pro patria pugnare ac laudabiliter debeant occumbere, exhortatur.
 29. Vinctos interea Hungarii, si inpugnari debeant, sciscitantur. Cumque ab his non aliter posse fieri testaretur, exploratoribus dilectis 159 , si hoc verum esse posset, exquirunt. Profecti denique exploratores, Heinricum regem inmenso cum exercitu juxta praefatum oppidum Meresburg contemplantur. Denique vix ad suos poterant reppedare, adventum exercitus nuntiare; neque enim his fuerat alius, verum rex ipse, belli nuntius.
 
 
-[0823A] {#pl.136.0823a}
+[823A] {#pl.136.823a}
 30. Haud mora, bellum incipitur, atque ex christianorum parte sancta ac mirabilis vox Κύριε ἔλεισον, kyrie eleison, ex eorum vero turpis et diabolica hui, hui, frequenter auditur.
 31. Dederat rex Heinricus suis ante belli inchoationem hujusmodi sapiens ac salubre consilium: « Cum ad Martis ludium 160 ceperitis properare, nemo sotium velotiori, quamquam habeat, temptet equo praeire. Verum clipeis altrinsecus operti, primos super scuta sagittarum ictus recipite; deinde cursu rappido impetuque 161 vehementissimo super eos irruite, quatinus non prius vobis secundo sagittarum possint ictus emittere, quoad vestrorum sibi armorum sentiant vulnera pervenisse. » Saxones igitur admonitionis hujus saluberrimae non inmemores, ordinata aequaliter acie currunt, nec est qui velociori tardiorem transeat equo; verum clipeis, ut rex dixerat, altrinsecus cooperti, sagittarum super clipeos recipiunt ictus innocuos; deinde, ut vir prudentissimus dixerat, super hos cursu praepeti veniunt, adeo ut eorum prius vita cum gemitu fugeret, quam secundo jaculorum fulmina mitterentur. Fitque divini muneris pietate, ut potius hos fugere quam praeliari juvet. Velox tunc sonipes piger queritur 162 ; falerarum praeterea decor armorumque honor non Hungariis tutelae, sed honeri erant. Abjectis quippe arcubus, dimissis spiculis, faleribus etiam, quo expeditius equi currerent, projectis, fugae solummodo operam dabant. Verum omnipotens Deus, qui pugnandi eis audatiam tulerat, fugiendi etiam copiam omnino negabat. Caesis igitur fugatisque Hungariis, inmensa captivorum turba dissolvitur, atque in letitiae cantum vox gemitus permutatur. Hunc vero triumphum tam laude quam memoria dignum, ad Meresburg rex in superiori cenaculo domus per ζογραφεῖαν, zographian, id est picturam, notare praecepit, adeo ut rem veram potius quam verisimilem videas.
 
 
-[0823C] {#pl.136.0823c}
+[823C] {#pl.136.823c}
 32. Dum haec aguntur, Italienses poene omnes Hulodoicum quendam, Burgundionum sanguine genitum, nuntiis directis invitant, ut eos adveniat 163 , regnumque Berengario auferat sibique obtineat.
 33. Hujus vero tam turpis sceleris auctor Adelbertus Eporegiae civitatis marchio erat, cui et idem Berengarius filiam suam, nomine Gislam, conjugio copularat 164 ; ex qua et filium genuerat, cui avi sui vocabulum dederat. Iste est, inquam, iste Berengarius ille, cujus inmensitate tyrannidis tota nunc luget Italia, cujusque lenocinio a quibuscumque gentibus perhimitur, non juvatur. Sed ut ad rem redeamus, satis nunc dixisse sufficiat.
 
 
-[0824A] {#pl.136.0824a}
+[824A] {#pl.136.824a}
 34. Preterea idem Adelbertus, quod bonis omnibus cavendum est, nequissimi moris 165 fuit. Nam dum fervente sanguine juvenilem duceret vitam, mirae humanitatis miraeque 166 sanctitatis fuit, adeo sane ut si ei a venatione redeunti pauper occurreret 167 , aliudque ei deesset quod illi praestare nequiret, cornu protinus, quod ejus collo fibulis aureis dependebat, sine dilatione concederet, rursumque ab eodem, quanti estimabatur, adquireret. Tam dirae autem postmodum factus est famae, ut hujusmodi vera de eo tam a majoribus quam a pueris cantio diceretur. Et quia sonorius est, Grece illud dicamus:Αδελβέρτος 168 κόμις κουρτὴς, μακροσπάθης, γουνδόπιστις, « Adelbertos comis curtis, macrospathis, gundopistis; » quo significatur et dicitur, longo eum 169 uti ense et minima fide.
 
 
-[0824B] {#pl.136.0824b}
+[824B] {#pl.136.824b}
 35. Hujus denique aliorumque nonnullorum Italiensium hortatu praefatus Hulodoicus in Italiam venit. Cui mox Berengarius, ut cognovit, obviam tendit. Cumque Hulodoicus Berengario sibi obviam venienti magnas adesse copias, sibi vero cerneret parvas, jurejurando ei hoc terrore compulsus promisit, ut si se tunc dimitteret, aliquibus promissionibus accitus amplius in Italiam non veniret. Fecerat namque sibi Berengarius plurimis conlatis muneribus Adelbertum, Tusscorum praepotentissimum marchionem, sibi valde fidelem, atque ideo Hulodoicus tam facile est expulsus.
 
 
-[0824C] {#pl.136.0824c}
+[824C] {#pl.136.824c}
 36. Modica vero temporis transcursa intercapedine, rex Berengarius nominato Adelberto gravis est visus. Cui rei Berta conjux sua, regis Hugonis qui nostro post tempore in Italia regnavit mater, non modice fomitem ministrabat. Unde factum est ut, consulto eodem Adelberto marchione, ceteri Italienses principes propter eumdem Hulodoicum, ut adveniret, transmitterent. Qui cupiditate regnandi, jurisjurandi oblitus, concitus in Italiam venit.
 37. Videns itaque Berengarius, quod Hulodoicus tam ab Italiensium quam a Tuscorum sussciperetur principibus, Veronam profectus est. Hulodoicus vero eum cum Italiensibus persequi non desistens, Verona 170 illum etiam expulit, totumque sibi regnum viriliter subjugavit.
 
 
-[0824D] {#pl.136.0824d}
+[824D] {#pl.136.824d}
 38. His ita gestis, bonum Hulodoico est visum, ut sicut circumcirca videret 171 Italiam, videret et Tusciam. Exiens denique Papia, proficiscitur 172 Lucam, ubi decenter miroque apparatu ab Adelberto suscipitur.
 
 
-[0825A] {#pl.136.0825a}
+[825A] {#pl.136.825a}
 39. Cumque Hulodoicus in domo Adelberti tot militum elegantes adesse copias cerneret, tantam etiam dignitatem totque inpensas 173 prospiceret, invidiae zelo tactus suis clangulum 174 infit: « Hic rex potius quam marchio poterat appellari; nullo quippe 175 mihi inferior, nisi nomine solummodo est. » Que res Adelbertum latere non potuit. Quod Berta, ut erat mulier non incallida, audiens, non solum virum suum ab ejus fidelitate ammovit, verum etiam caeteros Italiae principes ei infideles effecit. Unde factum est, ut dum Tuscia rediens Veronam pergeret ( an. 905), degeretque eodem nichil hesitans nichilque mali suspicans, Berengarius dato praetio custodes civitatis corruperit, collectisque viris fortissimis, in ipso noctis conticinio civitatem ingressus fuerit ( Jul. ).
 
 
-[0825B] {#pl.136.0825b}
+[825B] {#pl.136.825b}
 40. Fluvius Athesis, sicut Tiberis Romam, mediam civitatem Veronam percurrit. Super quem ingens marmoreus miri operis miraeque magnitudinis pons est fabricatus. A leva autem parte fluminis, quae est aquilonem versus posita, civitas est difficili arduoque colle munita, adeo ut si ea pars civitatis, quam memoratus fluvius dexteram alluit, ab hostibus capiatur, ea tamen viriliter possit defendi. In hujus vero collis summitate praeciosi operis est aeclesia fabricata, in honore beatissimi Petri apostolorum principis consecrata, ubi et propter aeclesiae amoenitatem locique munitionem Hulodoicus manebat.
 41. Berengarius denique, ut praefati sumus, noctu civitatem ingressus, clam Hulodoico suis cum militibus pontem pertransiens, in ipso aurore crepusculo hunc usque advenit. Qui clamore strepituque militum exitatus, sciscitatusque quid esset, in aecclesiam fugiit, nullusque eum, praeter Berengarii militem unum, ubi esset, agnovit. Qui misericordia motus, noluit hunc prodere, sed celare. Timeas vero isdem, ne ab aliis repertus proderetur vitaque multaretur, Berengarium adit ( an. 905), eumque ita convenit: « Quoniam quidem tanti te Deus habuit, ut tuum proprias in manus traderet hostem, debes et tu ejus monita, immo praecepta, magnifacere. Inquit enim: Estote misericordes, sicut et Pater vester misericors est. Nolite judicare, et non judicabimini; nolite condempnare, et non condempnabimini (Luc. VI, 36) . » Intellexit itaque Berengarius, ut vir non incallidus, hunc, quo ipse lateret, scium esse, eumque sophystica hac responsione decepit: « Putasne me, insulse, quem Dominus tradidit hominem, immo regem, velle occidere? Numquid et David sanctus regem Sahulem a Deo sibi in manus datum non occidere potuit, sed 176 noluit? » His sermonibus miles inclinatus, locum ostendit, ad quem confugerat Hulodoicus. Qui captus et ante Berengarii praesentiam ductus, hujusmodi eum Berengarius sermonibus increpavit: « Quousque 177 tandem abutere, Hulodoice, patientia nostra? Num infitiari potes, te illo tempore meis praesidiis, mea diligentia circumclusum? commovere etiam te contra me non potuisse? meque misericordia inclinatum, quae nulla tibi debebatur, te dimisisse? Sensistine, inquam, te perjurii institis 178 esse vinctum? Confirmasti sane mihi, te ipsum numquam Italiam ingressurum. Vitam tibi sicut ei, qui tete mihi prodidit, promiseram, concedo; oculos vero tibi auferre non solum jubeo, sed compello 179 . » His expletis, Hulodoicus lumine privatur, et Berengarius regno potitur.
 
 
-[0826B] {#pl.136.0826b}
+[826B] {#pl.136.826b}
 42. Hungariorum interea rabies, quia per Saxones, Francos, Suevos, Bagoarios nequibant, totam per Italiam nullis resistentibus dilatatur. Verum quia Berengarius firmiter suos milites fideles habere non poterat, amicos sibi Hungarios non mediocriter fecerat.
 43. Sed et Saraceni, qui, sicut dixi, Fraxenetum inhabitabant, post labefactionem Provincialium quasdam summas Italiae partes sibi vicinas non mediocriter laniabant; adeo ut, depopulatis plurimis urbibus, Aquas 180 venirent, quae est civitas 40 ferme miliariis Papia distans 181 . Quae etiam propter thermas miro in tetragonum modo ad lavandum ibi constitutas vocabulum hujusce sortita est. Tantus enim timor invaserat universos, ut nullus esset qui horum praesentiam nisi forte tutissimis praestolaretur in locis.
 
 
-[0826C] {#pl.136.0826c}
+[826C] {#pl.136.826c}
 44. Eodem tempore Saraceni ab Africa ratibus exeuntes, Calabriam, Appuliam, Beneventum, Romanorum etiam poene omnes civitates ita occupaverunt, ut unamquamque civitatem mediam Romani obtinerent, mediam Africani. In monte quippe Gareliano munitionem constituerant, in quo uxores, parvulos captivos, omnemque suppellectilem satis tuto servabant. Nemo etiam ab occasu, sive ab arcturo, orationis gratia ad beatissimorum apostolorum limina Romam transire poterat, qui ab his aut non caperetur, aut non modico dato praecio dimitteretur. Quamvis enim misera Italia multis Hungariorum et ex Fraxeneto 182 Saracenorum cladibus premeretur, nullis tamen furiis aut pestibus sicut ab Africanis agitabatur.
 
 
-[0826D] {#pl.136.0826d}
+[826D] {#pl.136.826d}
 45. Fertur autem hac occasione ab Africa exivisse, atque Italiam adventasse. Leone atque Alexandro imperatoribus augustis hominem exeuntibus, Romanos, ut latius dicturi sumus, cum Constantino, qui nunc usque superest, Leonis imperatoris filio, Constantinopolitanum regebat imperium. Et sicut fieri adsolet, primo, quo Romanos suscepit imperium, anno, nonnullae ei gentes, praesertimἀνατολικαὶ, anatolike, hoc est orientales, nisae sunt rebellare. Factum est autem, dum imperator exercitum ad expugnandas eas transmitteret, Appuliam et Calabriam, binas regiones quae ei tunc temporis serviebant, huic 183 rebellasse. Cumque imperator, maximis orientem versus copiis directis, exercitus huc multitudinem destinare non posset, rogavit primo, ut ad sui fidelitatem pristinam sponte redirent. Qui cum recusarent, atque hoc se facturos minime dicerent, ad Africanum mox imperator suscensus dirigit regem, eum praetio rogans ut se adjuvet, virtutisque ejus auxilio Appuliam sibi atque Calabriam subdat. Hac legatione rex Africanus accitus, innumerabiles ratibus copias in Calabriam Appuliamque direxit, binasque has regiones imperatoris dominatui potentissime subdidit. Sed dum processu temporis has regiones dimitterent, Romam versus aciem giraverunt, montemque Garelianum maxima pro tuitione sibi vendicaverunt, multasque munitissimas civitates debellantes vi ceperunt.
 
 
-[0827B] {#pl.136.0827b}
+[827B] {#pl.136.827b}
 46. Dominus vero noster Jesus Christus, coaeternus et consubstantialis Patri sanctoque Spiritui, cujus misericordia plena est terra, qui neminem hominum vult perire, sed omnes salvos fieri et ad agnitionem veritatis venire, ne pereat, quod solus Deus ante mundi constitutionem praevidit, atque post omnem creaturam, quasi dominum ceteris utentem ac dominantem, creavit hominem, quemque in finem temporis per sanguinis sui effusionem 184 verus homo verusque Deus, non duo sed unus, redemit, ad amorem sui propriaeque patrie dilectionem quosdam beneficiis invitat, terroribus alios compellit, non quo sibi, qui nec augmentum bonitate nostra, ut propheta testatur dicens: quoniam bonorum meorum non eges (Psal. XV, 2) , nec detrimentum malitia sumere 185 possit, sed ut nobis prosit. Placuit itaque ei, quia beneficiis noluimus, hujusmodi nos ad tempus castigare terroribus. Sed ne Saraceni diutius insultarent et dicerent: Ubi est Deus eorum? convertit Deus corda christicolum, adeo ut amplior iis pugnandi quam fugiendi prius esset cupido.
 
 
-[0827C] {#pl.136.0827c}
+[827C] {#pl.136.827c}
 47. Quo tempore venerandae Romanae sedis summum Joannes Ravennas pontificatum tenebat. Hic autem tam nefario scelere contra jus fasque pontificii culmen ita obtinuit.
 
 
-[0827D] {#pl.136.0827d}
+[827D] {#pl.136.827d}
 48. Theodora scortum inpudens, hujus Alberici qui nuper hominem exiit avia, quod dictu etiam fedissimum est, Romane civitatis non inviriliter monarchiam obtinebat. Quae duas habuit natas, Marotiam atque Theodoram, sibi non solum coequales verum etiam veneris exercitio 186 promptiores. Harum Marotia ex papa Sergio, cujus supra fecimus mentionem, Joannem, qui post Joannis Ravennatis obitum Romanae aecclesie obtinuit dignitatem, nefario genuit adulterio; ex Alberico autem marchione Albericum, qui nostro post tempore ejusdem Romane urbis principatum sibi usurpavit. Per idem tempus Ravennate sedis, secundus qui post Romanum archierean archipraesulatus habebatur, Petrus pontificatum regebat. Qui dum subjectionis offitio debitae jam nominatum Joannem papam, qui suae minister ecclesiae tunc temporis habebatur, Romam sepius et iterum domno dirigeret apostolico, Theodora, ut testatus sum 187 , meretrix satis impudentissima, veneris calore succensa, in hujus spetiei decorem vehementer exarsit 188 , seque hunc scortari solum non voluit, verum post etiam atque etiam compulit. Hec dum inpudenter aguntur, Bononiensis aeclesiae episcopus moritur, et Johannes iste loco ejus eligitur. Paulo post 189 ante hujus diem consecrationis nominatus Ravennas archipraesul mortem obiit, locumque ejus Johannes hic, Theodore instinctu, priori Bononiense deserta aeclesia, ambitionis spiritu inflatus, contra sanctorum instituta patrum sibi usurpavit. Romam quippe adveniens, mox Ravennatae eclesiae ordinatur episcopus. Modica vero temporis intercapedine, Deo vocante, et qui eum injuste ordinaverat papa defunctus est, Theodorae autem glycerii 190 mens perversa, ne amasii sui ducentorum miliariorum interpositione, quibus Ravenna sequestratur Roma, rarissimo concubitu potiretur, Ravenate hunc archipraesulatum coegit deserere, Romanumque, pro nefas, summum pontificium usurpare. Hoc igitur sanctorum apostolorum taliter vicario constituto, Poeni, ut praefatus sum, Beneventum Romanasque urbes misere 191 laniabant ( an. 914, Apr. ).
 
 
-[0828C] {#pl.136.0828c}
+[828C] {#pl.136.828c}
 49. Accidit 192 interea, Poenorum quendam juvenem injuriis lacesscitum Poenos deserere huncque Joannem papam advenire, seque divino tactum spiramine papam ita convenisse: « Sacerdos magne, si saperes, populum terramque tibi subjectam Poenos tam graviter laniare non sineres. Elige igitur juvenes nimia quasi mobilitate volipedes, qui me imperatorem, praeceptorem, dominum equanimiter audiant. Horum neminem aliquid praeter singulas parmas singulosque pilos ensesque singulos, ac simplices vestes cum exiguitate obsonii habere permitto. »
 
 
-[0828D] {#pl.136.0828d}
+[828D] {#pl.136.828d}
 50. Sexaginta denique hujusmodi inventis sibique traditis, Penos contra properat, latuitque secus angustas, qua Poenorum iter erat, vias. Cumque circumcirca sepius et iterum Poeni depopulantes redirent, clangore cum maximo ex improvisu atque insperato hi ex insidiis prosilientes 193 , eos leviter trucidabant. Clamor ex ore, ictusque simul a manu processerant. Neque enim Poeni, qui quidve esset, prius scire poterant, quam istorum spicula horum corporibus inhererent. Hac denique fama hocque exercitio nonnulli Romanorum acciti [ i. e. provocati], plurimis Poenos in locis prostraverant; callidoque hoc Africani consilio adtriti, civitates poenitus rupto foedere deserebant, solumque Garelianum montem sibi pro munitione delegerant.
 
 
-[0829A] {#pl.136.0829a}
+[829A] {#pl.136.829a}
 51. Joanne itaque, ut praefati sumus, papa constituto, Landolfus quidam, vir strenuus bellorumque exercitio doctus, Beneventanorum et Capuanorum omnium princeps clarebat. Poenis igitur statum rei publicae non mediocriter labefactantibus, Landolfum hunc principem egregium, quid super re hujusscemodi quam Africani agunt, Johannes consulit papa. Quod princeps ut audivit, papam per internuntios ita convenit: « Res haec, spiritalis pater, magnis est investiganda consiliis. Mittito denique ad Argorum imperatorem, cujus et ipsi eam quae cis mare est terram, sicut et nostram, depopulare non cessant. Camerinos etiam atque Spoletinos nostrum ad auxilium invitato; iniamus Deo protectore cum his acriter bellum. Si vincimus, non multitudini sed Deo victoria imputetur; si vero vicerint Poeni, peccatis nostris et non inherciae deputetur. »
 
 
-[0829C] {#pl.136.0829c}
+[829C] {#pl.136.829c}
 52. His auditis papa nuntios confestim Constantinopolim dirigit, suppliciter imperatoris amminicula sibi dari deposcens. Imperator vero, ut vir sanctissimus 194 Deique timens, copias absque mora classibus advectas direxit. Cumque per Garelianum flumen conscenderent, adfuit et papa Joannes ( an. 916), cum Landolfo pariter Beneventanorum principe potentissimo, Camerinis etiam atque Spoletinis. Horrida satis denique inter eos pugna exoritur. Verum dum christianorum partem Poeni praevalere conspicerent, in Gareliani montis summitatem confugiunt, angustasque tantum vias defendere moliuntur.
 53. Ex parte vero illa, qua difficilior 195 erat ascensus Poenisque ad fugiendum aptior, Greci castrum die ipsa constituunt; in quo residentes, Poenos, ne fugerent, observabant, cottidieque oppugnantes non mediocriter trucidabant.
 
 
-[0829D] {#pl.136.0829d}
+[829D] {#pl.136.829d}
 54. Grecis igitur Latinisque cottidie conflictantibus, Deo miserante, Poenorum nec unus quidem superfuit, qui non aut gladio trucidaretur, aut vivus continuo caperetur. Visi sunt autem a religiosis fidelibus in eodem bello sanctissimi 196 Petrus et Paulus apostoli, quorum christianos credimus precibus meruisse, quatinus Poeni fugerent, et ipsi victoriam obtinerent.
 
 
-[0830A] {#pl.136.0830a}
+[830A] {#pl.136.830a}
 55. Hoc in tempore Adelbertus Tuscorum potens marchio moritur, filiusque ejus Wido a Berengario rege marchio patris loco constituitur. Berta autem uxor ejus cum Widone filio post mariti obitum non minoris facta est quam vir suus potentiae. Quae cum calliditate 197 , muneribus, tum hymenei exercitio dulcis, nonnullos sibi fideles effecerat. Unde contigit, ut dum paulo post a Berengario simul cum filio caperetur et Mantue custodie teneretur, suos tamen civitates et castella omnia regi Berengario minime reddidisse, sed firmiter tenuisse, eamque postmodum de custodia simul cum filio liberasse.
 56. Haec, ut rumor est, tres ex viro suo genuerat, Widonem quem praediximus, atque Lambertum, qui nunc usque lumine privatus superest, Ermengardam etiam gnatam suam sibi afroditi dulcedine coequalem, quam Adelberto Eporegiae civitatis marchioni, Gisla Berengarii regis filia, Berengarii scilicet regis hujus matre, mortua, hymenei consortio copularat. Quae ei filium genuerat nomine Anscarium, qui quantae virtutis quantaeque audatiae fuerit, liber subsequens declarabit.
 
 
-[0830B] {#pl.136.0830b}
+[830B] {#pl.136.830b}
 57. His temporibus isdem Adelbertus, gener regius, Eporegiae, civitatis marchio, atque Odelricus palatii comes, qui ex Suevorum sanguine duxerat originem, necnon et Gislebertus praedives comes et strenuus, Lampertus etiam Mediolanensis archiepiscopus, nonnullique alii principes Italiae, Berengario rebelles extiterant. Causa autem rebellionis horum haec fuit. Dum Lampertus defuncto decessore suo Mediolanensis archiepiscopus ordinari debuisset, non parvam ab eo rex Berengarius contra sanctorum instituta patrum pecuniam exigebat, jussitque scribi in tabulis post datam sibi pecuniam, quantum cubicularii, quantum hostiarii, quantum pavonarii, ipsi etiam altilium custodes, accipere deberent. Lampertus igitur archipraesulatus amore vehementer animatus, quaecumque rex poposcerat, quanto cum dolore tribueret, ex hoc intelligere poteris, quod subsequens lectio declarabit.
 
 
-[0830C] {#pl.136.0830c}
+[830C] {#pl.136.830c}
 58. Odelricum palatii comitem, quem praediximus, vinctum Berengarius tunc tenebat. Cumque Lampertum archipraesulem constitueret, Odelricum ei, donec quid de eo deliberaret ageret, commendavit. Is autem pecuniae multae, quam pro episcopatu erogarat, non inmemor, hoc cum capto cepit de ejus infidelitate discutere.
 
 
-[0830D] {#pl.136.0830d}
+[830D] {#pl.136.830d}
 59. Paucis denique interpositis solibus, rex Berengarius, nuntiis directis, Odelricum ad se venire praecepit. Quos hyronica hac responsione convenisse non dubium est: « Sacerdotis officio penitus carere debeo, si jugulandum quempiam in manus alicujus tradidero. » Intellexerant itaque nuntii hunc puplice rebellasse, quem a rege sibi traditum absque ejus licentia noverant dimisisse 198 . Qui regressi protinus ad regem, Terentianum illud 199 pro responsione dederunt: Huic commendes, si quid recte curatum velis
 
 
-[0831A] {#pl.136.0831a}
+[831A] {#pl.136.831a}
 60. Quo tempore Rodulfus rex superbissimus Burgundionibus imperabat. Cui in augmentum potentiae hoc accessit, ut potentissimi Suevorum ducis Bruchardi filiam, nomine Bertam, sibi conjugio copularet. Igitur Italienses, nuntiis directis, hunc venire, Berengarium vero expellere petunt.
 61. Inter agendum autem contigit ( an. 921) Hungarios Veronam his ignorantibus advenisse; quorum duo reges Dursac et Bugat amicissimi Berengario fuerant. Adelbertus denique marchio atque Odelricus comes palatii, Gislebertus etiam comes, pluresque alii, dum in montanis Brixianae civitatis quae 50 miliariis Verona distat 200 , conventicula ob Berengarii dejectionem haberent, rogavit Berengarius Hungarios, ut si se amarent, super inimicos suos irruerent. Hi vero, ut erant necis avidi, bellandi cupidi, a Berengario mox praeduce accepto, per ignotas vias a tergo hos usque adveniunt; tantaque illos tunc celeritate confodiunt, ut nec induendi quidem sumendive arma spatium habere quirent. Captis igitur cesisque multis, Odelricus palatii comes, qui se non 201 viriliter defenderat, occiditur, Adelbertus autem marchio et Gislebertus vivi capiuntur.
 
 
-[0831B] {#pl.136.0831b}
+[831B] {#pl.136.831b}
 62. Verum Adelbertus, ut erat vir non bellicosus sed sagacitatis 202 nimieque calliditatis, dum inruere Hungarios undique cerneret, essetque illi fugiendi spes omnis ablata, balteum armillasque aureas omnemque praeciosum abparatum projecit, vilibusque se militis sui induit vestimentis, ne ab Hungariis qui esset dinosceretur. Captus itaque sciscitatusque, quis esset, militis cujusdam militem se esse respondit. Rogavitque se ad vicinum castellum, vocabulo Calcinaria, duci, in quo parentes, qui eum redime rent, se habere asserebat. Ductus igitur, quia non agnitus, vilissimo praetio comparatur. Emit autem illum suus ipsius miles, nomine Leo.
 
 
-[0831C] {#pl.136.0831c}
+[831C] {#pl.136.831c}
 63. Gislebertus denique, quia agnitus, flagellatus, vinctus, seminudus, ante regis Berengarii praesentiam ducitur. Enimvero dum ante eum sine femoralibus, curta indutus endromade, ductus, regis ad pedes pronus concite caderet, in genitalium ostensione membrorum risu omnes emoririer. Rex autem, pietatis ut erat amator, misericordia quae ei nulla debebatur inclinatus, ei non, ut populus optavit, malum pro malo reddidit; verum confestim lotum obtimisque vestibus indutum, eum abire promisit. Cui et ait: « Jusjurandum a te nullum exigo, fidei tuae te ipsum committo, si male contra me egeris, rationem redditurum Deo. »
 
 
-[0832A] {#pl.136.0832a}
+[832A] {#pl.136.832a}
 64. Hunc denique ad propria redeuntem, regis gener Adelbertus ceterique qui cum eo simul rebelles extiterant, accepti immemorem benefitii, ob Rodulfum, ut adveniat, dirigunt. Profectus denique eodem Gislebertus, ante 30 dies eum Italiam adventare coegit. Qui susceptus 203 ab omnibus, nil Berengario ex omni regno praeter Veronam dimisit; tenuitque totum per triennium viriliter regnum ( an. 922 Jan.--926 Jul. ).
 65. Cum 12 sibimet horis homo placeat, displiceat, hoc modo diligat 204 , illud mox aspernetur 205 , qui fieri potest, ut omnibus semper aequanimiter placeat? Igitur infra triennium istud rex Rodulfus quibusdam bonus, aliis gravis est visus. Unde factum est, ut totius regni media pars populi Rodulfum, media Berengarium vellet. Parant itaque civile non modicum bellum; et quoniam Wido, Placentinae civitatis episcopus, Berengarii partibus favebat, 12 longe Placentia miliariis juxta Florentiolam bellum constituunt 206 . Tum quam satis horrida pugna Oritur civilis et atra, Heu, quattuor ante Kalendas Quater 207 Sextilis; at ipse Radios emergere Phoebus, Bucina Mars cum strepit alta. Gnato Pater ipse perhennem Fert interitum, genitusque Perhimit patrem, dolor he 208 quis? Loetum parat ecce nepoti Abavus, sternendus ab ipso; Furiis pulsatus ab atris Fratrem fodit eminus alter. Berengarius ruit ipse Medios rex per citus hostes, Properans 209 ceu fulgur ab alto, Cancri grave sidus aristas Deicit cum falce 210 novellas. Aliter non ferus et atrox Miserum rex ipse Rodulfus Deicit mucrone popellum.
 
 
-[0832C] {#pl.136.0832c}
+[832C] {#pl.136.832c}
 66. Dederat rex Rodulfus Waldradam sororem suam, tam forma quam sapientia quae nunc usque superest honesta matrona, conjugem Bonefatio comiti potentissimo, qui nostro post tempore 211 Camerinorum et Spoletinorum extitit marchio. Hic, collecta multitudine, cum Gariardo pariter comite Rodulfo in auxilium venerat, atque, ut erat vir tam callidus quam audax, maluit potius cum suis in insidiis positus rei exitum expectare, quam primum belli impetum sustinere. Jamjam Rodulfi poene omnes milites fugerant, et Berengarii, dato victoriae signo, colligere spolia satagebant, cum Bonefacius atque Gariardus, subito ex insidiis properantes, hos tanto levius quanto inopinatius sautiabant. Pepercerat Gariardus nonnullis, hasta eos et non ferro percutiens; Bonefatius vero, nulli parcens, inmensam fecerat stragem. Signum itaque victoriae Bonefacius concrepat, conveniuntque qui ex Rodulfi parte aufugerant, persequentesque Berengaricos, fugam illos inire cogebant. Berengarius vero ad non incognitum Veronae perrexit asilum. Tanta quippe tunc interfectorum strages facta est, ut militum usque hodie permagna raritas habeatur.
 
 
-[0833A] {#pl.136.0833a}
+[833A] {#pl.136.833a}
 67. His ita peractis, regnum sibi rex Rodulfus potentissime subjugavit, Papiamque concite veniens, congregatisque omnibus: « Quoniam, inquit, superni muneris largitate mihi contigit devictis hostibus regni solium adipisci, nunc cordi est vestrae me regnum Italicum fidei commendare, Burgundiamque patriam veterem visere. » Cui mox Italienses: « Si bonum tibi, inquiunt, videtur, praesto sumus. »
 
 
-[0833B] {#pl.136.0833b}
+[833B] {#pl.136.833b}
 68. Igitur post Rodulfi regis abscessum, malo Veronenses accepto consilio, vitae insidiari Berengarii moliuntur; quod Berengarium non latuit. Tam sevi autem auctor ac repertor facinoris Flambertus quidam erat, quem sibi, quoniam ex sacrosancto fonte filium ejus susceperat, compatrem rex effecerat. Pridie vero quam pateretur, eundem ad se Flambertum venire praecepit. Cui et ait:
 69. « Si mihi tecum hactenus non et multae et justae causae 212 amoris essent, quoquo modo, quae de te dicuntur, credi 213 possent. Insidiari te vitae meae aiunt; sed non ego credulus illis. Meminisse autem te volo, quantecumque tibi accessiones et fortunae et dignitatis fuerint, eas te non potuisse nisi meis beneficiis consequi. Unde et hoc animo in nos esse debes, ut dignitas mea in amore atque in fidelitate tua conquiesscat. Neque vero cuiquam salutem ac fortunas suas tantae curae fuisse unquam puto, quanti mihi fuit honos tuus. In quo mea omnia studia, omnem operam, curam, industriam, cogitationem hujus civitatis omnem fixi. Unum hoc sic habeto: si a te mihi servatam fidem intellexero, non mihi tam mea salus cara, quam pietas erit in referenda gratia jucunda. »
 
 
-[0833C] {#pl.136.0833c}
+[833C] {#pl.136.833c}
 70. His expletis, aureum non parvi ponderis poculum rex ei porrexit, atque subjunxit: « Amoris salutisque mei causa quod continetur, bibito 214 ; quod continet, habeto. » Vere quippe et absque ambiguitate post potum introivit in illum Sathanas; quemadmodum et de Juda proditore Domini nostri Jesu Christi scriptum est: Quia post bucellam tunc introivit in illum Sathanas (Joan. XIII, 27) .
 
 
-[0833D] {#pl.136.0833d}
+[833D] {#pl.136.833d}
 71. Beneficii quippe praeteriti et praesentis immemor, insomnem illam regis in necem populos instigando pertulit noctem. Rex nocte illa, quemadmodum et solitus erat, juxta aeclesiam, non in domo quae defendi posset, sed in tuguriolo quodam manebat amoenissimo. Sed et custodes nocte eadem non posuerat, nichil suspicans etiam mali. Se primum quatiens strepit Gallus, cum vigiles facit Mortales, solito sonat Et pulsata Deo canit Jam tunc aenea machina, Invitatque docens bene Loetheum 215 grave spernere, Laudes huic modo reddere, Qui vitam tribuit, dedit Et nobis superam bene Sanctam querere patriam; Hic * rex eclesiam petit, Ac laudes Domino canit. Flambertus properans volat, Quocum multa simul manus, Ut regem perhimat bonum. Rex horum vigil inscius, Audit dum strepitum, nichil Formidans, properat citus, Hoc quid visere sit; videt Armatas militum manus. Flambertum vocat eminus. Quid turbe est, ait, en bone Vir? quid nunc populus cupit Armatus referens manus? Respondit: Vereare nil. Te non ut perhimat ruit, Sed pugnare libens cupit Hac cum parte, tuum petit Mox qui tollere spiritum. Deceptus properat fide Rex hac, in medios simul Tum 216 [ i. e. tunc] captus male ducitur; A tergo hunc ferit impius Romphea; cadit heu pius, Felicemque suum Deo Commendat pie spiritum!
 
 
-[0834C] {#pl.136.0834c}
+[834C] {#pl.136.834c}
 72. Denique quam innocentem sanguinem fuderint quantumque perversi perverse egerint, nobis reticentibus, lapis ante cujusdam aeclesiae januam positus, sanguinem ejus transeuntibus cunctis ostendens insinuat. Nullo quippe delibutus aspersusque liquore discedit.
 
 
-[0834D] {#pl.136.0834d}
+[834D] {#pl.136.834d}
 73. Nutrierat sibi rex Berengarius familiariter lauteque juvenem, immo heroem quendam, Milo nomine, memoria satis ac laude dignum. Cujus si rex fretus consiliis esset, fortunas sibi omnes non tantum adversari sentiret, nisi quia forte hoc divinae praevidentiae consilium fuit ut aliter fieri non posset. Is sane nocte eadem, qua rex deceptus est Berengarius, adhibitis sibi copiis, nocturnas ei vigiliarum custodias voluit exhibere. Rex vero promissionibus Flamberti deceptus, Milonem se non solum custodire non sivit, verum etiam atque etiam vehementer prohibuit. Milo autem, sicut vir fidelis et rectus, ac beneficii sibi a rege conlati non immemor, quem defendere, quia defuit, non potuit, brevi [ i. e. cito] acriter vindicare curavit. Tercia quippe post regis necem die, Flambertum sibique tam in nefario scelere coniventes, vi captos, suspendio vitam finire praecepit. Fuerunt sane in hoc viro nonnullae perfectaeque virtutes, que Deo propitio suis in locis, vita comite, silentio non tegentur.
 
 
-[0836A] {#pl.136.0836a}
+[836A] {#pl.136.836a}
 EXPLICIT LIBER SECUNDUS ANTAPODOSEOS.
 
 ### LIBER TERTIUS.
 
 
-[0835] {#pl.136.0835}
+[835] {#pl.136.835}
 LIBER TERTIUS.
 
 ### INCIPIUNT CAPITULA LIBRI TERTII.
@@ -645,7 +644,7 @@ INCIPIUNT CAPITULA LIBRI TERTII.
 1. De titulo hujus operis, cur dicatur Antapodosis.
 
 
-[0835B] {#pl.136.0835b}
+[835B] {#pl.136.835b}
 2. Quod defunto Berengario et Rodulfo ab Italia discedente, Hungarii Italiam laniabant.
 3. Metrica descriptio de Papiensi lamentabili exustione.
 4. Quod Dei gladius non funditus Papiam destruxerit 217 , sed misericordia ejus mirabiliter ab Hungariis liberarit.
@@ -655,7 +654,7 @@ INCIPIUNT CAPITULA LIBRI TERTII.
 8. Regi Rodulfo a Burgundia regresso, Ermengarda ei post paululum rebellis extitit et cum Italiensibus Papiam tenuerit.
 
 
-[0835C] {#pl.136.0835c}
+[835C] {#pl.136.835c}
 9. Rodulfus rex cum exercitu Papiam 219 tendit.
 10. Quod Ermengarda calliditate sua hoc faceret, ut Rodulfus noctu suos desereret atque ad se transfuga fieret.
 11. Quod mane facto re cognita Rodulfi milites Mediolanium fugerint.
@@ -664,14 +663,14 @@ INCIPIUNT CAPITULA LIBRI TERTII.
 14. Qua occasione Bruchardus Mediolanium sit profectus, et cur ibi honorifice susceptus de ejus sit morte tractatum.
 
 
-[0835D] {#pl.136.0835d}
+[835D] {#pl.136.835d}
 15. Bruchardus Mediolanio rediens Novariam venit, ubi et ab Italiensibus cum suis omnibus occiditur.
 16. Post Bruchardi necem Rodulfus in Burgundiam fugiit, atque Hugo per Tyrrhenum mare in Italiam venit.
 17. Italiensium nonnulli ad Pisam ei occurrunt, ubi et Johannis papae nuntii veniunt, quorum hortatu Papiam pergens rex efficitur.
 18. De Widone regis Hugonis fratre, qui Tusciam tunc tenebat, qui Marozotiam scortum Romanam uxorem habebat.
 
 
-[0836B] {#pl.136.0836b}
+[836B] {#pl.136.836b}
 19. De plurimis Hugonis regis virtutibus, quas luxuria foedabat.
 20. Quod idem rex Hugo duos filios tunc habuerit.
 21. De eo quod rex Hugo Heinricum regem sibi amicum facit.
@@ -682,7 +681,7 @@ INCIPIUNT CAPITULA LIBRI TERTII.
 26. Qualiter Romanos primo delongaris et postmodum pater vasilleos sit constitutus.
 
 
-[0836C] {#pl.136.0836c}
+[836C] {#pl.136.836c}
 27. Focas domesticus cum Simeone Bulgariorum rege pugnans sponte fugiit, cum Romanon patrem vasilleos factum audit.
 28. Qualiter Focas Constantinopolim veniens a Romano capitur, et lumine privatur.
 29. De Simeone Bulgariorum rege, qui prius monachus et postmodum reus 221 est factus.
@@ -692,7 +691,7 @@ INCIPIUNT CAPITULA LIBRI TERTII.
 33. De eo quod Dominus noster Jesus Christus per visionem 222 de morte Michahelis Basilium terruerit.
 
 
-[0836D] {#pl.136.0836d}
+[836D] {#pl.136.836d}
 34. De poenitentia Basilii et aeclesia miro opere ob reatum facta.
 35. Qualiter Romanos principes sit allocutus et ex patre vasileos imperator sit factus.
 36. Quod Romanos ex humili sit natus prosapia.
@@ -701,7 +700,7 @@ INCIPIUNT CAPITULA LIBRI TERTII.
 39. De Walperto et Gezone Papiensibus, qui seditionem contra regem Hugonem fecerunt.
 
 
-[0837A] {#pl.136.0837a}
+[837A] {#pl.136.837a}
 40. Quod humili sint a rege legatione decepti.
 41. Post modicum Walpertus capite truncatur, Gezo umine privatur.
 42. De Ildoino episcopo et Raterio monacho, quorum Ildoinus per Hugonem regem Mediolanii archiepiscopus, Raterius Verone episcopus constituitur.
@@ -709,12 +708,12 @@ INCIPIUNT CAPITULA LIBRI TERTII.
 44. De munitione in ingressu Romane urbis posita, in qua rex Hugo susscipitur, a qua et turpiter non multo post per Albericum ejicitur.
 
 
-[0837B] {#pl.136.0837b}
+[837B] {#pl.136.837b}
 45. Quod divina hoc dispositione sit factum.
 46. Qualiter et cur rex Hugo 223 Lambertum fratrem suum coeperit, et consilio Bosonis fratris sui eum excecaverit, cui et marcam dedit.
 
 
-[0838A] {#pl.136.0838a}
+[838A] {#pl.136.838a}
 47. Rex Hugo jusjurandum a Rodulfo rege accipit, atque Heinricum regem sibi amicum muneribus facit.
 48. Arnaldus dux Bagoariorum Milonis comitis et Raterii episcopi hortatu in Italiam properat; cui rex Hugo festinus obviat.
 49. De Bagoariis ab Hugonis regis militibus interfectis.
@@ -723,210 +722,210 @@ INCIPIUNT CAPITULA LIBRI TERTII.
 52. De Verona regi Hugoni reddita, et de Raterio episcopo capto, et libro suo facete satis composito.
 
 
-[0838B] {#pl.136.0838b}
+[838B] {#pl.136.838b}
 EXPLICIUNT CAPITULA.
 
 ### INCIPIT LIBER TERTIUS. BIBLOS C.
 
 
-[0837] {#pl.136.0837}
+[837] {#pl.136.837}
 INCIPIT LIBER TERTIUS. BIBLOS C.
 1. Operis hujus titulum, pater sanctissime, satis te mirari non ambigo. Ais forte: Cum virorum illustrium actus exhibeat, cur Ανταπόδοσης, antapodosis, ei inseritur titulus? Ad quod respondeo 224 : Intentio hujus operis ad hoc respicit, ut Berengarii hujus, qui nunc in Italia non regnat sed tyranizat, atque uxoris ejus Willae, quae ob inmensitatem tyrannidis secunda Jezabel, et ob rapinarum insacietatem Lamia proprio apellatur vocabulo, actus designet, ostendat, et clamitet. Tanta enim mendatiorum jacula, tanta rapinarum dispendia, tanta impietatis molimina in me et domum meam, cognationem et familiam, gratis exercuere, quanta nec lingua proferre nec calamus praevalet scribere. Sit igitur eis praesens pagina antapodosis, hoc est retributio, dum pro calamitatibus meis τὴν ἀσεβεῖαν, asevian, id est impietatem eorum, praesentibus futurisque mortalibus denudavero. Nec minus etiam sanctissimis et fortunatis viris pro collatis in me beneficiis antapodosis erit. Ex memoratis sane aut memorandis nullus invenitur aut rarus, hoc uno, Berengario 225 scilicet impio, exepto, quorum non beneficiis genitores aut genitus vehementer gratularemur. Denique quod ἐν τῆ εχμαλοσία, en ti echmalosia, hoc est in captivitate seu peregrinatione, libellulus hic conscriptus dicatur, praesens indicat exulatus. Coeptus quippe in Frankenenvurd, qui est 20 miliariis locus Magontia distans, in Paxu insula 226 , nongentis et eo amplius Constantinopolim miliariis distans, usque hodie exaratur. Sed redeamus ad rem.
 
 
-[0837D] {#pl.136.0837d}
+[837D] {#pl.136.837d}
 2. Rege Berengario defuncto ( an. 924, Mart. 12) atque absente Rodulfo, Hungariorum rabies Salardo praeduce totam per Italiam dilatatur, adeo ut muros Papiensis civitatis vallo circumdarent, ac defixis per girum tentoriis, exeundi aditum civibus prohiberent. Qui cum his viribus non resistere possent peccatis promerentibus, nec munere mulcent.
 
 
-[0838B] {#pl.136.0838b}
+[838B] {#pl.136.838b.2}
 Versus. 3. Clarus ab infuso discedens sidere Phoebus 227 Zodiaci primum solito conscendere sidus Incipit, et gelidas dissolvere colle pruinas, Aeolus atque suos binos bis mittere flatus, Ungrorum 228 furibunda manus cum gaudet in urbem Flatibus Aeoliis adjuta infundere flammas. Spiritibus validis parvus diffunditur ignis; Nec juvat Hungarios solis hos urere flammis, Undique conveniunt, mortemque inferre minantur, Confodiunt telis, calidus quos terruit ignis. Uritur infelix olim formonsa Papia! Vulcanusque suos attollens flatibus artus, Ecclesias patriamque simul conscendit in omnem. Extinguntur matres, pueri, innuptaeque puellae ypermetrus versus. Sancta catervatim moritur catecumina ples 229 tunc, Presul in urbe sua hac moritur sanctusque sacerdos, Nomine qui proprio bonus est dictusque Johannes. Quod fuerat longo thecis in tempore clausum, En jacet, hoc aliena manus ne tangeret aurum, Atque per inmensas dissolvitur igne cloacas. Uritur infelix olim formonsa Papia! Cerneret [ sc. qui adesset] argenti rivos, paterasque micantes, Corpora majorum passim conbusta virorum Jaspidis hic praecium viridis rutilique topazii Spernitur, et saphyrus 230 pulcherque berillus; Institor heu faciem nullus tunc flectit ad aurum. Uritur infelix olim formonsa Papia! Lucidus inmensas eripit nec fonte carinas Ticinus, sentina simul diffunditur igne. Usta est infelix olim formonsa Papia
 
 
-[0839A] {#pl.136.0839a}
+[839A] {#pl.136.839a}
 anno Dominicae incarnationis 92, IV. Idus Mart., indictione 12, sexta feria, hora tertia. Quorum memoriam piae recordationis affectu, qui eodem combusti sunt, vos et quicumque legeritis, faciatis, vehementer exoro.
 4. Verum piissimi omnipotentisque Domini, cui propheta misericordiam et juditium concinit, cujusque misericordia plena est terra, usque ad consummationem gladius non desevit. Nam etsi peccatis promerentibus est exusta, non tamen inimicorum manibus tradita. Impleturque quod rex et propheta cantat: « Numquid in aeternum projiciet Deus? aut non apponet, ut complacicior sit adhuc? aut in finem misericordiam suam abscidet, a generatione in generationem? Aut obliviscetur misereri Deus? aut continebit in ira sua misericordias suas? » (Psal. LXXVI, 8.) Itemque ei alius propheta dicit: « Cum iratus fueris, misericordiae recordaberis (Habac. XIII, 2) . » Reliquiae igitur quae supererant 231 , Hungariis non inviriliter resistebant; adeo ut letabundi canerent cum Propheta: « Haec est inmutatio dexterae Exelsi (Psal. LXXVI, 11) 232 . »
 
 
-[0839B] {#pl.136.0839b}
+[839B] {#pl.136.839b}
 5. Accessit ad hoc magnumque juvamen praebuit sanctissimi 233 patris nostri doctorisque egregii beati Siri, cujus in praefata urbe requiescunt exuviae 234 intercessio gloriosa. Ac ne ejus vaticinium falleretur, praedicta urbs Papia, ut caderet, est inpulsa, verum misericorditer a Domino liberata. Missus equidem praedicationis gratia a beato Hermagora, evangeliste Marci discipulo, Papiam beatissimus pater, hujusmodi eam propheciae spiritu praesagio honoravit:
 
 
-[0839C] {#pl.136.0839c}
+[839C] {#pl.136.839c}
 6. « Delectare gaudiis, urbs Papia, quia veniet tibi ab externis montibus exultatio. Non vocaberis minima, sed copiosa in finitimis civitatibus. » Et ut hoc ejus vaticinium firmius crederetur, Aquilegiae non ignotae civitatis casum hac eadem hora sermone hujusmodi nuntiavit: « Ve tibi, Aquilegia, quia cum impiorum incesseris manus, destrueris, nec ultra reaedificata consurges. » Quod ita esse completum, visibus patens ratio manifestat. Aquilegia namque, praedives atque inmensa olim civitas, ab impiissimo Hunorum rege Attila capitur ac funditus dissipatur, nec ulterius 235 , ut in praesentiarum cernitur, elevatur; Papia vero, ut vir sanctissimus dixerat, copiosa et apellatur et cernitur; non solum quippe praecellit vicinas, sed et longe positas opibus civitates. Quid alias memorem, cum insignis ipsa totoque orbe notissima Roma huic inferior esset, si praeciosa beatissimorum apostolorum corpora non haberet? Patet igitur, quod hanc intercessio beatissimi patroni nostri Siri eripuit, qui eam tam veridico ac praecioso praesagio honoravit. Exusta denique Papia, factaque totam per Italiam non modica praeda, Hungarii ad propria revertuntur.
 
 
-[0840A] {#pl.136.0840a}
+[840A] {#pl.136.840a}
 7. Hoc eodem tempore defuncto Adelberto, Eporegiae civitatis marchione, uxor ejus Hermengarda, Adelberti praepotentis Tuscie marchionis et Bertae filia, totius Italiae principatum obtinebat. Causa autem potentiae hujus hec erat, quoniam, quod dictu etiam foedissimum est, carnale cum omnibus, non solum principibus, verum etiam ignobilibus, commercium exercebat.
 
 
-[0840B] {#pl.136.0840b}
+[840B] {#pl.136.840b}
 8. Per id 236 tempus rex Rodulfus Burgundia rediens in Italiam venit, defunctoque Berengario, regnum potenter obtinuit. Post aliquot autem dies Italienses omnes coeperunt inter sese dissidere. Zelo quippe non modico propter Hermengardae pulcritudinem juxta carnis hujus putredinem trahebantur, eo quod ea stuprum aliis praebebat, aliis denegabat. Unde factum est, ut praedives Mediolanensis archiepiscopus nonnullique alii regis Rodulfi partibus faverent; cum Hermengarda vero tot simul rebelles aderant, quod ipsam etiam regni caput Papiam regi non inviriliter prohiberent.
 9. Factum est autem, ut rex Rodulfus, collectis copiis, Papiam tenderet. Castrametatus vero miliario ab urbe, eo in loco quo Ticinus simul magnusque ille Padus conveniunt,--in cujus Maro sic laudibus canit 237 , Fluviorum rex Heridanus; Itemque 238 . Corniger Hesperidum fluvius regnator aquarum.
 
 
-[0840C] {#pl.136.0840c}
+[840C] {#pl.136.840c}
 10. Hermengarda, ut non incallida, Rodulfo regi hujusmodi noctu per memorati alveum fluvii mandata transmittit: « Si te perdere vellem, jam longo ex tempore extinctus esses. Tui quippe omnes te deserere meque ardenter adire, si meum modo adsit velle, contendunt. In his enim es locis, in quibus captus vinctusque esses, si eorum jamdudum consiliis paruissem. » Talibus rex legationibus non solum credulus, verum etiam territus, nuntiis remissis, se acturum quicquid ea consuleret, remandavit. Nec mora, sequenti nocte rex Rodulfus clam custodibus, dimissis omnibus, dimisso tentorio, lecto etiam bene composito, lintrem ingressus suos deseruit, atque ad Hermengardam quantocius properavit.
 
 
-[0840D] {#pl.136.0840d}
+[840D] {#pl.136.840d}
 11. Igitur mane facto, magno cum silentio regis milites tentorium circuibant. Venientibus vero principibus, non parva inter eos admiratio erat, cur insolito rex hora hujusmodi dormitaret. Cumque strepitu, ut spadones quondam Holofernem, evigilare niterentur, nullum, quemadmodum ipse [ sc. Olofernes], omnino dabat responsum. Introeuntibus autem tentorium nichilque repperientibus, raptum hunc alii, interfectum alii clamitabant. Nemo tamen, quod transfuga fieret, ullo modo animadvertere poterat. Verum hac dum admiratione fluctuarent, nuntius venit qui diceret Rodulfum regem super eos cum adversariis eorum velle irruere. Qui mox animo consternati, tam celeri coeperunt fuga discedere, ut non hos currere, sed, si videres, diceres transvolare.
 
 
-[0841A] {#pl.136.0841a}
+[841A] {#pl.136.841a}
 12. Cumque Mediolanium, tutum scilicet ad locum, pervenissent, consensu Lampertus archiepiscopus omnium Hugoni, potentissimo et sapientissimo Provincialium comiti, mandat ut in Italiam veniat regnumque Rodulfo auferat sibique potenter obtineat. Erat enim longo ex tempore multis argumentis et ipse periclitans [ i. e. temptans], si forte regnum posset obtinere Italicum. Hic enim et Berengarii jam nominati regis tempore cum multis in Italiam venerat; sed quia regnandi tempus ei nondum advenerat, a Berengario territus est atque fugatus.
 
 
-[0841B] {#pl.136.0841b}
+[841B] {#pl.136.841b}
 13. Rodulfus denique cum infidelitate suorum praenominatos adversarios superare non posset, in Burgundiam profectus ( an. 926), Bruchardo Suevorum duci, cujus sibi filiam conjugio copularat, denuntiat, ut sui in auxilium veniat. Qui collectis copiis, cum Rodulfo confestim in Italiam est profectus. Cumque Eporegiam pervenissent, Rodulfum Bruchardus ita convenit:
 
 
-[0841C] {#pl.136.0841c}
+[841C] {#pl.136.841c}
 14. « Ipse ego ut legationis obtentu Mediolanium proficiscar, non absurdum videtur. Hac enim occasione urbem explorare, atque eorum potero cognoscere voluntatem. » Profectus denique, cum jam Mediolanium pervenisset, priusquam urbem ingrederetur, ad beati ac praeciosi martyris Laurentii ecclesiam orationis gratia declinavit; sed, ut aiunt, non tantum peticionis gratia, quantum alterius rei gratia. Dicunt enim quia prope civitatem est ecclesia, miro atque praecioso opere fabricata, eum ibidem munitionem constituere velle, qua non solum Mediolanenses sed et plures Italiae principes cohercere decrevisset. Inde vero exiens, cum juxta murum civitatis equitaret, lingua propria, hoc est Teutonica, suos ita convenit: « Si Italienses omnes uno uti tantummodo calcari, informesque non fecero caballicare equas, non sum Bruchardus; fortitudinem siquidem muri hujus seu altitudinem, qua se muniri confidunt, nichili pendo; jactu quippe lanceae meae adversarios de muro mortuos praecipitabo. » Haec autem eo dicebat, quoniam neminem adversariorum suae ibi linguae gnarum esse putabat. Verum suo omine non bono quidam istic aderat, quamquam pannosus despectus, ejus tamen loquelae scius, qui horum omnium Lamperto archipraesuli celer factus est nuntius. Qui ut erat ingenio callens, Bruchardum non despexit, sed malo animo eum suscipiens, mirabiliter honoravit; sed et inter cetera hoc quasi ei privilegio amoris concessit, cervum quatinus suo in brolio venaretur 239 , quod nulli umquam nisi karissimis magnisque cessit amicis. Lampertus interea Papienses omnes nonnullosque Italiae principes ad Bruchardi necem invitat, eumque tamdiu retinuit, donec omnes qui occidere illum deberent congregatos esse posse speraret.
 
 
-[0842A] {#pl.136.0842a}
+[842A] {#pl.136.842a}
 15. Factum est igitur ut, Bruchardo Mediolanio discedente, Novariam die perveniret eadem. Cumque isthic, nocte transacta, diluculo surgeret Eporegiam tendens ( April. 29), Italicae super eum irruentes subito apparuere phalanges. Quas contra ut vir bellicosus properat, verum mox fugam inceptat. Et quoniam secundum beati Job sententiam, terminus ejus constitutus preteriri non poterat (Job XIV, 5) , et quia fallax equus ad salutem (Psal. XXXII, 17,) in fossam, quae muros circuit civitatis, equus decidens eum projecit. Quo et ab irruentibus Ausoniis lanceis confossus, vitam morte commutavit. Sui denique hoc videntes, quoniam alio non poterant, intra ecclesiam sanctissimi confessoris Christi Gaudentii fugiunt. Ausonii itaque, ut ex Bruchardi minis non mediocriter inflamati atque indignati, ecclesiae fores frangunt, omnesque in ea repertos sub ipso etiam altari confodiunt.
 
 
-[0842B] {#pl.136.0842b}
+[842B] {#pl.136.842b}
 16. Quod Rodulfus ut audivit, Italiam dereliquit, et Burgundiam percitus petiit. Hec itaque dum aguntur, Hugo, Arelatensium seu Provincialium comes, navim conscenderat, et per Tyrenum mare in Italiam festinabat. Deus itaque, qui hunc in Italia regnare cupiebat, prosperis eum flatibus brevi Alpheam, hoc est Pisam, quae est Tussciae provinciae caput, duxerat; de qua sic Maro 240 Alpheae ab origine Pisae.
 
 
-[0842C] {#pl.136.0842c}
+[842C] {#pl.136.842c}
 17. Cumque eodem pervenisset, adfuit Romani papae, Johannis scilicet Ravennatis nuntius 241 . Adfuerunt etiam poene omnium Italiensium nuntii, qui hunc, ut super ipsos regnaret, modis omnibus invitabant. Is autem, ut erat longo hoc ex tempore cupiens, Papiam percitus venit, cunctisque coniventibus regnum suscepit ( Jul. 9). Post paululum Mantuam abiit, ubi et Johannes papa ei occurrens, foedus cum eo percussit.
 
 
-[0842D] {#pl.136.0842d}
+[842D] {#pl.136.842d}
 18. Quo tempore Berta matre regis ipsius Hugonis mortua, Wido, filius ejus, quem ex Adelberto genuerat sicut praediximus, Tussciae marcam tenebat 242 , qui Maroziam scortum Romanam sibi uxorem acceperat.
 19. Fuit autem rex Hugo non minoris scientiae quam audatiae, nec infirmioris fortitudinis quam calliditatis; Dei etiam cultor sanctaeque religionis amatorum amator; in pauperum necessitatibus curiosus; erga aeclesias valde sollicitus; religiosos phylosophosque viros non solum amabat, verum etiam fortiter honorabat. Qui etsi tot virtutibus clarebat, mulierum tamen illecebris eas fedabat.
 
 
-[0843A] {#pl.136.0843a}
+[843A] {#pl.136.843a}
 20. Hic ex Francorum genere Teutonicorum uxorem acceperat nomine Aldam, quae filium ei genuerat nomine Lotharium. Habuerat sane tunc temporis ex quadam muliere nobilissima, vocabulo Wandelmoda, filium nomine Hubertum, qui nunc usque superest et Tusciae provintiae princeps potens habetur. Cujus acta Deo propitio, suis in locis exponentur.
 21. Hugone igitur rege constituto, sicut vir prudentissimus, ubiubi terrarum coepit nuntios suos dirigere, multorumque regum seu principum amicitiam quaerere, Heinrici praesertim famosissimi regis, qui, ut supra memoravimus, Bagoariis, Suevis, Lotharingiis, Francis atque Saxonibus imperabat. Hic etiam Sclavorum gentem innumeram subjugavit sibique tributariam fecit; primus etiam hic Danos subjugavit sibique servire coegit, ac per hoc nomen suum multis nationis 243 celebre fecit.
 
 
-[0843B] {#pl.136.0843b}
+[843B] {#pl.136.843b}
 22. Rex igitur Hugo cum reges sibimet ac principes amicos circumcirca adquireret, studuit et Achiviis nomen suum longe a nobis positis notum facere. Imperabat vero his tunc temporis memoria satis et laude dignus Romanos imperator, liberalis, humanus, prudens ac pius; cui cum propter morum probitatem, tum propter linguae urbanitatem genitorem meum dirigit nuntium.
 
 
-[0843C] {#pl.136.0843c}
+[843C] {#pl.136.843c}
 23. Qui cum eodem pervenisset, inter caetera, quae imperatori Romano rex Hugo munera miserat 244 , hujusmodi duos canes adduxit, quales in eadem non sunt aliquando patria visi. Qui dum ante imperatorem adducti fuissent, nisi multorum brachiis tenerentur, eum protinus morsibus laniarent. Puto enim, quia dum hunc Grecorum more teristro 245 opertum habituque insolito viderunt indutum, non hominem sed monstrum aliquod putaverunt.
 24. Denique magno cum honore ab eodem susceptus 246 est imperatore. Nec tam pro rei novitate aut munerum magnitudine, quantum quoniam dum praefatus genitor Tessalonicam venisset, Sclavorum quidam, qui rebelles Romano imperatori extiterant terramque ejus depopulabant, super eum irruerunt. Verum Dei actum est pietate, ut duo eorum principes vivi, nonnullis mortuis, caperentur. Quos dum praesentaret imperatori, inmensa est affectus laeticia, magnoque ab eo genitor munere datus, ad Hugonem regem, qui se istuc transmiserat 247 , rediit laetus. Post reditum vero ejus, paucis interpositis solibus, langore correptus, monasterium petiit sanctaeque conversationis habitum sumpsit; in quo post dies 15 mortuus, me parvulo derelicto, migravit ad Dominum. Nunc autem quoniam imperatoris Ῥομανοῦ, id est Romani, mentio facta est, quis fuerit qualiterve ad imperii culmen pervenerit, hic non absurdum mihi videtur inserere 248 .
 
 
-[0844A] {#pl.136.0844a}
+[844A] {#pl.136.844a}
 25. Imperante Leone, Constantini hujus genitore,Ῥομάνος imperator iste, quamquam πτοχός, ptochos, id est pauper, ab omnibus tamen χρήσιμος, chrisimos, id est utilis, habebatur. Erat autem ex mediocribus ipsis qui navali pugna stipendia ab imperatore acceperant. Qui cum sepius et iterum εἰς τὴν μάχην, is tin machin, id est in pugna, nonnullaχρησιμότατα, chrisimotata, id est utilia, faceret, a sibi praeposito adeo ἐτιμήθη 249 , ὁπως προτοκαραβος, etimithi opos protocaravos, id est honoratus est, ut primus navium fieri mereretur. Quadam autem nocte, dum exploratum Saracenos abiret, essetque eodem in loco palus atque arundinetum non modicum, contigit leonem ferocissimum ex arundineto prosilire, cervorumque multitudinem in paludem dimergere, unumque eorum capere, sicque 250 ventris rabiem mitigare. Ρομάνος δὲ * τὸν αὐτῶν ψόφον ἄκουων ἐδειλίασεν σφόδρα, Romanos de ton auton psofon acuon ediliasen sfodra, id est Romanos 251 autem eorum sonitum audiens, timuit valde. Putavit enim Saracenorum multitudinem esse, qui se conspectum fraude aliqua vellent perhimere. Ὄρθρου δέ βαθέως, orthru de vatheos, id est mane autem primo exurgens, cum diligentissime cuncta consideraret, conspectis vestigiis, εὐθέως, eutheos, id est statim quid hoc esset, agnovit. Leone itaque in arundineto commorante, Ῥομάνος, Romanus Grecum ignem, qui nullo praeter aceti liquore extinguitur, undique per arundinetum jactare praecepit. Erat autem in arundineto acervus in arundinibus plenus, in quem leo confugiens, illo est ab igne salvatus. Ventus quippe contraria ex parte flans, ignem, ne ad acervum usque perveniret, ammovit. Romanos praeterea post ignis extinctionem uno tantum cum assecula, ensem solum dextra, sinistra autem pallium gestans, locum omnem peragrans lustrat, si forte os ex eo vel signum aliquod repperiret. Jam vero cum in eo esset, ut nichil inveniens repedaret, qui hoc monstri esset, quod acervus ille sit ab igne salvatus, studuit visere. Cumque duo propter [ i. e. juxta] assisterent, secumque rebus ex nonnullis confabularent, leo eos tantum audivit, quoniam quidem ob caligantes oculos παρα τῶ καπνω, para to capno, quod est ob fumum, videre non potuit. Volens igitur leo animi sui furorem, quem ab igne conceperat in hos evomere, saltu rapidissimo, qua illorum voces audierat, eos inter prosiliit. Romanos vero, non ut suus assecula pavitans, sed ea potius mente consistens, ut etsi fractus caderet orbis, inpavidum ruinae ferirent 252 , pallium, quod manu gestabat, leonis inter brachia misit. Quod dum pro homine leo disscerperet, Romanos totis hunc a tergo viribus inter clunium junturas 253 ense percussit. Qui dissotiatis divisisque crucibus 254 quia stare non potuit, poenitus cecidit. Leone igine interfecto, Romanos seminecem asseculam suum solo stratum eminus vidit, quem et vocare voce praecipua cepit. Sed cum nullum daret omnino responsum, isdem Romanos propter eum adstitit, pedeque pulsans:ἐγειρε, ειπεν, ἀθλιε καὶ ταλεπορε, μη φοβοῦ, égire ipen athlie ke talepore mi 255 fobu, id est Surge, dixit, miser et 256 miser, noli timere! Qui consurgens, prae admiratione, dum leonis immanitatem conspiceret, non habuit ultra spiritum. Ε ξεπλισσοντο δὲ πάντες πέρι τοῦ Ρομανοῦ τάυτα ακουσαντες, exeplissonto de pantes peri tu Romanu tauta acusantes, id est stupebant autem omnes de Romano haec audientes. Unde factum est, ut tam pro caeteris quamque pro praeclaro praesenti hoc facinore non multo post a Leone imperatore tanto donaretur honore, οπως παντα τα * πλοια, opos panta plia, id est, ut omnes naves in manibus essent suis, ejusque jussionibus oboedirent.
 
 
-[0845B] {#pl.136.0845b}
+[845B] {#pl.136.845b}
 26. Leo denique, Grecorum piisimus imperator, cujus supra fecimus mentionem, corporis humani debitum solvens viamque carnis universae ingrediens ( an. 912), regni sui heredem Alexandrum, fratrem germanum, ubicumque suum Constantinum, qui nunc superest et feliciter regnat, parvulum, et ut Greci aiunt αλαλον, alalon, id est non loquentem, dereliquid. Quibus ad tuendum palatium tutandamque rem privatam, ut istic moris est, eunuchum officio parakinumenon 257 dedit, Focan vero δομεστικον μεγαν, domesticum majorem, hoc est terrestris ducem exercitus, fecit. Romanon autem, non claro natalium hortu sed cordis magnanimitate,δελονγαρην 258 της πλοῶς, delongarin tis ploos, hoc est navalis exercitus principem, ordinavit. Alexander post modicum defunctus, soli Constantino parvulo imperium dereliquit ( an. 913). Denique tempore quo magnus imperator Leo migravit ad Christum, praefatus Focas domesticus, terrestris dux exercitus, contra Simeonem Bulgariorum regem copias duxerat, eique Constantinopolim venire cupienti non inviriliter repugnarat 259 . Romanos vero, ut non incallidus, audito imperatorum, Leonis scilicet atque Alexandri, interitu, haud longe ab urbe collecto classium exercitu fuit, atque in insulam parvam juxta Constantinopolim, ita ut e palatio 260 videri poene posset, ratibus collectis advenit ( an. 919). Ad palatium autem minime transfretavit, laudes juxta consuetudinem Porphyrogenito minime decantavit. Que res eunucho parakinumeno cunctisque Constantinupoleos principibus stuporem timoremve parvum non adtulit. Internuntiis itaque, quid hoc monstri sit, quod regem non adierit 261 laudesque debitas non persolverit, siscitatur 262 . Hisque a Romano respondetur, quod propriae vitae timens palatium declinarit; et adjecit, quod si parakinumenos caeteris cum principibus se non adiret, vitamque illi et honorem jurejurando promitteret, mox se ad Cretensium Saracenorum regem conferret, regnumque Argivorum sui auxilii fortitudine debellaret. Quod quam callide dixerit, exitus declarabit. Igitur quod prefati sumus, principes terrore compulsi, ignorantes quod lateret anguis in herba, omnes hunc fiducialiter adeunt, quod mandaverat gratanter cupientes implere. Quos omnes, non malo consilio accepto, projectos in sentinam ligat; sicque securus ad urbem magno cum comitatu festinat, iis, quos suspectos habuerat, palatium purgat, suae parti paroentes 263 264 ibi collocat: rectorem, magistros, patricios, logothetim, eparchon, kitonitas, cubicularios, protospatharios, spatharios, spatharocandidatos, parathalassitin suos facit; caeteros, ut diximus, abdicat. Qui etiam ut coeptum opus firmius patraret, cum Porphyrogeniti matre Ζοη, Zoi 265 nomine, veneria est dulcedine junctus 266 . Tota mox civitas coronatur, et Romanos pater vasilleos ab omnibus apellatur.
 
 
-[0846C] {#pl.136.0846c}
+[846C] {#pl.136.846c}
 27. Pugnanti praeterea cum Bulgariis Foca domestico, qui et ipse pater vasilleos ardenter fieri cupiebat, ipso in bello de hostibus jam triumphum tenenti, quid a Romano actum sit nuntiatur. Qui mox animo consternatus nimioque dolore compulsus, victoriae signum quo hostes insequebatur projecit, terga vertit, fugam suos inire fecit. Reparant itaque Bulgarii Simeonis hortatu animos, et quos prius adverso Marte fugerant, prospero postmodum insecuntur, tantaque tunc Achivorum strages efficitur, ut longo post tempore campus plenus ossibus videretur.
 28. 267 Omni denique cum festinatione jam nominatus Focas domesticus Constantinopolim redit; palatium ingredi cupit, vi et non arte pater vasilleos fieri satagit. Sed quia vis consilii expers mole ruit sua, et ut Flaccus dicit 268 , Dii temperatam provehunt in majus, a Romano domesticus iste capitur, atque utroque lumine privatur. Bulgariis non minima vis augetur, hisque Grecos depopulandi vicissitudo dupla rependitur.
 
 
-[0847A] {#pl.136.0847a}
+[847A] {#pl.136.847a}
 29. Hunc etenim Simeonem emiargon, id est semigrecum, esse aiebant, eo quod a puericia Bizantii Demostenis rhetoricam Aristotelisque silogismos didicerit. Post haec autem, relictis artium studiis, ut aiunt conversationis sanctae habitum sumpsit. Verum paulo post regnandi cupiditate deceptus, ex placida monasterii quiete in seculi procellam transivit, elegitque potius apostatam Julianum, quam beatissimum Petrum coelestis regni sequi clavigerum. Qui duos filios habuit, unum nomine Bajanum, alterum, qui nunc usque superest potenterque Bulgariis principatur, nomine Petrum 269 . Bajanum autem adeo foere 270 magicam didicisse, ut ex homine subito fieri lupum quamvecumque cerneres feram.
 
 
-[0847B] {#pl.136.0847b}
+[847B] {#pl.136.847b}
 30. Romanos praeterea eodem, quo pater vasilleos constitutus 271 est anno, filiam suam Helenam imperatori parvulo, domino suo, Constantino Porphyrogenito conjugem dedit. Porphyrogenitum autem non in purpura, sed in domo quae Porphyra, ut superius scripsimus, natum apello. Et quoniam res processit in medium, quid de hujus Porphyrogeniti genesi audivimus proferre iterum 272 non pigeat, quemadmodum et in priori libro eisdem verbis tytulo 6, 7, 8, 9, 10, scriptum repperies.
 31. Constantinus imperator augustus, ex cujus nomine Constantinopolis est sortita vocabulum civitas,τὸν οἴκον τοῦτον , ton icon tuton, domum istam, edificare jussit, cui Porphyra nomen imposuit; voluitque successuram nobilitatis suae subolem isthic in lucem prodire, quatinus qui suo ex stemate nascerentur, luculenta hac apellatione Porphyrogeniti dicerentur. Unde et hunc Constantinum, Leonis imperatoris filium, ex ejus sanguine nonnulli dicunt originem ducere. Τῆς γενέσεως δὲ αὐτοῦ ἡ ἀλήθεια αὐτή ἔστην, tis geneseos de autu alitia auti estin, id est generationis autem huius veritas hec est.
 
 
-[0847C] {#pl.136.0847c}
+[847C] {#pl.136.847c}
 32. Basilius imperator augustus, avus hujus, Macedonia humili fuerat prosapia oriundus, descenditque Constantinopolim paupertatis jugo, ut cuidam serviret igumeno, id est abbati. Igitur imperator qui tunc temporis erat, Michahel nomine, cum orationis gratia ad monasterium illud, in quo hic ministrabat, descenderet, vidit hunc praeter forma ceteros egregia, accitumque ton igumenon, rogavit, ut se donaret hoc puero; quem suscipiens in palatio, cubicularii 273 donavit offitio. Tantae denique post paululum potestatis est factus, ut alter ab omnibus imperator sit apellatus. Verum quia omnipotens Deus servos suos justa visitat vult quacumque censura 274 , hunc imperatorem sanae mentis 275 ad tempus non esse permiserat, ut quo hunc gravius premeret in infimis, eo misericordius remuneraret in summis. Nam, ut fertur 276 , hujus tempore passionis familiares etiam 277 capitis jusserat subire sententiam. Quos tamen ad sese rediens hoc pacto requirebat, ut nisi quos jugulare jusserat redderentur, pari ipsi qui hoc effecerant sententia damnarentur. Hoc igitur terrore quos damnare jusserat, servabantur. Sed cum hoc sepius et iterum Basilio faceret, hujusmodi a sibi obsequentibus, pro nefas, accepit consilium: « Ne forte insana 278 regis jussio aliquando ex industria a te non diligentibus, immo hodio habentibus, impleatur, eum tu potius occidito, atque imperialia sceptra suscipito 279 . » Quod sine dilatione, cum terrore compulsus, tum regnandi cupiditate deceptus, complevit. Hoc itaque interfecto, factus est imperator Basilius.
 
 
-[0848B] {#pl.136.0848b}
+[848B] {#pl.136.848b}
 33. Denique parvo transacto tempore, huic Dominus noster Jesus Christus per visionem apparuit, domini hujus imperatoris dexteram, cujus hic necis auctor extiterat 280 , tenens, eumque ita conveniens: « Basili, ut quid interfecisti dominum tuum hunc Michaelem imperatorem? » Expergefactus itaque, tanti se reum novit esse reatus, moxque ad sese rediens, quod super hoc faceret, cogitabat.
 34. Confortatus itaque hac Domini per prophetam salubri et vere acceptabili promissione, quoniam in quacumque die peccator ingemuerit, salvus erit (Ezech. XXXIII, 12) , cum lacrimis et gemitibus se peccatorem, se sanguinis innocentis effusorem esse, confitebatur. Bono autem consilio accepto, amicos sibi de mamona iniquitatis effecerat, ut quos hic temporalibus subsidiis consolaretur, eorum praecibus ab aeterno gehennae incendio liberaretur. Fabricavit autem praecioso et mirabili opere juxta palatium orientem versus ecclesiam in honorem summi et celestis militiae principis 281 et archangeli Michahelis, qui Grece archistratigos, hoc est miliciae princeps, apellatur. Ecclesiam autem ipsam nean, hoc est novam, alii vocant, alii vero ennean, quod nostra lingua novennalem sonat, apellant, eo quod ibidem aecclesiasticarum horarum machina novem pulsata ictibus sonet.
 
 
-[0848C] {#pl.136.0848c}
+[848C] {#pl.136.848c}
 35. Secundo itaque quo Romanos pater vasilleos constitutus est anno convocatos ad sese principes ita convenit: « Romane dignitatis archontes, id est principes, quoniam vobis consultis non solum, inquam, pater vasilleos sum constitutus, verum etiam sanctissimi imperatoris fidelitati glaucopis Helenae, id est virides oculos habentis, conjunctione sotiatus, hoc aliquo imperialis ornatus inditio monstrari dignum reor in corpore, quod celebratur a populis ex dignitatis nomine. » Judicatum denique a populo communique decretum est consilio, ut quia tantae dignitatis erat, et feucolenon, id est, alba brachia, Helenan filiam suam imperiali dignitati copularat, rubricatarum pellium caligis, ut isthic imperatorum moris est, uteretur. Sed nec hoc quidem satis ei visum fuit. Equidem post unius anni sinaxin, cum amplioris jam potentie esset, talibus adgreditur eosdem sermonibus principes: « Quoniam communi vestro juditio est definitum imperialibus me uti caligis,περιφανέστατοι ἡρωαις , perifanestati, id est nobilissimi heroes, vestrae auctoritatis benivolentia quae contulistis, videntur mihimet ἀγλαα ἀπινα, aglaa apina, id est praeciosa dona, diligentius vero consideranti visum est mihi histrionum mimorumve more incedere, qui ut ad risum facile turbas illiciant, variis sese depingunt coloribus. Risum denique aliis non solum, sed mihi etiam ipsi moveo, dum pedibus imperatorem, capite communem imitari videar plebem 282 . Nam quae comoedia? mimus quis melior? Igitur aut coronam praebete, aut caligas imperiales, quis ridiculus 283 populo videor, auferte. » Hoc plane dicto, magis autem qua cunctis praeerat potestatis auctoritate, omnium judicio coronam recepit ( an. 920) et caligarum decorem minime perdidit. Hujus miretur prudentiam nemo, sed laudes referat Deo cordis ex intimo, qui erigit elisos, solvit compeditos (Psal. CXLV) , cujus in manu calix vini meri plenus mixto 284 inclinans ex hoc in hoc (Psal. LXXIV, 9) .
 
 
-[0849B] {#pl.136.0849b}
+[849B] {#pl.136.849b}
 36. Is autem humili fuerat prosapia, ex Armenorum scilicet gente, oriundus, neque solum mente conceperat futurum se regis in aula esse, nedum imperialia sceptra tenere. Sed quid prophetes Anna dicit? « Dominus pauperem facit, ditat, humiliat, et sublimat, suscitans a terra inopem, et de stercore erigens pauperem, ut sedeat cum principibus et solium gloriae teneat. Domini enim sunt cardines terrae (I Reg. II, 7) . Ei itaque immortali, invisibili, Deo soli honor et gloria per cuncta seculorum secula, amen.
 
 
-[0849C] {#pl.136.0849c}
+[849C] {#pl.136.849c}
 37. Denique Romano imperatore constituto, Christoforon, quem ante imperii dignitatem habuerat, imperatorem constituit; post imperii vero sui ordinationem uxor ejus ei filium peperit nomine Stefanum. Rursum concepto foetu, alium ei peperit vocabulo Constantinum 285 . Quos omnes imperatores constituens, contra jus fasque se et Christoforon primogenitum domino 286 suo imperatori Constantino Porphyrogenito praeposuit; adeo plane, ut procedentes is tin prolempsin, hoc est ad publicum, ad sanctam Sophyam scilicet, vel ad Vlachernas, seu ad sanctos Apostolos, Romanos cum Christophoro primogenito praecederent, Constantinus Porphyrogenitus et duo caeteri sequerentur. Quod quam indigne justus judex pertulerit, ulcio subsequens declaravit. Nam post modicum Christophoros defunctus est. Constantinus itaque Porphyrogenitus cum orationi tum leccionibus vacans, totum se Domino commendabat, opere manuum victum quaeritans. Sane τὴν ζογραφίαν, zografian, id est picturam, perpulchre exercebat.
 
 
-[0850A] {#pl.136.0850a}
+[850A] {#pl.136.850a}
 38. Eodem tempore Simeon Bulgarius agros 287 coepit vehementer afligi. Quem Romanos, filii sui Christofori filia filio illius Petro, qui nunc superest, uxore data, ab incepto furore conpescuit, sibique foedere placito sociavit. Unde et puella mutato nomine est Irini, id est pax, vocata, eo quod per eam inter Bulgarios et Grecos pax sit firmissima constituta 288 .
 
 
-[0850B] {#pl.136.0850b}
+[850B] {#pl.136.850b}
 39. His temporibus Walpertus et Gezo, praenomine Heverardus, Papie praepotentes judices erant. Causa autem potentiae Walperti haec erat, quoniam Cumis, ditissimo in loco, filium suum Petrum episcopum fecerat, Rozam vero, gnatam suam, Gilleberto 289 comiti palatii conjugio sotiaverat. Ea tamen tempestate uterque defunctus erat. Ticinensis itaque, quod est Papiensis, populus omnis ad hunc convenerat, causasque omnes et controversias ante eum deliberabat. Participatione denique potentiae hujus memoratus Gezo, praenomine Heverardus, quoniam quadam affinitate ei jungebatur, praepotens habebatur. Qui nobilitatem suam pravis moribus deturpabat. Fuit enim ambitiosus nimis, cupidus, invidus, seditiosus, juris corruptor, praeceptorum Dei immemor, quod Deus non passus est abire inultum; et ne diutius protraham sermonem, Catilinae omnino similis, qui sicut consulem et rei publicae defensorem Marcum Tullium Ciceronem conabatur occidere, ita et hic regem Hugonem morti molitus est tradere. Quadam enim die, dum nichil mali suspicans rex Hugo Papie cum paucis degeret, hic seditione facta voluit super eum irruere; sed Walperto, qui non tam ferocis animi erat, remorante, tardatus est.
 
 
-[0850C] {#pl.136.0850c}
+[850C] {#pl.136.850c}
 40. Nec minus etiam eos rex Hugo suis rhetoricis et melle dulcioribus elogiis ab incepto furore conpescuit. Dum enim seditionem super se exhortam atque in domo Walperti congregatam 290 esse cognossceret, hujusmodi omnes per internuntios sermone convenit: « Quid est, quod tantopere, viri fortes, tamque insperate contra dominum, immo regem, vestrum commoti estis? Si quippiam quod displiceat actum est, consolidetur. Neque enim sera emendatio reprehendi solet, praesertim si nulla neglegentia praetermissa est. » His auditis, furorem cuncti animi mitigarunt. Solus Gezo, in qua prius fuerat protervia manens, operam dabat quo omnes super regem irruerent eumque morte turpissima cruciarent. Verum, disponente Deo, affectus ejus pravus effectum habere non potuit. Reversi igitur ad regem nuntii, prout viderant et audierant, enarrarunt.
 
 
-[0851A] {#pl.136.0851a}
+[851A] {#pl.136.851a}
 41. Igitur rex Hugo haec omnia quasi pro nichilo mente subdola ducens, Papia egressus, longe alio properare festinat, missisque circumcirca libris 291 , milites suos ad se venire praecepit. Quos inter Samson praepotens comes advenerat, qui jam dicto Gezoni inimicissimus erat. Is denique regem ut vidit, eum ita convenit: « Sollicitum te equidem de urbanis rebus contra te tumultuose et moleste his diebus actis intueor; verum si me audis mihique obtemperas, suis ipsi laqueis capientur. Alter enim, qui melius consilium dare possit quam ego, non facile inveniri potest; tibi vero ipsi certe nemo melius dabit. Unum tamen peto, ut dum capti mea opera fuerint, Gezo cum omni sua ypostasi meis tradatur in manibus. » Quem dum dari sibi a rege audivit, adjecit: « Leo, Ticinensis episcopus civitatis, Walperto et Gezoni non habetur amicus; ii sane quocumque possunt et omnimodis adversantur. Scitis denique, moris esse, regi ab aliis locis Papiam tendenti cives forciores extra urbem occurrere. Mandate itaque clam episcopo, ut dum tempore statuto Papiam veneritis, et ipsi nobis extra urbem obviam venerint, portas civitatis omnes serrare faciat, clavesque sibi retineat, quo dum capere eos ceperimus, nec in urbem confugere, nec ab urbe possint auxilium expectare. » Quod et factum est. Nam dum statuto tempore rex Papiam tenderet, et memorati obviam ei exirent, episcopus libenter, ut ei imperatum fuerat, fecit. Rex itaque omnes capere, ut Samson consilium dederat, jussit. Confestim igitur Gezo Samson traditus, utroque lumine privatur, et lingua, quae in regem blasphemiam dixerat, ei absciditur. O factum bene, si sicut coecus, ita et mutus cunctis extitisset temporibus! Sed o scelus, quoniam lingua abscisa loquelam non perdidit, secundum Grecorum fabulas, oculorum privatione vitam sibi protelavit, quae multis ad perniciem usque in praesentem diem esse non desiit. Fabulae vero ludum, cur ceci plurimum vivant, secundum Grecorum ineptiam hic inseramus, quae talis est: Ζεὺς καὶ Ἥρα ἤρισαν περὶ ἀφροδισιῶν, τὴς πλειόνα ἔχει ἥδομας ἐν τῆ συννουσῖα· και τότε Τιρεσίαν Ἑβρου υἵον ἐζήτησαν. Οὕτος γὰρ ἐν ταῖς αμφοτέραις φύσεσοι μεταμορφώθη, ἐπιδι δράκοντα ἐπάτησεν. Οὕτος οῦν κατὰ τὴς Ἥρας ἀπεφκύνατο, καὶ Ἥρα ὀργισθεῖσα ἐπήρωσεν αὐτὸν, Ζεὺς δὲ ἐχαρίσατο αὐτῶ πολοῖς ζήσαι ἔτεσι, καὶ ὅσα ἔλεγεν μάντικα λέγειν, Zeus ke Ira irisan peri afrodision, tis pliona echi idomas en ty synnusia; ke tote Tiresian Euru yon ezitisan, utos gar en tes amfoteres fysesi metamorfoti epidi draconta epatisen. utos un cata tis Iras apefkynato, ke Ira orgisthisa epirosen auton, Zeus de echarisato auto polis zise etesi, ke osa elegen mantica legin. Haec est interpretatio: Juppiter et Juno contenderunt de amoribus, quis plures haberet libidines in coitu. Et tunc Tiresiam Euri filium quaesiverunt. Iste enim in utrisque naturis transmutatus est, quia draconem calcavit. Hic ergo contra Junonem pronuntiavit. Et Juno irata excecavit eum. Juppiter autem donavit ei multis vivere annis, et quanta diceret, divinando dicere. Sed redeamus ad rem. Gezo, ut praediximus, membris defoedato, substantia illius diripitur. Ceteri complures custodie mancipantur. Walpertus in crastinum capite truncatur, thesaurus ejus infinitus diripitur. Cristina uxor illius capitur, et ut thesauros occultos tradat, diversis crucibus laniatur. Crevit extunc non solum Papiae, sed et in omnes Italiae fines regis timor; neque hunc ut reges ceteros floccipendere, verum modis omnibus honorare.
 
 
-[0852B] {#pl.136.0852b}
+[852B] {#pl.136.852b}
 42. Eodem tempore Ildoinus, Laudociensis 292 eclesiae episcopus, propria sede expulsus ( an. 928), ad Hugonem regem, cui affinitatis linea jungebatur, in Italiam venit. Qui honorifice ab eo susceptus 293 , Veronensem ei episcopatum ad stipendii concessit usum. Factum est autem, ut post paululum Lampertus archiepiscopus moreretur, et hic loco ejus Mediolanii episcopus ordinaretur. Venerat autem cum praefato Ilduino monachus quidam, Raterius nomine, qui ob religionem septemque liberalium artium peritiam Verone episcopus constituitur, ubi et Milo, quem supra memoravimus, comes habebatur an. 932).
 
 
-[0852C] {#pl.136.0852c}
+[852C] {#pl.136.852c}
 43. Wido interea, Tusciae provinciae marchio, cum Marocia uxore sua de Johannis papae dejectione cepit vehementer tractare, atque hoc propter invidiam, quam Petro fratri papae habebant, quoniam quidem illum papa sicut fratrem proprium honorabat. Contigit itaque Petro Rome degente, Widonem multos habuisse clam milites congregatos. Cumque die quadam papa cum fratre paucisque aliis in Lateranensi palatio esset, Widonis et Marociae super eos milites irruentes, Petrum fratris ipsius ante oculos interfecerunt; eundem vero papam comprehendentes, custodie manciparunt, in qua non multo post est defuntus 294 . Aiunt enim quod cervical super os ejus inponerent, sicque eum pessime suffocarent. Quo mortuo 295 [ an. 928], ipsius Marotiae filium Johannem nomine, quem ex Sergio papa meretrix ipsa genuerat, papam 296 constituunt. Wido vero non multo post moritur, fraterque ejus Lampertus ipsi vicarius ordinatur.
 
 
-[0852D] {#pl.136.0852d}
+[852D] {#pl.136.852d}
 44. Marozia scortum impudens satis, nuntios suos post Widonis mariti sui mortem Hugoni regi dirigit ( an. 932), eumque invitat ut se adeat Romamque nobilissimam civitatem sibi adsumat. Hoc autem non aliter posse fieri testabatur, nisi eam rex Hugo sibi maritam faceret.
 
 
-[0853A] {#pl.136.0853a}
+[853A] {#pl.136.853a}
 Versus. Quid Veneris facibus compulsa Marozia saevis? Conjugis ecce tui spectas tu suavia fratris, Nubere germanis satagens Herodia duobus, Immemor en videris praecepti ceca Johannis, Qui fratri vetuit fratris violare maritam. Haec tibi Moseos non praestant carmina vatis, Qui fratri subolem fratris de nomine jussit Edere, si primus nequeat sibi gignere natum. Nostra, tuo peperisse viro te, secula norunt. Respondes, scio, tu: Nichil hoc Venus ebria curat. Advenit optatus ceu bos tibi ductus ad aram Rex Hugo, Romanam potius commotus 297 ob urbem. Quid juvat, obscelerata, virum sic perdere sanctum? Crimine dum tanto satagis regina videri, Amittis magnam Domino tu judice Romam.
 
 
-[0853B] {#pl.136.0853b}
+[853B] {#pl.136.853b}
 Quod recte esse actum, non solum sensata, verum etiam insensata, animadvertunt 298 . In ingressu Romanae urbis quaedam est miri operis mireque fortitudinis constituta munitio; ante cujus januam pons est praeciosissimus super Tiberim fabricatus, qui pervius ingredientibus Romam atque egredientibus est; nec est alia, nisi per eum, transeundi via. Hoc tamen, nisi consensu munitionem custodientium, fieri non potest. Munitio vero ipsa, ut caetera desinam, tantae altitudinis est, ut ecclesia quae in ejus vertice videtur, in honore summi et celestis miliciae principis archangeli Michahelis fabricata, dicatur « sancti Angeli ecclesia usque ad coelos. » Rex denique, ob munitionis confidentiam relicto longe exercitu, cum paucis Romam advenit. Quo decenter a Romanis susceptus, in praedictam munitionem ad Maroziae meretricis 299 thalamum declinavit. Cujus incesto dum potitus esset concubitu, Romanos quasi jam securus despicere coepit. Habuerat sane Morazia filium nomine Albericum, quem ex Alberico marchione ipsa genuerat. Qui dum matris hortatu Hugoni regi, vitrico scilicet, aquam funderet, ut manus ablueret, ab 300 eo pro correctione in faciem cesus est, eo quod non moderate et pudenter 301 aquam effunderet. Is vero, ut inlatam sibi posset ulcissci injuriam, congregatis in unum Romanis, hujusmodi eos sermone convenit: « Romanae urbis dignitas ad tantam est stultitiam ducta, ut meretricum etiam imperio paroeat. Quid enim fedius, quidve turpius, quam ut unius mulieris incestu Romana civitas pereat? Romanorum aliquando servi, Burgundiones scilicet, Romanis imperent? Si meam, privigni scilicet sui, faciem cecidit, cum praesertim novus habeatur hospes, quid vobis jam inveteratum facere creditis? An Burgundionum voracitatem et superbiam ignoratis? Ipsam saltem nominis etimologiam 302 dispicite: Burgundiones ideo dictos, quoniam dum Romani, orbe devicto, ex gente hac captivos ducerent multos, constituerunt eis ut extra urbem domos sibi sustollerent; a quibus et paulo post a Romanis ob superbiam sunt expulsi; et quoniam ipsi domorum congregationem, quae muro non clauditur, burgum 303 vocant, Burgundiones 304 a Romanis, quod est a burgo expulsi, apellati sunt. Ceterum secundum naturale nomen Galli Allobrogi nuncupantur. Ego tamen secundum 305 mihi traditam fronesin, id est sapientiam, Burgundiones eos quasi gurguliones apello, vel quod ob superbiam toto gutture loquantur, vel, quod verius est, edacitati 306 , quae per gulam exercetur, nimis indulgeant. » Nec mora, his auditis, Hugonem regem cuncti deserunt, atque eundem Albericum sibi dominum eligunt; et ne spacium quidem milites introducendi suos rex Hugo haberet, munitionem confestim obpugnare inceptant
 
 
-[0854B] {#pl.136.0854b}
+[854B] {#pl.136.854b}
 45 307 . Liquet divinae dispensationis hoc consilium esse, ut quod rex Hugo tam turpiter caeperat scelere, eum omnimodis optinere non posse. Tanto quippe est terrore coactus, ut per restim se ipsum ea ex parte qua civitatis muro munitio inhaerebat deponens, eam desereret, atque ad suos confugeret. Expulsus igitur rex Hugo cum praefata Marozia, Romanae urbis Albericus monarchiam tenuit, fratre suo Johanne summi atque universalis praesulatus sedi praesidente.
 
 
-[0854C] {#pl.136.0854c}
+[854C] {#pl.136.854c}
 46 308 . Aiunt quidam, Bertam, Hugonis regis matrem, Adelberto marchioni viro suo nullum filium peperisse, sed ab aliis mulieribus clam acceptos, simulato partu, Widonem et Lambertum sibi supposuisse, quatinus post mortem Adelberti, Bertae filii non deessent, quorum adjutorio omnem mariti sui potenciam possideret. Hoc autem mendatium mihi ideo videtur esse inventum, quatinus incestum suum hac occasione rex Hugo tegeret, infamiaeὑβριν , id est turpitudinem, evaderet. Ea tamen quae nunc narranda est, cur hoc dictum sit, veri similior mihi videtur assertio. Lambertus, qui post Widonis fratris sui mortem Tusciae marcam tenebat, vir erat bellicosus et ad quodlibet facinus audax. Quem ob regnum Italicum rex Hugo suspectum nimis habebat. Timebat enim ne Italienses se desererent, et Lambertum regem constituerent. Boso denique, ex eodem patre regis Hugonis frater, insidiarum laqueos huic paraverat, eo quod ipse marchio Tusciae fieri vehementer anhelabat. Consilio igitur hujus 309 rex Hugo Lamberto cominando denuntiat, ne se fratrem suum amplius dicere audeat. Is vero, ut erat animi ferocis atque indisciplinati, non moderate, ut debuit, sed effrenate ita respondit: Ne inficiari rex possit me fratrem suum esse, nos uno ex corpore eundemque per aditum in lucem prodiisse, duello cupio 310 cunctis cernentibus comprobare. Quod rex ut audivit, juvenem quendam, Teudinum nomine, elegit, qui cum eo hanc ob rem singularem pugnam commisit. Deus autem, qui justus est, et rectum est judicium ejus (Psal. CXVIII, 137) , in quo non est iniquitas, ut amphibologiam dirumperet ac veritatem cunctis ostenderet, fecit ut Teudinus citissime caderet, et Lampertus victoriam obtineret. Quamobrem rex Hugo non mediocriter est confusus. Concilio autem accepto, eundem Lambertum tenuit et custodiae tradidit. Timuerat enim, ne, si se dimitteret, regnum illi auferret. Hoc igitur capto, Bosoni fratri suo Tusciae marcam contradidit; et non multo post Lambertum lumine privavit.
 
 
-[0855B] {#pl.136.0855b}
+[855B] {#pl.136.855b}
 47. His temporibus Italienses in Burgundiam ob Rodulfum, ut adveniat, mittunt. Quod Hugo rex ut agnovit, nuntiis ad eundem directis, omnem terram quam in Gallia ante regni susceptionem 311 tenuit, Rodulfo dedit, atque ab eo jusjurandum, ne aliquando in Italiam veniret, accepit. Nec minus etiam Heinricum, quem supra memoravimus, regem fortissimum, multis collatis muneribus amicum sibi effecerat; cujus ex hoc apud Italos nomen maxime tunc clarebat, quod Danos, nulli ante subjectos, solus ipse debellaret ac tributarios faceret ( an. 934). Est enim gens indomita, sub septemtrione in oceano degens, cujus sevitia multarum saepe gentium nobilitas luxit. Hi aliquando classibus per Rheni sevitia fluminis alveum conscendentes, ferro et igni cuncta misere laniarunt; ipsas insuper nobilissimas civitates, Agrippinam quae nunc Colonia vocatur, atque Treverim longe a Rheno positam, nonnullasque alias in regno Lotharii debellantes vi caeperunt, cunctisque ablatis, ea quae secum deferre non poterant, combusserunt. Thermas etiam Grani palatii, atque palatia combusserunt 312 . Verum, his omissis, ad narrandi seriem redeamus.
 
 
-[0855C] {#pl.136.0855c}
+[855C] {#pl.136.855c}
 48. Arnaldus Bagoariorum et Carentanorum dux, cujus superius fecimus mentionem, cum non multum ab Italia longe distaret, collectis copiis, quatinus Hugoni regnum auferret, advenit ( an. 935). Qui Tridentinam ea ex parte primam Italiae marcam pertransiens, Veronam usque pervenit. In qua a Milone comite atque Raterio episcopo libenter, ut qui eum invitarant, suscipitur. Quod rex Hugo ut audivit, collecto exercitu ei obviam tendit.
 
 
-[0856A] {#pl.136.0856a}
+[856A] {#pl.136.856a}
 49. Cumque eodem pervenisset, et caballicatas 313 , ut vulgo aiunt, circumcirca dirigeret, Bagoariorum quaedam pars non minima de castro vocabulo Gauseningo egrediens, cum Italiensibus pugnare cepit. A quibus graviter confossa, vix ex ea, vel qui hoc caeteris nuntiaret, evasit. Qua ex re Arnaldus dux non parva est confusione repletus.
 
 
-[0856B] {#pl.136.0856b}
+[856B] {#pl.136.856b}
 50 314 . Unde factum 315 est, ut consilio accepto, Milonem comitem vellet capere atque Italia derelicta secum illum in Bagoariam ducere, quatinus reparato exercitu, cum eo iterum posset redire; quod Milonem non latuit.
 51. Qui diversis cogitationibus estuans, quid ageret poenitus ignorabat. Hugonem regem, plane ut meruerat, adire timebat; cum Arnaldo vero in Bagoariam duci, non solum mortem sed infernum putabat. Hac itaque in ambiguitate, quoniam regem Hugonem cito misericordia noverat inclinari, Arnaldum fugere, et ad eum deliberat tendere. Arnaldus vero, prout citius potuit, in Bagoariam est regressus. Munitionem autem, quae in eadem civitate erat, prius oppugnans, fratrem Milonis militesque suos, qui eam defendere conabantur secum in Bagoariam duxit.
 
 
-[0856C] {#pl.136.0856c}
+[856C] {#pl.136.856c}
 52 316 . Quo discedente 317 , Hugoni regi mox civitas redditur, et Raterius ejusdem civitatis episcopus ab eo captus, Papie exilio religatur. In quo faceta satis urbanitate de exilii sui erumna librum componere cepit. Quem si quis legerit, nonnullas ibi hac sub occasione res expolitas inveniet, quae legentium intellectibus non minus placere poterunt quam prodesse.
 EXPLICIT LIBER ANTAPODOSEOS III.
 
 ### LIBER QUARTUS.
 
 
-[0855] {#pl.136.0855}
+[855] {#pl.136.855}
 LIBER QUARTUS.
 
 ### INCIPIUNT CAPITULA LIBRI QUARTI.
@@ -934,18 +933,18 @@ INCIPIUNT CAPITULA LIBRI QUARTI.
 1. De eo quod nunc usque scripserit audita, scripturus amodo 318 visa.
 
 
-[0855D] {#pl.136.0855d}
+[855D] {#pl.136.855d}
 2. Rex Hugo filium suum Lotharium regem constituit, et Romam cum exercitu pergit.
 3. Rex Hugo filiam suam Alberico conjugem dat, ut ipsum per eam decipiat.
 4. Saraceni de Fraxeneto Aquas veniunt, ubi et commissa pugna omnes pereunt.
 
 
-[0856D] {#pl.136.0856d}
+[856D] {#pl.136.856d}
 5. In Januensi civitate fons sanguinis fluxit, quo anno ab Africanis capta est Saracenis.
 6. Qua ratione Manasses Arelatensis episcopus propriam aeclesiam deseruisse se dicat et aliam adsumpsisse, et quod invectiva responsione recte se non egisse scripturarum testimoniis comprobetur.
 
 
-[0857A] {#pl.136.0857a}
+[857A] {#pl.136.857a}
 7. Quam uxorem Berengarius acceperit, et de Anscario fratre ejus.
 8. De Tedbaldo marchione, qui contra Grecos pugnavit, et captos castravit.
 9. Quanto ludibrio quaedam mulier suum maritum, ne castraretur, liberavit.
@@ -954,7 +953,7 @@ INCIPIUNT CAPITULA LIBRI QUARTI.
 12. De morte Rodulfi regis, cujus uxorem rex Hugo ducit, suamque filiam suo filio tradit.
 
 
-[0857B] {#pl.136.0857b}
+[857B] {#pl.136.857b}
 13. De Hugone rege, qui uxorem suam ob concubinas hodio habuit.
 14. De morte Heinrici regis et ubi sit humatus et de filiis ejus.
 15. De prudentia Heinrici regis, qui filium suum Ottonem regem constituit.
@@ -964,12 +963,12 @@ INCIPIUNT CAPITULA LIBRI QUARTI.
 19. De Heverardo, qui Heinricum adhuc regi suo fratri fidelem in castello quodam degentem initio rebellionis suae cepit et in Franciam duxit.
 
 
-[0857C] {#pl.136.0857c}
+[857C] {#pl.136.857c}
 20. Qua ratione Heverardus Gislebertum a regis fidelitate sejunxerit.
 21. Gislebertus et Heverardus Heinricum de custodia dimittunt.
 
 
-[0858A] {#pl.136.0858a}
+[858A] {#pl.136.858a}
 22. Qua calliditate Heverardus Heinricum atque Gislebertum in adquirendo regno decipere voluit.
 23. De admirabili victoria quam rex Otto orando optinuit, et de Heinrico in brachio 319 vulnerato.
 24. Qualiter rex Heinricus sanctam lanceam adquisiverit.
@@ -977,7 +976,7 @@ INCIPIUNT CAPITULA LIBRI QUARTI.
 26. De eo quod regem castrum Brisicau 320 obsidentem, consilio Friderici archiepiscopi multi deserunt.
 
 
-[0858B] {#pl.136.0858b}
+[858B] {#pl.136.858b}
 27. De admirabili constantia et responsione regis Ottonis.
 28. Quemadmodum Deo pro rege pugnante, Gislebertus atque Heverardus ab Hutone et Chuonrado ad Andernacha sint occisi.
 29. De nuntio qui horum mortem regi nuntiat dum ecclesiam peteret.
@@ -986,7 +985,7 @@ INCIPIUNT CAPITULA LIBRI QUARTI.
 32. De eodem archiepiscopo capto et custodiae tradito.
 
 
-[0858C] {#pl.136.0858c}
+[858C] {#pl.136.858c}
 33. De Heinrico qui a sorore prohibetur, ne in munitiones contra regem ingrediatur.
 34. De eodem qui regis postmodum ad misericordiam venit.
 EXPLICIUNT CAPITULA.
@@ -994,140 +993,140 @@ EXPLICIUNT CAPITULA.
 ### INCIPIT LIBER QUARTUS FELICITER.
 
 
-[0857] {#pl.136.0857}
+[857] {#pl.136.857}
 INCIPIT LIBER QUARTUS FELICITER.
 1. Hactenus quae digesta sunt, sacerdos sanctissime, sicut a gravissimis, qui ea creverant [ i. e. viderant], viris audivi, exposui; caeterum quae narranda sunt, ita ut qui interfuerim, explicabo. Ea siquidem tempestate tantus eram, quod regis Hugonis gratiam michi vocis dulcedine adquirebam. Is enim euphoniam adeo [ i. e. valde] diligebat, in qua me coequalium puerorum nemo vincere poterat.
 
 
-[0857D] {#pl.136.0857d}
+[857D] {#pl.136.857d}
 2. Igitur rex Hugo dum prosperari sibi cuncta prospiceret, filium suum Lotharium, quem ex Alda uxore sua genuerat, cunctis coniventibus, post se regem constituit ( an. 931, Mai. 15). Quo constituto, qualiter Romam, ex qua turpiter ejectus fuerat, posset adquirere, cogitabat. Collecta itaque multitudine, proficiscitur Romam. Cujus quamquam loca et provincias circumcirca misere devastaret, eamque ipsam cottidiano impetu impugnaret, ingrediendi tamen eam effectum non potuit obtinere.
 
 
-[0858D] {#pl.136.0858d}
+[858D] {#pl.136.858d}
 3. Sperans denique, calliditate sua Albericum posse decipere, ei denuntiat, ut filiam suam Aldam, Lotharii regis nati sui germanam, sibi conjugio tollat, sicque pace habita, ut suus ipsius filius securus permaneat. Albericus igitur, ut vir infatuus, filiam ejus sibi conjugio junxit, Romam autem, quam nimis ardebat, non tradidit, seque ei minime credidit. Vere tamen Albericum rex Hugo inescaret et caperet,τούτω τῶ * ἀγκήστρω , toto to agkistro, id est isto hamo, nisi suorum hoc faceret fallatia militum, qui eum aliquando pacem cum ipso habere non cuperant. Si quem enim rex suorum vellet corripere, ad Albericum mox studuit fugere, a quo regis ob metum gratanter susceptus Romae deguerat honoratus.
 
 
-[0859A] {#pl.136.0859a}
+[859A] {#pl.136.859a}
 4. Dum hec aguntur, Saraceni Fraxenetum inhabitantes, collecta multitudine, Aquas*, 50 miliariis Papia distans, usque pervenerant. Horum πρώβωλος, provolos, id est praedux, Sagittus Saracenus pessimus impiusque extiterat. Deo tamen propitio, pugna commissa, ταλέπορος, taleporos, id est miser, ipse cum omnibus suis interiit.
 5. Per idem tempus in Januensi urbe, quae est in Alpibus Cotzie, octingentis stadiis Papia distans, supra Africanum mare constituta, fons sanguinis largissime fluxit, subsecuturam cunctis patenter ruinam insinuans. Eodem quippe anno Poeni cum multitudine classium illo perveniunt, civibusque ignorantibus, civitatem ingrediuntur, cunctos, pueris exceptis 323 et mulieribus, trucidantes; cunctosque civitatis et eclesiarum Dei thesauros navibus imponentes, in Africam sunt reversi.
 
 
-[0859B] {#pl.136.0859b}
+[859B] {#pl.136.859b}
 6. Hoc in tempore Mannasses, Arelatensis civitatis episcopus, agnita regis Hugonis potentia, a cujus ipse affinitatis 324 lineam sanguine traxerat, deserta sibi commissa aeclesia, ambitionis spiritu, multas violaturus 325 immo laceraturus aeclesias, Italiam petiit. Hugo autem rex regnum securius obtinere sperans, si affinitate sibi conjunctis regni officia largiretur, contra jus fasque Veronensem, Tridentinam atque Mantuanam commendavit, seu, quod verius est, in escam dedit, aeclesiam. Ac nec his quidem contentus, Tridentinam adeptus est marcam; quo, impellente diabolo, dum miles esse inciperet, episcopus esse desineret. Libet autem, pater agie, id est sancte, aliquantulum immorarier, suamque ipsius sententiam cur hoc ageret, Deo largiente 326 , propria jugulare. « Beatus, inquit, Petrus, Antiocena instituta aeclesia, ad Romanam urbem, quae potentiae magnitudine cunctis tunc nationibus imperabat, postmodum transvolavit. Ubi cum Deo disponente sanctam totoque orbe 327 venerandam fundaret aeclesiam, discipulo suo beato euvangelistae Marco pristinam, Antiocenam scilicet, commendavit; ita tamen, ut Aquilegensem et ipse primo institueret, atque Alexandrinam concite peteret. Quod ita actum esse, neminem qui eorum actus legerit, non nescire cognoscimus. » Sed ut, nobis respondentibus, o Manasses, vera te super his non sentire cognoscas, nominis tui etimologian parentes tuos videntes fuisse intelleges. Manases quippe obliviosus, seu oblivio Domini, interpretatur. Quid enim verius aut apertius parentes 328 [ i. e. prophetas] tui hoc nomine vaticinare potuerunt? Ita, inquam, es oblitus tui, ut nec hominem quidem te esse reminiscare. Diabolus quippe scripturas novit, et tamen, ut perversus, perverse eas interpretatur, et cum his utitur, ad pernitiem, non ad salutem. Scisne, hunc, cum temptationum jaculis dominum et redemptorem nostrum Jesum Christum ausu nefario sautiare conaretur, his propheticis male usum verbis? Quoniam angelis suis mandavit de te, et in manibus tollent te, ne umquam offendas ad lapidem pedem tuum (Luc. IV) . Hoc sane ita esse scriptum ac de eo dictum, nullus fidelium ambigit. Sed quam fraudulenter vera haec Leviathan ille proferret, ipsius, qui non solum mortalium sed et angelorum sensus exuperat, responsione animadvertere poteris: Non temptabis, inquit, dominum Deum tuum. Vides igitur et tu, veris quidem sed fraudulentibus assertionibus uteris; quemadmodum et apostata Julianus respondisse dicitur christianis, quos aviditate rapinae censu proprio defraudavit: Nolite, infit magister vester, possidere 329 aurum neque argentum. Et illud: Ε ὐκοπώτερον γάρ ἐστην κάμηλον διὰ τρυμαλίας ραφίδος εἰστελθεὶν ἢ πλουσιον εἰς τὴν βασιλεῖαν τοῦ Θεοῦ, eucopoteron gar estin camilon dia trimalias rafidos iselthin i plusion is tin basilian tu theu, quod est: Facilius est camelum per foramen acus transiri, quam divitem intrare in regnum coelorum (Marc. X, 25) . Et item: Qui non renuntiat omnibus quae possidet 330 , non potest meus esse discipulus (Luc. XIV, 33) . Cedo* igitur, quid perversius ille, quidve foedius te dixisse credendus 331 est? Quod enim Petrus ad justitiam, tu transfers ad culpam. Credo 332 equidem, te actus apostolorum non intellexisse, aut, quod credibilius est, minime legisse. Ibi plane sic scriptum repperies quoniam fideles vendebant praedia sua, et ponebant praecium ante pedes apostolorum, quibus erant omnia communia (Act. II, 35) , nec quisquam aliquid suum esse dicebat; dividebatur autem singulis, prout cuique opus erat (Act. IV, 45) . Si igitur, quod in humano censu praeciosius tibique anima tua carius, Petrus aurum, quasi quiddam pestiferum, tangere noluit, qua ratione eum, Antiocena deserta, ad Romanam asseris aeclesiam transvolasse? Si latras, illum, quod omnino falsum est, quaesivisse censum, ego animarum lucrum et comprobo gloriosum martyrium. Predictum quippe sibi 333 a magistro, immo creatore et redemptore suo fuerat, quoniam: Cum esses junior, cingebas te, et ambulabas ubi volebas; cum autem senueris, extendes manus tuas, et alius te cinget, et ducet quo 334 tu non vis. Hoc autem dixit, significans qua morte clarificaturus esset Deum (Joan. XXI, 18) . Denique et alio in loco post resurrectionem Petro se, quo iret, interroganti, respondisse Dominus legitur: Romam iterum crucifigi. Venit igitur Petrus, non ambitione inflatus sed martirio animatus, non querens aurum sed animarum lucrum. O felicem, immo beatum, si talem te tua conscientia testaretur! Nec inficiari inquam potes, Veronensem te episcopium minime vendidisse, quod Petro, non cuilibet sed apostolo illo 335 , numquam didicimus contigisse. Qua ex re non solum spiritali verum etiam corporali honore, census animatione 336 te privatum esse cognovimus. Haec autem interim ad propositum redeundo dicta suffitiant, quoad largiente Deo suis in locis, qualiter Mediolanensem usurpaveris cathedram, veniamus.
 
 
-[0861A] {#pl.136.0861a}
+[861A] {#pl.136.861a}
 7. Eo 337 tempore Berengarius iste, cujus tyrannide tota nunc 338 luget Italia, Eporegiae civitatis marchio habebatur. Cui rex Hugo neptim suam, nomine Willam, quam ex Willa uxore sua Boso Tusciae provinciae marchio, regis frater, genuerat, conjugem dedit. Anscarius vero, Berengarii frater, quem ex Adelberto Hermengarda regis Hugonis genuerat soror, virium audatia potentiaque clarebat.
 
 
-[0861B] {#pl.136.0861b}
+[861B] {#pl.136.861b}
 8. Tedbaldus 339 etiam heros quidam, proxima Hugoni regi affinitate conjunctus, Cammerinorum et Spoletinorum marchio erat. Hic in auxilium Beneventani principis contra Grecos, qui eum graviter obpresserant, abiit. Quibus cum bellum inferret, victoria est potitus. Contigit denique multos Grecorum, jamjam non arva sed castra obtinentium, hunc caepisse. Quibus dum virilia amputaret, talia stratigo qui eis praeerat nuntiavit: « Quoniam quidem vestro sancto imperatori spadonibus nil praetiosius esse cognovi, hos studui pauculos sibi verecunde transmittere; plures quantocius, Deo propitio, transmissurus. »
 9. Ludibrium autem, immo sapientiam, quam quaedam tunc mulier gessit, hic inseramus. Dum enim die quadam Greci cum ipsius terre hominibus extra castrum quoddam ad pugnam adversus Tedbaldum memoratum exirent, nonnulli ab eodem sunt capti. Quos dum enuchizaret eosque in castellum dirigeret, mulier quaedam, mariti amore succensa, ejus pro membris non parum sollicita 340 , passis crinibus de castello exiit furibunda. Quae cum cruentis unguibus ora discerperet, atque ante Tedbaldi tentorium clamosis vocibus fleret: « Quid causae est, inquit, mulier, quod tam sonoris vocibus quereris? » Quae--quia stultitiam simulare loco prudentia summa est,--ita respondit: « Novum hoc inauditumque facinus est, heroes, ut bellum non repugnantibus mulieribus inferatis. Nostrarum nulla ex Amazonarum sanguine prosapiam ducit; Minervae quippe solum operibus deditae, armorum poenitus sumus ignarae. » Cui cum Tedbaldus diceret: « Quis umquam sani capitis heros, praeter Amazonarum temporibus, bellum mulieribus intulit? » ea respondit: « Quod, cedo, crudelius mulieribus bellum inferre, quidve incommodius his potestis 341 auferre, quam ut earum viris certetis orchidia [testiculos] amputare? in quibus nostri refocilatio corporis, et, quod omnium potissimum est, nasciturae spes extat prolis? Dum enim eos eunuchizatis, non quod illorum, sed quod nostrum est, tollitis. Num inquam armentorum seu ovium copia, quam mihi dies ante hos abstulistis, vestra me castra adire coegit? Animalium quippe quae mihi fecistis dispendia laudo; jacturam hanc tantam, tam crudelem, tamque inrecuperabilem, modis omnibus, horreo, fugio, nolo. Sancti Dei, omnes talem a me avertite pestem! » His auditis, nimio sunt omnes cachinno commoti, tantusque in eam populi favor excrevit 342 , ut non solum virum suum integrum, sed et cuncta quae sibi ablata fuerant animalia, recipere mereretur. Quae cum his receptis abiret, directo Tedbaldus post eam puero, interrogavit quid viro suo auferret, si ad pugnam amplius contra se de castelo exiret? « Oculi, inquit, sunt illi, nares, manus, et pedes. Si hoc egerit, sibi quae sua sunt auferat; quae mea, suae scilicet ancillulae, derelinquat. » Verum quia favorem populi prima sibi locutione per risum et mariti donum adesse intellexit, hanc postmodum per directum nuntium remandavit.
 
 
-[0862B] {#pl.136.0862b}
+[862B] {#pl.136.862b}
 10. Per idem tempus regis Hugonis frater Boso, Willa uxore sua cupidissima 343 stimulante, adversus regem nova quaedam et perversa molitus est agere. Quod Hugonem non latuit. Qua ex re captus, custodiae est continuo traditus. Causa denique dejectionis ejus haec fuit. Dum Lamberto, quem supra memoravimus, lumine privato, isdem Boso marcam Tusciae obtineret, conjux sua Willa phylargiriae cepit amore flagrare; adeo ut totius Tusciae provinciae nulla nobilium matronarum quantivis se praecii ornamentis excoleret. Haec cum prolem non haberet virilem, quattuor habuit natas, Bertam, Willam, Richildam et Gislam. Harum Willa, Berengarii hujus, qui nunc superest, vere marita, hoc effecit, ne genitrix sua omnium esset mulierum nequissima. Ut autem non per longas ambages ejus acta ponamus, uno turpissimo descripto, quae et quanta in caeteris fuerit, animadvertere poteris.
 
 
-[0862C] {#pl.136.0862c}
+[862C] {#pl.136.862c}
 11. Vir ipsius Boso mire longitudinis et latitudinis aureum habuerat balteum, qui multarum et praetiosarum splendebat 344 nitore gemmarum. Hunc, cum Boso caperetur, super omnes gazas ejus diligenter rex jussit inquiri; sumptisque divitiis, uxorem ejus, quasi profanam et sceleris totius auctricem, turpiter de regno Italico praecepit expelli, atque in Burgundiam, de qua oriunda fuerat, duci. Verum cum diligenter omnia perscrutati balteum non reppererint, caetera nuntii reportantes, sunt ad Hugonem reversi. Tum rex: « Revertentes, inquit, falerarum ejus omnem apparatum, pulvinar etiam, quod equitando premit, evertite 345 . Et si nec ibi quidem balteum poteritis 346 repperire, vestimentis omnibus eam exuite, ne alicubi super se possit latere; novi enim quantum callida, quantumque sit cupida. » Igitur illis redeuntibus regisque jussioni paroentibus, cum requisitis omnibus nil invenissent, vestimentis eam omnibus nudaverunt. Hoc denique tam turpe facinus atque inauditum cum avertentibus oculis proborum nemo conspiceret, servorum quidam directo obtutu, purpuream secus natium speroiden vidit dependere corrigiam, quam impudenter arripiens foediterque trahens, e secretiori corporis parte eam secutus balteus est egressus. Servus itaque isdem non solum inverecundus 347 , sed eo ipso turpi facinore hilarior redditus: « Ha! ha! he! ait, quam peritus obstetricandi miles. Ruffus puer est natus herae; quaeso ut sit superstes 348 . O me fortunatum, immo omnibus feliciorem, si tales saltem duos uxor mea mihi pareret natos, hos quippe Constantinopolim dirigerem nuntios, quoniam quidem, ut institoribus 349 narrantibus agnovi, hujusmodi libenter imperator nuntios suscipit. » Talibus praeterea Willa confusa sermonibus, lacrimis effusis latentem sub corde aperit cunctis dolorem. Servus autem, ut eorum suum est, ejus dejectione non solum non inclinatus, verum etiam animatus, hec ad exaggerandum doloris vulnus adjecit:
 
 
-[0863B] {#pl.136.0863b}
+[863B] {#pl.136.863b}
 Versus. « Willa, quid insanis? aurum quod condere caecis Incipis in membris? pro non audita cupido! Allecto furiis gemmas in corpore condis 350 . Matribus insolitum tales producere partus, Hinc tibi nulla decem tulerant fastidia menses. Alma parens, tales nobis haud desine foetus Edere, qui nati superent te aetate parentem! » Talia cunctanti collum percusserat unus Impiger, ac verbis ipsum culparat amaris.
 
 
-[0863C] {#pl.136.0863c}
+[863C] {#pl.136.863c}
 His ita peractis, balteus regi adducitur, eaque in Burgundiam destinatur. Utrum tamen, quae abscondit, aut qui eo inquirere jussit, foedius egerit, michi quidem videtur amphibolum. Liquet tamen, quod uterque nimia sit auri gemmarumque cupidine animatus.
 12. Burgundionum praeterea rex Rodulfus mortem obiit ( an. 937 Sept. ); cujus viduam nomine Bertam rex Hugo, Alda, Lotharii regis filii sui matre, defuncta, maritali sibi conjugio sotiarat. Sed et filio suo, regi Lothario, Rodulfi et ipsius Bertae natam nomine Adelegidam, cum forma honestissimam tum morum probitate gratiosam, conjugem tulit ( Dec. ). Quod Grecis omnibus non videtur idoneum, scilicet ut, si pater matrem, cum sint duo unum, uxorem accipiat, filius filiam non sine reatu valeat sibi conjugio copulare.
 
 
-[0864A] {#pl.136.0864a}
+[864A] {#pl.136.864a}
 13. Hugo 351 denique multarum concubinarum deceptus inlecebris, praefatam conjugem suam Bertam maritali non solum non coepit amore diligere, verum modis omnibus execrare; quod quam Deus juste punierit, suis in locis ponere non pigebit. Verum cum nonnullae essent concubinae, tres supra caeteras 352 turpissimo amore ardebat: Pezolam, vilissimorum servorum sanguine 353 cretam, ex qua et natum genuit nomine Boso, quem 354 in Placentina post Widonis obitum 355 episcopum ordinavit eclesia; Rozam deinde, Walperti superius memorati filiam decollati, quae ei mirae pulcritudinis peperit natam; tertiam Stephaniam, genere Romanam, quae et filium peperit nomine Tedbaldum, quem postmodum in Mediolanensi eclesia archidiaconem ea ratione constituit, ut, defuncto archiepiscopo, ejus ipse vicarius poneretur. Quid autem fuerit, quod effectum Deus haec habere non siverit, vita comite, scribendus ordo nudabit. Sed et populus has ob turpis impudicitiae facinus dearum nominibus, Pezolam videlicet Venerem, Rozam Junonem, ob simultatem et perpetuum odium, quoniam quidem ea secundum carnis putredinem hac spetiosior videbatur, Stephaniam vero Semelen apellabat. Et quoniam non rex solus his abutebatur, earum nati ex incertis patribus originem ducunt.
 
 
-[0864B] {#pl.136.0864b}
+[864B] {#pl.136.864b}
 14. Eo in tempore rex Heinricus, in castello quod est in Turingiorum et Saxonum confinio et dicitur Himenleve 356 , gravissima valetudine correptus, migravit ad Dominum ( an. 936, Jul. 2). Cujus corpus in 357 Saxoniam deportatum, in nobilissimarum ac religiosarum monasterio puellarum, quod in ipsius regis praedio vocabulo Quitelingburg 358 situm liquet, intra eclesiam cum inmensa est veneratione repositum. Ubi et venerabilis ejus conjux regnique consors ex eadem gente, nomine Machtild, ultra omnes quas viderim et audierim matronas, pro delictorum expiatione caelebre exequiarum offitium vivamque Deo hostiam offerre non desinit 359 360 . Haec ante regni susceptionem viro suo filium peperit, quem vocavit OTTONEM, istum, inquam, cujus mundi partes aquilonaris et occidua potentia reguntur, sapiaentia pacificantur, religione laetantur, justique judicii severitate terrentur. Post regiam autem dignitatem duos peperit, unum quem patris nomine vocavit Heinricum, facetia satis ornatum, consiliis providum, vultus nitore gratiosum, oculorum vigilantia placidum; cujus recenti pro funere 361 non mediocres adhuc lacrimas fundimus. Tercium deinde Bruno nomine 362 , quem pater sanctus, quoniam Nordmanni Trajectensem destruxerant omnino eclesiam, ob ejusdem recuperationem eidem voluit militare. Verum ut istorum actus suis in locis latius explicemus, ad propositum redeamus.
 
 
-[0865A] {#pl.136.0865a}
+[865A] {#pl.136.865a}
 15. Quantae fuerit prudentiae quantaeque rex Heinricus scientie, hinc probari potest, quod potissimum ac religiosissimum natorum suorum regem constituit. Imminebat enim, rex prudentissime, obitu tuo totius populi casus, si tantus regiae dignitati non subiret vicarius. Qua ex re in amborum laude hos pangimus versus: Ipse qui condam superare gentes Impias bello solitus cruento, Novimus nunc, rex, dederis popello Morte tu quantas propria ruinas. Turba certatim viduata karo Rege, jam cesset lacrimare, quando Alter exurgit venerandus orbi, Filius, patri similis cluenti Otto rex, gentes dicione magna Qui premet, pacemque feret beatam. Quicquid Heinrici periit recessu, Prestitit claro populis hic ortu, Blandus et mitis patiensque sanctis, Pestifer durus 363 rabidusque saevis. Bella nonnullis tibi sunt gerenda; Ex quibus nomen referens in astra, Cuncta calcabis pedibus per orbem, Quae premit tardus radians Bootes, Et quibus nomen dedit Hesper almus: Lucifer rursus vocitatus idem, Surgit 364 Eoo [ scil. cum] properans corusco 365 .
 
 
-[0865C] {#pl.136.0865c}
+[865C] {#pl.136.865c}
 16. Duxerat idem rex Otto ante regni susceptionem ex Anglorum gente nobilissima regis Hadelstani fratris filiam 366 sibi uxorem, nomine Otgith; ex qua et filium genuit, nomine LIUTOLFUM. Cujus ob recentem jacturam 367 quociens memoriam agimus, lacrimis sinum replemus. O si numquam natus, aut non tam mature defunctus esset!
 17. ( An. 939.) Quo in tempore regis ejusdem frater Heinricus quorundam perversorum instinctu eidem est nimium adversatus. Is enim, qui post creationis suae mox clarissimam dignitatem Creatori suo se similem facere voluit, per auditores suos talibus Heinricum contra fratris, immo regis et domini 368 , sermonibus instigavit: « Rectumne patrem egisse rere, regia tibi in dignitate genito, non in eadem genitum proponendo? Plane non discretionis hoc censura ponderavit, verum passionis magnitudine aberravit. Ergo age, neque enim tibi deerunt copiae; fratrem deice, regnum accipe; sitque tibi regnandi facultas, cui accidit, Deo largiente, et in eadem dignitate nativitas. »
 
 
-[0866A] {#pl.136.0866a}
+[866A] {#pl.136.866a}
 Versus. 18. Regnandi tibi quid juvenum tam dira cupido Optime Saxigenum? Prohibet Deus, Haud pater Heinricus; dedit is quia sceptra; monebat Astripotens bonus ipse Deus pius, Quo sine nec regnum capitur, nec tempora sistunt. Quicquid in orbe Deus geritur jubet, Per quem jura duces cernunt regesque triumphant. Fraternas acies nunc nunc male Conflictare cupis, fallax, crudelis, inique? + Impie Leviathan Behemoth, paras Antiquum renovare tua jam fraude duellum. Crimine pro cuncto poenas lues, Hoc reprobum numerus culpans quod peccat in aevo Improbe supplicium referes simul; Et quaecumque malis debentur flammea cunctis Vincula, parta tibi misero; neque Ignivomas herebi juste dimersus [ad undas 369 ] Perpetuo tecum arsuros trahes Christicolas; quia si qua sacro baptismate loti Debita post traxere, Dei manet Gratia, quae lapsos erexit sanguine gratis.
 
 
-[0866B] {#pl.136.0866b}
+[866B] {#pl.136.866b}
 19. Tanti hujus ac perniciosi facinoris illex Heverardus extitit comes. Hujus enim primae rebellionis tempore ( anno 938) Heinricus fratri suo regi et domino, prout debuerat, amminicula dederat, nisuque omni adversarios fatigabat. Verum quia incuria non solum temporalibus rebus, sed aeternis etiam deditis, atque in ipsa internae contemplationis visione constitutis, lapsum nonnunquam parat, et ut Vegetius Renatus in libro rei militaris ait 370 , quod necessario amplior securitas gravius solet habere discrimen, Heinricum quodam in opido manentem incautiusque se tuentem, praedictus Heverardus collecta multitudine obsedit, ac priusquam frater ei rex amminiculari posset, expugnavit, secumque illum et gazam non parvam in propria transportavit. Rex igitur tantum fratris, immo suum, cupiens dedecus vindicare, praefatum Heverardum sibique coniventes toto cepit conamine persequi.
 
 
-[0866C] {#pl.136.0866c}
+[866C] {#pl.136.866c}
 20. Heverardus sane Gislebertum Lotharingorum ducem a regis fidelitate sejunxerat, cujus adjutorio regi non modice resistebat. Quamquam 371 enim isdem Gislebertus regis sororem haberet uxorem, maluit tamen, suscipiendi regni spe animatus, regi resistere, quam eum, ut debuerat, contra suos emulos adjuvare. Sed cum se nec sic resistere regi posse conspicerent, non incallido 372 secundum hominem, sed fatuo secundum Deum, accepto consilio, hujusmodi Heinricum verbis conveniunt.
 
 
-[0867A] {#pl.136.0867a}
+[867A] {#pl.136.867a}
 21. « Si consiliis nostris te parere nobis juramento promittis, non solum, quia captus es, dimittimus; sed quod majus est, si tamen rex velis fieri, nostrum te dominum constituimus. » Haec autem non eo dicebant, ut facerent, sed ut eius auxilio regem facilius debellarent.
 22. Habuerat plane rex nonnullas fortissimas copias, Herimannum scilicet Suevorum ducem, fratremque ejus Hutonem, atque Chuonradum cognomine Sapientem. Qui quamquam Heverardo affinitatis linea jungerentur, maluerunt tamen juste, si 373 necessitas incubuisset, justo cum rege occumbere, quam injuste cum consanguineo triumphare. Heinricus igitur praemissa jam promissione deceptus, propriis mox collectis copiis, totis viribus ipsos adjuvare regemque coeperat impugnare ( an. 939). Verum quia scriptum est: Mentita est iniquitas sibi (Psal. XXVI, 15) , libet paululum immorari, et quemadmodum tunc mentita sit sibi iniquitas, explicare. Haeverardus haud secus Gislebertum a regis fide sejungere valuit, donec regem eum se facturum promisit. Gislebertus autem Heinricum hac arte decipere voluit, ut dum suo adjutorio regem devinceret, ipsum deponeret, sibique regni solium obtineret. Verum Haeverardus longe aliter disposuerat. Voluit enim, si regem posset devincere, utrosque regno privare sibique usurpare, quemadmodum ex verbis ipsius, quae paulo antequam moreretur uxori suae dixit, conicere possumus. Quam dum foveret in sinu: Jucundare, inquit, in gremio comitis, brevi laetatura in amplexibus regis. Quod non ita accidisse et iniquitatem sibi mentitam esse tempestas indicat praesens.
 
 
-[0867C] {#pl.136.0867c}
+[867C] {#pl.136.867c}
 23. Igitur, ut praefati sumus, hujusmodi promissione animatus immo deceptus, collecto exercitu, cum Gisleberto pariter atque Heverardo regi preparant bellum. Quos contra rex properat laetus, non eorum multitudine territus, sed de Dei pietate confisus. Sed ut scias quam facile est Deo in paucis plures vincere, et quod quisquam in abundantia virtutis suae non salvabitur (Psal. XXXIII, 17) , audi antiquum a Domino renovatum miraculum. Regis milites supra Rhenum ad locum vocabulo Bierzuni 374 pervenerant, Rhenique alveum transire jam ceperant, ingnorantes, quod Heinricus cum praefatis comitibus tanta eis vicinitate esset jam proximus. Perpauci denique e navibus egressi, vix equos ascendere seseque armis indui poterant, cum prenominatorum legiones non nuntiantur properantes, sed intuitu ipso cernuntur presentes. Tali igitur sese sunt mutuo sermone adgressi: Fluminis hujus, ut cernitis, magnitudo socios nostros nobis succurrere, nosque etiam, quamvis volentes, illo redire non sinit; nec clam nobis est, quam ridiculum nostris presertim sit nacionibus fortes viros se ostibus 375 tradere et non resistendo mortem fugere, vitamque sempiternis obpropriis comparare. Quamquam enim evadendi, quae nonnumquam hostibus obest, oblata desperatio et supplicandi sempiternum obproprium pugnandi nobis fiduciam prestent: ea tamen est, quae nos presertim, veritatis scilicet ac justitiae, causa pugnare compellit. Si enim terrestris domus nostra resistendo injustitiae dissolvatur, aeternam non manu factam recipiemus in coelis. » His itaque dictis accensi, hostes inter cursu praepeti transeunt. Rex denique tantam suorum constantiam non sine divino instinctu 376 esse considerans, quoniam, fluvio 377 intercedente, corporali praesentia subvenire suis non poterat, recordatus populi Domini, qui repugnantes sibi Amalechitas orationibus Moysi servi Dei devicerat, protinus de equo descendit, seseque cum omni populo lacrimas fundens ante victoriferos clavos manibus domini et salvatoris nostri Jesu Christi adfixos suaeque lanceae impositos in orationem dedit; quantumque justi viri, secundum beati 378 sententiam Jacobi, tunc valeret oratio (Jac. V, 16) , res manifesta probavit. Eo namque orante, cum ex suis nullus occumberet, hostes sunt omnes in fugam conversi; nonnullique eorum, cur fugerent, poenitus ignorabant, quoniam quidem pre paucitate sese insequentes hostes videre non poterant. Cesis igitur plurimis, Heinricus vehementer in brachio est percussus, et quamquam loricae triplicis fortitudo ad carnem usque ensis aciem non admitteret, pondere tamen percussionis acerbae brachium est adeo in livorem conversum, ut nullis medicorum curis ita mederi posset, ne recurrente anno permagnum dolorem sentiret. Unde et multo post hujus facinoris occasione ipsum fassi sunt hominem 379 exivisse. Sed quia lanceae ipsius sanctae memoriam fecimus, hic, qualiter ad eum pervenerit, inseramus.
 
 
-[0868C] {#pl.136.0868c}
+[868C] {#pl.136.868c}
 24. Burgundionum rex Rodulfus, qui nonnullis annis Italicis imperavit, lanceam illam a Samson comite dono accepit. Erat enim exepta 380 caeterarum specie lancearum, novo quodam modo novaque elaborata 381 figura, habens juxta lumbum medium utrobique fenestras. Hae pro pollicibus perpulcrae duae acies usque ad declivum medium lanceae extenduntur. Hanc igitur Constantini Magni, sanctae filii Helenae, vivificae crucis inventricis, fuisse adfirmant, quae media in spina, quam lumbum superius nominavi, ex clavis, manibus pedibusque domini et redemptoris nostri Jesu Christi adfixis, cruces habet. Heinricus itaque rex, ut erat Dei timens totiusque religionis amator, audito Rodulfum tam inestimabile donum habere caeleste, nuntiis directis temptavit, si praemiis aliquibus id posset adquirere sibique adversus visibiles atque invisibiles hostes arma invictissima triumphumque perpetuum praeparare. Quod cum rex Rodulfus modis omnibus se numquam hoc acturum ediceret, rex Heinricus, quia mollire hunc muneribus non potuit, minis terrere magnopere curavit. Omne quippe regnum ejus cede atque incendiis se depopulaturum esse promisit. Quia vero quod patebatur munus erat, quo caelestibus terra Deus conjunxerat 382 , lapis scilicet angularis faciens utraque unum, Rodulfi regis cor emollivit, justoque regi justa juste petenti 383 cominus tradidit. Neque enim pace praesente simultati locus erat. Nam et eo, qui his crucifixus est, a Pilato ad Herodem properante, facti sunt amici in illa die, qui prius inimici erant ad invicem. Quanto autem amore rex Heinricus praefatum inestimabile donum acceperit, cum in nonnullis rebus, tum in hoc praesertim claruit, quod non solum eo dantem se auri argentique muneribus, verum etiam Suevorum provincie parte non minima honoravit. Deus autem, qui quo quisque quid animo peragat, intuetur, non muneris quantitatis sed bonae voluntatis inspector ac retributor, quanta ob praelibatam rem mercede aeterno in saeculo pium donaverit regem, indiciis quibusdam hoc etiam in tempore prodidit, dum contra se insurgentes hoc victorifero praeeunte signo semper hostes terruit atque fugavit. Hac igitur occasione, immo Dei voluntate, sanctam rex Heinricus rompheam adeptus est; quam filio suo, de quo 384 inpraesentiarum nobis sermo est decedens cum regno simul hereditario dereliquit Qui quanta donum inestimabile veneratione coluerit, victoria non solum indicat praesens, verum divinorum, ut promturi sumus, admiranda largitio munerum. His itaque perterritis atque fugatis, rex rediit, non tantum de divina miseratione magnificus.
 
 
-[0869C] {#pl.136.0869c}
+[869C] {#pl.136.869c}
 25. Libet autem paululum immorari, et quod non fortuitu sed Deo disponente haec ita acciderint, enarrare. Quod luce nobis clarius constabit 385 , si domini et salvatoris nostri Jesu Christi apparitionem, quae post resurrectionem mulieribus ac discipulis facta est, in medium proferamus. Fidem Petri, dilectionem Joannis supra pectus magistri in cena recumbentis, Thomas firmiter noverat, eos ad sepulcrum cucurrisse, nichilque praeter linteamina invenisse audierat, angelorum etiam visiones, qui eum vivere assererent, mulieribus apparuisse cognoverat. Sed esto; forte enim mulierum infirmitatem considerans, mulieribus non credebat. Cedo, inquam, sancte Thoma, si duobus discipulis ad castellum Emmaus properantibus, quibus non solum apparuit, sed et scripturas quae de se erant apperuit 386 , immo etiam secundum consuetum morem panem benedixit, fregit, ac dedit, non credis; omnibus tamen condiscipulis, quibus januis clausis apparuit, quid fidem non adhibere contendis? Meministine, inquam, eundem Dominum et praeceptorem tuum, cui te commoriturum promittebas, ante passionem haec omnia praedixisse? Ait namque: « Ecce ascendimus Jherosolimam, et consummabuntur omnia quae scripta sunt per prophetas de filio hominis. Tradetur enim gentibus, et illudetur, et flagellabitur, et conspuetur, et postquam flagellaverint, occident eum, et die tercia resurget (Luc. XVIII, 31) . » Cur itaque eum resurrexisse dubitas, cum gentibus traditum, flagellatum, consputum, crucifixum, sicut praedixerat, videas? Haud ab re est, quod Deum tuum manibus propriis tractare contendis. Ipse namque rex noster, qui ante saecula operatus est salutem in medio terrae (Psal. LXXIII, 12) , qui novit omnia antequam fiant, multos praeviderat hoc errore perituros, ut est misericors et clemens: « Infer, ait, digitum huc, et mitte manum tuam in latus meum, et noli esse incredulus, sed fidelis (Joan. XX, 27) . » Ἐξαύδα δὲ, Θομὰ ἅγιε, exauda de Thoma agie, quod est: confitere autem Thoma sancte, et tua dubietate omne nostrum exclude amphibolum. Dominus, inquit, meus et Deus meus. O ambiguum omni laude dignissimum! O dubium cunctis saeculis praedicandum! Si tu non dubitares, non ego tam firmiter crederem. Si mulierum credentium, si condiscipulorum fidem hereticis, qui non vero corpore dominum nostrum Jesum Christum resurrexisse latrabant, diceremus, multa nobis argumenta diabolica calliditate opponerent. Sed cum dubitantem Thomam corpus tractasse, vulnerum cicatrices tetigisse, ac mox dubitacione remota Deum et Dominum exclamasse audiunt, qui prius erant multisoni, mox ut pisces videntur insoni; cognoscentes quia et vera caro est, quae tractari potuit, et Deus, qui clausis januis intravit. Et quod Thomas dubitavit, non fors sed divina dispensacio fuit. Sic itaque, sic, rex piissime, insperata ob militum paucitatem victoria divinae consilium providentiae fuit, volens mortalibus indicare quam carus Deo esset qui orando tam inmensum cum paucissimis triumphum optinere promeruit. Forte enim, immo certe, et tu prius ignorabas, quam carus Deo existeres; quod post te cognoscere fecit, cum tanta victoria honoravit. Sancti etenim viri quid virtutis habeant, et quanti in conspectu divini examinis consistant, nisi probaverint, ignorant; quod ad Abraham filium immolare cupientis 387 ex verbis angeli dicentis colligere possumus; ait enim: « Ne extendas manum tuam super puerum, neque facias illi quicquam; nunc cognovi quod timeas Dominum (Gen. XXII, 12) , » id est te ipsum et posteros cognoscere feci. Noverat enim Dominus et ante quam filium immolare vellet, quanta Abraham patriarcha sanctus eum caritate diligeret; sed is qui diligebat, quam perfecte diligeret, non novit, donec per dilecti filii immolationem apertissime claruit. Possumus et hanc ex beati Petri promissione sententiam approbare. « Domine, inquit, tecum paratus sum et in carcerem et in mortem ire. » Cui Dominus: « Dico tibi, ait, Petre, non cantabit in hac nocte gallus, donec ter abneges nosse me (Luc. XXII, 33) . » O sancte Petre, melius quam tu te novit qui fecit te. Tu profiteris, quemadmodum putas, veram fidem; sed qui priusquam fiant omnia novit, ter se negaturum te esse praedixit. Hujus quippe sententiae non inmemor, cum te postmodum, an se diligeres 388 , interrogaret, magis ipsi credens quam tibi, amorem tuum hac temperata responsione declarasti, dicens: « Domine, tu omnia nosti, tu scis quia amo te (Joan. XXI, 15) . Conscientia quidem mea plus diligo te quam me, nisi quia te diligendo diligo me. Utrum autem, ut existimo, ita sese veritas habeat, ipse quam ego melius nosti, qui me ut essem fecisti, ei ut te diligerem amore justissimo inflammasti. » Bone itaque rex, non ob tuam hoc sed ob infirmorum actum est fidem, qui victoriam non nisi in multitudine putant consistere et humanas res non nisi fortuitu provenire. Scimus enim, quia et si cum 12 milibus 389 legionibus transires ac victoriam optineres, non eam tibi, sed Domino, imputares. Et haec ratio est, quod te in paucis orando voluit vincere, ut et in se sperantes ad amorem sui magis accenderet, et, te quantum diligeret, nescientibus indicaret. Sed his obmissis, ad narrandi seriem redeamus 390 .
 
 
-[0871C] {#pl.136.0871c}
+[871C] {#pl.136.871c}
 26. Est in Alsaciae partibus castellum, Brisicau 391 patrio vocabulo nuncupatum, quod et Rhenus immodum insulae cingens, et naturalis ipsa loci asperitas munit. In hoc itaque suorum Heverardus posuerat multitudinem militum, quorum terrore non solum magnam sibi partem praefatae provinciae vendicabat, verum etiam circumcirca regis fideles misere laniabat. Rex denique bonus, non quae sua sed quae suorum erant considerans, collecto exercitu, in Alsatiam, ut praefatum castrum obsideat, proficiscitur. Cumque eodem pervenisset, Frederici, qui cum eo tunc simul aderat, Mogontinae sedis archiepiscopi, exhortatione episcoporum quamplurimi, defixis noctu per girum amissis tentoriis, coeperunt regem deserere clamque ad civitates proprias fugere, Frederico cum eodem subdole permanente. Quod regis milites considerantes, hujusmodi regem sunt sermone adgressi: « Consule, rex saluti tuae, loca haec deserens et Saxoniam petens. Nec clam te est, quod Heinricus frater tuus bellum tibi inferre conetur; qui si tam parvas tecum esse copias senserit, ita irruet repentinus, ut nec fugiendi quidem sit locus. Melius est igitur reparato exercitu iterum redire, quam aut mori misere, aut turpiter fugere. » Quibus rex inperterritus, ut quondam suis Judas cognomento Machabaeus: « Nolite, ait, nolite talia loqui; et si adpropinquavit tempus nostrum, moriamur in virtute, et non inferamus crimen gloriae nostrae (I Machab. IX, 10) . Melius est enim pro vera justitia mortem subire, quam eam fugiendo turpiter vivere. Denique si illos Dei ordinationi resistentes, auxilium a multitudine sola et non a Deo sperantes, injuste praeliari, mori et ad irremissibiles herebi poenas descendere juvat, nichilominus nos immo acrius pugnare delectet, qui et praeliari pro justicia securi, et praeliando, si sors carnis universae acciderit, securius possumus mori. Nam pro justicia pugnaturos, ob copiarum paucitatem ante pugnae experimentum terga dare, Deo diffidere est. » His dictis non solum eos a fugae proposito revocavit, verum etiam, ut vehementer pugnarent, protinus animavit.
 
 
-[0872B] {#pl.136.0872b}
+[872B] {#pl.136.872b}
 27. Unum autem, unum, pater egregie, velim diligenter adtendas; quod cum audieris, plus eum animi passiones quam hostes vicisse miraberis. Hujusmodi vincere adversarios, permittente Deo, nonnumquam et peccatores possunt; inconcussam autem animi tenere virtutem, prospaeris scilicet non elevari et adversis non frangi, perfectorum solummodo est. Audi igitur in tanta hac fluctuante procella, quo fidei supra petram, quae Christus est, sit ardore fundatus. Comes quidam tunc praedives secum erat, cujus multitudo militum regis aciem condecorabat. Hic itaque videns, quam plurimos ex regis acie desertores ac transfugas fieri, non interiorem sed exteriorem considerans hominem, tacitus haec secum volvere cepit: « Quicquid regem in hac turbatione constitutum petiero, sine dubio impetrabo, praesertim cum et acre bellum nobis immineat, ac ne se deseram timeat. » Nuntiis itaque directis, regi supplicat, ut abbatiam quandam Laresheim dictam 392 , praediis ditissimam, ei concedat; cujus possessionibus quod sibi deerat ac militibus suis ministrare praevaleat. Rex autem, columbina non solum sed, ut erat, vipperina calliditate suffarcinatus, non hoc quod portenderet 393 animadvertere minime potuit; unde et hujusmodi nuntiis apologeticum dedit: « Illi, quid super hac re sentiam, verbis ipse potius explicabo quam nuntiis. » Quod qui hoc direxerat audiens, inmensa est animi affectus leticia, sperans, se quod poposcerat impetrasse. Unde et morae 394 inpaciens, regem adit, eumque sentenciam super hac re promere postulavit. Cui rex, populo circumstante: « Oboedire, inquit, magis oportet Deo quam hominibus. Quis enim sanum sapiens ignorat, te haec non petitionis humilitate sed comminationis auctoritate dixisse? Scriptum est: Nolite sanctum dare canibus (Matth. VII, 6) . Quod quamvis a doctoribus spiritaliter intelligendum esse praedicetur, ego tamen satis me dare sanctum canibus censeo, si monasteriorum praedia, quae a religiosis viris Deo sunt militantibus tradita, tulero, saeculoque militantibus dedero. Tibi vero tam procaciter injusta petenti, sub testimonio totius populi, nec hoc nec aliud te umquam a me accepturum esse testificor. Si cordi tibi est ceteris cum infidelibus avolare, quanto citius, tanto melius. » His auditis, quia facies mentis est speculum cordis 395 , verecundiam vultus rubore nudavit, concitusque regis ad pedes corruens, se peccasse, se graviter deliquisse, confessus est. Perpende itaque, qua constantia 396 athelta Dei non solum visibiles, verum etiam invisibiles conterat hostes; antiquus etenim hostis non eum se nocuisse putavit, dum tot fortissimos principes contra illum surgere persuasit, fratrem etiam, qui ei regnum auferret, instigavit, quoniam exteriora haec esse damna cognovit; unde et praefatum comitem ad expetendam sanctorum hereditatem incitavit, quatinus eo rex velocius offensam Dei incurreret, quo servorum Dei stipendia suis injuste militibus traderet. Verum quia nequivit, nunc, quantum rex sanctus, ob temptationis hujus constantiam Deo pro se pugnante, creverit, in medium proferamus.
 
 
-[0873C] {#pl.136.0873c}
+[873C] {#pl.136.873c}
 28. David sanctus ex persona Domini dicit: « Si populus meus audisset me, Israel si in viis meis ambulasset, pro nichilo forsitan inimicos 397 eorum humiliassem, et super tribulantes eos misissem manum meam (Psal. LXXX, 14) . » Quod in hoc rege Dominum audiente atque in viis ejus ambulante esse completum, quam prompturus sum, ratio declarabit. Heverardus atque Gislebertus, audito regem in Alsatia esse, quoniam neminem, qui eis resisteret, verebantur, permagno collecto exercitu, Rheni alveum ad Andernacha pertranseunt, regisque fideles circumquaque demoliri procedunt. Huto sane, Herimanni Suevorum ducis frater, necnon et Chuonradus cognomento Sapiens, quos superius regi diximus esse fideles, ipsis in partibus erant. Sed quia eorum copiae istorum copiis multo inferiores extiterant, his occurrere 398 trepidabant. Verum jubente Deo, non locutionis sed inspirationis modo, hos multis cum spoliis redeuntes pone secuntur. Cumque paululum processissent, quidam eis flens et ejulans obviavit sacerdos. Qui rogatus ab eis unde iret, cur fleret? « Ab istis, inquit, praedonibus ego venio, qui paupertatis meae erumnam uno quod solum possederam jumento ablato dilatarunt. » Quod cum praefati 399 Huto ac Chuonradus audirent, si Gislebertum atque Heverardum viderit, examussim sunt sciscitati. Quo respondente: « Quoniam cum praeda cunctis poene trans Rhenum missis, ipsi soli cum eorum electis militibus, quod nec bene vertat! capiunt cibum; » tanta caeleritate super eos irruunt, ut, si videres, non eos currere 400 sed diceres transvolare 401 . Quid plura? Heverardus gladiis occiditur, Gislebertus Rheni undis submergitur, quas quoniam prae multitudine sorbere 402 non potuit, anima recedente defecit. Caeterorum vero nemo aufugiit, qui non aut vivus ligaretur, aut gladio truncaretur. Vides igitur, quemadmodum super regem tribulantes Dominus manum miserit, quem in viis suis ambulasse cognovit.
 
 
-[0874B] {#pl.136.0874b}
+[874B] {#pl.136.874b}
 29. Dum haec aguntur, rex in Alsatia horum inscius, mori potius quam adversarios fugere est paratus. Accidit itaque, ut, quemadmodum ei moris erat, mane primo, quoniam aeclesia longe aberat, super equum conscenderet 403 , eoque se munitum orationibus iret, dum directis procul obtutibus, obviare sibi nimia celeritate hominem vidit, quem ilico nuntium esse intellexit 404 . Et quia is qui venerat prospera nuntiabat, mox ut regem vidit, subsecuturam letitiam quodam proludio hilaritatis ostendit. Hoc igitur inditio, quia secunda eum qui aderant nuntiare intellegunt, arrectis auribus ut eum audiant currunt. Quibus moderata hujus processio, capillorum ac vestium compositio, honesta salutatio, annus erat. Vidit rex populum anhelare, et quod dicendi moram 405 nuntius faceret, graviter ferre. « Age, ait, ad quod missus es fare, praeposterato ordine rem prius injice 406 , circumstantium metus adime, eorumque animos gaudio exple; dehinc per longa exorsa et rhetorum prohoemia salutationibus nos demulce. Non qualiter, sed quid dicas, praesens tempus expectat. Malumus enim rusticana simplicitate laetari, quam Tulliana facetia periclitari. » His auditis, Heverardum atque Gislebertum hominem exutos esse, primo impetu nuntiavit, volentemque, qualiter hoc acciderit, prosequi, rex manu compescuit, ac mox de equo descendit, seseque, cum lacrimis Deo gratias agens, in orationem dedit. Qua expleta, surrexit, atque itinere quo coeperat Deo se commendaturum ad eclesiam tendit.
 
 
-[0874D] {#pl.136.0874d}
+[874D] {#pl.136.874d}
 30. Hoc in tempore Bertaldus Bagoariorum dux, Arnulfi ducis frater, vir strenuus, regis partibus toto favebat conamine. Volens itaque rex, ut quemadmodum tribulationis praeteritae ita et laeticie praesentis fieret particeps, sequenti die, quanta erga eum Dominus beneficia egerit, nunciis directis apperuit. Cui etiam in augmentum laeticiae, quoniam conjugali 407 , minime tenebatur vinculo, demandavit ac juramento promittere fecit, ut si sororem suam, scilicet Gisleberti uxorem, habere posset, eam illi conjugio copularet; quod si minus procederet, ipsius Gisleberti ex eadem sorore genitam, quam poenes se habuerat, fere jam nubilem, maritali ei conjugio traderet. Quo audito, Bertaldus immenso est gaudio affectus; elegitque potius nondum nubilem filiam expectare, quam matrem, quae jam nupserat, tollere.
 
 
-[0875A] {#pl.136.0875a}
+[875A] {#pl.136.875a}
 31. Fridericus denique Magonciacensis eclesiae archiaepiscopus, cujus consilio episcoporum nonnulli regem dimiserant, ut quam occulte gestabat jam infidelitas cunctis pateret, decem ferme ante praenominatorum diebus interitum regem deseruit, ac Magonciam concitus venit; in qua nichil moratus, Metensem urbem adit. Disposuerat enim regis frater Heinricus, redeuntibus Heverardo atque Gisleberto, cum eodem Friderico isthic exercitum congregare, sicque regi in Alsatia degenti bellum maximum praeparare. Cumque illo pervenisset nominatus archiepiscopus, insperate et non oportune nuntii ei occurrunt, qui jam praelibatos principes morte intercedente non vivere dicunt. Quo audito, animo consternatus, quid faceret penitus ignorabat.
 
 
-[0875B] {#pl.136.0875b}
+[875B] {#pl.136.875b}
 32. Rex interea, Alsatiam deserens, Franciam occupabat 408 . Cujus ob metum Magonciae cives redeuntem archiepiscopum intra urbis moenia non suscipiunt. Unde factum est, ut non multo post a regis fidelibus captus, et ante sui praesentiam adductus, custodiae sit in Saxonia traditus. In qua aliquandiu commoratus, miseratione regis dignitati est pristinae restitutus.
 
 
-[0876A] {#pl.136.0876a}
+[876A] {#pl.136.876a}
 33. Heinricus denique regis, fratris scilicet sui, terrore exanimatus, in castellum vocabulo Capraemons, ingeniis non solum hominum, verum natura ipsa munitum, ingredi voluit. Quod soror ejus, vidua videlicet Gisleberti, praenoscens, non solum ne id facere posset prohibuit, verum hujusmodi eum sermonibus convenit: « Pro! non tete miseriarum mearum tedet, quas conjuge interempto perpetior, nisi etiam meis te in municionibus occludendo regis iram super regionem hanc velut aquam effundas? Non feram, non patiar, non sinam; non tanta vecordia michi innata inerit, ut ex meis incommodis tua compares commoda. »
 
 
-[0876B] {#pl.136.0876b}
+[876B] {#pl.136.876b}
 34. His Heinricus auditis, cum aliud quod faceret ignoraret, adsumptis secum, quorum praesidio juvaretur, quibusdam episcopis, die quadam nudis pedibus regis ad pedes ipso ignorante pervenit, supplexque misericordiam imploravit. Cui rex: « Indignum, inquit, facinus tuum misericordiam non meretur. Verum quia video te humiliatum coram me, non inducam malum super te. » Jussit eum itaque rex ad palatium suum, quod in Francia in loco qui Ingelenheim dicitur constitutum est, proficisci, sollertique illum vigilantia custodiri, quoad irae remota paululum egritudine, quid super eo faceret, sapientum consilio definiret.
 EXPLICIT LIBER QUARTUS DEO GRATIAS.
 
 ### LIBER QUINTUS.
 
 
-[0875] {#pl.136.0875}
+[875] {#pl.136.875}
 LIBER QUINTUS.
 
 ### INCIPIUNT CAPITULA LIBRI QUINTI.
@@ -1135,7 +1134,7 @@ INCIPIUNT CAPITULA LIBRI QUINTI.
 1. Qualiter Herimannus Suevorum dux Liutulfo filio regis filiam suam nomine Itam conjugem daret.
 
 
-[0875C] {#pl.136.0875c}
+[875C] {#pl.136.875c}
 2. De eclipsi solis et apparitione cometae.
 3. De eo quod rex Hugo Romam quotannis oppresserat.
 4. De Berengario et Anscario fratribus, quorum Anscarium in Camerino et Spoleto marchionem constituerat.
@@ -1145,11 +1144,11 @@ INCIPIUNT CAPITULA LIBRI QUINTI.
 8. De alia pugna, in qua Anscarius Hattonem comitem hasta occidit, ac postmodum de equo cadens ab hostibus est ipse occisus, Sarliusque marca potitur.
 
 
-[0875D] {#pl.136.0875d}
+[875D] {#pl.136.875d}
 9. De Hugone rege, qui Constantinopolim nuntios dirigit propter naves et Grecum ignem.
 
 
-[0876C] {#pl.136.0876c}
+[876C] {#pl.136.876c}
 10. De rege Hugone, qui Berengarium execare 411 voluit, sed propter Lotharium non potuit, qui hoc Berengario nuntiavit; et de fuga ejusdem Berengarii uxorisque ejus.
 11. Inprecatio contra montes qui Berengarium et Willam transire permiserunt.
 12. Qualiter Herimannus dux Berengarium suscepit et ante regis praesentiam duxit.
@@ -1158,13 +1157,13 @@ INCIPIUNT CAPITULA LIBRI QUINTI.
 15. De pugna navali quam Romanos cum Ingero rege Russorum fecit, quem mirabiliter vicit.
 
 
-[0876D] {#pl.136.0876d}
+[876D] {#pl.136.876d}
 16. De eo quod rex Hugo ad Fraxinetum pergens, Grecos cum navibus eo dirigit.
 17. De eo quod rex Hugo Fraxinetum destruere potuit sed noluit.
 18. De Amedeo Berengarii milite, qui exploratum in Italiam venit.
 
 
-[0877A] {#pl.136.0877a}
+[877A] {#pl.136.877a}
 19. De eo quod rex Hugo pactum Hungariis dedit eosque in Hispaniam misit.
 20. De eo quod rex Hugo filiam suam, quam ex concubina habuerat, Constantinopolim mittit.
 21. De fortitudine et pulchritudine Constantinopolitani palatii, et qualiter Stephanus atque Constantinus suum patrem de palatio ejecerint et monachum fecerint.
@@ -1172,13 +1171,13 @@ INCIPIUNT CAPITULA LIBRI QUINTI.
 23. De yronica patris susceptione et locutione, quando filii ad monasterium venerunt.
 
 
-[0877B] {#pl.136.0877b}
+[877B] {#pl.136.877b}
 24. Oratio imperatoris Romanu, quam pro filiis egit, Deo gratias agens.
 25. De eo quod Constantinus et Stephanus custodia observantur.
 26. De adventu desiderati Berengarii in Italiam, et quod Mannasses ejus partibus favet.
 
 
-[0878A] {#pl.136.0878a}
+[878A] {#pl.136.878a}
 27. Qui principes prius Hugonem desererent, et cur.
 28. De eo quod rex Hugo filium suum Lotharium Mediolanium mittit, ad misericordiam omnium Italorum.
 29. De Joseph episcopo per Berengarium Brixia expulso, et Antonio eodem constituto.
@@ -1187,144 +1186,144 @@ INCIPIUNT CAPITULA LIBRI QUINTI.
 32. De uxore Berengarii quae passa est crimen incesti, et qualiter inde sit liberata.
 
 
-[0878B] {#pl.136.0878b}
+[878B] {#pl.136.878b}
 33. De pecunia quam Berengarius causa Hungariorum pauperibus et ecclesiis Dei tulit.
 EXPLICIUNT CAPITULA.
 
 ### INCIPIT LIBER QUINTUS.
 
 
-[0877] {#pl.136.0877}
+[877] {#pl.136.877}
 INCIPIT LIBER QUINTUS.
 1. ( An. 939.) Factum est, ut post mortem Heverardi atque Gisleberti, necnon et Heinrici fratris regis inclusionem, concurrentibus undique ad regem congratulationis causa proceribus, veniret et vir ditissimus, Suevorum dux Herimannus; qui post congratulationis satietatem talibus regem est adgressus sermonibus: « Non clam domino meo est, cum praediorum latitudine, tum pecuniarum inmensitate praedivitem me absque liberis esse; nec est praeter unam parvulam gnatam, qui mearum rerum me decedente heres existat. Placeat itaque domino meo regi filium suum parvulum LIUTOLFUM mihi adoptare in filium, quatinus unicae filiae meae maritali commertio sotiatus, me migrante mearum fiat rerum hereditate magnificus. » Hoc itaque quia placuit regi consilium, quod poposcerat sine dilatione complevit.
 
 
-[0877D] {#pl.136.0877d}
+[877D] {#pl.136.877d}
 2. Hoc in tempore ( Jul. 19), ut ipsi bene nostis, sol magnam et cunctis terribilem passus est eclipsin, sexta feria, hora diei tertia; qua etiam die Abderahamem 412 , rex vester, a Radamiro christianissimo rege Gallitiae in bello est superatus 413 . Sed et in Italia octo continuis noctibus mirae magnitudinis cometa apparuit, nimiae proceritatis igneos ex sese radios fundens, subsecuturam non multo post famem portendens, quae magnitudine sui misere vastabat Italiam.
 3. Ea siquidem tempestate, Hugone rege turpiter expulso, Albericus, ut praefati sumus, Romane civitatis monarchiam obtinebat. Quem rex Hugo quotannis graviter opprimebat, gladio et igne quae poterat universa consummans 414 , adeo ut civitates praeter Romam, in qua ipse consederat, omnes auferret. Sed et ipsam sine dubio cum depopulando tum cives muneribus corrumpendo conquireret, nisi oculta justi Dei illi sententia 415 prohiberet.
 
 
-[0878C] {#pl.136.0878c}
+[878C] {#pl.136.878c}
 4. Per id 416 tempus Berengarius 417 atque Anscarius in Italia fratres clarebant, uno quidem patre, Adelberto scilicet, Eporegiae civitatis marchione, sed non una matre progeniti. Berengarium scilicet, uti praefati sumus, Gisla, Berengarii regis filia, Anscarium autem Hermengarda, Adelberti Tusciae provinciae marchionis, quam ex Berta, regis Hugonis habuerat filia, peperit. Quorum Berengarius consiliis providus, ingenio callidus; Anscarius vero ad quodlibet facinus promptus. Quem et rex Hugo nimis suspectum habuerat, ne se occideret 418 ac regnum sibimet obtineret. Consilio itaque accepto, quia Tedbaldus 419 marchio hominem exierat, Spoletinorum eum ac Camerinorum constituit marchionem, quatinus eo securius viveret, quo longius hunc ab sese sequestratum esse cognosceret. Quo dum profectus esset, uti animi inpaciens erat, quicquid ex rege mali cogitando mens ei suggesserat, rerum signis continuo declarabat. Quod Hugonem minime latuit.
 
 
-[0878D] {#pl.136.0878d}
+[878D] {#pl.136.878d}
 5. ( An. 940.) Igitur quod remedium huic egritudini dare posset excogitans, Sarlionem ad se, Burgundionum 420 ex gente progenitum, advocat. Cui et ait: « Camerinorum ac Spoletinorum hominum non est mihi fides incognita. Est enim calamo similis, cui si innisus fuerit homo, perforabit manum ejus. Vade itaque, atque a me suscepta pecunia, mentes eorum corrumpe, ab Anscarii dilectione eos amove, tibique conjunge. Te nemo est qui possit 421 facere, cum melius, tum commodius. Habes enim illius Tedbaldi, mei nepotis defuncti optimi marchionis, uxorem, cujus auxiliis fretus cunctus ad te veniet populus. » Profectus denique, haud secus atque rex predixerat Camerinorum ac Spoletinorum populus egit. Congregata itaque multitudine, ad eam in qua Anscarius erat civitatem properare festinat 422 . Quod cum audisset Anscarius, antesignanum 423 suum nomine Wikbertum talibus adorsus est verbis:
 
 
-[0879A] {#pl.136.0879a}
+[879A] {#pl.136.879a}
 Versus. « Sarlius inbellis, multorum fisus in armis, Pugnaturus adit; cui fortes pectore et armis Occursare decet bellumque inferre cruentum. Lecta manus juvenum, bellisque exercita multis, Est huc 424 tendentem quae me comitata patronum, Protinus adveniet, fulvo decorata metallo. »
 
 
-[0879B] {#pl.136.0879b}
+[879B] {#pl.136.879b}
 6. His auditis, Wikbertus, ut erat vir non audatia solum verum etiam scientia fretus: « Mane, ait, ac copias prout potis est congregato 425 . Pergrave est enim, exercitui cum tam paucis numeroso occurrere. Sed et si quibuscum res agitur animadvertis, heroes sunt, haud segnius atque nos bello assuefacti. » Jam Anscarius Wikberto recta sibi consulenti conivere decreverat, directisque usquequaque nuntiis, congregare exercitum cuperat, cum Arcodus quidam, Burgundionum sanguine ortus, Wikbertum ista consulentem dictis increparet amaris: « Chremeti, inquit, similis es, qui ob Thrasonis metum Thaidi de occludendis edibus consilium, quoad advocatos sibi a foro duceret, dedit; quem cum Thais prohiberet 426 : Quod cum salute tua, ait, cavere possis, stultum admittere est. Malo ego nos prospicere, quam ulcisci 427 accepta injuria! Optime, Wikbertus, inquam, Thrasonis fecisti memoriam militis, qui rabido prius ore deseviens, cum ad rem veram ventum esset, Syriscum in dextro cornu, Symalionem in sinistro constituens 428 , ipse sibi locum post principia 429 elegit. Burgundiones enim garrulos 430 esse, voraces ac inbelles, nullus qui eos noverit ambigit. Sed et quam perfortiter saepe feceris, quas fugiendo declinasti, cicatrices indicant corporis. »
 
 
-[0879D] {#pl.136.0879d}
+[879D] {#pl.136.879d}
 7. Hujusmodi itaque Anscarius atque Wikbertus exitati dictis, ubi Sarlium esse cum multis audiunt, quam mox cum paucis properare contendunt. Sex 431 Sarlius acies habuerat, quarum tres contra Anscarii unam, in qua et ipse erat, direxerat. Ipse vero fluvio interjecto rei spectans eventum, cum tribus remanserat. Verebatur enim, quod nec tanta eum quiret multitudo defendere, si suos in eum Anscarius posset obtutus inducere. Haud mora, bellum incipitur, in quo Arcodus, quia fugerat, non videtur, Wikbertus vero morte tenus vulneratur, quoniam quidem mori satius quam fugere duxit. His itaque omnibus ab Anscario debellatis, duas ei iterum Sarlius acies mittit, una solummodo secum retenta. Cumque Anscarius, quis suorum in campo occumberet, vellet inquirere, non suo tantum quam aliorum sanguine cruentatus Wikbertus ei occurrit. Cui et ait: « Duae contra nos acies 432 perpulcre armis instructae adveniunt, quas te potius declinare quam expectare etiam atque etiam rogo. Arcodus, ut ipse bene nosti pugnae hujus incentor, qualiter aufugerit, vides. Ego vero positus in extremis, non cogito jam de pugna, sed misericordem Deum rogo pro anima, ne mihi imputet 433 , quae ob dilectionem tui hodie commerui crimina, hominum neci dando corpora multa. » His expletis, expiravit.
 
 
-[0880B] {#pl.136.0880b}
+[880B] {#pl.136.880b}
 8. Collectis itaque Anscarius quos potuit, duabus phalangis occurrens, eas inter furibundus insiliit stragemque innumeram dedit. Comes quidam, Hatto nomine, duabus illis praeerat aciebus, qui hac Anscario occurrit fidutia, quoniam, confracta jam lancea, solam in manu ejus viderat hastam. Quem dum intuitus esset Anscarius: « Tune es, infit, qui contempto crucis et sanctorum juramento, perjurus in nomine Dei tui me tuum dominum deseruisti, et ad vulpem Sarlium transfuga ac desertor abisti? Esse aliquos manes et subterranea regna 434 , in quibus perjuri puniantur, Cocitum 435 etiam et Stigio ranas in gurgite nigras 436 , qui usque modo somniasti, re ipsa quam mox experire! » Haec dicens, hastam, quam sine ferro gestabat, per os illius valide jaciens, sanguine cerebroque respersam per occipitium eduxit; enseque abstracto, quoniam multi super se irruerant, dimicare naviter coepit. Cumque, nullis sibi amminiculantibus, omnium poene hostium solus impetum sustineret, huc illucque discurrens, sonipes quo insederat 437 adeo in scrobem cecidit, ut collo supposito pedibusque sursum erectis, eo usque super Anscarium jaceret, donec ab irruentibus hostibus directis missilibus occideretur. Quo mortuo, Sarlius marca secure potitur, et rex Hugo gaudio inmenso afficitur.
 
 
-[0880D] {#pl.136.0880d}
+[880D] {#pl.136.880d}
 9. Dum haec aguntur, montana quibus ab occidua 438 seu septemtrionali Italia cingitur parte, a Saracenis Fraxenetum inabitantibus crudelissime depopulantur 439 ( an. 941). Quamobrem Hugo rex consilio accepto, nuntios Constantinopolim dirigit, rogans imperatorem Romanon, ut naves sibi Greco cum igne transmittat, quas chelandia patrio sermone Greci cognominant. Hoc autem eo fecit, ut dum terrestri itinere ipse ad destruendum tenderet Fraxinetum 440 , eam partem qua mari munitur Greci navigio obsiderent, eorumque naves exurerent, ac ne ab Hispania victus eis aut copiarum subsidia provenirent, diligentissime providerent.
 
 
-[0881A] {#pl.136.0881a}
+[881A] {#pl.136.881a}
 10. Interea Berengarius, memorati frater Anscarii atque Aeporegiae civitatis marchio, occulte quaedam in regem coepit moliri. Quod dum regi compertum esset, simulata benivolencia dissimulataque ira, dum ad sese veniret, luce eum privare disposuit. Filius denique ejus, nomine Lotharius rex, et ipse parvus ac necessariarum sibi rerum adhuc ignarus, quoniam consiliis his interfuit, celare quemadmodum puer haud potuit, verum destinato ad Berengarium nuntio, quod sibi pater suus facere vellet, apperuit. Hoc denique Berengarius ut audivit, Italiam quam mox deseruit, ac per montem Jovis in Sueviam ad Herimannum ducem properavit; uxorem vero suam Willam per aliam viam ad eandem provinciam venire praecepit. Quae tempore 441 digressionis sue per montem Avium 442 , feta partuique vicina, qualiter montes tam asperos atque invios transire pedibus poterit 443 , satis nequeo mirari; nisi quia fortunas omnes adversas mihi fuisse certo scio. Sed ah! quam sibi decipulam Lotharius praeparaverit, futuri ignarus videre non potuit. Dum enim Berengario consuluit, qui regnum et vitam auferret sibimet praeparavit. Impraecor itaque non Lothario, qui puericiae levitate peccavit, idque postmodum amare poenituit, verum montibus illis crudelibus, contra insuetum omnibus morem facile eis iter prebentibus. Itaque libet in eorum mihi nunc contumeliam exclamare: 11. Improbe 444 mons Avium, tali Conservas quia nam pestem, Invius esse soles etiam, Tempore quo Cererem messor Tempore quo radiis Phoebi Pessime nunc es inaudito Pervius? atque utinam possent Protinus in baratrum avulsus 445 Ecce Berengarium servat, Mons transire Jovis, mirum haud Et servare malos, vocitant Sanguine qui gaudent hominum, Quid loquar? ecce Deum cupio Conscissusque chaos cunctis Neque tu nomine dignus, Nunc quam perdere possis Cum sol igneus ardet, Curva falce reposcit 446 , Cancri 447 sidus adurit. Rigidae 448 tempore brume Mea nunc vota valere, Aliis montibus isses. Sinit et tramite recto Suetos perdere sanctos, Heu quos nomine Mauros, Juvat et vivere rapto. Tete fulmine aduri, Fias tempore cuncto.
 
 
-[0882B] {#pl.136.0882b}
+[882B] {#pl.136.882b}
 12. Igitur Herimannus, Suevorum dux, venientem ad se Berengarium benigne suscepit, eumque magno cum honore ante piissimi regis Ottonis praesentiam duxit. Quem quanta rex devotione susceperit, quantisque muneribus donaverit, quantumque honoraverit, stilus meus se scribere 449 posse diffidit. Verum quantum poterit designatis, cujus sanctitatis quantaeque humanitatis rex fuerit, quantae etiam improbitatis Berengarius extiterit, facile prudens lector animadvertere poterit.
 13. Rex Hugo, audita Berengarii fuga, nuntios suos regi Ottoni dirigit ( an. 942), secundum voluntatis suae deliberationem auri argentique copiam se ei daturum, si Berengarium non susciperet eique amminicula non conferret, promittens. Quibus rex apologeticum 450 hujusmodi dedit: « Berengarius non ob domini vestri dejeccionem, verum, si potis est, ob reconciliationem, nostram adiit pietatem. Qua in re si amminiculari illi poenes dominum vestrum potero, gazas a se mihi promissas non solum non suscipio, verum meam illi libentissime tribuo; Berengario vero, seu cuilibet nostrae pietatis clementiam imploranti, mandasse subsidium non praebere, summae dementiae est. Perpende itaque, quanta eum rex pius caritate dilexerit, qui promissam non solum non accipere, sed propriam pro illo pecuniam voluit dare.
 
 
-[0882C] {#pl.136.0882c}
+[882C] {#pl.136.882c}
 14. Dum haec aguntur 451 , Constantinopolitanus imperator cum regis Hugonis nuntiis suos pariter dirigit, mandans, naves et omnia que desideraret se ei daturum, si nepoti suo parvulo sibi omonimo, Constantini filio, filiam suam conjugem daret. Constantinum autem Leonis imperatoris 452 , non ipsius Romanum, filium dico. Tres enim hi cum Romano simul imperitabant, ejusdem videlicet duo filii, Stephanus atque Constantinus, necnon et hic de quo in praesentiarum sermo est, Constantinus Leonis imperatoris filius. Rex itaque Hugo, hac audita legatione, directis iterum nuntiis, Romano denuntiat, se legitimo ex conjugio filiam non habere; sed si ex concubinarum filiabus vellet, egregiam ei forma posse prestare. Et quoniam Greci in Geneseos nobilitate, non quae mater sed quis fuerit pater, inquirunt, imperator Romanos naves continuo Greco cum igne praeparavit, munera maxima misit, atque ut illam nepoti suo conjungeret mandavit. Verum quoniam meus vitricus, vir gravitate ornatus, plenus sapientia, regis Hugonis fuerat nuntius, pigrum michi non hic sit inserere 453 , quid eum de imperatoris sapientia et humanitate, et qualiter Rusios vicerit, audivi sepius dicere.
 
 
-[0883B] {#pl.136.0883b}
+[883B] {#pl.136.883b}
 15. Gens quaedam est sub aquilonis parte constituta, quam a qualitate corporis Greci vocant Ρουσιος, Rusios, nos vero a positione loci nominamus Nordmannos. Lingua quippe Teutonum nord aquilo, man autem dicitur homo 454 ; unde et Nordmannos aquilonares homines dicere possumus. Hujus denique gentis rex vocabulo Inger erat; qui collectis mille et eo amplius navibus Constantinopolim venit. Quod Romanos 455 imperator ut audivit, quoniam navalem suum exercitum directum contra Saracenos et ad insularum custodiam habuit, estuari cogitationibus coepit. Cumque cogitationibus non paucis insomnes noctes duceret, et Inger cunta mari vicina diriperet, nuntiatum est Romano, 15 semifracta se habere chelandia 456 , quae populus ob vetustatem sola reliquerat. Quod ut audivit, τοῦς καλαφάτας, tus calafatas, hoc est navium compositores, ad se venire praecepit, quibus et ait: « Properantes sine dilatione, ea quae remanserant, chelandia 457 praeparate. Sed et argumentum, quo ignis projicitur, non in prora solum, verum etiam in puppi, insuper in utrisque lateribus ponite. » Compositis itaque secundum jussionem suam chelandiis, sapientissimos in eis viros collocat, atque ut regi Ingero occurrant denuntiat. Profecti denique, cum in pelago eos positos rex Inger aspiceret, ut vivos illos caperet, exercitui suo praecepit et non occideret. Denique miserator et misericors Dominus, qui se colentes, se adorantes, se deprecantes, non solum protegere sed et victoria voluit honorare, ventis tunc placidum reddidit mare. Secus enim ob ignis emissionem Grecis esset incommodum. Igitur in Rusorum medio positi, ignem circumcirca projiciunt. Quod dum Rusi conspiciunt, e navibus confestim sese in mare projiciunt, eliguntque potius undis submergi quam igne cremari. Alii tunc loricis et galeis onerati, numquam visuri, ima pelagi petunt; nonnulli vero natantes, inter ipsos maris fluctus uruntur, nullusque die illa evasit, qui fuga sese ad terram non liberavit. Rusorum etenim naves, ob parvitatem sui, ubi aquae minimum transeunt, quod Grecorum chelandia 458 ob profonditatem sui facere nequeunt. Inger 459 ingenti cum confusione 460 postmodum ad propria est reversus. Greci vero victoria potiti, vivos secum multos ducentes, Constantinopolim regressi sunt laeti. Quos omnes Romanos, in praesentia regis Hugonis nuntii, vitrici scilicet mei, decollare praecepit.
 
 
-[0884A] {#pl.136.0884a}
+[884A] {#pl.136.884a}
 16. Rex itaque Hugo congregato exercitu, classibus per Tirrenum mare ad Fraxinetum directis, terrestri ipse eo itinere pergit. Quo dum Greci pervenirent, igne projecto Sarracenorum naves mox omnes exurunt. Sed et rex Fraxinetum ingressus, Sarracenos omnes in montem Maurum fugere compulit; in quo eos circumsedendo capere posset, si res hec, quam prompturus sum, non impediret.
 
 
-[0884B] {#pl.136.0884b}
+[884B] {#pl.136.884b}
 17. Rex Hugo Berengarium, ne collectis et ex Francia et ex Suevia copiis super se irrueret regnumque sibi auferret, maxime timuit. Unde non bono accepto concilio, Grecos ad propria mox remisit; ipseque cum Saracenis hac ratione foedus iniit, ut in montibus qui Sueviam atque Italiam dividunt starent; ut si forte Berengarius exercitum ducere vellet, transire eum omnimodis prohiberent. Eo vero constituti, quam multos christianorum ad beatorum apostolorum Petri et Pauli limina transeuntium sanguinem fuderint, ille solus scit numerum, qui eorum nomina scripta tenet in libro viventium. Quam inique tibi rex Hugo regnum defendere conaris! Herodes, ne terreno regno privaretur, innocentes multos occidit; tu, ut obtineas, nocentes et morte dignos dimittis, atque utinam ea ratione nocentes illi tunc viverent, ne nocentes 461 postmodum interimerent. Puto, sed quod verius est, credo, te non legisse, immo nec audivisse, qualiter iram Domini incurreret rex Israel Achab, dum regem Sirie, virum morte dignum, foederatum dimitteret Benadab. Unus enim de filiis prophetarum dixit ad Achab: Haec dicit Dominus: Quia dimisisti virum dignum morte de manu tua, erit anima tua pro anima ejus, et populus tuus pro populo ejus (I Reg. XX, 42) . Quod et factum est. Verum quantum tibi haec in re obfueris, stilus noster suis in locis oportunius enarrabit.
 
 
-[0884C] {#pl.136.0884c}
+[884C] {#pl.136.884c}
 18. Tempore quo Berengarius ab Italia fugiit ( an. 943), quendam secum Amedeus nomine militem duxit, adprime nobilem, et ut postmodum claruit, non Ulixe calliditate ac temeritate inferiorem. Fortissimus rex Otto cum, nonnullis inpeditus rebus, tum quotannis ab Hugone rege muneribus inmensis delinitus, Berengario copias praestare non posset, ipse quem praefatus sum Amedeus Berengarium ita convenit: « Nec clam te est, domine mi, quam invisum rex Hugo imperio se duro Italicis cunctis effecerit; presertim cum et concubinarum filiis ac Burgundionibus sit dignitates largitus, nec ullus inveniatur Italicus, qui aut expulsus aut non dignitatibus omnibus sit privatus. Et quod in regem non aliquid moliuntur, haec causa est, quoniam quidem, quem sibi constituant principem, non habent. Si itaque nostrum aliquis mutato habitu, ne agnosceretur, eo tenderet eorumque voluntatem inquireret, consilium nobis procul dubio bonum exculperet. » Cui 462 Berengarius: « Te, inquit, cum commodius, tum nemo potest facere melius. » Igitur Amedeus mutato habitu, cum pauperibus, qui orationis gratia Romam pergunt, Romam quasi profecturus, Italiam petit, principes convenit, et quid unusquisque cordi haberet inquisivit; neque enim eodem omnibus se habitu ostendebat, nunc niger alii 463 , subrubeus alii, maculosus alii videbatur. Verum fama, malum quo non velotius ullum mobilitate viget 464 , eum in Italia esse, auribus regis innotuit. Quem dum diligenter juberet inquirere, ipse prolixam et pulcherrimam barbam pice adeo defedavit, capillos subaureos nigredine immutavit, fatiem deturpavit, debilem fincxit, adeo ut inter pauperes, regis in praesentia comedentes, se regi nudum ostenderet 465 , et vestem ab eo qua indueretur acciperet, et quicquid rex de Berengario et se ipso loqueretur audiret. Hoc denique modo cunctis diligentissime perscrutatis, non eodem quo venerat modo cum oratoribus est regressus. Preceperat enim rex clusarum custodibus, ne quempiam transire permitterent, nisi prius, quis esset, diligenti investigatione perquirerent. Quod Amedeus audiens, per invia quedam et aspera nulli custodita loca pertransiit, atque ad Berengarium cum ea quam audire voluit legatione pervenit.
 
 
-[0885C] {#pl.136.0885c}
+[885C] {#pl.136.885c}
 19. Hoc in tempore rex Hugo datis decem nummorum modiis pacem cum Hungariis fecit, quos ab Italia acceptis obsidibus expulit, atque in Hispaniam dato eis praeduce 466 direxit. Quod vero ad Hispaniam et ad civitatem ipsam in qua rex vester moratur, Cordobam, non venerunt, haec causa fuit, quoniam triduo per inaquosam et siti 467 vastam regionem transierunt; putantes itaque equos seseque siti perituros, praeduce sibi ab Hugone concesso morte tenus verberato, celeriori quam abirent impetu revertuntur.
 20. Hac etiam eadem tempestate ( an. 944) idem rex Hugo Bertam filiam suam, quam ex meretrice Pezola ipse genuerat, per Sigefredum, venerabilem Parmensis aeclesiae antistitem, Constantinopolim direxit, Romanô parvulo Constantini Porphyrogeniti filio copulandam conjugio. Tenebatque summum imperii Romanos major, ejusque filii duo Constantinus et Stephanus, quibus post Romanôn praestabat Constantinus, Leonis imperatoris filius 468 , cujus parvulus ex 469 Helena, Romani majoris 470 imperatoris filia, natus jam nominatam Bertam, quam mutato nomine Greci dixerant Eudokian, uxorem duxerat. His itaque quattuor imperantibus, Stephanus atque Constantinus fratres, ignorante Constantino Leonis imperatoris filio, adversus Romanôn patrem suum quaedam σφάλματα, sfalmata, id est dolos, machinabantur. Tedebat enim eos, patris severitate imposita quaecumque vellent facere non licere. Unde et malo mox accepto consilio, quatinus patrem dejicerent, pertractabant.
 
 
-[0886A] {#pl.136.0886a}
+[886A] {#pl.136.886a}
 21. Constantinopolitanum palatium non pulcritudine solum, verum etiam fortitudine omnibus, quas umquam perspexerim, munitionibus praestat, quod etiam jugi militum stipatione non minima observatur. Moris itaque est, hoc post matutinum crepusculum omnibus mox patere, post tertiam diei horam emissis omnibus dato signo, quod est mîs, usque in horam nonam cunctis aditum prohibere. In hoc igitur Romanos is to chrysotriclinon, id est aureum triclinium, quae praestantior pars est, potentissime degens, caeteras palatii partes genero Constantino filiisque suis Stephano et Constantino distribuerat. Hi duo denique, ut praediximus, non ferentes patris justam severitatem, in eorum cubiculis multis copiis congregatis, diem constituerunt, quando patrem dejicere solique ipsi possent regnare. Cumque dies adveniret optata, cunctis de palatio juxta morem egressis, Stephanus et Constantinus facta congressione super patrem irruunt, eumque de palatio civibus ignorantibus deponunt, et ad vincinam insulam, in qua coenobitarum multitudo phylosophabatur, tonso ei, ut moris est, capite, phylosophandum transmittunt. Fit quam mox multirumiger in Constantinupoleos sonitus: Romanôn ejectum quidam, Constantinum ejus socerum interfectum alii clamitabant. Nec mora, totius populi ad palatium fit concursus. Romanos quasi imperator abusivus non requiritur; verum Constantinus an supersit, ab omnibus percontatur. Cumque inquisitionis sedicio non modica fieret pro Constantino, rogantibus Stephano et Constantino, ex ea parte, qua Zucanistrii magnitudo portenditur, Constantinus crines solutus per cancellos caput exposuit, suaque ostensione populi mox tumultum sedavit, ac in propria quemque repedare coegit. Quod factum gravem duobus fratribus ingessit dolorem. « Quid profuit, inquiunt, quod, abdicato patre, alium, qui non pater est, dominum sustinemus? Tolerabilius enim decentiusque paternam, quam exteram, pateremur dominationem. Quid illud, aiunt, quod in hujus auxilium non solum propriae, sed et exterae venere nationes? Sigefredus quippe episcopus, regis Hugonis nuntius, adsumptis secum suae linguae nationibus Amelfetanis 471 , Romanis, Caietanis, nobis ad interitum, huic praesidio fuit. »
 
 
-[0887A] {#pl.136.0887a}
+[887A] {#pl.136.887a}
 22. His dictis, armatorum manibus cubiculos, sicut et pro patre, complent ( an. 945). Quibus Diavolinos praefuit, qui horum omnium incentor et post paululum proditor extitit. Constantinum namque libris incumbentem ita convenit: « Quae tibi incommoda a Stephano et Constantino fratribus, immo inimicis, tuis praeparentur, isthec, quae in te vetus permanet, religio ignorat. Si enim infortunia tibi parta cognosceres, quatenus posses vivere, cogitares. Uxoris tuae Stephanus et Constantinus fratres, armatorum manibus congregatis atque in cubiculis jam conclusis, te non ut patrem de palatio expellere, verum hic cogitant interficere. Occasio autem tui hic interitus erit: Cenatum te post triduum 472 Constantinus et Stefanus invitabunt. Cumque tuae sessionis medium excellentiae tue, quatenus moris est, obtinere temptabis, percusso mox scuto, inclusi de cubiculo exilient, tuamque fuso sanguine vitam finient. Fidem autem si relatis exposcis, iis impraesentiarum argumentis adfirmo, quoniam conclusorum tibi personas rimis ostendo; dein quod saluti solempnius est tuae, hostiorum tibi claves trado. » His auditis Constantinus: « Age, infit, ut conjuratorum prodidisti perfidiam, quatenus hanc devincam, exprome sententiam. Non enim tam mihi mea salus cara, quam pietas erit in referenda gratia jucunda. » Cui Diavolinus: « Non, inquit, clam te est, Macedones cum tibi devotos, tum bello duros existere; mittito itaque, ac cubicula 473 propria, Stefano et Constantino ignorantibus, eis suffarcinato. Cumque designata dies convivii advenerit, atque ob sessionis fastum simultas inrepserit, dato signo ut praefatus sum, percusso scilicet scuto, cum illorum manus armatorum praesidio eis esse non poterit, tui mox ex inproviso proxiliant 474 , eosque tanto commodius quanto insperatius capiant, atque ad vicinum monasterium, ad quod patrem suum, socerum scilicet tuum, direxerant, tonsis, ut moris est, crinibus, phylosophandum transmittant. Divinae siquidem rectitudo justitie tuum negotium secundabit, cujus recompensatione, ne in patrem peccarent, illos non terruit, et te, ne offenderes, custodivit. » Quod justo Dei juditio ita accidisse, non solum Europa, sed et Asia nunc cantat et Africa. Designato etenim die, dum simulata pace Constantinum hunc Stefanus et Constantinus fratres ad convivium invitarent, et ob sessionis fastum tumultus insurgeret, percusso ut dictum est scuto, Macedones insperato proruunt, duosque fratres Stefanum et Constantinum quam mox conpraehensos, tonsos capite, ad vicinam insulam 475 , phylosophandum ad quam patrem direxerant, mittunt.
 
 
-[0887D] {#pl.136.0887d}
+[887D] {#pl.136.887d}
 23. Quorum pater Romanos adventum ut audivit, graciarum acciones Deo exibuit, eisque extra fores monasterii obvians laeta fatie: « Festivum tempus, inquit, quod humilitatem nostram imperium vestrum visitare coegit. Caritas puto, que de me palacio expulit, filiacionem vestram non ibi diu esse permisit. O factum bene, quod me quam dudum praemisistis. Confratres enim et commilitones mei, supernae tantum phylosophye incunbentes, qualiter imperatores susciperent, ignorarent, si non me jam dudum imperialibus institutis attritum haberent. Parta 476 jam frigidior Coticis 477 aqua decocta pruinis 478 ; dulces adsunt fabae, lachana [ id est herbae] porrique recentes. Non hic marinae delitiae morbos, sed crebra potius jejunia creant. Turbam vero hanc tantam, tam sumptuosam, modicitas nostra non recipit; vestrum solummodo imperium suscipit, quod, ne paternam desereret senectutem, advenit. » Romanos haec et hujuscemodi perstringente, Stephanus et Constantinus filii pudibundo contuentes lumine terram, quam invite monasterium peterent, non est percontari necesse sed credere. Expansis itaque post haec manibus ad altaris 479 Romanos crepidinem fusus, hujusmodi cum lacrimis Deo praeces effudit:
 
 
-[0888B] {#pl.136.0888b}
+[888B] {#pl.136.888b}
 Versus. 24. Christe Deus, cum quo Pater est et Spiritus unum, Jure Patris verbum, per quod Pater omnia mundo Innotuit secreta poli seu mistica pandens, Respice ficmentum propria bonitate creatum. Ne patiare, precor, demonis me fraude 480 perire, Sanguine quem sacro voluisti reddere vite! Da, Deus, ut mundi tumidos calcare conatus Jam valeam, sistatque procul corruptor iniquus, Cui labor est animas semper fedare beatas! Imperii libuit cum sceptra tuli; nunc haud placet, esto! Gratia dignatus tibi sit quod pellere 481 iniquos, Imperii teneant solium ne injuste paternum.
 
 
-[0888C] {#pl.136.0888c}
+[888C] {#pl.136.888c}
 25. His ita gestis, Stefanus atque Constantinus custodia jugi observantur, patre quae ei acciderant equanimiter perferente. Aiunt enim hunc, et sub adtestatione confirmant, dum a fratribus lentis ob purgationem culparetur, respondisse, quod luculentius regnaret, qui servorum Dei humilitatibus deserviret, quam qui potentibus mundi peccatoribus imperaret.
 
 
-[0888D] {#pl.136.0888d}
+[888D] {#pl.136.888d}
 26. Desideratus interea Berengarius ex Suevorum partibus, paucis secum comitantibus, a Suevia per Venustam vallem 482 Italiam petit, applicuitque castra secus munitionem vocabulo Formicaria 483 , quae a Mannasse, ut jam praediximus, Arelatensis sedis archiepiscopo, tuncque Tridentinae, Veronensis atque Mantuanae invasore, Adelardi sui clerici erat vigiliae commendata. Cumque Berengarius nullius machinamenti apparatu nulliusque belli impetu hanc se capere posse conspiceret, Mannasse ambitionem et kenodoxiam, id est vanam gloriam, cognoscens, Adelardum ad se venire rogavit; cui et ait: « Si munitionem hanc potestati meae tradideris, dominumque tuum Mannassen ad adjutorium meum protraxeris 484 , se Mediolanii archiepiscopatus, te vero Cumani episcopatus dignitate post acceptam regni potestatem donabo. Et ut promittenti mihi fidem admittas, quod verbis spondeo, juramentis adfirmo. » Haec dum Mannasse 485 ab Adalardo narrantur, munitionem solum Berengario dare non jussit, verum etiam Italos omnes ejus in auxilium invitavit.
 
 
-[0889A] {#pl.136.0889a}
+[889A] {#pl.136.889a}
 27. Fama igitur, malum quo non velotius ullum mobilitate viget 486 , Berengarii adventum quam mox omnibus nuntiavit. Coeperuntque mox nonnulli, Hugone deserto, Berengario adherere. Horum Milo, praepotens Veronensium comes, extitit primus, qui dum Hugoni suspectus, appositis clam custodibus servaretur, simulatus se non intellegere custodiri, ferme cenam usque ad noctis pertraxit medium; cumque omnes tam somno quam lieo 487 adgravati, corpora quieti traderent 488 , solo se qui ejus portaverat clippeum comitante, Veronam percitus venit, directisque nuntiis Berengarium excivit; quem et in Verona, quo Hugoni firmius resisteret, suscepit. Sane nulla hunc infidelitas ab Hugone divisit, verum illata sibi ab eodem nonnulla incommoda, quae jam diu sustinere non potuit. Prosequitur hunc Wido, Mutinensis 489 aeclesiae praesul, non injuria lacessitus, sed maxima illa abbatia Nonantula, quam et tunc adquisivit, animatus. Qui Hugonem solum non deseruit, verum etiam multorum multitudinem tulit. Quod Hugo ut audivit, congregatis copiis ad ejus castrum Vinoleam 490 491 venit, idque viriliter sed inutiliter oppugnavit; quod quam mendatii alienum sit, sententia subsequens declarabit. Nam dum eodem degeret, Berengarius ab Arderico archiepiscopo accitus, Veronam deseruit, ac Mediolanium concitus venit. Quo audito, rex Hugo Papiam tristis advenit. Coeperunt interea omnes Italiae primates omine non bono Hugonem deserere et egenti Berengario adherere. Egentem autem, non nichil possidentem 492 , sed cui numquam quicquam satis est, aio. Quoniam improbi et avari, qui incertas atque in casu positas possessiones habent, et plus semper appetunt, nec eorum quisquam 493 adhuc 494 inventus est, qui quod haberet, esset satis, non modo non copiosi divites, sed etiam inopes ac pauperes existimandi sunt. Soli enim sunt divites, et fructuosas ac sempiternas possident res, qui suis rebus contenti, satis esse putant, quod est. Non esse cupidum, vera pecunia est; non esse emacem, vectigal est. Fateamur itaque, uter est ditior, cui deest, an cui superat? qui eget, an qui habundat? cui possessio quo est major, eo plus requirit ad se tuendam, an qui se suis viribus sustinet? Contentum etenim suis rebus, maxime sunt certissimaeque divitiae. Verum de hoc satis nunc dictum esse sufficiat. Ad Berengarium stili intentio redeat, cujus in adventum aureum omnes saeculum promittebant, et felicia, quae talem extulerant, tempora clamitabant.
 
 
-[0890A] {#pl.136.0890a}
+[890A] {#pl.136.890a}
 28. Eo itaque Mediolanii degente ac Italicas dignitates sibi adherentibus dispensante, rex Hugo Lotharium, filium suum, non ad Berengarii solum verum ad totius populi praesentiam dirigit, petens, quia se eis non morigerum abdicant, filium saltem Dei pro amore, qui nil in eos deliquerat 495 , suscipiant, ac voluntatibus eorum morigerum reddant. Lothario denique Mediolanium petente, rex Hugo Papia omni cum pecunia egressus, Italiam deserere atque in Burgundiam 496 ire cogitavit. Sed res eum ista retinuit, quoniam dum misericordia inclinati, Lotharium in ecclesia beatorum confessoris et martirum 497 Ambrosii, Gervasii et Protasii, ante crucem prostratum erigerent, regemque sibi constituerent, quam mox post Hugonem dirigunt nuntium, quem se iterum super eos regnaturum promittunt. Hoc plane consilium, immo deceptionem, non omnes, sed Berengarius, ut erat calliditate suffarcinatus, adinvenit, non quo hos regnare disponeret, sed, ut post claruit, ne Hugo discederet, atque inmensa quam habebat pecunia Burgundionum aut aliarum gentium super se populos invitaret.
 
 
-[0890C] {#pl.136.0890c}
+[890C] {#pl.136.890c}
 29. Hoc in tempore Joseph quidam, moribus senex, diebus juvenis, Brixianae civitatis clarebat episcopus. Quem Berengarius, ut erat Dei timens 498 ( cod., yronicos), ob morum probitatem episcopio privavit, ejus loco Antonium, qui nunc usque superest, nullo concilio habito, nulla episcoporum deliberatione, constituit. Sed et Cumis tunc non Adelardum, ut juraverat, verum ob Mediolanensis archiepiscopi amorem Waldonem quendam episcopum ordinavit. Quod quam bene fecerit, subditorum depopulatio, vitium incisio, arborum decorticacio, multorum oculorum excussio, simultatis sepissima repetitio, cum signis, tum gemitibus narrat. Hade lardum autem Regensi praefecit aeclesiae.
 
 
-[0891A] {#pl.136.0891a}
+[891A] {#pl.136.891a}
 30. Bosonem vero, Hugonis regis spurium, Placentinae sedis, et Liutefredum Papiensis aeclesiae episcopos expellere cogitavit; verum intercedente praetio, ob Dei se amorem eos dimisisse simulavit. Quam immensum tunc Italis gaudium! Alterum David venisse latrabant. Sed et magno Karolo ceca hunc mente praeferebant. Quamquam enim iterato Hugonem atque Lotharium 499 reges Italici susciperent, Berengarium tamen nomine solum marchionem, potestate vero regem, illos vocabulo reges, actu autem neque pro comitibus habebant. Quid plura? Tanta hac Berengarii fama, humanitate, liberalitate, parentes mei acciti, ei me ad serviendum tradunt. Cui et inmensis oblatis 500 muneribus, secretorum ejus conscium ac epistolarum constituunt signatorem. Cui cum fideliter longo tempore deservirem, hac, quam prosecuturus 501 sum suis in locis, pro dolor! mercede donavit. Verum haec retributio poene me ad desperationem usque pertraheret, si in re consimili consotios plurimos non excuderet. De isto enim pulchre dictum accipimus: Pennae structionis similes sunt pennis accipitris et herodii. Cum tempus advenerit, in altum alas erigit, deridet aequitem et ascensorem ejus (Job XXXIX, 13) . Hic enim, superstitibus Hugone et Lothario, magnus voraxque strutio, non bonus sed bono similis est visus. Eis autem decedentibus, et ad regni fastigia omnibus promoventibus, quantum alas erexerit, quantumque nos omnes irriserit, non tam verbis quam suspiriis ac gemitibus narro. Sed his omissis, ad narrandi seriem redeamus.
 
 
-[0891C] {#pl.136.0891c}
+[891C] {#pl.136.891c}
 31. Rex Hugo cum divinam animadversionem declinare ac Berengario praeesse non posset, relicto Lothario et, simulata pace, Berengarii fidei tradito, in Provinciam omni cum pecunia properavit Quo audito Raimundus Aquetaniorum princeps eum adiit, cui 502 et pro minis mille se in militem dedit, fidemque sibi servaturum juramento adfirmavit. Sed et congregatis copiis Italiam ingressurum ac Berengarium debellaturum 503 esse promisit; quod quanto nos omnes cachynno affecerit, gentis ejusdem vilitas palam facit, quae etsi praesidio esse posset, ad effectum tamen haudquaquam perduceret, quoniam quidem, vocante Domino, brevi rex Hugo viam est carnis universae ingressus 504 ( an. 947, April. ), Bertae nepti suae, Bosonis Arelatensis comitis viduae, pecunia derelicta. Quam etiam brevi spatio intercedente, memoratus Raimundus, inpurissimae 505 gentis princeps inpurior, sibi maritam effecerat; cujus non solum concubitu verum etiam osculo indignum, elegantes formarum inspectores etiam atque etiam confirmant.
 
 
-[0892A] {#pl.136.0892a}
+[892A] {#pl.136.892a}
 32. Hujus hoc in tempore soror, Berengarii scilicet uxor Willa, passa est crimen incesti. Quod ita accidisse, non solum aulici vel cubicularii, verum aucupes et cupedenarii clamant. Habuit ea presbiterulum capellanum, nomine Dominicum, statura brevem, colore fuligineum, rusticum, setigerum, indocilem, agrestem, barbarum, durum, villosum, cauditum, petulcum, insanum, rebellem, iniquum; cujus magisterio duas Willa commendaverat natas, Gislam scilicet atque Girbergam, ut eas litterarum scientia epotaret. Occasione itaque puellarum, quas presbyter Dominicus, hirsutus, inlotus, facere docebat, mater ei propitiaverat 506 , tribuens delicatum cibum vestesque praeciosas. Mirari omnes, cur cunctis invisa, ingrata, tenax, huic existeret larga. Sententia tamen Veritatis, quae ait: Nichil opertum quod non reveletur, et ocultum quod non in publicum veniat (Matth. X, 26) , diu mirari homines passa non est. Nam cum nocte quadam, Berengario absente, ad cubile dominicum more solito hirsutus isdem vellet accedere, canis isthic aderat, qui latratu horribili circumjacentes exitavit 507 , huncque morsu vehementi laniavit. Consurgentes denique qui in domo erant, cum eum compraehenderent, et, quo iret, interrogarent apologeticum istud anticipando domina dedit: Ad mulieres nostras ibat perditus! Sperans itaque presbiterulus sibi lenius fore, si teneret sentenciam dominae: Ita est, inquam. Cepit itaque domina vitae ejus insidiari, praemiumque promittere, si esset, qui ei vitam auferret. Sed cum timerent Deum omnes, et mors ejus differretur, pervenit ad Berengarium sermo. Willa vero cepit aruspices maleficosque inquirere, quo eorum carminibus juvaretur. Utrum autem horum carminibus an Berengarii sit adjuta mollicie, adeo mens ejus est inclinata, ut Sponte maritali porrigeret ora capistro 508 . Presbiterulus itaque, quia dominae asseculas adhinnivit, virilibus amputatis dimittitur; domina vero a Berengario magis diligitur. Dixerunt autem, qui eum eunuchizaverunt, quod merito illum domina amaret, quem priapeia portare arma constaret.
 
 
-[0892D] {#pl.136.0892d}
+[892D] {#pl.136.892d}
 33. Per id tempus Taxis, Hungariorum rex, magno cum exercitu in Italiam venit. Cui Berengarius non ex propria pecunia, sed ex eclesiarum ac pauperum collectione 10 modios nummorum dedit. Fecit autem hoc, non ut populi curam haberet, sed ut hac occasione magnam pecuniam congregaret. Quod et fecit. In omni enim utrius sexus homo, tamque ablactatus quam lactens, pro se nummum dedit; quibus aes commiscens, ex paucis 10 modios fecit; caeteram vero partem, et quicquid ex ecclesiis tulit, sibi retinuit.
 
 
-[0894A] {#pl.136.0894a}
+[894A] {#pl.136.894a}
 EXPLICIT LIBER QUINTUS. DEO GRATIAS.
 
 ### LIBER SEXTUS.
 
 
-[0893] {#pl.136.0893}
+[893] {#pl.136.893}
 LIBER SEXTUS.
 
 ### INCIPIUNT CAPITULA LIBRI SEXTI.
@@ -1332,7 +1331,7 @@ INCIPIUNT CAPITULA LIBRI SEXTI.
 1*. 509 Prohoemium.
 
 
-[0893A] {#pl.136.0893a}
+[893A] {#pl.136.893a}
 2. De eo quod imperator Constantinus nuntium Berengario dirigit.
 3. Qua calliditate Berengarius nuntium Constantinopolim direxit cui nihil dedit.
 4. Quo tempore isdem nuntius Papia exierit, ac quo Constantinopolim venerit.
@@ -1340,7 +1339,7 @@ INCIPIUNT CAPITULA LIBRI SEXTI.
 6. De donis quae nuntius Berengarii imperatori fecit de suis rebus, ex parte Berengarii, qui nihil misit.
 
 
-[0893B] {#pl.136.0893b}
+[893B] {#pl.136.893b}
 7. De eo quod imperator nuntium Berengarii ad mensam invitat.
 8. De admirabili domo Decanea et tribus magnis vasis aureis.
 9. De admirabili ludo ad mensam facto 510 .
@@ -1348,38 +1347,38 @@ INCIPIUNT CAPITULA LIBRI SEXTI.
 1. Temporis instantis qualitas tragoedum me potius quam historiagrophum quaerere, nisi pararet Dominus in conspectus meo mensam adversus eos qui tribulant me. Explicare enim non possum, quot peregre 512 profectus incommoditatibus quatiar, juvatque hominem exteriorem potius lugere quam scribere. Interior vero apostolicis confirmatus institutis, in hujusmodi tribulationibus gloriatur, sciens quod tribulatio patientiam operatur, patientia autem probationem, probatio vero spem; spes autem non confundit, quia caritas Dei diffusa est in cordibus nostris per Spiritum sanctum, qui datus est nobis (Rom. V, 3) . Paroeat itaque interiori exterior, suaque infurtunia non solum non abhorreat, verum in his potius conquiescat; dumque scribendi operam dans, fortunae rota elevari hos, illos deprimi dixerit, praesentem incommoditatem minus sentiet, ejusque mutabilitati congaudens, deteriora, quod fieri nequit ni mors aut membrorum debilitatio intercedat, jam non metuat, sed fortunata semper expectet. Instantia enim si mutaverit, salutem quae deest adferet, infortunatum quod adest expellet. Scribat itaque, et superioribus vera haec quae secuntur adjungat.
 
 
-[0893D] {#pl.136.0893d}
+[893D] {#pl.136.893d}
 2. Rege Hugone Provintiae in partibus defuncto ( An. 848, 849?), Berengarii nomen caelebre apud nonnullas, praesertim apud Grecas extitit nationes. Is enim Italicis omnibus principabatur virtute, rex vero Lotharius solo nomine. Constantinus itaque, qui, dejectis Romano filiisque suis, Constantinopoleos regebat imperium, audito, Berengarium potentia praestare Lothario, per Andream quendam qui ab officio comis 513 curtis 514 dicebatur, literas Berengario dirigit, in quibus continebatur, vehementer se Berengarii nuntium velle videre; cujus in reditu cognosceret, quanta eum caritate diligeret. Scripsit etiam et commendaticias eidem pro Lothario litteras, ut fidelis ei esset administrator, cui Deo largiente extiterat gubernator. Constantinus namque sollicitudinem non parvam Lotharii pro salute habebat, religiose ob amorem nurus suae cogitans, quae Lotharii soror extiterat.
 
 
-[0894B] {#pl.136.0894b}
+[894B] {#pl.136.894b}
 3. Berengarius itaque, calliditate qua erat suffarcinatus, cogitans quem potissimum mitteret, cui nil inpensae ob itineris longinquitatem praeberet, vitricum, cujus tunc sub cura degebam, veniens: « Quanti mihi, inquit, esset, privignum tuum Grecas literas non ignorare? » Cui cum diceret: « Uti divitiarum mearum ea gratia partem mediam distributam haberem! Non necesse, ait, habes, neque centesimam impertiri. Constantinopolitanus imperator litteris orat, ut meum ad se nuntium dirigam. Quod cum ob animi constantiam nemo melius, tum ob dicendi copiam nemo commodius facere potest. Quid dicam, quam facile doctrinas ebibet Grecas, qui tam puerilibus in annis epotavit Latinas? » Hac spe quam mox vitricus animatus, inpensas omnes distribuit, meque magnis cum muneribus Constantinopolim direxit.
 
 
-[0894C] {#pl.136.0894c}
+[894C] {#pl.136.894c}
 4. Die quippe Calendarum Augustarum Papia exiens, per Heridani alveum triduo Venetiam veni; ubi et Salemonem Grecorum nuntium, kitonitan, eunuchum, repperi, ab Hispania et Saxonia reversum Constantinopolim versus tendere cupientem, secumque ducentem domini nostri, tunc regis nunc imperatoris, magnis cum muneribus nuntium, Liutefredum scilicet, Magontinum institorem ditissimum. Octavo denique Kalendas Septembres Venetia 515 exeuntes, 15 Kalendas Octoubres 516 Constantinopolim venimus; ubi quam inaudito miroque simus modo recepti, scribere non pigebit.
 
 
-[0895A] {#pl.136.0895a}
+[895A] {#pl.136.895a}
 5. Est Constantinopolim domus palatio contigua, mirae magnitudinis seu pulchritudinis, quae a Grecis per v loco digammae positam Magnaura, quasi magna aura dicitur. Hanc itaque Constantinus, cum ob Hispanorum nuntios, qui tunc eo noviter venerant, tum ob me et Liutefredum hoc modo praeparari jussit. Aerea sed deaurata quaedam arbor ante imperatoris sedile stabat, cujus ramos itidem aereae diversi generis deaurataeque aves replebant, quae secundum species suas diversarum avium voces emittebant. Imperatoris vero solium hujusmodi erat arte compositum, ut in momento humile, exelsius modo, quam mox videretur sublime; quod [ scil. sedile] inmensae magnitudinis, incertum utrum aerei an lignei, verum auro tecti leones quasi custodiebant, qui cauda terram percutientes, aperto ore, linguisque mobilibus rugitum emittebant 517 . In hac igitur duorum eunuchorum humeris incumbens, ante imperatoris praesentiam sum deductus. Cumque in adventu meo rugitum leones emitterent, aves secundum species suas perstreperent, nullo sum terrore, nulla admiratione commotus, quoniam quidem ex his omnibus eos qui bene noverant fueram percontatus. Tercio itaque pronus imperatorem adorans, caput sustuli, et quem prius moderata mensura a terra elevatum sedere vidi, mox aliis indutum vestibus poenes domus laquear sedere prospexi; quod qualiter fieret, cogitare non potui, nisi forte eo sit subvectus argalio, 518 quo torcularium arbores subvehuntur. Per se autem tunc nihil locutus, quoniam, et si vellet, intercapedo maxima indecorum faceret, de vita Berengarii et sospitate per logothetam est percontatus. Cui cum consequenter respondissem, interpraete sum innuente egressus, et in datum mihi hospitium mox receptus.
 
 
-[0895C] {#pl.136.0895c}
+[895C] {#pl.136.895c}
 6. Sed nec hoc pigeat memorare, quid tunc pro Berengario egerim, scilicet ut agnoscatur, quanta hunc caritate dilexerim, et cujusmodi ab eo reconpensationem pro bene gestis acceperim. Hispanorum nuntii et nominatus Liutefredus, domini nostri tunc regis Ottonis nuntius, magna ex eorum dominis parte, munera imperatori Constantino detulerant. Ego vero Berengarii ex parte nihil praeter epistolam, et hanc mendatio plenam, detuleram. Estuabat itaque non parum hac pro verecundia animus, et quid super hac re faceret, cogitabat attentius. Estuanti autem et mihi nimium fluctuanti mens suggessit, quatinus dona, quae imperatori mea ex parte detuleram, Berengarii ex parte conferrem, parvumque munus prout possem verbis ornarem. Optuli autem loricas optimas 9, scuta optima cum bullis deauratis 7, coppas argenteas deauratas 2, enses, lanceas, verua, mancipia 4 carzimasia, imperatori nominatis omnibus praeciosiora. Carzimasium autem Greci vocant amputatis virilibus et virga puerum eunuchum; quod Verdunenses 519 mercatores ob inmensum lucrum facere, et in Hispaniam ducere solent.
 
 
-[0896A] {#pl.136.0896a}
+[896A] {#pl.136.896a}
 7. His ita gestis, imperator me post triduum ad palatium vocare praecepit, proprioque mecum ore locutus, ad convivium invitavit, magnoque post convivium me meosque asseculas munere donavit. Verum quia narrandi se occasio intulit, qualis ejus sit mensa, festis praecipue diebus, qualesque ad mensam ludi celebrentur, bonum non opinor silere sed scribere.
 8. Est domus juxta Yppodromum, aquilonem versus, mirae altitudinis seu pulchritudinis, quae Decanneacubita vocatur, quod nomen non ab re sed ex apparentibus causis sortita est; deca enim grece, latine 10, ennea 9, cubita autem a cubando inclinata vel curvata possumus dicere. Hoc autem ideo, quoniam quidem 10 et 9 mensae in ea quae secundum carnem est domini nostri Jesu Christi nativitate opponuntur. In quibus imperator pariter et convivae non sedendo, ut caeteris diebus, sed recumbendo epulantur; quibus in diebus non argenteis, sed aureis tantum vasis ministratur. Post cibum autem aureis vasis tribus sunt poma delata; quae ob inmensum pondus non hominum manibus, sed purpura tectis vehiculis sunt allata. Apponuntur autem duo hoc in mensam modo. Per foramina laquearis tres sunt funes pellibus deauratis tecti cum anulis depositi aureis, qui ansis quae in scutulis prominent positi, adjuvantibus inferius quattuor aut eo amplius hominibus, per vertibile quod supra laqueum est ergalium in mensam subvehuntur; eodemque modo depununtur 520 . Ludos denique, quos ibi perspexerim, quia nimis longum est scribere, praetermito; unum solummodo ob admirationem hic inserere non pigebit.
 
 
-[0896C] {#pl.136.0896c}
+[896C] {#pl.136.896c}
 9. Venit quidam, 24 et eo amplius pedum longitudinis lignum sine manuum amminiculis in fronte gerens, quod cubito a summitate inferius, bicubitum transversim 521 habuerat. Adducti sunt autem duo pueri nudi sed campestrati, hoc est succintoria habentes, qui per lignum ascendentes eodemque ludentes, versisque deorsum capitibus per id descendentes, 522 ita servaverunt immobile, ac si radicitus terrae esset adfixum. Denique post unius descensum, alter qui remanserat eodemque solus luserat, ampliori me admiratione attonitum reddidit. Quoquo modo enim, quoad uterque luserat, videbatur possibile, quoniam quidem quamquam mirabili, verum pondere non dispari 523 lignum per quod ascenderant gubernabant. Unus vero qui in ligni summitate remansit, quia ita se aequaliter ponderavit, ut et luserit ac sanus descenderit, ita me stupidum reddidit, ut ipsum etiam imperatorem mea admiratio non lateret. Unde et accersito interprete, quid mihi mirabilius videretur, est sciscitatus: puer, qui se adeo moderate rexerat, ut immobile lignum esset, an is, qui id in fronte tam argumentose tenuerat, ut puerorum nec pondus neque ludus vel modicum flecteret. Cumque me ignorare, quid mihi thaumastoteron, id est mirabilius, videretur, edicerem, magno inflatus cachinno, se similiter neque scire, respondit.
 
 
-[0897A] {#pl.136.0897a}
+[897A] {#pl.136.897a}
 10. Sed neque hoc silentio praetereundum esse arbitror, quid novi mirique aliud eodem perspexerim. In ea quae ante vaiophoron, quod nos palmarum ramos dicimus, ebdomada, tam militibus quamque et in diversis constitutis officiis numismatorum aureorum erogationem, prout cujusque merctur officium, imperator facit. Cui erogationi quia me interesse voluit, venire praecepit. Fuit autem hujusmodi. Erat apposita 10 cubitorum longitudinis ac quattuor latitudinis mensa, quae numismata loculis colligata, prout cuique debebatur, numeris extrinsecus in loculis scriptis, retinebat. Ingrediebantur denique ante imperatorem, non confuse, sed ordinatim, secundum vocantis vocem, qui scripta virorum secundum officii dignitatem nomina recitabat. Quorum prius vocatus est rector domus, cui non in manibus, sed in humeris posita sunt numismata cum scaramangis 524 quattuor. Post quem o domesticos tis ascalonas, et o delongaris tis ploos, sunt vocati; quorum alter militibus, navigantibus praeest alter. Hi itaque pari numero, quia dignitas par erat, numismata et scaramangas suscipientes, prae multitudine non jam in humeris portaverunt, sed adjuvantibus aliis post se cum labore traxerunt. Post hos admissi sunt magistri numero 24, quibus erogatae sunt numismatorum aureorum librae, unicuique secundum eundem numerum 24 cum scaramangis duabus. Patriciorum deinde ordo hos pone est secutus, et duodecim numismatorum libris cum scaramangia una donatus. Qui sicut nec patriciorum, ita nec librarum, nisi quod unicuique dabatur, numerum scio. Turba post haec inmensa vocatur, protospathariorum, spatharocandidatorum 525 , kitonitarum, manglavitarum, protocaravorum, quorum 7 alius, 6, 5, 4, 3, 2, 1, secundum dignitatis modum acceperat alius. Neque enim hoc te una patratum 526 esse die existimare velim. Ceptum quippe quinta feria ab hora diei 527 prima usque in horam quartam 528 , sexta et septima feria est ab imperatore finitum. His namque qui minus quam libram accipiunt, non jam imperator 529 , sed parakinumenos in ea quae ante pascha est tota ebdomada tribuit. Adstante itaque me, et cum admiratione rem considerante, per logothetam, quid super hac re mihi placeret, sciscitatus 530 est imperator. Cui inquam: « Placeret 531 sane, si 532 prodesset; sicut et estuanti diviti Lazari visa requies prodesset, si proveniret 533 ; cui quia non accidit, qui quaeso placere potuit? » Subridens itaque imperator, paululum pudore commotus, ut ad se irem, capite innuit, palliumque magnum cum aureorum libra, quam libenter dedit, libentius accepi.
 
 
-[136] {#pl.136.136}
+[136] {#pl.136.136.2}
 vox retributionis supra antapodoseos legitur, sed eam additis id est eis postponendam duxi; ita in sequentibus quoque feci. cujus 1. argumentum deest 3. fraxaneto corr. fraxineto constanter 1. mihahelis 1. custidie 1. vox bis scripta in 1. hungarius corr. hungarios 1. berengari 1. numerus omissus, et in quatuor sequentibus littera X. omissa 1. iruit 1. marico 1. lantberti constanter scribit 5 a. regemundo 5. 5 a. liuprandus 3. Hinc et lectione oppido cap. tertio, codicem 3. ex codice 1. nondum omni parte correcto fluxisse, indicari videtur. De consol. phil., lib. I. deest loco vacuo 3. deest 5. 5 a. loquitur 3. Frainet, haud procul a Frejus. t. et a. 5. 5 a 5 a *. opido corr. mox 1. oppido vodd. 3. proximum--feliciter regnat ( capite 5) manu secunda Liudprandi. 1. ita capita editionum anteriorum indicavi. Id est juxta. Obiit an. 959. sanctisimi 1. mutriee 1. mittere 3. muttire 5. muttire corr. mutire 5 a. hababatur corr. habebatur 1. clusuras 1; sed infra cap. 13. clusas. Crasso. f. t. voces cahaerentes in 1. nec distinguendae. principatur 1. ινα τι εσφαζες τον δες desunt 5 5a εσφαζες deest 3 3a, etc. hononore 1. babilioniaeque 1 55. ει 1. occurre 1 parcar earum 1 in duabus lineis. Id est articulos forficis jam in manu curvata (κόνδυλος) tenens. articulis jam inconditum solam 5 5a. ita 1. ita 1. sanctisime 1. C. v. v. c. c. n. p. i. desunt 5 5a 5a* adsunt in edit. Hervag. Id est somno. adposuit corr. apposuit 1. Id est excitati. ita 1. Virg. Aen. II, 1. succensus corr. suscensus 1. set corr. sed 1. deest 1. huncgariorum 1. solitududinem 1. detrimendum 1. hac voce incipit 2. nentem 1. dulce corr. duce 1. i. e. apparuit. Crassus praepositentes corr. praepotentes 1, conglutinati 5. 5a. i. e. conniueret 1. uarium 1. amicititiam 1. proposito 1. Tunc Ruodbertus obsonat 1. 2. arnulfulfum 1. duabus lineis. uernavolum 5 a. 5 ao. quipe 1. castrametatis 1 Cf. Ann. Fuldenses, an. 894. Cf. eosdem. hujus 1. ita 1. 2. fere 1. fuge 1. sumos 1. In Graeciam, Constantinopolim. Constantinus Magnus imperator, sanctae Helenae Britannicae filius. hic versus deest 2. Quae sequuntur, a collectore historiae pontificum Romanorum sub falso Liudprandi nomine vulgatae in Formoso exscripta sunt. Wido ante Romam captam defunctus erat profectusque 1. Hodie Fermo. paratur 1. Aen. III, 56, 57. Id est excessu. Ubi hodie castellum Bard viae imminere, Eporegia Augustam tendens aspicis. Sed Liudprandum ea quae Annales Fuldenses de primo Arnulfi reditu ex Italia narrant, alteri perperam tribuere, patet. Aen. XI, 638. multum 1. spalmographum 1. h 1. Borgo San-Donnino; fluvius hodie Stirone. sanctissimi 1. i. e. effreni. 3. 3a. 3b. etc. sequentia usque collum fregit, ita efferunt: Verum quia secundum beati Job sententiam terminus ejus praeteriri non potuit, illum Dominicum sermonem quo dicitur et inimici hominis domestici ejus (Mich. VII, 6) adimplevit. Nam dum quendam Magimfridum, illius Magimfridi praepotentis, ut diximus, Mediolanensis urbis comitis, quem paulo superius regia jussione pro rebellione hominem exsisse assueruimus, filium, paternis beneficiis donatum, nimia familiaritate, cum pro fidelitatis firmitate tum paternae necis oblivione, rex sibi a secretis [ad secretum 3] fecisset, eumque venationis causa, si venatio dici potest qua rex, non aper, capitur, secum ad praefatum locum ire jussisset, accidit, ut ceteris venatoribus aprum in medio nemore persequentibus, indago [undago 3] ferini anfractus, regis ejusdemque Magimfridi custodia per divortia tutari debuisset. Qua vero custodia dum nimia rex expectatione fatigatus, commissa Magimfridi obtutibus vigilia, sese quieti dedisset, Magimfridus non paternae necis sed caeterarum quae rex ei intulerat inmemor bonitatum, ne effusione sanguinis agnosceretur occisio regis, ligno quam mox non modico accepto, dormientis heroi cervicem nefario ictu confregit. ueneraretur 1. Gladio--in publicum veniat desunt in codicibus 3. impletque 1. defetigatos 1. quererent 1. irrunt 1. fugerint 1. affrica 1. constitus 1. tusscie 1. i. e. Quot. i. e. Burchardi. allucio8 1. hic quaternio excidit in 2. usque cap. 34. in. Jordanis c. 24. accutissimo 1. propiquum 1. Sanguine neque 1. duabus lineis, priori vocabulo ultra spatium producto, ita ut scriba totam vocem in prima linea scribere aggressus, spatio deficiente ultimas syllabas lineae sequenti intulerit. id est Lici. Virg. Georg. I, 447. alios--exitarunt in codice prius omissa in fine paginae post remugit scripta sunt, remissionis tamen signo adiecto, quo neglecto in 5. 5a. 5a* ibi perperam habentur. uulno 1 pro vulnereo.--vulnero 3e* lacuna 5. 5a*. judicio 5a*.- et Hervag. quis terga 3. q. t. desunt spatio vacuo 5. 5a. scolades galeaeque 5a* queis tergo Hervag. c. voti sui 5. 5 a. 5 a*. inmsa 1. caput hoc totum excidit codicibus 3. calstello 1. Id est propter ferocitatem animi, qua te vinci sinis, non intelligis, quantum. etc. junii 1. e. viam 5. 5 a. 5 a*. Id est ad regem venisse. incurre 1. hato 1. i. [non dico citissime] 9. tres voces erasae 1. hatonis 1. i. e. considerarent. piscis 1-55. fluium 1. saepius. defetigati 1. saepius. necabant 1. Id est fugientem. pascere 1. exersitio 1. Cf. Reginonis cont. an. 919, ubi nonnulla valde similia, nec tamen eadem, exempli gratia, sceptrum ei et coronam caeteraque regiae dignitatis ornamenta transmisit. Honorat. Od. I, 4, 13. ouiam 1. arnaldaldo 1. oc 1. dicentes 1. adgressci 1. depopopuletur 1. occurere 1. turingionum 1. nuntiatis 1. mox 1. i. e. excitavit. sequentia usque civitas est difficili capite 40. desunt, lacuna nulla indicata 3. Subdidit 1. stigia stigias 5. 5 a 5 a. turingionum 1. ita 1. i. e. aut dilectis aut directis. proludium 5. 5 a. 5 a*. impetuque 1. Id est vocatur; qui veloci equo utebatur, de eo quasi pigro conqueritur; auctor queritur passive usurpat. adueniad corr. adueniat 1. conjungio cupularat. 1. . . . . similiris fuit 2. ne quis simili oris fuit 5. nequissimi livoris fuit 5a. in loco raso; nequaquam sui similis fuit 5 a*. mireque 1. occureret 1. Αδεβερτος 1. eo 1. veronam corr. verona 1. viderat? proficitur 1. inpenses 1. Id est clanculum. quipe 1. set corr. sed. 1. saepius. Cf. Cic. in Catil. I, I. Id est fasciis, vinculis. is. c. desunt 2. in paginae fine. Acqui, ad Bormidam fluvium sita. discans 1. fraxeto 1. sequentia usque interfectorum strages cap. 66 desunt in codicibus 3. effusione 1. sumere 1. exorcitio 1. testatur sua 5 a. testatur uita 5 a*. exarscit 1. Joannes archiepiscopus in chartis Ravennatibus an. 906 Jul. 15, et 911 Sept. 4, occurrit apud Fantuzzium t. I. Id est dulcis amoris, a γλυκὺς et ἔρως. miserere 1. Acidit 1. prosilientis 1. sanctisimus 1. dificilior 1. sanctisimi 1. callidate 1. dimisse 1. Adelphi III, III, 19. dictat. v. n. 5. 5. a. sagatitatis 1. supsceptus 1. i. m. a. q. f. p. ut o. s. ae. p. desunt 2. asperneretur 1. parant 5 a. quatuor 5. 5 a. heu quantus 5. 5 a. Properas corr. Properans 1. Properas 2. 5. Properat 5 a. falfalce 1. Anno 946 ex Chronico Farfensi. case 1. que de te credi 1. libito 1. pro libato (?) vel bibito. Id est somnum. Tunc 5 a destuxerit 1. ermenga 1. 2. papaam 1. burchardum 2. Scilicet apostasiae reus, ad saeculum reversus. visione 1. hogo 1. respendeo 1. berenga 1. A meridie Corcyrae, in littore Epiri. poebus 1. hic versus et sequens desunt 3. Id est plebs. carus inserit 3. lacuna in 5 a. ortyx 5 a*. onyx Hervag. supererant 1. Id est excelsi. sanctisimi 1. excubiae 1. 2. ulte terius 1. duabus lineis. idem corr. id 1. Virg. Georg. I, 482. Virg. Aen. VIII, 77. veneraretur 1. Aen. X, 179 nuntios 1. tenebant 1. i. e. nationibus. munera 1. Velamentum, pallium mulierum. suspeptus 1. tranmiserat 1. sequentia usque cap. 44. scilicet quaternio unus, perierunt 5. ἐτημιθη 1. sique 1. ita scripsi, in codice Nomen proprium legitur. Horat. Od. III, 3, 7. i. e. juncturas legendum esse videtur. ita 1. 2. sed cruribus. mi fobu desunt 1. deest 1. Παρακοιμώμενος praefectus sacri cubiculi. ita scribo in codice latina praecedunt. repugnabat corr. repugnarat c. pulatio 1. audierit 1. i. e. sciscitatur. paroentes 1. o manu secunda. Idest. qui parti suae parebant ita scribo; Zoi. zoe 1; littera i in loco raso manu secunda. sequentia usque ad IV. 6. cui hoc nomine desunt, nulla lacuna indicata 3. caput hoc et sequens usque ad silogismos manu Liudprandi scriptum est in loco vacuo relicto. Od. III, 4, 63. Annis 927-969. i. e. fere. constitus 1. vox iterum et reliqua post pigeat secunda manu adiecta sunt 1. cubilarii 1. cessura 1. mentes 1. ita supra 1. c. 9. Nam infertur 1. etia 1. insania 1. in hac voce desinit codex bibl. Coesareae Vindobon. Hist. prof. N. 178. extirat 1. prinpis 1. blebem 1. riculu 1. mitti corr. mixto 1. uocabulo con ultimae codicis Claustroneoburgensis voces, folio sequenti exciso. in hac voce desinit codex Vindobon. Hist. prof. N. 338. sic 1. fortasse Argos legendum. costituta 1. ita 1. fortasse Gisleberto legendum. eo gretam 1. ita 1, ut et lib. II, 9. Leodiensis. i. e. susceptus. i. e. defunctus. Mortuis etiam, qui ei successerant, Leone VI et Stephano VII. Joannem XI, qui mense Martio anni 931 summum pontificatum adeptus est. commutus 1. hic aliud caput incipere codex 1. significare videtur. miretricis 1. hic prosequitur 5. ita. 1. etimoligiam 1. Italice borgo. Id est sine ( ohne Germanice) burgo. s. m. t. desunt 5 a. 5 a*. edaciti 1. XLVI. 1. XLVII. 1. hius. 1. copio 1. suseptionem. 1, Cf. Ann. Vedastinos, quorum sententia palatia quoque regum et villas . . igne cremaverunt plurali palatia loco palatium ansam fortasse dedit. Equitum turmas. hic indicem secutus caput 50. incipio. factutu 1. Codex 1. jam in voce Munitionem caput hoc incipit. discente 1. amodo 1. manus tamen secunda lineam duabus lineolis transversis ita delevit, ut in codice 2. ciamodo scribi potuerit. brahio 1. briuicau 2. littera vocis prima vix distinguitur. exercitu linea deleta 1. exeptis 1. afinitatis 1. ui uiolaturus duabus lineis 1. largente 1. orbe 1. hic codex 3. prosequitur. possidete 1. posidet 1. credendu 1. C. equidem την πραξην των αποστων non dixisse 3. P. sibi q. sibi a 1. q=quod 1. i. e. illi. Id est quia in censum animatus, census avidior, erat. Eo tempore ουτος ὁ Υεριγγεριος ουτου τυρανρηδσω αλη η ιταλαω νω eporegie 3. nun 1. Thiedbaldus 5. sollita 1. potestetis 1. sequentia usque ad in saxoniam cap. 14. desunt nulla lacuna indicata 3. cupudissima 1. spendebat 1. euertitite 1. poteris 1. inverecundis 1. cf. Terent. institutoribus 1. cordis 1. 2. Hgo 1. cetaeras 1. sueuorum 5 a. quam 1. Anno 945, d. Mart. 11, in vivis erat Wido; anno sequente, d. 14. Febr., Bosonem episcopum 55 offendimus. Campi. Hist. di Piacenza I, 488; I, 263. Memleben. hac voce prosequitur 3. Quedlinburg. desinet corr. desinit 1. desinat 2. desinit 5 a. 5 a * desivit Hervag. Obiit d. 14. Mart. an. 968. An. 955, Nov. 1. Obiit die 11 Oct. 965. duris 5 a. Surgit scilicet cum eoo 2. Surgit sed cum eoo 5 a. voce s. (scilicet) mare intellecta. ultimae syllabae hujus vocis superscriptum sa. 1. 2. Adelstani sororem. Die 6 Sept. anni 957. scil. fidelitatem. Ita supplendum cum 5 a; ad umbras 3. Lib. III, c. 22. Hinc lin. 6. folii 64. usque in finem paginae primae fol. 65. Liudprandus ipse scripsit. incalide 1. s. n. i. i. c. r. o. q. i. desunt 2. 3. Birthen. Cf. Reginonis contin. an. 939. i. e. hostibus. instinctu 1. fluio 1. hic vox uiri erasa 1. homie 1. i. e. excepta. elaborata 1. conjunjunxerat 1. petententi 1. suo unde (5. 5 a.) 5a* Vita S. Gerardi Broniensis c. 18. con constabit 1. duabus lineis. i. e. aperuit. lege cupientem; constructio scilicet haec est: Quod colligere possumus ex verbis angeli dicentis ad Abraham cupientem filium immolare. diligires 1. XII milibus 1. 2. 3. 5. XII 5 a. duodecim 5 a*. ad alia festinemus 5. 5 a. 5 a*. Breisach. l. d. desunt 3. lauresheim 2. lauresheim vel loresheim 5. pordenderet 1. more 1. post mentis et post cordis puncta habentur 1. costantia 1. inimicus 1. occurre 1. praefato 1. curre 1. tranuolare 1. exorhere prae multitudine (5. 5 a) 5 a*. Vita S. Gerardi Broniensis c. 19. coscenderet 1. intelexit 1. Et quia i. q. v. p. n. m. ut r. v. desunt 5. 5 a. 5 a *. momoram 1. injuce 1. cojugali 1. occubabat 1. hucusque index codicis 3. cujus tamen textus nonnisi capite 18 finitur. hucusque prima manu, reliqua indicis capita manu secunda 1. i. e. excecare. abdaram 5. 5 a. Cf. Ann. Sangall. majores an. 939. i. e. consumens. sentia 1. idem corr. id 1. bererengarius. occidere 1. tebaldus 1. burdionum 1. posscit 1. festinet 1. antesignatum 1. 2. hunc corr. huc 1. congregata. Terent. Eun. IV, VI, v. 24. ulcissi 1. Ter. l. l VII, v. 5. Ter. l. l. v. 11. garulos 1. Sed 1. 2. 5 a. set 5. Sex 3. actes 1. paulo ante occurit. utputet 1. Juvenal. Sat. 11, 149. Coitum corr. eadem manu Conitum 1. Conitum 2. Juvenal. l. l. 150. insedederat 1. hoccidua corr. occidua 1. depopulantur corr. depopulatur 1. vox sensu passivo usurpata. fraxenetum corr. fraxinetum 1. temre 1. Hodie Vogelberg, ultra 10000 pedes altus, prope Adulam atque fontes Rheni. i. e. potuerit. Codex 3. haec in margine habet: Metrum dactilicum alemannium constans trimetro ypercatalecto qui spondeo constat et dactilo et spondeo, set in loco pro primo spondeo est ubi anapestum traditum invenimus ut est omne hominum genus in terris. repossit 1. crancri 1. Regidae 1. vulsus 5. 5a. 5a*. scriberere 1. απολογετρον 3. a. Ρομανος 3. L. i. ουιν (ὑιον) του αυτου Ρομανου filium dico 3. i. quod eum περι του βασιλεος Ρομανου σοφιας και φυμανθροπιας (φιλανθροπιας) et qualiter 3. ita et 5. 5 a. Ρομανος 3. χελανδια 3. χελανδια 3. χελανδια 3. vox deleta esse videtur 1. confusiose 1. i. e. nocituri; edd. innocentes. Cu. 1. aliis subniueus aliis m. aliis v. 5, 5 a. Virg. Aen. IV, 174, 175. se regi seminudum ostenderet ultima verba codicis 3. perducere corr. praeducere 1. fortasse legendum praeduce ire direxit. siti--siti desum 5, 5 a. syllabae fil, ex, ma, in margine abscisae. syllabae fil, ex, ma, in margine abscisae. syllabae fil, ex, ma, in margine abscisae. i. e. Amalfitanis 1. postriduum 1. cubilia 5 a. i. e. prosiliant. insalum corr. insalam 1. parata 5 a. occisis 5 a. occiduis 5 a * Juvenal. Sat. V, 50. alteris 1. frade 1. ita corrigo; scilicet: gratia tibi sit quod dignatus [es] pellere iniquos; codex 1. legit pollere. Vinstgau. Formigara [MUR.] m. inflectere potueris illum in cathedram promoveo Mediolanii archiepiscopatus 5 a. mannase 1. Virg. Aen. IV, 174, 175. Lyaeo, Baccho. tradererent 1. mutiniensi 1. neolam, manu 2 vineolam 1. Vignola, prope Panarum, Muratorii patria. Quae sequuntur usque sunt certissimaeque divitiae, ad verbum fere ex Cicerone Par. VI, 3, exscripta sunt. qsq; 1. a. sibi sufficiens i. 5a. deliquerat 1. bregundiam 1. mar. deitimens et in margine &3dot; yronicos 1. quod 2 ita legit: dei tiyronicos mens, 5 a. autem dei tironicosus mens.--tyrannus vehemens 5 a *. lothariu 1. oblati 1. prosecurus 1. deest 5, 5 a. debelaturum 1. ingresus 1. inpudissimae corr. inpurissimae 1. t. d. c. v. p. M. o. c. c. in desunt 5. 5 a. isthic--exitauit desunt 5. 5 a. Juvenal. Sat. VI, 43. numerus deest 1. Finiunt capitula. Incipit liber sextus 5 a. deest numerus et argumentum, quae auctor scribendo finem imponens omisit; jam fere duae paginae vacuae 1. i. e. extra patriam meam Langobardiam, Romam fortasse. una pars glossa 1. significans fortasse vocem comis proxime sequenti conjungendam esse, dum in codice duabus lineis habentur. Comis una pars curtis 2. Κόμης τῆς κόρτης, praefectus praetorio. Henschenius Acta SS. Febr. T. I, praef. p. XIX, loco vocis Venitia falso legit die Veneris. octobris c. qui c. t. p. a. o. l. m. r. e. desunt 2. 5. 5 a. 5. Τὸ ἐργαλεῖον instrumentum. Virdunenses. i. e. deponuntur. tranuersim 1. e. l. v. d. c. p. i. d. desunt 5. 5 a. 5 a*. v. p. q. q. q. m. v. p. n. d. desunt 5. 5 a. 5 a*. penula, pallii militaris genus. candidatorum reliqua capitis desunt 5. 3 a. 5 a *. hinc folium excisum in codice 5 a. Editio princeps addit: et id genus clientum. paratum 2. die 1. 2. quartam et sexta et s. f. ab 2. duae voces membrana abscissa exciderunt in 2. suscitatus 2. Placere 2. vox excidit in 2. vox obscurior in 2.

@@ -1,17 +1,17 @@
 ---
-id: pl.078.738
-sigla: pl.78.admonition-on-the-roman-order-xv-of-peter-amelii
+id: pl.078.738.la
+work: pl.078.738
 title: "Admonition on the Roman Order XV of Peter Amelii"
-work: "Admonition on the Roman Order XV of Peter Amelii"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 78"
+authority-type: father
+edition: "PL 78"
 columns: "78"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/738.xml)"
 status: current
-anchors: "sigla.reference — {#pl.78.colN}"
+anchors: "migne-column — {#pl.78.colN}"
 ---
 
 # Admonition on the Roman Order XV of Peter Amelii
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.78.colN}"
 **Author**: Uncertain author  
 **Series**: PL 78  
 **Columns**: 78  
-
 [78] {#pl.78.78}
 Admonitio in Ordinem Romanum XV
 ADMONITIO IN LIBRUM SEQUENTEM.

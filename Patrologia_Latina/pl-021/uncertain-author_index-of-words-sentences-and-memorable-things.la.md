@@ -1,17 +1,17 @@
 ---
-id: pl.021.1387
-sigla: pl.21.index-of-words-sentences-and-memorable-things
+id: pl.021.1387.la
+work: pl.021.1387
 title: "Index of words, sentences, and memorable things"
-work: "Index of words, sentences, and memorable things"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 21"
+authority-type: father
+edition: "PL 21"
 columns: "21"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1387.xml)"
 status: current
-anchors: "sigla.reference — {#pl.21.colN}"
+anchors: "migne-column — {#pl.21.colN}"
 ---
 
 # Index of words, sentences, and memorable things
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.21.colN}"
 **Author**: Uncertain author  
 **Series**: PL 21  
 **Columns**: 21  
-
 [21] {#pl.21.21}
 Index verborum, sententiarum ac rerum memorabilium
 INDEX VERBORUM, SENTENTIARUM AC RERUM MEMORABILIUM QUAE IN RUFINI OPERIBUS CONTINENTUR. ( In hoc Indice revocatur lector ad numeros crassiori charactere in textu Rufini expressos. )

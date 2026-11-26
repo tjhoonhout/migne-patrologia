@@ -1,25 +1,24 @@
 ---
-id: pl.219.4137
-sigla: pl.219.index-of-names-of-ancient-philosophers
+id: pl.219.4137.la
+work: pl.219.4137
 title: "Index of Names of Ancient Philosophers"
-work: "Index of Names of Ancient Philosophers"
 creator: "The Editors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 219"
-columns: "219–0404"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 219"
+columns: "219–404"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4137.xml)"
 status: current
-anchors: "sigla.reference — {#pl.219.colN}"
+anchors: "migne-column — {#pl.219.colN}"
 ---
 
 # Index of Names of Ancient Philosophers
 
 **Author**: The Editors  
 **Series**: PL 219  
-**Columns**: 219–0404  
-
+**Columns**: 219–404  
 [219] {#pl.219.219}
 Index nominativus veterum philosophorum
 LIX. INDEX NOMINATIVUS VETERUM PHILOSOPHORUM, QUORUM ERRORES SCRIPTIS IMPUGNAVERE PATRES, ORDINE ALPHABETICO DISPOSITUS.
@@ -39,7 +38,7 @@ APOLLOPHANES.--In novem partes dividebat animam, II, 668 .
 ARCESILAS, Academicorum princeps.--Deorum triplex genus fingebat, physicum, mythicum et gentile seu plebeium; veritatem e vita tollebat, et in omnibus fluctuabat anceps, I, 587, 589; XXIII, 431 ; CXCIX, 981 .
 
 
-[0400] {#pl.219.0400}
+[400] {#pl.219.400}
 ARISTIPPUS, philosophus Socraticus.--Summum bonum in voluptate corporis ponebat, VI, 364 ; XLI, 227 , 601 .
 ARISTOTELES.--Dialectica ejus versipellis; summum bonum in honestate et virtute ponebat; illius sententiae de matrimonio, et de anima quam quintum corpus esse asserebat; de Deo et circa ejus providentiam errores. Gloria vana, quam verbis impugnaverat, Aristotelem devicit, II, 20; VI, 135 , 364 ; XXIII, 280 , 479 ; XLI, 773 ; CXCIX, 648, 932 , 983 , 984 .
 ARISTOXENES.--Sententia illius de animae natura, VI, 779 .
@@ -53,7 +52,7 @@ CERDON.--Duo introduxit initia vel principia, id est duos deos, bonum et malum, 
 CHRYSIPPUS.--Animam dividebat in septem partes, et hominem posse perfecte carere passionibus asserebat; illius de Deo sententia, II, 668 ; VI, 134 ; XXII, 579 ; XXIII, 542 .
 
 
-[0401] {#pl.219.0401}
+[401] {#pl.219.401}
 CICERO.--Quomodo senserit de Deo, quem putat esse corpus, sed corpore majus; illius sententia de immortalitate animae, de religione, de philosophia, de sapientiae origine, de creatione mundi et hominis nativitate, VI, 135 , 263 , 297 , 351 , 386 , 410 , 441 , 536 ; XXII, 1148 ; XXXIV, 1056 ; XLI, 759 ; CXCIX, 991 .
 CLEANTHES.--Opinio illius de anima, II, 653 , 693 .
 CYNICI.--Illi philosophi nullam faciunt in religione differentiam; illorum turpitudo et impudentia, XXXII, 956 ; XLI, 428 , 647 .
@@ -79,7 +78,7 @@ MANICHAEI.--Errores Manichaeorum circa animam, quam dicebant esse ipsam Dei subs
 MARCION.--Deos duos affert Marcion, tanquam duas symplegadas naufragii, et dispares illos constituit, unum judicem ferum, bellipotentem; alterum mitem, placidum, summe bonum et optimum, II, 19 , 248 , 252 , 264 , 361 , 432 .
 
 
-[0402] {#pl.219.0402}
+[402] {#pl.219.402}
 MATERNUS FIRMICUS.--Elementa, scilicet terram, ignem, aerem et aquam, esse rerum principia, contendebat, XII, 983 .
 MATHEMATICI.--Illorum de fato fatua doctrina; in malefactis accusandum potius Deum auctorem siderum, quam hominem scelerum asserebant; praesumebant futura subjicere suo judicio, XIV, 192 ; XXXIII, 1061 ; XXXIV, 278 ; CXCIX, 440 , 455 .
 METELLUS.--Dei Alburni fuit inventor, II, 266 .
@@ -101,13 +100,13 @@ SOCRATES.--Deos exsistere negabat, et tamen animum hominis putabat esse deum; er
 STOICI.--Deum corporeum et extra mundum positum asserebant, et ignem velut principium rerum habebant; fato regi dicebant homines; e propria Dei substantia esse animam, quam in decem partes dividebant; omnia peccata esse paria; misericordiam in vitio, summum bonum in animo ponebant; in sapientem cadere negabant passiones, I, 517, 518; II, 236 , 567 , 668 ; VI, 186 , 204 , 276 , 405 , 536 et seqq., 688 et seqq., 741 ; VII, 89 ; XXII, 780 , 901 , 1085 ; XXIII, 501 , 529 ; XXXII, 1237 , 1242 ; XXXIII, 394 - 396 , 440 , 441 , 718 , 723 , 738 ; XXXIV, 1056 ; XXXV, 1798 ; XXXVIII, 809 , 812 , 853 , 854 ; XXXIX, 1528 ; XL, 539 ; XLI, 230, 258 , 259 , 261 , 262 , 413 , 601 , 629 ; CXCIX, 546, 641 .
 
 
-[0403] {#pl.219.0403}
+[403] {#pl.219.403}
 TERTULLIANUS.--Deum corporeum esse, sicut et animam corpoream contendebat, XLIV, 499 .
 THALES.--Aquam rerum omnium principium, et ex aqua animam asserebat, I, 133, 309; II, 653 ; XLI, 226 , 230.
 TRISMEGISTUS.--Deos alios a summo Deo factos, alios ab hominibus dicebat, XLI, 247 .
 VARRO.--Triplex deorum genus fingebat, physicum, mythicum et gentile vel plebeium; ignem dicebat animam mundi; ejus doctrina de theologia, quam triplicem stabiliebat, fabulosam, naturalem et civilem; parum sibi constabat, I, 329, 587, 589, 597; XLI, 138 , 180 , 182 , 183 , 186 , 189 , 192 , 202 , 208 , 212 , 218 , 223 , 625 , 650 .
 
 
-[0404] {#pl.219.0404}
+[404] {#pl.219.404}
 XENOCRATES.--Deorum duplex fingebat genus, I, 587; XXIII, 304.
 ZENO.--Aerem et ignem asserebat esse deum, quem fatum vocabat et materiam, illi parem; animam mortalem in tres et etiam in sex partes dividebat; felicitatem ponebat in congruentia vitae cum natura, etc., I, 398; II, 19 , 260 , 398 , 668 ; XXIII, 479 , 497 ; XXXII, 943 , 955 ; CXCIX, 981 .

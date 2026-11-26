@@ -1,17 +1,17 @@
 ---
-id: pl.150.6308
-sigla: pl.150.decrees-for-the-order-of-st-benedict
+id: pl.150.6308.la
+work: pl.150.6308
 title: "Decrees for the Order of St. Benedict"
-work: "Decrees for the Order of St. Benedict"
 creator: "Lanfranc of Canterbury"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 150"
+authority-type: father
+edition: "PL 150"
 columns: "150"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6308.xml)"
 status: current
-anchors: "sigla.reference — {#pl.150.colN}"
+anchors: "migne-column — {#pl.150.colN}"
 ---
 
 # Decrees for the Order of St. Benedict
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.150.colN}"
 **Author**: Lanfranc of Canterbury  
 **Series**: PL 150  
 **Columns**: 150  
-
 [150] {#pl.150.150}
 Decreta pro ordine S. Benedicti
 BEATI LANFRANCI CANTUARIENSIS ARCHIEPISCOPI DECRETA PRO ORDINE S. BENEDICTI HOC EST ORDINATIONES QUAS MONACHI TUM IN MONASTERIIS, TUM ETIAM IN ECCLESIIS CATHEDRALIBUS OBSERVARE DEBEANT. 253 Ex antiquo ms. Ecclesiae Cantuariensis, quod habetur in palatio Dunelmensi Londini.
@@ -29,260 +28,260 @@ Ex antiquo ms. Ecclesiae Cantuariensis, quod habetur in palatio Dunelmensi Londi
 PRAEFATIO.
 
 
-[0443C] {#pl.150.0443c}
+[443C] {#pl.150.443c}
 LANFRANCUS indignus sanctae Dorobernensis Ecclesiae antistes, dilectissimis fratribus suis, HENRICO priori et caeteris, salutem et benedictionem.
 Mittimus vobis nostri ordinis consuetudines scriptas, quas excerpsimus ex consuetudinibus eorum coenobiorum quae nostro tempore majoris auctoritatis sunt in ordine monachorum. Addidimus quoque perpauca, et mutavimus nonnulla, et maxime in celebrandis quibusdam festis, excellentius in nostra Ecclesia oportere ea agi censentes, propter primatem sedem. In quibus nec nobis qui praesentes sumus, nec iis qui post nos venturi sunt, in aliquo praejudicamus, ut non vel eis addere, vel ab eis tollere, vel in eis permutare aliqua valeamus, si aliter ea commodius posse fieri, vel magistra ratione, vel doctiorum auctoritate intelligamus. Quantumlibet enim quisquam proficiat, maximus ei defectus est existimare se ultra non posse proficere; nam numerus fratrum auctus, vel diminutus, facultates locorum, varietates rerum, quae saepe eveniunt, diversitates sensuum, quod alii quidem sic, et alii sic intelligunt, pleraque diu servata, plerumque aliter ordinari compellunt; hinc est quod nulla fere Ecclesia imitari aliam per omnia potest. Illud tamen cautissime attendendum est ut ea, sine quibus anima salvari non potest omnibus modis inviolata serventur: fidem dico, contemptum mundi, charitatem, castitatem, humilitatem, patientiam, obedientiam, de perpetratis culpis poenitudinem, earumque humilem confessionem, frequentes orationes, competens silentium multaque in hunc modum. Haec ubi servantur, rectissime potest dici regulam beati Benedicti, et monachorum ibi ordinem custodiri, quoquo modo varientur caetera, quae pro arbitrio diversorum in diversis sunt coenobiis instituta; cujusmodi sunt quod in praecipuis solemnitatibus alibi in tunicis tantum, quos frocos vocant, et alibi in albis et cappis cantores ad vesperas responsorium canunt; quod in eisdem festivitatibus, in aliis locis in albis solummodo, et in aliis, cappis etiam induti procedunt; quod in quibusdam coenobiis viceni, vel triceni, aut plus, aut minus simul in alveis, et in quibusdam singuli in singulis catinis pedes in claustro ante mandatum abluunt; quod pleraque monasteria mense Februario, transacta beatae Mariae festivitate, officium mortuorum post 254 vesperas dicere incipiunt, et pleraque usque ad Septuagesimam praestolantur. Hujus generis plurima alia existunt quae pro sui prolixitate breviter enumerari non possunt. Haec tamen ipsa, postquam servanda subjectis a pastoribus ordinantur, ab iis, quorum tota vita in obedientia sita est, sine culpa minime violantur. Inde vero nemo turbetur, quod in tractatu earum consuetudinum nomen abbatis tantum, non episcopi, vel archiepiscopi, ponitur: ordo quippe monachorum describitur, quorum per abbates frequentius quam per antistites vita disponitur, quamvis et ipsi antistites, si paternam curam vice Christi subjectis suis impendant, non absurde abbates, id est Patres, congruo suis actibus vocabulo appellari queant. Deus pacis et dilectionis vobiscum maneat, et ipse pace et dilectione sua vos repleat, et ab omnibus peccatis clementer absolvat. Amen. Amen.
 
 ### CAPUT PRIMUM. ORDINARIUM TOTIUS ANNI.
 
 
-[0445D] {#pl.150.0445d}
+[445D] {#pl.150.445d}
 CAPUT PRIMUM. ORDINARIUM TOTIUS ANNI.
 
 ### SECTIO I.-- Ab Octobri ad Adventum Domini.
 
 
-[0446A] {#pl.150.0446a}
+[446A] {#pl.150.446a}
 SECTIO I.-- Ab Octobri ad Adventum Domini.
 Kalendis Octobris remaneat meridiana quam facere solent monachi in aestate; a Dominica prima hujus mensis cantetur, et legatur de libris Machabaeorum usque ad festivitatem omnium Sanctorum. Canantur hymni Dominicis diebus usque ad Adventum Domini; ad nocturna Primo dierum omnium; ad laudes Aeterne rerum Conditor. Privatis diebus, post matutina usque ad festivitatem omnium Sanctorum, revertantur ad lectos suos; illucescente autem die, pulsetur a custode Ecclesiae parvulum signum modice. Surgentes fratres in nocturnalibus suis, et infantes, et juvenes cum luminaribus suis, veniant in ecclesiam, et facta oratione cantent primam, et psalmos familiares cum suis collectis, et septem psalmos et litaniam. Inde exeuntes sedeant in claustro. Pueri vero primitus alte legant, et postea, si opus fuerit, cantent. Omni tempore, antequam regant infantes, nullus in claustro legat aut cantet, nisi in silentio, nec ad confessionem pergat. Antequam sonet signum ad apparatum tertiae nullus calceet se diurnalibus suis, exceptis iis quibus extra claustrum cura obedientiae injuncta est, et hi priusquam exeant aliquantulum in claustro sedere debent, et exspectare ut prius infantes in stolis suis legant. Cum appropinquaverit tempus horae tertiae, pulsetur a secretario modice signum minimum, quam skillam 1 vocant, et statim pergant in dormitorium, et calceent se diurnalibus, et cultellos accipiant; deinde ad lavatorium vadant, et prius lavent se, et postea pectinent; dehinc ad ecclesiam veniant, aquam benedictam sumant, in chorum vadant, et incumbentes terrae infantes exspectent. Cum vero infantes loti fuerint, et se pectinare incoeperint, pulsetur majus signum ad horam. Accedentes et ipsi ad aquam benedictam in chorum veniant, et, dimisso signo, omnes simul tres orationes faciant. Quibus factis pulsetur minus signum, et canatur tertia. Inchoato psalmo Miserere mei, Deus, surgentes missam matutinalem celebrent, ante et retro faciant, et se induere pergant. Celebrata missa sedeant omnes in choro, praeter aliquos conversos, qui sacerdotem et eos qui ad missam servierunt adjuvare debent. Quod eum expleverint, redeant et ipsi in chorum. Tunc, jubente abbate, prior sonet signum minimum Deinde eant omnes in capitulum duo et duo, sicut sunt priores, majores primo, postea infantes. Peracto capitulo, pulsata tabula, dicto ab abbate vel priore Benedicite, loquentur in claustro. Infantes capitulum suum teneant, et postea in refectorium pergant. Post sextam nullus in claustro loquatur, donec infantes de monasterio exeant, et minimus eorum alta voce Benedicite dicat, facto intervallo pulsata ad apparatum missae skilla, pulsato ad missam signo oratione facta dicatur ab infante litania, induantur qui celebraturi sunt missam, et servituri sunt ad missam. Quarta et sexta feria si post sextam et ante missam per claustrum processuri sunt, non pulsetur skilla ad apparatum missae, sed cum tempus processionis secretarius instare prospexerit, sonet unum de mediocribus signis; quo audito, statim silentium fiat in claustro. Discalceent se, manus abluant, in ecclesiam vadant, factaque oratione, et pulsatis duobus signis, dictis quae dici solent, processionem faciant sicut in eisdem diebus in Quadragesima, et in aestate, de qua posterius dicendum est; post missam pulsato signo agatur oratio; post orationem vadant in refectorium accipere mistum hebdomadarii coquinae, et mensae lector. Si vero alii sint qui pro utilitate ecclesiae majori missae non possint interesse, in potestate abbatis vel prioris 255 sit utrum et ipsi mistum accipere, et statutam hebdomadariis debeant quantitatem panis, et potus habere. Alii vero fratres interim in choro sedeant, et qui voluerint, legant. Servitoribus in chorum redeuntibus, pulsetur signum, cantetur nona. Cantata nona exeant, prior ad percutiendum cymbalum, hebdomadarii coquinae, et caeteri qui servituri sunt ad injuncta sibi officia.
 
 
-[0447B] {#pl.150.0447b}
+[447B] {#pl.150.447b}
 Kalendae Novembris, si die Dominica evenerint, festivitas omnium Sanctorum solemniter agatur; sequentibus vero privatis diebus responsoria dicantur Vidi Dominum, et lectiones longae ex prophetis. Si vero dies Kalendarum feria fecunda. aut tertia. aut quarta evenerit, praecedente Dominica inchoetur historia Vidi Dominum, sed tamen intervalla non nisi post Kalendas incipiant. Si vero quinta, vel sexta feria, vel Sabbato Kalendae exstiterint, sequente Dominica inchoetur historia, et lectiones ex prophetis; lectiones vero grandes, et intervalla mox post festivitatem inchoentur. Ab hac festivitate usque ad quintam feriam ante Pascha, nisi ubi duodecim lectiones, aut octava fuerint, canantur, privatis diebus, post orationes ante officia nocturna, triginta psalmi ab Ad Dominum cum tribularer, usque Omnis spiritus laudet Dominum. Primi decem pro defunctis sine Gloria; sequentes decem pro congregatione bini cum una Gloria, extremi decem pro familiaribus et benefactoribus; et hi bini cum una Gloria, singuli cum precibus, et collectis suis. Et post nocturna et familiares psalmos, Officium mortuorum, et matutinae laudes de omnibus Sanctis et Verba mea, si tricenarium habent. Post haec descendentes e dormitorio sedeant in choro; infantes cum luminaribus in capitulo diligenter a magistris custodiantur, canentes quod necessarium erit, aut si nimis profunda nocte surrexerint, pausent jacentes ad sedilia sua. Isto intervallo debet prior cum absconsa accensa (caeca laterna) per chorum ire ac videre quam regulariter sedeant; deinde per altaria, et membra monasterii, ne forte aliquis ibi dormiat. Si vero aliquem orantem invenerit, silenter pertranseat. Quod si aliquem dormientem repererit, evigilato in chorum, signo facto, reverti praecipiat. Deinde debet per claustrum et in capitulum ire, ac videre qualiter se habeant magistri et infantes, et per loca alia ubi necessarium esse perspexerit. Cum tempus fuerit, pulsato signo, venientibus pueris, facta oratione, canantur matutinae laudes, commemoratio Sanctorum. Prima cum psalmis familiaribus, et precibus, et collectis suis cum septem psalmis, et litania. Post haec ita omnia agenda sunt, ut supra dictum est in mense Octobri. Secretario autem sollicite providendum est, ut tali hora matutinas laudes faciat incipere, quatenus omnia luce clarescente finiantur. Si autem dubietate aliqua deluditur, et aliquid noctis post litaniam fuerit, sicut supra in primo intervallo ita se habeant fratres, videlicet ut praeter sanguine minutos nullus revertat ad stratum. Clarescente vero die, exeant in claustrum sedere. Ad completorium hymnus Christe qui lux es, et dies.
 
 ### SECTIO II.-- Ab Adventu ad Septuagesimam.
 
 
-[0448B] {#pl.150.0448b}
+[448B] {#pl.150.448b}
 SECTIO II.-- Ab Adventu ad Septuagesimam.
 Dominica ante Adventum Domini canatur historia de sancta Trinitate, hymnus Primo dierum, psalmi, Domine, in virtute, et reliqui. In tertio nocturno pronuntietur Evangelium: Cum sublevasset, et idem legatur a sacerdote revestito cum collecta Excita, Domine. Ad laudes psalmi Dominus regnavit. Antiphonae de Trinitate, et similiter super horas usque ad Vesperas, cum capitulis, et versibus, et collectis, ad Benedictus antiphona, et collecta de Trinitate. Post collectam dicatur antiphona ex Evangelio Cum sublevasset, cum Gloria Patri, versus Dominus regnavit, collecta Excita, Domine, sermo in capitulo, et matutinalis missa de Dominica, major de sancta Trinitate. Si festivitas duodecim lectionum evenerit, non mutetur ipsa duodecim lectionum festivitas.
 
 
-[0448C] {#pl.150.0448c}
+[448C] {#pl.150.448c}
 Sabbato praecedente Dominicam de Adventu Domini, dimittatur ad vesperas oratio de cruce, usque ad octavas Epiphaniae. Si festivitas sancti Andreae in hac die evenerit, agantur pleniter vesperae de apostolo. Finitis vesperis incipiatur antiphona Ecce nomen Domini cum Gloria Patri. Dicta antiphona sequatur versus et collecta de adventu Domini. In crastino ad invitatorium, duo fratres in albis, in sede episcopali in cappis. Et ubicunque ordo monachorum qui hic describitur, ad invitatorium, et ad Benedictus, et ad Magnificat praecipitur esse in albis. In sede episcopali institutum est esse in cappis. Lectiones de Isaia propheta usque ad nativitatem Domini. In matutinis laudibus psalmi Miserere mei, Deus, et reliqui. Ad Benedictus sacerdos in alba incenset altaria. Ad 256 Primam capitulum, Domine, miserere nostri, omnibus Dominicis et festis diebus ad Nativitatem Domini. Gloria in excelsis Deo minime dicatur, ad majorem missam diaconus et subdiaconus casulis sint induti. Dominicis et aliis festis, quibus duodecim lectiones faciunt, adipem comedant. Si festivitas sancti Andreae in hac die evenerit, praecedente Sabbato sicut in Vigilia jejunetur, et missa de Vigilia dicatur: commemoratio ad vesperas, et in crastino ad matutinas laudes, et missa matutinalis de apostolo agatur. Festivitas vero in crastinum differatur. Ad vesperas ipsius diei capitulum, et caetera quae sequuntur de apostolo dicantur; dehinc commemoratio de Adventu; privatis diebus preces Oremus pro omni gradu Ecclesiae. Feria quarta, sexta, et Sabbato Quatuor Temporum pronuntientur Evangelia ipsorum dierum. Vigilia Thomae apostoli, si dies Dominicus non fuerit, radantur fratres, et sic balneentur qui volunt balneari, ut duobus diebus ante Dominicam Nativitatis sint omnes balneati. Si necesse sit, ipso apostolicae festivitatis die balneari possunt. Ipsa autem balnea hoc ordine disponantur: praecedente die debet abbas, aut qui ordinem tenet, providere unum seniorem religiosum atque prudentem, cui praecipiat curam habere de ipsis, qui commoneat fratres qua hora ire debeant, et videre quam ordinate ibi se contineant. Qui senior illuc pergens videat qualiter sint praeparata et quales famuli ibi sint deputati, scilicet non infantes, nec juvenes, sed aetate provectiores. Quod si aliquid incongruum viderit indicet camerario, et ille statim emendet. Reversusque senior in claustrum commoneat fratres quod opus esse cognoverit. Sed hoc caveat ne adolescentes et novitii simul eant, sed cum senioribus. Illi vero fratres quos commonuerit, postquam rasi fuerint accipientes vestimenta, quae mutare debent, pergant ad locum in quo balnea praeparantur, ibique exuentes vestimenta sua sic ordinate, (ut in dormitorio facere consueverunt,) intrent unusquisque ubi ei fuit demonstratum, et, deposito velo quod ante eos pendet, sedeat cum silentio. Si quid vero ei necessarium fuerit, modeste signo aliquo petat, famulus velo elevato deferat illi celeriter quod petit, et statim revertatur. Postquam satis ablutus fuerit, non delectetur ibi diutius demorari. Surgens vero calceatus atque vestitus, sicut in dormitorio consuevit, ablutis manibus revertatur in claustrum. Adolescentes qui sunt in custodia, cum custodibus suis eant, et revertantur. A prima usque ad completorium omnibus horis possint ire fratres ad balnea, sed nullus praesumat ire absque licentia fratris cui hoc commissum est.
 
 
-[0449C] {#pl.150.0449c}
+[449C] {#pl.150.449c}
 Si vigilia Dominicae Nativitatis in Dominica die evenerit, duo fratres invitatorium de Dominica in Albis dicant, primum et secundum nocturnum de ipsa Dominica fiant, tertium et matutinae laudes de vigilia. Post primam collectam commemoratio de Dominica; missa matutinalis de Dominica, major de vigilia. Alia vero die, sicut privatis diebus, signa pulsentur et triginta psalmi dicantur. Invitatorium duo canant, sed non in albis. Evangelium pronuntietur. Capitulum ad nocturnum, et oratio et versus de vigilia. Caetera sicut retroactis diebus, scilicet officium mortuorum, matutinae de omnibus sanctis, infantes in dormitorium vadant, et in capitulum revertantur. Ad laudes sicut aliis diebus, pulsetur unum signum, factaque oratione supra formas pulsentur omnia signa; quibus cessantibus incipiant matutinas laudes. Psalmi Dominus regnavit et reliqui. Primam antiphonam heblomadarius incipiat. Capitulum, Paulus servus Christi Jesu. Sacerdos indutus alba incenset altaria. Preces Ego dixi, Domine. Psalmum unum Miserere mei, Deus. Commemoratio sanctorum, prima, psalmi, litania; dicta tertia et missa matutinali, signum capituli diutius solito est pulsandum, ut cunctis occupationibus praetermissis ad initium capituli omnes conveniant, ut cum Christi Domini nostri Nativitas pronuntiatur prosternant se cuncti in terram, lector etiam ante analogium, pariter orantes, usque dum qui ordinem tenet, oratione facta, erigat se. Pronuntietur Evangelium, et ex eo sermo agatur. Post sextam, facto intervallo pulsetur signum. conveniant fratres in ecclesiam, orationem communiter faciant, litania minime dicatur, induantur missam celebraturi, sacerdos honorifice, levita dalmatica, duo subdiaconi tunicis, unus ad prophetiam, et alter ad Epistolam, duo albis ad responsorium, cantor hebdomadarius cappa ad chorum, tres conversi unus ad thuribulum, duo ad candelabra, pulsetur classicum ad canonem supra formas, prosternantur tabulae refectorii coopertae.
 
 
-[0450B] {#pl.150.0450b}
+[450B] {#pl.150.450b}
 In nocte Dominicae Nativitatis omnia signa primum pulsentur, ad invitatorium quatuor fratres in cappis. In unoquoque nocturno ad tertiam lectionem duo sacerdotes cappis induti duo thuribula circum ferant 257, primo duobus altaribus, majori et matutinali, dehinc fratribus in choro sedentibus. In tertio nocturno pronuntientur haec Evangelia: Liber generationis, Exiit edictum, Pastores, In principio. Quibus expletis cum responsoriis suis incipiat dominus abbas Te Deum laudamus. Quo dicto, legit Evangelium Liber generationis. Dicta oratione, incipiat cantor antiphonam O beata infantia. Quam canentes eant ad altare Sanctae Mariae, et ibi dictis matutinis de omnibus Sanctis, vadant in dormitorium. Deinde pulsetur unum de majoribus signis, sicut pulsari solet skilla in duodecim lectionibus post capitulum, ante matutinalem missam. Tunc fratres qui ad missam induendi sunt vadant ad locum constitutum, ubi sit optimus ignis a famulis camerarii praeparatus, baccilia 2 quoque, et manutergia, et aqua calida ad abluendas manus. Hac sola vice, antequam lavent, pectunt capita sua; alio enim tempore prius lavant, postea pectinant. Post haec pergant in ecclesiam, et facta oratione induant se ad celebrandam missam. Sacerdos honorifice, levita dalmatica, duo subdiaconi tunicis, unus ad prophetiam, et alter ad Epistolam, ad responsorium, et alleluia, quot cantor praeceperit, et hi in cappis, tres conversi, tres cantores in choro, ante quo duo candelabra cum cereis accensis, infantes omnes. Pulsetur classicum 3 , et post inchoetur missa. Gloria in excelsis Deo, et sequentia canantur. Celebrata missa, exeant sacerdos et qui ad missam servierunt et qui in choro albis, vel cappis induti fuerunt. Quibus devestitis, et pulsatis omnibus signis, cantent matutinas 4 (decretas Lanfranci) laudes. His ita expletis, factaque commemoratione de sancta Anastasia, et dictis familiaribus psalmis, revertantur ad strata. Apparente autem luce pulsetur, ut supra, unum de majoribus signis. Quo audito, expedite surgentes omnes, et abluti manus et facies, qui ad missam induendi sunt veniant in oratorium, factaque oratione induantur, sicut ad priorem missam. Ad quam missam, antequam incipiatur, pulsetur classicum. Expleta autem missa, vadant in dormitorium calceare se; postea solito more loti, et pexi, faciant in oratorio orationes tres solitas; dicta tertia, omnes induti cappis faciant processionem. Ad quam tertiam dicatur antiphona Hodie intacta virgo. Cum autem venitur ad locum ubi dicitur ipsum adoremus, ab omnibus flexis ad terram genibus supplicetur, et hoc servetur quotiescunque praedicta antiphona in monasterio cantatur.
 
 
-[0451B] {#pl.150.0451b}
+[451B] {#pl.150.451b}
 Tres sequentes festivitates, id est beati Stephani, Joannis apostoli, sanctorum Innocentium, uno eodem modo celebrentur. Ecclesia his tribus diebus, sicut in die Dominicae Nativitatis, ornata permaneat. Pulsentur signa, accendantur luminaria, agantur caetera omnia, sicut in aliis duplicibus et secundae dignitatis festivitatibus, de quibus posterius dicendum est. Ad vesperas super psalmos imponant antiphonas de ipsis festivitatibus, quibus et quas cantor praeceperit. Transactis primis diebus, de ipsis festivitatibus nulla commemoratio fiat, nisi in extremis ipsarum festivitatum diebus; tunc tantum tres lectiones fiant. Per totam hebdomadam missa matutinalis, Puer natus; major, in quinta die, Dominus dixit; in crastino, introitus Puer natus, et quod sequitur de Lux fulgebit. Hi duo dies agantur, sicut in privatis duodecim lectionibus, nisi quod tres lectiones fiant. Pronuntientur vicissim in eis Evangelia Dominicae Nativitatis. Festivitas sancti Sylvestri agatur sicut privata festivitas duodecim lectionum. Tertium nocturnum, et laudes de Dominica Nativitate; officium Dum medium silentium, ante Epiphaniam, dicatur. Circumcisio Domini celebretur, sicut una de tribus superioribus festivitatibus, excepto quod aula monasterii non ornatur, quae quinta Dominicae Nativitatis die disparari debet.
 
 
-[0451D] {#pl.150.0451d}
+[451D] {#pl.150.451d}
 In crastino post Circumcisionem Domini, incipiant legere Epistolas S. Pauli. Post nocturna agant officia Mortuorum, postea pulsetur signum, cantent matutinas laudes, et matutinas de omnibus Sanctis. Postea revertantur ad lectos. Hoc modo agatur usque ad octavas Epiphaniae, nisi fuerit festivitas duodecim lectionum.
 In vigilia Epiphaniae non jejunetur; officium ad missam Lux fulgebit; ad vesperas super psalmos, una antiphona, Stella ista. In crastino ad invitatorium tres in cappis. Processio non agatur ipsa die, nisi dies Dominica sit. Tunc enim fit in albis ante tertiam per claustrum, sacerdote eunte per officinas, sicut mos est Dominicis diebus. Ad vesperas dicantur antiphonae, et psalmi usque ad capitulum, sicut in die Nativitatis. Ultima octavarum die agatur totum servitium noctis de ipsis octavis, commemoratio tantum de sancto Hilario, et missa matutinalis vesperae usque ad capitulum, sicut die Epiphaniae.
 
 
-[0452A] {#pl.150.0452a}
+[452A] {#pl.150.452a}
 Post octavam diem Epiphaniae, inchoentur responsoria de psalmis. Psalmodia vero, et caetera omnia agantur nocte ac die, 258 sicut ante Nativitatem.
 Vigilia Purificationis sanctae Mariae dicantur ad vesperas antiphonae O admirabile, et reliquae; psalmi de ipsa feria, capitulum Ecce ego mitto angelum. In crastino, cantica Populus qui ambulabat. Ad tertiam sint omnino albis induti; dicta tertia ponatur ante altare tapetum, ubi supra ponantur candelae, quas benedicat sacerdos, aqua benedicta aspergat, et incenset, alba et stola indutus. Postea custos dividat eas, singulis singulas tribuens. Cum autem coeperint accendi, cantor incipiat antiphonam Lumen ad revelationem! Qua dicta et cum versibus cantici Nunc dimittis, quantum cantor satis esse perspexerit, repetita, exeant ad processionem, cantore incipiente autiphonam. Ave, gratia, et alias, si necesse fuerit, per majores monasterii portas introeant, ante Crucifixum stationem faciant; finito cantu quem incoeperant, cantore statim incipiente antiphonam Cum inducerent, canentes chorum intrent, pulsentur signa, et missam celebrent. Post refectionem in claustro sedeant, donec servitores de refectorio exeant. Qui cum exierint, et monasterium ingressi fuerint, pulsentur duo majora signa et canatur nona. Qua cantata exeat prior, et sonet cymbalum, et postea vadant in refectorium. Hanc consuetudinem habeant usque ad Dominicam Psalmarum, exceptis jejuniorum diebus. Hoc die inchoandus est psalmus Ad Dominum, cum tribularer, qui pro Vigilia Mortuorum dicendus est usque ad Kalendas Novembris. Ad vesperas antiphonam Tecum principium, psalmum Dixit Dominus, antiphonam Redemptionem, psalmum Confitebor, antiphonam Exortum est, psalmum Beatus vir, antiphonam De fructu, psalmum Memento. Privatis diebus post vesperas agant Vigiliam Mortuorum, nisi in crastino sit festivitas duodecim lectionum. Post nocturna usque ad quintam feriam ante Pascha, privatis diebus, dicant solitos duos psalmos, cum precibus et collecta; postea Exsultabunt Domino. Dehinc matutinas de omnibus Sanctis, reliqua omnia sicut ante Nativitatem Domini.
 
 ### SECTIO III.-- A Septuagesima ad Dominicam Passiones.
 
 
-[0452D] {#pl.150.0452d}
+[452D] {#pl.150.452d}
 SECTIO III.-- A Septuagesima ad Dominicam Passiones.
 Dominica prima Septuagesimae alleluia ex toto dimittatur; loco alleluia per singulas horas laus tibi, Domine, Rex aeternae gloriae, usque ad paschalis vigiliae vesperas dicatur. Historia In principio fecit Deus canatur; quinque libri Moysis, et Josue, et Judicum, et Ruth, ad legendum ponantur Dominicis diebus et caeteris duodecim lectionibus usque ad Pascha. Capitulum ad primam Domine, miserere nostri; dicatur Gloria in excelsis Deo, et Ite missa est usque ad paschale Sabbatum minime dicatur; dalmatica, et tunica ad missam usque ad coenam Domini minime induantur; loco earum casulis ministri vestiantur. Ipso die adipem comedant; deinceps usque ad Pascha abstineant.
 
 
-[0453A] {#pl.150.0453a}
+[453A] {#pl.150.453a}
 Feria quarta in Capite jejunii, capitula Convertemini ad me, et caetera quae sequuntur. Post sextam revertantur in claustrum locuturi, cum tempus fuerit pulsetur unum de mediocribus signis, quo pulsato statim silentium fiat in claustro. Discalceent se, et pergant abluere manus, et sic vadant in ecclesiam sine ulla mora, faciantque orationem unam communiter; qua facta pulsentur duo signa, inchoante infante Exsurge, Domine; psalmus Deus, auribus nostris. His expletis, dicat sacerdos Ostende nobis, Domine. Sequatur Kyrie, eleison. Pater noster, et ne nos; psalmus Deus misereatur nostri; capitulum Et veniant super nos, collecta pro peccatis Exaudi, quaesumus, Domine, supplicum preces. Post haec, benedicat sacerdos cineres, stolam tantum habens, et sparsa desuper aqua benedicta mittat cineres super capita fratrum dicendo: Memento quia cinis es, et in cinerem reverteris. Interim cantetur antiphona Immutemus cum versibus psalmi Deus misereatur nostri, uno aut pluribus, si opus fuerit. Hoc facto exeant ad processionem, cantantes has antiphonas Exaudi nos, Domine; Juxta vestibulum. Quae duae antiphonae, id est, Exaudi nos et Juxta vestibulum, ad omnes processiones Quadragesimae, quae quarta et sexta feria fiunt, eodem ordine cantentur. Percantatis antiphonis, incipiant duo infantes litaniam. Hoc ordine agatur processio sexta feria, quae sequitur Caput jejunii, et quarta, et sexta feria per totam Quadragesimam, usque ad quartam feriam ante paschalem festivitatem, nisi festivitas duodecim lectionum in ipsis feriis evenerit. Notandum quia, si in capite jejunii festivitas duodecim lectionum evenerit, non celebratur ipsa die, sed differtur in crastinum.
 
 
-[0453D] {#pl.150.0453d}
+[453D] {#pl.150.453d}
 Dominica prima Quadragesimae, invitatorium, duo in albis; post completorium suspendatur cortina inter chorum et altare. Feria secunda ante tertiam, debent esse coopertae crux, coronae, capsae, textus qui imagines deforis habent. Priusquam 259 fratres intrent capitulum, custos librorum debet habere congregatos libros in capitulo super tapetum extensum, praeter eos qui praeterito anno ad legendum dati sunt; illos enim intrantes capitulum ferre debent, quisque suum in manu sua. De qua re praemoniti esse debent a praedicto librorum custode in capitulo praecedentis diei; legatur sententia regulae sancti Benedicti de observantia Quadragesimae. Facto igitur ex eo sermone, praedictus librorum custos legat Breve, qualiter praeterito anno fratres habuerunt libros. Cum vero audierit unusquisque nomen suum pronuntiari, reddat librum qui ad legendum sibi alio anno fuerat commendatus. Et qui cognoverit se non perlegisse librum quem recepit, prostratus culpam dicat, et indulgentiam petat. Iterum praedictus librorum custos unicuique fratri alium librum tribuat ad legendum; distributis per ordinem libris, praefatus librorum custos in eodem capitulo imbreviet nomina librorum, et eos recipientium. Si hac die festivitas duodecim lectionum evenerit, legantur duae lectiones in capitulo, una de Evangelio, et altera de observantia quadragesimae; altera legatur statim post alteram; lecta posteriore lectione tunc primum dicat lector, Tu autem, Domine. Ipsa die incipiant preces. Oremus pro omni gradu Ecclesiae, psalmos prostratos, id est, septem poenitentiales, et septem primos graduum, binos quidem, unum hinc, et alterum inde per singulas horas usque ad vesperas; ad vesperas vero quatuor cum capitulis, et collectis pro peccatis, adjungentes in fine, et ad beneficia recolenda, quibus nos instaurare dignatus, tribue venire gaudentes. Hac die incipiant portare absconsam ad secundam tantum lectionem. Tribus diebus, id est, secunda feria, quarta, et sexta usque ad Pascha nec pulsetur tabula post capitulum, nec loquantur in claustro. Quarta et sexta feria post sextam antequam de choro exeant dicant Deus, auribus nostris. In his duabus feriis post nonam sedeant in claustro, factoque parvo intervallo, pulset secretarius unum de mediocribus signis; tunc discalceent se omnes et lavent manus, veniantque in chorum, et facta oratione inchoet infans antiphonam Exsurge, Domine, adjuva nos. Pulsentur duo signa, dicat sacerdos Ostende nobis, Domine, subsequantur Kyrie eleison, Pater noster. Psalmus, quarta feria, Deus misereatur nostri; sexta feria, Deus, in adjutorium meum. Item sacerdos. Et veniat super nos; oratio pro peccatis. Postea inchoet cantor antiphonam, et cant ad processionem. Litania ut supra. Ad hanc processionem nullus vadat calceatus, nisi sacerdos et levita. Si quis pro aliqua infirmitate nudis pedibus ire nequiverit, de processione remaneat. Redeuntes de processione nullus praesumat se calceare sine licentia. Expleta missa, et facta oratione ad vesperas lavent pedes et manus, et dicant vesperas.
 
 
-[0454D] {#pl.150.0454d}
+[454D] {#pl.150.454d}
 Si festivitatem celebrari in quadragesima contigerit, praecedenti die dum canitur Agnus Dei, ad majorem missam colligatur cortina et auferantur de choro formae, quae auferri solent in duodecim lectionibus. Missa finita agatur oratio vespertina sicut Sabbato. Post collectam de festivitate dicatur antiphona de feria, cum Gloria Patri; psalmi prostrati minime dicantur. Post vesperas de omnibus Sanctis canantur vesperae Mortuorum; vigilia mortuorum minime agatur; in die festivitatis post matutina de omnibus Sanctis dicantur matutina mortuorum. Postea revertantur ad lectos. Post primam, dictis consuetis psalmis familiaribus, cum capitulis, et collectis suis, dicantur septem psalmi cum litania. Per singulas horas usque ad vesperas, a prima incipientes, dicant psalmum inclina Domine, pro his quos prostrati dicturi erant. Post capitulum sedeant in claustro cum silentio, usque dum pulsetur signum ad tertium; infantes quoque post capitulum suum, descendentes de dormitorio, hoc intervallo in schola sua sedeant et legant. Totam diem solemniter agant, utraeque missae ad majus altare celebrentur. Ad missam jejunii nec litania praemittatur, nec ad canonem supra formas curventur. Ad vesperas, nisi in crastino sit festivitas duodecim lectionum, inter signa dicant Deus auribus nostris, post collectam festivitatis collectam de feria, cum Gloria Patri; post vesperas de omnibus Sanctis, vesperas pro defunctis. Vigilia mortuorum ipsa die minime agatur. Post completorium cortina extendatur, et formae in chorum referantur.
 
 ### SECTIO IV.-- Tempore Passionis Dominicae.
 
 
-[0455B] {#pl.150.0455b}
+[455B] {#pl.150.455b}
 SECTIO IV.-- Tempore Passionis Dominicae.
 Sabbato ad vesperas ante Passionem Domini dimittatur oratio de cruce, nec ad responsoria, nec ad invitatoria, nec ad missas dicatur Gloria, usque ad Pascha, nisi missa familiaris sit in conventu, vel extra conventum, et nisi festivitatem alicujus sancti hoc tempore celebrari contingat. Quae si evenerit, et ad responsoria, et ad missam dicatur Gloria Patri, sicut alio 260 tempore. Hoc tempore legatur Jeremias usque ad Pascha.
 Dominica in Palmis ad invitatorium, duo in albis. Evangelium pronuntietur Cum appropinquasset; de quo et lectio, et sermo in capitulo. In quo capitulo ordinet abbas, vel prior, processionem et quid quisque portare debeat, et qualiter ordinate eant ac redeant fratres. Sacerdotes ad privatas missas unam tantum collectam dicant, Evangelium Cum appropinquasset, Passionem nullus legat, nisi fratres qui in formis cantant; missa matutinalis cum una collecta. Post matutinalem missam benedicatur aqua, ad quam sint omnes albis induti. Fiat processio per claustrum, ut mos est, omnibus Dominicis diebus; Intrantibus ecclesiam pulsentur signa, et finito responsorio, et dictis quae dici solent Dominicis diebus, cantatur tertia. Cantata tertia legatur Evangelium Turba multa. Postea accedens abbas, aut sacerdos, benedicat palmas, et flores et frondes ante majus altare supra tapetum posita, aqua benedicta aspergat, et incenset. Accedentes secretarii distribuant ea, palmas abbati, et prioribus, et personis honestioribus, flores et frondes caeteris. Interim cantore incipiente, cantatur antiphona Pueri Hebraeorum, et alia, Pueri Hebraeorum. His ita expletis proficiscatur processio, cantore incipiente quae ad hanc processionem cantari oportet. Qua de choro exeunte, pulsentur omnia signa. Praecedant famuli cum vexillis, sequatur conversus [ j. novitius], ferens situlam cum aqua benedicta, alii duo portantes duas cruces; item duo cum duobus candelabris accensis desuper cereis, alii duo ferentes duo thuribula igne et thure referta. Quod thus in thuribulo debet ponere, vel abbas si in choro est, conversis thuribulis, et arculam 5 cum thure deferentibus; vel ipse cantor, si abbas, deest. Ipse enim distribuit quae portanda sunt, et processionem ordinat. Hos sequantur duo subdiaconi portantes duos textus Evangeliorum. Post quos laici monachi, deinde infantes cum magistris. Post quos caeteri fratres praecedentes abbatem qui ultimus procedit, duo et duo, sicut sunt priores.
 
 
-[0456A] {#pl.150.0456a}
+[456A] {#pl.150.456a}
 Haec sunt quae ad hanc processionem cantanda sunt, vel omnia, vel quantum permiserit spatium loci quo ituri sunt: Ante sex dies; Cum appropinquaret, Prima autem azymorum, Dominus Jesus, Cogitaverunt, Cum audisset populus, omnes collaudant. Cum autem perventum fuerit ad ipsum locum, fiat statio a toto conventu. Cantore autem incipiente antiphonam Occurrunt turbae, exeant duo sacerdotes albis induti, qui portent feretrum, quod parum ante diem ab eisdem sacerdotibus illuc debet esse delatum, in quo et corpus Christi esse debet reconditum. Ad quod feretrum praecedant statim qui vexilla portant et cruces et caetera quae superius dicta sunt. Et stantibus iis qui feretrum portant, stabunt et ipsi a dextera et a sinistra ipsius feretri, ordinate sicut venerunt. Pueri vero accedentes stabunt, versis vultibus ad ipsos reliquos, cum magistris suis et quibusdam cantoribus qui auxilio eis esse possunt. Majores vero versi erunt ad invicem, eo modo quo in choro stare solent. Sic autem ordinetur haec statio, ut modicum intervallum sit inter pueros et majorem conventum. Finita antiphona occurrunt turbae, incipiant pueri et qui cum eis sunt antiphonam Hosanna filio David flectentes genua et in principio, et in fine antiphonae, quia in utroque Hosanna dicitur. Quam antiphonam chorus repetat, et similiter genua flectat. Deinde a pueris cantetur antiphona cum angelis, in fine tantum antiphonae genua flectentibus. Quae antiphona a conventu repetatur et similiter venia accipiatur.
 
 
-[0456C] {#pl.150.0456c}
+[456C] {#pl.150.456c}
 Taliter his peractis, abbate vel cantore incipiente antiphonam Ave, rex noster, transeant portitores feretri per medium stationis, praecedentibus his qui vexilla portant, et caeteris superius dictis portioribus, servato ab omnibus ordine in redeundo quem habuerunt in eundo. Quibus transeuntibus flectent genua, non simul omnes, sed singuli hinc et inde, sicut feretrum transibit ante eos. Percantata hac antiphona, cantent et alia, si spatium loci plura poposcerit. Cum venerint ad portas civitatis stationem faciant, separatis ab invicem, prout locus patietur, utrisque lateribus, feretrum vero ante introitum portarum sic ponatur super mensam pallio coopertam ut praedicti portitores, ex utroque latere stantes, habeant ad feretrum in medio eorum positum versas facies suas. Locus vero super introitum portarum honeste debet esse paratus et cortinis, [aulaeis seu tapetibus] et dorsalibus.
 
 
-[0457A] {#pl.150.0457a}
+[457A] {#pl.150.457a}
 Taliter ordinata statione, canant pueri de loco apto, et qui praecepto cantoris cum eis erunt, Gloria laus, et similiter chorus respondeat. Pueri, Israel es tu Rex, et chorus, Cui puerile decus; item pueri, Plebs Hebraea tibi, et chorus, Cui puerile; item pueri, Coetus in excelsis, et chorus, Gloria laus. His dictis inchoet cantor responsorium Ingrediente Domine; et, ingrediente civitatem processione, duo majora signa 261 pulsentur, donec caetera signa, processione intrante in chorum, pulsentur ad missam. Sic ordinata processio, veniens usque ante portas monasterii, faciat stationem, servantibus pueris ordinem suum inter utrumque chorum. Deponatur iterum feretrum super mensam pallio coopertam. Cantor vero sic antea incoeptum habeat responsorium Collegerunt pontifices ut tunc prope cantatum sit; quo cantato tres aut quatuor fratres, induti cappis quas secretarius ibi paratas habeat, canant versum Unus autem ex ipsis, stantes inter chorum et reliquias. Quo finito, cum regressu intrent ecclesiam, cantore inchoante antiphonam Principes, et aliam Appropinquabat. Et ingressi ecclesiam faciant stationem per omnia similem ante Crucifixum prius detectum. Atque ibi a tribus vel quatuor fratribus cantetur in cappis responsorium Circumdederunt. Quo cantato incipiat abbas responsorium Synagogae, et intrent chorum sonantibus ad missam signis, missam celebrent, palmas et frondes in manibus habeant, easque post oblationem panis et vini, incipiente diacono, cuncti per ordinem offerant.
 
 
-[0457C] {#pl.150.0457c}
+[457C] {#pl.150.457c}
 Tabulae refectorii coopertae sint. Post mensam meridiana hora in lectis suis quiescant. Appropinquante hora nona, pulset secretarius signum minus modice; tunc surgant omnes, et lavent manus et facies, et pectant se, et pergant in ecclesiam sedeantque in choro. Cum infantes loti fuerint et ad tersoria ire coeperint, pulsante majus signum secretario, surgant omnes de sedilibus suis, et, ingressis chorum infantibus, faciant prius orationem, postea cantent nonam. Qua cantata pulsato cymbalo a priore pergant omnes in refectorium. Talis ordo de meridiana servetur tota aestate, exceptis jejuniorum diebus, usque ad Kalendas Octobris.
 
 
-[0457D] {#pl.150.0457d}
+[457D] {#pl.150.457d}
 Feria tertia radendi sunt fratres, in claustro simul ipsa die; et in crastino debent esset balnea praeparata. Quae quo ordine fiant, et quomodo illuc fratres ire et qualiter ibi se habere debeant, superius dictum est, cum sermo esset de balneis ante Christi Nativitatem praeparandis.
 Feria quarta non agatur processio; caetera agantur more solito usque ad vesperas. Ante vesperas non dicantur psalmi Deus, auribus nostris, pulsentur signa sicut in festis diebus, responsorium Circumdederunt me. Hebdomadarius canat preces Ego dixi, Domine, psalmus ad preces solummodo Miserere mei, Deus, psalmi prostrati non dicantur. Post vesperas de omnibus Sanctis, dicantur vesperae pro Defunctis; officium Mortuorum, quod post mensam dici solet non dicatur; hymnus ad completorium Te, lucis ante terminum, qui similiter dicendus est omnibus diebus usque ad Kalendas Novembris. Post completorium cortina deponatur.
 
 
-[0458A] {#pl.150.0458a}
+[458A] {#pl.150.458a}
 Feria quinta tot candelae accendantur ante Laetare, quot antiphonas et quot responsoria cantari oportet. Finitis tribus orationibus sedentes psallant singuli silenter quindecim psalmos, absque Gloria Patri, cum capitulis et collectis consuetis. Ad Pater noster prosternant se super formas, et abbate signum faciente surgant. Inter psallendum et ante nocturnam pulsentur signa sicut in duodecim lectionibus. Pulsatis omnibus signis inchoet hebdomadarius antiphonam Zelus domus tuae. Cum incipiunt psalmum, petant veniam super formas, et ad matutinas laudes similiter. Per singulas antiphonas et singula responsoria exstinguantur singulae candelae; lectiones sine Jube, domne, vel tu autem legantur. Primae tres de lamentationibus Jeremiae sine cantu et alphabetis praescriptis; in secundo nocturno, de expositione psalmi Exaudi, Deus, orationem meam, cum deprecor; in tertio de Epistola Pauli Convenientibus vobis; antiphonae omnes et versiculi absque finis melodia. In matutinis laudibus, cum incipiunt psalmum Laudate Dominum de coelis, vadant magistri inter infantes, qui et versi sint ad priores, sicut et ipsi infantes; juvenes vero, qui in custodia sunt, mistim sint in ordine seniorum. Candelae exstinguantur in toto monasterio, praeter unam, quae in choro ardent; quae et ipsa, cantore incipiente antiphonam Traditor autem, exstinguatur. Finita antiphona curventur super formas sub silentio dicentes Kyrie eleison, Pater noster, preces Ego dixi, Domine, psalmum Miserere mei, Deus, solum sine Gloria Patri, collectam Respice, quaesumus, Domine; signoque facto ab abbate vel priore surgentes inclinent, sicut solent, ante et retro, et stet unusquisque in loco suo usquequo magister infantum laternas accensas in chorum deferat, et ipsis infantibus tribuat; secretarius quoque accendat lumen ante altare, unde juvenes laternas suas accendant. His ita peractis, revertantur omnes ad lectos suos.
 
 
-[0458C] {#pl.150.0458c}
+[458C] {#pl.150.458c}
 Lucescente die, ita ut pueri et juvenes sine laternis possint exire, pulsetur a secretario parvulum signum modice. Statim surgentes fratres calceent se nocturnalibus suis, et sic veniant in chorum, curvantes se super formas in ordine suo, quousque 262 infantes veniant. Qui dum venerint, peracta oratione, factoque signo ab abbate, surgentes statim incipient hymnum Jam lucis orto sidere, absque Deo Patri sit gloria. Et inchoata antiphona, dicantur regulares psalmi, et Quicunque vult sine Gloria Patri. Finita antiphona, curvati super formas, dicat unusquisque apud se in silentio Kyrie eleison, Pater noster, Credo in Deum, preces usque ad confessionem, factoque signo ab abbate, dicatur confessio. Deinde silenter quae sequuntur dicant: Converte nos, et caetera; Miserere mei Deus, sine Gloria, collectam Domine Deus, qui ad principium. Post haec dicantur in alto septem psalmi absque Gloria, cum solita litania; deinde sedeant in claustro usque tertiam. Cum tempus tertiae fuerit, sonet secretarius minimum signum, sicut aliis diebus. Tunc pergant fratres se calceare, et caetera, sicut aliis diebus fieri solet, pulsato ad tertiam signo, factis tribus orationibus solitis. Pulsato alio signo inchoet infans statim hymnum Dei fide qua vivimus; sed non dicatur ultimus versus Gloria tibi, Trinitas. Et pronuntiata antiphona dicantur psalmi regulares a beato Benedicto instituti sine Gloria; dictis psalmis, et percantata antiphona, curvati supra formas dicant in silentio Kyrie eleison, et caetera quae sequuntur. Collecta Respice, quaesumus, Domine. Post haec pulsetur solitum signum ad capitulum, lectio sine Jube, domne, versus in silentio dicatur, legatur sententia de regula sancti Benedicti sine Tu autem, factoque ex ea sermone, correctis quae corrigi oportet, dicantur consuetudines quae agendae sunt ab ipso capitulo usque ad crastinum capitulum; dehinc ordinentur quae ad servitium totius diei ordinanda sunt. Quibus ordinatis surgant canentes alte Verba mea si defunctum, aut Breve pro defuncto habeant. In silentio autem dicant Pater noster, A porta inferi, Absolve, Domine. Pulsata tabula loquantur in claustro.
 
 
-[0459B] {#pl.150.0459b}
+[459B] {#pl.150.459b}
 Cum tempus fuerit pulsetur signum ad sextam, et facta oratione pulsatoque alio signo, inchoet infans hymnum et caetera, sicut fecerunt ad tertiam; dehinc pulsato signo loquantur iterum in claustro. Tunc secretarius pulset parum signum minimum, sicut in duodecim lectionibus ante matutinalem missam. Celebretur tunc ab hebdomadario minoris missae missa pauperibus qui mandato interesse debent, ducente eos fratre eleemosinario, cooperantibus caeteris fratribus quibus injunctum fuerit. Expleta missa, communicet sacerdos ipsos pauperes de oblatis non consecratis, signo tantum sanctae crucis, in nomine Domini super eos facto; dehinc ducantur ad reficiendum.
 
 
-[0459C] {#pl.150.0459c}
+[459C] {#pl.150.459c}
 His actis, pulsato signo ad nonam, facta oratione pulsatoque alio signo, canatur nona, ut tertia et sexta. Qua cantata, induantur infantes et qui missam sunt celebraturi, sacerdos videlicet, vel abbas honorifice, diaconus dalmatica, Subdiaconus tunica, duo ad responsorium, tres conversi 6 ad candelabra, et thuribulum. Interim auferantur formae de choro quae auferri solent; pulsentur signa sicut in festis diebus. Cantor hebdomadarius chorum teneat in cappa, missa festive celebretur, Gloria in excelsis Deo minime dicatur, nisi episcopus missam celebret et chrisma faciat; nunc etiam in fine missae Ite missa est dicitur. Tot hostiae ponantur ad sacrandum quot sufficere possint ipso die et in crastino ad communicandum. Quatuor his diebus nullus a communione se subtrahat, nisi subtrahendi rationabilis causa existat 7 . Celebrata fere missa reportentur in chorum formae; pulsetur tabula ad vesperas. Expleta missa fiat oratio vespertina supra formas. Interea sacerdos praecedente processione cum ad altare venit, vadat ad locum constitutum decentissime praeparatum, ibique reponat corpus Domini, incensato ipso loco, et ante repositionem, et post repositionem. Ante quem locum lumen continue ardeat. Quo completo, vadant in refectorium accipere mistum. Ingressi autem refectorium faciant ante, et retro ante sedilia sua, et considentes sumant mistum de pane tantum et potu, quem super justitias suas a refectorariis in scyphis positum invenirint.
 
 
-[0460A] {#pl.150.0460a}
+[460A] {#pl.150.460a}
 Dum haec aguntur, cellerarius et eleemosynarius, et caeteri quibus injunctum fuerit, introducant pauperes in claustrum, et faciant eos ordinate sedere, alterum juxta alterum. Qui pauperes, priusquam claustrum introeant, pedes suos abluere debent aqua calida, a camerariis ministrata. Omnia vero in locis convenientibus debent esse praeparata, quae ad mandatum opus sunt necessaria, scilicet aqua calida a camerariis, in vasis idoneis parata; alia quoque vasa, ac tersoria ad pedes, manutergia ad manus, a cellerario scyphi et potus, et si quae sunt hujusmodi. Praesto sint ad serviendum famuli camerarii, et aliorum ministrorum qui ad hoc sunt idonei. Qui prius, per eos quibus jussum fuerit, bene debent esse instructi qualiter eos servire oporteat. His ita ordinatis, cum visum fuerit abbati, surgat. Reliqui 263 quoque fratres surgentes ante et retro inclinent. Egressi refectorium infantes divertant cum magistris suis in scolam suam, ibique stent misti magistris suis ante pauperes suos, reliqui quoque fratres surgentes veniant ante pauperes suos, et stent ordinate ante eos, sicut sunt priores, singuli ante singulos; abbas vero duos habeat. Tunc prior jussu abbatis percutiat tabulam tribus ictibus, et inclinantes se flexis ad terram genibus adorent Christum in pauperibus. Abbas vel cantor incipiat antiphonam Dominus Jesus, et alias quae conveniunt. Singuli singulis abluant pedes, tergant et osculentur ore et oculis. Ablutis cunctorum pedibus pauperum, duo ex fratribus quibus jussum fuerit ministrent abbati, unus aquam, et alter manutergium, famuli autem reliquis fratribus. Postea accipiens abbas baccilia et manutergium a fratribus qui ei servierunt, reliqui fratres a famulis, serviant et ipsi pauperibus; a quibus subsequentes fratres accipientes ministrent abbati, et reliqui fratribus scyphos cum potu. Tum prior percutiat tabulam tribus ictibus, et dicatur ab omnibus moderata voce Benedicite, et data benedictione tribuant potum pauperibus osculantes eorum manus, et receptis scyphis dent singuli singulis pauperibus duos denarios, aut quot abbas praeceperit, iterum osculantes eorum manus. Ipsos denarios dare debet fratribus cellerarius aut camerarius, secundum quod abbati visum fuerit. Fratres qui eo anno defuncti sunt, suos pauperes ad hoc mandatum habere debent; similiter et familiares illi, pro quibus unus in hoc mandato pauperes debere poni abbas decreverit. Quibus pauperibus supradicto modo serviant fratres quibus injunctum fuerit, alter nullus praesumat. Quandiu ad hoc mandatum cantant, id est, dum pauperum pedes ac manus lavantur, sedere possunt qui volunt, eo tamen modo quo sedetur in choro, uno scilicet sedente inter duos stantes. Dum autem propinatur potus, sedere possunt omnes quicunque volunt, alter juxta alterum, non observato illo standi vel sedendi ordine. Inter haec secretarius observare debet congrua intervalla quibus tabulam ad vesperas pulsare debeat. Semel videlicet lotis pedibus, et semel lotis manibus, propinato omnibus potu, reversis singulis in loca sua, prior ter percutiat tabulam. Tunc abbas vel sacerdos mediocri voce dicat capitulum Ostende nobis, Domine, misericordiam tuam. Fratres omnes flexis ad terram genibus respondeant Et salutare tuum da nobis, dehinc inclinati super genua tantum dicant Kyrie eleison, Pater noster; abbas vel sacerdos dicet mediocri voce Et ne nos. Suscepimus, Deus, misericordiam tuam. In medio templi tui. Tu mandasti mandata tua custodiri nimis. Domine, exaudi orationem meam. Et clamor meus ad te veniat. Dominus vobiscum. Oremus. Adesto, Domine Jesu Christe, officio nostrae servitutis, et, quia tu pedes lavare dignatus es tuis discipulis, ne despicias opera manuum tuarum, quae nobis retinenda mandasti; sed sicut his exteriora abluuntur inquinamenta corporum, sic a te omnia nostra interiora laventur peccata. Quod ipse praestare digneris, qui cum, etc. Ad cujus finem omnes respondentes Amen, et inclinantes se ante et retro, vadant ad ecclesiam mediocri voce canentes psalmum Miserere mei, Deus. Interim secretarius et aliqui fratres secum percutiant tabulas gradatim, eoque modo atque ordine quo signa pulsari solent in festivis diebus.
 
 
-[0461C] {#pl.150.0461c}
+[461C] {#pl.150.461c}
 Dicto psalmo, et fratribus in ordine suo in choro stantibus, statim puer incipiat antiphonam Calicem salutaris. Ad cujus inchoationem petitur venia ab omnibus supra formas, dicto psalmo Magnificat, et repetita antiphona sine finis melodia; curvati supra formas, dicant in silentio Kyrie eleison, Pater noster, preces Ego dixi, Domine, psalmum Miserere mei, Deus, collecta Respice, quaesumus. Si aliquis, de foris veniens, benedictionem petierit, omnibus horis accipiat ipso die quo venerit. His tribus diebus tabulae refectorii coopertae sint. Ad cymbalum et super tabulam abbatis ponantur tabulae cum malleolis. Versus et benedictiones in refectorio, et Miserere mei, Deus, post mensam humili voce dicantur; lector sine petita benedictione legat, et sine Tu autem, Domine, terminet. Interim dum fratres in refectorio sunt, secretarii discooperiant omnia altaria, et parent duo analogia, unum quod in capitulo est, et alterum in monasterio, quod ante collationem in refectorium deportetur. Postquam fratres a mensa surrexerint, et de monasterio ac dormitorio solito more redierint, lavent sibi pedes, ut Sabbato fieri solet; praeparentur cuncta quae ad mandatum sunt necessaria. Refectis servitoribus et pedibus ablutis, pulsetur tabula, et ad bibendum in refectorium vadant.
 
 
-[0462A] {#pl.150.0462a}
+[462A] {#pl.150.462a}
 Post haec egressis fratribus de refectorio, prior claustri, jubente abbate, percutiat tabulam ad mandatum. Introgressis in capitulum fratribus, priore claustri sedente in loco abbatis, praecingant se linteis 264 abbas et prior, et inchoante priore claustri antiphonam Dominus Jesus, veniant in capitulum, abbas ad dexteram et prior ad sinistram, sequentibus eos fratribus qui ad servitium corum ipsa die in capitulo fuerint ordinati, et utrique flexis genibus lavent pedes fratrum, et tergant et osculentur. Camerarii praesto esse debent, qui madefactis tersoriis alia ministrent, quoties opus fuerit; lotis omnium qui in capitulo sunt pedibus, sedeant foris ante capitulum prior et praedicti servitores cum eo. Quorum pedes praecinctus tersorio abbas flexis genibus abluat, et tergat et osculetur, servientibus sibi fratribus ad hoc obsequium deputatis. Post haec redeat abbas in sedem suam; ad quem prior, praecinctus tersorio, veniens cum fratribus sibi deputatis, lavet pedes ejus, et tergat et osculetur, et ablutis manibus suis statim deferat sibi aquam ad abluendas manus, uno corum qui sibi servierunt tenente manutergium. Deinde redeunte priore claustri in locum abbatis, exeat abbas, et accipientes ipse et prior baccilia cum aqua, et manutergia, duo fratres qui de coquina ipsa septimana serviunt, qui inter caeteros adjutores ad hujus mandati obsequium ordinari debent, serviant omnibus ad abluendas manus, sicut servierunt ad abluendos pedes. His expletis exeat abbas, et prior et servitores eorum, et ante capitulum praebeat eis abbas aquam ad abluendas manus, tenente manutergium uno eorum fratrum qui ad hec obsequium ei deputati sunt.
 
 
-[0462C] {#pl.150.0462c}
+[462C] {#pl.150.462c}
 Quo peracto, praecedens abbas et caeteri, sequentes eum, introeant capitulum, et faciant ante et retro, sicut solet fieri die Sabbati ab eis qui mandatum fecerunt. Postea pergat abbas ad sedem suam, surgente conventu donec sedeat, reliqui similiter ad loca sua. Cessante autem cantu, et secretario percutiente tabulam ad collationem, qui petita licentia ad eam percutiendam perrexit, hora congrua ingrediatur diaconus capitulum, qui post manuum suarum ablutionem ad se praeparandum ivit, alba, et stola et dalmatica indutus, textum Evangelii portans, praecedentibus tribus conversis portantibus candelabra, et thuribulum igne et thure refertum. Ipse enim diaconus antequam exeat de monasterio ponere debet thus in ipso thuribulo. Quibus ingredientibus capitulum, totus conventus assurget stans donec unus versus de Evangelio perlectus est.
 
 
-[0462D] {#pl.150.0462d}
+[462D] {#pl.150.462d}
 Cum autem esse tempus perspexerit, innuat abbas priori ut vadat percutere tabulam. Et cum audierit prior a diacono Surgite, eamus hinc, percutiat tabulam, sicut solet percuti cymbalum. Quod dum fit, surgant omnes, ac, praecedente diacono cum textu et conversis cum candelabris et thuribulo, sequatur conventus in refectorium, sicut fit in Sabbato ad charitatem. Ibi secretarius habeat analogium de ecclesia paratum, impositoque desuper textu, iterum mittat diaconus thus in thuribulum, et incenset analogium et textum. Et sedente majore priore in loco abbatis, ad ejus nutum incipiat diaconus lectionem ab eo loco ubi dimiserat. Et percutiente refectorario tabulam uno ictu, abbas, et fratres qui ad pedes lavandos ipsius adjutores exstiterant, vadant ad locum ubi potus charitatis paratus est, ferentes vitreas phialas, aut scyphos fratrum in manibus suis. Et accepto vino in praedictis vasis, tacente lectore, praecedant ad gradum, sicut mos est. Refectorarius vero, ex quo accepto potu incipiunt ire paulatim, percutiat tabulam suam quousque ad gradum perveniant; quo cum pervenerint, ter aut quater festinantius percutiat et cesset. Tunc omnibus humili voce dicentibus Benedicite, sacerdos hebdomadarius surgat, et eadem voce benedictionem faciat. Benedictione facta, porrigat abbas priori potum et reliquis, sicut sunt priores, osculans eorum manus, ministrantibus ei fratribus qui cum ipso potum ad gradum detulerunt; ministrato potu majoribus, et infantibus, post majores accedat abbas ad diaconum, qui collationem legit, et exspectato fine incoepti versus praebeat ei potum, dehinc tribus illis qui de candelabris et thuribulo serviunt, servitoribus abbatis candelabra et thuribulum interim tenentibus. Qui et scyphos a diacono et ab eis recipientes, portent ad tabulam abbatis, et super eam ponant. His actis, praedicti servitores abbatis, qui cum eo potum ad gradum detulerunt, ante ipsum gradum simul veniant, et ante et retro faciant, et postea sessum vadant; quibus abbas similiter potum ferat osculans eorum manus, ministrantibus illi fratribus illis qui ei ad lavandos pedes prioris et ipsorum servitorum ministraverunt.
 
 
-[0463C] {#pl.150.0463c}
+[463C] {#pl.150.463c}
 Hoc facto, abbas ad sedem suam vadat, et ante eam ante et retro faciat, assurgente sibi conventu donec sedeat; prior vero surgens porrigat illi potum osculans ejus manum; lecto sermone quantum abbati visum fuerit, innuente eo diaconus lectionem absque Tu autem, Domine, finiat, et clauso libro, ante et retro faciat, et postea dalmaticam et stolam et manipulum 265 supra analogium ponat. Conversi vero candelabra et thuribulum super mensam abbatis ferant, et ante ipsam mensam ante et retro faciant. Post haec et diaconus et conversi, ad ipsam mensam sedentes, bibant, diaconus juxta abbatem, conversi juxta diaconum, sicut sunt priores. Abbas vero lecto sermone statim percutiat uno ictu tabulam, et postea tot vicibus quot vicibus skillam percuti consuetudo est Sabbato ad charitatem post mandatum. Interim duo secretarii surgant, et analogium et dalmaticam, cum textu, et stola, et manipulo, ad monasterium ferant. Post haec abbas surgat, et humili voce dicat. Adjutorium nostrum in nomine Domini, et eadem voce conventus respondeat, Qui fecit coelum et terram: deinde praecedente diacono cum conversis candelabra et thuribulum portantibus, sequatur conventus ad monasterium, secretario percutiente tabulam ad completorium, et, facta confessione, dicant completorium, bini aut terni sub silentio. Post completorium tres orationes solito more faciant, prior tabulam percutiat tribus ictibus post orationes infantum, sicut skillam pulsare solet. Notandum est autem, in hujus diei obsequio, quia si abbas sufficere valet, omnium fratrum pedes solus in hac die lavare debet, testante enim beato Benedicto, vices Christi agit in monasterio, et maxime in hoc ministerio.
 
 
-[0464A] {#pl.150.0464a}
+[464A] {#pl.150.464a}
 Feria sexta ante nocturna pulsetur tabula in claustro, et ante cellarium, et ante domum infirmorum, ad excitandos dormientes. Post orationes solitas, sicut in quinta feria, quindecim psalmi dicantur, candelae exstinguantur, lectiones in primo nocturno et secundo legantur, unde lectae sunt in quinta feria. In tertio nocturno de Epistola ad Hebraeos Fratres, festinemus ingredi, et caetera omnia usque ad primam, sicut in quinta feria. Ad primam pulsata tabula surgentes nudis pedibus vadant ad monasterium, et sic maneant omnes, donec impleatur diei officium, nisi jussu abbatis calceentur pro nimia asperitate frigoris. Quod si evenerit, officio tantum intererunt nudis pedibus.
 
 
-[0464C] {#pl.150.0464c}
+[464C] {#pl.150.464c}
 Primam et omnes horas diei, praeter vesperas, usque ad vesperas Sabbati dicant sicut in quinta feria, excepto quod in quinta feria in alto cantantur hymni, intonantur psalmi, cantantur antiphonae; in his vero diebus duobus haec omnia in silentio et in directum dicuntur; dicta prima, septem psalmos et litaniam in alto dicant. Postea sedeant omnes in claustro, et inchoante abbate, dicant psalterium ex integro; quo completo vadant ad confessionem qui voluerint, usque ad horam officii.
 Appropinquante hora tertia, pulsata tabula, sicut solent, pergant in dormitorium. Dehinc abluti et pectinati, pulsata tabula vadant ad monasterium, et factis solitis orationibus dicant tertiam. Post tertiam pulsata tabula pergant in capitulum; in quo versus in silentio dicatur, et sententia, sicut in quinta feria, de regula legatur. Post sermonem narrentur et ordinentur quae agenda sunt usque ad crastinum capitulum. Exeuntes de capitulo, sedeant in claustro non loquentes, sed cantantes aut legentes.
 
 
-[0464D] {#pl.150.0464d}
+[464D] {#pl.150.464d}
 Dicta nona, induantur sacerdos et levita, et reliqui qui ad officium sunt servituri. Procedant ad altare sacerdos et levita soli, sacerdos in casula, diaconus in stola; nullaque praemissa supplicatione dicat sacerdos Oremus, diaconus Flectamus genua, et ad alteram collectam similiter. Altare sit coopertum desuper uno tantum linteamine. Singulos tractus duo in albis canant. Passio absque Dominus vobiscum legatur; ad quam nec candelabrum, nec thuribulum, et, cum perventum fuerit ad locum ubi dicitur Partiti sunt vestimenta mea sibi, sint duo de indutis juxta altare, hinc et inde trahentes ad se duos pannos qui ante officium super altare missi fuerant, linteo tamen remanente subtus missale; lecta passione dicantur orationes solemnes, sicut in missali continentur. Pro cunctis ordinibus flectantur genua, nisi pro Judaeis.
 
 
-[0465A] {#pl.150.0465a}
+[465A] {#pl.150.465a}
 His expletis deposita casula et stolis, revertantur sacerdos et levita in chorum in albis. Tunc duo sacerdotes quibus cantor jusserit, induti albis, accedant ad crucem, quae debet esse praeparata et cooperta ad altare matutinale, quam accipientes ferunt eam paulatim progredientes, et cantantes versus Popule meus, duo Levitae, in albis stantes ante gradus, ante altare majus respondeant Agios o Theos; chorus autem dicat Sanctus Deus, sacerdotes Quia eduxi vos, Levitae Agios, chorus Sanctus, sacerdotes Quid ultra, Levitae Agios, chorus Sanctus. Tunc sacerdotes, crucem ferentes, veniant ante altare, et cum finierint Sanctus, statim discooperientes eam incipiant ambo antiphonam Ecce lignum; et tunc demum omnes flectant genua. Repetatur antiphona cum versibus psalmi Beati immaculati, quantum cantori visum fuerit. Dehinc canantur alia ad hoc servitium pertinentia, quantum opus fuerit. Tapetia sint extensa 266 ante altare, super quae prosternantur primum domus abbas, et induti; interim in locum eorum qui tenent crucem succedentibus aliis, deinde caeteri, sicut est ordo eorum. Et non prolixe adorantes taceant, sed breviter et pure orantes: postea unusquisque osculetur pedes crucifixi, et post revertatur in chorum. Quod si convenerint aliqui vel clerici vel laici volentes adorare crucem, portetur eis crux in alium locum, ubi aptius adorent eam. Quae si per chorum transierit, flexis ad terram genibus adoretur a fratribus, non simul omnibus, sed sicut portabitur coram eis. Adorata ab omnibus cruce, portitores ejus elevantes eam incipiant antiphonam Super omnia ligna cedrorum, et sic vadant ad locum ubi eam collocare debent. Tunc omnes petant veniam flexis ad terram genibus.
 
 
-[0465C] {#pl.150.0465c}
+[465C] {#pl.150.465c}
 His ita gestis sacerdos resumpta casula cum stola, et diaconus stola, praecedentibus conversis cum candelabris et thuribulo, vadant ad locum ubi quinta feria corpus Domini fuit repositum; et posito incenso in thuribulo incenset illud, et sic tradat diacono ad reportandum. In eundo et redeundo conversos sequatur diaconus, sacerdos extremus veniat. Cum appropinquant altari, adorent omnes fratres corpus Domini flexis genibus; collocato super altare Christi corpore, facta in calice vini et aquae commistione, dicta a sacerdote cum diacono confessione, facta suppliciter a sacerdote ad altare oratione, incenset sacerdos corpus Christi et calicem; deinde dicat mediocri voce Oremus; Praeceptis salutaribus moniti, et caetera usque Et ne nos inducas in tentationem, et chorus respondeat, Sed libera nos a malo. Dehinc sacerdos in silentio Libera nos, quaesumus, Domine, et caetera usque In unitate Spiritus sancti, Deus. Et post moderata voce Per omnia saecula saeculorum. Et respondente choro Amen, nihil amplius dicat; missaque in calicem, sicut solet, particula Dominici corporis, communicet se et fratres omnes, sine osculo pacis. Communicatis omnibus pulsetur tabula et fiat oratio vespertina. Qua completa, exeant in claustrum, et lavent pedes de aqua calida, et calceent se diurnalibus suis. Postea pulsatis tabulis redeuntes in chorum dicant vesperas in silentio, eisdem sicut in quinta feria psalmis, antiphonis, precibus, collectis; nisi quod pro psalmo Voce mea, qui dictus est quinta feria, hac die dicitur psalmus Benedictus Dominus Deus meus.
 
 
-[0466B] {#pl.150.0466b}
+[466B] {#pl.150.466b}
 Dictis vesperis et pulsata tabula, eant in refectorium, ubi reficiantur pane tantum et aqua, et herbis crudis. Cibi fratrum coquantur in coquina, sicut caeteris diebus, et inde portentur ad eleemosynam. Solitus quoque potus detur pauperibus. Reficiente conventu, secretarii adjunctis sibi sacerdotibus, quot necessarii fuerint et quibus jussum fuerit, remaneant in ecclesia, ad abluenda altaria omnia, quae prius lavanda sunt aqua, deinde vino. Refectis servitoribus, postquam de monasterio et dormitorio in claustrum redierint, pulsata tabula, fratres eant in refectorium propter servandum ordinem, quasi ad bibendum, et bibant aquam qui voluerint, alium potum minime. Illis exeuntibus de refectorio et in claustro residentibus, facto congruo intervallo, pulsetur tabula, et vadant omnes ad collationem. A qua jubente abbate, percussa a priore tabula, surgentes pergant in refectorium ad charitatem bibendam.
 
 
-[0466C] {#pl.150.0466c}
+[466C] {#pl.150.466c}
 Sabbato sancto percutiatur tabula ante nocturna, sicut in sexta feria, et caetera similiter fiant usque ad primam. In tertio nocturno legatur de Epistola Pauli apostoli Christus assistens pontifex futurorum. Ad primam surgant in nocturnalibus suis; primam, et septem psalmos, et litaniam et caeteras horas usque ad vesperas dicant, sicut in sexta feria. In capitulo legatur sententia de regula sancti Benedicti, et disponantur quae agenda sunt usque ad paschale capitulum. Ante capitulum, et post capitulum debent secretarii monasterium et omnia altaria ornare, cereos ubicunque esse debent collocare, cereum ad benedicendum in loco suo stabilire. In quo a cantore scribi debet quotus annus ille sit ab Incarnatione Domini, et crux designari infixis in quinque locis quinque granis incensi.
 
 
-[0466D] {#pl.150.0466d}
+[466D] {#pl.150.466d}
 Post nonam induantur qui officium sunt celebraturi, et ad officium specialiter servituri, et infantes omnes, sacerdos alba et stola, caeteri albis induti, in chorum redeant; dehinc procedant ad sacrandum ignem, canentes psalmum quinquagesimum. Primus omnium secretarius qui hastam portat, in qua sacratum ignem reportet; dehinc portitor aquae benedictae; post hos, qui portant crucem et thuribulum; deinde sacerdos qui ignem sacraturus est; post quem infantes, dehinc reliqui induti; post quos alii fratres, sicut procedunt Dominicis diebus. Sacrato igne, projiciat sacerdos aquam benedictam super eum, et postea ex carbonibus ipsius ignis impleatur thuribulum, quo impleto, imponat sacerdos thus, et incenset ignem. Tunc accendatur 267 cereus, quem portare in hasta debet secretarius. Accendatur et candela in laterna, ut si forte in eundo exstinguatur cereus, ex ea accendatur; hanc laternam portare debet unus de magistris puerorum.
 
 
-[0467A] {#pl.150.0467a}
+[467A] {#pl.150.467a}
 Ad hanc processionem candelabra non portantur; eumdem ordinem servent in redeundo quem habuerunt in eundo. Revertentes dicant hos psalmos: Deus, in nomine tuo; Miserere mei, Deus, miserere mei; Deus misereatur nostri; Deus, in adjutorium. In sede episcopali canatur a duobus pueris hymnus Inventor rutili. Ignis sanctificatus, qui in claustro remansit, a famulis cellerarii colligatur, et ex hoc igne omnes foci in omnibus officinis prius exstincti iterum accendantur. Plurima monachorum coenobia faciunt hanc ad sanctificandum ignem processionem, in quinta etiam et sexta feria, secretario praeferente cereum in hasta vel virga in quinta feria, priore in sexta, abbate in Sabbato.
 
 
-[0467B] {#pl.150.0467b}
+[467B] {#pl.150.467b}
 Processione in chorum reversa sine candelabris et thuribulo, sacerdos indutus casula procedat ad altare; diaconus vero stola et dalmatica indutus veniat ante abbatem, et petat ab eo benedictionem; dehinc vadat ad cereum et benedicat eum, nec ante benedictionem, nec post benedictionem ante et retro faciens, unus autem ex conversis, cum tempus fuerit, indicante cantore, deferat abbati ignitis carbonibus plenum thuribulum; in quo thure injecto accedat ad diaconum, et juxta eum sit, ut, cum tempus fuerit, accipiat diaconus ab eo thuribulum, et incenset cereum. Secretarius vero sit paratus, ut cum dictum fuerit Rutilans ignis accendit, statim accendat cereum.
 
 
-[0467C] {#pl.150.0467c}
+[467C] {#pl.150.467c}
 Benedictione peracta, diaconus, deposita dalmatica et stola, ad suum locum in chorum revertatur. Cereus vero non exstinguatur usque in crastinum post vesperas, lectiones statim inchoentur. Sacerdos absque cantu dicat orationes ad altare, sicut sunt per ordinem; ultima oratione dicta cantor, et alter frater quem voluerit, induti cappis incipiant in choro litaniam ternam, hoc modo: cantores Kyrie eleison, dexter chorus similiter respondeat Kyrie eleison, deinde sinister, et caetera eodem modo, usque ad finem litaniae; ternos sanctos de unoquoque ordine dicant. Ad singula sanctorum nomina uterque chorus inclinet, cantores ad nullum. Incoepta litania fratres accedant ad formas, sicut in duodecim lectionibus, ad tertiam sacerdos revertatur in secretariam, et deposita casula et stola redeat in chorum. Cum dixerint cantores Omnes sancti, orate pro nobis, exeant de choro sacerdos, levita, subdiaconus, tres conversi, et induat se sacerdos casula, levita dalmatica, subdiaconus tunica.
 
 
-[0468A] {#pl.150.0468a}
+[468A] {#pl.150.468a}
 Finita litania, pronuntient cantores tribus vicibus alta voce Accendite, et tunc primum accendantur candelabra et caetera luminaria quae ante altare et circa altare sunt, et cantores incipiant festivum Kyrie eleison; et sacerdos, cum processione solita, ad altare procedat, et signa tunc pulsari incipiant, nec desinant, usque ad finem Kyrie eleison. Et tunc primum det cantor cappas his qui Alleluia et tractum cantutari sunt. Finito Kyrie eleison, incipiat sacerdos Gloria in excelsis Deo. Quando legetur Evangelium, non teneantur candelabra, sed solum thuribulum. In hac consuetudine concordant omnes fere principales monachorum Ecclesiae quae nostro tempore majoris auctoritatis sunt, sicut et in eo quod offerenda, et Agnus Dei, et Communio ad hanc missam non dicuntur, licet caetera festive dicantur. In quibusdam quoque non improbandae auctoritatis coenobiis, nec ante sacerdotem ad altare procedentem hac die candelabra portantur.
 
 
-[0468B] {#pl.150.0468b}
+[468B] {#pl.150.468b}
 Celebrata fere missa, sacerdote incipiente Per Dominum nostrum, incipiant pulsari duae skillae ad vesperas, ut mos est in maximis festivitatibus. Responsio Deo gratias ad Ite missa est, fiat oratio vespertina; qua facta vadant infantes in refectorium, si aliqui adeo parvi sunt ut usque post vesperas exspectare non possint. Interim pulsentur majora signa duo et duo; ad extremum, pulsatis omnibus signis, canantur vesperae, ut decet, solemniter. Hebdomadarius cantor incipiat Alleluia ex aliqua antiphona ex qua cantor praeceperit. Psalmi Confiteantur, capitulum Si consurrexistis, responsorium Angelus Domini locutus est, hymnus ad coenam agni providi, versus Resurrexit Dominus. Ad Magnificat, Vespere autem Sabbati. Collecta, Deus qui hanc sacratissimam noctem. Post vesperas, procedant ad crucifixum.
 
 ### SECTIO V.-- De Tempore sancto Paschatis.
 
 
-[0468C] {#pl.150.0468c}
+[468C] {#pl.150.468c}
 SECTIO V.-- De Tempore sancto Paschatis.
 Die sancto Paschae ante vigilias matutinas pulsentur omnia signa; dehinc duo et duo, sicut mos est. Ad invitatorium quatuor in cappis, psalmi a beato Benedicto instituti, id est, Domine in virtute 268 tua, et caeteri. Ad lectiones circumferantur thuribula, sicut in die Dominicae Nativitatis institutum est. Totum denique officium more monachorum agatur Processio ad crucifixum post matutinas laudes, et post vesperas, per totam septimanam vadat. Missa matutinalis hac die cum una collecta, processio in cappis. Ad vesperas psalmi regulares, id est Dixit Dominus, et reliqui qui diebus Dominicis dici solent. Super psalmos, antiphonae quae ad matutinas laudes dictae sunt.
 
 
-[0468D] {#pl.150.0468d}
+[468D] {#pl.150.468d}
 Tribus sequentibus diebus ante vigilias pulsentur signa, duo et duo; ad invitatorium tres in cappis; psalmi feriales dicantur, sex sub una antiphona, et sex sub alia; duo et duo primum, et secundum responsoriorum; tertium tres, laudes sub una antiphona. Ad thuribula duo sacerdotes cappis induti ad laudes et ad vesperas. Missa matutinalis cum una collecta, ad majorem omnes sint cappis induti. Ad vesperas per totam hebdomadam sub una antiphona dicantur psalmi qui in die Paschae ad vesperas dicti sunt.
 
 
-[0469A] {#pl.150.0469a}
+[469A] {#pl.150.469a}
 Tribus sequentibus diebus, ad invitatorium duo in froccis, ad nocturna psalmi feriales, tres lectiones de pronuntiato Evangelio, major missa et caetera omnia, sicut in duodecim lectionibus. In hac hebdomada non loquantur in claustro. Missa matutinalis Resurrexi; omnes horae cum antiphonis canantur. Sabbato tantum ad vesperas psalmi cum Alleluia dicantur.
 Octava die ad invitatorium tres in cappis. Ad lectiones legantur Paschales sermones; in tertio nocturno pronuntietur Evangelium Cum esset sero, missa matutinalis Quasi modo geniti. Processio in albis. Major missa Resurrexi, ad quam sint omnes cappis induti.
 
 
-[0469B] {#pl.150.0469b}
+[469B] {#pl.150.469b}
 Feria secunda ponatur ad legendum liber Actuum apostolorum usque ad sequentem Dominicam; ad utrumque nocturnum, et ad omnes horas Alleluia dicatur usque ad Ascensionem Domini. Post capitulum pulsata tabula, loquantur in claustro. Post nonam, cum exierint de refectorio, pergant in capitulum, et supplicent ante, et retro, pulsetque prior tabulam tribus ictibus, dicatque ter Deus, in adjutorium meum intende, Domine, ad adjuvandum me festina; et conventus idem ter respondeat adjungentes Gloria Patri, Kyrie eleison, Christe eleison, Kyrie eleison, Pater noster; et prior Et ne nos, Adjutorium nostrum in nomine Domini, conventus Qui fecit coelum et terram, et a priore dicto Benedicite, post loquantur in claustro. Hic loquendi ordo teneatur usque ad Idus Septembris privatis diebus, nisi jejunium fuerit.
 
 
-[0469C] {#pl.150.0469c}
+[469C] {#pl.150.469c}
 Dominica prima post octavas Paschae legatur Apocalypsis, et canatur historia Dignus es, Domino, duabus septimanis. A Dominica tertia usque ad Ascensionem Domini legantur septem canonicae Epistolae, et canatur historia Si oblitus.
 Diebus Rogationum dictis matutinis pro defunctis, fratres ad lectos redeant, et qui volunt plus solito dormiant. His enim diebus meridianis horis non dormiunt nec aliquo sonitu, ut aliis diebus mos est, mane excitantur, sed cum tempus visum fuerit congruum, excitare debent infantes magistri eorum quam quietius possunt; quibus in claustro legentibus, surgant sine mora qui in lectis adhuc quiescunt. Post primam et familiares psalmos primae, et septem psalmos, et litaniam, dicatur missa de jejunio ad majus altare, post cujus primam orationem dicantur aliae, quae ad majorem missam quotidianis diebus dici solent, addita in fine alia, id est, Sanctorum tuorum intercessionibus. Omnes offerant ad pacem, solus prior, aut qui in loco prioris est vadat. Sententia de regula legatur in capitulo, et ordinetur processio. Post tertiam sumant mistum pueri, et infirmi qui jejunare non possunt. Cantata sexta vadant in dormitorium, sicut alio tempore, quando meridianis horis in lectis quiescere solent, et facto parvissimo intervallo pulsetur skilla, dehinc nudis pedibus de dormitorio descendant, manus abluant, ad ecclesiam vadant, orationem faciant. Qua facta incipiat infans antiphonam, Exsurge, Domine. Interim pulsentur duo signa. Cantata antiphona dicat sacerdos Ostende nobis, Domine, misericordiam tuam. Sequatur Kyrie eleison, Pater noster, Psalmus Deus misereatur nostri. In crastino Deus in adjutorium meum. Dehinc sacerdos Et veniat super nos, collectam pro peccatis. Postea sonantibus signis exeant processuri canentes, incipiente cantore, quae ad processionem pertinent, praecedant famuli cum vexillis. sequetur conversus cum aqua, post quem alius cum cruce. Dehinc subdiaconus, ferens textum, post quem fratres laici, dehinc infantes cum magistris, post quos cantores, extremis prioribus, et praecedentibus junioribus, sicut est ordo eorum. In eggressu monasterii sint famuli camerarii, habentes ibi baculos praeparatos quos tribuant fratribus ad se sustentandos.
 
 
-[0470B] {#pl.150.0470b}
+[470B] {#pl.150.470b}
 Cum pervenerint ad ecclesiam ad quam ituri sunt, incipiat cantor antiphonam, vel responsorium de sancto in cujus honorem 269 fundata est ipsa ecclesia. Intrantes fratres reddant baculos praedictis famulis, ab eisdem iterum recepturi exeuntes. Finito incoepto cantu, dicat statim sacerdos capitulum de sancto illo, et collectam cum Dominus vobiscum alta voce et solemniter, infans Benedicamus Domino, quo dicto, inclinantes se faciant orationem. A qua facto signo surgentes inclinent ante et retro. Dum haec fiunt sacerdos, et levita et caeteri qui circa altare servituri sunt, praeparare se debent ad celebrandam missam, secretarius quoque pallio et honestis pannis altare decenter parare; omnia enim quae ad hoc servitium sunt necessaria instantia secretarii illuc prius debent esse delata. Paratis omnibus, celebretur iterum missa de jejunio. Post primam orationem dicatur oratio de sancto illo cujus est ecclesia, nullaque amplius.
 
 
-[0470C] {#pl.150.0470c}
+[470C] {#pl.150.470c}
 Celebrata fere missa, duo fratres qui cappis induti debent dicere Agnus Dei, ad portas monasterii inclinantes se ante et retro, egrediantur, sumentes secum aliquos ex famulis, quibus jussum fuerit, et dicentes inter se litaniam quam conventus in reditu cantaturus est.
 
 
-[0470D] {#pl.150.0470d}
+[470D] {#pl.150.470d}
 Expleta missa accedant statim fratres, quibus jussum fuerit, et stantes in medio pronuntient litaniam. Interim sacerdos, et quia ad missam servierunt, expediant se, et sic revertantur in chorum. Post Sanctum Joannem et Omnis chorus prophetarum, pronuntient illum sanctum duabus vicibus in cujus nomen est ecclesia dedicata. Postea inclinantes se omnes ante et retro, regrediantur eo ordine quo venerunt. Cantores litaniae producant aut brevient ipsam litaniam secundum quantitatem itineris, qui in redeundo pergere debent post infantes, ante reliquum conventum cantorum.
 Cum autem processio rediens ante monasterii introitum venerit, statione facta litaniam finiant; qua finita cantores ejus in ordinem suum redeant, et praedicti duo cantores qui praecesserant, cappis induti nudis pedibus ante portas monasterii stantes dicant Agnus Dei, qui tollis peccata mundi, miserere nobis; chorus similiter respondeat. Cantores Suscipe deprecationem nostram, qui sedes ad dexteram Patris; Chorus Agnus Dei, sicut supra. Cantores Gloria Patri, et Filio, et Spiritui sancto, sicut erat in principio, et nunc et semper, et in saecula saeculorum. Amen. Interim praecedentibus qui vexillum portant et caetera quae superius dicta sunt, sequantur cantores et reliquus conventus. Dicto Gloria respondeat conventus Agnus Dei, ut supra. Conventu intrante monasterium pulsentur signa. Cantores Exaudi, Deus; conventus Orationem populi tui. Cunctis fratribus chorum ingressis, collocata cruce et reliquis quae portata sunt in locis suis, praedicti duo cantores in medio chori stantes pronuntient litaniam Sancte sanctorum Deus, miserere nobis, priores a parte altaris sint, reliqui post eos, sicut est ordo eorum. Expleta litania pulsetur signum ad nonam, factaque oratione nonae, vadant in claustrum lavare pedes; quibus lotis, revertentes in chorum, pulsato alio signo, canent nonam.
 
 
-[0471B] {#pl.150.0471b}
+[471B] {#pl.150.471b}
 Ad vesperas, secunda et tertia feria, pulsentur signa, sicut privatis diebus; inter signa dicantur psalmi Deus, auribus nostris; post vesperas de Omnibus Sanctis, dicantur vesperae Mortuorum; Vigilia Mortuorum his diebus non agatur, si processio extra claustrum perrexerit, alioquin agatur sicut solet.
 
 
-[0471C] {#pl.150.0471c}
+[471C] {#pl.150.471c}
 His tribus diebus ad nocturna, capitula et collectae de resurrectione, et ad vesperas secundae et tertiae feriae. Ad matutinas vero laudes, et ad tertiam, et ad sextam, et ad nonam capitulum et collectae de jejuniis. Si in his tribus diebus festivitas duodecim lectionum evenerit, totum servitium noctis et diei de ipsa festivitate agatur. Dicta tertia et pulsatis omnibus signis, missa ipsius festivitatis, sicut alio tempore, solemniter celebretur. Processio vadat, sicut aliis diebus, excepto quod calceati et sine baculis ibunt. Missa jejunii ad monasterium quo processerint celebretur. Si autem festivitas trium lectionum evenerit, commemoratio ipsius tantummodo fiat ad vesperas, et ad matutinas laudes et ad priorem missam de jejunio.
 
 ### SECTIO VI.-- Tempus Pentecostes.
 
 
-[0471D] {#pl.150.0471d}
+[471D] {#pl.150.471d}
 SECTIO VI.-- Tempus Pentecostes.
 Sabbato in vigilia Pentecostes surgentes a meridiana, abluti et pectinati, ad ecclesiam veniant, et oratione facta, induantur officium celebraturi, et ad officium servituri. Agatur officium festive sicut in Sabbato sancto; cantor, et alius frater quem voluerit, induti cappis pronuntient litaniam ternam, sicut in vigilia Paschae. Cum pronuntiatum fuerit Accendite, accendatur cereus benedictus, et reliqua luminaria, unus enim cereus solummodo ante illam horam debet esse accensus, ante altare. Cum incoeperint Kyrie eleison, pulsentur omnia signa. Sequatur 270 Gloria in excelsis Deo. Ad Evangelium teneantur candelabra et thuribulum. Post missam pulsatis duobus majoribus signis, faciant orationem. Nonae etiam duo cantores in cappis. In crastino et totis octavis agatur sicut in paschali solemnitate et octavis paschalis solemnitatis, nisi quod octava hujus festivitatis die, utraque missa est Spiritus Domini.
 
 
-[0472A] {#pl.150.0472a}
+[472A] {#pl.150.472a}
 Feria secunda, si nulla festivitas sit, dicatur missa Domine, in tua misericordia. Hac hebdomada inchoanda sunt jejunia quae regula praecipit, quarta, et sexta feria, usque ad Idus Septembris, nisi rationabilis causa existat cur abbas vel prior bis reficiendi licentiam tribuat. Post capitulum ipsis jejuniorum diebus sedeant in claustro loquentes. Secretarius vero non pulsabit minimum signum, sicut consuetudo est, post capitulum, ad apparatum missae. Post tertiam pergant infantes, et minuti sanguine, et infirmi quibus licentia data est accipere mistum. Post sextam agatur meridiana; a qua surgentes, nudis pedibus in claustrum veniant, afferentes sua calceamenta. Post haec abluti et pectinati veniant in ecclesiam, et facta oratione, pulsatisque duobus signis, inchoet infans Exsurge, Domine, et caetera, sicut longe superius dictum est. Hic ordo servandus est feria quarta et sexta, usque ad festivitatem Omnium Sanctorum, nisi sit vigilia, cujus missa solemniter celebretur; tunc enim processio ex toto dimittitur.
 
 
-[0472C] {#pl.150.0472c}
+[472C] {#pl.150.472c}
 Dominica prima post octavas Pentecostes canantur hymni ad nocturna, et ad matutinas laudes Nocte surgentes, Ecce jam noctis, qui canendi sunt Dominicis diebus, usque ad Dominicam primam mensis Octobris; ponantur ad legendum libri Regum et Paralipomenon usque ad Dominicam primam mensis Augusti; Historia Deus omnium.
 Dominica prima mensis Augusti ponant Salomonem, usque ad Dominicam primam mensis Septembris. Responsoria In principio.
 Dominica prima mensis Septembris ponant Job, Tobi, Judith, Hester, Esdram usque ad Dominicam primam mensis Octobris.
@@ -291,282 +290,282 @@ Ab Idibus Septembris, privatis diebus agantur continue jejunia quae regula praec
 ### SECTIO VII.-- Quinque festivitates praecipuae.
 
 
-[0472D] {#pl.150.0472d}
+[472D] {#pl.150.472d}
 SECTIO VII.-- Quinque festivitates praecipuae.
 Quinque sunt praecipuae festivitates, id est Natale Domini, Resurrectio ejus, Pentecostes, Assumptio sanctae Dei genitricis Mariae, festivitas loci. Servatis omnibus quae de Sabbato sancto dicta sunt, in harum festivitatum vigiliis ornetur totum monasterium, et omnia altaria, secundum facultatem loci, sicut honestius fieri potest.
 
 
-[0473A] {#pl.150.0473a}
+[473A] {#pl.150.473a}
 Mundentur officinae, et claustrum. Sedilia refectorii, capituli, claustri tegantur, bancalibus sternatur juncus.
 Ad missam jejunii induantur honeste qui eam sunt celebraturi, sacerdos honorifice: diaconus dalmatica, subdiaconus tunica; tres conversi, cantor hebdomadarius cappa; duo fratres ad responsoria. Ante missam pulsentur signa, sicut in festis diebus, litania minime dicatur; Kyrie eleison festivum canatur, una tantum collecta dicatur. Si festivitas in hac die evenerit, missa matutinalis de ea cantetur. Ad nonam duo majora signa pulsentur. Ad vesperas duo minima, dehinc gradatim duo et duo, ad extremum omnia. Inter signa, luminaria monasterii omnia accendantur. Ante singula altaria quae extra presbyterium sunt, singula luminaria ardeant. Antiphonas super psalmos, quibus cantor praeceperit, incipiant. Responsorium quatuor in cappis canant. Antiphona ad Magnificat ter dicatur; abbas et prior cappis induti incensent utraque presbyterii altaria, ante et desuper utrique simul, singuli singula latera. Parati sint duo alii sacerdotes hebdomadarii, scilicet majoris missae, et minoris, qui thuribula de eorum manibus accipiant, et hinc, et inde per altaria quae extra sunt circumferant; qui re vertentes in chorum abbati prius, priori postea ferant, post, eis qui responsorium cantaverunt, non ambo simul, sed unus hinc, et alter inde; dehinc duo conversi in albis, caeteris fratribus. Abbati de libro serviat qui thuribulum de ejus manu accepit.
 
 
-[0473C] {#pl.150.0473c}
+[473C] {#pl.150.473c}
 271 In iis vigiliis tabulae refectorii debent esse coopertae.
 In crastino ante nocturnas vigilias ad excitandos fratres pulsentur omnia signa; dehinc gradatim duo et duo, ad extremum omnia. Ad invitatorium quatuor in cappis. Terna responsoria in tribus nocturnis, duo et duo; quartum, quatuor; octavum, quinque; duodecimum, sex canant. In tribus nocturnis dum legitur tertia lectio duo sacerdotes, cappis induti, incensent altaria, majus et minus; dehinc ferant abbati, et priori, et caeteris fratribus per ordinem; octavum, et duodecimum responsorium post Gloriam a capite repetantur; pronuntiato Evangelio altare discooperiatur, et omnia luminaria accendantur. Ad Te Deum laudamus duo majora signa pulsentur; lecto Evangelio, collecta dicta, pulsatis omnibus signis, inchoet sacerdos matutinas laudes. Dehinc in vestiarium rursus casulam et stolam deponat, et sic in alba cum manipulo in chorum redeat; incoepto hymno exeat, manipulum deponat, cappam induat, et cum alio fratre similiter cappa induto, sicut ad hesternas vesperas, cum thuribulis per altaria vadat, duobus conversis cum eis indutis in albis. Si abbas Evangelium legerit, post Evangelium indutus cappa in chorum revertatur. Antiphona ad Benedictus ter dicatur.
 
 
-[0474A] {#pl.150.0474a}
+[474A] {#pl.150.474a}
 Ad primam, duo majora signa pulsentur. Tres cerei ante altare accendantur, similiter ad tertiam, et sextam, et nonam; capitulum breviter peragatur.
 Missa matutinalis cum una collecta et praefatione dicatur. Dum sacerdos in canone est, remanentibus infantibus cum magistris suis in choro, qui ante missam debent esse induti, caeteri pergant induere se; qui, accipientes a secretario vestimenta, extra secretariam se induant. Si vero parvus locus est, exeant aliqui in claustrum vel capitulum, et ibi induant se. Meliores vero albae tribuantur prioribus et honestioribus personis; unusquisque mox, ut indutus fuerit, revertatur in chorum; missa peracta, si dies Dominicus non fuerit, cessante majore signo, quod incoepta ultima collecta missae pulsari coepit, fiat oratio tertiae. Post orationem, pulsato alio signo, cantetur tertia.
 
 
-[0474B] {#pl.150.0474b}
+[474B] {#pl.150.474b}
 Si vero Dominicus fuerit, expleta matutinali missa, non pulsato adhuc tertiae signo, fiat aqua benedicta, sicut aliis Dominicis diebus fieri solet; dum cantat Asperges me pulsetur majus signum ad tertiam. Aspersa aqua benedicta, vadat sacerdos per officinas, cum portitoribus aquae et crucis. Cessante signo fiat oratio tertiae. Qua expleta, pulsato alio signo, canatur tertia. Sacerdos interim, qui per officinas ivit, revertens ante introitum monasterii, dicat orationem solitam; dehinc intrans ante unum de altaribus, Via sanctorum.
 
 
-[0474C] {#pl.150.0474c}
+[474C] {#pl.150.474c}
 Dicta tertia, distributis cappis, dispositis in choro a cantore, qui ea quae portanda sunt portare debent [ f., debet], exeant omnes hoc ordine processuri. Primum conversus ferens situlam cum aqua benedicta: dehinc duo portantes duas cruces; post quos duo cum duobus candelabris, accensis desuper cereis; alii duo ferentes duo thuribula igne et thure plena; hos sequantur duo subdiaconi tunicis induti, portantes duos Evangeliorum textus; post quos, infantes cum magistris suis; extremi abbas et priores, praecedentibus aliis binis et binis, sicut est ordo eorum.
 Cum processio de choro incipit exire, pulsentur duo majora signa, non cessatura usque dum processio in chorum sit reversa, cessentque alia signa. Procedentes per majores januas monasterium introeant, et ante crucifixum stationem faciant. Qua facta, expleto cantu quem incoeperant, incipiat abbas vel cantor quod ad ipsum idem pertineat, et sic sonantibus omnibus signis chorum introeant, eisque cessantibus missam incipiant.
 
 
-[0474D] {#pl.150.0474d}
+[474D] {#pl.150.474d}
 Ante missae introitum sternatur unum aut duo tapetia per transversum chori, ubi stare debeat cantor et caeteri quos ad se vocaverit ad chorum regendum. Omnes cerei, qui in coronis sunt, et caetera luminaria quae in choro et presbyterio et ante crucifixum sunt, accendantur. Cantor provideat quot et qui, quae singulariter, cantanda sunt, cantent. Ad sequentiam duo majora signa pulsentur. Communio, si opus fuerit, repetatur cum versu, et Gloria Patri. Expleta missa pulsentur omnia signa; unusquisque vestimentum suum et cappam, utraque bene plicata, deferat secretario ad arcam.
 
 
-[0475A] {#pl.150.0475a}
+[475A] {#pl.150.475a}
 Festivae mappae super tabulas refectorii sint extensae, ita ut ante pendeant. Sint et quotidianae, lotae tamen, super quas manducent fratres. Manutergia etiam candida et honesta super tersoria quotidiana sint extensa; quae manutergia post capitulum a camerariis sunt extendenda. Nullus tamen fratrum debet ibi manus tergere, nisi solummodo ad refectionem primam, et sero ad coenam.
 Ad nonam duo majora signa pulsentur. Ad vesperas agatur de signis et cereis, sicut 272 actum est ad vesperas praecedentis diei. Post coenam refectis servitoribus colligant refectorarii mappas festivas, et bene plicatas reddant cellerario conservandas; camerarius vero honestiora tersoria accipiat et custodiat.
 
 ### SECTIO VIII.-- Festivitates praecipuae secundae classis.
 
 
-[0475B] {#pl.150.0475b}
+[475B] {#pl.150.475b}
 SECTIO VIII.-- Festivitates praecipuae secundae classis.
 Sunt aliae festivitates, quae magnifice celebrantur, quamvis non aequaliter superioribus; sunt autem hae: Epiphania, Purificatio sanctae Mariae, festivitas sancti Gregorii, Annuntiatio Christi, octava dies paschalis solemnitatis, festivitas sancti Alfegi martyris, Ascensio Christi, Festivitas sancti Augustini Anglorum archiepiscopi, octava Pentecostes dies, Nativitas S. Joannis Baptistae, Passio apostolorum Petri et Pauli, Translatio sancti Benedicti, Nativitas sanctae Mariae, festivitas sancti Michaelis, festivitas Omnium Sanctorum, festivitas sancti Andreae, Dedicatio Ecclesiae.
 
 
-[0475C] {#pl.150.0475c}
+[475C] {#pl.150.475c}
 Harum omnium festivitatum praecedentibus diebus ornentur altaria, presbyterium, chorus, membra monasterii, ex utraque parte chori, pulsentur signa sicut in praecipuis festivitatibus, accendantur duae partes cereorum coronae presbyterii et omnia luminaria quae circa majus altare sunt, et cereus ante crucifixum. Antiphonae, si propriae habentur, quibus cantor praeceperit, super psalmos imponant; sin autem, cum una antiphona de ipsa festivitate canantur; responsorium duo in cappis; antiphona ad Magnificat bis dicatur; duo sacerdote, cappis induti, ad thuribula, sicut superius de praecipuis festivitatibus dictum est.
 Missae vigiliarum Ascensionis Christi, Joannis Baptistae, apostolorum Petri et Pauli, Omnium Sanctorum festive celebrentur. Si quaelibet harum vigiliarum, vel alia aliqua, quae festive celebratur, Dominica die evenerit, totum servitium noctis, et missa matutinalis de Dominica agatur; major vero missa, cum Alleluia post responsorium de vigilia dicatur, exce ta Dominicae Nativitatis vigilia, in qua si ita evenerit in tertio nocturno de ipsa vigilia cantatur, et legitur. In crastino ante nocturnas vigilias pulsentur signa, bina, et bina, dehinc simul omnia. Ad invitatorium tres in cappis, tria responsoria in tribus nocturnis duo, et duo cantant, quartum tres, octavum quatuor, duodecimum quinque, quod post Gloriam a capite repetatur. Pronuntiato Evangelio altare discooperiatur, luminaria, sicut ad vespera praecedentis diei, accendantur. Antiphona ad Benedictus bis dicatur, et thuribula similiter circumferantur. Ad primam duo signa pulsentur, tres cerei accendantur, similiter ad tertiam, et sextam et nonam. Ornentur sedilia, extendantur mappae, et tersoria, sicut supra dictum est. Missa matutinalis de ipsa solemnitate cum una collecta, nisi sit festivitas alicujus sancti, unde commemoratio; quod si evenerit, matutinalis missa erit de sancto, et collecta prima, secunda de ipsa solemnitate, et non amplius. Sacerdotes ad missas privatas similiter collectam unam. Dicta matutinali missa, canatur tertia, celebretur missa in cappis, excepta Purificatione sanctae Mariae, in qua ad missam sint omnes albis induti propter cereos, praeter cantorem, et eos qui circa eum sunt, quos cappis etiam indutos esse oportet.
 
 
-[0476B] {#pl.150.0476b}
+[476B] {#pl.150.476b}
 Excipiuntur quoque beati Gregorii et Dominicae Annuntiationis festivitates, quando intra quadragesimam celebrantur. In his enim similiter sint omnes albis induti, praeter supradictos, et eos, qui responsorium et tractum cantant. Hi namque praecipiente cantore, accedentes ad cantandum cappas in choro induant, et cum percantaverint venientes in vestiarium eas ibi deponant. Cantor quot et quos voluerit ad se vocet. Numerus cantantium responsorium, et Alleluia, et caetera quae cantanda sunt in arbitrio cantoris sit. Celebrata missa pulsentur omnia. Si aliqua harum festivitatum Dominica die evenerit, dicta matutinali missa, fiat aqua benedicta, et processio per claustrum, sicut solet Dominicis diebus, omnes tamen sint albis in uti. Ad nonam pulsentur signa duo, et agantur vesperae, sicut praecedenti die. Festivitatem beati Gregorii inter superiores ideo computamus, quia nostrae, id est Anglorum gentis apostolus est.
 
 
-[0476C] {#pl.150.0476c}
+[476C] {#pl.150.476c}
 Si Dominicae Annuntiationis festivitas aliqua quadragesimae Dominica evenerit, in crastinum differatur; alioquin servitium Dominicae diei restaurari non posset. Vesperae usque ad capitulum de Dominica agantur, capitulum de festivitate dicatur. Post primam collectam commemoratio Dominicae diei fiat. Si Sabbato evenerit, totum diei servitium de ipsa solemnitate agatur. Post primam vespertinam collectam, collecta de Dominica dicatur, excepto Sabbato ante palmas, in quo si haec festivitas evenerit, de ipsa festivitate agatur servitium, usque ad capitulum 273 vespertinum. Ipsa die duo fratres in froccis responsorium cantent, unus sacerdos cappa indutus altaria incenset. Post primam collectam commemoratio festivitatis fiat. Si vero tertia feria post palmas evenerit, festivitas quidem, sicut dictum est, celebretur, sed fratres in crastino radantur, et tunc post capitulum, et post sextam in claustro loquantur. Qui autem 8 ipso die balneentur. Si vero quinta feria, vel sexta, vel sabbato ante Pascha vel in paschali solemnitate, vel tribus sequentibus evenerit, in quintam feriam post paschalem solemnitatem differatur. Festivitas ista tunc ita solemniter agatur sicut paschalis solemnitas, excepto quod pro skilla ante nocturnas vigilias ad excitandos fratres classicum non pulsetur nec processio fiat. Antiphonae et responsoria, quae in hac festivitate in quadragesima canerentur, in hoc quoque tempore, cum adjunctis Alleluiis canantur, versiculi quoque omnes cum finali Alleluia dicantur. Invitatorium, Alleluia, alleluia secundum melodiam invitatorii, Ave Maria, cantica de Adventu Domini.
 
 
-[0477A] {#pl.150.0477a}
+[477A] {#pl.150.477a}
 Die Ascensionis Christi fiat processio in albis, vel extra claustrum circa monasterii curiam, praecedentibus vexillis et reliquiis, cum reliquis quae ad festivam processionem praecedere solent, vel per claustrum sine vexillis; ex quo incipit processio exire, pulsentur duo signa, sicut superius dictum est in die Nativitatis sanctae Mariae. Ad vesperas psalmi Dixit Dominus, Laetatus sum in his, Nisi Dominus, Memento Domine cum antiphona De fructu ventris tui. Qui psalmus cum hac antiphona quartus dicitur in omnibus festivitatibus sanctae Mariae.
 
 
-[0477B] {#pl.150.0477b}
+[477B] {#pl.150.477b}
 In festivitate sancti Michaelis psalmi ad vesperas Dixit Dominus, Confitebor, Beatus vir, aliud Confitebor cum antiphona In conspectu Angelorum.
 Vigilia Omnium Sanctorum ad vesperas psalmi cum antiphonis de ipsis psalmis qui quotidie ad eorum memoriam solent dici; preces, Post partum virgo, et caetera. Cum dictum fuerit Adducentur regi virgines post eam, adjungatur Pro fratribus nostris absentibus; Mitte eis, Domine; Domine, exaudi orationem; Domine, Dominus virtutum; Dominus vobiscum. Post collectam commemoratio solummodo de sancta cruce. In crastino ad laudes similiter preces Post partum virgo, ad vesperas psalmi, et super psalmos antiphonae, sicut praecedenti die.
 
 
-[0477C] {#pl.150.0477c}
+[477C] {#pl.150.477c}
 Dictis vesperis pulsentur omnia signa, et productius solito canantur vesperae pro Defunctis, nisi in crastino sit dies Dominicus, vel quaelibet festivitas duodecim lectionum. Collecta una Fidelium Deus. Sequente autem nocte ad Vigiliam mortuorum pulsentur similiter omnia signa. Ipsa die sacerdotes omnes celebrent missas pro omnibus fidelibus defunctis. Qui vero sacerdotes non sunt, injungantur eis in capitulo psalmi pro missis. Agatur missa matutinalis festive, pulsentur omnia signa, cappa sit in choro; levita et subdiaconus casulis induantur; duo infantes responsorium in albis, duo majores fratres tractum similiter in albis, tres conversi ad thuribulum et candelabra: septem diebus plena officia, usque ad triginta dies Voce mea, et Verba mea.
 
 
-[0477D] {#pl.150.0477d}
+[477D] {#pl.150.477d}
 In festivitate Ecclesiae dedicationis cerei accensi ad priores vesperas per omnia altaria, quae ipsa die sacrata fuerunt, non exstinguantur usque in crastinum post completorium. Cantica Laetare Jerusalem; Urbs fortitudinis; Non vocaberis ultra. Ipsa die celebretur missa per unumquodque altare, si numerus sacerdotum tantus est. Dicta tertia, agatur processio festiva in albis, aut circa monasterium, si locus aptus est, aut per claustrum, praecedentibus quae festivam processionem praecedere solent, et ingrediatur monasterium per majores januas, fiatque statio ante crucifixum. Psalmi ad vesperas, qui in festivitate virginum dici solent. Haec festivitas octavas habet.
 
 ### SECTIO IX.-- Festivitates tertiae classis.
 
 
-[0478A] {#pl.150.0478a}
+[478A] {#pl.150.478a}
 SECTIO IX.-- Festivitates tertiae classis.
 Sunt aliae tertiae dignitatis festivitates, quae non tantopere celebrantur. Haec autem sunt: festivitates sancti Vincentii. Conversio sancti Pauli, Philippi et Jacobi. Inventio sanctae crucis; Jacobi apostoli, sancti Petri in Kalendis Augusti; Laurentii martyris; Octava dies Assumptionis sanctae Mariae; Bartholomaei apostoli, Augustini doctoris; Decollatio Joannis Baptistae. Exaltatio sanctae crucis; Mathaei apostoli, Simonis et Judae, beati Martini, Thomae apostoli; et si quae aliae festivitates ita celebrari instituantur.
 
 
-[0478B] {#pl.150.0478b}
+[478B] {#pl.150.478b}
 Pridie ante has festivitates parentur duo presbyterii altaria, presbyterium, et chorus. Ad nonam et ad vesperas pulsentur signa sicut privatis duodecim lectionibus, nisi quod majora signa pulsari debent. Tria candelabra ante altare, et caetera luminaria quae circa sunt accendantur; Vesperae cum una antiphona de ipsa festivitate canantur, nisi praecedat festivitas 274 de qua dicantur. Vesperae usque ad capitulum; responsorium si propria historia est, duo fratres canant in froccis suis; si non est propria historia, sicut in festivitatibus quorumdam apostolorum, aut si jam cantata est, quemadmodum octava die Assumptionis sanctae Mariae, duo pueri canant breve responsorium. Sacerdos indutus cappa incenset altaria, conversus sit in alba. In crastino ad invitatorium duo in cappis. Tria responsoria in tribus nocturnis singuli singula; quartum responsorium duo, octavum tres, duodecimum quatuor, quod post Gloriam repetatur. Pronuntiato Evangelio, discooperiatur altare, et accendantur luminaria, sicut pridie ad vesperas. Ad Te Deum laudamus duo mediocria signa pulsentur. Post lectum Evangelium sacerdos in chorum redeat in alba. Ad laudes duo pueri breve responsorium, sive sit propria historia, sive non. Et ad vesperas similiter. Ad primam pulsetur unum de majoribus signis; accendantur duo cerei ante altare, et per omnes horas usque ad vesperas. Ad missam in choro omnes sint in albis praeter cantorem, et eos qui secum erunt, qui etiam cappis induti chorum regere debent. Ad nonam pulsetur signum sicut ad primam. Antiphonas super psalmos ad vesperas imponant juvenes quibus cantor praecepit. Caetera agantur sicut ad vesperas praecedentis diei. Ad priores vesperas Inventionis sanctae crucis hymnus Vexilla regis. In crastino invitatorium, et duo nocturna de martyribus. Tertium de sancta cruce, cantica Domine, audivi, quod dividatur in tres Glorias: Prima Gloria est ante versum Pro iniquitate: secunda ante versum Egressus es. Hymnus ad laudes Lustris sex. Missa matutinalis de martyribus, major de sancta cruce, psalmi ad vesperas Dixit Dominus, Confitebor, Beatus vir, Laudate pueri, hymnus Vexilla regis.
 
 
-[0479A] {#pl.150.0479a}
+[479A] {#pl.150.479a}
 In Exaltatione sanctae crucis simile servitium est servitio Inventionis ejusdem, nisi quod in hac sancta crux adoratur, in illa minime. In hac itaque solemnitate, dicta Tertia, sternatur presbyterium tapetibus, usque ad majus altare; quo facto exeant de parte matutinalis altaris duo fratres in albis, quibus cantor praeceperit, portantes crucem coopertam, donec veniant super gradum qui ante altare est propior ipsi alatari; tunc a portantibus discooperta cruce, et ab eisdem incoepta Antiphona Ecce lignum crucis, omnes flectant genua, ac deinde super tapetia prostrati toto corpore adorent eam, et osculentur pedes crucifixi, sicut sunt priores. Cantata antiphona supradicta, incipiat cantor antiphonam Crucem tuam adoramus, quam repetant per singulos versus psalmi Deus misereatur nostri. Deinde alia quae conveniunt, si opus fuerit. Adorata cruce, praedicti duo fratres qui eam tenent incipiant simul alta voce antiphonam Super omnia; et flectentibus omnibus genua, fixaque cruce in loco suo, pulsatis signis celebretur missa. Ad introitum In nomine Domini omne genu flectatur; Evangelium Nunc judicium est mundi.
 
 ### SECTIO X.-- Quinque Dominicae principales.
 
 
-[0479B] {#pl.150.0479b}
+[479B] {#pl.150.479b}
 SECTIO X.-- Quinque Dominicae principales.
 Quinque dies Dominici sunt, qui communia quaedam inter se habent separata a caeteris diebus Dominicis: Dominica videlicet prima de Adventu Domini, Dominica prima septuagesimae, Dominica prima quadragesimae, Dominica in medio quadragesimae, Dominica in Palmis. In his duo invitatorium canant in albis; sacerdos lecto Evangelio exutus in vestiario casula et stola, revertatur in chorum in albis, cum manipulo, exiturus incoepto hymno, et incoepta antiphona ad Benedictus similiter in alba intraturus, et incensum per altaria portaturus, chorus ab hesterna die debet esse paratus, et per chorum juncus sparsus. Ad utrasque vesperas et ad laudes duo fratres in froccis responsorium canant. Tabulae refectorii sint coopertae, honesta manutergia sint extensa super tersoria, sicut in omnibus festivitatibus in quibus invitatorium in cappis canitur. Quae extendantur et colligantur, sicut superius dictum est.
 
 ### SECTIO XI.-- Festivitates duodecim lectionum.
 
 
-[0479D] {#pl.150.0479d}
+[479D] {#pl.150.479d}
 SECTIO XI.-- Festivitates duodecim lectionum.
 In omnibus festivitatibus duodecim lectionum, quaecunque sint, et in omnibus diebus qui infra octavas sunt, in quibus in claustro non loquuntur monachi, quamvis ipsi dies trium lectionum sint, et in omnibus vigiliis, in quibus missae pulsatis omnibus signis festive aguntur, et in omnibus Sabbatis jejuniorum Quatuor Temporum, cum cantor inchoaverit Gloria Patri ad officium, sacerdos ingrediatur ad altare ferens missale manibus suis, praecedentibus tribus conversis cum candelabris et thuribulo, subdiacono post eos cum textu, subdiaconum sequente diacono, et posito missali super altare faciat 275 orationem suppliciter inclinatus; diaconus quoque retro post eum similiter faciat; factaque oratione signet se sacerdos, et osculetur textum Evangelii, quem subdiaconus super altare positum habere debet; diaconus quoque similiter signans se faciat ante et retro, et veniens ad sinistram sacerdotis osculetur cornu altaris; dehinc faciant simul confessionem. Qua facta, imposito a sacerdote thure in thuribulo, tribuat diaconus sacerdoti thuribulum; sacerdos incenset altare ante et desuper, reddatque diacono; diaconus incenset utraque altaris latera, et altare matutinale, et sic reddat converso, qui, deferens in chorum, offerat primum cantori, et ipsis qui cum eo sunt; dehinc in dextro choro omnibus per ordinem, et sic in sinistro, deinde infirmis, qui extra chorum sunt. Duo vero conversi qui tenent candelabra ante altare, non dimittant ea usquequo inchoetur Kyrie eleison; quo inchoato, depositis candelabris revertantur in chorum.
 
 
-[0480B] {#pl.150.0480b}
+[480B] {#pl.150.480b}
 Ad Evangelium dum canitur offerenda, vel versus offerendae, conversus afferat thuribulum cum acerra cantori quicunque ille sit qui chorum tenet, si festivitas sit duodecim lectionum, vel festivi dies sint trium lectionum intra octavas superius descriptas.
 Cantor vero cum viderit tempus esse, ponat incensum in thuribulo, et mittat diacono ad altare, et diaconus tribuat sacerdoti, nisi abbas vel episcopus in choro sit, vel missam celebret; quod si evenerit, ad ipsum deferatur thuribulum cum acerra ad introitum et ante Evangelium, a diacono et converso; post offerendam, a cantore et converso.
 
 
-[0480C] {#pl.150.0480c}
+[480C] {#pl.150.480c}
 Circa finem missae cum perventum fuerit ad prioris collectae Per Dominum nostrum, deponant duo conversi candelabra ante altare, et sic cum eo qui thuribulum tenet revertantur in vestiarium. Expleta missa sequatur sacerdos praecedentem diaconum ferentem missale.
 Si festivitas trium lectionum eveniat in aliqua die Dominica, vel in alia festivitate alicujus sancti, quae propriam historiam habeat, vel, si propriam historiam non habet, in albis tamen vel in cappis fit, commemoratio de festivitate trium lectionum solummodo fiat ad priores vesperas et ad matutinas laudes, et missa matutinalis de ea canatur. Si vero historia jam alia die Dominica cantata est, aut illa alia festivitas duodecim lectionum historiam propriam non habet, nec in albis nec in cappis fit, antiphona de festivitate de qua tres lectiones fierent, ad cantica pronuntietur, et deinceps totum servitium usque ad finem ultimae collectae de ea agatur. Post Benedicamus Domino fiat commemoratio festivitatis de qua octo lectiones fuerint; omnes quoque horae de illa dicantur, sermo in capitulo, et major missa; matutinalis vero unde laudes fuerunt.
 
 
-[0480D] {#pl.150.0480d}
+[480D] {#pl.150.480d}
 Si festivitas alicujus sancti, de qua duodecim lectiones fiunt, eveniat in die Dominica de qua historia jam cantata sit, aut subsequente die Dominica cantari possit, totum servitium noctis, et diei de sancto agatur; missa tantum matutinalis de Dominica dicatur; tertium enim nocturnum de Dominica die nunquam erit, nisi praecedentia duo de ea fiant.
 
 
-[0481A] {#pl.150.0481a}
+[481A] {#pl.150.481a}
 In omnibus Dominicis diebus, et in prima die Dominicae Nativitatis ad majorem missam tantum, et in die Dominicae Circumcisionis, et Epiphania, et in prima die paschalis solemnitatis, et in die Ascensionis, et in prima die Pentecostes, et in festivitate Omnium Sanctorum, et in Dedicatione ecclesiae, et in omnibus festivitatibus beatae Mariae, et in die passionis apostolorum Petri et Pauli, et in caeteris festivitatibus aliorum apostolorum, dicatur ad majorem missam Credo in unum Deum. Nam ad matutinalem missam in conventu nunquam dicitur.
 
 ### SECTIO XII.-- Exceptio personae principalis.
 
 
-[0481B] {#pl.150.0481b}
+[481B] {#pl.150.481b}
 SECTIO XII.-- Exceptio personae principalis.
 Quoties disponitur ut aliqua persona cum festiva processione suscipiatur, tangatur ter breviter unum de majoribus signis, ut hoc signo conveniant omnes fratres in ecclesiam ad induendum se. Et cum omnes cappis induti fuerint, si tanta capparum copia est, aut casulis, et dalmaticis, si cappae desint, et pueri tunicis, exspectent sedentes in choro, donec procedant. Secretarius interim extendat unum tapetem, et desuper pallium ante majus altare super priorem gradum, et similiter faciat ante crucifixum in medio Ecclesiae; his peractis cum indicatum fuerit jam prope adesse personam, pulsentur duo majora signa.
 Tunc aliqui de majoribus accipiant aquam benedictam, et caetera quae ad festivam processionem portari solent; hos praecedentes sequantur abbas, et caeteri, ut sunt priores. Pueri cum magistris suis extremi veniant, et in ordine suo stent inter choros duos, cum facta fuerit statio ad susceptionem personae. Quae cum suscipitur 276 det ei abbas aspersorium cum aqua in manum, si episcopus fuerit, aliam personam aspergat ipse, dehinc porrigatur ei incensum, similiter ab abbate, textus a priore; dum haec fiunt, pulsentur omnia signa. Cantor vero incipiat cantum qui conveniat personae, dehinc revertatur processio, pueri cum magistris suis primi ingrediantur ecclesiam, hos sequantur reliqui sicut in statione fuerunt; extremus veniat abbas cum suscepta persona, praecedentibus eos supradictis portitoribus.
 
 
-[0481D] {#pl.150.0481d}
+[481D] {#pl.150.481d}
 Ingressi monasterium faciant stationem ante crucifixum. Pueri vero similiter stent inter utrosque choros. Praedicti portitores paulatim progrediantur per medium eorum, et stent ante crucifixum versis vultibus ad eum. Interim oret suscepta persona; finito cantu, surgente ea ab oratione, incipiat cantor antiphonam, vel responsorium de sancto in cujus honorem fundata est ecclesia. Tunc praecedant praedicti portitores, deposituri in locis suis ea quae portant statim cum ad altare venerint. Sequantur infantes, post hos reliqui, eo ordine quo superius dictum est. Ingressi chorum stent a parte altaris ex utraque parte sicut sunt priores. Oret iterum suscepta persona; finito quod cantatur, surgat, et si episcopus est qui suscipitur, post datam benedictionem osculetur omnes fratres per ordinem. Fratres vero, quia induti sunt, non flectant genua ante eum, sicut solent facere cum osculantur episcopum vel abbatem, vel principem terrae, sed humiliter inclinantes se procedant ad osculum ejus.
 
 
-[0482A] {#pl.150.0482a}
+[482A] {#pl.150.482a}
 Si spiritualis persona fuerit et abbas expedire indicaverit, devestitis fratribus, et in capitulo, sicut solent, considentibus, ducatur illuc praedicta persona, et, petita benedictione, legatur ante eam lectio divina; qua finita cum Tu autem, Domine, sermonem si voluerit de ea faciat.
 Si abbas fuerit qui suscipitur, ante introitum capituli egredientes fratres osculetur. Si vero capitulum non intraverit, servata competenti hora in claustro osculetur eos.
 
 ### CAPUT II. De abbate.
 
 
-[0482B] {#pl.150.0482b}
+[482B] {#pl.150.482b}
 CAPUT II. De abbate.
 Abbas cum eligitur, omnes fratres, vel major et melior pars, in ejus electionem consentire debent. Electus autem si extra monasterium consecratur, cum redierit cum festiva processione suscipiatur. Ipse vero in utraque statione prostratus jaceat. Finito cantu secundae stationis, episcopus, si adest, vel legatus ejus in loco et statione abbatis eum statuat. Quo statuto, si episcopus abest, incipiat prior Te Deum laudamus, quod dum cantant, accedant omnes fratres, sicut sunt priores, ad osculum ejus, bis flectentes genua, semel ante osculum, et semel post osculum. Ex illa die in omn1i loco singulari reverentia honorandus est.
 
 
-[0482C] {#pl.150.0482c}
+[482C] {#pl.150.482c}
 In primo capitulo ubi sederit, omnes qui intra monasterium obedientias habent, et res monasterii servant, suarum obedientiarum claves ante pedes ejus ponant. Ipse vero recommendet eis ipsas obedientias, si non aliter ordinandas esse decreverit. Inclinari debet a toto conventu cum post incoeptam antiphonam inclinat, cum in tabula in capitulo nominatur, si ibi praesens est, cum in psalmo, vel in alio aliquo fallitur in choro, pro quo veniam petat.
 Eunte eo ad legendum vel redeunte a legendo, assurgat ei totus conventus. Transeunte eo per claustrum vel per quemcunque locum, assurgant ei omnes ante quos transit, quoadusque pertranseat. Cum capitulum introierit, fratribus jam in eo considentibus, de omnibus gradibus omnes descendant donec idem consideat. Ubicunque sit, ibi debet esse ordo et disciplina; quapropter in quocunque loco fuerit, sive in claustro, sive extra claustrum, cum reprehendit aliquem fratrem inordinate agentem, sive loquentem, mox ille coram eo humiliter veniam petat, sicut in capitulo, et tandiu stet ante illum donec illum jubeat sedere. Et si viderit illum irasci, tam diu satisfaciat ante ipsum veniam petendo, quousque illum reddat placatum. Abbas tamen providere debet ne hoc faciat coram saecularibus hominibus.
 
 
-[0482D] {#pl.150.0482d}
+[482D] {#pl.150.482d}
 Ubicunque sederit, nullus juxta eum sedere praesumat, nisi ipse jusserit; jussus vero sedere, ad genua ejus se flectat et osculetur, et sic humiliter juxta eum sedeat. Quicunque ei in manum aliquid dederit, vel de manu ejus aliquid acceperit, osculetur manum ipsius; intraturo in refectorium duo fratres serviant ei de aqua et manutergio. Quandiu in choro fuerit, nullus infantibus, nisi eo jubente, audeat disciplinam inferre.
 
 
-[0483A] {#pl.150.0483a}
+[483A] {#pl.150.483a}
 Quandiu dormierit in lecto suo mane, nullus sonitum audeat facere. Magister tamen infantum, si viderit transire horam 277 qua sonitus a priore fieri solet, surgat, et quam quietius possit infantes excitet, virga tantummodo tangens pannos quibus cooperti sunt. Quo facto, exeuntes de dormitorio lavent se et pectant, et, factis solitis orationibus, in scholam suam redeant et cum silentio sedeant, donec abbas de lecto surgat.
 
 
-[0483B] {#pl.150.0483b}
+[483B] {#pl.150.483b}
 Cum alicubi extra monasterium moram faciens, mandat conventui salutes seu orationes, omnes qui in capitulo sunt inclinent, flexis usque ad suppedaneum scabellum genibus. Eodem modo fit pro papae vel regis salutatione; pro aliarum vero personarum salutationibus humiliter inclinetur tantum. Cum autem alicui fratri mandat hujusmodi aliquid, ubicunque dicatur ei ipsa salutatio, continuo humiliter inclinet flexis ad terram genibus.
 Quicunque frater ad eum extra claustrum venerit, primum dicat Benedicite, deinde indicet propter quam causam venerit. Nec sedere coram eo, nec recedere ab eo audeat sine ejus licentia; accepta ab eo recedendi licentia, primum dicat Benedicite, deinde recedat. Omnis totius monasterii ordinatio ex ejus arbitrio pendeat. Si quid novum, necessitate cogente, vel ratione suadente, eo absente, in monasterio ordinatum fuerit, cum redierit indicetur ei, et postea fiat sicut ipse praeceperit. Si de monasterio exierit, et vel una nocte extra moratus fuerit, mox ut redierit, cuicunque fratri abstinentia in capitulo injuncta fuerit, absolutus erit.
 
 
-[0483C] {#pl.150.0483c}
+[483C] {#pl.150.483c}
 Cum de hac vita decesserit, de proximo invitandus est abbas vel episcopus ad sepeliendum eum. Praeter omnia quae aliis defunctis fratribus fieri solent, addantur ei haec: circumdentur ei sacerdotalia indumenta, et virga pastoralis ponatur in ejus dexto brachio; Verba mea, per unius anni circulum pro eo dicatur, et justitia ejus per totum ipsum annum ad mensam abbatis quotidie cum tribus pulmentis danda pauperibus ponatur. Omni anno anniversarius dies mortis ejus festive celebretur.
 
 ### CAPUT III. De priore.
 
 
-[0483D] {#pl.150.0483d}
+[483D] {#pl.150.483d}
 CAPUT III. De priore.
 Servata abbati in omnibus reverentia, prior, qui et praepositus in regula nominatur, honorabilior est reliquis ministris domus Dei. Ipse solus caeterorum ministrorum primum suae partis locum habet in choro, in capitulo, in refectorio. Ipsi soli servit sacerdos de thuribulo post abbatem, ad vesperas et ad matutinas laudes, quotiescunque ad easdem horas circumfertur thuribulum per chorum. Ea quoque quae extra claustrum sunt, si abbas deest, juxta ipsius arbitrium disponuntur. Si abbas longios a monasterio fuerit, ipse deponere potest eos quos intellexerit non juxta proficuum Ecclesiae res sibi commissas tractare. Quoties res expostulat, tenet aut teneri jubet capitulum de omnibus servientibus qui intra officinas monasterii conversantur, et secundum merita delinquentium, eo jubente, vindictae inferuntur. Intrante eo capitulum, omnes ei assurgant, stantes in suppedancis donec consideat. Quod si tardaverit, et prior claustri in loco superiori prius sederit, intrare non debet. Si causa fuerit quae differri non possit, aut non debeat, ingresso eo, prior claustri ex altera ejus parte, prior omnibus sedeat. Transeunte eo per claustrum vel per chorum, non assurgetur ei; volente eo sedere in claustro ubi alii fratres sedent, assurgunt ei tantum juxta quos sedere vult; ubicunque extra claustrum fratres sedentes invenerit, assurgunt ei omnes. Prior claustri, quocunque major prior eat, si fieri possit in claustro, vel circa claustrum, debet semper esse et ordinem claustri omni sollicitudine servare.
 
 
-[0484B] {#pl.150.0484b}
+[484B] {#pl.150.484b}
 Cum abbas et major prior absunt, si contingat quemlibet fratrum ex infirmitate laborare, potest ei praecipere in domum infirmorum ire, et si tanta aegritudo est, carnem comodere. Ad ipsum maximo pertinet infirmos fratres visitare, et quid agant et quid velint cognoscere, et in omnibus, quae vel corporibus, vel animabus eorum necessaria sunt, consulere. Absente majore priore capitulum servientium debet tenere, et secundum culpas, vindictas inferre, sed non est sui juris quemlibet addere vel auferre.
 
 
-[0484C] {#pl.150.0484c}
+[484C] {#pl.150.484c}
 Sui quoque officii est omni die post completorium, suscepta, dante hebdomadario sacerdote fratribus, aqua benedicta, remanere, donec omnes pertranseant, in aliquo congruo loco, unde bene possit observare qui sint qui non reverenter incedunt, et qui in exitu Ecclesiae, ut mos est, non velant caputiis capita sua, et multa hujusmodi; egresso toto conventu, accepta absconsa, si nox est, vadit per cryptam et caetera membra monasterii ubi suspicio potest esse, per claustrum, capitulum, caeterasque officinas subtiliter observando, ne aliquis frater, qui non debeat, ibi remanserit. His ita expletis vadit in domum 278 infirmorum, eodem modo consideraturus utrum omnes in lectis suis jam collocati sint, et habeant se silenter, et omnibus modis regulariter, sicut mos est. Revertens quoque in dormitorium hoc idem consideret.
 
 
-[0484D] {#pl.150.0484d}
+[484D] {#pl.150.484d}
 In hieme autem ad intervallum quod fit inter nocturnas et matutinas laudes, si major prior abest, eamdem circam facit quam majorem priorem debere facere superius dictum est, cum in tractatu mensis Novembris de hoc intervallo sermo fuisset. Facit et aliam circam, cum, tardantibus vesperis, servitores nocte in refectorio coenant, et fratres qui majori coenae interfuerunt, accensis luminaribus in capitulo eos exspectant; circumit enim tunc superius dicta loca, observans ne aliqui qui cum caeteris in capitulo sedere debeant, otiosis verbis, aut alicui vanitati intendant. Quod cum accidit, si tanta noctis obscuritas est, accendantur luminaria in monasterio, claustro, dormitorio, ut exeuntes ab utraque coena videant quo procedant.
 
 
-[0485A] {#pl.150.0485a}
+[485A] {#pl.150.485a}
 Servitores vero surgentes a coena, ante capitulum, tunc ad monasterium vadant. Et dum transeunt ante capitulum, incurvati eant quoadusque pertranseant. Ante introitum tamen capituli se erigant, et solito more ad orientem versi humiliter inclinent. Fratres quoque qui in capitulo sedent, surgentes a sedibus suis, illis transeuntibus humiliter se inclinare debent.
 Quaecunque major prior dum in monasterio est concedere potest vel prohibere, ulcisci culpas vel indulgere, haec quoque prior claustri absente eo facere potest, exceptis majoribus causis, quas vel ipsius majoris prioris vel abbatis judicio reservare debet; ubicunque vel in refectorio, vel in capitulo, sive in claustro, sive extra claustrum, assurgi debere majori priori superius dictum est; absente ipso majore priore, huic similiter assurgi debet.
 
 ### CAPUT IV. De circumitoribus.
 
 
-[0485B] {#pl.150.0485b}
+[485B] {#pl.150.485b}
 CAPUT IV. De circumitoribus.
 Circumitores monasterii, quos alio nomine Circas vocant, juxta sancti Benedicti (regulae cap. 48) praeceptum certis horis circumire debent monasterii officinas, observantes incurias et negligentias fratrum et statuti ordinis praevaricationes.
 Isti eligantur de totius monasterii melioribus et prudentioribus, qui nec malitiose pro privato odio unquam clamorem de quolibet faciant; nec pro privata amicitia negligentias aliquorum taceant. Numerus eorum sit secundum facultatem loci et necessitatem rei; hi religiose et ordinate, maxime in circumeundo, debent incedere et exemplum religionis videntibus ostendere. Dum circumeunt, nulli signum faciant, nulli quacunque occasione loquantur, studiose tantum negligentias et offensiones inspiciant, et tacite praetereuntes, de eis postea in capitulo clamores faciant.
 
 
-[0485C] {#pl.150.0485c}
+[485C] {#pl.150.485c}
 Cum autem extra claustrum inveniunt aliquos fratres loquentes, simul assurgant eis ipsi loquentes, dicatque eis unus eorum, si ita est, quia per licentiam ibi loquuntur. Circumitores vero, nec verbo nec signo ei respondeant, sed modeste pertranseuntes, intenta aure subaudiant, ne ipsa verba sint inutilia, quae non oporteat dici. Cum autem cum famulo, seu cum alio quolibet laico inveniunt ali quem fratrem loquentem, non est mos ut ipse frater assurgat cuilibet eorum aut dicat eis quidquam. Nunquam, cum circumeunt, debent simul ire, sed unus hac, et alter illac, secundum quod injunctam curam inter se diviserint, et abbas, vel prior eis ordinaverit. Officinas monasterii nunquam pro hac cura ingrediantur, sed per ostia eorum prospiciant, si forte aliqui fratres per curiam vadant vagantes, aut stent, vel sedeant fabulantes.
 
 
-[0485D] {#pl.150.0485d}
+[485D] {#pl.150.485d}
 Hae sunt horae, quibus ex consuetudine circumire debent, quamvis et aliis horis, si abbas, vel prior ita oportere judicaverit. Completis tribus orationibus, quas conventus facit ante psalmos, quos ante nocturna dicere solet, tunc enim, accensa candela in absconsa, unus eorum in dormitorio debet circumire lectos omnium, et omnia sedilia in necessariis sollicite considerans, ne forte aliquis frater dormiens ibi remanserit; dehinc revertatur in monasterium, et circumeat omnia altaria in cryptis, et quae ex utraque parte chori subtus sunt; caeteraque monasterii loca, ubi suspicio poterit esse diligenter observans, ne aliquis frater ibi dormiat, vel jaceat, vel inordinate sedeat. Sanguine vero minuti, et aegri et debiles ne clamentur in capitulo, si ea hora inveniantur, sedendo quidem, non jacendo quiescere. Caeteros vero cum dormientes invenit, non eos quocunque modo tangat, sed modeste, atque ordinate sonitum tantummodo quo excitentur, faciat.
 
 
-[0486B] {#pl.150.0486b}
+[486B] {#pl.150.486b}
 Circa medietatem secundi nocturni, et 279 in laudibus paululum ante Laudate Dominum de caelis, accensa candela in absconsa, circumeat praedicta monasterii loca, observans omnia quae superius dicta sunt. In die autem circumeat post offerendam minoris et majoris missae, et post coenam, cum bis fratres reficiunt, et post prandium, cum semel. Vadant in fine vigiliae Defunctorum. Surgant etiam saepe de prandio aut coena, non omnes quidem, sed aliqui, cum suspicantur se inventuros aliquid negligentiae, hoc vero non longe a refectorio fiat, ut, si opus fuerit, statim possint occurrere cum aliis, ad versum qui finito prandio vel coena dicitur; isti attente et reverenter audiendi sunt in capitulo. Auditis eis qui sponte venias petunt, istorum est primos clamores facere.
 
 ### CAPUT V. De cantore.
 
 
-[0486C] {#pl.150.0486c}
+[486C] {#pl.150.486c}
 CAPUT V. De cantore.
 Cantor, quandiu abbas in monasterio est conventum sequens, non scribatur in tabula ad lectionem, vel ad responsorium, ut videlicet si forte abbati commodum non fuerit legere aut cantare, ipsi sine mora pro eo inveniatur paratus. Cum vero abbas extra monasterium vel intra monasterium, conventum sequi non potest, in locum ipsius scribatur cantor in tabula ad lectionem et ad responsorium.
 Quicunque lecturus aut cantaturus est aliquid in monasterio, si necesse habet, ab eo priusquam incipiat debet auscultare.
 
 
-[0486D] {#pl.150.0486d}
+[486D] {#pl.150.486d}
 Ipsius est omni hora sollicite providere ne eveniat negligentia in quocunque obsequio quod fit in monasterio.
 Si quis obliviosus non incoeperit, cum incipere debet responsorium, aut antiphonam, aut aliud hujusmodi, sive in eodem jam bene incoepto, aliquo modo deviaverit, ipse debet esse provisus atque paratus, ut sine mora quod incipiendum erat incipiat, vel eum qui fallendo deviaverat in viam reducat; ad ipsius arbitrium cantus incipitur, elevatur, remittitur. Nulli licet cantum levare, nisi ipse prius incipiat; ipsius est omnes fratres in tabula ad omnia officia adnotare, non considerato conversionis ordine, aut voluntate eorum, sed secundum quod ei visum fuerit, honestatem aut aedificationem in hoc vigilanter consideranti.
 
 
-[0487A] {#pl.150.0487a}
+[487A] {#pl.150.487a}
 In festivitatibus quae fiunt in cappis, secretarius debet eligere quod opus fuerit de melioribus cappis earum quae ipso die habentur in choro, et ante initium missae ponere eas supra dextram formam chori. Cantor vero distribuat eas fratribus illis quos secum in choro habere voluerit; ipsa enim capparum distributio eorum est ad regendum chorum advocatio, nullusque eorum ante finem missae de choro debet recedere sine ejus licentia.
 Cantor vero, cujuscunque ordinis vel aetatis sit, in medio eorum debet esse in choro. Quotiescunque textus aut thuribulum affertur eis, utrumque prius cantori offeratur, nisi aliquis episcopus, vel abbas, seu major prior, vel ille qui tenet ordinem ibi sit inter eos. Cantor in dextro choro semper sit, et dum tenet chorum quidquid incipit, sive Kyrie eleison, sive aliud hujusmodi, dexter chorus prius suscipiat quod ab eo incoeptum fuerit, et sequatur ipsum.
 
 
-[0487B] {#pl.150.0487b}
+[487B] {#pl.150.487b}
 Omnes qui in choro sunt, inclinati quidem cantent Sanctus, sanctus, sanctus, nisi versus interponantur; erecti vero Dominus Deus sabaoth, et caetera. Cantor et illi qui cum eo sunt totum erecti canant. Ad collectas omnes, et cum sacerdos dicit Orate fratres, et ad totum Pater noster inclinentur, sed ad finem ipsius Pater noster, responso Sed libera nos a malo, erigantur, quod aliis non licet.
 
 
-[0487C] {#pl.150.0487c}
+[487C] {#pl.150.487c}
 Eodem modo fit, cum in festis in albis solus vel cum aliis chorum tenet, quod non licet ei qui in Dominicis et hujusmodi festis hebdomadarius cantor exstitit.
 In omnibus praecipuis solemnitatibus, cum eveniunt in Dominicis diebus, scribatur in tabula ad officium missae, et cum eo duo quos ipse voluerit. De thuribulo post offerendam ei deferendo, superius dictum est.
 Cum fit opus manuum, ipsius est aut legere aut magistro infantum ostendere quo in loco infans debeat lectionem incipere.
 
 
-[0487D] {#pl.150.0487d}
+[487D] {#pl.150.487d}
 In Dominicis diebus et hujusmodi festis, incoepta offerenda accedat qui chorum tenet ad cantorem, faciatque illi signum incipiendi versus offerendae. Ad ipsum enim pertinet tunc incipere eos etiam, si succentor chorum teneat. Cantor viso signo inclinet ei, et hebdomadarius cantor similiter ipsi. In coepto unoquoque versu, cantor ante et retro faciat, et omnes infantes inclinent.
 Ipsius est notificare abbati omnes cantus quos ipse cantat vel incipit. Cura Brevium, qui foras mitti solent pro defunctis fratribus, et cura numerandi tricenaria et septenaria, ad eum pertinet; de universis monasterii libris curam gerat, et eos in custodia sua habeat, si ejus studii, 280 et scientiae sit ut eorum custodia ei commendari debeat.
 
 ### CAPUT VI. De secretario seu sacrista.
 
 
-[0488A] {#pl.150.0488a}
+[488A] {#pl.150.488a}
 CAPUT VI. De secretario seu sacrista.
 Ad secretarii officium pertinet omnia ornamenta monasterii, et omnia instrumenta, et supellectilem quae ad ipsum monasterium pertineat custodire, horas proaedere [ f., providere, vel praevidere], in duodecim lectionibus pronuntiato Evangelio in tertio nocturno, et in festivis octavis, altare discooperire, textum tunc in vestiarium portare, quem sacerdos ferat, cum in cappa per singulos dies processerit ad altare, sacerdoti ab altari ad analogium reverso absconsam cum candela ministrare, finitaque collecta eamdem absconsam recipere, et postea textum ponere super altare.
 Ipsius est signa pulsare, vel qualiter pulsentur aliis indicare, de nulla hora sonanda a quovis licentiam petit, nisi de sola prima et collatione, excepto de tertia et vesperis, cum loquentibus fratribus abbas in claustro sedet. Candelas per officinas distribuit, secundum quod opus fuerit, et abbas vel prior praeceperit. De sepulturis, tam monachorum quam laicorum, curam gerit, ut videlicet fiant, et ubi fiant.
 
 
-[0488B] {#pl.150.0488b}
+[488B] {#pl.150.488b}
 Sui officii est calices bis in hebdomada, aut, si opus fuerit, saepius lavare, corporalia quoque ante Pascha semper et quoties reliquis anni partibus expedit, utrumque, si diaconus aut presbyter sit; si vero non sit, priori vel abbati indicare, et ipsius licentia alicui, qui hujus ordinis sit, hanc curam commendare; lavandis corporalibus quanta possit diligentia adhibeatur; vasa aenea, ad nullos alios usus destinata, ad hoc opus habeantur; aqua qua lavantur, sicut et calicum, in sacrarium projiciatur; lotis, dum siccantur, ne aliquae sordes adhaereant omnibus modis provideatur.
 
 
-[0488C] {#pl.150.0488c}
+[488C] {#pl.150.488c}
 Cura faciendi hostias super eum est; quae ut mundissime et honestissime fiant, summopere studere debet. In primis, si fieri potest, frumentum cum magno studio granatim eligatur, electum in sacculo mundo, et de bono panno facto et ad hoc opus tantum ponatur, et a famulo boni studii ad molendinum deferatur. Quo delato famulus aliud frumentum in ipso molendino moli prius faciat, ut illud, unde hostiae fieri debent, sine aliqua sorde moli postea valeat. Reportata farina secretarius vas et locum quo farina buletari debet, in circuitu cortina paret; ipsemet vero, indutus alba et velato amictu capite, hoc opus agat.
 
 
-[0488D] {#pl.150.0488d}
+[488D] {#pl.150.488d}
 Ea autem die qua hostiae fieri debent, secretarius, et fratres qui eum juvare debent, antequam incipiant, manus et facies lavent, albis induantur, capita amictibus velent, praeter eum qui ferra tenturus et inde serviturus est. Horum unus super tabulam mundissimam ipsam farinam aqua conspergat, et manibus fortiter compingat et maceret; frater, qui ferra, in quibus coquuntur, tenet, manus chirothecis habeat involutas. Interim dum ipsae hostiae fiunt et coquuntur, dicant iidem fratres psalmos familiares horarum et horas canonicas, vel de psalterio ex ordine quod tantumdem valeat, si ita potius voluerint. Silentium loquendi omnino teneant. Ille tamen qui ferra tenet, si necesse sit, breviter quod vult indicare potest famulo qui focum facit et ligna portat; quae debent esse valde sicca et ante multos dies de industria praeparata.
 
 
-[0489A] {#pl.150.0489a}
+[489A] {#pl.150.489a}
 Ejus sollicitudinis est ampullas vinarias et aquarias bis in hebdomada, id est, quarta feria et Sabbato lavare, omni die vinum et aquam ad missas celebrandas portare, offerentibus ad utramque missam hostias ministrare, candelas ad lectiones et in matutinis laudibus, ad primam collectam accendere. Quae matutinae laudes, si ultra modum et indecenter tardaverint, secretarius, cui hujus rei cura tunc commissa erit, ante gradum satisfactionum prosternatur, quousque ipsa collecta usque ad Benedicamus Domino finiatur; quo incoepto nulla exspectata licentia recedat, et ante et retro non faciat. Hoc modo satisfaciat, quocunque die hujusmodi negligentia eveniat; et inde postea in capitulo aliam veniam non petat.
 
 
-[0489B] {#pl.150.0489b}
+[489B] {#pl.150.489b}
 Et quia hujus ministerii, et in his quae scripta sunt, et in multis aliis quae scripta non sunt, multiplex et valde implicita cura est, non uni tantum, sed multis commendari atque inter eos dividi debet; unus eorum sit magister aliorum, ad cujus dispositionem caeteri agant, majoribus causis servatis arbitrio abbatis vel prioris.
 281
 CAPUT VII. De camerario.
 
 
-[0489C] {#pl.150.0489c}
+[489C] {#pl.150.489c}
 Camerarii est procurare omnia vestimenta, et calceamenta, et lectos et stramenta lectorum, quae fratribus sunt necessaria et juxta regulam habere concessa; rasoria quoque et forfices, tersoria ad radendum, tersoria in claustro pendentia, tersoria, et manutergia mandati, et omnia vasa ejus; vitreas dormitorii facit et reficit, cum opus est, dat ferra quibus ferrantur equi abbatis et prioris, et omnium hospitum, quibus ferra dari abbas vel prior praeceperit, fratribus quoque in iter profecturis cappas, fasciolas, calcaria. Semel in anno renovari facit fenum in omnibus lectis fratrum et tunc etiam mundari dormitorium.
 
 ### CAPUT VIII.
@@ -576,56 +575,56 @@ CAPUT VIII.
 SECTIO I.-- De cellerario.
 
 
-[0489D] {#pl.150.0489d}
+[489D] {#pl.150.489d}
 Ad cellerarii ministerium pertinet omnia quae in pane et potu, et diversis ciborum generibus fratribus sunt necessaria, secundum facultatem loci procurare, omnia vasa cellarii et coquinae, et scyphos, et justas, et caetera vasa refectorii, et omnem horum trium necessariam supellectilem ministrare. Pater totius congregationis debet esse, de sanis et maxime infirmis fratribus sollicitudinem habere, praeter consilium abbatis vel prioris de majoribus causis nihil facere.
 Rogandus est ab eo cantor, ut ante aliquot dies praemoneat eum, et praenuntiet ei diem quo sententia sua de regula legenda est in capitulo, ut videlicet honestum et festivum servitium ipsa die possit facere fratribus in refectorio; tabulae tamen refectorii non sint coopertae. Lecta vero in capitulo, et exposita praedicta sententia, cum dictum fuerit a priore: « Loquamur de ordine nostro » statim prostratus in loco ubi mos est, dicat: « Istam obedientiam, quae mihi injuncta est, mea culpa, negligenter, et tepide, et multo aliter quam oportet tracto, et in ea in multis offendo Dominum, et nostros seniores, mea culpa; et requiro inde absolutionem vestram et seniorum. » Quo dicto absolvat eum, qui capitulum tenet de his offensis, quas ibi enumeraverit; et de omnibus reliquis, quae in eo sunt. Ad cujus absolutionis finem responso ab omnibus cum omni devotionis affectu, ut mos est, Amen, vadat ad pedem ejus, et deinde jubeatur ire sessum.
 
 
-[0490B] {#pl.150.0490b}
+[490B] {#pl.150.490b}
 Finito capitulo, et dicto Verba mea, si ipsa die dici debet, in eodem capitulo dicant fratres pro eo quinquagesimum psalmum, quo completo cum Gloria Patri, et Pater noster, dicat hebdomadarius, Et ne nos inducas, Salvum fac servum tuum, Dominus vobiscum, Omnipotens sempiterne Deus, miserere famulo tuo, et reliqua.
 Quod si suscepto Brevi pro defuncto, ipsa die canentes Verba mea, in monasterium ituri sunt, priusquam eant, praedictum psalmum cum capitulis et collecta dicant. Si autem praedictam sententiam contigerit tali die legi, qua non possit refectio honorabiliter fieri, sicut est in vigiliis Quatuor Temporum et hujusmodi diebus, petat cellerarius a priore et capitulo licentiam quo differre possit refectionem in aliam diem, qua honestius et plenius fieri valeat.
 
 ### SECTIO II.-- De hospitum curam habente.
 
 
-[0490C] {#pl.150.0490c}
+[490C] {#pl.150.490c}
 SECTIO II.-- De hospitum curam habente.
 Frater qui ad suscipiendos hospites deputatus est, in ipsa hospitum domo haec praeparata habere debet: lectos, sedilia, mensas, manutergia, mappas, scyphos, scutellas, coclearia, baccilia, et si quae sunt hujusmodi; ligna quoque; panem, vero et potum et caetera cibaria, ad opus hospitum per famulos sibi deputatos, in cellario recipit.
 Quicunque abbati, vel priori, seu alicui de claustro loqui vult, legationem suam huic debet injungere. Ipse vero, nihil inde alicui aliquo modo indicans, ad abbatem, vel priorem voluntatem hospitis perferat, et postea quod ipse decreverit fiat. Si autem fratri, qui in claustro est, loquendi cum hospite, vel propinquo vel extraneo concessa licentia fuerit, istius est ipsum fratrem de claustro ad hospitem ducere. Quod si abbati vel priori non placuerit ut simul loquantur, nec verbum, nec signum, nec aliquem nutum ipsi fratri faciat quo aliquid inde percipere quolibet modo valeat.
 
 
-[0490D] {#pl.150.0490d}
+[490D] {#pl.150.490d}
 Ipsius est prae omnibus sollicite observare de fratribus qui in obedientiis sunt, cum ad monasterium redeunt, utrum famulos idoneos et cellam regularem habeant, et quomodo se in curia contineant, ut si extra ordinem aliquid fecerint, 282 clamorem inde super eos in capitulo faciat.
 Si extranei clerici se dixerint in refectorio velle comedere, istius est voluntatem ipsorum abbati vel priori indicare; quod si abbas vel prior petitioni eorum annuerit, iste eos quomodo in refectorio se habere debeant bene instruat, et ita instructos, pulsato jam cymbalo, in locutorium adducat, ibique abbas, vel prior, si abbas deest, manibus eorum aquam tribuat, et postea praedictus frater eos ad mensam abbatis ducat. Completo autem prandio atque exeunte conventu de refectorio, praefatus eorum ductor post abbatem vel priorem solus cum illo remaneat, et sequatur cum eis processionem, donec de ostio refectorii exeat; postea ducat eos extra claustrum mediocri voce psallendo cum eis Miserere mei, Deus, et caetera quae sequuntur.
 
 
-[0491A] {#pl.150.0491a}
+[491A] {#pl.150.491a}
 Ipsius est extraneum monachum, qui ignarus loci sit, per claustrum in monasterium ad orationem ducere. Breves pro defunctis per manum illius magistro infantum dari, vel in capitulum deferri debent. Ad eum pertinet saeculares homines, qui societatem fratrum suscepturi sunt, adducere in capitulum. Ipsius est volentibus videre officinas, ipsas officinas ostendere, observato ut conventus tunc in claustro non sedeat, nec aliquem ocreatum, vel calcaria habentem, nec aliquem qui nudis pedibus sit, vel solis femoralibus calceatus in claustrum pro qualibet causa introducat. Suum praeterea est novitios, qui de saeculo veniunt, in capitulum adducere et docere eos priorem petitionem facere.
 
 ### SECTIO III.-- De eleemosynario.
 
 
-[0491B] {#pl.150.0491b}
+[491B] {#pl.150.491b}
 SECTIO III.-- De eleemosynario.
 Eleemosynarius aut per se, si opportunum sibi est, perquirat, aut per veraces et fideles homines, cum multa sollicitudine perquiri faciat ubi aegri et debiles jaceant qui non habeant unde se sustinere valeant.
 
 
-[0491C] {#pl.150.0491c}
+[491C] {#pl.150.491c}
 Si autem ipsemet ad perquirendum et visitandum perrexit, duos famulos secum habeat, et priusquam intret domum ad quam iturus est, mulieres si aliquae in ea sunt, exire faciat. Ingressus domum blande consoletur aegrum, et offerat ei quod melius habet et sibi intelligit esse necessarium. Quod si aeger aliud requirit, et ipsum perquirat si aliqua modo habere potuerit. In eas autem domos in quibus mulieres aegrae vel debiles jacent nunquam introeat, sed, per unum de famulis suis quod habere potest et eis necessarium est, transmittat; prius tamen quam aliquid de supradictis agat, abbati vel priori indicet, et secundum eorum dispositionem eleemosynam monasterii eis dispenset.
 
 ### CAPUT IX. De infirmario.
 
 
-[0491D] {#pl.150.0491d}
+[491D] {#pl.150.491d}
 CAPUT IX. De infirmario.
 Frater, cui cura domus infirmorum commissa est et infirmis fratribus servire deputatur, cocum suum habeat et coquinam separatim, si loci situs et facultas talis sit, ut quod infirmis praeparari necessarium est opportuno tempore parari possit. Omnia fercula apponenda infirmis ipse administret eis. Omni die post completorium spargat aquam benedictam per omnes eorum lectos; factis tribus orationibus, quae fiunt ante nocturna, circumeat cum absconsa lectos infirmorum omnium, observans sollicite ne aliquis, qui valeret surgere, in lecto remanserit. Ipsius est praecipue manifestare, et clamare in capitulo negligentias omnium in praedicta domo commorantium.
 
 
-[0492A] {#pl.150.0492a}
+[492A] {#pl.150.492a}
 Cum perceperit infirmum jam esse prope finem suum, suum est praecipere famulis suis ut calefaciant aquam ad lavandum ipsum. Cura de feretro custodiendo et administrando, cum opus fuerit, super eum est et super famulos suos, sicut et cura de administranda tabula, quam ex more prior semel percutit, completa ablutione ipsius defuncti; defuncto fratre et in monasterium deportato, locum in quo jacuit mundari et feno vel junco renovari faciat.
 
 
-[0492B] {#pl.150.0492b}
+[492B] {#pl.150.492b}
 Abbas vel prior omnibus modis sollicitudinem gerat ne aliquid, quod ad hoc ministerium necessarium est, in illa domo unquam deficiat.
 
 ### CAPUT X. De negligentia circa corpus Domini.
@@ -633,96 +632,96 @@ CAPUT X. De negligentia circa corpus Domini.
 Cum de corpore vel sanguine Domini tanta negligentia aliquo casu accidit 283 ut cadat deorsum, sive in alium locum ubi plene percipi non possit quo ceciderit et utrum ad terram inde aliquid venerit, quam citius fieri possit, indicetur res abbati vel priori; qui adjunctis sibi aliquibus fratribus propere veniat ad locum ubi hoc contigerit. Et si corpus ceciderit vel sanguis effusus fuerit super lapidem, aut terram, aut lignum, aut mattam, aut tapetem, aut aliquid hujusmodi, pulvis terrae colligatur, pars illa lapidis radatur, pars ligni, mattae, tapetis, aut si quid aliud est hujusmodi, abscindatur et in sacrarium projiciatur.
 
 
-[0492C] {#pl.150.0492c}
+[492C] {#pl.150.492c}
 Quod si locus ubi ceciderit manifeste deprehendi nequiverit, et tamen deorsum cedidisse constiterit, in loco et circa locum, in quem maxime cecidisse crediderint, similiter colligatur, radatur, abscindatur et in sacrarium recondatur; hi vero quorum negligentia hoc evenerit, in proximo capitulo humiliter culpam suam dicant, judicium suscipiant nudi, et injungatur eis poenitentia, vel de jejunio, vel judiciis, vel psalmis, vel aliquid hujusmodi. Quibus de judicio ad loca sua reversis, omnes sacerdotes qui tunc praesentes erunt surgant, et ad judicia suscipienda cum omni devotionne se offerant. Tunc ille qui capitulum tenet, septem tantum quos voluerit de ipsis ad suscipienda judicia retineat, et caeteris ire sessum praecipiat. Finito capitulo omnes simul prostrati dicant septem psalmos in monasterio, incipientes eos psallere, cum exeunt de capitulo. Quos sequatur Pater noster, cum his capitulis et collecta, Et super nos misericordia tua, Domine; Ne memineris iniquitatum nostrarum antiquarum; Dominus vobiscum; Oremus: Exaudi, Domine, preces nostras et confitentium tibi parce peccatis, ut quos conscientiae reatus accusat, indulgentia tuae miserationis absolvat, Per, aut illam collectam: Deus cui proprium est misereri semper, aut aliam pro peccatis.
 
 
-[0492D] {#pl.150.0492d}
+[492D] {#pl.150.492d}
 Si vero super corporale vel super aliquem honestum pannum sanguis ceciderit, certumque fuerit quo ceciderit, pars illa panni in aliquo calice abluatur, et prima ablutio a fratribus absumatur, reliquae duae in sacrarium projiciantur. In primo autem capitulo dicta culpa, hi soli tantum, quorum negligentia hoc evenit, supradictam disciplinam sustineant; fratres vero omnes septem psalmos cum capitulis, et collecta, sicut superius dictum est, in monasterio dicant. Si ipsa die Brevis pro defuncto in capitulo lectus fuerit, prius canant Verba mea pergentes in ecclesiam; postea septem psalmos sicut superius dictum est.
 
 
-[0493A] {#pl.150.0493a}
+[493A] {#pl.150.493a}
 Si vero alio aliquo modo de hoc sacramento levior negligentia evenerit, ex judicio abbatis vel prioris leniori vindicta frater, cujus culpa hoc contigerit, puniatur.
 
 ### CAPUT XI. De rasura fratrum.
 
 
-[0493B] {#pl.150.0493b}
+[493B] {#pl.150.493b}
 CAPUT XI. De rasura fratrum.
 Qua die radendi sunt fratres citius solito pulsetur signum ad primam, vel ad tertiam, si ipsa tertia ante capitulum dici debet. In capitulo non diu sedeant, sed necessariis rebus explicitis surgentes pulsata tabula, dictoque Benedicite exeant in claustrum. Infantes ipsa die capitulum non teneant, sed statim post alios exeant, et in scholam suam pergant residentibus cunctis, et ad radendum paratis incipiat abbas, aut prior, quinque psalmos, id est Verba mea pro defunctis. Sacerdos hebdomadarius sedens dicat collectas; alter quoque hebdomadarius juxta eum sedeat, et cum eo psalmos teneat; post quinque psalmos dicant omnes canonicas horas, in quarum fine usque ad vesperas non dicat sacerdos Dominus vobiscum; nec Benedicamus Domino, sed post Per omnia saecula saeculorum, statim incipiat Adjutorium meum; post vesperas vero dicto Benedicamus Domino, psallantur vesperae mortuorum, dehinc completorium ut canonici; postea familiares psalmi horarum.
 
 
-[0493C] {#pl.150.0493c}
+[493C] {#pl.150.493c}
 Nullus in cuculla radatur, sed prius cuculla exutus, et frocco indutus, cuculla plicata et juxta se posita radatur. Ille qui radit frocco exutus sit.
 Juvenes qui sunt in custodia custodes suos radant; et custodes, ipsos juvenes. Quod si custos nequiverit aut nescierit radere, roget aliquem maturum fratrem, ut eum radat: ipse tamen custodiens ipsum juxta eum sedeat. Juvenes quoque, sive nutriti, sive de saeculo venientes, utrique tamen extra hujusmodi custodiam existentes non praesumant ut alter alterum radant, sed seniores ab illis et illi a senioribus radantur. Magistri pueros radant et ipsi a pueris radantur, si tamen hujusmodi scientiam habent.
 
 
-[0493D] {#pl.150.0493d}
+[493D] {#pl.150.493d}
 Hiemali tempore, quando pueri, et sanguine minuti, atque infirmi post capitulum accipiunt mistum, refectorarii primi se radant, et post psalmos, tam cito apparatum refectorii faciant, ut fratres accepturi mistum omnia parata inveniant.
 Quandiu psalmi dicuntur nemo tondeatur, 284 vel caput abluat, vel ungues incidat, nec extra claustrum sine licentia ire praesumat. Finitis psalmis dicat abbas, vel prior Benedicite, et responso Dominus, postea loquantur. Tunc lesciva in claustrum deferatur, et qui vult caput lavet, quisque sibi, nullus alii, praeter magistros infantum, qui parvulis pueris, qui id non possunt, capita lavare debent.
 
 
-[0494A] {#pl.150.0494a}
+[494A] {#pl.150.494a}
 Frater dum raditur, si signum ad horam sonuerit, induat cucullam super froccum, et pergat in chorum si tamen omnino barbam rasam aut omnino adhuc intactam habet, alioquin extra chorum maneat. Ipso die quo se radunt fratres mappae in refectorio mutandae sunt. Aliis diebus quando fratres in claustro loquuntur, qui necesse habet tonderi potest in claustro, sed per licentiam abbatis sive prioris.
 
 ### CAPUT XII. De sanguinis minutione.
 
 
-[0494B] {#pl.150.0494b}
+[494B] {#pl.150.494b}
 CAPUT XII. De sanguinis minutione.
 Licentia minuendi sanguinem omni tempore statim post capitulum petenda est, et cellerario indicanda hora minuendi est; in hieme, post evangelium majoris missae; in aestate, post nonam ante vesperas; in Quadragesima post vesperas. Cum ii qui minuendi sunt calceati nocturnalibus suis ad locum qui huic operi deputatus est venerint, versi ad orientem ante et retro inclinent, deinde priore eorum incipiente versum Deus, in adjutorium meum intende, ter dicant, et caetera, sicut in aestate post nonam in capitulo, quando fratres loquuntur in claustro. Si unus tantum fuerit, solus hoc faciat. Postea exuant froccos, et parent se ad minuendum.
 
 
-[0494C] {#pl.150.0494c}
+[494C] {#pl.150.494c}
 Silentium ibi omnino teneant, nisi necessitas loqui cogat quae differri aut non possit, aut non debeat. Quod si evenerit, breviter, et modeste et humillima voce id fiat.
 Chorum non cogantur intrare usque in crastinum post orationem primae, vel tertiae, quo tempore ante capitulum tertia dicitur; si plus indigent, petita licentia diutius extra chorum remaneant.
 Crastina die nocturnales suos calceent, duobus diebus mistum accipiant; cum ad ipsum mistum ventum fuerit, si tempus sit quo fratres semel reficiunt, simul omnes dicant versum, et ante mistum, et post mistum, cum psalmo Miserere mei, Deus, et reliquis eo modo quo dicitur a conventu, cum bis reficiunt omnes fratres. Benedictio a priore sacerdote detur, lectio ab uno aliquo memoriter recitetur; in refectorio totum fiat.
 
 
-[0494D] {#pl.150.0494d}
+[494D] {#pl.150.494d}
 In crastino minutionis clamatus aliquis minutorum surgat, et ad petendam veniam se offerat; aliquis vero eorum quibus minutio nota est, priori dicere debet quod frater ille minutus sit, et prior ei praecipere ut stando loquatur, et maxime si de vena brachii minutus sit, si culpa levis indulgeatur ei; si autem talis fuerit quae sine corporali disciplina dimitti non debeat, in aliud tempus differatur.
 Haec sunt tempora quibus fratres minui non debent, nisi necessitas cogat: si in crastino festivitas duodecim lectionum sit, exceptis Sabbatis Quadragesimae usque ad Passionem Domini, si crastina die festivitas trium lectionum sit, in qua missa in cappis celebretur, sicut sunt tres dies post Pascha, et tres post Pentecosten, quatuordecim dies ante Pascha, si ipsa die vel in crastino canonica jejunia sint, quae violari non possint; festivitas Omnium Sanctorum, quia in crastino omnes sacerdotes pro Defunctis missas celebrare, et reliqui psalmos pro missis ordinatos dicere debent.
 
 ### CAPUT XIII. De hebdomadario missae majoris.
 
 
-[0495A] {#pl.150.0495a}
+[495A] {#pl.150.495a}
 CAPUT XIII. De hebdomadario missae majoris.
 Cum sacerdoti majoris missae hebdomadario aliquid dormienti evenerit, propter quod ipsa die missam celebrare non debeat, si fuerit privata dies, non dimittat quidquam facere de suo officio, nisi missam, et benedictionem in refectorio, et completorium, quia aqua benedicta post completorium fratres aspergere ad ipsum pertinet qui completorium dixit et missam celebravit.
 
 
-[0495B] {#pl.150.0495b}
+[495B] {#pl.150.495b}
 Quod si duodecim lectiones fuerint, dimittat etiam vesperas, matutinas quoque laudes, si ad ipsas revestiri debeat sacerdos. Finita autem principali oratione, cum sacerdos revestitus, qui pro eo facit officium, exierit de choro, sacerdos hebdomadarius in quacunque parte chori sit, nullo exspectato signo compleat reliqua omnia quae sequuntur.
 Cum autem ipse hebdomadarius revestitus cantat vesperas, aut matutinas laudes, et completa principali oratione egreditur chorum ut exuatur, tunc uni de suo choro cui voluerit signum faciat ut agat pro eo commemorationem Sanctorum. 285 Qua completa, hebdomadarius reversus in chorum compleat quae sequuntur.
 
 ### CAPUT XIV. De itinerantibus fratribus.
 
 
-[0495C] {#pl.150.0495c}
+[495C] {#pl.150.495c}
 CAPUT XIV. De itinerantibus fratribus.
 Frater, in aliquod iter profecturus et in crastino non reversurus, accipiat benedictionem exeundi; si vero contigerit ut altera die revertatur, non accipiat benedictionem revertendi; si autem profecturus sperat se in crastino rediturum, non accipiat benedictionem eundi. Quod si evenerit ut ultra biduum moretur, reversus revertendi benedictionem accipiat. Ille vero frater qui, accepta pergendi benedictione, ultra biduum moratus fuerit, si ipso die quo redierit in aliquem locum extra monasterium perrexerit, et unius noctis moram fecerit, in crastino reversus omnes revertendi benedictiones accipiat, quia ex quo primum abiit non jacuit in monasterio. Si vero sine benedictione exeat, sperans se in crastino rediturum, et ita eveniat, atque ipsa die qua rediit extra monasterium, ubi una nocte moretur, in aliquem locum pergat, reversus ipsa die omnes revertendi benedictiones accipiat. Hoc propterea fit, quia duabus continuis noctibus extra monasterium fuit. In exeundo nullam benedictionem accipiat, nisi ultra biduum se moraturum existimet.
 
 
-[0495D] {#pl.150.0495d}
+[495D] {#pl.150.495d}
 Si frater quilibet de foris veniens accipiat utramque benedictionem, veniendi scilicet atque exeundi, nec sit ei opportunum statim, vel etiam per totam ipsam diem exire, ad quotcunque horas in monasterio fuerit accipiat benedictiones veniendi, exeundi vero minime; nisi forte contigerit eum ipsa nocte in monasterio remanere, tunc enim in crastino, si exire voluerit, suscipiat eam.
 
 
-[0496A] {#pl.150.0496a}
+[496A] {#pl.150.496a}
 Ad vesperas, vel ad completorium nunquam debet dari benedictio exeundi; frater, accepta benedictione, si priusquam de claustro exeat signum regularis horae sonuerit, cum caeteris in chorum pergat, et dicta hora, in viam suam vadat; si autem extra claustrum fuerit, et priusquam portam curiae egressus sit, ad regularem horam signum pulsatum fuerit, ad ecclesiam redeat et regularem horam extra chorum dicat, et postea viam suam teneat.
 
 
-[0496B] {#pl.150.0496b}
+[496B] {#pl.150.496b}
 Fasciolatus, aut cinctus, sive eum cappa, nunquam in claustrum introeat. Fratres in viam directi, cum horam regularem dicunt aut orationem faciunt, aut Deus in adjutorium meum, cum Gloria Patri dicunt, si dies talis est, sicut in monasterio, genua flectant, sed ante et retro nusquam faciant, nec cum falluntur, veniam petant, nisi sint in ecclesia, diebus quibus super formas orant dicturi aliquam horam, si equitant de equis descendant, et inchoata hora, ac venia petita, a manibus chirothecas, et a capitibus capitia auferant, et sic ascensis equis horam finiant.
 Quod si inter psallendum necessitas loquendi eveniat, finita locutione, iterum a capite horam incipiant; dum hora in hospitio canitur, aut cum manducant, froccis induti sint, aut solis cucullis cunctam psalmodiam, quam in nocte eis dicere commodum non est, equitantes per viam dicant, praeter eam quam in die dicere solent ad complendum ordinem, ad vitandam curiositatem, scurrilitatem, otiositatem, antequam dormitum vadant, completorium dicant. Quo dicto si grandis, quae vitari non debeat, necessitas loquendi eveniat, dicto versu, quam brevius fieri possit loquantur. Et si ante matutinas hoc accidat, completorium iterum dicant, et postea silentium teneant. Ubicunque monachus sit, tota nocte ante eum lumen ardeat.
 
 
-[0496C] {#pl.150.0496c}
+[496C] {#pl.150.496c}
 De monachis in viam directis hunc morem coenobia illa tenent quae nostro tempore nostri ordinis majorem auctoritatem habent. Beatus tamen Benedictus moram dierum non determinat, sed absolute imperat ut de itinere reversus monachus per omnes canonicas horas benedictionem accipiat.
 
 ### CAPUT XV. De silentio regulari.
 
 
-[0496D] {#pl.150.0496d}
+[496D] {#pl.150.496d}
 CAPUT XV. De silentio regulari.
 Cum regularis hora, praeter completorium, in monasterio canitur, nullus fratrum loquatur intra officinas totius monasterii, nec infra totam curiam, nec etiam in domo infirmorum, praeter illos quos tanta infirmitas angustiat ut eos interim silentium tenere non sinat. Completorium vero dum canitur, licet priori et eis qui per licentiam de completorio remanent, de utilibus et necessariis rebus loqui.
 Similiter dum regularem horam fratres in ecclesia dicunt, nullus comedat in refectorio, excepto solo completorio; tunc enim licet eis qui, aliqua utilitate impediti, ante illam horam se expedire non possunt, et fratribus qui deforis veniunt, comedere 286 in refectorio. Qui si ante collationem incipientes comedere circa finem completorii coenam suam commode explere non valent, licet eis a mensa surgere, et in monasterium ad benedictionem ire, et postea in refectorium ad complendam coenam redire.
@@ -730,53 +729,53 @@ Similiter dum regularem horam fratres in ecclesia dicunt, nullus comedat in refe
 ### CAPUT XVI. De culpis et satisfactionibus.
 
 
-[0497A] {#pl.150.0497a}
+[497A] {#pl.150.497a}
 CAPUT XVI. De culpis et satisfactionibus.
 Ad levis culpae satisfactionem adjudicatus frater a communi mensa separatur, usurus cibo et potu quibus alii fratres, nisi ei nominatim fuerit interdictum, refecturus hora nona, si fratres sexta, vel ad vesperam, si fratres hora nona.
 
 
-[0497B] {#pl.150.0497b}
+[497B] {#pl.150.497b}
 In monasterio et in capitulo, in loco ubi solet esse, sit aut ultimus omnium, aut inter utrumque, secundum quod culpa fuerit et abbas praeceperit.
 In ecclesia missam non celebret, epistolam vel lectionem, evangelium non legat, responsorium non canat, antiphonam super psalmos non imponat, nec aliquid hujusmodi, nisi cum caeteris agat, ad candelabrum, vel ad thuribulum non se revestiat, ad offerendam vel ad pacem non accedat.
 Circa finem regulariter instituti operis Dei, tam in nocte quam in die, cum incipiunt Kyrie eleison, prosternat se ante gradum ubi benedictiones accipiuntur, ibique tandiu prostratus jaceat, usquequo dicatur Qui tecum vivit; si festivitas duodecim lectionum eveniat, tandiu ab hac satisfactione quiescat quousque privati dies redeant; dum fratres in refectorio comedunt, ipse sit in ecclesia.
 
 
-[0497C] {#pl.150.0497c}
+[497C] {#pl.150.497c}
 Cum abbati placuerit ab hac satisfactione eum absolvere, si in monasterio fuerit in conventu, mittat ad illum, cum prostratus fuerit, unum de prioribus qui circa eum sunt, qui ex parte ipsius signum prostrato faciat, ut surgat, qui statim surgens humiliter inclinet abbati, et ad locum suum vadat. Porro si abbas in capitulo sederit, rogantibus fratribus, dicat ei: Indulta sit vobis haec levis culpae satisfactio, vel aliquid hujusmodi, et ille frater statim surgat, et ad pedes abbatis vadat, et postea in locum suum revertatur.
 
 
-[0497D] {#pl.150.0497d}
+[497D] {#pl.150.497d}
 Si abbas in itinere fuerit, licet priori, vel ei qui ordinem tenet, absente priore, hoc totum facere.
 Si frater aliquis (quod Deus avertat!) culpam gravem commiserit, et ipsa culpa manifestata secreto emendari competenter nequiverit, in capitulo ante abbatem in conventu fratrum examinetur, et communi judicio frater ille corporalem disciplinam acriter patiatur, et in gravis culpae satisfactione esse jubeatur. Qui accepta disciplina vestitus atque cinctus, cultellum suum ibi deponat caput suum capulio cooperiat, et cum summo silentio ad locum huic negotio ordinatum pergat, praecedente fratre illo, qui clavem ipsius loci servat; tunc abbas provideat unum de senioribus, cui eum custodiendum secure possit committere, qui eum ad horas ducere, et post horas ad locum suum debeat eum reducere. Qui senior post capitulum secreto ab abbate inquirat quo ordine frater ille vivet, et quid aut qua hora comedere debeat, loquatur ei frater ille, et alii quibus abbas praeceperit, caeterorum autem nemo illi societur, neque colloquatur.
 
 
-[0498A] {#pl.150.0498a}
+[498A] {#pl.150.498a}
 Cum pulsatur signum ad horam, custode suo ducente, cooperto capite, ante ostium monasterii veniat, et, si conventus adhuc monasterium non intravit, quousque totus introeat ibi prostratus jaceat; si vero jam intravit, stet ibi, et inclinet, et genua flectat, sicut fratres qui in choro sunt, dum cantatur hora, si aliqui fratres juxta se transierint, humiliter inclinet eis. Transeunte tunc abbate prostratus veniam petat, si frater ille juxta se eum transire cognoverit. Finitis horis regularibus, exeuntium ab ecclesia pedibus, cooperto capite, prosternatur quousque omnes pertranseant. Egredientes vero dicant ei sub silentio Misereatur tibi Deus. Egressis omnibus operto capite, custode suo eum praecedente, ad locum unde venit revertatur.
 
 
-[0498B] {#pl.150.0498b}
+[498B] {#pl.150.498b}
 In capitulum, statutis ab abbate diebus, praedicto custode eum ducente, veniat, et corporale judicium humiliter et patienter sustineat, de cibo et potu competens ei misericordia impendatur, ne forte nimiis angustiis oppressus immoderata tristitia absorbeatur, hoc modo tractetur quoadusque humilitate et patientia et emendationis promissione adjunctis fratrum precibus misericordiam consequatur.
 
 
-[0498C] {#pl.150.0498c}
+[498C] {#pl.150.498c}
 Qua vero die, precantibus fratribus, decreverit abbas misericordiam ei impendere, eo modo quo superius dictum est in capitulum veniat, prostratus culpam suam fateatur, et emendationem promittat, et misericordiam quaerat; jussus surgere frequenter se prosternat, et eadem verba, et similia dicat, cessaturus cum abbas dixerit ei: Sufficiat. Postea jubeatur exuere et corporalis disciplinae 287 judicium sustinere. Quo facto, dicat ei abbas: Motus fratrum nostrorum precibus, et patientia et humilitate vestra et promissione emendationis vestrae, hanc misericordiam vobis impendo, ut dehinc cum fratribus sitis in refectorio, in loco, quem vobis designabimus, comedatis, disciplinam corporalem pro hac culpa ulterius non suscipiatis, de caeteris ad comprobandum adhuc humilitatem et patientiam vestram, ita vos habete, sicut frater qui in levis culpae poenitentia esse jubetur, excepto quod incoepto Kyrie eleison, ad gradum vos non prosternetis, sed expleta regulari hora, in loco in quo stabitis, sicut beatus Benedictus praecipit, flexis ad terram genibus, sicut qui in psalmo fallitur, humiliter satisfacietis. Hoc audito frater ille ad pedes abbatis vadat, et rediens in locum, in quo stabat, tres genuum flexiones, ante scilicet et ad dexteram et ad sinistram cum omni devotione faciat, gratias referens fratribus quia pro se rogaverint, et humiliter supplicans quatenus adhuc rogare dignentur. Postea designet abbas ei locum ubi debet esse, et eo praecipiente sessum vadat.
 
 
-[0499A] {#pl.150.0499a}
+[499A] {#pl.150.499a}
 Haec quidem culpa ad abbatem proprie pertinet corrigenda; qui tamen si desit a patria, nec ad praesens, ut veniat exspectatur, a priore corrigi potest totius congregationis assensu.
 Si frater peccans peccatum suum defendere potius quam cognoscere et emendare voluerit, proclamatus etiam abbati vel priori contumaciter respondere praesumpserit, admonitus quoque ut resipiscat in sua pertinacia permanere decreverit, hunc talem surgentes fratres quot et quibus jussum fuerit violenter arripiant, et in carcerem hujusmodi arrogantibus deputatum trahant, vel ferant, ibique depositus tandiu servata discretione affligatur, quousque superbiam deponat, culpam cognoscat, humiliter emendationem promittat. Quod si inspirante Deo evenerit, res prius in capitulo ostendatur, dehinc a fratre, cui hujusmodi cura injuncta sit, in capitulum deducatur, introeat autem vel nudus, sicut fugitivus monachus, vel indutus, prout res poposcerit, considerata qualitate et quantitate vel praecedentis culpae vel subsequentis arrogantiae; postea tractetur sicut superius dictum est, hoc est, vel graviter, si gravi; vel leviter, si levi culpae fuerit deputatus.
 
 
-[0499B] {#pl.150.0499b}
+[499B] {#pl.150.499b}
 Quod si spiritu diabolico plenus superbire magis quam promittere emendationem elegerit, adhibeantur ei de toto conventu orationum suffragia. Si vero abbas nec sic suam industriam praevalere conspexerit, prudenter tractet cum consilio omnium fratrum utrum expediat eum vel diutius detineri, vel de monasterio expelli.
 
 
-[0499C] {#pl.150.0499c}
+[499C] {#pl.150.499c}
 Fugitivus de monasterio monachus, si reversum ad monasterium suscipiendum eum esse abbas judicaverit, hoc modo suscipiatur. In hospitali domo aliquantis diebus primum maneat, ad claustrum, vel ad officinas claustri, vel ad monasterium, nisi jussus nullatenus accedat, ut interim poenitudinis suae, et humilitatis, et patientiae aliquod documentum ostendat, nullus frater secum conversetur, nullus ei in aliquo consortio, vel colloquio conjungatur, nisi ei ab abbate, vel a priore, vel ab eo qui servat ordinem jubeatur.
 Ea vero die qua in capitulum intraturus est, in locutorio vestimentis suis se exuat, staminia, si habitum non reliquit, circumposito cingulo se circumcingat, sinistro brachio cucullam plicatam, et in dextera manu virgas sumat, et sic nudis pedibus, et nudo desuper corpore ducente eum fratre cui injunctum fuerit, in capitulum veniat. Quo ingressus, in loco ubi prosterni solet statim se prosternat, interrogatus more solito culpam dicat; dehinc sedens corporalem disciplinam ad imperium abbatis suscipiat. Qua suscepta, cuculla tantum ibi induta, sicut venit, sed non ferens virgas, in locutorium redeat, ibi se calceet et regulariter induat, et in capitulum rediens, tandiu se prosternat, donec ab abbate dicatur ei: Sufficiat. Injungatur ei satisfactio gravis culpae, et in ipsa satisfactione habeat se, sicut superius dictum est, cum de gravi culpa ageretur.
 
 
-[0500A] {#pl.150.0500a}
+[500A] {#pl.150.500a}
 Si abjectis monachi vestimentis in saeculari babitu ad monasterium redit, servatis circa eum caeteris, quae superius dicta sunt, saeculari veste in qua reversus est circumcinctus, sicut supra de staminia dictum est, et non portans cucullam, capitulum ingrediatur, et post susceptam disciplinam, cuculla a camerario ante ipsum posita, ab eo suscipiatur, et ibi statim induatur.
 
 ### CAPUT XVII. De novitiis suscipiendis.
@@ -784,60 +783,60 @@ CAPUT XVII. De novitiis suscipiendis.
 Veniens aliquis ad conversionem de saeculo, in primis, sicut alii hospites, suscipiatur in hospitio; cujus voluntate 288 cognita, frater, qui cellae hospitum procurator est, abbati, vel absente abbate, ei qui ordinem tenet rem nuntiet. Loquatur cum eo abbas, vel prior, vel aliquis spiritualis frater cui injunctum fuerit. Quod si desiderium petentis ex Deo esse cognoverit, ostendatur res fratribus in capitulo, quorum audito consilio, si suscipiendum eum esse abbas decreverit, statuta die, ducente eum praedicto hospitum susceptore, et doctus ab eodem qualiter petitionem facere debeat, in capitulum veniat, in loco, ubi prosterni solet, se prosternat, interrogatus quid dicat, quam humiliter poterit, in his, vel in similibus verbis petitionem suam faciat: « Dei misericordiam, et vestram societatem, et fraternitatem hujus loci requiro; in hoc monasterio monachus fieri, et Deo servire desidero. » Respondet ei abbas, vel qui loco abbatis ordini praeest: « Societatem, et consortium electorum suorum concedat vobis omnipotens Deus; » et responso a toto conventu, « Amen, » jussus surgere surgat, pronuntientur ei dura et aspera, quae in hoc ordine perferunt qui pie et regulariter vivere volunt. Item duriora et asperiora, quae, si indisciplinate se habeat, sibi poterunt evenire. Quibus auditis, si adhuc in proposito suo perstiterit, et duriora et asperiora se paratum perferre promiserit, respondeatur ei ab eo qui capitulum tenet: « Dominus Jesus Christus sic perficiat in vobis quod pro ejus amore promittitis ut ejus gratiam et vitam aeternam habere possitis. » Et respondentibus omnibus, « Amen, » subjungat: « Et nos pro ejus amore hoc tenore concedimus vobis, quod tam humiliter, et tam constanter requiritis. » Hoc audito novitius vadat, et humiliter osculetur pedes ipsius. Tunc ipso praecipiente ducat eum magister novitiorum in ecclesiam, ibique coram quolibet altari extra chorum sedens praestoletur, donec capitulum finiatur.
 
 
-[0500D] {#pl.150.0500d}
+[500D] {#pl.150.500d}
 Quo finito, ducat eum praedictus magister suus in cellam camerarii, vel in aliam domum, ubi id quod agendum est, opportunius fieri possit, benedicta sibi prius corona, si laicus sit, cum antiphonis, et psalmis, et collectis, ad hoc officium ordinatis, vel in ecclesia ante introitum missae ad gradum ubi benedictiones fratres accipiunt, vel in capella infirmorum, aut in capella abbatis, secundum quod ipsi abbati placuerit. Ductus itaque novitius sive laicus, sive clericus, in praedictum locum tondeatur, et radatur more monachorum; dehinc vestibus saecularibus exuatur et rebus monasterii regularibus, praeter cucullam, capilio assuto tunicae induatur. Dum haec aguntur a fratribus quibus injunctum fuerit, septem poenitentiales psalmi in directum dicantur. Sic paratus ducatur in conventum fratrum; in choro, si clericus est, ultimus sit in ordine clericorum; si laicus, laicorum, et ad processionem, similiter in capitulo, et refectorio, sicut est ordo conversionis ejus.
 
 
-[0501A] {#pl.150.0501a}
+[501A] {#pl.150.501a}
 In cella novitiorum dormiat, aut in dormitorio, si coenobium hujusmodi cellam non habet. In conventu non legat, solus non cantet, ad missam non offerat, pacem non sumat, in claustro separatim sedeat cum magistro suo in loco novitiis deputato, nullus ei loquatur aut signum faciat absque magistri sui licentia; magister talis sit qui exemplo vitae et verbo doctrinae possit eum de anima sua monere et ordinem docere.
 
 
-[0501B] {#pl.150.0501b}
+[501B] {#pl.150.501b}
 Loquentibus in claustro fratribus, si quis amore Dei et zelo justitiae ad eum venire, eumque vel arguero vel monere voluerit, licet ut veniat, et, accepta a magistro licentia, quod dicere voluerit dicat; facto autem clamore, statim surgens coram magistro suo, sicut fratres in capitulo, veniam petat non sessurus, donec, emendatione promissa, idem magister praecipiat. Et de levibus quidem culpis hoc modo agatur; pro majoribus autem culpis, aut in capitulo, pro quantitate culpae corripiatur aut, si ibi cella novitiorum est, in ea quemadmodum in capitulo increpetur et verberetur; de capitulo, facto sermone, quotidie exeat, et interim in monasterio maneat, nisi pro majori culpa, ut dictum est, castigandus remaneat; de his culpis, quas in saeculo gessit, et quae in hoc ordine sibi evenerunt, vel eveniunt, frequentes confessiones faciat abbati, priori, spiritualibus fratribus quibus haec cura injuncta est.
 
 
-[0501C] {#pl.150.0501c}
+[501C] {#pl.150.501c}
 Transactis plerisque diebus, si vita ejus fratribus, et fratrum conversatio sibi placuerit, monendus est a magistro suo quatenus roget priorem et aliquos majores fratres, ut et ipsi pro eo intercedant apud abbatem pro benedictione tribuenda, et professione suscipienda. Quod si eum benedicere abbati non placuerit, statuta die in capitulo finito sermone, in loco ubi solet se prosternat, prostratusque pro impetranda benedictione petitionem faciat. Jusso eo surgere, narrentur ei rerum dura et gravia quae in nostro ordine a sanctis Patribus sunt instituta. Qui si haec omnia et adhuc graviora, si necesse fuerit, humiliter et patienter se ferre paratum esse responderit, interroget abbas considentes fratres quid inde sentiant, et utrum precibus ejus annuendum esse concedant. Quibus respondentibus se 289 libenter concedere, adjungat: Et nos concedimus in nomine Domini. Quo dicto vadat ad pedes abbatis, vel ejus qui ordini praeest, si abbas deest, dehinc reversus in locum, in quo stabat, flexis ad terram genibus, humiliter inclinet ante et ad dextram et ad sinistram, gratias referens fratribus pro misericordia eorum precibus sibi impensa. Postea praecipiente abbate cum magistro suo exeat, finitoque capitulo, si scribendi scientiam habet professionem suam scribat, aut si nescit scribere alium roget, qui pro se scribat; ipse tamen in fine ipsius professionis signum crucis faciat, deinde ablato a tunica caputio usque ad horam benedictionis suae, extra chorum maneat.
 
 
-[0502A] {#pl.150.0502a}
+[502A] {#pl.150.502a}
 Cantor vero procurare sibi debet membranam et incaustum, et scriptorem, si nescit scribere; hora benedicendi in arbitrio abbatis est, videlicet aut ante introitum missae, si missam non celebrat, aut post evangelium, sive missam celebret, sive non. Ipse tamen in consecratione monachi, si ei commodum est, missam celebrare debet, sicut canones praecipiunt.
 Lecto igitur evangelio, intrante chorum novitio, praecedente eum magistro suo, incipiente dextero choro, dicat conventus psalmum Miserere mei, Deus. Novitius ante altare veniens super gradum se prosternat, dictoque psalmo surgens professionem suam legat, et super altare ponat. Quod si ignarus litterarum est, magister suus debet eam pro eo legere, et ipse novitius super altare ponere. Quo facto, flexis coram altari genibus, veniam petat, et postea ad locum ubi se prostravit rediens versum Suscipe me, Domine, ter dicat, ibique inter dicendum ter genua flectat; quem versum ter repetens conventus, adjungat ad ultimum Gloria Patri, Kyrie eleison, Christe eleison, Kyrie eleison, Pater noster. Conventu incipiente, Gloria Patri, novitius inclinatus pervolvat se in circuitum, et statim prosternat se. Abbas, dicto Et ne nos inducas in tentationem, et responso Sed libera nos a malo, incipiat psalmum De profundis; quo finito a conventu, cum Gloria Patri, adjungat Salvum fac servum tuum, Mitte ei, Domine, auxilium de sancto, Nihil proficiat inimicus in eo, Esto ei, Domine, turris fortitudinis, Domine, exaudi orationem meam, Dominus vobiscum; deinde collectam Deus, indulgentiae Pater; item aliam Deus, qui per coaeternum; item aliam Domine Jesu Christe, qui es via. Dictis his tribus collectis singulis cum integro Per Dominum nostrum, incipiat abbas hymnum Veni, creator Spiritus. Quo a conventu devote et solemniter decantato, dicat collectam Sancte Spiritus, qui te Deum ac Dominum. Qua dicta, surgat novitius, et spargat super eum abbas aquam benedictam; eoque stante benedicatur cuculla, et aspergatur aqua benedicta; qua benedicta accedat novitius ad abbatem et flexis genibus, stet ante eum, quem tunica exuens abbas dicat: « Exuat te Dominus veterem hominem cum actibus suis. » Et induens eum cuculla subjungat: « Induat te Dominus novum hominem, qui secundum Deum creatus est in justitia, et sanctitate veritatis. » Ad utrumque respondeant audientes fratres, « Amen. » Subsequatur super eum flexis genibus inclinatum Oratio Deus misericors, Deus clemens. Qua dicta, osculetur eum abbas, induens caput ejus caputio; dehinc ducatur per chorum ad osculandum omnes fratres, ultimus collocetur.
 
 
-[0502D] {#pl.150.0502d}
+[502D] {#pl.150.502d}
 Tribus diebus communionem corporis et sanguinis Christi accipiat. Tertia die ad pacem missae auferat ei caputium de capite abbas, vel cui abbas praeceperit, si ipse id faciendi opportunitatem non habet. Ante hanc horam, ex quo benedictus est, summum silentium teneat; de capitulo, facto sermone, exeat, ad processionem non vadat, cuculla indutus cucullato capite dormiat. In primo autem capitulo, quo ei licet loqui, debet magister ejus de eo memoriam habere coram abbate, dicens: « Domine, si placeret vobis praecipere, posset iste frater ab hac die in antea legere et cantare in conventu, sicut alii fratres: » respondente abbate: « Faciat cum Dei benedictione, » inclinet ipse novitius ad abbatem de loco in quo sedet.
 
 
-[0503A] {#pl.150.0503a}
+[503A] {#pl.150.503a}
 Ex illa die cujuscunque ordinis sit habeat licentiam exsequendi omnia quae sui ordinis sunt, nisi sit sacerdos, ipsi enim infra primum conversionis suae annum missam celebrare non licet, nisi in saeculo probatae castitatis fuerit, et abbas pro hac re specialem ei licentiam dederit.
 
 
-[0503B] {#pl.150.0503b}
+[503B] {#pl.150.503b}
 Offerendus puer, facta sibi prius corona, manibus portans hostiam, et calicem cum vino, sicut mos est, post evangelium sacerdoti qui missam celebrat a parentibus offeratur. Qua oblatione a sacerdote suscepta, involvant praedicti parentes manus pueri in palla, qua altare coopertum est, et cujus pars anterius pendet, et tunc suscipiat eum abbas. Quo facto, praefati parentes coram Deo et sanctis ejus statim promittant quod per se, aut a se suppositam personam susceptum ordinem puer nunquam relinquat, neque se ei aliquid scienter daturos, unde puer, 290 quod absit! perire possit; hanc promissionem prius scriptam coram testibus verbis ibi prius edicant, et postea super altare ponant.
 
 
-[0503C] {#pl.150.0503c}
+[503C] {#pl.150.503c}
 His expletis, benedicat abbas cucullam, et exuens puerum cappa, vel pellibus, vel aliqua hujusmodi chlamyde, dicat: « Exuat te Dominus veterem hominem, » ut supra, et induens eum cuculla, subjungat: « Induat te Dominus novum hominem, » et caetera. Dehinc ducatur ad radendum et vestiendum, sicut nostri ordinis consuetudo est. Cum vero adulta aetate facturus professionem fuerit, fiant ei caetera, quae superius debere fieri converso jam diximus; hoc enim, quod modo factum est, iterari non oportet.
 
 ### CAPUT XVIII. De capitulo regulari.
 
 
-[0503D] {#pl.150.0503d}
+[503D] {#pl.150.503d}
 CAPUT XVIII. De capitulo regulari.
 Omni die minimi signi, ad designandum capitulum, incipiente sono, fratres omnes qui sedent in choro statim surgere, et versi ad orientem interim debent stare; fratres quoque, qui alicubi in monasterio sunt, chorum intrare. Nullus eorum librum teneat, nullus in libro aliquid legat, aut inspiciat; nullus in claustro pro qualibet occasione tunc sedeat; praedicti signi cessante sonitu, praecedentem priorem sequantur alii, sicut est ordo conversionis eorum.
 Considentibus fratribus in capitulo, ad nutum ordinem tenentis, petita benedictione, lectis et pronuntiatis quae legi et considerari consuetudo est, facto sermone, dicto « Loquamur de ordine nostro, » si clamatur aliquis qui commune cum uno, aut pluribus nomen habeat nisi clamans ita discernat et determinet ut nulla dubitatio possit esse, omnes qui ejusdem nominis sunt, cujus est ille qui clamatur, statim debent surgere, et ad venias humiliter se praesentare, donec clamator determinate eligat de quo dicat; ipsa autem determinatio ab ordinibus, vel officiis, si possit fieri, debet esse hoc modo: Domnus Eduardus presbiter, diaconus, subdiaconus, secretarius, magister infantium, vel juvenum, vel aliquid hujusmodi non archidiaconus, non Londoniensis, non aliquid cognominatum de saeculo.
 
 
-[0504A] {#pl.150.0504a}
+[504A] {#pl.150.504a}
 Clamator, ei super quem clamatorem [ f., clamorem] facit, in ipso capitulo judicium non faciat. Interrogatus more solito, qui prosternitur, ad omnes venias « Mea culpa dicat, » excepto cum societatem postulat, aut obedientiae absolutionem, aut cum aliquis frater minimam petit, pro suo propinquo, noviter, et postquam ad ordinem venit defuncto, patre scilicet, matre, fratre, sorore, vel cum unus, aut plures pro eo qui in gravis culpae satisfactione positus est, misericordiam petunt, vel cum aliquis frater in longum iter profecturus est, aut cum aliquid magnum et arduum, et suis viribus impar fratri injungitur; in his et in hujusmodi, hoc modo respondetur: « Dei misericordiam, et vestram requiro, et obsecro, » et caetera, sicut ratio rei, pro qua petitur, postulat.
 
 
-[0504C] {#pl.150.0504c}
+[504C] {#pl.150.504c}
 Suscepturus judicium, aut sola grossiori virga super stamineum verberetur, et prostratus jaceat, aut pluribus gracilioribus virgis, et nudus sedeat, utrumque ad arbitrium ejus qui praeest ordini, considerata qualitate et quantitate culpae, dum corporalis disciplina infertur, fratres omnes inclinato capite debent esse, et pio et fraterno affectu compassionem super eum habere. Interim in capitulo nemo debet loqui, nemo ad illum aspicere exceptis gravibus personis, quibus licet pro eo intercedere. Clamatus, super eum a quo clamatus est, in ipso capitulo clamorem facere non licet, disciplinam corporalem inferat, quicunque ille sit cui ab abbate vel priore injungitur, hoc observato, ne infantibus vel juvenibus, aut novitiis id facere injungatur; nemo ibi cum uno, aut pluribus secreto loquatur, quidquid quis loquitur a rectore ordinis, et a toto conventu audiatur.
 
 
-[0504D] {#pl.150.0504d}
+[504D] {#pl.150.504d}
 Sermo tantum sit de utilibus, et de iis quae ad ordinem pertinent, loquente uno taceant alii; verba loquentis nemo interrumpat praeter eum qui rector est ordinis, cui licet loquenti praecipere ut sileat, si forte ei sermo ille superfluus, et inutilis videatur. Rectore ordinis incipiente loqui, etiam si aliquis loquebatur, taceat, et ab omnibus silentium summum fiat.
 
 ### CAPUT XIX. Si quis frater altiori gradu donetur.
@@ -845,189 +844,189 @@ CAPUT XIX. Si quis frater altiori gradu donetur.
 Si placet abbati aliquem fratrem pro suis meritis honorare, et considerata personae ejus honestate, in superiori loco statuere, audito, frater ille, ab abbate sedente in capitulo. Ite superius sedere juxta illum fratrem; statim surgens ad pedes abbatis vadat, et postea ad locum ubi ei praecipitur sessum pergat, et ex illa die 291 in monasterio, et processione et refectorio ipsum locum habeat; laicum conversum beatus Benedictus non praecipit taliter promoveri. Si tamen abbati promovere eum placuerit, locum, quem in capitulo suscipit, in refectorio etiam tenebit, in monasterio vero, et processione, super eos conversos esse jubebitur, quibus frater ille, juxta quem locum habet, prior esse dignoscitur.
 
 
-[0505A] {#pl.150.0505a}
+[505A] {#pl.150.505a}
 Evenire potest cum hujusmodi promotio ordinatur ut absentes sint aliqui fratres honesti et bonis actionibus praediti; quibus prior sit frater ille, juxta quem promotus sedere jubetur; et ideo determinate oportet ei in capitulo dici utrum super ipsos etiam absentes, cum redierint, esse debeat. Ingrediens frater capitulum loquentibus aliis Benedicite dicat. Egrediens vero si est reversurus nec ante et retro faciat, nec Benedicite dicat; si non est reversurus, utrumque agat.
 
 ### CAPUT XX. De confraternitate.
 
 
-[0505B] {#pl.150.0505b}
+[505B] {#pl.150.505b}
 CAPUT XX. De confraternitate.
 Monachus petiturus concedi sibi societatem et beneficium monasterii, introductus in capitulum, Benedicite dicat; deinde prostratus ad gradum ubi consuetudo est, interrogatus quid dicat, humili et devoto corde in his verbis respondeat: « Peto per misericordiam Dei et vestram, et omnium istorum seniorum societatem et beneficium hujus monasterii: » quo dicto, respondeat abbas: « Omnipotens Dominus concedat vobis quod quaeritis et ipse praestet vobis consortium electorum suorum. » Postea jussus surgere accedat ad abbatem, et ab eo per librum regulae sumat monasterii societatem. Qua sumpta, acceptoque ab eo osculo inclinet se ad pedes abbatis, deinde osculetur omnes fratres in circuitu. Quo facto revertatur ad locum ubi se prostravit, ibique tres genuum flexiones solito more faciat. Fratres vero inclinent ei, dehinc praecipiente abbate sessum vadat, designato ei prius loco, ubi sedere debeat.
 
 
-[0505C] {#pl.150.0505c}
+[505C] {#pl.150.505c}
 Porro si abbas fuerit, ingrediente eo in capitulum, totus conventus ei assurgat, et tandiu stet quousque humo prostratos, sicut superius, petitionem faciat, et erectus cum monachis suis societatem suscipiat, eaque suscepta juxta abbatem consideat; monachi vero, ejus societate suscepta, reversi ad locum, ubi se prostraverunt, tres genuum flexiones, sicut superius dictum est, faciant. Egredientes fratres de capitulo osculentur abbas et monachi ejus.
 
 
-[0505D] {#pl.150.0505d}
+[505D] {#pl.150.505d}
 Si major congregatio fuerit, ab osculo cessari potest, quod in multis jam coenobiis fieri consuevit; si saecularis persona fuerit ante abbatem, vel juxta abbatem; si honorabilis persona sit, sedeat; postea ostensa ejus petitione fratribus, per textum Evangelii societatem suscipiat; dehinc ad osculandum fratres, si mulier non sit, in circuitu pergat.
 
 ### CAPUT XXI. De disciplina puerorum.
 CAPUT XXI. De disciplina puerorum.
 
 
-[0506A] {#pl.150.0506a}
+[506A] {#pl.150.506a}
 Tali hora prior mane ad excitandos fratres sonitum debet facere, ut pueri factis solitis orationibus, in claustro valeant legere. Qui cum legere inchoant alte, quandiu legunt separati ab invicem ita sedeant ut alter alterum nec manibus nec vestibus contingere possit. Infans infanti non signo minuere, non verbo aliquid dicere, nisi vidente atque audiente magistro praesumat, non de loco in quo sedet sine praecepto vel licentia surgat.
 Quocunque pergunt infantes unus magister inter duos infantes sit. Transeuntes ante fratres inclinent fratribus, et fratres eis sedentes tantum; duobus una laterna sufficiat; si tres fuerint, tertius alteram portet; si plures fuerint, hoc ordine disponantur: in nullius manum aliquid dent; de nullius manu aliquid accipiant nisi abbatis, prioris majoris, magistri eorum, et hoc non ubique, sed in congruis locis, ubi aliter esse non possit, aut non debeat; cantor quoque, cum in scholis eorum est, potest librum in quo cantari aut legi debet, dare eis, et accipere ab eis. Ad altare si serviunt, dant etiam ibi et accipiunt, sicut ordines eorum exposcunt. In capitulo suo vapulent, sicut majores in majori capitulo.
 
 
-[0506B] {#pl.150.0506b}
+[506B] {#pl.150.506b}
 Confessuri ad abbatem, vel ad priorem vadant, vel ad eos quos specialiter in capitulo designaverit abbas, dum confitetur unus, sedeat alter in suppedaneo, magistro eorum extra capitulum sedente in proximo.
 Si post versum, qui ante cibum dicitur, ingrediuntur refectorium, vel post Gloriam primi psalmi ad horas intrant chorum, ipsi quidem ad loca sua vadant, solito more inclinent; magister vero eorum ad loca quae tardantibus instituta sunt eat.
 
 
-[0506C] {#pl.150.0506c}
+[506C] {#pl.150.506c}
 292 Puero, qui ante mensam abbatis servit, abstinentia cibi vel potus sine ejus praecepto minime injungatur. Quod si praecipiente eo injungitur, aut ei indulgeatur, aut interim a mensa abbatis removeatur, in choro praesente abbate, nisi praecepto ejus, nullus eos percutiat, nullus exuere faciat. Absente eo, cantor de iis quae sui officii sunt eos castiget. Prior vero de caeteris in quibus se leviter habent. Ubicunque sint praeter personas superius designatas, nullus eis signum faciat, nullus arrideat.
 
 
-[0506D] {#pl.150.0506d}
+[506D] {#pl.150.506d}
 In scholam eorum nullus ingrediatur, nullus cum eis alicubi loquatur, nisi sibi ab abbate vel priore ingrediendi vel loquendi licentia concedatur.
 Meridianis horis in lectis suis nunquam legant, nihil aliud ibi agant, sed cooperti tantum quiescant: unus, super alios magistros, sit magister eorum maturus et discretus, qui, auditis clamoribus, culpas delinquentium moderata discretione sciat vel punire vel indulgere. Collocatis in lectis suis assistant magistri, dum sint cooperti, in nocte cum accensis candelis.
 Juvenes, tam nutriti quam de saeculo venientes qui magistris custodiendi commendantur, in multis, sicut infantes de quibus superius dictum est, custodiantur. Remoti, ut supra, a se invicem sedeant; extra locum custodiae suae sine custode nusquam procedant; duo, et duo laternas ferant; abbati, vel priori et nulli alii, nisi specialiter designatum sit, confessiones suas faciant. Meridianis horis in lectis suis non debent legere, non scribere, non quidpiam operis facere, sed cooperti tantum quiescere, lectos suos ante vel inter lectos magistrorum habere. Si necesse habent surgere, prius magistros excitent, et postea accensa laterna, si nox est, ad necessitates suas explendas, cum magistris ambulent.
 
 
-[0507A] {#pl.150.0507a}
+[507A] {#pl.150.507a}
 Praeter abbatem, priorem magistrosque eorum, nulli liberum sit in loco custodiae eorum deputato sedere, nec verbo nec signo aliquid eis innotescere, nisi accepta licentia ab abbate, vel priore; quae licentia cum conceditur, magister sedere debet inter juvenem et eum qui juveni loquitur. Juvenis cum juvene non loquatur, nisi audiente et intelligente magistro quid utrinque dicatur. Magistri inter eos sedeant, vel ante illos, sic ut eos, cum volunt, conspicere valeant.
 
 
-[0507B] {#pl.150.0507b}
+[507B] {#pl.150.507b}
 Cum dormitum vadunt, tandiu stent ante ipsos magistri, usque dum ipsi juvenes in lectis jaceant cooperti. Si nox est cum candelis accensis assistant. In monasterio, capitulo, refectorio, processione misti sint senioribus, non observato, si necesse sit, ordine conversionis eorum. Si ad mensam legunt, vel de coquina serviunt, surgentibus a mensa fratribus cum eis ad monasterium vadant, et dicto, Et ne nos, cum custodibus ad refectorium revertantur; duo simul, aut plures, si fieri possit, de conventu remaneant. Quod si paucitas majorum, et pluralitas juvenum aliter agendum coegerit, sufficientes eis custodes deputentur.
 
 
-[0507C] {#pl.150.0507c}
+[507C] {#pl.150.507c}
 Porro, si custodia illa juvenum, quae in nonnullis coenobiis tenetur, magis placet, ut videlicet in diversis ac separatis ab invicem locis per claustrum sedeant, singuli singulos, aut plures, si tanta copia est, custodes habeant; singuli singulas laternas in nocte ferant. Custos juvenem non relinquat, nisi commendatum alicui fratri, in quo, et de quo bene confidat. Omnis denique custodia ei adhibeatur quae superius descripta est.
 
 ### CAPUT XXII. De misericordia concessa debilibus.
 CAPUT XXII. De misericordia concessa debilibus.
 
 
-[0507D] {#pl.150.0507d}
+[507D] {#pl.150.507d}
 Frater aliqua sui corporis incommoditate detentus, si conventum sequi non potest, humiliter prius in capitulo petita venia, jussus surgere stans fateatur se non posse conventui interesse propter infirmitatem suam. Cui respondet abbas, vel qui loco abbatis ordini praesidet: « Omnipotens Dominus concedat vobis utilem sanitatem, sicut vobis expedire cognoscit. Amodo tractate vos, secundum infirmitatem vestram, et remanete de conventu, sicut vobis melius visum fuerit. »
 Si aegritudo adeo invaluerit ut in conventu remanere non possit, praecipiat abbas fratri, cui hujusmodi cura imposita est, ut ducat aegrum in cellam infirmorum; in qua domo serviatur ei secundum loci possibilitatem, tam de communibus cibis quam de esu carnis, ut nullius rei, si fieri possit, indigentiam patiatur. Ex quo carnem comedere incipiet, quocunque perget caput opertus capitio, et baculo se sustentans incedere debet.
 
 
-[0508A] {#pl.150.0508a}
+[508A] {#pl.150.508a}
 Qua vero die sanitate recepta ad conventum redire voluerit, si carnem comederit, prius rasus, ad horam, quae ante capitulum canitur, chorum introeat, et si post ipsam horam in conventu missa dicitur, ad ipsam non offerat. Ingressus capitulum, cum indictum fuerit de ordine loqui, primus 293 surgat, et in loco, ubi consuetudo est, prostratus veniam petat. Interrogatus et respondens, ut fieri solet, jussus surgere haec vel similia verba dicat: « Domine, infirmitate mea gravatus in domo infirmorum diu fui; in cibo, et potu, et aliis multis offendi, et contra ordinem nostrum feci, et inde peto absolutionem vestram. » Hoc dicto absolvat eum abbas dicens: « Omnipotens Dominus absolvat vos ab his et ab omnibus aliis vestris delictis. » Conventu respondente, « Amen, » offerat se frater ille ad pedem abbatis; postea reversus ad locum ubi se prostravit gratias referens abbati, et toti conventui, quia ministrata sunt ei, quae infirmitati suae fuerunt necessaria, tres genuflexiones solito more faciat. Ipsa die, et deinceps, quantum opus fuerit, jubeatur mistum accipere.
 
 
-[0508B] {#pl.150.0508b}
+[508B] {#pl.150.508b}
 Si vero carnem non comedit, in dispositione abbatis sit qua hora in conventum petita licentia redire, et quomodo se de caetero habere debeat.
 
 ### CAPUT XXIII. De aegrotantibus morti proximis.
 
 
-[0508C] {#pl.150.0508c}
+[508C] {#pl.150.508c}
 CAPUT XXIII. De aegrotantibus morti proximis.
 Si infirmus magis ad mortem quam ad salutem tendere videatur, et se petat inungi, frater qui domui infirmorum praeest rem fratribus in capitulo narret; tunc jubente abbate, vel qui loco abbatis in capitulo sedet, exeant sacerdos hebdomadarius, secretarius, quatuor conversi, et parent quae ad hujusmodi negotium parari oportet.
 Quibus paratis, expletisque quae in capitulo agi ordo requirit, exeuntes de monasterio transeant ante capitulum, hoc ordine procedentes: primus ex conversis unus cum situla aquae benedictae, dehinc alius cum cruce, post hos duo cum candelabris, extremi secretarius cum oleo, et sacerdos alba indutus, et stola, cum manipulo portans librum.
 
 
-[0508D] {#pl.150.0508d}
+[508D] {#pl.150.508d}
 Istis transeuntibus surgens conventus, percussaque tabula, si dies talis est, egrediens de capitulo jungatur eis, et psallentes septem psalmos ad aegrum veniant; et ordinate circumstent, sicut locus, in quo jacet, fieri permittit. Primum spargatur aqua benedicta, dehinc finitis psalmis sequatur Kyrie eleison, et capitula, et collectae quae ordinatae sunt usque ad confessionem; facta confessione absolvatur ab omnibus, et ipse absolvat omnes. Dehinc osculetur ab omnibus. Interim dicantur aliae collectae usque ad unctionem; facta unctione, lavet sacerdos manus, et projiciatur aqua in ignem, vel in sacrarium deferatur. Quo facto dictis collectis quae sequuntur, vadat sacerdos, praecedentibus duobus conversis cum candelabris vadat 9 et tertius ad thuribulum deferendum. Quibus revertentibus flexis genibus adorent omnes corpus Domini quod a sacerdote affertur. Quo allato, abluto prius ore ejus, communicetur infirmus, nisi forte ipsa die communicatus sit.
 
 
-[0509A] {#pl.150.0509a}
+[509A] {#pl.150.509a}
 Si fratres ipsa die post capitulum psallentes Verba mea, in monasterium ituri sunt, expletis in choro psalmis, dictaque collecta, paratis ante majus altare, quae supra dicta sunt, exeant, et sequantur eo ordine quo superius indicatum est. Quod etiam finitis quibuslibet horis a prima usque ad completorium observandum est, si necessitas urgeat non exspectare capitulum. Porro si nec hora ipsa, qua percantata id fieri debet, exspectari potest, disponat abbas, vel prior sicut melius possit, quia necessitas lege non tenetur. His expletis revertatur conventus in claustrum. Sed infantes minime ingrediantur ad tenendum suum capitulum. Ab hac die nisi melioretur infirmus carnem non comedat.
 
 
-[0509B] {#pl.150.0509b}
+[509B] {#pl.150.509b}
 Quotidie istud pro eo servitium impendatur: ad missam matutinalem collecta, Omnipotens sempiterne Deus, salus aeterna credentium, cum caeteris duabus: aliquando si dies vacuus fuerit ipsa matutinalis missa pro eo canatur; ad majorem missam post Sanctus psalmus primus Domine, ne in furore tuo ab unoquoque sub silentio dicatur: Kyrie eleison, Pater noster, Salvum fac servum tuum, Mitte ei, Domine, auxilium de sancto, Omnipotens sempiterne Deus, salus aeterna credentium. Et hoc tandiu agatur quousque ad sanitatem redire videatur.
 
 
-[0509C] {#pl.150.0509c}
+[509C] {#pl.150.509c}
 Porro si ad sanitatem minime redire mortique potius appropinquare dignoscitur, ex quo certa in eo mortis signa apparere incoeperint, sine duobus fratribus esse non debet, qui diebus et noctibus, quandiu intellectum tenet, legant coram eo passiones Domini et Evangelia, et cum intellectu privatus fuerit, quandiu supervixerit, psalterium ex ordine decantare non cessent. Et sic ordinetur ut, discedentibus duobus, succedant duo alii; horas vero regulares ibi dicant; aegro autem in agonia posito, et jamjam si ita visum fuerit morituro, famulus, qui ad hoc deputatus est, cilicium expandat, et supra illud ad mensuram longitudinis et latitudinis, quam ipsum cilicium habet, signum crucis de cineribus faciat, morientemque fratrem desuper ponat. Cui postea indesinenter 294 assidens studiose consideret, qua hora exitum ejus conventui debeat indicare.
 
 
-[0509D] {#pl.150.0509d}
+[509D] {#pl.150.509d}
 Cumque eum jam in exeundo viderit laborare, gestans manu tabulam ad ostium claustri currat, ictuque creberrimo acriter eam ibi percutiat, quousque in conventu auditum esse cognoscat. Quo percepto sonitu si ad majorem, vel minorem missam, vel ad regularem horam fuerint, remanentibus in choro infantibus cum magistris suis, et aliquibus fratribus, quibus jussum fuerit, reliqui omnes ad aegrum currant, et mediocri voce canentes Credo in unum Deum, ad eum veniant; fratres vero qui romanserunt, expleto quod coeperant, eodem modo currentes, et canentes ad morientem properent, ubicunque vero alias, vel quocunque alio negotio occupatos praedictus sonus, invenerit, sine aliqua excusatione vel mora similiter currentes, et Credo in unum Deum canentes, ad aegrum veniant. Quo pervenientes, et Credo in unum Deum communiter explentes, canant septem psalmos poenitentiales sine Gloria Patri. Quibus expletis subjungat sacerdos capitulum Parce, Domine, parce famulo tuo, quem redimere dignatus es pretioso sanguine tuo; ne in aeternum irascaris ei. Hoc tertio a sacerdote dicatur, et per singulas vices a toto conventu repetatur, deinde sequatur litania, quae solet, quam protrahi, vel breviari oportet, secundum quod fratris exitus visus fuerit admonere; si autem, ut aliquando fit, litania expleta nondum migraverit, conventus discedat, aliquibus fratribus, quibus jussum fuerit, ibi remanentibus, qui psalterium ex ordine psallere incipiant. Cum autem venerit hora, ut iterum vocari debeant, supradicto modo vocentur et veniant.
 
 
-[0510B] {#pl.150.0510b}
+[510B] {#pl.150.510b}
 Egressa jam de corpore anima, tribus vicibus, cum parvis intervallis, pulsentur signa, cantor incipiat responsorium Subvenite, sancti Dei. Quo cum versu et regressu expleto, subjungat sacerdos Proficiscere, anima Christiana. Quo dicto incipiant commendationem animae; dictaque prima collecta Tibi, Domine, commendamus, sacerdote et conventu prosequente caetera, portetur corpus ad lavandum, ab his de quorum ordine fuit, id est sacerdos a sacerdotibus, diaconus a diaconis, et sic in reliquis ordinibus, conversus a conversis; infans tamen non ab infantibus, sed a conversis.
 
 
-[0510C] {#pl.150.0510c}
+[510C] {#pl.150.510c}
 Hi vero sunt qui lavare non debent corpus defuncti: sacerdos hebdomadarius, et reliqui ministri qui circa altare serviunt, et vasa sacrata contrectant. Hebdomadarii coquinae, cellerarii, refectorarii; dum lavatur corpus, camerarius praesto esse debet, habens vestimenta idonea, et fila, et acus ad consuendum, et caetera quae sui officii sunt et suo operi necessaria. Inter lavandum circumcinctus sit staminea, qua indutus antea erat, circa pudendas sui corporis partes.
 
 
-[0510D] {#pl.150.0510d}
+[510D] {#pl.150.510d}
 Lotus autem vestiatur staminea nova, vel noviter lota, et cuculla, et in capite ejus ponatur sudarium, in modum caputii de staminea factum; huic superducatur caputium cucullae, et cum filo in tribus locis adnectatur Calceetur caligis supradicto panno factis, usque ad genua attingentibus, et nocturnalibus. Manus cuculla sint coopertae. Cuculla hinc et inde consuatur, et circa crura similiter; nocturnales, alter alteri filo connectantur, taliter paratum corpus feretro imponatur et pallio cooperiatur.
 Quo expleto, expletisque quae in conventu dici coeperant, percutiat prior tabulam uno ictu. Quo audito inclinati fratres dicant Pater noster. Sacerdos circa corpus aquam benedictam spergat, et incenset. Dehinc dicat Et ne nos, A porta inferi, postea collectam. His ita gestis pulsentur signa, cantor incipiat responsorium Subvenite, sancti Dei. Et praecedentibus his qui situlam cum aqua, crucem, candelabra, thuribulum portant, sequentibus infantibus, et reliquo conventu, extremis eis qui corpus lavarunt, et portant, veniant in ecclesiam; positoque corpore in loco, ubi poni solet, cessent signa, figatur crux ad caput ejus, ponantur duo candelabra, unum ad caput, et alterum ad pedes, cum cereis desuper accensis, qui continue ibi ardeant usquequo ad sepulturam deferatur. Finito cantu inclinati dicant Pater noster; sacerdos Et ne nos, A porta inferi, collectam sicut superius dictum est. His peractis, si sonitus tabulae de refectorio fratres adduxerat, ablutis manibus ad refectorium revertantur, perficiantque quod imperfectum remanserat, remanentibus cum corpore aliquibus fratribus, quot, et quibus injunctum fuerit, qui psalmos ibi interim canant, nunquam enim sine psalmodia corpus esse debet, excepto quando in choro aliquid communis officii celebratur.
 
 
-[0511B] {#pl.150.0511b}
+[511B] {#pl.150.511b}
 Conventus in die circa corpus semper debet esse, nisi quando canunt horas vel missas, vel processionem circa claustrum vel extra claustrum, si ita contingat, faciunt, vel in capitulo sunt, aut in refectorio, aut in dormitorio meridianis horis, et tunc tantum deputentur aliqui fratres qui ibi remaneant, psalterium ex ordine 295 psallant, commendationem animae agant, vesperas, vigilias, cum laudibus, Verba mea, et haec eadem frequenter.
 
 
-[0511C] {#pl.150.0511c}
+[511C] {#pl.150.511c}
 Nocte vero post completorium, incipiens primam vigiliam dexter chorus faciat, secundam sinister, persolventes utrique supradicta obsequia, prout quantitas noctium fieri permiserit, hoc observato diligenter ne utrique priores in una vigilia deputentur. Circa finem primae vigiliae exeat prior ferens absconsam, et vadat in dormitorium, excitetque fratres qui secundam vigiliam facturi sunt. Post matutinas laudes, dictis in choro quae dici ordo deposcit, quidquid superest noctis infantes cum magistris canendo expendant, intersint quoque infirmi illi qui in domo infirmorum assidue conversantur et facultatem hoc faciendi habere videntur. Caeteri vero fratres in lectis suis quiescant usquequo facto mane surgentes, calceati, loti, et pexi factisque orationibus aggregentur et ipsi ad corpus. Quibus aggregatis pergant infantes se calceare, lavare, et pectere, solitasque orationes facere; et post, accedant et ipsi, et hoc fit, si dies talis sit ut post matutinas laudes ad lectos redire fratribus licitum sit. In hieme vero, quando intervalla fiunt, si post litaniam aliquid superest noctis, licet praedictis reliquis fratribus in lectis suis usque ad diem quiescere; vestiti tamen et calceati quiescant.
 
 
-[0511D] {#pl.150.0511d}
+[511D] {#pl.150.511d}
 Infantes, sicut superius dictum est, cum magistris et infirmis suam circa corpus agant vigiliam. Ea autem hora, postea omnes calceent se, et lavent, et pectinent, solitasque orationes faciant, quas ordo illius temporis poscit. Sedentes psallant nisi ad Magnificat, et ad Benedictus; tunc enim stare debent Ad Pater noster, et ad collectas quas sacerdos dicit inclinanti sint super genua sua. Si ante nocturnas vigilias frater obierit, tanta jam noctis parte transacta ut duas vigilias facere commodum non sit, locato in ecclesia corpore, fratres omnes vigilantes et psallentes ibi remaneant; infantes cum magistris suis dormitum in dormitorium redeant.
 
 
-[0512A] {#pl.150.0512a}
+[512A] {#pl.150.512a}
 Quandiu corpus super terram est, nullus in claustro loquatur. Tabula tamen, si dies talis sit, in capitulo pulsetur, et Benedicite dicatur, sicut aliis diebus; si tamen ipsa die post capitulum sepeliri debet, priusquam sepeliatur nulli liceat extra claustrum monasterii exire, nisi tam prope sit locus ut ad sepeliendum fratrem possit redire.
 
 
-[0512B] {#pl.150.0512b}
+[512B] {#pl.150.512b}
 Omnes qui possunt ipso die pro eo missam celebrent. Missa matutinalis pro eo festive agatur, etiamsi dies praecipuae festivitatis sit. Ad quam missam quoties diaconus incensat altare, ad corpus quoque incensandum cum thuribulo debet accedere.
 Facto in capitulo sermone absolvat eum abbas, vel qui ordini praeest. Deinde praecipiat pro eo celebrari triginta diebus triginta missas, singulis videlicet diebus singulas missas, praeter eas quae in conventu celebrandae sunt, ita ut nullus praetereat dies quo missa pro eo non celebretur, nisi Parasceve sit, aut Sabbatum sanctum; et qui inchoat non ipsa die qua sepelietur, sed in crastino inchoare debet. Celebratis quisque sibi injunctis missis ipso die id in capitulo dicat, quatenus alii, qui subsequi debeat, ibidem abbas vel prior idem injungat. Ipso die infantes suum capitulum non teneant.
 
 
-[0512C] {#pl.150.0512c}
+[512C] {#pl.150.512c}
 Quacunque hora, per totam diem, post sonitum quem prior ad excitandos fratres mane facere solet, frater moriatur, sepultura ejus usque post crastinum capitulum differatur, nisi rationabilis causa existat quae vel post majorem missam, vel post nonam sepeliri eum suadeat, et maxime si ante horam quae vel aestate, vel hieme ante capitulum dicitur, mori eum contingat. Quod cum accidit praeter servitium quod pro mortuo fratre facere solent fratres, integrum psalterium, cum integra mortuorum psalmodia, pro eo singulis est fratribus injungendum.
 
 
-[0512D] {#pl.150.0512d}
+[512D] {#pl.150.512d}
 Si ante nocturnas vigilias moritur, subsequente similiter die post capitulum sepeliatur. Si inter ipsas vigilias, vel postea ante praedictum sonitum de hoc saeculo migret, post majorem missam tradi eum sepulturae oportet. Si festivitas duodecim lectionum, aut trium, in qua in claustro minime loquantur fratres, ipsa die fuerit, post capitulum celebretur pro eo missa matutinalis festivo more, sicut superius dictum est.
 Dehinc dicta tertia, missaque majore, pergant ad sepeliendum fratrem. Ad quem accedentes sive de capitulo, sive de choro exeant, canendo Verba mea ad corpus veniant. Interim pulsetur tribus vicibus unum de majoribus signis, ut si qui forte absunt ad hunc sonum sine mora conveniant.
 
 
-[0513A] {#pl.150.0513a}
+[513A] {#pl.150.513a}
 Secretarius abbati, et priori, et sacerdoti qui obsequium facturus est, cereos distribuat, candelas reliquis fratribus, magister infantibus. Sacerdos indutus sit alba, cum stola et manipulo, et in albis duo fratres ex iis qui antea laverant mortuum. Albae vero sint ad hujusmodi negotium specialiter deputatae.
 296 Ii qui portant situlam cum aqua benedicta, crucem, candelabra, thuribulum, stent hinc et inde, ad caput defuncti, reliquus conventus ad dexteram, et ad sinistram, sicut est ordo eorum. Sacerdos adveniens prius aspergat corpus aqua benedicta, dehinc accedens ad caput defuncti, stet ita ut praedictos portitores ad dexteram suam et sinistram habeat. Accedant duo cantores, et stantes inter altare quod ibi situm est, et corpus, dicant, Kyrie eleison, Christe eleison, Kyrie eleison; conventu duo priora repetente, et ultimum Kyrie eleison cum eis dicente. Postea sacerdos, humiliter inclinatis omnibus, dicat collectam Oremus, Non intres in judicium. Qua dicta, praedictis cantoribus incipientibus, canatur responsorium cum versu Qui Lazarum. Quod dum canitur, incenset sacerdos altare, quod ibi est, et corpus. Hoc agatur secundo et tertio, excepto quod aliae collectae et alia responsoria dici debent, sicut in libris, ubi actio hujus officii est ordinata, continetur.
 
 
-[0513C] {#pl.150.0513c}
+[513C] {#pl.150.513c}
 Finitis versibus tertii responsorii, quod cantor praecepit, repetatur a capite responsorium: quo percantato roget sacerdos pro eo orari, ita dicendo: Pater noster, Et ne nos, Non intres, A porta inferi, Dominus vobiscum, Oremus, Inclina, Domine, aurem, et reliqua.
 His ita peractis, cantore incipiente antiphonam In paradisum, exeant canentes psalmum In exitu Israel. Praecedant praedicti portitores aquae, crucis, candelabrorum, et thuribuli. Sequantur sacerdos, et cantor cujus officii specialiter interest omni sollicitudine providere, ne in hoc obsequio aliqua possit negligentia evenire. Post hos procedant infantes cum magistris suis, dehinc reliqui fratres, extremis prioribus, praecedentibus junioribus, sicut est ordo eorum conversionis. Post omnes veniant qui corpus portant, hi vero sint, si commode fieri possit, qui laverant illud, adjuvantibus eos, si opus fuerit, aliis fratribus, quibus abbas aut prior praecepit. Cum exire incipiunt, pulsentur signa usquequo corpus collocatum sit in sepultura.
 
 
-[0513D] {#pl.150.0513d}
+[513D] {#pl.150.513d}
 Cum vero ad sepulturam pervenerint stent ordinate hinc et inde, sicut in choro stare solent. Sacerdos stet inter duos choros, non longe a sepultura; ad dexteram ejus et ad sinistram, qui portant aquam et crucem, et caetera de quibus superius dictum est; dicta collecta Piae recordationis affectu, accedat sacerdos, et aspergat sepulcrum aqua benedicta, et imposito thure tribuat thuribulum uni eorum qui albis induti illuc descenderant, et incensetur sepulcrum. Dehinc dicta collecta Obsecramus misericordiam tuam, duo ex fratribus qui foris sunt pallium desuper extendant, alii duo, corpus de feretro accipientes, illis tribuant qui in tumulum descenderant. Illi diligenter illud in sepulcro componant, et absolutionem scriptam et a fratribus lectam super pectus ejus ponant et operiant, et statim exeuntes, et ad monasterium revertentes, exuti albis, et induti vestibus suis, ad conventum redeant. Corpore in sepultura posito, protinus exstinguantur candelae et cessent signa.
 
 
-[0514A] {#pl.150.0514a}
+[514A] {#pl.150.514a}
 Expletis reliquis, sicut in codice in quo hoc officium ordinatum est reperitur, revertantur canentes septem psalmos poenitentiales. Sacerdos praecedens infantes, cum ad monasterium venerit, divertat in vestiarium, et, deposita alba et manipulo, atque indutus vestibus suis, revertatur in chorum, et prostratus cum caeteris prostratis, quod reliquum est de psalmis dicat. Quibus dictis subjungant Requiem aeternam dona eis, Domine, Pater noster, Et ne nos, A porta inferi, Dominus vobiscum, collecta Satisfaciat tibi, Domine Deus noster; post haec revertantur in claustrum, et dicto ab infante Benedicite, loquantur in claustro, si dies talis et hora sit. Septem plena officia pro eo in conventu agant; triginta diebus Verba mea, et ad omnes horas Voce mea, pro eo dicant. Singulariter unusquisque quantum abbas praecepit pro anima ejus faciat; triginta quoque diebus, aut pluribus, si abbas ordinaverit, panem unum cum potu et regularibus cibis eleemosynarius accipiat.
 
 ### CAPUT XXIV. De morientibus extra monasterium.
 
 
-[0514C] {#pl.150.0514c}
+[514C] {#pl.150.514c}
 CAPUT XXIV. De morientibus extra monasterium.
 Si frater extra monasterium de hac vita migraverit, nec fratres secum fuerint qui eum abluant caeteraque quae superius dicta sunt circa eum adimpleant, deportatus ad monasterium in feretro, quod sibi praemitti debet, cum pallio per portas curiae ingrediatur, et cooperante fratre, cui infirmorum cura commissa est, in domo infirmorum deponatur; quo deposito famulus, ut solet, ad ostium claustri veniat, tabulam percutiat, conventus adveniat, fiantque caetera, ac si de hac vita migrasset in eadem infirmorum cella, excepto quod non dicitur Proficiscere, anima Christiana.
 
 
-[0514D] {#pl.150.0514d}
+[514D] {#pl.150.514d}
 Porro si fratres secum fuerint, unus aut plures, factaque sunt ea quae in tali negotio 297 fieri oportet, procedat ei conventus obviam per majores portas monasterii, psallendo hos psalmos Miserere mei, Deus, secundum, Deus in nomine tuo, Miserere mei, Deus, Miserere mei, Ad Dominum cum tribularer, et qui sequuntur donec ad corpus perveniant. At ubi pervenerint faciant stationem versi ad alterutrum; sacerdos, alba indutus et stola, accedat et aspergat corpus aqua benedicta, et incenset, deinde moneat ut orent pro eo, dicendo Pater noster, Et ne nos, Non intres in judicium, Requiem aeternam, A porta inferi, Dominus vobiscum, Oremus, collecta Suscipe, Domine, animam servi tui; aliam Suscipe, Domine, servum tuum. Inde revertantur cantore incipiente responsorium Subvenite. Dum intrant in ecclesiam pulsentur omnia signa, et deponatur in loco in quo caeteri fratres deponi solent, et agantur caetera quae agerentur, si in domo infirmorum mortuus et de illa domo illuc deportatus fuisset.
 
 
-[0515A] {#pl.150.0515a}
+[515A] {#pl.150.515a}
 Quacunque hora, ex quo infantes mane incipiunt legere usque ad collationem, de monacho congregationis alibi defuncto atque sepulto, vel sepeliendo certus nuntius, aut brevis ad monasterium venerit; si fratres non sunt in capitulo, aut in refectorio, aut in dormitorio meridianis horis, aut si in monasterio, vel extra monasterium non intersint alicui obsequio, quod deseri, et imperfectum relinqui commodum non sit, statim prior tabulam percutiat, et residentibus in capitulo fratribus, fratris obitum nuntiet, et subjungat: « Eamus, et faciamus ei quod justum est, et nostri ordinis consuetudo habet, » et surgentes et Verba mea canentes sonantibus signis in chorum veniant, expletisque incoeptis psalmis cum collecta, vesperas Mortuorum, et officium cum novem lectionibus et laudibus dicant, accensis ante altare duobus luminaribus; missa matutinalis pro eo festive dicatur, nisi dies Dominicus aut magna solemnitas sit. Quod si evenerit, in alium diem differatur. Post haec in primo capitulo absolvatur.
 
 
-[0516A] {#pl.150.0516a}
+[516A] {#pl.150.516a}
 Continuatio triginta missarum, si in eo loco, ubi mortuus est, non fit, pro eo injungatur, fiantque caetera, quae pro fratre congregationis in congregatione defuncto fieri solent.
 Pro cellerario.
 Pater noster, Et ne nos, Salvum fac servum tuum, Mitte ei, Domine, auxilium de sancto, Dominus vobiscum. Oremus. Omnipotens sempiterne Deus, miserere famulo tuo N., et dirige eum secundum tuam clementiam in viam salutis aeternae, ut te donante tibi placita cupiat, et tota virtute perficiat. Per Dominum nostrum Jesum Christum.
 
 
-[0516B] {#pl.150.0516b}
+[516B] {#pl.150.516b}
 Finis statutorum D. Lanfranci.
 
 
-[150] {#pl.150.150}
+[150] {#pl.150.150.2}
 Aliis scilla, seu squilla, id est campanula. Baccilium forte pelvis, vernacule bassin vel baquet. Classicum hic sumitur vel pro ultimo signo, vel pro majori campana, in turri ecclesiae posita. F., adjecta videntur haec duo verba. Arculam; nunc naviculam appellant. Id est, novitii, seu tirones monachi, qui ex laico ordine convertuntur, ut patet infra c. 20. Nota quod fer. IV, V, VI, et Sabbato Eucharistiam percipiebant. Videtur deesse vox indigent, aut alia similis. Deest, ad ecclesiam pro venerabili sacramento, vel quid simile.

@@ -1,17 +1,17 @@
 ---
-id: pl.058.1536
-sigla: pl.58.notice-of-the-provinces-and-cities-of-africa
+id: pl.058.1536.la
+work: pl.058.1536
 title: "Notice of the Provinces and Cities of Africa"
-work: "Notice of the Provinces and Cities of Africa"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 58"
+authority-type: father
+edition: "PL 58"
 columns: "58"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1536.xml)"
 status: current
-anchors: "sigla.reference — {#pl.58.colN}"
+anchors: "migne-column — {#pl.58.colN}"
 ---
 
 # Notice of the Provinces and Cities of Africa
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.58.colN}"
 **Author**: Uncertain author  
 **Series**: PL 58  
 **Columns**: 58  
-
 [58] {#pl.58.58}
 Notitia
 NOTITIA PROVINCIARUM ET CIVITATUM AFRICAE.
@@ -28,38 +27,38 @@ NOTITIA PROVINCIARUM ET CIVITATUM AFRICAE.
 ### Nomina episcoporum provinciae proconsularis, vel qui in exsilium missi sunt.
 
 
-[0269A] {#pl.58.0269a}
+[269A] {#pl.58.269a}
 Nomina episcoporum provinciae proconsularis, vel qui in exsilium missi sunt.
 Eugenius Carthaginiensis, Tamalleni. Felix Abaritanus, exsilium. Paulus Sinnarensis, exsilium. Felix Piensis, Corsica exsilium. Marianus Hippzaritensis, ut supra. Pascasius Gunelensis, ut supra. Sacconius Uzialensis, ut supra. Bonifacius Membrositanus, fung. Gulosus Beneventensis. Corsica. Reparatus Utimmirensis, ut supra. Pastinatus Puppitanus, ut supra. Reparatus Puppianensis. Fortunatianus Araditanus, Corsica. Deumhabet Thelensis, Corsica. Liberatus Mullitanus, ut supra. Mannucius Duassedemsai. Hirundinus Missuensis, Corsica. Jona Lapdensis, ut supra. Peregrinus Assuritanus, in exsilium hic. Quintianus Urcitanus. Cresconius Tennonnensis, prbt. Florentinus Uticensis, Corsica. Pascasius Migirpensis, ut supra. Carissimus Gisipensis, in exsilium. Gaius Uzitensis, prbt. Exitziosus Verensis, Corsica. Cresces Cicsitanus, in exsilium. Bonifacius Bolitanus, Corsica. Felix Carpitanus, ut supra. Carcadius Maxulitanus, ut supra. Cyprianus Bonustensis. Dalmatius Tinnisensis, Corsica. Aemilianus Culsitanus, Corsica. Felix Bullensis, prbt. Clementinus Neapolitanus, Corsica. Felix Curbitanus, ut supra. Deuterius Simminensis, ut supra. Aurelius Clipiensis, ut supra. Coronius Meglapolitanus, ut supra. Benenatus Timidensis, ut supra. Vincentius Ziggensis, in exsilium. 56 Florentius Seminensis, Corsica. Honoratus Tagaratensis, prbt. Vindemius Altuburitanus, in exsilium. Cyprianus Cellensis, in exsilium. Augentius Uzipparitanus, in exsilium. Cassosus Ausanensis, hic. Maximinus Maraggaritanus hic. Felix Muzuensis. Joannes Bullensium regio. Cresciturus Titulitanus. Benenatus Tuburbitensis. Victor Eudalensis. Pascasius Tulanensis. Sunt numero 54.
 
 ### Nomina episcoporum provinciae Numidiae.
 
 
-[0269D] {#pl.58.0269d}
+[269D] {#pl.58.269d}
 Nomina episcoporum provinciae Numidiae.
 Felix Berceritanus. Augentius Gazaufulensis, prbt. Quodvultdeus Calamensis. Honoratus Castellanus. Leontius Burcensis. Firmianus Centurionensis, prbt. Rufinianus Vadensis. Paulus Nibensis, prbt. Martialis Girensis. Victor Cuiculitanus. Cresconius Amporensis. Adeodatus Fesseitanus, prbt. Vitalianus Bocconiensis. Dumvirialis Damatcorensis, prbt. Donatus Ausuccurensis. Palladius Idicrensis prbt. Gaudentius Putiensis. Victor Suggitanus. Benenatus Lamviritanus. Timotheus Tagurensis. Melior Fossalensis, Nam. Frumentius Tubusicensis. Felix Lamsortensis. Abundius Tididitanus prbt. Valentianus Montensis, prbt. Adeodatus Nobabarbarensis. Adeodatus Idassensis. Florentius Nobagermaniensis. Villaticus de Casis Medianensis. Eusebius Susicaziensis. Victorinus de Noba Caesaris. Vitalianus Vazaritanus. Junior Tigillabensis. Vigilius Ressanensis, prbt. Leporius Augurensis. Pascentius Octabensis. Petrus Madensis. Felix Matharensis, prbt. Florentius Centenariensis. Felix Gilbensis, prbt. Florentianus Midilensis. Fluminius Tabudensis. Optantius Casensicalanensis. Peregrinus Punentianensis, prbt. Felix Nobasparsensis, prbt. Felicianus Metensis. Domnicus Caesariensis, prbt. Candidus Nobasinensis, prbt. Quodvultdeus Caelianensis, Nam. Januarius Jacterensis. Victorinus de Castello Tituliano. Fructuosus de Giru Marcelli. Cresconius Tharasensis. Maximus Sillitanus, prbt. Vigilius Hizirzadensis, prbt. Victor Municipensis. Servus Arsicaritanus. Felix Casennigrensis. Donatianus Vaselitanus. Pudentius Madaurensis. Donatus Rusticianensis. Donatus Villadegensis. Cresces Buffadensis, prbt. Adeodatus Sistronianensis, prbt. Rusticus Tipasensis. Simplicius Vibilitanus. Stephanus Sinitensis. Pascentius Cethaquensusca. Donatianus Teglatensis. Cresconius Zabensis. Antonianus Mustitanus. Reparatus Tubuniensis. Anastasius Aquenobensis. Victorinus Brabrensis, prbt. Felix Tebestinus. Domninus Moxoritanus, metallo. Secundus Tamogaziensis, prbt. Victorinus Legiensis. Quodvultdeus Respectensis. 57 Januarius Velesitanus. Benenatus Mazacensis, prbt. Donatus Lugurensis, prbt. Victor Circensis, prbt. Pardalius Macomadiensis. Januarius Legensis, prbt. Quodvultdeus ad Turres Concordi. Maximus Lamfuensis, prbt. Marcellinus Vagrautensis. Domnicosus Tigisitanus. Donatus Gilbensis. Fortunius Regianensis, prbt. Donatus Silensis. Victor Gaudiabensis. Januarianus Marculitanus. Januarius Centuriensis. Felix Suabensis. Crescentianus Germaniensis. Annibonius Vadesitanus. Januarius Gaumanensis, prbt. Fortunatianus Naratcatensis. Maximus Lamiggigensis. Felix Garbensis, prbt. Julius Vagarmelitanus. Ponticanus Formensis, prbt. Victor de Turres Ammeniarum. Servus Belesasensis. Honoratus Fatensis. Mensor Formensis. Peregrinus Muliensis. Gedalius Ospitensis. Fulgentius Vagadensis, prbt. Secundinus Lamasuensis. Crescentius Tacaretensis. Benenatus Milevitanus. Quodvultdeus Ullitanus. Proficius Seleucianensis, prbt. Proficius Vadensis, prbt. Januarius Tagastensis, prbt. Donatus Maximianensis. Adeodatus Zaradtensis, prbt. Felicianus de Giru-Tarasi. Cardelus Lamiggigensis. Flabianus Vicopacensis. Sunt numero 125 *.
 
 ### Nomina episcoporum provinciae Byzacenae.
 
 
-[0271D] {#pl.58.0271d}
+[271D] {#pl.58.271d}
 Nomina episcoporum provinciae Byzacenae.
 Vassinassensis *. Et Aquis. Liberatus prbt. Amudarsensis. Mansuetus Afuteniensis. Pascasius Septimuniciensis. Hortulanus Benefensis. Victorinus Ancusensis. Eubodius Mididitanus. Terentianus Tubulbacensis. Rogatianus Vadentinianensis. Bonifacius Masclianensis. Victorinus Seberianensis. Victor Narensis. Leontius Decorianensis. Servusdei Tambeitanus. Laetus Neptitanus. Felix Custrensis, prbt. Flabianus Bulelianensis. Decimus Theuzitanus. Serbandus Putiensis. Restitutus Thagamutensis. Praesidius Sufetulensis, in exsilium. Eustratius Sufetanus. Secundinus Garrianensis, prbt. Praefectianus Abaradirensis, prbt. Sabinicus Octabiensis. Adelfius Mactaritanus. Restitutus Aquiabensis. Antacius Medianensis. Mensius Turrensis. Filtiosus Aggaritanus. Fastidiosus Egnatiensis. Germanus Peradamiensis. Donatus Ermianensis. Pascasius Tenitanus. Domninus Tarazensis. Hilarinus Trofinianensis. Fortunatianus Leptiminensis. Honoratus Tagariatanus. Albinus Octabensis. Aurelius Feradimaiensis. Felix Crepedulensis. Cyprianus Unuzibirensis. Innocentius Muzucensis. Possidius Massimanensis, non occurrit. Victor Vitensis, non occurrit. Victorinus Scebatianensis. Adeodatus Pederodianensis. Athenius Circinitanus. Florentinus Tuziritanus. Vindicianus Marazianensis. Adelfius Mattaritanus. Adeodatus Praecausensis. Restitutus Aquis Albensium. Felix Irpinianensis. Victorinus Usulensis. Habetdeus Tamaullmensis. Concordius Cululitanus. Servus Menefessitanus. Quintianus Casulis Carianensis. Restitutus Acolitanus. 58 Vindemialis Capsensis. Quodvultdeus Durensis, prbt. Heliodorus Cufrutensis. Marcellinus Tasbaltensis. Fortunatianus Cilitanus. Honoratus Tiziensis. Bonifacius Foratianensis. Servius Arsuritanus. Felix Forontonianensis. Succensianus Febianensis. Julianus Vararitanus. Bonifacius Frontonianensis. Secundianus Mimianensis, in exsilium. Donatus Boanensis. Bonifacius Maraguiensis. Pirasius Nationensis. Faustus Praesidiensis. Rusticus Tetcitanus. Primianus Gurgaitensis. Bonifacius Filacensis. Honoratus Macrianensis, prbt. Frumentius Teleptensis. Honorius Oppennensis. Fortunatianus Tagarbalensis. Simplicius Carcabianensis. Donatus Rufinianensis. Liberatus Aquarum Regiarum, prbt. Victorianus Quaestorianensis. Rufinianus Victorianensis. Maximus Gummitanus. Peregrinus Materianensis. Fortunatus Mozotcoritanus. Pacatus Vicoateriensis. Proficius Sublectinus. Saturus Irensis. Mangentius Ticualtensis. Villaticus Ausegerensis. Cresconius Temoniarensis, prbt. Paulus Turreblandinus, prbt. Restitutus Segermitanus, in exsilium. Victor Gauvaritanus. Donatianus Eliensis. Stephanus Rusfensis. Vinitor Talaptulensis. Hortensius Autentesis. Tertullus Juncensis. Eusebius Jubaltianensis, prbt. Servitius Unuricopolitanus. Donatus Aggaritanus. Vigilius Tapsitanus. Sunt numero 117 *. Et cathedrae quae episcopos non habuerunt. Madassuma. Dionysiana. Sulianis. Orroea Coelia. Cunculiana. Ticibus. Sunt numero 5 *.
 
 ### Nomina episcoporum Mauritaniae Caesariensis.
 
 
-[0273B] {#pl.58.0273b}
+[273B] {#pl.58.273b}
 Nomina episcoporum Mauritaniae Caesariensis.
 Glorinus Juncensis. Teberianus Quidiensis. Victor Sufaritanus. Syrus Corniculanensis. Lucius Itensis. Honoratus Timicitanus. Donatus Nobicensis, prbt. Patera Milianensis. Reparatus Girumontensis. Avus Altabensis. Donatus Panatoriensis. Martialis Columpnatensis. Subdatius Sucardensis. Subitanus Idensis, prbt. Donatus Tifiltensis. Felicianus Idensis. Onesimus Fidolomensis. Victor Taborentensis. Verecundus Nobensis. Stephanus Zucabiaritanus. Apocorius Caesariensis. Felix Rusubiritanus. Donatus Subbaritanus. Januarius Aquensis. Martianus Murustagensis, prbt. Claudius Vagalitanus. Passitanus Tigisitanus. Salo Fallabensis. Donatianus Usinadensis. Paulus Flumenzeritanus. Nicetius Castellominoritanus. Restitutus Florianensis. Mensius Alamiliarensis. Maxentius Tigamibenensis, prbt. Urbanus Amaurensis, prbt. Cresces Sestensis, prbt. Donatus Ternamunensis. Fortis Caputcillensis. Januarius Nasbincensis, prbt. Palladius Bacanariensis. Balens Villenobensis. Passinatus Masuccabensis, prbt. Longinus Pamariensis. 59 Honorius Benepotensis. Burco Vardimissensis, prbt. Felix Ambiensis. Aemilius Mediensis Arator Catulensis. Caecilius Minnensis Lucidus Cartennitanus. Victor Regiensis. Rogatianus Vannidensis, prbt. Primus Caprensis. Metcum Rusuccuritanus. Rufus Sfasferiensis. Eusebius Obbitanus. Securus Timidanensis. Donatus Frontensis. Victor Icositanus. Quodvultdeus Tablensis, prbt. Restutus Lapidiensis, prbt. Donatus Voncariensis. Bonifacius Rusguniensis. Benantius Oppidonebensis, prbt. Mattasius Castelijabaritanus. Felix Aquisirensis. Victor Caltadriensis, prbt. Cresces Tigabitanus. Idonius Rusaditanus. Gelianus Reperitanus. Ingenuus Ubabensis. Petrus Oboritanus. Faustus Castraseberianensis. Vitalis Castranobensis. Petrus Castelanus, prbt. Quintasius Mutecitanus. Paulinus Rubicariensis. Pascasius Mammillensis. Tacanus Albulensis. Emptacius Siccesitanus. Talasius Gratinopolitanus. Victor Manaccenseritanus, prbt. Pannonius Bitensis. Felix Flenucletensis, prbt. Campanus Bidensis. Valentinus Castelli Mediani. Romanus Sufaritanus. Secundus Maurianensis. Reparatus Bulturiensis. Lucius Maturbensis, prbt. Caecilius Balianensis. Rogatus Sereddelitanus. Mingin Nobensis, prbt. Reparatus Castelli Tatroportensis. Philo Arsinnaritanus. Vassinus Elfantariensis, prbt. Patera Catabitanus. Vincemalus Baparensis. Reparatus Tipasitanus, prbt. Romanus Tamadensis, prbt. Victor Voncarianensis. Maddanius Murconensis. Crispinus Tabadcarensis. Quodvultdeus Summulensis, prbt. David Tadamatensis. Candidianus Catrensis, prbt. Reparatus Cissitanus. Poequarius Tasaccurensis, prbt. Quintus Tabuniensis, prbt. Maximus Tuscamiensis. Auxilius Gunugitanus, prbt. Reparatus Sitensis. Saturninus Vissalsensis, prbt. Felix Maxitensis, prbt. Gaius Adsinnadensis, prbt. Cresces Satafensis, prbt. Saturninus Sertensis, prbt. Victor Numidensis, prbt. Cerealis Castelloripensis. Lucius Tamazucensis. Sunt numero 120. Et cathedrae quae episcopos non habuerunt: Majucensis. Nabalensis. Tubunensis. Maurensis. Tingariensis. Oboritanus. Num. 3 *.
 
 ### Nomina episcoporum provinciae Mauritaniae Sitifensis.
 
 
-[0275A] {#pl.58.0275a}
+[275A] {#pl.58.275a}
 Nomina episcoporum provinciae Mauritaniae Sitifensis.
 Rufinus Tamallumensis. Donatus Sitifensis. Maximus Coviensis. Domitianus Igilgitanus. Honorius Aquae Albensis. Festus Satafensis. Victor Horrensis. 60 1 note Maximus Thugusubditanus. Victor Jerafitanus. Vadius Lesuitanus. Pacatus Equizotensis. Felix Castellanus, prbt. Constantius Gegitanus, Victor Eminentianensis. Saturnius Sociensis, prbt. Jacobus Lemelefensis. Cresciturus Cellensis, prbt. Emeritus Macrensis, prbt. Redux Nobalicianensis. Argentius Zallatensis. Vindemius Lemfoctensis. Abus Ficensis. Restutus Macrianensis, prbt. Vitalis Assafensis. Victor Flumenpiscensis. Inventinus Maronanensis, Romanus Molicunzensis. Victorinus Serteitanus, prbt. Montanus Cedamusensis. Clemens Thamagristensis. Adeodatus Pribatensis. Rogatus Parteniensis. Villaticus Mozotensis. Honoratus Tamascaniensis, prbt. Justus Acufidensis, prbt. Aemilius Asvoremixtensis. Uzulus Thuccensis. Aufidius Suristensis. Victorinus Perdicensis. Possessor Zabensis. Pascasius Salditanus. Flavianus Vamallensis. Sunt numero 44 *. Nomina episcoporum provinciae Tripolitanae. Calipides Leptimagnensis. Leo Sabratensis. Faustinus Kirbitanus. Cresconius Oensis. Servilius Tacapitanus. Sunt numero 5 *. Nomina episcoporum insulae Sardiniae. Lucifer Calaritanus. Martinianus de Foru Trojani. Bonifacius de Sanafer. Macarius de Minorica. Vitalis Sulcitanus. Felix de Turribus. Helias de Majorica. Opilio de Euuso. Sunt numero 8 *. Ac sic fiunt omnes episcopi diversarum provinciarum numero 466 *. Ex quibus perierunt numero 88, id est: De proconsulari numero 3 [4]. De provincia Numidiae numero 33 [34]. [De provincia Byzacena numero 10.] De provincia Mauritaniae Caesariensis numero 32. [De provincia Mauritaniae Sitifensis numero 8.] Permanserunt numero 478 [378]. Corsica relegati numero 46. Hic relegati numero 302. Fugerunt numero 28. Passus numero 1. Confessor numero 1.
 
 
-[58] {#pl.58.58}
+[58] {#pl.58.58.2}
 Columnae sequentes usque ad 90 inter notas textui Historiae subjectas requirendae sunt, a nostrae editionis columna 179 ad col. 259. Novem autem quae supersunt ut ad 99 perveniatur, indicem Scripturae sacrae continent, quem de more praetermittimus, Indicem Scripturae generalem in universam Patrologiam postea edituri. Confer observationem nostram, col. supra citata 179 ante prologum positam. [EDIT].

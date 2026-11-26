@@ -1,17 +1,17 @@
 ---
-id: pl.184.996
-sigla: pl.184.on-the-way-of-living-well
+id: pl.184.996.la
+work: pl.184.996
 title: "On the Way of Living Well"
-work: "On the Way of Living Well"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 184"
+authority-type: father
+edition: "PL 184"
 columns: "184"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/996.xml)"
 status: current
-anchors: "sigla.reference — {#pl.184.colN}"
+anchors: "migne-column — {#pl.184.colN}"
 ---
 
 # On the Way of Living Well
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.184.colN}"
 **Author**: Uncertain author  
 **Series**: PL 184  
 **Columns**: 184  
-
 [184] {#pl.184.184}
 De modo bene vivendi
 LIBER DE MODO BENE VIVENDI, AD SOROREM.
@@ -966,5 +965,5 @@ LXXIII.-- Sororis pro se intercessionem apud Deum rogat.
 170. Honesta virgo, certus sum, nec dubito quod tua virginalis oratio poterit obtinere veniam peccatorum meorum mihi indigno. Soror venerabilis, si tu in servitio Dei, sicut pollicita es, perseveraveris: et mihi peccatori indulgentiam consequeris, et tu inter choros virginum in perpetuum exaltaberis. Honesta virgo, rogo ut intenta mente audias quae dico. Tu es soror mea devotissima in Christo, per cujus intercessionem mundari a peccatorum meorum sordibus non dubito. Si tu, honorabilis virgo, accepta es virgo Deo, et si tu cum Jesu Christo sponso tuo casto cubili cubueris, pro salute mea quidquid ab eo petieris impetrabis. Si tu, soror, castis amplexibus Christum amplexata fueris, profecto mihi peccatori veniam obtinere poteris. Si tu amplexibus Christi fragrantissimo odore virginitatis adhaeseris, mihi indigno indulgentiam obtinebis. Si Jesum Christum sponsum coelestem super omnia amaveris, et in ejus dulcissimo amore requieveris, delictorum meorum absolutionem acquirere poteris. Jesus Christus sponsus tuus non te contristabit; sed quodcunque petieris dabit tibi, qui te suae copulae sociavit: multum enim te diligit, qui suo sanguine te redemit. Igitur amor tuus in Christo, erit peccatorum meorum remissio. Spem remissionis habeo, si tu, charissima soror, quam multum diligo, intraveris cum Christo ad nuptias in coelestem thalamum. Tu, soror venerabilis, in die districti ac tremendi judicii Dei, solatium meum eris, ubi sum redditurus rationem de culpis et negligentiis meis. Meritum enim tuae sanctae virginitatis minuet poenam meae iniquitatis. Amen.
 
 
-[184] {#pl.184.184}
+[184] {#pl.184.184.2}
 Intellige quoad culpam seu debitum peccati; alias de salvatione Adami constans est Patrum sententia.

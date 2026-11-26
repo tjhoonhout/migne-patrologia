@@ -1,17 +1,17 @@
 ---
-id: pl.210.8679
-sigla: pl.210.censure
+id: pl.210.8679.la
+work: pl.210.8679
 title: "Censure"
-work: "Censure"
 creator: "Vanden Zype, Jean-Baptiste"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 210"
+authority-type: father
+edition: "PL 210"
 columns: "210"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/8679.xml)"
 status: current
-anchors: "sigla.reference — {#pl.210.colN}"
+anchors: "migne-column — {#pl.210.colN}"
 ---
 
 # Censure
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.210.colN}"
 **Author**: Vanden Zype, Jean-Baptiste  
 **Series**: PL 210  
 **Columns**: 210  
-
 [210] {#pl.210.210}
 Censura
 CENSURA.

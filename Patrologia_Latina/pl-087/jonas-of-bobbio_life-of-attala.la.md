@@ -1,17 +1,17 @@
 ---
-id: pl.087.6212
-sigla: pl.87.life-of-attala
+id: pl.087.6212.la
+work: pl.087.6212
 title: "Life of Attala"
-work: "Life of Attala"
 creator: "Jonas of Bobbio"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 87"
+authority-type: father
+edition: "PL 87"
 columns: "87"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6212.xml)"
 status: current
-anchors: "sigla.reference — {#pl.87.colN}"
+anchors: "migne-column — {#pl.87.colN}"
 ---
 
 # Life of Attala
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.87.colN}"
 **Author**: Jonas of Bobbio  
 **Series**: PL 87  
 **Columns**: 87  
-
 [87] {#pl.87.87}
 Vita Attalae
 VITA S. ATTALAE ABBATIS BOBIENSIS SECUNDI.(Ex Mabill., Acta ordinis S. Benedicti.)
@@ -50,5 +49,5 @@ CAP. VI. Obitum suum divinitus praediscit.--Jonae ex patria reditum accelerare f
 CAP. VII. Crucem salutat. De sua salute certus factus moritur. --Cui cum jam in supremis vitae praesentis hora fungeretur, cum adhuc vigens halitus superesset, se foras cellulam protrahi jubet: surgensque de stratu quo valebat conamine, sustentantibus undique fratribus foris cellulam progressus, aspiciens crucem quam ipse in eodem loco poni praeceperat, ut egrediens ingrediensque cellulam, tactu ejus suam frontem muniret, coepit moestas lacrymas fundere ac tropaeum crucis memorare: « Ave, inquit, alma crux quae mundi pretium portasti, quae vexilla ferens aeterna tu nostrorum vulnerum medicinam attulisti: tu cruore ejus illita es qui ut genus humanum salvaret e coelo in hanc lacrymarum vallem descendit, qui in te primi Adae rugam extendit dudum, geminamque secundus Adam lavacro maculam abluit. » Dumque haec ageret, precatur omnes ut abeant seseque cellulae reddant, sibique paulisper locum quietum praebeant. Abeuntibus ergo omnibus, unus tantummodo nomine Blidemundus post tergum viri Dei tacito anhelitu stetit, cogitans viri Dei poplites fessi ut erant, fractis conatibus casum si incidissent, se ad suscipiendum eum paratum fore. Cum ergo nullum superesse putaret, coepit Conditoris clementiam cum lacrymarum ubertate conquirere ut largitatis suae sibi ac si indigno dona largiri dignaretur, et veteres maculas delens, omnia saluti redintegraret, hancque antiquam misericordiam exercens se coelesti munere non abdicaret. Tum inter moesta suspiria et fluentes lacrymas coelos intuens, vidit sibi subito eosdem apertos, quos per multarum horarum spatia intuens uberes cordis rugitus promebat. Gratias deinde refert Omnipotenti, qui sibi januas coeli apertas monstraret, quas post paululum corporis membris anima exuta penetratura esset. Facto inde signo jussit ut fratres advenirent, qui eum cellulae redderent. Haec nobis supradictus frater eadem die retulit. Hanc quippe consolationem famulo suo Christus ostendit, ut extremos halitus securus de futura venia, imo gloria ovans dimitteret. Quod vir Dei occultare voluisset, si supradictus Blidemundus abdite post ejus dorsum non remansisset. Altera vero die valedicens fratribus omnibus, exhortans eos ut coeptum iter non relinquerent, sed in melioribus actibus roborati quotidie perseverando firmarentur. Consolatus ergo cunctos, vitae praesentis nexibus absolutus, 5 animam coelo reddidit. Merito enim rerum Reparator sanctos suos virtutum copia adornat sicut scriptum est: Spiritus ejus ornavit coelos (Job XXVI, 13) ; quia illi ad coelestem vitam anhelantes, ejus praeceptis parere student, ut de labore fructus recipiant vitae aeternae.
 
 
-[87] {#pl.87.87}
+[87] {#pl.87.87.2}
 Nempe apud Bobiense monasterium, ut ad praefationem Vitae S. Columbani dictum est, quod etiam ex cap. 3 sequenti constat. Is est S. Arigius seu Aridius Vapincensis episcopus, qui concil. Valentino et Matisconensi II anno 585 interfuit, et dalmaticarum usum a Gregorio Magno obtinuit, regest. lib. VII, ep. 113. Ejus Vitam lege apud Philippum Labbeum, tom. I Biblioth. La Trebie, flumen. Apud Bedam et Vincentium Barralem in Chronol. Lerin. haec leguntur: « Ad destinatum pervenimus locum, a monasterio distantem centum et quadraginta millibus. Ubi cum venimus, gratuita pietate a genitrice, » etc. Ex nostra vero lectione, quam ex mss. Compendiensi et Regniacensi eruimus, apparet quae fuerit Jonae patria, quem nonnulli Scotum seu Hibernum perperam fingunt. Nimirum anno 627. Nam Ariovaldo Langobardorum rege in Adalvaldi locum subrogato (quod anno 626 contigisse ex Paulo diacono in lib. IV Hist. Lang., cap. 5, constat) adhuc in vivis erat Attala, a quo Blidulfus monachus Ticinum missus « obvium habuit Ariovaldum regem Langobardorum, » inquit Jonas in Vita S. Bertulfi infra. At Honorius papa Bertulfo Attalae successori privilegium concessisse tertio Idus Januarias, indict. 1, seu anno 628 legitur in Italiae Sacrae tom. IV, ubi de episc. Bob. Et S. Blitmundus Attala mortuo in monasterium Leuconaense reversus est vivente adhuc Chlothario rege, ut ex fine Vitae S. Walarici probatur. Anno proinde Chlotharii mortem praecedente, Christi 627, B. Attala mortuus est, et quidem VI Idus Martias, teste Usuardo, qui eum Attalum vocat.

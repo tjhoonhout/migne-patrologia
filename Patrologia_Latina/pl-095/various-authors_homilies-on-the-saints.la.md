@@ -1,17 +1,17 @@
 ---
-id: pl.095.2575
-sigla: pl.95.homilies-on-the-saints
+id: pl.095.2575.la
+work: pl.095.2575
 title: "Homilies on the Saints"
-work: "Homilies on the Saints"
 creator: "Various authors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 95"
+authority-type: father
+edition: "PL 95"
 columns: "95"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2575.xml)"
 status: current
-anchors: "sigla.reference — {#pl.95.colN}"
+anchors: "migne-column — {#pl.95.colN}"
 ---
 
 # Homilies on the Saints
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.95.colN}"
 **Author**: Various authors  
 **Series**: PL 95  
 **Columns**: 95  
-
 [95] {#pl.95.95}
 Homiliae de Sanctis
 INCIPIUNT HOMILIAE DE SANCTIS.
@@ -723,5 +722,5 @@ Notandum quod priorem quidem parabolam de doctoribus dicit, hanc autem de popula
 EXPLICIT HOMILIARIUS.
 
 
-[95] {#pl.95.95}
+[95] {#pl.95.95.2}
 Homiliarius titulum sic exhibet: Sermo . . . . . . incerti quidem auctoris, sed excellentis [EDIT.] Homilia haec fere ad verbum, excepto exordio, legitur Operum beati Chrysostomi in nostra editione tomo VIII, col. 485, inter spuria, cum hac Savilii notatione: « Cum Graeculus quispiam ineptus et indoctus orationem cum hujusmodi principio a Joanne nostro habitam esse apud ecclesiasticae scriptores historiae reperisset, affinxit homo impudentissimus humano capiti corpus sane belluinum, nobisque pro verbo hunc spurium et falsissimum fetum supposuit, vix lectione, nedum emendatione dignum. Interpretationem Latinam priorem . . . rejecimus, novamque paravimus. » Veterem nos, quam Homiliarius exhibet versionem damus. [EDIT.]

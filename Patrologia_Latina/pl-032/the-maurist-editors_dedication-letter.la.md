@@ -1,25 +1,24 @@
 ---
-id: pl.032.6906
-sigla: pl.32.dedication-letter
+id: pl.032.6906.la
+work: pl.032.6906
 title: "Dedication Letter"
-work: "Dedication Letter"
 creator: "The Maurist Editors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 32"
-columns: "32–0013"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 32"
+columns: "32–13"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6906.xml)"
 status: current
-anchors: "sigla.reference — {#pl.32.colN}"
+anchors: "migne-column — {#pl.32.colN}"
 ---
 
 # Dedication Letter
 
 **Author**: The Maurist Editors  
 **Series**: PL 32  
-**Columns**: 32–0013  
-
+**Columns**: 32–13  
 [32] {#pl.32.32}
 Epistola dedicatoria
 REGI CHRISTIANISSIMO LUDOVICO MAGNO, VICTORI, TRIUMPHATORI, PACIFICO.
@@ -30,7 +29,7 @@ Has dotes, Regibus tantopere expetendas, sed tam raro in unum coeuntes, singular
 Quam primum regni habenis manum admovit Majestas tua, Rex optime, religionis caput existimasti, ut teipsum tuosque regeres, et de componendis subditorum moribus, ac disciplina sedulo cogitares. Hinc oppressos ab infensissimis hostibus Christianos submissis auxiliis relevare ac tutari coepisti; tum ad Ecclesiae exstinguenda discidia, finesque propagandos intendere animum; abrogatas revocare leges, novas sancire; faciles interpellantibus praebere aditus, jus ore proprio dicere; renovare artes ac scientias; bonis praemia, malis supplicia proponere. Nec instabilia, ut fit, aut quasi momentanea fuerunt edicta legum tuarum, in quibus eadem, quae in dictis promissisque tuis, constantia viget ac religio. Quantis minarum terroribus olim cautum est in furiosos ac perditissimos homines, qui singulari condicto certamine, mutuam in caedem passim ruebant? Nec tamen grassantem labem compressit ista legum varietas, quas facilis in reos indulgentia et pudendae gloriolae nomen irritas reddebant. Id servatum erat constantiae tuae, Justissime Princeps, qui ejusmodi gladiatoribus condignissimum supplicium cum aeterna infamiae nota inexorabilis infligi jubes. Sic efficacius quam olim Trajanus, quae mala adimis, prospicis ne possint esse recidiva; uti quae bona praestas, efficis ne caduca sint. At quam scite in judiciis tuis observasti semper illud Augustinianum: Nihil fiat immaniter, nihil inhumaniter! Namque ita rei sentiunt justitiae tuae gravitatem, ut severitatem causari non possint, et in ipsis etiam suppliciis aequitatem clementiamque tuam agnoscant. In his pacis studiis, Rex Prudentissime, bella praeveniebas animo, tacitusque rem grandem agebas, ut ne alio, quam te imperatore esset opus, cum belli necessitas instaret.
 
 
-[0011] {#pl.32.0011}
+[11] {#pl.32.11}
 Jam accedimus attoniti ad illa memoranda, in quibus caput illud toti orbi venerandum tot objecisti periculis, tot curis distraxisti animum, tot prodigiis stupentem distinuisti Europam. Et illa sola cogitatione assequi, nedum oratione explicare quis sufficiat? Simul ut nata est belli occasio ac materia, tum primum amice rem agis, ne ferias; minaris, ut terreas; terres ac mones, ne hostes imparatos invenias. Hinc procedis cum insigni militum delectu: mox decedit Rhenus Majestati tuae, Rex Invictissime, arces atque urbes munitissimae praesentia famaque tua exanimatae turmatim veniunt in deditionem; ac demum conjurata in te Europa fere omnis, virtuti tuae nonnisi victorias palmasque accumulat. Inter haec, adversantium dolis, machinis, viribusque superatis, dum tibi ad votum succedunt omnia, dum paratae sunt ad deditionem integrae provinciae; tanta est moderatio tua, ut ex Augustini sententia, glorioso bello pacem modestam praeferas. Confoederatos hostes de conditionibus disceptantes ad concordiam adducis; et qui belli dederas leges, das etiam pacis.
 Quis in mediis tot tantarumque victoriarum tropaeis mille triumphos Ludovico Magno repensos non existimet? Verum longe alia est mens tua, Rex ubique Victor, quam priscorum imperatorum, qui postquam hostes armis leviter attigerant, triumphis, triumphorumque impendiis subditos suos fatigabant. Majestatis tuae iter a bello, imo a victoriis, placidum ac modestum, quasi plane a pace redeuntis: ut de hostium ferocitate ac superbia, de ipsa triumphorum pompa, non de patientia subditorum triumphare videaris. Hoc solo advertimus te victorem esse, Rex Christianissime, quod inter medios bellorum undequaque frementium impetus tranquilli ac securi sumus; et quod omnium Ecclesiarum festivos concentus, linguas ac voces Sacerdotum provocas ad celebrandum Dei numen, cui victoriarum tuarum gloriam acceptam referri jubes.
 Mirabuntur sine dubio posteri, Rex maxime, tantam felicitatem cum ea moderatione conjunctam, ut nulla unquam cujusquam incondita locutio aut actio, impatientis animi motum a te excusserit. Mirabuntur profecto, et tantae prosperitatis rationes a nobis exigent. At, si Ausonio credimus, rationem felicitatis nemo reddit. Imo vero facile est reddere, si non de aliorum principum, certe de tua, Fortunatissime Princeps, felicitate, quam non incerti casus rerumque eventus, non caeca fortuna regit; sed certissima et inconcussa ratio. Si religionem tuam consulimus, hanc felicitatem totam refundes in singularem Dei providentiam, e cujus nutu pendent imperia, imperantiumque conditio. Si Augustinum, eam tribuet etiam justitiae tuae: quippe qui christianos imperatores hoc nomine felices dicit, si juste imperant, si suam potestatem ad Dei cultum maxime dilatandum majestati ejus famulam faciunt. Denique si nos ipsos interrogamus, hanc felicitatem insuper ascribemus incomparabili genio coelitus tibi concesso: cujus ea vis est ac magnitudo, ut dubiorum eventuum causas dirigas ad destinatum finem, ipsosque eventus praeoccupes, et incursuris obicibus aditum praecludas. Haec est vis, qua res pene infinitas, longe dissimiles ac intricatas, sine molestia, quasi otiosus, animo complecteris. Hac merita discernis praestantium virorum, quos publicis rebus tanto cum delectu praeficis. Hac ades etiam locis omnibus, et factis omnium. Tu simul omnia perfundis; ut Sol, non parte aliqua, sed statim totus, nec uni aut alteri, sed omnibus in commune profertur. Inde procedunt rectissima de rebus omnibus animi tui judicia, illa oris majestas, graves illae sententiae, dicta illa nunquam non ad rectae rationis limam ex tempore prolata, qualia vix assequatur sapientum meditata oratio.
@@ -38,6 +37,6 @@ Verum illud cumulum addit felicitati tuae ac nostrae, Rex Augustissime, quod Nat
 Postremo imperii tui felicitati, Rex Pacifice, ascribimus, quod sancti Augustini operibus emendandis, restituendis, illustrandis incumbere nobis licet. Quietis haec per te mediis in bellis partae otia ac negotia sunt. Neque enim inter armorum strepitus operosa haec studia terere vacaret, aut vero reflorescerent artes omnes, nisi sub tuo principatu esse tutis liceret. Nunc autem quid non Augustino, quid non bonis litteris, quid non omnibus de communi pace sperandum? Nobis unum superest simplexque votum; nimirum ut Deus Optimus Maximus continuis rerum secundarum successibus, quos beata demum claudat immortalitas, Majestatem tuam diutissime fortunare pergat. Interim tua bonitate confisi, Regiae tutelae praesidium, quod jam inde ab initio regni tui toties experti sumus, in posterum etiam nobis impendi obnixe postulamus, Rex Clementissime, quidquid perinde habuerimus, quidquid ipsi fuerimus, tuum id omne reputaturi.
 
 
-[0013] {#pl.32.0013}
+[13] {#pl.32.13}
 Sacrae Majestati tuae Devotissimi ac fidelissimi clientes et subditi, MONACHI BENEDICTINI CONGR. S. MAURI.
 Parisiis, e Monasterio S. Germani a Pratis, cal. januarii, an. 1679.

@@ -1,17 +1,17 @@
 ---
-id: pl.141.4765
-sigla: pl.141.historical-notice-on-aribo-of-mainz
+id: pl.141.4765.la
+work: pl.141.4765
 title: "Historical notice on Aribo of Mainz"
-work: "Historical notice on Aribo of Mainz"
 creator: "Johann Albert Fabricius"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 141"
+authority-type: father
+edition: "PL 141"
 columns: "141"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4765.xml)"
 status: current
-anchors: "sigla.reference — {#pl.141.colN}"
+anchors: "migne-column — {#pl.141.colN}"
 ---
 
 # Historical notice on Aribo of Mainz
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.141.colN}"
 **Author**: Johann Albert Fabricius  
 **Series**: PL 141  
 **Columns**: 141  
-
 [141] {#pl.141.141}
 Notitia historica
 NOTITIA HISTORICA.(FABRIC., Bibliotheca mediae et infimae Latinitatis, I, 134.)

@@ -1,17 +1,17 @@
 ---
-id: pl.125.5783
-sigla: pl.125.chapters-in-synod
+id: pl.125.5783.la
+work: pl.125.5783
 title: "Chapters in Synod"
-work: "Chapters in Synod"
 creator: "Hincmar of Reims"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 125"
+authority-type: father
+edition: "PL 125"
 columns: "125"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5783.xml)"
 status: current
-anchors: "sigla.reference — {#pl.125.colN}"
+anchors: "migne-column — {#pl.125.colN}"
 ---
 
 # Chapters in Synod
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.125.colN}"
 **Author**: Hincmar of Reims  
 **Series**: PL 125  
 **Columns**: 125  
-
 [125] {#pl.125.125}
 Capitula in synodo
 XIII. CAPITULA IN SYNODO APUD S. MACRAM AB HINCMARO PROMULGATA.(Apud Labbeum, Conc. tom. VIII.)
@@ -159,5 +158,5 @@ VIII. Ad regem, ut bonos diligat consiliarios.
 Tandem ad vos, domine rex dilectissime nobis, sermonem convertimus, quia et in isto temporali regno vos prosperari cupimus, et post istud regnum ad aeternum pervenire desideramus. Sicut quidam nostrum ab illis audivit qui interfuerunt, Carolus Magnus imperator, qui regnum Francorum nobiliter ampliavit, et per annos quadraginta sex feliciter rexit, et sapientia tam in sanctis Scripturis, quam et in legibus ecclesiasticis et humanis, reges Francorum praecessit, nullo unquam tempore sine tribus de sapientioribus et eminentioribus consiliariis suis esse patiebatur: sed vicissim per successiones, ut eis possibile foret, secum habebat, et ad capitium lecti sui tabulas cum graphio habebat, et quae sive in die, sive in nocte, de utilitate sanctae Ecclesiae, et de profectu ac soliditate regni meditabatur, in eisdem tabulis adnotabat, et cum eisdem consiliariis, quos secum habebat, inde tractabat: et quando ad placitum suum veniebat, omnia subtiliter tractata plenitudini consiliariorum suorum monstrabat, et communi consilio illa ad effectum perducere procurabat. Et si ille, qui sic sapiens et fortis, et amplitudine regni locuples, et multorum regnorum pacificus dominator, agere studebat (sequens sententias Scripturae dicentis: Omnia fac per consilium, et post factum non poenitebis [Eccli. XXXII] ; et: Audiens sapiens sapientior erit, et intelligens gubernacula possidebit [Prov. I] ; et: Ubi non est gubernator, populus corruet: salus autem, ubi multa consilia [Prov. XI]) : quid vobis sit agendum attendite, qui adhuc in aetate immatura estis, et tantos comparticipes atque aemulos in ista particula regni habetis, ut nomine potius quam virtute regnetis. Quaesumus cum consilio et auxilio fidelium vestrorum, eligite qui vobiscum per singulos menses de utroque ordine consiliarii maneant, quibus aurem et cordis et corporis libenter accommodetis, quique vos et Deum timere, et sanctam Ecclesiam ac rectores ejus secundum sacras leges doceant honorare, et regnum ac fideles vestros secundum voluntatem Domini gubernare, et vestram domum, sicut tempore antecessorum vestrorum fuit, quando bene fuit, illam vobis insinuent ordinare, ne vos illuc trahat necessitas, quo ducere non debet voluntas. Quatenus Ecclesiae in isto regno per occasionabiles circadas, et per indebitas consuetudinarias exactiones, quae tempore Pippini, Caroli, et Ludovici non fuerunt, sed moderno tempore impositae fuerunt, non affligantur: et regni primores cum debita securitate ac honore erga vos consistere possint, et caeteri nobiles homines in regno securitatem habeant, ne per diversa ingenia a suis opibus quas habere potuerint dispolientur. Quia postquam radix omnium malorum cupiditas in regno exarsit, ut nullus, aut pene nullus, honorem aut aliquod bonum sine pretio posset acquirere aut tenere, aut securitatem habere, pax et consilium et justitia, atque judicium, sicut necesse fuerat, locum in isto regno non habuerunt. Et satagite ut istae rapinae ac depraedationes in isto regno cessent, et miser iste populus, qui jam per plures annos per depraedationes diversas et continuas, et per exactiones ad Northmannos affligitur, aliquod remedium habeat, et justitia et judicium, quae quasi emortua apud nos sunt, reviviscant, et virtutem nobis Deus reddat contra paganos, quia usque modo jam ante plures annos locum in isto regno defensio non habuit, sed redemptio et tributum non solum pauperes homines, sed et ecclesias quondam divites jam evacuatas habent. Et ideo regium nomen ad tantam contumeliam et ad tantam brevitatem devenit, sicut multis est notum: et istud regnum, quondam nobile atque amplum, in seipsum divisum est; at sicut Dominus dicit: Regnum in seipsum divisum desolabitur (Matth. XI) , id est, de solo, videlicet de terra, labitur, id est, ac si de glacie lubricatur; ita ut non sit quod in proximo est, nisi, ut in psalmo dicitur, conversi fuerimus; jam Dominus gladium suum vibravit, tetendit et paravit illum, et in eo vasa mortis effecit (Psal. VII) . Timete sententiam quam Scriptura dicit quae non mentitur: Vae terrae cujus rex juvenis est, et cujus principes mane comedunt (Eccle. X) . Et attendite, quia non detestatur Scriptura aetate juvenem, sed moribus, et vita, atque stultitia, quae nulla consilii gravitate deprimuntur. Quod alibi sanctae Scripturae sententiae monstrant dicendo: Senectus venerabilis est, non diuturna, neque numero annorum computata. Cani sunt autem sensus hominis, et aetas senectutis vita immaculata (Sap. IV) . Hinc est ergo, quod ad Moysen Dominus dicit: Congrega mihi septuaginta viros de senioribus Israel, quos tu nosti quod senes populi sint (Num. XI) . In quibus non aliud quam senectus mentis requiritur, cum tales jubentur eligi qui senes sciuntur. Si enim senectus in eis corporis quaereretur, a tantis sciri poterant, a quantis videri. Dum vero dicitur, quos tu nosti quod senes populi sint, profecto liquet quia senectus mentis, non corporis eligenda denuntiatur. Talium quippe senum, sicut Scriptura demonstrat (III Reg. XII) , consilium Roboam filius Salomonis respuit, et hujusmodi juvenum consilium secutus, maximam partem regni paterni sua negligentia perdidit. Cui Dominus propter merita David avi sui parvam regni particulam reservavit. De eo quod scriptum est: Vae terrae, cujus principes mane comedunt (Eccle. X) , non de necessaria, sed de voluptuosa comestione dicit Scriptura, sicut demonstrat Apostolus dicens: Carnis curam ne feceritis in desideriis vel concupiscentiis (Rom. XIII) . Quos enim a cura carnis in concupiscentiis refrenat, in necessariis quoque concedit. Deus omnipotens, qui per nos haec loquitur in auribus vestris, per se loquatur in cordibus vestris.
 
 
-[125] {#pl.125.125}
+[125] {#pl.125.125.2}
 Hodie Fimes vocitant, celebre oppidum martyrio et cultu sanctae Macrae virginis. Olim Fines dicebant quia in finibus pagi Rhemensis et Suessionici. Itinerarium vetus: Augusta Suessorum. Fines. Durocortum Rhemorum. [SIRM.]

@@ -1,17 +1,17 @@
 ---
-id: pl.170.4646
-sigla: pl.170.notice-on-udascalcus-of-maisach
+id: pl.170.4646.la
+work: pl.170.4646
 title: "Notice on Udascalcus of Maisach"
-work: "Notice on Udascalcus of Maisach"
 creator: "Johann Albert Fabricius"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 170"
+authority-type: father
+edition: "PL 170"
 columns: "170"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4646.xml)"
 status: current
-anchors: "sigla.reference — {#pl.170.colN}"
+anchors: "migne-column — {#pl.170.colN}"
 ---
 
 # Notice on Udascalcus of Maisach
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.170.colN}"
 **Author**: Johann Albert Fabricius  
 **Series**: PL 170  
 **Columns**: 170  
-
 [170] {#pl.170.170}
 Notitia
 NOTITIA(FABRIC. Bibl. med. et inf. lat., VI, 288)

@@ -1,17 +1,17 @@
 ---
-id: pl.221.4091
-sigla: pl.221.index-of-those-who-wrote-letters
+id: pl.221.4091.la
+work: pl.221.4091
 title: "Index of those who wrote letters"
-work: "Index of those who wrote letters"
 creator: "The Editors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 221"
+authority-type: father
+edition: "PL 221"
 columns: "221"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4091.xml)"
 status: current
-anchors: "sigla.reference — {#pl.221.colN}"
+anchors: "migne-column — {#pl.221.colN}"
 ---
 
 # Index of those who wrote letters
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.221.colN}"
 **Author**: The Editors  
 **Series**: PL 221  
 **Columns**: 221  
-
 [221] {#pl.221.221}
 Index eorum qui epistolas scripserunt
 CXCVIII. INDEX GENERALIS ALPHABETICUS SCRIPTORUM QUORUM EPISTOLAE, QUAECUNQUE SINT GENERE VEL NUMERO, IN PATROLOGIAE CURSU RECENSENTUR.

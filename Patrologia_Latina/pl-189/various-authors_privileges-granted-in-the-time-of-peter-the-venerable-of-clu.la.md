@@ -1,17 +1,17 @@
 ---
-id: pl.189.2605
-sigla: pl.189.privileges-granted-in-the-time-of-peter-the-venerable-of-clu
+id: pl.189.2605.la
+work: pl.189.2605
 title: "Privileges granted in the time of Peter the Venerable of Cluny"
-work: "Privileges granted in the time of Peter the Venerable of Cluny"
 creator: "Various authors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 189"
+authority-type: father
+edition: "PL 189"
 columns: "189–1056B"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2605.xml)"
 status: current
-anchors: "sigla.reference — {#pl.189.colN}"
+anchors: "migne-column — {#pl.189.colN}"
 ---
 
 # Privileges granted in the time of Peter the Venerable of Cluny
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.189.colN}"
 **Author**: Various authors  
 **Series**: PL 189  
 **Columns**: 189–1056B  
-
 [189] {#pl.189.189}
 Privilegia concessa tempore Petri Cluniacensis
 SUMMORUM PONTIFICUM HONORII II, INNOCENTII II, LUCII II, EUGENII III, PRIVILEGIA QUAEDAM Monasterio Cluniacensi concessa tempore Petri Venerabilis abbatis Cluniacensis noni. Biblioth. Cluniac., p. 1378.)

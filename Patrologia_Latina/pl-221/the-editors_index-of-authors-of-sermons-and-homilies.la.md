@@ -1,17 +1,17 @@
 ---
-id: pl.221.3956
-sigla: pl.221.index-of-authors-of-sermons-and-homilies
+id: pl.221.3956.la
+work: pl.221.3956
 title: "Index of Authors of Sermons and Homilies"
-work: "Index of Authors of Sermons and Homilies"
 creator: "The Editors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 221"
+authority-type: father
+edition: "PL 221"
 columns: "221"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3956.xml)"
 status: current
-anchors: "sigla.reference — {#pl.221.colN}"
+anchors: "migne-column — {#pl.221.colN}"
 ---
 
 # Index of Authors of Sermons and Homilies
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.221.colN}"
 **Author**: The Editors  
 **Series**: PL 221  
 **Columns**: 221  
-
 [221] {#pl.221.221}
 Index auctorum sermonum et homiliarum
 CLXXXIV. INDEX ALPHABETICUS OMNIUM AUCTORUM QUORUM SERMONES ET HOMILIAE IN PATROLOGIA REPERIUNTUR.

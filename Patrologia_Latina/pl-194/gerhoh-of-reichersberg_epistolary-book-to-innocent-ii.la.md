@@ -1,17 +1,17 @@
 ---
-id: pl.194.5147
-sigla: pl.194.epistolary-book-to-innocent-ii
+id: pl.194.5147.la
+work: pl.194.5147
 title: "Epistolary Book to Innocent II"
-work: "Epistolary Book to Innocent II"
 creator: "Gerhoh of Reichersberg"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 194"
+authority-type: father
+edition: "PL 194"
 columns: "194"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5147.xml)"
 status: current
-anchors: "sigla.reference — {#pl.194.colN}"
+anchors: "migne-column — {#pl.194.colN}"
 ---
 
 # Epistolary Book to Innocent II
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.194.colN}"
 **Author**: Gerhoh of Reichersberg  
 **Series**: PL 194  
 **Columns**: 194  
-
 [194] {#pl.194.194}
 Liber epistolaris ad Innocentium II
 VEN. GERHOHI PRAEPOSITI REICHERSPERG. LIBER EPISTOLARIS SEU DIALOGUS AD INNOCENTIUM II PONT. MAX. De eo quid distet inter clericos saeculares et regulares. (D. B. Pezius Anecdot. t. II, II, 437, ex ms. Rotensis monasterii in Boiaria.)
@@ -443,5 +442,5 @@ Igitur, o papa Innocenti, apprehende arma et scutum, et exsurge paucis bonis in 
 Tu vero, papa Innocenti, quasi os Domini eris, si separaveris pretiosum a vili; si distinxeris lupos a pretioso Dei ovili; si greges sodalium disjunxeris a tabernaculis pastorum, secundum quod tu ipse internoscis distantiam illius plantationis, quam non plantavit Pater, quae tandem eradicabitur; et illius, quam plantavit in Christo Deus Pater, quae nunquam eradicabitur. Notum enim est tibi, atque perspicuum inter apostolice et non apostolice viventes clericos habita distinctione, qua in portione sit Aaron sacerdos cum suis filiis in continuis tabernaculi sancti excubiis. Cui e contrario in alia parte resistit, eumque maledicit, imo nolens benedicit Balaam ariolus, propheta conductus cum omnibus conductitiis. Stat hinc Samuel in linea sua tunica, quam dedit ei mater sua, vita scilicet apostolica, post longam sterilitatem fecunda. Illinc vero lasciviunt filii Heli, qui dormiunt cum mulieribus, nec sciunt officia sacerdotum, rapiuntque cum tridente fuscinula, munere, linguae, manus obsequii, stipendium sanctis usibus destinatum. Hinc sacerdotes legitimi portari arcam Domini, habentes videlicet corpus Christi, in quo tanquam in arca sanctissima salus mundi est reposita. At illinc sacerdotes excelsorum, qui manum suis ordinatoribus vel Ecclesiarum datoribus implendo, ascendunt excelsa, de quibus evidentius appareat eorum vestis gulata et splendida, qui etiam Ecclesias regunt per conducta et empta officia, quod est apertissima Simonia. Carent illa arca sancta, quia vacua sunt eorum sacramenta. Una in parte stat Elias, et, ipso Deum suaviter invocante, sacrificium illius coelesti consumitur igne. At contra eum in parte altera chorus sacerdotum Baal vendentium et ementium, et conducentium et conductorum sacerdotum grex altissime canentium, ita ut etiam ignem de coelo faciant descendere, quando praesumunt Spiritum sanctum invocare, qui tamen non descendit super mendaciter, et Simoniace invocantium sacrificia, licet clament voce altisona, ita ut eis illudat Elias dicens: Clamate voce majori; deus enim vester, sive nummus, sive Beelphegor, forsitan loquitur, aut in diversorio est, aut in itinere, aut certe dormit, ut excitetur (III Reg. XVIII, 27) . Una in parte stat Christus, vitis vera, cum sibi adhaerentibus palmitibus, per quos in sacramento altaris pullulat ille botrus Cypri, qui non est extra, sed tantum intus in vinea Engaddi. Altera in parte, id est in lateribus aquilonis, in hominibus frigidis, in monte Testamenti, id est in hominibus altis et litteratis ille sibi sedem vindicat, qui per identitatem sacramentorum, quantumlibet vacuorum se altissimum jactat, quasi per ora suorum dicat: Ero similis Altissimo (Isai. XIV, 14) ; quia tanta virtus est in missis, et sacramentalibus signis excommunicatorum, quanta in missis catholicorum. Si hoc ita est, ut illi volunt, ubi est, quod Antichristus ab Apostolo praedicatur operaturus in signis mendacibus? Quid vero sunt sacramenta cassa et vacua, nisi signa mendacia non solum effectu salutis carentia, sed etiam eam virtutem abnegantia, qua mutatur, aut sanctificatur invisibilis creatura? Affirmante namque Apostolo, adventus Antichristi erit secundum operationem Satanae, non secundum operationem Christi. Erit quoque in omni virtute, et signis, et prodigiis (II Thess. II, 9) . Atque, ne putares virtutem veram, signa vera, prodigia vera, subjunxit: Mendacibus, et in omni seductione iniquitatis his qui pereunt, eo quod charitatem veritatis non receperunt, ut salvi fierent. Ideo mittit illis Deus operationem erroris, ut credant mendacio, ut judicentur omnes, qui non crediderunt veritati, sed consenserunt iniquitati (ibid., 10, 11) . O spectaculum omni mundo admirandum! si attendatur hinc Moyses et Aaron cum signis efficacibus; illinc Joannes et Mambres cum signis mendacibus. Hinc Aaron a Deo electus; illinc Balaam a rege impio adductus; nondum quippe defecerunt, qui per violentiam et regiam manum intrusi sunt. Stat hinc Petrus, Paulus, et Stephanus, et cum illis apostolice vivere studentium, ac Deo caste militantium chorus; at illinc Simon Magus, Nicolaus impurus, Ananias perfidus, et fraudulentus pro rebus pauperum usui destinatis, anathematizatus cum suis complicibus, suae iniquitati participantibus, atque ut breviter concludam, supra montem Sion, super apostolicam scilicet vitam, a monte Sion inchoatam, stat Agnus, et cum eo centum quadraginta quatuor millia, qui empti sunt de terra; jacet vero in arena illa bestia, de qua dicit Joannes: Et vidi bestiam, de mari ascendentem (Apoc. XIII, 1) , quae habet secum eorum gregem, qui aedificant super arenam, non habentes in fundamento petram, quia neque cum Job recte conjugati, neque cum Daniele casti, neque cum Noe rectores justi esse probantur; atque ideo nisi dignos poenitentiae fructus velint agere, non poterunt ad vitam intrare. Poeniterent autem ex eis multi absque dubio, si audirent illud Petri ab ejus vicario: Salvamini a generatione ista prava (Act. II, 40) .
 
 
-[194] {#pl.194.194}
+[194] {#pl.194.194.2}
 Gerhohus, ut ipse se nominat in Epilogo opusculi. Deest versus in codice.

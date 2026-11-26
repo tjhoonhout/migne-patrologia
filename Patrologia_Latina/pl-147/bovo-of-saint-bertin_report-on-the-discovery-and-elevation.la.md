@@ -1,17 +1,17 @@
 ---
-id: pl.147.3348
-sigla: pl.147.report-on-the-discovery-and-elevation
+id: pl.147.3348.la
+work: pl.147.3348
 title: "Report on the Discovery and Elevation"
-work: "Report on the Discovery and Elevation"
 creator: "Bovo of Saint-Bertin"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 147"
+authority-type: father
+edition: "PL 147"
 columns: "147"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3348.xml)"
 status: current
-anchors: "sigla.reference — {#pl.147.colN}"
+anchors: "migne-column — {#pl.147.colN}"
 ---
 
 # Report on the Discovery and Elevation
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.147.colN}"
 **Author**: Bovo of Saint-Bertin  
 **Series**: PL 147  
 **Columns**: 147  
-
 [147] {#pl.147.147}
 Relatio de inventione et elevatione
 RELATIO DE INVENTIONE ET ELEVATIONE S. BERTINI ABBATIS QUAE FACTA EST ANNO INCARNATIONIS DOMINI 1052, A. BOVONE abbate Sithivensi digesta. (MABILL. Acta SS. Bened. Saec. III, parte III, pag. 153. ex mss. codd. Sithivensi et Claromariscensi.)
@@ -142,5 +141,5 @@ Quia sapientia semper sapienter agit, et Salomon dicit: Fili, omnia fac cum cons
 18. Quorum unus, videlicet abbas S. Walerici Wazo, sanctarum reliquiarum quiddam adeptus, postquam peracto sacrae elevationis solemnio gaudens domum est regressus, quidam rusticus utrorumque orbium pupillis gravibus maculis obductis caecatus, puero sibi dirigente gressus, accessit ad eum, quidlibet medicationis postulaturus. Cui ille: Nihil, inquit, antidoti tali morbo novi salutiferum, praeter cunctipotentis salutarisque Domini nostri Jesu Christi proventum. Verumtamen cujusdam celebris sancti sanctissimo elevationis obsequio nuperrime nonnullis concurrentibus et ego conveni, sanctoque hujuscemodi negotio quamvis immeritus interfui: ibi quoque quanti idem sanctus fuerit, diversis miraculorum magnalibus Dominus cunctis nobis declaravit. De quo etiam unius sanctorum dentium dono ditatus huc regrediens attuli, tali munere gavisus: et si fidem adhibueris ejusdem meritis sancti te posse sanari, actutum tibi jubebo praesentari. Ad haec ille: Confido, inquit. Isque mox in conspectu astantium afferre praecepit. Quo allato et utrisque ejus luminibus adhibito, confestim revelatis oculis clare videre coepit, atque super hoc nomine Domini benedicto, sospes hilarisque domum rediit 9 .
 
 
-[147] {#pl.147.147}
+[147] {#pl.147.147.2}
 Nota religionem illius temporis, quo aram loco movere citra nutum praesentis episcopi non licebat. Nempe XVI Kalend. Julii, anno inc. 1050, ut legitur in lib. II Mirac., cap. 19. Lege lib. II Mirac., cap. 1, quem librum, uti et primum, non a Folcardo, sed ab alio antiquiori auctore scriptum fuisse constat ex hoc loco. Imo ducentis novem annis; tot quippe anni factae translationis ab anno 843 quo S. Bertini corpus humo absconsum dicitur supra, ad annum 1052 factae translationis. Nota hic principalem aram dici quae superius et inferius dicta cardinalis. Aiunt posteri istas reliquias, hactenus cum reliquiis S. Bertini abbatis uno scrinio inclusas, esse S. Bertini junioris, filii Walberti comitis in Vita S. Bertini abbatis memorati, quem Bertinum juniorem Bertinus senior e fonte baptismi susceperit. Bertini junioris qui meminerit neminem legi antiquiorem Lamberto Ardrensi presbytero. En archiepiscopus summus pontifex dicitur medio saeculo XI, supra summus praesul. Moris erat antiquis, ut sanctorum reliquias, si quando eas efferebant tumulo, aqua lavarent, quod factum in elevatione S. Ethildritae docet Beda, lib. IV, cap. 19. S. Bertini corpus thecae argenteae super altare majus, caput scrinio deaurato inclusum in sacro penu a Bertinianis nostris asservantur.

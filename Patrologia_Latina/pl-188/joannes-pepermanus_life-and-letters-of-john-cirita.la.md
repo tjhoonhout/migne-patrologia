@@ -1,17 +1,17 @@
 ---
-id: pl.188.7415
-sigla: pl.188.life-and-letters-of-john-cirita
+id: pl.188.7415.la
+work: pl.188.7415
 title: "Life and Letters of John Cirita"
-work: "Life and Letters of John Cirita"
 creator: "Joannes Pepermanus"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 188"
+authority-type: father
+edition: "PL 188"
 columns: "188–1670B"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7415.xml)"
 status: current
-anchors: "sigla.reference — {#pl.188.colN}"
+anchors: "migne-column — {#pl.188.colN}"
 ---
 
 # Life and Letters of John Cirita
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.188.colN}"
 **Author**: Joannes Pepermanus  
 **Series**: PL 188  
 **Columns**: 188–1670B  
-
 [188] {#pl.188.188}
 Vita et epistolae Joannis Ciritae
 JOANNIS CIRITAE VITA ET EPISTOLAE

@@ -1,17 +1,17 @@
 ---
-id: pl.139.5513
-sigla: pl.139.sermon-on-easter
+id: pl.139.5513.la
+work: pl.139.5513
 title: "Sermon on Easter"
-work: "Sermon on Easter"
 creator: "Henry of Parma"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 139"
+authority-type: father
+edition: "PL 139"
 columns: "139"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5513.xml)"
 status: current
-anchors: "sigla.reference — {#pl.139.colN}"
+anchors: "migne-column — {#pl.139.colN}"
 ---
 
 # Sermon on Easter
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.139.colN}"
 **Author**: Henry of Parma  
 **Series**: PL 139  
 **Columns**: 139  
-
 [139] {#pl.139.139}
 Sermo de Paschate Domini
 HENRICI SERMO DE PASCHATE DOMINI.(Edidit MAI, Script. vet. Coll. nov. VII, 271.)
@@ -38,5 +37,5 @@ Quod bene etiam demonstratur cum per Lucam evangelistam dicitur: Homo quidam des
 Sed videamus quid sequitur. Renes vestros accingetis, calciamenta habebitis in pedibus, et comedetis festinanter. Per renes, charissimi, carnales delectationes accipiuntur, quos qui pascha comedunt, hoc est qui agni immaculati, Domini scilicet Jesu Christi, carne reficiuntur, accingere monentur: quoniam qui Dominicae resurrectionis gloriam digne cupiunt celebrare, immundos carnis appetitus et voluntates debent noxias refrenare: calciamenta in pedibus habere, ut praecedentium exemplis suam valeant vitam custodire. Calciamenta quippe ex mortuorum fieri pellibus non ambigimus, quae tunc in pedibus procul dubio gestamus, cum sanctorum Patrum exemplis vitae nostrae gressus munimus. Tenentes baculum in manibus; quia enim caecae noctis itinera per baculum exploramus, discretionem per baculum non inconvenienter accipimus. Tunc siquidem in manibus baculum tenemus cum a vitiorum offendiculis baculo nos discretionis observamus. Renes itaque vestros, fratres, accingite, carnis delectationes cohibete; vitae vestrae viam exemplo sanctorum Patrum et discretionis baculo custodite; a terrenis ad coelestia festinanter transite, ut Jesum in Galilaea, quae interpretatur transmigratio, possitis inspicere. Resurrectionis enim ejus perfrui societate merebimur, si a corruptela vitiorum ad virtutum opera transmigremus. Quod discipulis per mulierem resurrectio Dominica nuntiatur, procul dubio ostenditur, quia per quem humano generi sexum est mors addicta, per eum beatae vitae est resurrectio nuntiata, et quo mors mundo, diabolo suggerente, paratur, per hunc a monumento, angelo monente, vita revelatur; et per cujus manum homo mortis suscepit poculum, per ejusdem vitae suscepit antidotum. Illi ergo concinamus laudes in terris qui pro redemptione nostra descendit de coelis Jesus Christus Dominus noster.
 
 
-[139] {#pl.139.139}
+[139] {#pl.139.139.2}
 Vivebat Henricus circa annum 1015; adfuit enim Romanae synodo ejus anni. Prodit autem hic sermo ex antiquo codice Vaticano.

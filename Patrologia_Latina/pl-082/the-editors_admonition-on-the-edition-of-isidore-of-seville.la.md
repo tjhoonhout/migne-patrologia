@@ -1,17 +1,17 @@
 ---
-id: pl.082.4220
-sigla: pl.82.admonition-on-the-edition-of-isidore-of-seville
+id: pl.082.4220.la
+work: pl.082.4220
 title: "Admonition on the Edition of Isidore of Seville"
-work: "Admonition on the Edition of Isidore of Seville"
 creator: "The Editors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 82"
+authority-type: father
+edition: "PL 82"
 columns: "82"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4220.xml)"
 status: current
-anchors: "sigla.reference — {#pl.82.colN}"
+anchors: "migne-column — {#pl.82.colN}"
 ---
 
 # Admonition on the Edition of Isidore of Seville
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.82.colN}"
 **Author**: The Editors  
 **Series**: PL 82  
 **Columns**: 82  
-
 [82] {#pl.82.82}
 Monitum
 EDITORIS PATROLOGIAE MONITUM.

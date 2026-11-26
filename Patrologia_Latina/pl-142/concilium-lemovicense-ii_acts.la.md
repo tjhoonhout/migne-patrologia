@@ -1,17 +1,17 @@
 ---
-id: pl.142.3690
-sigla: pl.142.acts
+id: pl.142.3690.la
+work: pl.142.3690
 title: "Acts"
-work: "Acts"
 creator: "Concilium Lemovicense II"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 142"
+authority-type: father
+edition: "PL 142"
 columns: "142"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3690.xml)"
 status: current
-anchors: "sigla.reference — {#pl.142.colN}"
+anchors: "migne-column — {#pl.142.colN}"
 ---
 
 # Acts
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.142.colN}"
 **Author**: Concilium Lemovicense II  
 **Series**: PL 142  
 **Columns**: 142  
-
 [142] {#pl.142.142}
 Acta
 ACTA CONCILII LEMOVICENSIS II. Anno 1031, die 18 Novemb. sub Jordano habiti. In quo agitur de apostolatu S. Martialis et multis ad disciplinam spectantibus. Intermiscentur ejusdem Jordani allocutiones ad Patres synodi, scilicet: 1o Narratio brevis de rebus gestis in synodo Lemovicensi anni 1028; 2o Homilia in haec verba Lucae: Filius hominis venit quaerere et salvare quod perierat; 3o elogium monasteriorum dioecesis Lemovicensis.(Apud Labb. Concil. tom IX, col. 869.)
@@ -319,5 +318,5 @@ Et dixerunt episcopi: « Hoc ab ipsis apostolicis Romanis et caeteris Patribus c
 Caetera desiderantur.
 
 
-[142] {#pl.142.142}
+[142] {#pl.142.142.2}
 Fragmenta ediderat Binius post Baronium; nunc integrum in lucem prodit ex codice ms. bibliothecae Thuanae.--Anno 1031, non 1034, habitum esse invictissime probat dies ipse quo inchoatum est, nempe I Kal. Decemb., incidens, ut testantur haec acta col. 1362, in fer. v. Gauzlenus abbas Floriacensis et archiepiscopus Bituricensi. Locus falso citatus. Bedae sensus, non verba. Item et Augustini. Hieronymus falso citatus. Cnuto hic erat cognomento Magnus. Willelmo. Acta concilii Lemovic. I an. 1029. Anno 1029, quo anno dies 3 Augusti erat dies Dominica. Hactenus concil. Lemovic. I.

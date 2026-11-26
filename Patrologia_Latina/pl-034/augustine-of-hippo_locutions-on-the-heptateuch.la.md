@@ -1,17 +1,17 @@
 ---
-id: pl.034.2826
-sigla: pl.34.locutions-on-the-heptateuch
+id: pl.034.2826.la
+work: pl.034.2826
 title: "Locutions on the Heptateuch"
-work: "Locutions on the Heptateuch"
 creator: "Augustine of Hippo"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 34"
+authority-type: father
+edition: "PL 34"
 columns: "34"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2826.xml)"
 status: current
-anchors: "sigla.reference — {#pl.34.colN}"
+anchors: "migne-column — {#pl.34.colN}"
 ---
 
 # Locutions on the Heptateuch
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.34.colN}"
 **Author**: Augustine of Hippo  
 **Series**: PL 34  
 **Columns**: 34  
-
 [34] {#pl.34.34}
 Locutiones in Heptateuchum
 S. AURELII AUGUSTINI HIPPONENSIS EPISCOPI In Heptateuchum LOCUTIONUM LIBRI SEPTEM.
@@ -32,13 +31,13 @@ Locutiones Scripturarum, quae videntur secundum proprietates, quae idiomata grae
 [Ib. 28.] Implete terram, et dominamini ejus: latina enim locutio est, Dominamini ei.
 
 
-[0486] {#pl.34.0486}
+[486] {#pl.34.486}
 [Ib. II, 5.] Et homo non erat operari terram: quod latini codices habent, qui operaretur terram.
 [Ib. 8.] Plantavit Deus paradisum secundum orientem: quod latini habent, ad orientem.
 [Ib. 9.] Quod habent multi latini codices, Et lignum sciendi bonum et malum, vel, lignum scientiae boni et mali, vel, lignum sciendi boni et muli; et si quae sunt aliae varietates de hac re interpretum, graecus habet, et lignum ad sciendum cognoscibile boni et mali: quod nescio utrum locutionis sit, et non magis certum sensum aliquem insinuet.
 
 
-[0487] {#pl.34.0487}
+[487] {#pl.34.487}
 [Ib. 16.] Quod habent latini codices, Ex omni ligno quod est in paradiso, escae edes: non, in paradiso escae, distinguendum est; sed, escae edes: nam esca edes dici admittit latina locutio, quoniam pro dativo casu graeco, ablativum vel quem appellant septimum, in hujusmodi locutionibus solent ponere. Aut certe ordo verborum est, Ex omni ligno escae.
 [Ib. III, 1.] Serpens erat prudentissimus omnium bestiarum, quod multi latini habent; in graeco scriptum est φρονιμώτατος 4 , non σοφότατος.
 [Ib. 7.] Quod scriptum est de Adam et Eva, Aperti sunt oculi eorum; cum absurde credatur eos in paradiso caecos, vel oculis clausis prius oberrasse, locutionis est, qua etiam de Agar scriptum est, Aperuit oculos suos, et vidit puteum (Gen. XXI, 19) ; neque enim clausis prius oculis sedebat: et quod in fractione panis aperti sunt oculi eorum qui cognoverunt Dominum post resurrectionem (Luc. XXIV, 31) ; neque enim per viam cum illo clausis oculis ambulabant.
@@ -52,7 +51,7 @@ Locutiones Scripturarum, quae videntur secundum proprietates, quae idiomata grae
 [Ib. VII, 4.] Quod scriptum est, Adhuc enim septem dies, ego inducam diluvium aquae super terram, quod nonnulli latini codices habent, in graeco invenitur, ego inducam pluviam super terram: graeca locutio genitivum casum habet, non accusativum, ut si hoc in latinum exprimamus, ita dicatur, Adhuc enim septem dierum inducam pluviam super terram.
 
 
-[0488] {#pl.34.0488}
+[488] {#pl.34.488}
 [Ib. 5.] Quod scriptum est, Et fecit Noe omnia quaecumque praecepit illi Dominus Deus, sic fecit, locutio est similis ei quod in conditione creaturae posteaquam dicitur, Et sic est factum, additur, Et fecit Deus.
 [Ib. 4.] Quod scriptum est, Delebo omnem suscitationem, non creationem dictam notandum est: ἀνάστασιν enim graece scriptum est, quod nomen etiam resurrectionis assidue ponitur in scripturis graecis, cum posset ἐξανάστασις dici, ut suscitatio sit ἀνάστασις, resurrectioἐξανάστασις. Quo verbo et Apostolus usus est, Si quo modo occurram in resurrectionem mortuorum (Philipp. III, 11) : ibi enim Graeci non ἀνάστασιν, sedἐξανάστασιν habent.
 [Ib. 14.] Quod scriptum est, Et omnes bestiae secundum genus, et omnia pecora secundum genus, et omne repens quod movetur super terram secundum genus, et omne volatile secundum genus intrarunt ad Noe in arcam, bina ab omni carne in quo est spiritus vitae; non refertur in quo, nisi genus subaudias, id est, in quo genere: nam si carne subaudiremus, In qua fuerat dicendum; quod solus interpres Symmachus dixit.
@@ -65,7 +64,7 @@ Locutiones Scripturarum, quae videntur secundum proprietates, quae idiomata grae
 [Ib. IX, 5.] Etenim sanguinem vestrum animarum vestrarum; cum sufficeret aut sanguinem vestrum, aut sanguinem animarum vestrarum.
 
 
-[0489] {#pl.34.0489}
+[489] {#pl.34.489}
 [Ib. 12.] Hoc signum testamenti quod ego ponam inter medium meum et vestrum; quod est, inter me et vos.
 [Ib. X, 9.] Hic erat gigas 7 venator contra Dominum Deum; incertum est utrum possit accipi, coram Domino Deo; quia et sic solet intelligi quod graece dicitur,ἐναντίον.
 [Ib. 14.] Unde exiit inde Philisthiim; cum sufficeret, Unde exiit Philisthiim.
@@ -82,7 +81,7 @@ Locutiones Scripturarum, quae videntur secundum proprietates, quae idiomata grae
 [Ib. 8.] Quoniam homines fratres nos sumus, Abram dixit ad Loth: unde intelligitur morem esse Scripturae ita loqui, ut fratres appellentur unius cognationis, etiamsi gradu sanguinis differant, ut alter sit in superiore, alter in inferiore, sicut hoc loco; nam patruus ejus 8 erat Abram.
 
 
-[0490] {#pl.34.0490}
+[490] {#pl.34.490}
 [Ib. XIV, 1.] Factum est autem in regno Amarphal regis Sennaar; secundum nostrae locutionis consuetudinem sic incipere sufficeret, in regno autem Amarphal: ergo quod ait Scriptura, Factum est autem, more suo locuta est.
 [Ib. 5.] Quarto decimo autem anno Chodollogomor et reges qui cum eo; subauditur, erant: unde a quibusdam latinis etiam additum est.
 [Ib. 6.] Et Chorraeos qui in montibus Seir; subauditur, erant.
@@ -95,7 +94,7 @@ Locutiones Scripturarum, quae videntur secundum proprietates, quae idiomata grae
 [Ib. 8.] Et dabo tibi et semini tuo post te terram in qua habitas, omnem terram Chanaan in possessionem aeternam: videndum utrum locutio sit quod dicit, aeternam, graeci habent αἰώνιον: et quod ait, et semini tuo post te; ibi enim voluit intelligi quod dixerat, tibi.
 
 
-[0491] {#pl.34.0491}
+[491] {#pl.34.491}
 [Ib. XVII, 9.] Tu autem testamentum meum conservabis, et semen tuum post te in progenies suas: conservabis, pro, conserva; promissivum pro imperativo modo posuit.
 [Ib. 12.] Et puer octo dierum circumcidetur, omne masculinum: pro, omnis masculus; quasi posset circumcidi nisi masculus.
 [Ib. 17.] Et procidit Abraham in faciem, et dixit in animo suo dicens, Si mihi centum annos habenti nascetur, et si Sara annorum nonaginta pariet? Admirantis esse istam locutionem, non dubitantis, dubitandum non est.
@@ -118,7 +117,7 @@ Locutiones Scripturarum, quae videntur secundum proprietates, quae idiomata grae
 [Ib. XXIII, 3, 4.] Et surrexit Abraham a mortuo suo: non dixit, a mortua sua. Et iterum de eadem: Et sepeliam, inquit, mortuum meum: quod non neutro quasi corpus mortuum, sed masculino genere dictum graeca scriptura demonstrat.
 
 
-[0492] {#pl.34.0492}
+[492] {#pl.34.492}
 [Ib. XXIV, 3.] Et adjurabo te per Dominum Deum coeli et Deum terrae: graeci non habent, per, sed, adjurabo Dominum Deum coeli.
 [Ib. 3.] Cum quibus ego habito in eis.
 [In 5.] Ne quando noluerit mulier ire mecum: mulierem feminam appellare proprium est illius linguae.
@@ -137,7 +136,7 @@ Locutiones Scripturarum, quae videntur secundum proprietates, quae idiomata grae
 [Ib. 49.] Renuntiate mihi ut redeam in dextram aut sinistram. Per dextram prosperitatem, per sinistram adversitatem significavit; id est dextram, si concesserint; sinistram, si non concesserint; nam utique ea via rediturus fuerat qua venerat: quam locutionem Scripturarum etiam caetera earum loca indicabunt; quia dextra nominatur in omnibus bonis, sinistra in malis, sive felicitas et infelicitas, sive justitia et injustitia, et aliquando dextra in aeternis, sinistra in temporalibus.
 
 
-[0493] {#pl.34.0493}
+[493] {#pl.34.493}
 [Ib. XXV, 13.] Haec sunt nomina filiorum Ismael secundum nomina generationum eorum: tanquam dixisset, secundum quae nomina generationes eorum appellatae sunt.
 [Ib. 20.] Accepit Rebeccam filiam Bathuel Syri de Mesopotamia, sororem Laban Syri, sibi in uxorem: cum posset dici tantummodo, uxorem; aut, sibi uxorem.
 [Ib. 24.] Et ei erant gemini in utero ejus; cum posset non addi quod dictum est, ejus.
@@ -154,7 +153,7 @@ Locutiones Scripturarum, quae videntur secundum proprietates, quae idiomata grae
 [Ib. 15.] Deus ad Jacob, Non derelinquam te, donec faciam omnia quae tecum locutus sum: quasi dimissurus, cum fecerit; non utique, sed locutio est.
 
 
-[0494] {#pl.34.0494}
+[494] {#pl.34.494}
 [Ib. XXVIII, 16.] Surrexit Jacob de somno suo, et dixit, Quia est Dominus in loco hoc, ego autem ignorabam: plenus sensus est, etsi non habeat, quia. Est Dominus in loco hoc; ac si diceret, est hic demonstratio Domini: non enim Dominus in loco est.
 [Ib. XXIX, 5.] Jacob interrogans quod ait, Nostis Laban filium Nachor? cum esset filius Bathuel; intelligendum est nobiliorem fuisse Nachor, et merito dignitatis ejus factum esse ut de ipso interrogaret. Filium autem dici et avi et proavi et ultra majoris alicujus eum qui ex illo propagatur, usitatissimae locutionis est. Hinc est quod et Isaac patrem filii sui appellavit Abraham, sicut paulo ante commemoravi.
 [Ib. 7.] Adhuc est dies multa, nondum est hora congregandi pecora.
@@ -171,7 +170,7 @@ Locutiones Scripturarum, quae videntur secundum proprietates, quae idiomata grae
 [Ib. XXXII, 3-5.] Misit autem Jacob nuntios ante se ad Esau fratrem suum in terram Seir in regionem Edom, mandavit illis dicens, Sic dicetis domino meo Esau, Sic dicit puer tuus Jacob, cum Laban habitavi et demoratus sum usque modo, et facti sunt mihi boves et asini et oves et pueri et puellae, et misi nuntiare domino meo Esau: non dixit, misi nuntiare tibi.
 
 
-[0495] {#pl.34.0495}
+[495] {#pl.34.495}
 [Ib. XXXII, 17.] Si interrogaverit te Esau dicens, Cujus es? et quo vadis? et cujus haec quae antecedunt te? et dices, Pueri tui Jacob: plenum esset et integrum, etiam si et non haberet.
 [Ib. 18.] Munera misit domino meo Esau, et ecce ipse post nos: dicendum autem fuerat usitata locutione, domino meo tibi, aut, domino suo tibi.
 [Ib. 22.] Surrexit autem eadem nocte, et accepit uxores duas et duas ancillas: hic distinguuntur ab uxoribus, quas prius uxores Scriptura dixerat. Et accepit duas uxores et duas ancillas: notandum est quemadmodum dicatur consuetudine Scripturarum, accepit; non enim tunc eas duxit, aut tunc a socero accepit.
@@ -184,7 +183,7 @@ Locutiones Scripturarum, quae videntur secundum proprietates, quae idiomata grae
 [Ib. 28, 29.] Quae abstulerunt filii Jacob de civitate Sichimorum Salem, cum eam expugnassent, sic enumerantur: Oves eorum, et boves eorum, et asinos eorum, quaecumque erant in civitate, et quaecumque erant in campo tulerunt; et omnia corpora eorum captivaverunt, et diripuerunt quaecumque erant in civitate, et quaecumque erant in domibus. Inter haec omnia non satis intelligitur quid dixit, et corpora eorum: neque enim suspicandum est, quod corpora abstulerunt peremptorum; sed rerum intelligenda sunt, quae corporaliter possidentur: ut eorum sit exsecutio quod sequitur, et supellectilem, et caetera, sicut in jure dicitur traditio corporum; quanquam graeci σωμάτια servos appellant usitatissima locutione, sed quia non σωμάτια, sed σώματα hic dictum est, non est temere confirmandum, servos significatos: fieri tamen potest, ut hoc magis sit.
 
 
-[0496] {#pl.34.0496}
+[496] {#pl.34.496}
 [Ib. XXXVI, 40.] Cum gentem Edom, id est Idumaeorum, commemoret Scriptura, et qui in ea regnassent, postea dicit, Haec nomina principum Esau, secundum loca eorum in regionibus eorum, et in gentibus eorum: gentes appellans unius gentis, propter familiarum multiplicatas generationes, cum etiam ipse Edom vocaretur; unde et gens quam propagavit cognominata est, cujus utique pater fuit.
 [Ib. XXXVII, 21.] Cum audisset autem Ruben, liberavit eum de manibus eorum, et dixit, Non feriamus eum in animam. Non ergo liberavit eum, et inde hoc dixit; sed hoc dicendo eum liberavit. Prius ergo dixit, liberavit eum, et deinde brevi recapitulatione quomodo eum liberaverit, insinuat.
 [Ib. 22.] Non feriamus eum in animam: hoc loco nomine animae vitam corporis animati significat, per efficientem id quod efficitur. Secundum hoc videri potest etiam ad diabolum dictum esse de Job, Animam ejus ne tangas (Job II, 6) ; id est, ne occidas eum. Nam secundum illam significationem qua natura animae commemoratur, illud a Domino dicitur: Nolite timere eos qui corpus occidunt, animam autem non possunt occidere (Matth. X, 28) .
@@ -201,7 +200,7 @@ Locutiones Scripturarum, quae videntur secundum proprietates, quae idiomata grae
 [Ib. XXXIX, 7.] Et ait, Dormi mecum: et ista usitata est locutio, pro eo quod est, Concumbe mecum.
 
 
-[0497] {#pl.34.0497}
+[497] {#pl.34.497}
 [Ib. 22.] Et dedit carceris custos carcerem per manum Joseph: pro eo quod est, In manus Joseph; per quod significat, in potestate.
 [Ib. XL, 8.] Et dixerunt, Somnium vidimus, et non est qui interpretetur illud: cum somnium suum unusquisque vidisset, non dixerunt, Somnia vidimus; sed, Somnium vidimus.
 [Ib. 12.] Tres fundi, tres dies sunt: non dixit, tres dies significant. Et multum haec locutio notanda est, ubi aliqua significantia, earum rerum quas significant, nomine appellantur: inde est quod ait Apostolus, Petra autem erat Christus (I Cor. X, 4) ; non ait, Petra significabat Christum.
@@ -221,7 +220,7 @@ Locutiones Scripturarum, quae videntur secundum proprietates, quae idiomata grae
 [Ib. 40.] Tamen thronum praecedam tui ego: sic se habent verba in graeco, quae dixit Pharao ad Joseph. Sed praecedam tui, usitata est apud Graecos locutio, apud nos autem dicitur, praecedam te: illud vero, praecedam te thronum, nec apud Graecos usitata perhibetur, sed, praecedam te throno, id est honore sedis; quod intelligitur, praecedam te regno, hoc enim illi et postea dicit.
 
 
-[0498] {#pl.34.0498}
+[498] {#pl.34.498}
 [Ib. XLI, 44.] Ego Pharao; sine te nemo extollet manum suam super omnem terram Aegypti: tanquam diceret, ego sum rex, tu autem princeps vel praepositus Aegypti. Pharao quippe non hominis nomen est, sed regiae potestatis.
 [Ib. XLII, 1, 2.] Videns autem Jacob quia est venditio in Aegypto, dixit filiis suis, Quare segnes estis? Ecce audivi quod est venditio in Aegypto: notandum quia id quod audisse se dicit, vidisse eum Scriptura dixerat.
 [Ib. 2.] Emitte nobis pusillas escas, ut vivamus, et non moriamur: unum horum sufficeret, aut, vivamus, aut, non moriamur.
@@ -234,7 +233,7 @@ Locutiones Scripturarum, quae videntur secundum proprietates, quae idiomata grae
 [Ib. 32.] Duodecim sumus fratres filii patris nostri: unus non est, pusillus autem cum patre nostro hodie in terra Chanaan. Multa in his paucis verbis genera locutionum sunt, et illud quod paulo ante memoravi, duodecim sumus, cum ipsi dicant, unus non est: et, filii sumus patris nostri, quasi possent esse filii non patris sui. Pusillus autem cum patre nostro hodie in terra Chanaan, nec dixerunt, est, aut aliquid hujusmodi. Deinde notandum est, quod maxime necessarium videtur propter Evangelistarum narrationes, quomodo cum ea quae dicta sunt, dicta esse narrantur, non omnino eodem modo repetuntur, cum tamen in diversitate verborum nihil sententiae depereat veritatis. Nam quod dixerunt dictum sibi esse a Joseph, et in terra mercamini, non invenitur ab illo dictum. Sine mendacio autem dixerunt, quod ex verbis quae dixerat, in ejus voluntate cognoverant: neque enim verba sunt necessaria nisi ad expromendam, et in audientium notitiam perferendam, quantum possumus, voluntatem.
 
 
-[0499] {#pl.34.0499}
+[499] {#pl.34.499}
 [Ib. XLII, 35.] Et erat uniuscujusque alligatura argenti in sacco eorum: non dixit, in sacco ejus, aut, in saccis eorum, sed quasi unus saccus omnium esset.
 [Ib. 36.] Super me facta sunt omnia haec: id est, me miseria onerant.
 [Ib. XLIII, 3.] Ait autem illi Judas, dicens: potuit plenum esse, etsi non haberet, dicens.
@@ -249,7 +248,7 @@ Locutiones Scripturarum, quae videntur secundum proprietates, quae idiomata grae
 [Ib. XLIV, 6, 7.] Inveniens autem eos, dixit secundum verba haec: potuit dicere, dixit eis verba haec. An forte non locutionis genus est, sed interest etiam sententiae? Aliud enim est ipsa verba dicere, aliud secundum ipsa, ut quaecumque alia dicta fuerint, eadem sententia teneatur quae illis verbis comprehensa est: hoc est, secundum ipsa, etiamsi non ipsa. Sed quia sequitur illis respondentibus, Utquid loquitur dominus secundum verba haec? qui utique dicere debuerunt usitato more, Utquid loquitur dominus verba haec? constat esse locutionis genus.
 
 
-[0500] {#pl.34.0500}
+[500] {#pl.34.500}
 [Ib. XLIV, 7.] Absit a pueris tuis facere secundum verbum hoc: potuerunt dicere, Absit a nobis; sed illa honorificentia est usitata in Scripturis sic dicere, tanquam de aliis: pueris autem, pro servis dictum est.
 [Ib. 9.] Et nos autem erimus servi domino nostro. Etiam hic παῖδες, graeci habent, hoc est pueri, quod tam assidue Scriptura pro servis ponit, ut difficile inveniatur non isto nomine appellare servos.
 [Ib. 34.] Quomodo autem ascendam ad patrem, cum puer non sit nobiscum, ut non videam mala quae invenient patrem meum? Magis consuetudo loquendi exigebat dici, Ut videam mala quae invenient patrem meum 12 ; hoc est, Quomodo ascendam ut videam! Novo itaque loquendi more id quod dixit, pro eo dixit ac si dixisset, non. Sic enim usitatus ordo iste verborum est: Non ascendam ad Patrem, cum puer non sit nobiscum, ut non videam mala quae invenient patrem meum.
@@ -263,7 +262,7 @@ Locutiones Scripturarum, quae videntur secundum proprietates, quae idiomata grae
 [Ib. 9.] Pusilli et mali fuerunt dies annorum vitae meae. Pussilli, pro paucis, positum est: neque enim vitae alicujus quam caeterorum dies possunt esse horarum spatio breviores. Hoc autem Jacob ex comparatione dixit vitae majorum suorum: nam utique centum triginta annos, quos ille jam agebat, nemo nunc vivit.
 
 
-[0501] {#pl.34.0501}
+[501] {#pl.34.501}
 [Ib. XLVII, 12.] Triticum secundum corpus: id est, secundum numerum corporum. Per corpus etenim, numerum corporum; per numerum corporum, numerum hominum significat.
 [Ib. 13.] Invaluerat autem fames valde, et defecit terra Aegypti: terram posuit pro hominibus qui erant in terra.
 [Ib. 15.] Venerunt autem omnes Aegyptii ad Joseph dicentes, Da nobis panes: per panes triticum significat, locutione per id quod efficitur, id quod efficit.
@@ -277,7 +276,7 @@ Locutiones Scripturarum, quae videntur secundum proprietates, quae idiomata grae
 [Ib. XLIX, 24.] In benedictione Joseph ait inter caetera Jacob, Inde qui confortavit Israel: mirum si non subauditur, est, ut plenum sit, Inde est qui confortavit Israel.
 
 
-[0502] {#pl.34.0502}
+[502] {#pl.34.502}
 [Ib. L, 2, 3.] Quod scriptum est, Dixit Joseph servis suis sepultoribus, ut sepelirent patrem ejus; non invenit lingua latina quemadmodum appellaret ἐνταφιαστὰς: non enim ipsi sepeliunt, id est, terrae mandant corpora mortuorum, quod non est graece ἐνταφιάσαι, sed θάψαι. Illi ergo ἐνταφιασταὶ id agunt quod exhibetur corporibus humanis, vel condiendo vel siccando vel involvendo et alligando, in quo opere maxime Aegyptiorum cura praecellit. Quod ergo dicit, Etiam sepelierunt; curaverunt, intelligere debemus. Et quod dicit, quadraginta dies sepulturae, ipsius curationis accipiendi sunt. Sepultus enim ille non est, nisi ubi se mandaverat sepeliri.
 [Ib. 4.] Loquimini in aures Pharaonis: locutio est usitata in Scripturis.
 [Ib. 6.] Et dixit Pharao ad Joseph, Descende et sepeli patrem tuum: etiam si per potentes illos per quos Joseph mandaverat, Pharao dixit quod perferrent ad Joseph, non utique dixit nisi ipsi Joseph. Unde illud est in Evangelio, quod unus Evangelistarum dicit, centurionem venisse ad Dominum et dixisse illi, Puer meus jacet in domo paralyticus (Matth. VIII, 5, 6) : alius autem totum diligentius narrans, amicos eum ad Dominum misisse commemorat, qui hoc ei dicerent (Luc. VII, 3) ; in quibus amicis utique ipse venit, cujus in eis voluntas praesens fuit: unde est, Qui vos recipit, me recipit; et qui me recipit, recipit eum qui me misit (Matth. X, 40) .
@@ -290,12 +289,12 @@ Locutiones Scripturarum, quae videntur secundum proprietates, quae idiomata grae
 LIBER SECUNDUS. Locutiones de Exodo.
 
 
-[0501] {#pl.34.0501}
+[501] {#pl.34.501.2}
 [EXOD. cap. I, V\. 7-12.] Et invalescebant valde valde.
 [Ib. 21.] Quid est quod dictum est de obstetricibus, Et fecerunt sibi domos, quoniam timuerunt Deum? Praedictum est enim, Benefaciebat Deus cum obstetricibus. Et ad hoc videtur pertinere, quod fecerunt sibi domos timendo Deum, tanquam beneficia Dei ad hoc eis profuerint ut facerent sibi domos. Numquid antea non eas habuisse domos intelligendum est? An ad divitias hoc verbum pertinet, vel potius ad aliquas rei familiaris idoneas facultates? Huic enim simile videtur, quod ait etiam Jacob post quatuordecim annos servitutis suae socero suo volenti eum adhuc apud se tenere: Nunc ergo quando faciam et ego mihi domum? Dixerat enim quod creverint pecora Laban sub illo; sicut et ipse Laban confessus fuerat dicens, Benedixit me Deus in introitu tuo (Gen. XXX, 29-31) : cum ergo dicit, quando faciam et ego mihi domum? subintelligitur, sicut et tu. Hoc videtur enim valere quod ait, et ego, ut ad ipsam domum faciendam videatur pertinere quod consequenter ad Laban merces ipsa statuenda proponitur.
 
 
-[0503] {#pl.34.0503}
+[503] {#pl.34.503}
 [Ib. I, 22.] Et omne femininum vivificate illud: sic enim habent graeci; latini non habent, illud.
 [Ib. II, 1.] Erat autem quidam de tribu Levi, et sumpsit sibi de filiabus Levi: intelligitur uxorem, quod quidam latini interpretes etiam addendum putaverunt; sequitur autem, Et habuit eam, et concepit.
 [Ib. 3.] Quid sit thibin, ideo difficile est nosse, quia nec graecus interpres ex hebraeo, nec latinus ex graeco vertit hoc nomen, sed sic transtulit ut invenit.
@@ -311,7 +310,7 @@ LIBER SECUNDUS. Locutiones de Exodo.
 [Ib. 5.] Et dixit illi: Ut credant tibi quoniam apparuit tibi Dominus Deus patrum ipsorum: graecus non habet, Et dixit illi; sed continuo adjunxit, ut credant tibi; id est, verba Dei, post illud factum miraculum: tanquam adhuc loqueretur, et modo sententiam verborum impleverit. Nam ordo est verborum, Extende manum et apprehende caudam, ut credant tibi: sed interposita est facti narratio, et postea redditum, ut credant tibi.
 
 
-[0504] {#pl.34.0504}
+[504] {#pl.34.504}
 [Ib. IV, 6.] Quod latinus habet, Et facta est manus ejus leprosa tanquam nix; graecus non habet leprosa, sed tantum, facta est tanquam nix.
 [Ib. 8.] Quod si non audierint vocem signi primi; graecus sic habet: latinus autem, vocem tuam signi primi; sic et sequitur, credent tibi in voce signi sequentis.
 [Ib. 9.] Et erit aqua, quam sumes de flumine, sanguis super aridam: vel potius super aridum, id est, super id quod aridum est; quod latinus dixit, sanguis super terram.
@@ -323,7 +322,7 @@ LIBER SECUNDUS. Locutiones de Exodo.
 [Ib. VI, 4.] Statui testamentum meum ad illos, ita ut darem illis terram Chananaeorum, et terram quam incoluerunt, in qua et incoluerunt in ea: sic enim habet graecus, quod utique et in graeca lingua absurde videtur sonare; et tamen Septuaginta interpretum auctoritas tanta est, quos ita loqui non piguit. Quid enim? et sensus hic latet? Quod si nullus est, ipsa locutio notanda est, ne alibi inventa sensum impediat, vel aliquid quaerere ubi quaerendum non est, compellat.
 
 
-[0505] {#pl.34.0505}
+[505] {#pl.34.505}
 [Ib. VI, 5.] Quod habet latinus, Exaudivi gemitum filiorum Israel, quemadmodum Aegyptii affligerent eos; graecus habet καταδουλοῦνται, quod interpretari posset, in servitutem redigunt eos: nam uno verbo non potest.
 [Ib. 9.] Et locutus est Moyses sic ad filios Israel, et non exaudierunt Moysen a defectione animi et ab operibus duris: exaudierunt ait, non, audierunt.
 [Ib. 12.] Ego enim ineloquens sum, quod ait Moyses ad Dominum, ἄλογος dixit graecus, non, imperitus, quasi ἀμαθὴς vel ἀπαίδευτος.
@@ -339,7 +338,7 @@ LIBER SECUNDUS. Locutiones de Exodo.
 [Ib. VIII, 1.] Dimitte populum meum ut serviant mihi; non, ut serviat: qui loquendi modus non fere invenitur nisi ubi res ipsa singularis pluribus constat. Populus enim singulari nomine dicitur, sed constat ex multis. Sic etiam est, Omnis terra adorent te (Psal. LXV, 4) ; quia omnis terra dictum est, pro hominibus qui sunt in terra.
 
 
-[0506] {#pl.34.0506}
+[506] {#pl.34.506}
 [Ib. VIII, 2.] Ecce ego ferio omnes fines tuos ranis: sic enim habet graecus elegantissima locutione, ut ranae ipsae, plaga intelligatur, qua feritur terra Aegypti.
 [Ib. 3, 4.] Et eructabit flumen ranas, et ascendentes intrabunt in domos tuas et in promptuaria cubiculorum tuorum super lectos tuos, et in domos servorum tuorum, et populi tui, et in conspersis tuis, et in clibanis tuis; et super te et super populum tuum et super servos tuos ascendent ranae. Notandum quod in domos, etc. cum dixisset, accusativum casum tenuit; et super lectos, etc., ubi dixit, super, accusativum similiter servavit; in conspersis autem et in clibanis ad ablativum se transtulit: nam et graecus mutavit praepositionem, quam non mutat latinus. Ille enim habet εἰς τοὺς οἴκους, in domos; in conspersis autem ἐν τοῖς φυράμασιν: ubi mirum si non etiam sensus est, non locutio, ut in conspersionibus et in clibanis exortas ranas forsitan velit intelligi, non extrinsecus ascendisse vel irruisse, et quia eas fluvium eructaturum praedicit, inde implero omnia.
 [Ib. 6.] Et extendit Aaron manum super aquas Aegypti et eduxit ranas, et educta est rana et operuit terram: repetitio a plurali ad singularem numerum trajecta est; nam utique rana, pro multitudine ranarum positum est; nescio quo autem modo per loquendi consuetudinem imbutis sensibus hominum, saepe plus videtur quod singulariter, quam quod pluraliter dicitur: nam plus accipitur cum dicitur, verbi causa, est illic miles, quam sunt illic milites; est illic piscis, quam sunt illic pisces.
@@ -352,7 +351,7 @@ LIBER SECUNDUS. Locutiones de Exodo.
 [Ib. 18, 24.] Ecce ego pluam hanc horam crastinam diem grandinem multam. Grando autem multa valde valde.
 
 
-[0507] {#pl.34.0507}
+[507] {#pl.34.507}
 [Ib. IX, 29, 28.] Et desinent voces et grando. Notandum est Scripturam, voces solere appellare tonitrua, quas voces Dei etiam Pharao superius appellavit dicens, Orate pro me ad Dominum, ut desinant fieri voces Dei: ubi et illa locutio est quod dixit, desinant fieri voces.
 [Ib. X, 2] Ut narretis in aures filiis vestris, et filiis filiorum vestrorum quaecumque illusi Aegyptiis: notandum quemadmodum dicatur illusi, ne forte ita sit dictum, Draco hic quem finxisti ad illudendum ei (Psal. CIII, 26) ; et illud in Job, Hoc est initium figmenti Domini quod fecit ad illudendum ab Angelis ejus (Job XL, 14) .
 [Ib. 4.] Ecce ego induco hanc horam crastino die locustam multam. Ecce quemadmodum superius dixit ranam, ubi diximus plerumque plus intelligi cum aliquod hujusmodi singulariter dicitur, quam si pluraliter diceretur. Manifestum est enim plus sonare, locustam multam, quam si diceret, locustas multas.
@@ -368,7 +367,7 @@ LIBER SECUNDUS. Locutiones de Exodo.
 [Ib. XII, 3.] Accipiant singuli ovem per domos patriarum. Quas dicat patrias, non facile est intelligere; utrum civitates in quibus commanebant, an potius numerosas familias a cujusque velut paternitate propagatas: hoc enim magis in graeco significari perhibetur.
 
 
-[0508] {#pl.34.0508}
+[508] {#pl.34.508}
 [Ib. 4.] Si autem pauci sint qui in domo, ita ut non sint idonei ad ovem, id est, ut ipsa paucitas non sit idonea ad ovem consumendam, assumet secum vicinum proximum suum, hoc est ipsa domus assumet vicinum: hominem proximum pro homine posuit, singularem autem pro plurali; non enim unum, sed quot sufficiunt: cum de ove consumenda Scriptura loqueretur, secundum numerum, inquit, animarum unusquisque quod sufficiat; animas pro hominibus, a parte totum.
 [Ib. 7.] Sument a sanguine, et ponent super duos postes, et super limen in domibus in quibus manducabunt illas in eis. Cum dixerit, in quibus, dixit etiam, in eis, more usitatissimo: sed manducabunt illas, quaeritur quas, et intelligitur carnes; hoc enim sequitur, Et manducabunt carnes hac nocte assatas igni; quod habent latini codices, qui manducabunt carnem, graeci autem habent κρέας, id est carnem, sed genere neutro; ideo in graeco est, in domibus, in quibus manducabunt illa in eis. Est vero illa locutio, ut prius diceret illas, quam praediceret quid in consequentibus intelligeretur quas dixerit, similis ei locutioni quam de filio Moysi exposuimus (Lib. II Quaestionum de Exodo, quaest. 11) , cum eum vellet angelus occidere, et exemplum adhibuimus de Psalmo, Fundamenta ejus in montibus sanctis; diligit Dominus portas Sion (Psal. LXXXVI, 1, 2) : cujus enim fundamenta non intelligimus, nisi ex consequentibus; sic et hic, in quibus manducabunt illas in eis, id est in quibus domibus manducabunt illas, intelligitur carnes, de quibus consequenter loquitur.
 [Ib. 22.] Sumetis autem vobis fasciculum hyssopi, et tingetis ex sanguine qui est juxta ostium, et linietis super limen et super ambos postes de sanguine. Etiam hic fasciculus hyssopi plures utique fasciculos significat, sicut rana plures ranas, et locusta plures locustas: tropus autem iste quando fit in rebus quae a nobis non ita dici solent, obscuritatem facit.
@@ -379,7 +378,7 @@ LIBER SECUNDUS. Locutiones de Exodo.
 [Ib. 12.] Omne adaperiens vulvam, masculina: pluralem numerum intulit singulari, quia ipsum quod dictum est, omne adaperiens, non utique in uno, sed in multis accipitur. Similis est locutio, Attendite, popule meus (Psal. LXXVII, 1) . Tale est et quod paulo post sequitur, Omne quod adaperit vulvam de armentis et de pecoribus, quaecumque tibi nata erunt: omne quaecumque tibi nata erunt, ipse modus est locutionis.
 
 
-[0509] {#pl.34.0509}
+[509] {#pl.34.509}
 [Ib. XIII, 13.] Omne adaperiens vulvam asinae: graecus habet, asini; modo illo locutionis, quem jam in Genesi notavimus, ubi masculinum pro feminino positum est, de morte Sarae dicente Scriptura, Surgens Abraham a mortuo, et, Sepeliam mortuum meum (Gen. XXIII, 3, 4) ; et talia ibi saepe dicuntur de mortua.
 [Ib. 15.] Propter hoc ego immolo Domino omne quod aperit vulvam, masculina: similis locutio superiori.
 [Ib. 16.] Et erit in signum super manum tuam: id est, super opera tua; ubi magis sensus est forsitan quam locutio.
@@ -397,7 +396,7 @@ LIBER SECUNDUS. Locutiones de Exodo.
 [Ib. 16.] Secundum numerum animarum vestrarum unusquisque cum commanentibus vobis colligite. Quam saepe Scriptura animas, homines appellat, a parte totum: non facile autem carnes pro hominibus, sed carnem, sicuti est, Non timebo quid mini faciat caro; quod apertius in eodem psalmo ait, Quid mihi faciet homo (Psal. LV, 5, 11) . Non autem diceret, secundum numerum carnium vestrarum, sicut dixit, secundum numerum animarum vestrarum.
 
 
-[0510] {#pl.34.0510}
+[510] {#pl.34.510}
 [Ib. XVI, 21.] Et collegerunt illud mane mane: quomodo puteos puteos, acervos acervos, sic dictum est mane mane.
 [Ib. 29.] Nullus vestrum egrediatur unusquisque de loco suo die septimo: quod interpositum est, unusquisque, potuit et non dici.
 [Ib. XVII, 1.] Non erat autem populo aqua bibere: id est ad bibendum.
@@ -413,7 +412,7 @@ LIBER SECUNDUS. Locutiones de Exodo.
 [Ib. XXI, 1.] Et hae justificationes quas pones coram illis. Si emeris servum Hebraeum, etc. Notanda locutio, quemadmodum cum illud dictum sit ad Moysen, hoc est, hae sunt justificationes quas appones coram illis; jam ad populum ipsum caetera dicuntur quasi ad Moysen, Si emeris servum Hebraeum. Non enim hoc Moysi dictum est, sed quod populo diceret, tantum ipsi populo dicebat.
 
 
-[0511] {#pl.34.0511}
+[511] {#pl.34.511}
 [Ib. XXI, 6.] Pertundet ei Dominus auriculam de subula, et serviet ei in sempiternum, vel in aeternum: quod graecus habet, εἰς τὸν αἰῶνα. Ecce quemadmodum Scriptura multis locis dicit secundum hoc verbum graecum, sempiternum, vel aeternum. Ubi non intelligitur aeternitas illa, secundum quam nobis aeterna promittuntur, vel secundum quam a contrario igne aeterno mali cremabantur: neque enim servus iste qui vivere in aeternum non posset, posset servire in aeternum; sed intelligitur aeternum dictum, cujus temporis finis non est; aut certe aliquid hoc sacramento significatur aeternum.
 [Ib. 13.] Dabo tibi locum, in quem fugiat ibi qui occiderit.
 [Ib. 20.] Si quis percusserit servum suum aut ancillam suam in virga: quod est, de virga.
@@ -429,7 +428,7 @@ LIBER SECUNDUS. Locutiones de Exodo.
 [Ib. XXIII, 32, 33.] Non dispones illis et diis eorum pactum; et non consident in terra tua, ne peccare te faciant ad me: non dixit, in me, idem tamen significat.
 
 
-[0512] {#pl.34.0512}
+[512] {#pl.34.512}
 [In. XXIV, 3.] Respondit autem omnis populus voce una, dicentes.
 [Ib. 10.] Et viderunt locum ubi steterat ibi Deus Israel; ubi steterat, posset sufficere, sed hebraicae dicuntur istae locutiones.
 [Ib. XXV, 13:] Et inaurabis illa auro: similis est locutio, lapidibus lapidabitur.
@@ -447,7 +446,7 @@ LIBER SECUNDUS. Locutiones de Exodo.
 [Ib. XXX, 8.] Et cum accendet Aaron lucernas, sero incendet super illud: sero dixit pro vespere, et ideo notanda locutio est; ὀψὲ quippe graecus habet. Sero autem proprie non solet dici, nisi cum tempus transierit quo fieri debuit, quod sero dicitur factum.
 
 
-[0513] {#pl.34.0513}
+[513] {#pl.34.513}
 [Ib. XXX, 12, 13.] Si acceperis computationem filiorum Israel in visitatione eorum, et dabunt singuli redemptionem animae suae Domino, et non erit in eis ruina in visitatione eorum, et hoc est quod dabunt tibi. Pendet ista locutio, quia interposita est conjunctio copulativa, quae si non interponeretur, non penderet. Tribus autem locis est posita quorum undelibet detracta, plenam facit esse sententiam. Rursus ubi dictum est, Si acceperis computationem filiorum Israel in visitatione eorum, et dabunt singuli redemptionem animae suae Domino: si enim non dixisset, et dabunt, sed tantummodo dixisset, dabunt, finiretur sententia nec penderet; ita enim diceretur, Si acceperis computationem filiorum Israel in visitatione eorum, dabunt singuli redemptionem animae suae Domino. Si autem hic ponitur haec conjunctio, deorsum tollenda est, ut ita dicatur, Si acceperis computationem filiorum Israel in visitatione eorum, et dabunt singuli redemptionem animae suae Domino, et non erit in eis ruina in visitatione eorum, hoc est quod dabunt. Aut certe in medio ubi dictum est, et non erit in eis ruina, si detrahas conjunctionem, non pendebit sententia: erit enim sensus, Si acceperis computationem filiorum Israel in visitatione eorum, et dabunt singuli redemptionem animae suae Domino, non erit in eis ruina. Cum vero ubique posita est eadem conjunctio, pendere facit locutionem: ideo eam notandam putavimus.
 [Ib. XXXII, 1.] Consurrexit populus in Aaron, et dixerunt ei: usitata locutio est, quia ex multis populus constat. Deinde notandum, totum pro parte positum. Apostolus enim, sicut revera erat, quosdam eorum dixit hoc fecisse, non totum populum, ubi ait, Neque idolis serviamus, sicut quidam illorum (I Cor. X, 7) .
 [Ib. 1.] Surge, et fac nobis deos qui nos praecedant. Sedenti loquebantur? an potius locutio est notanda, propter quod saepe dicitur, Exsurge, Domine (Psal. XLIII, 26) ; aut, Surge, Deus, judica terram (Psal. LXXXI, 8)
@@ -457,7 +456,7 @@ LIBER SECUNDUS. Locutiones de Exodo.
 [Ib. 31.] Fecerunt sibi deos aureos: de uno virtulo; pluralem ergo numerum pro singulari posuit. Inde est et illud, Hi dii tui Israel qui eduxerunt te de terra Aegypti. Non sane locutiones istae reperiuntur ubi pluralis pro singulari ponitur, nisi in eo rerum genere in quo etiam de pluribus fieri vel intelligi potest. Non enim quia unus ille vitulus erat, ideo non et plures fieri poterant, aut ideo non multis idolis similis fuerat. Hac locutione dictum est latrones insultasse Domino (Matth. XXVII, 44) , cum hoc unum fecisse Scriptura testetur (Luc. XXIII, 39) , sed non solus fuerat latro. Quin etiam cum ista locutio fit per nomina propria, qualiter eam in Scripturis factam nondum comperimus, plures illic intelliguntur, sicut Phaedras et Medeas quidam dixerunt, cum fuerit una Phaedra et una Medea, sed Phaedras et Medeas appellaverunt omnes similes Phaedrae et Medeae. Ita non sine causa nec utcumque ac passim sicut ab imperitis vitiose fit, sed certo modo certisque regulis istae locutiones interponuntur.
 
 
-[0514] {#pl.34.0514}
+[514] {#pl.34.514}
 [Ib. XXXIII, 1.] Vade, ascende hinc tu, et populus tuus, quos eduxisti de terra Aegypti: non, quem eduxisti, quod ita usitatum est ut rarius aliter dicatur.
 [Ib. 5.] Et dixit Dominus, Deponite stolas gloriarum vestrarum et cultum, et ostendam quae facturus sum tibi. A plurali ad singularem numerum locutionem terminavit, quia multi erant et populus erat, sicut eis dixerat, Vos populus dura cervice: non dixit, tu populus, sed, Vos populus, cum vos, numeri sit pluralis, populus autem numeri singularis.
 [Ib. XXXIV, 9.] Si inveni gratiam in conspectu tuo, simul ambulet Dominus meus nobiscum: tanquam de alio dicat. Assiduae sunt hae locutiones, sed cum dicitur ad Deum, putatur Patri dici de Filio. Cum autem talia dicerentur ad Pharaonem et ad Joseph et ad alios multis locis, genus locutionis intelligebatur.
@@ -472,7 +471,7 @@ LIBER SECUNDUS. Locutiones de Exodo.
 [Ib. XXXV, 4.] Et ait Moyses ad omnem synagogam filiorum Israel, dicens: plenum esset, etsi non haberet, dicens.
 
 
-[0515] {#pl.34.0515}
+[515] {#pl.34.515}
 [Ib. XXXV, 21.] Et attulerunt unusquisque quod afferebat cor eorum: poterat usitatius dici, Et attulit unusquisque quod afferebat cor ejus.
 [Ib. 21.] Et quibus visum est animae eorum, attulerunt demptionem 19 Domino: non dixit, et sicut visum est animae eorum.
 [Ib. 23.] Et omnis cui inventum est apud eum coria arietum rubricata: quod diceretur usitate, omnes apud quos inventa sunt coria arietum rubricata.
@@ -484,7 +483,7 @@ LIBER SECUNDUS. Locutiones de Exodo.
 [Ib. 29.] Et omnis vir et mulier quorum afferebat sensus eorum, ut intrarent, et facerent omne opus quodcumque praecepit Dominus fieri illud per Moysen, attulerunt filii Israel demptionem Domino. Ergo omnis vir et mulier, intelliguntur filii Israel. Caeterae locutiones similes superioribus.
 
 
-[0516] {#pl.34.0516}
+[516] {#pl.34.516}
 [Ib. 32, 33.] Facere aurum et argentum et aes: pro eo quod est facere ex auro et argento et aere; non enim aurum faciebant, sed ex auro. Tale est etiam quod paulo post dicit, Et operari ligna; hoc est, ex lignis.
 [Ib. 35.] Facere omnia opera sancti textilia, et varia texere cocco et bysso, facere omne opus architectonicum varietatis. Ecce et in rebus textilibus architectonicum opus appellat: mirum nisi propterea, quia tabernaculum fiebat, quod aedificii simile fuit, et tanquam domus erigebatur. Quid autem dicat opera sancti, non evidenter apparet, utrum sancti sacerdotis, quoniam et de stola vel de stolis ejus haec dicuntur; an sancti Dei, in cujus cultum haec fiebant; an opera sancti, sicut dicebatur Sanctum et Sanctum sanctorum.
 [Ib. XXXVI, 8 20 .] Humeralia continentia ex utrisque partibus ejus: non dixit ex utrisque partibus eorum, quamvis illa humeralia, non humerale dixisset, sicut solet humerale dicere; ipsum enim appellavit pluraliter humeralia, sicut stolam et easdem stolas.
@@ -496,20 +495,20 @@ LIBER SECUNDUS. Locutiones de Exodo.
 LIBER TERTIUS. Locutiones de Levitico.
 
 
-[0515] {#pl.34.0515}
+[515] {#pl.34.515.2}
 22 [LEVIT. cap. I, V\ 2.] Homo ex vobis si obtulerit dona Domino a pecoribus, a bobus et ab ovibus offeretis: hoc est, si a pecoribus offeretis, a bobus, ab ovibus offeretis. Ovium nomine etiam caprarum genus inclusit, sicut in aliis locis solet.
 [Ib. II, 6.] Et confringes ea fragmenta: id est, confringendo facies ea fragmenta.
 [Ib. IV, 23.] Et cognitum ei fuerit peccatum quod peccavit in eo. Duo modi locutionis hic notandi sunt, et peccatum peccavit, et quod addidit, in eo. In quo enim nisi in ipso, id est peccato?
 [Ib. V, 1.] Si autem anima peccaverit, et audierit vocem jurationis, et ipse testis fuerit, aut viderit, aut conscius fuerit, si non nuntiaverit, et accipiet peccatum: plus videtur habere, et; nam eo dempto integre sequitur, accipiet peccatum.
 
 
-[0516] {#pl.34.0516}
+[516] {#pl.34.516.2}
 [Ib. 1.] Si autem anima peccaverit, et audierit vocem jurationis, et ipse testis fuerit, aut viderit, aut conscius fuerit non nuntiaverit: et positum est, pro id est: nam sic dici posset nostrae locutionis consuetudine, Si autem anima peccaverit, id est audierit vocem jurationis, et caetera.
 [Ib. 3.] Aut tetigerit ab immunditia hominis, ab omni immunditia ejus, quam si tetigerit inquinetur, et latuit eum, post hoc autem cognoverit et deliquerit; cum recto ordine dicendum esset, et deliquerit, post hoc autem cognoverit.
 [Ib. XV, 16.] Anima si latuerit eum oblivione, et peccaverit nolens: non ait, si latuerit eam, quoniam animam pro homine ponit, sicut facit et in aliis, ubi animam prius dicit, quae generis feminini est, postea masculinum infert genus ad hominem referens. Sed hic multo est haec locutio pressior, quoniam continuatim utrumque genus positum est, ut diceretur, Anima si latuerit eum. Haec locutio terruit interpretes latinos, et noluerunt eam transferre, sed ita posuerunt: Anima si qua latuerit, et peccaverit non volens, cum aliud sit utique si anima lateat, aliud si animam lateat: hoc autem Scriptura dicit, si lateat eam; non, si ipsa lateat. In graeco autem alio invenimus, Animam 23 si latuerit ea oblivione; sed etiam ipse in consequentibus masculinum intulit dicens, Sacerdos exorabit pro eo, et dimittetur illi, quod ibi habet αὐτῶ. Unde apparet scriptorem timuisse soloecismum, nec tamen perseverare potuisse in genere feminino victum evidentia Scripturae consequentis.
 
 
-[0517] {#pl.34.0517}
+[517] {#pl.34.517}
 [Ib. VI, 9.] Ista holocaustosis super incensionem ejus super altare totam noctem usque in mane, et ignis altaris ardebit super illud: potuit non habere et, atque ita dici, totam noctem usque in mane ignis altaris ardebit. Sed addita ista conjunctio facit obscuritatem his qui in talibus Scripturarum locutionibus non assuefacti sunt.
 [Ib. 14.] Ista lex sacrificii, quod offerrent illud filii Aaron, sacerdotes ante Dominum: nihil deesset si non haberet, illud.
 [Ib. 17.] Sancta sanctorum est. Sic habet et graecus, sed graeca locutio est, quam nostri quidam transferre nolentes dixerunt, Sancta sanctorum sunt.
@@ -521,7 +520,7 @@ LIBER TERTIUS. Locutiones de Levitico.
 [Ib. X, 8, 9.] Et locutus est Dominus ad Aaron dicen., Vinum et siceram non bibetis, et caetera. Quam locutionem Domini ita concludit, Omnia legitima quae locutus est Dominus ad eos per manum Moysi: cum Dominus loqueretur, non ait, Quae locutus sum ad eos per manum Moysi; sed ea locutione usus est qua superius ipse Moyses.
 
 
-[0518] {#pl.34.0518}
+[518] {#pl.34.518}
 [Ib. 9.] Legitimum aeternum in progenies vestras distinguere inter medium mundorum et contaminatorum, et caetera. Notandum quemadmodum dicat, aeternum, quod utique non erit sine fine.
 [Ib. 14.] Moyses loquens ad Aaron, Eleazar et Ithamar filios ejus, inter caetera etiam hoc ait, A sacrificiis salutarium filiorum Israel brachium ablationis et pectusculum segregationis super hostias adipum offerent, segregationem segregare ante Deum. Et erit tibi et filiis tuis et filiabus tuis tecum legitimum aeternum; cum hoc totum finem fuisset habiturum.
 [Ib. XI, 9.] Cum de animantibus quae in aquis sunt praeciperet, quae sint eorum munda vel immunda, In aquis, inquit, et in mari, et in torrentibus. Sed in mari latini codices habent, quia nimis insolens fuit pluralem numerum transferre de graeco, et non dicere in mari, sed in maribus, maxime propter ambiguitatem, ne non maria, sed mares intelligerentur, id est masculi: nam nihilo minus insolens est, sed tamen interpretatum est de sanguinibus, quia latina lingua sanguinis numerum pluralem non recipit, vel in ipso nominativo casu. Nam etsi ab eo quod est mare nemo dicit maribus, dicuntur tamen maria, cum sanguines non dicantur, et tamen scriptum est, Libera me a sanguinibus (Psal. L, 16) ; et, Non congregabo conventicula eorum de sanguinibus (Psal. XV, 4) . Ergo et maribus ita dici posset nisi, ut dixi, ambiguitas vitaretur. Torrentes vero isto loco pro fluminibus posuit Scriptura, cum torrentes proprie dicantur hiemales fluvii qui siccantur aestate, et ideo pisces habere non possunt. Unde nonnulli interpretes nostri non torrentes interpretari, sed flumina maluerunt. Poni autem in Scripturis torrentes pro fluminibus locus ille Psalmi satis ostendit ubi legitur, Et torrente voluptatis tuae potabis eos. Non enim tale aliquid intelligi voluit nomine torrentis quod ad tempus flueret, ac deinde siccaretur, cum sequatur et dicat, Quoniam apud te est fons vitae (Psal. XXXV, 9, 10) ; quae utique aeterna est et indeficiens.
@@ -530,7 +529,7 @@ LIBER TERTIUS. Locutiones de Levitico.
 [Ib. XII, 1.] Et locutus est Dominus ad Moysen dicens. Haec usitatissima locutio est et creberrima in Scripturis, locutus est dicens. Sed ea quae sequitur, rarius reperitur, et latini sermonis coarctat inopiam: graecus enim habet, καὶ ἐρεῖς πρὸς αὐτοὺς λέγων, quod latine exprimi posset, et dices ad eos dicens; minus autem offendit, si dicatur, et inquies ad eos dicens; et similius est graeco, quia et ille non dixit, λέξεις πρὸς αὐτοὺς λέγῶν, sed, ἐρεῖς πρὸς αὐτοὺς λέγων.
 
 
-[0519] {#pl.34.0519}
+[519] {#pl.34.519}
 [Ib. XII, 2.] Mulier quaecumque semen receperit et pepererit masculum, et immunda erit septem dies: nostri plerique noluerunt transferre, sed ita dixerunt, Mulier quaecumque semen receperit et pepererit masculum, immunda erit septem dies. Illa ergo locutio quoniam et graeco eloquio inusitata est, posset nec in graeco transferri: quia vero eam Graecos transferre non piguit, cur Latinos piguerit, ignoro.
 [Ib. 4.] Triginta et tres dies 26 sedebit in sanguine mundo suo. Similiter et de illa quae feminam peperit, dictum est, sedebit in sanguine mundo suo, sed duplicatis eisdem diebus, id est, sexaginta sex diebus. Sedebit ergo dictum est manebit, non enim per tot dies de sella ei surgere non licebat.
 [Ib. XIII, 2.] Homini si cui facta fuerit in cute corporis ejus cicatrix signi lucida. Notandum cicatricem dicere Scripturam non vulneris, sed etiam solius coloris notam.
@@ -543,7 +542,7 @@ LIBER TERTIUS. Locutiones de Levitico.
 [Ib. 45, 46 27 .] De leproso cum loqueretur, ait, Et immundus immundus vocabitur; quasi non satis esset semel dicere, immundus vocabitur. Quanquam nonnulli codices ita habeant, in alio graeco ita invenimus semel dictum, immundus vocabitur. Item paulo post dicit, Cum sit immundus, immundus erit; quod in latinum de graeco non sicut positum est exprimi potuit: ait enim Graecus, ἀκάθαρτος ὢν ἀκάθαρτος ἔσται: quasi diceret, immundus existens, immundus erit: sed non hoc est existens, quod graecus dicit ὢν, sed si dici posset, essens, ab eo quod est esse, non ab eo quod est existere.
 
 
-[0520] {#pl.34.0520}
+[520] {#pl.34.520}
 [Ib. XIII, 47.] Et vestimento si fuerit in eo tactus leprae: potuit usitate ita dicere, Et in vestimento si fuerit tactus leprae.
 [Ib. 51.] Aut in omni vase pelliceo, in quocumque fuerit in eo tactus; poterat satis esse, in quocumque fuerit tactus.
 [Ib. 55.] Et ecce non commutavit tactus aspectum suum: id est colorem in quem aspicitur; non enim aspectum quo ipse aspicit: tactum quippe ipsam maculam dicit.
@@ -561,7 +560,7 @@ LIBER TERTIUS. Locutiones de Levitico.
 [Ib. 25.] Et segregabitis vosmetipsos inter medium pecorum mundorum, et inter medium pecorum immundorum, et inter medium volucrum mundarum et immundarum. Segregabitis vosmetipsos, dixit, inter medium mundorum et immundorum, quoniam segregantur munda ab immundis, vel a mundis immunda: nova est omnino locutio. Aliud est enim, Segregabis inter medium pecorum mundorum, et inter medium pecorum immundorum, sicut saepissime loqui solet; aliud est quod modo ait, Segregabitis vosmetipsos, tanquam illa ab alterutris segregantes, seipsos segregent ab utrisque, tanquam judicando inter utraque.
 
 
-[0521] {#pl.34.0521}
+[521] {#pl.34.521}
 [Ib. XXI, 1.] Dic sacerdotibus filiis Aaron, et dices ad eos, In animabus non inquinabuntur in gente eorum, nisi in propinquo qui proximus est eis: in luctu dicit qui debetur animabus defunctorum; ideo enim lugetur, quia excesserunt.
 [Ib. 5.] Et calvitium non rademini super mortuum, et super carnes suas non secabunt sectiones: usitata esset locutio, carnes suas non secabunt sectionibus.
 [Ib. 7, 8.] Mulierem fornicariam et profanam non accipient, et mulierem ejectam a viro suo; quoniam sanctus est Domino Deo suo: non dixit, quoniam sancti sunt, sed tanquam de uno loqueretur, cum coeperit a plurali. Deinde sequitur singulariter, Sanctificabit 28 eum, dona Domini Dei vestri iste offeret; sanctus est, quoniam sanctus ego Dominus qui sanctifico eos: rursus ad pluralem conclusit.
@@ -572,7 +571,7 @@ LIBER TERTIUS. Locutiones de Levitico.
 [Ib. XXIII, 2.] Loquere ad filios Israel, et dices ad eos, Solemnia Domini quae vocabitis vocata sancta, ista sunt solemnia mea: sex diebus facies opera: cum ad plures loquendum dixerit, tanquam ad unum postea loquitur.
 
 
-[0522] {#pl.34.0522}
+[522] {#pl.34.522}
 [Ib. 15 et 16.] Et numerabitis vobis a die crastino sabbati qua obtulerit gremium superpositionis, septem septimanas integras numerabis: non dixit, numerabitis, cum ad plures superius loqueretur.
 [Ib. XXIV, 11.] Et cum nominasset filius mulieris Israelitidis, nomen maledixit: cum hic non addiderit, Dei, manifestum est tamen nomen Dei esse intelligendum cui maledixit.
 [Ib. 15.] Homo, homo si maledixerit Deum, suum peccatum accipiet. Ecce ubi satis apparet locutionis esse, cum dicitur, Homo, homo, tanquam dicat, homo ille aut ille, hoc est quicumque homo: non sicut quidam putaverunt, Homo, homo ita dici, tanquam laudabiliter nuncupetur, ac si diceretur, Homo, sed homo; id est, non qualiscumque velut similis pecori, sed qui vere sit homo: quem sensum non esse verum, sed locutionis hoc esse Scripturarum, aperte hic ostenditur, cum in eo dicitur qui culpatur, non qui laudatur.
@@ -584,19 +583,19 @@ LIBER TERTIUS. Locutiones de Levitico.
 LIBER QUARTUS. Locutiones de Numeris.
 
 
-[0521] {#pl.34.0521}
+[521] {#pl.34.521.2}
 [Num. cap. I, V\ 4.] Et vobiscum erun unusquisque secundum caput uniuscujusque principum.
 [Ib. 22, 20.] Filiis Simeon secundum propinquitates eorum, secundum populos eorum, secundum domos familiarum eorum, secundum numerum nominum eorum, secundum caput eorum, omnia masculina, a viginti annis et supra, omnis qui procedit in virtute, recognitio eorum. Haec locutio quod non dicit, filii Simeon, vel, ex filiis Simeon, sed, filiis Simeon, dativo casu, et hoc servat deinceps in caeteris tribubus, non est translata ab interpretibus latinis quos inspicere potuimus. In sola autem tribu Ruben, quae prima numerata est, non est ista locutio: non enim ait, Filiis Ruben secundum propinquitates eorum, etc., sed ait, Et fuerunt filii Ruben primogeniti Israelis secundum propinquitates eorum; et deinde similiter ut in caeteris.
 
 
-[0522] {#pl.34.0522}
+[522] {#pl.34.522.2}
 [Ib. 54.] Et fecerunt filii Israel secundum omnia quae mandavit Dominus Moysi et Aaron; ita fecerunt.
 [Ib. III, 3.] Sacerdotes qui uncti sunt, quorum consummaverunt manus eorum sacerdotio fungi.
 [Ib. IV, 14.] Et imponent super illud omnia vasa ejus, quibus ministrant in ipsis.
 [Ib. V, 7.] Et reddet cui deliquit ei: quidam locutionem istam transferre nolentes, emendato ordine verba transtulerunt, dicentes, Et reddet ei cui deliquit.
 
 
-[0523] {#pl.34.0523}
+[523] {#pl.34.523}
 [Ib. 6.] Vir aut mulier quicumque fecerit ab omnibus peccatis humanis: non ait, quaecumque fecerit; sed locutio est, ubi sexus masculinus pronomen vindicavit, quamvis posterius femininus sit positus, quae locutio usitata non est.
 [Ib. 12.] Viri viri, si praevaricata fuerit uxor ejus: non solum quia geminavit nomen, ut diceret, Viri, viri, sed etiam quia addidit, ejus, notanda locutio est.
 [Ib. 14.] Si superveniet illi spiritus zelandi, illa autem non fuerit inquinata, et adducet homo uxorem suam ad sacerdotem: superfluum est, et, sed Scripturis usitata locutio.
@@ -615,7 +614,7 @@ LIBER QUARTUS. Locutiones de Numeris.
 [Ib. X, 14.] Et promovebunt ordo castrorum filiorum Juda primi.
 
 
-[0524] {#pl.34.0524}
+[524] {#pl.34.524}
 [Ib. 17.] Et promovebunt filii Gerson et filii Merari: futuri temporis verbum posuit, cum rem gestam praeteritam narret, sicut in superioribus cum de nube loqueretur, ad cujus motum vel stationem castra promovebant vel consistebant (Exod. XII, 21, 22) , atque ita deinceps in plurium promotionibus hoc verbo utitur.
 [Ib. 29.] Et dixit Moyses Obeth filio Raguel Madianitae genero Moysi: non ait, genero suo.
 [Ib. 30.] Et dixit ad eum, Non ibo, sed ad terram meam et ad progeniem meam: subauditur, ibo.
@@ -638,7 +637,7 @@ LIBER QUARTUS. Locutiones de Numeris.
 [Ib. 11.] Et quousque non credunt mihi in omnibus signis, quibus feci in ipsis? non ait, quae feci in ipsis.
 
 
-[0525] {#pl.34.0525}
+[525] {#pl.34.525}
 [Ib. 24.] Puer autem meus Chaleb, quoniam spiritus alius in eo, et assecutus est me, et inducam eum in terram: usitatum esset, si non haberet, et.
 [Ib. 24.] Et inducam eum in terram, in quam intravit illuc: sufficeret usitata locutione, in quam intravit.
 [Ib. 26.] Et ait Dominus ad Moysen et Aaron, dicens: hoc illatum est, cum Dominus et superius loqueretur. Facit hoc saepe Scriptura, cum aliquid aliud vult dicere, iterum inducit loquentem, qui jam loquebatur.
@@ -653,7 +652,7 @@ LIBER QUARTUS. Locutiones de Numeris.
 [Ib. 33.] Et descenderunt ipsi et omnia quae sunt eis: praesens posuit pro praeterito, sunt pro erant vel fuerunt.
 
 
-[0526] {#pl.34.0526}
+[526] {#pl.34.526}
 [Ib. 34.] Et omnis Israel qui in circuitu eorum, fugerunt a voce eorum: subauditur erat; id est, omnis Israel qui erat in circuitu eorum.
 [Ib. 37.] Quoniam sanctificaverunt thuribula peccatorum horum in animabus suis: non dixit, quia sanctificaverunt thuribula peccatores hi in animabus suis; sed quasi quaereretur quorum thuribula pro eo ut diceret sua, dixit, peccatorum horum. Qui autem sanctificaverint, intelligendum reliquit, id est, quia ipsi.
 [Ib. XVII, 8.] Et ecce germinavit virga Aaron in domum Levi: latina consuetudo, in domo Levi exigeret dici.
@@ -662,7 +661,7 @@ LIBER QUARTUS. Locutiones de Numeris.
 [Ib. XIX, 2.] Loquere filiis Israel, et accipiant a te juvencam rufam: pro eo ac si diceret, adducant ad te; aut certe utrumque usitate diceretur, accipiant et adducant ad te juvencam rufam.
 
 
-[0527] {#pl.34.0527}
+[527] {#pl.34.527}
 [Ib. 7.] Et lavabit corpus suum aqua: hoc intelligeretur etiamsi non haberet, aqua.
 [Ib. 9.] Et ponet extra castra in locum mundum: non in loco mundo dixit, quod latinae locutionis est.
 [Ib. 15.] Omne vas apertum quaecumque non habent alligaturam alligatam super ea.
@@ -681,7 +680,7 @@ LIBER QUARTUS. Locutiones de Numeris.
 [Ib. XXIII, 11.] In maledictionem inimicorum meorum vocavi te, et ecce benedixisti benedictionem: non dixit, benedictione, sed tanquam diceret, ecce dixisti benedictionem.
 
 
-[0528] {#pl.34.0528}
+[528] {#pl.34.528}
 [Ib. 12.] Quaecumque miserit Deus in os meum, hoc observabo loqui: non dixit, haec observabo.
 [Ib. 13.] Veni mecum adhuc in locum alium, de quo non videbis eum inde.
 [Ib. XXV, 4.] Et ait Dominus ad Moysen, Accipe duces populi, et ostenta eos Domino contra solem, et avertetur ira animationis Domini ab Israel: cum Dominus loqueretur; non dixit, et ostenta eos mihi, et avertetur ira mea ab Israel.
@@ -699,7 +698,7 @@ LIBER QUARTUS. Locutiones de Numeris.
 [Ib. 39.] Exceptis votis vestris, et voluntaria vestra, et holocaustomata vestra, sacrificia vestra, et libamina vestra, et salutaria vestra. Hanc locutionem, si vel graeca esset, non notarem: non enim ait, Exceptis votis vestris et voluntariis vestris, et caetera, ut coeperat; sed neque, Excepta vota vestra, ut ab ipso velut soloecismo inciperet: sed cum prius recte usitata locutione dixisset, Exceptis votis vestris; ea deinde adjunxit per alium casum, ubi subaudiri non possit, exceptis, sed, excepta; quod non admittit nec graeca nec latina locutio.
 
 
-[0529] {#pl.34.0529}
+[529] {#pl.34.529}
 [Ib. XXX, 3.] Homo, homo quicumque voverit votum Domino: pro eo quod est, omnis homo.
 [Ib. 4.] Cum autem mulier voverit votum Domino, aut definierit definitione in domo patris sui in juventute sua. Hic mulierem feminam dicit etiamsi virgo sit, more Scripturarum: unde etiam de Christo est, quod ait Apostolus, Factum ex muliere (Galat. IV, 4) .
 [Ib. 4.] Et audierit pater ejus vota ejus et definitiones ejus, quas definivit. Definitiones definivit, locutio est.
@@ -718,7 +717,7 @@ LIBER QUARTUS. Locutiones de Numeris.
 [Ib. 54.] Et accepit Moyses et Eleazar sacerdos aurum a chiliarchis et a centurionibus, et intulit ea in tabernaculum testimonii. Videtur dicere debuisse, et intulit illud in tabernaculum testimonii; quoniam aurum acceptum esse praedixerat, et plerique latini codices sic habent: sed ideo pluraliter videtur illatum ut diceret, intulit ea, quia multa vasa fuerant superius commemorata, in quibus erat hoc aurum.
 
 
-[0530] {#pl.34.0530}
+[530] {#pl.34.530}
 [Ib. XXXII, 1.] Et pecora, multitudo erat filiis Ruben et filiis Gad, multitudo copiosa valde: non dixit, et pecorum multitudo erat.
 [Ib. 1.] Et viderunt regionem Jazer et regionem Galaad, et erat locus, locus pecoribus: non jungendum est in pronuntiatione quod bis dixit locus; sed subdistinguendum, et erat locus, et deinde inferendum, locus pecoribus. Quasi enim exspectaretur qualis locus, ita repetitio eleganter illata est.
 [Ib. 2.] Et accedentes filii Ruben et filii Gad, dixerunt ad Moysen et Eleazar sacerdotem, et ad principes synagogae, dicentes: non est ista vel graeca vel latina locutio, dixerunt dicentes, sed hebraea videtur.
@@ -738,7 +737,7 @@ LIBER QUARTUS. Locutiones de Numeris.
 [Ib. 7. Et hoc erit vobis fines ad Aquilonem: eadem repetita locutio est.
 
 
-[0531] {#pl.34.0531}
+[531] {#pl.34.531}
 [Ib. XXXV, 3.] Et erunt civitates eis habitare: pro eo quod dici solet, ad habitandum.
 [Ib. 11.] Refugia erunt vobis fugere illo homicidam: quod usitate dici potest, ut fugiat illo homicida.
 [Ib. 15.] Et incolae qui in vobis, istae civitates in refugium: singulari numero positum est incolae; id est, huic incolae qui in vobis, quoniam minus habet, est: non enim ait, qui in vobis est, notissima locutione, sed rariore in lingua latina quam in graeca.
@@ -746,11 +745,11 @@ LIBER QUARTUS. Locutiones de Numeris.
 ### LIBER QUINTUS. Locutiones de Deuteronomio.
 
 
-[0532] {#pl.34.0532}
+[532] {#pl.34.532}
 LIBER QUINTUS. Locutiones de Deuteronomio.
 
 
-[0531] {#pl.34.0531}
+[531] {#pl.34.531.2}
 [DEUTER. cap. I, V\ 7.] Usque ad flumen magnum, flumen Euphratem: non dixit, usque ad flumen magnum Euphratem.
 [Ib. 17.] Et judicium quod durum fuerit a vobis, afferetis illud ad me: non dixit, quod durum fuerit vobis, sed, a vobis; id est, ita durum, ut a vobis judicari non possit.
 [Ib. 35.] Si videbit aliquis virorum istorum terram optimam hanc, quam juravi patribus eorum, praeter Chaleb filius Jephone, hic videbit eam: et in libro Numerorum istam locutionem notavimus, quia non dixit, praeter Chaleb filium Jephone; sed, filius.
@@ -766,7 +765,7 @@ LIBER QUINTUS. Locutiones de Deuteronomio.
 [Ib. 32.] Interrogate dies priores, qui fuerunt priores te: non dies, sed homines intelligendum est. Similiter et hoc notandum quod etiam superius cum dixerit, Interrogate pluraliter, priores te intulit singulariter; non, priores vobis.
 
 
-[0532] {#pl.34.0532}
+[532] {#pl.34.532.2}
 [Ib. 34.] Si et tentavit Deus ingressus accipere sibi gentem de media gente: tentavit, pro eo quod est voluit, positum est, aut quid aliud: quod autem ait, de media gente, de mediis gentibus intelligendum est, singulari posito pro plurali; sicut serpentem, ranam, et locustam, pro serpentibus; ranis et locustis, scriptum legimus.
 [Ib. 34.] Secundum omnia quae fecit Dominus Deus vester in Aegypto coram te vidente: nihil minus est, etsi non addatur, vidente.
 [Ib. V, 5.] Et ego stabam inter Dominum et vos in tempore illo, annuntiare vobis verba Domini; quoniam timuistis a facie ignis, et non ascendistis in montem, dicens, Ego sum Dominus Deus tuus, etc. Dicens posuit pro, cum diceret.
@@ -779,7 +778,7 @@ LIBER QUINTUS. Locutiones de Deuteronomio.
 [Ib. 3 et 4.] Et filiam ejus non sumes filio tuo; discedere enim faciet filium tuum a me, et serviet diis aliis, et irascetur indignatione Dominus in vos: non ait, irascar, sed tanquam de alio diceret.
 
 
-[0533] {#pl.34.0533}
+[533] {#pl.34.533}
 [Ib. IX, 1.] Civitates magnas et muratas usque in coelum: hyperbolice dictum.
 [Ib. 4.] Ne dicas in corde tuo, cum consumpserit Dominus Deus tuus gentes istas ante faciem tuam, dicens, Propter justitias meas induxit me Dominus haereditare terram bonam istam: ordo est, Ne dicas in corde tuo dicens.
 [Ib. 28.] Ne quando dicant inhabitantes terram, unde eduxisti nos inde: more Scripturae additum est, inde.
@@ -792,7 +791,7 @@ LIBER QUINTUS. Locutiones de Deuteronomio.
 [Ib. 15 et 16.] Et cum comederis, et satiatus fueris, attende tibi ipsi ne dilatetur cor tuum, et praevaricemini et serviatis diis aliis. Jam superius tales locutiones notavimus, sive quod a singulari ad pluralem transit, sive quod in malo voluit intelligi dilatetur, ubi noxiam prosperitatem significavit.
 
 
-[0534] {#pl.34.0534}
+[534] {#pl.34.534}
 [Ib. 24.] Et flumen magnum flumen Euphratem, repetitiones istae usitatae sunt in Scripturis, et rem decenter commendant.
 [Ib. 25.] Timorem vestrum et tremorem vestrum imponet Dominus Deus vester super faciem universae terrae: non timorem et tremorem quo ipsi timent et tremunt, sed quo timentur et alios tremere faciunt.
 [Ib. XII, 17.] Non poteris manducare in civitatibus tuis decimationem frumenti tui: pro eo quod est, non debebis.
@@ -807,7 +806,7 @@ LIBER QUINTUS. Locutiones de Deuteronomio.
 [Ib. XVI, 4.] Et non dormiet de carnibus, de quibus immolaveritis vespere die primo usque in mane: pro eo quod est, non remanebit ea nocte, non dormiet dictum est.
 
 
-[0535] {#pl.34.0535}
+[535] {#pl.34.535}
 [Ib. XVII, 1.] Non offeres Domino Deo tuo vitulum vel ovem, in quo est in ipso vitium: usitata locutio esset, in quo est vitium; sed ista Scripturis est usitatior.
 [Ib. 5.] Et lapidabis eos in lapidibus, et morientur: quod ex nostra consuetudine diceretur, lapidibus, non in lapidibus.
 [Ib. 16.] Non multiplicabit sibi equum: pro equis vel pro equitatu, equum posuit; unde nonnulli equitatum interpretati sunt.
@@ -824,7 +823,7 @@ LIBER QUINTUS. Locutiones de Deuteronomio.
 [Ib. XXVII, 21.] Maledictus omnis qui dormierit cum omni pecore: pro eo quod est, concubuerit. Deinde cum omni pecore, pro eo quod est, cum quolibet pecore.
 
 
-[0536] {#pl.34.0536}
+[536] {#pl.34.536}
 [Ib. XXVIII, 48.] Et servies inimicis tuis, quos immittet Dominus Deus tuus super te. Graecus habet λατρεύσεις, ubi latinus interpretatus est, servies: solet autem hoc verbum in ea servitute Scriptura ponere, quae debetur Deo; unde idololatrae appellantur, qui ea servitute idolis serviunt: ergo hic inusitate positum est hoc verbum. Quanquam possit etiam hunc sensum habere, quod tam graviter multa dixerit, ut inimicis suis nimium superbientibus tanquam diis servisse cogantur.
 [Ib. 49.] Gentem cujus non audies vocem ejus: et hoc notandum est, quod et cujus dixit, et ejus, sicut loqui Scripturae solent; et in quod ait, cujus non audies vocem, pro eo quod est, cujus linguam non intelliges.
 [Ib. 54 et 55.] Mollis in te et tenera valde fascinabit oculo suo fratrem suum, et uxorem quae est in sinu ejus, et qui reliqui sunt filii quicumque relicti fuerint illi; ita ut det uni ex eis a carnibus filiorum suorum de quibuscumque edet, eo quod non derelictum sit ei quidquam in angustia et tribulatione, qua tribulabunt te inimici tui in omnibus civitatibus tuis. Notandum est quemadmodum hic dictum sit fascinabit, pro invidebit, et tanquam ad hoc derelicto, ut necesse sit ei dare de carnibus filiorum, quas cogit necessitas in cibum sumi a parentibus. Nam et in Proverbiis quod latini codices habent, Non coenabis cum viro invido (Prov. XXIII, 6) ; graecus habet, ἀνδρὶ βασκάνω· βάσκανος autem fascinus dicitur.
@@ -838,14 +837,14 @@ LIBER QUINTUS. Locutiones de Deuteronomio.
 [Ib. 29.] Scio enim quia post obitum meum, iniquitate iniquitatem facietis: uno verbo autem graece dicitur, iniquitatem facietis, quod est ἀνομήσετε.
 
 
-[0537] {#pl.34.0537}
+[537] {#pl.34.537}
 [Ib. 29.] Et occurrent vobis mala novissimum dierum: sic enim habet graecus, pro in novissimis diebus, aut in novissimo dierum.
 [Ib. XXXII, 6.] Nonne hic ipse pater tuus possedit te, et fecit te, et creavit te? ordo notandus est; prius enim videtur dicere debuisse, creavit te et fecit te, et deinde, possedit te. Quomodo enim intelligitur posse possideri qui non est?
 [Ib. 14.] Cum adipe renum tritici. Haec metaphora nimis inusitata est, ut renes tritici intelligantur velut interiora tritici, unde farina ejicitur: hoc enim et adipem dixit; nam hoc nomine etiam farinam solent Graeci dicere: hoc enim habet graecus in Exodo, ubi scriptum est, Elevantes farinam super humeros suos (Exod. XII, 34) ; graecus quippe interpres στέατα posuit, quod sunt adipes.
 [Ib. 20.] Filii in quibus non est fides in eis: usitata Scripturis locutio.
 
 
-[0538] {#pl.34.0538}
+[538] {#pl.34.538}
 [Ib. 36.] Quoniam judicabit Dominus populum suum, et in servis suis consolabitur: pro, servos suos consolabitur; nisi forte ipsum consolari dicit translato verbo, velut ab indignatione et offensione, qua eum offendunt mali. Sic autem ejus consolatio accipienda est, non ex more hominum, sicut nec ira et zelus, et caetera talia.
 [Ib. 37.] Ubi sunt dii eorum, in quibus fidebant in ipsis: plenum esset et sine, in ipsis.
 [Ib. 40.] Et jurabo dexteram meam: id est, per dexteram meam.
@@ -855,7 +854,7 @@ LIBER QUINTUS. Locutiones de Deuteronomio.
 LIBER SEXTUS. Locutiones de Jesu Nave.
 
 
-[0537] {#pl.34.0537}
+[537] {#pl.34.537.2}
 [Jos. cap. I, V\ 14.] Vos autem transibitis expeditiores fratribus vestris, omnis fortis: id est, omnis quicumque in vobis fortis est.
 [Ib. III, 4.] Ut sciatis viam, quam ibitis eam: plenum esset, etiam si non haberet, eam.
 [Ib. V, 13.] Et factum est, cum esset Jesus in Jericho: notanda locutio est; nondum quippe erant in eadem civitate, cujus portae contra illos clausae fuerant, unde factum est ut in eam intrare non possent, nisi muri ejus cecidissent circumacta arca Domini: ergo in Jericho dictum est, in terra quae pertineret ad Jericho.
@@ -864,13 +863,13 @@ LIBER SEXTUS. Locutiones de Jesu Nave.
 [Ib. 25, et IV, 9.] Et Raab meretricem et domum paternam ejus vivificavit Jesus, et commorata est in Israel usque in hodiernum diem. Notandum est quemadmodum dicat Scriptura, usque in hodiernum diem, quod assidue dicit; nam et de lapidibus illis duodecim qui positi sunt ubi Jordanis ex ima parte defluxerat, et ex parte superiore constiterat, arca transeunte vel populo, ita dictum est, quod essent ibi usque in hodiernum diem: quod videtur ita sonare, tanquam post plurimum temporis per hanc Scripturam ista narrentur, nec eo tempore ii libri conscripti fuerint quo erant haec recentissima. Quisquis autem putat hoc, quid de ista meretrice dicturus est, quae utique quantum est aetas unius hominis vixit, et tamen dicitur, usque in hodiernum diem? De his itaque rebus hoc dicitur, quae non ita constitutae sunt, ut postea mutarentur ab eis qui constituerunt: quomodo dicitur aliquis in exsilium perpetuum missus, quia non ad tempus praefinitum hoc supplicio plectitur; non quia quisquam potest esse perpetuus in exsilio, cum homo ipse non possit esse perpetuus. Sic ergo et ista meretrix non est praecepta ad tempus habitare in Israel; ideo dictum est, usque in hodiernum diem.
 
 
-[0538] {#pl.34.0538}
+[538] {#pl.34.538.2}
 [Ib. VII, 11.] Dominus dicit ad Jesum: Peccavit populus, et transgressus est testamentum meum, quod disposui ad eos. Notandum quemadmodum testamentum appellet hoc quod praeceperat, ut anathema esset Jericho, et nemo sibi inde aliquid usurparet.
 [Ib. VIII, 1 et 2.] Dominus loquens ad Jesum ait inter caetera: Ecce dedi in manus tuas regem Gai et terram ipsius, et facies Gai sicut fecisti Jericho et regi ejus, et praedam pecorum praedaberis tibi. Praecipue notanda locutio est, non solum quia praedaberis tibi dixit, tanquam unius futura esset illa praeda, cum omnium esset futura; nam tales locutiones usitatissimae sunt, cum Deus tanquam ad unum loquitur, quae ad populum loquitur: sed hoc novum est hic, quia praedixit Scriptura, Et dixit Dominus ad Jesum, quem constat unum hominem fuisse; quod tamen dixit praedaberis tibi, non utique ita dictum est, ut praeda illa hujus unius hominis esse praecepta sit, sed universi populi.
 [Ib. 12.] Et insidiae erant civitati a mari. Qui nescit, putat istam civitatem maritimam. Consuetudinis est autem Scripturarum, ut occidentalem partem, a mari appellet, vel ad mare; quia ex ipsa parte terra ubi haec agebantur, propius habet mare quam a caeteris partibus.
 
 
-[0539] {#pl.34.0539}
+[539] {#pl.34.539}
 [Ib. 18.] Extende manum tuam in gaeso, quod est in manu tua, contra civitatem. Ista locutio notanda non esset, nisi propter nomen quod obscurum est eis, in quorum consuetudine non est. Quid enim dicat gaeson, non facile intelligitur: hoc interpres Symmachus scutum appellasse perhibetur. Septuaginta autem interpretes, secundum quos ista tractamus, qui posuerunt gaeson, miror si et in graeca lingua hastam vel lanceam gallicanam intelligi voluerunt: ea quippe dicuntur gaesa, quorum et Virgilius meminit, ubi ait de Gallis in scuto Aeneae pictis, Duo quisque Alpina coruscant gaesa manu (Aeneid. lib. 8, VV. 661, 662) .
 [Ib. 22.] Et facti sunt inter medium castrorum, hi hinc et hi hinc. Duo notanda sunt in hac locutione: unum, quod cum hostes qui vincebantur, in medio essent, tanquam de his dictum est, quod hi essent hinc et hi hinc, cum potius ita Israelitae fuerint, qui eos in medio posuerant percutiendos; alterum, quod inter medium castrorum eos factos esse dicit Scriptura, castra appellans etiam productas acies in praelio constitutas, cum castra non soleant appellari, nisi ubi exercitus ad manendum consistit: nisi forte ideo castra appellata sunt, quia cum omnibus suis ibant.
 [Ib. 27.] Exceptis pecoribus et spoliis, quae erant in civitate, praedati sunt filii Israel secundum praeceptum Domini, quemadmodum constituit Dominus Jesu: ita dictum est Exceptis pecoribus et spoliis, praedati sunt, quasi ipsa non fuerint praedati, cum potius ipsa praedati sint, et excepta ideo dicta sint, quia haec illo praelio sola consumpta non sunt.
@@ -881,7 +880,7 @@ LIBER SEXTUS. Locutiones de Jesu Nave.
 [Ib. XIV, 6.] Tu scis verbum, quod locutus est Dominus ad Moysen hominem Dei de me et te: non dixit, hominem suum.
 
 
-[0540] {#pl.34.0540}
+[540] {#pl.34.540}
 [Ib. XVII, 16.] Et dixerunt filii Joseph, Non sufficit nobis mons et equus electus, et ferrum Chananaeo qui habitat in Bethsan: equum electum dixit, pro equis electis, quod usitatum in nostro sermone non est; unde nonnulli latini interpretes noluerunt equum interpretari, sed equitatum. Sic autem dictum est, equus electus, pro equis, sicut in nostra consuetudine dicitur miles, pro militibus.
 [Ib. XIX, 33 et 34.] Et facti sunt exitus illorum Jordanis, et revertentur fines ad mare: non dixit, reversi sunt, aut saltem, revertuntur, sicut solet de finibus dici; sed, revertentur, tanquam adhuc futurum sit, cum praeteritorum sit ista narratio: et in omnibus fere ipsis terrarum divisionibus, per singulas quasque tribus ita loquitur Scriptura, ut futuri temporis verbis utatur.
 [Ib. XX, 9.] Refugere illuc qui percusserit animam nolens: hic animam, vel hominem intelligere debemus, vel vitam carnis quae fit per animam; qua locutione et illud dictum est a fratribus Joseph, Non percutiamus ejus animam (Gen. XXXVII, 22) , id est, non eum occidamus. Nam si anima posset ab interfectore percuti, non diceret Dominus, Nolite timere eos qui corpus occidunt, animam autem occidere non possunt (Matth. X, 28) .
@@ -895,11 +894,11 @@ LIBER SEXTUS. Locutiones de Jesu Nave.
 [Ib. 30.] Et audientes Phinees sacerdos et omnes principes synagogae qui erant cum illo, verba quae locuti sunt filii Ruben et filii Gad et dimidium tribus Manasses, et placuerunt illis: audientes pro audierunt positum est; aut plus est hic, et; nam plenus est sensus, audientes verba haec, placuerunt illis: nec tamen sine inconsequentia; quia, cum audissent, dicendum fuit.
 
 
-[0541] {#pl.34.0541}
+[541] {#pl.34.541}
 [Ib. XXIII, 1.] Et Jesus senior provectus diebus: hoc de Abraham dictum notavimus, seniorem in Scripturis non solum illum appellari qui est infra aetatem senis, sed etiam valde senem. Unde non omnis senior senex, omnis autem senex senior dici potest.
 
 
-[0542] {#pl.34.0542}
+[542] {#pl.34.542}
 [Ib. XXIV, 7.] Et induxit super illos mare, et operuit super illos: non ait, operuit illos, quamvis nonnulli interpretes hoc maluerunt dicere.
 [Ib. 17.] In omnibus gentibus quas transivimus per ipsas: usitatae in Scripturis sunt istae locutiones, nec tam crebro notandae quam crebro intercurrunt.
 
@@ -907,7 +906,7 @@ LIBER SEXTUS. Locutiones de Jesu Nave.
 LIBER SEPTIMUS. Locutiones de Judicibus.
 
 
-[0541] {#pl.34.0541}
+[541] {#pl.34.541.2}
 [JUD. cap. 1, V\ 1.] Et factum est postquam defunctus est Jesus, interrogabant filii Israel in Domino: non ait, Dominum, quod sermonis nostri consuetudo poscebat.
 [Ib. 3.] Et bellemus in Chananaeo: non dixit, adversus Chananaeum, aut contra Chananaeum, aut saltem, in Chananaeum.
 [Ib. II, 8.] Et mortuus est Jesus filius Nave servus Domini, filius centum decem annorum. Ista repetitio quod cum dixisset filius Nave, repetivit filius, et deinde addidit, centum decem annorum, inusitata est; ut potius filius centum decem annorum diceret, quam homo centum decem annorum: sed tamen et alibi reperitur.
@@ -920,7 +919,7 @@ LIBER SEPTIMUS. Locutiones de Judicibus.
 [Ib. III, 10.] Factus est super eum Spiritus Domini: cum Spiritus Domini utique factus non sit; sed super eum factus est, ita dictum est ac si diceretur, factum est ut esset super eum. Ex qua locutione et in Evangelio legitur. Ante me factus est (Joan. I, 27) ; id est, factum est ut esset ante me: quod alio modo diceretur, praelatus est mihi.
 
 
-[0542] {#pl.34.0542}
+[542] {#pl.34.542.2}
 [Ib. 21.] Et sumpsit Aioth gladium de super femore suo dextro: sic interpretari potuit quod graecus habet:ὰπὸ ἄνωθεν , nam locutio minus latina est.
 [Ib. 17.] Erat autem Eglom vir exilis valde: hoc κατ ἀντίφρασιν dictum, id est locutione contraria, sequentia indicant; quando enim percussus est, dictum est quod concluserunt adipes vulnus, quia non eductus est gladius de ventre ejus.
 [Ib. 31.] Et percussit alienigenas in sexcentos viros: non ait, alienigenarum sexcentos viros, aut certe alienigas in sexcentis viris.
@@ -934,7 +933,7 @@ LIBER SEPTIMUS. Locutiones de Judicibus.
 [Ib. 24.] Et pergebat manus filiorum Israel pergens: solita et frequentata locutio est.
 
 
-[0543] {#pl.34.0543}
+[543] {#pl.34.543}
 [Ib. 24.] Et indurabatur in Jabin regem Chanaan: novo modo positum est hoc verbum, indurabatur, pro eo quod est, fortis efficiebatur et praevalidus.
 [Ib. V, 26.] Perforavit caput ejus, et percussit: id est, percussit caput ejus, et perforavit.
 [Ib. 31.] Sic pereant omnes inimici tui, Domine; et diligentes eum sicut ortus solis in potentia ejus: non dixit, diligentes te, cum utique de Domino intelligi vellet.
@@ -953,7 +952,7 @@ LIBER SEPTIMUS. Locutiones de Judicibus.
 [Ib. 4.] Et conduxit in ipsis Abimelech viros: in ipsis dixit, pro ex ipsis, id est ex argenti pondo septuaginta conduxit viros.
 
 
-[0544] {#pl.34.0544}
+[544] {#pl.34.544}
 [Ib. 4.] Viros inanes et perturbatos: inanes posuit pro levibus, quibus sunt contrarii graves; unde dicitur, In populo gravi laudabo te (Psal. XXXIV, 18) .
 [Ib. 5.] Et intravit in domum patris sui in Ephratha, et interfecit frates suos filios Jerobaal septuaginta viros super lapidem unum: quia jam superius septuaginta dixerat filios Jerobaal, id est Gedeon; et nunc eos septuaginta dicit occisos: quamvis minus occisi fuerint duo; id est, ipse qui occidit, et Joatham junior qui latuit, de quo adjungens dicit, et remansit Joatham filius Jerobaal junior, quoniam abscondit se: ac per hoc universum numerum posuit pro pene universo.
 [Ib. 23.] Et spreverunt viri Sichimorum in domo Abimelech: non dixit, spreverunt domum Abimelech.
@@ -971,7 +970,7 @@ LIBER SEPTIMUS. Locutiones de Judicibus.
 [Ib. 14.] Sicut stupa cum olefecerit ignem: metaphora ab animali ad inanimale; non enim stupa sensum habet olfactus: sed ita dictum est, ac si diceretur, cum ignem senserit; quamvis et hoc quod dixi, senserit, ad eamdem metaphoram pertineat, sed ad celeritatem intelligendam pertinet quod dictum est, olefecerit.
 
 
-[0545] {#pl.34.0545}
+[545] {#pl.34.545}
 [Ib. 15.] Et extendit manum suam, et accepit eam: etsi non diceret extendit manum suam, utique extenta manu acceptam intelligeremus.
 [Ib. XVI, 2.] Et nuntiatum est Gazaeis, dicentes: non ait, nuntiaverunt dicentes, aut nuntiatum est a dicentibus.
 [Ib. 7.] Si ligaverint me in septem nervis humidis nondum siccatis, non ait, septem nervis, sed in septem nervis.
@@ -979,7 +978,7 @@ LIBER SEPTIMUS. Locutiones de Judicibus.
 [Ib. 9.] Et insidiae ei sedebant in cubiculo: quod nonnulli interpretati sunt, obsidebant, sed graecus ἐκάθητο, hoc est sedebat, quia insidiae singulari numero graece dicuntur, nec potest latine dici insidia: locutio autem notanda erat, quia dictum est, insidiae sedebant, pro iis qui insidiabantur; ipsi enim sedebant.
 
 
-[0546] {#pl.34.0546}
+[546] {#pl.34.546}
 [Ib. 10.] Nunc ergo indica mihi in quo ligaberis: non ait, quo ligaberis, aut unde ligaberis.
 [Ib. 11.] Si ligaverint me in funibus novis: non dixit, funibus.
 [Ib. 11.] Item, Si ligaverint me in funiculis novis, in quibus non est factum opus, et infirmabor: plenum esset, etsi non praeponeretur, et.
@@ -987,5 +986,5 @@ LIBER SEPTIMUS. Locutiones de Judicibus.
 [Ib. 26.] Dimitte me, et palpabo columnas, super quas domus confirmata est super eas.
 
 
-[34] {#pl.34.34}
+[34] {#pl.34.34.2}
 Hoc opus ad annum circiter 419 referre idcirco visum est, quia in Retractationibus locum habet proximum post libros de Nuptiis et Concupiscentia, quos eo fere tempore scriptos fuisse liquet. Castigati sunt de novo (hi septem libri) ad Mss. Victorinos duos, ad Vaticanum, Sorbonicum, Cisterciensem, Beccensem, Michaelinum, PP. Bernardinorum collegii Parisiensis unum, ad Corbeiensem vetustissimum et optimae notae, ad variantes Lovaniensium lectiones ex quatuor Belgicis: et demum ad editiones Am. Er. et Lov. Comparavimus praeterea eas omnes editiones initio Retr. et Confess., t. 1, memoratas. [M.] Omnes Mss., scriptum est, sophrôtatos. Editi, pecudum. At Mss., pecudem: juxta graec. LXX, eôs ktênous. Sequimur Lugd. Ven. Lov. B. habent, utatur. [M.] In antiquis codicibus constanter, gigans In editis omissum fuerat, ejus: quod ex Corbeiensi aliisque optimae notae Mss. restituimus. Editi, habitabant in eis. Mss. vero, habitabat: scilicet Loth, juxta graecum In Mss., esset; juxta graec. LXX, en moi. Editi: Quae circa eum erant; nec addunt, nihil. quod reposuimus ex Mss. quippe cum hujus vocis causa locutionem illam commemoret Augustinus. In excusis omissum fuerat: Magis consuetudo loquendi exigebat dici, Ut videam mala quae invenient patrem meum Restituitur locus ex Mss. Editi, sunoikou. At Mss. uti apud LXX. suskenou. Sic Mss. At editi, sophistae autem appellantur. Vetus codex Corbeiensis optimae notae, ante ibi: forte interpres in graeco legerat, pro ekei. Nunc porro apud LXX habetur, proseche seautô Attende tibi. In Vulgata, Observa eum. Apud LXX. In Vulgata v. 29. Sic melioris notae Mss. At excusi, introeunti in sanctuarium, hoc est, etc. Apud LXX. In Vulgata v. 30. Editi hic et infra, redemptionem: pro quo Mss. constanter, demptionem, juxta graec. LXX, aphairema. Apud LXX. Apud LXX: At in Vulgata cap. 38, v. 23. Mss. aliquot et omnes hactenus editi carent prioribus hisce 31 locutionibus; quae ex Cisterciensi codice, necnon ex Corbeiensi optimae notae etante 800 annos conscripto nunc primum vulgantur. Sic vetus codex Corbeiensis. At Cisterciensis, Anima. Apud LXX: at in Vulgata, cap. 7, v. 2. Apud LXX: at in Vulgata, v. 16. Mss., sex dies. Sed liquet legendum hic juxta LXX, tres dies. Hinc liber tertius incipit in prius editis. Editi, Sanctificavi. Mss., Sanctificabit. Apud LXX, Hagiaseis, Sanctificabis. Mss. constanter, Botrui. Editi, ekei. At Mss. fere uti apud LXX, ê mên, quod Num. cap. 28 et 35, aliisque locis vertitur, nisi. Mss. quinque hic tantum, matutinam et serotinam. Apud LXX. Apud LXX. In Mss., Sagemar.

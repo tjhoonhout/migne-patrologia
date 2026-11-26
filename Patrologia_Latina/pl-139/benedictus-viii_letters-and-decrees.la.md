@@ -1,17 +1,17 @@
 ---
-id: pl.139.3087
-sigla: pl.139.letters-and-decrees
+id: pl.139.3087.la
+work: pl.139.3087
 title: "Letters and decrees"
-work: "Letters and decrees"
 creator: "Benedictus VIII"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 139"
+authority-type: father
+edition: "PL 139"
 columns: "139"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3087.xml)"
 status: current
-anchors: "sigla.reference — {#pl.139.colN}"
+anchors: "migne-column — {#pl.139.colN}"
 ---
 
 # Letters and decrees
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.139.colN}"
 **Author**: Benedictus VIII  
 **Series**: PL 139  
 **Columns**: 139  
-
 [139] {#pl.139.139}
 Epistolae et decreta
 BENEDICTI VIII PAPAE EPISTOLAE ET DECRETA
@@ -658,5 +657,5 @@ XL. Benedictus VIII monasterii S. Petri Luxoviensis privilegia « a Joanne papa 
 . . . . Datum Romae Idibus mensis Aprilis, indictione prima. . . .
 
 
-[139] {#pl.139.139}
+[139] {#pl.139.139.2}
 Leg. 1012. Leg., in mense Aprili. [JAFFE.] Bethmannus V. D., qui hanc bullam in archiep. tabul. Taurinensi excussit, cum sit manu saec. XII exarata, eam aut transcriptam aut simulatam esse censet. [JAFFÉ.] Henricum II regis Romanorum titulo usum fuisse (et forte omnium primum inter Germaniae reges. Vid. Hahn. Hist Imp. p. II, cap. 6, § 9, in not. tit. R, p. 20) apparet ex diplomate Paderbornensi de anno 1013, apud Lunig Spicil. eccles. tom. II, p. 704, nec non Fuldensi apud Schannat. Corp. trad. Fuld., n. 593, p. 243; sed id ita ante Henrici unctionem in Romanum imperatorem, Romanamque coronationem. At post hanc, et ab ipso quidem Benedicto PP. peractam, eum ab eodem Romano pontifice adhuc regem Romanorum in hoc nostro diplomate appellari, Hahnio l. cit. mirum, quin et tantum non suspectum videtur. Veram bullae hujus clausulam, chronologica signa continentem, affert Gattula Hist. Casin. 56.[JAFFÉ.]

@@ -1,17 +1,17 @@
 ---
-id: pl.208.6449
-sigla: pl.208.life-of-st-martin
+id: pl.208.6449.la
+work: pl.208.6449
 title: "Life of St. Martin"
-work: "Life of St. Martin"
 creator: "Lucas of Tuy"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 208"
+authority-type: father
+edition: "PL 208"
 columns: "208"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6449.xml)"
 status: current
-anchors: "sigla.reference — {#pl.208.colN}"
+anchors: "migne-column — {#pl.208.colN}"
 ---
 
 # Life of St. Martin
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.208.colN}"
 **Author**: Lucas of Tuy  
 **Series**: PL 208  
 **Columns**: 208  
-
 [208] {#pl.208.208}
 Vita S. Martini
 VITA SANCTI MARTINI, SCRIPTA A LUCA diacono legionensi, postea Tudensi episcopo, dum esset canonicus regularis Sancti Augustini in regio coenobio Legionensi, sancto Isidoro nuncupato; atque ex opere quod inscribitur: De miraculis S. Isidori, desumpta.
@@ -28,144 +27,144 @@ VITA SANCTI MARTINI, SCRIPTA A LUCA diacono legionensi, postea Tudensi episcopo,
 CAPITULUM PRIMUM. Qualiter B. Isidorus mirabiliter dedit sapientiam B. Martino canonico sui monasterii, mediante parvo libro, quem ipsum devorare compulit.
 
 
-[0009A] {#pl.208.0009a}
+[9A] {#pl.208.9a}
 Eodem tempore venerabilis vitae Martinus presbyter, canonicus ejusdem monasterii, quem paulo ante superius memoravi, intellectu Scripturarum interno fere idiota, sed virtutum operibus sapientissime florebat insignis. Hic, quamvis esset ecclesiasticis officiis doctus, et ut dictum est, internum Scripturarum non caperet intellectum, tanquam ille qui grammaticorum scholas unquam minime frequentaverat, tamen inhierat 1 ei intelligendi sacras Scripturas summum desiderium, et orationibus et jejuniis insistebat, serviens Domino die ac nocte in spiritu veritatis (Luc. II) . Sed dum nocte quadam pervigil orationi insisteret, apparuit ei beatus doctor Isidorus ferens parvulum librum in manibus, et dixit illi: « Accipe hunc, dilecte mi, et comede; et dabit tibi Dominus sacrarum scientiam Scripturarum, quia fidelis et justus inventus es in domo ejus (Matth. XXV) . Obtinui etiam a Domino Jesu Christo ut accipias quidquid a Deo petieris (Joan. XVI) ; et eris consocius miraculorum, quae Dominus per me in hac Ecclesia operatur. Ego sum Isidorus hujus loci patronus, et ea quae te Spiritus sanctus docuerit, studebis in gloriam Christi nominis propinare. »
 
 
-[0011A] {#pl.208.0011a}
+[11A] {#pl.208.11a}
 Martinus autem, ut erat columbinae simplicitatis, verebatur comedere librum, ne forte tali cibo regulare jejunium solveretur. Tunc sanctus confessor accipiens mentum ejus, librum eum compulit devorare, et ita inflammatus est totus, ut sibi videretur quod esset quasi ferrum candens in igne. Quo peracto, sanctus qui ei loquebatur, disparuit. Ab illa igitur die ita sanctarum Scripturarum floruit intellectu, ut quosque magistros theologos superaret, cum eis de sacris quaestionibus conferendo. Judaei quoque et haeretici non poterant resistere sapientiae ejus et spiritui qui loquebatur (Act. VI) . Mirabantur omnes super doctrina ejus (Matth. XXII) , cum praedicans inter sapientes diserta latinitate verbis positis proponeret verbum Dei. Stupebant cuncti qui noverant eum, quoniam ultimo fracto senio data fuerat tanta scientia Scripturarum. Data est etiam illi gratia curationum (I Cor. XII) , et spiritu prophetico quaedam futura subtiliter praevidere. Praeterea duo nimiae magnitudinis volumina edidit, quae Concordia nominantur, eo quod in eis concordent auctoritates Novi et Veteris Testamenti, et sanctorum Patrum sententiae compilentur. In his voluminibus obscura Scripturae sacrae clarius reserantur, fides catholica roboratur, Judaeorum perfidia confutatur, singulatim omnes haereses expugnantur, et quidquid honestatis est, Scripturae testimoniis declaratur, et suavitate benignissima suadetur, adeo ut inter doctores Ecclesiae Christi merito hic Martinus debeat computari. Cujus vita, sanctitas et miracula ut pateant fidelibus manifeste, ad gloriam nominis Christi et confessoris ejus Isidori laudem aliquam prosequamur, ab ipsius exordio narrationis ordinem assumentes.
 
 ### CAPITULUM II. De ortu, genere B. Martini canonici Sancti Isidori, et de nominibus patris et matris ipsius, et eorumdem nominum significatione.
 
 
-[0011C] {#pl.208.0011c}
+[11C] {#pl.208.11c}
 CAPITULUM II. De ortu, genere B. Martini canonici Sancti Isidori, et de nominibus patris et matris ipsius, et eorumdem nominum significatione.
 Fuit igitur hic venerabilis doctor Ecclesiae Christi Martinus nobilibus ortus natalibus, a parentibus catholicis procreatus, quorum nobilitas morum nobilitatem generis virtutum floribus decorabat. Cujus nominis causa rerum testante sanctarum divino praesagio hic videtur vocari Martinus, qui testis Graece, sive ad Martem natus interpretatur Latine. Parentes ejus ex territorio Legionensi, pater Joannes et mater Eugenia vocabantur. Convenienter, qui tantae sobolis fructum gignere meruerunt, talibus censentur nominibus; quia Joannes Dei gratia, et Eugenia bona terra, vel bona facies interpretatur. Dei gratia ex bona terra testem verissimum protulit sive ad Martem natum Martinum, cum factor omnium et recreator fidelium Deus hunc famulum suum fidelissimum gratia sua in puerilibus annis ditavit, et prae caeteris coaetaneis ejus illius faciem, id est conscientiam ejus atque mores, honestatis et mansuetudinis spiritu decoraverit, mentem ejus ad superna desideranda erexit, et in adolescentia contra multiformem inimicum diabolum, contra illicitos motus carnis, et contra diversos casus mundi eum spiritu fortitudinis ad Martem specialis certaminis promptum faciens praemunivit; in juventute patientia, obedientia et humilitate ditavit, et in senectute ac senio sapientiae et intellectus spiritu illustravit, atque in omni aetate hunc veritatis testem et athletam fortissimum roboravit, ut vere cunctis detur intelligi, quod in salutem multarum gentium divina gratia hunc vitae fructum ex bona terra produxit.
 
 ### CAPITULUM III. De laudabiliter vita B. Martini a pueritia sua; de qualiter ejus pater post mortem uxoris suscepit habitum in monasterio Sancti Marcelli
 
 
-[0012A] {#pl.208.0012a}
+[12A] {#pl.208.12a}
 CAPITULUM III. De laudabiliter 2 vita B. Martini a pueritia sua; de qualiter ejus pater post mortem uxoris suscepit habitum in monasterio Sancti Marcelli
 Hic cum esset puerulus, sacris datus est erudiendus litteris a parentibus, qui maritalem sancte ac honeste vitam ducentes, si superstite uno alter eorum debitum exsolveret omnis carnis, causa castitatis servandae liberius, et abrenuntiandi saeculo se voto astrinxerant, atque filium non tantum temporalium eorum, quantum conversationis sanctae orationibus crebris flagitabant haeredem. Docebatur quidem puer exterius a magistro, sed intus irradiabatur Spiritu sancto: nulla erat mora in discendo, habito respectu ad ejus caeteros consodales, cui divina gratia aderat doctrix. Matre vero ejus universae carnis viam ingressa, pater ac si fugiens tempestatem, majori parte rerum suarum pauperibus erogata, cum aliis omnibus quae possidebat et filio ecclesiae Sancti Marcelli martyris, qui in urbe sita est Legionis sub beati Augustini Regula se Deo contulit serviturum, filio tamen propter pueriles annos permanente in habitu saeculari.
 
 
-[0012B] {#pl.208.0012b}
+[12B] {#pl.208.12b}
 Verumtamen diligebant omnes puerum propter religionem patris, et maxime quia futurorum operum in eo praefulgebat imago; hilaritas continua, mansuetudo jucunda, senilis prudentia; quidquid est puerile moribus abdicabat in eo, et utrobique spiritu consilii senioribus obediens se regebat. Operabatur jam Dominus in aetate tenera servi sui laudabile ac mirabile quoddam, adeo ut inter caeteros clericos fortes robore et provectos aetate in nocturnis temporibus et diurnis primus surgeret ad divina mysteria peragenda, et cunctis se praebens officiosum, orationibus pervigil, corpus jejuniis macerabat. Revocabat saepius ad memoriam Jesu Domini passionem; et in se delinquentibus ignoscendo, et compatiendo miseriis aliorum, pietatis spiritu fruebatur.
 
 ### CAPITULUM IV. Qualiter B. Martinus post patris obitum ad subdiaconatus ordinem promotus, ad illicitos motus carnis comprimendos seipsum pluribus sanctis peregrinationibus fortiter maceravit.
 
 
-[0012C] {#pl.208.0012c}
+[12C] {#pl.208.12c}
 CAPITULUM IV. Qualiter B. Martinus post patris obitum ad subdiaconatus ordinem promotus, ad illicitos motus carnis comprimendos seipsum pluribus sanctis peregrinationibus fortiter maceravit.
 Cum itaque psalmis, hymnis, canticis spiritualibus Gregoriano graduali, antiphonario esset plenius eruditus, et Deo voce clara atque sonora dulciter in officiis ecclesiasticis jubilaret, puerilibus annis transactis, Ecclesiae procurante praeposito in subdiaconum ordinatus est, honoris ecclesiastici gradum. Qui ex ordine suscepto magis Deo se astruens debitorem; ne forte calore carnis fervente susceptum ordinem macularet, ad frangenda desideria carnis, ad arctiora spiritum roborabat. Cogebat carnem servire spiritui, et irruentes lascivos motus carnis ad petram quae Christus est (I Cor. X) , totis viribus allidebat.
 
 
-[0012D] {#pl.208.0012d}
+[12D] {#pl.208.12d}
 Cumque inspiceret, ut circa finem adolescentiae consuevit, carnis motus contra se violenter surgere; considerans sanctae peregrinationis exercitio superba lubricae carnis atteri, sanctorum orationibus et suffragiis spiritum roborari, indulgentiam et Dei gratiam promereri: cum pater ejus morte pretiosa in Domino quievisset (Psal. CXV) , cuncta quae habere videbatur, studuit pauperibus elargiri, et peregre profectus, nostri Salvatoris in Asturiarum partibus, et in Galletia beati Jacobi apostoli limina visitavit. Deinde Genitricis Dei et sanctorum expetiturus auxilia, per caeteras sanctorum ecclesias, maxime ubi eorum sacratissima corpora quiescebant, alacri pergebat discursu, sanctorum meritis et precibus Dei misericordiam implorando: et fusis frequenter rivulis lacrymarum, abluebat peccata si qua commiserat vel delicta,
 
 ### CAPITULUM V. De maxima abstinentia B. Martini dum Romae existeret peregrinus; et qualiter obtinuit gratiam coram oculis summi pontificis, et custodientium ecclesiam Sancti Petri.
 
 
-[0013A] {#pl.208.0013a}
+[13A] {#pl.208.13a}
 CAPITULUM V. De maxima abstinentia B. Martini dum Romae existeret peregrinus; et qualiter obtinuit gratiam coram oculis summi pontificis, et custodientium ecclesiam Sancti Petri.
 Tandem pervenit ad sanctam urbem Romam, ubi, Domino largiente, sanctum Quadragesimae peregit tempus in cinere atque cilicio, in pane arcto et aqua brevi; et hebdomada qualibet bis triduanum jejunium peragebat; Dominico die, tertia feria, quinta et Sabbato tantummodo semel sumendo cibum, et singulas stationes sanctorum in psalmis et orationibus pedibus quotidie perlustrando. Dedit ei Dominus gratiam in oculis custodum templi Beatissimi Petri apostolorum principis, et ante illius sacrum altare vigilando, psallendo, orando fere totam noctem ducebat insomnem. Peracto itaque quadragesimali sancto jejunio, et florido Paschae cunctis fidelibus pleno gaudio adveniente die, post perceptionem corporis et sanguinis Domini nostri Jesu Christi pedes gloriosi Patris Urbani papae meruit osculari, et ab eo benedici specialius caeteris qui aderant peregrinis. Hoc quidem per omnia vir catholicus multoties asserebat, quod ad praesens inestimabilem sui laboris credebat fore mercedem, si vicarii Domini nostri Jesu Christi, scilicet Romani Pontificis, fimbrias tangere, atque ab eo benedici, et indulgentiam accipere mereretur; eo quod Dominus ligandi atque solvendi prae cunctis praelatis plenariam illi contulerit potestatem et excellentioris gratiae dignitatem.
 
 ### CAPITULUM VI. Qualiter B. Martinus ab urbe Roma secessit in diversas alias sanctas peregrinationes; et Constantinopolim veniens, planetam pulchram emit in partes suas deferendam.
 
 
-[0013C] {#pl.208.0013c}
+[13C] {#pl.208.13c}
 CAPITULUM VI. Qualiter B. Martinus ab urbe Roma secessit in diversas alias sanctas peregrinationes; et Constantinopolim veniens, planetam pulchram emit in partes suas deferendam.
 Tantis igitur vir Dei onustus laboribus, imo ut verius loquar, valde alleviatus, negotii capti non immemor ad memoriam sancti Michaelis archangeli de monte Gargano, et sanctissimum corpus Nicolai de Barinto orationis gratia properavit. Inde prospero navigio vectus, Jerosolymam adiit, et in locis sanctae Nativitatis et passionum Domini nostri Jesu Christi diebus multis vacans obsecrationibus, et jejuniis (Luc. II) , crucifigens seipsum cum vitiis et concupiscentiis (Galat. V) , cordis contriti et humiliati Domino sacrificia immolabat, et sacra loca lacrymarum fonte saepius irrigabat. Post haec sancto Jerosolymitano hospitali tanta humilitate ac gratia praeditus biennio deservivit, ut in omnium mentibus influens, tenerrime ab omnibus amaretur. Quibus omnibus feliciter peractis, visitatis sanctis eremitis qui erant in Antiochenis montibus, perrexit Constantinopolim, et beatorum apostolorum, martyrum, confessorum et virginum reliquias inibi quiescentium devotissime adoravit, misericordiam Domini sanctorum suffragiis implorando. Mansit ibi per dies aliquot Dei servus, et inter caetera venalia planetam sacerdotalem olosericam vidit, quam, dato pretio, accepit ab institoribus, eam ecclesiae Sancti Marcelli Legionensis pro munere cupiens deportare. Conspiciebat enim jam in se refrigescere calorem corporis fatigati, et quasi securus de pugna contra tentationes carnis divino fretus auxilio victoriam se posse obtinere gaudebat, et in natali solo cupiebat Domino de caetero militare.
 
 ### CAPITULUM VII. Qualiter B. Martinus, dum ad propria rediret, in civitate quadam fuit captus tanquam planetam praedictam furatus esset.
 
 
-[0013D] {#pl.208.0013d}
+[13D] {#pl.208.13d}
 CAPITULUM VII. Qualiter B. Martinus, dum ad propria rediret, in civitate quadam fuit captus tanquam planetam praedictam furatus esset.
 
 
-[0014A] {#pl.208.0014a}
+[14A] {#pl.208.14a}
 Cumque reverteretur, pro tot consummatis laboribus Deo gratias agens, et sanctorum corpora, scilicet beati Dionysii martyris gloriosi, Martini episcopi in Galliis, pretiosissimi martyris Thomae in Anglia, et sancti Patricii in Hibernia fragranti studio visitaret, sanctos quoque Aegidium, Saturninum et Antonium cupiens visitare, praedictum pallium sacerdotale secum ferebat, et in civitate Veterensi custodes civitatis capientes eum, et quasi de furto planetae obstinate redarguentes, in carcerem posuerunt. Sed divina clementia, quae in se sperantes non deserit (Dan. XIII) , virum Dei exaudivit ad se clamantem. Nam cum oraret in carcere positus, venit ad eum quaedam mulier haeretica labe infecta, et coepit vehementer insistere ut sibi praeberet assensum, fidem catholicam denegando, et eum a carcere liberaret. Servus autem Dei, cum videret quod eum vellet in erroris praecipitium mergere, motus amaritudine fellis dixit ei: « Discede a me, mala mulier; quia malo, si fieri potest, millesies mori quam coeno tuae haeresis inquinari. » Ad haec mulier irata dedit illi alapam, et abrepta statim a daemonio acrius vexabatur. Cucurrerunt cives, et perquirentes, de facto mirabantur valde, alii dicentes eum esse sanctum, alii vero magnum maleficum: et schisma erat inter eos.
 
 ### CAPITULUM VIII. Qualiter B. Martino in carcere existente, venit ad ipsum angelus Dei ad ipsius custodiam deputatus, et eripuit eum, praecipiens ei ut Legionem rediret.
 
 
-[0014B] {#pl.208.0014b}
+[14B] {#pl.208.14b}
 CAPITULUM VIII. Qualiter B. Martino in carcere existente, venit ad ipsum angelus Dei ad ipsius custodiam deputatus, et eripuit eum, praecipiens ei ut Legionem rediret.
 Cum haec agerentur, misit Dominus angelum suum, et eripuit eum de manibus iniquorum (Psal. XXX) . Etenim veniens quidam vultu decoro, habitu honesto, coepit in ingressu civitatis perquirere, ubi esset talis peregrinus Dei servus, formam ejus et prius habitum exprimendo. Cum audisset a dicentibus hujusmodi virum in carcere detineri, venit ad judicem civitatis, et conquerebatur de illis, qui injuste male tractaverunt virum Dei. Videns tanti honoris hominem judex, assurrexit ei, et humiliter quaerebat ab eo, quid nosset de peregrino, de quo talia loquebatur. Qui respondens, dixit ei: « A pueritia, inquit, novi eum vivere juste ac timorate, et patrem ejus et matrem in timore Domini conversatos; peregrinationis causa erogatis pro majori parte omnibus quae habebat pauperibus, ivit Jerosolymam. Post haec etiam orandi gratia perrexit Constantinopolim, ibique, me praesente, planetam emit de qua versatur quaestio, et scio quoniam hic homo sanctus et justus est. »
 
 
-[0014C] {#pl.208.0014c}
+[14C] {#pl.208.14c}
 Tunc judex fidem adhibens tanto testi, festinus perrexit ad carcerem. Cum invenisset turbam altercantem super dicta muliere quae a daemonio vexabatur, et didicisset quod factum fuerat, provolutus genibus coram servo Dei Martino, pro tanto commisso scelere veniam precabatur, et extrahens eum a carcere, offerebat ei pecuniam, atque in satisfactionem tanti commissi, ut acciperet, instantia qua poterat, exorabat. Vir autem Dei Martinus indulsit illi, et pecuniam accipere recusavit. Sed vir supradictus ducens eum extra civitatem, dixit ei: « Revertere in terram nativitatis tuae, et in quiete mentis et corporis ordinem diaconatus et presbyteratus suscipiens, indumentis sacris gratum Deo stude sacrificium immolare. » Interrogatus autem a Martino quis esset qui tantam sibi gratiam misericorditer exhibuerat, dixit ei: « Angelus Dei ego sum tibi ad custodiam deputatus, et in omnibus quae agis, me auxiliatorem obtinere a Domino meruisti. » Quibus dictis, resplenduit facies ejus ut sol (Matth. XVII) , et ex oculis cernentis evanuit.
 
 ### CAPITULUM IX. Qualiter B. Martinus statim veniens Legionem, diaconatus et presbyteratus ordines suscepit, et B. Augustini habitum in Sancti Marcelli monasterio recepit, ibique honestissime et laudabiliter vivebat.
 
 
-[0014D] {#pl.208.0014d}
+[14D] {#pl.208.14d}
 CAPITULUM IX. Qualiter B. Martinus statim veniens Legionem, diaconatus et presbyteratus ordines suscepit, et B. Augustini habitum in Sancti Marcelli monasterio recepit, ibique honestissime et laudabiliter vivebat.
 
 
-[0015A] {#pl.208.0015a}
+[15A] {#pl.208.15a}
 Servus autem Domini Martinus stupore plenus, quasi exanimis est effectus. Tandem ad se reversus, cum fletu magno Deo gratias egit, qui per angelum suum tueri illum dignatus est in omnibus tribulationibus et angustiis suis. Et ut jussa perficeret angeli, accelerabat redire Legionem. Quo cum venisset, a cunctis cum gaudio magno receptus, et per manus reverendi Patris Manrici episcopi 3 diaconatus primo, et deinde presbyteratus ordinem est adeptus. Suscepit etiam secundum beati Augustini Regulam religionis habitum in ecclesia Sancti Marcelli martyris, et se recepit in quadam parva cellula intra claustrum, ut quanto esset semotus ab aliis, tanto magis posset contemplationi et orationi insistere, omnique postposito strepitu saeculari, tantummodo divinis obsequiis frueretur. Ubi dum esset, illud quotidie clerici et ecclesiae custodes experiebantur mirabile, quod, cum esset ecclesia clausa, dum surgerent ad matutinum officium peragendum qualibet nocte, ipsum ante majus altare inveniebant orantem.
 
 ### CAPITULUM X. Qualiter Legionensis episcopus extraxit canonicos regulares ab ecclesia Sancti Marcelli, et immisit clericos saeculares: et B. Martinus se transtulit ad ecclesiam Sancti Isidori, et postea rediit ad Sanctum Marcellum, finaliter ad Sanctum Isidorum jussu ipsius.
 
 
-[0015B] {#pl.208.0015b}
+[15B] {#pl.208.15b}
 CAPITULUM X. Qualiter Legionensis episcopus extraxit canonicos regulares ab ecclesia Sancti Marcelli, et immisit clericos saeculares: et B. Martinus se transtulit ad ecclesiam Sancti Isidori, et postea rediit ad Sanctum Marcellum, finaliter ad Sanctum Isidorum jussu ipsius.
 Accidit tunc temporis ut praedictus episcopus canonicos regulares ab ipsa ecclesia removeret, viro Dei cum uno tantum suo clientulo Petro nomine inter saeculares clericos, qui noviter inducti fuerant, remanente. Sed considerans tutius esse cum viris honestioribus habitare, se ad monasterium Sancti Isidori confessoris cum illo suo clientulo transtulit, ut canonicam valeret securius ducere vitam. Qui benigne receptus a fratribus, cum abstinentiae gratia nollet uti vino vel carnibus, quibusdam moleste ferentibus quod non ut caeteri fratres rigorem ordinis temperaret, et in scandalum cederet aliorum, ad ecclesiam Sancti Marcelli redire coactus est, ubi per dies aliquot mansit. Beatus autem confessor Isidorus quibusdam apparuit monasterii sui fratribus, et terribiliter dixit eis: « Quo expulistis servum Dei Martinum? Studeant eum prior et conventus cum honore citius revocare: quod nisi fecerint, maxima pericula se noverint incursuros. Non enim debent fratres scandalizari, sed potius congaudere, cum ad arctiorem vitam viderint fidelem socium evolare. »
 
 
-[0015C] {#pl.208.0015c}
+[15C] {#pl.208.15c}
 Haec cum nuntiata fuissent priori et conventui, miserunt ad eum de senioribus domus rogantes, ut ad eorum monasterium dignaretur reverti, et ibi suam expleret omnimode voluntatem. Vir autem Domini cum acquiescere noluisset, abbas qui vocabatur Facundus, qui praeerat monasterio, venit ad eum pedibus nudis cum fratribus senioribus, et precabatur precibus lacrymosis ut redire ad eorum monasterium dignaretur. Qui ad ipsorum lacrymas victus, ut erat affluens visceribus pietatis, rediit cum eis, et in quadam ipsius monasterii se contulit parte remotiori, in qua ad honorem crucis nostrae redemptionis altare contruxit 4 , ubi diebus ac noctibus psalmis, et hymnis, et orationibus insistebat (Luc. II) .
 
 ### CAPITULUM XI. De maxima vitae asperitate et abstinentia B. Martini, ac de sancta ipsius conversatione, dum in dicto Sancti Isidori monasterio viveret.
 
 
-[0016A] {#pl.208.0016a}
+[16A] {#pl.208.16a}
 CAPITULUM XI. De maxima vitae asperitate et abstinentia B. Martini, ac de sancta ipsius conversatione, dum in dicto Sancti Isidori monasterio viveret.
 Tantae quidem erat abstinentiae, ut non posset credi, quod temporibus nostrae fragilitatis quisquam posset vivere, qui corpus suum taliter fatigaret. Nunquam utebatur carnibus nec piscibus; vinum pro debilitate stomachi raro sumebat, adeo lymphatum, ut vix sapore vel colore ab aqua posset discerni; in praecipuis solemnitatibus in conventu interdum cum fratribus comedebat, et jure carnium, ovis et caseo utebatur: excepto superpelliceo non induebatur lineis, sed asperrimo erat cilicio circa carnem indutus, et pro lecto in solo sibi parum de paleis sternebatur, in quibus fessa membra somno aliquando refovebat, postquam essent vigiliarum nimiis laboribus fatigata. Erat ei studium fratres in suis aegritudinibus visitare, eisque maxime de nocte assistere, eo quod tunc magis aegritudine gravabantur. Leniebat eos obsequiis, blandis consolabatur verbis, invitabat ad confessionem peccatorum faciendam, et perceptionem sacramentorum explendam; suadebat omnia quae sunt sanctitatis, et mentes eorum ad coelestia erigebat. Ipse manu propria extremae unctionis praebebat omnibus sacramentum, et virtus divina in sacramento sensibiliter apparebat, quia aeger statim se habere melius fatebatur. Quoscunque in congregatione perpenderet dissidentes, summo studio ad concordiam revocabat. Quidquid inveniebat incompositum, statim corrigere satagebat. Cunctis occurrebat laetus et humilis, prout unicuique competere videbatur, et plenus gratia omnibus desiderabilis influebat. Quicunque ad eum veniebat tristis vel turbulentus, affabilitate consolationis ejus laetus, et hilaris abscedebat. Divulgabatur fama honestatis ejus semper accrescens in melius, et quotidie suavius redolebat.
 
 ### CAPITULUM XII. Qualiter B. Martinus licet senex et infirmus incoepit opus magnum librorum suorum, et reges atque magnates ipsum nimis venerabantur, et, eo vivente, daemones ipsius sanctitatem fatebantur.
 
 
-[0016C] {#pl.208.0016c}
+[16C] {#pl.208.16c}
 CAPITULUM XII. Qualiter B. Martinus licet senex et infirmus incoepit opus magnum librorum suorum, et reges atque magnates ipsum nimis venerabantur, et, eo vivente, daemones ipsius sanctitatem fatebantur.
 Cum autem in eo virtutum opera augmento meliori quotidie pullularent, et esset jam venerando senio fessus, atque Scripturas, non ut optabat, intelligebat, ut superius scriptum est, et per beatum confessorem Isidorum optatam accepisset a Domino intelligentiam Scripturarum, atque Concordiae volumina vellet conficere: cum in scribendo manuum et brachiorum suorum pondus sustinere non posset, fecit ad quamdam trabem in sublimi colligari funes, quos per scapulas et brachia ducens, quodammodo suspensus imbecillis corporis pondus levius tolerabat, et sic in tabulis caeratis scribens, tradebat scriptoribus, qui ab eo dictata vel copillata scribebant, transferentes in pergamena. Hoc etiam erat valde mirabile, quod dolore capitis nimio laborabat, et a tanto studio nullatenus desistebat. Coepit etiam signis et miraculis coruscare, quae silentio praetereunda ex toto nullatenus judicamus, licet plura propter legentis fastidium taceamus. Quibus visis miraculis, rex Adefonsus in tanta eum habebat reverentia, ut frequenter sancti viri praesentiam visitaret, et contra ipsum flexis genibus veniebat. Uxor quoque ejus regina Berengaria 5 Dei famuli sanctitatem suppliciter adorabat. Episcopi quoque et barones regni eum nimio venerabantur affectu, et ejus sacris monitis et praeceptis se devotissime submittebant. Omnes habebant ipsum magistrum confessionis peccatorum suorum, et cuncti asserebant, quod si qua peccata vellent tegere, aut tradidissent oblivioni, eis vir Dei ad memoriam reducebat. Ut autem in eo Dominus virtutum miraculorum et gratiam curationum detegeret manifeste, et miraculorum quae fiebant per beatum confessorem Isidorum, efficeret socium, arreptitii qui jacebant ante altare beatissimi confessoris, poscentes remedia sanitatis, vel daemones in ipsis, clamabant, dicentes: « Martine, serve Dei, incendunt nos orationes tuae: amodo non possumus hic manere, quia Isidorus contra nos te sibi socium aggregavit. » Et haec dicentes, curabantur qui laesi erant tam gravissima passione. Unde jam multis aegritudinibus laborantes accedebant ad ipsum, et obtinebant remedia sanitatis.
 
 ### CAPITULUM XIII. Qualiter B. Martinus petiit licentiam a suo abbate recipiendi eleemosynas ad opera sua perficienda et scribenda necessarias, eique revelavit qualiter beatus Isidorus dederat sibi sapientiam, mediante parvo libro, quem compulit devorare: et qualiter fecit opera jam dicta et insuper ecclesiam Sanctissimae Trinitatis.
 
 
-[0017B] {#pl.208.0017b}
+[17B] {#pl.208.17b}
 CAPITULUM XIII. Qualiter B. Martinus petiit licentiam a suo abbate recipiendi eleemosynas ad opera sua perficienda et scribenda necessarias, eique revelavit qualiter beatus Isidorus dederat sibi sapientiam, mediante parvo libro, quem compulit devorare: et qualiter fecit opera jam dicta et insuper ecclesiam Sanctissimae Trinitatis.
 Sed quoniam est de substantia Regulae beati Augustini (secundum quam, auctore Deo, famulus Christi Martinus Domino militabat) regulares canonicos non solum proprium non habere, verum etiam absque praelatorum licentia nihil dare vel accipere; pauper Christi, qui nihil de mundi divitiis possidebat, nec poterat absque aliorum subsidio libros componere suprafatos, dum non solum praesentibus, sed etiam futuris de accepta gratia studeret prodesse divinae munere largitatis, abbatem Facundum 6 humiliter supplicabat, quatenus sibi daret licentiam habendi scriptores, cum quibus sanctae compilationis conficeret libros, et accipiendi eleemosynas quae sibi misericorditer conferrentur. Abbas ut audivit, mirabatur quod etiam eum in tantum Spiritus sanctus roboraverat ut, aegritudine capitis ac senio fessus, tanti laboris opus arripere niteretur. Tamen in praesentia quorumdam fratrum seniorum interrogans etiam in virtute obedientiae exigebat ab eo, ut sibi diceret, qualiter tanta gratia perveniret sibi. Ad haec filius obedientiae narravit ei quomodo beatus confessor Isidorus sibi apparuerat, et ei contulerat intelligentiam Scripturarum eo modo quo supra praenotatum est. Tunc abbas gratias agens, dedit ei licentiam habendi librarios, et quae vellet volumina conscribendi, et accipiendi eleemosynas a fidelibus, unde posset perficere quidquid sibi melius videretur. Regina vero Berengaria 7 , ut comperit desiderium sancti viri, sufficientes expensas praebuit, ex quibus vir sanctus sua peregit volumina, atque in ipso claustro ad honorem Deificae Trinitatis ecclesiam construxit, ibique multorum sanctorum reliquiis aggregatis, fecit eam per manus reverendi Patris Joannis Ovetensis episcopi consecrari.
 
 ### CAPITULUM XIV. Qualiter minor pars ordinariae portionis, quae B Martino, prout aliis canonicis dabatur, sufficiebat quotidie septem clericis suis, semperque reliquiae ipsius portionis supererant.
 
 
-[0017D] {#pl.208.0017d}
+[17D] {#pl.208.17d}
 CAPITULUM XIV. Qualiter minor pars ordinariae portionis, quae B Martino, prout aliis canonicis dabatur, sufficiebat quotidie septem clericis suis, semperque reliquiae ipsius portionis supererant.
 
 
-[0018A] {#pl.208.0018a}
+[18A] {#pl.208.18a}
 Habebat igitur secum clericos septem quotidie ad sua volumina conscribenda, et divinum officium peragendum. Et cum teneat consuetudo monasterii, quibusdam certis diebus carnes edere in conventu, viro Dei suam dabant carnium portionem, quae uni posset fratrum sufficere, et tamen unus posset ad horam totam consumere. Deferebatur dicta carnium portio viro Dei, et ipse manu propria maximam partem ejus duobus dabat catis quos nutriebat. Aliam vero partem signo crucis benedicebat, et septem suis clericis, ut in nomine Domini nostri Jesu Christi comederent, tribuebat. Ille qui de quinque panibus et duobus piscibus quinque millia hominum satiavit (Marc. VI) , augebat quotidie carnes illas, ita ut ipsa die esus earum dictos clericos satiaret, et etiam in diem alteram earum reliquiae remanerent. Unde factum est, ut quod ex ipsis carnibus quadam quinta feria superfuerat, dum essent clerici in prandio suo sequenti Sabbato quidam puer nomine Adefonsus, qui nunc artium liberalium et juris magistrali nomine decoratur, cum dictis clericis ad comedendum saepius veniebat: hic carnes quae de quinta feria remanserant, ut reperit, comedebat. Ut autem supervenit vir Dei, et vidit subito quod fiebat, putans quod sui clerici carnes comederent, dixit eis: « Quare, miseri, judaizatis? Fortassis in sexta feria praeparastis nobis, ut in Sabbato comederetis? Nonne debet esse distinctio inter Christianos et Judaeos, inter filios Dei et filios diaboli? » Haec dicens expulit eos a consortio suo. Clerici autem de facto nimium condolentes, innotuerunt quibusdam fratribus, quid acciderit illis. Qui venientes ad virum Dei, vix obtinuerunt ut clericis indulgeret; ita tamen ut prius promitterent in manibus ejus de caetero die Sabbati, nisi necessitate urgente, nullatenus comederent carnes. Sed transactis aliquantis diebus, cum didicisset a clericis omnino eventum rei, nimium doluit, quia tali casu fuerat hoc miraculum propalatum. Praecepit tamen eis ne super hac re de reliquo excitarent rumores.
 
 ### CAPITULUM XV. Qualiter B. Martinus curavit decanum Legionensem quartana febre, dum ipsi insimul de sacra pagina decertarent.
 
 
-[0018C] {#pl.208.0018c}
+[18C] {#pl.208.18c}
 CAPITULUM XV. Qualiter B. Martinus curavit decanum Legionensem quartana febre, dum ipsi insimul de sacra pagina decertarent.
 Decanus Legionensis nomine Petrus, vir litteratus admodum et honestus, qui assumptus in archiepiscopum, nunc strenue Jacobitam regit Ecclesiam 8 , eo tempore febre quartana graviter laborabat. Hic quadam die summo mane venit ad virum Dei, et cum eo in sacris Scripturis usque ad vesperum conferebat. Cum autem se videret Dei servum non posse in aliquo superare sophisticis syllogismis, coepit proponere contra ipsum. Ad haec vir Dei dixit ei: « Desiste, decane, desiste; quia falsitas angulos quaerit. » Incipiebat jam febrilis rigor decanum arripere; et prostratus ad pedes Dei famuli, dixit ei: « Serve Dei, per Dominum nostrum Jesum te deprecor, ne despicias me, quia octo jam menses elapsi sunt, ex quo affligor assidue quartana febre. Ora pro me Dominum, ut precibus tuis restituar sanitati. » Sed vir Dei, ne labe vanae gloriae foedaretur, ait ei: « Hoc non est meum, quia homo peccator sum (Luc. V) . »
 
 
-[0019A] {#pl.208.0019a}
+[19A] {#pl.208.19a}
 Decano autem cum lacrymis insistente, Dei famulus motus pietate, ait illi: « Deprecemur ambo Deum, ut tibi quod petis, dignetur tribuere. » Prostravit se decamus ad orationem coram altare Sanctae crucis, et Martinus venit ad quamdam fenestram, unde altare beati Isidori prospiciens, precum suarum incensum Domino consueverat adolere. Et cum orasset diutius, venit ad decanum, et interrogavit eum de articulis fidei, ut de credulitate sua fidem faceret coram Deo. Qui cum omnia quae sunt de fide catholica se credere fateretur, servus Domini dixit ei: « In nomine Domini nostri Jesu Christi, precibus beati confessoris Isidori conservetur in te fides catholica quam fateris, et esto sanus. » Qui, protinus sanitate recepta, glorificabat Deum et confessorem ejus Isidorum: et sic viro Dei Martino deinceps se praebuit obsequentem, ac si esset unus de famulis ejus. Comedit ipsa nocte cum eo pauperculam coenam ejus, quod etiam multi episcoporum multoties facere se gaudebant. Edidit praeterea dictus decanus rhetoricis coloribus praeclaram homiliam, in qua Christi confessorem Isidorum laude celebri extulit gloriose.
 
 ### CAPITULUM XVI. Qualiter B. Martinus mulierem nobilem a mamillae dolore curavit.
 
 
-[0019B] {#pl.208.0019b}
+[19B] {#pl.208.19b}
 CAPITULUM XVI. Qualiter B. Martinus mulierem nobilem a mamillae dolore curavit.
 Quaedam etiam nobilis mulier, quae dolore mamillae gravissime torquebatur, veniens petebat a viro Dei Martino suae aegritudini subveniri. Et cum signum crucis vir Dei fecisset super turgentem mamillam ejus, deposita inflatione illico sana effecta est. Hujus mulieris nomen excidit: sed qui hoc viderunt mihi duo presbyteri Domini testimonio retulerunt.
 
@@ -173,11 +172,11 @@ Quaedam etiam nobilis mulier, quae dolore mamillae gravissime torquebatur, venie
 CAPITULUM XVII. Qualiter B. Martinus suum concanonicum acerrimo dentium dolore curavit.
 
 
-[0019C] {#pl.208.0019c}
+[19C] {#pl.208.19c}
 Venerabilis vir Garsias abbas ejusdem monasterii testatur, qui adhuc superest, prae debilitate tamen nimia regendi dignitate dimissa: hic, inquam, saepius testatur cum lacrymis, quod ipse in tantum dentium affligebatur dolore, ut nec aquam bibere posset, eo quod videbatur sibi quod dentes ejus statim prae nimio dolore caderent, dum vel parum aquae mitteret in os suum. Sed veniens ad Dei famulum Martinum, procidit ad pedes ejus, dicens: « Succurre mihi, domine Pater, quia jam sex dies fluxerunt, ex quo nihil manducavi nec bibi. » Qui protinus misericordia motus, interrogavit eum, sicut aegris omnibus ad se venientibus facere consueverat, dicens: « Credis in Deum Patrem, et Filium, et Spiritum sanctum? » Et cum respondisset: « Credo; » fecit signum crucis super faciem ejus, et dixit ei: « In nomine Domini nostri Jesu Christi recede sanus. » Et ita continuo curatus est, quod de caetero dum vixit, licet esset senio fessus, nullum dentium sensit dolorem.
 
 
-[0019D] {#pl.208.0019d}
+[19D] {#pl.208.19d}
 Erat ipse Garsias tunc temporis simplex canonicus, et statim venit prandere cum caeteris fratribus ad refectorium. At ubi viderunt eum caeteri fratres hilariter comedentem et bibentem, quem in brevi moriturum credebant, et didicissent qualiter sanus effectus esset, glorificabant Deum, qui eis per servum suum Martinum dignatus est sua clementia providere.
 
 ### CAPITULUM XVIII Qualiter B. Martinus puerum quemdam in Sancti Isidori monasterio existentem a morbo squinantico liberavit.
@@ -187,49 +186,49 @@ Cum quidam nobilis puer, nomine Munnio, qui in ipso monasterio inter regulares n
 ### CAPITULUM XIX Qualiter B. Martinus comitissam aevotam suam partus doloribus morti propinquam a morte ipsa liberavit.
 
 
-[0020A] {#pl.208.0020a}
+[20A] {#pl.208.20a}
 CAPITULUM XIX Qualiter B. Martinus comitissam aevotam suam partus doloribus morti propinquam a morte ipsa liberavit.
 Quaedam mulier nobilissima Santia, quae sanctum virum devotissimo venerabatur affectu, dum esset praegnans, et appropinquante partu, doloribus nimis urgeretur, misit ad virum Dei supplicando, ut pro ea Domino preces fundere dignaretur. Ipse vero nuntiis benigne promisit annuere postulata. Sed cum nox supervenisset, et famuli ad lectum fere morientis dominae circumstetissent, ipsa coepit clamare, dicens: « Parate sedes, et recipite sanctum Dei Martinum. » Quod cum audissent omnes qui circumstabant, putabant eam loqui quasi esset posita extra sensum. Ipsa vero intelligens quod non videbant alii, quod sibi videre dabatur, dixit eis: « Egredimini omnes, et mecum remaneant solummodo mulieres. »
 
 
-[0020B] {#pl.208.0020b}
+[20B] {#pl.208.20b}
 Qui cum fuissent egressi, illa de lecto descendit, et quasi oratura procidens, filium masculum incolumem statim peperit, et ipsa reddita est sanitati. Quae postea asserebat, sanctum Dei ad se venisse Martinum, et cum de lecto descendens adoraret eum, ipse facto signo crucis super eam sanctus discessit, et illa statim peperit. Erat praedicta Santia uxor Froylae comitis, a quo hunc genuerat filium: quem baptizandum ducens ad virum Dei, Ramirus inter majores regni Legionensis fretus potentia militari. ( Phrasis manca. )
 
 ### CAPITULUM XX. Qualiter consilio et revelatione B. Martini Legionensis civitas se defendit a regibus Castellae et Aragonum, qui eam obsessam habebant.
 
 
-[0020C] {#pl.208.0020c}
+[20C] {#pl.208.20c}
 CAPITULUM XX. Qualiter consilio et revelatione B. Martini Legionensis civitas se defendit a regibus Castellae et Aragonum, qui eam obsessam habebant.
 Adefonsus rex Castellae cum manu magna exercituum habens in auxilium sui Petrum regem Aragonum, cepit quod obsederat castrum Judaeorum, quod fere per unum milliare distat ab urbe Legionensi. Post haec urbem Legionensem coepit cum suis exercitibus oppugnare. Cives autem ut viderunt tantorum potentiam regum, admodum timuerunt. Sed accedentes ad famulum Dei Martinum supplicabant certificari ab eo, si tantis exercitibus resistere possint. Qui respondens, dixit eis: « Constantes estote, ne formidetis; pro certo scientes, quoniam haec civitas ab his regibus non capietur, quoniam Dominus protegit eam precibus beati Isidori confessoris. Scitote etiam quoniam in brevi rex Castellae recipiet nuntium, quod rex Legionis cum exercitu magno invadit regnum ejus; et recedens ab obsidione istius urbis parabit obviam ei, sed nullus erit inter eos armorum conflictus. » Ut vir Dei praedixit, sic omnino accidit, et manifestatus est dare [clare?] in eo spiritus prophetae. Jam pluribus aliis praetermissis miraculis, quae omnipotens Deus per ipsum dignatus est operari, ad ejus sacratissimum obitum veniamus.
 
 ### CAPITULUM XXI. Qualiter B. Martinus longe ante praescivit sui obitus diem, eumdemque fratribus suis priori et canonicis Sancti Isidori, et aliis revelavit.
 
 
-[0020D] {#pl.208.0020d}
+[20D] {#pl.208.20d}
 CAPITULUM XXI. Qualiter B. Martinus longe ante praescivit sui obitus diem, eumdemque fratribus suis priori et canonicis Sancti Isidori, et aliis revelavit.
 Cum igitur his et aliis doctor Ecclesiae Christi Martinus presbyter floreret virtutibus et miraculis, sui obitus tempus vel diem pluribus ante diebus coepit quibusdam fratribus revelare, atque de sua dulcissima laetos praesentia fecit tristes, diem sui obitus praedicendo. Quidam clientulus ejus Pellagius, cum delatum fuisset ei quod pater suus discesserit, petiit licentiam a sancto viro ut iret ad suos, ordinaturus de rebus, quae sibi proveniebant de rebus patris. Vir autem Domini benedixit illi, dicens: « Vade, fili, cum Deo, et scito quia me de caetero non videbis. » Non plene advertit clientulus quae dixerat illi, et recessit ab eo. Alii vero qui astabant intelligentes, dolore tacti cordis, imminere mortis illius diem plangebant. Ab ipso tempore vir Dei, praetermisso studio lectionis, die ac nocte orationibus insistebat (Luc. II) , vigilabat, et orabat, ut cum veniret Dominus et pulsaret, in hora mortis inveniret eum vigilantem (Luc. XII) . Quibuscunque poterat modis, plus solito se ab humanis confabulationibus subtrahebat, et tota sollicitudine gestiebat mentis thalamum perornare, ut revertentem a nuptiis Dominum digne posset recipere. Quadam vero sexta feria, quam octava dies ejus felicissimi transitus secuta est, cum esset prior cum fratribus in capitulo, petiit Dei famulus omnes alios, si qui deerant, convocari, et tam affluenti exhortatione in capitulo verbum Dei proferebat, ut facunda et suavi praedicatione videretur jam consistere in consortio angelorum. Non videbantur esse verba hominis, quia revera Christus loquebatur in servo suo: quaedam inserebat verbis ipsius praedicationis, ex quibus omnes manifeste intelligebant, illum octavum diem primo venturam terminum sui transitus assignare.
 
 ### CAPITULUM XXII. Qualiter B. Martinus antequam de hoc saeculo migraret, tradidit priori suo claves, et omnia quae de ipsius licentia administrabat, et petiit ab eo benedici.
 
 
-[0021B] {#pl.208.0021b}
+[21B] {#pl.208.21b}
 CAPITULUM XXII. Qualiter B. Martinus antequam de hoc saeculo migraret, tradidit priori suo claves, et omnia quae de ipsius licentia administrabat, et petiit ab eo benedici.
 Post haec ecclesiae Sanctae Trinitatis quam in eodem claustro ipse fecerat fabricari, et cujusdam lapideae domus quae est in turre ipsius monasterii, in qua quorumdam magnatorum servabatur pecunia commendata, claves priori tradidit, ne quidquam suo nomine vel alterius pauper Christi moriens possideret. Deinde cum lacrymis supplicabat sibi ab omnibus indulgeri, si quid commiserat vel deliquerat, fratrum aliquem contristando. Petebat etiam flexis genibus, ut benediceretur a priore. Sed prior illi benedicere recusabat, eo quod volebat benedici ab eo, qui magis sanctitate appropinquare ad Dominum credebatur. Perseveranter vero institit servus Dei, et omnes illi cum lacrymis indulserunt, et benedici obtinuit a suo priore, id est praeposito. Tunc instanter rogante priore, et in virtute obedientiae praecipiente, illi et fratribus benedixit, dicens: « Benedicat vos Dominus ex Sion, et semper videatis quae bona sunt in Jerusalem (Psal. CXXVII) . » Et his dictis, rediit ad ecclesiam Sanctae Crucis, cunctis eum sequentibus plorando fratribus, qui de illius obitu nimium tristabantur. Omnes enim dolebant se in hujus miserae vitae peregrinatione solatium tanti Patris amittere; quia merito cunctorum fratrum cordis intima dolor vehemens constringebat.
 
 ### CAPITULUM XXIII. Qualiter B. Martinus certus de transitu suo ad gloriam, ad id se totis viribus praeparabat.
 
 
-[0021D] {#pl.208.0021d}
+[21D] {#pl.208.21d}
 CAPITULUM XXIII. Qualiter B. Martinus certus de transitu suo ad gloriam, ad id se totis viribus praeparabat.
 Quibus peractis, dum famulus Dei miserum humanae conditionis sustineret adventum, et beatissimum sui laboris bravium exspectaret, sequenti tertia feria febre correptus est, et destitutus paulatim corporis viribus, aegrotavit. Quotidie tamen, ut a primordio sui sacerdotii consueverat, celebrabat missam, et ante altare Sanctae crucis prostratus orationibus incumbebat. Accedebat etiam ad fenestram, unde beati confessoris Isidori aspiciebat altare, et suum exitum beati Isidori precibus committebat. Quis posset credere tam in brevi hominem moriturum, qui tanta spiritus fortitudine pervigebat? Erat enim hoc consolatio qualiscunque fratribus putantibus, quod Dominus misertus eis, longiorem illi concesserit vitam. Sed cum sequentis sextae feriae sol clauderetur, venit ad eum Petrus custos turrium regis, qui nunc canonicus ejusdem monasterii est, et virum Dei coram altare orantem invenit; erat enim familiaris ejus et exspectabat benedici ab eo. Ad quem conversus vir Dei benedixit illi, et dixit: « Vade, fili, ad custodiam turrium tibi commissam; et cum audieris hac nocte primo hujus monasterii campanas pulsari, dicens orationem Dominicam, pro me Dominum deprecare. » Qui flens, dixit ei: « Adest hora migrationis, Pater et domine? » Qui respondens, ait ei: « Revera, fili, adest, et hac nocte sum de corpore egressurus. » Quo discedente, reclinavit vir Dei in suo pauperculo lecto, quem de tantoris ( sic ) paleis et herbis, suadentibus fratribus, super lineis columnulis secundum patriae morem erexerat, et jussit convocari fratres, ut sibi extremae unctionis perficerent sacramentum.
 
 ### CAPITULUM XXIV. De pretioso fine et glorioso transitu B. Martini, et notabili doctrina quam nobis reliquit quoad sanctissimum viaticum sacramentum.
 
 
-[0022B] {#pl.208.0022b}
+[22B] {#pl.208.22b}
 CAPITULUM XXIV. De pretioso fine et glorioso transitu B. Martini, et notabili doctrina quam nobis reliquit quoad sanctissimum viaticum sacramentum.
 Concurrentes vero fratres audierunt adesse horam mortis, magis ut ejus sacratissimum viderent exitum, quam ut ei suis orationibus subvenirent, a quo sperabant suorum peccaminum veniam promereri, invenerunt eum in extremis fere jam laborantem. Sed cum ei sanctae unctionis ministerium peregissent, accepit crucem, et frequenter osculabatur eam, et super pectus suum ponebat. Muniebat etiam se dextera manu signo crucis, et sinistram contra partem alteram opponebat, qua videbat sibi malignum spiritum adversantem. Orabat tacite, et nihil respondebat, cum frequenter interrogaretur a fratribus. Et quia ipsa die celebraverat missam, visum est aliquibus fratrum, quod post unctionem non deberet sibi dari corporis Dominici sacramentum. Quod cum vidissent duo canonici, Petrus videlicet et Fernandus, quibus inerat scientia Scripturarum, cum lacrymis et singultu amarissimo dixerunt ei: « Pater sancte, relinque nobis veritatis exemplum. Per Christum ad quem vadis, te deprecamur, ne de corpore exeas, donec facto nobis ostendas, quid de sacramento altaris sit faciendum. » Tunc vir sanctus cunctis qui aderant audientibus, cum sono vocis ex intimo ducens suspirium, ad se reversus dixit fratribus: « Deferatur cito corpus Christi, quia non decet Christianum sine hoc sanctissimo viatico mori. » Interrogavit eum dictus Fernandus, si aliquid a sinistra parte vidisset. Respondens, dixit ei: « Inimicum vidi, sed confusus recessit. » Cum autem deferretur corpus Christi, descendens de lecto suppliciter adoravit, et cum summa devotione accepit. Deinde cunctis petentibus benedictionem, verbis quibus consueverat, benedixit eis, dicens: « Benedicat vos Dominus ex Sion, et videatis semper quae bona sunt in Jerusalem (Psal. CXXVII) . Commendo vos Deo, quia ego vado ad Deum qui vocat me. » Quibus dictis, spiritum Domino tradidit. Cum autem corpus ejus ex more ablueretur, ita splendidum et nitidum inventum est, ut jam futuram glorificationem praetendere videretur. Nihil deforme in pudendis apparebat membris, eo quod septennis pueri munditiam viderentur testari. Sequenti vero die cum insonuit per civitatem Dei famulum Martinum migrasse de corpore, repleta est civitas murmure, et unusquisque Patrem pium plangebat. Conveniunt populi, cereos accensos habentes in manibus, plus ad festivitatem Martini quam ad funera confluentes. Plorant alii, se ad praesens amittere; gaudent alii, se credentes novum patronum habere in coelis. In tanto bivio positi pium erat flere Martinum, et piissimum congaudere Martino.
 
 
-[208] {#pl.208.208}
+[208] {#pl.208.208.2}
 Sic codex pro inerat Suppl. acta. Electus est Manricus anno 1181, et obiit 14 Februarii 1205. Ob hujus altaris constructionem, et maxima qua erga crucem Martinus afficiebatur religione, Martinum Sanctae crucis eum vocat pervetus Necrologium. Tempus quo B. Martinus ad coenobium S. Isidori se transtulit, necesse est ut non praecesserit annum 1181, qui fuit electionis, sicuti diximus, Manrici episcopi; ac proinde plurimum erravit Fr. Josephus Manzano in Vita S. Isidori, cum annum designaverit 1168, et abbas Facundus superstes adhuc erat in altero contra chronologiam ejusdem auctoris, qui eum obiisse statuit praefato an. 1168. Sed postea patebit Facundum etiam vivere anno 1197 circa finem. Berengaria nupta jam erat Alphonso, si credimus Henrico Florez, tom I Reginar. catholicar., pag. 352, die 17 Decembris anni 1197. Hoc ergo anno vel paulo ante Martinus scribere coepit. En quomodo Facundus adhuc coenobio praeerat circa finem anni 1197, ut antea dixi. Ergo, ut dictum est, B. Martinus circa tempus Berengariae ad scribendum sese accinxit. Henricus Florez, tom. XXII Hispan. sacrae, pag, 111 inquit, hunc Petrum jam anno 1208 Compostellanam regere Ecclesiam, vitamque protendisse ad usque annum 1224. Si ergo vera est haec chronologia, uno ex his sexdecim annis caput istud scribebat Lucas.

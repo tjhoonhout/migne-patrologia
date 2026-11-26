@@ -1,17 +1,17 @@
 ---
-id: pl.162.8012
-sigla: pl.162.charter-of-the-abbey-of-grandmont
+id: pl.162.8012.la
+work: pl.162.8012
 title: "Charter of the Abbey of Grandmont"
-work: "Charter of the Abbey of Grandmont"
 creator: "Robertus de Arbrissello"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 162"
+authority-type: father
+edition: "PL 162"
 columns: "162–1078D"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/8012.xml)"
 status: current
-anchors: "sigla.reference — {#pl.162.colN}"
+anchors: "migne-column — {#pl.162.colN}"
 ---
 
 # Charter of the Abbey of Grandmont
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.162.colN}"
 **Author**: Robertus de Arbrissello  
 **Series**: PL 162  
 **Columns**: 162–1078D  
-
 [162] {#pl.162.162}
 Charta abbatiae Grandimontis
 CHARTA ABBATIAE GRANDIMONTIS(PAVILLON, Vie de Robert d' Arbrissel, preuves, p. 544, ex antiquo ms.)

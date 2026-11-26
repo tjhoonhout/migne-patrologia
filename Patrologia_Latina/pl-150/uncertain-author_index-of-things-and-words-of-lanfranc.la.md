@@ -1,17 +1,17 @@
 ---
-id: pl.150.1368
-sigla: pl.150.index-of-things-and-words-of-lanfranc
+id: pl.150.1368.la
+work: pl.150.1368
 title: "Index of things and words of Lanfranc"
-work: "Index of things and words of Lanfranc"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 150"
+authority-type: father
+edition: "PL 150"
 columns: "150"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1368.xml)"
 status: current
-anchors: "sigla.reference — {#pl.150.colN}"
+anchors: "migne-column — {#pl.150.colN}"
 ---
 
 # Index of things and words of Lanfranc
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.150.colN}"
 **Author**: Uncertain author  
 **Series**: PL 150  
 **Columns**: 150  
-
 [150] {#pl.150.150}
 Index rerum et verborum Lanfranci
 INDEX RERUM ET VERBORUM MEMORABILIUM QUAE IN OPERIBUS B. LANFRANCI CONTINENTUR. Revocatur lector ad numeros crassiores in textu positos.--Littera V, numerum praecedens Vitam B. Lanfranci significat, A vero Appendicem.
@@ -103,5 +102,5 @@ W Walchelinus Ventanus, seu Vintoniensis episcopus interest conciliis Anglicano,
 Y a monachis abstulerit, et suis usibus applicaverit, vituperatur, 356. Valiramnus Mellenti fundat prioratum S. Nicasii, a. 7. Advocatus Becci, a. 7. Walterius vicecomes, 350. Walterius Herefordensis episc. sedet in concilio Londoniensi, v. 13. Walterius abbas Becci, a. 10. Resignavit abbatiam Hugoni, a. 10. Walterius Vetulus, a. 53. Wentanae civitatis brevis descriptio, 334. Wentanus episcopus quem locum obtinet in conciliis, v. 13. Willelmus de Warenna, 318. Comes Sureiae, sive Suthregiae, 369. Fundator monasterii S. Pancratii, 369. Willelmus filius Osberni, 371. Condidit duo coenobia, unum apud Liram, alteram apud Cormelias, 371. Ejus concilio rex Guillelmus animatus Angliam comparavit, 371. Wimundus. V. Guimundus. Wulstanus Virecestrensis episcop. adest concilio Londoniensi, v. 13. Mittitur a B. Lanfranco ad consecrandum episcopum, v. 14. Insigni pietate praeditus, 353. Monachus exstitit, 353. Refugit totis viribus archiepiscopatum, 353. Dum destrui ecclesiam cerneret et novam construi deflet, 353. Quare, 353. Vult omnes salvos fieri, quomodo id intelligatur, 185. Ymerius de S. Ymerio abbas Becci, a. 13. Ymerii (S.) prioratus frustra impetratur a cardinale, a. 20. Yvo. V. Ivo.
 
 
-[150] {#pl.150.150}
+[150] {#pl.150.150.2}
 The following index applies only to the work of Lanfrancus found between columns 0101 and 0637.

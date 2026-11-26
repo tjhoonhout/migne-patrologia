@@ -1,17 +1,17 @@
 ---
-id: pl.194.3840
-sigla: pl.194.preliminary-observation
+id: pl.194.3840.la
+work: pl.194.3840
 title: "Preliminary observation"
-work: "Preliminary observation"
 creator: "Raimund Duellius"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 194"
+authority-type: father
+edition: "PL 194"
 columns: "194"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3840.xml)"
 status: current
-anchors: "sigla.reference — {#pl.194.colN}"
+anchors: "migne-column — {#pl.194.colN}"
 ---
 
 # Preliminary observation
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.194.colN}"
 **Author**: Raimund Duellius  
 **Series**: PL 194  
 **Columns**: 194  
-
 [194] {#pl.194.194}
 Observatio praevia
 OBSERVATIO PRAEVIA.
@@ -33,5 +32,5 @@ Scripsit contra Folmarum praepositum Trieffensteinium de ejusdem erroribus contr
 Nobis aetatem, statum, doctrinam, aliud itidem apologeticum scriptum hujusce viri probe perpendentibus, perinde atque certum est, Arnonem praepositum eumdem esse cum Arnone nostro, quem circa medium saeculum XII scripsisse 14 , canonicum regularem, doctum, pium, et in SS. litteris domi fuisse, nullus, quisquis praesens opusculum legerit, inficiabitur. Relinquimus ista libero cujusvis judicio, et ad praeclarum illud elogium accedimus, quod huic apologiae Arnonis, in opere suo propediem edendo, suspendit perillustris D. Gentilottus, vir, si quisquam, πολυμαθὴς: « est opusculum, inquit, non indignum, quod aliquando in lucem proferatur, praesertim eam ob causam, quod formulam vitae, consuetudines, ac ritus, quibus institutum ac disciplinae canonicorum regularium circa medium saeculum XII continebatur, copiose declarat. » Superest adhuc, quod lectorem volumus, nimirum, ut praesens Arnonis Scutum comparate ad illorum temporum statum ac mores legat: secus quisquis fecerit, innumeris se praejudiciis exponet. Sapienti pauca.
 
 
-[194] {#pl.194.194}
+[194] {#pl.194.194.2}
 Petr. Dam. in vit. S. Romualdi, c. 35. Aenhamense concil., c. 1. Chartae Gerund. apud Baluz. in Marc. Hisp., col. 1066. Vid. disquis. de Canon. Ord. p. 337. Binius tom. III concil. parte II. San Marth. Gall. Christ. t. I, p. 48. Lib. I diplomatum Belg. c. 36 et 43. Ita Urbanus II in diplom. 1093 ad canonicos S. Ivonis dato. Videatur praeterea chronic. Sigeberti A. D. 1078. Hund. in Altm. Vid. not. 1 ad Arnon, Pez in Thesauri N. dissert. Isagog. in t. II, p. 28. Vid. Hund. in Metr. parte III. Vid. de hoc scripto Bibliotheca PP. edit. Colon. tom. XIII, p. 344; item Miraeus in Auctar. n. 406. Vid. not. 15.

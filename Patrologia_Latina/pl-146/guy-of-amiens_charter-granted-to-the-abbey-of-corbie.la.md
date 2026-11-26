@@ -1,17 +1,17 @@
 ---
-id: pl.146.5371
-sigla: pl.146.charter-granted-to-the-abbey-of-corbie
+id: pl.146.5371.la
+work: pl.146.5371
 title: "Charter granted to the Abbey of Corbie"
-work: "Charter granted to the Abbey of Corbie"
 creator: "Guy of Amiens"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 146"
+authority-type: father
+edition: "PL 146"
 columns: "146–1510A"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5371.xml)"
 status: current
-anchors: "sigla.reference — {#pl.146.colN}"
+anchors: "migne-column — {#pl.146.colN}"
 ---
 
 # Charter granted to the Abbey of Corbie
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.146.colN}"
 **Author**: Guy of Amiens  
 **Series**: PL 146  
 **Columns**: 146–1510A  
-
 [146] {#pl.146.146}
 Charta concessa abbatiae Corbeiensi
 CHARTA GUIDONIS EPISCOPI AMBIANENSIS ABBATIAE CORBEIENSI CONCESSA. Anno 1066.( Actes de la prov. ecclés., etc., II, 78.)

@@ -1,17 +1,17 @@
 ---
-id: pl.040.1047
-sigla: pl.40.on-the-christian-life
+id: pl.040.1047.la
+work: pl.040.1047
 title: "On the Christian Life"
-work: "On the Christian Life"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 40"
+authority-type: father
+edition: "PL 40"
 columns: "40"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1047.xml)"
 status: current
-anchors: "sigla.reference — {#pl.40.colN}"
+anchors: "migne-column — {#pl.40.colN}"
 ---
 
 # On the Christian Life
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.40.colN}"
 **Author**: Uncertain author  
 **Series**: PL 40  
 **Columns**: 40  
-
 [40] {#pl.40.40}
 De vita Christiana
 DE VITA CHRISTIANA LIBER UNUS.
@@ -139,5 +138,5 @@ Haec tibi, soror dilectissima, quid christianum agere conveniat, prout potui, ex
 Qualis autem Christi vidua debeat esse, Apostolus dicit: Quae autem vere vidua est, sperat in Domino, et instat orationibus die ac nocte. Nec illud praeterire te volo, quod quando veras viduas Apostolus nominat, esse demonstrat et falsas, hoc est, actu, mente, conversatione, non corpore. Et alibi viduae verae et electae actum conversationemque describit idem apostolus dicens, Vidua eligatur quae fuerit in operibus bonis testimonium habens. Si filios educavit, quod subintelligitur, Deo; si hospitio recepit, si sanctorum pedes lavit, si tribulationem patientibus subministravit, si omne opus bonum subsecuta est (Ibid. 5, 10) . Hanc esse veram viduam judicavit, cujus talia sunt opera. Illa vero quomodo se Christi viduam dicit, quae nihil tale aliquando operata est? Sed sunt aliquae divites, nobiles et potentes, quibus forsitan videtur indignum, ut aut filios Deo, et non saeculo educent, aut hospitio recipiant advenam, aut sanctorum pedes laboriosos, lutulentos et horridos lavent, et delicatis et nitidis manibus tangant. 39 Sed nec dignae erunt tales in futuro tempore sanctorum esse consortes, quos ita in praesenti spreverunt; nec partem habere poterunt cum Christo, quem suscipere noluerunt, et cujus plantas suis contrectare manibus horruerunt: quia Christum spernit, quicumque ejus famulos spernit; sicut ipse dicit, Qui vos spernit, me spernit (Luc. X, 16) . Mariae, unde Christi pedes lavaret, lacrymae abundarunt: nostri autem temporis feminis unde peregrinorum pedes lavent ipsa deficit aqua. Tu ergo, sanctissima et prudentissima femina, ne velis imitari hujusmodi, quae cum audenter malefecerint, benefacere erubescunt; et confunduntur juste vivere, quae non sunt peccare confusae, et quae se morti ultro obtulerunt, nec invitatae revertuntur ad vitam: quae hominum magis risus subsannationes et fabulas quam Dei judicium pertimescunt, et quibus charius est miseris hominibus placere quam Christo. Sed esto talis, qualem te Dominus esse praecepit, qualem Apostolus jubet exhiberi et Christi vidua, esto sancta, humilis et quieta: misericordiae et justitiae opera indesinenter exerce. Et quisque te in opprobrium habeat, quisque subsannet et irrideat: tu tantum Deo placeas, et quae Christi sunt geras. Ante omnia incessabiliter Domini tui meditare mandata, orationibus et Psalmis instanter incumbe: ut si possibile est, nemo te aliquando nisi aut legentem inveniat, aut orantem. Et cum fueris talis, nostri memento, qui te tantum diligimus, ut quod praesentes praestare non possumus, conferamus absentes.
 
 
-[40] {#pl.40.40}
+[40] {#pl.40.40.2}
 Editi hic addunt, primus, quod abest, a Mss. et ab Holstenii editione. Editi, voluit. Ita Mss. At Holstenius, totum dedit quod potuit offerre. Editi alii, totum quod potuit offerrebat. Editi, sinit. Holsten., qui. Plerique Mss., punire. Plerique Mss., punire. Editi, opera; renuentibus Mss. Ms. Corbeiensis, promissa reddere. Holsten., morientium. Mss. Sorbon. et Remig., morientibus. Michael., peccantium. Corb., peccatoribus morientibus Mss., vivificare. Editi, quamvis seram, subito. Pro, spectavit. Er. Lugd. et Lov., sed dicet aliquis. [M.] Tres Mss., exspectant. Abest vox, Dei, a Mss. Deest in Mss. vox, humilitatis. Sic potiores Mss. At editi, statim. Abest a potioribus Mss., migrare: pro quo, in Sorbon., ire; apud Holsten., iter. Alias, manipulum; renuentibus Mss. Plerique Mss., quam novae incipiam exempla proferre: Diliges, etc. Er. Lugd. Ven. Lov.: Fauces plenae dulcedinis, et totus desiderabilis. [M.] Er. Lugd. Ven. Lov., tam turpia opera. [M.] Sic Mss. Alias, sacrificium laudis honorificavit me. Holsten., hic et infra, cap. 13, quem paravit pater vester diabolus et angeli ejus. Holsten. et Mss., erudiri. In iisdem, inquit. Mss. excepto Michael., mei. Ipsa Pelagii verba apud Hieron. sub finem dial. 3. Pro his, nempe a verbo, Talis, usque ad verbum, fundat, unica in Mss. vox est, iste; et apud Holsten., is. Er. Lugd. Ven. Lov., operibus. [M.] Sic Mss. At editi, statim in principio mundi. Mss. plerique, tam crebro interiret, nonne videretur, etc. Er. Lugd. Ven. Lov., sed dicet aliquis. [M.] Er. Lugd. Ven. Lov., sed dicet aliquis. [M.] Mss. nonnulli, ulterius noli. Er. Lugd. Ven. Lov., nisi qui justus fuerit, vitam (Lov. vita) non habebit. [M.] In plerisque Mss., bene. Vid. serm. 149, n. 1, in Append. tomi 5.

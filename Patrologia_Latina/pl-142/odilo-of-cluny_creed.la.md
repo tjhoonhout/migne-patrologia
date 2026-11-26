@@ -1,17 +1,17 @@
 ---
-id: pl.142.7153
-sigla: pl.142.creed
+id: pl.142.7153.la
+work: pl.142.7153
 title: "Creed"
-work: "Creed"
 creator: "Odilo of Cluny"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 142"
+authority-type: father
+edition: "PL 142"
 columns: "142"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7153.xml)"
 status: current
-anchors: "sigla.reference — {#pl.142.colN}"
+anchors: "migne-column — {#pl.142.colN}"
 ---
 
 # Creed
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.142.colN}"
 **Author**: Odilo of Cluny  
 **Series**: PL 142  
 **Columns**: 142  
-
 [142] {#pl.142.142}
 Credulitas
 SANCTI ODILONIS CREDULITAS.( Bibliotheca Cluniacensis, p. 369.)

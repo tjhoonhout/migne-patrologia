@@ -1,17 +1,17 @@
 ---
-id: pl.015.647
-sigla: pl.15.admonition-on-the-exposition-of-the-gospel-of-luke
+id: pl.015.647.la
+work: pl.015.647
 title: "Admonition on the Exposition of the Gospel of Luke"
-work: "Admonition on the Exposition of the Gospel of Luke"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 15"
+authority-type: father
+edition: "PL 15"
 columns: "15–1527"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/647.xml)"
 status: current
-anchors: "sigla.reference — {#pl.15.colN}"
+anchors: "migne-column — {#pl.15.colN}"
 ---
 
 # Admonition on the Exposition of the Gospel of Luke
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.15.colN}"
 **Author**: Uncertain author  
 **Series**: PL 15  
 **Columns**: 15–1527  
-
 [15] {#pl.15.15}
 Admonitio
 IN EXPOSITIONEM EVANGELII SECUNDUM LUCAM ADMONITIO.

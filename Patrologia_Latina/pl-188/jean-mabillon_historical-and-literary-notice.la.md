@@ -1,17 +1,17 @@
 ---
-id: pl.188.6573
-sigla: pl.188.historical-and-literary-notice
+id: pl.188.6573.la
+work: pl.188.6573
 title: "Historical and literary notice"
-work: "Historical and literary notice"
 creator: "Jean Mabillon"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 188"
+authority-type: father
+edition: "PL 188"
 columns: "188–1271"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6573.xml)"
 status: current
-anchors: "sigla.reference — {#pl.188.colN}"
+anchors: "migne-column — {#pl.188.colN}"
 ---
 
 # Historical and literary notice
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.188.colN}"
 **Author**: Jean Mabillon  
 **Series**: PL 188  
 **Columns**: 188–1271  
-
 [188] {#pl.188.188}
 Notitia historico-litteraria
 NOTITIA HISTORICO-LITTERARIA(MABILLON, Analect., nov. ed. p. 476.)

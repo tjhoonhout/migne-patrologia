@@ -1,17 +1,17 @@
 ---
-id: pl.118.6487
-sigla: pl.118.appendix
+id: pl.118.6487.la
+work: pl.118.6487
 title: "Appendix"
-work: "Appendix"
 creator: "Louis the Pious"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 118"
+authority-type: father
+edition: "PL 118"
 columns: "118–1036A"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6487.xml)"
 status: current
-anchors: "sigla.reference — {#pl.118.colN}"
+anchors: "migne-column — {#pl.118.colN}"
 ---
 
 # Appendix
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.118.colN}"
 **Author**: Louis the Pious  
 **Series**: PL 118  
 **Columns**: 118–1036A  
-
 [118] {#pl.118.118}
 Appendix
 LUDOVICI PII PRAECEPTUM De missione S. ANSCHARII ejusque ordinatione.

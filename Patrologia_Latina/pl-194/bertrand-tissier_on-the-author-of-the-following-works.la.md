@@ -1,17 +1,17 @@
 ---
-id: pl.194.8594
-sigla: pl.194.on-the-author-of-the-following-works
+id: pl.194.8594.la
+work: pl.194.8594
 title: "On the Author of the Following Works"
-work: "On the Author of the Following Works"
 creator: "Bertrand Tissier"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 194"
+authority-type: father
+edition: "PL 194"
 columns: "194"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/8594.xml)"
 status: current
-anchors: "sigla.reference — {#pl.194.colN}"
+anchors: "migne-column — {#pl.194.colN}"
 ---
 
 # On the Author of the Following Works
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.194.colN}"
 **Author**: Bertrand Tissier  
 **Series**: PL 194  
 **Columns**: 194  
-
 [194] {#pl.194.194}
 De auctore operum sequentium
 DE AUCTORE OPERUM SEQUENTIUM.(D. Bertrand Tissier Biblioth. Patr. Cisterc., Bonofonte 1664, fol., tom. VI, pag. 1.)

@@ -1,17 +1,17 @@
 ---
-id: pl.098.3489
-sigla: pl.98.diplomas-of-italy
+id: pl.098.3489.la
+work: pl.098.3489
 title: "Diplomas of Italy"
-work: "Diplomas of Italy"
 creator: "Charlemagne"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 98"
+authority-type: father
+edition: "PL 98"
 columns: "98"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3489.xml)"
 status: current
-anchors: "sigla.reference — {#pl.98.colN}"
+anchors: "migne-column — {#pl.98.colN}"
 ---
 
 # Diplomas of Italy
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.98.colN}"
 **Author**: Charlemagne  
 **Series**: PL 98  
 **Columns**: 98  
-
 [98] {#pl.98.98}
 Diplomata de Italia
 ADDENDA AD B. CAROLI MAGNI DIPLOMATA AUTHENTICA QUAE AD PARTES ITALIAE SPECTANT.
@@ -67,5 +66,5 @@ Data XII Kal. Januarii anno XII Christo propitio imperii nostri, et XLV regni in
 Actum Aquisgrani in palatio regio, in Dei nomine feliciter. Amen.
 
 
-[98] {#pl.98.98}
+[98] {#pl.98.98.2}
 In Chart. Comm. de Maniaco, ex lib. Thesauri S. Aquileiensis Ecclesiae. Correct. ex Diplom. edit. a Palladio, Hist. E. I. lib. II. Ex Archivo capituli Utinensis Ecclesiae. Inter chart. Comm. de Maniaco ex lib. Thesauri S. Aquilejen. Eccl. In his notis chronologicis error irrepsit. Ex annis imperii, regni Francici, et indictionis habemus annum quo datum fuit diploma, esse DCCCXII, quo cum tamen non concurrit annus XXXVII regni Italici, duobus annis deficientibus. Scribendum ergo esset, XXXIX in Italia. In fine quoque deest subscriptio scribae, seu notarii.

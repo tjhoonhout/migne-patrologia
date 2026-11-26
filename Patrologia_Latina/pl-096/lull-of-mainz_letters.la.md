@@ -1,25 +1,24 @@
 ---
-id: pl.096.6498
-sigla: pl.96.letters
+id: pl.096.6498.la
+work: pl.096.6498
 title: "Letters"
-work: "Letters"
 creator: "Lull of Mainz"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 96"
-columns: "96–0848B"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 96"
+columns: "96–848B"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6498.xml)"
 status: current
-anchors: "sigla.reference — {#pl.96.colN}"
+anchors: "migne-column — {#pl.96.colN}"
 ---
 
 # Letters
 
 **Author**: Lull of Mainz  
 **Series**: PL 96  
-**Columns**: 96–0848B  
-
+**Columns**: 96–848B  
 [96] {#pl.96.96}
 Epistolae
 SANCTI LULLI EPISTOLAE.
@@ -28,25 +27,25 @@ SANCTI LULLI EPISTOLAE.
 EPISTOLA PRIMA. LULLUS DALHUNO. ( Anno Domini 752.)
 
 
-[0819A] {#pl.96.0819a}
+[819A] {#pl.96.819a}
 Reverendissimo fratri Dalhuno, jam dudum magistro Lullus indignus diaconus, sine praerogativa meritorum diaconatus officio fungens, optabilem in Domino salutem.
 Almitatis tuae clementiam intimis precibus flagito, ut meae mediocritatis carinam fulcire digneris tuis almis oraminibus, quatenus tuarum orationum intercessionibus, seu pelta protectus, ad portum salutis pervenire merear, et piaculorum meorum in hoc terreno ergastulo veniam consequi, sicut jam praeterito anni circulo, per Denewaldum fratrem nostrum, litterarum mearum portitorem, deprecatus sum. Ergo vilium munusculorum transmissio schedulam istam comitatur non tam digna quam devota mente directa. Similiter obsecro ut mihi Aldhelmi episcopi aliqua opuscula seu prosarum, seu metrorum, aut rhythmicorum, dirigere digneris ad consolationem peregrinationis meae, et ob memoriam ipsius beati antistitis; et mihi per aliqua verba tuae affabilitatis, indica, quid de istis valeat precibus tua fraternitas perficere, quae inhianter audire satago. Bene valentem te et proficientem in prosperitate dierum, et intercedentem pro me exopto longis temporibus. Fama est fictilibus coenasse Agathoclea regem. Atque abacum Samio saepe onerasse luto. Fercula gemmatis cum poneret aurea vasis, Et misceret opes pauperiemque simul. Quaerenti causam respondit: Rex ego qui sum Sicaniae, figulo sum genitore satus. Fortunam reverenter habe, quicunque repente Dives ab exiguo progrediere loco.
 
 ### EPISTOLA II. INGALICE LULLO. ( Anno Domini 752.)
 
 
-[0819C] {#pl.96.0819c}
+[819C] {#pl.96.819c}
 EPISTOLA II. INGALICE LULLO. ( Anno Domini 752.)
 Claro atque charissimo Dei ministro Lullo Ingalice, indignus presbyter tuus, tamen per omnia devotus famulus in Domino optabilem salutem.
 
 
-[0820A] {#pl.96.0820a}
+[820A] {#pl.96.820a}
 Litterae namque prudentiae tuae et munera targitatis tuae ad me usque directa pervenerunt, quibus diligenter lectis et consideratis, post praemissam pacificam salutationem, si bene intellexi, insinuasti nobis erga vos diversas molestias et tribulationes, quae saepe solent in hoc mundo occupare servos Christi secundum Apostoli sententiam: Omnes, qui pie volunt vivere in Christo, persecutionem patiuntur; contraque omnia tentamenta, orationum nostrarum, qualiacunque sunt, adminicula humiliter postulasti; quod et omnis congregatio nostra pro vestra sospitate sedulo ad Dominum preces fundere studuit, et nunc, amantissime diacone, quia vicem rescribendo eruditionis tuae scriptis, propter parvitatem ingenioli mei, digne debitum persolvere non potui, tamen scio quia vera charitas omnia sustinet. Haec pauca verba rusticitatis meae cum minimis munusculis, id est, quatuor cultellos nostra consuetudine factos, et calamistrum argenteum, et mappam unam, per fidelem portitorem fratrem vestrum, imo nostrum Aldredum amabili praesentiae tuae tantum pro memoria charitatis transmittere curavi. Quaeso fraternitatem tuam ut eo animo a te haec suscipiantur, quo a me destinata noscuntur. Sed et intercessorem nostrum apud Deum, venerabilem Bonifacium praesulem, omnis caterva fratrum nostrorum cum abbaterio in Dei dilectione salutare desiderat.
 
 ### EPISTOLA III. LULLUS LEOBGITHAE. ( Circa annum Domini 752.)
 
 
-[0820C] {#pl.96.0820c}
+[820C] {#pl.96.820c}
 EPISTOLA III. LULLUS LEOBGITHAE. ( Circa annum Domini 752.)
 Sorori in Christo charissimae Leobgythae Lullus exiguus servus, auctoritate domini Bonifacii discipulorum, in Domino salutem.
 Non immemorem tuae sagacitatis industriam aestimo evangelicae sententiae qua dicitur: Beati pauperes spiritu, quoniam ipsorum est regnum coelorum. Illa paupertas patienter ferenda est, eodem evangelista testante, qui ait: In patientia vestra possidebitis animas vestras. Illud Davidici cum corde retinens, quia secundum multitudinem dolorum tuorum consolationes Dei laetificarunt animam tuam. Nec enim contemptui vel oblivioni tuam sinceram in Domino germanitatem deditam arbitreris, quamvis per interducias temporum corporali praesentia secernamur; neque in tuis necessitatibus fessum me esse ullo modo autumes, sed tantum diabolicae fraudis astutia praeoccupatum atque ministrorum ejus subdola insectatione fatigatum scias; et, juxta prophetae dictum: Taedet me vitae meae propter filios nequitiae. Quidquid autem necessitatibus tuis desit, per Gundwinum diaconum reversurum indicato, suggere illi ut in laboribus meis non lassescat, quia valde rarus est qui tribulationes meas mecum participare velit. Vale in Domino, intercedens pro me tanto enixius quanto graviore angustia deprimor.
@@ -54,7 +53,7 @@ Non immemorem tuae sagacitatis industriam aestimo evangelicae sententiae qua dic
 ### EPISTOLA IV. LULLUS GREGORIO. ( Anno Domini 752.)
 
 
-[0821B] {#pl.96.0821b}
+[821B] {#pl.96.821b}
 EPISTOLA IV. LULLUS GREGORIO. ( Anno Domini 752.)
 Clarae Christi Ecclesiae lampadi luciferae, meoque in doctrina divinae legis devotissimo adjutori, Gregorio duplici presbyteratus abbatisque honore, cum praecedente propriorum meritorum suffragio, decorato, Lullus, extremus orthodoxae matris, videlicet Ecclesiae, alumnus, immarcescibilis charitatis, in angulari lapide utriusque testamenti, salutiferam salutem.
 Fido gestante gerulo munera largitatis tuae ad me usque delata pervenerunt, sed et suavissimae benevolae charitatis tuae salutationes omne munus vincentes more solito pariter comitabantur, quibus auditis et perceptis, uberes Deo piissimo primitus egi gratias ut decuit; et deinde fraternitati tuae debitas reddidi grates, quia te in minore potestate fidelem sciebam, in majore citius fideliorem comprobavi. Comperto igitur prosperitatis tuae successu aeger animus utrumque egit: gaudebat de ascensione chari sodalis, sed contristabatur de divisione, quia hoc intolerabile apud homines videtur, dum is qui prae caeteris plus diligitur repente subtrahitur, quamvis pro certo sciam quod nulla terrarum spatia illos dividere possunt quos verus Christi amor indisrupto germanitatis vinculo nectit, teste Deo, ne videar adulando fallere, quia te, Pater, quantum mentis possibilitas attribuit, interni affectus amore diligo. Hoc autem subnixa prece humiliter obsecro, ut nunquam semel in Christo coeptam charitatem, desidia torporis, in nostro pectore frigescere sinamus, velut parvam scintillam tenuis ignis fulva cinerum favilla suffocatam, ne in derisum veniamus a praetereuntibus coeptum aedificium considerantibus turris. Dicit Scriptura: Qui perseveraverit usque in finem, salvus erit, nec quilibet artifex de coepto opere laudatur, sed de perfecto. Hoc autem meam mediocritatem quamlibet aetate juniorem, merito graduque minorem, scientia inferiorem, absque ullo dubitationis scrupulo et servasse, et servaturam esse scito. De tua vero vitae gravitate, mentisque stabilitate nihil dubito. Muniamus nos spirituali armatura juxta apostoli praeceptum: Orantes pro invicem ut salvemur, quia multum deprecatio justi assidua, Jacobo attestante, apud Deum valet; et eo diligentius huic insistamus, quo vehementius nos variis tentationum telis impugnari non ignoramus. Dextera scilicet fortior laevam infirmiorem adjuvare non cessat; et laeva dexterae, sicut ancilla dominae, deservire non desinet. Id est, meam instabilitatem bonae vitae tuae exemplis castigando, corrigendo, admonendo, quamvis absentem corpore, spiritu tamen praesentem, sicut tibi moris est, ad melioris vitae perfectionem deducere non desinas, et ego tibi humili devotione, quantum vires suppeditant, fidelem famulatum in omnibus praebebo. Exhortatoria mediocritatis meae verba, quamvis fatua et superflua videantur, obsecro ut non moleste a tuae charitatis collegio recipiantur, quae sola charitas exigebat scribere sine dictandi materia, quae omnia vincit, sicut scriptum est: Omnia vincit amor, et nos cedamus amori, ablata omni tumoris superbia. Haec sunt suasoria verba quae sine meo periculo dicere non possum, ut in hac temporali potestate et terrestri ditione, qua, auctore Deo, jam nunc uteris, dominicae sententiae semper memor sis sonantis: Regnum meum non est de hoc mundo; et illud apostoli: Nolite diligere mundum, neque ea quae in mundo sunt. Quibus verbis quid aliud innuitur, nisi aperte dixisse illum intelligamus: In illum nolite oculum mentis vestrae figere, quem quotidie ipsa ruina sua cernitis cadere, sed in illum tota mentis intentione aspicite, illumque totis viribus diligite, qui ante omnia saecula est, et per omnia saecula immutabilis manet, qui futuro et praeterito tempore caret, sed esse sibi semper essentialiter est. Quid est enim hujus mundi fugitiva felicitas, et caduca prosperitas, nisi vapor et fumus? Inter temporalem prosperitatem et aeternam felicitatem multum distare quis peritorum ignorat? Discamus igitur hac temporali potestate frui praeter aeternam felicitatem, et in cujus comparatione nobis omnia vilescant. Vestimenta pretiosa, caballos farre pastos, accipitres, falconesque cum curvis unguibus, latrantes canes, scurrarum bacchationes, cibi potusque exquisitae dulcedinis saporis, argenti aurique rutilantis pondera spernamus, ne sit mollis culcitrae pausatio, molliaque cervicalia a viris potius exhibeantur, quam a flammeis puellis. Ante omnia, incauta familiaritas extranearum feminarum abscindatur, quia saepe seducimur incauta securitate pejus quam aperta tentatione. Tumultuosam ministrorum multitudinem clandestina divinarum Scripturarum eloquia expellant, quia illa fovea omni custodia cavenda est, per quam plurimos miserabili ruina conspicimus corruisse. Nam saepe robustus miles infestissima telorum jaculatione eo fortius impugnatur, quo invictus videtur. Quamvis hoc inisse te negotium liquido noverim occasione lucrandarum animarum, et pro studio multiplicius serviendi Deo, tamen memento quia mollem manum durus capulus exasperat. Quapropter, chare collega, jam dudum, et nunc pie praeceptor, in omnibus operibus tuis memorare novissima tua, et in aeternum non peccabis. Festinatio autem ad te veniendi, propter multiplicem tribulationem, quam jugiter, Deo gratias, sustinemus, mihi undique denegata est. Hujus muneris magnitudinem noli intendere, sed devotam mentem dirigentis intuere. Antiquae familiaritatis fiducia freto libet mihi haec epistiuncula quamdam sententiam frequenter apud nos habitam, quando limpida dicta Dei communiter rimabamur, breviter tangere, nequaquam tamen ad tuae purae religionis personam pertinentem, cujus bene recordaris dum legitur, sed ad quemdam schismaticum nefandissimum pertinebat, qui semper jurare solebat nihil se terreni accepturum. Cum subito ex improviso, velut novum phantasma, episcopus apparuit, hoc jam maxima ex parte futurum esse formidabo. Longioris sermonis prolixitas legenti fastidium ne gignat (nam sapiens paucis utitur verbis, stultus autem multis fatigatur, sicut et ego), obsecro, istius epistolae rubiginem emendando absterge, meique erroris indulgentia detur. Deus tibi, quod ad salutem tuam pertineat, clementer inspirare dignetur; et cum grege tibi commisso incolumem Pastor pastorum te custodiat. Propria manu scripsi haec. Observa quae praecipiuntur et salvus eris.
@@ -62,31 +61,31 @@ Fido gestante gerulo munera largitatis tuae ad me usque delata pervenerunt, sed 
 ### EPISTOLA V. LULLUS DENEARDO ET ALIIS. ( Anno Domini 755.)
 
 
-[0823B] {#pl.96.0823b}
+[823B] {#pl.96.823b}
 EPISTOLA V. LULLUS DENEARDO ET ALIIS. ( Anno Domini 755.)
 
 
-[0823C] {#pl.96.0823c}
+[823C] {#pl.96.823c}
 Charissimis filiis Denehardo, Eanbertho, Winberto, Sigeherio, Sigewaldo, Lullus antistes in Domino salutem.
 Admonemus vos ut rogetis omnes ubique Deo servientes, tam servos Dei quam ancillas Christi in provincia Thuringorum, universamque plebem, ut in communi misericordiam Domini deprecentur, quatenus ab imminenti pluviarum flagello liberemur; id est, ut unam hebdomadam abstineant se ab omni carne, et ab omni potu in quo mel sit; secunda feria, quarta feria, et sexta feria jejunetis usque ad vesperum; et unusquisque servorum Dei et sanctimonialium quinquaginta psalmos cantet omni die in illa septimana, et illas missas, quae pro tempestatibus fieri soleant, celebrare vos, presbyteri, recordamini. Misimus vobis nomina domini Romani episcopi, pro quo unusquisque vestrum XXX missas cantet et illos psalmos, et jejunium juxta constitutionem nostram. Similiter pro duobus laicis nomine Megenfrido, et Rabano X missas unusquisque vestrum cantet. Valete in Domino semper.
 
 ### EPISTOLA VI. ALREDUS ET OSGIVA LULLO. ( Anno Domini 755.)
 
 
-[0823D] {#pl.96.0823d}
+[823D] {#pl.96.823d}
 EPISTOLA VI. ALREDUS ET OSGIVA LULLO. ( Anno Domini 755.)
 Alredus rex et Osgiva regina Lullo venerabili episcopo nobis perpetuali amicitia copulato in Christo salutem.
 Scripta beatitudinis tuae simul cum muneribus litteris assignatis debita gratulationis reverentia suscepimus, maximasque omnipotenti Deo egimus gratias, quod te in tam longa peregrinatione desudantem, et in Christi agonibus decertantem, optatae conservavit sospitati; et ideo revertentibus venerabilibus viris, gaudium nostrum, sacrorum apicum attestatione, signamus, ac petimus uti quotidianis orationibus episcopatus tuus studium ac votum suum circa salutem nostram dignetur impendere. Nos quoque simul cum nominibus nostrorum amicorum, et propinquorum, quae hic subscripta sunt, litterarum custodia facias contineri, orationibusque et missarum celebrationibus perpetuis Dei patrociniis commendemur. Eodemque modo de vobis, et de nominibus ad nos delatis, secundum vestram petitionem, facere curabimus, ut in cunctis monasteriis nostris ditionibus subjunctis perpetuis litterarum monumentis commendentur, et orationum subsidiis Deo quotidie praesententur. Illudque pietati nostrae satis placuisse cognosce, quod sanctimonia tua de Ecclesiarum aut populi perturbatione sollicita est, quae etiam ut fierent, Dei aliquo dispensationis consilio credimus esse provisa. Nostris quoque, dilectissime frater, legationibus ad dominum vestrum gloriosissimum regem Carl. obsecramus, consulendo subvenias, ut pax et amicitia, quae omnibus conveniunt, facias stabiliter inter nos confirmari.
 
 
-[0824B] {#pl.96.0824b}
+[824B] {#pl.96.824b}
 Divina majestas indefesso certamine pro Christi Ecclesia desudantem te conservare dignetur.
 Parva munuscula tuae dignitati admisimus, id est duodecim sagos, cum annulo aureo majori dono ad dotem.
 
 ### EPISTOLA VII. PIPPINUS LULLO. ( Anno Domini 755)
 
 
-[0824C] {#pl.96.0824c}
+[824C] {#pl.96.824c}
 EPISTOLA VII. PIPPINUS LULLO. ( Anno Domini 755)
 Pippinus gratia Dei rex Francorum vir illuster domino sancto Patri Lullo episcopo.
 Cognitum scimus sanctitati vestrae qualem pietatem et misericordiam Deus fecit praesenti anno in terra ista. Dedit tribulationem pro delictis nostris; post tribulationem autem magnam atque mirabilem consolationem, sive abundantiam fructus terrae, quem modo habemus. Est ob hoc, atque pro aliis causis nostris opus est nobis illi gratias agere, quia dignatus est servos suos consolari per ejus misericordiam. Sic nobis videtur ut, absque jejunio indicto, unusquisque episcopus in sua parochia litanias faciat, non cum jejunio, nisi tantum in laude Dei, qui talem nobis abundantiam dedit, et faciat unusquisque homo suas eleemosynas et pauperes pascat. Et sic praevidere faciatis, et ordinare de verbo nostro, ut unusquisque homo, aut vellet aut nollet, suam decimam donet. Valete in Christo.
@@ -94,24 +93,24 @@ Cognitum scimus sanctitati vestrae qualem pietatem et misericordiam Deus fecit p
 ### EPISTOLA VIII. MAGINGOZ LULLO. ( Anno Domini 755.)
 
 
-[0824D] {#pl.96.0824d}
+[824D] {#pl.96.824d}
 EPISTOLA VIII. MAGINGOZ LULLO. ( Anno Domini 755.)
 Sacerdoti Christi magnifico, reverentia pariter et amore non mediocriter amplectendo, Lullo episcopo Magingoz, servus servorum Dei, perennem in Domino salutem.
 
 
-[0825A] {#pl.96.0825a}
+[825A] {#pl.96.825a}
 Aperto Scripturarum divinarum testimonio declaratur veritatem esse Dominum Salvatorem, ac de ipso dictum esse per prophetam: Quaerite faciem ejus semper, quam ob rem solutionem quaestionis alicujus quae videlicet infirmitatis nostrae cognitioni facilis non est, a dignationis vestrae largitate id ipsum flagitantes multum desideramus accipere. Itaque constitutio matrimonii Christianorum in jungendo, vel separando, a Patribus tanta diversitate nobis videtur disponi, ut vix una et compar sententia ipsorum, nostrae pateat parvitati. Videntur namque concorditer Isidorus ac Hieronymus affirmare non debere adulteram teneri a viro, cui sociata, alteri se, more meretricis, adjungat, utpote quae unam carnem nefarie dividens, indignam se et alienam ab honore connubii divinitus instituti reddiderit, et hoc esse praeceptum et permissum a Salvatore, cum uxorem non dimittendam absque fornicationis causa praeciperet. Augustinus vero cum sententiam eamdem Salvatoris diuturna tractatione ventilasset, nihil planae elucidationis, certe nostrae omnino teneritudini captabile, profert; sed hoc in extremo dicebat, quia quomodo praeceptum hoc Salvatoris accipi debuisset, late operosissimam adhuc superesse quaestionem, commemorans vero mulierem ab accusatione Judaeorum a Domino liberatam dicit: Non male illi vir mulieri licet in adulterium lapsae conciliaretur. Beatus vero Leo papa feminam, capto ab hostibus marito, cogente solitudine, inculpabiliter alteri posse copulari cum desperaretur captus, et reverso forte priore, separatam a posteriore, principali restitui dicit; ubi notandum videtur quod statim destitutae conjugi nubendi licentiam tribuit. Apud Isidorum vero vel Hieronymum proditio foederis conjugalis matrimonium separat. Quid ergo supersit conjugi quem, vel quam, solitudo perurget, si et Isidori vel Hieronymi ac Leonis decretum juste creditur esse tenendum, nisi ut se matrimonio conjungat alterius, me fateor ignorare. Bonitatis igitur vestrae dignationem, per charitatem qua Christus Dominus semper ubique membra sua sibi copulare probatur obsecramus, ut ignorantiam nostram ac dubitationem, sic Domino possibilitatem largiente, illuminare dignemini, ut audire a remuneratore perpetuo mereamini: Euge, serve bone, etc.
 
 ### EPISTOLA IX. MAGINGOZ LULLO. ( Circa annum Domini 755.)
 
 
-[0825D] {#pl.96.0825d}
+[825D] {#pl.96.825d}
 EPISTOLA IX. MAGINGOZ LULLO. ( Circa annum Domini 755.)
 Domino in Christo summopere venerando Lullo episcopo Magingoz optabilem supplex in Domino sempiternae beatitudinis salutem.
 Scit plane sublimitatis vestrae prudentia quia contra discrimina maxima consiliorum adjutoriis et integris et ex omni parte solidatis modis omnibus opus est. Notum vero fieri venerandae charitatis vestrae dignationi desideramus quia exitum sororis nostrae extremum spiritum agentis, moeroribus ac timoribus undique depressi, praestolamur, mortem videlicet carnis illius, instinctu naturalis conditionis, velut propria delentes, et pro animae illius eventu incerto, et soli judici piissimo noto, et insuper familiae loci illius tenerrimae, et propemodum, sine ulla consilii firmitate, discissionem, vel (quod gravissimum est) animarum interitum pertimescentes. Quapropter magnitudinis vestrae pietati humili intentione supplicantes obsecramus per Christum Salvatorem resurrectionemque mortuorum, uti nobis supradictis cruciatibus afflictis quid post obitum illius sit pro stabilitate salutari monasterioli faciendum, prout, Domino juvante, colligere valeatis, litteris indicare per hunc nuntium non dedignemini. Sunt enim, sicut scitis, illic filiae fratris nostri velatae, in quas fortasse intentio ignorantium conversa est; sed nulla ex his adhuc vel aetate, vel sensus aliqua firmitate, ad suscipiendum tale pondus congrua poterit judicari. Et formidamus dispersionem inconsultam familiae, nisi celeriter ordo ac stabilitas per abbatissam collocetur. Nec tamen vel intra cellulam, vel intrinsecus nos posse reperire credimus per quam vel verbo ac specie tenus valeat cohaerere, praeter puellulas quas diximus, quibus maximum periculum suscipientibus, et nobis fortasse persuadentibus, formidamus. Quapropter iterata supplicatione per Christum Salvatorem obsecramus, ut nobis quod saluberrimum inter hujusmodi necessitates fieri credatis nobis revelare celeritate qua diximus nec dedignemini nec gravemini.
 
 
-[0826C] {#pl.96.0826c}
+[826C] {#pl.96.826c}
 Valere beatitudinem vestram, et in Christo magis ac magis pro nobis intercedentes proficere integris certisque nisibus cordis optamus, officio Lulloni episcopo.
 
 ### EPISTOLA X. LULLUS PAPAE. ( Circa annum Domini 755.)
@@ -121,27 +120,27 @@ Sancta, et regularia instituta canonica auctoritate confirmata tam episcoporum n
 ### EPISTOLA XI. LULLUS OSWITHAE. ( Circa annum Domini 755.)
 
 
-[0827C] {#pl.96.0827c}
+[827C] {#pl.96.827c}
 EPISTOLA XI. LULLUS OSWITHAE. ( Circa annum Domini 755.)
 Lullus exiguus atque humilis antistes Svithan ejusque subjectis.
 
 
-[0827D] {#pl.96.0827d}
+[827D] {#pl.96.827d}
 Apostolicum praeceptum est, Oswitha, ut gregem Domini sollicite servando pascamus, ne absque ovili repertus, luporum morsibus pereat. Hoc quidem te egisse, et acturam esse confidens, quae a sanctissimo viro Bonifacio martyre Christi, ejusque discipulis, regularis vitae disciplinam suscepisti, putabam juxta modulum intelligentiae tuae; sed (quod tristis ac moerens dicere cogor) longe aliter fecisse comprobaris, quae, neglectis animabus, pro quibus Christus mortuus est, de quarum vita redditura es rationem in die judicii ante tribunal Christi, dum sacro palliatas feminas N. et N. contra statuta canonum, et sanctae regulae disciplinam, sine licentia et consilio meo, ac injuriam Dei, ejusque matris beatae Mariae semper virginis, cujus famulatum exhibere debuerunt, in laqueum diaboli propter arrogantiam ac voluptatem laicorum explendam, ad perditionem animarum suarum, liberas ire permiseris in longinquam regionem, non recolens illud evangelicum: Si caecus caeco ducatum praebet, ambo in foveam cadunt. Et illud: Anima quae peccaverit, ipsa morietur. Sed ne forte hanc meam objurgationem parvi pendens contemnas, apostolico te sermone percutiam, quo ait: Peccantes coram omnibus argue, ut caeteri timorem habeant. Pro hujusmodi stultitia excommunicatam te esse scias cum omnibus tuis qui hunc negligentiae reatum consentiendo perpetraverunt, usque dum digna satisfactione hanc emendetis culpam. Illas autem vagas et inobedientes supradictas feminas, intra cellam vestram non recipiatis, sed foras monasterium excommunicatae ab Ecclesia Christi sedeant, poenitentiam agentes, dum venerint, in pane et aqua, et vos similiter abstinendo ab omni carne, et omni potu qui melle indulcoratur, scientes quod si spernitis istam increpationem, quod spernatis eum qui a Deo missus est peccatores salvos facere, id est Christum, qui dixit in Evangelio: Qui vos spernit me spernit, qui autem me spernit spernit eum qui me misit, id est, Deum Patrem omnipotentem. Optamus in Christo ad meliora vos converti.
 
 ### EPISTOLA XII. CUTHBERTUS LULLO. ( Circa annum Domini 756.)
 
 
-[0828B] {#pl.96.0828b}
+[828B] {#pl.96.828b}
 EPISTOLA XII. CUTHBERTUS LULLO. ( Circa annum Domini 756.)
 
 
-[0828C] {#pl.96.0828c}
+[828C] {#pl.96.828c}
 Reverendissimo fratri et in amore Christi charissimo Lullo coepiscopo, simulque cooperatoribus tuis episcopis et sacerdotibus Dei, quorum nomina in libro vitae scripta teneantur, Cuthbertus, servus servorum Dei, cum aliis consacerdotibus Christi et presbyteris seu abbatibus, aeternae prosperitatis ac pacis in Domino salutem.
 Profitemur igitur, charissimi, sincerissima intentione coram Deo et electis angelis ejus, quia quandocunque vestram dilectionem pacis ac prosperitatis proventum et sanctae religionis in Christo profectum, sacraeque exhortationis fructum de aliorum conversatione abundantius habere, rumigerulis referentibus, audimus, quod inde satis gaudentes et pro vobis obnixius orantes laeti gratias agimus largitori bonorum omnium Deo. Quando igitur aliqua religioni vestrae injuria facta, aut aliquod irrogatum narratur damnum, moeror et tristitia nos cruciat, quia nimirum sicut gaudio vestro in Christo congaudemus, ita et adversitate pro Christo contristati compatimur. Non enim aliquando in memoria nostra oblitterari possunt diversi atque indefessi tribulationum angores quos, ut viscera nostra, vos ipsi cum Deo dilecto Patre nostro beatae memoriae Bonifacio martyre, inter persecutores paganos et haereticos, atque schismaticos seductores, in tam periculosa ac ferocitate plena peregrinatione, pro amore aeternae patriae, longo tempore, sustinebatis; et quia illo, scilicet per agonem martyrii, cum suis plurimis domesticis, ad aeternam coelestis patriae quietem gloriose feliciterque migrante, vos, qui superstites talium estis, forsitan eo periculosius ac difficilius inter diversa tentamenta conversamini, quo tanto Patre, et doctore ad praesens vos orbatos esse constat. Et quamvis hinc quaedam moestitiae amaritudo nostra discruciat valide praecordia, tamen hujusce doloris gemitum quaedam saepius ad memoriam rediens nimiae ac novae exsultationis hilaritas jucundat ac mitigat, dum frequentius recolentes, admirabili vel potius ineffabili Dei pietati tripudiantes gratias agimus, quod tam praeclarum, speculatorem coelestis bibliothecae, tamque egregium Christi militem, cum multis bene educatis et optime instructis discipulis, gens Anglorum advena, Britannia, meruit, palam omnibus, ad spirituales agones, et ad multarum, per Dei omnipotentis gratiam, salutem animarum, de sese procul laudabiliter emittere, ut longe lateque ferocissimas nationes per devia diutius errantes, de lata ac spatiosa voragine perditionis perpetuae ad splendifluas semitas supernae patriae, per sacrae exhortationis incitamenta, et per exempla pietatis ac bonitatis, ipse ductor et signifer antecedendo, et adversa quaeque, opitulante Deo, fortiter expugnando, feliciter perduceret, quod ita actutum veraciter fieri, etiam rerum effectus gloriosius quam dicta demonstrant; et in illis quoque locis, quos ante eum nullus aliquando, evangelizandi causa, doctor adire tentabat. Unde igitur post incomparabile toto orbe apostolicae electionis et numeri mysterium, aliorumque tunc temporis evangelizantium discipulorum Christi ministerium, hunc inter egregios et optimos orthodoxae fidei doctores et amabiliter habemus et laudabiliter veneramur. Unde in generali synodo nostra, ubi et de caeteris omnibus quae vestrae modo sanctitati paucis depromimus, plenius inter nos conferebamus, ejus diem natalitii, illiusque cohortis cum eo martyrizantis, insinuantes, statuimus annua frequentatione solemniter celebrare, utpote quem specialiter nobis cum beato Gregorio et Augustino et patronum quaerimus et habere indubitanter credimus coram Christo Domino, quem in vita sua semper amavit, et in morte, ut ipsius meruit gratia, magnifice clarificavit. Praeterea quippe, ut praediximus, vestrae sollicitae speculationis curam, et quasi taedio absentati patrisfamilias, ut ita dicam, quodammodo confectam, necnon et generalitatem subjectorum vobis servorum Dei, paternis affatibus fraternisque solatiis, relevare et consolari, ubicunque et in quocunque negotio praevalemus, fatemur nos semper esse paratos. Unde in primis ad confirmationem dilectionis quam erga vos habent penetralia cordis nostri, sermone affectuque apostoli utamur, et cum apostolo simul dicamus: Gratia vobis et pax. Gratias agimus Deo semper pro omnibus vobis, memoriam facientes in orationibus nostris sine intermissione, memores operis fidei vestrae, et laboris, et charitatis, et sustinentiae spei Domini nostri Jesu Christi, ante Deum et Patrem nostrum. Quod enim jam olim, vivente venerandae memoriae Bonifacio, per scripta nonnulla, et per fideles internuntios, aeque conditum esse constat, idipsum semper revocare ad invicem satis necessarium ducimus, hoc est, ut mutuae pro nobis nostrisque et hic viventibus et hinc obedientibus interpellationes, orationes, missarumque remedia, ad viventem Deum et judicem omnium suppliciter agantur, juxta apostolica monita: Orate, inquit, pro invicem, ut salvemini, et reliqua. Hoc enim modo nobis divinam clementiam complacare dignoscimur, offerentes ei orationum pura libamina. Sic nobis eamdem prosperantem inveniemus in adversis. Etenim ubi Domini, juxta ipsius promissa, praesto est adjutorium, cuncta fugatur malignorum adversitas. Ipse enim dixit: Si duo ex vobis consenserint super terram de omni re quamcunque petierint, fiet illis a Patre meo, qui in coelis est. Hoc enim sagaci solertia studiosius ideo agendum esse judicamus, quia, juxta apostolica praesagia, instant nunc tempora periculosa, et reliqua, quae ipse in eadem prosequitur Epistola. Et quia non est opus scribere vobis de exterioribus calamitatum incursibus, quas frequenter, ut reor, passi estis, id est, persecutionibus, rapinis, odiis, et scandalis, et his similibus. Caeterum, ecce quamplurimis in locis Christianae religionis valide status vacillat, dum pene undique exterius interiusve rerum ecclesiasticarum perturbatur ordo, novellarumque conversationum pravae ubique pene succrescunt sectae; nec mirum, dum, post videlicet positis antiquorum Patrum decretis, ac legibus ecclesiasticis relictis, multi juxta proprias adinventiones, prava et plurimorum nociva saluti sentiunt, affirmant, atque agunt, ut scilicet transacto anno a quodam magnae auctoritatis viro dictum et gestum esse constat. Ad haec autem nos, ut timeo, pusillanimes, et minus zelo justitiae accensi, quid aliud in primis agere debemus, quam ut indesinenter suffragia sanctorum postulemus apostolorum, martyrumque Christi, ac venerabilium antistitum Ecclesiarum Dei, ut in hoc, quod vocati et constituti sumus, continuis excubiis, Christi gratia nos faciat perseverare, et ut non simus reprobi, sed magis accepti, non desides, sed solertes, non dispergentes, sed congregantes quoscunque valeamus ad unanimitatem Christianae religionis, et unitatem ecclesiasticae conversationis, quatenus ministerium nostrae dispensationis et laboris solertia ad laudem et gloriam Dei omnipotentis proficiat, ut cum bene servientibus ac placentibus Deo quandoque mereamur audire: Beatus servus quem, cum venerit Dominus, invenerit vigilantem! Amen dico vobis quod super omnia bona sua constituet eum; et ad haec, frequentius ad memoriam, exempli causa, revocemus recordandae memoriae egregius magister et martyr beatus Bonifacius quomodo vel quanta solertia laborarit in doctrina Christi, quanta pericula atque difficultates pro amore Christi et animarum lucro, etiam usque ad ipsam mortem, libenter tolerarit. Et quia Omnipotentis modo familiaris factus est, prudentia vestra solerter attendat, si ejus vos oporteat sacris admonitionibus consentire, et pietatis illius exempla pro viribus sequi. Ille enim quantum illius domesticus factus est quem amavit ante omnia, tantum majora apud eum poterit obtinere. Unde quippe si aliqui subjectorum illius, quibus eum quondam divina dispensatio magisterii loco profecit, ab ejus documentis spiritualibus dissentiunt, vel prava conversatione recedunt, qui defensor illorum in aeterno judicio esse potuit, sit potius accusator, et rationes ab eis cum ipso judice districtius requirit. At vero, e diverso, quicunque illius sacrae institutionis ac doctrinae normulam rite consequuntur, pro certo se sciant, et ipsius Romanae atque apostolicae Ecclesiae, a qua legatus eis et doctor directus est, ac deinde, pariter cum ea, omnium nostrum habere et viventes et morientes in oratione et missarum celebratione, ut supra diximus, perpetuam communionem, si tamen usque ad finem firmam vobis dehinc doctoribus et rectoribus suae salutis, humiliter atque amabiliter, pro Deo et aeterna mercede, non dedignantur obedire, non deficientes aliquando, ut indevoti vel subdoli, sed semper ut bonae indolis discipuli proficientes, et fideliter adhaerentes suae militiae in Christo magistris, ad palmam supernae vocationis Dei et gloriam regni coelestis. Haec salutatoria vestrae sanctitati scripsimus verba, non quasi ignaris aut indigentibus nostrae rusticitatis normula, sed charitatis atque communitionis [communionis] mutuae gratia, contestantes et obsecrantes per omnipotentem Deum et Filium ejus Jesum Christum, et adventum ipsius, et regnum ejus, ut vos, o charissimi, cuncti generaliter cum subjectis vobis in Christo per omnia sitis semper ad invicem fideles adjutores, et unanimes cooperatores, contra omnes orthodoxae fidei inimicos atque haereticos et schismaticos, ac nequissimae conversationis homines. Per hoc enim eritis bonis hominibus amabiles seu laudabiles, et Deo omnipotenti acceptabiles atque chari; et ita, cum ipso praefato beato Patre, et praedecessore vestro, felicem in futuro vocem a judice cunctorum Christo singuli mereatis audire: Euge, inquiet, serve bone et fidelis, quia super pauca fuisti fidelis, supra multa te constituam; intra in gaudium Domini tui. Amen.
 
 
-[0831D] {#pl.96.0831d}
+[831D] {#pl.96.831d}
 Omnipotens Deus vos omnes diu incolumes in suo sancto amore et timore custodire dignetur.
 Dilectiss. FF. ac filiis, Cuthberchtus archiepiscop., Lullo coepisc.
 
@@ -150,11 +149,11 @@ EPISTOLA XIII. CYNEHARDUS LULLO. ( Anno Domini 756.)
 Domino dignissimo, venerando, et merito insigni ac praestantissimo, longe lateque pro Christianae religionis praedicanda doctrina diffamato, et pro conversatione vitae probatissimae celeberrimo, nobis quoque non immerito, ob cognationis nostrae semper memorandae necessitudinem, charissimo, Lullae episcopo, Cineheardus indignus, ut vereor, episcopus Wentanae civitatis, ex intima visceralium medullarum affectione, aeternaliter in Christo salutem.
 
 
-[0832A] {#pl.96.0832a}
+[832A] {#pl.96.832a}
 Perlectis litterarum a tua sanctitate directarum dulcissimis ac nimium placabilibus periodis, in quibus amicabiliter nostram parvitatem comperimus salutatam admonitamque, ut eamdem unitatis observantiam custodiret, quam antecessores nostri fideliter fine tenus observarunt, Dominus Bonifacius archiepiscopus, Christique confessor beatificandus, et Daniel doctissimus Dei plebis famulus, simul et successor ejus Hunfrithus episcoporum mitissimus, etc., quae te melius recoluisse credimus, in caraxatis commendata, mentis diligentissima indagine didicisse curavimus, et gratiarum actiones condignas in quantum sufficimus persolvendo gerimus, quod nostri memoriam, interpositis tantarum spatiis terrarum, marisque magni interluente latitudine, facere dignemini. Et hoc profitemur, quod omnia quae, tua sanctitate suggerente, mandata sunt, studiosissime, Domino favente, complere satagimus, non tantum in spirituali orationum solatio exhibendo, et missarum solemnitate celebranda pro vobis, et pro illis qui in vestris regionibus in Christi consessione obeunt, sed etiam si qua saecularis substantiae solatia vestris usibus profutura in his regionibus adipisci poterimus, vestrae participationi parata erunt. Et hoc petimus, si qua apud vos solamina nobis necessaria, vel ignota, spiritualis quidem scientiae, sive in libris antiquis, qui a nobis non habentur, sive in aliis ecclesiasticis administrationibus, ut nobis libenter participare non negetis. Necnon et si quos saecularis scientiae libros nobis ignotos adepturi sitis, ut sunt de medicinalibus, quorum copia est aliqua apud nos, sed tamen segmenta ultra marina, quae in eis scripta comperimus, ignota nobis sunt et difficilia ad adipiscendum; vel si qua in aliis quibuslibet negotiis, vel speciebus nobis necessariis providetis, communicare dignemini, ut fecistis villosam mittendo. Nomina quoque presbyterorum vestrorum diaconorumque, ac monachorum, vel monacharum, sive caeterorum, quae misistis, per monasteria et per ecclesias nostrae dioecesis direximus ad celebranda pro eis missarum solemnia, et orationum suffragia. Id ipsum facere vestram sanctitatem suppliciter exoramus pro eis, quorum nomina vobis habemus dirigenda, et nominatim cum personis suis scribenda, eorum scilicet qui mihi proprie atque huic Ecclesiae, cui servio, amicissimi, vel subditi fiebant, vel praelati. De nostro quoque vili vestitu parva haec xeniola direximus tuo cultui, quanquam indigna, tamen petimus, accommoda, hoc est, tunica lanea, aliaque linea, sicut mos est apud nos habendi, caligas et peripsemata, orarium, et coculam, et gunnam brevem nostro more consutam, ad indicium plenissimae dilectionis nostrae. Quae te suscipere pro tua humilitate obnixe precamur, habereque ad memoriam mei nominis, saltem aliquod spatium temporis. Caeterum si qua sunt tuae sanctitati insinuanda, portitor hujus epistiunculae viva voce valet enarrare.
 
 
-[0833A] {#pl.96.0833a}
+[833A] {#pl.96.833a}
 Opto te, o charissime frater, orantem pro me orante pro te, in Domino bene valere, felicemque aevo longiore victurum, ad coronam coelestis gloriae postea perventurum, Domine insignis, et Pater praestantissime. Amen.
 
 ### EPISTOLA XIV. EARDULFUS LULLO. ( Circa annum Domini 756.)
@@ -162,15 +161,15 @@ EPISTOLA XIV. EARDULFUS LULLO. ( Circa annum Domini 756.)
 Reverendissimo nobisque omnium episcoporum charissimo Lullo coepiscopo Aeardulfus Hrofensis ecclesiae antistes, cum sanctae ecclesiae filio Aeardvulfo rege Cantiae, sinceram in Christi nomine salutem.
 
 
-[0833B] {#pl.96.0833b}
+[833B] {#pl.96.833b}
 Veracium igitur sociorum inter alia amicabilis memorialisque mos esse dignoscitur, cum sese, ob interjacentium terrarum spatia, seu provinciarum exterarum regiones, praesentialiter nequeunt invisere ac salutare, certe per suos fideles nuntios, sive etiam per litteras ad invicem salutationis dirigere verba, et de rebus dignis atque utilibus tractare, ne mens, scilicet, sollicita quid de statu amici divina dispensatione et judicio agatur, vel taedio diutius afficiatur, vel anxia rerum incertitudine quotidie gemat. Quocirca in primis diligentius salutantes, per hunc gerulum, visitantes eminentiam vestram, desiderium quippe habentes audire et nosse eamdem gloriosissimum prosperumque per omnia profectum habere, hoc modis omnibus optantes, ut nos ipsos nostrosque charissimos vestrae beatitudini subnixis commendemus precibus, ut in vestris sacris ac Deo placitis orationibus, et suffragio vestrae paternae pietatis undique, auxiliante Deo, muniti, atque muro protectionis vestrae circumdati, contra omnes infestationes inimici in hac vita, quae tota tentatio est, defensi, et ad illam quae morte vacans et fine carens, vestris almis intercessionibus, pervenire mereamur. Misimus vobis parva xenia, id est reptem ruptilem unam, deprecantes obnixe ut amorem mittentis magis quam censum perpendatis, ob spem meliorum, quod celerius fit orantibus vobis, si Dominus vitam et vires concesserit. Memores enim sumus verborum omnium quae ex abundantia cordis vestri prolata nostris auribus sonuerunt adimplenda, quae quantum ames amantes te ex omni parte declarabant. Quid enim aliud nobis agendum est, nisi ut charitatem quoad, Deo disponente et finem cunctorum considerante, omnes advixerimus, fideliter ad invicem custodiamus. Praeterea nihilominus et deinceps dum aliquis e nobis alterius vitae vias, ut opto, felices prior ingrediatur, en superveniens sine mora, missis et eleemosynis, itiner illius hinc et inde quantum valeat tueri ac prosperum facere saepius reminiscat ac studeat, obsecrantes obnixe, ut per hunc fratrem nostrum fidelissimum presbyterum, nomine Laearoredum, scripta pietatis tuae ad nos dirigere digneris, quatenus per haec earum quae tibi placita sunt rerum cognitio clarescat, quia habetis sine dubio in eodem praefato presbytero veridicum fidelemque inter nos legatarium; et ideo per illum valebis quaecunque, vivae vocis attestatione, nobis patefacere. Praecedentium quoque nomina propinquorum nostrorum, id est, Irmigi, Noththry, atque Dulichae, omnes Deo dicatae virgines, tibi direximus, postulantes ut in oblationibus missarum et orationum suffragiis habeatis, quia similia nobis ad invicem beneficii rependere parati sumus.
 
 
-[0834A] {#pl.96.0834a}
+[834A] {#pl.96.834a}
 Deus te incolumem custodiat, et in ejus ministerio pollentem longa per temporum spatia custodire dignetur.
 
 
-[0834B] {#pl.96.0834b}
+[834B] {#pl.96.834b}
 Aeardulfus episc. Lullo coepisc.
 
 ### EPISTOLA XV. MILREDUS LULLO. ( Circa annum Domini 756.)
@@ -179,7 +178,7 @@ Domino amantissimo et in Christo charissimo Lullae episcopo Milret servus Deo se
 Postquam a tua praesentia et a conspectu corporali sanctissimi praesulis et beatissimi patris Bonifacii, nolens, volens, tristis abscedebam, et per varios casus, et multa discrimina rerum, vestris almis orationibus, ad terram nostrae pervenimus nativitatis. Ibi nec dum integro expleto anni circuli curriculo, nuntium ad nos perlatum est triste, beatissimum Patrem de ergastulo carnis ad superna migrasse; si tamen id triste dicere fas est, cum talem ad coeli patronum meruimus praemittere regna, cujus nos sacris intercessionibus, Deo auxiliante, ubique esse suffultos certa credulitate confidimus. Et quamvis praesentis vitae amissum solatium multis et amaris luximus lacrymis, tamen ille qui, suo sanguine fuso, Christo consecratus est martyr, decus et columen omnium quos praesens protulit patria, suo beatissimo agone, optimo labore consummato, gloriosissimo fine peracto, nostra valde moesta majore laetitia mitigat et demulcet pectora. Nos nostram dolemus vicem in valle lacrymarum, et in hac vita, quae tota tentationum plena est, manentes; ille, peregrino labore magno cum sudore expleto, ad gloriosissimam Christi martyr pervenit mortem, et pro nostris, ut credo, excessibus, si Domini sinit pietas, fidelis intercessor in coelesti Jerusalem, cum Christo, beatissima sorte, sanctis conjunctus civibus, superna laetus consistit in arce. Haec de amantissimo Patre, cujus venerabilem vitam et gloriosum finem, ut mihi in notitiam venire facias, totis viribus exopto. Aliud ex sodali collegio dicere menti occurrit, tuamque dulcissimam charitatem intimis obsecro praecordiis, et tanquam tuis pedibus praesentialiter prostratus humiliter imploro, ut fraternam dilectionem, quam inter nos communis Pater beatae recordationis et sanctae memoriae Bonifacius, Christi annuente charitate, sacris conciliavit verbis, almis univit oraculis, non transitoria, sed fixa recordatione tua recondas in corde, quia mihi et tibi valde profuturum, omni ambiguitate postposita, scio, si tam egregii doctoris praecepta implere conamur, meque omnium fratrum tuorum minimum in meritis, fraterna charitate instruere, sacris munire praeceptis, almis orationibus fulcire, o amantissime praesul, non pigeat, unde fateor et fida promissione spondeo, vestris sincerissimis jussionibus, juxta qualitatem virium, in omnibus libenter me esse secuturum, et firma dilectione fidam amicitiam, quandiu spiritus hos regit artus, vitalisque status his moribundis inhabitat membris, tecum servare intima charitate, Deo teste, profiteor, et totis viribus medullitus admodum exopto, ut fiat, Christo tribuente, quod scriptum est: Erant illis omnia communia. Sed haec omnia, quae breviter a nobis dicta sunt, si Deus omnipotens prosperum concedit iter, per gerulos istarum litterarum plenius et verbaliter tibi indicare curavi. Misimus praeterea parva munuscula, quae optamus, ut ea dilectione accipiatis, qua a nobis, Deo teste, destinata sunt.
 
 
-[0835B] {#pl.96.0835b}
+[835B] {#pl.96.835b}
 Vestram dilectionem pro nostris excessibus intercedentem Christus tueri dignetur.
 Librum Pyrpyri metri ideo non misi, quia Guthbertus episc. adhuc reddere distulit. Immanuel. Epistola Milredi episc. offerenda Lullae episc.
 
@@ -187,14 +186,14 @@ Librum Pyrpyri metri ideo non misi, quia Guthbertus episc. adhuc reddere distuli
 EPISTOLA XVI. TRECEA LULLO. ( Circa annum Domini 756.)
 
 
-[0835C] {#pl.96.0835c}
+[835C] {#pl.96.835c}
 Domino in Domino venerabiliter diligendo et delectabiliter honorando Lullo, episcopatus infula fungenti, Trecea supplex vernaculus in Christo perennem salutem.
 Tempore nuper transacto, vestrae almitatis litteraturam usque ad nostrae mediocritatis praesentiam fido gestante gerulo delatam, exsultantibus pectorum praecordiis, et laetis oculorum orbibus contemplantes satis libenter suscipimus, et maxime in vestra sancta promissione, quam ordo apicum vestrorum innotuit, ut vestris assiduis ac sacris orationibus nostram fragilitatem defendere vellet; ita et nostra imperfecta mediocritas undique pene in omnibus bonis vestram beatitudinem orationibus intimis, Deo ubique auxiliante, deprecando poscere Deum prompta est, necnon et dilectionem fraternitatis erga vestram clementiam observare, secundum vires, velle demonstramus, Domino nostro Jesu Christo docente ac dicente: Hoc est praeceptum meum, ut diligatis invicem. Et item: In hoc cognoscent omnes quia mei estis discipuli, si dilectionem habueritis ad invicem, etc. Item de eadem beatus Petrus primus et princeps apostolorum sententiam promulgavit, dicens: Estote itaque prudentes, et vigilate in orationibus, ante omnia mutuam in vobismetipsis charitatem continuam habentes, quia charitas cooperit multitudinem peccatorum, etc. Nostra ergo, ni fallor, parvitas non utcunque vestris est roborata oppido patrociniis. Idcirco audaciter rogare praesumimus vestram beatam ac vere benedictam almitatem, ut nostram, viventes in hac lacrymarum valle, tum etiam in gloriosissima praescientia Dei in Christo pausantes, assiduis ac sacris orationibus vestrarum studiis Domino Deo commendare dignemini. Ego quoque minimus Ecclesiae servus supplici per Dominum deprecatione rogito, ut me cum mea familia, Domino Deo cuncta dispensante ac rite regente, inter caeteros fideles vestros amicos in commune benigne suscipiatis, qui proprio dicor nomine Aldbertus, diaconatus officio fungens, licet indignus, ut, sancti gradus ministerium olim acceptum vestris saluberrimis intercessionibus meliorando, de die in diem proficiam. Almitatem vestram pro nobis orantem summus arbiter orbis ab alta coelorum arce tueri dignetur. Valete in Domino.
 
 ### EPISTOLA XVII. BOTWINUS LULLO. ( Circa annum Domini 756.)
 
 
-[0836B] {#pl.96.0836b}
+[836B] {#pl.96.836b}
 EPISTOLA XVII. BOTWINUS LULLO. ( Circa annum Domini 756.)
 Venerandae dignitatis Lullo episc. Botwinus abb. optabilem in Christo salutem.
 Litterae auctoritatis tuae, quas cum divinae pietatis studio usque ad nos direxisti, laetificaverunt me valde, quia tu, imbre coelestis roris illectus, ultimum me servunculum servorum Dei cum tam magna fide divini amoris, saeculariaeque dignitatis munere visitare dignatus fuisti. Gratias ago Deo, petens, cum intimae charitatis desiderio, ut fidus fautor mihi per celsitudinem sanctitatis tuae coram Christo Jesu existas, in istoque saeculo serena mente amicus, si rector rerum omnium istius vitae in itinere me longius super te sudare dijudicat, ploro indesinenter precans, cum omni caterva quae Christo Domino sub mea conditione deservit, divinae misericordiae solatia animae tuae largiri, ut tu simili modo ecclesiarum tuarum subsidia mihi praestare digneris. Haec quoque modica munuscula, id est, III lacernas almitati tuae mitto optans ut accepta sint.
@@ -202,16 +201,16 @@ Litterae auctoritatis tuae, quas cum divinae pietatis studio usque ad nos direxi
 ### EPISTOLA XVIII. WICBERTUS LULLO. ( Circa annum Domini 756.)
 
 
-[0836C] {#pl.96.0836c}
+[836C] {#pl.96.836c}
 EPISTOLA XVIII. WICBERTUS LULLO. ( Circa annum Domini 756.)
 Sanctissimo et a Deo semper conservato Domino Lullo episcopo Wicbertus, servus servorum Dei, quanquam indignus, abbas, et vester in omnibus (Deus scit) bene cupiens et fidelis in vinculo charitatis colligatus.
 
 
-[0836D] {#pl.96.0836d}
+[836D] {#pl.96.836d}
 Suscepta vestra alimonia, sancta cuncta congregatio monachorum nostrorum pro vobis singulos psalterios Domino decantaverunt, et sacerdotes quinas missas fecerunt per singulos, ut vobis Dominus pristinam sanitatem tribueret, et dixi ad illos, vestra voluntate, quomodo nobis mandastis ut hic pro tempore devenire jubebatis. Sed omnes consona una concordia responderunt, quod nostra voluntas in omnibus est, ipsius infirmitati compatescere, et sicut proprium fratrem, ita circa illum omni charitate impendere. Sed vos modo si vultis, sic venire potestis, quomodo in vestra propria casa, et nos in omnibus, in quantum possumus, charitate pristina exigentes vestrae volumus compatescere infirmitati. In orationibus tuis commendamus nos, sanctissime Pater.
 
 
-[0837A] {#pl.96.0837a}
+[837A] {#pl.96.837a}
 Sanctissimo Domino Lullo episcopo. Wicbertus indignus abbas.
 
 ### EPISTOLA XIX. DOTO LULLO. ( Circa annum Domini 756.)
@@ -219,11 +218,11 @@ EPISTOLA XIX. DOTO LULLO. ( Circa annum Domini 756.)
 Domino sancto sanctorum, quia meritis coaequando, et a nobis cum summa veneratione diligendo, in Christo Patre Lullo, coepiscopo, Doto servus servorum Dei, etiam et omnes monachi sancti Petri apostolorum principis degentes sub norma sanctae regulae, aeternam in Domino nostro Jesu Christo ad sanctitatem vestram destinare curavimus salutem
 
 
-[0837B] {#pl.96.0837b}
+[837B] {#pl.96.837b}
 Ideo omnipotenti Domino gratias referimus, ut omnia quae circa vos sunt prospera non solum habemus, sed et hoc indesinenter sedulis precibus Domini misericordiam imploramus, ut vitam vestram longaevis faciat hic gaudere temporibus, et illic in aeterna beatitudine cum sanctis suis faciat pariter exsultare triumphis. De caetero quamvis, amantissime Pater, terrarum longitudine separati videmur, tamen et terrarum longinquitas non dividit mente, quos charitas divina conjunxit in corde. Idcirco comperiat sanctitas vestra quia nos omnes per obedientiam almi Patris nostri Dodoni abbatis, et pro amore vestro et omni sollicitudine pro vobis, et devotissima sancta congregatione vestra, a Deo vobis commissa, in nostris assiduis precibus Domini misericordiam exorare non desinemus. Igitur cum salutationis officiis, humili prece deposcimus, ut istam familiam Christi et sancti Petri in vestra commemoratione semper habeatis, et ipsi pro omnibus amicis vestris tam episcopis et eorum clero, quam abbatibus et eorum monachis, seu et abbatissis vel Deo dicatis in ista congregatione sancti Petri, oratores vestros tam vivos quam defunctos in vestra mercede commemorare faciatis, ut in sacris orationibus illorum eam assidue memorare debeant, quatenus per illorum suffragia olim optatam adire mereamur patriam paradisi. Similiter vos deprecamur, ut omnium amicorum vestrorum nomina tam vivorum, quam defunctorum, per praesentem fratrem nostrum Saganaldum, per breve ad nos dirigere faciatis, ut ipsos, sicut de aliis fratribus nostris facimus, ita in nostris assiduis orationibus ipsos memorare debeamus. Gratia regis coelestis custodiat vos semper. Amen.
 
 
-[0837D] {#pl.96.0837d}
+[837D] {#pl.96.837d}
 Indiculus directus ad Lullonum episcopum. Emmanuel nobiscum sit.
 
 ### EPISTOLA XX. CYNEARDUS LULLO. ( Circa annum Domini 756.)
@@ -232,7 +231,7 @@ Domino magnopere diligendo, et nobis omnium peregrinantium pro Christi amore cha
 Libenter ergo suscipimus fratrem a te ad nos usque directum cum dulcedine donorum vestrorum et gratias agentes Deo et vobis, quod nostri memoriam ex tam remotis terrarum finibus facere dignemini. Et ideo sicut vos velle comperimus memores sumus vestri, in quantum, Domino adjuvante, permittimur semper in orationibus nostris, obsecrantes, ut quod fideli, ac firmissimo coepistis animo usque ad finem firmum retineatis; quanquam multis tribulationibus tundimini, quas propemodum omnes sancti soliti sunt a saeculo perpeti, nec tamen Christo cooperante, et confirmante illorum constantiam, deficiebant. Modici munusculi quantulamcunque parvitatem charitatis tantummodo intuitu direximus, hoc est, de nostro vestitu indumentum, sicut solent prodecessores nostri prodecessoribus tuis destinare, quod te pro humilitate et mansuetudine tua suscipere dignanter, et uti suppliciter precamur.
 
 
-[0838B] {#pl.96.0838b}
+[838B] {#pl.96.838b}
 Valere te in Christo, et ut vere felicem semper optamus.
 
 ### EPISTOLA XXI. . . . LULLO. ( Circa annum Domini 756).
@@ -241,7 +240,7 @@ Sanctissimo atque venerabili episcopo Lullo servus servorum Dei visceralem in Do
 Rogo te, o dilectissime frater, sicut optime in te credo, ut non immemor sis, sed semper sagacissima mente ad memoriam reducas antiquam amicitiam nostram, quam inter nos habuimus in Maldubia civitate, quando Eaba abbas in amabili charitate nutrivit, et hoc signum recordor, quod pro nomine vocavit te Irtel, idcirco salutat te Hereca abbas in salutatione sancta, et omnis congregatio quae in sua coenobiali vita manet, quia dignos nos in memoriam habuisti tecum. Qui autem perseveraverit in pace usque in finem, hic salvus erit. Vale, amabilis, feliciter in aevum; meus dilectus, Deo electus, quia charitas pretium non habet.
 
 
-[0838C] {#pl.96.0838c}
+[838C] {#pl.96.838c}
 Hoc signum Hereca abbatem fecit.
 
 ### EPISTOLA XXII. CUTHBERTUS LULLO. ( Circa annum Domini 758.)
@@ -249,11 +248,11 @@ EPISTOLA XXII. CUTHBERTUS LULLO. ( Circa annum Domini 758.)
 Desiderantissimo et suavissimo in Christi dilectione amico Lullo episcopo, et omnium antistitum charissimo, Cuthbertus discipulus Bedae presbyteri salutem.
 
 
-[0838D] {#pl.96.0838d}
+[838D] {#pl.96.838d}
 Gratanter quidem munuscula tuae charitatis suscepi, et eo gratantius, quo te haec intimo devotionis affectu mittere cognovi, id est, holosericam ad reliquias beatae memoriae Beda magistri nostri, ob recordationem et illius venerationem destinasti. Et rectum quidem mihi videtur ut tota gens Anglorum in omnibus provinciis, ubicunque reperti sunt, gratias Deo referant, quia tam mirabilem virum, praeditum diversis donis, tamque ad exercenda dona studiosum, similiterque in bonis moribus viventem, Deus illis in sua natione donavit, quia per experimentum, ad pedes ejus nutritus, hoc quod narro didici. Similiterque mihimet ipsi coopertorium variatum ad tegendum scilicet, propter frigus, meum corpus misisti, quod videlicet omnipotenti Deo et beato Paulo apostolo ad induendum altare, quod in ejus ecclesia Deo consecratum est, cum magno gaudio dedi, quia et ego sub ejus protectione in hoc monasterio XL et III annos vixi. Nunc vero, quia rogasti aliquid de opusculis beati Patris, cum meis pueris, juxta vires, quod potui tuae dilectioni praeparavi: libellos de Viro Dei Cudbercto, metro et prosa compositos, tuae voluntati direxi; et si plus potuissem, libenter voluissem, quia praesentia praeteritae hiemis multum horribiliter insulam nostrae gentis in frigore, et gelu, et ventorum, et imbrium procellis, diu lateque depressit, ideoque scriptoris manus, ne in plurimorum librorum numerum perveniret, retardata est; sed et ante sex annos per Hunwini meum presbyterum illuc ad vestra loca advenientem, et Romam videre desiderantem, aliqua parva xenia, cultellos videlicet XX et gunnam de pellibus lutrarum factam tuae fraternitati misi. Ille quoque presbyter Hunwini, ad urbem quae vocatur Beneventum perveniens, ibi de hac luce migravit. Quapropter neque per illum, neque per tuorum aliquem, utrum ista ad te pervenerint, ulla responsio unquam mihi reddita est. Duo vero pallia subtilissimi operis, unum albi, alterum tincti coloris cum libellis, et clocam, qualem ad manum habui, tuae paternitati mittere curavimus, precorque ut meam petitionem et necessitatem non spernas. Si aliquis homo in tua sit parochia qui vitrea vasa bene possit facere, cum tempus arrideat, mihi mittere digneris, aut si fortasse ultra fines est in potestate cujusdam alterius, sine tua parochia, rogo ut fraternitas tua illi suadeat ut ad nos usque perveniat, quia ejusdem artis ignari et inopes sumus, et si hoc fortasse contingit ut aliquis de vitrifactoribus cum tua diligentia, Deo volente, ad nos usque venire permittatur, cum benigna mansuetudine, vita comite, illum suscipio. Delectat me quoque cytharistam habere, qui possit citharisare in cithara, quam nos appellamus rottae, quia citharam habeo, et artificem non habeo. Si grave non sit, et istum quoque meae dispositioni mitte. Obsecro ut hanc meam rogationem ne despicias, et risioni non deputes. De opusculis vero beatae recordationis Beda, quae adhuc descripta non habes, promitto, me, si vixerimus, tuae voluntati adjuvaturum.
 
 
-[0839D] {#pl.96.0839d}
+[839D] {#pl.96.839d}
 Abbas Cuthbertus te te bis terque salutat;
 Te Deus omnipotens salvum conservet in aevum.
 
@@ -263,7 +262,7 @@ Domino desiderabili ac jure venerabili episcopo Lullo, Eanvult servus Christi Je
 Multo quidem gaudio delectatum est cor nostrum, magna exsultatione lingua insonuit, dum tantae vir eruditionis ac sanctitatis ad nos litteras transmiserat. Quapropter paternam tuae charitatis reverentiam obsecramus, ut, semper nostri memor, supplices pro nobis domino preces offerre non refrageris. Nos tui quoque scias semper existere memores, si quid tam vilium apud dominum valet deprecatio servorum. Quantum enim de omni vestro profectu gavisi sumus, quantamque super his quae in peregrinis locis vobis prospera cesserunt laetitiam haberemus. . . . . Teque nosse volumus, quod hoc perpetualiter studium charitatis tuis meritis impetrantibus observemus, tuamque per omnia desideremus amicitiam mereri, volentes ipsi per omnia tuae justae voluntatis obtemperare decretis, etiam Domino procurante, quando, ingrediente te viam universae terrae, atque ad praemia vitae aeternae perducto, tunc tuum venerabile nomen disponimus scribere cum nominibus episcoporum nostrorum, et cum nominibus omnium praecedentium fratrum hujus monasterii.
 
 
-[0840B] {#pl.96.0840b}
+[840B] {#pl.96.840b}
 Orantem pro nobis almam paternitatis vestrae coronam coelestis gratia custodiat, dilectissime in Christo antistes. . . . . Scripta indict. 11, IX Kal. Junias. . . . . ad Jul. epist. epis.
 
 ### EPISTOLA XXIV. MAGINGOOZ LULLO. ( Circa annum Domini 760.)
@@ -271,11 +270,11 @@ EPISTOLA XXIV. MAGINGOOZ LULLO. ( Circa annum Domini 760.)
 Venerando sacerdoti Christi, amore prorsus ac reverentia pariter a nobis studio peculiari contuendo, Lullo episcopo Magingooz servus servorum Dei perennem in Christo salutem.
 
 
-[0840C] {#pl.96.0840c}
+[840C] {#pl.96.840c}
 In colloquio nuper venerandae fraternitatis tuae comperti sumus quia consilium proximi nostri cujusdam minus caute, saeculi impedimento postposito, viam religionis ingredi cupientis prudentia vestra praevenire utiliore consulto voluisset, qui, ut arbitror, his verbis velut nomine proprio designatur. Et revera visum mihi est non posse aliter compleri circa illum officium debitae felicitatis et charitatis, nisi cum pluribus de eadem re necessario sollicitis contendatur, ne hunc fortasse in ipso itinere, quo desiderium ducit, incauta praesumptio supplantet, sed necessarium existimo ut diligentius provideatur quo pacto vel quibus instrumentis peregrinationis illius, quam sicut scitis optimam. . . . . stabilitas et possibilis, et si fieri potuerit, inexcusabilis, iis cum quibus praesens causa agenda est, omni rationis firmitate comprobetur. Quapropter nostrae parvitati indicare per litteras non gravemini utrum vobis videatur an communi sermone unius epistolae exhortatio mittatur, an uterque nostrum a se epistolam mittat; quod si profuturum judicetis ut commune et unum a nobis indiculum dirigatur, a vestra charitatis industria rogo ut conficiatur. Si non fieri posse putaveritis, ut sine aliqua praesenti, sive nostra, sive caeterorum servorum Dei, collatione consulto decenti et integra soliditatis valeat perpetrari. Quid itaque vobis profuturum videatur, ut a nobis hac de re agatur per litteras, hujus epistiunculae portitori traditas, nobis indicare dignemini.
 
 
-[0841A] {#pl.96.0841a}
+[841A] {#pl.96.841a}
 Valere bonitatem vestram, et in Christo proficere pro nobis intercedentem, integris desideriis optamus. Off. Lullo episc.
 
 ### EPISTOLA XXV. CUTHBERTUS LULLO. ( Circa annum Domini 760.)
@@ -284,24 +283,24 @@ Domino in Domino dilectissimo et fidelissimo amico Lullo episcopo Cuthbertus abb
 Multum gratanter accepi litteras sive etiam munera, hoc est, villosam et sindonem, quae tua fraternitas ad me mittere dignata est; et eo gratantius, quod ex intima charitate ea destinata esse non ambigo. Unde recompensationem beneficii istius reddens et ipse tui quotidianis in precibus curam habere non cesso; simul etiam nomina fratrum quae ad nos misisti cum nominibus hujus monasterii fratrum dormientium in Christo scripta continentur, ita ut pro illis nonaginta et eo amplius missas facere praeceperim. Insuper etiam librum, quem clarissimus Ecclesiae Dei magister Beda de Aedificio templi composuit, ad consolationem tuae peregrinationis mittere curavi, tuam fraternitatem humiliter obsecrans, ut olim condictae inter nos amicitiae foedera usque ad finem firmum custodire digneris, in hoc videlicet maxime, quod cum tuis omnibus, quos tibi divina dispensatio voluit esse subjectos, pro infirmitatibus meis apud supernum Judicem sedulus intercessor existas. Lullo episc.
 
 
-[0841B] {#pl.96.0841b}
+[841B] {#pl.96.841b}
 Dominus omnipotens fraternitatem tuam in suo semper amore conservet.
 
 ### EPISTOLA XXVI. CENE LULLO. ( Circa annum Domini 760.)
 
 
-[0841C] {#pl.96.0841c}
+[841C] {#pl.96.841c}
 EPISTOLA XXVI. CENE LULLO. ( Circa annum Domini 760.)
 Domino beatissimo omnique honore nominando Lullae episcopo Coena, servus servorum Dei, perpetuae gratiae salutem.
 Acceptis tuae beatitudinis, Pater excellentissime, litteris, multa sum laetitia delibutus, ita ut totis praecordiorum intestinis gaudens lacrymaverim, beatum mihi ac profuturum aestimans tanti Patris perfrui amicitia, ideoque omni cordis aviditate tuam desiderabilem amplector pietatem, tua inhianter condelector charitate, ea potissimum causa, quia salutaria dilectionis praecepta divinitatis, indita nobis rememorans, nec non et aliquandiu fautorem sive consiliarium adoptans laboribus nostrae parvitatis, quem misericors omnium bonorum largitor nobis, in te sua benigna providentia, ut credimus, praeordinavit. Quapropter, dulcissime frater, in quascunque sanctae pacis ditiones vocabis, lubens, festinus gaudensque totus, pleno corde advenio. Insuper plurimis obsecrationem lacrymis deprecor, ut nostri quantulamcunque in tuis sanctis orationibus habere memoriam digneris, semperque bene coeptae pietatis promissa custodias, quia perseveranti gloriosa retributionis impenditur corona, mercesque futurae felicitatis in fine cujusque operis spectatur. Illud vero quod de libris inquisisti marinis aestibus terram advectantibus, omnino incognitum est. Caeterum libri cosmographicorum necdum nobis ad manum venerunt; nec alia apud nos exemplaria, nisi picturis et litteris permolesta. Jam saepius mihimet perscribere destinavi, sed nondum potui scriptores acquirere. Forte tuis adjutus supplicationibus. . . . .
 
 
-[0842A] {#pl.96.0842a}
+[842A] {#pl.96.842a}
 Sanctitatem vestram ad protectionem electae Dominae rex salvator conservet in aevum.
 Scio, Pater, quod illa, quae charitatis gratia misi, a te visa non sunt. Vivendo felix Christi laurate triumphis, Vita tuis, saeclo specimen, charissime coelo, Justitiae cultor, verus pietatis amator, Defendens vigili sanctas tutamine mandras, Pascua florigeris pandens praedulcia campis, Judice centenos portans veniente maniplos.
 
 
-[0842B] {#pl.96.0842b}
+[842B] {#pl.96.842b}
 Offerenda Lullo Episcopo viro clarissimo.
 
 ### EPISTOLA XXVII. WIGBERTUS LULLO. ( Circa annum Domini 760.)
@@ -310,19 +309,19 @@ Domino vere beato, atque omni officio charitatis venerando, Lullae, gratia Dei e
 Vestris orationibus meritisque suffragantibus, ut credimus, et pro certo scimus prospera nobis terrae marisque itinera, postquam a vobis ieramus, Dei clementia concessit, amicosque et propinquos sanos et incolumes invenimus, benigneque suscipientes omnia necessaria tam in possessionibus agrorum, quam in jumentis et pecoribus, aliisque suppellectilibus sponte nobis tribuentes. Quod usque hodie absque ulla contradictione habentes, tuam sanctam fraternitatem, quae nos semper et adjuvare et consolari consueverat, rogamus et obsecramus, ut videas et consideres quid nobis utilius agendum sit. Omnia enim tibi nota sunt; et hoc et illud, quidquid tibi bonum videtur, hoc me fateor laeto animo fecisse, et tuum salubre consilium in nullo sprevisse. Si tibi videtur, ut ad vos pergamus, utiles, ut credimus, viri et, ut aiunt, boni in nostro desiderant esse comitatu. Sin autem aliud magis placet, tamen, cum nostro sermone et consilio, si vobis sic videtur, visitare vos desiderant. De qua re, quid tibi videtur fac sciamus. Sed quid magis moror, cum litterae tuae usque ad nos veniunt, quas, ut isti praesenti portitori litterarum mearum tribuas, obsecramus. Quidquid in illis jusseris, aut suaseris, Deo permittente et vita comite, libenter faciemus. Multum jam vitae nostrae fluctuando et negligendo, quasi extra nos fusi, peregimus, tandem aliquando ut ad nosmetipsos redeamus, necesse est, scientes scriptum quod qui seminat in lacrymis, in gaudio metet, et ideo vitae nostrae quod restat, cum vestro consilio transcurrere curamus. De caetero autem si in regione gentis nostrae, id est Saxonum, aliqua janua divinae misericordiae aperta sit, remandare nobis id ipsum curate quam multi, cum Dei adjutorio, in eorum auxilium festinare cupiunt. Omnia ista, quae longo sermone perstrinximus, tu mente pervigili, quid melius agendo sit, pertracta, et litteris intimare tua sancta almitas non pigeat. Vale.
 
 
-[0843A] {#pl.96.0843a}
+[843A] {#pl.96.843a}
 Ego Hrothuin dudum aliquid vobiscum; nunc autem his positus scribens, legens docensque quod legi, multum vos saluto, obsecrans ut eo animo erga me sitis, quo et ego circa vos sum positus. Saluta omnes qui amant Dominum nostrum Jesum Christum.
 
 ### EPISTOLA XXVIII. BREGWINUS LULLO. ( Circa annum Domini 761.)
 EPISTOLA XXVIII. BREGWINUS LULLO. ( Circa annum Domini 761.)
 
 
-[0843B] {#pl.96.0843b}
+[843B] {#pl.96.843b}
 Reverendissimo et in Christo charissimo fratri Lullo episcopo Bregwinus, servus servorum Dei, perpetuam in Christi nomine salutem.
 Dies multi elapsi sunt ex quo sollicitus praeoptabam ut, Deo favente, tandem aliquando prosperum iter legatarii nostri perveniendi ad beatitudinem vestram invenire potuissent, quia per hos, scilicet proxime decurrentes, priores annos, plurimae ac diversae inquietudines apud nos in Britanniae, vel in Galliae partibus audiebantur existere, et hoc videlicet nostrum desiderabile propositum saepius impedivit, et perterrendo valde prohibuit, de nostris aliquos ad vos dirigere per tam incertas tamque . . . . crebris infestationibus improborum hominum in provinciis Anglorum, seu Galliae regiones. Nunc vero pace ac tuitione nobis a principibus indubitanter undique promissa, misimus ad vestram venerabilem fraternitatem hunc praesentem fratrem istarum praesentium litterarum bajulum, Hildeberchtum nomine, reminiscens videlicet qualiter inter nos in civitate Romana de amicitiae conventione colloquium habuimus, quod etiam nos servare omnimodis confitemur. Quapropter et ego nunc, in tuae beatitudinis amicitia confisus, ut secundum quod antecessores nostri inter se facere non cessarunt, ita etiam et nos facere similiter adoptamus, mittentes verba suavissima salutationis et pacis, ut evangelicus sermo impleatur in nobis, quod ejus esse discipuli mereamur, si dilectionem habuerimus ad invicem. Idcirco tibi indicare curavimus nos misisse vestrae beatitudini parva quaedam munuscula, non parva siquidem charitate, id est capsam unam ad officium quidem sacerdotale ex ossibus fabricatam, salutationis tantummodo ac benedictionis causa, per Ishardum religiosum presbyterum, ut ea quae nostra sunt benigne suscipiatis, similiterque et nos a vobis bona recipere optamus. Insuper etiam, omnium fratrum charissime, pro certo hoc nosse tuam amabilem devotionem, Deo teste, desidero, quod tuae sanctitatis dilectionem in eumdem charitatis locum et fraternae societatis consolatium libenter suscipio, atque tenacius contineo, in quo videlicet beati Patris et praedecessoris tui Bonifacii semper inconcussa mansit, et permanet jugiter reposita dilectio, ut inter nos quoque et nostros deinceps familiaris ac spiritualis amicitia, tam ad animarum nostrarum remedia in orationibus et missarum celebrationibus, quam ad hujus vitae quaeque competentia fraternaque suffragia, fideliter persistat. Et ad haec quoque quae praemisi magnopere tua perfici dilectione desidero, ut omnes quippe sacerdotes Dei et familias benedicti ac beati Bonifacii martyris Christi diligenter atque amabiliter ex meo salutes nomine, horterisque pro nobis, quod et pro ipsis facere non desistimus, omnipotentis Dei clementiam obnixis exorare precibus. De redditione vero praefatae rei, sive per verba fratris nostri, sive etiam per litteras tuae fraternae pietatis nos certiorare jubeto.
 
 
-[0844B] {#pl.96.0844b}
+[844B] {#pl.96.844b}
 Omnipotentis Dei pietas sua nos protectione muniat, et ad utilitatem plurimorum sanctitatis vestrae sincerissimam charitatem jugiter in perpetuum conservare et custodire dignetur.
 Diem vero depositionis religiosae Christi famulae Buggan celebramus, quae fuit honorabilis abbatissa, cujus etiam dies depositionis fuit VI Kal. Jan. Rogavit me obnixe, dum adhuc viveret, ut hoc vestrae beatitudini transmitterem. Et sicut speravit et credidit, ita facere curate, quoniam illius pater atque patronus fuit in Christo Bonifacius episcopus.
 
@@ -330,20 +329,20 @@ Diem vero depositionis religiosae Christi famulae Buggan celebramus, quae fuit h
 EPISTOLA XXIX. LULLUS CENAE. ( Circa annum Domini 762.)
 
 
-[0844C] {#pl.96.0844c}
+[844C] {#pl.96.844c}
 Fratri et consacerdoti et meritis domino charissimo Coena summi pontificatus infula praedito Lullus, exiguus servus servorum Dei, perennem in Christo salutem.
 Sanctitatis tuae reverentiam humiliter obsecro, ut amicitiae inter nos olim in Christo copulatae, et semel coeptae, perpes reminisci digneris, ne veterescat, et oblivioni tradatur, quam coram Deo fideli sponsione pepigimus. Pro nomine enim Christi in contumeliis et tribulationibus gloriari et exaltatione Ecclesiae ejus nos oportet, quae quotidie tunditur, premitur atque fatigatur, quia moderni principes novos mores novasque leges secundum sua desideria condunt. Idcirco excellentiam tuam jugem precatricem, pro animae nostrae salute, subnixa prece flagitamus. Assiduis enim corporis aegritudinibus cum mentis anxietate cogor ex hac aerumnosa et periculis plenissima vita exire, redditurus pio et districto judici rationem. Parva vero munuscula dilectioni tuae direxi hoc est, pallam holosericam optimi generis, per gerulum harum litterarum. Obsecro ut quemlibet horum librorum acquiras et nobis mittere digneris, quos beatae memoriae Beda presbyter exposuit, ad consolationem peregrinationis nostrae; id est, in primam partem Samuelis usque ad mortem Saulis, libros quatuor: sive in Esdram et Nehemiam libros tres, vel in Evangelium Marci libros quatuor. Gravia forte postulo, sed nihil grave verae charitati injungo.
 
 ### EPISTOLA XXX. WIGBERTUS LULLO. ( Circa annum Domini 762.)
 
 
-[0845A] {#pl.96.0845a}
+[845A] {#pl.96.845a}
 EPISTOLA XXX. WIGBERTUS LULLO. ( Circa annum Domini 762.)
 Domino sancto ac beatissimo, mihique omni affectu semper charissimo Lullae gratia Dei episcopo, Wigbertus exiguus familiae Christi famulus immarcescibilem sempiternae sospitatis salutem.
 Magno etenim repletus sum gaudio, valdeque hilarescit animus meus, cognita a nonnullis tua beata sospitate. Quamque, Dei gratia concedente, ut semper habeas, optamus, memoremque nostri esse in tuis sanctis orationibus, Dei gratia concedente, et vestris meritis, ut credimus, suffragantibus, sani et incolumes mare transivimus, nostramque patriam pervenimus, vestraque dona episcopis, abbatibus amicisque vestris, sicut mandastis, obtulimus, et juxta modulum nostri ingenii sermones vestros voluntatemque vestram intimare curavimus. Illi autem fecerunt sicut erant edocti, humiliter, gratanterque omnia suscipientes, magnas gratias Christo Domino referentes, quod vestra sublimitas eorum parvitatem per dona simulque et litteras visitare dignata est, vestramque communionem et familiae vestrae instantiam orationum semper se habituros esse promittentes; nomenque tuum, ut charissimorum suorum, in ecclesiis suis scribentes, memoriamque tui tam viventis quam defuncti jugiter se facturos esse dicentes, epistolasque suas missuros scriptas, ut eis placet, promittentesque omnia quae longis sermonibus protrahimus, iste portitor harum litterarum melius tibi verbis intimare potest, quem vobis presbyterum transmittere curavimus; credentes et confidentes quod utile vas sit in domo Domini, quem ut benigne et honorifice, si dignus sit, vestra sanctitas accipere et habere, quod noster et amicus et propinquus est, dignata sit, obsecramus. Nos igitur, quod celare non possumus, amici et propinqui nostri isto anno a se relinquere nolunt, et ideo nuntios meos ad vos direxi, obsecrans vos humili supplicatione per Domini misericordiam, ut et vota et sermones, quibus me vobis constrinxi, vestra clementia dignata sit absolvere et per epistolam tuam, per nuntios meos revertentes, quid agere debeam insinues. Fateor enim tibi per Deum, quod contra voluntatem tuam nulla dignitas saecli, nulla saecularis amicitia, me hic ullo modo retinere potest, maxime quod te super omnes homines diligo, Deus testis est. Si autem tibi bonum videtur, et tua voluntas sit, ut ad vos citius redeam, Ecclesiae et ministerio, cui ante deservivi, me dimittas, de uno rogo et obsecro. Amici mei, et propinqui, et terram, et haereditatem suam mihi promittunt, et dare disponunt, si hic cum eis permanere dispono; sin autem, alienis permittere debent. Et ideo, mi domine, per prudentiam tuam et cor intelligibile, pertracta et considera quid tibi bonum videtur et rectum, et illud, ut dixi, per litteras intima. Vita etenim comite et Deo concedente, quod jubes facere dispono.
 
 
-[0846A] {#pl.96.0846a}
+[846A] {#pl.96.846a}
 Orantem pro nobis beatitudinem vestram divina misericordia in perpetuum custodire dignetur. Amen.
 Ego Hrothuin quondam cognatus tuus, saluto te, multum rogans ut quidquid reprehensibiliter scriptum reperies, indoctae imperitiae ignoscas. Utinam, si fieri potest, et si Dei voluntas sit, ut facie ad faciem videamus nos! Vale et memento nostri.
 Macarius polaris aulae pantocrator clemens diu vos incolumes custodire dignetur.
@@ -352,12 +351,12 @@ Macarius polaris aulae pantocrator clemens diu vos incolumes custodire dignetur.
 EPISTOLA XXXI. LULLUS CUTHBERTO. ( Circa annum Domini 772.)
 
 
-[0846B] {#pl.96.0846b}
+[846B] {#pl.96.846b}
 Sancto ac venerabili in Christo fratri Cuthberto abbati Lullus exiguus servus servorum Dei perennem in Christo salutem.
 Charitas quae desinere nescit nunquam veterascit, interni ardorem ignis vix in se sola continere valet. Idcirco placuit nostrae mediocritati de tua sospitate cognoscere, ut tecum in Domino gratularer, ut scires, quae circa fragilitatem meam justo judicio Dei geruntur. Cogor enim continua corporis aegritudine de hac luce fugitiva, et valle lacrymarum, pio et districto Judici rationem redditurus migrare. Idcirco suppliciter obsecro, ut pro animae meae salute enixius Dominum depreceris. Misimus etiam tuae dilectioni parva munuscula, unam pallam holosericam. Petimus etiam ut ad consolationem non solum peregrinationis, sed etiam infirmitatis nostrae, libros istos a beatae memoriae Beda expositos, mittere digneris, de Aedificatione templi, vel in Cantica canticorum, sive epigrammatum heroico metro sive elegiaco compositorum, si fieri potest, omnes; sin autem, de Aedificatione templi libros tres. Fortassis difficilis petitio, sed nihil arbitror esse difficile verae charitati.
 
 
-[0846C] {#pl.96.0846c}
+[846C] {#pl.96.846c}
 Usque ad decrepitam valeas aetatem cum omnibus qui tecum Domino Deo deserviunt.
 Nomina quoque fratrum et amicorum nostrorum de hac luce migrantium tuae charitati commendantes, quae sunt . . .
 
@@ -365,12 +364,12 @@ Nomina quoque fratrum et amicorum nostrorum de hac luce migrantium tuae charitat
 EPISTOLA XXXII. CYNEWULFUS LULLO. ( Circa annum Domini 772.)
 
 
-[0846D] {#pl.96.0846d}
+[846D] {#pl.96.846d}
 Domino beatissimo et speciali amore venerando Lullo episcopo ego Cynewulfus, rex occidentalium Saxonum, una cum episcopis meis, nec non cum caterva satraparum, aeternam sospitatis in Domino salutem.
 Tibi testificamur quod juxta modum nostrae possibilitatis, quidquid tua sanctitas desideraverit, sive jusserit, libenter agere parati sumus, ut cum reverendissimo et sanctissimo viro Dei praedecessore tuo Bonifacio pepigimus, sive in orationibus Deo devotis, seu in aliis quibuslibet rebus, in quibus humana fragilitas, Deo disponente, mutuis alterutrum solatiis egere comprobatur; te pariter obsecrantes ut pro nostra parvitate, proque pace congregationis nostrae, Domino supplicare cum eis qui tecum invocant nomen Domini Jesu memineris. Istarum vero litterarum portitorem a vobis ante destinatum vestrae almitati committimus, quia fideliter vobis obedire in omnibus curavit.
 
 
-[0847A] {#pl.96.0847a}
+[847A] {#pl.96.847a}
 Omnipotens Deus, qui dispersa congregat, et congregata custodit, ipse vos sua gratia protegat, et vestri laboris fructum in aeterna patria nos videre concedat.
 
 ### EPISTOLA XXXIII. AMALARDUS ET WIDO LULLO. ( Circa annum Domini 774.)
@@ -378,10 +377,10 @@ EPISTOLA XXXIII. AMALARDUS ET WIDO LULLO. ( Circa annum Domini 774.)
 Domino, et Patri Riculfo, archiepiscopo, quem gratia aeterni Regis perpetualiter, ad salutem multorum, et Ecclesiae catholicae defensionem, conservare dignetur, Amalardus et Wido, omnisque congregatio sancti Petri ex monasterio Horbach, in Domino Deo salvatore nostro salutem praesumpsimus mittere.
 
 
-[0847B] {#pl.96.0847b}
+[847B] {#pl.96.847b}
 De caetero notum sit pietati vestrae quia in quantum Deus nos exaudire dignatur, oratores vestri incessanter sumus, et attentius esse cupimus. Comperiat siquidem . . . . magnitudinis vestrae, quia misimus presbyterum nostrum, Macharium nomine, ad nostras ecclesias quae in vestra parochia sitae esse videntur, ut ibidem, solito more, officium perageret. Sed dictum nobis ab eodem presbytero fuit quod auctoritatis vestrae magnitudo juberet non ibidem eum esse officium divinum celebraturum, quia nescimus si aliqua suggestio auribus pietatis vestrae a Bernario episcopo pervenisset, quia idem dominus Bernarius episcopus misit ei unum caballum pascere de nostro stipendio, unde nos vivere debemus, nescimus si pro hac causa factum hoc sit. Nunc deprecamur ut accepta licentia idem presbyter a vobis, liceat ei Domino Jesu Christo et sanctorum eidem in loco reliquiis officium solito more persolvere, ne et domus Dei et reliquiae illius honor sic remaneant sine sacerdote, lumine et officio. Nec nos non habemus illis in partibus sacerdotem qui illud officium ibidem peragere possit, nisi istum. Ideo deprecamur vos ut tale praeceptum et licentia ei a vobis tribuatur, ne tam diu, sicut deprecati sumus, domus Dei et reliquiae illius honor sic, sicut modo, remaneant.
 
 
-[0848B] {#pl.96.0848b}
+[848B] {#pl.96.848b}
 Gratia Domini nostri Jesu Christi vos in praesenti faciat pollere, et in aeterna beatitudine feliciter secum regnare.
 Obtineant, obtineant, quaeso, preces nostrae auribus pietatis vestrae, electe Dei, quatenus et aliorum profecta merces vobis magna reddatur a Domino Jesu Christo.

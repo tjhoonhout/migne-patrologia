@@ -1,17 +1,17 @@
 ---
-id: pl.178.2604
-sigla: pl.178.privileges
+id: pl.178.2604.la
+work: pl.178.2604
 title: "Privileges"
-work: "Privileges"
 creator: "Various authors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 178"
+authority-type: father
+edition: "PL 178"
 columns: "178–1848B"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2604.xml)"
 status: current
-anchors: "sigla.reference — {#pl.178.colN}"
+anchors: "migne-column — {#pl.178.colN}"
 ---
 
 # Privileges
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.178.colN}"
 **Author**: Various authors  
 **Series**: PL 178  
 **Columns**: 178–1848B  
-
 [178] {#pl.178.178}
 Privilegia
 SUMMORUM PONTIFICUM PRIVILEGIA PRO PARTHENONE S. TRINITATIS PARACLITENSI.(Edit. Opp. Abaelardi curante Amboesio, Paris., 1616.)

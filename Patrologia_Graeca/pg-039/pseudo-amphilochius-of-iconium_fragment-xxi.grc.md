@@ -1,17 +1,17 @@
 ---
-id: pg.039.3501
-sigla: pg.39.fragment-xxi
+id: pg.039.3501.grc
+work: pg.039.3501
 title: "Fragment XXI"
-work: "Fragment XXI"
 creator: "Pseudo-Amphilochius of Iconium"
 language: grc
 original-language: yes
-authority-type: patristic
-volume: "PG 39"
+authority-type: father
+edition: "PG 39"
 columns: "117"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Graeca (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pg/3501.xml)"
 status: current
-anchors: "sigla.reference — {#pg.39.colN}"
+anchors: "migne-column — {#pg.39.colN}"
 ---
 
 # Fragment XXI
@@ -19,44 +19,30 @@ anchors: "sigla.reference — {#pg.39.colN}"
 **Author**: Pseudo-Amphilochius of Iconium  
 **Series**: PG 39  
 **Columns**: 117  
-
 [117] {#pg.39.117}
 οὐκ εἶπεν, ὁ γράψας ἐν τῷ Εὐαγγελίῳ, ὅτι ὁ Κύριος ἀπὸ τοῦ σταυροῦ λέγει, Ἰδοὺ ὁ υἱός σου· ὡς καὶ ἀπὸ τῆς ἡμέρας ἐκείνης λαβεῖν τὸν ἅγιον Ἰωάννην τὴν Μαρίαν εἰς τὰ ἴδια. Πῶς ἐνταῦθα λέγει μὴ παρεῖναι; Ἀλλ' οὐδὲν ξένον. Ὥσπερ γὰρ ὁ Κύριος ἀλήθειά ἐστιν, οὕτως ὁ διάβολος ψεύστης τυγχάνει. Ἐκεῖνος γὰρ ψεύστης ἐστὶ, καὶ πατὴρ αὐτοῦ· καὶ ὅταν λαλῇ τὸ ψεῦδος, ἐκ τῶν ἰδίων λαλεῖ. Καὶ ταῦτα μὲν περὶ τοῦ ψεύδους.
 
 ### Amphilochii.
 
-### XIX.
-Reliqua Amphilochiana excerpta quæ supersunt.
-Ex catena in Joannem.
+### XIX. Reliqua Amphilochiana excerpta quæ supersunt. Ex catena in Joannem.
 
 ### Ἀμφιλοχίου.
 Οὐκ ἐπειδὴ ὁ Υἱὸς τοῦ ἀνθρώπου κατῆλθεν ἐκ τῶν οὐρανῶν, ἀλλ' ἐπειδὴ ὁ κατελθὼν Υἱὸς Θεοῦ, αὐτὸς ἀνῆλθε γενόμενος Υἱὸς ἀνθρώπου, ἀσφαλιζόμενος ἔλεγεν· Οὐδεὶς ἀνέβη εἰς τὸν οὐρανὸν, εἰ μὴ ὁ ἐκ τοῦ οὐρανοῦ καταβὰς ὁ Υἱὸς τοῦ ἀνθρώπου, ὁ ὢν ἐν τῷ οὐρανῷ. Ἀπαθὴς γὰρ καὶ ἀθάνατος μετὰ τῆς ἀναστάσεως γενομένη ἡ σὰρξ διὰ τὴν πρὸς θεὸν κοινωνίαν· ἀδιαιρέτως γάρ ἐστιν αὐτῷ τῆς αὐτῆς ἠξιωμένη καθέδρας· διὸ καὶ Παῦλος ἔλεγεν· Ὁ καταβὰς, αὐτός ἐστι καὶ ὁ ἀναβὰς ὑπεράνω τῶν οὐρανῶν, ἵνα πληρώσῃ τὰ πάντα.
 
-### Apud Anastasium in Hodego, cap. 10.
-Amphilochii.
+### Apud Anastasium in Hodego, cap. 10. Amphilochii.
 
-### Apud Anastasium in Hodego, cap. 10.
-Ἀμφιλοχίου.
+### Apud Anastasium in Hodego, cap. 10. Ἀμφιλοχίου.
 Εἰς ἓν γὰρ πρόσωπον, καθὼς καὶ ὑμετέρα διδάσκει ἁγιοσύνη, συνέδραμον αἱ δύο φύσεις· ὥσπερ καὶ εἶναι, καὶ σώζεσθαι ἀτρέπτως καὶ ἀδιαιρέτως ἐν Χριστῷ ὁμολογοῦμεν.
 
-### XX.
-Ex Elementis Damasceni Rupefucaldinis.
-Amphilochii.
+### XX. Ex Elementis Damasceni Rupefucaldinis. Amphilochii.
 
-### XX.
-Ex Elementis Damasceni Rupefucaldinis.
-Ἀμφιλοχίου.
+### XX. Ex Elementis Damasceni Rupefucaldinis. Ἀμφιλοχίου.
 Ὥσπερ τινὰς παιδαγωγοὺς ἢ παιδονόμους ἐπιτεταγμένους τοῖς ἀνθρώποις τοὺς ἀγγέλους ἰδὼν ὁ Ἀπόστολος, εἰς μαρτυρίαν ἐκάλεσεν.
 
-### XXI.
-Ex iisdem Elementis.
-Sancti Amphilochii episcopi Iconii.
+### XXI. Ex iisdem Elementis. Sancti Amphilochii episcopi Iconii.
 
-### XXI.
-Ex iisdem Elementis.
-Τοῦ ἁγίου Ἀμφιλοχίου ἐπισκόπου Ἰκονίου.
+### XXI. Ex iisdem Elementis. Τοῦ ἁγίου Ἀμφιλοχίου ἐπισκόπου Ἰκονίου.
 Θεὸς λέγεται (21), διὰ τὸ τεθεικέναι τὰ πάντα τῇ ἑαυτοῦ ἐξουσίᾳ ἢ ἀσφαλείᾳ· καὶ διὰ τὸ θέειν, ὅπερ ἐστὶ τρέχειν καὶ κινεῖν καὶ κυβερνᾷν, καὶ ζωογονεῖν τὰ πάντα.
 
-### XXII.
-Ex Euphemio Antiocheno, ap. Photium, Biblioth. cod. CCXXIX, p. 790.
+### XXII. Ex Euphemio Antiocheno, ap. Photium, Biblioth. cod. CCXXIX, p. 790.
 Καὶ ὁ ἐν ἁγίοις δὲ τοῦ Ἰκονίου πρόεδρος Ἀμφιλόχιος οὕτω φησίν· Ὁρᾶται τοιγαροῦν ὅπως καὶ οἱ θεσπέσιοι Πατέρες ὁμοούσιον εἰρήκασι τὸν Υἱὸν τῷ Πατρὶ κατὰ τὴν θεότητα, καὶ ὁμοούσιον τῇ Μητρὶ κατὰ τὴν ἀνθρωπότητα, διπλοῦν τὴν οὐσίαν ἤτοι κατὰ τὴν φύσιν· οὐ διπλοῦν δὲ τὴν ὑπόστασιν.

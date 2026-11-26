@@ -1,17 +1,17 @@
 ---
-id: pl.201.177
-sigla: pl.201.letters-of-aimery-patriarch-of-antioch
+id: pl.201.177.la
+work: pl.201.177
 title: "Letters of Aimery, Patriarch of Antioch"
-work: "Letters of Aimery, Patriarch of Antioch"
 creator: "Aimery of Antioch; Terric of the Templars"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 201"
+authority-type: father
+edition: "PL 201"
 columns: "201–1409B"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/177.xml)"
 status: current
-anchors: "sigla.reference — {#pl.201.colN}"
+anchors: "migne-column — {#pl.201.colN}"
 ---
 
 # Letters of Aimery, Patriarch of Antioch
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.201.colN}"
 **Author**: Aimery of Antioch; Terric of the Templars  
 **Series**: PL 201  
 **Columns**: 201–1409B  
-
 [201] {#pl.201.201}
 Epistolae Aimerici patriarcha Antiochenae
 EPISTOLAE

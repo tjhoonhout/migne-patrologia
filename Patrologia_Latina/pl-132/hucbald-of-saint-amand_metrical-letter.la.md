@@ -1,17 +1,17 @@
 ---
-id: pl.132.5881
-sigla: pl.132.metrical-letter
+id: pl.132.5881.la
+work: pl.132.5881
 title: "Metrical Letter"
-work: "Metrical Letter"
 creator: "Hucbald of Saint-Amand"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 132"
+authority-type: father
+edition: "PL 132"
 columns: "132–1048C"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5881.xml)"
 status: current
-anchors: "sigla.reference — {#pl.132.colN}"
+anchors: "migne-column — {#pl.132.colN}"
 ---
 
 # Metrical Letter
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.132.colN}"
 **Author**: Hucbald of Saint-Amand  
 **Series**: PL 132  
 **Columns**: 132–1048C  
-
 [132] {#pl.132.132}
 Epistola metrica
 HUCBALDI MONACHI EPISTOLA METRICA AD CAROLUM CALVUM IMPERATOREM. Mittit ei Milonis magistri sui carmina de laude parcitatis .(Apud Marten., Thes. Anecd., tom. I, col. 45.)
@@ -35,7 +34,7 @@ Milonis Elnonensis monachi Praefatio ad Carolum regem in librum metricum de laud
 Glorioso regi CAROLO MILO supplex.
 
 
-[132] {#pl.132.132}
+[132] {#pl.132.132.2}
 Principibus priscis vatum placuisse Camenas Novimus, et sumptos tali pro munere honores. Virgiliusque suum calamo trivisse labellum Non doluit, quoniam amissos servavit agellos. Naso, Tomitanis peregrinus exsul in oris, Carmine multiplici mulcebat principis aures. Porphyrium variis quae pinxit metra tabellis Solvere exsilio biathanaton ore putentem; Christicolis vomuit quia plurima probra nefandus, Conqueror auxilium vos huic tribuisse Camenas. Tarquinius Priscus, Cumanae scripta Sibyllae Empturus, pretii pondus causatur enorme, Et dari detrectat quod vates avara requirit: Sed tribus exustis nimio discrimine libris, Sex reliqui sero pretio taxantur eodem. Graeculus Augusto cum ferret xenia metri, Et caperet nullum tanto de principe donum, Non ille audaces compescuit ante Camenas, Donec ab Augusto elicitis vel versibus, ipsi Redderet oblato geminos pro carmine nummos, Distichon accipiens, pauperque minuta rependens, Se largum memorat, regem condemnat avarum. Post oblatus ei corvus dum voce salutans Spernitur, has deflens effundit ab ore querelas, Impensas operas memorans periisse, nec ullum Solamen bajulo se posse rependere egenti, Sicque negata prius commercia plura reportat. Milo poeta tuus, rex illustrissime regum, Corvus ego crocitans humili te voce saluto, Perfidus ille Noe non qui pia claustra refugit, Sed qui mane pium pavit, qui vespere vatem, Multiplici vestro quia mens mea fervet amore, Hoc satis exiguum transmitto thema, precorque Ut tibi tuta salus et perpes gloria cuncto Tempore sit vitae, donec translatus ad astra Cum Christo maneas, vigeas cum regibus almis, Sitque ex te genitis felix successio regni. Carmina lege carent, si praemia nulla merentur.
 
 

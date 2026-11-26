@@ -1,17 +1,17 @@
 ---
-id: pl.170.8622
-sigla: pl.170.poem-on-the-journey-and-death-of-eginon
+id: pl.170.8622.la
+work: pl.170.8622
 title: "Poem on the Journey and Death of Eginon"
-work: "Poem on the Journey and Death of Eginon"
 creator: "Udascalcus of St. Ulrich in Augsburg"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 170"
+authority-type: father
+edition: "PL 170"
 columns: "170"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/8622.xml)"
 status: current
-anchors: "sigla.reference — {#pl.170.colN}"
+anchors: "migne-column — {#pl.170.colN}"
 ---
 
 # Poem on the Journey and Death of Eginon
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.170.colN}"
 **Author**: Udascalcus of St. Ulrich in Augsburg  
 **Series**: PL 170  
 **Columns**: 170  
-
 [170] {#pl.170.170}
 Carmen de itinere et obitu Eginonis
 UDALSCALCI CARMEN DE ITINERE ET OBITU EGINONIS ABBATIS S. UDALRICI AUGUSTAE.

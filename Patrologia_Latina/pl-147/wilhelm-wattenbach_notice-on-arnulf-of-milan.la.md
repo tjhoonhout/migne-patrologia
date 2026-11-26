@@ -1,17 +1,17 @@
 ---
-id: pl.147.8863
-sigla: pl.147.notice-on-arnulf-of-milan
+id: pl.147.8863.la
+work: pl.147.8863
 title: "Notice on Arnulf of Milan"
-work: "Notice on Arnulf of Milan"
 creator: "Wilhelm Wattenbach"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 147"
+authority-type: father
+edition: "PL 147"
 columns: "147"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/8863.xml)"
 status: current
-anchors: "sigla.reference — {#pl.147.colN}"
+anchors: "migne-column — {#pl.147.colN}"
 ---
 
 # Notice on Arnulf of Milan
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.147.colN}"
 **Author**: Wilhelm Wattenbach  
 **Series**: PL 147  
 **Columns**: 147  
-
 [147] {#pl.147.147}
 Notitia in Arnulfum
 NOTITIA IN ARNULFUM.Apud PERTZ, Monumenta Germaniae historica, Script. tom. VIII, pag. 1, prooem. ad Arnulfi Gesta archiepiscoporum Mediolanensium, edente W. Wattembach.
@@ -27,55 +26,55 @@ NOTITIA IN ARNULFUM.[Apud PERTZ, Monumenta Germaniae historica, Script. tom. VII
 Arnulfus Mediolanensis rerum quae saeculo XI ad a. usque 1077 Mediolani acciderunt, scripsit historiam, oculatus ipse testis, praemissa brevi rerum post a. 925 gestarum narratione. De ipso nihil praeter ea quae ex hoc opere concludere licet, habemus compertum. Nomen et genus I, 8, indicavit, ubi de Arnulfo I archiepiscopo (970-974) locutus, haec addit: cujus aequivocus existo gestorum scriptor ego praesentium, fratris vero illius pronepos verus. Itaque cum Mediolanensium ordines ita inter se essent distincti ut capitaneorum aestimatio duplo major esset quam vassorum, vassos pari intervallo sequerentur negotiatores, deinde reliqua multitudo 1 , Arnulfum primo ordini accenseri par est. Nam cum decumanorum primicerius de populo natus esset 2 , inter ordinarios regum principum et capitaneorum filii erant 3 ; archiepiscopos vero qui de ordinariorum numero legendi essent 4 , nunquam per haec saecula, ex quo inter Italiae 5 principes primum locum obtinuerunt, ex genere capitaneis inferiore sumptos esse, et per se verisimile est, et Widonis monstrat electio, cui id ipsum quod de vassorum ordine esset 6 , maximas excitavit molestias. Accedit quod ipse Arnulfus nobilitatem generis non uno loco manifesto prodit cum et causae nobilium aperte faveat 7 , et humiliter natos appellet quos alii tanquam nobiles praedicant 8 , milites scil. minores, de capitaneis autem cum moderatione loquatur 9 , quorum sublimitatem ex imo loco mirabundus suspicit Andreas monachus, qui Arialdi Vitam scripsit. Quod si observaveris, multae evanescent difficultates, cum pugnare inter se videantur aequalium scriptorum assertiones, qui tamen, verbis usi diversis, in rebus consentiant.--Clericusne an laicus fuerit Arnulfus, certo testimonio non constat 10 , sed totum scribendi genus, scientia rerum ecclesiasticarum et animus in causis clericorum semper occupatus, a laicis tanquam ab extraneis aversus, vetant ne pro laico ipsum habeamus. A. 1077 legationi a populo Mediolanensium ad papam directae, quo Ecclesiae Romanae reconciliarentur, sese interfuisse narrat V, 9. Neque enim ipse a causa caeterorum immunis fuerat, clericis favens conjugatis, sed tunc de praeteritis, inquit, satisfaciens, in futuro castigari promisit. Nimirum homo verecundus et suo ipse judicio diffisus, res autem novas et Herlembaldi furorem aversatus, antea cum plurimis sui ordinis viris senserat, quamvis non omnia eorum gesta sibi probari fateretur 11 ; postremo autem arctiorem Ecclesiae disciplinam ipse probavit. Sed cum magni momenti et quam maxime memorabiles ei turbae illae viderentur, quibus totus Ecclesiae Mediolanensis status immutatus est, post Attonis electionem a. 1072 factam ad eas litteris consignandas se convertit, non cupiditate famae, sed ne rerum memoria intercideret, quae civibus suis postea foret pretiosa. Ad praesens enim sub modio recondi opus voluit, suo postea tempore promendum, sed fines urbis nunquam excessurum 12 . Tamen hoc statim tempore vulgatum fuisse videtur, cum tres priores libri, quos solos tunc absolverat, per se descripti sint, quanquam Landulfum nullam ejus notitiam habuisse apparet. Arnulfus autem postea et quartum librum addidit et quintum, licet non uno tempore scriptos, cum a priore sententia sensim recederet, donec tandem, ut diximus, Romanae reconciliaretur Ecclesiae. Simul initio operis praemisit praefatiunculam--si modo ab ipso venit--cum nominibus regum et archiepiscoporum, et in prioribus aliqua mutavit, quae non magni sunt momenti, ejusmodi tamen ut auctoris manum prodant 13 . Substitit ipso illo a. 1077, cum longo schismati finis esset impositus: grandaevus ipse cum res post a. 1018 gestas videndo se cognovisse dicat.
 
 
-[0281C] {#pl.147.0281c}
+[281C] {#pl.147.281c}
 Fides Arnulfi editoribus Palatinis satis mala visa est, cum hominem haereticum pro mendaci haberent, neglecta accuratiore inquisitione; sed jam in Muratorii praefatione satis accurate scripsisse dicitur, quod quam verum esset, singula perscrutatus Giulini expertus est. Neque vero minus judicium ejus laudandum videtur, cum simplici modo quae audivit primo, deinde visa retulerit 14 , spretis vulgi fabellis, quas cupide Landulfus conquisivit. Exordium sumpsit a regno Hugonis Italiae regis, et quae post haec ad sua usque tempora in regno acciderunt, Mediolanensia tamen potissimum respiciens, libro I breviter perstrinxit, libris nullis adjutus, sed audita tantum, ut ipse ait, utcunque exsufflans 15 . Veniam igitur libenter tribuemus, si in his quandoque erravit, cum res scitu dignas solus servaverit et scienter a vero declinavisse nusquam argui possit. Auctorum autem idoneorum copia viro tam nobili genere orto deesse non poterat. Cum ita viam sibi munivisset, post a. 1018 ea quae ipse videndo cognovit, ex abundanti, ut ait, eructare studuit. Adhibuit autem ad scribendum acta synodi Romanae a. 1027 16 , constitutiones a legatis Romanis Mediolani factas 17 , et epistolas pontificum 18 ; litteras vero parti adversae Roma directas commemorat quidem III, 17; IV, 2, sed inspexisse non videtur. Omnia vero quae ex his servata sunt fidem ejus confirmant, et cum a Landulfo, ejusdem partis scriptore, saepissime recedat, ubique fere in rerum gestarum narratione consentit cum Andrea abbate postea Vallis Umbrosae, Arialdi discipulo et fautore fervidissimo, et cum Bonizone 19 parti pontificiae prorsus addicto. Quod profecto summum est bonae ejus fidei documentum, cum nusquam dissimulaverit sibi Arialdi et reliquorum motus vehementer displicere; ita tamen cautus et moderatus, ut vel de Landulfo judicium ferre recusaret 20 et clericos ex parte in culpa fuisse concederet 21 . Neque enim meliori cleri disciplinae repugnabat, ne Romano quidem pontifici se volebat opponere, sed res tumultarie gestas, laicorum de clericis judicia, et subjugationem Ecclesiae Mediolanensis abominatur 22 . Pacem autem per legatos Romanos a. 1067. compositam laudat III, 21. Haec igitur scripsit cum adhuc turbae illae durarent 23 , vivente Herlembaldo 24 et Alexandro II 25 , nondum consecrato Gotofredo 26 , id est ante ver anni 1073. Deinceps silentium servare sibi proposuerat, sed cum turbae modum viderentur excedere, tamen calamum resumpsit, ne memoria rerum periret. Addidit igitur librum IV, quo narrationem ad Herlembaldi mortem (1075) deduxit, finem schismatis ut tunc putabat. Finito autem opere ingenue protestatur se solo veritatis studio ductum scripsisse, neque a doctrina eorum qui venalitatem ordinum sacrorum et incontinentiam sacerdotum impugnarent dissentire, sed modum quo omnia gesta essent improbare. Et cum hoc jam pugnet cum nonnullis quae antea protulit, sequenti capite 13 diserte addit se aliter nunc quam prius sentire, atque erubescere cum scriptis scribenda conferat: nec barbarismos in verbis egisse, sed aliorum dicta vel facta temere judicasse, cum soli Deo cordium revelentur occulta. Ubi animadvertas, quaeso, eum non factorum perverse narratorum, sed judicii tantum incaute prolati reum se confiteri. Mendacii vero notam primo libri V capite iterum respuit.--Post haec pauca addit de Thedaldi electione et de Heinrici IV cum Gregorio dissensione, jam aperte professus Romanam nunquam erravisse Ecclesiam 27 , donec peracta Mediolanensium cum papa reconciliatione opus clauditur.
 
 
-[0283A] {#pl.147.0283a}
+[283A] {#pl.147.283a}
 Scribendi genere usus est simplici et satis puro, etsi curules quadrivii rotas nunquam se conscendisse fatetur. Sallustium tamen legisse videtur 28 . Orosium III, 2, citat, IV, 11, tomum Etymologiarum. Aequales verborum sonos in fine sententiarum repetitos, quod temporis illius hominibus pulchrum esse videbatur, saepe apud eum invenimus. In temporum descriptione parum curae posuit. Brevitati ita studuit, ut plurima quae scire velimus reticuerit, cum prolixiores Landulfi narrationes et obscurae sint et fide parum dignae. Itaque factum est ut ii qui postea de rebus Mediolanensium scripserunt, dum penuriam rerum nobis traditarum supplere cuperent, a Landulfo et Gualvaneo de la Flamma, homine omnium mendacissimo, in errores abduci se paterentur, quod vel comiti, Giulini nonnunquam accidit, qui plurima egregie illustravit. Post hunc vir doctissimus Fumagalli aliqua accuratius tractavit; de iis vero quae ad reipublicae Mediolanensis statum pertinent, novissime multa disputata sunt a viris cll. H. Leo 29 qui non raro et Flammae commentis et suis ipsius opinionibus nimium tribuisse videtur, et A. de Bethmann-Hollweg 30 qui Arnulfum praecipue secutus cautius egit.
 
 
-[0283C] {#pl.147.0283c}
+[283C] {#pl.147.283c}
 De codicibus manuscriptis haec nobis transmisit C. L. Bethmann, qui in itinere Italico eos in usum editionis novae convertit.
 1) Schonbornianus, Pommersfeldae servatus, n. 2802, mbr. qu., saec. XIII in Italia scriptus, continet Arnulfum manu continua exaratum, tum alia manu Ottonem Morenam. Neque libri neque capita distinguuntur, neque capitum indices leguntur; at ubi in reliquis capita incipiunt, hic codex plerumque majori littera posita novam lineam incipit. Textus egregius, quem ubivis fere secuti sumus.
 
 
-[0283D] {#pl.147.0283d}
+[283D] {#pl.147.283d}
 2) Estensis, a cl. Muratorio in usum vocatus, saeculo XIII, certe non antiquior, cujus specimen dedit Mur. SS. IV, p. 5. Inscriptiones capitum quas ex hoc codice Mur. recepit, cum in reliquis codicibus desint et a librario additae esse videantur, quales etiam in cod. 1 passim in margine ascriptae reperiuntur, initio quidem inter varias lectiones adnotavimus, postea prorsus abjecimus. Codicem quo Muratorius in editione sua adornanda potissimum usus est, iterum conferre superfluum videbatur.
 
 
-[0284A] {#pl.147.0284a}
+[284A] {#pl.147.284a}
 [3] Sitonianus, cujus apographum beneficio Joannis de Sitonis Leibnitius nactus est; aliud exemplar ex eodem codice Muratorius a. 1699 apud Camillum Sitonum, Joannis patrem, transcripsit, quod postea ope cod. Estensis emendavit. Tertius et quartus liber ibi in unum contracti sunt; capitum inscriptiones nullae. Nos quae apud Leibnitium pariter ac Muratorium leguntur 3 signavimus, quae L. solus habet, 3a.
 [4] Archinteus ex quo duos ultimos libros descripserunt 5*. B2*. cf. ad III fin. Eodem, deficiente Papiensi, J. P. Puricellus usus est 31 . Quatuor libris distinctus fuisse videtur, ita ut III et IV unum efficiant, v quartus vocetur. Proxime accedit ad textum Muratorianum, itaque ad 2. 3. Capitum distinctio nulla.
 
 
-[0284B] {#pl.147.0284b}
+[284B] {#pl.147.284b}
 [5] Metropolitanae eccl. Mediolanensis, Landulfum, Arnulfum, catalogum archiepiscoporum, a Murat. IV, 141, editum, continens 32 , habuit tantum tres priores libros, sed propter verborum cum prioribus similitudinem his est adnumerandus, et initio habet prologum et catalogos. Hic a Sociis Palatinis adhibitus est, sed nunc frustra a Bethmanno quaesitus.
 5*) Cod. sereniss. ducis Littae Mediolanensis, a. 1703 exaratus, chart. folio, manu continua, continet Arnulfum, Landulfum seniorem et juniorem, tum alia quaedam manu alia alligata. Arnulphi tres priores libros ex 5 descripsit, IV et V ex 4.
 
 
-[0284C] {#pl.147.0284c}
+[284C] {#pl.147.284c}
 Hi igitur codices, excepto 5, totum opus complectuntur, et initio praemittunt prologum cum nominibus regum et archiepiscoporum; quae desunt codicibus quos B. vocamus, tres tantum libros priores continentibus, verbisque ita nonnunquam a caeteris recedentibus, ut priorem operis editionem facile agnoscas.
 B1) Cod. Francisci Castelli s. Mediol. ecclesiae ordinarii 1574, deinde A. D. archipresbytero Mediol. Octaviano Forrerio, post capituli Mediolanensis, denique a. 1822. relatus inter Ambrosianos n. 89, mbr. qu., s. XIV manu continua exaratus, 33 columnis binis. Continet Landulfum et post hunc Arnulfum; assuti sunt quaterniones 4 manus plane alius, Landulfum juniorem et passionem S. Arialdi continentes. Hic est ille quem Socii Palatini M vocant, sed parum accurate contulerunt. Membrana ex parte rescripta est; quae deleta sunt, characterem diplomatum s. XIII exhibent omnia; ex quibus legendum est: Datum ut supra. Libros habet tres, rubro praescriptos; capitum distinctio nulla, sed signa eorum rubra saepissime textui continuo interposuit scriba, prout ipsi placuit. Codex quem descripsit, hic illic correctus erat, ita ut melior vox esset superposita cum verbo vel, quod non intelligens scriba vocem utramque in textum recepit. Textus multo minus bonus quam reliquorum. Ad marginem manus s. XVI saepius quaedam adnotavit, chronologica maxime.
 
 
-[0285A] {#pl.147.0285a}
+[285A] {#pl.147.285a}
 B 1 *) Ambros. n. 128, chart. qu., s. XVII ex., Landulfum continet et post hunc Arnulfum, quem exscripsit ex B 1; nullius ergo momenti.
 [B 2.] Papiensis, ex quo J. P. Puricellus aliqua protulit in Mon. Basil. Ambrosianae 34 , plura in libro de SS. Arialdo et Herlembaldo. Ex hoc fluxit.
 B 2*) Ambrosianus 157, ch. fol., antea. 1675 Petri Pauli Boschae manu exscriptus ex ms. quodam « quod accepi a d. Matheo Valerio Carthusiae Papiensis priore. Sed illud tantum tres priores libros continebat . . . quartum librum nactus sum in alio exemplari quod . . . suppeditavit comes Octavius Archintus. » Ad litteram fere cum B 1 convenit, sed aliquoties habet quae illi desunt, ita ut ex ipso B 1 nequeat esse descriptus. Capita in Papiensi non distincta fuisse Boscha dicit.
 
 
-[0285B] {#pl.147.0285b}
+[285B] {#pl.147.285b}
 Arnulfi opus diu in bibliothecis delituit, Mediolanensibus tantum scriptoribus notum, ut Gualvaneo de la Flamma qui s. XIV ex Arnulfo « apud S. Nazarium » in Manipulum Florum--nam alia ejus opera inedita servantur--nonnulla transcripsit, sed tanta usus licentia, ut ad verba Arnulfi cognoscenda nullius sit utilitatis; s. XV ex. Tristanus Calchas eum inter auctores suos commemoravit, sed tamen cum reliquis Flammam sequi maluit. Innotuit etiam auctori Vitae Mathildis qui (in Leibnitii SS. RR. Brunsv. l, 694) c. 5, 4, exscripsit ex libro « qui dicitur Copia Landulphi de S. Paulo, » cum quo Arnulfi Historia saepius descripta esse videtur. Postea J. P. Puricellus s. XVII. Arnulfo multum usus est 35 , sed integra ejus Historia primum prodiit a. 1711 inter Leibnitii Scriptores Rerum Brunsvicensium, tomo III, ex apographo Sitoniano 36 . Ejusdem cod. exemplar emendatum ex Estensi Muratorius transmisit sociis Palatinis, qui, additis lectionibus quibusdam codicum metropolit. 5 et B 1, et commentario non spernendo, etsi nunc non multa inde repetere potuerimus, illud ediderunt in coll. Scriptorum RR. Ital. tomo IV, a. 1723.
 
 
-[0286A] {#pl.147.0286a}
+[286A] {#pl.147.286a}
 Tertia jam nostra prodit editio, ad fidem cod. 1 correcta 37 per V. D. Bethmannum, qui cod. B 1 varias lectiones addidit omnes, sola scribendi diversitate praetermissa, cod. 5* eas quae alicujus viderentur esse momenti. Librorum tamen distinctione quam auctor ipse indicat, retenta, capita quae in 1 majoribus litteris distincta sunt, numeris insignivit, qui a priorum editorum divisionibus non ita recedunt, ut diversi numeri addendi fuerint. Quae explicatione egebant, consultis doctorum virorum libris breviter enodare conatus sum, praecipue vero Bonizonis et Andreae Vallumbrosani locos ad nostri narrationem illustrandam et fidem ejus confirmandam idoneos indicavi, et quae illi aliter narrant notavi. Andreae autem Vita Arialdi cum ita in rebus Ecclesiae Mediolanensis et ipsius Arialdi gestis versetur, ut in hanc collectionem recipi non debeat, inde quaecunque ad rerum cognitionem utilia videbantur, exscripsi ex libro J. P. Puricelli de SS. martyribus Arialdo Alciato et Herlembaldo Cotta Mediolanensibus. Med. 1657, fol. Vita Arialdi inde desumpta iterum edita est in Actis SS. Junii V, p. 281-303. Ea quam Puricellus addidit passio B. Arialdi martyris, per anonymum 38 conscripta, ex Andrea et Landulfo tota est desumpta, et tempore multum posteriore scripta esse videtur.
 
 
-[0286C] {#pl.147.0286c}
+[286C] {#pl.147.286c}
 Datum Berolini VI Id. Jun. 1846. W. WATTENBACH.
 
 
-[147] {#pl.147.147}
+[147] {#pl.147.147.2}
 Vide pacem anni 1067, III, 20, commemoratam. Land. II, 35. Arn. I, 3. Land. II, 35. Arn. I, 3. Id est regni Langobardorum, quod ejus aevi scriptores Italiae et regni nominibus appellare consueverunt. Tusciam finibus ejus inclusam fuisse, Provana monstravit, Stud. critici, p. 258. Ut videtur; nam incertum esse non nego; vide Arn. III, 2; Land. III, 3. Quod jam comes Giulini animadvertit, Memorie di Milano, III, 363. III, 2, 10. Ut de Landulfo et Herlembaldo III, 10, 16. Nisi forte verba I, 1, fidei, tamen servus catholicae, ita interpretari velis ut clericum ibi se profiteatur. Arnulphus subdiaconus subscripsit sponsioni Widonis archiepiscopi a Petro Damiani servatae (v. infra III, 14) ap. Baronium ad a. 1059, § 55. Aliae editiones hoc nomen, quod fortasse ab historico nostro subscriptum est, omittunt. III, 14. I, 1. I, 3, 6, 9, 11, 16, 20; II, 8, 12, 16; III, 2, 8, 14, 22. Ipse I, 1, pollicetur verbis prolatam communibus simplicem gestorum narrationem, quae nostri reges nostrique gessere pontifices, nostri quoque concives in urbe Mediolano vel extra, compatriotae vero nostri in regno Italico, quae ipse vidi vel quemadmodum a videntibus vel paulo ulterius audivi. II, 1, Semel I, 3, privilegia Ecclesiae citat. II, 5. III, 14, 21. III, 12, 20, 22. Libro ad amicum, quem Oefele edidit inter SS. Rerum Boicarum, t. II. III, 16. III, 14. III, 12, 13, 16, 17. III, 8. C. 16, 17. C. 17. III, fin. V, 7. V, 9. Entwicklung der Verfassung der Lomb. Staedte. Hamb. 1824, 8. Ursprung der Lombardischen Staedtefreiheit. Bonn, 1846, 8. Mon. Basil. Ambr., p. 461. Eodem omnia charactere scripta, itaque a. 1176 posterior; v. Murat. Anecdota I, 237. Scripturam et characterum formam hujus cod. et cod. B 1. unam pene et eamdem esse, p. 238. dicit. Quae repetit SS. IV, p. 51. Cf. Murat. SS. IV, V. p. 303. Codd. 4, B 1 (V. Mon. Ambr. p. 417. De SS. martyribus p. 10) et B 2. Repetita in t. IV Thes. Burmanniani 1772. Cujus scribendi rationem per omnia sequimur, etsi Italorum s. XIII morem sequitur: nam Arnulfus quomodo verba scripserit nescimus. Diphthongum tamen pro simplice vocali e restituimus. Quem pro Landulfo a S. Paulo habuit Puricellus, nullis idoneis argumentis nisus, ut jam Giulini animadvertit IV, 18. Recentiorum tamen nonnulli incaute illum sunt secuti.

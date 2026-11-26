@@ -1,17 +1,17 @@
 ---
-id: pg.005.98
-sigla: pg.5.fragments-of-second-century-anonymous-authors-plures-anonymi
+id: pg.005.98.grc
+work: pg.005.98
 title: "Fragments of Second-Century Anonymous Authors (Plures Anonymi Saeculi II: Fragmenta)"
-work: "Fragments of Second-Century Anonymous Authors (Plures Anonymi Saeculi II: Fragmenta)"
 creator: "Anonymous (2nd century)"
 language: grc
 original-language: yes
-authority-type: patristic
-volume: "PG 5"
+authority-type: father
+edition: "PG 5"
 columns: "1385–1401"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Graeca (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pg/98.xml)"
 status: current
-anchors: "sigla.reference — {#pg.5.colN}"
+anchors: "migne-column — {#pg.5.colN}"
 ---
 
 # Fragments of Second-Century Anonymous Authors (Plures Anonymi Saeculi II: Fragmenta)
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pg.5.colN}"
 **Author**: Anonymous (2nd century)  
 **Series**: PG 5  
 **Columns**: 1385–1401  
-
 [1385] {#pg.5.1385}
 Ἐὰν ἀρνῶνται δῶρα τοὺς προφήτας αὐτῶν εἰληφέναι, τοῦτο ὁμολογησάτωσαν, ὅτι ἐὰν ἐλεγχθῶσιν εἰληφότες, οὐκ εἰσὶ προφῆται· καὶ μυρίας ἀποδείξεις τούτων παραστήσομεν. Ἀναγκαῖον δέ ἐστι πάντας καρποὺς δοκιμάζεσθαι προφήτου. Προφήτης, εἰπέ μοι, βάπτεται (24); προφήτης στιβίζεται; προφήτης φιλοκοσμεῖ; προφήτης τάβλαις καὶ κύβοις παίζει; προφήτης δανείζει; ταῦτα ὁμολογησάτωσαν πότερον ἔξεστιν, ἢ μή. Ἐγὼ δέ, ὅτι γέγονε παρ' αὐτοῖς δείξω. Utrum hæc agere liceat, an secus, Ego vero hæc apud
 
@@ -65,20 +64,12 @@ anchors: "sigla.reference — {#pg.5.colN}"
 Ἅπαντα μέτρῳ (37) καὶ τάξει ὁ θεὸς ποιεῖ, καὶ οὐδὲν ἄμετρον παρ' αὐτῷ, ὅτι μηδὲν ἀναρίθμητον.
 
 ### XI.
-Διὸ καὶ δικαίως, καὶ ἁρμοζόντως τῇ τοιαύτῃ σου τολμῇ ὁ θεῖος πρεσβύτης καὶ κῆρυξ τῆς ἀληθείας ἐμμέτρως ἐπιβεβόηκέ σοι, εἰπὼν οὕτως· 
-Εἰδωλοποιὲ Μάρκε, καὶ τερατοσκόπε,
-Ἀστρολογικῆς ἔμπειρε καὶ μαγικῆς τέχνης,
-Δι' ὧν κρατύνεις τῆς πλάνης τὰ διδάγματα,
-Σημεῖα δεικνὺς τοῖς ὑπὸ σοῦ πλανωμένοις,
-Ἀποστατικῆς δυνάμεως ἐγχειρήματα,
+Διὸ καὶ δικαίως, καὶ ἁρμοζόντως τῇ τοιαύτῃ σου τολμῇ ὁ θεῖος πρεσβύτης καὶ κῆρυξ τῆς ἀληθείας ἐμμέτρως ἐπιβεβόηκέ σοι, εἰπὼν οὕτως· Εἰδωλοποιὲ Μάρκε, καὶ τερατοσκόπε, Ἀστρολογικῆς ἔμπειρε καὶ μαγικῆς τέχνης, Δι' ὧν κρατύνεις τῆς πλάνης τὰ διδάγματα, Σημεῖα δεικνὺς τοῖς ὑπὸ σοῦ πλανωμένοις, Ἀποστατικῆς δυνάμεως ἐγχειρήματα,
 
 
 [1401] {#pg.5.1401}
-“Ἃ σοὶ χορηγεῖ σὸς πατὴρ (39) Σατᾶν ἀεί (40)
-Δι᾽ ἀγγελικῆς δυνάμεως (41) Ἀζαζὴλ (42) ποιεῖν·
-Ἔχων σε πρόδρομον ἀντιθέου πανουργίας (43).
-Καὶ ταῦτα μὲν ὁ θεόφιλος πρεσβύτης· ἡμεῖς δὲ, etc.
-Hæc Irenæus lib. 1, cap. 15, al. 12, p. 80, ed. Massueti.
+“Ἃ σοὶ χορηγεῖ σὸς πατὴρ (39) Σατᾶν ἀεί (40) Δι᾽ ἀγγελικῆς δυνάμεως (41) Ἀζαζὴλ (42) ποιεῖν· Ἔχων σε πρόδρομον ἀντιθέου πανουργίας (43).
+Καὶ ταῦτα μὲν ὁ θεόφιλος πρεσβύτης· ἡμεῖς δὲ, etc. Hæc Irenæus lib. 1, cap. 15, al. 12, p. 80, ed. Massueti.
 
 ### PRŒMIA
 

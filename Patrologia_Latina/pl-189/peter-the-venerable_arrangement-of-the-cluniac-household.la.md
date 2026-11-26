@@ -1,17 +1,17 @@
 ---
-id: pl.189.7517
-sigla: pl.189.arrangement-of-the-cluniac-household
+id: pl.189.7517.la
+work: pl.189.7517
 title: "Arrangement of the Cluniac household"
-work: "Arrangement of the Cluniac household"
 creator: "Peter the Venerable"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 189"
+authority-type: father
+edition: "PL 189"
 columns: "189–1054A"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7517.xml)"
 status: current
-anchors: "sigla.reference — {#pl.189.colN}"
+anchors: "migne-column — {#pl.189.colN}"
 ---
 
 # Arrangement of the Cluniac household
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.189.colN}"
 **Author**: Peter the Venerable  
 **Series**: PL 189  
 **Columns**: 189–1054A  
-
 [189] {#pl.189.189}
 Dispositio rei familiaris Cluniacensis
 DISPOSITIO REI FAMILIARIS CLUNIACENSIS FACTA A DOMNO PETRO ABBATE CLUNIACENSI NONO. (Anno 1150.)BALUZ. Miscell. edit. Luc. in-fol., tom. III, pag. 72.

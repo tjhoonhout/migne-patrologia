@@ -1,17 +1,17 @@
 ---
-id: pl.138.1451
-sigla: pl.138.latin-mass
+id: pl.138.1451.la
+work: pl.138.1451
 title: "Latin Mass"
-work: "Latin Mass"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 138"
+authority-type: father
+edition: "PL 138"
 columns: "138–1336B"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1451.xml)"
 status: current
-anchors: "sigla.reference — {#pl.138.colN}"
+anchors: "migne-column — {#pl.138.colN}"
 ---
 
 # Latin Mass
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.138.colN}"
 **Author**: Uncertain author  
 **Series**: PL 138  
 **Columns**: 138–1336B  
-
 [138] {#pl.138.138}
 Missa Latina
 MISSA LATINA,

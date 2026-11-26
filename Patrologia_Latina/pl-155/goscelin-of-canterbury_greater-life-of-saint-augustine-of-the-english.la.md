@@ -1,17 +1,17 @@
 ---
-id: pl.155.5249
-sigla: pl.155.greater-life-of-saint-augustine-of-the-english
+id: pl.155.5249.la
+work: pl.155.5249
 title: "Greater life of Saint Augustine of the English"
-work: "Greater life of Saint Augustine of the English"
 creator: "Goscelin of Canterbury"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 155"
+authority-type: father
+edition: "PL 155"
 columns: "155"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5249.xml)"
 status: current
-anchors: "sigla.reference — {#pl.155.colN}"
+anchors: "migne-column — {#pl.155.colN}"
 ---
 
 # Greater life of Saint Augustine of the English
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.155.colN}"
 **Author**: Goscelin of Canterbury  
 **Series**: PL 155  
 **Columns**: 155  
-
 [155] {#pl.155.155}
 Vita major S. Augustini Anglorum
 S. AUGUSTINI ANGLORUM APOSTOLI VITA MAJOR.

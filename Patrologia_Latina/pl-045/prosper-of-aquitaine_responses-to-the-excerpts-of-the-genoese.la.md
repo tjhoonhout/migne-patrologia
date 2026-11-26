@@ -1,17 +1,17 @@
 ---
-id: pl.045.7757
-sigla: pl.45.responses-to-the-excerpts-of-the-genoese
+id: pl.045.7757.la
+work: pl.045.7757
 title: "Responses to the Excerpts of the Genoese"
-work: "Responses to the Excerpts of the Genoese"
 creator: "Prosper of Aquitaine"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 45"
+authority-type: father
+edition: "PL 45"
 columns: "45"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7757.xml)"
 status: current
-anchors: "sigla.reference — {#pl.45.colN}"
+anchors: "migne-column — {#pl.45.colN}"
 ---
 
 # Responses to the Excerpts of the Genoese
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.45.colN}"
 **Author**: Prosper of Aquitaine  
 **Series**: PL 45  
 **Columns**: 45  
-
 [45] {#pl.45.45}
 Responsiones ad excerpta Genuensium
 PROSPERI AQUITANI PRO AUGUSTINO RESPONSIONES AD EXCERPTA QUAE DE GENUENSI CIVITATE SUNT MISSA. Liber unus.
@@ -64,5 +63,5 @@ EXC. IX. Sed aiunt, ut scribitis, Neminem posse correptionis stimulis excitari, 
 RESP. Stupeo Sanctitatem vestram, objectionem calumniantium, a persona defensoris gratiae non potuisse discernere; et verba obtrectantium ei ipsi, qui obtrectatoribus suis respondet, aptasse. Haec enim de doctrina catholici viri quidam nequiter et nugatorie jactitabant, quod qui talem Dei gratiam praedicaret, ut fides et obedientia caeteraeque virtutes, et in eis usque in finem perseverantia, nonnisi ex dono Dei haberi posse credantur, consequens esse ut talibus verbis uteretur ad populum, et hujusmodi denuntiationibus omnem liberi arbitrii evitaret industriam. Quod quia piissimus doctor litteris eorum, ad quos scribit, agnoverat; ideo ait: Sed aiunt, ut scribitis; et postea, Ista cum dicunt. Ex hoc ergo potuistis advertere, non ipsum haec dicere; sed eos, de quibus dixit, Sed aiunt, ut scribitis; et, Ista cum dicunt. Quod similiter Apostolus ait, Sicut aiunt nos quidam dicere, Faciamus mala, ut veniant bona (Rom. III, 8) . Inferius autem ubi plenius ad ista respondet, multo manifestius patet, quam haec ab ipso nunquam taliter dicta sint, et quantum ei hujusmodi praedicationis forma displiceat; quam corrigens et mundans atque emendans, tolerabiliorem audientibus facit, quae vera sunt temperans, quae falsa sunt resecans, et post multa adjiciens: Jam vero quod illis verbis connectitur, miror si ullo modo potest in populo christiano quisquam infirmus patienter audire, cum dicitur eis: Et si qui obeditis, si praedestinati estis rejiciendi, subtrahentur obedientiae vires, ut obedire cessetis. Hoc enim dicere, quid videtur aliud esse, quam maledicere, aut mala quodammodo prophetare (De Dono Perseverantiae, n. 61) . Et post haec cum diceret, qualiter de his loquendum esset in populo, proprii sensus verba connexuit, dicens: Illum etiam modum, quo utendum esse in praedestinationis praedicatione nos diximus, loquenti ad populum non existimo debere sufficere, nisi hoc, vel aliquid hujusmodi addat, ut dicat, Vos itaque etiam ipsam obediendi perseverantiam a Patre luminum, a quo descendit omne datum optimum, et omne donum perfectum (Jacobi I, 17) , sperare debetis, et quotidianis orationibus poscere, atque hoc faciendo confidere, non vos esse a praedestinatione populi ejus alienos; quia etiam hoc, ut faciatis, ipse largitur. Absit autem a vobis ideo desperare de vobis, quoniam spem vestram in ipso habere jubemini, non in vobis. Maledictus enim omnis qui spem habet in homine (Jerem. XVII, 5) : et bonum est confidere in Domino, quam confidere in homine (Psal. CXVII, 8) ; quoniam beati omnes qui confidunt in eum. Hanc spem tenentes, servite Domino in timore, et exsultate ei in tremore (Psal. II, 11) . Quoniam de vita aeterna, quam filiis promissionis promisit non mendax Deus ante tempora aeterna, nemo potest esse securus, nisi consummata fuerit ista vita, quae tentatio est super terram (Job VII, 1) : sed faciet nos perseverare in se usque ad hujus vitae finem, cui quotidie dicimus, « Ne nos inferas in tentationem » (De Dono Perseverantiae n. 62) . Videtisne, obsecro, quantum distet hic sermo ab eo quem composuit malignitas obloquentium; qui studuerunt etiam ea quae recte dicit, exquisita verborum fraude corrumpere? De quo idem doctor rectissime ait: Dolosi autem vel imperiti medici est, etiam utile medicamentum sic alligare, ut aut non prosit, aut obsit (Ibid., n. 57) . Et iterum de simili ineptia: Nempe, inquit, hoc verissimum est, ita sane, sed improbissimum, importunissimum, incongruentissimum; non falso eloquio, sed non salubriter valetudini humanae infirmitatis apposito (De Dono Perseverantiae, n. 61) . Non igitur necesse est de his rationem reddere, quae et ab aliis dicta, et ab ipso ostendimus improbata: ita tamen, ut nihil sibi per falsorum admixtionem praeripi pateretur ex veris. Quamvis enim nunquam tam insipienter locutus sit ad populum christianum, et id quod mendax obtrectatio ineptissime finxit, horruerit: pia tamen constantique doctrina abundanter probavit, praedicandam esse Ecclesiae et praedestinationem, in qua est gratiae praeparatio; et gratiam, in qua est praedestinationis effectus; et praescientiam Dei, qua ante saecula aeterna quibus esset collaturus sua dona praescivit. Cujus praedicationis quisquis est impugnator, apertissimus est Pelagianae elationis adjutor. Hoc autem quod in fine posuistis, superiori capitulo, ubi Tyriorum et Sidoniorum mentio facta est, debuit copulari: quia etiam in libri corpore, eidem causae, sine cujusquam diversae disputationis interjectione, connexum est. Unde et responsio, quam praecedentibus subdidi, potest etiam ad ista sufficere: in quibus nulla est obscuritas, si de fide praedestinationis et gratiae Dei, ex qua est omnium bonorum origo perseverantiaque meritorum, hoc teneatur, quod habet veritas.
 
 
-[45] {#pl.45.45}
+[45] {#pl.45.45.2}
 Codex Remigianus, Theudulo. Editi, traditorum. Melius Remigtanus cod., traditoris Remigianus Ms., elationem. Forte addendum, quicumque liberantur.

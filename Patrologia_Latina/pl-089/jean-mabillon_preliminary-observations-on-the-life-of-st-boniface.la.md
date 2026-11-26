@@ -1,67 +1,66 @@
 ---
-id: pl.089.6590
-sigla: pl.89.preliminary-observations-on-the-life-of-st-boniface
+id: pl.089.6590.la
+work: pl.089.6590
 title: "Preliminary Observations on the Life of St. Boniface"
-work: "Preliminary Observations on the Life of St. Boniface"
 creator: "Jean Mabillon"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 89"
-columns: "89–0602D"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 89"
+columns: "89–602D"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6590.xml)"
 status: current
-anchors: "sigla.reference — {#pl.89.colN}"
+anchors: "migne-column — {#pl.89.colN}"
 ---
 
 # Preliminary Observations on the Life of St. Boniface
 
 **Author**: Jean Mabillon  
 **Series**: PL 89  
-**Columns**: 89–0602D  
-
+**Columns**: 89–602D  
 [89] {#pl.89.89}
 Observationes praeviae in Vitam S. Bonifacii
 OBSERVATIONES PRAEVIAE IN SEQUENTEM S. BONIFACII DUPLICEM VITAM.(Mabill. Act. SS. Ben. saec. III, p. 2.)
 1. Quem Anglo-Saxones patria lingua Winfridum seu Winfrethum, Latini dein molliori vocis sono Bonefacium Bonifaciumve appellavere, eum varii commendaverunt scriptores. Primus occurrit Willibaldus ejus discipulus, idem ipse (ut videtur) Eistetensis episcopus primus, qui libro singulari praeceptoris sui gesta complexus est. Ruthardus deinde monachus, Fulda Hirsaugiam missus, duobus libris heroico carmine sancti martyris passionem scripsit, ut prodit Trithemius in Chronico Hirsaugiensi. Ruthardus floruit principatu Ludovici Augusti, qui cum Ruthardum post mortem Haimonis episcopi vellet in locum ejus Halverstadensis Ecclesiae ordinare pontificem, consentire noluit, dicens notabile verbum:--Da episcopatum alteri qui sit idoneus, ego quietem vitae regularis et studium Scripturarum omnibus divitiis et honoribus mundi incomparabiliter duxi praeferendum. Tertius Vitae Bonifacianae scriptor est Othlonus monachus. Quartus anonymus quidam, coenobii Fuldensis (ut videtur) monachus. Hic duplicem damus de sancto Bonifacio scriptionem, Willibaldi scilicet atque Othloni, quod utraque ad perfectam gestorum ejus notitiam necessaria videatur. Agunt praeterea de sancto Bonifacio Lupus, in Actis sancti Wigberti abbatis; Lieudgerus, in Vita sancti Gregorii abbatis et rectoris Ecclesiae Trajectensis; Ratbodus ejusdem Ecclesiae antistes, testante Trithemio, in libro de Scriptoribus ecclesiasticis; Joannes Gerbrandus, Joannes de Beka et Willelmus Heda in historiis suis; quibus praeferendus Rabanus Maurus, qui carmen quoddam de sancto Bonifacio composuit. Quin etiam e Lutheranis Joannes Leznerus ejusdem sancti martyris Acta Germanico idiomate vulgavit illustravitque. De Willibaldo, Othlono et anonymo hic pauca praemittenda.
 
 
-[0599C] {#pl.89.0599c}
+[599C] {#pl.89.599c}
 2. Willibaldus, Vitae Bonifacianae scriptor primarius, aetatem suam indicat in praefatione quam Megingozo Wirtziburgensi et Lullo Moguntiacensi episcopis, Bonifacii discipulis, nuncupat, ubi se ipse presbyterum vocat. Hinc dubium oritur, an Willibaldus iste sit Willibaldus Eistetensis episcopus primus, Bonifacii itidem discipulus, maxime cum hujus Vitae conditor Willibaldus, agens de episcopali ordinatione Willibaldi et Burchardi, eos bonae industriae viros appellet, modestius forsan de se dicturus, si is ipse fuisset Willibaldus. Christophorus Browerus, in observationibus ad Acta sancti Gregorii rectoris Trajectensis, alia in hoc dubium conjicit argumenta minoris momenti. Existimo tamen Willibaldum Eistetensem episcopum istius scriptionis auctorem esse, ut qui, paucis cum Bonifacio annis commoratus, potius ab aliis accepta, quam visa a se relata dicit in praefatione. Nec obstat quod presbyteri duntaxat usurpat nomen, quod et ipsum solum ei tribuit Notkerus, in Martyrologio, Nonis Junii. Nec modestiae leges excedit, dum se simul et Burchardum bonae industriae viros appellat, quod elogium potius ad Bonifacii ordinantis, et Burchardi, quam sui ipsius commendationem adhibuit. Denique in calce Vitae a se scriptae hanc clausulam ipse apposuit: Ego Willibaldus episcopus, etc.
 
 
-[0600B] {#pl.89.0600b}
+[600B] {#pl.89.600b}
 3. Inferior aetate fuit Othlonus, qui illustrandis sancti Bonifacii gestis bonam navavit operam, conquisitis ac relatis ipsius Bonifacii aliorumque epistolis, quae ad rem pertinere videbantur. Othloni nomen, quod diu latuerat, Henricus Canisius in Rebdorfensis monasterii Codice ms. deprehendit in haec verba: Incipit prologus venerabilis presbyteri Othloni et M. S. coenobii Bonifacii in Vitam ipsius, id est, prout Canisius divinavit, monachi coenobii sancti Bonifacii. Monachum fuisse Othlonum satis patet ex praefatione, dum non solum fratres Fuldenses vocat, sed et se ipse illosque et infimos et spectaculum factos mundo ait. Germanus natione fuit, ut constat ex libri primi cap. 38. Nostra autem dico, inquit, quae pro patribus nostris, Germanis scilicet, salvandis scripsit Bonifacius. Non tamen Fuldensis coenobita fuisse videtur, quod Fuldenses monachos in praefatione alloquens, coenobium vestrum nominat. Sed tamen ex aliquo monasterio sancti Bonifacii, quem Patronum nostrum appellat. Othlonus vixit circiter initium saeculi XII, ex prologo Vitae, quam in duos libros distinxit.
 
 
-[0600C] {#pl.89.0600c}
+[600C] {#pl.89.600c}
 4. Ruthardo praetermisso, cujus libri duo necdum prodierunt in lucem, pauca dicenda de anonymo, cujus lucubratio in ms. Codice Compendiensi incipit ab his verbis: Postquam gens Anglorum inclyta per sancti Gregorii pontificis Romanae urbis dogmata, etc. Eam lucubrationem ex integro reddere non visum est operae pretium, tum quia deficit in multis, tum quia nonnullis mendis respersa est. Bonifacii siquidem ex Britannia in Frisiam protectionem unicam describit, omissa reversione in patriam. Tum primam Bonifacii peregrinationem Romanam post navatam cum sancto Willibrordo operam remittit. Quaedam tamen in notis et in appendice primae Vitae ex eo auctore adducimus.
 
 
-[0600D] {#pl.89.0600d}
+[600D] {#pl.89.600d}
 5. Bonifacii sanctimoniam praedicant veterum fastorum scriptores, Wandalbertus, Usuardus, Rabanus, Ado, et Notkerus. Wandalberti haec verba sunt Nonis Junii: Nonis antistes fulget Bonifacius, Anglis Editus, ad Christum Oceani qui traxit alumnos, Frisonum puro submittens colla lavacro.
 6. Anglo-Saxonem fuisse Bonifacium, non Scottum ex Hibernia ortum, ut volunt Marianus et Trithemius, constat tum ex recitatis Wandalberti verbis, tum ex ipsius Bonifacii Actis propriisque epistolis. Legenda ejus epistola apud Othlonum, in lib. II, cap. 1, in qua Bonifacius haec scribit: Synodus et Ecclesia in qua natus et nutritus fui, id est in transmarina Saxonia, seu West-Saxonia, cujus episcopus erat Daniel, a quo litteras commendatitias ad Romanum pontificem accepit. Ergo Bonifacius natus est in Saxonia occidentali, et quidem in hodierno comitatu Devoniae, urbe Cridianto, Crediton, seu Kirton, quae quondam sedes episcopalis, ab Exona sex circiter milliaribus distat. Id quod ex popularium traditione et virente memoria Guillelmus Camdenus et Joannes Spedus affirmant in descriptione Devoniae.
 
 
-[0601A] {#pl.89.0601a}
+[601A] {#pl.89.601a}
 7. Bonifacii parentes, quos nobis ignotos esse voluit antiquorum silentium, vanis conjecturis inquirere non vacat, certe nec decet. Qui regium ei genus tribuunt, et sanctorum Willibaldi et Wnebaldi consanguineum dicunt, nullo argumento nituntur legitimo. Illud exploratum quod anonymus Vitae conditor tradit, nobili prosapia oriundum fuisse Bonifacium, qui Leobgithae sanctimoniali affinitate conjunctus erat. Sic enim Leobgitha in epistola quadam ad Bonifacium, ordine 36 inter Bonifacianas: Rogo tuam clementiam, ut memorare digneris prioris amicitiae, quam jamdudum cum patre meo copulasti, cujus vocabulum est Tinne in occiduis regionibus, qui nunc ante octo annorum curriculum ab hac luce subtractus est, ut pro anima illius preces offerre Deo non renuas; nec non et matris meae memoriam commendo tibi, quae est cognominata Ebbe, quae tibi, ut melius nosti, consanguinitatis nexibus copulatur, et adhuc laboriose vivit, et diu valide ab infirmitate oppressa est. Ego unica filia sum ambobus parentibus meis. Haec est Leobgitha, aliis Lioba dicta, quae, a sancto Bonifacio in Germaniam advocata, Bischofheimensi Parthenoni praefecta, morum sanctitate floruit, uti in ipsius Actis videbimus, ad annum 767.
 
 
-[0601B] {#pl.89.0601b}
+[601B] {#pl.89.601b}
 8. Abbatem fuisse Bonifacium in patria negant Willibaldus et Othlonus. Et tamen Egburga sanctimonialis abbati sancto veroque amico Winfredo epistolam 101 inscribit. Id si verum est, eum brevi tempore abbatis gessisse dignitatem constat, antequam in Frisiam secundo trajiceret. Eidem jam in cismarinis partibus constituto, et archiepiscopo incertae sedis ordinato, Sigebaldus rex occidentalium Saxonum scripsit epistolam 49 in haec verba: Primitus subnixis precibus acsi progeniculans flexis poplitibus ut indulgeas obsecro petitionem meam, quam rogavi te per tuum presbyterum nomine Eobo, id est ut tu meus esses episcopus cum meo episcopo Daniele. Quam tamen dignitatem recusavit, ne gentilium conversioni deesset.
 
 
-[0601C] {#pl.89.0601c}
+[601C] {#pl.89.601c}
 9. Bonifacius a Gregorio II Romano pontifice episcopus absque certa sede ordinatus videtur. Et tamen Willibaldus non semel meminit dioecesis et Ecclesiarum Bonifacio commissarum, antequam vir sanctus sedi Moguntiacensi addictus esset. Post acceptam enim ordinationem archiepiscopalem, postque pios profectus apud Hassos et Bajoarios, Bonifacius ad fratres suae dioecesis migravisse, cap. 8, et cap. 9, ad proprias rediisse Ecclesias, populique sibi commissi curam gessisse, dicitur. Quod certe dici non potest de sede Trajectensi, quam eo tempore sanctus Willibrordus superstes occupabat. Rectius id interpretandum videtur de Hassis, Turingis, vicinisque regionibus, ad quas Bonifacius praecipue missus fuerat. Et quidem ex Zachariae epistola ab Othlono in lib. II, cap. 14, relata, discimus hucusque, id est paulo ante annum 751, Bonifacium sibi cathedralem sedem minime vindicasse; quod etiam Hincmarus, in epistola, seu opusculo, 44, cap. 20, confirmat. Gregorius, inquit, a primo secundus, sed et tertius Gregorius, Winfrid, cognomento Bonifacium, legatum apostolicae sedis, ad reformandam Christianam religionem primo presbyterum, postea vero episcopum ordinatum direxerunt, cui per annos XXV in eadem praedicatione sine cardinali sede laboranti praefatorum successor Zacharias papa inter caetera in privilegio sibi directo scripsit atque firmavit ad locum. Moguntiam scilicet, cujus sedem, abjecto Gewiliebe, obtinuit. Verumtamen illud movet, quod Bonifacius Moguntinae Ecclesiae archiepiscopus factus, Gregorium ad Trech ordinasse dicitur, tum apud Othlonum, in lib. I, cap. 38, tum apud sanctum Liudgerum, in Vita ipsius Gregorii. Siquidem Bonifacius Willibrordo, Bonifacio Gregorius in Trajectensis Ecclesiae regimen successisse feruntur his Liudgeri verbis: Migrante ad Dominum de hac luce sancto Willibrordo, successit sanctus Bonifacius, cui et successit pius haeres ejusdem Gregorius. At fides potius habenda videtur aequali Willibaldo, qui, cap. 10, nullam Gregorii promotionis mentionem facit, et, cap. 11, agit de sancto Eobano martyrii socio, quem ad subveniendum suae senilis aetatis debilitati Frisonibus injunctum episcopum, in urbe quae vocatur Trech subrogavit. Vere proinde Eobanus, etsi brevi tempore, Trajectensem Ecclesiam, Bonifacii curae post sancti Willibrordi mortem obnoxiam rexit, successoremque habuit sanctum Gregorium, non episcopum, sed abbatem et rectorem Ecclesiae Trajectensis, ut dicemus in hujus Actis, ad annum 772. Bonifacius Eobano inscribit epistolam 27, eumdemque presbyterum vocat Sigebaldus rex West-Saxonum, epistola 49.
 
 
-[0602B] {#pl.89.0602b}
+[602B] {#pl.89.602b}
 10. Bonifacium apostolum suum agnoscunt Germani. Qua de re legendus Adamus Bremensis canonicus, in historiae capite 8. Legenda etiam praefatio huic saeculo praefixa. Non tantum enim Frisiis, sed etiam Francis orientalibus, Thuringis, Hassis et Saxonibus, imo et Bajoariis, tam per se quam per suos verbum Dei praedicavit. Gregorius papa II, in quadam epistola, nominat praeterea Bortharos, Nistresos, Wedrevos, et Lognaos, Sudvodos, Ingevonos et Graveldos, qui populi ad praedictos pronvinciales pertinent. Borthari scilicet videntur esse Bructeri seu Busactores inter Lipiam et Amisiam fluvios consistentes. Nistresi Frisii occidentales Westrachiam incolentes. Wedrevi seu Wederavi, quorum tractus Wederavia ad Wederam fluvium prope Moguntiam. Lognai Wederaviae incolae ad Loganam fluvium. Sudvodi, populi Austrasii. Ingevones creduntur esse Mediterranei ac interiores Germani. Graveldi seu Grapfeldi exstirpatores Buchoniae saltus, in quo aedificatum monasterium Fuldense, situm in medio quatuor populorum, quos Bonifacius ad fidem adduxit.
 
 
-[0602C] {#pl.89.0602c}
+[602C] {#pl.89.602c}
 11. Paulo minus res monasticas curavit Bonifacius quam Christianas, quibus illas adjumento simul et ornamento esse noverat. Unde in provinciam patriamque suam mittens, exinde tam feminas quam viros religiosos scientiaque varia imbutos plures venire fecit, suique laboris onus inter eos divisit, inquit Othlonus in libro I, cap. 25. Et viris quidem monachorum, virginum autem coenobia feminis commisit, ut subditos sibi regerent ex regulae Benedictinae praescripto, cui Bonifacium ab ineunte aetate morem gessisse, ex Willibaldi, cap. 2, constat. Hinc Marianus Scotus, post Annalium Fuldensium conditorem, ait, monasteria sexus utriusque in Germania primo instituta fuisse a Bonifacio, tametsi jam Willibrordus nonnulla construxerat.
 
 
-[0602D] {#pl.89.0602d}
+[602D] {#pl.89.602d}
 12. Plures scripsit epistolas Bonifacius, a Nicolao Serario editas et illustratas, graves quidem et pias. Librum ejus de unitate fidei catholicae laudat Zacharias papa apud Othlonum, lib. II, cap. 9, quem librum haud alium esse quam synodalia quaedam statuta, qualia nuper Acherius in tomo IX Spicilegii vulgavit, verisimile est. Vitam sancti Livini episcopi et martyris litteris mandavisse dicitur, quod suspectum omnino esse saeculo superiori, ad annum 656, probavimus. Vitam sancti Libuini ab Hucbaldo scriptam perperam tribuit Bonifacio Arnoldus Wion. Ipsius dictum refert Walafridus Strabus, in lib. de Reb. eccl., cap. 24, his verbis: Bonifacius martyr et episcopus interrogatus, si liceret in vasis ligneis sacramenta conficere, respondit: Quondam sacerdotes aurei ligneis calicibus utebantur; nunc, e contra lignei, sacerdotes aureis utuntur calicibus.

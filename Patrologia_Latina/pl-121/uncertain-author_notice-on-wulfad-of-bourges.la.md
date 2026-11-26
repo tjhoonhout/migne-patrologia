@@ -1,17 +1,17 @@
 ---
-id: pl.121.1560
-sigla: pl.121.notice-on-wulfad-of-bourges
+id: pl.121.1560.la
+work: pl.121.1560
 title: "Notice on Wulfad of Bourges"
-work: "Notice on Wulfad of Bourges"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 121"
+authority-type: father
+edition: "PL 121"
 columns: "121–1136A"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1560.xml)"
 status: current
-anchors: "sigla.reference — {#pl.121.colN}"
+anchors: "migne-column — {#pl.121.colN}"
 ---
 
 # Notice on Wulfad of Bourges
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.121.colN}"
 **Author**: Uncertain author  
 **Series**: PL 121  
 **Columns**: 121–1136A  
-
 [121] {#pl.121.121}
 Notitia
 NOTITIA HISTORICA IN VULFADUM.(Ex Gallia Christiana.)

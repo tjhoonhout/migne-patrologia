@@ -1,17 +1,17 @@
 ---
-id: pl.017.1383
-sigla: pl.17.index-of-omitted-sermons
+id: pl.017.1383.la
+work: pl.017.1383
 title: "Index of Omitted Sermons"
-work: "Index of Omitted Sermons"
 creator: "Anonymous"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 17"
+authority-type: father
+edition: "PL 17"
 columns: "17"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1383.xml)"
 status: current
-anchors: "sigla.reference — {#pl.17.colN}"
+anchors: "migne-column — {#pl.17.colN}"
 ---
 
 # Index of Omitted Sermons
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.17.colN}"
 **Author**: Anonymous  
 **Series**: PL 17  
 **Columns**: 17  
-
 [17] {#pl.17.17}
 Index sermonum praetermissorum
 INDEX SERMONUM PRAETERMISSORUM.

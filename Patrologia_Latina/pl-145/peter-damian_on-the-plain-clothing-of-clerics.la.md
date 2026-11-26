@@ -1,25 +1,24 @@
 ---
-id: pl.145.7579
-sigla: pl.145.on-the-plain-clothing-of-clerics
+id: pl.145.7579.la
+work: pl.145.7579
 title: "On the Plain Clothing of Clerics"
-work: "On the Plain Clothing of Clerics"
 creator: "Peter Damian"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 145"
-columns: "145–0522D"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 145"
+columns: "145–522D"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7579.xml)"
 status: current
-anchors: "sigla.reference — {#pl.145.colN}"
+anchors: "migne-column — {#pl.145.colN}"
 ---
 
 # On the Plain Clothing of Clerics
 
 **Author**: Peter Damian  
 **Series**: PL 145  
-**Columns**: 145–0522D  
-
+**Columns**: 145–522D  
 [145] {#pl.145.145}
 De vili vestitu ecclesiasticorum
 527-528 OPUSCULUM VICESIMUM NONUM. DE VILI VESTITU ECCLESIASTICORUM.
@@ -31,13 +30,13 @@ Mainardo abbati qui pretiosioribus vestibus indui consueverat, ostendit quam sit
 Domno MAINARDO fratri charissimo, PETRUS peccator monachus salutem in Domino.
 
 
-[0517B] {#pl.145.0517b}
+[517B] {#pl.145.517b}
 Tentatis et competenter adhibitis omnibus medicinae generibus, si languidus obeat, non est unde medicum conscientia reprehendat. Fecit enim omne quod potuit, qui cuncta quae decent Archigenem, curationum argumenta persolvit. Dum is ergo qui febricitat moritur, qui curandi munus impleverat, crimine non tenetur. Nam, quod suum erat, industriam artis exhibuit, atque ideo calumniae non patebit. Diu jam, frater, est, ex quo tibi pretiosarum vestium aestus incanduit, et, ut ita loquar, ambitionis tuae viscera tanquam lethiferae febris ardor excoxit. Ego autem tibi velut medicus, licet imperitus, et oleum lenis atque suavis admonitionis adhibui, et austerae correptionis vinum frequenter infudi. Nec Scripturarum tibi defuere pigmenta, quarum sententias dum exponere studui, velut aromaticas tibi species pindere [pandere] non cessavi. Et quoniam ego cum caeteris fratribus, vilibus coram te fuimus contenti semper exuviis, dum feci prius ipse quod monui, quasi prius antidotum bibi: sicque te ad bibendum quod propinaveram provocavi. Sed et cauterium postremo adustionis impressi, dum nitori vestium ignes tartareos minitans, intentavi. Annon adustionis ferrum divitibus imprimebat Jacobus, cum et hic vestes tineis, et illic carnes incendiis obnoxias perhibebat, dicens: « Agite nunc, divites, et plorate, ululantes in miseriis vestris, quae advenient vobis. Divitiae vestrae putrefactae sunt, et vestimenta vestra a tineis comesta sunt, aurum et argentum vestrum aeruginavit, et aerugo eorum in testimonium vobis erit, et manducabit carnes vestras sicut ignis (Jac. II) . » Metallum quippe, quod nunc per avaritiam possidetur, tunc in laminas vertitur: et caro, quae nunc fucatis vestibus adornatur, flamma postmodum stridente perfricatur. Annon medicinale ferramentum ambitioni vestium etiam Salvator apposuit, cum divitem bysso ac purpura decoratum flammis infernalibus ardere perhibuit? (Luc. XVI.) Scriptura quippe teste, nihil aliud in hoc divite reprehenditur, nisi quia sub nitore vestium etiam sine misericordia legitur splendide convivatus. Quanquam et in ipso indumenti cultioris ornatu, sine dubio vanae gloriae deprehenditur appetitus. Nemo quippe illic anhelat pretiosis vestibus indui, ubi alienus eum aspectus nequeat intueri. Sed ad hoc quisque cultioribus indumentis enitescere concupiscit, ut se mirantium nitidulus oblectet aspectum, ut alienorum pascat illecebras oculorum; sed dum mulcet oculos extrinsecus intuentium, interni judicis offendit obtutum.
 
 ### DE VILI VESTITU ECCLESIASTICORUM.
 
 
-[0518B] {#pl.145.0518b}
+[518B] {#pl.145.518b}
 DE VILI VESTITU ECCLESIASTICORUM.
 
 ### CAPUT PRIMUM. Quibus vestibus S. Ecclesia delectetur
@@ -47,20 +46,20 @@ Solent plane potentes saeculi phaleratis obsequentium induviis delectari, praese
 ### CAPUT II. Indui vestibus splendidis quam animae perniciosum et Deo odibile.
 
 
-[0519D] {#pl.145.0519d}
+[519D] {#pl.145.519d}
 CAPUT II. Indui vestibus splendidis quam animae perniciosum et Deo odibile.
 
 
-[0520A] {#pl.145.0520a}
+[520A] {#pl.145.520a}
 Ecce Achab imperiali purpura decoratur, et reprobo spiritu fallente, decipitur; cilicium induit, et gladium divini furoris avertit; regalibus infulis redimitus, laqueo deceptionis impingitur; sacco contectus, dilatae ultionis indulgentiam promeretur. Eat ergo monachus vanae gloriae deditus. et toga radiante conspicuus, nitore vestium aspectantium pascat illecebras oculorum; sed dum vestibus fulget iniquorum spirituum deceptionibus patet: divinae praeterea indignationis adversum se sententiam provocat, dum solis exterioribus deditus, oculos hominum, ut se admirentur invitat; tantoque despicabilius, Deo superbiam reprobante, contemnitur, quanto coram oculis intuentium cultioribus induviis amicitur. At contra Job, qui nudus in terram corruit, qui prefluentem saniem testa radit, dum in sterquilinio putrefactus, ac scaturiens vermibus etiam ab uxore despicitur, divinae consolationis alloquium promeretur (Job I, II, XXXVIII) . Nec enim Deus corporalis contagii nauseat sordes, ubi mundi cordis invenit puritatem. Praeterea, quid est quod Apostolus ait: « Habentes alimenta, et quibus tegamur, his contenti simus? » (I Tim. XVI.) Cur enim cum dicit, habentes alimenta, non protinus addidit, et vestes? sed tantummodo cum praemittit, habentes alimenta, praesto subjungit, et quibus tegamur. Cur hoc, nisi ut perspicae doceat, nos debere tam despicabilibus operimentis indui, quae digna non sint vestium vocabulo nuncupari? Enimvero David rex nudus, ac solo contentus Ephod, coram arca Domini publice subsiliens saltat (II Reg. VI) . Isaias evangelicus propheta triennio nudus, et discalceatus coram viris et mulieribus ambulat (Isa. XX) ; et monachus, qui vitae carnalis professus est sepulturam, nitidulae vestis adhuc pompas anhelat? Quanquam idem Isaias, et antequam nudus incederet, non molli quolibet mulcebatur amictu, sed cilicio tegebatur. Nisi enim cilicio contectus incederet, nequaquam sibi vox divina jussisset: « Solve saccum de lumbis tuis (Ibid.) . » Esau plane vestes valde bonas, ut Scriptura perhibet, venaturus domi retinuit; sed his alter indutus, primatum paternae 531 benedictionis accepit (Gen. XXVII) . Jacob namque, qui quasi sub Evangelica doctrina prius non duas tunicas habuit (Matth. X) , simplex etiam vestimentum, simul et alimentum postmodum in oratione quaesivit: « Si fuerit, inquit, Deus mecum, et custodierit me in via, per quam ego ambulo, et dederit mihi panem ad vescendum, et vestimentum ad induendum, erit mihi Dominus in Deum (Gen. XXVIII) . » Igitur qui duplices honoris gratia vestes habebat, obruitur; qui simplici contentus erat, eleemosynis divinae gloriae sublimatur. Herodes quoque, sicut in Actibus apostolorum legitur, dum indutus veste regia, conspicuus cernitur (Act. XII) ; dum ei concionanti ad populum. Dei voces habere, non hominis acclamatur, protinus angelo feriente percutitur; et quia, vanae gloriae deditus, delatam sibimet in Deum transferre gloriam novit, repentino superveniente judicio consumptus a vermibus, exspiravit. Sic nimirum, sic divino dignus est judicio dejici, qui coram oculis hominum de nitore cultioris habitus ambit arroganter extolli. Nam et ipse Conditor angelorum dum in praesepio vagiens reclinatur (Luc. II) , non ostro, vel togis rutilantibus obsitus, sed vilibus legitur panniculis obvolutus. Erubescat ergo terrena superbia, confundatur et obstupescat arrogantia redempti hominis, ubi mox erumpentibus radiis, exorti coruscat humilitas Redemptoris. Nam et sub ipso salutifero passionis articulo, Herodes eum alba veste induit, eumque mox ad Pilatum sub hac irrisione remisit (Luc. XXIII) . Et cum Apostolus dicat: « Exeamus ad eum extra castra, improperium ejus portantes (Hebr. XIII) . » Improperium Christi portare nolle convincitur, qui dyscolis indui vestibus arrogantia tumidus dedignatur. A se denique mortui pro nobis Salvatoris abjicit improperium, quisquis in mortificationis ordine constitutus, album vel ignobile quodlibet despicit indumentum.
 
 ### CAPUT III. Dissuadet pretiosarum vestium appetitum.
 
 
-[0521B] {#pl.145.0521b}
+[521B] {#pl.145.521b}
 CAPUT III. Dissuadet pretiosarum vestium appetitum.
 Tu itaque, dilectissime, jamjam velut purulentam morbi lethalis illuviem evome, et pretiosarum vestium appetitum ab stomacho languidae mentis expelle. Non levis quippe languor est animae, de superstitioso corporalis amictus nitore gaudere. Gratiam siquidem sancti Spiritus, in qua delectetur, exclusit, qui se per exterioris ornatus desiderium spargit; cujus utique si sentiret in mente dulcedinem, nequaquam corporei cultus supervacuam concupisceret vanitatem: quod evitandum vir Sapiens admonet, dicens: « In vestitu ne glorieris unquam, et in die honoris tui ne extollaris (Eccli. XI) . » Illius ergo vestis concupisce nitorem, qua coram oculis Dei perpetuo polleas, non qua fallacis 532 ac frivolae hujus vitae momenta transcurras. Nunc itaque sordidis utere, quorum squalorem indeficuo valeas candore mutare. De quo videlicet utriusque generis indumento per Zachatiam dicitur: « Jesus, inquit, erat indutus vestibus sordidis, et stabant ante faciem ejus angeli. Qui respondit, et ait ad eos qui stabant contra se, dicens: Auferte vestimenta sordida ab eo; et dixit ad eum: Ecce, abstuli a te iniquitatem tuam et indui te mutatoriis; et dixit: Ponite cidarim mundam super caput ejus (Zach. III) . » Quid enim per Jesum, sacerdotem videlicet magnum, nisi Mediator Dei et hominum debet intelligi? Plane sicut per Zorobabel filium Salathiel, qui de regali Judae stirpe processerat, et Jesum filium Josedech, qui jus sacerdotalis administrabat officii, Israeliticus populus post septuaginta annos jugum Babylonicae captivitatis evasit, templumque Hierusalem, quod dirutum fuerat, rediviva novitate construxit; ita numerus electorum, post hujus vitae tempora, quae septenaria dierum repetitione decurrunt, per Jesum Christum, qui verus rex est, et sacerdos, de servitute hujus mortalitatis eripitur, et in coelesti Hierusalem templum Dei, quod est sancta Ecclesia, renovatur. De qua nimirum servitute dicit Apostolus: « Nam et ipsa creatura liberabitur a servitute corruptionis in libertatem gloriae filiorum Dei (Rom. VIII) . » Tunc itaque Jesus non corpore suo, quod est Ecclesia, sordida vestimenta deponit, tunc honoris ac gloriae regimen assumit; quia omnis electorum chorus a lugubri squalore temporalis tristitiae liberatur, et immortalitatis stola in illo splendore sempiternae felicitatis induitur. Quod etiam in psalmo dedicandae domus apertissime canit Ecclesia: « Convertisti, inquit, planctum meum in gaudium mihi; conscidisti saccum meum, et praecinxisti me laetitia, ut cantem tibi gloria mea, et non pungar (Psal. XXIX) . » Cidaris etiam munda in ejus capite ponitur, quia felicitatis aeternae gloria coronatur. Hujus itaque beatae vestis intuitu, dilectissime frater, lenocinantia quaeque corruptibilis indumenti blandimenta contemne, ludicras ac fluitantes nitentis habitus lacinias despice; contentus extremis ac vilibus, sub sanctae regulae te lege constringe. Noli altum sapere, sed time (Rom. XII) ; ultimum in spiritualibus nuptiis accubitum pete, humilitatis injuriam perhorresce; si quando negligenter obrepserit, per poenitentiam corrige. Memento itaque, quod per Salomonem dicitur: « Si ascenderit super te spiritus potestatem habentis, locum tuum ne dimiseris (Eccle. X) . » Ac si aperte dicat: Si tentatoris spiritum contra te in aliquo praevalere consideras, humilitatem poenitentiae non relinquas. Gloriosius igitur deputa veste alba cum Christo humiliter contegi (Luc. XXV) , quam cum superbo et purpurato divite, flammis ultricibus irrecuperabiliter sepeliri (Luc. XVI) .
 
 
-[0522D] {#pl.145.0522d}
+[522D] {#pl.145.522d}
 Sit nomen Domini benedictum.

@@ -1,17 +1,17 @@
 ---
-id: pl.201.6474
-sigla: pl.201.decrees
+id: pl.201.6474.la
+work: pl.201.6474
 title: "Decrees"
-work: "Decrees"
 creator: "Lucius III"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 201"
+authority-type: father
+edition: "PL 201"
 columns: "201–1378A"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6474.xml)"
 status: current
-anchors: "sigla.reference — {#pl.201.colN}"
+anchors: "migne-column — {#pl.201.colN}"
 ---
 
 # Decrees
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.201.colN}"
 **Author**: Lucius III  
 **Series**: PL 201  
 **Columns**: 201–1378A  
-
 [201] {#pl.201.201}
 Decreta
 LUCII III DECRETA.

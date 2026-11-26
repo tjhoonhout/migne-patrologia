@@ -1,17 +1,17 @@
 ---
-id: pl.219.3966
-sigla: pl.219.index-of-bulls-letters-decrees-etc-from-the-pontiffs
+id: pl.219.3966.la
+work: pl.219.3966
 title: "Index of bulls, letters, decrees, etc., from the pontiffs"
-work: "Index of bulls, letters, decrees, etc., from the pontiffs"
 creator: "The Editors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 219"
+authority-type: father
+edition: "PL 219"
 columns: "219"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3966.xml)"
 status: current
-anchors: "sigla.reference — {#pl.219.colN}"
+anchors: "migne-column — {#pl.219.colN}"
 ---
 
 # Index of bulls, letters, decrees, etc., from the pontiffs
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.219.colN}"
 **Author**: The Editors  
 **Series**: PL 219  
 **Columns**: 219  
-
 [219] {#pl.219.219}
 Index bullarum, epistolarum, decretorum, etc. a pontificibus
 CXVII. INDEX BULLARUM, EPISTOLARUM, DECRETORUM, STATUTORUM, DECISIONUM, REGULARUM ET ALIORUM SCRIPTORUM AD REGIMEN ECCLESIAE SPECTANTIUM, A SUMMIS PONTIFICIBUS EMISSORUM, ORDINE AUCTORUM ALPHABETICO DISPOSITUS, ET BREVEM UNIUSCUJUSLIBET BULLAE VEL SCRIPTI REFERENS ANALYSIM.
@@ -2036,5 +2035,5 @@ De appellationibus episcoporum ad Romanae Ecclesiae sacerdotem, de tractandisque
 De spretis judiciorum regulis, adeo ut sacerdotes praesentibus laicis judicentur, et accusato imponatur necessitas adversarium suum quaerendi et ad judicium deducendi, XX, 682 .
 
 
-[219] {#pl.219.219}
+[219] {#pl.219.219.2}
 NOTA. Tomi LXVII, CXXX et CLXXXVII continentes, I. Dionysii Exigui canonum, II. Gratiani decretorum, et III. Isidori Mercatoris decretalium summorum pontificum collectionem, pro indicis modo, eorum numero, materiarum permistione et aliis de causis hic ad analysim et ad specialem indicationem adduci non possunt; ideo ad praedictos tomos recurrat lector; attamen sciat quod frequentius quae in illis inveniet eadem inveniet in quoque Patre in suo volumine denominato De eadem re restant adhuc Fulgentii Ferrandi Breviatio canonum et Crisconii Africani episcopi Breviarium canonicum LXXXVIII 818 et 831.

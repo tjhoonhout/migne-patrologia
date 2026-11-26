@@ -1,25 +1,24 @@
 ---
-id: pl.003.6744
-sigla: pl.3.octavius
+id: pl.003.6744.la
+work: pl.003.6744
 title: "Octavius"
-work: "Octavius"
 creator: "Marcus Minucius Felix"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 3"
-columns: "3–0360C"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 3"
+columns: "3–360C"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6744.xml)"
 status: current
-anchors: "sigla.reference — {#pl.3.colN}"
+anchors: "migne-column — {#pl.3.colN}"
 ---
 
 # Octavius
 
 **Author**: Marcus Minucius Felix  
 **Series**: PL 3  
-**Columns**: 3–0360C  
-
+**Columns**: 3–360C  
 [3] {#pl.3.3}
 Octavius
 MARCI MINUCII FELICIS OCTAVIUS.
@@ -31,7 +30,7 @@ In hoc Dialogo Caecilius inducitur ethnicis superstitionibus addictus, qui patri
 ### CAPUT PRIMUM.
 
 
-[0232B] {#pl.3.0232b}
+[232B] {#pl.3.232b}
 CAPUT PRIMUM.
 2
 ARGUMENTUM.-- Ab ipso dialogi exordio, narrat Minucius quam jucunda eorum quae sibi cum Octavio, dum apud se Romae ageret, contigerant, ac potissimum hujusce disputationis recordatione oblectaretur.
@@ -40,43 +39,43 @@ I. (I) 1 3 COGITANTI mihi, et cum animo meo Octavii, boni et fidelissimi contube
 ### CAPUT II.
 
 
-[0234A] {#pl.3.0234a}
+[234A] {#pl.3.234a}
 CAPUT II.
 4
 
 
-[0235A] {#pl.3.0235a}
+[235A] {#pl.3.235a}
 ARGUMENTUM.-- Octavii Romam adventus forensium feriarum tempore, pergratus Minucio. Utrique ad marina Ostiae balnea, adscito Minucii comite Caecilio, ire placuit. Dum simul ad mare pergunt, Caecilius conspecto Serapidis simulacro, manum ori admovens, illud colit.
 Nam negotii et visendi mei gratia, Romam contenderat, relicta domo, conjuge, liberis, et, quod est in liberis amabilius, adhuc annis innocentibus, et adhuc dimidiata verba tentantibus, loquelam ipso offensantis linguae fragmine dulciorem. Quo in adventu ejus non possum exprimere sermonibus, quanto quamque impatienti gaudio exultaverim, quum autem geret maxime laetitiam meam amicissimi hominis inopinata praesentia. Igitur, post unum et alterum diem, quum jam et aviditatem desiderii frequens assiduitatis usus implesset, et quae per absentiam mutuam de nobis nesciebamus, relatione alterna comperissemus; placuit Ostiam petere, amoenissimam civitatem, quod esset corpori meo siccundis humoribus de marinis lavacris blanda et apposita curatio. Sane et ad vindemiam feriae judiciariam curam relaxaverant. Nam id temporis, post aestivam diem, in temperiem semet autumnitas dirigebat. Itaque, quum diluculo ad mare, inambulando littore, pergeremus, ut et aura, 3 aspirans leniter, membra vegetaret, et cum eximia voluptate molli vestigio cedens arena subsideret; Caecilius, simulacro Serapidis denotato, ut vulgus superstitiosus solet, manum ori admovens osculum labiis impressit.
 
 ### CAPUT III.
 
 
-[0237A] {#pl.3.0237a}
+[237A] {#pl.3.237a}
 CAPUT III.
 5
 ARGUMENTUM.-- Superstitiosi hominis actum indigne ferens Octavius, Minucio acriter exprobrat hujus impii facinoris in famiam non minorem in ipsum, utpote Coecilii hospitem, quam in eumdem Caecilium redundare.
 
 
-[0238A] {#pl.3.0238a}
+[238A] {#pl.3.238a}
 Tunc Octavius ait: Non boni viri est, Marce frater, hominem domi forisque lateri tuo inhaerentem, sic in hac imperitiae vulgaris caecitate deserere, ut tam luculento die in lapides eum patiaris impingere, effigiatos sane, et unctos, et coronatos; quum scias hujus erroris non minorem ad te quam ad ipsum infamiam redundare. Cum hoc sermone ejus medium spatium civitatis emensi, jam liberum littus tenebamus. Ibi arenas extimas, velut sterneret ambulacro perfundens lenis unda tendebat: et, ut semper mare etiam positis flatibus, inquietum est, etsi non canis spumosisque fluctibus exibat ad terram, tamen crispis torosisque. Ibidem erroribus delectati perquam sumus, quum in ipso aequoris limine plantas tingeremus, quod vicissim nunc appulsum nostris pedibus alluderet, fluctus nunc, relabens ac vestigia retrahens in sese resorberet. Sensim itaque tranquilleque progressi, oram curvi molliter littoris, iter fabulis fallentibus, legebamus. Hae fabulae erant Octavii, disserentis de navigatione, narratio. Sed ubi eundi spatium satis justum cum sermone consumpsimus, eamdem emensi viam rursus, versis vestigiis, terebamus. Et quum ad id loci ventum est ubi subductae naviculae, substratis roboribus, a terrena labe suspensae quiescebant; pueros videmus, certatim gestientes, testarum in mare jaculationibus 4 ludere. Is lusus est: testam teretem, jactatione fluctuum laevigatam, legere de littore; eam testam plano situ digitis comprehensam, inclinem ipsum atque humilem, quantum potest, super undas irrotare, ut illud jaculum, vel dorsum maris raderet, enataret, dum leni impetu labitur; vel summis fluctibus tonsis emicaret, emergeret, dum assiduo saltu sublevatur. Is se in pueris victorem ferebat, cujus testa et procurreret longius, et frequentius exsiliret.
 
 ### CAPUT IV.
 
 
-[0240A] {#pl.3.0240a}
+[240A] {#pl.3.240a}
 CAPUT IV.
 6
 ARGUMENTUM.-- Subtristis Caecilius de hujusmodi objurgatione qua sui causa Octavius Minucium perstrinxit, petit ut sibi cum Octavio de suae religionis veritate disputare liceat. Annuit cum socio suo Octavius, ac medius inter Caecilium et Octavium sedet Minucius.
 
 
-[0240B] {#pl.3.0240b}
+[240B] {#pl.3.240b}
 Igitur, quum omnes hac spectaculi voluptate caperemur, Caecilius nihil intendere, neque de contentione ridere; sed tacens, anxius, segregatus, dolere nescio quid vultu fatebatur. Cui ego: Quid hoc est rei? cur non agnosco, Caecili, alacritatem tuam illam? et illam oculorum etiam in seriis hilaritatem requiro? Tum ille: Jamdudum me Octavii nostri acriter angit et remordet oratio, qua, in te invectus, objurgavit negligentiae, ut me dissimulanter gravius argueret inscientiae. Itaque progrediar ulterius: de toto et integro mihi cum Octavio res est. Si placet ut ipsius sectae homo cum eo disputem, jam profecto intelliget facilius esse in contubernalibus disputare, quam conserere sapientium modo; modo in istis ad tutelam balnearum jactis, et in altum procurrentibus petrarum obicibus residamus, ut et requiescere de itinere possimus et intentius disputare. Et cum dicto ejus assedimus ita ut me ex tribus medium lateris ambitione protegerent; nec hoc obsequii fuit, aut ordinis aut5 honoris, quippe cum amicitia pares semper aut accipiat aut faciat, sed ut arbiter, et utrique proximus, aures darem, et disceptantes duos medius segregarem, Tum sic Caecilius exorsus est:
 
 ### CAPUT V.
 
 
-[0242A] {#pl.3.0242a}
+[242A] {#pl.3.242a}
 CAPUT V.
 7
 ARGUMENTUM.-- Disputationem suam aggreditur Caecilius: et primum quidem omnia in rebus humanis dubia et incerta; adeoque dolendum quod Christiani, rudes plerumque et illitterati, de summa rerum ac divina majestate aliquid certi decernere audeant; hinc nulla providentia mundum regi arguit, concluditque satius esse traditis religionibus adhaerere.
@@ -85,19 +84,19 @@ Quamquam tibi, Marce frater, de quo maxime quaerimus, non sit ambiguum, utpote q
 ### CAPUT VI.
 
 
-[0249A] {#pl.3.0249a}
+[249A] {#pl.3.249a}
 CAPUT VI.
 8
 
 
-[0250A] {#pl.3.0250a}
+[250A] {#pl.3.250a}
 ARGUMENTUM.-- Quaelibet natio, ac Romani postmodum numina sua ita coluere, ut eorum cultum supremum totius orbis terrae imperium fuerint assecuti.
 Cum igitur aut fortuna certa, aut incerta natura sit, quanto venerabilius ac melius, antistites veritatis majorum excipere disciplinam, religiones traditas colere; deos quos a parentibus ante imbutus es timere, quam nosse familiarius, adorare; nec de numinibus ferre sententiam, sed 8 prioribus credere qui, adhuc rudi saeculo, ipsius mundi natalibus; meruerunt deos vel faciles habere, vel reges! Inde adeo per universa imperia, provincias, oppida, videmus singulos sacrorum ritus gentiles habere, et deos colere municipes, ut Eleusinios Cererem, Phrygas Matrem, Epidaurios Aesculapium, Chaldaeos Belum, Astarten Syros, Dianam Tauros, Gallos Mercurium, universa Romanos. Sic eorum potestas et auctoritas totius orbis ambitus occupavit: sic imperium suum ultra solis vias et ipsius Oceani limites propagavit, dum exercent in armis virtutem religiosam, dum urbem muniunt sacrorum religionibus, castis virginibus, multis honoribus, ac nominibus sacerdotum: dum obsessi, et citra solum Capitolium capti, colunt deos, quos alius jam sprevisset, iratos; et per Gallorum acies, mirantium superstitionis audaciam, pergunt telis inermes, sed cultu religionis armati: dum capti, in hostilibus moenibus adhuc ferociente victoria, numina victa venerantur: dum undique hospites deos quaerunt, et suos faciunt: dum aras exstruunt, dum etiam ignotis numinibus et manibus. Sic, dum universarum gentium sacra suscipiunt, etiam regna [meruerunt]. Hinc perpetuus merent venerationis tenor mansit, qui longa aetate non infringitur, sed augetur: quippe antiquitas caeremoniis atque fanis tantum sanctitatis tribuere consuevit, quantum adstruxerit vetustatis.
 
 ### CAPUT VII.
 
 
-[0253A] {#pl.3.0253a}
+[253A] {#pl.3.253a}
 CAPUT VII.
 9
 ARGUMENTUM.-- Auspicia et auguria Romana poenitenter omissa, observata feliciter.
@@ -106,7 +105,7 @@ Nec tamen temere (ausim enim interim 9 et ipse concedere, et sic melius errare),
 ### CAPUT VIII.
 
 
-[0256A] {#pl.3.0256a}
+[256A] {#pl.3.256a}
 CAPUT VIII.
 10
 ARGUMENTUM.-- Mimine ferenda Theodori, Diagorae ac Protagorae impia temeritas, qui deorum religionem vel penitus tollere, vel saltem infirmare voluere; at multo minus ferri debet latebrosa et lucifugax Christianorum natio, qui deos despuunt, et dum mori post mortem timent, interim mori non timent.
@@ -115,31 +114,31 @@ Itaque, cum omnium gentium de diis immortalibus, quamvis incerta sit vel ratio v
 ### CAPUT IX.
 
 
-[0259A] {#pl.3.0259a}
+[259A] {#pl.3.259a}
 CAPUT IX.
 11
 
 
-[0260A] {#pl.3.0260a}
+[260A] {#pl.3.260a}
 ARGUMENTUM.-- Christianorum religio stulta, hominem siquidem crucifixum, ipsumque hujus supplicii instrumentum venerantur. Asini caput colere, ipsamque parentis sui naturam adorare dicuntur. De caede infantis et sanguine initiantur, ac per impudentes tenebras incerta sorte omnes permiscentur.
 Ac jam, ut foecundius nequiora proveniunt, serpentibus in dies perditis moribus, per universum orbem sacraria ista teterrima impiae coitionis adolescunt. Eruenda prorsus haec, et exsecranda consensio. Occultis se notis et insignibus noscunt, et amant mutuo pene antequam noverint: passim etiam inter eos velut quaedam libidinum religio miscetur; ac se promisce appellant fratres et sorores, ut etiam non insolens stuprum, intercessione sacri nominis, fiat incestum: ita eorum vana et demens superstitio sceleribus gloriatur. Nec de ipsis, nisi subsisteret veritas, maxima et varia maxime nefaria et honore praefanda, sagax fama loqueretur. Audio eos turpissimae pecudis caput asini consecratum, inepta nescio qua persuasione, venerari: digna et nata religio talibus moribus. Alii eos ferunt ipsius antistitis ac sacerdotis colere genitalia, et quasi parentis sui adorare naturam. Nescio an falsa 12, certe occultis ac nocturnis sacris apposita suspicio: et qui hominem, summo supplicio pro facinore punitum, et crucis ligna feralia, eorum caerimonias fabulantur, congruentia perditis sceleratisque tribuit altaria, ut id colant quod merentur. (VI) Jam de initiandis tirunculis fabula tam detestanda quam nota est: infans farre contectus, ut decipiat incautos, apponitur ei qui sacris imbuatur. Is infans a tirunculo, farris superficie, quasi ad innoxios ictus provocato, coecis occultisque vulneribus occiditur: hujus, proh nefas! sitienter sanguinem lambunt, hujus certatim membra dispertiunt: hac foederantur hostia; hac conscientia sceleris ad silentium mutuum pignerantur: haec sacra sacrilegiis omnibus tetriora. (VII) Et de convivio notum est, passim omnes loquuntur, id etiam Cirtensis nostri testatur oratio: ad epulas solemni die coeunt, cum omnibus liberis, sororibus, matribus, sexus omnis hominis et omnis aetatis: illic, post multas epulas, ubi convivium caruit [caluit], et incestae libidinis ebrietatis fervor exarsit, carnis [canis] qui candelabro nexus est, jactu offulae ultra spatium lineae qua vinctus est, ad impetum et saltum provocatur: sic everso et exstincto conscio lumine, impudentibus tenebris nexus infandae cupiditatis involvunt per incertum sortis; et, si non omnes opera, conscientia tamen pariter incesti, quoniam voto universorum appetitur quicquid accidere potest in actu singulorum.
 
 ### CAPUT X.
 
 
-[0263A] {#pl.3.0263a}
+[263A] {#pl.3.263a}
 CAPUT X.
 12
 ARGUMENTUM.-- Quidquid colunt, magnopere occultare nituntur: nullas aras habent, templa nulla, nulla nota simulacra. Deus illorum, sicut et Judaeorum, unicus esse fertur: quem cum nec videre nec ostendere queant, illum nihilominus molestum, inquietum et praepostere curiosum arbitrantur.
 
 
-[0264A] {#pl.3.0264a}
+[264A] {#pl.3.264a}
 Multa praetereo consulto; nam et haec nimis multa sunt quae aut omnia aut pleraque omnium vera declarat ipsius pravae religionis obscuritas. Cur etenim occultare 13 et abscondere quidquid illud colunt magnopere nituntur, quum honesta semper publico gaudeant, scelera secreta sint? cur nullas aras habent, templa nulla, nulla nota simulacra? numquam palam loqui, numquam libere congregari [sustinent], nisi illud quod colunt et interprimunt, aut puniendum est aut pudendum? Unde autem, vel quis ille, aut ubi Deus unicus, solitarius, destitutus; quem non gens libera, non regna, non saltem Romana superstitio noverunt? Judaeorum sola et misera gentilitas unum et ipsi Deum, sed palam, sed templis, aris, victimis caerimoniisque coluerunt: cujus adeo nulla vis nec potestas est, ut sit Romanis numinibus cum sua sibi natione captivus. At etiam Christiani quanta monstra, quae portenta confingunt? Deum illum suum, quem nec ostendere possunt nec videre, in omnium mores, actus omnium, verba denique et occultas cogitationes diligenter inquirere, discurrentem scilicet, atque ubique praesentem; molestum illum volunt, inquietum, impudenter etiam curiosum, siquidem adstat factis omnibus, locis omnibus intererrat: cum nec singulis inservire possit, per universa districtus, nec universis sufficere, in singulis occupatus. (VIII) Quid? quod toto orbi, et ipsi mundo cum sideribus suis minantur incendium, ruinam moliuntur? quasi aut naturae divinis legibus constitutus aeternus ordo turbetur, aut rupto elementorum omnium foedere, et coelesti compage divisa, moles 14 ista qua continetur et cingitur subruatur.
 
 ### CAPUT XI.
 
 
-[0266A] {#pl.3.0266a}
+[266A] {#pl.3.266a}
 CAPUT XI.
 13
 ARGUMENTUM.-- Futurum quoque asserunt totius mundi incendium; ac post corporum nostrorum resurrectionem, justis beatissimae vitae, injustis maximarum poenarum aeternitatem promittunt.
@@ -148,7 +147,7 @@ Nec hac furiosa opinione contenti, aniles fabulas adstruunt et annectunt; renasc
 ### CAPUT XII.
 
 
-[0271A] {#pl.3.0271a}
+[271A] {#pl.3.271a}
 CAPUT XII.
 14
 ARGUMENTUM.-- Quid autem ipsismet Christianis post mortem eventurum sit, inde augurari possimus, quod nunc omni ope destituti, summis calamitatibus et miseriis premuntur.
@@ -157,7 +156,7 @@ Nec saltem de praesentibus capitis experimentum, quam vos irritae pollicitationi
 ### CAPUT XIII.
 
 
-[0273A] {#pl.3.0273a}
+[273A] {#pl.3.273a}
 CAPUT XIII.
 15
 ARGUMENTUM.-- Concludit tandem Caecilius repudiandam religionem novam; nec de rebus dubiis temere pronuntiandum.
@@ -166,19 +165,19 @@ Quamquam, si philosophandi libido est, Socratem sapientiae principem, quisque ve
 ### CAPUT XIV.
 
 
-[0275A] {#pl.3.0275a}
+[275A] {#pl.3.275a}
 CAPUT XIV.
 16
 ARGUMENTUM.-- Non sine animi elati fastidio provocat Octavium Caecilius, ut argumentis suis respondeat. Cui Minucius modeste respondet, de sua haud mediocri eloquentia, deque concinna orationis varietate non esse ipsi exultandum.
 
 
-[0275B] {#pl.3.0275b}
+[275B] {#pl.3.275b}
 Sic Caecilius, et renidens (nam indignationis ejus tumorem effusae orationis impetus relaxaverat): Ecquid ad haec, ait, audet Octavius, homo Plautinae prosapiae, ut pistorum praecipuus, ita prostremus philosophorum? Parce, inquam, in eum plaudere; neque enim prius exultare te dignum est concinnitate sermonis, quam utrimque plenius fuerit peroratum; maxime quum non laudis, et veritati disceptatio vestra nitatur. Et quamquam magnum in modum me, subtili varietate, tua delectaverit oratio, tamen altius moveor, non de praesenti actione, sed de toto genere disputandi: quod plerumque pro disserentium viribus, et eloquentiae potestate, etiam perspicuae veritatis conditio mutetur. Id accidere pernotum est auditorum facilitate, qui, dum verborum lenocinio a rerum intentionibus avocantur, sine delectu adsentiuntur dictis omnibus: nec a rectis falsa 18 secernunt, nescientes inesse et incredibili verum, et in verisimili mendacium. Itaque quo saepius asseverationibus credunt, eo frequentius a peritioribus arguuntur: sic assidue temeritate decepti. Culpam judicis transferunt ad incerti querelam, ut damnatis omnibus malint universa suspendere, quam de fallacibus judicare. Igitur nobis providendum est, ne odio identidem sermonum omnium laboremus, ita, ut in execrationem et odium hominum plerique simpliciores efferantur. Nam incaute creduli circumveniuntur ab his, quos bonos putaverunt: mox, errore--consimili jam suspectis omnibus, ut improbos metuunt etiam, quos optimos sentire potuerunt. Nos proinde solliciti, quod utrimque in omni negotio disseratur, et ex altera parte plerumque obscura sit veritas, ex altero latere mira subtilitas, quae nonnumquam ubertate dicendi, fidem confessae probationis imitetur: diligenter quantum potest, singula ponderemus, ut argutias quidem laudare, ea vero quae recta sunt, eligere, probare, suscipere possimus.
 
 ### CAPUT XV.
 
 
-[0278A] {#pl.3.0278a}
+[278A] {#pl.3.278a}
 CAPUT XV.
 17
 ARGUMENTUM.-- Regerit Minucio Caecilius non sine aliqua laesi animi significatione, ipsum religiosi judicis officio recedere, dum suae disputationis vires infirmat. Integrum, Octavio esse ea omnia, quae in medium protulerat, confutare.
@@ -187,31 +186,31 @@ Decedis, inquit Caecilius, officio judicis religiosi; nam perinjurium est, vires
 ### CAPUT XVI.
 
 
-[0279A] {#pl.3.0279a}
+[279A] {#pl.3.279a}
 CAPUT XVI.
 18
 ARGUMENTUM.-- Suam itaque orditur responsionem Octavius: seque veracium verborum flumine amarissimam conviciorum labem diluturum confidit. Dehinc ad infirmanda singula Caecilii argumenta digreditur. Primum itaque statuit, nemini aegre ferendum quod Christiani quantumvis indocti, de coelestibus rebus disputent: non enim disputantis auctoritas, sed disputationis ipsius veritas est spectanda.
 
 
-[0280A] {#pl.3.0280a}
+[280A] {#pl.3.280a}
 Et Octavius: Dicam equidem, ut potero, pro viribus; et adnitendum tibi mecum est, ut conviciorum amarissimam labem verborum veracium in flumine diluamus. Nec dissimulabo principio ita Natalis mei errantem, vagam, lubricam nutasse sententiam, ut sit nobis ambigendum, utrum tua eruditio turbata sit, an vacillaverit per errorem. Nam interim deos credere, interim se deliberare variavit, ut, propositionis incerto, [in]certio[r] responsionis nostrae intentio fundaretur. Sed in Natale meo versutiam nolo, non credo: procul est ab ejus simplicitate subtilis urbanitas. Quid igitur? Ut qui rectam viam nescit, ubi, ut fit, in plures una diffunditur, quia viam nescit, haeret anxius, nec singulas audet eligere, nec universas probare; sic cui non est veri stabile judicium, prout infida suspicio spargitur, ita ejus dubio opinio dissipatur. Nullum itaque miraculum est, si Caecilius identidem in contrariis ac repugnantibus jactetur aestu et fluctuetur: quod ne fiat ulterius, convincam, et redarguam, quamvis diversa sint, quae dicta sunt; una veritate confirmata probataque, nec dubitandum ei de caetero est, nec vagandum. Et quoniam meus frater erupit aegre se fere, stomachari, indignari, dolere, illiteratos, pauperes, imperitos, de rebus coelestibus disputare; sciat omnes homines sine delectu aetatis, sexos, dignitatis, rationis et sensus capaces et habiles procreatos: nec fortuna nactos, sed natura insitos esse sapientiam: quin ipsos etiam philosophos, vel si qui alii artium repertores20 in memorias exierunt, priusquam solertia mentis parerent nominis claritatem, habitos esse plebeios, indoctos, seminudos; adeo divites facultatibus suis illigatos, magis aurum suspicere consuesse, quam coelum: nostrates pauperes, et commentos esse prudentiam, et tradidisse caeteris disciplinam. Unde apparet ingenium non dari facultatibus, nec studio parari, sed cum ipsa mentis formatione generari. Nihil itaque indignandum, vel dolendum, si quicumque de divinis quaerat, sentiat, proferat; quum non disputantis auctoritas, sed disputationis ipsius veritas requiratur: atque etiam quo imperitior sermo, hoc illustrior ratio est: quoniam non fucatur pompa facundiae et gratiae, sed, ut est, recti regula sustinetur.
 
 ### CAPUT XVII.
 
 
-[0283B] {#pl.3.0283b}
+[283B] {#pl.3.283b}
 CAPUT XVII.
 19
 
 
-[0284A] {#pl.3.0284a}
+[284A] {#pl.3.284a}
 ARGUMENTUM.-- Fatetur quidem hominem debere se ipsum nosse: sed plane negat hanc cognitionem ab eo posse comparari, quin antea rerum universitatem et Deum ipsum agnoscat. Ex ipsius autem mundi constitutione atque ornatu, quisque ratione praeditus, compertum habet eum a Deo conditum fuisse atque ab eo regi et administrari
 Nec recuso, quod Caecilius adserere inter praecipua connisus est, hominem nosse se et circumspicere debere, quid sit, unde sit, quare sit; utrum elementis concretus, an concinnatus atomis, an potius a Deo factus, formatus, animatus? Quod ipsum explorare et eruere, sine universitatis inquisitione non possumus, quum ita cohaerentia, connexa, concatenata sint, ut, nisi divinitatis rationem diligenter excusseris nescias humanitatis: nec possis pulchre gerere rem civilem, nisi cognoveris hanc communem omnium mundi civitatem: praecipue quum a feris belluis hoc differamus, quod illa prona, in terramque vergentia, nihil nata sint prospicere, nisi pabulum nos, quibus vultus erectus, quibus suspectus in coelum datus est, sermo et ratio, per quae Deum agnoscimus, sentimus, imitamur, ignorare nec fas nec licet ingerentem sese oculis et sensibus 21 nostris coelestem claritatem. Sacrilegii enim vel maximi instar est, humi quaerere, quod in sublimi debeas, invenire. (XI) Quo magis mihi videntur, qui hunc mundi totius ornatum non divina ratione perfectum volunt, sed frustis quibusdam temere cohaerentibus conglobatum, mentem, sensum, oculos denique ipsos non habere. Quid enim potest esse tam apertum, tam confessum, tamque perspicuum, quum oculos in coelum sustuleris, et quae sunt infra circaque lustraveris, quam esse aliquod numen praestantissimae mentis, quo omnis natura inspiretur, moveatur, alatur, gubernetur? Coelum ipsum vide. Quam late tenditur! quam rapide volvitur! vel, quod in noctem astris distinguitur, vel, quod in diem sole lustratur: jam scies, quam sit in eo summi moderatoris mira et divina libratio. Vide et annum ut solis ambitus faciat: et mensem vide ut luna auctu, senio, labore circumagat. Quid tenebrarum et luminis dicam recursantes vices, ut sit nobis operis et quietis alterna reparatio? Reliquenda vero astrologis prolixior de sideribus oratio vel quod regant cursum navigandi, vel quod arandi metendique tempus inducant; quae singula, non modo, ut crearentur, fierent, disponerentur, summi opificis et perfectae rationis eguerunt, verum etiam sentiri, perspici, intelligi, sine summa solertia et ratione non possunt. Quid quum ordo temporum ac frugum stabili varietate distinguitur, nonne auctorem suum parentemque testatur ver aeque cum suis floribus, et aestas cum suis messibus, et autumni maturitas grata, 22 et hiberna olivitas necessaria? Qui ordo facile turbaretur, nisi maxima ratione consisteret. Jam providentiae quantae, ne hiems sola glacie ureret, aut sola aestas ardore torreret, autumni et veris inserere medium temperamentum, ut per vestigia sua anni revertentis occulti et innoxii transitus laberentur. Mari intende: lege littoris stringitur. Quidquid arborum est vide, quam e terrae visceribus animatur. Aspice Oceanum: refluit reciprocis aestibus. Vide fontes: manant venis perennibus; fluvios intuere: eunt semper exercitis lapsibus. Quid loquar apte disposita recta montium collium flexa, porrecta camporum? quidve animantium loquar adversus sese tutelam multiformem? alias armatas cornibus, alias dentibus septas, et fundatas ungulis, et spicatas aculeis: aut pedum celeritate liberas, aut elatione pinnarum? Ipsa praecipue formae nostrae pulchritudo Deum fatetur artificem, status rigidus, vultus erectus, oculi in summo, velut in specula, constituti, et omnes caeteri sensus velut in arce compositi.
 
 ### CAPUT XVIII.
 
 
-[0287A] {#pl.3.0287a}
+[287A] {#pl.3.287a}
 CAPUT XVIII.
 20
 Longum est ire per singula: nihil in homine membrorum est, quod non et necessitatis causa sit, et decoris: et quod magis mirum est, eadem figura omnibus, sed quaedam unicuique lineamenta deflexa. Sic et similes universi videmur, et inter se singulis dissimiles invenimur. Quid nascendi ratio? Quid cupido generandi? Nonne a Deo data est? et ut ubera partu maturescente lactescant, et ut tener foelus ubertate lactei roris adolescat? Nec universitati solummodo Deus, sed et partibus consulit. Britannia sole deficitur, sed circumfluentis maris tepore recreatur: Aegypti siccitatem temperat Nilus amnis: colit Euphrates Mesopotamiam: pro imbribus pensat Indus, et serere Orientem dicitur et rigare. Quod si ingressus aliquam domum, omnia exculta, disposita, ornata vidisses, utique praeesse ei crederes dominum, et illis bonis rebus multo esse meliorem: ita in hac mundi domo, cum coelum terramque perspicias, providentiam, ordinem, legem, crede esse universitatis dominum parentemque ipsis sideribus et totius mundi partibus pulchriorem. Ni forte, quoniam de providentia nulla dubitatio est, inquirendum putas, utrum unius imperio, an arbitrio plurimorum coeleste regnum gubernetur: quod ipsum non est multi laboris aperire cogitanti imperia terrena, quibus exempla utique de coelo: quando umquam regni societas aut cum fide coepit, aut sine cruore discessit? Omitto Persas, de equorum hinnitu augurantes principatum; et Thebanorum permortuam fabulam, transeo: ob pastorum et casae regnum de geminis memoria notissima est; generi et soceri bella toto orbe diffusa sunt: et tam magni imperii duos fortuna non cepit. Vide caetera: rex unus apibus, dux unus gregibus, in armentis rector unus: tu in coelo summam potestatem dividi credas, et scindi veri illius ac divini imperii totam potestatem? cum palam sit parentem omnium Deum nec principium habere, nec terminum; qui nativitatem24 omnibus praestet, sibi perpetuitatem, qui ante mundum fuerit sibi ipse pro mundo; qui universa, quaecumque sunt, verbo jubet, ratione dispensat, virtute consummat. Hic nec videri potest, visu clarior est; nec comprehendi, tactu purior est; nec aestimari, sensibus major est, infinitus, immensus, et soli sibi, tantus quantus est, notus; nobis vero ad intellectum pectus angustum est; et ideo sic eum digne aestimamus dum inaestimabilem dicimus. Eloquar quemadmodum sentio; magnitudinem Dei qui se putat nosse, minuit; qui non vult minuere, non novit. Nec nomen Deo quaeras, Deus nomen est. Illic vocabulis opus est cum per singulos propriis appellationum insignibus multitudo dirimenda est: Deo, qui solus est, Dei vocabulum totum est. Quem si patrem dixero, terrenum opineris; si regem, carnalem suspiceris; si dominum, intelliges utique mortalem. Aufer additamenta nominum, et perspicies ejus claritatem. Quid? quod omnium de isto habeo consensum: audio vulgus, quum ad coelum manus tendunt, nihil aliud quam DEUM dicunt; et, DEUS MAGNUS EST; et, DEUS VERUS EST, et, SI DEUS DEDERIT. Vulgi iste naturalis sermo est, an Christiani confitentis oratio? et qui Jovem principem volunt, falluntur in nomine, sed de una potestate consentiunt. Audio poetas quoque « unum patrem divum atque hominum » praedicantes, et « talem esse mortalium mentem qualem parens omnium diem duxerit. »
@@ -219,7 +218,7 @@ Longum est ire per singula: nihil in homine membrorum est, quod non et necessita
 ### CAPUT XIX.
 
 
-[0292A] {#pl.3.0292a}
+[292A] {#pl.3.292a}
 CAPUT XIX.
 21
 ARGUMENTUM.-- Praeterea poetae illum divum hominumque Parentem, omnium rerum creatorem, mentem et spiritum appellarunt. Quin et ipsimet praestantiores philosophi eadem fere ac Christiani de Deo uno sensere.
@@ -228,7 +227,7 @@ Quid Mantuanus Maro? nonne apertius, proximius, verius? « Principio, ait, coelu
 ### CAPUT XX.
 
 
-[0297A] {#pl.3.0297a}
+[297A] {#pl.3.297a}
 CAPUT XX.
 22
 ARGUMENTUM.-- Quod si Providentia mundus regitur et unius Dei nutu gubernetur, non nos debet antiquitas imperita rapere ad mutui consensus errorem; quae nimirum fabellis suis delectata, ridiculas traditiones invexit. Nec minus evidenter ostenditur insulsum impiumque semper fuisse deorum cultum, dum mortalium antiquissimi suos reges, duces inclytos artiumque inventores, ob praeclara illorum facinora, non secus ac deos venerati sunt.
@@ -237,43 +236,43 @@ Exposui opiniones omnium ferme philosophorum, quibus illustrior gloria est Deum 
 ### CAPUT XXI.
 
 
-[0299A] {#pl.3.0299a}
+[299A] {#pl.3.299a}
 CAPUT XXI.
 23
 ARGUMENTUM.-- Mortales in deos fuisse assumptos confirmat Octavius Evhemeri, Prodici, Perses et Alexandri Magni testimonio, a quibus deorum patria, natales, sepulchra recensentur. Exponit praeterea deorum tristes exitus, fata et funera. Ad haec ineptas putidasque nugas videt, quas de suorum deorum forma et figura ethnici venditant.
 
 
-[0300A] {#pl.3.0300a}
+[300A] {#pl.3.300a}
 Lege Stoicorum scripta vel scripta sapientium, eadem mecum recognosces. Ob merita virtutis aut muneris deos habitos Erueret [ impr. Evhemerus] exsequitur, et eorum natales, patrias, sepulchra dinumerat et per provincias monstrat: dicta [impr. Dictaei] Jovis et Apollinis Delphiciae [ impr. Delphici], et Pariae [ impr. Phariae] Isidis, et Cereris Eleusiniae. Prodigiis [ impr. Prodicus] assumptos in deos loquitur, qui errando inventis novis utilitati hominum profuere. In eamdem sententiam et Persaeus philosophatur, et annectit inventas fruges et frugum ipsarum repertores iisdem nominibus, ut comicus sermo est, Venerem 29 sine Libero et Cerere frigere. Alexander ille Magnus, Macedo, insigni volumine ad matrem suam scripsit, metu suae potestatis proditum sibi de diis hominibus a sacerdote secretum: illi Vulcanum facit omnium principem, et postea Jovis gentem et despicis Isidis ad hirundinem, sistrum, et adspersis membris inanem (XVI) tui Serapidis sive Osiridis tumulum. Considera denique sacra ipsa et ipsa mysteria, invenies exitus tristes, fata et funera, et luctus atque planctus miserorum deorum. Isis perditum filium cum Cynocephalo suo et calvis sacerdotibus luget, plangit, inquirit, et Isiaci miseri caedunt pectora, et dolorem infelicissimae matris imitantur: mox, invento parvulo, gaudet Isis, exsultant sacerdotes, Cynocephalus inventor gloriatur: nec desinunt annis omnibus vel perdere quod inveniunt, vel invenire quod perdunt. Nonne ridiculum est vel lugere quod colas, vel colere quod lugeas? haec tamen Aegyptia quondam, nunc et sacra Romana sunt. Ceres facibus accensis, et serpente circumdata, errore subreptam et corruptam Liberam anxia et sollicita vestigat. Haec sunt Eleusina. Et quae Jovis sacra sunt? Nutrix capella est, et avido patri subtrahitur infans, ne voretur; et Corybantum cymbalis, ne pater audiat vagitus, tinnitus eliditur. Cybele Dyndima, pudet dicere, quae adulterum suum infeliciter placitum, quoniam et ipsa deformis et vetula, ut multorum 30 deorum mater, ad stuprum inlicere non poterat, exsecuit, ut deum scilicet faceret eunuchum. Propter hanc fabulam Galli eam et semiviri sui corporis supplicio colunt. Haec jam non sunt sacra; tormenta sunt. Quid formae ipsae et habitus? Nonne arguunt ludibria et decora [ impr. dedecora] deorum vestrorum? Vulcanus claudus deus et debilis; (XVII) Apollo tot aetatibus levis; Aesculapius bene barbatus, etsi semper adolescentis Apollinis filius; Neptunus glaucis oculis, Minerva caesiis, bubulis Juno, pedibus Mercurius alatis, Pan ungulatis, Saturnus compeditis; (XVIII) Janus vero frontes duas gestat, quasi ut aversus incedat. Diana interim est alte succincta venatrix; et Ephesia mammis multis et veribus exstructa; et Trivia trinis capitibus, et mult s manibus horrifica. Quid? ipse Jupiter vester modo imberbis statuitur, modo barbatus locatur: et quum Hammon dicitur, habet cornua; et quum Capitolinus, tunc gerit fulmina; et quum Latiaris, cruore perfunditur; et quum Feretrius, non aditur. (XIX) Et, ne longius multos Joves obeam, tot sunt Jovis monstra quot nomina. Erigone suspensa de laqueo est, ut Virgo inter astra, ignata sit. Castores alternis moriuntur, ut vivant: Aesculapius, ut in deum surgat, fulminatur: Hercules, ut hominem exuat, Henneis [ vulg. Oeteis] ignibus concrematur.
 
 ### CAPUT XXII.
 
 
-[0305A] {#pl.3.0305a}
+[305A] {#pl.3.305a}
 CAPUT XXII.
 24
 
 
-[0306A] {#pl.3.0306a}
+[306A] {#pl.3.306a}
 ARGUMENTUM.-- Has porro fabulas, ab imperitis hominibus primum traditas, alii deinceps celebrarunt, ac poetae potissimum, qui haud parum veritati sua auctoritate nocuere; atque hujusmodi figmentis et mendaciis dulcioribus corrumpuntur ingenia puerorum, qui proinde in iis miseri consenescunt, quum alioquin sit obvia, sed requirentibus.
 (XX) Has fabulas et errores et ab imperitis parentibus discimus, et, quod est gravius, ipsis studiis et disciplinis elaboramus, carminibus praecipue poetarum, qui plurimum quantum veritati ipsi sua auctoritate nocuere.31 Et Plato ideo praeclare Homerum illum inclytum, laudatum et coronatum, de civitate quam in sermone instituebat, ejecit. Hic enim praecipuus bello Troico deos vestros, etsi ludos facit, tamen in hominum rebus et actibus miscuit: hic eorum paria composuit, sauciavit Venerem, Martem vinxit, vulneravit, fugavit. Jovem narrat a Briareo liberatum, ne a diis caeteris ligaretur; et Sarpedonem filium, quoniam morti non poterat eripere, cruentis imbribus flevisse; et thoro [ impr. loro] Veneris illectum, flagrantius quam in adulteras soleat, cum Junone uxore concumbere. Alibi Hercules stercora egerit, et Apollo Admetto pecus pascit; Laomedonti vero muros Neptunus instituit, nec mercedem operis infelix structor accipit: illic Jovis fulmen cum Aeneae armis in incude fabricatur, quum coelum et fulmina et fulgura longe ante fuerint quam Jupiter in Creta nasceretur, et flammas veri fulminis nec Cyclops potuerit imitari, nec ipse Jupiter non vereri. Quid loquar Martis et Veneris adulterium deprehensum? et in Ganymedem Jovis stuprum coelo consecratum? quae omnia in hoc prodita, ut vitiis hominum quaedam auctoritas pararetur. His atque hujusmodi figmentis et mendaciis dulcioribus corrumpuntur ingenia puerorum, et, hisdem fabulis inhaerentibus, ad usque summae aetatis robur adolescunt, et in iisdem opinionibus miseri consenescunt, quum sit veritas obvia, sed requirentibus. Saturnum enim 32 principem hujus generis, et examinis omnes scriptores vetustatis, Graeci Romanique, hominem prodiderunt. Scit hoc Nepos et Cassius in historia, et Thallus ac Diodorus hoc loquuntur. Is itaque Saturnus, Creta profugus, Italiam, metu filii saevientis, accesserat, et, Jani susceptus hospitio, rudes illos homines et agrestes multa docuit, ut graeculus et politus, litteras imprimere, nummos signare, instrumenta conficere. Itaque latebram suam, quod tuto latuisset, vocari maluit Latium, et urbem Saturniam dedit de suo nomine, et Janiculum Janus ad memoriam uterque posteritatis reliquerunt. Homo igitur utique qui fugit, homo utique qui latuit, et pater hominis, et natus ex homine: terrae enim vel [ impr. et] coeli filius, quod apud Italos esset ignotis parentibus, proditus; ut in hodiernum inopinato visos, coelo missos; ignobiles et ignotos, terrae filios nominamus Ejus filius Jupiter Cretae, excluso parente, regnavit, illic obiit, illic filios habuit; adhuc antrum Jovis visitur, et sepulchrum ejus ostenditur, et ipsis sacris suis humanitatis arguitur.
 
 ### CAPUT XXIII.
 
 
-[0309A] {#pl.3.0309a}
+[309A] {#pl.3.309a}
 CAPUT XXIII.
 25
 ARGUMENTUM.-- Quamvis ethnici reges suos mortales agnoscant, illos tamen deos fingunt, vel ipsis invitis; non ad fidem numinis, sed ad honorem emeritae posteritatis. Atqui verus Deus neque ortum habet neque occasum. Deorum deinde imagines et simulacra Octavius exagitat.
 
 
-[0309B] {#pl.3.0309b}
+[309B] {#pl.3.309b}
 Otiosum est ire per singulos et totam seriem generis istius explicare, quum in primis parentibus probata mortalitas in caeteros ipso ordine successionis influxerit: nisi forte post mortem deos fingitis, et, pejerante Proculo, deus Romulus, et Juba, Mauris volentibus, deus est, et divi caeteri reges, qui consecrantur, non ad fidem numinis, sed ad honorem emeritae potestatis. Invitis 23 his denique hoc nomen adscribitur: optant in homine perseverare; fieri se deos metuunt, etsi jam senes, nolunt. Ergo nec de mortuis dii sunt, quoniam Deus mori non posset [ impr. potest]; nec de natis, quoniam moritur omne quod nascitur, divinum autem id est quod nec ortum habet nec occasum. Cur enim, si nati sunt, non hodieque nascuntur? nisi forte jam Jupiter senuit et partus in Junone defecit, et Minerva canuit antequam peperit. An ideo cessavit ista generatio, quoniam nulla hujusmodi fabulis praebetur adsensio? Caeterum, si dii creare possent, interire non possent; plures totis [ impr. natis] hominibus deos haberemus, ut jam eos nec coelum contineret, nec aer caperet, nec terra gestaret: unde manifestum est homines illos fuisse quos et natos legimus et mortuos scimus. Quis ergo dubitat horum imagines consecratas vulgus orare et publice colere? dum opinio et mens imperitorum artis concinnitate decipitur, auri fulgore praestringitur, argenti nitore et candore eboris hebetatur. Quod si in animum quis inducat tormentis quibus et quibus machinis simulacrum omne formetur, erubescet timere se materiem ab artifice, ut deum faceret, illusam. Deus enim ligneus, rogi fortasse vel infelicis stipitis portio, suspenditur, caeditur, dolatur, runcinatur; et deus aureus, vel argenteus, de immundo vasculo saepius, ut factum Aegyptio regi, conflatur, tunditur malleis et incudibus figuratur; et lapideus caeditur, scalpitur et ab impurato 34 homine laevigatur; nec sentit suae nativitatis injuriam, ita ut nec postea de vestra veneratione culturam: nisi forte nondum deus saxum est, vel lignum, vel argentum. Quando igitur hic nascitur? ecce funditur, fabricatur, sculpitur; nondum deus est: ecce plumbatur, construitur, erigitur; nec adhuc deus est: ecce ornatur, consecratur, oratur: tunc postremo deus est quum homo illum voluit et dedicavit.
 
 ### CAPUT XXIV.
 
 
-[0312A] {#pl.3.0312a}
+[312A] {#pl.3.312a}
 CAPUT XXIV.
 26
 ARGUMENTUM.-- Brevi insuper inductione demonstrat quantum in celebrandis quorumdam deorum mysteriis ridiculi, obscoeni crudelesque ritus observarentur.
@@ -282,19 +281,19 @@ Quanta vero de diis vestris animalia muta naturaliter judicant? Mures, hirundine
 ### CAPUT XXV.
 
 
-[0315A] {#pl.3.0315a}
+[315A] {#pl.3.315a}
 CAPUT XXV.
 27
 ARGUMENTUM.-- Dehinc ostendit a Caecilio perperam jactitari Romanos qui totius orbis imperio potiti fuerint hujusmodi superstitionibus rite observatis. Atqui Romani in ortu suo et scelere collecti et immanitatis terrore creverunt. Igitur Romani non ideo tanti quod religiosi, sed quod impune sacrilegi.
 
 
-[0316A] {#pl.3.0316a}
+[316A] {#pl.3.316a}
 At tamen ista ipsa superstitio Romanis dedit, auxit, fundavit imperium, quum non tam virtute, quam religione et pietate pollerent; nimirum insignis et nobilis justitia Romana ab ipsis imperii nascentis incunabulis auspicata est. Nonne in ortu suo et scelere collecti, et muniti immanitatis suae terrore creverunt? nam asylo prima plebs congregata est: confluxerant perditi, facinorosi, incesti, sicarii, proditores: et ut ipse Romulus, imperator et rector, populum suum facinore praecelleret, parricidium fecit. (XXI) Haec prima sunt auspicia religiosae civitatis. Mox alienas virgines jam desponsatas, jam destinatas, et nonnullas de matrimonio mulierculas, sine more, rapuit, violavit, illusit; et cum earum parentibus, id est cum soceris suis, bellum miscuit, propinquum sanguinem fudit. Quid irreligiosius, quid audacius, quid ipsa sceleris confidentia 36 tutius? Jam finitimos agro pellere; civitates proximas evertere cum templis et altaribus, captos cogere; damnis alienis et suis sceleribus adolescere, cum Romulo, regibus caeteris et postremis ducibus disciplina communis est. Ita quidquid Romani tenent, colunt, possident, audaciae praeda est, templa omnia de manubiis, id est de ruinis urbium, de spoliis deorum, de caedibus sacerdotum. Hoc insultare et illudere est, victis religionibus servire, et captivas eas post victorias adorare. Nam adorare quae manu ceperis, sacrilegium est consecrare, non numina. Toties ergo Romanis impiatum est, quoties triumphatum; tot de diis spolia, quot de gentibus et tropaea. Igitur Romani non ideo tanti, quod religiosi, sed quod impune sacrilegi. Neque enim potuerunt in ipsis bellis deos adjutores habere, adversus quos arma rapuerunt: et quos postulaverant, detriumphatos colere coeperunt. Quid autem isti dii pro Romanis possunt, qui nihil pro suis adversus eorum arma valuerunt? Romanorum enim vernaculos deos novimus; Romulus, Picus. Tiberinus, et Consus, et Pilumnus, ac Polumnus. Cloacinam Tatius et invenit et coluit; Pavorem Hostilius atque Pallorem; mox a nescio quo Febris dedicata. Haec alumna urbis istius superstitio, morbi et malae valetudines: (XXII) sane et Acca Laurentia, et Flora, meretrices propudiosae, inter morbos Romanorum et deos computandae. Isti scilicet adversus caeteros, qui in gentibus colebantur. Romanorum imperium protulerunt. Neque enim 37 eos adversum suos homines vel Mars Thracius, vel Jupiter Creticus, vel Juno nunc Argiva, nunc Samia, nunc Poena; nunc [ impr. vel] Diana Taurica, vel mater Idaea, vel Aegyptia illa, non numina, sed portenta, juverunt. Nisi forte apud istos major castitas virginum, aut religio sanctior sacerdotum; quum pene in pluribus virginibus, et quae inconsultius se viris miscuissent, Vesta sane nesciente, sit incestum vindicatum; in residuis impunitatem fecerit non castitas tutior, sed impudicitia felicior. (XXIII) Ubi autem magis a sacerdotibus, quam inter aras et delubra, conducuntur stupra, tractantur lenocinia, adulteria meditantur? frequentius denique in aedituorum cellulis, quam in ipsis lupanaribus, flagrans libido defungitur. Et tamen ante eos. Deo dispensante, diu regna tenuerunt Assyrii, Medi, Persae, Graeci etiam, et Aegyptii, quum Pontifices, et Arvales, et Salios, et Vestales, et Augures non haberent, nec pullos cavea reclusos, quorum cibo vel fastidio respublica summa regeretur.
 
 ### CAPUT XXVI.
 
 
-[0320A] {#pl.3.0320a}
+[320A] {#pl.3.320a}
 CAPUT XXVI.
 28
 ARGUMENTUM.-- Ex avium porro auspiciis atque auguriis vibratum leviter a Caecilio telum contra ipsum Octavius Reguli, Mancini, Pauli atque Caesaris exemplo retorquet. Non magis item validam esse petitam ex oraculis argumentationem, aliis exemplis demonstrat.
@@ -303,7 +302,7 @@ Jam enim venio ad illa auspicia et auguria Romana, quae summo labore collecta te
 ### CAPUT XXVII.
 
 
-[0323A] {#pl.3.0323a}
+[323A] {#pl.3.323a}
 CAPUT XXVII.
 29
 ARGUMENTUM.-- Quod ut solide praestet, rem alterius et a prima sua origine repetit. Nimirum erroris fons iste: daemones sub statuis et imaginibus delitescunt, commorantur in fanis, extorum fibras animant, avium volatus gubernant, sortes regunt, oracula fundunt, falsis involuta responsis. Verumtamen haec non a Deo, sed a se ipsis facta fuisse fateri coguntur, quum a Christianis per Deum verum adjurati ab obsessis corporibus fugantur. Hinc vero Christianos de Proximo fugitant; tantumque gentilium in eos excitant odium ut illos ante incipiant odisse, quam nosse, ne cognitos aut incitari possint aut damnare non possint.
@@ -312,47 +311,47 @@ Isti igitur impuri spiritus, daemones, ut ostensum a magis, a philosophis, et a 
 ### CAPUT XXVIII.
 
 
-[0327A] {#pl.3.0327a}
+[327A] {#pl.3.327a}
 CAPUT XXVIII.
 30
 ARGUMENTUM.-- Neque odium solum, sed nefanda etiam illis inferunt crimina quae a nemine probari hactenus potuerunt. Sic est negotium daemonum. Ab ipsis enim rumor falsus et seritur et fovetur. Invictissime autem demonstrat Octavius Christianos sacrilegii, incestus, stupri, parricidii tam false insimulari, quam certum verumque erat eadem prorsus crimina, aut his omnino similia atque majora ab ipsismet ethnicis reapse committi.
 
 
-[0327B] {#pl.3.0327b}
+[327B] {#pl.3.327b}
 Quam autem iniquum sit, incognitis et inexploratis, judicare, quod facitis; nobis ipsis poenitentibus credite: et nos enim idem fecimus, ut eadem vobiscum quondam adhuc caeci et hebetes sentiebamus, quasi Christiani monstra colerent, infantes vorarent, convivia incesta miscerent: nec intelligebamus ab his fabulas istas semper ventilari, et numquam vel investigari, vel probari, nec tanto tempore aliquem existere, qui proderet, non tantum facti veniam, verum etiam indicii gratiam consecuturum; malum autem adeo non esse, ut Christianus reus nec erubesceret, nec timeret, et unum solummodo, quod non ante fuerit, poeniteret. Nos tamen quum sacrilegos aliquos, et incestos, parricidas etiam, defendendos et tuendos suscipiebamus; hos nec audiendos in totum putabamus: nonnumquam etiam, miserantes eorum, crudelius saeviebamus, ut torqueremus confitentes ad negandum, videlicet ne perirent, exercentes in his perversam quaestionem, non quae verum erueret, sed quae mendacium cogeret. Et si quis infirmior, malo pressus et victus, Christianum se negasset, favebamus ei, quasi, ejerato nomine, jam omnia facta sua illa negatione purgaret. Agnoscitisne eadem nos sensisse et egisse, 42 quae sentitis et geritis? Quum, si ratio, non instigatio daemonis judicaret, urguendi magis, non ut diffiterentur se Christianos, sed ut de incestis stupris, de impiatis sacris, de infantibus immolatis faterentur. His enim et hujusmodi fabulis iidem daemones ad exsecrationis horrorem imperitorum aures adversus nos referserunt. Nec tamen mirum, quum hominum fama, quae semper insparsis mendaciis alitur, ostensa veritate, consumitur: sic est negotium daemonum; ab ipsis enim rumor falsus et seritur et fovetur. Inde est quod audire te dicis, caput asini rem nobis esse divinam. Quis tam stultus ut hoc colat? Quis stultior, ut hoc coli credat? nisi quod vos et totos asinos in stabulis, cum vestra vel Epona consecratis: et eosdem asinos cum Iside religiose devoratis: item boum capita et capita vervecum, et immolatis et colitis: de capro etiam et homine mixtos, et leonum et canum vultus, deos dedicatis. Nonne et Apen bovem cum Aegyptiis adoratis et pascitis? nec eorum sacra damnatis instituta serpentibus, crocodilis, belluis caeteris, et avibus, et piscibus, quorum aliquem deum si quis occiderit, etiam capite punitur. Iidem Aegyptii cum plerisque vobiscum non magis Isidem, quam ceparum acrimonias metuunt: nec Serapidem magis, quam strepitus per pudenda corporis expressos contremiscunt. Etiam ille qui de adoratis sacerdotis virilibus adversum nos fabulatur, tentat in nos 43 conferre quae sua sunt. Ista enim impudicitiae eorum forsitan sacra sint, apud quos sexus omnis membris omnibus prostat, apud quos tota impudicitia vocatur urbanitas; qui scortorum licentiae invident, qui medios viros lambunt, libidinoso ore inguinibus inhaerescunt: homines malae linguae, etiamsi tacerent; quos prius taedescit impudicitiae suae, quam pudescit. Proh nefas! id in se mali facinoris admittunt quod nec aetas potest pati mollior, nec cogi servitus durior.
 
 ### CAPUT XXIX.
 
 
-[0331A] {#pl.3.0331a}
+[331A] {#pl.3.331a}
 CAPUT XXIX.
 31
 ARGUMENTUM.-- Nec magis verum hominem cruci propter sua crimina affixum coli; nam eum non modo innocentem, sed Deum etiam esse merito credunt. Contra vero, ethnici regum in deos a se adscriptorum invocant numina, ad imagines supplicant, eorumque genios implorant.
 
 
-[0331B] {#pl.3.0331b}
+[331B] {#pl.3.331b}
 Haec et hujusmodi propudia nobis non licet nec audire, etiam pluribus turpe defendere est. Ea enim de castis fingitis et pudicis quae fieri non crederemus, nisi de vobis probaretis. Nam quod religioni nostrae hominem nexium, et crucem ejus adscribitis, longe de vicinia veritatis erratis, qui putatis Deum credi, aut meruisse noxium, aut potuisse terrenum. Nec [ impr. nae] ille miserabilis cujus in homine mortali spes omnis innititur; totum enim ejus auxilium, cum exstincto homine, finitur. Aegyptii sane hominem sibi quem colant eligunt, illum unum propitiant, illum de omnibus consulunt, illi victimas caedunt; et ille qui caeteris deus, sibi certe homo est, velit nolit: nec enim conscientiam suam decipit, si fallit alienam. Etiam principibus et regibus, non ut magnis et electis viris, sicut fas est, sed ut de eis [ impr. deis], turpiter adulatio falsa blanditur, 44 quum et praeclaro viro honor verius, et optimo amor dulcius praebeatur. Sic eorum numen vocant, ad imagines supplicant, genium, id est daemonem, ejus implorant: et est eis tutius per Jovis genium pejerare, quam regis.
 
 
-[0332A] {#pl.3.0332a}
+[332A] {#pl.3.332a}
 Cruces etiam nec colimus, nec optamus. Vos plane qui ligneos deos consecratis, cruces ligneas, ut deorum vestrorum partes, forsitan adoratis. Nam et signa ipsa et cantabra et vexilla castrorum, quid aliud quam inauratae cruces sunt et ornatae? Tropaea vestra victricia, non tantum simplicis crucis faciem, verum et affixi hominis imitantur. Signum sane crucis naturaliter visimus in navi, quum velis tumentibus vehitur, quum expansis palmulis labitur; et quum erigitur jugum, crucis signum est, et quum homo, porrectis manibus, Deum pura mente veneratur. Ita signo crucis aut ratio naturalis innititur, aut vestra religio formatur.
 
 ### CAPUT XXX.
 
 
-[0332B] {#pl.3.0332b}
+[332B] {#pl.3.332b}
 CAPUT XXX.
 32
 
 
-[0333A] {#pl.3.0333a}
+[333A] {#pl.3.333a}
 ARGUMENTUM.-- Impudentissimam quoque esse de potato a Christianis infantis a se occisi sanguine calumniam evincit Octavius. Ethnici vero, inquit, et pueros recens natos crudeliter exponunt et priusquam nascantur, crudeli necant abortu. Christianis homicidium nec videre fas, nec audire.
 Illum jam velim convenire qui initiari nos dicit aut credit de caede infantis et sanguine. Putas posse fieri ut tam molle, tam parvulum corpus fata vulnerum capiat? ut quisquam illum rudem sanguinem novelli, et vixdum hominis caedat, fundat, exhauriat? Nemo hoc potest credere, nisi qui possit audere. Vos enim video procreatos filios nunc feris et avibus exponere, nunc adstrangulatos misero mortis genere elidere. Sunt quae in ipsis visceribus, medicaminibus et potis, originem futuri hominis exstinguant, et parricidium45 faciant antequam pariant. Et haec utique de deorum vestrorum disciplina descendunt; nam Saturnus filios suos non exposuit, sed voravit. Merito et ei in nonnullis Africae partibus a parentibus infantes immolabantur, blanditiis et osculo comprimente vagitum, ne flebilis hostia immoletur. Tauris etiam Ponticis et Aegyptio Busiridi ritus fuit hospites immolare, et Mercurio Gallos humanas vel inhumanas victimas caedere: Romani Graecum et Graecam, Gallum et Gallam, sacrificii viventes obruere; hodieque ab ab ipsis Latiaris Jupiter homicidio colitur; et, quod Saturni filio dignum est, mali et noxii hominis sanguine saginatur. Ipsum credo docuisse sanguinis foedere conjurare Catilinam, et Vellonam sacrum suum haustu humani cruoris imbuere; et comitialem morbum hominis sanguine, id est morbo graviore, sanare. Non dissimiles et qui de arena feras devorant illitas et infactas cruore, vel membris hominis et viscere saginatas. Nobis homicidium nec videre fas, nec audire; tantumque ab humano sanguine cavemus, ut nec edulium pecorum in cibis sanguinem noverimus.
 
 ### CAPUT XXXI.
 
 
-[0335A] {#pl.3.0335a}
+[335A] {#pl.3.335a}
 CAPUT XXXI.
 33
 ARGUMENTUM.-- Ab omni etiam verisimilitudine tam alienum est quod Christianis objicitur, pollutum incesto convivium, quam constat incesti reos revera esse gentiles; Christianorum convivia non tantum pudica, sed et sobria. Tantum denique abest incesti cupido, ut nonnullis rubori sit etiam pudica conjunctio.
@@ -361,43 +360,43 @@ Et de incesto convivio fabulam grandem adversum nos daemonum cotio [ impr. coiti
 ### CAPUT XXXII.
 
 
-[0338A] {#pl.3.0338a}
+[338A] {#pl.3.338a}
 CAPUT XXXII.
 34
 ARGUMENTUM.-- Neque dici potest Christianos occultare quod colunt, quoniam nulla delubra, nullasque aras habent. Persuasum siquidem ipsis est non posse Deum ullo templo circumscribi, aut fingi illius simulacrum. Ubique autem praesens, omnia videt, etiam secretiores mentis nostrae cogitationes; ac prope cum illo et in ejus vivimus sinu.
 
 
-[0339A] {#pl.3.0339a}
+[339A] {#pl.3.339a}
 (XXVI) Putatis autem nos occultare quod colimus, si delubra et aras non habemus? Quod enim simulacrum Deo fingam, quum, si recte existimes, sit Dei homo ipse simulacrum? Templum quod ei exstruam, quum totus hic mundus, ejus opere fabricatus, eum capere non possit? et, quum homo latius maneam, intra unam aediculam vim tantae majestatis includam? Nonne melius in nostra dedicandus est mente, in nostro imo consecrandus est pectore? Hostias et victimas Domino offeram, quas in usum mei protulit, ut rejiciam ei suum munus? ingratum est; quum sit litabilis hostia bonus animus, et pura mens, et sincera sententia. Igitur, qui innocentiam colit, Domino48 supplicat; qui justitiam, Deo libat; qui fraudibus abstinet, propitiat Deum; qui hominem periculo surripit, optimam victimam caedit. Haec nostra sacrificia, haec Dei sacra sunt; sic apud nos religiosior est ille qui justior. At enim, quem colimus Deum, nec ostendimus nec videmus: immo ex hoc Deum credimus, quod eum sentire possumus, videre non possumus. In operibus enim ejus et in mundi omnibus motibus virtutem ejus semper praesentem aspicimus, quum tonat, fulgurat, fulminat, quum serenat. Nec mireris si Deum non videas: vento et flatibus omnia impelluntur, vibrantur, agitantur; et sub oculos tamen non venit ventus et flatus. In sole adeo, qui videndi omnibus causa est, videre non possumus; radiis acies submovetur, obtutus intuentis hebetatur: et, si diutius inspicias, omnis visus exstinguitur. Quid? ipsum solis artificem, illum luminis fontem possis sustinere, quum te ab ejus fulgoribus avertas, a fulminibus abscondas? Deum oculis carnalibus vis videre, quum ipsam animam tuam, qua vivificaris et loqueris, nec aspicere possis, nec tenere? (XVII) Sed enim Deus actum hominis ignorat, et, in coelo constitutus, non potest, aut omnes obire, aut singulos nosse. Erras, o homo, et falleris. Unde enim Deus longe est, quum omnia coelestia terrenaque, et quae extra istam orbis provinciam sunt, Deo cognita, plena sint? Ubique non tantum nobis proximus, sed infusus est. In sole adeo rursus intende: coelo adfixus, sed terris omnibus sparsus est; 49 pariter praesens ubique interest et miscetur omnibus, nusquam enim claritudo violatur. Quanto magis Deus, auctor omnium ac speculator omnium, a quo nullum potest esse secretum, tenebris interest, interest cogitationibus nostris quasi alteris tenebris. Non tantum sub illo agimus, sed et cum illo, ut prope dixerim, vivimus.
 
 ### CAPUT XXXIII.
 
 
-[0341B] {#pl.3.0341b}
+[341B] {#pl.3.341b}
 CAPUT XXXIII.
 35
 
 
-[0342A] {#pl.3.0342a}
+[342A] {#pl.3.342a}
 ARGUMENTUM.-- Quod si tamen. Deus Judaeis nihil profuisse dicatur, certe judaicorum annalium scriptores testes locupletissimi sunt, illos prius Deum deseruisse, quam ab ipso fuisse desertos.
 Nec nobis de nostra frequentia blandiamur: multi nobis videmur, sed Deo admodum pauci sumus. Nos gentes nationesque distinguimus: Deo una domus est mundus hic totus. Reges tantum regni sui per officia ministrorum universa novere; Deo indiciis opus non est: non in solum oculis ejus, sed et in sinu vivimus. Sed Judaeis nihil profuit quod unum et ipsi Deum aris atque templis maxima superstitione coluerunt. Ignorantia laberis si, priorum aut oblitus aut inscius, posteriorum recordaris. Nam et ipsi Deum nostrum, idem enim omnium Deus est: quamdiu enim eum caste, innoxie religioseque coluerunt, quamdiu praeceptis salubribus obtemperaverunt, de paucis innumeri facti, de egentibus divites, de servientibus reges; modici multos, inermi armatos, dum fugiunt insequentes, Dei jussu et elementis adnitentibus obruerunt. Scripta eorum relege, vel, si Romanis magis gaudes, ut transeamus veteres, Flavi Josaepi vel Antonini Juliani de Judaeis require: jam scies nequitia sua hanc eos meruisse fortunam; nec quidquam accidisse quod non sit his, si in contumacia perseverarent, 50 ante praedictum. Ita prius eos deseruisse comprehendes, quam esse desertos: nec, ut impie loqueris, cum Deo suo captos, sed a Deo, ut disciplinae transfugas, deditos.
 
 ### CAPUT XXXIV.
 
 
-[0343A] {#pl.3.0343a}
+[343A] {#pl.3.343a}
 CAPUT XXXIV.
 36
 
 
-[0344A] {#pl.3.0344a}
+[344A] {#pl.3.344a}
 ARGUMENTUM.-- Nihil autem mirum si mundus hic igne tandem sit absumendus, omnia siquidem quae initium, eadem et finem habent. Neque a sententia de mundi incendio abhorrent antiqui philosophi. Constat tamen Deum posse hominem quem ex nihilo finxit, ex morte excitare ad vitam. Resurrectionem autem futuram omnis natura meditatur.
 Caeterum, de incendio mundi, aut improvisum ignem cadere, aut difficile non credere, vulgaris erroris est. Quis enim sapientium dubitat, quis ignorat, omnia quae orta sunt, occidere; quae facta sunt, interire? coelum quoque, cum omnibus quae coelo continentur, ita, ut coepisse, desinere? fontium dulcis aqua maria nutrire, in vim ignis abiturum? Stoicis constans opinio est quod, consumpto humore, mundus hic omnis ignescat; et Epicureis, de elementorum conflagratione et mundi ruina, eadem ipsa sententia est. Loquitur Plato partes orbis nunc inundare, dicit nunc alternis vicibus ardescere; et, quum ipsum mundum perpetuum et insolubilem diceret esse fabricatum, addit tamen ipsi artifici, Deo soli et solubilem et esse mortalem. Ita nihil mirum est, si ista moles ab eo quo exstructa est, destruatur. Animadvertis philosophos eadem disputare quae dicimus, non quod nos simus eorum vestigia subsecuti, sed quod illi, de divinis praedicationibus Prophetarum, umbram interpolatae veritatis imitati sint. Sic etiam conditionem renascendi, sapientium clariores, Pythagoras primus, et praecipuus Plato, corrupta et dimidiata fide, tradiderunt: nam, corporibus dissolutis, solas animas volunt et perpetuo manere, et in alia 51 nova corpora saepius commeare. Addunt istis et illa ad retorquendam veritatem, in pecudes, aves, belluas, hominum animas redire. Non philosophi sane studio, sed mimico vitio digna ista sententia est. Sed ad propositum satis est etiam in hoc sapientes vestros, in aliquam modum nobiscum consonare. Caeterum, quis tam stultus aut brutus est ut audeat repugnare hominem a Deo, ut primum potuisse fingi, ita posse denuo reformari? nihil esse post obitum, et ante ortum nihil fuisse; sicut de nihilo nasci licuit, ita de nasci licere reparari? Porro difficilius est id quod non sit incipere, quam id quod fuerit iterare. Tu perire et Deo credis, si quid oculis nostris hebetibus subtrahitur? Corpus omne, sive arescit in pulverem, sive in humorem solvitur, vel in cinerem comprimitur, vel in nidorem tenuatur, subducitur nobis; sed Deo, elementorum custodia reservatur. Nec, ut creditis, ullum damnum sepulturae timemus, sed veterem et meliorem consuetudinem humandi frequentamus. Vide adeo quam, in solatium nostri, resurrectionem futuram omnis natura meditetur! Sol demergit et nascitur, astra labuntur et redeunt, flores occidunt et reviviscunt, post senium arbusta frondescunt, semina non nisi corrupta revirescunt: ita corpus in saeculo, ut arbores in hyberno, occultant virorem ariditate mentita. Quid festinas, ut cruda adhuc hyeme reviviscat et redeat? expectandum nobis 52 etiam corporis ver est. Nec ignoro plerosque, conscientia meritorum, nihil se esse post mortem magis optare quam credere: malunt enim exstingui penitus, quam ad supplicia reparari. Quorum error augetur, et in saeculo libertate remissa, et Dei patientia maxima: cujus quanto judicium tardum, tanto magis justum est.
 
 ### CAPUT XXXV.
 
 
-[0348A] {#pl.3.0348a}
+[348A] {#pl.3.348a}
 CAPUT XXXV.
 37
 ARGUMENTUM.-- Ostendit deinde Octavius justos piosque homines sempiterna felicitate donandos, injustos vero poenis afficiendos aeternis. Tum luculenter demonstrat multo sanctiores esse Christianorum mores quam ethnicorum.
@@ -406,7 +405,7 @@ Et tamen admonentur homines, doctissimorum [ impr. libris] et carminibus poetaru
 ### CAPUT XXXVI.
 
 
-[0350A] {#pl.3.0350a}
+[350A] {#pl.3.350a}
 CAPUT XXXVI.
 38
 ARGUMENTUM.-- Nec minus perspicue docet fatum nihil aliud esse quam quod fatum est Deus. Mens libera est, et ideo actus hominis, non nativitas judicatur. Posthaec manifestissimam facit, exprobratam Christianis pauperiem, non infamiam esse, sed gloriam; et quod corporis mala patiantur, non esse poenam, sed militiam.
@@ -415,19 +414,19 @@ Nec de fato quisquam aut solatium captet, aut excuset eventum. Sit sortis fortun
 ### CAPUT XXXVII.
 
 
-[0352A] {#pl.3.0352a}
+[352A] {#pl.3.352a}
 CAPUT XXXVII.
 39
 ARGUMENTUM.-- Digna Deo spectacula sunt, pro Christi confessione iniquissime inflicti cruciatus. Quod quidem Octavius luculenter ostendit, comparatione fortissimorum quorumdam ethnicorum cum sanctis martyribus instituta. Spectaculis porro et pompis Christianos ideo non interesse declarat, quia ea non minus impia quam crudelia esse certo certius noverant.
 
 
-[0352B] {#pl.3.0352b}
+[352B] {#pl.3.352b}
 Quam pulchrum spectaculum Deo, quum Christianus cum dolore congreditur, quum adversum minas et supplicia et tormenta componitur; quum strepitum mortis55 et horrorem carnificis irripiens inculcat; quum, libertatem suam adversus reges et principes erigit, soli Deo, cujus est, cedit; quum triumphator et victor, ipsi qui adversum se sententia dixit, stultat [ impr. insultat]! Vicit enim qui quod contendit obtinuit. Quis non miles sub oculis imperatoris audacius periculum provocet? nemo enim praemium percipit ante experimentum: et imperator tamen, quod non habet, non dat; non potest propagare vitam, potest honestare militiam. At enim Dei miles nec in dolore deseritur, nec morte finitur. Sic Christianus miser videri potest, non potest inveniri. Vos ipsi calamitosos viros fertis ad coelum, Mucium Scaevolam, qui, quum errasset in regem, periisset in hostibus, nisi dexteram perdidisset. Et quot ex nostris non dextram solum, sed totum corpus uri, cremari, sine ullis ejulatibus, pertulerunt, quum dimitti praesertim haberent in sua potestate? Viros cum Mucio, vel cum Aquilio aut Regulo comparo? Pueri et mulierculae nostrae cruces et tormenta, feras et omnes suppliciorum terriculas, inspirata patientia doloris, illudunt. Nec intelligilis, o miseri, neminem esse qui, aut sine ratione velit poenam subire, aut tormenta sine Deo posse sustinere. Nisi forte vos decipit, quod, Deum nescientes, divitiis affluant, honoribus floreant, polleant potestatibus. Miseri! in hoc altius tolluntur, ut decidant altius. Hi enim, ut victimae, 56 ad supplicium saginantur; ut hostiae ad poenam, coronantur. In hoc adeo quidam imperiis ac dominationibus eriguntur, ut ingenium eorum perditae mentis licentiae potestatis libere nundinentur: absque enim notitia Dei, quae potest esse solida felicitas, quum mors sit somnio similis? antequam tenetur, elabitur. Rex es? et tam times quam timeris: et, quamlibet sis multo comitatu stipatus, ad periculum tamen solus es. Dives es? sed fortunae male creditur, et magno viatico breve vitae iter non instruitur, sed oneratur. Fascibus et purpuris gloriaris? vanus error hominis et inanis cultus dignitatis, fulgere purpura, mente sordescere. Nobilitate generosus es? parentes tuos laudas? Omnes tamen pari sorte nascimur; sola virtute distinguimur. Nos igitur qui moribus et pudore censemur, merito malis voluptatibus et pompis vestris et spectaculis abstinemus: quorum et de sacris originem novimus, et noxia blandimenta damnamus. Nam in ludis curulibus, quis non horreat populi in se rixantis insaniam? In gladiatoriis, homicidii disciplinam? In scenicis etiam non minor furore turpitudo prolixior: nunc enim mimus vel exponit adulteria, vel monstrat; nunc enervis histrio amorem dum fingit, infligit. Idem deos vestros, induendo 57 stupra, suspiria, odia, dedecorat. Idem, simulatis doloribus, lacrymas vestras vanis gestibus et nutibus provocat. Sic homicidium in vero flagitatis, in mendacio fletis.
 
 ### CAPUT XXXVIII.
 
 
-[0355A] {#pl.3.0355a}
+[355A] {#pl.3.355a}
 CAPUT XXXVIII.
 40
 ARGUMENTUM.-- Ab Idolothytis quoque iidem abstinent, ne quis eos existimet aut cedere daemoniis, aut suae religionis pudere. Non omnem vero florum colorem odoremque aspernantur. Sparsis enim, solutis ac mollibus uti solent, ac sertis colla complecti; sed mortui caput coronare, superfluum et inutile censent. Eadem etiam tranquillitate qua vivunt, sepeliunt mortuos, coronam aeternae felicitatis certissima spe exspectantes. Vera igitur eorum religio, rejectis gentilium superstitionibus, ab omnibus est suscipienda.
@@ -436,13 +435,13 @@ Quod vero sacrificiorum reliquias et pocula delibata contemnimus, non confessio 
 ### CAPUT XXXIX.
 
 
-[0357B] {#pl.3.0357b}
+[357B] {#pl.3.357b}
 CAPUT XXXIX.
 41
 ARGUMENTUM.-- Haec porro quum perorasset Octavius, Minucius et Caecilius aliquando ad silentium stupefacti intentos vultus tenebant. Et Minucius quidem in Octavii admirationem raptus conticuit, apud se tacitus illa evolvens quae audierat.
 
 
-[0358A] {#pl.3.0358a}
+[358A] {#pl.3.358a}
 Quum Octavius perorasset, aliquamdiu nos, ad silentium stupefacti, intentos vultus tenebamus: et, quod ad me est, magnitudine admirationis evanui, quod ea quae facilius est sentire quam dicere, et argumentis et exemplis et lectionum auctoritatibus adornasset; et quod malevolos iisdem illis, quibus armantur, philosophorum telis retudisset; ostendisset etiam veritatem, non tantummodo facilem, sed et favorabilem.
 
 ### CAPUT XL.
@@ -451,19 +450,19 @@ CAPUT XL.
 ARGUMENTUM.-- Caecilius vero exclamavit se ab Octavio victum, nunc erroris esse victorem christianamque religionem jam tum profiteri; dilata interim in diem crastinum pleniore fidei mysteriorum institutione.
 
 
-[0358B] {#pl.3.0358b}
+[358B] {#pl.3.358b}
 Dum isthaec igitur apud me tacitus revolvo, Caecilius erupit: Ego Octavio meo plurimum quantum eadem tranquillitate qua vivimus, sed et mihi gratulor, nec exspecto sententiam. Vicimus, et ita ut improbe usurpo victoriam: nam, ut ille mei victor est, ita ego triumphator erroris. 59 Itaque, quod pertineat ad summam quaestionis, et de providentia fateor, et Deo cedo, et de sectae, jam nostrae, sinceritate consentio. etiam nunc tamen aliqua consubsidunt non obstrepentia veritati, sed perfectae institutioni necessaria: de quibus crastino, quod jam sol occasui declivis est, ut de toto, congruentius, promptius requiremus.
 
 ### CAPUT XLI.
 
 
-[0359A] {#pl.3.0359a}
+[359A] {#pl.3.359a}
 CAPUT XLI.
 43
 ARGUMENTUM.-- Postremo laeti omnes, hilaresque discedunt: Caecilius, quod crediderit; Octavius, quod vicerit; Minucius autem, quod ille crediderit et hic vicerit.
 
 
-[0360A] {#pl.3.0360a}
+[360A] {#pl.3.360a}
 At ego, inquam, prolixius omnium nostrum vice gaudeo, quod etiam Octavius mihi vicerit, quum maxima judicandi mihi invidia detracta sit. Nec tamen possum meritum ejus verborum laudibus repensare. Testimonium et hominis et unius infirmum est. Habet Dei munus eximium, a quo et inspiratus oravit, et obtinuit adjutus.
 Post haec laeti hilaresque discessimus, Caecilius, quod crediderit: Octavius, gaudere quod vicerit: ego, et quod hic crediderit, et hic vicerit.
 
@@ -473,112 +472,112 @@ INDEX CAPITUM DIALOGI OCTAVIUS INSCRIPTI, MARCI MINUCII FELICIS
 ### ARGUMENTUM.
 
 
-[0359] {#pl.3.0359}
+[359] {#pl.3.359}
 ARGUMENTUM.
 In hoc dialogo Caecilius inducitur ethnicis superstitionibus addictus, qui patrium et avitum deorum cultum a nemine deserendum, variis rationibus probare conatur: neque ulli esse anxie de religione inquirendum; sed antiquam retinendam, novam repudiandam. Contra vero Octavius, qui, impio illo cultu rejecto, christianae professioni nomen cum Minucio Felice dederat, omnia Caecilii argumenta sic funditus evertit, tantisque rationum momentis christianae religionis veritatem demonstrat, ut Caecilius, gravissima disputatione fractus ac plane convictus, veram religionem laeto gratantique animo fuerit amplexatus. Ac primum quidem Caecilii sermonem pro deorum cultu exponit auctor. Deinde vero Octavii responsionem ad singula orationis Caecilianae membra subinfert.CAP. IV. Subtristis Caecilius de hujusmodi objurgatione, qua sui causa Octavius Minucium CAP. I. Ab ipso Dialogi exordio narrat Minucius, quam jucunda eorum quae sibi cum Octavio dum apud se Romae ageret contigerant, ac potissimum hujusce disputationis recordatione oblectaretur. col. 232 CAP. II. Octavii Romam adventus forensium feriarum tempore, pergratus Minucio. Utrique ad marina Ostiae balnea, adscito Minucii comite Caecilio, ire placuit. Dum simul ad mare pergunt, Caecilius, conspecto Serapidis simulacro, manum ori admovens, illud colit. 235 CAP. III. Superstitiosi hominis actum indigne ferens Octavius, Minucio acriter exprobrat, hujus impii facinoris infamiam non minorem in ipsum, utpote Caecilii hospitem, quam in eumdem Caecilium redundare. 237 perstrinxit, petit ut sibi cum Octavio de suae religionis veritate disputare liceat. Annuit cum socio suo Octavius; ac medius inter Caecilium et Octavium sedet Minucius. 240 CAP. V. Disputationem suam aggreditur Caecilius. Et primum quidem omnia in rebus humanis dubia et incerta esse asseverat: adeoque dolendum quod Christiani, rudes plerumque ac illitterati, de summa rerum ac divina majestate aliquid certi decernere audeant. Hinc nulla providentia mundum regi arguit, concluditque satius esse traditis antiquis religionibus adhaerere. 242 CAP. IX. Christianorum religio stulta: hominem siquidem CAP. VI. Quaelibet natio, ac Romani postmodum numina sua ita coluere, ut eorum cultu supremum totius orbis terrae imperium fuerint assecuti. 250 CAP. VII. Auspicia et auguria Romana poenitenter omissa, observata feliciter. 253 CAP. VIII. Minime ferenda Theodori, Diagorae ac Protagorae impia temeritas, qui deorum religionem vel penitus tollere, vel saltem infirmare voluere. At multo minus ferri debet latebrosa et lucifugax Christianorum natio, qui deos despuunt; et dum mori post mortem timent, interim mori non timent. 256 crucifixum ipsumque hujus supplicii instrumentum venerantur. Asini caput colere, ipsamque parentis sui naturam adorare dicuntur. De caede infantis et sanguine initiantur: ac per impudentes tenebras, incerta sorte omnes permiscentur. 260 CAP. X. Quidquid colunt, magnopere occultare nituntur: nullas aras habent, templa nulla, nulla nota simulacra. Deus illorum, sicuti et Judaeorum, unicus esse fertur: quem quum nec videre nec ostendere queant, illum nihilominus molestum, inquietum et praepostere curiosum arbitrantur. 263 CAP. XIV. Non sine elati animi fastidio provocat Octavium Caecilius, ut argumentis suis respondeat. CAP. XI. Futurum quoque asserunt totius mundi incendium; ac post corporum nostrorum resurrectionem, justis beatissimae vitae, injustis maximarum poenarum aeternitatem repromittunt. 266 CAP. XII. Quid autem ipsismet Christianis post mortem eventurum sit, inde augurari possumus, quod nunc omni ope destituti, summis calamitatibus et miseriis premuntur. 271 CAP. XIII. Concludit tandem Caecilius, repudiandam religionem novam; nec de rebus dubiis temere pronuntiandum. 273 CAP. XVI. Suam itaque orditur responsionem Octavius: seque veracium verborum flumine amarissimam conviciorum labem diluturum confidit. Dehinc ad infirmanda singula Caecilii argumenta digreditur. Primum Cui Minucius modeste respondet de sua haud mediocri eloquentia, deque concinna orationis varietate non esse ipsi exsultandum: sed singula ejus argumenta diligenter expendenda. 275 CAP. XV. Regerit Minucio Caecilius non sine aliqua laesi animi significatione, ipsum religiosi judicis officio decedere, dum suae disputationis vires infirmat. Integrum Octavio esse ea omnia quae in medium protulerat, confutare. 278 itaque statuit, nemini aegre ferendum quod Christiani, quamtumvis indocti, de coelestibus rebus disputent: non enim disputantis auctoritas, sed disputationis ipsius veritas est spectanda. 279 CAP. XVII. Fatetur quidem hominem debere se ipsum nosse: sed plane negat hanc cognitionem ab eo posse comparari, quin antea rerum universitatem, et Deum ipsum agnoscat. Ex ipsius autem mundi constitutione atque ornatu, quisque ratione praeditus, compertum habet, eum a Deo conditum fuisse, atque ab eo regi et administrari. 284 CAP. XIX. Praeterea poetae illum divum hominumque parentem, omnium rerum creatorem, mentem et spiritum appellarunt. Quin et ipsimet praestantiores philosophi, eadem CAP. XVIII. Non solum autem universo mundo, sed singulis ejus partibus Deus consulit. Unius autem Dei nutu omnia gubernari, terrenorum exemplo imperiorum probatur. Quamvis autem ille ïnfinitus et immensus, sibique uni, quantus est, cognitus, a nobis nec videri nec nominari queat; ipsius tamen claritas, si nominum tollantur additamenta, perspicitur. 287 CAP. XXI. Idque confirmat Octavius Euhemeri, Prodici, fere ac Christiani, de Deo uno sensere. 292 CAP. XX. Quod si Providentia mundus regitur, et unius Dei nutu gubernatur, non nos debet antiquitas imperita rapere ad mutui consensus errorem; quae nimirum fabellis suis delectata, ridiculas traditiones invexit. Nec minus evidenter ostenditur insulsum impiumque semper fuisse deorum cultum; dum mortalium antiquissimi suos reges, duces inclytos artiumque inventores, ob praeclara illorum facinora, non secus ac deos venerati sunt. 297 CAP. XXII. Has porro fabulas ab imperitis hominibus primum traditas, alii deinceps celebrarunt, ac poetae potissimum, qui haud parum veritati sua auctoritate nocuere. Atque hujusmodi figmentis et mendaciis dulcioribus corrumpuntur ingenia puerorum, qui proinde in iis miseri consenescunt: cum alioquin sit veritas obvia, Persei, et Alexandri Magni testimonio, a quibus deorum patria, dies natales, sepulchra recensentur. Exponit praeterea deorum tristes exitus, fata et funera. Ad haec ineptias putidasque nugas ridet, quas de suorum deorum forma et figura ethnici venditant. 299 CAP. XXV. Dehinc ostendit, a Caecilio perperam jactitari Romanos, qui totius orbis imperio potiti fuerint, hujusmodi superstitionibus sed requirentibus. 306 CAP. XXIII. Quamvis ethnici reges suos mortales agnoscant, illos tamen deos fingunt, vel ipsis invitis; non ad fidem numinis, sed ad honorem emeritae posteritatis. Atqui verus Deus neque ortum habet, neque occasum. Deorum deinde imagines et simulacra Octavius exagitat. 309 CAP. XXIV. Brevi insuper inductione demonstrat, quantum in celebrandis quorumdam deorum mysteriis ridiculi, obsceni crudelesque ritus observarentur. 312 CAP. XXVII. Quod ut solide praestet, rem altius et a prima sua origine repetit. Nimirum erroris rite observatis. Atqui Romani in ortu suo et scelere collecti, et immanitatis terrore creverunt. Igitur Romani non ideo tanti, quod religiosi; sed quod impune sacrilegi. 315 XXVI. Ex avium porro auspiciis atque auguriis vibratum leviter a Caecilio telum, contra ipsum Octavius Reguli, Mancini, Pauli atque Caesaris exempla retorquet. Non magis item validam esse petitam ex oraculis argumentationem, aliis exemplis demonstrat. 320 CAP. XXVIII. Neque odium solum, sed nefanda etiam fons iste: daemones sub statuis et imaginibus delitescunt, commorantur in fanis, extorum fibras animant, avium volatus gubernant, fortes regunt, oracula fundunt, falsis involuta responsis. Verumtamen haec non a Deo, sed a se ipsis facta fuisse fateri coguntur, cum a Christianis per Deum verum adjurati, ab obsessis corporibus fugantur. Hinc vero Christianos de proximo fugitant; tantumque gentilium in eos excitant odium, ut illos ante incipiant odisse, quam nosse: ne cognitos aut imitari possint, aut damnare non possint. 323 CAP. XXIX. Nec magis verum hominem cruci propter sua crimina affixum a Christianis coli. Nam eum non modo innocentem, sed Deum etiam esse merito credunt. Contra illis inferunt crimina, quae a nemine probari hactenus potuerunt. Sic est negotium daemonum. Ab ipsis enim rumor falsus et seritur, et fovetur. Invictissime autem demonstrat Octavius, Christianos sacrilegii, incestus, stupri, parricidii tam falso insimulari, quam certum verumque erat eadem prorsus crimina, aut his omnino similia atque majora, ab ipsismet ethnicis reapse committi. 327 CAP. XXXI. Ab omni etiam verisimilitudine tam alienum est quod Christianis objicitur, pollutum incesto convivium quam constat vero ethnici regum in deos a se adscriptorum invocant numina, ad imagines supplicant, eorumque genios implorant. 331 CAP. XXX. Impudentissimam quoque esse de potato a Christianis infantis a se occisi sanguine calumniam evincit Octavius. Ethnici vero, inquit et pueros recens natos crudeliter exponunt, et priusquam nascantur, crudeli necant abortu. Christianis homicidium nec videre fas, nec audire. 333 CAP. XXXII. Neque dici potest, Christianos occultare quod colunt, quoniam nulla delubra, nullasque aras habent. Persuasum siquidem ipsis est, non posse Deum ullo templo circumscribi, aut fingi illius simulacrum. Ubique autem praesens omnia videt, etiam secretiores mentis nostrae cogitationes; ac prope cum illo, incesti reos revera esse gentiles. Christianorum convivia non tantum pudica, sed et sobria. Tantum denique abest incesti cupido, ut nonnuliis rubori sit etiam pudica conjunctio. 335 et in ejus vivimus sinu. 338 CAP. XXXIII. Quod si tamen Deus Judaeis nihil profuisse dicatur, certe Judaicorum annalium scriptores testes locupletissimi sunt, illos prius Deum deseruisse, quam ab ipso fuisse desertos. 342 CAP. XXXIV. Nihil autem mirum, si mundus hic igne tandem sit absumendus: omnia siquidem quae initium, eadem et finem habent. Neque a sententia de mundi incendio abhorrent antiqui philosophi. Constat tamen Deum posse hominem quem ex nihilo finxit, ex morte excitare ad vitam. Resurrectionem autem futuram omnis natura meditatur. 344 CAP. XXXV. Ostendit deinde Octavius, justos piosque homines sempiterna felicitate donandos: injustos vero poenis afficiendos aeternis. Tum luculenter demonstrat multo sanctiores esse Christianorum mores, quam ethnicorum. 348 CAP. XXXVI. Nec minus perspicue docet fatum nihil aliud esse quam quod fatus est Deus. Mens libera est: et ideo actus hominis, non nativitas judicatur. Posthaec manifestissimum facit, exprobratam Christianis pauperiem, non infamiam esse, sed gloriam: et quod corporis mala patiantur, non esse poenam, sed militiam. 350 CAP. XXXVIII. Ab idolothytis quoque iidem abstinent, ne quis eos existimet aut cedere daemoniis, aut suae religionis pudere. Non omnem vero florum colorem odoremque adspernantur. Sparsis enim, solutis ac mollibus uti solent, ac sertis colla complecti: sed mortu caput coronare, superfluum et inutile censent. Eadem etiam tranquillitate qua vivunt, sepeliunt mortuos, coronam aeternae felicitatis certissima CAP. XXXVII. Digna Deo spectacula sunt, pro Christi confessione iniquissime inflicti cruciatus. Quod quidem Octavius luculenter ostendit, comparatione fortissimorum quorumdam ethnicorum cum sanctis martyribus instituta. Spectaculis porro et pompis Christianos ideo non interesse declarat, quia ea non minus impia quam crudelia esse certo certius noverant. 352 CAP. XL. Caecilius vero exclamavit se ab Octavio victum, nunc erroris esse victorem, Christianamque religionem jam tum profiteri: dilata interim in diem crastinum spe exspectantes. Vera igitur eorum religio, rejectis gentilium superstitionibus, ab omnibus est suscipienda. 355 CAP. XXXIX. Haec porro quum perorasset Octavius, Minucius et Caecilius aliquamdiu ad silentium stupefacti, intentos vultus tenebant. Et Minucius, quidem in Octavii admirationem raptus conticuit, apud se tacitus illa evolvens quae audierat. 357 pleniore fidei mysteriorum institutione. 358 CAP. XLI. Postremo, laeti omnes hilaresque discedunt: Caecilius, quod crediderit: Octavius, quod vicerit: Minucius autem quod ille crediderit, et hic vicerit. 359
 
 
-[0231C] {#pl.3.0231c}
+[231C] {#pl.3.231c}
 M. Minucii Felicis. Plura Minuciae gentis cognomina, Rufi, Thermi, Fausti, Macri, Fundani, et in his etiam Felices. Vetus inscriptio Romana apud Gruter, pag. 918:
 DIIS MANIBVS SACRVM Q. MINVCIVS FELIX.
 Scribitur per C, quia non a minutus: quod correpta etiam syllaba jubet. Silius Italicus VII, 523: Nec mora, disjecto Minuci vecordia vallo Perdendi simul et pereundi ardebat amore.[CELLAR.]
 Octavius. Hoc nomen dialogi, sumptum a principe colloquentium persona, ut Cicero suos dialogos Catonis, Luculli, Bruti, Laelii nomine praescripsit, Platonem imitatus, cujus Phaedonem, Alcibiadem, Socratem et alios libros, a principe colloquente nominatos habemus. Quis fuerit Octavius, ex cap. I et II, quantum de eo nobis traditum est, cognoscitur. Infra cap. XV et Januarius plenis nominibus Januarius Octavius appellatur. Caeteri collocutores sunt Caecilius Natalis, paganus adhuc, post colloquium Christianus, et noster M. Minucius Felix, qui in hoc Dialogo aliquando solo praenomine Marcus vocitatur. Vide capp. III et V. [CELLAR.]
 
 
-[0232C] {#pl.3.0232c}
+[232C] {#pl.3.232c}
 CAP. I.-- Fidelissimi contubernalis. Buzelius de militia interpretatur, quod scilicet Minucius noster, ex more Romanorum, juvenis Caecilii contubernio usus fuerit. Hic probandum ipsi incumbit, an mos ille saeculis sequioribus tam constanter usu receptus manserit: nam de ipso Minucio hoc onus probandi nemini imponimus. Melius est in genere sodalem laboris ac studiorum intelligere. [LINDNER.]
 Tanta dulcedo. Wopkenius tantum dulcedo rescribendum censet, minus recte. [LINDNER.]
 Discedens. Ex toto orationis contextu liquido patet hunc dialogum a Felice nostro post Octavii fata litteris fuisse mandatum: quapropter legendum decedens. Ita persaepe Cicero, aliique scriptores optimi. Phaedrus, lib. IV, fab. 4: Quidam decedens tres reliquit filias. Sulpicius Sever., Hist. sacr., lib. I, cap. 7: Sara quum septimum et vicesimum supra centesimum annum ageret, decessit. Sic et alibi passim idem historicus. Claudianus tamen in Rufinum, lib. II, 10: Solatia letho Exitium commune dabit, nec territus ante Discedam; cum luce simul linquenda potestas. At ibi quidam codd. decedam: et vere quidem. [DAVIS.]--Si Grunerum audias in Actis Societ. Latin. Jenens., vol. IV, pag. 209, editorum lectio retinenda, eodem sensu. Verum vir eruditus minus appositis exemplis id adstruere videtur; cujusmodi sunt: a vita discedens, ex vita discedo, discessum a corpore. Loca erant producenda, in quibus verbum discedo simpliciter usurpatum, de morte absolute ac sine controversia accipiatur, quo modo sane constat de verbo decedo. GALLAND.--Nihil est quod de morte cogitare nos jubeat, quod facit Gronovius, ob levem imitationem Ciceronis, qui in principio Bruti ait: Quod vir egregius alienissimo reip. tempore exstinctus, et auctoritatis et prudentiae suae triste nobis desiderium reliquerit. Nam 1o scripsisse haec Minucius aeque poterat post Octavii e Roma discessum, quam mortem. 2o Memoria non minus est absentium, quam mortuorum. 3o Desiderium amici absentis est immensum; mortui triste, nec facile ferendum. 4o Octavius tunc adhuc erat junior, ob liberos infantes. 5o Dubito an discedere simpliciter dicatur pro mori. [LINDNER.]
 
 
-[0233C] {#pl.3.0233c}
+[233C] {#pl.3.233c}
 Vir eximius et sanctus. Virum sanctum et sanctam feminam etiam ethnici dicebant moribus et virtute praestantem. Apud Christianos, qui datam Christo fidem servabat, qui Baptisma suum habebat integrum, sanctus appellabatur. Et haec appellatio religionem designat et mores. Quod si aliquis moribus improbis notaretur, jam desinebat esse et haberi Christianus. [RIGALT.]
 
 
-[0233D] {#pl.3.0233d}
+[233D] {#pl.3.233d}
 Et in ludicris et seriis. Cl. Heumannus, et in seriis. Sed nulla opus mutatione. Amant certe ejusmodi dicendi compendia veteres illi saeculi secundi et tertii auctores, illi inprimis, qui sermone brevi et conciso utuntur, et rerum magis quam verborum copiam sectantur. Ex Tacito, Plinio, Suetonio et illius aetatis aliis, non dubitarem exempla peti satis multa posse. [MENCKEN.]--Sic Livius, 34, 7, 14: Et vos in manu et tutela . . . . . debetis habere eas. Tacitus, Histor., 4, 36: In luxum effusi et epulas et nocturnos coetus. Plinius, Panegyr., 21, 3: In animis nostris et judiciis eras pater patriae. [LINDNER.]
 Eadem vellet vel nollet. Sic edidit Heraldus, auctoritate, ni fallor, ms. regii. Rigaltius vero et Sig. Gelenius habent eadem velle vel nolle, quod explicat cl. Grunerus per infinita naturam nominum habentia. Wopkenius, cui glossam sapere quatuor hae voces videntur, nullo modo est audiendus. Sed ipse, ut conjecturae huic suae parum confisus, statim subjungit: Haud raro ita res eadem aut ferme eadem diversis vocibus ingeminatur, citra quam necesse sit, idque perἀσύνδετον , et in hoc provocat ad cap. 3, emicaret, emergeret; 5, indignandum, indolescendum; 11, mortuis, extinctis; 37, uri, cremari; 24, sciunt, norunt. Cl. Heumannus ita vult legi: concineret, et eadem vel vellet vel nollet. Sed usos frequentissime hoc dicendi genere veteres auctores, exemplis sat multis probat F. O. Menckenius, quibus addo Plin., lib. X, Ep. 50: Superest ut tu libratorem vel architectum mittas. Plorusi, 9, 10: Ne potestas solitudine vel mora corrumperetur. Minucius noster, 20: Antiquitas fabellis delectata vel capta. Id., 25: Quorum cibo vel fastidio. Itaque, sic ut vulgo legitur dicere Felicem potuisse, non est dubium; voluisse autem, hoc facilius crediderim, quo magis ipse cavendum intelligebat ne delicatas aures illa duas ejusdem formae ac soni voculas repetendi ratio offenderet. [LINDNER.]
 
 
-[0234B] {#pl.3.0234b}
+[234B] {#pl.3.234b}
 Crederes unam mentem . . . . divisam. Nihil in hisce verbis inest vitii. Lactantius de Mort. Persec., cap. 8: Nec enim possent in amicitia tam fideli cohaerere, nisi esset in utroque mens una. Vide Persium, Sat. V, 23, et ibi scholia; et Hieronymum, Epist. I et XV, edit. [BB.DAVIS.]
 
 
-[0234C] {#pl.3.0234c}
+[234C] {#pl.3.234c}
 Sic solus in amoribus conscius ipse socius. Haec equidem sic intelligo: Sic is qui mihi solus erat in amoribus, cujus rei testis est ipse locupletissimus socius, etiam fuit in erroribus. En similem locum apud Ciceronem, qui lib. VII, Ep. 32, de Curione ita: Est mihi, ut scis, in amoribus. Quod Minuc. fortasse ita esset elocutus: Est mihi conscius ipse, in amoribus. Schefferus illud conscius delet et ita legendum censet: Sic socius in amoribus ipse, socius in erroribus. Gronovius ita: Sic solus in amoribus conscius, ipse socius in erroribus, et vult Octavium his verbis de se ipsum confiteri, quod venerem promiscue spargerent, dum more illorum adolescentiam ab se actam fatetur. Heumannus ita: Sic solus in amoribus ipsi, socius in erroribus, cum discussa caligine . . . emergerem. Causae cur acquiescere in hac emendatione nequeam, sunt: primum, quod voces aliquot ejiciendae sunt, quod, quomodo excusari queat, non video; deinde pars orationis optima excidit. Tria enim Minuc. de Octavio suo affirmat, 1o quod amicus fuerit; 2o quod ex sui amore simul errori adhaeserit; 3o quod ex errore simul cum eo in lucem veritatis redierit. Hic vero, ex emendatione Heumanniana membrum secundum abest. Observet insuper lector elegantem paronomasin, conscius et socius, amoribus et erroribus. [LINDNER.]
 
 
-[0234D] {#pl.3.0234d}
+[234D] {#pl.3.234d}
 Sapientiae et veritatis. Hoc est, verae sapientiae, nempe christianae. Sic feminas sapientiam consecutas dixit Tertullianus, Christianas; et Socratem sapere ad veritatem, cum ad Christianorum scita propius accedebat.[RIGALTIUS.]
 Praecucurrit. Sic in ms. est; at in editione Romana, quae omnium est prima, praecurrit. Sed nihil mutandum contra ms. auctoritatem. Habet hanc formam Plautus, Menaechm., 5, 8, 8. Conf. de concurrere, decurrere, procurrere, eadem forma Freinshem, in Indice ad Florum, V. concurrere. [LINDNER.]
 Etiam nunc inhaerentem. Sic loquitur Minucius respiciens ad illud temporis sive negotii quod heic describitur. scribitur. [LIND.] --Proba lectio, quam varie corruperant cum alii etiamnum, alii etiam tunc edidissent. Apuleius, Miles. 4: Ac paululum a via retractum, per altissimum praeceps in viam proximam etiam nunc spirantem praecipitant. Heic etiam nunc est ἔτι. [HERALD.] Ut accuratior exhibeatur unius codicis exstantis dialogi Octavius collatio ac verior effigies, in textu sunt interpositi numeri, quorum alii, nempe romani, capita seu divisiones codicis, alii vero, vulgares scilicet, exhibent folia. [EDD.]
 
 
-[0235B] {#pl.3.0235b}
+[235B] {#pl.3.235b}
 CAP. II.-- Adhuc annis innocentibus. Propter annos teneros qui fere sunt criminum nescii: nam male rem gessit Fulvius Ursinus, qui vocem annis expungendam censuit. [DAVIS.]-- Innocentem aetatulam dicit Prudentius in agone Romani martyris. Tacitus, lib. III, innoxiam aetatem. [HERALD.]--Lactantius, lib. I, cap. 20: Quum teneras, inquit, atque innocentes animas, quae maxime est aetas parentibus dulcior, sine ullo respectu pietatis extinguerent. etc. [VOUVER.]-- Annis adhuc innocentibus. Wopkenio intelligendi omnino videntur liberi qui sunt adhuc annis vel in annis innocentibus, subaudito per ellipsin tralaticiam participio existentibus. Innocentes quippe annos dixit Minucius, ut fessos annos Seneca, Hippol. 267: Rudes annos Quinctil. Instit. Orat. l. I, c. n. [BURM.]--Ita satis, credo, lectio recepta stat confirmata, neque erat cur Heumannus rescriberet: et, quod est amabilius, liberis adhuc innocentibus. Addo posse haec verba commodius et ita explicari: liberis adhuc innocentibus annis, h. e. per annos, sive propter annos. Ablativum certe hoc modo exponendum esse nonnumquam, docet Cortius ad lib. II Epist. Cic., Epist. 10, § 5. Menckenius liberos annis innocentibus interpretatur per liberos qui sunt annorum innocentium. [LINDNER.]
 
 
-[0235C] {#pl.3.0235c}
+[235C] {#pl.3.235c}
 Loquelam . . . . . dulciorem. Meursio reponendum videtur loquela, ipso offensantis linguae fragmine dulciore, ac ita sane edidit Chr. Cellarius. Sed uti de κακοφωνία nihil dicam, vulgata et ms. regio firmata lectio manum medicam non flagitat; est enim appositio schema non infrequens, de quo adiri poterit G. J. Vossius de Construct., cap. 2. Vide et Casp. Barthium, Advers., lib. XLIII, cap. 25. [DAVIS.]--Crimen κακοφωνίας huic emendationi imputatum, declinare quidem Cel. Heumannus studet, adducto eum in finem loco Hieronym., Epist., p. 49, Garrula atque balbutiens linguae offensione fit dulcior. Sed quis non videt locum hunc longe diversum esse ab illo ubi quinquies casus sextus repetitur? [LINDNER.]
 
 
-[0235D] {#pl.3.0235d}
+[235D] {#pl.3.235d}
 Impatienti gaudio. Lego impotenti. Ita et impotentem (id est immoderatum, et qui efficit ut homo sui non sit potens) amorem Catullus dixit Epigr. 36, et Tacitus, Hist. IV, 44. Etiam in Lactantii lib. V, cap. 1 pro impotentes librarii scripserunt impatientes, [HEUM.]--Quid causae sit cur pro impatienti legendum Heumannus impotenti sciscat, haud intelligo. Vocabulum impatiens enim est ejusmodi, ut de vehementibus animi commotionibus inprimis usurpetur, atque adeo de gaudio recte possit usurpari. Nam, si dolorem dixerunt veteres impatientem, non video cur minus hoc vocabulum tribuendum gaudio, quod eamdem commovendi animum habet vim, existimetur. Ita nempe de dolore Justinus, 12, 15: Quosdam impatientius dolentes consolatus est; et 32, 33: His rebus offensus Philippus impatientius in dies mortem Demetrii dolebat; et Aur. Victor in Caes., cap. 6: Qui praelatum adoptione ejus Pisonem impatientius dolens, et in Epist., cap. 14: Dolore ardens, impatiensque; et Plin., lib. IX, Ep. 22; Dolet, ut qui impatientissime; et Tacitus, lib. IV Annal., cap. 17: Tum vero, aequari adolescentes senectae suae impatienter indoluit. [MENCKEN.]--Si vel maxime concesserim, gaudium dici posse impatiens ut dolorem, quod vix crediderim, tamen gaudium inopinatum et repentinum et praesens an sic dicatur, valde dubito. [LINDNER.]
 
 
-[0236B] {#pl.3.0236b}
+[236B] {#pl.3.236b}
 Corpori meo. Heumann. scribit corporis mei. Sed usu satis trita constructio verbi substantivi cum casu tertio. Vide tamen Bunem. ad Lactant., V, 2, 5.[LINDNER.]
 Siccandis humoribus, pro ad siccandos humores. Nam balneis marinis utebantur quoties vitiosis intus humoribus contraxerant languorem, nervis remissioribus et laxis. Suetonius in Augusto, 82, 5. Adde Scriveriana ad Martialem, 10, 13. [GRONOV.]--Curationis hujus etiam Vitruvius mentionem facit, lib. V, cap. 9. Refero huc et illud Symmachi, lib. VIII, Epist. 46. Quem locum in singulari Dissertatione an. 1734 edita Lipsiae, et ibidem subsequenti anno in Actis Academicis, p. 120 et seqq., recensita interpretatus est Jac. Henr. Chr. Adami. [HEUM.]
 
 
-[0236C] {#pl.3.0236c}
+[236C] {#pl.3.236c}
 Ad vindemiam. Heum. scribit ob vindemiam. Immerenti voculae haec injuria infertur, nec, qui satis habet cognitum in multis auctorum locis, quorum magna pars a Jo. Frid. Gronovio ad Senecae lib. IV, de Benef., cap. 6 collecta est, ad notare idem quod illo tempore aut circa illud tempus, is minus commode positum hoc in loco judicabit, quo feriae ad vindemiam illae sunt quae vindemiae tempore habentur, scilicet feriae vindemiales et, ut verum dicam, elegantius ita quam si ob ponatur pro ad, dicuntur. [MENCKEN.]--Conferatur etiam Cortius ad Cicer. Epist., lib. III, Ep. 5, n. 9. Est et alia explicatio non minus elegans et concinna, qua feriae dicuntur laxare judiciariam curam ad vindemiam fruendam. [LINDNER.]
 Nam id temporis. Duo Minucius ponit quae hanc curationem vel maxime commendabant, ferias vindemiales scilicet et temperiem autumnitatis. Blanda erat curatio ob autumnitatis temperiem; apposita, ob ferias vindemiales. [LINDNER.]
 
 
-[0236D] {#pl.3.0236d}
+[236D] {#pl.3.236d}
 Autumnitas dirigebat. Frustra hic scrupulus injectus fuit ab doctissimo Meursio, quasi deessent nonnulla de Caecilio deambulationis comite adscito. Itaque etiam nullum ex viris doctis qui postea ediderunt, sibi assentientem invenit, haud dubie non quod opinati fuerint omitti quasdam circumstantias veluti ex jure, quod historici non refugiant, sed quod crediderint satis colligi ejus comitatum partim ex superioribus, ubi ostendit se acturum de sermone Octavii, quo Caecilium reformavit disputatione gravissima ad veram religionem; partim ex sequentibus, ubi describit Octavius Caecilium domi forisque lateri Minucii inhaerentem. Haec enim duo loca sic ordinavit apte auctor, ut ex eis nequeat lector aliter cogitare, quam eum simul exivisse. [GRONOV.]
 Inambulando littore. Cellar. suscriptorem nactus cl. Heumannum, edidit littori. At vero incognita scriptoribus antiquis formula, inambulare littori, est; nec usquam hoc verbum cum dandi casu conjunctum invenio. Gerundii igitur, non participii, vim habet inambulando illud; littore autem pro in littore positum est eodem modo quo apud Livium, lib. XXIII, cap. 21: Qui ceciderant pugna Cannensi; et Florum, lib. III, cap. 16: Occiso palam comitiis Annio; et Curtium, lib. VII, cap. 7: Cecidere eo praelio peditum duo millia; et Ovidium, Epist. I, Her. V. 21: Denique quisquis erat castris jugulatus Achivis; aliosque plures, adductos ex parte a cl. Drakenborchio ad Livii lib. IX, cap. 32. [MENCKEN.]
 
 
-[0237B] {#pl.3.0237b}
+[237B] {#pl.3.237b}
 Ut et aura. Delet ut Heum. fortasse quia offendebatur quod hoc modo causa ambulandi esset, ut vestigio cedens arena subsideret, quod non probabat.[LINDNER.]
 Molli vestigio. Vestigium hoc in loco plantam pedis denotat. Gellius N. A., lib. IX, cap. 4: Vestigia pedum habentes retro porrecta, non, ut caeterorum hominum, prospectantia. Prudentius in Symmach., lib. XI, praef. V. 33: Sed vestigia fluctibus Summis tinguere coeperat. Plura suppeditabit Gasp. Barthius Advers., lib. XLIII, cap. 25, ubi tamen perperam reponit membra vegetaret cum eximia voluptate, et molli vestigio cedens arena subsideret: quasi scilicet arena, pedibus cedens, nullam prorsus ambulanti voluptatem afferat. DAVIS.-- Molli vestigio cedens arena. Hic locus ab interpretibus varie est tentatus. Ouzelius et cum eo Schefferus et Davisius vestigium accipiunt de planta pedis. Sed concoquere Scheff. non potuit, qui plantae eorum in primis qui calceis non admodum frequenter utantur, dici queant molles. Hac difficultate permotus, hoc molli plane ejecit. Grunerus, qui cum Wopkenio et Gronovio accipit de vestigii pedisve impressione per metonym., rem ita expedit: Cedens arena erat molli vestigio, quod, cedendo, locum, qui pede calcabatur, molliorem faciebat, quo sensu est casus sextus, ut molle iter apud Quinctil. Instit. Orat. 4, 2, p. m. 350, mollis trames. Ovid. Fast. 3, 15, vinea mollis et cedens. Neque vero Wowero mollis, quod in edit. Romana se invenisse perhibebat, reponenti assentiri debebant vel Davisius, vel Clericus in Biblioth. select., tom. XXIV, pag. 124. Applaudo Heumanno, qui ait Minuc. dicere voluisse, arenam, etiam leviter ab euntibus impressam, cessisse. Eodem modo dici potest: Cervical molli cervici cedens subsidit; Es liegt sich weich. [LINDNER.]
 
 
-[0237D] {#pl.3.0237d}
+[237D] {#pl.3.237d}
 Vulgus superstitiosus solet. Malim legere superstitiose solet. [HEUM]--Fortasse quod masculinum genus additum voci vulgus nolit. Atqui habet vocem hanc eodem genere Horat. lib. II, Serm. 3, V. 62: . . . . . . Huic ego vulgum Errori similem cunctum insanire docebo. Haec Menckenius, qui etiam comparativum superstitiosius praelert. [LINDNER.]
 Manum ori admovens . . . . . pressit. Rom. edit. impressit. [HERALD.] --Plinius, lib. XXVIII, cap. 11: In adorando dexteram ad osculum referimus. Hieronymus, tom. VI, in Oseam. cap. XIII, fol. 72: Qui adorant, solent deosculari manum suam, quod Job fecisse se negat, dicens: Si osculatus sum manum meam apponens ori meo; et hoc mihi ad iniquitatem maximam reponetur. De adorantium gestu, habitu, motu flexuque corporis, vide Barnab. Brissonium, lib. I, de Formul., p. 35; et Petrum Pithoeum, lib. I. Adversar., cap. 3. [ELMENHORSTIUS.]--Quae modo Elmenhorstius conferre suadet ac consulere, videsis doctissime et concinne collecta in nota quam Lugdunensi editioni ac versioni Octavii J. G. H. Greppo subjunxit, pp. 193-199. [EDD.]
 
 
-[0238B] {#pl.3.0238b}
+[238B] {#pl.3.238b}
 CAP. III.-- Non boni viri est, Marce frater. Octavius Marcum Minucium fratrem appellat, Christianus Christianum. At cap. V, Caecilius, adhuc ethnicus, eumdem Minucium sic etiam compellabit, quamquam tibi, Marce frater. Haec igitur appellatio fuit affectus et religionis: utriusque certe in Octavio, affectus in Caecilio.[RIGALTIUS.]
 Imperitiae vulgaris caecitate. Pati, ut in religione paganorum permaneat. Vulgarem vero dicit, quia tunc sensim, qui paulo emunctioris naris erant, gentilium religionis fraudes sentiebant, et Christum sequebantur, ita ut vulgus tantum in ethnicorum superstitione remaneret. [LINDNER.]
 
 
-[0238C] {#pl.3.0238c}
+[238C] {#pl.3.238c}
 Effigiatos. De verbo effigiare multa Savaro ad Sidonii Apollinaris lib. VI, Epist. 12, quibus haec loca addere poteris. Papias: Effigiare, formare. Apuleius, Metamorph., lib. II, pag. 11: Miris extrinsecus simulacris effigiata. Martianus Capella, de Nupt. Philol., lib. VI, pag. 130: Quippe memoratur omnia posse effigiare. Pag. 228: miris formis effigiata. Augustinus, de Haeres., cap. 86: Tertullianus animam dicit effigiatum corpus esse . . . . Deum corporeum esse, licet non effigiatum. [ELMENHORT.] Aliter in ed. BB, t. VIII, p. 25.
 Unctos et coronatos. Utrumque morem satis illustrarunt Joan. Clericus ad Genes. cap. XXVIII, 18; et Car. Paschalius, de Coronis, lib. IV, 4. [DAVIS.]--Undenam edit. Lugd. acceperit hanc lectionem, unctos et coronatos, ab eruditissimorum hominum recta correctione fluxisse, nec in cod. reg. aliud legi quam istud: unguines ordinatum, prorsus incompertum. Nosmet oculis nostris vidisse testamur, unctos et coronatos. [EDD.]
 
 
-[0238D] {#pl.3.0238d}
+[238D] {#pl.3.238d}
 Medium spatium civitatis, non est distantia Ostiae a Roma, quod placuit Wopkenio, cum intervallum inter Romam et littus, quippe XVI stadiorum, vel cursoribus fatigandis sufficiat, nedum ut spatiando umbratici homines tale absolvere vel potuerint vel voluerint; neque est medium spatium per civitatem Ostiensem, qua parte mare spectabat, liberam muris, quae sententia se commendavit Barthio, Advers. XLIII, cap. 25, siquidem, hoc spatio confecto, non liberum littus, sed campos et agros nacti essent. Sed est spatium quod interjacet medium inter Ostiam civitatem et locum a deambulantibus petitum, id est mare. Quod bene monuit vir quidam doctus in Observ. misc. Crit., vol. X, tom. I, p. 13. Ostiam enim petebant Romani, ut nostri homines thermas, acidulas, vel etiam vineas. Ibi, per aliquod tempus commorati, delectabantur quotidie, inambulando littore ad mare pergentes, quod mare ab Ostia civitate tria stadia abest, et commode intra spatium horae poterat absolvi. His vero observatis, nec Davisio assentiendum, qui vocem civitatis delet; nec Heumanno, qui itineris reponit; nec Menckenio, qui viae et itineris rescribit.[LINDNER.]
 
 
-[0239B] {#pl.3.0239b}
+[239B] {#pl.3.239b}
 Tendebat. Sic ms. Rom. edit. tundebat Wower. Tendere hic est extendere, ex mente omnium interpretum. Heumanno vero non est activum, sed neutrum, et aqua exundans dicitur tendere in terra quam occupavit, velut exercitus in campo. Accusativus arenas vero regitur a participio perfundens. [LINDNER.]
 Et, ut semper mare, etc. Haec ego sic intelligo ac suppleo: Ut semper mare, etiam positis flatibus, inquietum est (sic etiam tum erat, et), et si non canis spumosisque fluctibus exibat ad terram, tamen crispis torosisque (sc. exibat ad terram per zeugma). De zeugmate est res nota ex Sallust. Jug. cap. 3, n. 2; de altero, quod in comparatione post propositionem, redditionem supplevi, non item. Ita tamen Cicero, lib. VII, Epist. 28, 6: Respublica erat mihi carior; quam nunc, supple. Sidonius, II, Epist. 8: Perpetuis sedibus dormienti similior illata est; supple, quam mortuae. Adeoque non erat cur cl. Heumannus sic emendaret: et, ut semper mare, etiam positis flatibus, inquietum est, et, si non canis spumosisque fluctibus aestuat, terram tamen crispis tortuosisque lambit; delectati perquam sumus, cum, etc. [LINDNER.]
 
 
-[0239C] {#pl.3.0239c}
+[239C] {#pl.3.239c}
 Crispis torosisque. Ita scriptum in ms. reg., non tortuosis, quod notam B. Hieronymus ad Heliodorum: Licet in modum stagni fusum aequor arrideat, licet vix summa jacentis elementi spiritu terga crispentur. Et in Epitaphio Paulae: Huc usque prosperis navigavimus ventis, et crispantia maris aequora labens carina sulcavit. [HERALD.] --Parum attentis oculis regium exemplar inspexerat qui primus ex eo renuntiavit scriptum, tortuosis. Nam in eo libro scriptum prius fuerat, srispis tororisisque, et qui correxit, legi voluit, crispis torosisque. Venarum toros medici dixere, et jubarum toros poetae. [RIGALT.]
 
 
-[0239D] {#pl.3.0239d}
+[239D] {#pl.3.239d}
 Quod vicissim nunc resorberet. Locum interpungo in hunc modum, praeeunte cl. Grunero: Mare fluctus resorbere dicitur apud Ovidium, Heroid. XII, 125: Quaeque vomit fluctus totidem, totidemque resorbet. Ubi Burm. Sabaei editio, illideret, Wowerus in ms, vult legi allideret, in quo tamen fallitur vir doctissimus, quippe qui ms. ipse non inspexit, sed alii id testanti, temere credidit, cum Heraldus et Rigaltius pro recepta lectione pugnent. Gronovius mavult: alluderet fluctu. Davisius allideret fluctus, ut σύνταξιν expediat. Barthius Advers. lib. XLIII, cap. 25, appulsim, et se in sese mutat. [LINDNER.]
 
 
-[0240B] {#pl.3.0240b}
+[240B] {#pl.3.240b.2}
 Hae fabulae. Plena locutio, cujus exempla plura habet Cortius ad lib. IX, Epist. 25, Cic. 13, n. 2, et plura adhuc colligi ex Caesare possent. [LINDNER.]
 De navigatione, sc. sua. Sermonibus familiaribus occasionem subministrant tempus, locus, personae, negotia et denique res quaevis oculis objectae. [LINDNER.]
 Emensi viam. Heumannus tollit emensi, repetitum e cap. 2, quod praeter necessitatem facit. [LINDNER.]
@@ -586,118 +585,118 @@ A terrena labe suspensae. Labem dicit uliginem coenosam, qua putrescerentarinae 
 Videmus. In narrationibus loco imperfecti praesens non sine vi adhiberi probat ex Longino Bergerus, de Natural. Pulchr. Orat., pag. 203. [LINDNER.]
 
 
-[0240C] {#pl.3.0240c}
+[240C] {#pl.3.240c}
 Eam testam. Plena locutio, V, n. [LINDNER.]
 Vel enataret. In hisce Minucii verbis, nisi fallor, mendum latet, quod non animadverterunt viri perspicaces. Legendum credo nec enataret. Nonnumquam testa sine saltu maris superficiem lambebat: interim vero crebris saltibus in aerem erat evecta. Hinc auctor: Ut illud jaculum vel dorsum maris raderet, nec enataret, vel summis fluctibus tonsis, emicaret, emergeret. Nisi recipiatur haec emendatio, Felix ταυτολογος erit censendus. Priorem modum describit Eustathius ad Iliad. Σ, pag. 1219; posteriorem Pollux Onom. lib. IX, § 119. [DAVIS.]-- Raderet, vel enataret. Vel prorsus alienum est ab hoc loco, adeoque delendum. Sunt enim locutiones synonymicae raderet, enataret, aeque ac verba sequentia emicaret, emergeret. Illa pertinent ad testarum cursum, haec ad saltum. Wopken scribit innataret, approbante Heum. Davisius emendat raderet nec enataret. [LINDNER.]
 Emicaret, emergeret. Amat Minucius plures voces ejusdem significationis copulare; unde σφάλματα irrepserunt, quae observabimus postea. Non audemus igitur damnare emergeret, quod faciebat politissimi ingenii vir Joan. Wowerius. Pro resiliret, quod sequitur postea, edidimus exsiliret, ms. Reg. et edit. Rom. secuti. [HERALDUS.]-- Emicaret, emergeret. Posterius verbum ejectum fuit a Wowero, sed meliori jure retinetur ab Heraldo, qui simul Minucii editoribus hanc regulam injungit: Amat Minuc. plures voces ejusdem significationis (idque ἁσυνδέτως) copulare.[LINDNER.]
 
 
-[0240D] {#pl.3.0240d}
+[240D] {#pl.3.240d}
 Exsiliret. Sic est in ms. et in ed. Rom.; pro quo non oportebat a nonnullis edi resiliret. Etsi enim hoc verbum non est huic loco inconveniens (nam et Ovid. Metam. XII, 480, dixit: Resilit tecti a culmine grando ), tamen nihil est causae cur exsiliret rejiciamus, quod etiam praecedenti emicaret similius est. [HEUM.]
 CAP. IV.-- Nihil intendere. Hos infinitivos, sive per enallagen modorum interpreteris, sive per ellipsin verbi coepit, ubique fere aliquid dissoluti habent et positos invenies in tristitia, confusione, trepidatione. Caesar de Bell. Gall. 1, 32: Nihil Sequani respondere, sed in eadem tristitia taciti permanere. Id. c. 16: Diem ex die ducere Aedui, conferri, comportari, adesse, dicere. Eadem ratio est Asyndetor. [LINDNER.]
 
 
-[0241B] {#pl.3.0241b}
+[241B] {#pl.3.241b}
 Tacens, anxius, segregatus. Describit hominem vexatum moeroribus et curis ingentibus qualis erat Homeri Bellerophon (Iliad. Z, 201) . [RIGALT.]
 Segregatus, dolere nescio quid vultu fatebatur. Incommode omnino ms. reg. et editt. exhibent segregatus dolore, nescio quid vultu fatebatur, affectuum enim index est vultus, quem propterea Cicero in Pisonem vocavit sermonem quemdam tacitum mentis. Vide et Offic., lib. I, cap. 29. [DAVIS.]-- Dolere. In ms. est dolore, unde Heum. facit doloris. Eleganter sane; sed elegantiae non minus est in lectione recepta. Dolere nescio quid est dolere ob aliquid. [LINDNER.]
 
 
-[0241C] {#pl.3.0241c}
+[241C] {#pl.3.241c}
 Alacritatem tuam illam. Ne quem offendat junctura verborum tuam illam? et illam, hoc ex usu auctoris fieri ostendam. Sic Noster 21, 5: Sacra ipsa et ipsa mysteria; 35, 4: Parentem omnium et omnium dominum; 9, 8: sexus omnis homines et omnis aetatis; 10, 2: templa nulla, nulla nota simulacra; 10, 5: in omnium mores, actus omnium inquirere; 10, 6: adstat factis omnibus, locis omnibus interereat; 7, 4: rata testis est, testis et; 5, 5: beati satis, satisque prudentes; 28, 8: boum capita et capita vervecum; 32, 8: tenebris interest, interest cogitationibus; 23, 8: tormentis quibus et quibus machinis; 24, 4: ridenda quam multa, multa etiam miseranda sunt. Hoc expedito, superest ut lector moneatur interrogat. cur ante verbum requiro esse repetendam, per zeugma. Si quis adeo in textum velit recipere, per me licet. Hoc certe liquet, supervacuam esse emendationem Heum. quam affert: Cur non agnosco, Caecili, alacritatem tuam illam, et illam oculorum, etiam in seriis hilaritatem? nec Cellar., qui illam? et in cur mutat, esse audiendum. [LINDNER.]
 
 
-[0241D] {#pl.3.0241d}
+[241D] {#pl.3.241d}
 Objurgavit. Sc. te, quod pronomen etiam omittitur apud Cic. lib. VII, Epist. 28, 5: Intellexi enim ex tuo sermone, dicere te ex meis libris animum meum (te) desiderare. [LINDNER.]
 Ipsius sectae homo. Opponitur adversario ficto et quasi umbratico, qui exercitii tantum gratia, adversarii partes in se suscipit, quod fit cum disputatur in contubernalibus. Quo jure igitur Heum. rescribat: Ut de ipsius secta hodie cum eo disputem, alii videant. Wopken. etiam sinistre intellexit, qui de eadem cum Octav. secta cogitat. Melius utique Cellar. qui sectam paganorum intelligit, cui adhuc deditus erat Caecilius. [LINDNER.]
 Quam conserere sapientium modo. Sic facile restituimus ipsissimam scripturam Minucii depravatam in exemplari perversa litterula: Facilius esse in contubernalibus disputare, quam conserere sapientiam modo in istis ad tutelam balnearum, etc. Omnes hactenus editiones prava interpunctione sensum everterant. Et falsi sunt interpretes qui asserunt in manuscripto legi aliter quam hic retulimus. Ait Caecilius facturum se ut Octavius intelligat facilius esse disputare et rixari inter contubernales vulgaribus dicteriis et conviciis, quam eo modo conserere quo solent sapientes. Deinde incipit aliam clausulam: In istis ad tutelam balnearum, etc. [RIGALTIUS.]-- Conserere sapientium modo, h. e. accurate disputare, prout philosophos, quales nos esse profitemur, decet. Conserere, sc. argumenta, est disputare. Modo autem positum est pro more. Ita Lactant. 7, 7, 9: Erravit ergo Democritus, qui vermiculorum modo putavit homines effusos esse de terra. Etiam de Ira, cap. 20, 10. Nonnullae edit. habent: Pecudum modo humi repere. In ms., teste Herald. et Rigaltio, est: quam conserere sapientiam modo in istis, etc. Inde Rigalt, primus fecit: conserere sapientium modo. In istis, etc. In hac emendatione unum illud desidero, quod clausula sequens nimis abrupte ita incipit. Hinc suspicor priorem clausulam desiisse in modo, et posteriorem a modo incepisse, cujus quidem rationis exempla dedi ad capitis hujus num. 3. Omissionis autem ratio in alterutra clausula in promptu est. Nemo, credo, Heum. assentietur rescribenti: Si placet ut cum eo disputem, in istis ad tutelam intentius disputare. Jam profecto intelliget facilius esse, in contubernalibus disserere (ita scribo pro conserere), quam disputare sapientium modo. Herald. quam conserere sapienti manum. [LINDNER.]
 
 
-[0242C] {#pl.3.0242c}
+[242C] {#pl.3.242c}
 Aut ordinis. Fallitur [WOW.] abesse a ms. codice haec verba ratus. Contrarium testatur αὐτόπτης Heraldus, qui et cap. 9, 3, docet, saepius [WOW.] afferre aliquam scripturam, quasi illius vetusti codicis sit, cum tamen ibi non reperitur. Fefellerat videlicet eum amicus, qui a se inspectum esse istum codicem mentitus fuerat. [HEUM.]-- Nec hoc obsequii fuit, aut ordinis, aut honoris. Ms. reg. nihil mutat. Nam quod aiunt verba ista aut ordinis in eo nusquam apparere, falluntur; nec aliorum observationibus fidem arbitrari tam facile debuerant. Sane, si qui honoratiores, aut amplioris ordinis erant, locus honoratior iis dabatur, et idcirco medius. Appianus de Bellis civilibus, lib. IX.Καὶ συνήδρευον οἱ τρεῖς, Καίσαρος ἐν μέσω διὰ τὴν ἀρχὴν προκαθίσαντος. [HERALDUS.]
 
 
-[0242D] {#pl.3.0242d}
+[242D] {#pl.3.242d}
 Disceptantes. Editio Oxoniensis habet discrepantes. [OUZEL.]
 CAP. V.-- Quamquam tibi, Marce frater. Caecilius ethnicus Minucium Christianum fratrem vocat, quocum erat amicitiae familiaritate conjunctissimus, ut indicant illa Octavii ad Minucium de Caecilio, cap. 3: Hominem domi forisque lateri tuo inhaerentem. [RIGALTIUS.]-- De quo. Minuc, id, de quo scripserit, necesse est. Tam dura enim ellipsis non convenit scriptori tam latine docto, tamque venustatis studioso. [HEUM.]--Atqui convenit ea Ciceroni lib. III, Epist. 6, 7: Ut tuum factum qui, quo animo inter nos simus, ignorant, alieni hominis . . . . esse videatur, ubi plura Cortius. Convenit Lactantio 6, 12 39: Sed quae in supervacua fueras impensurus, ad meliora convertas. Caesari de Bello Gall. I, 1: Tertiam qui ipsorum lingua Celtae appellantur. [LINDNER.]
 
 
-[0243A] {#pl.3.0243a}
+[243A] {#pl.3.243a}
 Repudians alterum comprobans. Sic mss. R. mendose, ut videtur, ac proinde merito bis inducendum esse τὸ alterum inter duo verba, repudians, comprobans, censet Gronovius, quem impressi fere omnes secuti sunt. [EDD.]
 
 
-[0243B] {#pl.3.0243b}
+[243B] {#pl.3.243b}
 In praesentiarum. Gronovius non obscure damnare videtur vocem in praesentiarum, non apud Minucium modo, sed apud Tacitum etiam et Cornelium Nepotem, quasi corruptam a librariis. Sed ea frustra disputari puto. Vox inpraesentiarum omnino latina, et ad analogiam linguae latinae formata, orta ex in praesentia rerum; ut illicet ex ire licet, etc. [GRUNER.] l. c. pag. 212.
 Aequissimi judicis. Miratur Heum, non jam dudum rescriptum fuisse judicii. Ego virum doctissimum in hoc magis miror, qui in loco tam sano mutare quicquam ausus fuerit. Alludit aperte ad habitum judicum, qui libram manu tenentes depingebantur. Libram justi judicis laudat Arnobius in Psalm. CXXXIX. [LINDNER.]
 
 
-[0243C] {#pl.3.0243c}
+[243C] {#pl.3.243c}
 Propensus. Pari facilitate rescribit Heum. propensius. Sed eadem facilitate lectio recepta defenditur. Certe formula propensus in alteram partem ipsi usurpata formula Ciceroni est lib. VIII, ad Attic. Ep. 3. Multitudo et infimus quisque propensus in alteram partem. Quod vero voces duas, propensus et incumbas, conjungit Minuc., ad quarum utramque referri illud in utramque partem potest, id ei demum mirum et insolitum videri potest qui Minuc. non legit integrum, hoc dicendi genere saepissime utentem. Ita enim supra c. 3, perfundens lenis unda tendebat, et 5: Eamdem emensi viam rursus versis vestigiis terebamus. Ib. Quae supra nos coelo suspensa sublata sunt. Similes macrologias notavit Cortius ad Cic., lib. V, Epist. 7, n. 2, it. lib. XVI. Ep. 26, n. 1.
 Ne non tam Imitatur, ut alias quondam monuimus, Cicer. Parad. 1, 2: Vereor, ne cui vestrum ex Stoicorum hominum disputationibus, non ex meo sensu deprompta haec videatur oratio. [WOPK.]
 Si mihi . . . . considas. Ex editione quadam Oxon. Jac. Ouzelius reponit: Si mihi . . . . confidas, quod equidem miror, quum, hac lectione recepta, nullus sensus, nisi ineptus admodum et incommodus, exsurgat. Sed bonus ille vir in syntaxi expedienda laboravit, cum in animum non revocaret, istius modi pronomina apud optimos auctores, non raro παρέλκειν, ut multis ostenderunt viri doctissimi, Dionys. Lambinus ad Lucretii lib. III, p. 292, et Pet. Burmanus ad Phaedri lib. I, Fab. 22, 3. Hoc idem etiam in Graecis scriptoribus animad vertit Athenag. Legat. pro Christ., cap. 9: Καὶ μή μοι γελοῖόν τις νομίση τὸν υἱὸν εἶναι τῶ θεῶ. Sic et Tatianus in Orat. ad Graec. aliique [DAVIS.] VECHNERUS in Hellenolexiae suae lib. I. cap. 6, § 5. Addo nec Hebraeos carere hoc pleonasmi genere, e. gr. Genes. XII, 1, XXII, 5; immo nec nos Germanos.[HEUMANN.]
 
 
-[0243D] {#pl.3.0243d}
+[243D] {#pl.3.243d}
 Novus aliqui. In vulgatis editt., contra ms. fidem, legitur aliquis, absque causa sontica. Cicero Acad. Quaest. lib. IV, cap. 7: Deus aliqui requirat. Idem Offic. lib. IV, cap. 7: Nisi aliqui casus vel occupatio consilium ejus peremisset. Tertullianus Apol., cap. 19: Aliqui Manethon Aegyptius. A. Gellius, Noct. Attic. lib. I, cap. 13: Etiam repentinus aliqui (sic ms.) casus rem commodius agi posse polliceretur. Idem lib. XI, cap. 13: Dicatque mihi, quaeso, aliqui vestrum; ac mox: Ne vos facile perstringeret modulatus aliqui currentis facundiae sonitus. Vide et G. J. Vossium Annal. lib. IV, cap. 8. [DAVIS.]--Rec. edit. Lugd. jam laudatus paulo supra, in cod. ms. legisse declarat: Novus aliqui eo loci in nota inquiens: Sic ms. edente Heraldo, non, quemadmodum Wouw. Gronov. Davis volunt, aliqui. At editoris Lugdunensis pace, asseverandum est hanc lectionem nec ms. regii nec Heraldi esse. [EDD.]
 
 
-[0244B] {#pl.3.0244b}
+[244B] {#pl.3.244b}
 Dubia incerta. Eadem jungit quae Cic. lib. I de Orat., cap. 20. [GRON.]
 Magisque omnia verisimilia. Sic est in ms.; editi omittunt omnia. [LINDNER.]
 Quo magis. In ms. est quo magis. Sed praestat ed. Rom. quae, teste [WOW.] habet minus. [LINDNER.]
 Investigandae penitus . . . . succumbere. Sic omnino ms. Hoc tamen non impedit quominus Fulv. Ursinus reposuerit: investigandae potius veritatis. Jac. autem Ouzel. et Chr. Cellar. ediderunt: investigandae penitus veritatis cuilibet opinioni temere potius succumbere. Male prorsus, cum vox illa potius crebro subaudiatur. Corn. Nepos Datam. cap. 8, 1: Statuit congredi, quam cum tantis copiis refugere. Livius 23, 43, 13: Ipsorum quam Anmbalis interesse. A. Gellius. Noct. Att. lib. II, cap. 7: Declinanda sensim et reliquenda esse dicunt, quam respuenda. Sed apud Graecos particula μᾶλλον intelligitur. Porphyr. Abstin. lib. II, Sect. 15: Καὶ μαρτυρεῖ γε ἡ πεῖρα, ὅτι χαίρουσι τούτω οἱ θεοὶ ἢ τῶ πολυδαπάνω. Tatianus in Orat. ad Graec., cap. 61: Χρὴ τῶ πρεσβεύοντι κατα τὴν ἡλικίαν πιστεύειν, ἤπερ ἀπὸ τῆς πυγῆς ἀρυσαμένοις ἕλλησιν. Euseb. tamen Praep. Evang. X, 2, ibi legit: μᾶλλον ἤπερ. Vide et Justin Mart. Apol. 1, c. 18. [DAVIS.]--Adde quos citat J. H. Maius fil. Observ. Sacr. lib. I, p. 26. Grabius ad Irenaeum lib. IV, c. 23, f. 309, n. s., it. f 325, n. B. Gronov. ad lib. V, 21. Sanct. et Perizon. ad Minerv. IV, 7, pag 692. [LINDNER.]
 
 
-[0244C] {#pl.3.0244c}
+[244C] {#pl.3.244c}
 Indignandum omnibus indolescendumque est. Sollicitari non debuit haec scriptura veteris exemplaris. Etenim proba est, et Octavii disceptatione firmatur, Caecilii verba repetentis cap. XVI: Et quoniam frater meus erupit aegre se ferre, stomachari, indignari, dolere, etc. [RIGALT.]
 
 
-[0244D] {#pl.3.0244d}
+[244D] {#pl.3.244d}
 Indolescendum est, indolescendumque est, habent impressi omnes, perperam codicis ms. fidem sibi vindicantes. Ita et paulo infra in eodem codice legitur audere, quod accepit Heraldus et multi post eum; at editor Lugd. iterum mendose codici tribuit audire, inconsultoque codice haec in nota subjungit ad vocem Audere: « Ita recte edidit Heraldus, pro ms. audire. » [EDD.]
 Audere quosdam, et hoc studiorum rudes. Ita edidimus, ms. reg. auctoritatem secuti. Antea legebatur, audire quosdam. In eodem ms. rude male, pro rudes. Christianos autem studiorum rudes habitos observabamus ad eum Arnobii locum lib. III: Hoccine est illud fastidium vestrum, sapientia haec arrogans, qua despuitis nos ut rudes, etc. [HERALD.]
 Et hoc. Non intelligo quemadmodum potuerint id docti viri mutare, Sabaeus in horum, alius hos. Est enim ipsum ad Hebraeos XI, 12, Ἀφ ἑνὸς ἐγεννήθησαν, ΚΑΙ ΤΑΥΤΑ νενεκρωμένου, ubi recte quidem: sed dubie Vetus interpres, et hoc emortuo; sed corrupte Beza, eoque jam mortuo. Neque enim id est in Graecis. Achilles Tat. VII, p. 427: Καὶ τολμήσεις οὕτως ἐπὶ τοῖς αἰσχίστοις ἀποθανεῖν, νομιζόμενος φονεὺς, καὶ ταῦτα Λευκίππης. [GRONOV.]
 
 
-[0245B] {#pl.3.0245b}
+[245B] {#pl.3.245b}
 Expertes artium etiam sordidarum. Distinctionum mutatione locus hic emendandus. Et sane ita scriptum fuerat, litterarum profanos, expertes artium etiam sordidarum. Dicit igitur Christianos esse litterarum profanos, expertes; quo de convicio plura observabamus ad Arnobium. Addidit artium etiam sordidarum. Christiani igitur non solum litterarum profani et expertes, ut illi volebant, sed etiam sordidis artibus mancipati; atque etiam ipsi Ecclesiae doctores lanarii, sutores, fullones, ἐριουργοὶ, σκυτοτόμοι καὶ κναφεῖς ab iisdem habiti, ut observat Origenes lib. III, contra Celsum. Sic autem apud Minucium plura reperiuntur vocabula rem unam eamdemque significantia, nisi quod posteriora clariora sunt et quasi interpretationis vice funguntur: ut non immerito suspicari possit aliquis glossemata esse, nisi in toto hoc scripto id esset pene perpetuum. Sic antea ad cap. 3 observabamus emicaret, emergeret. [HERALD.]
 
 
-[0245C] {#pl.3.0245c}
+[245C] {#pl.3.245c}
 De summa rerum ac majestate. Heum. summa rerum majestate, i. e. Deo. Sed magis mihi ne quid dissimulem, probatur lectio vulgata. Fortiorem enim et nervosiorem in vulgatis, quam in illis Heum. inesse sententiam putem. Eleganter a Minuc. summa rerum ipsa natura dicitur; quo modo etiam Tullius lib. II, de Orat., cap. 31. Majestas autem est ipsum illud Numen quo sapientissime reguntur omnia, et a quo summa rerum administratur. Vide loca a me collecta in Miscellaneorum Lips. vol. I, p. III, pag. 532, it. Graevium ad Cic. Orat. pro Milone, cap. 30.[MENCKENIUS.]
 Tot omnibus saeculis. Terentius, Andr. I, 1, 28: Quod plerique omnes faciunt adolescentuli. It. Eunuch. 1, 2, 5: Jam culesces plus satis. Eodem modo Graeci, πλείονες δὴ πάντες, πάμπολλα. Sic universos omnes aliquando dixisse Latinos observant Pareus in lexico Plautino, ac Pricaeus ad Apul. pag. 346. Placet etiam interpunctio Wopkenii: De qua tot, omnibus soeculis, sectarum plurimarum, h. e. tot sectarum plurimarum. Et placet prae illa emendatione quam antea protulit, totis, omnibus saeculis, per asyndet. Heumanni conjectura est liberior, post tot omnis saeculi sectarum inquisitionem, adeoque repudianda.[LINDNER.]
 
 
-[0245D] {#pl.3.0245d}
+[245D] {#pl.3.245d}
 Ipsa philosophia, hoc est ipsi philosophi. Abstr. pro concr. Vid. Cortium ad Cic. lib. VIII, Ep. 4, 5. [LINDNER.]
 Exploratione divina, hoc est Dei. Heum. scribere non dubitat: Ab exploratione rerum divinarum. [LINDNER.]
 Quae supra nos coelo suspensa sublata sunt. Totus hic locus ad fidem exemplaris editus est. Et frustra sunt qui pro sublata scribi jubent sublimata. Sustolluntur ea quae sus sive sursum, id est in altum, tolluntur. Itaque sublata sunt τὰ ὑψωθέντα. Sublata dixere delicatiores pro suslatis. Et heic sublata opponuntur demersis, ut suspensa profundis. Recte igitur Minucius ait non esse permissum scrutari quae supra nos coelo suspensa sunt, neque esse religiosum ea quae sub terram profunda sunt stuprare; quasi stuprum inferant terrae, qui in viscera ejus penetrare audent. Elegantissima sunt in hanc sententiam a Plinio notata lib II, cap. 63, et praefatione lib. XXXIII. [RIGALTIUS.]-- Sublata sunt. Sustollere usurpatur de machinis, quibus aliquid in sublime tollitur. Lucret. 904, IV: Levi sustollit machina nisu; uti de sideribus Avien. in Arato, V. 631: Qua semet sidera porro sustollunt. Contrarium ejus est demergere. [LINDNER.]
 
 
-[0246B] {#pl.3.0246b}
+[246B] {#pl.3.246b}
 Aut scire sit datum. Haec verba in ms. regio ita leguntur: Ut scrutare permissum aut struprari religiosum. Unde Herald: Aut scrutari permissum, aut struprari (vitio, credo, operarum pro stuprari) religiosum. Jos. Scaliger legi posse existimabat ruspare, vel ruspari, quod ad ms. proxime accedere videtur. Cellar. sciscitari rel., Heum. scitari permissum, aut scrutari religiosum. Posse stuprare explicari per corrumpere, sive errorem vanis et formidolosis opinionibus implicare, ut loquitur Noster, nullus equidem dubito. Cicero ipse ad Att. 1, 18, stupratum judicium, i. e. corruptum. [LINDNER.]
 
 
-[0246C] {#pl.3.0246c}
+[246C] {#pl.3.246c}
 Sint principio omnium, semina natura in se coeunte densata. Ita edidimus, ms. reg. auctoritatem secuti. Et sane Epicurea disciplina, unde hausta ista sunt, lectionem hanc flagitabat, non principia, quae erat vulgata lectio. [HERALDUS.]
 Quis hic auctor deus. Pro hic legendum his, suspicatur Heum. Sed frequens ista enallage, vel Ciceroni lib. II, Ep. 5: Haec negotia quomodo se habeant, i. e. quomodo se negotia hic habeant. [LINDNER.]
 Sua materia. Ita ms. reg. teste Her. Fallitur [WOW.] qui ibi esse ait pura materia, et legendum esse censet: levissima materia. [LINDNER.]
 
 
-[0246D] {#pl.3.0246d}
+[246D] {#pl.3.246d}
 Licet terram fundaverit pondere. Ita exhibuimus, sancte secuti lectionem unici codicis, exemplo doctissimi Heraldi, qui, quum, revocans primae vam Sabaei lectionem, optime id elegisset, statim mutare non dubitavit Rigaltius, rescribens licet terram fundaverint pondera: infeliciter omnino. [GRONOV.]--Barthio ita visum est rescribere: se fundaverit pondere. Cellario cum aliis: fundaverit pondus. Heum., licet terram suum fundaverit pondus. [LINDNER.]
 Et mare licet influxerit e liquore. Haec sane latina non sunt; et ab exemplari nimium recedere videtur Rigaltii conjectura restituentis, et mare licet influxerit liquor seu eliquor. Reponendum puto, mare licet confluxerit eliquore. Novatianus de Trin. cap. 5: Credamus in Deum Patrem . . . qui coelum alta sublimitate suspenderit, terram dejecta mole solidaverit, maria soluto liquore diffuderit. Qui locus huic Minuciano geminus est,[DAVIS.] --Lectionem tamen codicis ms. retinet cum Heraldo Gronovius. [GALLAND.]--Sensus est: Licet (sua materia) e liquore fluxerit in mare. Unde Rigalt. hanc lectionem infert: et mare licet influxerit eliquor, quod postremum vocabulum accipit pro nom. subst. Alii: influxerit liquor. Heum. confluxerit e liquore, et hanc emendationem probat loco Tibulli, lib. IV, 20: Qualis et in curvum pontus confluxerit orbem. Menck. qui lectionem ms. defendit, docet, mari crescenti, et tamquam in altum surgenti, propriam esse vocem influere, idemque notare quod Germanis anflüssen anwachsen. [LINDNER.]
 
 
-[0247B] {#pl.3.0247b}
+[247B] {#pl.3.247b}
 Quae superstitio est? Heum. legit: atque superstitio est.
 Et alitur. Rom. edit. et alitur [WOW.] In ms. est attollitur. Cuperi neque correctio neque interpretatio, quarum illam Clericus in Biblioth. select. tom. XXIV, p. 128, hanc in tom. XXVI, p. 459, profert, assensum meretur. [HEUM.]--Post tot summorum virorum conjecturas, proferam et meam qualemcumque, quae cum ms. optime conciliari poterit: Homo et animal omne quod nascitur, inspiratur et tollitur, elementorum ut, etc.; qui inspiratur, vitam capit; tollitur autem, cui vita eripitur. Homo et animal omne est subject.; inspiratur et tollitur est praedic. Gronov. per modum interrogationis ita: Elementorum ut voluntaria concretio est? LINDN.--Nec mirum sane commentatorum sibi ultro ambages subnectentium exemplum! Plenissima luce in codice legitur et alitur, minime vero attollitur. Hinc susque deque ruit haec prurientium eruditorum farrago, in quam iterum impegit editor Lugdun. qui cum scripsisset et alitur, etc., haec addit, et referre piget: Ita edit. Rom. sed ms. attollitur. Fortasse legendum: et tollitur, h. e. vitam capit et amittit. p. 18. [EDD.]
 
 
-[0247C] {#pl.3.0247c}
+[247C] {#pl.3.247c}
 Elementorum ut vol . . . . ita in fontem refluunt. Hunc locum a viris eruditis varie sollicitatum, ejusmodi sola interpunctione suae integritati restituit cl. Grunerus l. c., pag. 212. Quod quidem, inquit, unice verum est: etenim τὸ ut pro uti vel quemadmodum positum est, cui respondet sequens vocula ita.
 Voluntaria concretio. Heum. Vera, inquit, scriptura haec est: fortuita concretio. Sed nescio annon pari jure lectio vulgata retineri queat, praesertim cum casus voluntarius (Cic. de Fin. 65) sit idem qui et fortuitus. [LINDNER.]
 
 
-[0247D] {#pl.3.0247d}
+[247D] {#pl.3.247d}
 Solvitur. Haud dubie legendum resolvitur. [HEUM.]--Solent tamen saepe simplicia pro compositis adhiberi. [LINDNER.]
 Omnia revolvuntur. Heum. transponi verba jubet, revolvuntur omnia.
 Nec judice. Heum. quia vim vocis non assequebatur, legit: nec auspice. Etiam Mencken., quid sibi velit illud, judice, se ignorare fatetur. Hoc loco quid sit judex, demonstrabit illud Ovidii Metam. I, 19: Hanc Deus et melior litem natura diremit. [LINDNER.]
@@ -706,33 +705,33 @@ Labentibus. Sic est in ms. de edit. Romana, testatur idem Heum. Sab. vero et Bal
 Praemicare. Ut promicare polius cum doct. Heusingero legam, nihil me movet. Habet enim hoc ipsum praemicare sensum valde commodum et accomodatum ad mentem Minuc., qui summum et mirificum fulminum splendorem verbo hoc significare voluit. Nimirum praemicare est valde micare, ut fere plerumque praepositio prae in compositione augere significatum simplicis solet. Apuleianum verbum est, cujus scriptoris haec sunt, Metam. lib. V: Lucernamque concinnam, completam oleo, claro lumine praemican tem. Et lib. X: Nam et galeam nitore praemicantem. Lib. XI: Video praemicantis lunae candore nimio completum orbem. Et eodem libro: Quorum primus lucernam praemicantem, claro porrigebat lumine. [MENCK.]
 
 
-[0248B] {#pl.3.0248b}
+[248B] {#pl.3.248b}
 Adeo passim. Non debebat cl. Heum. adeo mutare in atque (vel ac) ea. Est enim nota haec Latinis dicendi forma, qua adeo ponitur initio propositionis, et ut, quod sequi debebat, construendum cum eo quod praecesserat, omittitur. Plene esset ita: Adeo passim cadunt, . . . . ut facile inde appareat auctorem harum rerum deum non esse. En similem Lactantii locum, III, 9, 12: Si te quispiam vocasset ad coenam, in eaque optime acceptus esses; num sanus viderere, si pluris faceres ipsam voluptatem, quam voluptatis auctorem? adeo philosophi ad corpus omnia referunt, nihil prorsus ad mentem, supple: ut facile inde appareat eos pluris facere voluptatem, quam voluptatis auctorem. Confer eumdem auctorem II, 1, 12; II, 6, 6; V, 1, 17.[LINDNER.]
 
 
-[0248C] {#pl.3.0248c}
+[248C] {#pl.3.248c}
 Montes irruunt. Rom. diruunt W. Bene irruunt, quod est in ms.; nam irruere est ruere in quem. Claudian. Cons. Mall. Theod. v. 195, in optimis libris mss. et ed.: Irruet intrepidus flammas. Prudent. Apotheos v. 414. Ecce Gerasenos legio irruit effera porcos. Ammian. XVII, 28: Has terras Parthiscus irruens, obliquatis meatibus, Istro miscetur. Avien. Descript. Orbis, v. 594, de Acheloo: Irruit Hadriacum tergum maris. Quae loca a Cellario congesta, monstrante Gronovio sumpta sunt ex notis Nic. Heinsii ad locum Claudiani de Cons. Mallii v. 194. [LINDNER.]
 Homines noxios feriunt, saepe et (h. e. saepe etiam ) Caesar de Bello Civ. I, 9: Haec quo facilius, certisque conditionibus fiant, et jurejurando sanciantur. Jact. 1, 18, 13. Nam et Herculi eadem ipsa porta patuit. Quo jure Heum. scripsisse Minuc. credat: homines non modo noxios feriunt, sed saepe religiosos, videant alii. Hoc addo, in ms. esse et saepe. [LINDNER.]--Ne nimis ita affirmanti credas, in ms. enim legitur: saepe et. [EDD.]
 
 
-[0248D] {#pl.3.0248d}
+[248D] {#pl.3.248d}
 Vel examine, h. e. judicio. Supersedere Heum. labore suo poterat, quo rescribit: discrimine. [LINDN.]
 Rerum omnium impetus, h. e. periphrastice res omnes; hoc enim verbo veteres in periphrasi esse usos, docet cl. Ernesti in Clave Ciceron. Wopk. sumit pro mole. [LINDNER.]
 Convenire. Heum., quia verbum deesse putat, a quo excipiantur accusativi infinitivis juncti, scribit constat evenire. At vero commodius a verbo loquar eosdem pendere aliquis dixerit, si modo interpungantur verba eo modo quo Gronov. nobis praeivit. [LINDNER.]
 Saevitur. Heum. non est dubium hanc esse veram auctoris nostri scripturam: cum belli ardor saevit. Qui tamen vir doctissimus hoc impersonali, ex neutro activo formato, magis offendatur, quam verbis itur, statur, equidem non video, maxime cum praeter saevitum est occurrat apud Velleium, lib. II, cap. 74: In Perusinos magis ira militum, quam voluntate saevitum ducis. Curtius lib. VIII. cap. 19, 6: Etiam in tecta saevitum est.
 
 
-[0249B] {#pl.3.0249b}
+[249B] {#pl.3.249b}
 Sed et colitur. Haec est exemplaris lectio. Al., sed attollitur. Davisius, sed praeponitur. Wopkensius delet sed. Mihi plane nihil mutandum videtur. Neque perspexisse videntur vocis colitur efficaciam, qui mutandam censuerunt. Non enim, si aequatur melioribus nequitia, statim et colitur. Illa enim eo ipso jam aequatur melioribus, si impune licet esse nequam. Sed colitur etiam, si homines improbi ea in fortuna ponuntur, ut alii venerari eos quasi mereantur, et in magno honore habere cogantur. Hoc enim vult vox colere. Cicero aliquoties colere et observare conjungit, ut ad divers. XIII, 78, Meque praeter caeteros colit et observat. Et de Offic. I, 41: Eos quorum vita perspecta in rebus honestis atque magnis est, . . . sicuti aliquo honore et imperio affectos observare et colere debemus. [GRUNER.] l. c.--Ellipsi, duriore sane, subaudiendum foret, prae illis, scil. melioribus. Quamobrem non rejiciendum quod conjicit Davis., sed praeponitur: nisi forte, leviore mutatione, malimus: in pace etiam in tantum aequatur nequitia melioribus et colitur, ut in pluribus vel potus: In pace etiam non tantum aequatur nequitia melioribus, sed ita colitur, ut in pluribus, etc. i. e. ut plures mali, quam boni felices sint. [WOPK.]-- Sed et habet Plin. VII, 30: Sed et nostram gloriam percenseamus. [LINDNER.]
 
 
-[0249C] {#pl.3.0249c}
+[249C] {#pl.3.249c}
 Phalaris et Dionysius. Habet ex Cicerone, qui haec latius diduxit de Nat. Deor. lib. III, capp. 32, 33.[DAVIS.]
 Jam temulenta vindemia. Proxima temeto; de qua mox temetum fiat: unde et temulenti. [RIGALTIUS.]
 Jam seges cana. Rescribit Heum. jam cana seges, sed perperam. Promiscue enim Noster adjectiva modo praeponit, modo postponit. Quum aut fortuna certa aut incerta natura sit. 7, dant cautelam periculis, morbis medelam. 31, non ut affirmator testimonium fecit, sed convicium ut orator adspersit. [WOW.] notat in ms. esse flava, sed non est; testantur Herm. et Rig.[LINDNER.]
 
 
-[0249D] {#pl.3.0249d}
+[249D] {#pl.3.249d}
 Adeo aut. Haec lectio non est ex emendatione Meursii pro vulgata adeo ut, sed est lectio ipsa ms. [LINDNER.]
 CAP. VI.-- Quanto venerabilius. In vulgatis erat quando. Sed laurea ex hac emendatione debetur non Meursio, sed Her. qui sic ex edidit. [LINDNER.]
 Antistites veritatis. Haec est genuina cod. regii lectio. Imp. antistitem. [EDD.]
@@ -740,20 +739,20 @@ Ante imbutus es timere. Rectissima est haec libri veteris scriptura. Et imperson
 Adhuc rudi saeculo. Haec verba desunt in ed. Gronov., typorum, ut opinor, vitio. [LINDNER.]
 
 
-[0250B] {#pl.3.0250b}
+[250B] {#pl.3.250b}
 In ipsius mundi natalibus. Non opinor impleri emphasin ab pronomine, quam in eo voluit sitam esse Minuc. si edatur in ipsius mundi nat., prout vult ms. Implebit autem, si scripseris in ipsis mundi nat., ut infra, ab ipsis imperii nascentis incunabulis. Certe etiam sic ediderant olim [WOW.] et Elmenh., etsi queat placere enallage casuum. Quod autem ex persona Caecilii nunc profert auctor, plane totum habes ut acceptum et probatum olim Germanis, apud Tacit. in Germ., cap. 14: Reverentius visum est de actis deorum credere, quam scire. [GRONOV.]
 Meruerunt deos vel faciles habere, vel reges. Faciles dicit beneficos, bene meritos. Plinius lib. II.: Hic est vetustissimus referendi bene merentibus gratiam mos, ut tales numinibus adscribantur [RIGALT,]--Miror unde factum ut vir doctissimus Jac. Perizonius hoc in loco reposuerit vel patres habuere vel reges, cum nec omnes ii qui statim recensentur, vel patres fuere vel reges. Faciles sunt placidi et propitii, ac proinde benefici. Virgilius Eclog. III, 9: Faciles nymphae risere Ubi Servius hoc modo: Ideo, inquit, indulsere nymphae, quia mites sunt et exorabiles; sic in Georgicis: Et faciles venerare Napaeas. Prudentius contra Symmachum lib. II, 804: Sic probus, atque reus canitalis criminis isdem Sideribus, facilisque boli bonitate fruuntur. Hinc apud Arnobium lib. I. pag. 5: Sequitur ut abundantiae tempore (dii) irati difficilesque non sint. In ethnicis autem multos ob munera artiumque inventionem deos esse habitos, nemini latet. Vide Clementem Alexandrinum in Protrept. pag. 13, A, ed. Lugdun. 1616, et Nostrum, cap. XX. [DAVIS.]--Scheff. socios vel familiares rescribit, voce familes contracte scripta cum lineola in capite. Heum. cives, ob ea quae sequuntur cap. 20. Sed hae correctiones sunt ejusmodi, ut vel ex dissensione partium, malam causam possis subodorari. Quid est quod in lectione recepta offendat? At illa optime cum caeteris Minucii verbis cohaeret. Cap. 21 dicit Noster ob merita virtutis (en reges) aut muneris (en faciles) deos habitos. Verum quidem est quod capite praecedente mentio fiat civium, sed non civium absolute, sed ut civium bonae memoriae, h. e. talium qui alicujus muneris vel artis inventione faciles se civibus suis praebuerunt, eoque ipso bonam memoriam sunt consecuti. Verum etiam, quod Scheff. taxat, parum justam sibi oppositionem videri, quam postulet conjunctio vel. Sed nullam oppositionem hic locum habere, sed vel utrobique valere et bene monet Wopk. et adducit Severum Hist. Sacr., I, 53, et sacra ornamenta vel publica, vel privata.
 
 
-[0250D] {#pl.3.0250d}
+[250D] {#pl.3.250d}
 Deos colere municipes. Municipes deos appellat Minucius Felix, qui peculiari cultu in singulis civitatibus vel provinciis consecrati sunt. Horum catalogos texunt etiam Tertull., Apolog. c. 24, Lactantius lib. I, Prudentius in Symmach. II. Sidonius (Apollinaris) qua excellit brevitate, binos singulis versibus conclusit (Carm. IX, VV. 165 sqq.) : vetus epigramma singulos singulis, in hunc modum: Dodone tibi, Juppiter, sacrata est, etc. Cf. D. Mart. Religion des Gaulois, II, 210; Burmann. Anthol. lat. pp. 147 sqq. [EDD.]
 
 
-[0251B] {#pl.3.0251b}
+[251B] {#pl.3.251b}
 Eleusinios Cererem. Eleusinii, dum colunt Cererem, nequeunt ita celebrari quasi deam colant municipem, utut habeant gentiles ritus sacrorum; quippe quam veteres deducant fabulae ex Sicilia, aut, si ita fabulosae genti indulgere libet, ex Creta. Accedit quod aut gentes magnas aut urbes memorabiles ad hoc producat in proxime sequentibus, quibus anteponi Eleusinios (etsi Celeo regnatam urbem, ut jactabant), quae ratio est? Possis vereri apices litterarum in ea voce confusos et Minuc. dedisse ut Hennaeos Cererem. Forsan id scriptum fuit Henneios, sicut cap. 51, in ms. fuit Henneis, pro quo restituerunt Oetaeis. [GRONOV.]
 
 
-[0251C] {#pl.3.0251c}
+[251C] {#pl.3.251c}
 Phrygas Matrem. Non opus est ut, cum Sigism. Gelenio, Laurentio Barrensi, Fulv. Ursino, eosque secuto Chr. Cellario, reponamus Phrygas magnam Matrem; renititur enim unicus ms., Cybeleque κατ ἐξοχὴν interdum mater dicitur. Virgilius Georg. IV, 64: Tinnitusque cie, et Matris quate cymbala circum. Ac Aeneid. III, 3: Hinc Mater cultrix Cybeli Corybantiaque aera. Sic enim cum Servio legendum arbitror, non Cybele, ut habent editt. recentiores. Ita et Arnobius lib. V, p. 167. [DAVIS.]
 Universa Romanos. Mox dicet, Universarum gentium sacra suscepisse. Et paulo post: Initiasse ritus omnium religionum. [RIGALT.]
 Propagavit. Scribendum omnino propagarunt. [HEUM.] Nihil opus est, cum singularis respiciat ad eorum potestas et auctoritas. [LINDNER.]
@@ -762,183 +761,183 @@ Dum urbem. Ita ms. reg. Alii orbem. [LINDNER.]
 Quos alius jam sprevisset iratos. Sic ms., ut videtur; et ex eo Sabaeus Gelenius, Heraldus, Rigaltius aliique. At Wouwerius et Elmenhorstius, quos alius jam sprevisset iratus: quod mihi et Gronovio vehementer placet: nam saepe factum est quod ait Livius lib. I, cap. 31, ut homines fortunae obirati, cultum reliquerint deum. [DAVIS.]--Male a quibusdam editum est iratus. Recte enim prima illa editio iratos habet. At etiam ii peccarunt qui, iratos edentes, non praefiverunt huic verbo comma. Irasci scilicet dicebantur dii, cum urbs aliqua hostium veniebat in potestatem. Hinc aversos a Carthagine deos vocabat Florus II, 6, 20. Tum vero deos suos ethnici solebant spernere, immo etiam saeva in sanctos verbera ferre deos, ut Ovidii verbis utar ex Amorum I, 7, 6; de quo ritu Pitiscus ad Sueton. tom. I, p. 767; et Baelius in suo de Cometis libro, cap. 132. [HEUM.]
 
 
-[0252B] {#pl.3.0252b}
+[252B] {#pl.3.252b}
 Dum capti, in hostilibus moenibus. Romani, dum sunt in Capitolio, quantum erat ut non essent capti et in ditione hostium? et sic tamen in moenibus jam hostilibus, hoc est, ab hoste insessis numina victa venerabantur. Quod optimum intellectu. Nunc illud capti magis promovet, quam supra dicebat citra solum Capitolium capti, ut pateat isto discrimine voluisse eum imitari Virgiliana ex VII Aeneid.: Num capti potuere capi? [GRON.]--Vox penultima vel oscitantiae librarii debetur, vel scribendum: dum aras extruunt demum etiam ignotis numinibus. [DAVIS.]-- Davis in mutavit in vir feliciter; sed etiam hostilibus mutandum erat in hostili. Sic cap. VII, metu hostili. [HEUM.] --Lindner secutus est lectionem Davisii. Sensus est, inquit: Romani urbibus hostium vi captis, etiam inter ferocitatem victoriae, ubi alias pietas omnis exsulat, tamen numina victa venerati sunt. [ERIC.]
 
 
-[0252C] {#pl.3.0252c}
+[252C] {#pl.3.252c}
 Dum aras exstruunt, dum etiam. Legendum fortasse interdum etiam ignotis num. Caeterum, quorsum addat et manibus, fateor me non satis intelligere. De diis ignotis proculcata res est. Manes etiam deos habitos pueris notum: sed quorsum hic eorum mentio? Quare nesciebam an legendum esset: ignotis numinibus et inanibus. [HERALD]--Lectionem defendit Gron. et vult dum esse etiamdum, vel etiam legendum: dudum etiam ignotis. [LINDNER.]
 Numinibus et manibus. Bene Caecilius componit deos Manes cum ignotis numinibus. Bene, inquam, ex Epicuri sensu, qui negabat esse aliquos Manes et subterranea regna. Etenim Manes eorum dicuntur qui jam esse desierunt, ac proinde nulli sunt. Et Caecilius ignotos Deos spernit, quia sunt ignoti: et Manes sive defunctos, quia defuncti et jam nulli. [RIGALT.]
 Meruerunt. Sc. suscipere. Quod zeugma nec Ciceroni ignotum, lib. XI, Ep. 18: Sin aliquid virium forte collegerit, sentiet, nec senatui consilium nec populo Rom. virtutem deesse, nec reip. te vivo imperatorem, sc. deesse. Vel potius syllepsis, ut idem lib. XIII, Ep. 10: Cura igitur, si me tanti facis, quanti et Varro existimat, sc. te me facere. It. lib. IX, Ep 8: Nunc autem quid est, sine his cur vivere velimus? Mihi vero cum ipsis, vix his autem detractis, ne vix quidem, sc. vivere libet. Sic sane esse in ms. colligitur ex silentio Heraldi et Rigalt. Meursius vero indicat et merito legi merunt, unde corrigit inierunt, vel etiam regnaverunt. Gronov. iverunt, nempe in illorum manum velut comitantia deos. Heum. vult eis etiam regnare meruerunt. Davis. merent. Lectionem a nobis receptam (sc. meruerunt ) ed. Romanam exhibere docet Heum. [LINDNER.]
 
 
-[0252D] {#pl.3.0252d}
+[252D] {#pl.3.252d}
 Manserit. Lindner legit mansit, cum omnibus fere impr. Ed. Rom. maneat.
 Antiquitas . . . . adstruxerit vetustatis . Invenustius antiquitas dicitur caeremoniis adstruere velustatem. Sed tamen elegantissimo cuique talia aliquando excidunt. Cic. de Divin. II, 33: Errabat enim in multis antiquitas, quam vel usu jam, vel doctrina, vel vetustate immutatam videmus. Tali forma etiam Vellei. Pat. I, 4, subsequenti tempore magna vis Graecae juventutis abundantia virium sedes quaeritans in Asiam se effudit. Ubi alia, ut et Lection. Tull. II, 5. [WOPK.]--Inde Heum. rescribit: Fanis tantum sanctificatis tribuere consuevit, quantum (sanctitatis iis) adstruxerat vetustas. Etiam jam antea Fulv. Ursinus rescribebat: adstruxerat. [LINDNER.]
 
 
-[0253B] {#pl.3.0253b}
+[253B] {#pl.3.253b}
 CAP. VII.-- Melius errare. Ait Caecilius sese melius errare quam Octavium, si Romananorum superstitiones probare videatur tam utiles et prosperas cultoribus suis [RIGALT.]--Rom. esse melius. [WOW.]
 Memoria. Lindner legit specta de libris memoriam, h. e. specta memoriam de libris hauriendam. In ms. est memoria: e quo inepte facit memoriai Lac. Gronov. Rigaltius putat, aut hanc esse veram scripturam: Specta de libris memoriarum; aut istam: Specta de libris memorias. Wopk. pro de libris conjicit de his rebus, vel hoc, de libris, errore librarii natum potius existimat, ex voce delubris, quae in praecedente versu exstat. Davisius: specta de libris; memoria jam eos. Heumannus, quia spectare plerumque ad externa referatur: inspice acta et libros memoriarum; et acta accipit pro monumentis publicis res gestas exhibentibus. [LIND.]
 
 
-[0253C] {#pl.3.0253c}
+[253C] {#pl.3.253c}
 Mater Idaea. Haec est verissima lectio, cujus vestigia agnovimus in ms. reg. ubi scriptum sane fuerat Idaea; sed quia litera I parum cohaerebat, ac praecedenti voce fuerat adjecta, idcirco eam pene deleverant; ut litterulae istius non nisi simulacrum aliquod remanserit. Alii igitur ediderant, Mater Deum; Fulv. Ursinus Mater dea, sed adjecta notula, qua Mater Idaea volebat legi. Cicerone auctore libro de Aruspicum Resp.: Atque illa mater Idaea. [HERALD.]
 Testes equestrium fratrum. Heum. emendatio: equestres fratrum, sicut se ostenderant, statuae; bona illa quidem, sed lectioni ms. non praeferenda. Τὸ in lacu Barth. Advers. lib. LXIII, cap. 25, exterminat.[LINDNER.]
 
 
-[0253D] {#pl.3.0253d}
+[253D] {#pl.3.253d}
 Sicut ostenderant. Sic et editi vetustiores. Fulv. tamen Ursinus, deesse aliquid existimans, edidit: sicut se ostenderant, et Casp. Harthius Advers., lib. XLIII, cap. 25, non dubitandum ait vere conjecisse doctissimos viros qui reducunt sicut ostenderant se: quasi scilicet pron. recipr. subaudiri non possit. Corn. Severus in Aetna vs. 317: Penitusque coacti Exagitant venti. Sedulius, Carm., l IV, 80: Propriique lavans in gurgite fletus. Auctor Paneg. V, cap. 12, 8: Posuere venti fugere nubes, etc. Multa hujusmodi, suppeditabit G. l. Vossius, Annal. lib. III, cap. 3, et de Constr. cap. 58. Davis.--Non male Scheff. se ut ostend rant. [LIND.]
 Qui anhelis, h. e. cursu anhelantibus. Non enim equites equis insidentes anhelabant, sed equi equitibus onusti, et viae longinquitate defatigati. Sic est, ut edidimus, ms. et in utraque ed. Romana: et Ursin. demum in margine addidit anheli, quem postea caeteri sunt secuti. [LINDNER.]
 
 
-[0254A] {#pl.3.0254a}
+[254A] {#pl.3.254a}
 Qua fecerant, sc. victoriam Romanis, sive praestiterant. Hic sensus cum fidei historicae convenit, tum quoque latinitati satis consentaneus est; secus quam vidit Meursius, qui neminem umquam Latinorum victoriam facere dixisse putabat, ideoque qua vicerant, rescribebat. Vegetius M. R. I, 20, a quibus saepe, factum esse constat victoriam. Incertus Paneg. Maxim. et Constantino, c. 13: Si pro divo Augusto Actiacam victoriam tantummodo gener Agrippa confecit, caetera.[WOPK.] --Utrumque verbum, tamquam glossema, delet Heum. [LINDNER.]
 
 
-[0254B] {#pl.3.0254b}
+[254B] {#pl.3.254b}
 Offensi Jovis. Scriptum fuerat in aliquo exemplari primario, offens Jovis. Descriptum inde fuit in cod. reg. offensio Jovis. Legendum offensi Jovis. Et recte, ludorum Jovis. Erant enim dicati Jovi circenses, ludi maximi votivi, bello Latino tum primum facti. Arnobius VII: Est, ut agnoscere debeamus Jovi indignanti, non adhibitam curam sollicitiorem ludis Circensibus proprii. Propriis scilicet, Jovi ipsi dicatis. Rigalt. corrigit, offenso Jovis. Meurs. offenso Jove. [CELLAR] [LINDNER.]
 
 
-[0254C] {#pl.3.0254c}
+[254C] {#pl.3.254c}
 De somno. Sic est in ms., quamquam [WOW.] testetur esse somnio, quod et Meursius rescribit. Sic Cic. de Divin. I, 42: Visa est in somnis Hecuba; id. II, 27, per somnum. Virgil. Aen. VII, 270. [LINDNER.]
 Iteratio. Instauratio. Totam hanc historiam prolixius certe, sed et scrupulosius, persequitur, Arnobius lib. VII, pag. 244. [RIGALT.]
 Decuriorum. Sic aperte legitur in ms. reg., puta ex antiquarii sphalmate, pro Deciorum, quod habent impress. [EDD.]
 Testis est. testis et. Gronov. Hanc repetitionem scabrosam vocabat et ingratam, sed mutat tamen mentem in Addendis pag. 494. Vide quae notamos Cap. IV. [LINDNER.]-- Equitis sui. Equitis pro equi. Rara quidem, boni tamen commatis locutio. Nonius cap. 2, equitem pro equo. Virgilius Georg. III, 11: Atque equitem docuere sub armis Insultare solo, et gressus glomerare superbos. Orosius lib. II, cap. 7: Quum unum regiorum equitum candore formaque excellentem, etc. [DAVIS.]
 
 
-[0254D] {#pl.3.0254d}
+[254D] {#pl.3.254d}
 Vel mole vel honore . Expressimus lectionem ms. Historia ad quam Noster respicit, exstat apud Livium VII, 6. Erat scilicet, seu motu terrae, seu qua vi alia, forum medium ferme specu vasto collapsum. Quo facto id illi loco dicandum vates canebant, quo plurimum pop. Rom. posset, si remp. perpetuam esse vellent. Dubitantes M. Curtium castigasse ferunt, an ullum magis Romanum bonum, quam arma virtusque esset. Tum equo, quam poterat maxime exornato, insidentem, armatum se in specum immisisse, donaque ac fruges super eum a multitudine congestas. Nunc ad explicationem verborum singulorum accingamur. Equitis sui est appositio pro mole sua qui eques erat. Moles dicitur de pompa, majestate, vi ac potentia. Vid. Gronov. in Observ. I, 20. En arma, in quibus vis omnis consistebat. Honor est praemium virtutis, judicio studioque civium delatum ad aliquem, Cic., de Clar. Orat. 280, c. 81. En Virtutem, quae duo requirebantur, ex oraculo, si remp. salvam esse vellent. Errat ergo Cellar, qui Curtium intelligit de lacu, et equitem de equo. Heum. veram scripturam hanc fuisse putat: Curtius, qui eques sui olim devotione hiatum, etc. et equitis ortum ex eques sui; pro devotione scripsisse olevelone, unde natum ole vel honore; olim denique ex velim natum. Credat qui volet. [LINDNER.]-- Vel honore. Rescribebat Heraldus vel onere. Minus recte, ut videtur. Quis enim existimet scripsisse Minucium vel mole, vel onere? Vulgatam lectionem confirmat Rigaltius ex Valerio Max. lib. V, cap. 6, ita in hanc sententiam scribente: Super quem universi cives honoris gratiae certatim fruges injecerunt. Vide quoque Livium lib. VII, cap. 6. [GALLAND.]
 
 
-[0255C] {#pl.3.0255c}
+[255C] {#pl.3.255c}
 Ferale naufragium est. Leges grammaticae postulant ut deleatur vox ultima. Minucius enim non de tempore tunc praesente, sed diu praeterito loquitur.[DAVIS.]
 Ut Parthos signa repetamus. Reposcamus rescribere nullus dubitavit, ob oculos enim habuit Virgilium suum, Aeneid. VII, 606: Parthosque reposcere signa. Quem locum si in promptu habuisset, vel Henm. vel, quem inventorem emendationis laudat, Heosing., non utique rescripsissent a Parthis. [LINDNER.]
 Et, de deorum natalibus etc. Locus a vitiosa interpunctione laborat: sic autem distinguendus est: et, de deorum natalibus, donis, muneribus, negligo carmina poetarum; nemo enim nescit quam frequentes sint in his canendis poetae. [DAVIS.]--Heumanus ita: Omitto vetera, quae multa sunt, de deorum natalibus, donis, muneribus, carmina poetarum. At non dicitur: multum esse de re, sed, in re. [LINDNER.]
 
 
-[0255D] {#pl.3.0255d}
+[255D] {#pl.3.255d}
 Antiquitas nimium fabulosa. Nam certe sciverunt eam omnem fabulosam esse, et forsan hoc ipso Minucii tempore eam talem scripsit Justinus XI, 6: Ut omnis antiquitas fabulosa est. [GRONOV.]
 Quam cultus insignibus. Sic olim habuit codex reg. Hodie praefert: cultu insignibus. Unde critici occasionem arripuere corrigendi: cultu insignia. Sed apparent vestigia derasae litterae s quam nos hac editione reducimus in lucem, ut redeat Minucii sensus iste genuinus: templa ac delubra Romana magis esse divinae beneficentiae titulis augusta, quam cultus insignibus et muneribus opulenta. Beneficentiae tituli sunt augustae illae inscriptiones:
 
 
-[0256B] {#pl.3.0256b}
+[256B] {#pl.3.256b}
 NVMINIBVS. INCOLIS. NVMINIBVS. PRAESENTIBVS. NVMINIBVS. INQVILINIS.
 At opulenta cultus insignia sunt aureae statuae, thensae, acerrae, lectisternia, solisternia, currus, et alia hujusmodi pretiosa. [RIG.]--Ita distinguendum existimat Her. quam cultu, insignibus, et muneribus opulenta. [LINDNER.]
 Inde adeo. Ne, quaeso, dubita mecum legere Deo pleni, inquit Heum., sed nescio an omnibus sit persuasurus. [LINDNER.]
 
 
-[0256C] {#pl.3.0256c}
+[256C] {#pl.3.256c}
 Negamus, nolumus, pejeramus. Haec est lectio ms. reg. Editio Romana, volumus; Gelenius, violamus, (conf. cap. XXIX) : quae lectio non displiceret si librorum niteretur auctoritate. [HERALD]--Mihi dubium non videtur quin vir summus J. F. Gronovius, Observ. Eccl. cap. VII, recte correxerit negamus nos videre, nolumus audire, ejeramus, quod idem valet ac non agnoscimus. [DAVIS]--Retinendum omnino quod in ms. itemque in editione Romana est, pejeramus: scilicet pejerare deos eodem jure Minuc. dixit, quo dici solet jurare deos. Notissimum est illud: Jovem lapidem jurare, id est per Jovem: Cujus jurare timent et fallere numen. (Virgil. VI, 324.) Maria aspera juro. (Ibid. v. 351.) Stygias juravimus undas. (Ovid., Metam., II, 101.) Diis jurando palus. (V. 46.) Dicitur vero et perjurare, sive pejerare, deos, hoc est mendaciter jurare per deos. En Ovidii locum Amorum III, 10, 22: Et perjuratos in mea dammna deos. [HEUMAN.]
 
 
-[0256D] {#pl.3.0256d}
+[256D] {#pl.3.256d}
 CAP. VIII.-- Tam vetustam, tam utilem. In aliquo exemplari scriptum fuerat antiquario more, tam vetus tam utilem, quod est, tam vetustam, tam utilem. Syllabas proxime repetitas semel scribebant, ut videmus in editione Pandectarum juris ad exemplar Florentinum. Et haec scriptura compluries in Minuciano exemplari reperitur. [RIGALT.]
 Sic licet. Scribo, Sit licet. [MEURS.]--Et sic est in ms. reg. [LINDNER.]
 Diagoras Melius. In ms. est Diagoras Milesius; ac ita sane eum vocarunt non modo Eusebius et Theodoretus, ut notavit vir doctissimus Ric. Bentletus ad Fragm. Callimachi 86, sed et Chrysostomus Hom. IV, in I Epist. ad Corinth., cap. I, ut animi sim dubius, auctorine an sibariis hanc lectionem debeamus. Utcumque sit, atheus iste in Melo irsula fuit natus. Vide Aelianum, Var. Hist. II, 23, et Suidam. [DAVIS.]
 Atheon cognomen. Heum. ad hunc locum et in Actis Philosophorum, tom. I, pag. 43, judicavit graecum ἀθέου rescribendum esse. Sed habet cognomen hujus philosophi perversi Cicero non graecum modo, sed et latinum, e. g. de Nat. Deor. I, 23: Quid? Diagoras, atheos qui dictus est: Item III, 37: At Diagoras, atheos ille qui dicitur. Sic, cognomen Heracliti, quod Ciceroni, lib. II. de Fin. cap. 5, graecum est σκοτεινὸν. Livius, in alia licet persona, latine vertit, XXIII, 39: Heraclitus, cui Scotino cognomen erat. [LINDNER.]--Non debet haec lectio mendi esse suspecta. A. Gellius Noct. Attic. lib. XV, 29: « Duae istae in loquendo figurae notae satis usitataeque sunt: Mihi nomen est Julius, et mihi nomen est Julio. Tertiam figuram novam, hercle, reperi apud Pisonem in secundo Annalium. Verba Pisonis haec sunt: L. Tarquinium collegam suum; quia Tarquinium nomen esset, metuere; eumque orat uti sua voluntate Romam contendat. Quia Tarquinium, inquit, nomen esset: hoc proinde est tamquam si ego dicam: mihi nomen est Julium. » Et ita quidem plus vice simplici locutus est Livius. Plurimi sane mss. corrupte exhibent quia Tarquinio nomen esset; verum haec scriptura menti Gellianae prorsus adversatur, licet incertus haereat Jac. Gronovius, recipienda sit necne. [DAVIS.]
 
 
-[0257B] {#pl.3.0257b}
+[257B] {#pl.3.257b}
 Quo humanitas regitur. Humanitas hoc in loco genus humanum denotat. Noster, cap. XXVI: Idem etiam daemonas prodidit terrenos, vagos, humanitatis inimicos. Arnobius lib. II, pag. 75: Quorum cruciatibus pasceretur nescio quaevis latens, et humanitati adversa credulitas. [DAVIS.]
 
 
-[0257C] {#pl.3.0257c}
+[257C] {#pl.3.257c}
 Pollebunt. Davis legebat pollebit, et exponit: Sit licet ille qui hanc religionem dissolvere nitatur, Theodorus vel Diagoras, numquam tamen id valebit praestare. Sed nihil ego in vulgata lectione moverim. Sensus est: Fecerit hoc (conatus hoc fuerit) Theodorus ac prius etiam Diagoras, numquam tamen apud posteros nomine auctoritateque simulatae philosophiae multum valebunt. Sic ad duo singularia recte refertur verbum plurale pollebunt. Vel hic accipiendum pro et, ut supra c. I, ut pari mecum voluntate concineret, eadem vellet vel nollet. Vide quae notavi ad cap. V. [WOPK.]
 Athenienses viri. Ultimam vocem temere prorsus expunxit Fulv. Ursinus; eodem enim modo boni auctores passim loquuntur. Caesar lib. I, B. G., cap. 31: Harudum millia hominum XXIV ad eum venissent. Prudent. in Symmacho I, 550: Ad sincera virum penetralia Nazaraeorum. Et lib II, 541: Aeneadumque ultro victricia signa virorum. Ruffinus in vers. Recogn. Clementis, lib. I, cap. 65: Quiescite paulisper, 10 viri Israelitae. Vide et cap. 20.[DAVIS.] --Eodem modo etiam Graeci loqui consueverunt,ἅνδρες Νινευῖται (Matth. VII, 24) ; ἅνδρες Γαλιλαῖοι (Act. I, 11) . Xenophon Cyrop. 2, p. 33: ἄνδρες Πέρσαι; et Demosthenes saepius, ἄνδρες Ἀθηναῖοι. [LINDNER.]
 
 
-[0257D] {#pl.3.0257d}
+[257D] {#pl.3.257d}
 Consulte potius. Inconsulte ex emendatione Meursii, Heumanno approbante, a Cellario in textum est receptum, et retinui, quia omnino Protagoras inconsultius se gesserat; non quod ita sensisset, sed quod publice disputasset. Multa in cathedra privatim consulte proferuntur, quae alius publice pro suggestu inconsulte disserit. [LIND.]--Jo. Meurs., cui placet inconsulte pro consulte, eo modo se gessit, quem incaute secutus est Chr. Cellar. Quid enim miri si Caecilius consultam vocet Protagorae ἐποχὴν, qui cap. V, Academicum egit, et cap. XIII, Carneadis et Academicorum plurimorum in summis quaestionibus tutam dubitationem impense laudavit. [DAVIS.]
 
 
-[0258A] {#pl.3.0258a}
+[258A] {#pl.3.258a}
 Deusserint. Verissima lectio, quam edit. Rom. et ms. regius nobis suppeditarunt. Ediderat Gelenius deriserint, inepta sententia. [HERALD.]--In Romana editione est deriserint. Sed veram restituerunt scripturam Leopardus Emend. lib. XI, cap. 11, et Lud. Carrio, lib. II, Emend. cap. 18. Dicit videlicet idem noster Minucius quod Diagoras Laertius, IX, 52:Ἐξεβλήθη πρὸς Ἀθηναίων, καὶ τὰ βιβλία αὐτοῦ κατέκαυσαν ἐν τῆ ἀγορᾶ. [HEUM.]--Cicero de Nat. Deor. lib. I, cap. 23: Librique ejus in concione combusti. [RIGALT.]
 
 
-[0258B] {#pl.3.0258b}
+[258B] {#pl.3.258b}
 Homines, inquam. Epanalepsis est, Ciceroni usitatissima; lib. I, ep. 9, n. 67: Scripsi etiam, nam etiam ab orationibus me refero ad mansuetiores musas, scripsi igitur Aristoteleo more tres libros. Cortius ad Cicer. lib. XV, ep. 10, n. 1. [LINDNER.]
 Illicitae, deploratae, inlicitae ac desperatae factionis. Aiunt in ms. legi, inquinatae (Vouw. nempe, testis suspectus, ut alias saepe, ita et nunc aperte fallax.[EDD.] ). Sed codicem antiquum alium a regio exemplari nemo hactenus protulit. In regio disertissime scribitur, inlicitae. Et merito quidem exploditur quod Ferrarius et Priscianensis ediderant, inclitae. Illud vero, inlicitae, etsi defendatur antiquitate exemplaris, nihilominus friget inter illa duo, deploratae ac desperatae. Itaque, si conjecturae locus est, legam, incitae, quod est incitatae, furiosae, rabidae. Catullus in Galliambo: Alios age incitatos, alios age rabidos. Incitus, quemadmodum percitus. In Prudentii Vincentio, ubi de spiritibus immundis: Qui vos latenter incitos, in omne compellunt nefas. [RIGALT.] --Wopk. incestae. Mihi quidem non est dubium scribi oportere deploratae inscitiae. Inferius etiam, cap. XII, ab ethnico Caecilio Christiani vocantur indocti, impo liti, rudes, agrestes; et supra cap. V, studiorum rudes, litterarum profani, expertes artium. Etiam apud Livium VII, 2, est inscitia pro ignorantia, inscientia. [HEUM.]--Gronov. ex incilitae, quod, teste Rigaltio, est in ms., facit incultae, tamquam Δρυχαρνεῖς. Alii inclinatae. [LINDNER.]
 
 
-[0258C] {#pl.3.0258c}
+[258C] {#pl.3.258c}
 Quae nocturnis. Heum. ob anaphoram legit qui nocturnis. [LINDNER.]
 Jejuniis solemnibus. Correctionem Jac. Gronovii, olentibus reponentis, merito putidam appellavit Davis. in secunda sua Minucii nostri editione. [HEUM.]--Jejunia solemnia eo tempore quo Minucius scripsit, Christianos jam observasse nemo dubitabit. Tertull. ad Uxor. lib. II, p. 128. opp. t. II, ed. Paris, 1566-8: Si jejunia observanda sunt, maritus eodem die convivium exerceat. Sed ad recte intelligendum hunc Minucii nostri locum haec observari insuper debent. Romani Christianorum sacra pro mysteriis habebant sceleratissimis, qualia olim bacchanalia experti fuerant, de quibus lib. XXXIX, 10. Ea mysteria nocturnis conventibus suis celebrare Christianos calumniabantur. Convenire igitur eos stato die et humanarum carnium esu, promiscuoque post epulas concubitu ad omne scelus conjurare inter se ac foederari. Carnes illas humanas Caecilius vocat inhumanos cibos. Foederari Christianos dicit, voce e mysteriorum ratione petita: sed confoederari non ad sacra, ut initiati in mysteriis Romanae religionis, sed piaculis, carnium nimirum humanarum esu et promiscuo concubitu. Pluribus de improba ac Romanorum adversus Christianos calumnia disputamus in Exercit. histor. de odio humani generis Christianis olim a Romanis objecto persecution. Christ. nominis causa, cap. 2, sect. 7. [GRUNER.]
 
 
-[0259B] {#pl.3.0259b}
+[259B] {#pl.3.259b}
 Inhumanis cibis. Lego humanis. Florus, III, 5, 10, de L. Sylla: Primumque Athenas, urbem (quis crederet) frugum parentem, obsidione ac fame ad humanos cibos compulit. [LINDNER.]
 Lucifugax natio. Ita est in ms. et edit. Rom. prima, teste Rigaltio, non lucifuga. Emendandus igitur Gesneri Thesaurus Lat. Linguae, tom. III, pag. 154, ubi falso testatur in ms. et veteribus libris esse lucifuga, et in vulgatis lucifugax. [LINDNER.]--Voce nationis sectam sive genus indicat Minucius. Sic apud Phaedrum lib. II, Fab. V, 1: Est Ardelionum quaedam Romae natio. Ita et nationem pro Epicureorum secta dixit Cicero N. D. lib. II, cap. 29. [DAVIS.]
 In publicum muta. Sic ms. Recte quidam in publico rescripserunt: idque jam habet ed. Sabaei Romana. Ac obvia est mendi causa. [HEUM.]--Sic cap. 19, in publicum dicere; cap. 28: Hos nec audiendos in totum putabamus. Quinct. Declum. 13: In publicum vivitur, et omnes opes congeruntur in medium. Nescio cur Her. retinuerit in publico. Gronov. Gellius, 6, 14, in medium relinquere. Plautus Bacch. 1, 2, 53: In mentem nunc mihi fuit. [LINDNER.]
 
 
-[0259C] {#pl.3.0259c}
+[259C] {#pl.3.259c}
 Ut busta despiciunt. Tertull. lib. de Spectat. cap. 13: Nec minus templa quam monumenta despuimus. Nempe cum plerisque gentilium templis defunctorum cadavera sita essent ac tumulata, quod Clem. Alex., Arnob., Eusebius et alii pluribus comprobant, Christiani ab eo usu ea ut saepius et denominabant et aestimabant. Hinc etiam Amm. Marcell. lib. XXII, de Gregorio Alexandriae episcopo: Reversus ex comitatu principis, quum transiret per speciosum Genii templum, multitudine stipatus ex more, flexis ad aedem ipsam luminibus: « Quamdiu, inquit, sepulchrum hoc stabit? » Apposite autem ad hoc argumentum Tiberius apud Tacit. Annal. lib. IV: Haec mihi in animis vestris templa, hae pulcherrimae effigtes et mansurae. Nam quae saxo struuntur, si judicium posterorum in odium vertit, pro sepulchris spernuntur. [HERALD.]--Quia statim iterum occurrit despiciunt, jure suspicatus est Rigalt. errasse librarium. Quem affert Tertulliani locum de Spect. cap. 13, is viam aperit emendationi. Norant scilicet Christiani iis locis exstructa fuisse templa ubi ii sepulti fuerant qui pro diis colebantur. Jam, cum ob oculos Tertullianum fuisse Minucio nostro inter doctos constet, facile apparet ita eum scripsisse: Templa ut busta despuunt. Tolle igitur despiciunt et deos ita junge sequentibus: Deos rident et sacra. Perge nunc: miserentur miseri. Ac miserentur, non miserantur, est in edit. Romana (et in cod. reg.). Interjectum fas est inde natum videtur, quod librarius bis scripserat sacer, deinde prius delere noluit. [HEUM.]-- Hae mutationes ortum habuerunt inde quod ferre viri doctissimi noluerunt dispiciunt his positum. Sed ferendum est partem apud [Caesarem.] de B. G. 1, XII, sexies positum, et locum, cap. 49, ejusdem libri quinquies; et cap. 1, libro IV, quater positum. [LINDNER.]
 
 
-[0260A] {#pl.3.0260a}
+[260A] {#pl.3.260a.2}
 Miserentur miseri. Ita distinguit Heraldus. Vulgo sic: miserantur miseri, si fas est, sacerdotum. Interpunctio Heraldi unice vera. Notum est honorem pro magistratu dici, vid. Rittersh. ad Plin. ep. XI, 11, 2; purpura vero magistratuum insigne. Vid. Andr. Steyeri Dissert. de Purpura sacrae Dignitatis Insigni. [GRUNER.] --Lusum in verbis captat, ut mori post mortem, 9, 8; sacra sacrilegiis omnibus tetriora, 27, 2; falluntur et fallunt, 10, 2; aut puniendum est, aut pudendum. [LINDNER.]
 
 
-[0260B] {#pl.3.0260b}
+[260B] {#pl.3.260b}
 Pro mira stultitia et incredibili audacia spernunt. Nihil cod. reg. interjicit nec distinguit, dum impress. habent: Proh! mira stultitia et incredibili audacia! spernunt. [EDD.]
 Praesentia. Adeoque certa supplendum ex altero membro. Eodem modo supplendus Johannes Ep. I, 18. [LINDNER.]
 Ita illis pavorem . . . blanditur. In ms. est solatia rediviva. Blandiri hoc loco est mollire, levare, mitigare, ut apud Columellam, VII, 16: Blanditur lac caprinum igneam saevitiam sacri ignis. Ex quo loco simul patet constructio verbi blandiri cum casu quarto. Pavor est metus mortis et tormentorum praesentium. Solatium redivivum est, quale a redivivis speratur in altera vita. Blandiri solatio redivivo dixit, ut Ovid. Metam. X, 555: Umbra blanditur populus.
 
 
-[0260C] {#pl.3.0260c}
+[260C] {#pl.3.260c}
 Sensus ergo est: Mitigat timorem mortis et tormentorum praesentium spes illa fallax, fore ut aliquando reviviscant. Certe Lactant. VII, 22, 8: Redivivas justorum animas dicit pro redivivis justis, vel animis justorum redivivorum; siquidem Latini saepe adjectivum nomini alieno aptant, ut Virgil. Aen. II, 713: Templumque vetustum Desertae Veneris. Hoc est templum vetustum et desertum.--Postquam de hoc loco quid ipse sentirem exposui, conjecturas et emendationes virorum doctissimorum ordine subjungam, unde sibi quisque quid velit eligat. Heraldus edidit: Ita illis pavor et fallax spes solatio redivivo blanditur. Gronovius lectionem ms. ita interpretatur sensu verbi praegnante: Fallax spes blandiens vel blandiendo pavorem illis ponit solatia rediviva. Davisius: Vita illis pavorem, fallax spes solatia rediviva blanditur. Wopkenius: Ita illis prava et fallax spes solatia ridicula blanditur, i. e. ominatur, pollicetur, ut cap. XI, inepta solatia. Heumannus: Ita illis inter pavorem fallax spes solatii recidivi blanditur. Recidivum enim dicitur quod, postquam evanuit et interiit, restituitur et quasi renascitur. Grunerus: Ita illius pavorem fallit fallax spes, solatia rediviva blanditur. Et Ovidius Trist. V, 7, 39: Detineo studiis animum falloque dolores. [LINDNER.]
 
 
-[0260D] {#pl.3.0260d}
+[260D] {#pl.3.260d}
 CAP. IX.-- Sacraria . . . adolescunt. Sacrarium est templum parvum, vel etiam locus ubi sacra reponuntur. Sic vocatur domus in qua Christiani oratum conveniebant. Adolescunt loca quum frequetantur et magnus hominum numerus eo congregatur. Sic Velleius, II, 30, 6: Numerus in tantum adolevit. Tacitus Histor. II, 34: Cremona numero colonorum, opportunitate fluminum, ubertate agri, annexu connubiisque gentium adolevit. En Christi Ecclesiam, etiam ante principum Christianorum tempora, per orbem disseminatam! [LINDNER.]
 
 
-[0261B] {#pl.3.0261b}
+[261B] {#pl.3.261b}
 Eruenda prorsus. Heum, scriptum fuisse suspicatur ejicienda, et Minucium ob oculos habuisse Cicer. de Offic. I, 41: Cynicorum vero natio tota est ejicienda. Sed quidni eruere consensionem pari jure dici potest, ac dicimus: eruere herbas, arborem, oculos, civitatem?[LINDNER.]
 Occultis se notis et insignibus noscunt. In hunc locum Dodwellus Dissert. Cyprian. II, § II, pag. 19.
 Ac se promisce. Ita edidi, jubente ms. In impressis omnibus est promiscue, quasi altera vox non esset latina. Gellius, in praef. Noct. Attic.: Indistincte atque promisce annotabam: hinc promiscam cogitationem dixit idem scriptor lib. XI, cap. 16, et promiscas quaestiones, lib. XIII, c. 9. [DAVIS.]-- Promisce, ms. quod auctoritate Gellii probat Davisius. Verum aliter Gellium loqui monet Heum., aliter Minucium; illius notam esse cacozeliam antiquariam, hunc vero fugientem omnis affectionis. [LINDNER.]
 
 
-[0261C] {#pl.3.0261c}
+[261C] {#pl.3.261c}
 Maxime nefaria. Sic recte rescripsit Fulv. Ursinus, cum in ms. sit maxima et varia, hoc est multa et multorum generum. [LINDNER.]--Qui error scribae cum sit luculentus, miror hanc scripturam retentam esse a Davisio. Burmanni vero correctionem, maxima et valida, h. e. certo vera, scribi jubentis in not. ad Sueton., merito rejicit Wopk., simul Ursinianam emendationem comprobans. [HEUM.]
 Caput asini. Ordinem verborum suadere putabat doctissimus Davisius, ut, cum Cupero, deleatur (ad Caesaris lib. III, B. G. c. 1) , tamquam glossa, vox asini. Delet etiam cl. Heumannus, tamquam margini aliquis hoc verbum adscripserit e cap, 28, 8. Immerito, ut vidimus lection. Tullian. II, 6, Prodig. cap. 128, ante Pontificis M. domum Lepidi. Sic pollice utroque laudanda videtur ista mss. lectio. Valer. max. III, 2, 3, fusisque hostibus, opima Deo spolia Jovi Feretrio retulit; ubi vulgo, de eo. Nec rejicienda ista Flori IV, I: Tum consul, habito senatu, in praesentem . . . Cicero peroravit: Ubi τὸ Cicero Graevio videbatur ex glossa irrepsisse, aut saltem alieno loco poni. Conferatur lib. II, 2. Alter Consulum interceptus Asina Cornelius. [WOPK.] --Sic Noster cap. 26, Tiresias caecus; 19, 2, parens omnium Deus; 28, 9, Apim bovem; 31, 9, Unius Dei parentis; 34, 3, ipsi artifici, Deo soli; 35, 3, ignes Aetnae et Vesuvii montis. [LINDNER.]
 
 
-[0261D] {#pl.3.0261d}
+[261D] {#pl.3.261d}
 Digna et nata religio talibus moribus. Heum. Minucium scripsisse putat: Digna sane talis religio talibus animalibus. Sed cave quicquam mutes in loco sanissimo. Christianos tamquam libidinosos scortatores et incestos sugillaverat Caecilius. His itaque moribus optime ait convenire cultum asini, animalis salacissimi. Phaedrus, lib. I, Fab. 29. Deinde alludit ad patientiam Christianorum asininam. Quippe asinus eum honore et officiis prosequitur, a quo vapulat et contemptui habetur; unde proverbium Rabbinorum: . Vide Buxtorfii Lexicon Chald. Talmud. p. 788. Notatu dignum, quod ab Hebr. , asinus, descendat turpe. [LINDNER.]
 
 
-[0262B] {#pl.3.0262b}
+[262B] {#pl.3.262b}
 Naturam. Hieronymus epist. LXI: Pars corporis nostri secretior a nobis natura, φύσις, dicitur. [WOWERIUS.]
 Qui hominem. En naturam calumniae et mendacii! quaedam necessaria omittunt: alia ex ingenio addunt: hominem dicunt, omittunt Deum, sive θεάντρωπον. De summo supplicio loquuntur, tamquam infami et servili, non ut a vatibus praedicto et necessario. Pro facinore aiunt punitum, omittunt cujus, ut intelligantur facinora propria, cum debebant aliena. [LINDNER.]
 Eorum caerimonias fabulantur. Sic quidem est in ms. regio; sed legendum caerimonias fabulatur, ut edidere Sig. Gelenius, Des. Heraldus aliique; nam sine numero singulari non constat σύνταξις. Frustra autem est J. Meursius, qui reponit: caerimonia fabulantur. Caerimoniae enim apud Latinos dicuntur sacra omnia, ut ait Isidorus Origin. VI, 19, et ante eum Servius ad Virgil. Aen. IV, 302. Christianis igitur vitio vertit Caecilius quod et Christum et crucem colant.[DAVIS.] --Sane aliquem nominatim designari videtur significare Octavius ipse infra capp. 28, 30. [HERALD.]
 
 
-[0262C] {#pl.3.0262c}
+[262C] {#pl.3.262c}
 Imbuatur. Sic ex ms. reg. Herald. Imbuitur alii, inter quos Lindnerius, Heraldi lectione allegata, « Nescio, inquit, utrum ex ms. an errore typothetarum. » Porro geminam codicis lectionem exhibemus. [EDD.]
 Is infans. De hac epanalepsi conf. cap. VIII. [LINDNER.]
 Notum est, passim omnes loquuntur, id etiam . . . oratio. Non audiendus est cl. Heum. qui legendum arbitratur: nonne, quod passim omnes loquuntur, id etiam . . . oratio? interrupta enim ora ione affectus indignationis apprime exprimitur. Sic cap. XI: Multa ad haec suppetunt, ne festinet oratio. Injustos ipsos magis nec laboro, jam docui. [LINDNER.]
 
 
-[0262D] {#pl.3.0262d}
+[262D] {#pl.3.262d}
 Cirtensis nostri. Nemini dubium quin hic Noster indigitaverit M. Cornelium Frontonem, Cirte in Numidia natum, oratorem inter Latinos istius aevi haud despicabilem, hostem Christianis infensissimum, de quo iterum auctor cap. XXXI meminit; hinc et aliunde constat eum adversus Christianorum sectam orationem scripsisse. Jam ne eum temere velim habeas esse alterum Frontonem quem laudant Juven. Satyr. I, 12; Plin. Jun. Epist. XI, 2; Martial. Epig. Ipse vero Cirtensis, teste Eutropio VIII, 6, Marci Antonini imp. et Lucii Veri latinis litteris praeceptor fuit; quem Eumenius magnis excipit laudibus ac velut Romanae eloquentiae non secundum, sed alterum decus praedicat. Si qua Joanni Salisberiens. fides, Polycrat. VIII, 19, ab eximio Cheronensi Plutarcho ex gente materna oriebatur. Excidisse videbantur illius opera pene universa, paucis exceptis grammaticae rei fragmentis: cum illustriss. S. R. E. presbyter cardinalis Ang. Maius, in bibliotheca Ambrosiana, e vetustissimi codicisπαλιμψήστου visceribus feliciter ad lucem revocavit pleraque Frontonis opera, ac ea evulgavit sub hoc epigrammate: M. Cornelii Frontonis opera inedita, cum epistolis item ineditis Antonini pii, M. Aurelii, L. Veri et Appiani, necnon aliorum veterum fragmentis. Mediol. 1815, in-8o. Deest adversus Christianos declamatio.[EDD.]
 
 
-[0263B] {#pl.3.0263b}
+[263B] {#pl.3.263b}
 Cum omnibus liberis. Notari debet hic locus, qui ex mentione luminis indicat fuisse coenam; et, quum omnes liberos et omnis aetatis homines adfuisse testatur, an credimus illos omnes liberos non fuisse baptizatos? Certe mihi contra videtur narratio innuere manifeste etiam in aetate prima Baptismum fuisse datum. [GRONOV.] --Pia est haec meditatio, dubito an etiam solida. Ex praesentia hominum in coena colligit vir doctissimus eos omnes fuisse baptizatos. Multi, inter quos etiam Constantinus ille Magnus, Baptismum ad mortem usque reservabant, quos tamen vix verosimile est toto illo tempore agapis Christianorum abstinuisse. Deinde ipsa vox missae de populi dimissione nos cogitare jubet. Sed fac ita haec esse, ut vult v. d. et Justinus, Apol. I, c. 85 testatur: Οἱ καλούμενοι παρ ἡμῖν διάκονοι, διδόασιν ἑκάστω τῶν παρόντων μεταλαβεῖν ἀπὸ τοῦ εὐχαριστηθέντος ἄρτου καὶ οἴνου καὶ ὕδατος, καὶ τοῖς οὐ παροῦσιν ἀποφέρουσι. Id. cap. 86: τῆς εὐχαριστίας οὐδενὶ ἄλλω μετασχεῖν ἐξόν ἐστιν, ἢ τῶ πιστεύοντι καὶ λουσαμένω τὸ ὑπερ ἀφέσεως ἁμαρτιῶν καὶ εἰς ἀναγέννησιν λουτρὸν. Infirmum tamen erit testimonium ex ore inimici, qui, quae testatur, non adspexerit ipse, sed fama tantum, eaque incerta et dubia, cognoverit. Si enim ex hoc loco probari posset liberos in sacra coena administranda fuisse praesentes, non video quidni eodem jure probari posset canem candelabro vere fuisse nexum. Liberis enim praesentibus, mysteria, credo, Christianorum non diu occulta mansissent. Neque ex accensione lucernae colligi usus coenae recte potest, siquidem persecutionum tempore conventus plerumque nocturnos celebrabant.[LINDNER.]
 
 
-[0263D] {#pl.3.0263d}
+[263D] {#pl.3.263d}
 Convivium caluit. Formula eadem utitur quoque Sulp. Severus, Hist. Sacr. II, 13: Igitur, quum jam post epulas multis poculis convivium calere coepisset. [WOPK.] --Non dubito rescribendum esse incaluit. Curtius, V, 7, 5; VIII, 1, 22: Cum rex multo incaluisset mero. Nec movet me quem Wopk. profert Sulpicii locum: nam et hic calere scripsisse librarium pro incalere, antecedens m mihi persuasit facile. [HEUM.]--Quid vero faciet loco Horatii. Carm. III, 21, 12: Narratur et prisci Catonis saepe mero caluisse virtus.[LINDNER.]
 Incestae libidinis exarsit. In ms. est incestae libidinis ebrietatis fervor exarsit. Gelenius: Incestae libidinis ebrietate fervor exarsit Meursius reponit, ebriatis. Rigaltius: Et incestae libidini ebrietatis fervor exarsit. Gronovius: Et in caecas libidines ebrietatis fervor exarsit. Valer. Maximus, lib. II, 1, 5: Proximus a Libero patre intemperantiae gradus ad inconcessam venerem esse consuevit. Hinc vinum Libero propter excitandam libidinem attributum esse testatur Isidorus Orig. VIII, 8.
 
 
-[0264B] {#pl.3.0264b}
+[264B] {#pl.3.264b}
 Canis provocatur. Carnis, indubium antiquarii veteris mendum, pro canis. [EDD.]--Unde Gentes calumniam hanc habuerint, conjectu est difficile. Crediderim tamen hanc rei fuisse originem: Canes dicebantur qui ad investigandas et odorandas res adhibebantur, docente Ven. Ernesti in Clave Ciceron., quod verbi etiam Plautus pro vigili adhibuit. Quumque nascentis Ecclesiae temporibus plures essent qui Christianis insidiarentur, aluerunt etiam quosdam qui in conventibus dispicerent an adesset speculator, qui sermonum et mysteriorum aucupium faceret. Hunc dicebant canem. Fortasse illi fuit negotium candelarum extinguendarum, si quando insidias vererentur, vel certe fenestrarum obstruendarum, quibus inconsulti illi spectatores excluderentur. [LINDNER.]
 
 
-[0264C] {#pl.3.0264c}
+[264C] {#pl.3.264c}
 Opera. Lectio sana, quam non debebat cl. Heum. sollicitare, et rescribere opere. Cicero de Offic. I, 35: Liberis dare operam re honestum est, nomine obscoenum. Plaut., Merc. 4, 5, 10: Pot haud censebam istarum operarum esse patrem. [LINDNER.]
 CAP. X.-- Pleraque omnium. Wopk.: pleraque omnia, ut plerique omnes apud Terentium et Nepotem. Heumannus: pleraque omnino. Ego, vel vulgatam retinendam, vel omnium delendum puto. [LINDNER.]
 Quidquid illud colunt. Heum. rescribit: quidquid illud est quod colunt. Mihi illud pleonastice videtur esse positum. [LINDNER.]
@@ -946,290 +945,290 @@ Cur nullas aras habent. Adeoque de sacrificio Missae iis temporibus altum silent
 Nulla nota simulacra. Vota pro nota scribendum videtur Nic. Heinsio. Advers. lib. I, cap. 18, pag. 185. At nil mutandum. Innuit ethnicus Christianos simulacrum aliquod quod colant, sed vulgo incognitum: paulo enim ante dixit eos id quod colunt occultare et abscondere. [HEUM.]
 
 
-[0264D] {#pl.3.0264d}
+[264D] {#pl.3.264d}
 Sustinent. Hoc verbum, quod in ms. non est, inseruit Cellar. et quia in ms. non est, uncinulis clausit. Ac certe, vel hoc vel simile verbum excidit. [HEUM.]
 Unde autem, vel quis ille, aut ubi. Sic quaeri de ignotis solet. Florus, I, 18, 5: Qui enim aut unde Romani? Seneca de Morte Cl. Caesaris, p. m. 811, ex Homeri Odyss. A: Τίς, πόθεν εἶς ἀνδρῶν, πόθι τοι πτόλις . . .[LINDNER.]
 Gens libera Romana superstitio noverunt. Magna fiducia rescribo: gentes liberae; sequitur enim regna, sequitur noverunt. Quare et Romanae superstitiones rescribo non timide. [HEUM.]--Ego vero hunc locum per syllepsin consuetam ita interpretor: gens libera novit, non regna noverunt, non saltem Romana superstitio novit. Ita singularia et pluralia permutantur: Divitiae, decus, gloria in oculis sita sunt. Quid enim mirum si verbum quod ad plura praecedentia refertur, numero plurali ponitur? [LINDNER.]
 
 
-[0265B] {#pl.3.0265b}
+[265B] {#pl.3.265b}
 Judaeorum . . . . . gentilitas. Gentilitas hoc in loco gentem denotat. Tertullianus de Anima, cap. 30: Aborig nes nunc in suis sedibus permanent, et alibi amplius gentilitatem faeneraverunt. Eodem sensu Vasconum gentilitatem dixit Prudentius περὶ στεφ. Hymn. I, 94.[DAVIS.]
 Romanis numinibus. In ms. est nominibus, quod emendant in numinibus Wow., Rig., Heum., Cell. aliique complures. Sic pro nominis rescripsit numinis Heum. ad Lactant. III, 29, 14. At in ed. Romana est hominibus, quod retinet et defendit Wopk., quia caeteroquin languida nimis oratio videretur, neque ex mente Caecilii imbecilitatem Dei Judaeorum adeo evinceret, si Romanis numinibus, quam si Romanis hominibus esset captivus: conf. cap. 33, 6. Huic sententiae patrocinatur etiam Livius III, 17, 3: At vos vereremini Deos patrios ab hostibus captos. [LINDNER.]--Ego cum illis facio qui Romanis hominibus verum putant. Id poscunt omnino verba quae praecedunt, cujus adeo nulla vis nec potestas est. Deinde nullibi invenies deos gentis alicujus victae cum gente sua Romanis numinibus captivos dici. Populus vero victor cepisse ac detriumphasse victi populi deos, saepe dictum. Tertullianus, Apolog. 25: Tot de diis, quot de gentibus triumphi; tot manubiae, quot manent simulacra captivorum deorum. Eodem sensu Minucius ipse inferius, cap. 25. [GRUNERUS,] l. c. pag. 222 sqq.
 
 
-[0265C] {#pl.3.0265c}
+[265C] {#pl.3.265c}
 At etiam enim. Uncinulas huic verbo circumdedit Cellarius, ut indicaret, melius id abesse. Cum vero et in ms. sit, et in editione Romana, rescribo enim. [HEUM.] --Conjungunt has particulas in affectu indignationis Terentius Eunuch. V, 7, 10. At etiam primo callidum et disertum credidi hominem. Cicero. Philipp. II, p. m. 438. C.: At etiam litteras recitavit. It. pag. 442. A: At etiam quodam loco facetus esse voluisti. It. pag. 441: At etiam ausus es dicere. Idem de Nat. Deor. I, 41: At etiam de sanctitate, de pietate adversus deos, libros scripsit Epicurus. [LINDNER.]
 
 
-[0265D] {#pl.3.0265d}
+[265D] {#pl.3.265d}
 Quanta monstra. Vetus exemplar, quam ta nra. [RIGALT.]--Hic Rig. obscurae ms. codicis scripturae nimium intentus, edidit qua in tam nostra, et quod vix credibile, defendit etiam acriter (et explicat: Christiani, qua sunt in urbes Italiae, in P. R. provincias, in tam nostra diffusi ). Adeo caeco tenetur illius codicis amore. Schefferus agnoscit peccatum librarii, sed minus felix est corrector, ita hunc locum censens restituendum: At jam Christiani, quae, mirum, monstra (quod mirum tamen ante ista monstra ac portenta mirifice languet et sordet. W. ). Ego DAVISIO subscribo, cui legendum videtur: quanta monstra. Proxime enim hoc accedit ad scripturam vetusti illius codicis. [HEUM.] Teste Rigaltio, Ferrarius et Priscianensis legunt: quaenam monstra. Ouzelius: At Christiani, quae monstra. Gronovius: Christiani quam inania, quae portenta confingunt? et provocat ad Prud. in Cassiano: Non est inanis aut anilis fabula. Grunerus: Quae contra naturam, quae portenta confingunt, et probat ex Cicerone de Nat. Deor. II, 5. Teritiam (sc. deorum notionem posuit Cleanthes eam, quae terret animos), praeter naturam hominum, pecudumque portentis. [LINDNER.]
 
 
-[0266B] {#pl.3.0266b}
+[266B] {#pl.3.266b}
 In omnium mores. Miratur Gronovius, qui Caecilius Ethnicus dicere haec potuerit, quibus siquidem Δίκης ὀφθαλμὸς τὰ πανθ ὁρῶν, per omnia scripta celebrabatur. At ego optime scio, quomodo dicere potuerit. Dixit scilicet, ut epicureus, non ut ethnicus. Eodem modo providentiam exagitavit, quo Velleius apud Cicer. de N. D. I, 20. [LINDNER.]
 Toto orbi. Aliae editt. toti orbi, sed lectio, quam recipimus, est in ms. Reg., ut testatur Nic. Rigaltius, nec mutari sane debuit, quum eadem forma usi sint Apuleius aliique. Propertius, lib. III, Et. IX, 57. Septem urbs alta jugis toto quae praesidet orbi. Lactantius de Phoenice, V, 139: Aequatur toto capiti radiata corona. Hyginus Fab. V. Ob id Juno toto generi ejus fuit infesta. In aliis hujusce formae vocibus similia multa collegit G. J. Vossius in Anal. lib. IV, cap. 6. Vide et Janum Gulielmum ad Ciceronem pro Quintio cap. 1. [DAVIS.]
 
 
-[0266C] {#pl.3.0266c}
+[266C] {#pl.3.266c}
 Compage divisa. Burmannum, qui ad Valerii Flacci lib. I, pag. 139, divulsa scribi jubebat, jure refellit Wopkenius adductis locis. Hegesippi, II, 9, extr. a quo dirutis divisisque porticibus, templum separastis. Cypriani de Unit. Eccl. p. 110, qui scindit et dividit Ecclesiam Dei. Firmici de Errore Pro. Rel. p. 19, quis laceravit? quis divisit? quis membris ejus epulatus est? Sic Prudent. Peristeph. hymn. X, 494, et XI, 93, et alii passim; atque ita dispertire pro distrahere, dilacerare, discerpere, supra cap. IX. [LINDNER.]
 
 
-[0266D] {#pl.3.0266d}
+[266D] {#pl.3.266d}
 Qua continetur et cingitur. Repete ex antecedentibus totus orbis et ipse mundus. Ita Cicero de Nat. Deor. II, 57: Quae (natura) primum oculos membranis tenuissimis vestivit et sepsit: quas primum perlucidas fecit; ut per eas cerni posset; firmas autem, ut continerentur (repete:) oculi membranis illis. Conf. Wopken. Lection. Tull. II, 17. Fieri non posse, ut totus orbis rueret, Caecilius exinde colligit, quod non ex omni latere apertus, ruinaeque expositus sit, sed potius, instar castelli firmissimi, tanta mole undique contineatur et cingatur. [LINDNER.]-- Qua continetur et cingitur. Meursius emendat, qua continemur et cingimur. Et sic edidit Cellarius. Nobis autem minore mutatione legendum placet, quae continetur et cingitur. Cicero de Nat. Deor. lib. II, cap. 36: Terra sita in media parte mundi, circumfusa undique est hac animabili spirabilique natura, cui nomen est aer; et cap. 40: Omnia cingens et coercens dicitur coeli complexus. Lucretius lib. V, pag. 614: Denique jam tuere hoc circum superaque; quod omnem Continet amplexu terram. [DAVIS.]
 
 
-[0267B] {#pl.3.0267b}
+[267B] {#pl.3.267b}
 CAP. XI.-- Et cineres et favillas, hoc est: licet post mortem cinis et favilla sint per appositionem. Multi enim in illa tyrannorum persecutione vel vivi comburebantur, vel, post violentam necem, illati in ignem, in cineres et favillas redigebantur. Hoc adeo mirum videbatur ethnicis, quod Christiani, etiam in cinerem redacti, se resuscitatum iri crederent. Heymannus non dubitat scribere: e cinere et favilla, quod praeter necessitatem facit. Ideoque etiam comma post ferunt posui. [LINDNER.]
 Putes eos jam revixisse. Haec interpres Gallus ita vertit: Vous diriez qu' ils sont déjà ressuscités. Appelius autem in versione Germanica, Gallum caeco quodam impetu secutus, ita: Woltet ihr sagen, es waren bereits etliche Wieder auserwecket. Quo ipso nec Gallice nec Latine se intelligere profitetur. [LINDNER.]
 
 
-[0267C] {#pl.3.0267c}
+[267C] {#pl.3.267c}
 Sibi mortuis, extinctis. Non opus est ut cum Fulv. Ursino et Chr. Cellario reponamus, sibi mortuis et extinctis: pari enim ratione dicit Noster cap. 3, 7: Fluctibus tonsis emicaret, emergeret, ubi frustra est J. Wowerus, qui ultimam vocem glossematis suspectam habet. Arnobius lib. I, pag. 8: Congelare, constringere sanguinis sui fervorem solet. Et paulo post: Perferre, sustinere flagrantissimos soles non potes. Ac pag. 11. Propulsare, defendere suas valeant contumelias. Ita passim scriptor ille συνώνυμα coacervat. [DAVIS.]--Ita scripsisse Heumanno videtur Minuc.: Morte extinctis, ut apud Curt. III, 5, 10: Ignobili morte extingui. [LINDNER.]
 Annis et aetatibus. Hoc est, cum annis et aetatibus, mit der Zeit und mit den Jahren. Nic. Heinsius Advers. lib. II, cap. 19, pag. 366, pro aetatibus scribebat aetatis vi. [LINDNER.]
 In terram resolvatur. Gronovius videndum, ait annon ediderit auctor: In auram resolvatur, quia non agatur in hac disputatione de materia, in quam resolvatur cadaver, sed de reductione in nihilum, ut de eo sperari aliquid nequeat. Sed quis non videt nimis longe petita haec esse. [LINDNER.]--Non est cur quidquam mutemus: nam corpora mortuorum terram fieri statuere Gentilium plurimi. Ita Sophocles, Electra v. 246. Epicharmus apud Plutarchum, Cons. ad Apollon. pag. 110, ait, γᾶν μὲν εἰς γὰν ἀπελθεῖν. Euripides Hypsipyla: Αὐτός τε θνήσκει καὶ τάδ ἀχθονται βροτοί, Ε ἰς γῆν φέροντες γῆν. Eos versus Latine reddidit Cicero Tuscul. lib. III, cap. 25. Vide Lactantium Div. Instit. lib. VII, cap. 12. [DAVIS.]
 
 
-[0267D] {#pl.3.0267d}
+[267D] {#pl.3.267d}
 Nec intersit Davisio prorsus legendum videbatur: et intersit, ob praecedens quasi non. Neque mirum. Aliter tamen sensisset, si observasset ἀμάρτημα Minucii nostri μνημονικὸν, qualia observari debere a Criticis in Arte mea Critica dudum monui §40, 41, 42 et 43. Putabat scilicet Minucius, antea se scripsisse, cum omne corpus . . . . resolvatur. Merito igitur non subscripsit Davisio Wopkenius. [HEUM.]--Est haec observatio V. D. pererudita illa quidem, sed hoc tamen loco minus necessaria. Etenim quasi non efficit in interrogatione propositionem eam affirmantem, quam sibi in animo habuisse Minucium concepit Heumannus.[LINDNER.]
 
 
-[0268B] {#pl.3.0268b}
+[268B] {#pl.3.268b}
 Omnis sepultura, Putabam olim legendum esse ignis sepultura, ob conficiendi celeritatem, siquidem corpus nulla, quam ignis sepultura, citius conficitur. Obstabat quidem, quod jam § 3, praecesserat ignium sepulturas. Obstabat, quod post paena supplendum erat quidem, et ante si adversativa sed. Obstabat etiam, quod videbam, sub omni sepultura comprehendi sepulturam in visceribus ferarum, maris, humi, flammarum. Sed haec leviora erant, quam quae tam bellae emendationis memoriam supprimerent. Jam vero video omnem sepulturam hic opponi conditurae cadaverum per aromata et unguenta ex more Aegyptiorum, unde fiebat, ut cadavera sero admodum conficerentur, licet ut Noster supra loquebatur, annis et aetatibus in terram resolverentur.[LINDNER.]
 
 
-[0268C] {#pl.3.0268c}
+[268C] {#pl.3.268c}
 Perpetem vitam. Perpetuam, ut habent nonnullae editt., ex glossemate. Festus: Perpetem pro perpetuo dixerunt poetae. Et ita sane non raro loquitur Plautus; nec Poetae solum sed etiam solutae orationis scriptores. Cl. Mamertinus Pan. I, cap. 3, 4: Noctes omnes diesque perpeti sollicitudine pro omnium salute transigere. Et Pan. II, cap. 3, 4: Perpeti cura quamvis compositum gubernat imperium. Vide et Tertullianum, Apol. cap. 18. [DAVIS.]
 Injustos ipsos magis nec laboro. Haec verba duplicem sensum pariunt, prout magis vel ad antecedentia, vel ac consequentia refertur injustus magis est injustior, quae loquendi ratio vel ex lexicis satis est nota. Hinc sensus est: Injustiores ethnicis esse Christianos, non amplius demonstrabo, qui jam docui. Et haec explicatio optime convenit cum responsione Octavii cap. 35: Tamen si vobiscum Christiani comparemur . . . . . multo vobis meliores deprehendemur. Deinde magis nec laboro est non amplius laboro, scil., docere injustos ipsos, esse. Heumanno haec videtur vera esse auctoris scriptura: Injustos esse ipsos, minimeque bonos, jam docui. [LINDNER.]
 
 
-[0268D] {#pl.3.0268d}
+[268D] {#pl.3.268d}
 Culpam tamen vel innocentiam fato tribui sententiis plurimorum, et haec vestra consensio est. Haec est lectio Reg. Gelenius ediderat, etiam vestro consensio est. Editio Rom. Et haec vestram. Haec igitur ait, nec bene nec male facta cuiquam imputari debere, cum ea fato tribuantur, qua de re plura observababamus ad Tertulliani Apolog. cap. 2. [HERALD.] Heumannus legit: Tribuit sententia plurimorum. Et haec vestra etiam consensio est. [LINDNER.]
 Ita vos Deo dicitis. Cellarius post alios edidit, ita vos Deo addicitis. Minore mutatione reponi possit, ita vos Deo dicatis, id est, attribuitis. Tertullianus Apol. cap. 13. Imperatoribus defunctis honorem divinitatis dicatis. Iterum cap. 21: Nec tantum tamen honoris fatis Romani dicaverunt. Vide sis ejusdem libri cap. 28 et Sedulium, Carm. III, 88. Verum non est cur a ms. lectione recedamus, ut ea ostendent quae de verbo dicendi monyerunt Heinsius ad Ovidii Fast. VI, 594, et Gravius ad Ciceronem pro Flacco, cap. 34. [DAVIS.]--Ne moveatur aliqua molestia optimo Minucio, dum maluit simplice uti, sed in significatione compositi; quum perinde id amavisse Cyprianum probent Observationes paternae cap. 3, ad ecclesiasticos. Et jam ediderat Cicero pro Flacco: Doti, inquit Valeria, omnem pecuniam dixerat. Et Plautus, Aulul. 9, 4, 14: Nempe huic dimidium, dicit. [GRONOV.]--Non video quomodo Davisius defendere potuerit dicatis adductis locis Tertulliani Apolog. 13, 25, 27, nec Heumannus cum Cellario aliisque addicitis ex ejusdem Tertull. cap. 14. [LINDNER.]
 
 
-[0269B] {#pl.3.0269b}
+[269B] {#pl.3.269b}
 Sic sectae vestrae non spontaneos cupere. Ait Rigaltius Hellenismum esse, quam in rem haec verba tamquam Suidae adducit Ε πιθυμῶν γενικῆ προαιρετικῶς ἔχων. At, praeterquam quod vox antepenultima in isto scriptore non compareat, phrasis est Latinissima, nec casum genitivum, sed dativum regit. Caesar lib. I, B. G. cap. 18: Favere et cupere Helvetiis. Tullius Tiro apud Gellium Noct. A. lib. VII, cap. 3: Accusabantur quod adversus P. R. regi magis cupierint faverintque. Sic etiam Terentius Andr. act. V. SC. IV. 2. [DAVIS.]
 
 
-[0269C] {#pl.3.0269c}
+[269C] {#pl.3.269c}
 Sed electos. Paulus ad Rom. IX, 16: Οὐ τοῦ θέλοντος οὐδὲ τοῦ τρέχοντος, ἀλλὰ τοῦ ἐλεοῦντος θεοῦ. [RIGALT.]--Totum hunc locum ita refingit: Sic sectae vestrae non spontaneos cupere, sed electos, fingentes, iniquum judicem fingitis, etc. Sed nihil opus est, modo ex praecedentibus post electos subaudias dicitis, quamquam alia notione. Ita, Cic. lib. IX, Ep. 17, 6: Nos illi (Caesari) servimus, ipse temporibus, sc. servit Ubi alia est verbi notio, cum Caesari servire dicas; alia, cum temporibus servire. [LINDNER.]
 Utrumne sine corpore, an. Heraldus ex ms. Regio edidit: Utrumne cum corporibus, et corporibus quibus; ipsisne, an innovatis resurgatur? sine corpore? sine corpore hoc, etc. Hic bis positum sine corpore indicat, prius illud, loco non suo, esse positum. Unde Fulvius Ursinus haec duo verba inserens inter utrumne et cum, loco mota restituit, non ex conjectura sua supplevit. [LINDNER.]-- Utrumne cum corporibus? Recentiores habent, utrumne sine corpore, an cum corporibus? Et ita quidem plenior ac rotundior fit oratio. Sed quum sola Fuvii Ursini conjectura nitatur illa lectio, nos ms. fidem sequendam duximus.[DAVIS.]
 
 
-[0269D] {#pl.3.0269d}
+[269D] {#pl.3.269d}
 Hoc, quod sciam, etc. Sic loquitur, quia nihil animo potuit concipere, quod non erat corporatum. Eodem modo Velleius apud Cic. de N. D. lib. I, cap. 12: Quod vero sine corpore ullo Deum vult esse, ut Graeci dicunt, ἀσώματον, id quale esse possit, intelligi non potest; careat enim sensu necesse est, careat etiam prudentia, careat voluptate. Et cap. 11: Cum autem sine corpore idem vult esse Deum, omni illum sensu privat, etiam prudentia. Sed et saniores Philosophi, inferiores naturas ratione utentes, corporibus instructas esse censuerunt; qua in sententia fuerunt Origenes aliique e Patribus, ut docuit P. D. Huetius. Origen. lib. II, Quaest. 5, Sect. 3 sqq., et Quaest. 6, Sect. 13. [DAVIS.]
 
 
-[0270A] {#pl.3.0270a}
+[270A] {#pl.3.270a}
 Et tamen tanta aetas abiit . . . . fluxerunt. Rescribit sine dubitatione: At cum tanta aetas . . . abierit fluxerint, Heum. Sed nihil opus. Sic. cap. 36: Et tamen facultates, si utiles putaremus, a Deo posceremus; 37, Et imperator tamen, quod non habet, non dat; 36, Et tamen, qui potest pauper esse. Et haec tamen nobis nata sunt. [LINDNER.]
 
 
-[0270B] {#pl.3.0270b}
+[270B] {#pl.3.270b}
 Quis unus ullus ab inferis. Hoc habet a Minucio Lactantius lib. VII. D. I. c. 22, omissa dictione, ullus. Sed legitur in exemplari, etsi contrarium affirment qui excerpta sua venditant nimium credulis. [RIGALTIUS.] --Si verum esset, quod testatur Wow. scilicet ms. non agnoscere τὸ ullus, omnia essent plana et cum Lactantii loco ex amussi convenirent. Sed, tantum abest, ut Herald. et Rigalt. sibi habeat consentientes, ut hic potius Lactantium defectus postulet, et dictionem ullus in Lact. omissam, dicat legi in exemplari Regio Parisiensi. Sed cum Bonemannus, diligentissimus libb. et codd. pervestigator, nihil tale se deprehendisse testetur, est, de quo dubitemus. Sic Livio c. Ciceroni frequens est quis unus. (Wouw. pro more suo fallitur: ullus in cod. adesse recte testantur Her. et Rigal. [EDD.]) De hoc paganorum contra resurrectionis fidem argumento vide praeter Lactant. VII, 22, 10; etiam Theophili lib. I, ad Antolycum cap. 18: φὴς γὰρ δεῖξόν μοι κἄν ἕνα ἐγερθέντα ἐκ νεκρῶν, ἵνα ἰδὼν πιστεύσω. Conf. Lucae XVI, 27. seqq. [LINDNER.]
 
 
-[0270C] {#pl.3.0270c}
+[270C] {#pl.3.270c}
 Horarum saltem. Broukhusius ad Propertii lib. I, Eleg. XIX, 10, aliquid excidisse ratus, emendat: Horarum saltem paucarum permisso commeatu. Davisius vero horarum saltem III, quod refert Hycinus Fab. CIII; idque fieri facile potuisse probat, ex similitudine notae numeralis cum littera praecedente. Receptam tamen lectionem probe defendit Gronovius. En ipsissima ejus verba: « Quum de suavissima translatione vocis commeatus norit jam unusquisque, ex respectu sive castrorum, sive aulae Caesareae, tum iste genitivus horarum ita solus declarat perfectionem maximam. Harum numerus in computando tempore apud Romanos non processit ultra duodecim; unde ad exiguam temporis partem modo signandam, et quae non ultra unum diem processerit, immo nec unum impleverit, recte arcessit auctor horas, non dies aut hebdomadas aut menses. Hanc mentem vetustatis manifeste praebet Lucianus in Cataplo, ubi dicit Megapenthes: οὐ πολὺν χρόνον, ὦ Μοῖρα, αἰτῶ, et opportune explicat Scholiastes Academicae nostrae Bibliothecaeεἰς Πρωτεσίλαον ἀποσκώπτει, ut ita, quod Graeci vulgo dicerunt non multi temporis commeatum, is ab Minucio describatur horarum; integerrime prorsus, praesertim quum etiam commeatus isti militares pro loci intervallo potuerint horis fuisse descripti, non modo diebus aut hebdomadibus. Ita et illas ipsas voces, ut plenissimas notavit quoque Cl. Pricaeus ad illustrationem Apuleii lib. II Miles. p. 114. Scilicet quum sic dicit horarum, ex venere Latini sermonis, non subintelligitur vox omnium, sed aliquot . . . . . Non, quod non interdum placuerit eis integrum id efferre, (sic enim Cicero, II Orat. 18: Locutus esse dicitur homo copiosus aliquot horas. Suetonius, Aug. 56: Sedit in subselliis per aliquot horas, et patet causa diversitatis satis liquide) aut quod non definire eas liceat certo apposito numero, quo contineantur; sed id maluerunt facere in momentis spatiorum, quae exacte nosci refert, ut idem Suetonius in Nerone c. 33, de haedo, postquam is quinque horas protraxit. Id quod ad hanc fabulam conferri nequit, in qua, ut passim, narrandi est varietas. Displicuit etiam exacta determinatio temporis Nostro infra cap. 18: Omitto Persas. At quis non gestivit et exultavit celebrare illos septem Persas . . . Locum Justini lib. II, cap. 14, tam brevi horarum momento de victoria nuntiatum sit, citat [DAVIS.]
 
 
-[0271B] {#pl.3.0271b}
+[271B] {#pl.3.271b}
 In dulcedine. Praestaret in dulcedinem: nec credo tam saepe Latinos, praesertim elegantiores, ablativo pro accusativo usos, quam casus hos permixtos a scribis. Sic certe Justinus lib. IV, 1: Hoc ab antiquis in dulcedinem fabulae compositum. [WOPK.]
 
 
-[0271C] {#pl.3.0271c}
+[271C] {#pl.3.271c}
 A vobis nimirum credulis. Ita ms. et editt. Rom. Rigalt. Gronov. Davis. Sed Gelenius et Cellarius, nimium credulis, quod sententiam postulare Heraldus arbitratus est. Distingue: a vobis, nimirum credulis, in Deum vestrum turpiter reformata sunt. Ita nihil superest, quod offendere possit. [GRUNER.]
 CAP. XII.-- Aestimate. Male Cellar. edidit aestimatis. Recte Ouz. et Dav. et Gron., aestimate, quod et habet Romana editio. [HEUM.]--Addo, et ms. [LINDNER.]
 Egetis, algetis, etc. In ms. est quidem opere uno verbo, sed divise proferendum, ut plerique ediderunt. Caeterum locus est sanissimus et planissimus. Egere et algere conjungit etiam Jacobus II, 15, 16. Ope laborare est inopem esse, sive, ut loquitur Cic. egere ope. Re laborare est re familiari carere. Fame laborare habet Columella 1 praef. Exaggerat Christianorum paupertatem per exergasiam Caecilius ethnicus. Miror, hunc locum a viris doct. fuisse tentatum: a Davisio qui rescribit, aegretis, algetis, pauperie, fame laboratis; Wopk. qui legit, egetis, algetis, opere inani laboratis. Heum qui locum sic restituit: corpore et animo laboratis. Id Deus dum patitur et dissimulat, aut non vult, aut non potest opitulari suis. [LINDNER.]
 
 
-[0271D] {#pl.3.0271d}
+[271D] {#pl.3.271d}
 Non vult aut non potest. Pro aut non vult. Vide, quae notamus supra cap. 1, it. cap. 34. [LINDNER.]
 Quum periculo. Herald. Rig. ex ms. Baluz. Ursin. Wov. Lindner legunt, cum querquero quateris; i, e. algore et tremore. Pompeius Festus, aut interpolator Paulus: QUERQUERAM, frigidam cum tremore, a Graeco κάρκηρα certum est dici. Addit ex Lucilio, Querquera consequitur febris, capitisque dolores. Gellius lib. XX, cap. 1: Aegrotationem gravem cum febri rapida et quercera. Est et apud Apuleium. Apolog. querquerum. Legunt autem querquero apud Minucium Fr. Balduinas, Fulv., Ursinus et Jo. Wowerus: contra, periculo, Heraldus et Rigaltius ex libris antiquis: quos sequerer, si commodum videretur ad dicendum, periculo quati, praesertim hoc loco, et in tali nexu verborum. [CELLAR.]--Consulatur de hoc morbo: Keuchernius ad Samonicum, pag. 269, qui tamen, cum querqueram dici vult, non querquerum, patrocinatur Lud. Carrioni Emend. lib. II, cap. 18, in Minucio nostro rescribenti querquera. [HEUM.]
 
 
-[0272B] {#pl.3.0272b}
+[272B] {#pl.3.272b}
 Et jam non. Male in edd. quibusdam est, etiam non adorandae. Jam sic saepius intendit vim negativi non. Infra cap. 21: Haec jam non sunt sacra; tormenta sunt. Lactant. de Morte Persec. 19: Jam non pecorum, sed militum pastor. Salvianus de Gub. Dei I, pag. 17, edit. Brem.: In Aegypto quippe tunc, jam non simplex tantum, sed multiplex, etc. Sic ibi legerim cum vulgo, tunc enim non, etc. Paulinus Epist. ad Aprum: Nec jam scholastico magis, quam divino sermone. Justinus in Praefat.: Quod ad te, non jam cognoscendi magis, quam emendandi causa transmisi. [WOPK.]
 
 
-[0272C] {#pl.3.0272c}
+[272C] {#pl.3.272c}
 Coronas etiam sepulchris denegatis. Primi Christiani abstinuerunt hoc ritu, ne quid commune cum nationibus haberent. Pagani enim sepulchra sertis ornabant. Propertius lib. III. Eleg. 16: Afferet huc unguenta mihi, sertoque sepulchrum Ornabit, custos ad mea busta sedens. Et vetus poeta in Copa: Quid cineri ingrato servas bene olentia serta? Anne coronato vis lapide ista tegi? Hinc est quod inter crimina Christianis objecta, Justinus Martyr Apolog. II, pag. 68, refert. μὴ τοῖς ἀποθανοῦσι χοὰς καὶ κνίσας, καὶ ἐν ταφαίς (ut Meursius emendat)ςτεφάνους καὶ θυσίας φέρειν. Posteriores autem recesserunt ab hac simplicitate. Prudentius Cathemer. Hymno X, Exsequiarum extremo: Nos tecta fovebimus ossa Violis et fronde frequenti, Titulumque et frigida saxa Liquido spargemus odore. [CELL.]
 
 
-[0272D] {#pl.3.0272d}
+[272D] {#pl.3.272d}
 Misericordia digni, sed nostrorum deorum. Pro sed rescripsit et Jos. Fr. Gronovius Observat. in Script. Eccl. cap. 7, pag. 75, et Davisius vel nostrorum. Sed sana est lectio ms. Si quem ordo verborum offendit, legat: Misericordia digni deorum, sed nostrorum. Sic infra cap. 26: Angelos, id est, ministros et nuntios Dei, sed veri, quod posset etiam esse: nuntios, sed Dei veri. Florus I, 1, 6: Prior ille sex vultures, hic postea, sed duodecim videt. Plinius 33, 3: Antonius apud nos in contumeliam naturae vilitatem auro fecit proscriptione dignum, sed Spartaci. [LINDNER.]
 Pro pedibus. Hoc est, quae pro pedibus sunt. Cicero de Divinat. II, 13: Quod est ante pedes, nemo spectat: coeli scrutantur plagas. [LINDNER.]
 
 
-[0273B] {#pl.3.0273b}
+[273B] {#pl.3.273b}
 Disserere divina. Disserere de divinis. Ita Cicero de Nat. Deor. lib. III, cap. 40. Ea quae disputavi, disserere malui, quam judicare: Sulpicius Severus, Hist. sacr. lib. II, cap. 28: Reliqua vero ejus incertum pigeat an pudeat magis disserere. Hieronymus in Jovin. lib. I, col. 147, edit. BB: Praeceptor meus Gregorius Nanzianzenus, virginitatem et nuptias disserens, Graecis versibus explicavit. Idem Epist XXXI ad Pammachium: Illam Apostoli περιοχὴν aliter disserere compelleris. Sic et Tacitus aliique scriptores celeberrimi. [DAVIS.]
 CAP. XIII.-- Quisque vestrum tantus est. Sic ms. Haud tamen defuere qui emendarunt, quisquis vestrum tantus est: ac ita sane edidit Chr. Cellarius; sed nihil opus est ut ab exemplaris lectione recedamus. Prudentius Peristeph. Hymn. X, 214: Junonis iram sentiet, quisque ut Deum Signo aut facello consecrarit Herculem. Juvencus Hist. Evang. lib. I, pag. 35, ed. Lugd. 1553: Quisque meis monitis, auresque et facta dicabit. Et lib. II, pag. 45: Quisque rigitur justae repetit primordia vitae, Hunc similem, etc. Symmachus lib. I, Epist. 52: Quisque bonae frugis est, in publicum commodum vendicatur. Ubi vide Fr. Juretum, ut et ad Ambrosii cont. Symmachum, lib. I, pag. 318. [IDEM.]
 
 
-[0273C] {#pl.3.0273c}
+[273C] {#pl.3.273c}
 Si potuerit. Si poterit video primum in Rigaltiana, cujus auctor, si id fecit ex fide codicis ms., recte est. Sed antea omnes, ab ipsa Sabaeana, si potuerit. Sane quamvis cap. 15, Si potest refutari; at cap. 27, infestare, si possis. Ac licet digitum vix moveris, tamen ita maluit Tullius lib. II Orat. 20, dicere, si potuero; III, 22; si non potueris. [GRONOV.]
 Quod supra nos, nihil ad vos. Hoc Socratis dictum memorant Lactantius lib. III, cap. 19, et Hieronymus in Apolog. adv. Rufin., cap. 8. Vide Xenophontem lib. I Memorab. fol. 710; Theodoretum contr. Graec. Orat. IV, de Mat. et Mundo. fol. 60, et Gellium lib. XIV, cap. 3. [ELMENHORST.]-- Merito, etc. Hoc est: Merito Socrates dixit: Quod supra nos, nihil ad nos. [RIGALT.]--Hoc fuit Apollinis de Socrate responsum: Ανδρῶν ἁπάντων Σωκράτης σοφώτατος. Id memorant veterum plurimi, quorum testimonia collegit Aegid. Menagius ad Diogenis Laertii lib. II, § 37. [DAVIS.]
 
 
-[0273D] {#pl.3.0273d}
+[273D] {#pl.3.273d}
 Quod oraculum, idem ipse, praesensit, idcirco universis esse praepositum. Ita exhibuimus verba ipsissima ms. Regii, et illa hoc modo intelligimus: Oraculum scilicet idem ipse Socrates, praesensit, idcirco, etc. Non adeo absurdum est virum sapientem oraculum appellari, cum ipse Cicero de Orat. lib. 1, cap. 45, domum Jurisconsulti totius oraculum civitatis nuncupaverit. Ante infinitivum esse, supplendum est se, quod etiam fit ex more linguae latinae. Jam videamus conjecturas Interpretum super hoc loco. Rigaltius: Quod supra nos, nihil ad nos. Merito. Ergo de oraculo testimonium meruit prudentiae singularis (quod oraculum idem ipse praesensit), idcirco universis esse praepositum, non quod, etc. J. F. Gronovius in Obs. ad Script. Eccl. cap. 6, pag. 76: Quod oraculum ipse praesensit: idcirco universis est praepositus, etc. Gronovius filius: Quid oraculum? idem ipse praesensit, idcirco, etc. Ouzelius: Quo oraculo ipse praesensit idcirco universis se esse praepositum, non quod, etc. Wopk.: Idcirco universis sese praepositum, et ita explicat: Cujus oraculi mentem idem ipse recte percepit; sese nimirum per illud ideo universis esse praepositum, non quod, etc. Davis.: Quo oraculo idem ipse persensit, idcirco universis sese praepositum, etc. Grunerus: Quod oraculum, idem ipse praesensit, idcirco, etc., et addit, Velle Minucium omnem a Socrate dissimulationem removere, quod et Justinus fecerit, in verbis ab Heraldo allatis. Heumannus verba, Quod oraculum . . . . praepositum tamquam glossema delet, et ita vult legi: Merito . . . . singularis: non quod . . . . . didicisset, etc. [LINDNER.]
 
 
-[0274B] {#pl.3.0274b}
+[274B] {#pl.3.274b}
 Ita confessae. Confessio alii. Ita et infra cap. 38, 1, confessio timoris. Ac res ipsa loquitur, peccasse librarium. [HEUM.]
 Academicorum plurimorum, hoc est numerosorum et variorum. Plinius 9, 12; Aquatilium tegmenta plura sunt. Et omnino secta Academicorum numerosa erat. Numeratur enim Academia vetus, media, nova, quarta et quinta. Et hae classes ac veluti capita plures itidem personas complectebantur. Davisius conjecit: Academicorum, Pyrrhoniorum in summis, etc., cum tamen Pyrrhonii, ut bene monet Wopk. facile intelligantur in Academicis. Heumanno rescribere placet: Academicorum juniorum. An vero per appositionem? Sed Arcesilas erat caput Academiae mediae. An vero Academicorum juniorum fit mentio praeter hos duumviros a Caecilio nominatos? Sed erat Carneades assecla Academiae novae. Et annon Academiae veteri aeque placuit de singulis dubitare ac novae sive juniori? [LINDNER.]
 
 
-[0274C] {#pl.3.0274c}
+[274C] {#pl.3.274c}
 Simonidis Melesii. Undenam nemine contradicente editores omnes usque ad novissimum legerint: Simonidis Melici, latet. Nec sanius ipsemet Lindnerus scripsit, etsi haec in Notis habeat. Ita scriptum in ms. Reg. Et sane voces istas repetere amat Minucius, hoc modo infra cap. 19: Sit Milesius Thales omnium primus, qui de coelestibus disputavit. Idem Milesius Thales rerum initium aquam dixit. Sic Apuleius Miles. 1; Thessaliam, nam et illic originis maternae nostrae fundamenta a Plutarcho illo inclyto, ac mox Sexto Philosopho, nepote ejus, prodita, gloriam nobis faciunt: eam Thessaliam ex negotio petebam. Sed ejusmodi repetitiones apud ipsum Caesarem memini me saepius observare.[HERALD.] --Sic cap. 22: Saturnum enim principem hujus generis et examinis omnes scriptores vetustatis, Graeci Romanique hominem prodiderunt.--Is itaque Saturnus, Creta profugus, etc. cap. 26: Spiritus sunt insinceri, vagi, a coelesti vigore terrenis labibus et cupiditatibus degravati. Isti igitur Spiritus, posteaquam, etc., et cap. 27: Isti igitur impuri spiritus Cap. III, 7, testam teretem jactatione fluctuum levigam legere de littore, eam testam plano situ digitis etc., C. Nepos, Eumene III, 3: Eumenes quum neque magnas copias, neque firmas haberet.--Eumenes igitur intelligebat; ad quem locum videatur Boeclerus. [LINDNER.]
 
 
-[0275B] {#pl.3.0275b}
+[275B] {#pl.3.275b.2}
 Quid et quales. Sic supra cap. 17, Hominem nosse se et circumspicere debere, quid sit, quare sit. [LINDNER.]
 In alteram partem. Non est cur alterutram velis pro alteram (ut fecit Davisius): quod posterius saepissime pro priore adhibetur a Latinis. Supra, cap. 5, Ut libram teneas, aequissimi judicis, nec in alteram partem propensus incumbas., Cicero Acad. II, 43: Non potest igitur uterque esse sapiens, . . . . sed alter. Plura depromi exempla ex Fabri Thes. Tursellino de Part. Freinshemii Indice in Florum, et aliunde possunt. [WOPK.]
 Homo Plautinae prosapiae. Et tamen adhuc haeret illius animo dicacitas Octavii, Caecilium tam luculento die impegisse in lapides, eo quod in Ostiensi littore lapidem unctum et effigiatum Ethnicorum adorasset. Itaque Octavium suum alio sale defricat; et Hominem esse dicit Plautinae prosapiae: quod prima quidem fronte ad Plautinos tantum jocos referri videatur. At subinde illum ipsum hominem Plautinum in pistrinum trudit, ubi tres fabulas scripsisse M. Accium Plautum Varro et plerique alii tradiderunt. Hoc vero pistrinensis militiae probrum torquet in Octavium Caecilius ob religionis christianae simplicitatem, cujus sequaces magna pars erant idiotae et opifices, ut pistores, sutores et id genus alii. Ait igitur Octavium esse quidem inter pistores Christianos praecipuum, at inter philosophos postremum.[RIGALT.] --Hanc olim tritam fuisse proverbii formulam testantur haec sat frequentia apud D. Hieron. Inventae sunt Plautinae familiae, Epist. XXVII . . . . . Plautinae familiae columen Epist. XLVII. [EDD.]
 
 
-[0275C] {#pl.3.0275c}
+[275C] {#pl.3.275c}
 Parce in eum plaudere. Caecilium Minucius jam repercutit Plautina prosapia. Parce, inquit, in eum plaudere. Quasi diceret: Noli in Octavium nostrum latrare cum illa tua Plautina, sive latrante prosapia. Et est jocus duplex. Nam peracta comoedia solent actores plausum petere. Hic Caecilius sibi plaudit in odium et infamiam Octavii. Plausius autem datur complausis sive complosis manibus; et plautiores conchae dicuntur quae sunt ad plausum aptiores; et plauti canes quorum aures dependulae, flaccidae et latiores applaudunt capiti. [RIGALT.]
 
 
-[0275D] {#pl.3.0275d}
+[275D] {#pl.3.275d}
 CAP. XIV.-- Plenius. Gronovius legi vult penitus, sed frustra. Latini plenum dicunt, cui nihil deest, de qua significatione vocis plura damus ad Aur. Victor. Orig. Gent. Rom. XII, 12. Inde plene dicitur pro omnino. CXC. ad Qu. Fratr. I, 1, 13 s. hoc plene vitare non potes. Justin. XI, 11, 9. Hinc apud Minucium, quam utrimque plenius et omnino fuerit peroratum. Ad comparativum quod attinet, potest exponi per positivum. Sed accuratiores volunt, semper debere unam, vel plures voces subintelligi. Vide Sanctium et Perizonium in Minerva II, 10. p. m. 219. In Minucii verbis poteris quam adhuc subaudire. [GRUNER.]
 
 
-[0276B] {#pl.3.0276b}
+[276B] {#pl.3.276b}
 Non laudis et veritati, ms. R. Unde Herald. laudi, sed veritati. Alii laude, sed veritate. [EDD.] Heumannus legit plausu, quia paolo ante dixerat: Parce in eum plaudere. Sed signum laudis est plausus. [LINDNER.]
 Subtili varietate tua delectarit oratio. Subtilem Caecilii varietatem dicit Minucius, quam mox Octavius dicet subtilem variationem et vacillationem, quae proxime accedat ad cavillationem et versutiam. [RIGALT.]
 Pro disserentium viribus. Scribo disserendi viribus, quia sequitur eloquentiae potestate. [HEUM.] Pro disserentium viribus nonnumquam bona causa male; et mala causa bene defenditur. Et ea vis omnis posita est in pondere argumentorum et sententiarum. Attamen argumenta neque sola neque ubique vim suam exeunt, nisi elegantia verborum simul contineantur. Si quidem eloquentiae ea est potestas, ut auditoris animum afficiat, eumque praeclaro dicendi genere commodum, elatum, perculsum, in admirationem et assensum abripiat. [LINDNER.]
 
 
-[0276C] {#pl.3.0276c}
+[276C] {#pl.3.276c}
 Sine delectu. Ita ms. Reg. et Editio Rom. Alii dilectu. [LINDNER.]
 A rectis Bene se habere vocem rectis existimo, secus quam judicabat Jac. Gronovius, dum corrigit certis. Recta enim dicta sunt vera sincera, nihil ficti habentia, adeoque falsis contraria. Sic infra cap. XVI, 9: Sermo . . . . non fucatur pompa facundiae, sed, ut est, recti regula sustinetur. Plautus cap. 5: Recta et vera loquere. [WOPK.] Cicero de Amic. cap. 10, Ab amicis, quod rectum non est, postulare. Et c. 11, si rectum statuerimus, concedere amicis quicquid velint. Idem lib. III de Offic. cap. 11. Rectum est (h. e. verum est) id non licere. Ovidius, Metam. VII, 72, rectum pietasque pudorque. Apparet hinc, rectum dici et id quod honestum est, et id quod verum. Quid? ipse noster Minucius in clausula hujus capitis ait, ea quae recta sunt, eligere et probare nos oportere. [HEUM.]
 
 
-[0276D] {#pl.3.0276d}
+[276D] {#pl.3.276d}
 In incredibili. In exemplari legitur, et incredibili. Sed mens auctoris poscit ut duas syllabas intelligamus in unam fuisse contractas antiquario more, quem supra notavimus. Ut inesse in verisimili mendacium dixit Minucius, ita sane dixerit inesse in incredibili verum. Incredibile est, Deum hominem factum esse et crucifixum. Incredibile est, fore ut corpora mortuorum, sive cremata, sive sepulta, etiam post multa saecula, reviviscant. Et tamen isthaec, quamvis incredibilia, vera sunt. Rursus: Verisimile est, non esse deum, aut non agere curam rerum humanarum, aut si ageret, fore ut pollueretur tam tristi atque multiplici ministerio. Item verisimile est morte omnia humana finiri. Et tamen haec, etsi verisimilia sint, falsissima sunt. [RIGALT.]
 
 
-[0277B] {#pl.3.0277b}
+[277B] {#pl.3.277b}
 Culpam judicis transferunt ad incerti querelam. Sana non est haec lectio: nam de multis judicibus agit Minucius Ideo Wowerius reponit culpam judicii. Meursius et Cellarius emendant, culpam judices transferunt ad incerti querelam. Mihi languere videtur sententia, nisi forsan addito pronomine legatur: SUAM culpam JUDICES transferunt ad incerti querelam. Ausonius in Cupid. crucif. V. 64: Transferunt ut proprias aliena in crimina culpas. Sallustius Jug. cap. 1: SUAM quippe culpam auctores ad negotia transferunt. Sic metum a scelere suo ad ignaviam vestram transferre dixit idem c. 34. [DAVIS.]--Ita Heum. explicat: Cum suam judicandi temeritatem accusare deberent, ex eo, quod falluntur saepius, conclucludunt, nihil esse recti, sed esse perpetuo dubitandum de omnibus. Sed in ms. est judicis, quod bene se habet, exponente Gronovio ad h. l. Culpa enim judicis est quam judex admittit remissa intentione in auditu, vel, dum in audiendo animo est omisso, aut omissior ab actione dicentis, ut Terentius loquitur notante patre lib. III Observat. cap. 7, et idcirco in judice vitari debet vitium, quod in sola judicis persona, committitur, transferunt ad rem et materiam, quam queruntur plenam fuisse caliginis et obcuritatis et incerti, quam penes ipsum judicem sit causa difficultatis vel caliginis. Estque prorsus eadem pronuntiatio, qua utitur Sallustius loc. cit. [LINDNER.]
 
 
-[0277C] {#pl.3.0277c}
+[277C] {#pl.3.277c}
 Ut damnatis omnibus. Lego, ut ampliatis. [MEURS.] Sed ampliatis idem est, quod suspensis, quum debuisset alia quaedam vis esse in isto participio et diversa ab verbi suspendere significatione; immo cur voluit tam fatue abundare, ut diceret, ampliatis omnibus malint universa suspendere, quam ampliare universa malint, vel suspendere universa malint? Damnatis autem est rejectis, alienatis, sepositis propter difficultatem penetrandi non ad aliquod tempus, sed in perpetuum.[GRONOV.] --Si quid tamen mutandum est, malim ego: damnatis opinionibus. Opiniones enim sunt incertae, sunt fallaces, et recte opponuntur certitudini.[LINDNER.]
 
 
-[0277D] {#pl.3.0277d}
+[277D] {#pl.3.277d}
 Laboremus; ita ut, etc. Lege et distinguo: laboremus ita ut, in execrationem, etc. A Gellius N. A. lib. IV, cap. 8: Id autem, quod supra scripsi Fabricium de Corn. Rufino, ita ut in pleraque historia scriptum est, dixisse. Et lib. IX, cap. 14: Libris plusculis ita, ut Caesellius ait, scriptum inveni. Sic et Noster infra locutus est. [DAVIS.]
 Efferantur. Davisius mutat in efferuntur. Male. Est enim verbum efferare, non efferre. En geminum Livii locum V, 27: Efferati odio iraque. Hoc si animadvertisset Wopk. non verborum tantum frustra consumpsisset, refutando Davisium et ostendendo, haud raro ita per subjunctivum at infinitum obliquari orationem, quae proprie recta esse deberet. [HEUM.]
 
 
-[0278B] {#pl.3.0278b}
+[278B] {#pl.3.278b}
 Nam incaute creduli. Heum. non dubitat, ita scripsisse Minucium: Nam dum incaute etc. Et haec emendatio minus est necessaria, ad summum particula dum potest intelligi. [LINDNER.]
 Solliciti. Hoc verbum cum hoc loco sit alienum, scribo soliti: cumque nunc desideretur verbum infinitivum, sic lego: Nos proinde audire soliti. Sensus: Nos, qui in foro causas agimus, audire consuevimus, quod utrimque, etc. [HEUM.] Bene se habet lectio recepta ms.; sollicitus enim est dubius, attentus. Cicero pro domo 96: Suspensa atque sollicita tota civitate. Idem de Amic. 52: Suspecta ac sollicita semper omnia in vita tyrannorum. Livius, V, 47: Canes, sollicitum animal, ad nocturnos strepitus. [LINDNER.]
 
 
-[0278C] {#pl.3.0278c}
+[278C] {#pl.3.278c}
 Ex altero latere. Ita ms. Rom. E. lateat. Supple sit. Ex altero latere mira (sin) subtilitas. Heumannus, quamquam dubitanter, scribit tamen luceat. Emendatio Fulvii Ursini, quae est in Ed. Romana, mihi, fateor, perplacet. [LINDNER.]
 Suspicere. Fortasse suscipere. Sic cap. 6, 7: Dum universarum gentium sacra suscipiunt Sed et sic gradatio satis bene procedit. Est enim suspicere plus, quam probare. Sed jam video, ita Heraldum ex ms. Regio edidisse, ut adeo nesciam, unde Cellarius verbum suspicere hauserit, prorsus tollendum. [LINDNER.]
 CAP. XV.-- Si potest, etc. Reg. ms. reputare. Locus non videtur sanus; et fortasse scriptum fuerit: Cum Octavius integra et illibata habeat singula, si potest refutare. Id quod, etc. [HERALD.]--Interpunxerim . . . . habeat singula, si potest, refutare, id est, habeat refutanda. Nisi potius habere pro debere dixerit, aut, quod malim debeat legendum sit. [WOPK.]--Inspectio hujus loci accuratior me perduxit ad hanc emendationem: Si potest, refutabit crimina, quae in commune, nisi fallor, compendium protuli. Significat Caecilius illa crimina quae adhuc in Christianos contulerat. Haec, inquit, in commune compendium protuli, h. e. breviter et compendiose recitavi, putans, id tibi pariter et mihi fore commodum.[HEUM.] --Hunc locum equidem sic intelligo: Si Octavius, potest refutare id, quod tu, Caecili, criminaris, i. e. crimini das Christianis, in commune, tribus nobis compendium protuli (profui.) Neque tamen lectio adeo perplexa est, ut sensus prorsus nullus exsculpi queat. Mihi certe ita exponi posse videtur: Si Octavius, qui justiorem irascendi mihi haberet causam potest reputare ea, quamvis diversa sint, quae tibi dicta sunt cap. 16; etiam post longiorem interpellationem meam, qua intercedente, alii fortasse objectiones, ad quas respondere debebat, excidissent; id, quod criminaris, vitio mihi vertis, affirmando perinjurium esse vires actionis tuae intergressu gravissimae disputationis infringere in commune compendium protuli; τὸ, inquam, certe declarat, orationem, quae incipit a si potest, esse M. Minucii Felicis. Planior tamen esset oratio, si inquam positum esset post reputare, [LINDNER.]
 
 
-[0279B] {#pl.3.0279b}
+[279B] {#pl.3.279b}
 Toto silentio. Rescribo tuto. Sic supra cap. XIII, 3, tuta dubitatio. [HEUM.] Est vero tuta dubitatio, ob periculum errandi. Unde vero illi periculum, qui verbo silentia rumpit? Totus hoc loco est omnis. Sic infra cap. XXIII, 6: Plures totis hominibus deos haberemus; XXVIII, 8: Totos asinos in stabulis, cum vestra Epona consecratis. Vell. Paterc. II, 109, 2: Totumque, ex male dissimulato, agebat aemulum. [LINDNER.]
 Jam gestientis. Eloqui, scilicet. [RIGALT.]--Corporeo motu demonstrantis, se verba facturum: nam gestire proprie est sensum corporis gestu indicare, prout monet Donatus ad Terentii Eunuch. act. III, scen. V, 7. Hinc oratorie Cicero pro Marcello cap. 3: Parietes medius fidius, ut mihi videtur, hujus curiae, tibi gratias agere gestiunt. [DAVIS.]
 
 
-[0279C] {#pl.3.0279c}
+[279C] {#pl.3.279c}
 CAP. XVI.-- Ut potero pro viribus. Duas priores voces glossematis suspectas habet Jos. Wowerus et duas posteriores Heumannus, L. Immerito quidem, ut opinor, cum scriptores Africi phrases ejusdem significatus non raro geminent conjungantque. Arnobius lib. II, pag. 42: Passim, sine ullius personae discriminibus, ubi postremis verbis primum explicatur, ut observavit Des. Heraldus. Sic et lib. VII, pag. 225: Esseque in usibus vestris, alimoniarum in parte jusserunt. Sane quae Romano charactere signantur, pari jure possent ejici. [DAVIS.] Sic Florus II, 2, 5: Statimque ac sine mora: conf. II, 3, 1. It. II, 8, 12: Statim et e vestigio. Cicero lib. VIII Ep. 4, 4: Quod eum non mediocriter Caesar . . . . valde contempsit. [LINDNER.]
 Adnitendum tibi mecum est. Ambigua oratio, Minucio sit adnitendum, an Caecilio. Sed vultu gestuque dicentis tolli potuit omnis ambiguitas; si conversus ad Caecilium haec dixerit Octavius. Quod sane factum videtur. [RIGALT.]--Ex parte contraria, nihil mihi certius videtur, quam Minucium intelligi; praeterquam enim, quod is ultimus verba fecit, ac proinde sermo eum respiciat necesse est, cui nisi Christiano convenit, conviciorum, quae profuderat Caecilius, amarissimam labem, verborum veracium flumine diluere? Omnes, nisi falior, mecum sentient, et lapsum Rigaltium fatebuntur. [DAVIS.]
 
 
-[0279D] {#pl.3.0279d}
+[279D] {#pl.3.279d}
 Verborum veracium in lumine scriptum in ms. Reg. et editione Rom. Gelenius ediderat lumine. Suspicantur alii flumine. [HERALD.]-- Flumine Fulv. Ursinus, idque recte. Nam 1o labes non in lumine, sed flumine sive aqua, sive quo alio fluido diluitur. Seneca Hippol. 890: Labem hanc pudoris eluet noster cruor. 2o Flumen orationis et verborum notum est apud scriptores optimos. Contra lumina orationis diversum quid significant. 3o Natura verbi diluamus hoc postulat. Nam quod colores et odores diluuntur; hoc longe fit alia notione. 4o Non est dubium quin in mente habuerit Ciceronis locum lib. II de Natur. Deor. cap. 7: Orationis flumine reprehensionis vitia diluuntur. Conviciorum amarissima labes, hoc est, conviciorum amarissimorum labes. [LIDNER.]
 
 
-[0280B] {#pl.3.0280b}
+[280B] {#pl.3.280b}
 Ita Natalis mei . . . . . sententiam. Obliqua oratione affatur Caecilium Natalem. [RIGALT.]--Dubitat Valerius, an hic Caecilius Natalis qui disputatione Octavii ad Christi fidem conversus est. idem sit cum Natali, de quo Cajus Romanus apud Eusebium Hist. Eccl. lib. V, cap. 28. Nomen certe convenit, inquit, et tempus atque professio.
 Nutasse. Percommodo verbo usus est Cicero N. D. I, 43: Nutare videtur in natura deorum. Marc. Capella lib. I, pag. 9: Anxia cum trepidis nutat sententia rebus. Sic et nutantem fidei gressum dixit Juvencus Hist. Evang. lib. III, p. 80; vide et p. 93. Franc, tamen Juretus ad lib. II Ambrosii contra Symmachum pag. 330, ex edit. Romana reponit mutasse h. e. mutatam esse sententiam, nec negari quidem potest, ita locutos esse veteres, ut ostendit etiam. Jac. Palmerius, Spicil. in Sallustium, pag. 300. Sed, cum recepta lectio multo sit elegantior, alteram illam mendo typographico irrepsisse putaverim, praecipue, quod hanc varietatem minime notent ii, qui unicum ms. diligenter tractarunt. [DAVIS.]
 
 
-[0280C] {#pl.3.0280c}
+[280C] {#pl.3.280c}
 Utrum tua eruditio. Ita ex ms. Regio ediderunt Herald. et Rigalt. Estque Enallage personarum, qua oratio ex obliqua mutatur in directam, ut Actor. I, 4, quod tum fieri in primis consuevit, ubi ista tertia persona, adest, in Minucio. [GRONON.] Ita Caesar de B. G. II, 32. Dimisso concilio curio, concionem advocat militum, commemorat, quo sit eorum studio usus, ad Corfinium, Caesar. Et post nonnulla: Vos enim vestrumque factum, inquit, omnia deinceps municipia sunt secuta. Vid. Bergerus de Naturali Pulchr. Orat. pag. 208. Cellarius aliique legunt sua, sed et sic est contra reciprocorum legem, cum debebat esse ejus, scilicet Caecilii. [LINDNER.]
 
 
-[0280D] {#pl.3.0280d}
+[280D] {#pl.3.280d}
 Eruditio turbata sit. Vel lege, fucata sit. Cap. XVI, 9: non fucatur pompa facundiae et gratiae. Eruditio enim fucata versutia, subtilitate, dolo, opponitur vacillanti per errorem. Hanc innocentem, non veteratoriam illam, in Natale suo, agnoscit Octavius. Fraudis enim est, variare, ut propositionis incerto, incertior responsionis intentio fundetur. Sed vacillat per errorem, qui in triviis haeret anxius, nec singulas audet eligere, nec universas probare. Vel quod magis placet, supple studio et consilio, ut justa sit oppositio inter eruditionem turbatam studio, et, vacillantem per errorem. [LINDNER.]
 An vacillaverit per errorem. Ethnicum scilicet. Quam pene transpositis litteris scripsit, an cavillaverit. Ut cavillare seu cavillari dicuntur sontes, cum sui copiam non faciunt, cum frustrantur et subterfugiunt. In veteri glossario Vacillator dicitur συκοφάντης. [RIGALT.]
 Variavit. Lib. XXVII, cap. 27: Si, quae de Marce. morte variant auctores, omnia exsequi vellem. Ibidem: Ita fama variat, ut tamen plerique tradant, etc. Idem lib. II, cap. 57: Timon atque ira invicem sententias variabant Ovidius. Metam. XV, 648, Dissidet et variat sententia. Apparet hinc, pro variavit injuste rescribere declaravit Wopk. in Obs. misc. crit. tom. X, lib. I, p. 29. [HEUM.]
 
 
-[0281A] {#pl.3.0281a}
+[281A] {#pl.3.281a}
 Incertior responsionis nostrae intentio. In ms. legitur certio, pro certior, quum non solerent repetere eamdem litteram, ut saepius patet ex Pandectis. [GRONOV.]--Addo in esse omissum, quia antea in incerto propositionis jam adfuerat, et subscribo Rigaltio, qui restituit negativam, quae exciderat, et est, ad Octavii mentem necessaria. Heumannus legit nec certius, quod tamen vix verosimile. [LIND.]--Restitui compositionem negativam quae exciderat, et est ad Octavii mentem necessaria. Ait enim, Caecilium subtili vacillatione per ethnicum errorem interdum deos credere, interdum addubitare an ulli sint: ut per hac variationem et per incertum suae propositionis, sive per incertam propositionem suam, incertum reddat Octavianae responsionis fundamentum. Hoc versutiam mox dicet Octavius. [RIGALTIUS.]--Rigaltio non assentior; nec tamen ex omni parte sana videtur ms. lectio: nam, nisi fallor, prorsus repugnat: UT propositionis incerto, certior responsionis intentio fundaretur. Si aliter se res haberet, propositionum variatio non versutiae, sed stultitiae suspicionem deberet inferre. Haec incommoda vitabuntur, si modo legamus: NE propositionis incerto, certior responsionis nostrae intentio fundaretur. Istae voculae crebro sunt a librariis confusae. Lactantius Div. Inst. lib. II, cap. 1: UT id, cui dominari debet, imitetur. In aliis cod. est: NE id . . . . . dominetur, etc. [DAVIS.]
 
 
-[0281C] {#pl.3.0281c}
+[281C] {#pl.3.281c}
 In Natale meo. Scribo, Natali meo. [MEURS.]--Scribe Natale. Sic, a Juvenalis et Martialis ablativus est Juvenale, Martiale. Vid. Vossius. lib. II de Analogia, cap. 11, pag. 295. De quodam Romano Consule C. Bellico Natale vid. Gorius in Annot. ad Inscriptiones Florentinas P. I, pag. 259. Nostrum Caecilium Natalem invenisse sibi videbatur Valesius in Eusebii Hist. Eccl. lib. V, cap. 28. Sed jure id reliquit in medio.[HEUM.]
 Nolo, non credo. Posterius ut glossema, delet Heum, quia nolo idem esset, quod non credo, non statuo. Sed sunt tamen diversa. Versutiam nolo, quatenus omuia bona de aliquo spero; et, si vel maxime aliquis contrarium testetur, tamen non credo. [LINDNER.]
 Simplicitate. De hac simplicitatis notione videndus est Jo. Clericus ad Pedonis Albinovani Eleg. II, 22. Ac ita sane ediderunt Sigism. Gelenius, Laur. Barrensis, alii (pro eo, quod est in ms. subtilitate, simplicitate ); minimeque arrident ea quae in hunc locum conatus est Nic. Rigaltius (scribens subtilitate simplici ). Oscitans Librarius inanem vocem scripsit, delendam autem non existimavit, ne codicem litturis dehonestaret; atque haec multis mendis origo, quae etiamnum haerent, ut ostendi ad Caesaris lib. II. B. G., cap. 19. Nunc exemplum insigne ex Theoph. Antiochen, subjiciam. Is igitur lib. II ad Antolyc., pag. 104 B. sic loquitur:Καὶ ἔσονται οἱ δύο εἰς σαρκὰ μίαν ὁ δὴ καὶ αὐτὸ δείκνυται τελειούμενον ἐν ἡμῖν αὐτοῖς. Τίς γὰρ οὐχὶ ὁ νομίμως γαμῶν οὐ καταφρονεῖ μητρὸς καὶ πατρὸς καὶ συγγενείας πάσης καὶ πάντων. Quae verba eo quidem in loco sensum turbant et paulo post repetuntur, ac proinde omnino sunt delenda. Lege igitur, ἅμα δ ἐποίεσεν ὁ Θεὸς τὴν γυναῖκα αὐτοῦ καὶ ἵνα πλείων ἦ ἡ εὔνοια πρὸς αὐτούς, etc. Ejusdem vocis repetitio fecit, ut nonnulla omitterentur, quod cum animadverteret descriptor, ea sane inseruit, reliqua tamen non expunxit, ne libri pulchritudinem macularet. [DAVIS.]--Notandus etiam Jac. Gronovius, pro subtilitate rescribens sinceritate. [HEUM.]
 
 
-[0282A] {#pl.3.0282a}
+[282A] {#pl.3.282a}
 Diffinditur. Ita recte rescriptum pro diffunditur. Ob oculos Felici nostro haud dubie fuit illud Virgilii Aen. V, 540.: Partes ubi se via findit in ambas. Nec displiplicet Heraldo diffinditur. Caecum vero ducem sequuntur Rigaltius ac Davisius, itemque Jac. Gronovius, cum diffunditur defendunt auctoritate veteris illius librarii. In eodem ms. Codice post diffunditur adjecta sunt tria haec verba: quia viam nescit. Rectissime vero ejecerunt hoc glossema Critici, nec audiendus Wopkenius, reponere gestiens, quia veram nescit. [HEUM.] --Quia in apodosi dicit spargitur, etiam in protasi convenientius est diffunditur. Pomponius Mela III, 3: Mare vagum atque diffusum facie amnium spargitur. [GRONOV.] --Cicero de Invent I, 52: Enumeratio est, per quam res disperse et diffuse dictae, unum in locum coguntur. Plinius XII, 5: Vastis ramis diffunditur ficus in India [LINDNER.]--Etsi quia viam nescirem glossema redoleat, ac fluxisse videatur ex eo quod praecesserat, qui rectam viam nescit, in nostro tamen auctore ferri talis pleonasmus potest, quo causa cur haereat indicatur. [EDD.]
 
 
-[0282B] {#pl.3.0282b}
+[282B] {#pl.3.282b}
 Aestuet, fluctuetur. In ms. teste Herald. et Rigalt. est, jactetur aestu, et fluctuetur. Recte ita Meursius rescripsit: Jactetur, aestuet, fluctuetur. Aestuare dubitatione dixit Cicero lib. IV in Verrem, c. 30. [HEUM.]--Ad describendum Caecilium incerto animi haerentem, idque aperientem in indignatione infausta, utitur gradu satis placenti ut primo dicat jacterit, quod satis notum, sed et diversitatem admittit magnam, et sic non satis exprimens id quod volebat: unde addit secundum aestuare quod ordinarium est in Oceano, sed gravius priore. Tertium igitur accedit fluctuari, quod et ipsum, quum sit satis notum, tum certe complectitur gravissimas procellarum agitationes, nequaquam perpetuas.[GRONOV.]
 
 
-[0282C] {#pl.3.0282c}
+[282C] {#pl.3.282c}
 Quamvis diversa sint quae dicta sunt. Turbata est libri veteris scriptura. Quamvis diversa quae dicta sunt, una veritate confirmata probataque sint. [RIGALT.]--Ex hac turbata libri veteris scriptura, mihi videtur veram lectionem collegisse. Nimirum ita reponendum censeo: Convincam et redarguam, quamvis diversa, quae dicta sunt, una veritate confirmata probataque. Sic nec dubitandum ei de caetero est, nec vagandum. Hac emendatione recepta, bene cohaerent sententiae: sed, si vulgatam lectionem retineamus, mera fit arena sine calce. [DAVIS.]--Deleo cum Davisio sint, quod nec in ms. est, nec in Ed. Romana. [HEUM.]--Sed est tamen in post probataque, quamquam non suo loco, ut optime vidit Rigaltius, unde a criticis jure insertum est post diversa. [LINDNER.]
 
 
-[0282D] {#pl.3.0282d}
+[282D] {#pl.3.282d}
 Una veritate confirmata probataque. Supple tamen. Una tamen veritate, etc. Idque jubet antecedens particula quamvis. Ovidius, Trist. I, 1, 25: Neu cave defendas, quamvis mordebere dictis. Hoc est: Tamen cave ne defendas. Horatius lib III, Od. 10, 13: O quamvis neque te munera, nec preces Nec tinctus viola pallor amantium . . . . . . . . . . . . . . . . Curvat; supplicibus tuis Parcas, Hoc est tamen parcas. Lucretius, IV, 157: Et quamvis subito . . . quamque Rem contra speculum ponas, apparet (tamen) imago.
 
 
-[0283B] {#pl.3.0283b}
+[283B] {#pl.3.283b.2}
 Quod cum non animadverterent, vel Davisius, vel Heumannus, male cohaerere vulgatam lectionem sententiae questi sunt, ideoque rescripserunt, ille: Sic nec dubitandum, etc. hic, Ne dubitandum sit. [LINDNER.]
 Sciat omnes. Sic recte ediderat Gelenius, atque ita scriptum in ms. Reg. At edit. Rom. sciet. [HERALD.]
 
 
-[0283C] {#pl.3.0283c}
+[283C] {#pl.3.283c}
 Sine delectu. Ita ms. Reg. et ed. Romana non dilectu. [LINDNER.]
 Habiles procreatos. Nihil opus, ut legamus cum Meursio, habiles procreatos esse, quoniam infinitivus esse sic saepe subaudiri solet. Ita Noster supra cap. V: Omnia in rebus humanis dubia, incerta, suspensa, magisque verisimilia, quam vera, scilicet esse. VIII, Nullos deos (esse) asseverando. IX, Eorum caerimonias (esse) fabulatur. X, Vera (esse) declarat. XI. Quamquam etsi justos (esse) darem. XVII, Non divina ratione perfectum (esse) volunt. §. 13, Formae nostrae pulchritudo Deum fatetur (esse) artificem. XVIII, Qui Jovem principem volunt (esse). XIX, Democritus intelligentiam deum (esse) loquitur. Ibid., Rationem Deum (esse) disseruit. Ibid., Interpretando Junonem (esse) aera. Ibid., Deum (esse) novimus, et sexcenta alia plura. [LINDNER.]
 Sed natura insitos esse sapientiam. Puto legendum esse: insitam habere. Cicero, de Fin. IV. 2: Habere etiam insitam quamdam, vel potius innatam cupiditatem. Idem pro Font. 231: Inimicitias insitas habere. Vel quae Cl. Gruneri est sententia insitam esse Schefferus putabat ante verbum sapientiam excidisse verba aliquot, ex conjecturis non facile supplenda. Vopkenius indutos rescribi vult pro insitos. Heumanno haec videtur vera esse emendatio: Nec a fortuna dari sed natura insitam esse, sapientiam. Alii indeptos esse volunt; alii inditam esse. In hac opinionum farragine eligas licet emendationem, quae bonum sensum fundat, nec tamen a ductu litterarum multum abeat, vel linguae regulis adversetur. [LINDNER.]
 
 
-[0283D] {#pl.3.0283d}
+[283D] {#pl.3.283d}
 Suspicere. Sic est in ms. Romana edit. habet suspicere. Cf. cap. XIV. [LINDNER.]
 Nostrates. Rescribo contra, inquit Heum., in quo tamen me non habet sibi assentientem. Nostratium enim vocabulum partes notat, quarum quisque studiosus est, et sectas. Hoc loco complectitur et Judaeos et Christianos veteres, qui commenti sunt sapientiam, quia inde Gentium et philosophi et poetae sua hauserunt, quod probat Kortholt ad Justini Apol. I, pag. 92; et ad Athenag. Apol. sect. 21, p. 94, n. l.[LINDNER.]
 
 
-[0284B] {#pl.3.0284b}
+[284B] {#pl.3.284b}
 Facultatibus. H. e. pro facultatibus. Plautus Pers. IV, 4, 13: Datur haec sexaginta minis. Id. Asin. I, 3, 20: Pro pecunia si data. [LINDNER.]
 Si quicumque. Rom. edit. quaecumque. Male. [HERALD.]
 Quaerat, sentiat, proferat. Rescribit Davisius censeat. Male vero. Nam sentire et proferre hic inter se opponuntur. Nec omnia, quae sentimus, dicere libet aut licet proferre. Rara temporum felicitas, inquit Tacitus. Hist. I, cap. 1, Ubi, quae sentias, dicere liceat. [HEUM.]--Ducit me hic locus ad emendationem, si forte minus necessariam, non coactam tamen illam. Locum sic lego: Si quicumque divinis quaerat, quae sentiat, proferat. Potuit quae excidisse ob antecedens quaerat, quod a quae incipit. Nec aliter Ablancourtius: S' enquérir des choses divines, et en vouloir dire ce qui leur en semble. Hoc enim in primis in Christianis taxaverat Caecilius, quod certum aliquid de summa rerum et majestate decernerent, cap. V. adeoque, quae sentirent, proferrent, cum philosophi, qui se toti ei studio dedissent, non nisi dubitanter pronuntiarent, et, deliberare se velle dicerent. Nisi forte malis per syllepsin ita supplere: Si quicumque de divinis quaerat (divina) sentiat (divina) proferat. [LINDNER.]
 
 
-[0284C] {#pl.3.0284c}
+[284C] {#pl.3.284c}
 Hoc illustrior est. Nuspiam id jure dici potest. Attamen sic nuper Ouzeliana, secuta Rigaltianam. At Romana Sabaei, Woweriana, Elemenhorstiana, utraque Heraldi, Hoc illustrior ratio est. [GRONOV.]
 
 
-[0284D] {#pl.3.0284d}
+[284D] {#pl.3.284d}
 CAP. XVII.-- Connisus est. Sic Heraldus ex ms. Reg. [CELLAR.] connixus est. [LINDNER.]
 Quod illa prona. Imitatur notissimos versus Ovidii Metam I, 84: Pronaque cum spectent animalia caetera terram, Os homini sublime dedit: coelumque tueri Jussit, et erectos ad sidera tollere vultus.
 Nata sint. Legendum esse nata sunt, ego quidem non dubito [HEUM.]--Pro recepta stat, quod explicari potest, nihil nata esse videri possint. Non enim sequitur, quia animalia in terram vergunt, ergo nihil nata sunt prospicere, nisi pabulum, sed hoc tantummodo exinde, non sine veritatis specie, colligitur. [LINDNER.] Caeterum notandus est Minucius, qui sic scribit, ac si non dixisset tantum feris belluis, sed apposuisset etiam pecoribus vel animalibus ut cap. XIX, Pecudumque genus, et quidquid aliud animalium, hinc universum hoc, in neutro plurali edens; aut solummodo quod sic in lingua promptus et ab juventa assuefactus exstaret locus, vel Sallustii vel Ovidii, ut consuetudo ista auferret alios sensus. Nam assidua fuisse in posteriorum linguis illa ipsa verba, probat consensus quoque istorum duorum, quos profert Barthius, lib. XIX Advers., cap. 7. Cui generis mutationi simile praebet Livius XXVI, 27, fin. et Paraeus in Lexici Critici mantissa, pag. 61 et 62, collegit alia exempla. [GRONOV.]
 
 
-[0285C] {#pl.3.0285c}
+[285C] {#pl.3.285c}
 Sermo et ratio. Forte, datus, et sermo et ratio, etc. Asyndetis tamen delectatur quoque Minucius. [WOPK.]--Orationis nervos incidit Heum. dum verba: Sermo et ratio, per quae Deum agnoscimus, sentimus, imitamur, tamquam e margine in textum irrepsissent, delet. Tria enim sunt, quibus a feris belluis distinguimur, status erectus, quo Deum agnoscimus, oculos in coelum tollentes; sermo, quo Deum sentimus, omnis enim de divinitate notio et sensus, ope sermonis ab infantia nobis instillatur; ratio, in quo similitudo nostra cum Deo consistit, quemque eo ipso imitamur, siquidem est Ens ratione non modo utens, sed rationis ipsius auctor. [LINDNER.]
 Per quae. Bene, consueta Syllepsi. Cicero, lib. VII Ep. 20, 4, Domum, agros, eaque amaeno loco [LINDNER.]
 Quae sunt infra circuque. Alii legunt supra circaque, sed contra fidem ms. [LINDNER.]
 
 
-[0285D] {#pl.3.0285d}
+[285D] {#pl.3.285d}
 Quo. Haud dubie rescribo a quo, [HEUM.]--Nisi praepositio pari jure omissa, quo apud Horat. edite (a) regibus, et omnes alios. [LINDNER.]
 Vel quod. Ita ms. Romana editio vel quae, subaudi sidera. [HEUM.]
 Inducant. Nonnullis placet tempus indicant; sed nulla necessitate ducti, lectionem a ms. retentam deseruerunt. Vide Virgilium Georg. I, 24. [DAVIS.]--Ovidius Fastor. lib. V, 163: Aut simul inducunt obscura crepuscula noctem.[LINDNER.]
@@ -1237,125 +1236,125 @@ Ac frugum. Ita est in ms. Codice, non item in editione Romana. Haec enim habet h
 Hiberna olivitas. Scopum non tetigit hic Rigaltius. At recte vidit J. Fr. Gronovius Observ. eccl., cap 7, olivitatem hibernam pro ipsa hieme a Minucio accipi, quemadmodum messis apud Poetas pro aestate ponitur. Olivae enim decembri mense maturescunt, ut testatur Columella lib. XII, 50. [DAVIS.]
 
 
-[0286C] {#pl.3.0286c}
+[286C] {#pl.3.286c}
 Inserere. Lego interserere [HEUM]--Plinius, lib. III, Ep. 19: Praedia agris meis vicina, atque etiam inserta, venalia sunt. Quaedam exemplaria legunt inter serta, sed frustra. [LINDNER.]
 Occulti et innoxii transitus. Ita loquitur, quoniam existimabant Philosophi, omnia corpora ex Empedocleis elementis constare, sanitatique fruendae necessum esse ut στοιχεῖα debitis copiis adsint, apteque inter se commisceantur, quod in subita nimiaque coeli mutatione fieri nequit. Vide Apuleium Phil. Platon. lib. I, p. 5, et Max. Tyrium Dissert. XXIII, 234.[DAVIS.] --Si verba haec essent Caecilii, locum habere observatio posset. Jam vero cum Octavius Christianus loquatur, vix est verisimile, cogitasse eum de elementis Empedocleis, cum ratio hujus rei peti commodius ex impedita transpiratione possit. [LINDNER.]
 Quam. Deleri quam oportere, docebit quemvis inspectio eorum, quae antecedunt, quaeque subsequuntur. [HEUM.]
 
 
-[0286D] {#pl.3.0286d}
+[286D] {#pl.3.286d}
 Apte disposita. Hoc est, quam apte deposita sint. [LINDNER.]
 Recta montium. I. e. errecta. Lactant, lib. II cap. 1, 14, Nobis autem status rectus-- adeo datus est. Ibid. § 16, Nisi forte id ipsum, quod recte sumus, sine causa homini attributum putant. Adeoque non erat, cur Meursius rescriberet arrecta; Perizonius erecta; Wopkenius ardua. [LINDN.]
 Et fundatus ungulis, et spicatas. Minime dubito quia locus hic librariorum negligentia in mendo cubet. Minucius enim non vult easdem animantes et fundatas ungulis, et spicatas aculeis fuisse; sed has ungulis, illas vero aculeis in sui tutelam gaudere. Quare procul dubio legendum, AUT fundatas ungulis, AUT spicatas aculeis: quod sequentia verba prorsus confirmant. [DAVIS.]-- Spicatas. Glossae: SPICO acuo, abrado. Vide Servium ad illa Virgilii I Georgicon.:--Ferroque faces inspicat acuto. [WOWER.]--Dalecampius rescribit: munitas ungulis. Recte vero fundatas scribitur. Nam et Lucretius V, 929, dixit: Genus humanum solidis ossibus intus fundatum esse. Pro fundatus ungulis. Lact. de Opific. Dei, cap. 2, dicit suffultus ungulis. [HEUM.]
 
 
-[0287B] {#pl.3.0287b}
+[287B] {#pl.3.287b}
 Compositi. Heum. legit dispositi. Sed non agitur de diversitate locorum et ordine, quo disponuntur, sed de uno loco, quo componuntur. Disponuntur milites ubi plures sunt aditus, ab utroque latere dextra levaque; sed componuntur in arce. Possent esse sensus dispositi per totum corpus; sed maluit Deus in eos in capite componere. [LINDN.]
 CAP XVIII.-- Et inter se invenimur. Inter se, pro inter nos, more Graecorum, qui sic passim ἐν ἑαυτοῖς dicunt. Sic supra, cap. 11, coelo et astris . . . . interitum denuntiare; sibimortuis, extinctis, qui sicut nascimur et interimus, aeternitatem repromittere. Rarius hoc apud Latinos. [WOPKEN.]-- Evocationem Latini dicunt, cum persona verbi a nomine vel pronomine discrepat. Virgilius VI, 347 Quisque suos patimur manes.
 
 
-[0287C] {#pl.3.0287c}
+[287C] {#pl.3.287c}
 Nonne a Deo data est. Hisce et ut ubera, etc. praecedentia non satis recte adaptari posse putabat Davisius, nisi legatur in neutro plurali a Deo data sunt. Sed recte per ellipseos genus usitatissimum haec ita accipias, ut si plenius audiremus . . . . data est? et illud datum itidem ut ubera, etc. Sic, ut jam in Lection. Tull. monuimus. Tacitus Annal. I, 15: Sed decreta pecunia ex aerario, utque per circum triumphali veste uteretur. Ubi consulendus J. F. Gronovius. Cicero, Famil. I, ep. 3: Commendo tibi ejus omnia negotia . . . . imprimisque, ut . . . . eum ita tractes, etc. sc. rogo. Sallustius, Jug. cap. 29: Ac pauca . . . . . locutus de invidia facti, atque in deditionem uti acciperetur . . . . . in deditionem accipitur. Ubi hortatus, aut tale quid subaudiendum. Aurel. Victor de Vir. Illustr., cap. 1, quibus regnum annuis vicibus habendum reliquit, et ut alternis imperarent, scil. voluit. Novatianus de Cibis Jud. cap. 2: Alitum quoque discrimen induxit, quidque aut reprobum judicaretur aut mundum, scil. distinxit, significavit. [WOPK.]
 
 
-[0287D] {#pl.3.0287d}
+[287D] {#pl.3.287d}
 Consulit. Quia etiam in loco Ciceronis de Divin. lib. I, pag 375, unde noster est expressus exstat praesens, non est, cur cum Cl. Heumano legas, consuluit. [LINDNER.]
 Deficitur. Defici hic non notat languescere, ut intellexit Appelius, qui in versione Germanica ita vertit: Brittannien, so durch die Sonnen Hitze ganz enlkrftet und abgemattet wird, quod contrarium plane est ab eo, quod Minucius voluit intelligi; sed notat destitui, carere. Melius utique si Ablancourtium, antesignanum, esset secutus, qui vertit: Il échauffe par les vapeurs tièdes de la mer l' Angleterre, qui ne le pouvait être par le soleil. [LINDN.]
 Aegypti siccitatem, etc. Haec verba ms. ita exhibet: . . . . Temperat Nilus amnis: colit Euphrates Mesopotamiam, pro imbribus pensat: Indus flumen et serere, etc. Cicero II, de Nat. Deor.: Aegyptum Nilus irrigat. Mesopotamiam fertilem efficit Euphrates. Indus vero non aqua sola agros laetificat, et imitigat sed etiam conserit, magnam enim vim seminum dicitur secum deportare. Haec expressit Minucius; ideo facile mihi persuaderi patior, verba Minucii glossematis inquinata. Nam illa, pro imbribus pensat, interpretantur verbum colit. Ego vero malim cum Heum. interpretationem esse verborum siccitatem temperat. L. Deinde non Indus flumen, sed Indum flumen, ut Horat. flumen Rhenum, Metaurum, Caesar flumen Rhodanum. [WOWER.]--At mutata distinctione, ni fallor, recte legetur: Aegypti siccitatem temperat Nilus amnis, colit Euphrates Mesopotamiam: pro imbribus pensat Indus flumen et serere Orientem dicitur et rigare. [DAVIS.]-- Aegyptum temperat Nilus amnis: Euphrates Mesopotamiam pro imbribus pensat Indus: flumen et serere Orientem dicitur et rigare. Verbo colere adjecit mentionem imbrium, ut patet ratio colendi, quam Euphrates adhibet, quum alioquin colere aequivocum sit τῶ arare. Quod si liceret transponere voculam, libenter vellem pensat et Indus: flumen serere or. d. et rig. Pro imbribus, mavult Plinius explicare vicem imbrium. [GRONOV.]
 
 
-[0288C] {#pl.3.0288c}
+[288C] {#pl.3.288c}
 Quod si ingressus. De hoc argumento videatur Cicero de Nat. Deor., lib. II, 5, 6, 37.
 Coelum terramque. Glossema, adscriptum a quopiam margini, qui explicare voluerat hanc mundi domum. Quod si observasset non utique scripsisse putaret Minucium: Perspiciens providentiam ordinem, legem vides. [LIND.]
 Ni forte. Crediderit facile quispiam, nisi forte scriptum a Minucio, cum alterum illud non sit usitatum. [HEUM.]
 
 
-[0288D] {#pl.3.0288d}
+[288D] {#pl.3.288d}
 Quibus exempla utique de coelo. Subaudi sunt. Heumannus delet quibus, et ita intelligit, Imperia terrena esse exempla de coelo, hoc est, formata ad similitudinem coelestis imperii. Sed obstat usus Latinae linguae. Exemplum enim non dicitur id, quod ad similitudinem alius cujusdam rei formatum est, sed exemplum est rei, de quacumque nobis sermo sit, formula, quae semper et ubique sibi constet, et cujus apographa dari plura possint. Hinc exempla in plurali dicere maluit, quia plura imperia terrena ad exemplum imperii coelestis formata sunt. Singularem exemplar rescribentem probe refellit. [LIND.]
 Aut sine cruore desiit. Aptiore longe oppositione legas desiit, quam discessit (quod habet Rom. Ed. et Heraldus): atque ita emendandum esse, fidem facit, quod etiam de Idol. Van. cap. 5, in his Minucii verbis exprimendis verbo desiit usus est. [WOPK.]
 Omitto Persas. Jubet respicere lib. I, cap. 10, ubi tantummodo dicitur: Persas inter se pactos esse, ut, die statuta, omnes equos ante regiam primo mane producerent, et, cujus equus inter solis ortum primus hinnitum edidisset, is rex esset. Quasi vero hic locus faciat ad Minucium intelligendum, ac non potius monstrari debebat lib. X, cap. 1, ubi refert, ex Trogo, Justinus, Quod Artaxerxes vivus, Darium filium, per indulgentiam, regem fecit, nihil sibi ablatum existimans, quod in filium contulisset, sinceriusque gaudium ex procreatione capturus si insignia majestatis, vivus, in filio conspexisset. Sed Darius interficiendi patris consilium cepit. En! societatem regni, quae non sine cruore desiit, quam tamen nihil attinet referre, quia non ratio, sed equorum hinnitus in electione judicavit. [LINDNER.]
 
 
-[0289B] {#pl.3.0289b}
+[289B] {#pl.3.289b}
 Et Thebanorum par, mortuam fabulam transeo. Ita distinximus hunc locum, ms. Regio auctore, et sententia flagitante. Haud dubie scripserat Minucius, Thebanorum par, neque aliter legebat Cyprianus, cum dixit Thebanorum fratrum germanitatem. Statius, par infondum et geminis sceptrum exitiale tyrannis, et consanguineum scelus, et unius ingens bellum uteri. Sed cur mortuam fabulam dicit Minucius, paulo ante sua tempora tota Statii Thebaide decantatam? Fortean scripserat mutuam fabulam. Etenim pacti erant fratres (Eteocles et Polynices) ut mutuis annis regnarent, et mutua pernicies utrisque; unde et mutua fabula. Sed exspectanda auctoritas alterius exemplaris.[RIGALT.] --Ego quidem sic debui edere cum Rigaltio, utpote quod proxime accedit ad lectionem codicis antiqui; quod miror eumdem virum doctissimum, non satis intelligentem, mox deserere. Noster ad exemplum citat modo, sed nequaquam ut ejus fidem praestet. Hinc et fabulam vocat, et mortuam, hoc est jam exoletam, sine efficacia et vi, ut demonstrando valide vero nequeat opitulari. Prorsus ut Plato in Phaed. ἐνδυμίωνα λῆρον. Nec aliter in Culice Virgilius: Hic et fama vetus numquam moritura per aevum Curtius, e mediis quem quondam sedibus urbis Devotum bellis consumpsit gurges inundans. Ubi Scaliger, pag. 35. [GRONOV.]--Lego et dispungo totum locum: Thebanorum par mortuum, fabulam transeo ob pastorum et casae regnum, memoria notissima est, [MEURS.]-- Thebanorum praemortuam fabulam, [ELMENH.] -- Thebanorum germanorum fabulam, anonymus criticus in Obs. misc. crit. novis, t. I, pag. 138, par fratrum fabulosum. Scilicet, non credit Minucius veram esse illam narrationem. Quare ei statim opponit historiam de Romulo et Remo. Eodem modo Horatius, lib. I, Oda 22, Hydaspen appellavit fabulosum. [HEUM] --Paucis haec commentatio absolvenda est, immo uno tantum verbo quod in cod. reg. disertissime legitur: permortuam, id est omnino inanem et evanidam fabulam. [EDD.]
 
 
-[0289D] {#pl.3.0289d}
+[289D] {#pl.3.289d}
 Historia. In editione Romana est memoria, item in ms. reg. quod exhibet Heraldus.-- Ob pastorum et casae regnum, de geminis historia notissima est. Hieronymus, tract. IX, part. III, Epist. 39, ad Rusticum monachum de Contemptu saeculi: Roma ut condita est, duos fratres simul reges habere non potuit. Vide et Lucanum lib. I, 92 sqq. [ELMENHORSTIUS.]
 Generi et soceri bella. Pompeii et Caesaris, unde vulgatum illud: Socer generque perdidistis omnia. [RIGALT.]
 
 
-[0290A] {#pl.3.0290a}
+[290A] {#pl.3.290a}
 Duos fortuna non cepit. Mirari subit unde factum, ut Jo. Meursius reposuerit sors una non cepit; aperte enim Minucius Lucanum respexit lib. I, 109 sqq: Populique potentis Non cepit fortuna duos. [DAVIS.] --Verisimilius tamen ut respexerit ad hunc locum Flori IV, 2, 14: Sic de principatu laborabant tamquam duos tanti imperii fortuna non ceperit. Ubi Florus, ut alibi, imitatur Lucanum, cum Florum exprimat Minucius, quod et infra, cap. 37, videbimus.[WOPK.] --Heumannus Minucium scripsisse putat fortuna duos. Sed sunt ejusmodi transpositiones frequentes apud Nostrum: cap. 31: Propter hanc fabulam Galli eam; c. 7, Jam eos deprehendes initiasse; c. 9, Turpissimae pecudis caput asini pro asini caput; c. 12, Misericordia digni, sed nostrorum deorum, pro deorum sed nostrorum. [LINDNER.]
 
 
-[0290B] {#pl.3.0290b}
+[290B] {#pl.3.290b}
 In gregibus. Heum. delet in, quia praecedit rex unus apibus. Nihil opus: eodem modo Cyprianus de Idol. Vanit. c. V: Rex unus est apibus, et dux unus in gregibus. Varro de R. R. I, 2: Quod ludis circensibus novissimi curriculi finem facit quadrigis; quod in cereali pompa solet esse primum. [LINDNER.]
 
 
-[0290C] {#pl.3.0290c}
+[290C] {#pl.3.290c}
 Tu in coelo summam potestatem, totam potestatem? Non ita scripsit Minucius; hoc enim modo potestatem repetere balbutientis est infantiae. Mihi proinde videtur potestatem priore loco positam, a mala manu fluxisse. Quapropter, ista voce deleta, lego: Tu in coelo summam dividi credas, et scindi veri illius ac divini imperii totam potestatem? Summa nominatur id quod in eo genere rerum de quibus sermo habetur, primum sit atque praecipuum. Velleius Paterculus lib. II, cap. 76: Natus obscurissimis initiis parum habebat. Summam accepisse. Ovidius Fast. lib. V, 71: Romulus hoc vidit, selectaque pectora Patres Dixit: ad hos urbis Summa relata novae. Gronovius rescribit majestatem vel auctoritatem; Heumannus, unitatem. Neutrum necessarium. Cf. cap. VIII, IX, et quae disputat de grata vocum iteratione Bergerus de Natur. Pulchr. Orat. pag. 239. [LINDNER.]
 
 
-[0290D] {#pl.3.0290d}
+[290D] {#pl.3.290d}
 Verbo jubet consummat. Nisi leges grammaticas perruperit Minucius, legendum: Qui universa quaecumque sunt, verbo jubeat, ratione dispenset, virtute consummet; ut antea, qui nativitatem omnibus praestet, . . . qui ante mundum fuerit. [DAVIS.]
 Potest; . . . tactu purior est. Primam vocem a Jac. Ouzelio et Chr. Cellario praetermissam, ex antiquitus editis revocavi; reliquas a ms. exsulantes ex Cypriano restituere Joan. Meursius et Fulv. Ursinus: ac recte quidem; Carthaginensis enim episcopus de Idol. Van. cap. 5, § 5. Nostrum describit, ut noster sua ex Tertulliani Apolog. cap. 17, adumbravit.[DAVIS.] -- Tactu purior est. Loco horum verborum in ms. Reg. est potest. Haec tamen verba ejus loco jure inseri probat, 1o quia causa deesset cur comprehendi Deus non posset; 2o Cyprianus, epitomator Minucii, haec verba habet cap. 5; 3o testatur Theodorus Canterus ex antiquo manu exarato codice se illas voces proferre in libro I, Variar. lection. cap. 7, quae editae fuerunt MDLXXIV; 4o potest hoc loco est insuavius, inde fortasse ortum quod librarius, omisso tactu, scripserat purior est. Quod cum, relegens locum non intelligeret, inde mutavit in potest, quod ante adfuerat post verbum videri. [LINDNER.]
 
 
-[0291B] {#pl.3.0291b}
+[291B] {#pl.3.291b}
 Qui non vult minuere. Permirum, inquit Heum., hoc non tam diu tenuisse hunc locum. Tunc scilicet verba hunc habent sensum: Deum ignorari ab eo qui velit Deum minuere; cujus siquidem majestatem si compertam haberet, numquam de Deo minuendo cogitaret. Jam vero ex lectione recepta sensus est: Qui non vult minuere magnitudinem Dei, nimisque humiliter abjecteque de ea sentire, non novit, id est, is profitetur se non nosse hanc magnitudinem. Uter sensus sit praeferendus, facile patet. [LINDNER.]--Immo obvius est et praeclarus vulgaris lectionis sensus, nempe Deum minui ab eo qui se eum comprehendere et nosse praesumit; quod non audet, qui, non vult ad exiguam mentis suae comprehensionem Deum deprimere. Nosse Deum est minuere; non novit, qui non minuit. [EDD.]
 
 
-[0291C] {#pl.3.0291c}
+[291C] {#pl.3.291c}
 Deo quaeras. Meursio aliisque non assentior, qui ex Cypriani de Idol. Van. cap. 5, reponunt nomen Dei; nam ms. Veron. etiam Cypriano dativum casum vindicat, et σύνταξιν defendit Justinus martyr, Apol. I, cap. 80: Ὄνομα γὰρ τῶ ἀῤῥήτω Θεῶ οὐδεὶς ἔχει εἰπεῖν, ac in eamdem mentem passim Christiani vett. Idem Apol. II, cap 6, pag. 12: Ὄνομα δὲ τῶ πάντων πατρὶ θετὸν, ἀγεννητω ὄντι, οὐκ ἔστιν· ὧ γὰρ ἂν καὶ ὀνόματι προσαγορεύνται, πρεσβύτερον ἔχει τὸν θέμενον τὸ ὄνομα. Ubi omnino legendum ὅ γὰρ ἂν ὀνόματι, ut attendenti fiet manifestum. Vide etiam Cohort. ad Graecos, cap. 20; Lactant. I, 6, de Ira Dei, cap. 2: unde patet Platonicos Christianis praeivisse. Max. Tyrius. Dissert. I, pag. 12: Τούτου (Θεοῦ) ὄνομα μὲν οὐ λέγει (Πλάτων) οὐ γὰρ οἷδεν, idemque paulo post numen dicit ἄῥῤητον φωνῆ, et Dissert XXXVII, ἀνώνυμον νομοθέτην. [DAVIS.]--Genitivus Dei, regitur a substant. nomen; sed dativum Deo, a verbo quaeras, sensu eodem. [LINDNER.]
 
 
-[0291D] {#pl.3.0291d}
+[291D] {#pl.3.291d}
 Quem si patrem Epitheta terrenum et carnalem aptius haud dubie sic transposueris: quem si patrem dixero, carnalem opineris; si regem, terrenum suspiceris. [WOPK.]
 Vulgus dicunt. Constructionem verborum sensuum cum indicativi loco infinitivi exemplis sat multis probat Cortius ad Cicer. lib. III, ep, I, 3. Unde per se corruunt emendationes Heumanni, qui rescribendum jubet: Audio, vulgo dici; Wopkenii, Rude vulgus nihil aliud; vel: Audio tendentes, nihil dicunt: vel: Adeo vulgus, cum tendunt, nihil . . . . . dicunt. [LINDNER.]
 Sed de. Quis latine supra vulgus doctus non videbit, sed ejici oportere? Tali quippe in tractu verborum subaudiunt quidem sed latini scriptores, at non exprimunt. [HEUM.]
 
 
-[0292B] {#pl.3.0292b}
+[292B] {#pl.3.292b}
 CAP. XIX.-- Poetas praedicantes. Heumannus rescribit poetam praedicantem. Sed nequaquam, quod vult vit doctissimus, de solo Homero sermo est, qui κατ ἰξοχὴν poeta appellari solet, sed etiam de Ennio, cujus verba sunt: unum patrem divum atque hominum. Cicero de Nat. Deor. lib. II, cap. 2. Et ut idem Ennius, . . . Patrem, divumque hominumque. Ibidem, cap. 25: Ipse Jupiter a poetis pater divumque hominumque dicitur. [LINDNER.]
 
 
-[0292C] {#pl.3.0292c}
+[292C] {#pl.3.292c}
 Qualem diem duxerit. Ms. Reg. diem direxit; atque hinc existimamus veram lectionem elici posse. Scriptum igitur putamus, qualem parens omnium in diem induxerit. Homerus Odys. XVIII, 136: Οἷον ἐπ ἦμαρ ἄγησι πατὴρ ἀυδρῶντε θεῶντε. [HERALD.] --In exemplari legitur, Qualem parens omnium diem duxerit, nisi quod scriptura paulum exerrante apparet duxerit. Itaque legendum, ut edidimus, qualem parens omnium diem duxerit, οἷον ἐπάγησι ἦμαρ. Talis est mens qualis dies, quo die mens edita est. Hoc sibi vult Homerus et versio Ciceronis, quae refertur ab Augustino, lib. V, de C. D. cap. 8. [RIGALT.] In diem eduxerit mavult [HEUMAN.]--Mallem induxerit cum Davisio. [GALLAND]
 Proximius. Frustra est J. Wowerus, qui reponit proximius veris; proximius enim hic dicitur quod praesentioris est fidei, quemadmodum vidit J. F. Gronovius Observ. lib. I, cap. 24, pag. 191. [DAVIS.]--Est etiam Heumannus qui reponit distinctius. Non enim quaeritur quam distincte omnia creata sint, sed quis omnino creaverit, an pater deorum, an vero, quod proximius accedit ad veritatem christianam, spiritus. [LINDNER.]
 
 
-[0292D] {#pl.3.0292d}
+[292D] {#pl.3.292d}
 Verius. Non assentior Heumanno rescribenti uberius. Sic infra cap. 36, disputaturi alias et verius et plenius. Lactant, IV, 30, postea plenius et verius pugnabimus; ubi τὸ verius defendunt Guelferb. Goth. Witteb. duo Lips. Angl. Reim. et edd. ante Gallaeum omnes. Longe pauciores agnoscunt τὸ uberius. Idem. de Opif. XX, 1: Tunc ego te et planius et verius cohortabor. Hyginus poet Astron. praef.: Quae fuerant ab Arato obscurius dicta, persecuti planius ostendimus effeci ut neque brevius neque verius diceret quispiam. Conferatur omnino Bunemannus ad Lactant., VI, 30,[LINDNER.]
 Principio. Aeneid. VI, 724 sqq.
 Haec enim verba sunt. Sc, ipsissima Virgilii. In ms. Reg. est vera. Sunt enim vera quae affert Virgilius, Deum esse mentem et spiritum. [LINDNER.]-- Haec enim ejus verba sunt. Sic post Fulv. Ursinum edidere recentiores. [DAVIS.]
 
 
-[0293B] {#pl.3.0293b}
+[293B] {#pl.3.293b}
 Deum namque. Prior versus cum hemistichio exstat Georg. IV, 221; posterior autem ex Aeneid. I, 747 est desumptus, nisi quod in Virgilio ob metrum legatur: Unde hominum genus et pecudes. Hic autem poeta Deum ex mente Pythagoreorum depingit. Cicero de N. D., lib. I, cap. 2: Pythagoras censuit animum esse per naturam rerum omnem intentum et commeantem, ex quo nostri animi carperentur; et hinc sua de Pythagorae sententia hausere Minucius et Lactantius Div. Inst. I, 5. [DAVIS.]
 Omnium primus, qui primus omnium. Satis concinna iteratio et conversio; et mirum nisi repetierit ex Ovidio Metam. IV, 171: Primus adulterium Veneris cum Marte putatur Hic vidisse deus. Videt hic deus omnia primus.[GRONOV.]
 
 
-[0293C] {#pl.3.0293c}
+[293C] {#pl.3.293c}
 Eho! altior et sublimior. Qui Minucium antehac edidere, non videntur cepisse Minucii mentem: nec sane perviderant quid vetus exemplar suggereret, editioni Romanae nimium creduli. Etenim secundum eam sic ediderant: Et altior et sublimior aquae et spiritus ratio, quam ut ab homine potuerit inveniri, a Deo tradita. Scriptum est in exemplari: Eo altior et a Deo traditum. Reddita aspiratione ac dispunctione, rediit sensus clausulae, alias male cohaerenti. Postquam apposuit Caecilio sententiam Thaletis prope consentaneam Mosi de Deo et mundo condito, subsistit hac interjectione, Eho! ac subinde, considerata sublimitate sententiae, altiorem esse ait quam ut ab homine potuerit inveniri aut cogitari; et continuo pronuntiat absolute, a Deo traditum, per Mosen scilicet, a quo Thales acceparat. [RIGALT.]--J. F. Gronov. Observ. eccl., cap. 7, p. 80, putat haec verba e margine in textum irrepsisse, aut transposita esse ac hoc ordine legenda: Vides philosophi principalis nobiscum penitus opinionem consonare. Sed altior et sublimior, etc. Virum illum summum per omnia, incaute nimis, sequitur Cellarius: est enim ἐκφώνημα παρενθετικὸν, suumque locum debet obtinere. Homines doctissimos in fraudem induxit absurda ista sententia, qua statueruntπαλιγγενεσίαν christianam sive Baptismum aqua et spiritu denotari, cum respexerit Minucius ad Gen. I, 2, 9; ubi vide J Clerici annotata Aliquid porro vitiosi latere putat Jac. Gronovius, quod altior et sublimior connectantur, quum a se non differant, sed idem plane denotent. Ita tamen Novatianus de Trinit. cap. 2: Qui (Deus) est sublimitate omni sublimior, et altijudine omni altior. Cyprianus ad Donatum, pag 9: Solo altior, et hac omni terrena potestate sublimior. Igitur sarta tecta maneat vulgata lectio. [DAVIS.]
 
 
-[0293D] {#pl.3.0293d}
+[293D] {#pl.3.293d}
 Anaxagorae vero. Buhierius, apud Clericum in Biblioth. anc. et mod. t. XVI, p. 222, verba Minucii depravata esse censet, 1o quia non motus mentis infinitae est Deus, sed mens infinita ipsa, quae motum et descriptionem rebus dat, 2o quia confundit artificem cum operere Octavius: ideoque in hunc modum restituit: Anaxagorae rerum descriptio et modus infinitae mentis opus dicitur. Fieri enim potuit ut vocabulum Deus fuerit explicatio infinitae mentis, margini adscripta, quae postea in textum irrepsit. Locus Ciceronis quem expressit Noster, exstat lib. I, de Nat. Deor. cap. II: Anaxagoras omnium rerum descriptionem et motum (alii modum) mentis infinitae vi ac ratione designari et confici voluit. Pro notus legit modus et intelligit ordinem et ornatum, qui locum dedit varietati quae in hoc universo cernitur. Accedit quod Augustinus, Ep. CXVIII, 24, in Cicerone videtur legisse modum. Qui pro contraria sententia digladiatur. Davisius provocat ad seriem orationis et testimonia Aristotelis, Eusebii et Hermiae, qui omnes in referenda Anaxagorae sententia dispositionem et motum conjungunt. Cum Buhierio facit Heumannus. [LINDNER.]
 
 
-[0294C] {#pl.3.0294c}
+[294C] {#pl.3.294c}
 Capiatur. In ms. depravate, capitatur. Hinc recribere gestit Meursius captatur. En verba Lactantii, I, 5: Pythagoras ita definivit quid esset Deus: Animus qui per universas mundi partes omnemque naturam commeans atque diffusus, ex quo omnia quae nascuntur, animalia vitam capiunt. [HEUM.]
 Vim naturalem, animalem. Dele naturalem, quod nec est in loco Ciceronis quem ob oculos habuit, Minucius. Scilicet librarius id naturalem, quod paulo ante praecessit, errante oculo repetierat, posteaque delere noluit, ne vitium inferret suo codici: de quo librariorum more pulchre supra disseruit Davisius ad cap. 16. Ac hic ipse Dav. in Annot. ad Ciceronis lib. I de N. D. cap. 13, putat eliminandum e Minucii hoc loco esse naturalem. [HEUM.]--Legendum forte, vim naturamve animalem, conjicit Wopk.; quod non exacte, perque omnia verba, exprimere Ciceronem noster voluerit. [LINDNER.]
 
 
-[0294D] {#pl.3.0294d}
+[294D] {#pl.3.294d}
 Deum nosse. Pro nosse legit esse Fulv. Ursinus et Heumannus. Si tamen nosse aliquem Deum eo sensu accipias quo dicimus noscere excusationem, salva est lectio recepta. [LINDNER.]
 Quid Democritus. Doct. Arntzenius ad Plinii Paneg. c. II, 7, distinguit: Quid? Democritus, quamvis, etc. Sed nulla distinctionis mutatione opus est, nisi malis; Quid Democritus, quamvis . . inventor? nonne, etc. Sic supra hoc cap.: Quid Mantuanus Maro? cap. 7: Quid nascendi ratio? Vid. et cap. 21, 26, bis. [WOPK.]
 Primus inventor. In loco Lactant. III, 17, inventio doctrinae atomorum Lucippo adscribitur. De antiquitate illius philosophiae aliquid videre licet in Burneti Archaeologia, l. I, c. 7. Burn. it in eorum sententiam qui putant hanc hypothesin ortum debere Leucippo aut Democrito. Cudworthus demonstravit, ut puto ei majorem antiquitatem attribuendam. Dicit in System. Intell. l. I, c. I, Pythagoram, Empedoclem, Anaxagoram, Parmenidem, Ecphantum, Arcesilaum aut Archelaum, ut Sid. Apollinaris de eo testatur, huic opinioni favere. ut et maximam partem veterum physicorum ante Democritum: Democritum autem et Leucippum fuisse primos atheos atomicos; atomorum autem fautores ante Democritum fuisse incorporealistas et theistas. Miscell. Obs. Crit., vol. IV, t. III, pag. 59 [LINDNER.]
 
 
-[0295C] {#pl.3.0295c}
+[295C] {#pl.3.295c}
 Quae imagines fundat. Simulacra, εἴδωλα, quibus incidentibus visum peragi Democritus existimavit. Vid. Diogenem Laert. lib. IX, § 44; et Cicer. de Divin. lib. II, pag. 4903 et lib. I de Nat. Deor. cap. 12. [DAVIS.]
 Et ipse naturam. Sc. Deum esse loquitur. [LINDNER.]
 Deos aut otiosos fingit, aut nullos. Sic loquitur Minucius, quia qui Providentiam tollit, Dei existentiam negare censendus est; nam, ut eleganter Salvianus de Gubern. Dei lib. IV, pag. 116: Qui nihil aspici a Deo affirmant, prope est ut cui aspectum adimunt, etiam substantiam tollant: et hinc factum, ut nonnullis videretur Epicurum, ne in offensionem Atheniensium caderet, verbis reliquisse deos, resustulisse, teste Cicerone de N. D. lib. I, c. 30: ideoque illumἀθεότητος insimularunt. Aelianus V. H. lib. II, cap. 31, et Theophilus ad Autolyc. lib. III, pag. 121. [DAVIS.]
@@ -1363,263 +1362,263 @@ Aristoteles Ponticus variat, alias mundo, alias menti divinae tribuens principat
 Mentem, modo animum. Heum, legit, mentem modo et animum, sed nihil opus. Debebat esse, modo mentem, modo animum. Sed saepius noster vocabulum, quod ter erat ponendum, semel omittit: cap. 8, tam vetustam, utilem, tam salubrem. Vel, si quid mutandum est, mallem, mentem modo, modo animum. Nec audiendus Davisius, qui ad Cicer. de N. D. I, 14, legendum censebat, C. enim mundum, modo animum. [LINDNER.]
 
 
-[0295D] {#pl.3.0295d}
+[295D] {#pl.3.295d}
 Disseruit, Lege disserit; nam verba praesentis temporis antecedunt et subsequuntur. [DAVIS.]
 Vim divinam. II. c. vim, scilicet divinam, Deum esse, credit. [LINDNER.]
 Disciplina exponendi. Peregrina haec verba latinis auribus censet Heum.: ideoque rescribit, licet dubitanter: Babylonio enim Diogeno, discipulo ejus placet id disserenti, etc., sed habemus disciplinam dicendi, Cicero Orat. pro Archia I, 2, Disciplinam capessendae reipublicae. Id. pro Sextio cap. 6: Intelligendi disciplinam. Idem in Orat. 71: Est mihi disciplina, idem est ac doceo, profiteor. Ut disciplina dicendi est rethorica, ita dicere possum, est mihi disciplina dicendi, h. e. dico vel profiteor rhetoricam; est mihi disciplina capessendae reip. h. e. capesso remp. vel profiteor politicam; est mihi disciplina intelligendi, h. e. intelligo s. intellectum praeceptis acuo, vel logicam profiteor; sic est mihi disciplina exponendi et disserendi, h. e. expono et dissero, vel profiteor doctrinam quae disserit de ratione deorum ad physiologiam traducenda. [LINDNER.]
 
 
-[0296C] {#pl.3.0296c}
+[296C] {#pl.3.296c}
 Caeterarum rerum, ms.: unde Meursius reponit certarum rerum. Nec minus errant Fulv. Ursinus et Chr. Cellarius, quibus placuit hoc genus rerum esse, etc.: nulla enim necessitate coacti vocem commodam omisere. Davis. ex codicis caetera tum, facit caetera tantum. [GRONOV.]
 Aristo Chius. Romana in editione est Aristo Stoicus. Quaedam edit. habent Aristo Chius Stoicus. Sed omitti debuisse verbum postremum, ex vero judicat Lud. Carrio, Emend. lib. II, cap. 18. [HEUM.]--Quod Minucius Aristo Chio, id Cicero tribuit Aristoni, inquit Elmenh., qui incogitantia lapsus est; Aristo enim non est, vel dat. vel abl., sed est nominativus. Conf. Baelii Diction. sub voce ARISTO. [LINDNER.]
 Et rebus ipsis. H. e. quod ad res ipsas attinet, quos ablativos, cum a praepositione de derivaret Meursius, non dubitavit emendare; et rebus ipsis et hominibus, pro nominibus [LINDNER.]-- Et rebus ipsis et nominibus. Vult Minucius Platonem non vero tantum nomine, sed et rectis attributis summum Numen insigniisse, quum Deum factorem parentemque omnium praedicat. Videsis inter alios Clementem, Recognit. lib. VIII, cap. 20. [DAVIS.]
 
 
-[0296D] {#pl.3.0296d}
+[296D] {#pl.3.296d}
 Ipso suo nomine. Oratio coelestis est Christiana. [ED. LUGD.]--Quia Cicero Deum nominari omnino negat posse, et Apuleius l. I de Dogmat. Plat. Deum carere nomine ait. Exinde Buhierius luce clarius apparere credit legendum esse in Nostro: ipse sine nomine. Contra quam emendationem, lectionem receptam defendens Clericus in Biblioth. anc. et mod. t. XVI, pag. 223, ait Minucium nihil asserere quod placitis hujus philosophi principalis adversetur. Qui Deum, ipso suo nomine mundi parentem profitetur, Deum nomen habere negat. Parens enim mundi non est nomen, siquidem Plato in Timaeo ipse Deum πατέρα τοῦδε τοῦ παντὸς vocat, salva propositione illa qua Deo nomen esse negat. [LINDNER.]
 Eadem fere et ista. Sic et habet Romana editio. Fulv. Ursinus non habebat cur ita refingeret: Eadem fere ista, quae et nostra sunt. [HEUM.]
 
 
-[0297B] {#pl.3.0297b}
+[297B] {#pl.3.297b}
 CAP. XX.-- Deum unum . . nominibus. Haec verba glossematis suspecta habet Cel. Heumannus; sed bene cohaerent, si interpreteris, eos scilicet Deum unum, licet multis nominibus, designasse. Eodem modo explicabamus verba hujus capitis: Eadem fere Chrysippus, vim scilicet divinam, etc. Lactant. I, 5: Sive enim natura, sive aether, sive ratio, sive mens, sive fatalis necessitas, sive divina lex, sive quid aliud dixeris, idem est quod a nobis dicitur Deus. Nec obstat appellationum diversitas, quum ipsa significatione ad unum omnia revolvantur. [LINDNER.]
 Antiquitas imperitorum. Interpretes, quod sciam, tantum non omnes, haec ita vertunt, ut vox imperitorum absit, adsit, parum referat. Sic Gallicus: Nous ne devons point nous laisser emporter aux fables de l' antiquité. At vero neutiquam ea vox erat negligenda Distinguit enim Octavius inter antiquitatem imperitorum et peritorum, sive philosophorum, id agens ut doceat, ab iis qui, praejudicata quadam opinione, antiquitatem temere sectentur, philosophos potius quam imperitos esse audiendos, quoniam utrique parti vetustatis ex aequo assistat auctoritas, illi insuper rationis. [LINDNER.]
 
 
-[0297C] {#pl.3.0297c}
+[297C] {#pl.3.297c}
 Delectata vel capta. Gaudere et capi ita conjungit Tullius Fam. VI, ep. 7: Tu, pro tua prudentia, quibus rebus gaudeat quibus capiatur Caesar, tenes. Multum autem Noster in jungendis synonymis, qualia sublimior et altior, figmenta et mendacia, defendere et tueri, errare et falli. capp. 19, 22. 28, 32, et alibi. Saepius porro synonyma ejusmodi copulantur conjunctione vel pro et. Sulp. Severus, Hist. Sacr. II, 15: Satis se Domino ob peccata vel crimina dedisse poenarum, ubi plura cumulamus. Conf. quae supra ad cap. VIII. Jam vero nihil erat cur Davisius ista delectata vel proscriberet, tantumque legeret, fabellis suis capta. Immerito enim causatur quod de fabularum delectatione vel suavitate hic non sit agendi locus. Delectari enim fabalis qualibuscumque, sensu hic percommodo dicimur, si faciles illis aures praebeamus, magnique illas faciamus. Similiter multitudo deorum delectare dicitur apud Lactant. I, 7, atque infra, cap. 22, dulcia figmenta ac mendacia dicuntur, quibus capi se facile patiantur homines. Conf. Cicer. de Divin, I, 55 [WOPK.]
 
 
-[0297D] {#pl.3.0297d}
+[297D] {#pl.3.297d}
 Monstruosa scripsisse saepe librarios pro monstrosa, secutos enuntiationem vulgi, docet Heumanus ad Lactant. I, 20, et IV, 15. Sed jam annotavit Bünemannus, Scheffero, Heinsio, Goesio, Burmanno rectius in prosa monstruosus, quam monstrosus, quod poetis magis familiare. Mira miracula dici posse ex fragmento Varronis, quod citat Nonius, probat Gronovius: Eodem conjecisse mira miracula nescio quae. Ad emendationes quod attinet, Meursius vult monstruosa miracula; Heraldus monstruosa, mira, miracula; Davisius dira miracula; Cellarius et Heum., monstrosa miracula; Grunerus, alia monstruosa, mira miracula. [LINDNER.]-- Mira miracula. Nihil mutandum. Est lusus in verbis, ut supra miserentur miseri, et mori post mortem. [GRUNER.,] l. c., pag. 226.--Sic et Davisius in secunda edit., ubi quoque similibus locutionibus usos esse veteres observat. Apuleius Metam., lib. I, p. 15, et lib. II, pag. 185, gratas gratias dixit. Ausonius Epigr. 20: Potare immixtum sueta merumque merum; etc. Vide superius ad finem cap. 8 annotata. [GALLAND.]
 
 
-[0298B] {#pl.3.0298b}
+[298B] {#pl.3.298b}
 Equos suis hominibus. Frustra est vir eruditus J. Woverus, qui reponendum conjecit equos semihominibus implexos; nam retinenda est vulgata lectio. Arnobius, lib. I, juxta finem: Ipsius mortis extinctor hominem suum permiserit interfici. De hujusce pronominis vi et potestate adeundus est J. F. Gronovius, Observ. lib. I, cap. 11. [DAVIS.]
 
 
-[0298C] {#pl.3.0298c}
+[298C] {#pl.3.298c}
 Licet. Haud dubie rescribendum libet. [HEUM.]
 Illis erat libenter audire. Ita Germ.: Es warihnen lieb zu hoeren, h. e. libenter audiebant. Propertius I, 20, 13: Ne tibi sit duro montes et frigida saxa, Galle, nec expertes semper adire lacus. Ubi ne tibi sit adire est ne adeas, ne velis adire, ubi videatur Passeratius, in notis. Adeoque non erat cur Heum. rescriberet: Illis erat libentibus audire. [LINDNER.]
 De hominibus aves. Pro ex hominibus. Tertulliani est hic stylus: id quod observavi ad Lactantii V, 9. Sanissima igitur est haec scriptura, contra quam sentit anonymus quidam in Obs. crit. Brit. et Bat., vol. I, p. 29. [HEUM.]-- De hominibus aves, et feras homines. Editio Woweri, de hominibus aves, et de feris homines. Paulo quidem melius; aliquid tamen deesse censeo: hoc enim modo hominum in feras metamorphosin non memorat Minucius. Itaque rescribendum puto: De hominibus aves et feras, de feris homines, et de hominibus arbores atque flores? Clemens Recognit. lib. X, cap. 26: Ex hominibus aiunt stellas fieri, et arbores, et animalia, et aves, fontesque ac fluvios. [DAVIS.]
 
 
-[0298D] {#pl.3.0298d}
+[298D] {#pl.3.298d}
 Aves et feras. In ms. est et feras homines. Ecquis vero, vel a me non monitus, non videt τὸ homines turpissimum esse glossema. Binas enim classes constituit Minucius earum rerum in quas homines formatos esse fabulae ferant, alteram animatarum, scilicet avium atque ferarum, inanimatarum alteram, scilicet arborum atque florum. Wowerus aliis aperte, Gronovio dubie assentiente, ediderat, de hominibus aves, et de feris homines. Male Schefferus, de hominibus aves et feras omnes esse de hominibus. Pessime vero, mea quidem sententia. [LINDNER.]
 
 
-[0299B] {#pl.3.0299b}
+[299B] {#pl.3.299b}
 Quia fieri non possunt. Recte sic in ms. codice. Plures ita ediderant pessime: Quae si essent facta, fierent, quae fieri non possunt: ideo nec facta sunt. Illud addo, breviter dictum esse fierent, pro nunc etiam fierent, et quia fieri non possunt pro quia nostro tempore fieri non possunt. Caeterum, quid sentiendum sit de hac Minucti argumentatione, dixi in Paeciles, tom. II, pag. 282. [HEUM.]
 Similiter ac vero erga deosquoque. Gerade so, wie sie auchi in Ansehung der Goetter., etc. In ms. voces sunt transpositae, similiter ac vero. Quod cum sit alienum ab usu linguae. Rigaltius interpunxit Similiter ac vero. Wow et Elmenh. ediderunt: similiter vero erga deos, omissa particula ac; Gronovius, inepte, simili veratro: Schefferus, similiter ac vere; Heumannus, simili errore. Nulla ex his emendationibus videtur verum nobis sistere Minucium. Similiter vero est similiter sane. Cicero ad Quint frat. I, 1: Tibi et fuit hoc semper facillimum, et vero esse debuit. Sequitur ac post similiter apud Ciceronem de Nat. Deor. III, 3: Tu autem qui id quaeris, similiter facis ac si me roges. [LINDNER.]
 
 
-[0299C] {#pl.3.0299c}
+[299C] {#pl.3.299c}
 Improvidi, creduli. Talia asyndeta notavimus supra aliquoties. Heum. legit improvide creduli, ut supra cap. 14: incaute creduli. [LINDNER.]
 Rudi simplicitate crediderunt. Heumannus mavult rudi simplicitati, h. e. veteribus, magna simplicitate et imperitia conspicuis. Sed quinam sunt veteres illi simplices respectu majorum, nisi majores ipsi? et hi non rudi simplicitati crediderunt, quia majoribus ita veteres essent praeponendi, sed ex rudi simplicitate. [LINDNER.]
 Memorias in statuis. Primo ita pro edito instantius rescripsit Lud. Carrio Emend. lib. II, cap. 18. Legi vero etiam in ms. in statuis, docet Heraldus. Pro memorias legit memoriam Heum. [LINDNER.]
 
 
-[0299D] {#pl.3.0299d}
+[299D] {#pl.3.299d}
 Denique et. Sic edidi, secutus Heraldum et Rigaltium; unde opinor ita in ms. exstare, quum caeterae editiones deleant secundam voculam sine causa.[GRONOV.]
 Sexu suo fortiorem. Decipi enim facile possunt, ut ait Ovidius, Heroid. II, 63: Fallere credentem, non est operosa, puellam, Gloria. Item: Sum decepta tuis et amans et femina verbis. Quae se ergo decipi non patiebatur, sexu suo erat fortior. Heum. rescribit sexuve suo. [LINDNER.]
 CAP. XXI.-- Lege Stoicorum scripta. Lege est imperativus. Quod me monentem si quis forte miretur, sciat in Indice Cellariano haec verba legi sub titulo Lex Stoicorum scripta. [LINDNER.]
 Vel scripta sapientium. Has voces delendas censuit Cellarius. Alii reponunt: Lege historicorum scripta, vel scripta sapientium. Sed nihil motandum: nam apud optimos auctores speciei genus apponitur. Ovid. Metam. V,: Daulia Threicio, Phocaeaque milite rura, quum Daulis oppidum sit Phocidos. [DAVIS.]--Ad Stoicorum jactantiam pertinet quod titulum sapientium sibi vel in primis vindicaverunt, quod vel leviter in Senecae scriptis versatum non fugit. Sapientes igitur κατ ἐξοχὴν sunt Stoici. Ecquur vero Stoicorum mentio praecessit? an ut speciei apponatur genus? Non puto. Quid igitur? Historicorum, non Stoicorum legendum esse. Idque probatur, 1o quod etiam in Hieronymi quodam loco librarios scripsisse Stoicorum, alios historicorum, observavit Heumannus. Poeciles t. II, pag. 344; 2o quod Lactantius similiter loquitur, V, 4: Oportebat prius humana testimonia afferri, id est philosophorum et historicorum; 3o quod Minucius etiam revera testimonia Stoicorum et historicorum attulit. Ad sapientes referuntur Euhemerus, Prodicus, Persaeus; ad historicos Alexander M., Nepos, Cassius, Thallus et Diodorus; 4o quod glossa Stoicorum vocem historicorum pellere facile potuit, quia descriptores non animadvertebant vel positum esse adversative, ut cap. I. Gronovius Minucium vel scita sapientiam edidisse putat.[LINDNER.]
 
 
-[0300C] {#pl.3.0300c}
+[300C] {#pl.3.300c}
 Ob meritu virtutis aut muneris deos habitos, Erueret, etc. Locus ab interpunctione laborat, et sic distinguendus est: recognosces. Ob merita deos habitos Euhemerus exsequitur, et, etc. Haec enim praestitit antiquus ille scriptor. Cicero de N. D. lib. I, cap. 42; Qui aut fortes aut claros aut potentes viros tradunt post mortem ad deos pervenisse, nonne expertes sunt religionem omnium? quae ratio maxime tractata ab Euhemero est. Adisis Lactant, de Ira Dei cap. 2. Vide et lib. I Div. Inst. cap. 11. [DAVIS.]
 
 
-[0300D] {#pl.3.0300d}
+[300D] {#pl.3.300d}
 Prodigiis. Unde Des. Heraldus reponit Posidippus; sed optime restituit Nic. Rigaltius ex Ciceronis N. D. lib. I, cap. 42: Quid, inquit ille, Prodicus Chius? qui ea quae prodessent hominum vitae, deorum in numero habita esse dixit. Ubi legendum, quid Prodicus Ceus? Suidas Πρόδικος Κεῖος ἀπὸ Κείο τοῦ νήσου. Passim etiam apud Platonem Κεῖος vocatur. Erasmus tamen in Adagiis et J. Alb. Fabricius Bibl. Graec. lib. II, cap. 18, hunc sophistam falso Cuium appellant; licet hic ejusdem lib. XXIII cap. 41, recte Ceum statuat. [DAVIS.]--Neque adeo est audiendus Sevinus, qui in Commentariis Academiae Inscriptionum regiae t. VIII, pag. 2, vult prodigiis mutari in prodit. Is, [HEUM.]
 Novis [frugibus]. Dele frugibus, quod nec est in editione Romana, si Wowero credimus; qui et percommode producit illud Plinii: Singula quosdam inventa numero deorum addidere. Delevit vero et Fulv. Ursinus frugibus. [HEUM.]
 
 
-[0301A] {#pl.3.0301a}
+[301A] {#pl.3.301a}
 Alexander ille Magnus, Macedo. Wowero ultimum horum verborum videbatur abjectitium, mihi penultimum. Non enim laudare Alexandrum illum volebat Noster, sed ab aliis Alexandris discernere.[HEUM.]-- Alexander ille Magnus, Macedo. Statuunt Nic. Rigaltius, eumque secutus Chr. Cellarius, lapsum esse Minucium, et Alexandrum non Magnum, sed Πολυίστορα intelligi debere. Athenagoras tamen Legat. pro Christ. cap. 24: Ἡρόδοτος μὲν οὖν, inquit, καὶ Ἀλέξανδρος ὁ τοῦ Φιλίππου, ἐν τῆ πρὸς τὴν μητέρα ἐπιστολῆ . . . . . φασὶ παρ ἐκείνων (ἱερέων) ἀνθρώπους αὐτοὺς γενέσθαι μαθεῖν. Sic et Augustinus C. D. lib. VIII, cap. 3 et 27. Ac sane inanem esse prorsus hanc doctorum virorum suspicionem multis rationibus ostendit optimus et eruditissimus praesul Joan. Fellus ad Cypriani de Idol. Van. pag. 12 ed. Oxon. [DAVIS.]--Eam tamen Alexandri Magni epistolam suppositam esse omni ope contendit doctiss. vir Sablonsky, Pantheon Aegypt. Prolegom. 15, 16. Vide quae ad Tert. Apolog. annotavimus. [EDD.]
 
 
-[0301B] {#pl.3.0301b}
+[301B] {#pl.3.301b}
 Illic Vulcanum. Ms. reg. illi. [HER.] et [RIGALT.]--Quid ergo? an Heraldus et Rigaltius ita spernunt codicem ms., ut quod ipsi in eo viderunt repudient? Indicarunt vero id propter Ursinum qui edidit ille, ipsi in pejus elabentes: an vero ignorarunt in Plauto ac Terentio tam studiose eam particulam esse annotatam isto sensu, ut dum illi sedeo? Non dubitavi ergo restituere Minucio quod ipsius est; nam scio ita legi in unico libro.[GRONOV.]-- Illic recte rescripsit Rigaltius pro ms. illi. Intra cap. 22: Illic obiit, illic filios habuit. [HEUM.]-- Uranum. Ita rescribere nullus dubitavi pro eo quod est in vulgatis (atque etiam in unico ms. reg. [EDD.]) Vulcanum. En Lactantium de eodem argumento diserentem, I, 13: Ennius quidem in Euhemero non primum dicit regnasse Saturnum, sed Uranum patrem. Cui quamquam plures essent filii, ex iis tamen non nisi Croni f. Saturni mentionem facit, et, omissis Saturni filiis, solam Jovis gentem commemorat. Sic omnia facillima. Quam contorta vero emendatio Heumanni: illi Vulcanum facit Lemniorum principem, Vesta et Jove genitum. [LINDNER.]
 
 
-[0301C] {#pl.3.0301c}
+[301C] {#pl.3.301c}
 Despicis. Ordinem disputationis paginarum aliquot in codice permutatione, sive alio casu, esse interruptum equidem pro certo credo. Restituendum, nisi partium luxatarum dispositione, posse non puto. Mihi cohaerere verba Minucii ita videntur. cap. XXI, 4: Illic Vulcanum facit omnium principem et postea Jovis gentem. Saturnum enim principem hujus generis et examinis, etc. Cap 22 usque ad cap. 23: Unde manifestum est homines illos fuisse quos et natos legimus et mortuos scimus. Dispice Isidis ad hirundinem sistrum, scilicet et reperies eos quos natos legimus, mortuos etiam esse Cap. 21, usque ad cap. 23, et in iisdem opinionibus miseri consenescunt, quum sit veritas obvia, sed requirentibus. Quis ergo dubitat, etc. cap 23. Conferatur etiam Dispositio quam huic operi praemisi. [LINDNER.]--Non dispice, sed dispicis, in ms. apertissime legi testis est Rigaltius, qui et interpretari conatur: id quod et facit pro sua codicis ms. superstitiosa veneratione Jac. Gronovius. Verum recte durissimam et maxime contortam vocat hanc interpretationem Davisius, qui, duce Salmasio, ita censet rescribendum, Respicesis Isidis ad hirundinem sistrum. At nec haec oratio est fluida et concinna. Deterior vero est illa correctio quam in secunda sua editione protulit: Ridet spicas Isidis ac hirundinem. Nec probare possum Woweri conjecturam, in annotatione ad Sidonii Apollinaris lib. II, Ep. 9, pag. 418, rescribentis dispicis, qui sit genitivus a dispex. Quae hariolatus est in Obs. misc. crit. t. II, pag. 54. seqq; t. IV, pag. 442, quidam Britanniae criticus, ea quidem mihi non placere fateor; immo dubito an ulli sint placitura. Putabat ille Minucii verba et de spicis Isidis posse cum superioribus cohaerere, ut supponatur antecedens verbum, facit, hic subintelligi pro agit. [LINDN.]--Ignoscet etiam, spero. Elsnerus, vir singulari ingenio doctrinaque florens, fatenti mihi nec suarum conjecturarum unam mihi videri felicem. Hic in Schediasmate critico, an. 1744 edito, cap. 11, p. 111, sqq, vel ita cum nonnullis legi oportere censet: Despice Isidis ad hirundinem sistrum; vel ita Despice Isidis hirundinum sistrum. Interpretatur etiam, pag. 114, hoc despice per aspice obiter, aut cum contemptu. Cum vero ad hirundinem dici putat pro ad similitudinem hirundinis, merito, per genium latinae linguae ita loqui licere, negat criticus quidam in Novis litterariis, Hamburgi an. 1744 editis, pag. 8 Optimus mihi μάντις esse videtur J Huberus, Basileensis juris doctor, idemque vir criticae artis peritissimus. Hic, cum aliquot annos in academia Goettingensi versaretur, privato in sermone ita refingebat haec verba: Aspice Isidis ac Anubidis sistrum. Anubidem constat Isidis fuisse filium.[HEUM.] --Ego vero retineo lectionem Cellarianam, eamque explico: Dispice, h. e. considera Isidis sistrum ad (i. e. juxta) hirundinem. Isis enim depingebatur cum hirundine avicula et sistro. Erat vero, ut sistrum instrumentum ita hirundo animal querulum et luctibus aptum. Unde facile ad funera et fata licet colligere. Tertullianus Apog. cap., 15: Dispicite Lentulorum et Hostiliorum venustates, etc. [LINDNER.]--Alii, pro libitu suo hinc inde lacerum locum disturbantes, in alias abiere sententias, unde tantum sit satis novissima indigitare tentamenta, editoris nempe Lugdunensis, cui haec forsan arrideaut: Dispice Isidis ab hirundine sistrum . . . vel: Vide spicas Isidis horridulae sistrum, vel si melius placet: Spicam Isidis hordeaceam et sistrum, vel demum (parce, lector): De aspide Isidis I. ad aerisonum sistrum. Claudite jam rivos, pueri! [EDD.]
 
 
-[0302D] {#pl.3.0302d}
+[302D] {#pl.3.302d}
 Et aspersis. Lego et dispersis. Apponam Lycophronis scholiastae verba, a quibus non parum lucis huic loco: Ὄσιρις ὁ καὶ Διόνυσος,, βασιλεὺς ὑπάρχων Αἰγύπτου ὑπὸ Τυφῶνος τοῦ ἀδελφοῦ καὶ τῶν συνωμοτῶν μεληδὸν κατετμήθη, καὶ ἐξετέθη πολλαχοῦ. &sbItigr;σω δὲ ἡ καὶ Δήμητρα, γυσὴ Διονύσου μετὰ Ὥρου τοῦ ὑιοῦ τὸν Τυφῶνα καὶ πάντας τοὺς σὺν ἰκείνω φονεῖς ἀνειρεῖ· τὰ δὲ τοῦ Διονύσου μέρη καὶ μόρια σὺν λέξασα, ἑκάστω ναὸν καὶ ἱερὰ ὠκοδόμησεν. Aliorum auctorum loca, quae abunde, adscribere supersedeo.[MEURS.]
 Tui Serapidis. Hic rursus per derisum objicit Octavius Caecilio, quod simulacro Serapidis, obviam sibi notato, manum ori admovisset, osculum labiis impressisset, quod est, adorasset. [RIGALT.]
 Fata et funera. Ita est in ms. Jul. Firmicus de Errore prof. Rel., pag. 408: Sed in his funeribus et luctibus, quae vere sunt funera quae facta sunt; ubi lego facta sunt, Heumannus legit et foeda funera. [LINDNER.]
 Calvis sacerdotibus. Elegans lectio, quam ms. regius repraesentat. Ante in omnibus editionibus, et aliis sacerdotibus. Isidis sacerdotes caput rasisse notum est, et nos plura observabamus in juvenilibus nostris ad Martialem Epigr. 29 lib. XII, in haec verba: Linigeri fugiunt calvi, sistrataque turba. Artemidorus I, 23: Χυρᾶσθαι δὲ δοκεῖν τὴν κεφαλὴν ὅλην, πλὴν Αἰγυπτίων ἱερεῦσι καὶ γελωτοποιοῖς, καὶ τοῖς ἐξ ἔθους ἔχουσι ξυρᾶσθαι, ἀγαθὸν, πᾶσι δὲ τοῖς ἄλλοις πονηρόν. Prudentius lib. contra Symmachum priore: Isidis amissum semper plangentis Osirim Mimica ridendaque suis solemnia cavis [HERALD.]
 
 
-[0303B] {#pl.3.0303b}
+[303B] {#pl.3.303b}
 Cynocephalus. Qui et Anubis. Mercurius, ut Plutarchus de Iside. Is cultus Aegyptiis canina facie. Apuleius: Attollens canis cervices arduas Anubis, laeva caduceum gerens. [WOWERUS.]
 
 
-[0303C] {#pl.3.0303c}
+[303C] {#pl.3.303c}
 Haec tamen Aegyptia quondam. Puta Jac. Ouzelius nihil obstare quominus dicatur Minucium eo respicere, quod, sicut Aegyptii Isidem, ita Romani iisdem ferre solemnibus et caeremoniis Cybelen coluerint: qua in re multum fallitur vir eruditus: moris enim fuit Romanis nullos deos, nisi publice adscitos, colere. Vide doct. virum J. Clericum ad Pedonis Albinovani Eleg. I, 24. Hinc Pisone et Gabinio coss. Isidis sacra Roma sunt expulsa, quae tamen populus superstitiosus postea recepit. Tertullianus in Apolog. cap. 6: Serapidem et Isidem et Harpocratem cum suo Cynocephalo, Capitolio prohibitos, id est curia deorum pulsos, Piso et Gabinius coss. non utique Christiani, eversis etiam aris eorum abdicaverunt. His vos restitutis summam majestatem contulistis. Vide et eumdem ad Nationes lib. I, c. 10. Arnobius lib. II, pag. 95: Vos Aegyptiaca numina, quibus Serapis atque Isis est nomen, non post Pisonem et Gabinium coss. in numerum vestrorum retulistis deorum. Huc respexisse Minucium luce meridiana est clarius. [DAVIS.]
 
 
-[0303D] {#pl.3.0303d}
+[303D] {#pl.3.303d}
 Et serpente circumdata. Codex regius, affirmante Heraldo, circumdata: sed praestat circumlata. Ovidius Fastor. IV, 497, de Cerere: Frenatos curribus angues Junxit, et aequoreas sicca pererrat aquas Defendit etiam hanc scripturam Hieron Alexander in Explicatione antiquae tabulae solis effigie symbolisque exsculptae, pag. 754 edititionis Graevianae. Quod Gronovius affert aenigma, nempe faces circumdatas serpente, non probat lectionem codicis ms.: nam, quia Ceres in eo nummo non curru insidens repraesentatur, serpentes etiam junctae currui esse non possunt, sed simpliciter faces circumdatae serpente effictae sunt. [LINDNER.]
 Liberam. Sic vocabatur Proserpina. Cicero in Verrem, lib. IV, pag. 1281, ed. Lamb.: Raptam esse liberam, quam eamdem Proserpinam vocant, ex Ennensium nemore. Ac de N. D. lib. II, cap. 24.: Quod ex nobis natos, liberos appellamus, idcirco Cerere nati, nominati sunt Liber et Libera, quod in Libera servant, in Libero non item. Vide et Arnobium lib. V, pagg. 171. 182. [DAVIS.]
 
 
-[0304B] {#pl.3.0304b}
+[304B] {#pl.3.304b}
 Et quae. Ita ms. et editio Romana.
 Tinnitus eliditur. Ita esse in ms. colligo ex silentio Heraldi, qui, si aliter legisset, locum intactum haudquaquam reliquisset. Interim Rigaltius ibi esse testatur initus eliditur: id quomodo conciliari queat, equidem non video; video tamen ex initus facili negotio fieri posse tinnitus, quod probo. Ut Noster dicit tinnitum elidere, ita Celsus IV, 4, dixit sibilum elidere, et Plinius XI, 51, sonum elidere similem sternutamento. Is vero tinnitus ideo Corybantum cymbalis elidebatur, ne pater audiret vagitus, i. e vagitum crebrum atque indesinentem. Rigaltius mavult intus eliditur; Wowerus tinnitus editur; Heumannus, vagitus tinnitu eliditur. [LINDNER]
 
 
-[0304C] {#pl.3.0304c}
+[304C] {#pl.3.304c}
 Cybele Dyndimena. Haec emendatio debetur Cel. Heumanno, caeteris quae adhuc lucem conspexerunt, longe praeferenda. Rigaltius Cybelae Dyndima legi volebat; Davisius, Cybelae Dyndimena; Cellarius, Cybelen Dyndimenam; Meursio auctore, in ms. est: Cybele Dyndima pudet dicere quae, etc. [LINDNER.]-- Cybele Dyndima. Τὰ Δίνδυμα. Nec fuit heic mutandum quidquam. Virgilius, ite per alta Dyndima. Servius: Montes matris deum. Catullus dixit deam Didymi, sive Dindymi [RIGALT.]--Ms. repraesentat Cybele Dindymena, unde vett. editt. exhibent de Cybele Dindymena. Joan. autem Meursius reponendum censuit Cybelen Dindymenam, ac ita edidit. Chr. Cellarius. Mihi vix dubium videtur quin legi debeat Cybelae Dindymena; a mente enim quo agebantur, ita dicta sunt Cybeles sacra. [DAVIS.]
 
 
-[0304D] {#pl.3.0304d}
+[304D] {#pl.3.304d}
 Et ipsa. Clare apparet, rescribendum esse ipsa et. [HEUM.]
 Et semiviri. Qui, quaeso, semiviri, praeter Gallos, Cybelem sui corporis supplicio colebant? Nulli. Omnino legendum: Galli eam semiviri, delecta conjunctione, invexit librariorum stultitia. [DAVIS.]--Quid, si Minucius ἐμφατικῶς conjunctionem illam addiderit? In hanc nimirum sententiam: Galli usque adeo Cybelen colunt, ut etiam semiviri, sui corporis supplicio eam colant.
 Et dedecora. Recte ita rescriptum pro ms. et decora. Heum. Heraldus scriptum arbitratur ludibria dedecora. [LINDNER.]
 Quasi ut aversus. Ita est in cod. ms. et ita ediderunt ea verba Heraldus, Rigaltius, Davisius, Gronovius, qui posterior tamen inesse iis vitii aliquid suspicatur, legendumque quasi utraversus incedat. Sed eam correctionem probare non possum, utut eam defendat vir doctissimus in Ludibr. Malevola Clerici, pag. 47. Neque vero magis placet Ursini. Woweri et Elmenhorsti conjectura, quasi et aversus. Cod. ms. lectionem. unice veram, tuetur Plauti locus Mercat. I, 1, 90: Servum una mittit, qui olim a puero parvulo mihi paedagogus fuerat, quasi ut mihi foret custos. Nam in his τὸ ut παρέλκει ut τὸ quod non raro. Aversus autem idem est quod a tergo. Livius, XXXIII, 8, quod caedebantur aversi. Aur. Victor, Orig. gent. Rom. VI, 2, de Caco, Evandri servo: Recarani hospitis boves surripuit, ac, ne quod esset indicium, aversos in speluncam attraxit. Duas frontes Jano dedisse veteres notum est. Ovid. Fast. I, 89, sqq. Sitque quod a tergo, sitque quod ante videt. Causas cur bifrontem finxerint veteres, allegant Vossius, de Orig. et progr. Idolol. I, 19; et Everh. Otto, de Tutela Viar. publ. part. I, c. 7, p. 126. [GRUNER.]--Addo Lactantium, III. 24: Quid dicam de iis nescio qui, quum semel aberraverint, constanter in stultitia perseverant, nisi quod prudentes et scios mendacia de fendenda suscipere, puto quasi ut ingenia sua in malis rebus exerceant; ubi conferatur Bünemannus. [LINDNER.]
 
 
-[0305C] {#pl.3.0305c}
+[305C] {#pl.3.305c}
 Veribus exstructa, alii leg. uberibus; non est hic substantivum (quod ab omnibus est creditum), sed adjectivum. Mammas uberes vocat Noster, quae multo lacte plenae sunt: (quod fortasse ex magnitudine uberum colligere datur, licet alias ex mammarum magnitudine ad earum ubertatem minus recte colligitur.[LINDNER.] --Sic uber ager apud Livium XXIX, 25, et XXXIV, 62; uber solum apud Tacitum, Hist. V, 6, et Curtium, VI, 4. In ms. codice Minucii est veribus, quod factum esse ex uveribus (ita enim saepe scribebant librarii, litteras b et u permutantes) acute conjicit Rigaltius, ideoque uberibus rescribere non dubitat: id quod et Heraldo placuit. Ac eodem modo locum hunc Lipsius emendavit ad Taciti Annalium III, 61. Supra quoque cap. 19, codex ms. verius habet, pro uberius; et infra cap. 36, verius est in Romana editione pro uberius. Apparet nunc falsissimam esse correctionem Lucae Holstenii, qui, in Epistola de verubus Dianae Ephesiae Romae primum an. 1688 edita, et in Actis Eruditorum recens ta, supplem. I, pag. 350, posteaque in tom. VII Antiquitatum Graecarum Gronoviano recuso, rescribendum judicabat verubus: quod quidem etiam in editione Romana reperio. Rejicit vero et Davisius hancce correctionem, quae tamen se probarat Jac. Gronovio. [HEUM.]--Hujus explicationis auctor primus non est Heumannus, sed J. Tristanus, teste Luca Holstenio, cujus Epistolam de Verubus Dianae calci hujus libri subjeci. [LINDN.]--Vid. eamdem epist. in hoc tomo, paulo infra, post D. Nic. Le Nourry dissertationem, col. 365. [EDD.]
 
 
-[0305D] {#pl.3.0305d}
+[305D] {#pl.3.305d}
 Barbatus locatur. Verbum locatur tollendum esse judicat Heum, sed commodius retinetur. Est enim pro composito collare, quod habet Phaedrus in Epilogo lib. II: Aesopo ingentem statuam posuere Attici, servumque collocarunt aeterna in basi. [LINDNER.]
 Tunc gerit fulmina. Offendebat Gronovium particula tunc; quae tamen neminem hoc loco magis offendere debet, quam tum apud Ciceronem pro lege Manilia cap. 6: Quum venit calamitas, tum detrimentum accipitur; et Plautum: Ego tunc adero quum tui videndi mihi copia erit. Similis redundantia adfuit cap. 17, quam e terrae, etc. [LINDNER.]
 
 
-[0306B] {#pl.3.0306b}
+[306B] {#pl.3.306b}
 Non aditur. Sc. a supplicaturis. Supplicaturi enim, inquit Broukhus. ad Tibull. I, 593, pag. 104, vel gratias acturi, propria locutione adire deos dicebantur, et adire ad deos. Jupiter enim Feretrius non ideo erat ut a supplicaturis adiretur, qui honos potius capitolino est habitus, sed ut ei spolia opima, hostibus devictis, ferrentur. Ita Wow. et Rigalt., pro eo quod in codice est: non auditur legunt, sed aliter explicant: Wowerus, cum dicit, intra annos paulo minus DXXX, auctore Festo, tantum trina opima spolia Jovi Feretrio suspensa; Rigaltius, cum scribit Jovem Feretrium ideo non adiri quia spolia opima non Feretrio ferebantur, sed Marti, sed Quirino. Jac. Gronovius, nomen auditur, non vero etiam statua vel habitus cernitur. J. F. Gronovius, opimis induitur; Schefferus, non clauditur, putans templum ejus, sicut Pacis, semper fuisse apertum, quia et Feretrius pacem ferre credebatur. Withofius in Encaeniis Criticis, an. 1741 editis, votis aditur; sed hoc commune illi cum Hammone, Capitolino et Latiari Perizonius. pompa aditur, Heumannus, cum pompa aditur. Sed et Capitolinum cum pompa adibant. [LINDNER.]-- Cum Feretrius, non auditur. Locus est a variis tentatus. Eorum conjecturas recenset rejicitque Davisius, qui sic demum concludit: Multo quidem facilius est redarguere falsa quam vera reperire; forsan tamen haud incommode correxerim: cum Feretrius, non audit. Romanos tecte ridet Minucius quod a tanto tempore opima spolia non tulerant.[GALLAND.]
 
 
-[0306C] {#pl.3.0306c}
+[306C] {#pl.3.306c}
 Et ne longius. Perplacet sententia Heumanni, qui irrepsisse multos Joves e margine ait, et ne longius abeam legendum esse monet, ut Cicero, lib. II de Fin. cap. 30, ne longius abeam, quid dicat Epicurus. Sed nolui quidquam mutare in re adhuc dubia, in primis cum Cicero de Nat. Deor. lib. III, cap. 16: Joves plures commemorat; et obire terram, pro perlustrare notum sit. Sic Pallas, apud Virgilium Aen. lib. X, V. 446: Corpusque per ingens Lumina volvit, obitque truci procul omnia visu.
 
 
-[0306D] {#pl.3.0306d}
+[306D] {#pl.3.306d}
 Ignita. Ita pro ms. ignata scribentes Rigaltium et Heraldum duces secuti sunt editores omnes, praeter Gronovium Jacobum, qui signata rescribendum duxit, invita profecto minerva critica. Illud tamen probe videt, verbum ignata non cum astra, sed cum virgo conjungi oportere. Clarius utique dicere poterat Minucius: Ut inter astra sit virgo ignita. [HEUM.]
 Oetaeis ignibus. In ms. Henneis. Dictatum fuerat, Aetnaeis, prave pro Oetaeis. [RIGALT.]
 CAP. XXII.-- Discimus. Sic ms. reg., melius quam vulgo, didicimus. [HERALD.] Tuetur etiam lectionem ms. Lud. Carrio, Emendat. lib. II, cap. 18. [HEUM.]
 Elaboramus. Elaborare est exornare, expolire. Cicero in Orat. 84: Elaborata concinnitas. Heumannus legit corroboramus. [LINDNER.]
 
 
-[0307B] {#pl.3.0307b}
+[307B] {#pl.3.307b}
 Plurimum quantum. Cellarius et plures alii ediderunt permirum quantum: quod etiam est in editione Romana Sed in ms. est plurimum quantum: quod recte defendit Carrio in modo laudato capite. Infra, cap. 40, iterum occurrit plurimum quantum: quod et habet Romana illa editio. [HEUM.]
 Ipsi sua auctoritate. Cicero de Nat. Deor. I, 16: Nec enim multo absurdiora sunt ea quae poetarum vocibus fusa, ipsa suavitate nocuerunt. Et Noster, infra: His atque hujusmodi figmentis et mendaciis dulcioribus corrumpuntur ingenia puerorum. Vide annon legendum sit: ipsa sua suavitate. [LINDNER.]
 
 
-[0307C] {#pl.3.0307c}
+[307C] {#pl.3.307c}
 Laudatum et coronatum. Minucius brevi compendio retulit quae longiori hoc sermone dixit Plato lib. III, de Rep.: Si quis in urbe nostra voluerit poemata sua ostentare, venerabimur quidem ipsum ut sacrum, admirabilem et jucundum; dicemus autem non esse fas ut ejusmodi homo sit in rep. nostra; emittemusque eum aliam in urbem, effuso in caput ipsius unguento, impositaque corona lanea. En laudatum prius poetam, deinde coronatum, tum e civitate ejectum! [HEUM.]
 Sermone. Eleganter sermonem pro libro, tractatu, dialogo, seu historia dici probat R. Bentleius ad Horat. III. Ode 8, v. 5, p. 110. Item Cicero lib. IX. ep. 8: Feci igitur sermonem, inter nos habitum in Cumano, cum esset una Pomponius. [LINDNER.]
 Loro Veneris. Sic est in ms. Minocii codice, non cesto Veneris: pro quo in editione Romana vitiose scriptum est toro: quod et edidit Gronovius. [HEUM.]--In cod. reg nitide scriptum est: thoro. [EDD.]
 Instituit. Heusingerus, teste Heum., legit instruit. Nihil muto, et Burmanni illud usurpo, qui, cum in Quintil. Instit. l. I, c. 1, p. 17, variari in his vocibus videret; parum referre, inquit, arbitror, quum utraque lectio facile probari possit. Alterum fortasse ideo praeferendum, quia sequitur infelix structor, non putaverim. [LINDNER.]
 
 
-[0307D] {#pl.3.0307d}
+[307D] {#pl.3.307d}
 Illic [Vulcanus]. Dele posterius verbum, quippe in ms. non repertum, sed in editione demum Romana. Omiserunt igitur jure id verbi suis in editionibus Rigaltius, Davisius, Gronovius. [HEUM.]
 Coelum et fulmina. Adjecimus copulativam particulam ex ms. reg. [HERALD.]
 In Ganymedem. Usitatius, in Ganymede, vel deleatur in, ut sensus sit: quid loquar Ganymedem, Jovis stuprum, etc. [LINDNER.]
 Ut vitiis hominum. Ita edidit Heraldus, nihil quidquam monens de diversa scriptura. Rigaltius vero, ut judiciis scripturam esse antiqui exemplaris satis apertam affirmat. Retinui lectionem Heraldi, quam etiam habet Sabaeus; scilicet, Quod decuit divos, cur mihi turpe putem? inquit aliquis verbis Ovidii, Amor. II, 8.--Haec antiqui exemplaris scriptura probatur Rigaltio. Etenim, inquit, depravato judicio, hominibus male judicantibus, quae leguntur a diis vitia perpetrata, pro virtutibus habentur. At Gelenius et Cellarius edidere, ut vitiis hominum. Paulo propius accedens ad ms. vestigia Davisius, legendum putat uti vitiis hom. Satis bene. Minus enim placet altera viri eruditi conjectura, legentis in secunda editione, ut flagitiis hominum quaedam auctoritas pararetur. [GALLAND.]
 
 
-[0308C] {#pl.3.0308c}
+[308C] {#pl.3.308c}
 Corrumpuntur. Systema gentilismi perquam accommodatum esse corrumpendis moribus, docet Baelius Diction. sub voce [JUPITER,] lit. D. [LINDNER.]
 Hisdem. In ms. est hisdem; illud tamen valet, iisdem. Videatur Bunem. ad Lactant. de Mort. Persec. XXIII. [LINDNER.]
 Inhaerentibus. Sc. in animo. Neque male legeremus inhaerentes. Supra cap. 1, quo Caecilium superstitiosis vanitatibus etiam nunc inhaerentem. Lactantius, I, 1: Multi enim superstitionibus vanis pertinaciter inhaerentes. [LINDNER.]
 Examinis. Examen, pro multitudine, grege, Pacatus, Plinius aliique dixerunt. Sic etiam in loco huic congruo Tertullianus, Apolog. cap. 10: Satis jam de Saturno, licet paucis. Etiam Jovem ostendemus tam hominem quam ex homine, et deinceps totum generis ipsius examen tam mortale quam seminis sui pater: Et hunc locum Minucius ob oculos habuisse videtur. [LINDNER.]
 
 
-[0308D] {#pl.3.0308d}
+[308D] {#pl.3.308d}
 Et, Jani. Haec est verissima lectio e ms. reg. Antea, etiam susceptus hospitio. [HERALD.]
 Litteras imprimere. Cf. Cyprian. de Idol. Vanitate, cap. 2. Et hinc ariolatus est Pomponius Laet. natam esse in Italia aevo Saturnio, typographicam artem, cui acriter oppugnavit Peutinger Serm. conv. de Germ. mirand. Videsis interea Tullium haec lib. II, de Nat. Deorum, 37, Balbo disputante, disserentem: . . . . Cur non idem putet, si innumerabiles unius et viginti formae litterarum vel aureae vel quales libet, aliquo conjiciantur, posse ex his in terram excussis annales Ennii, ut deinceps legi possint effici: quod nescio anne in uno quidem versu posset tantum valere fortuna. Immo ante aevum Saturnium, si fides doctiss. viro Grotesend, jam in Oriente, Babylonicis tegulis testantibus, exstabat vera ars caracteres ex typis aeneis imprimendi. Cf. Lambinet, Orig. de l' Impr., tom. I, p. 359. Prosper Marchand, Hist. de I' Lmpr., pag. 3-5. Porthmann, Essai sur l' Impr., Cicer., ed. Leclerc, t. XXV, p. 328.[EDD.]
 Et urbem Saturniam dedit de suo. Sic est in ms. Fulv. Ursinus primus edidit: urbem Saturniam de suo nomine, omissa voce dedit. In quibusdam editum est - urbem Saturniam dedit suo nomine, omisso de. Arntzenius Aurel Victor., pro dedit, legendum condidit putabat. Sed docuit Barthius ad Stat. III, Theb. 16, dare pro condere accipi solere, ut adeo mutatione opus non sit. Adsunt hic duo verba, dedit et reliquerunt, ex quibus unum absit necesse est. Si posterius deleas, verba sic fluunt: urbem Saturniam dedit de suo nomine, ut Janiculum Janus. Ad memoriam uterque posteritatis. Posterior tamen ratio, qua dedit abest, plures subscriptores nacta est. [LINDNER.]
 
 
-[0309C] {#pl.3.0309c}
+[309C] {#pl.3.309c}
 Quod apud Italos. Non item apud Cretenses. Esse ignotis parentibus, est, ignotos parentes habere. Heum. non dubitat hanc esse veram scripturam: quod apud Italos essent ignoti parentes ejus. [LINDNER.]
 Inopinato visos. Barthius ad Statii Theb. X, 752, quia inopinato visi etiam terrae filii vel terra editi dicerentur, lacunam inesse his statuit quorumdam, quibus expressis oppositio aptior esset inter inopinato visos et ignobiles ignotosque. Sed ita distinxisse auctor videtur, ut prioribus speciatim intelligat homines aliqua in parte claros aut praestantes, posterioribus tales, qui, cum obscuro sunt ortu, tum factis virtutibusve se non adeo illustrant. Sic autem cepisse etiam Lactantius videtur, I, 11. Et terrae filiorum appellatio plerumque hominibus vilioribus accommodatur.[WOPK.]
 
 
-[0309D] {#pl.3.0309d}
+[309D] {#pl.3.309d}
 Adhuc antrum. Lege illic adhuc antrum. [HEUM.]
 CAP. XXIII-- Et pejerante. Non incommode rescribi volebat Meursius ut pejerante . . . At, cum correctio haec non sit necessaria, ei non subscribo. In editione Romana est et pejerante: quod forsan scriptum pro et perjurante. Vide quod ad Lactantii de Ira, cap. 16, scripsi. [HEUM.]--Cyprianus, 2, 5, habet pejerante. [LINDNER.]
 Et Juba. Numidiae an Mauritaniae rex fuerit, dubitant. Cellarius Numidiae regem fuisse probat ex Dione, qui simul testatur tempore civilis Pompeiani belli divisum Mauritaniae regnum fuisse, Boccho in citeriore, Bogude in ulteriore regnante. Interim Lucanus, IV, 672, ejus regnum ad Gaditanum mare extendit. Sed detur hoc fuisse licentiae poeticae; at vero expressis verbis Mauritaniae rex vocatur a Floro, IV, 2; et Eutropio, VI, 18. Tacitus item Annal. lib. IV, cap. 5: Jubam, inquit, Mauros ex dono P. R. accepisse. Idem Histor., lib. II, 58, famam ait fuisse Albinum, spreto procuratoris vocabulo, insigne regis et Jubae nomen, usurpasse. Erat autem Albinus procurator Mauritaniae. Quod vero Cellarius addit, vero non esse simile Jubam, ad Thapsum a Caesare victum et, desperatis rebus, sibi manus inferentem, a suis facile consecratum fuisse, id nihil, quantum ego video, difficultatis habet, quia Mauri omnes suos sine discrimine reges pro diis habebant, quocumque mortis genere perierunt. Et fortasse hunc prae caeteris elegit, quo absurditas ejus consecrationis magis pateret.[LINDNER.]
 
 
-[0310C] {#pl.3.0310c}
+[310C] {#pl.3.310c}
 Optant in homine perseverare. Heumannus rescribit, optant homines perservari. Ego nihil muto. Notae sunt locutiones hominem induere et exuere, i. e. humanam naturam: de quibus vid. Bunem. ad Lactant. IV, 10. Et ipse Paulus, I Corinth., XV. 33: Δεῖ γὰρ τὸ φθαρτὸν τοῦτο ἐνδύσασθαι ἀφθαρσίαν, καὶ τὸ θνήτοι τοῦτο ἐνδύσασθαι ἀθανασίαν. Lactant. IV, 25: Ut appareret etiam in homine illum esse coelestem. Ergo, optant in homine perseverare, est, optant diutius manere homines. [LINDN.]
 Et, si jam senes. J. Meursius correxit etsi jam senes. Non sunt ergo, etc. Sed nihil opus est ut quidquam mutemus, nisi quod, duabus voculis in unam compactis, legendum sit, etsi jam senes, nolunt; quomodo locus fiet integer. [DAVIS.]--Lego: et, etsi jam senes. [HEUM.]
 
 
-[0310D] {#pl.3.0310d}
+[310D] {#pl.3.310d}
 Et partus in Junone defecit. Quod eo magis mirum videri poterat, cum mysterium habuit renovandi quotannis virginitatem, lavando se in Canatho, Peloponesi flumine. Pausanias, Pelopones., lib. II, extremo, atque etiam partim afflatu aurae, partim tactu floris et lactucae esu concepit. [LINDNER.]
 Si aii creare possent. Sic recte ms., licet aliter visum Jac. Ouzelio, cui placet creari. Sed vir bonus in animum non revocavit huic verbo gignendi significationem inesse; theologiaeque, ut opinor, quam Criticae peritior, creationem ex nihilo statim somniavit. Ovidius, Metam., lib. VII, 666: Simul et Pallante creati Conveniunt. Et lib. XIII, 22: Nobilitate potens essem Talamone creatus. Lucretius, lib. I, 734: Ut vix humana videatur stirpe creatus. Ac iterum, lib. V, 1012: Prolemque ex se videre creatam. Lactant., Epist., cap. 5: Libido . . . . . creandis liberis serviat. Plura exempla facile possunt congeri, sed rei notae non immorabor. [DAVIS.]--Conferatur etiam Burmannus ad Phaedr. I, 6: Si creavit liberos; et Torrenius, cum aliis ad Valer. Max. VII, 7, quia non creandorum liberorum causa conjugium intercesserat. [LINDNER.]
 
 
-[0311B] {#pl.3.0311b}
+[311B] {#pl.3.311b}
 Praestringitur. Dion. Lambinus, ad Lucretii lib. III, pag. 411, scribit: auri fulgore praestinguitur; et ad Horatii lib. II, Epist. 1, pag. 234, ait, ubicumque legitur praestringere, seu praestringere oculos, seu aciem oculorum, legendum praestinguere. Sed haec sententia nimis est dictatoria. Lactantius, lib. II, cap. 6: Horum pulchritudo ac nitor praestringit oculos. Nonius Marcellus, pag. 695, praestringere obtenebrare. Plautus Milite Glor.: Praestringat oculorum aciem in acie hostibus. Locus exstat act. I, scen. I, 4: ubi vir eruditus non modo eumdem errorem in notis repetiit, sed et perperam edidit praestinguat aciem, quod sane perquam est temerarium, cum Ciceronem, Livium aliosque non aliter locutos esse constet; praeterquam quod illum versum ita etiam laudet Apuleius de Deo Socrat. p. 77, ed. Lugd. [DAVIS.]--Conferatur etiam Bunem. ad Lactant. II, 6. [LINDNER.]
 
 
-[0311C] {#pl.3.0311c}
+[311C] {#pl.3.311c}
 Tormentis quibus. Lege tornis quibus; nam vox tormentum notat 1o machinam bellicam, 2o supplicium et cruciatum, 3o funem tensum. Prior ille significatus plane huc non quadrat; alter quidem posset quodammodo applicari, si eo sensu accipias ut simulacra caedendo, dolando, runcinando, dolorem pati existimentur; sic etiam tertius ille, cum funibus simulacrum suspenditur, quod tamen uncis immissis factum potius credo. Sed tornus est instrumentum fabrile quod, auctore Plinio, VII, 56, Theodorus Samius invenit. [LINDNER.]--Lindnerus legere vult: tornis quibus; sensui autem loci et contextui tormentum illud aptius videtur et commodius. [RUSWUM.]
 
 
-[0311D] {#pl.3.0311d}
+[311D] {#pl.3.311d}
 Timere se materiem. Ita edidimus, ms. reg. auctoritatem secuti. Legebatur antea, Erubescet temere se materiei, ut deum faceret, illusum; nullo sensu. Quae autem hoc loco disseruntur a Minucio, ea omnia explicata sunt ad Tertulliani Apolog. [HERALD.]
 Aureus. Edit. Rom. male, Deus cereus vel argenteus. [HERALD.] --Rescribit aureus, sed haesitanter, Gatakerus in Cinni sui lib. II, cap. 19, pag. 371. Confidentius ita emendasset si in Minucii, cap. 24, legisset, in auro et argento (e quo dii sunt ficti) consecratam (ab ethnicis) esse avaritiam. Recte idem monet saepius hic esse corrigendum, cum non saepius sed semel id fecerit rex ille Aegyptius. Itaque pro saepius, vel legimus, vel scimus, scripsisse putat Minucium. Mihi in promptu est correctio facilior, ideoque verisimilior: Scilicet, adhibita verborum trajectione sic scribo: de immundo vasculo saepius, ut factum Aegyptio regi. Video nunc etiam Jac. Gronovio ita rescribendum videri. [HEUM.]
 
 
-[0312B] {#pl.3.0312b}
+[312B] {#pl.3.312b}
 De immundo vasculo, ut saepius factum Aegyptio regi. Minucius ad Amasidis facinus respicit, quod narrat Herodotus lib. II, cap. 172, et ex eo Athenagoras Legat. pro Chr., cap. 23. Aliter hunc locum distinguit Cotelerius ad Clement. Hom. X, cap. 8; aliter legit Gatakerus Advers. miscell. lib. II, cap. 19, pag. 371, sed absque causa sontica. [DAVIS.]
 Et incudibus. Scribo et in incudibus. [MEURS.]
 
 
-[0312C] {#pl.3.0312c}
+[312C] {#pl.3.312c}
 Impurato. Recte ms. ita, non imperito, quod editio Romana habet, et hinc plures aliae. Loca Plauti quibus idem verbum occurrit, exhibet Pareus in Lexico critico. Minuciano vero loco huic simillimum Justini martyris produxit ad hunc locum Elmenhorstius, alium Origenis Heraldus. [HEUM.]
 Nondum deus saxum est. In hisce verbis non modo nullum esse acumen, sed ne sensum quidem, ait Davisius, nisi, divisa vocula, legas; Nisi forte non, dum deus, saxum est. Non opus. Sensus est: Nisi forte saxum, vel lignum, vel argentum nondum deus est, scilicet materia saxi, ligni vel argenti rudis atque inelaborata, nondum est deus, quod assumit Noster hypothetice. Inde pergit: Quando igitur hic nascitur? hoc est, quando igitur saxum, vel lignum, vel argentum fit deus? [LINDNER.]
 Quum homo illum voluit Hanc lectionem rite doctissimi Rigaltius et Heraldus ex ms. vindicaverunt, quae frustra conjecturis illuditur, jam ab prima editione. Nam voluit est Minucii, ut contra dixit, quos per diem negamus, nolumus; sic in natali meo versutiam nolo non credo. Nonne habet ex Ciceronis placitissimo libro II de Orat. cap. 6, id praebentis ex Lucilio, Laelium Decimum volo, quod ille in suo argumento et ante et post intelligit pro arbitratu. [GRONOV.]--Antea legebatur ille voluit, ut edidit Cellar. Corrigit quum homo illum vovit, Meurs.; cum homo illum, quem Deum esse voluit et dedicavit, Heum. [LINDNER.]-- Cum homo illum voluit. Nempe esse Deum, inquit Rigaltius, sanam esse ms. lectionem contendens. Cellarius, cum homo ille voluit. Meursius vovit. Davisius autem coluit: quae quidem vox, eo judice, huic loco bene convenit, sive proletariam adorandi, sive minus vulgarem ornandi significationem recipias.[GALLAND.]
 
 
-[0312D] {#pl.3.0312d}
+[312D] {#pl.3.312d}
 CAP. XXIV.-- Quanto verius. In ms. est quanta vero, pro quo quanto verius, primus rescripsit Fulv. Ursinus. [LINDNER.]
 Naturaliter. Non est glossema, sed significare voluit Noster hoc adverbio, animalia, natura duce, multo verius de diis judicare quam gentiles, rationis usu pollentes. [LINDNER.]
 
 
-[0313A] {#pl.3.0313a}
+[313A] {#pl.3.313a}
 Sciunt, norunt. Sic recte ms. ac ita distinguendum ut fecimus; non est enim opus ut Wowerum, Ouzelium, Cellarium aliosque sequamur, quibus placet sciunt, rodunt. Viri eruditi memores esse debuerunt συνώνυμα a scriptoribus Africis frequenter conjungi. Arnobius, lib. III, pag. 106: Honestius quam vos multo de sui nominis dignitate existimare, credere. Et pag. 109: Quantas, inquam, irarum flammas suffunderent, excitarent. Plura congessimus ad hujus libri cap. 11.[DAVIS.] -- Norunt recte rescripsit Wowerus, eumque secuti Ouzelius et Cellarius. Nimirum rodunt ad mures pertinet; insultant (h. e. crebro insiliunt) ad hirundines; insident ad milvos. Caeterum totus hic locus ita mihi videtur interpungendus ac legendus: Quanto verius de diis vestris animalia muta judicant! Mures, hirundines, milvi (nam non sentire eos sciunt) rodunt, insultant, insident. [HEUM.]--Non puto hac parenthesi opus esse in dictione concisa, quae sic est supplenda: quia non sentire eos sciunt, ideo rodunt, etc. Hae particulae subaudiuntur in tali verborum nexu, non ponuntur. Gronovius, τὸ norunt defendens, ineptum esse ait illud rodunt, cum omnes lexicographi uno ore affirment proprium murium esse, qui aliquid atterunt, et in illis quae funduntur plumbanturque, falsum. An vero et falsum in illis quae e ligno caeduntur, fabricantur, scalpuntur? [LINDNER.]
 
 
-[0313C] {#pl.3.0313c}
+[313C] {#pl.3.313c}
 Inculcant. Calcant, conculcant. Tertullianus de Poenit. cap. 7: Formidant videri inculcare, quod consecuti sunt. Idem ad Nat. lib. I, cap. 10: Quos Lares et Penates domestica consecratione perhibetis, domestica licentia inculcatis. Non igitur necessaria est Woweri et Cellarii conjectura, quibus arridet insultant. [DAVIS.]
 Protegitis et timetis. Hoc est, et tamen timetis. Infra, cap 26: Regulus auguria servavit et captus est; 28: Vos capita vervecum et immolatis et colitis; 35: Vos adulteria prohibetis et facitis. Lactant. IV, 2: Nusquam sapientiam comprehenderunt, et alicubi esse illam necesse est. Adeoque non erat cur Wopkenius legeret et illos quos facitis et protegitis, timetis. Est quidem sensus ita satis commodus, priori tamen, qui ex lectione recepta efficitur, non modo non anteferendus, sed ne aequiparandus quidem. Absurdum quidem est ea timere quae feceris, ut loquar cum Lactantio, Epitome XXV, 5: poterat tamen id aliquo modo ferri, modo desinerent, postquam facti sunt, esse in tutela hominum. Jam vero, cum dii continua hominum protectione egeant, eosdem timeri ecquis ferat? Interim Gentes tam vanae sunt, ut deos quos fecerunt, protegant, et nihilominus timeant [LINDNER.]
 
 
-[0313D] {#pl.3.0313d}
+[313D] {#pl.3.313d}
 Sic in auro . . . consecrata est. Infra, cap. 25, dixit Noster sacrilegium consecrare, ut notavit Nic. Rigaltius; at, ad mentem Felicis explicandam, apprime faciunt verba Lactantii lib. II, cap. 6: Imaginum pulchritudo ac nitor praestringit oculos, nec ullam religionem putant, ubicumque illa non fulserint. Itaque sub obtentu deorum avaritia et cupiditas colitur. [DAVIS.]
 Quorum ritus. Subaudi Romanorum. Videbatur sibi scilicet Minucius non Romana superstitio, sed Romanorum superstitio, scripsisse: quod acute observavit Jac. Gronovius Equidem de hac prudentia criticorum, ut scilicet non corrigant ea quae ipsimet auctores peccarunt memoriae vitio, satis dixi in meo de Arte Critica libello, an. 1712 edito, §§ 40-43. [HEUM.]--Sic cap. 25, nimirum insignis et nobis justitia Romana auspicata est. Nonne in ortu suo et scelere collecti (sc. Romani) illi justi. [LINDNER.]
 
 
-[0314B] {#pl.3.0314b}
+[314B] {#pl.3.314b}
 Ridenda quam multa, [multa] etiam. Nihil opus ut cum Heumanno legamus quam multa etiam miseranda sunt! Conf. quae notavimus supra cap. 4.[LINDNER.]
 Discurrunt. Ego vero facile agnoscebam sic fuisse scriptum: discurrunt alii: alii incedunt. [HEUM.]
 Pelles caedunt. Haec sede sua mota, et ante tres priores voculas collocanda censent J. Wow. ac Chr Cellarius, ut de Lupercis intelligantur. At Cl. Cuperus reponit peltas; Steph. autem Monachius not. ad Polycarpi epist., tom. II, var. Sacr., pag. 366, rescribit peltes, sub quo nomine cymbala possint comprehendi. Verum, ut recte vidit Fr. Ad. Lampius in addendis ad opus de Cymbalis vett. lib. III, cap. 14., repudianda non est vulgata lectio, nam pelles sunt tympana e pellibus confecta. [DAVIS.]--Phaedrus, lib. III, 20, 7, de Gallis, Cybelles sacerdotibus: Detracta pelle asini, sibi fecerunt tympana. Hoc praeterea observo, inter pelles et caedunt interjiciendum esse alii. Tria enim sacerdotum genera exhibet Minucius, Lupercos, Salios (quorum ancilia vocat scuta vetera ) et Gallos. Jam igitur, ita Minucio fluxerit oratio, necesse est: Nudi cruda hyeme discurrunt alii; alii incedunt pileati et scuta vetera circumferunt: pelles alii caedunt et mendicantes vicatim deos ducunt. Nec illud non monendum, mendicantes non esse nominativum, sed accusativum, et ad deos pertinere. Persuadebit id, credo, Tertullianus, qui in Apologetici sui cap. 42 ita fatur: Non sufficimus et hominibus et diis vestris mendicantibus opem ferre. [HEUM.]
 
 
-[0314C] {#pl.3.0314c}
+[314C] {#pl.3.314c}
 Mendicantes vicatim. Mendum hic latere credit Lac. Gronovius in exitu praefationis suae ad Minucium Felicem an. 1709 editae. Verum omnino sanissimus est hic locus, nec vereor ne quisquam alius aliter sit existimaturus. [HEUM.]
 
 
-[0314D] {#pl.3.0314d}
+[314D] {#pl.3.314d}
 Vicantes, eodem sensu ac vicatim, quod vulgo habent impressi. [EDD.]
 Quaedam fana semel anno adire. In Cereris et Proserpinae fanum apud Arcades feminis τὸν πάντα ἐστὶν ἔσοδος χρόνον, omni tempore aditus patebat: οἱ δὲ ἄνδρες οὐ πλέον ἢ ἅπαξ κατὰ ἔτος ἕκαστον ἐς αὐτὸ ἐσιᾶσι, viris quotannis dumtaxat semel. Pausanias Acad. cap. 31. Thebis etiam Dindymenae, quae mater deorum est, sacrariumμὶα ἐφ ἑκάστων ἐτῶν ἡμέρα τὸ ἱερὸν ἀνοίγειν νομίζουσιν, tantum uno quotannis die aperire fas fuit. Idem Boeot. cap. 25. [CELL.]
 In totum [annum] nefas visere. Tale erat Neptuni templum Martinae, ἔσοδος δὲ ἀνθρώποις οὔτε ποτὲ ἐς αὐτὸ ἦν, οὔτε ἄχρι ἡμῶν ἑστίν. Pausanias Acad. cap. 5.[CELLAR.]
 Quaedam viro non licet. Sacra bonae Deae, Cereris et Vestae. Lact. lib. III, cap. 20, sect. 4, ubi tres divas has conjungit. De bona Dea separatim Cicero Arusp. Resp. cap. 17. De Cerere Catanensi et Ennensi, Verrin. VI, cap. 45 et 49. [CELLAR.]--Ita edidit Heraldus, nihil quicquam monens de diversa scriptura exemplaris. Rigaltius vero testatur scriptum esse: Est, quo viro non licet. Quae lectio, si est vera, explicanda utique ut jubet Wopkenius, qui contra Davisium, qui conjiciebat: Est quo viro ire non licet, disputans,τὸ visere ἀπὸ κοινοῦ subaudit, quia non tantum visere locum, sed etiam visere ad locum dicunt Latini. Plautus in Casina III, 4: Viso huc, amator si a foro rediit domum, in Rud. V, 1, illam visam huc in Veneris fanum. Lucretius II, 360; et crebra revisit ad stabulum. Plura Juretus ad Symmach. IV, epist. 52, et Heinsius ad Ovidii Amor. II, 2 [LINDNER.]
 
 
-[0315C] {#pl.3.0315c}
+[315C] {#pl.3.315c}
 Absque feminis sacra. Herculis scilicet, Gellius l. XI, c. 6: Mulieres Herculaneo sacrificio abstinent. Causam affert Macrobius Saturn. I, cap. 12. [CELLAR.]
 Servo quibusdam caerimoniis interesse. Caerimoniis sacrorum Herculis, cujus rei neglectionem in Appio et Potiriis punitam tradunt Livius, IX, cap. 29, et Val. Maximus, lib. I, cap. 1, num. 17.
 Sacra coronat univira. Tertullianus de Monogam. cap. 17: Fortunae muliebri coronam non imponit, nisi univira; sicut nec Matri Matuta. [CELL.]
@@ -1628,89 +1627,89 @@ Non profanus. Non positum est pro nonne: cujus generis exempla multa collegit Gr
 Aut cui exta sunt obscoena demessa. Haec est lectio Rom. edit. et ms. reg. Unde Gelenius efficit testa. Et sane testa Samia Gallos genitalia sibi exsecuisse quidam tradiderunt. (Loca produxit Ramirezius in Pentecontarchi sui cap. 4. [HEUM.]) Scripsisse tamen Minucium existimo, aut cui execta sunt obscoena, demessa: quod Minucii stylum magis sapit. Lactantius enim non testa solum, sed etiam ferro messem istam factam indicat lib. V, cap. 9: Qui virilia sua ferro metant; et, quod est sceleratius, ut sint religionis antistites. [HERALD.] --Putant quidam testa corrigendum pro exta. Verum non videtur fuisse necessarium h. l. ut, quomodo exsectio illa fieret, ostenderetur. Mallem credere τὸ exta natum ex compendio vocis exsecta, qua voce quis τὸ demessa, quod sequitur, explicaverat, ac propterea delendum esse. Nisi forte putemus, extra honeste vocasse virilia, quod exstent, quod Rigaltius putabat, quo casu illud obscoena videretur glossa, nec τὸ exta jungendum. Quia tamen alibi hac notione usurpata exta videntur, malo priorem sententiam servare. [SCHEFF.]--Legit quoque testa Ramirezius in Pentecont. cap. 4, ubi pluribus locum istum illustrat. [GALLAND.]
 
 
-[0316B] {#pl.3.0316b}
+[316B] {#pl.3.316b}
 Quomodo Deum violat. Jac. Perizonius negativam particulam excidisse ratus, emendat: Quomodo non Deum violat; sed hac viri doctissimi correctione nihil est opus, si ad sententiae finem admirationis nota pingatur. [DAVIS.]--Et in hac interpretatione acquiescere debebat Heumannus, non rescribere: Quam impie Deum violat, qui hoc modo placat! Cicero de Amicit. cap. 2: Quomodo enim, ut alia omittam, mortem filii tulit! [LINDNER.]
 Procreare non facere. Non posset ante infinit. facere, sed aliud verbum supplendum, v. g. necesse haberet. Deo adscribitur, quod hominibus debebat. Caeterum infirma admodum est haec argumentatio. Possemus eodem modo argumentari: Si viros imberbes Deus vellet, posset procreare, non facere. [LINDNER.]
 
 
-[0316C] {#pl.3.0316c}
+[316C] {#pl.3.316c}
 Et vanae et perditae mentis. Scilicet homines, quod etiam subaudiendum erat in male sanos. Heumannus emendat: male sanas et perditas mentes ita desipere. Sed desipere in ista est desipientiam istis rebus prodere, ut Latini dicunt desipere intra verba. Potest etiam huic verbo inesse significatio praegnans, qualem annotavit Gronovius esse in verbo alludere. cap. 3, et explicari desipere et prolabi in ista. [LINDNER.]
 Heic defensio. Non est cur, vel cum Wopkenio legamus sic defensio, vel cum Heumanno verba, hic defensio . . . multitudo, ejiciamus. Verba enim cohaerent et sunt latina, et sententia aliis auctoribus satis trita. [LIND.]
 CAP. XXV.-- Attamen. Heumanus legit At enim. Ego nihil muto, valet Et tamen. Infra § 13: Et tamen ante eos, Deo dispensante, diu regna tenuerunt Assyrii; cap. 20: At nonnumquam tamen veritatem vel auspicia vel oracula tetigere; cap. 35: Et tamen admonentur hominum doctissimorum libris. [LINDNER.]
 
 
-[0316D] {#pl.3.0316d}
+[316D] {#pl.3.316d}
 Auspicata est. I. e. coepit. Sic § 3, haec prima sunt auspicia religiosae civitatis. Florus I, 1, 6, uter auspicaretur et regeret, adhibuere piacula. Adeoque retinendum contra Heum., qui delere volebat. [LINDNER.]
 Confluxerant. Scribo, quo fluxerant. [MEURS.] Sed, ut stylus Nostri in plurimis aliis locis est abruptior, sic nihil usitatius quam voculas ibi vel illuc hoc modo omitti. Videmus hoc ad ista Velleii II, 51, nihil in mora habuit, quominus (illuc) proveniret; et Justini, VII, 1, urbem Edessam . . . . occupavit, revocatusque . . . . regni (ibi) sedem statuit. Aptius praeterea hic confluendi quam fluendi verbum est. [WOPK.]
 Sine more rapuit. Alludit ad Virgilianum illud Aen. VIII, 635: Raptas sine more Sabinas. Sine more, sine exemplo; quod factum antea non fuerat, quod inauditum et inusitatum ante: ut contra, Virgil. Aen. IV, 57: Lectas de more bidentes. [RIGALT.]
 
 
-[0317B] {#pl.3.0317b}
+[317B] {#pl.3.317b}
 Id est, cum soceris suis. Haec verba glossematis suspecta habet Joan. Wowerus; eamque ob causam uncis inclusit Chr. Cellarius. Minus quidem recte, ut opinor: boni quippe auctores eodem modo passim loquuntur. Arnobius lib. VI, pag. 203: Deos, relictis sedibus propriis, id est coelo, non recusare nec fugere habitacula inire terrena. Julius Firmicus de Error. prof. Relig. pag. 1: Quatuor elementa esse principia creaturarum nemo est qui dubitet, id est ignem, aquam, aerem et terram; ubi voces ultimas perperam rejecit Joan. Wowerus: pari enim more Lactantius Div. Inst. lib. II. cap. 12: Empedocles . . . quatuor elementa constituit, id est, ignem, aerem, aquam et terram. Proletarium hoc est apud eos qui operam dant ut oratio sit perspicua, nec ullis ambiguitatibus involuta. [DAV.]--Cave assentiaris Wowero, haec verba exterminanti pro glossemate. Habent enim et elegantiam et emphasin quamdam. Eumdem in modum n. 5, scribit Noster: de manubiis, id est de ruinis urbium. Sic et cap. 36, Angelos, id est, ministros et nuntios Dei. [HEUM.]--Lampridius in Severo, cap. 6: Cum senatus frequens in curiam, hoc est aedem, Concordiae . . . . convenisset. [LINDNER.] --Verba, id est cum soceris suis, ideo hic necessaria sunt, quod iis Romuli scelus magis manifestum redditur. Vim igitur orationis auget. [GRUN.]
 
 
-[0317C] {#pl.3.0317c}
+[317C] {#pl.3.317c}
 Tutius. Qui meticulosius agit, minus plerumque est tutus, quam qui confidentius, siquidem talis, justitia causae suae fretus, ita agere creditur. Tutius plus dicit quam audacius. Sic cap. 29: Est eis tutius per Jovis genium pejerare. Infra, n. 11: Non castitas tutior. [LINDNER.]
 Captos cogere. Florus I, 15, 3: Qua victoria, tantum hominum, tantum agrorum redactum in potestatem, ut in utro plus esset nec ipse posset aestimare qui vicerat. Heumannus legit rapta congerere. [LINDNER.]
 Et postremis ducibus. Lege: Posthumis. [WOW.]--Merito illud postremis displicuisse Davisio puto tentanti posteris. Minore tamen mutatione etiam conjici posset post reges. [WOPK.]--Non puto mutationem necessariam esse. Neque enim video cur omnes, post reges, Romanorum duces postremos dicere minus liceat.[GRUNER.]
 
 
-[0317D] {#pl.3.0317d}
+[317D] {#pl.3.317d}
 Impiatum est. Impersonale. Impiare, polluere. Apuleius lib. I Metam.: Cruore humano adspersus atque impiatus. Prudentius Cathmer. VI, hymno ante somnum, vers. 35: At qui coinquinatum Vitiis cor impiavit. [CELLARIUS.] -- Impiatum, ut Tert. adv. Gnosticos, victoriatum et injuriatum. [WOWER.]--Chr. Cellarius edidit a Romanis. Sed nihil opus; cap. 23: Ut factum Aegyptio regi; cap. 27: Quae paulo ante tibi dicta sunt. [LINDNER.]
 Et tropaea. Ne dubites et delere. [HEUM.]
 Arma rapuerunt. Arma corripere pro sumere, phrasis Floro usu trita; videatur Index Freinshemii.[LINDN.]
 
 
-[0318B] {#pl.3.0318b}
+[318B] {#pl.3.318b}
 Et quos postulaverant. Et quos post lauream detriumphatos, etc. Sic emendari posse censemus, quod absque ullo sensu legitur in exemplari, et quos postulaverant. Apparent pristinae scripturae vestigia: quod postulaverant, sed abrasa est littera d, et superscripta littera s, ab antiqua etiam manu. [RIGALT.]--Sigis. Gelenius, Chr. Cellarius aliique ediderunt et quos post cladem triumphatos; sic etiam Jac. Ouzelius, nisi quod ille detriumphatos, unde Jac. Perizonius reposuit demum triumphatos; absque causa quidem sontica: alteram enim vocem adhibet Tert., Apolog cap. 27. Fulv. autem Ursinus multo propius ad ms. vestigia legit et quos populaverant; ut mihi mea blanditur conjectura pro qua rescribendum censeo, et quod postulaverant detriumphatis colere coeperunt. Justinus 2, 15. Veluti triumphatis Spartanis, a civibus excipitur. [DAVIS]--Suspicor, aliquem e modo allatis verbis hic adscripsisse in margine post victoriam, et inde postea factum esse absurdum illud postulaverant. Jam igitur sic legi oportet: et quos triumphatos, etc. [HEUM.]--Ego hoc verbum accipio de evocatione deorum. Evocare enim deos, nihil est aliud quam postulare, ut deserto populo, a quo adhuc culti essent, ad se transirent dii. [LINDNER.]--Legitur in editione Lugdunensi, ex anonymi cujusdam restitutione. Aut quos praepostere adjuverunt, qui triumphati coli coeperunt. An felicior D. Caillau, vel cum, Fulv. Ursinum secutus, afferat illud: quos populaverant, vel cum de suo proponat: prout voverant (PP Apostol. t. II, p. 92. 1842) , periti dijudicent. [EDD.]--Gronovius veteris codicis lectionem, quod postulaverant, haud dubie sinceram existimat. Nempe, inquit, in principiis belli, votis in Capitolio nuncupatis, ut ex illo contingeret triumphus, etiam sub pollicitatione numinum transferendorum. Alii aliter. [GALLAND.]
 
 
-[0318C] {#pl.3.0318c}
+[318C] {#pl.3.318c}
 Picus. Nescio quo errore inductus Cellarius crediderit Picum fuisse Faulni filium, Saturni nepotem, cum locus Virgilii ab ipso citatus aperte testetur Picum Fauno fuisse patrem, non filium. Et ipse, in notis ad Prudentii lib. I, in Symm. v. 244, scribit Saturni fuisse filium, Fauni patrem. [LINDNER.]
 
 
-[0318D] {#pl.3.0318d}
+[318D] {#pl.3.318d}
 Polumnus. In exemplari, Tertullianus lib. II ad Nat.: Item Voluntatis. Volumnum et Voletam. [RIGALT.]--Malo Pilumnus ac Picumnus, quam quod Rigaltius substituit, Volumnus. Pilumnus enim et Picumnus, ut ait Servius ad Aeneid. IX, 4, fratres fuerunt et dii, [CUZEL.]
 Cloacinam . . . Pavorem . . Pallorem . . . Febris. De cultu horum veterum Romae nascentis numinum cf. egregiam D. Greppo Disquisitionem in notis ad Octav. Edit. Lugdun, p. 261-270. [EDD.]
 Haec alumna urbis istius superstitio. Id est, haec sunt numina alumna Romae urbis. Numina alumna alicujus gentis sunt quae ab ea educata et enutrita sunt, et opponuntur diis peregrinis, quos aliquis populus suos fecit, assumpto eorum cultu ac religione. Heumannus scribit almae urbis istius. [LINDNER.]
 
 
-[0319B] {#pl.3.0319b}
+[319B] {#pl.3.319b}
 Acca Larentia. In editione Romana (et in ms.) est Laurentia. Priorem scripturam esse veram contendit J. Fr. Gronovius ad Livii I, 4. [HEUM.]
 Inter morbos Romanorum. Heumannus rescribit: inter probra Romanorum et deos. Nihil his opus, si interpungas: Haec alumna urbis istius superstitio (Pavor, Pallor, Febris), morbi (scilicet) et malae valetudinis sane; et (hoc est item) Acca Larentia et Flora, meretrices propudiosae. [LINDNER]
 
 
-[0319C] {#pl.3.0319c}
+[319C] {#pl.3.319c}
 Vel Diana Taurica. Sic edidi cum Sigism Gelenio et Chr. Cellario, ac ita rescribendum conjecit Jac. Perizonius, et quidem verissime. Des. Heraldus, Nic. Rigaltius et Jac. Ouzelius excudi curaverunt nunc Diana Taurica, quasi Juno scilicet eo nomine fuerit insignita. [DAVIS.]--Tam apertum est mendum et causa mendi, ut mirer Jac. Gronovium id propugnare sustinuisse.[LINDNER.] -- Nunc tamen leg. in ms. [EDD.]
 Ut quae. Rescriptum non male pro ms. et quae. [LINDNER.]
 Vesta sane nesciente. Quae si dea fuisset, non debebat nescire quae in templo suo gererentur, et, licet occulta, indicare. Jam vero numquam per Vestam, semper per homines flagitia earum virginum sunt detecta. Adeoque non erat cur Vestam consciam vererentur, modo homines fallerent, quam vero fallere tam erat facile, ut loquitur Ovidius in loco ab Rigaltio allegato: Vestae simulacra feruntur Virgineas oculis opposuisse manus. [LINDNER.]
 
 
-[0319D] {#pl.3.0319d}
+[319D] {#pl.3.319d}
 Conducuntur stupra. Edit. Rom. condicuntur. [WOV.]--Prorsus ita legendum: non enim stupra, sed mulieres stuprandae, data pecunia, conducuntur: at inter aras viri feminaeque de stupris paciscuntur et conveniunt. [DAVIS.]
 Adulteria meditantur Haec vox, quae vulgo deponens putatur, vim passivam, heic obtinet, ut et alibi, quemadmodum notavit G. J. Vossius Anal. lib. III, cap. 6, exemplis ab eo prolatis addi possunt sequentia. Cicero de Arusp. Resp. pag. 1990: Nihil non diu consideratum, ac multo ante meditatum. Ovidius Metam. lib. VII, 727: Meditataque paene reliqui Testamenta fide. Plinius Paneg. cap. 3: Gratioremque existimari, qui delubris eorum puram castamque mentem. quam qui meditatam carmen intulerit. Latinus Pacatus Paneg. XII, cap. 2: Aestus diu ante meditati, longeque prospecti sunt. Sic et Rufinus in vers. Recogn. Clementis lib. II, cap 26. [DAVIS.]
 
 
-[0320B] {#pl.3.0320b}
+[320B] {#pl.3.320b}
 Respublica summa. Non opus est ut vel reip. summa cum Wowero, vel, res summa cum Elmenhorstio reponatur. Cicero pro S. Roscio Amer. cap. 51: Quod summa respublica in hujus periculo tentatur. Hanc locutionem multis stabilivit vir egregius J. Fr. Gronovius ad Livii lib. XXVI, cap. 10. [DAVIS.]
 
 
-[0320C] {#pl.3.0320c}
+[320C] {#pl.3.320c}
 CAP. XXVI-- Testatus es. Heraldus, fortasse errore typorum. vitiose exhibet, testatus est. [LINDNER.]
 Solemnissimum tripudium est lectio Rom. edit. et ms. reg., pro qua Gelenius edidit solistimum. Sed, etsi solistimum tripudium prosperum augurium proprie dicitur, quod pueri norunt, fieri tamen potest ut scripserit Minucius solemnissimum; quia revera solemne id erat et usitatum augurium, cum auspicia ex avium volatu ipsius jam Ciceronis tempore in desuetudinem abiissent, quod ipse docet in libris de Divinatione. [HERALD]--Locum hunc Minucii attulit ac notavit quoque Brissonius libro I de Formulis, ubi omnem hanc solistimi tripudii disciplinam exsequitur p. 124. Et quamvis Gallicus interpres etiam reddat, le trépignement solennel des poussins, tamen nullum tale nec dictum fuit, nec intelligi potest, quum tripudium esset modo unius generis, nempe solistimum, quod idcirco intellexit Minucius, nullum solemnissimum.[GRONOV.]
 
 
-[0320D] {#pl.3.0320d}
+[320D] {#pl.3.320d}
 Et Paulus apud Cannas: tamen. Distingunt viri docti: et Paulus, apud Cannas tamen cum, etc. Sed vix equidem dubito quin sic sit transponenda copula habuit Paulus, et apud Cannas tamen, etc. Sic illud et adhibetur in praecedentibus: Quid Regulus? nonne auguria servavit et captus est? etc. Adde, quod etiam Minucium hoc modo exprimit Cyprianus de Van. Idol.: Missus est: et pullos edaces Paulus habuit, et apud Cannas tamen caesus est. [VOPK.]--Hoc ipso permoveor, ut abstinendum censeam a correctione non necessaria Solet enim subinde Cyprianus nonnihil immutare verba Minucii. Sic paulo post pro eo facilius et navigavit et vicit, Cyprianus ita: et eo facilius navigavit et vicit. [HEUM.]
 Romani populi. In ms. est cum majore reipublicae parte. Scriptum fuerat cum majore R. P. parte. Inde natus error. [MEURS.]
 C. Caesar. Supple C. Caesar, monitus, ne ante brumam in Africam navigia transmitteret . . . sprevit monita.[LINDNER.]
 
 
-[0321B] {#pl.3.0321b}
+[321B] {#pl.3.321b}
 In Africam navigia transmitteret. Vel omittenda est vox penultima, prout fecit Cicero de Divin. lib. II, cap. 24, quem Minucius exscripsit; vel legendum navigio transmitteret: nam in trajiciendi significatione navigia transmittere respuit latinitas. [DAVIS.]
 
 
-[0321C] {#pl.3.0321c}
+[321C] {#pl.3.321c}
 Eo facilius. Scribo felicius. [HEUM.]
 Qui proditum iri. Haec est verissima lectio, quam ms. reg. debemus. Legebatur antea, qui proditus est ipse ob monile ab uxore nescius. [HERALD.]
 Tiresias caecus. Davisius emoliendum τὸ caecus censebat. Non minus tamen ingratus est pleonasmus iste, quem illustrabat cap. 16 dicam equidem, ut potero, pro viribus. Et magna vis aliorum exemplorum convasari facillime posset. [WOPK.]
@@ -1718,158 +1717,158 @@ Qui. Necessario post τὸ qui deest του caecus ἀντίθετον.[MEURS.] 
 Cujus tunc cautum illud. Sic recte ediderat Gelenius. At in edit. Rom., cautum illuc, nullo sensu.[HERALD.]
 
 
-[0321D] {#pl.3.0321d}
+[321D] {#pl.3.321d}
 Industriam casus imitatus. Hoc repetiit Noster e Cicerone, qui lib. II de Divin., cap. 21: Potest igitur veritatem casus imitari. Huc et illud Favorini, philosophi, pertinet apud Gellium lib. XIV, cap. 1: Multa tentando nonnumquam imprudenter in veritatem incidunt. [HEUM]
 Vel petebat. Heumannus mavult gerebat. Ego, si quid mutandum putarem, mallem expediebat, quod habet Cicero lib. XIII, Ep. 31. Sed nulla opus mutatione. Simplex petere positum pro composito appetere. En Ciceronem de Nat. Deor. III, 23. Appetuntur, quae secundum naturam sunt, declinantur contraria. [LINDNER.]
 Vel, quae non sunt, videri. Hoc est, ut vel ea, quae non sunt, videantur. Etiam Nepos verba, quae ut sequi debebant, construit sequente infinitivo. Loca profert Jo. Joach. Vngnad ad Milt. cap. 7, 1. Heumanno ita scripsisse Noster videtur: praestigias edunt, ut videantur vel, quae non sunt. videri. [LINDNER.]
 
 
-[0322B] {#pl.3.0322b}
+[322B] {#pl.3.322b}
 Et eloquio et negotio Haec verba delet Heumannus. Puto nostrum respexisse ad Lucae XXIV, 19: Ὃς ἐγένετο ἀνὴρ προφήτης, δυνατὸς ἐν ἔργω καὶ λόγω. [LINDNER.]
 Sosthenes ms. reg.; sic etiam veteres Cypriani editiones; Sostanes cod. Baluz. et Grationopolit.; Hostanes Pamel. et cod. Turon.; Ostanes, Plin. Apul. Insignis Magus, Magorum praecipuus, inquit Augustinus lib. VI de Baptismo contra Donatistas, cap. ult., formam veri Dei negat conspici posse et Angelos veros sedi ejus dicit assistere; quem primus meminit Plinius lib. XXX, c. 1, eumque tradit Xerxi regi Persarum bellum in Graeciam inferenti adhaesisse, seminaque magicae artis sparsisse, orbemque universum, quaqua versatus est, infecisse. Cf cum Plinio et August loc. citatis. Apul. Apol. p. 449 et 554 ed. ad usum; Tertull. de Anima cap. 57; Tatian. Orat ad Graecos; Suidas v. ASTRONOMIA; Dion. Laert.; Selden. lib. 5, cap. 11, Proaem. cap. 2; Adr. Jun. Cf. not. in Tert. tom. II, col. 748, sqq. [EDD.]
 
 
-[0322C] {#pl.3.0322c}
+[322C] {#pl.3.322c}
 Sed veri. Scilicet esse, ejusque venerationi novit assistere. Hostanes ergo tradidit non modo existentiam Angelorum, sed officia etiam. Jam facile erit agnoscere viros eruditos, Ursinum, Davisium et Heumannum, sine causa copulam Quae ejicere et scribere et Angelos . . ejus venerationi n. a. [LINDNER.]
 
 
-[0322D] {#pl.3.0322d}
+[322D] {#pl.3.322d}
 Etiam daemonas. Aut daemonas rescribere gestit Davisius: quae correctio manifesto falsa. [HEUM.]
 Ex qua monet etiam nos procupidinem amoris. Ita ms. cujus vestigia secutus Rigaltius edidit: ex qua movel etiam in nos p. a. Gelenius et Heraldus: ex qua manare etiam in nos procupidinem amoris dicit, et informari et labi pectoribus humanis. Alii, manet etiam in nos porro cupido amoris. Minus commode. Davisius vero: monet etiam nasci pruriginem amoris; nova enim, inquit, et inaudita vox procupido. Idque sane magis placet. [GALLAND.]--Davisius, ex qua movet etiam nos per cupidinem amoris. Heumannus, ex qua manent etiam in nos per cupidinem amores. Sed haec vix sine tautologiae vitio consistere queunt. Quid enim est affectus fingere et ardorem cupiditatis infundere aliud quam amorem monere? Adeoque retinuimus lectionem Heraldi, hoc tantum observato, ut legi velimus in eos hoc sensu: Plato vult ex ea terreni ponderis admixione manare in eos spiritus sive daemones procupidinem, h. e. πρόληψιν, quamdam amoris. Loquitur ex sententia Patrum, qui statuebant Angelos quosdam, mulierum amore captos, cum iis concubuisse. Ne quis ergo miretur angelos, tam impuro amore coinquinatos, hoc inde esse affirmat, quia daemones non essent spiritus completi, sed substantia quaedam inter corpus et spiritum media, et ex ea terreni ponderis admixtione manare in eos procupidinem amoris, quae esse non posset, si toti essent coelesti levitate concreti. [LINDNER.]
 
 
-[0323B] {#pl.3.0323b}
+[323B] {#pl.3.323b}
 Illabi. Ita rescripserunt critici pro ms. labi. [LIND.]
 CAP. XXVII.-- Daemones. Ejicio glossema. Nam τὸ daemones a lectore quodam interpretamenti vicem ad oram notatum, ab aliis postea in textum receptum est. [MEURS.] --Hanc vocem, tamquam lossema, perperam rejiciunt Fulv. Ursinus et Jo. Meursius, eosque duces secutus Chr. Cellarius, qui eam prorsus eliminavit. Omnino tamen est retinenda, eoque modo passim loquuntur auctores. Justinus martyr Apol. I, 71, ed. Oxon. Ἤκουσαν διὰ τοῦ ἄλλου προφήτου Η ΣΑΙΟΥ λεχθέν. Ac Apol. II, 6, πολλοὶ τῶν ἡμετέρων ἀνθρώπων ΤΩΝ ΚΡΙΣΤΙΑΝΩΝ. Vide et Athenagoram Legat. pro Christ. cap. 22, p. 101. [DAVIS.]
 
 
-[0323C] {#pl.3.0323c}
+[323C] {#pl.3.323c}
 A philosophis. Tollendum, glossema scilicet, inquit Heum. Sed merito locum suum tuetur, quia non solum Magorum et Platonis, sed etiam Socratis § 8, mentio fit. Hoc addo et a Platone explicandum esse per et imprimis. Marc. XVI, 7: Ε ἴπατε τοῖς μαθηταῖς αὐτοῦ ΚΑΙ Πέτρω. Actor I, 14: Σὺν γυναιξὶ ΚΑΙ Μαρία.[LINDN.]
 Consecrati delitescunt. Cyprianus de Idolor. Van. cap. 4, legit consecratis delitescunt: cujus codices ad exemplar Minucianum corrigendos existimavit Jo. Meursius; at Furv. Ursinus ex Episcopo Carthaginensi Felicem emendat, et me quidem habet assentientem; statuae enim, ut vim aliquam haberent, certo modo consecrari debuere. Vicina sunt, quae de talismanibus narrant Orientales. Vide Th. Stanleium, Philos. Orient., lib. I, sect. 2, cap 27, edit. Cleric.[DAVIS.] --Equidem neutrum ex altero corrigendum puto. Qui enim, nisi daemones, sub statuis consecrantur. Eodem modo dicere possum: Venenum sub cibo comestum delitescit; et: Venenum sub cibo comesto delitescit [LINDN.]
 
 
-[0323D] {#pl.3.0323d}
+[323D] {#pl.3.323d}
 Dum inspirantur . . . vatibus. Haud dubius lege inspirant. Sic cap. 16: Magi daemonibus aspirantibus et infundentibus praestigias edunt. Lactant. II, 14, 10: Magorum ars omnis ac potentia daemonum aspirationibus constat. Apuleius de deo Socratis, pag. 45: Daemones curant vel somniis conformandis . . . . . vel oscinibus erudiendis, vel vatibus inspirandis. [HEUM.]--Ex his locis simul liquet legendum esse: dum inspirant interim vates. Quod si est, non video, qui minus passivum locum habere possit: dum inspirantur (ab iis) vates. [LINDNER.]
 
 
-[0324B] {#pl.3.0324b}
+[324B] {#pl.3.324b}
 Ut et nescientes. Miror ex tanto interpretum numero neminem vidisse particulas ut et transponendas esse Sensus est: daemones falluntur et fallunt, et ut nescientes sinceram veritatem, h. e. ut tales, qui sinceram veritatem nesciunt, adeoque falluntur; et quam sciunt in perditionem sui, non confitentes, adeoque fallunt. Daemonibus adscribebant Patres cognitionem non modo non superiorem humanae, sed ne parem quidem. Augustinus lib. I, contra Acad. cap. 6: Ab hujus aeris animalibus quibusdam vilissimis, quos daemones vocant, nos superari acumine ac subtilitate sensuum posse concedo, ratione autem, nego. Et alio loco: Absit ut ista considerans, animus veraciter religiosus et vero Deo subditus, ideo arbitretur daemones se ipso esse meliores, quod habeant corpora meliora . . . . Sed, sicut his omnibus animalibus ratiocinando et intelligendo meliores sumus, ita etiam daemonibus bene atque honeste vivendo meliores esse debemus. Admodum cavere daemones ne quid in perditionem et turpitudinem sui faciant, colligimus ex isto capite: Daemones victi dolore, quod sunt eloquuntur: nec utique in turpitudinem sui, nonnullis praesertim vestrum assistentibus, mentiuntur. [LINDNER.]
 
 
-[0324C] {#pl.3.0324c}
+[324C] {#pl.3.324c}
 A coelo deorsum gravant. Indita vitiorum terrena gravitate animum, ne ad Deum elevetur, detrahunt.[CELLAR.]
 Ad materias avocant. Ita edidit Heraldus, et ita invenisse in ms. regio putatur. Heumannus in ms. materiam esse (falso) testatur: quod vero, unde habebat, nescio. Suspicor quod ab Rigaltio. [LINDNER.]
 Omnes inquietant. Sic veteres membranae, ut testatur Nic. Rigaltius. At Cyprianus de Idol. Van., pag. 14, legit somnios inquietant, cum quo faciunt Meursius, Ouzelius et Cellarius: ac, ut videtur, rectissime, Lactantius, qui ex nostro sua adumbravit, Div. Instit. lib. XI, cap. 14. Qui (daemones) quoniam sunt spiritus tenues et incomprehensibiles, . . . morbos ciunt, somniis animos terrent. [DAVIS.]
 
 
-[0324D] {#pl.3.0324d}
+[324D] {#pl.3.324d}
 Remissis quae constrinxerant. Desinunt laedere, ut curasse videantur, Tertullianus Apol. cap. 22. Sic in ms. legebat Cyprianus, non remissus, ut et edidere Sigism. Gelenius aliique. [RIGALTIUS.]
 Hi sunt et furentes, etc. Non voluit Minucius ipsos daemonas significare, sed homines a tetris istis spiritibus obsessos vexatosque. Fortasse proinde legendum: Hinc sunt et furentes: quos postea vates absque templo vocat Noster; quod, ut vates in templis, sic hi in vicis et plateis insaniebant et rotabantur. Vid. Clement, Recognit. lib. V, cap. 13, ac Homil. IX, cap. 7, nec non Origenem contra Celsum lib. VIII, pag. 333 sqq.; et Prudentium Perist. v. 1063. [DAVIS.]-- Hi sunt et furentes. Locus est vexatissimus, cui sic medelam afferro: Hi (de quibus adhuc dixi, quorum membra daemones distorquent) sunt furentes, quos in publicum videtis excurrere (intelligit obsessos: sed hi non soli a daemonibus agitantur); vates et ipsi in templo (qui in publicum non excurrunt) sic insaniunt, sic bacchantur, sic rotantur (eodem modo se gestiunt quo obsessi). Par et in illis instigatio daemonis (Vates inspirati etiam a daemonibus instigantur), sed argumentum dispar furoris. In obsessis scilicet est, ut, remissis quae constrinxerant, curasse videantur; in inspiratis, ut afflatu suo auctoritatem quasi praesentis numinis consequantur, et homines, futurorum curiosos, sibi assuescant. Age, aliorum interpretationes videamus. Heumannus ita: Qui et ipsi vates sunt, licet in templo calescant, agitante daemone. Scomma perelegans; scias vero, lector, interpunctionem hic emendandam esse, statuendumque post excurrere comma, post templo colon. [WOPKENIUS.]--Interpungendum puto: vates. Et ipsi absque templo . . . rotantur. Porro, quia non de daemonibus ipsis, sed hominibus obsessis loquatur Minucius, legebat Davisius: Hinc sunt et furentes, etc. Sed plane de daemonibus ipsis loqui auctorem existimo, nec alio referri posse ista et ipsi absque templo, etc. nihilque usitatius est, quam ut de spiritus daemonibusque loquantur auctores, tamquam de hominibus per illos instigatis, Marc. III, 3. Cellarius: Si daemones, inquit, qui in templis sub statuis delitescunt, et suos agitant, movent sacerdotes, aut hi ab illis moveri simulant, pro diis habentur: aeque omnes furiosos, qui extra templa idem rotando et jactando faciant, pro diis haberi posse. Heraldus: Legendum existimarim, Vates et ipsi in templo. Nam ejusmodi vatum in templis ipsis agitationes observabamus ad Tertulliani Apolog. ex Julio Firmico. Grunerus: Interpunctionem solam muto, hunc in modum: Hi sunt et furentes, quos in publicum videtis excurre; vates et ipsi absque templo: sic insaniunt, etc.[LINDNER.]
 
 
-[0325C] {#pl.3.0325c}
+[325C] {#pl.3.325c}
 Plerique pars vestrum. Minime placet Rigaltii conjectura, legentis: Haec omnia sciunt plerique, pars vestrum ipsorum, daemonas, etc. Gelenius, Heraldus et Cellarius ediderunt: omnia sciunt plerique vestrum. Male: nam vocem commodam praetermittunt. Omnino rescribendum: Haec omnia sciunt pleraque pars vestrum. Sallustius Jugurth. cap. 18: Africae pars inferior pleraque a Numidis possessa est. Sic et Juvencus Hist. Evang. lib. I, pag. 9: Istius hic populi partem pleramque reverti Ad verum suadebit iter. Nec quisquam constructionem miretur: nam pars nomen est multitudinis. Virgilius Aen. I, 212: Pars in frusta secant Ovidius Metam. I, 244: Dicta Jovis pars voce probant. Videsis Adsonium in Thalete VI, 27. [DAVIS.]--Ordinaria verborum horum constructio haec est: Plerique vestrum sciunt ipsos daemonas haec omnia de semetipsis confiteri. Nec rara est apud optimos scriptores talis duorum commatum implicatio. Caeterum, cum in ms. codice ita exaratum reperiatur plerique pars vestrum (quod a Gronovio defendi non mirabitur, qui eum novit). Davisius hunc in modum legi jubet: pleraque pars vestrum. Verum nimis aspera hinc existit oratio: qualis tribui Minucio nostro non debet. Et fortasse erravit Rigaltius, in ms. ita esse docens. Certe Heraldus, qui eumdem codicem suis usurpavit oculis, verbolum pars ibi non vidit: nisi forte manifestum mendum indicare noluit. [HEUM.]
 
 
-[0326B] {#pl.3.0326b}
+[326B] {#pl.3.326b}
 Tormentis verborum. Legebatur antea, et meritis verborum, quae lectio nihil habebat incommodi. Sed ms. regii lectio, praeterquam quod videtur commodior, adstipulatorem etiam habet Cyprianum, hac in re Minucii imitatorem. Ad Demetrianum: Quando a nobis adjurantur et torquentur spiritualibus flagris, et verborum tormentis, de obsessis corporibus ejiciuntur. Lactantius, V, 22: Sic extorti et cruciati virtute divini numinis exululant. [HERALD.]
 Ipsis testibus. Teste viro docto in Miscell. Observ. 1734, vol. IV, p. 423, in ms. exstat credite f:ssis, quamvis aliquatenus hoc f:ssis deletum sit: et haec verba: de se verum confitentibus solummodo inter versus sunt (utique, sed eadem manu. [EDD.]). Unde quidem ille conjectabat, Ipsis testibus esse eos daemonas credite fassis. Sed in tali lectione illud testibus longe melius abesset: tautologicum enim nimis, nimisque durum hoc videtur. Malim itaque: ipsis testibus esse eos daemonas credite de se verum fassis. [WOPK.]-- Esse eos daemonas Manifestum glossema. [HEUM.]
 
 
-[0326C] {#pl.3.0326c}
+[326C] {#pl.3.326c}
 Inviti miseri corporibus inhorrescunt. Ita ms. daemones adjurati in corporibus inhorrescunt. Idem est quod Jacobus II, 19 dicit: Καὶ φρίσσουσι. Et est hic primus fructus exorcismi. Tum vero exsiliunt, idque inviti, ut Luc. IX, 39: Καὶ ἐξαίφνης κράζει καὶ σπαράσσει αὐτὸν μετὰ ἀφροῦ καὶ ΜΟΓΙΣ ἀποχωρεῖ. Et Noster cap. 12, invitus, miser, infirmitatis argueris, nec fateris. [LINDN.] --Malim inviti miseris corporibus inhorrescunt. Obsessa corpora Cyprianus dixit. Mirum porro legendum visum fuisse viro docto in Miscell Obs. l. d. miseri inhorescunt, e corporibus vel exsiliunt, etc. Ut enim sensu plano ac facili hic adhibetur phrasis, corporibus inhorrescere, sic in his et vel exsiliunt, etc. commodissime subauditur inde vel ex iis c. nec tale quid praefigebat Cyprianus IV, 7. [WOPK.]--Legendum hoc modo: Victi in miseris corporibus inhorrescunt. [HEUM.] --Alii, legunt, inhaerescunt. [LINDNER.]
 
 
-[0326D] {#pl.3.0326d}
+[326D] {#pl.3.326d}
 Et quem metueris, infestare. Jacet prorsus et flaccescit oratio, nisi rescribatur: et quem oderis, infestare; prout conjecit Joan. Freinshemius ad Curtii lib. X, cap. 8. Quae quidem emendatio Jac. Gronovio merito probatur. Adi Hieronymum Columnam ad Ennii Fragm, pag. 298, et Janum Gruterum ad Publii Syri vs. 37. [DAVIS]--Assentior. Origo namque mendi est in propatulo. En prope similem Taciti gnomen in Vita Agricolae, cap. 42: Proprium humani ingenii est odisse quem laeseris. Prorsus vero similiter, ut Minucius noster loquitur apud Ciceronem lib. II de Offic., cap. 7. Ennius: Quem metuunt, oderunt: quem quisque odit, perisse expetit. [HEUM.]
 
 
-[0327B] {#pl.3.0327b}
+[327B] {#pl.3.327b.2}
 CAP. XXVIII.-- Quam autem iniquum sit. Ita optime in ms. regio. Antea legebatur: Quantum autem vitium sit. Tangit eam iniquitatem Minucius, quam pluribus exagitat Tertullianus in Apolog. [HERALD.]
 Incognitis et inexploratis, scilicet rebus. Plene est apud Ciceronem pro Caecin. 29: Dum, incognita re, judicare voluisset. Virgilius Aeneid I, 519: Sed res animos incognita turbat. Adeoque non erat cur Lud. Carrio Emend. II, cap. 18 rescriberet de incognitis, et Meursius in incognitis. [LINDN]
 
 
-[0327C] {#pl.3.0327c}
+[327C] {#pl.3.327c}
 Idem fecimus. Sic ms. Fuimus impress. [EDD.]--Scribo, iidem. [MEURS.]--Scribe idem fecimus. Praecedit enim quod facitis. [WOPK.]
 Ventilari. Heumannus scribit venditari, et sequens et delet. [LINDNER.]
 Indicii gratiam. Ita ediderat Gelenius optime. At Rom. editio judicii. Male. Gelenii editionem confirmat ms. reg. An autem id est, quod significabat Tertullianus Apologet., cap. 7: Quis talia facinora, quum invenisset, celavit aut vendidit ipsos trahens homines? ut vendere eo loco dicat, accepto pretio indicare. Diximus nobis non liquere. [HERALD.]
 Malum autem. Hoc est: nec intelligebamus malum adeo non esse, ut potius Christianus reus nec erubesceret, etc. Actionibus enim malis inest pudor quidam naturalis conjunctus cum timore. [LINDN.]
 
 
-[0327D] {#pl.3.0327d}
+[327D] {#pl.3.327d}
 Unum solummodo . . . . poeniteret. Haec constructio licet insolens possit videri, bonis tamen auctoribus haud ignoratur. Cicero Tuscul. lib. V, cap. 28: Sapientis est enim proprium, nihil quod poenitere possit, facere. Idem de Invent. lib. II, pag. 66, Utrum id facinus sit, quod poenitere fuerit necesse. Videsis A. Gellium Noct. Att. lib. XIII, cap. 2 [DAVIS.]
 Aliquos. Delendum videtur. Lactant. V, 1, 2. [HEUM.]
 Suscipiebamus. Ex foro verbum. Suscepti enim clientes. Servius ad illud Aeneid. VI. 609: Et fraus innexa clienti; Vult, inquit, intelligi praevaricatores qui patroni sunt clientium, quos nunc SUSCEPTOS vocamus. [WOWER.]
 Miserantes eorum. Misericordia in eos permoti, quorum vitam servare studebamus. Heumannus scribit miserentes. [LINDN.]
 
 
-[0328B] {#pl.3.0328b}
+[328B] {#pl.3.328b}
 Ut torqueremus Sic ms. At Romana jam in editione rescriptum ut urgeremus. Recte. Ac statim, hoc urgere usurpatur iterum. [HEUM.]
 Videlicet ne perirent. Innuit commodum, quod ex illa negatione ad eos redundare deberet. Etiam chirurgus, miserens aegri, membra amputat, secat, urit, ne videlicet pereat. [LINDN.]
 
 
-[0328C] {#pl.3.0328c}
+[328C] {#pl.3.328c}
 Malo pressus et victus. Nihil opus ut cum Heumano rescribamus, dolore oppressus et victus. Scilicet cogitaverat vir doctus de malo non physico, sed morali. Malum autem pro poena et dolore dici omnibus probatur lexicis. Premere vero pro opprimere dixit etiam Quinct. Instit. Orat. lib. III, cap. 2, p. m. 407: Varenus, qui in omnibus publicis malis premebatur: nam et damnatus est. Cicero Tuscul. 2, 17: Quis autem non miser modo tunc, quum premetur summis doloribus, si in his est summum malum. [LINDN.]
 Nos sensisse et egisse, quae sentitis et geritis. Vel cum anonymo Parisiensi propter sequens geritis rescribendum est gessisse; vel, quod mihi praeplacet, propter antecedens egisse, pro geritis scribendum agitis. [HEUM.] --Alterutro scilicet opus esset, si non liceret verbum aequipollens in locum alterius substituere.[LINDN.]
 
 
-[0328D] {#pl.3.0328d}
+[328D] {#pl.3.328d}
 Quum, si ratio, non instigatio daemonis judicaret urgendi magis. Ms. urguendi: male editum erat arguendi. Supple quum urgendi Christiani erant vel essent[CELLAR.] --Heumannus τὸ magis ejecit, quod valet potius, cap. 5, et scribit urgendum esset. [LINDN.]
 Nec tamen mirum, cum omnium fama. Si nihil heic omissum est in exemplari, tota periodus ita constituenda est ut aliquis sensus eliciatur: His enim et hujusmodi fabulis iidem daemones ad exsecrationis horrorem imperitorum aures adversus nos referserunt. Nec tamen mirum. Cum hominum fama, quae semper insparsis mendaciis alitur, ostensa veritate consumitur, sic est negotium daemonum; ab ipsis enim rumor falsus et seritur et fovetur. Illa autem verba, cum hominum fama, annecti debent istis, sic est negotium daemonum. Ut clausula sic accipiatur: Nec tamen mirum. Sic est negotium daemonum cum hominum fama, quae, etc. Hominum intellige, Christianorum. In ms. legitur, omnium. [RIGALT.] --Bene Rigaltius. quum pro omnium, reponit hominum: sed male, cum id de Christianis intelligi vult, ut jam monuit V. C. Jo. Fr. Gronovius Observ. in Eccl. script., cap. 7, ubi totum hunc locum ita restituendum censit: Nec tamen mirum, quum hominum fama quae semper insparsis mendaciis alitur, ostensa veritate consumitur, sit et negotium daemonum: ab ipsis enim rumor falsus et seritur, et fovetur. Hoc est, eo interprete: Fama illa, hominum oribus jactata et propagata, quae semper alitur et crescit mendaciis, quaeque veritate patefacta evanescit, eadem hominum fama est ipsorum daemonum negotium et opus: horum est auctoritas et instinctus, illorum ministerium.[OUZEL] -- Nec tamen mirum. Primus huic loco manus medicas attulit Rigaltius, cum pro omnium, quod est in ms., reponi hominum, scilicet Christianorum, hoc sensu: Nec tamen mirum. Sic est negotium daemonum cum hominum fama, quae, etc. Propius veritatem attigit J. F Gronovius in cap. VII Obs. eccl. p. 81, qui itidem pro omnium rescribit hominum, sed maligne sentientium paganorum, sed hominum in universum, quod probo. Cum autem, pro sic est, rescribit sit et, in eo me non habet consentientem. Arbitror itaque scriptum esse si est. Sequitur enim, in primis apud Terentium si, quando praecessit non mirum est. Sic Hecyra IV, 4, 87: Non mirum fecit uxor, si hoc aegre tulit. Andr. IV, 1, 27. Quid istuc tam mirum, si de te exemplum capit. Sensus est: Si hominum tantum fama esset, quae de nobis tam nefanda loqueretur, mirari fortasse aliquis posset, qui fieret, ut non aliquando, ostensa veritate, consumeretur. Sed mirandum non est. Est enim negotium daemonum, a quibus rumor falsus non modo seritur, quod et in hominum fama fieri novimus, sed et fovetur, ne aliquando consumatur. Heumannus rescribit: Cum communis fama, quae semper inspersis mendaciis alitur, ostensa veritate consumitur, sit negotium daemonum. Grunerus: Cum omnium fama, quam semper insparsis mendaciis alitur, tam ostensa veritate consumitur, sic esse negotium daemonum. [LINDNER.]
 
 
-[0329C] {#pl.3.0329c}
+[329C] {#pl.3.329c}
 Cum vestra vel Epona scriptum in ms. reg. Ed. Rom. vel Hippona. Sane scriptum puto a Minucio, cum vestra Epona, et notatum ab aliquo ad marginem vel Hippona. Eponam autem scripsisse veteres, pluribus ostendit Adrianus Turnebus in Advers. [HERALD.]--Non igitur debebat Gronovius filius, Vesta scribere pro vestra. Solam enim Eponam hic nominatam esse a Minucio, laudatus modo Tertulliani locus, qui ei fuit ob oculos, facile persuadet. Inspice et alterum simillimum locum Tertulliani Apolog., cap. 16. De Epona vid. et Tomasini liber de Donariis, cap. 1. Non Eponam, sed Equonam dictam fuisse deam hanc, audacia non ferenda statuit Barthius Advers. lib. XXVI, cap. 2, et lib XXXVII, cap. 1. [HEUM.]--Cum particulae vel efficaciam non sentirent interpretes, varie ingenio indulserunt. Voculae ejus vim deinceps posita dec arabunt. Tertullianus Apolog. 23, Quod vel ex pabulis eorum . . . . . intelligi debet. Terent. Heaut. III, 3, 7: Vel heri in vino, quam immodestus fuisti! Cicero ad Diversos VII, 15: Quam sint morosi, qui amant, vel ex hoc intelligi potest. Forte nemo de integritate loci dubitasset, si scripsisset Minucius: vel cum Epona vestra. Sed iste verborum positus morari nos non debet, quum et supra cap. 11: Vel ut exemplo crederemus, pro ut vel. Et ita fere Cicero de Orat. II, 27: Haec sunt omnia ingenii vel mediocris, pro vel ingenii m. [GRUNER.]--Inscriptionem, quae de hac Dea Soloduri apud Helvetios legitur, affert Jo. Georg. Keyssler in Itinerario epist. 19. p. 123. [LINDN.]--Quae exstant de dea Stabularia sive in testimoniis veterum, sive in monumentis epigraphicis vel pictis, vel aere fusis, vel numismaticis, disertissime collegit idem jam merito laudatus D. Greppo, in not. ad edit. Lugd., p. 275-288.[EDD.]
 
 
-[0330B] {#pl.3.0330b}
+[330B] {#pl.3.330b}
 Devotatis. In ms. est devoratis, quod locum fueri posset, si quis ostenderet Isidem asinos devorasse vel in sacrificiis asinos fuisse adhibitos, quia sacrificiorum partem sacris operantes comedebant. Quod, quia a nemine, quod sciam, est factum, Meursius rescripsit: devotatis, quod est, vel consecrare, vel devotum se asinis et Isidi esse ostendere. Heraldus: denotatis, id est: asinum, Isidis gerulum, simul cum Iside religiosa denotatione colitis. Nic. Heinsius in Syll. epist. t. IV, p. 260, adoratis. Wopkenius: religione decoratis, i. e. dignamini, cohonestatis. Rigaltius et Heumannus decoratis quia asino, Isidem pretiose ornatam gestanti, circumdata fuerunt minoris pretii ornamenta. et Ovidius Fast. VI, 311 et 317, Coronatos et ornatos asinos tales memorat. [LINDNER.]
 
 
-[0330C] {#pl.3.0330c}
+[330C] {#pl.3.330c}
 Boum capita. Non in religionibus externis et Aegyptiis, sed Romanis, unde omnes aras videmus his capitibus esse obsitas, immo serta velut inter columnas templorum confecta. Sic caput vervecis, aquilae, leonis, ad fasces ornandos, bovis ad alia ornamenta cernimus in sepulchro M. Antonii Antii Lupi, apud Bellorium in Sepulchris. Etiam tale bovis videtur incusum nummo Sardinorum sub Gordiano apud Erizzum, p. 512. Sed rem Romanam confirmat aspectus monumenti Caeciliae Metellae, Cretici filiae, quod notum est. [GRONOV.]
 Vultus. Sic est in ms. et explicari potest per appositionem. Nam vultus caninus erat Anubis, vel Cynocephalus. Vultus leonis erat Frugifer ille cujus mentionem facit Arnobius, lib. VI, p. 196, in loco a Cellario citato. Alii legunt, leonum et canum vultu (subaudi) mixtos. Cui emendationi patrocinatur Tertullianus Apolog., cap. 16: Illi debebant adorare statim biforme numen, quia et canino et leonino capite commixtos, et de capro et de ariete cornutos . . . deos receperunt. [LINDN.]
 
 
-[0330D] {#pl.3.0330d}
+[330D] {#pl.3.330d}
 Iidem Aegyptii cum plerisque vobiscum. Miror locum hunc tam foede corruptum voluisse edere, cum editiones aliae hic bene sese habeant, ut Parisiens. in qua sic legitur: Cum plerisque vobis, non vobiscum. [SCHEFF.]
 Strepitus per pudenda corporis expressos. Rom. crepitus. Petronius tamen strepitum obscoenum dixit. Alex. Aphrodis., lib. I, Prol. 164, ἀποπορδη. Ridicula autem haec superstitio nota ex verbis Catonis apud Festum, Prohibere comitia. [WOWER.]
 Contremiscunt. Editio Rom. habet extremiscunt. Male. [HEUM.]
 Ista impudicitiae, pro ista impudicitia. Paulo infra id in se pessimi facinoris admittunt; cap. 2, 4: id temporis; 3, 6: id loci. Heumannus impudicitiae tollendum esse pronuntiat. [LINDNER.]
 
 
-[0331B] {#pl.3.0331b}
+[331B] {#pl.3.331b.2}
 Sexus omnis. Deleo omnis, quod facile irrepsit, cum sequatur omnibus. Cave omnis mutes in femineus. De utroque enim sexu loquitur auctor noster. [HEUM.]--Lactant. VI, 23, 10: Non sufficit sexus a Deo datus, nisi etiam suum sexum profane ac petulanter illudant. Idem I, 20, 25: Nulla pudicitia, libidinibus effraenatis omnem sexum, et omnes corporis partes contaminantibus. [LINDNER.]
 Impudicitia vocatur urbanitas. Similiter Curtius V, 1, 38: Apud matronas et virgines Persarum comitas habetur vulgaris corporis vilitas. [HEUM.]
 Facinoris. Rigaltius in exemplari mali esse testatur. Heraldus tamen nihil monet. Heumanno neutrum probatur, et scribit id in se facinoris admittunt. [LINDNER.]
 Nec cogi servitus durior. Ulpianus. Lege 2 Digest. De his qui sui vel alieni juris sunt, etc.: Si dominus in servos saevierit, vel ad impudicitiam turpemque violationem compellat: quae sint partes praesidis, ex rescripto divi Pii ad Aelium Marcianum, proconsulem Boeticae, manifestabitur, cujus rescripti verba haec sunt: « Dominorum quidem potestatem in suos servos illibatam esse oportet, nec cuiquam hominum suum jus detrahi, sed dominorum interest ne auxilium contra saevitiam vel famem vel intolerabilem injuriam denegetur his qui juste deprecantur. Ideoque cognosce de querelis eorum qui ex familia Julii Sabini ad statuam confugerunt: et si vel durius habitos quam aequum est, vel infami injuria affectos cognoveris, veniri jube, ita ut in potestatem domini non revertantur. » Vide Leg 14 Cod. Just. de Episcopali Audientia; Senecam lib III de Benefic., cap. 20; Phocium, Nomocanon., tit. 13, cap. 22. [ELMENH.]
 
 
-[0331D] {#pl.3.0331d}
+[331D] {#pl.3.331d}
 CAP. XXIX.-- Deum credi. Construe: aut noxium meruisse credi Deum, aut terrenum potuisse credi Deum. [LINDNER.]
 Aegyptii sane. Pro sane rescribi Saitae vult Jac. Gronovius. Assentiatur qui volet. [HEUM.]
 Honor verius. Cave cum Humanno verius deleas, hic pernecessarium. Duae propositiones uno eodemque verbo cohaerent:
 Quum et praeclaro viro honor verius praebeatur.
 
 
-[0332B] {#pl.3.0332b}
+[332B] {#pl.3.332b.2}
 Quum et optimo amor dulcius praebeatur.[LINDNER.]
 Cruces etiam nec colimus, nec optamus. Non est cur codicem ms. deseramus, qui refert optamus. Ut enim crucibus affici non optabant veteres Christiani. sic nec eam poenam subire recusabant, potius quam religioni suae nuntium remitterent. Ausonius in Orat. Matut., v. 73: Nec timeat mortem bene conscia vita, nec optet Idem Periandro, v. 3, pag. 290: Mortem optare malum, timere pejus. [DAVIS.] --Lege ornamus. Contra gentes disputat, quibus mox ornatas cruces objicit. [GRUNER.] l. c. pag. 246,-- Cruces nec colimus. Christianis vitio vertebat Caecilius quod crucem colerent. Hinc supra, cap. 9, crucis ligna feralia Christianorum caerimonias vocabat. Et cap. 12 clarius adhuc crucis cultum Christianis objiciens: Ecce, inquit, vobis jam non adorandae, sed subeundae cruces. Quando igitur Caecilio haec objicienti Minocius respondet, cruces non colimus, de cultu sane absoluto quem Caeciliana objectio prae se ferebat, ejusmodi verba esse accipienda noscuntur. Perinde ac si dixisset Minucius: Cruces non ita colimus Christiani, ut crucibus ipsismet honorem cultumque tribuamus; quemadmodum quidem vos ethnici vestra colitis simulacra. Atque hanc esse auctoris nostri sententiam, ex iis liquet quae statim subdit, eam ipsam accusationem in gentiles retorquens: Vos plane qui ligneos deos consecratis, cruces ligneas, ut deorum vestrorum partes, forsitan adoratis. Videsis Diar. Erud. Ital. tom. XXVII, pag. 391 seq; et adi VV. CII. Orsi. Histor. eccl. lib. VI, § VII; ac Trombellium de cultu SS. tom. II. part. III. pag 373. [GALLAND.]
 
 
-[0332D] {#pl.3.0332d}
+[332D] {#pl.3.332d}
 Cantabra, vexilla militum. Vide Tertull. ad Nat. I, et quae ibi notantur, et quae alibi, eodem tomo, D. Le Nourry disseruit. [EDD.]
 Pura mente. Haec verba nihil plane ad rem faciunt. Signum crucis homo format, qui, porrectis manibus, Deum veneratur, sive id pura, sive impura mente fiat. [LINDNER.]
 
 
-[0333B] {#pl.3.0333b}
+[333B] {#pl.3.333b}
 CAP. XXX.-- De caede. Deleo de, illatinum quippe.[HEUM.]
 Fata vulnerum. Rescribo tanta (id est tot) vulnera. [HEUM] --Cum Valerius Argon. VI, 652, dixerit fatale vulnerum, nostrum recte fata vulnerum dicere potuisse arbitror. [LINDNER.]
 Nemo hoc potest credere. Tertullianus Apologet. cap. 9: Qui ista credis de homine, potes et facere. [ELMENH.]
 Rudem sanguinem. Nulla vel minima ratione allata, editor Lugdunensis inoffenso pede lectionem quasi delicatulam adduxit: roseum sanguinem! [EDD.]
 
 
-[0333C] {#pl.3.0333c}
+[333C] {#pl.3.333c}
 Procreatos. Non inscite Nic. Heinsius Advers lib. III, cap. 2, p. 409, suspicatur unum hic excidisse verbulum, atque ita legit: modo procreatos [HEUM.]--Lactant. V, 9, 15: Qui natos ex se pueros aut strangulent, aut, si nimium pii fuerint, exponant. [LINDNER.]
 Medicaminibus et potis. Sic legitur in codice regio, non epotis, ut in vulgatis plerisque. Utrum autem et potis unum idemque sit verbum, videant periti. [EDD.]
 Tauris etiam Ponticis. Heraldus edidit Pontificis. [LINDNER.]
@@ -1877,179 +1876,179 @@ Et Mercurio Gallos. Excidit verbum constat, vel simile. Durius enim est cum Wopk
 Humanas vel inhumanas victimas. Aut vel inhumanas glossema est, aut vel ponitur pro vel potius. Sic Cicero Phil. II, cap. 12: Sed stuporem hominis, vel dicam pecudis, attendite Idem de Amic., cap. 12, Gracchus regnum occupare conatus est, vel regnavit is quidem paucos dies. Et lib. IV, ad Famil. Epist. 13, extrema: Sed haec tu melius omnium. [HEUM.]
 
 
-[0333D] {#pl.3.0333d}
+[333D] {#pl.3.333d}
 Sacrificii viventes obruere. Edidit Gelenius sacrifici viventes obruere; ms autem: sacrificii, testante Rigaltio; quae vera est lectio, subauditur enim causa. Terentius Adelph. act. IV, sc. IV, 6: Nec id assentandi magis, quam habeo quod gratum facere existimes. Apuleius Apol., pag. 187: Ut obtentu ejus aetatulae, ipse insimulationis falsae non plectetur. Vide et intt. ad Sallustii Bell Catil cap. 6. [DAVIS.]-- Sacrificii Cum in ms. esset sacrificii, huic lectioni acquiescebat Davis, subaudito causa. Sed ellipsin hanc satis latinam exemplis suis neutiquam videtur probasse. Jac. Gronovius legebat sacri vice. Facilis autem mutatio sensusque planus si rescripseris sacrificiis, vel in sacrificiis. Tacitus Annal. XV, 47: Bicipites . . . partus . . . in sacrificiis quibus gravidas hostias immolare mos est, reperti. Paulinus Nol. Epist. XI, 7: Illa per legem jussa sacrificiis animalia mactemus in vitiis. Sic lustratione, ludis, comitiis, etc. dicitur de tempore quo talia fiunt; quod ex Observ. Prodig., cap. 130; Livio II, 36, et aliunde dudum notatum a criticis. [WOPK.]--Mihi videtur ab aliena manu profectum esse hoc verbum, adeoque ejiciendum. Immo, cum in editione Romana (quam etiam Heraldus est secutus) sit sacrifici, facile credetur a quopiam adscriptum fuisse hoc verbum in margine ad verbum Romani. [HEUM.]--Mihi perplacet lectio ed. Rom. sic ut Romani sit adjectivum, sacrifici vero substantivum. Est enim sacrificus qui sacra facit. Ovidius Fastor. VI: Martia sacrifico deductum nomen ab Anco. [LINDNER.]
 
 
-[0334B] {#pl.3.0334b}
+[334B] {#pl.3.334b}
 Obruere. Non est infinitivus, sed praeteritum indicativi.[HEUM.] --In ms. reg. pleraque hujusmodi paradigmata indicantur tantum per abreviationem er, obruer, unde in impressis induci solet hoc verbum abbreviatum ere, obruere. [EDD.]
 
 
-[0334C] {#pl.3.0334c}
+[334C] {#pl.3.334c}
 Mali et noxii hominis. Hoc est bestiarii. Tertullianus Apolog. cap. IX: Ecce in illa religiosissima urbe Aeneadarum piorum est Jupiter quidam, quem ludis suis humano proluunt sanguine. Sed bestiarii, inquitis. Hoc opinor minus quam hominis An hoc turpius, quod mali hominis? [LINDNER.]
 Bellonam sacrum suum. Sic legitur in exemplari. Sacro Bellonae tribuit Minucius, quod Tertullianus de sacratis et servientibus Bellonae dixerat in Apologet. [RIGALT.] --Codicis regii lectionem retinet etiam Salmasius Exerc. Plin. p. 130, et sacrum pro sacrificio poni confirmat. Equidem viri doctissimi sententiae non accedo; quum ἀκυρολογίας reus esset Minucius, si tali modo loqueretur. Omnino enim necessaria videtur hominis mentio, quem cruoris haustus imbuat. Hoc igitur loco sacer sacrati potestatem sibi vendicat. Virgilius Aen. VI, 484. Cererique sacrum Polyboeten. Ubi Servius: Sacrum, sacratum Nomen pro participio. Prudentius Perist Hymn. XI 2: Vidimus, o Christi Valeriane sacer. Nihil igitur opus ut vel servum cum Gelenio, vel sacratum cum Heraldo reponamus. [DAVIS.]-- Bellonam sacrum suum haustu. Sacrum ex ms. est vulgo servum. Est autem sacrum. sacrificium, et omnis saevae deae cultus, cui operantes, lacertos et brachia cruentabant. Lucanus, lib. I, vers. 565, Tum, quos sectis Bellona lacertis Saeva movet, cecinere deos. [CELLAR.] --Merentur notari quae vir doctus in Miscell. Obs. vol. IV, t. II, p. 224, ad cap. 9 Aelii Lampridii Commodi, scribit: Bellonae servientes vere exsecare brachium praecepit studio crudelitatis. Casaubonus dicit: Observa vocem vere; nam ex illa discimus plerumque ficta et simulata fuisse tantum vulnera Bellonariorum. Bellonarios solitos fuisse revera brachia sua secare, ex mille testimoniis liquet. Sed artificiose sibi levia vulnera dabant, ut dicit Seneca de Vita beata, cap. 27. Hoc monstrum miseros illos homines cogebat profunda vulnera corpori inferre. [LINDNER.]
 
 
-[0335B] {#pl.3.0335b}
+[335B] {#pl.3.335b}
 Non dissimiles. Hoc est: His Bellonariis non dissimiles et illi qui, etc. [LINDNER.]
 Nec audire. Dele turpe hoc additamentum. Nobis, inquit, Minucius, homicidium nec videre fas. id est, ne videre quidem. [HEUM.]--Lego audere. Objecerat enim Caecilius Christianis, quod caede infantis initiarentur. Huic calumniae respondet Octavius, dicens tantum abesse ut Christianus audeat caedem facere, ut ne caedem quidem videre sibi licitum esse putet. Possem equidem hoc loco constructionem verbi audere cum accusativo vindicare, nisi viderem id omnibus jam lexicis esse factum. Addo tantum duo loca, Lactantii Instit. Div. VI, 20, 25: Si homicidium facere nullo modo licet, nec interesse omnino conceditur. Idem Epitome (IV) , LXIII, 4: Quod si interesse homicidio sceleris conscientia est, et eidem facinori spectator obstrictus est, cui et admissor: ergo et in his gladiatorum caedibus non minus cruore perfunditur, qui spectat, quam ille qui facit. [LINDNER.]
 
 
-[0335C] {#pl.3.0335c}
+[335C] {#pl.3.335c}
 Edulium pecorum Edulia pecora vocat, quibus vesci licebat, uti Horatius lib. II. Sat. 4, 43, edules dixit capreas. Tertullianus Apol. cap. 9, vocat epulas esculentas, et Plinius lib. VIII, cap. 55. Esculenta animalia. [HEUM.]
 CAP. XXXI.-- Coitio. Ms. cotio. Scripserat Minucius coitio, id est factio, conspiratio. [HERALD.]--Rom. ed., teste Heumanno, habet concio.
 Aversione. Rescribo adspersione, vel, ut monachi scribebant, aspersione. Ac ita jam emendavit Woverus. Corn. Nepos in Alcibiade, cap. 3, 6: Aspergebatur etiam infamia, quod, etc. Cicero Orat pro Coelio, cap. 10: Istius facti non modo suspicione, sed ne infamia quidem, est aspersus. Similiter Curtius X, 10, 18: Quos rumor asperserat. Rursus Cicero Orat. in Vatinium cap. ultimo: Ne qua ex tua summa indignitate labes illius dignitati aspergatur. Jac. Gronovius, qui putabat haud dubie scripsisse Minucium accessione, haud dubie erravit. [HEUM.]--Assentior viro doctissimo. Scripserat aliquis aversione; quia sequitur verbum averteret. Sed praestat aspersione, ob sequens ut orator aspersit. [LINDNER.]
 
 
-[0335D] {#pl.3.0335d}
+[335D] {#pl.3.335d}
 Terrore. Recte, si grammaticorum regulas spectes, ab Heumanno rescribi terror, hoc video; an etiam, si mentem auctoris, dubito. Minucius utique scripsit errore, et repeti ἀπὸ κοινοῦ voluit daemonum coitio. Nam coitio daemonum avertit homines a Christianis terrore infandae opinionis. Pari scilicet jure dicere possum: daemonum astutia homines a virtute, terrore difficultatis, avertit. Et, terror difficultatis homines a virtute avertit. [LINDNER.]
 
 
-[0336B] {#pl.3.0336b}
+[336B] {#pl.3.336b}
 Tuus Fronto. Ex vocabulo tuus Dallaeus exsculpere voluit Minucium coaevum esse Frontonis, contra Bellarminum, qui eumdem Tertulliano juniorem esse affirmaverat. Sed fallitur vir caetera doctus. Nam tuus non modo coaetaneum, sed et concivem ejusdem religionis asseclam, et quem quis testem sententiae suae probandae allegat, significat. [LINDNER.]--Vides. supra annotata ad caput 9. [EDD.]
 Nata sunt. Lege nota sunt. [HEUM.]
 Aegyptiis et Athenis. Lege vel Oegyptiis et Atheniensibus, vel Aegypti et Athenis. [LINDNER.]
 Memoriae et tragoediae vestrae incestis. Memoriae scripta et libri sunt, quibus memoriae proditur; sive monimenta litterarum, ut supra cap. 7: Specta de libris memorias. Et Gellius lib. IV, cap. 6: In veteribus memoriis scriptum legimus. Idem lib. V, cap. 5 ineunte: In libris veterum memoriarum scriptum est. Tertullianus adversus Judaeos cap. 1: Secundum Scripturarum divinarum memorias populus Judaeorum major, id est antiquior, derelicto Deo, idolis servivit. Non est ergo causae satis ut cum F. Ursino et Wowero comoediae sufficiamus.[CELLARIUS.]
 
 
-[0336C] {#pl.3.0336c}
+[336C] {#pl.3.336c}
 Cum matre. Jovem respicit, cui Juno fuit et soror et conjux, ut loquitur Virgilius, Aen. I, 51. Sed hoc notum est; illud vero non ita, proletarium regem istum deorum cum matre etiam et filia rem habuisse; quam ob causam tacent interpretes, non enim, ut puto, sceleris magnitudine ad silentium sunt stupefacti. Nos, quod diximus, veterum testimoniis ostendemus. Clemens Alex. Protrept. p. 8, D: Δηοῦς δὲ μυστήρια καὶ Διὸς πρὸς μητέρα Δήμητραν ἀφροδίσιοι συμπλυκαί. Athenag. Legat. pro Christ. c. 27: Χρῆν δ αὐτοὺς. . ἐὸν Δία μεμισηκέναι ἐκ μητρὸς μὲν Ῥέας θυγατρὸς δὲ Κόρης πεπαιδοποιημένον. Idem cap. 16 memorat θυγατέρα τοῦ Διὸς ἣκ ἐν τῆς μητρὸς Ῥέας ἡ Δημητρος ἐπαιδοποίησατο. Rem prolixe narrat et Arnobius lib. V, pag. 170, sq. [DAVIS.]
 
 
-[0336D] {#pl.3.0336d}
+[336D] {#pl.3.336d}
 Promisce spargitis. Sic ms. lib. et hoc loco et supra cap. 9; nam veteres promiscus et promiscuus dicebant Gellius lib. XI, cap. 16: Deterret nos a varia promiseaque cogitatione. Idem lib. II, cap. 24: Promisce indefiniteque largiri. Et lib. VI, cap. 14, ut promisce dici solet. [CELLAR.]
 Dum etiam domi natos . . . exponitis. Consulatur omnino eruditissimi jurisconsulti Gerardi Noodtii Julius Paullus, seu commentarius ad Leg. IX. D. de agnoscendis et alendis liberis. [GALLAND.]-- Domi natos. Heraldus male dominatos. [LINDNER.]
 In vestros recurrere. Jo. Pricaeus ad Apulei Metam. lib. VII, pag. 379, reponit incurrere, quem secutus est Jac. Ouzelius. Sed nihil necesse est, ut eos audiamus.[DAVIS.]
 In filios inerrare. Viro doctissimo Jac. Perizonio placet in filias inerrare; cui equidem non accedo, cum filii utriusque sexus liberos denotent. Tertullianus, quem Noster describit. Apolog cap. IX: In primis filios exponitis . . . . Alienati generis necesse est quandoque memoriam dissipari. Et semel error impegerit, exinde jam tradux proficiet incesti, serpente genere cum scelere. Arnobius lib, IV, pag. 137, postquam de Minerva ex capite Jovis nata locutus est, addit: Ex capite conceptos filios procreat. Javolenus Digg. lib. I, tit. XVI, 84: Filii appellatione omnes liberos intelligimus. Adi et Legg. 116, 121, 201. [DAVIS]-- In filios inerrare. Perizonio tentante, in filias inerrare, alterum inde defendit Davisius, quod filiorum nomine etiam filiae comprehendi soleant. Id autem ipsum jam Perizonius notavit ad Sanct. Min. IV, 10, 5, et alii multi. Quare, cum res adeo tralaticia haec sit, videtur hac emendatione usus vir laudatus, ut orationis concinnior esset varietas, dum recurrere ad feminas, inerrare ad mares referat Minucius. Quem tamen ab hujusmodi ταυτολογίας specie, quae forsitan Periz. offendebat, neutiquam abhorruisse cap 1, et alibi vidimus. [WOPK.]--Aut vehementer fallor, aut ita scripserat noster Minucius: Necesse est vos vestras incurrere in filias, in sorores. Jam Pricaeus rescripserat incurrere, secutusque eum Ouzelius, qui, et alios scriptores producens ita locutos, emendationem Pricaei satis firmat. [HEUM]--Non debuit Pricaeus verbum incurrere, de furore libidinis ab aliis usurpatum, hic tam violenter inferre, quia et Minucio placent interdum verba sic composita, ut hoc recurrere, etsi primae syllabae significatio sit nulla et prorsus intereat, ut supra, recognoscere, et paulo post vera religio reservetur. Alibi, refidamus, ubi etiam angit et remordet oratio. Caeterum omnino nunc significatio ejus requiritur, q. d. ut dum sic alios vestri sanguinis abigitis, alios retinetis, hi, nescii consanguinitatis, concilient amores inter se, et Venus ita recurrat in vestros redundetque et regyret. [GRONOV.]
 
 
-[0337D] {#pl.3.0337d}
+[337D] {#pl.3.337d}
 Sic incesti fabulam nectitis. Intelligit fabulam Oedipodis, de quo Lactantius VI, 20, 23 Quae autem possint vel soleant accidere in utroque sexu vel per errorem, quis non intelligit, quis ignorat? Quod vel unius Oedipodis declarat exemplum, duplici scelere confusum. Poterat dicere, fabulam agitis, sed maluit nectere, quia supra cap. 9, Caecilius dixerat: Nexus infandae cupiditatis involvunt. Nimium a veritate abludit conjectura illa Woweri, fibulam nectitis, quam ut assensum praebere possimus [LINDNER.]--Abludit et Lugdun. editor cum conjicit: Labem nacti estis. [EDD]
 Cupiditate procreandi. Ita omnes editiones et ms. reg. Sententia tamen postulat cupiditatem [HERALD.]--Recte Heraldi correctionem rejecit Jac. Gronovius. Jo. Davisius in contextu expressit cupiditatem; in notis autem ms. lectionem sanam esse rectius censuit. Feminea unam, nullam, pendent ab voce subintelligenda mulier, vel simili; aeque ac in illis Ovidii Art. Amat. II, 399: Dum fuit Atrides una contentus, et illa Casta fuit. Plenius locutus est Plautus Merc. IV, 6, 8: Nam uxor contenta est, quae bona est, uno viro; Qui minus vir una uxore contentus siet? [GRUNER.]
 
 
-[0338B] {#pl.3.0338b}
+[338B] {#pl.3.338b}
 Fastidiosi fere omnes editi et ms. reg. Affirmare tamen audemus legendum nec factiosi sumus. Nam accusabantur Christiani vel eo praecipue nomine, quod coitiones et factiones inirent, quod nec omiserat Caecilius cap. 8. Diluit nunc criminationem illam Octavius eodem modo quo Tertullianus in Apolog. unde ista sumpta sunt, cap. 39: Hoc sumus congregati quod et dispersi. Hoc universi, quod et singuli, etc. Videsis quae ibi observabamus.[HERALD.]
 
 
-[0338C] {#pl.3.0338c}
+[338C] {#pl.3.338c}
 Unum bonum sapimus. Fulv. Ursinus bonum, tamquam glossam, respuit. [CELLAR.]--repetiit; scilicet Minucius verba Pauli Rom. XV, 5. et Phil. II, 2: τὸ αὐτὸ φρονεῖτε, quod ita redditum in versione veteri: Idem sapiatis. [HEUM.]
 Nostri numerus. Scribo noster numerus. [HEUM.]--Nihil opus. Sic cap. 32, Hostias et victimas Domino offeram, quas in usum mei protulit. Cap. 34, Vide adeo quam in solatium nostri resurrectionem futuram omnis natura meditetur. [LINDNER.]
 Vivendi et praestat et perseverat suus. Emendo sic: viventibus et perstat suus. Τὸ perstat aliquis in margine fuerat interpretatus per perseverat. Alienus, id est, is qui nondum erat Christianus. Nunc et liquet quis dicatur suus. [HEUM.]
 Non notaculo corporis. Sic libri, verbo insolenti. Glossae tamen veteres: NOTACULUM, nota, signum. Rom. lib nota occulta, ut supra Caecilius, cap 9, dixerat: Occultis se notis et insignibus noscunt. [VOWER] et [CELLAR.]
 
 
-[0338D] {#pl.3.0338d}
+[338D] {#pl.3.338d}
 Mutuo, quod doletis, amore. Non videtur amore tollendum esse. Horatius Epod. XV, 10: Fore hunc amorem mutuum. Terentius: Meretrix adolescentem, cujus mutuo amore tenebatur, exclusit. [LINDNER.] Quae modo excitat eo loci Lindnerus verba Terentii, mendose colliguntur e quodam veteri lexicographo, nec nisi cum dubii signo dantur apud Rob. Steph. Thesaur. verb. MUTUUS. [EDD.]
 Ut unius Dei paren is homines. Rejice Dei in marginem, e quo translatum fuit in textum. [HEUM.]--Cellarius edidit omnes, quod unde habeat, nescio.[LINDNER.]
 Ad parricidium. Rigaltius interpretatur ex Petroniano Critone de perditione hominis, qui est in semine; Heumannus de Romulo et Remo, Eteocle et Polynice. Probo. [LINDNER.]
 
 
-[0339B] {#pl.3.0339b}
+[339B] {#pl.3.339b}
 CAP. XXXII.-- Latius maneam Heumannus vult laxius habeam, quam sententiam protulit in Parergis criticis, A. 1712 editis, p. 47, et in Miscell. Lips. novis vol. VIII, p. I, p. 127. Sed tuentur lectionem ms. quam exprimendam curavimus. [DAVISIUS] et [WOPKENIUS.]-- Latius enim adhibetur de rebus amplis, extensis, sive tales sint latitudine proprie dicta, sive etiam longitudine, quod probat Davisius ad Lactant. Epit. cap. 58, et Ciceron. de Leg. II, 1. Manere pro habitare probat Wopkenius, et probant omnia lexica, et graecumμένω . quod eodem sensu extat Joann. I, 38; Matth. X, 11. Sed firmissimum argumentum ducitur ex Cypriano, Minucii epitomatore, qui de Idol. Vanit. cap. 5: Et cum homo latius maneat. [LINDNER.]
 
 
-[0339C] {#pl.3.0339c}
+[339C] {#pl.3.339c}
 Intra. Cellarius vitiose inter. [LINDNER.]
 Nostro imo. Heumannus, qui immo accepit pro intimo, delet nostro. Ego vero accipio pro adverbio, et confirmor in hac mea conjectura auctoritate ed. Rom. quae exhibet immo. [LINDNER.]
 Hostias . . . sincera conscientia. Non intellexit Jac. Gronovius mentem Minucii, qui ad haec scripsit sequentia. Palam alludit ad verba Pauli ex I Tim. IV, 4: οὐδὲν ἀπόβλητον μετ εὐχαρίστιας λαμβανόμενον. Rejicere h. l. non est reprobare, sed propria significatione accipi, debet. Nam Deo hostias et victimas offerre, idem est ac rejicere, i. e. reddere illi inconsiderate velle, quod nobis ipse dedit. Hoc autem ingratum est, quia Deus animalia nobis dedit ut iis utamur in gloriam nominis sui, non vero ut iis ad sui ignominiam abutamur: quod faciunt omnino qui Deum victimis indigere, iisque caesis placari posse, arbitrantur.[GRUNER.] --Heumannus ingratum est, tamquam manifestum glossema, rejicit. [LINDNER.]
 
 
-[0339D] {#pl.3.0339d}
+[339D] {#pl.3.339d}
 Cum sit litabilis hostia. Lactantio quoque victima litabilis dicta lib. I Div. Instit. cap. XXI, id est Deo grata et acceptabilis: et Epitome cap 5, victima litabilior. [CELLAR.] --Ad sententiam recte Cellarius, non item ad vim vocis. Est litabilis hostia qua Deus placari potest. Litare enim, pontificalis vox, significat sacrificio facto placasse numen, ut Macrobius loquitur Saturn III, 5. Adde Servium ad Virg. Aen. II, 118. Respicere autem Minucius videtur ad Psalm L, 18, 19.[GRUNER.]
 Sincera sententia. Rom. conscientia. [WOW.]
 Justitiam. Heraldus vitiose injustitiam. [LINDNER.]
 Optimam victimam. Is. Vossius ad Melam, III, 2, emendabat optimam victimam (prout etiam Heraldus edidit. [LINDNER]). Sed praestat omnino alteri lectioni adhaerere. Et enim in praecedentibus supplicare, libare, et propitiare est idem plene perfecteque facere, quod propriis supplicationibus, etc., imperfecte fiebat: sic etiam plane accipiendum hoc opimam victimam caedere. Et opimas victimas Deo gratissimas vulgo habitas quis ignorat? Lactant. VI, 2: Mactant igitur optimas ac pingues hostias Deo quasi esurienti [WOPK.]--Simili errore apud Lactant. Epitome cap. 25, 7, legebatur: Num igitur mentis suae compos videri potest, qui talibus optimas victimas caedit? Sed vindicant opimas eo loco Pfaffius, Davisius et Bünemanous. [LINDNER.]
 
 
-[0340B] {#pl.3.0340b}
+[340B] {#pl.3.340b}
 Sub oculis. Lege sub oculos. Seneca lib I. de Benef., cap. V: Non est beneficium id quod sub oculos venit. Lactantius III, 9, 12: Nec vident amplius, quam quod sub oculos venit. Idem, lib. VII, 9. 2, eodem, quo Minucius noster, argumento utitur, et simul, quod forte accidisse credo, eadem illa distinctione: Deus, inquit, facit multa, quorum vis quidem apparet, substantia tamen non videtur, sicut est vox, odor, ventus: ut harum rerum argumento et exemplo etiam Deum, licet sub oculos non veniret, de sua tamen vi et effectu et operibus cerneremus. [HEUM.] --Adde eumdem lib. VII, 1, 9, cap. 9, 27; cap. 11, 9. [LINDNER.]
 
 
-[0340C] {#pl.3.0340c}
+[340C] {#pl.3.340c}
 In sole. Ita ms. Heumannus deletam vult praepositionem, et recipit emendationem Gelenii, qui rescribebat solem Sed annotavit Gifanius in Indice Lucret. hanc praep. sine discrimine vel cum accusandi vel cum auferendi casu jungi. Horat. Serm. lib. I, Sat. 3, 26: Cur in amicorum vitiis tam cernis acutum. [LINDNER.]
 Videre. Sic ed. Rom. et ms., et ita edidit Heraldus.
 Quid? ipsum. Editio Romana habet, Quid ipsum, non interjecto interrogationis signo. Jam sic rescribo Qui (i. e. quomodo) ipsum. Sic infra cap. 36: Qui (ms. quis) potest pauper esse, qui non eget? [HEUM.]
 
 
-[0340D] {#pl.3.0340d}
+[340D] {#pl.3.340d}
 Fulgoribus. Scribe fulguribus. Conjungere solet fulgura et fulmina. Ita supra: Rutilare fulgura, fulmina praemicare. Et postea: Cum coelum, et fulmina, et fulgura longe ante fuerint, quam Jupiter in Creta nasceretur. [MEURS.] --Cave quidquam mutes. Cicero de Divin. lib. II, cap. 19: Tum et fulgores et tonitua exsistere. Sic enim legendum ex mss Cantabr. et Victor. non fulgura, quod in vulgatis. Iterum cap. 39, obi versum interpretatur ex Iliad. l. 236. Lucretius VI, 755. Sic fulgorem quoque cernimus ante, Quam tonitrum accipimus, Ovidius Metam. VII, 619: Ille notam fulgore dedit, tonitruque secundo, Videsis Aurelium Victorem capp. 14, 23. [DAVIS.]
 Nec tenere. Quod, quid ad rem faceret illud tenere, non videbat Davisius, legebat cernere, aliusque vir doctus in Actis Lips., octob. 1733, tueri. Tali quidem Tacitus in Agric. cap. 40: Viso aspectoque Agricola. Et cap. 45: Praecipua sub Domitiano miseriarum pars erat., videri et aspici. Ubi hanc formam immerito vexabat Colerus. Sed tenere, pro comprehendere non sollicitandum hic arbitror. Ambrosius Offic. I, 29: Et viderunt Helisaeum, quem corripere gestiebant, et videntes tenere non poterant. Et solet ita hoc cum verbo videre, tenere conjungi. Paulinus Nol. Epist. XVIII, 1: Ut . . . . quadam tuae gratiae portione frueremur, videntes et tenentes eum, quem fides veritatis probavit. Paulinus Petroc. v, Martini VI, 4: Carnique tuae sine carne superstes, cerneris, expeteris, contingeris atque teneris. Novatianus de Trinit. cap. 11: ed enim veritati caecitas haereticorum nulla praescribet: nec quoniam in Christo aliquid tenent, aliquid non tenent, alterum vident, alterum non vident, eripietur nobis illud, quod non vident, per illud, quod vident. Ubi quod prius videndi et tenendi verbo significatum erat, postea uni videndi verbo involvitur, quod nempe non multum ista duo distarent. Tenere etiam huic loco vindicat vir doctus in Miscell. Obs. 1732, vol. I, pag. 32, eo quod tenere apud Nostrum idem videatur, quod apud Lactantium de Vita beata tangere in his: Anima idcirco immortalis est, quia nec tangi potest, nec videri. [WOPK.]
 
 
-[0341C] {#pl.3.0341c}
+[341C] {#pl.3.341c}
 Cognita plena sint. Qui hic emendabant: Deo cuncta plena sint, vel Deo cognita plene sint, offensi eo videntur, quod vox eadem Deo, tam diverso modo, a nominibus cognita, plena dependeat, hojusque respectu in ablativo, illius in dativo casu in elligenda sit. Sed forma ista satis usitata est. Sic cap. 26: Onusti et immersi vitiis; cap. 36, Qui non eget, qui non inhiat alieno. Arnobius lib. I, p. 25: Consentaneum, dignum Deo fuerat. Plinius VII, Epist. 26: Ac ne sermonibus quidem malignis aut attendit aut alitur. Lactant. de Ira Dei, c. 4: Quid tam dignum, tam proprium Deo, quam providentia? Panegyr. incerti VIII, 22: Ut de sideribus et coelo digna et vicina promittant. Ausonius Grat. Act. cap. 3: Non ingratus beneficiis, sed oppressus Ambrosius Offic. I, 21: Intercessionibus non solum credere nos, sed etiam delectari debere Hegesippus I, 34: Non videmus virtutibus, sed delectamur. Boetius Consol. I, 1: Hominumque mentes assuefaciunt morbo, non liberant. Et lib. III, 4: Ut utentium mentibus virtutes inserant, vitia depellant. Dictys Cret. lib. V, 8: Non se his moveri, neque indignari. Plura praetermitto sciens. [WOPK.]
 
 
-[0341D] {#pl.3.0341d}
+[341D] {#pl.3.341d}
 Enim claritudo. Gronovius auctorem scripsisse putat ejus claritudo. [LINDNER.]
 A quo nullum potest esse secretum. Heumanno haec esse vera videntur Minucii verba: Quanto magis Deus, auctor omnium ac speculator omnium, a quo nil ullis potest esse secretum (h. e. sejunctum) tenebris, interest cogitationibus nostris. Nihil muto. Quanto magis Deus tenebris interest, sine ulla claritudinis suae diminutione.[LINDNER.]
 
 
-[0342B] {#pl.3.0342b}
+[342B] {#pl.3.342b}
 Sed et cum illo. Ita ms. Ego vero persuasum habeo Minucium scripsisse sed cum illo, quod et reperio in editione Romana. [HEUM.]--Nihil muto; cap. 4: In pace etiam non tantum aequatur nequitia melioribus, sed et colitur. Cap. 31: Convivia non tantum pudica colimus, sed et sobria. Ovidius, Metam. IV, 330: Nescit quid sit amor: Sed et erubuisse decebat. [LINDNER.]
 Ut prope dixerim. Hanc ms lectionem defendit Wopkenius in Obs. misc. crit., t. X, lib. I, pag. 48; ita tamen, ut postea malit legere ut proprie dixerim. Sed mihi quidem neutrum approbavit vir doctissimus.[HEUM.]
 
 
-[0342C] {#pl.3.0342c}
+[342C] {#pl.3.342c}
 CAP. XXXIII.-- Blandiamur. Vel hic vel numquam alias videre licet quam sit opus aleae plenum, emendare veteres auctores. Notaverat Cellarius ad haec verba: Ad objecta cap. 9, respondet. Quod cum crederet cl. Heumannus, et emendaret: blandimur: multi vobis videmur, humani aliquid est passus. Non enim auctor respicit locum a Cellario citatum, sed cap. 10, ubi Caecilius providentiam divinam impugnaverat, usus argumento ab hominum frequentia et multitudine deducto. Plane ut ille apud Juvenalem Sat. 13: Si curant igitur cunctos punire nocentes, Quando ad me venient? Jam respondet Octavius, non esse cur homines sibi de sua frequentia blandiantur, etc. Nam ad cap. 9 respondit jam cap 31. Conferatur, si placet, Dispositio hujus Dialogi, huic editioni praemissa. [LINDNER.]
 
 
-[0342D] {#pl.3.0342d}
+[342D] {#pl.3.342d}
 Reges tantum. Jo. Meursius emendavit: Reges statum regni sui per officia ministrorum diversa novere; sed a ms. lectione discessit vir eruditus, quodσύνταξιν non caperet, quae satis erit manifesta, si orationem hoc modo distinguas: Reges tantum regni sui, per officia ministrorum, universa novere. Dixit universa regni sui, pro universis rebus regni sui, vel, universo regno suo, ut opaca viarum, porrecta camporum, et similia. Tacitus Hist. lib. III, 4: Prima rerum quieti speculabantur. Et lib. V, 10: Cuncta camporum . . . victore exercitu tenebat. Sic alibi passim.[DAVIS.] --Assentior viro docto; nam tantum reges, quia nec singulis inservire possunt, per universa distracti, nec universis sufficere, in singulis occupati, universa regni sui, per officia ministrorum, noverunt; non vero Deus, cui indiciis opus non est. [LINDNER.]
 Indiciis. Subaudi aliorum. --[HEUM.] Nihil opus. Indicium enim sumitur substantive pro indice. Lactantius, de Mort. Persec. VIII, 4: Non deerant locupletissimi senatores, qui, subordinatis indiciis, affectasse imperium dicerentur. [LINDNER.]
 
 
-[0343B] {#pl.3.0343b}
+[343B] {#pl.3.343b}
 Quamdiu caste . . . . coluerunt. Ms. teste Meursio, repraesentat quamdiu enim tum caste. Legendum puto: quamdiu eum caste . . . . coluerunt. Nam solent auctores istiusmodi pronomina post παρένθεσιν immittere. Cicero Acad. quaest. lib. IV, cap. 7: Quod si essent falsae notitiae (ἐννοίας enim notitias appellare tu videbare), si igitur essent hae falsae. Idem de Fato cap. 16. Sic Caesar lib. III, B. G. cap. 22. Quam in rem multa veterum loca collegit J. F. Gronovius ad Livii XXV, 27; et ad Senecam, de Ira I, 3. [DAVIS.]
 Et elementis. Pessime vero post jussu fixum est comma in omnibus, quas vidi, editionibus, atque ita non licuit cognoscere et significare etiam. Lege Dei jussu et (id est, etiam) elementis annitentibus. Respicit No ter, praeter alias, historiam de Josua, solem et lunam, immo etiam imbres et grandines, nacto veluti copias auxiliatrices. Pro obruerunt, quod haud quadrat huc, scripserim devicerunt. Nec annitentibus satis placet. An forte assistentibus, vel concertantibus scripsit Minucius. [HEUM.]--Bene de modicis obruerunt, quod Virgilius Aen. II, 424, dixit de multis, Obruimur numero; et Ovidius Fast. I, 488: Obruit ingentes ista procella viros. [LINDNER.]
 
 
-[0343C] {#pl.3.0343c}
+[343C] {#pl.3.343c}
 Flavii Josephi, vel Antonii Juliani. In ms. scribitur Flavi Josaepi, et abrasae membranae superficies ostendit scriptum fuisse Antonini Juliani. [RIGALT.]--Antonii Juliani, velut rerum Judaicarum scriptoris, praeter Nostrum meminit nemo. Rhetoris autem cognominis mentionem aliquoties facit A. Gellius Noct. Att. I, 4, et IX, 1, 15. Sed an is ab hoc Minuciano diversus fuerit, nec ne, mihi non liquet, nostraque nihil interest. Illud φιλαρχαίοις paulo majoris est momenti, dum quaeritur unde fiat ut Flavius Josephus hoc in loco memoretur. Nam Judaeos Romanis ἐξ ἐναντίας opponit Noster: ideoque, licet Josephus Romana civitate donatus foret, incommode prorsus hic laudari videtur; siquidem tam natione quam religione foerit Judaeus. Praeterea graece scripsit Josephus; nec hominis opera vestem Romanam Minucii tempore induerant. Vide Hieronymum Epist. ad Lucinium XXVIII, edit. Victor.; et Cassiodorum Divin. Lect. cap. XVII. Igitur locum sic legerem: Scripta eorum (Judaeorum) relege; vel si Romanis magis gaudes, ut transeamus veteres, Antonii Juhani de Judaeis require. Nisi fallor, in orationis contextum invasit Flavii Josephi nomen, postquam librarius id orae sui codicis alleverat. Hoc autem contigit, quia Josephus scriptor esset celeberrimus, et idem cum Juliano tractaret argumentum.[DAVIS.] --Proponit Lindnerus verba transferre eo modo: Releges ut transeamus veteres vel Flavii Josephi vel si Romanis magis gaudens, Antonini Juliani. [EDD.]
 
 
-[0343D] {#pl.3.0343d}
+[343D] {#pl.3.343d}
 His lego sine dubitatione. [HEUM.]
 Comprehendes. Non est quod dubitemus legere deprehendes. [HEUM.]
 Cum Deo suo captos. Ita solus Rigaltius, quem sequuntur nonnulli ex posteris, etsi verbum ille unum non proferat cur omiserit verbum esse, quod habent Sabaeus, Wowerus, Heraldus, etiam Cellarius, exhibentes cum Deo suo esse captos. Quod moneo, ut inquiratur in verum. [GRONOV.]--Falsum. [EDD.]
 
 
-[0344B] {#pl.3.0344b}
+[344B] {#pl.3.344b}
 CAP XXXIV.-- Aut difficile non credere. Id est, difficulter aut plane non credere. In eumdem ferme modum cl. Grunerus, nisi quod ille aut difficile aut non credere. Ego vero transpositis tantum vocibus difficile aut non. Sic cap. 12: Et Deus patitur, dissimulat, (aut) non vult, aut non potest opitulari suis. Ita, puto, ms. minima fit injuria qui sic habet: aut difficile non credere. Possemus etiam legere ut difficile, sed praestat prior lectio. Habent quaedam editiones: Aut improvisum ignem cadere, aut difficilem credere. Rigaltius hoc modo veram lectionem rest tui posse arbitratur: aut improvisum ignem credere, aut difficile non cadere. Boxhornio multo magis placet, si rescribatur: Aut improvisum ignem cadere, aut sufficere non credere. Gronovius reponit: Aut improvisum ignem cadere aut dissilire. Minus coacte auctor ita scripsisse Wopkenio videtur: Caeterum te incendia mundi, aut improvisum ignem cadere difficile aut non credere. Ex Heumanni sententia Minucii verba haec sunt: Caeterum de incendio mundi non credere, vulgaris erroris est. [LINDNER.]
 
 
-[0344C] {#pl.3.0344c}
+[344C] {#pl.3.344c}
 Quis ignorat. Ex hypothesi Heumanniana, qua aut difficile ejicit, haec etiam verba erant delenda. Difficulter credit, qui dubitat; non credit, qui ignorat. [LINDNER.]
 Ut coepisse. Ita ms., pro quo in Romana editione coepisset rescriptum, quum rescribendum sit coepit esse. [HEUM.]
 Fontium dulcis aquas maria nutrire in vim ignis abiturum. Loci antehac depravatissimi praeclaram emendationem suggessit nobis vetus exemplar. Nam sic omnino habet: Fontium dulcis aqua maria nutrire in vim ignis abiturum. Sic autem intelligenda est haec scriptura: τὸ nutrire abiturum in vim ignis Stoicis constans opinio est. Illa vero quae sequuntur, quod, consumpto humore, mundus hic omnis ignescat, supervacua sunt et sapiunt notulam de margine abreptam. Neque aliud dicunt, quam id quod jam dictum est elegantius: Fontium dulces aquas maria nutrire abiturum in vim ignis; id est, maria non amplius nutrient fontes aquis dulcibus, sed illud nutrire abibit in vim ignis: nutrimentum illud mutabitur in flammas, ebullient ignei torrentes de scaturigine fontium. [RIGALT.]--Edidit Gelenius, fontium dulci aqua, marisve nutriri; nec aliter Cellarius; sed, ut mihi videtur, ex ms. Regio belle emendavit Nic. Rigaltius; nec sane rarum est, ut infinitivus pro substantivo ponatur. A. Gellius Noct. Attic. lib. I, cap. 8: Ego. inquit, poenitere tanti non emo. Arnobius lib. II, pag. 27. Timere ipsum quid sit ignorans. Sic et Sulpicius Severus; H. S. lib. II, cap. 3. Illud porro monendum puto, locum hunc vitiosa adhuc interpunctione laborare, quod cum non animadverteret Nic. Rigaltius, septem voces, tamquam glossema, perperam ejecit Distingue Fontium dulces aquas, maria nutrire in vim ignis abiturum? haec enim a superioribus pendent. Tum pergit auctor: Stoicis constans opinio est quod consumpto humore mundus hic omnis ignescat; quae fere verba sunt Ciceronis de Nat. Deor. II, 46; Ex quo eventurum nostri putant id de quo Panaetium addubitare dicebant, ut ad extremum omnis mundus ignesceret, quum, humore consumpto, neque terra ali posset, neque remearet aer, cujus ortus, aqua omni exhausta, esse non posset. Idem lib. III. 14: Quid enim? non eisdem vobis placet omnem ignem pastus indigere? nec permanere ullo modo posse, nisi alatur? Ali autem solem, lunam, reliqua astra, aquis alia dulcibus, alia marinis? Lucretius lib. I, 231: Unde mare, ingenui fontes externaque longe Flumina suppeditant? Unde aether sidera pascit? Tria ergo sunt de quibus sapientium nemo dubitat, scilicet: 1o omnia, et in primis coelum, coepisse, 2o aliquando desinere, 3o interim vero nutriri. Et his tribus partibus vertitur etiam cardo totius disputationis. Coelum coepit; ergo est Deus: coelum desinet; ergo datur finis mundi et poenae post mortem: coelum nutritur; ergo datur providentia. [DAVIS, RIGALTIUS.]--Boxhornius, cujus verba proferuntur ab Ouzelio, sic legit: Fontium dulces aquas maria nutrire, etc. Gronovius ita: Fontium, dulcis aquae, maris nutrimen in vim, etc. Heuman., verbis in vim ignis abit, ejectis, legit: Fontium dulci aqua marisve nutriri id (i. e. coelum), Stoicis constans, etc. [LINDNER.]
 
 
-[0345C] {#pl.3.0345c}
+[345C] {#pl.3.345c}
 Loquitur Plato. Partes orbis nunc inundare dicit. Ita distinguendum erit, si retinenda videatur haec scriptura vetus. Caeterum, malim notam et familiarem Minucio loquendi formam servari, detracto inutili verbo, dicit, in hunc modum: Loquitur Plato partes orbis nunc inundare, alternis vicibus ardescere. [RIGALTIUS.] --Lenior erit medicina, si, addita particula copulante, legamus: Loquitur Plato, et partes orbis nunc inundare dicit. Cyprianus de Unit. Ecclesiae: Loquitur et dicit Scriptura divina. Hieronymus adv. Vigilant. tom. IV, col. 288: De quibus argumentaris et dicis. Non aliter passim veteres Ecclesiae scriptores. [DAVIS.]--Multo autem verisimilius est irrepsisse, adeoque exterminari oportere, loquitur. Nunc vero et dicit in docet muto, eoque confidentius, quod paulo post sequitur diceret. Non est enim credibile eodem verbo bis eadem in periodo usum esse tam elegantiae studiosum scriptorem. Denique pro inundare, scribo inundari, duce Wopkenio in Obs. misc. crit. t. X. lib. I, pag. 49. [HEUM.]
 
 
-[0345D] {#pl.3.0345d}
+[345D] {#pl.3.345d}
 Deo soli. Rescribo artifici soli, remittens ipsi Deo in marginem. [HEUM.]
 Deo soli, et solubilem, et esse mortalem. Transposita vocula, lege: Deo soli et solubilem esse, et mortalem [DAVIS.] -- Esse et mortalem. In ms. est et esse mortalem. Quam scripturam defendit Wopkenius. [LINDNER.]
 Ab eo quo. Defendit hanc scripturam Wopkenius in Lectionum Tullianarum lib. I, cap. 1, pag. 4, pluribus docens exemplis, posterius a non raro omitti a scriptoribus praestantissimis. [HEUMANNUS.]
 
 
-[0346B] {#pl.3.0346b}
+[346B] {#pl.3.346b}
 Quae dicimus. Lego: Quae docemus nos non. Lactantius VII, 25, 1: Ut docerem, non modo apud nos, verum etiam apud eos ipsos qui nos insectantur, veritatem consignatam teneri quam recusant agnoscere. [HEUM.]
 Retorquendam Id est obscurandam, avertendam. Resurrectionem Pythagoras tradidit, sed animae solum, non etiam corporis, adeoque dimidiata fide; sed, ut veritas magis adhuc retorqueretur, addit animas hominum redire in pecudes, cum dicere debebat in sua corpora. Heumannus Minucium scripsisse existimat: Addunt et, ad retorquendam feritatem in pecudes, aves, belluas, hominum animas redire. Ad retorquendam feritatem, id est, ut feritas ad mansuetudinem traducatur, uti Cicero loquitur in Orat. pro Sextio, cap. 42. [LINDNER.]
 Mimico vitio digna ista sententia est. Sic est in exemplari. Mimico vitio, hoc est, mimico more, nempe, risus undecumque captandi. Huncce morem Minucius austeritate christiana vitium vocat, et opponit mimicum vitium philosophi studio. Quod in quibusdam editionibus reperitur, mimi convicio, aptius respondere videatur philosophi studio Sed recte ait Minucius sententiam istam, animas hominum in pecudum et bestiarum corpora redituras, dignam esse mimico vitio: nam inter alia mimicae artis vitia, illud est sane turpissimum, quod saepe mimi pecudum et belluarum formas induunt. Tertullianus Apol. cap. 48: Multis etiam jocis ex otio opus erit, si velimus ad hanc partem lascivire: quis in quam bestiam reformari videretur. [RIGALT.] --Frustra laborat Rigaltius, qui hanc lectionem vindicare Minucio studet. Vera omnino scriptura est mimi convicio, quae exhibetur ab edit. Rom. Elmenh. Wower. Cellar. probaturque Jac. Gronovio. Minucii mens est, sententiam illam de transmigratione animarum non dignam esse, de qua philosophus cogitare diligentius debeat; sed adeo ridiculam, ut vel mimo in theatro delectandorum hominum materiam praebere possit. Opportune heic Elmenhorstius illud Lactantianum VII, 12 attulit. Sententia deleri hominis ridicula, mimo dignior quam schola fuit. Vox convicii tibi admodum huic loco apta videbitur, si Manucii observationem legeris ad illa Ciceronis ad divers. IX, 16: Nunc venio ad jocationes tuas, quum tu secundum Oenomaum Accii, non ut olim solebat, Atellanum, sed ut nunc fit, mimum introduxisti. [GRUNER.] --Jam dudum viderunt critici (quibus fert suppetias Romana editio, quae, Heraldo teste, habet inimico vitio, Wowero vero mimi convitio) mimi convicio scripsisse Minucium, de quo verbo videas quae philologi ascripserunt ad Phaedri I, 6, 5. Adde Ovidii Metam. V, 675, et Ciceronis lib. II ad Q. fratrem Epist. I, ubi convicia opponuntur silentio: quod et fit in Orat. pro Archia, cap. 6. Idem lib. I ad Famil., epist. 5: Pompeius, cum pro Milone diceret, clamore convicioque jactatus est. Et lib. V in Verrem: Erant convivia non illo silentio . . . . . neque eo pudore, . . . . . sed cum maximo clamore atque convicio. Vides Minucio convicium mimi non dici serias contumelias, sed insectationem et irrisionem, magno cum clamore fieri solitam. Audi et Lactantium similiter loquentem lib. VII, 12, 31: Quae sententia deliri hominis, quoniam ridicula et mimo dignior quam schola fuit, ne refelli quidem serio debuit. [HEUM.]
 
 
-[0347B] {#pl.3.0347b}
+[347B] {#pl.3.347b}
 Ut primum potuisse fingi: Frustra plane Wowerus substituit ut primum potuit fingi: ut jam olim observavimus in Lect. Tullianis. Similis infinitivus est modo in praecedentibus: Quis ignorat coelum ita, ut coepisse, desinere: pro coeperit, cap. 33: Ita prius eos deseruisse comprehendes, quam esse desertos: id est, quam deserti sint. Orosius III, 2: Quicumque nescit, hosce populos ita nunc in theatris consenescere, sicut tunc in castris tabuisse. Vide lib. V, 1, et alibi passim.[WOPK.]
 
 
-[0347C] {#pl.3.0347c}
+[347C] {#pl.3.347c}
 Nihil esse post obitum, . . . fuisse. Haec verba ejicit Heumannus, ut scilicet auctorem errore liberet, quem errasse Dupinius in Bibliotheca sua ecclesiastica criminatur, animas statuentem simul cum corpore morituras. Quae si vera est via vindicandi Patres ab errandi labe, spes est fore ut proxime Patres ab omni errore immunes compareant. Minucium de corpore solo loqui manifestum est. Hoc Deus primum finxit et denuo reformabit. De nihilo natum esse, quid est aliud, quam ante ortum nihil fuisse? Et, de nihilo post mortem reparari, quid est aliud quam nihil esse post mortem? Hic equidem nihil erroris deprehendo. Loquitur eodem modo quo noster Tertullianus, Apolog. cap. 48: Recogita quid fueris antequam esses; utique nihil; meminisses enim, si quid fuisses. Qui ergo nihil fueras priusquam esses, idem nihil factus, cum esse desieris. Cur non posses esse rursus de nih lo ejusdem ipsius auctoris voluntate, qui te voluit esse ex nihilo, etc. [LINDNER.]
 
 
-[0347D] {#pl.3.0347d}
+[347D] {#pl.3.347d}
 Corpus omne. Rescribere gestit corpus omnino. WOPKENIUS in Lect. Tull. lib. I, cap. 11, pag. 65. Sed ego quidem ei non subscribo. [HEUM.]
 Custodi. Hoc est ex emendatione Woweri. Heraldus procul dubio ex ms. edidit. custodia. [LINDNER.]
 Sol demergit. Lego: Sol se mergit. [HEUM.]
@@ -2058,13 +2057,13 @@ In hyberno. Scilicet tempore. Plene Caesar de bello Alex. cap. 43: Hyberno tempo
 Ariditate mentita. Ariditas arborum in hieme non est vera, sed tantum mentita, quia viror non penitus abest, sed tantum occultatur. Plene ita: Ut arbores in hyberno occultant virorem ariditate mentita: ita corpus in sepulchro occultat vitam, mortalitate mentita. Heumannus credit scripsisse Minucium: Ita corpus in sepulchro, ut arbores hibernae, occultatur, virore ariditatem secuturo. [LINDN.]
 
 
-[0348C] {#pl.3.0348c}
+[348C] {#pl.3.348c}
 Q anto judicium tardum. Hic magis subintelligendum, non, invito auctore, cum Heumanno, rescribendum. Tacitus Annal. lib. III, cap. 46: Quanto pecunia dites et voluptatibus opulentos, tanto magis supplendum est imbelles Aeduos evincite. [LIND.]
 CAP. XXXV.-- Hominum. In ms. homines. Et tunc supplendum est virorum. [LIND.]
 De Stygia palude. Cur, quaeso, Noster igneum flumen suo nomine non exprimit, cum Stygiam paludem eo nomine sit dignatus? Sed res facile potest in recta luce collocari. Voces illae de Stygia palude pro glossemate sunt habendae. Scripserat Minucius: admonentur homines . . . . illius ignei fluminis (Pyriphlegetontem significat) et saepius ambientis ardoris. Ne vero lectorem fugeret quis sit ardor ille saepius ambiens, ad oram libri scripsit notarius, agi de Stygia palude: quae verba, ut fieri solet, in orationis contextum postea sunt recepta. De fluviis inferorum vide Platonis Phaedonem, p. 400, et Arnobium lib. II, pag. 52.[DAVIS.] --Per explanandi formam usitatissimam, igneum flumen postea describit ratione cum ortus ipsius, tum figurae. Non video sane cur cum Davisio trigam istam verborum pro emblemate notarii haberemus, magis quam sequentem saepius ambientis ardoris. [WOPK.]
 
 
-[0348D] {#pl.3.0348d}
+[348D] {#pl.3.348d}
 Saepius ambientis. Scripsisse videtur semper erumpentis. Cicero lib. VI, in Verrem, cap. 48, ait ex Aetnae vertice ignes erumpere. [HEUM.]
 Praeparata. Subaudi esse. [HEUM.]
 Indiciis. Ed. Rom. judiciis.
@@ -2072,152 +2071,152 @@ Cognita tradiderunt. Hoc est: homines doctissimi et poetae cognoverunt daemonum 
 Torrentes ripas, hoc est ardentes. Virgilius Aen. IX, 104: Dixerat: idque ratum Stygii per flumina fratris, Per pice, torrentes, atraque voragine ripas Annuit. [LIND.]
 
 
-[0349B] {#pl.3.0349b}
+[349B] {#pl.3.349b}
 Ignes. In ms. Hennei montis et Lesui montis. Quae sunt corrupta et intricata supervacuis interpretamentis.[RIGALT.] --Nemo dubitet potuisse auctorem scribere: Ignes Aetnae montis et Vesuvii montis, et saepe, licet notissima sit natura alicujus rei, tamen addi hanc ipsam et nihilominus exprimi. Sed invenustior omnino est haec repetitio et prorsus male cogitans de profectibus legentium. Miror nihil ad haec notavisse Heraldum, cum, mediam quamdam viam eligens, ederet Aetnae et Vesuvii montis. Caeterum ita bis cum exstet hoc substantivum in ms. libro, apparet loco motum esse, et Minucium scripsisse Aetnae montis et montis Vesuvii. Sic enim solet, ut mox parentem omnium et omnium dominum. Cap. 5. Coelum ipsum, et ipsa sidera. Et aliquoties antea.[GRONOVIUS.]
 
 
-[0349C] {#pl.3.0349c}
+[349C] {#pl.3.349c}
 Et quamquam. Nihil moveo in loco sano. Caecilius cap. XI, concoquere non poterat Christianos sibi mortuis perpetuam vitam polliceri, idque ut justis; caeteris ut injustis, poenam sempiternam. Ad haec respondet Octavius, 1o Gentes poenas sempiternas mereri, qua gentes, quia imperitia Dei sufficit ad poenam, si vel maxime vita, caetera honesta, instituatur; Christianos vero dignos reddi venia, qua Christianos, quia notitia Dei, si vel maxime vita non sit absque noxa, prosit ad veniam; 2o Gentes etiam etiam poenas sempiternas mereri, qua sceleratas, Christianos vero vitam aeternam, quia gentibus multo meliores. Meursius emendat: Et quamquam, ut imperitia Dei sufficiat ad poenam, notitia prosit ad veniam. Heumannus vero: Et ut (hoc est, si vel maxime) imperitia Dei sufficiat ad veniam, notitia prosit ad poenam; tamen: et illustrat ex Lucae XII, 47. Sed, qui dixerit prodesse ad poenam, scio neminem. [LIND.]
 
 
-[0349D] {#pl.3.0349d}
+[349D] {#pl.3.349d}
 Quamvis in nonnullis. Id est, quamvis nostrorum nonnulli disciplinam nostram minus curiose observant.[HERALDUS.] --Lego: disciplina justo minor est. Pertinet huc Tertulliani illud Apolog. cap. 46: Sed dicet aliquis etiam de nostris excedere quosdam a regula disciplinae. [HEUM.]
 Viri nascimur. Recte hoc verbum tuentur Davisius et Jac Gronovius adversus Meursium (credo voluisse scribere Woverium ), qui noscimur rescribere gestiebat. Nuper tamen Arntzenius ad Plinii Panegyricum, et quidem ad cap. 6, pag. 34, ducem secutus Pricaeum, rescribendum contendebat noscimur. Censet nimirum, si nascimur scripsisset Minucius, sequi eum negasse peccatum originis, credidisseque nos jam Christianos fuisse, cum egrederemur ex utero materno. De hoc judicio judicet, qui volet. Ego quidem tam oculatus non sum, ut vim hujus argumenti perspiciam. Omnino nascimur scripsisse Minucium doceat, quem ille tam frequenter imitatur, Tertullianus ita in Apolog. cap. 46, scribens: Christianus uxori suae solus masculus nascitur. [HEUM.]--Producit haec verba Pricaeus ad Lucae I, 34; ubi cum Maria usurpat verbum γινώσκω, judicavit, de eadem ferme re agentem Minucium debuisse scribere noscimur, prout sane securus allegat. Nequaquam probabiliter. Alludit enim Octavius ad I Timoth. III, 2:μιᾶς γυναικὸς ἄνδρα . [GRONOV.]
 
 
-[0350B] {#pl.3.0350b}
+[350B] {#pl.3.350b}
 Aut profugus. Profugus h. l. non dicitur is qui a sacris profanis ad Christiana transgreditur, ita enim omnes quodammodo Christiani dici possent profugi, quia, antequam verae religioni nomen profiterentur, fuerunt profani: sed intelliguntur ἀποστάται, qui, jugi a Christo impositi impatientes, in peccata superiora relapsi sunt, eoque ipso Christiani esse desierunt.[LINDN.]
 
 
-[0350C] {#pl.3.0350c}
+[350C] {#pl.3.350c}
 CAP. XXXVI.-- Sit sortis fortunae. Ms. Quod quum sensu careat, non dubitavi loco singularis pluralem sint reponere. Sunt scilicet fortunae opus sortis. Phil.: de creatione Principis: Sors ad felicitatem, non ad virtutem attinet. Fortunae et dignitas non judicantur, quia sunt sortis; mens et actus hominis judicantur, quia sunt libera. Gronovius vult: Sint sortes Fortunae. Meursius: Fortis Fortunae, quod Fors Fortuna alia erat a Fortuna, aedemque habebat trans Tiberim, colebaturque ab iis qui sine arte aliqua vitam tolerabant. Heumannus: Sit sors fortunae, h. e.: Concedo sortem esse opus fortunae, ac huic deberi quod alius illustri loco et in magnis opibus natus est, alius humilis et pauper. [LINDN.]-- Eventum sit sortis Fortunae. Ita ms. Et longe melius illis qui fortis Fortunae legunt. Nullus enim hujus Romanorum deae hic locus; sed loquitur jam Minucius ex eorum mente qui unicuique suam fortunam ex astrologia ἀποτελεσματικῆ, sive judiciaria, assignabant, qua totius hominum vitae cursus moderaretur. Haec dicebatur Sors Fortunae, sive ὁ κλῆρος τῆς τύχης. De sorte vero Fortunae videatur Scaliger ad lib. II Manilii Astronom.; Seldenus item de Dis Syris syntagm. I, cap. 1, uti et Salmasius de Annis Climactericis. [OUZELIUS.]
 
 
-[0350D] {#pl.3.0350d}
+[350D] {#pl.3.350d}
 Non dignitas judicatur. Non capio quid huc faciat dignitas. Minucius adversus astrologos disputat, qui, pro variis planetarum aspectibus et conjunctionibus, fata nascentium definita fuisse statuerunt. Repono, quod olim cl. Ferrerio placuit: Non nativitas judicatur. Paulo post: In nobis non genitura plectitur, sed ingenii natura punitur. Vide Petri Fabri Semestr. lib. III, cap. 33. [DAVIS.]
 Materiam. Satis perspicuum est scribi oportere futura. [HEUM.]
 Genitura. Qua quis est nobilis vel ignobilis, dives vel pauper, etc. [LINDN.]
 
 
-[0351B] {#pl.3.0351b}
+[351B] {#pl.3.351b}
 Verius et plenius. In ms. scriptum est verius quod est uverius, pro uberius, ut cap. 21, veribus pro uberibus. [RIGALT.] --Vide notata ad cap. 19: Proximius et verius. [LINDN.]--Licuit Minucio vel Octavio sic agere in hac parte, quum eos ita suspensos abegisset Caecilius. Cap. 11: Multa ad hoc suppetunt, ni festinet oratio. [GRONOV.]
 
 
-[0351C] {#pl.3.0351c}
+[351C] {#pl.3.351c}
 Qui potest. Pro quomodo potest. Romana editio male: quis potest. [HEUM.]--Sic etiam ms. [EDD.]
 Et in diem pascua pascuntur. Corrigo in diem pascua p. Pascua foeminino genere usurpari non insolens isto aevo. Glossae: Pascua Νομὴ. Νομαὶ. Arnobius ad Psalm. XXII: Perfectorum ergo ista vox est, quam Ecclesia de Domini passione suscepit. In loco pascua collocata, super aquam refectionis educata. Item in Psalm. CVI. Statuens eis pastores et pascuas. [MEURS.]-- Pecua pascuntur. Mss.: Pascua pascuntur. Scriptum existimo, pecua, id est pecora. Prudentius in agone Romani: Jumenta, pecua, subjugales bestias. [HERALD.] --Ms.: pascua pascuntur, unde receptam lectionem extudit Des. Heraldus, et, ut mihi quidem videtur, rectissime: nam pecua et pecuda, ita ut pecora veteres dixerunt, ut exemplis ostendit Nonius Marcellus cap. 2. Hinc Cato apud Gellium N. A. lib VII, cap. 3. Si quis majorem pecuum numerum habere voluerit. Livius lib. XXXV, cap. 20. In agris passim inundatis pecua ablata. Vide et Prudentium Peristeph. Hymn. X, 333. [DAVIS.]
 
 
-[0351D] {#pl.3.0351d}
+[351D] {#pl.3.351d}
 Quae omnia. Recte rescripsit Perizonius: qui omnia. Videtur Minucius ob oculos habuisse illud Pauli II Cor. VI, 10: Tamquam nihil habentes, et (tamen) omnia possidentes. [HEUMANN.]--Energia haec in τοῖς quae omnia non oportet mutari: tamquam esset aliquis qui diceret nobis: vestra sunt haec cuncta quae videtis; qua formula utitur Apuleius lib. II. Miles. [GRONOV.]
 Corporis humana vitia. Idem valet ac corporis humani vitia. Lucretius lib. II, pag. 109: Meliboeaque fulgens, Purpura Thessalico concharum tincta cruore Hoc est, Thessalicarum concharum cruore. Neque aliter Propertius lib. IV, Eleg. VIII, 23, et Statius in Epith. Stellae et Violantillae, v. 191. Pariter etiam solutae orationis scriptores. Novatianus de Trin. cap. XXII, al. XVII: Deum humanam conditionis fragilitatem suscipere non recusavit, pro humanae conditionis fragilitate. Cyprianus de Mortal. pag. 164, edit. Oxon. Ad regnorum coelestem claritatem, pro regnorum coelestium claritate. [DAVIS.]
 
 
-[0352C] {#pl.3.0352c}
+[352C] {#pl.3.352c}
 Nec non potest subvenire. Res ipsa loquitur, scripsisse Minucium: Nec non prospicit. [HEUM.]--Ego vero legendum puto: Et nobis Deus potest non subvenire, nec despicit Jerem. XIV, 8: O Israelitarum spes et servator adverso tempore, cur sis quasi peregrinus in terra, quasique divertens ad pernoctandum viator? Cur sis quasi vir somniculosus, quasi defendere non valens miles? [LINDN.]
 In adversis. Dele in, quod aeque hic abesse debet, ac a sequenti periculis abest. [HEUM.]
 Voluntatem. Quod ut faciat Deus, supplice voce orat Davides Psalm. CXXXIX, 23. Supra dixerat ingenium singulorum pensitat: nunc addit: voluntatem sciscitatur. Heumannus rescribit virtutem, quae etiam est voluntatis et spontaneae electionis. [LINDN.]
 Nihil sibi posse perire, securus. Hoc est, sciens eos qui veri sunt Christiani, nulla calamitate, nullis tormentis, victum iri, ut a se (Deo) desciscant. [HEUM.]
 
 
-[0352D] {#pl.3.0352d}
+[352D] {#pl.3.352d}
 CAP. XXXVII.-- Irridens, insultat? Ms. irripiens inculcat. unde Gelenius emendavit irridens inculcat. Quo sensu hoc verbum adfuit cap. 24, norunt, inculcant, insident. Rigaltius tamen, aliique recentiores, maluerunt irridens insultat, quod notius et probatius est. Jac. Gronovius vero hanc exsculpit lectionem implens inculcat, h. e. in strepitu feralium instrumentorum et horrore carnificis implendo ac satiando occupatus et districtus etiam inculcat; quam sententiam vigilantis somnium non immeri o dixit Heumannus, qui tamen, cum legit exultat. me non habet assentientem. Nam in exemplari, teste Rigaltio, est stultat (non h. l. sed infra. [EDD.]). Romana vero editio insultat aperte exhibet. Quid sit insultare strepitum mortis et horrorem carnificis, docet Prudentius cum aliis locis multis, tum Peristeph. II, 313. seqq. et 397-409. [LINDN.]
 Erigit. Imitatur Florum lib. I, 21: Qui libertatem a dominis in ipsos erexerant. Firmicus, Error. Prof. Rel. p. 6: Et tunc, erecta sermonis libertate proclamat. [WOPK.]
 
 
-[0353B] {#pl.3.0353b}
+[353B] {#pl.3.353b}
 Mucium Scoevolam. Lege ut Mucium. [HEUM.]--Ego vero excidisse aliquot verba auguror, ex sequenti paragrapho supplenda: Vos ipsi calamitosos viros fertis ad coelum. Regulum, Aquilium, Mucium Scoevolam, qui, etc. [LINDNER.]
 
 
-[0353C] {#pl.3.0353c}
+[353C] {#pl.3.353c}
 In regem. Scribo in rege. [HEUM.]
 Uri, cremari. Motum est uri suo loco, quod ita repono: Non dexteram solum uri, sed totum corpus cremari. [HEUM.]
 Inspirata. Sic est in ms. Et quamvis Heraldus ex Lactantio V, 13, 12 defendit, tamen insperata patientia praeferendum esse, nullus dubito. Nam locus quidem Lactantii longe diversus est a nostro. Illic inspirata patientia requiritur quia major latronum hic vero insperata, quia talem patientiam de pueris et mulierculis nemo ne quidem sperasset. [LINDN.]
 Ut ingenium eorum. Hic locus mihi semper desperatus est visus, quem sic satis commode, nescio an etiam feliciter, restituo. Semper sibi opponuntur duo contraria: tolluntur et decidunt; saginantur et supplicia patiuntur; coronantur et mactantur; eriguntur et deprimuntur. In ms. est: ut ingenium eorum perditae mentis licentiae potestatis libere nundinentur; quae verba nullum plane sensum fundunt. Ejicio ingenium eorum, quod jam vidit (fecit?) Heumannus; mentis vero explico per nominativum pluralem, et potestatis per accusativum. Mentes perditae licentiae sunt milites praetoriani, qui potestates sive imperia et magistratus libere nundinabantur. Hoc vero, nisi sublato antecessore, facere non poterant. Illustre hujus rei exemplum exstitit, post Pertinacem, violenta morte, a militibus, sublatum, quod respexisse Minucium, qui, Dan. Heinsio teste, ad Senecae Herculem Oetaeum. his temporibus vixit, quis dubitabit? Profero locum Herodiani ea de re, qui exstat lib. II, cap. 6: Οἱ δὲ στρατιῶται ἀναγαγόντες τοὺς εὐφωνοτάτους ἑαυτῶν ἐπὶ τὸ τεῖχος προσεκηρυττον ὤνιον τὴν βασιλείαν· τώ τε πλεῖον ἀργύριον δώσοντι ἐγχειριεῖν ὑπὶχνοῦντο τὴν ἀρχὴν. καὶ διὰ τῶν ὅπλων αὐτὸν ἀνάξειν ἀδεῶς εἰς τὴν βασίλειον αὐλήν . . . . . Τότε δὲ καὶ πρῶτὸν ὑποδιεφθάρη τὰ τῶν στρατιωτῶν ἤθη, καὶ χρήματων ἐδιδάχθησαν ἄπληστον καὶ αἰσχρὰν ἐπιθυμίαν, καταφρόνησίν τε τῆς πρὸς τοὺς ἄρχοντας αἰδοῦς . . . . . τὸ γὰρ μὴ τὴν οὕτως ἀπρεπῶς ἐπὶ χρήμασι κηρυχθεὶσαν καὶ πραθεῖσαν ἀρχὴν εἶναι τὸν κωλύοντα, ἀρχηγόν καὶ αἴτιον ἀπρεποῦς καὶ ἀπειθοῦς καταστάσεως καὶ ἐς τὰ ἐπιόντα ἐγένετο ἀεὶ, τῆς φιλοχρηματίας αὐτῆς, καὶ τῆς τῶν ἀρχόντων καταφρονήσεως μέχρις αἵματος αὐξηθείσης. Heumannus locum ita emendat: Ut eorum perditae mentes licentia potestatis, severe vindicentur. [LINDNER.]
 
 
-[0354C] {#pl.3.0354c}
+[354C] {#pl.3.354c}
 Quum mors sit. Ita interpunxi hunc locum jam dudum. Et nunc video eamdem etiam Wopkenio placuisse interpunctionem, neque miror Heumannum non subscripsisse, maluit enim rescribere: Quae non sit somnio similis, et, antequam tenetur, elabatur. [LINDNER.]
 Rex es? Non esse, cur tria illa de quibus supra dixerat, divitias, honores, potestates, aliquem decipiant, ordine nunc evincit auctor. 1o De potestatibus loquitur. Rex es? 2o De divitiis. Dives es? 3o De honoribus. Fascibus et purpuris gloriaris? [LINDNER.]
 Tamen. Non subscribo el Heumanno enim rescribenti. Valet enim sed, quod in eadem structura orationis affuit [LINDNER.]
 In se. Lege inter se. [HEUM.]--Vel potius ita interpretare.[LINDNER.]
 
 
-[0354D] {#pl.3.0354d}
+[354D] {#pl.3.354d}
 Non minor furor; et turpitudo. Ms. reg. furore; fortasse, non minor furor est, turpitudo prolixior. [HERALD.]--In exemplari legitur furore. Quod minime spernendum est, etsi in eodem ms. saepe coalescant hujusmodi syllabae; Furore turpitudo, pro furor et turpitudo. [RIGALT.]
 Histrio amorem dum fingit, infligit. Cyprianus libro de Gratia, pag. 6 (Comelin. Epist. II, cap. 3) : Adulterium discitur, dum videtur: et lenocinante ad vitia publicae auctoritatis malo, quae pudica fortasse ad spectaculum matrona processerat, de spectaculo refertur impudica. Adhuc deinde morum quanta labes, quae probrorum fomenta, quae alimenta vitiorum, histrionicis gestibus inquinari? [CELLAR.]--Lactant. VI. 20: Histrionum impudicissimi motus, quid aliud, nisi libidines docent et infligunt. [ELMENH.] --Insigne vero acumen anonymi Parisiensis, infigit rescribentis. Argute videlicet Minucius amorem ait simul fingi, simul figi atque infigi. [HEUM.]
 Induendo stupra. Heumannus rescribit inducendo, quod verbum est theatri proprium, id quod vel e lexico Fabri cognosci licet. Sed ex illo libro simul cognosco significationes horum verborum promiscue usurpari Et quemadmodum dici solet adulationem, diversa, formam mortalem, mores pudicos, personam alicujus, etc. induere; eodem modo licet diis induere stupra, suspiria, odia. [LINDNER.]
 
 
-[0355B] {#pl.3.0355b}
+[355B] {#pl.3.355b}
 In vero . . . . in mendacio. Hoc est, in spectaculis gladiatoriis postulatis, ut alter alterum transfigat: at, cum in scena fit homicidium simulatum, lacrymas effunditis. Similis locus Lactantii V, 20, 12, lectu dignissimus. [HEUM.]
 
 
-[0355C] {#pl.3.0355c}
+[355C] {#pl.3.355c}
 CAP XXXVIII-- Inviolabile Dei munus. Hoc est, donum humano generi a Deo datum, quod non possunt homines violare (id est efficere ut id tangere vel comedere nefas sit), cum id convertunt in victimam, daemonibus dicatam. Ob oculos habet Noster sententiam quam Apostolus dixit I Cor. X, 25, et VIII, 7, et Rom. XIV, 14, ubi docet quocumque cibo Christianis licere vesci, etiam idolothytis, ita tamen ut, si frater adsit qui de libertate hac dubitet, iis pro tempore abstineatur. [HEUM.]
 Ne quis existimet. Supplendum nos, non, cum Heumanno, textui inserendum.
 Cedere. Lego credere. Sic cap. 40, credere Deo. Ac ita jam correxerat hunc locum Meursius. Credere est formula Christianorum. Deo credere dicuntur Christiani, daemoniis credere idololatrae. [HEUM.]--Olim putabam legendum edere, ut Paulus I Cor., X, 20, δαιμονίοις θύει, daemoniis sacrificat. Jam vero lectionem vulgatam video retinendam. Libertatis enim est non cedere; Christiani, soli Deo cedere, cap. 37. [LINDNER.]
 Capiamus. Stewechius ad Apuleii Metam lib. X, p. 382. rescribit carpamus. Refert id Davisius, sed non probat; ego vero Stew. assentior. Virgilius Georg. IV, 134: Vere rosam, atque autumno carpere poma. Ac hic ipse locus obversatus fuisse videtur menti Minucii. [HEUM.]
 
 
-[0355D] {#pl.3.0355d}
+[355D] {#pl.3.355d}
 His et sparsis utimur et sertis. Christiani utebantur floribus sparsis, sertis, solutis, in usum simplicem: eo autem usu et modo qui in sacris gentilium erat, diligentissime abstinebant. [CELLAR.]--Apuleius lib. IV Metam: Flores serti ac soluti; I, 10, pag. 406: Jactis floribus sertis ac solutis. Tertullianus de Corona militis, cap. 5: Flores et inserti et innexi, et liberi et soluti. [ELEMNH.]
 Auram boni floris. Tertullianus de Corona, cap. 5: In capite quis sapor floris? Tam contra naturam est, florem capite sectari, quam cibum aure, sonum nare. Et in Apologetici cap. 42, Nos coronam naribus novimus. Viderint, qui per capillum odorantur. [HEUM.]
 
 
-[0356B] {#pl.3.0356b}
+[356B] {#pl.3.356b}
 Nec mortuos coronamus. Leges XII Tabularum prohibent longas coronas in funeribus, apud Ciceronem de Legib. lib. II, cap. 24: ergo videntur alias permisisse. Tertullianus de Corona, cap. 10. Quid tam dignum idolo, quam quod et mortuo? nam et mortuorum est ita coronari, quoniam et ipsi idola statim fiunt et habitu et cultu consecrationis. Hanc propter causam abstinebant prisci Christiani coronarum usu in funeribus: flores postea sepulchris injecisse, supra ad cap. 12, notavimus. [CELLARIUS.]
 Quemadmodum tribuatis exanimi, aut non sentienti facem, aut non sentienti coronam. Sic ms.; at Gelenius edidit exanimi aut sentienti facem. Meursius legendum conjecit exanimi, aut non sentienti, ut sentienti, coronam. At Des. Heraldus emendat exanimi, ut non sentienti facem, ut sentienti coronam. Denique cl. Salmasius Exercit. Plin. p. 963, ed. Paris., scribendum pronunciat, tribuatis aut sentienti facem, aut non sentienti coronam. At vero omnes a scopo aberrarunt. Deleta particula negante, corrigendum exanimi aut non sentienti facem (fax enim nullum usum nisi videnti atque ita sentienti praestat) aut sentienti coronam; rationem subjicit ipse Minucius, cum et beatus non egeat, et miser non gaudeat floribus. Cui igitur bono mortuis, licet sentientibus, apponuntur? [DAVIS.]--Gutherus lib. III, de Jure Manium, salva veterum codicum fide, scriptum existimat: aut non sentienti facem, aut non sectanti coronam. Gronovius lectioni ms. insistens, eam ita explicat. aut non sentienti ad tenebras pellendas facem, aut non sentienti ad dulcem afflatum aut odorem coronam. Grunerus hanc auctoris sententiam esse ait: Ego vos in hoc quod nimirum mortuos coronatis, magis miror, quemadmodum tribuatis id exanimi (quem necesse est, aut facem sentire, qua cremare soletis; aut non sentire coronam, qua honestare putatis); quum mortuus, si beatus sit, non egeat, sin miser, non gaudeat floribus. Equidem hujus loci hunc esse sensum semper credidi: non mirum est mortuos a nobis non coronari, quia eos non sentire scimus. At vos, exanimem cur coronatis? Fortasse quia sentit? Cur ergo facem sentienti subjicitis? At non sentit mortuus. Ergo non coronandus. Estque dilemma, cujusmodi Caecibus supra, cap. 11, attulerat, et ita formari debet: Exanimis aut sentit, aut non sentit: si sentit, cur illi facem subjicitis; si non sentit, cur coronam tribuitis? [LINDNER.]
 
 
-[0356D] {#pl.3.0356d}
+[356D] {#pl.3.356d}
 At enim nos exsequias adornamus. Ita Heraldus ex regio ms. et Meursius. Vulgo adoramus, quod interpretantur facimus, quia Festus dixerit: Adorare apud antiquos significabat agere. Sed nec ille exemplis probavit, neque, si probasset, certum inde foret. Minucium ἀρχαϊκῶς , quam cum Latinis suae et superioris aetatis, quanta nota est, loqui maluisse. [CELLAR.]
 
 
-[0357B] {#pl.3.0357b}
+[357B] {#pl.3.357b.2}
 Spem futurae felicitatis. Hoc est, ad spem futurae felicitatis animamur securi, qui majestatem ejus praesentem credimus. Sic Claudianus III Rapt. v. 386: Animare ad crimina. Olim ita emendabam: sustinemus quiete: modesti, Dei nostri liberalitate; securi, spe futurae felicitatis; animati, fide praesentis ejus majestatis. Rigaltius edidit: sustinemus, quieti, modesti, Dei nostri liberalitate securi, spem futurae felicitatis de praesentis ejus majestatis animamur. Heumannus ita scriptum fuisse a Minucio scribit: Qui de potestate Dei nostri et liberalitate securi ad spem futurae felicitatis fide praesentis ejus majestatis animamur. [LINDN.]
 
 
-[0357C] {#pl.3.0357c}
+[357C] {#pl.3.357c}
 Nostri temporis aetate. Locutio est bene latina. Propertius lib. I, Eleg. IV, 7: Et quascumque tulit formosi temporis aetas. Ubi vide Janum Broukhusium. Sulp. Severus Vit. B. Martini cap. 20, Ut est nostrorum aetas temporum. Arnobius lib. II, pag. 58: Anteacti temporis decurrerit aevitatem. E contra in temporibus aetatis suae dixit A. Gellius lib. IX, cap. 4. [DAVIS.]--Recte illud, nostri temporis aetate, defendit el Davisius; sed, quod maturuit mutat in innotuerit, id dubito an praeter necessitatem faciat. Satis enim concinne revelatio Evangelica, sive veritas divinitatis maturuisse circa illa tempora dicitur, quatenus tum demum, non prius aut serius, apte in lucem mitti Deo visa fuerit. Sic res maturescere, vel matura fieri dicitur, quae tempus sibi destinatum vel congruum jam pertingit. Quinctil. Epist. ad Tryphonem: Nam ipse eos (libros) nondum opinabar satis maluruisse. Conferatur Cicero Catilin. Or. I, cap. 13: Omnium scelerum ac veteris furoris et audaciae maturitas in nostri consulatus tempus erupit. Metaphora ducta videtur de frugibus, suo se tempore exibentibus. [WOPK.]
 
 
-[0357D] {#pl.3.0357d}
+[357D] {#pl.3.357d}
 Temperemus. Ut neque in superstitionem, qua quis omnia credit, neque in impietatem, qua quis nihil credit, degeneret. Et haec media via dicitur vera religio. Heumannus rescribit: Recte sentientibus obtemperemus. [LINDNER.]
 Reservetur. Heumannus rescribit restauretur. Sed reservetur, idem est quod servetur, et solet Noster composita cum syllaba re simplicium notione adhibere.[LINDNER.]
 
 
-[0358B] {#pl.3.0358b}
+[358B] {#pl.3.358b.2}
 CAP. XXXIX.-- Intentos vultus tenebamus. Ita est in ms. et recte quidem. Caesar lib, VII. B. G. cap. 80: Omnium militum intenti animi pugnae eventum exspectabant. Joan. quidem Meursius reponit intenti vultus tenebamus; eumque in suis editt. sequuntur Ouzelius, Cellarius et Gronovius. Et sane Virgilius Aen. II, 1, dixit: Conticuere omnes intentique ora tenebant. Ubi Servius ait: tenebant, habebant, ut sit figura, et intelligamus, ora intenta habebant. Haud igitur culpandus est Minucius, quod magis tritam loquendi rationem adhibeat. [DAVIS.]-- Intenti vultus tenebamus. Ms. Meursio teste, intentos non male. Sed videtur noster poetae principis vocem expressisse, principio II Aeneid. Conticuere omnes, intentique ora tenebant. [CELLAR.] --Erret Meursius necesse est, cum nec Hera dum, nec Rigaltium, qui ms. illum codicem inspexerunt testem habeat. [HEUM.]
 
 
-[0358C] {#pl.3.0358c}
+[358C] {#pl.3.358c}
 Quod ad me est. Non nisi barbarus ita dixerit pro quod ad me attinet. Nec tamen est ejicio, sed in ex muto. Ex magnitudine admirationis evanui, inquit Minucius. Jam quod ad me alibi quidem locorum, quod sciam, non occurrit, est tamen satis perspicuum: ac aeque breviter de me pro ad me quod attinet, dicere consuevit Cicero in Epistolis. [HEUMAN.]--Dixit Cicero: Quod ad Caesarem, scilicet attinet, lib. VIII. Ep. I, 8; ad quem locum conferatur Cortius. [LINDNER.]
 
 
-[0358D] {#pl.3.0358d}
+[358D] {#pl.3.358d}
 Evanui. Dura dictio et nova. Facile tamen intelligitur nostrum Minucium ita locutum esse, pro ecstasi quadam correptus sum, sive ut Lactantius I, 4, 3, loquitur, emota mea mens erat, vel, ut Apuleius, lib. V, p. 166, ed. Francof. an 1621, ait: Extra terminum mentis meae positus eram. [HEUM.]
 CAP. XL.-- Caecilius erupit. Non exspectans arbitri sententiam, inopinato dixit nec se continere diutius, novae mentis affectu concitatus, potuit. Vide cap. 16.[CELLAR.] --Romana editio habet sic erupit. Jure vero rejicitur haec adjectio: ac supra quoque cap. 16, simpliciter dicitur erupit. [HEUM.]
 Plurimum quantum. Post haec verba in editione Romana ista sunt adjecta: eadem tranquillitate qua vivimus; quae in ms. non reperiuntur. Sunt vero errore typographi huc translata e cap. 38, ubi leguntur eadem. Deleri itaque ea jam jussit Heraldus. [HEUM.]--Errat et ipse Heumannus; nam quatuor has voces legimus in reg. cod. [EDD.]
 
 
-[0359B] {#pl.3.0359b}
+[359B] {#pl.3.359b}
 Et ita, ut improbe usurpo victoriam. Vulgg. et ita, ut improbus. Nos autem ms. lectionem retinuimus. Petrus Scriverius rescripsit: Vicimus eia, ut improbe usurpo victoriam. Jac. autem Gronovius ingeniose reponebat: vicimus et ita haud improbe: cui quidem emendationi lubens assentirer, nisi quod vox ita plane videatur otiosa. Mihi placet: Vicimus, et haud improbe usurpo victoriam. [DAVIS.]--Heumannus in Dissertt. Syllog. tom. I. part. II, pag. 483, Vicimus. Et ita, nec improbe, usurpo victoriam [GALLAND.]-- Haud improbe. In unico libro patet istud ita ut scriptum esse, quia librarius neglexit iterationem vocalis primae, quum deberet reponere ita aut prout reor in exemplo quo utebatur, scriptum fuisse, quod, dictante alio et lenius proferente, ille posuit pro ita haut. Sic enim patere opinor scriptum fuisse ab Minucio: κοινὸν enimἑρμῆν respicit et in medium trahit hoc lucrum. [GRONOV.]--Legendum omnino sic: Vicimus. Et ita, nec improbe, usurpo victoriam. [HEUM.]
 
 
-[0359C] {#pl.3.0359c}
+[359C] {#pl.3.359c}
 Quod pertineat. Scribo quod pertinet. [HEUM.]
 Deo cedo. Alii volunt Deo credo; sed retinuimus exemplaris lectionem, quae recta est. Noster supra cap. 38: Ne quis existimet aut daemoniis, quibus libatum est cedere: ubi perperam itidem Joan. Meursius rescribit credere. Prudentius Perist. Hymn. X, 960. Probatis cede jam miraculis. Rursus in Symmach. lib II, vers. 3. Diximus et nostro Romam jam cedere Christo. Sic et confessae credere veritati dixit Arnobius lib. VI, p. 197. [DAVIS.]
 Consubsidunt. Verbum illatinum, immeritoque insertum Fabri lexico. Abjicio con, et subsequenti non factum, quod justo citius scriptum delere noluit librarius. Optimum vero sensum habet subsidunt. In vase enim subsidere dicitur id quod liquor habet turbidum, et hinc graviusculum. Subsidunt, inquit, aliqua, h. e. in imo pectoris adhuc resident et remanent. Dicit igitur Caecilius superesse in sua mente deliberationes aliquot, quae non quidem eam vim habent, ut de veritate religionis christianae dubitare cogatur, quas tamen tolli cupiat, ut sua veritatis cognitio fiat perfectior [HEUM.]
 
 
-[0360B] {#pl.3.0360b}
+[360B] {#pl.3.360b}
 Ut de toto. Deleo ut, rescribo die toto: nec sine voluptate nunc video etiam sic rescripsisse anonymum Parisiensem. [HEUM]-- Ut de toto, i. e. ut de materia integra justae disputationis argumentum suppeditante. Ut non est conjunctio, sed adverb. simil.[LINDNER.]
 Promptius. Dele verbum hoc, tamquam diversam scripturam, e margine in textum receptam ab indocto librario. [HEUM.]
 CAP. XLI.-- Omnium nostrum vice. Rescribi oportet vicem Curtius VII, 2, 5: Moestus non suam vicem, sed fratrum. Et in ejusdem libri cap. 11, 20, Vicem eorum sollicitus. Idem 10, 5, 21, de regina Sysigambi: Illa suum, illa neptium vicem flebat. Livium quoque saepius ita loqui, et apud hunc etiam vicem ab indoctis librariis in vice mutatum fuisse, doceat te Gronovius pater, ad Livii lib. I, cap. 9 et 25. [HEUM.]
 
 
-[0360C] {#pl.3.0360c}
+[360C] {#pl.3.360c}
 Et inspiratus. Et abesse commode potest. [LINDNER.]
 Octavius gaudere quod vicerit. Quibusdam libris insertum est hoc modo: Octavius gaudere quod vicerit. Sed si coepit subaudiatur, tamen id renundabit, in laeti hilaresque antea expressum. [CELL.]-- Octavius gaudere. Vel ultima vox cum Fulv. Ursino prorsus est expungenda; vel, verbis transpositis, legendum: Caecilius, quod crediderit, gaudere: Octavius, quod vicerit. Hoc ultro latebuntur elegantiarum latinarum peritiores. [DAVIS.]
 Et quod hic. Perbrevi attentione opus est ut videas clarissime ita scribendum: Quod et hic crediderit. [HEUM.]

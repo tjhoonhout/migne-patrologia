@@ -1,17 +1,17 @@
 ---
-id: pl.204.8222
-sigla: pl.204.historical-notice-on-st-stephen-of-muret
+id: pl.204.8222.la
+work: pl.204.8222
 title: "Historical notice on St. Stephen of Muret"
-work: "Historical notice on St. Stephen of Muret"
 creator: "Denis de Sainte-Marthe"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 204"
+authority-type: father
+edition: "PL 204"
 columns: "204"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/8222.xml)"
 status: current
-anchors: "sigla.reference — {#pl.204.colN}"
+anchors: "migne-column — {#pl.204.colN}"
 ---
 
 # Historical notice on St. Stephen of Muret
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.204.colN}"
 **Author**: Denis de Sainte-Marthe  
 **Series**: PL 204  
 **Columns**: 204  
-
 [204] {#pl.204.204}
 Notitia historica
 NOTITIA HISTORICA IN S. STEPHANUM( Gal. Christ. nov. II, 646)

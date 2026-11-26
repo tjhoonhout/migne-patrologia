@@ -1,17 +1,17 @@
 ---
-id: pl.063.4576
-sigla: pl.63.geometry
+id: pl.063.4576.la
+work: pl.063.4576
 title: "Geometry"
-work: "Geometry"
 creator: "Euclid of Alexandria; Boethius"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 63"
+authority-type: father
+edition: "PL 63"
 columns: "63"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4576.xml)"
 status: current
-anchors: "sigla.reference — {#pl.63.colN}"
+anchors: "migne-column — {#pl.63.colN}"
 ---
 
 # Geometry
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.63.colN}"
 **Author**: Euclid of Alexandria; Boethius  
 **Series**: PL 63  
 **Columns**: 63  
-
 [63] {#pl.63.63}
 Geometria
 EUCLIDIS MEGARENSIS GEOMETRIAE LIBRI DUO AB AN. MANL. SEVERINO BOETIO TRANSLATI:
@@ -773,5 +772,5 @@ De minutiis rubrica.
 Veteres igitur geometricae, indagatores subtilissimi, maximeque Pythagorici, cum omnia certis mensurarum dividentes rationibus, ad ea quae natura renueret dividi et secari, usque pervenirent, ingenio praesignante ea quae naturaliter erant indivisibilia, positis notis nominibus aeque datis dispartiere. Cujus vero agros per actus, per perticas, id est per radios, per passus, per gradus, per cubitos, per pedes, per semipedes, et per palmos dispersissent, non habentes palmum per quod dividerent id quod palmo esse minus, digito autem majus, unciam vocare maluerunt, in secundo vero loco digitum subscripserunt, in tertio staterem, id est semiunciam, in quarto quadrantem, in quinto drachmam, in sexto scrupulum, in septimo obolum, in octavo semiobolum, quem Graeci ceratem nuncupant, in nono siliquam, in 10 punctum, in 11 minutum, in 12 momentum nominando posuerunt. His ergo minutiis adinventis, nominibusque editis, multiformes eis notas indidere, quae quia partim Graece, partim erant barbare, nobis non videbantur Latine orationi adjungendae. Quapropter nos rem obscuram obscuris ignotisque notarum signis involvere nolentes, loco earumdem notarum Latinorum elementorum notas ordine ponimus, ita ut A unciae respondeat, B digito, C staterae, D quadranti, E drachmae, F scrupulo, G obulo, H semiobulo, I siliquae, K puncto, L minuto, M momento ascribatur. Describatur itaque his litteris, quam diximus figuram unciarum, hoc modo.
 
 
-[63] {#pl.63.63}
+[63] {#pl.63.63.2}
 Hae sequentes tres trigoni species distinguuntur secundum inaequalia latera. Hae sequentes tres trigoni species distinguuntur secundum inaequales angulos

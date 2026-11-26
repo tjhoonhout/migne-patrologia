@@ -1,17 +1,17 @@
 ---
-id: pl.017.958
-sigla: pl.17.on-the-harmony-of-matthew-and-luke
+id: pl.017.958.la
+work: pl.017.958
 title: "On the Harmony of Matthew and Luke"
-work: "On the Harmony of Matthew and Luke"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 17"
+authority-type: father
+edition: "PL 17"
 columns: "17–1013D"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/958.xml)"
 status: current
-anchors: "sigla.reference — {#pl.17.colN}"
+anchors: "migne-column — {#pl.17.colN}"
 ---
 
 # On the Harmony of Matthew and Luke
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.17.colN}"
 **Author**: Uncertain author  
 **Series**: PL 17  
 **Columns**: 17–1013D  
-
 [17] {#pl.17.17}
 De concordia Matthaei et Lucae
 DE CONCORDIA MATTHAEI ET LUCAE IN GENEALOGIA CHRISTI.

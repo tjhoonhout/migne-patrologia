@@ -1,25 +1,24 @@
 ---
-id: pl.210.8957
-sigla: pl.210.dedication-letter
+id: pl.210.8957.la
+work: pl.210.8957
 title: "Dedication Letter"
-work: "Dedication Letter"
 creator: "Charles de Wisch"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 210"
-columns: "210–0029"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 210"
+columns: "210–29"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/8957.xml)"
 status: current
-anchors: "sigla.reference — {#pl.210.colN}"
+anchors: "migne-column — {#pl.210.colN}"
 ---
 
 # Dedication Letter
 
 **Author**: Charles de Wisch  
 **Series**: PL 210  
-**Columns**: 210–0029  
-
+**Columns**: 210–29  
 [210] {#pl.210.210}
 Epistola dedicatoria
 EPISTOLA DEDICATORIA.
@@ -28,6 +27,6 @@ Superioribus annis (adm. reverende domine) lucubrationum mearum primitias preli 
 Porro, quam operam in recognoscendo, illustrando et publicando impenderim, difficulter persuasero iis, qui similibus studiis nunquam vacarunt. Cum enim plerumque in exemplaribus mss. hinc inde reperirem characteres et verba vetustate trita, nec non, passim, obscurissimas ac prorsus inusitatas abbreviationes, imo, et integras saepius sententias amanuensium incuria, aut scribendi praecipitantia omnino depravatas, necessario singulorum librorum plura exemplaria comparare debui, si lectionem genuinam colligere vellem: quibus, non sine magnis expensis et fatigationibus, undequaque tandem conquisitis, dum ea examinarem, et inter se conferrem, ut unius mutilum per aliud supplerem, aut mendum emendarem, reperi plerisque in locis, non dictionibus tantum, sententiis et periodis, verum etiam paginis integris confusis, omissis vel insertis, discrepare. Omnibus tamen his difficultatibus improbo labore superatis (optima fide, nihil de meo addendo aut mutando) partes avulsas et transpositas in locum suum restitui, textuique lectionem aptavi, quam veriorem ex sensu litterae et consensu codicum deprehendi, diversa tamen in margine notata. Deinde, praeter citationes omnes, nonnullasque adnotationes breves margini etiam superadditas, et diversa characterum genera, quibus nonnulla distingui curavimus; singulis quoque libris quaedam prolegomena, seu praefationes praefiximus, lectoribus omnibus percommodas. A scholiis tamen et adnotationibus prolixioribus abstinui, quibus modernorum plerique, auctores alias optimos, et per se clarissimos, conspurcare magis quam illustrare consueverunt. Eorum autem loco, praemisi Elogia et testimonia virorum illustrium de Alano nostro, ejusque doctrina: nec non et historicam Relationem De vita et morte ejusdem. Quia permagni refert nosse auctorem quem legendum susceperis, dictis etiam magnum pondus addit dicentis auctoritas: et mirum quam pronis auribus, promptisque animis hauriatur doctrina, quam celebris fama doctoris commendat: quae omnia sane non aliunde melius quam ex vita et clarorum virorum testimoniis constare possunt. Hunc itaque auctorem, tot tantisque laboribus recognitum et restitutum (anno hoc sanctissimi Patris nostri Bernardi lustro-jubilaeo, sive quingentesimo, a felicissimi ejusdem transitus die) in publicum producturus (tanquam clarissimae illius domus alumnum, in qua idem sanctissimus Pater olim religionis spiritum hausit, et eminentis suae sanctitatis fundamenta jecit, quae in illustrissimam postmodum molem assurrexerunt) adm. reverendae dominationi tuae prius sisto; utpote cui nuperrime prudentissimi et religiosissimi ordinis nostri superiores (turbatissimo hoc patriae statu) in mediis bellorum procellis, numerosam ordinis nostri congregationem, per universas Belgicae catholicae provincias dispersam, cum illustri vicarii generalis titulo, gubernandam concrediderunt. Sisto, inquam, non ut tuearis, cum ipse sibi sufficiens doctrinae suae integritate et excellentia, manu protectoris non egeat; verum, ut gratanter suscipias, et amplectaris, ad denique auctoritatis tuae commissione munitum, velut operarium strenuum in Dominicum agrum emittere digneris, ubi (cum exhortator sit vere potens in verbo, ut peccatores excitet, justosque stimulet) haud dubie, fructum uberem reportabit, virtutes multas operando in plebe, in religione, in Ecclesia universa.
 
 
-[0029] {#pl.210.0029}
+[29] {#pl.210.29}
 Quod autem ad me meaque attinet studia, quia satis compertum habeo (adm. reverende, amplissimeque domine) singulare tibi semper fuisse delicias, filiorum tuorum sacra studia; inter quae haec non infimo loco censeri debeant ea, quae in antiquorum Patrum lucubrationibus ab interitu vindicandis, versantur, non magnopere mihi verendum video, ne labores mei in tam illustris auctoris restitutione expensi, Adm. R. D. tuae displiceant; quin potius confidenter spero eodem illos affectu suscipiendos, quo a me praestiti sunt, ad sacri ordinis nostri Cisterciensis splendorem, Ecclesiae utilitatem, nec non memoriam aeternam clarissimi nominis tui, quod perennante nomine Alani, et ipsum quoque ut perennare valeat, ex intimis animi affectibus adprecor.
 Adm. reverende, amplissimeque Domine Dominationis Vestrae humillimus in Christo Filius F. CAROLUS DE VISCH, Religiosus et Prior Dunensis.

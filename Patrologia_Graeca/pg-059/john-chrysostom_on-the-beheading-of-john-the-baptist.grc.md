@@ -1,17 +1,17 @@
 ---
-id: pg.059.3142
-sigla: pg.59.on-the-beheading-of-john-the-baptist
+id: pg.059.3142.grc
+work: pg.059.3142
 title: "On the Beheading of John the Baptist"
-work: "On the Beheading of John the Baptist"
 creator: "John Chrysostom"
 language: grc
 original-language: yes
-authority-type: patristic
-volume: "PG 59"
+authority-type: father
+edition: "PG 59"
 columns: "485–489"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Graeca (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pg/3142.xml)"
 status: current
-anchors: "sigla.reference — {#pg.59.colN}"
+anchors: "migne-column — {#pg.59.colN}"
 ---
 
 # On the Beheading of John the Baptist
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pg.59.colN}"
 **Author**: John Chrysostom  
 **Series**: PG 59  
 **Columns**: 485–489  
-
 [485] {#pg.59.485}
 
 ### [1] ΕΙΣ ΤΗΝ ΑΠΟΤΟΜΗΝ ΤΟΥ ΠΡΟΔΡΟΜΟΥ ΚΑΙ ΒΑΠΤΙΣΤΟΥ ΙΩΑΝΝΟΥ,

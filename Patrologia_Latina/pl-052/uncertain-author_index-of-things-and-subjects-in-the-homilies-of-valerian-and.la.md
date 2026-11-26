@@ -1,17 +1,17 @@
 ---
-id: pl.052.1347
-sigla: pl.52.index-of-things-and-subjects-in-the-homilies-of-valerian-and
+id: pl.052.1347.la
+work: pl.052.1347
 title: "Index of things and subjects in the homilies of Valerian and the apology of Raynaud"
-work: "Index of things and subjects in the homilies of Valerian and the apology of Raynaud"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 52"
+authority-type: father
+edition: "PL 52"
 columns: "52"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1347.xml)"
 status: current
-anchors: "sigla.reference — {#pl.52.colN}"
+anchors: "migne-column — {#pl.52.colN}"
 ---
 
 # Index of things and subjects in the homilies of Valerian and the apology of Raynaud
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.52.colN}"
 **Author**: Uncertain author  
 **Series**: PL 52  
 **Columns**: 52  
-
 [52] {#pl.52.52}
 Index rerum et materiarum in homilias Valeriani et apologiam Raynaudi
 INDEX RERUM ET MATERIARUM IN HOMILIAS SANCTI VALERIANI ET THEOPHILI RAYNAUDI APOLOGIAM. Numeri in hoc indice paginationem indicantes respondent numeris in textu crassiori charactere.
@@ -60,5 +59,5 @@ T Christiani condecorabantur, 79, n. 5. Etiam muta animalia et res inanimatae, i
 V Theophilactus nihil aliud scripsit de gratia et voluntate nostra, quam Valerianus noster, 76, n. 18. Thesaurus ubi reponendus? 11. Tinea vermis est invidiae et avaritiae, 11. S. Valerianus. Ubi ejus sedes? 34. Vixit sub annum Christi, 450, 34. Plures fuerunt Valeriani Gallorum episcopi, 34. Natione Gallus fuit, ibid. Eucherii cognatus fuit, 35. Illustri genere ortus, 35. Ante episcopatum monachus. 35. A. B. An conjugatus fuerit, ibid. Habetur pro S. Valerio Lerinensi, 35. A Semi-Pelagianismo immunis est, 37 et n. 1, etc. Enumerantur quaedam loca, e quibus Nicolaus Chichon probare contendit S. Valerianum fuisse Semi-Pelagianistam, ibid. A Semi-Pelagianismo penitus abhorruit, 51, n. 1. Sancti titulo jure gaudet, 77, per totum cap. 10. Velle quomodo in nobis sit, 64, n. 12. Quid significet, 65, n. 14, 15 et 16, ac per totum cap. 8. Verba otiosa. Vid. Lingua. Via angusta est ad coelum et spatiosa ad infernum, 3, 4. Quare haec frequentius et illa rarius curratur, 3. Quodlibet in angustiis impedit, 3. Via mortis qualis sit? 4. Viae multae sunt, per quas venitur ad gloriam, 23. Virtus tendit in ardua, 4. Non sine adjutorio Dei comparatur, 15. Magna in minoribus semper experimentum capit, 24. Vita nostra ita sit lucida, ut sit omnibus nota, 3. Voluntarium. Vid. Arbitrium. Voluntas quid possit ostenditur ex Eucherio, 55, n. 3. Ex S. Augustino, 56, n. 3. Ex S. Ambrosio, ibid. n. 4. Ex aliis multis SS. Patribus, ibid. Per totum illud cap. 6. Ex S. Prospero, 60, n. 3. Velle et Nolle nostrum esse diserte probat S. Joann. Chrysostomus, 61.
 
 
-[52] {#pl.52.52}
+[52] {#pl.52.52.2}
 In this index, Arabic numbers refer to column numbers printed in the text in bold type.

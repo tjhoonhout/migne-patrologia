@@ -1,17 +1,17 @@
 ---
-id: pl.178.4650
-sigla: pl.178.notice-on-peter-abelard
+id: pl.178.4650.la
+work: pl.178.4650
 title: "Notice on Peter Abelard"
-work: "Notice on Peter Abelard"
 creator: "Johann Albert Fabricius"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 178"
+authority-type: father
+edition: "PL 178"
 columns: "178"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4650.xml)"
 status: current
-anchors: "sigla.reference — {#pl.178.colN}"
+anchors: "migne-column — {#pl.178.colN}"
 ---
 
 # Notice on Peter Abelard
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.178.colN}"
 **Author**: Johann Albert Fabricius  
 **Series**: PL 178  
 **Columns**: 178  
-
 [178] {#pl.178.178}
 Notitia
 NOTITIA ALTERA.(FABRIC., Biblioth. med. et inf. Latinitatis, tom. V, pag. 232.)

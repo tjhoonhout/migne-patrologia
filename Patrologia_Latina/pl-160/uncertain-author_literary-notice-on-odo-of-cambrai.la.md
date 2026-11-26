@@ -1,17 +1,17 @@
 ---
-id: pl.160.1647
-sigla: pl.160.literary-notice-on-odo-of-cambrai
+id: pl.160.1647.la
+work: pl.160.1647
 title: "Literary notice on Odo of Cambrai"
-work: "Literary notice on Odo of Cambrai"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 160"
+authority-type: father
+edition: "PL 160"
 columns: "160"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1647.xml)"
 status: current
-anchors: "sigla.reference — {#pl.160.colN}"
+anchors: "migne-column — {#pl.160.colN}"
 ---
 
 # Literary notice on Odo of Cambrai
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.160.colN}"
 **Author**: Uncertain author  
 **Series**: PL 160  
 **Columns**: 160  
-
 [160] {#pl.160.160}
 Notitia litteraria
 NOTITIA LITTERARIA( Historia littéraire de la France, tom. IX, pag. 594.)
@@ -146,5 +145,5 @@ Quant à celle qui se trouve sans nom d' auteur dans les anciennes éditions des
 29o Enfin il y a une lettre fort courte de notre prélat à Lambert, évêque d' Arras (BAL. Misc. t. V, p. 345) . Ce n' est qu' un simple démissoire en faveur d' un clerc qui passait du diocèse de Cambrai à celui d' Arras. Il y a une autre lettre de Lambert à Odon. On publiait alors comme de la part de ce dernier, que l' empereur voulait changer les bornes des deux diocèses. Lambert lui expose l' injustice qui résulterait de ce dérangement, et il demande à Odon s' il a quelque part à ce projet; nous n' avons pas la réponse de l' évêque de Cambrai.
 
 
-[160] {#pl.160.160}
+[160] {#pl.160.160.2}
 Sanderus (Bib. Belg., mss., par. I, p. 167) a lu Wolbodon pour Odon, à moins que le manuscrit sur lequel il est tombé ne fût plus correct que celui sur lequel a été imprimé l' opuscule.

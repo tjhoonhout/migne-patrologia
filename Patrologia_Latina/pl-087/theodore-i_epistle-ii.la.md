@@ -1,17 +1,17 @@
 ---
-id: pl.087.8556
-sigla: pl.87.epistle-ii
+id: pl.087.8556.la
+work: pl.087.8556
 title: "Epistle II"
-work: "Epistle II"
 creator: "Theodore I"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 87"
+authority-type: father
+edition: "PL 87"
 columns: "87"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/8556.xml)"
 status: current
-anchors: "sigla.reference — {#pl.87.colN}"
+anchors: "migne-column — {#pl.87.colN}"
 ---
 
 # Epistle II
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.87.colN}"
 **Author**: Theodore I  
 **Series**: PL 87  
 **Columns**: 87  
-
 [87] {#pl.87.87}
 Epistola II
 EPISTOLA II, AD EPISCOPOS QUI CONSECRAVERUNT PAULUM PATRIARCHAM CONSTANTINOPOLITANUM PROPTER PYRRHUM EX PATRIARCHA.

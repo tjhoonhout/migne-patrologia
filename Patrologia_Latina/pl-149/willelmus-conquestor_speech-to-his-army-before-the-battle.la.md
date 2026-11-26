@@ -1,17 +1,17 @@
 ---
-id: pl.149.8889
-sigla: pl.149.speech-to-his-army-before-the-battle
+id: pl.149.8889.la
+work: pl.149.8889
 title: "Speech to his army before the battle"
-work: "Speech to his army before the battle"
 creator: "Willelmus Conquestor"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 149"
+authority-type: father
+edition: "PL 149"
 columns: "149–1350B"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/8889.xml)"
 status: current
-anchors: "sigla.reference — {#pl.149.colN}"
+anchors: "migne-column — {#pl.149.colN}"
 ---
 
 # Speech to his army before the battle
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.149.colN}"
 **Author**: Willelmus Conquestor  
 **Series**: PL 149  
 **Columns**: 149–1350B  
-
 [149] {#pl.149.149}
 Concio ad exercitum suum ante praelium
 WILLELMI NORMANNIAE DUCIS POSTMODUM ANGLIAE REGIS CONCIO AD EXERCITUM SUUM ANTE PRAELIUM.(Henric. HUNTENDON, lib. VI, pag. 210, in Rer. Angl. Script. )

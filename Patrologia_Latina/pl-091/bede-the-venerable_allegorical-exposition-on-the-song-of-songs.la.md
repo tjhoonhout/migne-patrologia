@@ -1,17 +1,17 @@
 ---
-id: pl.091.3001
-sigla: pl.91.allegorical-exposition-on-the-song-of-songs
+id: pl.091.3001.la
+work: pl.091.3001
 title: "Allegorical exposition on the Song of Songs"
-work: "Allegorical exposition on the Song of Songs"
 creator: "Bede the Venerable"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 91"
+authority-type: father
+edition: "PL 91"
 columns: "91"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3001.xml)"
 status: current
-anchors: "sigla.reference — {#pl.91.colN}"
+anchors: "migne-column — {#pl.91.colN}"
 ---
 
 # Allegorical exposition on the Song of Songs
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.91.colN}"
 **Author**: Bede the Venerable  
 **Series**: PL 91  
 **Columns**: 91  
-
 [91] {#pl.91.91}
 Allegorica expositio in Cantica canticorum
 IN CANTICA CANTICORUM ALLEGORICA EXPOSITIO.
@@ -1119,5 +1118,5 @@ In expos. Ezech. Hom. II, part. II.-- Quae habitas in hortis, amici auscultant, 
 In expos. beati Job, lib. XVII.-- Fuge, dilecte mi, Fugit nos, dicimus, quoties menti nostrae, id quod reminisci volumus, non occurrit. Fugit nos, dicimus, quando id quod volumus, memoria non tenemus. Sancta ergo Ecclesia, postquam mortem ac resurrectionem Domini et ascensum describit, clamat ei prophetico plena spiritu, Fuge, dilecte mi, fuge. Ac si diceret, Tu qui ex carne comprehensibilis factus es, ex divinitate tua intelligentiam nostri sensus excede, et in teipso nobis incomprehensibilis permane.
 
 
-[91] {#pl.91.91}
+[91] {#pl.91.91.2}
 Sic ibi et pluries infra in Expositione Cantici Canticorum. In Vulg., femorum. [EDIT.] Mutilus videtur hic locus. Forte legendum: Per quos coelestium arcana . . . generalis credentium turba aspicit, deletis verbis quae et neque. [EDIT.] Sensu quamplurimum diverso in Vulgata Editione versus ille sic legitur: Quae habitas in hortis, amici auscultant; fac me, etc.; quem versum ita legisse Beda ipse videtur, cum infra, in expositione hujus loci, sic habeat: Sed et amici nostri auscultant, angeli videlicet, etc. [EDIT.]

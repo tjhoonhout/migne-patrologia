@@ -1,17 +1,17 @@
 ---
-id: pl.143.4680
-sigla: pl.143.a-second-notice-on-cardinal-humbert-of-silva-candida
+id: pl.143.4680.la
+work: pl.143.4680
 title: "A second notice on Cardinal Humbert of Silva Candida"
-work: "A second notice on Cardinal Humbert of Silva Candida"
 creator: "Johann Albert Fabricius"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 143"
+authority-type: father
+edition: "PL 143"
 columns: "143"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4680.xml)"
 status: current
-anchors: "sigla.reference — {#pl.143.colN}"
+anchors: "migne-column — {#pl.143.colN}"
 ---
 
 # A second notice on Cardinal Humbert of Silva Candida
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.143.colN}"
 **Author**: Johann Albert Fabricius  
 **Series**: PL 143  
 **Columns**: 143  
-
 [143] {#pl.143.143}
 Notitia altera
 NOTITIA ALTERA(FABRIC. Biblioth. med. et inf. Lat., IV, 306.)

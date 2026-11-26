@@ -1,49 +1,48 @@
 ---
-id: pl.113.3829
-sigla: pl.113.prologue
+id: pl.113.3829.la
+work: pl.113.3829
 title: "Prologue"
-work: "Prologue"
 creator: "Matthias Doring"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 113"
-columns: "113–0062B"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 113"
+columns: "113–62B"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3829.xml)"
 status: current
-anchors: "sigla.reference — {#pl.113.colN}"
+anchors: "migne-column — {#pl.113.colN}"
 ---
 
 # Prologue
 
 **Author**: Matthias Doring  
 **Series**: PL 113  
-**Columns**: 113–0062B  
-
+**Columns**: 113–62B  
 [113] {#pl.113.113}
 Prologus
 INCIPIT PROLOGUS IN Replicas defensivas Postillae venerabilis ac devoti Patris, fratris Nicolai DE LIRA, ab additionibus domini Burgensis, editas a venerabili et religioso Patre, fratre Matthia THORING sacri ordinis Minorum provinciae Saxoniae ministro, ad plurimorum rogatum praefatam Postillam ut veritate lucentem amplexantium.
 Modestiam antiquam tenere homines justos atque sanctos decebat, et ordinata regulariter injuriis non gravare molestis. Nam sicut minus bene gesta correctionis limam, sic optime facta laudem et gloriam requirunt. Sed quia omnimoda perfectio solis divinis rebus competit, in cunctis humanis operibus reperiri poterit quod reprehensione dignum est: cum modestia tamen, ut ait beatus Augustinus in principio Retractationum, quae modestia non modo in agibilibus, sed et scibilibus locum habet. Nam secundum verum intellectum sacrae Scripturae circa divinum scibile errare non contingit: ideo ipsa sola hunc honorem sibi vindicat, ut recte intellecta sine reprehensione consistat, ut vult beatus Dionysius de divinis Nominibus, capite secundo; nihilque ei contrarium, nisi omnino sit falsum. In ea quoque nihil reperitur absurdum secundum Augustinum XI super Genesim, capite primo. Diversitas igitur et contrarietas in ejus expositione non habet ortum ex illa doctrina irrefragabili, sed ex eo quod ejus expositores intellectum plenum non sunt assecuti, ut vult beatus Hilarius secundo de Trinitate. Quae tamen expositorum diversitas non omnino inutilis est: quinimo per ea prigritia studentium excutitur, ut veritas inquiratur: sicque Ecclesiae proficiunt insurgentes haereses, ut inquit beatus Augustinus I super Genesim contra Manichaeos. Omnes igitur sancti et catholici sacrae Scripturae tractatores antiqui nedum consentiendo, verum etiam salva fide dissentiendo a successoribus, gratias meruerunt immortales. Nam post et per eorum venerandos sanctosque labores excitati, pro patribus nati filii doctores, in eorum comparatione moderni, non parum laude digni surrexerunt: qui in sacrae Scripturae expositione desudantes, ut vitam haberent aeternam talibus promissam, ipsam elucidaverunt, sensum ipsius litteralem tanquam magis authenticum inquirentes; inter quos magister Nicolaus de Lira, in lingua Hebraica simul et Latina peritus, universalior et praeclarior reperitur: cujus spiritum tanquam pueri junioris, de Minorum fratrum ordine Deus illustrando misericorditer suscitavit. Ipse quoque sic suscitatus, quod sine fictione didicit, sine invidia communicavit: et tanquam sapientibus et insipientibus, magnis et parvulis debitor effectus, satisfacere cupiens, opus egregium composuit: et in Ecclesiae sanctae gazophylacium puaper professione, cum vidua paupercula, studere volentibus profuturum obtulit, et hoc ipsum opus suum, Postillam nuncupare decrevit. Hoc, inquam, opus Postillae, et si tantae sufficientiae fuerit, quod ipsum non solum parvuli, sed magni; nec solum fideles, sed et infideles, in dubiis circa sacrae Scripturae litteralem intelligentiam requirunt: ipse tamen magister Nicolaus, ut vere humilis, imperfectum se recognoscens; et ut pius, culpam agnoscens, ubi fortassis culpa non est, in prooemio sui operis, se et per eum scripta determinationi sanctae matris Ecclesiae submittens, lectorem benevolum, et correctorem efflagitat charitativum, sciens quod nemo omni ex parte beatus.
 
 
-[0060B] {#pl.113.0060b}
+[60B] {#pl.113.60b}
 Propterea Paulus, venerabilis archiepiscopus Burgensis, judicans aliqua minus apposite a Postillatore exposita, et aliqua minus plene, additiones ad Postillam magistri Nicolai conscripsit, in quibus corrigere nititur quae ipsi videbantur minus commoda, et supplere ea quae judicabat deesse. Caeterum ne istae Burgensis emendationes auctoritati Postillatoris apud imperitos derogarent, statui eas examinare, et quae dictis Nicolai non obviant, intacta relinquam: nec vim faciam ubi ipse aliquem passum secus quam Postillator, exponit: scimus enim etiam apud sanctos doctores ejusdem passus esse varias expositiones: ea autem in quibus Nicolaus corrigit, ostendam quid et quantum contra postillam valeant. In hoc autem opere, et quocunque alio per me facto, vel in posterum fiendo, me totum dignis et legitimis correctoribus submitto. Praesuppono autem circa sensum litteralem, quem et Postillator et Burgensis principaliter quaerunt, quid adaequata ratio sensus litteralis sit; et quod sensus litteralis sit ille qui est verus, rationabilis, per Spiritum sanctum intentus, et per voces aut res sine absurditate significatus. Ista ratio adaequata sensus litteralis habetur a beato Augustino super Genesin ad litteram, et a beato Gregorio in Moralibus, prout eum ad id allegat Burgensis in disputatione quaestionis praeambulae.
 
 ### Replica contra quaedam dicta Burgensis in quaestione praeambula.
 
 
-[0060C] {#pl.113.0060c}
+[60C] {#pl.113.60c}
 Replica contra quaedam dicta Burgensis in quaestione praeambula.
 
 
-[0060D] {#pl.113.0060d}
+[60D] {#pl.113.60d}
 In cujus quaestionis articulo quarto Burgensis notat Postillatorem in duobus. Primo quod praeponderat expositionem infidelium, secundo quod dissimulaverit reverentias et auctoritates sanctorum doctorum. Quid veritatis sit in primo, dicetur in loco per Burgensem allegato, videlicet Genesis primo. Circa secundum, notandum quod sanctorum auctoritas et reverentia, ubi ut sancti locuti sunt, semper debet a fidelibus venerari, ut patet 15 dist. decreti Per totum. Ubi autem ut homines et ex opinione locuti sunt, nec sancti in hujusmodi sibi volunt honorem deferri, ut patet IV super Genesin ad litteram, cap. 22. Sciverunt enim sancti quod ex opinione sapientiae contradicitur sine vitio sapienti, imo expedire videtur in materia opinabili dubia moveri. Nam sicut beatus Augustinus primo super Genesin contra Manichaeos: Ecclesiae proficiunt insurgentes haereses, ad excutiendam pigritiam; ita expedit in Ecclesia contrarias esse opiniones, eadem ratione; et quam contrarie sancti doctores opinentur in pluribus sacrae Scripturae passibus, non nisi dicta sanctorum ignorans ignorat. Nec puto inconveniens dicta infidelium assumi in expositionem sacrarum Scripturarum, et confirmationem dubiorum occurrentium. Nam beatus Augustinus facit sic III Confessionum in principio, et multis aliis locis, ubi assumit et laudat dicta Ciceronis, et Platonis, et aliorum. Omnia enim quae contra fidem non sunt, licet assumere in adjutorium. Omne enim verum vero consonat ex primo Ethic. Et fortassis veritas fidei posita ab infideli ea quae sunt fidei confirmat, ut dicitur XI de Civitate Dei, cap. 21; et II de Doctrina Christiana beatus Augustinus ad propositum dicit: Si qua forte fidei nostrae accommoda dixerint, non solum formidanda non sunt, sed ab eis, tanquam injustis possessoribus, in usum nostrum vindicanda. Et posito exemplo de Judaeis spoliantibus Aegyptios, subdit: « Sic fecerat Cyprianus doctor suavissimus, et martyr beatissimus, Lactantius, Victorinus, Optatus et Hilarius. » Frustra ergo Burgensis Postillatorem: in eo redarguit, cum et ipsemet Aristotelis dicta aliquoties adducit.
 
 
-[0061B] {#pl.113.0061b}
+[61B] {#pl.113.61b}
 In articulo ejus quaestionis post veram commendationem, Postillatorem ipse Burgensis vituperat in tribus. Primo dicit in Postilla irrationabiliter postponi dicta sanctorum, et specialiter sancti Thomae, cujus dicta dicit igne charitatis examinata, et naturalis rationis dictamine multipliciter purgata. Ad hoc dico quod Burgensis in Postillatore aegre ferre non debuit, quod ipsemet saepe facere consuevit in plerisque enim locis (ut patebit in processu) et beatum Augustinum, Hieronymum, Gregorium, Isidorum, et sanctum Thomam postponit sine ratione: quod in Postillatore non reperitur, qui nullius sancti dictum reprobat, nisi ex majori ratione et auctoritate declinandum ostendat. Et specialiter huic Burgensi videtur crimen laesae majestatis repugnare, cum dicta sancti Thomae praeferre videtur dictis Augustini, Gregorii, Hieronymi, et aliorum, quasi illa non sicut ista sint igne charitatis examinata, et quasi illa sicut ista non egeant retractatione. Beatus enim Augustinus in exordio suae Retractationis dicit quod « in multiloquio peccatum non deerit: qui non habet primas partes sapientiae, scilicet recte docendo, habeat saltem secundas, scilicet modestiae, in revocando errata. » Et concludit: « Qui ista scituri sunt non imitentur me errantem, sed in melius proficientem. » Modestum fuisset Burgensi sanctum Thomam beato Augustino non praeferre, quasi omnia dicta sancti Thomae sint prima vera; cum multa dicta beati Augustini sint hodie opinabilia: qui etiam libros suos super Genesin ad litteram reputat magis esse inquisitivos quam diffinitivos: et quaedam dicta ejus etiam non retractata, a moderna schola communiter non recipiuntur, ut de ratione intelligendi opera sex dierum, etc. Non igitur aegre ferat Burgensis si dicta beati Thomae non usquequaque recipiantur.
 
 
-[0062B] {#pl.113.0062b}
+[62B] {#pl.113.62b}
 Secundo autem Burgensis notat Postillatorem quasi non fuerit perfectus in idiomate Hebraico, eo quod a pueritia non didicit. Sed illa ratio non valet, quia stat senem addiscere idioma quodcunque perfecte. Nec Burgensis debuit ex eo notare Postillatorem, sed ei gratias agere, quia ad exaltationem catholicae fidei et sacrae Scripturae dilectionem tantum impendit studium, ut intellectum linguae Hebraicae etiam adultus assequi mereretur. Quod si reprehensibile est, venit beatus Hieronymus similiter culpandus, quod absit.
 Tertio Burgensis culpat Postillatorem, quia secutus est Rabbi Salomonem potius quam alios Hebraeos eo potiores. Respondeo quod Postillator non sequitur nec illum nec alios, nisi quantum ratio et fides admittunt; imo hi quos Burgensis praefert Rabbi Salomoni non reperiuntur fidei plus favisse et rationi, nec Scripturam clarius exposuisse quam Rabbi Salomon ut patebit in locis suis.

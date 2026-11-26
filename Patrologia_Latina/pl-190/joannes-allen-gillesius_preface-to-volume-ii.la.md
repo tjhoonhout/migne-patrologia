@@ -1,17 +1,17 @@
 ---
-id: pl.190.5192
-sigla: pl.190.preface-to-volume-ii
+id: pl.190.5192.la
+work: pl.190.5192
 title: "Preface to volume II"
-work: "Preface to volume II"
 creator: "Joannes Allen Gillesius"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 190"
+authority-type: father
+edition: "PL 190"
 columns: "190"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5192.xml)"
 status: current
-anchors: "sigla.reference — {#pl.190.colN}"
+anchors: "migne-column — {#pl.190.colN}"
 ---
 
 # Preface to volume II
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.190.colN}"
 **Author**: Joannes Allen Gillesius  
 **Series**: PL 190  
 **Columns**: 190  
-
 [190] {#pl.190.190}
 Praefatio in tomum II
 PRAEFATIO IN TOM. II Herberti de Boseham opuscula et epistolas complectentem.

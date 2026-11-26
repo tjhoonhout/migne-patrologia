@@ -1,17 +1,17 @@
 ---
-id: pl.204.8137
-sigla: pl.204.notice-on-stephen-ii-de-liciaco-prior-of-grandmont
+id: pl.204.8137.la
+work: pl.204.8137
 title: "Notice on Stephen II de Liciaco, Prior of Grandmont"
-work: "Notice on Stephen II de Liciaco, Prior of Grandmont"
 creator: "Denis de Sainte-Marthe"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 204"
+authority-type: father
+edition: "PL 204"
 columns: "204"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/8137.xml)"
 status: current
-anchors: "sigla.reference — {#pl.204.colN}"
+anchors: "migne-column — {#pl.204.colN}"
 ---
 
 # Notice on Stephen II de Liciaco, Prior of Grandmont
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.204.colN}"
 **Author**: Denis de Sainte-Marthe  
 **Series**: PL 204  
 **Columns**: 204  
-
 [204] {#pl.204.204}
 Notitia
 NOTITIA ( Gall. Christ. nov., tom. II, col. 648)

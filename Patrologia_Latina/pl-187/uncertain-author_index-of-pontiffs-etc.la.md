@@ -1,17 +1,17 @@
 ---
-id: pl.187.1329
-sigla: pl.187.index-of-pontiffs-etc
+id: pl.187.1329.la
+work: pl.187.1329
 title: "Index of pontiffs, etc."
-work: "Index of pontiffs, etc."
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 187"
+authority-type: father
+edition: "PL 187"
 columns: "187–1912"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1329.xml)"
 status: current
-anchors: "sigla.reference — {#pl.187.colN}"
+anchors: "migne-column — {#pl.187.colN}"
 ---
 
 # Index of pontiffs, etc.
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.187.colN}"
 **Author**: Uncertain author  
 **Series**: PL 187  
 **Columns**: 187–1912  
-
 [187] {#pl.187.187}
 Index pontificum etc.
 II. INDEX SUMMORUM PONTIFICUM, SS. PATRUM ET SCRIPTORUM ECCLESIASTICORUM QUORUM NOMINE A GRATIANO CANONES REFERUNTUR.
@@ -61,7 +60,7 @@ H
 I Alcuinus, + A. 804. Ambrosius, + A. 397. Anastasius Bibl., + c. A. 887. Athanasius, + A. 371. Atticus, + A. 427. Augustinus, + A. 430. Basilius, + A. 378. Beda, + c. A. 735. Benedictus abb., + A. 542 vel 543. Cassiodorus, + c. A. 570. Chromatius, + c. A. 410. Cyprianus, + A. 258. Cyrillus, + A. 444. Didymus, + c. A. 392. Eusebius, + c. A. 360. Fructuosus, + c. A. 675. Fulbertus, + c. A. 1028. Gregorius M., + A. 604. Gregorius Naz., + A. 389. Haymo, + A. 853. Hermas, saec. I. Hesychius, ut vid., Hierosol, + A. 609. Hieronymus, + A. 420. Hilarius Pict., + c. A. 370. Hincmarus Rem., + A. 882 Isidorus Hispal., + A. 636.
 
 
-[1912] {#pl.187.1912}
+[1912] {#pl.187.1912.2}
 J
 L
 O

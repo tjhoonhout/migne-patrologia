@@ -1,17 +1,17 @@
 ---
-id: pl.219.3906
-sigla: pl.219.dogmatic-library-of-the-fathers
+id: pl.219.3906.la
+work: pl.219.3906
 title: "Dogmatic Library of the Fathers"
-work: "Dogmatic Library of the Fathers"
 creator: "The Editors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 219"
+authority-type: father
+edition: "PL 219"
 columns: "219"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3906.xml)"
 status: current
-anchors: "sigla.reference — {#pl.219.colN}"
+anchors: "migne-column — {#pl.219.colN}"
 ---
 
 # Dogmatic Library of the Fathers
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.219.colN}"
 **Author**: The Editors  
 **Series**: PL 219  
 **Columns**: 219  
-
 [219] {#pl.219.219}
 Bibliotheca dogmatica patrum
 XCI. BIBLIOTHECA PATRUM DOGMATICA SIVE UNIVERSA VETERUM PATRUM ECCLESIAE LATINAE DE CHRISTIANIS DOGMATIBUS OPERA VEL ETIAM OPUSCULA, ORDINE AUCTORUM ALPHABETICO DISPOSITA.

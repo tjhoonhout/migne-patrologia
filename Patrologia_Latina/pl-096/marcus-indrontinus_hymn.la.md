@@ -1,17 +1,17 @@
 ---
-id: pl.096.6743
-sigla: pl.96.hymn
+id: pl.096.6743.la
+work: pl.096.6743
 title: "Hymn"
-work: "Hymn"
 creator: "Marcus Indrontinus"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 96"
+authority-type: father
+edition: "PL 96"
 columns: "96–1346C"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6743.xml)"
 status: current
-anchors: "sigla.reference — {#pl.96.colN}"
+anchors: "migne-column — {#pl.96.colN}"
 ---
 
 # Hymn
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.96.colN}"
 **Author**: Marcus Indrontinus  
 **Series**: PL 96  
 **Columns**: 96–1346C  
-
 [96] {#pl.96.96}
 Hymnus
 MARCUS IDRONTINUS EPISCOPUS. MARCI IDRONTINI HYMNUS IN MAGNO SABBATO.῾Λκρόστηχις graeca καὶ σημερονδέ ET HODIE AUTEM.(Ex Bibliotheca Patrum.)

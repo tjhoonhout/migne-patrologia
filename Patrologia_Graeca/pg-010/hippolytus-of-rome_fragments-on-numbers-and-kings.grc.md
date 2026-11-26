@@ -1,17 +1,17 @@
 ---
-id: pg.010.3524
-sigla: pg.10.fragments-on-numbers-and-kings
+id: pg.010.3524.grc
+work: pg.010.3524
 title: "Fragments on Numbers and Kings"
-work: "Fragments on Numbers and Kings"
 creator: "Hippolytus of Rome"
 language: grc
 original-language: yes
-authority-type: patristic
-volume: "PG 10"
+authority-type: father
+edition: "PG 10"
 columns: "603–607"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Graeca (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pg/3524.xml)"
 status: current
-anchors: "sigla.reference — {#pg.10.colN}"
+anchors: "migne-column — {#pg.10.colN}"
 ---
 
 # Fragments on Numbers and Kings
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pg.10.colN}"
 **Author**: Hippolytus of Rome  
 **Series**: PG 10  
 **Columns**: 603–607  
-
 [603] {#pg.10.603}
 
 ### Genes. xlix, 27: Benjamin lupus rapax; mane comedet adhuc, et ad vesperam dat escam.

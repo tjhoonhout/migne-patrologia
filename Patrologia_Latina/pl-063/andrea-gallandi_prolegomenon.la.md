@@ -1,17 +1,17 @@
 ---
-id: pl.063.5021
-sigla: pl.63.prolegomenon
+id: pl.063.5021.la
+work: pl.063.5021
 title: "Prolegomenon"
-work: "Prolegomenon"
 creator: "Andrea Gallandi"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 63"
+authority-type: father
+edition: "PL 63"
 columns: "63"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5021.xml)"
 status: current
-anchors: "sigla.reference — {#pl.63.colN}"
+anchors: "migne-column — {#pl.63.colN}"
 ---
 
 # Prolegomenon
@@ -19,24 +19,23 @@ anchors: "sigla.reference — {#pl.63.colN}"
 **Author**: Andrea Gallandi  
 **Series**: PL 63  
 **Columns**: 63  
-
 [63] {#pl.63.63}
 Prolegomenon
 PROLEGOMENON.(Ex Galland.)
 I. Magnus Felix Ennodius Gallum prosapia 1 , et quidem illustri admodum, natumque Arelate se fuisse testatur 2 : quae est sententia virorum eruditorum, quibus Gallicam historiam litterariam acceptam referimus 3 , licet Sirmondus 4 , Sollerius 5 aliique hac de re ambigere videantur. Ejus ortus anno Christi 473 illigandus comperitur, quippe qui anno 521, aetatis 48, e vivis excesserit, ut infra manifestum fiet. Litteris primum humanioribus Mediolani a puero excultus 6 , deinceps vel ipsa studiorum liberalium nomina se fuisse detestatum profitetur 7 . Postmodum anno 489, aetatis suae 16, amitae quae ipsum aluerat solatio destitutus, nobilissimam ac praedivitem uxorem duxit 8 . At paucis post annis saeculo nuntium remittens, ecclesiasticae militiae nomen dedit: atque ab Epiphanio Ticinensi antistite diaconus ordinatus 9 , religiosi propositi consortem quoque habuit uxorem 10 . Clero addictus, Servilione magistro usus est, a quo sacris institutis fuit imbutus 11 : ut propterea minus recte censuerit Sollerius 12 , Ennodium sub Servilione liberalibus disciplinis operam dedisse. Interea in legatione Burgundica quae in annum incidit 494 comes additus episcopo suo Epiphanio Ennodius perhibetur 13 ; et quidem dum diaconi munere fungeretur: eo enim in gradu diu ipsum constitisse illud suadet, quod anno 513 egregium Apologeticum pro synodo Palmari adhuc diaconus conscripserit: qua de re Pagium consulas velim 14 . Quin etiam forte haud ultra eum gradum processerit usque ad annum 510 aut 511, quo, Epiphanii successore Maximo II vita functo, ad Ecclesiae Ticinensis episcopatum fuit evectus. Multa praeclare gessit in cathedrali sede constitutus; ejusque imprimis enituit spectata virtus et doctrina in gemina illa legatione ad Anastasium imperatorem, quam sub Hormisda papa orthodoxae fidei causa suscepit annis 515 et 517, licet utraque veteratoris principis artibus ad irritum cesserit, ut ex ecclesiasticis Baronii Annalibus constat. Ad Ecclesiam suam reversus beatus antistes, haud multo post superstes exstitit. Nam ex ejus epitaphio a Sirmondo 15 aliisque relato, ipsum ex hac vita in coelum emigrasse intelligimus XVI cal. Augusti Valerio V. C. consule, quo die in Ecclesiae tabulis ejus memoria quotannis recolitur; adeoque anno Domini 521, annum agentem 48. Hujusmodi autem chronica notatio ex eo desumitur, quod sanctus praesul annorum ferme 16 esset, ut ipsemet testatur 16 , quo tempore in Italiam ingressus est Theodericus, anno scilicet 489, qui quidem aetatis annus si cum Valerii consulatu componatur, quo currente depositus fuisse describitur; annus Ennodii postremus fuerit 48, Christi 521, ut recte arguit Sirmondus 17 .
 
 
-[0010A] {#pl.63.0010a}
+[10A] {#pl.63.10a}
 II. De sancti hujus praesulis Ticinensis litterarum monumentis plura erudite observant accurati Gallicae Historiae litterariae scriptores 18 , quos proinde consulere operae pretium fuerit. Ne vero penitus officio nostro deesse videamur, huc afferre libet de iisdem doctissimi Sirmondi judicium 19 : « Si quid limi, ait, Ennodio sua aetas aspersit, non idcirco fluentem in ejus scriptis ingenii eloquentiaeque fontem possumus non amare; aut quia in ejus poematis claudicat interdum versus, rectam ubique sententiam et acumen non amplecti. Quid illa, propter quam infimae quoque notae auctores expeti solent, temporum notitia et illustratio? Quis enim est qui in epistolis Ennodii, Symmachos, Hormisdas, Caesarios, Faustos, Boetios, Liberios, Aratores, Elpidios et reliqua ejus aetatis lumina non libenter recognoscat? aut quem in uno Theoderici Panegyrico, vel in una Vita Epiphanii Ticinensis, varia rerum illo saeculo in Italia, Gallia, Germania, Graecia gestarum commemoratio non afficiat? Dictiones quippe declamationesque praetermitto; quae mea quidem sententia sunt ejusmodi, ut cum postremae omnium apud Latinos natae videantur, cum primis mediisque conferri possint, et tanquam rosae alienis mensibus ortae cariores esse debeant. » Et alibi 20 : « Ennodius ea ingenii fama floruit et doctrinae, ut non solum in pretio essent quae sua sponte scriberet, sed amicorum quoque quos impensissime coluit, rogatu in dictandis aliorum nomine orationibus, epistolis, epitaphiis ac diversarum rerum epigrammatis, assiduam operam dare cogeretur. Quo in genere multa sane ad gloriam Ennodio illustria fuerunt; sed nihil illustrius Apologetico et Panegyrico, quorum altero Theodericum regem publice laudavit; altero Symmachi papae synodique Romanae causam tanta cum approbatione defendit, ut a synodo universa honorificentissimo elogio decretoque ornatus sit. » Hactenus V. C.
 
 
-[0011A] {#pl.63.0011a}
+[11A] {#pl.63.11a}
 III. Porro his de opusculorum Ennodii praestantia delibatis, illud potissimum animadvertere praestat, non neminem exstitisse qui sanctum Ennodium de gratia et libero arbitrio disserentem Fausto Reiensi ac Massiliensibus accensere ausus fuerit 21 . At iniquam criminationem viri docti solide propulsarunt 22 . « Certe quidem, inquit eruditus Sirmondianorum editor 23 , sententia episcopi doctissimi ac sanctissimi, et ingentibus erga Ecclesiam meritis clarissimi, qui fidem orthodoxam tum in Occidente tum in Oriente strenue propugnavit, quem illustri elegio ac decreto Romana synodus ornavit 24 , quem pontifices summi, Hormisda 25 , Nicolaus I 26 , Joannes VIII 27 , Gregorius VII 28 magnis praeconiis extulere, quem Ecclesia sanctis confessoribus ascriptum annuo cultu prosequitur; tanti, inquam, antistitis sententia (de arbitrii libertate) non potest magni apud omnes catholicos ponderis non esse: ut mirum, imo indignum prorsus ac minime ferendum sit, Ennodium ad Semipelagianos atque ad Pelagianos nostro saeculo a nonnullis ablegari. Quasi vero Pelagiana aut Semipelagiana, ac non potius his plane contraria, sint ista: 29 Nemo dubitat, nemo condemnat, quod auctore gratiae praestante, et ipse aequitatis hominibus callis aperitur. Dux enim bonorum et praecessor, gratia. Ergo debemus gratiae quod vocamur, quod occultis itineribus, nisi resistamus, sapor nobis vitalis infunditur. Quam diserte ibi gratiae, et quidem interioris, necessitas asseritur! . . . . Attamen vir maximus a quibusdam velut haereticae doctrinae defensor traducitur: cum contra ob illam ipsam causam orthodoxis omnibus debeat esse praecipuo jure commendatus; qui confutaverit pestiferum dogma, quo religionis omnis ac morum disciplinae fundamenta convelluntur. » Hactenus ille. Hic vero recensitis obiter a Baunio veterum pontificum de Ennodio testimoniis Sirmondi opera primum collectis, addere libet ex eodem Baunio et istud insigne auctoris, saeculo sexto circiter medio, Floriani scilicet ex monasterio Romano in epistola ad Nicetium Trevirensem episcopum, quod sic se habet. « Vide ergo quantis adjutoribus uteris, cum pro me coeperis obsecrare sanctae memoriae dominum Ennodium pontificem Ticinensis Ecclesiae, qui generosi sanguinis nobilitatem humilitate praevexit ad gloriam, ut in coelestis patriae senatu fieret et ibi senator; cujus incomparabilem doctrinae facundiam non solum testatur Occidens, sed et Oriens instructa miratur. Nestorii fulmen, Eutychis exstinctor gloriosam dominam meam inviolabilemque Mariam Christotocon et Theotocon, apostolica auctoritate perdocuit. Ipse ergo meus est pater ex lavacro, quem credo apud aeternum Patrem per Filium intervenire pro filio. »
 
 
-[0012B] {#pl.63.0012b}
+[12B] {#pl.63.12b}
 IV. Variae circumferuntur scriptorum Ennodianorum editiones. Earum primam exhibuere anno 1569 Orthodoxographa Basiliensia, qua tamen nihil depravatius, nihil inquinatius in lucem exiisse censent eruditi. Porro, ut eas praetermittamus quae deinceps bibliothecis Patrum, Coloniensi, Parisiensi et Lugdunensi fuerunt intextae, sub initium saeculi superioris, uno et eodem anno 1611 gemina prodiit Ennodii ἔκδοσις, altera Tornaci curante Andrea Schotto, Lutetiae altera quam Jacobus Sirmondus ad duo spectatae fidei exemplaria, Vaticanum et Nicolai Fabri, diligenter exegit, eorumque ope lacunas quae multae et maximae erant implere, ac prave detorta et trajecta suis locis reponere studuit; omniaque demum opera ex pristina perturbatione in certos ordines et quasi classes digesta, ut ex ipso intelligimus, exquisitis adnotationibus illustravit. De his autem duabus editionibus adisis viros eruditos subinde laudatos 30 . Praeclaram itaque hanc Sirmondi editionem prelo committendam consignavimus. Notis V. C. animadversiones Barthii subjecimus quas ex ejusdem Adversariorum libris excerptas ad calcem voluminis primi Sirmondianorum rejecit Baunius: atque appendicem adjecimus ex novo Thesauro Anecdotorum Marteniano 31 , Ennodii scilicet Dictionem in natali Laurentii Mediolanensis episcopi, una cum ejusdem Epistola Venantio cuidam inscripta.
 
 
-[63] {#pl.63.63}
+[63] {#pl.63.63.2}
 ERRATUM. Col. 1281, titulus capitis XVI sic legendus videtur: De superius disposita modorum descriptione.--Col. 1284, in titulo capitis XVII, pro descriptio lege descriptionis. Ennod. lib. I, epist. 2. Id. lib. VII, epist. 8. Hist. littéraire de la France, tom. III, pag. 96. Sirm. Vit. Ennod. opp. ejus praem. Soller. Act. SS. tom. IV Aug., pag. 271, num. 5. Ennod. Euchar. infra, pag. 159, c. Id. lib. IX, epist. 1. Id. Euchar., pag. 160, e, a. Id. Vit. Epiph. pag. 196, b Id. Euchar., pag. 160, d. Id. lib. V, epist. 14. Soller. l. c., pag. 272, num. 2. Ennod. Vit. Epiph., pag. 153, e. Pagi ad ann. 502, §§ 3 et 4. Sirm. Vit. Ennod. Ennod. Euchar., pag. 160, e. Sirm. ad Ennod. Euchar., l. c. Hist. littéraire de la France, tom. III, pagg. 100 seqq. Sirm. epist. ad opp. Ennod. Id. Vit. Ennod. Du Pin Bibl. tom. VI, pag. 27. Soller. l. c., pag. 275, num. 13, 14. Baun. praefat. ad tom. I Sirmond., § 12. Concil. tom. V, pag. 501 edit. Ven-Labb. 1. Hormisd. epist. ad Anast. imp. Nicol. l, epist. 8 ad Michael. Aug. Joan. VIII, epist. ad Bercar. abb. Greg. VII, in Dictatu. Ennod. lib. II, epist. 19. Hist. littéraire de la France, tom. III, pag. 101, not. 1. Marten. Thes. Anecd. tom. V, pag. 61.

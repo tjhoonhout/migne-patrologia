@@ -1,17 +1,17 @@
 ---
-id: pl.142.1996
-sigla: pl.142.life-of-halinard
+id: pl.142.1996.la
+work: pl.142.1996
 title: "Life of Halinard"
-work: "Life of Halinard"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 142"
+authority-type: father
+edition: "PL 142"
 columns: "142"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1996.xml)"
 status: current
-anchors: "sigla.reference — {#pl.142.colN}"
+anchors: "migne-column — {#pl.142.colN}"
 ---
 
 # Life of Halinard
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.142.colN}"
 **Author**: Uncertain author  
 **Series**: PL 142  
 **Columns**: 142  
-
 [142] {#pl.142.142}
 Vita Halinardi
 VITA V. HALINARDI EX DIVIONENSI ABBATE ARCHIEPISCOPI LUGDUNENSIS Auctore anonymo ejus discipulo. (Apud Mabill., Acta SS. ord. S. Bened. Saeculi VI, parte II, pag. 34.)
@@ -86,5 +85,5 @@ INCIPIT VITA.
 13. Sed et Rotgerius dominus castri, quod vocatur Wangionumrivus, ecclesiam a patre suo Widone, in honorem sancti Stephani constructam, ea intentione largitus est, ut, expulsis canonicis, monachi ibi collocarentur ad serviendum Deo die noctuque. Rainaldus etiam possesor castri, quod Castellion dicitur, ad obitum veniens ac sumens habitum monachicum, dedit potestatem Sancti Juliani cum omnibus ad eam pertinentibus terris et mancipiis, atque ecclesia ipsius sancti nomini dicata, ubi petiit monachos constitui, qui pro ejus anima ac caeterorum fidelium exorarent Deum 5 . Simili modo Albertus comes Metensis dedit villam, quam dicunt Wlfereicurtem, cum mancipiis utriusque sexus. Ipse quidem in vita sua dare disposuit, sed eo mortuo Girardus dux filius ejus adimplevit 6 . Necnon et matrona quaedam, Letgardis nomine, soror Lamberti episcopi, dedit ecclesiam, sitam in villa dicta Islo, super Mosam fluvium in comitatu Bassiniacensi.
 
 
-[142] {#pl.142.142}
+[142] {#pl.142.142.2}
 Hic Gregorii VI nomen accepit, qui anno 1046, cum Benedicto IX et Silvestro III de Romana sede pulsus fuit, iisque substitutus est Suidgerus Bambergensis episcopus sub Clementis II nomine, ut infra dicetur. Leo sedem iniit anno 1049; quo item anno Remense concilium habitum fuit. Ejus epitaphium laudat Bucelinus in Menologio, duobus his versibus expressum: Factus apostolici consors et compar honoris, Duxit apostolicam factis et nomine vitam. Plura de hoc Ottone habentur in Vita beati Guillelmi Divionensis, quae data est in priori hujus saeculi parte. Id factum est anno 1038, ut ex charta ea de data patet, quam Perardus, cum aliis donationum hic memoratarum exhibet in sua Collectione. Anno 1033, ex charta apud Perardum.

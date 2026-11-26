@@ -1,17 +1,17 @@
 ---
-id: pl.174.1917
-sigla: pl.174.sermon-on-the-life-of-arnulf
+id: pl.174.1917.la
+work: pl.174.1917
 title: "Sermon on the Life of Arnulf"
-work: "Sermon on the Life of Arnulf"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 174"
+authority-type: father
+edition: "PL 174"
 columns: "174–1476A"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1917.xml)"
 status: current
-anchors: "sigla.reference — {#pl.174.colN}"
+anchors: "migne-column — {#pl.174.colN}"
 ---
 
 # Sermon on the Life of Arnulf
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.174.colN}"
 **Author**: Uncertain author  
 **Series**: PL 174  
 **Columns**: 174–1476A  
-
 [174] {#pl.174.174}
 Sermo de vita Arnulfi
 SOLEMPNITAS ARNULFI EPISCOPI QUAE CELEBRATUR KALENDAS MAI. SERMO DE VITA EJUSDEM.

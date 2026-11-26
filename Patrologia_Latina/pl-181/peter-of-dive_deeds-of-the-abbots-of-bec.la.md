@@ -1,17 +1,17 @@
 ---
-id: pl.181.7602
-sigla: pl.181.deeds-of-the-abbots-of-bec
+id: pl.181.7602.la
+work: pl.181.7602
 title: "Deeds of the Abbots of Bec"
-work: "Deeds of the Abbots of Bec"
 creator: "Peter of Dive"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 181"
+authority-type: father
+edition: "PL 181"
 columns: "181"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7602.xml)"
 status: current
-anchors: "sigla.reference — {#pl.181.colN}"
+anchors: "migne-column — {#pl.181.colN}"
 ---
 
 # Deeds of the Abbots of Bec
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.181.colN}"
 **Author**: Peter of Dive  
 **Series**: PL 181  
 **Columns**: 181  
-
 [181] {#pl.181.181}
 Gesta abbatum Beccensium
 GESTA SEPTEM ABBATUM BECCENSIUM AUCTORE PETRO DIVENSI.(MARTÈNE Ampliss. Collect., tom. VI, col. 93, ex duobus mss. uno Beccensi, altero reginae Sueciae.)
@@ -108,5 +107,5 @@ Letardus VI abbas Becci. 23. Cui post successit vir summae relligionis, Infestus
 Rogerius de Bailleul VII abbas. 24. Cui subit extemplo conventus e grege simplo, Quidam Rogerius de Bailleul qui fuit ortus, Indolis egregiae, scrutator et ipse sophiae. Ingenio promptus, sed et eloquio bene comptus. Qui non humanis, quo quisque tumescit inanis, Tantum, sed divis imbutus erat documentis. Quorum notitia pastorum qui viduatur Est asino similis, sed lauro qui decoratur.
 
 
-[181] {#pl.181.181}
+[181] {#pl.181.181.2}
 Guillelmus II, rex Angliae, dictus Rufus.

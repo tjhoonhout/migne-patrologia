@@ -1,25 +1,24 @@
 ---
-id: pl.190.2058
-sigla: pl.190.compiled-life-of-st-thomas-of-canterbury
+id: pl.190.2058.la
+work: pl.190.2058
 title: "Compiled Life of St. Thomas of Canterbury"
-work: "Compiled Life of St. Thomas of Canterbury"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 190"
-columns: "190–0362C"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 190"
+columns: "190–362C"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2058.xml)"
 status: current
-anchors: "sigla.reference — {#pl.190.colN}"
+anchors: "migne-column — {#pl.190.colN}"
 ---
 
 # Compiled Life of St. Thomas of Canterbury
 
 **Author**: Uncertain author  
 **Series**: PL 190  
-**Columns**: 190–0362C  
-
+**Columns**: 190–362C  
 [190] {#pl.190.190}
 Vita compilata S. Thomae Cantuariensis
 VITA SANCTI THOMAE CANTUARIENSIS ARCHIEPISCOPI ET MARTYRIS, AB ANONYMO QUODAM SCRIPTORE EX ALIORUM SCRIPTIS COMPILATA. Edit. Bruxellis 1682.
@@ -29,49 +28,49 @@ VITA SANCTI THOMAE CANTUARIENSIS ARCHIEPISCOPI ET MARTYRIS, AB ANONYMO QUODAM SC
 INCIPIT VITA B. THOMAE MARTYRIS ET ARCHIEPISCOPI CANTUARIENSIS, De plurium narratione collecta, magis extensa, quam sit infra, quam scribi fecit dominus Petrus Rogerii, Gregorius papa XI.
 
 
-[0351C] {#pl.190.0351c}
+[351C] {#pl.190.351c}
 Post summi favoris dote vestitos praeclaros pugiles, qui auspicato pugilari a cunis, ubi vagiit, usque mucronem, quo occubuit, Thomae depinxerunt universa, si in opus simile pygmaeam manum extendam ad calamum, erga benevolos deprecantur praesumptionem imperiosae vires amoris in martyrem. Porro Joannes Saresberiensis, magister Herbertus de Bosaham, Willelmus Cantuariensis, Alanus abbas Teokesberiensis, quatuor veredarii de linificae linguae quadriga, per quatuor mundi climata nostri aurigarunt agonem athletae, et vernantis purpura eloquii excellentis inaurantes materiae majestatem per se commendabilem potentia plus placendi festinant historiam. At hic contractae frontis imaginari mihi videor objecta: « Quid igitur consummato opere tibi sumis operis, consumis operam, fessoque milite campo nudato, serus praeliator cassas ducis excubias? Quid sumpto bravio gigante sopito, inane se nanus praecingit ad stadium? Quid cygneo illo tubis ductilibus decantato, fragili modulari paras avena, cum nec de dicendis aliquid omissum, nec quidquam de dictis limari timeatur? »
 
 
-[0352C] {#pl.190.0352c}
+[352C] {#pl.190.352c}
 Paucis, oro, sustineat sugillator meus, si forte naevum temeritatis queat eluere professio veritatis. Historiographos superiores relegenti occurret hinc mater taedii extensa prolixitas, hinc exprimendae veritatis noverca succincta brevitas. Heribertus, utpote qui per singula dicere potuit ex scientia, qui quae vidit et audivit testatur, amore magistri extra metas actus compendii, cum nihil linquit intactum, narrationem protelat in immensum. Joannes, potestatis publicae turbine mota procella, citra perfectum stylum excussit. Reliqui duo nec satisfecere rei gestae summam sitienti nec fastidiosi lectoris evaserunt supercilium. Hinc mihi studium opus compendinare sumptuosum, brevitate consulere delicatis, nec studiosos fraudare veritate; ob id vel maxime cum dicatioribus, Heriberto scilicet et Willelmo, diffusioris silvae percurrens opaca; cum castigatioribus, Joanne videlicet et Alano, contractioris hortuli sinum ingressus, ex omnibus micantiores mihi flores congessi, excerptorisque functus officio aliena respersi codicem redolentia: de totius structura fabricae nihil mihi approprians praeter rudem schedulam, fundamenti locum vindicantem.
 
 
-[0353B] {#pl.190.0353b}
+[353B] {#pl.190.353b}
 Sed et ne in aliquo liber furti oblitteretur calumnia, auctores domesticos gerit in margine pagina peregrina, ut de communi quid singuli sibi specificent operis, e regione locatum nomen loquatur opificis. Sane quia sine fili catena in vestem non conveniunt commissurae, nec sine caementi foedere lapides levantur in murum. ansas tantum cortinis innexui, tabulisque inserui incrustaturas, quibus firmius cohaereant, quae hujus contingant tectum foederis. Ut autem in spatiosi campi latitudinem transvolandam equus admissus, si ad horam lora retrahas, pede parum feriato novum ardentius fervet ad cursum, ita et nos, ut lectori subinde a coepto respiranti demum hilarior renascatur aviditas lectionis, in tres partes opus distinximus.
 
 
-[0353C] {#pl.190.0353c}
+[353C] {#pl.190.353c}
 Prima a puero ad exsilium extenta instar synapis minutissimae fidem mentis serit in hortulo, quae primum prae parvitate resupina pompae saecularis fefellit intuitum, sed postea altiorem evadens in arborem, avibus coeli requiem ministravit et umbram.
 Secunda sub exsilio triturae texit acerbitatem, ubi spe requiei, quam sibi praeparavit in horreo, ab area resilire triticum supersedit.
 Tertia in passione supereminentiorem aggressa viam Apostoli, ut Christum lucrifaceret, propriae vitae factus prodigus, cruoris probavit profluvio, quod nec gladius, nec mors eum separare praevaluit a charitate Christi. Ibi nutantem Ecclesiae libertatem in statum evehens firmiorem, sui objectu sanguinis imminentem jam repellit ruinam; et quod nos infirmiores, etiam ad nomen lupi trepidantes, eventu duximus impossibile, ipse leoni occurrens factu facile suo monstravit exemplo: quod scilicet, « Bonus pastor animam suam dat pro ovibus suis. »
 
 
-[0353D] {#pl.190.0353d}
+[353D] {#pl.190.353d}
 Verum si in opusculi hujus laniationem edax exacuit livor mordacium, unum quod objiciam mutuo sumpsi responsum: Omnibus invideas, livide, nemo tibi.
 ( Ita prologus: quae inde sequuntur, videlicet capitula novem libri primi nihil nisi excerpta sunt e libellis Joannis, Alani, Herberti et Willelmi Cant. Post ea sequitur cap. X, ubi inveniuntur multa quae mihi videntur hiatum supplere qui in Herberto de Bosham est, ad cap. 7 lib. III Vitae S. Thomae, infra. )
 Vel ideo, ne aliorsum, ut plerumque contingebat, eum traheret occupatio. Quod cum contingebat, tunc quidem per unum fratrem, ad quem pertinebat de egenis, hoc ipsum adimplebatur. Vel ideo certe sub nocte, quod nequaquam foret sub luce tam devota vacatio. Et vere tunc devota vacatio, et devotissima. In eo noctis vacans devotio. Cerneres quippe pontificem in profundae noctis silentio, quasi lucem in tenebris, singulorum pedibus advolutum, a singulis orationem petere, et plorare per singulos. Et velut aquarum exitus lacrymae deducebantur per oculos, adeo ut lacrymis plus quam aqua singulorum pedes lavari viderentur. Secundum vero fiebat convivium, non jam in furto noctis factum, sed diluculo. Ecce enim egredientibus e coelesti convivio illis tredecim, quibus pontifex praecinctus ministraverat, ingrediuntur alii duodecim, quibus discumbentibus frater ille, qui ad usus pauperum portabat loculos, vice pontificis, humiliter et devote singulorum pedes lavans, ministrabat, sine argenteis quidem, sed in cibis abunde. Tertium vero in processu lucis circa horam diei tertiam fiebat convivium, centum ex iis qui dicuntur praebendarii, pauperibus introductis. Quibus duo fratres, ad quos de egenis pertinebat, ministrabant. Et quidem triplex mensa pontificis per singulos dies has quotidie tres mensas ponentis, quasi quotidie tres missas celebrantis: primam in nocte, secundam in aurora, tertiam sub luce plena. Revera in hoc mystice, unctione magistra, edoctus, ut ita videlicet tribus mensis his, tanquam tribus missis, Deo gratis hostiis, nova Salvatoris nativitas suam in ipso novitatem, tanquam nativitatem roboraret, ut, quem sub peccati jugo vetusta servitus tenuerat, nova Christi nativitas liberaret, et ita novus homo novum hominem Christum indueret.
 
 
-[0354C] {#pl.190.0354c}
+[354C] {#pl.190.354c}
 Igitur post synaxim decantatam, evangelico illo convivio, in quo, ut diximus, ipsemet ministraverat, soluto, brevis somni ob sensus reparandos sopore praegustato, caeteris adhuc dormientibus. solus ipse ad sacros codices manicabat. Et ad aperienda secum sacrae Scripturae mysteria uno duntaxat suorum, aliquantisper, ut sibi visum est, in his exercitato, accito, tanquam apertis coeli cataractis, summo mane in alimoniam spiritus manna coelestis refectionis colligebat. Hic erat discipulus, qui testimonium perhibet de his, et vidit et scripsit haec, scilicet magister Heribertus de Boseham. Per Scripturarum quippe tot profunda et opaca, sicut ipse confitebatur, si absque duce incederet, semper metuebat errorem. Unde et in planis intelligentiae suae testem, et in obscuris semper me suae inquisitionis ducem expetebat. Verum finita collatione mox excludebatur, qui accitus fuerat, et solus pontifex in conclavi suo remanebat inclusus, tanquam in sponsi cellam vinariam introductus, ad quem nulli nulla ex causa, etiam usque ad diei tertiam, ullus erat accessus. Ecce Thomas, qui etsi manum jam ad fortia miserit, et sicut praelatione, ita et quadam operum altitudine virtutum conscenderit speculam, tamen in Scripturarum via, tam humiliter, tam simpliciter gradiebatur, ut in hac, nec eruditorem praecurreret, nec praesumeret de se. Unde hic, qui inter vepres et spinosa saeculi a longo tempore jam inveteratam ruditatem contraxerat, adeo est in brevi eruditus, adeo coelesti illo manna, quod in mane per singulos dies colligebat, refectus, ut et aliis jam eructaret quod gustavit, et super omnem aquam nunc in clero, nunc in populo semen verbi Dei seminaret. Tanto etiam Scripturarum amore ferebatur, ut saepissime inter viandum deflexo in partem equo, accito supra memorato discipulo, in via sacrae eruditioni intenderet, hoc saepius iterans: « O, inquit, si mihi daretur, ut saeculi curis et causis semotis, in otio et quiete hujuscemodi possem intendere! Quam fructuosam, favente Domino, his impenderem operam! Et quam studiose perditi temporis repararem jacturam! » Schedulas in manicis suis laxis complicare consueverat aedificationis aliquid non spernendum continentes, ut ita legendo semper promptius penes se haberet quod diceret. Illud etiam non tacendum, sed quasi extollendum praeconio, quod semper secum habuerit multos et magnos viros, omni morum et vitae honestate praeditos, et scientiae eruditione praeclaros, in Scripturarum planis promptissimos, in mysteriis exercitatos, in sacra vero collatione fructuosos, adeo ut inter istos quotidie quivis sapiens sapientior fieret. Quod multum pontificis proposito et desiderio favebat. Cum enim vacaret, non modicum ex his sapientia et scientia proficiebat in dies. Quorum eruditorum catalogum, favente Domino, circa ultimam totius historiae hujus calcem seriatim, et singulorum ex ordine ponendo nomina, ordinabimus.
 
 
-[0355C] {#pl.190.0355c}
+[355C] {#pl.190.355c}
 CAP. XI. Qualis fuerit in officio altaris. Hora igitur diei jam tertia egrediebatur pontifex de conclavi suo, sacerdotali ministerio sacra coelestia consecraturus. Illos vero nunc pertranseo dies, quibus ipse solum intererat. Non enim conficiebat hoc diebus singulis: quod, ut ipsemet confitebatur, non negligentia, sed reverentia faciebat. Et quia inter bonos sacerdotes et sanctos in hoc observantia variat. Quidam enim singulis, alii vero certis diebus conficiunt. In conficientibus quidem videre mihi videor grande conversationis sanctae argumentum, in aliis vero reverentiae et humilitatis indicium. Scripta vero canonica, sicut nec jubent, nec inhibent, nec dissuadent aut suadent ut sacerdos quotidie offerat, sed hoc testantur quod una die semel offerre sufficiat, quemadmodum et semel oblatus est Christus. Illum vero valde felicem praedicant, qui in die una digne celebret. Illos autem impraesentiarum, nec memoratu dignos, non Christi, sed mammonae sacerdotes praetereo, qui propter oblationum quaestum, unam Christi et semel oblatam hostiam quotidie non semel, sed libentius iterum non tam consecrant, quam dilaniant, Filium Dei quaestui habentes et ostentui. Contemptis igitur his, ad magnum sacerdotem nostrum revertamur, inter illos reverendos Altissimi sacerdotes numerandum, qui quotidie verentur et reverentur offerre. Igitur mox ut beatus Thomas parabat se ut offerret, et mystica illa et sacerdotalia indumenta offerebant ministri, mox in primo visu, necdum etiam his ornatus, totum se concussit et effudit. Effudit, inquam, cor et excussit adeo, ut quidam lacrymarum fons emanaret a capite. Cum vero sacerdotalibus jam ornatus, altari, pro suis et populi delictis prius oraturus, et post oblaturus, astaret, adeo humiliatum erat cor ejus et contritum, ut inter sacra deprecatoria cum lacrymis singultus magis ponerentur, quam verba. Qui etiam ob vanas et vagas cordis cogitationes reprimendas inter celebrandum, dum ministri in ea missa, quae catechumenorum dicitur, spiritualibus intenderent canticis, semper aliquem ethicum in manu tenere consueverat. Et frequentius ea hora habebat in manibus quemdam orationum libellum, quem unus praedecessorum suorum, vas catholicum, haereticorum baculus, malleus tyrannorum, Scripturarum armarium, Evangelii tuba et columna justitiae, beatus Anselmus stylo sicut salubriter pungitivo, vel pungitive salubri et eleganti ex intimis sanctae devotionis suae medullis exceperat. Hunc, inquam, habebat ibidem ab oratione ad lectionem se excipiens. Deinde vero totum hoc speciale orationis genus, quod missa dicitur, festinanter semper consummare consueverat: In missae introitu dicta una collecta saepius, interim tribus, pluribus vero, aut vix, aut nunquam. Et primaria quidem institutio fuit, ut una tantum diceretur, ut sicut est epistola una, evangelium unum, et collecta esset una. Postea vero processu temporis plures sunt additae, quae tamen secundum formam canonum, numerum septenarium non excedunt. Hanc autem in hoc speciali orationis genere brevitatem, et in sacramentali carnium Agni immaculati esu festinantiam, propter illum verebatur Domini transitum, edoctus a Domino sacerdos hujusmodi observabat, juxta quod in lege scriptum est: « Et comedetis festinanter: » est enim phase, id est transitus Domini. Comedebat itaque festinanter propter immissiones per angelos malos, perniciosum scilicet vanarum cogitationum superventum, in sacramentali Dominici corporis perceptione, non tardus, non morosus, non nova praeterquam in canone constituta sunt adjungens, verum ea praesertim hora profundissimas tanquam ex intimis pietatis visceribus lacrymas profundebat et singultus, tanquam attacta Christi vulnera tota intima cordis excutiens viscera, et effundens. Huic tantae devotioni testimonium perhibere poterunt, quotquot saepius publice offerenti astabant. Manus etiam suas excutiebat hic vir ab omni munere, et a domo sua sordes avaritiae prorsus eliminabat.
 
 
-[0356D] {#pl.190.0356d}
+[356D] {#pl.190.356d}
 ( Secundus hiatus, quem in libello Herberti ad cap. 9 libri III Vitae S. Thomae, infra, invenies, videtur mihi ex sequentibus suppleri posse. )
 Et mox cum nobili illo eruditorum suorum catalogo discubiturus procedebat in publicum. Et discumbens in medium a dextris eruditos suos, monachos vero et religiosos statuit a sinistris: milites vero, caeterique potentes separatim semper et per se discumbebant seorsim; ne videlicet ipsos non intelligentes molestaret lectio, quae quotidie in mensa pontificis ab initio usque ad finem discubitus personabat.
 
 
-[0357A] {#pl.190.0357a}
+[357A] {#pl.190.357a}
 ( Festinemus jam ad librum secundum qui incipit his verbis: )
 CAP. I. Quid sit gestum in curia, cognita archiepiscopi fuga. Expeditis in superioribus his, ex quibus dissensionis inter regem et archipraesulem orta est materia, quantisque et quibus injuriis appetitus, contumeliis lacessitus, et furoribus concussus, compulsus sit beatus Thomas fugae praesidium quaerere ad exsilii ejus historiam, et in exsilio gestorum ordinem expediendum procedamus . . . . , etc. . . .
 
 
-[0357B] {#pl.190.0357b}
+[357B] {#pl.190.357b}
 Explicit liber secundus.
 
 ### INCIPIT LIBER TERTIUS.
@@ -81,67 +80,67 @@ Post fidei et spei viriliter jam transcursa stadia, in quibus beatus Thomas et s
 ### GESTA POST MARTYRIUM. Librum tertium excipit tractatus qui titulum praefert Gesta post martyrium, cujus magna pars ex Herberti de Boseham Libro Melorum excerpta est. Quae hic damus, nescio unde veniant.
 
 
-[0357D] {#pl.190.0357d}
+[357D] {#pl.190.357d}
 GESTA POST MARTYRIUM. [ Librum tertium excipit tractatus qui titulum praefert Gesta post martyrium, cujus magna pars ex Herberti de Boseham Libro Melorum excerpta est. Quae hic damus, nescio unde veniant.
 CAP. I. Quomodo rex facinus doluerit, et conatus fuerit se expurgare. Cum audisset rex Anglorum gladiis suorum occubuisse beatum Thomam, post paucos dies misit clericos suos ferentes litteras, qui Cantuariam venientes congregatis fratribus dixerunt: « Infortunium, fratres, quod penes vos accidit, eatenus dominum regem contristavit, ut ab introitu ecclesiae per triduum abstinuerit, cibumque a die qua audivit, usque in tertiam, praeter lac amygdalalarum, non sumpserit, consolationem non admiserit, nec in publicum prodierit, sciens in suam redundare infamiam quod suorum actum saevitia, nec facile posse persuaderi quin videatur animam ejus quaesisse, quem toties doluerit suis obviasse decretis, quem solum senserit in regno suo sibi impedimento fuisse, quo minus res ecclesiasticas ordinaret. Res quidem detestanda expleta est, et facinus inauditum, tantoque minus ejusmodi conscius fuisse credendus est, quanto magis eum in innocentia servasse usque in hodiernum diem dubium non est. Unum est, quod mordet ejus conscientiam. Cum enim omnes qui coronationi filii sui interfuerunt, excommunicatos accepisset, dolorem suum dissimulare non poterat, quia jam fomitem omnem irarum et inimicitiarum sub inita pace sopitum putabat, vocatisque necessariis suis de resuscitata injuria querimoniam deposuit, qui ejus compassi sunt dolori, eoque vehementius moti sunt, quod eum persequebatur ille quem promoverat. Unde eo nesciente vindicaturi ejus injurias, ac per hoc placere ei putantes, a curia latenter recesserunt quatuor illi qui flagitium perpetraverunt. Quod cum audisset, sciens eos ferocissimos, omniumque nequissimos, qui infra terminos regni sui continentur, veritus ne quid ageretur quod in regiam redundaret infamiam, evestigio misit expeditissimos, qui portus praeoccupantes filiorum Belial insaniam prohiberent. At illi velut aspirantium obsequio ventorum in miseriam suam transierant, praeter conscientiam ejus explentes, quod in perpetuum oblivioni non tradetur. Die enim qua facinus expletum est, apud se praesentes eos esse putabat. Hoc, fratres, missi sumus vobis intimare, ne de tanti principis serenitate sinistrum quid suspicemini, sed si quid culpae contraxit in eo quod aliquid dixisse videtur quod ad facinus aggrediendum grassatores invitaverit, vestris orationibus convenit expiari. Et nunc corpus jubet honeste tradi sepulturae, ut apponatur ad patres suos. Non enim mortuum persequitur, licet viventem infestum habuerit, sed quidquid in se deliquit, animae remittit. Non retrovexationes attendit, non irrogatarum sibi ut regi reminiscitur injuriarum. »
 
 
-[0358D] {#pl.190.0358d}
+[358D] {#pl.190.358d}
 Posset quibusdam per haec regis innocentia purgata videri, nisi regiam serenitatem regiorum obloquia satellitum suspectam reddidissent. Siquidem cum Willelmus de Mandevilla de transmarinis partibus Cantuariam venisset, inquit: « Si primatem invenissem, super his quae spectant ad regiam dignitatem, distincte convenissem; et siquidem secundum beneplacitum postulatis acquievisset, pax fieret; sin autem pertinaci contumacia refragari praesumpsisset, procul dubio compellendus erat ut cederet. » Sed et alii similiter minabantur, quod si ausu temerario proditorem regis occuluissent monachi, omnes latebrae eorum ad unum stipitem inflammatae corruissent, ut vel victi capite plectendum exhiberent quem regiae reum majestatis in propriam perniciem protexissent. Nonnulli vero prohibebant eos lugere seditiosum illum, qui totum regnum conturbaverat, ne cum eo pariter traherentur ad luctum. Et haec et his similia regiam conscientiam reddebant suspectam.
 
 
-[0359A] {#pl.190.0359a}
+[359A] {#pl.190.359a}
 De poenitentia regis. Divulgato igitur tam lethali facto undique, mox ut ad regem Angliae pervenit, afflictus est, ut supra diximus, afflictione magna. Et in nominatissimo illo Normandiae oppido, quod Argentolium dicitur, per quadraginta dies sedit moerens. Quo toto illo poenitentiali dierum numero acerbiorem multo plus quam mortuorum luctum fecit, lugentium cibos comedit, equum non ascendit, nulla jurgantium causa, nulla agendorum consultatio, nulla pulsantium querela ingrediebatur ad eum, nulla tot terrarum regendarum sibi cura proponebatur, quasi omnia tunc postponenti prae dolore. Sedebat quippe solitarius, super hoc quod acciderat ingemiscens semper et dolens, et saepe et saepius iterans: « Heu, heu accidisse, mihi! » Et quidem poenitentis regis haec erat salutis providentia. Mox enim in primo sacrilegii auditu viros magnos et industrios ad Romanum pontificem Alexandrum destinavit, ab ipso tanquam summo Ecclesiae patrono et patre omnium consilium quaerens quid agendum, et sicut credibile est, humiliter in quo excesserit confitens. Verum quia confessio, sicut nec per scripta, nec per personas interpositas fieri solet aut debet, et viva vox confitentis, quo plus auget devotionem, eo plus habet virtutis, vir apostolicus a latere suo duos cardinales misit, piae memoriae magistrum Theodwinum Portuensem episcopum, et Albertum sanctae Romanae Ecclesiae cancellarium, viros certe omni religionis sanctitate et scientia praeditos, qui et ipsos regni ob supradictas causas anathematizatos vel suspensos canonice absolverent, et regis postulantis saluti providerent. Itaque ad regis et totius Ecclesiae consolationem hi missi sunt. In quorum adventu absolutionem, quam non meruerant, de clementia domini papae, et eorum qui missi fuerant, obtinuerunt.
 
 
-[0359D] {#pl.190.0359d}
+[359D] {#pl.190.359d}
 CAP. VIII. De morte Henrici regis junioris, archiepiscopo praeostensa per visum. De morte vero pueri Henrici regis junioris, archipraesuli praeostensa spiritualiter, hic tacere non possumus. Cum esset archiepiscopus adhuc in Gallia Senonis civitate peregrinationis suae una noctium post decantatum nocturnum, ut pausaret, in lectum suum se recepit. Verum, sicut ipse confessus est, curis et cogitationibus se tunc, ut solent, ingerentibus, somno indulgere non potuit. Inter alia vero de domino rege Anglorum, de ejus magnitudine, de ejus prosperitate in filiis, in divitiis et latis potentatibus cogitatio subiit. Super his diutius cogitans, et praesertim de filiis, et inter filios potissimum de primogenito ipsius Henrico, quem prae caeteris diligebat, et de quodam alio. In crastino tamen, sicut referebat, se pro certo scire nesciebat, de quo aliorum cogitasset tunc, an de Ricardo tunc comite Pictavorum, an de Galfrido Britanniae comite. Cum igitur de rege patre et de filiis cogitaret sic, desiderabat scire quid futurum esset de his, et quales circa hos dispositiones Altissimi. Et cum aliquandiu cogitaret sic desiderans, inter cogitandum haec coepit quasi dormitare. Et ecce facta est ad eum vox, per ipsam vocem versu quodam hexametro sibi expresso. Versus autem hic erat:
 
 
-[0360A] {#pl.190.0360a}
+[360A] {#pl.190.360a}
 Mors tulit una duos, tulit altera, sed male patrem. Nec arbitretur quis versum hunc quasi a dormitante aliquo casu compositum, quam etiam vigilanter vigilans non componeret, utpote qui versificandi, nec etiam sub scholari disciplina artem tetigerat vel in modico. Versum vero auditum sic suis in crastino retulit, et gemebundus adjecit: « Proh! dolor, Henricus noster, antequam pater vel fratres sui, morietur! » Et vere in morte Henrici, proh! dolor, et unde dolor, archipraesul vaticinii sui fine nimis verus propheta probatus est. Pariter et in Galfridi morte archipraesulis vaticinium adimpletum est; post Henrici mortem quinto, sextove anno ante patrem mortuo sic hoc et illo. Et quod accedit miraculo vaticinium plus commendans: « Mors tulit una duos. » Vere una mors, quia eadem mortis species, ambobus fratribus his morbo dyssenterico interemptis. Bene quidem et sancte de medio sublatis, ut qui interfuerunt, testati sunt. De patris vero morte, de qua etiam praedictus versus vaticinari visus est, supersedemus dicere, quoniam fere toti mundo nimis nota est, et eam legentibus, et maxime eam scientibus plangenda est, quod tantus talisque princeps tali modo, et tam subito de mundo migravit. Pro quo ab omnibus pie credentibus orandum est, ut sicut pacificus et pacis amator erat, ab eo qui pacis auctor est et amator, pacem et requiem consequatur sempiternam.
 
 ### CATALOGUS ERUDITORUM B. THOMAE. ( Iste tractatus ex opere Herberti verbatim desumptus est. )
 
 
-[0360C] {#pl.190.0360c}
+[360C] {#pl.190.360c}
 CATALOGUS ERUDITORUM B. THOMAE. ( Iste tractatus ex opere Herberti verbatim desumptus est. )
 
 ### CAUSA EXSILII ET MARTYRII B. THOMAE MARTYRIS.
 
 
-[0360D] {#pl.190.0360d}
+[360D] {#pl.190.360d}
 CAUSA EXSILII ET MARTYRII B. THOMAE MARTYRIS.
 Huic etiam libello nostro inserere studuimus funestum illud et famosum decreti chirographum, consuetudines videlicet illas regias, apud Clarendunam promulgatas. Quas ideo hic interserimus, ut legant saecula futura post, et hinc cognoscant quam justa, quam perspicua fuerit gloriosi neomartyris Thomae, primo exsilii, et postea martyrii causa.
 CAPITULUM I. De advocatione, etc. [vide apud eumdem Herbertum.]
 Aliae constitutiones. Hae sunt constitutiones quas constituit rex Henricus in Normannia, proscripto beato Thoma, et mandavit justitiis suis, Ricardo de Luci, et duobus archidiaconis, Galfrido Ridel archidiacono Cantuariorum, et Ricardo archidiacono Pictaviensi, et omnibus principibus et populis Angliae juranda et servanda contra papam Alexandrum et Thomam archiepiscopum. Harum latores fuerunt Winierus presbyter et capellanus, et Walterus de Grimesbi vicecomes.
 
 
-[0361A] {#pl.190.0361a}
+[361A] {#pl.190.361a}
 CAP. I. Si quis inventus fuerit litteras ferens domini papae vel mandatum, aut archiepiscopi Cantuariensis, continens interdictum Christianitatis in Angliam, capiatur, et de eo sine dilatione justitia fiat sicut de traditore regis et regni. [ Codices Bodleiani habent capiatur et retineatur donec rex vel justitiarius voluntatem suam de eo praeceperit.]
 
 
-[0361B] {#pl.190.0361b}
+[361B] {#pl.190.361b}
 CAP. II. Nullus clericus vel canonicus vel monachus, vel conversus vel alicujus religionis homo permittatur transfretare vel redire in Angliam, nisi de transfretatione sua habeat litteras justitiae, vel de reditu suo litteras domini regis. Si quis aliter inventus fuerit agens, capiatur et retineatur.
 CAP. III. Nullus ferat mandatum aliquod domino papae vel Cantuariensi: et si inventus fuerit qui tulerit, capiatur et retineatur, nec ullus appellet ad dominum papam neque ad Cantuariensem. Nec aliquod placitum teneatur ex eorum mandato, nec aliquod mandatum eorum in Angliam ab ullo homine recipiatur. Et si quis tenuerit, vel receperit vel tractaverit, capiatur et retineatur.
 
 
-[0361C] {#pl.190.0361c}
+[361C] {#pl.190.361c}
 CAP. IV. Generaliter quoque interdictum est, quod nullus ferat aliquod mandatum clerici vel laici domino papae vel archiepiscopo. Si talis inventus fuerit, capiatur et incarceretur.
 CAP. V. Si episcopi, vel clerici, vel abbates, vel laici sententiam interdicti tenuerint, sine dilatione de terra ejiciantur, et tota eorum cognatio, ita quod de catallis suis nihil secum ferant, sed omnia in manu regis saisiantur.
 CAP. VI. Et catalla omnium domino papae vel archiepiscopo faventium, et omnes possessiones eorum, et omnium eis pertinentium, cujuscunque gradus, vel ordinis, vel sexus, vel conditionis sint, capiantur, et in dominico domini regis confiscentur.
 
 
-[0362A] {#pl.190.0362a}
+[362A] {#pl.190.362a}
 CAP. VII. Omnes clerici, qui reditus habent in Anglia, sint submoniti per omnes comitatus, ut infra tres menses veniant in Angliam ad reditus suos sicut eos diligunt, et deinceps in Angliam redire: et si non venerint ad praescriptum terminum, reditus eorum in manu regis saisiantur.
 CAP. VIII. Et denarii beati Petri non reddantur ulterius apostolico, sed diligenter colligantur, et serventur in thesauro regis, et expendantur ad ejus praeceptum.
 
 
-[0362B] {#pl.190.0362b}
+[362B] {#pl.190.362b}
 CAP. IX. Londoniensis et Norvicensis episcopi sint in misericordia regis, et submoneantur per vicecomites et bedellos, ut sint coram regis justitias ad rectum faciendum regi et justitiis ejus de eo quod contra statuta de Clarendune interdixerunt ex mandato papae terram comitis Hugonis, et excommunicationem, quam dominus papa in ipsum fecerat, per suas parochias divulgaverunt sine licentia justitiarum regis.
 Proximum locum habent epistolae quatuor quarum initia sunt: Sciatis hunc esse, etc., Gaudendum, etc., Redolet, etc. . . Quia vice be. etc. . . Inde veniunt prologus Alani qui incipit Honor, etc., et prologus Joannis qui incipit Sacrosanctam, etc. Quibus omnibus adjecta est nota sequens.
 
 
-[0362C] {#pl.190.0362c}
+[362C] {#pl.190.362c}
 Horum actorum ac epistolarum collector his prologis subjungit sancti Thomae vitam scriptam a Joanne Saresberiensi, et ex aliis supra laudatis ejusdem vitae descriptoribus quaedam circa gloriosi martyris certamen collectanea, quae juvent ad intollectum epistolarum. Ipsorum corpus exstat in superioribus, ideoque non sunt hic repetenda.
 Collector concludit.

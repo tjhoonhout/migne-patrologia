@@ -1,17 +1,17 @@
 ---
-id: pl.096.503
-sigla: pl.96.historical-notice-on-isidore-of-beja
+id: pl.096.503.la
+work: pl.096.503
 title: "Historical notice on Isidore of Beja"
-work: "Historical notice on Isidore of Beja"
 creator: "Nicolaus Anthony"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 96"
+authority-type: father
+edition: "PL 96"
 columns: "96"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/503.xml)"
 status: current
-anchors: "sigla.reference — {#pl.96.colN}"
+anchors: "migne-column — {#pl.96.colN}"
 ---
 
 # Historical notice on Isidore of Beja
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.96.colN}"
 **Author**: Nicolaus Anthony  
 **Series**: PL 96  
 **Columns**: 96  
-
 [96] {#pl.96.96}
 Notitia historica
 NOTITIA HISTORICA IN ISIDORUM PACENSEM.(Ex Antonio, Biblioth. Vetus Hispana.)
@@ -83,5 +82,5 @@ Multiplicatione ista nunc afflicta, duplicique Isidoro, Hispalensi altero, Pacen
 Aliud ab hoc opus, Verba dierum saeculi nuncupatum, significari ab eodem de Arabum adhuc mutuis caedibus agente his verbis videtur: « Reliqua vero gesta eorum, qualiter pugnando; et nonne haec scripta sunt in libro Verborum dierum saeculi, quem Chronicis praeteritis ad singula addere procuravimus? » Dicas paraleipomena, seu praetermissa quaedam in superiorum aetatum Chronicis hoc libro contineri. At habuerene ex duobus his aliquem, aut Morales qui toties Pacensi ea tribuit quae in ejus edita Epitome non leguntur; aut Joannes Mariana, qui ex Isidoro eodem Pacensi constare ait (Lib. VI, c. 1) reges nostros a Reccaredo descendere, ac (Lib. VI, c. 21) postremum regum Gothorum Rodericum exstructum a Witiza parente ejus prope Cordubam urbem palatium amplificasse? quae duo etiam in Epitome frustra quaesieris. Nil aliud respondebo, quam, ut rem acu tangere possis, exempla illa, quibus uterque auctor olim fuit usus, consuli oportere. Haec autem de Isidoro Pacensi habuimus dicere.
 
 
-[96] {#pl.96.96}
+[96] {#pl.96.96.2}
 Morales, lib. XII, cap. 40. Morales, lib. XII-XV, passim. In Chron. Hispan. ad an. 612-747. Lib. II, cap. 17, 19, 20, 22; lib. III, cap. 12-15 et aliis, et in Hist. Arab. cap. 11 et aliis. Lib. II Hist. Benearniae, c. 1. Meminit Sandovalius in epigraphe editionis. In Annal. Hisp post Maurorum irruptionem, et in Biblioth. Pellizeriana, fol. 146. Isidori Pacensis Chronicon utcunque melius habitum vulgavit Matriti Franciscus Berganza Benedictinus 1729, et post eum cl. Florezius cum nonnullis vetustis codicibus collatum, t. VIII, a pag. 274. Chron. Hisp. cap. 4, num. 11. Part. II, cap. 50, pag. 242. Tract. 6 Adversariorum, qui est de philosophorum et Hispaniae doctorum perspicacitate. A Pellizerio in Observation. ad Chron. Dulcidii Salmant., fol. 15. Barcinone, 1663. Sistimus Roderici verba quibus secundus de Rebus Hispaniae liber clauditur, qualia in regiae bibliothecae Matritensis codice circa annum 800 exarato leguntur, nimirum: « Et cum beatus Isidorus descripsisset Gothorum originem usque ad quintum annum regis Suynthile. Sanctus Ildefonsus descripsit tempora Gothorum. Alanorum. Vandalorum. et Sueuorum a quinto anno! Suynthile usque ad octauum decimum Recensuyndi. Et Ysidorus iunior. qui a principio mundi incepit Cronica! usque ad octauum decimum Recensuyndi annum! fideliter prosecutus etiam usque ad destructionem Hispanie per Arabes! ipse scripsit: » Quo loco verba saltem illa usque ad octavum decimum Recensuyndi annum otiose repetuntur, neque Juniori seu Pacensi Isidoro quadrant; uti nec praecedentia qui a principio mundi incepit Cronica. Ad annum 384, n. 8; 423, n. 5; 430. Uter autem fuerit inter cognomines? Nam binos per haec tempora Saetabitanos episcopos Isidoros Toletanis synodis interfuisse reperi: priorem nimirum qui duodecimae anno Christi 681 celebratae decimo quinto loco subscribit: cui successit Asturius, exstatque ejus subscriptio trigesima quarta ordine in synodo tertia decima anno Christi 683 celebrata: in sequenti autem seu quarta decima Saetabitana sedes vacat; et posteriorem, qui duabus quae consecutae sunt synodis decimae quintae et sextae decimae annis 688 et 693 habitis interfuit, et priori quidem quinquagesimus quintus, posteriori autem quadragesimus secundus subscripsit. Neutrius autem horum inter scriptores meminere Julianus, Felix, Honorius, etc. Alibi protulimus e cl. Florezio Joannis Marianae de tribus Isidoris testimonium: nimirum de Cordubensi sive Seniore, qui ad annum 420 sub Honorio vixisse, et nonnulla scripsisse creditur, quae tamen non exstant; de Juniore sive Hispalensi, ac de Pacensi (qui itidem nonnullis Junior respectu priorum audit) Chronici quo de agimus auctore. Exstat apud Florezium t. VIII, p. 267. Aera 780, pag. 21 editionis Sandovalis. Istrayca bella, pro tragica. In vetusto Etymologiarum Isidori Toletano codice, quem olim cum recentiore alio, et cum Grialii edito contulimus, exstant in membrana vacua Musarum nomina et officia, in quibus, legitur: Tertia Melpomene traicos fert flendo boatus, pro tragicos. In Florezii edito t. VIII, pag. 308, nunc. 65, tam tragica bella. Aera 781, pag. 22.

@@ -1,17 +1,17 @@
 ---
-id: pl.056.606
-sigla: pl.56.to-the-reader
+id: pl.056.606.la
+work: pl.056.606
 title: "To the reader"
-work: "To the reader"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 56"
+authority-type: father
+edition: "PL 56"
 columns: "56"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/606.xml)"
 status: current
-anchors: "sigla.reference — {#pl.56.colN}"
+anchors: "migne-column — {#pl.56.colN}"
 ---
 
 # To the reader
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.56.colN}"
 **Author**: Uncertain author  
 **Series**: PL 56  
 **Columns**: 56  
-
 [56] {#pl.56.56}
 Ad lectorem
 LECTORI.

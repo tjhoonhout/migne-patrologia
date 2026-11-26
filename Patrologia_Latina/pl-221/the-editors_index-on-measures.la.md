@@ -1,25 +1,24 @@
 ---
-id: pl.221.4031
-sigla: pl.221.index-on-measures
+id: pl.221.4031.la
+work: pl.221.4031
 title: "Index on measures"
-work: "Index on measures"
 creator: "The Editors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 221"
-columns: "221–0584"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 221"
+columns: "221–584"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4031.xml)"
 status: current
-anchors: "sigla.reference — {#pl.221.colN}"
+anchors: "migne-column — {#pl.221.colN}"
 ---
 
 # Index on measures
 
 **Author**: The Editors  
 **Series**: PL 221  
-**Columns**: 221–0584  
-
+**Columns**: 221–584  
 [221] {#pl.221.221}
 Index de mensuris
 CCXXV. INDEX DE MENSURIS, PONDERIBUS ET MONETIS, QUORUM MENTIO FIT IN PATROLOGIAE CURSU, ORDINE LOGICO DIGESTUS.
@@ -34,7 +33,7 @@ II.-- De mensuris longitudinis.
 2. Cubitus. --Quid cubitus geometricus, S. Augustinus, XLI, 474 ; XXXIV, 349 , 549 ; Walafridus, CXIII, 108 .--Recensetur cubitus inter antiquas mensuras, Boetius, LXIII. 1335 .--Cubitus quaenam longitudo, Boetius, XIII, 1336; Ven. Beda, XCI, 401 ; Carolus Magnus, XCVII, 384 ; Rabanus Maurus, CIX, 177 ; Sylvester II, CXXXIX, 97 , 98 ; Rupertus, CLXVII, 704; Hugo de S. Victore, CLXXV, 46.--De quadrato cubitu, Gerhohus, CXCIV, 1447 .
 
 
-[0578] {#pl.221.0578}
+[578] {#pl.221.578}
 3. Decempeda. --Decempedae antiquitas, Boetius, LXIII, 1335 ; Sylvester II, CXXXIX, 96 .--Decempedae longitudo, Boetius, LXIII, 1336 ; Sylvest. II, CXXXIX, 97 .
 4. Digitus. --Digitus una ex duodecim mensuris longitudinis, Boetius, LXIII, 1335 ; Sylvester II, CXXXIX, 98 .--Digiti longitudo praefixa, S. Isidorus, LXXXIII, 555 ; Sylvester II, CXXXIX, 90 , 98 .
 5. Funiculus. --Funiculus mensura Aegyptiaca, S. Hieronymus, XXV, 986 .--Quis terram funiculo metitur; Rupertus, CLXVII, 1133.
@@ -42,7 +41,7 @@ II.-- De mensuris longitudinis.
 7. Leuca. --Leucae longitudo, Lactantius, VII, 825 ; Boetius, LXIII, 1358 ; S Isidorus, LXXXII, 557 ; Sylvester II, CXXXIX, 98 --Leuca mensura itineris, Constantinus Magnus, VIII, 783 ; S. Hieronymus, XXV, 986 ; S. Isidorus, LXXXII, 557 ; Sylvester II, CXXXIX, 98 .--Leucae etymologia, Sylvester II, CXXXIX, 91 .
 
 
-[0579] {#pl.221.0579}
+[579] {#pl.221.579}
 8. Milliarium. --Milliaria pro mensura itineris sumuntur, Lactantius, VII, 826 ; Constantinus Magnus, VIII, 784 et seqq.; S. Augustinus, XXXVIII, 609 et 1027 ; XXXIX, 1547 et 1665 ; Boetius, LXIII, 1335 ; S. Isidorus, LXXXII, 555 ; Rabanus Maurus, CXI, 412 ; Sylvester II, CXXXIX, 98 .--Exprimitur milliarii longitudo, Boetius, LXIII, 1335 ; S. Benedictus, LXVI, 389; S. Isidorus, LXXXII, 555 , 557 ; Rabanus Maurus, CXI, 412 ; Sylvester II, CXXXIX, 91 , 98 ; Hildebertus, CLXXI, 419 .
 9. Palmus. --Palmus longitudinis mensura, Boetius, LXIII, 1335 ; Sylvester II, CXXXIX, 96 .--Palmi qualis habetur longitudo, Boetius, LXIII, 1336 ; S. Isidorus, LXXXII, 555 ; Sylvester II, CXXXIX, 90 , 96 , 98 ,--Palmi etymologia, Sylvester II, CXXXIX, 96 .
 10. Parasanga. --Parasanga mensura itineris apud Persas, S. Hieronymus, XXV, 986 ; S. Isidorus, LXXXII, 557 .
@@ -70,7 +69,7 @@ De agrimensoribus, Const. Mag., VIII, 345; S. Hieronymus, XXV, 419; S. Isidorus,
 10. Jugerum. --Jugerum, quaenam mensura, Hieronymus, XXIV, 80 , 81 ; Boetius, LXIII, 1358 ; S. Isidorus, LXXXII, 556 ; Sylvester II, CXXXIX, 97 .--Jugeri etymologia, ibid.
 
 
-[0580] {#pl.221.0580}
+[580] {#pl.221.580}
 11.-- Laterculus. --Laterculi superficies et etymologia, Sylvester II, CXXXIX, 97 .
 12. Leuca. --Leuca quid in superficie constrata, Sylvester II, CXXXIX, 98 .
 13. Palmus. --Palmi definitur superficies, Boetius, LXIII, 1352 ; Sylvester II, CXXXIX, 99 .
@@ -106,7 +105,7 @@ Quid per solidum intelligitur, Boetius, LXIII, 1337 ; Sylvester II, CXXXIX, 95 .
 17. Gomor. --Gomor cujusnam sit capacitatis, S. Hieronymus, XXV, 450 ; S. Isidorus, LXXXI, 594 , 596 , 760; Rabanus Maurus, CXI, 488; Rupertus, CLXVII, 666 .
 
 
-[0581] {#pl.221.0581}
+[581] {#pl.221.581}
 18. Hemina. --Heminae praefixa capacitas, Cassianus, XLIX, 1136 not.; S. Benedictus, LXVI, 643 ; Rabanus Maurus, CXI, 486 .--Capacitas heminae juxta varias sententias, S. Benedictus, LXVI, 644 .
 19. Justa. --Justa mensura solita vini, Ven. Guibertus, CLVI, 1066 .
 20. Medimna. --Medimna quinque modiorum mensura, S. Isidorus, LXXXII, 595 , 596 ; Rabanus Maurus, CXI, 488; Anastasius, CXXVII, 1544 .--Medimnae in Evangelio mentio facta, ibid.
@@ -141,7 +140,7 @@ Ponderis definitio, S. Isidorus, LXXXII, 590 .--Explicantur variae staterae part
 17. Quadrans. --Quadrans apud Hebraeos, S. Isidorus, LXXXII, 592 .--De quadrantis pondere, Ven. Beda, XC, 307 ; Rabanus Maurus, CVII, 675 .
 
 
-[0582] {#pl.221.0582}
+[582] {#pl.221.582}
 18. Quincunx. --Quincunx cujusnam sit ponderis, Ven. Beda, XC, 307 ; Rabanus Maurus, CVII, 675 .
 19. Scripulus. --Scripuli aestimatur pondus, S. Isidorus, LXXII, 591 ; Ven. Beda, XC, 307 ; Rabanus Maurus, CVII, 675 ; CXI, 481 .--Scripulus unde nomen sumpsit, id., CVII, 675 .
 20. Semis, senarium, sexcunx, sextans, sextula, sicilicus. --Cujusnam sint ponderis, Cassiodorus, LXIX, 515; Ven. Beda, XC, 307 ; Rabanus Maurus, CVII, 482 , 675 .
@@ -169,7 +168,7 @@ De aedificiis in quo cudebantur nummi, Lactantius, VII, 205 not.; Carolus Magnus
 13. Quadrans. --Quadrantis notatur pretium, S. Hieronymus, XXVI, 38 .--De quadrante evangelico, S. Paschasius, CXX, 246, 247 .
 
 
-[0583] {#pl.221.0583}
+[583] {#pl.221.583}
 14. Sestertius. --Sestertius quarta pars denarii, S. Gregorius Magnus, LXXVII, 499 not.
 15. Siclus. --Sicli pretium, S. Hieronymus, XXV, 48; Rabanus Maurus, CVIII, 288 ; CX, 1026 .
 16. Siliqua. --Siliqua cujusnam sit pretii, S. Gregorius Magnus, LXXVII, 630 ; S. Isidorus, LXXXII, 591 ; Rabanus Maurus, CXI, 481 .--Signum quo siliqua exprimitur, Sylvester II, CXXXIX, 100 not.
@@ -187,7 +186,7 @@ De variis modis tempus computandi, S. Hieronymus, XXIV, 392 ; Sidonius Apollinar
 3. Dies. --Dissertatio de tribus diebus sepulturae Christi, Lactantius, VII, 194 not.--Dierum nomina, D. Ansonius, XIX, 910 ; S. Isidorus, LXXXII, 217 ; LXXXIII, 967 ; Ven. Beda, XC, 583 ; Honorius Augustodunensis, CLXXII, 150 ; Petrus Cantor, CCV, 419 .--De diebus considerationes variae, S. Augustinus, XXXIX, 193; Ven. Beda, XC, 309 et seqq.; Rabanus Maurus, CVII, 679 , 680 .--Diei species, S. Bened. LXVI, 411 et 413; S. Isidorus, LXXXII 215 .--Varium apud varios populos diei initium, S. Isidorus, LXXXII, 215 ; Ven. Beda, XC, 279 , 280 .--Diei etymologia, Ven. Beda, XC, 307 not.--Diei duratio, id., XC, 309 et seqq.
 
 
-[0584] {#pl.221.0584}
+[584] {#pl.221.584}
 4. Hora. --Variae diei horae, S. Hieronymus, XXVI, 141 .--Horae olim inaequales, Sidonius Apollinaris, LVIII, 485.--Horae etymologia, S. Isidorus, LXXXII, 215 ; Ven. Beda, XC, 580 ; Honorius Augustodunensis, CLXXII, 147 .--Horae quaenam sit duratio, Ven. Beda, XC, 302 ; CXXIX, 1316 ; Honorius Augustodunensis, CLXVI, 147.
 5. Hebdomada. --Hebdomadae primitiva constitutio, S Victor, V, 305.--Hebdomadae etymologia, S. Isidorus, LXXXII, 218 et 219 .--Quot in hebdomada dies, ibid., 968 ; Ven. Beda, XC, 281 .--De septuaginta hebdomadis propheticis, ibid., 333 .--Variae hebdomadarum species, Rabanus Maurus, CXI, 296 et seqq.
 6. Lustrum. --Lustrum inter varias temporis divisiones, S. Isidorus, LXXXII, 208 .

@@ -1,17 +1,17 @@
 ---
-id: pl.185.2583
-sigla: pl.185.miscellanea
+id: pl.185.2583.la
+work: pl.185.2583
 title: "Miscellanea"
-work: "Miscellanea"
 creator: "Various authors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 185"
+authority-type: father
+edition: "PL 185"
 columns: "185"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2583.xml)"
 status: current
-anchors: "sigla.reference — {#pl.185.colN}"
+anchors: "migne-column — {#pl.185.colN}"
 ---
 
 # Miscellanea
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.185.colN}"
 **Author**: Various authors  
 **Series**: PL 185  
 **Columns**: 185  
-
 [185] {#pl.185.185}
 Miscellanea
 MISCELLANEA Plerumque anecdota DE CULTU B. MARIAE VIRGINIS IN ABBATIA AFFLIGHEMENSI ET DE ITINERE S. BERNARDI PER TRACTUS FLANDRICOS A. D. MCXLVI.
@@ -123,13 +122,13 @@ X-XI.
 + IN NOMINE ... SCE ... E ... INDIVIDVE ... TRINITATIS ...
 
 
-[1825A] {#pl.185.1825a}
+[1825A] {#pl.185.1825a.2}
 Ego Bernardus Di gra clarevallensis abbas vocatus || omibus sce eccle filiis þpetua in Dno ihu XPO || salute. Notum esse volum9 ta futuris q psentibus, dissensione int' || abbate ninivensem et iettensem pro || eccla de lidekerke tali mo in psentia nra cora religiosis personis detminata. Consessit abbas iettensis || susciþe in parte sua altare et ecclam de leuues cu omibus apþtinentiis suis. videlicet in tris. in || decimis. censu edificiis. mancipiis utriusq; sexus vi || si qua st alia. et sicut tenere dividit parrochia || de lewe et ea de lidekerke. pter decima una i || parrochia de erebaldenge þtinente ad ecclam || de leuues. qua abbas iettensis possidebit cu ceti reb9 eiusde eccle. abbe ninivense reliq omia ad ecclam || de lidekerke þtinentia optinente et ut hec copositio || hortatu nro et csilio facta. in ppetuu þmaneat rata. carta hanc fieri iussim9 sigilliq; || nri impssione signavim9. subnotatis idoneis testib9 ql || int' fuerunt csentientib9 etiam frib' ; et invice || exfestucantib9 utiusqu; eccle. scilicet iettensis et || ninivensis S De Peti abbis affligensis eccle. S. Rotberti || abbatis de Dunis. S. Balduini abbis de Castellione. || S. Gozuini abbis de Truncinis. S. Euerardi mo. Gerardi || mo. Geraldi mo Gualfridi mo.
 Desumptum ex originali Ninivensi, nunc Gandavensi, die 28 octob. 1848. Pendet adhuc sigillum integrum.
 + IN NOMINE ... SCE ... E ... INDIVIDVE ... TRINITATIS ...
 
 
-[1826A] {#pl.185.1826a}
+[1826A] {#pl.185.1826a.2}
 Ergo Bernardus, Dei gratia, Clarevallensis abbas vocatus, omnibus sanctae ecclesiae filiis perpetuam in Domino Jhesu Christo salutem. Notum esse volumus tam futuris quam praesentibus dissensionem inter abbatem Iettensem et Ninivensem pro ecclesia de Lidekerke tali modo in praesentia nostra coram religiosis personis determinatam. Consensit abbas Iettensis suscipere in partem suam altare et ecclesiam de Lewe cum omnibus appertinentiis suis. videlicet in terris, in decimis, censu, aedificiis, mancipiis utriusque sexus, vel si qua sunt alia. et sicut Tenera dividit parrochiam de Lewe et eam de Lidekerke praeter decimam unam in parrochia de Erenbaldengem pertinentem ad ecclesiam de Leuues: quam abbas Iettensis possidebit cum caeteris rebus ejusdem ecclesiae; abbate Ninivense reliqua omnia ad ecclesiam de Liderkerke pertinentia optinente. Et ut haec compositio, consilio et hortatu nostro facta, in perpetuum permaneat rata, cartam hanc fieri jussimus, sigillique nostri impressione signavimus, subnotatis idoneis testibus qui interfuerunt; consentientibus etiam fratribus et invicem exfestucantibus utriusque ecclesiae, scilicet Jettensis et Ninivensis. Signum Domini Petri abbatis Affligensis ecclesiae. Signum Roberti abbatis de Dunis. Signum Balduini abbatis de Castellione. Signum Gosuini abbatis de Truncinis. Signum Everardi monachi. Geraldi monachi. Gualfridi monachi.
 Desumptum ex originali Jettensi seu Diligemensi, die 30 octobris 1772; ubi totum sigillumerat abrasum, restante tantum pergameni integra forma cui circumfusa fuerat cera. Ita Beda in Haffligh. Illust. t. I, pag. 389.
 
@@ -326,5 +325,5 @@ Ora pro nobis Dominum, Praedulcis fumi virgula, Inclina patrem luminum, Pastor, 
 ( Ex cod. Bibl. publ. Leod. 112.) D.
 
 
-[185] {#pl.185.185}
+[185] {#pl.185.185.2}
 Haec et alia uncinis inclusa e codice Cameracensi desumuntur, in editis vero omnino desunt. Cod. adorat. Deinde cum edit. Jure Mariae. Perperam habent editi: impleat. Ab uno hoc loco in editis omisso discere est quam oscitanter fuerint vel typis data, vel e codicibus exscripta opera Franconis abbatis Afflighemensis, quae prodierunt Antverpiae ao 1562 et ao 1565, Friburgi in Brisgov. ao 1615 et ao 1620, Coloniae ao 1610, deinde in Bibl. Patrum. In originali charta tantum leguntur initiales litterae: In N. S. E. I. T. P. E. F. E. S. S. Hunc usque abbas iste ubivis nominatur Leontius vel Leontinus: unde suspicor hic loci lapsum notarium, ni forsan lemnothus sit nomen Flandricum, in Leontium, more doctorum, parce, latinitatis, gratia, detortum. Registr. rubr. S. Martini f. CII, biblioth. Yprens. Imo sub Petro abbate: errasse quippe Phalesium, et post eum plures, ex allata modo charta liquet. Duplici ex parte in utraque temporis nota falsum fuisse doctissimum Praepositum eo magis mirandum, quod in monumentorum huc usque ex ipso allatorum recensione et explicatione nemo propius rem acu tetigit, adeo ut ab ipso, perinde ac supra satis ostendimus, vera temporum ratio instituatur.

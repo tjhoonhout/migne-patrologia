@@ -1,17 +1,17 @@
 ---
-id: pl.157.6972
-sigla: pl.157.literary-notice-on-abbot-lietbert
+id: pl.157.6972.la
+work: pl.157.6972
 title: "Literary notice on Abbot Lietbert"
-work: "Literary notice on Abbot Lietbert"
 creator: "The Maurist Editors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 157"
+authority-type: father
+edition: "PL 157"
 columns: "157"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6972.xml)"
 status: current
-anchors: "sigla.reference — {#pl.157.colN}"
+anchors: "migne-column — {#pl.157.colN}"
 ---
 
 # Literary notice on Abbot Lietbert
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.157.colN}"
 **Author**: The Maurist Editors  
 **Series**: PL 157  
 **Columns**: 157  
-
 [157] {#pl.157.157}
 Notitia litteraria
 NOTITIA LITTERARIA.( Histoire littéraire de la France, tom. IX, pag. 575.)
@@ -33,11 +32,11 @@ Ce Commentaire commence par ces mots: Prophetia est inspiratio divina. Estiene P
 De là il passe à la nouvelle loi, et ajoute que Jésus-Christ à prescrit, lui-méme, leur genre de vie qui a été mis en pratique par ses apôtres et les fidèles de l' Eglise primitive. Que les habits blancs avec lesquels Jésus-Christ avait paru dans la Transfiguration, et le vêtement de lin dont usait saint Jacques, frère du Seigneur, annonçaient ceux des chanoines réguliers. Que saint Pierre avait porté le premier, en mémoire de la passion de Jésus-Christ, la même forme de couronne qu' ils portaient eux-mêmes. Que la charité venant à se refroidir, et les persécutions à s' accroître, cet ordre, qui avait été florissant au temps des apôtres et des premiers fidèles, était tombé en décadence. Mais que le pape saint Urbain, martyr, l' avait fait revivre par ses décrets. Que saint Augustin l' ayant rétabli par sa règle, saint Jérôme et les autres prêtres de l' Eglise en avaient relevé le mérite dans leurs écrits. On voit ici quelle était l' opinion des premiers chanoines réguliers touchant l' origine de leur ordre.
 
 
-[0713] {#pl.157.0713}
+[713] {#pl.157.713}
 L' autre lettre de notre abbé est écrite à un clerc séculier qui l' avait prié de lui prescrire, en peu de mots, une conduite de vie. Lietbert se borne à lui persuader d' éviter la fréquentation des personnes de l' autre sexe qui ne seraient pas de ses plus proches parentes. Toute la lettre roule sur ce point.
 3o Outre le Commentaire sur les Psaumes, Pitseus en attribue encore à Lietbert un autre sur l' Ecriture sainte en général. Mais, ne copiant point les premiers mots de celui-ci, comme il en use à l' égard du premier, il donne à entendre qu' il ne l' avait pas vu.
 Le manuscrit 1543 de la bibliothèque du Vatican, entre ceux de la reine de Suède, nous présente une explication de la première Epître de saint Paul aux Corinthiens jusqu' au XIc chapitre, sous le nom d' un Lietbert 4 . Mais cet interprète est qualifié de Poitiers, Pictaviensis, ce qui nous empêche de le donner pour le même que Lietbert abbé, de Saint-Ruf.
 
 
-[157] {#pl.157.157}
+[157] {#pl.157.157.2}
 Mab. Analect. t. I, p. 289-290; Sand. Bib. Belg. ms. p. I, p. 97. Pits. Script. Angl. p. 275; Sand. ib. p. 97, 154, 238; Andr. Bib. Belg., p. 626; Oud. Script., t. II, p. 1081; Monts. Bib. bib. 1182; Le Long Bib. sac. t. II, p. 287.--L' exemplaire en trois volumes qui se conserve à l' abbaye de Braine, de l' ordre de Prémontré, au diocèse de Soissons, est de la main de Jean d' Abbeville, moine de la maison, puis cardinal vers 1210 (HUGO Annal Praemonstr. t. I p. I, p. 411) . Mart. Anecd. t. I, p. 329-332. Le Long, Biblioth. p. 824.

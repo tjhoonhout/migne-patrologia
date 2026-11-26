@@ -1,17 +1,17 @@
 ---
-id: pl.139.3401
-sigla: pl.139.letter-to-the-clergy-of-langres
+id: pl.139.3401.la
+work: pl.139.3401
 title: "Letter to the clergy of Langres"
-work: "Letter to the clergy of Langres"
 creator: "Bruno of Langres"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 139"
+authority-type: father
+edition: "PL 139"
 columns: "139"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3401.xml)"
 status: current
-anchors: "sigla.reference — {#pl.139.colN}"
+anchors: "migne-column — {#pl.139.colN}"
 ---
 
 # Letter to the clergy of Langres
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.139.colN}"
 **Author**: Bruno of Langres  
 **Series**: PL 139  
 **Columns**: 139  
-
 [139] {#pl.139.139}
 Epistola ad clericos Lingonenses
 BRUNONIS LINGONENSIS EPISTOLA AD CLERICOS LINGONENSES De assidua peccatorum confessione. (Edidit D. MARTENE, Thes. Anecd. I, 79, ex ms. S. Illidii Claromontensis.)
@@ -34,5 +33,5 @@ Desiderans vos, filii charissimi, in salute animarum proficere vestrarum, ideo a
 Agite nunc, juvenes adolescentuli et pueri, liberate vosmetipsos de diabolica servitute per poenitentiam ad clementissimam omnipotentis Dei pietatem. Nolite per desideria carnis vestrae perdere gaudia coelestia et aeterni regni inter angelicos coetus beatitudinem; sed confortate vosmetipsos, et viriliter pugnate cum adversario vestro, ut feliciter mereamini coronari cum sanctis Dei, et perpetuam cum illis possidere gloriam. Et vos, sanctissimi hujus familiae magistri et Patres, docete filios vestros pie, sobrie et caste vivere coram Domino in omni humilitate, obedientia et sanctitate, et puram facere sacerdotibus Christi confessionem peccatorum suorum, et poenitentiae lacrymis abluere sordes luxuriae carnis, nec eas iterum repetere, quia posteriora vulnera pejora sunt prioribus; scientes vosmetipsos de salute filiorum vestrorum aeternam habere apud Deum remunerationem, quatenus quorum ministeriis utimini in terris, pro eis mercedem habeatis perpetuam in coelis. Amen.
 
 
-[139] {#pl.139.139}
+[139] {#pl.139.139.2}
 F, poenitenda Deest videlicet aperias aut quid simile.

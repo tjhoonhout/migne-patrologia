@@ -1,17 +1,17 @@
 ---
-id: pl.085.7062
-sigla: pl.85.preface
+id: pl.085.7062.la
+work: pl.085.7062
 title: "Preface"
-work: "Preface"
 creator: "Venantius Monaldinus"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 85"
+authority-type: father
+edition: "PL 85"
 columns: "85"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7062.xml)"
 status: current
-anchors: "sigla.reference — {#pl.85.colN}"
+anchors: "migne-column — {#pl.85.colN}"
 ---
 
 # Preface
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.85.colN}"
 **Author**: Venantius Monaldinus  
 **Series**: PL 85  
 **Columns**: 85  
-
 [85] {#pl.85.85}
 Praefatio
 I PRAEFATIO.
@@ -27,181 +26,181 @@ I PRAEFATIO.
 1. Cum Missale Mozarabum, jussu et impensis Francisci cardinalis Ximenii de Cisneros, Toleti typis editum, in manus meas primum venisset, haesi, fateor, in ipso titulo. Quid hoc, aiebam, Missale mistum secundum regulam beati Isidori dictum Mozarabes? Num sanctus Isidorus Missale aliquando composuit, quod Braulionem, et Hildefonsum latuit?
 
 
-[0009A] {#pl.85.0009a}
+[9A] {#pl.85.9a}
 2. Tum illud mistum cur additur? an fortasse (quod Eugenius de Robles prodidit, De vita et gestis card. Ximenii, c. 32, et vulgo creditur) Missale appellatum est mistum, quia illi recentiora quaedam, e Missali Toletano deprompta, de mandato Ximenii, inserta fuerunt? Sed Roblesio centum et amplius annos post editum Missale haec scribenti aegre fidem habebam, nec enim moribus optimi cardinalis convenire videbatur opus egregium de industria vitiare, et posteris fraudem facere voluisse. Utrumque autem fecisset, si, nulla praemissa admonitione, Missale Mozarabum interpolari jussisset.
 
 
-[0010A] {#pl.85.0010a}
+[10A] {#pl.85.10a}
 3. Me etiam sollicitum habebant variae de Mozarabum ritibus doctorum hominum opiniones, quas alii vetustos esse, et in Hispaniae Ecclesiis diu usitatos asserunt. Alii contra e Romanorum Gallicanorumque rituum permistione haud ita pridem natos contendunt. Alii demum libros liturgicos Mozarabum ab haereticis olim fuisse vitiatos opinantur.
 
 
-[0010B] {#pl.85.0010b}
+[10B] {#pl.85.10b}
 4. Ea mihi obversabantur, cui Missale Ximenii solo nomine adhuc notum erat. Sed ubi librum per otium evolvere atque diligentius examinare licuit, tam crebra, nec ambigua, genuinae antiquitatis indicia occurrebant, ut de Sacramentarii hujus antiquitate diu ambigendum non fuerit. Formam celebrandae Eucharistiae inveni, non modo a Graecorum et Orientalium. Anaphoris diversam, sed ab Ambrosiana quoque et a Romana liturgia plerumque dissentientem.
 
 
-[0011A] {#pl.85.0011a}
+[11A] {#pl.85.11a}
 5. Hanc autem in Hispania diu obtinuisse fidem faciebant a conciliis Hispaniensibus sanciti, et a sancto Isidoro descripti ritus, [II] qui constanter retinentur. Ingens praeterea orationum copia atque varietates, quarum aliae vetustas Ecclesiarum Hispaniae consuetudines ad memoriam revocant, alia fidei dogmata ad mentem conciliorum Hispaniae aut explicant, aut adversus priscos haereticorum errores tuentur.
 6. Nec quidquam in iis offendi quod pravam acatholicorum doctrinam sapiebat, et in mentem veniebat Patres concilii Mantuani, anno 1064, coram Alexandro II pontifice, libros liturgicos Mozarabum, accurate discussos, orthodoxos pronuntiasse.
 
 
-[0011B] {#pl.85.0011b}
+[11B] {#pl.85.11b}
 7. Sunt quidem rubricae aliquot recentioris aevi. Sed hae seipsas produnt, facile dignoscuntur, nec Sacramentarii antiquitati officiunt.
 8. Quae cum saepius recogitassem, et ad maximam affinitatem attendissem quae missae Mozarabicae cum prisca Gallorum missa intercedebat, in hanc sententiam deveni Missale Ximenii eam formam peragendi Divina nobis exhibere quae in Hispania olim atque in Gallia prisco usu recepta fuerat, optimumque cardinalem Ximenium, insigni hoc opere typis vulgato, Hispaniensium pariter et Gallicanarum Ecclesiarum vetustam liturgiam ab oblivione et interitu vindicasse.
 
 ### 1. Pars prima Missalis Mozarabici.
 
 
-[0011C] {#pl.85.0011c}
+[11C] {#pl.85.11c}
 § 1. Pars prima Missalis Mozarabici.
 9. Liturgiae quam postea Mozarabicam nominarunt a suscepta fide Christiana ad hanc usque diem usus aliquis semper in Hispania fuit. Exeunte saeculo XV sex Ecclesiae Mozarabicae, quibus Saraceni pepercerant, Toleti superstites numerabantur 1 . Quarum presbyteri et clerus privilegiis haud contemnendis fruebantur, quae anno 1480 Ferdinandus et Isabella, catholici reges, novo diplomate confirmarunt.
 
 
-[0012A] {#pl.85.0012a}
+[12A] {#pl.85.12a}
 10. Sed presbyteri Mozarabici missas aliaque divina officia more Romano plerumque faciebant. Nec, nisi certis quibusdam festivis diebus, ritu Mozarabico sacra mysteria celebrare solebant. Huic malo Petrus cardinalis de Mendoza, archiepiscopus Toletanus, remedium afferre cogitaverat, nullum tamen attulit.
 11. Mendozae, anno 1495, successit Franciscus cardinalis Ximenius de Cisneros, qui, inter primas sui archiepiscopatus curas, ad res ecclesiasticas Mozarabum reparandas animum appulit. Primumque effecit ut presbyteri Mozarabici proprio ritu, saepius quam antea, rem divinam facerent. Quod ut facilius praestarent, Missale et Breviarium Mozarabum, charactere usitato, typis edenda curavit.
 
 
-[0012B] {#pl.85.0012b}
+[12B] {#pl.85.12b}
 12. Mozarabes enim in choro et ad altare hactenus usi fuerant libris ecclesiasticis quos [III] pauci antiquarii expedite legere noverant. Erant enim Codices charactere Gothico manu exarati, qui a multis saeculis in usu communi esse desierat.
 13. Hoc sublato legendi impedimento, Ximenius collegium tredecim sacerdotum cum tribus ministris instituit, qui ritu Mozarabico missas quotidie et divina officia, celebrarent. Huic collegio unum e dictis presbyteris praeesse voluit, qui capellanus major, aut abbas denominaretur 2 . Eidemque collegio sacellum amplum, a corpore Christi nuncupatum, in metropolitana aede Toleti attribuit, proventus annuos aliaque adjecit honoris et utilitatis commoda, quae duabus Julii papae secundi constitutionibus 3 , suo et capituli Toletani decretis 4 confirmavit 5 .
 
 
-[0012C] {#pl.85.0012c}
+[12C] {#pl.85.12c}
 14. Curam Missalis et Breviarii Mozarabum edendorum cardinalis Ximenius imposuit Alfonso Ortiz, canonico Toletano, utriusque juris doctori, et litteraturae Gothicae probe gnaro. Eique adjutores dedit Alfonsum Martinez, Antonium Rodriquez, et Hieronymum Guttierez, presbyteros Ecclesiarum Mozarabicarum sanctae Eulaliae, sanctarum Justae et Rufinae, et sancti Lucae parochos, viros probos, et litterarum gothicarum peritos.
 
 
-[0013A] {#pl.85.0013a}
+[13A] {#pl.85.13a}
 15. Missale Mozarabum editum fuit Toleti anno 1500 a Petro Hagembach typographo, qui operam suam locaverat Melchiori [IV] Goricio nobili Novariensi, cujus industria, et impensis ars typographica Toleti promovebatur; et post annos tres, scilicet 1502, Breviarium Mozarabum Toleti prodiit, ab eodem Petro Hagembach typis excusum.
 16. Exemplaria Missalis Mozarabici raro admodum inveniuntur. Tria mihi vidisse contigit, unum chartaceum, duo pergamena; quibus duobus usus sum. Unum erat e bibliotheca eminentissimi cardinalis Nerei Corsini, Clementis XII pontificis maximi fratris filii; aliud e bibliotheca eminentissimi cardinalis Silvii Valentii Gonzagae S. R. E. camerarii. Utrumque exemplar integrum, et folio majori, ut vocant, impressum.
 
 
-[0013B] {#pl.85.0013b}
+[13B] {#pl.85.13b}
 17. Missale constat foliis quadringentis sexaginta et novem, praeter titulum, praefationem, Kalendarium, aquae benedictionem, et, in fine, indicem brevem, quae omnia foliis decem absolvuntur. Singula Missalis folia pagmas duas, paginae singulae columnas duas habent, paucis admodum exceptis. Characteres quibus typographus usus est ad Germanicas accedunt, crebrae sunt litterarum vocumque contractiones.
 18. Praemittitur titulus Missale mistum secundum regulam beati Isidori dictum Mozarabes, titulumque ornat imago beatae Virginis sanctum Isidorum casula induentis. Consequitur praefatio, sive potius epistola dedicatoria ad cardinalem Ximenium, qua Alfonsus Ortiz rationem reddit injuncti sibi operis, et suam in exsequendis cardinalis Ximenii mandatis diligentiam fidemque commemorat.
 
 
-[0013C] {#pl.85.0013c}
+[13C] {#pl.85.13c}
 19. Deinde consequitur Kalendarium Mozarabicum, saepius auctum, in quo sancti leguntur Franciscus, Dominicus, Thomas de Aquino, Petrus martyr, Antonius de Padua ad saeculum XIII pertinentes. Kalendarium hoc excipit aquae benedictio, formula scilicet benedicendi aquam aspersionis, plane antiqua, et Gotho-Hispana, atque haec cum benedictione panis Eulogici, et indice in fine libri, extra Missale quodammodo sunt.
 
 
-[0013D] {#pl.85.0013d}
+[13D] {#pl.85.13d}
 20. Missale autem Mozarabicum ejus generis est quod Plenarium perfectum, sive Mistum, appellant. Non enim solas orationes et preces complectitur, sed benedictiones quoque, et antiphonas, responsoria, cantica, hymnos, lectiones Scripturarum, aliaque cuncta, quae in Missa recitantur rite disposita, et, suis locis digesta, continet. Ejusmodi autem libri e commistione Missalis simplicis, Lectionarii, Antiphonarii et Benedictionalis compositi, Missalia mista perfecta, et plenaria nuncupabantur. Cujus denominationis significationem cum Eugenius de Robles ignorasset, rationem commentus est, plane falsam, cur Missale Ximenii, pro titulo, appellatum fuerit Mistum, suaque auctoritate viros quosdam eruditos in errorem induxit, ut crederent nonnulla, a ritibus Mozarabicis aliena, jubente Ximenio, Missali, cum typis ederetur, fuisse interpolata.
 
 
-[0014A] {#pl.85.0014a}
+[14A] {#pl.85.14a}
 21. Missale Mozarabum ab Adventu inchoatur, qua in re cum Orationali Gothico, cum Bobiensi Sacramentario, aliisque libris liturgicis Gallicanis, concordat. [V] At vetusta Sacramentaria ritus Romani, aut a Kalendis Januarii initium ducebant, ut de Sacramentario Leoniano suspicari licet, aut a vigilia Natalis Domini, a qua Sacramentarium Gelasianum, et Gregoriana antiquiora Sacramentaria incipiunt.
 22. Dominicae Adventus sex in Missali Mozarabico recensentur, quibus singulis propria est missa. Earumque prima pro exemplo missae Mozarabicae ponitur, etsi illi nonnulla desint ab ordinario Missae, et a libro offerentium petenda.
 
 
-[0014B] {#pl.85.0014b}
+[14B] {#pl.85.14b}
 23. Missas dominicales Adventus sex missae propriae sanctorum excipiunt. Nimirum sancti Clementis primi papae et martyris, sancti Saturnini episcopi Tolosani et martyris, sancti Andreae apostoli et martyris, sanctae Eulaliae Emeritensis virginis et martyris, Annuntiationis beatae Mariae virginis, et sancti Thomae apostoli.
 24. Subsequuntur missa unica Natalis Domini, et aliae quatuor missae, scilicet sancti Stephani protomartyris, sancti Joannis apostoli, sanctorum Innocentum martyrum, et sancti Jacobi fratris Domini.
 25. In Missali Ximenii non habetur missa vigiliae Natalis Domini. Hispanis enim tempore Adventus olim vetitum fuerat jejunare, aut vigilias celebrare, ob impietatem Priscillianistarum, qui, Deum factum esse hominem negantes, hoc maxime tempore, nudis pedibus incedebant, et jejunia frequentabant.
 
 
-[0014C] {#pl.85.0014c}
+[14C] {#pl.85.14c}
 26. Diei Natalis Domini tam in Missali Mozarabico quam in Missalibus Gallicanis unica missa attribuitur; at in vetustis Sacramentariis ritus Romani tres missae hac die inveniuntur.
 27. Galli olim, et Gotho-Hispani Kalendis Januarii jejunabant, in contemptum superstitionis gentilium. At postea instituerunt ut, ineunte anno, Kalendis Januarii festum Circumcisionis Christi Domini celebraretur 6 , cujus missa in Missali Mozarabum habetur. Et deinde consequitur missa Dominicae ante Epiphaniam, eam ipsam quam antea Kalendis Januarii celebrare solebant. Eamdemque in jejunio Epiphaniae repetunt, praeter lectiones Scripturarum, laudam et sacrificium, quae diversa sunt.
 
 
-[0014D] {#pl.85.0014d}
+[14D] {#pl.85.14d}
 28. Consequitur missa Epiphaniae, qua festivitate Hispani antiquitus Adventum terminabant.
 29. Ab Epiphania usque ad initium Quadragesimae novem missae dominicales numerantur, quarum ultima inscribitur ante diem Cineris, et ante carnes tollendas.
 30. Nulla autem in Missali Mozarabum, aut in libris liturgicis Gallicanis, mentio fit Septuagesimae, Sexagesimae, aut Quinquagesimae.
 
 
-[0015A] {#pl.85.0015a}
+[15A] {#pl.85.15a}
 31. A die Cinerum ad Dominicam Paschatis, in Missali Ximenii missae sunt una et viginti; quarum sex sunt dominicales, caeterae feriales.
 32. Ordinem vetustum missarum ferialium Quadragesimae Mozarabes recentiores intactam ferme servarunt. At priscam missarum dominicalium seriem male perturbarunt. Nam, cum praeter morem Gotho-Hispanum, Quadragesimam inciperent a feria quarta Quinquagesimae, neque officium illius diei, neque [VI] missam propriam in libris suis haberent, officium benedicendi et distribuendi cineres totum ferme a Missali Romano, quo Toletana Ecclesia utebatur, mutuati sunt. Missam vero quae antea Dominica prima Quadragesimae canebatur, die Cineris celebrare instituerunt. Eademque lege missam Dominicae secundae ad Dominicam primam, tertiae Dominicae ad secundam, et quintae ad tertiam Dominicam protraxerunt. Missas Dominicae quartae mediante, et Dominicae sextae in traditione Symboli, immotas reliquerunt, et pro quinta Dominica, cui missa deerat, novam composuerunt, atque hunc ordinem missae dominicales Quadragesimae, in Missali Ximenii, tenent.
 
 
-[0015B] {#pl.85.0015b}
+[15B] {#pl.85.15b}
 33. Officium Cinerum constat benedictione et distributione cinerum, processione, concione et missa. Formula benedicendi cineres utuntur nonnihil diversa ab ea quae in Missali sancti Pii V habetur. Cineres omnibus indiscriminatim distribuuntur, nulla mentio ejectionis poenitentum, ac cilicii poenitentibus imponendi. Processio et concio nomine tenus indicantur. In Missa, prophetia legitur e capite primo Proverbiorum, quae olim legebatur feria quarta post primam Dominicam Quadragesimae, Apostolus idem legitur, qui eadem quarta feria adhuc legi solet. Evangelium e capite quarto sancti Matthaei, illud idem est quod modo feria quarta post quartam Dominicam legitur, sed quod olim ipsa Dominica prima Quadragesimae legebatur. Habet jejunium Christi ejusque tentationes in deserto. Quo spectant orationes quae in missa recitantur, ad eamdem Dominicam pertinentes; quas Mozarabes recentiores ad feriam quartam Cinerum transtulerunt, etsi pleraque contineant quae nec diei solemnis jejunii, neque quartae feriae conveniant.
 
 
-[0015C] {#pl.85.0015c}
+[15C] {#pl.85.15c}
 34. Dominica prima Quadragesimae Evangelium legitur ex Evangelio sancti Joannis (Cap. IV) . Habet colloquium Christi cum Samaritana, eodemque orationes hujus missae spectant, quae olim Dominica secunda Quadragesimae recitabatur. Dominica secunda Evangelium habet ex sancti Joannis (Cap. IX) , de caeco a nativitate, de quo agunt orationes, quae in eadem missa dicuntur.
 
 
-[0015D] {#pl.85.0015d}
+[15D] {#pl.85.15d}
 35. Dominica tertia Evangelium habet ex Evangelio sancti Joannis (Cap. XI) , in quo de Lazaro a mortuis excitato sermo est, eodemque spectant orationes, quas in missa canunt. At olim Gotho-Hispani Dominica quinta Quadragesimae in missa et in officio commemorare solebant insigne illud miraculum quo Christus quatriduanum Lazarum ad vitam revocavit, uti ex Orationali Gothico apparet.
 
 
-[0016A] {#pl.85.0016a}
+[16A] {#pl.85.16a}
 36. Consequitur Dominica mediante, quarta Quadragesimae, cujus missa locum suum antiquum retinuit. Evangelium ex Evangelio Joannis (Cap. VII) , et orationes sunt de sermone Christi in templo, die festo mediante. Dominica quinta Quadragesimae missam habet a Mozarabis recentioribus consarcinatam, Evangelium legitur ex Evangelio sancti Joannis (Cap. X) , in quo Christus, agens de legitimis sui gregis pastoribus, se Pastorem bonum [VII] aperte dicit, qui oves suas cognoscit, et ab iis cognoscitur. Orationes, more suo, e Missali et Breviario collegerunt, quae nihil habent commune cum Evangelio; quaedam de jejunio mentionem faciunt, sed aliae ne quidem jejunium commemorant.
 
 
-[0016B] {#pl.85.0016b}
+[16B] {#pl.85.16b}
 37. Dominica sexta Quadragesimae, quae et Palmarum, et in traditione Symboli denominatur, primum habet benedictionem palmarum et olivarum, tum consequitur missa, quae locum suum immota retinuit, post duas lectiones Veteris Foederis, Symbolum apostolorum solemniter traditur; deinde legitur Apostolus, et postea de more Evangelium, quod ex capite XI sancti Joannis desumitur, describitque triumphalem Christi Domini ingressum in urbem Hierosolymitanam. Orationes, ob Symboli traditionem, multa habent de Trinitatis mysterio, et quaedam de Incarnatione. Oratio Post pridie meminit de solemnitate Palmarum.
 38. Atque haec est missarum dominicalium Quadragesimae series, quam recentiores Mozarabes induxerunt. Si quis autem voluerit ordinem vetustum restituere, is primum debet missam Mozarabicam Dominicae quintae auferre, et deinde missam propriam feriae quartae Cinerum componere, ac demum missas caeteras suae quamque Dominicae restituere, ita ut Dominica prima fiat de Christo in deserto, Dominica secunda de Samaritana, Dominica tertia de caeco, Dominica quarta de die festo mediante, Dominica quinta de Lazaro, et demum Dominica sexta de Palmis, et de traditione Symboli.
 
 
-[0016C] {#pl.85.0016c}
+[16C] {#pl.85.16c}
 39. Praeter hasce missas dominicales, singulis Quadragesimae septimanis, feria quarta, et feria sexta, proprias habent missas, et septimana sancta feria quinta in Coena Domini, et Sabbatum sanctum missas proprias habent, feria autem sexta in Parasceve fit missa Praesanctificatorum.
 
 
-[0016D] {#pl.85.0016d}
+[16D] {#pl.85.16d}
 40. Missas quadragesimales excipiunt missae paschales octo, quarum prima die Dominica Resurrectionis Domini, sex aliae, singulis consequentibus diebus, singulae recitantur.
 41. Post quas, in Missali Ximenii occurrunt praeparatio Missae, et Liber omnium offerentium, quibus, praeter orationes, quas dicit sacerdos celebraturus, easque quas dicit quando vestes sacras induit, comprehenduntur hymnus Puerorum, psalmus Confitemini, hymnus Salve, Regina, missa sancti Jacobi Zebedei Hispaniarum apostoli, pro exemplari quodam missae Mozarabicae hoc loco proposita, pleraeque orationes, et alia quae in missis omnibus recitantur. Post haec subsequitur missa octava paschalis, quae die Dominica in octava Paschae dicitur.
 
 
-[0017A] {#pl.85.0017a}
+[17A] {#pl.85.17a}
 42. Sunt deinde octo missae quae a Paschate ad Pentecosten recitantur, quarum primae quatuor totidem Dominicis, ante festum Ascensionis, attribuuntur. Rogationes Gotho-Hispani, et Mozarabes, ante festivitatem Ascensionis, non celebrabant, nec in missa Ximenii ulla est missa Rogationum; sed quinta ad Ascensionem Domini spectat, sexta ad Dominicam post Ascensionem, septima ad vigiliam [VIII] Pentecostes, et octava ad diem Pentecostes.
 43. Mos autem Gotho-Hispanorum, Gallorum et Mozarabum, erat in hisce missis quae a Paschate ad Pentecosten recitabantur librum Apocalypsis legere, eumdemque morem Missale Ximenii retinuit.
 
 
-[0017B] {#pl.85.0017b}
+[17B] {#pl.85.17b}
 44. A Pentecoste ad finem anni liturgici octo duntaxat missae dominicales inveniuntur. Harum prima inscribitur In Dominico primo post Pentecosten, et ultima in Dominico ante jejunium Kalendarum Novembrium, quam subsequitur missa in Jejunio Kalendarum Novembrium.
 45. His missis antiquis Mozarabes duas adjecerunt, alteram Dominica Trinitatis, alteram die festivitatis Corporis Christi recitandam. Missa Trinitatis tres Scripturae lectiones a Dominica prima post Pentecosten desumit, orationes vero omnes a Dominica Palmarum. Missa festivitatis Corporis Christi quaedam habet e Missali Romano desumpta, at plurima ejus pars e missis Gotho-Hispanis collecta est. Officium ad missam Cibavit eos, et oratio Deus qui nobis, Missale Romanum suppeditavit, Apostolus ex Epistola I ad Corinthios (Cap. XXIII) segmentum ejus est qui in Coena Domini legitur, habetque verba illa donec veniat IN CLARITATE DE COELIS, quae Gotho-Hispani in suis exemplaribus legebant. Evangelium e sancto Joanne (Cap. VI) idem est quod in Missali Romano legitur. Illatio est segmentum illationis missae Gotho-Hispanae, quae feria quarta post Dominicam tertiam Quadragesimae habetur, adeo oscitanter huc translata, ut ne ea quidem omiserint quae solemnis jejunii propria erant. Oratio Post pridie e missa Dominicae ante jejunium Kalendarum Novembris, verbatim desumpta, de Eucharistia haec habet: Panis hic TRANSMUTATUS in carnem, calix hic TRANSFORMATUS in sanguinem sit offerentibus gratia, et sumentibus medicina.
 
 ### II. Pars secunda Missalis Mozarabici.
 
 
-[0017D] {#pl.85.0017d}
+[17D] {#pl.85.17d}
 § II. Pars secunda Missalis Mozarabici.
 46. Missam jejunii Kalendarum Novembrium continuo excipiunt Sanctorale, Commune, missae votivae et mortuales. Sanctorale missas habet proprias beatae Virginis, et sanctorum, quas Ecclesia Toletana celebrare solebat; paucis exceptis, quae aut ante missam Natalis Domini, aut post eam in Missali collocantur. Sunt autem in Sanctorali missae quatuor beatae Virginis, binae de cruce, una sancti Michaelis archangeli, binae sancti Joannis Baptistae, quinque apostolorum, una sanctorum Petri et Pauli, una Simonis et Judae, Mathiae, Bartholomaei et Matthaei, singulorum una; et una dominicalis quod Dominica ante festum nativitatis sancti Joannis Baptistae dicitur.
 
 
-[0018A] {#pl.85.0018a}
+[18A] {#pl.85.18a}
 47. E sanctis quorum in Sanctorali sunt missae propriae tres ad Ecclesiam Gallicanam pertinent, Martinus episcopus Turonensis, [IX] Genesius Arelatensis, et Columba Senonensis. Septem sunt Ecclesiae Romanae, Sebastianus, Laurentius, Cosmas et Damianus, Agnes, Caecilia et Eugenia; una Sabina, Crispina; una Sicula, Agatha; tres Africani, Cyprianus, Speratus, et Marciana; una Palaestina, Maria Magdalene; duo Antiocheni Babilas episcopus et Romanus, cum Romano Thendulus infans, cum Babila tres pueri commemorantur; una Cappadox, Dorothea; duo Nicomediae passi, Lucianus et Adrianus; tres incertae gentis, et incerti loci passionis, Tyrsus, Julianus et Christophorus, quanquam hic videatur in Moesia passus.
 
 
-[0018B] {#pl.85.0018b}
+[18B] {#pl.85.18b}
 48. Caeteri omnes martyres Hispani sunt, duo et viginti numero, Vincentius levita Caesaraugustanus, Eulalia virgo Barcinonensis, Fractuosus episcopus Tarraconensis, Augurius et Eulogius ejus diaconi; Emeterius et Celidonius milites Calaguritani, Torquatus episcopus Accitanus, cum quo, eadem missa, Ctesiphon, Hesichius, Indaletius, Secundus, Euphrasius et Coecilius, coluntur; Justa et Ruffina sorores virgines Hispalenses; Justus et Pastor pueri Complutenses; Felix Gerundensis; Gerontius episcopus Italicensis; Faustus, Januarius, Martialis et Acisclus Cordubenses; Germanus et Servandus in Agro Gaditano, ut ferunt, passi; Crispinus episcopus Astigitanus et Leocadia virgo Toletana.
 
 
-[0018C] {#pl.85.0018c}
+[18C] {#pl.85.18c}
 49. Inter martyres coluntur Leocadia, Gerontius, Crispinus, Torquatus, ejusque socii; nam Torquatus aliique sex episcopi passim martyres appellantur, nec immerito; nam primi post apostolos suo labore et sanguine Ecclesias in Hispania constituerunt. Crispinus Astigitanus in hymno Breviarii martyr canitur; Leocadia et Gerontius fidei causa carcere conditi in vinculis obierunt. Martyribus pariter sanctus Martinus Turonensis adjungitur, qui ob orthodoxam fidem ludibria, verbera et a patria exsilium passus est; Maria Magdalene, a Gotho-Hispanis martyr habebatur, uti ex ejus missa apparet.
 50. Demum in Sanctorali est etiam missa jejunii sancti Cypriani, sive Kalendarum Septembris. Harum missarum longe pars maxima Gotho-Hispana est: paucae a Mozarabis conscriptae fuerunt. Contra antiquitatem nonnullarum ex istis missis non faciunt Acta martyrum vitiata, et interpolata, quibus earum compositores usi sunt; nam, ut in notis animadverto, Acta illa vitiata saeculo VI et VII pro legitimis habebantur.
 
 
-[0018D] {#pl.85.0018d}
+[18D] {#pl.85.18d}
 51. A Mozarabis benedictio candelarum et missa Purificationis beatae Virginis composita sunt; Apostolus, Evangelium, lauda, sacrificium, oratio, missa et illatio desumpta sunt a missa Circumcisionis Domini; caeterae vero orationes et benedictio e Breviario collectae sunt.
 52. Vetusta quidem, apud Gallos saltem, est festi vitas Nativitatis beatae Virginis: at missa quae in Sanctorali Mozarabum ei festivitati attribuitur, partim e Missali Romano, partim e missa Annuntiationis desumpta, Gotho-Hispana censenda non est.
 
 
-[0019A] {#pl.85.0019a}
+[19A] {#pl.85.19a}
 53. Festum [X] Conceptionis beatae Virginis, saeculo nono, Neapoli celebrabatur, ut fidem facit Kalendarium marmoreum Neapolitanum, hoc tempore, quemadmodum eruditi opinantur, scalptum. In eo enim legere est: VIII, CONCEPTIO S ANE MARIE VIR. Die octavo Decembris Conceptio Sanctae Annae Mariae Virginis; nihilominus missa Conceptionis beatae Virginis, quam in Missali Ximenii habemus, recentiorum Mozarabum opus est. Officium ad missam et psallendo a Missali Romano, orationes a Missali et Breviario Mozarabum desumuntur. Missam Exaltationis sanctae Crucis, et ipsam festivitatem, Mozarabes recentiores adjecerunt. Evangelium quod in missa legitur a Dominica prima post Pentecosten, sacrificium a Dominica quarta post Pascha, reliqua a missa Inventionis Crucis mutuantur.
 
 
-[0019B] {#pl.85.0019b}
+[19B] {#pl.85.19b}
 54. Missa et festivitas Inventionis sanctae Crucis antiquae sunt, et a Gotho-Hispanis et Gallis celebrabantur. Sed recentiores Mozarabes a missa Inventionis Crucis orationem, missam et alteram orationem abstulerunt, easque missae Exaltationis Crucis inseruerunt, et missae Inventionis fragmentum epistolae undecimae sancti Paulini Nolani ad Severum, pro oratione, missa et alia oratione intulerunt. Ut igitur haec missa pristinae integritati restituatur, ablato hoc fragmento Pauliniano, illi reddendae sunt oratio, missa et alia oratio, quae in missa Exaltationis Crucis leguntur.
 
 
-[0019C] {#pl.85.0019c}
+[19C] {#pl.85.19c}
 55. Post Sanctorale, in Missali Ximenii, locum obtinet Commune, quod missas communes martyrum, confessorum et virginum complectitur, quas olim apud Gotho-Hispanos in usu fuisse aperte indicat Braulio in prologo Vitae sancti Aemiliani Cuculati scribens mandasse se ut die solemnitatis ejusdem missa recitetur communis unius scilicet confessoris.
 56. In Missali Ximenii missae communes decem recensentur, quarum sex primae sunt martyrum, septima et octava confessorum, nona et decima virginum. Ejusmodi missas olim apud Gallos exstitisse fidem faciunt Missale Gallo-Gothicum, in quo sunt missae communes unius apostoli et martyris una et tres pariter de pluribus martyribus, una missa unius confessoris, et una missa de pluribus confessoribus. Et Lectionarium Luxoviense, in quo occurrunt legenda in festo unius martyris, legenda de plures martyres, ita enim habet, legenda de uno confessore, et legenda de plures confessores.
 
 
-[0019D] {#pl.85.0019d}
+[19D] {#pl.85.19d}
 57. Missas communes votivae excipiunt, quarum octo numerantur. Prima missa votiva omnimoda, ejusdemque tituli, in Sacramentario Bobiensi, exstat missa. Secunda est pro seipso sacerdote, cui similis missa, in Sacramentario Bobiensi, inscribitur missa quomodo sacerdos pro se orare debet. Tertia est missa votiva singularis, quarta Pro itinerantibus inscribitur. In Lectionario Luxoviensi, n. 80, occurrunt legenda in profectione itineris, et, n. 81, legenda de redeundo ab itinere. Quinta de tribulationibus, et sexta pro sacerdote [XI] vivo inscribitur. Septima demum et octava sunt pro infirmis. His conjunguntur sex missae mortuales.
 
 
-[0020A] {#pl.85.0020a}
+[20A] {#pl.85.20a}
 58. Prima est pro episcopo, et in Lectionario Luxoviensi, n. 73, sunt legenda in depositione episcopi. Secunda est pro uno sacerdote defuncto, et in Sacramentario Bobiensi est missa sacerdotis defuncti. Tertia est pro diacono aut subdiacono defuncto, quarta pro uno defuncto quocunque, cui respondent legenda in depositione cui volueris, quae in Lectionario Luxoviensi, exstant. Quinta est missa parvulorum defunctorum, eorum nimirum qui suscepto baptismate ante usum rationis moriuntur. Sexta est pro pluribus defunctis, quam Mozarabes die Commemorationis omnium defunctorum canere solent, huic similem missam pro defunctis habet Sacramentarium Bobiense.
 
 
-[0020B] {#pl.85.0020b}
+[20B] {#pl.85.20b}
 59. Post missas defunctorum consequitur missa beatae Mariae virginis, quam Mozarabes diebus Sabbati non impeditis celebrant, eaque Missale Mozarabum terminatur.
 
 ### III. An Missale Mozarabum vetustum sit Sacramentarium.
@@ -209,903 +208,903 @@ I PRAEFATIO.
 60. Illud autem vetustum aliquod Sacramentarium nobis exhibere nemo, ut puto, negabit, cum viderit tot ritus a multis saeculis jam antiquatos frequenter in eo commemorari: communionem quotidianam, calicem a diacono communicanti populo traditum; fideles tempore paschali veste candida indutos; publice poenitentes ad manuum impositionem accedentes ab ecclesia ante illationem munerum ejectos; Symbolum, Dominica Palmarum, competentibus solemniter traditum; baptismum, festo Epiphaniae, solemniter collatum; lac et mel neophytis data, eosdem per dies octo circa altare, tempore sacrificii, collocatos; silentium a diacono ante Scripturarum lectionem indictum; lectionibus, in missa, voce sacerdotis finem impositum; dyptica a diacono recitata.
 
 
-[0020C] {#pl.85.0020c}
+[20C] {#pl.85.20c}
 61. Haec aliaque plurima vetustatis indicia si quis perpenderit, et simul animadverterit nec tropas, nec prosas, nec sequentias, in hoc Missali inveniri, quanquam ante annos septingentos in Occidente cantatae fuerint 7 , omnesque missas quibus liber constat eamdem formam liturgicam constanter retinere, a Latinorum pariter et a Graecorum liturgiis dissentientem, is minime dubitabit quin hoc Missale vetustum Sacramentarium fuerit, quod liturgiam quamdam complectitur a missa Romana et Ambrosiana, a Graecorum quoque et Orientalium anaphoris plane diversam
 
 
-[0020D] {#pl.85.0020d}
+[20D] {#pl.85.20d}
 [XII] § IV. An liturgia Missalis Mozarabici sit Gotho-Hispana.
 62. Quam liturgiam eam ipsam esse quae apud Gotho-Hispanos et antiquiores Mozarabes olim obtinuit, argumenta plurima evincunt, quorum tria haec praecipua seligo. Primum, in liturgia Missalis Ximenii, ea omnia inveniuntur quae sanctus Isidorus, tam in libris de Officiis ecclesiasticis, quam in epistola ad Ludifredum commemorat, et explicat, tanquam partes praecipuas liturgiae Ecclesiae Gotho-Hispanae. Secundum, liturgia Missalis Ximenii ea omnia retinuit quae concilia Hispana in Eucharistiae celebratione ut observentur decreverunt. Tertium, maxima est liturgiae Missalis Ximenii cum prisca Gallorum liturgia affinitas, ut non tam similes quam eaedem videantur.
 
 
-[0021A] {#pl.85.0021a}
+[21A] {#pl.85.21a}
 63. Primum igitur, teste sancto Isidoro 8 , in Liturgia Gotho-Hispana erant cantica, psalmi, hymni, antiphonae, et responsoria, et in missis Mozarabicis cantantur benedictiones 9 , sive canticum trium puerorum, hymnus Gloria in excelsis, antiphona ad introitum, sive officium ad missam, responsorium, sive psallendo, offertoria sive sacrificium 10 ; psalmus Confitemini, laudes, et alleluia 11 .
 
 
-[0021B] {#pl.85.0021b}
+[21B] {#pl.85.21b}
 64. Sanctus Isidorus in liturgia Gotho-Hispana commemorat Scripturarum Veteris et Novi Testamenti lectiones 12 , silentium a diacono indictum 13 , concionem sacerdotis 14 , oblationes panis et vini a levitis altari illatis, a quibus mensa Domini componebatur. Agit etiam de lotione manuum, de officio precum, de nominum, sive diptychorum, recitatione, et de pace danda 15 , quorum nihil in missa Mozarabica desideratur. Nam lectiones Scripturarum, plerumque tres, una e Veteri, duae e Novo Foedere, recitantur, quandoque quatuor leguntur, binae ex utroque Testamento. Lectores Vetus Testamentum, levitae Novum legunt. Silentium a diacono indicitur, sacerdos concionatur, oblationes panis et vini in missis solemnibus, levitae inferunt altari, easque componunt et tegunt. Manus ad altare lavantur, preces dicuntur, nomina recitantur, et pax datur.
 
 
-[0021C] {#pl.85.0021c}
+[21C] {#pl.85.21c}
 65. Neque sanctus Isidorus omisit explicare septem illas orationes, quibus liturgia Gotho-Hispana maxime constabat 16 , eae autem in missis omnibus Missalis Ximenii exstant, eumdemque ordinem obtinent, quem olim tempore sancti Isidori obtinuerunt. Nulla enim est missa Mozarabica, in qua non inveniatur oratio Missa, tum alia oratio, et deinde tertia, quae post nomina inscribitur, quam quarta oratio ad pacem dicta excipit [XIII], quinta deinde consequitur, illatio 17 Gotho-Hispanis, Romanis praefatio nuncupata, cujus initio aures ad Dominum 18 , et sursum corda proclamantur, et in fine Sanctus latine, et Agios Graece, ter, et Osanna in excelsis 19 semel atque iterum cantatur. Huic orationi appendix adnectitur, post sanctus dicta, cui olim statim adnectebantur verba consecratoria elementorum, modo vero, inter hanc appendicem et consecrationis formulam, mediat brevis oratiuncula, a Mozarabis excogitata. Facta elementorum consecratione, sexta oratio post pridie a Missali nostro, a sancto Isidoro confirmatio sacramenti denominata 20 , recitatur, quam septima, quae est Dominica, cum sua praefatione et appendice consequitur.
 
 
-[0022A] {#pl.85.0022a}
+[22A] {#pl.85.22a}
 66. Dona a sacerdote, uti olim in Gotho-Hispana, ita modo in liturgia Missalis Ximenii, consecrantur, prolatis Christi verbis 21 , et in corpus et sanguinem Domini, operante Dei omnipotentia, transmutatur. Corpus dominicum frangitur 22 , Symbolum Constantinopolitanum recitatur 23 . Sacerdos populo solemni formula benedictionem impertitur 24 . Corpus Christi communicantibus distribuitur 25 , et, gratiis Deo actis, populus dimittitur.
 
 
-[0022B] {#pl.85.0022b}
+[22B] {#pl.85.22b}
 67. Praeterea sanctus Isidorus agit de vigiliis 26 , de die Dominica, et de festivitatibus, in Ecclesia Gotho-Hispana celebrari solitis 27 , de jejuniis Quadragesimae, Pentecostes, septimi, et noni mensis, et initii anni 28 . Missale vero Ximenii, plures habet missas, quae in solemnitatibus Domini, beatae Virginis et sanctorum recitantur. Sunt missae quae in agendis mortuorum, sunt aliae quae diebus Jejunii sancti Cypriani, sancti Martini, Pentecostes et Epiphaniae celebrantur. Suas quoque missas et feriales, et dominicales, habet Quadragesima. Et quamvis jejunia initio anni olim a Gotho-Hispanis suo loco mota fuerint, et Epiphaniae festo praemissa, adhuc tamen missa quae antiquitus initio anni, cum jejunarent, recitabatur, in Missali nostro superest, et die Dominica ante Epiphaniam a Mozarabibus celebratur.
 
 
-[0022C] {#pl.85.0022c}
+[22C] {#pl.85.22c}
 68. Demum eamdem ecclesiasticae hierarchiae formam in Missali Ximenii observare licet, quam suo tempore sanctus Isidorus agnoverat 29 , iisdem quibus olim cleri et populi gradibus constantem. Haec breviter exposita, si quis attenderit, videbit sane Missale Ximenii, eamdem liturgiam exhibere, quam sanctus Isidorus in suis libris descripserat.
 69. Ad concilia Hispaniensia venio, quae cum plura ad rem Liturgicam Gotho-Hispanam pertinentia statuerint, quae in liturgia Missalis Ximenii adhuc retinentur, aliud nobis efficax argumentum suppeditant, ad probandum liturgiam Mozarabicam, [XIV] Gotho-Hispanam esse. Primum igitur ritu Mozarabico sacerdos sine orario missam non celebrat, ex decreto concilii III Bracarensis 30 , et unum duntaxat orarium induit, ex concilio IV Toletano 31 . In missa panis tandem et vinum aqua temperatum offertur, ex concilio III Bracarensi 32 , et sacerdos toties communicat, quoties missam celebrat, ex concilio Toletano XII 33 .
 
 
-[0023A] {#pl.85.0023a}
+[23A] {#pl.85.23a}
 70. In missa canitur hymnus Gloria in excelsis, et canticum puerorum, ex concilio IV Toletano 34 . Evangelium post Apostolum in missa legitur, ex concilio Valentino 35 et ex concilio IV Toletano 36 alleluia non canitur tempore Quadragesimae neque lauda canitur post Apostolum, sed post lectum Evangelium 37 , et in omni missa oratio Dominica recitatur 38 . Nec simpliciter dicitur Gloria Patri, et Filio, etc., sed Gloria et honor Patri, et Filio, et Spiritui Sancto 39 . Ex praecepto concilii Toletani III 40 , Symbolum Constantinopolitanum in Missa recitatur, priusquam Dominica oratio dicatur. Postquam dictum est Symbolum, corpus Domini frangitur, tum, ex decreto concilii IV Toletani, oratio Dominica recitatur, fit conjunctio panis et calicis, deinde sacerdotis benedictio consequitur, et tum demum corporis et sanguinis Domini sacramentum sumitur 41 .
 
 
-[0023B] {#pl.85.0023b}
+[23B] {#pl.85.23b}
 71. Ex ejusdem concilii decreto lucerna, et cereus paschalis, Sabbato sancto benedicantur 42 . Feria sexta majoris hebdomadae officio proprio gaudet, indulgentia postulatur, et crucis mysterium praedicatur 43 . Hymni humano ingenio compositi in officio divino recitantur 44 , in fine psalmorum Gloria et honor, etc., canitur 45 . Liber Apocalypsis a Paschate ad Pentecosten legitur 46 . Concilium Gerundense jejunio, et Litanias Pentecostes, et Kalendarum Novembrium instituit 47 , quorum in Missali Ximenii sunt missae propriae. Concilium Toletanum X instituit ut festivitas dominicae matris, die XV Kalendarum Januarii celebraretur 48 , quo die, etiam nunc in Missali Ximenii missam habet propriam. Concilium Bracarense II, concilium Emeritense, et sanctus Isidorus meminerunt de pecunia, quam, certis quibusdam diebus festivis, populus sacerdoti offerebat 49 , et Missalis Ximenii rubrica praecipit ut sacerdos, conversus ad populum, oblatam pecuniam recipiat.
 
 
-[0023C] {#pl.85.0023c}
+[23C] {#pl.85.23c}
 72. Missale Ximenii non modo observat ea quae circa ritus praescripserunt concilia Hispanica, verum etiam in orationibus doctrinam Catholicam ad mentem eorumdem constanter explicat, et frequenter peculiares illis loquendi modos adhibet [XV], sic Spiritum sanctum a Patre Filioque procedere, juxta vetustam Hispanorum doctrinam, distincte praedicat, sic hominem, pro natura humana, non raro usurpat, et Christum unum de Trinitate dicit, modum loquendi concilii Toletani IV secutum 50 . Denique ne quid Missali Ximenii deesset, quod Sacramentarii Gotho-Hispani proprium foret, in eo missae inveniuntur quae diebus festivis Circumcisionis Domini et Inventionis sanctae crucis celebrarent, quas leges Visigothorum observari mandaverant 51 .
 
 ### V. An liturgia Missalis Ximenii eadem sit atque Gallicana?
 
 
-[0024A] {#pl.85.0024a}
+[24A] {#pl.85.24a}
 § V. An liturgia Missalis Ximenii eadem sit atque Gallicana?
 73. Tertium argumentum quo probatur liturgiam Missalis Ximenii Gotho-Hispanam esse, in intima ejus similitudine cum Liturgia Gallicana positum est. Em. Bona 52 antea viderat missam Gallicanam eamdem esse atque Toletanam, sive Mozarabicam, et Mabillonius animadverterat missam Gallicanam eodem ritu celebratam fuisse quo Toletana seu Mozarabica celebrabatur 53 . Sane qui in Gallia saeculo IX vivebant, quando veteris Gallorum liturgiae memoria adhuc supererat, pro comperto habebant missam Mozarabicam Toletanorum veterem Galliae sacrificandi normam perfecte repraesentare. Quod adeo verum est ut Carolus Augustus Calvus, cupiens oculis, et auribus percipere discrimen, quod inter Missam Romanam, et Gallicanam intercedebat, a Sacerdotibus Toletanis Missam, suo ritu Mozarabico, coram se celebrari mandaverit, quemadmodum in Epistola, ad Clerum Ravennatem data, testatur: Usque ad tempora abavi nostri Gallicana Ecclesia aliter quam Romana vel Mediolanensis divina celebrabat officia sicut vidimus, et audivimus ab iis, qui ex partibus Toletanae Ecclesiae ad nos venientes sacra officia celebrarunt. Quae verba, ut scite notat Mabillonius, 54 consequentiam non haberent, nisi eadem fuisset Toletana atque Gallicana liturgia.
 
 
-[0024C] {#pl.85.0024c}
+[24C] {#pl.85.24c}
 74. Sed modo, inita comparatione, breviter ostendendum est liturgiam Missalis Ximenii cum antiqua Gallicana omnino convenire, ut hoc etiam indicio appareat eamdem Gotho-Hispanam esse. Primum itaque tam Galli quam Mozarabes missam a cantu inchoarunt, qui Gallis praelegere 55 , aut antiphona ad praelegendum dicebatur, Mozarabis vero, in Missali Ximenii dictum est officium ad missam [XVI]. Deinde in utraque liturgia, Gallicana scilicet et Mozarabica, hymnus Gloria in excelsis canitur 56 , aut canticum Zachariae Benedictus, quod Galli prophetiam nuncuparunt 57 . Hymnum aut canticum oratio consequitur, quae in Missali Ximenii proprio nomine caret, in libris Gallicanis collectio post prophetiam quandoque inscribitur 58 . Postea populus salutatur. Et, in utraque liturgia, formula qua sacerdos populum salutat eadem est, Dominus sit semper vobiscum 59 .
 
 
-[0025A] {#pl.85.0025a}
+[25A] {#pl.85.25a}
 75. In utraque liturgia tres leguntur Scripturae lectiones, una e Veteri, duae e Novo Testamento 60 . Et ante lectiones indicitur silentium 61 . In utraque hymnus puerorum post lectionem propheticam recitatur 62 , et responsorium sive, uti Mozarabes loquuntur, psallendo canitur 63 , post lectionem Evangelii concio habebatur, aut homelia, de qua apud sanctum Germanum titulus exstat 64 . Preces deinde et catechumenorum atque poenitentium dimissio consequebantur, de quibus meminit sanctus Germanus 65 , et in Missali Ximenii non levia supersunt vestigia tam precum quam missionis catechumenorum.
 
 
-[0025B] {#pl.85.0025b}
+[25B] {#pl.85.25b}
 76. Deinde, in utraque liturgia, fit oblatio munerum consecrandorum, panis nimirum et vini, et interim canitur sacrificium, quod sancto Germano sonum est 66 . Facta oblatione, lotisque sacerdotis, presbyterorum ministrorumque manibus, in utraque liturgia sacerdos confessionem, sive apologiam, faciebat 67 . Tum sacerdos, in utraque liturgia populum salutat, et, ad altare accedens, septem illas solemnes orationes, quibus liturgiae Gallicana, Gotho-Hispana, et Mozarabica praecipue constant, et ab aliis quibuscumque distinguuntur, devote recitabat. Harum orationum plura supersunt exemplaria in Missali Gothico, quod re ipsa Gallicanum est, et aliquot in Missali quod Gallicanum vetus inscripserunt, ut minime dubitandum sit quin eae orationes eumdem ordinem in liturgia Gallicana tenuerint, quem in Missali Ximenii retinuerunt. Harum prima in libris Gallicanis praefatio, aut praefatio missae denominatur 68 , in Missali Ximenii missa. Secunda in nostro alia oratio, in Missalibus Gallicanis collectio sequitur 69 . Tertia post nomina tam apud Mozarabes quam apud Gallos dicitur [XVII], quarta apud utrasque ad pacem 70 , quinta Gallis, aut contestatio, aut immolatio missae inscribitur, Mozarabis illatio. Ejus vero appendix utrisque post Sanctus 71 dicitur. Eique verba consecratoria elementorum subjiciuntur. In missis martyrum contestatio Gallorum, non secus ac illatio Mozarabum, earum res gestas et tormenta quae passi sunt commemorare solet, quemadmodum Hilduinus abbas, in vetustis Missalibus Gallicanis, observaverat 72 .
 
 
-[0026A] {#pl.85.0026a}
+[26A] {#pl.85.26a}
 77. Peracta elementorum consecratione, sexta oratio recitatur, quam Galli post mysterium, aut post secreta appellant 73 , Mozarabes post pridie. In utraque liturgia consequitur confractio dominici corporis, ut sanctus Gregorius Turonensis loquitur 74 , et interim, dum sacerdotes in ara illud confringunt, confractorium canitur 75 , et tandem septima oratio, quae Dominica est, recitatur, illique brevis oratio praemittitur, ante orationem Dominicam Gallis dicta, et subsequitur alia, quae iisdem post orationem Dominicam 76 nominatur. His absolutis, in utraque liturgia, fit commistio corporis et sanguinis Domini 77 , tum sacerdos populo benedictionem impertitur, qui voce diaconi prius monebatur ut se humiliaret benedictioni 78 . Data benedictione, canebatur quod Missali Ximenii ad accedentes inscribitur 79 , fit deinde communio; qua peracta, in utraque liturgia, orationes post communionem 80 recitantur, ac populus dimittitur. Plures alii ritus addi possunt, qui a Gallis pariter, atque a Gotho-Hispanis, et Mozarabibus usurpabantur, sed hactenus prolati sufficiunt ad probandum liturgiam Missalis Ximenii adeo similem esse veteri Gallicanae, ut una atque eadem, haud immerito, haberi possit.
 
 ### VI. Satis fit eorum difficultatibus qui opinantur liturgiam Missalis Ximenii diversam esse a Gallicana.
 
 
-[0026C] {#pl.85.0026c}
+[26C] {#pl.85.26c}
 § VI. Satis fit eorum difficultatibus qui opinantur liturgiam Missalis Ximenii diversam esse a Gallicana.
 78. Non ignoro viros quosdam eruditos opinatos esse liturgiam Mozarabicam nec Gotho-Hispanam neque Gallicam habendam esse. Nam, inquiunt, Galli in missa hymnum Gloria in excelsis olim non cantabant, sed canticum Zachariae, quod Mozarabes canere non solebant. Deinde Galli litaniam, sive Kyrie eleison in missa sua recitabant, praeter morem Gotho-Hispanorum. Praeterea Honoratus a Sancta Maria 81 non dubitavit asserere liturgiam Mozarabicam a Gallicana differre in collectis, [XVIII] in lectionibus, in canone missarum multarum, in Symbolo apostolorum, quod Mozarabes ante orationem Dominicam recitant, et in modo dividendi hostiam. Ad haec tamen facilis est et expedita responsio.
 
 
-[0027A] {#pl.85.0027a}
+[27A] {#pl.85.27a}
 79. Primum enim non satis constat an Galli in missa hymnum Gloria in excelsis recitaverint. De eo quidem hymno silet sanctus Germanus Parisiensis sive alius, quicunque fuerit, vetustus auctor, Explicationis missae Gallicanae. Sed cum alia plura omiserit, silentium ejus non evincit Gallos hunc hymnum in missa non cantasse, e contra Sacramentarium Bobiense, sub hoc titulo, Gloria ad missam decantanda, exhibet integrum hymnum Gloria in excelsis, etc. et duas orationes subjicit post hymnum recitandas 82 .
 
 
-[0027B] {#pl.85.0027b}
+[27B] {#pl.85.27b}
 80. Aiunt quidem Sacramentarium Bobiense, puram et putam liturgiam Gallicanam non exhibere. Quod sane verum est. At cum liturgiae Sacramentarii Bobiensis prima pars, quae ad finem usque contestationis pertingit, Gallicana sit, et hymnus Gloria utique ad hanc partem pertineat, dicendum videtur etiam Gallos hymnum Gloria in missa recitasse. Hanc conjecturam confirmant binae orationes post hymnum recitandae, in eodem Sacramentario appositae, nam ritu Gallicano, Gotho-Hispano, et Mozarabico hymnum oratio consequitur.
 
 
-[0027C] {#pl.85.0027c}
+[27C] {#pl.85.27c}
 81. Hac tamen in re erat fortasse quaedam disciplinae varietas, quae ob defectum librorum officialium, nobis satis perspecta non est, et aliae Ecclesiae Gallicanae hymnum Gloria cantabant, quod de iis qui Visigothorum imperio parebant, et conciliorum Hispaniae decretis regebantur, certum videtur; aliae vero, quandoque hunc hymnum cantabant, quandoque canticum Zachariae; et demum aliae hymnum angelicum, simul cum cantico Zachariae, in missis solemnibus cantare solebant.
 82. Quem morem tenuisse Gotho-Hispanos et antiquiores Mozarabes, mihi credibile est. Recentiores autem Mozarabes, in missa brevitatem secuti, canticum Zachariae frequenter omittere coeperunt, et modo, paucis exceptis, in missis id omnino non canunt.
 
 
-[0027D] {#pl.85.0027d}
+[27D] {#pl.85.27d}
 83. Ad ritum canendi Kyrie eleison quod attinet, in eo discrimen inter liturgiam Gallicanam et Mozarabicam fundari non potest, nam ritus Gallicanus non est, sed concilii decreto 83 ab Italia et ab urbe Roma translatitius. Praeterea Mozarabes antiquiores in missa Kyrie eleison repetebant, cum preces diaconicae dicerentur. Et recentiores Mozarabes in quibusdam missis Kyrie eleison aliquoties dicunt.
 
 
-[0028A] {#pl.85.0028a}
+[28A] {#pl.85.28a}
 84. Iisdem de causis discrimen inter liturgiam Mozarabicam et Gallicanam constitui nequit in Symboli recitatione, nam valde credibile est Gallos, non secus atque Gotho-Hispanos Symbolum in missa recitasse, saltem in quibusdam Ecclesiis, exstat enim, apud Martenium 84 homilia quaedam de dedicatione templi, [XIX] quam eruditus Editor sancto Caesario Arelatensi tribuit, in qua mentio fit Symboli, Credo in unum Deum Patrem omnipotentem, in missa recitari soliti. Deinde ritus recitandi Symboli in missa, peculiari concilii Toletani III decreto 85 institutus fuit, istiusmodi autem ritibus translatitiis accidebat ut Ecclesiae quae decretis conciliorum, a quibus suscepti aut instituti fuerant, non parebant, pro suo libito eos vel rejicerent, vel admitterent. Quare varietas, ab ejusmodi ritibus orta non sufficit ad probandum Gallos liturgiam habuisse diversam a Gotho-Hispana sive Mozarabica.
 
 
-[0028B] {#pl.85.0028b}
+[28B] {#pl.85.28b}
 85. Porro animadvertendum Gotho-Hispanos non recitasse in missa Symbolum apostolorum, ut scribit Honoratus a Sancta Maria 86 , sed Symbolum Constantinopolitanum, uti ex concilio Toletano III patet, illudque idem est, quod sanctus Isidorus 87 , aliique, Nicaenum appellarunt. At, inquit 88 , Mozarabes hostiam in novem partes dividunt, quod Galli minime faciebant.
 
 
-[0028C] {#pl.85.0028c}
+[28C] {#pl.85.28c}
 86. Sed velim scire an vir eruditus nos docere possit in quot partes Galli antiquitus hostias partiri solebant? Hoc igitur primum ostendat, et tum in fragmentorum numero discrimen liturgiarum ponat.
 87. Quod idem ait 89 liturgiam Gallicanam in collectis, in lectionibus, in canone multarum missarum, a Mozarabica discriminari, ad rem non est, quaestio enim hic instituitur de liturgiarum Galliae et Hispaniae concordia, aut diversitate, non autem de Missalium et Lectionariorum (sive illa Gallicana, sive Gotho-Hispana fuerint) varietate et discrepantia.
 88. Utique eruditus critices doctor optime noverat in eadem liturgia, Missalium, Sacramentariorum, Lectionariorum, aliorumque librorum liturgicorum diversitatem inveniri, non enim ignorabat Sacramentaria Gregorianum, Gelasianum et Leonianum, non modo in numero et prolixitate orationum missarumque, sed in verbis etiam atque in contextu discrepare, quin plures admittendae sint liturgiae Romanae, ab invicem, pro Missalium numero, dissentientes. Noverat quoque unam esse liturgiam Constantinopolitanam, etsi missa Chrysostomi diversa quandoque sit a Basiliana; unam esse liturgiam Syriacam in tanta varietate Anaphorarum; unam esse Copticam, unam Alexandrinam, quamvis missae sancti Marci, sancti Basilii, sancti Cyrilli, et sancti Gregorii, in multis dissentiant. Unam denique fuisse liturgiam Gallicanam, quamvis libri Missales et Lectionarii frequenter non concordabant, uti ex iis qui adhuc supersunt conjicere licet.
 
 
-[0029A] {#pl.85.0029a}
+[29A] {#pl.85.29a}
 89. Quamvis igitur Missale Mozarabum in orationibus et in lectionibus Scripturarum non raro dissentiat a Missali Gallo-Gothico [XX], et a Lectionario Luxoviensi, non inde consequitur hos libros ad diversas liturgias pertinuisse, aut Gallicanam, Gotho-Hispanam, et Mozarabicam unam eamdemque liturgiam non fuisse. Nam, cum in Missali Gallo-Gothico idem typus liturgicus inveniatur, qui in Missali Mozarabum Ximenii, et in utroque Missali deprehendatur idem numerus, idem ordo, eademque dispositio orationum, lectionum, actionumque liturgicarum, ambo hi libri censendi sunt ad unam eamdemque liturgiam pertinere, quae in Gallia olim atque in Hispania usu et praxi Ecclesiarum recepta fuit. E diversitate autem Missalium id unum legitime colligi potest eas a diversis auctoribus fuisse compositas.
 
 
-[0029B] {#pl.85.0029b}
+[29B] {#pl.85.29b}
 90. Denique, quod addit 90 , liturgiam Gallicanam in canone multarum missarum a Mozarabico discriminari, plane fallitur: nam missae Gallicanae, et Mozarabicae canonem omnino non habent, in ea vocis acceptione qua utimur cum de missa Romana sermo est. Oratiuncula illa Adesto, adesto, Jesu bone, etc., manifestum est recentiorum Mozarabum additamentum, nec nomen canonis meretur. Perperam etiam aliqui nomine canonis donarunt orationem post Sanctus, quae appendix illationis dici debet.
 
 ### VII. Respondetur iis qui aiunt liturgiam Missalis Ximenii vitiatam esse.
 
 
-[0029C] {#pl.85.0029c}
+[29C] {#pl.85.29c}
 § VII. Respondetur iis qui aiunt liturgiam Missalis Ximenii vitiatam esse.
 91. Majoris est momenti alia accusatio, liturgiam Mozarabicam missalis Ximenii adeo vitiatam esse, ut eadem dici nequeat atque Gotho-Hispana. Hanc accusationem prae caeteris magna eruditionis specie promovet P. Petrus Le Brun 91 . Quae alii sparsim scripserant in unum congerit, suisque observationibus auget et illustrat.
 
 
-[0029D] {#pl.85.0029d}
+[29D] {#pl.85.29d}
 92. At quid tandem opponit? scilicet, presbyteros Mozarabicos, priusquam sacras vestes induant, dicere Ave, Maria; quando ad aram accedunt, primum dicere Ave Maria, ac deinde confessionem facere; ab ara, absoluta missa, recessuros, dicere Salve, Regina; quando amictum induunt, dicere Impone, Domine, etc. (amictus, inquit, tempore Leandri et Isidori in usu non erat); facta elementorum consecratione, hostiam et calicem tectum filiola elevare; tempore Adventus omitti cantum hymni Gloria in excelsis; Missale mutationem quamdam passum esse in oratiuncula Adesto, adesto, Jesu bone, quae praecedit consecratoria Christi verba; omnes ferme rubricas Dominicae Palmarum, feriae quintae, et sextae majoris hebdomadae e Missali Romano-Toletano depromptas esse; in Missali Ximenii desiderari rubricam hanc [XXI], quam Etherius et Beatus retulerunt 92 : cum Evangelium a levita super altare levatur, primum dicitur LAUS TIBI, et ab omnibus respondetur LAUS TIBI, DOMINE REX AETERNAE GLORIAE; hanc aliam rubricam: Quando chorus dicit PACEM MEAM accipiat sacerdos pacem de patena . . . et det eam diacono, vel puero, et puer det populo, additam fuisse Missali, postquam pax dari coepta est tabella quadam, quae porta pace Hispanis nuncupatur; formam hymni Gloria in excelsis quae in Missali Ximenii legitur desumptam esse e Missali Toletano; demum, teste Roblesio 93 , Missale Mozarabum inscriptum fuisse Missale mistum, quia mandante Ximenio pleraque recentiora, Mozarabibus ignota, fuerunt immista, quae e Missali Toletano desumpserant.
 
 
-[0030B] {#pl.85.0030b}
+[30B] {#pl.85.30b}
 93. Haec sunt, quae Missali nostro opponit eruditus Le Brun, et quae ab aliis passim objici solent. Quibus ipse nonnulla adjeci. Si quid enim offendi quod a ritibus Gotho-Hispanis discrepare videbatur, in notis indicavi. Haec tamen integritati liturgiae Missalis Ximenii non ita nocent, ut Gotho-Hispana dici nequeat. Quidquid enim Mozarabes innovarunt, id omne aut in paucis missis, aut in rubricis quibusdam reponendum est, ac missae Mozarabicae omnes formam genuinam liturgiae Gotho-Hispanae retinuerunt, nec una est earum quae ordinem Romanum aut Ambrosianum sectetur.
 
 
-[0030C] {#pl.85.0030c}
+[30C] {#pl.85.30c}
 94. Rubricae vero quas tanquam recentes objiciunt, et minus multae sunt, maxime si cum tota mole missalis conferantur, et integritati ritus Gotho-Hispani parum officiunt. Quod ut clarius pateat, rubricas has in classes aliquot divido.
 95. Et in prima classe eas rubricas colloco, quae vetustos ritus Gotho-Hispanos ad memoriam revocant, quorum reliquiae quaedam sunt, qui certe antiquitati Missalis ejusque liturgiae integritati minime obsunt, imo quodammodo prosunt. Ejusmodi est rubrica illa qua in missa votiva omnimoda, et in missis defunctorum sacerdos monetur ut post sacrificium dicat Kyrie eleison, et chorus, ut respondeat Christe eleison, Kyrie eleison, quae vestigia quaedam retinuit precum fidelium, in quibus ad singulas diaconi petitiones, populus, elata voce, respondebat Kyrie eleison, et Christe eleison.
 
 
-[0030D] {#pl.85.0030d}
+[30D] {#pl.85.30d}
 96. Secundae classis rubricae ad missas privatas pertinent, ad eas scilicet quas presbyter sine ministrorum apparatu faciebat, ejusmodi sunt quae monent presbyterum ut ipse dicat Oremus, ipse Aures ad Dominum, ipse Evangelium, Apostolum, et prophetam legat, aliaque dicat et faciat quae in missa solemni diaconorum erant. Hae autem rubricae ferme omnes antiquae sunt. Nam sacerdotes Gotho-Hispani, cum sine ministris sacra facerent, ipsi ea agebant quae in missa solemni diaconus faciebat.
 
 
-[0031A] {#pl.85.0031a}
+[31A] {#pl.85.31a}
 97. Praetereundum non est Missalia mista, sive plenaria, quale est Missale Ximenii, praecipue ad usum sacerdotum qui sacra privatim faciebant; [XXII] composita fuisse, aut eorum qui ecclesiis ruralibus et tenuioribus deserviebant, quibus librorum sacrorum copia et ministrorum apparatus deficiebat.
 98. In missis autem privatis cum non fieret concio, nec publicorum poenitentium, et catechumenorum dimissiones, de concione, de precibus pro poenitentibus, cum illis manus imponerentur, et de eorum et catechumenorum prostratione, atque ab ecclesia ejectione, in libris Missalibus plenariis raro fit mentio. In hujusmodi libris raro etiam preces diaconicae inveniuntur, nam diaconus, quando ejusmodi missis inserviebat, inferioris clerici munere fungebatur.
 
 
-[0031B] {#pl.85.0031b}
+[31B] {#pl.85.31b}
 99. In missa Gotho-Hispana, et in Mozarabica antiquitus semel tantum Eucharistia elevabatur post dictum Te praestante 94 , semel etiam fiebat apologia, seu confessio 95 , et semel fiebat commemoratio vivorum, et defunctorum, et semel sacerdos dicebat Introibo ad altare Dei, etc. At recentiores Mozarabes in missa sua bis dicunt Introibo, semel, more Romano, prius quam sacerdos ad altare ascendat. et iterum, more Gotho-Hispano, priusquam illationem incipiat. Similiter bis confessionem faciunt, primum ritu Romano, priusquam sacerdos ad altare ascendat, et iterum, ritu Gotho-Hispano, antequam oratio missa dicitur. Bis quoque Eucharistiam in missa attollunt, ut adoretur a populo, primum ritu recentiore, statim facta consecratione, elevant corpus et sanguinem Domini, et iterum ritu vetusto Gotho-Hispano; post ea verba, Te praestante, etc., panem sanctum altius elevant. Vivorum denique et mortuorum bis commemorationem faciunt, primum ritu Gotho-Hispano, dum nomina recitantur, et oratio post nomina dicitur, et rursus, fracto corpore Domini, priusquam dicatur oratio Dominica, recentiore quodam instituto, fit memento pro vivis et priusquam communicent, tenentes manu particulam Gloria, faciunt memento pro mortuis. Jam vero tertiae classis sunt rubricae omnes quae praeter morem Gotho-Hispanum dirigunt hanc iteratam ejusdem caeremoniae actionem. Hae vero ubric ae non multum nocent integritati liturgiae nostrae, siquidem ritus quos dirigunt antiqui sunt, quamvis extra locum antiquum iterato perficiantur.
 
 
-[0031D] {#pl.85.0031d}
+[31D] {#pl.85.31d}
 100. Quarta classis eas rubricas complectitur, quae caeremonias quasdam recentiores ita dirigunt, ut more antiquo fiant. Ad hanc classem pertinent benedictiones candelarum, die Purificationis, et Cinerum, feria quarta, in capite jejunii, earumque rubricae. Sed neque hae officiunt prisco ritui Gotho-Hispano: nam cum formam vetustam benedicendi retineant, ad liturgiam Gotho-Hispanam pertinere censendae sunt.
 
 
-[0032A] {#pl.85.0032a}
+[32A] {#pl.85.32a}
 101. Quinta classis eas habet rubricas recentiores, quibus orationes Missalis contradicunt. Dolendum sane has e Missali sublatas non fuisse, [XXIII] cum typis ederetur. Nihilominus antiquitati liturgiae Missalis nostri parum nocent, secum enim, ut ita dicam, suum deferunt antidotum: ejusmodi sunt rubricae officii sabbati sancti, quae praecipiunt ut benedicantur quinque granathuris cereo infigenda 96 ; ut Diaconus ipse de lucerna accendat cereum 97 . Quibus apponitur oratio quae inscribitur Benedictio cerei, 98 e qua habemus cereum Gotho-Hispanum e cera alba duntaxat et papyro fuisse compositum 99 . Illi vero rubricae quae monet diaconum ut cereum accendat contradicit oratio ad benedicendos diacones 100 , et ea qua benedicitur cereus priusquam in ecclesiam deferatur 101 , in qua sacerdos ait se cereum accendisse. Eodem revocanda est rubrica illa qua prohibetur ne in missa Coenae dominicae pax detur, et ne presbyter accipiat pacem, cui contradicit oratio ad pacem, quae praecedit 102 , et oratio ad orationem Dominicam, quae in eadem missa consequitur 103 , et, quod magis mirandum, illi opponitur antiphona Pacem meam, etc., quam eadem rubrica mandat, ut cantetur 104 . Quorsum enim praescribitur ut cantetur antiphona illa quae in missa tunc solum cantari solet, quando pax datur 105 , si in hac missa pax omnino non detur?
 
 
-[0032C] {#pl.85.0032c}
+[32C] {#pl.85.32c}
 102. Demum classis ultima recentiorum rubricarum iis constat quibus orationes actionesque diriguntur, quae missam aut praecedunt, aut consequuntur. Ejusmodi sunt quae praescribunt orationes recitandas a sacerdote quando sacras vestes induit, et eas quas recitat antequam ad altare ascendat, et quas, absoluto sacro, recitat ab altari recedens. Haec autem antiquitati Missalis Ximenii parum nocent, quemadmodum nec impediunt quominus liturgia Romana antiqua sit, et Gregoriana; nam se ipsas statim produnt et quodammodo extra liturgiam sunt.
 
 
-[0032D] {#pl.85.0032d}
+[32D] {#pl.85.32d}
 103. His ita distributis, ad singulas oppositiones P. Le Brun expedita est et facilis responsio. Et primum opponit rubricam qua praescribitur ut presbyter ter aut quater dicat Ave, Maria, antequam sacras vestes induat, et rursus, antequam confessionem faciat, Ave, Maria dicat. Sed hae rubricae quae circa illa versantur quae missam praecedunt et consequuntur, ad liturgiam stricte non pertinent, suam novitatem satis clare produnt, ne liturgiae noceant; ille certe infans in rebus liturgicis dicendus erit qui putaret hosce ritus Gotho-Hispanos esse. Demum si ejusmodi orationes non ita liturgiae Romanae nocent, ut [XXIV.] Gregoriana dicenda non sit, nec liturgiae Missalis Ximenii obesse possunt, ut Gotho-Hispana minime censeatur.
 
 
-[0033A] {#pl.85.0033a}
+[33A] {#pl.85.33a}
 104. Quod addit amictum inter vestes sacerdotales tempore Leandri et Isidori locum non habuisse, quaestionem de vocabulo instituit. Nam de re Ordo Romanus antiquissimus, Missale nostrum, et sanctus Germanus Parisiensis 106 ostendunt Romanos, Gallos et Hispanos, inter vestes sacerdotales unam habuisse qua collum tegebant et humeros. Hanc Ordo Romanus, et Missale Mozarabum 107 anaboladium nuncupant, quam vocem Romani Ordines amictum interpretantur 108 , et apud Mozarabes, ab anno 1050, amictus inter vestes sacerdotis recensebatur 109 .
 
 
-[0033B] {#pl.85.0033b}
+[33B] {#pl.85.33b}
 105. Scite animadvertit P. Le Brun recentiorem esse rubricam qua prohibetur ne diebus Dominicis et festivis Adventus hymnus Gloria in excelsis cantetur in missa 110 , at haec ad eam classem rubricarum pertinet cui orationes contradicunt, illi enim clare opponuntur orationes quas recentiores Mozarabes in missis Adventus recitant, quae probant ritum omittendi hymnum Gloria inepte ab iis susceptum fuisse.
 106. Male autem contendit P. Le Brun formam hymni Gloria, quae in Missali Ximenii exstat, recentiorem esse, atque e Missali Romano-Toletano depromptam. Variae hujus hymni Editiones, inter se non nihil discrepantes, antiquitus circumferebantur, quarum quae primaeva sit difficile dictu est, cum omnes in Codicibus antiquis inveniantur. Ea vero hymni Gloria formula, quae in Missali Ximenii legitur, exstat in antiquo Codice Vaticano, e quo eam edidit em. Thomasius 111 , eamdem exhibet Sacramentarium Bobiense 112 , eamdemque e Codicibus Anglicanis edidit Usserius 113 ; quibus probatur hanc hymni formulam vetustam esse, eaque Hispanos, Gallos et Anglos olim usos esse.
 
 
-[0033C] {#pl.85.0033c}
+[33C] {#pl.85.33c}
 107. At, inquit eruditus Le Brun, formula hymni Gloria, quae in Breviario Mozarabum adhibetur, diversa est ab ea quae in Missali legitur. Non abnuo, sed inde male colligit formulam Missalis aut recentem esse, aut minus antiquam formula Breviarii. Nam utraque antiqua, et utraque apud Gotho-Hispanos usitata.
 
 
-[0033D] {#pl.85.0033d}
+[33D] {#pl.85.33d}
 108. Deinde P. Le Brun, tanquam recentem culpat rubricam qua praecipitur ut, prolatis verbis consecratoriis, elevetur corpus Domini, et calix, tectus filiola 114 , at certe non ignoravit ritum elevandi Eucharistiam, in missa, ut a populo videri et adorari queat, vetustum esse, et ex iis qui in Occidentis pariter et Orientis liturgiis inveniuntur 115 . Quod vero statim post consecrationis verba elevari praecipiatur, [XXV] ad eas rubricas revocatur quae, recentiori usu, ritum antiquum, semel tantum in missa peragi solitum, iterum, extra locum antiquum, fieri mandant. Olim enim in missa Gotho-Hispana, et Mozarabica corpus Christi semel attollebatur, nunc vero, et ab aliquot saeculis, bis elevatur, tam in missa Mozarabica, quam in Romana. Cujus rei causa, ut omnes norunt, ab haeresi Berengarii petenda est, ad quam aperte damnandam in Gallia primum institutum fuit ut, prolatis consecrationis verbis, illico corpus et sanguis Domini, a populo adoranda, attollerentur a sacerdote, eumque ritum aliae ecclesiae susceperunt. Hispani, anno 1255, in concilio Valentino 116 , et anno 1323, in concilio Toletano, praecepere ut corpus et sanguis Christi, statim post consecrationem, elevarentur. Quibus decretis Mozarabes obtemperarunt, et simul priscam consuetudinem elevandi corpus Domini, ad ea verba, Fidem quam corde credimus ore autem dicamus 117 , quae Symboli recitationem praecedunt, constanter retinuerunt.
 
 
-[0034B] {#pl.85.0034b}
+[34B] {#pl.85.34b}
 109. Quod vero calicem filiola tectum elevent, non est ritus recens, ut P. Le Brun opinatus est, sed plane vetustus, non quidem Gotho-Hispanus, sed Romanus, ut alibi ostendo 118 .
 
 
-[0034C] {#pl.85.0034c}
+[34C] {#pl.85.34c}
 110. Non abnuo oratiunculam Adesto, adesto, Jesu bone, etc., a Mozarabis, inter orationem post sanctus, et verba consecratoria adjectam esse, ut bene monet P. Le Brun, qui etiam animadvertit voces post pridie in Missali Ximenii desiderari; at harum vocum defectum titulus ipse orationis, quae consecrationem consequitur, et quae constanter post pridie inscribitur, aperte indicat. Imo etiam indicat oratiunculam Adesto, praeter morem antiquum, quo verba consecratoria extremis vocibus orationis post Sanctus connectebantur, a Mozarabis adjectam fuisse. Adeoque defectus hic et interpolatio ad classem eorum revocari debent, quibus orationes Missalis contradicunt.
 111. Recte etiam animadvertit P. Le Brun in Missali nostro non legi illud, Laus tibi, etc., quae dicebantur quando diaconus Evangelium de altari tollebat. Sed cum hic ritus sit missarum solemnium, non erat cur Missali misto inferretur. Nam, ut dixi, ejusmodi Missalia praecipue excogitata et compacta fuerint in usum presbyterorum, qui privatas missas celebrabant, in quibus Evangelium non tollitur de altari, nec a diacono, sed a presbytero celebrante, in ipso altari, legitur. Unde, cum in missa privata diaconus suo munere non fungatur, nec illud, Laus tibi, etc., dicatur, non erat cur in Missali nostro huic rubricae locus fieret.
 
 
-[0035A] {#pl.85.0035a}
+[35A] {#pl.85.35a}
 112. P. Le Brun etiam contendit rubricam hanc: Interim dum chorus dicit, PACEM MEAM, accipiat sacerdos pacem de patena, et, dicendo sic: HABETO OSCULUM DILECTIONIS, UT APTUS SIS SACROSANCTIS MYSTERIIS DEI, statim dat pacem diacono, vel puero, [XXVI] et puer populo 119 , Missali Mozarabum illatam fuisse postquam pax dari coepta est tabella quadam quae parta pace Hispanis denominatur. Idem locus Missalis nostri, in nova Editione Glossarii latini domini du Cange, voce Pax citatur, ad probandum tabellam qua pax datur etiam pacem denominari. At non video cur in hac rubrica vox pax aliud significare debeat quam osculum, aut amplexum pacis, quam sacerdos de patena accipiebat, et diacono, vel puero, eum amplectendo, tradebat, et puer populo dabat, proximum sibi astantem amplectendo.
 
 
-[0035B] {#pl.85.0035b}
+[35B] {#pl.85.35b}
 113. At, quod P. Le Brun animadvertisse debuit, apud Gotho-Hispanos, et Mozarabes antiquiores, sacerdos celebrans pacem a nemine accipiebat, et nemini dabat. Nam, ut in notis monui 120 , initium dandae pacis a diacono erat 121 , qui populo praecipiebat ut inter se pacem facerent 122 , et, osculando digniorem, pacem episcopis, presbyteris et diaconis, altari astantibus ipse dabat.
 114. Prolixiorem discussionem requirit alia P. Le Brun oppositio, asserentis omnes ferme rubricas Dominicae Palmarum, feriae quintae, sextae, et Sabbati majoris hebdomadae, quae in Missali nostro inveniuntur, desumptas esse a Missali Romano, quo, tempore cardinalis Ximenii, Ecclesia Toletana utebatur, quae accusatio non alia magis efficaci ratione infringi ac dilui posse videtur quam enumerando ritus Gotho-Hispanos qui in Missalis Ximenii Missis iis diebus recurrunt. Primo igitur titulus Dominicae in Ramis palmarum 123 ; secundo oratio Domine, Jesu, qua flores et rami benedicuntur, crebris responsionibus intersecta; tertio oratio Dominica, in fine illius orationis recitata; quarto benedictio, cui praemittitur Humiliate, quinto illud Sparsit nos ex officio ad benedicendum aquam aspersionis desumptum; omnia Gotho-Hispana sunt. Quae autem sequuntur usque ad initium missae, quibus praecipue innititur assertio P. Le Brun, formam saltem Gotho-Hispanam retinuerunt.
 
 
-[0035D] {#pl.85.0035d}
+[35D] {#pl.85.35d}
 115. Nam ultima oratio, Alme Pater omnipotens, etc., quae Gotho-Hispana videtur, de cantu aperte meminit 124 . Processionem quoque, ut triumphalem Christi Domini in urbem Hierosolymitanam ingressum repraesentarent, Gotho-Hispanos instituisse, valde credibile est.
 
 
-[0036A] {#pl.85.0036a}
+[36A] {#pl.85.36a}
 116. At, inquis, hymnus Gloria, laus et honor, Gotho-Hispanus non est, nec ritus percutiendi fores clausas ecclesiae antiquus haberi debet [XXVII]. Non diffiteor hymnum Gloria, laus et honor, post eversionem imperii Visigothorum compositum fuisse 125 , at inde non consequitur Gotho-Hispanos hymnum aliquem alium, aut psalmos, in Christi Domini laudem, hac die, non cantasse, pro quibus Mozarabes hymnum Gloria, laus et honor, cantare coeperunt. Nec disputo de antiquitate ritus claudendi fores ecclesiae, easque hac die pulsandi, quamvis de hujus consuetudinis vetustate P. Le Brun non assentiar. Esto haec caeremonia recentior sit, quid sola faciet inter tot ritus antiquos?
 
 
-[0036B] {#pl.85.0036b}
+[36B] {#pl.85.36b}
 117. Nam praeter mox recensitos, sexto illud, Erigite vos, post primam prophetiam dictum; septimo rubrica praescribens ut fiat sermo ad populum, ante lectionem Apostoli; octavo illud, Symbolum nemo scribat; nono, illud, Signate vos, et respondete; decimo, illud, Submissa voce, ter repetitum, ad duplicem Symboli repetitionem, et ad brevem exhortationem de retinenda fide, pertinens, antiqua sunt, et Gotho-Hispana, quibus si addatur hac die passionem Domini non legi, nec minorem doxologiam Gloria et honor Patri, etc., omitti, omnesque ritus consueti missae Mozarabicae adjiciantur, facile erit dijudicare, quantum a vero ii aberrant, qui auctoritate P. Le Brun nitentes, opinantur ritus majoris hebdomadae Missalis Ximenii omnes ferme recentiores esse.
 
 
-[0036C] {#pl.85.0036c}
+[36C] {#pl.85.36c}
 118. Neque puto ad hoc fusius ostendendum opus esse particulatim ire per omnes ritus, et caeremonias feriae quintae in Coena Domini, feriae sextae in Parasceve, et Sabbati sancti. Sufficit animadvertere officium feriae quintae in Coena Domini, dempta rubrica illa qua praecipitur ut pax non detur (cui oratio ad pacem, et illa ipsa rubrica contradicit, ut superius indicavi) Gotho-Hispanum esse; caeremoniam deferendi Eucharistiam ad conditorium, quod sepulcrum appellant, a Mozarabibus additam esse, nihil tamen habere quod ritibus Gotho-Hispanis opponatur.
 119. Officium diei Veneris sancti, dempta missa praesanctificatorum, quae etiam ritu Mozarabico celebratur, Gotho-Hispanum est. Alibi dixi 126 caeremoniam adorationis crucis, die Veneris sancto, antiquam esse, non tamen Gotho-Hispanam, aut Gallicanam. Sed re melius perpensa, suspicor Gotho-Hispanos officium hujus diei ab adoratione crucis, vel, ut ipsi loquebantur, a salutatione ligni dominici inchoasse, quemadmodum indicat oratio, O crux sancta, a qua officium incipit. Caeremonia igitur adorationis crucis, quae nunc, non initio officii, sed post indulgentias, peragitur, antiqua habenda est, et Gotho-Hispana, quamvis a Mozarabibus recentioribus loco suo mota fuerit, ut ad consuetudines Ecclesiae Toletanae sese magis accommodarent. Popule meus, etc., a Gotho-Hispanis olim canebatur, et adhuc. in Breviario a Mozarabibus canitur.
 
 
-[0037A] {#pl.85.0037a}
+[37A] {#pl.85.37a}
 120. Sed, inquit P. Le Brun, rubrica qua praecipitur ut diaconus et subdiaconus, missae praesanctificatorum ministraturi [XXVIII], dalmaticas nigras induant, recentior utique est, nam tunica subdiaconi dalmatica nominatur, quod recens est, fateor, imo adeo recens, ut ne nunc quidem tunica subdiaconi proprie dalmatica dicatur. At ille hoc unico exemplo male probat caeteros ritus Missalis Ximenii, qui ad officia sanctioris hebdomadae pertinent, omnes ferme recentiores esse; nonne aequum magis fuisset oscitantiam et festinationem amanuensis accusare, qui debebat scripisse et diaconus dalmaticam, subdiaconus tunicellam nigras accipiat, aut certe ignorantiam scriptoris? Nam, cum subdiaconi tunica, manicis duntaxat, quae nonnihil strictiores sunt, a diaconi dalmatica, discriminetur, facile erat scriptori minus accurato dalmaticam pro Tunicella accepisse. Sed quid, si antiquitus etiam subdiaconi dalmatica induebantur, ut vir eruditus Josephus Vicecomes opinatur 127 ? Utique dicendum errasse eruditum Le Brun, qui consuetudinem antiquam novitatis accusavit?
 
 
-[0037B] {#pl.85.0037b}
+[37B] {#pl.85.37b}
 121. Nihilominus, inquiunt, negari non potest Eugenium de Robles, Toleti, apud sanctum Marcum, parochum Mozarabicum tradidisse Missale Mozarabicum, cum typis ederetur, jussu cardinalis Ximenii interpolatum fuisse; sic enim scribit 128 : notandum vero in impressione Missalis Mozarabici, quam fieri jussit cardinalis Franciscus Ximenius, Archiepiscopus Toletanus, et in translatione textus Gothici in Latinum, eum addidisse, plerosque e sanctis officii Toletani veteris, et sanctis Mozarabicis miscuisse, apposuisse etiam missae generalem confessionem, cum oratione adorationis crucis, caeterasque orationes, quae ante introitum dicuntur, et SALVE in fine missae, et quia haec et pleraque alia adjecit, ideo Missale hanc inscriptionem habet MISSALE MISTUM, etc. et infra 129 : Hinc sequitur plerosque sanctos, aut majorem eorum partem, de quibus dicitur Commune sanctorum, adjectos fuisse et immistos a Francisco cardinale Ximenes, in translatione textus Gothici in Latinum sermonem. Haec ille, unde concludunt, si Roblesio fides, fateri necesse esse cardinalem Ximenium Missale ritibus et sanctis Toletanis interpolasse, adeo ut Missale Mozarabum typis editum nec Gotho-Hispanum, nec Mozarabicum dici debeat.
 
 
-[0037D] {#pl.85.0037d}
+[37D] {#pl.85.37d}
 122. Sed multa sunt quae vim hujus argumentationis infringunt. Et primum concedatur, Ximenium suo Missali eas omnes orationes inseruisse quae introitum, sive officium ad missam, praecedunt, demus etiam eum sanctos plurimos Toletanos sanctis Mozarabicis addidisse, num inde sequitur Missale Mozarabum Ximenii Sacramentarium Gotho-Hispanum non esse? Haud puto. Nam si similia, imo plura additamenta non efficiunt ut Missale Romanum sancti Pii Quinti dici nequeat Sacramentarium Gregorianum [XXIX], ut ipse P. Le Brun aperte docet 130 ; quid est cur dicamus Missale Ximenii Sacramentarium Mozarabicum haberi non posse?
 
 
-[0038A] {#pl.85.0038a}
+[38A] {#pl.85.38a}
 123. Praeterea, unde habuit Roblesius cardinalem Ximenium haec omnia Missali Mozarabum addidisse? Inquis: Nemo negare potest orationes istas, quas distincte nominat Roblesius, in Missali Mozarabum inveniri. Esto, at inde non sequitur eas cardinalem Ximenium adjecisse. Quid si a sacerdotibus Mozarabibus ante episcopatum Ximenii additae fuerint? Roblesius asserit quidem pleraque additamenta facta fuisse Missali in translatione textus Gothici in Latinum. At non indicat unde ista anecdota habuerit. Ipse non interfuit Editioni Missalis, sed centum et amplius annos post editum Missale haec de additamentis a Ximenio factis, in Historia de Vita et rebus gestis ejusdem cardinalis, Toleti, anno 1004, Hispanice edidit, nec ullum se antiquiorem laudat scriptorem, qui asseruerit Missale Mozarabum a cardinali Ximenio fuisse interpolatum.
 
 
-[0038B] {#pl.85.0038b}
+[38B] {#pl.85.38b}
 124. Rerum quoque ignorantia, qua Roblesium laborasse ex hoc ipso loco apparet, ejus auctoritatem valde minuit. Non enim intellexit titulum Missalis misti, nec noverat ritus faciendi confessionem in missa 131 , et salutandi crucem in ara positam 132 , antiquos esse. Videtur etiam opinatus Missale et Breviarium Mozarabum lingua Gothica fuisse composita, ut interprete opus fuerit, qui textum Gothicum in Latinum transferret. Liturgiam Romanam, quam Ecclesia Toletana, saeculo XI ad finem vergente, susceperat, officium vetus Toletanum appellat. Asseritque Ximenium Missali suo adjecisse plerosque e sanctis officii Toletani veteris, et sanctis Mozarabicis miscuisse, quae verba plane falsa sunt, nisi alludant ad Kalendarium Missali Ximenii praemissum, quod ad Missale nihil pertinet, et nisi nomine officii Toletani veteris intelligatur liturgia Romana, tempore Alphonsi VI, Toleti suscepta. Nam manifestum est, ut examinanti patebit, Missale Ximenii ne unam quidem missam recentioris sancti habere, aut quem Ecclesia Gotho-Hispana prisco more non coluit.
 
 
-[0038D] {#pl.85.0038d}
+[38D] {#pl.85.38d}
 125. Demum Alphonsus Ortiz, quem cardinalis Ximenius Editioni Missalis et Breviarii praeposuerat, omnem fidem narrationi Roblesii detrahit; is enim, in epistolis dedicatoriis Missali et Breviario praemissis, Ximenium alloquens, quid sibi mandatum fuerat, et quid in Editione Missalis et Breviarii praestiterat, candide exponens, sibi mandatum fuisse scribit, ut antiquitatem intactam praeservaret 133 , non modo in sententiis, sed in vocibus etiam, atque litteris, ne quid eorum quae in manuscriptis Codicibus legebantur demeret, neve mutaret, sed quae in vetustis monumentis litteris Gothicis exarata fuerant, [XXX] ea totidem verbis, litteris vulgaribus, fideliter transcripta, typis edenda curaret. Et quandoquidem in vetustis Codicibus quaedam inveniuntur temporis injuria deleta, Ximenius praeceperat ne Ortisius ista temere suppleret, sed, ubi supererant fugientium litterarum vestigia, styli non mutato ductu 134 , ut locum reficeret; ubi vero ne litterarum quidem vestigia remanserant, ut, enucleata veritate, collato scilicet cum sociis studio, aliisque Codicibus inspectis, lacunam restauraret. Quae optimi cardinalis mandata profitetur Ortisius se, magno cum labore ac summa fide exsecutum esse, vitia quaedam orthographiae se emendasse, fugientium manuscriptorum librorum characteres, in veteres litterarum ductus novo atramento immisso, revocasse, sententias et voces distinxisse, dispersa Breviarii officia in unum collegisse 135 atque coordinasse testatur. Aliud quidquam praestitisse se minime tradit, traditurus utique, si Missalis ordinem mutasset, si rubricas novas, novasque orationes, missasve, Mozarabibus antea inusitatas, de Missali Toletano, aut aliunde petitas, adjecisset. Nam cui bono tacuisset, quae cum laude Editoris palam fieri poterant, nec sine damno Editionis et Editoris macula taceri?
 
 
-[0039B] {#pl.85.0039b}
+[39B] {#pl.85.39b}
 126. Nam nemo negabit ista omnia, quae recenset Roblesius, Missali potuisse adjici sine damno Editionis, si Ximenius, aut potius Ortisius, de additamentis posteros monuisset. At, nulla praemissa admonitione, Missale potuisse, sine damno Editionis, interpolari, nemo non negabit. Quis autem sine testimonio scriptoris idonei et synchroni sibi suadere poterit cardinalem Ximenium, virum probum et prudentem, egregium opus Missalis Mozarabici vitiari, posteros decipi, ritus Romanos pro Mozarabicis, recentiores pro antiquis, venditari voluisse?
 
 
-[0039C] {#pl.85.0039c}
+[39C] {#pl.85.39c}
 127. At, inquit P. Le Brun, series antiqui ritus Gothici ignorabatur, unde Ortisio ejusque sociis necesse fuit missale Mozarabum novis ritibus e Missali Toletano petitis instruere, ut missa Mozarabica expedite celebraretur 136 . Demus hoc P. Le Brun. At certe necesse non fuit tacere de additamentis istis, et posteros silentio fallere, ut crederent nihil Missali interpolatum fuisse. Quare si quid ejusmodi additum Missali fuisset, Ortisius, utpote vir probus, de eo minime tacuisset. Ponamus enim Ortisium, ob ignorantiam antiqui ritus Gothici, coactum fuisse orationes aliquot et aliquot rubricas e Missali Toletano in Missale Mozarabum transferre, nonne et solertiae suae laudem retulisset, qui, paucis rubricis orationibusque adjectis, usum liturgiae Gotho-Hispanae expeditum reddiderat, et fidei pariter, qui de hac re tota lectores candide monuerat, et recentiores ritus ab antiquis distinxerat? Sed cum Ortisius nullibi innuat se in Missali quidquam edidisse quod in libris Mozarabicis non invenerat [XXXI], ejus silentio fides est adhibenda, nec putandum virum prudentem et probum, ut posteros falleret, laudes suas tacere voluisse.
 
 
-[0040B] {#pl.85.0040b}
+[40B] {#pl.85.40b}
 128. Caeterum, quandoquidem satis certum est missam Mozarabicam diu ante episcopatum cardinalis Ximenii in urbe Toletana expedite celebratam esse; imo aliquem ejus usum, ab eversione regni Visigothorum ad hanc usque diem, Toleti obtinuisse, necesse est falsum esse P. Le Brun, opinantem ignorantiam antiqui ritus Gothici, in causa fuisse cur Missale Mozarabum interpolatum fuerit. Nam, aut Mozarabes ignorantia antiqui ritus non laborabant, aut cum hac ignorantia (si ea tenebantur) missam suam commode celebrare poterant.
 129. Non latuit Ximenium Mozarabes, longo annorum decursu 137 , rubricas quasdam et caeremonias Gotho-Hispanis ignotas, in suam liturgiam, aut sponte, aut invite 138 , intromisisse, eas tamen intactas retineri voluit, non enim illi propositum fuerat priscam Gotho-Hispanorum sacrificandi et officia ecclesiastica obeundi normam puram et putam exhibere, sed id unum duntaxat curabat, ut, Missali et Breviario charactere usitato, typis editis, missa et officium Mozarabicum eo ritu quo suo tempore et ante centum et amplius annos fieri solebant in posterum facilius celebrarentur. Quare Ortisio ejusque sociis mandaverat ut libros manuscriptos Missalis et Breviarii Mozarabum diligenter recognoscerent, eosque charactere usitato transcriptos praelo subjicerent; iisdem tamen facultatem non dedit purgandi Missale et Breviarium ab additamentis Mozarabum, eaque rejiciendi quae illis visa fuissent cum ritibus Gotho-Hispanis minus congruere. Et haec unica et vera ratio est cur in Missali Ximenii rubricae recentioris aevi, quas Le Brun aliique reprehendunt, intactae remanserint, et quas Roblesius perperam tradidit Ximenium adjecisse, cum ipse eas in Codicibus manuscriptis invenerit, a Mozarabis antea adjectas.
 
 
-[0041A] {#pl.85.0041a}
+[41A] {#pl.85.41a}
 [XXXII] § VIII. An Missale Mozarabum immune sit ab erroribus Felicis et Elipandi.
 130. Non defuerunt qui Missale Mozarabum pravae doctrinae insimularunt, et maxime erroris Felicis Urgelitani et Elipandi Toletani, eorumque sectatorum, qui Christum Dominum Dei Filium adoptivum asserebant 139 . Huic accusationi Elipandus 140 et Felix 141 occasionem praebuerunt, qui, ut prava dogmata tuerentur, veterum Patrum testimonia, et auctoritatem librorum liturgicorum Ecclesiarum Hispaniae in medium proferebant.
 
 
-[0041B] {#pl.85.0041b}
+[41B] {#pl.85.41b}
 131. Textus autem omnino septem e libris liturgicis Ecclesiae sua Elipandus in epistola ad Albinum 142 , et in libello suo, qui in concilio Francofurdense lectus fuerat, causae suae, uti opinabatur, aperte faventes, adduxerat, eosdemque Felix Urgelitanus protulerat 143 . Ex his tamen tres sunt, qui nihil non catholicum sapiunt. Elipando enim atque Felici, ut animadvertit Alcuinus 144 , adeo placebat adoptionis vocabulum, ut ubicunque illud scriptum invenerant sine omni consideratione referri ad Redemptorem nostrum contenderent.
 132. Primum igitur textum ex oratione ante Dominicam orationem missae feriae quartae post Pascha produxerunt: Respice, Domine, tuorum fidelium multitudinem, quem per ADOPTIONIS gratiam, Filio tuo facere dignatus es cohaeredem 145 . Alterum textum protulerunt ex oratione missae feriae quintae post Resurrectionem: Praecessit quidem in ADOPTIONE donum, sed adhuc restat in conversatione judicium 146 . Tertium e missa defunctorum protulerunt, et quos fecisti ADOPTIONIS participes jubeas haereditatis tuae esse consortes. Hic textus non legitur in ulla e missis defunctorum Missalis Ximenii. At in tribus hisce textibus vox adoptio orthodoxum sensum habet, nec causae Elipandi patrocinatur [XXXIII], nam, ut Alcuinus 147 animadverterat, in iis adoptionis nomen ad multitudinem fidelium, non ad Christi Filii Dei personam pertinet.
 
 
-[0042A] {#pl.85.0042a}
+[42A] {#pl.85.42a}
 133. Quartum textum e missa de Coena Domini citarunt, qui per ADOPTIVI hominis passionem, dum suo non indulget corpori, nostro demum, id est iterum, non pepercit, hunc locum corruptum fuisse, male cohaerere verba, et pro assumpti hominis, repositum fuisse adoptivi hominis, Alcuinus notaverat 148 . Sed cum hic textus in missa feriae quintae in Coena Domini non inveniatur 149 , quomodo restitui debeat non satis constat. Id plane videtur, adoptivi hominis passionem Mozarabes antiquos in libris suis non legisse, sed assumpti hominis passionem, uti ex sequenti textu apparet.
 134. Hunc, quinto loco, citant e missa, de feria quinta Paschae, ubi se legisse aiunt: qui pietati tuae per ADOPTIVI HOMINIS passionem, etc. Locus integer exstat in illatione missae feriae quintae post Pascha 150 , qui pietati tuae per ASSUMPTI HOMINIS passionem, quasi quasdam, in praesentis populi acquisitione, manubias, cum non exiverit e coelo, exhibuerit e triumpho, et cum non habuerit divinitas immutabilis pugnam, habuerit fragilitas ASSUMPTA victoriam, unde apparet olim etiam Mozarabes legisse assumpti hominis, ei enim correspondet fragilitas assumpta. Neque dicas olim fragilitas adoptata, aut adoptiva, lectum esse. Si enim in suis Codicibus ita legisset, Elipantus integrum textum protulisset, nec secundam ejus partem, adeo clare illi faventem, omisisset.
 
 
-[0042B] {#pl.85.0042b}
+[42B] {#pl.85.42b}
 135. Sextus textus e missa de Ascensione Domini profertur: Hodie Salvator noster post ADOPTIONEM CARNIS sedem repetiit Deitatis. Alcuinus animadvertit melius multo hic dici ASSUMPTIONEM CARNIS, quam ADOPTIONEM CARNIS, quia, inquit, Filius Dei assumpsit carnem, non adoptavit 151 , et ita in Missali Mozarabum hic locus adhuc legitur, in oratione missa, die Ascensionis Domini 152 : Hodie Salvator noster post ASSUMPTIONEM CARNIS sedem repetiit Deitatis, hodie hominem suum intulit Patri, quem obtulit passioni, et ita olim Mozarabes hunc locum legisse suadent verba quae praecedunt in hac ipsa oratione: Placeat, dilectissimi fratres, . . . . impositam aetheris fastigio ASSUMPTI HOMINIS communionem sequacibus cordis oculis contueri, etc., quae Elipandus non praetermisisset, si in iis adoptivi hominis communionem legisset.
 
 
-[0043A] {#pl.85.0043a}
+[43A] {#pl.85.43a}
 136. Septimus et ultimus locus quem laudant e missa sancti Sperati depromitur: Ingeniti Patris unigenite Filius Dei . . . . qui . . . . hujus mundi infima petens [XXXIV] ADOPTIVI HOMINIS non horruisti vestimentum sumere carnis, quae verba, in missa sancti Sperati, Missalis Ximenii, non leguntur. Ut Alcuinus animadvertit 153 , inconveniens dictio est ADOPTIVI HOMINIS VESTIMENTUM CARNIS. At textus citatus, uti in Breviario Mozarabum exstat, in oratione ad matutinas laudes sanctorum Sperati et comitum, nihil habet alienum a modo loquendi liturgicorum Hispaniae: Ingeniti Patrius, unigenite Filius Dei . . . . qui . . . . hujus mundi infima petens, ad ADOPTANDUM HOMINEM, non horruisti vestimentum sumere carnis . . . .
 
 
-[0043B] {#pl.85.0043b}
+[43B] {#pl.85.43b}
 137. Singulis hisce textibus discussis, apparet e quatuor ultimis, qui soli pravo dogmati favere possunt, ne unum quidem in Missali Mozarabum Ximenii, eo modo legi quo ab auctoribus haereseos citantur; unde planum est falli eos qui Missale nostrum librosque liturgicos Mozarabum haereseos Felicis et Elipandi hactenus accusarunt.
 138. An Felix vero et Elipandus dicendi sint libros suos ecclesiasticos recte legisse, sed male intellexisse; an potius censendi sint libros suos ecclesiasticos corrumpere voluisse, quaestiones sunt ad orthodoxiam Missalis nostri parum spectantes, et breviter examinandae. Aliqui putant Felicem et Elipandum libros suos, uti in iis scriptum invenerunt, bona fide citasse, sed non bene intellexisse; hanc opinionem tenuit doctissimus Pagius 154 , ratus Felicem et Elipandum ex male intellectis missae sancti Isidori orationibus haeresim hausisse. Et alii, collectis quibusdam eorum sententiis, contendunt sanctos Patres hasce voces adoptio, adoptatus, adoptivus, et similes, ea significatione adhibuisse, qua assumptio et assumptus adhibentur 155 .
 
 
-[0043C] {#pl.85.0043c}
+[43C] {#pl.85.43c}
 139. Em. Bona 156 , et P. Petrus Le Brun 157 , in diversam sententiam abeunt: ii enim putant priscos auctores liturgiae Gotho-Hispanae nihil eorum scripsisse quae dogmati Felicis et Elipandi favere videbantur, sed post ruinam regni Visigothorum libros liturgicos Mozarabum fuisse corruptos, et ab istiusmodi vitiatis Codicibus Felicem et Elipandum sententias quas laudant desumpsisse.
 
 
-[0043D] {#pl.85.0043d}
+[43D] {#pl.85.43d}
 140. Sed, quidquid sit de usu et significatione Harum vocum adoptio, adoptivus, adoptatus, et an ullo vero sensu Christus Dei Filius adoptivus dici possit 158 , de quibus nolo hoc loco contendere, certe non probatur scriptores Hispanos missarum et orationum de Christo loquentes, adhibuisse voces adoptio, adoptatus et adoptivus, eo sensu quo assumptio, assumptus et similes adhibentur. Ab ejusmodi enim vocibus concilia Hispana, et antiquiores Patres Hispani, cum de Incarnatione agunt, ut plurimum abstinent. Justus Urgelitanus 159 distincte negat adoptionem competere [XXXV] Christo, et concilium Toletanum nonum, fidem explicans, clare docet: Hic etiam Dei Filius, natura est Filius, non adoptione. Unde in hymno Breviarii Mozarabum, die Circumcisionis, de Christo canunt: Patri, non adoptione, sed coaeternus genere. Solebant enim liturgici Hispani in missis et orationibus, fidei dogmata secundum definitiones conciliorum Hispaniensium explicare, quorum etiam verbis frequenter utebantur.
 
 
-[0044B] {#pl.85.0044b}
+[44B] {#pl.85.44b}
 141. Praeterea in Hispaniam penetraverat Bonosianorum haeresis, illuc ab Arianis delata, quae docebat Christum Dei Filium, non proprium, sed adoptivum esse 160 . Contra quos, teste sancto Isidoro 161 , Justinianus episcopus Valentinus, ante saeculi VI medium, scripserat. Quare haud credibile videtur scriptores liturgiae Hispanae, modis loquendi conciliorum et scriptorum Hispanorum omissis, voluisse usurpare ipsissimas voces quibus Bonosiani suam haeresim exprimebant. Notum enim est quantum catholici scriptores cavere solebant a vocibus et modis loquendi haereticorum propriis, quos, etiamsi significationem orthodoxam admittere poterant, vigente adhuc atque grassante secta, suspectos atque invisos habebant.
 
 
-[0044C] {#pl.85.0044c}
+[44C] {#pl.85.44c}
 142. Igitur, si Codices liturgici Hispanorum fuerunt aliquando corrupti, ut pro assumptus legerent adoptatus, et adoptivus (de qua re Alcuinus subdubitasse videtur) 162 , illis profecto libris homines nequam manus intulerunt, postquam Saraceni rerum in Hispania potiti sunt, quemadmodum em. Bona 163 , P. Petrus Le Brun 164 , et alii recentiores opinati sunt, quibus lubens assentior. Ita tamen, ut Elipandus, Felix eorumque asseclae, auctores sceleris censeantur.
 143. Illis enim falsi crimen imputandum videtur, quorum intererat libros ecclesiasticos corrumpere, ut vitiatis Codicibus malam causam tuerentur. Neque a moribus Felicis Urgelitani id facinoris alienum erat. Is enim, teste Hincmaro Rhemensi, Codici sancti Hilarii, in bibliotheca Caroli Magni, manus intulisse deprehensus est 165 et, corrupto librorum custode, pro ADORATUR scripsisse ADOPTATUR. Codex adhuc exstare traditur, non sine indiciis patrati criminis 166 . Felix autem, qui in palatio Codices regios vitiare ausus fuit, facile creditur Ecclesiae Toletanae Codicibus 167 , aut ipse manus [XXXVI] intulisse, aut Elipando ut eos depravaret persuasisse.
 
 
-[0045A] {#pl.85.0045a}
+[45A] {#pl.85.45a}
 144. De numero vero corruptorum librorum quid tenendum sit, non est expeditum certi quidquam statuere: mihi quidem exiguus videtur. Nam, vivo Elipando, id unum constabat, eum orationes quasdam e libris liturgicis Toletanis citasse, quas suae causae favere contendebat. Easdem omnino quas Felix laudabat. At libri illi nec episcopis Gallicanis, cum in synodis, de erroribus Felicis et Elipandi agerent, nec viris idoneis unquam fuerunt exhibiti, ut examinarentur, an corrupti fuerint, an bona fide citati, an plures essent, et sibi invicem consentientes. Nihil horum tum, cum oportebat, actum est. Episcopi Gallicani, de exstirpanda adoptivorum haeresi duntaxat solliciti, parum curarunt quid in libris Mozarabicis legeretur, nec inquirere voluerunt an Felix et Elipandus hosce libros bona fide, an mendaciter, citassent. Quamvis optime noverant non deesse Hispanos qui negabant ea in suis libris liturgicis legi quae auctores haeresis, ut malae causae patrocinarentur, ex iis citaverant. Asserebantque in illis ipsis orationibus, in quibus Felix et Elipandus aiebant adoptionem, et adoptivi hominis inveniri, Codices suos assumptionem et assumpti hominis, orthodoxe legere 168 .
 
 
-[0045B] {#pl.85.0045b}
+[45B] {#pl.85.45b}
 145. Exstincta autem, cum suis auctoribus, adoptivorum haeresi, Joannes papa X, anno 918 169 , et rursus Alexander II, in concilio Mantuano, anno 1064, libros liturgicos atque Mozarabum liturgiam approbarunt 170 . De libris vero istis ab Elipando et Felice laudatis, nihil post concilium Francofurdense amplius auditum est. Quos proinde minus multos exstitisse conjicere licet: si enim corruptorum Codicum major fuisset copia, frequenter venissent in manus ecclesiasticorum, eorum notitia certior, et mentio frequentior recurreret. Pauci itaque fuerunt, fortasse duo, aut tres, quos periisse potius opinandum est, quam censendum libros liturgicos Mozarabum, ut vulgo jactatur, opere catholicorum episcoporum fuisse emendatos, quin eorum, qui Codices vitiatos emendarunt, aut temporis quo emendatio facta est, ulla ad posteros notitia pervenerit. Atque haec ad ea diluenda quae contra Missale Mozarabum objiciuntur dixisse sufficiat. Nunc de liturgia Missalis nostri agendum. Eam a Gotho-Hispana, a Gallicana et a Mozarabica, haud diversam esse superius indicavi: modo ejus origo [XXXVII] indaganda, ejusque in Hispania perpetuus usus vindicandus, tum de auctoribus Missalis Mozarabi disputandum, et tandem de libris liturgicis Gallicanis hactenus editis pauca adjicienda, ut, comparatione cum Missali Ximenii inita, ejus utilitas atque praestantia magis dignoscatur.
 
 ### IX. An liturgia Missalis Ximenii apostolica sit.
 
 
-[0046B] {#pl.85.0046b}
+[46B] {#pl.85.46b}
 § IX. An liturgia Missalis Ximenii apostolica sit.
 146. Christi fidem primis Ecclesiae saeculis altas in Hispania radices posuisse Irenaeus, Tertullianus et Cyprianus aperte docent. Sanctus Irenaeus, in libris adversus haereses, Ecclesias in Iberis, et in Celtis fundatas commemorat 171 . Tertullianus, adversus Judaeos 172 scribens, Hispaniarum omnes terminos et Galliarum diversas nationes in Christum jam credidisse testatur, et sanctus Cyprianus, in epistola quadam synodica, Ecclesias Hispanas et Hispanos episcopos suis nominibus appellat 173 . Exstat etiam apud Gruterum, in Thesauro 174 , lapis quidam Lusitanus, unde inferunt Neronis persecutionem, rem Christianam, in Hispania antea florentem, pene contrivisse, eoque tempore passi traduntur martyres Calaguritani Emeterius et Celidonius 175 .
 
 
-[0046C] {#pl.85.0046c}
+[46C] {#pl.85.46c}
 147. Non est igitur ambigendum, quin Ecclesiae in Hispania mature constitutae fuerint, sed initia evangelicae praedicationis, in illis regionibus altius petenda, ad apostolos eorumque proximos successores haud temere referenda videntur.
 148. Nam, praeter Jacobum Majorem, quem omnium primum Hispaniam evangelizandi causa adiisse vetusta 176 et hactenus inconcussa Hispanorum persuasio tenet 177 , Paulum apostolum in Hispania praedicasse, antiquorum plurimi testantur 178 , et ipse Apostolus huic opinioni plurimum favet, [XXXVIII] de sua in Hispaniam profectione, tanquam de itinere, haud dubie suscipiendo ad Romanos scribens 179 .
 
 
-[0047A] {#pl.85.0047a}
+[47A] {#pl.85.47a}
 149. Clara quoque apud Hispanos est septem apostolicorum virorum memoria, quos Romae ordinatos, et ab apostolis in Hispaniam missos, multas Ecclesias fundasse vetus traditio prodit 180 , quorum nomina Torquatus, Secundus, Indaletius, Ctesiphon, Euphrasius, Hesichius, et Caecilius. Eos, Kalendis Maii, Mozarabes missa et officio proprio colunt. Cum itaque Hispania apostolos eorumque discipulos fidei praecones habuerit, eosdem liturgiae suae auctores habuisse censenda est. Quae enim potest esse Christi Ecclesia sine sacrificio et sine sacramentis Christi? At certe sacramenta confici nequeunt, nec sacrificium offerri sine forma quadam et ordine celebrandi conficiendique, hoc est, sine liturgia.
 
 
-[0047B] {#pl.85.0047b}
+[47B] {#pl.85.47b}
 150. Ratio itaque suadet originem liturgiae ad Ecclesiarum conditores referendam esse. Nec ratio tantum, sed praxis quoque aevi apostolici persuadet eosdem liturgiam tradidisse, qui Ecclesias constituerunt; apostoli enim, teste sancto Clemente 181 , solebant primitias eorum, qui crediderant, in episcopos et diaconos eorum qui credituri erant constituere, quibus et formam sanorum verborum 182 , fidei Symbolum, formam et ordinem offerendi sacrificium, et sacramenta conficiendi administrandique tradebant. Morem hunc apostolicum in Gallia tenuisse primos ejus gentis apostolos auctor est Gregorius Turonensis 183 : De horum discipulis quidam Biturigas civitatem [XXXIX] aggressus, salutare omnium, Christum Dominum populis nuntiavit; ex his ergo pauci admodum credentes, clerici ordinati, ritum psallendi suscipiunt, et qualiter ecclesiam construant, vel omnipotenti Deo solemnia celebrare debeant, imbuuntur. Nec aliter in Hispania factum, testatur fragmentum celebre, Codici Scorialensi annexum 184 , in quo Torquatus, ejusque socii, sicut ab apostolis missam, doctrinamque acceperunt, per Hispaniam ordinatis episcopis tradidisse leguntur, et sanctus Gregorius VII scribit 185 ordinem in divinis officiis tenendum eosdem Hispanos docuisse, qui labore suo et sanguine Ecclesias constituerunt. Atque inde facile deduceretur liturgiam Missalis Ximenii apostolicam esse, si constaret primaevam Hispanorum sacrificandi normam eam fuisse, quam concilium Toletanum IV suis decretis confirmavit, quamque Gotho-Hispanam dicimus.
 
 
-[0048A] {#pl.85.0048a}
+[48A] {#pl.85.48a}
 151. Sed non desunt viri eruditi qui contendunt liturgiam quam Hispani una cum fide Christiana susceperunt, Romanam fuisse, eam vero, quam Gotho-Hispanam et Mozarabicam appellarunt, auctores habuisse viros celeberrimos Leandrum et Isidorum, approbatores vero concilii Toletani IV Patres, qui hanc formam officia divina celebrandi Ecclesiis omnibus Hispaniae et Galliae Gothicae imposuerunt. Hic igitur examinandum est an liturgia quam apostoli virique apostolici Hispanis tradiderunt Romana fuerit; an potius primaeva liturgia Hispana ea censenda sit, quae postea Gotho-Hispana et Mozarabica dicta est.
 
 ### X. An primaeva Hispanorum liturgia eadem fuerit atque Romana.
 
 
-[0048B] {#pl.85.0048b}
+[48B] {#pl.85.48b}
 § X. An primaeva Hispanorum liturgia eadem fuerit atque Romana.
 152. Quamvis antiquorum nemo aperte docuerit liturgiam Romanam a primis gentis apostolis Hispanos accepisse, tamen recentiores hanc opinionem pluribus nec contemnendis argumentis persuadere conati sunt. Primum enim, inquiunt, si manifestum sit, ut sanctus Innocentius scribit, nullos in Hispania, in Gallia, in Africa, et in adjacentibus insulis, Ecclesias constituisse, praeter eos quos venerabilis apostolus Petrus, aut ejus successores, constituerunt 186 sacerdotes, consequens videtur Romanam liturgiam non modo in tota Italia, sed in Africa quoque, in Hispania, et in Gallia, a primis fidei praeconibus propagatam fuisse; credibile enim est primos illarum gentium apostolos, ad fidem conversis populis, eam tradidisse sacrificandi, orandi et sacramenta conficiendi administrandique [XL] formam, quam ipsi in sinu Ecclesiae Romanae didicerant. Hoc argumentum prima specie efficax, auctoritate sancti Isidori, et sancti Gregorii VII confirmant, adduntque fragmentum Scorialense, et concilia Hispana Illiberitanum et Toletanum primum.
 
 
-[0049A] {#pl.85.0049a}
+[49A] {#pl.85.49a}
 153. Praeterea, inquiunt, sanctus Leander, et sanctus Isidorus composuerunt liturgiam, quam concilium Toletanum IV approbavit, et, ut sola in Ecclesiis regni Visigothorum observaretur, suis decretis mandavit. Hanc liturgiam, quam postea Mozarabicam appellarunt, negant esse primaevam formam celebrandi divina, quam apostoli in Hispaniam attulerunt, utpote quae, saeculo duntaxat VII, concilii Toletani IV auctoritate invecta est.
 
 
-[0049B] {#pl.85.0049b}
+[49B] {#pl.85.49b}
 154. Hae sunt praecipuae hujus sententiae rationes, quam suspiciosam facit priscorum auctorum silentium, neque fundamenta quibus innititur tam firma sunt quam apparent. Nam non satis constat eos solos in Hispania constituisse Ecclesias, quos beatus apostolus Petrus ejusque successores illuc evangelizatum miserunt: ex hoc enim numero Hispani excipiunt sanctum Jacobum Majorem, et ab antiquorum testimonio excipiendus est apostolus Paulus, imo et ipse apostolorum princeps Petrus, quem in Hispania praedicasse aliqui contendunt 187 . Discipulos aliquot in Hispania reliquisse sanctum Jacobum apostolum fama prodit. Paulum apostolum, nullos in Hispania constituisse Ecclesias, siquidem in iis regionibus evangelizaverit, creditu difficile est. Idemque de apostolo Petro dicendum videtur. Unde non est cur dicamus Hispanos liturgiam Romanam una cum fide Christi suscepisse. Imo suspicari licet eos aliam quamdam divina obeundi normam a Jacobo, et a Petro, vel a Paulo apostolo, accepisse.
 
 
-[0049C] {#pl.85.0049c}
+[49C] {#pl.85.49c}
 155. Sed ponamus apostolorum neminem in Hispania praedicasse, fidemque Christi Hispanos accepisse ab iis quos apostolus Petrus ejusque successores illuc evangelizatum miserunt, non inde continuo sequitur primaevam Hispanorum liturgiam Romanam fuisse, nam haud incredibile est apostolicos viros, Roma ad praedicandum missos, quandoque formam liturgicam tradidisse Romanam, quandoque formam a Romana diversam instituisse. Quod tum maxime contigisse opinor, cum apostolici illi episcopi, qui Romae constituti fuerant sacerdotes, fide Christiana, in Ecclesiis Asiae, Syriae aut Palestinae, imbuti, disciplinae et ritibus liturgicis earum Ecclesiarum assueverant in quibus baptizati fuerant.
 
 
-[0050A] {#pl.85.0050a}
+[50A] {#pl.85.50a}
 156. De sanctis Trophimo et Irenaeo refert anonymus Spelmani, ambos Roma in Galliam ad evangelizandum missos esse, Irenaeum quoque, a sancto Clemente papa episcopum ordinatum, et Trophimum prodit cursum Romanum Gallis tradidisse, Irenaeum vero cursum Asiaticum, eamque normam divina celebrandi quae postea liturgia Gallicana dicta est, in Gallia omnium primum [XLI] instituisse.
 157. Aliis quoque Occidentis et Africae Ecclesiis, quid simile contigisse reor; nam, ut concedamus eorum apostolos Romae missionem et sacerdotium suscepisse, fateri tamen debemus in illis ritus et caeremonias liturgicas a Romanis discrepantes inveniri. Quae cum vetustae sint, et earum origo ignoretur, haud temere ad Ecclesiarum conditores referuntur. Sic Mediolanensis Ecclesia suam habuit liturgiam, a Romana in multis dissentientem, quae, etsi Ambrosiana denominetur, tamen est sancto Ambrosio antiquior 188 . Africani suam quoque habebant, in qua erant benedictiones episcopales 189 , preces diaconicae 190 , aliique ritus a Romanis diversi, quorum unus erat solemnis formula postulandi Spiritum sanctum, ad consecrandum sacrificium corporis et sanguinis Domini 191 . Galli quoque suam et Hispani suam liturgiam a Romana dissentientem habebant, quibus planum est viros apostolicos, Roma ad evangelizandum missos, ritus Romanos aliquando non tradidisse. Ecclesiis a se in nationibus fundatis. Quare etiamsi constaret (quod plane non constat) Hispanos non alios habuisse fidei praecones quam quos apostolus Petrus aut ejus successores constituerunt sacerdotes, non inde legitime deduceretur eos ab initio imbutos fuisse liturgia et ritibus Romanis. Opponunt tamen sanctum Isidorum, qui missae Hispaniensis sanctum Petrum agnoscit auctorem, unde concludunt missam hanc non aliam fuisse quam Romanam. Quam enim aliam sanctus Petrus Hispanis traderet, quam quae ab eo Romanis tradita fuerat? En verba sancti doctoris, e libro primo de Officiis ecclesiasticis, capite decimo quinto, cui titulus De missa et orationibus, desumpta: Ordo missae vel orationum quibus oblata Deo sacrificia consecrantur primum a sancto Petro est institutus, cujus celebratio uno eodemque modo universus peragit orbis. Hunc locum difficilem esse nemo non vidit; nam sanctus doctor loquitur de missae ordine cujus celebratio uno eodemque modo universus peragit orbis: quaenam autem haec fuerit liturgia, quisnam ordo missae, difficile dictu est? Utique sanctus Isidorus optime noverat plures et inter se dissidentes liturgias suo tempore exstitisse. Quaenam igitur ea missa fuit quam arbitratus est omnes Ecclesias uno eodemque modo celebrare? Haec nec missa Hispana, neque missa Romana fuit. Non enim ignorabat quantum missa quae suo tempore in Hispania celebrabatur diversa erat a Romana, et quantum Romana diversa erat a Gallicana, ab Hispaniensi, et ab Orientalium missis. At si sanctus Isidorus, hoc loco; nec [XLII] de Hispana, neque de Romana missa loquatur, exinde probari nequit liturgiam primaevam Hispanam eamdem fuisse atque Romanam.
 
 
-[0051A] {#pl.85.0051a}
+[51A] {#pl.85.51a}
 158. Em. Bona 192 opinatur sanctum Isidorum de re et substantia missae locutum esse, non de verborum tenore et caeremoniis. At, cum de liturgiarum varietate agitur, non de ipsa re et substantia missae, quam eamdem ubique esse omnes norunt, sed de ritibus et caeremoniis sermo est, de quibus si sanctus Isidorus non loquatur, locus citatus ad rem praesentem omnino non pertinet.
 
 
-[0051B] {#pl.85.0051b}
+[51B] {#pl.85.51b}
 159. Eruditissimus Mabillonius 193 , cum hunc locum ex Etherio et Beato 194 , retulisset, eum putat intelligendum esse de liturgia Ecclesiae universalis, secundum eas partes accepta quae in omnibus missis inveniuntur, quales sunt Scripturarum lectio, elementorum oblatio et consecratio, communio, et aliae quaedam partes, quae in omnibus omnium gentium liturgiis inveniuntur. Ponit 195 enim vir eruditus Ecclesias tam Orientis quam Occidentis in celebrando sacrosancto missae sacrificio modum quemdam in summo communem ab initio habuisse 196 ; et simul Ecclesias singulas ritus aliquos singulares et diversos ab initio etiam habuisse. Subditque eos qui ad ritus singulis Ecclesiis seu regionibus proprios attenderunt, multum discriminis in sacris officiis agnovisse, non tantum inter Orientalem et Occidentalem Ecclesiam, sed etiam inter Latinas invicem Ecclesias. Eos vero qui attenderunt ad modum illum communem, missae ordinem ubique uniformem esse dixisse. In horum vero numero una cum sancto Isidoro reponit Etherium et Beatum, qui, ipsis sancti Isidori verbis usi, asserere non dubitarunt missae ordinem uno eodemque modo orbem universum peragere. Non ignorarant, inquit, eruditi illi auctores discrepantiam liturgiae Hispanicae a Romana, sed ita loquebantur, habita ratione modi illius generalis uniformis.
 
 
-[0051C] {#pl.85.0051c}
+[51C] {#pl.85.51c}
 160. Non hic inquiro an partes illae praecipuae, quae, tanquam puncta quaedam fixa et certa, in omnibus omnium gentium liturgiis locum habent, dici debeant modus communis et ordo quidam generalis ubique uniformis celebrandi Eucharistiam, quod fortasse non deerunt qui negabunt. Sed, admisso hoc loquendi modo, inde sequitur sanctum Isidorum, quando scripsit missae ordinem, a sancto Petro institutum fuisse, nec de Romano neque de Hispano ordine intelligendum esse, sed de missae praecipuis partibus, quae, a divina et ab apostolica traditione profectae, in omnibus tam Orientis [XLIII] quam Occidentis liturgiis, eaedem recurrunt. At nobis quaestio est de iis quibus Hispana liturgia discriminatur a Romana, non vero de iis in quibus omnes liturgiae conveniunt.
 
 
-[0052A] {#pl.85.0052a}
+[52A] {#pl.85.52a}
 161. Sed concedamus, quod vix negari potest 197 , sanctum Isidorum locutum esse de missa quam, suo tempore, in Hispania celebrant, cujus primum auctotorem sanctum Petrum agnoscit. Num inde confici possunt liturgiam quam a sancto Petro Hispani acceperunt Romanam exstitisse? haud puto. Neque id in mentem doctori Hispaniae venire potuit, quem non latebat quantum a Romana distabat liturgia Hispaniensis.
 
 
-[0052B] {#pl.85.0052b}
+[52B] {#pl.85.52b}
 162. Quid ergo ex hoc sancti Isidori testimonio confici potest? Duo haec, ni fallor, dummodo locus integer sit, nec interpolatus. Primum, sanctum Isidorum opinatum esse apostolorum principem in Hispania praedicasse Evangelium, et Ecclesias constituisse, eisque eum liturgiae ordinem tradidisse qui Gotho-Hispanus, et deinde Mozarabicus dictus est. Alterum, quod ex primo consequitur, sanctum Isidorum opinatum esse apostolos uni eidemque formae liturgicae constanter non adhaesisse, sed (demptis quibusdam punctis quae in omni liturgia, cum quadam tamen varietate, inveniuntur), pro temporum, locorum et gentium, ad fidem venientium, varia ratione, modo unam formam celebrandi divina, modo aliam tenuisse, et Ecclesiis tradidisse 198 , atque proinde Petrum aliam Romanos, aliam, eamque diversam, liturgiam Hispanos docuisse. Sed quidquid sit de hac conjectura, hoc textu sancti Isidori ea opinio minime confirmari potest, quae tenet Hispanos cum fide Christi liturgiam Romanam ab initio suscepisse.
 
 
-[0052C] {#pl.85.0052c}
+[52C] {#pl.85.52c}
 163. Sed neque epistola sancti Gregorii VII, neque monumentum Scorialense eidem sententiae magis favet. In regia Scorialensi bibliotheca conservatur insignis manuscriptus Codex conciliorum, e monasterio sancti Aemiliani, illuc, anno 1598, delatus. In hoc Codice legitur celebre illud monumentum ad originem liturgiae Hispanicae pertinens. Joannes Pinius, in suo tractatu historico [XLIV] chronologico de Liturgia antiqua Hispana 199 , locum integrum dedit. E quo ea referam quae ad rem nostram faciunt. Monumenti, sive auctor, sive scriptor, praemisso hoc titulo: De missa apostolica in Hispaniam ducta Julianus et Felix, tradit sanctos Torquatum ejusque socios 200 , apud urbem Romam a sanctis apostolis Petro et Paulo sacerdotium suscepisse, in Hispaniam venisse, ibique Ecclesias constituisse, et sicut ab apostolis MISSAM DOCTRINAMQUE acceperunt, per Hispaniam ordinatis episcopis tradidisse, et sic crevit fides catholica paulisper 201 , donec de orthodoxis et catholicis viris fuit illustrata, id est, Fulgentio, Petro, Leandro, Isidoro, Fructuoso, Juliano. Ab illis exemplum tenuerunt, et 202 nobis reliquerunt. Aera 965 203 . Ex hoc monumento nonnulli conficiunt liturgiam Romanam eam fuisse quam apostolici illi episcopi Hispaniae intulerunt. Quia, inquiunt, viri illi Romae sacerdotalem dignitatem adepti sunt, et Roma in Hispaniam Evangelium praedicaturi venerunt.
 
 
-[0053B] {#pl.85.0053b}
+[53B] {#pl.85.53b}
 164. Sed huic argumentationi superius satisfactum est, ostendendo apostolicos viros, Roma ad Evangelizandum profectos, aliquando liturgiam tradidisse Ecclesiis quas fundaverant a Romana dissentientem. Quam responsionem monumentum Scorialense, si quid valet, splendide confirmat, ostendendo missam illam apostolicam, quam Torquatus ejusque socii ordinatis per Hispaniam episcopis tradiderunt, ipsissimam Gotho-Hispanam exstitisse.
 
 
-[0053C] {#pl.85.0053c}
+[53C] {#pl.85.53c}
 165. Ea enim missa, seu liturgia, fuit quam Fulgentius, Petrus, Leander, Isidorus, Fructuosus et Julianus, usu atque operibus editis illustrarunt. Hi autem sanctissimi Hispaniensis Ecclesiae episcopi, in missarum celebratione, liturgia Gotho-Hispana usi sunt. De Ildefonso, Fructuoso et Juliano, ambigendum non est, utpote qui post concilium Toletanum IV Ecclesiis regendis admoti fuerunt. Eadem liturgia usum esse sanctum Isidorum, insigne ejus opus de Officiis Ecclesiasticis persuadet, idemque de ejus fratribus Leandro, Fulgentio et Petro sentiendum. Neque enim sanctus Isidorus unam, aliam vero fratres ejus normam celebrandae Eucharistiae habuerunt. Unde fit liturgiam quam viri apostolici, Roma in Hispaniam ad praedicandum Evangelium missi, Ecclesiis Hispaniae tradiderunt Gotho-Hispanam fuisse, non vero Romanam.
 
 
-[0054A] {#pl.85.0054a}
+[54A] {#pl.85.54a}
 166. Sanctus Gregorius VII, ad Alfonsum VI, Castellae et Legionis regem, et ad Sancium IV 204 Navarrae [XLV] regem scribens, aperte asserit sanctum Paulum in Hispania praedicasse 205 , et priscam Hispanorum traditionem de septem illis apostolicis episcopis, Roma in Hispaniam ad Evangelium praedicandum missis, distincte commemorat; unde, inquit, conjicere licet quantam concordiam cum Romana urbe Hispani in religione et in ordine divini officii habuerint.
 
 
-[0054B] {#pl.85.0054b}
+[54B] {#pl.85.54b}
 167. Sane ultro conceditur quod sanctus pontifex asserit. Notum enim est quanta sollicitudine Hispaniae episcopi concordiam cum sede Romana constanter foverunt, non in iis modo quae ad fidem et mores spectant, sed etiam in iis praecipuis capitibus quibus divini officii ordo maxime constat. Quae, ut antea dictum est, in liturgiis omnibus, tam Orientis quam Occidentis, eadem observantur. Verumtamen, cum varietas liturgica sita non sit in illis officii divini partibus quae ubique eaedem observantur, sed in aliis multis ritibus et caeremoniis quae salva catholica pace et ecclesiastica communione, antiquitus et, ut viris quibusdam eruditis videtur 206 , aevo apostolico, ipsis apostolis saltem non repugnantibus, introducta fuerunt, concordia Ecclesiarum Hispaniae cum Romana sede etiam in ordine divini officii retineri potuit, quamvis Hispani propria uterentur liturgia, a Romana diversa.
 
 
-[0054C] {#pl.85.0054c}
+[54C] {#pl.85.54c}
 168. Quod autem aiunt liturgiae Romanae usum in Hispania saeculo IV et V viguisse, sine sufficienti probatione asserunt. Primum eorum argumentum est canon vigesimus sex Illiberitanus, quo decernitur ut diebus Sabbati jejunium observetur 207 . Unde deducunt Hispanos ineunte saeculo IV ritibus Romanis usos esse, quos utique una cum religione Christi acceperunt. Fatemur quidem Hispanos et die Sabbati jejunasse, et quotidie Eucharistiam sumpsisse 208 , quae utraque consuetudo in Romana Ecclesia vigebat. At minime probatur Hispanos has consuetudines ab Ecclesia Romana accepisse. Nam jejunium Sabbati, hoc ipso canone Patres Illiberitani instituerunt, cum antea minime observaretur. Etenim, ut animadvertit Gabriel Albaspineus 209 , jejunii [XLVI] superimpositionem celebrare, est jejunium imponere, quod antea non observabatur. Unde apparet Hispanis consuetudinem hanc jejunandi die Sabbati ab initio non fuisse; et ex hac unica consuetudine, quae ad liturgiam non pertinet, male inferri Hispanos Romanis ritibus, saeculo IV, deditos fuisse. Altera vero consuetudo quotidie Eucharistiam accipiendi, praeter Romanam et Hispaniae Ecclesias, ab aliis quibusdam observabatur.
 
 
-[0055A] {#pl.85.0055a}
+[55A] {#pl.85.55a}
 169. Aliud argumentum e concilio primo Toletano desumunt. In eo enim, canone secundo, permissum fuit poenitentes ad gradum lectoris assumere, ubi aut necessitas ita exigebat, aut approbabat consuetudo, ita tamen, ut ii Evangelium et Apostolum non legerent. Et canone quarto mandatum fuit ut subdiaconus, qui defuncta priore uxore secundam duxerat, ad gradum lectoris detrudatur, ita ut Evangelium et Apostolum non legat. Unde inferunt Hispanos, ineunte saeculo V, missam ritu Romano celebrasse, in qua binae tantummodo legebantur Scripturae lectiones, Evangelium scilicet, et Apostolum, sive Epistolam.
 
 
-[0055B] {#pl.85.0055b}
+[55B] {#pl.85.55b}
 170. Sed id male colligunt. Nam Patres Toletani nec lectori poenitentum e numero assumpto, neque subdiacono bigamo officium lectoris interdicunt, sed solummodo prohibent ne libros Novi Foederis legant. Unde consequitur in missa Hispana, praeter Testamentum Novum, lectum fuisse Testamentum Vetus, quod lectori poenitenti et subdiacono, qui secundam duxerat uxorem, legere concessum fuit. Atque adeo missam Hispanam, anno quadringentesimo aerae Christianae, in lectionum numero, cum liturgia Missalis Ximenii, non vero cum Romana concordasse.
 
 
-[0055C] {#pl.85.0055c}
+[55C] {#pl.85.55c}
 171. Haec sunt argumenta quibus demonstrare conati sunt. Hispanos a viris apostolicis liturgiam Romanam una cum fide Christi accepisse, quorum alia incerta, alia levia, alia sunt quae in contrariam partem facile deducuntur. Nunc ad eas rationes examinandas transeo, quibus persuadere volunt liturgiam Gotho-Hispanam, seu Mozarabicam, saeculo VII excogitatam fuisse, et a viris sanctis Leandro et Isidoro in eum quem postea ordinem retinuit digestam fuisse atque dispositam.
 
 ### XI. An sanctus Leander auctor habendus sit liturgiae Gotho-Hispanae.
 
 
-[0055D] {#pl.85.0055d}
+[55D] {#pl.85.55d}
 § XI. An sanctus Leander auctor habendus sit liturgiae Gotho-Hispanae.
 172. Cum circa originem liturgiae Hispanicae duplex hactenus sententia fuerit, alia eorum qui tenent primaevam liturgiam Hispanorum a Romana distinguendam non esse, alia, huic opposita, eorum qui tenent Hispanos ab initio ea sacrificandi forma usos quae postea Mozarabica dicta est, exclusa prima, quae est de liturgia [XLVII] Romana, consequens est ut dicamus liturgiam Gotho-Hispanam, sive Mozarabicam, diu ante aetatem Leandri et Isidori usitatam fuisse. Sed quia non defuerunt, nec desunt, viri eruditi quibus persuasum est liturgiam Mozarabicam, seu Gotho-Hispanam, auctores habuisse sanctum Leandrum, aut sanctum Isidorum, aut utrosque, eorum argumenta hoc loco examinanda sunt, ut, iis amotis, antiquitas liturgiae Missalis nostri clarius appareat.
 
 
-[0056A] {#pl.85.0056a}
+[56A] {#pl.85.56a}
 173. Est autem animadvertendum aliquos compositionem Missalis et Breviarii a liturgiae compositione minime distinguere, et ita de auctoribus Missalis et Breviarii loqui, ac si iidem fuerint liturgiae Mozarabum conditores, cum tamen satis perspicuum sit aliud esse Missale aliquod aut Breviarium componere, et aliud liturgiam condere. Quare haec duo ita distinguo, ut modo de auctoribus liturgiae Gotho-Hispanae, seu Mozarabicae, agatur, postea vero ut sermo fiat de auctoribus Breviarii et Missalis Mozarabum.
 
 
-[0056B] {#pl.85.0056b}
+[56B] {#pl.85.56b}
 174. Primum itaque volunt sanctum Leandrum fuisse auctorem liturgiae hujus, quia, aiunt, aptissimus fuit sanctus Leander, qui liturgiam genti Visigothorum conderet 210 , siquidem ejus industria ad fidem catholicam revocati fuerant, et addunt sanctum Isidorum scripsisse 211 Leandrum, in Ecclesiasticis Officiis, non parvo studio laborasse, quae verba putant ad liturgiae Gotho-Hispanae compositionem alludere. Sed undenam habuerunt Hispanos episcopos formam liturgiae novam, ob reditum Visigothorum ad catholicam communionem, in suas Ecclesias intromittere voluisse? Quis unquam antiquorum de hac innovatione mentionem fecit? At si sine antiquorum auctoritate excogitata est hujus novae liturgiae, in gratiam gentis Gothorum compositio, nonne tanquam merum figmentum rejici debet? maxime cum plura sint nec levia argumenta quae persuadent catholicam Hispanorum ecclesiam eamdem retinuisse formam liturgicam post conversionem gentis Gothorum, quam antea frequentaverat.
 
 
-[0056C] {#pl.85.0056c}
+[56C] {#pl.85.56c}
 175. At, inquiunt, liturgiae appellationes supplent defectum antiquorum scriptorum, et ostendunt eam in gratiam gentis Gothorum conditam fuisse: nam et Gothica appellari solet, et Gotho-Hispana. Recte. Sed hae appellationes apud recentiores tantummodo inveniuntur, apud scriptores antiquos, qui ante annum septingentesimum scripsere, minime recurrunt.
 
 
-[0056D] {#pl.85.0056d}
+[56D] {#pl.85.56d}
 176. Deinde, qui pro argumento liturgiae ejus nomina producunt, utique norunt eam Mozarabicam dictam esse, non quidem quia in gratiam Mozarabum composita fuerat, sed quia Mozarabes ea in sacris officiis utebantur. Eadem ratione Gotho-Hispana dicta est, et Gothica, non quia apud Gothos orta, aut apud eos, priusquam in Hispaniam venissent, in usu fuerat 212 ; sed quia Hispani [XLVIII] et Visigothi in unam quodammodo gentem et in unam catholicam communionem coalescentes, hanc sacrificandi formam retinuerunt, eamque solam in omni Visigothorum imperio adhiberi voluerunt, satis apte a Neotericis et Gothica, et Gotho-Hispana dicta est. Sed inde male colligunt eam in gratiam gentis Gothorum a sancto Leandro, aut ab alio quocunque, fuisse compositam.
 
 
-[0057A] {#pl.85.0057a}
+[57A] {#pl.85.57a}
 177. Quod autem addunt, sanctum Leandrum, Isidoro teste, in ecclesiasticis Officiis, non parvo laborasse studio, verum quidem est, sed ad missam Mozarabicam, seu Gotho-Hispanam nihil pertinet, ut infra ostendam, quando de auctore Missalis Mozarabici sermo erit 213 , ea enim verba tantummodo respiciunt Orationalem librum, quem sanctus Leander composuerat.
 178. P. Petrus Le Brun non modo assumit sanctum Leandrum liturgiam Gotho-Hispanam composuisse, sed methodum quoque tradit quam in ea componenda secutus est 214 . Non enim, inquit, putandus est Leander ordinem omnino novum excogitasse, imo potius magnam partem veterum rituum Ecclesiarum Hispaniae retinuisse, quibus plures Orientalis Ecclesiae consuetudines, plures etiam Gallicanas, inseruit, ut liturgiam conderet quae omnibus placeret. At contra Honoratus a Sancta Maria opinatur sanctum Leandrum novum ordinem liturgiae apposuisse 215 , cui ante eum multi sancti episcopi manus adhibuerant.
 
 
-[0057B] {#pl.85.0057b}
+[57B] {#pl.85.57b}
 179. At ne dicamus sanctum Leandrum novum ordinem novamque [XLIX] dispositionem liturgiae, praeter allatas rationes, prohibet silentium sancti Isidori, et Patrum conciliorum Toletani III et IV. Is enim, cui certe gesta praeclara fratris sui optime nota erant, non praetermisit Leandri fide atque industria factum esse ut populi gentis Gothorum ab Ariana insania ad fidem catholicam reverterentur, operaque ab eo composita accurate recenset, de liturgia tamen eo composita, de novo ordine ab eo veteri liturgiae dato, ne verbum quidem profert, quamvis locus monebat ut cum de conversione Gothorum, Leandri industria perfecta, mentionem fecisset, de liturgiae Gotho-Hispanae auctore loqueretur, nec ambigendum videtur, quin de eo mentionem fecisset, si sanctus Leander is fuisset qui novam liturgiam condiderat, aut veteri novum ordinem in gratiam gentis Visigothorum tribuerat.
 
 
-[0058A] {#pl.85.0058a}
+[58A] {#pl.85.58a}
 180. Neque putandum est Patres concilii Toletani IV sanctum Leandrum innominatum praetermissuros fuisse, si eam formam liturgiae Gotho-Hispanae tribuisset quam suis decretis comprobarunt. Cur enim auctorem ejus liturgiae silerent, quam ab omnibus Ecclesiis Hispaniae et Galliae Gothicae in posterum observari voluerunt? At nullus erat istiusmodi auctor quem laudarent, si enim is exstitisset, utique tempus inutiliter, tot decretis circa rem liturgicam condendis minime trivissent, sed ratione quadam magis expedita rem totam paucis verbis confecissent, praecipiendo ut secundum ordinem atque methodum a sancto Leandro (aut ab alio quocunque, si ullus ejusmodi exstitisset) traditam, res divina in posterum fieret. At illi plures canones queis ritus emendarent condidere, iisque, quasi totidem testibus, probarunt liturgiam a sancto Leandro compositam nullam omnino exstitisse.
 
 
-[0058B] {#pl.85.0058b}
+[58B] {#pl.85.58b}
 181. Ad conjecturas vero quibus indulget P. Le Brun si quis attenderit, is profecto inveniet eum sibi in eo contradicere, quod dicat Leandrum ritus plures Gallicanos liturgiae Gotho-Hispanae inseruisse, et in eo quod addit 216 ordinem antiquum, quem in liturgia Gotho-Hispana observare licet praecipue a prisco ritu Gallicano venire. Si enim, quod P. Le Brun fatetur 217 , liturgia Gallicana eadem olim fuerit atque Hispana, ordo antiquus liturgiae Hispanae non proveniebat a liturgia Gallicana, sed ipse liturgia Gallicana dicendus est. Nec opus erat ut sanctus Leander liturgiae Gotho-Hispanae compositioni ritus Gallicanos insereret, siquidem iidem erant Gotho-Hispani.
 
 
-[0058C] {#pl.85.0058c}
+[58C] {#pl.85.58c}
 182. In eo vero quod ait, sanctum Leandrum liturgiae Gotho-Hispanae ritus et consuetudines Ecclesiae Orientis intulisse, et antiquum ordinem, quem in ea videre est, partim ab Ecclesiis Orientis devenisse 218 , egregie fallitur. [L] Nam ne unum quidem ritum, in tota liturgia Gotho-Hispana demonstrare potest qui Graecorum aut Orientalium dici debeat 219 .
 
 
-[0059A] {#pl.85.0059a}
+[59A] {#pl.85.59a}
 183. Statim occurrit Symbolum Constantinopolitanum, quod secundum formam Orientalium Ecclesiarum Gotho-Hispani et Mozarabes in missa recitant. Sed primo recitatio Symboli Constantinopolitani in liturgiam Hispanam decreto concilii Toletani III illata fuit, non vero a sancto Leandro.
 184. Secundo, Symboli in missa recitatio censeri non debet ritus proprius Ecclesiarum Orientis; quippe quae speciali edicto Justini Junioris Augusti liturgiis jam olim constitutis addita fuit. Tertio, ritus recitandi Symboli, in missa Gotho-Hispana, adeo discrepat a recitandi modo Graecorum et Orientalium, ut proprie Gotho-Hispanus sit, nec dici debeat Graecus, aut Orientalis, neque verba illa, secundum formam Orientalium, quae in canone secundo concilii Toletani III leguntur, referuntur ad ritum recitandi, sed ad formam ipsam Symboli.
 
 
-[0059B] {#pl.85.0059b}
+[59B] {#pl.85.59b}
 185. Nam sacerdos Gotho-Hispanus, juxta citatum canonem concilii Toletani III 220 , peracta donorum consecratione, priusquam dicat orationem Dominicam, elevans altius panem sanctum, ut a populo videri possit, elata voce, dicit: Fidem, quam corde credimus, ore autem dicamus, et continuo populus recitat Symbolum Constantinopolitanum 221 . At sacerdotes Graeci et Orientales Symbolum ante consecrationem elementorum recitant 222 , et Graeci quidem primum pacem faciunt, et deinde Symbolum dicunt 223 , Orientales vero primum recitant Symbolum, et deinde pacis osculum sibi invicem tribuunt 224 . Sed nec Graeci, neque Orientales aut donorum elevationem, aut solemnem formulam, Fidem, quam corde credimus, etc., recitationi Symboli praemittere solent; unde apparet ritum Gotho-Hispanum recitandi Symboli plane alium esse atque diversum a Graecorum et Orientalium ritibus 225 . Consulto autem [LI] Hispani inter suum ritum recitandi Symbolum et ritum Graecorum discrimina constituisse videntur, ne crederentur, suscepta consuetudine recitandi Symboli in missa, legibus imperatoris Graeci obtemperare voluisse. Hinc, nulla facta mentione edicti Justini, aperte dicunt hunc ritum synodum statuisse consultu piissimi ac gloriosissimi Reccaredi regis, et addunt rationes peculiares cur Symbolum recitari in missa praeceperint, adeo illis cordi erat ne aut dignitatem Ecclesiae suae, liturgiam alienis ritibus interpolando, aut majestatem regni, violasse viderentur, ritum quemdam admittendo qui imperatoris Graeci edictis antea fuerat in Oriente susceptus.
 
 
-[0060B] {#pl.85.0060b}
+[60B] {#pl.85.60b}
 186. Praeter Symbolum Constantinopolitanum, quod in argumentum rituum ab Orientalibus desumptorum afferri solet, preces diaconicae, et solemne illud Sancta sanctis in missa Gotho-Hispana et in Orientalium Anaphoris inveniuntur; sed perperam inde concludunt sanctos episcopos, Leandrum Hispalensem, Martinum Dumiensem et Joannem Gerundensem hosce ritus e Graecia in Hispaniam attulisse. Illi quidem Constantinopoli aliquandiu versati, Graecis litteris probe imbuti fuerunt; et eam ob causam (nam nulla alia profertur) male 226 in suspicionem vocantur, perinde ac si patriam liturgiam alienis Graecorum ritibus interpolassent.
 
 
-[0060C] {#pl.85.0060c}
+[60C] {#pl.85.60c}
 187. Nam preces diaconicae Gotho-Hispanorum et numero et ordine differunt ab iis quas Graeci et Orientales recitant, ut minime censendi sint Gotho-Hispani hunc ritum ab Orientalibus desumpsisse. Quin potius Officium precum ex iis haberi debet, quae a primis liturgiarum conditoribus instituta fuerunt, nam et in liturgiis Gallorum Mediolanensium, Afrorum et Hispanorum, inveniebatur. Verba autem solemnia Sancta sanctis in liturgiis Gotho-Hispana, Constantinopolitana et Orientalium diversas actiones liturgicas constituunt. Nam Graeci prius Sancta sanctis dicunt, et deinde hostiam frangunt 227 , quem morem liturgia Alexandrina sancti Marci retinet 228 . At Gotho-Hispani prius panem sanctum frangunt, et tum Sancta sanctis dicunt 229 . Praeterea tam Graeci quam Orientales, quando Sancta sanctis dicunt, corpus Domini attollunt, ut a populo videatur, et adoretur 230 ; [LII] at Gotho-Hispani ad ea verba hostiam non elevant, sed fragmentum hostiae in calicem dimittunt 231 . Non est igitur cur aures patulas iis praebere debeamus qui persuadere nituntur liturgiam Gotho-Hispanam a sancto Leandro, aliisque celeberrimis viris, Graecorum caeremoniis fuisse inspersam, cum ne unum quidem ritum assignare queunt quem necesse sit fateri Gotho-Hispanos a Graecis aut ab Orientalibus mutuatos esse.
 
 ### XII. An sanctus Isidorus auctor fuerit liturgiae Gotho-Hispanae.
 
 
-[0061B] {#pl.85.0061b}
+[61B] {#pl.85.61b}
 § XII. An sanctus Isidorus auctor fuerit liturgiae Gotho-Hispanae.
 188. Alia opinio, quae sanctum Isidorum liturgiae Gotho-Hispanae auctorem agnoscit, apud recentiores magis accepta et pervulgata est 232 . Ea duplici argumento fulcitur. Primum est recepta hominum persuasio, liturgiae appellatione quae Isidoriana nominatur confirmata. Aliud est concilii Patres Toletani IV hanc provinciam sancto Isidoro dedisse, ut formam liturgiae componeret, quam, amota varietate rituum, Ecclesiae omnes Hispaniae et Galliae Gothicae in posterum observarent.
 189. At haec etiam opinio antiquorum auctoritate caret, et meris conjecturis nititur. Neminem enim antiquorum hactenus laudare potuerunt qui liturgiam Gotho-Hispanam nominaverit Isidorianam. Guitmundus episcopus Aversanus, qui anno octogesimo supra millesimum aerae Christianae defunctus traditur, omnium antiquissimus citatur qui sanctum Isidorum Missale quoddam Hispanum scripsisse dixerit 233 , ut mirum sit Nicolaum Antonium, virum doctum et accuratum scripsisse 234 Isidorianum nomen Breviario et Missali Mozarabico ab ultima antiquitate attributum esse.
 
 
-[0061C] {#pl.85.0061c}
+[61C] {#pl.85.61c}
 190. Neque aliud quo utuntur argumentum majoris momenti est. Vulgo quidem jactatur concilium Toletanum IV curam condendi novam Liturgiam sancto Isidoro imposuisse; at haec assertio antiquorum auctoritate minime fulcitur, de ea silet concilium Toletanum IV, quod, si id muneris sancto Isidoro tribuisset, canonem de ea re, ut fieri solet, utique constituisset. Canon autem ejusmodi nullus exstat. Braulio quoque, et Hildefonsus, qui de operibus sancti Isidori scripserunt, de cura condendae liturgiae illi imposita, et de conscripta ab eo [LIII] liturgia mentionem facere debuissent, de utraque tamen altum siluerunt.
 
 
-[0062A] {#pl.85.0062a}
+[62A] {#pl.85.62a}
 191. Neque causa erat cur Patres concilii Toletani IV munus componendae novam liturgiae formam sancto Isidoro ullive committerent. Illis sane maxime cordi erat ut una et eadem forma celebrandi mysteria et ecclesiastica obeundi officia in omni Visigothorum regno aequaliter observaretur, eamque introduxerunt quam postea Ecclesia Gotho-Hispana constanter retinuit. Sed forma liturgica nova non erat, neque Ecclesiis Hispaniae et Galliae ignota, sed ea ipsa, cui immemorabili consuetudine assueverant. Cum igitur Patres Toletani id unum assequi vellent, ut antiquum Hispanorum ordinem, sublatis innovationibus, omnes Ecclesiae regni Visigothorum retinerent, nulla illis causa supererat cur provinciam sancto Isidoro imponerent novum aliquem rituum et caeremoniarum ordinem componendi.
 
 
-[0062B] {#pl.85.0062b}
+[62B] {#pl.85.62b}
 192. Praeterea, satis manifestum est liturgiam illam quam sanctus Isidorus in libris suis de ecclesiasticis Officiis illustrat et explicat non aliam quam Gotho-Hispanam esse, illam scilicet quam concilium Toletanum IV sua auctoritate confirmavit, et stabilivit, et etiam satis certo constat sanctum Isidorum libros de ecclesiasticis Officiis scripsisse antequam concilium Toletanum IV celebraretur, eos enim libros Fulgentio Astigitano episcopo, fratri suo, inscripserat, qui, prius quam concilium hoc conveniret, pie obierat, sedemque Abentio cesserat, uti ex subscriptionibus episcoporum apparet. Jam vero planum est Patres hujus concilii non demandasse sancto Isidoro curam componendi liturgiam, quam optime noverant, diu antea compositam fuisse, et usu frequentatam, neque credibile est ut Cassander, ad Pamelium scribens, animadverterat sanctum Isidorum, libris illis de Officiis ecclesiasticis, eam explicasse et illustrasse liturgiam quam ipse condiderat.
 
 
-[0062C] {#pl.85.0062c}
+[62C] {#pl.85.62c}
 193. Demum sanctus Isidorus, in brevi prologo quem libris de Officiis ecclesiasticis praemisit, professus dicturum se quibus auctoribus orta fuerint ea quae in Officiis ecclesiasticis celebrantur, non semetipsum, non Leandrum, nec alios liturgiae Gotho-Hispanae auctores agnoscit, quam Scripturam sacram, apostolorum traditionem, eorum nimirum qui in Hispania Ecclesias constituerunt et Ecclesiae consuetudinem.
 
 
-[0062D] {#pl.85.0062d}
+[62D] {#pl.85.62d}
 194. Nihil igitur auctoritatis hisce opinionibus tribuendum est quae sanctum Leandrum, aut sanctum Isidorum liturgiae Gotho-Hispanae auctores et conditores praedicant. Sunt enim mera recentiorum figmenta, post X et XI saeculum nullo certo auctore orta, ab iis deinde propagata qui ritus patrios celeberrimis sanctorum Leandri et Isidori nominibus. Tanquam scuto quodam, contra impugnatores protegere atque tutari nitebantur.
 
 
-[0063A] {#pl.85.0063a}
+[63A] {#pl.85.63a}
 195. At, inquiunt, saltem concedendum est datam fuisse sancto Isidoro curam expurgandi veterem liturgiam ab innovationibus quae, episcoporum incuria, in eam irrepserant, eamque ob causam liturgiam Gotho-Hispanam [LIV], haud immerito Isidorianam esse appellatam. Equidem opinor non modo in iis quae ad liturgiam pertinent, sed in caeteris quoque hujus concilii canonibus condendis praecipuas partes sancti Isidori fuisse; is enim synodo praefuit, et magna doctrinae et sanctitatis fama vigebat; nihilominus, cum liturgia Gotho-Hispana, apud antiquos scriptores Isidoriana non appelletur, et canones omnes concilii Toletani IV communi Patrum nomine editi sint, emendatio liturgiae videtur potius toti concilio quam sancto Isidoro tribuenda.
 
 ### XIII. An liturgia Gotho-Hispana ab apostolorum aevo ad excidium regni Visigothorum in Hispania constanter obtinuerit.
 
 
-[0063B] {#pl.85.0063b}
+[63B] {#pl.85.63b}
 § XIII. An liturgia Gotho-Hispana ab apostolorum aevo ad excidium regni Visigothorum in Hispania constanter obtinuerit.
 196. Jam vero liturgiam quam concilii Toletani IV Patres emendarunt, et solam, ab omnibus, in missarum celebratione, et in matutinis vespertinisque precibus, aliisque ecclesiasticis officiis, adhiberi voluerunt, eam esse, quam ab apostolis suis acceptam Hispana Catholicorum Ecclesia perenni usu retinuerat, praeter hactenus dicta, plura sunt quae persuadent. Nam in decretis hujus concilii, quae circa liturgiae constitutionem versantur, hae voces, nonnulli, quidam, aliaeque similes, frequenter recurrunt, quae haud obscure indicant abusus et innovationes quae emendantur fuisse paucorum, ritus vero et caeremonias quae constituuntur, et communi Patrum voce approbantur, a maxima Ecclesiarum parte antea fuisse longo usu receptas et confirmatas. Sic, exempli causa, canon septimus habet: Comperimus, quod per NONNULLAS Ecclesias, in die sextae feriae passionis Dominicae, clausis basilicarum foribus, nec celebratur officium, nec passio Domini populis praedicatur. Tum communi omnium nomine praecipitur ut die Veneris sancto fiat officium, mysterium crucis praedicetur, et criminum indulgentia clara voce ab omni populo postuletur. Sic canon nonus habet lucerna, et cereus in pervigiliis Paschae apud QUASDAM Ecclesias non benedicuntur, etc., praecipitur deinde ut quotannis lucerna et cereus benedicantur. Sic canone duodecimo in QUIBUSDAM quoque Hispaniae Ecclesiis laudes post Apostolum decantantur, priusquam Evangelium praedicetur, etc., et praecipiunt ut laudes post lectum Evangelium cantentur. Hae voces, cum admodum frequenter in hisce decretis recurrant, ostendunt, quod aiebam, ritus quos Patres approbarunt nec recentes, neque ignotos fuisse, sed jam antea passim receptos, abusus vero paucos admisisse, ut qui nonnulli et quidam dici potuerint
 
 
-[0064A] {#pl.85.0064a}
+[64A] {#pl.85.64a}
 197. Neque praetermittendum videtur, in tot decretis, quae de rebus liturgicis concilia Hispana edidere, ne unum quidem inveniri, [LV] quo aut numerus, aut ordo, constituitur illarum septem solemnium orationum, quibus liturgia Gotho-Hispana maxime constat, et ab aliis secernitur, cujus rei non alia ratio apparet quam quia haec praecipua et maxima pars liturgiae constanti usu in omnibus Hispaniae Ecclesiis eodem ordine semper celebrata fuit. Si enim in hanc partem varietas aliqua aut abusus irrepsisset, procul dubio episcopi in synodis remedium statim adhibuissent, quemadmodum a concilii Toletani IV Patribus factum est, qui canone decimo insignem paucorum abusum castigarunt, a quibus oratio Dominica diebus duntaxat Dominicis recitabatur, contra quos decrevit synodus ut quisquis sacerdotum, vel subjacentium clericorum, hanc orationem Dominicam quotidie, aut in publico, aut in privato officio praeterierit, propter superbiam judicatus, ordinis sui honore mulctetur.
 
 
-[0064B] {#pl.85.0064b}
+[64B] {#pl.85.64b}
 198. Praeterea, liturgiae Gotho-Hispanae multa et insignia occurrunt vestigia, tam in conciliis Hispanis quam in scriptoribus, et maxime in Breviario et in Missali nostro, et in Orationali Gothico Blanchinii, ut minime dubitandum sit quin haec ea sit liturgia cui a suscepta fide Christiana Hispani constanter adhaeserint. Et ut a concilio Toletano IV 235 incipiam, in eo mentio fit solemnis formulae, Erigite vos, qua diaconus populum monebat ut erecti orarent, eamdemque Missale Ximenii retinuit.
 
 
-[0064C] {#pl.85.0064c}
+[64C] {#pl.85.64c}
 199. Canone nono fit mentio de lucerna et cereo paschali, qui juxta vetustam Hispaniae consuetudinem 236 in vigiliis paschalibus solemniter benedicuntur. Canone undecimo agunt de alleluia canendo, quem ritum apud Hispanos vetustum esse testatur sanctus Isidorus 237 .
 200. Canone decimo tertio agitur de missis, de precibus, de hymnis, de orationibus, seu de manuum impositionibus quae, inquiunt, ut fierent, admonet atque hortatur Timotheum Apostolus, quibus verbis auctorem suae liturgiae agnoscunt Paulum apostolum.
 
 
-[0064D] {#pl.85.0064d}
+[64D] {#pl.85.64d}
 201. Concilium Toletanum III, anno 589, in minori doxologia Gloria et honor, vetusto Hispanorum ritu, dicendum esse indicavit 238 . Canone secundo decrevit ut ante orationem Dominicam Symbolum Constantinopolitanum recitetur. Canone undecimo meminit de impositione manuum super poenitentes, et canone vigesimo tertio de festivitatibus sanctorum egit.
 
 
-[0065A] {#pl.85.0065a}
+[65A] {#pl.85.65a}
 202. Concilium Bracarense II, anno 572, canone primo mandavit ut catechumeni Symbolum fidei, per dies viginti ante Pascha doceantur; quo etiam tempore ad purgationem exorcismi eos concurrere jussit, eamque consuetudinem vetustam [LVI] fuisse docet 239 .
 203. Concilium primum Bracarense, anno 561, capitulo tertio, formam tradidit qua sacerdos populum salutat, et qua populus respondere debet 240 , praecepitque ut eadem salutandi formula episcopi et presbyteri utantur. Idem concilium capitulo 16, 17 et 21, de commemoratione defunctorum, quae in oratione post nomina, et dum diptycha recitantur, fit, et de cantu psalmorum in funeribus adhibendo meminit.
 
 
-[0065B] {#pl.85.0065b}
+[65B] {#pl.85.65b}
 204. Concilium Valentinum, anno 646, capit. 1, constituit ut in ordine lectionum legeretur Evangelium post Apostolum, et ut catechumenis permittatur interesse concioni sacerdotis, qui mos postea invaluit, cum antea diversa fuerit disciplinae ratio.
 205. Concilium Barcinonense, anno 540, constituit 241 ut psalmus quinquagesimus ante Canticum dicatur, et ut benedictio in matutinis precibus tribuatur fidelibus 242 , quae ii aegre intelligent quibus Breviarium Mozarabum Ximenii, et ratio persolvendi divina officia apud Gotho-Hispanos ignota sunt. Eodem quoque spectat canon trigesimus concilii Agathensis; nam antiquitus cursus Gallicanus idem ferme erat qui Gotho-Hispanus, ad quem etiam pertinet canon decimus concilii Gerundensis, anno 517 celebrati, quo praecipitur ut oratio Dominica in matutinis et vespertinis precibus quotidie dicatur.
 
 
-[0065C] {#pl.85.0065c}
+[65C] {#pl.85.65c}
 206. Concilium Tarraconense, anno 516, cap. 4, liturgiam Hispanam statuta Deo solemnia appellavit, utpote quae statuto numero, et certo ordine dispositarum lectionum Scripturae, orationum, hymnorum, precum et antiphonarum constabat. Concilium Toletanum primum, anno 400, canone primo et quarto, indicat Hispanos in missa tres aut plures lectiones recitasse, et canone quinto, missam quotidie celebrari solitum fuisse, et canone nono officium ecclesiasticum celebrare, antiphonas facere dixit, quia uti modo Mozarabum officium, ita tunc Hispanorum cursus ecclesiasticus ex antiphonis, cum suis orationibus, praecipue constabat.
 
 
-[0066A] {#pl.85.0066a}
+[66A] {#pl.85.66a}
 207. Concilium Caesaraugustanum primum, anno 380, canone quarto, de Adventu Domini agit, quem in Hispania festive celebrabant 243 . Concilium Illiberitanum, anno 305, [LVII] prohibet, canone vigesimo nono, ne energumeni nomen ad altare cum oblatione recitetur, quo indicat nomina ad altare olim in Hispania recitata fuisse, quem morem adhuc ritu proprio Mozarabes retinuerunt. Et canone quadragesimo octavo prohibet ne sacerdotes pedes lavent recenter baptizatorum, erat enim mos vetustissimus Hispaniae, et Galliae, lavare pedes neophytorum e sacro lavacro egredientium, qui ritus hoc canone non prohibetur, sed tantummodo, ne sacerdotes, hoc est ne episcopi, lavent pedes neophytorum interdicitur, non vero, ne a presbyteris, levitisque laventur 244 . Alia plura vestigia liturgiae Gotho-Hispanae in conciliis Hispanis recurrunt, sed ea praetereo ne eadem saepius repetantur.
 
 
-[0066B] {#pl.85.0066b}
+[66B] {#pl.85.66b}
 208. Alia vero ejusdem liturgiae vestigia in Missali et in Breviario Mozarabum, atque in Orationali Gothico inveniuntur, quibus et horum librorum antiquitas, et liturgiae Gotho-Hispanae perpetuus in Hispania usus comprobantur, et primum omnium occurrit illatio missae Natalis Domini, Vere dignum . . . quia post multa tempora, in hac die, ANTE NON MULTA TEMPORA . . . nobis natus est Christus Jesus Unigenitus tuus . . . quae verba vetustissimam antiquitatem prae se ferre videntur, nec quidquam prohibet quominus a primis liturgiae conditoribus, aevo apostolico, scripta fuerint, quibus non ante multa tempora Christus natus dici potuit.
 
 
-[0066C] {#pl.85.0066c}
+[66C] {#pl.85.66c}
 209. Occurrunt in Missali et in Breviario Mozarabum orationes quae conscriptae apparent quando cultus profanorum numinum adhuc vigebat, cum cruentis sacrificiis et omni apparatu insanae superstitionis 245 ; magnam quoque antiquitatem sapit oratio [LVIII] Missa quae Dominica quarta post Pascha recitatur, scripta cum, prae multitudine paganorum, fideles pauci essent, crux Christi populo derisioni foret, et persecutio imminens metueretur 246 .
 
 
-[0067A] {#pl.85.0067a}
+[67A] {#pl.85.67a}
 210. Acta sanctorum Fructuosi, Augurii et Eulogii, qui Tarracone, anno 259 in persecutione Valeriani et Gallieni, passi sunt, antiqua quaedam vestigia liturgiae Hispanae exhibent 247 . Nam, praeter vetustam Hispanorum consuetudinem jejunandi feria quarta et sexta, referunt etiam, sanctum Fructuosum episcopum, cum ad amphitheatrum comburendus duceretur, cuidam, a quo rogabatur ut sui memor foret, respondisse: In mente me habere necesse est Ecclesiam catholicam ab Oriente usque in Occidentem diffusam; quo responso, quod sanctus Augustinus magnifice laudat 248 , martyr aperte alludebat ad formulam solemnem diaconicarum precum, Ecclesiam catholicam, in orationibus, in mente habeamus, etc., quae adhuc in missa Mozarabica dicitur 249 , et circa medium saeculi III in missa Hispana dicebatur, unde inferre licet hasce preces, rata et praescripta forma, antea in Ecclesiis recitari consuevisse 250 .
 
 
-[0067B] {#pl.85.0067b}
+[67B] {#pl.85.67b}
 211. In Breviario Mozarabum [LIX] die tertia jejuniorum Kalendarum Januarii, post antiphonam primam, ad primam, exstat oratio quae composita fuit quando pagani, quorum pauci antea aures veritati praebuerunt, frequentes ad Ecclesiam confluebant 251 , quemadmodum tempore Constantini Magni filiorumque ejus contigit. Neque diu post ea compositae videntur orationes illae Orationalis Gothici, et Breviarii Mozarabum 252 , et officium ad quod in Missali canitur die Epiphaniae, quibus mentio fit baptismatis solemniter eo die collati 253 , quam consuetudinem Siricius papa sustulit, decretali sua epistola ad Hymerium Tarraconensem data.
 
 
-[0068A] {#pl.85.0068a}
+[68A] {#pl.85.68a}
 212. Exeunte saeculo IV Prudentius hymnum scripsit (qui in libro Cathemerinon quintus legitur) in laudem luminis paschalis, quod annis singulis, juxta morem vetustum Ecclesiarum Hispaniae, solemniter accendebatur. Hunc autem hymnum Prudentium non panxisse in laudem lucernarii quod, in ecclesiis, ad preces vespertinas accendebatur, ut alii volunt 254 , neque ad commendandam quotidianam lucernarum accensionem in privatis Christianorum aedibus, ut Nicolao Heinsio placuit 255 , contextus hymni abunde comprobat, satis aperte indicans eum scriptum fuisse in laudem lucernae quae accendebatur, non singulis diebus, sed vigiliis quibusdam solemnioribus, [LX] quibus post noctem insomnem Eucharistia celebrabatur, ita enim habet: Nos festis trahimus per pia gaudia, noctem conciliis, votaque prospera, certatim vigili congerimus prece, exstructoque agimus liba sacrario. Has autem vigilias paschales fuisse hymnus pariter docet, nam nocte illa celebrabantur, . . . . . Qua redit Deus stagnis, Ad superos, ex Acherociticis; et qua Marcent supplicibus tartara mitibus, Exsultatque sui carceris otio Umbrarum populus liber ab ignibus. Quae vigiliis paschalibus unice competunt. Nam, ut nonnullorum antiquorum ferebat opinio, damnati apud inferos poenis vacabant ea nocte qua singulis annis Christi Resurrectio celebrabatur. Non est igitur cur a recepta antiquorum sententia recedamus quae tenet Prudentium scripsisse hunc hymnum in laudem paschalis luminis.
 
 
-[0069B] {#pl.85.0069b}
+[69B] {#pl.85.69b}
 213. Circa finem saeculi IV 256 Asterius, episcopus Toletanus, corpora martyrum Complutensium Justi et Pastoris detexit, illis basilicam erexit, et missam eorum, quae in Missali Mozarabum legitur, composuit.
 214. Ineunte saeculo V, ingens barbarorum colluvies, depopulata Gallia, Hispaniam inundavit. Sacra profanaque pessumdedit, et primum cum Hispanis, et cum milite Romano, deinde inter se pugnando, sanguine et caedibus cuncta replevere. De malis quae ab iis, hoc tempore, Hispani, maxime catholici (plerique enim barbarorum erant Ariani, multi quoque Pagani) perpessi sunt frequenter mentio recurrit in orationibus Missalis et Breviarii Mozarabum, et Orationalis Gothici, quae apparent tum conscriptas fuisse dum haec in Hispania gererentur 257 .
 
 
-[0070A] {#pl.85.0070a}
+[70A] {#pl.85.70a}
 215. Circa haec tempora missa sancti Martini [LXI] Turonensis, quae in Missali nostro exstat, videtur composita. Nam in oratione post nomina haec habet: Hunc virum, quem, coeliculis admirandum, martyribus adgregandum AETATIS NOSTRAE TEMPORA PROTULERUNT jubeas auxilium nostris ferre temporibus 258 . Quae scripta videntur quando virtutum sancti Martini recens erat memoria, et eorum qui virum admirabilem de facie noverant saltem aliqui adhuc vivebant. Unde conjicere licet hanc missam triginta aut quadraginta annis post mortem sancti Martini compositam fuisse.
 
 
-[0070B] {#pl.85.0070b}
+[70B] {#pl.85.70b}
 216. P. Petrus Le Brun opinatur hanc missam non nisi post annum quingentesimum sexagesimum esse conscriptam 259 , scilicet postquam Suevi ad catholicam communionem redierunt. Tum enim opinatur cultum sancti Martini Hispanos suscepisse. At quis unquam diceret eum hominem aetatis nostrae tempora protulisse, quem ante annos centum et sexaginta mortuum esse constaret? Praeterea, etsi veneratio sancti Martini plurimum apud Hispanos aucta sit post Suevorum reditum ad catholicam communionem, tamen diu antea sanctus Martinus in Hispania colebatur, uti a sancto Gregorio Turonensi docemur 260 .
 
 
-[0070C] {#pl.85.0070c}
+[70C] {#pl.85.70c}
 217. Mabillonius, qui contendit liturgiam Mozarabicam, hoc est, Gotho-Hispanam, minus antiquam esse quam Gallicanam 261 , contra hunc locum missae sancti Martini duo opponit. Primum, inquit illud aetatis nostrae posse protrahi longius quam ad unum saeculum. Fateor, si sermo foret de longaevis illis hominibus qui ante deluvium vixerunt. Sed quoniam tempore sancti Martini hominum vita non fuit diuturnior quam modo est, ea quae ante annos centum acciderunt non aetate nostra, sed patrum, aut avorum, aetate gesta dicebantur, quemadmodum modo dicuntur.
 
 
-[0071A] {#pl.85.0071a}
+[71A] {#pl.85.71a}
 218. Deinde opponit verba illa aetatis nostrae ex antiquiori liturgia desumpta fuisse. Si vir eruditus nomine liturgiae intelligat Missale aliquod aut Sacramentarium, non repugno. Planum enim est plerasque missas, quae modo in Missali Mozarabico habentur ex antiquiori aliquo Missali Gotho-Hispano fuisse depromptas. Sed Missale illud ejusdem erat ritus cujus est missa sancti Martini, scilicet Hispanici, atque adeo missa sancti Martini, quamvis olim in antiquiori Missali descripta fuerit, in argumentum antiquitatis ritus Hispani recte adducitur. Sin nomine liturgiae ritum ab Hispano Ordine diversum intelligat, illi non assentior, eique missa sancti Martini opponitur, quae ubique ritum Gotho-Hispanum repraesentat, et argumenta hactenus prolata fidem faciunt liturgiam Gotho-Hispanam, [LXII] ante annum Christi quadringentesimum in Hispania obtinuisse.
 
 
-[0071B] {#pl.85.0071b}
+[71B] {#pl.85.71b}
 219. Ad saeculum V referri potest missa Dominicae quintae post Pascha, quamvis valde probabile sit ante annum quadringentesimum scriptam fuisse. Ejus enim inlatio 262 haud obscure alludit ad opinionem illam quam Missale Gallicanum vetus 263 et Missale Gallo-Gothicum 264 aperte tradunt, et antiquorum non pauci tenuerunt 265 . Moriente Christo Domino non modo animam humanam, sed Verbum quoque divinum, soluta ad breve tempus hypostatica unione, a carne humana sejunctum fuisse, et corpus dominicum ab anima et Verbo separatum jacuisse in sepulcro. Haec autem opinio haeresi Apollinarii et quorumdam Arianorum erroribus nimis favens post concilium Chalcedonense adeo deseri coepit, ut vix putandus sit auctor hujus missae saeculo VI scripsisse. Notum enim est receptam in Ecclesia disciplinam non permisisse ut in missis et in orationibus publice recitandis opiniones suspiciosae insererentur.
 
 
-[0072A] {#pl.85.0072a}
+[72A] {#pl.85.72a}
 220. Ad saeculum VI (nisi forte, quod credibile est, antiquior sit) pertinet forma confessionis, seu apologiae, quam in missa sacerdotes Hispani faciebant, et quam adhuc in missa Mozarabica recitant 266 : Ea enim scripta fuit quando concio sacerdotis habebatur post apologiam 267 , atque adeo post oblationem munerum. Sed cum concilium Valentinum, anno 546, ordinem missae Hispanae in hac parte mutaverit, praecipiendo ut concio sacerdotis in missa catechumenorum haberetur, apparet formam hanc confessionis, sive, uti aiebant, apologiae, compositam fuisse saltem circa initium saeculi VI.
 221. Ad haec tempora (nisi forte antiquior sit) pertinet missa sancti Vincentii martyris 268 , in qua est, praeter consuetam, alia oratio ad pacem, antiquitus, uti videtur, peculiaris Ecclesiae Caesaraugustanae, quae tunicam sancti Vincentii diligenter conservabat 269 .
 
 
-[0072B] {#pl.85.0072b}
+[72B] {#pl.85.72b}
 222. Eodem saeculo VI defluente, anno 538, 270 Vigilius epistolam decretalem scripsit ad [LXIII] Profuturum, Bracarensem episcopum, de qua infra recurret sermo. In ea epistola innuit inter liturgiam Romanam et Hispanam id discriminis intercedere, quod Hispana, pro dierum festorum numero, missas orationesque diversas haberet, Romana vero (quod de canone missae intelligendum est) nullo tempore, nullave interveniente festivitate, preces haberet diversas, sed semper eodem tenore oblatio munera consecraret. Cumque eamdem orationum missarumque varietatem in liturgia Mozarabica Missalis Ximenii inveniamus quae in liturgia Hispana ineunte saeculo VI, observabatur, haud temere asserere possum liturgiam Gotho-Hispanam et Mozarabicam a prisca Hispanorum liturgia minime dissentire.
 
 
-[0072C] {#pl.85.0072c}
+[72C] {#pl.85.72c}
 223. Occurrunt in Missali nostro, in Breviario Mozarabum et in Orationali Gothico, orationes quae alludunt ad persecutiones quas Catholici ab Arianis patiebantur, quarum aliquae referri possunt ad persecutionem imperante Constantio adversus clerum catholicum motam, aliae ad persecutionem ab Eurico Gothorum rege motam 271 . At nullae posteriores habendae sunt persecutione Leovigildi, qui ultimus regum Visigothorum Ecclesiam Hispanam persecutus est.
 
 
-[0073A] {#pl.85.0073a}
+[73A] {#pl.85.73a}
 224. Eo enim exstincto, Visigothi, cum rege suo Reccaredo, ad Ecclesiam catholicam redierunt. Et simul cum Gothis magna Suevorum multitudo 272 a perfidia Ariana ad orthodoxam fidem conversa est. Concilium Toletanum III convocatum fuit, in quo, quod ad rem liturgicam pertinet, constitutum fuit ut in missa Symbolum Constantinopolitanum recitaretur priusquam Dominica diceretur oratio 273 . Quem ritum Gotho-Hispani et Mozarabes constanter retinuerunt.
 225. Post conversionem gentis Gothorum ad catholicam communionem sanctus Isidorus, jam episcopus, hortante fratre suo Fulgentio, Astigitano episcopo, libros duos de ecclesiasticis Officiis, scripsit, quibus liturgiam Gotho-Hispanam illustravit. Hos libros, ut ipse testatur, ex scriptis vetustissimorum auctorum composuit, quorum etiam verbis quandoque usus est. Dolendum sane ne nomina quidem istorum [LXIV] scriptorum superesse, at hoc saltem ex testimonio sancti doctoris habemus, non defuisse scriptores qui ritus et caeremonias Ecclesiae Hispanae vetustissimis temporibus scripto consignaverunt.
 
 
-[0073B] {#pl.85.0073b}
+[73B] {#pl.85.73b}
 226. Elipandus Toletanus, in epistola ad Albinum 274 , locum quemdam citat ex oratione quae Benedictio lucernae inscribitur 275 , quem sancto Isidoro attribuit. Et nunc ad concilium Toletanum IV redivimus, a quo liturgia Gotho-Hispana, quem tot indiciis semper apud Hispanos viguisse deprehendimus, ita constituta et confirmata fuit, ut ea in posterum Ecclesiae omnes Hispaniae et Galliae Gothicae sola usae sunt; exciso autem, Saracenorum armis, regno Visigothorum, Hispani, qui et Mozarabes appellati sunt, eamdem solam, per trecentos et amplius annos, in sacris celebrandis adhibuere. Cumque haec eadem sit atque liturgia Missalis Ximenii, hanc quoque apostolicam sortitam esse originem asserere possumus.
 
 ### XIV. An liturgia Romana ab Ecclesiis provinciae Bracarensis in concilio primo Bracarensi suscepta fuit.
 
 
-[0073C] {#pl.85.0073c}
+[73C] {#pl.85.73c}
 § XIV. An liturgia Romana ab Ecclesiis provinciae Bracarensis in concilio primo Bracarensi suscepta fuit.
 227. Liturgiam Gotho-Hispanam apud catholicos Hispanos solam obtinuisse, praeter hactenus dicta, persuadet scriptorum Hispanorum, et maxime sancti Isidori, silentium de alia quacunque liturgia quae in illis regionibus aliquando in usu fuerit. Si enim unus excipiatur canon, quem mox examinabo, nihil in scriptoribus, nihil in conciliis Hispaniensibus invenire est quod suspicionem moveat aliam liturgiam eos unquam suscepisse praeter hanc unam quam Gotho-Hispanam et postea Mozarabicam appellarunt.
 
 
-[0074A] {#pl.85.0074a}
+[74A] {#pl.85.74a}
 228. Canon quem proxime indicavi est vigesimus secundus, aut, ut in aliis Codicibus ponitur, capitulum quartum concilii primi Bracarensis: Item placuit ut eodem ordine missae celebrentur ob omnibus QUOMODO Profuturus 276 (alii, cum Garsia Loaisa, legunt QUEM Profuturus) quondam hujus metropolitanae sedis episcopus ab ipsa apostolicae sedis auctoritate suscepit scriptum.
 
 
-[0074B] {#pl.85.0074b}
+[74B] {#pl.85.74b}
 229. Mabillonius 277 ex hoc canone constare putat Romanum ritum, saltem in provincia Bracarensi, Vigilio pontifice maximo susceptum fuisse. Et Cajetanus Cenni 278 , ex eodem canone, et ex Codice canonum 279 in quo hic canon [LXV] refertur, putavit probari posse liturgiam Romanam in omne Gothorum regnum intromissam fuisse.
 230. At canon Bracarensis, etsi Missam ab omnibus eodem ordine celebrandam esse praescribat, et, interposita apostolicae sedis auctoritate, varietatem rituum et caeremoniarum a missarum celebratione auferre conetur, Romanam tamen liturgiam suscipiendam esse aperte non praecipit. Non ignoro viros eruditos contendere canonem hunc ad epistolam decretalem Vigilii, Profuturo Bracarensi inscriptam, alludere, in qua epistola exstat articulus de Ordine Romano. Attamen, si patres Bracarenses voluerunt liturgiam Romanam in Suevorum regnum inducere, quare tam obscure locuti sunt? Quare aperte non dixerunt: Item placuit ut omnes ordine Romano missas faciant? Si, hoc uno canone, et rituum concordiam, et liturgiae Romanae susceptionem complecti voluerunt, quare tam distincte primum edixerunt, ut de eo nemo dubitare possit, secundum adeo obscure, ut etiam a nomine liturgiae Romanae abstinuerint? Neque ex Decretali Vigilii 280 eruitur Bracarensis provinciae Ecclesias hoc tempore liturgiam Romanam admisisse.
 
 
-[0075A] {#pl.85.0075a}
+[75A] {#pl.85.75a}
 231. Profuturus Bracarensis episcopus Silverio Pontifici scripserat, eumque de die futuri Paschatis, de forma baptismatis, de Ecclesiarum consecratione, aliisque de rebus, interrogaverat, inter quas etiam de ordine missae Romanae, an pro solemnitatum et festorum numero diversus esset, an idem semper foret? Huic epistolae (Silverio jam aut mortuo, aut in exsilium deportato) Vigilius respondit.
 232. Et, quod ad rem nostram facit, haec habet: Ordinem quoque precum, in celebritate missarum, nullo nos tempore, nulla festivitate, significamus habere diversum, sed semper eodem tenore oblata Deo munera consecrare. Quoties vero Paschalis, Pentecostes, Epiphaniae, sanctorumque Dei fuerit agenda festivitas, singula capitula diebus apta subjicimus, quibus commemorationem sanctae solemnitatis, aut eorum facimus quorum natalitia celebramus. Caetera vero ordine consueto prosequimur. Quapropter et ipsius canonicae precis textum direximus subter adjectum quam, Deo propitio, ex apostolica traditione accepimus. Et ut charitas tua cognoscat quibus locis aliqua festivitatibus apta connectes, paschalis diei preces similiter adjecimus.
 
 
-[0075B] {#pl.85.0075b}
+[75B] {#pl.85.75b}
 233. Quae Vigilii verba ad missae canonem, non autem ad integram missam Romanam, pertinere perspicuum est. Nam solus missae Romanae canon eodem tenore constanter recitatur, non vero ea quae canonem praecedunt et consequuntur. Certe, tempore Vigilii, multae et diversae praefationes in missis recitabantur, et orationes multae variaeque ante praefationem, et absoluto canone, dicebantur, quemadmodum Sacramentaria vetusta, [LXVI] Leonianum et Gelasianum, demonstrant. In canone quoque capitula diebus apta inserebantur infra actionem, uti in Sacramentario Gelasiano videre est
 
 
-[0075C] {#pl.85.0075c}
+[75C] {#pl.85.75c}
 234. Hoc autem ex responsione Vigilii satis aperte patet, liturgiam qua Bracarensis provincia utebatur in eo a Romana fuisse dissimilem, quod haec canonem haberet, precum ordinem, et verborum tenorem eumdem constanter retinentem, illa vero nullam missae partem haberet quae variabilis non fuerit; quo apparet missam Bracarensium eamdem fuisse atque Gotho-Hispanam, in qua ista missarum, precum et orationum varietas manifeste cernitur.
 
 
-[0075D] {#pl.85.0075d}
+[75D] {#pl.85.75d}
 235. At, cum in decretali epistola Vigilii nulla fiat mentio de liturgia Romana suscipienda, ac ne minimum quidem indicium sit Bracarensi episcopo in animum venisse receptum suae provinciae ordinem liturgicum mutare, ex hac epistola deduci nequit regni Suevorum Ecclesias, abdicata Hispana, Romanam liturgiam hoc tempore admisisse.
 236. Neque alia videtur fuisse causa cur Vigilius de liturgiae Romanae canone mentionem fecerit, quam ut Profuturi curiositati satisfaceret, qui, ritus Romanos noscendi cupidus pontificem interrogaverat, an, quemadmodum in Hispania, pro liturgicorum dierum multitudine, missas haberent diversas, Romanis mos similis fuerit, et aequalis missarum multitudo atque varietas. Cui respondet Vigilius Ecclesiam Romanam hanc orationum et precum varietatem non admittere, sed semper eodem tenore oblata Deo munera consecrare. Eique textum canonicae precis (nam de canone missae loquebatur) et exemplar missae paschalis misit, ut, iis inspectis, seriem liturgiae Romanae, ejusque ab ordine Hispano discrepantiam, clarius dignosceret.
 
 
-[0076A] {#pl.85.0076a}
+[76A] {#pl.85.76a}
 237. At, inquiunt, canon Bracarensis clare praecipit ut missae ab omnibus eo ordine celebrentur quem profuturus Roma missum accepit. Quod idem est ac si praecepisset ut missae ab omnibus ordine Romano fierent, atque adeo ut liturgia Romana in tota Gallaecia reciperetur. Mabillonius minime dubitat quin ordo ille fuerit Gelasianus 281 . Nec negari potest Romanam Ecclesiam, sedente Vigilio, Sacramentario Gelasiano usam esse.
 
 
-[0076B] {#pl.85.0076b}
+[76B] {#pl.85.76b}
 238. Sed ne dicamus Sacramentarium Gelasianum ad Profuturum missum esse, obstat Vigilii epistola, in qua scribit se missae canonem et missam paschalem misisse, de Sacramentario Gelasiano prorsus silet. Unde Cajetanus Cenni 282 recte quidem negat Sacramentarium Gelasianum Profuturo fuisse missum; at in eo quod addit, integrum ordinem missae Romanae Vigilium in Hispaniam non misisse, viro erudito minime assentior; mihi enim certum est missam etiam paschalem, quam Vigilium Profuturo misisse constat, integrum ordinem missae Romanae complexam esse.
 
 
-[0076C] {#pl.85.0076c}
+[76C] {#pl.85.76c}
 239. Cennius etiam peculiarem opinionem [LXVII] habet circa ordinem Romanum quem opinatur Bracarenses, omnesque Hispanos, hoc tempore, suscepisse 283 . Putat enim orationi post sanctus integrum canonem Romanum subjectum fuisse, quo absoluto, orationem post secreta, sive post pridie, recitatam esse, et reliqua, usque ad missae finem, more consueto Hispano fuisse peracta. Sed hujusmodi ordo, nec Romanus, neque Hispanus dici potuit. Sed confusus quidam, ex utroque conflatus, qui, usque ad finem orationis post Sanctus ritum Hispanum retinebat, tum ad finem usque canonis Romanum, ac demum quae canonem consequuntur more Hispano perficeret.
 240. Verum, cum hic confusus ordo Romanus non sit, nec a Vigilio, neque ab apostolicae sedis auctoritate, in Hispaniam missus, de eo canon Bracarensis intelligi nequit. Sed neque de Gelasiano ordine intelligendus est; nam etsi missa Paschalis, quam Vigilius ad Profuturum miserat, Gelasiani ordinis fuerit, non ideo tamen miserat ut, ejus instar, Profuturus missas Gelasianas componeret, quae in Gallaeciae Ecclesiis recitarentur. Si enim hoc illi curae fuisset, integrum Sacramentarium Gelasianum, non unicam ejus missam, in Hispaniam misisset, facilius namque et expeditius erat Sacramentarium, transcribere, et ad usus Hispanorum accommodare, quam novum componere.
 
 
-[0077A] {#pl.85.0077a}
+[77A] {#pl.85.77a}
 241. Causam vero ob quam Vigilius Romanum canonem et missam paschalem in Hispaniam misit, ipse in epistola hanc unam assignat, ut Profuturo, diligenti alienorum rituum indagatori, non modo praecipuam partem, quae in canone sita est, sed omnem missae Romanae ordinem sub aspectu ita poneret ut seriem ejus atque dispositionem oculis etiam percipere facile posset.
 242. Canonem vero Bracarensem vigesimum secundum conditum fuisse, non ut in Suevorum regno liturgia Gelasiana susciperetur, sed duntaxat ut concordia in Missarum celebratione induceretur, persuadent canones decimus nonus, vigesimus, et vigesimus primus, ejusdem synodi, qui omnes agunt de rituum concordia omnesque sanciti fuerunt postquam fuisset relecta auctoritas sedis apostolicae ad quondam Profuturum directa episcopum.
 
 
-[0077B] {#pl.85.0077b}
+[77B] {#pl.85.77b}
 243. Praeterea silentium episcoporum Gallaeciae qui concilio Toletano IV interfuerunt luculenter probat Ecclesias Gallaeciae, tempore illius concilii, Romanis ritibus minime addictas fuisse. Nemo enim ignorat auctoritate concilii Toletani IV concordiam liturgicam Ecclesiis totius imperii Visigothorum restitutam esse, et priscum Hispanorum celebrandi ordinem ita confirmatum, ut hoc uno in posterum uti permissum fuerit. Quomodo autem factum est ut Gallaeciae praesules muti et elingues sederent, quando usum liturgiae Romanae sibi Ecclesiisque suis interdici animadverterunt, cui jam, ut assumitur, per annos supra septuaginta adhaeserant? quare totius provinciae consuetudinem [LXVIII] concilii celebris auctoritate inductam, et Romanae Ecclesiae venerationem non opposuerunt? Hujus sane silentii non alia ratio afferri potest quam quia liturgia Romana apud Gallaeciae populos usu et praxi nunquam obtinuerat.
 
 
-[0077C] {#pl.85.0077c}
+[77C] {#pl.85.77c}
 244. Denique cura peculiaris quam concilium Toletanum IV posuerat in iis consuetudinibus provinciarum evellendis quae liturgicae concordiae obesse poterant, plane persuadet ritus Romanos in Gallaecia usitatos minime fuisse. Nam, ut hoc uno exemplo utar, cum concilium primum Bracarense auctoritatem Laodiceni concilii 284 secutum, prohibuisset 285 ne hymni humano ingenio compositi in Ecclesia canerentur, Patres Toletani canonem hunc Bracarensem, contra receptum morem Ecclesiarum Hispaniae et Galliae conditum, suo decreto 286 abrogarunt, imposita excommunicationis poena iis qui hymnos rejicere eo nomine ausi fuerint, quod humano ingenio compositi fuissent, nec in divinis Scripturis legerentur.
 
 
-[0077D] {#pl.85.0077d}
+[77D] {#pl.85.77d}
 245. Patres igitur Toletani, qui in hac re, longe minoris momenti, adeo severi se exhibuerant, si in Gallaecia vigentem deprehendissent liturgiam Gelasianam, eam innominatam utique non praetermisissent. Sed aut aperte sustulissent; aut, quod, pro Hispanorum erga Romanam Ecclesiam reverentia, magis credibile est, ejus usum in Gallaecia suis decretis confirmassent. Sed quandoquidem concilium Toletanum IV altum silet de Romanis ritibus, et constat solam liturgiam Gotho-Hispanam in Hispania et in Gallia Gothica post hoc Concilium obtinuisse, minime dubitandum videtur quin Catholici in Gallaecia eidem liturgiae semper adhaeserint quam reliquae Hispaniarum provinciae constanter retinuerant.
 
 ### XV. De primaeva origine liturgiae Gallicanae inquiritur. Et an ex Hispania in Galliam, an potius e Gallia in Hispaniam propagata fuerit.
 
 
-[0078A] {#pl.85.0078a}
+[78A] {#pl.85.78a}
 § XV. De primaeva origine liturgiae Gallicanae inquiritur. Et an ex Hispania in Galliam, an potius e Gallia in Hispaniam propagata fuerit.
 
 
-[0078B] {#pl.85.0078b}
+[78B] {#pl.85.78b}
 246. Liturgiam Gallicanam adeo similem fuisse Gotho-Hispanae, ut una atque eadem haberi potuerit, ex hactenus dictis satis aperte constat. Nunc de primis ejus auctoribus ejusque primaeva origine breviter agendum, de qua duplicem opinionem inveni. Alia Hilduini, Sandionysiani abbatis qui liturgiam Gallicanam fidei in Galliis praedicationi coaevam facit. Alia anonymi Spelmani, qui eam post susceptam fidem Christianam in Galliam venisse docet. Hilduinus, ad Ludovicum Pium scribens de rebus gestis sancti Dionysii 287 , [LXIX] Parisiorum episcopi, inter auctores qui Acta sancti martyris, scriptis commendaverant, cum Vesbium quemdam laudasset: Huic, inquit, astipulari videntur antiquissimi et nimia vetustate pene consumpti Missales libri, continentes missae ordinem more Gallicano, QUI AB INITIO RECEPTAE FIDEI IN HAC OCCIDENTALI PLAGA EST HABITUS, usque quo tenorem quo nunc utimur Romanum susceperit. Aliaque subdit, quibus antiquitas Missalium istorum confirmatur, et innuitur sanctum Dionysium formam hanc liturgiae Gallis tradidisse, ut planum sit, juxta mentem Hilduini liturgiam Gallicanam una cum fide Christiana in Gallia natam, aut saltem illuc a primis gentis apostolis delatam fuisse, nec Gallos, praeter hanc unam, formam celebrandi divina ullam agnovisse, antequam Pipinus et Carolus Magnus liturgiam Gregorianam, abrogata Gallica, Ecclesiis intulerunt.
 
 
-[0078C] {#pl.85.0078c}
+[78C] {#pl.85.78c}
 248. At anonymus Spelmani 288 tradidit primam et vetustissimam Gallorum liturgiam Romanam fuisse, auctoremque habuisse sanctum Petrum apostolorum principem 289 . Hunc ordinem, inquit, sanctus Trophimus, Arelatensis episcopus, et sanctus Photinus, episcopus Lugdunensis, et martyr, apostoli Petri discipulus, ecclesiis quas in Gallia constituerant primi tradidere.
 
 
-[0078D] {#pl.85.0078d}
+[78D] {#pl.85.78d}
 249. Sed, ut idem subdit, post mortem sancti Photini, sanctus Irenaeus, qui Romae a sancto Clemente papa fuerat ordinatus episcopus Lugdunensis, diversum ordinem celebrandi divina Gallos docuit 290 , qui, per omnes Galliarum Ecclesias propagatus, liturgiae Gallicanae nomen obtinuit.
 
 
-[0079A] {#pl.85.0079a}
+[79A] {#pl.85.79a}
 250. Hujus liturgiae primaevum auctorem anonymus perhibet sanctum Joannem apostolum et evangelistam, qui hanc formam obeundi divina Ecclesiis Asiae tradidit, additque sanctum Polycarpum, Smyrnensem episcopum et martyrem celebrem, eodem ordine officia divina perfecisse, eidemque assuevisse sanctum Irenaeum, dum in Asia discipulus Polycarpi versaretur.
 251. Quare, si vetusto huic scriptori fides habeatur, cursus [LXX] sive ordo, Gallicanus in Asia ortus est, a sancto Joanne apostolo institutus. Sed quoniam Paulus apostolus omnium primus Evangelium in Asia praedicavit, et Ecclesias constituit, quibus utique liturgiae ordinem dedit, haud incredibile est ordinem Asianum a sancto Joanne institutum, plurimam retinuisse primigeniae illius liturgiae Asianae a Paulo traditae.
 
 
-[0079B] {#pl.85.0079b}
+[79B] {#pl.85.79b}
 252. Qualis autem fuerit ordo ille Asiaticus sancti Joannis, anonymus non docet, nec nobis, in tanto temporum intervallo, et rituum sacrorum vicissitudine, conjicere licet. Id unum videtur credibile, eum magnam affinitatem habuisse cum illa liturgia quae saeculo VI exeunte in Gallia vigebat. Nam anonymus aperte ait sanctum Joannem evangelistam primum cursum Gallorum decantasse, inde postea beatum Polycarpum, discipulum apostoli Joannis, et demum sanctum Irenaeum tertium ipsum cursum in Gallia cantasse. Cum autem cursum Asiaticum Gallicanum nominet, verisimile est cursum Gallorum saeculi VI et VII, quo tempore anonymus scripsisse creditur, haud dissimilem fuisse cursui Asiatico sancti Joannis.
 
 
-[0079C] {#pl.85.0079c}
+[79C] {#pl.85.79c}
 253. An vero idem prorsus habendus sit ordo ille Asiaticus atque Gallicanus saeculi VI, aut VII, ambiguum est. Nam anonymus videtur indicare cursum Asiaticum, postquam in Gallia receptus est, opere doctorum virorum lectiones, modulationes, antiphonas, responsoria, sonos et alleluias, recepisse, e sacra Scriptura desumptas, atque adeo nonnihil mutatum fuisse. Sed, quod dolendum est, in textu anonymi, hoc loco, lacunae inveniuntur 291 , quae scriptionis seriem abrumpunt, et impediunt ne dignoscamus an liturgia Gallicana formam Asiaticam puram et putam retinuerit, an ab ea aliquantulum recesserit.
 
 
-[0080A] {#pl.85.0080a}
+[80A] {#pl.85.80a}
 254. Ex iis vero quae adhuc in textu anonymi supersunt facile est percipere cursum hunc, sive Asiaticum, sive Gallicanum dixeris, eumdem fuisse atque Gotho-Hispanum, uterque enim iisdem constabat partibus, scilicet modulationibus, sonis, laudibus, responsoriis, antiphonis, cum suis orationibus, et Scripturarum lectionibus, quemadmodum descriptionem anonymi cursus Gallicani cum Breviario Mozarabum conferenti patebit. Unde nobis colligere licet liturgiam Asiatico-Gallicanam haud diversam exstitisse a Gotho-Hispana.
 255. Hilduinus quoque haud aegre anonymo conciliari potest, ambo enim conveniunt in asserenda antiquitate liturgiae Gallicanae, et in ejus cum Gotho-Hispana consensu indicando. At Hilduinus cum sciret liturgiam Gallicanam apud Parisienses a suscepta fide Christiana in usu fuisse, quibus a sancto Dionysio, Ecclesiae conditore, tradita fuerat, in eo erravit, quod putaverit [LXXI] sanctum Dionysium aetate apostolica vixisse, et inter primos fidem Christianam in Gallia praedicasse. At si cum recepta opinione ponamus sanctum Dionysium, imperante Decio, Galliam illustrasse, nihil erit in opinione Hilduini quae anonymo contradicat.
 
 
-[0080B] {#pl.85.0080b}
+[80B] {#pl.85.80b}
 256. Eruditissimus Mabillonius quaestionem serio instituit 292 , an liturgia Gallicana aetate praecesserit Hispanam, vel, ut ille loquitur, Mozarabicam, eique formam et exemplum praebuerit. Nec dubitavit secundum Gallicanam pronuntiare. Quam, inquit, antiquiorem esse Gotho-Hispana multa persuadent. Scilicet 293 liturgiam Gallicanam auctores habuisse Hilarium, Musaeum et Sidonium, Mozarabicam vero ipsos Hispanos ad Leandrum et Isidorum saeculi VII episcopos, tanquam ad suos auctores, revocare. Eamdem quaestionem retractat P. Joannes Pinius 294 , argumenta Mabillonii fuse refert, eaque evincere negat ordinem Gallicanum antiquiorem esse Hispano, eive formam aut exemplar praebuisse.
 
 
-[0080C] {#pl.85.0080c}
+[80C] {#pl.85.80c}
 257. Sane argumenta Mabillonii debilia sunt, etenim constat liturgiam Hispanam diu ante Leandrum et Isidorum in Hispania obtinuisse, et liturgiam Gallicanam aetatem Hilarii, Sidonii et Musaei praecessisse. Qui, quamvis libros liturgicos ediderint, tamen auctores habendi non sunt liturgiae Gallicanae.
 258. Sed cum Mabillonius docuerit 295 liturgiam Gallicanam et Toletanam, seu Gotho-Hispanam, eamdem esse, miror virum eruditum serio inquirere voluisse utra harum antiquior fuerit, et alteri exemplar praebuerit. In eumdem lapidem impegit P. Petrus Le Brun, qui cum docuisset 296 liturgiam Gallicanam, saltem quoad formam, in Missali cardinalis Ximenii adhuc vigere, et pluribus ostendisset liturgiam Mozarabicam Gallicanae simillimam fuisse 297 , Gallosque, saeculo IX, persuasum habuisse eamdem liturgiam qua Hispani utebantur in Gallia obtinuisse, priusquam Pipinus et Carolus Magnus Romanum ordinem in Galliam intulerunt, idem nihilominus asseruit liturgiam Gallicanam exemplar exstitisse Gotho-Hispanae, et sanctum Leandrum plures ritus Gallicanos in liturgiam Hispanam transtulisse 298 , adeo ut ea vetustatis species quae in liturgia Mozarabica cernitur ab ordine Gallicano mutuata fuerit.
 
 
-[0081A] {#pl.85.0081a}
+[81A] {#pl.85.81a}
 259. His igitur et similibus praetermissis, quae serio de una atque eadem liturgia agitari nequeunt, quaeri potest an vetusta haec forma divina officia celebrandi, quam constat eamdem aliquando in Hispania, et in Gallia viguisse, primaevam suam originem Hispaniae, an potius Galliae debeat, et deinde an e Gallia in Hispaniam, an potius ex Hispania in Galliam devenerit.
 
 
-[0081B] {#pl.85.0081b}
+[81B] {#pl.85.81b}
 [LXXII] 260. Quibus interrogationibus, nisi fides adhibeatur anonymo Spelmani, nihil, non dicam certi, sed quod probabile sit, responderi potest. At si placuerit anonymo credere, interroganti an liturgia Gotho-Hispana, quae et Gallicana est, orta sit in Hispania, an potius in Gallia, responsio facilis est et expedita, eam neque in Gallia, neque in Hispania, sed in Asia initium coepisse, ubi a sancto Joanne apostolo instituta fuit, unde in Galliam a sancto Irenaeo translata est.
 
 
-[0081C] {#pl.85.0081c}
+[81C] {#pl.85.81c}
 261. Ad alteram vero interrogationem, an e Gallia in Hispaniam translata fuerit, difficilior est et magis intricata responsio. Nam non apparet, praeter hanc unam, apud Hispanos antiquos aliam quamcunque formam liturgicam in mysteriis Catholicorum usitatam fuisse: constat etiam, tempore sancti Irenaei, et etiam antea, Ecclesias in Hispania fuisse constitutas, quae utique liturgia non carebant. E quibus consequitur, et tempore sancti Irenaei, et ante ejus aetatem, Hispanos hac forma liturgica quae in Hispania Gotho-Hispana, in Gallia, Gallicana dicta est usos esse, quin ea ex Gallia in Hispaniam devenerit. Quandoquidem sanctus Irenaeus eam in Gallia adhibere coepit postquam episcopus ordinatus est, ut anonymus testatur, quem unum in hac re ducem habemus.
 
 
-[0081D] {#pl.85.0081d}
+[81D] {#pl.85.81d}
 262. Igitur, quoniam vetusta haec liturgiae forma e Gallia in Hispaniam propagata non est, et anonymus dicit eam ex Asia in Galliam opere sancti Irenaei devenisse, incredibile non est eamdem aliquanto citius ex Asia in Hispaniam quoque delatam fuisse, ab iis episcopis quos, juxta vetustam Hispanorum traditionem, Romae ordinatos apostoli Petrus et Paulus in Hispaniam praedicatum miserunt. Qui hanc formam Asianam, utpote haud dissimilem liturgiae qua apostolus Paulus in Hispania usus fuerat, Ecclesiis a se constitutis tradiderunt. Haec ut in re admodum obscura, et cujus nullam pene notitiam habemus, tanquam prorsus non incredibilia dicta sint, nunc ad auctores Missalis Mozarabici devenio.
 
 ### XVI. An sanctus Leander, aut sanctus Isidorus, aut sanctus Julianus auctor fuerit Missalis Mozarabici.
 
 
-[0082A] {#pl.85.0082a}
+[82A] {#pl.85.82a}
 § XVI. An sanctus Leander, aut sanctus Isidorus, aut sanctus Julianus auctor fuerit Missalis Mozarabici.
 263. Apud Hispanos aliasque gentes passim admissa atque vulgata opinio est, quae Missale Mozarabum, hoc est Gotho-Hispanum, aut a sancto Leandro, aut a sancto Isidoro, aut ab utroque editum fuisse tenet. Et alii quidem in hoc insigni opere primas partes sancto Leandro, secundas sancto Isidoro tribuunt, alii contra Leandrum opus inchoasse, Isidorum perfecisse volunt.
 
 
-[0082B] {#pl.85.0082b}
+[82B] {#pl.85.82b}
 264. Sed hae opiniones antiquis ignotae erant, nec enim pro iis ullus citatur Auctor qui ante excidium regni Visigothorum scripserit. Qua unica ratione argumentationes omnes et conjecturae recentiorum falsi convincuntur. Quomodo enim sine [LXXIII] antiquorum testimonio innotescere potuit recentioris aevi scriptoribus sanctos Leandrum et Isidorum Missalis Gotho-Hispani auctores exstitisse? sanctus Isidorus, in libro de Viris illustribus 299 , opera sancti Leandri recenset, quin de Missali mentionem faciat: In ecclesiasticis officiis non parvo laboravit studio: in toto enim Psalterio, duplici Editione, orationes conscripsit, in sacrificio quoque laudibus atque Psalmis multa dulci sono composuit. Nimirum sanctus Leander Orationale scripsit, quod bis edidit, librum quoque Sacrificiorum, antiphonarum scilicet quae canebantur dum populus offerebat. Librum Laudum, quae lecto Evangelio canebantur, et Psalmorum librum, eorum scilicet, qui in missa canebantur 300 , composuit. In his autem nullus est liber Missalis, quem profecto sanctus Isidorus non omisisset.
 
 
-[0082C] {#pl.85.0082c}
+[82C] {#pl.85.82c}
 265. Eodem argumento conficitur sanctum Isidorum auctorem non esse Missalis Gotho-Hispani, seu Mozarabici. Operum ejus catalogum texuere sanctus Braulio Caesaraugustanus episcopus 301 , qui sancto Isidoro annis ferme decem superstes vixit, et sanctus Hildefonsus 302 , episcopus Toletanus, qui nullum ejus commemorant librum liturgicum, praeter duos de Officiis ecclesiasticis. Hi igitur cum Missale a sancto Isidoro conscriptum non agnoverint, recentiores qui post saeculum XI vixere audiendi non sunt, quando nobis persuadere conantur Missale Mozarabum a sancto doctore compositum fuisse.
 
 
-[0082D] {#pl.85.0082d}
+[82D] {#pl.85.82d}
 266. Horum e primis fuit Guitmundus, Aversanus episcopus, qui in opere quod contra Berengarium scripsit 303 Missale Mozarabum citans, illud sancto Isidoro attribuit. Guitmundus autem anno octogesimo supra millesimum obiisse traditur.
 
 
-[0083A] {#pl.85.0083a}
+[83A] {#pl.85.83a}
 267. At haec opinio videtur in Hispania saeculo XI nata, et in vicinam Galliam, et etiam in Italiam, ab iis propagata qui ritus Mozarabicos contra impugnatores, auctoritate sancti Isidori, tueri satagebant. Liturgia enim Gotho-Hispana, qua Mozarabes utebantur, cum apud Romanum pontificem accusata fuisset, Hispani in Italiam episcopos aliquot miserunt, qui causam rituum Mozarabicorum agerent, eorumque normam consecrandi Eucharistiam legitimam esse demonstrarent. Ii anno millesimo sexagesimo, in concilio Mantuano, coram Alexandro II pontifice et episcopis congregatis, libros suos liturgicos examinandos exhibuere, omnemque causam ita egerunt, ut a pontifice et universo concilio liturgia Mozarabica approbata fuerit 304 . Exinde in Italia quoque compositio Missalis Mozarabici sancto Isidoro tribui coepta est [LXXIV].
 
 
-[0083B] {#pl.85.0083b}
+[83B] {#pl.85.83b}
 268. Nonnulli putarunt concilium Toletanum IV praecepisse ut in omni Visigothorum regno unum esset Missale, et unum Breviarium, eorumque librorum componendi curam sancto Isidoro mandatam fuisse 305 . Sed haec opinio antiquorum suffragio minime fulcitur qui Breviarii aut Missalis a sancto Isidoro compositi mentionem non fecerunt. Praeterea, qui in ea sunt opinione, putant varietatem Missalium et Breviariorum a liturgiae discrepantia sejungi non posse, Patresque Toletanos statuentes ut unus modus in missarum solemnitatibus, unus in matutinis vespertinisque officiis teneatur, consequenter Missalium, Lectionariorum, Orationalium, Antiphonariorum, aliorumque librorum liturgicorum varietatem omnem sustulisse.
 
 
-[0083C] {#pl.85.0083c}
+[83C] {#pl.85.83c}
 269. At plane constat, concordiam liturgicam una cum varietate librorum liturgicorum consistere posse 306 , idque Patribus concilii Toletani IV experientia notum erat. Hispani enim, quamvis una eademque liturgia omnes uterentur, tamen iisdem libris liturgicis ubique non utebantur. Imo singulae provinciae videntur suos habuisse proprios Lectionarios et Missales libros 307 . Hanc autem qualemcunque librorum liturgicorum discrepantiam concilium Toletanum IV non abstulit, sed singulis provinciis suas, in hac re, consuetudines retinere intactas permisit.
 
 
-[0084A] {#pl.85.0084a}
+[84A] {#pl.85.84a}
 270. Et hinc aliud argumentum desumitur ad probandum neque sanctum Leandrum, neque sanctum Isidorum auctores esse Missalis Mozarabici. Hoc enim Missale non erat commune toti Hispaniae, neque proprium provinciae Baeticae, sed Toletanae, hoc est, Carthaginensis provinciae peculiare. Nulla autem erat ratio cur metropolitanus Baeticae curam assumeret conscribendi Missale usibus provinciae Toletanae singulariter destinatum.
 271. Demum Elipandus, cum Missale hoc citaret, ejus auctores non Leandrum, non Isidorum, nominavit, sed praedecessores suos episcopos Toletanos, Eugenium, Hildefonsum et Julianum 308 . Iisque potius quam sancto Isidoro tribuenda est Breviarii et Missalis Mozarabici compositio.
 
 
-[0084B] {#pl.85.0084b}
+[84B] {#pl.85.84b}
 272. Attamen si nomine auctoris hujus Missalis is intelligatur qui Missas quae in eo continentur conscripserat, nec sanctus Isidorus, neque sanctus Hildefonsus, [LXXV] neque sanctus Julianus, neque unus aliquis ejus auctor dicendus est. Quicunque enim Missale Mozarabicum paulo attentius evolverit, inveniet illud neque unius scriptoris, neque unius aevi opus esse. Nam praeter styli varietatem, quae in eadem missa nonnunquam deprehenditur, plures sunt missae quae ante aetatem sancti Isidori compositae fuerunt. Plures etiam sunt quae post mortem sancti doctoris conscriptae sunt.
 273. Harum vero omnium missarum eumdem hominem auctorem esse nemo dixerit. Sed si nomine auctoris Missalis Mozarabici is intelligatur qui Missale Toletanum emendaverit, aut qui una aut altera missa a se composita auxerit, plures hujusmodi auctores inter episcopos Toletanos inveniuntur. Elipandus Eugenium, Hildefonsum et Julianum nominavit, et Julianus opera sancti Hildefonsi enumemerans 309 , eorum partem tertiam missarum, hymnorumque atque sermonum esse ait.
 
 
-[0084C] {#pl.85.0084c}
+[84C] {#pl.85.84c}
 274. Nemo tamen, ut mihi quidem videtur, auctor Missalis et Breviarii Mozarabici meliore jure quam sanctus Julianus nominatur, de quo Felix, et ipse episcopus Toletanus, praedecessoris sui opera recensens, scripsit 310 : Item librum Missarum, de toto circulo anni in quatuor partes divisum, in quibus aliquas vetustatis incuria vitiatas et semiplenas emendavit atque complevit; item librum orationum de festivitatibus anni, quas Toletana Ecclesia, per totum circulum anni, est solita celebrare, partim stylo sui ingenii depromptum, partim correctum, in unum congessit, atque Ecclesiae Dei usibus, ob amorem reliquit sanctae religionis. Quibus apparet sanctum Julianum libros liturgicos Ecclesiae suae diligenter recognovisse, atque emendasse.
 
 
-[0085A] {#pl.85.0085a}
+[85A] {#pl.85.85a}
 275. Duo enim opera commemorat Felix, quorum primum erat liber missarum, sive Missale, quod in partes quatuor divisit, et, in quibusdam missis, amanuensium incuria, vitiatum emendavit, et in aliis missis, quae semiplenae erant complevit, eas orationes addendo quae defecerant. Integras tamen missas novas Julianum adjecisse Felix minime tradidit. Aliud vero ejus opus liber erat orationum, de festivitatibus anni, sive Sanctorale Breviarii Toletani, quem librum non modo emendavit, sed etiam auxit, adjectis orationibus quorumdam sanctorum quae deerant 311 .
 
 
-[0085B] {#pl.85.0085b}
+[85B] {#pl.85.85b}
 276. Missale hoc sancti Juliani idem fuisse atque illud quod Missale Mozarabum postea dictum est, asserere non audeo. Nam Missale Mozarabum est perfecte mistum, sive plenarium, qualis, ut puto, non fuit liber missarum sancti Juliani 312 ; et praeterea missas habet nonnullas post excidium [LXXVI] regni Gothorum compositas. Attamen puto Mozarabes antiquiores libro missarum sancti Juliani usos esse 313 in solemni missarum celebratione, et ex eo compositum fuisse Missale hoc mistum, quod Mozarabicum audit.
 
 
-[0085C] {#pl.85.0085c}
+[85C] {#pl.85.85c}
 277. Quinam autem ejus compositores fuerint, pro certo dicere nequeo. Sed quicunque fuerint, videntur de suo operam tantummodo et industriam contulisse, missasque ab aliis antea compositas ita disposuisse, ut sacerdotes sacra privatim facientes, et qui in ecclesiis ruralibus et minime opulentis deserviebant, quibus librorum et ministrorum copia deerat, in hoc uno libro Lectionarium, Antiphonarium, Benedictionale, librosque ordinum, orationum, et precum haberent, apte ordinatimque, in singulis missis, ita dispositos, ut nihil ad expeditam mysteriorum celebrationem deficeret. Missale Mozarabicum non semel auctum fuisse credibile est, novis quibusdam missis receptis. Rubricas quoque nonnullas recentiores Mozarabes adjecisse apparet, ut negandum non videatur plures exstitisse qui illius compositioni manus adhibuerint.
 
 ### XVI. Missale Mozarabum cum libris liturgicis Gallicanis comparatur.
 
 
-[0086A] {#pl.85.0086a}
+[86A] {#pl.85.86a}
 § XVI. Missale Mozarabum cum libris liturgicis Gallicanis comparatur.
 278. Nunc demum breviter de libris liturgicis Gallicanis hactenus editis dicendum est, quos etiam cum Missali Ximenii comparare lubet, inde enim et praestantia Missalis nostri, et quantum res liturgica, non modo Hispanorum, sed Gallorum etiam, debeat optimo cardinali, splendidius apparebit. Septem omnino in lucem prodierunt libri ad liturgiam Gallicanam pertinentes, quatuor libri Missales, Lectionarius unus, et duo Officiales, admodum breves. Eminentissimus [LXXVII] Thomasius, omnium primus, e Codicibus Vaticanis 314 tres libros Missales Gallicanos Romae, anno 1680, edidit.
 
 
-[0086B] {#pl.85.0086b}
+[86B] {#pl.85.86b}
 279. Quorum uni Missale Gothicum, alteri Missale Francorum, tertio Missale Gallicanum vetus, titulum praefixit. Mabillonius, cum in monasterio Luxoviensi detexisset Lectionarium Gallicanum, hosce tres Missales, et simul librum Lectionarium, Parisiis anno 1685 iterum vulgavit, et opus de Liturgia Gallicana inscripsit. Idem nunquam satis laudandus Mabillonius in monasterio Bobiensi invenit librum Missalem, quem in secunda parte sui Musaei Italici edidit, praemisso titulo Sacramentarium Gallicanum.
 
 
-[0086C] {#pl.85.0086c}
+[86C] {#pl.85.86c}
 280. Denique eruditissimi viri Edmundus Martenius, et Ursinus Durandus, in tomo V sui Thesauri novi Anecdotorum, e ms. Codice monasterii sancti Martini Augustodunensis, duas epistolas edidere, explicationem quamdam liturgiae Gallicanae continentes. Primae harum epistolarum pro titulo est: Quomodo solemnis ordo in Ecclesia agitur, quibus vel instructionibus canon ecclesiasticus decoratur. Alteri vero praemittitur Incipit epistola secunda de communi officio. Eruditi Editores harum epistolarum auctorem agnoscunt sanctum Germanum, Parisiensem episcopum; hos secutus, epistolas istas frequenter sub nomine sancti Germani citare soleo, quamvis mihi incertum sit an sanctus Germanus, an alius, e spissiori aliquo libro officiali eas composuerit. Scatent enim mendis, quae sancto Germano vix tribui possunt. Sed quicunque sit earum auctor, is certe vetustus est, ejusque opus, etsi mendosum, magno rei liturgicae Gallicanae bono editum fuit. Etenim plura quae antea in obscuro erant eo innotescunt, et plerique ritus Gotho-Hispani eorumque cum Gallicanis affinitas confirmantur.
 
 
-[0087A] {#pl.85.0087a}
+[87A] {#pl.85.87a}
 281. Liber Missalis quem Mabillonius in monasterio Bobiensi invenit, quemque Sacramentarium Gallicanum inscripsit, integer est, et ex eo Missalium genere quae mista, aut plenaria dicuntur, habet enim, praeter orationes missales, lectiones Scripturarum, singulis missis proprias, frequenter binas, non raro ternas 315 . Lectiones istae nonnunquam cum iis conveniunt quas iisdem diebus assignat Lectionarium Luxoviense, nonnunquam etiam cum iis quas missale Ximenii assignat. Sed plerumque tam ab his quam [LXXVIII] ab illis dissentiunt. Orationes missales hujus Sacramentarii non raro desumuntur e Missali Gothico, sive Gallo-Gothico, nonnunquam etiam e Missali Mozarabico, aut potius e vetusto Sacramentario quo ii usi sunt qui Mozarabicum composuerunt. Missae Sacramentarii Bobiensis ad ritum Gallicanum stricte non pertinent.
 
 
-[0087C] {#pl.85.0087c}
+[87C] {#pl.85.87c}
 282. Nam ordinem quemdam e Gallicano et Romano commistum atque confusum tenent. Lectiones tres, et Orationes omnes, usque ad finem contestationis, hymnum Gloria in excelsis, canticum Benedicite, et alia quaedam, ex ordine Gallicano desumunt. At, absoluta contestatione, nulla illis est oratio post Sanctus, sed pro ea, contestationi continuo subjungitur integer canon Romanus; quo expleto, recitatur oratio Dominica, et, facta communione, oratio post communionem, quam alia excipit consummatio missae inscripta.
 283. Hic ordo Romensis denominabatur, quemadmodum ex titulo missae primae conjicere licet, ea enim pro ordinario missae ponitur, et missa Romensis cottidiana inscribitur. Ritum hunc Romensem sequitur longe maxima pars missarum Sacramentarii Bobiensis, quae in contestationem desinunt, quibus canon Romanus et alia ad finem usque missae recitanda adduntur, e missa Romensi cottidiana petenda. Sed praeter has, sunt in Sacramentario Bobiensi septemdecim missae quae ritum Gregorianum sectantur, quibus tres sunt orationes ante canonem. Prima nomine proprio caret. Secunda inscribitur secreta, tertia contestatio, quam canon Romanus aliaeque orationes ad finem missae de more consequuntur.
 
 
-[0088A] {#pl.85.0088a}
+[88A] {#pl.85.88a}
 284. Missale illud, quod em. Thomasius missale Francorum inscripsit (quia in missa pro regibus Deum orant pro regni Francorum principibus, et pro statu regni Francorum ) integrum non est, sed ab initio et in fine mutilum. Habet autem, praeter orationes missales pleraque ad ordinationem et benedictionem episcopi, presbyteri, diaconi, et inferiorum clericorum, pertinentia. Consecrationem quoque altaris, ejusque ministerii, et virginum, atque viduarum benedictionem, exhibet, omnia ex Sacramentario Gelasiano em. Thomasii desumpta, ut conferenti patebit, lib. I, n. 95, 20, 98, 103, 88, ubi quaedam occurrunt quibus Gelasianum supplet ea quae Missali Francorum desunt, et plura quae e missali Francorum in Gelasianum transferri queunt.
 
 
-[0088B] {#pl.85.0088b}
+[88B] {#pl.85.88b}
 285. Ordinem quem in missa tenet Missale Francorum, nec ad Romanam, nec ad Liturgiam Gallicanam pertinet, sed ad confusum quemdam ritum e Romana et Gallicana liturgia compactum, ab eo tamen diversum quem tenet Sacramentarium Bobiense. Habet autem orationem post prophetiam, scilicet post canticum Zachariae Benedictus Dominus Deus Israel, etc. Tum unam post precem, quam absolutis precibus diaconicis recitabant, postea duas ante nomina, deinde duas super oblata; has consequitur contestata, quam ritu Romano [LXXIX] praefationem appellant, contestatae subjicitur canon actionis; facta autem communione, recitatur oratio post communionem, quam alia ad plebem excipit.
 
 
-[0088C] {#pl.85.0088c}
+[88C] {#pl.85.88c}
 286. Joannes Morinus 316 opinatus est Missale hoc olim pertinuisse ad Ecclesiam Pictaviensem, quia nullius sancti, praeter sancti Hilarii missam specialiter continet, ipsius nomine in orationibus, in praefatione, et infra actionem, expresso. Additque exaratum fuisse ante annum quingentesimum sexagesimum, Gallis nondum in unum populum cum Francis coalescentibus, ter enim pro regni Francorum nomine preces fiunt, alias pro Francorum principatu, alias pro principibus Francorum, et semel pro salute et incolumitate regni Francorum. At mihi liber non adeo vetustus videtur, sed eo tempore exaratus quo reges inertes regni Francorum habenas majoribus domus moderandas tradiderant. Nam et majores domus principes Francorum denominabantur. Neque argumenta probant Codicem ad usum Ecclesiae Pictaviensis fuisse descriptum. Si enim unica supersit missa sancti Hilarii, id contigit quia liber omnino mutilus est. Quod nomen sancti Hilarii in canone legatur, non magis pro Pictaviensi Ecclesia facit, quam nomen Martini, quod in eodem canone occurrit, faciat pro Ecclesia Turonensi. Demum, quod nomen Hilarii in missa saepius recurrit, probat quidem eam missam esse propriam sancti Hilarii, at non probat librum ad Ecclesiam Pictaviensem aliquando pertinuisse.
 
 
-[0089A] {#pl.85.0089a}
+[89A] {#pl.85.89a}
 287. Missale cui em. Thomasius nomen imposuit Gallicanum vetus paucas habet missas integras, e quibus missa sancti Germani Antissiodorensis et missa secunda Adventus formam Gallicanam retinuerunt. Aliae vero missae hujus libri ritum quemdam e Romano et Gallicano commistum sequuntur. Harum aliae pro oratione post Sanctus partem Romani canonis subjiciunt: talis est missa prima Adventus, in qua contestationi subjicitur canon Romanus, ab his verbis Hanc igitur oblationem, etc. Aliae vero integrum canonem Romanum recipiunt.
 
 
-[0089B] {#pl.85.0089b}
+[89B] {#pl.85.89b}
 288. Talis est missa in Coena Domini, in qua canon Romanus subjicitur contestationi, causa festivitatis, hoc modo interpolatus: Te igitur, etc. Communicantes, et diem sacratissimum celebrantes, quo traditus est Dominus noster Jesus Christus, sed et memoriam venerantes, etc. Hanc igitur oblationem, quam tibi offerimus ob diem jejunii Coenae dominicae, in qua Dominus noster Jesus Christus Filius tuus in Novo Testamento sacrificandi ritum instituit, dum panem ac vinum (quae Melchisedech in praefiguratione futuri mysterii sacerdos obtulerat) in sacramento sui corporis et sanguinis transformavit, quaesumus, Domine, ut placatus accipias, diesque nostros . . . qui pridie quam pro omnium salute pateretur, hodierno die, stans in medio discipulorum suorum accepit panem, etc. Expleto canone, recitatur oratio Dominica, quam excipit benedictio [LXXX] ad populum, tum communio, quam una et altera oratio consequuntur. Atque hunc ordinem pars maxima missarum hujus Missalis retinuerunt.
 
 
-[0089C] {#pl.85.0089c}
+[89C] {#pl.85.89c}
 289. Sunt qui suspicantur Missale hoc ad Ecclesiam Antissiodorensem spectasse, quia missa sancti Germani in ejus initio statim occurrit. Sed cum pars maxima Codicis temporis injuria perierit, quod ex pluribus sanctorum missis quas utique complectebatur unica supersit missa propria sancti Germani, non evincit librum ad usum Ecclesiae Antissiodorensis fuisse conscriptum.
 290. De tempore autem quo liber compositus fuit, opinatur em. Thomasius, nec dissentit Mabillonius, auctorem ejus vixisse priusquam Galliarum provinciae a Romano imperio avulsae in ditionem Barbarorum transiverunt, quia, inquiunt, inter solemnes orationes quae feria quarta majoris hebdomadae recitantur una est pro Romano imperio. At hoc argumentum mihi minime satisfacit. Nam plane apparet hoc Missale scriptum esse post Magni Gregorii pontificatum. Deinde orationes illae solemnes quae feria quarta, in hoc Missali habentur, in omnibus Sacramentariis Gregorianis aut feria quarta, aut feria sexta, majoris hebdomadae recitandae exstant, quo loco etiam exstant in Missali sancti Pii V. Unde apparet eas e libris liturgiae Romanae in hoc Missale translatas fuisse, et quidem verbatim, nec ex iis tempus quo liber hic compositus est indicari posse. Ea vero oratio quam in argumentum adducunt, in Gregorianis Codicibus Rhemensi, et Ratoldi, et in Gelasiano Thomasi, habet: Respice ad Romanorum sive Francorum benignus imperium; et in Codice Ottoboniano: Respice ad Christianum benignus imperium; et Ordo Romanus vetustus: Et postea dicit pro rege Francorum sive pro imperatore. Quare cum illud Romanum imperium non aliud significet quam Francorum imperium Caroli Magni et nepotum ejus, conjicere licet hunc librum aetatem Caroli Calvi non superare.
 
 
-[0090B] {#pl.85.0090b}
+[90B] {#pl.85.90b}
 291. Praestantissimum Missale Gallicani ritus, hactenus editum, illud censendum est, quod em. Thomasius Missale Gothicum inscripsit, non alia de causa, quam quia recentiori manu hunc titulum Codici vetusto inscriptum invenerat. Neque Mabillonius hunc titulum in Editione Parisiensi mutandum putavit. Ambo tamen fatentur (quod antea em. Bona 317 monuerat) librum hunc ad Ecclesiam aliquam Gallicanam olim pertinuisse.
 292. Et Mabillonius quidem hoc Missale in usu fuisse putavit apud Gallos Gothorum imperio subjectos 318 . Ab eadem opinione alienus non erat em. Thomasius 319 , eamque P. Le Brun amplexus est 320 .
 293. Merito, inquit, Gotho-Gallicanum Missale hoc a Mabillonio nuncupatum est, quia usitatum fuit in Gallia Narbonensi, quae Gothis parebat; ego Missale hoc Gallo-Gothicum appello, etsi mihi persuasum sit illud non in Gallia Gothica, [LXXXI] sed in Gallia Francorum imperio subdita, usitatum fuisse. Occurrunt enim in hoc Missali consuetudines quaedam ecclesiasticae quas Ecclesia Gotho-Hispana non admittebat. Puta Rogationes triduo ante Ascensionem celebratae, et jejunium quadragesimale, integris quadraginta diebus esurialibus constans. Notum autem est Ecclesias Galliae Gothicae eosdem ritus easdemque consuetudines ecclesiasticas habuisse atque Gotho-Hispanas.
 
 
-[0090C] {#pl.85.0090c}
+[90C] {#pl.85.90c}
 294. De Rogationibus minime ambigendum, quandoquidem ante missam ascensionis in Missali Gothico, seu Gallo-Gothico, inveniuntur tres missae totidem diebus Rogationum celebrandae. De jejunio vero quadragesimali, quod ab iis qui hoc Missali utebantur diebus integris quadraginta esurialibus celebratum fuerit, haud obscure indicat oratio post Sanctus illius missae quae initio Quadragesimae assignatur. Nam, cum ibi dictum sit Christum Dominum in Moyse et Elia, per quadraginta dies jejunantibus, Quadragesimam dedicasse, subditur: Deinde etiam in suo ipse jejunio eamdem numero dierum jejunii solemnitatem significavit, ut quod ipse Dominus in nostri corporis infirmitate pro nobis jugiter in quadraginta diebus explevit, id nos vel minutatim, EODEM NUMERO DIERUM, calculo distributa observantia, vespertinis refectionibus studeamus imitari. Quibus apparet hos solemne quadragesimale jejunium, non diebus sex et triginta, sed integris diebus quadraginta esurialibus, quibus vespere reficiebantur, constituisse. Atque adeo non quadragesimam, sed quinquagesimam, et fortasse sexagesimam, aut septuagesimam observasse. Non enim jugiter quadraginta dierum jejunium observabant, sed minutatim, hoc est interpolatis quibusdam diebus non esurialibus. Sunt et alia plura quae afferri possunt, sed haec duo sufficiunt ad probandum Missale hoc in Gallia Gothica usitatum non fuisse.
 
 
-[0091A] {#pl.85.0091a}
+[91A] {#pl.85.91a}
 295. Missale Gothicum, sive Gallo-Gothicum ordinem Gallicanum in missis plerumque retinuit, de quo superius satis dictum est. Ne dicam omnes hujus libri missas formam Gallicanam retinere, prohibet rubrica die tertia Rogationum post immolationem adjecta: Post Sanctus, per totas tres missas dicis: Hanc igitur oblationem familiae tuae tibi astantis, etc. Et subjungitur canon Romanus causa solemnitatis Rogationum interpolatus, qui saltem ab his verbis, Hanc igitur, etc., recitabatur; unde apparet missas Rogationum Gallicanas non fuisse, sed Romenses, e liturgia Gallicana et Romana compositas.
 
 
-[0091B] {#pl.85.0091b}
+[91B] {#pl.85.91b}
 296. An praeter missas Rogationum, aliae sint missae hujus libri ad ordinem Romensem pertinentes, nec asserere pro certo, neque negare volo. Dubium movent missae plures, in contestationem desinentes, et exemplar missae cottidianae Romensis, in fine Codicis appositum. Cur enim illud apponerent, nisi ut inde desumerent canonem Romanum, et orationes aliquot quae missis quibusdam deficiebant.
 
 
-[0091C] {#pl.85.0091c}
+[91C] {#pl.85.91c}
 397. Sacramentarium Bobianum et Missale Gallicanum (LXXXII) vetus haud pauca desumunt e Missali Gallo-Gothico, quod propterea hisce duobus antiquius haberi debet. Et vicissim missale Gallo-Gothicum plura habet e Missali Gotho-Hispano desumpta 321 . Sunt etiam nonnulla in Sacramentario Bobiensi a Missali Gotho-Hispano translata, quae in Gallo-Gothico non inveniuntur 322 . Adeo ut nemini dubium esse possit, qui hos libros attentius contulerit, quia Sacramentarium illud Gotho-Hispanum, e quo Missale nostrum Mozarabicum compositum fuit, Galli probe cognitum habuerint, eoque plurimum usi sint compositores librorum Missalium Gallicanorum, qui hactenus in lucem prodierunt. An vero Sacramentarium illud Toletanum idem fuerit atque liber Missalis sancti Juliani, an alter antiquior quem ipse emendavit, nihil statuo.
 
 
-[0092A] {#pl.85.0092a}
+[92A] {#pl.85.92a}
 298. Liber Lectionarius ordinis Gallicani quem Mabillonius in monasterio Luxoviensi repertum in libro secundo de Liturgia Gallicana, a pag. 106, edidit, in initio et in fine, deficientibus membranis, mutilus est 323 . Legenda quoque ab initio Quadragesimae usque ad Dominicam Palmarum et alia nonnulla deficiunt. Segmenta scripturarum quae in hoc libro legenda proponuntur quandoque cum iis conveniunt quae in Missali Mozarabum leguntur, quemadmodum in notis monui, at frequenter ab iis secedunt.
 
 
-[0092B] {#pl.85.0092b}
+[92B] {#pl.85.92b}
 299. Illud autem singulare habet Lectionarium hoc Luxoviense, quod etiam in Sacramentario Bobiensi observare licet, missarum legendis frequenter primam lectionem, quam prophetam et prophetiam appellabant, omnino deficere. Adeo ut missarum sanctorum pars ferme media duas tantummodo Scripturarum lectiones habeat, utramque e novo foedere, et missis dominicalibus pleraeque prima lectione e Veteri (LXXXIII) Testamento priventur. Ejusmodi sunt missae quinque dominicales post clausum Paschae, missa dominicae post Ascensionem Domini, et unica illa missa dominicalis, quae post Pentecosten assignatur. Ex aliis vero missis ea quae in profectione itineris celebratur, et alia quae est de redeundo ab itinere prima lectione carent, qua etiam carent missa in consecratione presbyteri, missa de uno confessore, et aliae nonnullae.
 
 
-[0092C] {#pl.85.0092c}
+[92C] {#pl.85.92c}
 300. Hujus autem defectus causa, cum Codex in iis locis integer sit, aut revocanda videtur ad varietatem quamdam liturgicam, aut forte in eo reponenda, quod lectiones propheticae ex Lectionario proprio, et ab hoc distincto, legi solerent. Sed ne, hac de causa, putemus, missis allatis nulla segmenta e Veteri Foedere legenda attribui, prohibet ipsum Lectionarium, in quo frequenter lectiones propheticae assignantur. Quare haud incredibile videtur, in iis locis in quibus ritus ille ex Gallicano et Romano confusus, quem appellabant Romensem, invaluerat, usu etiam receptum fuisse, contra morem Gallicanum, in certis quibusdam missis duas tantummodo lectiones, easque e Novo Testamento, legere.
 
 
-[0093A] {#pl.85.0093a}
+[93A] {#pl.85.93a}
 301. Jam vero e quatuor Missalibus libris Gallicanis hactenus editis, si Sacramentarium Bobiense excipiatur, nullus est cui aliquid non desit. Nam Missali Gallicano veteri et Missali Francorum plura deficiunt quam quae supersunt. Missali vero Gallo-Gothico nonnulla initio, plura in fine, desiderantur. Praeterea, dempto Sacramentario Bobiensi, in quo sunt lectiones propriae missarum, Missalia Gallicana nihil praeter orationes quae in missa recitantur et benedictiones continent. Neque hactenus liber Antiphonarius Gallicanus detectus est sine quo missa Gallicana celebrari nequit.
 
 
-[0093B] {#pl.85.0093b}
+[93B] {#pl.85.93b}
 302. At Missale Mozarabum cardinalis Ximenii integrum est, missas omnes integras habet, tam eas quas de tempore dicunt, quam votivas, mortuales, sanctorum proprias, et communes, quibus nihil deest ad expeditam earum celebrationem.
 303. Deinde Missale Ximenii, in totius liturgiae ordine atque dispositione ritum Gotho-Hispanum constanter retinet, sine ulla commistione Romani, Ambrosiani, aut alterius cujuslibet ritus. At e libris Gallicanis nullus est qui ritum antiquum Gallicanum in omnibus missis purum et sincerum conservavit. Nam qui horum perfectissimus est, Missale Gallo-Gothicum, ab interpolatione liturgiae Romanae immunis non est.
 
 
-[0093C] {#pl.85.0093c}
+[93C] {#pl.85.93c}
 304. Quare, sive integritas antiqui ritus spectetur, sive spectetur usus, cujus in hujusmodi libris ratio praecipua habetur, fateri debemus Missale Ximenii libris omnibus Gallicanis hactenus editis longe praestare. Iis enim tam multa adhuc deficiunt ad expeditam missarum celebrationem necessaria, ut nemo istis libris, quantumvis bene instructus, sine Missalis Ximenii auxilio, vel unicam missam Gallicanam recitare poterit, sacerdos vero Mozarabicus, cui unicum adest Missale Ximenii, missas Mozarabicas, atque adeo Gotho-Hispanas, et Gallicanas, [LXXXIV] quotidie, si libuerit, expedite facere potest. Unde, quod ab initio dicebam plane conficitur, optimum cardinalem Ximenium, Missali Mozarabico, typis edito, non modo Hispanorum, sed Gallorum etiam, prisco sacrificandi ritui splendide consuluisse.
 
 
-[0094A] {#pl.85.0094a}
+[94A] {#pl.85.94a}
 305. Porro, in hac Editione, textus Missalis Mozarabici talis exhibetur, qualis anno millesimo quingentesimo Toleti prodiit. Sunt quidem plura quae tuto emendari potuerunt, et quae libenter emendassem, sed satius visum est textum Editionis Toletanae, cum omnibus suis mendis exhibere, quam, corrigendi studio, quidquam mutare quod lector scrupulosus intactum voluisset.
 
 
-[0094B] {#pl.85.0094b}
+[94B] {#pl.85.94b}
 306. Notas scripsi in margine aut in extremitate cujusque paginae edendas, sed quas typographus ad finem libri adjecit. In his brevitatem sequor, nec omnia quae dici potuerunt ingero, sed ea tantummodo refero quae sufficere videbantur. In antiquis ritibus explicandis raro sine scriptorum veterum auctoritate quidquam mihi assumo. Eos per quos profecerim saepe ac libenter laudo, eorumque verba quandoque profero, eos autem a quibus dissentio, aut tacito nomine, aut etiam palam refello. Caetera judicio lectoris permitto.
 
 
-[85] {#pl.85.85}
+[85] {#pl.85.85.2}
 Eae erant ecclesiae parochiales sancti Marci, sanctae Eulaliae, sanctarum Justae et Rufinae, sancti Lucae, sancti Sebastiani, et sancti Torquati; de quibus, de eorum clero et privilegiis, agit P. Joannes Pinius, in tractatu historicochronologico de Liturgia antiqua Hispanica, a n. 278 ad 314, et n. 309 et 364, praemisso tomo sexto Actorum sanctorum Julii. Cardinalis Ximenius, in instrumento fundationis, apud Pinium citatum, n. 328, ita loquitur: Cum . . . tredecim amovibiles ad nutum archiepiscopi Toletani, pro tempore existentis, capellanos auctoritate nostra ordinaria instituerimus, qui dictum officium (Mozarabicum) juxta antiquam ordinationem debite celebrent, ac unum eorum capellanum majorem seu abbatem deputaverimus, qui aliis praeesset, dictamque capellam regeret ac gubernaret, etc. Altera data XII Kal. Octob. 1508, a tera XII Kal. Februarii 1512. Exstant apud Pinium, in citato tractatu historicochronologico, cap. 8, sect. 3 et 4. Datis die prima Octobris 1508. Exstant apud citatum Pinium, cap. 8, sect. 2, a n. 327. P. Le Brun., Explic. Miss., tom. II, dis. 5, art. 2, pag. 500. Ed. Gall. Paris., animadvertere jubet liturgiam Mozarabicam, inconsulto Romano pontifice, sola auctoritate cardinalis Ximenii fuisse restitutam. Unde, inquit, desperandum non est fore ut aliquando celebratio liturgiae Gallicanae, quibusdam saltem festivis diebus, restituatur, si episcopus aliquis Gallus zelo et auctoritate Ximenio par id attentare voluerit. At vir eruditus fallitur, uti Julii papae secundi constitutiones citatae splendide probant. Praeterea Julius papa, in prima sua constitutione, laudat Ximenium, quod, fervore devotionis accensus, officium Mozarabicum in certis Ecclesiis Toletanae civitatis, in quibus celebrabatur, auctoritate ordinaria confirmaverit, et in statum pristinum restituerit. Et sane archiepiscopus, ordinaria auctoritate usus, efficere potuit ut sacerdotes Mozarabici missas et ecclesiastica officia, ritu suo proprio celebrarent, ne vetustus Hispaniae ritus in desuetudinem abiret, negligentia eorum qui, ejus frequentandi celebrandique causa, privilegiis, immunitatibus stipendiisque fruebantur. In Hispania enim usus liturgiae Gotho-Hispanae, sive Mozarabicae, nunquam penitus sublatus fuit, quamvis hominum malitia, ut Julius secundus papa loquitur, plurimum diminutus fuerit. At usus liturgiae Gallicanae, pontificum consensu, et regum voluntate, sublatus, longa temporum diuturnitate ab omni Gallia prorsus exsulavit. Unde difficilius erit cuilibet episcopo Gallicano, qui id aggrederetur, liturgiam veterem Gallicanam a mortuis, ut ita dicam, excitare, quam fuit cardinali Ximenio praecavere ne liturgia Gotho-Hispana, sacerdotum Mozarabum negligentia, penitus interiret. Cod. leg. Visigoth., lib. II, tit. I, leg. 11; lib. XII, tit. IV, leg. 6. Georgius, de Liturg. Rom. pontif., tom. II, dissert. III, pag. 195, 201. Sanctus Isidorus, de Off. eccl., lib. I, cap. 4, 5, 6, 7, 8, et epist. ad Ludifr. Sanctus Isid., epist. ad Ludifr. Sanctus Isid., Off. l. I, c. 14, ep. ad Ludifr. Sanctus Isid., Off. l. I, cap. 13. Ibid., cap. 10, 12, et in epist. ad Ludifr. Sanctus Isid., Off. lib. II, 8. Ibid., cap. 5. Sanctus Isid., Off. l. II, c. 8, et in epist. ad Ludifr. Sanctus Isid., Off. l. I, c. 15. Sanctus Isidorus, de Off. Eccl., l. I, c. 15. Sanctus Isid., epist. ad Ludifr. Sanctus Isid., Off. l. I, c. 15. Ibid., et in epist. ad Ludifr. Ibid., cap. 18, et lib. II, cap. 7 et 8. Sanctus Isid., de Off. Eccl., l. I, c. 18. Ibid., cap. 16. Ibid., cap. 17. Ibid., cap. 18, et l. II, c. 8. Sanctus Isid., Off. l. I, cap. 22. Ibid., c. 24, ad 35, et lib. II, c. 27, 28. Sanctus Isid., lib. II, c. 36, ad 41. Ibid., lib. II, c. 5, ad 14. Conc. Brac. III, can. 4. Conc. Tolet. IV, can. 40. Conc. Brac. III, can. 1. Conc. Tolet. XII, can. 5. Conc. Tolet. IV, can. 13, 14. Conc. Valent., can. 1. Conc. Tolet. IV, can. 11. Ibid., can. 12. Ibid., can. 10. Ibid., can. 13, 15. Conc. Tolet. III, can. 2. Conc. Tolet., can. 18. Ibid., can. 9. Ibid., can. 7. Ibid., can. 13. Ibid., can. 15. Ibid., can. 17. Conc. Gerundense, can. 2. Conc. Tolet. XII, can. 1. Conc. Brac., II, can. 21. Conc. Emeritan., can. 14. Sanctus Isid., epist. ad Ludefr. Conc. Tolet. IV, can. 1. Idem Dominus Jesus Christus, unus de sancta Trinitate, etc. Cod. leg. Visig., lib. II. Tol. I, leg. 11, et lib. XII, t. I, IV, leg. 6. Rerum Liturgic. lib. I, cap. 12, sect. 5. Mabillonius, de Liturg. Gallic., lib. I, cap. 3, n. 9. Ibid. Sanctus Germanus Parisiensis in explicatione Missae Gallicanae, Thes. nov. anecd., tom. V, col. 91. Sacramentarium Bobiense, apud Mabillonium, Musaei Ital. tom. I, part. II, pag. 281, 282. Sanctus Germanus, in explic. Miss. Gal. Missale Gallo-Gothicum, alias Gothicum, in missa Nativitatis Domini. Sanctus German., in Expl. miss. Gallic. Lectionarium Luxoviense. Sacramentarium Bobiense. Sanctus Germ., in Expl. miss. Gallic. Sanctus Gregorius Turonensis, Hist. lib. IV, c. 16. Sanctus Germanus, in Expl. Miss. Gall. Sanctus Germanus, ibid., et Lectionar. Luxoviense, n. 8. Sanctus Gregorius Turonensis, Hist. lib. VIII, cap. 3. In Explic. missae Gallicanae, ubi titulus De homelias. Ibid., ubi est titulus de Catecumino. Ibid. Missale Gothicum, re ipsa Gallicanum, in missa diei Paschalis, habet exemplar Apologiae sacerdotis. Aliud est in Sacramentario Bobiensi, pag. 375, et tertium in Missali Ximenii. Missale Gothicum, Missale Gallicanum vetus. Ibid. Ibid. Ibid. Hilduinus, epist. ad Ludovic. Pium, Areopagiticis praemissa. Missale Gothic., Missale Gal. vetus. De Glor. martyr., cap. 87. Sanctus German., in Explicatione missae Gallic. Sanctus Ger., Expl. miss. Gallic., Missale Gothicum, et Gallicanum vetus. Sanctus Germ., Ibid. Sanctus Germ. ibid. et Sanctus Caesarius Arelat hom. 8, inter editas a Baluzio. Sanctus Germ., in Expl. miss. Gal. Missale Goth. et vet. Gallic. Animadversiones in usum critices, tom. III. lib. V, diss. III, art. 3, sect. 4, pag. 147, 148, Ed. Lat. Venet. 1739. Sacr. Bobien., p. 281, 282. Concilium Vasiense, can. 2. Martenius, de antiq. Eccles. Rit. tom X, lib. III, cap. 12, col. 186. Can. 3. Animadversiones in usum critices, Edit. Lat., Venetiis 1739, tom. III, lib. V, dissert. III, sect. 4, pag. 147: In Symbolo apostolorum, quod recitabant ante orationem Dominicam. Idem in Editione Gallica, Parisiis 1720, legitur, tom. III, lib. V, dis. III, sect. 4, pag. 202. Sanctus Isidorus de Off. Eccles., lib. I, cap. 16. Honoratus a Sancta Maria, Animad. in usum crit., t. III, p. 147, 148, Ed. Latinae, Venet. 1739. Ibid. Ibid. P. Petrus Le Brun, Explicatio Missae, tom. II, dissert. V, art. 2, § 1, pag. 301, Editionis Gallicae Parisiis Lib. I advers. Elipantum. In Vita cardinalis Ximenii, cap. 32. Vide notas pag. 542. Apologia sacerdotis et confessio idem sonant, ut in notis monui pag. 537. Missale Mozarabum, pag. 175. Ibid., pag. 177. Ibid., pag. 177. Missale Mozarabum, pag. 177. Non hic thureis adoletur flamma virgultis . . . . sed cera famulatur ex lumine, quae non polluitur ex parente . . . . papyrus etiam niveo adoperta sub tegmine flammarum obsequitur incremento . . . . favet ignibus res nutrita gurgitibus. Missale Mozarabum, pag. 175. Ibid., pag. 175. Ibid., pag. 163. Ibid., pag. 164. Ibid., pag. 163. Ibid., pag. 227. In epistola de officio communi, Thes. nov. anecd., tom. V, col. 87 Pag. 174. Ord. Rom. II, et IV Hittorpii, et III et VI Mabillonii. Concilium Cojacense, cap. 3. Missale Mozarabum, pag. 1. Operum tom. III, pag. 616. Pag. 281. De tribus Symbolis, pag. 33. Missale Mozarabum, pag. 5. Vide notas, pag. 541 et 552. Apud em. de Aguirre, Concil. Hisp. tom. III, pag. 309 et 573. Miss. Mozarab., pag. 6. Vide notas pag. 541. In Missali nostro, pag. 5 et pag. 227, hic locus paulo aliter legitur, ita tamen legendum esse reor, cur enim sacerdos, diaconum aut puerum alloquens, utatur numero multitudinis Habete et apti siti, non apparet causa. Pag. 540. Sanctus Isidorus, in epist. ad Ludifr., de diacono ait: Ipse donat pacem, ipse annunliat. Concilium Cojacense, ann. 1056, can. 1: Ad omnes missas, cum diaconus dixerit: INTER VOS PACEM TRADITE, omnibus intra Ecclesiam stantibus, pacis osculum invicem tribuatur. Vide notas pag. 512. Missale Mozarabum, pag. 150, et infra. Ob hoc, nos indigni ejus in laude cum omni laetitia concinentes, etc. Vide notas pag. 512. Vide notas pag. 517. Josephus Vicecomes, de Appar. missae, lib. V, cap. 7 et 8. Eugenius de Robles, de Vita et rebus gestis Francisci cardinalis Ximenii, cap. 32, apud em. de Aguirre, tom. III Conc. Hisp., pag. 269. Ibid., cap. 33. P. Le Brun Explic. Miss., tom. II, diss. II, art. 2, pag. 160, Ed. Gallicae. Vide notas pag. 537. Ibid., pag. 535. Epist., Dedicatoria Missali praemissa. Ibid. Confer epistolam dedicatoriam Breviario Mozarabico praemissam. P. Petrus Le Brun. Explic. missae, t. II, pag. 333. Ab anno enim 711, aut 712, quo regnum Visigothorum Saraceni everterunt, ad an. 1500, quo Missale Ximenii editum fuit, anni ferme septingenti octoginta et octo intercipiuntur. Credibile est Mozarabes eos ritus invitos suscepisse, quibus orationes, quas in missa recitabant aperte opponuntur, quod post initum ab Eugenio III pontificatum contigisse videtur; is enim in epistola (de qua em de Aguirre, tom. III Conc. Hisp., p. 362, et Labbeus, tom. X Concil., col. 1099 meminere) ad clerum et populum Toletanum scribens, conqueritur Mozarabes Archiepiscopo Toletano obedientiam denegantes, ecclesias de manu laicorum recipere, et in sacramentis missarum, et in aliis divinis officiis, tonsura quoque clericali et vestimentis, suam antiquam consuetudinem subsequentes, ab apostolica sede diversa sentire praesumere. Quapropter mandat universitati Toletanorum, quatenus Mozarabes moneant, ut in Sacramentis missarum, et in aliis divinis officiis a catholica Ecclesia dissentire de caetero non praesumant, et archiepiscopo Toletano, si in ipsius provincia remanere voluerint, obediant, ejusque praecepta observent. Unde conjicere licet Mozarabes, qui hactenus priscas suas consuetudines observaverant, exinde, ne cogerentur solum vertere, tonsuram, vestem clericalem, et rubricas quasdam Romanas, haud sponte admisisse. Em. Bona, Rerum liturg. lib. I, cap. 2, sect. 2, aperte hanc suspicionem promovet. Quamvis, inquit, hoc officium, Mozarabicum, a viris sanctis et orthodoxis compositum fuerit, Hispania tamen ab infidelibus vastata, ita erroribus refertum est, ut Elipandus Toletanus, ex ipsis officiis depravatis plura acceperit testimonia ad suam haeresim astruendam. P. Petrus Le Brun, Exp. miss., t. II, dis. V, art. 2, sect. 2, idem ferme verbatim scribit; et P. Joannes Pinius, tr. hist. chron. de Liturg. antiq. Hisp., cap. 4, § 3, quaestionem instituit an et quousque liturgiae Mozarabicae exemplaria Felicis Urgelitani, et Elipandi Toletani erroribus corrupta fuerint? Elipandus, in Epistola ad Albinum, oper. Alcuin. col. 916, Ed. Paris. 1617, prolatis aliorum sanctorum Patrum quibusdam textibus, subdit: Testimonia sanctorum Patrum Toleto deservientium in missarum oraculis edita sic dicunt, etc., at in concilio Francofurdensi verba Elipandi ita referuntur: Sequitur in eodem libello vestro item: Praedecessores nostri Eugenius, Hildefonsus, Julianus Toletanae sedis antistites in suis dogmatibus dixerunt, etc. Apud Alcuinum, oper. col. 895. Inter opera Alcuini, col. 916. Apud Alcuinum, lib. VII advers. Felicem Urgel., col. 895. Advers. Elipantum, lib. II, col. 954 Missale Mozarabum, pag. 207. Ibid., pag. 208. Contra Elipand., col. 953. Ibid., lib. II, col. 953. Eruditissimus Fleuri, Hist. Eccl. lib. XLIV, sect. 57, ab iis deceptus, quibus curam dederat inspiciendi Missale Mozarabicum, scripsit hunc textum in citato Missalis loco inveniri. Missale Mozarab., p. 209. Alcuinus, adversus Elipand., lib. II, col. 953 Missale Mozarabum, pag. 251. Adversus Elipand. lib. II, col. 953. In Baron, ad ann. Chr. 789, n. 9. Vide P. Petrum Coustant, ord. sancti Bened., in Vindiciis veterum Codicum confirmatis, cap. 8, p. 209. Rerum Liturg. lib. I, cap. 11, § 2. Expl. missae, t. II, dist. V, art. 2, § 2. Vide Petavium, Theol. dogm. t. V, de Incarn., l. VII, cap. 4. In cantica. Sanctus Isidorus Origin. I. VIII, c. 5. Idem, de Viris illustribus, cap. 33. Adversus Felicem, lib. VII, col. 895. Rerum liturg. lib. I, cap. 11, sect. 11, verba superius retuli. P. Petrus Le Brun, Expl. miss., t. II, diss. V, art. 2, 287: Quamvis, inquit, Missale Mozarabicum compositum fuerit a viris piis, et eruditis, tamen, exeunte saeculo VIII, in illud errores aliquot irrepserant, oscitantia aut nequitia quorumdam Hispaniae episcoporum, haeresi adoptivorum faventium, quorum antesignani fuerunt Felix Urgelitanus episcopus et Elipandus archiepiscopus Toletanus. Vide Germonium, de veteribus haereticis Sacr. et ecclesiasticorum Codicum corruptoribus, part. II, cap. 1. Vide notam ad sanctum Hilarium, lib. II de Trin., n. 27, Edit. Maurin. Est observandum Felicem et Elipandum non citasse Codices Bracarenses, Cordubenses, aut Urgelitanos, sed solummodo Toletanos. Num quia hos solos corrumpere potuerunt? et fortasse Felix minus tutum putavit suae Ecclesiae Codicibus manus inferre, aut eos mala fide citare, ne productis Ecclesiae Tarraconensis libris, in cujus provincia erat Urgelitana, falsi convinceretur. Apud Alcuinum adversus Felicem, lib. VII, operum col. 395, libri Toletani haud ignoti erant Alcuino, qui videtur opinatus Elipandum et Felicem eos non recte citasse, tamen noluit hac de re quaestionem instituere, nec inquirere voluit an Felix et Elipandus, an alii, Codices vitiaverint. Card. Baronius, Annal. t. X, ad ann. Chr. 918, et de Aguirre, Conc. Hisp., t. III, pag. 147. Card. Baron., in Annal., ad ann. Chr. 1064, et de Aguirre, Conc. Hisp., tom. III, pag. 147. Lib. I, cap. 3, Ed. Erasmi. Cap. 7, Ed. Pamel. Epist. 67, Ed. Pamel. Pag. 238, 9. Acta praesidialia martyrii sanctorum Emeterii, et Celedonii, Prudentii aevo non exstabant; a persecutoribus enim ex actis publicis et ab Ecclesiarum scriniis sublata fuerant; quae superest, a viris fide dignis conscripta, passionis eorum historia tradit eos passos esse, quando Gallicia cum Tarraconensi sociata, citerioris Hispaniae habebatur; unde consequitur, eos martyrium fecisse priusquam Hispania in quinque provincias divideretur, quae divisio Adriano principi tribuitur. Sanctus Isidorus, in libro qui Vita et morte sanctorum Novi Testamenti inscribitur, tradit sanctum Jacobum Majorem Hispaniae et Occidentalium locorum populis Evangelium praedicasse. Hunc librum plerique sancto Isidoro abjudicant, alii contendunt fetum esse genuinum hujus sancti doctoris, inter hos est Nicolaus Antonius, in Bibliotheca veteri Hispaniae, et em. de Aguirre, Conc. Hisp., tom. I, pag. 136, excurs. 2. Consulas, si vacat, em. de Aguirre mox citatum a pag. 134, et Bollandianos socios, tom. VI Julii, a pag. 69, qui aliorum criticorum difficultatibus satisfacere conantur. In horum numero recensentur sanctus Clemens, epist. I ad Cor. cap. V. Paulum ad extremos terminos Occidentis, ἐπὶ τὸ τέρμα τῆς δύσεως evangelizando pervenisse scribit; sanctus Athanasius, epist. ad Dracontium, oper. t. I, part. I, pag. 265, num. 4, Edit. Maurin: Paulus, inquit, non metuit Romam ire, neque usque ad Hispanias properare. Sanctus Cyrillus Hierosolymitanus, cat. XVII, n. 26, Edit. Maur., testatur Paulum Evangelii praedicationem in Hispaniam extendisse. Theodoretus, in ps. CXVI: Paulus, inquit, in Italiam venit, et in Hispanias pervenit. Sanctus Chrysostomus, in epist. II ad Tim. hom. 10, in illud vers. 20: Trophimum reliqui infirmum Mileti, scribit: Paulus, nempe, in Judaeam navigans, reliquit Trophimum Mileti aegrotantem, aut id fecit, postquam fuisset Romae, rursus in Hispaniam profectus. Idem Chrysostomus, hom. 75, aliis 76, in Matthaeum: Vides, inquit, Paulum Hierosolymis in Hispaniam currentem. Sanctus Hieronymus, in Isaiae cap. XI, de apostolo Paulo scribit: Ad Italiam quoque, et, UT IPSE SCRIBIT, ad Hispanias, alienigenarum portatus est navibus. Sanctus Gregorius Magnus, lib. XXXI Mor., in Job cap. XXII: Paulus, cum nunc Judaeam, nunc Corinthum, nunc Ephesum, nunc Romam, nunc Hispanias peteret, ut in peccati morte jacentibus aeternae vitae gratiam nuntiaret. . . . . Epist. ad Rom., XV, 24: At, inquiunt, nobis non constat apostolum Paulum in Hispaniam Roma profectum esse. Esto id non constet nobis ex ullo Scripturae textu, at antiquorum Patrum testimoniis constat, quibus id notum erat. Sanctus Hieronymus aperte testatur Paulum scripsisse se alienigenarum navibus in Hispaniam delatum esse; et sanctus Gregorius VII, in epistola ad reges Hispaniae, apud Baron., Ann. ad an. 1070, scribit: Beatus Apostolus Hispaniam se adiisse scribit. In quanam epistola Apostolus ista scripserit, nobis modo ignotum est; at sancti Hieronymi aetate, imo et aetate sancti Gregorii supererant monumenta quae ad nos non pervenerunt. Qui vero minime dubitanter tradiderunt apostolum Paulum Hispanias adiisse, videntur certi fuisse de itinere Pauli in Hispaniam, non quia ipse ad Romanos scripserat: Cum in Hispaniam proficisci coepero, spero quod praeteriens videam vos, et a vobis deducar illuc, Rom. XV, 24; sed quia ab antiquis scriptoribus acceperant Apostolum, re ipsa in Hispaniam profectum, in illis regionibus praedicasse. Vide notas pag. 572. Epist. I ad Corinth., n. 42. Sanctus Paulus Apost., Ep. II ad Tim., c. I, 13. Hist. lib. I, cap. 31. Exstat apud Pinium, in tract. hist. chron., de antiq. Liturg. Hisp., n. 9. Apud em. de Aguirre, Conc. Hisp. tom. III pag. 248. Sancti Innocentii I, epist. ad Decentium Eugubinum. Bollandiani, tom. V Jun., pag. 403, num. 16; Gaspar Sancius, de Praedicatione apostolorum Petri et Pauli in Hispania. Joseph Vicecomes, de antiq. missae Sacr., lib. II, cap. 12. Em. Bona, divina Psalmod., cap. 18. Optatus, contra Parmenien. lib. VI; epist. concilii Carth. ad Innocentium I papam, inter epistolas sancti Augustini epist. 175, Ed. Maurin. Tertull., de Anim., cap. 9; idem, Apolog. cap. 39, et ad Scapulam, cap. 2. Sanctus Cypr., ad Demetr.; idem, epist. 15 et 55. Sanctus Fulgentius, ad Monim., lib. I, c. 2; lib. II, cap. 6, 8, 9, 10, 12. Rerum liturgicarum, lib. I, cap. 5. De Liturg. Gallic., lib. I, c. 2, n. 2. Adversus Elipand., lib. I. Mabill., de Liturg. Gallic., lib. I, cap. 2, n. 1 et 2. Eusebius Renaudotius, in dissertatione praemissa tomo primo suae Collectionis liturgiarum Orientalium, cap. 3, conatur ostendere veteres liturgias Graecas et Orientales Latinis convenire, et utrasque apostolicae mysteriorum celebrandorum formae in praecipuis capitibus respondere. Sanctum Isidorum, in toto hoc capite, agere de missa Hispana, non quacunque, sed de ea quae suo tempore celebrari solebat, ex contextu apparet. Nam cum dixisset missae et orationum ordinem, quibus oblata Deo munera consecrantur, sanctum Petrum instituisse, subdit: Prima earumdem (scilicet orationum quibus oblata Deo munera consecrantur) oratio, admonitionis est erga Deum. Secunda invocationis adest, etc., et caeteras orationes, quibus missa Gotho-Hispana praecipue constat, et a caeteris distinguitur, singillatim enumerat, easque concludit Apostolica et Evangelica doctrina commendari. Ut dubitare vix possimus quin de missa Gotho-Hispana loquatur, quam suis propriis indiciis ab alia quacunque distinguit. Apostolus Petrus in Palaestina, Antiochiae, et in Syria, in Ponto, in Galatia, Romae, in Italia et in aliis Orientis et Occidentis provinciis, Eucharistiam non semel celebravit. Num eodem ubique ritu? Si annuis, quaero num Romano, num Hierosolymitano? Si Romano, cur in Oriente liturgia Romana nullibi obtinuit? Si Hierosolymitano, cur hic ritus Romae et in Occidente admissus non fuit? Est igitur credibile sanctum Petrum et alios apostolos uni eidemque liturgiae constanter non adhaesisse. Cap. 1, sect. 1, n. 9, 10. In hoc monumento ita nominantur: Torcatus, Tisifon, Indalecius, Secundus, Eufrasius, Caecilius et Isicius. Fortasse paulatim. Forte legendum, qui nobis reliquerunt. Anno Christi 925, quo monumentum hoc scriptum fuit. Exstat inter epistolas sancti Gregorii VII, lib. II, epist. 68, et apud Baronium, in Annal., ad ann. 1074, et apud em. de Aguirro, Conc. Hisp. tom. III, pag. 248. Ita enim scribit: Cum beatus apostolus Paulus Hispaniam se adiisse significet, ad postea septem episcopos ab urbe Roma ad instruendos Hispaniae populos, a Petro et Paulo apostolis directos fuisse, qui, destructa idololatria, Christianitatem plantaverunt, ordinem et officium in divinis cultibus agendum ostenderunt, et sanguine suo Ecclesias dedicavere, vestra diligentia non ignoret, quantam concordiam cum Romana urbe Hispania in religione et in ordine divini officii, habuerit satis patet, etc. Josephus Vicecomes, de antiq. missae Ritibus, lib. II, cap. 1, fuse contendit varietatem liturgicam aevo apostolico incepisse. Eamdem opinionem tenet Lazarus Boquilot, in tractatu historico de Liturgia sacra, lib. I, cap. 2. Verba canonis sunt: Errorem placuit corrigi, ut, omni Sabbati die, jejuniorum superimpositionem celebremus. Sanctus Hieronymus, epist. 71, ad Lucinium, Edit. Veron. n. 6, col. 432: De Sabbato quod quaeris, utrum jejunandum sit, et de Eucharistia, an accipienda quotidie, quod Romana Ecclesia et Hispaniae observare perhibentur, scripsit, etc. In observationibus ad canonem 26 concili Eliberitani. Guilielmus Cave, Historia scriptorum ecclesiasticorum litteraria, ubi de sancto Leandro agit. De Viris illustribus, cap. 41. Gothos, tempore Gallieni Augusti, Christi religione imbui coepisse, Sozomenus, lib. II, cap. 5, prodidit, a fidelibus edocti, quos e Gallatia, Ponto et Cappadocia, captivos duxerant, inter quos aliqui fuerunt presbyteri et episcopi, qui sanctitate morum et miraculorum dono multos e barbara gente ad rectam fidem perduxere, quibus baptisma contulerunt. Conventus, more Christianorum, agere coeperunt, et ecclesias constituerunt, in quibus episcopi, presbyteri, diaconi, clerus, monachi et plebs Christiana fuerunt, atque procul dubio illis liturgia non defuit, nec defuere martyria. Sanctus Hieronymus, ad Letam, epist. 107, scribit Gothorum exercitus ecclesiarum circumtulisse tentoria. Gothi fidem catholicam ab initio susceperunt, postea vero, opere Valentis Augusti, ad sectam Arianam ii saltem transierunt qui, patria pulsi, in Italia, et in Hispania, et in Gallia, Gothorum regna constituerunt. De Theodorico secundo Visigothorum rege Sidonius Apollinarius, lib. I, epist. 2, scribit: Antelucanos sacerdotum suorum coetus minimo comitatu expetit, grandi sedulitate veneratur, quanquam, si sermo secretus, possis animadvertere quod servet ista pro consuetudine, potius quam pro religione. Quaenam autem fuerit liturgia Gothorum, nemo hactenus, nisi divinando, statuere potuit, an liturgiam mutaverint postquam in haeresim Arianam dilapsi sunt, et, patria pulsi, in Thracia, in Italia, in Gallia, et Hispania domicilium collocarunt, an liturgia Constantinopolitana in Thracia; an Romana, an Mediolanensis, in Italia; an Gallicana et Hispana in Gallia et in Hispania usi sint; an Ostrogothis et Visigothis eadem fuerit, an diversa liturgia. Omnia incerta et obscura. Haud incredibile videtur Gothos patria lingua in sacris officiis usos esse, hinc eorum ritus Italis, Gallis et Hispanis, minus noti fuerunt, quibus etiam, ob impietatem Arianam, contemptui erant et detestationi. Honoratus a Sancta Maria, Animad. in usum crit., tom. III, lib. V, dissert. III, art. 3, pag. 146, scribit sanctum Isidorum animadvertisse sanctum Leandrum incubuisse ecclesiasticis officiis, et missae caeremoniis restituendis. Sed haec ultima verba apud sanctum Isidorum non leguntur. P. Petrus Le Brun, Expos. miss., t. II, diss. V, art. 1, pag. 279. Animad. in usum crit., tom. III, lib. V, diss. III, art. 3, sec. 4, pag. 146. In hac re, inquit, magis veri simile est multos sanctos episcopos liturgiae huic operam dedisse; sanctum Leandrum ei novum ordinem apposuisse, atque additionibus quibusdam ditasse. Explic. missae, tom. II, diss. V, art. 3, p. 334. Ibid., art. 4, p. 334, distincte scribit liturgiam Gallicanam ferme integram, saltem quoad formam, in Missali Ximenii, adhuc vigere. Explic. missae, tom. II, diss. V, art. 3, p. 334. Huic lapidi etiam P. Joannes Pinius impegit, qui in tractatu historico-chronologico de Liturgia antiqua Hispana, cap. 2, sect. 3, num. 83, vestigia P. Le Brun premens, integra sectione hac tertia liturgiam Romano-Hispanam, ex Orientali commistam esse contendit. Concilium Toletanum III, can. 2: Pro reverentia sanctissimae fidei, et propter corroborandas hominum invalidas mentes, consultu piissimi ac gloriosissimi domini nostri Reccaredi regis, sancta constituit synodus ut per omnes Ecclesias Hispaniae, et Galliae, secundum formam Orientalium Ecclesiarum, concilii Constantinopolitani, hoc est, centum quinquaginta episcoporum, Symbolum fidei recitetur, et priusquam Dominica dicatur oratio, voce clara, a populo praedicetur, quo et fides vera manifestum testimonium habeat, et ad Christi corpus, et sanguinem praelibandum pectora populorum fide purificata accedant. Missale Mozarabum, pag. 5 et p. 230, et notae, pag. 542. Euchologium Graecorum Goarii, p. 6, ed. Venet. 1730; et Renaudot., Liturg. Orient., tom. I, p. 336. Euchol., ibid. Renaudotius, ibid. Erit fortasse qui opponet Graecos et Orientales olim Symbolum in missa ante orationem Dominicam recitasse. Et sane Joannes Biclarensis, in Chronico, huic assertioni aperte favet; scribit enim Justinum Juniorem, anno primo imperii sui, intromisisse Symbolum Constantinopolitanum, in omni Ecclesia catholica cantandum a populo, priusquam Dominica dicatur oratio. At nunc, ut ex eorum libris liturgicis apparet, nec Graeci, neque Orientales, Symbolum ante orationem Dominicam, sed, uti superius monui, ante consecrationem elementorum, recitant. Num dicendum eos edicto imperatoris, in hac parte, nunquam obtemperasse? Hoc creditu difficile est. Num putandum eos ritum suum postea mutasse? Neque hoc, de tot Ecclesiis facile concedendum, maxime cum non appareat ratio mutandi locum Symboli. At esto dicantur liturgiae Orientalium hoc in loco mutationem passae; tamen discriminaretur ritus Gotho-Hispanus ab Orientali, et elevatione corporis Domini, praemissa Symboli recitationi, et solemni formula Fidem, etc. P. Le Brun, Expl. miss., dis. V, art. 1, pag. 278. P. Jol. Pinius, in tract. de Lit. Hisp. cap. 2, sect. 3. Euchol. Graec., pag. 66. Ed. Ven. 1730. Renaudot., Lit. Orient., tom. I, pag. 161, 162. Missale Mozarab., pag. 6, pag. 232, et nota pag. 545 Euchol. Graec., pag. 65. Renaudot., Lit. Or., tom. I, p. 23 et 265, tom. II, p. 40, 141. Missale Mozarabum, p. 6, 232. Card. Baronius, in Annal., ad an. 633. Mabillonius, de Liturg. Gallic., lib. I, cap. 4, num. 8. Nicolaus Antonius, Bibl. vet. Hisp., part. I, pag. 269, n. 194. Joannes Mariana, de rebus Hispaniae, lib. VI, cap. 5, et alii auctores Hispani, bene multi, quos omnes nominatim recensere nimis longum foret, quorum plerique auctorem liturgiae ab auctore Missalis Mozarabici non distinguunt. Guitmundus, de Corporis et Sanguinis Christi in Eucharistia veritate, ubi de Missali Hispano, non autem de liturgia, loquitur. Bibliothec. vet. Hisp., lib. V, cap. 4, n. 199, pag. 269. Can. 4. Rursus dicat archidiaconus ERIGITE VOS, et confestim omnes surgant. De hac consuetudine testis est Prudentius in hymno quinto Cathemerinon. De eccles. Offic., lib. I, cap. 13. Anathematismo 14 habet: Si quis non dixerit GLORIA ET HONOR PATRI, ET FILIO, ET SPIRITUI SANCTO, anathema sit, formam integram Gotho-Hispanam minoris doxologiae concilium Toletanum IV, can. 13, tradidit: Gloria, et honor Patri, et Filio, et Spiritui sancto, in saecula saeculorum. Amen. Conc. Brac. II, can. 1: Episcopi debent hoc modis omnibus praecipere, ut, sicut antiqui canones jubent, ante dies viginti baptismi, ad purgationem exorcismi, catechumenï currant, in quibus viginti diebus, omnino catechumenis Symbolum, quod est, CREDO IN UNUM DEUM PATREM OMNIPOTENTEM, specialiter doceantur. In Orationali Gothico, dies viginti qui Dominicam paschalem praecedunt, de Traditione appellantur, quia iis diebus Symbolum privatim tradebatur catechumenis competentibus. Forma salutandi, uti modo in concilio Bracarensi primo, can. 1, legitur, ea est: Dominus sit vobiscum, respondendi vero: et cum Spiritu tuo. De hac nulla est difficultas; at cum Missale Mozarabum constanter habeat Dominus sit SEMPER vobiscum, et Galli olim eadem forma usi sint, quemadmodum ex sancto Germano habemus, aut dicendum illud SEMPER in textu concilii deficere, aut in formula salutandi aliquam varietatem olim exstitisse. Can. 1. Ibid., can. 2. Concilium Caesaraug., can. 4: Viginti et uno die, a XVI Kal. Januarii, usque ad diem Epiphaniae, quae est VIII Idus Januarii, continuis diebus, nulli liceat de ecclesia se absentare, nec latere in domibus; nec nudis pedibus incedere, sed concurrere ad ecclesiam; qui non observaverit, anathema sit. Ab universis episcopis dictum est, Anathema sit. Est haec antiquissima memoria, quae exstat, solemnitatis Adventus Domini, quae, ut videtur, antea instituta fuerat. Deinde Gotho-Hispani ejus initium ad festum sancti Aciscli protraxerunt. Missale Mozarab., pag. 407. Mediolanenses quoque solebant pedes neophitorum lavare, ut sanctus Ambrosius in libro de Mysteriis, cap. 6, et de Sacramentis, lib. III, cap. 1, n. 4, indicat. Usus Romanae Ecclesiae contrarius erat, ut auctor de Sacramentis, lib. III, c. 1, n. 5, testatur. In Missali Mozar., pag. 68, est illatio missae Dominicae secundae post octavas Epiphaniae, in qua, missae auctor conferens sacrificium eucharisticum cum cruentis sacrificiis, inquit: Non hic balatus ovium, non mugitus boum, non volatilium vox, sub ictu mortis dolorem incutit, non horror est sanguinis, non fastidii cruditas, sed mirabilis atque stupenda est Hostia, ut incruenta sit, cum viva sumatur . . . Eadem comparatio instituitur in oratione post Sanctus, missae dominicae pro adventu sancti Joannis Baptistae, Miss. Mozar. p. 329: Non enim mugitu pecudum, tristis hostia taurus occiditur; aut hircus de gregibus immolatur, sed Hostia, quam verus Dominus et Sacerdos instituit omnipotens . . . de idololatria aperte meminit oratio, sive capitulum quod sub finem laudum praemittitur orationi Dominicae, die prima jejuniorum Kalendarum Januarii. In Breviario Mozar., p. 85: Dilectissimi fratres, qui omnia idola gentium, cum Psalmista, daemonia esse creditis, illorum, quaeso, et ritus, et monstruosos actus, omnimode respuamus. Et si aliquem ex Ecclesiae filiis talia aut agere, aut delectari perspicitis, vestra admonitione corripite, et ad viam salutis ab erroribus revocate. Eodem spectat oratio quae, hac die ad primam in Breviar. Mozarab., pag. 88, legitur: Domine . . . da . . . ut misericordia tua de Ecclesiae coetu simulacra excludat, et veritas ad cultus tui cognitionem dubia corda convertat . . . Hae autem orationes eo tempore compositae videntur quo cruenta sacrificia palam fiebant, et idolorum cultus splendide celebraretur, et quo nonnulli fidelium (de quibus conquerebatur Tertullianus, de Idololat., cap. 6) ab idolis ornandis scalpendisque ad Ecclesiam veniebant, et alii pompis, ludis et festivitatibus, idolorum delectabantur. Miss. Mozarab., p. 241: Offeramus, dilectissimi fratres, panes propositionum, qui desideramus accedere ad mensam Dei omnipotentis. Nec de morte Christi coram populis erubescere, sed de gloriosa cupiamus Resurrectione gaudere. Nulla nobis desperationis caligo nascatur, sed lucernam fidei mens serenior contempletur, ut viam vitae simpliciter ambulantes, quandocunque Christus visitaverit, non inveniat dubitantes, nec arguat infideles. Demus hospitalitati studium, recepturi in coelestibus praemium . . . Ea verba, nulla nobis desperationis caligo nascatur, videntur dicta ob periculum quoddam Christianis imminens. Acta sanctorum Fructuosi, Augurii et Eulogii, apud D. Theod. Ruinart, inter Acta martyrum sincera et selecta, pag. 222, Ed. Parisien. In sermone 273, de Sanctis. Miss. Mozar., p. 3, 224. Non ignoro virum eruditum Eusebium Renaudotium, in dissertatione praemissa tom. I suae Collectionis liturgiarum Orientalium, cap. 1, p. 2, 3, et fusius cap. 2, p. 8, contendere Christianos primis Ecclesiae saeculis nullas habuisse liturgias scriptas, quas, inquit, sero admodum admisere. In hanc Renaudotii sententiam, quem innominatum praetermisit, P. Petrus Le Brun descendit, Expl. Missae, t. II, diss. I, art. 1, quem P. Joan. Pinius secutus est, tract. hist. chron. de antiq. Litur. Hisp., cap. 1, sect. 2 et 3. Aiunt isti Christianos ab initio ratas et solemnes formulas habuisse consecrandi Eucharistiam, et Sacramenta conficiendi, nec illis defuisse ritus solemnes, neque sine orationibus precibusque constitutis et ordine certo digestis mysteria celebrasse, segmenta quoque Scripturarum in missa legisse, et hymnos psalmosque cantasse. Attamen eorum nihil scripto consignasse, sed rem omnem liturgicam fideli episcoporum, presbyterorum ministrorumque memoriae consignatam, sola traditione viguisse. At haec singularis opinio prorsus rejicienda est. Nam praeter alia, assumit rem incredibilem, omnes scilicet sacerdotes, etiam ingenio, et memoria debiles, etiam senio confectos, multas variasque orationes, solemnes formulas et precationes, pluribus caeremoniis distinctas, expedite et ordinatim sine libro recitasse, quoties aut baptismus solemniter, aut Eucharistia celebranda erat. Cumque haec monstra devoranda proponant, sententiam suam nulla auctoritate et argumentis plane debilibus confirmant. Pag. 103: Domine, qui es super omnes gentes excelsus . . . ac sicut Ecclesia tua, quae erat sterilitatis vitio impedita, nunc est, in te credens, virtutum meritis plena, et filiis numerosa, etc. Haec oratio legitur etiam in orationali Gothico, p. 18, orat. 3. In Orationali Gothico, pag. 48, orat. 4 et 5, mentionem faciunt de baptismate die Epiphaniae collato. Et in Breviario Mozarabum, pag. 111: Deus omnipotens, cujus continuo Filii efficimur dum tinctione salutaris aquae purgamur . . . ei qui nos renovasti benedictionis aqua per lavacrum . . . et in Missali Mozarabum, pag. 39, officium ad missam: Vos qui in Christo baptizati estis Christum induistis, etc. Circa annum 384, Himerius Tarraconensis episcopus ad sanctum Damasum papam scribens, inter alia conqueritur de abusu conferendi solemniter baptismum die Epiphaniae aliisque diebus solemnioribus. Huic epistolae respondit Siricius papa, et quanquam abusus continuo sublatus non fuit, nam de eo est canon quartus concilii Gerundensis, tamen, post epistolam decretalem Siricii, vix credibile est scriptores liturgicos in Orationibus et Missis consuetudinem illam laudasse. Inter eos qui putarunt hunc hymnum Prudentii de lucernario quotidiano scriptum fuisse, est Hugo Menardus, in concord. Regul., lib. XXII, sect. 2, cui subscribit Mabillonius, de Liturg. Gallic., lib. II, p. 142, hac duplici ratione nixi. Prima est libri Titulus quiΚΑΘΗ ΜΕ ΡΙΝΩΝ inscribitur, hoc est de iis quae per diem, sive quae quotidie fiunt. Talis non est accensio luminis paschalis. At hymni non correspondent libri titulo. Nam ex duodecim hymnis quibus liber constat quinque duntaxat spectant ad eas actiones quae quotidie redeunt. Sic ex titulo libri nihil conficitur. Nec quidquam conficitur ex ordine quem hymni in libro occupant. Quae est secunda ratio. Nam ordo ille ab arbitrio librariorum pendet, quorum oscitantiae tribuendum est quod hymnus ad incensum lucernae locum ultimum non occupet, uti debet. Quandoquidem prius est de Nativitate Christi agere, de qua est hymnus 11, tum de Epiphania, de qua est hymnus 12. Deinde de miraculis Christi, de quibus est hymnus 9, ac demum de lumine paschali, de quo est hymnus 5. In notis ad Prudentium, illi ratio est, quia, inquit, ritus solemniter accedendi lumen paschale post aetatem Prudentii exortus est. Sed fallitur. Nam sanctus Augustinus, qui aetate Prudentii vixit, in libro de Civit. Dei, lib. XV, cap. 22, Ed. Maur., testatur se laudem cerei paschalis versibus scripsisse. Vide notas, p. 584. De his plura occurrunt in missa, sancti Clementis papae et martyris, Miss. Mozar., p. 21 et seq., puta in oratione alia legimus: Nobis miseris parcens mereamur, repulsis adversariis, tibi Domino deservire. Et in oratione ad pacem: Clemens et mitissime Domine . . . salvare intendas afflictas reliquias Christianorum, qui, veram pacem pacifice praedicando, durissimum et sensuale a diversis nationibus sufferimus jugum . . . ubi illud sensuale jugum idem sonat atque jugum sensu praeditum, quomodo etiam a Lucretio accipitur. Et in oratione praemissa orationi Dominicae: Clemens et immense, et admirabilis Deus . . . libera nos de aquis multis, et de manu filiorum alienorum, ut qui per te renati sumus ex aqua et Spiritu sancto, non patiamur ab Ethnicis et irregeneratis divelli a sancto proposito, sed arcum eorum inconvertibilem contere, sagittas destrue, pharetras retunde, gladios perime, lancias divelle, consilia quae in nos acuunt maligna confunde, et in ipsos, si credere noluerint, retorquendo, converte, atque nos fidei scuto protege, qualiter, quia hic propter nomen Filii tui . . . diversa a gentibus sustinemus opprobria, portamus infanda ludibria, illic, pro fide, quam credimus, et pro qua usque ad mendicitatem et mortem distrahimur, concedatur remissio peccatorum, etc. Eodem spectat altera oratio Dominicae tertiae post Pascha, Miss. Mozar., p. 239, et Orationale Gothicum, p. 85, orat. 9: Emitte manum tuam, Domine, et libera nos de manu filiorum alienorum. Et ibid., p. 85, orat. 10, quae etiam habetur in Breviario Mozarabum: Deus . . . tempera jam tandem miseriarum nostrarum aerumnas, ac ne gladio maligno nostrae feriantur cervices, gladio verbi tui nos reddito efficaces. Plura ejusmodi in orationibus et missis occurrunt. Quorum aliqua alludunt ad loca munita, in quae Hispani se recipiebant, dum barbari omnem agrum depopularentur. Em. Bona, Rer. liturg. lib. I, cap. 11, sect. 1, ex hoc loco missae sancti Martini scite animadvertit liturgiam Mozarabicam aetatem sancti Isidori longe superare. Explic. Miss. tom. II, pag. 284. De Mirac. sancti Martini, lib. III, cap. 8. De liturgia Gallicana, lib. I, cap. 4, num. 10. Miss. Mozar., pag. 245: Et spolians carne Verbum, liber ad inferos pergis, etc. Pag. 448, in immolatione missae clausum Paschae. Pag. 348, Ed. Rom. 1680, in immol. missae clausum Paschae. Vide notas pag. 549, 550. Miss. Mozar., pag. 5: Accedam ad te, etc., et pag. 224. Ex ipsis Apologiae verbis apparet eam ante concionem recitatam fuisse; rogant enim ut seraphim mentem sacerdotis enubilet, docendique materiam subministret, etc. Miss. Mozar., pag. 291, in qua quaedam sunt quibus inducor ut credam hanc missam ante annum quadringentesimum scriptam esse. Sanctus Gregor. Turonen., Hist. Franc. lib. III, cap. 29. Vide etiam notas, pag. 560. Epistola Vigilii ad Profuturum in aliis exemplaribus data est Kalendis Martii, Volusiano et Joanne consulibus; in aliis Wilisario et Joanne VV. CC. conss.; in Codice Colbertino (ut in nota marginali apud Harduinum, Concil. t. II, col. 1429, legitur) data est Romae III, Kal. Jul., Flavio Joanne VC. consule. Silverius, die 20 Junii 538, aerumnis confectus obiit; quare si epistola data fuit Kalendis Martii, a Vigilio nondum pontifice scripta fuit; sed si exemplari Colbertino fides habeatur, Vigilius potuit esse pontifex legitimus quando hanc epistolam decretalem scripsit. Euricus, qui et Eoricus, et Evarix, Visigothorum regnum, fratre Theodorico interfecto, occupavit, aera 504, ut habet sanctus Isidorus in Chron. Gothorum, saevamque in Catholicos persecutionem movit, de qua Sidonius Apollinaris, auctor synchronus mentionem facit Epist. lib. VII, epist. 6, et sanctus Gregorius Turonensis, Hist. lib. II, cap. 25. Truncabat, inquit, passim perversitati suae, haeresi Arianae, non consentientes. Clericos carceribus subigebat. Sacerdotes vero alios dabat exsilio, alios gladio truncabat. Saeviente Eurici persecutione, fortasse scripta est missa Dominicae tertiae post octavas Epiphaniae, cujus illatio, Miss. Moz. pag. 71, post praeclaram mysterii Trinitatis explicationem, e qua in Symbolum Athanasianum multa translata sunt, ita concludit: Per te unum verumque Deum constantiam fides accipit. Per te virtutem sumit infirmitas, et quidquid est in persecutionibus saevum, quidquid in morte terribile, nominis tui confessione facis faciliter superare, etc. De his Reccaredus rex in concione coram concilio habita: Et Suevorum gentis, ait, infinita multitudo ad veritatis originem revocavimus. Can. 2. Inter opera Alcuini, t. II, col. 917, Ed. Paris. Miss. Mozarab., pag. 176. Antiquae Conciliorum Editiones habent QUOMODO, Editiones vero Labbe, Harduini et de Aguirre, in textu habent QUEM, in margine QUOMODO. De Liturg. Gallicana, lib. I, cap. 4, pag. 31. De Antiquit. Eccles. Hispan., dissert. VII, n. 15, pag. 350. Lib. IV, tit. 15, ubi haec, quod juxta auctoritatem apostolicae sedis a Profuturo metropolitano susceptam missarum ordo debeat celebrari. Brac. I, tit. 4, a cap. 61, et rursus, infra, de Paschae annuntiatione, de precum ordine, et de missarum solemnitate. Epist. Vigilii ad Profut., tit. 5, a c. 98. Exstat haec epistola Vigilii apud em. de Aguirre, Conc. Hisp. t. II, pag. 275, apud Labbe, Conc. t. V, col. 311, et apud Harduinum, Conc. t. II, col. 1429. De Liturg. Gallic., lib. I, cap. 4, pag. 31. De antiquitate Ecclesiae Hispanae, t. II, diss. VII, pag. 351. Ibid. Can. 59. Can. 31, alias 12. Can. 13, alias 12. Exstat apud Surium mens. Octob. pag. 639, Ed. Colonien. Henricus Spelmanus, tom. I Concil. Magn. Brit., pag. 177, scriptorem quemdam edidit, cui titulum fecit Cantuum et cursuum ecclesiasticorum origo, ex codice ms. vetustissimo. Codex, inquit Spelmanus, scriptus erat charactere non plane saxonico, sed insueto; frequenter mutilus erat, et erroribus grammaticalibus scatebat. Aetas hujus scriptoris anonymi ejusque patria ignotae sunt. Videtur monachus Luxoviensis, qui saeculo VII scripserit. Hoc anonymo scriptore utitur Mabillonius, in Disquisitione de cursu Gallicano, et animadvertit eum cursus ecclesiasticos cum liturgia confundere. Anonymus: Beatus Trofimus episcopus Arelatensis, et sanctus Potinus martyr, episcopus Lugdunensis, discipulus sancti Petri Apostoli . . . . cursum Romanum in Galleis . . , tradiderunt. Haec cum distincte in anonymo legantur, nescio quomodo Mabillonius, in Disq. de curs. Gall., pag. 380, scripserit cursum Asiaticum in Gallias propagasse sanctum Trophimum Arelatensem, sanctum Photinum, et sanctum Irenaeum episcopos Lugdunenses? Anonymus, postquam retulerat sanctum Irenaeum, Romae, a sancto Clemente papa ordinatum fuisse episcopum, de cursu Gallicano subdit: Sanctus Joannes evangelista primum cursum Gallorum decantavit, inde postea beatus Polycarpus, discipulus sancti Joannis, inde postea Hiereneus, qui fuit episcopus Lugdunensis Gallei, tertius ipse, ipsum cursum decantavit in Galleis . . . Anonymus: Hiereneus, qui fuit episcopus Lugdunensis Gallei, tertius ipse, ipsum cursum decantavit in Galleis . . . inde e modulationibus, series Scripturarum Novi ac Veteris Testamenti diversorum prudentium . . . virorum paginis non de propriis, sed de sacris Scripturis receperunt antiphonas, et responsoria, seu sonus . . . et alleluias composuerunt, et per universum orbem terrarum ordo cursus est. De Liturg. Gallic., lib. I, cap. 4, n. 4. Ibid., n. 7 et 8. Tract. Hist. Chron. de antiq. Liturg. Hisp., cap. 3, sect. 6, a n. 145. De Liturg. Gallic., lib. I, cap. 3, n. 9. Explic. Missae, tom. II, dissert. V, art. 4, pag. 271. Ibid., pag. 339. Ibid., pag. 334. Cap. 41. De sacrificio, sive offertoriis, de laudibus et de psalmis egit sanctus Isidorus Off. l. I, c. 14, 13, 5. In elogio operibus sancti Isidori praemisso. De Viris illustribus, cap. 9. Guitmundus, lib. III, de corporis et sanguinis Christi veritate in Eucharistia, haec habet: In quodam Missali Hispano, quod DICUNT dictasse sanctum Isidorum, quae verba dicta quidem sunt de Missali Mozarabico, non tamen asseveranter dicuntur, sed tanquam opinio nullo certo auctore vulgata referuntur. Baronius, Annal., ad an. 1064; de Aguirre, Conc. Hisp. t. III, a pag. 174. Mariana, de Reb. Hisp., lib. VI, cap. 5, inter decreta concilii IV Toletani hoc etiam refert: Missale et Breviarium unum esto in Hispania. Ejus rei perficiendae cura, quoniam Isidoro creditur demandata, usus obtinuit ut Breviarium et Missale Mozarabum illi tribuantur. At ejusmodi canon nullus unquam a concilio Toletano IV conditus fuit. De hac re, n. 88, quaedam dicta sunt. Huc spectat can. 20, vel, ut alii habent, cap. 2, concilii primi Bracarensis, relatus in Codicem canonum Ecclesiae Gotho-Hispanae, lib. 4, tit. 15, de non legendis diversis lectionibus per solemnium dierum missas et vigilias. Unde consequitur diebus non solemnibus permissum fuisse diversas lectiones legere, atque adeo non modo in diversis, sed in eadem provincia quandoque exstitisse Lectionaria diversa. Et siquidem fas erat habere diversa Lectionaria, cur non etiam Missalia, et Antiphonaria, etc. Elipandus, in epistola ad Albinum: Testimonia sanctorum Patrum venerabilium Toleto disservientium in missarum oraculis edita sic dicunt. Et concilium Francofurdense verba Elipandi ex libello ejus refert: Item praedecessores nostri Eugenius, Hildefonsus, Julianus Toletanae sedis antistites, in suis dogmatibus dixerunt, etc. Ad finem operis sancti Hildefonsi de Viris illustribus, inter opera sancti Isidori editi. Ibid. De hoc volumine, an adhuc supersit in bibliotheca Ecclesiae Toletanae, consule Nicolaum Antonium, Bib. vet. Hisp. l. V, c. 7, n. 415, pag. 309. Missalia mista, sive plenaria, ante saeculum VIII, in usu fuisse probat Sacramentarium Bobiense, quod ejus generis est. Ejusmodi Missalia sacerdotibus privatim, sine ministrorum concursu sacra facientibus, non modo commoda atque utilia, sed ferme necessaria erant. Quare, cum apud Gotho-Hispanos, sacra privatim facere solitum fuerit, credibile est Missalia mista apud eos in usu fuisse. Tamen non puto librum missarum a sancto Juliano emendatum, mistum fuisse, tum quia Felix hanc qualitatem non praetermisisset, tum etiam quia sanctus Julianus librum missarum ad usum Ecclesiae Toletanae emendaverat. In splendidioribus vero Ecclesiis, in quibus erat sacrorum librorum et ministrorum copia, inhonestum habebatur et sordidum missale mistum altari admovisse, dum missa solemniter canebatur. Mozarabes provinciae Toletanae libro missarum sancti Juliani aliisque ejusdem Ecclesiae libris liturgicis usos esse certum videtur. Mozarabes vero, sive Hispanos, qui Christianis principibus subditi erant, in sacris officiis libros liturgicos Ecclesiae Toletanae adhibuisse, habemus ex Luca Tudensi, qui, aera 828, anno scilicet Christi 790, scribit: Adefonsus castus . . . omnem Gothorum ordinem, sicut Toleto ferat, tam in ecclesia, quam in palatio, Oveto fieri ordinavit. Et rursus agens de morte Ferdinandi, cognomento Magni, Castellae et Legionis regis, qui anno circiter 1665 obiit: In ipsa celebri Nativitatis Domini nocte, cum clerici festivo more natalitium matutinum canerent, affuit inter eos dominus rex . . . advenit nobis versus, quem tunc temporis MORE TOLETANO canebant, succentoribus respondentibus ERUDIMINI OMNES, QUI JUDICATIS TERRAM. In Breviario Mozarabum, ad matutinas laudes, die Natalis Domini, post canticum Benedictus, adhuc idem versus in sono canitur, quae ostendunt Hispanos, tam sub imperio Saracenorum, quam sub principibus Christianis, degentes, libris liturgicis Toletanis in missa et in officiis ecclesiasticis usos esse. Hi tres Missales libri e Bibliotheca monasterii Floriacensis ab Hugonottis, anno 1562, direpta ablati, varia fortuna, in bibliothecam Vaticanam venere. Vide Mabil., de Lit. Gallic., in praef. sect. 12. De hoc Codice Mabillonius in praefatione sect. 8 ita scribit: Codicem antiquum, ex quo subsequentem ordinem Gallicanum descripsimus, invenimus in bibliotheca percelebris et perantiqui monasterii Bobiensis. Scriptus est Codex ante annos mille, et quidem litteris majusculis BERTULFUS alicubi legitur in ora folii cujusdam, quem putamus esse ipsum Bertulfum loci abbatem medio saeculo VII. Illud in Codice magni faciendum, quod integer sit, non mutilus, ut in illis vetustis libris evenire solet. Porro continet collectiones, lectiones propheticas, apostolicas et evangelicas, atque contestationes ad missam per totum annum. In fine etiam (quod rarissimum est, et pene singulare) habetur liber poenitentialis, in quo multa scitu digna occurrunt, ad veteris disciplinae ecclesiasticae cognitionem. De sacris ordinationibus, pag. 261. Rerum liturg. lib. I, cap. 2, sect. 6. De Liturg. Gallic., lib. III, pag. 175. In praefatione Editioni Romanae Codicibus Sacramentorum praemissa. Expl. miss., tom. II, diss. IV, art. 2, pag. 233 Ejusmodi sunt collectio sequitur, die sanctorum Infantum, verbatim desumpta ab oratione post nomina Missalis nostri; die Epiphaniae oratio post mysterium, desumpta ab oratione post nomina; contestatio missae, initio Quadragesimae, desumpta ab illatione Gotho-Hispana feriae sextae hebdomadis secundae Quadragesimae; immolatio missae feriae quintae in Coena Domini, desumpta ferme ex Illatione Gotho-Hispana ejusdem diei; collectio sequitur, et oratio post nomina missae sancti Saturnini, desumptae a Missali nostro, haec enim est pars prima orationis missae; illa verbatim ferme, est alia oratio ejusdem festivitatis. Demum ut alia hujus generis omittam, praefatio missae, et contestatio, die sanctae Eulaliae, sunt segmenta illationis missae Gotho-Hispanae quae in Missali nostro die sanctae Eulaliae Emeritensis recitatur. Ejusmodi sunt oratio ad pacem die sanctorum Innocentium, ex oratione Gotho-Hispana, pariter ad pacem, desumpta; oratio missa die sancti Martini, desumpta ex oratione post nomina Missalis nostri; orationes missae omnimodae desumptae e missa Gotho-Hispana ejusdem cognominis, et orationes omnes quae in missa Sancti Joannis de passione recitantur, ex unica oratione missa Gotho-Hispana, in partes dissecta, compositae. Mabillonius, in praef. ad lib. II liturg. Gallic., sect. 1, scribit Codicem hunc litteris Franco Gallicis sed Merovingicis ante annos mille scriptum fuisse. Et in praefatione ad librum primum de liturgia Gallicana, sect. 7, scribit: Haud scio, an ullum sit Lectionarium hoc Gallicano antiquius, si excipias librum comitis indicantem lectiones ad usum Ecclesiae Romanae, de quo libro mentio fit in charta cornutiana. De versione scripturarum autem Lectionarii Luxoviensis ibidem ait, eam nec multum a vulgata recedere, nec omnino cum ea convenire

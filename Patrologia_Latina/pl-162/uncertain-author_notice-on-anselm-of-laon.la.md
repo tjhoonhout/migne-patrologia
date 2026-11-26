@@ -1,17 +1,17 @@
 ---
-id: pl.162.1567
-sigla: pl.162.notice-on-anselm-of-laon
+id: pl.162.1567.la
+work: pl.162.1567
 title: "Notice on Anselm of Laon"
-work: "Notice on Anselm of Laon"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 162"
+authority-type: father
+edition: "PL 162"
 columns: "162"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1567.xml)"
 status: current
-anchors: "sigla.reference — {#pl.162.colN}"
+anchors: "migne-column — {#pl.162.colN}"
 ---
 
 # Notice on Anselm of Laon
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.162.colN}"
 **Author**: Uncertain author  
 **Series**: PL 162  
 **Columns**: 162  
-
 [162] {#pl.162.162}
 Notitia
 NOTITIA(Casimir OUDIN, De Script. eccles., tom. II, pag. 936)
@@ -40,5 +39,5 @@ Denique Commentarius in Apocalypsim ibidem tomo II, fol. 583, cujus initium: Deu
 Obiit anno 1117 celeberrimus ille scholae magister Anselmus canonicus Ecclesiae Laudunensis et decanus, tum multorum discipulorum undequaque ad se convolantium doctor eximius, sepultusque est Lauduni in ecclesia Sancti Vincentii extra urbem. Illum autem in serie decanorum primum collocat Lucas Dacherius in notis ad Guibertum abbatem de Novigento. Docuit Lutetiae primum et Lauduni postea per quadraginta et amplius annos, unde eum collocat Bellarminus ad annum 1077 in libro suo De scriptoribus ecclesiasticis, qui et ad mortem usque theologiam publice professus est. Inter alios vero lectionum suarum auditores habuit hosce viros insignes et magistros: Guillelmum Campellensem, qui et ipse magisterii dignitate et munere perfunctus, ad Catalaunensem episcopatum promotus est; Petrum Abaelardum, Albericum Rhavensem, qui Bituricensis postea archiepiscopus fuit; Lothulfum Novariensem, Gaufridum Britonem, qui anno 1111 Rothomagensi archiepiscopatui praefectus est; Philippum postea factum ordinis Praemonstratensis canonicum, et Bonae Spei in Hannonia abbatem; Radulphum et Guillelmum, qui in Cantuariensi sede sibi invicem successerunt. De Guillelmo Cantuariensi ita scribit Hermannus monachus, qui Ecclesiae Laudunensis combustae instaurationem descripsit: Nos itaque assumpto dominae nostrae pheretro atque reliquiis, Cantuariam venimus, ubi tunc erat archiepiscopus D. Willelmus, nobis notissimus: quoniam jamdudum pro audienda lectione magistri Anselmi Laudunensis petens, multis diebus in episcopi domo manserat, ibique filios Radulfi cancellarii regis Anglorum docuerat. Iste nempe Guillelmus de Corbolio, natione Gallus, cognominatus de Chiche, anno 1123 ab Henrico I, Angliae rege archiepiscopatu Cantuariensi donatus, praeceptor fuerat filiorum Radulfi, ejusdem regis cancellarii, viri in regno Anglicano potentissimi: qui, ut scribit Joannes Brompton, viginti annis infirmitate decoctus, in curia nihilominus ad omnia scelera juvene promptior erat, innocentes opprimens, et multas sibi terras diripiens. Caute porro distinguendus Anselmus Laudunensis decanus ab aliis duobus Anselmis Laudunensibus, eodem tempore viventibus, quorum alter et primus cognomento Beessus, unus e thesaurariis Ecclesiae Laudunensis, qui sub praetextu probitatis et pietatis, deceptis diu canonicis, non exiguam gemmarum partem quibus sacrae cruces diebus solemnioribus ornabantur, furatus, aurificibus tradidit et vendidit. Qua de re scribit auctor ille qui Laudunensis Ecclesiae instaurationem describit, magistrique Anselmi decani de Anselmo ista ferre judicium his verbis refert: Protinus ergo generalis conventus canonicorum et civium convocatur quid opus sit facto discutitur: et prae omnibus magister Anselmus, tunc temporis totius orbis lucerna consulitur. Ille, ut divinae legis peritissimus, continuo Josue replicat historiam, quomodo scilicet furtum in servo nullo sciente factum, Dominus jusserit sorte perquiri: primo per tribus, deinde per familias, ac domos, ad ultimum sigillatim per viros. Instar hujus tam subtilis perquisitionis, consulit magister Anselmus, ut tanti facinoris auctor judicio aquae perquireretur, ac singulis urbis parochiis unus infans innocens in vase aquae benedictae repleto poneretur: et quaecunque parochia forte culpabilis reperiretur, de singulis domibus ejusdem parochiae unus infans in vase aquae poneretur: et quaecunque domus deprehensa fuisset, omnes viri vel feminae ad eam pertinentes, judicio aquae se purgare cogerentur. Posterior denique Anselmus fuit abbas S. Vincentii Laudunensis, ex monasterio Sancti Medardi Suessionensis anno 1131 cooptatus, cum religiose, docte ac prudenter monasterium suum annos plus minus septemdecim rexisset, atque, ut inquit Laudunensis scriptor, pro utilitate ejusdem coenobii Romam profectus fuisset: demum a clericis Tornacensibus ibi repertus, in episcopum electus est, et a domino papa Eugenio invitus et reluctans, obedientiae vinculo constrictus, pontifex consecratus est: sicque per eum Tornacensis Ecclesiae antiqua dignitas restituta, anno ab Incarnatione Domini 1145. Haec paulo latius de Anselmi Laudunensis doctrina, virtute, aliisque dotibus, quem primum saeculo XI illabente ac XII inchoante, sacras in Galliis litteras excitasse, scholas theologicas aperuisse, narrant scriptores antiqui omnes. Plura de illo tanquam theologorum principe conveniebat dicere, de quo Bellarminus et Labbeus locis supra citatis. Antonius Possevinus, in Apparatu sacro t. I, pag. seu fol. 86. Et quem paucis additis vel mutatis huc transcripsimus, ordine tamen ad nostrum institutum convenientiori, Caesar Egassius Bullaeus saeculo IV. Historiae Universitatis Parisiensis, ad annum 1101, fol. 9; ad ann. 1112, fol. 35; denique ad annum 1116, fol. 46 et 47.
 
 
-[162] {#pl.162.162}
+[162] {#pl.162.162.2}
 Commentarium in Matthaeum ab auctoribus Benedictinis Galliae litterariae Anselmo Laudunensi asseritur. Vide infra col. 1181. [EDIT.]

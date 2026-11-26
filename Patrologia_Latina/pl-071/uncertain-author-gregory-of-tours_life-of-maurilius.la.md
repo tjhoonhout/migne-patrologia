@@ -1,17 +1,17 @@
 ---
-id: pl.071.2258
-sigla: pl.71.life-of-maurilius
+id: pl.071.2258.la
+work: pl.071.2258
 title: "Life of Maurilius"
-work: "Life of Maurilius"
 creator: "Uncertain author (Gregory of Tours?)"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 71"
+authority-type: father
+edition: "PL 71"
 columns: "71"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2258.xml)"
 status: current
-anchors: "sigla.reference — {#pl.71.colN}"
+anchors: "migne-column — {#pl.71.colN}"
 ---
 
 # Life of Maurilius
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.71.colN}"
 **Author**: Uncertain author (Gregory of Tours?)  
 **Series**: PL 71  
 **Columns**: 71  
-
 [71] {#pl.71.71}
 Vita Maurilii
 INCIPIT PROLOGUS BEATI GREGORII TURONORUM ARCHIEPISCOPI IN VITAM BEATI MAURILII EPISCOPI ET CONFESSORIS.( Ex compluribus Codd. mss. ) .
@@ -33,5 +32,5 @@ INCIPIT VITA SANCTI MAURILII.
 Igitur Maurilius Mediolanensis oppidi indigena exstitit parentibus splendidissimis, etc. ( In Codice Patriciacensi, de Percy, in Burgundia, ab annis circiter octingentis scripto, post Vitam sancti Albini, quae Fortunato tribui solet, habetur haec clausula: Explicit Vita beati Albini composita a beato Gregorio Turonicae urbis episcopo.)
 
 
-[71] {#pl.71.71}
+[71] {#pl.71.71.2}
 Melius diceretur in vitas beatorum Maurilii et Albini. Has vitas quae sub Fortunati nomine alibi recudentur, si scire velis qua de causa hic exscribere noluerit Ruinartius, consule praefationem num. 80, col. 65. [EDIT.]

@@ -1,17 +1,17 @@
 ---
-id: pl.147.5098
-sigla: pl.147.miracles-of-st-adalhard
+id: pl.147.5098.la
+work: pl.147.5098
 title: "Miracles of St. Adalhard"
-work: "Miracles of St. Adalhard"
 creator: "Gerald of La Sauve-Majeure"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 147"
+authority-type: father
+edition: "PL 147"
 columns: "147"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5098.xml)"
 status: current
-anchors: "sigla.reference — {#pl.147.colN}"
+anchors: "migne-column — {#pl.147.colN}"
 ---
 
 # Miracles of St. Adalhard
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.147.colN}"
 **Author**: Gerald of La Sauve-Majeure  
 **Series**: PL 147  
 **Columns**: 147  
-
 [147] {#pl.147.147}
 Miracula S. Adalhardi
 MIRACULA S. ADALHARDI.
@@ -220,5 +219,5 @@ CAP. VII. De repositione sanctarum reliquiarum in scrinio.
 14. Quo rite peracto, secus sanctum Gentianum martyrii rosa in domo Dei vernantem collocaverunt S. Adalardum, castitatis lilio ante Deum florentem. Felix aula, quae tantis sustentatur columnis! felix ecclesia, quae tantis illuminatur lucernis! ut taceamus caeteros, quorum praesentia feliciter ipsa floret Ecclesia, istis tutoribus protegitur contra ventorum flatus, et tempestatum fulmina. Istis enim illuminantibus, repelluntur ab ea tenebrarum caligines et moerorum nubila. Istos itaque honoremus, istos veneremur in terris, ut nostri memores esse dignentur in coelis.
 
 
-[147] {#pl.147.147}
+[147] {#pl.147.147.2}
 Perstant hactenus tres illae ecclesiae, quarum prima monachorum est; secunda paroecialis, et Canonicorum, quos Charitabiles vocant; tertia itidem paroecialis, omnes circa monasterii muros. Monasterio Centulensi praefuit Ingelramnus post Ingelardum, qui ex Corbeiensi asceterio assumptus, Centulae monasticam disciplinam restituerat anno circa 980, cui successit Ingelramnus initio saeculi XI, mortuus anno 1045 Corrigit hanc vocem Bollandus, quasi erraverit Geraldus summum pontificem appellando vicarium sancti Petri, cum Christi vicarius, et successor sancti Petri dicendus esset. Verum non solum Geraldus, sed alii etiam auctores eodem vocabulo usi sunt usque ad saeculum tertium decimum, quo papa Christi vicarius peculiari appellatione dictus est; nam antea id nomen aliis episcopis commune erat. Longum esset varios huc referre auctores; tantum aliquos noto. Papam Vicarium beati Petri appellant Alcuinus in epistolis 6 et 72, Eginhardus ad annum 799, Vita Ludovici Pii ad annum 816, Lupus abbas Ferrariensis in epistola 84, Anastasius vulgatus in Stephano papa II et in aliis, concilium Ticinense pro Caroli Calvi imperatoria dignitate, Aimoinus in Historiae Francorum lib. IV, cap. 1; Leo Marsicanus in Chronici Casinensis lib. I, capp. 12 et 15; Anselmus Beccensis in epistola de fermentato et azymo, et alii; imo etiam pontifices Romani non aliud fere sibi vocabulum sumebant, ut Nicolaus papa I in epistola 30 ad Carolum Calvum, ante medium, et in fine epistolae ad Rotlandum Arelatensem archiepiscopum; Adrianus II in epistola ad Patres synodi Duziacensis, et in litteris ad Carolum regem ejusque conjugem. Adrianus I vocabulum istud explicat in epistola 89 Codicis Carolini, cum ait se vicem beati Petri adeptum esse. Et quidem per ea tempora id peculiare nomen erat pontificibus Romanis. Episcopi enim vicarii Christi passim dicebantur, imo reges etiam et abbates. Apud Hincmarum in epistola ad Carolum praefixa libro De praedestinatione, episcopi Christi Dei nostri vicarii, et in Admonitionibus ad Ludovicum Germaniae regem cap. 7 appellantur. Guntarius vero Coloniensis antistes in epistola ad Hincmarum: Ad vos confugi, inquit, qui Dei estis vicarius. Idem elogium saeculo XII Guibertus abbas Gemblacensis tribuit Philippo Coloniensi episcopo non semel in epistolis mss. in quarum una haec legitur inscriptio: Excolendo Patri, vicario Christi et officiali coelestis aulae clavigeri, Philippo, etc., et sanctus Bernardus in sermone 1 de Ascensione praelatos quosque Christi vicarios appellat. Hinc colligitur quam immerito Gervasius Tilberiensis pontifici Romano indignetur, quod vicarius Christi et successor apostolorum nominatur. Cum nomen istud quondam aliis episcopis commune, citra arrogantiam ei reservari potuerit, uti et papae vocabulum aptatum est. Ab eo tempore summi pontifices vicarii Christi; episcopi aliquando vicarii sancti Petri dicti sunt, ut patet in Petri Blesensis epistola 148, et in Petri Cellensis lib. VIII, epistola 7. At hoc quidem vocabulum episcopis tributum est, non tam communis apellationis causa quam honoris. Imo potius anno millesimo vicesimo quinto, in quem conveniunt omnes chronologicae notae, non in annum in textu expressum, quo Joannes papa XX, Conradus et Rotbertus obierant. Festum hujus elevationis solemniter quotannis Corbeiae celebratur die decima Octobris. Locus hactenus vocatur Indictum, Lendict, medio itinere inter Ambianorum urbem et Corbeiam.

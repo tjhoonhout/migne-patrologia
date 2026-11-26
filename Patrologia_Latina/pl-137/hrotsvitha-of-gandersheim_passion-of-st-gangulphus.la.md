@@ -1,17 +1,17 @@
 ---
-id: pl.137.5869
-sigla: pl.137.passion-of-st-gangulphus
+id: pl.137.5869.la
+work: pl.137.5869
 title: "Passion of St. Gangulphus"
-work: "Passion of St. Gangulphus"
 creator: "Hrotsvitha of Gandersheim"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 137"
+authority-type: father
+edition: "PL 137"
 columns: "137–1084B"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5869.xml)"
 status: current
-anchors: "sigla.reference — {#pl.137.colN}"
+anchors: "migne-column — {#pl.137.colN}"
 ---
 
 # Passion of St. Gangulphus
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.137.colN}"
 **Author**: Hrotsvitha of Gandersheim  
 **Series**: PL 137  
 **Columns**: 137–1084B  
-
 [137] {#pl.137.137}
 Passio S. Gangolfi
 PASSIO S. GANGOLFI.

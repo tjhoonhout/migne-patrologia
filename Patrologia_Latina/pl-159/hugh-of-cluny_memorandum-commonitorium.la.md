@@ -1,30 +1,29 @@
 ---
-id: pl.159.5892
-sigla: pl.159.memorandum-commonitorium
+id: pl.159.5892.la
+work: pl.159.5892
 title: "Memorandum (Commonitorium)"
-work: "Memorandum (Commonitorium)"
 creator: "Hugh of Cluny"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 159"
-columns: "159–0949B"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 159"
+columns: "159–949B"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5892.xml)"
 status: current
-anchors: "sigla.reference — {#pl.159.colN}"
+anchors: "migne-column — {#pl.159.colN}"
 ---
 
 # Memorandum (Commonitorium)
 
 **Author**: Hugh of Cluny  
 **Series**: PL 159  
-**Columns**: 159–0949B  
-
+**Columns**: 159–949B  
 [159] {#pl.159.159}
 Commonitorium
 SANCTI HUGONIS COMMONITORIUM Ad successores suos pro sanctimonialibus Marciniacensibus.( Ibid. )
 
 
-[0949B] {#pl.159.0949b}
+[949B] {#pl.159.949b}
 Quandiu misericordia Christi annuerit, ut ejus obsequium, religio et disciplina regularis in confessione SS. sit apostolorum, et in monasterio Cluniaco, ad omnes qui ejusdem loci rectores et gubernatores esse meruerint, scriptum est hoc commonitorium domni Hugonis abbatis, quod ipse quidem extrema sua omnino suspicatus, ita fieri fratrum collaudante suffragio decrevit et instituit.
 O domini, o Patres, quos Dominus ille coelestis, et coelestis Pater elegit et promovit ut gregem suum pascere debeatis, misericorditer quaeso, et diligenter audite quod in istis litteris commendatur notitiae et memoriae vestrae, ut in memoria aeterna cum justis mereamini, et in illo die ab auditione mala non timere. Quamvis enim non mediocriter peccator fuerim, et indignus ut vel solum parvitatis meae vocabulum in audientia vestra recitetur, tamen de opinione pietatis vestrae praesumpsi, ut auderem mandare vobis et scribere, quod et vobis Deo volente non erit inutile, si ipse dederit ut loquela humilitatis meae brevis et modica dignationem vestram mereatur. Igitur quanquam, ut praemissum est, indignus fuerim, et non aliud quam omnem extremitatem meruerim, tamen Deus aut voluit, aut permisit ut nomen et officium praelati esset super hominem hujusmodi. Et ille qui in hunc mundum venit magis pro peccatoribus quam pro justis, modo quoque mirificavit misericordiam suam, ut in diebus nostris peccatores sui, suique poenitentes de tantis et tam diversis regionibus ad coenobium SS. apostolorum confluerent, ipsaque Ecclesia apostolico nomini et honori in Christo dicata crescendo processisset, et fratrum multitudine, et rerum temporalium compendiis. Sed si, ut dictum est, peccatores non solum apud nos, sed etiam in aliis locis inveniunt quo ad salvandas animas suas confugere potuerunt, infirmior sexus, et si qua femina vita saeculari abrenuntiata Deo servire voluit, non sibi opportunum locum ad hoc facile inveniunt. Visum est nobis Deo non displicere, imo ejus voluntati obedire, si opportunitatem sibi serviendi, quam, ut praemissum est, viri peccatores fuerant consecuti, feminae quoque peccatrices ipso auctore per opera mediocritatis nostrae consequerentur, illisque specialiter delegavimus locum illum Marciniacum, quem in honore sanctae et individuae Trinitatis fundantes aedificavimus, non de nostris sumptibus, nec de nostris facultatibus qui Christi pauperes nihil proprium habuimus, sed de hoc tantum quod ipsius largitudo dignata est impertiri. Et nunc quia in hoc mundo ea est omnium vicissitudo ut quidam hominum sint nascentes, quidam viventes, quidam in sepulcris, secundum quod sacra Scriptura loquitur, dormientes. Ego vero quantum videtur, nativitatis et vitae tempora jam peregi, et ad ultimam sortem deveni, ad illam, inquam, sortem, quam nullus mortalium quantumlibet sit sanus, quantumlibet sit potens, evadere potest. Et de caetero si quae Christi pauperes ibidem de qua agitur fuerunt congregatae, quidquid eis evenerit, quaecunque necessitas temporalis eis incubuerit, non exspectant, ut sibi jam veniat solatium visitationis nostrae, vel libertatis. Quantum in me esse potuit, paterna sollicitudo, et benevolentia paterna eis non defuit. Nunc autem, juxta illud prophetae Jeremiae: Pupillae factae sunt absque patre, nisi vobis, domini mei, quos hic appello, Deus inspiraverit pro ipsius amore, vicarii esse dignemini patris et procuratoris amissi. Ergo quicunque estis, qui nomine et officio mihi succeditis, vestrae misericordiae vicem nostram commendo, vestrae misericordiae pro vice nostra supplico, ut de praefato loco quod ego pro posse nostro facerem si superessem, vos modo faciatis, qui facere potestis. Placeat, quaeso, beatitudini vestrae, ut quod Christus voluit per peccatorem suum aliquo modo plantari, per successionem vestram debeat rigari, ut Deus quoque incrementum tribuat, et vobis valeat ad recompensationem salutis aeternae. Primo sit ea causa principalis, quam et ipse Dominus in Evangelio praecipue commendat de regno Dei et justitia ejus, ut quae ultro jugum Christi susceperunt, earum quoque vita sit religiosa, sit ordinata, et nunquam absque ea disciplina, quae non solum feminis, sed etiam viris multum est necessaria. Et locus ea semper permaneat conditione qua nos eum inchoavimus, et tenuimus, ut in ipso nunquam ad habitum sanctitatis puerilis aetas recipiatur, nec alia quam in qua possit probari spiritus si ex Deo sit, et si non ultra, tamen omnino, vel usque ad XX annum jam pervenerit. Quod si qua est aetatis lascivioris, et hoc ad certum fuerit compertum, ne huic feminarum collegio debeat coadunari, ex parte Dei omnipotentis, ex parte beatissimae, et intemeratae Virginis et Dei genitricis Mariae, et ex parte SS. apostolorum Petri et Pauli, contradicimus, interdicimus, et anathematizamus. Et hoc decretum et praeceptum, ut eo majorem aestimationem et stabilitatem obtineat, confirmamus, corroboramus cum auctoritate totius Ecclesiae nostrae, et cum voto et consensu omnium fratrum nostrorum, et in Christo commilitonum. Jesu bone, Jesu clementissime, qui Mariam illam peccatricem post sordes et inquinamenta corporis ita honorasti, ita glorificasti, ut in resurrectione tua ipsa apostolorum apostola esse mereretur, et prima testis fieri resurrectionis tuae, tu largire, tu annue, ut cum eadem Maria in illo die partem et societatem habeat, quicunque istis peccatricibus tuisque spontaneis pauperibus solatium et adjutorium in tuo nomine praerogabit. Et si quis eis contrarius aliquo modo exstiterit, et ne in tranquillitate tibi servire possint impedierit, si non resipiscens satisfactione digna correxerit, te ultorem, te vindicem experiatur in hoc saeculo, et in futuro.

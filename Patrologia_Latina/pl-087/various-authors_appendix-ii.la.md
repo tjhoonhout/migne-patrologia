@@ -1,17 +1,17 @@
 ---
-id: pl.087.2477
-sigla: pl.87.appendix-ii
+id: pl.087.2477.la
+work: pl.087.2477
 title: "Appendix II"
-work: "Appendix II"
 creator: "Various authors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 87"
+authority-type: father
+edition: "PL 87"
 columns: "87"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2477.xml)"
 status: current
-anchors: "sigla.reference — {#pl.87.colN}"
+anchors: "migne-column — {#pl.87.colN}"
 ---
 
 # Appendix II
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.87.colN}"
 **Author**: Various authors  
 **Series**: PL 87  
 **Columns**: 87  
-
 [87] {#pl.87.87}
 Appendix II
 APPENDIX SECUNDA. CHARTA MEROVINGICA, Quam primus edidit anno 1846 domnus CLOUET, Virdunensis presbyter.
@@ -106,5 +105,5 @@ Ego Erenulfus, diaconus, rogante Grimone diacono, hoc testamentum
 Scripsi et subscripsi.
 
 
-[87] {#pl.87.87}
+[87] {#pl.87.87.2}
 Le texte contient ici plusieurs phrases que la vétusté a rendues presque illisibles. Elles forment une espèce de préambule, où Adalgise s' avoue humblement coupable de beaucoup de péchés, dont il espère obtenir rémission en consacrant ses biens à de bonnes oeuvres. Il ne peut être douteux que Longagio ne signifie Longuyon. Nogaria. Noers, hameau à un kilomètre de Longuyon. Le mot inexquisitus signifiait alors acquisitus per emptionem. Ainsi cette phrase veut dire: Je donne aussi les maisons que j' ai achetées dans la Woëvre, le pays d' Ardenne et celui de Trèves. Webrense. La Woëvre, qui comprenait à cette époque tout le pays entre la Meuse, la Moselle et la Chiers. Caro. La Chiers. Villa Belulfiaga. C' est sans doute Beuveille, village assez considérable, à sept kilomètres de Longuyon. Tamaltio. Ce peut être le village d' Aumetz, près de l' endroit où la Crune prend sa source, dans l' arrondissement de Briey (Moselle). Fillières? Marciacum est certainement Mercy; mais on ne peut dire si c' est Mercy-le-Haut ou Mercy-le-Bas. Ces deux villages sont de l' arrondissement de Briey. Il y a un autre Mercy-le-Haut dans l' arrondissement de Metz. Matriculi, ou, pour parler latin, matricularii. Ce sont les administrateurs de la matricule de l' église. On les a nommés en français matriculiers, et, par corruption, marguilliers et marliers. Quelquefois les anciens titres appellent aussi matricularii les personnes inscrites sur la matricule de l' église pour en recevoir la prébende ou l' aumône. Ugny et Montigny-sur-Chiers. Ce passage montre que le territoire de l' ancien pagus Virdunensis devait comprendre Longuyon, et s' étendre encore plus au nord, puisque Ugny et Montigny-sur-Chiers lui appartenaient. Il résulte de ce passage que Adalgise était prébendé de la cathédrale de Verdun. C' est ce que nous appelons maintenant chanoine. La Crune, petite rivière qui prend sa source au village du même nom, dans l' arrondissement de Briey (Moselle), pénètre dans le département de la Meuse, et rentre dans celui de la Moselle, pour se jeter dans la Chiers à Longuyon. Le mot gubernat (il faudrait gubernet ) se rapporte à sacro-sancta ecclesia Virdunensis. Cette clause charge l' église de Verdun de l' entretien et de la direction de l' hospice de pauvres fondé à Mercy par Adalgise. Audun-le-Roman, ou Audun-le-Tiche. Le premier appartint, jusqu' en 1790, au chapitre de Verdun. C' est aujourd' hui un chef-lieu de canton de l' arrondissement de Briey (Moselle). Teulegium. Tholey, abbaye de bénédictins. Vogaso, pour Vosago. La chaîne des Vosges s' étend jusque vers Coblentz, au confluent de la Moselle et du Rhin. Il y a Failly dans l' arrondissement de Metz. Il y a aussi Failly dans l' arrondissement de Briey, canton de Longuyon. Le legs que contient cet article est fait à la léproserie de Metz. Saint Martin de Tours. Ilémale, près de Liége, in territorio Tungrensi, comme porte le texte. Alors Liége n' était encore qu' un village. Léproserie de Mastricht. Ghoinse paraît être Quincy, près Montmédy (Meuse); et Ortus fluviolus l' Othe ou Othain. Bastoneco, ou Bastonego, Bastogne, en allemand Bastnach, aujourd' hui petite ville du duché de Luxembourg, située au milieu des Ardennes. Hogregia. Ce mot, qui est ici un nom de terre, semble être pris plus haut pour le nom d' un ruisseau affluent de la Chiers: in prato secto (sito) super Caro et Hogregia, dit un des passages précédents. Si Hogregia ne désigne pas quelque ruisseau peu connu, c' est peut-être Etraye, près Damvillers (Meuse), ou Ozerailles, non loin de Conflans (Moselle). Etraye appartint au chapitre de Verdun jusqu' en 1790. Cet archidiacre Gisloald fut le successeur de saint Paul dans l' évêché de Verdun.

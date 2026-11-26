@@ -1,17 +1,17 @@
 ---
-id: pl.007.6736
-sigla: pl.7.appendix-i
+id: pl.007.6736.la
+work: pl.007.6736
 title: "Appendix I"
-work: "Appendix I"
 creator: "Pope Marcellinus"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 7"
+authority-type: father
+edition: "PL 7"
 columns: "7"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6736.xml)"
 status: current
-anchors: "sigla.reference — {#pl.7.colN}"
+anchors: "migne-column — {#pl.7.colN}"
 ---
 
 # Appendix I
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.7.colN}"
 **Author**: Pope Marcellinus  
 **Series**: PL 7  
 **Columns**: 7  
-
 [7] {#pl.7.7}
 Appendix I
 APPENDIX PRIMA, AD SANCTUM MARCELLINUM PAPAM.
@@ -60,5 +59,5 @@ III. Clericus vero cujuslibet ordinis, absque pontificis sui permissu, nullum pr
 IV. Injustum enim judicium et definitio injusta, regis metu vel jussu a judicibus ordinata, non valeat: nec quidquam, quod contra evangelicae, vel propheticae, aut apostolicae doctrinae constitutionem, successoremve eorum, sive sanctorum Patrum, actum fuerit, stabit. Et quod ab infidelibus aut haereticis factum fuerit, omnino cassabitur (Hactenus conc. VI, sub Symm.) . Vos autem state in fide, viriliter agite et omnia vestra cum charitate fiant. Hujus rei gratia, ut ait Apostolus (I Cor. XVI; Ephes. V) , flecto genua mea ad Patrem Domini nostri Jesu Christi, ex quo omnis paternitas in coelis et in terra nominatur, ut det vobis secundum divitias gloriae suae virtutem, corroborari per Spiritum ejus, in interiore homine habitare Christum per fidem in cordibus vestris, in charitate radicati et fundati, ut possitis comprehendere cum omnibus sanctis, quae sit latitudo, longitudo, et profundum (sublimitas), scire etiam supereminentem scientiae charitatem Christi, ut impleamini in omnem plenitudinem Dei. Ei autem qui potens est omnia facere superabundanter, quam petimus aut intelligimus, secundum virtutem, quae operatur in nobis, ipsi gloria in Ecclesia, et in Christo Jesu, in omnibus generationibus saeculi saeculorum. Amen. Data quinto Idus Septembris, Diocletiano septimo, et Maximiano sexto viris clarissimis ( anno 299) consulibus.
 
 
-[7] {#pl.7.7}
+[7] {#pl.7.7.2}
 Utraque supposita. Hormisdae ep. LXV, quae vel unica omnes pseudo Isidori merces evertit proscribitque eruditorum virorum judicio. Religiosorum vicem reddentes nuntiorum, quidquid. Hinc videas fraudem mali artificis sole meridiano clarius emicare. Hic initium capiunt solitae Mercatoris cantiones.

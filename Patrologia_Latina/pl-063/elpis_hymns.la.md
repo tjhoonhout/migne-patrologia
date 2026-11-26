@@ -1,25 +1,24 @@
 ---
-id: pl.063.4511
-sigla: pl.63.hymns
+id: pl.063.4511.la
+work: pl.063.4511
 title: "Hymns"
-work: "Hymns"
 creator: "Elpis"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 63"
-columns: "63–0538A"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 63"
+columns: "63–538A"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4511.xml)"
 status: current
-anchors: "sigla.reference — {#pl.63.colN}"
+anchors: "migne-column — {#pl.63.colN}"
 ---
 
 # Hymns
 
 **Author**: Elpis  
 **Series**: PL 63  
-**Columns**: 63–0538A  
-
+**Columns**: 63–538A  
 [63] {#pl.63.63}
 Hymni
 HYMNI IN HONOREM SS. APOSTOLORUM PETRI ET PAULI
@@ -31,6 +30,6 @@ Decora lux aeternitatis auream Diem beatis irrigavit ignibus, Apostolorum quae c
 ### HYMNUS II.
 
 
-[0538A] {#pl.63.0538a}
+[538A] {#pl.63.538a}
 HYMNUS II.
 Beate Pastor Petre, clemens accipe Voces precantum, criminumque vincula Verbo resolve, cui potestas tradita Aperire terris coelum, apertum claudere. Egregie doctor, Paule, mores instrue, Et nostra tecum pectora in coelum trahe: Velata dum meridiem cernat Fides, Et solis instar sola regnet Charitas. Sit Trinitati sempiterna gloria, Honor, potestas, atque jubilatio, In unitate, quae gubernat omnia Per universa aeternitatis saecula. Amen.

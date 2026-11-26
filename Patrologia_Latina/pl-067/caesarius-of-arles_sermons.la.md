@@ -1,17 +1,17 @@
 ---
-id: pl.067.3417
-sigla: pl.67.sermons
+id: pl.067.3417.la
+work: pl.067.3417
 title: "Sermons"
-work: "Sermons"
 creator: "Caesarius of Arles"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 67"
+authority-type: father
+edition: "PL 67"
 columns: "67"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3417.xml)"
 status: current
-anchors: "sigla.reference — {#pl.67.colN}"
+anchors: "migne-column — {#pl.67.colN}"
 ---
 
 # Sermons
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.67.colN}"
 **Author**: Caesarius of Arles  
 **Series**: PL 67  
 **Columns**: 67  
-
 [67] {#pl.67.67}
 Sermones
 OPERUM PARS PRIOR. SERMONES.
@@ -263,5 +262,5 @@ HOMILIA XXIV Ad monachos.
 Ait quodam loco sermo divinus: In diebus solemnitatum vestrarum affligite animas vestras (Lev. XVI, 29; XXIII, 27) . Quare hoc dixit? Quia jejunia et vigiliae et sanctae afflictiones humilia [ Al. humiliata] corpora macerant, sed maculata corda purificant, etc. Has homilias videsis Patrologiae tomo L, inter Opera S. Eucherii, cui etiam ascriptae sunt, coll. 844, 848, 855, 857.
 
 
-[67] {#pl.67.67}
+[67] {#pl.67.67.2}
 Quando illi laudabiles eremitae quos extra m. n. e. credimus, per. Similitudinem recurrimus, ut si cuiquam. Multo opus est fletu, multo g., multa contritione, ad s. ipsius cordis dolores: Tota a. incumb. est spir. compunctioni. Sine cibi adjutorio, requies sine noctis otio, aetas sine senio. Sua ipso adjuvante veniamus, qui cum aeterno Patre et Spiritu vivit et regnat Jesus Christus per om. s. s. Hic errore amanuensium nomen Felicitarii positum est. Idem sentiendum de nomine Augustini quod tribus mox homiliis invenietur praefixum[EDIT] . Haec sunt Ecclesiastici XIV, 11 et 12, non apud Tobiam. Tributae sunt in redemptionem animarum. Nahum I, 9, legitur secundum LXX, οὐκ ἐκδικήσει δὶς ἐπὶ τὸ αὐτό: Non vindicabit bis in id ipsum. Audivit Dominus et abstulit peccatum ejus.

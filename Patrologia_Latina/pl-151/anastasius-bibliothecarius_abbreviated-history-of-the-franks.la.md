@@ -1,17 +1,17 @@
 ---
-id: pl.151.7477
-sigla: pl.151.abbreviated-history-of-the-franks
+id: pl.151.7477.la
+work: pl.151.7477
 title: "Abbreviated History of the Franks"
-work: "Abbreviated History of the Franks"
 creator: "Anastasius Bibliothecarius"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 151"
+authority-type: father
+edition: "PL 151"
 columns: "151"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7477.xml)"
 status: current
-anchors: "sigla.reference — {#pl.151.colN}"
+anchors: "migne-column — {#pl.151.colN}"
 ---
 
 # Abbreviated History of the Franks
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.151.colN}"
 **Author**: Anastasius Bibliothecarius  
 **Series**: PL 151  
 **Columns**: 151  
-
 [151] {#pl.151.151}
 Abbrevatia historia Francorum
 HISTORIA FRANCORUM ABBREVIATA(PERTZ, Monumenta Germ. hist. Script. I, p. 416.)
@@ -156,5 +155,5 @@ Hoc etiam anno Romae Formosus pontifex moritui, cui successit Stephanus. Graeci 
 Anno 898 Arinulphus moritur, cui successit Huludavicus filius parvulus.
 
 
-[151] {#pl.151.151}
+[151] {#pl.151.151.2}
 Carlus frator Chesn. Quae hoc anno de pace a filiis Hlotharii cum patruis inita referuntur, ex ann. Fuldensibus a. 868 derivata esse, nix quae eo anno sanguinolenta cecidit, satis indicat. Legendum Sorabi. I. e. patruo.

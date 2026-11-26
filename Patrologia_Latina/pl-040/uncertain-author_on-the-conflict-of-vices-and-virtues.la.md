@@ -1,17 +1,17 @@
 ---
-id: pl.040.959
-sigla: pl.40.on-the-conflict-of-vices-and-virtues
+id: pl.040.959.la
+work: pl.040.959
 title: "On the Conflict of Vices and Virtues"
-work: "On the Conflict of Vices and Virtues"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 40"
+authority-type: father
+edition: "PL 40"
 columns: "40"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/959.xml)"
 status: current
-anchors: "sigla.reference — {#pl.40.colN}"
+anchors: "migne-column — {#pl.40.colN}"
 ---
 
 # On the Conflict of Vices and Virtues
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.40.colN}"
 **Author**: Uncertain author  
 **Series**: PL 40  
 **Columns**: 40  
-
 [40] {#pl.40.40}
 De conflictu vitiorum et virtutum
 DE CONFLICTU VITIORUM ET VIRTUTUM Liber unus.
@@ -178,5 +177,5 @@ Interea, sicut tu ipse indicare curasti, audio quosdam apud vos dicere, non poss
 Obsecro itaque illos, qui haec apud vos fieri posse denegant, ut vigilanti studio considerent, cur non dixerit Dominus, Nemo propheta perfectus est in patria sua. Sed ibi quid aliud intelligendum est, nisi quia non acceptum dixit, nequaquam receptum? quodque de antiquis Prophetis et se ipso dictum intelligi voluit, qui apud incredulos Judaeos non fuerunt accepti, sed magis spreti, Stephano ad eos dicente, Quem Prophetarum non sunt persecuti patres vestri? qui praenuntiabant de adventu justi, cujus vos nunc homicidae et proditores fuistis (Act. VII, 52) . Quis autem non videat quantae temeritatis, quantaeque sit praesumptionis, aliquem sibi prophetae nomen assumere? Tu igitur cum charitatis affectione tales redargue, et juxta regulam patrum vivere semper stude, maxime autem sancti confessoris Benedicti. Non declines ab ea quoquam, nec illi addas quidpiam, nec minuas. Totum enim quod sufficit, habet, et nusquam minus habet: cujus verba atque imperia sectatores suos perducunt ad coeli palatia. Ecce, frater charissime, inter caeteras meas occupationes hunc tibi sermonem nocturnis horis, licet inculta venustate, dictavi atque conscripsi: quem quia epistolarem modum transire cognovi, libellum potius De Conflictu vitiorum atque virtutum nuncupare malui: in quo si aedificationis aliquid repereris, hunc legendum et aliis tradere debes.
 
 
-[40] {#pl.40.40}
+[40] {#pl.40.40.2}
 Mss., materialis. Mss. plures, oppugnans. Mss. plerique, minavit. Apud Ambrosium et Isidorum, eliminavit. Ms. unus, consilia. Mss., te. Editi addunt, ab hominibus, laudes quas amaverunt. Apud Ambrosium, hoc est, laudes tantum ab hominibus quas amaverunt. Haec, Timor Domini . . . . . longaevi, absunt a Mss., nec in his consentiunt editi codices Ambrosii et Isidori. Haec verba, qualis debet esse, nec sunt in Mss. nec apud Isidorum. Mss. duo, uti apud Vulgatam, ordinatae sunt. Editi addunt, Paulus; renitentibus omnibus Mss. Sic Autpertus, libro 1 in Apoc. cap. 7, In editis et apud Ambrosium, innuitur. In solis editis hic additur, de cordibus vestris. Alias, commisit. Apud Isidorum et Ambrosium, docibilem: et post verbum, resistunt; additur, veritati. Hic nonnulla apud Ambrosium addita. Scilicet, idolum nihil esse. sic melius Mss. quam editi, christianae fidei consentientes; et apud Ambrosium et Isidorum christiano nomine censiti. Forte, excute; et, ut est apud Ambrosium et Isidorum, torporis. Sic Mss. At editi, peccatorum. Id est, cedant: tamen apud Ambrosium, non dent. Hic et mox subaudi, proderunt. Sic nonnulli Mss. Alias, penuria. Modus loquendi Autperto usitatus. Ms. Regius, cum in nocendo dare. Ms. Corbeiensis, quid. Ms. Regius, lautiores. Ms. Regius, ille potius qui rara et mala. Alias, inchoata. Congruenter regulae Bened. cap. 6. Mss., futura. Dictio Autperto usitata. Ms. Regius, in botris. Sic Mss. At editi, quid enim mihi est? Alias, fortia castra. Sequimur Ms. Germanensem, cui favent plerique. At Regius, hosti nostro formidatio magna facta est; castra enim, etc. In uno Ms., sic clauditur, et veritati quae te vocat et blande admonet fidem praebeto. Vide aliam clausulam apud Ambrosium et Isidorum Benevento enim, ubi degebat Autpertus, vicinum est Mediolanum, si cum Oxirinco comparetur. Mss., Salvatoris.

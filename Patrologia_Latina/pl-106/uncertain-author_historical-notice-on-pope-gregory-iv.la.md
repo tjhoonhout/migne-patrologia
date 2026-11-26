@@ -1,17 +1,17 @@
 ---
-id: pl.106.1626
-sigla: pl.106.historical-notice-on-pope-gregory-iv
+id: pl.106.1626.la
+work: pl.106.1626
 title: "Historical notice on Pope Gregory IV"
-work: "Historical notice on Pope Gregory IV"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 106"
+authority-type: father
+edition: "PL 106"
 columns: "106"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1626.xml)"
 status: current
-anchors: "sigla.reference — {#pl.106.colN}"
+anchors: "migne-column — {#pl.106.colN}"
 ---
 
 # Historical notice on Pope Gregory IV
@@ -19,71 +19,70 @@ anchors: "sigla.reference — {#pl.106.colN}"
 **Author**: Uncertain author  
 **Series**: PL 106  
 **Columns**: 106  
-
 [106] {#pl.106.106}
 Notitia historica
 NOTITIA HISTORICA IN GREGORIUM IV.(Mansi, ampl. Concil. Collect. tom. XIV pag. 503.)
 
 
-[0841] {#pl.106.0841}
+[841] {#pl.106.841}
 1 Gregorius IV, natione Romanus, ex patre Joanne, sedit annos sexdecim. Vir strenuus ac benignissimus, sanctitate atque pietate repletus, ornatus scientia, verbo jucundus, modestus prae omnibus sermone, firmissimus fide catholica, justus operibus et litterarum divinarum solertissimus inquisitor; ecclesiarum quoque sanctarum infatigabilis visitator, pater pauperum, et alitor omnium viduarum: terrenum nil appetens, mundana hujus vitae praesentis lucra deserens, aeterna praemia in coelis dignis sibi meritis acquisivit.
 
 
-[0843A] {#pl.106.0843a}
+[843A] {#pl.106.843a}
 Hic a Deo beatissimus pontifex, genere clarus, sed magis clarior sanctitate, forma pulcher, fide pulchrior. Quae scilicet universa laudum praeconia non solum pontificatus sui tempore claruerunt, sed etiam cum adhuc juvenilibus annis polleret, talia peragere indeficiens satagebat. Quae res Romanis omnibus non diu occulta permansit, sicut scriptum est: Quia nemo accendit lucernam, et ponit eam sub modio, sed super candelabrum ut luceat omnibus qui in domo sunt (Matth. V) ; coepit sancta ejus operatio de die in diem per totam Romanam pleniter urbem resonare, evangelico sermone docente: Nihil opertum quod non revelabitur, et occultum quod non scietur (Matth. X) . Pro quibus denique innumerabilibus bonis a sanctissimo hujus sacrae sedis domino Paschali papa, non solum subdiaconus, sed etiam sacerdos 3 effectus est. Permansit vero in sacerdotii sui habitu constitutus caste ac pudice, recolens illud quod Scriptura sacra commemorat, dicens: Sacerdotes Dei induantur justitia (Psal. CXXXI) , id est, non in aliis vacent, nisi oratione, lectione et jejunio. Cumque in his intentus insisteret, humano more jam dictus Paschalis pontifex ex hac luce subductus, et Eugenius a Deo electus antistes sacri apicis adeptus est dignitatem. Permanens autem in hac per modicum tempus vita, et ipse pariter defunctus est. Post hunc Valentinus alendorum gregum praesulatus culmen sortitus, sub maxima celeritate ex hac praesenti vita subtractus est.
 
 
-[0843B] {#pl.106.0843b}
+[843B] {#pl.106.843b}
 Coeperunt denique Romani pariter omnes non solum de pontificibus tam subito perditis, verum etiam de futuro arctius cogitare, ut quem sancti Spiritus gratia perlustratum agnoscere potuissent, sub hujus doctrina atque imperio cuncta senatorum nobilitas rite degere potuisset. Quorum videlicet universorum procerum corda adjutor in opportunitatibus, in tribulatione, creator omnium Deus inexstinguibili suo sancto lumine succendit, et mentes eorum ad beatissimi Gregorii IV pia facta convertit.
 
 
-[0843C] {#pl.106.0843c}
+[843C] {#pl.106.843c}
 Consenseruntque omnes in eodem spiritu et anima una, electus autem ab eis patriarchio Lateranensi inductus est. abstrahentes quidem illum ex basilica beatorum martyrum Cosmae et Damiani per vim, dicebat enim se ad tale ministerium inutilem fore. Sed quoniam tam immensae multitudini resistere non valuit, ad locum jam ante praedictum cum hymnis et canticis spiritualibus deduxerunt.
 
 
-[0844A] {#pl.106.0844a}
+[844A] {#pl.106.844a}
 Verum quia investigare cuncta quae gessit celeri sermone non possumus, ea, licet breviter, ad notitiam omnium perducamus, quae sacris ac venerabilibus mente integra et pia devotione obtulit locis. Praeterea post electionem simul et consecrationem praesulatus sui coepit permaximum studium habere de sanctis et de eorum ecclesiis, quatenus ad statum pristinum novo cultu eas, protegente Domino, citius revocaret; quod factum est, nam eo tempore ecclesiam beati Saturnini martyris foris portam Salariam constitutam, quae vetustate nimia et longo jam senio a fundamentis ceciderat, Inovis fabricis aedificari fecit, et picturis variis decoravit. Ubi etiam obtulit vestem de fundato unam. Perficiente vero illo haec quae superius dicta sunt, ad alia tunc pontificalis ejus animus sanctorum opuscula summopere coepit attendere. Et quoniam tunc divino ignis amore succensus corpus beati Gregorii, hujus universalis Ecclesiae praesulis, per quem sancti Spiritus gratia toto orbe terrarum inexstinguibile sapientiae munus induxit, ex loco, sepultus quo prius fuerat, tulit, et non longe ab eo in alium noviter constructum infra ecclesiam beati Petri apostoli summo honore perduxit. Ejusque sacrum altare argenteis tabulis undique perornavit, et oratorium suo sancto nomine titulavit. Absidamque ejusdem super aurato musivo depinxit. In quo scilicet oratorio sanctorum corpora beatorum martyrum Sebastiani 4 , Gorgonii ac Tiburtii, ex coemeteriis in quibus ante jacebant, perduxit. Et unumquodque eorum separatis altaribus collocavit, pro quibus denique pontificatus sui tempore decrevit ut monachi qui ad officium persolvendum in ecclesia beati Petri apostoli sunt constituti, omnibus diebus ibidem laudes omnipotenti Domino canere non desistant. Obtulit autem in eodem oratorio vela majora vel modica serica decem et octo. Vestes super altare sub quo sanctissimi Gregorii papae corpus quiescit, tres. Unam cum chrysoclavo, habentem historiam . . . . . et super unumquodque altare praedictorum martyrum vestem de fundato unam. Imagines denique desuper deargentatas, nec non auro perfusas tres habentes vultum Domini, et eorum depictos, quorum specialia ibidem corpora humata miraculis ac virtutibus pollent. His igitur perfectis operibus, ad alia repente venerabilis pontifex animum et mentem convertit. 5 Nam ecclesiam tunc B. Marci confessoris atque pontificis, quam tempore sacerdotii sui regendam susceperat, et usquequo ad pontificatus pervenit gratiam, in suo jure ac ditione permansit, quae ob nimiam vetustatem crebro casura esse videbatur, cum omnipotentis Dei opitulatione a fundamentis prius ejecit, et postmodum novis fabricis totam ad meliorem cultum atque decorem perduxit, absidamque ipsius praenominatae basilicae musivo aureis superinducto coloribus cum summa gratulatione depinxit. Fecit vero sarta tecta ejus omnia nova, et quidquid in ea ante vile cognoverat, pretiosum postea esse maluit. Igitur consummatis omnibus his pro remedio et futura retributione animae suae, obtulit in jam saepe nominata ecclesia futuris temporibus permanenda haec. Regnum aureum unum, quod usque hodie super altare dependet, cum gemmis valde optimis, habens in medio auream crucem cum gemmis pariter pretiosis. Item gabathas ex auro purissimo tres pendentes ante praenominatum altare. Et gabathas interrasiles de argento duodecim angelorum opere constructas. Et alias gabathas interrasiles quinque cum pedibus suis. Item ubi supra obtulit thymiamateria aureo colore perfusa tria, canistra de argento duodecim. Coronas argenteas majores et minores novem. Cruces de argento tres, et unaquaeque habet libram unam. Cerostatas desuper argentatas quatuor. Fecit et ciborium ad laudem atque decorem confessoris jam saepius dicti ex argento purissimo pensans libras mille. Altare quoque ejusdem argenteis similiter tabulis exornavit, cupiens per rerum temporalium exercitia aeterna coelo praemia adipisci. Praedictus etiam venerabilis pontifex obtulit, ubi supra, vestem de fundato unam habentem mucrones per circuitum. Fecit et aliam vestem de olovero [holoserico] unam, habentem in medio gemmas, et mala aurea, et per circuitum zonam de chrysoclavo. Imo vero obtulit sanctissimus praesul vestem de olovero cum gryphis et unicornibus. Vestem quoque aliam cum chrysoclavo per circuitum habentem in medio resurrectionem Domini nostri Jesu Christi. Saepe jam dictus venerabilis papa obtulit in praenominata ecclesia vestem cum gryphis et chrysoclavo per circuitum, habentem in medio nativitatem Domini nostri Jesu Christi. Item vestem aliam cum chrysoclavo habentem per medium rotas de chrysoclavo quatuor, et nativitatem atque baptismum Domini nostri Jesu Christi. Obtulit vero praenominatus pontifex vestem aliam cum leonibus, habentem resurrectionem Domini de chrysoclavo. Vestes de fundato minores octo, quae altaribus superponuntur, quae per circuitum ejusdem ecclesiae esse noscuntur. Vela alba serica quatuor, unum habens undique Tyrium, et in medio crucem et gammadias de chrysoclavo. Alium de stauraci habens in medio crucem de olovero, et gammadias de olovero Tyrio, tertium et quartum similiter. Vela de rodino quatuor, quae sacrum altare circumdant: ex quibus unum habet crucem de chrysoclavo. Vela de fundato viginti sex, et linea similiter, quae pendent per arcus ecclesiae. Vela Alexandrina tria, ante portas majores pendentia, habentia homines et caballos. Cortinam Alexandrinam unam, vela alia habentia mucrones de fundato quatuor. Velum de octapulo unum. Vela alia de fundato octo habentia per circuitum periclysin de blattin. Et alia vela sex cum aquilis habentia per circuitum periclysin de Tyrio. Vela simulque alia de fundato quinque habentia leones et periclysin de Tyrio. Vela alia Alexandrina, ex quibus unum habens rotas et rosas in medio, et aliud arbores et rotas, pendentia ante valvas ipsius ecclesiae. Item velum modicum de olovero habens in medio hominem cum caballo. Vela cum argento spanisco quatuordecim. Vela modica ubi supra de olovero, decem habens unumquodque eorum anates. Hic divina inspiratione protectus obtulit in jam dicta basilica aquaemanile de argento unum.
 
 
-[0846A] {#pl.106.0846a}
+[846A] {#pl.106.846a}
 Verum etiam fecit in ecclesia beatorum Cosmae et Damiani martyrum vestem de fundato unam habentem in medio historiam depictam cum chrysoclavo. In ecclesia beati Abbacyri [abba Cyri], atque archangeli ad Alefantum. Hic a Deo electus et praeclarus antistes obtulit in basilica beati Eustachii martyris vestem de fundato unam habentem in medio historiam de chrysoclavo.
 Fecit jam saepius nominatus praesul aliam vestem in ecclesia beatorum martyrum Sergii et Bacchi de fundato unam. Pari modo vero fecit et aliam vestem de fundato in ecclesia sancti Silvestri posita in monte Soracti.
 Post completa vero haec omnia et diligenter peracta, fecit in ecclesia beati Petri apostoli vela cum chrysoclavo numero quatuordecim habentia diversas historias Evangeliorum, et passiones beati Petri ac Pauli, nec non Andreae apostoli, quae dependent inter imagines auro argentoque fusas in trabe desuper argentata, antequam adeas sacram confessionem, speciosa valde visibus humanis, atque praecipua.
 
 
-[0846B] {#pl.106.0846b}
+[846B] {#pl.106.846b}
 Fecit autem et in ecclesia beati Christi martyris Georgii magnificus praesul hinc inde porticus, quas etiam ad decessorem ipsius basilicae variis ornavit picturis. Absidam vero ejusdem diaconiae a fundamentis auxiliante Domino cum summo studio compsit. Hic adeo amabilis pontifex dum diligenter cerneret quod ejusdem venerabilis diaconiae secretarium prae nimia temporum vetustate marcesceret, noviter pro ipsius amore vel gratia aliorum ad meliorem erexit honorem. Obtulit itaque sanctissimus papa, ubi supra, haec dona.
 Vestem de fundato unam cum chrysoclavo habentem imaginem Salvatoris et martyris Sebastiani, atque Georgii. Vela de fundato majora duo, minora decem et octo. Fecit autem in confessione ipsius basilicae rugas de argento ex auro perfusas. Pari modo vero sarta tecta basilicae beati Adriani martyris posita in via Sacra, quae prae nimia vetustate marcuerant, noviter restauravit. Verum etiam fecit in patriarchio Lateranensi triclinium mirae magnitudinis decoratum cum absida de musivo. Sed et alias absidas duas dextra laevaque positas infra paracellarium variis historiis depictas. Fecit etiam sanctissimus papa et in ecclesia beati Clementis confessoris vestem de fundato cum leonibus, et periclysin de octapulo.
 
 
-[0846C] {#pl.106.0846c}
+[846C] {#pl.106.846c}
 Simili modo et in diaconia beati Theodori martyris vestem de fundato leones habentem cum periclysi de octapulo. Fecit autem in ecclesia beati Christi martyris Laurentii, quae ponitur foris muros, vestem chrysoclavam habentem historiam Zacchaei. Fecit et aliam vestem fundatam cum gryphis in honorem sanctae Dei genitricis Ad Martyres. Nec non et in beati Stephani protomartyris in Caelio monte vestem de fundato cum gammadiis. Verum etiam et in diaconia beatae Dei genitricis in via Lata fecit vestem de stauraci cum periclysi de blattin.
 
 
-[0846D] {#pl.106.0846d}
+[846D] {#pl.106.846d}
 Simili modo et in ecclesia beatae Dei genitricis semperque virginis Mariae dominae nostrae Ad Praesepe fecit vestem auro textilem habentem nativitatem, baptismum, praesentationem et resurrectionem: habentem in capite ipsius historiae gemmas albas trecentas et octuaginta, hyacinthinas quinquaginta, prasinas viginti duas, et in circuitu alvaviras legente de nomine domni Gregorii IV papae.
 Item fecit et in diaconia beati Adriani martyris In Tribus Fatis vestem de fundato. Fecit autem praefatus praesul in ecclesia beatorum apostolorum Ad Vincula vestem de fundato habentem leones cum gryphis. Fecit et aliam vestem de fundato in ecclesia beati Martini confessoris atque pontificis habentem leones cum arboribus.
 
 
-[0847A] {#pl.106.0847a}
+[847A] {#pl.106.847a}
 Nec non et in basilica beati Eusebii martyris vestem de olovero habentem aquilas cum periclysi de quadrapulo. Obtulit etiam praedictus praesul in basilica beatae Dei genitricis Mariae trans Tiberim vestem de Tyrio habentem historiam Dominicae nativitatis atque resurrectionis Domini nostri Jesu Christi.
 Imo et in diaconia quae vocatur Cyro, simili modo obtulit vestem de fundato. Imo et in diaconia beatae Mariae in via Lata eodem modo vestem de fundato obtulit. Hic praeclarus et venerabilis pontifex divina inspiratione fretus fecit in ecclesia beati Marci confessoris Christi atque pontificis patenam octogoni exauratam habentem in medio vultum Domini nostri, et a duobus lateribus vultum ipsius beati Marci, atque ejusdem praesulis pensantem libras sex. Simili modo et calicem octogoni fundatum cum foliis exauratam ibidem obtulit pensantem libras sex: scyphum quoque argenteum illic offerri curavit pensantem libras sex. Obtulit etiam ipse praenominatus pontifex canistra ennefodia duo, pensantia insimul libras quatuordecim. Verum enim vero in ecclesia doctoris gentium beati Pauli apostoli obtulit saepedictus pontifex vestem de chrysoclavo habentem historiam Domini Dei nostri, et in ejus obsequio a dextris vel sinistris archangelorum, seu apostolorum, laudabili numero mirae magnitudinis atque pulchritudinis diversis lapidibus vel margaritis ornatam pulcherrimeque contextam.
 
 
-[0847B] {#pl.106.0847b}
+[847B] {#pl.106.847b}
 Hic benignissimus et praeclarus pontifex, dum bonus et verus pastor pro sanctae Dei Ecclesiae statu maximam undique curam ac vigilantiam gereret, considerans Romanorum penuriam, quod ubi triticum ad edendum molerent nullo modo haberent, divino fretus auxilio formam quae Sabbatina nuncupatur, quae jam plurimos annos confracta atque disrupta esse videbatur, dato operis studio, sicut a priscis fuerat aedificata temporibus, ita quoque eam praesagus antistes noviter aedificare atque construere nisus fuit: ita ut ad ecclesiam beati Petri apostoli, atque ad Janiculum, sicut prius, ita et nunc indiffluenter decurrat. Fecit etiam in diaconia beatae semper virginis Mariae in Cosmedin vestem de Tyrio habentem historiam Dominicae nativitatis, atque resurrectionis Christi veri Dei nostri. Ad honorem et gloriam beatae Dei virginis Susannae obtulit sanctissimus praesul in ejusdem ecclesia vestem fundatam cum periclysi de Tyrio.
 
 
-[0847C] {#pl.106.0847c}
+[847C] {#pl.106.847c}
 Fecit autem in ecclesia beati Cyriaci martyris atque diaconi vestem de fundato habentem periclysin de stauraci. Pari modo, et in ecclesia beatae Pudentianae virginis vestem de fundato cum periclysi de quadrapulo. Obtulit beato Vitali martyri vestem de fundato habentem aquilas, et periclysin de quadrapulo.
 
 
-[0847D] {#pl.106.0847d}
+[847D] {#pl.106.847d}
 Praefatus vero pontifex fecit in ecclesia beatae Anastasiae martyris vestem de fundato habentem aquilas et periclysin de olovero. Imo vero obtulit jam dictus praesul in basilica beatae Luciae martyris quam vocant Orfea, vestem de fundato cum periclysi de octapulo. Sanctissimus denique pontifex fecit in titulo beati Chrysogoni martyris vestem de Tyrio habentem historiam Danielis cum periclysi de stauraci. Obtulit vero beatissimus papa in titulo Pammachii vestem de stauraci cum periclysi de quadrapulo. Verum etiam fecit et in ecclesia beatae Caeciliae martyris vestem de fundato habentem aquilas et gryphos cum periclysi de olovero.
 Pari modo et titulo Aemilianae obtulit vestem de fundato habentem aquilas et periclysin de blatta Byzantea. Simulque et in ecclesia beati Sixti martyris atque pontificis fecit vestem de Tyrio habentem historiam Danielis cum periclysi de olovero.
 
 
-[0848A] {#pl.106.0848a}
+[848A] {#pl.106.848a}
 Fecit in basilica beatae Balbinae martyris vestem de fundato cum periclysi de olovero.
 Fecit autem in titulo Damasi vestem de stauraci habentem periclysin de blatta Byzantea.
 Fecit etiam in ecclesia apostolorum Jacobi et Philippi vestem de fundato. Item in ecclesia beati Marcelli confessoris atque pontificis vestem de fundato.
@@ -91,20 +90,20 @@ Pari modo in basilica beati Laurentii in Lucina fecit vestem de stauraci. Item i
 Cumque haec omnia, quae superius inserta leguntur, a quarto hujus intemeratae sedis papa Gregorio Deo favente liberius consummata fuissent atque perfecta, piger esse nullatenus volens, coepit indifferenter post curam gregum de cultura sive meliorationibus venerabilium tractare locorum, ut suis temporibus novo culturae formatu consolidata essent. Quod intercedente apostolorum principe Petro juxta votum sui desiderii factum est. Ideo cum talia praesulatus sui animo volveret, et haesitans cogitaret, repente ad memoriam sui recurrunt, quod justum non esset, si amplius ecclesia sanctae Dei genitricis, quae more veterum nunc usque Callisti trans Tiberim dicitur, sine monachorum officio constitisset, maxime cum in ea signorum non minima frequenter fiant miracula, et virtutes diversae, ac demum divinitus compunctus corde, et Dei omnipotentis roboratus ac fretus juvamine, juxta latus praenominatae basilicae monasterium a fundamentis statuit, et novis fabricis decoravit. In quo etiam monachos canonicos aggregavit, qui inibi officium facerent, et omnipotenti Domino grates et laudes diebus singulis et noctibus prosecutis intimo cordis spiramine decantarent, quae sicut impraesentiarum cernimus, magno certamine magnoque studio pastor eximius hoc opus valde firmissimum ampliavit. Nam ubi ante nulla erat cultura praecipua, modo Deo dispensante pulchra sunt habitacula monachorum, et loca quae nuper ab hominibus videbantur vepribus vel immunditiis plena, nunc in eis cellulae constructae sunt, quibus oves Christi cum suis simul utilitatibus post laudum officia largissime cohabitant et dormiunt. Eo igitur tempore saepedicta ecclesia quibusdam per circuitum locis longo senio erat praerupta, sed eam firmissimis undique munitionibus restauravit. Et in ea sanctum fecit praesepium ad similitudinem praesepii sanctae Dei genitricis, quae appellatur Majoris, quod videlicet laminis aureis et argenteis adornavit. In quo pro remedio ac venia delictorum haec obtulit dona: imaginem auream habentem historiam dominae nostrae cum diversis et pretiosis gemmis, hyacinthos majores numero tredecim, prasinas decem, albas majores numero viginti et novem, alamandinas majores numero viginti, albas modicas habentes circum capitis coronam diverse philopares.
 
 
-[0848D] {#pl.106.0848d}
+[848D] {#pl.106.848d}
 6 Cercelli paria duo habet gemmas pretiosissimas albas numero decem et octo, prasinas octo, hyacinthinas quatuor. Item in eadem imagine habet murenas prasinales pretiosissimas duas, ex quibus habet pendulas numero undecim. Item murenam trifilem auream, quae habet gemmas diversas albas numero septuaginta tres, et buticulas triginta tres. Murenam in qua pendent gemmae hyacinthinae tredecim, digitiae aureae novem pendent in filo aureo. Item Murenam filatam, ex qua gemmae pendent hyacinthinae quatuordecim. Signum Christi habet navicellas duas, et murenas tres. Omnes murenas cum petinante eorum. Gabathas aureas purissimas interrasiles philopares. Signum Christi pendentem in catenulis tribus lilio, et unc . . . legente de donis Dei, et sanctae Mariae, quod vocatur Praesepe trans Tiberim, domni Gregorii papae IV, qui puro corde obtulit tres gabathas saxiscas. Signum Christi habet historiam in modum leonis incapillatam cum diversis operibus purissimis aureis pendentibus in catenulis quatuor et uncino uno. Item gabatham saxiscam habet in modum Leonis IV, cum diversis historiis serpentium, et in medio stantem pineam, et quatuor leunculis exauratam, qui pendent in catenulis tribus et uncino uno. Item gabathas saxiscas. Ex quibus habet singulis operibus exauratis pendentes in catenulis tribus, et uncinos quatuor, ex quibus habet unam gemmis vitreis. Quae domnus item Gregorius IV pontifex libenti obtulit animo.
 
 
-[0849A] {#pl.106.0849a}
+[849A] {#pl.106.849a}
 Imo vero obtulit jam dictus praesul in ecclesia doctoris gentium beati Pauli apostoli cortinam fundatam pendentem in arco triumphalem, habentem in medio annuntiationem et nativitatem Domini nostri Jesu Christi. Item velum oloverum unum pendens in regularem sub imaginem argenteam habens historiam imperatoris. Ibi ipse fecit et alia duo modica vela fundata, quae pendent in circuitu altaris, habentque lora viginti quinque. Vela quae pendent in presbyterio numero viginti quatuor. Vela fundata, quae pendent ad arcus majores, numero quadraginta. In ciborium ipsius ecclesiae fecit vela quatuor. Pari modo et in ecclesia beati Christi martyris Georgii fecit vela de fundato sex habentia in circuitu gammadias de octapulo.
 
 
-[0849B] {#pl.106.0849b}
+[849B] {#pl.106.849b}
 Ipse vero a Deo protectus et praeclarus pontifex fecit in monasterio sancti Sabae vestem de olovero cum leonibus habentem periclysin de octapulo.
 Verum etiam et in monasterio sancti Anastasii martyris eodem modo fecit vestem de stauraci cum periclysi de quadrapulo; simulque et in monasterio sancti Andreae, quod appellatur in Clivo Scauri fecit vestem de stauraci cum periclysi de octapulo unam, sed in monasterio sanctae Agathae martyris, quae ponitur super Suburram, fecit vestem de olovero cum periclysi de octapulo unam.
 
 
-[0849C] {#pl.106.0849c}
+[849C] {#pl.106.849c}
 Nec non et in monasterio sancti Erasmi fecit vestem de stauraci cum periclysi de octapulo unam.
 Enim vero et in diaconia sanctae Luciae, quae ponitur in septem vias, fecit vestem de olovero cum periclysi de octapulo unam.
 Fecit autem in oratorio sanctae Luciae, quae ponitur in monasterio de Serenati vestem de olovero cum leonibus, habentem periclysin de octapulo. Simili modo et in monasterio sancti Silvestri fecit vestem de olovero cum periclysi de octapulo unam. Ibi ipse fecit vestem de fundato cum gryphis habentem periclysin de blattin.
@@ -112,58 +111,58 @@ Pari modo et in monasterio sanctae Praxedis fecit vestem de olovero cum periclys
 Ipse vero a Deo protectus et praeclarus pontifex fecit in basilica doctoris mundi beati Pauli apostoli vela de chrysoclavo per arcus presbyterii habentia historiam ipsius beati Pauli apostoli, et in circuitu listam cum auro, numero viginti et septem. Hic a Deo electus et praeclarus antistes obtulit in ecclesia beatae Dei genitricis semperque virginis Mariae dominae nostrae, quam vocamus Callisti et Cornelii, coronas argenteas duas, per unamquamque delphinos duodecim, pensantes insimul libras duodecim.
 
 
-[0849D] {#pl.106.0849d}
+[849D] {#pl.106.849d}
 Simulque et in diaconia beati Christi martyris Gregorii fecit coronam de argento unam cum delphinis duodecim pensantem libras sex. Ipse vero a Deo protectus et praeclarus pontifex fecit in basilica beatae Dei genitricis semperque virginis Mariae dominae nostrae, quam dicimus Callisti et Cornelii, canistra argentea quatuor legente sancta Dei genitrice, Gregorii IV papae pensantia libras viginti et quatuor.
 Et in altari quoque ejusdem tabulas de argento pensantes libras centum et tredecim. Fecit idem venerabilis papa in eodem sancto loco intra ambitum ipsius ecclesiae operosam decoramque resurrectionem. Nam prius altare in humili loco situm fuerat pene in media testudine, circa quod plebs utriusque sexus conveniens, pontifex cum clero plebi confuse immixto sacra mysteria celebrabat.
 
 
-[0850A] {#pl.106.0850a}
+[850A] {#pl.106.850a}
 Sed et sancta corpora beatorum Callisti et Cornelii et Calepodii in mediana plaga ecclesiae tumulata post tergum populi jacentia non condigne honorificabantur. Quod religiosissimus idem papa non leve tulit, sed solerti solitoque studio cum intima industria operam adhibens, mirificum opus inchoans optime consummavit. Nam effosso clandestino antro summa cum reverentia praefata sancta corpora elevans in occidentali plaga ejusdem ecclesiae, hoc est in ambitu absidae, honorifice collocando occuluit, circa quaeque maximae molis aggravans aggerem, comptum ministris lapidibus tribunal erigens decoravit. Supraque confessionem respicientem ad ortum solis miri odoris caelaturas ornata compagine coaptavit. Infra consurgentem siquidem basin altaris, miri metri et ornatus modulo ex argento perspicue in honorem sanctae Dei genitricis semperque virginis Mariae, elata scilicet priori, erexit inter consurgentes pulchri operis gradus. Ante quam presbyterium amplum operosi operis funditus construxit. Cui ex septentrionali plaga lapidibus circa septum matroneum apposuit. Sed et decorem altari addens, et matrem Do mini meritis honorans muneribus, fecit ibidem vestem chrysoclavam cum blatta Byzantea, habentem historiam nativitatis et resurrectionis Domini nostri Jesu Christi. Et insuper imaginem beatae Dei genitricis Mariae refoventem imaginem oblatoris sui.
 
 
-[0850B] {#pl.106.0850b}
+[850B] {#pl.106.850b}
 Ipse vero a Deo protectus et praeclarus pontifex fecit amas argenteas sex, quae praecedunt per omnes stationes, pensantes libras tredecim. Scyphos duos, pensantes singulos libras decem. Gemmiliones octo pensantes singulos libras duas.
 Haec denique postquam omnia, Deo favente, a saepe dicto pontifice decenter expleta sunt, ea quae in ecclesia beati Petri apostoli foris muros longe jam senio cassata videbantur, ad pristinum statum cultumque perduxit.
 
 
-[0850C] {#pl.106.0850c}
+[850C] {#pl.106.850c}
 Nam pene totam porticum super oratorium sanctae Dei genitricis Mariae, quae Mediana dicitur, noviter ex trabibus caeterisque lignis ob decorem basilicae decoravit. Imo et aliam similiter porticum ante valvas argenteas novo opere cultuque praecipuo perfecit. Nec non et in fronte paradisi jam fatae ecclesiae principali musivo cuncta quae a priscis temporibus in eodem pariete erant diruta velocitate nimia pingere ac restaurare decrevit.
 Renovavit simul et porticum ejusdem basilicae quae super gradus ejus esse perspicitur, per quos populus orationis voto indifferenter habet ascensum. Fecit etiam juxta acoliti pro quiete pontificis, ubi post orationes matutinales, vel missarum officia ejus valeant membra soporari, hospitium parvum, sed honeste constructum, et picturis decoravit eximiis. Igitur inter caetera bonae operationis exempla fecit et in patriarchio Lateranensi pro utilitate sive usu pontificis, prope oratorium sancti Christi martyris Laurentii, habitaculum satis idoneum, ubi et quies est optima, et cum clericis suis pontifex inde egrediens omnipotenti Domino debitas potest laudes persolvere.
 
 
-[0850D] {#pl.106.0850d}
+[850D] {#pl.106.850d}
 Igitur post haec omnia quae superius aedificata leguntur de aedificiis jam dirutis, et prae magnitudine temporum pene casuris, quae infra palatium ab antiquis patribus videbantur esse constructa, beatissimus jam saepius nominatus papa Gregorius novo cultu et opere a fundamentis erexit atque composuit. Nam descensum qui paracellarium respicit, per quem antea homines veluti in nocte ascendebant vel descendebant, ita noviter reformavit, ut nulla inde transeuntes deinceps, ut ante, obscuritas valeat praepedire, a quo videlicet loco usque ad oratorium sancti Laurentii cuncta quae erant vetera restauravit. Et alia nova adjecit, in quibus tres caminatas fieri jussit.
 
 
-[0851A] {#pl.106.0851a}
+[851A] {#pl.106.851a}
 Renovavit imo et balneum quod juxta paracellarium situm est a fundamentis per totum, et marmoribus caeterisque placabilibus operibus decoravit. Nam prius vetustatis longitudine casurum esse videbatur, nisi mens vel optimum tanti pontificis studium illud ad priorem statum reducere decrevisset. Pari modo et in ecclesia Salvatoris, quae appellatur Constantiniana, fecit vestem auritextilem habentem historiam palmarum, et coenam Domini.
 Item in venerabili monasterio sanctae Dei genitricis semperque virginis Mariae, et sancti Cornelii et Callisti, quam vocant Trans Tiberim, fecit canistra numero sex, quae pensant insimul libras decem et octo. Scyphum unum pensantem libras octo et uncias quatuor. Canthara cum thymiamaterio pensantia libras tres. Siclonem unum pensantem libras tres.
 
 
-[0851B] {#pl.106.0851b}
+[851B] {#pl.106.851b}
 Perfectis autem his omnibus atque examussim patratis, quoniam jam, sicut saepedictum est, ejus sancta, veneranda ac recolenda simplicitas, utque in Dei erat omnipotentis semper intenta servitio, ita quoque de populi futura salute et liberatione patriae indifferenter erat sollicita, ne ab hostibus Deo non permittente quoquo modo caperentur 7 . Et quoniam hujus sacratissimi patris ac papae temporibus impia atque nefaria, et Deo odibilis Agarenorum gens a finibus suis consurgens pene omnes insulas et omnium regiones terrarum circuiens, depraedationes hominum et locorum desolationes atrociter faciebat, easque hactenus facere nullatenus cessat; de quibus quoque insolitis atque cavendis periculis, misericordissimus praesul magnum habens timorem, ne populus a Deo sibi et beato Petro commissus apostolo, qui in Portuensi vel Ostiensi civitatibus habitavit, a Saracenis nefandissimis tribulationis ac depraedationis sentirent jacturam, intimo trahens ex corde suspiria, coepit prudenter inquirere quomodo civitatem Ostiensem adjuvare ac liberare potuisset. In ejus statim omnipotens Deus hoc dedit corde consilium, ut civitatem ibidem qua populum salvare vellet a fundamentis noviter construere debuisset, quoniam ea quae priori tempore aedificata fuerat longo quassata senio nunc videretur esse diruta. Fecit autem juxta quod ei fuerat divinitus inspiratum; in praedicta enim civitate Ostiensi civitatem aliam a solo valde fortissimam, muris quoque altioribus, portis simul, ac seris, et cataractis, eam undique permunivit, et desuper ad inimicos, si venerint, expugnandos petrarias nobili arte composuit, et a foris non longe ab eisdem muris ipsam civitatem altiori fossato praecinxit, ne facilius muros isti contingere valerent.
 
 
-[0851C] {#pl.106.0851c}
+[851C] {#pl.106.851c}
 Quando autem saepedicta civitas novae fabricae initium meruit, ipse ibidem sanctissimus papa per se multis residens diebus partem quamdam murorum non modicam cum suis hominibus quasi in sortem percipiens a fundamentis erexit.
 
 
-[0851D] {#pl.106.0851d}
+[851D] {#pl.106.851d}
 De qua donec, Deo prosperante, crebro dicta civitas ad legitimum totius fabricae finem perducta est, multos exinde labores in suo sancto pectore vel certamina indesinenter sustinuit. Cui etiam noviter civitati constructae hoc nomen in sempiternum statuit permanendum, scilicet ut ab omnibus sive Romanis, sive aliis nationibus, a proprio quod ei erat nomine, id est Gregoriopolis, vocaretur. Et revera merito hoc a conditoris sui nomine vocabulum sumpsit, quia, quod nullum legimus fecisse pontificem, iste Dei omnipotentis auxilio, simulque virtute munitus, pro populo ac liberatione patriae ante jam nominatum opus mirabili decore fabricae construxit atque composuit.
 
 
-[0852A] {#pl.106.0852a}
+[852A] {#pl.106.852a}
 His itaque in suis locis manentibus fecit idem coangelicus atque eximius praesul in basilica Salvatoris Domini nostri Jesu Christi juxta patriarchium Lateranense vestem cum chrysoclavo habentem in fronte altaris historiam beatissimorum Baptistae atque evangelistae Joannis. Et per altaris circuitum similiter uno corpore cohaerentiam, quasi vela similiter de chrysoclavo, et quasdam picturas habentium in modum gryphorum cornua in frontibus picta. Fecit etiam in monasterio beatissimi martyris Christi Laurentii, quod dicitur Pallacinis, canistra de argento sex, et cerostata duo inducta, scyphum unum argenteum, et amam similiter de argento.
 
 
-[0852B] {#pl.106.0852b}
+[852B] {#pl.106.852b}
 Fecit etiam in oratorio sanctissimi papae Gregorii, sito infra ecclesiam beati Petri apostoli, columnellas argenteas quatuor habentes libras argenti numero quadraginta.
 Post haec autem omnia ipse venerabilis pontifex in curte quae cognominatur Draconis, domum satis dignam undique porticibus ac solariis circumdatam a solo noviter fieri statuit, in qua tam ipse, quamque etiam futuri pontifices cum omnibus qui eis obsequuntur, quamdiu eis placuerit, ibidem spatiose immorari valeant. Fecit autem similiter et in curte alia, quae Galeria vocitatur, domum aliam largam ac spatiosam, satisque praecipuam ad opus atque utilitatem pontificum, ubi obediens opportunum fuerit, ut cum omnibus qui eis famulantur amplissime hospitentur. Item saepedictus idem almus pontifex atque praeclarus superno amore exardescens fecit in basilica sanctae intactaeque virginis Dei genitricis dominae nostrae Mariae, quae cognominatur Ad Martyres, ciborium ex argento purissimo, pensans simul libras quadringentas. Simul et coronam ex argento purissimo unam pensantem libras decem et semis.
 
 
-[0852C] {#pl.106.0852c}
+[852C] {#pl.106.852c}
 Similiter autem fecit in basilica beati Marcelli confessoris atque pontificis coronas ex argento purissimo tres pensantes simul libras . . . . Imo vero et in diaconia beati Georgii martyris fecit velum Alexandrinum, habens phasianos duodecim, et vela ante januas lineum plumatum unum. Qui beatissimus pontifex postquam sedem Romanam et apostolicam annos sexdecim gloriosissime rexit, ex hac luce subtractus ad aeternam migravit requiem. Fecit ordinationes quinque per mensem Martium et Decembrem, seu septem, presbyteros . . . . . diaconos . . . . . episcopos per diversa loca numero CLXXXV. Sepultus vero in basilica beati Petri apostoli.
 
 
-[106] {#pl.106.106}
+[106] {#pl.106.106.2}
 Obierit jam ab an. 804. [MANSI.] Gregorius. Vigesima quarta Septembris, anno 827, Gregorius, omnium virtutum corona decoratus, instinctu Spiritus sancti, unanimi consensu totius populi et universi cleri electus est in pontificatu successor Valentini. A translatione sancti Gregorii pontificatum, quem frustra subterfugere conabatur, inchoavit, ut sanctissimi patris intercessione munitus, munus pontificale onerosissimum citra dispendium propriae salutis, et damnum universi gregis Dominici, ad finem usque humeris suis perferre posset. Michaele ex morbo dysenteriae defuncto, succedit in Oriente Theophilus Iconoclasta crudelissimus Ad componendas seditiones inter Ludovicum imperatorem ejusque filios exortas, de quibus infra, venit in Germaniam pontifex pacis et concordiae amantissimus; nihil vero apud sceleratos filios effecit aliud, quam quod eosdem sibi et universae Ecclesiae Romanae infensiores reddiderit, cum impiissimorum filiorum conatibus adversus patrem agitatis consensum praebere recusaret. Qua occasione Ludovicus imperio exutus paulo post ejusdem sceptra receperit, dicam infra in notis concilii apud Compendium habiti. Ludovicum imperio restitutum, teste Sigeberto, monuit Gregorius, ut in Gallia atque Germania festivitas omnium sanctorum Kalendis Novembris celebraretur, quam hactenus Romani ex instituto Bonifacii papae celebrare consueverant. Monitis Gregorii papae cum Ludovico omnes Franciae Germaniaeque episcopi mira consensione obtemperarunt. De quibus Alcuinus 2 hujus saeculi scriptor celeberrimus, in commentariis de divinis officiis haec ait: « Constitutum est ut plebs universa per totum orbem in Kalendis Novembribus, sicut in die natalis Domini, ad ecclesiam in honorem omnium sanctorum ad missarum solemnia convenire studeat, ut quidquid fragilitas humana per ignorantiam aut negligentiam in solemnitatibus sanctorum minus plene peregisset, in hac sancta observatione solveretur. » Anno pontificatus Gregorii undecimo Pippinus rex Aquitaniae moritur, cujus regnum a Ludovico inter Lotharium, quem in gratiam receperat, et Carolum posterioris matrimonii divisum, novas discordias genuit. Hujus enim gratia Ludovicus rex Bajoariae contra patrem arma, quae semel deponere coactus fuerat, resumens, parenti hujusmodi incommoda peperit, quae illi mortem conciliarunt, anno imperii vigesimo septimo. Successit patri in imperio Lotharius, qui cum monarchiae cupidus esset, adversus fratres bella movit, non sine magna rerum suarum jactura. Quem enim Ludovicus et Carolus crebrioribus legationibus ad pacem et concordiam ineundam inducere non poterant, cruento tandem certamine, justitia comite, victum atque fugatum, justo judicio episcoporum regno Franciae exuerunt, illudque, teste Nithardo nobilissimo Franco, et Caroli Magni nepote ex Berta filia, inter se diviserunt; postea vero quam supplex peteret sibi regnum restitui, consilio episcoporum ad partem regni capiendam ex gratia admissus fuit. Post obitum Theophili imperatoris, opera Michaelis et Theodorae Augustae, haeresis Iconoclastarum in Oriente penitus est dissipata, et orthodoxa religio per Methodium Constantinopolitanum catholicum antistitem restituta. [SEV. BIN.] Presbyter scilicet cardinalis. MANSI. Sebastiani. Partem corporis sancti Sebastiani, opera Hilduini ab Urbe evectam, delatam esse in Gallias, reconditamque in monasterio sancti Medardi, testatur Ado Viennensis in chronico. [SEV. BIN.] Nam ecclesiam tunc beati confessoris. In hunc sancti Marci titulum Gregorius a se nobilissima structura exornatum intulit corpus sancti Hermetis martyris. Quibus vero miraculis ejusdem martyris articulus in Galliam translatus fuerit, refert Eginhardus lib. IV, cap. 24. [SEV. BIN.] Locus mendosissimus. Quoniam hujus sanctissimi papae temporibus. Eadem ex causa Gregorius, teste Sigeberto, alterius novae civitatis fundamenta jecit, ut basilicam sancti Petri extra Urbem positam tutam redderet. Addit Leoninam esse dictam, ideo quod coeptam a Gregorio, Leo IV perfecerit. Verba Sigeberti haec sunt: « Gregorius papa dolens crebris Saracenorum incursionibus vexari et vastari suburbium urbis Romanae circa ecclesiam beati Petri apostolorum principis, intendit illic urbem novam aedificare; ad quod consilio et auxilio imperatoris animatus, novam fabricam fecit, sed non perfecit; Leo enim ejus nominis quartus coeptum opus absolvit. » Haec Sigebertus. [SEV. BIN.]

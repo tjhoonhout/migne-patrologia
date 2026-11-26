@@ -1,17 +1,17 @@
 ---
-id: pl.196.7965
-sigla: pl.196.on-the-comparison-of-christ-to-a-flower-and-mary-to-a-rod
+id: pl.196.7965.la
+work: pl.196.7965
 title: "On the Comparison of Christ to a Flower and Mary to a Rod"
-work: "On the Comparison of Christ to a Flower and Mary to a Rod"
 creator: "Richard of Saint Victor"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 196"
+authority-type: father
+edition: "PL 196"
 columns: "196"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7965.xml)"
 status: current
-anchors: "sigla.reference — {#pl.196.colN}"
+anchors: "migne-column — {#pl.196.colN}"
 ---
 
 # On the Comparison of Christ to a Flower and Mary to a Rod
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.196.colN}"
 **Author**: Richard of Saint Victor  
 **Series**: PL 196  
 **Columns**: 196  
-
 [196] {#pl.196.196}
 De comparatione Christi ad florem et Mariae ad virgam
 DE COMPARATIONE CHRISTI AD FLOREM ET MARIAE AD VIRGAM.

@@ -1,17 +1,17 @@
 ---
-id: pl.149.904
-sigla: pl.149.surnames-of-the-nobles-who-followed-william-into-england
+id: pl.149.904.la
+work: pl.149.904
 title: "Surnames of the nobles who followed William into England"
-work: "Surnames of the nobles who followed William into England"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 149"
+authority-type: father
+edition: "PL 149"
 columns: "149–1276"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/904.xml)"
 status: current
-anchors: "sigla.reference — {#pl.149.colN}"
+anchors: "migne-column — {#pl.149.colN}"
 ---
 
 # Surnames of the nobles who followed William into England
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.149.colN}"
 **Author**: Uncertain author  
 **Series**: PL 149  
 **Columns**: 149–1276  
-
 [149] {#pl.149.149}
 Cognomina nobilium qui Willelmum in Angliam secuti sunt
 APPENDIX II. COGNOMINA NOBILIUM QUI WILL. NORTHM. DUCEM IN ANGLIAM SECUTI SUNT. Ex tabula monasterii de Bello in Anglia, vulgo BATTAIL ABBAY, cum hac superscriptione.

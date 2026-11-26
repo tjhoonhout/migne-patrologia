@@ -1,17 +1,17 @@
 ---
-id: pl.142.479
-sigla: pl.142.history-of-the-dedication-of-the-church-of-saint-remigius
+id: pl.142.479.la
+work: pl.142.479
 title: "History of the Dedication of the Church of Saint Remigius"
-work: "History of the Dedication of the Church of Saint Remigius"
 creator: "Anselm of Saint-Remi of Reims"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 142"
+authority-type: father
+edition: "PL 142"
 columns: "142"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/479.xml)"
 status: current
-anchors: "sigla.reference — {#pl.142.colN}"
+anchors: "migne-column — {#pl.142.colN}"
 ---
 
 # History of the Dedication of the Church of Saint Remigius
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.142.colN}"
 **Author**: Anselm of Saint-Remi of Reims  
 **Series**: PL 142  
 **Columns**: 142  
-
 [142] {#pl.142.142}
 Historia dedicationis ecclesiae S. Remigii
 HISTORIA DEDICATIONIS ECCLESIAE S. REMIGII APUD REMOS AUCTORE ANSELMO EJUSDEM LOCI MONACHO ET AEQUALI.( Mabill. Acta Bened., tom. VIII, pag. 711.)
@@ -184,5 +183,5 @@ Leo episcopus, etc.
 ( Vide ubi supra. )
 
 
-[142] {#pl.142.142}
+[142] {#pl.142.142.2}
 Is est primus abbas regularis anno 954 electus, cum antea Remenses pontifices, simul archiepiscopi essent et abbates; quod tamen a prima institutione alienum erat. Nam Epiphanius abbas Sancti Remigii tempore Aegidii archiepiscopi memoratur a S. Gregorio Turon. lib. X Historiae Franc., cap. 19. Airardus obiit anno 1031, ex Marloto; Theodericus ejus successor 1048, cui successit Herimarus. Horum epitaphia etiam nunc visuntur in monasterio Remigiano, quae videsis edita apud Marlotum tomo I Metrop. Rem., lib. III, cap. 14. Hanc ecclesiam iterum auxit Petrus abbas, Cellensis vulgo dictus, qui postea Joanni Sarisberiensi Carnutensi episcopo suffectus est. Id a se susceptum testatur in epistola ad fratres de Monte Dei. Cardinalis Lenuncurtius nonnulla item adjecit, sicque ecclesiae moles ex variis additamentis in amplissimam basilicam, qualis nunc cernitur coaluit. Haec fusius referuntur in Vita S. Leonis, infra ad annum 1054. Edit. reipublicae suae sapienter consulere. Vicus est vulgo dictus Courmeloy. Tunc quippe monasterium S. Remigii extra urbis moenia erat, nunc a trecentis circiter annis, dilatato urbis pomerio, in eo inclusum. Ibi fuisse canonicorum Remensium sepulturam refert Frodoardus lib. II Hist. Remensis, cap. 15, verum anno 1067. Gervasius hanc basilicam, positis in ea canonicis regularibus Sancti Augustini, in abbatiam erexit, quae hactenus perseverat. Hic sub Ludovico Pio imperatore floruit, de quo vide Frodoardum lib. II Historiae Rem., cap. 19 et Marlotum tomo I, Metropol. Rem. lib. III, cap. 2. Ea est metropolitana Beatae Mariae ecclesia, quam compluribus praediis ditaverat sanctus antistes. De hoc Constantio canonico vide Chronicon Virdunense Hugonis abbatis Flaviniacensis, ubi multis laudibus effertur. Ejus hortatu S. Hugo in ipso concilio orationem habuit contra Simoniacos et presbyteros fornicarios, ut in ejusdem S. Hugonis Vita habetur. Caeterum ecclesia quam aedificavit, hodie obtinent milites Melitenses. In cujus porta majori superest vetus inscriptio tempore fundationis posita. Hanc bullam habes infra. Porro idem pontifex simile privilegium concessit altari majoris ecclesiae Coloniensis, ubi septem illi presbyteri appellantur cardinales, quod et a Remigianis nostris observatur. Haec autem rerum dispositio a pontifice ordinata hodieque in basilica Remigiana servatur religiose. Remensem ecclesiam omnium regni ecclesiarum caput appellat Gerbertus. Earum matrem appellat Carolus rex. Alii aliis verbis insignes sedis beati Remigii, regum et gentis nostrae apostoli et patroni, praerogativas expresserunt. Remensis archiepiscopi esse totius Galliae episcopos ad concilium convocare scribit Manasses in epistola ad Gregorium VII papam, quem diadema regni, etc., possidere fatetur Yvo Carnotensis. Unde ex S. Bernardo, coronam regis capiti, quod singulis festis tunc fieri solebat, ubique Galliarum in ecclesiis quibuscunque imponebat ex sedis suae privilegio. Duae cruces eum semper praecedebant, ex veteri Remensis ecclesiae Rituali. Primatum Remensi ecclesiae in universas Gallias a beato Petro collatum fuisse scribit Fulco Hincmari successor, quam dignitatem alii ad S. Remigii vicariatum apostolicum malunt referre. Hodie Remensis antistes S. sedis apostolicae legatus natus et Galliarum Belgicarum primas nuncupatur, et inter regni proceres primi Franciae ducis ac paris titulo ac praerogativis gaudet. Mirum est Sammarthanos hunc Pudicum in episcoporum Nannetensium catalogo omisisse, de quo tamen praeter Anselmum nostrum alii quoque scripserunt. Vide quae de illo ex Chronico ecclesiae Nannetensis refert Petrus Lebaud in Historia Britanniae, cap. 22, ubi eum Gualterii episcopi filium dicit. Idem habetur infra, num. 16. Duduco scilicet episcopus Wellensis, ut in observationibus praeviis adnotavimus. Alwinus abbas Ramesiensis in agro Huntidonensi, cujus coenobii ecclesiam in honorem B. Mariae, omnium SS. Virginum et S. Benedicti consecrarunt S. Dunstanus archiepiscopus Cantuariensis et S. Oswaldus Eboracensis, anno 974 Wido sedem suam usque ad mortem retinuit, quae contigit anno 1055 sepultusque est in ecclesia S. Remigii. Hanc controversiam, quae tot saeculis agitata fuerat, finivit tandem Innocentius III papa, celebri decreto, quo Dolensis et alii Britanniae minoris episcopi Turonensi metropolitano asserti sunt. Hujus controversiae acta a nostro Edmundo Martene recens typis edita sunt in nova Collectione veterum scriptorum. De ejus poenitentia et morte vide vitam S. Leonis lib. II, cap. 4, ad annum 1054 Hunc canonem nonnulli in duos partiuntur ad haec verba: Et si quis clericorum, etc. Ms. Remig., consentirent. Baron., episcoporum quibus consentirent, vel quis iis consentiret. Ecclesiam Remensem egregie administravit ab anno 1055 ad 1067. His adde Victorem III, lib. III Dialog.: Brunonem Signiensem, Wibertum, etc.

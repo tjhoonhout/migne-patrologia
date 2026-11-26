@@ -1,17 +1,17 @@
 ---
-id: pl.017.1153
-sigla: pl.17.explanation-of-the-creed-for-initiates
+id: pl.017.1153.la
+work: pl.017.1153
 title: "Explanation of the Creed for Initiates"
-work: "Explanation of the Creed for Initiates"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 17"
+authority-type: father
+edition: "PL 17"
 columns: "17"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1153.xml)"
 status: current
-anchors: "sigla.reference — {#pl.17.colN}"
+anchors: "migne-column — {#pl.17.colN}"
 ---
 
 # Explanation of the Creed for Initiates
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.17.colN}"
 **Author**: Uncertain author  
 **Series**: PL 17  
 **Columns**: 17  
-
 [17] {#pl.17.17}
 Explanatio symboli ad initiandos
 EXPLANATIO SYMBOLI AD INITIANDOS.
@@ -62,5 +61,5 @@ Ergo quemadmodum duodecim apostoli, et duodecim sententiae. Signate vos. Quo fac
 Illud sane monitos vos volo esse, quoniam symbolum non debet scribi, quia reddere illud habetis. Sed nemo scribat. Qua ratione? Sic accepimus ut non debeat scribi. Sed quid! Teneri. Sed dicis mihi, quomodo potest teneri, si non scribitur? Magis potest teneri, si non scribatur. Qua ratione? Accipite. Quod enim scribes, securus quasi relegas, non quotidiana meditatione incipis recensere: quod autem non scribis, times ne amittas, quotidie incipis recensere. Magnum autem tutamentum est: nascuntur stupores animi et corporis, tentatio adversarii qui numquam quiescit, tremor aliqui corporis, infirmitas stomachi; symbolum recense intra te, maxime recense intra te ipsum. Quare consuetudinem facias et cum solus, [ut] fortius recenseas ubi sunt fideles.
 
 
-[17] {#pl.17.17}
+[17] {#pl.17.17.2}
 Exorcismus legitur in Ambrosii editione Maurina t. II, fin., sumptus videlicet ex Vaticano pervetere codice 82, saeculi XI. Par sententia est apud Rufinum, comm. in symb. Nullis additamentis fuisse auctum Romanum symbolum, et publice ab initiandis recitari solitum, narrat Rufinus loc. cit., qui tamen Aquileiense suum sequitur. Cod., unam passio nam. Praetermissa in codice verba uncis includo.

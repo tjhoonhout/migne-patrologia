@@ -1,17 +1,17 @@
 ---
-id: pl.086.914
-sigla: pl.86.common
+id: pl.086.914.la
+work: pl.086.914
 title: "Common"
-work: "Common"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 86"
+authority-type: father
+edition: "PL 86"
 columns: "86–1032D"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/914.xml)"
 status: current
-anchors: "sigla.reference — {#pl.86.colN}"
+anchors: "migne-column — {#pl.86.colN}"
 ---
 
 # Common
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.86.colN}"
 **Author**: Uncertain author  
 **Series**: PL 86  
 **Columns**: 86–1032D  
-
 [86] {#pl.86.86}
 Commune
 INCIPIT COMMUNE.
@@ -28,7 +27,7 @@ INCIPIT COMMUNE.
 INCIPIT OFFICIUM UNIUS INFIRMI, SIVE PLURIMORUM INFIRMORUM:
 
 
-[0971C] {#pl.86.0971c}
+[971C] {#pl.86.971c}
 Et dicitur officium istud in sexta feria, quando non habuerit aliqua festa recitare, vel in alio tempore, quando sibi placuerit recitare illud.
 
 ### CXLV Ad Vesperos.
@@ -36,7 +35,7 @@ Et dicitur officium istud in sexta feria, quando non habuerit aliqua festa recit
 In nomine Domini nostri Jesu Christi lumen cum pace. R\. Deo gratias.
 
 
-[0971D] {#pl.86.0971d}
+[971D] {#pl.86.971d}
 Dominus sit. R\. Et cum.
 Lauda. Dominus illuminatio mea, et salus mea, quem timebo?
 Dominus sit. R\. Et cum.
@@ -46,14 +45,14 @@ Dominus sit. R\. Et cum.
 Lauda. Salvos nos faciat dextera tua. Alleluia. P. Exaudi nos Domine Deus noster: Alleluia, alleluia, V\. Ut confiteamur nomini sancto tuo: et gloriemur in laude tua. P. Exaudi. V\. Gloria, et honor. P. Exaudi.
 
 
-[0972C] {#pl.86.0972c}
+[972C] {#pl.86.972c}
 Dominus sit. R\. Et cum.
 Lauda. Salvos nos fac Domine Deus noster: Alleluia. P. Et congrega nos de nationibus: Alleluia, alleluia. V\. Ut confiteamur nomini sancto tuo: et gloriemur in laude tua. P. Et congrega. V\. Gloria. P. Alleluia, alleluia.
 
 ### Hymnus.
 
 
-[0972D] {#pl.86.0972d}
+[972D] {#pl.86.972d}
 Hymnus.
 Christe, coelestis medicina Patris, Verus humanae medicus salutis, Providae plebis precibus potenter Pande favorem.
 En ob infirmos tibi supplicamus, Quos nocens pestis valitudo quassat; Ut pius morbum releves jacentum, Quo quatiuntur.
@@ -61,26 +60,26 @@ Qui potestate manifestus extans, Mox Petri socrum febribus jacentem, Reguli prol
 Ferto languenti populo vigorem: Efflue largam in populis salutem: Pristinis, more solito, reformans Viribus aegros.
 
 
-[0973A] {#pl.86.0973a}
+[973A] {#pl.86.973a}
 Corporum morbos, animaeque sana: Vulnerum causis adhibe medelam; Ne sine fructu cruciatus urat Corpora nostra.
 Omnis impulsus perimens recedat: Omnis incursus crucians liquescat: Vigor optatae foveat salutis Membra dolentis.
 Jam, Deus, nostros miserere fletus; Sic quibus te nunc petimus mederi; Ut tuam omnis recubans medelam Sentiat aeger:
 
 
-[0973B] {#pl.86.0973b}
+[973B] {#pl.86.973b}
 Quo, per inlata mala dum teruntur, Eruditorum numero decori Compotes intrent, sociante fructu, Regna polorum.
 Gloriam psallat chorus, et resultet; Gloriam dicat, canat, et revolvat: Nomini Trino, Deitati soli Sidera clament.
 Supplicatio. Oremus Redemptorem mundi, Dominum nostrum Jesum Christum, cum omni supplicatione rogemus; ut vulnera famulorum suorum, omnium fidelium infirmorum, propitius curare dignetur. R\. Praesta aeterne omnipotens Deus.
 Kyrie eleison. R\. Christe eleison. Kyrie eleison.
 
 
-[0973C] {#pl.86.0973c}
+[973C] {#pl.86.973c}
 Capitula. Precamur, Domine, ut nos in ira tua non arguas: et furorem tuum in nos desaevire non sinas: sed placidus correptor tolle peccandi usum; ne nos arguendo durius, propellas ad nihilum: Miserere ergo [CXLVI] infirmitati nostrae: et famulorum tuorum, omnium fidelium infirmorum tuam imperti medelam: et quos cernis proprio turbari peccato, quietos deputa, misericorditer indulgendo.
 Pater noster. A malo nos libera. fol. 10.
 Benedictio. Omnipotens Dominus, qui fidelissimos famulos suos, omnes fideles infirmos, corporali corripit vulnere, ipse illos, et nos a corporis, mentisque aegritudinibus expiet. R\. Amen. Quique nostram in se suscepit infirmitatem, ipse nobis, et illis tribuat tolerantiae sine fine mercedem: R\. Amen. Sicque omnes in communi, ejus pietas foveat, ut nec corrupta nostra salus desaeviat; nec desperationis infirmitas illata succumbat. R\. Amen.
 
 
-[0973D] {#pl.86.0973d}
+[973D] {#pl.86.973d}
 Lauda. Salvos nos fac Domine Deus noster: Alleluia. P. Ut confiteamur nomini sancto tuo, Alleluia: et gloriemur in laude tua. Alleluia, alleluia. V\. Memento nostri Domine in beneplacito tuo: visita nos Deus in salute tua. P. Ut confiteamur. V\. Gloria, et honor. P. Ut confiteamur.
 Oratio. Omnipotens sempiterne Deus, inclina. Ut hic infra.
 Per misericordiam.
@@ -90,7 +89,7 @@ In nomine Domini nostri Jesu Christi, salus infirmorum cum pace. R\. Deo gratias
 ### Ad Matutinum.
 
 
-[0974A] {#pl.86.0974a}
+[974A] {#pl.86.974a}
 Ad Matutinum.
 Ne projicias nos Domine a facie tua: P. Et spiritum sanctum tuum ne auferas a nobis. Psalm. L. P. Et spiritum sanctum. Ne projicias.
 Oratio. Ne projicias nos Domine a facie tua; neque auferas misericordiam tuam a nobis: ut quos reatus facinoris tenet obnoxios; miserationis tuae clementia faciat absolutos. R\. Amen.
@@ -99,13 +98,13 @@ Antiphona. Salvator noster, salva nos in dilectione tua; P. Et indulgentia tua l
 Oratio. Omnipotens sempiterne Deus, inclina aurem tuam supplicationibus nostris: et famulis tuis, omnibus fidelibus infirmis, adversa corporis valitudine laborantibus, coelestis gratiae medicinam concede.
 
 
-[0974B] {#pl.86.0974b}
+[974B] {#pl.86.974b}
 Per. R\. Amen.
 Antiphona. Ostende nobis Domine misericordiam tuam: P. Et salutare tuum da nobis. V\. Ut confiteamur nomini sancto tuo: et gloriemur in laude tua. P. Et salutare. V\. Gloria, et honor. P. Et salutare.
 Oratio. Deus, qui confitentium tibi corda purificas; et accusantem conscientiam ab omni vinculo iniquitatis absolvis: da indulgentiam famulis; et coelestis gratiae synceram medicinam eorum tribue corporibus. R\. Amen.
 
 
-[0974C] {#pl.86.0974c}
+[974C] {#pl.86.974c}
 Per.
 Antiphona. Convertere Domine, et eripe animas nostras. P. Et salvos nos fac propter misericordiam tuam: quia non est in morte qui memor sit tui. V\. Domine, ne in furore tuo arguas nos: neque in ira tua corripias nos. P. Et salvos. V\. Gloria, et honor. P. Et salvos.
 Oratio. Adesto quaesumus, Domine, supplicibus tuis: et quibus austeritatem justae correptionis infligis, propitius adhibe auxilium misericordissimae consolationis. R\. Amen.
@@ -113,7 +112,7 @@ Per.
 R\. Virtus nostra, Domine, esto firmamentum infirmis: P. Esto refugium, et liberator oppressis: V\. Esto brachium nostrum in mane, et salus nostra in tempore tribulationis. P. Esto refugium. V\. Gloria, et honor. Reiteretur Responsorium.
 
 
-[0974D] {#pl.86.0974d}
+[974D] {#pl.86.974d}
 Antiphona. Ego occidam, et vivere faciam: percutiam, et ego sanabo.
 Canticum Deuteronomii (Cap. XXXII) .
 Vidi enim eos fatigatos, * et defectos in obductione, et dissolutos.
@@ -123,7 +122,7 @@ Exurgant nunc, et adjuvent vos, * et fiant vobis protectores.
 Videte, videte, quoniam ego sum Dominus, * et non est alius praeter me:
 
 
-[0975A] {#pl.86.0975a}
+[975A] {#pl.86.975a}
 Ego sum qui occidam, et vivere faciam: * percutiam, et ego sanabo.
 Matutinarium. Illumina Domine vultum tuum super nos, et miserere nobis: P. Ut cognoscamus in terra viam tuam. V\. Deus misereatur nobis, et benedicat nos: P. Ut cognoscamus.
 Lauda. Laudate Dominum omnes gentes Alleluia, alleluia: et collaudate eum omnes populi. P. Quoniam confirmata est super nos [CXLVII] misericordia ejus: et veritas Domini manet in aeternum. V\. Gloria, et honor.
@@ -132,12 +131,12 @@ R\. Deo gratias.
 Haec dicit Dominus: Ecce ego visitabo vos: et suscitabo super vos verbum meum bonum, et reducam vos ad locum istum. Ego enim scio cogitationes, quas cogito super vos, ait Dominus, cogitationes pacis, et non afflictionis, ut dem vobis fidem, salutem, et patientiam. Et invocabitis me, et timebitis: orabitis me, et ego exaudiam vos. Quaeretis me, et invenietis: cum quaesieritis me in toto corde vestro, inveniar a vobis, ait Dominus omnipotens. R\. Amen.
 
 
-[0975B] {#pl.86.0975b}
+[975B] {#pl.86.975b}
 Hymnus. Christe coelestis. Ut supra in Vesperis.
 Capitula. Respice, Domine, super famulos tuos, omnes fideles aegrotos, tui nominis invocatione gaudentes: tribue eis medicinam coelestem: tutelam mentis infunde: et ab omni infirmitate, et languore eos liberare dignare.
 
 
-[0975C] {#pl.86.0975c}
+[975C] {#pl.86.975c}
 Pater noster. A malo nos libera. Fol. 10.
 Lauda. Salvos nos fac. Ut supra in Vesperis.
 
@@ -150,14 +149,14 @@ Antiphona. Dominus virtutum, ipse est Rex gloriae. Psalmus XXIII.
 Oratio. Domine fortis et potens, Domine virtutum, ipse es Rex gloriae: ab omni peccato cor nostrum munda, et manus nostras innoxias serva; et animas nostras a vanitate dissocia: ut in loco sancto tuo stare, et a te Domino Deo nostro benedictionem mereamur percipere. R\. Amen.
 
 
-[0975D] {#pl.86.0975d}
+[975D] {#pl.86.975d}
 Per misericordiam.
 Psalmus CXXIV.
 Antiphona. Ad te Domine levavi animam meam: Deus meus in te confido, non erubescam: neque irrideant me inimici mei. Reiteretur Antiphona. Ad te Domine.
 Oratio. Ad te Domine formam animae nostrae, spei adminiculo erigentes, precamur; sic eam desideriis spiritualibus imbuas, ut carnaliter conversari desistat: ne inimici derideant promittendo terrena, quam spiritualis gratia pertrahit ad superna. Tu itaque Deus Omnipotens, id sapere concede, ut veritati potius, quam mendacio ambiat inhaerere; sic libeat humilitati insistere, ut per id et morbum superbiae caveat, et tuorum praemia bonorum cum Sanctis participare suescat. R\. Amen.
 
 
-[0976A] {#pl.86.0976a}
+[976A] {#pl.86.976a}
 Per misericordiam.
 Antiphona. Vide humilitatem meam, Domine, vide laborem meum: et dimitte peccata mea.
 Psalmus XXIV.
@@ -167,7 +166,7 @@ Custodi animam, et eripe me.: * non confundar quoniam invocavi te.
 Innocentes et recti adhaeserunt mihi: * quia sustinui te, Domine.
 
 
-[0976B] {#pl.86.0976b}
+[976B] {#pl.86.976b}
 Redime me Deus Israel, * ex omnibus angustiis meis.
 Gloria, et honor. Reiteretur Antiphona. Vide humilitatem.
 R\. Ad adjuvandum nos festina, Domine: ad liberandum nos, P. Ne tardaveris. V\. Deus in nomine tuo salvos nos fac: et in virtute tua libera nos. P. Ne tardaveris. V\. Gloria, et honor. Reiteretur Responsorium.
@@ -175,13 +174,13 @@ Lauda. Alleluia, Alleluia, Alleluia, Alleluia, Alleluia, Alleluia. Laus tibi, la
 Preces. Non est alius, P. Nisi tu Deus, V\. Qui orari possit. P. Nisi, V\. Qui misereri possit. P. Nisi. V\. Qui contritos sanet, P. Nisi, V\. Qui infirmos visitet, P. Nisi, V\. Qui captivos liberet, P. Nisi. Reiteretur Non est alius.
 
 
-[0976C] {#pl.86.0976c}
+[976C] {#pl.86.976c}
 Supplicatio. Oremus Redemptorem mundi Dominum nostrum Jesum Christum, cum omni supplicatione rogemus; ut vulnera famulorum suorum omnium fidelium infirmorum propitius curare dignetur. R\. Praesta aeterne omnipotens Deus.
 Kyrie eleison. R\. Christe eleison. Kyrie eleison.
 [CXLVIII] Capitula. Ad te, Domine, levantes animas nostras, precamur; ut eas spirituali sustollas desiderio, quae carnali saepius dimerguntur voto: dona humilitatem, quam ipse videas; et perfice fructuosum laborem, ut peccata dimittas: simplicitas et aequitas nostris inhaereant animis; dolus et injustitia procul recedant a nobis.
 
 
-[0976D] {#pl.86.0976d}
+[976D] {#pl.86.976d}
 Pater noster. Sed libera nos.
 A malo nos libera, et in tuo timore, et opere bono nos confirma, Trinitas Deus noster; qui es benedictus, et vivis, et omnia regis in saecula saeculorum. R\. Amen.
 Benedictio dicatur, ut in Tertia, quae dicitur in diebus feriis per totum annum. Ad Sextam, et Nonam, omnia dicantur, ut in alio tempore.
@@ -197,7 +196,7 @@ Antiphona. Eripe Domine animas nostras de morte, ut placeamus tibi in lumine viv
 Psalmus.
 
 
-[0977A] {#pl.86.0977a}
+[977A] {#pl.86.977a}
 Eripe animam meam ab impio, * frameam tuam ab inimicis manus tuae.
 Eripe me de manu inimicorum nostrorum, * et a persequentibus me.
 Illustra faciem tuam super servum tuum, salvum ne fac in misericordia tua: * Domine non confundar, quoniam invocavi te.
@@ -207,7 +206,7 @@ Eripe me de luto ut non infigar: * libera me ab his qui oderunt me, et de profun
 Eripe me, quia tu scis improperium meum, * et confusionem meam, et reverentiam meam.
 
 
-[0977B] {#pl.86.0977b}
+[977B] {#pl.86.977b}
 Eripe me de inimicis meis Domine, ad te confugi: * doce me facere voluntatem tuam, quia Deus meus es tu.
 Eripe me, et libera me de aquis multis; et de manu filiorum alienorum. * Quorum os locutum est vanitatem: et dextera eorum, dextera iniquitatis.
 Eripe me Domine ab homine malo: * a viro iniquo eripe me.
@@ -216,7 +215,7 @@ Eripiens inopem de manu fortiorum ejus: * egenum et pauperem a diripientibus eum
 Eripuit me de inimicis meis fortissimis, et ab his qui oderunt me: * quoniam confortati sunt super me.
 
 
-[0977C] {#pl.86.0977c}
+[977C] {#pl.86.977c}
 Gloria et honor.
 Antiphona. Vivent mortui tui Domine, et interfecti mei resurgent. Alleluia, alleluia. V\. Expergiscimini, qui dormitis in pulvere: et laudate Dominum Deum vestrum. Alleluia, alleluia.
 
@@ -228,7 +227,7 @@ Usquequo improperabit me inimicus: * irritat adversarius nomen tuum in finem?
 Usquequo Domine irasceris in finem: * accendetur velut ignis zelus tuus?
 
 
-[0977D] {#pl.86.0977d}
+[977D] {#pl.86.977d}
 Usquequo Domine avertis in finem: * exardescet sicut ignis ira tua?
 Usquequo peccatores Domine, * usquequo peccatores gloriabuntur?
 Usquequo gravi corde? ut quid diligitis vanitatem, et quaeritis mendacium?
@@ -240,7 +239,7 @@ Antiphona. Redime Domine animas servorum tuorum. P. Alleluia. V\. Custodi omnia 
 Psalmus David.
 
 
-[0978A] {#pl.86.0978a}
+[978A] {#pl.86.978a}
 Redime me, et miserere mei: pes meus stetit in via recta: * in Ecclesiis benedicam te Domine.
 Redimet Dominus animas servorum suorum: * et non derelinquet omnes qui sperant in eo.
 Redemisti in brachio tuo populum tuum, * filios Jacob, et Joseph.
@@ -253,7 +252,7 @@ Psalmus.
 Numquid in aeternum projiciet Deus: * aut non apponet ut complacitior sit adhuc?
 
 
-[0978B] {#pl.86.0978b}
+[978B] {#pl.86.978b}
 Numquid in aeternum irasceris nobis? * aut [CXLIX] extendes iram tuam a generatione in generationem?
 Numquid irascetur per singulos dies?
 Numquid confitebitur tibi pulvis, * aut annuntiabit veritatem tuam?
@@ -264,14 +263,14 @@ Numquid adhaeret tibi sedes iniquitatis, * qui fingis laborem in praecepto?
 Numquid in fluminibus iratus es Domine? * aut in fluminibus furor tuus? aut in mari indignatio tua?
 
 
-[0978C] {#pl.86.0978c}
+[978C] {#pl.86.978c}
 Numquid non Deus est pater tuus, * qui possedit, et fecit, et creavit te?
 Numquid Sion dicet: Homo, et homo natus est in ea: * et ipse fundavit eam Altissimus.
 Numquid obliviscetur misereri Deus? * aut continebit in ira sua misericordias suas? Gloria, et honor.
 Antiphona. Credimus, quia Redemptor noster resuscitabit nos: P. Et in carne nostra videbimus Dominum Deum. V\. Fidelis Dominus in omnibus verbis suis: et sanctus in omnibus operibus suis. P. Et in carne. V\. Gloria, et honor. P. Et in carne nostra videbimus Dominum Deum.
 
 
-[0978D] {#pl.86.0978d}
+[978D] {#pl.86.978d}
 Lauda. Alleluia. Fac cum servis tuis Deus, P. Secundum misericordiam tuam. Alleluia, alleluia. V\. Memento congregationis tuae Domine, quam creasti ab initio. P. Secundum. V\. Gloria, et honor. P. Secundum.
 Lauda. Alleluia. Educ eos Domine de tenebris, et umbra mortis: P. Et vincula eorum disrumpe. Alleluia, alleluia. V\. Memento congregationis tuae Domine, quam creasti ab initio. P. Et vincula. V\. Gloria, et honor. P. Et vincula.
 
@@ -280,40 +279,40 @@ Hymnus.
 Deus ignee fons animarum, Duo qui socias elementa: Vivum simul, ac moribundum Hominem, Pater effigiasti.
 
 
-[0979A] {#pl.86.0979a}
+[979A] {#pl.86.979a}
 Tua sunt, tua Rector utraque: Tibi copula jungitur horum; Tibi, dum vegetata cohaerent Spiritus simul et caro servit.
 Rescissa sed ista seorsum, Solvunt hominem, perimuntque; Humus excipit arida corpus, Anima rapit aurae liquorem.
 Quia cuncta creata necesse est Labefacta senescere tandem, Compactaque dissociari, Et dissona texta retexi.
 Hinc maxima cura sepulchris Impenditur: hinc resolutos Honor ultimus accipit artus, Et funeris ambitus ornat.
 
 
-[0979B] {#pl.86.0979b}
+[979B] {#pl.86.979b}
 Hoc provida Christicolarum Pietas studet; ut pote credens Fore protinus omnia viva, Quae nunc gelidus sopor urget.
 Qui jacta cadavera passim Miserans tegit aggere terrae: Opus exhibet ille benignum Christo pius omnipotenti.
 Quia lex eadem movet omnes Gemitum dare sorte sub una: Cognataque funera nobis Aliena in morte dolere.
 Sequimur tua dicta, Redemptor, Quibus atra morte triumphans, Tua per vestigia mandas, Socium crucis ire latronem.
 
 
-[0979C] {#pl.86.0979c}
+[979C] {#pl.86.979c}
 Patet ecce fidelibus ampli Via lucida jam paradisi; Licet et nemus illud adire Homini, quod ademerat anguis.
 Illic precor, Optime Ductor, Famulam tibi praecipe mentem Genitali in sede sacrari, Quam liquerat exul, et errans.
 Animas, non immemor ob hoc, Quarum memores sumus ipsi, Deus, sorde rogamus, piatas, Erebi rogis fac alienas.
 
 
-[0979D] {#pl.86.0979d}
+[979D] {#pl.86.979d}
 Sit honor tibi, fons pietatis: Laus, gloria, summa potestas Patri, Genito, sive Domino Orbis Regi; qui Deus unus. Amen.
 Supplicatio. Oremus Redemptorem mundi Dominum nostrum Jesum Christum, cum omni supplicatione rogemus: ut spiritus, et animas famulorum suorum, omnium fidelium defunctorum, inter agmina Beatorum propitius collocare dignetur. R\. Praesta aeterne omnipotens Deus.
 Kyrie eleison. R\. Christe eleison, Kyrie eleison.
 Capitula. Deus, apud quem mortuorum spiritus vivunt, et in quo electorum animae, [CL] seposito carnis onere, plena felicitate laetantur; praesta supplicantibus nobis, ut animae famulorum tuorum, omnium fidelium defunctorum, quae temporali caruerunt per corpus visionis hujus luminis usu, aeternae illius lucis solatio potiantur. Non eas tormentum mortis attingat; non dolor horrendae visionis afficiat; non poenalis timor excrutiet; non reorum proxima catena constringat: sed concessa sibi delictorum venia, optata quietis mereantur consequi gaudia repromissa.
 
 
-[0980A] {#pl.86.0980a}
+[980A] {#pl.86.980a}
 Pater noster: Et ne nos.
 A malo nos libera, et in tuo timore, et opere bono nos confirma, Trinitas Deus noster; qui es benedictus, et vivis, et omnia regis in saecula saeculorum. R\. Amen.
 Humiliate vos benedictioni.
 
 
-[0980B] {#pl.86.0980b}
+[980B] {#pl.86.980b}
 R\. Dominus sit. R\. Et cum
 Benedictio. Christus Dominus, qui morte sua subvenit mortuis, orantes nos exaudiat pro fidelibus defunctis; R\. Amen. Ut nostris precibus, et nobis salutem optabilem, et illis impetremus quietem: R\. Amen. Quo fides qua cum illis simul Domino credimus, et nos justificet a delictis, et illos liberet a suppliciis. R\. Amen.
 Lauda. Defunctorum animas P. Non derelinquas in infernum Domine: Alleluia, alleluia. V\. Quia tu Domine suavis, et mitis; et multae misericordiae omnibus invocantibus te. P. Non derelinquas. V\. Gloria, et honor. P. Non derelinquas.
@@ -321,7 +320,7 @@ Dominus sit. R\. Et cum Spiritu tuo.
 Oratio. Commendamus tibi, Domine, animam famuli tui N., et animas famulorum famularumque tuarum N. N.; precamurque te, Christe Jesu Salvator mundi, ut propter quam ad terram misericorditer descendisti, Patriarcharum tuorum sinibus insinuare non renuas. Agnosce Domine creaturam tuam, non ex diis alienis creatam, sed a te solo Deo vivo et vero; quia non est Deus alius praeter te, et non est secundum opera tua: laetifica Domine animam ejus in conspectu tuo, et ne memineris iniquitatum ejus antiquarum, et ebrietatum, quas suscitavit furor, sive fervor mali desiderii: licet enim peccaverit, tamen Patrem, et Filium, et Spiritum Sanctum non negavit, sed credidit; et zelum Dei habuit in se: et Deum, qui fecit omnia, adoravit.
 
 
-[0980D] {#pl.86.0980d}
+[980D] {#pl.86.980d}
 Per misericordiam. R\. Amen.
 Dominus sit. R\. Et cum.
 In nomine Domini nostri Jesu Christi omnes animae fidelium defunctorum per misericordiam Dei sine fine requiescant in pace. R\. Amen.
@@ -333,25 +332,25 @@ Antiphona. Requiem aeternam det tibi Dominus: et lux perpetua luceat tibi in aet
 Responsorium. Surgam, et ibo ad patrem meum, et dicam illi: P. Pater, peccavi tibi, indulge mihi. V\. Dum adhuc longe esset, vidit eum pater ejus, et misericordia motus, cecidit super collum ejus, dixitque illi filius: P. Pater.
 
 
-[0981A] {#pl.86.0981a}
+[981A] {#pl.86.981a}
 Abicidaria. Deus miserere, Deus miserere: heu me! Reiteretur. Deus miserere. P. Miser, infelix, malum quod gessi, non intellexi: heu me! V\. Ad te Domine animam levo: heu me! occulta cordis jam reus pando: heu me! P. Miser, infelix. V\. O vita omnis valde amara! heu me! in qua commisi plurima mala: heu me! P. Miser, infelix. V\. Oculi mei, fundite aquas: heu me! forsitan Deus delet peccata: heu me! P. Miser, infelix.
 Antiphona. Nunc reges intelligite. Psalmus II. Totus cum Gloria.
 Antiphona. Nunc reges intelligite: erudimini omnes, qui judicatis terram. Servite Domino in timore.
 Responsorium. Scio Domine, quia nihil in terra sine causa. P. Quia homo nascitur ad laborem, et avis ad volandum. V\. Ego vero deprecabor Dominum; et ad eum ponam eloquium meum. P. Quia homo nascitur.
 
 
-[0981B] {#pl.86.0981b}
+[981B] {#pl.86.981b}
 Abicidaria. Deus miserere, Deus miserere in peccatis ejus. Reiteretur. Deus miserere. V\. Ecce nunc advenit dirae mortis dies, et hora extrema vitae, ut cum eis patribus locatus, simul jam quiescat. P. Deus miserere. V\. Vos amici mei, sorores, et matres super me dolentes, ad Dominum pie supplices fundite dignas pro me preces. P. Deus miserere.
 Antiphona. Confirma super nos. Psalmus CXVI. Totus cum Gloria.
 Antiphona. Confirma super nos Deus misericordiam tuam.
 
 
-[0981C] {#pl.86.0981c}
+[981C] {#pl.86.981c}
 [CLI] Responsorium. Peccantem me quotidie, nec poenitentem Domine, timor mortis conturbat me: et quia in inferno nulla est confessio, P. Miserere mei Deus, miserere mei. V\. Peccavi, Domine, peccavi; et iniquitates meas ego agnosco: peto obsecrans te: P. Miserere mei Deus.
 Abicidaria. Miserere, miserere, miserere illi Deus. P. Miserator, miserere: veniam ei concede. V\. Agnus Dei, qui ut ovis immolatus es pro nobis, et ut homo indignaris, Deus verus adoraris. P. Miserator. V\. Jesu dulcis, Jesu pie, Fili virginis Mariae, qui pro nobis ascendisti crucem; Pater, parce isti. P. Miserator. V\. Terge mala, quae commisit: dele noxam: quod deliquit: et concede locum lucis sempiternae amoenitatis. P. Miserator.
 
 
-[0981D] {#pl.86.0981d}
+[981D] {#pl.86.981d}
 Supplicatio. Oremus pium, et exaudibilem Dominum nostrum Jesum Christum, cum omni supplicatione rogemus; ut et spiritum, et animam famuli sui in locum lucis inter agmina Beatorum propitius collocare dignetur. R\. Praesta aeterne omnipotens Deus.
 Kyrie eleison. R\. Christe eleison. Kyrie eleison.
 Oratio. Tibi Domine, commendamus animam famuli tui, ut defunctus saeculo tibi vivat; et quae per fragilitatem mundanae conversationis peccata comisit, tu venia misericordissimae pietatis absterge. Per Christum Dominum nostrum. R\. Amen.
@@ -361,7 +360,7 @@ Dicat Sacerdos: In nomine Domini nostri Jesu Christi omnes animae fidelium defun
 ### Ad Matutinum.
 
 
-[0982A] {#pl.86.0982a}
+[982A] {#pl.86.982a}
 Ad Matutinum.
 Lauda. Cor contritum et humiliatum Deus ne despicias. Psalmus L. Totus cum Gloria.
 Oratio. Cordis nostri secreta, quae quotidie curis carnalibus sordidantur, hyssopi verbi tui, omnipotens Deus, aspersione mundentur: ut recedat a nobis callidus seminator; et Christus Dominus in nobis maneat perpetuus consolator. R\. Amen.
@@ -371,7 +370,7 @@ Antiphona. Memento Domine, quod terra sumus: Homo, sicut foenum dies ejus, sicut
 Psalmus David.
 
 
-[0982B] {#pl.86.0982b}
+[982B] {#pl.86.982b}
 Ad te levamus oculos nostros, * qui habitas in coelis.
 Ad te Domine clamabo: et ad Deum meum deprecabor. * Quae utilitas in sanguine meo, dum descendero in corruptionem?
 Numquid confitebitur tibi pulvis, * aut annuntiabit veritatem tuam?
@@ -380,7 +379,7 @@ Ad te clamaverunt patres nostri, et salvi facti sunt: * in te speraverunt, et no
 Ad te clamavi: dum anxiaretur cor meum, in petra exaltasti me. * Et deduxisti me, quia factus es spes mea: turris fortitudinis a facie inimici.
 
 
-[0982C] {#pl.86.0982c}
+[982C] {#pl.86.982c}
 Ad te orabo, Domine, mane: exaudies vocem meam. * Mane astabo tibi, et videbo: quoniam non Deus volens iniquitatem tu es.
 Ad te Domine levavi animam meam: Deus meus in te confido, non erubescam: neque irrideant me inimici mei: * etenim universi, qui sustinent te, non confundentur.
 Ad te confugi: * doce me facere voluntatem tuam, quia Deus meus es tu.
@@ -389,7 +388,7 @@ Requiem aeternam det tibi Dominus: * et lux perpetua luceat tibi in aeternum.
 Oratio. Petimus, Domine, misericordiam tuam; ut animas famulorum tuorum omnium fidelium defunctorum pietatis tuae rore perfundas: liberes eas de manibus terribilium ministrorum: de loco ardoris educas: ad paradisi studia jubeas pervenire; ut Abrahae sinu collocatas, cum Sanctis tuis omnibus in prima anastasi suscitentur. R\. Amen.
 
 
-[0982D] {#pl.86.0982d}
+[982D] {#pl.86.982d}
 Antiphona. Memento Domine, quia ventus est vita nostra: anni nostri veloci cursu transierunt. Jam miserere nobis, quia pulvis sumus.
 
 ### Psalmus David.
@@ -398,7 +397,7 @@ Miserere mei, et exaudi orationem meam. * Miserere mei Domine: vide humilitatem 
 Miserere mei Domine, quoniam infirmus sum: * sana me Domine, quoniam conturba a sunt ossa mea. Et anima mea turbata est valde.
 
 
-[0983A] {#pl.86.0983a}
+[983A] {#pl.86.983a}
 Miserere mei Domine: quoniam unicus et pauper sum ego. * Tribulationes cordis mei [CLII] multiplicatae sunt: de necessitatibus meis erue me.
 Miserere mei: pes meus stetit in via recta: * in ecclesiis benedicam te Domine.
 Miserere mei, et exaudi me. Tibi dixit cor meum, * exquisivit te facies mea: faciem tuam Domine requiram. Ne avertas faciem tuam a me.
@@ -406,7 +405,7 @@ Miserere mei Domine quoniam tribulor: conturbatus est in ira oculus meus, anima 
 Miserere mei Deus, secundum magnam misericordiam tuam: * et secundum multitudinem miserationum tuarum, dele iniquitatem meam.
 
 
-[0983B] {#pl.86.0983b}
+[983B] {#pl.86.983b}
 Miserere mei Deus, miserere mei: quoniam in te confidit anima mea. * Et in umbra alarum tuarum sperabo, donec transeat iniquitas.
 Miserere mei, conculcavit me homo: tota die impugnans tribulavit me. * Conculcaverunt me inimici mei tota die: quoniam multi bellantes adversum me.
 Miserere mei Domine, quoniam ad te clamavi tota die: * laetifica animam servi tui, quoniam ad te Domine levavi animam meam.
@@ -414,7 +413,7 @@ Miserere mei, et da imperium tuum puero tuo: * et salvum fac filium ancillae tua
 Miserere nostri Domine, miserere nostri: * quia multum repleti sumus despectione.
 
 
-[0983C] {#pl.86.0983c}
+[983C] {#pl.86.983c}
 Requiem aeternam, etc.
 Oratio. Deus, qui humanarum animarum amator es; animas famulorum tuorum omnium fidelium defunctorum, quas vera, dum in corporibus manerent, tenuit fides; ab omni cruciatu inferorum redde extorres: ut segregatae ab infernalibus claustris, Sanctorum mereantur adjuvari consortiis. R\. Amen.
 Antiphona. Memento Domine congregationis tuae, quam creasti ab initio.
@@ -425,7 +424,7 @@ Libera me, nequando rapiat ut leo animam meam, * dum non est qui redimat, neque 
 Libera me de sanguinibus Deus, Deus salutis meae: * et exultabit lingua mea justitiam tuam.
 
 
-[0983D] {#pl.86.0983d}
+[983D] {#pl.86.983d}
 Libera me ab his qui oderunt, * et de profundis aquarum.
 Libera me, quia egenus et pauper ego sum: * et cor meum conturbatum est intra me.
 Libera me a persequentibus me: * quia confortati sunt super me.
@@ -435,7 +434,7 @@ Libera animam meam Domine a labiis iniquis, * et a lingua dolosa
 Libera animam meam: * misericors Dominus, et justus, et Deus noster miseretur.
 
 
-[0984A] {#pl.86.0984a}
+[984A] {#pl.86.984a}
 Libera Deus Israel afflictos, * ex omnibus tribulationibus suis.
 Liberasti virgam hereditatis tuae: * mons Sion, in quo habitasti in eo.
 Requiem aeternam, etc.
@@ -443,13 +442,13 @@ Oratio. Fac, quaesumus Domine, hanc cum servis tuis misericordiam, ut factorum s
 Abicidaria. Miserere, miserere, miserere illi, Deus. P. Christe Redemptor, veniam ei concede. V\. Mundi Rector, et Redemptor Jesu Christe, rerum Actor. P. Christe Redemptor. V\. Qui exaudis obsecrantes, et gementes intueris. P. Christe Redemptor. V\. Qui expectas poenitentes, et peccata deplorantes. P. Christe. V\. Sacerdotum audi preces, aures tuas implorantum. P. Christe Redemptor. V\. Sepultura domus mea tenebrosa, et dolorosa. P. Christe.
 
 
-[0984B] {#pl.86.0984b}
+[984B] {#pl.86.984b}
 Oratio. Delicta juventutis, et ignorantiae ejus, quaesumus, ne memineris Domine; sed secundum magnam misericordiam tuam, memor esto illius in Gloria claritatis tuae. Aperiantur ei coeli, collaetentur illi Angeli, in regnum tuum Domine servum tuum suscipe. Suscipiat eum Sanctus Michael Archangelus Dei, qui militiae coelestis meruit principatum: Veniant illi obviam sancti Angeli, et perducant eum in coelestem civitatem Hierusalem: Suscipiat eum Beatus Petrus Apostolus, cui a Deo claves coelestis regni traditae sunt: Adjuvet eum Sanctus Paulus, qui dignus fuit esse vas electionis: Interce lat pro eo Sanctus Joannes electus Dei Apostolus, [CLIII] cui revelata sunt secreta coelestia: Orent pro illo omnes Sancti Apostoli, quibus a Domino data est potestas ligandi atque solvendi: Intercedant pro eo omnes Sancti Dei, qui pro Christi nomine tormenta in hoc saeculo sustinuerunt; ut vinculis carnis exutus pervenire mereatur ad Gloriam regni coelestis, praestante Domino nostro Jesu Christo; Qui cum Patre.
 
 ### In secundo Nocturno.
 
 
-[0984C] {#pl.86.0984c}
+[984C] {#pl.86.984c}
 In secundo Nocturno.
 Antiphona. Sedentes in tenebris, et umbra mortis: vinctos vinculis tu resolve Domine.
 
@@ -457,7 +456,7 @@ Antiphona. Sedentes in tenebris, et umbra mortis: vinctos vinculis tu resolve Do
 Psalmus David.
 
 
-[0984D] {#pl.86.0984d}
+[984D] {#pl.86.984d}
 Quia tu Domine suavis, ac mitis es; * et multum misericors invocantibus te.
 Tu Domine Deus miserator et misericors, * patiens, et multae misericordiae, et verax.
 Tu Domine adjuvisti me, * et consolatus es me.
@@ -468,7 +467,7 @@ Tu Domine, * benedixisti justo.
 Tu Domine ne longe facias miserationes tuas me: misericordia et veritas tua semper susceperunt me.
 
 
-[0985A] {#pl.86.0985a}
+[985A] {#pl.86.985a}
 Tu Domine eruisti animam meam ut non periret, * projecisti post tergum tuum omnia peccata mea.
 Tu Domine deridebis malos: * et ad nihilum deduces omnes gentes.
 Requiem, etc.
@@ -480,7 +479,7 @@ Psalmus David.
 Tui sunt coeli, et tua est terra, * mare, et omnia quae in eis sunt.
 
 
-[0985B] {#pl.86.0985b}
+[985B] {#pl.86.985b}
 Tu fecisti omnes terminos terrae: aestatem et ver: tu plasmasti ea. * Tu eruisti animam meam ut non periret: projecisti post tergum tuum omnia peccata mea.
 Tu fundasti orbem terrae: aquilonem, et mare tu creasti.
 Tu illuminas lucernam meam Domine: Deus meus illumina tenebras meas.
@@ -489,7 +488,7 @@ Tu populum humilem salvum facies: * et oculos superborum humiliabis.
 Tu terribilis es, et quis resistet tibi? * et ex tunc ira tua.
 
 
-[0985C] {#pl.86.0985c}
+[985C] {#pl.86.985c}
 Requiem, etc.
 Oratio. Petimus, Domine, misericordiam tuam; ut animae famulorum tuorum, omnium fidelium defunctorum, mutata sorte tristium mansionum, felici perfruantur societate Justorum. R\. Amen.
 Antiphona. Parce nobis, Domine, quia animas amas.
@@ -501,7 +500,7 @@ Ecce sicut oculi servorum, * in manibus dominorum suorum.
 Sicut oculi ancillae in manibus dominae suae: * ita oculi nostri ad Dominum Deum nostrum, donec misereatur nostri.
 
 
-[0985D] {#pl.86.0985d}
+[985D] {#pl.86.985d}
 Ad Dominum meum clamavi: et exaudivit de templo sancto suo vocem meam: * et clamor meus introivit in aures ejus.
 Ad Dominum cum tribularer clamavi: et exaudivit me. * Domine libera animam meam a labiis iniquis, et a lingua dolosa.
 Ad omnia mandata tua dirigebar: * omnem viam iniquam odio habui.
@@ -509,14 +508,14 @@ Requiem aeternam, etc.
 Oratio. Precamur te, Deus Omnipotens; ut defunctorum animae in te credentes, ac de tua pietate, misericordiaque tua sperantes, sic a delictis omnibus absolvantur, ut nulla in aeterna confusione obnoxiae te eantur. V\. Amen.
 
 
-[0986A] {#pl.86.0986a}
+[986A] {#pl.86.986a}
 Abicidaria. Miserere, miserere, Deus, miserere: veniam ei concede, et peccata dele. V\. Aurem tuae pietatis pulsamus modo: tu requiem attribue famulo tuo. P. Miserere. V\. O Jesu Redemptor, Bone, Sancte, Aeterne, huic, pro quo te supplicamus, veniam dona. P. Miserere. V\. Dimitte illi omnia ejus delicta: ejus facta non requiras in die illa. P. Miserere. V\. Vos orate, Sacerdotes, pro me ad Deum, ut non inveniar reus jam ante eum. P. Miserere. V\. Simul et omnes Levitae gemitum date: qui ministratis Christi ante altare. P. Miserere.
 [CLIV] Oratio. Deus, cui omnia vivunt, et cui non pereunt moriendo corpora nostra, sed mutantur in melius: Te supplices deprecamur, ut suscipi facias animam famuli tui per manus sanctorum Angelorum tuorum deducendam in sinum amici tui Abrahae Patriarchae, resuscitandamque in novissimo magni judicii die: et quicquid vitiorum, fallente diabolo, contraxit, tu pius, et misericors abluas indulgendo. R\. Amen.
 
 ### In tertio Nocturno.
 
 
-[0986B] {#pl.86.0986b}
+[986B] {#pl.86.986b}
 In tertio Nocturno.
 Antiphona. Noli nos relinquere Domine: ne tradas animas nostras imperio inimicorum.
 
@@ -526,7 +525,7 @@ Domine dilexi decorem domus tuae, * et locum habitationis gloriae tuae.
 Domine servabis nos: et custodies nos * a generatione hac in aeternum.
 
 
-[0986C] {#pl.86.0986c}
+[986C] {#pl.86.986c}
 Domine a paucis divide eos, in vita eorum * de absconditis tuis adimpletus est venter eorum.
 Domine, Domine virtus salutis meae: * obumbrasti super caput meum in die belli.
 Domine recessisti longe, despicis in opportunitatibus, in tribulatione? Dum superbit impius, incenditur pauper: comprehenduntur in consiliis quibus cogitant.
@@ -536,7 +535,7 @@ Domine in voluntate tua, praestitisti decori meo virtutem: * Avertisti faciem tu
 Domine quando respicies? * restitue animam meam a malignitate eorum, a leonibus unicam meam.
 
 
-[0986D] {#pl.86.0986d}
+[986D] {#pl.86.986d}
 Domine Domine Rex deorum, coelorum, * ne extermines populum tuum, et hereditatem tuam, quam liberasti de imperio inimicorum.
 Requiem aeternam.
 Oratio. Suscipe, Domine, animam famuli tui N. quam hodie de ergastulo hujus saeculi vocare dignatus es; et libera eam de locis poenarum: quietis, ac lucis aeternae beatitudine perfruatur; et inter Sanctos et electos tuos in resurrectionis gloria resuscitari mereatur. R\. Amen.
@@ -544,7 +543,7 @@ Antiphona. Resurgunt mortui tui, Deus: resurgunt qui in monumentis sunt, et laet
 Psalmus David. Respice in me, et miserere mei: * quia unicus, et pauper sum ego,
 
 
-[0987A] {#pl.86.0987a}
+[987A] {#pl.86.987a}
 Respice in me, et miserere mei, * da imperium tuum puero tuo: et salvum fac filium ancillae tuae.
 Respice inimicos meos quoniam multiplicati sunt, * et odio iniquo oderunt me.
 Respice in servos tuos, et in opera tua: * dirige filios eorum.
@@ -554,7 +553,7 @@ Requiem aeternam.
 Oratio. Non intres in judicium cum servo tuo, Domine; quoniam nullus apud te justificabitur homo, nisi per te omnium tribuatur ei remissio peccatorum. Non ergo eum, quaesumus, tua judicialis sententia premat, quem tibi vera supplicatio fidei christianae commendat: sed gratia tua illi succurrente, mereatur evadere judicium ultionis, qui, dum viveret, insignitus est signaculo sanctae Trinitatis. R\. Amen.
 
 
-[0987B] {#pl.86.0987b}
+[987B] {#pl.86.987b}
 Antiphona. Vivent mortui tui Deus; interfecti mei resurgent.
 
 ### Psalmus David.
@@ -563,7 +562,7 @@ Laetabitur justus cum viderit vindictam: * manus suas lavabit in sanguine peccat
 Laetabitur justus in Domino, et speravit in eo, et laudabuntur omnes recti corde. * Laetabor et exultabo in te: psallam nomini tuo Altissime.
 
 
-[0987C] {#pl.86.0987c}
+[987C] {#pl.86.987c}
 Laetabimur in salutari tuo: * et in nomine Dei nostri magnificabimus.
 Laetamini in Domino, et exultate justi: * et gloriamini omnes recti corde.
 Laetamini justi in Domino: et confitemini memoriae sanctificationis ejus.
@@ -573,11 +572,11 @@ Requiem.
 Oratio. Clementissime Domine, audi servorum tuorum preces; et animam famuli tui N. inter victricium turmarum catervas facito [CLV] collocari: a dextris quoque Filii tui Domini nostri misericordiam inventurus adsistat; et Sanctorum tuorum consortio deputatus, regnum coeleste sine fine possideat. R\. Amen.
 
 
-[0987D] {#pl.86.0987d}
+[987D] {#pl.86.987d}
 Abicidaria. Miserere, miserere, miserere illi Deus: malis ejus finem pone: pone, et dolentes consolare. P. Jam Domine miserere. V\. Audite me, omnes fratres, seu defunctorum matres; ordo fratrum, et sorores pia voce ejulantes: P. Jam Domine miserere. V\. Libera me de inferno, tu Fili Dei Patris: propter temetipsum, Christe, pone finem malis meis: P. Jam Domine. V\. Bona umbra nos tegebat, quando arbor hic adstabat: intus foris nos ornabat, et nos omnes gubernabat. P. Jam Domine.
 
 
-[0988A] {#pl.86.0988a}
+[988A] {#pl.86.988a}
 Oratio. Domine Jesu Christe, qui mortem moriens devicisti: et vitam mortuis reddidisti: quaesumus potentiam tuam; ut servus tuus, cujus hodie commemorationem facimus, sinistrae partis contagione exutus, dexteram teneat: ut sine metu, sine corruptione, sine mortalitate, quam diutius concupivit productus ad patriam, ibi sit, ubi omnis turba Justorum in aequalitate permanet Angelorum. R\. Amen.
 
 ### In laudibus.
@@ -586,7 +585,7 @@ Ad Canticum. Antiphona. Exortum est in tenebris lumen rectis corde: misericors, 
 Canticum. Matthaei (Cap. XXII) .
 
 
-[0988B] {#pl.86.0988b}
+[988B] {#pl.86.988b}
 Accesserunt ad Jesum Saducaei, qui dicunt non esse resurrectionem: * et interrogaverunt eum, dicentes:
 Magister, Moyses dixit, Si quis mortuus fuerit, non habens filium, * frater ejus ducat uxorem illius, et suscitet semen fratri suo.
 Erant autem apud nos septem fratres: et primus, uxore ducta, defunctus est: * et non habens semen, reliquit uxorem suam fratri suo.
@@ -595,7 +594,7 @@ In resurrectione ergo, cujus erit de septem uxor? * omnes enim habuerunt eam.
 Respondens autem Jesus, ait illis: * Erratis, nescientes Scripturas, neque virtutem Dei.
 
 
-[0988C] {#pl.86.0988c}
+[988C] {#pl.86.988c}
 In resurrectione enim, nec nubent, neque nubentur, * sed sunt sicut Angeli Dei in coelo.
 De resurrectione autem mortuorum, * non legistis, quod dictum est a Domino dicente nobis:
 Ego sum Deus Abraham, * et Deus Isaac, et Deus Jacob?
@@ -608,7 +607,7 @@ Reiteretur Antiphona. Exaudi Domine.
 Sono. Vivent mortui tui Deus: P. Interfecti mei resurgent: V\. Et laetabuntur omnes, qui sunt super terram. P. Interfecti mei.
 
 
-[0988D] {#pl.86.0988d}
+[988D] {#pl.86.988d}
 Lauda. Omnis spiritus laudet Dominum Alleluia: Et conlaudet eum. Alleluia, alleluia. Psalmus CL.
 Reiteretur Lauda. Omnis spiritus.
 Dominus sit semper. R\. Et cum.
@@ -619,25 +618,25 @@ Haec dicit Dominus: Orietur in tenebris lumen vobis, et tenebrae vestrae erunt s
 ### Hymnus.
 
 
-[0989A] {#pl.86.0989a}
+[989A] {#pl.86.989a}
 Hymnus.
 Christe Rex, mundi Creator, Et Redemptor inclyte, Vota plebis obsecrantis, Tu benigne suscipe: Supplici voce precamur, Postulatus adveni.
 Mortis olim tu potenter Vincens ut princeps, Tartara saeva petisti Dira claustra diruens, Ferrea vincla resolvens, [CLVI] Et retrusos eximens.
 Hoc triumpho confitentes, Mente prona quaesumus; Mortis ut tu des quietem, Cum quiete gaudium: Dexterae Patris trophaeo Cum beatis omnibus.
 
 
-[0989B] {#pl.86.0989b}
+[989B] {#pl.86.989b}
 Non eos flamma perurat: Non catena vinciat: Vermis illius pavendi Nemo poenam sentiat; Sed tuo dono beati, Absque fine gaudeant.
 Praestet haec Unitas semper, Atque summa Trinitas; Cujus est perenne nomen Sempiterna claritas; Ac Deus trinus, et unus Regnat ante saecula. Amen.
 
 
-[0989C] {#pl.86.0989c}
+[989C] {#pl.86.989c}
 Supplicatio. Oremus Redemptorem mundi Dominum nostrum Jesum Christum, cum omni supplicatione rogemus: ut spiritus et animas famulorum suorum, omnium fidelium defunctorum, inter agmina beatorum propitius collocare dignetur. R\. Praesta aeterne omnipotens Deus.
 Kyrie eleison. R\. Christe eleison. Kyrie eleison.
 Capitula. Rogamus sanctam clementiam tuam, Pater Omnipotens Deus, propter animas famulorum tuorum, omnium fidelium defunctorum, quas ex hujus vitae confractibus, et terreni corporis conluvione subtrahere voluisti; ut eas supernae congregationi adsocies, atque ab inferorum sedibus erectas coelestibus habitaculis alliges: ita ut eorum caro, quae nunc jacet exanimata, evigilet gloriosa. Non sint poenarum obnoxiae; sed spiritu gratiae copulatae: omnia facta eorum, dicta, et cogitata pia benignitate indulgeas: ut per Unigeniti tui gratiam, et partem accipiant Gloriae, et plenitudinem resurrectionis in futuro cum Sanctis omnibus valeant obtinere.
 
 
-[0989D] {#pl.86.0989d}
+[989D] {#pl.86.989d}
 Pater noster. A malo nos libera. Fol. 10.
 Benedictio. Christus Dominus, qui morte. Lauda. Defunctorum animas. Oratio. Commendamus tibi Domine. Et omnia alia ut supra. Fol. 149.
 
@@ -647,7 +646,7 @@ INCIPIT OFFICIUM UNIUS MARTYRIS PRAECIPUI SEX CAPPARUM, VEL QUATUOR CAPPARUM.
 ### Ad Vesperos.
 
 
-[0990A] {#pl.86.0990a}
+[990A] {#pl.86.990a}
 Ad Vesperos.
 Lauda. Speravit anima mea in Domino. A custodia matutina P. Usque ad noctem V\. Sustinuit anima mea in verbo tuo Domine. Fiant aures tuae intendentes, in orationem servi tui. P. Usque ad noctem.
 Dicat Presbyter. Dominus sit semper. R\. Et cum.
@@ -655,7 +654,7 @@ Sonus. Deus praecinxit me virtutem: P. Et posuit immaculatam viam meam. Alleluia
 Dicat Presbyter. Dominus sit R\. Et cum.
 
 
-[0990B] {#pl.86.0990b}
+[990B] {#pl.86.990b}
 Antiphona. Hic vir justus et fidelis in vita sua multa fecit bona; P. Et post mortem laudabilia opera ejus: V\. Hic accipiet benedictionem a Domino: et misericordiam a Deo salutari suo. P. Et post mortem. V\. Gloria, et honor Patri, et Filio, et Spiritui Sancto in saecula saeculorum. Amen. P. Et post mortem.
 Dominus sit semper. R\. Et cum
 Lauda. Diligam eum ex toto corde meo, dicit Dominus; P. Et erit sicut ros, Israel: germinabit sicut lilium, et florebit. Alleluia, alleluia. V\. Et ego primogenitum ponam illum excelsum prae regibus terrae. P. Et erit sicut ros. V\. Gloria, et honor Patri, et Filio, et Spiritui Sancto in saecula saeculorum. Amen. P. Et florebit. Alleluia, alleluia.
@@ -663,7 +662,7 @@ Lauda. Diligam eum ex toto corde meo, dicit Dominus; P. Et erit sicut ros, Israe
 ### Hymnus.
 
 
-[0990C] {#pl.86.0990c}
+[990C] {#pl.86.990c}
 Hymnus.
 Insignem Christi Martyrem Laudemus ore et pectore, Quem clara mortis gloria Coelestem fecit incolam.
 Hic testis namque fidei Auctorem Christum praedicans, Litare Sacris Gentium Contempsit imperterritus.
@@ -671,24 +670,24 @@ Non illum poena carceris, Non rigor saevus gladii, Non ferri, non incendia Fide 
 Sepulchro corpus redditum Mortis piato vulnere: [CLVII] Emicans in coelum volat Christum secutus spiritus.
 
 
-[0990D] {#pl.86.0990d}
+[990D] {#pl.86.990d}
 Quem cingit corona Deus, Claro coruscat lumine; Laetum victorem choris Consociat Angelicis.
 Mors ista pretiosa est Cum Sanctis: et Beata gens, Qua coelum justis panditur, Qua regnum lucis traditur.
 Deo Patri sit gloria, Ejusque soli Filio, Cum Spiritu Paraclito In sempiterna saecula. Amen.
 
 
-[0991A] {#pl.86.0991a}
+[991A] {#pl.86.991a}
 Supplicatio. Oremus Redemptorem mundi Dominum nostrum Jesum Christum, cum omni supplicatione rogemus; ut per gratiam ipsius, et per intercessionem Sanctae Mariae Virginis, et genitricis suae, et per intercessionem Sancti Martyris sui N. nobis remissionem peccatorum, et pacem propitius donare dignetur. R\. Praesta aeterne omnipotens Deus.
 Kyrie eleison. R\. Christe eleison. Kyrie eleison.
 Capitula. Beatissimi Martyris tui N. Domine natalitia honore debito venerantes dexterae tuae opem exquirimus; et gravati delictorum nostrorum pondere divinam potentiam exposcere non metuimus; quantoque fragilitas nostra vitiorum obice verberetur perpendere non valemus; qui recedendo a te, et per tot abrupta gradiendo facinorum, caecitatis peccatum incurrimus, et te, qui verum justitiae lumen es, contemnendo caruimus: assiste, quaesumus nunc, Trinitas incommutabilis Deus, familiae tuae precibus exoratus; cunctorumque in hac hora vespertina suscipe vota, cunctorumque pius crimina laxa: et omnium facinorum labe detersa, coelestis patriae cunctis praemia tribuere promissa digneris.
 
 
-[0991B] {#pl.86.0991b}
+[991B] {#pl.86.991b}
 Pater noster. Liberati a malo. Fol. 2.
 Benedictio. Petitiones nostras superna Divinitas suppleat, et desideria nostra beatissimi Martyris sui N. intercessione proficiat. R\. Amen. Omnium precibus clemens auditor assistat, et cunctorum piacula bonitate propitia absolvat. R\. Amen. Sensus nostros nunc in bonis sibi adhaerere faciat, et in futuro suorum nos gaudiis jungat. R\. Amen.
 
 
-[0991C] {#pl.86.0991c}
+[991C] {#pl.86.991c}
 Per.
 Lauda. Statuit Dominus supra petram pedes meos: et direxit gressus meos; P. Et immisit in os meum alleluia; Hymnum Deo nostro. Alleluia. V\. Expectans expectavi Dominum, et intendit mihi. P. Et immisit. V\. Gloria, et honor. P. Et immisit.
 Oratio. Praesta. Hic infra.
@@ -701,18 +700,18 @@ Oratio. Exultent Domine. Fol. 60.
 Antiphona 1. Coronavit eum Dominus, et benedixit. R\. Dilexit illum, P. Et supra multa munera constituet illum. V\. Beatus vir, qui timet Dominum: in mandatis ejus cupiet nimis, P. Et dilexit illum. V\. Gloria, et honor. P. Et supra.
 
 
-[0991D] {#pl.86.0991d}
+[991D] {#pl.86.991d}
 Oratio. Concede, omnipotens Deus, ut sicut gloriosissimus Martyr tuus N., per Christum Dominum in Ecclesia devicit viriliter adversarium, in Christo Ecclesia destruat inimicum: ut populus fidelium aeternam pacem et gaudium obtineat, dum ad te quoque securitatis conquirit proventum. R\. Amen. Per misericordiam.
 Antiphona. 2. Coronam gloriae ponam super caput ejus, dicit Dominus: P. Et induam illum stolam candidam; quia servavit mandata mea; P. Et propter nomen meum effusus est sanguis ejus in terra. V\. Potens in terra erit semen ejus: generatio rectorum benedicetur. P. Et induam illum. V\. Gloria, et honor. P. Et propter nomen meum.
 
 
-[0992A] {#pl.86.0992a}
+[992A] {#pl.86.992a}
 Oratio. Praesta nobis, Deus, ut beatissimus Martyr tuus N. assiduum det patrocinium: ut ejus quoque praeclarum assequi mereamur exemplum; quem protectorem sentientes impensissime, sequamur fortissime praeliantem. R\ Amen.
 Per misericordiam.
 Antiphona 3. In paradiso deliciarum constituam illum, dicit Dominus; P. Quia servavit mandata mea, et legem meam dilexit. V\. Manus enim mea auxiliabitur ei: et brachium meum confortabit eum: P. Quia servavit. V\. Gloria, et honor. P. Quia servavit.
 
 
-[0992B] {#pl.86.0992b}
+[992B] {#pl.86.992b}
 Oratio. Domine Deus, qui beatissimo Martyri tuo N., post patratam victoriam, concessisti regni potentiam: circa nos, Omnipotens, [CLVIII] defensionis tuae pone custodiam; ut quibus regnandi felicitas non debetur, delinquendi ferocitate sublata, in te requiescendi securitas conferatur. R\. Amen.
 Per misericordiam.
 Responsorium. Ego sum lux mundi: qui sequitur me, non ambulat in tenebris, P. Sed habebit lucem vitae, dicit Dominus. V\. Si quis vult post me venire, abneget semetipsum: et tollat crucem suam, et sequatur me. P. Sed habebit. V\. Gloria, et honor Patri.
@@ -722,7 +721,7 @@ Reiteretur Responsorium. Ego sum lux.
 In Laudibus.
 
 
-[0992C] {#pl.86.0992c}
+[992C] {#pl.86.992c}
 Ad Canticum. Antiphona. Laetor in sanctitate tua: quoniam non est alius Deus quomodo Deus noster.
 Canticum. Confirmatum est cor meum. Folio 86.
 Reiteretur Antiphona. Laetor.
@@ -733,7 +732,7 @@ P. In mercedem justi. V\. Gloria, et honor. P. In mercedem.
 Benedicamus Patrem, et Filium, et Spiritum Sanctum; hymnum dicamus, et superexaltemus eum in saecula saeculorum. Amen.
 
 
-[0992D] {#pl.86.0992d}
+[992D] {#pl.86.992d}
 Reiteretur Antiphona. Benedictio Domini.
 Sonus. Fac mecum Deus signum in bono, Alleluia; V\. Ut videant qui me oderunt, et confundantur: quoniam tu Deus adjuvisti me, et consolatus es me. Alleluia.
 Lauda. Laudate Dominum de coelis Alleluia: laudate eum in excelsis. Alleluia.
@@ -745,18 +744,18 @@ Tetigit justum tentatio mortis, et commotio in eremo facta est multitudinis: sed
 ### Hymnus.
 
 
-[0993A] {#pl.86.0993a}
+[993A] {#pl.86.993a}
 Hymnus.
 
 
-[0993B] {#pl.86.0993b}
+[993B] {#pl.86.993b}
 Deus tuorum militum Sors, et corona, praemium, Laudes canentes Martyris Absolve nexum criminis.
 Hic nempe mundi gaudia, Et blandimenta noxia Caduca rite deputans, Pervenit ad coelestia:
 Poenas cucurrit fortiter, Et sustulit viriliter, Pro te effundens sanguinem Aeterna dona possidet.
 Ob hoc precatu supplici Te poscimus piissime; In hoc triumpho Martyris, Dimitte noxam servulis.
 
 
-[0993C] {#pl.86.0993c}
+[993C] {#pl.86.993c}
 Deo Patri sit gloria, Ejusque soli Filio, Cum Spiritu Paraclito, In sempiterna saecula. Amen.
 Supplicatio. Oremus Redemptorem mundi.
 Quaere retro in Vesperis praecedentibus.
@@ -764,14 +763,14 @@ Capitula. Acceptabile Deo, nobis quoque conveniens est, ut alacres ac solemnes a
 Pater noster. Liberati a malo. Fol. 2.
 
 
-[0993D] {#pl.86.0993d}
+[993D] {#pl.86.993d}
 Lauda. In psalterio, et cithara dicam: Alleluia. P. In psalterio decem chordarum dulcis sonus est. Alleluia, alleluia. V\. Cantate Domino canticum novum: quia mirabilia fecit. P. In psalterio decem chordarum. V\. Gloria, et honor Patri. P. In psalterio decem chordarum.
 Dicat Presbyter. Humiliate vos benedictioni.
 Dominus sit semper, R\. Et cum Spiritu tuo.
 Benedictio. Petitiones nostras superna Divinitas supleat, et desideria nostra beatissimi [CLIX] Martyris sui N. intercessione perficiat. R\. Amen. Omnium precibus clemens auditor adsistat, et cunctorum piacula bonitate propitia abluat. R\. Amen. Sensus nostros nunc in bonis sibi adhaerere faciat, et in futuro suorum nos gaudiis jungat. R\. Amen.
 
 
-[0994A] {#pl.86.0994a}
+[994A] {#pl.86.994a}
 Per misericordiam ipsius et, etc.
 In nomine Domini. Fiat commemoratio.
 Lauda. Ad annuntiandum mane misericordiam tuam: et veritatem tuam per noctem.
@@ -784,20 +783,20 @@ ALIUD OFFICIUM UNIUS MARTYRIS PONTIFICIS.
 ### Ad Vesperos.
 
 
-[0994B] {#pl.86.0994b}
+[994B] {#pl.86.994b}
 Ad Vesperos.
 Lauda. Gloria, et honore coronasti eum Domine: V\. Gloriam, et magnum decorem imposuisti super eum. P. Domine.
 Sonus. Fac mecum Deus signum in bono Alleluia; V\. Ut videant qui me oderunt, et confundantur: quoniam tu Deus adjuvisti me, et consolatus es me. P. Alleluia.
 Antiphona. Oculus Dei aspexit justum in bono, et elegit illum ab humilitate sua. Audivit eum, et vocem ipsius. V\. Lex Dei ejus in corde ipsius: et non supplantabuntur gressus ejus. P. Et elegit illum ab humilitate sua. Audivit eum et vocem ipsius. V\. Gloria, et honor. P. Audivit eum, et vocem ipsius.
 
 
-[0994C] {#pl.86.0994c}
+[994C] {#pl.86.994c}
 Lauda. Justus ut palma florebit Alleluia: Sicut cedrus Libani multiplicabitur. Alleluia, alleluia. P. Potens in terra erit semen sanctum ejus: V\. Generatio rectorum benedicetur. P. Sicut cedrus Libani. V\. Gloria, et honor. P. Sicut cedrus Libani.
 Hymnus. Insignem Christi Martyrem. Supplicatio. Oremus Redemptorem mundi, fol. 156 et 157.
 Capitula. Adesto, Domine, celebrantibus Ecclesiae tuae mysteria, quae dependunt in laudem N. Martyris tui atque Pontificis: sint grata in oculis tuis; neque frustremur in nocturnis actibus, qui gloriosum Martyrem tuum vespertinis officiis frequentamus: sitque vita nostra devotioni sacrae non dissona; et qui honorifice recolimus Martyrem, ipsius vitae teneamus sanctissimae dignitatem.
 
 
-[0994D] {#pl.86.0994d}
+[994D] {#pl.86.994d}
 Pater noster. Liberati a malo. Fol. 2.
 Benedictio. Patrocinio sancti sui N. atque Pontificis preces nostras, et holocausta Christus Dominus clementer custodiat. R\. Amen. Ejus intercessu postulationes nostras adtendat, et ab omnibus peccatis purificatos custodiat; R\. Amen. Ut passio, quae affuit ad Gloriam, comitetur nobis ad veniam. R\. Amen.
 Per misericordiam.
@@ -805,7 +804,7 @@ Lauda. Statuit Dominus supra. fol. 157.
 Oratio. Interveniente beatissimo Martyre tuo N. atque Pontifice custodi nos, Domine ab inimicis; dum aut certandi instantiam sumimus, aut periculi foveam evitamus: ostende mendaces, qui nos odiis malignis infestant: et dum maculas infigunt, tu benigne emundes. R\. Amen.
 
 
-[0995A] {#pl.86.0995a}
+[995A] {#pl.86.995a}
 Per misericordiam.
 In nomine Domini.
 
@@ -819,13 +818,13 @@ Oratio. Interveniente beatissimo Martyre tuo, ut hic supra.
 Antiphona 2. Ego clamavi, quia exaudisti me Deus: inclina aurem tuam mihi, et exaudi verba mea. P. Custodi me, ut pupillam oculi. Sub umbra alarum tuarum protege me. V\. Exaudi Deus orationem meam cum tribulor: a timore inimici libera animam meam. P. Custodi me. V\. Gloria, et honor. P. Custodi.
 
 
-[0995B] {#pl.86.0995b}
+[995B] {#pl.86.995b}
 Oratio. Christe, qui es Ecclesiae tuae caput, praesta: ut beatus Martyr tuus N. in corpore Ecclesiae constitutus, qui tunc membra pro capite dedit, nunc caput pro membris adhibere non cesset: capiti proximus [CLX] regat totum, et protegat corpus, adimpendens uberius, quo se exultat obtinuisse felicius. R\. Amen.
 Per.
 Antiphona 3. Homo justus erit quasi flos agri, et redolebit gratus odor ejus: P. Et omnis qui sperat in Deum laudabit eum. V\. Beatus qui intelligit super egenum, et pauperem: in die mala liberabit eum Dominus. P. Et omnis qui sperat. V\. Gloria, et honor. R. Et omnis qui sperat.
 
 
-[0995C] {#pl.86.0995c}
+[995C] {#pl.86.995c}
 Oratio. Domine Deus, beatus Martyr tuus N. vincat suis meritis nostra flagitia; qui non suis, sed divinis virtutibus saevientium potuit superare supplicia: et qui dudum in illis vicit attrocitatibus impietatem, in nobis ipsa manu tua malae cupiditatis superet voluntatem. R\. Amen.
 Per misericordiam.
 R\. Justus justificetur, et sanctus sanctificetur P. Adhuc. Beatus, qui lavit stolam suam: ut sit potestas ejus in ligno vitae. V\. Et quicumque vicerit, sic vestietur candida veste, et non delebo nomen ejus de libro vitae. P. Adhuc. Beatus. V\. Gloria, et honor. Reiteretur R\. Justus justificetur.
@@ -833,7 +832,7 @@ R\. Justus justificetur, et sanctus sanctificetur P. Adhuc. Beatus, qui lavit st
 ### In Laudibus.
 
 
-[0995D] {#pl.86.0995d}
+[995D] {#pl.86.995d}
 In Laudibus.
 Antiphona. Thronum gloriae hereditans illi: dat votum optanti, et benedicet annos justi.
 Canticum. Confirmatum est cor meum. Folio 86. Reiteretur Antiphona. Thronum.
@@ -843,20 +842,20 @@ Reiteretur Antiphona. Benedictio Domini.
 Sonus. Septies in die laudem dixi tibi, Domine Alleluia, alleluia. V\. Super judicia justitiae tuae. Alleluia, alleluia.
 
 
-[0996A] {#pl.86.0996a}
+[996A] {#pl.86.996a}
 Lauda. Laudate Dominum de coelis Alleluia: Laudate eum in excelsis. Alleluia. Psalmus CXLVIII.
 Prophetia. Justus si morte praeoccupatus. Folio 53. Hymnus. Deus tuorum militum. Folio 158.
 Supplicatio. Oremus Redemptorem mundi Dominum nostrum Jesum Christum, cum omni supplicatione rogemus; ut nos gratia ipsius, et per intercessionem sanctae Mariae Virginis et Genitricis suae, et per intercessionem sancti N. Martyris sui atque Pontificis, nobis salutem animae, et corporis, et remissionem omnium nostrorum peccatorum propitius, et pacem nobis donare dignetur. R\. Praesta omnipotens Deus.
 Kyrie, eleison. R\. Christe, eleison. Kyrie, eleison.
 
 
-[0996B] {#pl.86.0996b}
+[996B] {#pl.86.996b}
 Capitula. Omnipotens Deus, qui Martyrem tuum N. atque Pontificem de hostibus triumphare fecisti; eodem intercedente, remove Ecclesiae hostes; in Ecclesia auge credentes: illi virtute assidua repellantur; isti gratia indefessa multiplicentur: ut tuam in Martyre fortitudinem adversi sentiant, et favorem subjecti cognoscant.
 Pater noster. Liberati a malo. Fol. 2.
 Lauda. In psalterio, et cithara dicam: Alleluia. P. In psalterio decem chordarum dulcis sonus est. Alleluia, alleluia. V\. Cantate Domino canticum novum: quia mirabilia fecit. P. In psalterio decem chordarum. V\. Gloria, et honor. P. In psalterio decem chordarum.
 
 
-[0996C] {#pl.86.0996c}
+[996C] {#pl.86.996c}
 Benedictio. Patrocinio sancti sui N. Martyris. Fol. 119.
 In nomine Domini. Fiat commemoratio. Lauda. Ad annuntiandum mane.
 Oratio. Mane Domine oratio nostra. Fol. 150.
@@ -870,25 +869,25 @@ Lauda. Lucerna pedibus meis verbum tuum, P. Domine, lumen semitis meis. V\. Volu
 Sonus. Benedic anima mea Dominum: qui sanat omnes languores tuos; P. Et de interitu vitam tuam. Alleluia. V\. Qui coronat te in miseratione et misericordia: renovabit sicut aquilae juventutem tuam. P. Et de interitu.
 
 
-[0996D] {#pl.86.0996d}
+[996D] {#pl.86.996d}
 Antiphona. Bene nuntiavi justitiam tuam in Ecclesia magna, P. Ecce labia mea non prohibui: Domine, tu cognovisti. V\. Expectans expectavi Dominum, et intendit mihi. P. Ecce labia mea. V\. Gloria. et honor. P. Ecce labia mea.
 Lauda. Beatus vir. Alleluia. P. Qui implevit. Alleluia [CLXI] desiderium suum Alleluia. V\. Benignus vir qui miseretur et commodat, disponit sermones suos in judicio: quia in aeternum non commovebitur. P. Qui implevit. Alleluia. V\. Gloria, et honor. P. Desiderium suum. Alleluia.
 Hymnus. Deus tuorum militum. Supplicatio. Oremus Redemptorem mundi. Fol. 146.
 
 
-[0997A] {#pl.86.0997a}
+[997A] {#pl.86.997a}
 Capitula. Gratias tibi agimus, omnipotens Deus, in quo noviter ostenduntur spei fructus, quibus promerendi fiduciam tam fortissimi Martyris tui N. praestatur infatigabilis intercessus: quo invictus Christi tui miles officii sui non immemor, qui tradidit animam suam pro Christo, non cesset preces offerre pro populo Christiano.
 Pater noster. Liberati a malo. Fol. 2.
 Benedictio. Christus Dominus, qui Martyri suo N. patiendi contulit votum, patientiam nobis tribuat contra omnes inlecebras vitiorum: R\. Amen. Et qui illi donavit, peracta passione, coronam; nobis conferat, peracto luctamine mundi, gaudia promissa. R\. Amen. Ut qui hac die tanti Martyris solemnia celebratis, cum eodem post transitum conlocati, in coelestibus sedibus gaudeatis. Per misericordiam ipsius Dei nostri, qui est benedictus, et vivit, et omnia regit in saecula saeculorum. R\. Amen.
 
 
-[0997B] {#pl.86.0997b}
+[997B] {#pl.86.997b}
 Dominus sit semper. R\. Et cum.
 Lauda. Benefecit Dominus cum anima ejus. P. Et aperuit illi januam fidei. Alleluia, alleluia. V\. Lex Dei ejus in corde ipsius: et non supplantabuntur gressus ejus. P. Et aperuit illi. V\. Gloria, et honor. P. Et aperuit.
 Oratio. Praesta nobis, omnipotens Deus; ut beatus N. Martyr tuus assiduum det patrocinium: ut ejus quoque praeclarum assequi mereamur exemplum; et sentientes impensissime suffragantem, sequamur fortissime praeliantem. R\. Amen.
 
 
-[0997C] {#pl.86.0997c}
+[997C] {#pl.86.997c}
 Per misericordiam.
 In nomine Domini.
 
@@ -900,13 +899,13 @@ Per misericordiam.
 Antiphona. 1. Iste homo in certamine fortis factus est; P. Et a persequentibus liberatus est: quoniam perseveravit in innocentia sua. V\. Maxima est gloria ejus in salutari tuo: gloriam et magnum decorem impones super eum. P. Et a persequentibus. V\. Gloria, et honor. P. Et a persequentibus.
 
 
-[0997D] {#pl.86.0997d}
+[997D] {#pl.86.997d}
 Oratio. Praesta nobis omnipotens Deus. Ut hic supra.
 Antiphona. 2. Ecce intelliget puer meus, excelsus erit et sublimis; P. Et ego suscipiam eum. V\. Manus enim mea auxiliabitur ei: et brachium meum confortabit eum. P. Et ego. V\. Gloria, et honor. P. Et ego.
 Oratio. Fac nos, Domine, beati N. Martyris tui sequi pedes: ut ejus muniti suffragio, respuamus falacias daemonum; cujus instructi patrocinio, videamus bona Domini in regione vivorum. R\. Amen.
 
 
-[0998A] {#pl.86.0998a}
+[998A] {#pl.86.998a}
 Per misericordiam.
 Antiphona 3. Ecce servus meus suscipiam eum: P. Electus meus complacuit sibi in illo anima mea. V\. Potens in terra erit semen ejus: generatio rectorum benedicetur. P. Electus meus. V\. Gloria, et honor. P. Complacuit sibi.
 Oratio. Aeternum nomen virtutis tuae, omnipotens Deus, oramus: ut nos Martyris tui N. et omnium Sanctorum meritis socios fide pares, devotione strenuos, passione consimiles; et in resurrectione felicium facias coaequari. R\. Amen.
@@ -916,7 +915,7 @@ R\. Justus si morte praeoccupatus fuerit, P. Anima ejus in refrigerio erit. V\. 
 ### In Laudibus.
 
 
-[0998B] {#pl.86.0998b}
+[998B] {#pl.86.998b}
 In Laudibus.
 Antiphona. Thronum gloriae hereditans illi: dat votum optanti.
 Canticum. Confirmatum est cor meum. Fol. 86. P. Thronum gloriae. V\. Gloria, et honor. P. Dat votum optanti.
@@ -925,7 +924,7 @@ Canticum. Benedictus es Domine. Fol. 6.
 Sonus. Septies in die laudem dixi tibi Domine alleluia, alleluia, super judicia justitiae tuae. Alleluia, alleluia.
 
 
-[0998C] {#pl.86.0998c}
+[998C] {#pl.86.998c}
 Lauda. Laudate Dominum de coelis Alleluia: Laudate eum in excelsis. Alleluia. Psalmus. 148.
 Prophetia. Justus si morte praeoccupatus. Fol. 53. Hymnus. Deus tuorum militum. Supplicatio. Oremus Redemptorem. fol, 156. Capitula. Omnipotens Deus, qui Martyrem tuum. Lauda. In psalterio, et cithara. Benedictio. Christus Dominus, qui Martyri suo. Fol. 191.
 
@@ -936,7 +935,7 @@ INCIPIT OFFICIUM SIVE HISTORIA PLURIMORUM MARTYRUM. SEX CAPPARUM.
 Ad Vesperos.
 
 
-[0998D] {#pl.86.0998d}
+[998D] {#pl.86.998d}
 Lauda. Exortum est in tenebris lumen rectis corde: P. Misericors, et miserator, et justus Dominus. V\. Directam fecit viam justorum, et praeparavit iter Sanctorum. P. Misericors.
 Dominus sit. R\. Et cum.
 Sonus. Justorum animae in manu Dei sunt, et non tanget illos tormentum mortis, Alleluia. V\. Visi sunt in oculis insipientium mori: et aestimata est malitia exitus illorum: illi autem sunt in pace. Alleluia.
@@ -944,7 +943,7 @@ Dominus sit semper. R\. Et cum.
 Antiphona. Viri justi, germinate sicut rosae germinant sub umbra montis; P. Et quasi lilium odorem suavitatis habete. V\. Gaudete justi in Domino: rectos decet collaudatio. P. Et quasi lilium. V\. Gloria, et honor. P. Et quasi lilium.
 
 
-[0999A] {#pl.86.0999a}
+[999A] {#pl.86.999a}
 Dominus sit semper. R\. Et cum.
 Lauda. Sanguinem Sanctorum requiram, dicit Dominus: P. Et habitabo cum eis in regno meo. Alleluia, alleluia. V\. Fidelis Dominus in verbis suis: et sanctus in omnibus operibus suis. P. Et habitabo. V\. Gloria, et honor. P. Et habitabo.
 
@@ -954,20 +953,20 @@ Sanctorum meritis inclyta gaudia Pangamus socii, gestaque fortia: Nam gliscit an
 Hi sunt quos retinens mundus inhorruit: Ipsum nam sterili flore per aridum Sprevere penitus, teque secuti sunt, Rex Christe bone coelitus.
 
 
-[0999B] {#pl.86.0999b}
+[999B] {#pl.86.999b}
 Hi pro te furias, atque ferocia Calcarunt hominum, saevaque verbera: Cessit his lacerans fortiter ungula Nec carpsit penetralia.
 Caeduntur gladiis more bidentium: Non murmur resonat, non querimonia; Sed corde tacito mens bene conscia Conservat patientiam.
 Quae vox, quae poterit lingua retexere, Quae tu Martyribus munera praeparas? Rubri nam fluido sanguine laureis Ditantur bene fulgidis.
 Te summa Deitas, unaque poscimus, Ut culpas abluas, noxia subtrahas, Des pacem famulis, nobisque gloriam Per cuncta tibi saecula. Amen.
 
 
-[0999C] {#pl.86.0999c}
+[999C] {#pl.86.999c}
 Supplicatio. Oremus Redemptorem mundi Dominum nostrum Jesum Christum, cum omni supplicatione rogemus; ut per gratiam ipsius, et per intercessionem Sanctae Mariae Virginis, et Genitricis suae, et per intercessionem sanctorum Martyrum suorum. NN. nobis remissionem peccatorum, et pacem propitius donare dignetur. R\. Praesta aeterne omnipotens Deus.
 Kyrie, eleison. R\. Christe, eleison, Kyrie, eleison.
 Capitula. Christe, qui es Dei Patris indeficiens lumen, tibi hoc diei vergentis occiduo, et advenientis primordio, in commemorationem sanctorum Martyrum tuorum NN. votivas fundimus preces; fideliter exorantes: ut iisdem suffragantibus, famulorum tuorum concordes, et pacificas orationes ad vocem sacrificii vespertini hymnis oblatas et canticis, misericors et placatus acceptare digneris.
 
 
-[0999D] {#pl.86.0999d}
+[999D] {#pl.86.999d}
 Pater noster. Liberati a malo. Fol. 2.
 Benedictio. Meritis Sanctorum suorum NN. divina pietas benedictionem nobis impertiat. R\. Amen. Preces nostras propitiatus exaudiat. R\. Amen. Ira sua occurrat nobis in veniam, et mortem nostram commoveat in vitam. R\. Amen.
 Lauda. Gaudium sempiternum super caput Sanctorum; P. Laus et jocunditas apprehendet [CLXIII] eos. Alleluia, alleluia. V\. Beati, qui custodiunt judicium, et faciunt justitiam in omni tempore. P. Laus et jocunditas. V\. Gloria, et honor. P. Laus et jocunditas.

@@ -1,17 +1,17 @@
 ---
-id: pl.212.4470
-sigla: pl.212.preface-to-the-first-edition
+id: pl.212.4470.la
+work: pl.212.4470
 title: "Preface to the first edition"
-work: "Preface to the first edition"
 creator: "The Editors of the first edition of Ligurinus"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 212"
+authority-type: father
+edition: "PL 212"
 columns: "212"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4470.xml)"
 status: current
-anchors: "sigla.reference — {#pl.212.colN}"
+anchors: "migne-column — {#pl.212.colN}"
 ---
 
 # Preface to the first edition
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.212.colN}"
 **Author**: The Editors of the first edition of Ligurinus  
 **Series**: PL 212  
 **Columns**: 212  
-
 [212] {#pl.212.212}
 Praefatio primae editionis
 PRAEFATIO PRIMAE EDITIONIS LIGURINI.
@@ -29,7 +28,7 @@ Venit hiis diebus Augustam Chunradus Celtis, vir tum in bonis artibus apprime do
 ### In fine libri decimi subscriptum:
 
 
-[0261] {#pl.212.0261}
+[261] {#pl.212.261}
 In fine libri decimi subscriptum:
 Guntheri Ligurini poetae clarissimi de gestis divi Friderici primi libri feliciter editi impressi per industrium et ingeniosum magistrum Erhardum Oeglin, civem Augustensem, anno sesquimillesimo et septimo, mense Aprilio.
 
@@ -38,5 +37,5 @@ In fine editionis:
 Felici fine completus Ligurinus, et per universam Germaniam et ejus publica gymnasia jam notus, et juventuti Germanicae ad legendum et enarrandum praebitus, primo Viennae per Chunradum Celtem; Friburgi per Hieronymum Baldung; Dubingi per Heinricum Bebelium; Ingolstadi per Jacobum Philomusum; Lipsiae per Hermanum Bostium 1 , qui in praedictis gymnasiis publico stipendio Romanas litteras feliciter profitentur.
 
 
-[212] {#pl.212.212}
+[212] {#pl.212.212.2}
 Haud dubie Hermannus Buschius, quem tunc temporis Lipsiae docuisse ostendit Burckhardus in Vita Herm. Buschii, p. 164.

@@ -1,17 +1,17 @@
 ---
-id: pl.176.5952
-sigla: pl.176.on-the-fruits-of-the-flesh-and-the-spirit
+id: pl.176.5952.la
+work: pl.176.5952
 title: "On the Fruits of the Flesh and the Spirit"
-work: "On the Fruits of the Flesh and the Spirit"
 creator: "Hugh of St Victor"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 176"
+authority-type: father
+edition: "PL 176"
 columns: "176–1005B"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5952.xml)"
 status: current
-anchors: "sigla.reference — {#pl.176.colN}"
+anchors: "migne-column — {#pl.176.colN}"
 ---
 
 # On the Fruits of the Flesh and the Spirit
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.176.colN}"
 **Author**: Hugh of St Victor  
 **Series**: PL 176  
 **Columns**: 176–1005B  
-
 [176] {#pl.176.176}
 De fructibus carnis et spiritus
 DE FRUCTIBUS CARNIS ET SPIRITUS.
@@ -29,30 +28,30 @@ CAP. I. De tribus virtutibus theologicis, et quatuor cardinalibus ex humilitate 
 PROLOGUS.
 
 
-[0997B] {#pl.176.0997b}
+[997B] {#pl.176.997b}
 Cum omnis divinae paginae sermo id intendat, ut homini bonum humilitatis persuadeat, et superbiae malum declinandum attentius suadeat, praesertim cum in altero salutis et vitae, in altero ruinae principium sit, necessarium videtur ipsius humilitatis et superbiae fructum et efficaciam quasi formam quamdam visibilem virtutum cultori facie tenus ostendere, quatenus alterutrius speciei, superbiae, vel humilitatis imitator cognoscat ex fructuum qualitate, quid mercedis assequatur ex utriuslibet exsecutione. Duas itaque arbusculas fructu et ascensu dissimiles, et rudi, et novello cuilibet converso, adjunctis vitiorum sive virtutum paucis diffinitiunculis proponimus, ex quarum radice fructuum proventus pateat, et quae arbor ex duabus eligenda sit allectus fructu discernat. Et quidem superbia fructus carnis radix est, fructus spiritus humilitas. Quae diversitas inspecta radicum, fructum earum moderabiliter quaerentis appetitum ostendit. Denique vetus Adam se collocat in arce vitiosae arboris. Novus Adam principatum obtinet proventus spiritualis. Si ergo praestantius deteriori, id est bonum malo altrinsecus conjunxeris, quod in his emineat, quod praeponderet valenter intellexeris. Collatis enim qualitatibus contrariorum cito meliorum aestimatio patebit. Perspectis igitur radicibus ramis et fructibus nostris arbitrii tui sit eligere quod volueris.
 
 ### CAP. I. De tribus virtutibus theologicis, et quatuor cardinalibus ex humilitate nascentibus.
 
 
-[0997C] {#pl.176.0997c}
+[997C] {#pl.176.997c}
 CAP. I. De tribus virtutibus theologicis, et quatuor cardinalibus ex humilitate nascentibus.
 
 
-[0997D] {#pl.176.0997d}
+[997D] {#pl.176.997d}
 Cunctarum enim, ut praedictum est, virtutum fundamentum est humilitas, quia omnis qui se humiliat exaltabitur (Luc. XIV) . Et pauperibus spiritu regnum coelorum aperitur (Matth. V) . Prima autem virtutum humilitati fides accedit, quia impossibile est sine fide placere Deo; et justus ex fide vivit (Hebr. XI) . Sed fide quid proficis, si spe non quaeris quod fide complecteris? Quod enim nondum videmus speramus et spes non confundit (Rom. V) . Quia vero sperando amamus quod jam fide tenemus, spei charitas succedit et sic fides, quae per dilectionem operatur, recte, procedit. Qualiter autem istae tres virtutes, id est spes, fides, charitas distinguendae, tenendaeque sint prudentia docet et informat. Justitia ornat et consummat. Fortitudo retinet et reborat, et ne excurrant in nimia et ne incompetenter intra suos terminos coarctentur, temperantia moderatur et discernit. Si ergo has quatuor virtutes addas tribus superioribus, septenarius iste virtutum numerus plenitudinem septiformis gratiae suis exsecutoribus adducit, per quam vitiorum compago dissolvitur, corpus diaboli superatur, et per semitam justitiae fons et origo virtutum omnium aditur.
 
 ### CAP. II. De parium inter se et cum imparibus collatione, ut virtutum cum virtutibus, viliorum cum vitiis ac virtutum cum vitiis.
 
 
-[0998C] {#pl.176.0998c}
+[998C] {#pl.176.998c}
 CAP. II. De parium inter se et cum imparibus collatione, ut virtutum cum virtutibus, viliorum cum vitiis ac virtutum cum vitiis.
 Si adjunxeris similia similibus, partium aequalitas utriusque partis excellentiam perhibet. Si vero dissimilia contuleris, magis patet diversitas alterius. Sicque conjunctio parium differentiam arcet partium singularum, et diversa qualitas utriusque crescere videtur ex utroque. Confer album nigro, sapientem stulto, superbum humili, malum bono, et ex ipsis contrariis distantibus argumentum propriae naturae videtur accedere singulis speciebus. Sic de fructibus praemissarum arborum considera. Quantae enim sit amaritudinis cum germine suo radix superbiae facile pervidetur ex sanctae humilitatis uberi dulcedine. Itaque qui vitiorum furias, virtutum oppositione debellare proposuit, ad rem esse noverit naturas eorum vel qualitates subtili examine considerare, quibus inspectis tota vis eorum considerabitur in triumphis humilitas. Igitur quae ex virtutum principatu altissimum obtinet locum septiformi virtutum theologicarum, et cardinalium corona cingitur. Ex quibus aliae virtutes quasi de fonte quodam derivatae suis exsecutionibus perfectionem quamdam inducunt, et bravium ostendunt, quod pugnantibus quidem promittitur, exhibetur autem vincentibus. Cui humilitati summa vitiorum occurrens superbia, in phalange sua mortis ostendit materiam, et sequacibus ruinam certam. Utriusque igitur comitatus, natura vel effectu distantes non pigeat considerare, ut, reprobatis per rationem vitiis, per virtutem possit triumphare.
 
 ### CAP. III. De superbia, et ejus comitibus.
 
 
-[0999B] {#pl.176.0999b}
+[999B] {#pl.176.999b}
 CAP. III. De superbia, et ejus comitibus.
 Superbia est singularis excellentiae, tumentisque animi super omnes coetus quaedam gloriae et supereminentiae appetitio. Cujus comitatus principales isti sunt:
 Luxuria, ventris ingluvies, avaritia, tristitia, ira, invidia, vana gloria.
@@ -61,7 +60,7 @@ Quae quidem septem vitia principalia (ut aliquid de saeculari scientia loquamur)
 ### CAP. IV. De vana gloria, et comitibus ejus.
 
 
-[0999D] {#pl.176.0999d}
+[999D] {#pl.176.999d}
 CAP. IV. De vana gloria, et comitibus ejus.
 Vana gloria est, placendi desiderio mota utriusque hominis incompetens agitatio. In ejus comitatu sunt hypocrisis, inobedientia, jactantia, novitatum praesumptio, arrogantia, loquacitas, pertinacia.
 Hypocrisis est virtutum simulatione clausum vitium ex arte palliare.

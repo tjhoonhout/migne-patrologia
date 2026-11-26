@@ -1,17 +1,17 @@
 ---
-id: pl.194.5133
-sigla: pl.194.on-the-glory-and-honor-of-the-son-of-man
+id: pl.194.5133.la
+work: pl.194.5133
 title: "On the Glory and Honor of the Son of Man"
-work: "On the Glory and Honor of the Son of Man"
 creator: "Gerhoh of Reichersberg"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 194"
+authority-type: father
+edition: "PL 194"
 columns: "194"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5133.xml)"
 status: current
-anchors: "sigla.reference — {#pl.194.colN}"
+anchors: "migne-column — {#pl.194.colN}"
 ---
 
 # On the Glory and Honor of the Son of Man
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.194.colN}"
 **Author**: Gerhoh of Reichersberg  
 **Series**: PL 194  
 **Columns**: 194  
-
 [194] {#pl.194.194}
 De gloria et honore Filii hominis
 VEN. GERHOHI PRAEPOSITI REICHERSPERGENSIS OPUSCULUM DE GLORIA ET HONORE FILII HOMINIS.(Edidit D. B. PEZIUS, Anecdot. tom. I, col. 163; rursus typis commisit GALLAND. Vet. Patr. Biblioth. t. XIV, col. 595, quem sequimur.)
@@ -813,5 +812,5 @@ VII. Sed et illud in epistola Joannis dictum: Omnis qui natus est ex Deo, non pe
 VIII. Piget respondere strophis illorum, qui cum de Deo praedicantur humana, vel de homine divina, ut evacuent sensum veritatis, inducunt varios tropos et figuras loquendi: verbi gratia, Deus, inquiunt, passus et mortuus est in cruce; non in veritate sed ratione consortii: quasi homo in cruce pendens, non ipse fuerit Deus per se, sed habens Deum in se. Quem nos credimus Deum per se, licet non a se. Atque ideo cum homo ille passus est, ipse Deus passus est: non tamen secundum suam impassibilem divinitatem, sed secundum suam tunc passibilem humanitatem. Item, inquiunt, cum homo dicitur omnipotens, tropus est accidentalitatis, quia praedicamentum non redditur ad causam. Neque enim inde omnipotens unde homo. Sicut etiam in humanis patet, cum dicitur coloratus intelligere. Sic sic alienant hominem a Deo suis tropis falso intellectu.
 
 
-[194] {#pl.194.194}
+[194] {#pl.194.194.2}
 Petrus Lombardus. Haec, ut alibi monuimus ad hunc auctorem, cum mica salis accipienda. Quod enim de fructu et utilitate proprie dicitur, videtur Gerhohus paulo audacior ad realitatem transferre. Sed indulgendum zelo hominis temporibus satis calamitosis viventis. Lege quoque amodo.

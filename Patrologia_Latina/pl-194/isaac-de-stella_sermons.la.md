@@ -1,17 +1,17 @@
 ---
-id: pl.194.6019
-sigla: pl.194.sermons
+id: pl.194.6019.la
+work: pl.194.6019
 title: "Sermons"
-work: "Sermons"
 creator: "Isaac de Stella"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 194"
+authority-type: father
+edition: "PL 194"
 columns: "194"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6019.xml)"
 status: current
-anchors: "sigla.reference — {#pl.194.colN}"
+anchors: "migne-column — {#pl.194.colN}"
 ---
 
 # Sermons
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.194.colN}"
 **Author**: Isaac de Stella  
 **Series**: PL 194  
 **Columns**: 194  
-
 [194] {#pl.194.194}
 Sermones
 SERMONES B. PATRIS ISAAC, ABBATIS DE STELLA ORDINIS CISTERCIENSIS.
@@ -1087,5 +1086,5 @@ Anima igitur peregrinatur in tali corpore, et corpus in tali mundo. Ordinatus qu
 Desunt nonnulla.
 
 
-[194] {#pl.194.194}
+[194] {#pl.194.194.2}
 Hic sermo in agro habitus est inter laborandum. Greg. hom. 16 in Evangelia. Videtur aliquid deesse. Deus est, Qui est (Exod. III) . Sententia, quam hic docet Isaac, de electione ac reprobatione ante praevisa opera, fuit olim, et est adhuc multorum: quaedam tamen indubitata adducenda sunt, quae opus nostrae salutis in potestate nostra statuunt. Primum, vult Deus omnes salvos (I Tim. II) , neminemque, id est ne unum quidem, perire (II Petr. III) , antecedente scilicet voluntate, et quantum in se est. Nullum ergo illa antecedente voluntate a salute exclusit, sive positive, sive negative. Christus item pro omnibus mortuus est, etiam pro iis qui pereunt (II Cor. V; II Petr. II; Rom. XIV) : ut apostoli tradunt, pontificesque adversus Jansenium definiunt. Ad quid autem passus esset pro iis, quos Deus salvos non vellet? Quid eis profuisset ejus passio? Quod si se a salute excludunt, sibi imputent, non Deo. Item Deus invitat homines ad salutem, quam in eorum potestate esse dicit: Ante hominem vita et mors, bonum et malum: quod placuerit, dabitur ei (Eccli. XV) . Item: Venite ad me, omnes (Matth. XI) . Si vis ad vitam ingredi, serva mandata (Matth. XIX) . Illuderetur ei his verbis, qui non posset ad coelum pervenire. At impossibilis est salus ei, qui non fuit illa antecedenti electione comprehensus. Quomodo enim non vocatus irrumperet in coetum beatorum, non invitatus ad nuptias Agni veniret: ordinem a Deo constitutum mutaret? Audi S. Augustinum (Aug. lib. 83 Quaestionum) . « Ad coenam, quam Dominus in Evangelio dicit praeparatam, nec omnes qui vocati sunt, venire voluerunt . . . qui noluerunt venire, debent sibi tribuere, quoniam ut venirent vocati in eorum erat libera voluntate. » Non ergo exclusi a coena coelesti antecedenti Dei decreto. Idem alibi (serm. de Symb. ) inducit Christum judicem, reprobos sic alloquentem: « Pro vobis hoc latus apertum est, et noluistis intrare. » S. Prosper (Prosp. in respons. ad cap. Gallor., cap. 3.) ait reprobos ideo non fuisse praedestinatos, quia futuri mali ex voluntaria praevaricatione praesciti sunt. Idem (Id., in 7 Sentent. sub fine) : « Quia hoc, scilicet malum, ipsos voluntaria acturos defectione praevidit, ideo in praedestinationis sorte illos non habuit. » Mitto alia innumera. Quae in contrarium proferuntur, in tractatu De praedestinatione solvuntur.

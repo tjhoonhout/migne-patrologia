@@ -1,17 +1,17 @@
 ---
-id: pl.029.5661
-sigla: pl.29.book-of-judith
+id: pl.029.5661.la
+work: pl.029.5661
 title: "Book of Judith"
-work: "Book of Judith"
 creator: "Jerome"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 29"
+authority-type: father
+edition: "PL 29"
 columns: "29"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5661.xml)"
 status: current
-anchors: "sigla.reference — {#pl.29.colN}"
+anchors: "migne-column — {#pl.29.colN}"
 ---
 
 # Book of Judith
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.29.colN}"
 **Author**: Jerome  
 **Series**: PL 29  
 **Columns**: 29  
-
 [29] {#pl.29.29}
 Liber Judith
 LIBER JUDITH.
@@ -31,205 +30,205 @@ Apud Hebraeos liber Judith inter 2 apocrypha legitur: cujus auctoritas ad robora
 ### INCIPIT LIBER JUDITH.
 
 
-[0040A] {#pl.29.0040a}
+[40A] {#pl.29.40a}
 INCIPIT LIBER JUDITH.
 
 
-[0041] {#pl.29.0041}
+[41] {#pl.29.41}
 [ Cap. I.] Arphaxad itaque rex Medorum subjugaverat multas gentes imperio suo, et ipse aedificavit civitatem potentissimam, quam appellavit Ecbatanis, ex lapidibus quadratis et sectis: fecit muros ejus in 11 latitudinem cubitorum septuaginta, et in altitudinem cubitorum triginta, turres vero ejus posuit in altitudinem cubitorum centum. Per quadrum vero earum, latus utrumque vicenorum pedum spatio tendebatur [ Al. tenebatur], posuitque portas ejus in altitudinem turrium: et gloriabatur quasi potens in potentia exercitus sui, et in gloria quadrigarum suarum.
 
 
-[0041A] {#pl.29.0041a}
+[41A] {#pl.29.41a}
 Anno igitur duodecimo regni sui, Nabuchodonosor rex Assyriorum, qui regnabat in Ninive civitate magna, pugnavit contra Arphaxad, et obtinuit eum in campo magno, qui appellatur Ragau, circa Euphraten, et Tigrin, et 12 Jadason, in campo Erioch regis Elicorum. Tunc exaltatum est regnum Nabuchodonosor, et cor ejus elevatum est, et misit ad omnes qui habitabant in Cilicia, et Damasco, et Libano, et ad gentes, quae sunt in Carmello, et Cedar, et inhabitantes Galilaeam in campo magno Esdrelon, et ad omnes qui erant in Samaria, et trans flumen Jordanem usque ad Jerusalem, et omnem terram Jesse, quousque perveniatur ad 13 terminos Aethiopiae. Ad hos omnes misit nuntios Nabuchodonosor rex Assyriorum: qui omnes uno animo contradixerunt, et remiserunt eos vacuos, et sine honore abjecerunt. Tunc indignatus Nabuchodonosor rex adversus omnem terram illam, juravit per thronum et regnum suum, quod defenderet se de omnibus 14 regionibus his.
 
 
-[0041C] {#pl.29.0041c}
+[41C] {#pl.29.41c}
 [ Cap. II.] Anno tertio decimo Nabuchodonosor regis, vicesima et secunda die mensis primi, factum est verbum in domo Nabuchodonosor regis Assyriorum ut defenderet se. Vocavitque omnes majores natu, omnesque duces et bellatores suos, et habuit cum eis mysterium consilii sui. Dixitque cogitationem suam in eo esse, ut omnem terram suo subjugaret imperio. Quod dictum cum placuisset omnibus, vocavit Nabuchodonosor rex Holofernem principem militiae suae, et dixit ei: Egredere adversus omne regnum Occidentis, et contra eos praecipue, qui contempserunt imperium meum. Non parcet oculus tuus ulli regno, omnemque urbem munitam subjugabis mihi.
 
 
-[0042A] {#pl.29.0042a}
+[42A] {#pl.29.42a}
 Tunc Holofernes vocavit duces, et magistratus virtutis Assyriorum: et dinumeravit viros in expeditionem, sicut praecepit ei rex, centum viginti millia peditum pugnatorum, et 15 equitum sagittariorum duodecim millia. Omnemque expeditionem suam fecit praeire in multitudine innumerabilium camelorum, cum his qui [ Al. quae] exercitibus sufficerent copiose, boum quoque armenta gregesque ovium, quorum non erat numerus. Frumentum ex omni Syria in transitu suo parari constituit. Aurum vero et argentum, de domo regis assumpsit multum nimis. Et profectus est ipse, et omnis exercitus, cum quadrigis, et equitibus, et sagittariis qui cooperuerunt faciem terrae, sicut locustae. Cumque pertransisset fines Assyriorum, venit ad magnos montes Ange, qui sunt a sinistro Ciliciae, ascenditque omnia castella eorum, et obtinuit omnem munitionem. Effregit autem civitatem opinatissimam Melothi, praedavitque omnes filios Tharsis, et filios Ismael [ Al. Israel], qui erant contra faciem deserti, et 16 ad austrum terrae Cellon. Et transivit Euphratem, et venit in Mesopotamiam: et fregit omnes civitates excelsas, quae erant ibi, a torrente Mambre usquequo perveniatur ad mare: et occupavit terminos ejus, a Cilicia usque ad fines Japheth, qui sunt ad austrum. Abduxitque omnes filios Madian, et praedavit omnem locupletationem eorum, omnesque resistentes sibi occidit in ore gladii. Et post haec descendit in campos Damasci in diebus messis, et succendit omnia sata, omnesque arbores et vineas fecit 17 incidi: et cecidit timor illius super omnes inhabitantes terram.
 
 
-[0042C] {#pl.29.0042c}
+[42C] {#pl.29.42c}
 [ Cap. III.] Tunc miserunt legatos suos, universarum urbium ac provinciarum reges ac principes, Syriae scilicet Mesopotamiae, et Syriae Sobal [ Al. Syriis Sobal], et Libyae atque Ciliciae, qui venientes ad Holophernem, dixerunt: Desinat indignatio tua circa nos: melius est enim ut viventes serviamus Nabuchodonosor regi magno, et subditi simus tibi, quam morientes cum interitu nostro ipsi servitutis nostrae damna patiamur. Omnis civitas nostra, omnisque possessio, omnes montes, et colles, et campi, et armenta boum, gregesque ovium, et caprarum, equorumque et camelorum et universae facultates nostrae, atque familiae, in conspectu tuo sunt: sint omnia 18 nostra sub lege tua. Nos et filii nostri, servi tui sumus. Veni nobis pacificus dominus, et utere servitio nostro, sicut placuerit tibi.
 
 
-[0043A] {#pl.29.0043a}
+[43A] {#pl.29.43a}
 Tunc descendit de montibus cum equitibus in virtute magna, et obtinuit omnem civitatem, et omnem inhabitantem terram. De universis autem urbibus assumpsit sibi auxiliarios viros fortes, et electos ad bellum. Tantusque metus provinciis illis incubuit, ut universarum urbium habitatores principes, et honorati simul cum populis exirent obviam venienti, excipientes eum cum coronis et lampadibus, ducentes choros in tympanis et 19 tibiis. Nec ista tamen facientes, ferocitatem ejus pectoris mitigare potuerunt: nam et civitates eorum destruxit, et lucos eorum excidit. Praeceperat enim illi Nabuchodonosor rex, ut omnes deos terrae exterminaret, videlicet ut ipse solus diceretur Deus ab his nationibus, quae potuissent Holofernis potentia subjugari. Pertransiens autem Syriam Sobal, et omnem Apameam, omnemque Mesopotamiam, venit ad Idumaeos in terram Gabaa, accepitque civitates eorum, et sedit ibi per triginta dies, in quibus diebus adunari praecepit universum exercitum virtutis suae.
 
 
-[0043B] {#pl.29.0043b}
+[43B] {#pl.29.43b}
 [ Cap. IV.] Tunc audientes haec filii Israel, qui habitabant in terra Juda, timuerunt valde a facie ejus. Tremor et horror invasit sensus eorum, ne hoc faceret Jerusalem et templo Domini, quod fecerat caeteris civitatibus et templis earum. Et miserunt in omnem Samariam per circuitum usque Jericho et praeoccupaverunt omnes vertices montium: et muris circumdederunt vicos suos, et congregaverunt frumenta in praeparationem pugnae.
 
 
-[0043C] {#pl.29.0043c}
+[43C] {#pl.29.43c}
 Sacerdos etiam Eliacim scripsit ad universos qui erant contra Esdrelon, quae est contra faciem campi magni juxta Dothain, et universos, per quos viae transitus esse poterat, ut obtinerent ascensus montium, per quos via esse poterat ad Jerusalem, et illic custodirent ubi angustum iter esse poterat inter montes.
 Et fecerunt filii Israel, secundum quod constituerat eis sacerdos Domini Eliacim. Et clamavit omnis populus ad Dominum instantia magna, et humiliaverunt animas suas in jejuniis, 20 et orationibus, ipsi et mulieres eorum. Et induerunt se sacerdotes ciliciis, et infantes prostraverunt contra faciem templi Domini, et altare Domini operuerunt cilicio, et clamaverunt ad Dominum 21 Deum Israel unanimiter, ne darentur in praedam infantes eorum, et uxores eorum in divisionem, et civitates eorum in exterminium, et sancta eorum in 22 pollutionem, et fierent opprobrium gentibus.
 
 
-[0043D] {#pl.29.0043d}
+[43D] {#pl.29.43d}
 Tunc Eliacim, sacerdos Domini magnus, circumivit omnem Israel, allocutusque est eos, dicens: Scitote quoniam exaudiet Dominus preces vestras, si manentes permanseritis in jejuniis et orationibus in conspectu Domini. Memores estote Moysi servi Domini, qui Amalec confidentem in virtute sua, et in potentia sua, et in 23 exercitu suo, et [ Al. add. in] clypeis suis, et in curribus suis, et in equitibus suis, non ferro pugnando, sed precibus sanctis orando, dejecit: sic erunt universi hostes Israel: si perseveraveritis in hoc opere, quod coepistis.
 
 
-[0044A] {#pl.29.0044a}
+[44A] {#pl.29.44a}
 Ad hanc igitur exhortationem ejus deprecantes Dominum, permanebant in conspectu Domini, ita ut etiam hi, qui offerebant Domino holocausta, praecincti ciliciis offerrent sacrificia Domino, et erat cinis super capita eorum. Et ex toto corde suo omnes orabant Deum, ut visitaret populum suum Israel.
 
 
-[0044B] {#pl.29.0044b}
+[44B] {#pl.29.44b}
 [ Cap. V.] Nuntiatumque est Holoferni principi militiae Assyriorum, quod filii Israel praepararent se ad resistendum, ac montium itinera conclusissent, et furore nimio exarsit in iracundia magna, vocavitque omnes principes Moab et duces Ammon, et dixit eis: Dicite mihi, quis sit populus iste, qui montana obsidet: aut quae, et quales, et quantae sint civitates eorum: quae etiam sit virtus eorum, aut quae sit multitudo eorum: vel quis rex militiae illorum: et quare prae omnibus, qui habitant in oriente, isti contempserunt nos, et non exierunt obviam nobis, ut susciperent nos cum pace.
 Tunc Achior dux omnium filiorum Ammon respondens, ait: Si digneris audire, domine mi, dicam veritatem in conspectu tuo, de populo isto qui in montanis habitat, et non egredietur verbum falsum ex ore meo. Populus iste ex progenie Chaldaeorum est: hic primum in Mesopotamia habitavit, quoniam noluerunt sequi deos patrum suorum, qui erant in terra Chaldaeorum. Deserentes itaque caeremonias patrum suorum, quae in multitudine deorum erant, unum Deum coeli coluerunt, qui et praecepit eis, ut exirent inde, et habitarent in Charan. Cumque operuisset omnem terram fames, descenderunt in Aegyptum, illicque per quadringentos annos sic multiplicati sunt, ut dinumerari eorum non posset exercitus. Cumque gravaret eos rex Aegypti, atque in aedificationibus urbium suarum in luto et latere subjugasset eos, clamaverunt ad Dominum suum, et percussit totam terram Aegypti plagis variis. Cumque ejecissent eos Aegyptii a se, et cessasset plaga ab eis, et iterum eos vellent capere, et ad suum servitium revocare, fugientibus his Deus coeli mare aperuit, ita ut hinc inde aquae quasi murus solidarentur, et isti pede sicco fundum maris perambulando transirent. In quo loco dum innumerabilis exercitus Aegyptiorum eos persequeretur, ita aquis coopertus est, ut non remaneret vel unus, qui factum posteris nuntiaret. 24 Egressi vero mare Rubrum, deserta Sina montis occupaverunt, in quibus numquam homo habitare potuit, vel filius hominis requievit. Illic fontes amari obdulcati sunt eis ad bibendum, et per annos quadraginta annonam de coelo consecuti sunt. Ubicumque ingressi sunt sine arcu et sagitta, et absque scuto et gladio, Deus eorum pugnavit pro eis et vicit. Et non fuit qui insultaret populo isti, nisi quando recessit a 25 cultu Domini Dei sui. Quotiescumque autem praeter ipsum Deum suum, alterum coluerunt, dati sunt in praedam, et in gladium, et in opprobrium. Quotiescumque autem poenituerunt se recessisse a cultura Dei sui, dedit eis Deus coeli virtutem resistendi. Denique Chananaeum regem, et Jebusaeum, et Pherezaeum, et Hettaeum, et Hevaeum, et Amorrhaeum, et omnes potentes in Esebon prostraverunt, et terras eorum, et civitates eorum ipsi possederunt: et usquedum non peccarent in conspectu Dei sui, erant cum illis bona: Deus enim illorum odit iniquitatem. Nam et ante hos annos, cum recessissent a via, quam dederat illis Deus, ut ambularent in ea, exterminati sunt praeliis a multis nationibus, et plurimi eorum captivi abducti sunt in terram non suam. Nuper autem reversi ad Dominum Deum suum, ex dispersione, qua dispersi fuerant, adunati sunt, et ascenderunt montana haec omnia, et iterum possident Jerusalem, ubi sunt sancta eorum. Nunc ergo, mi domine, perquire si est aliqua iniquitas eorum in conspectu Dei eorum: ascendamus ad illos, quoniam tradens tradet illos Deus eorum tibi, et subjugati erunt sub jugo potentiae tuae. Si vero non est offensio populi hujus coram Deo suo, non poterimus resistere illis: quoniam Deus eorum defendet illos: et erimus in opprobrium universae terrae.
 
 
-[0045C] {#pl.29.0045c}
+[45C] {#pl.29.45c}
 Et factum est, cum cessasset loqui Achior verba haec, irati sunt omnes magnates Holofernis, et cogitabant interficere eum, dicentes ad 26 alterutrum: Quis est iste, qui filios Israel posse dicat resistere regi Nabuchodonosor, et exercitibus ejus, homines inermes, et sine virtute, et sine peritia artis pugnae? Ut ergo agnoscat Achior quoniam fallit nos, ascendamus in montana: et cum capti fuerint potentes eorum, cum eisdem gladio transverberabitur: ut sciat omnis gens [ Al. sciant omnes gentes], quoniam Nabuchodonosor deus terrae est, et praeter ipsum alius non est.
 
 
-[0045D] {#pl.29.0045d}
+[45D] {#pl.29.45d}
 [ Cap. VI.] Factum est autem cum cessassent loqui, indignatus Holofernes vehementer, dixit ad Achior: Quoniam prophetasti 27 nobis dicens, quod genus Israel defendatur a Deo suo, ut ostendam tibi quoniam non est Deus, nisi Nabuchodonosor: cum percusserimus eos omnes, sicut hominem unum, tunc et ipse cum illis Assyriorum gladio interibis, et omnis Israel tecum perditione disperiet: et probabis quoniam Nabuchodonosor dominus sit universae terrae: tuncque gladius militiae meae transiet per latera tua, et confixus cades inter vulneratos Israel, et non respirabis ultra, donec extermineris cum illis. Porro autem si prophetiam tuam veram existimas, non concidat vultus tuus, et pallor, qui faciem tuam obtinet [ Al. obtinuit], abscedat a te, si verba mea haec putas impleri non posse. Ut autem noveris quia simul cum illis haec experieris, ecce ex hac hora illorum populo sociaberis, ut, dum dignas mei gladii poenas exceperint, ipse simul ultioni subjaceas.
 
 
-[0046A] {#pl.29.0046a}
+[46A] {#pl.29.46a}
 Tunc Holofernes praecepit servis suis ut comprehenderent Achior, et perducerent eum in Bethuliam, et traderent eum in manus filiorum Israel. Et accipientes eum servi Holofernis, profecti sunt per campestria: sed cum appropinquassent ad montana, exierunt contra eos fundibularii. Illi autem divertentes a latere montis, ligaverunt Achior ad arborem manibus et pedibus, et sic vinctum 28 restibus dimiserunt eum, et reversi sunt ad dominum suum.
 
 
-[0046B] {#pl.29.0046b}
+[46B] {#pl.29.46b}
 Porro filii Israel descendentes de Bethulia, venerunt ad eum: quem solventes duxerunt ad Bethuliam, atque in medium populi illum statuentes, percunctati sunt quid rerum esset, quod illum vinctum Assyrii reliquissent. In diebus illis erant illic principes, Ozias filius Micha de tribu Simeon, et Charmi, qui et Gothoniel. In medio itaque seniorum, et in conspectu omnium, Achior dixit omnia quae locutus ipse fuerat ab Holoferne interrogatus: qualiter populus Holofernis voluisset propter hoc verbum interficere eum, et quemadmodum ipse Holofernes iratus jusserit eum Israelitis hac de causa tradi: ut, dum vicerit filios Israel, tunc et ipsum Achior diversis jubeat interire suppliciis, propter hoc quod dixisset: Deus coeli defensor eorum est. Cumque Achior universa haec exposuisset, omnis populus cecidit in faciem, adorantes Dominum, et communi lamentatione et fletu unanimes preces suas Domino effuderunt, dicentes: Domine Deus coeli et terrae, et intuere superbiam eorum, et respice ad nostram humilitatem, et faciem sanctorum tuorum attende, et ostende quoniam non derelinquis praesumentes de te: et praesumentes de se, et de sua virtute gloriantes, humilias. Finito itaque fletu, et per totam diem oratione populorum completa, consolati sunt Achior, dicentes: Deus patrum nostrorum, cujus tu virtutem praedicasti, ipse tibi hanc dabit vicissitudinem, ut eorum magis tu interitum videas. Cum vero Dominus Deus noster dederit hanc libertatem servis suis, sit et tecum Deus in medio nostri: 29 ut sicut placuerit tibi, ita cum tuis omnibus converseris nobiscum. Tunc Ozias, finito consilio, suscepit eum in domum suam, et fecit ei coenam magnam. Et vocatis omnibus presbyteris, simul expleto jejunio refecerunt. Postea vero convocatus est omnis populus, et per totam noctem intra ecclesiam oraverunt, petentes auxilium a Deo Israel.
 
 
-[0047A] {#pl.29.0047a}
+[47A] {#pl.29.47a}
 [ Cap. VII.] Holofernes autem altera die praecepit exercitibus suis, ut ascenderent contra Bethuliam. Erant autem pedites bellatorum centum viginti millia, et equites viginti duo millia, praeter praeparationes virorum illorum, quos occupaverat captivitas, et abducti fuerant de provinciis et urbibus universae juventutis. Omnes paraverunt se pariter ad pugnam contra filios Israel, et venerunt per crepidinem montis usque ad apicem, qui respicit super Dothain, a loco qui dicitur 30 Bolma, usque ad Chelmon qui est contra Esdrelon.
 
 
-[0047B] {#pl.29.0047b}
+[47B] {#pl.29.47b}
 Filii autem Israel ut viderunt multitudinem illorum, prostraverunt se super terram, mittentes cinerem super capita sua, unanimes orantes, ut Deus Israel misericordiam suam ostenderet super populum suum. Et assumentes arma sua bellica, sederunt per loca, quae ad angusti itineris tramitem dirigunt inter montosa [ Al. montuosa], et erant custodientes ea tota die ac nocte.
 Porro Holofernes, dum circuit per gyrum, reperit quod fons, qui influebat, aquae ductum illorum a parte australi extra civitatem dirigeret: et incidi praecepit aquae ductum illorum. Erant tamen non longe a muris fontes, ex quibus furtim videbantur haurire aquam, ad refocillandum potius quam ad potandum.
 
 
-[0047C] {#pl.29.0047c}
+[47C] {#pl.29.47c}
 Sed filii Ammon et Moab accesserunt ad Holofernem, dicentes: Filii Israel, non in lancea nec in sagitta confidunt, sed montes defendunt illos, et 31 muniunt illos colles in praecipitio constituti. Ut ergo sine congressione pugnae possis superare eos, pone custodes fontium, ut non hauriant 32 aquam ex eis, et sine gladio interficies eos, vel certe fatigati tradent civitatem suam, quam putant in montibus positam superari non posse. Et placuerunt verba haec coram Holoferne, et coram satellitibus ejus, et constituit per gyrum centenarios per singulos fontes. Cumque ista custodia per dies viginti fuisset expleta, defecerunt cisternae, et collectiones aquarum, omnibus habitantibus Bethuliam [ Al. inhabitantibus in Bethulia], ita ut non essent intra civitatem unde satiarentur vel una die, quoniam ad mensuram dabatur populis aqua quotidie.
 
 
-[0047D] {#pl.29.0047d}
+[47D] {#pl.29.47d}
 Tunc ad Oziam congregati omnes viri, feminaeque, juvenes et parvuli, omnes simul una voce dixerunt: Judicet Deus inter nos et te, quoniam fecisti in nos mala, nolens loqui pacifice cum Assyriis, et propter hoc vendidit nos Deus in manibus eorum. Et ideo non est qui adjuvet, cum prosternamur ante oculos eorum in siti et perditione magna. Et nunc congregate universos qui in civitate sunt, ut sponte tradamus nos omnes populo Holofernis. Melius est enim ut captivi benedicamus Dominum, viventes, quam moriamur, et simus opprobrium omni carni, cum viderimus uxores nostras, et infantes nostros, mori ante oculos nostros. Contestamur hodie coelum et terram, et Deum patrum nostrorum, qui ulciscitur nos secundum peccata nostra, ut jam tradatis civitatem in manu militiae Holofernis, et sit finis noster brevis in ore gladii, qui longior efficitur in ariditate sitis. Et cum haec dixissent, factus est fletus et ululatus magnus in ecclesia ab omnibus, et per multas horas una voce clamaverunt ad Deum, dicentes: Peccavimus cum patribus nostris, injuste egimus, iniquitatem fecimus. Tu, quia pius es, miserere nostri, aut in tuo flagello vindica iniquitates nostras, et noli tradere 33 confitentes te, populo qui ignorat te, ut non dicant inter gentes: Ubi est Deus eorum? Et cum fatigati his clamoribus, et his fletibus lassati siluissent, exsurgens Ozias infusus lacrymis, dixit: Aequo animo estote, fratres, et hos quinque dies exspectemus a Domino misericordiam. Forsitan enim indignationem suam abscindet, et dabit gloriam nomini suo. Si autem transactis quinque diebus non venerit adjutorium, faciemus haec verba, quae locuti estis.
 
 
-[0048B] {#pl.29.0048b}
+[48B] {#pl.29.48b}
 [ Cap. VIII.] Et factum est, cum audisset haec verba Judith vidua, quae erat filia Merari, filii Idox, filii Joseph, filii Oziae, filii Elai, filii Jamnor, filii Gedeon, filii Raphaim, filii Achitob, filii Melchiae, filii Enan, filii Nathaniae, filii Salathiel, filii Simeon, filii Ruben: et vir ejus Manasses, qui mortuus est in diebus messis hordeaceae: instabat enim super alligantes manipulos in campo, et venit aestus super caput ejus, et mortuus est in Bethulia civitate sua, et sepultus est illic cum patribus suis. Erat autem Judith relicta ejus vidua jam annis tribus, et mensibus sex. Et in superioribus domus suae fecit sibi secretum cubiculum, in quo cum puellis suis clausa morabatur, et habens super lumbos suos cilicium, jejunabat omnibus diebus vitae suae, praeter sabbata, et neomenias et festa domus Israel. Erat autem eleganti aspectu nimis, cui vir suus reliquerat divitias multas, et familiam copiosam, ac possessiones armenti boum et gregibus ovium plenas. Et erat haec in 34 omnibus famosissima, quoniam timebat Dominum valde, nec erat qui loqueretur de illa verbum malum.
 
 
-[0048D] {#pl.29.0048d}
+[48D] {#pl.29.48d}
 Haec itaque cum audisset, quoniam Ozias promisisset quod transacto quinto die traderet civitatem: misit ad presbyteros Chabri et Charmi. Et venerunt ad illam, et dixit illis: quod est hoc verbum, in quo censentit Ozias, ut tradat civitatem Assyriis, si intra quinque dies non venerit vobis adjutorium? Et qui estis vos, qui tentatis Dominum? Non est iste sermo, qui misericordiam 35 provocet, sed potius qui iram excitet, et furorem accendat. Posuistis vos tempus miserationis Domini, et in arbitrium vestrum, diem constituistis ei. Sed quia patiens Dominus est, in hoc ipso poeniteamus, et indulgentiam ejus fusis lacrymis postulemus: non enim quasi homo, sic Deus comminabitur, neque sicut filius hominis ad iracundiam inflammabitur. Et ideo humiliemus illi animas nostras, et in spiritu constituti humiliato, servientes illi, dicamus flentes Domino, ut secundum voluntatem suam sic faciat nobiscum misericordiam suam: ut sicut conturbatum est cor nostrum in superbia eorum, ita etiam de nostra humilitate gloriemur: quoniam non sumus secuti peccata patrum nostrorum, qui dereliquerunt Deum suum, et adoraverunt deos alienos, pro quo scelere dati sunt in gladium, et in rapinam, et in confusionem inimicis suis: nos autem alterum Deum nescimus praeter ipsum: exspectemus humiles consolationem ejus, et exquiret sanguinem nostrum de afflictionibus inimicorum nostrorum, et humiliabit omnes gentes, quaecumque insurgunt contra nos, et faciet illas sine honore Dominus Deus noster. Et nunc, fratres, quoniam vos estis presbyteri in populo Dei, et ex vobis pendet anima illorum, ad eloquium vestrum corda eorum erigite, ut memores sint, quia tentati sunt patres nostri, ut probarentur, si vere colerent Deum suum. Memores esse debent, quomodo pater noster Abraham tentatus est, et per multas tribulationes probatus, Dei amicus effectus est. Sic Isaac, sic Jacob, sic Moses, et omnes qui placuerunt Deo, per multas tribulationes transierunt fideles. Illi autem, qui tentationes non susceperunt cum timore Domini, et impatientiam suam et improperium murmurationis suae contra Dominum protulerunt, exterminati sunt ab exterminatore, et a serpentibus perierunt. Et nos ergo non ulciscamur nos pro his quae patimur, sed reputantes peccatis nostris haec ipsa supplicia minora esse, flagella Domini, quibus quasi servi corripimur, ad emendationem, et non ad perditionem nostram evenisse credamus.
 
 
-[0049C] {#pl.29.0049c}
+[49C] {#pl.29.49c}
 Et dixerunt illi Ozias, et presbyteri: Omnia quae locuta es, vera sunt, et non est in sermonibus tuis ulla reprehensio. Nunc ergo ora pro nobis, quoniam mulier sancta es, et timens Deum. Et dixit illis Judith. Sicut quod potui loqui, Dei esse cognoscitis: ita quod facere disposui, probate si ex Deo est et orate, ut firmum faciat Deus consilium meum. Stabitis vos ad portam nocte ista, et ego exeam cum abra mea: et orate, ut sicut dixistis, in diebus quinque respiciat Dominus populum suum Israel. Vos autem nolo ut scrutemini actum meum, et usquedum renuntiem vobis, nihil aliud fiat, nisi oratio pro me ad Dominum Deum nostrum. Et dixit ad eam Ozias princeps 36 Juda: Vade in pace, et Dominus sit tecum in ultionem inimicorum nostrorum. Et revertentes abierunt.
 
 
-[0050A] {#pl.29.0050a}
+[50A] {#pl.29.50a}
 [ Cap. IX.] Quibus 37 abscedentibus, Judith ingressa est oratorium suum: et induens se cilicio, posuit cinerem super caput suum: et prosternens se Domino, clamabat ad Dominum, dicens: Domine Deus patris mei Simeon, qui dedisti illi gladium in defensionem alienigenarum, qui violatores exstiterunt in coinquinatione sua, et denudaverunt femur virginis in confusionem: et dedisti mulieres illorum in praedam, et filias illorum in captivitatem; et omnem praedam in divisionem servis tuis, qui zelaverunt zelum tuum: subveni, quaeso te, Domine Deus meus, mihi viduae. Tu enim fecisti priora, et illa post illa cogitasti: et hoc factum est quod ipse voluisti. Omnes enim viae tuae paratae sunt, et tua judicia in tua providentia posuisti. Respice castra Assyriorum nunc, sicut tunc castra Aegyptiorum videre dignatus es, quando post servos tuos armati currebant, confidentes in quadrigis, et in equitatu suo, et in multitudine bellatorum. Sed aspexisti super castra eorum, et tenebrae fatigaverunt eos. Tenuit pedes eorum abyssus, et aquae operuerunt eos. Sic fiant et isti, Domine, qui confidunt in multitudine sua, et in curribus suis, et in contis, 38 et in scutis, et in sagittis suis, et in lanceis gloriantur, et nesciunt, quia tu ipse es Deus noster, qui conteris bella ab initio, et Dominus nomen est tibi. Erige brachium tuum sicut ab initio, et allide virtutem illorum in virtute tua: cadat virtus eorum in iracundia tua, qui promittunt se violare sancta tua, et polluere tabernaculum 39 nominis tui, et dejicere gladio suo cornu altaris tui. Fac, Domine, ut gladio proprio ejus superbia amputetur: capiatur laqueo oculorum suorum in me, et percuties eum ex labiis charitatis meae. Da mihi in animo constantiam, ut contemnam illum; et virtutem, ut evertam illum. Erit enim hoc memoriale nominis tui, cum manus feminae dejecerit eum. Non enim in multitudine est virtus tua, Domine, neque in equorum viribus voluntas tua est, nec superbi ab initio placuerunt tibi: sed humilium et mansuetorum semper tibi placuit deprecatio. Deus coelorum, creator aquarum, et Dominus totius creaturae, exaudi me miseram deprecantem, et de tua misericordia praesumentem. Memento, Domine, testamenti tui, et da verbum in ore meo, et in corde meo consilium corrobora, ut domus tua in sanctificatione tua permaneat: et omnes gentes agnoscant, quia tu es Deus, et non est alius praeter te.
 
 
-[0050D] {#pl.29.0050d}
+[50D] {#pl.29.50d}
 [ Cap. X.] Factum est autem, cum cessasset clamare ad Dominum, surrexit de loco in quo jacuerat prostrata ad Dominum. Vocavitque abram suam, et descendens in domum suam, abstulit a se cilicium, et exuit se vestimentis viduitatis suae, et lavit corpus suum, et unxit se 40 myro optimo, et discriminavit crinem capitis sui, et imposuit mitram super caput suum et induit se vestimentis jucunditatis suae, induitque sandalia pedibus suis; assumpsitque dextraliola, et 41 lilia, et inaures, et annulos, et omnibus ornamentis suis ornavit se. Cui etiam Dominus contulit splendorem, quoniam omnis ista compositio, non ex libidine, sed ex virtute pendebat: et ideo Dominus hanc 42 in illam pulchritudinem ampliavit, ut incomparabili decore omnium oculis appareret. Imposuit itaque abrae suae ascoperam vini, et vas olei, et polentam, et palathas, et panes, et caseum, et profecta est.
 
 
-[0051A] {#pl.29.0051a}
+[51A] {#pl.29.51a}
 Cumque venissent ad portam civitatis, invenerunt exspectantem Oziam et presbyteros civitatis. Qui cum vidissent eam, stupentes mirati sunt nimis pulchritudinem ejus. Nihil tamen interrogantes eam, dimiserunt transire, dicentes: Deus patrum nostrorum det tibi gratiam, et omne consilium tui cordis sua virtute corroboret, ut glorietur super te Jerusalem, et sit nomen tuum in numero sanctorum et justorum. Et dixerunt hi qui illic erant omnes una voce: Fiat, fiat. Judith vero orans Dominum, transivit 43 per portas et ipsa et abra ejus.
 
 
-[0051B] {#pl.29.0051b}
+[51B] {#pl.29.51b}
 Factum est autem, cum descenderet montem, circa ortum diei, occurrerunt ei exploratores Assyriorum, et tenuerunt eam, dicentes: Unde venis? aut quo vadis? Quae respondit: Filia sum Hebraeorum, ideo ego fugi a facie eorum, quoniam futurum agnovi, quod dentur vobis in depraedationem, pro eo quod contemnentes vos, noluerunt ultro tradere seipsos, ut invenirent misericordiam in conspectu vestro. Hac de causa cogitavi mecum dicens: Vadam ad faciem principis Holofernis, ut indicem illi secreta illorum, et ostendam illi quo aditu possit obtinere eos, ita ut non cadat vir unus de exercitu ejus.
 
 
-[0051C] {#pl.29.0051c}
+[51C] {#pl.29.51c}
 Et cum audissent viri illi verba ejus, considerabant faciem ejus, et erat in oculis eorum stupor, quoniam pulchritudinem ejus mirabantur nimis. Et dixerunt ad eam: Conservasti animam tuam, eo quod tale reperisti consilium, ut descenderes ad dominum nostrum. Hoc autem scias, quoniam cum steteris in conspectu ejus, bene tibi faciet, et eris gratissima in corde ejus. Duxeruntque illam ad tabernaculum Holofernis, annuntiantes eam.
 Cumque intrasset ante faciem ejus, statim captus est in suis oculis Holofernes. Dixeruntque ad eum satellites ejus: Quis contemnat populum Hebraeorum, qui tam decoras mulieres habet, ut non pro his merito pugnare contra eos debeamus?
 
 
-[0052A] {#pl.29.0052a}
+[52A] {#pl.29.52a}
 Videns itaque Judith Holofernem sedentem in conopeo, quod erat ex purpura, et auro, et smaragdo, et lapidibus pretiosis intextum: et cum in faciem ejus intendisset, adoravit eum, prosternens se super terram. Et elevaverunt eam servi Holofernis, jubente domino suo.
 [ Cap. XI.] Tunc Holofernes dixit ei: Aequo animo esto, et noli pavere in corde tuo; quoniam ego numquam nocui 44 viro, qui voluit servire Nabuchodonosor regi. Populus autem tuus, si non contempsisset me, non levassem lanceam meam super eum. Nunc autem dic mihi, qua ex causa recessisti ab illis, et placuit tibi ut venires ad nos?
 
 
-[0052B] {#pl.29.0052b}
+[52B] {#pl.29.52b}
 Et dixit illi Judith: Sume verba ancillae tuae, quoniam si secutus fueris verba ancillae tuae, perfectam rem faciet Dominus tecum. Vivit enim Nabuchodonosor rex terrae, et Vivit virtus ejus, quae est in te ad correptionem omnium animarum errantium: quoniam non solum homines serviunt illi per te, sed et bestiae agri obtemperant illi. Nuntiatur enim animi tui industria universis gentibus, et indicatum est omni saeculo, quoniam tu solus bonus et potens es in omni regno ejus, et disciplina tua omnibus provinciis praedicatur. Nec hoc latet, quod locutus est Achior; nec illud ignoratur, quod ei jusseris evenire. Constat enim, Deum nostrum sic peccatis offensum, ut mandaverit per prophetas suos ad populum, quod tradat eum pro peccatis suis. Et quoniam sciunt se offendisse Deum suum filii Israel, tremor tuus super ipsos est. Insuper etiam fames invasit eos, et ab ariditate aquae jam inter mortuos computantur. Denique hoc ordinant, ut interficiant pecora sua, et bibant sanguinem eorum: et sancta Domini Dei sui, quae praecepit Deus non contingi, in frumento, vino, et oleo, haec cogitaverunt impendere, et volunt consumere quae nec manibus deberent contingere: ergo quoniam haec faciunt, certum est quod in perditionem dabuntur. Quod ego ancilla tua cognoscens, fugi ab illis, et misit me Dominus haec ipsa nuntiare tibi. Ego enim ancilla tua Deum colo, etiam nunc apud te: et exiet ancilla tua, et orabo Deum, et dicet mihi quando eis reddat peccatum suum, et veniens nuntiabo tibi, ita ut ego adducam te per mediam Jerusalem, et habebis omnem populum Israel, sicut oves, quibus non est pastor, et non latrabit vel unus canis contra te: quoniam haec mihi dicta sunt per providentiam Dei. Et quoniam iratus est illis Deus, haec ipsa missa sum nuntiare tibi.
 
 
-[0053A] {#pl.29.0053a}
+[53A] {#pl.29.53a}
 Placuerunt autem omnia verba haec coram Holoferne et coram pueris ejus, et mirabantur sapientiam ejus, et dicebant alter ad alterum: Non est talis mulier super terram in aspectu, in pulchritudine, et in sensu verborum. Et dixit ad illam Holofernes: Benefecit Deus, qui misit te ante populum, ut des illum tu in manibus nostris: et quoniam bona est promissio tua, si fecerit mihi hoc Deus, et tu in domo Nabuchodonosor magna eris, et nomen tuum nominabitur in universa terra.
 
 
-[0053B] {#pl.29.0053b}
+[53B] {#pl.29.53b}
 [ Cap. XII.] Tunc jussit eam introire ubi repositi erant thesauri ejus, et jussit illic manere eam, et constituit quid daretur illi de convivio suo. Cui respondit Judith, et dixit: Nunc non potero manducare ex his quae mihi praecipis tribui, ne veniat super me offensio: ex his autem, quae mihi detuli, manducabo. Cui Holophernes ait: Si defecerint tibi ista, quae tecum detulisti, quid faciemus tibi? Et dixit Judith: Vivit anima tua, domine meus, quoniam non expendet omnia haec ancilla tua, donec faciat Deus in manu mea haec quae cogitavi.
 Et 45 induxerunt illam servi ejus in tabernaculum, quod praeceperat. Et petiit dum introiret, ut daretur ei copia nocte et ante lucem egrediendi foras ad orationem, et deprecandi Dominum. Et praecepit cubiculariis suis, ut sicut placeret illi, exiret et introiret ad adorandum Deum suum, per triduum: et exibat noctibus in vallem Bethuliae, et baptizabat se in fonte aquae. Et ut ascendebat, orabat Dominum Deum Israel, ut dirigeret viam ejus ad liberationem populi sui. Et introiens, munda manebat in tabernaculo, usque dum acciperet escam suam in vespere.
 
 
-[0053C] {#pl.29.0053c}
+[53C] {#pl.29.53c}
 Et factum est, in quarto die Holofernes fecit coenam servis suis, et dixit ad Vagao eunuchum suum: Vade, et suade Hebraeam illam, ut sponte consentiat habitare mecum. Foedum est enim apud Assyrios, si femina irrideat virum, agendo ut immunis ab eo transeat.
 
 
-[0053D] {#pl.29.0053d}
+[53D] {#pl.29.53d}
 Tunc introivit Vagao 46 ad Judith, et dixit: Non vereatur bona puella introire ad dominum meum, ut honorificetur ante faciem ejus, ut manducet cum eo, et bibat vinum in jucunditate. Cui Judith respondit: Quae ego sum, ut contradicam domino meo? Omne quod erit ante oculos ejus bonum et optimum, faciam. Quidquid autem illi placuerit, hoc mihi erit optimum omnibus diebus vitae meae.
 Et surrexit, et ornavit se vestimento suo, et ingressa stetit ante faciem ejus. Cor autem Holofernis concussum est: erat enim ardens in concupiscentia ejus. Et dixit ad eam Holofernes: Bibe nunc, et accumbe in jucunditate, quoniam invenisti gratiam coram me. Et dixit Judith: Bibam, domine, quoniam magnificata est anima mea hodie prae omnibus diebus meis. Et accepit, et manducavit, et bibit coram ipso, ea quae paraverat illi ancilla ejus. Et jucundus factus est Holofernes ad eam, bibitque vinum multum nimis, quantum numquam biberat in vita sua.
 
 
-[0054A] {#pl.29.0054a}
+[54A] {#pl.29.54a}
 [ Cap. XIII.] Ut autem sero factum est, festinaverunt servi illius ad hospitia sua, et conclusit Vagao ostia cubiculi, et abiit. Erant autem omnes fatigati a vino: eratque Judith sola in cubiculo. Porro Holofernes jacebat in lecto, nimia ebrietate sopitus. Dixitque Judith puellae suae ut staret foris ante cubiculum, et observaret.
 
 
-[0054B] {#pl.29.0054b}
+[54B] {#pl.29.54b}
 Stetitque Judith ante lectum, orans cum lacrymis, et labiorum motu in silentio, dicens: Confirma me, Domine Deus Israel, et respice in hac hora ad opera manuum mearum, ut, sicut promisisti, Jerusalem civitatem tuam erigas; et hoc, quod credens per te posse fieri, 47 cogitavi, perficiam. Et cum haec dixisset, accessit ad columnam, quae erat ad caput lectuli ejus, et pugionem ejus, qui in ea ligatus pendebat, exsolvit. Cumque evaginasset illum, apprehendit comam capitis ejus, et ait: Confirma me, Domine Deus in hac hora. Et percussit bis in cervicem ejus, et abscidit caput ejus, et abstulit conopeum ejus a columnis, et evolvit corpus ejus truncum. Et post pusillum exivit, et tradidit caput Holofernis ancillae suae, et jussit ut mitteret illud in peram suam.
 
 
-[0054C] {#pl.29.0054c}
+[54C] {#pl.29.54c}
 Et exierunt duae, secundum consuetudinem suam, quasi ad orationem, et transierunt castra, et gyrantes vallem, venerunt ad portam civitatis. Et dixit Judith a longe custodibus murorum: Aperite portas, quoniam nobiscum est Deus, qui fecit 48 virtutem in Israel.
 Et factum est, cum audissent viri vocem ejus, vocaverunt presbyteros civitatis. Et concurrerunt ad eam omnes, a minimo usque ad maximum: quoniam sperabant [ Al. sperarant] eam jam non esse venturam. Et accendentes luminaria, congyra verunt circa eam universi: illa autem ascendens in eminentiorem locum, jussit fieri silentium. Cumque omnes tacuissent, dixit Judith: Laudate Dominum Deum nostrum, qui non deseruit sperantes in se: et in me ancilla sua adimplevit misericordiam suam, quam promisit domui Israel: et interfecit in manu mea hostem populi sui hac nocte. Et proferens de pera caput Holofernis, ostendit illis, dicens: Ecce caput Holofernis, principis militiae Assyriorum, et ecce conopeum illius, in quo recumbebat in ebrietate sua, ubi per manum feminae percussit illum Dominus Deus noster. Vivit autem ipse Dominus, quoniam custodivit me angelus ejus, et hinc euntem, et ibi commorantem, et inde huc revertentem, et non permisit me Dominus ancillam suam coinquinari, sed sine pollutione peccati revocavit me vobis gaudentem in victoria sua, in evasione mea, et in liberatione vestra. 49 Confitemini illi omnes, quoniam bonus, quoniam in saeculum misericordia ejus.
 
 
-[0055A] {#pl.29.0055a}
+[55A] {#pl.29.55a}
 Universi autem adorantes Dominum, dixerunt ad eam: Benedixit te Dominus in virtute sua, quia per te ad nihilum redegit inimicos nostros. Porro Ozias, princeps populi Israel, dixit ad eam: Benedicta es tu filia a Domino Deo excelso, prae omnibus mulieribus super terram. Benedictus Dominus, qui creavit coelum et terram, qui te direxit in vulnera capitis principis inimicorum nostrorum: quia hodie nomen tuum ita magnificavit, ut non recedat laus tua de ore hominum, qui memores fuerint virtutis Domini in aeternum, pro quibus non pepercisti animae tuae, propter angustias et tribulationem generis tui, sed subvenisti ruinae ante conspectum Dei nostri. Et dixit omnis populus: Fiat, fiat.
 
 
-[0055B] {#pl.29.0055b}
+[55B] {#pl.29.55b}
 Porro Achior vocatus venit, et dixit ei Judith: Deus Israel, cui tu testimonium dedisti quod ulciscatur se de inimicis suis, ipse caput omnium incredulorum incidit hac nocte in manu mea. Et ut probes quia ita est, ecce caput Holofernis, qui in contemptu superbiae suae Deum Israel contempsit, et tibi interitum minabatur, dicens: Cum captus fuerit populus Israel, gladio perforari praecipiam latera tua. Videns autem Achior caput Holofernis, angustiatus prae pavore, cecidit in faciem suam super terram, et aestuavit anima ejus; postea vero quam, resumpto spiritu, recreatus est, procidit ad pedes ejus, et adoravit eam, et dixit: Benedicta tu a Deo tuo in omni tabernaculo Jacob, quoniam in omni gente, quae audierit nomen tuum, magnificabitur super te Deus Israel.
 
 
-[0055C] {#pl.29.0055c}
+[55C] {#pl.29.55c}
 [ Cap. XIV.] Dixit autem Judith ad omnem populum: Audite me, fratres, suspendite caput hoc super muros nostros: et erit, cum exierit sol accipiat unusquisque arma sua, et exite cum impetu, non ut descendatis deorsum, sed quasi impetum facientes. Tunc exploratores necesse erit ut fugiant ad principem suum 50 excitandum ad pugnam Cumque duces eorum cucurrerint ad tabernaculum Holofernis, et invenerint eum truncum in suo sanguine volutatum, decidet super eos timor. [ Al. tremor.] Cumque cognoveritis fugere eos, ite post illos securi, quoniam Dominus conteret eos sub pedibus vestris.
 
 
-[0055D] {#pl.29.0055d}
+[55D] {#pl.29.55d}
 Tunc Achior videns virtutem, quam fecit Deus Israel [ Al. in Israel], relicto gentilitatis ritu, credidit Deo, et circumcidit carnem praeputii sui, et appositus est ad populum 51 Israel, et omnis successio generis ejus usque in hodiernum diem.
 
 
-[0056A] {#pl.29.0056a}
+[56A] {#pl.29.56a}
 Mox autem ut ortus est dies, suspenderunt super muros caput Holofernis, accepitque unusquisque vir arma sua, et egressi sunt cum grandi strepitu et ululatu. Quod videntes exploratores, ad tabernaculum Holofernis cucurrerunt. Porro hi qui in tabernaculo erant, venientes, et ante ingressum cubiculi perstrepentes, excitandi gratia, inquietudinem arte moliebantur, ut non ab excitantibus, sed a sonantibus Holofernes evigilaret. Nullus enim audebat cubiculum virtutis Assyriorum pulsando aut intrando aperire. Sed cum venissent ejus duces ac tribuni, et universi majores exercitus 52 regis Assyriorum, dixerunt cubiculariis: Intrate, et excitate illum, quoniam egressi mures de cavernis suis, ausi sunt provocare nos ad praelium.
 
 
-[0056B] {#pl.29.0056b}
+[56B] {#pl.29.56b}
 Tunc ingressus Vagao cubiculum ejus, stetit ante cortinam, et plausum fecit manibus suis: suspicabatur enim illum cum Judith dormire. Sed cum nullum motum jacentis sensu aurium caperet, accessit proximans ad cortinam, et elevans eam, vidensque cadaver absque capite Holofernis in suo sanguine tabefactum jacere super terram, exclamavit voce magna cum fletu, et scidit vestimenta sua. Et ingressus tabernaculum Judith, non invenit eam, et exsiliit foras ad populum, et dixit: Una mulier Hebraea fecit confusionem in domo regis Nabuchodonosor: ecce enim Holofernes jacet in terra, et caput ejus non est in illo.
 
 
-[0056C] {#pl.29.0056c}
+[56C] {#pl.29.56c}
 Quod cum audissent principes virtutis Assyriorum, sciderunt omnes vestimenta sua, et intolerabilis timor et tremor cecidit super eos, et turbati sunt animi eorum valde. Et factus est clamor incomparabilis in 53 medio castrorum eorum.
 [ Cap. XV.] Cumque omnis exercitus decollatum Holofernem audisset, fugit mens et consilium ab eis, et solo tremore et metu agitati, fugae praesidium sumunt: ita ut nullus loqueretur cum proximo suo, sed 54 inclinato capite, relictis omnibus, evadere festinabant Hebraeos, quos armatos super se venire 55 audiebant, fugientes per vias camporum et semitas collium.
 
 
-[0056D] {#pl.29.0056d}
+[56D] {#pl.29.56d}
 Videntes itaque filii Israel fugientes, secuti sunt illos. Descenderuntque clangentes tubis, et ululantes post ipsos. Et quoniam Assyrii non adunati, in fugam ibant praecipites: filii autem Israel uno agmine persequentes, debilitabant omnes, quos invenire potuissent.
 
 
-[0057A] {#pl.29.0057a}
+[57A] {#pl.29.57a}
 Misit itaque Ozias nuntios per omnes civitates et regiones Israel. Omnis itaque regio, 56 omnisque urbs, electam juventutem armatam misit post eos, et persecuti sunt eos in ore gladii quousque venirent ad extremitatem finium suorum. Reliqui autem qui erant in Bethulia, ingressi sunt castra Assyriorum, et praedam, quam fugientes Assyrii reliquerant, abstulerunt, et 57 onustati sunt valde. Hi vero, qui victores reversi sunt ad Bethuliam, omnia quae erant illorum, attulerunt secum, ita ut non esset numerus in pecoribus, et jumentis, et universis mobilibus eorum, ut a minimo usque ad maximum omnes divites fierent de praedationibus eorum.
 Joacim autem, summus pontifex, de Jerusalem venit in Bethuliam cum universis presbyteris suis, ut videret Judith. Quae cum exisset ad illum, benedixerunt eam omnes una voce, dicentes: Tu gloria Jerusalem, tu laetitia Israel, tu honorificentia populi nostri: quia fecisti viriliter, et 58 confortatum est cor tuum, eo quod castitatem amaveris, et post virum tuum, alterum nescieris: ideo et manus Domini confortavit te, et 59 ideo eris benedicta in aeternum. Et dixit omnis populus: Fiat, fiat.
 
 
-[0057B] {#pl.29.0057b}
+[57B] {#pl.29.57b}
 Per dies autem triginta, vix collecta sunt spolia Assyriorum a populo Israel. Porro autem universa, quae Holofernis peculiaria fuisse probata sunt, dederunt Judith in auro, et argento, et vestibus, et gemmis, et omni supellectili, et tradita sunt omnia illi a populo. Et omnes populi gaudebant cum mulieribus, et virginibus, et juvenibus, in organis, et citharis.
 
 
-[0057C] {#pl.29.0057c}
+[57C] {#pl.29.57c}
 Tunc cantavit canticum hoc Domino Judith, dicens:
 [ Cap. XVI.] Incipite Domino in tympanis, cantate Domino in cymbalis, modulamini illi psalmum novum, exaltate et invocate nomen ejus.
 Dominus conterens bella, Dominus nomen est illi.
@@ -238,12 +237,12 @@ Venit Assur ex montibus ab aquilone in multitudine fortitudinis suae: cujus mult
 Dixit se incensurum fines meos, et juvenes meos occisurum gladio, infantes meos dare in praedam, et virgines in captivitatem.
 
 
-[0057D] {#pl.29.0057d}
+[57D] {#pl.29.57d}
 Dominus autem omnipotens nocuit eum, et tradidit eum in manus [ Al. manibus] feminae, et confodit eum.
 Non enim cecidit potens eorum a juvenibus, nec filii Titan percusserunt eum, nec excelsi gigantes 60 opposuerunt se illi, sed Judith filia Merari in specie faciei suae dissolvit eum.
 
 
-[0058A] {#pl.29.0058a}
+[58A] {#pl.29.58a}
 Exuit enim se vestimento viduitatis, et induit se vestimento laetitiae in 61 exsultatione filiorum Israel:
 Unxit faciem suam unguento, et colligavit cincinnos suos mitra, 62 accepit stolam novam ad decipiendum illum.
 Sandalia ejus rapuerunt oculos ejus, pulchritudo ejus captivam fecit animam ejus, amputavit pugione cervicem ejus.
@@ -251,7 +250,7 @@ Horruerunt Persae constantiam ejus, et Medi audaciam ejus.
 Tunc ululaverunt castra Assyriorum, quando apparuerunt humiles mei, arescentes in siti.
 
 
-[0058B] {#pl.29.0058b}
+[58B] {#pl.29.58b}
 Filii puellarum compunxerunt eos, et sicut pueros fugientes occiderunt eos: perierunt in praelio a facie Domini 63 Dei mei.
 Hymnum cantemus Domino, hymnum novum cantemus Deo nostro.
 Adonai, Domine magnus es tu, et praeclarus in virtute 64 tua, et quem superare nemo potest.
@@ -260,20 +259,20 @@ Montes a fundamentis movebuntur cum aquis: petrae, sicut cera, liquescent ante f
 Qui autem timent te, magni erunt apud te per omnia.
 
 
-[0058C] {#pl.29.0058c}
+[58C] {#pl.29.58c}
 Vae genti insurgenti super genus meum: Dominus enim omnipotens vindicabit in eis, in die judicii visitabit illos.
 Dabit enim [ Al. tac. enim] ignem, et vermes in carnes eorum, ut urantur, et sentiant usque in sempiternum.
 Et factum est post haec, omnis populus post victoriam venit in Jerusalem adorare Dominum: et mox ut purificati sunt, obtulerunt omnes holocausta, et vota, et repromissiones suas. Porro Judith, universa vasa 65 bellica Holofernis, quae dedit illi populus, et conopeum, quod ipsa sustulerat de cubili ipsius, obtulit in anathema oblivionis. Erat autem populus jucundus secundum faciem sanctorum, et per tres menses gaudium hujus victoriae celebratum est cum Judith.
 
 
-[0058D] {#pl.29.0058d}
+[58D] {#pl.29.58d}
 Post dies autem illos unusquisque rediit in 66 domum suam, et Judith magna facta est in Bethulia, et praeclarior erat universae terrae Israel. Erat etiam virtuti castitas adjuncta, ita ut non cognosceret virum omnibus diebus vitae suae, ex quo defunctus est Manasses vir ejus. Erat autem diebus festis procedens cum magna gloria. Mansit autem in domo viri sui annos centum quinque, et dimisit Abram suam liberam, et defuncta est ac sepulta cum viro suo in Bethulia. Luxitque illam omnis populus diebus septem. In omni autem spatio vitae ejus non fuit, qui perturbaret Israel, et post mortem ejus annis multis.
 
 
-[0060A] {#pl.29.0060a}
+[60A] {#pl.29.60a}
 Dies autem victoriae hujus festivitatis, ab Hebraeis in numero sanctorum dierum accipitur, et colitur a Judaeis ex illo tempore usque in praesentem diem.
 Explicit liber Judith.
 
 
-[29] {#pl.29.29}
+[29] {#pl.29.29.2}
 Hunc quoque librum cum prologo ad eosdem recognovimus codices mss. Vaticanae bibliothecae, alterum Palatinum num. 24, alterum reginae Suecorum, num. 7, quos in superioris Tobiae libri recensione laudavimus. Martianaeus nullis, ut et illo excudendo fecerat, mss. est usus. Idem ms. Bibliorum codex Cartusiae Villae-Novae secus Avenionem, supra jam laudatus praefatione in librum Tobiae, constanter legit apocrypha, non hagiographa, ut habent editi libri, ac mss. fere omnes. Exemplar vero ms. sacrorum Bibliorum collegii Avenionensis e societate Jesu, qui in prologo superiori depravatam lectionem hagiographa retinebat, puram hoc loco ac genuinam repraesentat, eam scilicet, quam nos restituimus ad fidem duorum istorum mss. codicum: fulti praesertim auctoritate S. Hieronymi, qui dum numerum librorum hagiographorum et apud Hebraeos canonicorum circumscribit ac definit praefationibus suis in Regum, Danielis, Paralipomenonque volumina. nullam mentionem facit Tobiae vel Judith, nisi cum hos libros e numero viginti quatuor sive viginti duorum segregatos, inter apocrypha scripta esse ponendos decernit. Id quoque docuit ante Hieronymum Origenes in Epistola ad Africanum, ubi testatur Judaeos non uti libris Tobiae et Judith; nec apud eos haberi nisi in apocryphis. De quo nos oportet scire, inquit, quod Hebraei Tobia non utuntur, neque Judith. Non enim ea habent nisi in apocryphis Hebraice, ut ab ipsis discentes cognovimus. Plures praetermittimus conjecturas, quia manifesta proposuimus testimonia et argumenta ad rem praesentem, seu editionem nostram plane confirmandam.[MART.] Diximus fortasse plus satis de hujus veritate lectionis supra ad geminum isti locum prologi in Tobiam. Male adeo e nostris quoquo ms. alter Reginae cum pridem editis legit hagiographa. Videsis et Origenem, epistola ad Africanum. Huc refer illud in prologo ad libros Salomonis: Legit Ecclesia ad aedificationem plebis, non ad auctoritatem ecclesiasticorum dogmatum confirmandam. Alibi clausulam paulo duriorem adhibet, ut in epist. 54, ad Furiam, num. 16: Si cui tamen placet hunc librum recipere. Et in cap. I Aggaei: Si quis tamen vult librum accipere mulieris. Laudat tamen impense alibi, ut in epist. ad Principiam, Ruth, Esther, et Judith, tantae gloriae sunt, ut sacris voluminibus nomina dederint. Excidit temporum injuria Chaldaeum istud exemplar, quod Hieronymus laudat; nec quae omnium antiquissima superest versio Graeca, ab eo videtur exemplari expressa. Non edito quidem canone novo Scripturarum, aut peculiari in hujus libri gratiam decreto; sed, ut vulgo autumant docti viri, ideo eum dicitur recepisse Nicaena synodus, quod ejus Patres ex eo etiam Libro sumpserint testimonia atque exempla. Qui in hanc concessere sententiam, longam instruunt Patrum etiam Antenicaenorum seriem, quibus illa interdum laudatur Judithae historia. Et magno quidem numero, atque ex omni pene Ecclesiae saeculo, proferri in hanc rem posse, non inficior: verum non eam fuisse opinor Hieronymi mentem; sed certam, et scriptis traditam synodi definitionem appellasse, tametsi spuriam et falso Nicaenis Patribus attributam. Exstabant scilicet olim Hieronymianis temporibus indiculi sacrorum librorum sub Nicaeni concilii atque etiam Chalcedonensis nomine, qui ut pia fraude constarent, vulgo tamen circumferebantur, atque auctoritatem obtinebant. Colligimus id manifesto ex Cassiodoro Institut. Divinar. Litterar. cap. 14, ubi cum dixisset de Hieronymiana interpretatione Scripturae, deque ejus divisione, ac librorum numero, subdit: Unde licet multi Patres, id est, S. Hilarius, et Rufinus, et Epiphanius, et synodus NICAENA, et Chalcedonensis non contra dixerint, sed diversa: omnes tamen per divisiones suas libros divinos sacramentis competentibus aptaverunt. Erant igitur jamdiu antea ascripta Nicaenae synodi, ut et Chalcedonensi monimenta, quae aliter Scripturarum ordinem texerent, ac libros supputarent. Eo fortasse, quo Tobiae versionem modo adornaverat, ut quae Chaldaice scripta erant, alio in Hebraicum reddente, ipse in Latinum refunderet, historiae magis veritatem, quam sententiarum et verborum seriem sedulo persecutus. Quamquam non desunt eruditi viri, qui Latinam istam versionem cum Graeca componentes, nescire se profitentur, quae fuerit utriusque ratio, et qua ipse mente Hieronymus dixerit, se magis sensu, quam ex verbo verbum, transtulisse. Quin etiam dubitant, sitne isthaec interpretatio Hieronymi, cum phrasibus scateat, quae Graecum magis redoleant, quam Chaldaici textus ingenium. Nos quae majoris saltem momenti sunt, suis locis expendemus. Videre est etiamnum tot variantia in his qui supersunt antiquioris Vulgatae codicibus mss. quae Martianaeus quidem in se receperat exhibere in hujus partis appendice, postmodum vero improbo labore superatus, latiori operi reservavit, ac demum penitus praetermisit. Exemplar tamen vetus Corbeiense P. Calmero communicavit, qui sub nomine veteris Vulgatae illud passim laudat in suis commentariis. Nobis etiam unum atque alterum hujusmodi exemplarium videre contigit, quae in praefatione nominamus, atque ita ad Graecum proprius accedere animadvertimus, ut tamen alibi cum Vulgata magis consentiant. Reginae ms., solaque ea, quae, etc. Hinc videatur S. Interpres eam historiam interdum in compendium redegisse. Ex hoc loco videmur nobis satis recte colligere, viris, non feminis fuisse hanc praefationem, ipsamque adeo versionem Judithae ab Hieronymo nuncupatam. Nempe cum nulla personarum, quibus inscribitur, mentio sit in editis aut mss. libris, Tillemontius, aliique post eum conjiciunt, ex ipsius, ut aiunt, convenientia operis, φιλοπονωτάταις Paulae, filiaeque ejus Eustochio dari. Nobis propius videtur ad fidem, geminos episcopos, Chromatium, atque Heliodorum, quorum nominibus et superiorem proxime Tobiae librum dedicaverat, hic iterum compellare, unamque esse dicere tantae feminae virtutem in causa, cur ejus historiam viris nuncupet, quae se non solum feminis, sed et viris imitabilem dedit. Id si verum sit, ratio quoque temporis, quo laborem hunc exanthlavit S. Pater, verosimilius constabit. Haud autem intelligo quid sibi voluerit qui Reginae codicem descripsit amanuensis, cum subdit in fine, Girardo fratri suo. Mss. quamplures, ut invictum ab omnibus vinceret, etc. Hic altitudinem pro latitudine, et mox vicissim latitudinem pro altitudine Reginae ms. praefert. Paulo post vitiose legebatur vicinorum, pro vicenorum. Pro Jadason legit Reginae ms. Ydasan. Palatinus ms., ad montes, pro ad terminos. Nostri mss. pari consensu, de omnibus tantum, nec addunt voces regionibus his. Paulo superius unus Reginae pro adversus omnem terram, legit ad omnem terram. Cod. Palatin., et equites sagittarios, qui et paulo post voce innumerabilium praetermissa, in multitudine camelorum legit. Ms. Reginae, ad Austrum terram et Caeleon: Palatinus, et Austrum terrae et Celeon. In Palatino ms., fecit incendi, pro incidi. Idem ms. tacet pronomen nostra: tum legit, Nos jam et filii, etc. Voculas et tibiis idem ms. omittit. Rursum tacet idem ms. voces et orationibus. Hic quoque verba, Deum Israel, idem ms. non agnoscit. Istud isocolon, et fierent opprobrium gentibus, in nullo e nostris mss. invenitur. Palatinus tantum habet plurium numero, in pollutionibus. Reginae ms. tacet hoc alterum comma, et in exercitu suo. In Palatino ms., Egressus etiam mare: et mox, occurrerunt, pro occupaverunt. Pro cultu, praeferunt duo nostri mss. cultura: Palatin. praeterea subsequens Domini nomen tacet. Codex Reginae, dicentes alter ad alterum, quis, etc. Interserit Palatin. in voculam, prophetasti in nobis. Uterque noster ms., vinctum de restibus dimiserunt, vel demiserunt. Hic Palatin. ms. ut voculam, mox et nobiscum praetermittit. In nostris mss, et vulgatis libris, Belma dicitur. Reperit Palatin. ms. defendunt illos et colles, pro muniunt, etc. Idem ms., hauriant ex eis, sine intermedia voce, aquam. Rursum idem ms., confidentes in te. Duo ms., in eo omnibus formosissima, quoniam, etc., quae contemnenda ipsa quoque lectio non est. Palatin. ms., qui misericordiam producet. In eodem, princeps Judae, hic dicitur. Duo ms., Quibus ascendentibus, etc. Verba, et in scutis, in nullo e nostris mss. sunt. Palat. ms., tabernaculum honoris tui, pro nominis. Unum hoc est iis verbis, quae cum Graecae originis sint, doctos homines in eam suspicionem adduxerunt, ut putarint Versionem istam Latinam, non ex Chaldaeo archetypo, sed ex Graeca translatione derivatam. Ejusmodi est quod subsequitur mitrae nomen, et alia inferius, quibus non videtur usurum fuisse interpretem, nisi Graeci exemplaris propositi phrasis suggessisset. Hinc porro Hieronymi hanc non esse arguunt, quippe quae non ex Chaldaeo desumpta sit, sed ex Graeco. Verum quis neget, haec ipsa verba veteris interpretationis, utpote quae satis perspicua et vulgo recepta, potuisse Hieronymum retinere ea ipsa de causa, quam ipsemet in prologis saepe ingerit, ne scilicet videretur a recepta bona lectione longius abludere. Ad haec cum suo ipse sensu, non ex alio transferens, scripsit, haec ipsa verba, eodemque plane intellectu usurpavit. Sic in Prologo Galeato, Vos quae Domini discumbentis pretiosissimo fidei myro ungitis caput. Et epist. 38, ad Marcellam: Crines ancillulae disponebant, et mitellis crispantibus vertex arctabatur innoxius. Visum est doctis criticis, mendum hoc esse pro voce pselia, quod vocabulum, quod Graeci textus est,ψέλια, id est armillas, ita facile usurpari ab Hieronymo potuit vel retineri ex antiqua versione Latinis litteris, pselia, ut ab Antiquario, qui exoticae vocis sensum non sit assecutus, in istud notissimum ac fere simile mutari lilia. Chaldaeo autem archetypo deficiente, neque istud certo potest constitui. Palatin. ms., hac illam pulchritudine ampliavit. Tum alter Reginae, ut in corporali decore, pro incomparabili. Denique omnes ascopam, pro ascoperam: et pro palathas, quae sunt caricarum aut ficuum massae, pari consensu lapates legunt, quod metatheseos in pronuntiando vitium videtur. In Palat. ms., transivit portas, absque per. Palatinus ms., numquam nocui virum, qui, etc. Rursum idem ms, et introduxerunt illam, etc. Rectius idque constanter nostri mss. Bugoan vocant. Plus habet Reginae ms., ut cogitavi, etc. Palatin. ms., fecit salutem magnam in Israel. In eodem ms., Confiteamur illi omnes, etc. Duo mss., ad excitandum eum ad pugnam. Interserit Palatin. ms. hic nomen Dei. Hic vero nomen regis idem ms. tacet. Palatin. ms., in media castra eorum. Aliter Graecus habet, sed effusi unanimiter, ἀλλὰ ἐκχυθέντες ὁμοθυμαδὸν: quamobrem Hieronymum, qui vertit, sed inclinato capite, non ex Chaldaeo textu, sed ex Graeco perquam simili verbo putavit Grotius legisse, ἐκκλιθέντες. Ego ut ejus conjecturam admittam, non tamen Hieronymum credam Graecae lectionis deceptum similitudine, cum Graecum exemplar in hac adornanda versione omnino non attigerit, sed vetustiorem fortasse Latin. interpretem, ita ut Grotio libet, legere potuisse autumo: cujus interpretationem absque ullo Chaldaicae veritatis et recti sensus dispendio Hieron. retinuerit. Reginae ms., armatos venire super se videbant, fugientes, etc. Codex Palatinus, omnesque urbes selectam juventutem, etc. Idem ms., honestati sunt, pro onustati: tum paulo post, abstulerunt secum, pro attulerunt, etc.; denique infra, a minimo usque ad magnum, pro ad maximum. Reginae ms., confirmatum est cor tuum, etc. Palatinus ms., et a Deo eris benedicta, etc. Pari consensu nostri mss., imposuerunt se, pro opposuerunt, etc. Fortasse quemadmodum habet et Graecus, εἰς ὕψος, scripsit quoque S. Pater in exaltationem, pro exsultationem. Comma istud, accepit stolam novam, nostri omnes mss. nesciunt. Non addit Palatin. ms. hic nomen Dei. Pronomen tua hic et subsequenti statim versu Palatin. ms. tacet. Idem ms., universa bellica, absque vasa: et paulo post, sustulerat in anathema, pro obtulit, etc. Cum Reginae, tum Palatin. ms., unusquisque rediit in sua, et Judith, etc. Graecus habet ἕκαστος εἰς τὴν κληρονομίαν ἑαυτοῦ: unusquisque in possessionem suam, etc.

@@ -1,17 +1,17 @@
 ---
-id: pg.009.123
-sigla: pg.9.index
+id: pg.009.123.grc
+work: pg.009.123
 title: "Index"
-work: "Index"
 creator: "Clement of Alexandria"
 language: grc
 original-language: yes
-authority-type: patristic
-volume: "PG 9"
+authority-type: father
+edition: "PG 9"
 columns: "7"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Graeca (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pg/123.xml)"
 status: current
-anchors: "sigla.reference — {#pg.9.colN}"
+anchors: "migne-column — {#pg.9.colN}"
 ---
 
 # Index
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pg.9.colN}"
 **Author**: Clement of Alexandria  
 **Series**: PG 9  
 **Columns**: 7  
-
 [7] {#pg.9.7}
 
 ### CLEMENS ALEXANDRINUS.

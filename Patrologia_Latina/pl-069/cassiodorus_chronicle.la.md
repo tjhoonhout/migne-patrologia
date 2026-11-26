@@ -1,17 +1,17 @@
 ---
-id: pl.069.3499
-sigla: pl.69.chronicle
+id: pl.069.3499.la
+work: pl.069.3499
 title: "Chronicle"
-work: "Chronicle"
 creator: "Cassiodorus"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 69"
+authority-type: father
+edition: "PL 69"
 columns: "69"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3499.xml)"
 status: current
-anchors: "sigla.reference — {#pl.69.colN}"
+anchors: "migne-column — {#pl.69.colN}"
 ---
 
 # Chronicle
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.69.colN}"
 **Author**: Cassiodorus  
 **Series**: PL 69  
 **Columns**: 69  
-
 [69] {#pl.69.69}
 Chronicon
 M. AURELII CASSIODORI CHRONICON, AD THEODORUM REGEM.
@@ -238,5 +237,5 @@ Igitur ut effusam annorum seriem auctorum testificatione digestam, sub brevitati
 Ac si totus ordo saeculorum usque ad consulatum vestrum colligitur, anni sunt 5721 [ Cusp., 5741; sed est error in numeris ].
 
 
-[69] {#pl.69.69}
+[69] {#pl.69.69.2}
 Hi 4 coss. in edit. Cusp. et Onuphrii reperiuntur; non autem in edit. Forner. et Bross. Hi 4 coss. in edit. Cusp. et Onuphrii reperiuntur; non autem in edit. Forner. et Bross. Hi 4 coss. in edit. Cusp. et Onuphrii reperiuntur; non autem in edit. Forner. et Bross. Hi 4 coss. in edit. Cusp. et Onuphrii reperiuntur; non autem in edit. Forner. et Bross.

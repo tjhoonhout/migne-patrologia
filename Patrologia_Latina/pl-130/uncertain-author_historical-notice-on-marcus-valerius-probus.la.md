@@ -1,17 +1,17 @@
 ---
-id: pl.130.1632
-sigla: pl.130.historical-notice-on-marcus-valerius-probus
+id: pl.130.1632.la
+work: pl.130.1632
 title: "Historical notice on Marcus Valerius Probus"
-work: "Historical notice on Marcus Valerius Probus"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 130"
+authority-type: father
+edition: "PL 130"
 columns: "130"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1632.xml)"
 status: current
-anchors: "sigla.reference — {#pl.130.colN}"
+anchors: "migne-column — {#pl.130.colN}"
 ---
 
 # Historical notice on Marcus Valerius Probus
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.130.colN}"
 **Author**: Uncertain author  
 **Series**: PL 130  
 **Columns**: 130  
-
 [130] {#pl.130.130}
 Notitia historica
 NOTITIA HISTORICA.

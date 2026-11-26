@@ -1,17 +1,17 @@
 ---
-id: pl.040.2746
-sigla: pl.40.on-the-christian-struggle
+id: pl.040.2746.la
+work: pl.040.2746
 title: "On the Christian Struggle"
-work: "On the Christian Struggle"
 creator: "Augustine of Hippo"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 40"
+authority-type: father
+edition: "PL 40"
 columns: "40"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2746.xml)"
 status: current
-anchors: "sigla.reference — {#pl.40.colN}"
+anchors: "migne-column — {#pl.40.colN}"
 ---
 
 # On the Christian Struggle
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.40.colN}"
 **Author**: Augustine of Hippo  
 **Series**: PL 40  
 **Columns**: 40  
-
 [40] {#pl.40.40}
 De agone Christiano
 S. AURELII AUGUSTINI HIPPONENSIS EPISCOPI DE AGONE CHRISTIANO LIBER UNUS .
@@ -29,20 +28,20 @@ Hortatur et instituit ad decertandum christiana pugna cum diabolo. Hunc vinci a 
 CAPUT PRIMUM.
 
 
-[0289] {#pl.40.0289}
+[289] {#pl.40.289}
 1. Corona vincentibus promissa. Adversarius diabolus auxilio Christi vincitur. Corona victoriae non promittitur nisi certantibus. In divinis autem Scripturis assidue invenimus promitti nobis coronam, si vicerimus. Sed ne longum sit multa commemorare, apud apostolum Paulum manifestissime legitur: Opus perfeci, cursum consummavi, fidem servavi; jam superest mihi corona justitiae (II Tim. IV, 7, 8) . Debemus ergo cognoscere quis sit ipse adversarius, quem si vicerimus coronabimur. Ipse est enim quem Dominus noster prior vicit, ut etiam nos in illo permanentes vincamus. Et Dei quidem Virtus atque Sapientia, et Verbum per quod facta sunt omnia, qui Filius Dei unicus est, super omnem creaturam semper incommutabilis manet. Et quoniam sub illo est creatura etiam quae non peccavit, quanto magis sub illo est omnis creatura peccatrix? Ergo quoniam sub illo sunt omnes sancti Angeli, multo magis sub illo sunt omnes praevaricatores angeli, quorum diabolus princeps est. Sed quia naturam nostram deceperat, dignatus est unigenitus Dei Filius ipsam naturam nostram suscipere, ut de ipsa diabolus vinceretur, et quem semper ipse sub se habet, etiam sub nobis eum esse faceret. Ipsum significat dicens: Princeps hujus mundi missus est foras (Joan. XII, 31) . Non quia extra mundum missus est, quomodo quidam haeretici putant: sed foras ab animis eorum qui cohaerent verbo Dei, et non diligunt mundum, cujus ille princeps est; quia dominatur eis qui diligunt temporalia bona, quae hoc mundo visibili continentur: non quia ipse dominus est hujus mundi, sed princeps cupiditatum earum quibus concupiscitur omne quod transit; ut ei subjaceant qui negligunt aeternum Deum, et diligunt instabilia et mutabilia. Radix enim est omnium malorum cupiditas; quam, quidam appetentes, a fide erraverunt, et inseruerunt se doloribus multis (I Tim. VI, 10) . Per hanc cupiditatem regnat in homine diabolus, et cor ejus tenet. Tales sunt omnes qui diligunt istum mundum. Mittitur autem diabolus foras, quando ex toto corde renuntiatur huic mundo. Sic enim renuntiatur diabolo, qui princeps est hujus mundi, cum renuntiatur corruptelis, et pompis, et angelis ejus. Ideoque ipse Dominus jam triumphantem naturam hominis portans, Scitote, inquit, quia ego vici mundum (Joan. XVI, 33) .
 
 ### CAPUT II.
 
 
-[0291] {#pl.40.0291}
+[291] {#pl.40.291}
 CAPUT II.
 2. Quomodo vincitur diabolus. Vincuntur invisibiles potestates, ubi vincuntur cupiditates. Multi autem dicunt: Quomodo possumus vincere diabolum quem non videmus? Sed habemus magistrum, qui nobis demonstrare dignatus est quomodo invisibiles hostes vincantur. De illo enim dicit Apostolus: Exuens se carne, principatus et potestates exemplavit, fiducialiter triumphans eos in semetipso (Coloss. II, 15) . Ibi ergo vincuntur inimicae nobis invisibiles potestates, ubi vincuntur invisibiles cupiditates: et ideo quia in nobis ipsis vincimus temporalium rerum cupiditates, necesse est ut in nobis ipsis vincamus et illum qui per ipsas cupiditates regnat in homine. Quando enim dictum est diabolo, Terram manducabis; dictum est peccatori, Terra es, et in terram ibis (Gen. III, 14, 19) . Datus est ergo in cibum diabolo peccator 5 . Non simus terra, si nolumus manducari a serpente. Sicut enim quod manducamus, in nostrum corpus convertimus, ut cibus ipse secundum corpus hoc efficiatur quod nos sumus: sic malis moribus per nequitiam et superbiam et impietatem hoc efficitur quisque quod diabolus, id est, similis ejus; et subjicitur ei, sicut subjectum est nobis corpus nostrum. Et hoc est quod dicitur, manducari a serpente. Quisquis itaque timet illum ignem qui paratus est diabolo et angelis ejus (Matth. XXV, 41) , det operam triumphare de illo in semetipso. Eos enim qui foris nos oppugnant, intus vincimus, vincendo concupiscentias per quas nobis dominantur. Et quos invenerint sui similes, secum ad poenas trahunt.
 
 ### CAPUT III.
 
 
-[0292] {#pl.40.0292}
+[292] {#pl.40.292}
 CAPUT III.
 3. Daemones quomodo in coelestibus sunt, et rectores tenebrarum. Sic et Apostolus dicit, quod in semetipso pugnat adversus potestates exteriores. Ait enim: Non est nobis colluctatio adversus carnem et sanguinem, sed adversus principes et potestates hujus mundi, rectores harum tenebrarum, adversus spiritualia nequitiae in coelestibus (Ephes. VI, 12) . Coelum enim dicitur et iste aer, ubi venti et nubes et procellae et turbines fiunt; sicut etiam Scriptura dicit multis locis, Et intonuit de coelo Dominus (Psal. XVII, 14) ; et, aves coeli (Psal. VIII, 9) ; et, volatilia coeli (Matth. VI, 26) ; cum manifestum sit aves in aere volare. Et nos in consuetudine hunc aerem coelum appellamus: nam cum de sereno vel nubilo quaerimus, aliquando dicimus, Qualis est aer? aliquando, Quale est coelum? Hoc dixi, ne quis existimet ibi habitare mala daemonia, ubi solem et lunam stellas Deus ordinavit. Quae mala daemonia ideo Apostolus appellat spiritualia, quia etiam mali angeli in Scripturis divinis spiritus appellantur. Ideo autem rectores harum tenebrarum eos dicit, quoniam peccatores homines tenebras appellat, quibus isti dominantur. Ideo et alio loco dicit, Fuistis enim aliquando tenebrae; nunc autem lux in Domino (Ephes. V, 8) : quia ex peccatoribus justificati erant. Non ergo arbitremur in summo coelo habitare diabolum cum angelis suis, unde lapsum esse credimus.
 
@@ -53,14 +52,14 @@ CAPUT IV.
 ### CAPUT V.
 
 
-[0293] {#pl.40.0293}
+[293] {#pl.40.293}
 CAPUT V.
 5. Spiritualia nequitiae in coelestibus, quo sensu dictum. Quoniam ergo dicebamus apostolum Paulum dixisse habere nos colluctationem adversus rectores tenebrarum et spiritualia nequitiae in coelestibus; et probavimus etiam istum aerem terrae proximum coelum vocari: oportet credere adversum diabolum et angelos ejus nos dimicare, qui gaudent perturbationibus nostris. Nam et ipse Apostolus alio loco diabolum principem potestatis aeris hujus appellat (Ephes. II, 2) . Quamvis ille locus, ubi ait, Spiritualia nequitiae in coelestibus, possit et aliter intelligi, ut non ipsos praevaricatores angelos in coelestibus esse dixerit, sed nos potius, de quibus alio loco dicit, Conversatio nostra in coelis est (Philipp. III, 20) : ut nos in coelestibus constituti, id est, in spiritualibus praeceptis Dei ambulantes, dimicemus adversus spiritualia nequitiae, quae nos inde conantur abstrahere. Magis ergo illud quaerendum est, quomodo adversus eos quos non videmus, pugnare possimus, et vincere; ne putent stulti adversus aerem nos debere certare.
 
 ### CAPUT VI.
 
 
-[0294] {#pl.40.0294}
+[294] {#pl.40.294}
 CAPUT VI.
 6. Corpus castigandum, ut diabolus et mundus vincantur. Docet itaque Apostolus ipse, dicens: Non sic pugno, quasi aerem caedens; sed castigo corpus meum, et in servitutem redigo, ne forte aliis praedicans, ipse reprobus inveniar (I Cor. IX, 26, 27) . Item dicit: Imitatores mei estote, sicut et ego Christi (Id. XI, 1) . Quare intelligendum est, etiam ipsum Apostolum in semetipso triumphasse de potestatibus hujus mundi, sicut de Domino dixerat (II Cor. II, 14, et Coloss. II, 15) , cujus se imitatorem esse profitetur. Imitemur ergo et nos illum, sicut hortatur, et castigemus corpus nostrum, et in servitutem redigamus, si mundum volumus vincere. Quia per illicitas delectationes suas et pompas et perniciosam curiositatem nobis dominari potest hic mundus, id est, ea quae in hoc mundo perniciosa delectatione colligant amatores rerum temporalium, et diabolo atque angelis ejus servire cogunt: quibus omnibus si renuntiavimus, redigamus 10 in servitutem corpus nostrum.
 
@@ -69,7 +68,7 @@ CAPUT VII.
 7. Ut corpus nobis subjiciatur, subjiciamus nos ipsos Deo, cui omnis creatura servit, velit nolit. Justorum et injustorum in hujus vitae bonis et malis discrimen. Sed ne quis forte hoc ipsum quaerat, quomodo fiat ut corpus nostrum servituti subjiciamus; facile intelligi et fieri potest, si prius nos ipsos subjiciamus Deo, bona voluntate et sincera charitate. Nam omnis creatura, velit nolit, uni Deo et Domino suo subjecta est. Sed hoc admonemur, ut tota voluntate serviamus Domino Deo nostro. Quoniam justus liberaliter servit, injustus autem compeditus servit. Omnes tamen divinae providentiae serviunt: sed alii obediunt tanquam filii, et faciunt cum ea quod bonum est; alii vero ligantur tanquam servi, et fit de illis quod justum est. Ita Deus omnipotens, Dominus universae creaturae, qui fecit omnia, sicut scriptum est, bona valde (Gen. I, 31) , sic ea ordinavit, ut et de bonis et de malis bene faciat. Quod enim juste fit, bene fit. Juste autem sunt beati boni, et juste mali poenas patiuntur. Ergo et de bonis et de malis bene facit Deus, quoniam juste omnia facit. Boni sunt autem, qui tota voluntate Deo serviunt; mali autem necessitate serviunt: nemo enim leges Omnipotentis evadit. Sed aliud est facere quod lex jubet, aliud pati quod lex jubet. Quapropter boni secundum leges faciunt, mali secundum leges patiuntur.
 
 
-[0295] {#pl.40.0295}
+[295] {#pl.40.295}
 8. Nec nos moveat quod in hac vita secundum carnem quam portant, justi multa gravia et aspera tolerant. Nihil enim mali patiuntur, qui jam possunt dicere quod ille vir spiritualis exsultat et praedicat Apostolus, dicens: Gloriamur in tribulationibus; scientes quoniam tribulatio patientiam operatur, patientia probationem, probatio vero spem, spes autem non confundit: quia charitas Dei diffusa est in cordibus nostris per Spiritum sanctum qui datus est nobis (Rom. V, 3-5) . Si ergo in hac vita, ubi tanta tormenta sunt, possunt boni et justi viri, cum talia patiuntur, non solum aequo animo tolerare, sed etiam in Dei charitate gloriari 11 ; quid cogitandum est de illa vita, quae nobis promittitur, ubi nullam de corpore molestiam sentiemus? Quoniam non ad hoc resurget corpus justorum, ad quod resurget corpus impiorum: sicut scriptum est, Omnes resurgemus, sed non omnes immutabimur. Et ne quisquam putet non justis immutationem istam promitti, sed potius injustis, et eam existimet esse poenalem, sequitur et dicit: Et mortui resurgent incorrupti, et nos immutabimur (I Cor. XV, 51, 52) . Quicumque ergo mali sunt, sic ordinati sunt: quia et unusquisque sibi, et omnes invicem sibi nocent. Hoc enim appetunt quod perniciose diligitur, et quod eis facile auferri potest; et hoc sibi auferunt invicem, quando se persequuntur. Et ideo cruciantur quibus auferuntur temporalia, quia diligunt ea: illi autem qui auferunt, gaudent. Sed talis laetitia caecitas est, et summa miseria: ipsa enim magis implicat animam, et ad majora tormenta perducit. Nam gaudet et piscis, quando hamum non videns, escam devorat: sed cum piscator eum adducere coeperit, viscera ejus torquentur primo; deinde ab omni laetitia sua per ipsam escam de qua laetatus est, ad consumptionem trahitur. Sic sunt omnes qui de bonis temporalibus beatos se putant: hamum enim acceperunt, et cum illo sibi vagantur; veniet tempus ut sentiant quanta tormenta cum aviditate devoraverint. Et ideo bonis nihil nocent; quia hoc eis auferunt quod non diligunt: nam quod diligunt, et unde beati sunt, auferre illis nemo potest. Cruciatus vero corporis malas animas miserabiliter affligit, bonas autem fortiter purgat. Sic fit ut et malus homo et malus angelus divinae providentiae militent; sed nesciunt quid boni de illis operetur Deus. Non itaque pro meritis officii, sed pro meritis malitiae stipendiantur.
 
 ### CAPUT VIII.
@@ -79,7 +78,7 @@ CAPUT VIII.
 ### CAPUT IX.
 
 
-[0296] {#pl.40.0296}
+[296] {#pl.40.296}
 CAPUT IX.
 10. Hortatio ad gustandam dulcedinem Dei. Si autem hoc non possumus, quamdiu sumus in corpore, et peregrinamur a Domino (II Cor. V, 6) , gustemus saltem quam suavis est Dominus, (Psal. XXXIII, 9) quia dedit nobis 13 pignus Spiritum (II Cor. I, 22, et V, 5) , in quo sentiamus ejus dulcedinem: et desideremus ipsum vitae fontem, ubi sobria ebrietate inundemur et irrigemur, sicut lignum quod plantatum est secundum decursus aquarum, et dat fructum in tempore suo, et folia ejus non decident (Psal. I, 3) ? Dicit enim Spiritus sanctus: Filii autem hominum in tegmine alarum tuarum sperabunt: inebriabuntur ab ubertate domus tuae, et torrente voluptatis tuae potabis eos. Quoniam apud te est fons vitae (Psal. XXXV, 8-10) . Talis ebrietas non evertit mentem, sed tamen rapit sursum, et oblivionem praestat omnium terrenorum: sed si possumus toto affectu jam dicere, Quemadmodum desiderat cervus ad fontes aquarum, ita desiderat anima mea ad te, Deus (Psal. XLI, 2) .
 
@@ -90,21 +89,21 @@ CAPUT X.
 ### CAPUT XI.
 
 
-[0297] {#pl.40.0297}
+[297] {#pl.40.297}
 CAPUT XI.
 12. Modus liberandi hominem per Filium Dei incarnatum quam conveniens. Sunt autem stulti qui dicunt, Non poterat aliter Sapientia Dei homines liberare, nisi susciperet hominem, et nasceretur de femina, et a peccatoribus omnia illa pateretur? Quibus dicimus: Poterat omnino, sed si aliter faceret, similiter vestrae stultitiae displiceret. Si enim non appareret oculis peccatorum, lumen ejus aeternum utique, quod per interiores oculos videtur, inquinatis mentibus videri non posset. Nunc autem quia visibiliter nos commonere dignatus est, ut ad invisibilia praepararet, displicet avaris, quia non aureum corpus habuit; displicet impudicis, quia de femina natus est (multum enim oderunt impudici, quod concipiunt et pariunt feminae); displicet superbis, quod contumelias patientissime pertulit; displicet delicatis, quia cruciatus est; displicet timidis, quia mortuus est. Et ut non vitia sua videantur defendere, non in homine dicunt sibi hoc displicere, sed in Filio Dei. Non enim intelligunt quid sit aeternitas Dei, quae hominem assumpsit; et quid ipsa humana creatura, quae mutationibus suis in pristinam firmitatem revocabatur, ut disceremus, docente ipso Domino, infirmitates quas peccando collegimus, recte faciendo posse sanari. Ostendebatur enim nobis ad quam fragilitatem homo sua culpa pervenerit, et ex qua fragilitate divino auxilio liberetur. Itaque Filius Dei hominem assumpsit, et in illo humana perpessus est. Haec medicina hominum tanta est, quanta non potest cogitari. Nam quae superbia sanari potest, si humilitate Filii Dei non sanatur? Quae avaritia sanari potest, si paupertate Filii Dei non sanatur? Quae iracundia sanari potest, si patientia Filii Dei non sanatur? Quae impietas sanari potest, si charitate Filii Dei non sanatur? Postremo quae timiditas sanari potest, si resurrectione corporis Christi Domini 15 non sanatur? Erigat spem suam genus humanum, et recognoscat naturam suam; videat quantum locum habeat in operibus Dei. Nolite vos ipsos contemnere, viri; Filius Dei virum suscepit. Nolite vos ipsas contemnere, feminae; Filius Dei natus ex femina est. Nolite tamen amare carnalia; quia in Filio Dei nec masculus nec femina sumus. Nolite amare temporalia; quia si bene amarentur, amaret ea homo quem suscepit Filius Dei. Nolite timere contumelias et cruces et mortem; quia si nocerent homini, non ea pateretur homo quem suscepit Filius Dei. Haec omnis hortatio, quae jam ubique praedicatur, ubique veneratur, quae omnem obedientem animam sanat, non esset in rebus humanis, si non essent facta illa omnia quae stultissimis displicent. Quem dignatur imitari vitiosa jactantia, ut ad virtutem percipiendam possit adduci, si erubescit imitari eum de quo dictum est antequam nasceretur, quod Filius Altissimi vocabitur (Luc. I, 32) , et per omnes jam gentes, quod negare nemo potest, Filius Altissimi vocatur? Si multum de nobis sentimus, dignemur imitari eum qui Filius Altissimi vocatur: si parum de nobis sentimus, audeamus imitari piscatores et publicanos, qui eum imitati sunt. O medicinam omnibus consulentem, omnia tumentia comprimentem, omnia tabescentia reficientem, omnia superflua resecantem, omnia necessaria custodientem, omnia perdita reparantem, omnia depravata corrigentem! Quis jam se extollat contra Filium Dei? Quis de se desperet, pro quo tam humilis esse voluit Filius Dei? Quis beatam vitam esse arbitretur in iis quae contemnenda esse docuit Filius Dei? Quibus adversitatibus cedat, qui naturam hominis tantis 16 persecutionibus custoditam credit in Filio Dei? Quis sibi esse clausum regnum coelorum putet, qui cognoscit publicanos et meretrices imitatos esse Filium Dei 17 (Matth. XXI, 31) ? Qua perversitate non careat, qui facta et dicta intuetur et diligit et sectatur illius hominis, in quo se nobis ad exemplum vitae praebuit Filius Dei?
 
 ### CAPUT XII.
 
 
-[0298] {#pl.40.0298}
+[298] {#pl.40.298}
 CAPUT XII.
 13. Christiana fides ubique viget et vincit. Itaque jam et masculi et feminae, et omnis aetas, et omnis hujus saeculi dignitas ad spem vitae aeternae commota est 18 . Alii neglectis temporalibus bonis convolant ad divina. Alii cedunt eorum virtutibus qui haec faciunt, et laudant quod imitari non audent. Pauci autem adhuc murmurant, et inani livore torquentur; aut qui sua quaerunt in Ecclesia, quamvis videantur catholici, aut ex ipso Christi nomine gloriam quaerentes haeretici, aut peccatum impietatis suae defendere cupientes Judaei, aut curiositatem vanae licentiae 19 perdere timentes Pagani. Sed Ecclesia catholica per totum orbem longe lateque diffusa, impetus eorum prioribus temporibus frangens, magis magisque roborata est; non resistendo, sed perferendo. Nunc vero insidiosas eorum quaestiones fide irridet, diligentia discutit, intelligentia dissolvit: criminatores palearum suarum non curat; quia tempus messis, et tempus arearum, et tempus horreorum caute diligenterque distinguit: criminatores autem frumenti sui, aut errantes corrigit, aut invidentes inter spinas et zizania computat.
 
 ### CAPUT XIII.
 
 
-[0299] {#pl.40.0299}
+[299] {#pl.40.299}
 CAPUT XIII.
 14. Fides recta sit, et actio bona. Mens veritatis capax non est, nisi vitiis libera. Fides Ecclesiae de Trinitate. Subjiciamus ergo animam Deo, si volumus servituti subjicere corpus nostrum, et de diabolo triumphare. Fides est prima quae subjugat animam Deo; deinde praecepta vivendi, quibus custoditis spes nostra firmatur, et nutritur charitas, et lucere incipit quod antea tantummodo credebatur. Cum enim cognitio et actio beatum hominem faciant 20 ; sicut in cognitione cavendus est error, sic in actione cavenda est nequitia. Errat autem quisquis putat veritatem se posse cognoscere, cum adhuc nequiter vivat. Nequitia est autem mundum istum diligere, et ea quae nascuntur et transeunt, pro magno habere; et ea concupiscere, et pro his laborare, ut acquirantur; et laetari, cum abundaverint; et timere, ne pereant; et contristari, cum pereunt. Talis vita non potest puram illam et sinceram 21 et incommutabilem videre veritatem, et inhaerere illi, et in aeternum jam non moveri 22 . Itaque priusquam mens nostra purgetur, debemus credere quod intelligere nondum valemus; quoniam verissime dictum est per prophetam, Nisi credideritis, non intelligetis (Isai. VII, 9, sec. LXX) .
 15. Fides in Ecclesia brevissime traditur, in qua commendantur aeterna, quae intelligi a carnalibus nondum possunt; et temporalia praeterita et futura, quae pro salute hominum gessit et gestura est aeternitas divinae providentiae. Credamus ergo in Patrem et Filium et Spiritum sanctum: haec aeterna sunt et incommutabilia, id est, unus Deus, unius substantiae Trinitas aeterna; Deus ex quo omnia, per quem omnia, in quo omnia (Rom. XI, 36) .
@@ -124,7 +123,7 @@ CAPUT XVI.
 ### CAPUT XVII.
 
 
-[0300] {#pl.40.0300}
+[300] {#pl.40.300}
 CAPUT XVII.
 19. Fides incarnationis Christi. Negantes Christum esse Deum, non audiendi. Credentes ergo incommutabilem Trinitatem, credamus etiam dispensationem temporalem pro salute generis humani 25 . Nec eos audiamus, qui Filium Dei Jesum Christum nihil esse aliud quam hominem dicunt, sed ita justum, ut dignus sit appellari Filius Dei. Et hos enim catholica disciplina misit foras; quoniam vanae gloriae cupiditate decepti, contentiose disputare voluerunt, antequam intelligerent quid sit Dei Virtus et Dei Sapientia (I Cor. I, 24) , et in principio Verbum, per quod facta sunt omnia, et quomodo Verbum caro factum est, et habitavit in nobis (Joan. I, 1, 3, 14) .
 
@@ -135,7 +134,7 @@ CAPUT XVIII.
 ### CAPUT XIX.
 
 
-[0301] {#pl.40.0301}
+[301] {#pl.40.301}
 CAPUT XIX.
 21. Nec negantes Christum habuisse mentem hominis. Nec eos audiamus, qui Trinitatem quidem in una aeterna substantia confitentur; sed hominem ipsum, qui temporali dispensatione susceptus est, audent dicere non habuisse hominis mentem, sed solam animam et corpus. Hoc est dicere, Non fuit homo, sed membra corporis habebat humana. Animam enim et corpus habent et bestiae, sed rationem non habent, quae mentis est propria. Sed si exsecrandi sunt illi qui eum negant humanum corpus habuisse, quod est infimum in homine; miror quod isti non erubescunt, qui hoc eum negant habuisse quod est optimum in homine. Multum enim lugenda est mens humana, si vincitur a corpore suo: si quidem in illo homine non reformata est, in quo ipsum corpus humanum jam dignitatem formae coelestis accepit. Sed absit ut hoc credamus, quod confinxit temeraria caecitas et superba loquacitas.
 
@@ -146,7 +145,7 @@ CAPUT XX.
 ### CAPUT XXI.
 
 
-[0302] {#pl.40.0302}
+[302] {#pl.40.302}
 CAPUT XXI.
 23. Nec audiendi qui solum corpus a Verbo susceptum dicunt. Nec eos audiamus, qui solum corpus humanum susceptum esse dicunt a Verbo Dei, et sic audiunt quod dictum est, Et Verbum caro factum est, ut negent illum hominem vel animam vel aliquid hominis habuisse, nisi carnem solam. Errant enim multum; nec intelligunt ideo carnem solam nominatam esse in eo quod dictum est, Verbum caro factum est, quia hominum oculis, propter quos facta est illa susceptio, caro sola potuit apparere. Nam si absurdum est et valde indignum ut humanum spiritum homo ille non habuerit, sicut superius tractavimus; quanto magis absurdum et indignum est ut nec spiritum, nec animam habuerit, et hoc solum habuerit quod etiam in pecoribus vilius est et extremius, id est corpus? A nostra ergo fide etiam ista impietas excludatur, totumque hominem atque perfectum a Verbo Dei susceptum esse credamus.
 
@@ -157,14 +156,14 @@ CAPUT XXII.
 ### CAPUT XXIII.
 
 
-[0303] {#pl.40.0303}
+[303] {#pl.40.303}
 CAPUT XXIII.
 25. Non audiendi, qui Filium Dei creaturam dicunt, quia passus est. Filium Dei sine divinitatis mutatione passum esse. Nec eos audiamus qui propterea volunt cogere ut inter creaturas Filium Dei numeremus, quia passus est. Dicunt enim: Si passus est, mutabilis est; et si mutabilis est, creatura est, quia Dei substantia non potest immutari. Cum quibus etiam nos dicimus et Dei substantiam commutari non posse, et creaturam esse mutabilem. Sed aliud est esse creaturam, et aliud suscipere creaturam. Filius ergo unigenitus Dei, qui est Virtus et Sapientia Dei, et Verbum per quod facta sunt omnia, quia immutari non potest omnino, suscepit humanam creaturam, quam lapsam erigere, atque inveteratam renovare dignatus est. Nec in ea per passionem ipse in deterius commutatus est, sed eam potius per resurrectionem in melius commutavit. Nec propterea Verbum Patris, id est unicum Dei Filium, per quem facta sunt omnia, negandum est natum et passum esse pro nobis. Et martyres enim passos dicimus et mortuos propter regna coelorum; nec tamen in ea passione et morte animae eorum occisae sunt. Dicit enim Dominus: Nolite timere eos qui corpus occidunt, animae autem nihil possunt facere (Matth. X, 28) . Sicut ergo martyres passos et mortuos dicimus in corporibus quae portabant, sine animarum interfectione vel morte; sic Filium Dei passum et mortuum dicimus in homine quem portabat, sine divinitatis aliqua commutatione vel morte.
 
 ### CAPUT XXIV.
 
 
-[0304] {#pl.40.0304}
+[304] {#pl.40.304}
 CAPUT XXIV.
 26. Non audiendi, qui negant tale corpus Domini resurrexisse, quale fuerat sepultum. Nec eos audiamus, qui negant tale corpus Domini resurrexisse, quale positum est in monumento. Si enim tale non fuisset, non ipse dixisset post resurrectionem discipulis: Palpate, et videte, quoniam spiritus ossa et carnem 30 non habet, sicut me videtis habere (Luc. XXIV, 39) . Sacrilegum est enim credere Dominum nostrum, cum ipse sit Veritas, in aliquo fuisse mentitum. Nec nos moveat quod clausis ostiis subito eum apparuisse discipulis scriptum est (Joan. XX, 26) , ut propterea negemus illud fuisse corpus humanum, quia contra naturam hujus corporis videmus esse per clausa ostia intrare. Omnia enim possibilia sunt Deo (Matth. IX, 26) . Nam et ambulare super aquas contra naturam hujus corporis esse manifestum est; et tamen non solum ipse Dominus ante passionem ambulavit, sed etiam Petrum ambulare fecit (Id. XIV, 25, 29) . Ita ergo et post resurrectionem de corpore suo fecit quod voluit. Si enim potuit ante passionem clarificare illud sicut splendorem solis (Id. XVII, 2) ; quare non potuit et post passionem ad quantam vellet subtilitatem in temporis momento redigere, ut per clausa ostia posset intrare?
 
@@ -179,7 +178,7 @@ CAPUT XXVI.
 ### CAPUT XXVII.
 
 
-[0305] {#pl.40.0305}
+[305] {#pl.40.305}
 CAPUT XXVII.
 29. Nec audiendi negantes judicium futurum. Nec eos audiamus, qui negant diem judicii futurum, et commemorant quod in Evangelio scriptum est, eum qui credit in Christum, non judicari; qui autem non credit in illum, jam judicatum esse (Joan. III, 18) . Dicunt enim: Si et ille qui credit, non veniet in judicium, et ille qui non credit, jam judicatus est; ubi sunt quos judicaturus est in die judicii? Non intelligunt sic loqui Scripturas, ut praeteritum tempus pro futuro tempore insinuent: sicut supra diximus, quod Apostolus dixit de nobis, quod simul nos sedere fecit in coelestibus, nondum factum est; sed quia certissime est futurum, ita dictum est quasi jam factum sit. Sicut et ipse Dominus discipulis dixit, Omnia quae audivi a Patre meo, nota feci vobis (Id. XV, 15) : et paulo post dicit, Multa habeo vobis dicere; sed non potestis illa portare modo (Id. XVI, 12) . Quomodo ergo dixerat, Omnia quae audivi a Patre meo, nota feci vobis, nisi quia illud quod per Spiritum sanctum certissime facturus erat, quasi jam fecisset, locutus est? Sic ergo cum audimus, Qui credit in Christum, non veniet in judicium; intelligamus quia non veniet ad damnationem. Dicitur enim judicium pro damnatione, sicut dicit Apostolus, Qui non manducat, manducantem non judicet (Rom. XIV, 3) : id est, non de illo male existimet. Et Dominus dicit; Nolite judicare, ne judicetur de vobis (Matth. VII, 1) . Non enim tollit nobis intelligentiam judicandi, cum et propheta dicat, Si vere justitiam diligitis, recta judicate, filii hominum (Psal. LVII, 2) ; et ipse Dominus dicat, Nolite judicare personaliter, sed justum judicium judicate (Joan. VII, 24) . Sed illo loco ubi vetat judicare, illud admonet, ne damnemus aliquem, cujus vel cogitatio nobis non est aperta, vel nescimus qualis postea sit futurus. Sic ergo cum dixit, ad judicium non veniet; hoc dixit, quia non veniet ad damnationem. Qui autem non credit, jam judicatus est (Id. III, 18) ; hoc dixit, quia jam damnatus est praescientia Dei, qui novit quid immineat non credentibus.
 
@@ -190,28 +189,28 @@ CAPUT XXVIII.
 ### CAPUT XXIX.
 
 
-[0306] {#pl.40.0306}
+[306] {#pl.40.306}
 CAPUT XXIX.
 31. Nec audiendi Donatistae negantes Ecclesiam per orbem esse diffusam. Donatus ipse a suis divisus. Donatus Romae cum Caeciliano causam dicens, nihil probat. Donatistae Baptismum nisi ipsi dederint, inanem esse volunt. Nec eos audiamus, qui sanctam Ecclesiam, quae una catholica est, negant per orbem esse diffusam, sed in sola Africa, hoc est, in parte Donati pollere arbitrantur. Ita surdi sunt adversus prophetam dicentem, Filius meus es tu, ego hodie genui te: postula a me, et dabo tibi gentes haereditatem tuam, et possessionem tuam terminos terrae (Psal. II, 7, 8) . Et alia multa, sive in Veteris, sive in Novi Testamenti libris, quae scripta sunt, ut apertissime declarent Ecclesiam Christi per orbem terrae esse diffusam. Quod cum eis objicimus, dicunt jam ista omnia fuisse completa, antequam esset pars Donati, sed postea totam Ecclesiam perisse, et in sola Donati parte reliquias ejus remansisse contendunt. O linguam superbam et nefariam! nec si vere sic viverent, ut vel inter se pacem postea custodirent. Nunc autem non attendunt jam in ipso Donato completum fuisse quod dictum est, In qua mensura mensi fueritis, in ea remetietur vobis (Matth. VII, 2) . Sicut enim Christum dividere conatus est, sic ipse a suis quotidiana concisione dividitur. Ad hoc etiam pertinet illud quod Dominus dicit, Qui enim gladio percusserit, gladio morietur (Id. XXVI, 52) . Gladius enim illo loco, siquidem in malo positus est, discordiosam linguam significat, qua tunc ille infelix Ecclesiam percussit, sed non occidit. Non enim dixit Dominus, Qui occiderit gladio, gladio morietur; sed, Qui gladio usus fuerit, inquit, gladio morietur. Ergo ille percussit Ecclesiam lingua litigiosa, qua nunc ipse conciditur, ut omnino dispereat atque moriatur. Et tamen illud tunc apostolus Petrus, non superbia sua, sed quamvis carnali, tamen amore Domini fecerat. Itaque admonitus recondit gladium: iste autem nec victus hoc fecit. Siquidem cum episcopo Caeciliano causam cum diceret, audientibus episcopis Romae, quos ipse petiverat, nihil eorum quae intenderat potuit probare; et sic remansit in schismate, ut suo gladio moreretur. Populus autem ipsius, quando non audit Prophetas et Evangelium, in quibus apertissime scriptum est Ecclesiam Christi per omnes gentes esse diffusam, et audit schismaticos, non Dei gloriam quaerentes, sed suam, satis significat servum se esse, non liberum, et aurem dexteram se habere praecisam. Petrus enim errans in amore Domini, servo, non libero, aurem dexteram praecidit. Ex quo significat, eos qui gladio schismatis feriuntur, et servos esse carnalium desideriorum, nondum eductos in libertatem Spiritus sancti, ut jam non confidant in homine; et non audire quod dextrum est, id est, Domini gloriam per catholicam Ecclesiam latissime pervagatam, sed audire sinistrum humanae inflationis errorem. Sed tamen cum Dominus dicat in Evangelio, cum per omnes gentes Evangelium fuerit praedicatum, tunc finem esse futurum (Matth. XXIV, 14) ; quomodo isti dicunt quod jam caeterae omnes gentes ceciderunt a fide, et in sola parte Donati remansit Ecclesia, cum manifestum sit, ex quo ista pars ab unitate praecisa est, nonnullas gentes postea credidisse, et adhuc esse aliquas quae nondum crediderunt, quibus quotidie non cessatur 36 Evangelium praedicari? Quis non miretur esse aliquem qui se christianum dici velit, et adversus Christi gloriam tanta impietate rapiatur, ut audeat dicere omnes populos gentium, qui modo adhuc accedunt Ecclesiae Dei, et in Dei Filium festinanter credunt, inaniter facere, quia non eos aliquis donatista baptizat? Sine dubio ista exsecrarentur homines, et eos sine dilatione relinquerent, si Christum quaererent, si Ecclesiam diligerent, si liberi essent, si aurem dexteram integram retinerent.
 
 ### CAPUT XXX.
 
 
-[0307] {#pl.40.0307}
+[307] {#pl.40.307}
 CAPUT XXX.
 32. Non audiendi Luciferiani, qui licet non rebaptizent, praeciderunt se ab Ecclesia, quia resipiscentes ab Ariana haeresi recipiebat. Nec eos audiamus, qui quamvis neminem rebaptizent, praeciderunt se tamen ab unitate, et Luciferiani magis dici quam Catholici maluerunt. In eo enim quod intelligunt baptisma Christi non esse repetendum, recte faciunt. Sentiunt enim Sacramentum sancti lavacri nusquam esse, nisi ex catholica Ecclesia; sed eam formam secum habere sarmenta praecisa, quam in ipsa vite, antequam praeciderentur, acceperant. Hi sunt enim de quibus Apostolus dicit: Habentes speciem pietatis, virtutem autem ejus abnegantes (II Tim. III, 5) . Est enim magna virtus pietatis, pax et unitas; quia unus est Deus. Hanc illi non habent, quia praecisi ab unitate sunt. Itaque, si qui ex ipsis ad Catholicam veniunt, non iterant speciem pietatis quam habent; sed accipiunt virtutem pietatis quam non habent. Nam et amputatos ramos denuo posse inseri, si non permanserint in incredulitate, apertissime Apostolus docet (Rom. XI, 23) . Quod cum Luciferiani intelligunt, et non rebaptizant, non improbamus: sed quod etiam ipsi praecidi a radice voluerunt, quis non detestandum esse cognoscat? Et ideo maxime, quia hoc eis displicuit in Ecclesia catholica, quod vere catholicae sanctitatis est. Nusquam enim tam vigere debent viscera misericordiae, quam in catholica Ecclesia, ut tanquam vera mater nec peccantibus filiis superbe insultet, nec correctis difficile ignoscat. Non enim sine causa inter omnes Apostolos hujus Ecclesiae catholicae personam sustinet Petrus: huic enim Ecclesiae claves regni coelorum datae sunt, cum Petro datae sunt (Matth. XVI, 19) . Et cum ei dicitur, ad omnes dicitur, Amas me? Pasce oves meas (Joan. XXI, 17) . Debet ergo Ecclesia catholica correctis et pietate firmatis filiis libenter ignoscere; cum ipsi Petro personam ejus gestanti, et cum in mari titubasset (Matth. XIV, 30) , et cum Dominum carnaliter a passione revocasset (Id. XVI, 22) , et cum aurem servi gladio praecidisset, et cum ipsum Dominum ter negasset (Id. XXVI, 51, 70-74) , et cum in simulationem postea superstitiosam lapsus esset (Galat. II, 12) , videamus veniam esse concessam, eumque correctum atque firmatum usque ad dominicae passionis gloriam pervenisse. Itaque post persecutionem quae per Arianos haereticos facta erat, posteaquam pax, quam quidem Catholica in Domino tenet, etiam a principibus saeculi reddita est, episcopi qui perfidiae Arianorum in illa persecutione 37 consenserant, multi correcti redire in Catholicam delegerunt, damnantes sive quod crediderant, sive quod se credidisse simulaverant. Hos Ecclesia catholica materno recepit sinu, tanquam Petrum post fletum negationis per galli cantum admonitum, aut tanquam eumdem post pravam simulationem Pauli voce correctum. Hanc illi matris charitatem superbe accipientes, et impie reprehendentes, quia Petro post galli cantum surgenti non gratulati sunt (Matth. XXVI, 75) , cum Lucifero, qui mane oriebatur, cadere meruerunt (Isai. XIV, 12) .
 
 ### CAPUT XXXI.
 
 
-[0308] {#pl.40.0308}
+[308] {#pl.40.308}
 CAPUT XXXI.
 33. Nec audiendi Cathari negantes Ecclesiam posse omnia peccata dimittere, et vetantes viduas nubere. Nec eos audiamus, qui negant Ecclesiam Dei omnia peccata posse dimittere. Itaque miseri, dum in Petro petram non intelligunt, et nolunt credere datas Ecclesiae claves regni coelorum, ipsi eas de manibus amiserunt. Isti sunt qui viduas, si nupserint, tanquam adulteras damnant, et super doctrinam apostolicam se praedicant esse mundiores (I Tim. V, 14) . Qui nomen suum si vellent agnoscere, mundanos se potius, quam mundos vocarent. Nolentes enim, si peccaverint, corrigi, nihil aliud elegerunt, nisi cum hoc mundo damnari. Nam quibus veniam peccatorum negant, non eos aliqua sanitate 38 custodiunt, sed aegris subtrahunt medicinam; et viduas suas uri cogunt, quas nubere non permittunt. Non enim prudentiores habendi sunt, quam Paulus apostolus, qui maluit eas nubere, quam uri (I Cor. VII, 9) .
 
 ### CAPUT XXXII.
 
 
-[0309] {#pl.40.0309}
+[309] {#pl.40.309}
 CAPUT XXXII.
 34. Nec qui resurrectionem carnis negant. Nec eos audiamus, qui carnis resurrectionem futuram negant, et commemorant quod ait apostolus Paulus, Caro et sanguis regnum Dei non possidebunt; non intelligentes quod ipse dicit Apostolus, Oportet corruptibile hoc induere incorruptionem, et mortale hoc induere immortalitatem. Cum enim hoc factum fuerit, jam non erit caro et sanguis, sed coeleste corpus 39 . Quod et Dominus promittit, cum dicit, Neque nubent, neque uxores ducent, sed erunt aequales Angelis Dei (Matth. XXII, 30) . Non enim jam hominibus, sed Deo vivent, cum aequales Angelis facti fuerint. Immutabitur ergo caro et sanguis, et fiet corpus coeleste et angelicum. Et mortui enim resurgent incorrupti, et nos immutabimur (I Cor. XV, 50-53) : ut et illud verum sit, quod resurget caro; et illud verum sit, quod caro et sanguis regnum Dei non possidebunt.
 
@@ -220,5 +219,5 @@ CAPUT XXXIII.
 35. Fidei simplicitate lactari oportet, cum parvuli sumus. Charitas perfecta nec cupiditatem saeculi compatitur, nec timorem. Cognitio veritatis in corde mundato. Ista fidei simplicitate et sinceritate lactati nutriamur in Christo; et cum parvuli sumus, majorum cibos non appetamus, sed nutrimentis saluberrimis crescamus in Christo, accedentibus bonis moribus et christiana justitia, in qua est charitas Dei et proximi perfecta et firmata: ut unusquisque nostrum de diabolo inimico et angelis ejus triumphet in semetipso in Christo quem induit. Quia perfecta charitas nec cupiditatem habet saeculi, nec timorem saeculi; id est, nec cupiditatem ut acquirat res temporales, nec timorem ne amittat res temporales. Per quas duas januas intrat et regnat inimicus, qui primo Dei timore, deinde charitate pellendus est. Debemus itaque tanto avidius appetere apertissimam et evidentissimam cognitionem veritatis, quanto nos videmus in charitate proficere, et ejus simplicitate 40 cor habere mundatum, quia ipso interiore oculo videtur veritas: Beati enim mundo corde, inquit, quia ipsi Deum videbunt (Matth. V, 8) . Ut in charitate radicati et fundati praevaleamus comprehendere cum omnibus sanctis, quae sit latitudo, et longitudo, et altitudo, et profundum; scire etiam supereminentem scientiam charitatis Christi, ut impleamur in omnem plenitudinem Dei (Ephes. III, 17-19) : et post ista cum invisibili hoste certamina, quoniam volentibus et amantibus jugum Christi lene est, et sarcina ejus levis (Matth. XI, 30) , coronam victoriae mereamur.
 
 
-[40] {#pl.40.40}
+[40] {#pl.40.40.2}
 In librum de Agone Christiano vide lib. 2, cap. 3, Retractationum, tom. 1, col. 631, verbis, Liber de Agone, usque ad verba, Corona victoriae. M. Scriptus anno 396, aut paulo post. Ad emendandum librum de Agone Christiano, subsidio fuerunt Mss. praeter tres Vaticanos, Gallicani septemdecim, unus in primis laudandus codex, quem Germanensi nostrae bibliothecae dono dedit illustrissimus Dominus D. Dux Noaliensis, codex item collegii Navarrici Parisiensis, codex abbatiae Victorinae, Germanensis, Corbeiensis, Remensis S. Remigii, Vindocinensis, Lyrensis, Uticensis s Ebrulphi, S. Michaelis in Periculo maris, Andegavensis S. Albini, et Andegavensis S. Sergii, Casalis Benedicti, duo Floriacensis bibliothecae, ac totidem Colbertinae, qui alias Thuanae fuerunt et collegii Fuxensis; Lovaniensium quoque variantes lectiones ex tribus Belgicis Mss. collectae; ac editiones veteres Parv., id est, Joannis Parvi, an. 1513, Am. Amerbachii, Er. Erasmi, et Lov. Lovaniensium. Comparavimus praeterea eas omnes editiones initio Retr. et Confess. t. 1, memoratas. M. Plerique Mss., diaboli. Omnes Mss., sepulcrum. Nonnulli Mss., affigatur (vel, affigitur) in aeternum carceri tenebrarum. Sic Parv. et plures Mss. At editiones aliae, fugarentur ab omnibus. Tres Mss., fugarentur ab hominibus. Editi Am. Er. et Lov., negligentes autem sui. Melius Parv. cui septem Mss. suffragantur, negligentes autem etiam suos. Nempe suos, contra quos negligentes securam fidem dicit, intelligimus catholicos fideles. Quatuor Mss. habent de negligentibus autem suis; sed male. Editi, si renuntiamus, redigimus. At Mss. omnes redigamus: et ex iisdem plures, renuntiavimus. Sic Parv. et Mss. At Am. Er. Lov., charitate in Deo gloriari. Sic Parv. cum Mss. Editi vero alii, mysteria. Parv. et plerique Mss., Dominus, qui dedit nobis. Omnes fere Mss., moveretur. Editi Parv. Am. Er. et Mss. omittunt, Christi Domini. Unus tamen codex ejus loco habet, Filii Dei. Editi, a tantis. Sed omnes Mss. carent praepositione, a. Parv. et aliquot Mss., imitatores esse Filii Dei. Lov., commutata est. Melius editi alii et Mss., commota est. Unus e Vaticanis Mss., scientiae. Editi, et actio dona sint Dei, et beatum hominem faciunt. At Mss. non habent, dona sint Dei, et. Plures Mss., non potest illam sinceram; omisso, puram et. Plerique Mss., non mori. Sic Mss. Editi vero, defluentes. Fuxensis codex, movet. Hic editi addunt, esse natum Deum; quod a Mss abest. Nonnulli codices, suis auctoribus. Male: nam reprehenduntur istic Manichaei, in quibus erant alii Electi, alii Auditores. Sic Mss. Editi vero, quoniam ipsum. Editi, Sapientia Dei Patris. Abest, Dei Patris, a Mss. Parv. et Mss., creatura corporea. Parv., ossa et nervos. Sic etiam plerique Mss., et ex his plures infra loco, sacrilegum; habent, sacrilegium. Aliquot Mss., finitur. Editi, datur. Plures vero Mss., promittitur. Editi, qui negligentes sunt in catholica fide. At Mss., qui negligentes catholicam fidem; vel, qui negligentes in catholicam fidem. Sic Parv. et plures Mss. At Am. Er. Lov., dicere. Editi addunt, fide; cujus loco subaudiri potest, Ecclesia. Unus e Vaticanis Mss., non cessat. Nonnulli codices, perturbatione. Duo Mss., sanctitate. II Retract., cap. 3. Editi, in ejus simplicitate. Abest, in, a Mss.

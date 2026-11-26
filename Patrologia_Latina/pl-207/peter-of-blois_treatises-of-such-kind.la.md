@@ -1,17 +1,17 @@
 ---
-id: pl.207.7497
-sigla: pl.207.treatises-of-such-kind
+id: pl.207.7497.la
+work: pl.207.7497
 title: "Treatises of Such Kind"
-work: "Treatises of Such Kind"
 creator: "Peter of Blois"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 207"
+authority-type: father
+edition: "PL 207"
 columns: "207"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7497.xml)"
 status: current
-anchors: "sigla.reference — {#pl.207.colN}"
+anchors: "migne-column — {#pl.207.colN}"
 ---
 
 # Treatises of Such Kind
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.207.colN}"
 **Author**: Peter of Blois  
 **Series**: PL 207  
 **Columns**: 207  
-
 [207] {#pl.207.207}
 Tractatus quales sunt
 TRACTATUS QUALES SUNT.
@@ -52,7 +51,7 @@ INCIPIT PARS PRIMA.
 ### CAP. I.
 
 
-[1007] {#pl.207.1007}
+[1007] {#pl.207.1007.2}
 CAP. I.
 
 
@@ -338,7 +337,7 @@ PARS TERTIA.
 ### CAP. I.
 
 
-[1023] {#pl.207.1023}
+[1023] {#pl.207.1023.2}
 CAP. I.
 
 
@@ -522,7 +521,7 @@ PARS QUARTA.
 ### CAP. I.
 
 
-[1039] {#pl.207.1039}
+[1039] {#pl.207.1039.2}
 CAP. I.
 
 
@@ -646,5 +645,5 @@ Praetaxatos quoque de quibus videtur, nec odio habeo, nec habere debeo. Licet en
 Explicit liber qui intitulatur, QUALES SUNT, editus per venerabilem Petrum Blesensem.
 
 
-[207] {#pl.207.207}
+[207] {#pl.207.207.2}
 Tit. 2. Luc. 14. Luc. 21. III Reg. 17. Isa. 5. Marc 10. Jac. 1. Eccli. 3. I Joan. 4. Gen. 9. Matth. 24. Matth. 7. Luc. 11. Matth. 6. Ibid. Matth. 15. Joan. 10. Ibid. Joan. 15. Jac. 2. Joan. 10. Ibid. Joan. 15. Joan. 10. Isa. 53. Joan 1. Philipp. 2. Joan. 10. II Cor. 2. Isa. 49. I Cor. 3. Joan. 7. Psal. 82. Phil. 3. Job 15. Isa. 49. Ibid. I Reg. 2. Isa. 49. Rom. 1. Psal. 11. Eccli. 2. Psal. 27. Psal. 117. Ezech. 2. Jer. 6. Job 15. Prov. 2. Prov. 14. Jer. 9. Psal. 139. Psal. 100. Psal. 34. Psal. 69. Psal. 39. I Reg. 23. Psal. 100. II Reg. 10. Cap. 18. Deut. 10. Cap. 16. Sap. 4. Psal. 120. Psal. 119. Psal. 140. Job 32. Gen. 34. Gen. 25. Gen. 27. Gen. 34. Rom. 9. Gen. 39. Gen. 37. Phil. 3. Ezech. 1. Gen. 3. Ibid. Luc. 9. I Reg. 2. Num. 16. Eccli. 28. Prov. 1. Ibid. Joan. 11. Psal. 140. Psal. 13. Apoc. 22. Prov 4. Joan. 5. Ephes. 5. I Petr. 5. Galat. 5. Act. 10. Apoc. 19. I Cor. 1. Ibid. Matth. 4. I Cor. 4. Ibid. I Paralip. 28. Isa. 1 Matth. 9. I Reg. 16. Job 12. Job 2. Job 31. Rom. 13. Psal. 73. Psal. 46. Hebr. 2. Ibid. 2. Prov. 18. Psal. 144. Galat. 4. Luc. 2. Matth. 11. Jon. 3. II Reg. 12. Luc. 22. Matth. 26 Luc. 23. Psal. 143. Ibid. I Cor. 15. Psal. 143. Rom. 8. Ibid. Rom. 7. Ibid. Prov. 8. Psal 143. Psal. 75. Sap. 6. Luc. 7. Psal. 115. Matth. 23. Psal. 113. I Cor. 15. I Cor. 4. Joan. 5. Matth. 5. Matth. 25. II Cor. 1. Psal. 61. Isa. 9. Psal. 119. Ibid. II Reg. 32. Exod. 10. Ibid. Gen. 27. Psal. 105. Cant. 6. Exod. 2. Matth. 9. Matth. 13. Matth. 18. Eccl. 3. II Tim. 4. Psal. 143. Psal. 83. Jer. 7, Matth. 21. Isa. 1. Joan. 2. Matth. 21. Baruch. 3. Luc. 22. Luc. 22. Joan. 2. Ibid. Matth. 6. Psal. 68.

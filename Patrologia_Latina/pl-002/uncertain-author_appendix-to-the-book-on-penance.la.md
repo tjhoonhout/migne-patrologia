@@ -1,17 +1,17 @@
 ---
-id: pl.002.789
-sigla: pl.2.appendix-to-the-book-on-penance
+id: pl.002.789.la
+work: pl.002.789
 title: "Appendix to the book On Penance"
-work: "Appendix to the book On Penance"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 2"
+authority-type: father
+edition: "PL 2"
 columns: "2"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/789.xml)"
 status: current
-anchors: "sigla.reference — {#pl.2.colN}"
+anchors: "migne-column — {#pl.2.colN}"
 ---
 
 # Appendix to the book On Penance
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.2.colN}"
 **Author**: Uncertain author  
 **Series**: PL 2  
 **Columns**: 2  
-
 [2] {#pl.2.2}
 Appendix ad librum De poenitentia
 LIBER DE POENITENTIA.
@@ -49,7 +48,7 @@ XII. Adhortatio ad poenitentiam, propositis exemplis confirmatur.
 Notae ad Caput primum.
 
 
-[1209B] {#pl.2.1209b}
+[1209B] {#pl.2.1209b.2}
 Poenitentiam. Poenitentia S. Isid., Ep. Hispal., lib. IV, Orig., c. 19, appellata fuit quasi punientia, eo quod ipse homo in se puniat poenitendo, quod male admisit. Idem ferme ait auctor lib. de Vera et falsa poenit. (olim S. Augustino adscripti), c. 19, inquiens: Poenitere idem est ac poenam tenere, ut nempe homo semper puniat in se ulciscendo, quod commisit peccando. Graecis dicitur μετάνοια, mutatio mentis, seu prioris sententiae, a μετανοεῖν, quod est post intelligere, seu post factum sapere. Hoc eodem sensu dicitur quoqueμετάγνωσις, μετάγνοια et μεταμέλεια.
 
 
@@ -66,7 +65,7 @@ Ratione, seu vera notione, ac definitione.
 Auctore. Supple: recte cognoscendo. Et quomodo cognoscerent, qui adeo excaecato intellectu erant, ut Divinitatem in sideribus, hominibus, brutis, et vilissimis quibuslibet creaturis, reponerent?
 
 
-[1210B] {#pl.2.1210b}
+[1210B] {#pl.2.1210b.2}
 Ordinavit. Omnia enim haec fecit secundum consilia infinitae SAPIENTIAE suae.
 Extraneis, i. e., Extra veri Dei cognitionem positis, ac ab eadem alienis.
 Procellam. De florida hac allegoria jam in Diss. Interc. diximus.
@@ -964,5 +963,5 @@ Sed quomodo restitutus Adam per poenitentiam in Paradisum? Non utique terrestrem
 Non tacet. Exemplo suo nobis adhucdum praedicans, qui in laboribus, inter spinas et tribulos in sudore vultus sui, tanquam perpetua poenitentiae opera, terram coluit, et ex ea comedit panem suum, ut scilicet nobis documento esset, nonnisi per laboriosae poenitentiae opera ad PARADISUM COELESTEM, sed perpetuo deinceps incolendum, perveniri posse.
 
 
-[2] {#pl.2.2}
+[2] {#pl.2.2.2}
 Imo potius Isai., c. V, v. 18. Vide Lacerdam in hunc locum, hujus operis, tom. I, col. 1247. ED.

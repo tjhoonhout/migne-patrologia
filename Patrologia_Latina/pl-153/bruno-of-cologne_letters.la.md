@@ -1,17 +1,17 @@
 ---
-id: pl.153.3389
-sigla: pl.153.letters
+id: pl.153.3389.la
+work: pl.153.3389
 title: "Letters"
-work: "Letters"
 creator: "Bruno of Cologne"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 153"
+authority-type: father
+edition: "PL 153"
 columns: "153"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3389.xml)"
 status: current
-anchors: "sigla.reference — {#pl.153.colN}"
+anchors: "migne-column — {#pl.153.colN}"
 ---
 
 # Letters
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.153.colN}"
 **Author**: Bruno of Cologne  
 **Series**: PL 153  
 **Columns**: 153  
-
 [153] {#pl.153.153}
 Epistolae
 DIVI BRUNONIS EPISTOLAE BINAE Quas scripsit ex eremo Calabriae cum ex urbe Roma ad eam se solitudinem, in qua et obiit, postliminio se recepisset.

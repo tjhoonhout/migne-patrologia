@@ -1,17 +1,17 @@
 ---
-id: pl.129.945
-sigla: pl.129.on-ancient-episcopal-promotions
+id: pl.129.945.la
+work: pl.129.945
 title: "On Ancient Episcopal Promotions"
-work: "On Ancient Episcopal Promotions"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 129"
+authority-type: father
+edition: "PL 129"
 columns: "129"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/945.xml)"
 status: current
-anchors: "sigla.reference — {#pl.129.colN}"
+anchors: "migne-column — {#pl.129.colN}"
 ---
 
 # On Ancient Episcopal Promotions
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.129.colN}"
 **Author**: Uncertain author  
 **Series**: PL 129  
 **Columns**: 129  
-
 [129] {#pl.129.129}
 De antiquis episcoporum promotionibus
 DE ANTIQUIS EPISCOPORUM PROMOTIONIBUS Cum diversis formularum ad eas spectantium et formatarum exemplis. (Apud Mansi, Conc. tom. XVI, Append. pag. 879.)
@@ -262,5 +261,5 @@ In Dei nomine sanctissimo ac reverendissimo fratri Illi episcopo, Ille Illius ur
 Cognoscat fraternitas seu charitas vestra, quia iste praesens presbyter nomine Ille, in parochia et in ecclesia nostra sacris litteris educatus fuit, et ab infantia fuit apud nos, seu praedecessores nostros, bonum habens testimonium, bonamque continentiam et innocentem vitam deducens. Unde placuit illi modo ut ad aliam Ecclesiam se converteret, volens sibi quaerere seniorem, qui se de rebus temporalibus adjuvet, et cui ille secundum ministerium, quod sibi injunctum est, obsequium praebeat. Unde vestram fraternitatem compertam facimus, ut cuicunque placuerit eum suscipere, absque ulla ambiguitate hoc faciat, sciens illum et boni esse testimonii, et a nobis sibi ab Ecclesia, quae nobis ad regendum concessa est, migrandi licentiam accepisse. Et ut hae litterae firmiorem obtineant dignitatem, meliusque eis fides adhibeatur, manu nostra eas subterfirmavimus.
 
 
-[129] {#pl.129.129}
+[129] {#pl.129.129.2}
 In hac secunda formata, quae luxatissima et mendosissima est, quasdem voces punctis indicatas omisimus, eo quod sensum non redderent. Alia pauca tute emendavimus, uti M speculator pro eo quod scriptum est inspeculator. Episcopi enim nomen, quod hoc loco signatur, incipit a littera M, ut sub finem ipsius formatae traditur; facilique amanuensium oscitantia in pro m nonnunquam scribitur. Catalogus episcoporum Ecclesiae Theatinae apud Ughellum, cum sit imperfectus, hujus episcopi nomen a littera M incipiente non suggerit. Cum vero memoretur imperatrix, quae Beneventi partibus versabatur, noteturque indictio XV, indicari videtur sive Adelais Ottonis I uxor, sive Theophania conjux Ottonis II, quae aliquoties in iisdem partibus exstitere. Etsi enim Angilberga Ludovici II uxor ibidem fuerit; indictio tamen XV ipsi non congruit. Hinc ergo ille Theatinus episcopus M. sub Ottonis I vel II imperio vixit, ac Theatinorum episcoporum catalogo adjiciendus est. ([BALLERINII.])

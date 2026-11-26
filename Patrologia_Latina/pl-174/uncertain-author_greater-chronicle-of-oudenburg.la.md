@@ -1,17 +1,17 @@
 ---
-id: pl.174.889
-sigla: pl.174.greater-chronicle-of-oudenburg
+id: pl.174.889.la
+work: pl.174.889
 title: "Greater Chronicle of Oudenburg"
-work: "Greater Chronicle of Oudenburg"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 174"
+authority-type: father
+edition: "PL 174"
 columns: "174–1563D"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/889.xml)"
 status: current
-anchors: "sigla.reference — {#pl.174.colN}"
+anchors: "migne-column — {#pl.174.colN}"
 ---
 
 # Greater Chronicle of Oudenburg
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.174.colN}"
 **Author**: Uncertain author  
 **Series**: PL 174  
 **Columns**: 174–1563D  
-
 [174] {#pl.174.174}
 Chronicon Aldenburgense majus
 CHRONICON MONASTERII ALDENBURGENSIS MAJUS. EDIDIT R. D. F. VAN DE PUTTE COLL. EPISC. BRUG. RECTOR.( Recueil de chroniques, chartes et autres documents concernant l' histoire et les antiquités de la Flandre occidentale, publié par la société d' émulation de Bruges. Gand, 1843.--Première série, Chroniques des monastères de Flandre.)
@@ -847,11 +846,11 @@ Vita Gasparis de Bovincourt 45 .
 Gaspar de Bovincourt, nobilis Arthesius, in juventute sua in Aquicinctina abbatia religiosa vota emisit; deinde moribus ac prudentia singulari 81 praeditus, dignus inventus est ut in abbatem eligeretur antiquissimi caenobii S. Petri Aldenburgi, tertio lapide a Brugensi urbe distantis. Vir erat per omnia gravis ac elegans, corporis habitu decorus, moribus laudabilis, ac patriae nostrae primoribus gratus, adeoque dignissimus ut in concessum ordinum Flandriae adsumeretur; eorum autem nomine, quarto praelatus sui anno, id est 1372, missus in Hispaniam ad potentissimum regem Philippum II, ut praesentem tunc temporis statum exponeret, magna solertia ac prudentia commissione sua functus est, retulitque ordinibus felicem missionis suae successum. Scripsit varia, inter quae ab authoribus recensentur imprimis Itinerarium Jerosolymitanum et ad montem Sinai, in quo accurate omnia illa quae per longum illud iter illi memorabilia obvenerunt descripsit. Tractatum de Arithmetica, Exhortationes spirituales ad fratres ac denique versu gallico librum unum de Providentia divina, alterum de sui ipsius cognitione, qui quidem praelo parati, jam erant approbati a doctissimo nostro Jacobo Pamelio, tunc temporis canonico S. Donatiani ac librorum censore, sed additionem praeclusit magni illius viri obitus, nam ubi phtisi laborans, mitiorem aerem quaerit et se transfert in villam Craneburgicam prope Brugas, ibidem vitae suae finem invenit 11 februarii, anno 1577, postquam abbatiae praefuisset septem annis, mensibus decem, diebus septem. Cadaver autem ad monasterium devectum ibidem in choro juxta summum altare, ad latus sinistrum, tumulatum fuit. Possevinus vero, in suo apparatu honorificam illius viri mentionem facit, nec immerito, nam praeter nobilitatem generis, Jerosolymitani equitis titulum, dignitatem abbatialem, multarum linguarum notitiam ac dexteritatem in summis negotiis, commendabant eum infucata pietas, morum modestia ac eruditio non vulgaris.
 
 
-[174] {#pl.174.174}
+[174] {#pl.174.174.2}
 Flandr. illust. edit. Col. Agrip. t. I, p. 318. Voici ce que dit Sanderus de ce Conon à la page 317 de l' ouvrage cité: Erat Conon memoratus ipsius comitis cubicularius, quo etiam titulo et dignitatis praerogativa omnes antiquitus oppidi Aldenburgensis praetores gavisi sunt. Comites siquidem Flandriae, regis more quatuor ab initio habuisse memorantur magistratus praecipuos, scilicet cancellarium, magistrum equitum, cubicularium et pocillatorem: iique dicebantur vulgo ministeriales domus. Cancellarius erat praepositus S. Donatiani Brugis, magister equitum, praefectus Insulensis, pocillator praefectus Thoraltanus et Cubicularius praefectus sive praetor Aldenburgensis. Sanderus a tiré ce passage de la chronique de George Cabillau, qui l' avait copié lui-même des archives de Bergues-Saint-Winoc. Fl. illust. edit. cit. p. 317 et seq. Tom. V, p. 242 et 551. Edit. Lut. Paris Antiq. Fl., p. 88. Malbranq, Vredius etc. Sidonius Apollinaris. Est hic Prologus secundae partis Chronodromi Brandonis, qui anteponitur Chronïco Alden burgensi. Hunc Prologum exscripsi ex Brandone.
 
 
-[1525D] {#pl.174.1525d}
+[1525D] {#pl.174.1525d.2}
 Anno 835. Compilator Aldenburgensis eadem habet ac Brando, sed aliis verbis; videntur hausisse eodem fonte
 Anno 853. Uterque exscribit fabulam Joannae papissae ex Martino Polono. Idem fecerunt ad annos 845 et 846.
 Anno 856. Brando enumerat opera Rhabani Mauri, de quibus nonnulla ad verbum inserta lego MS. Aldenb. an. 825.
@@ -866,14 +865,14 @@ Anno 888. Brando Agapetum II pontif max. ponit; Aldenb. eodem anno, tanquam pont
 Anno 892. Cfr. Ald. cum Brandone ad an. 891 et constabit unum ex alio non sumpsisse quae narrantur.
 
 
-[1527D] {#pl.174.1527d}
+[1527D] {#pl.174.1527d.2}
 Anno 893. Habet Ald. quae citat Brando de iisdem Normannis ad an. 894.
 Anno 908. Brando notat ex Chronicis, nempe Cluniacensibus.
 Anno 909. Ald. habet quae Brando ad an. 910.
 Anno 916. Eadem habet Brando sed aliis verbis.
 
 
-[1528D] {#pl.174.1528d}
+[1528D] {#pl.174.1528d.2}
 Anno 925. Aldenb. ea aliis verbis habet et fusius quam Brando, quae ea ad. an. seq. notat.
 Anno 961. Male hanc mortem refert Brando ad annum 966.
 
@@ -883,7 +882,7 @@ Anno 966. Fere eadem habet Brando ad. an. 967.
 Anno 988. Chronicon S. Bertini seu Iperii idem factum refert.
 
 
-[1533D] {#pl.174.1533d}
+[1533D] {#pl.174.1533d.2}
 Anno 1025. Haec habet Brando ad annum 1027.
 Anno 1028 et 1029. Iperius hoec aliter narrat.
 Anno 1030. Eodem fere modo, sed anno seq. haec narrantur a Brandone.
@@ -910,12 +909,12 @@ Articuli V, VI, VII, VIII et IX minoris chronici referuntur in Majori ad annum 6
 Anno 1091. Agitur de iisdem miraculis in Actis sanctorum ad 15 augusti. Videtur Aldenb. usus fuisse MS Thosano, vel simili saltem, quo usi sunt Bollandistae.
 
 
-[1537D] {#pl.174.1537d}
+[1537D] {#pl.174.1537d.2}
 Anno 1096. Fusius apud Brandonem, qui exscripsit ex Gestis Francorum.
 Anno 1099. Alia manus scripsit nos versus.
 
 
-[1538D] {#pl.174.1538d}
+[1538D] {#pl.174.1538d.2}
 Anno 1119. Aldenb. ad hunc annum refert mortem comitis et anno seq. nempe 1120, iterum hanc mortem refert ex Brandone.
 
 
@@ -942,6 +941,6 @@ Anno 1205. Pauca hic differunt a Brandone. Cfr. Genealogiam comitum Flandriae, u
 An. 1213 et 1214. Fusius in Brandone. Alia manu exarati sunt hi versus. Alia manu sunt scripta. Idem relata annis 1225 et 1227. Omnia haec alia manu sunt scripta. Idem dicendum de relatis annis 1246 et 1253. Omnes hi versus alia manu sunt scripti Idem dicendum de versibus annis seqq. relatis.
 
 
-[1563D] {#pl.174.1563d}
+[1563D] {#pl.174.1563d.2}
 Anno 1303. Aldenb. erronee narrat hoc anno pugnam Montis in Peuvla, rectius anno sequenti eam narrat Brando.
 Anno 1326. Aldenb. videtur abbreviasse Brandonem. Desumpta ex Amphitheatro illust. virorum Brugensium, Ms a P. J. Van Male, quod asservatur in musaeo praenob. D. Van Huerne de Puyenbeke. Brugis. Plura curiosa de Hariulpho refert Foppens in Bibliotheca Belgica, t. I, p. 432. Ex eodem Ms Musaei Praenob. D. Van Huerne de Puyenbeke.

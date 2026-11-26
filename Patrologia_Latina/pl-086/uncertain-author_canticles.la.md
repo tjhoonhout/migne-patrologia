@@ -1,17 +1,17 @@
 ---
-id: pl.086.835
-sigla: pl.86.canticles
+id: pl.086.835.la
+work: pl.086.835
 title: "Canticles"
-work: "Canticles"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 86"
+authority-type: father
+edition: "PL 86"
 columns: "86"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/835.xml)"
 status: current
-anchors: "sigla.reference — {#pl.86.colN}"
+anchors: "migne-column — {#pl.86.colN}"
 ---
 
 # Canticles
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.86.colN}"
 **Author**: Uncertain author  
 **Series**: PL 86  
 **Columns**: 86  
-
 [86] {#pl.86.86}
 Cantica
 INCIPIUNT CANTICI.
@@ -28,12 +27,12 @@ INCIPIUNT CANTICI.
 CANTICUM DEUTERONOMII. Capitulo 33.
 
 
-[0845A] {#pl.86.0845a}
+[845A] {#pl.86.845a}
 Aña. Apparuit Dominus de monte Faran, et cum eo sanctorum milia.
 Dominus de Sina veniet: et de Seir ortus est nobis.
 
 
-[0845B] {#pl.86.0845b}
+[845B] {#pl.86.845b}
 Apparuit Dominus de monte Faran: et cum eo sanctorum milia.
 In dextera eius ignea lex: dilexit populos.
 Omnes sancti in manu illius sunt: et qui adpropinquant pedibus eius accipient de doctrina illius.
@@ -45,7 +44,7 @@ Quasi primogenita tauri pulcritudo eius cornua rinocerotis cornua illius: in ips
 II. CANTICUM ESAIE PROPHETE. Capitulo 8 et 9.
 
 
-[0845C] {#pl.86.0845c}
+[845C] {#pl.86.845c}
 Aña. Deus fortis super tronum David sedebit ut confirmet illud usque in sempiternum.
 Liga testimonium et signa legem in discipulis meis: expectabo Dominum, qui abscondit faciem suam a domo Jacob et prestolabor eum.
 Ecce ego et pueri quos dedit mici Dominus in signum et in portentum Srahelis: a Domino exercituum, qui habitat in monte Syon.
@@ -54,7 +53,7 @@ Numquid non populus a Deo suo requirit pro vivis ac mortuis: et ad legem magis, 
 Quod si non dixerint iuxta verbum hoc: non erit eis matutina lux.
 
 
-[0845D] {#pl.86.0845d}
+[845D] {#pl.86.845d}
 Et transibit per eam, et corruet et esuriet: et cum esurierit irascetur et maledicet regi suo et Deo suo.
 Et suscipiet [suspiciet] sursum: et ad terram intuebitur.
 Et ecce tribulatio, et tenebre, dissolutio et angustia et caligo persequens: et non poterit avolare de angustia sua.
@@ -62,11 +61,11 @@ Primo tempore allebata est terra Zabulon, et terra Neptalim: et in novissimo adg
 Gentium populus qui sedebat in tenebris vidit lucem magnam: habitantibus in regione umbre mortis, lux horta est eis.
 
 
-[0846A] {#pl.86.0846a}
+[846A] {#pl.86.846a}
 Multiplicasti gentem, non magnificasti letitiam letabuntur coram te sicut letantur in messe: sicut exultant victores, quando dividunt spolia.
 
 
-[0846B] {#pl.86.0846b}
+[846B] {#pl.86.846b}
 Iugum enim honeris eius, et virgam humeris eius et scepturum exactoris eius: superasti sicut in die Madian.
 Quia omnis violenta predatio cum tumultu et vestimentum mixtum sanguine: erit in combustione et cibus ignis.
 Parvulus enim natus est nobis filius datus est nobis: et factus est principatus eius super humeros eius.
@@ -75,7 +74,7 @@ Deus fortis pater futuri seculi: princeps pacis.
 [LXVI] Multiplicabitur eius imperium: et pacis eius non erit finis.
 
 
-[0846C] {#pl.86.0846c}
+[846C] {#pl.86.846c}
 Super solium David sedebit et super regnum eius: ut confirmet illud et corroboret in iudicio et iustitia amodo et usque in sempiternum.
 Zelus Domini exercituum: faciet hoc.
 
@@ -87,7 +86,7 @@ Et subvertentur condensa saltus ferro: et Libanus cum excelsis cadet.
 Et egredietur virga de radice Jesse: et flos de radice eius ascendet.
 
 
-[0846D] {#pl.86.0846d}
+[846D] {#pl.86.846d}
 Et requiescet super eum spiritus Domini, spiritus sapientie et intellectus, spiritus consilii et fortitudinis, spiritus scientie et pietatis: et replebit eum spiritu timoris Domini.
 Non secundum visionem oculorum indicabit: neque secundum auditum aurium arguet: set iudicabit in iustitia pauperes et arguet in equitate pro mansuetis terre.
 Et percutiet terram virga horis sui: et spiritu labiorum suorum interficiet impium.
@@ -95,7 +94,7 @@ Et erit iustiti cingulum lumborum eius: et fides cinctorium renum eius.
 Habitabit lupus cum agno: et pardus cum edo accubabit.
 
 
-[0847A] {#pl.86.0847a}
+[847A] {#pl.86.847a}
 Vitulus et leo et obis simul niorabuntur: et puer parvulus minabit eos.
 Vitulus et ursus pascentur: et simul requiescent catuli eorum.
 Et leo quasi bos comedet paleas et delectabitur infans ab ubere.
@@ -106,7 +105,7 @@ Radix Gesse qui stat in signum populorum: ipsum gentes deprecabuntur et erit sep
 ### IV. CANTICUM ESAIE PROPHETE Capitulo 30.
 
 
-[0847B] {#pl.86.0847b}
+[847B] {#pl.86.847b}
 IV. CANTICUM ESAIE PROPHETE Capitulo 30.
 Deus iudicii Dominus: beati omnes qui expectant eum.
 Populus enim Syon habitabit in Iesuralem plorans: nequaquam plorabis miserans miserebitur tui.
@@ -116,13 +115,13 @@ Et erunt oculi tui videntes preceptorem tuum: et aures tue audient verbum post t
 Hec via ambulate in ea neque ad dexteram neque ad sinistram, et contaminabis lamminas sculptilium argenti tui: et vestimentum conflatilis auri tui et disperges ea sicut inmunditiam menstruate. Egredere dices ei.
 
 
-[0847C] {#pl.86.0847c}
+[847C] {#pl.86.847c}
 Et dabitur plubia semini tuo ubicumque seminaberis in terra: et panis frugum terre erit uberrimus et pinguis.
 Pascentur in possessione tua in die illa agnus spatiose et tauri tui et pulli asinorum tuorum qui operantur terram: commixtum migma comedent: sic in area ut ventilatum est.
 Et erunt super omnem montem excelsum et super omnem collem elebatum rivi currentium aquarum: in die interfectionis multorum cum ceciderit turris.
 
 
-[0847D] {#pl.86.0847d}
+[847D] {#pl.86.847d}
 Et erit lux lune sicut lux solis: et lux solis erit septempliciter sicut lux septem dierum: in die qua alligaberit Dominus vulnus populi sui et percussuram plage eius sanaberit.
 Ecce nomen Domini venit de longinquo: ardens furor eius et gravis ad portandum.
 Labia eius repleta sunt indignatione: et lingua eius quasi ignis devorans.
@@ -130,7 +129,7 @@ Spiritus eius velut torrens inundans usque ad medium coliium eternorum ad perden
 Canticum erit vobis sicut nox sanctificate solemnitatis: et letitia cordis sicut qui pergit cum tibia ut intret in montem Domini ad fortem Srahel.
 
 
-[0848A] {#pl.86.0848a}
+[848A] {#pl.86.848a}
 Et auditam faciet Dominus gloriam vocis sue: et terrorem bracii sui ostendet in comminatione furoris et flamme ignis devorantis.
 Allidet in turbine: et in lapide grandinis.
 [LXVII] A voce enim Domini pabebit Assur virga percussus: et erit transitus virge fundatus quam requiescere faciet Dominus super eum.
@@ -141,7 +140,7 @@ Flatus enim Domini: sicut torrens sulforis succendens eum.
 V. CANTICUM ESAIE PROPHETE. Capitulo 35.
 
 
-[0848B] {#pl.86.0848b}
+[848B] {#pl.86.848b}
 Aña. Ecce Deus noster veniet et salvos nos faciet.
 Confortate manus dissolutas: et genua debilia roborate.
 Dicite pusillanimes: confortamini et nolite timere
@@ -151,7 +150,7 @@ Tunc saliet sicut cerbus claudus: et aperta erit lingua mutorum.
 Quia scisse sunt in deserto aque et torrentes in solitudine et que erant arida in stagna et sitientes in fontes aquarum.
 
 
-[0848C] {#pl.86.0848c}
+[848C] {#pl.86.848c}
 In cubilibus in quibus prius dracones habitabant horietur viror calami et iunci: et erit ibi semita et via et via sancta vocabitur.
 Non transibit per eam pollutus set hec erit nobis directa via: ita ut stulti non errent per eam.
 Non erit ibi leo et mala bestia non ascendet per ea: nec invenietur ibi.
@@ -162,7 +161,7 @@ Gaudium et letitiam obtinebunt: et fugiet dolor et gemitus.
 VI. CANTICUM ESAYE PROPHETE. Capitulo 40
 
 
-[0848D] {#pl.86.0848d}
+[848D] {#pl.86.848d}
 Aña. Parate viam Domino rectas facite semitas Dei nostri.
 Consolamini consolamini popule meus: dicit Dominus Deus vester.
 Loquimini ad cor Iherusalem et vocate eam quoniam completa est malitia eius, dimisse sunt iniquitates illius: suscepit de manu Domini duplicia pro omnibus peccatis suis.
@@ -171,7 +170,7 @@ Omnis vallis exaltabitur et omnis mons et collis humiliabitur.
 Et erunt praba in directa: et aspera in vias planas.
 
 
-[0849A] {#pl.86.0849a}
+[849A] {#pl.86.849a}
 Et revelabitur gloria Domini: et videbit omnis caro pariter quod hos Domini locutum est.
 Vox dicentis clama: et dixi quid clamabo.
 Omnis caro fenum: et omnis gloria eius quasi flos agri.
@@ -182,7 +181,7 @@ Super montem excelsum ascende tu qui evangelizas Syon exalta in fortitudine voce
 ### VII. CANTICUM ESAYE PROPHETE.
 
 
-[0849B] {#pl.86.0849b}
+[849B] {#pl.86.849b}
 VII. CANTICUM ESAYE PROPHETE.
 Aña. Ecce Dominus in fortitudine veniet et bracium eius cum dominatione.
 Ecce Dominus Deus in fortitudine veniet: et bracium eius dominabitur.
@@ -192,7 +191,7 @@ Quis mensus est pugillo aquas: et celos palmo ponderabit.
 Quis appendit tribus digitis molem terre: et librabit in pondere montes et colles in statera?
 
 
-[0849C] {#pl.86.0849c}
+[849C] {#pl.86.849c}
 Quis adiubit spiritum Domini: aut quis consiliarius eius fuit et ostendit illi?
 Quum quo inid [ Forte, iniit] consilium et instruxit eum; et docuit eum semitam iustitie; et erudibit eum scientia: et viam prudentie ostendit illi.
 Ecce gentes quasi stille situle: et quasi momentum instatere reputate sunt.
@@ -203,7 +202,7 @@ Omnes gentes quasi non sint sic sunt coram eo: [LXVIII] et quasi nicilum et inan
 VIII. CANTICUM ESAYE PROPHETE. Capitulo 42.
 
 
-[0849D] {#pl.86.0849d}
+[849D] {#pl.86.849d}
 Cantate Domino canticum nobum: laus eius ab extremis terrae.
 Qui descenditis in mare et plenitudo eius: insule et habitatores earum.
 Sublebetur desertum et civitates eius: in domibus habitabit Cedar.
@@ -212,7 +211,7 @@ Ponent Domino gloriam: et laudem eius in insulis nuntiabunt.
 Dominus sicut fortis egredietur: et sicut vir preliator suscitabit zelum.
 
 
-[0850A] {#pl.86.0850a}
+[850A] {#pl.86.850a}
 Vociferabitur et clamabit: et super inimicos suos confortabitur.
 Tacui semper silui patiens fui: sicut pariens loquar.
 Dissipabo et obsorbebo simul desertos faciam montes et colles: et omne germen eorum exiccabo.
@@ -224,7 +223,7 @@ Ponam tenebras coram eis in luce: et prava in recta.
 IX. CANTICUM ESAYE PROPHETE. Capitulo 49.
 
 
-[0850B] {#pl.86.0850b}
+[850B] {#pl.86.850b}
 Aña. Consolatus est Dominus populum suum: et pauperum suorum miserebitur.
 Hec dicit Dominus redemtor Srahel sanctus eius: ad contemtibilem animam et abominatam gentem ad servum dominorum.
 Reges videbunt et consurgent principes et adorabunt propter Dominum quia fidelis est: et sanctus Srahel qui elegit te.
@@ -233,7 +232,7 @@ Et serbabi et dedi te in fedus populi: ut suscitares terram et possideres heredi
 Ut diceres his qui vincti sunt exite: et his qui in tenebris sunt revelamini.
 
 
-[0850C] {#pl.86.0850c}
+[850C] {#pl.86.850c}
 Super vias pascentur: et in omnibus planis pascua eorum.
 Non esurient neque sitient et non percutiet eos estus et sol: quia miserator eorum reget eos et ad fontes aquarum potabit illos.
 Et ponam omnes montes meos in via: et semite mee exaltabuntur.
@@ -244,7 +243,7 @@ Laudate celi et exulta terra, iubilate montes laudem: quia consolatus est Dominu
 X. CANTICUM ESAYE PROPHETE. Capitulo 51.
 
 
-[0850D] {#pl.86.0850d}
+[850D] {#pl.86.850d}
 Aña. Salus mea in sempiternum erit dicit Dominus et iustitia mea in generatione et generatione.
 Adtendite ad me popule meus: et tribus mea me audite.
 Quia lex a me exiet: et iudicium meum in luce populorum requiescet.
@@ -254,7 +253,7 @@ Lebate in celum oculos vestros: et videte sub terra deorsum.
 Quia celi sicut fumus liquescent et terra sicut vestimentum adteretur: et habitatores eius sicut hec interibunt.
 
 
-[0851A] {#pl.86.0851a}
+[851A] {#pl.86.851a}
 Salus autem mea in sempiternum erit: et iustitia mea non deficiet.
 Audite me qui scitis iustum populum: lex mea in corda eorum.
 Nolite timere obprobrium hominum: et blasfemias eorum ne metuatis.
@@ -264,7 +263,7 @@ Consurge consurge induere fortitudine bracium Domini: consurge sicut in diebus a
 Numquid non tu percusisti supervum: vulnerasti draconem?
 
 
-[0851B] {#pl.86.0851b}
+[851B] {#pl.86.851b}
 Numquid non tu exsiccasti mare: aquam abyssi veementis
 Qui posuisti profundum maris viam: ut transirent liberati.
 Et nunc qui redemti sunt a Domino convertentur et venient in Syon laudantes: et letitia sempiterna super capita eorum.
@@ -276,7 +275,7 @@ XI. CANTICUM ESAYE PROPHETE. Capitulo 52.
 Aña. Quam pulcri super montes pedes adnuntiantis pacem predicantis salutem dicentis regnabit Dominus Deus tuus.
 
 
-[0851C] {#pl.86.0851c}
+[851C] {#pl.86.851c}
 Consurge consurge induere fortitudine tua Syon: indere [induere] vestimentis glorie tue Iherusalem civitas sancta.
 Quia non adiciet ultra ut pertranseat per te incircumcisus et immundus: excutere de pulvere consurge sede Iherusalem, solbe vincula colli tui captiba filia Syon.
 Quia haec dicit Dominus, gratis venumdati estis: et sine argento redimemini.
@@ -284,7 +283,7 @@ Quia hec dicit Dominus Deus, in Egypto descendit populus meus in principio ut co
 Et nunc: quid mici est hec dicit Dominus, quoniam ablatus est populus meus gratis.
 
 
-[0851D] {#pl.86.0851d}
+[851D] {#pl.86.851d}
 Dominatores eius inique agunt dicit Dominus: et iugiter tota die nomen meum blasfematur.
 Propter hoc sciet populus meus nomen meum in die illa: quia ego ipse: quia ego ipse qui loquebar ecce adsum.
 Quam pulcri super montes pedes evangelizantis et praedicantis pacem: adnuntiantis bonum praedicantis salutem dicentis Syon, regnabit Dominus Deus tuus.
@@ -294,7 +293,7 @@ Vox speculatorum tuorum lebaberunt vocem simul laudabunt: quia oculum ad oculum 
 XII CANTICUM ESAYE PROPHETE. Capitulo 56
 
 
-[0852A] {#pl.86.0852a}
+[852A] {#pl.86.852a}
 Aña. Iuxta est salus mea ut veniat et iustitia mea ut reveletur ayt Dominus.
 Hec dicit Dominus, custodite iudicium et facite iustitiam: quia iuxta est salus mea ut veniat et iustitia mea ut reveletur.
 Beatus vir qui facit hoc: et filius hominis qui adprehendit istut.
@@ -303,7 +302,7 @@ Et non dicat filius advene qui aderet Domino dicens: separationem dividet me Dom
 Et non dicat eunucus, ecce ego lignum aridum: quia hec dicit Dominus eunucis.
 
 
-[0852B] {#pl.86.0852b}
+[852B] {#pl.86.852b}
 Qui custodierint sabbata mea et elegerint que volui et tenuerint fedus meum: dabo eis in domo mea et in muris meis locum et nomen melius a filiis et a filiabus nomen sempiternum dabo eis quod non peribit.
 Et filius advene qui aderet Domino ut colant eum: et qui diligunt nomen eius ut sint ei in servos.
 Omnem custodientem sabbatum ne polluat illut et tenentes fedus meum: adducam eos in monte sancto meo et letificabo eos in domo orationis mee.
@@ -312,7 +311,7 @@ Holocausta eorum et victime eorum placebunt mici super altari meo: quia domus me
 ### XIII. CANTICUM ESAYE PROPHETE. Capitulo 62.
 
 
-[0852C] {#pl.86.0852c}
+[852C] {#pl.86.852c}
 XIII. CANTICUM ESAYE PROPHETE. Capitulo 62.
 Aña. Dicite filie Syon: ecce salbator tuus venit.
 Iurabit Dominus in dextera sua: et in bracio fortitudinis sue.
@@ -322,7 +321,7 @@ Transite transite per portas, preparate viam populo meo: planum facite iter et e
 Elevate signum ad populos: ecce Dominus auditum fecit ab extremis terre.
 
 
-[0852D] {#pl.86.0852d}
+[852D] {#pl.86.852d}
 Dicite filie Syon ecce Salvator tuus venit: ecce merces eius cum eo et opus illius coram ipso.
 Et vocabunt eos populus sanctus et redemti a Domino: tu autem vocaberis civitas quesita non derelicta.
 
@@ -333,7 +332,7 @@ Magnificat anima mea Dominum: et exultabit spiritus meus in Deo salutari meo.
 [LXX] Quia respexit humilitatem ancille sue: ecce enim ex hoc beatam me dicent omnes generationes.
 
 
-[0853A] {#pl.86.0853a}
+[853A] {#pl.86.853a}
 Quia fecit mici magna qui potens est et sanctum nomen eius: et misericordia eius in progenies et progenies timentibus eum.
 Fecit potentias in bracio suo: dispersit supervos mente et intellectu cordis sui.
 Deposuit potentes de sede: et exaltabit humiles.
@@ -344,7 +343,7 @@ Suscepit Shrael puerum suum memorari misericordie sue: sicut locutus est ad patr
 XV. CANTICUM ESAYE PROPHETE. Capitulo 45.
 
 
-[0853B] {#pl.86.0853b}
+[853B] {#pl.86.853b}
 Aña. Aperiatur terra et germinet salvatorem et iustitia oriatur simul.
 Rorate celi desuper: et nubes pluant iustum.
 Aperiatur terra et germinet salvatorem: et iustitia oriatur simul ego Dominus creabi ea.
@@ -354,7 +353,7 @@ Ve qui dicit patri quid generas: et mulieri quid parturis.
 Hec dicit Dominus sanctus Srahel plastes eius: ventura interrogate me super filios meos et super opus manuum mearum mandate mici.
 
 
-[0853C] {#pl.86.0853c}
+[853C] {#pl.86.853c}
 Ego feci terram: et hominem super eam creabi ego 1 .
 Manus mee tetenderunt celos: et omni militie eorum mandabi.
 Ego suscitabo eum ad iustitiam: et omnes vias eius dirigam.
@@ -364,7 +363,7 @@ Hec dicit Dominus, labor Egypti: et negotiatio Eziopie et Sabaim.
 Viri sublimes ad te transibunt et tui erunt: post te ambulabunt, victi manibus pergent et te adorabunt teque deprecabuntur.
 
 
-[0853D] {#pl.86.0853d}
+[853D] {#pl.86.853d}
 Tantum in te est Deus et non est absque te Deus: vere tu es Deus absconditus Deus Srahel salvator.
 Confusi sunt et erubuerunt simul omnes habierunt in confusione fabricatores errorum: Srahel salvatus in Domino salute eterna.
 Non confundemini: et non erubescetis usque in seculum seculi.
@@ -373,7 +372,7 @@ Non in vanum creabit eam: sed ut habitaretur formabit eam.
 Ego Dominus et non est alius: non in abscondito locutus sum in loco terre tenebroso.
 
 
-[0854A] {#pl.86.0854a}
+[854A] {#pl.86.854a}
 Non dixi semini Jacob, frustra queritis me: ego Dominus loquens iustitiam et adnuncians recta.
 Congregamini et venite: et accedite simul qui salvatis ex gentibus.
 Nescierunt qui lebant signum sculpture sue: et rogant Deum non salvantem.
@@ -383,7 +382,7 @@ Convertimini ad me et salvi eritis omnes fines terrae: quia ego Dominus et non e
 In memetipsum iurabi et egredietur de ore meo iustitie verbum et non revertetur: quia mici curbabunt omnia genu et iurabit omnis lingua.
 
 
-[0854B] {#pl.86.0854b}
+[854B] {#pl.86.854b}
 Ergo in Domino dicent mee sunt iustitie, et imperium ad eum veniet: et confundantur omnes qui repugnant ei.
 In domino iustificabitur: et laudabitur omne semen Srahel.
 
@@ -393,7 +392,7 @@ Aña. Ego in Domino gloriabo gaudebo in Deo Ihesu meo.
 Nunc dimittis servum tuum Domine secundum verbum tuum in pace: quia viderunt oculi mei salutare tuum quod preparasti ante faciem omnium populorum.
 
 
-[0854C] {#pl.86.0854c}
+[854C] {#pl.86.854c}
 Lumen ad revelationem gentium: et gloriam plevis tue Srahel.
 
 ### XVII. LXXI CANTICUM ESAYE PROPHETE. Capitulo 60.
@@ -405,7 +404,7 @@ Super te autem orietur Dominus: et gloria eius in te videbitur.
 Et ambulabunt gentes in lumine tuo: et reges in splendore ortus tui.
 
 
-[0854D] {#pl.86.0854d}
+[854D] {#pl.86.854d}
 Leba in circuitu oculos tuos et vide: omnes isti congregati sunt et venerunt tibi.
 Filii tui de longe venient: et filie tue in latere surgent.
 Tunc videbis et aflues: et admirabitur et dilatabitur cor tuum.
@@ -414,7 +413,7 @@ Inundatio camelorum operiet te: dromedarie Madian et Eva.
 Omnes de Sabaa venient aurum et tus deferentes: et laudem Domino adnuntiantes.
 
 
-[0855A] {#pl.86.0855a}
+[855A] {#pl.86.855a}
 Omne pecus Cedar congregabitur tibi: arietes Nabahot ministrabunt tibi.
 Offerentur super placabili altari meo: et domus maiestatis mee glorificabo.
 Qui sunt isti qui ut nubes volant: et quasi columbe ad fenestras suas.
@@ -424,7 +423,7 @@ Et edificabunt filii peregrinorum muros tuos: et reges eorum ministrabunt tibi.
 In indignatione enim mea percussi te: et in reconciliatione mea misertus sum tui.
 
 
-[0855B] {#pl.86.0855b}
+[855B] {#pl.86.855b}
 Et aperientur porte tue iugiter die ac nocte - et non claudentur.
 Ut afferatur ad te fortitudo gentium: et reges eorum adducantur.
 Gens enim et regnum quod non servierit tibi peribit: et gentes in solitudine vastabuntur.
@@ -433,7 +432,7 @@ Et venient ad te curbi filii eorum qui humiliaberunt te: et adorabunt vestigia p
 Et vocabunt te civitatem Domini Syon sancti Srahel: pro eo quod non fuisti derelicta et odio habita et non erat qui per te transiret.
 
 
-[0855C] {#pl.86.0855c}
+[855C] {#pl.86.855c}
 Ponam te in supervia seculorum: gaudium in generatione et generationem.
 Et sugges lac gentium: et mamillas regum lactaberis.
 Et scies quia ego Dominus salvans te: redemtor tuus fortis Jacob.
@@ -443,7 +442,7 @@ Non audietur iniquitas ultra in terra tua: vastitas et contritio in terminis tui
 Et occupabit salus muros tuos: et portas tuas laudatio.
 
 
-[0855D] {#pl.86.0855d}
+[855D] {#pl.86.855d}
 Non erit tibi amplius sol ad lucendum per diem neque splendor lune inluminabit te: set erit tibi Dominus in lucem sempiternam et Deus tuus in gloriam tuam.
 Non occidet ultra sol tuus et luna tua non minuetur: quia Dominus erit tibi in lucem sempiternam et complebuntur dies luctus tui.
 Populus autem tuus omnes iusti, in perpetuum hereditabunt terram: germen plantationis mee opus manuum mearum ad glorificandum.
@@ -453,7 +452,7 @@ Ego Dominus in tempore eius: subito faciat istut.
 ### XVIII. CANTICUM IHEREMIE PROPHETE. Capitulo 31.
 
 
-[0856A] {#pl.86.0856a}
+[856A] {#pl.86.856a}
 XVIII. CANTICUM IHEREMIE PROPHETE. Capitulo 31.
 Hec dicit Dominus: vox in excelso audita est lamentationis: fletus et ululatus: Racel plorans filios suos et noluit consolari super eos quia non sunt.
 Hec dicit Dominus: quiescat vox tua a ploratu et oculi tui a lacrimis: quia est merces operi tuo ayt Dominus.
@@ -461,7 +460,7 @@ Et revertentur de terra inimici et est spes novissimis tuis ayt Dominus: et reve
 Audiens audibi Efrain transmigrantem: castigasti me et eruditus sum quasi iubenculus indomitus.
 
 
-[0856B] {#pl.86.0856b}
+[856B] {#pl.86.856b}
 [LXXII] Converte me et revertar: quia tu es Deus meus.
 Postquam enim convertisti me egi penitentiam: et postquam ostendisti mici percussi femur meum.
 Confusus sum et erubui: quoniam sustinui obprobrium adulescentie mee.
@@ -473,7 +472,7 @@ Revertere virgo Srahel revertere ad civitates tuas: usquequo deliciis disolveris
 ### INCIPIUNT CANTICI DE QUADRAGESIMA DICENDI. XIX. CANTICUM ESAYE PROPHETE. Capitulo 58.
 
 
-[0856C] {#pl.86.0856c}
+[856C] {#pl.86.856c}
 INCIPIUNT CANTICI DE QUADRAGESIMA DICENDI. XIX. CANTICUM ESAYE PROPHETE. Capitulo 58.
 Clama ne cesses dicit Dominus: quasi tuba exalta vocem tuam.
 Et adnuntia populo meo scelera eorum: et domui Jacob peccata eorum.
@@ -481,7 +480,7 @@ Me enim de die in diem querunt: et scire vias meas volunt.
 Quasi gens que iustitiam fecerit: et que iudicium Dei sui non dereliquerit.
 
 
-[0856D] {#pl.86.0856d}
+[856D] {#pl.86.856d}
 Rogant me iudicia iustitie: adpropinquare Deo volunt.
 Quare ieiunabimus et non aspexisti: humiliabimus animas nostras et nescisti?
 Ecce in diem ieiunii vestri invenitur voluntas vestra: et omnes debitores vestros repetitis.
@@ -491,7 +490,7 @@ Numquid tale est ieiunium quod elegi: per diem affligere hominem animam suam?
 Numquid contorquere quasi circulum caput suum: et saccum et cinerem sternere?
 
 
-[0857A] {#pl.86.0857a}
+[857A] {#pl.86.857a}
 Numquid istum vocabi ieiunium: et diem acceptabilem Domino?
 Nonne hoc est magis: ieiunium quod elegi.
 Dissolve colligationes impietatis: solve fasciculos deprimentes.
@@ -502,7 +501,7 @@ Tunc erumpet quasi mane lumen tuum: et sanitas tua citius orietur.
 Et antelbit faciem tuam iustitia: et gloria Domini colliget te.
 
 
-[0857B] {#pl.86.0857b}
+[857B] {#pl.86.857b}
 Tunc invocabis et Dominus exaudiet: clamabis et dicet: ecce adsum.
 
 ### XX. CANTICUM IHEREMIE PROPHETE. Tren. Capitulo 5.
@@ -514,7 +513,7 @@ Aquas nostras pecunia bibimus: et ligna nostra pretio comparabimus.
 Cervicibus minabamur: lassis non dabatur requies.
 
 
-[0857C] {#pl.86.0857c}
+[857C] {#pl.86.857c}
 Egipto dedimus manum et Assiriis dedimus colla nostra: ut saturaremur pane.
 Patres nostri peccaberunt et non sunt: nos autem iniquitates eorum portabimus.
 Servi dominati sunt nobis: et non fuit qui redimeret nos de manibus eorum.
@@ -524,7 +523,7 @@ Mulieres in Syon humiliaberunt: et virgines in civitatibus Juda.
 Principes manum suspensi sunt: et facies senum non erubuerunt.
 
 
-[0857D] {#pl.86.0857d}
+[857D] {#pl.86.857d}
 Adolescentibus impudice abusi sunt: et pueri in ligno corruerunt.
 Senes de portis defecerunt: et iubenes de coro psallentium.
 Defecit gaudium cordis nostri versus est in luctu corus noster, cecidit corona capitis nostri: ve nobis quoniam peccabimus.
@@ -533,7 +532,7 @@ Propterea mestum factum est in dolore cor nostrum, ideo contenebrati sunt oculi 
 Quare ergo in perpetuum oblivisceris nostri: derelinques nos in longitudine dierum.
 
 
-[0858A] {#pl.86.0858a}
+[858A] {#pl.86.858a}
 Converte nos Domine ad te et convertemur: renoba dies nostros sicut a principio.
 Set proiciens reppulisti nos: iratus es contra nos veementer.
 
@@ -544,7 +543,7 @@ Queso Domine Deus celi fortis magne atque terribilis: qui custodis pactum et mis
 Fiat auris tua auscultans et oculi tui aperti: ut audias orationem servi tui que ego oro quoram te odie nocte et die pro filiis Srahel servis tuis.
 
 
-[0858B] {#pl.86.0858b}
+[858B] {#pl.86.858b}
 Et confiteor pro peccatis filiorum Srahel in quibus peccaberunt tibi: et ego et domus patris mei.
 Peccavimus vanitate seducti sumus: et non custodibimus mandatum et cerimonias adque iudicia que precepisti Moysi servo tuo.
 Memento verbi quod mandasti Moysi famulo tuo dicens: cum transgressi fueritis ego disperdam vos in populis.
@@ -552,7 +551,7 @@ Et si revertamini ad me et custodiatis mandata mea et faciatis ea, etiamsi adduc
 Et ipsi servi tui et populus tuus quos redemisti in fortitudine tua magna: et in manu tua valida.
 
 
-[0858C] {#pl.86.0858c}
+[858C] {#pl.86.858c}
 Obsecro Domine sit auris tua adtendens ad orationem servi tui: ad orationes servorum tuorum qui volunt timere nomen tuum.
 Et dirige servum tuum odie: et da ei misericordiam ante virum hunc.
 
@@ -563,14 +562,14 @@ Deus altissimus magnanimis, miserator et multe misericordie: patiens super mala 
 Tu ergo Domine secundum multitudinem bonitatis tue promisisti indulgentiam et remissionem delinquentibus tibi: et habundantiam misericordie tue, statuisti penitentiam peccatoribus ad salutem.
 
 
-[0858D] {#pl.86.0858d}
+[858D] {#pl.86.858d}
 Tu ergo Domine Deus iustorum non posuisti penitentiam iustis tuis Abraham Ysaac et Jacob, qui non peccaberunt tibi set posuisti penitentiam mici peccatori: quoniam super numerum arene maris habundaberunt iniquitates mee: et non est declinatio multitudinis delictorum meorum.
 Et nunc iuste contineor digne comprimor: percurbatus multis vinculis ferreis ad non erigendum caput.
 Quoniam non sum dignus aspicere et videre altitudinem celi: pre iniustitiis meis.
 Quoniam irritabi furorem tuum et feci malum coram te: statuens abominationes et multiplicans odiositates.
 
 
-[0859A] {#pl.86.0859a}
+[859A] {#pl.86.859a}
 Et nunc flecto genua cordis mei: precans a te bonitatem.
 Peccabi Domine peccabi: et iniquitatem meam ego agnosco.
 Ne perdas me cum iniquitatibus meis neque in finem iratus contineas mala mea: neque condemnaberis me cum his qui sunt in inferibus [inferioribus] terre.
@@ -581,7 +580,7 @@ Quoniam te laudat omnis virtus celorum: et tibi est gloria in secula seculorum.
 ### XXIII. CANTICUM TOBI. Capitulo 13.
 
 
-[0859B] {#pl.86.0859b}
+[859B] {#pl.86.859b}
 XXIII. CANTICUM TOBI. Capitulo 13.
 Magnus es Domine in eternum: et in omnia secula regnum tuum.
 Quoniam tu flagellas et salvas, ducis ad infernum et reducis: et non est qui effugiat manum tuam.
@@ -590,7 +589,7 @@ Quoniam ideo dispersit vos in gentes que ignorant eum ut vos narretis mirabilia 
 Ipse castigabit nos propter iniquitates nostras: [LXXIV] et ipse salvabit nos propter misericordiam suam.
 
 
-[0859C] {#pl.86.0859c}
+[859C] {#pl.86.859c}
 Aspicite ergo que fecit vobiscum timore et tremore confitemini illi regemque seculorum: laudate et exultate eum in operibus vestris.
 Ego autem in terra captivitatis mee confitebor illi: quoniam ostendit magestatem suam super gentem peccatricem.
 Convertimini itaque peccatores et facite iustitiam coram Deo: credentes quod faciet vobiscum misericordiam suam.
@@ -601,7 +600,7 @@ Benedicite Domino omnes electi eius: agite diem leticie et confitemini illi.
 XXIV. ORATIO DE LIBRO IHESU. Capitulo 36.
 
 
-[0859D] {#pl.86.0859d}
+[859D] {#pl.86.859d}
 Miserere nostri Deus omnium et respice nos: et ostende nobis lumen miserationis tue.
 Et inmitte timorem tuum super gentes que non exquisierunt te: et cognoscant quia non est Deus nisi tu ut enarrent magnalia tua.
 Alleba manum tuam super gentes alienas: ut videant potentiam tuam.
@@ -611,7 +610,7 @@ Glorifica manum: et bracium dextrum.
 Excita furorem: et effunde iram.
 
 
-[0860A] {#pl.86.0860a}
+[860A] {#pl.86.860a}
 Extolle adversarium: et afflige inimicum.
 Festina tempus et memento finis: ut enarrent magnalia tua.
 In ira flamme devorentur peccatores: et qui pessimant plebem tuam inveniant perditionem.
@@ -621,7 +620,7 @@ Miserere plebi tue super quam invocatum est nomen tuum: et Srahel quem quoequast
 Miserere civitati sanctificationis tue: Iherusalem civitati requiei tue.
 
 
-[0860B] {#pl.86.0860b}
+[860B] {#pl.86.860b}
 Reple Syon inenarrabilibus virtutibus tuis: et gloria tua populum tuum.
 Da testimonium quia ab initio creature tue sunt: et suscita precationes quas locuti sunt in nomine tuo prophete priores.
 Da mercedem sustinentibus te ut prophetui [prophetae tui] fideles inveniantur: et exaudies orationes servorum tuorum.
@@ -632,7 +631,7 @@ Ut sciant omnes qui inhabitant terram: quia tu es Deus conspector seculorum.
 XXV. CANTICUM ZACCARIE [AZARIE] DE LIBRO DANIELIS. Capitulo 3.
 
 
-[0860C] {#pl.86.0860c}
+[860C] {#pl.86.860c}
 Aña. Quecumque Domine fecisti nobis, vero iudicio fecisti, et hec omnia propter peccata nostra.
 Alia. Iustus es Domine in omnibus que fecisti nobis et omnia opera tua veritas et recte sunt vie tue.
 Benedictus es Domine Deus patrum nostrorum et laudabilis: et gloriosum nomen tuum in secula.
@@ -641,7 +640,7 @@ Iudicia enim vera fecisti iuxta omnia que induxisti super nos: et super civitate
 Quia in veritate et in iudicio induxisti omnia hec: propter peccata nostra.
 
 
-[0860D] {#pl.86.0860d}
+[860D] {#pl.86.860d}
 Peccabimus enim et inique egimus recedentes a te: et deliquimus in omnibus et precepta tua non audibimus nec observabimus nec fecimus sicut preceperas nobis ut bene nobis esset.
 Omnia ergo que induxisti super nos et universa que fecisti nobis: vero iudicio fecisti.
 Et tradidisti nos in manibus inimicorum inicorum, pessimorum prevaricatorumque: et regi iniusto et pessimo ultra omnem terram.
@@ -650,13 +649,13 @@ Ne quesumus tradas nos in perpetuum propter nomen tuum: neque dissipes testament
 Propter Abraham dilectum tuum et Ysaac servum tuum et Srahel sanctum tuum: quibus locutus es pollicens quod multiplicares [LXXV] semen eorum sicut stellas celi: et velut arena que est in littore maris.
 
 
-[0861A] {#pl.86.0861a}
+[861A] {#pl.86.861a}
 Quia Domine imminuti sumus plusquam omnes gentes: sumusque humiles in universa terra odie propter peccata nostra.
 Et non est in hoc tempore princeps profeta et dux neque holocaustum neque sacrificium neque oblatio neque incensum neque locus primitiarum coram te: ut possimus invenire misericordiam tuam.
 Set in anima contrita et spiritu humilitatis suscipiamur sicut in holocaustis arietum et taurorum: et sicut in milibus agnorum pinguium sic fiat sacrificium nostrum in conspectu tuo odie ut placeat tibi.
 
 
-[0861B] {#pl.86.0861b}
+[861B] {#pl.86.861b}
 Et perfice subsequentes te: quoniam non est confusio confidentibus in te.
 Et nunc sequimur in toto corde nostro et timemus te: et querimus faciem tuam ne confundas nos.
 Set fac nobiscum secundum mansuetudinem tuam: et secundum multitudinem misericordie tue: et erue nos in mirabilibus tuis et da gloriam nomini tuo Domine.
@@ -667,7 +666,7 @@ Et scient quia tu es Dominus solus: et gloriosus in universo orbe terrarum.
 XXVI. INCIPIUNT CANTICI DE TRADITIONE DOMINI. CANTICUM DE LIBRO MACCABEORUM II. Capitulo 1.
 
 
-[0861C] {#pl.86.0861c}
+[861C] {#pl.86.861c}
 Aña. Domine Domine Deus omnium creator terribilis et fortis iustus et misericors congrega dispersionem nostram, libera eos qui serviunt gentibus.
 Alia. Domine Domine contemtos et abominatos respice, afflige comprimentes et contumeliam facientes in superbia ut sciant gentes quod tu es Deus noster.
 Domine Domine Deus omnium creator: terribilis fortis et misericors.
@@ -676,7 +675,7 @@ Qui liberas Srahel de omni malo: qui fecisti patres electos et sanctificasti eos
 Accipe sacrificium pro universo populo tuo Srahel: et custodi partem tuam et sanctifica dispersionem nostram.
 
 
-[0861D] {#pl.86.0861d}
+[861D] {#pl.86.861d}
 Libera eos qui serviunt gentibus: contemtos et abominatos respice, ut sciant gentes quod tu es Dominus Deus noster.
 Afflige comprimentes: et contumeliam facientes in superviam.
 Constitue populum tuum in loco sancto tuo: sicut dixit Moyses.
@@ -687,7 +686,7 @@ Aña. Quasi agnus mansuetus ductus sum ad victimam.
 Tu Domine demonstrasti mici: et ego cognobi.
 
 
-[0862A] {#pl.86.0862a}
+[862A] {#pl.86.862a}
 Nunc ostendisti mici studia eorum: et salvam fecisti a persequentibus animam meam.
 Et ego quasi agnus mansuetus qui portatur ad victimam: et nunc cognobi quia super me cogitaberunt consilia.
 Mittamus lignum in pane eius: et eradamus eum de terra vibentium: et nomen eius non memoretur amplius.
@@ -696,7 +695,7 @@ Iustus quidem tu es Domine: si disputem tecum verumtamen iusta loquar ad te.
 Quare via impiorum prosperatur: bene est omnibus qui praevaricantur et inique agunt.
 
 
-[0862B] {#pl.86.0862b}
+[862B] {#pl.86.862b}
 Plantasti eos et radicem miserunt: proficiunt et faciunt fructum.
 Prope es tu hori eorum: et longe ha renibus eorum.
 Et tu Domine nosti me et vidisti me: et probasti cor meum tecum.
@@ -707,7 +706,7 @@ XXVIII. CANTICUM IHEREMIE PROPHETE. Capitulo 15.
 Tu scis Domine recordate [recordare] mei et tuere me a persequentibus me et visita me: ab his qui persecuntur me.
 
 
-[0862C] {#pl.86.0862c}
+[862C] {#pl.86.862c}
 Noli in patientia tua suscipere me: scito quoniam sustinui pro te obprobrium inventi sunt sermones tui et comedi eos.
 Et factum est mici verbum tuum in gaudio et in letitia cordis mei: quoniam invocatum est nomen tuum super me Domine Deus exercituum.
 [LXXVI] Non sedi in concilio ludentium: et gloriatus sum.
@@ -717,7 +716,7 @@ Factum est mici: quasi mendacium aquarum infidelium.
 Propter hoc hec dicit Dominus si converteris convertam te: et ante faciem meam stabis.
 
 
-[0862D] {#pl.86.0862d}
+[862D] {#pl.86.862d}
 Etsi seperaberis pretiosum a vili: quasi hos meum eris.
 Convertentur ipsi ad te: et tu non converteris ad eos.
 Et dabo te populo huic in murum hereum fortem: et bellabunt adversum te: et non prevalebunt, quia ego tecum sum ut salvem te et eruam te dicit Dominus.
@@ -727,7 +726,7 @@ Et liberabo te de manu pessimorum: et redimam te de manu fortium.
 XXIX. CANTICUM IHEREMIE PROPHETE. Capitulo 18.
 
 
-[0863A] {#pl.86.0863a}
+[863A] {#pl.86.863a}
 Adtende Domine ad me: et audi vocem adversariorum meorum.
 Numquid reddetur pro bono malum: quia foderunt fobeam anime mee.
 Recordare quod steterim in conspectu tuo ut loquerer pro eis bonum: et averterem indignationem tuam ab eis.
@@ -736,7 +735,7 @@ Fiant uxores eorum absque liberis et vidue: et viri earum interficiantur mortem.
 Iubenes eorum confodiantur gladio in prelio: audiatur clamor de domibus eorum.
 
 
-[0863B] {#pl.86.0863b}
+[863B] {#pl.86.863b}
 Adduces enim super eos latronem repente quia foderunt fobeam ut caperent me: et laqueos absconderunt pedibus meis.
 Tu autem Domine scis omne consilium eorum: adversum me in morte.
 Ne propitieris iniquitati eorum: et peccatum eorum a facie tua non deleatur.
@@ -747,7 +746,7 @@ XXX. CANTICUM IHEREMIE PROPHETE. Capitulo 20.
 Aña. Domine qui me persecuntur corruant et infirmi fiant.
 
 
-[0863C] {#pl.86.0863c}
+[863C] {#pl.86.863c}
 Seduxisti me Domine et seductus sum: ortior me fuisti et invaluisti.
 Factus sum in derisu: tota die omnes subsanabant me.
 Quia iam olim loquor vociferans: iniquitatem et vastitatem clamito.
@@ -757,7 +756,7 @@ Audibi enim contumerias multorum: et terrorem in circuitu.
 Persequimini et persequamur eum: ab omnibus viris qui erant pacifici mei et custodientes latus meum.
 
 
-[0863D] {#pl.86.0863d}
+[863D] {#pl.86.863d}
 Si quomodo decipiatur et prevaleamus adversus eum: et consequamur ultionem ex eo.
 Dominus autem mecum est quasi bellator fortis: idcirco qui persecuntur me cadent et infirmi erunt.
 Confundantur veementer. quia non intellexerunt obprobrium sempiternum quod numquam delebitur.
@@ -767,7 +766,7 @@ Et tu Domine exercituum probator iusti qui probas renes et cor: videam queso ult
 XXX. CANTICUM IHEREMIE PROPHETE. Capitulo 23.
 
 
-[0864A] {#pl.86.0864a}
+[864A] {#pl.86.864a}
 Contritum est cor meum in medio mei: contremuerunt omnia ossa mea.
 Factus sum sicut vir ebrius: et quasi homo madidus a vino.
 A facie Domini: et a facie verborum sanctorum eius.
@@ -777,7 +776,7 @@ Propheta namque et sacerdos polluti sunt: et in domo mea inveni malum eorum ayt 
 Idcirco via eorum erit quasi lubricum in tenebris: impellentur enim et corruent in ea.
 
 
-[0864B] {#pl.86.0864b}
+[864B] {#pl.86.864b}
 Auferam enim super eos mala: annum visitationis eorum ayt Dominus.
 
 ### XXXII. CANTICUM IHEREMIE MICHEAE PROPHETE. Capitulo 7.
@@ -788,7 +787,7 @@ Quia filius contumeliam facit patri, filia consurgit adversus matrem suam, et nu
 Ego autem ad Dominum aspiciam, expectabo Deum salvatorem meum: audiet me Deus meus.
 
 
-[0864C] {#pl.86.0864c}
+[864C] {#pl.86.864c}
 Ne leteris inimica mea super me quia cecidi: consurgam.
 Quum sedero in tenebris Dominus lux mea est: iram Domini portabo quoniam peccabi ei.
 Donec iudicet causam meam et faciat iudicium meum: et educet me in luce videbo iustitiam eius.
@@ -799,7 +798,7 @@ XXXIII. CANTICUM EZECIELIS PROPHETE. Capitulo 36.
 Aña. Effundam super vos aquam mundam dicit Dominus et mundabimini ab omnibus inquinamentis vestris.
 
 
-[0864D] {#pl.86.0864d}
+[864D] {#pl.86.864d}
 Tollam vos de gentibus et congregabo vos de universis terris: et adducam vos in terram vestram.
 Et effundam super vos aquam mundam et mundabimini ab omnibus inquinamentis vestris: et ab universis idolis vestris mundabo vos.
 Et dabo vobis cor novum: et spiritum meum ponam in medio vestri.
@@ -810,7 +809,7 @@ Et habitabitis in terra quam dedi patribus vestris: et eritis mihi in populum et
 ### XXXIV. INCIPIUNT CANTICI DE RESURRECTIONE DOMINI. CANTICUM DE LIBRO GENESIS. Capitulo 49.
 
 
-[0865A] {#pl.86.0865a}
+[865A] {#pl.86.865a}
 XXXIV. INCIPIUNT CANTICI DE RESURRECTIONE DOMINI. CANTICUM DE LIBRO GENESIS. Capitulo 49.
 Aña. Ad praedam Domine ascendisti; requiescens accubuisti ut leo et virtute tua suscitatus es.
 Iuda te laudabunt fratres tui: manus tue in cervicibus inimicorum tuorum.
@@ -819,7 +818,7 @@ Ad praedam fili mi ascendisti: requiescens adcubuisti ut leo et quasi leena quis
 Non auferetur sceptrum de Juda nec dux de femoribus eius donec veniat qui mittendus est: et ipse erit expectatio gentium.
 
 
-[0865B] {#pl.86.0865b}
+[865B] {#pl.86.865b}
 Ligans ad vineam pullum suum: et ad vitem o fili mi asinum suum.
 Lababit vino stolam suam: et in sanguine ube palleum suum.
 Pulcriores oculi eius vino: et dentes lacte candidiores.
@@ -829,7 +828,7 @@ Benedictionibus celi desuper: benedictionibus abyssi jacentis deorsum.
 Benedictionibus uberum et vulbe: benedictiones patris tui confortate sunt.
 
 
-[0865C] {#pl.86.0865c}
+[865C] {#pl.86.865c}
 Benedictionibus patrum eius: donec veniret desiderium collium eternorum.
 Fiant in capite Joseph: et in vertice Nazorei inter fratres suos.
 
@@ -841,7 +840,7 @@ Ego sum ego sum Dominus: et non est absque me salvator.
 Ego adnunciabi et salvabi: auditum feci et non fui in vobis Deus alienus.
 
 
-[0865D] {#pl.86.0865d}
+[865D] {#pl.86.865d}
 Vos testes mei dicit Dominus: et ego Deus ab initio.
 Ego ipse et non est qui de manu mea eruat: operabor et quis avertit illut.
 Hec dicit Dominus redemtor vester sanctus Srahel: propter vos emissi Babylonem et detraxi vectes universos: et Caldeos in nabibus suis gloriantes.
@@ -851,7 +850,7 @@ Hec dicit Dominus qui dedit in mari viam: et in aquis torrentibus semitam.
 Contriti sunt quasi linum et extincti sunt: ne memineritis priora et antiqua ne intueamini.
 
 
-[0866A] {#pl.86.0866a}
+[866A] {#pl.86.866a}
 Ecce ego facio noba et nunc orietur: utique cognoscetis ea.
 Ponam in deserto viam et in invio flumina: glorificabunt me vestie agri dracones et structiones.
 Quia dedi in deserto aquas et flumina in invio: ut darem potum populo meo, electo meo, populum istum formabi mici, laudem meam narrabit.
@@ -862,7 +861,7 @@ Aña. Salvabit mici bracium meum et iustitia mea ipsa auxiliata est mici.
 Quis est iste qui venit de Edon: tinctis vestibus de Bosra.
 
 
-[0866B] {#pl.86.0866b}
+[866B] {#pl.86.866b}
 Iste formosus in stola sua: gradiens in multitudine fortitudinis sue.
 Ego qui loquor iustitiam: et propugnator sum ad salvandum.
 Quare ergo rubrum est indumentum tuum et vestimentum tuum: sicut calcantium in torculari?
@@ -872,7 +871,7 @@ Dies enim ultionis in corde meo est: et annus retributionis mee venit.
 Circum inspexi et non erat auxiliator: quaesibi et non fuit qui adiubaret.
 
 
-[0866C] {#pl.86.0866c}
+[866C] {#pl.86.866c}
 Salvabit mici bracium meum: et iustitia mea ipsa auxiliata est mici.
 Conculcabi populos in furore meo et inebriabi eos in indignatione mea: et detraxi in terra virtutem eorum.
 
@@ -883,7 +882,7 @@ Hec dicit Dominus exercituum Deus Srahel: adhuc dicent verbum istut in terra Jud
 Benedicat tibi Dominus pulcritudo iustitie mons sanctus: et habitabunt in eo Iudas et omnes civitates eius, simul agricole et minantes greges.
 
 
-[0866D] {#pl.86.0866d}
+[866D] {#pl.86.866d}
 Quia inebriabi animam lassam: et omnem animam esurientem saturabi.
 Ideo quasi de somno suscitatus sum: et vidi et somnus meus dulcis mici.
 Ecce dies veniunt dicit Dominus et seminabo domum Srahel et domum Juda semine hominis: et semine iumentorum.
@@ -893,7 +892,7 @@ Et sicut vigilabi super eos ut evellerem et demolirem et dissiparem et disperger
 XXXVIII. CANTICUM ESAYE [OSEAE] PROPHETE. Capitulo 6.
 
 
-[0867A] {#pl.86.0867a}
+[867A] {#pl.86.867a}
 Ana. Vivificabit nos Dominus post duos dies die tertia suscitabit nos et vibemus.
 Venite revertamur ad Dominum quia ipse cepit et sanabit nos: percutiet et curabit nos.
 Vivificabit nos post duos dies, die tertia suscitabit nos et vibemus in conspectu eius: sciemur sequamurque ut cognoscamus Dominum.
@@ -901,7 +900,7 @@ Quasi diluculo preparatus est egressus eius: et veniet nobis quasi imber tempora
 Quid faciam tibi Efraym quid faciam tibi Juda: misericordia vestra quasi lux matutina et quasi ros mane pertransiens.
 
 
-[0867B] {#pl.86.0867b}
+[867B] {#pl.86.867b}
 Propter hoc dolabi in Prophetis et occidi eos in verbo horis mei: et iudicia mea quasi lux egredietur.
 Quia misericordiam volui et non sacrificium: et scientiam Dei plusquam holocaustum.
 
@@ -913,7 +912,7 @@ Ut effundam super eos omnem indignationem meam: et omnem iram furoris mei.
 In igne enim zeli mei devorabitur omnis terra: quia tunc reddam populis labium electum [LXXIX] ut vocent omnes in nomine Domini et serviant ei humero uno.
 
 
-[0867C] {#pl.86.0867c}
+[867C] {#pl.86.867c}
 Ultra flumina Eziopie inde supplices mei: filii dispersorum meorum deferent munus mici.
 In die illa non confunderis super cunctis adinventionibus tuis: quibus prevaricata es in me.
 Quia tunc auferam de medio tui magni locus supervie tue: et non adicies exaltari amplius in monte sancto meo.
@@ -921,7 +920,7 @@ Et derelinquam in medio tui populum pauperem et egenum: et sperabunt in nomine D
 Non faciet iniquitatem nec loquentur mendacium: et non invenietur in ore eorum lingua dolosa.
 
 
-[0867D] {#pl.86.0867d}
+[867D] {#pl.86.867d}
 Quoniam ipsi pascentur et accubabunt: et non erit qui exterreat.
 
 ### INCIPIUNT CANTICI DE SANCTIS. XL. CANTICUM IHESU FILII SIRACH. Capitulo 26.
@@ -934,7 +933,7 @@ Pars bona, mulier bona, in parte bona timentium Deum: dabitur viro pro factis bo
 ### XLI. CANTICUM DE LIBRO JUDICUM. Capitulo 5.
 
 
-[0868A] {#pl.86.0868a}
+[868A] {#pl.86.868a}
 XLI. CANTICUM DE LIBRO JUDICUM. Capitulo 5.
 Aña. Diligentes te Domine: sicut sol in ortu suo resplendens ita rutilent.
 Qui sponte obtulistis de Srahel animas vestras ad periculum: benedicite Dominum.
@@ -943,7 +942,7 @@ Domine cum exires de Seyr et transires per regiones Edom: terra mota est celique
 Montes fluxerunt a facie Domini: et Sinay a facie Dei Srahel.
 
 
-[0868B] {#pl.86.0868b}
+[868B] {#pl.86.868b}
 Nova bella elegit Dominus: et portas hostium ipse subvertit.
 Clipeus et hasta si apparuerit in quadraginta millibus Srahel: cor meum diligit principes Srahel.
 Qui propria volumtate obtulistis vos discrimini: benedicite Domino.
@@ -954,7 +953,7 @@ Tunc descendit populus Domini ad portas: et obtinuit principatum.
 Salvate sunt reliquie populi: Dominus in fortibus dimicabit.
 
 
-[0868C] {#pl.86.0868c}
+[868C] {#pl.86.868c}
 Venerunt reges et pugnaberunt, pugnaberunt reges Canaan in Tanay iuxta aquas Magedon: et tamen nicil tulerunt predantes, de celo dimicatum est contra eos.
 Sic pereant inimici tui Domine: qui autem te diligunt sicut sol in ortu suo resplendens ita rutilent.
 
@@ -965,7 +964,7 @@ Vos sancti Domini vocabimini: ministri Dei nostri dicetur vobis.
 Fortitudinem gentium comedetis: et in gloria eorum supervietis.
 
 
-[0868D] {#pl.86.0868d}
+[868D] {#pl.86.868d}
 Pro confusione vestra duplici et rubore laudabunt partem eorum: propter hoc in terram suam duplicia possidebunt.
 Letitia sempiterna erit eis: quia ego Dominus diligens iudicium: et odio habens rapinam in olocaustum.
 Et dabo opus eorum in veritate: et fedus perpetuum feriam eis.
@@ -976,7 +975,7 @@ Omnes qui viderint eos cognoscent illos: quia isti sunt semen cui benedixit Domi
 INCIPIUNT CANTICI DE UNO JUSTO. XLIII. CANTICUM IHEREMIE PROPHETE. Capitulo 17.
 
 
-[0869A] {#pl.86.0869a}
+[869A] {#pl.86.869a}
 Benedictus vir qui confidit in Domino: et erit Dominus fiducia eius.
 Et erit tamquam lignum quod plantatum est secus decursus aquarum: quod ad humorem mittit radices suas, et non timebit dum venerit estus.
 Et erit folium eius viride: et in tempore [LXXX] siccitatis non erit solicitus nec aliquando desinit facere fructum.
@@ -984,7 +983,7 @@ Sana me Domine et sanabor, salbum me fac et salbus ero: quia laus mea et virtus 
 Ecce ipsi dicunt ad me: ubi est verbum Domini, veniat: et ego non sum turbatus te pastorem sequens: et diem hominis non concupibi tu scis.
 
 
-[0869B] {#pl.86.0869b}
+[869B] {#pl.86.869b}
 Quod egressum est de labiis meis: rectum in conspectu tuo fuit.
 Non sit mici formidinis: spes mea tu in die afflictionis mee.
 Confundantur omnes qui me persecuntur et non confundar ego: pabeant illi et non pabeam ego.
@@ -995,7 +994,7 @@ XLIV. CANTICUM IHESU FILII SIRACH. Capitulo 51.
 Aña. Danti mici sapientiam dabo gloriam consiliatus sum enim ut facerem illam zelatus sum bonum ut non confundar.
 
 
-[0869C] {#pl.86.0869c}
+[869C] {#pl.86.869c}
 Priusquam errarem quesibi sapientiam: palam in oratione mea.
 Ante tempus postulabam pro illam [illa]: et usque in nobissimis inquiram eam.
 Defloruit tanquam precox uba: letatum est cor meum in ea.
@@ -1004,7 +1003,7 @@ Inclinabi modice aurem meam et excepi illam: multam inveni micimetipsi sapientia
 Danti mici sapientiam dabo gloriam, consiliatus sum enim ut facerem illam: zelatus sum bonum ut non confundar.
 
 
-[0869D] {#pl.86.0869d}
+[869D] {#pl.86.869d}
 Conculcata [ Forte, conluctata] est anima mea in illam: et in faciendo eam confirmatus sum.
 Manus mea extendi in altum: et insipientiam eius luxi.
 Animam meam direxi ad illam: et in agnitione inveni eam.
@@ -1015,7 +1014,7 @@ Adpropinquate ad me indocti: et congregate vos in domum discipline.
 Quid adhuc retardatis: aut quid dicitis in his, anime vestre sitiunt veementer.
 
 
-[0870A] {#pl.86.0870a}
+[870A] {#pl.86.870a}
 Aperui hos meum et locutus sum: comparate vobis sine argento sapientiam et collum vestrum subicite iugo.
 Et suscipiet anima vestra disciplina: in proximo est enim invenire eam.
 Videte oculis vestris quoniam modice laborabi: et inveni mici multam requiem.
@@ -1027,7 +1026,7 @@ Operamini opus vestrum ante tempus: et dabit vobis mercedem vestram in tempore s
 XLV. CANTICUM ESAYE PROPHETE. Capitulo 42.
 
 
-[0870B] {#pl.86.0870b}
+[870B] {#pl.86.870b}
 Ecce servus meus suscipiam eum: electus meus dicit Dominus: complacuit sibi in illo anima mea.
 Dedi spiritum meum super eum: iudicium gentibus proferet.
 Non clamabit neque accipiet personam: nec audietur foris vox eius.
@@ -1038,7 +1037,7 @@ In veritate educet iudicium, non erit tristis neque turbulentus: donec ponat in 
 XLVI. CANTICUM ZACHARIE PROPHETE. Luce Capitulo 1.
 
 
-[0870C] {#pl.86.0870c}
+[870C] {#pl.86.870c}
 Aña. Tu puer propheta Altissimi vocaberis preibis enim ante faciem Domini parare vias eius ad dandam scientiam salutis plebi eius.
 Benedictus Dominus Deus Srahel: quia visitabit et fecit redentionem plevi sue.
 Et erexit cornu salutis nobis: in domo David pueri sui.
@@ -1047,7 +1046,7 @@ Salutem de inimicis nostris: et de manu omnium qui oderunt nos.
 Ad faciendam misericordiam cum patribus nostris, et memorari testamenti sancti sui: iusiurandum quod iurabit ad Abraham patrem nostrum daturum se nobis, ut sine timore de manu inimicorum nostrorum liberati, serviamus illi in sanctitate et iustitia coram ipso omnibus diebus nostris.
 
 
-[0870D] {#pl.86.0870d}
+[870D] {#pl.86.870d}
 Et tu puer propheta Altissimi vocaberis: [LXXXI] preibis enim ante faciem Domini preparare vias eius.
 Ad dandam scientiam salutis plebi eius: in remissione peccatorum.
 Per viscera misericordie Dei nostri: in quibus visitabit nos horiens ex alto.
@@ -1057,7 +1056,7 @@ Inluminare eis qui in tenebris et in umbra mortis sedent: ad dirigendos pedes no
 XLVII. INCIPIUNT CANTICI DE VIRGINIBUS. CANTICUM IHESU FILII SIRACH. Capitulo 39.
 
 
-[0871A] {#pl.86.0871a}
+[871A] {#pl.86.871a}
 Aña. In canticis labiorum vestrorum dicite Domino: universa opera tua bona valde.
 Audite me divini fructus: et quasi rosa plantata super rivos aquarum fruticate.
 Quasi Libanus: odorem suabitatis habete.
@@ -1067,7 +1066,7 @@ Date nomini eius magnificentiam: et confitemini illi in voce labiorum vestrorum:
 ### XLVIII. CANTICUM ESAYE PROPHETE. Capitulo 61 et 62.
 
 
-[0871B] {#pl.86.0871b}
+[871B] {#pl.86.871b}
 XLVIII. CANTICUM ESAYE PROPHETE. Capitulo 61 et 62.
 Gaudens gaudebo in Domino: et exultabit anima mea in Deo meo.
 Quia induit me vestimentum salutis: et indumento iustitie circumdedit me.
@@ -1076,7 +1075,7 @@ Sicut enim terra profert germen suum; et sicut hortus semen suum germinat: sic D
 Propter Syon non tacebo, et propter Iherusalem non quiescam donec egrediatur ut splendor iustus eius: et salvator eius ut lampas accendatur.
 
 
-[0871C] {#pl.86.0871c}
+[871C] {#pl.86.871c}
 Et videbunt gentes iustum tuum: et cuncti reges terre inclitum tuum.
 Et vocabitur tibi nomen novum: quod hos Domini nominabit.
 Et eris corona glorie in manu Domini: et diadema regni in manu Dei tui.
@@ -1086,7 +1085,7 @@ Quia complacuit Domino in te: et terra tua inhabitabitur.
 Habitabit enim iuvenis cum virgine: et habitabunt in te filii tui.
 
 
-[0871D] {#pl.86.0871d}
+[871D] {#pl.86.871d}
 Et gaudebit sponsus super sponsam suam: et gaudebit super te Dominus Deus tuus.
 Super muros tuos Iherusalem constitui custodes: tota die et tota nocte in perpetuum non tacebunt.
 Qui reminiscimini Dominum ne taceatis et ne detis silentium ei donec stabiliat: et donec ponat Iherusalem laudem in terra.
@@ -1097,7 +1096,7 @@ Lauda filia Syon, iubila Srahel: letare et exulta in omni corde filia Hierusalem
 Abstulit Dominus iudicium tuum: avertit inimicos tuos rex Srahel.
 
 
-[0872A] {#pl.86.0872a}
+[872A] {#pl.86.872a}
 Dominus in medio tui: non timebis malum ultra.
 In die illa dicetur Iherusalem noli timere: Syon non dissolbantur manus tue.
 Dominus Deus tuus in medio tui fortis: ipse salvabit te.
@@ -1107,7 +1106,7 @@ Ecce ego interficiam omnes qui afflixerunt te in tempore illo: et salvabo claudi
 Et ponam eos in laudem et in nomen: in omni terra confusionis eorum.
 
 
-[0872B] {#pl.86.0872b}
+[872B] {#pl.86.872b}
 In tempore illo quo adducam vos: et in tempore quo congregabo vos.
 Dabo enim vos in nomen et in laudem omnibus populis terre: quum convertero captivitatem vestram coram oculis vestris, dicit Dominus Deus.
 
@@ -1117,7 +1116,7 @@ Lauda et letare filia Syon: quia ecce ego veniam et habitabo in medio tui dicit 
 [LXXXII] Et applicabuntur gentes multe ad Dominum in die illa, et erunt mici in populum et habitabo in medio tui: et scies quia Dominus exercituum misit me ad te.
 
 
-[0872C] {#pl.86.0872c}
+[872C] {#pl.86.872c}
 Et possidebit Dominus Judam partem suam in terra sanctificata: et eliget adhuc Iherusalem.
 Sileat omnis caro a facie Domini: quia consurrexit de habitaculo sancto suo.
 
@@ -1127,7 +1126,7 @@ Aña. Sint Domine oculi tui aperti super domum istam.
 Domine Deus Srahel non est similis tui Deus in coelo et in terra: qui custodis pactum et misericordiam cum servis tuis, qui ambulant coram te in toto corde suo.
 
 
-[0872D] {#pl.86.0872d}
+[872D] {#pl.86.872d}
 Qui prestitisti servo tuo David patri meo quecumque locutus fueras ei: et que hore promiseras opere complesti sicut et presens tempus probat.
 Nunc ergo Domine Deus Srahel: imple servo tuo David patri meo quecumque locutus es ei dicens:
 Non deficiet ex te vir coram me: qui sedeat super thronum Srahel.
@@ -1137,7 +1136,7 @@ Ergo nec [ne] credibile est: ut habitet Deus cum hominibus super terram?
 Si celum et celi celorum non te capiunt: quanto magis domus ista quam edificabi.
 
 
-[0873A] {#pl.86.0873a}
+[873A] {#pl.86.873a}
 Set ad hoc tantum facta est ut respicias ad orationem servi tui: et obsecrationem eius.
 Domine Deus meus audi preces quas fundit famulus tuus coram te: ut aperias oculos tuos super domum istam diebus hac noctibus super locum in quo pollicitus es ut invocaretur nomen tuum et exaudias orationem quam servus tuus orat in eo.
 Exaudi preces famuli tui et populi tui Srahel: quicumque oraberit in loco isto.
@@ -1146,7 +1145,7 @@ Aperiantur queso oculi tui: et aures tue intente sint ad orationem que fit in lo
 Nunc igitur consurge Domine Deus in requiem tuam: tu et arca sanctificationis tue.
 
 
-[0873B] {#pl.86.0873b}
+[873B] {#pl.86.873b}
 Sacerdotes tui Domine Deus induantur iustitiam: et sancti tui letentur in bonis.
 Domine Deus ne avertas faciem Christi tui: memento misericordiarum David servi tui.
 
@@ -1157,7 +1156,7 @@ Nationes multe de loginco venient tibi: et habitatores a nobissimis partibus ter
 Et munera sua in manibus habentes, regi celorum offerunt cum letitia: et nomen Domini magnum erit in omnibus seculis seculorum.
 
 
-[0873C] {#pl.86.0873c}
+[873C] {#pl.86.873c}
 Maledicti omnes qui spernunt te: et omnes qui blasfemant te.
 Maledicti omnes qui oderunt te: et omnes qui dixserunt in te verbum durum.
 Maledicti omnes qui deponunt te: et omnes qui dextruunt muros tuos, et omnes qui subvertunt turres tuas, et omnes qui succendunt habitationes tuas, et benedicti erunt in te omnes qui diligunt te in eternum.
@@ -1165,7 +1164,7 @@ Tunc gaude et letare cum filiis iustorum: quia omnes colligentur et benedicent D
 Felices qui diligunt te, felices qui gaudent in pace tua, et felices omnes homines qui contristabuntur in flagellis tuis: quoniam gaudebunt omne gaudium tuum in secula.
 
 
-[0873D] {#pl.86.0873d}
+[873D] {#pl.86.873d}
 Anima mea benedicet Dominum regem magnum quia liberabit Iherusalem: et edificabitur iterum domus eius, in omnibus seculis seculorum confitebitur regi celorum.
 Ostie Iherusalem izmaracdo et saffiro fabricabuntur: et lapides pretiosi omnes muri tui.
 Turres Iherusalem gemmis edificabuntur: et propugnacula eius auro mundo.
@@ -1175,7 +1174,7 @@ Benedictus Dominus qui exaltat te, et benedictus in omnibus seculis seculorum: q
 ### LIII. LXXXIII CANTICUM BALE DE LIBRO NUMERI. Capitulo 23.
 
 
-[0874A] {#pl.86.0874a}
+[874A] {#pl.86.874a}
 LIII. [LXXXIII] CANTICUM BALE DE LIBRO NUMERI. Capitulo 23.
 Adsumta parabola sua dixit Balaam: de Aran adduxit me Balaac rex Moabitarum de montibus orientis.
 Veni inquid et maledicere Jacob: propera et detestare Srahel.
@@ -1184,7 +1183,7 @@ De summis silicibus videbo eum: et de collibus considerabo illum.
 Populus enim solus habitabit: inter gentes non reputabitur.
 
 
-[0874B] {#pl.86.0874b}
+[874B] {#pl.86.874b}
 Quis dinumerare posit pulberem Jacob: aut nosse numerum stirpis Srahel.
 Moriatur anima mea morte iustorum: et fiant nobissima mea horum similia.
 Non est Deus sicut homo ut mentiatur: nec ut filius hominis ut mutetur.
@@ -1195,7 +1194,7 @@ Adprehende vitam eternam in qua vocatus es: et confessus bonam confessionem cora
 Exemplum esto fidelium in verbo, in conversatione, in caritate: in fide et in castitate.
 
 
-[0874C] {#pl.86.0874c}
+[874C] {#pl.86.874c}
 Dum venio adtende lectioni: exortationi doctrine.
 Noli neglegere gratiam que in te est: que data est tibi per profetiam cum impositione manuum.
 Hec meditare in his esto: ut profectus tuus manifestus sit omnibus.
@@ -1209,7 +1208,7 @@ Equum et ascensorem: proiecit in mare.
 Adiutor et protector meus Dominus: et factus est mici in salute.
 
 
-[0874D] {#pl.86.0874d}
+[874D] {#pl.86.874d}
 Hic Deus meus et honorificabo eum: Deus patris mei et exaltabo eum.
 Dominus conterens bella Dominus nomen est ei: currus Faraonis et exercitum eius proiecit in mare.
 Electos ascensores ternos strantes dimersit in rubro mari: pelago cooperuit eos dimersi sunt in profundum tamquam lapis.
@@ -1218,7 +1217,7 @@ Misisti iram tuam, et comedit eos tamquam stipulam: et pre spiritu iracundie tue
 Steterunt tamquam murus aque: gelaberunt fluctus in medio mari.
 
 
-[0875A] {#pl.86.0875a}
+[875A] {#pl.86.875a}
 Dixit inimicus persequens, compreendam partibo spolia replebo animam meam: interficiam gladio meo et dominabitur manus mea.
 Misisti spiritum tuum et cooperuit eos mare: dimersi sunt tamquam plumbum in aqua validissima.
 Quis similis tibi in diis Domine quis similis tibi honorificus: in sanctis mirabilis, in magestatibus faciens prodigia.
@@ -1227,7 +1226,7 @@ Consolatus es in virtute tua: in refectione sancta tua.
 Audierunt gentes et irate sunt: dolores adpreenderunt inhabitantes Filistim.
 
 
-[0875B] {#pl.86.0875b}
+[875B] {#pl.86.875b}
 Tunc festinaberunt duces Edom: et principes Moabitarum, adpreendit eos timor: tabuerunt omnes inhabitantes Canaam.
 Decidat super eos timor et tremor magnitudinis bracii tui: fiant tamquam lapis donec transeat populus tuus Domine, usque dum pertranseat populus tuus hunc quem liberasti.
 Induc et planta eum in montem hereditatis tue: in preparata habitatione tua quam preparasti tibi Domine.
@@ -1237,7 +1236,7 @@ Quia introibit equitatus Faraonis quum quadrigis et ascensoribus in mare et indu
 ### LVI. LXXXIV CANTICUM ESAYE PROPHETE. Capitulo 5.
 
 
-[0875C] {#pl.86.0875c}
+[875C] {#pl.86.875c}
 LVI. [LXXXIV] CANTICUM ESAYE PROPHETE. Capitulo 5.
 Cantabo nunc dilecto canticum dilecte vinee mee: vinea facta est dilecta in loco uberi.
 In cornu et macerie circumdedi et circumfodi: et plantabi vineam Sorech.
@@ -1246,7 +1245,7 @@ Et sustinui ut faceret ubas: fecit autem spinas.
 Et nunc homo Iuda et qui habitatis in Iherusalem iudicate inter me et vineam meam: quid faciam vinee mee adhuc quod ei non fecerim.
 
 
-[0875D] {#pl.86.0875d}
+[875D] {#pl.86.875d}
 Quoniam sustinui ut faceret ubas: fecit autem spinas.
 Nunc autem adnunciabo vobis: quid facturus sum vinee mee.
 Auferam maceriam eius et erit in direptione: et dextruam parietes eius et erit in conculcatione.
@@ -1258,7 +1257,7 @@ Quoniam sustinui ut faceret iudicium: fecit autem iniquitatem et non iustitiam s
 ### LVII. CANTICUM ESAYE PROPHETE. Capitulo 26.
 
 
-[0876A] {#pl.86.0876a}
+[876A] {#pl.86.876a}
 LVII. CANTICUM ESAYE PROPHETE. Capitulo 26.
 Aña. Anima mea desiderat te in nocte; de mane Domine vigilabo ad te.
 Urbs fortitudinis nostre: salvator.
@@ -1268,7 +1267,7 @@ Servabis pacem, pacem quia in te sperabimus: sperastis in Domino in seculis eter
 Quia incurbabit habitantes in excelso: civitatem sublimem humiliabit.
 
 
-[0876B] {#pl.86.0876b}
+[876B] {#pl.86.876b}
 Humiliabit eam usque ad terram: detrahet eam usque ad pulberem.
 Conculcabit eam pes: pedes pauperum gressus egenorum.
 Semita iusti recta facta est: rectus callis iusti ad ambulandum.
@@ -1278,7 +1277,7 @@ Quum feceris iudicia tua in terra: iustitiam discent habitatores orbis.
 Misereamur impio, et non discet iniustitiam in terra sanctorum: inique gessit et non videbit gloriam Domini.
 
 
-[0876C] {#pl.86.0876c}
+[876C] {#pl.86.876c}
 Domine exaltetur manus tua et non videant: videant et confundantur zelantes populi et ignis hostes tuos devoret.
 
 ### LVIII. CANTICUM ESAYE PROPHETE. Capitulo eodem.
@@ -1290,7 +1289,7 @@ Domine Deus noster possiderunt nos domini absque te: tantum in te recordemur nom
 Morientes non vibant, gigantes non resurgant: propterea visitasti et conteruisti et perdidisti omnem memoriam eorum.
 
 
-[0876D] {#pl.86.0876d}
+[876D] {#pl.86.876d}
 Indulsisti genti Domine: indulsisti genti, numquid glorificatus es? elongasti omnes terminos terre.
 Domine in angustia requisierunt te: et in tribulatione murmuris doctrina tua in eis.
 Sicut que concepit dum adpropinquaberit ad partum, dolens clamat in doloribus suis: sic facti sumus a facie tua Domine.
@@ -1299,7 +1298,7 @@ Vibent mortui tui: et interfecti mei resurgent.
 Expergescimini et laudate Dominum qui habitatis in pulberem: quia ros lucis ros tuum, et terra gigantum detraes in ruinam.
 
 
-[0877A] {#pl.86.0877a}
+[877A] {#pl.86.877a}
 Vade popule meus, intra in cubicula tua, claude hostia tua super te, abscondere modicum ad momentum: donec transeat indignatio.
 
 ### LIX. CANTICUM ESAYE PROPHETE. Capitulo 33.
@@ -1310,7 +1309,7 @@ Conterriti sunt in Syon peccatores: possedit timor Ypocritas.
 Qui ambulat in iustitiis: et loquitur veritatem.
 
 
-[0877B] {#pl.86.0877b}
+[877B] {#pl.86.877b}
 Qui proicit avaritiam et calumniam: et excutit manus suas ab omni munere.
 Qui obdurat aures suas ne audiat sanguinem: et claudit oculos suos ne videat malum.
 Iste in excelsis habitabit munimenta saxorum sublimitas eius: panis ei datus est aque ejus fideles sunt.
@@ -1320,7 +1319,7 @@ Populum imprudentem non videbis, populum altis sermonibus: ita ut non possis int
 Respice Syon civitatem solemnitatem [solemnitatis] nostre: oculi tui videbunt Iherusalem habitationem opulentam.
 
 
-[0877C] {#pl.86.0877c}
+[877C] {#pl.86.877c}
 Tabernaculum quod nequaquam transferri poterit nec auferentur clavi eius in sempiternum: et omnes funiculi eius non rumpentur.
 Quia solummodo ibi magnificus Dominus noster locus flubiorum: rivi latissimi et patentes.
 Non transibit per eam navis remigum: neque triremis magna transgredietur eam.
@@ -1330,7 +1329,7 @@ Dominus enim Iudex noster, Dominus legifer noster: Dominus rex noster: Ipse salv
 LX. CANTICUM IHONE PROPHETE. Capitulo 2.
 
 
-[0877D] {#pl.86.0877d}
+[877D] {#pl.86.877d}
 XXXV. In tuo.
 Aña. Quanta vobi reddam tibi salvatori meo Domino.
 Alia. Fluctus tui Domine super me transierunt et ego dixi: expulsus sum ab oculis tuis putas videbo templum sanctum tuum.
@@ -1340,7 +1339,7 @@ Et proiecisti me in profundum in corde maris: et flumen circumdedit me.
 Omnes gurgites tui et fluctus tui super me ingressi sunt: et ego dixi abiectus sum a conspectu oculorum tuorum: verumtamen rursus videbo templum sanctum tuum.
 
 
-[0878A] {#pl.86.0878a}
+[878A] {#pl.86.878a}
 Circumdederunt me aque usque ad animam, abyssus ballabit me, pelagus cooperuit caput meum: ad extrema montium descendi, terre vectes concluserunt me in eternum.
 Et sublevabis de corruptionem [corruptione] vitam meam: Domine Deus meus.
 Quum angustiaretur in me anima mea, Domini mei recordatus sum: et veniet oratio mea ad templum sanctum tuum.
@@ -1351,7 +1350,7 @@ Ego autem cum voce laudis immolabo tibi: quecumque vobi reddam pro salute Domino
 LXI. CANTI UM DE LIBRO ESDRE IV. Capitulo 8.
 
 
-[0878B] {#pl.86.0878b}
+[878B] {#pl.86.878b}
 XLII. Emitte.
 Aña. Tronus tuus Deus inextimabilis; et gloria incompreensibilis: cui adstat omnis exercitus angelorum cum tremore, cuius aspectus arefacit abyssos et indignatio tabescere montes.
 Alia. Miserere Domine eis qui non habent substantiam bonorum operum.
@@ -1360,7 +1359,7 @@ Cuius tronus inextimabilis: et gloria inconpreensibilis.
 Cui adstat omnis exercitus angelorum cum tremore: corum observatio in vento et igni convertitur.
 
 
-[0878C] {#pl.86.0878c}
+[878C] {#pl.86.878c}
 Cuius verbum firmum: et dicta perseverantia.
 Cuius dispositio fortis: et iussio terribilis.
 Cuius aspectus arefacit abysos, et indignatio tabescere montes: et veritas testificatur.
@@ -1371,7 +1370,7 @@ Neque adtendas impie agendum [ Forte, agentium] studia: set qui tua testamenta c
 Neque cogites perdere qui in conspectu tuo false conversati sunt: set memorare qui ex voluntate tuum timorem cognoberunt.
 
 
-[0878D] {#pl.86.0878d}
+[878D] {#pl.86.878d}
 Neque volueris perdere qui pecodum mores [LXXXVI] habuerunt: set respicias super eos qui legem tuam splendide docuerunt.
 Neque indigneris eis qui vestiis peius sunt iudicati: set diligas eos qui semper in gloriam tuam confiderunt.
 Quoniam nos et patres nostri talibus moribus egimus: tu autem propter nos peccatores misericors vocatus es.
@@ -1379,7 +1378,7 @@ Si enim decreberis ut nostri miserearis: tunc misericors vocaberis.
 Nobis enim non habentibus opera iustitie: iustis quibus sunt opera multa reposita aput te Domine, ex propriis operibus percipient mercedem.
 
 
-[0879A] {#pl.86.0879a}
+[879A] {#pl.86.879a}
 Quid est enim homo ut ei indigneris: aut genus corruptibile ut ita amariceris de ipso.
 In veritate enim nemo de genitis est qui non impie gessit: et de confidentibus qui non deliquid.
 Set in hoc enim adnunciabitur iustitia et bonitas tua Domine: quum misertus fueris eis qui non habent substantiam bonorum operum.
@@ -1390,7 +1389,7 @@ LVIII. Exaltabo.
 Adtende celum et loquar: audiat terra verba ex ore meo.
 
 
-[0879B] {#pl.86.0879b}
+[879B] {#pl.86.879b}
 Expectetur sicut plubia eloquium meum: et descendat sicut ros verba mea.
 Sicut nimbus super gramen et sicut nix supra fenum: quoniam nomen Domini invocabi: date magnitudinem Domino Deo vestro, Deus vera opera eius, et omnes vie eius iudicia.
 Deus fidelis et non est iniquitas in eo: iustus et sanctus Dominus.
@@ -1399,7 +1398,7 @@ Nonne hic ipse pater tuus: qui possedit fecit et creabit te.
 Commemoramini dies anticos: intelligite annos generationis et generationum.
 
 
-[0879C] {#pl.86.0879c}
+[879C] {#pl.86.879c}
 Interroga patrem tuum et adnuntiabit tibi: seniores tuos et dicent tibi.
 Quum partiretur altissimus nationes gentium quemadmodum dispersit filios Ade: statuit terminos gentium secundum numerum angelorum Dei.
 Facta est portio Domini populus eius Jacob: funiculum hereditatis sue Srahel.
@@ -1408,7 +1407,7 @@ Circumduxit et docuit: et custodibit eum sicut pupillam oculi.
 Sicut aquila proteget nidum suum et super pullos suos conscendit: expandit alas suas et suscepit eos et superposuit scapulis suis.
 
 
-[0879D] {#pl.86.0879d}
+[879D] {#pl.86.879d}
 Dominus solus deducebat eos: et non erat cum eis Deus alienus.
 
 ### LXIII. CANTICUM ANNE DE LIBRO SAMUELIS I. Capitulo 2.
@@ -1420,7 +1419,7 @@ Letor ego in sanctitate tua quia non est alius Deus quomodo tu, nec est sanctus 
 Nolite gloriari et nolite alta loqui in supervia et ne exeat magniloquium ex ore vestro: quoniam Deus scientie Dominus est.
 
 
-[0880A] {#pl.86.0880a}
+[880A] {#pl.86.880a}
 Deus qui parat adinventiones suas: arcus potentium infirmatus est et infirmi virtute precincti sunt.
 Pleni panibus minorati sunt: et esurientes transierunt terram.
 Sterilis peperit septem: et fetosa in filiis infirmata est.
@@ -1430,7 +1429,7 @@ Suscitat a terra inopem: et ab stercore erigit pauperem.
 Et sedere facit eum cum potentibus populi: et tronum glorie hereditans illi.
 
 
-[0880B] {#pl.86.0880b}
+[880B] {#pl.86.880b}
 Dat votum obtanti: et benedicet annos iusti.
 Quoniam non in viribus potens est vir: Dominus infirmum facit adversarium suum Dominus sanctus.
 Non glorietur sapiens in sua sapientia; neque glorietur dives in divitiis suis; neque glorietur fortis in fortitudine sua: set in eo glorietur qui gloriatur, scire et intelligere Dominum, et facere iudicium et iustitiam super terram.
@@ -1441,7 +1440,7 @@ Potens est et dat virtutem regibus nostris: et exaltabit cornu Christi sui.
 LXIV. [LXXXVII] CANTICUM DE LIBRO PARALIPOMENON I. Capitulo 29.
 
 
-[0880C] {#pl.86.0880c}
+[880C] {#pl.86.880c}
 LXIV. Exitus.
 Aña. In manu tua Domine virtus et potentia in manu tua magnitudo et imperium omnium.
 Benedictus Dominus Deus Srahel patris nostri: ab eterno et usque in eterno.
@@ -1452,7 +1451,7 @@ Tue divitie et tua est gloria: et tu dominaris omnibus.
 In manu tua Domine virtus et potentia: in manu tua magnitudo et imperium omnium.
 
 
-[0880D] {#pl.86.0880d}
+[880D] {#pl.86.880d}
 Nunc igitur Domine Deus noster confitebimur tibi: et laudabimus nomen tuum inclitum.
 Quis ego aut quis populus meus: ut possimus tibi hec universa promittere?
 Tua sunt enim omnia: et que de manu tua accepimus dedimus tibi.
@@ -1464,7 +1463,7 @@ Domine Deus Abraham, Ysaac, et Srahel patrum nostrorum: custodi in eternum hanc 
 LXV. CANTICUM ESAYE PROPHETE. Capitulo 12.
 
 
-[0881A] {#pl.86.0881a}
+[881A] {#pl.86.881a}
 LXVI. Inluminet.
 Aña. Conversus est furor tuus et consolatus es me.
 Confitebor tibi Domine quoniam iratus es mici: conversus est furor tuus et consolatus es me.
@@ -1474,7 +1473,7 @@ Aurietis aquas in gaudio de fontibus salvatoris: et dicetis in illa die.
 Confitemini Domino et invocate nomen eius, notas facite in populis adinventiones eius: mementote quoniam excelsum est nomen eius.
 
 
-[0881B] {#pl.86.0881b}
+[881B] {#pl.86.881b}
 Cantate Domino quoniam magnifice fecit: adnunciate hec in universa terra.
 Exulta et lauda habitatio Syon: quoniam magnus in medio tui sanctus Srahel.
 
@@ -1487,7 +1486,7 @@ A voce angeli fugierunt populi: et ab expectatione tua disperse sunt gentes.
 Et congregabuntur spolie vestre sicut colligitur brucus: et velut quum fosse plene fuerint de eo.
 
 
-[0881C] {#pl.86.0881c}
+[881C] {#pl.86.881c}
 Magnificatus est Dominus: quoniam habitabit in excelso.
 Implebit Syon iudicio et iustitia: et erit fides in temporibus suis.
 Divitie salutis sapientie et scientie: timor Domini ipse tesauros eius.
@@ -1499,7 +1498,7 @@ Nunc exurgam dicit Dominus: nunc exaltabor et nunc sublimabor.
 ### LXVII. ORATIO MARDOCEI DE LIBRO ESTER. Capitulo 13.
 
 
-[0881D] {#pl.86.0881d}
+[881D] {#pl.86.881d}
 LXVII. ORATIO MARDOCEI DE LIBRO ESTER. Capitulo 13.
 Aña. Miserere Domine plevi tue et ne despicias hereditatem tuam quam redemisti.
 Domine Domine rex omnipotens: in dicione tua cuncta sunt posita et non est qui tue possit resistere voluntati.
@@ -1508,7 +1507,7 @@ Dominus enim omnium es: nec est qui resistat maiestati tue.
 Et nunc Domine rex Deus Abraham: miserere populo tuo quia volunt nos inimici perdere et hereditatem tuam delere.
 
 
-[0882A] {#pl.86.0882a}
+[882A] {#pl.86.882a}
 Ne despicias partem tuam: quam redemisti tibi ex Egibto.
 Exaudi deprecationem meam: et propitius esto sorti et funiculo tuo.
 [LXXXVIII] Et converte luctum nostrum in gaudium ut vibentes laudemus nomen tuum Domine: et non claudas ora te canentium.
@@ -1519,7 +1518,7 @@ g image="0860761A" text="[Character]"> LXXXVII. Et ego.
 Ne nos dederis in obprobrium propter nomen tuum Domine.
 
 
-[0882B] {#pl.86.0882b}
+[882B] {#pl.86.882b}
 Deducant oculi mei lacrimas per diem et noctem: et non taceant.
 Quoniam contrictione magna contrita est virgo filia populi mei: plaga pessima veementer.
 Si egressus fuero ad agros ecce occisi gladio: et si introiero in civitate ecce adtenuati fame.
@@ -1531,7 +1530,7 @@ Bonum et tempus curationis: et ecce turbatio.
 Cognobimus Domine impietates nostras, et iniquitates patrum nostrorum: quia peccabimus tibi.
 
 
-[0882C] {#pl.86.0882c}
+[882C] {#pl.86.882c}
 Ne nos dederis in obprobrium propter nomen tuum: neque facias nobis contumelia.
 Solii glorie tue recordare: ne irritum facias fedus tuum nobiscum.
 Numquid sunt sculptilibus gentium qui pluant: aut celi possunt dare imbrem.
@@ -1543,7 +1542,7 @@ LXXXVIIII. Sit splendor.
 Domine Deus ne disperdas populum tuum et hereditatem tuam quam redemisti in magnitudine tua: quos eduxisti de Egypto in manu forti.
 
 
-[0882D] {#pl.86.0882d}
+[882D] {#pl.86.882d}
 Recordare servorum tuorum: Abraham Ysaac et Jacob.
 Ne aspicias duritiam populi huius: et inpietatem adque peccatum.
 Ne forte dicant habitatores terre de qua eduxisti nos: non poterat Dominus introducere eos in terram quam pollicitus est eis et oderat illos.
@@ -1554,7 +1553,7 @@ Qui sunt populus tuus et hereditas tua: quos eduxsisti in fortitudine tua magna 
 LXX. CANTICUM IOSAFAT DE LIBRO PARALIPOMENON II. Capitulo 20.
 
 
-[0883A] {#pl.86.0883a}
+[883A] {#pl.86.883a}
 XCI. Bonum est.
 Domine Deus patrum nostrorum tu es Deus in celo: et dominaris cunctis regnis gentium.
 In manu tua est fortitudo et potentia: nec quisquam tibi potest resistere.
@@ -1563,7 +1562,7 @@ Habitaberuntque in ea: et instruxerunt in illa sanctuarium nomini tuo dicentes.
 Si inruerint super nos mala gladii, iudicii, pestilentie et famis stabimus coram te in domo hac in conspectu tuo in qua invocatum est nomen tuum: et clamabimus ad te in tribulationibus nostris, et exaudies, salbosque facies.
 
 
-[0883B] {#pl.86.0883b}
+[883B] {#pl.86.883b}
 Nunc igitur Deus noster: ergo non iudicabis inimicos nostros?
 In nobis quidem non tanta est fortitudo: ut possimus huic multitudini resistere que inruit super nos.
 Set quum ignoremus quid agere debeamus: hoc solum residuum habemus, ut oculos nostros dirigamus ad te.
@@ -1574,7 +1573,7 @@ C. In matutinis.
 Domine Deus meus es tu: exaltabo te et confitebor nomini tuo.
 
 
-[0883C] {#pl.86.0883c}
+[883C] {#pl.86.883c}
 Quoniam fecisti mirabilia: et cogitationes antiquas fideles amen.
 Quia posuisti civitatem in tumulum, urbem fortem in ruinam domum alienorum: ut non sit civitas, et in sempiternum non edificetur.
 Super hoc laudabit te populus fortis: civitas gentium robustarum timebit te.
@@ -1583,7 +1582,7 @@ Spiritus enim robustorum: quasi turbo inpellens parietem.
 [LXXXIX] Sicut estus in sitim tumulum alienorum humiliabis: et quasi calorem sub nube torrentem, propaginem fortium marcescere facies.
 
 
-[0883D] {#pl.86.0883d}
+[883D] {#pl.86.883d}
 Et faciet Dominus exercituum omnibus populis in monte hoc convivium pinguium, convivium vindemie: pinguium medullatorum, vindemie defecate.
 Et precipitabit in monte isto faciem vinculi conligati super omnes populos: et telam quam horditus est super omnes nationes. Precipitabit mortem in sempiternum.
 Et auferet Dominus Deus lacrimam ab omni facie: et obprobrium populi sui auferet de universa terra quia Dominus locutus est et dicetur in illa die.
@@ -1593,7 +1592,7 @@ Iste Dominus sustinuimus eum, exultabimus et letabimur in salutare eius: quia re
 ### LXXII. CANTICUM ESAYE PROPHETE. Capitulo 37.
 
 
-[0884A] {#pl.86.0884a}
+[884A] {#pl.86.884a}
 LXXII. CANTICUM ESAYE PROPHETE. Capitulo 37.
 CVII. Exurgam.
 Domine exercituum Deus Srahel qui sedes super Cerubin: tu es Deus solus omnium regnorum terre.
@@ -1601,7 +1600,7 @@ Tu fecisti celum et terram: inclina Domine aurem tuam et audi, aperi oculos tuos
 Vere enim Domine desertas fecerunt reges Assiriorum terras et regiones earum: et dederunt deos earum igni.
 
 
-[0884B] {#pl.86.0884b}
+[884B] {#pl.86.884b}
 Non enim erant dii, set opera manuum hominum ligna et lapis: et comminuerunt eos.
 Et nunc Domine Deus noster salva nos de manu eius: ut cognoscant omnia regna terre quia tu es Dominus solus.
 
@@ -1613,7 +1612,7 @@ Ego dixi, in dimidio dierum meorum, vadam ad portas inferi: quesibi residuum ann
 Non aspiciam hominem ultra et habitatorem: quiebit generatio mea, ablata est et convoluta est a me quasi tabernacula pastorum.
 
 
-[0884C] {#pl.86.0884c}
+[884C] {#pl.86.884c}
 Precisa est velut a texente tela vita mea, dum adhuc ordirer succidit me: de mane usque ad vesperum finiens me.
 Sperabam usque in mane: quasi leo sic contribit omnia ossa mea.
 Sicut pullus vrundinis sic clamabam: meditabar ut columba: adtenuati sunt oculi mei suspicientes in excelso, Domine vim patior responde pro me.
@@ -1621,7 +1620,7 @@ Quid dicam aut quid respondebit mici quum ipse fecerim: recogitabo omnes annos m
 Domine si sic vibitur; et in talibus est vita spiritus mei: corripies me et vivificabis me.
 
 
-[0884D] {#pl.86.0884d}
+[884D] {#pl.86.884d}
 Ecce in pace amaritudo mea amarissima: tu autem eruisti animam meam ut non periret.
 Proiecisti post tergum tuum: omnia peccata mea.
 Quia non infernus confitebitur tibi: neque mors laudabit te.
@@ -1633,7 +1632,7 @@ Domine salvos nos fac: et psalmos nostros cantabimus cunctis diebus vite nostre 
 LXXIV. CANTICUM IHEREMIE PROPHETE. Capitulo 51.
 
 
-[0885A] {#pl.86.0885a}
+[885A] {#pl.86.885a}
 CXVIII. Prevenerunt.
 Aña. Qui fecit omnia ipse est Deus, et Israhel hereditas eius, Dominus exercituum nomen est illi.
 Iurabit Dominus exercituum per animam suam: quoniam replebo te hominibus quasi bruco: et super te celeuma cantabitur.
@@ -1642,7 +1641,7 @@ Dante eo vocem: multiplicabuntur aque in celo.
 Qui lebat nubes ab extrema terre: fulgura in plubiam fecit.
 
 
-[0885B] {#pl.86.0885b}
+[885B] {#pl.86.885b}
 Qui producit ventos de tesauris suis: stultus factus est omnis homo ab scientia sua.
 Confusus est omnis conflator in sculptili: quia mendax conflatio eius nec est spiritus in eis.
 Vana sunt enim opera et risui digna: in tempore visitationis sue peribunt.
@@ -1654,7 +1653,7 @@ CXXVIIII A vigilia.
 Letare iubenis in adulescentia tua: et in bonis sit cor tuum in diebus iubentutis tue.
 
 
-[0885C] {#pl.86.0885c}
+[885C] {#pl.86.885c}
 Et ambula in viis cordis tui et in intuitu oculorum tuorum: et scito quod pro his omnibus adducet te Deus in iudicio.
 Aufer iram a corde tuo, et amobe malitiam a carne tua: adulescentia enim et voluptas vane sunt.
 Memento Creatoris tui: in diebus iubentutis tue.
@@ -1664,13 +1663,13 @@ Quando commovebuntur custodes domus, et mutabuntur viri fortissimi: et otiose er
 Et tenebrescent videntes per foramina, et claudent ostia in platea: in umilitate vocis molentis.
 
 
-[0885D] {#pl.86.0885d}
+[885D] {#pl.86.885d}
 Et consurgent ad vocem volucris: et obsurdescent omnes filie carminis.
 Excelsa quoque timebunt: et formidabunt in via.
 Florebit amigdalus et impinguabitur lucusta: et dissipabitur capparis.
 
 
-[0886A] {#pl.86.0886a}
+[886A] {#pl.86.886a}
 Quoniam ibit homo in domum eternitatis sue: et circuibunt in platea plangentes.
 Antequam rumpatur funis argenteus et recurrat vitta aurea: et conteratur idria super fontem, et confringatur rota super cisterna.
 Et revertatur pulbis in terram suam unde erat: et spiritus redeat ad Deum qui dedit illum
@@ -1681,7 +1680,7 @@ CXLII. Auditam.
 Scio enim quod redemtor meus vivit: et in nobissimo de terra surrecturus sum.
 
 
-[0886B] {#pl.86.0886b}
+[886B] {#pl.86.886b}
 Et rursus circumdabor pelle mea: et in carne mea videbo Deum quem visurus sum.
 Ego ipse, et oculi mei conspecturi sunt: et non est alius.
 Reposita est hec spes mea in sinu meo: et hereditas mea in Deo meo.
@@ -1691,5 +1690,5 @@ LXXVII. CANTICUM ANGELORUM. DE NATIVITATE CHRISTI.
 Gloria in excelsis Deo. Et in terra pax hominibus bone voluntatis. Laudamus te. Benedicimus te. Adoramus te. Glorificamus te. Ymnum dicimus tibi. Gratias tibi agimus: propter gloriam tuam magnam. Domine Deus: Rex celestis. Deus pater omnipotens Domine Fili unigenite. Iesu Christe altissime. Domine Deus. Agnus Dei. Filius Patris. Qui tollis peccata mundi: miserere nobis. Qui tollis peccata mundi: suscipe deprecationem nostram. Qui sedes ad dexteram: miserere nobis. Quoniam tu solus sanctus. Tu solus Dominus. Tu solus altissimus. Iesu Christe. Cum sancto Spiritu: in gloria Dei Patris. Amen.
 
 
-[86] {#pl.86.86}
+[86] {#pl.86.86.2}
 Hoc pronomen ego in Ms. exstat initio versus sequentis.

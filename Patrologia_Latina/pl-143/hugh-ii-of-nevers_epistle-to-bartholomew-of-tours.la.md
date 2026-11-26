@@ -1,17 +1,17 @@
 ---
-id: pl.143.5909
-sigla: pl.143.epistle-to-bartholomew-of-tours
+id: pl.143.5909.la
+work: pl.143.5909
 title: "Epistle to Bartholomew of Tours"
-work: "Epistle to Bartholomew of Tours"
 creator: "Hugh II of Nevers"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 143"
+authority-type: father
+edition: "PL 143"
 columns: "143–1367C"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5909.xml)"
 status: current
-anchors: "sigla.reference — {#pl.143.colN}"
+anchors: "migne-column — {#pl.143.colN}"
 ---
 
 # Epistle to Bartholomew of Tours
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.143.colN}"
 **Author**: Hugh II of Nevers  
 **Series**: PL 143  
 **Columns**: 143–1367C  
-
 [143] {#pl.143.143}
 Epistola ad Bartholomaeum Turonensem
 EPISTOLA HUGONIS NIVERNENSIS EPISCOPI AD BARTHOLOMAEUM TURONENSEM ARCHIEPISCOPUM De cella Credonensi in concilio Romano sub Nicolao papa Vindocinensibus monachis asserta. (MANSI Concil., t. XIX, col. 901)

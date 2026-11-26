@@ -1,17 +1,17 @@
 ---
-id: pl.138.1435
-sigla: pl.138.martyrology-of-bede
+id: pl.138.1435.la
+work: pl.138.1435
 title: "Martyrology of Bede"
-work: "Martyrology of Bede"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 138"
+authority-type: father
+edition: "PL 138"
 columns: "138"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1435.xml)"
 status: current
-anchors: "sigla.reference — {#pl.138.colN}"
+anchors: "migne-column — {#pl.138.colN}"
 ---
 
 # Martyrology of Bede
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.138.colN}"
 **Author**: Uncertain author  
 **Series**: PL 138  
 **Columns**: 138  
-
 [138] {#pl.138.138}
 Martyrologium Bedae
 INCIPIT BEDAE MARTYROLOGIUM.
@@ -106,5 +105,5 @@ December habet autem dies XXXI, luna XXIX. Signum Sagittarii. Nox habet horas XV
 Dat duodena cohors septem in die decemque December. Kal. S. Candidae virg. jv. Non. S. Vivianae virg. et mart. iij. Non. . . ij. Non. S. Barbarae virg. j. Non. S. Dalmatii Conf. viij. Id. S. Nicholai Epis. et Conf. vij. Id. S. Ambrosii Conf. et S. Savini Epis. et mart. vj Id. S. Zenonis Epis. et Conf. v. Id. S. Syrii Epis. et Conf. jv. Id. S. Gulaliae virg. iij. Id. S. Damasi Papae. ji. Id. . . Idus. S. Luciae virg. xjx. Chal. . . xviij. Chal. . . xvij. Chal. . . xvj. Chal. . . xv. Chal. Sol. in Scorpionem. xjv. Chal. . . xiij. Chal. Vigilia B. Thomae Apost. xij. Chal. Solstitium. S. Thomae Ap. xj. Chal. . . x. Chal. . . jx. Chal. . . Vigilia Nativitatis Domini. viij. Chal. Natalis Domini Nostri Jesu Christi, et S. Anastasiae virg. vij. Chal. S. Stephani Protomart. vj. Chal. S. Johannis Apost., et Ev v. Chal. SS. MM. Innocentium. jv. Chal. S. Thomae mart. iij. Chal. S. Florentii Conf. ij. Chal. S. Silvestri Papae.
 
 
-[138] {#pl.138.138}
+[138] {#pl.138.138.2}
 Vetustissimum est Martyrologium Bedae (ut in codice inscribitur) quod hic procudimus. Neque Martyrologium, neque Bedae illud ego existimaverim, sed Kalendarium, cum nuda sanctorum nomina contineat, sed fortassis ex Bedae Martyrologio erutum, atque hic illic auctum atque interpositum. Exstat codex unde illud in lucem emittimus in Laurentiana celeberrima bibliotheca, pluteo XVI, n. 6. Missalis autem liber est ad saeculum XI revocandus videtur, uti et Martyrologium Bedae, quod in ejus fronte legitur. Animadverti autem tum in hoc, tum in caeteris Kalendariis auctaria non ita pauca, quae recentiores manus addidere. Illud igitur curae mihi fuit ut haec a primo exemplo apte distinguerentur. Quare auctaria isthaec asterisco quodam praenotavi, et ea quidem quae omnino recentiora sunt caeteris duobus omnino asteriscis. Festos quoque dies qui in codicibus mss. rubro ut plurimum charactere insigniti sunt, alio hic charactere exhiberi jussi. Intelligebam enim harumce cupediarum studiosis nihil ejusmodi observationum inutile aut ingratum futurum.

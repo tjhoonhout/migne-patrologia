@@ -1,17 +1,17 @@
 ---
-id: pl.151.4474
-sigla: pl.151.other-laws
+id: pl.151.4474.la
+work: pl.151.4474
 title: "Other Laws"
-work: "Other Laws"
 creator: "Edwardus Confessor"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 151"
+authority-type: father
+edition: "PL 151"
 columns: "151"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4474.xml)"
 status: current
-anchors: "sigla.reference — {#pl.151.colN}"
+anchors: "migne-column — {#pl.151.colN}"
 ---
 
 # Other Laws
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.151.colN}"
 **Author**: Edwardus Confessor  
 **Series**: PL 151  
 **Columns**: 151  
-
 [151] {#pl.151.151}
 Leges aliae
 LEGES ALIAE EDWARDI REGIS Northmannico idiomate conscriptae

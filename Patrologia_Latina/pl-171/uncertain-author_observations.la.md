@@ -1,17 +1,17 @@
 ---
-id: pl.171.1675
-sigla: pl.171.observations
+id: pl.171.1675.la
+work: pl.171.1675
 title: "Observations"
-work: "Observations"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 171"
+authority-type: father
+edition: "PL 171"
 columns: "171"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1675.xml)"
 status: current
-anchors: "sigla.reference — {#pl.171.colN}"
+anchors: "migne-column — {#pl.171.colN}"
 ---
 
 # Observations
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.171.colN}"
 **Author**: Uncertain author  
 **Series**: PL 171  
 **Columns**: 171  
-
 [171] {#pl.171.171}
 Observationes
 OBSERVATIONES PRAEVIAE.
@@ -33,5 +32,5 @@ OBSERVATIONES PRAEVIAE.
 5. Videtur autem sermo iste dictus a Marbodo, cum esset archidiaconus Andegavensis, id est ante annum 1096, quo Redonensem in Britannia Armorica episcopatum tenuit, tum quia in Vita S. Licinii Andegavensis episcopi, quae sermoni, in codice primum locum occupanti, proxime subnectitur, se expresse nominat archidiaconum « Andegavensis ecclesiae, » tum quia in ipso sermone non obscure significat se dicere in ea dioecesi, in qua tanquam patronus colitur S. Florentius; quandoquidem num. 24 incitans auditores ad imitanda sanctorum exempla, in hunc modum peroret: « De vicino sumamus exemplum. Habemus ante oculos a Deo nobis provisum peculiarem patronum, ut non sit nobis necesse imitabile aliquid ex alieno mutuari: et licet eadem inveniri possint in aliis, de propinquo tamen, quam de remoto fonte aeque dulces aquas plus delectat haurire. » Sunt autem in Andegavensi dioecesi ambo coenobia, quorum praecipuus patronus est sanctus noster, Glonnense scilicet seu. S. Florentii vetus, et Salmuriense seu novum ejusdem sancti nomine insignitum. Caeterum auctor hic, quantumvis doctus et eruditus, biographi nostri anachronismum non advertit; conjunxit Florentium Floriano, et in reliquis gestis presse secutus est eumdem biographum, ad quem num. 2 pro clariori intelligentia auditorem remittit, « Lege, inquiens, Vitae ipsius (sancti nostri) libellum. » Hinc haesitavi, utrum cum Actis sermonem hunc ederem; quoniam ex illo nil certius quam ex istis determinari potest. Edendum censui, tum quia eum polliciti fuerant majores nostri, tum quia eruditus est ac pius, atque adeo rarus, ut hactenus, quod sciam a nemine, praeterquam ab iisdem majoribus nostris et hos secutis, fuerit memoratus, nedum prelo vulgatus; quanquam Antonius Beaugendre ordinis S. Benedicti religiosus opuscula ejusdem Marbodi magno studio collecta imprimi curaverit anno 1708, tum denique quia vel ex eo patebit, quanta esset saeculo XI S. Florentii veneratio.
 
 
-[171] {#pl.171.171}
+[171] {#pl.171.171.2}
 Id est post Acta S. Florentii ab auctore anonymo saeculo IX conscripta, quae omisimus. [EDIT.]

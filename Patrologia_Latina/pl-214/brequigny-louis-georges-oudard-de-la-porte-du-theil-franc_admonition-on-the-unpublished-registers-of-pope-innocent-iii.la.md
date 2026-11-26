@@ -1,17 +1,17 @@
 ---
-id: pl.214.3359
-sigla: pl.214.admonition-on-the-unpublished-registers-of-pope-innocent-iii
+id: pl.214.3359.la
+work: pl.214.3359
 title: "Admonition on the Unpublished Registers of Pope Innocent III"
-work: "Admonition on the Unpublished Registers of Pope Innocent III"
 creator: "Brequigny, Louis-Georges-Oudard de; La Porte du Theil, Franc"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 214"
+authority-type: father
+edition: "PL 214"
 columns: "214"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3359.xml)"
 status: current
-anchors: "sigla.reference — {#pl.214.colN}"
+anchors: "migne-column — {#pl.214.colN}"
 ---
 
 # Admonition on the Unpublished Registers of Pope Innocent III
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.214.colN}"
 **Author**: Brequigny, Louis-Georges-Oudard de; La Porte du Theil, Franc  
 **Series**: PL 214  
 **Columns**: 214  
-
 [214] {#pl.214.214}
 Monitum
 VIRORUM CLARISSIMORUM BREOUIGNY ET LA PORTE DU THEIL MONITUM Ad suam Innocentii Regestorum anecdotorum editionem.
@@ -54,5 +53,5 @@ Nos deux volumes ne contiennent pas seulement la totalité des Regestes anecdote
 3o Une espèce de sommaire de lettres relatives à la France, des années 17, 18 et 19 du pontificat d' Innocent III. Cette sorte de supplément aux Regestes perdus, des trois dernières années, est extrait d' un manuscrit des archives de Saint-Pierre.
 
 
-[214] {#pl.214.214}
+[214] {#pl.214.214.2}
 Diplomata, Chartae, Epistolae et alia documenta ad res Francicas spectantia, ex diversis regni exterarumque regionum archivis ac bibliothecis, jussu regis Christianissimi, multorum eruditorum curis, plurimum ad id conferente congregatione S. Mauri, eruta; notis illustrarunt et ediderunt L. G. O. FEUDRIX DE BRÉQUIGNY, unus e quadraginta viris Academiae Franciae, Inscriptionum ac humaniorum Litterarum Parisiensis Academiae, necnon Antiquariorum Londinensium, etc., socius; F. J. G. LA PORTE DU THEIL, ejusdem Inscriptionum ac humaniorum Litterarum Parisiensis Academiae et nonnullarum aliarum Academiarum socius. --Pars altera, quae epistolas continet. Tomus primus Innocentii III papae epistolas anecdotas, quotquot, in Archivis Vaticanis hucusque delitescentes, in Collectione Baluziana olim desiderabantur, exhibens.--Parisiis 1791, in fol., apud Joannem Lucam Nyon et filium, bibliopolas.)

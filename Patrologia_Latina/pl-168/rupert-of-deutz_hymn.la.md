@@ -1,17 +1,17 @@
 ---
-id: pl.168.8101
-sigla: pl.168.hymn
+id: pl.168.8101.la
+work: pl.168.8101
 title: "Hymn"
-work: "Hymn"
 creator: "Rupert of Deutz"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 168"
+authority-type: father
+edition: "PL 168"
 columns: "168"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/8101.xml)"
 status: current
-anchors: "sigla.reference — {#pl.168.colN}"
+anchors: "migne-column — {#pl.168.colN}"
 ---
 
 # Hymn
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.168.colN}"
 **Author**: Rupert of Deutz  
 **Series**: PL 168  
 **Columns**: 168  
-
 [168] {#pl.168.168}
 Hymnus
 HYMNUS SIVE ORATIO RUPERTI AD SANCTUM SPIRITUM Cujus mentionem facit in libro duodecimo, qui decantari potest sicut et hymnus ille: Veni, Creator Spiritus, etc.

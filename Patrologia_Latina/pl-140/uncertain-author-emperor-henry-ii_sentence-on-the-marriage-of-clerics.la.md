@@ -1,17 +1,17 @@
 ---
-id: pl.140.2267
-sigla: pl.140.sentence-on-the-marriage-of-clerics
+id: pl.140.2267.la
+work: pl.140.2267
 title: "Sentence on the Marriage of Clerics"
-work: "Sentence on the Marriage of Clerics"
 creator: "Uncertain author (Emperor Henry II?)"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 140"
+authority-type: father
+edition: "PL 140"
 columns: "140"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2267.xml)"
 status: current
-anchors: "sigla.reference — {#pl.140.colN}"
+anchors: "migne-column — {#pl.140.colN}"
 ---
 
 # Sentence on the Marriage of Clerics
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.140.colN}"
 **Author**: Uncertain author (Emperor Henry II?)  
 **Series**: PL 140  
 **Columns**: 140  
-
 [140] {#pl.140.140}
 Sententia de conjugio clericorum
 S. HEINRICI SENTENTIA DE CONJUGIO ClERICORUM. ( Anno 1019, Mart. )

@@ -1,25 +1,24 @@
 ---
-id: pl.185.5855
-sigla: pl.185.preface
+id: pl.185.5855.la
+work: pl.185.5855
 title: "Preface"
-work: "Preface"
 creator: "Jacques Horst"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 185"
-columns: "185–0369"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 185"
+columns: "185–369"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5855.xml)"
 status: current
-anchors: "sigla.reference — {#pl.185.colN}"
+anchors: "migne-column — {#pl.185.colN}"
 ---
 
 # Preface
 
 **Author**: Jacques Horst  
 **Series**: PL 185  
-**Columns**: 185–0369  
-
+**Columns**: 185–369  
 [185] {#pl.185.185}
 Praefatio
 HORSTII PRAEFATIO IN LIBRUM SEQUENTEM, De miraculis per sanctum Bernardum editis.
@@ -27,5 +26,5 @@ I. Inter Sanctos miraculorum gloria celebres, eminere mihi Bernardus videtur, au
 II. Quocirca alii aliis eum ornent elogiis: ego libens omnibus applaudo, quia nullum par ejus meritis invenio. Attamen Thaumaturgum per excellentiam non possum non appellare, visis scilicet tot ejus miraculis, et operantis tam familiariter, nec minus mirabiliter in eo virtutis divinae testimoniis. Esto, sit non nemo sanctorum, qui hunc sibi titulum longi temporis praescriptione vindicet: non aegre tamen is Bernardum in hujus tituli et honoris consortium recipiet. Quamvis vindicandae sibiipsis hac in parte laudis et gloriae nulla viris sanctis aemulatio esse soleat. Bernardus certe studiose eam semper a se amoliri solitus est, sciens illi omnem deberi gloriam, qui operatur omnia in omnibus, et facit mirabilia magna solus. Nostrum nihilominus est, Deum laudare in sanctis suis, eoque diligentius recolere miracula, quae divina virtute, cum Dei gloria, aut fidei ac religionis confirmandae causa, aut christiani populi salus id exigeret, sancti homines fecerunt, ne fine suo frustretur, si a nobis neglecta, aut inofficioso, seu potius irreligioso silentio praeterita fuerint. Praecipuus autem finis est, divinam asserere gloriam, ostendere potentiam, et orthodoxam potissimum fidei veritatem, seu ad confutandos incredulos, seu ad confirmandos fideles astruere. Ut vero jam alia infinita praeteream, per unum certe Bernardum tam frequentia et illustria ad astruenda fidei argumenta edita video, ut illis Richardi de Sancto-Victore (lib. I de Trinitate, cap. 2) verbis christiano cuivis, si quando infidelitatis tentatione quatitur, cum Deo agere liceat: « Domine, si error est, a teipso decepti sumus. Nam ista in nobis tantis signis et prodigiis confirmata sunt, et talibus, quae nonnisi per teipsum fieri possunt. Certe a summae sanctitatis viris sunt nobis tradita et cum summa et authentica attestatione probata teipso cooperante, et sermonem confirmante sequentibus signis. » Ita ille. Vereor ne excursus sit longior: non possum tamen quin sancti Gregorii Magni (homil. 11, in Ezechielem) verba valde hic opportuna recenseam. Ille postquam miracula sanctorum comparasset propugnaculis, virtutes eorumdem clypeis, quibus utrisque etiam nunc Christiani sese muniant ac defendant, sic ait: « Hi itaque (viri sancti) quam vera de Deo dixerint, testantur miracula, quia talia per illum non facerent, nisi de illo vera narrarent: et quam pii, quam humiles, quam benigni exstiterint, eorum testantur operationes. Si igitur de fide tentamur, quam ex illorum praedicatione concepimus, loquentium miracula conspiciamus, et in fide quam ab eis accepimus confirmamur. Quid ergo illorum miracula, nisi nostra sunt propugnacula? quia et muniri per illa possumus, et tamen haec in manu arbitrii nostri non tenemus. Nam talia facere non valemus, » etc. Haec paulo prolixius afferre visum in gratiam eorum qui parum tribuunt aut fidunt miraculis, et sanctorum gloriam calumniis lacerant, nec honorant quos Deus sic voluit honorare. Spero haec non ingrata aut inutilia lectori fore: certe ingenuus Bernardi cultor non improbabit.
 
 
-[0369] {#pl.185.0369}
+[369] {#pl.185.369}
 III. His ab Horstio dictis addere licet, adeo Bernardi miracula illustria et omnibus ipso vivente, imo ante praedicationem crucis seu sacrae expeditionis, de qua in libro sequenti, comperta fuisse, ut Berengarius, ille Abaelardi discipulus et defensor, in Apologia pro magistro suo, quantumvis Bernardo infensus, ea ut indubitata agnoscat. « Jam dudum, » inquit, Bernardum alloquens, « sanctitudinis tuae odorem ales per orbem fama dispersit, praeconizavit merita, miracula declamavit. Felicia jactabamus moderna saecula, tam corusci sideris venustata nitore; mundumque, jam debitum perditioni, tuis meritis subsistere putabamus. Sperabamus in linguae tuae arbitrio coeli sitam clementiam, aeris temperiem, ubertatem terrae, fructuum benedictionem. Caput tuum nubes tangebat; et, juxta vulgare proverbium, rami tui umbras montium transcendebant. Sic diu vixisti, sic Ecclesiam castis institutionibus informasti, ut ad semicinctia tua rugire daemones autumaremus, et beatulos nos tanto gloriaremur patrono. » Haec ille, testimonium vel invitus veritati perhibens: etsi in consequentibus Bernardum traducat, quod Abaelardum impugnaverit.

@@ -1,17 +1,17 @@
 ---
-id: pl.052.8669
-sigla: pl.52.letter-to-the-monks
+id: pl.052.8669.la
+work: pl.052.8669
 title: "Letter to the monks"
-work: "Letter to the monks"
 creator: "Valerian of Cimiez"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 52"
+authority-type: father
+edition: "PL 52"
 columns: "52"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/8669.xml)"
 status: current
-anchors: "sigla.reference — {#pl.52.colN}"
+anchors: "migne-column — {#pl.52.colN}"
 ---
 
 # Letter to the monks
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.52.colN}"
 **Author**: Valerian of Cimiez  
 **Series**: PL 52  
 **Columns**: 52  
-
 [52] {#pl.52.52}
 Epistola ad monachos
 S. VALERIANI EPISCOPI CEMELIENSIS EPISTOLA AD MONACHOS. De virtutibus et ordine doctrinae apostolicae.

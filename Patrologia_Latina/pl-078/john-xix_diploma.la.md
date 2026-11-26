@@ -1,17 +1,17 @@
 ---
-id: pl.078.6187
-sigla: pl.78.diploma
+id: pl.078.6187.la
+work: pl.078.6187
 title: "Diploma"
-work: "Diploma"
 creator: "John XIX"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 78"
+authority-type: father
+edition: "PL 78"
 columns: "78"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6187.xml)"
 status: current
-anchors: "sigla.reference — {#pl.78.colN}"
+anchors: "migne-column — {#pl.78.colN}"
 ---
 
 # Diploma
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.78.colN}"
 **Author**: John XIX  
 **Series**: PL 78  
 **Columns**: 78  
-
 [78] {#pl.78.78}
 Diploma
 JOANNIS PAPAE XIX DIPLOMA, Quo facultatem concedit episcopo Silvae Candidae divina officia certis diebus celebrandi in ecclesia sancti Petri in Vaticano.
@@ -43,5 +42,5 @@ Datum XVI Kal. Januarii, per manum Bosonis episcopi sanctae Tiburtinae Ecclesiae
 Datum prid. Kal. Januarii per manus Benedicti episcopi Portuensis, et vice Peregrini Coloniensis archiepiscopi, bibliothecarii sanctae apostolicae sedis, anno pontificatus Domini nostri Joannis summi pontificis et universalis XIX papae in sacratissima sede beati Petri apostoli sedentis ill., mense Decembris, indict. 10.
 
 
-[78] {#pl.78.78}
+[78] {#pl.78.78.2}
 Qui nobis Joannes XX, cujus annus tertius coincidit in annum 1026, indictione tertia, a Septembr. incoepta. Quippe a simplicibus presbyteris olim non dicebatur Gloria in excelsis in Missa, nisi in solo Pascha, ex Sacramentario Gregoriano.

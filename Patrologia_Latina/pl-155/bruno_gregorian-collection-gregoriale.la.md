@@ -1,17 +1,17 @@
 ---
-id: pl.155.3368
-sigla: pl.155.gregorian-collection-gregoriale
+id: pl.155.3368.la
+work: pl.155.3368
 title: "Gregorian Collection (Gregoriale)"
-work: "Gregorian Collection (Gregoriale)"
 creator: "Bruno"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 155"
+authority-type: father
+edition: "PL 155"
 columns: "155"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3368.xml)"
 status: current
-anchors: "sigla.reference — {#pl.155.colN}"
+anchors: "migne-column — {#pl.155.colN}"
 ---
 
 # Gregorian Collection (Gregoriale)
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.155.colN}"
 **Author**: Bruno  
 **Series**: PL 155  
 **Columns**: 155  
-
 [155] {#pl.155.155}
 Gregoriale
 BRUNONIS GREGORIALE.

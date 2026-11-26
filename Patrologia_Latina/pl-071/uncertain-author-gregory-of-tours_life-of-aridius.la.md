@@ -1,17 +1,17 @@
 ---
-id: pl.071.2257
-sigla: pl.71.life-of-aridius
+id: pl.071.2257.la
+work: pl.071.2257
 title: "Life of Aridius"
-work: "Life of Aridius"
 creator: "Uncertain author (Gregory of Tours?)"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 71"
+authority-type: father
+edition: "PL 71"
 columns: "71"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2257.xml)"
 status: current
-anchors: "sigla.reference — {#pl.71.colN}"
+anchors: "migne-column — {#pl.71.colN}"
 ---
 
 # Life of Aridius
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.71.colN}"
 **Author**: Uncertain author (Gregory of Tours?)  
 **Series**: PL 71  
 **Columns**: 71  
-
 [71] {#pl.71.71}
 Vita Aridii
 VITA SANCTI ARIDII ABBATIS.( Ex vetusto ms. Cod. sancti Galli a D. J. Mabillonio eruta. )
@@ -272,5 +271,5 @@ Quidquid vero in hoc Testamento nostro fortasse non comprehensum est, aut ut pon
 AREDIUS, in Christi nomine peccator presbyter, testamentum nostrum scripsi, relegi, et subnotavi, die et anno quo supra. PELAGIA testamentum nostrum relegi et subscripsi die et anno quo supra. ALSTIDIUS, rogante domno meo Aredio, et Pelagia, testamentum nostrum ab ipsis factum subscripsi. 1315 CALPURNUS, rogante domno meo Aredio et Pelagia Testamentum hoc subscripsi, die et anno quo supra. LEO rogatus a domno Aredio et Pelagia Testamentum hoc confirmavi, die et anno quo supra. NECTARIUS 1316 hoc Testamentum confirmavi, rogante domno Aredio et Pelagia. Sign. + Aidelfi subdiacono. Sign. + Nectari testis.
 
 
-[71] {#pl.71.71}
+[71] {#pl.71.71.2}
 Opusculum omninno mendosum ut legenti patebit, phrasibusque scatens imperfectis. [EDIT.] Vitam hujus sancti breviorem, quae istius videtur Epitome, habetur inter Acta sanctorum ord. Benedictini, saec. I, pag. 349, sed et cap. 29 libri X Historiae nostri Gregorii Turon. omnia fere quae hic fusius narrantur paucis verbis exhibet. Sic etiam nomen ejus scribitur. [EDIT.] Roscindus dicitur in vulgatis Editis apud Gregorium, lib. II de Mirac. sancti Martini, sed mendum illud sustulimus ex Codd. mss. Pelagiam laudat idem Gregorius, potissimum in lib. de Gloria conf. cap. 104. Caesarium Arelatensem episcopum, et Aredium 4 abbatem ex eadem stirpe prodiisse, qua postmodum exortus est sanctus Geraldus, comes Aureliacensis, scribit sanctus Odo Cluniaci abbas in ejusdem Geraldi Vita. Hodieque subsistit apud Lemovices, sed in collegium canonicorum conversum, sub jurisdictione capituli sancti Martini Turonensis. Oppido nomen dedit quod vulgo Saint-Irier appellatur. Id est ad episcopum Arvernensem, in cujus dioecesi tunc exstabat Brivatensis ecclesia. Confer librum de Mirac sancti Juliani cap. 40. Vide Gregorium in lib. de Gloria conf. cap. 28. Is est fortasse Antestius qui a Guntramno Andegavum directus dicitur in Gregorii Historia, lib. VIII cap 43. Wistrimundum, cognomento Tattonem, civem Turonicum appellat Gregorius libro X cap. 29; Guiestremondum alterius Vitae auctor. Confer caput 39 libri II de Mirac. sancti Martini: cap. 24 libri III; et cap. 9 libri de Gloria confessorum. Id ipsum miraculum de paralytico narrat Gregorius lib. IV de Mirac. sancti Martini, cap. 6. Vide Gregorium, lib. V Historiae cap. 35, ubi de hac dysenteria, regis ejusque liberorum morbis, censualium librorum combustione, etc., agit. Nihil tamen illic habet de sancto Aredio. Videtur esse vicus apud Bituriges, hodieque Argenton dictus, haud procul a monasterio Salensi ( Saint-Benoît du Sault ) situs, ubi Marcellus et Anastasius pro Christo passi dicuntur, apud Usuardum III Kal. Julii. Is est Theodebertus Chilperici filius, qui, Gundobaldo duce devicto, Lemovices et vicinas provincias diripuit, ut narrat Gregorius libro V Hist. cap. 48, et tandem occisus est a Sigiberti exercitu, cap. 51. Is est, uti videtur, qui beati viri testamento subscripsit. Testamentum sancti Aredii, licet in ms. Codice sancti Galli non habeatur, hic tamen referre visum est potius quam in appendice, ut polliciti sumus in notis ad caput 29 libri X Historiae, ubi a Gregorio laudatur. Datur autem nunc primum integrum ex archivio sancti Martini Turonensis. Alii XVII, sed mendose; non enim tot annis regnavit Sigibertus. Ad ejus autem regnum, id est Austrasiam, Lemovices pertinuisse, non ex hoc solum loco probatur, sed etiam ex utraque hujus sancti Vita, et ex ipso Gregorio, lib. X Hist. cap. 29, ubi in aula Theodeberti regis educatus fuisse Aredius dicitur. Quin et idem patet ex pactione quae lib. IX cap. 20, integra refertur. Mab., firmiter consistunt, valere jubemus. Mart. b, ad invicem quod cancellorum et firmitate jubentur. Mos., indicantes haeredem instituimus. Infra Mab., sanctae ordinetur tuae basilicae . . . quod vero, etc. Porro ex hoc loco et sequentibus patet origo subjectionis monasterii Attanensis (quod hodie collegium est canonicorum saecularium) basilicae sancti Martini. Mart. b., Griciensis cum omni jure suo; aliam in Attano consistentes. In Mart. a deest in Attano. Mss., dignare haberetur, et tuae piae sanctae procurationis, vestrae praepositus sanctae basilicae ordinare aut studere negleverit. Mos. semper Fisciacensi. Hic articulus deest in Mart. a. Exidolium, vulgo Exideuil, castrum est vicinum Attanensi monasterio, quod passim memorat Gaufridus, prior Vosiensis in Chronico. Sic mss.; at Mos., Homacum, Mab., Memacum. Meimac locus est monasterio ordinis Benedictini illustratus. Mab., Cauriniacum. Mos., sanctum Caurimacum. Mab., Martine, habeat [sicut] instituto hoc recolitur. Mos., Rosiaco. Et quidem hic videtur designari Moutier-Rouseil, ubi monasterium exstitit jurisdictioni sancti Martini omnino subjectum, uti hodieque subsistit, licet in collegium canonicorum conversum, et Albussonium nuper translatum. Sic Mart. et Mos.; alii Viliaco. Mos., infra, Gemiliacum. Castrum est ad Viseram situm, vulgo Issaudon. Alii, et filiis Antoniae. Alii, cum uxeribus suis Cumina, Urasecia, Lucia. Sic quoque pro Agnatio scribitur in legibus Visigothorum. Alii, aut adhuc habere potuerint, et possidere decernimus. Alii, terna pondo terrae inferant, afferant nostra, et in singulis mensibus singulos condomas vicissim missas nostras revocent. Mabillonius legendum suspicatur, terra pondo cerae inferant monasterio, seu camerae inferant monasterii. Sepultus est in ecclesia sancti Michaelis Pistoriensis in suburbio Lemovicensi, quae ecclesia hodieque sancti Martini jurisdictioni subjecta est. Alii Lindonidia . . . Abenda. Id est, supellectilem sacram Sic Mos.; at Ms., nostro; et infra Mos., quinque auro exornatas. Sanctum Maximinum Aredius suis patronis accensebat, quod diu Treviris fuisset moratus. Petierat Aredius corpus suum in oratorio sancti Hilarii sepeliri, ex ejus Vita, cap. 34. Mss.: Attanenses nobis vivis monachi Vosidensi solotia sicut placuerunt praebuerint. Locus est omnino corruptus. In exemplari Vosidensi plura interseruntur ab Aredio et Pelagia Vosidensi monasterio data, quae videsis tomo II Analect. Mabillon., pag. 66. Vosidense monasterium, vulgo Vigeois, ad Vigennam apud Lemovices olim abbatia, tum prioratus sancti Martialis Lemovicensis, cui praefuit Gaufridus Chronici Vosidensis auctor.

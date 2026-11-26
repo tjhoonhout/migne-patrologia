@@ -1,17 +1,17 @@
 ---
-id: pl.173.5340
-sigla: pl.173.on-the-miracles-of-the-blessed-mary
+id: pl.173.5340.la
+work: pl.173.5340
 title: "On the Miracles of the Blessed Mary"
-work: "On the Miracles of the Blessed Mary"
 creator: "Walter of Cluny"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 173"
+authority-type: father
+edition: "PL 173"
 columns: "173–1384A"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5340.xml)"
 status: current
-anchors: "sigla.reference — {#pl.173.colN}"
+anchors: "migne-column — {#pl.173.colN}"
 ---
 
 # On the Miracles of the Blessed Mary
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.173.colN}"
 **Author**: Walter of Cluny  
 **Series**: PL 173  
 **Columns**: 173–1384A  
-
 [173] {#pl.173.173}
 De miraculis B. Mariae
 DE MIRACULIS BEATAE VIRGINIS MARIAE.(LABBE, Bibliotheca nova manuscript., t. I, p. 650.)

@@ -1,17 +1,17 @@
 ---
-id: pl.096.8366
-sigla: pl.96.admonition-on-the-following-chapters-of-pope-hadrian
+id: pl.096.8366.la
+work: pl.096.8366
 title: "Admonition on the Following Chapters of Pope Hadrian"
-work: "Admonition on the Following Chapters of Pope Hadrian"
 creator: "Jacques Sirmond"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 96"
+authority-type: father
+edition: "PL 96"
 columns: "96"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/8366.xml)"
 status: current
-anchors: "sigla.reference — {#pl.96.colN}"
+anchors: "migne-column — {#pl.96.colN}"
 ---
 
 # Admonition on the Following Chapters of Pope Hadrian
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.96.colN}"
 **Author**: Jacques Sirmond  
 **Series**: PL 96  
 **Columns**: 96  
-
 [96] {#pl.96.96}
 Monitum
 DE SEQUENTIBUS CAPITULIS J. SIRMONDI MONITUM.

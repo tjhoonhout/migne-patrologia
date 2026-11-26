@@ -1,17 +1,17 @@
 ---
-id: pl.105.1622
-sigla: pl.105.historical-notice-on-bernowinus-of-clermont
+id: pl.105.1622.la
+work: pl.105.1622
 title: "Historical notice on Bernowinus of Clermont"
-work: "Historical notice on Bernowinus of Clermont"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 105"
+authority-type: father
+edition: "PL 105"
 columns: "105"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1622.xml)"
 status: current
-anchors: "sigla.reference — {#pl.105.colN}"
+anchors: "migne-column — {#pl.105.colN}"
 ---
 
 # Historical notice on Bernowinus of Clermont
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.105.colN}"
 **Author**: Uncertain author  
 **Series**: PL 105  
 **Columns**: 105  
-
 [105] {#pl.105.105}
 Notitia historica
 NOTITIA HISTORICA IN BERNOWINUM.(Hist. Franc. litt., tom. IV, pag. 481.)

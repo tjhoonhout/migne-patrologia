@@ -1,17 +1,17 @@
 ---
-id: pl.148.3901
-sigla: pl.148.to-the-reader
+id: pl.148.3901.la
+work: pl.148.3901
 title: "To the reader"
-work: "To the reader"
 creator: "The Editors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 148"
+authority-type: father
+edition: "PL 148"
 columns: "148"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3901.xml)"
 status: current
-anchors: "sigla.reference — {#pl.148.colN}"
+anchors: "migne-column — {#pl.148.colN}"
 ---
 
 # To the reader
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.148.colN}"
 **Author**: The Editors  
 **Series**: PL 148  
 **Columns**: 148  
-
 [148] {#pl.148.148}
 Ad lectorem
 LECTORI.

@@ -1,17 +1,17 @@
 ---
-id: pl.099.4713
-sigla: pl.99.historical-notice-on-amalarius
+id: pl.099.4713.la
+work: pl.099.4713
 title: "Historical notice on Amalarius"
-work: "Historical notice on Amalarius"
 creator: "Johann Albert Fabricius"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 99"
+authority-type: father
+edition: "PL 99"
 columns: "99"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4713.xml)"
 status: current
-anchors: "sigla.reference — {#pl.99.colN}"
+anchors: "migne-column — {#pl.99.colN}"
 ---
 
 # Historical notice on Amalarius
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.99.colN}"
 **Author**: Johann Albert Fabricius  
 **Series**: PL 99  
 **Columns**: 99  
-
 [99] {#pl.99.99}
 Notitia historica
 NOTITIA HISTORICA IN AMALARIUM.(Ex Fabricio, Biblioth. med. et inf. Lat.)

@@ -1,17 +1,17 @@
 ---
-id: pl.102.6174
-sigla: pl.102.life-of-smaragdus
+id: pl.102.6174.la
+work: pl.102.6174
 title: "Life of Smaragdus"
-work: "Life of Smaragdus"
 creator: "Johannes Trithemius"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 102"
+authority-type: father
+edition: "PL 102"
 columns: "102"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6174.xml)"
 status: current
-anchors: "sigla.reference — {#pl.102.colN}"
+anchors: "migne-column — {#pl.102.colN}"
 ---
 
 # Life of Smaragdus
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.102.colN}"
 **Author**: Johannes Trithemius  
 **Series**: PL 102  
 **Columns**: 102  
-
 [102] {#pl.102.102}
 Vita Smaragdi
 VITA SMARAGDI AUCTORE TRITHEMIO ABBATE SPANHEMENSI.

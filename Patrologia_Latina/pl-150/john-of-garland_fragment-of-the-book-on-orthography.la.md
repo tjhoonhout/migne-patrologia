@@ -1,17 +1,17 @@
 ---
-id: pl.150.6195
-sigla: pl.150.fragment-of-the-book-on-orthography
+id: pl.150.6195.la
+work: pl.150.6195
 title: "Fragment of the book on orthography"
-work: "Fragment of the book on orthography"
 creator: "John of Garland"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 150"
+authority-type: father
+edition: "PL 150"
 columns: "150"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6195.xml)"
 status: current
-anchors: "sigla.reference — {#pl.150.colN}"
+anchors: "migne-column — {#pl.150.colN}"
 ---
 
 # Fragment of the book on orthography
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.150.colN}"
 **Author**: John of Garland  
 **Series**: PL 150  
 **Columns**: 150  
-
 [150] {#pl.150.150}
 Fragmentum libri de orthographia
 FRAGMENTUM LIBRI DE ORTHOGRAPHIA.

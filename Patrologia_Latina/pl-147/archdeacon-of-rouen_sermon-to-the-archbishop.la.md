@@ -1,17 +1,17 @@
 ---
-id: pl.147.515
-sigla: pl.147.sermon-to-the-archbishop
+id: pl.147.515.la
+work: pl.147.515
 title: "Sermon to the Archbishop"
-work: "Sermon to the Archbishop"
 creator: "Archdeacon of Rouen"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 147"
+authority-type: father
+edition: "PL 147"
 columns: "147"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/515.xml)"
 status: current
-anchors: "sigla.reference — {#pl.147.colN}"
+anchors: "migne-column — {#pl.147.colN}"
 ---
 
 # Sermon to the Archbishop
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.147.colN}"
 **Author**: Archdeacon of Rouen  
 **Series**: PL 147  
 **Columns**: 147  
-
 [147] {#pl.147.147}
 Sermo ad archiepiscopum
 SERMO ARCHIDIACONI Ad archiepiscopum Rotomagensem, pro reconciliatione publice poenitentium feria quinta in coena Domini.( Ex ms. Pontificali 700 annorum biblioth. cathedr. Rotomagensis. )

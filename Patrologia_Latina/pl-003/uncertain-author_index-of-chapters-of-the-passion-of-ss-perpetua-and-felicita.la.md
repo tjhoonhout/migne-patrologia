@@ -1,17 +1,17 @@
 ---
-id: pl.003.1277
-sigla: pl.3.index-of-chapters-of-the-passion-of-ss-perpetua-and-felicita
+id: pl.003.1277.la
+work: pl.003.1277
 title: "Index of chapters of the Passion of SS. Perpetua and Felicitas"
-work: "Index of chapters of the Passion of SS. Perpetua and Felicitas"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 3"
+authority-type: father
+edition: "PL 3"
 columns: "3"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1277.xml)"
 status: current
-anchors: "sigla.reference — {#pl.3.colN}"
+anchors: "migne-column — {#pl.3.colN}"
 ---
 
 # Index of chapters of the Passion of SS. Perpetua and Felicitas
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.3.colN}"
 **Author**: Uncertain author  
 **Series**: PL 3  
 **Columns**: 3  
-
 [3] {#pl.3.3}
 Index capitum Passionis SS. Perpetuae et Felicitatis
 INDEX CAPITUM PASSIONIS SANCTARUM MARTYRUM PERPETUAE ET FELICITATIS.

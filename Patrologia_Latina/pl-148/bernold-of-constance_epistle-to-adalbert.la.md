@@ -1,17 +1,17 @@
 ---
-id: pl.148.3111
-sigla: pl.148.epistle-to-adalbert
+id: pl.148.3111.la
+work: pl.148.3111
 title: "Epistle to Adalbert"
-work: "Epistle to Adalbert"
 creator: "Bernold of Constance"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 148"
+authority-type: father
+edition: "PL 148"
 columns: "148"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3111.xml)"
 status: current
-anchors: "sigla.reference — {#pl.148.colN}"
+anchors: "migne-column — {#pl.148.colN}"
 ---
 
 # Epistle to Adalbert
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.148.colN}"
 **Author**: Bernold of Constance  
 **Series**: PL 148  
 **Columns**: 148  
-
 [148] {#pl.148.148}
 Epistola ad Adalbertum
 BERNALDI EPISTOLA AD ADELBERTUM ARGENTINENSEM PRAEPOSITUM DE LEGE EXCOMMUNICATIONIS Obedientiam magis papae quam proprio pastori praestandam esse.
@@ -47,5 +46,5 @@ Amplius: Tertium Carthaginense concilium, cui S. Augustinus cum Aurelio Carthagi
 In fine apologetici 2 , quem dominus Heroldus quondam de Hirsaugia attulit, quem et dominus Henricus, ut opinor, hic descripsit; in fine, inquam, istius apologetici hoc authenticis rationibus declaratur, quod nec proprio episcopo, etiam catholico et religioso, contra dominum papam obedire debeamus. Deus autem pacis et solatii de vobis idipsum sapere (Rom. XV) nobiscum, ut abundetis in spe et virtute Spiritus sancti (Ibid., XIII) .
 
 
-[148] {#pl.148.148}
+[148] {#pl.148.148.2}
 Videatur de hoc facto Fleurii Hist. Eccles., lib LXXXV, § 26. Apologeticum hic citatum eumdem esse puto, quem Gretserus (t. VI, Opp., p. 29) edidit inter opuscula Bernaldi, cujus tamen nomen haud praefert, ac in simili fere argumento versatur cum illo supra col. 1105 qui certe Bernaldi est. Cum vero ex Hirsaugia allatus dicatur, haud immerito (Patrologiae tom. CXLIII) ad Chronicon Petershusanum l. III, n. 2 suspicati sumus, illum forte a Bernardo monacho et scholastico, qui ex illo monasterio in Hirsaugiam concesserat, fuisse compositum et exinde circa an. 1085 per Heroldum sive in Scafhusense sive in Petershusanum coenobium allatum, utrobique enim novae ex Hirsaugia coloniae eodem ferme tempore advenerant, ut l. c. et apud Trithemium (Annal. Hirs., t. I, p. 266) narratur, inter quos etiam Henricus scriptor recensetur, qui apologeticum hunc tractatum mortuo jam Gregorio VII exaratum hic seu in his partibus descripsisse dicitur Bernaldo.

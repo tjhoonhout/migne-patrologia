@@ -1,17 +1,17 @@
 ---
-id: pl.096.900
-sigla: pl.96.chronicle-of-the-bishops-of-metz
+id: pl.096.900.la
+work: pl.096.900
 title: "Chronicle of the Bishops of Metz"
-work: "Chronicle of the Bishops of Metz"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 96"
+authority-type: father
+edition: "PL 96"
 columns: "96"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/900.xml)"
 status: current
-anchors: "sigla.reference — {#pl.96.colN}"
+anchors: "migne-column — {#pl.96.colN}"
 ---
 
 # Chronicle of the Bishops of Metz
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.96.colN}"
 **Author**: Uncertain author  
 **Series**: PL 96  
 **Columns**: 96  
-
 [96] {#pl.96.96}
 Chronicon episcoporum Metensium
 IX. CHRONICON EPISCOPORUM METENSIUM AUCTORE ANONYMO.(Ex D. Calmeto, Hist. Lothar.)
@@ -200,5 +199,5 @@ Praeterea cum Ecclesia direxisset aciem contra dominum Conraldum filium Frideric
 Actum anno millesimo ducentesimo sexagesimo, mense Septembri, Alexandro papa quarto in summo pontificatu praesidente.
 
 
-[96] {#pl.96.96}
+[96] {#pl.96.96.2}
 Viro huic praeclaro. Is est Chrodegangus episcopus de quo Paulus Diaconus in Gestis episcoporum Metensium (hujusce Patrologiae tomo XCV, col. 699) . Chronicon hoc, quod ex D. Calmeto recudimus, incipit ab Angelranno episcopo, in quo Gesta sua clausit Paulus Diaconus. Alias, VII Kal. Novemb., alias IV, et quibusdam V. Id est archicapellanus. Al., Decembris. Lego, fratruele, id est, fratris filio. Al., Theatgaudum et Guntherium. Al., pridie Kal. Septembris. Alias V. Alias VIII. IV Idus Aprilis, an. 883. Alias XXXIII. Al. XXXV. In Insula urbis. De ea translatione vide libellum editum tom. V. Spicilegii, et verba Sigiberti ad an. 970. Sub Ottone II, obiit anno 984 Sigibert. Udalrico Augustae Vindelicorum episcopo. De ea clade illata Ottoni I imperatori an. 469, videndus id. Sigibert. in Chron. Sive Byzantio. Lege Sigibert in annis 1004 et 1009. An. 1047 Sigibert. Henrici III filio, Conradi nepote. Vel Petra pertusa, Pierre-percée. à l' orient de Badonviller. Al. Ennery. Al. Syerch. Werpire, relinquere, cedere; déguerpir. Al. saisiri, id est, capi et confiscari; gallice, saisir. Id est, miseratione, Gal. pitié. Id est, Matthaei. Id est, Friderico. Id est, mortuo. Id est, circummunivit a fulcio. Habundanges supra dicitur De petra pertusa, supra. Ferricum. Desideratur orta est.

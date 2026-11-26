@@ -1,17 +1,17 @@
 ---
-id: pl.196.4681
-sigla: pl.196.a-second-notice-on-hugh-of-fouilloy
+id: pl.196.4681.la
+work: pl.196.4681
 title: "A second notice on Hugh of Fouilloy"
-work: "A second notice on Hugh of Fouilloy"
 creator: "Johann Albert Fabricius"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 196"
+authority-type: father
+edition: "PL 196"
 columns: "196"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4681.xml)"
 status: current
-anchors: "sigla.reference — {#pl.196.colN}"
+anchors: "migne-column — {#pl.196.colN}"
 ---
 
 # A second notice on Hugh of Fouilloy
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.196.colN}"
 **Author**: Johann Albert Fabricius  
 **Series**: PL 196  
 **Columns**: 196  
-
 [196] {#pl.196.196}
 Notitia altera
 NOTITIA ALTERA.(FABRIC. Biblioth. med. et infim. Lat., t. III, p. 294.)

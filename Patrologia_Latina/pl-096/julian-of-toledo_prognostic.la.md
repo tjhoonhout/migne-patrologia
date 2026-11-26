@@ -1,17 +1,17 @@
 ---
-id: pl.096.6246
-sigla: pl.96.prognostic
+id: pl.096.6246.la
+work: pl.096.6246
 title: "Prognostic"
-work: "Prognostic"
 creator: "Julian of Toledo"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 96"
+authority-type: father
+edition: "PL 96"
 columns: "96"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6246.xml)"
 status: current
-anchors: "sigla.reference — {#pl.96.colN}"
+anchors: "migne-column — {#pl.96.colN}"
 ---
 
 # Prognostic
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.96.colN}"
 **Author**: Julian of Toledo  
 **Series**: PL 96  
 **Columns**: 96  
-
 [96] {#pl.96.96}
 Prognosticon
 SANCTI JULIANI TOLETANI EPISCOPIΠΡΟΓΝΩΣΤΙΚΩΝ FUTURI SAECULI LIBRI TRES.
@@ -31,77 +30,77 @@ PRAEFATIO.
 AUCTORIS EPISTOLA, Quae praefationis locum habet in veteribus Codicibus mss.
 
 
-[0453A] {#pl.96.0453a}
+[453A] {#pl.96.453a}
 Sanctissimo ac prae caeteris familiarissimo mihi in Domino Idalio, Barcinonensis sedis epis Julianus indignus Toletanae cathedrae episcopus.
 Diem illum clara redemptorum omnium exceptione perspicuum, quo 1 praesenti anno pariter in urbe regia positi passionis Dominicae festum festivo cordium ardore suscepimus, quis recolendum dignis valeat affectibus explicare? Illo tunc 2 actum est, ut congrua tantae festivitatis silentia expetentes, remotiorem secreti locum intraremus. Illic divinae passionis compluendi imbribus, discretis ambo stratibus lectulorum excipimur, ubi dum aeternae lucis spiculo 3 communius tangeremur, sacra lectio in manibus sumpta est. Lectum est in diurno silentio 4 . Dominicae tunc passionis secreta, congestis Evangeliorum concordiis, scrutabamur. At ubi ventum est ad quemdam lectionis desiderabilem locum, quem nunc recordari non valeo, concutimur, gemimus, suspiramus. Sublime quoddam jubilum in nostris mentibus nascitur, et subito in quamdam contemplationis arcem pertrahimur. Obortae lacrymae conatum lectionis avertunt, communis moeror rejicit librum, et solius mutuae collationis fecundari munere opperitur. Quis ibi divinus sapor nostros animos 5 attigerit, quae supernae charitatis dulcedo mentibus mortalium se illapsa diffuderit, quis aut scriptis 6 explicet, aut relatu condignae vocis sufficiat explicare? Eras enim tunc (fateor, mi domine et frater 7 sanctissime) podagrici doloris contortionibus tabidus, sed multo amplius spe divinae contemplationis erectus. Credo quod tunc omnis tibi dolor corporei cruciatus fugerit, cum divinum illud inter nos coepit colloquium agitari. Ibi tunc 8 plenissime sensi quam bonum sit et quam jucundum 9 habitare fratres in unum (Psalm. CXXXII, 1) ; quando illud sancti Spiritus unguentum quod a Deo capite nostro in oram vestimenti ejus (quae nos forsitan tunc eramus) descenderat, magnae necessariaeque perquisitionis 10 nos accensione lustrabat. His ergo 11 ferculorum dapibus invitati, coepimus inter nos quaerere quomodo se habeant 12 animae defunctorum ante illam ultimam corporum resurrectionem, sicque collatione 13 mutua nosceremus, quid futuri post hanc vitam essemus: ut vivaciter et veraciter de hoc negotio cogitantes, tanto certius praesentia fugeremus, quanto futura perscrutantes nosceremus avidius.
 
 
-[0455C] {#pl.96.0455c}
+[455C] {#pl.96.455c}
 Ortae ergo ex hoc negotio quaedam quaestiunculae sunt, quae diversitate sui non leniter 14 animos nostros attigerunt. Sed de his optimam solutionem vel definitionem sensus brevitate non valentes colligere, erectus est nostrorum pariter animus, ut quidquid nobis de hac re in quaestionem venisset, stylo percurrente annotari deberet; sicque quidquid 15 ex hoc ipso respondendum ratio posceret, quidve catholicorum magistrorum sensu definitum existeret, memoria sacrae lectionis nobis exprimeret: nec librorum revolutione 16 continua, sed vivae vocis id ageretur recordationis industria 17 . Tunc ego 18 , ni fallor, urgentibus vobis, accito notario, capitula de praemissis quaestiunculis eodem die in praesentia vestri, quanta potui brevitate, collegi. Sed in divinis rebus impatiens, ut assolet, tuae sanctitatis 19 animus, tenuitatis meae vires suavissimo familiaritatis imperio coegit, et individuae societatis praecepto constrinxit, ut haec ipsa, quae superius in quaestionem venerant, et quae digesta titulorum nobis 20 jam formatione placebant, mox ut datum mihi divinitus otium persensissem, et uno tota et brevi volumine complicanda congererem, et quid ex hoc majorum auctoritas senserit, appositis eorum sententiis 21 demonstrarem; ut jam in perquisitione talium quaestionum, numerositas librorum quaerenti animae laboriosa non esset, sed multiplicem lectoris sitim haec collecta brevitas satiaret. Insuper quoque definitum est a nobis, alternae charitatis commercio, ut de resurrectione ultima corporum, quantae possent 22 causae vel quaestiunculae memoriae nostrae se recolendae 23 ingerere, simili titulorum stylo renotanda curarem. Extra hos ergo duos libros 24 illud quoque socio moestificati cordis affectu fieri censuimus, ut his duobus praecedentibus libellis, primus liber conderetur de hujus corporis morte, qui titulorum simili distinctione conformatus 25 praecederet, et legentis animum immoderato mortis metu perterritum, spe coelestium erigeret gaudiorum; sicque post depositionem 26 vel receptionem corporis hujus, quis et quantus sit sanctis animabus aeternae beatitudinis fructus, sequentium librorum haberetur renotatione expressus. Haec igitur tota illa tunc desiderabili die 27 acta vel definita mecum ipse cognoscis.
 
 
-[0456B] {#pl.96.0456b}
+[456B] {#pl.96.456b}
 At modo, quia bellica profectio gloriosi principis ab urbe regia turbulentos cuneos populorum secum abegit, quo credo actum esse, ut salum mentis nostrae post turbines 28 placidis aurarum flatibus inciperet reserenari; et tui praecepti et mei promissi recordari me contigit. Egi ergo, etsi non ut debui, saltem ut potui, quae promisi. Primum librum de origine humanae mortis; secundum, quomodo se animae defunctorum ante resurrectionem corporum habeant; tertium de ipsa resurrectione conformans. 29 Quod totum sub uno volumine in tribus libris fore constituens, hoc principaliter huic vocabulum libro dedimus, ut ex meliore et majore parte Προγνωστίκων futuri saeculi appellatur. In quo tamen 30 non mea, sed majorum exempla doctrinamque reperies; et tamen si alicubi parum aliquid vox mea insonuit, non aliud quam quod in eorum libris legisse me memini, proprio stylo conscripsi. Sed et ibi si qua forsitan aliter quam dicenda sunt dixi, aut aliter quam formanda erant 31 , temerator apposui, charitas quae omnia suffert et tolerat, confitenti mihi ignoscat: idque apud animum 32 tuae sanctitatis obtineat, ut quod imbecillitatis nostrae sensus minus docte formavit, prudentiae vestrae 33 supplementum corrigat, elucidet et exornet: atque hoc prae caeteris a Domino obtentu precum 34 obtineat, ut quidquid in hoc opere male cautus forsan delictorum contraxi, abolere jubeat commercium illud pii sanguinis Jesu Christi 35 et Salvatoris nostri. Hoc igitur opus, non ad hoc tantum mihi formare perplacuit, ut quasi incognita legentibus demonstrarem, cum multos non dubitarem 36 harum rerum scientiam multiplicium librorum voluminibus didicisse; sed potius, ut sub uno collecta futororum 37 ratio mentes mortalium eo vehementius tangeret, quo sine labore hic posita perlegisset, et eo compuncta mens redderetur ad tempus, quo facillime hic illi cibus occurrisset oblatus 38 . Haec ergo librorum formatio ordinata, pro notitia collecta sufficiat, ut in hoc speculo noster sese animus recognoscat. Nam si id quod futuri sumus, sedula meditatione ruminaverimus, credo, quod aut raro aut nunquam 39 peccabimus. Sic enim scriptum est: Fili, in omnibus operibus tuis memorare novissima tua, et in aeternum non peccabis (Eccli. VII, 40) . His igitur peractis, quae recordationis 40 causa praemissa sunt, id precor, id expeto 41 , ut librorum haec oblata formatio, sive placens, sive displicens sit, aut censurae vestrae stylo meliorem sui 42 subeat palmam, aut judicii vestri 43 debeat publicari sententia.
 
 ### IDALII RESPONSIO.
 
 
-[0457B] {#pl.96.0457b}
+[457B] {#pl.96.457b}
 IDALII RESPONSIO 44 .
 
 
-[0457C] {#pl.96.0457c}
+[457C] {#pl.96.457c}
 Sanctissimo, et mihi prae caeteris peculiari domino Juliano Toletanae primae sedis episcopo, Idalius Barcinonensis sedis episcopus.
 Recordatione peccaminum meorum pavidus, et memoria ingentium criminum usquequaque perterritus, putaveram divinas aures in meis penitus obduratas fuisse clamoribus, cum promissionis vestrae minime perciperem opus. Et licet hujuscemodi causa nunc diversis perturbationibus agitatus, nunc etiam optatae opportunitatis eventu privatus, aut (ut assolet) oblivione detentus, suggestionibus meis valefactionem alternans, sanctitudini vestrae intulerim minime preces; fretus tamen Salvatoris et Redemptoris nostri oraculo, quo discipulos sacravit, dicendo: Si duo ex vobis consenserint super terram, de omni re quamcunque petierint, fiet illis a Patre meo qui in coelis est (Matth. XVIII, 19) ; vestrae quoque promissionis fiducia uberrime fretus, fixum corde tenebam, quod neque veritas mentiri ullatenus posset, neque veritatis cultor atque discipulus mendaciis deserviret. Exspectabam ergo sanctitudinis vestrae promissum, spem magnam repositam habens in Domino Jesu Christo: orabam tamen, etsi non quotidie, certe saepe, ut idem qui ubique praesens est, cordi nostro inspirator adesset, et votis nostris effectum tandem praestaret.
 
 
-[0458A] {#pl.96.0458a}
+[458A] {#pl.96.458a}
 Nunc ergo, quia Dominus memor fuit mei, et votorum meorum me compotem fecit, gaudio os meum et linguam exsultatione replevit, cum et vos perfectione sancti operis cumulavit, et me laboris vestri effectu ditavit. Dicam ergo illi cum exsultatione mentis Prophetae sui verbis: Benedictus Deus, benedictus Dominus, de die in diem (Psal. LXVII, 20) . Adveniens namque quidam Judaeus, nomine Restitutus, quasi brutum, ut ita dixerim, animal, materiam lumini congruentem deportans, librum quem studiosa brevitate, non solum ex antiquorum sanctorumque Patrum sententiis, verumetiam, inspirante et docente Christo, labore ac studio proprio consummare, et nostrae ineptiae sanctitudinis vestrae prudentia mittere procuravit, gemellis manibus obtulit.
 
 
-[0458B] {#pl.96.0458b}
+[458B] {#pl.96.458b}
 Quem aviditate noscendi rapiens potius quam accipiens, citissime pandi, titulumque contra suspiciens, miratum me esse fateor, cur tanti et tam praeclari mercimonii causa tam infido, et a cultu fidei alieno, vestra sanctitas crediderit bajulo. Sed illico illa ratione imbutus, qua thesaurus fictilibus vasis committitur, praefato Judaeo cur ea quae acceperat, illaesa detulerit, prius potius quam vobis, gratias egi, considerans ne forsitan immutatione dextrae Altissimi ageretis, ut is qui caduca mercimonia vectare solitus erat, divinis aeternisque mysteriis pararetur. Intellexi tamen in hac parte sancti et artificiosi cordis vestri humilitatem, quae omne quod in dictis vestris venustum, nitens, et purum existit, cum gratiarum actione referendo ad Deum, cujus vobis munere venit, ingens et optimum reddit; vanam vero gloriam respuendo, eo idipsum abjectum videntium obtutibus ostendere nititur, quo viliori gerulo hoc idem credidisse cernitur.
 
 
-[0458C] {#pl.96.0458c}
+[458C] {#pl.96.458c}
 Inspecto igitur praescripti codicis discussoque vocabulo, nullum penitus aliud reperire valui nomen eidem operi congruentius, nisi quod ipse in principio sui voluminis gestare videtur. Appellatur enim Prognosticon futuri saeculi, quod Latine praescientia futuri saeculi dici non incongrue potest. In quo quidem quamlibet primus liber quadam ex parte peccantibus asperitatem metumque incutere videatur; duo tamen subsequentes libri maxima fiducia christicolarum relevant corda ob spem futurae resurrectionis, et regni, quod se fidelibus Christus daturum promisit. Reliquum vero totius codicis corpus legendo transcurrens, reperi illud quod Jesus Christus Dominus in Evangelio loquitur: Omnis scriba doctus in regno coelorum similis est homini patrifamilias, qui profert de thesauro suo vetera et nova (Matth. XIII, 52) . Evidenter enim et dubia effugata, et obscura in lucem producta sunt, cum et antiquorum Patrum decreta, et novae brevitatis indicia artificii vestri fructuoso labore ad medium sunt deducta. Manet ergo ex illorum sententia veritas, ex vestro autem labore nova et verissima brevitas.
 
 
-[0459A] {#pl.96.0459a}
+[459A] {#pl.96.459a}
 Quidquid igitur veraciter illi, caste, et sobrie in Dei causis senserunt, est tibi commune cum illis, ad cujus notitiam doctrina Domini hoc ipsum deduxit. Vestrae tamen sollicitudini tantumdem applaudit, quod curiositate instante, illorum sententias in unum collectas, pigris et torpentibus contiguo relatu manifeste aperuit. Propter quod licet illi ministraverint donante Christo materiam, vestro tamen operi totius laboris astipulabitur summa. Nam et aurum quamlibet originis ac naturae suae obtineat splendorem, cum per formas aut etiam figurarum varietates perite deducitur decenterque politur, artificis ingenium non immerito praedicatur. Hujus rei exemplo permotus, ingenii efficaciam, quam divina cordi vestro intulit gratia, insigneque studium, quo vos in causis Christi desudasse cognosco, attollere laudibus procurarem, aut quia ego nequeo, alios praedicare praecarer, nisi quia id ipsum vobis displicere soleat, conscius essem. Restat ergo faciam quod vestrae sanctitas desiderat animae.
 
 
-[0459B] {#pl.96.0459b}
+[459B] {#pl.96.459b}
 Refert itaque mea pusillitas, imo mecum Ecclesiae universitas, ad cujus notitiam insignia operis vestri deduxit nostra tenuitas, immensae et ineffabili Trinitati, non quantas debet, sed quantas valet gratiarum copias, quia in fine temporum aut pene (ut verius dixerim) in consummatione mundi, effudit in corde beatitudinis vestrae donum gratiae suae simul et studium operis sancti, deditque in ore vestro directum et bene sonantem sermonem, quo et delinquentium corda terrendo sonaret, et bonis operibus deditos, in sanctis actibus confirmandos, igni coelesti affatim animaret.
 
 
-[0459C] {#pl.96.0459c}
+[459C] {#pl.96.459c}
 Oramus deinde majestatis supernae profusissimam pietatem, ut in praesulatu Ecclesiae suae ad illuminationem fidelium annos vitae vestrae protelando conservet: et ita donum gratiarum suarum, quod cordi vestro diffudit, exuberare concedat, ut catholicam plebem studiosis operibus doctrinisque sanctimoniae vestrae, bonorum omnium compotem reddat, proque laboris vestri sancta instantia, post longissima vitae hujus spatia, remissis iniquitatibus, tectisque peccatis, cum sanctis et electis suis coelestia vobis ad possidendum regna concedat.
 
 ### EJUSDEM JULIANI ORATIO AD DEUM.
 
 
-[0459D] {#pl.96.0459d}
+[459D] {#pl.96.459d}
 EJUSDEM JULIANI ORATIO AD DEUM.
 
 
-[0460A] {#pl.96.0460a}
+[460A] {#pl.96.460a}
 Desertum Idumaeae caecus et morbidus possessor inhabitans, clamo ad te, Fili David, miserere mei. Patriam enim meam aeternam Jerusalem quaero, cives ejus contemplari desidero; sed quibus 45 ductoribus illuc transeam, non invenio. Tu ergo qui temetipsum dignatus 46 es ostendere viam, porrige mihi manum tuam, qua illuc non jam caecus, sed videns, sine aliquo latrocinantium impedimento perveniam. Tu enim solus, et talis es via, quae latronem non habet. Ecce anxium cor meum 47 , pro reditu patriae illius diu tibi suspirans, immensa futurorum cura distenditur: cupiens, ut antequam illuceatur, hic jam futurae illius beatitudinis gaudia contempletur. Quaerens enim, quis defunctorum animas 48 fructus post mortem corporis hujus maneat, quae etiam glorificatio post receptionem corporum eos 49 attingat, pro modulo virium mearum, ac quantum ex disputatione majorum 50 dignoscere potui, quaedam in hoc opere causarum instrumenta curavi colligere 51 . Sed haec quoque, quantum potest dici a mortalibus, dicta sunt; non tamen omnia dici potuerunt, quae futura esse necesse est 52 , quia inscrutabiles sunt semitae judiciorum tuorum. Ego tamen in illius patriae sinum, de qua 53 tanta dicuntur, cupiens evolare, peto ut per te, qui via es, gradiar, in te, qui es veritas, non offendam, ad te, qui es vita, perveniam. A te ergo 54 , qui summae felicitatis es via, nullis casibus dividar, nullis rerum impedimentis abrumpar; sed in te gradiens, latronem moriturus non patiar, mortuus 55 accusatorem non perferam. Angelicis morientem me excubiis protege; evocatum ad te, extenso 56 pietatis gremio consolare, ut ad te sine confusione veniens 57 , videam quae bona sunt in Jerusalem. Jam jam, Domine, satis est, quod hucusque peccatorum tenebris fuscatus, non interii. Unde ut et hoc ipsum, quod mihi vel fratribus meis 58 ad remedium praeparo, ne offensibile fiat in aliquo, te obsecro, te peto, per gloriosum illud sacri sanguinis tui commercium, et crucis tuae invictum, et venerabile signum, ut non pro his velut temerarius 59 arguar, non ut erroneus contabescam, non cum illis puniar judicandus, qui magna de corde suo, non de spiritu tuo, loquuntur. Ecce habes, mi Domine, me pauperem tuum mendicantem et pulsantem, nec superbe nescita definientem, sed humiliter, quae scienda sunt, agnoscere cupientem. Ciba ergo me, Domine 60 , de omnibus promissis gratiae tuae, quae hic etsi attingi 61 non possunt, perfici tamen vera fidei firmitate creduntur; ut gaudium illud quod nullo hominum stylo valet comprehendi, quod oculos non vidit 62 , et in cor hominis non ascendit, dones mihi misero et hic feliciter praestolari 63 , et illic pleniori rerum evidentia contueri.
 
 ### INCIPIT PROGNOSTICON S. JULIANI LIBER PRIMUS. DE ORIGINE HUMANAE MORTIS.
 
 
-[0462A] {#pl.96.0462a}
+[462A] {#pl.96.462a}
 INCIPIT PROGNOSTICON S. JULIANI LIBER PRIMUS. DE ORIGINE HUMANAE MORTIS.
 
 ### CAPUT PRIMUM. Quomodo primum mors in mundum intraverit.
 
 
-[0461] {#pl.96.0461}
+[461] {#pl.96.461}
 CAPUT PRIMUM. Quomodo primum mors in mundum intraverit.
 
 
-[0461B] {#pl.96.0461b}
+[461B] {#pl.96.461b}
 Peccato primi hominis actum esse, ut mors in mundum intraret, Paulus apostolus docet: Per unum hominem, ait, peccatum intravit in mundum, et per peccatum mors, et ita in omnes homines mors pertransiit, in quo omnes peccaverunt (Rom. V, 12.)
 
 ### CAPUT II. Quod Deus immortales angelos creaverit, peccantibus autem hominibus mortem sit comminatus.
@@ -111,18 +110,18 @@ Mors in hominibus de peccati propagine venit. Non enim eodem modo 64 , quo angel
 ### CAPUT III. De qualitate primi hominis , vel de poena mortis, qua post peccatum juste damnatus sit.
 
 
-[0461C] {#pl.96.0461c}
+[461C] {#pl.96.461c}
 CAPUT III. De qualitate primi hominis 70 , vel de poena mortis, qua post peccatum juste damnatus sit.
 Primus homo ea naturae qualitate creatus est, ut immortalitatis et mortis admodum capax, nec sic immortalis fieret, ut etiamsi peccaret 71 , mori non posset; nec ita mortalis, ut si noluisset peccare, morti succumberet. Arbitrii quoque libertate donatus est, ut jure aut beatus esset qui noluisset peccare cum posset, aut miser, qui cum potuisset peccatum vitare, non aliqua necessitate, sed propria voluntate peccasset. Et quia nec recte factum, nec peccatum dici potest 72 sine alicujus custodia vel desertione praecepti, in paradiso praeceptum constitutus accepit, ut qui posse non mori, et posse mori habuit in natura, aut exsecutione praecepti vitalis probatus obediens, sic fieret immortalis, ut mori ultra non posset; aut praevaricatione ejus deprehensus inobediens, sic inciperet esse mortalis, ut mortem vitare non posset. Haec mihi videtur causa, qua primus homo praeceptum accepit: et justa poena esse 73 , quae peccanti merito suae praevaricationis accessit.
 
 ### CAPUT IV. Unde dicta sit mors.
 
 
-[0462B] {#pl.96.0462b}
+[462B] {#pl.96.462b}
 CAPUT IV. Unde dicta sit mors.
 
 
-[0462C] {#pl.96.0462c}
+[462C] {#pl.96.462c}
 Mors dicta est, quod sit amara, vel a morsu primi hominis appellata 74 . Nam cum primus humani generis parens lignum vetitum per inobedientiam contigit, per morsum mortem incurrit 75 .
 
 ### CAPUT V. Tria esse genera mortis.
@@ -136,32 +135,32 @@ Quod attinet ad corporis mortem, id est, separationem animae a corpore, cum eam 
 ### CAPUT VII. Quod plerumque contingat, ut per asperam mortem liberetur anima a peccatis.
 
 
-[0463A] {#pl.96.0463a}
+[463A] {#pl.96.463a}
 CAPUT VII. Quod plerumque contingat, ut per asperam mortem 80 liberetur anima a peccatis.
 Quidquid illud est in morientibus, quod cum gravi sensu adimit sensum, pie fideliterque toleratum 81 , auget meritum patientiae, non aufert vocabulum poenae. Ita cum ex hominis primi perpetuata propagine proculdubio sit mors poena nascentis, tamen si pro pietate justitiaque perpendatur, fit gloria renascentis. Et cum sit mors peccati retributio, aliquando impetrat, ut nihil retribuatur peccato. Ita ex hoc 82 beatus Gregorius dicit: « Scriptum est: Justus qua morte praeventus fuerit, anima ejus in refrigerio erit (Sap. IV, 7) . Electi ergo qui ad perpetuam vitam tendunt, quid eis obest, si ad modicum dure moriuntur 83 ? est enim nonnunquam fortasse eorum culpa, licet minima, quae in eadem debeat morte resecari. Nam vir Dei contra Samariam missus, quia per inobedientiam in itinere comedit, hunc leo in eodem itinere occidit. Sed statim illic scriptum est, quia stetit leo juxta asinum, et non comedit de cadavere ejus 84 (III Reg. XIII, 28) . Ex qua re ostenditur, quod peccatum inobedientiae in ipsa fuerit morte laxatum, quia idem leo qui viventem praesumpserat 85 occidere, occisum non praesumit attingere. Qui enim occidendi ausum habuit, de cadavere occisi comedendi licentiam non accepit (Greg. Dial. lib. IV, cap. 24) . » Unde ita esse credendum est, quod plerumque de culpis minimis ipse solus pavor egredientes justorum animas purget. Nam in ipso exitu vitae animae electorum nimio terrentur metu, incertae utrum ad praemium, an ad supplicium transeant. Quidam autem electi in fine suo purgantur a quibusdam levibus peccatis; quidam vero in ipso suo fine hilarescunt, aeternorum contemplatione bonorum 86 .
 
 ### CAPUT VIII. Quod mors bonum aliquod non sit , et tamen bonis bona sit.
 
 
-[0463C] {#pl.96.0463c}
+[463C] {#pl.96.463c}
 CAPUT VIII. Quod mors bonum aliquod non sit 87 , et tamen bonis bona sit.
 Mors, qua separatur corpus ab anima, est plerumque bonis bona; quia per eam pertransitur ad immortalitatem futuram. Non quia mors bonum aliquod facta est, quae antea malum fuit, sed tantam Deus fidei praestitit gratiam, ut mors, quam constat esse vitae contrariam, instrumentum fieret, per quod transiretur ad vitam.
 
 ### CAPUT IX. Contra eos qui dicunt, si in baptismo peccatum primi hominis solvitur, quare mors baptizatos homines subsequitur ?
 
 
-[0464A] {#pl.96.0464a}
+[464A] {#pl.96.464a}
 CAPUT IX. Contra eos qui dicunt, si in baptismo peccatum primi hominis solvitur, quare mors baptizatos homines subsequitur 88 ?
 Quos movet, cur mortem homines patiantur, quorum per gratiam baptismi reatus absolvitur, intendant 89 . Qui enim haec dicunt, solent argutis propositionibus dicere: Mors quae in primum hominem venit, de malo inobedientiae accidit, et ideo pro originali illo peccato mortis unicuique conditio impertitur 90 . Nos autem quorum originale peccatum in baptismate solvitur, cur mortis hujus supplicio teneamur? His objectionibus ratio probata 91 respondet. Sic enim de his doctor egregius Augustinus loquitur, dicens: « Ad hoc relinquitur animae experimentum separationis a corpore, quamvis ablato jam criminis nexu, quoniam si regenerationis sacramentum continuo sequeretur immortalitas corporum, ipsa fides enervaretur, quae tunc est fides, quando exspectatur in spe, quod in re non videtur 92 (S. Aug. lib. II de Peccat. merit. et remis., cap. 31 et 32) . »
 
 
-[0464B] {#pl.96.0464b}
+[464B] {#pl.96.464b}
 Fidei autem robore atque certamine, in majoribus duntaxat aetatibus, etiam mortis fuerat timor superandus: quod in sanctis martyribus maxime emicuit. Cujus profecto certaminis esset nulla victoria, nulla gloria, quia nec ipsum omnino esset certamen 93 , si post lavacrum regenerationis jam sancti non possent mortem perpeti corporalem. Cum parvulis autem baptizandis, qui non ad baptismum propter Christi gratiam, sed propterea potius currerent, ne a corpore solverentur, atque ita non invisibili praemio probaretur fides: sed jam nec fideles essent, confestim 94 sui operis quaerendo et sumendo mercedem. Nunc vero majore et mirabiliore gratia Salvatoris, in usum 95 justitiae peccati poena conversa est. De hoc quoque ita Julianus Pomerius ait: « Ideo regenerati hinc ad aeternam beatitudinem transire sine carnis morte non possunt, quia non praesentis est vitae, sed futurae omne bonum, quod in eis sacramenta, quibus regenerantur, efficiunt. Et utique, si spe salvi fiunt quicunque salvantur, et spes non temporalis vitae, sed aeternae est, non spe aliqua salvarentur regenerati in Christo, si non ad aeternam beatitudinem consequendam, quae non videtur, cui militat spes, sed propter hanc visibilem vitam sine termino possidendam, viderentur velle in Christo renasci: atque ita nec fideles essent, in quibus nulla esset invisibilium fides, et ad bona invisibilia promerenda tepidi redderentur vitae hujus temporalis amatores 96 . »
 
 ### CAPUT X. Quod praesto sint angeli, quando homines moriuntur.
 
 
-[0465A] {#pl.96.0465a}
+[465A] {#pl.96.465a}
 CAPUT X. Quod praesto sint angeli, quando homines moriuntur.
 Cum, imminente morte, animae a corpore separantur, angelos ibi adesse fatendum est, qui exeuntes a corporibus animas justorum suscipiant, et piorum receptaculis introducant. Unde cum in Evangelio mentio divitis et Lazari pauperis ageretur, sic scriptum est: Contigit mori inopem illum, et deferri ab angelis in sinum Abrahae (Luc. XVI, 22) . Qua sententia verissime confirmamur 97 , quod in separatione sanctarum animarum, et egressu a corpore, angelorum semper habeantur excubiae.
 Nam et sanctus Augustinus ex illa opinione disserens, qua voluit ostendere, si sciant mortui quid agant vivi, hoc quoque in disputatione praedictae quaestionis interserens, ait: « Nisi enim essent angeli, qui possent interesse vivorum et mortuorum locis, non dixisset Dominus Jesus: Contigit autem inopem illum mori, et efferri ab angelis in sinum Abrahae. Nunc ergo hic, nunc ibi esse potuerunt, qui hinc illuc, quem Dominus voluit, abstulerunt » (Aug., De cura gerenda p. mort., cap. 15) . Item idem doctor in libris de Trinitate sic dicit: « Quicunque de die in diem proficiendo renovatur in agnitione Dei, justitiaque ac sanctitate veritatis, transfert amorem de temporalibus 98 ad aeterna. In quo profectu et accessu, tenentem mediatoris fidem cum dies vitae hujus ultimus 99 quemque compererit, perducendus ad Deum quem coluit, et ab eo perficiendus, excipietur ab angelis sanctis, incorruptibile corpus in fine saeculi non ad poenam, sed ad gloriam recepturus. »
@@ -169,155 +168,155 @@ Nam et sanctus Augustinus ex illa opinione disserens, qua voluit ostendere, si s
 ### CAPUT XI. De timore mortis corporeae.
 
 
-[0465C] {#pl.96.0465c}
+[465C] {#pl.96.465c}
 CAPUT XI. De timore mortis corporeae.
 Mortem carnis omnis homo timet, et mortem animae pauci. Pro morte carnis, quae sine dubio quandoque ventura est, omnes curant ne veniat: inde est quod laborant. Laborat, ne moriatur, homo moriturus, et non laborat, ne peccet, homo in aeternum victurus. Et cum laborat ne moriatur, sine causa laborat. Id enim agit, ut multum mors differatur, non ut evadatur 100 . Si autem peccare nolit, non laboravit 101 , et vivet in aeternum. O si possemus excitare homines, et cum ipsis pariter excitari, ut tales essemus amatores vitae permanentis, quales sumus vitae fugientis 102 ! Quid non facit 103 homo sub mortis periculo constitutus? Gladio impendente cervicibus, prodiderunt homines quidquid sibi, unde viverent, reservabant. Quis non continuo prodidit ne percuteretur, et post proditionem fortasse percussus est? Quis non continuo, ut viveret, prodere voluit unde viveret, eligens vitam mendicantem, quam celerem mortem? Cui dictum est, naviga ne moriaris, et distulit? Cui dictum est, labora ne moriaris, et piger fuit? Levia Deus jubet, ut in aeternum vivamus, et obedire negligimus. Non tibi dicit Deus: perde quidquid habes, ut vivas exiguo tempore in labore sollicitus; sed: da pauperi unde habes, ut vivas semper sine labore securus. Accusant nos amatores vitae temporalis, quam nec cum volunt, nec quandiu volunt, habent. Et nos invicem non accusamus, tam pigri, tam tepidi ad capescendam vitam aeternam, quam si voluerimus, habebimus: cum habuerimus, non amittemus. Hanc autem mortem quam timemus, etiamsi noluerimus, habebimus.
 
 ### CAPUT XII. De differentia timoris, quare unusquisque exploret, utrum tolerabilius sit plura genera mortium vivendo formidare, an unam ex his, quae contigerit, sustinere.
 
 
-[0466B] {#pl.96.0466b}
+[466B] {#pl.96.466b}
 CAPUT XII. De differentia timoris, quare 104 unusquisque exploret, utrum tolerabilius sit plura genera mortium vivendo formidare, an unam ex his, quae contigerit, sustinere.
 « Quid interest, ait beatissimus Augustinus, quo mortis genere vita ista finiatur, quando ille cui finitur, iterum mori non cogitur? Cum autem unicuique mortalium sub quotidianis vitae hujus casibus innumerabiles mortes quodammodo comminentur, quandiu incertum est quaenam earum ventura sit, quaero utrum satius sit, unam perpeti moriendo, 105 an omnes timere vivendo. Nam nec ignoro, quam citius eligatur diu vivere sub timore tot mortium, quam semel moriendo, nullam deinceps 106 formidare. Sed aliud est quod carnis sensus infirmiter pavidus refugit, aliud quod mentis ratio diligenter enucleata convincit. Mala mors putanda non est, quam bona vita praecesserit. Neque enim facit malam mortem, nisi quod sequitur mortem. Non itaque multum curandum est eis qui necessario morituri sunt, quid accidat ut moriantur, sed moriendo quo ire cogantur. Cum igitur Christiani noverint, longe meliorem mortem religiosi pauperis fuisse inter lingentium canum linguas, quam impii divitis in purpura et bysso, horrenda illa genera mortium quid mortuis obfuerunt qui bene vixerunt? » (De Civ. Dei cap. 11.) 107 Quid est ista mors? Relictio corporis, depositio sarcinae gravis: sed si alia sarcina non portetur, qua homo in gehennam praecipitetur. De ipsa ergo morte Dominus dicit: Mortem non videbit in aeternum, qui sermonem meum servaverit (Joan. VIII, 51) . Non expavescamus istam mortem 108 , sed illam timeamus quae gravior est. Quod autem est gravius, multi perverse timendo istam, inciderunt in illam. Dictum aliquibus est: « Adorate idola: quod si non feceritis, interficiemini, aut quemadmodum ille Nabuchodonosor dixit: Si non feceritis, mittemini in caminum ignis ardentis (Dan. III, 15) . Multi timuerunt, et adoraverunt, nolentes mori, et mortui sunt: timendo mortem quae non evaditur, inciderunt in mortem, quam evadere feliciter possent, si istam quae non evaditur infeliciter non timerent. » Natus homo es, moriturus es. Quo ibis ut non moriaris? Quid facies ut non moriaris? Ut Dominus tuus necessitate te moriturum consolaretur, voluntate mori dignatus est. Quando vides Christum mortuum 109 , dedignaris mori? Ergo moriturus es; quo evadas hoc, non habes; hodie sit, cras sit, futurum est: debitum est reddendum. Quid ergo agit homo fugiens, timens, occultans se, ne inveniatur ab inimico? Nunquid agit ut non moriatur? non 110 , sed ut serius paulo moriatur: non accipit debiti securitatem, sed praestolationem. Quamtumlibet diu differatur, veniet tamen quod differtur. Illam mortem timeamus secundam, quae istam carnis mortem excipit primam. Servemus ergo sermonem Dei in fide, perventuri ad speciem, cum acceperimus plenissimam libertatem. De patribus enim olim mortuis tale Dominus responsum Judaeis dedit, dicens: Ego sum Deus Abraham, et Deus Isaac, et Deus Jacob. Non est Deus mortuorum, sed vivorum (Matth. XXII, 32) . Si ergo illi vivunt, laboremus sic vivere, ut cum illis vivere mereamur 111 , cum mortui fuerimus; hoc enim illud est, quod Dominus dicit: Qui credit in me, etiamsi mortuus fuerit, vivet (Joan. XII, 25) ; id est, qui credit in me, etiamsi mortuus fuerit ad tempus in carne, vivit in anima, donec resurgat et caro, nunquam postea moritura.
 
 ### CAPUT XIII. De non timenda Christianis morte corporis, propterea quod justus ex fide vivit.
 
 
-[0467C] {#pl.96.0467c}
+[467C] {#pl.96.467c}
 CAPUT XIII. De non timenda Christianis morte corporis, propterea quod justus ex fide vivit.
 Ut ait ex hoc doctor et martyr beatus Cyprianus. « Ejus est mortem timere, qui ad Christum non vult ire; ejus est ad Christum nolle ire, qui se non credit cum Christo incipere regnare. Scriptum est enim: Justus autem ex fide vivit (Rom. I, 17) . Si justus es, et ex fide vivis, si vere in Deum credis, cur non cum Christo futurus, et de Domini pollicitatione securus, quod ad Christum vocaris, amplecteris, et quod diabolo careas, gratularis? Simeon denique ille justus, qui vere justus fuit 112 , qui fide plena Dei praecepta servavit, cum ei divinitus responsum fuisset quod non ante moreretur quam Christum Domini videret, et Christus infans in templum cum matre venisset, agnovit in spiritu natum esse Christum 113 , de quo sibi fuerat ante praedictum. Quo viso, scivit se cito esse moriturum. Laetus itaque de morte jam proxima, et de vicina accersione 114 securus, accepit in manus puerum, et benedicens Deum, exclamavit et dixit: Nunc dimittis, Domine, servum tuum in pace, secundum verbum tuum: quia viderunt oculi mei salutare tuum (Luc. II, 25-30) . Probans scilicet 115 atque contestans tunc esse servis Dei pacem, tunc liberam, tunc tranquillam quietem, quando de istius mundi turbinibus extracti, sedis et securitatis aeternae portum petimus, quando exfuncta vita hac, morte ad immortalitatem 116 venimus. Illa est enim pax nostra, illa fida tranquillitas, illa stabilis et firma et perpetua securitas » (Lib. de Mortalitate, p. 229, edit. Paris. 1726) .
 
 ### CAPUT XIV. Quibus ex causis timor mortis humanae valet temperari; et ut diem mortis potius amplecti quam timere debeamus; et quod magnus illic charorum numerus nos exspectet.
 
 
-[0468B] {#pl.96.0468b}
+[468B] {#pl.96.468b}
 CAPUT XIV. Quibus ex causis timor mortis humanae valet temperari; et ut diem mortis potius amplecti quam timere debeamus; et quod magnus illic charorum numerus nos exspectet.
 Praedictus doctor ait: « Regnum Dei, fratres charissimi, esse coepit in proximo: praemium vitae, et gaudium salutis aeternae, et perpetua laetitia, et possessio paradisi nuper amissa 117 , mundo transeunte, jam veniunt. Jam terrenis coelestia, et magna parvis, et caducis coelestia succedunt 118 . Quis hic anxietatis et sollicitudinis locus est? Quis inter haec trepidus et moestus est, nisi cui spes et fides deest? » (S. Cypr, Lib. de Mort.) Item idem doctor post aliqua: « Quid aliud in mundo quam pugna adversus diabolum quotidie geritur, quam adversus jacula ejus et tela conflictationibus assiduis dimicatur? Cum avaritia nobis, cum impudicitia, cum ira, cum ambitione congressio est; cum carnalibus vitiis, cum illecebris saecularibus assidua et molesta luctatio est. Obsessa mens hominis, et undique diaboli infestatione vallata, vix occurrit singulis, vix resistit. Si avaritia prostrata est, exsurgit libido; si libido compressa est, succedit ambitio; si ambitio contempta est, ira exasperat, inflat superbia, vinolentia invitat, invidia concordiam rumpit, amicitiam zelus abscindit. Cogeris maledicere, quod divina lex prohibet; compelleris jurare, quod non licet. Tot persecutiones animus quotidie patitur, tot periculis pectus urgetur; et delectat 119 hic inter diaboli gladios diu stare, cum magis concupiscendum sit et optandum, ad Christum subveniente velocius morte transire 120 : ipso instruente et dicente nobis: Amen amen dico vobis, quoniam plorabitis et flebitis 121 vos, saeculum autem gaudebit: vos tristes eritis, sed tristitia vestra in laetitiam veniet (Joan. XVI, 20) . Quis non tristitia carere optet? Quis non ad laetitiam venire festinet? Quando autem in laetitiam veniet nostra tristitia, Dominus ipse denuo declarat dicens: Iterum autem videbo vos, et gaudebit cor vestrum, et gaudium vestrum nemo tollet a vobis (Ibid., 22) . Cum ergo Christum videre, gaudere sit, nec possit esse gaudium nostrum, nisi quis viderit Christum; quae caecitas animi, quaeve dementia est, amare pressuras, et poenas, et lacrymas mundi, et non festinare potius ad gaudium quod nunquam possit auferri? Hoc autem fit, quia fides deest, quia nemo credit vera esse quae Deus promittit, qui verax est, cujus sermo credentibus aeternus et firmus est. Si tibi vir gravis et laudabilis aliquid polliceretur, haberes pollicenti fidem, nec te falli aut decipi ab eo crederes, quem stare in sermonibus atque actibus suis scires. Deus tecum loquitur, et tu mente incredula perfidus fluctuas? Deus de hoc mundo recedenti aeternitatem 122 pollicetur, et dubitas? Hoc est omnino Deum non nosse, hoc est Christum credendi magistrum peccato incredulitatis offendere, hoc est in Ecclesia constitutum, fidem in domo fidei non habere. Quantum prosit exire de hoc saeculo, Christus ipse salutis atque utilitatis nostrae magister ostendit; qui, cum discipuli ejus conturbarentur, quod se jam diceret recessurum, locutus est ad eos dicens: Si me diligeretis, gauderetis, quoniam vado ad Patrem (Joan. XIV, 28) : docens et ostendens, cum chari quos diligimus de saeculo exeunt, gaudendum esse potius quam dolendum. Cujus rei memor beatus Paulus apostolus in Epistola sua ponit, et dicit: Mihi vivere Christus est, et mori lucrum (Ad Philip. I, 21) : lucrum maximum deputans, jam saeculi laqueis non teneri, jam nullis concupiscentiis et vitiis carnis obnoxium fieri, exemptum pressuris urgentibus 123 , et venenatis diaboli faucibus liberatum, ad laetitiam salutis aeternae Christo vocante proficisci.
 
 
-[0469D] {#pl.96.0469d}
+[469D] {#pl.96.469d}
 « Si igitur in Christo credimus, fidem verbis 124 ejus habeamus, et non morituri in aeternum, ad Christum cum quo victuri et regnaturi sumus, laeta securitate veniamus. Quod interim morimur, ad immortalitatem morte transgredimur. Nec potest vita aeterna succedere, nisi hinc contigerit exire: non est exitus iste, sed transitus, et temporali itinere decurso ad aeterna transgressus. Quis non ad meliora festinet? Quis non immutari et reformari ad Christi speciem, et ad coelestis gratiae dignitatem citius exoptet? (S. Cypr., lib. de Mort.) »
 
 
-[0470A] {#pl.96.0470a}
+[470A] {#pl.96.470a}
 Item: « Venturus ad Christi sedem, et ad regnorum coelestium claritatem, lugere non debet et plangere, sed potius secundum pollicitationem Domini, secundum fidem veram, in sua profectione ac translatione gaudere (Ibid.) . »
 Item: « Ejus est in mundo diu manere velle, quem mundus oblectat, quem saeculum blandiens atque decipiens, illecebris terrenae voluptatis invitat. Porro cum mundus oderit Christianum, quid amas eum qui te odit, et non magis sequeris Christum qui te redemit et diligit (Ibid.) ? »
 
 
-[0470B] {#pl.96.0470b}
+[470B] {#pl.96.470b}
 Item: « Mente integra, fide firma, virtute mentis robusta, parati ad omnem voluntatem Dei simus: pavore mortalitatis excluso, immortalitatem, quae sequitur, cogitemus. Hoc nos ostendamus esse, quod credimus, ut nec charorum lugeamus excessum, et cum accersionis propriae dies venerit, incunctanter et libenter ad Dominum, ipso vocante, perveniamus. Quod cum semper faciendum fuerit Dei servis, nunc fieri multo magis debet, corruente jam mundo, et malorum infestantium turbinibus obsesso: ut qui cernimus coepisse jam gravia, et scimus imminere graviora, lucrum maximum deputemus, si istinc velocius recedamus. Si in habitaculo tuo parietes 125 vetustate nutarent, tecta desuper tremerent 126 , domus jam fatigata, jam lassa, aedificiis senectute labentibus, ruinam proximam minaretur, nonne omni celeritate migrares? Si navigante te, turbida et procellosa tempestas, fluctibus violentius excitatis, pronuntiaret futura naufragia, nonne portum velociter peteres? Mundus ecce nutat et labitur, et ruinam sui non senectute 127 rerum, sed fine testatur: et tu non Deo gratias agis? non tibi 128 gratularis quod exitu maturiore subtractus, ruinis et naufragiis et plagis imminentibus exueris? »
 
 
-[0470C] {#pl.96.0470c}
+[470C] {#pl.96.470c}
 Item: « Amplectamur diem, qui assignat singulos domicilio suo: qui nos istinc ereptos, et laqueis saecularibus exutos, paradiso restituit et regno. Quis non peregre constitutus properet 129 in patriam regredi? Quis non ad suos navigare festinans, ventum prosperum cupidius exoptaret, ut velociter liceret charos amplecti? Patriam nostram paradisum deputemus, parentes jam patriarchas habere coepimus. Quid non properamus et currimus, ut patriam nostram videre, et parentes nostros salutare possimus? Magnus illic nos charorum exspectat numerus, parentum, fratrum, filiorum, frequens nos et copiosa turba desiderat: jam de sua incolumitate secura, adhuc de nostra salute sollicita. Ad eorum conspectum et complexum venire, quanta et illis et nobis in commune laetitia est? Qualis illic coelestium regnorum voluptas 130 sine timore moriendi, et cum aeternitate vivendi quam summa et perpetua felicitas? Illic est apostolorum gloriosus chorus, illic prophetarum exsultantium numerus, illic martyrum innumerabilis populus. Ad hos avida cupiditate properemus, ut cum ipsis cito esse possimus, ut cito ad Christum provenire contingat, optemus. Hanc cogitationem nostram Deus videat, hoc propositum mentis 131 et fidei Christus aspiciat, daturus eis claritatis suae ampliora praemia, quorum circa se fuerint desideria majora. »
 
 ### CAPUT XV. Quam contraria sit Dominicae orationi nostra voluntas, quando et quotidie ut fiat voluntas Dei oramus, et transire ad eum insistente mortis metu nolumus, cum exemplo cujusdam fratris, cui timenti exire de saeculo, increpans apparuit Christus.
 
 
-[0471A] {#pl.96.0471a}
+[471A] {#pl.96.471a}
 CAPUT XV. Quam contraria sit Dominicae orationi nostra voluntas, quando et quotidie ut fiat voluntas Dei oramus, et transire ad eum insistente mortis metu nolumus, cum exemplo cujusdam fratris, cui timenti exire de saeculo, increpans apparuit Christus.
 
 
-[0471B] {#pl.96.0471b}
+[471B] {#pl.96.471b}
 De his praedicti doctoris sententia haec est. Dicit enim: « Meminisse debemus voluntatem nos non nostram, sed Dei facere debere, secundum quod nos Dominus quotidie jussit orare. Quam praeposterum est, quam perversum 132 , ut cum voluntatem Dei fieri postulemus, quando evocat nos et accersit de hoc mundo Deus, non statim voluntatis ejus imperio pareamus? Obnitimur et reluctamur, et pervicacium more servorum ad conspectum Domini cum tristitia et moerore perducimur, exeuntes istinc necessitatis vinculo, non obsequio voluntatis; et 133 volumus ab eo praemiis coelestibus honorari, ad quem venimus inviti? Quid ergo oramus et petimus, ut adveniat regnum coelorum, si terrena captivitas delectat? Quid precibus frequenter iteratis 134 , rogamus et poscimus, ut acceleret 135 dies regni, si majora desideria et vota potiora sunt, servire istic diabolo, quam regnare cum Christo? Denique ut manifestius divinae providentiae indicia clarescerent, quod Dominus praescius futurorum suis consulat ad salutem; cum quidam de collegis et consacerdotibus nostris, infirmitate jam defessus, et de appropinquante morte sollicitus, commeatum sibi precaretur, astitit deprecanti, et jam pene morienti juvenis, honore et majestate venerabilis, statu excelsus, et clarus aspectu, et quem assistentem sibi vix posset humanus aspectus oculis carnalibus intueri, nisi quod talem videre jam poterat de saeculo recessurus. Ad quem ille non sine quadam animi et vocis indignitate infremuit, et dixit: Pati timetis, exire non vultis: quid faciam vobis? Increpantis vox est et monentis, qui de profectione sollicito, de accersione securo, non consentit 136 ad praesens desiderio, sed consulit in futuro » (S. Cypr., De Mort.) .
 
 ### CAPUT XVI. Ne desperatione frangamur, cum imminente morte turbamur.
 
 
-[0472A] {#pl.96.0472a}
+[472A] {#pl.96.472a}
 CAPUT XVI. Ne desperatione frangamur, cum imminente morte turbamur.
 Solent quidam dicere: Nunquid animus Christiani etiam morte imminente debet turbari? Qui enim haec dicunt, accipiant congruum sibi responsum. Firmi 137 quidem sunt Christiani, si qui sunt, qui nequaquam morte imminente turbantur: sed nunquid Christo firmiores? Quis hoc insanissimus dixerit? Quid est ergo quod ille turbatus est, nisi quia infirmos in suo corpore, hoc est, in sua Ecclesia, suae infirmitatis similitudine 138 consolatus est? ut si qui suorum adhuc morte imminente turbantur, ipsum intueantur, nec hoc ipso se putent reprobos, et pejore desperationis 139 morte absorbeantur? Quantum itaque bonum de participatione divinitatis ejus exspectare et sperare debemus, cujus nos et perturbatio tranquillat, et infirmitas firmat?
 
 
-[0472B] {#pl.96.0472b}
+[472B] {#pl.96.472b}
 Nam et beatus Petrus apostolus, dicente sibi Domino: Cum senueris, extendes manus tuas, et alius te cinget, et ducet quo tu non vis 140 (Joan. XXI, 18) , quid aliud nisi solutus a corpore volebat esse cum Christo? Sed si fieri posset, sublata mortis molestia, vitam concupiscebat aeternam: ad quam mortis molestiam nolens ductus est, et reliquit hunc infirmitatis affectum. Quod nemo vult mori, adeo usque naturale est, ut 141 hoc ipsi beato Petro nec senectus auferre potuerit: cui dictum est, cum senueris, ducendus es quo non vis. Ac proinde quantacunque sit molestia mortis, debet eam vincere vis amoris, quo amatur ille, qui, cum sit vita nostra, etiam mortem voluit perferre pro nobis. Nam si nulla esset mortis vel parva molestia, non esset tam magna martyrum gloria.
 
 ### CAPUT XVII. Quod orationi in fine insistere debemus, et commendare nos fratrum precibus.
 
 
-[0472C] {#pl.96.0472c}
+[472C] {#pl.96.472c}
 CAPUT XVII. Quod orationi in fine insistere debemus, et commendare nos fratrum precibus.
 Cum extrema debiti finis imminet hora, oratio nos debet juvare 142 continua. Si enim ad ignota vel longe posita loca in hoc mundo transire disponimus, modo nos fratrum orationibus commendamus, modo nos ipsos in ipso profectionis articulo continua lacrymarum inundatione 143 perfundimus, precantes a Domino 144 , ut placidis itinerum gressibus properemus. Et si haec tam studiose, manente adhuc complexu corporis et animae, inter cognita saeculi agimus 145 , quanto studiosius in fine nostro facere debemus, cum ad illam regionem transitum facimus, ubi peracta separatione corporis ab anima, tam incogniti 146 pervenimus, ut nulla nobis hic dum vivimus cognitio maneat, utrum nos post mortem beata vita recipiat, an rapiamur exeuntes de corpore 147 ad tormenta? Nam quia et diabolus extrema vitae nostrae suis laqueis innectere nititur, si in ipso exitu piis fratrum precibus, et sedulis psalmodiae officiis muniamur, longe ille semper repellitur, nec audet se nociturum divinis castris ingerere, ubi audit nomen Domini per ora concinentium fideliter resonare. Quosdam enim legimus in hora exitus sui, ab assistente diabolo, et insidiante, fraternis precibus et psalmodiae frequentia liberatos. Unde non est dubium, quia cum pii fideles et verissimi Christiani ex hoc saeculo transeunt, si sedula et frequens fratrum adjuverit oratio, non eos audeat contingere malignorum spirituum cruenta incursio.
 
 ### CAPUT XVIII. Quod conditiones sepulturae, et curationes funerum debite fidelibus impendantur.
 
 
-[0473B] {#pl.96.0473b}
+[473B] {#pl.96.473b}
 CAPUT XVIII. Quod conditiones sepulturae, et curationes funerum debite fidelibus impendantur.
 « Licet curatio funeris 148 et conditio sepulturae seu pompa exsequiarum, magis sint vivorum solatia, quam subsidia mortuorum; non tamen contemnenda nec abjicienda sunt corpora defunctorum, maximeque justorum atque fidelium, quibus tanquam organis et vasis ad omnia bona opera 149 sanctus usus est Spiritus. Si enim paterna vestis et annulus, ac si quid hujusmodi, in tantum posteris charus est, in quantum erga parentes major affectus est; quanto magis nullo modo ipsa spernenda sunt corpora, quae utique tanto cunjunctius atque familiarius 150 , quam quaelibet indumenta, gestamus » (S. Aug., de Cura pro mort., cap. 3, et de Civit. lib. I, cap. 13) . Ac proinde quidquid humano corpori impenditur, non est praesidium salutis, sed humanitatis officium, secundum affectum, quo nemo unquam carnem suam odio habet. Unde oportet, ut qui potest 151 , pro carne proximi curam gerat, cum ille inde recesserit qui gerebat. Et si haec faciunt qui carnis resurrectionem non credunt, quanto magis debent facere qui credunt, ut corpori mortuo, sed tamen quandoque resurrecturo et in aeternitate mansuro, impensum hujusmodi officium sit etiam quodammodo ejusdem fidei testimonium. « Nam et antiquorum justorum funera, officiosa pietate curata sunt, et exsequiae celebratae, et sepultura provisa ( Genes. ult. ). Ipsi quoque dum viverent de sepeliendis, vel etiam transferendis suis corporibus mandaverunt filiis (Genes. XLVII, 30) . Et Tobias sepeliendo mortuos, Dominum promeruisse, teste angelo, commendatur (Tob. XII, 12) . Ipse quoque Dominus die tertia resurrecturus, religiosae mulieris opus bonum praedicat, praedicandumque commendat, quod unguentum pretiosum super membra ejus effuderit, atque hoc ad eum sepeliendum fecerit (Matth., XXVI, 1) . Et laudabiliter commemorantur in Evangelio, qui corpus ejus de cruce acceptum, diligenter atque honorifice tegendum sepeliendumque curarunt (Matth. XXVII, 59, 60) . Verum istae auctoritates non hoc admonent, quod insit ullus cadaveribus sensus; sed ad Dei providentiam, cui placent etiam talia pietatis officia, mortuorum quoque corpora pertinere significant, propter resurrectionis fidem astruendam 152 » (S. Aug., ubi supra) .
 
 ### CAPUT XIX. Utrum prosit defunctis, si corpora eorum in ecclesiis tumulentur.
 
 
-[0474A] {#pl.96.0474a}
+[474A] {#pl.96.474a}
 CAPUT XIX. Utrum prosit defunctis, si corpora eorum in ecclesiis tumulentur.
 
 
-[0474B] {#pl.96.0474b}
+[474B] {#pl.96.474b}
 Cum quisque apud memorias martyrum sepelitur, hoc tantum prodest defuncto, ut commendans eum is, qui superstes est, martyrum patrocinio, affectus pro eo supplicationis augeatur. Cum ergo recolit animus, ubi sepultum sit charissimi corpus, et occurrit animo locus nomine martyris venerabilis, eidem martyri animam dilectam commendat recordantis et precantis affectus. Qui tamen affectus cum defunctis a fidelibus charissimis exhibetur, eis prodesse non dubium est, qui cum in corpore viverent, talia sibi post hanc vitam prodesse meruerunt (S. Aug., De Cura pro mort., c. 4) .
 
 ### CAPUT XX. Quod multum prosit mortuo in ecclesia tumulato fides, qua creditur, martyris apud quem conditur, patrocinio adjuvari.
 CAPUT XX. Quod multum prosit mortuo in ecclesia tumulato fides, qua creditur, martyris apud quem conditur, patrocinio adjuvari.
 
 
-[0474C] {#pl.96.0474c}
+[474C] {#pl.96.474c}
 Plerique fidelium cum fidei praecedentis affectu, aut sua, aut suorum corpora apud memorias martyrum praecipiunt tumulari, non puto infructuosum esse quod creditur, aut inane, quod fideliter de divino auxilio speratur; tantum si non sint hujusmodi 153 , qui in ecclesiis sepeliuntur, insolubiles culpae, quae eos non sinant, etiam oblatis Deo sacrificiis, adjuvari post mortem. Ac proinde si fides illa habere meritum creditur, qua quisque implorator pro defuncto 154 suo in locis martyrum tumulato deprecatur 155 ; quanto magis illa fides spei suae fructum consequitur, quae in vivente adhuc remediabilem sui cadaveris 156 providet locum? Etenim sanctus Augustinus inquirenti de hac quaestione Paulino episcopo sic respondit: « Cum fidelis mater fidelis filii 157 corpus desideravit in basilicam martyris poni, siquidem credidit ejus animam meritis martyris adjuvari, hoc quod ita credidit, supplicatio fuit 158 , et haec profuit, si quid profuit. Et quod ad idem sepulcrum recurrit animo, et filium precibus magis magisque commendat, adjuvat defuncti spiritum, non mortui corporis locus, sed ex loci memoria vivus matris affectus. Simul enim et quis, et cui commendatus sit, non utique infructuose religiosam mentem rogantis attingit. » (S. Aug., De Cura pro mort. c. 5) . Haec sanctissimi Augustini verba sunt, quibus creditur non esse fidem illorum vacuam, qui pie viventes, suorum cadavera in memoriis martyrum praecipiunt tumulanda: licet multis aliis rationibus, et majorum didicerimus exemplis, quod illi damnabiliter in ecclesia tumulentur, qui usque in finem suum sceleratissime vivunt. Nam meritum, per quod illis ista prosint, si nullum comparatum est in hac vita, frustra quaeritur post hanc vitam. Ut enim hoc, quod impenditur, possit eis prodesse post corpus, in ea vita est acquisitum, quam quisque gessit in corpore.
 
 ### CAPUT XXI. De oblationibus quae pro fidelibus defunctis offeruntur.
 
 
-[0475B] {#pl.96.0475b}
+[475B] {#pl.96.475b}
 CAPUT XXI. De oblationibus quae pro fidelibus defunctis offeruntur.
 
 
-[0476A] {#pl.96.0476a}
+[476A] {#pl.96.476a}
 In Machabaeorum libris legimus oblatum pro mortuis sacrificium (II Machab. XII, 43) . Sed etsi nusquam in Scripturis veteribus omnino legeretur, non parvipendenda esset universae ecclesiae 159 , quae in hac consuetudine claret, auctoritas: ubi in precibus sacerdotis, quae Domino Deo ad ejus altare funduntur, locum suum habet etiam commendatio mortuorum. Cum enim sacrificium Deo pro spiritibus defunctorum offertur 160 , pro valde bonis gratiarum actiones sunt, pro non valde bonis propitiationes sunt, pro valde malis, etiamsi nulla sint adjumenta mortuorum, quaelescunque tamen sunt consolationes viventium. Quibus tamen prosunt, aut ad hoc prosunt, ut plena sit remissio, aut certe ut tolerabilior sit ipsa damnatio 161 .
 
 ### LIBER SECUNDUS. Quomodo se animae defunctorum habeant ante resurrectionem corporum.
 
 
-[0476B] {#pl.96.0476b}
+[476B] {#pl.96.476b}
 LIBER SECUNDUS. Quomodo se animae defunctorum habeant ante resurrectionem corporum.
 
 ### CAPUT PRIMUM. De differentia paradisorum.
 
 
-[0475] {#pl.96.0475}
+[475] {#pl.96.475}
 CAPUT PRIMUM. De differentia paradisorum.
 
 
-[0475B] {#pl.96.0475b}
+[475B] {#pl.96.475b.2}
 Unus est terrenus paradisus, ubi primorum hominum vita corporaliter exstitit: alter vero coelestis, ubi animae beatorum, statim ut a corpore exeunt, transferuntur, atque digna felicitate laetantes, exspectant receptionem corporum suorum. De hoc paradiso Julianus Pomerius 162 ait: « Hinc quoque videntur animae justorum duci, vel ire in paradisum recedentes a corpore, quo se raptum dicit Apostolus, mente profecto, non corpore. » Item idem post aliquanta dicit: « Satis est dictum de paradiso coelesti 163 , et quod in eo sanctae animae statim de suis corporibus exeuntes, Deo donante, mittantur. Quod ita debere credi, Dominus noster Jesus Christus sua auctoritate firmavit, ubi latroni dicendo, Hodie mecum eris in paradiso (Luc. XXIII, 43) , sine ulla ambiguitate probavit, quod beatas animas suis exutas corporibus paradisus coelestis sine ullo intervallo temporis suscipiat. »
 
 ### CAPUT II. Ubi sit paradisus, in quo beatorum animae exutae corporibus requiescunt.
 
 
-[0475D] {#pl.96.0475d}
+[475D] {#pl.96.475d}
 CAPUT II. Ubi sit paradisus, in quo beatorum animae exutae corporibus requiescunt.
 Legimus in beato Augustino, cum verba illa Apostoli enucleatissime definiret, quibus se idem Apostolus in tertium coelum raptum fuisse commemorat (II Cor. XII, 2) , quod in tertio coelo sit paradisus, in quo fuerit Apostolus raptus, et ubi beatorum animae locantur exutae corporibus: definiens idem doctor, primum coelum esse corporeum, secundum spiritale, tertium mentale, in quod 164 mentis ascenditur contemplatione, ita asserens: « Si primum coelum recte accipimus hoc omne corporeum, quidquid 165 est super aquas et terram. Secundum autem in similitudine corporali quod 166 ipsum cernitur, sicut illud, unde animalibus plenus in exstasi Petro discus ille submissus est (Act. X, 10, 11) . Tertium vero quod mente conspicitur, ita secretum et remotum et omnino arreptum a sensibus carnis atque mundatum 167 , ut ea quae in illo sunt, et ipsam Dei substantiam, Verbumque Deum per quem 168 facta sunt omnia, in charitate sancti Spiritus ineffabiliter valeat videre et audire, non incongruenter arbitramur et illuc esse Apostolum raptum, et ibi paradisum fortassis esse omnibus meliorem, et si dici oporteat, paradisum paradisorum » (S. Aug., De Gen. ad litt. lib. XII, c. 34) .
 
 ### CAPUT III. Quid significet sinus Abrahae, in quo beatorum animae recipiuntur.
 
 
-[0476D] {#pl.96.0476d}
+[476D] {#pl.96.476d}
 CAPUT III. Quid significet sinus Abrahae, in quo beatorum animae recipiuntur.
 Sinum Abrahae requiem patris, vel secretum 169 patris, sive etiam paradisum significare, multiplicium doctorum sententiis definitum esse non ambigo, cum inter caeteros Ambrosius, Augustinus, atque Gregorius tanti patriarchae sinum nihil aliud significasse 170 elegantius docuerint.
 
 ### CAPUT IV. De differentia infernorum.
 
 
-[0477A] {#pl.96.0477a}
+[477A] {#pl.96.477a}
 CAPUT IV. De differentia infernorum.
 De discretione infernorum in beati Augustini tractatibus legisse me memini: ubi duo inferna esse manifestius dicit, ut unus infernus supra terram, alter vero sub terra infernus esse 171 accipiatur, secundum vocem Psalmistae Deo confitentis: Eruisti animam meam ex inferno inferiori (Psal. LXXXV, 13) . Nam propter duo ista inferna missus est Filius Dei, undique liberans 172 . Ad hunc infernum missus est nascendo, ad illum moriendo. Et haec quidem dicens: « Infernum, ait, fratres 173 , nec ego expertus sum adhuc, nec vos, et fortasse alia via erit, et per infernum non erit: incerta sunt haec. Verum quia dicit Scriptura, cui contradici non potest: Eruisti animam meam ex inferno inferiori, intelligimus tanquam duo inferna esse, superius et inferius. Nam unde infernus inferior, nisi quia est et superior 174 (S. Aug., Enarr. in psal. LXXXV, v. 13, n. 17) . » Item aliam opinionem idem doctor sanctissimus ponit, dicens quod apud ipsos inferos sit aliqua pars inferior, ubi dives ille immaniter torquebatur, et aliqua pars superioris inferni, in quo Abraham cum Lazaro laetabatur, ubi etiam omnes sancti ante adventum Christi habiti sunt. Sic enim praedictus doctor ait: « Fortassis apud inferos 175 est aliqua pars inferior, quo truduntur impii qui plurimum peccaverunt. Etenim apud inferos utrum in locis quibusdam jam fuisset Abraham, non satis possumus definire. Nondum enim venerat Christus ad infernum 176 , ut erueret inde omnium sanctorum praecedentium animas, et tamen Abraham in requie ibi erat. Et quidem dives cum torqueretur apud inferos, cum videret Abraham, levavit oculos. Non enim posset levatis oculis videre, nisi ille esset superius, et ille inferius. Et quid ei respondit Abraham, cum diceret: Pater Abraham, mitte Lazarum ut intingat digitum suum in aquam 177 , et stillet in linguam meam, quoniam crucior in hac flamma? Fili, memento, ait, quia percepisti bona in vita tua, et Lazarus mala: Nunc autem hic requiescit, tu autem torqueris (Luc. XVI, 24, 25) . Et super haec ait: Inter nos et vos chaos magnum firmatum est, ut nec nos possimus ire ad vos 178 , nec inde aliquis venire ad nos (Ibid., 26) . » (S. Aug., ubi supra, n. 18) . Haec ergo fortasse sunt duo inferna, quorum in uno quieverunt animae sanctorum, in altero torquentur animae impiorum.
 
 ### CAPUT V. Unde dictus sit infernus.
 
 
-[0477D] {#pl.96.0477d}
+[477D] {#pl.96.477d}
 CAPUT V. Unde dictus sit infernus.
 
 
-[0478A] {#pl.96.0478a}
+[478A] {#pl.96.478a}
 Infernus dictus est eo quod infra sit 179 . Sicut enim secundum corpus, si ponderis sui ordinem teneant, inferiora sunt omnia graviora, ita secundum spiritum inferiora sunt omnia tristiora. Unde et in Graeca lingua origo nominis, quo appellantur inferi, pro eo quod nihil sub se 180 habeant, resonare perhibetur (S. Aug., De Gen. ad litt. lib. XII, cap. 33, n. 66) .
 
 ### CAPUT VI. Quales sint inferi, vel si sint corporei.
@@ -327,21 +326,21 @@ CAPUT VI. Quales sint inferi, vel si sint corporei.
 ### CAPUT VII. Qua ratione inferi sub terris esse credantur.
 
 
-[0478B] {#pl.96.0478b}
+[478B] {#pl.96.478b}
 CAPUT VII. Qua ratione inferi sub terris esse credantur.
 « Unde sub terris inferi esse credantur, si corporalia loca non sint, aut unde inferi appellentur, si sub terris non sunt (ut ait S. Augustinus) merito quaeritur. » Unde sic idem doctor ait: « Ideo sub terris inferi dicuntur, vel creduntur, quia congruenter in spiritu, per illam corporalium rerum similitudinem sic demonstrantur, ut cum defunctorum animae 181 inferis dignae, carnis amore peccaverunt, hoc per illas corporalium rerum similitudines exhibeatur, quod ipsi carni mortuae solet exhiberi, ut sub terra recondatur (S. Aug., ibid., n. 66) . »
 
 ### CAPUT VIII. Quod animae beatorum statim ut a corpore exeunt, ad Christum in coelum vadunt.
 
 
-[0478C] {#pl.96.0478c}
+[478C] {#pl.96.478c}
 CAPUT VIII. Quod animae beatorum statim ut a corpore exeunt, ad Christum in coelum vadunt.
 De his interroganti Petro beatum Gregorium ita legimus respondisse: « Hoc neque de omnibus justis fateri possumus, neque de omnibus negare. Nam sunt quorumdam justorum animae, quae a coelesti regno quibusdam adhuc mansionibus differuntur: in quo dilationis damno quid aliud innuitur, nisi quia de perfecta justitia aliquid minus habuerunt? Et tamen luce clarius constat, quia perfectorum justorum 182 animae, mox ut hujus carnis claustra exeunt, in coelestibus sedibus recipiuntur. Quod et ipsa Veritas per se obtestatur dicens: Ubicunque fuerit corpus, illuc congregabuntur et aquilae (Matth. XXIV, 28) ; quia ubi Redemptor ipse est corpore, illuc procul dubio colliguntur et animae justorum. Et Paulus dissolvi desiderat, et esse cum Christo (Philip. I, 23) . Qui ergo Christum in coelo esse non dubitat, nec Pauli animam in coelo esse negat. Qui etiam de solutione sui corporis atque inhabitatione coelestis patriae dicit (II Cor. V, 1) : Scimus quia si terrestris domus nostra hujus habitationis dissolvatur, quod aedificationem 183 habemus ex Deo, domum non manufactam, aeternam in coelis » (S. Greg., Dial. lib. IV, c. 25) .
 
 ### CAPUT IX. Quod nunc animae defunctorum in quibusdam receptaculis teneantur.
 
 
-[0479A] {#pl.96.0479a}
+[479A] {#pl.96.479a}
 CAPUT IX. Quod nunc animae defunctorum in quibusdam receptaculis teneantur.
 « Tempus quod inter hominis mortem et ultimam resurrectionem interpositum est, animae abditis receptaculis continentur, sicut unaquaeque digna est, vel requie vel aerumna, pro eo quod sortita est in carne vivens 184 » (S. Aug., Ench. c. 109) .
 
@@ -349,221 +348,221 @@ CAPUT IX. Quod nunc animae defunctorum in quibusdam receptaculis teneantur.
 CAPUT X. Quod animae, quae aliquid minus de perfecta sanctitate habuerint, exeuntes de corpore, non statim collocentur in coelestibus regnis.
 
 
-[0479B] {#pl.96.0479b}
+[479B] {#pl.96.479b}
 Julianus Pomerius dicit: « Spiritus illi qui nec tam perfectae sanctitatis hinc exeunt, ut ire in paradisum statim post depositionem suorum corporum possint, nec tam 185 criminose ac damnabiliter vivunt, aut ita in suis criminibus perseverant, ut cum diabolo et angelis ejus damnari mereantur, Ecclesia hic pro eis efficaciter supplicante, poenis 186 medicinabilibus expiati, corpora sua cum beata immortalitate recipient, ac regni coelestis facti participes, in eo sine ullo defectu suae beatitudinis permanebunt » (Jul. Pom., Dial. de animae nat., lib. VIII) .
 
 ### CAPUT XI. Quod ante resurrectionem corporum non sic videatur Deus a sanctis spiritibus defunctorum, sicut post resurrectionem videbitur: et qualiter nunc defunctorum animae corpora sua desiderent recipere.
 CAPUT XI. Quod ante resurrectionem corporum non sic videatur Deus a sanctis spiritibus defunctorum, sicut post resurrectionem videbitur: et qualiter nunc defunctorum animae corpora sua desiderent recipere.
 
 
-[0479C] {#pl.96.0479c}
+[479C] {#pl.96.479c}
 Ait ex hoc beatissimus Augustinus: « Si quidem movet 187 , quid opus sit spiritibus defunctorum corpora sua in resurrectione recipere, si potest eis etiam sine corporibus summa illa beatitudo praeberi, difficilior quidem quaestio est, quam ut possit perfecte hoc sermone definiri. Sed tamen minime dubitandum est, ereptam 188 hominis a carnis sensibus mentem, et post mortem ipsa carne deposita, transcensis etiam similitudinibus corporalium rerum, non sic videre posse incommutabilem substantiam, sicut sancti angeli vident 189 , sive alia latentiore causa, sive ideo quia inest ei quidam appetitus naturalis corpus administrandi, quo appetitu retardatur, ne tota devotione pergat in illud summum coelum, quandiu non subest corpus, cujus administratione appetitus ille conquiescit. Porro autem si tale sit corpus, cujus sit gravis et difficilis administratio, sicut haec caro quae corrumpitur et aggravat animam (Sap. IX, 15) , de propagine corruptionis existens, multo magis avertitur mens ab illa visione summi coeli. Unde abripienda necessario erat ab ejusdem carnis sensibus ut ei, quomodo possit capere illud, ostenderetur. Proinde cum hoc corpus, non jam animale, sed per futuram commutationem receperit spiritale, angelis adaequata, perfectum habebit naturae suae modum, obediens et imperans, vivificata et vivificans, tam ineffabili facilitate, ut sit gloriae, quod 190 sarcinae fuit » (S. Aug., De Gen. ad litt. lib. XII, cap. 35) .
 
 ### CAPUT XII. Quod post descensum Christi ad inferos, animae electorum non locis illis tenentur, ubi patriarcharum animae tentae sunt, sed statim eant ad coelum.
 
 
-[0480A] {#pl.96.0480a}
+[480A] {#pl.96.480a}
 CAPUT XII. Quod post descensum Christi ad inferos, animae electorum non locis illis tenentur, ubi patriarcharum animae tentae sunt, sed statim eant ad coelum.
 Antiqui patres usque ad adventum Domini, quamlibet juxte vixerint, ducti ad regnum non sunt, nisi ille descenderet, qui paradisi claustra hominibus sua morte aperiret 191 . Nam utique eos post peractam justitiam, etsi tranquilla, tamen inferni claustra tenebant. Post mediatoris autem adventum in hoc mundo viventes 192 , ut ait beatus Gregorius, ad regnum ducimur mox ut de corpore eximus, et illud sine mora percipimus, quod antiqui patres cum maxima percipere dilatione meruerunt.
 
 ### CAPUT XIII. Quod sicut animae sanctorum post transitum ad coelum vadunt, ita peccatorum animae in infernum trudantur.
 
 
-[0480B] {#pl.96.0480b}
+[480B] {#pl.96.480b}
 CAPUT XIII. Quod sicut animae sanctorum post transitum ad coelum vadunt, ita peccatorum animae in infernum trudantur.
 Si esse sanctorum animas in coelo attestatione sacri eloquii credimus, oportet ut et iniquorum animas in inferno esse per omnia credamus; quia ex retributione aeternae justitiae ex qua justi gloriantur, necesse est ut et injusti per omnia crucientur. Nam sicut electos beatitudo glorificat, ita credi necesse est, quod a die 193 exitus sui ignis reprobos exurat.
 
 ### CAPUT XIV. Quod hi qui semel fuerint in infernum projecti, ibidem erunt in perpetuum permansuri.
 
 
-[0480C] {#pl.96.0480c}
+[480C] {#pl.96.480c}
 CAPUT XIV. Quod hi qui semel fuerint in infernum projecti, ibidem erunt in perpetuum permansuri.
 In Salomonis libro scriptum est: Lignum in quocunque loco ceciderit, sive ad austrum sive ad aquilonem, ibi erit (Eccle. II, 3) : scilicet quia cum humani casus tempore, sive sanctus sive malignus spiritus egredientem animam a claustris carnis acceperit, in aeternum secum sine ulla permutatione retinebit, ut nec exaltata ad supplicium proruat, nec mersa aeternis suppliciis ad remedium 194 ereptionis ascendat.
 
 ### CAPUT XV. Quod non sit anima privata sensibus suis post mortem corporis.
 
 
-[0480D] {#pl.96.0480d}
+[480D] {#pl.96.480d}
 CAPUT XV. Quod non sit anima privata sensibus suis post mortem corporis.
 
 
-[0481A] {#pl.96.0481a}
+[481A] {#pl.96.481a}
 In Cassiani voluminibus legimus (Joan. Cass., collat. 1, cap. 14, post. med.) quod non sint otiosae post separationem hujus corporis animae, neque nihil sentiant, cum dives ille in inferno cruciari se in flamma ad Lazarum pauperem clamet (Luc. XVI, 24) : et illud quod de cruce Dominus ad latronem dixit: Hodie mecum eris in paradiso (Luc. XXIII, 43) . Quod illi nequaquam Dominus promisisset, si ejus animam nosset post separationem carnis vel privandam sensu, vel in nihilum resolvendam. Non enim caro ejus in paradiso, sed anima erat ingressura cum Christo. Quibus dictis, ut idem doctor ait, manifeste probatur animas defunctorum non solum suis sensibus non privari, sed nec istis quidem affectibus, id est, spe atque tristitia, gaudio atque metu carere, et ex eis quae sibi in illo generali examine reservantur, quiddam eas jam incipere praegustare. Nec secundam opinionem quorumdam infidelium, in nihilum eos resolvi post hujus vitae excessum 195 , sed vivacius subsistere, Deique laudibus intentius inhaerere . . . Nonne ultra omnes ineptias, non dico fatuitatem, sed insaniam esse, vel leviter 196 suspicari, illam pretiosiorem hominis portionem, in qua etiam imago Dei, secundum beatum Apostolum, ac similitudo consistit (I Cor. XI; Coloss. III, 10) , deposita hac qua retunditur in praesenti sarcina corporali, insensibilem fieri, quae omnem vim rationis in se continens, etiam ipsam mutam atque insensibilem carnis 197 substantiam participatione sui facit esse sensibilem? Cum utique consequens sit, et hoc rationis ipsius ordo contineat, ut exuta mens ista carnali pinguedine 198 , intellectuales virtutes suas in melius reparet, et puriores eas et subtiliores recipiat potius quam amittat. In tantum hoc quod dicimus beatus Apostolus verum esse cognoscit, ut etiam optet ab hac carne discedere, ut separatione ejus enixius valeat Domino copulari, dicens: Desiderium habeo dissolvi, et cum Christo esse: multo enim melius (Philipp. I, 23) . Quoniam dum sumus in corpore, peregrinamur a Domino 199 , et idcirco audemus, et bonam voluntatem habemus, magis peregrinari a corpore, et praesentes esse ad Dominum; propter quod contendimus sive praesentes, sive absentes placere illi (II Cor. V, 6, 8, 9) . Commorationem scilicet animae 200 , quae in hac carne est, peregrinationem a Domino atque absentiam a Christo esse pronuntians, ejusque ab hac carne separationem atque discessum, praesentiam ad Christum, tota credulitate confitens 201 .
 
 ### CAPUT XVI. Quod anima similitudinem corporis habeat, et in eadem corporali similitudine requiem sentiat perferatque tormenta.
 
 
-[0482A] {#pl.96.0482a}
+[482A] {#pl.96.482a}
 CAPUT XVI. Quod anima similitudinem corporis habeat, et in eadem corporali similitudine requiem sentiat perferatque tormenta.
 De anima humana, quod similitudinem corporis habeat, ista est sententia egregii doctoris Augustini. Ait enim: « Profiteor animam habere posse similitudinem corporis, et corporalium omnino membrorum: hoc quisquis negat 202 , potest negare animam esse quae in somnis videt, vel ambulare se vel sedere, vel huc atque illuc gressu vel etiam volatu ferri, quod 203 sine quadam corporali similitudine non fit. Proinde si hanc similitudinem etiam apud inferos gerit, non corporalem, sed corpori similem, ita etiam recte in locis non corporalibus, sed corporalium similibus, sive in requie sive in doloribus est » (S. Aug., De Gen. ad litt. lib. XII, cap. 33) .
 
 ### CAPUT XVII. An anima, cum incorporea sit, igne credatur corporeo cruciari.
 
 
-[0482B] {#pl.96.0482b}
+[482B] {#pl.96.482b}
 CAPUT XVII. An anima, cum incorporea sit, igne credatur corporeo cruciari.
 Si viventis hominis incorporeus spiritus tenetur in corpore, cur non post mortem, cum incorporeus sit spiritus, etiam corporeo igne 204 teneatur? Teneri autem per ignem spiritum dicimus, ut in tormento ignis sit videndo atque sentiendo. Ignem namque eo ipso quod videt, patitur, et quia cremare se 205 aspicit, crematur. Sicque fit, ut res corporea incorpoream exurat, dum ex igne visibili ardor ac dolor invisibilis trahitur, ut mens incorporea per ignem corporeum etiam corporea flamma crucietur. Quamvis colligere ex dictis evangelicis possumus, quia incendium anima non solum videndo, sed etiam experiendo patiatur. Veritatis enim voce, dives mortuus in inferno dicitur sepultus. Cujus anima quia in igne teneatur, insinuat, qui Abraham deprecatur 206 , dicens: Mitte Lazarum, ut intingat extremum digiti sui in aquam, ut refrigeret linguam meam; quia crucior in hac flamma (Luc. XVI, 24) . Dum ergo peccatorem divitem damnatum in ignibus perhibet, quisnam sapiens reproborum animas teneri ignibus neget?
 
 ### CAPUT XVIII. Quod unus sit gehennae ignis, et non uno modo cruciet peccatores.
 
 
-[0482C] {#pl.96.0482c}
+[482C] {#pl.96.482c}
 CAPUT XVIII. Quod unus sit gehennae ignis, et non uno modo cruciet peccatores.
 
 
-[0482D] {#pl.96.0482d}
+[482D] {#pl.96.482d}
 Unus quidem est gehennae ignis, sed non uno modo omnes cruciat peccatores. Uniuscujusque enim quantum exigit culpa, tantum illic sentietur et poenae 207 . Nam sicut in hoc mundo multi sub uno sole consistunt, nec tamen ejusdem solis ardorem aequaliter sentiunt, quia alius plus aestuat, alius vero minus 208 ; ita illic in uno igne non unus est modus incendii, quia quod hic diversitas corporum 209 , hoc agit illic diversitas peccatorum, ut et ignem non dissimilem habeant, et tamen eosdem singulos dissimiliter exurat.
 
 ### CAPUT XIX. Quod post mortem purgatorius ignis esse credatur.
 
 
-[0483A] {#pl.96.0483a}
+[483A] {#pl.96.483a}
 CAPUT XIX. Quod post mortem purgatorius ignis esse credatur.
 Purgatorium ignem post mortem esse, multorum tractatorum cognovimus sententiis evidenter 210 definitum. Inter quos Augustinus doctor egregius, licet eum in hac vita fidelibus accidere posse testetur, tamen et post mortem definit eum quibusdam 211 esse futurum, contestans quod ignis ille purgatorius, qui nunc a quibusdam contemnitur et parvus putatur, multo gravior existat, quam quidquid homo potest pati in hac vita (Aug., Enarr. in psal. XXXVII, n. 3) . Gregorius quoque de hoc purgatorio igne sic dicit: « Pro quibusdam levibus culpis ante judicium purgatorius ignis esse credendus est pro eo quod Veritas dicit, quia si quis in Spiritum 212 sanctum blasphemiam dixerit, neque in hoc saeculo neque in futuro remittetur ei (Matth. XII, 32) . In qua sententia datur intelligi, quasdam culpas in hoc saeculo, quasdam vero relaxari in futuro » (S. Greg., Dial. lib. IV, cap. 39) . Quod enim de uno negatur, consequens intellectus patet quia de quibusdam conceditur. Sed tamen, ut dixi, hoc de parvis minimisque peccatis fieri posse credendum est, sicut est assiduus otiosus sermo, immoderatus risus, vel peccatum curae rei familiaris, quae vix sine culpa vel ab ipsis agitur, qui culpam qualiter declinare debeant, sciunt, aut non in gravibus rebus error ignorantiae, quae cuncta etiam post mortem gravant, si adhuc in hac vita positis minime fuerint relaxata. Namque cum Paulus dicat Chirstum esse fundamentum, atque subjungat: Si quis aedificat 213 supra fundamentum hoc, aurum, argentum, lapides pretiosos, ligna 214 , fenum, stipulam, . . . uniuscujusque opus quale sit, ignis probabit. Si cujus opus manserit, quod superaedificavit, mercedem accipiet: si cujus opus arserit, detrimentum patietur; ipse autem salvus erit, sic tamen, quasi per ignem (I Cor. III, 12, 13, 14, 15) . Quamvis hoc 215 de igne tribulationis nobis in hac vita adhibito possit intelligi, tamen si quis hoc de igne futurae purgationis accipiat, pensandum summopere est 216 , quia illum dixit per ignem quidem posse salvari, non qui super hoc fundamentum aes, ferrum, plumbum aedificat, id est, peccata majora, et idcirco duriora, atque tunc jam insolubilia; sed lignum, fenum, stipulam, id est, peccata minima, atque levissima, quae ignis facile consumat. Hoc tamen sciendum est, quia illic saltem de minimis quisque nihil purgationis obtinebit, nisi bonis hoc actibus in hac adhuc vita positus, ut illic obtineat, promereatur.
 
 ### CAPUT XX. Quod alius sit ignis purgatorius, quo plerique salvandi esse creduntur, alius ille, in quo impii, Christo judicante, mergendi sunt.
 
 
-[0484A] {#pl.96.0484a}
+[484A] {#pl.96.484a}
 CAPUT XX. Quod alius sit ignis purgatorius, quo plerique salvandi esse creduntur, alius ille, in quo impii, Christo judicante, mergendi sunt.
 Beato Augustino distinguente cognoscimus (Enarr. 2 in psal. XXIX, n. 2) , quod alter sit ille ignis futurus, de quo impiis Christo judicante dicendum est: Discedite a me, maledicti, in ignem aeternum (Matth. XXV, 41) ; alter iste, qui purgatorius proprie appellatur, propter eos qui per eum salvi fiunt. Per illum enim 217 qui futurus est impiis, nullus salvabitur, quia juxta quod scriptum est: Ibunt hi in supplicium aeternum (Ibid., 46) . Per istum autem ignem qui probat et purgat, salvatio manifesta promittitur. Nam juxta quod praedictus doctor ait: Si autem ignem illum loco isto voluerimus accipere, de quo Dominus dicit sinistris: Discedite a me, maledicti, in ignem aeternum, ut in eis etiam isti esse credantur, qui aedificant super fundamentum hoc ligna, fenum, stipulam, eosque ex illo igne post tempus pro malis meritis impertitum liberet boni operis fundamentum; quid arbitramur dextros, quibus dicetur: Venite, benedicti Patris mei, possidete paratum vobis regnum (Ibid., 34) , nisi eos qui aedificant super fundamentum hoc, aurum, argentum, lapides pretiosos? Sed in illum ignem de quo dictum est, Sic tamen quasi per ignem (I Cor. III, 15) , si hoc modo intelligatur, utrique mittendi sunt, et dextri scilicet, et sinistri. Utrique quippe illo igne probandi sunt, de quo dictum est: Dies Domini declarabit, quia in igne revelabitur, et uniuscujusque opus quale sit, ignis probabit (I Cor. III, 13) . Si ergo utrumque probabit ignis, ut si cujus opus manserit, id est, non fuerit igne consumptum quod superaedificavit, mercedem accipiet, si cujus opus arserit, detrimentum patietur; profecto non est aeternus ille ignis. In illum enim soli sinistri novissima et perpetua damnatione mittentur, iste autem ignis solos dextros probat. Sed alios eorum sic probat, ut aedificium, quod super Christum fundamentum ab eis invenerit esse constructum, non exurat neque consumat; alios autem aliter, id est, ut quod superaedificaverunt, ardeat, damnumque patiatur, salvi autem fiant; quoniam Christum in fundamento stabiliter positum praecellenti charitate tenuerunt. Si autem salvi fiunt, profecto ad dexteram stabunt, et cum caeteris audient: Venite, benedicti Patris mei, possidete paratum vobis regnum (Matth. XXV, 34) . Non ad sinistram, ubi erunt qui salvandi non erunt, et ideo audient: Discedite a me, maledicti, in ignem aeternum (Matth. XXV, 41) . Nemo quippe ab illo igne salvabitur, quia in supplicium aeternum omnes illi ibunt, ubi vermis eorum non moritur, et ignis eorum non exstinguitur (Marc. IX, 45) .
 
 ### CAPUT XXI. Quod ignem purgatorium non post ultimum judicium, sed ante perferant animae.
 
 
-[0485A] {#pl.96.0485a}
+[485A] {#pl.96.485a}
 CAPUT XXI. Quod ignem purgatorium non post ultimum judicium, sed ante perferant animae.
 De poenis purgatoriis, quod ante illud ultimum judicium fiant, sanctus Augustinus definitam ponens sententiam ait: « Nos quidem in hac mortali vita poenas quasdam purgatorias esse confitemur; . . . sed temporales poenas alii in hac vita tantum, alii post mortem, alii tunc, et nunc. Verumtamen ante illud judicium severissimum 218 novissimumque patiuntur; non autem omnes venient in sempiternas poenas, quae post illud ultimum judicium sunt futurae, qui post mortem sustinent temporales. Nam quibusdam quod in isto non remittitur, remittetur in futuro saeculo, id est, ne futuri saeculi aeterno supplicio puniantur » (Aug. de Civit. Dei, lib. XXI, cap. 13) . 219 Nam quomodo quibus peccatum in isto saeculo remittitur, in futuro aeterno supplicio puniantur? Unde et post aliquanta idem doctor: « Quisquis igitur, ait, poenas cupit evadere sempiternas, non solum baptizetur, verumetiam justificetur in Christo, ac sic 220 vere transeat a diabolo ad Christum. Purgatorias autem poenas nullus futuras opinetur, nisi ante illud ultimum tremendumque judicium (Ibid., cap. 16) . Tanti ergo doctoris confirmati sententia fatemur, quod purgatorius hic ignis ante ultimum judicium fiat, et ignem illum, in quo omnes impii, Christo judicante, mergendi sunt, antecedat.
 
 ### CAPUT XXII. Utrum hi qui in purgatorio igne salvandi sunt, usque ad tempus resurrectionis, an infra cruciari credantur.
 
 
-[0485C] {#pl.96.0485c}
+[485C] {#pl.96.485c}
 CAPUT XXII. Utrum hi qui in purgatorio igne salvandi sunt, usque ad tempus resurrectionis, an infra cruciari credantur.
 Puto quod sicut non omnes reprobi qui in aeternum ignem damnandi sunt, una eademque supplicii qualitate ardebunt 221 , sic omnes qui per graves purgatorias poenas salvi esse creduntur, non uno eodemque spatio temporis cruciatus spirituum sustinebunt 222 : ut quod in reprobis discretione poenarum, hoc in istis qui per ignem salvandi sunt, mensura temporis agitetur. Sed tanto illis minus vel majus ignis purgatorii extendetur supplicium, quanto hic minus vel amplius bona temporalia 223 dilexerunt: juxta illud quod beatus Augustinus in suis libris de poenis purgatoriis agens, inter caetera sic dicit: « Tale etiam aliquid post hanc vitam fieri incredibile non est, et utrum ita sit quaeri potest, et aut inveniri, aut latere nonnullos fidelium per ignem purgatorium quanto magis minusve bona 224 pereuntia dilexerunt, tanto tardius citiusve salvari. Non tamen tales de quibus dictum est, quod regnum Dei non possidebunt (I Cor. VI, 10; Galat. V, 21) , nisi convenienter poenitentibus eadem crimina remittantur. Convenienter autem dixi, ut steriles in eleemosynis non sint » (Aug., Ench. cap. 69) .
 
 ### CAPUT XXIII. Quod ad tribulationem purgatorii ignis mors ista pertineat carnis.
 
 
-[0486A] {#pl.96.0486a}
+[486A] {#pl.96.486a}
 CAPUT XXIII. Quod ad tribulationem purgatorii ignis mors ista pertineat carnis.
 De purgatoriis poenis doctor egregius disputans Augustinus: Potest, ait, ad istam tribulationem pertinere etiam mors ista carnis, quae de primi peccati perpetratione concepta est, ut secundum cujusque aedificium tempus quod eam sequitur, ab unoquoque sentiatur. Persecutiones quoque, quibus martyres coronantur, et quas patiuntur quicunque Christiani, probant utraque aedificia velut ignis; et alia consumunt 225 cum ipsis aedificatoribus, si Christum in eis non inveniunt fundamentum, alia sine ipsis, si inveniunt; quia licet cum damno, salvi tamen erunt ipsi: alia vero non consumunt, quia talia reperiunt, quae maneant in aeternum.
 
 ### CAPUT XXIV. Utrum animae mortuorum se invicem, et quos nusquam viderunt, agnoscant.
 
 
-[0486B] {#pl.96.0486b}
+[486B] {#pl.96.486b}
 CAPUT XXIV. Utrum animae mortuorum se invicem, et quos nusquam viderunt, agnoscant.
 Quod se animae defunctorum exutae corporibus 226 recognoscere invicem 227 possint, testatur Evangelista cum dicit: Factum est, ut moreretur mendicus, et portaretur ab angelis in sinum Abrahae: mortuus est autem et dives, et sepultus est in inferno. Et elevans oculos suos cum esset in tormentis, vidit Abraham a longinquo 228 , et Lazarum in sinu ejus. Et ipse dixit: Pater Abraham, mitte Lazarum, ut intingat extremum digiti sui in aquam, ut refrigeret linguam meam, quia crucior in hac flamma (Luc. XVI, 22-24) . Ecce quomodo divitis anima Lazari pauperis spiritum cognoscebat. Ex quo non est dubitandum, quod se defunctorum spiritus in illa regione pariter recognoscant. Possunt enim et boni bonos, et mali malos recognoscere. « Si enim, ut ait Gregorius, Abraham Lazarum minime cognovisset, nequaquam ad divitem in tormentis positum, de ejus transacta contritione loqueretur dicens, quod mala receperit in vita sua. Et si mali malos non recognoscerent, nequaquam dives in tormentis positus, fratrum suorum etiam absentium meminisset. Quomodo enim praesentes non posset cognoscere, qui etiam pro absentium memoria curavit exorare? Qua in re illud quoque ostenditur, quia et boni malos, et mali cognoscunt bonos. Nam et dives ab Abraham cognoscitur, cui dictum est: Recepisti bona in vita tua. Et electus Lazarus a reprobo divite est cognitus, quem mitti precatur ex nomine dicens: Mitte Lazarum. In qua videlicet cognitione 229 utriusque partis cumulus retributionis excrescet, ut et boni amplius gaudeant, qui secum eos laetari conspiciunt, quos amaverunt; et mali cum eis torqueantur, quos in hoc mundo dilexerunt: ut eos non solum sua, sed etiam 230 eorum poena consumat. Fit autem in electis quiddam mirabilius: quia non solum eos agnoscunt, quos in hoc mundo noverunt, sed velut visos et cognitos recognoscunt bonos quos nunquam viderunt. Nam cum antiquos patres in illa aeterna hereditate viderint, eis incogniti per visionem non erunt, quos in operibus 231 semper noverunt. Quia enim illic omnes communi claritate Deum conspiciunt, quid est quod ibi nesciant, ubi scientem omnia sciunt » (S. Greg. Dial. lib. IV, cap. 33) ?
 
 ### CAPUT XXV. Utrum animae beatorum orare videantur pro his quos in inferno sentiunt.
 
 
-[0487B] {#pl.96.0487b}
+[487B] {#pl.96.487b}
 CAPUT XXV. Utrum animae beatorum orare videantur pro his quos in inferno sentiunt.
 « Orant pro inimicis suis eo tempore animae beatorum, ut ait beatus Gregorius, quo possunt ad fructuosam poenitentiam eorum corda convertere, atque ipsa conversione salvare. Quid enim aliud pro inimicis orandum est, nisi hoc quod ait Apostolus, ut det eis Deus poenitentiam, et resipiscant a diaboli laqueis, a quo captivi tenentur ad ipsius voluntatem (II Timoth. II, 25, 26) ? Et quomodo pro illis tunc orabitur, qui jam nullatenus possunt ad justitiae opera ab iniquitate commutari? Eadem itaque causa est, cur non oretur tunc pro hominibus aeterno igne 232 damnatis, quae nunc causa est, ut non oretur pro diabolo angelisque ejus aeterno supplicio deputatis. Ipsa nunc etiam causa est, ut non orent sancti homines pro hominibus infidelibus, impiisque defunctis, quia de eis utique quos aeterno supplicio deputatos jam noverunt, ante illum justi judicis conspectum orationis suae meritum cassari refugiunt. Quod si nunc quoque viventes justi mortuis et damnatis injustis minime compatiuntur, quando adhuc aliquid judicabile de sua carne se perpeti, etiam ipsi noverunt; quanto districtius tunc iniquorum tormenta respicient 233 , quando jam ab omni vitio corruptionis exuti, ipsi jam justitiae vicinius atque ardentius 234 inhaerebunt? Sic quippe eorum mentes, per hoc quod justissimo judici inhaerent, vis districtionis absorbet, ut omnino eis non libeat, quidquid ab illius regulae internae subtilitate discordat » (S. Greg. Dial. lib. IV, cap. 44) .
 
 ### CAPUT XXVI. Utrum animae mortuorum orent pro salute charorum viventium.
 
 
-[0487D] {#pl.96.0487d}
+[487D] {#pl.96.487d}
 CAPUT XXVI. Utrum animae mortuorum orent pro salute charorum viventium.
 Si sepultus dives in inferno, Abraham pro fratribus orat, ut admoneantur, ne et ipsi in iniqua tormenta 235 deveniant (Luc. XVI, 27, 28) , quomodo piorum animae, et maxime in requie constitutae, charorum superstitum creduntur sollicitudinem amisisse? Orare ergo possunt pro salute viventium, in quantum a Domino permittuntur: nam utique recordari veraciter possunt, quos in hoc saeculo positi dilexerunt: sensum enim, quo viventes cum viventibus adfuerunt 236 , non amisisse, sed liberiorem illic habere credendae sunt, ubi onere corporali gravari non possunt. Nam juxta divinam sententiam, corpus corruptibile aggravat animam (Sap. IX, 15) : ergo anima quae nunc corpore gravatur, liberior corpore absoluta efficitur. Est igitur animae post mortem et sensus integer, et memoria plena. Ergo anima quae illic certo recordationis officio utitur, proximorum dulcedinis recordatur. Recordans ergo quos amavit in saeculo, commendare eos potest precibus Christo: quamquam nihil aliud orationes fidelium animarum, quam desiderium earum accipiatur 237 . Illud quoque dico, quod celeberrima sit in hac re Ecclesiae consuetudo, cum se morituris commendat, et memores eos sui esse praeoptat 238 . Sic martyribus, cum morerentur, superstitum charorum se familiaritas commendavit: sic se quotidie piorum turba fidelium evocandis ab hoc saeculo electis animabus committit, et ut semper sui sint memores, poscit. Nec enim fides viventium id a morientibus 239 posceret, si apud se certum haberet, quod in nullo eos juvare possent post mortem. Sed quia tantae auctoritatis sollicitudo non praeterit, sequens rei multoties effectus probavit, cum ea quae plerique viventes a morientibus sibi fieri petunt, sine dilationis damno consequuntur 240 . Haec ergo mihi videtur de hac objecta quaestiuncula ratio, quam etsi ipsis verbis, ut est a majoribus evoluta, non invenio, ipso tamen sensu definitam ab auctoribus puto, quanquam etsi aliquid ex hoc ab eis definitum reperero, illorum potius sententiam assequar 241 .
 
 ### CAPUT XXVII. Utrum contristari vel laetari possint animae defunctorum pro viventium charorum salute: seu tristitia aut qualibet curd vivorum moveantur .
 
 
-[0488C] {#pl.96.0488c}
+[488C] {#pl.96.488c}
 CAPUT XXVII. Utrum contristari vel laetari possint animae defunctorum pro viventium charorum salute: seu tristitia aut qualibet curd vivorum moveantur 242 .
 Si nulla esset mortuis cura de vivis, non utique dives ille qui torquebatur apud inferos, sollicitus esset pro fratribus suis, dicens ad Abraham: Rogo te, pater, ut mittas Lazarum in domum patris mei: habeo enim quinque fratres: ut testetur illis, ne et ipsi veniant in locum hunc tormentorum (Luc. XVI, 27, 28) . Ita ergo mortui 243 curam habere possunt de vivis, quamvis nesciant quid in praesenti agatur a nobis: sicut viventes curam habere possumus de mortuis, quamlibet ignoremus quid agatur ab illis. Si enim pro mortuis nulla esset cura viventibus, non utique pro eis crebro 244 oblatis sacrificiis precaremur. Haec et his similia sanctus Augustinus in suis voluminibus ponens, hoc unum ponit exemplum, quod non est mediocriter admirandum: « Audivimus, ait idem doctor, quod cum debitum repeteretur a quodam, defuncti patris cautione prolata, quod filio nesciente a patre jam fuerat persolutum, contristari homo gravissime coepit, atque mirari 245 , quod ei pater moriens non dixerit quid deberet, cum fecisset etiam testamentum. Tunc ei nimis anxio apparuit idem pater ejus in somnis, et ubi esset reconditum 246 quo illa cautio vacuata fuerat, indicavit. Quo invento juvenis atque monstrato, non solum falsi debiti calumniam propulsavit, sed etiam paternum recepit chirographum, quod pater non receperat, quando est pecunia persoluta. Hinc utique putatur anima hominis curam gessisse pro filio, et ad eum venisse dormientem, ut docens quod ignorabat, a magna eum molestia liberaret 247 » (S. Aug., De Cura pro mort., cap. 11) .
 
 ### CAPUT XXVIII. Quod patriarchae, prophetae, et apostoli, omnesque beatorum spiritus nos ardenter secum gavisuros exspectent; et quod non sit illis perfecta laetitia, donec pro nostris erroribus dolent.
 
 
-[0489B] {#pl.96.0489b}
+[489B] {#pl.96.489b}
 CAPUT XXVIII. Quod patriarchae, prophetae, et apostoli, omnesque beatorum spiritus nos ardenter secum gavisuros exspectent; et quod non sit illis perfecta laetitia, donec pro nostris erroribus dolent.
 
 
-[0490A] {#pl.96.0490a}
+[490A] {#pl.96.490a}
 De his ita Origenes doctor in suis dogmatibus docet, dicens: « Neque enim hinc discedentes sancti continuo integra meritorum suorum praemia consequuntur, sed exspectant etiam nos, licet morantes, licet desides. Non enim illis est perfecta laetitia, donec pro erroribus nostris dolent, et lugent peccata 248 . Hoc fortasse mihi dicenti non credas 249 : quis enim ego sum, qui confirmare sententiam tanti dogmatis audeam? Sed adhibeo horum testem, de quo non potest dubitari. Magister enim gentium est in fide et veritate Paulus apostolus. Ipse igitur ad Hebraeos scribens, cum enumerasset omnes sanctos 250 qui per fidem justificati sunt, addit post omnia etiam hoc: Sed isti, inquit, omnes, testimonium habentes per fidem, nondum 251 assecuti sunt repromissionem a Deo: Deo pro nobis aliquid melius providente, ne sine nobis perfectionem consequerentur (Hebr. XI, 39, 40) . Vides ergo quia exspectat adhuc Abraham, ut quae perfecta sunt consequatur: exspectat et Isaac, et Jacob, et omnes prophetae exspectant nos, ut nobiscum perfectam beatitudinem capiant. Propter hoc etiam, mysterium illud in ultimum diem dilati judicii custoditur: unum enim corpus est, quod justificari exspectatur, unum corpus est, quod resurgere dicitur in judicio; licet enim sint multa membra, sed unum corpus » (I Cor. XII, 12) (Orig., hom. 7 in Levit.) . 252 Non potest oculus dicere manui: Non es mihi necessaria. Etiamsi sanus sit oculus, et non sit turbatus, quantum pertinet ad videndum; si desint oculo reliqua membra, quae erit ei laetitia? aut quae videbitur esse perfectio, si manus non habeat, si pedes desint, aut reliqua membra non adsint? Quia etsi est aliqua 253 oculi gloria, in eo maxime est, ut vel ipse dux sit corporis, vel caeterorum membrorum non deseratur officiis. Hoc autem nos et per illam Ezechielis visionem doceri puto, cum dicit congregandum esse os ad os, et juncturam ad juncturam, et nervos, et venas, ac singula locis suis esse reparanda. Denique vide quid dicit 254 propheta: Ossa, inquit, ista: non dixit: Omnes homines sunt, sed dixit: Ossa ista domus Israel sunt (Ezech. XXXVII, 11) . Habebis ergo laetitiam de hac vita discedens, si fueris sanctus; sed tunc erit perfecta laetitia, cum nullum tibi corporis membrum deerit 255 . Exspectabis enim et tu alios, sicut et tu exspectatus es 256 . Quod si tibi, qui membrum es, non videbitur esse perfecta laetitia, si desit aliud membrum, quanto magis Dominus et Salvator noster, qui caput est totius corporis, non sibi dicit perfectam esse laetitiam, donec aliquid ex membris deesse corpori suo videt!
 
 ### CAPUT XXIX. Utrum scire possint mortui quid agant vivi.
 
 
-[0491B] {#pl.96.0491b}
+[491B] {#pl.96.491b}
 CAPUT XXIX. Utrum scire possint mortui quid agant vivi.
 « Fatendum est, ut ait beatus Augustinus, nescire quidem mortuos quid hic agatur a vivis: sed dum hic agitur, postea audire possunt ab eis qui hinc ad eos moriendo pergunt: non quidem omnia, sed quae sinuntur indicare, qui sinuntur etiam ista meminisse, et quae illos, quibus haec indicant, oportet audire. Possunt et ab angelis, qui rebus quae hic aguntur praesto sunt, aliquid audire mortui, quod unumquemque eorum audire debere judicat cui cuncta subjecta sunt. Nisi enim essent angeli qui possent interesse vivorum et mortuorum locis, non dixisset Dominus Jesus: Contigit autem mori inopem illum, et deferri 257 ab angelis in sinum Abrahae (Luc. XVI, 22) . Possunt etiam spiritus mortuorum aliqua quae hic aguntur, et quae necessarium est eos nosse 258 , non solum praesentia et praeterita, verumetiam futura, spiritu Dei revelante, cognoscere; sicut non omnes homines, sed prophetae, dum hic viverent, cognoscebant: nec ipsi omnia, sed quae illis esse revelanda Dei providentia judicabat » (S. Aug., De Cura pro mort., cap. 15) .
 
 ### CAPUT XXX. Utrum possint mortui viventium oculis apparere.
 
 
-[0491D] {#pl.96.0491d}
+[491D] {#pl.96.491d}
 CAPUT XXX. Utrum possint mortui viventium oculis apparere.
 Ex hoc praedictus doctor sic ait: « Mitti ad vivos aliquos ex mortuis, sicut e contrario Apostolus ex vivis in paradisum raptus est, divina testatur Scriptura. Nam Samuel propheta defunctus vivo regi Sauli etiam futura praedixit. Quamvis nonnulli, non ipsum fuisse, nec potuisse 259 magicis artibus evocari, sed aliquem spiritum tam malis operibus congruentem illius existiment similitudinem figurasse, cum liber Ecclesiasticus, quem Jesus filius Sirach scripsisse traditur 260 , et propter eloquii similitudinem nonnullam Salomonis pronuntiatur, contineat in laude patrum, quod Samuel et mortuus 261 prophetaverit (Eccli. XLVI, 24) . Sed si et huic libro ex Hebraeorum, quia in eo non est, canone 262 contradicitur; quid de Moyse dicimus, qui certe et in Deuteronomio mortuus (Deut. XXXIV, 5) , et in Evangelio cum Elia, qui mortuus non est, legitur apparuisse viventibus I (Matth. XVII, 3) ? (Aug., ubi supra) .
 
 ### CAPUT XXXI. Quod non impiorum, sed sanctorum animae tantum sciant quid possit a viventibus agi.
 
 
-[0492B] {#pl.96.0492b}
+[492B] {#pl.96.492b}
 CAPUT XXXI. Quod non impiorum, sed sanctorum animae tantum sciant quid possit a viventibus agi.
 Credendum omnino est quod sicut viventes mortuorum gestis interesse non possunt, ita a defunctis causae viventium nesciantur. Quam tamen ignorantiam sanctorum animae non patiuntur 263 , quae videntem omnia Deum sciunt, et scientem omnia contemplantur. Nam et beatus Gregorius in libris Moralium, loco illo quo testimonium illud de verbis Job tractare coepit 264 , ubi ait: Sive nobiles fuerint filii ejus, sive ignobiles, non intelligit (Job. XIV, 21) , ita definiens, ait: « Sicut enim hi qui adhuc vivunt mortuorum animas quo loco habeantur ignorant, ita mortui vita in carne viventium qualiter postea disponatur 265 nesciunt. Quia et vita spiritus longe distat a vita carnis; et sicut corporea et incorporea diversa sunt genere 266 , ita etiam distincta cognitione. Quod tamen de animabus sanctis sentiendum non est, quia quae intus omnipotentis Dei miram 267 claritatem vident, nullo modo credendum est quia sit aliquid 268 quod ignorent. Sed carnales quique quia amorem praecipue filiis impendunt, hoc eos beatus Job nescire post mortem 269 asserit, quod hic vehementer amaverunt, ut sive nobiles, sive ignobiles sint filii, nesciant, quorum eos semper cura fatigabat » (S. Greg., Moral. lib. XII, cap. 21, in Job XIV, 21) .
 
 ### CAPUT XXXII. Utrum post adventum Christi ad inferos, ex quo sanctis reseratum est iter ad coelos, aspicere valeant aut boni malos in dolore, aut mali bonos in requie constitutos.
 
 
-[0492C] {#pl.96.0492c}
+[492C] {#pl.96.492c}
 CAPUT XXXII. Utrum post adventum Christi ad inferos, ex quo sanctis reseratum est iter ad coelos, aspicere valeant aut boni malos in dolore, aut mali bonos in requie constitutos.
 
 
-[0492D] {#pl.96.0492d}
+[492D] {#pl.96.492d}
 Ecce, Luca 270 evangelista testante, didicimus quod mortuo divite illo, et sepulto in inferno, paupere quoque illo Lazaro in sinu Abrahae in requie constituto, et dives in inferno collocatus Abraham vel Lazarum 271 pauperem viderit, et Abraham divitem illum positum in tormentis aspexerit 272 (Luc. XVI) . Et haec siquidem ante adventum Christi ad inferos facta esse accepimus. Caeterum cum Dominus et Salvator noster, pro omnibus 273 moriens, ad inferna anima sola descendit, patriarchis, qui in locis inferi tenebantur, coelestis paradisi januam reseravit. Quia ergo ita est, quod illos et de inferis eruit, et in coelesti regione locavit, non immerito quaeritur utrum modo Abraham caeterique sancti de illo loco coelestis paradisi, quo resurgente Christo locati sunt, possint ita videre impiorum animas in inferno, sicut de loco illo, unde moriente Christo educti sunt, facere poterant? Hanc siquidem quaestionem sicut modo hic a me videtur proponi, occupato mihi diversis negotiorum tumultibus, ubi legerim non facile 274 occurrit. Hoc unum tantum de hac re in homiliis papae Gregorii legisse me recolo, ubi ait: « Credendum est quod, ante retributionem extremi judicii, injusti in requie quosdam justos aspiciant, ut eos videntes et conspicientes in gaudio, non solum de suo supplicio, sed et de illorum bono crucientur. Justi vero in requie positi in tormentis semper intuentur 275 injustos, ut inde eorum crescat gaudium, quia malum conspiciunt quod misericorditer evaserunt, tantoque majores ereptori suo gratias referunt, quanto vident in aliis quod ipsi perpeti, si essent 276 relicti, potuerunt. Nec illam tantae beatitudinis claritatem apud electorum animas 277 fuscat aspecta poena reproborum, quia ubi jam compassio miseriae non erit, minui procul dubio beatorum laetitia non valebit. Quid autem mirum, si dum justi injustorum tormenta conspiciunt, hoc eis veniet in obsequia gaudiorum 278 , quando in pictura niger color substernitur, ut albus vel rubeus clarior videatur? Et quamvis eis sua gaudia ad perfruendum plene sufficiant, mala tamen reproborum absque dubio semper aspiciunt; quia qui creatoris sui claritatem vident, nihil in creatura agitur quod videre non possint » (S. Greg., lib. II in Evang., hom. 40, n. 8) .
 
 ### CAPUT XXXIII. Contra eos qui dicunt quod nulla sit animae vita post mortem.
 
 
-[0493C] {#pl.96.0493c}
+[493C] {#pl.96.493c}
 CAPUT XXXIII. Contra eos qui dicunt quod nulla sit animae vita post mortem.
 
 
-[0493D] {#pl.96.0493d}
+[493D] {#pl.96.493d}
 Cassianus ait: « Qui mortui sunt corpore Dominum spiritu benedicunt, atque collaudant, secundum illud: Benedicite Dominum, spiritus et animae justorum (Dan. III, 86) , et omnis spiritus laudet Dominum (Psal. CL, 6) . Et in Apocalypsi Joannis animae occisorum non solum laudare Deum, sed etiam interpellare dicuntur (Apoc. IV) . In Evangelio quoque evidentius Dominus ad Saducaeos: Non legistis, inquit, quod dictum est a Deo, dicente vobis: Ego sum Deus Abraham, et Deus Isaac, et Deus Jacob? Non est Deus mortuorum, sed vivorum; omnes enim ei vivunt (Matth. XXII, 31, 32; Exod. III, 6) . De quibus et Apostolus: Propter quod, inquit, non confunditur Deus vocari Deus eorum, paravit enim illis civitatem sanctam » (Hebr. XI, 16) (Joan. Cass., collat. 1, c. 14) . Beato quoque Augustino caeterisque doctoribus id asserentibus multis locis et multiplicibus libris, unum praedicti viri memorabo exemplum, quo hujusmodi roboretur assertio. Fratrem quemdam Gennadium medicum sibi notissimum atque clarissimum refert apud Carthaginem fuisse, quem erga pauperum curam impigra misericordia facillimoque animo benignissimum fuisse testatur: qui tamen Gennadius dubitabat utrum esset alia vita 279 post mortem. « Hujus igitur mentem et opera misericordiae quoniam Deus nullo modo desereret, apparuit illi in somnis conspicuus juvenis et dignus, eique dixit: Sequere me. Qui dum sequeretur 280 , venit ad quamdam civitatem, ubi audire coepit a dextra parte 281 sonos suavissimae cantilenae ultra solitam notamque suavitatem. Tunc illo intento quidnam esset, hymnos dixit esse beatorum atque sanctorum. A sinistra autem parte quid se vidisse retulerit, non satis memini. Evigilavit, et somnium fugit 282 , tantumque de illo quam de somnio cogitavit. Alia vero nocte, ecce idem ipse juvenis eidem rursus apparuit, atque ab illo utrum cognosceretur interrogavit. Respondit, quod eum bene pleneque cognosceret. Tunc ille quaesivit ubi se nosset. Nec memoriae defuit quod iste eidem responderet 283 , totumque visum illud, hymnosque sanctorum, ad quos eo duce venerat, qua recordabatur facilitate narravit 284 . At ille percunctatus est utrumnam id quod viderat in somnis vidisset an vigilans? Respondit: In somnis. At ille homini: Bene, inquit, recolis: in somnis illa vidisti 285 ; sed etiam nunc in somnis te videre scias. Haec cum audisset iste, ita esse credidit, atque id responsione firmavit. Tunc qui hominem docebat, adjecit et ait: Ubi est modo corpus tuum? Ille respondit: In cubiculo et in lectulo meo. Scisne, inquit ille, in eodem corpusculo esse illigatos et clausos oculos tuos 286 ? Ille respondit: Scio. Tunc ille: Qui sunt ergo isti oculi quibus me vides? Ad hoc iste non inveniens quid responderet, obticuit. Cui haesitanti ille quod his interrogationibus docere moliebatur aperuit continuo. Sicut 287 , inquit, isti oculi carnis tuae utique in dormiente atque in lectulo jacente nunc vacant, nec aliquid modo operantur, et tamen sunt isti quibus me intueris, et ista uteris visione, ita cum defunctus fueris, nihil agentibus oculis carnis tuae, vita tibi inerit qua vivas, sensusque quo sentias. Cave jam deinceps ne dubites vitam esse post mortem. Ita sibi homo fidelis ablatam dicit hujus rei dubitationem » (S. Aug., Epist. ad Evod. 159, in edit. Paris. S. Maur.) .
 
 ### CAPUT XXXIV. Contra eos quibus parum videtur quod anima post mortem carnis in quadam corporali similitudine laeta quaedam videat, vel tristia sentiat. Et quod expressiora sint ibi laeta vel tristia, quam hic videri possunt per somnium ab animo.
 
 
-[0495A] {#pl.96.0495a}
+[495A] {#pl.96.495a}
 CAPUT XXXIV. Contra eos quibus parum videtur quod anima post mortem carnis in quadam corporali similitudine laeta quaedam videat, vel tristia sentiat. Et quod expressiora sint ibi laeta vel tristia, quam hic videri possunt per somnium ab animo.
 
 
-[0495B] {#pl.96.0495b}
+[495B] {#pl.96.495b}
 Quamvis non sint corporalia visa, sed similia corporalibus, quibus animae corporibus exutae afficiuntur, seu bene, seu male, cum et ipsae animae corporibus suis similes 288 sibimet appareant, sunt tamen et vera laeta, et vera molesta, facta de substantia spirituali 289 . Nam et in somnis magnum interest 290 utrum in laetis an in tristibus simus. Unde in rebus quas concupierant constituti, se evigilasse doluerunt plurimi, et rursus gravibus terroribus atque cruciatibus exagitati atque vexati, cum expergefacti essent, dormire timuerunt, ne in eadem mala revocarentur. Et utique non est dubitandum quod expressiora sunt illa quae in inferno dicuntur esse, atque ideo vehementius sentiantur 291 . Nam et qui subtracti sunt sensibus corporis, minus quidem quam si omnino morerentur, sed tamen amplius quam si dormirent, expressiora se vidisse narraverunt quam si somnia somniassent 292 .
 
 ### CAPUT XXXV. Quid remunerationis habere credantur animae defunctorum, ante resurrectionis illius ultimum tempus.
 
 
-[0495C] {#pl.96.0495c}
+[495C] {#pl.96.495c}
 CAPUT XXXV. Quid remunerationis 293 habere credantur animae defunctorum, ante resurrectionis illius ultimum tempus.
 Animae beatorum mox ut de hujus corporis domicilio exeunt, donec veniant ad resurrectionis illius ultimum tempus, jucunditate 294 spiritus perfruuntur, attestante Joanne de animabus occisorum propter verbum Dei, et dicente: Datae sunt illis singulae stolae albae (Apoc. VI, 11) . Haec ergo prima stola est quietis et jucunditatis, qua post mortem carnis anima tantum perfruitur; secunda illa erit, cum recepto corpore de animae et carnis immortalitate laetabitur.
 
 ### CAPUT XXXVI. Quod post depositionem corporis hujus statim videatur a sanctis spiritibus Deus.
 
 
-[0495D] {#pl.96.0495d}
+[495D] {#pl.96.495d}
 CAPUT XXXVI. Quod post depositionem corporis hujus statim videatur a sanctis spiritibus Deus.
 Beatissimus Cyprianus, doctor clarus, et magister mirificus 295 , ad Fortunatum scribens de exhortatione martyrii, inter caetera sic dicit (Cap. 12, circa fin.) : « Quanta est dignitas, et quanta securitas, exire hinc laetum, exire inter pressuras et angustias gloriosum, claudere in momento oculos, quibus homines videbantur et mundus, et aperire eosdem statim, ut videatur Deus et Christus? Tanta felicitas migrandi 296 , quanta velocitas. Repente terris subtraheris, ut in regnis coelestibus reponaris. Haec oportet mente et cogitatione complecti, et die ac nocte 297 meditari. » Tanti ergo doctoris exhortatione instructi, veraciter tenere debemus quod nequaquam post mortem visione Dei fraudabimur, sed eo cum laetitia perfruemur, si hic in beneplacitis sibi actibus vixerimus.
 
 ### CAPUT XXXVII. Quod etiam modo sanctorum animae jam cum Christo in coelis regnent.
 
 
-[0496A] {#pl.96.0496a}
+[496A] {#pl.96.496a}
 CAPUT XXXVII. Quod etiam modo sanctorum animae jam cum Christo in coelis regnent.
 
 
-[0496B] {#pl.96.0496b}
+[496B] {#pl.96.496b}
 Sanctus Augustinus definitione certissima cupiens docere quod non solum martyrum sed electorum animae fidelium jam modo cum Christo regnent in coelis, de Apocalypsi Joannis testimonium illud ponit, ubi legitur quod animae occisorum propter testimonium Jesu, et propter verbum Dei, regnent cum Christo mille annis (Apoc. XX, 4) : animae scilicet martyrum, nondum sibi corporibus redditis. Quod ne aliquis putaret quod tantum martyrum, non etiam caeterorum fidelium, animae cum Christo regnarent, subjunxit idem doctor: « Neque enim piorum animae mortuorum separantur 298 ab Ecclesia, quae nunc est etiam regnum Dei 299 : alioqui nec ad altare fieret memoria eorum in communicatione corporis Christi. Nec aliquid prodesset ad ejus baptismum in periculis currere, ne sine illo 300 finiatur haec vita: nec ad reconciliationem poenitentia valeret, si forte per impudentiam malamve conscientiam 301 quisque ab eodem corpore separatus est. Cur enim fiunt ista, nisi quia fideles, etiam defuncti, sunt membra ejus? Quamvis ergo cum suis corporibus nondum sint, jam tamen eorum animae regnant cum illo » (De Civ. Dei, lib. XX, c. 9, n. 2) . Nunc 302 et quotidie desiderant duplicationem beatitudinis, quam accepturi sunt post, et ipsa eorum desideria clamoris eorum quodammodo sunt verba, quibus Deum imprecantur, ut exstinctorum corporum resurrectionem recipiant. Magnus quippe eorum clamor, magnum est desiderium. Tanto enim minus quisque clamat, quanto minus desiderat: et tanto majorem vocem in aurem Dei exprimit, quanto se in ejus desiderium plenius fundit. Si enim desiderium quodammodo sermo non esset, Propheta non diceret: Desiderium cordis eorum exaudivit auris tua (Psal. IX, 38) . Quibus sanctis animabus jam datae sunt singulae stolae albae, id est, ipsa illa beatitudo patriae coelestis 303 , in qua nunc gaudentes exsultant, dictumque est eis: Requiescite tempus adhuc modicum, donec impleatur numerus conservorum et fratrum nostrorum 304 (Apoc. VI, 11) . Desiderantibus igitur animabus Requiescite tempus adhuc modicum dicere, est inter ardorem sancti desiderii ex ipsa sua praesentia eis Deum solatium consolationis aspirare. Regnum tamen animarum eorum jam, ut diximus, cum illo est nunc, dum isti mille anni decurrunt. Unde et in eodem libro alibi legitur: Beati mortui qui in Domino moriuntur: amodo enim jam dicit Spiritus ut requiescant a laboribus suis, nam opera eorum sequuntur eos. Regnat itaque cum Christo nunc primum Ecclesia in vivis et mortuis. Propterea enim, sicut dicit Apostolus (Rom. XIV, 9) , mortuus est Christus, ut et vivorum et mortuorum dominetur. Sed ideo martyrum tantum animas 305 Joannes commemoravit, quia ipsi praecipue regnant mortui, qui usque ad mortem pro veritate 306 certarunt. Sed a parte totum, etiam caeteros mortuos intelligimus pertinentes ad Ecclesiam, 307 quae est regnum Christi.
 
 
-[0498A] {#pl.96.0498a}
+[498A] {#pl.96.498a}
 Explicit liber secundus.
 
 ### INCIPIT LIBER TERTIUS. DE IPSA RESURRECTIONE.
@@ -572,28 +571,28 @@ INCIPIT LIBER TERTIUS. DE IPSA RESURRECTIONE.
 ### CAPUT PRIMUM. Quod tempus et diem judicii nullus hominum noverit.
 
 
-[0497] {#pl.96.0497}
+[497] {#pl.96.497}
 CAPUT PRIMUM. Quod tempus et diem judicii nullus hominum noverit.
 
 
-[0497B] {#pl.96.0497b}
+[497B] {#pl.96.497b}
 Judicii tempus vel diem Dominus nobis esse voluit incognitum. Sic enim interrogantibus se de ultimo die discipulis, atque dicentibus: Quod signum adventus tui erit, et consummationis saeculi? respondisse eumdem Dominum legimus: De die autem illa et hora nemo scit, neque angeli in coelo, neque Filius, nisi Pater solus (Marc. XIII, 32) . Quanquam hoc ipsum quod se dicit nescire, non arbitrandus est hoc ipsum Filius ignorasse, sed quod sic sciat, ut nolit aliis dicere. Nam dum dicit ipse Dominus per prophetam: Dies ultionis in corde meo (Isai. LXIII, 4) , indicat se quidem scire, sed nolle aliis indicare.
 
 ### CAPUT II. Utrum specialis locus esse credatur ubi judicium a Domino agetur.
 CAPUT II. Utrum specialis locus esse credatur ubi judicium a Domino agetur.
 
 
-[0497C] {#pl.96.0497c}
+[497C] {#pl.96.497c}
 Quid ex hoc 308 in aliis legerim, non facile mihi occurrit: hoc tamen Joel propheta vaticinante 309 didicimus, quod in valle Josaphat omnes gentes a Domino tempore judicii 310 congregandae sunt. Sic enim idem sanctus propheta ait: In diebus illis et in tempore illo, cum convertero captivitatem Judae et Jerusalem, congregabo omnes gentes, et deducam eas 311 in vallem Josaphat, et disceptabo cum eis ibi (Joel. III, 1, 2) . Sed haec prophetae verba quomodo beatus Hieronymus sentiat, audiamus, ut ex illius verbis locus iste Josaphat, quo judicium dicitur agitari, utrum proprie an figuraliter intelligi debeat, melius lector 312 agnoscat. Dicit enim beatus Hieronymus ( In hunc Joelis locum, quamvis non iisdem verbis ). Josaphat interpretatur 313 Domini judicium. Hoc ergo est quod dicit: Quando misertus fuero eorum, hoc est, qui mei nominis confessione censentur, tunc omnes adversarios meos deducam in vallem Josaphat, hoc est, in vallem judicii. Omnes autem gentes, aut omnes 314 designat incredulas nationes, aut omnes daemones dicit, quia sic idem doctor in eodem tractationis subsequitur opere: Isti tales, id est, quos aut incredulas nationes, aut daemones dicit, non judicabuntur in montibus, non in campestribus, sed in profundo et deorsum, ut solum locus 315 ipse judicii pro poena sit.
 
 ### CAPUT III. Quod nullus noverit hominum, per quot dies futurum illud judicium extendatur.
 
 
-[0498B] {#pl.96.0498b}
+[498B] {#pl.96.498b}
 CAPUT III. Quod nullus noverit hominum, per quot dies futurum illud judicium extendatur.
 
 
-[0498C] {#pl.96.0498c}
+[498C] {#pl.96.498c}
 « Quod in confessione ac professione tenet omnis Ecclesia Dei, Christum de coelo 316 esse venturum ad vivos et mortuos judicandos (ut ait beatissimus Augustinus), 317 hunc ultimi judicii diem dicimus, id est, novissimum tempus. Nam per quot dies futurum judicium 318 extendatur, incertum est » (D. Aug., de Civitat. Dei, lib. XX, cap. 1, num. 2) .
 
 ### CAPUT IV. De terrore adventus Christi, et quod in ea forma qua judicatus est, in ipsa ad judicium veniet, et judicium agitabit.
@@ -603,21 +602,21 @@ CAPUT IV. De terrore adventus Christi, et quod in ea forma qua judicatus est, in
 ### CAPUT V. Quod praeeunte cruce Christus ad judicium veniet, et quod eadem crux angelorum humeris, de coelo Christo descendente, portabitur.
 
 
-[0499B] {#pl.96.0499b}
+[499B] {#pl.96.499b}
 CAPUT V. Quod praeeunte cruce Christus ad judicium veniet, et quod eadem crux angelorum humeris, de coelo Christo descendente, portabitur.
 Joannes Chrysostomus liquidissime hanc quaestionem ventilans, ita definiens dicit ( Homilia prima de Cruce et Latrone ): « Videamus quomodo cum cruce sua veniet Christus, necessarium enim est hoc ipsum ostendere. Si dixerint, inquit, 326 Ecce in promptuariis est Christus, ecce in solitudine, nolite credere (Matth. XXIV, 26) , de secunda praesentia gloriae suae dicens propter pseudo-christos, et propter falsos prophetas, 327 et propter Antichristum, ne quis errore praeventus in falsum incidat christum. Quoniam Christi Salvatoris adventum praeveniet Antichristus, ideo sollicite praecavendum est, ne quis pastorem quaerens, lupum inveniat. Ob hoc praedico tibi unde dignoscas veri Pastoris adventum. Hoc dedit signum: haec enim fuit voluntas ejus, ut primus adventus latenter fieret, et quaereret quod perierat; secundus vero adventus non ita, sed simpliciter ait: Quemadmodum, inquit, fulgur exiens 328 ab oriente apparet in occidente, ita erit adventus Filii hominis (Ibid., 27) . 329 Subito omnibus apparebit, nec erit indigens quisquam interrogare, sive hic, sive illic est Christus. Quemadmodum enim fulgur cum emicuerit, non egemus interrogare si facta sit coruscatio; ita cum revelatio praesentiae eius effulserit, non indigebimus interrogare 330 an venerit Christus. Sed quod quaeritur, si cum cruce veniet (nec enim praemissae expositionis oblitus sum), audi igitur subsequentia. Tunc, inquit, quando venturus est, sol obscurabitur, et luna non dabit lumen suum (Ibid., 29) . Tanta enim erit eminentia splendoris in Christo, ut etiam clarissima coeli luminaria abscondantur prae fulgore divini luminis. Tunc et stellae cadent, quando 331 apparuerit signum Filii hominis in coelo (Ibid., 29, 30) . Considerasti quanta sit virtus 332 sanctae crucis? Sol obscurabitur, luna non dabit lumen suum: crux vero fulgebit, et obscuratis luminaribus coeli, dilapsisque sideribus, 333 sola radiabit, ut discas quoniam crux sole et luna praeclarior est, quorum splendorem divino illustrata splendore superabit. Et quemadmodum ingrediente rege in civitatem, exercitus 334 praecedit ferens signa et vexilla regalia, 335 et ambitus praeparationis armisonae annuntiat regis introitum; ita Domino descendente de coelis, praecedet exercitus angelorum atque archangelorum, qui signum illud triumphale crucis vexillum sublimibus humeris praeferentes, divinum regis coelestis ingressum terris trementibus nuntiabunt. » Idem doctor post aliqua sic repetit: « Sed quare crux apparebit tunc, et quam ob causam in ejus praelatu Dominus adveniet, 336 perspicuum est: ut agnoscant consilium iniquitatis suae, qui Dominum majestatis crucifixerunt. Per hoc enim signum impudens Judaeorum redarguitur 337 mendacium vel impietas. Et quoniam propter hoc ipsum habens crucem veniet, audi ipsum in Evangelio protestantem: Quia tunc plangent omnes tribus terrae (Matth. XXIV, 30) , videntes accusatorem suum ipsam crucem, et ipsa arguente cognoscent peccatum suum sero, et frustra fatebuntur impiam caecitatem. Quid autem miraris, si crucem afferens veniet, ubi et ipsa vulnera tunc ostendet? Quoniam videbunt, inquit, in quem compunxerunt » (Joan. XIX, 37) .
 
 ### CAPUT VI. De terrore visionis diaboli, cum sublatus fuerit, ut ad judicium adducatur.
 
 
-[0500C] {#pl.96.0500c}
+[500C] {#pl.96.500c}
 CAPUT VI. De terrore visionis diaboli, cum sublatus fuerit, ut ad judicium adducatur.
 Cum sublatus fuerit diabolus ut damnetur, multi electi, qui in corpore inveniendi sunt, Domino ad judicium veniente, metu concutiendi sunt, videntes tali sententia impium esse punitum. Quo terrore purgandi sunt, quia si quid eis ex corpore adhuc peccati remanserit, metu ipso quo diabolum damnari conspicient, purgabuntur. Hinc est quod 338 ait Job: Cum sublatus fuerit, timebunt angeli, et 339 territi purgabuntur (Job XLI, 16) : angelos videlicet sanctos quosque atque electos volens intelligi.
 
 ### CAPUT VII. Quod Christus ad judicium veniens, mitis justis, et terribilis apparebit injustis.
 
 
-[0501A] {#pl.96.0501a}
+[501A] {#pl.96.501a}
 CAPUT VII. Quod Christus ad judicium veniens, mitis justis, et terribilis apparebit injustis.
 Redemptor humani generis cum apparuerit, et mitis erit justis, et terribilis injustis. Quem enim mansuetum aspiciunt electi, hunc pavendum atque terribilem conspiciunt reprobi. Sed hunc ideo electi terribilem non videbunt, quia modo terrorem illius considerare non desinunt. Et ideo reprobi terribilem illum conspicient, quia modo ultimi illius judicii postponunt terrorem, et, quod est pejus, quasi securi in suis faecibus jacent.
 
@@ -625,27 +624,27 @@ Redemptor humani generis cum apparuerit, et mitis erit justis, et terribilis inj
 CAPUT VIII. Quod Christum in carne ad judicium venientem justi et injusti carneis oculis sint visuri.
 
 
-[0501B] {#pl.96.0501b}
+[501B] {#pl.96.501b}
 Christus Dei Filius cum ad judicium venerit faciendum, omnes pariter humanitatem ejus justi et injusti visuri sunt. Divinitatem tamen ejus injusti non videbunt, quae tantum justis videnda promittitur. Nam quod ab injustis divinitas ejus non videatur, testatur Isaias qui dicit: Tollatur impius, ne videat 340 majestatem Dei (Isai. XXVI, 10) . Ex quo apertissime patet quod reprobi tunc humanitatem 341 ejus utique in qua judicatus est videbunt ut doleant; divinitatem vero non videbunt, ne gaudeant. Quibus enim divinitas ostenditur, utique 342 ad gaudium demonstratur.
 
 ### CAPUT IX. Quod non Pater, sed tantum Filius ad judicium faciendum venturus esse credatur.
 CAPUT IX. Quod non Pater, sed tantum Filius ad judicium faciendum venturus esse credatur.
 
 
-[0501C] {#pl.96.0501c}
+[501C] {#pl.96.501c}
 Ait ex hoc beatissimus Augustinus (In Joan. Evang. cap. V, tract. 19, num. 16) : « Neque enim ad judicium vivorum et mortuorum Pater venturus est, nec tamen recedet a Filio Pater. Quo ergo modo non ipse venturus est? Quia ipse non videbitur in judicio: Videbunt in quem 343 compunxerunt (Joan. XIX, 37) . Forma illa erit judex, quae stetit sub judice; illa judicabit quae judicata est. Judicata est enim inique, judicabit juste. » Nam et cum in propheticis Scripturis Dominus legitur 344 ad judicium esse venturus, etsi ejus persona sub alia distinctione patenter ponatur, tantummodo propter ipsum judicium Christus debet intelligi; quia etsi Pater judicabit, 345 per Filium judicabit. Nam ipse per suae praesentiae manifestationem non judicat quemquam, sed omne judicium dedit Filio (Joan. V, 22) ; quia manifestabitur homo judicaturus, sicut homo est judicatus.
 
 ### CAPUT X. Quod non pertineat ad hanc vitam, cum Christus vivos et mortuos judicaturus de coelo descenderit.
 
 
-[0501D] {#pl.96.0501d}
+[501D] {#pl.96.501d}
 CAPUT X. Quod non pertineat ad hanc vitam, cum Christus vivos et mortuos judicaturus de coelo descenderit.
 Non est consequens ut ad hanc vitam pertinere credamus, cum Christus 346 de coelo ad judicandos vivos et mortuos descenderit, et judex hominibus apparuerit manifestus. Nam juxta praefixam beati Augustini sententiam, quod de Christo profitemur futurum, quoniam de coelo venturus est vivos et mortuos judicaturus, non pertinet ad vitam nostram quae hic 347 geritur, quia nec in rebus ejus gestis est, sed in fine saeculi gerendis. Ad hoc pertinet quod secutus Apostolus adjunxit: Cum Christus apparuerit vita nostra, tunc et vos apparebitis cum ipso in gloria (Col. III, 4) . Vivos autem et mortuos, cum venerit, judicabit, quia et justi, qui utique vivunt, et injusti, qui merito mortui appellantur, ab illo utique judicandi sunt: sive ut vivos intelligamus quos hic nondum mortuos, sed adhuc in ista carne viventes ejus 348 invenerit adventus; mortuos autem, qui de corpore priusquam veniat exierunt, vel exituri sunt.
 
 ### CAPUT XI. De sedibus judicantium.
 
 
-[0502B] {#pl.96.0502b}
+[502B] {#pl.96.502b}
 CAPUT XI. De sedibus judicantium.
 Sedes dicimus quas Graeci thronos appellant: thronos autem Graeci 349 sedes dicunt. Sancti ergo, quamlibet ipsi sint sedes Dei, juxta quod scriptum est: Anima justi sedes est sapientiae (Sap. VII) , ipsi tamen sedes habebunt, in quibus Christo judicante sessuri sunt, juxta illud quod ipsa Veritas ait: Vos qui secuti estis me, in regeneratione cum sederit Filius hominis in sede majestatis suae, sedebitis et vos super sedes duodecim, judicantes duodecim tribus Israel (Matth. XIX, 28) .
 
@@ -653,7 +652,7 @@ Sedes dicimus quas Graeci thronos appellant: thronos autem Graeci 349 sedes dicu
 CAPUT XII. De his qui cum Domino ad judicandum sessuri sunt.
 
 
-[0502C] {#pl.96.0502c}
+[502C] {#pl.96.502c}
 Luce clarius constat quod omnes sancti qui perfecte mundum reliquerunt, cum Domino residentes, caeteros judicabunt. Tunc quoque implebitur illud quod legitur in divinis Litteris: Nobilis in portis vir ejus, quando 350 sederit cum senatoribus terrae (Prov. XXXI, 23) .
 
 ### CAPUT XIII. Quod in praenominatis a Christo duodecim sedibus non solum duodecim apostoli sessuri sint, sed omnis perfectorum numerus, qui in duodenarium numerum partiuntur.
@@ -663,7 +662,7 @@ Sanctus Augustinus ita ex hoc in suis tractatibus dicit (De Civit. Dei, lib. XX,
 ### CAPUT XIV. De ultima resurrectione corporum humanorum.
 
 
-[0503B] {#pl.96.0503b}
+[503B] {#pl.96.503b}
 CAPUT XIV. De ultima resurrectione corporum humanorum.
 Resurrecturam carnem omnium quicunque nati sunt hominum atque nascentur, et mortui sunt et morientur, nullo modo debet dubitare omnis qui veraciter Christianus est, dicente Domino: Amen, amen dico vobis, quia venit hora quando mortui qui in monumentis sunt audient vocem Filii Dei; et procedent qui bona fecerunt in resurrectionem vitae; qui vero mala, in resurrectionem judicii (Joan. V, 25) .
 
@@ -671,145 +670,145 @@ Resurrecturam carnem omnium quicunque nati sunt hominum atque nascentur, et mort
 CAPUT XV. Quod septimo angelo tuba canente, in ictu oculi erit resurrectio mortuorum.
 
 
-[0503C] {#pl.96.0503c}
+[503C] {#pl.96.503c}
 355 B. Hieronymus quorumdam de resurrectione disputantium sententias in epistola sua, quam ad Minervum scripsit, asserens, ita dicit: « Quaerimus cur de novissima tuba mortuos scripserit Apostolus resurrecturos (I Cor. XV, 52) . Quando enim novissima dicitur, utique aliae praecesserunt. In Apocalypsi Joannis (Cap. XI) septem angeli describuntur cum tubis, et unoquoque clangente, primo videlicet, secundo, et tertio, quartoque, et quinto, et sexto, quid per singulos actum sit, indicatur. Novissimo autem, id est septimo, claro tubae strepitu personante, 356 mortui suscitantur, corpora, quae prius habuerant corruptibilia, incorruptibilia recipientes. » Pro eo tamen quod de resurrectione mortuorum ait Apostolus, omnes resurrecturos esse in momento, in ictu oculi, in novissima tuba, « tanta (ut ait idem doctor) celeritate fiet resurrectio mortuorum, ut vivi quos in corporibus suis consummationis tempus invenerit, mortuos de inferis resurgentes praevenire non valeant. Quando enim dicit, in puncto temporis, et in motu oculi atque momento futuram omnium resurrectionem, cunctam primae et secundae resurrectionis excludit fabulam, ut alii primi, alii novissimi resurrecturi esse credantur. » Item post aliqua idem dicit: « Hoc sentire debemus, quod quomodo levis pluma, 357 aut tenue siccumque folium vento flatuque raptatur, et de terra ad sublime 358 transfertur; sic ad oculum et nutum Dei omnium mortuorum corpora movebuntur, parata ad adventum judicis. »
 
 ### CAPUT XVI. Quod ad omnes homines pertineat resurrectio, immutatio vero tantum ad sanctos.
 
 
-[0504A] {#pl.96.0504a}
+[504A] {#pl.96.504a}
 CAPUT XVI. Quod ad omnes homines pertineat resurrectio, immutatio vero tantum ad sanctos.
 Ecce dicit Apostolus: Canet tuba, et mortui 359 resurgent, et nos immutabimur (I Cor. XV, 52) . Sed non sicut bonorum et malorum generalis est omnium resurrectio, ita communis credenda est immutatio. Nam, juxta quod beatus Augustinus, Hieronymus, Julianus Pomerius caeterique testantur, resurrectio communis erit omnibus bonis et malis, immutatio vero solis danda est justis, quae utique glorificationem insinuat aeternae beatitudinis.
 
 ### CAPUT XVII. Quod non aerium corpus, sed caro quam gerimus, sine ulla corruptione resurget.
 
 
-[0504B] {#pl.96.0504b}
+[504B] {#pl.96.504b}
 CAPUT XVII. Quod non aerium corpus, sed caro quam gerimus, sine ulla corruptione resurget.
 Nullo modo audiendi sunt, qui pro carne nescio quod corpus resurrecturum fabulantur 360 aerium. Sed, juxta sacrae historiae veritatem, in hoc quod quisque vivit, resurrecturus est corpore. Nam, ut caeteros taceam, egregii praeceptoris nostri Eugenii, 361 Toletanae sedis antistitis, breviter haec verba retexam: « Resurrectionem autem carnis verissime confitemur, non, ut quidam delirant, ut in aeria vel qualibet alia carne resurgamus, sed in hac qua sumus, 362 in hac qua etiam pro recte factis coronam, aut pro male gestis unusquisque merebitur recipere poenam. »
 
 ### CAPUT XVIII. Quomodo spiritualia corpora tunc habere credantur, cum futura corpora non spiritus, sed corpora verissime approbentur.
 
 
-[0504C] {#pl.96.0504c}
+[504C] {#pl.96.504c}
 CAPUT XVIII. Quomodo spiritualia corpora tunc habere credantur, cum futura corpora non spiritus, sed corpora verissime approbentur.
 Resurgent sanctorum corpora sine ullo vitio, sine ulla deformitate, 363 sine ulla corruptione, vel oneris difficultate. In quibus tanta facilitas, quanta felicitas erit. Propter quod spiritalia dicta sunt, cum procul dubio corpora futura 364 non spiritus sint. Sed sicut nunc corpus animale dicitur, quod tamen corpus non anima est; ita tunc spiritale corpus erit, corpus tamen, non spiritus erit.
 
 ### CAPUT XIX. De qualitate corporum quae in resurrectione futura sunt.
 
 
-[0504D] {#pl.96.0504d}
+[504D] {#pl.96.504d}
 CAPUT XIX. De qualitate corporum quae in resurrectione futura sunt.
 « Qualitas eorum corporum, ut ait Julianus Pomerius ( De animae origine ), quam miseri vel beati recipient, aequaliter quidem incorruptibilis et immortalis erit; sed eorum ipsorum qui recepturi sunt loca vel merita incomparabiliter diversa erunt, et a se invicem longe distantia. Unde dicit Apostolus: Omnes quidem resurgemus, sed non omnes immutabimur (I Cor. XV, 51) . Quod enim dicit: Omnes quidem resurgemus, unam tantum resurrectionem omnium hominum signat, ut omnia hominum corpora, una incorruptione, una immortalitate donata, aut in supplicio, aut in praemio, possint esse perpetua. Ac per hoc omnes et simul resurrecturi credendi sunt; sed impii ad supplicium, peccatores ad illud finale judicium, et sancti omnes ad praemium. Igitur corpora miserorum non sic immortalia et incorruptibilia erunt, ut quia corrumpi aut mori non poterunt, nullum sensum doloris admittant; sed ut, in aeternis cruciatibus constituta, summus dolor nec corrumpat cruciando, nec perimat. Ac sic ad hoc caro immortalis cum sua anima condemnata vivit, ut sentiat; sentit, ut doleat; dolet, ut meritis suis digna recipiat. »
 
 ### CAPUT XX. In qua aetate vel statura futuri sunt resurgentes, sive sint senes, sive juvenes, vel infantes.
 
 
-[0505B] {#pl.96.0505b}
+[505B] {#pl.96.505b}
 CAPUT XX. In qua aetate vel statura futuri sunt resurgentes, sive sint senes, sive juvenes, vel infantes.
 Plerisque pertinaciter ac varie de hac quaestione certantibus, beatus Augustinus (De Civit. Dei, lib. XXII, cap. 15, 16) responsurum se 365 perhibens dicit: « Si dixerimus ad Dominici corporis modum 366 quorumdam majorum corpora redigenda, peribit de multorum corporibus plurimum, cum ipse nec capillum periturum esse promiserit. Restat ergo ut suam recipiat unusquisque mensuram, quam vel habuit in juventute, etiamsi senex sit mortuus, vel fuerat habiturus, si ante est defunctus. Atque illud quod commemoravit Apostolus de mensura aetatis plenitudinis Christi (Ephes. IV, 13) , . . . . . sic accipimus dictum, ut nec infra nec ultra juvenilem formam resurgant corpora defunctorum; sed 367 in aetate et robore usque ad quam Christum hic pervenisse cognovimus. Circa triginta quippe annos definierunt etiam hujus saeculi doctissimi homines juventutem, quae cum fuerit spatio suo terminata, inde jam hominem ad detrimenta vergere gravioris ac senilis aetatis: et ideo non esse 368 dictum in mensuram corporis, vel in mensuram staturae, sed in mensuram aetatis plenitudinis Christi. Resurgent ergo omnes tam magni corpore, quam erant, vel futuri erant aetate juvenili. Quamvis nihil oberit, etiamsi erit infantilis vel senilis corporis forma, ubi nec 369 mentis nec ipsius corporis ulla remanebit infirmitas. » Unde etiam praedictus doctor sequenter adjungit: « Si quis in eo corporis modo quo defunctus est resurrecturum unumquemque contendit, non est cum illo 370 laborabili contradictione pugnandum. » Julianus quoque Pomerius quid de hoc senserit ( Libro de anima ) non tacebo. « Sane, ait, de aetate nihil esse quaestionis existimo, quoniam sive jam in utero, sive jam nati vita priventur infantes, 371 in ea resurrecturi esse credantur, ad quam profecto essent, si viverent, annis 372 sequentibus perventuri; quoniam si naturam resurrectio reparabit, aliquid deesse plenitudini naturae non poterit. » Quod etiam praedictus doctor similiter fieri et de his qui provecta aetate moriuntur astruxit, dicens: « Is quoque qui hinc provecta aetate, vel etiam decrepita, decesserit, ea aetate resurget in qua juvenis fuit, debilitate senectutis ablata. Aut si hoc magis congruit illi saeculo beato, in quo omnes sancti sine ullo beatitudinis suae defectu 373 victuri sunt, ut aliqua aetatum differentia ibi futura sit, sic erit ibi 374 , ut impedimento aut dedecori sine fine regnantibus non sit. » Itemque subjungit: « Quod de aetate diximus, hoc idem de statura licet intelligi. »
 
 ### CAPUT XXI. Utrum aequales an diversae futurae sint staturae vel figurae surgentium corporum, et utrum macri cum eadem macie, pingues cum eadem pinguedine, in resurrectione futuri sint.
 
 
-[0506B] {#pl.96.0506b}
+[506B] {#pl.96.506b}
 CAPUT XXI. Utrum aequales an diversae futurae sint staturae vel figurae surgentium corporum, et utrum macri cum eadem macie, pingues cum eadem pinguedine, in resurrectione futuri sint.
 De statura corporis in qua omnes 375 resurrecturi sunt, beatus Augustinus manifesta dissertione pronuntians dicit (Enchir. cap. 90) : « Non est consequens ut ideo diversa statura sit 376 reviviscentium, quia fuerat diversa viventium: 377 scilicet ut macri cum eadem macie, aut pingues cum eadem pinguedine reviviscant. 378 Sed si hoc est in consilio creatoris, ut in effigie sua cujusque proprietas et discernibilis similitudo servetur, in caeteris autem corporis bonis aequalia cuncta reddantur, ita modificabitur illa in unoquoque materies, ut nec aliquid ex ea pereat, et quod alicui defuerit, ille suppleat qui etiam de nihilo potuit quod voluit operari. 379 Si autem in corporibus resurgentium rationabilis inaequalitas erit, sicut est vocum quibus cantus impletur, hoc fiet cuique de materia corporis sui, quod hominem reddat angelicis coetibus, et nihil inconveniens eorum ingerat sensibus. »
 
 ### CAPUT XXII. Quod sine aliqua deformitate sanctorum corpora resurrectura sint.
 
 
-[0506C] {#pl.96.0506c}
+[506C] {#pl.96.506c}
 CAPUT XXII. Quod sine aliqua deformitate sanctorum corpora resurrectura sint.
 
 
-[0506D] {#pl.96.0506d}
+[506D] {#pl.96.506d}
 Resurgent omnium sanctorum corpora, omni felicitate et gloria immortalitatis conspicua, sicut sine ulla corruptione, difficultate, 380 onere, ita sine ulla deformitate. In quibus, ut ait sanctus Augustinus, tanta erit facilitas, quanta felicitas. Nam idem doctor ipsas quoque cicatrices in corporibus martyrum posse quidem videri docet, sed sine ullo deformitatis intuitu id fieri perhibet. « Non enim, ut idem doctor egregius ait (De Civ. Dei, lib. XXII, cap. 19, n. 3) , deformitas in eisdem corporibus, sed dignitas erit: et quamvis quaedam in corpore, non corporis, sed virtutis pulchritudo fulgebit. »
 
 ### CAPUT XXIII. Quod superfluum sit quaerere de reproborum corporibus, in qua aetate vel mensura resurgant.
 
 
-[0507A] {#pl.96.0507a}
+[507A] {#pl.96.507a}
 CAPUT XXIII. Quod superfluum sit quaerere de reproborum corporibus, in qua aetate vel mensura resurgant.
 Reprobi sane utrum unius staturae an diversae futurae sint, superfluo quaeritur, quando in eis qui a beata luce et ab illo decore domus aeternae alieni manebunt, statura, quae decori esse solet 381 non exquiritur, quia, juxta quod quidam sapiens ait, ubi erit dentium stridor, aeternusque et 382 intolerabilis fletus, inaniter quaeritur corporum decus.
 
 ### CAPUT XXIV. Quod viri et feminae in proprio sexu resurgent.
 
 
-[0507B] {#pl.96.0507b}
+[507B] {#pl.96.507b}
 CAPUT XXIV. Quod viri et feminae in proprio sexu resurgent.
 Plerique propter hoc quod dicit Apostolus: Donec occurramus ei in virum perfectum (Ephes. IV, 13) , omnes feminas in virili sexu resurgere credunt, pro eo quod vir ex limo, mulier vero ex viri latere facta sit. Nos autem catholicorum magistrorum sententiis eruditi, hoc credimus, hoc tenemus, quod omnipotens Deus, qui utrumque sexum condidit, instituit ac redemit, utrumque in resurrectione restituet. Nam Christus Dominus de muliere tentatus, quae amissis septem viris quos habuerat, hinc quoque ipsa transisset, cum quaereretur ab eo in resurrectione cui eorum potissimum redderetur, respondit: Quod in resurrectione nec feminae 383 nubant, nec viri uxores accipiant (Matth. XXII, 28-30) . Ex quibus sacratissimis verbis apertissime patet quod ibi non sexus, sed concubitus desit; nec carnis sit natura mutanda, sed ejus concupiscentia finienda. Nam et beatus Augustinus hanc quaestionem in suis tractatibus versans (De Civit. Dei, lib. XXII, cap. 17) : « Melius mihi, ait, sapere videntur, qui utrumque sexum resurrecturum non dubitant. Non enim ibi libido erit, quae confusionis est causa. Nam priusquam peccassent nudi erant, et non confundebantur vir et femina. Corporibus ergo vitia detrahentur, natura servabitur. Non est autem vitium sexus femineus, sed natura, quae tunc quidem a concubitu et a partu erit immunis. » Quibus ita a praedicto viro digestis, erit, ut praeceptor noster sacer Eugenius [Toletanus] docet, « tanta ac talis 384 corporis pulchritudo, ut oblectet intuitum, et cor nullatenus inflectat ad vitium. »
 
 ### CAPUT XXV. Quod nulla resurgentes cibi ac potus cura sollicitet.
 
 
-[0508A] {#pl.96.0508a}
+[508A] {#pl.96.508a}
 CAPUT XXV. Quod nulla resurgentes cibi ac potus cura sollicitet.
 Necessitatem cibi ac potus natura nostra, quandiu corruptibilis in hoc subest corpore, patitur, cum merito corruptionis ac immortalitatis suae 385 languenti eidem velut quaedam medicamenta praebentur. Cum autem facta fuerit resurrectio corporum, 386 in sumendo cibo ac potu ibi necessitas nulla erit, quae corruptioni tantum in hac vita tribuitur; nam incorruptione vel immortalitate, quae post hanc vitam futura est, utetur. Etenim juxta quod Julianus Pomerius ait ( Lib. de animae origine ): « Omni corruptione ac mortalitate consumpta, non ibi erit ulla carnis infirmitas, sed natura. Hic ergo ubi potest caro mori, cibo ac potu juvanda est, ne morti succumbat; in illa autem vita ubi mori non poterit, nihil requiret alimoniae, quia immortalem nec fames potest nec sitis occidere. » Quod si nobis e contrario illud objicitur, quod post resurrectionem Dominus cum discipulis suis manducasse perhibetur, et ob hoc exemplo ejus resurgentes comesturi credantur; « manducavit 387 panem, ut ait idem doctor, Dominus Jesus, non indigentia, sed potentia; nec ut infirmitati carnis suae consuleret, sed ut vera carne se dubitantibus resurrexisse monstraret. Quia utique si spiritus esset, sicut tunc putabatur, aliquid carnalis cibi non sumeret; sumpsit autem, ut confirmaret eorum fidem quae coeperat fluctuare, et sibi non facultatem, sed 388 necessitatem ostenderet defuisse. »
 
 ### CAPUT XXVI. Quod carnalibus indumentis natura nostra non egeat.
 
 
-[0508C] {#pl.96.0508c}
+[508C] {#pl.96.508c}
 CAPUT XXVI. Quod carnalibus indumentis natura nostra non egeat.
 Plurimorum doctorum sententiis definitum esse non ambigo quod in resurrectionis illius ultimae gloria non sint corporibus necessaria tegumenta, ubi nec infirmitas ulla erit, unde possit caro incorruptibilis atque immortalis occidi, nec 389 aliquod peccatum unde cogatur anima beata confundi: in tantum, ut majores nostri definiant eos qui talia credunt, id est, qui dicunt resuscitatos vestimentis egere, omnia bona quae dicuntur futura eosdem posse non credere. Et tamen si erunt ibi, ut quidam causantur, quaedam tegumenta velaminum, 390 utique incorruptibilia erunt, juxta quod Julianus Pomerius ait (Ibidem) : « Si caro nostra non genere sed qualitate mutata, nec spiritus sed spiritalis effecta, carnalia non requiret, aut nulla in resurrectione vestimenta erunt, aut si erunt, 391 incorruptibilia credi debent, quae sic sanctos vestiant, ut nulla eos sui sollicitudine 392 in illius futurae beatitudinis securitate distendant: aut forsan illius generis indumenta erunt, qualibus se indutum propheta sub Ecclesiae typo gratulatur, et dicit: Quia induit me vestimento salutis, et indumentis justitiae circumdedit me » (Isai. LXI, 10) , vestimentum salutis idem doctor ad carnem, indumentum vero justitiae ad animam referens. Item sequitur idem doctor: Quod si ita est, et si concedatur resurgentes vestimentis usuros, non talia illis erunt, qualia fuisse leguntur Israelitica vestimenta (Deut. VIII, 4) , quia quamvis in quadraginta annos divina voluntate servata sint, tamen solita vetustate consumpta sunt. Nec qualia fuerunt in quibus Moyses et Elias in monte cum Domino (Matth. XVII, 3) , vel sancti angeli visi sunt, quae et ipsa in nihilum, 393 de quo erant pro tempore sumpta, soluta sunt; sed forte talia erunt qualibus Dominus resurgens vestitus apparuit (Matth. XXVIII) : si tamen et illa non fuerunt ad tempus propter 394 usus humanos assumpta, sed propria. Quoniam si ibi erunt, quaecunque vel qualiacunque fuerint, spiritalium corporum spiritalia erunt: ac sic etsi nudi non erunt, tamen spiritales carnalibus non egebunt. » Haec siquidem Julianus Pomerius. Caeterum plurimorum doctorum evidens definitio, juxta quod et clara praeceptoris nostri Eugenii sententia contestatur, hoc astruit: « Quod in illa futura gloria resurrectionis, ubi nulla corporibus sanctis deformitas, nulla quoque doloris aut laboris erit adversitas, non sit quoque tegminum necessarius usus, quibus erit omnia et in omnibus Christus » (Coloss. III, 11) .
 
 ### CAPUT XXVII. De abortivis fetibus; et quia homo ex quo incipit in matris utero vivere, ex tunc credatur ad resurrectionem ultimam pertinere.
 
 
-[0509C] {#pl.96.0509c}
+[509C] {#pl.96.509c}
 CAPUT XXVII. De abortivis fetibus; et quia homo ex quo incipit in matris utero vivere, ex tunc credatur ad resurrectionem ultimam pertinere.
 Si potest certum haberi quando incipiat homo in matris utero vivere, ex tunc quoque veraciter definiri potest quod mori utique potuisset, sicque eum qui vitam habuit et mori potuit, resurrectionis tempore reparari. Nam et beatus Augustinus hanc quaestionem non tam disserens quam proponens, inter caetera sic dicit (Enchir. cap. 86) : « Ex quo incipit homo vivere, ex illo utique mori potest. Mortuus vero, ubicunque illi mors potuit evenire, quomodo ad resurrectionem non pertineat mortuorum? » 395 Julianus quoque Pomerius ait: « Sane illi qui projiciuntur ex utero, resurrecturi sunt, si vixerunt, non judicandi, sed puniendi; quia cum essent 396 Adae peccato damnati, non sunt suae damnationis nexibus absoluti. Et tamen sive in utero, sive jam nati, vita priventur infantes, in ea aetate resurrecturi creduntur, ad quam profecto essent, si viverent, annis subsequentibus perventuri; quia si naturam resurrectio reparabit, aliquid deesse plenitudini naturae non poterit. »
 
 ### CAPUT XXVIII. De his qui cum majore vel minore membrorum numero, vel qui cum duobus capitibus, et uno corpore, aut duobus corporibus et uno capite, vel caetero genere monstruoso nascuntur, qualiter resurrecturi credantur.
 
 
-[0509D] {#pl.96.0509d}
+[509D] {#pl.96.509d}
 CAPUT XXVIII. De his qui cum majore vel minore membrorum numero, vel qui cum duobus capitibus, et uno corpore, aut duobus corporibus et uno capite, vel caetero genere monstruoso nascuntur, qualiter resurrecturi credantur.
 
 
-[0510A] {#pl.96.0510a}
+[510A] {#pl.96.510a}
 De hac quaestione ita beatus Augustinus eloquitur (Enchir. cap. 87) : « Neque enim, ait, monstra quae nascuntur et vivunt, quamlibet cito moriantur, aut resurrectura negabuntur, aut ita resurrectura credenda sunt, ac non potius correcta emendataque natura. Absit enim ut illum bimembrem, qui nuper in Oriente natus est, de quo fratres fidelissimi quod viderint retulerunt, et sanctae memoriae Hieronymus presbyter scriptum reliquit, absit, inquam, ut unum hominem duplicem, ac non potius duos, quod futurum erat si gemini nascerentur, resurrecturos existimemus. Ita caetera quae singuli partus vel amplius vel minus aliquid habendo, vel quae quadam nimia deformitate monstra vocantur, ad humanae naturae figuram in resurrectione revocabuntur; ita ut singulae animae singula sua corpora obtineant, nullis haerentibus etiam quae cohaerentia 397 nata fuerant, sed seorsum singulis sibi sua membra gestantibus, quibus humani corporis completur integritas. » Julianus quoque Pomerius, praedicti doctoris sententiam sequens, ait: « Illud etiam sic mihi videtur intelligi, ut caro nostra sive cum minore membrorum sive cum ampliore numero nascatur, cum membris solitis et congruentibus 398 suae integritati resurgat, quia tam in eis quae minus, quam in eis quae amplius fuerint, debilitas est, quae hic quidem videtur naturae contraria, sed in futura reparatione corporis nostri sicut corruptio vel mortalitas, sic ipsa creditur auferenda; ut caro nostra surgat suis omnibus partibus tota, et sine imminutione vel adjectione membrorum secundum modum formae suae perfecta. Corpora quoque, sive duo cum capite uno nascantur, sive unum cum duobus capitibus corpus, quamvis modus quo haec fiant nobis et praecipue mihi habeatur incertus, tamen unde certus sum, sine ulla ambiguitate pronuntio, quod aut duo corpora cum capitibus suis resurgent, si in eis duae natae sunt animae, quoniam negari non potest singulas quasque animas singula corpora quae amiserunt immortaliter recepturas; aut si una anima nascitur, sive in uno corpore et duobus capitibus, sive in duobus corporibus et capite uno, unum recipiet corpus. Ac per hoc natura carnis nostrae, sive amittendo quod ei superfuit, sive recuperando quod defuit, in suam plenitudinem reformata, sicut sine ulla corruptione, ita sine ulla infirmitate spiritui suo immortaliter inhaerebit. »
 
 ### CAPUT XXIX. Quod hi qui nunc a bestiis comeduntur, aut diversa laniatione truncantur, resurgentes integritatem sui corporis obtinebunt.
 
 
-[0510D] {#pl.96.0510d}
+[510D] {#pl.96.510d}
 CAPUT XXIX. Quod hi qui nunc a bestiis comeduntur, aut diversa laniatione truncantur, resurgentes integritatem sui corporis obtinebunt.
 « Non perit Deo, ait sanctus Augustinus (Enchir. cap. 88) , terrena materies, de qua mortalium creatur caro; sed in quemlibet pulverem cineremque solvatur, in quoslibet halitus aurasque diffugiat, in quamcumque aliorum corporum substantiam vel in ipsa elementa vertatur, in quorumcunque animalium aut etiam hominum cibum cedat, carnemque mutetur, illi animae humanae puncto redit, quae illam primitus ut homo fieret, cresceret, viveret, animavit. » Hanc quoque quaestionem beatus Gregorius in suis tractatibus proponens pariter et solvens ait (In Ezech. lib. II, homil. 8, n. 8) : « 399 Saepe objicere inanem quaestiunculam solent, qui dicunt: Carnem hominis lupus comedit, lupum leo devoravit, leo moriens ad pulverem rediit: cum pulvis ille suscitatur, quomodo caro hominis a lupi et leonis carne dividitur? Quibus respondere non aliud debemus, nisi ut prius cogitent qualiter in hoc mundo venerint, et tunc invenient qualiter resurgant. Certe tu homo qui loqueris, aliquando in matris utero spuma sanguinis fuisti; ibi quippe ex patris semine et matris sanguine parvus ac liquidus globus eras. Dic ergo, si nosti, qualiter ille humor seminis et sanguinis in ossibus duruit, qualiter in medullis liquidus remansit, qualiter in nervis solidatus est, qualiter in carnibus crevit, qualiter 400 in cute extensus est, qualiter in capillis atque unguibus distinctus, ut capilli molliores carnibus, et ungues essent tenuiores ossibus, carnibus duriores? Si igitur tot et tanta ex uno semine et per species distincta sunt, et tamen in forma remanent conjuncta, quid mirum si possit omnipotens Deus in illa resurrectione mortuorum carnem hominis distinguere a carne bestiarum, ut unus idemque pulvis, et non resurgat, in quantum pulvis lupi et leonis est, et tamen resurgat, in quantum pulvis est hominis? »
 
 ### CAPUT XXX. Quod hi qui de hac vita debiles exierunt, cum suis integris membris in resurrectione futuri sint.
 
 
-[0511C] {#pl.96.0511c}
+[511C] {#pl.96.511c}
 CAPUT XXX. Quod hi qui de hac vita debiles exierunt, cum suis integris membris in resurrectione futuri sint.
 401 Si quis, debilis corpore, truncatus confractusque de hac vita exierit, non dubium quod debita integritate membrorum suorum possit tempore resurrectionis reparari; ut quidquid in illo aut infirmitas turpe, aut aliena effecit crudelitas debile, ita tunc hoc immortalitatis pulchritudo reformet, ut nec superflua, indecora, nec detracta, videantur 402 ibi esse deformia. Ita enim ex hoc ait beatissimus Augustinus (De Civit. Dei, lib. XXII, cap. 19) : « Non est macris pinguibusque metuendum ne ibi tales sint, quales si possent nec hic esse voluissent. Omnis enim corporis pulchritudo est partium congruentia cum quadam coloris sui suavitate. Ubi autem non est partium congruentia, aut ideo quid offendit, 403 quia parum est, aut ideo quia nimium. Proinde nulla erit deformitas, quam facit incongruentia partium, ubi et quae parva sunt corrigentur, et quod minus est quam decet, unde creator novit inde supplebitur, et quod plus est quam decet, materiei servata integritate, detrahetur. » Hujus ergo doctoris prudenti definitione eruditi, restat ut et illos quos cum senis digitis manuum et pedum oculis nostris inspeximus, non cum ea deformitate resurrecturos esse credamus, sed corporis integritate servata cum eo digitorum numero illos esse futuros, qui corporalem partium congruentiam servant. Congruentiam enim corporalium partium dico, sicut debito ordine nascendi agitur, ut in unoquoque homine duo sint oculi, duae aures, quini digiti manuum, quini etiam digiti pedum habeantur, nulla numerositate adjecta vel minorata, quae deformitatem inferat partium, sic tamen ut nihil credatur de corpore esse periturum. Dicit enim sanctus Augustinus ( Ubi supra ): « Neque hoc dixerim quod aliquid aestimem corpori cuiquam periturum, quod naturaliter inerat, sed quod deforme natum erat. »
 
 ### CAPUT XXXI. Utrum in resurrectione quidquid unguibus vel capillis nostris per tonsuram vel sectionem detractum est redintegrari credatur.
 
 
-[0512B] {#pl.96.0512b}
+[512B] {#pl.96.512b}
 CAPUT XXXI. Utrum in resurrectione quidquid unguibus vel capillis nostris per tonsuram vel sectionem detractum est redintegrari credatur.
 Ait ex hoc beatissimus Augustinus (Enchir. cap. 89) : « Ipsa itaque terrena materies, quae discedente anima fit cadaver, non ita in resurrectione reparabitur, ut ea quae dilabuntur, et in alias atque alias rerum aliarum species vertuntur, 404 cum ad corpus redeant unde dilapsa sunt, ad easdem quoque corporis partes ubi fuerint redire necesse sit. Alioquin si capillis capitis redit quod tam crebra tonsura detraxit, si unguibus quod toties dempsit exsectio, immoderata et indecens cogitantibus, et resurrectionem carnis non credentibus occurrit informitas. » Ergo, ut idem doctor in alio suo opere ait (De Civit. Dei, lib. XXII, cap. 19) : « 405 Si capilli toties tonsi, unguesque desecatae ad sua loca propter deformitatem non redibunt, nec tamen cuique resurgenti peribunt: quia in eamdem carnem, ut quemcunque ibi locum corporis teneant, servata partium congruentia, 406 materiae mutabilitate vertentur. Quamvis quod ait Dominus: Capillus capitis vestri non peribit (Luc. XXI, 18) , non de longitudine, sed de numero capillorum dictum multo potius possit intelligi. Unde et alibi dicit: Capilli capitis vestri omnes numerati sunt » (Matth. X, 30) . Item idem doctor, similitudinem pro hac re adhibens dicit (Ibidem) : « Quid jam respondeam de capillis atque unguibus? Semel quippe 407 intellecto, ita nihil periturum esse de corpore, ut deforme nihil sit in corpore, simul intelligitur 408 ea quae deformem factura fuerant enormitatem massae, ipsa accessura esse, non locis in quibus membrorum forma turpetur. Velut si de limo vas fieret, quod rursum in eumdum limum redactum, 409 de toto iterum fieret, non esset necesse ut illa pars limi quae 410 in ansa fuerat, ad ansam rediret, aut quae fundum fecerat, ipsa rursum faceret fundum; dum tamen totum reverteretur in totum, id est, totus ille limus in totum vas nulla sui perdita parte 411 remaneret. » Sic ergo, ut idem doctor ait (Enchir. cap. 89) : « Non attinebit ad corporis redintegrationem utrum capilli ad capillos redeant, et ungues ad ungues, an quicquid eorum perierat mutetur in carnem, et in alias partes corporis revocetur, curante Dei providentia, ne quid indecens fiat. »
 
 ### CAPUT XXXII. Qualiter hi qui de massa perditionis discreti non sunt, resurrecturi sint.
 
 
-[0513A] {#pl.96.0513a}
+[513A] {#pl.96.513a}
 CAPUT XXXII. Qualiter hi qui de massa perditionis discreti non sunt, resurrecturi sint.
 « Quicunque, ait beatissimus Augustinus (Enchir. cap. 92) , ab illa perditionis massa quae facta est per hominem primum non liberantur, 412 resurgent etiam ipsi cum carne, sed ut cum diabolo et ejus angelis puniantur. Utrum sane ipsi cum vitiis et deformitatibus suorum corporum resurgant, quicunque in eis vitiosa et deformia membra gestarunt, inquirendo laborare quid opus est? Neque enim fatigare nos debet eorum incerta habitudo vel pulchritudo, quorum erit certa et sempiterna damnatio. Nec moveat quomodo in eis corpus incorruptibile erit, si dolere poterit, aut quomodo corruptibile, si mori non poterit. Non est enim vera vita, nisi ubi feliciter vivitur; nec vera incorruptio, nisi ubi salus nullo dolore corrumpitur. Ubi autem infelix mori non sinitur, 413 aut, ut ita dicam, mors ipsa non moritur, et ubi dolor perpetuus non interimit, sed affligit, 414 et ipsa corruptio non finitur, haec in sanctis Scripturis secunda mors dicitur » (Apoc. XX, 6) .
 
 ### CAPUT XXXIII. De ordine futuri judicii.
 
 
-[0513C] {#pl.96.0513c}
+[513C] {#pl.96.513c}
 CAPUT XXXIII. De ordine futuri judicii.
 Sicut alios esse diximus, qui 415 cum Deo judices considebunt, ita alii esse credendi sunt, qui eorum considentium examine judicantur. 416 Duae enim differentiae vel ordines hominum erunt in judicio collectorum, hoc est electorum et reproborum, qui tamen in quatuor dividuntur. Perfectorum ordo est unus, qui cum Deo judicat, de quibus Dominus ait: Sedebitis et vos super sedes duodecim (Matth. XIX, 28) . Hi non judicantur, sed regnant. Alius quoque est ordo electorum, quibus dicetur: Esurivi et dedistis mihi manducare (Matth. XXV, 35) . Hi judicantur et regnant. Item reproborum ordines duo sunt. Unus eorum qui extra Ecclesiam inveniendi sunt. Hi non judicantur et pereunt: de quibus et Psalmista ait: Non resurgent impii in judicio (Psal. I, 5) . Alter quoque ordo reproborum est, qui judicabuntur et peribunt, quibus dicetur: Esurivi et non dedistis mihi manducare: ite, maledicti, in ignem aeternum (Matth. XXV, 41, 42) .
 
 ### CAPUT XXXIV. De bonorum malorumque discretione.
 
 
-[0514A] {#pl.96.0514a}
+[514A] {#pl.96.514a}
 CAPUT XXXIV. De bonorum malorumque discretione.
 Ecce Psalmista ait: Advocavit 417 coelos desursum, et terram discernere populum suum (Psal. XLIX, 4) . Quid est quod dicit. Discernere populum suum? nisi per judicium separare bonos a malis, tanquam oves ab haedis. Nam oves tunc statuet a dextris suis, haedos autem a sinistris.
 
@@ -820,49 +819,49 @@ Bonorum malorumque diremptio, sive etiam separatio, per angelos impleri posse cr
 ### CAPUT XXXVI. Quod separatis in dexteram partem bonis, in sinistram vero malis, libri aperti erunt, id est, conscientiae singulorum.
 
 
-[0514B] {#pl.96.0514b}
+[514B] {#pl.96.514b}
 CAPUT XXXVI. Quod separatis in dexteram partem bonis, in sinistram vero malis, libri aperti erunt, id est, conscientiae singulorum.
 Separatis igitur per angelica ministeria bonis a malis, et electis quidem a dextris, reprobis vero a sinistris astantibus, tunc libri aperti erunt, id est, conscientiae singulorum. Joannes enim apostolus dicit: Vidi mortuos magnos et pusillos, et aperti sunt libri: et alius liber apertus est, qui est vitae uniuscujusque: et judicati sunt mortui ex ipsis Scripturis secundum facta sua (Apoc. XX, 12) . Libros videlicet volens intelligi sanctos omnes Novi et Veteris Testamenti, in quorum vita velut in libris libris cognoscimus quid facere debeamus. In isto autem libro de quo dicitur: Alius liber apertus est, qui est vitae uniuscujusque, quid boni quis fecisset, sive non fecisset, quasi in divina virtute cognoscitur. « Qui liber, » juxta quod sanctus Augustinus ait (De Civit. Dei, lib. XX, cap. 14) , « si carnaliter cogitetur, quis ejus magnitudinem vel longitudinem valeat aestimare? Aut quanto tempore legi poterit liber in quo scriptae sunt universae vitae universorum? Aut tantus angelorum numerus erit, quantus hominum, et vitam suam unusquisque ab angelo sibi adhibito audiet recitari? Non ergo unus liber erit omnium, sed singuli singulorum. Scriptura vero ista unum volens intelligi: Et alius, inquit, liber apertus est. Quaedam igitur vis est intelligenda divina, quae faciet ut cuique sua opera vel bona vel mala cuncta in memoriam revocentur, et mentis intuitu mira celeritate cernantur, ut accuset vel excuset 419 conscientia, atque simul et omnes et singuli judicentur. Quae nimirum vis divina libri nomen accepit. In eadem quippe legitur quodammodo quicquid ea faciente recolitur. » Tunc commemoraturus est Dominus electis suis quae in Evangelio commemoranda praedixit, ita dicens: Venite, benedicti Patris mei, possidete paratum vobis regnum a constitutione mundi: esurivi enim, et dedistis mihi manducare; hospes eram, et collegistis me; 420 infirmus, et visitastis me; in carcere, et venistis ad me (Matth. XXV, 34-36) . Ad sinistram quoque partem astantibus 421 imputaturus est quod ea non fecissent quae in dexteram partem astantes fecisse commemorat. His duobus Domini nostri sermonibus finitis, uno quo electis quae bona egerunt numerantur, altero quo reprobis quod ea non fecerint imputatur, Ibunt impii, ut ipsa Veritas dicit, in supplicium aeternum, justi autem in vitam aeternam (Matth. XXV, 46) .
 
 ### CAPUT XXXVII. De auditu malo, quem justi non timebunt.
 
 
-[0515B] {#pl.96.0515b}
+[515B] {#pl.96.515b}
 CAPUT XXXVII. De auditu malo, quem justi non timebunt.
 Judicatis ergo impiis, atque in ignem aeternum missis, Domino dicente ipsis: Ite in ignem aeternum, qui paratus est diabolo et angelis ejus (Ibid., 41) ; hoc malo auditu justi penitus non timebunt, qui jam in dextram partem collocati sunt. Auditus enim malus hic intelligitur quibus a Domino perpetuus ignis minatur: a quo nos, Christe, tunc 422 sola pietate eripias, et tibi capiti nostro conregnaturos ascribas
 
 ### CAPUT XXXVIII. De praecipitatione diaboli, et perditione impiorum.
 
 
-[0515C] {#pl.96.0515c}
+[515C] {#pl.96.515c}
 CAPUT XXXVIII. De praecipitatione diaboli, et perditione impiorum.
 Sanctus Joannes apostolus praecipitationem diaboli in ignem aeternum evidenter insinuans dicit. Cum praemitteret dicens: Et judicati sunt singuli secundum facta sua (Apoc. XX, 12) , breviter subjecit quemadmodum fuerunt judicati: Et mors et infernus, inquit, missi sunt in stagnum ignis (Ibid., 14) . Hic 423 omnibus significans diabolum, 424 qui est auctor mortis infernaliumque poenarum, cum universorum simul daemonum societate. Hoc est enim quod supra evidentius praeoccupando jam dixerat: Et diabolus, qui seducebat eos, missus est in stagnum ignis et sulphuris.
 
 ### CAPUT XXXIX. Qualis est liber ille de quo Joannes apostolus dicit quod omnes qui tunc non fuerint inventi scripti in libro vitae, in stagnum ignis mittantur.
 
 
-[0515D] {#pl.96.0515d}
+[515D] {#pl.96.515d}
 CAPUT XXXIX. Qualis est liber ille de quo Joannes apostolus dicit quod omnes qui tunc non fuerint inventi scripti in libro vitae, in stagnum ignis mittantur.
 Scripsit sanctus Joannes in revelatione sua (Apoc. XX, 15) , inter caetera quae de resurrectione narravit, quod qui non fuerint inventi in libro vitae conscripti, mittantur in stagnum ignis. Et haec quidem dicens, non ait Deum pati oblivionem, et quasi libri hujus revolutione nescita cognoscere; « Sed liber iste, » juxta quod sanctus Augustinus ait (De Civit. Dei, lib. XX, cap. 15) , « praedestinationem significat eorum quibus aeterna vita donabitur. Neque enim nescit Deus eos, et in hoc libro legit, ut sciat; sed ipsa ejus praescientia de illis, quae falli non potest, liber est vitae, in quo sunt scripti, id est, ante praecogniti. »
 
 ### CAPUT XL. Quod in igne impiorum corpora durent absque sui consumptione.
 
 
-[0516A] {#pl.96.0516a}
+[516A] {#pl.96.516a}
 CAPUT XL. Quod in igne impiorum corpora durent absque sui consumptione.
 Sanctus Augustinus multis et variis exemplorum generibus agens (de Civit. Dei, lib. XXI) , id pro certo asseverasse dignoscitur, quod impiorum corpora absque sui consumptione et sempiterno igne ardeant, et ea ipsa corpora combustio ignium non absumat; quia et sempiterno igne ardebunt, et mori omnino non poterunt. « Quid igitur? » ait idem doctor (Ibid., cap. 2) . « Ostendam unde convincantur increduli posse humana corpora animata 425 non solum nunquam morte dissolvi, sed in aeternorum quoque ignium durare tormentis. » Item post aliqua dicit (Cap. 3) : « Anima cujus praesentia corpus vivit et regitur, et dolorem pati potest et mori omnino non potest. Ecce inventa res est, quae cum sensum doloris habeat, immortalis est. Hoc igitur erit tunc in corporibus damnatorum, quod nunc esse scimus in animis omnium. Quod cum ita sit, quid adhuc nobis, 426 ait (Cap. 4) , rerum poscuntur exempla, quibus doceamur non esse incredibile ut hominum corpora 427 sempiterno igne damnata, et in igne animam non amittant, et sine detrimento ardeant, et sine interitu doleant? »
 
 ### CAPUT XLI. Quomodo daemones futurus ille ignis exuret.
 
 
-[0516C] {#pl.96.0516c}
+[516C] {#pl.96.516c}
 CAPUT XLI. Quomodo daemones futurus ille ignis exuret.
 « Cur enim, » ait sanctus Augustinus (De Civit. Dei, lib. XXI, cap. 10) , « non dicamus, quamvis miris, tamen veris modis etiam spiritus incorporeos posse poena corporalis ignis affligi, si spiritus hominum, etiam ipsi profecto incorporei, et nunc 428 possunt includi corporalibus membris, et tunc poterunt corporum suorum vinculis insolubiliter alligari? » Item idem post aliqua dicit: « At vero gehenna illa, quae etiam stagnum ignis et sulphuris dicta est, corporeus ignis erit, et cruciabit corpora damnatorum 429 , aut hominum, aut daemonum; sed solida hominum, aeria daemonum: aut tantum hominum corpora cum spiritibus, daemones autem spiritus sine corporibus haerentes, sumendo poenam, non impertiendo vitam corporalibus ignibus. Unus quippe ignis erit, sicut Veritas dixit (Matth. XXV, 41) . »
 
 ### CAPUT XLII. De diversitate poenarum pro diversitate meritorum.
 
 
-[0517A] {#pl.96.0517a}
+[517A] {#pl.96.517a}
 CAPUT XLII. De diversitate poenarum pro diversitate meritorum.
 Mitissima omnium poena erit eorum qui praeter peccatum quod originale traxerunt, nullum superaddiderunt. Et in caeteris qui addiderunt, tanto quisque ibi tolerabiliorem habebit damnationem, quanto hic minorem habuit iniquitatem. Nam omnino negari non potest etiam ipsum aeternum lignem pro diversitate meritorum, quamvis malorum, aliis leviorem, aliis futurum esse graviorem: sive ipsius vis et ardor pro digna cujusque poena varietur, sive ipse aequaliter ardeat, etsi non aequali molestia sentiatur.
 
@@ -870,47 +869,47 @@ Mitissima omnium poena erit eorum qui praeter peccatum quod originale traxerunt,
 CAPUT XLIII. Contra illos qui scrupulosissime quaerunt qualis sit ille ignis futurus, vel in qua mundi parte haberi possit.
 
 
-[0517B] {#pl.96.0517b}
+[517B] {#pl.96.517b}
 Minorum scientia majorum scientiae comparata, si temere non dicam, 430 scientiae segnities quaedam est appellanda. Unde quod majores et studiosi se ignorasse dixerunt, periculosum valde et superfluum est, si quidquam inde a nobis definiri ullo modo praesumatur; cum beatus Augustinus de eo ipso igne sic docens, ita dicere videatur (De Civit. Dei, lib. XX, cap. 16) . Cum enim de futura damnatione impiorum praemitteret dicens: « Judicatis quippe his qui scripti non sunt in libro vitae, et in aeternum ignem missis, » adjecit: « 431 Qui ignis cujusmodi vel in qua mundi parte vel rerum futurus sit, neminem scire arbitror, nisi forte cui divinus Spiritus ostendit. »
 
 ### CAPUT XLIV. Quod post damnationem impiorum sequatur remuneratio electorum.
 
 
-[0517C] {#pl.96.0517c}
+[517C] {#pl.96.517c}
 CAPUT XLIV. Quod post damnationem impiorum sequatur remuneratio electorum.
 Ordo verborum promissionis Dominicae, quo 432 Dominum nostrum et sanctis regnum, et reprobis credimus daturum perenne supplicium, ita se habet, ut praecurrat impiorum damnatio, et post sequatur remuneratio, Chisto Domino praedicente: Ibunt impii in supplicium aeternum; justi autem in vitam (Matth. XXV, 46) . In Apocalypsi quoque servatum hunc ordinem legimus, ubi signanter 433 expressus est. Prius enim de diaboli ac suorum omnium poena refertur, et dicitur: Mors et infernus missi sunt in stagnum ignis (Apoc. XX, 14) : 434 post inde de sanctorum beatitudine futura subjungitur: Et vidi coelum novum, et terram novam (Apoc. XXI, 1) . Quibus verbis datur intelligi quod justo Dei judicio prius peccatoribus irrogetur supplicium, et postea sanctis aeternorum tribuantur 435 praemia meritorum.
 
 ### CAPUT XLV. Quod peracto judicio, transiet forma servi in qua judicium Christus agitabit, et sic tradet Christus regnum Deo et Patri.
 
 
-[0517D] {#pl.96.0517d}
+[517D] {#pl.96.517d}
 CAPUT XLV. Quod peracto judicio, transiet forma servi in qua judicium Christus agitabit, et sic tradet Christus regnum Deo et Patri.
 
 
-[0518A] {#pl.96.0518a}
+[518A] {#pl.96.518a}
 Forma servi 436 in qua Christus ad judicium faciendum judex venturus est, juxta quod majorum stylo praescribitur, peracto judicio transiet, quam ad hoc praesentaverat ut judicium faceret. Transiet, dictum est, forma illa, non quod praetereat, sed quod de judicio ad regnum transeat. Vel certe nobis Dominus post judicium transit, juxta quod beatus Gregorius dicit (In Evang. lib. I, homil. 13, n. 4) , « quia ab humanitatis suae forma in divinitatis suae contemplationem nos elevat. Et transire ejus est in claritatis speculationem nos ducere, cum eum quem in humanitate in judicio cernimus, etiam in divinitate post judicium viderimus. » Jam vero post judicium perget hinc, et ducet secum corpus, cujus caput est, et offeret regnum Deo et Patri (I Cor. XV, 24) . Quomodo ergo traditurus est regnum Deo et Patri, nisi cum visionem deitatis suae, in qua unus est cum Patre, dilectoribus suis ostenderit? Et cum nos membra sua ad cognitionem et visionem, qua cum Patre et Spiritu sancto aequalis creditur, manifeste perduxerit, tunc 437 plane videbitur forma illa ab electis, quae videri non potuit ab iniquis.
 
 ### CAPUT XLVI. De conflagratione ignis, qua mundus hic dicitur interire.
 
 
-[0518B] {#pl.96.0518b}
+[518B] {#pl.96.518b}
 CAPUT XLVI. De conflagratione ignis, qua mundus hic dicitur interire.
 Evidenti majorum sententia definitur quod, peracto judicio, tunc desinet esse hoc coelum, 438 et haec terra, quando incipit esse coelum novum et terra nova. Mutatione namque rerum, non omnimodo interitu transibit hic mundus. Tunc ergo figura hujus mundi mundanorum ignium conflagratione peribit, sicut factum est mundanarum aquarum inundatione diluvium. Illa itaque conflagratione mundi, ut dixi, elementorum corruptibilium qualitates, quae corporibus nostris corruptibilibus congruebant, ardendo penitus interibunt; atque ipsa substantia eas qualitates habebit quae corporibus immortalibus mirabili 439 immutatione conveniant, ut scilicet mundus in melius innovatus apte accommodetur hominibus etiam carne in melius innovatis.
 
 ### CAPUT XLVII. Quod finito judicio incipiat esse coelum novum et terra nova.
 
 
-[0518C] {#pl.96.0518c}
+[518C] {#pl.96.518c}
 CAPUT XLVII. Quod finito judicio incipiat esse coelum novum et terra nova.
 
 
-[0518D] {#pl.96.0518d}
+[518D] {#pl.96.518d}
 Ut ait beatissimus Augustinus (De Civit. Dei, lib. XX, cap. 16) , peracto finitoque judicio, tunc esse desinet hoc coelum et haec terra, quando incipiet esse caelum novum et terra nova. Mutatione namque rerum, non omnino interitu transibit hic mundus. Unde Apostolus dicit: Praeterit ergo figura hujus mundi (I Cor. VII, 31) ; figura ergo praeterit, 440 non natura.
 
 ### CAPUT XLVIII. Quod in coelo novo et terra nova non omnes resurgentes, sed sancti futuri sunt.
 
 
-[0519A] {#pl.96.0519a}
+[519A] {#pl.96.519a}
 CAPUT XLVIII. Quod in coelo novo et terra nova non omnes resurgentes, sed sancti futuri sunt.
 Juxta quod 441 in quibusdam codicibus legimus, peccatores et impii, quamvis resurgentes immortales et incorruptibiles sint, tamen in terra nova omnino non erunt, quia ab illa immutatione sanctorum prorsus alieni futuri sunt. Nam cum Apostolus dicat: Omnes quidem resurgemus, sed non omnes immutabimur (I Cor. XV, 51) , resurrectionem omnibus generaliter insinuat esse futuram, immutationem vero gloriae tantum sanctorum annumerat.
 
@@ -918,82 +917,82 @@ Juxta quod 441 in quibusdam codicibus legimus, peccatores et impii, quamvis resu
 CAPUT XLIX. Contra eos qui dicunt, si post factum judicium erit conflagratio mundi, ubi tunc esse poterunt sancti, qui non contingantur flamma incendii?
 
 
-[0519B] {#pl.96.0519b}
+[519B] {#pl.96.519b}
 Hanc quaestionem ita beatus Augustinus dissolvit (De Civit. Dei, lib. XX, cap. 18) : « Quaerit, ait, forsitan aliquis, si post factum judicium mundus iste ardebit, antequam pro eo coelum novum et terra nova reponatur, eo ipso tempore conflagrationis ejus ubi erunt sancti? cum eos habentes corpora in aliquo corporali loco esse necesse sit. Possumus respondere, futuros eos esse in superioribus 442 , quo ita non ascendit flamma incendii, quemadmodum nec unda diluvii. Talia quippe illis erunt corpora, ut illic sint ubi esse voluerint. Sed nec ignem conflagrationis illius pertimescent, immortales atque incorruptibiles facti, sicut virorum trium corruptibilia corpora atque mortalia in camino ardenti illaesa vivere potuerunt (Dan. III, 94) . »
 
 ### CAPUT L. De remuneratione sanctorum, et regno, cum Christus praecinget se, et transiens ministrabit suis.
 
 
-[0519C] {#pl.96.0519c}
+[519C] {#pl.96.519c}
 CAPUT L. De remuneratione sanctorum, et regno, cum Christus praecinget se, et transiens ministrabit suis.
 Remuneratio sanctorum visio Dei est, quae nobis ineffabile gaudium exhibebit. De hac ergo remuneratione, ut arbitror, propheta dicebat, quod nec oculus vidit, nec auris audivit, nec in cor hominis ascendit, quae praeparavit Deus his qui diligunt eum (Isai. LXIV, 4; I Cor. II, 9) . Ipsa quoque Veritas remunerationis loco hujus visionis suae manifestationem ponens, eamque dilectoribus suis promittens, dicit: Qui diligit me, mandata mea servabit; et qui diligit me, diligetur a Patre meo; et ego diligam eum et manifestabo ei me ipsum (Joan. XIV, 21) . Etenim, secundum verba ipsius 443 sanctae Veritatis, tunc praecinget se, et faciet 444 nos discumbere, et transiens ministrabit nobis (Luc. XII, 37) . « Praecingit ergo se, ut ait beatus Gregorius (In Evang. lib. I, homil. 13, n. 4) , id est, ad retributionem praeparat. Faciet nos discumbere, id est, in aeterna quiete foveri: discumbere quippe nostrum in regno quiescere est. Transiens autem nobis Dominus tunc ministrat, quia lucis suae illustratione nos satiat. Quod enim dictum est, Transit, quasi de judicio ad regnum redit. »
 
 ### CAPUT LI. Quod mali tunc nesciant quid agatur in gaudio beatorum, boni tamen sciant quid agatur in suppliciis miserorum.
 
 
-[0520A] {#pl.96.0520a}
+[520A] {#pl.96.520a}
 CAPUT LI. Quod mali tunc nesciant quid agatur in gaudio beatorum, boni tamen sciant quid agatur in suppliciis miserorum.
 Qui erunt in poenis, quid agatur intus in gaudio Domini nescient; qui vero erunt in illo gaudio, quid agatur foris in illis tenebris exterioribus scient. Ideo dictum est per prophetam de sanctis: Egredientur et videbunt membra hominum, qui praevaricati sunt in me (Isai. ult., 24) . Sed quod dixit, egredientur, quasi per scientiam egressuri sunt; quia scilicet etiam eos qui foris ab eis erunt utique non latebunt. Si enim prophetae haec nondum facta nosse potuerunt, per hoc quod erat Deus quantulumcunque in eorum mortalium mentibus, quomodo immortales sancti jam facta tunc nescient, cum Deus erit omnia in omnibus (I Cor. XV, 28) ?
 
 ### CAPUT LII. Quod in isto corpore in quo modo sumus in coelis tunc et portari et habitare possimus.
 
 
-[0520B] {#pl.96.0520b}
+[520B] {#pl.96.520b}
 CAPUT LII. Quod in isto corpore in quo modo sumus in coelis tunc et portari et habitare possimus.
 Contra Platonicos, qui dicunt humanum corpus coelos non posse ascendere, sanctus Augustinus liberaliter disputans (De Civit. Dei, lib. XXII, cap. 11) , hoc definit, hoc etiam miris rationum exemplis convincit, quod corpora nostra, immortalia post resurrectionem effecta, coelorum habitaculo teneantur. Nam utique post resurrectionem sanctis in carne promissa est coelorum ascensio; dicente ad Patrem Christo: Volo ut ubi sum ego, et ipsi sint mecum (Joan. XIX, 24) . Si enim membra 445 capitis sumus, et unus in se et in nobis est Christus, utique ubi ipse ascendit, et nos ascensuri sumus.
 
 ### CAPUT LIII. Utrum subtiliores tunc motus corporis habeamus, an tales erunt sicut modo haberi videntur.
 
 
-[0520C] {#pl.96.0520c}
+[520C] {#pl.96.520c}
 CAPUT LIII. Utrum subtiliores tunc motus corporis habeamus, an tales erunt sicut modo haberi videntur.
 De motibus corporis sanctus Augustinus definitam ponere sententiam expavescens, sic ait (Ibid., cap. 30) : « Qui motus illic talium corporum futuri sint definire non audeo, quod nec excogitare valeo. Tamen et motus, et status, sicut et ipsa species decens erit, quicunque erit, ubi quod non decebit non erit. Certe ubi voluerit spiritus, ibi protinus erit corpus; nec volet aliquid spiritus quod nec ipsum possit decere, nec corpus. »
 
 ### CAPUT LIV. Utrum per corporeos oculos istos, quibus nunc cernimus solem et lunam, videatur tunc Deus.
 
 
-[0520D] {#pl.96.0520d}
+[520D] {#pl.96.520d}
 CAPUT LIV. Utrum per corporeos oculos istos, quibus nunc cernimus solem et lunam, videatur tunc Deus.
 De oculis istis corporeis sanctus Augustinus perspicaciter disputans (Ibid., cap. 29) , utrum per ipsos Deum in futura vita videre possimus, sic ait: « Cum ex me quaeritis, inquit, quid acturi sunt oculi isti in illo corpore spiritali, non dico quod jam video, sed dico quod credo secundum illud quod in psalmo lego: Credidi, propter quod locutus sum (Psal. CXV, 1) . Dico itaque, visuri sunt Deum in isto corpore. Sed utrum per ipsum, sicut per corpus nunc videmus solem, lunam, stellas, mare et terram, et quae in ea sunt, non parva quaestio est. Durum est enim credere quod sancti talia tunc corpora habebunt, ut non possint oculos claudere et aperire cum volent; durius autem, quod ibi Deum quisquis oculos clauserit, non videbit. Absit ergo ut dicamus sanctos in illa vita Deum oculis clausis non visuros, quem spiritu semper videbunt. Sed utrum videbunt Deum per istos oculos corporis cum eos apertos habuerint, inde quaestio est. Si enim tantum poterunt in corpore spiritali eo modo utique ipsi etiam oculi spiritales, quantum possunt isti, quales nunc habemus, proculdubio Deus videri per eos non poterit. Longe itaque alterius erunt 446 potentiae, si per eos videbitur incorporea illa natura, quae non continetur loco, sed est 447 ubique tota. » Quamobrem, juxta quod idem doctor affirmat, « Fieri potest, valdeque credibile est, sic nos esse visuros mundana tunc corpora coeli novi et terrae novae, ut Deum utique praesentem, et universa etiam corporalia gubernantem, per corpora quae gestabimus, et quae conspiciemus, quoquoversum oculos duxerimus, clarissima perspicuitate videamus. Non sicut nunc invisibilia Dei per ea quae facta sunt intellecta conspiciuntur (Rom. I, 20) , in aenigmate per speculum ex parte (I Cor. XIII, 12) , ubi plus in nobis valet fides qua credimus, quam rerum corporalium species, quas per oculos cernimus corporales. Sed sicut nunc homines inter quos viventes, motusque vitales exerentes vivimus, mox ut aspicimus, non credimus vivere, sed videmus, cum eorum vitam sine corporibus videre nequeamus, quam tamen in eis per corpora remota omni ambiguitate conspicimus; ita 448 quacunque spiritalia illa lumina corporum nostrorum circumferemus, incorporeum Deum omnia regentem etiam per corpora contuebimur. Aut ergo sic per illos oculos videbitur Deus, ut aliquid habeant in tanta excellentia mentis simile, quo et incorporea natura cernatur, quod ullis exemplis sive testimoniis divinarum Scripturarum vel difficile est, vel impossibile ostendere; aut quod ad intelligendum facilius 449 est, ita Deus totus erit nobis aeque conspicuus, ut videatur spiritu a singulis nobis 450 in singulis nobis, videatur ab altero in altero, videatur in seipso, videatur ab altero in altero, videatur in seipso, videatur in coelo novo et in terra nova, atque in omni quae tunc fuerit, videatur creatura, et per corpora in omni corpore, quocunque fuerint spiritalis corporis oculi acie perveniente directi. Patebunt etiam cogitationes nostrae invicem nobis. Tunc enim implebitur quod Apostolus cum dixisset: Nolite ante tempus judicare, mox addidit: donec veniat Dominus, et 451 illuminet abscondita tenebrarum, et manifestabit cogitationes cordis, et tunc laus erit unicuique a Deo (I Cor. IV, 5) . »
 
 ### CAPUT LV. Quod ea visione tunc Deum videbimus, qua nunc eum angeli vident.
 
 
-[0521D] {#pl.96.0521d}
+[521D] {#pl.96.521d}
 CAPUT LV. Quod ea visione tunc Deum videbimus, qua nunc eum angeli vident.
 
 
-[0522A] {#pl.96.0522a}
+[522A] {#pl.96.522a}
 Christum dixisse in Evangelio legimus: Videte ne contemnatis unum de pusillis istis; dico enim vobis, quia 452 angeli eorum semper vident faciem Patris mei qui in coelis est (Matth. XVIII, 10) . Sicut ergo illi vident, ita et nos visuri sumus, sed necdum videmus. Propter quod ait Apostolus: Videmus nunc per speculum in aenigmate, tunc autem facie ad faciem (I Cor. XIII, 12) . Praemium itaque nobis fidei visio ista servatur, de qua et Joannes apostolus loquitur: Cum apparuerit, similes ei erimus, quoniam videbimus eum sicuti est (I Joan. III, 2) . Facies autem Dei manifestatio ejus intelligenda est: non aliquod tale membrum quale nos habemus in corpore, quod utique isto nomine nuncupamus. Similes ergo tunc angelis erimus, quia sicut illi nunc vident, ita nos Deum post resurrectionem videbimus.
 
 ### CAPUT LVI. Quod arbitrii libertate multo plus firmiori quam in hac vita omnes sancti usuri sunt, in qua tamen peccare non poterunt.
 
 
-[0522B] {#pl.96.0522b}
+[522B] {#pl.96.522b}
 CAPUT LVI. Quod arbitrii libertate multo plus firmiori quam in hac vita omnes sancti usuri sunt, in qua tamen peccare non poterunt.
 Liberi arbitrii facultatem majorem nobis in illa vita inesse quam hic, universitas doctorum patenter insinuat. Nam si in hac vita, ut quidam ait, plerique libera voluntate vivunt, ubi etsi peccata cavere possunt, tamen sine peccato esse non possunt; quomodo non ibi liberiori animo erunt, ubi sic adhaesuri sunt Deo suo, ut nulli possint obnoxiari peccato? Tanto enim quis liberior fit, quanto absolutior a peccatis. Ac sic in illa vita beata eo liberiores erunt, quo peccare non poterunt. Nam juxta quod mihi videtur, si aequalitas nobis promittitur angelorum, quomodo nobis tunc non erit liberum arbitrium, quo illi ad laudandum Deum sine intermissione utuntur? Quod tamen utrum in reprobis habeatur, est fortasse ambiguum; quia juxta cujusdam de hac quaestione haesitantis sententiam, in illis qui alieni erunt a vita sanctorum, nescio an esse possit liberum 453 utcunque arbitrium, quibus 454 in ultricium missis combustionem flammarum, nec animus nec corpus erit ullo modo liberum.
 
 ### CAPUT LVII. Quod ibi oblivionem pariter et recordationem habebimus.
 
 
-[0522C] {#pl.96.0522c}
+[522C] {#pl.96.522c}
 CAPUT LVII. Quod ibi oblivionem pariter et recordationem habebimus.
 « Quantum attinet ad scientiam 455 rationalem, memor quisque praeteritorum suorum malorum erit; quantum autem ad experientis sensum prorsus immemor erit. Nam et peritissimus medicus, sicut arte sciuntur, omnes fere morbos novit; sicut autem corpore sentiuntur, plurimos nescit, quos ipse non passus est. Ut ergo scientiae malorum duae sunt, una qua 456 potentiam mentis non latent, altera qua experientis sensibus inhaerent (aliter quippe sciuntur vitia omnia per sapientiae doctrinam, aliter per insipientis pessimam vitam): ita et obliviones duae sunt. Aliter namque ea obliviscitur eruditus et doctus, aliter expertus et passus 457 : ille si peritiam negligat, iste si miseria careat. Secundum hanc oblivionem quae posteriori loco posita est, memores non erunt sancti praeteritorum malorum: carebunt enim omnibus 458 malis, ita ut penitus deleantur de sensibus eorum. Ea tamen potentia scientiae, quae magna in eis erit, non solum sua praeterita, sed etiam damnatorum sempiterna miseria non latebit. Alioquin si se fuisse miseros nescituri sunt, quomodo, sicut ait Psalmus, Misericordias Domini in aeternum 459 cantabo? (Psal. LXXXVIII, 1) [D. Aug., de Civit. Dei, lib. XXII, cap. 30, n. 4] . »
 
 ### CAPUT LVIII. De diversitate meritorum et praemiorum, in qua tamen nullus sit alii invisurus.
 
 
-[0523A] {#pl.96.0523a}
+[523A] {#pl.96.523a}
 CAPUT LVIII. De diversitate meritorum et praemiorum, in qua tamen nullus sit alii invisurus.
 
 
-[0523B] {#pl.96.0523b}
+[523B] {#pl.96.523b}
 « Gradus honorum atque gloriarum qui in illa vita futuri sunt, ut ait sanctus Augustinus (Ibid., n. 2) , quis est idoneus cogitare, quanto magis dicere? Quod tamen futuri sint non est ambigendum. Atque id etiam magna illa civitas bonum in se habebit, quod nulli superiori nullus inferior invidebit, sicut nunc non invident archangelis caeteri: 460 tanquam nolit esse unusquisque quod non accepit, quamvis pacatissimo concordiae vinculo ei qui accepit obstrictus, quemadmodum nec in corpore vult oculus esse qui est digitus, cum membrum utrumque contineat totius carnis pacata compago. Sic itaque habebit bonum alius alio minus, ut hoc quoque donum habeat, ne velit amplius. »
 
 ### CAPUT LIX. Quod infatigabiliter Deum laudabunt sancti.
 
 
-[0523C] {#pl.96.0523c}
+[523C] {#pl.96.523c}
 CAPUT LIX. Quod infatigabiliter Deum laudabunt sancti.
 In laudando Deum non erit tunc sanctis laboriosa 461 contradictione ipsa laudatio: quia juxta quod propheta de illis dicit, non laborabunt neque fatigabuntur (Isai. XL, 31) . Aeternitatis enim beatitudine perfruentur: ut hoc illis sit in remuneratione beatitudinis, quod indefesso usi fuerint jubilo laudis. Psalmus enim dicit: Beati qui habitant in domo tua, Domine, in saecula saeculorum laudabunt te (Psal. LXXXIII, 5) . Praemium ergo virtutis erit ipse qui virtutem dedit.
 
@@ -1001,7 +1000,7 @@ In laudando Deum non erit tunc sanctis laboriosa 461 contradictione ipsa laudati
 CAPUT LX. Quod sine fine Dominum videbimus, et quod ipse sit finis desideriorum nostrorum.
 
 
-[0524A] {#pl.96.0524a}
+[524A] {#pl.96.524a}
 Si, juxta quod ait Apostolus, Cum Domino semper erimus (I Thess. IV, 16) , certum est quod eum sine intermissione videbimus. « Finis igitur desideriorum nostrorum Christus tunc erit, qui sine fine videbitur, sine fastidio amabitur, sine fatigatione laudabitur. Hoc munus, et hic affectus, hic actus profecto erit omnibus, sicut ipsa vita aeterna, communis » (S. Aug., de Civ. Dei, lib. XXII, cap. 30, n. 1) .
 
 ### CAPUT LXI. Quod ipse Dominus tunc nobis erit in praemium, et quod tunc honesta nostra desideria mirifice impleantur.
@@ -1011,10 +1010,10 @@ Seipsum nobis in praemio daturum, quo nihil est aliud melius, repromisit ille qu
 ### CAPUT LXII. De fine sine fine in quo infinite Dominum laudabimus.
 
 
-[0524B] {#pl.96.0524b}
+[524B] {#pl.96.524b}
 CAPUT LXII. De fine sine fine in quo infinite Dominum laudabimus.
 Finis noster Christus perficiens nos, ipse erit refectio et laudatio nostra, quem in saecula saeculorum laudabimus, et sine fine laudantes amabimus. Ibi erit, ut ait doctor sanctissimus Augustinus (De Civ. Dei, lib. XXII, cap. 30) , vere maximum sabbatum non habens vesperam. Quod commendavit Dominus in primis operibus mundi, ubi legitur: Et requievit Deus die septimo ab omnibus 463 operibus suis (Gen. II, 2) , et sanctificavit eum, quia in eo requievit ab omnibus operibus suis. Dies enim septimus etiam nos ipsi erimus, quando ejus fuerimus benedictione pleni atque perfecti. Ibi implebitur: Vacate et videte quoniam ego sum Dominus (Psal. XLV, 11) . Tunc vere erit sabbatum nostrum, cujus finis non erit vespera, sed Dominicus dies, 464 vel octavus, qui Christi resurrectione paratus est. Ibi vacabimus et videbimus, videbimus et amabimus, amabimus et laudabimus. Ecce quod erit in fine sine fine. 465 Nunquid alius est noster finis, nisi pervenire ad regnum, cujus nullus est finis?
 
 
-[96] {#pl.96.96}
+[96] {#pl.96.96.2}
 Lipsiensis, Redemptoris omnium . . . . conspicuum, quem . . . . Quis recolendo dignis queat explicare affatibus? Illud tunc, etc. Eadem. Speculo. Lips. Quam avide scrutantes, lectum est in diuturno silentio. Ead. Nostros nostrum animos. Lips. Quis unquam aut dicere scriptis, aut. L. Confrater. L. Ubi tunc. L. Atque jucundum. L. Quando illud oleum sancti Spiritus, quod a capite nostro in oram vestimenti ejus . . . magnaque necessariae perquisitionis, etc. Editio Duacena. Igitur. L. Haberent. L. Collocutione. L. Non leviter. L. Sic quidquid. D. Tunc revolutione. L. Et recordationis industria. L. Ergo. L. Sanctitudinis. L. Vobis. L. Apostolicis etiam sententiis. Duac. Possunt. D. Recolendo. Extra duos igitur libros. L. Confirmatus. L. Dispositionem. L. Expressum. Haec ergo toto illo tunc desiderabili die, etc. L. Profecturus secum, quod credo actum esse, ut salum mentis nostrae post ruinas, vel turbines, etc. L. Futura conformans. L. Appellaretur. In quo tum. L. Formandum erat. Duac. Animos. L. Tuae. L. Precis. L. Domini nostri Jesu Christi. L. Dubitem. L. Hic futurorum. L. Optatus. L. Nunquam aliquando. L. Quae dignoscentiae, vel recordationis. L. Et expeto. L. Deest sui in L. Deest vestri. D. Exstat haec epistola Idalii in editione Lipsiensi Joan. Cochlaei, ad calcem Prognostici; deest vero in Duacena. Et quibus. L. Mihi dignatus. L. Ecce anxium est cor meum. D. Defunctis animabus. L. Eas. L. Aliorum. L. Collegi. L. Necesse sunt. D. De quo. L. Ergo deest. L. Mortis. L. Protenso. L. Perveniens. L. Deest meis. L. Et quatenus pro his non ut temerarius. L. Deest Domine in L. Attingi sensu. L. Nullus oculus vidit. L. Perfrui. L. Eo modo. L. Damnatione justissima. L. Primos peccatores ita fuisse. D. Deest quod in D. Illius naturarum damnatio. D. Sequeretur in caeteris hominibus. D. Creati hominis. L. Et mortis capax fieret, ut nec sic immortalis fuerit, ut etiamsi peccaret, etc. D. Et recte factum: quia nec peccatum dici posset. D. Et justam esse poenam. L. Ex hoc loco confirmatur lectio aliquorum cod. mss. sancti Isid. (Lib. II Etym. cap. 2) in quibus totidem verbis continetur haec altera mortis etymologia a morsu ducta. Quam lectionem cum indicasset editio Parisiensis sancti Isid. regia nostra editione antiquior, quare in hac non solum rejecta sit a textu, sed et omnino in margine praetermissa, non videmus. Prosequitur editio Lips. Unde et a morsu mors ipsa utique appellatur. Et sciendum quod; desunt haec verba. L. Matura, id est, naturalis. L. A spiritu sensum. L. Quantum totam molestiam. L. Mortem carnis. L. Tolerando. L. Item ex hoc. D. Moriantur? L. Deest ejus. L. Quia idem quem viventem praesumpsit. L. Bonorum deest in D. Nec boni aliquid sit. L. Subsequatur. L. Attendant hanc optimam rei hujus solutionem. L. Impartitur. L. Prolata. D. Prosequitur editio L. « Hinc Paulus ad Rom. Spe salvi facti sumus; spes autem, quae videtur non est spes, nam quod videt quis, quid sperat? Si autem quod non videmus speramus, per patientiam spectamus. » Posset esse certamen. L. Aliter editio Duac. Cum parvulis autem baptizandis quis non ad Christi gratiam propterea potius curreret, ne a corpore solveretur? . . . . sed jam nec fides esset, confestim, etc. In usus. L. Hujus temporis amatores. D. Confirmamur. D. In agnitionem Dei justitia et sanctitate veritatis, transfertur a morte ad vitam, et a temporalibus, etc. L. Deest ultimus in D. Evadat. L. Noluerit, non frustra laboravit. L. Quales sunt homines amatores vitae fugientis. L. Fecit. L. Qua se. L. Lips. addit: Et nullam deinceps formidare, an omnes semper, etc. Quod nec habent edit. S. Aug. a Sant-Maurinis. Nullam deinceps. L. et edit. S. Aug. Duacena vero deinceps non formidare. Ab his verbis in editione Lips. incipit alterum caput cum hoc titulo: Qua ratione consolentur hi, qui mortem corpoream timent. Unde hic primus liber in editione Duacena constat capitibus 21, et in Lips. 22. Expavescamus istam mortem. L. in qua etiam deest quae gravior est. Sine necessitate mortuum. L. Deest non in L. Pariter vivere possimus. L. Qui vere justus fuit: desunt haec verba in ed. Duac., sed habet Lip. et etiam Paris. a quodam monacho sancti Mauri absoluta anno 1726, cum qua caetera testimonia contulimus. Verum admonemus hoc loco lectorem, quod quamvis edit. Lip. Joan. Cochlaei frequenter consentiat cum editionibus sanctorum Patrum, quorum sententiae in hoc opusculo laudantur, consulto tamen a nobis lectiones editionis Duacenae, licet ab illis aliquanto diversas, in contextum admissas esse, quando aperte non repugnant auctoris sententiae. Cujus deliberationis duplex nobis ratio fuit: primum, quod consensus editionis Lips. cum editionibus sanctorum Patrum nobis valde suspectus sit, magisque videatur editoris diligentiae tribuendus, qui sanctorum Patrum testimonia ad proprios fontes conformare curavit, opuscula unde desumpta sunt, annotando ad marginem: quae diligentia in Duacena desideratur, ut dubitare non liceat, Boetium ejus curatorem nihil de suo codice pro arbitrio immutasse. Deinde, cum ipse Julianus asserat, in libello conscribendo majorum sententias semper atque doctrinam, non semper tamen illorum verba adhibuisse, sed nonnunquam proprio stylo conscripsisse, quae in illorum libris legisse se meminerat, nemo lectionem Duacenae edit. propterea rejiciendam putabit, quod totidem verbis non semper respondeat editionibus sanctorum Patrum. Jam Christum. L. De divina accersione. L. Lips. habet semel pro scilicet, quod est in Duac. in qua paulo infra deest servis. Quando exstincta hac morte ad immortalitatem, etc. L. Edit. Paris. S. Cypr Expuncta hac morte, et infra pax vera. Promissa. L. et edit. S. Cypr. Aeterna succedunt. L. Et delectatur. D. Properare. L. Et plangetis. L. Immortalitatem, atque aeternitatem. L. Augentibus. Duac. editio. Verbis et promissis ejus. L. Si habitaculi tui parietes. L. Tremiscerent. L. Non jam senectute. L. Deest tibi in L. Properaret. L. Quanta illic coelestium regnorum voluntas. Duac. Mentis nostrae. L. Quamque perversum. L. Et deest in Lip., sed habet Duac., cui consonat edit. S. Cypr. Reiteratis. L. Ita etiam edit. S. Cypr. Lip. vero acceleretur. Et monentis eum, qui de persecutione sollicitus, de accersione securus, non consentit, ita Lip. edit. S. Cypr. habet sollicitis . . . . securis . . desiderium. In reliquis consentit Duacenae. Firmissimi. L. Voluntaria similitudine. L. Ne hoc ipso se putantes reprobos, pejore desperatione. L. Praecinget, et ducet qua non vis. L. Duac. Ad quam mortis molestia nolens ductus est, et reliquit hunc infirmitatis affectum, quo nemo vult mori, usque adeo naturali, ut, etc. Adjuvare. L. Exundatione. L. Precantes Dominum. L. Carnis et animae, inter incognita saeculi. Duac. Ad tam incognita. L. A corpore. L. Duac. cum ratio funeris. Opera perficienda. L. Multo familiarius atque conjunctius. L. Quam potest. D. Tenendam. D. Hujusmodi eorum. L. Quisquis ille impletus pro defuncto. D. Deum deprecatur. L. Sibi sui cadaveris. L. Filii defuncti. Lips. et edit. S. Aug. Supplicatio quaedam fuit. L. et edit. S. Aug. Non parva est universae Ecclesiae. D. Sacrificia . . . . offeruntur. L. Fiat ipsa damnatio. L. Julianus Pomerius in Dialog. de Animae natura, octo libris comprehenso, lib. VIII qui, teste sancto Isidoro, de resurrectione agebat, seu finibus bonorum et malorum, quod opus omnino periit. Satis est de paradiso coelesti scire. L. In quo. D. Generali nomine quidquid. L. Spiritu. L. Ita in Lips. et Duac. At vero S. August. editi libri habent ita secreta, et remota, et . . . . arrepta . . . . atque mundata. Verbumque Dei per quod. L. Secretum quietis aeternae. L. Quam id ipsum significasse. L. Superior super terram, alter vero infernus inferior sub terra esse. L. Nos utique liberans. Lip. ed. S. Aug. nos undique. Lips. Et hunc quidem dicens infernum (ait): Fratres. Lips. Infernum inferius, nisi quia infernum est superius. Apud ipsos inferos. L. et edit. S. August. Dominus venerat ad infernum. L. et edit. S. Aug. In aquam: desunt haec in L. et in ed. S. Aug. Venire ad vos. L. Inferi, eo quod infra sint, Latine appellantur. L. Nihil suave habeant. L., sed Duac. et edit. S. Aug. habent sub se. Per illas corporalium rerum similitudines sic demonstratur, ut quorum defunctorum animae, etc. L. et edit. S. Aug. Perfectorum nostrorum. Sola edit. D. contra L. et S. Greg Quia aedificationem sola Lips. et paulo inferius edit. S. Greg. habet sed aeternam. Dum viveret. Lip. Non tam. L. A poenis. L. Si quem movet. Lip. cum edit. S. Aug. Raptam. L. Aliter Duac. quam editio L. et S. Aug. Non sic vivere posse in incommutabili substantia, sicut angeli vivunt. Locus iste aperte corruptus est in edit. Duac. in qua ita legitur: Angelis adaequata perfectum naturae suae modum obediens, vivificata et imperans, et vivificans, tam inaestimabili felicitate, ut sit ei gloriae, quod, etc. L. Interpositione suae mortis aperiret. L. In hunc mundum venientis, ut ait, etc. L. Quod die. D. Ultra ad remedium. L. Post hujus commorationis excessum. L. Ita Duac. et edit. Cassiani. At Lips.: Nonne ultra omnis ineptiae, non dicam fatuitatem, sed insaniam est, vel leviter, etc. Materiam carnis. L. et ed. Cas L. et C. ed., qua nunc hebetatur pinguedine. A Christo L. Communicationem animae. Duac. Confidens. L. Duacena: Profiteri animam habere posse similitudinem corporis, et corporalium omnino membrorum quisquis negat, etc. Hic sensus abs dubio obscurus est, et corruptus contextus: quare ex Lip. emendavimus, prout legitur etiam in Augustino. Caetera aliquantum discrepant, sed absque ullo errore, vel sententiae inversione: itaque retinuimus Duacenam. Videtur vel ambulare, vel sedere, vel hac atque illac gressu, vel etiam volatu avolare, quod, etc. Lip. cum S. August. edit. Incorporeo igne. L. Concremari se. L. Deprecabatur. L. Unusquisque etenim quantum exigit culpa, tantum illic sentiet et poenam. L. Et alius plus. . . et alius minus. L. Diversitas operum. L. Deest evidenter in Lips. Pro levibus culpis, quibusdam, etc. L. Sancto Spiritui. L. Superaedificaverit. L. Lignum. L. Hoc deest in Duac. Sollicite est. L. Deest enim in Duac. Duac. pro severissimum, habet ultimum. Tota haec periodus usque ad unde et post aliquanta, desideratur in Lips. Acsi. Lips. In aeterno igne mergendi sunt, una eademque supplicii qualitate damnandi sunt. L. Non in uno eodemque spatio cruciatum spiritus sustinebunt. L. Transitoria. L. Sua bona. L. Quicunque Christi probantur, utraque aedificia, velut ignis, et alia consumunt. L. A corporibus. L. Invicem deest in Lip. Elevans autem . . . vidit Abraham a longe. Lip.; et infra: ut intingat . . . . in aqua. Lips. Mitte Lazarum, ut intingat extremum digiti sui in aqua ut refrigetur linguam meam. In qua fidelis cognitione, etc. Lips. Et mali dum cum eis torquentur, quos in hoc mundo despecto Deo dilexerunt, eos non solum sua sed etiam, etc. In opere. L. Aeterno supplicio. D. Aspiciunt. D. Arctius. L. In loca tormentorum. L. Fuerunt. L. Fidelium defunctorum animarum, quam desideria eorum accipiantur. L. Consuetudo fidelium, cum se . . . commendant, et . . . praeoptant. L. A transeuntibus. L. Paulo post pro certum, habet Duacena incertum: forte legendum fuit in certo. Percipiunt. L. Reperio, illorum potius sententiam assequor. D. Moveantur deest in Duac. Attamen mortui. D. Dominum crebro, etc. L. Atque mirari. Desunt haec in Duac. sed habet L. et ed. S. Aug. Reconditum. Ita utraque nostr. ed. L. et Duac. In ed. S. Aug. legitur recautum, et in aliis cod. repositum. Quae ignorabat, magna molestia liberaret. L. et similiter. Nostra peccata. L. Credis. D. Sanctos patres. L. Nondum desideratur in D. Perperam ex hoc loco colliget aliquis Origenem, et cum eo Julianum nostrum, in ea fusise sententia, quae, licet veterum nonnulli tenuerint olim, nunc jam ab Ecclesia proscripta est, justorum quorumcunque animas, etiam plene ab omni labe purgatas, ante extremum judicii diem intuitiva ac beatifica Dei visione minime donandas esse. Quod hic observari operae pretium est, propterea quod ab hujus temporis haereticis, qui hujusmodi errorem amplexati sunt, valde urgetur hic Origenis locus: qui quidem, ut in aliis saepissime erraverit, hic certe nihil docet ab orthodoxa fide alienum. Loquitur enim, non de justorum gloria essentiali, quae in visione clara Dei ejusque fruitione consistit, quaeque jam semel adepta nulla re minui potest, vel augeri; sed de laetitia quam theologi vocant accidentalem, quae, ut multa sunt quibus potest amplior fieri, non erit certe completa ante extremum judicium. Augetur autem hujusmodi gaudium in beatis, verbi gratia, ex peccatorum conversione, veraque illorum poenitentia, ut habemus in Evangelio (Luc. XV, 7) , tum ex parentum, amicorum, charorumque aeterna salute; ac demum proprii uniuscujusque corporis resurrectione atque glorificatione complebitur. Quod et ipsa Apostoli verba, quem suae sententiae vatem proferebat Origenes, aperte innuunt: namque, ut alias interpretationes justissimas omittamus, non inquit Apostolus: Ne sine nobis coronarentur, sed perfectionem consequerentur, sive, ut habet Vulgata nostra, consummarentur: quasi non essentialem ac praecipuam suarum virtutum mercedem dilatam, sed quoddam laetitiae complementum accidentale significare vellet, quod ante nos discedentes non essent ante nos accepturi, quippe ex nostro consortio atque ejusdem felicitatis participatione exsurgens. Id ipsum postrema Origenis verba demonstrant, quibus ea quae de singulis beatis statuerat ad beatorum omnium caput et exemplar transferens, ne ipsum quidem Christum Dominum, qui sedet jam ad dexteram Patris sui, perfecta fruiturum laetitia concludit, donec ab electis suis, quorum est caput, divulsus quodammodo videatur. Quae verba quis est qui de quadam laetitiae accidentalis accessione non interpretetur? Illud deinceps quod initio ait, non esse sanctis in coelo perfectam laetitiam, donec pro erroribus nostris dolent, et lugent peccata nostra, caute intelligendum est: quatenus ita peccata nostra detestantur, adeoque vehementer vellent nullum a nobis admitti scelus, ut, si fieri posset, tristarentur ac prae dolore lacrymas funderent, quo loquendi genere et angeli pacis amare flere dicuntur in Scriptura. Sed nimirum habitant jam cum Christo regnantes in pacis et laetitiae regione, in qua nullus amplius eos luctus, nullus clamor, neque dolor, ultra tentabit, quoniam abstersit Deus omnem lacrymam ab oculis eorum. Itaque felicissimam sortem adepti, a qua nulla prorsus re deturbari poterunt, gaudere quidem ac laetari amplius, iis quibus aiebam rebus, valent, tristari tamen earum absentia ac dolore affici non valent. Sed nimis fortasse pro instituto nostro. Qui plura velit, consulat in eam quaestionem celebriores de Schola theologos, D. Thomam 1-2, q. 4, art. 5; Bellarminum contr. 7, lib. I, c. 2, et sequentibus, tum alios, quos percensere non vacat, sed quos legisse non poenitebit. Est praecellens aliqua. L. Addidit. L. Deest. L. Sicut ipse exspectatus es. L. Offerri. L. Quae necessarium est nosse. L. Editio S. Aug. prosequitur: vel quos necessarium est ea nosse. Qui potuisset. L. Legitur. L. Etiam mortuus editio S. Aug. Ex Hebraeis, quia in eorum non est canone. L. Duacena consona est edit. S. Aug. Animae (ut conjicimus) nullatenus sentiunt. L. Tractare videtur. L. Vitae . . . . qualiter disponantur. L. Genera. L. genere D. et edit. S. Greg. San-Maur. Miram deest in L. Sit foris aliquid L. Postmodum. L. Luca deest in L. Et Lazarum. L. Aspexit. L. Pro nobis omnibus. L. Facile deest in L. Justi vero, in tormentis semper intuentur. L. Si essent desunt in Duac. Animas utraque nostr. edit. Animum S. Greg. ed. laudata. Hoc eis adauget obsequia gaudiorum. L. sola. S. Greg. edit. laudata vix differt a Duac.: hoc eis veniat in obsequium. Ulla vita. L. Quem dum sequeretur. L. Parte deest in L. Fuit D. Iste idipsum iterum respondere. L. Ad quos audiendos eo duce venerat, qui recentissimum recordabatur facile narravit. L. Breve, inquit, recolis; verum est: in somnis, etc. L. Nec esse illigatos, sed clausos et otiosos oculos tuos, nihilque illis te videre? L. Aperuit. Et continuo sicut, etc. L. Similes deest in D. Lips.: Sed tamen vera laetitia et vera molestia factae de substantia spiritali. D.: Magnae magnitudinis interest. Lips.: Quae inferna dicuntur, atque ob hoc vehementius sentiantur. Narravissent. L. Quod remunerationem. L. Sola jucunditate. L. Et martyr Dei magnificus. L. Tam feliciter migrandi. L. Haec die, ac nocte. L. Separarentur. D. Regnum Christi. L. Nisi illo. Ita ambae nostrae editiones. Melius abs dubio in editis S. Aug. ne sine illo. Lips. aliter: nec ad reconciliationem, si forte per poenitentiam malamve conscientiam, etc Nam nunc. L. Beatitudo coelestis. L. Vestrorum. L. Joannes deest in Lips. Certabant. Sed aperte ad totum. L. Quod est regnum Christi. L. In aliis codicibus. Lips. Cognovimus. L. Judicandae sunt. L. In valle. L. Agnoscas. L. Dei judicium. L. Designant. . . . aut omnes dicit. D. Ipsis. L. Esse futurum. L. Hunc omnes judicii ultimum diem dicimus, id est, futurum novissimum tempus. L. Tendatur. L. Omnipotens Dei Filius. L. Ad judicium cum sanctis omnibus. L. Plangent sc. L. Ventis coeli, a summo coelorum. L. Judicii sui. L. Ad faciendum judicium de coelo. L. Examinis. L. Ecce deest in D. Et falsos prophetas, propter Antichristum, ne aliquis. L. Ab aquilone. D. Subito enim. L. An vere sit Christus. L. Apparuit. D. Signi, hoc est, crucis. L. Melius Lipsiens. quam Duac., cujus haec lectio est: Sol non radiabit; quando crux sole et luna praeclarior est, etc. Antecedit praeferens. L. Et ambitu praeparationis, armisque annuntiat. L. Ratio perspicua est. L. Mendacium deest in Lips. Ait Dominus ad Job. L. Exterriti. L. Gloriam Dei. L. Christi in qua. L. Ut gaudeant. L. Pupugerunt. L. Ad novissimum judicium faciendum . . . . . etsi ejus alia distinctio non ponatur. L. Per adventum Filii hominis. L. De coelo descendens judex omnibus apparuerit manifestus. L. Peregrinatur. L. Inventurus est. L. Sellas dicunt. L. Sedebit. L. Partietur. L. Discipulos suos. L. Faciunt. L. Reperitur. L. Haec in Hieronymo frustra quaesivimus, alterius forte verba sunt: illa certe stylum Hieronymi vix sapiunt. Duacen., paulo aliter: Mortui suscitantur corpore: qui prius habuerant corruptibilia incorruptibilia recipientes. Vel stipula adjicit L. Facile transfertur. L Resurgent incorrupti. L. Aereum. L. Tolosanae scribit male L. Et vivimus, in qua etiam aut pro recte factis, etc. L. Sicut sine ulla corruptione, onere, difficultate. L. Caro, non spiritus sint. Praebens. D. Quorumcunque majora corpora. L. Lip.: In ejus aetatis robore. Edit. S. Aug., in ejus aetate, et robore. Duacena, Non esse venturum. Meritis pro mentis. L. Laboriosa. L. Duac.: In eam resurrecturi creduntur. Procedentibus. L. Venturi sunt. L. Ut quidquam inquam impedimento. L. Omnes generaliter. L. Reviviscentium singulorum. L. Aut macri. L. Lectionem Lips. et edit. S. Aug. praeferendam hoc loco duximus Duacenae, quae est hujusmodi: Sed sit hoc in concilio creatoris, ut . . . . in caeteris autem corporibus bonis aequalia cuncta reddantur. Ita, etc. Discrepat etiam hoc loco lectio Duacena a Lip. et S. Aug. quam secuti sumus. Illius autem verba sunt: Sic autem corporibus . . . . sicut est vocum, quibus cantus impletur. Hoc fiet, etc. Vel onere. L. Deest non in L. Incessabilis. L. Nubent . . . . accipient. L. Glorificati corporis. L. Languidae eadem velut medicamenta. L. Insumendi ibi cibi aut potus necessitas nulla erit, quae corruptioni tantum in hac vita tribuitur, non incorruptioni, vel immortalitati, quae post hanc vitam futura est. Veteri enim juxta quod. L. Pro panem habet Lips. plane. Necessitatem manducandi. L. Aliquid peccatum. D. Utique incorruptibilia corpora, incorruptibilibus vestimentis, utentur. L. Incorruptibilium corporum, prorsus incorruptibilia. L. Deest in in Duac. De quo erant desunt in D. Visus humanos. D. Adjicit Lip. reperire non possum. Adae damnatione. L. Naturae. D. Sua integritate. L. Saepe quidam . . . . . qui dicunt. L. Mente habet D. pro in cute. Duac.: Si quis est . . . confractus qui de hac vita. Sibi. D. Lips., quia pravum est, aut ideo quia parvum, aut ideo quia nimium. Quamvis. L. Lips.: Si capilli toties tonsi, unguesve desecti ad sua loca redeunt, cum deformitate non redibunt, nec tamen, etc. Editio Maurina ad Duac. magis accedit: Si capilli . . . . unguesve desecti ad sua loca deformiter redeunt, non redibunt. Materiei. D. Intelligo. L. Lips.: Ea quae formae factura fuerant enormitatem, massae accessura esse. Totum de toto. L. In massa . . . . . ad massam. L. male. Lips., remanente. Editio Maurina, remearet. Lips.: per unum mediatorem Dei et hominum, resurgent etiam ipsi unusquisque cum sua carne. Aut deest in Lips. Et deest similiter in Lips. ideoque alium sensum elicit. Lips., cum Christo, Duae enim sunt differentiae, ut in judicio ordines hominum. L. Lips.: Coelum sursum, et terram, ut discerneret. Lips. habet eamd. lectionem quam supra annotavimus. Lips., scientia conscientiam. Lips. loco hujus infirmus, et visitastis me, habet nudus, et cooperuistis me. Astantibus reprobis. L. Lips., solita pietate eripias, et . . . . congregandos ascribas. Lips., omnibus nominibus. Lips.: Quoniam mortis est auctor, infernarumque poenarum, universarumque simul daemonum societatum. Et viventia. L. Pro ait habet Duac. aut. Sempiterno supplicio punienda. L. Lips., poterunt, quod paulo post non habet. Aut hominum, et daemonum. Lips. Aut et hominum, et daemonum. Editio Maurina. Scientiae deest in L. Quia pro qui habet male Duac. Dominum Christum. L. Expressum. D. Adjicit insuper Lip.: Et omnis qui non est inventus scriptus in libro vitae, missus est in stagnum ignis. Munera praemiorum. L. In qua ad faciendum judicium videndus est Christus. L. Plene. L. Haec deest in Duac. Mutatione. L. Praeteribit. L. In quorumdam codicibus. L. Partibus. L. Sanctae Trinitatis. Duac. Pro nos, habet Duac. illos. Corporis. L. Valentiae, habet Lips. pro potentiae. Utique. Duac. Quicunque. Duac. Est deest in Duac. In singulis nobis. Desunt haec verba in Lips., sed habet etiam edit. Maur. S. August. Illuminabit. L. Angeli eorum in coelis. L. Utrumque arbitrium. L. In aeternam ultricium. L. Rationabilem. L. Duac., potentia mentis non latet, altera, quae experientis sensibus inhaeret. Aliter Duac., Ille si per imperitiam negligat; ille si miseria careat. Deest malis in L. Cantabunt. L. Emendavimus hunc locum ad edit. Maurinam S. August., supplendo illa verba quod non accepit, reliquis immutatis, licet in ea melius legitur: tamque nollet. . . . . quam nec in corpore, etc. Aliter, sed corrupte, in Lip.: Atque in id beata illa civitas magnum in se bonum videbit, quod nulli superiori ullus inferior invidebit, sicut nunc non invident archangelis angeli caeteri, tanquam velit esse unusquisque quod non accepit, quamvis pacatissimo concordiae vinculo ei qui accepit obstrictus. Contradictione deest in Lip. Lip., Et virtus, et copia, et gloria, et honor, et pax, et omnia bona? Operibus, quae fecit; et benedixit Deus diem septimum, et sanctificavit, etc. L. Vel octavus aeternus. L. Velut octavus aeternus, qui . . . . sacratus est. Edit. Maur. S. Aug. Lip. Nam quis alius noster est finis, nisi?

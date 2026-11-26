@@ -1,17 +1,17 @@
 ---
-id: pl.192.5920
-sigla: pl.192.on-the-catholic-faith-and-the-lords-prayer
+id: pl.192.5920.la
+work: pl.192.5920
 title: "On the Catholic Faith and the Lord's Prayer"
-work: "On the Catholic Faith and the Lord's Prayer"
 creator: "Hugh of Rouen"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 192"
+authority-type: father
+edition: "PL 192"
 columns: "192"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5920.xml)"
 status: current
-anchors: "sigla.reference — {#pl.192.colN}"
+anchors: "migne-column — {#pl.192.colN}"
 ---
 
 # On the Catholic Faith and the Lord's Prayer
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.192.colN}"
 **Author**: Hugh of Rouen  
 **Series**: PL 192  
 **Columns**: 192  
-
 [192] {#pl.192.192}
 De fide catholica et oratione Dominica
 HUGO ROTHOMAGENSIS ARCHIEPISCOPUS SUPER FIDE CATHOLICA, ET ORATIONE DOMINICA.(Ex manuscripto codice bibliothecae Regiae edidit MARTEN. Ampl. coll., IX, 1212.)
@@ -119,5 +118,5 @@ Misericordias Domini in aeternum cantabo (Psal. LXXXVIII, 2) . Psalmista prophet
 23. Tandem in calce operis, aspirante Domino, terminandi, recolamus Ecclesiae praesentis exordium orientis, provectum provectae, complementum perenni gloria consummandum. Exorta est siquidem per fidem praesens Ecclesia, patriarcharum et antiquorum fide progenita, legis censura, et prophetarum doctrinis educata, apostolorum et evangelistarum atque doctorum ubique terrarum virtutibus dilatata, cum Christo Jesu universorum Deo et Domino sponso suo, stola beatitudinis perornanda. Nos denique tantae matris filii ab Aegyptia servitute, digito, signis et prodigiis liberati, dum sub angustia temporis agno paschali pascimur, septem dies azymorum observare jubemur, qui cum Apostolo protestamur, quia Pascha nostrum immolatus est Christus, unde idem sequitur, dicens: Itaque epulemur, non in fermento veteri, neque in fermento malitiae et nequitiae (I Cor. V, 7, 8) : malitiae, in perpetratione peccatorum; nequitiae, in pertinaci defensione malorum; sed in azymis sinceritatis et veritatis; sinceritatis, pro concupiscentia carnali semota; et veritatis, pro perseverantia in fide catholica. Eapropter Deo Patri septemplici precum devotione suppleamus, et impetrata precibus gratia, septem donis sancti Spiritus superinduamur, et ad septem beatitudines suspiremus, quas intra septem dies beata visione summae et individuae Trinitatis, unius et simplicis Deitatis, adipisci deposcimus in unitate sanctorum omnium, per infinita saecula saeculorum. Amen.
 
 
-[192] {#pl.192.192}
+[192] {#pl.192.192.2}
 Hos dialogorum libros habes in tomo quinto nostrorum Anecdotorum.

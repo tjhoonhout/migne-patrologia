@@ -1,25 +1,24 @@
 ---
-id: pg.158.2729
-sigla: pg.158.dissertation
+id: pg.158.2729.grc
+work: pg.158.2729
 title: "Dissertation"
-work: "Dissertation"
 creator: "PG 158 (anthology)"
 language: grc
 original-language: yes
-authority-type: patristic
-volume: "PG 158"
-columns: "5–6"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PG 158"
+columns: "5–10"
+source: "Patrologiae Cursus Completus, Series Graeca (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pg/2729.xml)"
 status: current
-anchors: "sigla.reference — {#pg.158.colN}"
+anchors: "migne-column — {#pg.158.colN}"
 ---
 
 # Dissertation
 
 **Author**: PG 158 (anthology)  
 **Series**: PG 158  
-**Columns**: 5–6  
-
+**Columns**: 5–10  
 [5] {#pg.158.5}
 potius, quam seniorem ac magistrum, discipuli aut amici juvenis gratia opus illud elucubrantem designant. Præter Annales scripsisse Dissertationes theologicas ex specimine Pontani nostri opera edito didici; Epistolas quoque V. C. Leo Allatius adjungit, quas nondum vidi. Cætera de eo mihi ignota profiteor. Hoc certe exploratum studiis a puero deditum fuisse, φιλόπονον καὶ φιλομαθῆ, qui tot tamque varios, sacros profanosque scriptores evolverit, ex eorum operibus illustria quæque excerpserit, miroque artificio in unius orationis seriem contulerit.
 Ad Græcum Annalium textum quod spectat, illum ex duobus Claromontani nostri collegii exemplaribus describendum curavi, eorumque lacunas librariorum fraude aut incuria frequentes, partim ex Fontisebraldensi codice a celsissima principe sacri illius parthenonis antistita generali, Joanna Baptistide Borbonia, mihi humanissime communicato, partim ex submissis Roma Vallicellani, ac Monachio Bavaricorum codicum subsidiis à VV. CC. Luca Holstenio et Simone Wagnerechio S. J. P. subsidiis supplevi, variantes lectiones ascripsi, Leunclavii interpretationem in plerisque emendavi, aliaque insuper adjeci, quæ ex Adnotationibus commodius repetentur.
@@ -32,3 +31,40 @@ Est in familia Cæsaris nostri, Domine, vir præstans ingenio, cognitionis varie
 [6] {#pg.158.6}
 
 ### Dissertatio
+
+### Caput Primum
+
+### Caput Secundum
+
+### Caput Tertium
+
+
+[7] {#pg.158.7}
+que transcribendis in Latinam veterum scriptis utcunque par sit; in quo ut amici plenum insignis erga me benevolentiæ judicium satis agnosco, ita meas vires ac in utraque lingua facultatem nemo me rectius metiri vel potest, vel debet. Quoniam vero non prorsus rejecturos homines eruditos sperabam, quod auctore tali viro præstandum reciperem, præsertim ostendente per litteras, se auctoritatem consilii sui nunquam defugiturum : feci sane, quod ille jubebat, et utrumque Romana civitate donavi, non ut imperator quispiam, sed velut unus ex multis, qui ejus rei curandæ mandatum ab imperatore haberet. Cumque prior hoc tempore Glycas in publicum exeat, Constantino mox subsecuturo : libet hoc loco spectatoribus hominis Græci, et omnino hactenus incogniti, quid jus civitatis adeptus, vicissim reipublicæ fructus ex se promittat, quam brevissime poterit, indicare. Nimirum agnoscit, in civitatem admitti se non debere nudum ac inopem : ne lustro appetente, censoribus pervulgatum illud, ex animi sententia, præfantibus, egestatem mox ipse suam fateri cogatur, et loco motus vel ærariorum in numerum ordinemque redigi, vel capite censeri, vel prorsus jure civitatis excidere, quod quidem amittere turpius, quam ab initio non impetrasse. Quamobrem diviso in triunces facultatum hujus asse, deque iis æstimatione facta videamus, an in censum redigi possit. Universa Glycæ commentatio quatuor in partes est distributa. Earum prima rerum primis sex diebus ab ortu mundi conditarum enumerationem præclaram continet, immistis passim arcanis naturæ, cum admirabili expositionis varietate, quæ religiosum et amantem opificii providentiæque divinæ lectorem non potest non singulari voluptate quadam afficere. Secunda temporum seriem ab initio mundi usque ad Christum ex Ecclesiæ doctrina præcipue tradit, et ejus causa, cui librum elaboravit (appellat autem hunc filium), plurima de sacris intertexit. Quippe primorum imperiorum tam initia, quam progressus ex iis tanquam certis testibus, petere maluit : cum de Nabuchodonosore, de liberis ejus, totoque Assyriorum imperio (ut omittam antiquiora) perpauca, vel nulla potius memoratu digna in extrariorum, quos gentiles dicimus, scriptorum monumentis reperiantur. Sic autem hæc tractat, ut obiter de quæstionibus minime vulgaribus disserat, citatis auctorum gravissimorum testimoniis : quorum cum non pauci nobis plane sint incogniti, pretium nos operæ facturos existimabamus, si antiquitatis studiosorum in gratiam, illorum nomina statim huic Proœmio subjiceremus. Et judicat profecto Glycas noster de maximis rebus haud absurde, quibus in rebus recte conformata esse, ac præsertim illorum judicia, quorum animi per ætatem adhuc nonnihil cæcutiunt, nec verum pervidere possunt, plurimum interest; verbi gratia, de prædictionibus astrologicis; de vi siderum, an ea mentes hominum regant : de monstrosis fœtibus; de divinationibus; de fato; de bonis et malis geniis; de animo; de prævisione divina, num illa peccati causa sit; de obdurationibus impiorum; de magicorum et verorum prodigiorum discrimine, quo loco de Antichristi etiam miraculis ac præstigiis agit; de variis tam philosophorum, quam hæreticorum opinionibus. Quod si quis arbitratur, hisce de rebus minime disserendum vel in historia, vel in adnotatione temporum, is sciat, primum hæc junioribus esse perscripta, quorum animos rectis sententiis (ut paulo ante significabamus) imbui, permagni refert. Deinde velim Glycæ nostro vel illam ob causam sit æquior, quod pleraque non ita prolixe, nec confuse tradiderit, ut Cedrenum et alios factitasse videmus, qui compendia quædam promittentes, volumina prorsus ingentia, quæque sine tædio perlegi nequeunt, posteris reliquere. Post Christum natum, parte scilicet operis tertia, cum imperio Romano historiam Ecclesiæ conjungit. Est
+
+
+[8] {#pg.158.8}
+autem hic accuratus admodum in brevissimis annorum notationibus, quibus imperatores singuli rerum potiti fuerunt. Non omnia quidem illorum vel dicta, vel facta recenset (nec enim hoc vel instituerat, vel etiam facere debebat, Annales mundi breves scripturus), memoria tamen, indicationeque digna minime præterit. Et quia tandem imperium Romanum Byzantium sive Constantinopolim Græcos ad homines translatum fuit, ejus ipsius regni seriem, ac res ab regibus gestas, diligenter extrema in parte prosequitur; quod existimaret, ibi principis atque maximi per orbem terrarum imperii sedem esse, cum quo res occidentis, hoc est nostras, minime conserendas statueret. Hanc ipsam ob causam nostra silentio præteriit, quorum ex aliis notitia peti non difficulter potest. Vicissim nostri fere nihil de Orientalibus istis principibus, post factam Caroli Magni temporibus imperii divisionem, memoriæ prodiderunt; conantibus utrisque suæ nationis hominibus opera sua servire. Possum autem vere polliceri lectoribus, in hac extrema parte multa notatu apprime digna reperiri, quorum ne verbo quidem prolixarum historiarum scriptores meminerunt. Atque harum in rerum expositione pervenit ad ea tempora, quæ nostram hanc ætatem annis paulo amplius cccc præcesserunt : hoc est, ad Joannem Alexii Comnenum, cui Pulchri cognomen datum fuit. Arbitror ex his abunde jam liquere, Glycam nostrum quosvis apud censores facile dignum se probaturum, qui Romanam in civitatem admittatur. Cæterum ut partim non essent, qui forte res ab sequentibus Joannem principibus gestas desiderarent, partim ut ipse Glycas eo confidentius in hominum oculis hac etiam commendatione fretus appareret : adjicere quoddam velut ἐπίμετρον de nostro voluimus, quo census ejus nonnihil augeretur. De certissimis enim scriptoribus, in quibus locum facile principem obtinent, Choniates Acominatus, Nicephorus Gregoras, Laonicus Atheniensis, Byzantinam historiam, filum ipsius Glycæ secuti, ad ejus regni per Turcos eversi finem contexuimus; ut quod sparsim hactenus, et ex variis petendum erat, uno jam libro commode lectores comprehensum invenirent. Apud te vero, Domine, novum hunc civem Romanum ab initio
+
+
+[9] {#pg.158.9}
+M. GLYCE EPISTOLARUM LECENSIO.
+rabilem monachum atque stylitam dominum Jeannem Sinaitam: Num animum ad eos advertere oporteat qui dicunt, evangelicam sententiam, qua habet, « Pater major me est », non ita accipiendam, ut Christi humanitas unam habeat hypostasin. Incipit: Καὶ δι᾿ ἄλλα μὲν ἅπερ οὐδ᾿ αὐτὸς ἀγνοεῖς, ὁσιώτατε ἄνερ, μείζονα λέγεται τὸν αὐτοῦ Πατέρα καλεῖν ὁ Κύριος, etc.
+LXXX. Fol. 251, pag. 2. Τῷ πανεντίμῳ καὶ ἐν ἁγίῳ πνευματικῇ ἡμῶν ἀδελφῷ κυρῷ Ἰωάννῃ τῷ Τριχᾷ περὶ τοῦ οὓς καὶ ψυχῇ ταύτῃ ἐστὶ κατὰ φύσιν, ἐς καὶ τοῖς ὀνόμασι διαλλάττουσι. Ad honorabilem in Christo fratrem nostrum dominum Joannem Tricham, quod meus et anima ejusdem natura sunt etsi nominibus dividantur. Incipit: Οἶδα μὲν οὖν, ἀδελφέ, ὦ ὅτι καὶ τοὺς περὶ ψυχῆς καὶ νοῦ λόγους μυθεῖν ἄξιοις· οὐκ ὀλίγα γὰρ ἀμφιβάλλεις, etc.
+LXXXI. Fol. 253, pag. 2. Τῷ τιμιωτάτῳ μοναχῷ κυρῷ Ἰωαννίκῳ Γραμματικῷ, εἰ χρὴ προ-ἐχειν τοὺς, λέγουσιν ὅτι οὐκ ἔξεστι καταλύειν ἔν τε Τετράδι καὶ Παρασκευῇ τὰς νηστείας, εἰ καὶ τύχῃ συμπέσειν αὐταῖς οἷαν δή τινα δεσποτικὴν ἑορτῶν. Ad venerabilem monachum dominum Joannicium Grammaticum, num advertere oporteat ad eos qui dicunt non licere in quarta feria atque Parasceve dirertere jejunium, etsi occurrat in iis aliqua Dominica solemnitas. Incipit: Ὅτι μὲν οὖν, ὁσιώτατε ἄνερ, ἐν νηστείᾳ διάγειν ὁ πιστὸς ὀφείλει λαὸς ἔν γε Τετράδι καὶ Παρασκευῇ, σύμφημι τοῦτο κἀγώ, etc.
+LXXXII. Fol. 260. Τῷ τιμιωτάτῳ μοναχῷ κυρῷ Ἀλυπίῳ ἐγκλείστῳ, περὶ τοῦ εἰ ἔστι τις διαφορὰ πυρὰ τε τοῖς μάρτυσι, παρά τε τοῖς ἀσκηταῖς. Ad venerabilem monachum dominum Alypium inclusum: Num sit discrimen aliquod inter martyres et ascetas. Incipit: Εἰ δὲ καὶ τοῦτο βούλει μαθεῖν, ὁσιώτατε ἄνερ, εἴγε διαφορὰ τίς ἐστιν, etc.
+LXXXIII. Fol. 261. Τῷ αὐτῷ, περὶ διαφορᾶς πρώτου καὶ δευτέρου γάμου. Ad eamdem, de differentia primarum atque secundarum nuptiarum. Incipit: Εἰ δὲ καὶ περὶ διαφορᾶς πρώτου καὶ β᾿ γάμου βούλει μαθεῖν, ὁ Θεολόγος σε διδάξει Γρηγόριος λέγων, etc.
+LXXXIV. Fol. ἑοδεμ pag. 2. Ἔτι καὶ τοῦτο ἀπόρηται, εἰ μετὰ θάνατον αὐτίκα ἡ ψυχὴ σωματικῷ πυρὶ παραδίδοται. Insuper et illud inquiritur, num post mortem statim anima igni materiali atque sensibili tradatur. Incipit: Ὁ Διάλογος Θεῖος Γρηγόριος καὶ τοῦτο μετὰ τῶν ἄλλων ἐρωτηθεὶς παρὰ τοῦ διακόνου ἐκείνου, etc.
+LXXXV. Fol. 262, pag. 2. Τῷ αὐτῷ, περὶ τοῦ πῶς οἱ προφῆται, προεφήτευον, καὶ ὅπως ἠξιοῦντο θείων ὀπτασιῶν. Ad eamdem, quomodo prophetae vaticinarentur, et quomodo divinas visiones meruerint. Incipit: Εἰ δὲ καὶ τοῦτο βούλει μαθεῖν, ὁσιώτατε ἄνερ, ὅπως οἱ διὰ πράξεως καθαρθέντες, etc.
+LXXXVI. Fol. 264. Τῷ αὐτῷ, εἰ χρὴ προσέχειν τοῖς λέγουσιν ὅτι πρὸς γε τοῖς ἄλλοις· καὶ τὴν θείαν οὐσίαν ἐπιγνώσονται τότε μετὰ ἀκριβείας οἱ ἄνθρωποι. Ad eamdem, quid de iis qui dicunt prae aliis divinam naturam ab hominibus perfecta cognitione comprehendi posse Incipit: Τοῦ μεγάλου Πάν-
+
+### Caput Quartum
+
+
+[10] {#pg.158.10}
+Α λοῦ τινὲς ἀκούσαντες εὐθὺ λέγοντας, « Ἐκ μέρους ἄρτι γινώσκομεν, ἐκ μέρους ἄρτι προφητεύομεν· ὅταν δὲ ἔλθῃ τὸ τέλειον, » e.c.
+LXXXVII. Fol. 265, pag. 2. Τῷ αὐτῷ, περὶ τοῦ ὅτι κατ᾿ οὐδὲν οὐ προλαβόντες ὠφελοῦσι κόποι τοῖς ὅπως δήποτε τὸ τέλος διαφθείραντες, καὶ ὅτι καταλαλῆσαι τινα τοῦ προεστῶτος αὐτοῦ καὶ λίαν ἐστὶ βλαβερόν. Ad eamdem: Quod nihil proficiant labores praecedentes iis qui finem demum corrumpunt, et quod propriis praepositis obloqui valde noxium sit. Incipit: Ἀναγκαῖον εἰδέναι σε καὶ τοῦτο, τιμιώτατε ἄνερ, ὅτι ὁ μοναχὸς ἐκεῖνος πολλὰ μὲν ἐπί τινι διακονίᾳ κοπιάσας, etc.
+LXXXVIII. Fol. 268, pag. 2. Πῶς δὲ καὶ τὸ Χρυσοστομικὸν ἐκεῖνο ῥητὸν ἐκλαμβάνεσθαι χρὴ τὸ ἐξγον, « Ἐπόρνευσέ τις μετὰ τὸ φώτισμα, οὐδὲ παρὰ μυθία λείπεται τῷ ἁμαρτήματι λοιπὴν. » Quomodo accipi debet illud Chrysostomi dictum: Si quis fornicatus fuerit, postquam illuminatus est, non amplius solatium relinquitur peccato. Incipit: Εἰ δὲ καὶ πρὸς ἄλλοις ὁ Χρυσοῤῥήμων Ἰωάννης φορτίον ἔδοξε λέγων ὅτι οὐδὲ παραμυθία λείπεται τῷ ἁμαρτήματι, etc.
+LXXXIX. Fol. 269. Τῷ τιμιωτάτῳ καὶ λογιωτάτῳ μοναχῷ κυρῷ Ἰωαννίκῳ τῷ Γραμματικῷ, εἰ χρὴ προσέχειν τοῖς λέγουσιν ὅτι ὁ ἐν Κορίνθῳ τῇ μητρυιᾷ αὐτοῦ συμπαθεὶς οὐ δαίμονι παρεδόθη ἀκαθάρτῳ εἰς ὄλεθρον τῆς σαρκός, ἀλλὰ ἀφορισμὸν ἐκεῖνος ἐδέξατο τὸ ἐπιτίμιον. Ad venerabilem et dostissimum monachum dominum Joannicium Grammaticum: Num animum ad eos advertere oporteat qui dicunt, Corinthium, qui cum noverca turpiter se commiscuerat, traditum non fuisse daemoni impuro in interitum carnis, sed ut poenam lueret, segregatum fuisse. Incipit: Ὁ μάκαριος Παῦλος ἔφθασεν διὰ τὸν ἐν Κορίνθῳ ἐπὶ τῇ μητρυιᾷ αὐτοῦ ἀσχημονοῦντα τοιαῖσδε χρήσασθαι λέξεσι, etc.
+XC. Fol. 270, pag. 2. Τῷ τιμιωτάτῳ μοναχῷ κυρῷ Μύρωνι τῷ παναγιωτάτῳ, περὶ τοῦ πότε κ.λ πῆθεν καὶ ὅπως ἐν τῇ μήτρᾳ τὸ ἔμβρυον τὴν νοερὰν ψυχὴν εἴωθεν ἐκδέχεσθαι. Ad venerabilem monachum dominum Myronem sanctissimum: Quando, et unde, et quomodo infans utero inclusus intelligentem animam recipere soleat. Incipit: Εἰ δὲ καὶ τοῦτο, ὁσιώτατε ἄνερ, ἡ σὴ ὁσιότης ἀξιοῖ μαθεῖν, εἴ γε μετὰ τὴν σύλληψιν αὐτίκα καὶ ἡ νοερὰ ψυχή, etc.
+XCII. Fol. 279. Πρὸς τοὺς λέγοντας ὅτι τὰ κατὰ παραχώρησιν θεοῦ γινόμενα παρ᾿ ἡμῶν καὶ προωρισμένα παρ᾿ αὐτοῦ τυγχάνουσι, καθὼς φησιν ὁ μέγας Μάξιμος. Adversum eos qui dicunt, ea, quae Deo permittente a nobis fiunt, etiam praefinita ab ipso esse, ut inquit magnus Maximus. Incipit: Ὅτι μὲν οὖν ὁ μέγας εἴρηται Μάξιμος, τῷ ὡρισμένῳ λέγων εἶ αι, etc.

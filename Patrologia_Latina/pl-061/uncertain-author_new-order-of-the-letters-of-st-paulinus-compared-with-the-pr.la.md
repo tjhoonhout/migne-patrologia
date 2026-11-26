@@ -1,17 +1,17 @@
 ---
-id: pl.061.1892
-sigla: pl.61.new-order-of-the-letters-of-st-paulinus-compared-with-the-pr
+id: pl.061.1892.la
+work: pl.061.1892
 title: "New order of the Letters of St. Paulinus compared with the previously published order"
-work: "New order of the Letters of St. Paulinus compared with the previously published order"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 61"
+authority-type: father
+edition: "PL 61"
 columns: "61–1094D"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1892.xml)"
 status: current
-anchors: "sigla.reference — {#pl.61.colN}"
+anchors: "migne-column — {#pl.61.colN}"
 ---
 
 # New order of the Letters of St. Paulinus compared with the previously published order
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.61.colN}"
 **Author**: Uncertain author  
 **Series**: PL 61  
 **Columns**: 61–1094D  
-
 [61] {#pl.61.61}
 S. Paulini epistolarum ordo novus cum antea vulgato comparatus
 S. PAULINI EPISTOLARUM ORDO NOVUS CUM ANTEA VULGATO COMPARATUS.

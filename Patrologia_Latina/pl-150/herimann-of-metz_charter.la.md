@@ -1,17 +1,17 @@
 ---
-id: pl.150.5550
-sigla: pl.150.charter
+id: pl.150.5550.la
+work: pl.150.5550
 title: "Charter"
-work: "Charter"
 creator: "Herimann of Metz"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 150"
+authority-type: father
+edition: "PL 150"
 columns: "150–1183C"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5550.xml)"
 status: current
-anchors: "sigla.reference — {#pl.150.colN}"
+anchors: "migne-column — {#pl.150.colN}"
 ---
 
 # Charter
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.150.colN}"
 **Author**: Herimann of Metz  
 **Series**: PL 150  
 **Columns**: 150–1183C  
-
 [150] {#pl.150.150}
 Charta
 CHARTA HERIMANNI Qua Waloni abbati S. Arnulfi Metensis jus annualis mercatus, « quorumdam factione male sublatum, » confirmat.(MEURISSE, Histoire des évêques de Metz, p. 369.)

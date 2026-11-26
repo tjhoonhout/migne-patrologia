@@ -1,17 +1,17 @@
 ---
-id: pl.146.5568
-sigla: pl.146.prefaces-to-the-annals-of-lambert
+id: pl.146.5568.la
+work: pl.146.5568
 title: "Prefaces to the Annals of Lambert"
-work: "Prefaces to the Annals of Lambert"
 creator: "Hesse, Ludwig Friedrich; Waitz, Georg"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 146"
+authority-type: father
+edition: "PL 146"
 columns: "146–1037"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5568.xml)"
 status: current
-anchors: "sigla.reference — {#pl.146.colN}"
+anchors: "migne-column — {#pl.146.colN}"
 ---
 
 # Prefaces to the Annals of Lambert
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.146.colN}"
 **Author**: Hesse, Ludwig Friedrich; Waitz, Georg  
 **Series**: PL 146  
 **Columns**: 146–1037  
-
 [146] {#pl.146.146}
 Prooemia ad annales Lamberti
 PROOEMIA AD LAMBERTI HERSFELDENSIS ANNALES EDENTE V. CL. LUD. FRID. HESSE. SER. PRINCIPI SCHWARZBURGENSI A CONSILIIS AULICIS ET TABULARIO PUBLICO.(Apud PERTZ, Monumenta Germaniae historica, Script. tom. V, pag. 134.)
@@ -165,7 +164,7 @@ Jam vero, prima eaque ex Ann. Hersfeldensibus hausta libri parte supra vol. III,
 G. WAITZ.
 
 
-[146] {#pl.146.146}
+[146] {#pl.146.146.2}
 Cum iis quae V. Cl. Hesse de fontibus Lamberti et subsidiorum ordine et auctoritate scripserat, nonnulla pro instituti nostri ratione addenda essent, ejus rei curam Waitzius suscepit, cujus observationes, lectorum commodo consulturus, praefationi sigla ejus addita inserui. [PERTZ.] In editionis suae praefat. p. XII, sq. Pro Ascafnaburg in editionibus antiquis a Scafnaburg legebatur; unde primus L. Schradinus eum Schafnaburgensem dixit, quod omnes, etiam loco illo a Struvio emendato, repetivisse, non satis mirari possum. [W.] Vid. Lambert. ad. h. a. et Ann. Hildesheim. ad ann. 1034 et ad a. 1035. Cf. Mabillon Ann. ord. S. Bened. t. IV, p. 407. Hist. Hersf. Cf. Pauli Langii verba in Chronico Citizensi (vid. Pistorii SS. ed. Struv. t. I, p. 1129), fortasse ex eadem repetita: Lampertus monachus et nobilis historicus . . . scribit in haec verba: « Quid dicam de ludo scholari? ubi adeo circa illud tempus studium flagrabat, ut ex aliis etiam monasteriis quoscunque festive spei tirunculos discendi causa illo transmitterent, et mater Herveldia ubique odorem noticiae suae diffunderet nobilitate filiorum in laribus philosophiae a tenero, ut aiunt, ungue observatorum (obversatorum? ) » Exempla aliorum hujus monasterii abbatum doctorum et litteris faventium praebent Rommel. Hist. Hass. t. I, annotat. 104, p. 116, et Piderit Hist. Hersfeld., p. 10. P. 3, commentationis postea laudandae. Quibus verbis Flacio Illyrico (qui in Catalogo testium veritatis ed. ex typographia Ant. Candidi. Ludg. 1597, 4, t. II, p. 395 sqq., et editionis quae ex officina Joa. Stoer et I. Chouet 1608 fol. prodiit p. 1334-1336, de eo agit) istarum peregrinationum studium damnare videtur. A. 1059, 1073, 1074. Hist. Hersfeld. prol. infra p. 137. ad regem Bohemorum datam ap. Pez. Cf. praeter ipsum Lambertum, epistolam ab Hersfeldensibus dipl. epistol. p. 292. Ann. a. 1074. de quo excerpta quedam hec sunt add. c. e corr. c. pulcrit. c. hoc. loco. perturit c. Perturienti c. Abbatem alloqui videtur. plu' a in c. commede cod., cujus orthographiam etiam alibi leviter correxi. infra rubro atramento scriptum est: Tempore Karoli Magni fundatum est id templum Herveldie per sanctum Lullum archiepiscopum Maguntinum, qui successit sancto Bonifacio martiri et ejus loci episcopo. Chron. Hirsaug. I, p. 128, 153. Cf. quae dixi Mon. SS. IV, p. 543, n. 2. W. ( Patrologiae tom. CXLI, in prooemiis ad ARNOLDUM ex comite monachum. ) Ille auctoris nomen non exprimit; Wenck vero hoc opus, Lamberti tempore scriptum, cujus etiam fragmenta ejus ingenium et sermonem referunt, ipsi, quem talem librum reliquisse Trithemius (Chron. Hirs. I, p. 202) testis est, tribuendum esse, optime docuit. (Hist. Hass. II, p. 278, n. c) [W.] Cf. etiam Stenzel Gesch. Deutschlands unter den Frank. Kaisern II, p. 105 et de Wersebe über die Vertheilung Thüringens zwischen den alten Sachsen und Franken Fascic. I, annotat. 169, p. 67, 69 et annotat. 207, p. 98 sqq. Ut eum, quem ex Paulo Langio supra n. 4 attulimus. L. c, p. 289 et 291, not. x et y. Cui sententiae idem monet (p. 280, n. e) non obstare verba (Ann. a. 1059): Abbati quoque epistolam scripsit (papa) verbis consolatoriis, quae usque in praesentiarum in cartario servatur Herveldensis monasterii, cum hic de re recenti memoria facta, quam statim post reditum ex Palaestina fando accipere potuerit, sermo sit. Quales, inquit, viri (Lullo) in regimine loci illius successerint usque ad tempora Gozberti abbatis, parum compertum habemus. Nihil enim de his litteris inditum repperimus. Cf. Wenck. p. 279, not. d. Vetustas, sanctimonia, potentia atque majestas ducum Brunsvicensium ac Lyneburgensium domus. Helmstad. 1661. 4, p. 150 repetitum in Antiqq. Brunsv., p. 150. EXCERPTA EX LIBELLO QUODAM DE INSTITUTIONE HERSVELDENSIS ECCLESIAE SEQUUNTUR ita rubra codicis. Quae littera obliqua expressa uncisque sunt inclusa, Hamerslebensis adjecisse videtur. Et non sine suo nutu gestum, ut tam difficulter coalescerent animi Fuldensium fratrum cum animo pontificis additi c., sed vide infra. apostolorum add. c. factum corr. fratrum Locus turbatus est; cf. etiam n. a. Haec verba Lamberti esse videntur, ita ut Vita jam ejus tempore scripta esset. De qua cf. Mabillon acta III, II, p. 400. Illa quae in cod. Erlangensi exstat cum his quae Lambertus narrat satis convenit. successerunt c. Id est archiepiscopatu Moguntino Cf. catalogum abbatum ex Annal. Hersfeldensibus primae Annalium parti illatum a. 798, 846, 875, 892, 901, 927, 928, 933, 956, 959, 962, 970. [W.] brunwarth c. gosberthus c. idem ipse c. Hinricus c. saepius. Res sane inaudita, quam quomodo Hamerslebensis acceperit--nam Lamberto non tribuere ausim--intelligere nequeo. althahense c. hersfeldense c. Rudolphus c. pmus c. Hic ordo turbatus est. Bardo a. 1031, Arnoldo, Bardoni a. 1035, successit Meginherus. meghenherus c. Locum a Paulo Langio ex hoc Chronico de Meginheri studio allatum V, supra n. 4. Anno 1037 Lamberti Annales. De hac re cf. Archiv. VII, p. 431. Cf. Paulum Lang. Chron. Citic. (ap. Struvium p. 1140), qui hoc Lamberti opere usus est: Quem et ipsi Carolo Magno plures assimilant; eam siquidem morum excellentiam, eam in rebus agendis magnificentiam, eam humilitatem, pietatem, mansuetudinem, affabilitatem atque in dandis elemosinis liberalitatem. « Erat autem ipse nigro quidem sed venusto aspectu, statura procerus. Nam ab humero et sursum eminebat super omnem populum. » Paulus Langius l. l.: Kasso. . . interfuit dedicationi ecclesiae novae monasterii Hirsfeldensis et cryptae ejusdem. Ad quam solemnitatem ipse invitatus fuit una cum Hunolde Merseburgensi episcopo atque Humfrido metropolitano eorundem Magdeburgensi, in hoc consentiente Bardone Moguntinense archiepiscopo, ejus loci diocesaneo. Erat et tunc, UT LAMPERTUS, DICTI COENOBII HIRSFELDENSIS MONACHUS ET NOBILIS HISTORICUS REFERT, praesens per se imperator Henricus tertius adhuc adolescens. Cf. ejusdem Chron. Numburg. ap. Menkenium II. p. 12, ubi eadem fere verba leguntur. [W.] Ex libro secundo ejusdem collecta rubra codicis. deest c. baioriorum c. annum quo haec scripsit 1513, addit Hamerslebensis.
 
 

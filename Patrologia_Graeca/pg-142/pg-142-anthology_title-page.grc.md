@@ -1,17 +1,17 @@
 ---
-id: pg.142.2575
-sigla: pg.142.title-page
+id: pg.142.2575.grc
+work: pg.142.2575
 title: "Title Page"
-work: "Title Page"
 creator: "PG 142 (anthology)"
 language: grc
 original-language: yes
-authority-type: patristic
-volume: "PG 142"
+authority-type: father
+edition: "PG 142"
 columns: "5–7"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Graeca (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pg/2575.xml)"
 status: current
-anchors: "sigla.reference — {#pg.142.colN}"
+anchors: "migne-column — {#pg.142.colN}"
 ---
 
 # Title Page
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pg.142.colN}"
 **Author**: PG 142 (anthology)  
 **Series**: PG 142  
 **Columns**: 5–7  
-
 [5] {#pg.142.5}
 
 ### ΝΙΚΗΦΟΡΟΥ, ΤΟΥ ΒΛΕΜΜΙΔΟΥ, ΤΑ ΕΥΡΙΣΚΟΜΕΝΑ ΠΑΝΤΑ.

@@ -1,17 +1,17 @@
 ---
-id: pl.204.8441
-sigla: pl.204.sayings-and-deeds-of-st-stephen-of-muret
+id: pl.204.8441.la
+work: pl.204.8441
 title: "Sayings and Deeds of St. Stephen of Muret"
-work: "Sayings and Deeds of St. Stephen of Muret"
 creator: "Stephanus de Liaciano"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 204"
+authority-type: father
+edition: "PL 204"
 columns: "204"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/8441.xml)"
 status: current
-anchors: "sigla.reference — {#pl.204.colN}"
+anchors: "migne-column — {#pl.204.colN}"
 ---
 
 # Sayings and Deeds of St. Stephen of Muret
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.204.colN}"
 **Author**: Stephanus de Liaciano  
 **Series**: PL 204  
 **Columns**: 204  
-
 [204] {#pl.204.204}
 Dicta et facta S. Stephani de Mureto
 DICTA ET FACTA S. STEPHANI DE MURETO AUCTORE STEPHANO DE LICIACO.

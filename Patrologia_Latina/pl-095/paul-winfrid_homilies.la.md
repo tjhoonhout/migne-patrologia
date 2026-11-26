@@ -1,17 +1,17 @@
 ---
-id: pl.095.7398
-sigla: pl.95.homilies
+id: pl.095.7398.la
+work: pl.095.7398
 title: "Homilies"
-work: "Homilies"
 creator: "Paul Winfrid"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 95"
+authority-type: father
+edition: "PL 95"
 columns: "95"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7398.xml)"
 status: current
-anchors: "sigla.reference — {#pl.95.colN}"
+anchors: "migne-column — {#pl.95.colN}"
 ---
 
 # Homilies
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.95.colN}"
 **Author**: Paul Winfrid  
 **Series**: PL 95  
 **Columns**: 95  
-
 [95] {#pl.95.95}
 Homiliae
 PAULI WINFRIDI DIACONI HOMILIAE.
@@ -128,5 +127,5 @@ Tres enim sunt ecclesiasticae disciplinae: prima physica, id est naturalis; secu
 Nunc videndum est qua ratione sanctus Benedictus cum dixit: Fili, praemisit o; cum suffecisset illi dixisse, fili tantum; eo quod in eo nomine, quod est fili, vocatio intelligitur. Sed sciendum est quia sicut solent multa nomina pro exaggeratione, id est augmentatione, intellectus sui sibi assumere quasdam adjectiones syllabarum: verbi gratia, cum dicis praedives, praepotens, excelsus, et caetera, assumpta prae et ex, hoc est, valde dives, valde potens, valde celsus; ita sanctus Benedictus ut exaggeraret vocationem suam fecisse cognoscitur, cum dixit, fili, praemittendo o: nam o fili, duo vocativa sunt, quasi diceret: Fili, fili. Filius enim multis modis dicitur, id est natura, adoptione, imitatione, doctrina, et gente. Natura autem et adoptione omnibus notum est; imitatione quidem dicitur, quia illius est filius quis, cujus opera imitatur: unde Dominus in Evangelio dicit Judaeis: Vos ex patre diabolo estis, quia ejus opera facere vultis. Doctrina vero, sicut dicuntur filii positi sub magistris, unde Apostolus dicit: Ego vos genui per Evangelium. Gente autem sicut fuit ille dives positus in inferno Abrahae: unde eum Abraham filium vocavit, dicens: Fili, recordare quia recepisti bona in vita tua, et Lazarus similiter mala. Et similiter dives Abraham patrem nominavit, dicendo: Pater Abraham, et reliqua. Et quanquam multis modis dicitur filius, semper ibi pater etiam si non sit positus, subintelligitur: eo quod filius non potest esse sine patre. In hoc enim loco sanctus Benedictus cum dicit fili, paternitatis affectum, atque magistri disciplinam erga te ostendit, se habuisse. Te vero sua oratio, qua dicitur fili, manifestat ad quid adducat, id est, ostendit te ducere ad paternitatis affectum, et magisterii disciplinam suscipiendam. Praecepta dicuntur, eo quod praemium captent, dum sui servatores ex illis praemia capiant. Magister vero dicitur quasi magistratus, id est, magis doctus, sicut dicitur discipulus a discendo. Queritur etiam, quare sanctus Benedictus dixit, inclina, cum potuisset dicere, aperi. Sciendum est, quia multi aperiunt aures, sed non inclinant, id est humiliant; nam ideo dixit inclina, quasi diceret humilia. Quia enim nisi superbi aures et cuncta membra erecta haberent nequaquam scriptura diceret divina: Aures eorum aggrava, et oculos superborum humiliabis: eo quod superbi semper in fastu superbiae erecti sunt. Et hoc sciendum est, quod non ita dicuntur superbi ipsa membra superba habere, ut ipsa membra sint superba, sed quia officia membrorum superborum sunt superba, ideo membra dicuntur superba. Et quanquam caetera membra propter officia sua dicantur superba, tamen in oculis magis solet cognosci superbia. Est sensus, cum dicit: Inclina aures, hoc est, ad humilitatem discendam auribus submitte, quia inclinare est ab excelsioribus ad humilia submitti. Iterum videndum est, quare cum dicit: aures, subjunxit cordis, cum suffecisset illi dixisse, aures, sine adjectione cordis; eo quod scriptura divina ubi aures dicit, cordis aures requirit: unde Dominus in Evangelio dicit: Qui habet aures audiendi audiat. Ibi enim non de auribus corporis dicit, quia omnes qui illic aderant aures corporeas habebant: et nemo illuc venisset ad audiendum, nisi aures corporis habuisset. Sed quia Dominus cognoscens (ut Deus vidit) illic multos non aures cordis habuisse, ideo clamabat: Qui habet aures audiendi audiat: quasi diceret, illos enim alloquor qui aures cordis habent. Nam aures exterioris hominis sonum tantum audiunt sed non discernunt; eo quod noster homo exterior communis est cum bestiis, homo vero interior communis est cum Angelis, quia ipse ad imaginem Dei plasmatus existit. Sanctus vero Benedictus, quia humilibus et simplicibus hominibus loquebatur, ne aliqua difficultas esset intelligendi de quibus auribus diceret, ideo adjecit, cordis. Aures autem, secundum antiquorum sapientum sensum, quasi audes dictae sunt; eo quod audiunt: secundum autem sensum novorum sapientum, aures dicuntur ab hauriendo; eo quod hauriunt sonum. Iterum etiam quaeri potest quare sanctus Benedictus, cum dixit, cordis, subjunxit tui, cum illi sufficeret dixisse solummodo cordis: sed ideo subjunxit tui, propter exaggerationem cordis, id est propter nimiam intentionem cordis. Nam ea intentione Pater Benedictus dixit: tu, qua intentione dicit Deus ad Ezechielem prophetam oculis tuis. Ait enim: Fili hominis, vide oculis tuis, et auribus tuis audi, et pone cor tuum in omnia quae ego ostendam tibi; quia ut ostendantur tibi, adductus es hoc. Et pulchre hic Dominus tuis addidit, quia oculos et aures cordis requirebat: quasi diceret: Quia non possunt haec quae tibi ostenduntur oculis corporeis videri, auribus corporeis audiri, idcirco dico tibi tuis, ut ea oculis propheticis videas et auribus spiritualibus audias. Ita et sanctus Benedictus in hoc loco addidit tui, quasi diceret: Quia ista quae ego te admonere studeo, fili, auribus corporeis non potes audire, idcirco tui dico, ut ea auribus cordis intente audias.
 
 
-[95] {#pl.95.95}
+[95] {#pl.95.95.2}
 Hic deest pagina saltem una. Hanc homiliam vel potius homiliae fragmentum eruimus e veteri codice Casinensi. [MABILL.] Benedictinam regulam ante saeculum octavum per totum maxime Occidentem propagatam testatur hic Paulus Winfridus, diaconus ac monachus Casinensis, qui sub finem illius saeculi scribebat. Observatu dignum est miraculum in hac homilia relatum de loquendi facultate cuidam muto concessa, quod per sanctum Benedictum ante decennium Casini patratum fuisse dicit. Alia suo tempore, id est saeculo insequenti, ibidem facta versibus suis celebravit sanctus Bertharius Casinensis abbas et martyr. Ex hac porro homilia discimus Venerabilem Bedam quinquaginta homilias in festa et dominicas per annum composuisse, easque in ecclesiasticis officiis Casini jam tunc lectas fuisse, quarum quinquagesima erat ea quam de gestis beati Benedicti, cognomento Biscopi, monasterii sui conditoris et abbatis scripserat: quae quia Casinensibus officiis minime congruebat, aliam ejus loco de sancto Patre nostro Benedicto Paulus diaconus composuit, in ejus festo recitandam. Ex his intelligimus, praedictas Bedae homilias aliter apud Casinates tum dispositas fuisse, quam in duobus veterrimis codicibus bibliothecae olim Thuaneae, nunc Colbertinae, in quibus quadraginta novem tantum homiliae habentur, nec ea quae de Benedicto Biscopo est, ultimum occupat locum, sed intermedium. [MABILL.]

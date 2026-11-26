@@ -1,17 +1,17 @@
 ---
-id: pl.204.7276
-sigla: pl.204.notice-on-cardinal-laborans
+id: pl.204.7276.la
+work: pl.204.7276
 title: "Notice on Cardinal Laborans"
-work: "Notice on Cardinal Laborans"
 creator: "Casimir Oudin"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 204"
+authority-type: father
+edition: "PL 204"
 columns: "204"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7276.xml)"
 status: current
-anchors: "sigla.reference — {#pl.204.colN}"
+anchors: "migne-column — {#pl.204.colN}"
 ---
 
 # Notice on Cardinal Laborans
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.204.colN}"
 **Author**: Casimir Oudin  
 **Series**: PL 204  
 **Columns**: 204  
-
 [204] {#pl.204.204}
 Notitia
 NOTITIA(OUDIN, Script. eccles., II, 1580)

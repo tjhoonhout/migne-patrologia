@@ -1,39 +1,38 @@
 ---
-id: pl.166.4895
-sigla: pl.166.letter-to-the-nuns-and-sisters-at-bigard
+id: pl.166.4895.la
+work: pl.166.4895
 title: "Letter to the nuns and sisters at Bigard"
-work: "Letter to the nuns and sisters at Bigard"
 creator: "Franco of Affligem"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 166"
-columns: "166–0813A"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 166"
+columns: "166–813A"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4895.xml)"
 status: current
-anchors: "sigla.reference — {#pl.166.colN}"
+anchors: "migne-column — {#pl.166.colN}"
 ---
 
 # Letter to the nuns and sisters at Bigard
 
 **Author**: Franco of Affligem  
 **Series**: PL 166  
-**Columns**: 166–0813A  
-
+**Columns**: 166–813A  
 [166] {#pl.166.166}
 Epistola ad moniales et sorores in Bigardis
 EJUSDEM Ad moniales ac sorores in Bigardis ad Forestum consolatoria.
 Dilectis sibi in Christi dilectione sororibus in paradisum Bigardi a Christo inductis, et a Bigardo in paradisum deliciarum coelestium ipso duce, ut optamus, introducendis, ille suus F., frater sacramento, servus officio.
 
 
-[0810D] {#pl.166.0810d}
+[810D] {#pl.166.810d}
 Gratia vobis et abundantia consolationis ab illo indeficiente fonte dulcedinis Domini nostri Jesu Christi qui, cum universam superficiem terrae, videlicet animarum nostrarum, evangelicis imbribus et rore Spiritus sancti irriget, et irrigando fecundet, nihilominus plenus in se redundat, et plenus semper permanet. Charissimae filiae, sorores Germanae, ex illo virginali utero sanctae matris Ecclesiae absque omni fetidae carnis concupiscentia, Spiritu sancto obumbrante in sororum mihi affectum genitae, ipse mihi testis est, qui solus conscientiae testis et judex intus praesidet, quam pia, quam sincera affectione vos diligam, quomodo vos omnes in visceribus Jesu Christi cupiam, quomodo omnes vos in die Domini, vocatione, professione, et desponsatione vestra dignas inveniri optem et orem. Vos enim estis sponsa illa gloriosa, sponsa illa famosa, Filio Regis altissimi in testimonium nimiae charitatis suae sanguine suo desponsata. Vobis, filiae, vobis evangelicae illae nuptiae regio sunt apparatu praeparatae, vobis tauri mactati, vobis altilia sunt occisa, vobis ille vitulus saginatus omni hostia pingui pinguior est immolatus, et ad nuptiarum vestrarum gaudium digne percelebrandum, symphonia et chorus, et omne genus musicum angelico est ministerio exhibitum. Tanta igitur charitate desponsatae, tali dote dotatae, tanta dignatione electae, et ad tantum culmen gloriae provectae, omni vigilantia observate, sorores meae, ne quid in vobis ille inevitabilis oculus deprehendat, quod reginam, et tanti regis sponsam dedeceat, ne quid in cordibus vestris adulterini affectus ille inveniat, qui omnem illicitum cordis appetitum adulterium reputat. Purus ille et simplex oculus nihil potest coinquinatum respicere, nec vult stratum cordis nostri commune cum adultero possidere. Angustum namque stratum, sicut propheta ait, utrumque non capit, et pallium breve utrumque non potest operire: Quae enim conventio Christi ad Belial? Aut quae communicatio luci ad tenebras? Nulla plane. O quam longe ab invicem divisi sunt sponsus iste et adulter, et affectus in utrumque quantum sibi sunt dispares, quia et hujus amor omni suavitate est suavior, et illius immundi immundus amor omni foeditate foedior, atque omni amaritudine est amarior. Omni ergo studio, omnique custodia, amantissimae mihi filiae, sensuum nostrorum observemus aditus, ne nobis dormientibus callide irrepat ille hostis antiquus, serpens lubricus, qui cunctis bestiis terrae callidior, et invisibiliter volvitur, et pene insensibiliter labitur. Nempe ille communis bonorum omnium adversarius cum neminem diligat, et omnes oderit, monachorum tamen et sanctimonialium sanctum nomen, et sanctam conversationem singulariter exsecratur, et persequitur, tanquam qui secundo nequissimo capiti renuntiaverint, secundo ei libellum repudii projecerint, primo videlicet in sancto baptismate, secundo in sancta sanctae conversationis professione. Nec ideo aut sollicitudo nostra minor, aut intentio debet esse remissior, quia de saeculo corpore quidem exivimus, sed utinam corde, et parietibus inclusi, a communi simus hominum cohabitatione divisi. Paradisus parietibus nostris multo firmior, multo fuit tutior, sed, quia ab insidiis hujus lubrici non satis cavit, nec in paradiso Adam tutus fuit. Nullus itaque locus contra indefessum et pervigilem hostem tutus invenitur homini ubi ipse homo torpet, et obdormit a custodia sui. Domestica enim est pugna, quam gerimus, intus est hostis cum quo dimicamus, nec parietibus excluditur, sed sagittis fidei divinitus ignitis cito propellitur, nec tamen funditus exstinguitur, sed victus et Dominico pede contritus, impudorata fronte iterum tentat, iterum congreditur. Non ergo ad tam infestum hostem praecavendum et expugnandum credamus aut vires nostras sufficere, aut industriam praevalere, sed effusis ad Deum cordibus, piis lacrymis, et instanti oratione, auxilium ipsius imploremus, ut ipse, qui omnia novit, et omnia potest, et insidias ejus detegat, et omne robur ejus sub pedibus nostris velociter conterat. Quod si cruenta illa bellua virtute Dei enervata, aliqua nobis requies interdum arriserit, non nostris hoc viribus, aut nostris ascribamus meritis, quasi aut nostra virtute vicerimus, aut nostris meritis victoriam a Deo obtinuerimus. Humilis Dominus non vult servos suos de donis suis intumescere, non vult eos ex collatis sibi beneficiis contra se tyrannidem assumere, ut quod gratiae est divinae, dicant esse virtutis suae. Quid enim habes, ait Apostolus, quod non accepisti? Si autem accepisti, quid gloriaris quasi non acceperis? Et propheta: Nunquid gloriabitur securis contra eum qui secat in ea, aut exaltabitur serra contra eum a quo trahitur? Ut ergo divinitus nobis collata conservemus, et conferenda promereamur, humilitati ante omnia studeamus, quia et humilitas de terra ad coelum sublevat, et superbia in profundum inferni de coelo praecipitat. Sint enim filiae meae invicem benignae, humiles, sint ad obediendum promptae, ad serviendum devotae, sint debilium manus, caecorum oculus, infirmorum baculus, ut sponso et Domino suo tanto fiant gratiores, quanto ad exhibendum sororibus suis obsequium fuerint pro nomine ipsius ferventiores. Nec haec agentes, laboris sui mercedem in praesenti aliquam requirant, ut eo uberiorem fructum in futuro inveniant. Quae enim seminaverit homo, haec et metet. Quidquid lucrifeceritis, Christo conservandum committite, quidquid laboris impenderitis, ante faciem vestram ad regnum coelorum praemittite, ubi quidquid repositum fuerit, nec tinea demolitur, nec furto perit. Ad cujus regni beatam aeternitatem, et aeternam beatitudinem nos dignetur perducere, qui nos dignatus est in filios adoptare, per unigenitum Filium suum Dominum nostrum, qui cum eo et Spiritu sancto vivit et regnat Deus, per omnia saecula saeculorum. Amen.
 
 
-[0812D] {#pl.166.0812d}
+[812D] {#pl.166.812d}
 Orate autem, obsecro, pro his qui mecum sunt dominis meis ac fratribus, quibus ex obedientiae debito, tanquam servus deservio, ut in nullo detrimentum sustineant, sed quidquid eis ex officio servitutis meae deest, omnipotens Dominus ex abundantia pietatis suae suppleat.
 
 
-[0813A] {#pl.166.0813a}
+[813A] {#pl.166.813a}
 Orate et pro me peccatore, charissimae filiae, ut pius Dominus dignetur ejectum suum jam revocare, et vestimentis his sordidis exutum, annulo quoque in signum mihi reconciliationis restituto, stola prima et calceamentis immortalitatis induere, et porcorum siliquas jamdudum fastidientem, in domum aeterni convivii exsultantibus angelis introducere. Valete, sorores dilectissimae, et lectis litteris nostris, intercedite et pro peccatis nostris.
 Obsecro etiam ut hanc charitatis admonitiunculam charissimis mihi in Christo sororibus Forestum dirigatis, ut quia plurimum de eis confido communi Domino una vobiscum pro me peccatore supplicent, quatenus pius Judex reum suum pedibus suis tot jam annis pro venia postulanda provolutum, et a vinculis peccatorum dignetur absolvere, et de tabernaculo corporis hujus educere, festumque gaudium de perdita ove et inventa angelicis spiritibus exhibere. Quas, quia in eodem spiritu, et eodem affectu quo et vos diligo, eadem ipsis, quae et vobis, mutato tantum nomine scribo, cum quibus, ut in regno Dei gaudeam, orationes earum sanctae obtineant. Amen.

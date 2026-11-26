@@ -1,17 +1,17 @@
 ---
-id: pl.087.4699
-sigla: pl.87.historical-notice-on-jonas-of-bobbio
+id: pl.087.4699.la
+work: pl.087.4699
 title: "Historical notice on Jonas of Bobbio"
-work: "Historical notice on Jonas of Bobbio"
 creator: "Johann Albert Fabricius"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 87"
+authority-type: father
+edition: "PL 87"
 columns: "87–1011A"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4699.xml)"
 status: current
-anchors: "sigla.reference — {#pl.87.colN}"
+anchors: "migne-column — {#pl.87.colN}"
 ---
 
 # Historical notice on Jonas of Bobbio
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.87.colN}"
 **Author**: Johann Albert Fabricius  
 **Series**: PL 87  
 **Columns**: 87–1011A  
-
 [87] {#pl.87.87}
 Notitia historica
 NOTITIA HISTORICA.(Ex Fabricio, Biblioth. mediae et infimae Latinitatis.)

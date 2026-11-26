@@ -1,17 +1,17 @@
 ---
-id: pl.051.7761
-sigla: pl.51.responses-for-augustine-to-the-excerpts-of-the-genoese
+id: pl.051.7761.la
+work: pl.051.7761
 title: "Responses for Augustine to the excerpts of the Genoese"
-work: "Responses for Augustine to the excerpts of the Genoese"
 creator: "Prosper of Aquitaine"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 51"
+authority-type: father
+edition: "PL 51"
 columns: "51"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7761.xml)"
 status: current
-anchors: "sigla.reference — {#pl.51.colN}"
+anchors: "migne-column — {#pl.51.colN}"
 ---
 
 # Responses for Augustine to the excerpts of the Genoese
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.51.colN}"
 **Author**: Prosper of Aquitaine  
 **Series**: PL 51  
 **Columns**: 51  
-
 [51] {#pl.51.51}
 Responsiones pro Augustino ad excerpta Genuensium
 S. PROSPERI AQUITANI PRO AUGUSTINO RESPONSIONES AD EXCERPTA GENUENSIUM.
@@ -29,32 +28,32 @@ Praefatio.
 CAMILLO 2 et THEODORO venerabilibus presbyteris, PROSPER.
 
 
-[0187A] {#pl.51.0187a}
+[187A] {#pl.51.187a}
 241 In libris beatae memoriae Augustini episcopi, quorum titulus est, de Praedestinatione Sanctorum, quaedam sanctitatem vestram vel insolita aut minus, clara moverunt, quae ad humilitatem meam, de contextu disputationis excerpta, misistis: ut quo intellectu, 3 quove judicio ea acciperem, nosceretis: quasi plus in me quam in vobis ad haec introspicienda esset ingenii; ac non magis in hoc examine vestrae facultatis 4 debueritis exercere mensuram, et si aliqua vos morabatur obscuritas, decurrere ad Patrem luminum, a quo descendit omne datum optimum, et omne donum perfectum (Jac. I, 17) , et a quo datur Spiritus sapientiae et intellectus. Verumtamen praeceptis vestris obsequium 242 meum non subtraham, et 5 adjuvante Domino, qui sapientiam praestat parvulis (Psal. XVIII, 8) , de capitulis istis, quid cum sanctis et eruditis fratribus sentiam, breviter indicabo; petens ne ubi est simplicitas obedientiae, praesumptionem putetis esse doctrinae. De excerptis itaque haec prima proposuistis, in quibus verba sunt sancti Augustini episcopi.
 
 ### LIBER RESPONSIONUM.
 
 
-[0188A] {#pl.51.0188a}
+[188A] {#pl.51.188a}
 LIBER RESPONSIONUM.
 
 ### EXCERPTUM PRIMUM.
 
 
-[0187] {#pl.51.0187}
+[187] {#pl.51.187}
 EXCERPTUM PRIMUM.
 
 
-[0187B] {#pl.51.0187b}
+[187B] {#pl.51.187b}
 (Aug. lib. I de Praedest. Sanct. c. 3.) Jacob dilexi, Esau 6 autem odio habui. Ad hoc perduxi ratiocinationem, ut dicerem: Non ergo elegit Deus opera cujusquam quae ipse daturus sit, sed fidem elegit in praescientia; ut quem sibi crediturum esse praesciret, 7 ipsum elegerit, cui sanctum Spiritum daret; ut bona operando etiam vitam aeternam consequeretur. Nondum diligentius quaesieram, nec adhuc inveneram qualis esset electio gratiae.
 
 
-[0188B] {#pl.51.0188b}
+[188B] {#pl.51.188b}
 243
 EXCERPTUM II. 8 Item verba ejusdem.
 
 
-[0189A] {#pl.51.0189a}
+[189A] {#pl.51.189a}
 (Ibid.) Ac deinde subjunxi: Quod ergo credimus, nostrum est; quod autem bona operamur, illius est qui credentibus dat Spiritum sanctum. 9 Quod profecto non dicerem, si jam scirem etiam ipsam fidem inter Dei munera reperiri, 10 quae dantur in eodem Spiritu (I Cor. XII, 6) . Utrumque ergo nostrum est, propter arbitrium voluntatis; utrumque tamen datum est, propter spiritum fidei et charitatis.
 
 ### EXCERPTUM III. Item verba ejusdem.
@@ -64,16 +63,16 @@ EXCERPTUM III. Item verba ejusdem.
 ### RESPONSIO AD HAEC TRIA.
 
 
-[0189B] {#pl.51.0189b}
+[189B] {#pl.51.189b}
 RESPONSIO AD HAEC TRIA.
 In his tribus capitulis, licet divisa sint 11 a disputationis corpore, et eo ipso obscuriora sint facta, quod et praecedentibus, et mediis, et subsequentibus non cohaerent; intelligendo tamen quod unam 12 atque eamdem causam scriptor exsequitur, de eis loquens qui dicebant eum primo conversionis suae tempore meliora sensisse, quando aestimabat, quod fides qua Christiani sumus, non esset ex gratia, nec ex dono haberetur Dei, sed esset ex ipso homine, et ex arbitrii libertate; modo autem errare eum, 13 quia assereret ipsam etiam fidem Dei esse donum, et ad hanc quoque pertinere quod dictum est (I Cor. IV, 7) : Quid autem habes quod non accepisti? neque recte eum nunc electionem Jacob ad propositum Dei referre, quam prius ad praescientiam retulisset. Ad hanc ergo objectionem 244 respondet, se antequam cognosceret gratiae veritatem, et antequam regendae praeponeretur Ecclesiae, in hac opinione ignoranter errasse: sed in ipso episcopatus su exordio, 14 a sanctae memoriae Simpliciano Mediolanensi antistite, de Jacob electione et de Esau rejectione consultum, totam quaestionem ad hos geminos pertinentem, sagaciore diligentia ventilasse; et omnibus ratiocinandi viribus hoc indubitanter agnovisse, quod electionem gratiae nulla merita humana praecedant, et quod fides, unde incipiunt omnia merita, donum sit Dei: ne gratia non sit gratia (Rom. I, 6) . si aliquid eam propter quod tribuatur antevenit. Itaque in eo quid dictum est, Jacob dilexi, ostensum esse quid homini donaretur: et in eo quod dictum est: Esau autem odio habui (Rom. IX, 13) , ostensum esse quid homini deberetur. Hoc autem se in libro Retractationum secundo suo opere studiose recoluisse (Cap. 1) : et cum omnes opiniones suas censoria gravitate discuteret, istam, quam obtrectatores ejus eligunt, improbasse, quam ante Pelagianae haeresis ortum futuro errori amicam esse praevidit, et revelata sibi gratiae veritate rejecit. Quae igitur ratio est, ut hanc viri hujus professionem non approbemus, qua nos ad castigandas opiniones nostras, si quas forte imprudenter incidimus, exemplo suae correctionis instituit; 15 et qua docet a Deo nos accipere, quod ut accipiamus jubemur orare?
 
 
-[0190B] {#pl.51.0190b}
+[190B] {#pl.51.190b}
 Si enim consideremus Pelagianae argumenta perfidiae, quid magis nititur obtinere quam ut videatur gratia Dei secundum merita nostra dari, ut in eo ipso in quo gratiam necessariam confitetur, meritis eam humanae voluntatis enervet? Quam perversitatem omnino incurrit qui fidem ad Dei munera non putat pertinere: aut ideo eam se jactitat ad Deum referre, quia ab ipso sit creata natura, cui rationabilem inseruit libertatem, per quam unusquisque et credere et non credere in sua habeat potestate; et de hoc naturali bono 16 quod nullis praecedentibus meritis, cum crearetur, accepit, caetera dona mereatur. Hoc autem qui asserit, fatetur, credo, nobiscum quod in primo Adam omnium hominum natura vitiata sit; nec negat eam in illo lapsu suas amisisse virtutes, quas nisi per gratiam recipiat, habere non possit. Quid est autem quod eidem naturae solam fidem non vult esse praereptam, quam nisi primam amisisset, caeteris bonis omnibus non careret? Credendo enim Adam 245 diabolo, non credidit Deo: et cum spiritu superbiae inebriatus esset, discessit a Domino cor ejus; et factus est servus apostatae, dum liber vult esse justitiae. Cum itaque non haberemus continentiam, nisi Deus daret (Sap. VIII, 21) ; nec haberemus dilectionem sanctam, nisi charitas Dei diffunderetur in cordibus nostris per Spiritum sanctum, qui datus est nobis (Rom. V, 5) ; cum postremo nemo haberet sapientiam et intellectum, consilium et fortitudinem, scientiam et pietatem, ac timorem Domini (Isai. XI, 2) , nisi has virtutes Spiritus sanctus daret; quomodo fides in Adam perdita in quoquam filiorum ejus inveniretur, nisi eam idem Spiritus, qui omnia in omnibus operatur (I Cor. XII, 6) , infunderet? Unde si quod Adam perdidit posteritas non amisit, ipsum solum laesit peccatum ejus, et non genus humanum. Sed omnes in uno peccaverunt (Rom. V, 12) , et praevaricationis merito tota ejus propago damnata est. Omnes igitur quod Adam perdidit perdiderunt. Perdidit autem primitus fidem; quam omnes, quia primum potuimus amittere, primam 17 egemus accipere. Placeat ergo nobis haec gratiae praedicatio, qua fides donum Dei esse defenditur; et in nullo nobis 18 poterit Pelagianus error illudere, qui, ut gratiam persuadeat debitam, fidem non vult esse donatam. Quia ergo 19 nec justa, nec rationabilis intelligitur eorum fuisse persuasio, qui hujus viri scientiam tot incrementorum profectibus aedificatam, tot annorum studiis expolitam, ad adolescentiae rudimenta revocabant, ut magis suffragaretur haereticis quod inter initia conversionis suae imperite senserat, quam prodesset catholicis quod pontificali diligentiae veritas revelarat; merito illos hoc praejudicio utentes, et in his quae dudum abdicata fuerant immorantes, pii doctoris gravitas notat; quod qui curaverunt omnes sensus ipsius indagare, noluerint cum ejus eruditione proficere.
 
 
-[0191B] {#pl.51.0191b}
+[191B] {#pl.51.191b}
 Sed jam consideremus quale sit, quod de subsequentibus annotastis.
 
 ### EXCERPTUM QUARTUM.
@@ -83,16 +82,16 @@ EXCERPTUM QUARTUM.
 ### RESPONSIO.
 
 
-[0191C] {#pl.51.0191c}
+[191C] {#pl.51.191c}
 RESPONSIO.
 Jungamus quod sequitur, ut quod propositum est de connexo sermone sit clarius. Ideo ad ipsam quoque fidem 20 quae in voluntate est pertinet, 246 Quis enim te discernit? Quid autem habes quod non accepisti (I Cor. IV, 7) ? Multi audiunt verbum veritatis: sed alii credunt, alii contradicunt. Volunt ergo isti credere, nolunt autem illi. Quis hoc ignoret? quis hoc neget? Sed cum aliis praeparetur, aliis non praeparetur voluntas a Domino, 21 discutiendum est utique quid veniat de misericordia, quid de judicio. Quod quaerebat Israel, hoc non est consecutus, electio autem consecuta est, caeteri vero excaecati sunt, sicut scriptum est (Isaiae VI, 9) , Dedit illis spiritum compunctionis, oculos ut non videant, et aures ut non audiant usque in hodiernum diem. Et David dicit (Psal. LXVIII, 23) , Fiat mensa eorum in taqueum, et in venationem, et in scandalum, et in retributionem illis: obscurentur oculi eorum, ne videant, et dorsum eorum semper incurva (Rom. XI, 7) . 22 Ecce misericordia et judicium: misericordia in electionem, quae consecuta est justitiam Dei; judicium vero in caeteros, qui excaecati sunt: et tamen illi quia voluerunt crediderunt; illi quia noluerunt, non crediderunt. Misericordia igitur et judicium in ipsis voluntatibus facta sunt. 23 Electio quippe ista gratiae est, non utique meritorum. Superius enim dixerat, Sic enim in hoc tempore reliquiae per electionem gratiae salvae factae sunt. Si autem gratia, jam non ex operibus, alioquin gratia jam non est gratia (Rom. XI, 5) . 24 Gratis ergo consecuta est quod consecuta est electio. Non praecessit eorum aliquid quod priores darent, et retribueretur illis: pro nihilo 25 salvos fecit eos (Psal. LV, 8) . Caeteris autem qui excaecati sunt, sicut ibi non tacitum est, in retributione factum est. Universae viae Domini misericordia et veritas (Psal. XXIV, 10) . Investigabiles sunt autem viae ipsius (Rom. XI, 33) . 26 Investigabilis igitur misericordia qua gratis liberat, et veritas qua juste judicat.
 
 
-[0192B] {#pl.51.0192b}
+[192B] {#pl.51.192b}
 Haec omnia apud pium catholicumque lectorem, quid offensionis pariunt? quid contradictionis incurrunt? Numquid falsum est, 27 quod praeparatur voluntas a Domino (Prov. VIII, sec. LXX) ? Numquid non quotquot Spiritu Dei aguntur, hi filii sunt Dei (Rom. VIII, 14) ? Numquid hominem ab homine natura discernit, ac non potius gratia ab infideli fidelem? Numquid potest ullus dicere habere se quod non accepit? aut quasi de non accepto sed proprio gloriari; quod si non accepisset, utique non haberet? Numquid dubium est, cum verbum veritatis praedicatur, alios voluntate credere, alios voluntate non credere? Sed cum illorum cor Deus aperuerit, illorum autem non aperuerit, discernendum est quid veniat de misericordia, quid de judicio. Post commemorationem autem apostolicae sententiae (Rom. XI, 7) , quam propheticis testimoniis astruit quod justitiam Dei, quam 247 Israel quaerens consecutus non est, electio sit consecuta per gratiam, caeteris ex retributione caecatis, numquid non verissime dictum est: Ecce misericordia et judicium: misericordia in electionem quae consecuta est justitiam Dei; judicium vero in caeteros, qui excaecati sunt? Et paulo post: Gratis ergo consecuta est, quod consecuta est electio. Non praecessit aliquid eorum quod priores darent, et retribueretur illis: pro nihilo salvos fecit eos. Caeteris autem qui excaecati sunt, sicut ibi non tacitum est, in retributione factum est. Quis hic locus querimoniae, nisi apud inimicos gratiae; qui nisi ad retributionem referatur quod gratis datur, ad iniquitatem volunt pertinere quod redditur? Deinde quod de propheticis intulit verbis, universae viae Domini misericordia et veritas (Psal. XXIV, 10) , quis negavit? Aut quod de apostolico annexuit sensu (Rom. XI, 33) , Investigabiles sunt autem viae ipsius? Investigabiles igitur sunt, et misericordia qua gratis liberat, et veritas qua juste judicat. Non est ergo sanarum mentium ista reprehendere; et investigabiles vias Domini, hoc est, dona misericordiae et judicia veritatis Pelagianorum elationi penetrabilia deputare. Quia secundum ipsos non latet consilium Dei, nec in occulto est divinae ratio voluntatis, si erga omnem hominem tam gratia Dei 28 quam et ira de merito est.
 
 
-[0193B] {#pl.51.0193b}
+[193B] {#pl.51.193b}
 Post haec posuistis quod infra dictum est.
 
 ### EXCERPTUM QUINTUM.
@@ -106,22 +105,22 @@ Hoc qui non recipit, cujus videtur esse sententiae, nisi dicentis: Fides per qua
 ### EXCERPTUM SEXTUM.
 
 
-[0194A] {#pl.51.0194a}
+[194A] {#pl.51.194a}
 EXCERPTUM SEXTUM.
 
 
-[0194B] {#pl.51.0194b}
+[194B] {#pl.51.194b}
 (Ibid.) Deinde ait: Cur autem non omnibus detur, fidelem movere non debet, qui credit ex uno omnes isse in condemnationem (Rom. V, 12) sine dubitatione justissimam; ita ut nulla esset Dei justa reprehensio, etiam si nullus inde liberaretur. Unde constat magnam esse gratiam quod plurimi liberantur, et quid sibi deberetur in eis qui non liberantur, agnoscunt; ut 30 qui gloriatur, non in suis meritis, quae paria videt esse damnatis, sed in Domino glorietur (Rom. XI, 33) . Cur autem istum potius quam illum liberet, inscrutabilia sunt judicia ejus, et investigabiles viae ipsius. Melius enim et hic 31 audimus aut dicimus: O homo, tu quis es qui respondeas Deo (Rom. IX, 20) ? quam dicere audeamus, quasi noverimus quod occultum esse voluit, qui tamen aliquid injustum velle non potuit.
 
 ### RESPONSIO
 
 
-[0194C] {#pl.51.0194c}
+[194C] {#pl.51.194c}
 RESPONSIO
 Haec omnia si non recte dicta sunt scrutabilia sunt judicia Dei, et vestigabiles viae ejus; nec occultum est quare ille potius quam iste salvetur; et in se non in Domino gloriabitur, qui, aliis vitio suo pereuntibus, electione dignus inventus est. Ac sic justitia quidem erit quod plurimi damnantur: sed non 249 erit gratia quod plurimi liberantur. 32 Absint haec a catholicis cordibus, absit talis impietas, ut quemquam putemus meritis suis erui de potestate tenebrarum, et in regnum Filii Dei debita, non gratuita, adoptione transferri. Magno peccato periit Adam, et in illo omnes perierunt. 33 Quia omni homini damnata nativitate genito, hoc in Adam debetur ut pereat. Et sicut non possumus conqueri de eo quod in praeteritis saeculis dimisit omnes gentes ingredi vias suas: ita justam non haberemus querelam, si cum eis, cum quibus nobis fuit causa communis, cessante adhuc gratia, periremus. Quae tamen sicut tunc de omni mundo eruit paucos; ita nunc de universo genere hominum salvat innumeros, non secundum opera nostra, sed secundum suum propositum, et gratiam quae data est nobis in Christo Jesu, ante tempora aeterna (II Tim. I. 9) .
 
 
-[0195A] {#pl.51.0195a}
+[195A] {#pl.51.195a}
 Subnexuistis etiam quod post multa disserens ait.
 
 ### EXCERPTUM SEPTIMUM.
@@ -133,33 +132,33 @@ RESPONSIO.
 Quod cum sit apertissimae veritatis, miror inter obscura decerptum: quasi non ex cohaerentibus potuerit omnis haesitatio lectoris absolvi. Inspicite ergo quod sequitur (Ibid.) : Legimus, inquit, in Actibus Apostolorum (Act. IV, 13 et seq.) , quod cum dimissi a Judaeis apostoli venissent ad suos, 34 et indicassent quanta eis sacerdotes et seniores fecerunt, levaverunt illi vocem unanimes omnes ad Dominum, et dixerunt, Domine, tu es qui fecisti coelum et terram, et omnia quae in eis sunt, qui per os patris nostri David sancti pueri tui dixisti: Quare fremuerunt gentes, et populi meditati sunt inania; astiterunt reges terrae, et principes convenerunt in unum, adversus Dominum et adversus Christum ejus (Psal. II, 2) ? Convenerunt enim in veritate, in civitate ista adversus sanctum puerum tuum Jesum quem unxisti, Herodes et Pilatus, et populus Israel, facere quanta manus tua et consilium praedestinavit fieri. Si ergo quae per os patris nostri David Spiritus sanctus prophetavit, aliter intelligi ullo modo quam ab apostolis sunt intellecta 250 non possunt, et Herodes ac Pilatus et populus Israel fecerunt quanta manus Dei et consilium praedestinavit fieri; quid inconveniens ait admirabilis disputator? Est, inquiens, in malorum potestate peccare: ut autem peccando hoc vel hoc illa malitia faciant, non est in eorum potestate, sed Dei dividentis tenebras et ordinantis eas: ut hinc etiam quod faciunt contra voluntatem Dei, non impleatur nisi voluntas Dei. 35 Male enim velle facillimum est malis: et eorum damnabilem voluntatem non dubium est a Dei potestate concludi, ut effectum cupiditatis suae, nisi ille permiserit, habere non possint. Uti autem sapientiam et justitiam Dei etiam malorum operibus, quae ex ipsorum prodeunt appetitu, ad implenda consilia et judicia sua, nullus vel tenuiter secundum pietatem doctus ignorat; qui videt Dei Patris optimam voluntatem non parcentis Filio suo, sed pro nobis omnibus tradentis eum, pessima 36 traditoris Judae et Judaeorum voluntate completam: et qui in evangelicis paginis legit, dicente Pilato ad Jesum (Joan. XIX, 10) : Mihi non loqueris? Nescis quia potestatem habeo crucifigere te, et potestatem habeo dimittendi te? respondisse Dominum, Non haberes in me potestatem ullam, nisi esset tibi 37 data de super. Dividit itaque Deus inter lucem et tenebras: nec ideo inculpabiles sunt tenebrae, quia eis bene utitur Deus, qui etiam de opere 38 ipsarum, quod filiis lucis in bonum procederet, ordinavit: tantum progredi sinens malitiam nocere cupientium, quantum eam sanctis suis vel castigandis novit utilem, vel probandis; ut hinc etiam quod faciunt contra voluntatem Dei, non impleatur nisi voluntas Dei.
 
 
-[0196A] {#pl.51.0196a}
+[196A] {#pl.51.196a}
 Sequitur deinceps quod in libro invenitur secundo.
 
 ### EXCERPTUM OCTAVUM.
 
 
-[0196B] {#pl.51.0196b}
+[196B] {#pl.51.196b}
 EXCERPTUM OCTAVUM.
 (Ibid. c. 14, n. 35.) An quisquam dicere audebit Deum non praescisse quibus esset daturus ut crederent, aut quos daturus esset Filio suo, ut ex eis non perderet quemquam (Joan. XVIII, 9) ? Quae utique si praescivit, profecto beneficia sua quibus nos dignatur liberare praescivit. 39 Haec est praedestinatio sanctorum, nihil aliud: praescientia scilicet, et praeparatio beneficiorum Dei, quibus certissime liberantur quicumque liberantur. Caeteri autem, ubi, nisi in massa perditionis justo divino judicio relinquuntur, ubi Tyrii relicti sunt et Sidonii, qui etiam credere potuerunt, 251 si mira illa Christi signa vidissent (Matth. XI, 21) : 40 sed quoniam ut crederent non eis erat datum, etiam unde crederent est negatum.
 
 ### RESPONSIO.
 
 
-[0196C] {#pl.51.0196c}
+[196C] {#pl.51.196c}
 RESPONSIO.
 Qui istis resistunt, hoc sentire apertissime probantur, quod fides non sit donum Dei; et quod gratia non praeveniat liberum arbitrium, sed sequatur; et quod gratia Dei secundum merita nostra detur. Nam si aliquid conferri homini per gratiam confitentur, et id non accipit nisi fides, quae accepta non est; in ipsa est meritum, cui non donum datur, sed debitum redditur. In hac sententia positi, consequenter sapiunt eos esse praedestinatos in vitam aeternam, quos per liberae voluntatis arbitrium fideles futuros prescierit Deus; ut ipsa electorum praedestinatio non sit nisi retributio: atque ita in his qui praedestinati sunt secundum propositum ejus qui universa operatur, non operetur Deus fidem; nec ulla sint hominis merita, si Deus operatur universa. 41 Vere qui ista sentiunt, fidem non acceperunt, aut quam acceperant perdiderunt, sequendo vanissimam Pelagianorum superbiam, et in se, 42 non in Domino, gloriando, qui operatur omnia in omnibus (I Cor. XII, 6) , bona profecto, non mala: et si omnia bona, utique et fidem, sine qua nemo potest placere (Hebr. XI, 6) , et quae est virtutum omnium fundamentum. Quale est autem, ut cum Dei sit aedificatio, et nisi Dominus aedificaverit domum, in vanum laborent qui aedificant eam (Psal. CXXVI, 1) ; aut nolint isti fundamentum ad aedificium pertinere, aut se velint inchoare quod Dominus possit exstruere? Non erit ergo illis principium Filius Dei, non fundabuntur in ipso angulari lapide Christo Jesu, nec de eis dictum est: Firmum autem fundamentum Dei stat (II Tim. II, 19) ; quia 43 totam electionem suam solubili arenae et succiduo cineri superponunt.
 
 
-[0197B] {#pl.51.0197b}
+[197B] {#pl.51.197b}
 Agnoscamus itaque sapienter, pieque fateamur, praescisse incommutabiliter Deum quibus esset daturus ut crederent, aut quos daturus esset Filio suo, ut ex eis non perderet quemquam: et si haec praescivit, beneficia sua illum quibus nos dignatur liberare praescisse; et hanc esse praedestinationem sanctorum, 44 praescientiam scilicet et praeparationem gratiae Dei, qua certissime liberantur. 45 Caeteros autem quicumque non liberantur, quos a generali perditione humani generis 252 gratia non exemit, justo noverimus judicio non exemptos: et quid nobis remissum sit, in eis discamus de quorum queri damnatione non possumus. Non est enim iniquitas apud Deum (II Par. XIX, 7) , neque quisquam sub judicio ejus innocens perit. Sicut enim hic ipse insignis gratiae praedicator alibi ait (Aug. lib. de Grat. et Lib. Arb. cap. 23) : 46 Reddit omnino Deus et mala pro malis, quoniam justus est; et bona pro malis, 47 quoniam bonus est; et bona pro bonis, quoniam justus et bonus est: tantummodo mala pro bonis non reddit, quoniam injustus non est. Reddit ergo mala pro malis, poenam pro injustitia; et reddit bona pro malis, gratiam pro injustitia; et reddit bona pro bonis, gratiam pro gratia. Cum aliqui pereunt, non dubitemus ipsorum meritis deputari quod pereunt; quos utique posset Deus misericorditer liberare, si vellet. 48 Et cum aliqui liberantur, non audeamus definire, quod digni fuerint liberari; quos utique posset Deus juste damnare, si vellet. Quare autem non omnes, aut quare illos potius 49 quam illos liberet, nec necessarium est quaerere, nec possibile reperire; cum, omissis discretionis istius causis, scire sufficiat quod nec misericordia justitiam, nec justitia auferat misericordiam apud eum a quo nemo nisi juste damnatur, nemo nisi misericorditer liberatur.
 
 
-[0198A] {#pl.51.0198a}
+[198A] {#pl.51.198a}
 De Tyriis vero et Sidoniis quid aliud possumus dicere, quam non esse eis datum ut crederent, quos etiam credituros fuisse ipsa Veritas dicit, si talia qualia apud non credentes facta sunt virtutum signa vidissent (Matth. XI; Luc. X, 13) ? Quare autem hoc eis negatum fuerit, dicant, si possunt, qui calumniantur: et ostendant cur apud eos Dominus mirabilia, quibus profutura non erant, fecerit, 50 et apud eos quibus erant profutura non fecerit. Nos etiam si rationem facti, et profunditatem judicii ejus penetrare non possumus, manifestissime tamen scimus, et verum esse quod dixit, et justum esse quod fecit; et non solum Tyrios et Sidonios, sed etiam Corazain et Bethsaida potuisse converti, et fideles ex infidelibus fieri, si hoc in eis Dominus voluisset operari. Neque enim ulli falsum videri potest quod Veritas ait: Nemo potest venire ad me, nisi fuerit ei datum a Patre meo (Joan. VI, 66) ; et (Matth. XIII, 10, 11) : Vobis datum est nosse mysterium 51 regni coelorum, illis autem non est datum; et (Ibid. XI, 27) , Nemo novit Filium, nisi Pater, neque Patrem quis novit, nisi Filius, et cui voluerit Filius revelare; et (Joan. V, 21) , Sicut Pater vivificat mortuos, ita et Filius quos vult vivificat: et (I Cor. XII, 3) , Nemo potest dicere 253 52 Dominum Jesum, nisi in Spiritu sancto. His divinarum vocum auctoritatibus eruditi gratias agamus Deo, qui dedit nobis spiritum fidei et virtutis, continentiae et charitatis, sapientiae et intellectus, consilii et fortitudinis, scientiae et pietatis, ac timoris sui. Quae bona si non dedisset nobis, qui omnia operatur in omnibus (Ibid.) , prorsus non haberemus in nobis: et cum his, qui non cognoverunt Dominum, aut cum cognovissent, non sicut Deum glorificaverunt, aut gratias egerunt, sed hoc ipsum suae sapientiae, deputantes stulti facti, 53 et obscurato corde evanuerunt in cogitationibus suis (Rom. I, 21) ; cum his, inquam, sederemus in tenebris et in umbra mortis, nec querelam habentes de poena, nec excusationem de ignorantia, nec praesidium de natura.
 
 
-[0198C] {#pl.51.0198c}
+[198C] {#pl.51.198c}
 54 Nunc jam quod sequitur quale sit videamus.
 
 ### EXCERPTUM IX.
@@ -169,18 +168,18 @@ EXCERPTUM IX.
 ### RESPONSIO.
 
 
-[0199A] {#pl.51.0199a}
+[199A] {#pl.51.199a}
 RESPONSIO.
 Stupeo sanctitatem vestram, objectionem calumniantium a persona defensoris gratiae non potuisse discernere, et verba obtrectantium ei ipsi qui obtrectatoribus suis respondet aptasse. Haec enim de doctrina catholici viri quidam nequiter et nugatorie jactitabant, quod qui talem Dei gratiam praedicaret, ut fides et obedientia, caeteraeque virtutes, et in eis usque in finem perseverantia, non nisi ex dono Dei haberi posse credantur; consequens esse ut talibus verbis uteretur ad populum, et hujusmodi denuntiationibus omnem liberi arbitrii evitaret industriam. Quod quia piissimus doctor litteris eorum ad quos scribit agnoverat, 58 ideo 254 dicit, Sed aiunt, ut scribitis; et postea, Ista cum dicunt. Ex hoc potuistis advertere, non ipsum haec dicere, sed eos de quibus dixit: Sed aiunt, ut scribitis; et, Ista cum dicunt. Quod similiter et Apostolus ait (Rom. V, 8) : Sicut aiunt nos quidam dicere, Faciamus mala, ut veniant bona. Inferius autem, ubi plenius ad ista respondet, multo manifestius patet 59 quam haec ab ipso numquam taliter dicta sint, et quantum ei hujusmodi praedicationis forma displiceat; quam corrigens et mundans atque emendans, tolerabiliorem audientibus facit; quae vera sunt temperans, quae falsa sunt resecans, et post multa adjiciens (Idem lib. de Dono Persever. cap. 22) : Jam vero quod illis verbis 60 connectitur, miror si ullo modo potest in populo Christiano quisquam infirmus patienter audire, cum dicitur eis, Et si qui obeditis, 61 si praedestinati estis rejiciendi, 62 subtrahentur obedientiae vires, ut obedire cessetis. Hoc enim dicere, quid videtur aliud esse quam maledicere, aut mala quodam modo prophetare? Et post haec cum diceret qualiter de his loquendum esset in populo, proprii sensus verba connexuit dicens (Ibid.) : Illum etiam modum, quo 63 utendum esse in praedestinationis praedicatione nos diximus, loquenti ad populum non existimo debere sufficere, nisi hoc vel aliquid hujusmodi addat, ut dicat: Vos itaque etiam ipsum obediendi perseverantiam a Patre luminum, a quo descendit omne datum optimum et omne donum perfectum (Jac. II, 17) , sperare debetis, et quotidianis orationibus poscere: atque hoc faciendo confidere non vos esse a praedestinatione populi ejus alienos; 64 quia etiam hoc, ut faciatis, ipse largitur. Absit autem a vobis ideo desperare de vobis, quoniam spem vestram in ipso habere jubemini, non in vobis. Maledictus enim omnis qui spem habet in homine (Jerem. XVII, 5) ; et, Bonum est confidere in Domino 65 quam confidere in homine (Psal. CXVII, 8) ; 66 quoniam beati omnes qui confidunt in eum. 67 Hanc spem tenentes, servite Domino in timore, et exsultate ei cum tremore (Psal. II, 11) . Quoniam de vita aeterna, quam filiis promissionis promisit non mendax Deus ante tempora aeterna, nemo potest esse securus, nisi consummata fuerit ista vita, quae tentatio est super terram; sed 68 faciet nos perseverare in se usque ad hujus vitae finem, cui quotidie dicimus: Ne nos inferas in tentationem (Matth. VI, 13) .
 
 
-[0200B] {#pl.51.0200b}
+[200B] {#pl.51.200b}
 Videtisne, obsecro, quantum distet hic sermo ab eo quem composuit malignitas obloquentium; qui studuerunt etiam ea quae 255 recte dicit exquisita verborum fraude corrumpere? De quo 69 idem doctor rectissime ait (Aug. lib. de Dono Persever. c. 22) : Dolosi autem vel imperiti medici est, etiam utile medicamentum sic alligare, ut aut non prosit, aut obsit. Et iterum de simili ineptia (Ibidem) : Nempe. inquit, hoc verissimum est: ita sane, sed improbissimum, importunissimum, incongruentissimum; 70 non falso eloquio, sed non salubriter valetudini humanae infirmitatis apposito. Non igitur necesse est de his rationem reddere, quae et ab aliis dicta, et ab ipso ostendimus improbata; ita tamen, ut nihil sibi per falsorum admixtionem praeripi pateretur ex veris. Quamvis enim numquam tam insipienter locutus sit ad populum Christianum, et id quod mendax obtrectatio ineptissime finxit 71 horruerit; pia tamen constantique doctrina abundanter probavit, praedicandam esse Ecclesiae et praedestinationem, in qua est gratiae 256 praeparatio; et gratiam in qua est praedestinationis effectus; et praescientiam Dei, qua ante saecula aeterna quibus esset collaturus sua dona praescivit. Cujus praedicationis quisquis est impugnator, apertissimus est Pelagianae elationis adjutor.
 
 
-[0200D] {#pl.51.0200d}
+[200D] {#pl.51.200d}
 Hoc autem quod in 72 fine posuistis, superiori capitulo, ubi Tyriorum et Sidoniorum mentio facta est, debuit copulari; quia etiam in libri corpore eidem causae, sine cujusquam diversae disputationis interjectione, connexum est. Unde et responsio, quam praecedentibus subdidi, potest etiam 73 ad ista sufficere, in quibus nulla est obscuritas, si de fide praedestinationis et gratiae Dei, ex qua est omnium bonorum origo, perseverantiaque meritorum, hoc teneatur quod habet veritas.
 
 
-[51] {#pl.51.51}
+[51] {#pl.51.51.2}
 Scriptum est hoc opus eodem forte tempore cum superioribus, post Augustini mortem. Remensis codex Remigianus, Theudulo. Ms. Ecclesiae Parisiensis Joliensis, Camyllo et Theodulo. Editio opusculorum S. Prosperi de Gratia et Libero Arbitrio Venetiis procurata anno 1538, Camillo et Theodolo. Ita mss. Remig. et Joliensis cum edit. Oper. S. August. Editi, aut quo judicio ea acceperim. Ms. Jol. solus, debueratis. Ms. Jol., adjuvante Deo. Ms. Joliensis addit autem, ut in loco libri de Praedest. Sanct. habetur. Editi non habebant hanc particulam. Ms. Joliensis, ipsum eligeret. In ms. Joliensi in titulis Excerptorum, seu, ut alias editi praeferebant, Dubiorum, hic et deinceps, Item verba ejusdem. Editi, In verbis ejusdem. Editio append. Oper. S. Aug. haec praetermisit. Ms. Joliensis cum Lugud., Lovan. et Venet., omisso quod, profecto non dicerem. Ms. Jol., quae dantur, ut in libro Augustini: editi omnes cum Remig., quae datur, et paulo post idem. ms. Jol. addit ergo. Editi omnes a disputatione corpora. Emendamus ex ms. Joliensi, cui suffragatur. ms. Remens. et edit. append. August. Ms. Jol., unam eamdemque. Editio append. August. ex ms. Remig., qui assereret. Antehac editi legebant, omissa praepositione: sanctae memoriae Simpliciano Mediolanensi antistite . . . . consulto. Correctum ex ms. Remig. in edit. append. Aug. et a nobis ex ms. Joliensi. Quia certum est non Simplicianum ab Augustino, sed Augustinum a Simpliciano consultum, duas quaestiones ex Epistola Pauli ad Romanos tractandas suscepisse: quarum posterior est de Jacob electione et Esau rejectione, Petet ex epistola 37, tom. II nov. edit. Oper. Aug. Ms. Joliensis, et quam docet. Sed minus recte, ut videtur. Editi, qui nullis: melius ms. Jol. et ex ms. Remig. append. Aug., quod nullis. Editi, primam habemus accipere. Ms. Jol., egemus accipere, cum edit. append. Aug. ex ms. Remig. Editiones omnes, potuerit. Ms. Jol., poterit, et ex Remig. edit. August. append. Edit. Duac. et Colon. omiserunt haec, nec justa. Reliqui codices non omiserunt. Ms. Jol. non habet, quae in voluntate est. Sic editi omnes et mss. Remig. et Jol. Apud Augustinum vero legitur, discernendum: quod pro conjectura in margine notarant omnes editiones, et inferius etiam legitur in eumdem sensum. Editi, Ecce misericordiam et judicium: misericordia in electione. Emendamus ex libro Augustini: per vocem enim electionis, electos intelligit, non actum quo elegit Deus. Ita mss. Joliensis et Remig. cum edit. August., ubi caeteri codices, Electio quippe istis. Sola edit. append. Aug. Gratia ergo. Hic additur enim in edit. Lovan., Duac. et Colon. In libro ipso Aug., Investigabiles igitur sunt et misericordia, etc. Favet ms. Remig. ubi habetur vox haec, Investigabiles et locus ipse, ut repetitur infra. Ms. Remig. Quod praeparatum est ita a Domino. Editi, quam et ira merito est. Mss. Jol. et Remig. ex quo correctum in Aug. ut in textu posuimus. Edit. Venet., non dubitet. Editi Lovan., Duac. et Colon. haec habent in plurali, qui gloriantur non in suis meritis, quae paria vident esse damnatis, sed in Domino glorientur. Mss. Jol. et Remig. cum edit. August., Lugd. et Venet., in singulari exhibent. In mss. Remig. et Joliensi, audiemus, nec addunt, aut dicimus. Sic ms. Joliensis. Alii, Absit haec, etc. Ms. Joliensis. Quia omni homini damnata nativitate in genitore, hoc est, in Adam, debetur. Ms. Joliensis, indicassent eos quanta illis. In eodem desunt haec, in veritate, legiturque infra, Pontius Pilatus. Mss. Remig. et Jol., Mala enim velle. Editi, traditorum. Melius Remigianus codex, traditoris. In edit. August. ex ms. Remensi, datum de super. Editi, ipsorum. Melius mss. Jol. et Remig., et ex hoc Aug. editio, ipsarum, scilicet tenebrarum: qua voce quidem malos intelligit; sed cum allusione ad tenebras ipsas quarum filii dici possunt. In edit. Ven. et Lugd., Haec est praedestinatio sanctorum, nihil aliud, praescientia scilicet. Idem praefert ms. Joliensis. Aliae editiones, Haec praedestinatio sanctorum nihil aliud est quam praescientia scilicet. Edit. Ven. et Lugd., sed quomodo. Ms. Joliensis omittit hanc vocem, vere. Editi hactenus, et in se et in Domino, manifesto errore, quem corrigunt mss. Joliensis et Remig., ex quo edit. August. Mss. Joliensis et Remigianus, totam elationem suam. Edit. Col., ejectionem suam; sed male. Mss. Remig. et Jol., praedestinationem scilicet. Forte hic addendum, quicumque liberantur: quae verba nec in mss. nec in editis hactenus reperiuntur, nisi in Lugd. recentiori. Edit. Lov., Duac. et Colon., Reddet omnino. Editi hic et ter in sequentibus, quomodo; ubi in mss. Joliensi et apud August., quoniam justus est, et sic de caeteris partibus hujus sententiae. Ms. Joliensis cum edit. Lugd., et cum alii. Ms. Joliensis, quam istos Reliqui, quam illos. Haec verba, et apud eos quibus erant profutura non fecerit, quae omittebantur in editis omnibus, restituta habes ex ms. Joliensi, et antea ex ms. Remigiano in append. August. Ms. Joliensis, regni Dei. Ms. Joliensis, Dominus Jesus. Ms. Joliensis, et obscurati corde. Ms. Joliensis, Nunc etiam. Editi, scientia. Mss. Jol. et Remig. cum Aug. libro, sententia. Haec verba, de infidelitate, absunt a mss. Jol. et Remig.; leguntur in editis omnibus, et in libro S. August de Dono Persever. Edit. Venet. et Lugdun.. obedientiae vires. Sic ms. Jol. Alias editi, ideo ait. Ms. Joliensis, quod haec ab ipso. Ms. Jol., annectitur. Edit. Lov., Doac. et Colon. habebant, si praesciti estis. Mss. Jol. et Remig. cum Lugd., Venet. et edit. Aug., praedestinati estis. Mss. Jol. et Remig. cum Lugd., subtrahuntur, et antea, codex Joliensis obedistis. Ms. Jol., utendum esset loquendo ad populum. Aug. lib. de Dono Persev., apud populum. Ms. Jol., qui etiam hoc. In ms. Jol. desunt haec, quam confidere in homine. Editi, quia beati. Mss. Jol. et Remig. cum Venet., quoniam beati. Lugd., quam beati. Edit. Lov., Duac. et Colon., Et hanc spem. Mss. Jol. et Remig., faciet nos perseverare. Abest vox haec, nos, ab editis. Ms. Joliensis, idem auctor. Ita mss Jol. et Remig. cum edit. Oper. August. Editi vero nostri omnes, non falsum eloquio, sed non salubriter valetudini humanae infirmitatis appositum. Ms. Joliensis, inhorruerit. Editores Lovanienses, et qui hos sunt secuti hic in margine observant quod quibus respondet hoc libro S. Prosper aliquid posuerant quod hic non ponitur, ex cap. 14 libri de Dono Perseverantiae Augustini, et hoc sic incipiebat, Ex quo apparet habere quosdam in ipso ingenio, etc. Editi habebant ad istas, errore manifesto, qui emendatur ex mss. Joliensi, et ex Remig. emendatus fuerat in edit. Aug.

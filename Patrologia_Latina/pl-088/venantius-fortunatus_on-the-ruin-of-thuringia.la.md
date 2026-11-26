@@ -1,25 +1,24 @@
 ---
-id: pl.088.8684
-sigla: pl.88.on-the-ruin-of-thuringia
+id: pl.088.8684.la
+work: pl.088.8684
 title: "On the Ruin of Thuringia"
-work: "On the Ruin of Thuringia"
 creator: "Venantius Fortunatus"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 88"
-columns: "88–0435B"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 88"
+columns: "88–435B"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/8684.xml)"
 status: current
-anchors: "sigla.reference — {#pl.88.colN}"
+anchors: "migne-column — {#pl.88.colN}"
 ---
 
 # On the Ruin of Thuringia
 
 **Author**: Venantius Fortunatus  
 **Series**: PL 88  
-**Columns**: 88–0435B  
-
+**Columns**: 88–435B  
 [88] {#pl.88.88}
 De excidio Thuringiae
 LIBELLI SINGULARES DE EXCIDIO THURINGIAE EX PERSONA RADEGUNDIS.
@@ -31,69 +30,69 @@ LIBER PRIMUS.
 ### LIBER SECUNDUS. AD JUSTINUM JUNIOREM IMPERATOREM ET SOPHIAM, AUGG.
 
 
-[0432A] {#pl.88.0432a}
+[432A] {#pl.88.432a}
 LIBER SECUNDUS. AD JUSTINUM 6 JUNIOREM IMPERATOREM ET SOPHIAM, AUGG.
 7 8 Gloria summa Patris, Natique, ac Spiritus almi, Unus adorandus hac Trinitate Deus. Majestas, persona triplex, substantia simplex, Aequalis, consors atque coaeva sibi. Virtus una manens eadem, tribus una potestas, Quae Pater, haec Genitus, Spiritus ipsa potest; Personis distincta quidem, conjuncta vigore, Naturae unius, par ope, luce, throno. Secum semper erat Trinitas, sine tempore regnans, Nullius usus egens, nec capiendo capax. Gloria summa tibi, rerum sator, atque redemptor, Qui das Justinum, justus, in orbe caput. Rite super reges dominantem vindicat arcem, Coelesti regi qui famulando placet. Quam merito Romae Romanoque imperat orbi, Qui sequitur, quod ait dogma cathedra Petri? Quod cecinit Paulus passim, tuba millibus una. Gentibus et stupidis fudit ab ore salem. Cujus quadratum linguae rota circuit axem, Eloquiique fide frigida corda calent. Gloria summa tibi, rerum sator atque redemptor, Qui das Justinum, justus in orbe caput. Ecclesiae turbata fides, solidata refulget, Et redit ad priscum lex veneranda locum. Reddite vota Deo, quoniam nova purpura, quidquid Concilium statuit Chalcedonense, tenet. Hoc meritis, Auguste, tuis et Gallia cantat, Hoc Rhodanus, Rhenus, Ister et Albis agit. Axe sub occiduo audivit Gallicia factum, Vascone vicino Cantaberista refert. Currit ad extremas fidei pia fabula gentes, Et trans Oceanum terra Britanna favet. Quam bene cum Domino curam partiris amator? Ille tuas causas, tu facis ecce suas. Dat tibi Christus opem, tu Christo solvis honorem: Ille dedit culmen, reddis et ipse fidem. Nil fuit in terris, quod plus daret ille regendi; Nec quod plus reddas, quam valet alma fides. Exsilio positi Patres pro nomine Christi Tunc rediere sibi, cum diadema tibi. Carcere laxati, residentes sede priori, Esse ferunt unum te generale bonum. Tot confessorum sanans, Auguste, dolores, Innumeris populis una medela venis. Thrax, Italus, Scytha, Phryx, Daga, Dalmata, Thessalus, Afer, Quod patriam meruit, nunc tibi vota facit. 9 Haec tua laus, princeps, cum sole cucurrit in orbem, Quo genus est hominum, huc tuus intrat honor. Gloria summa tibi, rerum sator atque redemptor, Qui das Justinum, justus, in orbe caput. Cui meritis compar nubens felicibus annis Obtinet augustum celsa Sophia gradum. Quae loca sancta pio, fixo colit, ornat amore, Et facit hoc voto se propiare polo. Cujus prima fides orientis ab axe coruscans, Misit ad occasum fulgida dona Deo. Regina poscente sibi Radegunde Toringa, Praebuit optatae munera sacra crucis. Qua Christus dignans assumpta in carne pependit, Atque cruore suo vulnera nostra lavit. Gloria summa tibi, rerum sator atque redemptor, Quod tenet augustum celsa Sophia gradum. O pietas, huc usque rigans de fonte benigno Cujus amor Christi fundit ubique fidem! Ecce pari voto, Augusti certatis utrinque, Ipsa tuum sexum subrigis, ille suum. Vir Constantinum, Helenam pia femina reddis. Sicut honor similis, sic amor ipse crucis. Illa invenit opem, tu spargis ubique salutem; Implet et occasum, quod prior ortus erat. Gloria summa tibi, rerum sator atque redemptor, Quod tenet augustum celsa Sophia gradum. Per te crux Domini totum sibi vindicat orbem; Quo nescita fuit, hoc modo visa teget. Accessit genti major fiducia Christi, Quando salutis opem spes oculata videt. Sensibus o duplicata fides, cum munere vestrum Plus animae credant, quod, cruce teste, probant. Hoc, Augusta, colens, quod Apostolus instat arare In ligno, hic verbo laetificatis agrum. Haec jam fama favet, qua se septentrio tendit, Ortus et Occasus militat ore tibi. Illinc Romanus, hinc laudes Barbarus ipse, Germanus, Batavus, Vasco, Britannus agit. Pars tua cum cruce sit florens Augusta per aevum, Cui facis extremis crescere vota locis. Hanc prostrata loco, supplex Radegundis adorat, Et vestro imperio tempora longa rogat. Atque rigans lacrymis, conjuncta sororibus optat, Ut hinc vestra fides gaudia larga metat. Felix Justino maneas cum principe conjux, Ordine patricio cincta, Sophia, sacro. Romula regna regens, tribuit sua jura senatus, Teque sibi dominam plebs trabeata colat. Vota superna Deus votis felicibus addat, Nec vobis pereat quod Radegundis amat. Assiduo cantu quae pulvere fusa precatur, Temporibus largis ut tibi constet apex. Voto, animo, sensu, studio bona semper agendo: Sit tibi cura sui, sit memor illa tui.
 
 ### LIBER TERTIUS. AD ARTACHIN.
 
 
-[0434B] {#pl.88.0434b}
+[434B] {#pl.88.434b}
 LIBER TERTIUS. AD 10 ARTACHIN.
 11 12 Post patriae cineres et culmina lapsa parentum, Quae hostili acie terra Toringa tulit: Si loquar infausto certamine bella peracta, Quas prius ad lacrymas femina rapta trahar? Quid mihi flere vacet pressam hanc funere gentem? An variis vicibus dulce ruisse genus? Nam pater ante cadens, et avunculus inde secutus, Triste mihi vulnus fixit uterque parens. Restiterat germanus apex, sed sorte nefanda Me pariter tumulo pressit arena suo. Omnibus exstinctis, heu viscera dura dolentis! Qui super unus eras, Hamalefrede, jaces? 13 Sic Radegundis enim, per tempora longa, requiror, Pertulit haec triste pagina nostra loqui. Tale venire diu exspectavi munus amantis, Militiaeque tuae hanc mihi mittis opem. Dirigis ista meo nunc serica vellera penso, Ut dum fila traho, soler amore soror? Siccine consuluit valido tua cura dolori, Primus, et extremus nuntius ista daret? Nos aliter lacrymis per vota cucurrimus amplis, Venerat optanti dulcia, amara dari. Anxia sollicito torquebar pectora sensu, Tanta animi febris his recreatur aquis. Cernere non merui vivum, nec adesse sepulcro, Perferor exequiis altera damna tuis. Cur tamen haec memorem tibi, chare Artarchis alumne, Fletibus atque meis addere flenda tuis? Debueram potius solamina ferre parenti, Sed dolor exstincti cogit amara loqui. Non fuit ex longa consanguinitate propinquus, Sed de fratre patris proximus ille parens. Nam mihi Bertharius pater, illi Ermenefredus, Germanis geniti, nec sumus orbe pari. Vel tu, chare nepos, placidum mihi redde propinquum, Et sis amore meus quod fuit ille prius Meque monasterio missis, rogo, saepe requiras, Ac vestro auxilio stet locus iste Deo. Ut cum matre pia vobis haec cura perennis Possit in astrigero reddere digna throno, Nunc dum distribuat vobis felicibus ut sit Praesens larga salus, illa futura decus.
 
 
-[88] {#pl.88.88}
+[88] {#pl.88.88.2}
 De excidio Thuringiae. In Trevir. ms. hic erat titulus: Item aliud incipit opus ejusdem Fortunati de excidio Thuringiae; ex Brow. Hic liber, sicut et duo consequentes, desunt in Ven. edit., et mss. Codicibus Vatic. Porro Thuringiae excidium et causam ob quam reges Franc. Theudoricus et Chlotarius Thoringis bellum intulere, narrat Greg. Turon., lib. III Hist. Franc., c. 7. [Fortunatus excidium Thoringiae describit sub persona ac nomine Radegundis. Ejusdem in Hamalefredum patruelem absentem desiderium ac vota exprimit. Fratrem, injuste occisum, eadem Radegundes lugens inducitur, ac suprema funeris officia a se eidem minime impensa, miserabiliter conquerens. Postremo haec alloquitur librum, ac orat ut exsulibus propinquis salutem dicat, et ab iisdem litteras ad se referat.]
 
 
-[0427C] {#pl.88.0427c}
+[427C] {#pl.88.427c}
 [In this note, numbers refer to lines.]
 15. Curribus. Ms., crinibus.
 16. Amati. Ms., Ametys.
 55. Vixerat in spatium idem videtur significare ac horam quae Hamalefredum non retulisset, visam Radegundi in longum spatium produci.
 
 
-[0429D] {#pl.88.0429d}
+[429D] {#pl.88.429d}
 [In this note, numbers refer to lines.]
 71. Parentum. Fortunatus parentis nomen ponit pro consanguineo et propinquo, sicut et supra, et in seq.
 124. De fratre Radegundis, occiso a Clotario, aliquid diximus in Vita Fortun., n. 59.
 134. Percutitur. Ms., perculitur.
 
 
-[0430D] {#pl.88.0430d}
+[430D] {#pl.88.430d}
 145. Radegundis caedem fratris ascribit culpae suae, quod eumdem e Gallia excedere cupientem, charitate sua et amore retinuisset.
 163. Superis pro superstitibus posuit.
 
 
-[0431A] {#pl.88.0431a}
+[431A] {#pl.88.431a}
 [In this note, numbers refer to lines.]
 165. Optare Radegundis videtur ut Hamalefredus Francorum regibus se ipsam commendet, quamvis caeteroquin horum erga se esset perspecta pietas ac bonitas. Dicendum itaque inter reges Francos et Hamalefredum ullam necessitudinem aut litterarum commercium intercessisse. Hamalefredus militabat, idque in Oriente, ut infra dicemus; unde Radegundes lib. III, sic ad illum, jam mortuum, loquitur: Militiaeque tuae hanc mihi mittis opem? Ad Justinum Juniorem. Hoc carmen plerique referunt sub nomine Hodoeporicon, uti adnotavimus in Praefat. Porro quae occasio fuerit hujusce carminis scribendi diximus in Vita Fort., n. 55. Ab eodem Justino et Sophia vel urbi Romae lignum sanctae crucis dono missum, adnotavimus ad c. 21 l. I. [Hoc poema suum Fortunatus a gloria augustissimae et individuae Trinitatis auspicatur, tum Justini imp. laudes complectitur, atque ejus imprimis orthodoxam sententiam, ac pro tuenda religione pias curas et diligentiam commendat. Idem post Sophiae Augustae laudes celebrat, a qua partem Dominicae crucis dono missam Radegundi fuisse commemorat, et ejus propterea in totum Occidentem beneficentiam extollit: et ad extremum vota facit, Radegundis nomine, pro imperii eorumdem diuturnitate ac felicitate.]
 
 
-[0431D] {#pl.88.0431d}
+[431D] {#pl.88.431d}
 [In this note, numbers refer to lines.]
 16. Theophanes ad an. I Justini: Justinus, ait, bene sensit in omnibus de fide. Is successit Justiniano an. 566.
 28. Albis. Albis, Alemanniae flumen; de quo Sidonius Apollinaris in Panegyrico, recitato coram Avito Augusto, ait: Chattumque palustri Alligat Albis aqua . . .
 39. Justinus vix atque adeptus imperium est, cum videret Ecclesiam, ob tria nota Capitula, dissensionibus mire vexari, silentium indixit partibus, edicens: Ut nemo deinceps ullo praetextu propter personas aut syllabas rixaretur. Quibus verbis (subdit Pagius ad an. 566) Theodori personam, itemque scripta Theodoreti atque Ibae forte intellexit, nec non quaestionem, nuperrime exortam de corpore Christi corruptibili vel incorruptibili. Una enim syllaba Romani imperii antistites nobilissimos in exsilium procul a suis sedibus deportaverat. Hosce exsules indicare videtur hoc loco Fortun. Lege em. card. Noris., Dis. de Syn. quinta. c. 9, part. II
 
 
-[0433C] {#pl.88.0433c}
+[433C] {#pl.88.433c}
 [In this note, numbers refer to lines.]
 52. Cui. Ms., Hinc.
 66. Subrigis. Ms., surrigit. Ad Artachin. Ms., Artachin. Hoc poema inscribitur apud Trithemium De excidio Thuringiae. Ms. Trevir. reponit: Artarchi, Radegundis nepoti. Ex Brow. [Radegundes hoc in poemate dolorem suum pro Thoringiae excidio ac gentis suae clade exprimens inducitur; tum spem suam, quam in germano fratre et Hamelfredo patruele (qui superstites ex domo ejus fuerant), positam habebat, una cum illis exstinctam fuisse dicit; et eorum casum deflet acerbissime. Rogat postremo Artachin, quem nepotem appellat, ut in eorum locum, quos arctiore necessitudine propinquos habebat, charitate ac caeteris officiis succedat.]
 
 
-[0433D] {#pl.88.0433d}
+[433D] {#pl.88.433d}
 [In this note, numbers refer to lines.]
 7. Avunculus Radegundis, seu patruus erat Hermenefridus, qui postea de muro Tulbiacensis civitatis praecipitatus, interiit; opera et dolo (ut creditum fuit) Theodorici regis. Leg. Greg. Tur. l. III, c 7 et 8.
 
 
-[0434D] {#pl.88.0434d}
+[434D] {#pl.88.434d}
 14. Videtur Radegundes hoc loco indicare superiorem ep. suam, seu carmen, quod scripserat ad Hamalefredum, ignorans ubinam esset locorum; cui epistolae pro responso nuntium de obitu Hamalefredi acerbissimum retulerit.
 
 
-[0435B] {#pl.88.0435b}
+[435B] {#pl.88.435b}
 [In this note, numbers refer to lines.]
 16. In libro de excidio Thuringiae dicitur Hamalefredum in Oriente degisse: nunc secutus ipse militiam narratur. Videtur itaque sub imperatoribus Orientis stipendia meruisse, et fortasse in bello occubuisse.
 35. An hic Artachis, seu Artarchis filius dicendus est sororis Hamalefredi? quam forte indicat Radegundes illo versu: Ut cum matre pia vobis haec cura perennis, etc. Illa enim, fortasse fratrem secuta in Orientem, alicui Graecorum nupserat; praesertim cum et vocabulum Artarchis a Graecae linguae sono non discrepet. Sane Radegundi ipsi nec frater ullus, nec soror erat superstes, ut ex his nepotem habere posset. Aut igitur is Hamalefredi filius erat, aut sororis ejus. Ac si Radegundes lib. I Hamalefredi, et sororum ejus, pro charitatis necessitudine, non dubitat dicere se sororem, his verbis: Deque tui similis mihi cura sororibus haec est, Quas consanguineo cordis amore colo. Nec licet amplecti quae diligo membra parentum, Osculor aut avide lumen utrumque, soror. quidni eadem horum alicujus filium nepotem suum potuit dicere?

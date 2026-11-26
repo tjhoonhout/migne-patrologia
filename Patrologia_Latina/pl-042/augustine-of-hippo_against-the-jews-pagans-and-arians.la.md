@@ -1,17 +1,17 @@
 ---
-id: pl.042.2729
-sigla: pl.42.against-the-jews-pagans-and-arians
+id: pl.042.2729.la
+work: pl.042.2729
 title: "Against the Jews, Pagans, and Arians"
-work: "Against the Jews, Pagans, and Arians"
 creator: "Augustine of Hippo"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 42"
+authority-type: father
+edition: "PL 42"
 columns: "42"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2729.xml)"
 status: current
-anchors: "sigla.reference — {#pl.42.colN}"
+anchors: "migne-column — {#pl.42.colN}"
 ---
 
 # Against the Jews, Pagans, and Arians
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.42.colN}"
 **Author**: Augustine of Hippo  
 **Series**: PL 42  
 **Columns**: 42  
-
 [42] {#pl.42.42}
 Contra Judaeos, paganos et Arianos
 CONTRA JUDAEOS, PAGANOS ET ARIANOS SERMO DE SYMBOLO.
@@ -158,5 +157,5 @@ CAPUT XXII.
 De via ad patriam. Sed ut ad ista veniamus, viam tutissimam quae illuc perducit non dimittamus. Quae est haec via? Christus ex toto se, ex capite et ex corpore. Ex capite, aequalis Filius, in manente manens: ex corpore minor, viam istam ut gigas velociter transiens (Psal. XVIII, 6) . Caput et corpus, Christus et Ecclesia. Nec ab illo separemur, aliquid aliud de illo, sicut haeretici, credendo; nec ab ista, pravis nostris moribus declinando. Haec est mater vera, pia mater et casta, intrinsecus sui viri dignitate ornata, non forinsecus mendacio fallente turpiter colorata. Non vos ab ista matre nomen confictum seducat alienum, non vos Ecclesiae species aliena decipiat. Sponsa Christi non est quae virum suum non cognoscit: turpis est quae tanti viri speciem suis sermonibus fuscare contendit: frustra sibi Ecclesiae nomen imponit. Video equidem te, o spelunca subdola 32 , decipiens, quia decepta: video quidem quod aptes formam tuam sub specie aliena. Quid te componis? quid tantum te exornas? quid fimbrias tuas expandis? quid te contra veram sponsam aequare contendis? Non te recipit sponsus, quia non es sponsa. Sed pulchram te esse dicis, et de auro atque ornamentis plurimis gloriaris. Respondet tibi sponsus, respondet tibi speciosus forma prae filiis hominum (Psal. XLIV, 3, 4) : Species fornicariae facta est tibi, irreverens facta es in omnibus. Quod si dixeris, Quare? Respondet, Quia sub specie sponsae componis te, et mentiris sponsum tuum esse me. Species fornicariae facta est tibi, irreverens facta es in omnibus. Non sicut Patrem appellasti me: Ego enim et Pater unum sumus (Joan. X, 30) . Non sicut Patrem appellasti me, et principem virginitatis tuae (Jerem. III, 3, 4) . Verba sunt Christi per prophetam. Si enim ego essem princeps virginitatis tuae, servarem integritatem tuam, sicut integram servavi matrem meam. Quia ergo nec principem virginitatis tuae, nec Patri me agnoscis aequalem, nec ego te agnosco virginem. Noli te amplius jactare esse quod non es: agnosce turpitudinem tuam: Arius abstulit integritatem tuam. Non es igitur sponsa, quia non es integra. Frustra enim illum sponsum vocas, qui non est tuus: turpem enim viduam non accipit Christus. Redi, redi repudiata, redi confusa, redi serpentinis fraudibus violata; redi, non in divinitate coelesti composita, sed humanis assertionibus circumventa, redi: fallere temetipsam potes, fallere sponsum non potes. Novit enim ille quam quaerit, agnoscit ille quam vocat. Semper vivit mater: noverca, quid te supponis? Non potes excludere pulchram dominam, cum sis ipsa turpis ancilla. Species fornicariae facta est tibi. Non enim servasti uni viro fidem, quae catholicam non tenes unitatem. Ille enim sponsus matrem quaerit veram, quae pie suos filios nutriat; non turpem, quae alienos fraudulenter occidat. Vide quae est haec mater vera, quae adhuc te tolerat suos filios praefocantem, suo viro injurias irrogantem. Tolerat, quia patientiam exhibet sui sponsi, et exspectat auras libertatis, ut vindicetur ab eo ejus humilitas, quoniam eam viri sui obtinet charitas. Ipse est enim qui vivit et regnat cum Deo Patre et cum Spiritu sancto in saecula saeculorum. Amen.
 
 
-[42] {#pl.42.42}
+[42] {#pl.42.42.2}
 Sic Mss. At Lov., de opere transactae noctis consideremus. Sic Mss. At editi, cogitationum. Editi alias: Ad hoc enim per turpissimos pannos. Mss., et Apostolorum chorum, tanquam jurisperitorum coelestium, et adjutorium eorum et patrocinium subrogemus. Alias editi, utinam pro eo dignemini. Sic Mss. At editi, libertate. Mss., ad vestram. Alias editi, serenissimi. Corbeiensis Ms., atque ibi furiosas lites. Alias hic et tor in sequentibus lineis pro, diem, habetur, Deum. Alias, dii. Sic Mss. At editi, comprehendere se, et exclamavit. Mss., et veniens in susceptionem. Quidam Mss., minor Patre novum construens mundum. Editi addunt hic, conceptum, quod abest a Mss. Mss. omittunt, redemptor. Mss., videre. Corbeiensis Ms., vigilas, falsitas. Quidam Mss., testimonium mortis suae (vel, morte sua) praeberet, et incredulitas immanis, etc. Editi, pro illo. Mss., impudentia nimia. Vid. lib. 18 de Civit. Dei, cap. 23. Editi, Uios Theoû. Emendantur ex Mss. Ut in superioribus, ita et in his versibus sequimur veteres codices, a quibus longe recedebant editi. Mss., sensibus. Mss., ab inferis. Mss., Primus resurrectionis principio revocatus ostenso. Quidam Mss., exhibuit. Mss., Nox respondit in diem. Sic Mss. juxta Augustinum, libro 1 de Consensu Evangelistarum, cap. 11. At editi, magos miserat antequam natus. Am. Er. et quidam Mss., non valuit. Editio Am., frustra sibi Ecclesiae nomen imposuit Judaeo spelunca subdolosa. Editio Er., frustra tunc Ecclesiae nomen imponet, Judaea specie subdola. Editio Lov., frustra tibi Ecclesiae nomen imponis, Judaea subdola. Castigantur ex Mss. Porro spelunca hic Arianorum Ecclesia vocatur, ut etiam in superiore tractatu, cap. 7.

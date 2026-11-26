@@ -1,17 +1,17 @@
 ---
-id: pl.013.1077
-sigla: pl.13.dissertation-on-the-holiness-of-siricius
+id: pl.013.1077.la
+work: pl.013.1077
 title: "Dissertation on the Holiness of Siricius"
-work: "Dissertation on the Holiness of Siricius"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 13"
+authority-type: father
+edition: "PL 13"
 columns: "13–1236C"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1077.xml)"
 status: current
-anchors: "sigla.reference — {#pl.13.colN}"
+anchors: "migne-column — {#pl.13.colN}"
 ---
 
 # Dissertation on the Holiness of Siricius
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.13.colN}"
 **Author**: Uncertain author  
 **Series**: PL 13  
 **Columns**: 13–1236C  
-
 [13] {#pl.13.13}
 Dissertatio de sanctitate Siricii
 DE SANCTITATE SIRICII PAPAE DISSERTATIO.

@@ -1,17 +1,17 @@
 ---
-id: pl.023.2274
-sigla: pl.23.on-the-blessings-of-the-patriarch-jacob
+id: pl.023.2274.la
+work: pl.023.2274
 title: "On the Blessings of the Patriarch Jacob"
-work: "On the Blessings of the Patriarch Jacob"
 creator: "Uncertain author (Jerome of Stridon?)"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 23"
+authority-type: father
+edition: "PL 23"
 columns: "23"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2274.xml)"
 status: current
-anchors: "sigla.reference — {#pl.23.colN}"
+anchors: "migne-column — {#pl.23.colN}"
 ---
 
 # On the Blessings of the Patriarch Jacob
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.23.colN}"
 **Author**: Uncertain author (Jerome of Stridon?)  
 **Series**: PL 23  
 **Columns**: 23  
-
 [23] {#pl.23.23}
 De benedictionibus Jacob patriarchae
 DE BENEDICTIONIBUS JACOB PATRIARCHAE.
@@ -68,5 +67,5 @@ SECUNDUS PATRIARCHA, SIMEON.
 Simeon et Levi 18 vasa iniquitatis bellantia. Patet litterae sensus, quia hi duo fratres ob ulciscendum stuprum sororis, subornata pace et fictis amicitiis deceperunt Sychem et Emor patrem illius, quos vasa iniquitatis bellantia nominat, quia iniquum valde fuit amicitiam praetendisse, et eam postea prodidisse. In concilio eorum ne veniat anima mea, videlicet exsecrans omnem simulatam pacem. Unde et beatus David talibus quibusque fictis imprecatur, qui loquuntur pacem cum proximo suo, mala autem sunt in cordibus eorum. Da illis secundum opera ipsorum. Quod vero subjungit, et in coetu illorum non sit gloria mea nolebat utique tali victoria et potius caede gloriari, in qua non virtus bellatoris poterat laudari, sed potius falsitas deceptoris coargui. Quia in furore suo occiderunt virum, et in voluntate sua suffoderunt murum. Per virum Sychem intelligi debet, et per eum omnes qui ejus causa perempti sunt. Suffossio autem muri non quidem in libro Geneseos legitur ibidem fuisse patrata.
 
 
-[23] {#pl.23.23}
+[23] {#pl.23.23.2}
 Ex Hieronymo, lib. Quaest. in Genes. Haec uncinis inclusa non sunt Hieronymi. Hieron. et ms. Corbei. apostrophen ad ipsum Judam facit. Non sunt haec Hieronymi. Hucusque ex Hieronymo. Ex Gregorio, lib. I Moral. c. 6. Ex Gregorio, lib. XXXI Moral. c. 10. In Corb. ms. sic desinit: Ascensor qui est, quisquis iniquitalibus hujus mundi extollitur, qui retro cadere dicitur. Ad ms. cod. Bibliothecae S. Salvatoris, quae Bononiae est, fragmentum hoc recensuimus, neque enim instituti nostri est, totum opusculum exscribere, quod nuper cl. P. Mingarellius Anecdot. tom. II perfecit. Quin etiam quidquid hoc est operae secundis curis reservavimus; nam cum a cl. v. P. Ab. Trombellio missum ad nos est ejus ms. exemplar, peracta jam editione priore illa nostra, non licuit. Verba in proximo quaedam, quae ejusdem recursu vocis exciderant, e ms. suffecimus. Mox addit idem ms. futura, videlicet in finem futura servata sunt. Legimus quae autem omnimodis litteram refugiunt, ea per, etc. e ms. cod. cum, antea esset quae autem littera refugiunt, etc. Contrario sensu antea erat Latet. Leviora infra emendamus. Atque hic irruit legimus e ms. pro quo antea aruit. In cod. Ruben primogeniti Israel, ipse quoque. Lacunculam supplevimus e ms. verbo praeexstitit quod antea deerat: mox etiam verbum suscipere. Verba Divinorum coercitus est mensura, sed abjectis omnium praeceptorum, quae ultimae hujus vocis recursu, solemni amanuensium lapsu exciderant, e ms. suffecimus. In ms. tui tacet. Ex quo mox verba gentes et corpus Dominicum, emendamus pro quibus erat gentis corpus Dominicae. Prosequimur ex eodem ms. pericopen hanc aliam de Simeon ad finem usque, pro qua in Martianaei editione pauci versus ex vero Hieronymo describebantur, monuitque ipse editor caetera haberi totidem versibus in ejus S. Patris quaestionibus Hebraicis supra editis.

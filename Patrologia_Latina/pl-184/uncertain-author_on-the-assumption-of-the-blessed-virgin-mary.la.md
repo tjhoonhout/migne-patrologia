@@ -1,17 +1,17 @@
 ---
-id: pl.184.1227
-sigla: pl.184.on-the-assumption-of-the-blessed-virgin-mary
+id: pl.184.1227.la
+work: pl.184.1227
 title: "On the Assumption of the Blessed Virgin Mary"
-work: "On the Assumption of the Blessed Virgin Mary"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 184"
+authority-type: father
+edition: "PL 184"
 columns: "184–1008D"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1227.xml)"
 status: current
-anchors: "sigla.reference — {#pl.184.colN}"
+anchors: "migne-column — {#pl.184.colN}"
 ---
 
 # On the Assumption of the Blessed Virgin Mary
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.184.colN}"
 **Author**: Uncertain author  
 **Series**: PL 184  
 **Columns**: 184–1008D  
-
 [184] {#pl.184.184}
 In assumptione B. Virginis Mariae
 682 IN ASSUMPTIONE BEATAE MARIAE VIRGINIS. SERMO.

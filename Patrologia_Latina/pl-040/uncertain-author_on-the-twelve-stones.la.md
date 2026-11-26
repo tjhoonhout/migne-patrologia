@@ -1,17 +1,17 @@
 ---
-id: pl.040.940
-sigla: pl.40.on-the-twelve-stones
+id: pl.040.940.la
+work: pl.040.940
 title: "On the Twelve Stones"
-work: "On the Twelve Stones"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 40"
+authority-type: father
+edition: "PL 40"
 columns: "40"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/940.xml)"
 status: current
-anchors: "sigla.reference — {#pl.40.colN}"
+anchors: "migne-column — {#pl.40.colN}"
 ---
 
 # On the Twelve Stones
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.40.colN}"
 **Author**: Uncertain author  
 **Series**: PL 40  
 **Columns**: 40  
-
 [40] {#pl.40.40}
 De XII lapidibus
 TRACTATUS DE DUODECIM LAPIDIBUS, DE QUIBUS APOC. CAP. XXI, 19, 20. Sitne Amati episcopi et Casinensis monachi, cujus inter opera Petrus diaconus recenset tractatum de duodecim Lapidibus, nobis non liquet. Certe cum expositione Bedae in eumdem Apocalypsis locum maxime consentit.

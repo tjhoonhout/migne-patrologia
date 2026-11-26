@@ -1,17 +1,17 @@
 ---
-id: pl.105.4717
-sigla: pl.105.historical-notice-on-dungal-the-recluse
+id: pl.105.4717.la
+work: pl.105.4717
 title: "Historical notice on Dungal the Recluse"
-work: "Historical notice on Dungal the Recluse"
 creator: "Johann Albert Fabricius"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 105"
+authority-type: father
+edition: "PL 105"
 columns: "105"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4717.xml)"
 status: current
-anchors: "sigla.reference — {#pl.105.colN}"
+anchors: "migne-column — {#pl.105.colN}"
 ---
 
 # Historical notice on Dungal the Recluse
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.105.colN}"
 **Author**: Johann Albert Fabricius  
 **Series**: PL 105  
 **Columns**: 105  
-
 [105] {#pl.105.105}
 Notitia historica
 NOTITIA HISTORICA. (Apud Fabricium, Biblioth. med. et inf. Latinitatis.)

@@ -1,17 +1,17 @@
 ---
-id: pl.040.2108
-sigla: pl.40.on-true-and-false-penance
+id: pl.040.2108.la
+work: pl.040.2108
 title: "On True and False Penance"
-work: "On True and False Penance"
 creator: "Uncertain author (Augustine of Hippo?)"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 40"
+authority-type: father
+edition: "PL 40"
 columns: "40"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2108.xml)"
 status: current
-anchors: "sigla.reference — {#pl.40.colN}"
+anchors: "migne-column — {#pl.40.colN}"
 ---
 
 # On True and False Penance
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.40.colN}"
 **Author**: Uncertain author (Augustine of Hippo?)  
 **Series**: PL 40  
 **Columns**: 40  
-
 [40] {#pl.40.40}
 De vera et falsa poenitentia
 DE VERA ET FALSA POENITENTIA AD CHRISTI DEVOTAM Liber unus.
@@ -176,5 +175,5 @@ Confessarius qualis esse debeat. Quando ab officio amovendus, quando restituendu
 37. Ex supra dictis itaque apparet, quod poenitentia omnibus utilis est, nec spem auferens, nec temeritatem concedens, sed digne et vere suscepta, promittit non solum indulgentiam, sed certa praemia. Haec scribimus tibi, studiosa veritatis et amatrix certitudinis, de vera poenitentia, veram a falsa separantes. Quam nobis det experimento cognoscere, et ejus usque in finem dulcedinem sentire, qui tibi illustratione sui luminis praerogativam contulit bonitatis, et in ipso stabilitatis, in odorem suavitatis. Amen.
 
 
-[40] {#pl.40.40}
+[40] {#pl.40.40.2}
 Duo Mss., egressus. Mss. duo, conveni; et mox, non rogasti. Ms. Cisterciensis, boni praeter, etc. Ms. Cisterciensis, post Deum caput. Mss., vita. Mss., animam morte dignam et. Forte, debeat. Mss., posset. Mss., sunt alii immensi desperantes, qui Sic Mss. At editi, per venturum. Alias, qui negant. Ms. Augustinensium, et baptizandis est necessaria. Ms. Vaticanus, ita. Alias, ut mereretur Filium. Alias, dolendum Mss., jubilatione. Forte, fit. Ms. Augustinensium, quod tunc; omisso ante, nunc. Editi addunt ab. Alias, lentum. Mss., in illo ultra non impedias. Alias additur hic, munita. De Poen. dist. 3, cap. sunt plures. 4 Sent. dist. 15, cap. Satis. Petr. Bles. lib. de Confess. Ms. Vaticanus, jam enim si ne vera poenitentia inveniret. Gratianus, nam quomodo sine vera poenitentia inveniret. De Poen. dist. 1, cap. Quem poenitet. 4 Sent. dist. 17, cap. Sed quod. De Poen. dist. 6, cap. Qui vult. 4 Sent. dist. 17, cap. Nunc. Apud Gratianum, vitale. Sic Mss., cum Gratiano et Magistro. At editi, confiteri. Apud Er. Lugd. et Ven., supplicans. [M.] Editi, lacrymis excitetur. De Poen. dist. 6, Qui vult. 4 Sent. dist. 17, cap. Nunc. Editi: Si isset, si isset ad fratres. Glossa, ire debuisset ad fratres. Forte, continente se. De Poen. dist. 3. cap. Si Apost. Mss. et dolere. De Poen. dist. 5, cap. Consideret. 4 Sent. dist. 16, cap. In perfectione. Vid. Petr. Bles. de Confess. Mss: Sunt non solum qui vincuntur. Mss., vitam non conservatam vel corruptam in sua, et commodum, etc. Alias, communicatione mala. Gratianus, Deo quas obtulerit, amiserit virtutes. 4 Sent. dist. 15, cap. Quibusdam. Petr. Bles. de Confess. 4 Sent. dist. 16, cap. In perfectione. Alias, qui. Mss., quam per frustra datam putant invenire. Ms. Augustinensium, poenitentes. Gratianus, impoenitentes. Forte, nunc. Ms. Augustinensium, noluit creare. Alias, creaverit. Id est, scilicet. Mss., addidit cuique. De Poen. dist. 7, cap. Nullus. 4 Sent. dist. 20, cap. Sciendum. Abest a Mss., vox, Augustinus. Sic Mss. At editi: Credo quidem illi. Mss. omittunt, non. Gratianus, sed ad bonum Domini. Gratianus: Si quis est enim qui per veram poenitentiam exspectat Dei clementiam, sentiet majorem, etc. At Mss.: Sed magnum est cui Deus tunc inspirat veram poenitentiam quando exspectat Dei misericordiam, majorem sentiens, etc. 4 Sent. dist. 20, cap. Si vero. Mss. et Gratianus, vitalia. Mss., quia virtute privatur. De Poen. dist. 2, cap. Poenitentes. Ibid dist. 6, cap Qui vult. 4 Sent. dist. 19, cap. Qualem. Petr. Bles. lib. de Poenit. Mss., judicari. Alias, gaudii. Alias, usum

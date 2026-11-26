@@ -1,25 +1,24 @@
 ---
-id: pl.051.2358
-sigla: pl.51.poem-on-divine-providence
+id: pl.051.2358.la
+work: pl.051.2358
 title: "Poem on Divine Providence"
-work: "Poem on Divine Providence"
 creator: "Uncertain author (Prosper of Aquitaine?)"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 51"
-columns: "51–0638D"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 51"
+columns: "51–638D"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2358.xml)"
 status: current
-anchors: "sigla.reference — {#pl.51.colN}"
+anchors: "migne-column — {#pl.51.colN}"
 ---
 
 # Poem on Divine Providence
 
 **Author**: Uncertain author (Prosper of Aquitaine?)  
 **Series**: PL 51  
-**Columns**: 51–0638D  
-
+**Columns**: 51–638D  
 [51] {#pl.51.51}
 Carmen de providentia divina
 CARMEN DE PROVIDENTIA DIVINA.
@@ -27,75 +26,75 @@ CARMEN DE PROVIDENTIA DIVINA.
 Scriptum circa annum Christi 416. CAPUT I seu PROLOGUS. Auctor carminis a scribendis versibus calamitatibus publicis retardatus, querulorum vocibus coactus Dei providentiam tueri suscipit. Hos maxime urebat quod etiam insons aetas, et ipsa sacra hostilem furorem senserant. Auctor ipse sub potestatem hostium, urbe sua conflagrante, redactus. Etiam pacis tempore boni gemunt, mali gaudent. Hinc pulsatur divina providentia. CAPUT II. Omnes semper Deum esse, et cunctorum auctorem senserunt: qui omnia ut voluit, sed sapienter disposuit.
 
 
-[0620D] {#pl.51.0620d}
+[620D] {#pl.51.620d}
 CAPUT III. Deus mundum quem condidit regit sine fatigatione. Nec de illius judicandum, ut de hominum regimine.
 190. Editio Lugd., Nec dignoscendis egeat manifesta doceri.
 
 
-[0621D] {#pl.51.0621d}
+[621D] {#pl.51.621d}
 Ibid. Hic vox manifesta, pro voce certa usurpatur: ut notarunt anteriores editiones. CAPUT IV. Deo, cui potestas non deest, etiam voluntatem inesse hominem providentia sua curandi. Status jam creati mundi. Hominis creatio.
 
 
-[0623D] {#pl.51.0623d}
+[623D] {#pl.51.623d}
 CAPUT V. In quo differant a primo parente homines post lapsum. Diaboli invidia adversus hominem primum. Justi aliqui qualibet mundi aetate. Exempla providentiae Dei erga homines ante Legem. Abel et Cain. Raptus Enoch et Eliae quid doceat. In diluvio cur servata domus Noe. Abrahae fides. Loth servatus. Joseph in Aegyptum venditus. Moyses populum educens ex servitute. Protectio Dei erga filios Israel in deserto.
 288. Ita Lugd. editio: aliae vero, Quae posset.
 
 
-[0624D] {#pl.51.0624d}
+[624D] {#pl.51.624d}
 316. Sic alias: et quidem meliori sensu, quam cum legiter in editionibus nostris, immenso.
 327. Id est, Heliam.
 333. Lugd. et Lovan., deducti, praeter leges carminis.
 
 
-[0625D] {#pl.51.0625d}
+[625D] {#pl.51.625d}
 CAPUT VI. Exempla providentiae Dei in Lege. Lex naturalis omnibus innata. Non in sola gente Israelitica effectus providentiae Dei. Mens speculum est quod fides Christi tergit. Lex et prophetae Christum nasciturum annuntiaverunt.
 
 
-[0626D] {#pl.51.0626d}
+[626D] {#pl.51.626d}
 418. Lugd., Lovan. et Duac. editi, perscripserit, Colon. cum recentioribus, praescripserit.
 
 
-[0627D] {#pl.51.0627d}
+[627D] {#pl.51.627d}
 CAPUT VII. Contra Eutychem, de Incarnatione. Neminem salvatum umquam sine fide Christi incarnationis. Lex observatu facilis per gratiam Christi, qui quod praecepit prior ipse fecit. Contra Nestorium.
 
 
-[0628D] {#pl.51.0628d}
+[628D] {#pl.51.628d}
 478. Sola editio Lugdunensis, suscipias.
 
 
-[0629D] {#pl.51.0629d}
+[629D] {#pl.51.629d}
 CAPUT XIV. Homo qui divinae providentiae ingratus non sibi imputat peccata sua, refellitur, quia cum libero arbitrio creatus, et per illud peccat. Quae homini cavenda in mundo si virtutem colere curet. Quis rerum temporalium usus. Sancti omnes, iisdem tentationibus quibus nos subjecti, quomodo eas vicerint.
 543. Haec cum grano salis (ut aiunt) accipienda. Cum ibi videatur Auctor in duos errores Nestorii et Eutychetis incurrere, dum ait Christum ex Ascensionis die ita hominem et Deum esse, ut non sit alter et alter: nec jam diversae sed unum sint in eo ambae naturae. Verum sapienter observatum a viro eruditissimo; praeterquam quod facile ignosci possit poetae per transennam rem difficillimam attingenti, si quid minus exacte in terminis locutus reperiatur. Auctor iste hoc eodem in loco Christi glorificationem fatetur factam augmento, non fine hominis; praesertim cum non longe antea clare praedicant geminam naturam hominisque Deique in Christo convenisse; nec esse quo victus vincere posset, si non vera Dei virtus humanae naturae esset consociata, v. 473 et 480.
 
 
-[0630D] {#pl.51.0630d}
+[630D] {#pl.51.630d}
 573. Ita Lugd.; at Lovan., Duac. et Colon. et recentiores, in aequore.
 694. Editio Coloniensis et recentiores, lenia. CAPUT IX. Contra eos qui peccata sua sideribus imputant. Libertas arbitrii sola causa peccati. Non homo videribus subditur; sed aliquando sidera hominibus sanctis subdita fuere: Josue, Elias. Vanae et noxiae praedictiones humanorum actuum ex astris ductae.
 
 
-[0633D] {#pl.51.0633d}
+[633D] {#pl.51.633d}
 CAPUT X. Contra Epicureos, divinam providentiam negantes, eo quod boni hic adversa patiantur, dum mali prospera omnia experiuntur. Quare nec malos hic puniri, nec bonos remunerari oporteat. Deus patiens, quia omnipotens et aeternus.
 760. Duac. et Colon. cum posterioribus editionibus, successit.
 
 
-[0634D] {#pl.51.0634d}
+[634D] {#pl.51.634d}
 778. Editiones antiquae, Plectisset; recent., Plexisset.
 804. Editio Lugdun. habet here; aliae, heri, cujus ultima longa versus debitae quantitati non convenit. Here adverbium autem idem sonare quod heri, patet ex hoc versu pentametro Martialis: Et positum est nobis nil here praeter aprum.
 
 
-[0635D] {#pl.51.0635d}
+[635D] {#pl.51.635d}
 CAPUT XI. Deus tamen maxima justitiae suae documenta saepe hic edit. Multa in hac vita bonis et malis communiter accidunt, in alia nullatenus ita res erit. Nulla mors bonis mala. Quam injuste judicet mundus de beatitudine!
 
 
-[0636D] {#pl.51.0636d}
+[636D] {#pl.51.636d}
 840. Editio Ludg., et in ore parentum; id est, et sub oculis parentum. Editiones Lovan., Duac., Colon. et alia, et more parentum; quod forte significat, et pro peccatis suorum parentum, seu, pariter ac parentes. Hic sensus juvatur verbis sequentibus: Aliena occumbere culpa.
 899. Sic editiones Lugd., Lovan., Duac. et Colon. Recentiores vero, in auras.
 
 
-[0637D] {#pl.51.0637d}
+[637D] {#pl.51.637d}
 CAPUT XII. Afflictio malis poena est criminis, bonis corona virtutis. Animae damna, magis quam rerum exteriorum lugenda. Conversis prodest afflictionis tolerantia. Vincitur diabolus etiam ab his quos antea vicerat, si spem in Christo ponant, et vincendi virtutem a Christo, qui diabolum vicit, petant.
 
 
-[0638D] {#pl.51.0638d}
+[638D] {#pl.51.638d}
 916. Id est, certus, V. supra v. 190.
 944. Ita libri veteres Lugd., Lovan. et Colon., cum posteriores habeant, inveximus orbi.

@@ -1,17 +1,17 @@
 ---
-id: pl.121.8743
-sigla: pl.121.pastoral-letter
+id: pl.121.8743.la
+work: pl.121.8743
 title: "Pastoral Letter"
-work: "Pastoral Letter"
 creator: "Wulfad of Bourges"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 121"
+authority-type: father
+edition: "PL 121"
 columns: "121–1141A"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/8743.xml)"
 status: current
-anchors: "sigla.reference — {#pl.121.colN}"
+anchors: "migne-column — {#pl.121.colN}"
 ---
 
 # Pastoral Letter
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.121.colN}"
 **Author**: Wulfad of Bourges  
 **Series**: PL 121  
 **Columns**: 121–1141A  
-
 [121] {#pl.121.121}
 Epistola pastoralis
 VULFADI BITURICENSIS EPISCOPI EPISTOLA PASTORALIS AD PAROCHOS ET PAROCHIANOS SUOS. (Circa annum 870.)(Apud Mabill., Analecta, pag. 100.)

@@ -1,17 +1,17 @@
 ---
-id: pl.142.3210
-sigla: pl.142.book-on-how-the-advent-of-the-lord-is-to-be-celebrated
+id: pl.142.3210.la
+work: pl.142.3210
 title: "Book on how the Advent of the Lord is to be celebrated"
-work: "Book on how the Advent of the Lord is to be celebrated"
 creator: "Berno of Reichenau"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 142"
+authority-type: father
+edition: "PL 142"
 columns: "142–1086B"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3210.xml)"
 status: current
-anchors: "sigla.reference — {#pl.142.colN}"
+anchors: "migne-column — {#pl.142.colN}"
 ---
 
 # Book on how the Advent of the Lord is to be celebrated
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.142.colN}"
 **Author**: Berno of Reichenau  
 **Series**: PL 142  
 **Columns**: 142–1086B  
-
 [142] {#pl.142.142}
 Liber qualiter adventus Domini celebretur
 BERNONIS ABBATIS AUGIAE DIVITIS LIBER QUALITER ADVENTUS DOMINI CELEBRETUR QUANDO NATIVITAS DOMINI FERIA SECUNDA EVENERIT.(Pez, Thesaurus Anecd. IV, II, 39.)

@@ -1,17 +1,17 @@
 ---
-id: pl.054.1720
-sigla: pl.54.new-order-of-the-epistles
+id: pl.054.1720.la
+work: pl.054.1720
 title: "New Order of the Epistles"
-work: "New Order of the Epistles"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 54"
+authority-type: father
+edition: "PL 54"
 columns: "54–1511"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1720.xml)"
 status: current
-anchors: "sigla.reference — {#pl.54.colN}"
+anchors: "migne-column — {#pl.54.colN}"
 ---
 
 # New Order of the Epistles
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.54.colN}"
 **Author**: Uncertain author  
 **Series**: PL 54  
 **Columns**: 54–1511  
-
 [54] {#pl.54.54}
 Ordo novus epistolarum
 ORDO NOVUS EPISTOLARUM S. LEONIS Cum antea vulgatis comparatus.

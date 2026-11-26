@@ -1,17 +1,17 @@
 ---
-id: pl.171.6715
-sigla: pl.171.on-the-three-enemies
+id: pl.171.6715.la
+work: pl.171.6715
 title: "On the Three Enemies"
-work: "On the Three Enemies"
 creator: "Marbod of Rennes"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 171"
+authority-type: father
+edition: "PL 171"
 columns: "171–1493A"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6715.xml)"
 status: current
-anchors: "sigla.reference — {#pl.171.colN}"
+anchors: "migne-column — {#pl.171.colN}"
 ---
 
 # On the Three Enemies
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.171.colN}"
 **Author**: Marbod of Rennes  
 **Series**: PL 171  
 **Columns**: 171–1493A  
-
 [171] {#pl.171.171}
 De tribus inimicis
 MARBODI REDONENSIS EPISCOPI LIBER DE TRIBUS INIMICIS.(HOMMEY, Supplementum Patrum, p. 546-551, in-8o)

@@ -1,17 +1,17 @@
 ---
-id: pl.021.6106
-sigla: pl.21.translation-of-26-homilies
+id: pl.021.6106.la
+work: pl.021.6106
 title: "Translation of 26 Homilies"
-work: "Translation of 26 Homilies"
 creator: "John Chrysostom"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 21"
+authority-type: father
+edition: "PL 21"
 columns: "21"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6106.xml)"
 status: current
-anchors: "sigla.reference — {#pl.21.colN}"
+anchors: "migne-column — {#pl.21.colN}"
 ---
 
 # Translation of 26 Homilies
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.21.colN}"
 **Author**: John Chrysostom  
 **Series**: PL 21  
 **Columns**: 21  
-
 [21] {#pl.21.21}
 Interpretatio XXVI homiliarum
 INTERPRETATIO XXVI HOMILIARUM SANCTI CHRYSOSTOMI IN SANCTUM MATTHAEUM, PRAECEDENTE ANIANI PROLOGO AD ORONTIUM.

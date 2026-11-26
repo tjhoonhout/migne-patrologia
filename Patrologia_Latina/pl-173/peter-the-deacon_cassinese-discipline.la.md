@@ -1,17 +1,17 @@
 ---
-id: pl.173.7630
-sigla: pl.173.cassinese-discipline
+id: pl.173.7630.la
+work: pl.173.7630
 title: "Cassinese discipline"
-work: "Cassinese discipline"
 creator: "Peter the Deacon"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 173"
+authority-type: father
+edition: "PL 173"
 columns: "173"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7630.xml)"
 status: current
-anchors: "sigla.reference — {#pl.173.colN}"
+anchors: "migne-column — {#pl.173.colN}"
 ---
 
 # Cassinese discipline
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.173.colN}"
 **Author**: Peter the Deacon  
 **Series**: PL 173  
 **Columns**: 173  
-
 [173] {#pl.173.173}
 Disciplina Casinensis
 PETRI DIACONI DISCIPLINA CASINENSIS.( Vetus disciplina monastica seu collectio auctorum ordinis S. Benedicti maximam partem ineditorum opera et studio *** presbyteri et monachi Bened. e Congr. S. Blasii in Silva Nigra. Paris., 1726, 4o.)
@@ -50,5 +49,5 @@ Canones poenitentiales.
 Detractor separetur a conventu fratrum, et septem dies in pane et aqua poeniteat. Iracundus et furiosus, nisi emendaverit, ponatur in ultimo. Falsus testis triginta et novem verbera accipiens ponatur in ultimo, et sic de omni ordine deponatur. Si quis dum falsum judicium proferens personam acceperit, degradetur de solio suo. Injuste judicans, juste condemnetur. Ministri altaris post expletam missam, antequam egrediantur de secretario, lavent manus suas. Fu triginta et novem verbera accipiens, cinere et cilicio operiatur, et panem et aquam comedat.
 
 
-[173] {#pl.173.173}
+[173] {#pl.173.173.2}
 Omnia ex Regula sancti Benedicti desumpta. A Cluniacensibus postmodum statutum est sub finem saeculi X, ut singulis diebus post capitulum abbas vel prior monachis singulis officia et manualem operam injungat. Rocentius hoc est: excedit tamen tempora Petri Diaconi. Obedientiales seu obedientiarii, monachi qui in cellas et prioratus, seu obedientias mittebantur, easque procurabant. Eadem voce Petrus Diaconus utitur lib. IV. Chron. Casin., cap. 102. Inde Cluniacenses tot signa excogitarunt, ut ex Bernardi Consuetudinibus, et Wilhelmi constit. Hirsaug. patet. Eadem lex ad Cluniacens. lata est. Subaudiendum est, causa operae manualis: neque enim alia de causa omnibus monachis claustrum simul egredi licuit. Similem cautionem adhibuit S. B. Regulae cap. 22, Quomodo dormiant monachi.

@@ -1,17 +1,17 @@
 ---
-id: pl.013.2239
-sigla: pl.13.censure-of-the-decrees
+id: pl.013.2239.la
+work: pl.013.2239
 title: "Censure of the decrees"
-work: "Censure of the decrees"
 creator: "Uncertain author (Pope Damasus?)"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 13"
+authority-type: father
+edition: "PL 13"
 columns: "13–1216D"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2239.xml)"
 status: current
-anchors: "sigla.reference — {#pl.13.colN}"
+anchors: "migne-column — {#pl.13.colN}"
 ---
 
 # Censure of the decrees
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.13.colN}"
 **Author**: Uncertain author (Pope Damasus?)  
 **Series**: PL 13  
 **Columns**: 13–1216D  
-
 [13] {#pl.13.13}
 Censura decretorum
 DECRETORUM DAMASO I PAPAE ASCRIPTORUM CENSURA.

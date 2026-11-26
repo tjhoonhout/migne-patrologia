@@ -1,17 +1,17 @@
 ---
-id: pl.142.8921
-sigla: pl.142.life-of-conrad-the-salic
+id: pl.142.8921.la
+work: pl.142.8921
 title: "Life of Conrad the Salic"
-work: "Life of Conrad the Salic"
 creator: "Wipo the Priest"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 142"
+authority-type: father
+edition: "PL 142"
 columns: "142–1247B"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/8921.xml)"
 status: current
-anchors: "sigla.reference — {#pl.142.colN}"
+anchors: "migne-column — {#pl.142.colN}"
 ---
 
 # Life of Conrad the Salic
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.142.colN}"
 **Author**: Wipo the Priest  
 **Series**: PL 142  
 **Columns**: 142–1247B  
-
 [142] {#pl.142.142}
 Vita Conradi Salici
 VITA CHUNRADI SALICI IMPERATORIS Auctore Wippone presbytero. (Apud Pistorium, Rerum Germanicarum vet. Script., tom. I, pag. 421.)

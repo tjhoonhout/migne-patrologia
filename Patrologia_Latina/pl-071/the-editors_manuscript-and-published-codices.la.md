@@ -1,17 +1,17 @@
 ---
-id: pl.071.3912
-sigla: pl.71.manuscript-and-published-codices
+id: pl.071.3912.la
+work: pl.071.3912
 title: "Manuscript and Published Codices"
-work: "Manuscript and Published Codices"
 creator: "The Editors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 71"
+authority-type: father
+edition: "PL 71"
 columns: "71–1303"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3912.xml)"
 status: current
-anchors: "sigla.reference — {#pl.71.colN}"
+anchors: "migne-column — {#pl.71.colN}"
 ---
 
 # Manuscript and Published Codices
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.71.colN}"
 **Author**: The Editors  
 **Series**: PL 71  
 **Columns**: 71–1303  
-
 [71] {#pl.71.71}
 Codices MSS. et editi
 CODICES MSS. ET EDITI AD QUOS RECENSITA SUNT OPERA SANCTI GREGORII TURONENSIS, ET NOTAE QUIBUS DESIGNANTUR.

@@ -1,17 +1,17 @@
 ---
-id: pl.136.7955
-sigla: pl.136.customs-and-rights-of-the-church-regarding-the-rule
+id: pl.136.7955.la
+work: pl.136.7955
 title: "Customs and rights of the Church regarding the rule"
-work: "Customs and rights of the Church regarding the rule"
 creator: "Richard of Fleury"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 136"
+authority-type: father
+edition: "PL 136"
 columns: "136–1310B"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7955.xml)"
 status: current
-anchors: "sigla.reference — {#pl.136.colN}"
+anchors: "migne-column — {#pl.136.colN}"
 ---
 
 # Customs and rights of the Church regarding the rule
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.136.colN}"
 **Author**: Richard of Fleury  
 **Series**: PL 136  
 **Columns**: 136–1310B  
-
 [136] {#pl.136.136}
 Consuetudines et jura Ecclesiae de regula
 CONSUETUDINES ET JURA ECCLESIAE DE REGULA AUCTORE RICHARDO ABBATE. (Apud Labb. Bibliotheca nova mss., tom. II, pag. 744.)

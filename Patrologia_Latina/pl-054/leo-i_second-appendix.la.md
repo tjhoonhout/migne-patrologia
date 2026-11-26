@@ -1,17 +1,17 @@
 ---
-id: pl.054.6348
-sigla: pl.54.second-appendix
+id: pl.054.6348.la
+work: pl.054.6348
 title: "Second appendix"
-work: "Second appendix"
 creator: "Leo I"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 54"
+authority-type: father
+edition: "PL 54"
 columns: "54"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6348.xml)"
 status: current
-anchors: "sigla.reference — {#pl.54.colN}"
+anchors: "migne-column — {#pl.54.colN}"
 ---
 
 # Second appendix
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.54.colN}"
 **Author**: Leo I  
 **Series**: PL 54  
 **Columns**: 54  
-
 [54] {#pl.54.54}
 Appendix secunda
 APPENDIX SECUNDA AD SECUNDAM PARTEM OPERUM S. LEONIS MAGNI.
@@ -84,7 +83,7 @@ FRAGMENTUM III.Ex ms. Vat. Graec. 1455. LEONIS PAPAE AD ANASTASIUM EPISCOPUM THE
 LEO episcopus Romae, ANASTASIO episcopo Thessalonicae.
 
 
-[1261B] {#pl.54.1261b}
+[1261B] {#pl.54.1261b.2}
 Si quis episcopus propriae urbis tenuitatem aspernatus fuerit, ad illustrioris loci ministerium transierit, et ad majorem populum stulto consilio seipsum transtulerit; tum ex aliena cathedra expelletur, tum propria privabitur, ut neque illis praesit quos propter cupiditatem affectavit, neque iis quos ob superbiam despexit. Propriis igitur finibus quisque contentus sit, neque modum potestatis augeri concupiscat. Scias, frater charissime, aliam esse necessitatis atque utilitatis, aliam vero temeritatis ac propriae voluntatis, vel privatae voluptatis ( causa ) transeundi de civitate in civitatem, sed ob necessitatem atque utilitatem transferri. Nam plurium utilitatem unius utilitati vel voluntati anteponere oportet; aliud enim est transire, aliud transferri: illud enim sponte transcendere est, hoc coacte atque invite progredi. Quapropter hi non urbem mutant, sed mutantur: non enim sua sponte, sed per vim illatam hoc faciunt. Non igitur sciunt ecclesiasticos canones, qui inficiantur utilitatis ac necessitatis causa fieri non posse, quoties communis necessitas utilitasque id suadeat.
 
 
@@ -93,5 +92,5 @@ Si quis episcopus propriae urbis tenuitatem aspernatus fuerit, ad illustrioris l
 Ε ἴ τις ἐπίσκοπος τῆς εὐτελείας τῆς οἰκείας πόλεως καταφρονήση, ὑπηρεσίαν περιφανεστέρου, τόπου μετέλθοι, καὶ πρὸς μείζονα δῆμον διανοία ἀλόγω ἑαυτὸν μετενέγκοι, ἐκ μὲν τῆς ἀλλοτρίας καθέδρας ἀπελαύνεται, στερηθήσεται δὲ καὶ τῆς οἰκείας ὡς μήτε ἐκείνων προΐστασθαι, οὑς διὰ τῆς πλεονεξίας ἐπεθύμησεν, μήτε τούτων, οὒς δι ὑπερηφανίας ὑπερῖδεν. Τοῖς οἰκείοις τοίνυν ἕκαστος ὅροις ἀρκείσθω, μὴ δ ὑπὲρ τὸ μέτρον δυνάμεως ἐπιθυμείτω αὐξάνεσθαι. Ἴσθι, ἀδελφὲ ποθεινότατε, ἄλλην μὲν οὖσαν τῆς ἀνάγκης καὶ ὠφελείας, ἑτέραν δὲ τὴν τῆς προπετείας καὶ τοῦ ἰδίου θελήματος, ἢ τῆς οἰκείας ἡδονῆς μεταβαίνειν ἐκ πόλεως εἰς πόλιν, ἀλλ αἰτία ἀνάγκης καὶ ὠφελείας μετατίθεσθαι. Καὶ γὰρ τὴν τῶν πλειόνων ὠφέλειαν τῆς τοῦ ἑνὸς ὠφελείας ἢ θελήματος προτιμᾶν χρή. Ἕτερον γάρ ἐστι τὸ μεταβαίνειν, καὶ ἕτερον τὸ μετατίθεσθαι. Καὶ γὰρ ἕτερόν ἐστι τὸ ἑκουσίως μεταβαίνειν, ἕτερον δὲ τὸ βία ἢ ἀνάγκη ἐλθεῖν. Ὅθεν οὐχ οὗτοι τὴν πόλιν ἀμείβουσιν, ἀλλ ἀμείβονται. Οὐδὲ γὰρ αὐθαιρέτως, ἀλλ ἀναγκαστῶς τοῦτο ποιοῦσιν. Οὐκ ἄρα νοοῦσιν τοὺς ἐκκλησιαστικοὺς κανόνας οἱ τοῦτο ἀρνούμενοι, τὸ χάριν ὠφελείας, ἢ ἀνάγκης μὴ δύυασθαι γίνεσθαι, ὁσάκις ἂν κοινὴ ἀνάγκη, ἢ ὠφέλεια τοῦτο πείθη.
 
 
-[54] {#pl.54.54}
+[54] {#pl.54.54.2}
 Hanc appendicem edebant Ballerinii sub finem tomi II editionis suae. [EDIT.] The Latin and Greek versions of the following letter are printed in parallel in Migne. The Latin and Greek versions of the following work are printed in parallel in Migne. The Latin and Greek versions of the following letter are printed in parallel in Migne. Amanuensis errore in cod. legitur Ἀθανασίω pro Ἀναστασίω.

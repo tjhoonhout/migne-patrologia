@@ -1,17 +1,17 @@
 ---
-id: pg.031.3299
-sigla: pg.31.penalties-for-delinquent-monks-24-penances-doubtful-poenae-i
+id: pg.031.3299.grc
+work: pg.031.3299
 title: "Penalties for Delinquent Monks (24 penances) (doubtful) — Poenae in monachos delinquentes, epitimia 24"
-work: "Penalties for Delinquent Monks (24 penances) (doubtful) — Poenae in monachos delinquentes, epitimia 24"
 creator: "Basil the Great"
 language: grc
 original-language: yes
-authority-type: patristic
-volume: "PG 31"
+authority-type: father
+edition: "PG 31"
 columns: "1305–1307"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Graeca (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pg/3299.xml)"
 status: current
-anchors: "sigla.reference — {#pg.31.colN}"
+anchors: "migne-column — {#pg.31.colN}"
 ---
 
 # Penalties for Delinquent Monks (24 penances) (doubtful) — Poenae in monachos delinquentes, epitimia 24
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pg.31.colN}"
 **Author**: Basil the Great  
 **Series**: PG 31  
 **Columns**: 1305–1307  
-
 [1305] {#pg.31.1305}
 
 ### ΕΠΙΤΙΜΙΑ.
@@ -41,5 +40,5 @@ anchors: "sigla.reference — {#pg.31.colN}"
 ιγʹ Εἴ τις κέκτηταί τι ἐν τῷ μοναστηρίῳ, ἔξω τοῦ μοναστηρίου, ἔστω ἀκοινώνητος.
 ιδʹ Εἴ τις συνδυάζει (30) μετά τινος ἐπὶ τὸ ἀναχωρῆσαι τοῦ μοναστηρίου ἐφ’ ἑτέρῳ τινὶ κακῷ, ἔστω ἀκοινώνητος.
 ιεʹ Εἴ τις τῶν ἀρχικουνιτῶν εὑρίσκει τινὰ ταράσσοντα ἢ διαλεγόμενον ἐν τῷ κουνίῳ, καὶ μὴ ἐκβάλλει αὐτὸν ἔξω τοῦ χοροῦ, αὐτὸς γενέσθω ἀπευλογίας.
-ιϛʹ Εἴ τις γένηται ἀπευλογίας ἕνεκεν παιδείας, καὶ καταφρονήσας μὴ ἀπολογήσηται, καὶ λάβῃ εὐλογίαν,  ἀφοριζέσθω.
+ιϛʹ Εἴ τις γένηται ἀπευλογίας ἕνεκεν παιδείας, καὶ καταφρονήσας μὴ ἀπολογήσηται, καὶ λάβῃ εὐλογίαν, ἀφοριζέσθω.
 ιζʹ Εἴ τις παρατιθεῖ τι (31) ἐν ταῖς τραπέζαις ἢ ἑαυ-

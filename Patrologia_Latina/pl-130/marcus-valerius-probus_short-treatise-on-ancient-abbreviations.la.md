@@ -1,17 +1,17 @@
 ---
-id: pl.130.7736
-sigla: pl.130.short-treatise-on-ancient-abbreviations
+id: pl.130.7736.la
+work: pl.130.7736
 title: "Short Treatise on Ancient Abbreviations"
-work: "Short Treatise on Ancient Abbreviations"
 creator: "Marcus Valerius Probus"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 130"
+authority-type: father
+edition: "PL 130"
 columns: "130–1196B"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7736.xml)"
 status: current
-anchors: "sigla.reference — {#pl.130.colN}"
+anchors: "migne-column — {#pl.130.colN}"
 ---
 
 # Short Treatise on Ancient Abbreviations
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.130.colN}"
 **Author**: Marcus Valerius Probus  
 **Series**: PL 130  
 **Columns**: 130–1196B  
-
 [130] {#pl.130.130}
 Opusculum de notis antiquis
 M. VALERII PROBI GRAMMATICI OPUSCULUM DE NOTIS ANTIQUIS.

@@ -1,17 +1,17 @@
 ---
-id: pl.012.4968
-sigla: pl.12.dedication-letter-ii
+id: pl.012.4968.la
+work: pl.012.4968
 title: "Dedication Letter II"
-work: "Dedication Letter II"
 creator: "Galeardus, Paulus"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 12"
+authority-type: father
+edition: "PL 12"
 columns: "12"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4968.xml)"
 status: current
-anchors: "sigla.reference — {#pl.12.colN}"
+anchors: "migne-column — {#pl.12.colN}"
 ---
 
 # Dedication Letter II
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.12.colN}"
 **Author**: Galeardus, Paulus  
 **Series**: PL 12  
 **Columns**: 12  
-
 [12] {#pl.12.12}
 Epistola dedicatoria II
 EPISTOLA DEDICATORIA II.
@@ -38,5 +37,5 @@ Quod si forte casus aliquis, ut est humanarum rerum vicissitudo; vel certe, quod
 Dabam Brixiae Kal. decembris MDCCXXXVIII.
 
 
-[12] {#pl.12.12}
+[12] {#pl.12.12.2}
 Has posthumas Fabricii notas inter priores ad calcem paginarum inseruimus. ([EDD.]) Has quoque variantes lectiones ad calcem paginarum attulimus, peculiari tamen serie distinctas. ([EDD.]) Sicut et praecedentes, Spicilegii notas ad commodum lectoris transposuimus, et ad priores et posthumas Fabricii notas apposuimus. ([EDD.])

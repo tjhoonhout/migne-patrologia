@@ -1,17 +1,17 @@
 ---
-id: pl.132.7856
-sigla: pl.132.chronicle
+id: pl.132.7856.la
+work: pl.132.7856
 title: "Chronicle"
-work: "Chronicle"
 creator: "Radbod of Utrecht"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 132"
+authority-type: father
+edition: "PL 132"
 columns: "132"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7856.xml)"
 status: current
-anchors: "sigla.reference — {#pl.132.colN}"
+anchors: "migne-column — {#pl.132.colN}"
 ---
 
 # Chronicle
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.132.colN}"
 **Author**: Radbod of Utrecht  
 **Series**: PL 132  
 **Columns**: 132  
-
 [132] {#pl.132.132}
 Chronicum
 RADBODI BREVE CHRONICUM.(Mabill. Act. SS. ord. S. Bened. tom. VII, pag. 267.)

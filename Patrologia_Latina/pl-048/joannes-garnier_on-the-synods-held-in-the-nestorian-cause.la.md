@@ -1,17 +1,17 @@
 ---
-id: pl.048.5045
-sigla: pl.48.on-the-synods-held-in-the-nestorian-cause
+id: pl.048.5045.la
+work: pl.048.5045
 title: "On the Synods Held in the Nestorian Cause"
-work: "On the Synods Held in the Nestorian Cause"
 creator: "Joannes Garnier"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 48"
+authority-type: father
+edition: "PL 48"
 columns: "48"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5045.xml)"
 status: current
-anchors: "sigla.reference — {#pl.48.colN}"
+anchors: "migne-column — {#pl.48.colN}"
 ---
 
 # On the Synods Held in the Nestorian Cause
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.48.colN}"
 **Author**: Joannes Garnier  
 **Series**: PL 48  
 **Columns**: 48  
-
 [48] {#pl.48.48}
 De synodis habitis in causa Nestoriana
 DISSERTATIO ALTERA, DE SYNODIS HABITIS IN CAUSA NESTORIANA, Tempore quo turbas Nestorius excitavit, ad id usque quo in Oasim deportatus periit.
@@ -974,5 +973,5 @@ Observa, lector, hisce litteris Sixtum non respondere epistolae Joanni quae III 
 Cum ea quae subsecuta sunt ad aliud negotium pertineant quam quod Nestorii, placet facere finem scribendi de synodis quas plurimas postmodum habitas in causa capitum Cyrilli Theodoretus scribit ( Epist. ad Domn. ); partim quia incentor ipsarum Theodoretus ipse fuit, cujus historiam propediem edituri sumus; partim quod synodorum, quas tractatas vellemus, definivimus tempus vita Nestorii, quem, ex quo ejectus est in Oasim, inter mortuos more fore censemus: quamquam imperatoris mandato rediturus erat, nisi Deus tam iniquam indulgentiam morte impii praevertisset.
 
 
-[48] {#pl.48.48}
+[48] {#pl.48.48.2}
 Verba quae ex margine irrepserunt in textum, Socrati aperte pugnant, dicenti Nestorium catholice sensisse

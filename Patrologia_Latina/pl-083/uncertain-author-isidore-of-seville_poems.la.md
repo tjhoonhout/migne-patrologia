@@ -1,17 +1,17 @@
 ---
-id: pl.083.2313
-sigla: pl.83.poems
+id: pl.083.2313.la
+work: pl.083.2313
 title: "Poems"
-work: "Poems"
 creator: "Uncertain author (Isidore of Seville?)"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 83"
+authority-type: father
+edition: "PL 83"
 columns: "83–1114A"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2313.xml)"
 status: current
-anchors: "sigla.reference — {#pl.83.colN}"
+anchors: "migne-column — {#pl.83.colN}"
 ---
 
 # Poems
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.83.colN}"
 **Author**: Uncertain author (Isidore of Seville?)  
 **Series**: PL 83  
 **Columns**: 83–1114A  
-
 [83] {#pl.83.83}
 Carmina
 APPENDIX III. CARMINA S. ISIDORO ASCRIPTA. Versus qui in Bibliotheca sancti Isidori episcopi Hispalensis legebantur, et alii sancto Isidoro ascripti.
@@ -65,7 +64,7 @@ XV. Cosmas, Damianus, Hippocrate, Galenus.
 Ibid. Sunt medico. Corrupte Editi, Sunt medio. In nonnullis Mss., ante versum Quod debes legitur Item, et ita etiam ante versum, Pauperis attende: quod indicat, duos diversos esse hos titulos, quamvis pro medico omnes compositi sint. Pro curret denuo alii occurret denuo.
 
 
-[1111C] {#pl.83.1111c}
+[1111C] {#pl.83.1111c.2}
 XVI. Versu 2, alii: Quidquid Idumaei pervehit unda maris. Pro pervehit, fortasse provenit. Versu 6. Al.: Et domus immensa proflua deliciis. Versu 7. Al.: Nos vilibus fruimur pratorum germinis herbis. Versu 9. Al.: Ergo Pieridum sacri montes, et rura valete. Sic abundat sacri. Versu 11. Al.: Hic odorata jacent spirantia cinnama thura, Quaeque serent seres, quaeque Sabaea feret. Unguenti genera dum constent florida plura Nil rosa, vel violis gratius esse potest. Melius esset cedet et his, pro Cedet et hic. Pro Cypro, alii Cyprium, et qui, pro quae.
 
 

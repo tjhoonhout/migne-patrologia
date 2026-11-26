@@ -1,17 +1,17 @@
 ---
-id: pl.151.8872
-sigla: pl.151.letter-to-heribert
+id: pl.151.8872.la
+work: pl.151.8872
 title: "Letter to Heribert"
-work: "Letter to Heribert"
 creator: "Guy the Monk"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 151"
+authority-type: father
+edition: "PL 151"
 columns: "151"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/8872.xml)"
 status: current
-anchors: "sigla.reference — {#pl.151.colN}"
+anchors: "migne-column — {#pl.151.colN}"
 ---
 
 # Letter to Heribert
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.151.colN}"
 **Author**: Guy the Monk  
 **Series**: PL 151  
 **Columns**: 151  
-
 [151] {#pl.151.151}
 Epistola ad Heribertum
 WIDONIS EPISTOLA AD HERIBERTUM COLON. ARCHIEP.(BALUZ., Miscellanea edit. Luc., tom. II, pag. 114.)

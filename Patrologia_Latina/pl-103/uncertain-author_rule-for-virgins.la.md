@@ -1,17 +1,17 @@
 ---
-id: pl.103.1875
-sigla: pl.103.rule-for-virgins
+id: pl.103.1875.la
+work: pl.103.1875
 title: "Rule for Virgins"
-work: "Rule for Virgins"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 103"
+authority-type: father
+edition: "PL 103"
 columns: "103"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1875.xml)"
 status: current
-anchors: "sigla.reference — {#pl.103.colN}"
+anchors: "migne-column — {#pl.103.colN}"
 ---
 
 # Rule for Virgins
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.103.colN}"
 **Author**: Uncertain author  
 **Series**: PL 103  
 **Columns**: 103  
-
 [103] {#pl.103.103}
 Regula ad virgines
 CUJUSDAM PATRIS REGULA AD VIRGINES.

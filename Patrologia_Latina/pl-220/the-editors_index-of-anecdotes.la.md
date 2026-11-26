@@ -1,40 +1,39 @@
 ---
-id: pl.220.3940
-sigla: pl.220.index-of-anecdotes
+id: pl.220.3940.la
+work: pl.220.3940
 title: "Index of anecdotes"
-work: "Index of anecdotes"
 creator: "The Editors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 220"
-columns: "220–0742"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 220"
+columns: "220–742"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3940.xml)"
 status: current
-anchors: "sigla.reference — {#pl.220.colN}"
+anchors: "migne-column — {#pl.220.colN}"
 ---
 
 # Index of anecdotes
 
 **Author**: The Editors  
 **Series**: PL 220  
-**Columns**: 220–0742  
-
+**Columns**: 220–742  
 [220] {#pl.220.220}
 Index anecdotalis
 CLXIV. INDEX ANECDOTALIS ORDINE RERUM ALPHABETICO DISPOSITUS, LECTORI PROPONENS PRAECLARISSIMA FACINORA QUAE. IN PATROLOGIAE CURSU REFERUNTUR.
 ABAELARDUS PETRUS.--De suo filio Astralabo ex indignatione eunuchus facto, CLXXVIII, 53 .
 
 
-[0729] {#pl.220.0729}
+[729] {#pl.220.729}
 ADAMUS Praemonstratens.--De ipsius pietate, devotione in Eucharistiam et singulari charitate, CXCVIII, 41 .
 
 
-[0730] {#pl.220.0730}
+[730] {#pl.220.730}
 ADAMUS, Perseniae abb.--De abbate de Turpiniaco, CCXI, 631 .--De Guilielmo nobili adolescente, CCXI, 612 .
 
 
-[0731] {#pl.220.0731}
+[731] {#pl.220.731}
 ADAMUS S. VICTORIS.--De indulgentiis in Terram Sanctam adeuntes, CCVIII, 1273 .
 ADO, Viennens. archiepisc.--De Antipatro matrem suam transverberante, CXXIII, 58 .
 ADRIANUS II, papa.--De Waldrada communioni Ecclesiae recepta, CXXII, 1265 .
@@ -52,7 +51,7 @@ De assumptione et descensione Simonis Magi, ibid., 828.--De ludis Floralibus et 
 ANSELMUS, Cantuariens. archiepisc.--Quomodo Rodulphus rex conquerebatur se a lectione distrahi ob negotia, CLVIII, 1075 .--De monachis in Angliam missis, CLVIII, 1152 .--De induciis sacrilego concessis, CLIX, 85.--Ida comitissa per timorem conversa, CLIX, 92.--De liberalitate Lanfranci archiepisc., CLVIII, 1149 .--De Ida comitissa, CLIX, 92.
 
 
-[0732] {#pl.220.0732}
+[732] {#pl.220.732}
 AUDOENUS (S.), Noviomens. episc.--De Dagoberti regis amicitia pro sancto Eligio, LXXXVII, 474 .
 ARNULFUS, Lexoviens. episc.--De Baudino procuratore domus regiae, CCI, 25 .
 AUGUSTINUS (S.), Anglorum apostolus.--De ipsomet, per regis Aethelberti clementiam, ingresso cum sociis in perpetuam habitationem Doroberniae ibique vitam angelicam agente, LXXX, 44.
@@ -82,7 +81,7 @@ ERACLIUS, episcop.--De fide ipsiusmet Eraclii Lugdunens. episc., quae fuit tanta
 EUGYPPIUS, abb.--Quod si qui de tempore originis mundi calumniatur, refelli possint de mundi loco, LXII, 619 .
 
 
-[0733] {#pl.220.0733}
+[733] {#pl.220.733}
 EUSEBIUS, Vercellens. episc.--De ipsomet populum hortante ad salutem operandam, XII, 949 .
 FALCO, Beneventan.--De Matthaeo cardinali, qui a primis annis cum pietate peritiam disciplinarum felici successu conjunxit, CLXXIII, 1261 .
 FIRMICUS MATERNUS.--De daemonibus quod vidit ipse in simulacris nutriri ex assiduis sacrificiis et sanguine hostiarum, LXXI, 1011 .
@@ -100,24 +99,24 @@ Quomodo sanctus Audolinus se devovet captivitati ad cujusdam filium viduae liber
 GREGORIUS (S.), Turonens. episc.--Beato Portiano qui dominum suum mirabiliter sanavit, LXXI, 1027 .--De Aredio qui infirmos curabat crucis vexillo eis imposito, ibid., 561.--De sancto Hospitio caecorum oculos aperiente per sanctae crucis virtutem, ibid., 378.--De eodem e muliere daemonia ejiciente, sancta cruce fronti ejus ex oleo imposita, ibid. --De virtute singulari reliquiarum sancti Sergii martyris, ibid., 435 .--De sancti Martini virtute erga unum puerum, post sanctae crucis signum, ibid., 444 .--De Verano episcopo, de lavacro Theodoricum suscipiente et plerumque sanitati restaurante infirmos per crucis signum, ibid., 483 .--De Ratherio Childeberti legato et de ejus agendi ratione in episcopum Massiliensem, ibid., 455 .--De Dei vindicta in latronem et incendiarium, juramento falso praestito, ibid., 460 . De morte Terentioli urbis Lemovicinae comitis, deque vindicta adversariorum de eo, ibid., 467 :--De Praetextatu episcopo ab homicida percusso, ibid., 470.--De circumstantiis quae dederunt locum inveniendi et detegendi cadavera Merovechi ac Chlodovechi post interitum, ibid., 453 .--Quod cujusdam martyris historia vera esset, licet falsa ab episcopo credita, ibid., 763 .--De Eberulfo Gregorium occidere machinante, et clericis in basilica Sancti Martini congregatis, ibid., 429.--De Gondovaldi superbia et praesumptione, ibid., 440 .--De Desiderii Turonici arte necroniantica, ibid., 484.--De Buciovaldo abb. in electione episcopi Viridunensis, ibid., 504 .--De Bosonis superbia in negotiis Carcassonensibus, ibid., 509 .--De Chrodieldis jactantia et Basinae poenitentia, ibid., 547.--De Ranchingo subjectos despiciente nefandaque in eos agente, ibid., 318.--De Riccolemo minitante quod si Guntchramnus a basilica sancta non extraheretur, civitatem subito incendio concremaret, ibid., 319 .--De Felicis Namneticae urbis episcopo jactantia et cupiditate, ibid., 320 .--De Leudasto fugitivo et Marcovefa regina, ibid., 364.--De Riculfo presbytero episcopatum ambiente et in tantum e promissis elato ut Simonis Magi superbiae aequaretur, ibid., 364.--De Palladio Parthenium episcopum injuriis lacessante, ultione divina suo gladio sese trucidante, ibid., 303 .--De Guntchramni regis religione in Massiliae pestis calamitate, ibid., 503 .--De Childeberto rege Fredegundam maleficam per legatos expostulante, ibid., 424 .--De quodam haeretico Ecclesiam Agathensem spoliante, et coram loci episcopo adducto, ibid., 776 .--De sacerdote episcopo obeunte et Nicetio ei succedente, ibid., 299.--De sancti Friardi cellula tota commota, dum Felix episcopus transiret, ibid., 300 .--De sancti Germani verbis ad Sigeburtum fratrem suum obsidentem, ibid., 313 .--De aggravatione et alleviatione corporis sancti Germani Parisiensis dum sepeliendum esset, ibid., 324 .--De poenitentia Patrocli monach., ibid., 325 .--De sancto Martino a quodam agro tempestatem amovente, ibid., 937 .--De clericis in Aetherium episcop. perversa machinantibus, ibid., 404.--De muneribus Guntchramno regi oblatis a sacerdotibus ut episcopatum eis concederet, ibid., 406 .--De sagittario partes Gundovaldi sequente, ibid., 432 , 442 .--De Catone presbytero se in episcopatum eligente post mortem sancti Galli, ibid., 273 .--De Cautini episcopi prava agendi ratione erga Anastasium presbyterum, ibid., 277.--De Rauchingo suos famulos postulante, ibid., 318.--De Senocho presbytero in cellula sese includente, ibid., 324 .--De Merovecho principe tonsurato et monacho facto, ibid., 327 .--De Nantino infeliciter obeunte ob injurias sacerdotibus illatas, ibid., 352 .--De Salvii episcopi praedictione de morte duorum filiorum regis cujusdam viri spoliatoris domus, ibid., 370 .
 
 
-[0734] {#pl.220.0734}
+[734] {#pl.220.734}
 De haeretico catholicum alloquente: « Legem Arianam quam non colis blasphemare noli; nos vero quae creditis, etsi non credimus, non tamen blasphemamus, » LXXI, 360 .--De Transobado presbyt. a multis deriso et contumeliis affecto quod episcopatum ambiret, ibid., 363 .--De fame Burgundiam opprimente, ibid., 220 .--De Teuderici regis exercitu urbem Arvernam vastante, ibid., 250 .--De Chilperico rege Gundobaldum ad fugam compellente, ibid., 310 .--De sancto Gallo nobilitatem mundanam aufugiente, ibid., 1029 .--De Leudaste Gregorium iniquis ac nefariis calumniis supplantare conante, ibid., 365 .--De Riquuthe filia Chilperici matri molesta, ibid., 511.--De Chrodielde calumniis saeviente in abbatissam monasterii Pictaviensis, ibid., 546.--De Bonulfi ad S. Martini altare prostrati incongruente oratione, ibid., 952 .--De Mummolo abbate succedente Pappolo episcopo Ecclesiae Lingonicae, ibid., 323 .--De puellula Amalonis caput amputante, ibid., 506 .--De Richardo legatos ad Guntchramnum et Childebertum reges mittente, ut, intercedente charitate, inter se foedere uniantur, ibid., 481 , 494 .--De Childeberto pacem cum Richardo ineunte, ibid., 494 .--De Gruntchramni clementia erga Garacharium comitem Burdigalens., ibid., 453 .--De diluvio contra generis humani iniquitates a Deo immisso, ibid., 164 , 572, 598 , 676 .--De inundatione aquarum Tiberis fluvii tanta ut urbem Romam obtexerit, ibid., 527, 551.--De Sedulii amore discendi, ibid., 442 .--De Bertheflede ignava et molli religiosa, ibid., 510 .--De Tiberio quatuor cruces superpositas extrahi jubente, et post thesaurum in eorum locis inveniente, ibid., 339 .
 De verbis Fredegundis reginae ad regem: « Diu nos male agentes pietas divina sustentat . . . . . . saepe nos febribus et aliis malis nos corripuit, et non emendavimus, quid tu moraris? » LXXI, 350.--De Gundovaldo Deum precante, ibid., 443 .--De Genesio Beorritano mendacium in sacramento prolatum puniente, ibid., 770 .--De sanctae Mariae Virginis nomine ecclesia consecrata in qua ultio divina in perjuris apparuit in urbe Turonica, ibid., 722 .--De Mommolo abbate in episcopatum urbis Lingonicae electum, ibid., 323 .--De Chilperico et quodam episcopo de justitia sermonem habentibus, ibid., 335.--De Simplicii castitate cognita, cum luxuriae crimen ei fuerat objectum, ibid., 883.--De Gratiano primo episcopo urbis Turonicae, ibid., 563.--De gentibus grandine, imbre et tonitruis ita territis ut ob haec convertuntur, ibid., 806 .--De ultione divina contra milites Gundavaldi, qui a daemone corripiuntur, ibid., 440 .--De episc. Magnulfi sermocinatione. Gundovaldo Tolosanos obsidente, ibid., 432 .--De Ennio episcopo nimium vino dedito, ibid., 557 .--De Eberulfi assidua ebrietate, ibid., 428 .--De presbytero Brittone qui paulisper mox bibens vinum, postmodum ebrius cernebatur, ibid., 474 .--De Chlotachario rege tertiam partem fructuum ecclesiis auferre nitente, ibid., 271 .--De Merovecho tonsurato et ad basilicam S. Martini aufugiente, ibid., 329.--De Tiberii Caesaris eleemosynis ex Justini praedecessoris thesauris, ibid., 339 .--De pecunia recondita et ab incluso in custodia, qui illam cognovit, revelata, ibid., 340 .--De miraculis quae ad B. Martini sepulcrum apparuerunt, ibid., 323 .
 De patre Judaeo qui Christo Domino ac suis legibus inimico puerum suum in fornacem ardentem projecit, quia ad participationem corporis et sanguinis Dominici cum aliis infantibus accesserat, ibid., 714.--De quodam Judaeo imaginem sanctam in ecclesia parieti affixam telo verberante . . . ibid., 724.--De Chlodoveo, audita Passionis lectione, exclamante: « Si ego ibidem cum Francis meis fuissem in praetorio, injurias Christi vindicassem, » ibid., 586.--De Cyrola haereticorum episcopo catholicos vexante, ibid., 193.--De altercatione ipsiusmet Gregorii cum Oppila legato Hispanico, ibid., 407.--De Dianae simulacro quod populus adorabat in monte quo Ulfilaicus basilicam aedificavit. ibid., 458.--De Crucifixi imagine apud Narbonam, ibid., 725.--De Chilperici vitiis, cum se assereret omnium prudentissimum, ibid., 413.--De intemperantia plurium Tornacensium cum invitati fuissent a Fredegunde, ibid., 558.--De luxuria Aviti imperatoris, ibid., 578.--De dissolutionibus Childerici, ibid., 579.--De intemperantia et libidine Dagoberti regis, ibid., 644.--De Albino provinciae Massiliensis rectore, ibid., 306.--Quod Gundebardus converti voluerit et clam ut chrismaretur petierit, ibid., 230.--De Avito episcopo perplures Judaeos convertente, ibid., 326.--De Richardi regis conversione, ibid., 493.--De quodam Chuno coronam sepulcri S. Martini violenter arripiente, ibid., 915.--De corona velut naturali in capite Nicetii. ibid., 1098.
 
 
-[0735] {#pl.220.0735}
+[735] {#pl.220.735}
 De Charegisilo Sigeberti regis cubiculario qui tam levis fuit opere quam gravis cupiditate, LXXI, 314 .--De Chilperico adulatorem Aetium increpante, ibid., 335.--De Chilperico quemdam episcopum adulante, ibid. --De Nantino comite excommunicato et absoluto, ibid., 352 .--De quodam clerico Aetherium episcopum occidere machinante, ibid., 403.--De associatione Guntchramni, Childeberti, Brunichildis et Audelai, ibid., 497 , 501.--De omnium indifferentia in Chilpericum regem, ibid., 414 .--De Justiniani et Aetherii concordia, ibid. --De homine in turri recluso militibus cum ex ea expellentibus, vera eventu praedicente, ibid., 377.--De quodam cive Bituricense demente facto insidiis diaboli, ibid., 556.--De daemone qui per invidiam ulcera corporibus humanis immittit, ibid., 459 .--De visionibus quibus donati fuerunt abbas Sancti Aviti et Chilpericus rex, ibid., 452 .--De S. Martini apparitione cuidam diacono, ibid., 459 .--De signis ostensis per duas noctes legatis Guntchramni, ibid., 460 .--De sanguine qui apparuit in incula civitati Venetiae proxima, ibid., 465 .--De B. Germani apparitione quosdam salvantis in incendio per urbem Parisiacam grassante, ibid., 473 .--De prodigiis circa tempus Childeberti, ibid., 483 .--De apparitione urbis Antiochiae destructionem nuntiante, ibid., 555.--De Arvatio Tungrorum episcopo responsum e coelo habente de ingressione Chunorum in Gallias, ibid., 577 .--De apparitionibus variis miraculosis in coelo sub rege Theuderico, ibid., 617 .--De Cantini episcopi avaritia, ibid., 276 .--De Aetherio ad episcopatum redeunte, ibid., 404.--De Judaeo sceleste ab injurioso interfecto, ibid., 430 .--De Claudii avaritia reginam Fredegundam adeuntis, ut ab ea munera obtineat, ibid., 440 .--De Chlodovecho baptismum a S. Remigio recipiente, ibid., 226 .
 De Prisco Judaeo incredulo, LXXI, 373 .--De sancti Martini reliquiis, ibid., 311 .--De Maroveo Pictaviensi episcopo clericos in partes Orientis mittente ad conquirendas reliquias ligni Dominicae crucis, ac sanctorum apostolorum caeterorumque martyrum, ibid., 518 .--De reliquiis sanctorum ab urbe Roma allatis a quodam diacono tempore Childeberti regis, ibid., 527.--De Gregorio diacono qui post reliquiarum raptum ad pontificalis gratiae officium consecratus est, papaque Urbi datus, ibid., 529.--De Radegundae reginae devotione in crucis Dominicae et sanctorum martyrum reliquias, ibid., 709.--De, miraculis per virtutem reliquiarum sanctae Mariae Virginis et aliarum monasterii Hierosolymitani, ibid., 715 .--De sepulcro Joannis apostoli et evangelistae manna in modum farinae eructante ex qua beatae reliquiae salutem morbidis praestant, ibid., 730 .--De viro Aridio qui per reliquias S. Clementis episcopi et martyris aquas ad quemdam fontem reverti obtinuit, ibid., 738 .--De quadraginta et octo martyribus qui suas reliquias colligi petierunt, quia nullus ex ipsis, ut aiunt, periit, ibid., 751 .--De uno militum Chrodieldis qui cum abbatissam jamjam gladio occisurus erat ipse ab alio cultro percussus est, ibid., 544.--De sarchophago plumbeo S. Bartholomaei apostoli in mare projecto et in insulam Liparis adducto, ibid., 734 .--De Felice Nolano episcopo per telas aranearum divinitus e morte servato, ibid., 796.--De Guntchramno reddi jubente quae injuste a Chilperico ablata fuerant, ibid., 427 .--De Marco referendario qui post congregatos de spoliationibus thesauros subito lateris dolore detentus, caput totondit et poenitentiam accipiens spiritum exhalavit, ibid., 395 .
 De poenitentia Praetextati episc., LXXI, 426 .--De quadam puella reclausa monasterii Pictaviensis quae egressa per murum et permultum in abbatissam iracunda, mox omnino conversa rediit et poenitentiam egit, ibid., 520 .--De Gregorii diaconi oratione ad plebem ut agat poenitentiam, ibid., 528.--De poenitentia Ninivitarum, ibid. --De poenitentia Chrodieldi et monachabus ejus partium injuncta. ibid., 549.--De Justiniani et Tiberii reconciliatione, ibid., 347 .--De Aega qui inter caeteros primates prudentius agens, cunctis erat praecellentior, ibid., 657 .--De Sigismundo filium Sigiricum necante, ibid., 244 .--De Siagrii et Sirivaldi prava agendi ratione, ibid., 267 .--De Leudaste comite insidias Fredegundi tendente ut ejus filios gladio trucidet, ibid., 328 .--De Guntchramno duos Magnacharii filios gladio interimente, ibid., 332 .--De Salomii et Sagittatarii sacerdotum caedibus, homicidiis, sacrilegiisque, ibid., 340 .--De Marachario ab inimicis ob praeclara facta crudeliter necato, ibid., 351 .--De Nantino Maracharii mortem vindicante in quemdam praesbyterum accusatum criminis hujus, ibid., 352 .--De assiduitate Salvii orationis exercitio, ibid., 418 .--De Eupheonii et aliorum comitantium orationis vi et efficacia, ibid., 436 .--De Theodori episcopi sanctitate, ibid., 455 .--De viro et muliere orantibus flammas non metuentibus dum cellula combureretur, praemunitis firmissima spe de virtute B. Martini qui eos salvaret, ibid., 473 .--De ecclesiis in urbe Parisiaca ab incendio servatis, cum domibus vicinis, ibid., 473 .--De Massiliensi episcopo qui, lue grassante, cessationem calamitatis obtinuit intercessione sancti Victoris Massil. episc., ibid., 503 .
 
 
-[0736] {#pl.220.0736}
+[736] {#pl.220.736}
 De Ingobergae reginae immensis charitatis et pietatis exercitiis, ibid., 505.--De praedicationibus Gregorii diaconi, ibid., 529.--De Chrotechilde regina incessanter ad limina sancti Martini Turonensis orationibus et vigiliis pervacante, ibid., 588.--De beato Columbano episc. et Theuderico rege, ibid., 624.--De quodam sacerdote, qui dum urbs Vasatensis obsideretur, omnes ad orationem hortabatur, ibid., 717.--De Aetio inter hostes pugnante et de uxore sua Dominum pro eo deprecante, ibid., 199.--De sancto Modesto catenis in cippo vincto et oratione ad Dominum facta, basilicam Sancti Medardi mirabiliter introducto, ibid., 367.--De rege Chilperico et Prisco Judaeo, ibid., 375.--De sancti Hospitii morte placida, ibid., 378.--De Eulalio a matre reprehenso, ibid., 535.--De odiis Chilperici et Francorum, ibid., 665.--De Guntchramno Bosone a regina veniam petente per episcopos, ibid., 487.--De Fronimio episcopo Vinciensi et Leuvichido rege, ibid., 504.--De odio Fredegundae in filiam, ibid., 512.--De Wadone, conjuge et filio, ibid., 513.--De Adalulfo Longobardonensi et regina Gundebergae, ibid., 638.--De sancto Ambrosio super altare obdormiente et expergefacto respondente: Nolite turbari; Martinus obiit, et ego funeri ejus obsequium praestiturus sum, ibid., 919.--De Maroveo episcopo, qui a Guntchramno captivus factus, unum sacrum calicem aureum in numismata redegit, seque et populum redemit, ibid., 431.--De largitionibus in sancti Martini honorem a parvulo, si quid numismatis in manus haberet, ibid., 457.--De praesagio nativitatis Childeberti, ibid., 451.--De Childeberto baptizato in sancto Pentecostes die et ad solium evecto in die nativitatis Domini, ibid., 452.--De morte felici in festo Domini sancti Martini Turonens. episcopi, ibid., 184.
 De Clodovei morte apud Parisios, LXXI, 240 .--De Marcatrudis concubinae calamitatibus, ibid., 288 .--De Amato patricio cum Longobardis praelium committente et terga vertente, ibid., 304 .--De Chrodoberto rege miserabili exitu, ibid., 312 .--De Juliano monacho neque vino neque pulmento utente, ibid., 295 .--De Sunniulfi monachorum abbatis simplicitate et charitate, ibid., 296 .--De monacho, post miraculum suis precibus obtentum verberibus percusso superioris jussu, ad vanam ab eo amovendam gloriam, ibid., 297 .--De Guntchramno sanctorum loca et Sancti Aviti abbatis basilicam invisente, ibid., 450.--De Chrodieldis arte et fallaciis, ibid., 515 .--De monacho ab abbate multis opprobriis reprehenso ne nimis gloriaretur, cum illustris et potens esset in oratione, ibid., 857 .--De Augusto abbate duo monasteria gubernante, ibid., 887.--De sanctitate Aridii, ibid., 1122 .--De legato Hispanico se catholicum esse dicente et in missa nec pacem cum catholicis faciente, nec cum eis de sacrificio communicante, ibid., 406 .--De missis celebratis in urbe Aurelianensi, astante rege Guntchramno, ibid., 449 , 453 .--De Rauchingi uxore, quae, ipso interfecto, equo ascenso ad basilicam Sanctorum Crispini Crispinianique properavit, ibid., 488.--De beatae Radegundis exsequiis in urbe Pictaviens., ibid., 906.--De Gregorii diaconi mira abstinentia et inauditis jejuniis ita ut infirmato stomacho vix posset consistere, ibid., 527.--De Joanne Eulalii filio, qui, sua poenitentia omnes in admirationem induceret, ibid., 536.--De poenitentia Vinnochi Brittonis, ibid., 342 .--De Hospitii monachi catenis ferreis et cilicio quibus induebatur, ibid., 376.--De Mariano recluso sub arbore defuncto reperto, ibid., 889.--De Aegidio episcopo, Sigibaldo et aliis, ibid., 424 .--Quid cogitaverit rex Guntchramnus de Judaeorum acclamationibus, quando intraret in urbem Aurelianensem, ibid., 449 .
 
 
-[0737] {#pl.220.0737}
+[737] {#pl.220.737}
 GUIBERTUS Venerab., abb. de Novigento.--De gestis bellicis Christianorum quae gestis gentilium praecellunt, CLVI, 679 .
 GUIBERTUS, Gemblacens. abb.--De ipsomet Guiberto, Martino cognominato ob specialem quamdam devotionem et obsequium in sanctum Martinum Turonens. archiepisc., CCXI, 1281.--De Guiberto Martino qui se praebet memorem erga Philippum archiepiscopum Coloniensem de beneficiis ab eo acceptis, CCXI, 1287 .
 GUICHARDUS, Lugdunens. archiepisc.--De concordia restituta inter Ecclesiam Lugdunensem et Guigonem comitem, CXCIX, 1089 .--De Rauchingo et Guntchramno sese obviantibus, LXXI, 487 .--De quadam muliere injuste a marito adulterii accusata quam in flumen projectam Dei pietas sub aquis sustinuit, LXXI, 767 .
@@ -140,7 +139,7 @@ HUGO, Flaviniacens. abb.--De sancto Petro et Clemente tertio qui sunt functi vig
 HUGO (S.), Lincolniens. episc.--De ipsius educatione a quodam seniore religioso facta, in saecularibus, ethnicis et ecclesiaticis disciplinis, CLIII, 945 .
 
 
-[0738] {#pl.220.0738}
+[738] {#pl.220.738}
 HUGO DE S. VICTORE.--De gula, acedia, avaritia, et luxuria, quod sint injuriarum Deo a nobis illatarum ultricia, CLXXV, 776 .--Quod viri spirituales de rebus spiritalibus ad invicem colloquuntur ad eradenda inferni mala, CLXXVII, 186 .
 INNOCENTIUS II, papa.--De litteris, mendaciis et astutiis refertis antipapae Anacleti, CLXXIX, 699 .
 INNOCENTIUS III, papa.--De licentia quam ipsemet concessit archiepiscopo Mediolanensi ut in sua Ecclesia ad diaconatum et sacerdotium illos possit promovere qui a summo pontifice ordinem susceperunt, CCXIV, 18 .--Qui indulget populo Tarvisin., ut cum parati sint ad satisfaciendum Ecclesiae pro nece episcopi Bellunens., ab interdicti sententia per Ferrariens. episc. solvantur, ibid., 922 .--Quomodo ipsemet hortatur populum Tarvisinum ut redeant ad Ecclesiam et facinora sua emendent, ibid., 555 .--Quod confirmat foedus initum inter Philippum Franciae regem et Flandriae comitem, ibid., 117 .--Quod confirmat constitutionem cujusdem super fructibus beneficii Ivonis, ibid., 138 .--Quod confirmat electionem abbatis S. Dionysii, ibid., 162 .--Quod confirmat quos redditus capituli Seguntin., ibid., 943 .--Idem, de dotationibus ecclesiae Sanctae Mariae de Palenzano, ibid., 1087 .--Idem, de concordia inter episcopum Parisiensem et abbatem Sanctae Genovefae inita, CCXV, 33 .--De admonitione quam ipsemet fecit abbati, et conventui monasterii Abolen, ut episcopo Lunens. debeant obedientiam et reverentiam exhibere, CCXIV, 38 .--De diuturna lite de superioritate et obedientia inter coenobia Montis Sacri et Calanense a semetipso judicata, ibid., 401 .--De admonitione archiepiscopo Arelatensi facta ut abbatem S. Gervasii ad obedientiam atque officium reducat, ibid., 435 .--De Friderico Siciliae rege qui hortatur homines de Montefiascone ut sint obedientes Summo Pontifici, ibid., 734 .--De rege Hungarorum illustri quem Papa hortatur ad devotionem sive obsequium apostolicae sedis, ibid., 971 .--De admonitione ad Meganippanum, Serviae nobilem virum, ut ad fidem catholicam redeat et archiepiscopo Colossensi obedientiam exhibeat, CCXV, 28 .--De admonitione nobili viro Petro et populo Venetorum facta, ut ad obsequium redeant, CCXVI, 88 .--De correctione quid sit faciendum monasterio Cluniacensi, de abbate et monachis, ibid., 86 .--De monitione data quibusdam ad correctionem faciendam in monasterio de Vaugaditia, ibid., 801 .--De correctione clericorum et aliorum, ibid., 1143 .
@@ -155,7 +154,7 @@ LACTANTIUS Firmicus.--Quod in adorationis ritu manus ad os admoveri solita sit, 
 LAMBERTUS, Atrebatens. episc.--De gestis Atrebatensium sub Urbano papa, excusso Cameracensium subjectionis jugo, et antiqua dignitate acquisita, CLXII, 627 .
 
 
-[0739] {#pl.220.0739}
+[739] {#pl.220.739}
 LUCIFERUS, Calaritan. episc.--De Constantio imperatore qui sacrilegium exercebat etiam in Christum, eum nugando, VI, 273 .
 MAMERTINUS.--De istius adulatione erga Julianum Augustum, XVIII, 415
 MARTINUS I (S.), papa.--De Theodoro episcopo qui haereticorum furorem represserat, LXXXVI, 63 .
@@ -179,7 +178,7 @@ PETRUS CANTOR.--De ipsomet quod morum honestate pondus et gravitatem suae doctri
 PETRUS CHRYSOLOGUS (S.).--Quod adulatio sit postrema daemonis tentatio, LII, 276.--De satisfactione ad mortem duratura, ibid., 544.
 
 
-[0740] {#pl.220.0740}
+[740] {#pl.220.740}
 PETRUS DAMIANUS, cardinal.--De correctione fraterna non omittenda, CXLIV, 276 .--De dilectione proximi, ibid., 278 .
 PETRUS LOMBARDUS.--De humilitate Philippi Ludovici Crassi filii, CXCI, 9 .
 PETRUS Venerabil. Cluniacens. abb.--De Petro Mauricio cognitione scientiarum humanarum et divinarum illustri, CLXXXIX, 9 .
@@ -206,13 +205,13 @@ SYMMACHUS--De ipsius immenso amore in patruinum, XVIII, 312 .
 TERTULLIANUS, Carthaginens. presbyter.--Non scandalizari quemquam oportere, si aliquis fidelis, si etiam martyr lapsus a regula fuerit, quia ex personis non probatur fides sed ex fide personae probantur, II, 14 et seqq. --De coronamentis apud paganos usitatis, nec a Christianis admittendis, ibid., 85.--Quibus et quam variis horrendisque cruciatibus Christiani ab ethnicis torquerentur et trucidarentur, I, 964 .--Quod sanguis martyrum habuerit ad persuadendum vim majorem quam eloquentia oratorum ethnicorum, ibid., 966 .--De S. Bonifacii martyrio, I, 619.--De his qui se gladio confecerunt, animo suo ducti, ut Lucretia, Mulius, Regulus, etc., I, 625 , 626.--De reatu originis ludorum idololatriae imputato cum testimoniis posteritatis subsecutae, I, 636, 637.--De idololatria, I, 666 .--Quod angelorum et daemonum nomen cognitum fuerit gentilibus poetis, philosophis et vulgo indoctorum hominum, I, 867 .--De gigantibus filias hominum concupiscentibus, I, 870 .--Quantum a jejuniis Christianorum aberant pagani, I, 939 .--De sacris Christianorum synaxibus, I, 948 .--Quanta insulsitate Romani venditaverint se in deos pietate meruisse totius mundi imperium, I, 1121 , 1123 .--Quod per centum septuaginta et amplius annos Romani sine simulacris deos suos coluerint, I, 1129 .--Quam absurde simulacra bestiarum Libero, Cybele, etc., applacata sint, I, 1131 .--De ethnicis sacris quibusdam per lavacrum initiatis, I, 1204 et seqq. --De poenitentiae necessitate ad salutem lapsis post baptismum, I, 1242 .--De patientia exemplis comprobata prophetarum, apostolorum, Isaiae et S. Stephani, I, 1270 .
 
 
-[0741] {#pl.220.0741}
+[741] {#pl.220.741}
 THOMAS (S.), Cantuariens. episc.--De ipsius summa humilitate cum ad dominum regem accederet, CXC, 26 .
 THOMAS Cisterciens. cardinal.--De Joanne Algrino, qui ob doctrinam suam doctor theologus factus, probis moribus accedentibus, Ecclesiae Ambianensis decanus factus fuit, CCVI, 11 .
 URBANUS II, papa.--De Gebehardo episcop., quod fuerit maxime laudandus quod inter episcopales curas regularis vitae fervorem et zelum quem sub Willelmo abbate Hirsaugiae hauserat, nunquam intermiserit, CLI, 52 .
 
 
-[0742] {#pl.220.0742}
+[742] {#pl.220.742}
 VALERIUS (S.), abb.--De Maximo monacho qui visionem refert de paradisi amoenitate et de inferni lamentis, LXXXVII, 431 .--De Bonello monacho cui revelatio inferni facta est, ibid., 433 .
 VENANTIUS FORTUNATUS.--De Leontio Burdigalensi episcopo qui in basilica S. Vincentii martyr. exstruenda et ornanda tantam liberalitatem ostendit, LXXXVIII, 72 .
 VICTOR, Turonens.--De Eutychete presbytero et archimandrita haeresim praedicante, LXVIII, 941 .

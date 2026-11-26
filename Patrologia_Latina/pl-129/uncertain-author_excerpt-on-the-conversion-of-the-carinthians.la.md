@@ -1,17 +1,17 @@
 ---
-id: pl.129.1144
-sigla: pl.129.excerpt-on-the-conversion-of-the-carinthians
+id: pl.129.1144.la
+work: pl.129.1144
 title: "Excerpt on the Conversion of the Carinthians"
-work: "Excerpt on the Conversion of the Carinthians"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 129"
+authority-type: father
+edition: "PL 129"
 columns: "129–1273A"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1144.xml)"
 status: current
-anchors: "sigla.reference — {#pl.129.colN}"
+anchors: "migne-column — {#pl.129.colN}"
 ---
 
 # Excerpt on the Conversion of the Carinthians
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.129.colN}"
 **Author**: Uncertain author  
 **Series**: PL 129  
 **Columns**: 129–1273A  
-
 [129] {#pl.129.129}
 Excerptum de conversione Carentanorum
 EXCERPTUM E libello de conversione Carentanorum. (Apud Wilhelm Wattenbach, Beiiroege zur Geschichte der Christilichen Kirche, ex Cod. Bibl. Caes. 423, saec. XIII)

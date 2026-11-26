@@ -1,17 +1,17 @@
 ---
-id: pl.143.6532
-sigla: pl.143.dissertation-on-eucharistic-bread-unleavened-and-leavened
+id: pl.143.6532.la
+work: pl.143.6532
 title: "Dissertation on Eucharistic Bread, Unleavened and Leavened"
-work: "Dissertation on Eucharistic Bread, Unleavened and Leavened"
 creator: "Jean Mabillon"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 143"
+authority-type: father
+edition: "PL 143"
 columns: "143–1278C"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6532.xml)"
 status: current
-anchors: "sigla.reference — {#pl.143.colN}"
+anchors: "migne-column — {#pl.143.colN}"
 ---
 
 # Dissertation on Eucharistic Bread, Unleavened and Leavened
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.143.colN}"
 **Author**: Jean Mabillon  
 **Series**: PL 143  
 **Columns**: 143–1278C  
-
 [143] {#pl.143.143}
 Dissertatio de pane eucharisto, azymo ac fermentato
 DOMNI JOANNIS MABILLONII PRESBYTERI AC MONACHI ORDINIS S. BENEDICTI, E CONGREGATIONE S. MAURI, DISSERTATIO DE PANE EUCHARISTICO, AZYMO AC FERMENTATO. AD EMINENTISSIMUM CARDINALEM BONA.( Vet. Analect. nov. edit., pag. 522.)

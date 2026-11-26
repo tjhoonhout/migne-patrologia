@@ -1,17 +1,17 @@
 ---
-id: pl.087.6660
-sigla: pl.87.historical-notice-on-pope-donus
+id: pl.087.6660.la
+work: pl.087.6660
 title: "Historical notice on Pope Donus"
-work: "Historical notice on Pope Donus"
 creator: "Giovanni Domenico Mansi"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 87"
+authority-type: father
+edition: "PL 87"
 columns: "87–1145C"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6660.xml)"
 status: current
-anchors: "sigla.reference — {#pl.87.colN}"
+anchors: "migne-column — {#pl.87.colN}"
 ---
 
 # Historical notice on Pope Donus
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.87.colN}"
 **Author**: Giovanni Domenico Mansi  
 **Series**: PL 87  
 **Columns**: 87–1145C  
-
 [87] {#pl.87.87}
 Notitia historica
 NOTITIA HISTORICA IN DONUM.(Ex Mansi, ampl. Conc. Collect.)

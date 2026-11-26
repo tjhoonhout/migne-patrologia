@@ -1,25 +1,24 @@
 ---
-id: pl.061.1973
-sigla: pl.61.variant-readings-in-the-poems
+id: pl.061.1973.la
+work: pl.061.1973
 title: "Variant readings in the poems"
-work: "Variant readings in the poems"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 61"
-columns: "61–0718C"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 61"
+columns: "61–718C"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1973.xml)"
 status: current
-anchors: "sigla.reference — {#pl.61.colN}"
+anchors: "migne-column — {#pl.61.colN}"
 ---
 
 # Variant readings in the poems
 
 **Author**: Uncertain author  
 **Series**: PL 61  
-**Columns**: 61–0718C  
-
+**Columns**: 61–718C  
 [61] {#pl.61.61}
 Variantes lectiones in poemata
 IN S. PAULINI NOLANI POEMATA VARIANTES LECTIONES. EX MANUSCRIPTIS ET EDITIS CODICIBUS.
@@ -27,14 +26,14 @@ IN S. PAULINI NOLANI POEMATA VARIANTES LECTIONES. EX MANUSCRIPTIS ET EDITIS CODI
 ### IN POEMATA I, II, IV.
 
 
-[0709B] {#pl.61.0709b}
+[709B] {#pl.61.709b}
 IN POEMATA I, II, IV.
 1 lin. 10, quasi vero numerum. Barthius legendum censet quasi verum numerum.
 2 Vers. 5, mira. Ed. Schot. et Vinet, miros.
 3 Vers. 6, alto. Ed. Schot., acto.
 
 
-[0709C] {#pl.61.0709c}
+[709C] {#pl.61.709c}
 4 Vers. 15, epulis alludat. EDIT. Vinet., epulisque adludat.
 5 Vers. 18, tribuat. Edd. Schot. et Vinet, tribuit.
 
@@ -47,20 +46,20 @@ IN POEMA V.
 5 Vers. 52, errori ipse. Edd. Grin. et Poelm. in marg., errorique.
 
 
-[0710B] {#pl.61.0710b}
+[710B] {#pl.61.710b}
 6 Vers. 64, male . . . . bene . . . . Edd. Grav., Poelm. et Schot. in marg., mala . . . . bona . . . .
 7 Vers. 75, voluptas. Iidem codices in margg., voluntas.
 
 ### IN POEMA VII.
 
 
-[0710C] {#pl.61.0710c}
+[710C] {#pl.61.710c}
 IN POEMA VII.
 1 Vers. 22, imminentem. Ed. Schot. in margg., eminentem.
 2 Vers. 38, vitam tenebit. Hi psalmi, itemque carmen de S. Johanne Baptista, ex hymnis, opinor, sunt quos condidit etiamnum rudis theologicorum arcanorum. Itaque non mirum si videatur hic error significari eorum qui prave intelligentes locum I Cor. III, putabant Christianos, quamvis malos, modo incolumem servassent fidem, salutem quamdam nonsecuturos. SACCHIN.
 
 
-[0711A] {#pl.61.0711a}
+[711A] {#pl.61.711a}
 3 Vers. 48, per arctum. Ms. Reg., per artum.
 
 ### IN POEMATA VIII, IX.
@@ -76,7 +75,7 @@ IN POEMA X.
 3 Vers. 9, multimodis. SACCHIN.: Malim multa modis, hoc est multa suavitate modorum ac versuum dulcia quaedam et subamara querelis pietas anxia miscuerat censurae.
 
 
-[0711B] {#pl.61.0711b}
+[711B] {#pl.61.711b}
 4 Vers. 13, referenda. Edd. Lugd., Vinet. et Grav., Poelm., Schot., in margg., retegenda. SACCHIN.: Forte regerenda.
 5 Vers. 18, aliis. SACCHIN.: Sic legendum docet sententia. Edd. quinque, alias, male.
 6 Ib., silent. Edd. quatuor, secent.
@@ -88,7 +87,7 @@ IN POEMA X.
 12 Vers. 52, virtutium. Ita mss. codices Lugd., Reg. et EDIT. Vinet. At. Grav., Lugd., Poelm. et Schot. substituere, virtutis est.
 
 
-[0711C] {#pl.61.0711c}
+[711C] {#pl.61.711c}
 13 Vers. 69, Abolet. Ed. Lugd., Horret.
 14 Vers. 70, videmur. Ed. Schot. in marg., jubemur.
 15 Vers. 75, Coelis. Ms. Reg., Coelo.
@@ -100,7 +99,7 @@ IN POEMA X.
 21 Vers. 138, istis. Ms. Reg. et edd. Bad. et Schot. in marg., istic.
 
 
-[0711D] {#pl.61.0711d}
+[711D] {#pl.61.711d}
 22 Vers. 142, cepit. Ed. Lugd., flexit.
 23 Vers. 157, in antris. Ms. Reg. et edd. Bad. et Schot. in marg., in agris.
 24 Vers. 161, agitare frequentant. Edd. Lugd. et Poelm. in marg., habitare frequentent.
@@ -113,7 +112,7 @@ IN POEMA X.
 31 Vers. 234, terris et moenibus. Id est, territorio Heinsius legendum censebat turritis moenibus.
 
 
-[0712A] {#pl.61.0712a}
+[712A] {#pl.61.712a}
 32 Vers. 247, tuae. Edd. Grav., Poelm. et Schot. in margg., altae. Ms. Reg., potens.
 33 Vers. 254, in attrito longum. Edd. Vinet., Grav., Poelm. et Schot. in margg., nativo longe.
 34 Vers. 273, mutatur. Ms. Reg. et EDIT. Bad., mutatus.
@@ -127,7 +126,7 @@ IN POEMA X.
 ### IN POEMA XI.
 
 
-[0712B] {#pl.61.0712b}
+[712B] {#pl.61.712b}
 IN POEMA XI.
 1 Vers. 16, suspicio. Edd. quinque in margg., suspectio.
 2 Vers. 17, colitque. Edd. Lugd. et Vinet., coletque.
@@ -145,7 +144,7 @@ IN POEMATA XII, XIII.
 4 Vers. 2, Qui. Edd. Grin. et Poelm., Cui.
 
 
-[0712C] {#pl.61.0712c}
+[712C] {#pl.61.712c}
 5 Vers. 10, Ex illo qui me. Edd. quinque, Ex illo quo me.
 6 Vers. 12, nam te mihi . . . . vocavi. Edd. quinque, nam me tibi . . . . vocasti.
 
@@ -164,7 +163,7 @@ IN POEMA XIV.
 ### IN POEMA XV.
 
 
-[0712D] {#pl.61.0712d}
+[712D] {#pl.61.712d}
 IN POEMA XV.
 1 Vers. 8, dignate Deo. Mss. duo Germ., dignante Deo.
 2 Vers. 37, lactentes. Mss. duo Germ., lactantes.
@@ -180,7 +179,7 @@ IN POEMA XV.
 12 Vers. 140, infernis. Ms. 1 Germ., inferni.
 
 
-[0713A] {#pl.61.0713a}
+[713A] {#pl.61.713a}
 13 Vers. 162, flagrare. Ms. 1 Germ., flagrans.
 14 Vers. 181, gradibus poenarum. Edd. tres, poenarum gressibus exit.
 15 Vers. 190, spatiante. Mss. duo Germ., spatiente.
@@ -195,7 +194,7 @@ IN POEMA XV.
 24 Vers. 261, abire. Mss. duo Germ. cum editis quinque, adiri. At in margine unius ms. codicis Germ. recentiori manu scriptum, abire.
 
 
-[0713B] {#pl.61.0713b}
+[713B] {#pl.61.713b}
 25 Vers. 268, Illustrata. Mss. duo Germ. et ed. Grav., Inlustrata.
 26 Vers. 276, tentat. Mss. duo Germ., temptat. Et sic alibi.
 27 Vers. 285, comminus. Sic semper iidem codices mss. At editi, cominus.
@@ -210,7 +209,7 @@ IN POEMA XV.
 ### IN POEMA XVI.
 
 
-[0713C] {#pl.61.0713c}
+[713C] {#pl.61.713c}
 IN POEMA XVI.
 1 Vers. 10, rata debeo. Ms. 1 Germ., debeo sacra.
 2 Vers. 21, errare vias. Ms. 1 Germ., servare vias.
@@ -225,7 +224,7 @@ IN POEMA XVI.
 11 Vers. 103, obstupuerunt. Ms. 1 Germ. cum editis quatuor, obstipuerunt.
 
 
-[0713D] {#pl.61.0713d}
+[713D] {#pl.61.713d}
 12 Vers. 117, Scrutatum. Ms. 1 Germ., Scrutari.
 13 Vers. 143, gigas. Mss. duo Germ., gigans.
 14 Vers. 152, Illa. Ms. 1 Germ., Ille.
@@ -243,7 +242,7 @@ IN POEMA XVI.
 26 Vers. 275, sensu. Ed. Schot. in marg., censu.
 
 
-[0714A] {#pl.61.0714a}
+[714A] {#pl.61.714a}
 27 Vers. 287, sed et has. Ms. 1 Germ., sed eas.
 
 ### IN POEMA XVII.
@@ -260,7 +259,7 @@ IN POEMA XVII.
 10 Vers. 187, reddat . . . tutum. Ms. Germ., reddi . . . tutus.
 
 
-[0714B] {#pl.61.0714b}
+[714B] {#pl.61.714b}
 11 Vers. 199, colla. Ms. Germ., corda.
 12 Vers. 214, exsultat. Ms. Germ., exsultet.
 13 Vers. 264. vivere. Ms. codex Germ., quaerere.
@@ -279,7 +278,7 @@ IN POEMA XVIII.
 8 Vers. 39, Et medicata. Ms. 1 Germ. et edd. 4 in margg., Ut medicata.
 
 
-[0714C] {#pl.61.0714c}
+[714C] {#pl.61.714c}
 9 Vers. 42, laxant. Ms. 1 Germ., laxent.
 10 Vers. 45, cervis aulaea ferisque. Mss. codd. Germ., ceras aulaeae lucernas. Ed. Schot. in marg., ceris aulaea lucernis.
 11 Vers. 57, nil. Ms. 1 Germ., nihil.
@@ -297,7 +296,7 @@ IN POEMA XVIII.
 23 Vers. 234, exsaturabat. Ita mss. duo Germ. Alias, exaturabat.
 
 
-[0714D] {#pl.61.0714d}
+[714D] {#pl.61.714d}
 24 Vers. 258, medelam. Mss. duo Germ., medellam; et sic alibi.
 25 Vers. 260, pauperies . . . inclinata. Ms. 1 Germ., paupertas . . . adclinata.
 26 Vers. 272, claustra. Ms. 1 Germ., clausa.
@@ -312,7 +311,7 @@ IN POEMA XVIII.
 35 Vers. 351, et refricat. Ms. 1 Germ. et edd. quatuor, et spirat. Sed legendum refricat, ut monet Barthius. Hanc lectionem tuentur ms. Gandav. a Barthio collatus, et edd. 4 in margg. cum ed. Rosv.
 
 
-[0715A] {#pl.61.0715a}
+[715A] {#pl.61.715a}
 36 Vers. 358, solum. Ms. 1 Germ., sola.
 37 Vers. 359, pro postibus. Ms. 1 Germ., de postibus.
 38 Vers. 366, sed. Ms. 1 Germ., et.
@@ -330,7 +329,7 @@ IN POEMA XVIII.
 ### IN POEMA XXII.
 
 
-[0715B] {#pl.61.0715b}
+[715B] {#pl.61.715b}
 IN POEMA XXII.
 1 Vers. 13, fuerit. Editi codices Grav. et Poelm., fuerat.
 2 Vers. 34, Persona divinos, Recte tuba persona. Ed. Schot. in Bibliotheca Patrum, EDIT. Colon. tom. V, pag. 978, Personuit vanos.
@@ -345,7 +344,7 @@ IN POEMA XXII.
 ### IN POEMA XXIII.
 
 
-[0715C] {#pl.61.0715c}
+[715C] {#pl.61.715c}
 IN POEMA XXIII.
 1 Vers. 24, Et minimam. Ms. codex Germ., Tu minimam.
 2 Vers. 36, Attonitas. Barthius legendum censet attentas.
@@ -360,7 +359,7 @@ IN POEMA XXIII.
 11 Vers. 232, moriendo. Ms. Germ., veniendo.
 
 
-[0715D] {#pl.61.0715d}
+[715D] {#pl.61.715d}
 12 Vers. 287, opertu. Ms. Germ. cum edd. quinque, operti.
 13 Vers. 289, hoc potuit. Ita ms. Germ. cum EDIT. Schot. Ceteri codd., haec potuit.
 14 Vers. 303, reddat. Ms. Germ., et edd. quinque, reddit.
@@ -378,7 +377,7 @@ IN POEMA XXIV.
 8 Vers. 165, excitat. Edd. tres, eripit.
 
 
-[0716A] {#pl.61.0716a}
+[716A] {#pl.61.716a}
 9 Vers. 249, cymba. Ms. codex Regius, cumba, ubique. Sic Prudentius non semel cumbam dixit, Peristeph. hymn. 5 de S. Vincentio martyre, v. 450, et in Diptycho, n. 35, etc.
 10 Vers. 254, Dormisse. Ms. Reg., Dormire.
 11 Vers. 315, largos. SACCHIN.: An largo . . . affectu?
@@ -391,7 +390,7 @@ IN POEMA XXIV.
 18 Vers. 577, qui. Ms. Reg. et edd. 5, quia.
 
 
-[0716B] {#pl.61.0716b}
+[716B] {#pl.61.716b}
 19 Vers. 719, irretientis . . . illicem. Ms. Reg. et edd. 5, inretientis . . . inlicem.
 20 Vers. 723, letalibus. Ita repositum, cum ante esset laetalibus, mendose.
 21 Vers. 871, praeeunt, prima longa, ut supra, Quasi vinculatis praeerit, v. 752.
@@ -408,7 +407,7 @@ IN POEMA XXV.
 4 Vers. 147, Crescat ut. Ed. Schot., Crescat et.
 
 
-[0716C] {#pl.61.0716c}
+[716C] {#pl.61.716c}
 5 Vers. 186, stet. Ed. Schot. in marg., sit.
 6 Vers. 187, deserit. Ed. Schot. in marg., desinit.
 
@@ -425,7 +424,7 @@ IN POEMA XXVI.
 ### IN POEMA XXVII.
 
 
-[0716D] {#pl.61.0716d}
+[716D] {#pl.61.716d}
 IN POEMA XXVII.
 1 Vers. 8, posses. Ms. Germ., possis.
 2 Vers. 32, in alta. Ms. Germ., ad alta.
@@ -445,7 +444,7 @@ IN POEMA XXVII.
 16 Vers. 176, enarrare. Ms. Germ., narrare.
 
 
-[0717A] {#pl.61.0717a}
+[717A] {#pl.61.717a}
 17 Vers. 190, Nicetam. Edd. tres, Nicetan; duo, Niceten.
 18 Ib., rursus. Ms. Germ., rursum.
 19 Vers. 194, assideo. Ms. Germ., adsedeo.
@@ -465,7 +464,7 @@ IN POEMA XXVII.
 33 Vers. 445, quacumque. Edd. quinque, quocumque. SACCHIN.: vel intelligitur, loco; vel potius legendum, quacumque, id est hora.
 
 
-[0717B] {#pl.61.0717b}
+[717B] {#pl.61.717b}
 34 Vers. 450, aget. Ms. Germ., agit.
 35 Vers. 452, volet. Ms. Germ. et edd. quinque, velit.
 36 Vers. 460, Sint. Ms. Germ., Sunt.
@@ -480,7 +479,7 @@ IN POEMA XXVII.
 45 Vers. 591, potatur. Edd. 5, suadetur.
 
 
-[0717C] {#pl.61.0717c}
+[717C] {#pl.61.717c}
 46 Vers. 595, superant. Ms. Germ. codex, subeunt. Edd. quatuor, suberunt.
 47 Vers. 596, Quod superest ex his quae facta et picta videmus. Ms. codex Germ. et editi quinque, Quae superest his quae facta et quae picta videmus.
 48 Vers. 601, mei. Ms. Germ. et edd. 5, Dei.
@@ -496,7 +495,7 @@ IN POEMA XXVIII.
 6 Vers. 25, Tobit. Ms. Germ., Tobi.
 
 
-[0718A] {#pl.61.0718a}
+[718A] {#pl.61.718a}
 7 Vers. 29, super. Una Rosv. editio, supra.
 8 Vers. 43, mira spatiantibus arte. Ms. Germ. cum ed. Schot., mirum spectantibus apta.
 9 Vers. 47, jocos. Ms. Germ. et edd. Grin. et Poelm., lacus.
@@ -513,7 +512,7 @@ IN POEMA XXVIII.
 20 Vers. 251, Aethiopas. Ms. codex Germ., Aethiopes.
 
 
-[0718B] {#pl.61.0718b}
+[718B] {#pl.61.718b}
 21 Vers. 264, operis. Ms. Germ., operum.
 22 Vers. 275, priores. Ms. Germ., prioris.
 23 Vers. 283, nascuntur. Ita ms. Germ. et edd. quinque. Ed. Rosv., nascantur.
@@ -529,7 +528,7 @@ IN POEMA XXXV.
 5 Vers. 256, frugibus. Ms. Reg., fructibus.
 
 
-[0718C] {#pl.61.0718c}
+[718C] {#pl.61.718c}
 6 Vers. 409, juvat. Ed. Schot. in marg., lubet.
 7 Vers. 419, suggeret ad lacrymarum, etc. Edd. 3, suggereret lacrymarum ad, etc. Utraque lectio bona.
 8 Ib., flumina. Bad et Grav. edd., lumina.

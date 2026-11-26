@@ -1,17 +1,17 @@
 ---
-id: pl.163.7865
-sigla: pl.163.letters
+id: pl.163.7865.la
+work: pl.163.7865
 title: "Letters"
-work: "Letters"
 creator: "Ralph of Reims"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 163"
+authority-type: father
+edition: "PL 163"
 columns: "163"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7865.xml)"
 status: current
-anchors: "sigla.reference — {#pl.163.colN}"
+anchors: "migne-column — {#pl.163.colN}"
 ---
 
 # Letters
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.163.colN}"
 **Author**: Ralph of Reims  
 **Series**: PL 163  
 **Columns**: 163  
-
 [163] {#pl.163.163}
 Epistolae
 RADULFI ARCHIEPISCOPI REMENSIS EPISTOLAE.
@@ -78,5 +77,5 @@ RADULPHUS, Dei gratia Remorum archiepiscopus, charissimis filiis GOSCELINO decan
 Ad haec de quibus nos consuluit dilectio vestra, ex consilio Ecclesiae nostrae, haec vobis rescribimus. Quod si domus, de qua nobis scripsistis, in claustro est, ibique nullus laicus possessionem habere debet, competentes judices clerici videlicet, cum possessio sit ecclesiastica, judicare debent: quod Petrus filius Adam eam per clamorem suum nullatenus dissequi debet. Valete.
 
 
-[163] {#pl.163.163}
+[163] {#pl.163.163.2}
 Après la mort de Manassès II, le clergé de Reims, divisé en deux factions, ne put s' accorder sur le choix d' un archevêque. Les uns élirent Raoul-le-Verd, prévôt du chapitre; les autres, Gervais, archidiacre, fils du comte de Rethel. Le pape approuva l' élection de Raoul, le roi se déclara pour Gervais. De là des collisions telles que le pape mit la ville en interdit. Ce schisme cessa enfin, en 1108, par les soins d' Ives de Chartres et de Lambert d' Arras. Gervais, forcé de se retirer, laissa Raoul en possession du siége épiscopal. In monasterio regali ad Horreum. In synodo Remensi, noc anno celebrata, congregatorum. De hac synodo Marlot Histor. Remens. tom. II, lib. II, cap. 26. Nicolao de Ruminiaco, et Guidone de Guisia Vid. chartam sequentem. De sororio hoc vinculo inter Trevirensem et Remensem Ecclesias alias saepius. Refert Marlot Histor. Remensis tom. II, p. 259, exstare etiam capituli et cleri Trevirensis ad Rudolphum archiep. Remensem de eadem re epistolam, quae indicet, eamdem cum reliquis synodi tempore missam fuisse; ejus autem verba haec esse: Cum haec epistola a sanctitate vestra lecta fuerit, in capitulum sanctae Dei Genitricis Mariae fratribus nostris, deinde sancti concilii synodo eam legi, aut insinuari praecipiatis, quatenus consilio eorum, et specialiter auxilio fratris vestri Bartholomaei Laudunensis episcopi, ad effectum petitionem nostram ducere possitis. Addit Marlot l. cit. iteratas has Trevirensium querelas, et ea quae passim refert Sugerius abbas, luculenter ostendere, quanto furore nobiles per id tempus in ecclesiasticorum bona grassarentur. Hinc Thomam de Marna per dioeceses Laudunensem et Ambianensem; illinc dominos de Ruminiaco et de Guza in fines Trevirensium, quae Remensi adjacent bacchatos, alibi comites Campaniae, Rethellii et de Roceio, etc. Non videtur tamen omnibus his effectum, ut monialibus quies procuraretur et securitas ab horum nobilium invasionibus; eo quod Adalbero noster deinde rursum, et eodem fere tenore, scripserit ad Reinaldum archiep. Remensem; epistolam ediderunt Martene et Durand. Collect. ampl. tom. II, p. 626.

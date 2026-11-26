@@ -1,17 +1,17 @@
 ---
-id: pl.004.847
-sigla: pl.4.poem-on-the-resurrection
+id: pl.004.847.la
+work: pl.004.847
 title: "Poem on the Resurrection"
-work: "Poem on the Resurrection"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 4"
+authority-type: father
+edition: "PL 4"
 columns: "4–1032D"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/847.xml)"
 status: current
-anchors: "sigla.reference — {#pl.4.colN}"
+anchors: "migne-column — {#pl.4.colN}"
 ---
 
 # Poem on the Resurrection
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.4.colN}"
 **Author**: Uncertain author  
 **Series**: PL 4  
 **Columns**: 4–1032D  
-
 [4] {#pl.4.4}
 Carmen de resurrectione
 CARMEN AD FELICEM, DE RESURRECTIONE MORTUORUM.( E Veterum Scriptor. et Monum. amplissima Collectione, tom. IX.)

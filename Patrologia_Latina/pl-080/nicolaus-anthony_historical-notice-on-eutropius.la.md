@@ -1,17 +1,17 @@
 ---
-id: pl.080.493
-sigla: pl.80.historical-notice-on-eutropius
+id: pl.080.493.la
+work: pl.080.493
 title: "Historical notice on Eutropius"
-work: "Historical notice on Eutropius"
 creator: "Nicolaus Anthony"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 80"
+authority-type: father
+edition: "PL 80"
 columns: "80"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/493.xml)"
 status: current
-anchors: "sigla.reference — {#pl.80.colN}"
+anchors: "migne-column — {#pl.80.colN}"
 ---
 
 # Historical notice on Eutropius
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.80.colN}"
 **Author**: Nicolaus Anthony  
 **Series**: PL 80  
 **Columns**: 80  
-
 [80] {#pl.80.80}
 Notitia historica
 NOTITIA HISTORICA IN EUTROPIUM.(Antonii Bibl. Hisp. Vet. t. I, p. 283, n. 44.)

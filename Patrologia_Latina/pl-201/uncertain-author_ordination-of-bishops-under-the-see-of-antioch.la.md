@@ -1,17 +1,17 @@
 ---
-id: pl.201.1693
-sigla: pl.201.ordination-of-bishops-under-the-see-of-antioch
+id: pl.201.1693.la
+work: pl.201.1693
 title: "Ordination of Bishops under the See of Antioch"
-work: "Ordination of Bishops under the See of Antioch"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 201"
+authority-type: father
+edition: "PL 201"
 columns: "201–1067"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1693.xml)"
 status: current
-anchors: "sigla.reference — {#pl.201.colN}"
+anchors: "migne-column — {#pl.201.colN}"
 ---
 
 # Ordination of Bishops under the See of Antioch
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.201.colN}"
 **Author**: Uncertain author  
 **Series**: PL 201  
 **Columns**: 201–1067  
-
 [201] {#pl.201.201}
 Ordinatio episcoporum sub sede Antiochae
 HAEC EST ORDINATIO Sub apostolica sede Antiochiae, catholicorum, metropolitanorum, archiepiscoporum, episcoporum. Catholicus Irinopolis, quae est Baldac; Catholicus Ani, qui est Persidis.
@@ -53,12 +52,12 @@ ARCHIEPISCOPI XII. Mazinimi Maurocastron. Agia Maria. Axirri. Carosa. Politimos.
 Juxta traditiones veterum, et etiam quaedam scripta quae auctoritatem habent non modicam apud Palaestinos, et maxime Graecos, Hierosolymitana Ecclesia usque ad tempora Justiniani, sanctae recordationis Augusti, episcopum habuit nulla vel modica dignitatis praerogativa gaudentem. Tempore vero praedicti Deo dilecti principis, congregata est synodus generalis apud Constantinopolim, tempore domini Vigilii papae, Eutychii Constantinopolitani, Apollinarii Alexandrini, domni Antiocheni, Eustochii Hierosolymitani, patriarcharum, super tribus capitulis, videlicet scriptis Theodoreti, Cyri; item scriptis Theodori, Mopsuestiae episcoporum: et epistola Hibere ad Marim Persam. In qua synodo, post alias Ecclesiae Dei necessarias institutiones, quas pro tempore promulgandas decrevit, sanctorum Patrum, qui ad eam convenerant, auctoritas praedictam Deo amabilem honorare Ecclesiam, et ejus episcopo locum inter patriarchas dare, communi sanxit voluntate, reverentiam exhibens sanctae Resurrectioni. Et quoniam praedicta Dei cultrix civitas, quasi in limite Alexandrini et Antiocheni patriarchatuum erat, nec haberent unde illi urbes ordinarent suffraganeas, nisi utrique aliquid detraherent, visum est expedire ab utroque aliquid decerpere, ut eidem, juxta formam aliorum patriarchatuum, ordinarent subjectos. Subtraxerunt ergo Antiocheno Caesariensem et Scythopolitanum, metropolitanos; Alexandrino vero, Rabbensem et Beterensem, item metropolitanos. Et quoniam iterum eumdem patriarcham oportebat habere, praeter supradictos metropolitanos, familiares suffraganeos, quos Graeci cyncellos vocant, subtraxerunt praedictis metropolitanis quosdam episcopos, et quosdam de novo creaverunt, usque ad viginti quinque: quorum urbium numerum et nomina subjunximus, computatis prius metropolitanis et eorum suffraganeis. Est autem ordo talis:
 
 
-[1065] {#pl.201.1065}
+[1065] {#pl.201.1065.2}
 Sedes prima, Caesarea maritima. Sub hac sede sunt episcopatus XIX.
 Sedes secunda, Scythopolis. Sub hac sunt episcopatus IX. Dora. Antipatrida. Iampnias. Nicopolis. Onus. Soscuris. Raphias. Regium Apatos. Regium Hierico. Regium Livas. Regium Gadaron Azotus Paralias. Asotusippum. Estomason. Estilion. Tricomias. Toxtus. Saltum. Constantiniaquis. Capitoliados.
 
 
-[1066] {#pl.201.1066}
+[1066] {#pl.201.1066.2}
 Sedes tertia, Ratba Moabbitis. Sub hac sede sunt episcopatus XII. Miru. Gadaru. Pelos. Vilisippus. Tetracomias. Oluna. Galanis. Komanas. Augustopolis. Arindila. Kara.
 
 

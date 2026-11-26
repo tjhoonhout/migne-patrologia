@@ -1,17 +1,17 @@
 ---
-id: pl.141.2535
-sigla: pl.141.letter-to-ebalus
+id: pl.141.2535.la
+work: pl.141.2535
 title: "Letter to Ebalus"
-work: "Letter to Ebalus"
 creator: "Various authors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 141"
+authority-type: father
+edition: "PL 141"
 columns: "141–1112D"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2535.xml)"
 status: current
-anchors: "sigla.reference — {#pl.141.colN}"
+anchors: "migne-column — {#pl.141.colN}"
 ---
 
 # Letter to Ebalus
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.141.colN}"
 **Author**: Various authors  
 **Series**: PL 141  
 **Columns**: 141–1112D  
-
 [141] {#pl.141.141}
 Epistola ad Ebalum
 CLERI NOVIOMENSIS ET TORNACENSIS EPISTOLA Ad episcopos provinciae Remensis, de episcopo eligendo. (Anno 1030.)( Actes de la province ecclésiastique de Reims, II, 48.)

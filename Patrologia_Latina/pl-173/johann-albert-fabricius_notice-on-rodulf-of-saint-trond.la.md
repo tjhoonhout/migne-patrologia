@@ -1,17 +1,17 @@
 ---
-id: pl.173.4647
-sigla: pl.173.notice-on-rodulf-of-saint-trond
+id: pl.173.4647.la
+work: pl.173.4647
 title: "Notice on Rodulf of Saint-Trond"
-work: "Notice on Rodulf of Saint-Trond"
 creator: "Johann Albert Fabricius"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 173"
+authority-type: father
+edition: "PL 173"
 columns: "173"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4647.xml)"
 status: current
-anchors: "sigla.reference — {#pl.173.colN}"
+anchors: "migne-column — {#pl.173.colN}"
 ---
 
 # Notice on Rodulf of Saint-Trond
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.173.colN}"
 **Author**: Johann Albert Fabricius  
 **Series**: PL 173  
 **Columns**: 173  
-
 [173] {#pl.173.173}
 Notitia
 NOTITIA HISTORICA ET LITTERARIAFABRIC. Biblioth. med. et inf. Lat., t. VI, p. 115)

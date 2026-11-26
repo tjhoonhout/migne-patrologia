@@ -1,17 +1,17 @@
 ---
-id: pl.092.4225
-sigla: pl.92.admonition-on-bedes-exposition-on-the-acts-of-the-apostles
+id: pl.092.4225.la
+work: pl.092.4225
 title: "Admonition on Bede's Exposition on the Acts of the Apostles"
-work: "Admonition on Bede's Exposition on the Acts of the Apostles"
 creator: "The Editors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 92"
+authority-type: father
+edition: "PL 92"
 columns: "92"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4225.xml)"
 status: current
-anchors: "sigla.reference — {#pl.92.colN}"
+anchors: "migne-column — {#pl.92.colN}"
 ---
 
 # Admonition on Bede's Exposition on the Acts of the Apostles
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.92.colN}"
 **Author**: The Editors  
 **Series**: PL 92  
 **Columns**: 92  
-
 [92] {#pl.92.92}
 Monitum
 MONITUM.

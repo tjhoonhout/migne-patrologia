@@ -1,17 +1,17 @@
 ---
-id: pg.033.432
-sigla: pg.33.supposititious-works-of-saint-cyril-opera-s-cyrillo-supposit
+id: pg.033.432.grc
+work: pg.033.432
 title: "Supposititious Works of Saint Cyril (Opera S. Cyrillo Supposita)"
-work: "Supposititious Works of Saint Cyril (Opera S. Cyrillo Supposita)"
 creator: "Pseudo-Cyril of Jerusalem"
 language: grc
 original-language: yes
-authority-type: patristic
-volume: "PG 33"
+authority-type: father
+edition: "PG 33"
 columns: "1203–1209"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Graeca (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pg/432.xml)"
 status: current
-anchors: "sigla.reference — {#pg.33.colN}"
+anchors: "migne-column — {#pg.33.colN}"
 ---
 
 # Supposititious Works of Saint Cyril (Opera S. Cyrillo Supposita)
@@ -19,20 +19,13 @@ anchors: "sigla.reference — {#pg.33.colN}"
 **Author**: Pseudo-Cyril of Jerusalem  
 **Series**: PG 33  
 **Columns**: 1203–1209  
-
 [1203] {#pg.33.1203}
 τῆς ἑορτῆς βοήσωμεν· μετὰ ἀγγέλων χορεύσωμεν (7), μετὰ ποιμένων καταυγασθῶμεν, μετὰ μάγων προσκυνήσωμεν, μετὰ τῆς Βηθλεὲμ ἑορτάσωμεν, μετὰ τῆς Σιὼν ὑπαντήσωμεν, μετὰ τοῦ ναοῦ ἁγιασθῶμεν, μετὰ τῆς Παρθένου μεγαλύνοντες ἀγαλλιασθῶμεν (2). μετὰ Ἰωσὴφ προσενέγκωμεν, ὡς δύο τρυγόνας, τὴν ψυχὴν καὶ τὸ σῶμα· μετὰ Συμεὼν Χριστὸν ἐναγκαλισώμεθα, καὶ μετὰ Ἄννης ἀνθομολογησώμεθα· ὅπως τῶν αἰωνίων ἀγαθῶν ἐντὸς γενώμεθα, χάριτι, καὶ οἰκτιρμοῖς, καὶ φιλανθρωπίᾳ τοῦ Κυρίου, καὶ Θεοῦ, καὶ Σωτῆρος ἡμῶν Ἰησοῦ Χριστοῦ· ᾧ ἡ δόξα καὶ τὸ κράτος, σὺν τῷ Πατρὶ καὶ τῷ ἁγίῳ Πνεύματι, εἰς τοὺς αἰῶνας τῶν αἰώνων. Ἀμήν.
 
 ### Opusc. I contra errores Græcorum, cap. 67, t. XVII, p. 9, col. 1.
 
 ### Τοῦ ἁγίου Κυρίλλου Ἱεροσολύμων.
-Ἀπὸ Ἀδὰμ ἕως τοῦ κατακλυσμοῦ ἔτη βρνʹ.
-Ἀπὸ τοῦ κατακλυσμοῦ ἕως τοῦ Ἀβραὰμ ἔτη ασʹ.
-Ἀπὸ Ἰσαὰκ ἕως Δαβὶδ ἔτη ακʹ.
-Ἀπὸ τοῦ Σολομῶντος ἕως τῆς αἰχμαλωσίας ἔτη φξʹ.
-Τὰ τῆς αἰχμαλωσίας ἔτη οʹ.
-Ἀπὸ τῆς αἰχμαλωσίας τῶν Ἰουδαίων ἕως τοῦ Χριστοῦ, ἔτη υλʹ.
-Ὁμοῦ τὰ πάντα ἔτη εφʹ.
+Ἀπὸ Ἀδὰμ ἕως τοῦ κατακλυσμοῦ ἔτη βρνʹ. Ἀπὸ τοῦ κατακλυσμοῦ ἕως τοῦ Ἀβραὰμ ἔτη ασʹ. Ἀπὸ Ἰσαὰκ ἕως Δαβὶδ ἔτη ακʹ. Ἀπὸ τοῦ Σολομῶντος ἕως τῆς αἰχμαλωσίας ἔτη φξʹ. Τὰ τῆς αἰχμαλωσίας ἔτη οʹ. Ἀπὸ τῆς αἰχμαλωσίας τῶν Ἰουδαίων ἕως τοῦ Χριστοῦ, ἔτη υλʹ. Ὁμοῦ τὰ πάντα ἔτη εφʹ.
 
 ### Sancti Cyrilli Hierosolymitani.
 

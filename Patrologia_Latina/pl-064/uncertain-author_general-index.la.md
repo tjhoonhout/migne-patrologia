@@ -1,17 +1,17 @@
 ---
-id: pl.064.1291
-sigla: pl.64.general-index
+id: pl.064.1291.la
+work: pl.064.1291
 title: "General Index"
-work: "General Index"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 64"
+authority-type: father
+edition: "PL 64"
 columns: "64"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1291.xml)"
 status: current
-anchors: "sigla.reference — {#pl.64.colN}"
+anchors: "migne-column — {#pl.64.colN}"
 ---
 
 # General Index
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.64.colN}"
 **Author**: Uncertain author  
 **Series**: PL 64  
 **Columns**: 64  
-
 [64] {#pl.64.64}
 Index generalis
 INDEX GENERALIS IN OPERA BOETII. ( Numeris ad praecedentem tomum revocantibus litteram I praemisimus: caeteri ad hunc tomum pertinent. )
@@ -99,5 +98,5 @@ V Verba negationem et affirmationem Univoci termini in affirmatione et negatione
 Z Vocis divisio, 877. Voces quaedam nil significant, 794. Voces ut non eaedem, sic non eaedem non litterae sunt, 410. Voces vel unisonae, vel unisonae non sunt, I, 1292. Voces unisonae quae? ibid. Voces aequisonae quae? ibid. Voces consonae quae? ibid. Voces Emeles quae? ibid. Voces dissonae quae? ibid. Voces Ecmeles quae? ibid. Voces mobiles et stantes, I, 1273. Voces ad harmoniam aptae, I, 1289, Voces sunt passionum animae notae, 405. Vocum aliae scribi, aliae scribi non possunt, 423. Vocum scriptarum aliae significant, aliae non, ibid. Vocum differentiae in quantitate consistunt, I, 1245. Vocum divisio, I, 1177. Vocum proportiones, I, 1189. Voluntas nostrorum actuum domina, 505. Voluptatis juxta Prodicum divisio, 929. Zenon Lucretii filius prodigus, 1227 Zenon cruci affixus parenti suo nasum morsu secuit, ibid.
 
 
-[64] {#pl.64.64}
+[64] {#pl.64.64.2}
 In this index, Roman numeral I refers to PL 63. Arabic numbers refer to Migne' s columns.

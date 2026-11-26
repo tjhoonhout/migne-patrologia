@@ -1,17 +1,17 @@
 ---
-id: pl.021.1167
-sigla: pl.21.expositions-on-the-epistles-of-saint-paul
+id: pl.021.1167.la
+work: pl.021.1167
 title: "Expositions on the Epistles of Saint Paul"
-work: "Expositions on the Epistles of Saint Paul"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 21"
+authority-type: father
+edition: "PL 21"
 columns: "21"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1167.xml)"
 status: current
-anchors: "sigla.reference — {#pl.21.colN}"
+anchors: "migne-column — {#pl.21.colN}"
 ---
 
 # Expositions on the Epistles of Saint Paul
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.21.colN}"
 **Author**: Uncertain author  
 **Series**: PL 21  
 **Columns**: 21  
-
 [21] {#pl.21.21}
 Expositiones in epistolas sancti Pauli
 EXPOSITIONES IN EPISTOLAS SANCTI PAULI.

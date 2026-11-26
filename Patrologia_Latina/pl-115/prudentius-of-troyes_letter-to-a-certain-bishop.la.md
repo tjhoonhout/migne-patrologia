@@ -1,17 +1,17 @@
 ---
-id: pl.115.7776
-sigla: pl.115.letter-to-a-certain-bishop
+id: pl.115.7776.la
+work: pl.115.7776
 title: "Letter to a certain bishop"
-work: "Letter to a certain bishop"
 creator: "Prudentius of Troyes"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 115"
+authority-type: father
+edition: "PL 115"
 columns: "115–1368C"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7776.xml)"
 status: current
-anchors: "sigla.reference — {#pl.115.colN}"
+anchors: "migne-column — {#pl.115.colN}"
 ---
 
 # Letter to a certain bishop
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.115.colN}"
 **Author**: Prudentius of Troyes  
 **Series**: PL 115  
 **Columns**: 115–1368C  
-
 [115] {#pl.115.115}
 Epistola ad quemdam episcopum
 EJUSDEM EPISTOLA AD QUEMDAM EPISCOPUM.(Mabill., Vet. Analect.)

@@ -1,17 +1,17 @@
 ---
-id: pl.171.6709
-sigla: pl.171.application
+id: pl.171.6709.la
+work: pl.171.6709
 title: "Application"
-work: "Application"
 creator: "Marbod of Rennes"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 171"
+authority-type: father
+edition: "PL 171"
 columns: "171–1774C"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6709.xml)"
 status: current
-anchors: "sigla.reference — {#pl.171.colN}"
+anchors: "migne-column — {#pl.171.colN}"
 ---
 
 # Application
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.171.colN}"
 **Author**: Marbod of Rennes  
 **Series**: PL 171  
 **Columns**: 171–1774C  
-
 [171] {#pl.171.171}
 Applicatio
 MARBODI REDONENSIS EPISCOPI Lapidum pretiosorum de quibus in praecedenti prosa, MYSTICA SEU MORALIS APPLICATIO.( Ex eodem ms. S. Victoris n. 905. Nusquam edita. )

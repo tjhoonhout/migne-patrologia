@@ -1,17 +1,17 @@
 ---
-id: pl.173.7626
-sigla: pl.173.on-the-holy-places
+id: pl.173.7626.la
+work: pl.173.7626
 title: "On the Holy Places"
-work: "On the Holy Places"
 creator: "Peter the Deacon"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 173"
+authority-type: father
+edition: "PL 173"
 columns: "173"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7626.xml)"
 status: current
-anchors: "sigla.reference — {#pl.173.colN}"
+anchors: "migne-column — {#pl.173.colN}"
 ---
 
 # On the Holy Places
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.173.colN}"
 **Author**: Peter the Deacon  
 **Series**: PL 173  
 **Columns**: 173  
-
 [173] {#pl.173.173}
 De locis sanctis
 PETRI DIACONI LIBER DE LOCIS SANCTIS.(Dom. TOSTI, Storia della badia di Monte-Cassino. Napoli 1842, 4o, t. II, p. 121, ex cod. ms. Casin. n. 361.)
@@ -96,5 +95,5 @@ Demum vero apparent duo montes excelsi valde; a parte vero sinistra antequam ad 
 Haec ergo vallis ipsa est in cujus capite ille locus est, ubi sancto Moysi locutus est Deus in rubo de igne. Ab uno autem latere optimus est ascensus in montem, et ab alio descensus: per medium autem vallis transversatur, et hic ad montem Dei pervenitur. Mons vero ipse in gyro quidem unus esse videtur; intus autem plurimi sunt, sed omnes illi, unus mons Sinai appellatur. Specialis autem ille mons est in cujus summitate est ille locus, ubi descendit majestas Dei, qui mons in medio omnium montium est; et cum omnes, qui per gyrum sunt, excelsissimi sint, tamen ipse ille medianus, in quo descendit majestas Dei, tanto altior est omnibus illis, ut cum quis ascenderit in illo, prorsus omnes illi montes, quos excelsissimos viderit, ita sub monte videntur Sina, ac si colliculi. Mons autem cum omnibus altior sit ille medianus qui specialiter Sina dicitur, tamen videri non potest, nisi ad propriam radicem illius veneris, ante tamen quam eum subeas; nam posteaquam ex eo descenderis, . . . antequam in eum ascendat, facere non poterit. Montes vero, qui in circuitu sunt, cum maximo labore ascenduntur, quoniam non ascenduntur per gyrum in cochleis; sed directe ascenduntur, ac si per parietem, et directe descenduntur. In vertice autem montis Sina ubi lex Moysi data est, ecclesia parva constructa est. In summitate vero montis illius nullus habitat, nihil est enim ibi aliud nisi sola ecclesia et spelunca, in qua habitavit sanctus Moyses; mons vero ipse totus petrinus est, ita ut nec fruticem habeat. De summitate vero montis mediani ita subtus videntur esse illi montes excelsissimi quasi colliculi. A vertice autem montis Sinai Aegyptum, Palestinam, mare Rubrum, mare Parthenicum, quod mittit Alexandriam, nec non et fines Saracenorum videntur. In monte vero Horeb, qui eidem monti conjunctus est, est ecclesia, et ante ecclesiam, in qua latuit sanctus Elias sub Achab. Ostenditur ibi etiam altare lapideum, quod posuit ipse sanctus Elias ad offerendum Deo. Non longe autem inde est locus ubi stetit sanctus Aaron cum septuaginta senioribus. In eo loco tectum non est, petra tamen ingens est per gyrum habens planitiem supra se ubi illi steterunt. In medio autem lapideum altare est. In capite vero vallis, quae monti subjacet, ecclesia est in eo loco ubi locutus est Dominus in rubo; qui rubus usque hodie vivit et mittit virgulta. Ibi ergo aqua est optima. Ostenditur etiam in ipsa valle qualiter unusquisque habitationes habuerat. De quibus habitationibus usque in hodiernum diem fundamenta apparent, quemadmodum fuerunt lapidibus circumdata. Ibi etiam est locus ubi tabernaculum foederis primitus fixum est. Ab alia vero parte inter montes exitur et incipitur jam juxta mare ambulare, ita ut subito per aquam maris ambules, subito etiam in quingentos passus per arenam ambuletur eremi; via enim illic penitus non est, sed qui ibidem ambulant, in locis et locis signa ponunt, ad quae signa per diem ambulant, nocte autem signa cameli ostendunt. A mari autem Rubro usque ad Arabiae civitatem mansiones quatuor sunt. Filii autem Israel, quando egressi sunt de Aegypto, quantum ibant dextra, tantum redibant sinistra, quantum denuo sinistra ibant, tantum denuo retro revertebantur, et sic fecerunt 1 . . . . . . .
 
 
-[173] {#pl.173.173}
+[173] {#pl.173.173.2}
 Questo ms., molto guasto dal tempo, è scemo della fine.

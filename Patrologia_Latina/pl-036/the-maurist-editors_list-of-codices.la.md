@@ -1,17 +1,17 @@
 ---
-id: pl.036.6990
-sigla: pl.36.list-of-codices
+id: pl.036.6990.la
+work: pl.036.6990
 title: "List of Codices"
-work: "List of Codices"
 creator: "The Maurist Editors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 36"
+authority-type: father
+edition: "PL 36"
 columns: "36"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6990.xml)"
 status: current
-anchors: "sigla.reference — {#pl.36.colN}"
+anchors: "migne-column — {#pl.36.colN}"
 ---
 
 # List of Codices
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.36.colN}"
 **Author**: The Maurist Editors  
 **Series**: PL 36  
 **Columns**: 36  
-
 [36] {#pl.36.36}
 Syllabus codicum
 SYLLABUS CODICUM AD QUOS RECOGNITUM EST AUGUSTINI OPUS IN PSALMOS.

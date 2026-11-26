@@ -1,17 +1,17 @@
 ---
-id: pl.196.5516
-sigla: pl.196.history-of-the-calamities-of-the-church-of-salzburg
+id: pl.196.5516.la
+work: pl.196.5516
 title: "History of the Calamities of the Church of Salzburg"
-work: "History of the Calamities of the Church of Salzburg"
 creator: "Henry of Salzburg"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 196"
+authority-type: father
+edition: "PL 196"
 columns: "196–1552D"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5516.xml)"
 status: current
-anchors: "sigla.reference — {#pl.196.colN}"
+anchors: "migne-column — {#pl.196.colN}"
 ---
 
 # History of the Calamities of the Church of Salzburg
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.196.colN}"
 **Author**: Henry of Salzburg  
 **Series**: PL 196  
 **Columns**: 196–1552D  
-
 [196] {#pl.196.196}
 Historia calamitatum ecclesiae Salzburgensis
 HISTORIA CALAMITATUM ECCLESIAE SALZBURGENSIS AD ADELBERTUM ARCHIEPISCOPUM(R. P. Bern. PEZIUS, Anecdot. II, III, 197)

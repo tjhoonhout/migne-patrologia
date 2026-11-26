@@ -1,17 +1,17 @@
 ---
-id: pl.137.142
-sigla: pl.137.life-of-saint-hathumoda
+id: pl.137.142.la
+work: pl.137.142
 title: "Life of Saint Hathumoda"
-work: "Life of Saint Hathumoda"
 creator: "Agius the Priest"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 137"
+authority-type: father
+edition: "PL 137"
 columns: "137–1184B"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/142.xml)"
 status: current
-anchors: "sigla.reference — {#pl.137.colN}"
+anchors: "migne-column — {#pl.137.colN}"
 ---
 
 # Life of Saint Hathumoda
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.137.colN}"
 **Author**: Agius the Priest  
 **Series**: PL 137  
 **Columns**: 137–1184B  
-
 [137] {#pl.137.137}
 Vita S. Hathumodae
 VITA SANCTAE HATHUMODAE PRIMAE ABBATISSAE GANDERSHEIMENSIS, Auctore Agio presbytero et monacho coaevo. ACCESSIT DE OBITU SANCTAE HATHUMODAE AGII DIALOGUS.(Apud Pez Thes. Anecd. nov. I, III, 288.)

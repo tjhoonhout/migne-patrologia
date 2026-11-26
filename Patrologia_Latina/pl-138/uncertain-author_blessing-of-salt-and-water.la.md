@@ -1,17 +1,17 @@
 ---
-id: pl.138.823
-sigla: pl.138.blessing-of-salt-and-water
+id: pl.138.823.la
+work: pl.138.823
 title: "Blessing of salt and water"
-work: "Blessing of salt and water"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 138"
+authority-type: father
+edition: "PL 138"
 columns: "138"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/823.xml)"
 status: current
-anchors: "sigla.reference — {#pl.138.colN}"
+anchors: "migne-column — {#pl.138.colN}"
 ---
 
 # Blessing of salt and water
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.138.colN}"
 **Author**: Uncertain author  
 **Series**: PL 138  
 **Columns**: 138  
-
 [138] {#pl.138.138}
 Benedictio salis et aquae
 BENEDICTIO SALIS ET AQUAE.
@@ -277,5 +276,5 @@ Oratio post aspersionem aquae.
 Praestes (Prs) Domine per hanc creaturam aspersionis sanitatem mentis, et corporis integritatem, tutelam salutis, securitatem spei, corroborationem fidei, hic et in aeterna saecula saeculorum. Amen.
 
 
-[138] {#pl.138.138}
+[138] {#pl.138.138.2}
 Graecis μέγας ἁγιασμὸς dicitur benedictio aquae baptismalis olim in pervigilio, nunc in ipso die Epiphaniae Domini celebratur. Vid. t. II, disquis. V, c. 1, n. 18, ubi de veteri usu solemnis baptismi apud nos etiam in festo Epiphaniae Domini ac benedictione aquae hodierna, cum qua hoc in nonnullis convenit. Locum ibi p. 439 S. Chrysostomi attulimus de mirifica hujus aquae infidelium domibus servatae virtute. Idem t. VIII, opp. p. 433, moris communis meminit, manus ante ingressum ecclesiae lavandi, ad quem in usum fontes (eodem cum aliis teste t. III, p. 289) ad ecclesiarum atria erant (talem etiamnum videre est in vicina nobis Ecclesia primaria Friburgensi) uti nunc ad aspersionem saltem vasa aqua benedicta repleta. Perseverat vero mos lavandi manus in ipsa synaxi ab ecclesiae incunabulis usitatus in utraque Ecclesia, ut de presbyteris Graecis, Maronitis, Armenis, caeterisque orientalibus apud Renodotium videre est; de fidelibus autem sacram communionem accedentibus S. Chrysost. in hom. De ira et simultate: Non audes, inquit, illotis manibus sacram hostiam attrectare, etiamsi mille necessitatibus premaris, ne igitur illota accedas anima. Et S. Caesar. Arelat. serm. 229: Omnes viri, inquit, quando communicare desiderant lavant manus suas. Quia nimirum viri nuda manu, accipiebant sanctam hostiam, mulieres autem linteis seu mappis, ut ex Vita S. Wiboradae notavit Mabillonius saec. V, Bened., p. 51, luculentum vero hujus discriminis apud S. Cyrillum Hieros exstat testimonium catech. Mystag. III, initio autem catech. V, de communi fidelium usu lavandi ante orationem manus. De quo Caeterum, ait Tertullianus c. 11, de Oratione, quae ratio est, manibus ablutis, spiritu vero sordente orationem obire. Morem illum communem fuisse discimus ex hom. XLIII S. Chrysost. in ep. I ad Corinth. t. X, p. 405. Idem in Joann. t. VIII, p. 313 et 433 ante lectionem etiam sacram manus lotas testatur. Hodierna benedictio aquae in Epiphania evangelium habet quidem de baptismo Joannis, sed secundum Lucam; concordant vero tres sequentes orationes cum hodierno ritu, ex quibus colligitur benedictionis destinatio in domibus fidelium. In editis damnatorum.

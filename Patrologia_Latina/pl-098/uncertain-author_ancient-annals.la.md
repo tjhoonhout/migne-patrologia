@@ -1,17 +1,17 @@
 ---
-id: pl.098.760
-sigla: pl.98.ancient-annals
+id: pl.098.760.la
+work: pl.098.760
 title: "Ancient Annals"
-work: "Ancient Annals"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 98"
+authority-type: father
+edition: "PL 98"
 columns: "98"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/760.xml)"
 status: current
-anchors: "sigla.reference — {#pl.98.colN}"
+anchors: "migne-column — {#pl.98.colN}"
 ---
 
 # Ancient Annals
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.98.colN}"
 **Author**: Uncertain author  
 **Series**: PL 98  
 **Columns**: 98  
-
 [98] {#pl.98.98}
 Annales veteres
 ANNALES VETERES FRANCORUM.(Ex Marten., Collectio amplissima.)
@@ -255,5 +254,5 @@ Anno 838, Ludovicus imperator apud Aquis celebravit Pascha, et aestivo tempore i
 Anno 840, imperii vero praefati imperatoris anno 27, obiit Ludovicus piissimus imperator XII Kal. Julii, indictione 3, regnaveruntque filii sui post eum in magna gloria. Amen.
 
 
-[98] {#pl.98.98}
+[98] {#pl.98.98.2}
 Chronicon Moissiacense, Lucofao. Moiss. Chron., Creiaco, pro quo ms. habet Herciaco. Moiss., se jurant. Moiss., male, ab Herciaco pro ad Herciacum. Moiss., cedendum itaque tempori. Moiss., annis 16. Moiss., postquam, male. Moiss., Alpagede. Forte 16. Moiss. legit anno 18. Moiss. legit ante, quod verbum alium omnino sensum efficit, sed nostri codicis lectionem confirmant Annales Metenses. Moiss., Ragngario. Hic locus corruptus in Chronico Moissiacensi ubi legitur hoc modo, Regis Dagoberti exercito Carbonariam silvam transeuntes. Moiss., quemdam. Moiss., Soma. Ab his verbis plura in codice Moissiacensi desiderantur folia, quae ope hujus codicis resarciri possunt scilicet ab anno 717 ad 778. Hic deesse videtur aliquis numerus, nam antea acta anno 772 posuerat. Ex Annalibus Metensibus ad annum 775: Carolus: « Sigiburgum castrum cepit, Heresburgum reaedificavit. » Quae uncis includuntur ex Eginardo desumpta, ab Anianensi monacho hic inserta videntur. Chron. Moiss., Hensburg. Moiss., transfluvium Guisan. Moiss., procedenti. Moiss., VII Kalendas. Moiss., ad terminos Pannoniorum. Moiss., Ragansburg. Moiss., et ordinata ipsa patria reversus est in Franciam. Sed legendum ut in codice nostro. Integram hanc lineam praetermisit Moiss. Moiss., Tranquito. Moiss., Magii campum. Moiss., in Jupila. Sed Jupila non est in Bajoaria, sed in ditione Leodiensi. Moiss., Alomonia et Rachantha. Moiss., filios et filias suas atque mancipia incenderent; melius codex noster, venderent. Moiss., Aldelmelec. Hunc locum ita corrupte legit Chronicon Moissiacense: quia eam dominus rex super alias gentes venire voluisset. Male etiam in Chronico praedicto iterum expleverunt, quod nullum efficit sensum. Moiss., Bardanavil. Moiss., Cahchita Abatrizarum occiderant. Moiss., Sordarius. Moiss., Alemannorum. Moiss., Kinno Moiss., Etenim exercitum. Melius codex noster, tertium vero exercitum. Nam duos hoc anno prius commemoraverat, unum sub Pipino duce adversus Avaros, alterum quem ipse cum Carolo et Ludovico filiis duxerat ipse Carolus in Saxoniam. Moiss., portas cancella, omisso et, male. Moiss., Et hinc denuo. Ex hoc loco discimus matris Leonis papae nomen, de quo altum apud auctores quos viderim silentium. Vulgo erutos fuisse Leoni oculos tradunt, non desunt tamen auctores qui id negare videantur Leg.: ut ipsa synodus facta est. Moiss., Windones. Moiss., Werinefelda et Dervelion. Moiss., Agaru. Moiss., Gencuvanam. Moiss., Buringa. Moiss., Waladala. Moiss., Guercaehveldo. Moiss., Nusito. Moiss., Halla. Moiss., Guinildinis. Moiss., et Bethelelereti. Patrologiae XCVII. Quintam nonnulli addunt Cabiloni celebratam. Moiss., Septembri.

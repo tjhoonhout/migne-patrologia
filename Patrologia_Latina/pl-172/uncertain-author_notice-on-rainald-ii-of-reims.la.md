@@ -1,17 +1,17 @@
 ---
-id: pl.172.1577
-sigla: pl.172.notice-on-rainald-ii-of-reims
+id: pl.172.1577.la
+work: pl.172.1577
 title: "Notice on Rainald II of Reims"
-work: "Notice on Rainald II of Reims"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 172"
+authority-type: father
+edition: "PL 172"
 columns: "172"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1577.xml)"
 status: current
-anchors: "sigla.reference — {#pl.172.colN}"
+anchors: "migne-column — {#pl.172.colN}"
 ---
 
 # Notice on Rainald II of Reims
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.172.colN}"
 **Author**: Uncertain author  
 **Series**: PL 172  
 **Columns**: 172  
-
 [172] {#pl.172.172}
 Notitia
 NOTITIA( Gallia Christiana, nov. edit., tom. IX, col. 82)
@@ -34,5 +33,5 @@ Denique cum ad magnam senectutem pervenisset, vivere desiit anno 1138 juxta comp
 Necrologium Remense de eo similiter haec habet ad Idus Januarii: « Decessit dominus Raynaldus, primum Andegavensis episcopus, postea Remensis archiepiscopus, et requiescit intus, qui emit nobis terram de Hundilicurte, etc., pro suo anniversario. » Caeterum dignissimus praesul satis laudari non potest, quod legitimo pontifici adversus Anacletum antipa pam tenacissime ad mortem usque adhaeserit; quin et fidem ejus, et odium in schismaticos praedicant calumniae et dicteria quibus pseudopontifex in archiepiscopum Remensem apud unum ex episcopis ejusdem provinciae dehiscebat his verbis 4 : « Quod idiota Remensis, truncus inutilis, in te et in ecclesiam tuam nequiter et impudenter egisse dignoscitur, nequaquam te moeror aliquis seu dolor afficiat, praesertim cum in nos et in Romanam Ecclesiam, cui se juramento astrinxit, quasi ebrius et vino aestuans, histrionum more, multa insolenter vomuerit, ponens quidem in coelum os suum ut lingua ejus transeat super terram. Tanquam alter Dioscorus sedem nisus est apostolicam judicare, » etc.
 
 
-[172] {#pl.172.172}
+[172] {#pl.172.172.2}
 S. Bern., epist. 19 et 20. Gall. christ., tom. III, col. 871. Spicil. t. II, p. 445. Baron. ad ann. 1131.

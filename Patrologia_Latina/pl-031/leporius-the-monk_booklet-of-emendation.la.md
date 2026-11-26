@@ -1,17 +1,17 @@
 ---
-id: pl.031.6392
-sigla: pl.31.booklet-of-emendation
+id: pl.031.6392.la
+work: pl.031.6392
 title: "Booklet of Emendation"
-work: "Booklet of Emendation"
 creator: "Leporius the Monk"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 31"
+authority-type: father
+edition: "PL 31"
 columns: "31"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6392.xml)"
 status: current
-anchors: "sigla.reference — {#pl.31.colN}"
+anchors: "migne-column — {#pl.31.colN}"
 ---
 
 # Booklet of Emendation
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.31.colN}"
 **Author**: Leporius the Monk  
 **Series**: PL 31  
 **Columns**: 31  
-
 [31] {#pl.31.31}
 Libellus emendationis
 LEPORII PRESBYTERI LIBELLUS EMENDATIONIS, SIVE SATISFACTIONIS, Confessionem fidei catholicae continens de mysterio incarnationis Christi, cum erroris pristini detestatione, AD EPISCOPOS GALLIAE.
@@ -76,5 +75,5 @@ Florentius episcopus 20 Hipponiensium Diarritorum oblato nobis a Leporio libello
 Secundus episcopus ecclesiae Aquensis, sive 21 Megarmitanae, oblato nobis a Leporio libello subscripsi.
 
 
-[31] {#pl.31.31}
+[31] {#pl.31.31.2}
 Scripserat Sirmondus Cyllenium et Quillenium: emendari necesse fuit, quia neutrum nomen in Galliis usitatum erat; frequens vero Cilinii; nam et Cilinia mater S. Remigii, et Cilinia virgo Meldensis in Martyrologii notis memoratur. [GARNER.] tom. I Marii Mercat. pag. 230. Totus hic locus ad ista usque verba; Stupenda sit gratulatio, refertur a Cassiano lib. I de Incarn. cap. 4, ubi nota postremorum verborum variantem lectionem: et haec eadem ab animo potuisse rejicere, mihi stupenda gratulatio. [GARN.] ibid. Garnerius legit, a patribus meis, consacerdotibus et fratribus vestris, etc. Herivallensis codex, inquit, mendose habebat; atque ab omnibus meis consacerdotibus et fratribus vestris, etc. Obvia fuit correctio: cum monachus episcopos alloqueretur, et de episcopis itidem sermonem faceret. [BAUN.] Garnerius legit, sed quid aliud fieri poterat? [BAUN.] Garnerius legit, Clamaverunt, fateor, o domini mei, quidam fratres, etc. [ID.] Garnerius legit, Tametsi Christum filium Dei, tunc etiam natum de sancta Maria non negaremus, sicut ipsi recordamini: sed minime, etc. [ID.] Garnerius legit, Credo plane Deum hoc unum non posse, etc. [ID.] Locum hunc exscripsit Cassianus ad ista usque verba: Misericorditer naturae mixtus est humanae. Ubi nota variantes lectiones: quasi in inferiora se Deus agere videatur, et pro uno filio Deo, et qui sibi ante saecula natus ex Patre est, nobis a tempore, etc., semper pro fidei, etc., sicut se ipsum totum novit infundere, etc., conflatili quodammodo genere. [GARN.] Hunc locum laudarunt Cassianus, Joannes secundus in Ep. ad Avienum, Facundus Hermianensis, lib. I, cap. 4, non tamen omnes aeque prolixe. Primam tantum sententiam Joannes secundus: Cassianus ad haec verba, plenitudinis, atque virtutis: Facundus ad ista tantum, nuncupetur, et vere sit. [ID.] Garnerius legit, vicissim idem ipse homo. [BAUN.] Et hic etiam locus a Cassiano prolatus est ad ista usque verba, ex virtute Dei. [GARN.] Garnerius legit, pertimescimus dicere ex homine natum Deum et secundum hominem, etc. [BAUN.] Forte legendum, omne quod accepit. [BAUN.]--Mallem equidem, nomen quod accepit. Retinendum enim nomen satis innuit Apostoli locus proxime sequens. Nullus probabilis sensus extundi potest: quocirca legendum haud dubie, Fit quidem homo, ut observavit Garnerius. [BAUN.] Propter hanc sententiam, atque praecedentem aliam, Leporius accusatus est gratiae divinae negatae, nimiaeque liberi arbitrii laudis, atque societatis cum Pelagianis. [GARN.] Caute legendus hic locus; quamquam nonnulli patres, et tres quidem magni nominis, relictum a divinitate corpus, triduo quo jacuit in sepulcro, opinati sint, Epiphanius Haeres. 20 et 60. Hilarius can. 53 in Matth. Ambrosius in tractatu de symbolo cap. 13. [GARN.] Garnerius legit, aut in lectione, aut in exhortatione. [BAUN.] Haec subscriptio, quae omnium postrema erat in editione Sirmondi, rectius posita videtur hoc loco in Supplemento Conciliorum Galliae. [ID.] Victor Vitensis Hist. persec. Vand. lib. I, cap. 3, hanc urbem Hipporegium vocat. Hinc Wesselingius in notis ad Vet. Roman. Itiner. pag. 20 suspicatur hic legendum Hipporeiensis. Solinus in Polyhist. cap. 30: Hipponem, Regium postea dictum, item HIPPONEM alterum, de interfluente freto, DIARRHITON nuncupatum nobilissima oppida equites Graeci condiderunt. De hac urbe plura erudite observat Ruinartius ad Notit. Afric. procens. pag. 219. Garn. legit. Magarmelitanae.

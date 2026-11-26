@@ -1,17 +1,17 @@
 ---
-id: pl.096.4566
-sigla: pl.96.poem
+id: pl.096.4566.la
+work: pl.096.4566
 title: "Poem"
-work: "Poem"
 creator: "Ethelwulf"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 96"
+authority-type: father
+edition: "PL 96"
 columns: "96"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4566.xml)"
 status: current
-anchors: "sigla.reference — {#pl.96.colN}"
+anchors: "migne-column — {#pl.96.colN}"
 ---
 
 # Poem
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.96.colN}"
 **Author**: Ethelwulf  
 **Series**: PL 96  
 **Columns**: 96  
-
 [96] {#pl.96.96}
 Carmen
 INCIPIT CARMEN.
@@ -197,5 +196,5 @@ Haec lupus, alte Pater, stolido de pectore clarus Carmina composuit, corpore men
 Explicit liber Ethelvolfi Lindisfarnensis Ecclesiae monachi, de abbatibus et miraculis ejusdem Ecclesiae.
 
 
-[96] {#pl.96.96}
+[96] {#pl.96.96.2}
 Vides hoc loco presbyteri nomen adjici vocabulo summi sacerdotis; nove; an legendum episcopo? Aldfridum hunc vocat Beda, distinguendum ab Alchfrido fratre, ut probavi in Elogio sancti Cuthburgae ad annum 724. Aldfridus obiit anno DCCV. Horret appellatur in lemmate: Osredum vocat Willelmus Malmesburiensis in lib. I De Regibus Anglorum cap. 3, « qui annis XI regnum inumbrans, turpemque vitam sanctimonialium strupris exagitans, tandem cognatorum insidiis caesus est. » Hinc factum est ut saeculares viri et feminae complures monasteria construerent, atque in ea reciperent sese, non sine infamia saecularis ac probrosae vitae, ut testatur Beda in epistola ad Egbertum episcopum Eboracensem. Fuit is Lindisfarnensis episcopus post Eadbertum Cuthberti successorem, mortuus anno DCCXXI. Id est insulam sanctam seu Lindisfarnensem, quae « bis quotidie accedente aestu Oceani fit insula, bis renudatis littoribus contigua terrae redditur, » inquit Beda in libro de Vita sancti Cuthberti cap. 17. Hinc patet Egbertum hunc, cujus Elogium retuli ad annum 729, fuisse episcopum, tametsi nulli Ecclesiae (quod sciam) addictum: qua de re olim dubitaveram. Manebat tum in monasterio quod lingua Scottorum Rathmelsigi appellatur, anno DCCXXIII translatus ad Hiiense, ubi mortuus est anno DCCXXIX. Ultanus hic alius est ab Ultano sancti Fursei fratre, itidem Hiberno, ex dictis: de quo actum est in Saeculo II, inscriptus Martyrologio Benedictino 8 Augusti. Unde constat haec dies? Id est in patena, ut infra cap. 20, vers. 53. Id est pateras. Sic Egwinus rex, teste Beda in Historiae lib. II, cap. 16, « in locis ubi fontes lucidos juxta publicos viarum transitus conspexit, ibi ob refrigerium viantium, erectis stipitibus, aereos caucos suspendi juberet. » Vide supra cap. 14. Vide supra cap 4 et 6. Sic monasteriorum praeceptores appellabant; sic Colcu lector vocatur ab Alcuino in epistola 18 inter Hibernicas. Iglacum laudat Pitseus ad annum DCCXL, eique tribuit librum unum de Vita Sigwini abbatis. Iglatii nomen habetur in Martyrologio Benedictino 23 Julii, ex mero arbitrio.

@@ -1,17 +1,17 @@
 ---
-id: pl.033.6913
-sigla: pl.33.new-order-of-letters
+id: pl.033.6913.la
+work: pl.033.6913
 title: "New order of letters"
-work: "New order of letters"
 creator: "The Maurist Editors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 33"
+authority-type: father
+edition: "PL 33"
 columns: "33–1166"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6913.xml)"
 status: current
-anchors: "sigla.reference — {#pl.33.colN}"
+anchors: "migne-column — {#pl.33.colN}"
 ---
 
 # New order of letters
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.33.colN}"
 **Author**: The Maurist Editors  
 **Series**: PL 33  
 **Columns**: 33–1166  
-
 [33] {#pl.33.33}
 Epistolarum ordo novus
 S. AUGUSTINI EPISCOPI EPISTOLARUM ORDO NOVUS CUM ANTEA VULGATO COMPARATUS

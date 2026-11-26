@@ -1,17 +1,17 @@
 ---
-id: pl.170.2491
-sigla: pl.170.charters
+id: pl.170.2491.la
+work: pl.170.2491
 title: "Charters"
-work: "Charters"
 creator: "Various authors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 170"
+authority-type: father
+edition: "PL 170"
 columns: "170–1360A"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2491.xml)"
 status: current
-anchors: "sigla.reference — {#pl.170.colN}"
+anchors: "migne-column — {#pl.170.colN}"
 ---
 
 # Charters
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.170.colN}"
 **Author**: Various authors  
 **Series**: PL 170  
 **Columns**: 170–1360A  
-
 [170] {#pl.170.170}
 Chartae
 S. NORBERTI CHARTAE.

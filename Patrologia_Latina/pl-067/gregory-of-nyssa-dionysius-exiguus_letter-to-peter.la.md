@@ -1,17 +1,17 @@
 ---
-id: pl.067.5296
-sigla: pl.67.letter-to-peter
+id: pl.067.5296.la
+work: pl.067.5296
 title: "Letter to Peter"
-work: "Letter to Peter"
 creator: "Gregory of Nyssa; Dionysius Exiguus"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 67"
+authority-type: father
+edition: "PL 67"
 columns: "67"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5296.xml)"
 status: current
-anchors: "sigla.reference — {#pl.67.colN}"
+anchors: "migne-column — {#pl.67.colN}"
 ---
 
 # Letter to Peter
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.67.colN}"
 **Author**: Gregory of Nyssa; Dionysius Exiguus  
 **Series**: PL 67  
 **Columns**: 67  
-
 [67] {#pl.67.67}
 Epistola ad Petrum
 SANCTI GREGORII EPISCOPI AD FRATREM SUUM PETRUM PRESBYTERUM, DE IMAGINE, ID EST DE HOMINIS CONDITIONE, QUAE A FRATRE EORUM SANCTO BASILIO EPISCOPO IN HEXAEMERON SUNT OMISSA.

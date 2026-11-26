@@ -1,17 +1,17 @@
 ---
-id: pg.086.2958
-sigla: pg.86.leontius-of-byzantium-leontius-byzantinus-seu-jerosolymitanu
+id: pg.086.2958.grc
+work: pg.086.2958
 title: "Leontius of Byzantium (Leontius Byzantinus seu Jerosolymitanus)"
-work: "Leontius of Byzantium (Leontius Byzantinus seu Jerosolymitanus)"
 creator: "Leontius of Byzantium"
 language: grc
 original-language: yes
-authority-type: patristic
-volume: "PG 86"
+authority-type: father
+edition: "PG 86"
 columns: "1185–1193"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Graeca (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pg/2958.xml)"
 status: current
-anchors: "sigla.reference — {#pg.86.colN}"
+anchors: "migne-column — {#pg.86.colN}"
 ---
 
 # Leontius of Byzantium (Leontius Byzantinus seu Jerosolymitanus)
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pg.86.colN}"
 **Author**: Leontius of Byzantium  
 **Series**: PG 86  
 **Columns**: 1185–1193  
-
 [1185] {#pg.86.1185}
 σει τὰ πράγματα, οὐ φωνὴν ἀφιέντα, ἀλλὰ τοιαῦτα φανέντα, οἷα παρ' ἡμῶν ἐπράχθησαν.
 
@@ -31,7 +30,7 @@ anchors: "sigla.reference — {#pg.86.colN}"
 ### CAP. LXXI.
 
 ### ΚΕΦΑΛ. ΟΑ'.
-Ὁ σοβαρὸς καὶ ὑπέροφρυς ἄνθρωπος, μὴ ὡς ταῦρος ὑψίκερως ἐπαιρέσθω, ἀλλ' ἐννοείτω τῆς σαρκὸς τὴν ὑπόστασιν, καὶ παυέτω τῆς καρδίας τὴν ἔπαρσιν. Εἰ γὰρ καὶ γέγονεν ἄρχων ἐπὶ γῆς, μὴ  ἀγνοείτω ὑπάρχων ἐκ τῆς γῆς, ἀπὸ χοὸς ἐπὶ θρόνον ἀναβαίνων, καὶ εἰς αὐτὸν μετὰ χρόνον καταβαίνων.
+Ὁ σοβαρὸς καὶ ὑπέροφρυς ἄνθρωπος, μὴ ὡς ταῦρος ὑψίκερως ἐπαιρέσθω, ἀλλ' ἐννοείτω τῆς σαρκὸς τὴν ὑπόστασιν, καὶ παυέτω τῆς καρδίας τὴν ἔπαρσιν. Εἰ γὰρ καὶ γέγονεν ἄρχων ἐπὶ γῆς, μὴ ἀγνοείτω ὑπάρχων ἐκ τῆς γῆς, ἀπὸ χοὸς ἐπὶ θρόνον ἀναβαίνων, καὶ εἰς αὐτὸν μετὰ χρόνον καταβαίνων.
 
 ### CAP. LXXII.
 

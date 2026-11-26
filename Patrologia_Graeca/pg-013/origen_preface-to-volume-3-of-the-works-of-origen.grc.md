@@ -1,17 +1,17 @@
 ---
-id: pg.013.224
-sigla: pg.13.preface-to-volume-3-of-the-works-of-origen
+id: pg.013.224.grc
+work: pg.013.224
 title: "Preface to Volume 3 of the Works of Origen"
-work: "Preface to Volume 3 of the Works of Origen"
 creator: "Origen"
 language: grc
 original-language: yes
-authority-type: patristic
-volume: "PG 13"
+authority-type: father
+edition: "PG 13"
 columns: "5–17"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Graeca (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pg/224.xml)"
 status: current
-anchors: "sigla.reference — {#pg.13.colN}"
+anchors: "migne-column — {#pg.13.colN}"
 ---
 
 # Preface to Volume 3 of the Works of Origen
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pg.13.colN}"
 **Author**: Origen  
 **Series**: PG 13  
 **Columns**: 5–17  
-
 [5] {#pg.13.5}
 
 

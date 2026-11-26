@@ -1,17 +1,17 @@
 ---
-id: pl.188.6110
-sigla: pl.188.rule-of-the-military-order-of-aviz
+id: pl.188.6110.la
+work: pl.188.6110
 title: "Rule of the Military Order of Aviz"
-work: "Rule of the Military Order of Aviz"
 creator: "John Cirita"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 188"
+authority-type: father
+edition: "PL 188"
 columns: "188–1672C"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6110.xml)"
 status: current
-anchors: "sigla.reference — {#pl.188.colN}"
+anchors: "migne-column — {#pl.188.colN}"
 ---
 
 # Rule of the Military Order of Aviz
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.188.colN}"
 **Author**: John Cirita  
 **Series**: PL 188  
 **Columns**: 188–1672C  
-
 [188] {#pl.188.188}
 Regula ordinis militaris Avisii
 REGULA ORDINIS MILITARIS AVISII A. B. Joanne CIRITA edita.( Fasciculus SS. Cisterc., p. 273.)

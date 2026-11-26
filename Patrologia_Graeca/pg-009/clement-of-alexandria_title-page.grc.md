@@ -1,17 +1,17 @@
 ---
-id: pg.009.122
-sigla: pg.9.title-page
+id: pg.009.122.grc
+work: pg.009.122
 title: "Title Page"
-work: "Title Page"
 creator: "Clement of Alexandria"
 language: grc
 original-language: yes
-authority-type: patristic
-volume: "PG 9"
+authority-type: father
+edition: "PG 9"
 columns: "5"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Graeca (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pg/122.xml)"
 status: current
-anchors: "sigla.reference — {#pg.9.colN}"
+anchors: "migne-column — {#pg.9.colN}"
 ---
 
 # Title Page
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pg.9.colN}"
 **Author**: Clement of Alexandria  
 **Series**: PG 9  
 **Columns**: 5  
-
 [5] {#pg.9.5}
 
 ### [...]ΚΛΗΜΕΝΤΟΣ ΤΟΥ ΑΛΕΞΑΝΔΡΕΩΣ ΤΑ ΕΥΡΙΣΚΟΜΕΝΑ ΠΑΝΤΑ.

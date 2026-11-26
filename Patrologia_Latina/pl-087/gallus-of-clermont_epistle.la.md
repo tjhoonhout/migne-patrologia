@@ -1,17 +1,17 @@
 ---
-id: pl.087.5025
-sigla: pl.87.epistle
+id: pl.087.5025.la
+work: pl.087.5025
 title: "Epistle"
-work: "Epistle"
 creator: "Gallus of Clermont"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 87"
+authority-type: father
+edition: "PL 87"
 columns: "87"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5025.xml)"
 status: current
-anchors: "sigla.reference — {#pl.87.colN}"
+anchors: "migne-column — {#pl.87.colN}"
 ---
 
 # Epistle
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.87.colN}"
 **Author**: Gallus of Clermont  
 **Series**: PL 87  
 **Columns**: 87  
-
 [87] {#pl.87.87}
 Epistola
 EPISTOLA SANCTI GALLI AD SANCTUM DESIDERIUM.

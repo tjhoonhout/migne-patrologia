@@ -1,25 +1,24 @@
 ---
-id: pl.165.6740
-sigla: pl.165.index-of-homilies-and-sermons
+id: pl.165.6740.la
+work: pl.165.6740
 title: "Index of homilies and sermons"
-work: "Index of homilies and sermons"
 creator: "Marchesius, Franciscus Aelius"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 165"
-columns: "165–0747A"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 165"
+columns: "165–747A"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6740.xml)"
 status: current
-anchors: "sigla.reference — {#pl.165.colN}"
+anchors: "migne-column — {#pl.165.colN}"
 ---
 
 # Index of homilies and sermons
 
 **Author**: Marchesius, Franciscus Aelius  
 **Series**: PL 165  
-**Columns**: 165–0747A  
-
+**Columns**: 165–747A  
 [165] {#pl.165.165}
 Index homiliarum et sermonum
 INDEX HOMILIARUM ET SERMONUM S. BRUNONIS EPISCOPI Secundum editionem Marchesii, cui concordat codex Signinus, iis exceptis quae in principio et fine codicis desunt.
@@ -27,10 +26,10 @@ INDEX HOMILIARUM ET SERMONUM S. BRUNONIS EPISCOPI Secundum editionem Marchesii, 
 Sermones inediti S. Brunonis episcopi.
 
 
-[0747] {#pl.165.0747}
+[747] {#pl.165.747}
 SERMO I.-- In Epiphania Domini.
 
 
-[0747A] {#pl.165.0747a}
+[747A] {#pl.165.747a}
 SERMO II.-- In Purificatione beatae Mariae Virginis.
 SERMO III.-- In natali unius martyris. Inc.: Ad aedificationem fidelium spectat, fratres charissimi, extremus evangelicae lectionis versiculus, etc. Des.: Ad patriam perpetuae vitae gaudiis in coelis fruemur cum angelis, etc. Humani generis conditor et redemptor Dominus, etc. Circumcidite corda vestra, et non corpora vestra. Insuper et ipse Dominus erat in eis qui eorum semini incrementa dabat. Siquidem in tali gaudio moeror et tristitia esse non potest.

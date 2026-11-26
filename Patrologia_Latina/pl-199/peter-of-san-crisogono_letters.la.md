@@ -1,17 +1,17 @@
 ---
-id: pl.199.7616
-sigla: pl.199.letters
+id: pl.199.7616.la
+work: pl.199.7616
 title: "Letters"
-work: "Letters"
 creator: "Peter of San Crisogono"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 199"
+authority-type: father
+edition: "PL 199"
 columns: "199–1124C"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7616.xml)"
 status: current
-anchors: "sigla.reference — {#pl.199.colN}"
+anchors: "migne-column — {#pl.199.colN}"
 ---
 
 # Letters
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.199.colN}"
 **Author**: Peter of San Crisogono  
 **Series**: PL 199  
 **Columns**: 199–1124C  
-
 [199] {#pl.199.199}
 Epistolae
 PETRI S. CHRYSOGONI EPISTOLAE.

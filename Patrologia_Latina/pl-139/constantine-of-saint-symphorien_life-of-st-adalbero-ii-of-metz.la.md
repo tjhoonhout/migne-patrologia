@@ -1,17 +1,17 @@
 ---
-id: pl.139.3716
-sigla: pl.139.life-of-st-adalbero-ii-of-metz
+id: pl.139.3716.la
+work: pl.139.3716
 title: "Life of St. Adalbero II of Metz"
-work: "Life of St. Adalbero II of Metz"
 creator: "Constantine of Saint-Symphorien"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 139"
+authority-type: father
+edition: "PL 139"
 columns: "139"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3716.xml)"
 status: current
-anchors: "sigla.reference — {#pl.139.colN}"
+anchors: "migne-column — {#pl.139.colN}"
 ---
 
 # Life of St. Adalbero II of Metz
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.139.colN}"
 **Author**: Constantine of Saint-Symphorien  
 **Series**: PL 139  
 **Columns**: 139  
-
 [139] {#pl.139.139}
 Vita S. Adalberonis II Metensis
 VITA ADALBERONIS II METENSIS EPISCOPI AUCTORE CONSTANTINO ABBATE. (Edidit PERTZ, Monumenta Germaniae historica, Script. tom. IV, pag. 658.)
@@ -188,5 +187,5 @@ Lector, fige gradum, qui voto tendis in altum, Istic et caute scribta notando le
 VERBA LIBRI: Cum juvenis splendens fueram, mutuatus adibam Coenobium sanctum celso Nabore sacratum, In quo praeclari multa et virtute probati Insignesque viri desudant laude perhenni; In quo pax radiat magna et sapientia regnat. Moribus et sanctis concordia fulget in illis. Illuc cum veni, felicem me reputavi; Namque capite et cauda portavi tergora nuda, Undique nudus eram; sed mox vestitus abibam. Non te sicut me decoratum credo, Lucane, Nec te Constantinus habens vestivit honore Ut me Cuonradus 134 , qui sit semper benedictus; Cujus sic studiis signis fulgesco novellis, Margine deque meo nunc plura problemata pango; Quae quicumque legis, dic: Vivant semper in altis Sancto Nabori famulantes sorte perhenni. O quicumque libens versus aspexeris istos Undique et adpositos, utiles, et jure legendos, Dic: Cuonrado 135 sit vita salusque misello.
 
 
-[139] {#pl.139.139}
+[139] {#pl.139.139.2}
 C. 26 praedecessores suos Fingenium et Siriaudum nominat. C. 8. C. 14.--Praeterea se tacente alios de elemosynis loqui jubet. C. 26. C. 31. C. 22. C. 36. Qui a. 1008. obiit. C. 27 arida jam utriusque membra dicit. Quo anno obierit, non constat. C. 27. C. 15. V. ea infra typis edita (Patrologiae t. CXL) . V. Gall. Christ. XIII, p. 846, ubi usque ad a. 1046 vixisse dicitur. Rivet Hist. litter. VII, p. 248, nescio quo testimonio nisus, eum 10 Sept. 1024 obiisse dicit. Incipit vita beati Adelberonis episcopi. Igitur Adelbero 2. 3. Fratris Friderici filius. ita 1. 2. 3. ita 1. nobilumum corr. nobilissimum 2 linea 3. I. e. Gorzienses. nobillimus 2. 3. DCCCC 1. 2. addito in 2. atramento fusco: LXXXIIII. locus erasus in 1. numerus atramento fusco additus in 2. nec sine s. 2. 3. Rex ibi 20 Oct. erat; Böhmer Reg. N. 625. et virginum ac 2. 3. resonant 2. 3. sacrum 3. I. e. irae. Vir 2. 3. omnia omnibus 2. 3. e. n. 3. deest 2. 3. d. et 3. devotissimis 3. praeparet 2. Johannes XVI annis 985-996 sedit. opere post corr. operi 2. Pays de Blois prope S. Mihiel ad Mosam. Epinal; cf. Sigeberti Vitam Deoderici c. 12. recipiens 2. 3. LXX. 3. pualeret 1. adjectionis 2. 3. utilitatis corr. uilitatis 1. uilitatis 2. 3. praedicantes corr. enarrantes 2. vivo 1. 2. divino corr. divo 3. Cf. Thietmar. VI. 21. SS. III. p. 113. nefas dictu 2. 3. m. o. e. 2. 3. girbergia corr. gibergia 1. matthildis 2. conradis 1. rex 1. 2. 3. scis 3. mossellamque 2. Wormatiensis tunc Burchardus, Argentinensis Werinharius erat. vualterus 2. 3. notgerus 2. 3. I. e. Wirziburgensis. patria propria 2. 3. uexaniae 3. vachantis 3. ita 1. 2. 3. servum 2. 3. pontifex 2. fontifex 3. insaniebat corr. insanibat 1. insanibat corr. insaniebat 2. famliae 1. ucina 1. Lantfrocourt ad Saliam. everelinus 1. everelinus corr. everelmus 2. everelmus 3. Vendoeuvre. est s. 3 sanctis 2. 3. deus filius dei 2. 3. executo 3. b. r. 2. 3. restruendarum 2. 3. matrimonio 3. reservare 2. 3. hunc 3. deest 3. praeferenda 3. sancti 2. 3. Interula, camisia. thesauri 3. memoriam 2. 3. consummatus 2. consummatur corr. consummatus 3. pertransiit corr. transiit 1. pertransiit 2. 3. statuo 3. deest 2. 3. Exemplum memorabile pecuniae loco militiae imperatori praestitae; v. Chuonradi II capitulum de ostandiciis Leg. t. II, 38 ** cap. 2, cum glossa. restitere 2. 3. Sciebatque 2. 3. quidpiam 2. 3. Siriaudus obiit a. 1004. Mosellam; S. Symphorianus in dextra fluvii situs erat, S. Martini monasterium in sinistra. transmigravit 3. patria 3. dominus 2. 3. Sedit a. 994-1008. Scribit de bellis Theoderici II episcopi et Heinrici ducis fratrum contra Heinricum regem et Megingaudum Trevirensem archiepiscopum et Theodoricum ducem a. 1009-1012. gestis et nonnisi a. 1017 plane compositis. secreto 1. intollerabilis altero 1 eraso 2. post amplius vocabulum erasum 2. Nomeny ad Saliam. nocte 1. 2. 3. discipulorum brachiis 2. 3. intoller. 2 sanctimonalium 2. sibi semper 3. mamona 3. deest 3. m. i. 2. 3. dereliquit 1. post a in 1 2. spatium vacuum relictum. deest 2. 3. diei 2. 3. abs. an. 3. d. sanctoque 2. 3. aepletius 2. 3. se s. 2. 3. loci post corr. loco 2. add. sed delevit eum 2. DCCCC. . . . . VII. Kl. 1. harum vocum loco spatium relictum est 1. harum vocum loco spatium relictum est 1. harum vocum loco spatium relictum est 1. saeculorum 2. cinis c. Espice c. vocabulum deest. κουωνραδουμ codex. expnrbdxs codex. Κουωνραδω cod.

@@ -1,17 +1,17 @@
 ---
-id: pl.116.3878
-sigla: pl.116.confession-of-ebbo
+id: pl.116.3878.la
+work: pl.116.3878
 title: "Confession of Ebbo"
-work: "Confession of Ebbo"
 creator: "Ebbo of Reims"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 116"
+authority-type: father
+edition: "PL 116"
 columns: "116"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3878.xml)"
 status: current
-anchors: "sigla.reference — {#pl.116.colN}"
+anchors: "migne-column — {#pl.116.colN}"
 ---
 
 # Confession of Ebbo
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.116.colN}"
 **Author**: Ebbo of Reims  
 **Series**: PL 116  
 **Columns**: 116  
-
 [116] {#pl.116.116}
 Confessio Ebbonis
 CONFESSIO EBBONIS.(Apud Flodoardum, ibid.)

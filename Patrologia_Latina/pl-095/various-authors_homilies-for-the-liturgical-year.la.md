@@ -1,17 +1,17 @@
 ---
-id: pl.095.2576
-sigla: pl.95.homilies-for-the-liturgical-year
+id: pl.095.2576.la
+work: pl.095.2576
 title: "Homilies for the Liturgical Year"
-work: "Homilies for the Liturgical Year"
 creator: "Various authors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 95"
+authority-type: father
+edition: "PL 95"
 columns: "95"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2576.xml)"
 status: current
-anchors: "sigla.reference — {#pl.95.colN}"
+anchors: "migne-column — {#pl.95.colN}"
 ---
 
 # Homilies for the Liturgical Year
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.95.colN}"
 **Author**: Various authors  
 **Series**: PL 95  
 **Columns**: 95  
-
 [95] {#pl.95.95}
 Homiliae de tempore
 INCIPIUNT HOMILIAE DE TEMPORE.
@@ -1505,5 +1504,5 @@ In illo tempore, ingressus Jesus perambulabat Hiericho. Et ecce vir nomine Zacha
 Quae impossibilia sunt apud homines, possibilia sunt apud Deum (Luc. XVIII) . Ecce enim camelus deposita gibbi sarcina, per foramen acus transit, etc. Reliqua vide tomo ut supra, col. 439.
 
 
-[95] {#pl.95.95}
+[95] {#pl.95.95.2}
 Hanc homiliam, ut perbrevem, hic integram sistimus. [EDIT.] Melius rependit, ut infra, col. 1433 D. [EDIT.]

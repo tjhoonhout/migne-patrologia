@@ -1,17 +1,17 @@
 ---
-id: pl.095.6618
-sigla: pl.95.admonition-on-the-problems
+id: pl.095.6618.la
+work: pl.095.6618
 title: "Admonition on the Problems"
-work: "Admonition on the Problems"
 creator: "Angelo Mai"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 95"
+authority-type: father
+edition: "PL 95"
 columns: "95"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6618.xml)"
 status: current
-anchors: "sigla.reference — {#pl.95.colN}"
+anchors: "migne-column — {#pl.95.colN}"
 ---
 
 # Admonition on the Problems
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.95.colN}"
 **Author**: Angelo Mai  
 **Series**: PL 95  
 **Columns**: 95  
-
 [95] {#pl.95.95}
 Monitum
 MONITUM IN OPUSCULUM SUBSEQUENS.(Ex Maio, Spicil. Rom., tom. V.)

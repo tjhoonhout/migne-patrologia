@@ -1,17 +1,17 @@
 ---
-id: pl.163.8755
-sigla: pl.163.preliminary-observations
+id: pl.163.8755.la
+work: pl.163.8755
 title: "Preliminary Observations"
-work: "Preliminary Observations"
 creator: "Georg Waitz"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 163"
+authority-type: father
+edition: "PL 163"
 columns: "163"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/8755.xml)"
 status: current
-anchors: "sigla.reference — {#pl.163.colN}"
+anchors: "migne-column — {#pl.163.colN}"
 ---
 
 # Preliminary Observations
@@ -19,14 +19,13 @@ anchors: "sigla.reference — {#pl.163.colN}"
 **Author**: Georg Waitz  
 **Series**: PL 163  
 **Columns**: 163  
-
 [163] {#pl.163.163}
 Observationes praeviae
 OBSERVATIONES PRAEVIAE
 Metensis episcopatus cis Alpes primus res ab antistitibus gestas vidit descriptas Paulo Diacono, dum in aula Caroli Magni versabatur, ab Angelramno permoto, ut hanc sedem episcopis ex Caroli stirpe oriundis claram narratione quamvis brevi illustraret 1 . Quem per quatuor fere saecula neminem secutum esse miramur, cum Metensi Ecclesiae coenobiisque in circuitu positis virorum doctorum et scribendi peritorum copia non deesset 2 . Saeculo undecimo incipiente Constantinus Adalberonis gesta 3 , medio Sigebertus Vitam primi Theoderici conscripsit 4 , sed saeculo demum duodecimo medio continua episcoporum historia suscepta est. Scriptoris nomen latet; neque dolendum est. Nam opus confecit aridum et jejunum, quo verae historiae nihil fere, traditionis ecclesiasticae fragmenta quaedam, fabularum vero atque errorum satis amplam segetem congessit. Brevissimo Pauli libello quaedam addere voluit, ideoque ex catalogo episcoporum, qualem Mon. SS. II, p. 268 ( Patr. t. XCV, c. 673) impressum vides 5 , annos sumpsit eosque cum serie quadam imperatorum et summorum pontificum comparavit, ita vero ut in his conjungendis ridiculos fere errores committeret 6 . Haud felicius traditione vulgari nonnunquam usus est; quae de Caroli Magni expeditione Hierosolymitana 7 , de sancti Udalrici visione refert 8 levissima sunt, neque ea lectori se commendabunt quae ultima Herimanni episcopi tempora (+ 1090) illustrare debent 9 . Haec fortasse ex Miraculis sancti Clementis hausta sunt; et ipse scriptor se hujus sancti Vitam conscripsisse profitetur 10 , quae hucusque, nisi fallor, inedita est. Fortunati 11 carmina, Arnulfi 12 , Theoderici 13 et Adalberonis 14 episcoporum Vitas vidit, sed exscribere noluit; Paulum vero nunc presso pede secutus est 15 , nunc sermone mutato res tamen ex ipsius libro hausisse 16 , praeterea Annales quosdam Metensis Ecclesiae breves adhibuisse videtur 17 , nec non Carolingorum genealogiam 18 et librum Caroli Magni Itinerarium dictum, quem ipse laudat 19 , in usus suos vertit; denique ex coaevorum relatione singula quaedam recepit 20 . Sed ne recentiori quidem tempore haec majoris sunt momenti. Nam non solum Theogerum episcopum, quem ipse fortasse viderat (+ 1120), praetermisit, sed etiam alia quae Stephani episcopi electionem praecedebant minus recte exposuit. Nihilominus sub hoc Stephano episcopo, qui ab anno 1120 usque ad annum 1163 sedem Metensem tenebat, librum scriptum esse, apertis verbis indicatur 21 . Non primos vero Stephani annos intelligendos esse, jam ex dictis verisimile fit. Certe Adalberonem primicerium Metensem archiepiscopum Treverensem constitutum novit noster 22 quod a. 1132 factum est. Contra de sancti Legontii translatione a. 1142 23 nihil dicit, ita ut fortasse inter hos annos illum scripsisse statui possit.
 
 
-[0577] {#pl.163.0577}
+[577] {#pl.163.577}
 Jam igitur eos valde a vero recessisse patet, qui Sigeberto Gemblacensi, viro doctissimo, scriptori gravissimo, qui a 1112 obiit, sive librum integrum sive partem ejus ascribere conati sunt 24 ; neque ii refutatione egent, qui alterum libri scriptorem a. 1095, alterum saec. XII vixisse statuerunt 25 . Unus est usque ad Stephani tempora libelli auctor, isque certe clericus Metensis auem ne inter praecipuos medii aevi scriptores referamus, quae attulimus vetant.
 Neque tamen labor ejus penitus est frustratus. Posteriori enim tempore continuatores accedebant, qui majore historiae fructu sequentes Metensis Ecclesiae episcopos memoriae commendabant. Breves quidem et hi in rebus exponendis; sed satius eas habent compertas, fabulis vanisque traditionibus abstinent idque solum student ut fidelem Metensis historiae conspectum exhibeant. Primus jam paulo post a 1180 opus aggressus est atque ad hunc usque annum, Bertramno episcopo vivo, quinque episcoporum acta per sexaginta annos recensuit, et ipse nonnunquam sive negligentia sive nimio Metensis Ecclesiae studio a vero recedens 26 , neque in temporibus indicandis satis accuratus, caeterum rerum, ut videtur, bene gnarus et in publicis episcoporum negotiis illustrandis maxime versatus.
 Altera continuatio Bertramni annos posteriores silentio praeteriit, sed ab a. 1212 usque ad a. 1260, initio brevius, postea fusius, de tribus hujus temporis antistitibus egit, summis eos laudibus prosecuta. Sermo est uberior quam in praecedentibus Chronici partibus, hinc inde tumidus et verbis inanibus implicatus. Aegre vero hac narratione careremus, quippe quae res contineat a nullo alio tam fideliter descriptas. Nam magna fontium penuria etiam his temporibus Metensis historia laborat.
@@ -39,11 +38,11 @@ Praesertim primam Chronici partem isti codices deformasse videntur; in verbis sc
 Medio aevo hoc Chronicon Metensis episcopatus fines vix est transgressum. Brevis de fundata sancti Joannis ecclesia narratio a Calmeto (I, Probb. p. 71) edita quaedam sive ex hoc libro sive ex communi fonte exscripsit 28 : Praeterea saec. XIV exeunte nova episcoporum Metensium historia condita est, usque ad annum 1376 continuata, cujus apographum Parisiis inter Baluzii collectiones (Armoire II, pag. 5. n. 2) vidi. Hujus operis fundamentum vetera Gesta facile agnoscas, plura vero sive addita sunt sive mutata 29 . Quod una cum altera eaque diversa continuatione usque ad eumdem annum 1376 deducta (cod. 3.) alio tempore eaendum erit.
 
 
-[0579] {#pl.163.0579}
+[579] {#pl.163.579}
 Gestorum partem primus Andreas Chesnius publici juris fecit. Probationibus enim historiae comitum Barrensium cap. 1 et 2. primae continuationis aliisque operibus alia fragmenta inseruit 30 . Codicem secutus est 1 vel ipsi similem. Postea Dacherius (Spicilegium VI, p. 643) Gestorum editionem curavit, ex codice 2 31 , sed falsas ejus lectiones novis erroribus auxit, quae ibi posteriori tempore correcta additave sunt 32 tanquam genuina imprimi fecit, ea vero temerarie omisit quae fabulosa nimisque falsa ipsi visa sunt. Neque altera Spicilegii editio a Barrio curata (II, p. 224) quidquam emendavit. Postea Calmetus (Hist. Lotharing. I, Probb.1 59, ed. 2, I, p. LXXII) majorem libri partem inde ab Angeramno episcopo, ubi Pauli liber desinit, in magnam rerum Lotharingicarum collectionem recepit, erroribus gravioribus hinc inde sublatis. Fragmenta quaedam etiam Bouqueti continuatores exhibuerunt (XI, p. 198. XIII, p. 642. XVIII, 677) . Ad quae jam haec nostra editio accedit, qua textum genuinum restitutum et adnotationibus necessariis esse illustratum, lectores benevoli agnoscent.
 Scripsi Gottingae post reditum ex curia prima Francofurtensi.
 GEORGIUS WAITZ.
 
 
-[163] {#pl.163.163}
+[163] {#pl.163.163.2}
 SS. II, p. 261. In Sancti Arnulfi monasterio quaedam de coenobii fundatione et rebus ab abbatibus gestis scripta sunt, quae Calmetus I, Probb. p. 545 sqq. edidit. Haec posteriori tempore, sed ex chartis antiquis, compilata esse videntur. Codex saec. XIV, XV scriptus nunc in bibliotheca civitatis Metensis N. G. 76 asservatur; v. Archiv. VIII, p. 457. SS. IV, p. 659. Ibidem, p. 462. Chronici lectiones cum codice a Frehero edito semper fere conveniunt. E. gr. Theodoricum II. (1006--1046) sub apostolicis Marino, Agapito, Octaviano (i. e. a. 942 --964) sedisse refert c. 48. Sed haec ubique fere falsissima sunt, quamvis annis recte indicandis operam quantulamcunque navasse videatur; cf. c. 1. Hos errores jam scriptor s. XIV notavit; v. infra n. 29. c. 29. c. 46. c. 50. c. 17: beato Clementi sunt transmissae, ut in secundo Vitae ipsius libello annotavimus. De Vitis sancti Clementis ineditis egerunt Calmet, Hist. de Lorraine I, p. XIV et (Tabouillot) Histoire de Metz I, p. 203. Cf. Hist. litter. XI, p. 127. In actis Sanctorum Bolland. hae nondum editae sunt. Praefat. c. 29. c. 46; cf. praef. c. 47. e. gr. c. 11. 37. cf. c. 13 sqq. 29. V. c. 37 de Stephano papa; c. 38 de Leone; c. 42 de pugna contra Northmannos commissa; c. 44 de Hungarorum invasione. Haec ad antiquos Annales referenda esse patet; neque tamen id reperi exemplar quod noster adhibuit. Cf. Ann. sancti Vincentii Me. anno 926, SS. III, p. 157. Annales Metenses saec. X. compilatos, SS. I, p. 314 sqq. non habuit. c. 26. c. 29. Hic liber hucusque omnibus ignotus fuisse videtur. Cf. Histoire de l' académie des inscriptions XXI, p. 138 sqq. c. 48: refert successio modernorum. c. 51: Qui quoniam adhuc vita floret et aetate viget, etc. c. 51.--Versus de Metio scripti nuper inventi in praefatione dicuntur; quod in Sigeberti tempora, ex quo haec sumpsisse videtur, cadere potest. V. veterem hujus rei notitiam ap. Calmet II, p. CCCXLVII. Cf. Hirsch de Sigeberto Gemblac. p. 348 sqq., qui haec satis refutavit. Neque annorum computatio neque res relatae cum Sigeberti Chronico conveniunt. Hist. liter. VI, p. 437. Rectius vero ibid., XI, p. 126; Tabouillot, II, p. 257. Cf. quae c. 1. 3. in notis monui. Cf. infra n. 32. Cf. c. 13. Haec narratio Chronici fons haberi nequit; addit enim plura a Pauli Diac. narratione, ex qua haec manarunt, prorsus aliena, quae Chronici auctor non omisisset si ad manus ea habuisset. Secunda Gestorum continuatione finita auctor ita pergit: Nota quod a principio libri usque ad Stephanum episcopum, qui creatus est episcopus Metensis a D. 1120, in annis videtur defectus; nescio si tanto tempore vacaverit, quia scribitur quod post mortem episcopi Hermanni per aliqua tempora vacabat Similiter a. 42. episcopo sancto Walone minus bene summi pontifices allegantur cum imperatoribus. Hic notare curavi, volens a Jacobo episcopo exclusive usque nunc ad Theodericum quintum inclusive chronicas perficere, ne scripturae posteriori error imputetur. -- Post Theodericum episcoporum in hoc apographo nomina addita sunt usque: LXXXVI illustris princeps Henricus de Bourbon. Histoire généalogique de la maison de Bar-le-Duc . . . par André Duchesne (Paris 1531, fol.) Preuves p. 15, 16. Ipse hunc indicat: Episcoporum Mettensium chronicon ms. V. Cl. Raimundo Formentino domus Sorbonicae socio pererudito acceptum ferimus. Haec manui H. Valesii deberi Dacherius monet. Adjumento, inquit, mihi quoque fuerunt correctiones a viro cl. Hadriano Valesio adhibitae, qui chronicon illud antequam in manus meas incidisset jam legerat.

@@ -1,17 +1,17 @@
 ---
-id: pl.058.1279
-sigla: pl.58.chronological-index
+id: pl.058.1279.la
+work: pl.058.1279
 title: "Chronological index"
-work: "Chronological index"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 58"
+authority-type: father
+edition: "PL 58"
 columns: "58"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1279.xml)"
 status: current
-anchors: "sigla.reference — {#pl.58.colN}"
+anchors: "migne-column — {#pl.58.colN}"
 ---
 
 # Chronological index
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.58.colN}"
 **Author**: Uncertain author  
 **Series**: PL 58  
 **Columns**: 58  
-
 [58] {#pl.58.58}
 Index chronologicus
 INDEX CHRONOLOGICUS PERSECUTIONIS VANDALICAE.
@@ -137,5 +136,5 @@ Anno 535. Bonifacius episcopus Carthaginensis e vivis excessit, cui Reparatus su
 Agapetus post Joannis obitum Romanae Ecclesiae praeficitur, qui Reparato et Africae episcopis de restituta Ecclesiae libertate gratulatur. Justinianus quoque multa in gratiam Ecclesiae et populorum Africae constituit.
 
 
-[58] {#pl.58.58}
+[58] {#pl.58.58.2}
 Cujus opera cum appendicibus excusa sunt ab hujus tomi col. 125 ad col. 430. [EDIT]. These indexes refer only to the works of Victor Vitensis on columns 125 to 434 of this volume.

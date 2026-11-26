@@ -1,17 +1,17 @@
 ---
-id: pl.058.5721
-sigla: pl.58.letters
+id: pl.058.5721.la
+work: pl.058.5721
 title: "Letters"
-work: "Letters"
 creator: "Pope Hilarius"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 58"
+authority-type: father
+edition: "PL 58"
 columns: "58"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5721.xml)"
 status: current
-anchors: "sigla.reference — {#pl.58.colN}"
+anchors: "migne-column — {#pl.58.colN}"
 ---
 
 # Letters
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.58.colN}"
 **Author**: Pope Hilarius  
 **Series**: PL 58  
 **Columns**: 58  
-
 [58] {#pl.58.58}
 Epistolae
 EPISTOLAE HILARI PAPAE.
@@ -28,7 +27,7 @@ EPISTOLAE HILARI PAPAE.
 1 EPISTOLA HILARI DIACONI SACRAE ROMANAE ECCLESIAE, ET SANCTI LEONIS PAPAE LEGATI, AD PULCHERIAM AUGUSTAM. De Ephesino conciliabulo, factionibus Dioscori, et fuga sua.
 
 
-[0011D] {#pl.58.0011d}
+[11D] {#pl.58.11d}
 Gloriosissimae et piissimae Pulcheriae Augustae Hilarius diaconus.
 Studium mihi fuisse, etc.
 ( Hanc epistolam, quae est XLVI inter Leoninas, exscriptam reperies Patrologiae nostrae tom. LIV, col. 837.)
@@ -37,34 +36,34 @@ Studium mihi fuisse, etc.
 EPISTOLA I. HILARI PAPAE AD EPISCOPOS TARRACONENSES. DE SYNODALI DECRETO.
 
 
-[0012D] {#pl.58.0012d}
+[12D] {#pl.58.12d}
 Flavio Basilisco et Herminerico viris clarissimis consulibus.
 I.
 Quoniam religiosus, sancto Spiritu congregante, conventus hortatur, ut 2 quaecunque pro disciplina ecclesiastica necessaria sunt, cura diligentiore tractemus: si placet, fratres, ea quae ad ordinationum tenorem pertinent, juxta divinae legis praecepta et Nicaenorum canonum constituta, ita adjuvante Domino in omne aevum mansura solidemus, ut nulli fas sit sine status sui periculo vel divinas constitutiones, vel apostolicae sedis decreta temerare: quia nos, qui potissimi sacerdotis administramus officia, talium transgressionum culpa respiciet, si in causis Dei desides fuerimus inventi: quia meminimus, quod timere debemus, qualiter comminetur Dominus negligentiae sacerdotum, siquidem reatu majore delinquit, qui potiori honore perfruitur: et graviora facit vitia peccatorum, sublimitas dignitatum.
 
 
-[0013A] {#pl.58.0013a}
+[13A] {#pl.58.13a}
 II.
 Cavendum ergo imprimis est, ne ad sacratos gradus, sicut gestis prioribus ante 3 praescriptum est, quisquam, qui uxorem non virginem duxit, aspiret. Repellendus est etiam quisque, qui in secundae uxoris nuptias contra apostolica praecepta convenit.
 
 
-[0013B] {#pl.58.0013b}
+[13B] {#pl.58.13b}
 III.
 Inscii quoque litterarum, necnon et aliqua membrorum damna perpessi, et hi qui ex poenitentibus sunt [ ex poenitentes sunt ], ad sacros ordines aspirare non audeant. Quisquis talium consecrator exstiterit, factum suum 4 dissolvet.
 IV.
 Sed et quod quis commisit illicite, aut a decessoribus suis invenit admissum, si proprium periculum vult vitare, damnabit: nos enim in nullo volumus severitatem ultionis exercere. Sed qui in causis Dei vel contumacia, vel in aliquo excessu deliquerit, aut ipse quod perperam fecit abolere noluerit: in se, quiquid in alium [ alio ] non resecarit [ resecuerit ], inveniet. Quod ut deinceps possit tenacius custodiri, si placet, sententias, causas et subscriptiones proprias omnes 5 commendate [ commodate ], ut synodali judicio auditus [ aditus ] claudatur illicitis [ illicitus ].
 
 
-[0013C] {#pl.58.0013c}
+[13C] {#pl.58.13c}
 Ab universis episcopis et presbyteris acclamatum est: Exaudi Christe, Hilaro vita: dictum est 6 sexies. Haec et confirmamus, et haec docemus dictum est octies. Haec tenenda sunt, haec servanda sunt: dictum est quinquies. Doctrinae vestrae gratias agimus: dictum est decies. Ista ut in perpetuum serventur, rogamus: dictum est quindecies. Ista per 7 sanctum Petrum, ut in perpetuum 8 serventur optamus: dictum est octies. Haec praesumptio nunquam fiat: dictum est decies. Qui haec violaverit, in se inveniet: dictum est septies. Et facto silentio, Hilarus episcopus dixit.
 
 
-[0014A] {#pl.58.0014a}
+[14A] {#pl.58.14a}
 V.
 Praeterea, fratres, nova et inaudita (sicut ad nos missis de Hispaniis epistolis, sub certa relatione pervenit) in quibusdam locis perversitatum semina subinde nascuntur. Denique nonnulli episcopatum, qui 9 non nisi meritis praecedentibus datur, non divinum munus, sed haereditarium putant esse compendium: et credunt, sicut res caducas atque mortales, ita sacerdotium, velut 10 11 legali [ legatorio ] aut testamentario jure, posse dimitti. Nam plerique sacerdotes in mortis confinio constituti, in locum suum feruntur alios designatis nominibus subrogare: ut scilicet non legitima exspectetur electio, sed defuncti gratificatio pro populi habeatur [ praebeatur ] assensu. Quod quam grave sit, aestimate, atque ideo, si placet, etiam hanc licentiam generaliter de ecclesiis auferamus, ne (quod turpe dictu est) homini quisquam putet deberi, quod Dei est.
 
 
-[0014B] {#pl.58.0014b}
+[14B] {#pl.58.14b}
 Ut, autem quod ad nos prolatum [ perlatum ] est, ad vestram etiam possit pervenire notitiam, Hispanorum fratrum et coepiscoporum nostrorum scripta legantur. Paulus notarius recitavit
 12 Additur in ms. Justelli: Et statutum est ne quid ultra hujusmodi a sacerdotibus praesumatur.
 
@@ -73,63 +72,63 @@ Ut, autem quod ad nos prolatum [ perlatum ] est, ad vestram etiam possit perveni
 De ordinatione episcopi per Silvanum Calaguritanum episcopum contra Patrum regulas et Nicaenos canones facta apud Romanum pontificem conqueruntur, eumque consulunt, quid in hoc casu facere, aut qua ratione abusibus ejusmodi occurrere debeant.
 
 
-[0014C] {#pl.58.0014c}
+[14C] {#pl.58.14c}
 Domino beatissimo, et apostolica reverentia a nobis in Christo colendo papae Hilaro, Ascanius episcopus; et universi episcopi Tarraconensis provinciae.
 15 Etiamsi nulla exstaret [ dictaret ] necessitas ecclesiasticae disciplinae, expetendum re vera nobis fuerat illud privilegium sedis vestrae, quo susceptis regni clavibus post resurrectionem Salvatoris, per totum orbem beatissimi Petri singularis praedicatio universorum illuminationi prospexit: cujus vicarii principatus sicut eminet, ita metuendus est ab omnibus, et amandus. Proinde nos Deum in vobis penitus adorantes, cui sine querela servitis, ad fidem recurrimus apostolico ore laudatam, inde responsa quaerentes, unde nihil errore, nihil praesumptione, sed pontificali totum deliberatione praecipitur.
 
 
-[0015A] {#pl.58.0015a}
+[15A] {#pl.58.15a}
 Cum haec ita se habeant, est tamen inter nos falsus frater, cujus praesumptionem sicut diutius tacere non licuit, ita et loqui futuri judicii necessitas imperavit. Silvanus quidam episcopus Calagurae in ultima parte nostrae provinciae constitutus, divinationes [ ordinationes ] sibi indebitas usurpando, humilitatem nostram ad hoc usque perduxit, ut contra ejus vanissimam superstitionem sedis vestrae unicum remedium flagitemus. Hic namque jam ante septem aut octo amplius annos, postponens Patrum regulas, et vestra instituta despiciens, nullis petentibus populis episcopum ordinavit: cujus praeproperum factum existimantes fraterna et pacifica posse admonitione sanari, profecit in pejus. Denique contra vetustatem canonum, contra synodi constituta, alterius fratris nostri presbyterum, spiritu tantum praesumptionis accensus, in eodem loco, qui illi fuerat destinatus, cui invito et repugnanti imposuerat manus, et qui nostro jam coetui fuerat aggregatus episcopum fecit. Hinc factum est, ut de ejus miserrima temeritate ad nos Caesaraugustanae urbis episcopus frater noster referret, cujus diligentia et sollicitudo admodum prospexerat, si in aliquo profuisset. Siquidem cunctis in vicinia positis episcopis, ne se schismatico adjungerent, frequentissime contradixit: sed obstinatione damnabili totum, quod erat illicitum, et quod nobis pudor est dicere, non erubuit solus ille committere.
 
 
-[0015C] {#pl.58.0015c}
+[15C] {#pl.58.15c}
 Proinde quia his praesumptionibus, quae unitatem dividunt, quae schisma faciunt, velociter debet occurri: quaesumus sedem vestram, ut quid super hac parte observare velitis, apostolicis affatibus instruamur: quatenus fraternitate collecta: prolatis in medium venerandae synodi constitutis, contra rebellionis spiritum vestra auctoritate subnixi, quid oporteat de ordinatore et de ordinato fieri, intelligere, Deo adjuvante, possimus. Erit profecto vester triumphus, si apostolatus vestri temporibus, quod sancti Petri cathedra obtinet, catholica audiat Ecclesia, si novella zizaniorum semina fuerint exstirpata. Et subscriptio. Orantem pro nobis sanctum apostolatum vestrum jugi aevo divina conservet aeternitas.
 
 ### EPISTOLA TARRACONENSIUM EPISCOPORUM AD HILARUM PAPAM.
 
 
-[0016A] {#pl.58.0016a}
+[16A] {#pl.58.16a}
 16 EPISTOLA TARRACONENSIUM EPISCOPORUM AD HILARUM PAPAM.
 
 
-[0016] {#pl.58.0016}
+[16] {#pl.58.16}
 Beatissimo, et apostolica reverentia a nobis in Christo colendo papae Hilaro, Ascanius et universi episcopi Tarraconensis provinciae.
 Quam curam apostolatus vester de provinciarum suarum sacerdotibus gerat, filio nostro illustri Vincentio provinciae nostrae, referente cognovimus: cujus impulsu votum nostrum in ausum scribendi prona devotione surrexit. Ergo provinciali litterario sermone debita coronae vestrae obsequia deferentes, his quaesumus, ut dignatione, qua caeteros, etiam humilitatem nostram in orationibus vestris in mente habere dignemini, beatissime et apostolica reverentia in Christo a nobis colende pater: illud specialius deprecantes, ut factum nostrum, quod tam voto pene omnis provinciae, quam exemplo vetustatis in notitiam vestram defertur, perpensis assertionibus nostris, roborare dignemini. Episcopus Barcinonensium civitatis sanctus Nundinarius sortem explevit conditionis humanae. Hic episcopo venerabili fratri nostro Irenaeo, quem ipse antea in dioecesi sua nobis volentibus constituerat, derelinquens ei, quod potuit habere paupertas, supremae voluntatis arbitrio, in locum suum ut substitueretur, optavit: sed defuncti judicium in ejus meritum non vacillat. Siquidem omnis clerus et plebs ejusdem civitatis, et optimi et plurimi provinciales, ut idem ejus locum observaret, a nobis speraverunt, dato consensu. Nos cogitantes defuncti judicium, et probantes ejus vitam, et eorum nobilitatem atque multitudinem, qui petebant, simul et utilitatem Ecclesiae memoratae, optimum duximus, ut tanto sacerdoti, qui ad divina migraverat, non minoris meriti substitueretur antistes, praesertim cum Ecclesia illius municipii, in qua ante fuerat ordinatus, semper hujus civitatis Ecclesiae fuisse dioecesis constet. Ergo suppliciter precamur apostolatum vestrum, ut humilitatis nostrae decretum, quod juste a nobis videtur factum, vestra auctoritate firmetis. Jamdudum sane questi fueramus litteris nostris de praesumptione Silvani episcopi: et miramur, quod nulla apostolatus vestri responsa suscepimus. Nunc haec eadem suggerentes, petimus, ut quid super his rebus observandum sit, apostolicis sermonibus nos dignemini informare. Et ne forsitan per negligentiam portitoris, aut per longinqui itineris difficultatem, humilitatis nostrae ad vos scripta non potuerint ex hoc negotio pervenire, etiam suggestionem nostram maluimus iterare. Et subscriptio: Orantem pro nobis sanctum apostolatum vestrum jugi aevo divina conservet aeternitas nobis omnibus et Ecclesiae suae, domine vere [ venerande ] noster et apostolice papa.
 
 ### EPISTOLA II. HILARI PAPAE AD ASCANIUM ET RELIQUOS TARRACONENSIS PROVINCIAE EPISCOPOS.
 
 
-[0017A] {#pl.58.0017a}
+[17A] {#pl.58.17a}
 EPISTOLA II. HILARI PAPAE AD ASCANIUM ET RELIQUOS TARRACONENSIS PROVINCIAE EPISCOPOS.
 IV. De removendis episcopis qui illicite ordinati sunt, I. Ut nullus sine consensu episcopi metropolitani episcopus ordinetur. II. Ut nullus episcoporum, relicta propria Ecclesia, ad aliam transeat. III. Ut Irenaeus remotus a Barcinonensi Ecclesia, ad propriam revertatur. et ne in una Ecclesia duo episcopi habeantur. V. De damnatione Irenaei, si ad suam Ecclesiam non revertatur.
 
 
-[0017B] {#pl.58.0017b}
+[17B] {#pl.58.17b}
 Hilarus episcopus Ascanio et universis episcopis Tarraconensis provinciae.
 Postquam litteras vestrae dilectionis accepimus, quibus praesumptiones Silvani episcopi Calagurensium Ecclesiae retundi petistis, et rursum Barcinonensium quaeritis nimis illicita vota firmari: honoratorum et possessorum Turiassonentium, 17 Calcantesium, Calaguritanorum, Virgiliensium 18 , Triciensium, Legionensium et Civitatensium, cum subscriptionibus diversorum, litteras nobis constat ingestas: per quas id quod de Silvano querela vestra deprompserat, excusabant. Sed reprehensione justissima eorum pariter 19 justa allegatio non carebat; quia praeter conscientiam metropolitani, fratris et coepiscopi nostri Ascanii, nonnullis civitatibus ordinatos claruit sacerdotes. 20 Unde, quoniam quidquid ab alterutra parte est indicatum, omni videmus perversitate confusum, temporum necessitate perspecta, hac ratione decernimus ad veniam pertinere quod gestum est, ut nihil deinceps contra praecepta beati apostoli, nihil contra Nicaenorum canonum constitutum tentetur.
 
 
-[0017C] {#pl.58.0017c}
+[17C] {#pl.58.17c}
 I.
 Hoc autem primum, juxta eorumdem Patrum regulas, volumus custodiri, ut nullus praeter notitiam atque consensum fratris Ascanii metropolitani aliquatenus consecretur antistes; quia hoc vetus ordo tenuit, hoc trecentorum decem et octo sanctorum Patrum definivit auctoritas; cui quisquis obvias tetenderit manus, eorum se consortio fatetur indignum, quorum praeceptionibus resultarit.
 
 
-[0018A] {#pl.58.0018a}
+[18A] {#pl.58.18a}
 II.
 In quorum contumeliam a superbo spiritu etiam pars illa contemnitur, qua vetatur [ cavetur ], ne quis, relicta Ecclesia sua, ad alteram transire praesumat. Quod nimis improbe conniventibus, et (ut doleatur gravius) vobis asserentibus, Irenaeus episcopus conatur admittere, qui [ quod ] nostra auctoritate roborari cupitis, quos maxime de rebus illicitis magna indignatione probatis accendi. Lectis ergo in conventu fratrum, 21 quos natalis mei festivitas congregarat, litteris vestris, quae de ordinandis episcopis secundum statuta canonum vel praedecessorum meorum decreta sunt, prolata sententia, gestorum, quae pariter direximus, tenore discetis.
 
 
-[0018B] {#pl.58.0018b}
+[18B] {#pl.58.18b}
 III.
 Unde remoto ab Ecclesia Barcinonensi; atque ad 22 sua remisso Irenaeo episcopo, sedatis per sacerdotalem 23 modestiam voluntatibus, quae per ignorantiam ecclesiasticarum legum desiderant, quod non licet, obtinere; talis protinus de clero proprio Barcinonensibus episcopus ordinetur, qualem te praecipue, frater Ascani, oporteat eligere, et deceat consecrare: ne si 24 similiter forte factum fuerit, non sine objurgatione tui maxime nominis retundat [ retundatur ] nostra praeceptio, quod in injuriam Dei, a quo specialiter sacerdotalium est gratia dignitatum, didicerimus admissum. Nec episcopalis honor haereditarium jus putetur, quod [ qui ] nobis sola Dei nostri benignitate Christi [abest a cod. Just.] confertur.
 
 
-[0018C] {#pl.58.0018c}
+[18C] {#pl.58.18c}
 IV.
 Ordinatos ergo nunc episcopos ( licet dum te ] qui, 25 licet te ignorante provecti sunt, cum suis auctoribus 26 meruerunt submoveri) hac ratione firmamus, si nec viduarum [ viduae ] maritus fuerit quisquam, 27 et in unius virginis nuptias ac vota convenerit, sicut et legalia constituta praecipiunt, dicendo: Sacerdos virginem uxorem accipiat, non viduam, non repudiatam (Levit. XXI; Ezech. XLIV) : secundum quod etiam beatus apostolus Paulus, magister gentium, de his qui fieri desiderant sacerdotes, propria institutione non tacuit, dicens: Unius uxoris virum (I Tim. III) . Cujus sane tenore sententiae ita informati esse debetis, fratres carissimi, ut inter caetera quae cavenda sunt, haec studeatis praecipue 28 custodire, quae cognoscitis ante universa mandari. In quibus etiam prospiciendum [ perspiciendum ] est, ne duo simul sint in una Ecclesia sacerdotes: nec litterarum ignarus, aut carens aliqua parte membrorum, vel etiam ex poenitentibus [ expoenitens ] aliquis ad sacrum ministerium prorsus sinatur accedere. Nec tantum putetis petitiones valere populorum, ut cum his parere cupitis, voluntatem Dei nostri, qui nos peccare prohibet, deseratis. Cujus indignatio ex hoc gravius commovetur, quia benignitas ejus, dum fiunt illicita per eos qui sunt interpretes placationis, offenditur.
 
 
-[0019B] {#pl.58.0019b}
+[19B] {#pl.58.19b}
 V.
 Ut autem omnia secundum haec quae scripsimus, corrigantur, praesentes litteras, Trajano subdiacono nostro veniente, direximus. Quod si Irenaeus episcopus ad Ecclesiam suam, deposito improbitatis ambitu, redire neglexerit, quod ei non judicio, sed humanitate praestabitur, removendum se ab episcopali consortio esse cognoscat. Deus incolumes vos custodiat, fratres carissimi. Data tertio calendas Januarii (an. Dom. 495) , Basilisco et Herminerico viris clarissimis consulibus.
 
@@ -137,26 +136,26 @@ Ut autem omnia secundum haec quae scripsimus, corrigantur, praesentes litteras, 
 29 EPISTOLA III. HILARI PAPAE AD ASCANIUM TARRACONENSEM EPISCOPUM PRIVATIM SCRIPTA: ESTQUE EJUSDEM ARGUMENTI CUM EPISTOLA PRAECEDENTE.
 
 
-[0019C] {#pl.58.0019c}
+[19C] {#pl.58.19c}
 Dilectissimo fratri Ascanio Hilarus episcopus.
 Divinae circa nos gratiae memores esse debemus, qui nos per dignationis suae misericordiam [ gratiam ] ob hoc ad fastigium sacerdotale provexit, ut mandatis ipsius inhaerentes, et in quadam sacerdotii [ sacerdotum ] ejus specula constituti, prohibeamus illicita, et sequenda doceamus. Unde directis per Trajanum subdiaconum nostrum litteris admonemus, ut quae male sunt facta, corrigantur. Et miramur admodum dilectionem tuam Barcinonensium petitiones non solum nulla auctoritate retudisse, verum etiam, directis ad nos litteris, consummationem [ consensionem: ita et cod. Just.] pravi desiderii postulasse, adhibendo in epistolarum prooemio concilii mentionem: tanquam culpae minuerentur excessus per multitudinem imperitorum [ impetitorum. Forte petitorum ], cum si etiam sub significatione [ subsignationem ] unusquisque sui nominis tecum pariter retulisset, et subscriptiones proprias factas [ fratres ] singulis commodassent [ commendassent ], dilectionem tamen tuam rei, de qua [ quae ] displicet, summa tangebat: quia pro loco et honore tibi debito, caeteri sacerdotes docendi fuerant, non sequendi. Unde sicut in generalibus litteris indicavi, Irenaeus ad propriam revertatur Ecclesiam, et Barcinonensibus de suo clero protinus consecretur antistes, cui tamen statuta canonum et apostolica praecepta concordent. Et licet hi qui praeter notitiam atque consensum tuae dilectionis ordinati sunt sacerdotes, cum suis debuerint auctoribus submoveri: ne quid tamen in tanta necessitate decernamus austerum, eos qui episcopi facti sunt, ita volumus permanere, ut in apostolicis praeceptionibus et statutis sanctorum Patrum non reperiantur obnoxii, ac deinceps nihil, quod contra disciplinam ecclesiasticam veniat sicut hactenus factum est perpetretur. Tuae sollicitudinis est, frater carissime, omnia debita tibi auctoritate tueri, et illicitis non modo non praebere assensum, sed etiam cuncta, quae contra regulam facta repereris, coercere: atque ante omnia, quae sola unitate [ humanitate ] decernimus, Irenaeum ad Ecclesiam suam redire compelle. Ad quam sponte potius redire [ remeare ] debebit, si a sacerdotali consortio non [ deest negatio in cod. Just., eademque superflua ] metuit separari. Nec unius Ecclesiae duo esse permittantur antistites, quod opportunius supradicti subdiaconi fieri delegamus instantia, quem etiam pro conservanda Ecclesiae disciplina, commeare ad Hispanias, dispositionis nostrae fecit auctoritas. Deus autem incolumem te custodiat, frater carissime.
 
 ### EPISTOLA IV. HILARI PAPAE AD LEONTIUM, VERANUM ET VICTURUM EPISCOPOS.
 
 
-[0020C] {#pl.58.0020c}
+[20C] {#pl.58.20c}
 30 EPISTOLA IV. HILARI PAPAE AD 31 LEONTIUM, VERANUM ET VICTURUM EPISCOPOS.
 Delegat illis Ingenui et Auxanii episcoporum controversiam, statuitque, ut Cemelenensis civitas et Nicaense castellum ad unius episcopi regimen revertantur.
 Dilectissimis fratribus Leontio, Verano, et Victuro episcopis, Hilarus papa.
 
 
-[0020D] {#pl.58.0020d}
+[20D] {#pl.58.20d}
 Movemur ratione justitiae, quae licet ab omnibus qui recta sapiunt, debeat custodiri, tum praecipue Domini sacerdotibus non est temere negligenda, quorum caeteros informari convenit institutis. Frater igitur et coepiscopus noster Ingenuus Ebredunensis, Alpium maritimarum provinciae metropolitani semper honore subnixus in praejudicium suum, sicut annexa declarant, quaedam nos, petente fratre et coepiscopo nostro Auxanio, statuisse commemorat, quae universis in hac eadem causa defensionibus contrairent. Siquidem relationibus in nostro judicio recensitis, quas frater et coepiscopus noster Veranus ad sanctae memoriae decessorem meum cum caeteris provinciae sacerdotibus misit, et apostolicae sedis, quae tunc directa fuerat, responsione patefacta manifestum est, nihil postea debuisse tentari, nec ad injuriam synodalium regularum 32 quidquam per obreptionem, quae proxime facta est, oportere constitui. Nam licet et hoc etiam quod a nobis est elicitum censeatur infirmum, quia et ipsum insinuatum est exsequi noluisse qui meruit; tamen ne odio vel gratia moveamur, quae in causarum disceptationibus esse non debet, ita vestrae caritati cognitionem annexae querimoniae delegamus, ut nihil adversum venerandos canones, nihil contra sanctae memoriae decessoris mei judicium valeat, quidquid obreptum nobis esse constiterit. 33 Nolumus namque fratres carissimi, ecclesiarum privilegia, quae semper sunt servanda, confundi: nec in alterius provincia sacerdotis alterum jus habere permittimus: quia per hoc non minus in sanctarum traditionum delinquitur sanctiones, quam in injuriam ipsius Domini prosilitur, cujus exspectatio fructus nostri ministerii non in latitudine regionum, sed in acquisitione ponitur animarum. Habeat itaque pontificium frater et coepiscopus noster Ingenuus provinciae suae, de cujus dudum ab apostolica sede est illicita cessione culpatus: et custoditis omnibus, quae super ecclesiis Cemelenensis civitatis, vel castelli Nicaensis, sicut diximus, sanctae memoriae decessoris mei definivit auctoritas, nihil ecclesiarum juri noceat, quod in altera memoratarum a praedicto fratre, ad excludendam cupiditatem, quemadmodum perhibuit, ambitionis alienae, proxime est episcopus consecratus: sed statutae correctionis forma permaneat, ut ad unius antistitis regimen praedicta loca revertantur, quae in duos dividi non decuit sacerdotes. Deus vos incolumes custodiat, fratres carissimi.
 
 ### EPISTOLA V. HILARI PAPAE AD LEONTIUM EPISCOPUM ARELATENSEM.
 
 
-[0022A] {#pl.58.0022a}
+[22A] {#pl.58.22a}
 34 EPISTOLA V. HILARI PAPAE AD LEONTIUM EPISCOPUM ARELATENSEM.
 De episcopatus sui primordiis.
 Dilectissimo fratri Leontio, Hilarus papa.
@@ -165,7 +164,7 @@ Quantum reverentiae in spiritu Dei, qui subditos sibi inhabitat sacerdotes, beat
 ### EPISTOLA LEONTII ARELAT. EPISCOPI AD HILARUM PAPAM.
 
 
-[0022C] {#pl.58.0022c}
+[22C] {#pl.58.22c}
 EPISTOLA LEONTII 35 ARELAT. EPISCOPI AD HILARUM PAPAM.
 Gratulatur Hilaro pontificatum: rogatque, ut Arelatensis Ecclesiae jura tueatur.
 Quod Leonem sanctissimum praedecessorem tuum mors abstulerit contra haereses invigilantem, et lolium in agro Domini, heu! nimis fruticans eradicantem, dolemus: quod de tua sanctitate reparaverit, gratulamur. Nam gaudet filius de honore matris: et cum Ecclesia Romana sit omnium mater, fuit nobis gaudendum, quod in tanta consternatione rerum, et infirmitate saeculorum super eam te erexerit, ut judices populos in aequitate, et gentes in terra dirigas. Unde cum nobis nuntius ille per Concordium Ecclesiae nostrae diaconum, qui tunc praesens erat cum sanctitas tua ad id honoris fastigatum culmen evecta est, relatus est, gratias Deo nostro reddidimus, et te decrevimus quam primum hac humilitatis nostrae epistola salutare: ut et sic affectus, qui inter tuam sanctitatem et nos jamdiu coaluit, in Domino corroboraretur, et de caetero augeatur cum debita reverentia, qua decet filios patrem prosequi. Benedictus itaque qui venit in nomine Domini. Jam fortiter sanctitati tuae insudandum, et anhelandum est, ut quod sanctissimus Leo papa incepit, ad terminabilem perducas limitem, et cum exercitu Gedeonis per tubas in ore fortium concrepantes, et per lampades in robusta manu agitatas et ventilatas, maledictos muros Jericho jam toties anathematizatos et quassatos sanctitas tua faciat prosternere. Caeterum cum Ecclesia nostra Arelatensis semper ab apostolica sede amplis favoribus et privilegiis fuerit decorata; rogamus sanctitatem tuam ut per eam nihil nobis decedat, sed potius augeatur, ut et collaborare tecum in vinea Domini Dei Sabaoth valeamus, et invidorum conatus infringere: quos, si non esset auctoritas reprimens, certum est de die in diem grassaturos in pejus, quia malitia qua nos oderunt, ascendit semper. Dat. Severo Aug. cos.
@@ -173,19 +172,19 @@ Quod Leonem sanctissimum praedecessorem tuum mors abstulerit contra haereses inv
 ### EPISTOLA VI. HILARI PAPAE AD LEONTIUM.
 
 
-[0023B] {#pl.58.0023b}
+[23B] {#pl.58.23b}
 EPISTOLA VI. HILARI PAPAE AD LEONTIUM.
 Respondet ad litteras Leontii, quas scripserat cum praecedentem Hilarii epistolam nondum accepisset.
 
 
-[0023C] {#pl.58.0023c}
+[23C] {#pl.58.23c}
 Dilectissimo fratri Leontio Hilarus papa.
 Dilectioni meae, quae circa Ecclesias Gallicanas, omnesque in eis Domini sacerdotes, etiam in inferiori gradu positos, abundat, multum accedit augmenti, quod per virum spectabilem Pappolum filium nostrum sermonis tui ad me sunt delata principia. Ex quo tamen conjicio, paginam meam, quam dudum de episcopatus mei primordiis misi, nec dum traditam tibi fuisse cum scriberes: de qua utique non siluisses, nisi perlatorum aliqua causa tardasset. Unde quod et consuetudo poscebat et caritas, jampridem me exsecutum fuisse significo, et hoc ipsis litterarum exemplaribus, quae direxi, plenius nosse vos cupio; ut officio fraterno in nullo intelligatis fuisse me desidem, et ita vicissim frequentandis studeamus alloquiis, ut vicem nobis communis praesentiae scribendi cura compenset, frater carissime. Affectus itaque tui gratiam perire non passus es, quod ei sollicitudni intentum te esse cognosco, ut custodiendi paternorum canonum regulis studere me cupias. Quo desiderio nihil concipi salubrius potest, quam ut in una Ecclesia, cui oportet nec maculae aliquid inesse, nec rugae; una sit in omnibus observatio disciplinae. Cui si aliquid eruditionis aut correptionis addendum est, rectissime per vestram diligentiam consuletur, si quemadmodum es dignatus scribere, tam instructa ad nos fuerit persona directa, quae inquisitionem nostram plene ex omnibus possit instruere. Spondeo enim, quantum gratia Dei donat ut spondeam, hoc me ad universalem sacerdotum Domini concordiam provisurum, ut omnes non sua audeant quaerere, sed quae sunt Christi studeant obtinere. Deus te incolumem custodiat, frater carissime.
 
 ### EPISTOLA VII. HILARI PAPAE AD LEONTIUM.
 
 
-[0024A] {#pl.58.0024a}
+[24A] {#pl.58.24a}
 EPISTOLA VII. HILARI PAPAE AD LEONTIUM.
 Monet ut relationem mittat de Herme, qui Ecclesiae Narbonensis episcopatum temere usurpasse dicebatur.
 Dilectissimo fratri Leontio Hilarus papa.
@@ -194,76 +193,76 @@ Miramur fraternitatem tuam ita legis catholicae immemorem esse, ut quaeque iniqu
 ### EPISTOLA VIII. HILARI PAPAE AD EPISCOPOS DIVERSARUM PROVINCIARUM GALLIAE.
 
 
-[0024C] {#pl.58.0024c}
+[24C] {#pl.58.24c}
 EPISTOLA VIII. HILARI PAPAE AD EPISCOPOS DIVERSARUM PROVINCIARUM GALLIAE.
 IV. De parochiis Ecclesiae Arelatensis, quas repetebat I. Hermen Narbonensi Ecclesiae praesidere ita permittit, ut ordinandorum episcoporum careat potestate. II. Ut concilia quotannis fiant ex quibus provinciis poterunt, et a Leontio convocentur. III. Ut sine metropolitani litteris episcopi in aliam provinciam non proficiscantur. Quod si eas impetrare non poterunt, causam discutiet episcopus Arelatensis. Leontius, judicium ad episcopos remittit. V. Ut praedia ecclesiastica non alienentur, nisi apud concilium alienationis causa prius doceatur.
 
 
-[0024D] {#pl.58.0024d}
+[24D] {#pl.58.24d}
 Dilectissimis fratribus episcopis provinciae Viennensis, Lugdunensis, Narbonensis primae et secundae, et Alpium Poeninarum [ Penninarum ], Hilarus episcopus.
 Quanquam notitiam dilectionis vestrae quanta vel qualia in Narbonensi ac Biterrensi Ecclesia dudum sint admissa non lateant, et praesumptionis improbitas ad nos usque perveniens procul dubio regionibus manifesta sit Gallicanis, apostolicae tamen sollicitudinis interest culpas in nostro deprehensas examine non tacere; ne per incongruum silentium cum iniqua agentibus habere videamur conniventiae portionem. Olim igitur urbium praesides praedictarum sanctae memoriae decessori meo non minus quam nobis, etiam tunc attulerunt doloris, illicitis petitionibus audendo prosequi, quod vix apud patientiam nostram sola necessitatum potuit deploratione leniri. Quibus enim, sicut etiam vos probatis, factum constat exemplis, et qua non objurgatione dignissimum est, quod sanctorum Patrum decretis, et ipsis repugnat canonum institutis? cum ideo se frater jam et coepiscopus noster Hermes a Narbonensi Ecclesia credidit jure suscipi, quia indigne a Biterrensibus, quibus ordinatus est, dicebat excludi. Qui si vere hoc in se factum doleret, et legitimo remedio subvenire propriae scisset injuriae, vindictam magis debuit sperare perpessis, quam veniam perpetratis. Denique si nunc saltem communi omnium Domini sacerdotum utatur animo, si imitetur exemplum, si ad haec quae ecclesiasticae quietis contemplatione utcunque sopita sunt, oculis cordis intendat, et pro totius Ecclesiae pace, vel fide, quae sunt multipliciter errata consideret: nihil est profecto quod non etiam ipse reprehendat, et erubescat sibi annui quod in altero laudabiliter improbarit. Scimus enim, et jamdiu de memorati fratris conversatione nihil habemus ambiguum, cum anteactae vitae ipsius cursum, et retro antepositum [ omne propositum ] nostro revolventes animo, hos illum, quos in eo arguimus, incurrisse potius, quam fecisse, aestimamus excessus. De quibus praesidente fratrum numeroso concilio, et ex diversis provinciis ad diem natalis nostri in honorem beati Petri apostoli per Dei gratiam congregato, praesidentibus fratribus et coepiscopis nostris Fausto et Auxanio, atque agentibus plurimis, quae vigorem respiciunt auctoritatemque judicii, id a nobis pacis est amore constitutum, ut in sententia, quam sub adversione utriusque legationis inde directae, Christo Domino nostro inspirante, protulimus, neque caritas evangelicae indulgentiae, neque apostolicae virga defuerit disciplinae. Namque in totum nec remittere nos fecit indulgentia, nec affectio coercere.
 
 
-[0025C] {#pl.58.0025c}
+[25C] {#pl.58.25c}
 I. Ei qui nunc Ecclesiae Narbonensi praesidere permittitur, ordinandorum episcoporum, ob haec quae prave facta sunt, sustulimus potestatem, quam ita ad fratrem et coepiscopum nostrum Constantium Uceticae Ecclesiae antistitem, quia aevo honoris primas esse dicitur, pertinere censuimus, ut si superstite Herme episcopo defunctus fuerit, illum haec cura respiciat, quem repererit episcopalis ordo primatem. Herme autem episcopo deficiente, faciendorum mos antistitum Narbonensi mox reddatur Ecclesiae, quem non civitas, sed causa praesumptionis amisit. Unde vestrae fraternitatis in Domino sincera dilectio, sollicitudinem pastoralis curae in suis sedibus partita nobiscum, commissarum sibi Ecclesiarum diligentiam vigilanter exerceat, et eorum taliter quae in Narbonensi provincia emersere, meminerit, ut detestetur factum potius quam sumat exemplum. Quod ita deinceps esse nolumus, sicut novimus, non fuisse. Itaque, fratres carissimi, necessariis studiis est agendum, ne error, quem juvante Christo Domino nostro nuper abolevimus, aut in similes, aut in novos unquam prodire possit excessus. Quod utique non aliter poterit praecaveri, nisi statuta venerandorum canonum in faciendis conventibus, quos hactenus omitti fecit certa necessitas, exsequamur: in quibus possint, pro emergentium necessitate causarum, ad ecclesiasticae observantiam disciplinae, et quae secus facta fuerint, corrigi, et sequenda constitui.
 
 
-[0026A] {#pl.58.0026a}
+[26A] {#pl.58.26a}
 II. Per annos itaque singulos, ex provinciis quibus potuerit, congregari, habeatur episcopale concilium: ita ut opportunis locis atque temporibus, secundum dispositionem fratris et coepiscopi nostri Leontii, cui sollicitudinem in congregandis fratribus delegavimus, metropolitanis per litteras ejus admonitis, celebretur: ut si quid usquam vel in ordinandis episcopis, vel presbyteris, aut cujuslibet loci clericis faciendis, contra praecepta apostolica reperitur admissum, aut in eorum conversatione quippiam reprobatur, communi omnium auctoritate resecetur. In ea praecipue celebritate conveniatur, quae praesidente Christo Domino nostro, et veneranda sit sanctis, et formidanda perversis. Nec cuiquam licebit a regulis evagari, quas sibi juxta canonum definitiones unita fraternitas in commune praefixerit; cum imminente quotannis examine ita singuli actus suos dirigent, ut his discussio judicii optari magis debeat, quam timeri. In dirimendis sane gravioribus causis, et quae illic non potuerint terminari, apostolicae sedis sententia consulatur.
 
 
-[0026B] {#pl.58.0026b}
+[26B] {#pl.58.26b}
 III. Illud etiam non possumus praeterire, quod sollicitudine diligentiore curandum sit, ne praeter metropolitanorum suorum litteras aliqui ad quamlibet provinciam audeant proficisci: quod etiam in omni genere officii clericalis per singulas debet Ecclesias custodiri. Quibus econtrario hac ratione prospicimus, ut si hoc impetrare per aliquam non meruerint simultatem, cum duobus metropolitanis provinciarum, quae congruae sunt, Arelatensis episcopus cuncta discutiens, pro causae qualitate observanda constituat: nec in injuriam alterius alienum clericum suscipi praeter testimonium proprii antistitis secundum canonum statuta praecipiet. Singuli autem fratres, universique cognoscant parendum esse praesentibus constitutis, quibus etiam commonitio nostra denuntiat in eos Christi Domini nostri judicium minime defuturum, qui declinando superba rebellione conventus, conscientiae suae testimonio confutantur sacerdotalis innocentiae fiduciam non habere.
 
 
-[0026D] {#pl.58.0026d}
+[26D] {#pl.58.26d}
 IV. Praeterea ejusdem fratris libellus oblatus est nobis, quo perhibet parochias Arelatensis Ecclesiae a praedecessore suo Hilario in alios (quod non licuit) fuisse translatas, petens illas pristino juri nostra auctoritate restitui. Sed moderaminis apostolici memores, fraternitati vestrae querelam ipsius remisimus audiendam: ut in vestro conventu ea quae a nobis sperata sunt, allegentur, et quae ecclesiasticis regulis congruunt, decernantur.
 V. Simul etiam super hoc universam fraternitatem volumus esse commonitam, ne praedia, quae neque deserta, neque damnosa sunt, et ad Ecclesiam pertinent, ex quibus plurimorum consuevit necessitatibus subveniri, aliquo jure in alterum transferantur, nisi prius apud concilium alienationis ipsius causa doceatur, ut quid fieri debeat, communi omnium deliberatione tractetur. Deus vos incolumes custodiat, fratres carissimi. Data III nonas Decembris (anno Chr. 470 36 ) , GL. P. Severo Augusto consule.
 
 ### EPISTOLA IX. HILARI PAPAE AD LEONTIUM.
 
 
-[0027A] {#pl.58.0027a}
+[27A] {#pl.58.27a}
 EPISTOLA IX. HILARI PAPAE AD LEONTIUM.
 De Mamerto episcopo, qui extra suos fines Deensibus episcopum ordinarat, ut illius causam in synodo examinet.
 Dilectissimo fratri Leontio Hilarus.
 
 
-[0027B] {#pl.58.0027b}
+[27B] {#pl.58.27b}
 Qualiter contra sedis apostolicae veniens constituta, sacerdotalem modestiam Mamertus episcopus Viennensis excesserit, dilectionis tuae debuimus relatione cognoscere, ut ausibus talibus maturum et juxta ecclesiasticarum ordinem regularum congruum judicium proferremus. Quantum enim filii nostri, viri illustris, magistri militum Gunduici sermone est indicatum, praedictus episcopus invitis Deensibus, et qui ad ecclesiarum ejus numerum, quem ei apostolicae sedis deputavit auctoritas, sicut in seriniis nostris legimus, minime pertinebant, hostili more, ut dicitur, occupans civitatem, episcopum consecrare praesumpsit. In quo, frater carissime, si ita est, quam multiplex culpa sit, pronuntiare possimus, nisi judicii ut diximus, et moderatio nobis esset, et ordo servandus. Atque ideo memor sollicitudinis, quam dilectioni tuae scis esse commissam, quidquid nunc ad notitiam nostram brevi insinuatione delatum est, in conventu synodali, qui secundum statuta nostra annis singulis te sibi praesidente est congregandus, discutere quae sunt acta debebis, et a praedicto rationem facti sui sub universo coetu fraternitatis exigere, ac deinde omnium litteris nostrae intimare notitiae: ut quod sancto Spiritu dictante est faciendum, ad comprimendos conatus illicitos ordinemus. Deus te incolumem custodiat, frater carissime. Data VI idus Octobris (anno Chr. 463) , Basilio viro clarissimo consule.
 
 ### EPISTOLA X. HILARI PAPAE AD EPISCOPOS DIVERSARUM PROVINCIARUM GALLIAE.
 
 
-[0027C] {#pl.58.0027c}
+[27C] {#pl.58.27c}
 EPISTOLA X. HILARI PAPAE AD EPISCOPOS DIVERSARUM PROVINCIARUM GALLIAE.
 Ne quisquam suos terminos transcendat, et ut concilia quotannis Leontii episcopi opera convocentur.
 
 
-[0027D] {#pl.58.0027d}
+[27D] {#pl.58.27d}
 Dilectissimis fratribus episcopis provinciae Viennensis, Lugdunensis, Narbonensis primae et secundae, Alpinae, Hilarus episcopus.
 Etsi meminerimus fraternitatem vestram ea quae sunt a nobis statuta retinere, nec aliquid ex his dissimulare quae scripsimus: ut scilicet pro disciplina ecclesiastica, et pro causis quas inter Domini sacerdotes oboriri plerumque non dubium est synodalia quotannis concilia, quorum maxime in fratre et coepiscopo nostro Leontio Arelatensis Ecclesiae sacerdote summam placuit esse, celebrentur; nec aliud fieri posse credamus quam quod pro communis Domini domo nostra ordinatio vobis placitura constituit: tamen repetitis litteris eadem nunc quoque observanda decernimus; praecipue cum gravissima Viennensis civitatis episcopus involvatur offensa, in injuriam fratris et coepiscopi nostri Leontii Deensibus antistitem consecrando. De cujus facto vindictae congruae sententiam differentes, relationi fratrum quae interim fuerant visa respondimus. Sed quoniam tanti excessus majorem nobis sollicitudinis materiam detulerunt, haec ad universam caritatem etiam per fratrem et coepiscopum nostrum Antonium scripta direximus, quibus admonita communis omnium sollicitudo procuret, ne quisquam fratrum in alterius prorupturus injuriam, transcendat terminos a venerandis Patribus constitutos. Unde omnia quae a nobis sunt per fratres et coepiscopos nostros Faustum et Auxanium definita roborantes, congregationes annuas, ordinante fratre et coepiscopo nostro Leontio, admonitis metropolitanis, quod saepe dicendum est, iis locis celebrare dignemini, ad quae conveniendi nulla sit cuiquam commeantium difficultas. Cui diligentiae etiam provisio adhibenda est, ut opportunitas quemadmodum locorum, ita constituatur et temporum: ut inexcusabilior quisquis tam necessarium et salubre constitutum nostrum negligendum putaret, appareat, fratres carissimi. Illius autem confirmationem, quem Viennensis episcopus alienum, et ad se minime pertinentem, graviter ordinare praesumpsit, fratris et coepiscopi nostri Leontii reliquimus voluntati; quem confidimus non praeter humanitatem pensare quae justa sunt. Deus vos incolumes custodiat, fratres carissimi.
 
 ### EPISTOLA XI. HILARI PAPAE AD EPISCOPOS QUI DE MAMERTI CAUSA IN SYNODO COGNORANT.
 
 
-[0028C] {#pl.58.0028c}
+[28C] {#pl.58.28c}
 EPISTOLA XI. HILARI PAPAE AD EPISCOPOS QUI DE MAMERTI CAUSA IN SYNODO COGNORANT.
 Praeceptum Hilari papae de Ecclesia Deense, ubi episcopus indebite a Viennensi episcopo ordinatus est. II. Ut qui Deensibus a Mamerto consecratus est, Leontii Arelatensis episcopi, a quo consecrari debuit, arbitrio I. Ut per Veranum episcopum moneatur Mamertus ut ab ordinationibus indebitis, ordinis sui et privilegiorum periculo, in posterum abstineat. confirmetur.
 
 
-[0028D] {#pl.58.0028d}
+[28D] {#pl.58.28d}
 Dilectissimis fratribus, Victuro, Ingenuo, Ydatio, Eustasio, Fonteio, Viventio, Eulalio, Verano, Fausto, Auxanio, Proculo, Ausonio, Paulo, Memoriali, Coelestio, Projecto, Eutropio, Avitiano, Urso, et Leontio, Hilarus.
 Sollicitis admodum nobis, et ex his quae proxima ad nos relatio certa detulerat, multa exspectatione suspensis, litterae dilectionis vestrae, fratre et coepiscopo nostro Antonio, quem dignum tanta legatione probamus interpretem, deferente, sunt traditae, quae nos ipsis contextus sui contristavere principiis. Nam qui requiescere sollicitudinem nostram, et magnam ex parte relevari in his quae a sanctae memoriae decessore meo de Viennensi episcopo praefixa sunt, credebamus, evidenti assertione cognovimus, et non sine dolore miramur, definitiones illas 37 a Mamerto episcopo nunc potuisse transcendi, per quas Ecclesiae privilegium probarat acquiri; cum praecipue fratris et coepiscopi nostri Leontii moderatio formam continentiae praebere debuerit ambienti: aut si spiritu aemulationis inflatus, eum (quod non oportuit) arbitratus est negligendum; decessoris sui saltem instructus exemplo, illius imitaretur temperantiam, cujus honore perfungitur, nec transgrediendo violaret, quod jam nunc, nisi patientiae moderamina teneremus, posset amittere. Cui unquam profuit mens rebellis? aut quem superbiae non inclinavit elatio? Altior est humilitatis gratia, cui paupertate spiritus ad praemium promissae beatitudinis iter regni coelestis aperitur. Nec perfunctorium praevaricator existimet esse quod fecit, si eruditus doctrinis ecclesiasticis, quid uterque mereatur agnoscit: cum alter secundum propheticam vocem in medio dominicae domus habitare prohibetur; alter respiciente se Deo semper junctus asseritur, cujus consolatione salvatur. Possent venerabilium veterum multa replicari, quae juxta veritatem dicta demonstrantur; sed ab eadem causa, quae se ut loqueremur, ingessit, recentiora sunt exempla sumenda. Nam dignitatem Viennensis Ecclesiae Mamertus episcopus Arelatensis antistitis quondam transgressione crevisse, et pro corrigendis quae perperam gerebantur, inviolabili postea definitione compositum, ne alter inglorius, alter in totum veteri honore per vitium praecessoris reperiretur exutus. Sicut ergo et vestrae dilectionis relatio, et fratris et coepiscopi nostri Antonii insinuatio reseravit, claret praedictum privilegia certis conclusa terminis velle perdere plus volendo, qui abusus fratris et consacerdotis Leontii moderantia, Deensibus contra fas episcopum, etiamsi est meritus, non timuit consecrare. In quo factum ejus convenerat sic resolvi, ut juxta eorum quae perpetrata sunt qualitatem, non sine jactura proprii ordinis, etiam illum a sacerdotali consortio submoveri cerneret, quem creavit indebite, quemque indignissime fecisse convincitur, correptum justa ultione sentiret, ne conceptae audaciae incastigata temeritas licentiae se peperisse putaret exemplum. Verum ad Ecclesiarum quietem tantae transgressionis vulnera, memores apostolicae sapientiae, curari volumus ante fomentis, ut corporis nostri membrum forte sanandum in integritatem pristinam per mitiora medicamenta revocetur, nec credatur negligi quod interim non monetur abscindi. Praevia medendi semper austeritatis est lenitas, nec omnis ferro statim culpa compescitur, aut inexplorato vel quod facile prodesse possit offertur. Nunc enim temporis opportunitas, nunc languentis necessitas, nunc medicinae ipsius et modus est quaerendus et qualitas; ut omnis per sapientiam facta in vitiis reprimendis sollicitudo curantis gaudeat reparatione quod salvat, nec careat moderatione quod resecat. His igitur vestra fraternitas graviter prudenterque perpensis, talia apud nos dissimulari posse non aestimet, in quorum se maxime contumeliam, qui non immerito pulsatur, erexit. Fratri enim nostro Leontio nihil constituti a sanctae memoriae decessore meo juris potuit abrogari, nihil valuit, quod honori ejus debetur, auferri: quia Christianorum quoque principum lege decretum est, ut quidquid Ecclesiis earumque rectoribus, pro quiete omnium Domini sacerdotum, atque ipsius observantia disciplinae, in auferendis confusionibus apostolicae sedis antistes suo pronuntiasset examine, veneranter accipi, tenaciterque servari, cum suis plebibus caritas vestra cognosceret: nec unquam possent convelli quae et sacerdotali ecclesiastica praeceptione fulcirentur et regia. Unde, fratres carissimi, praesumptionem praedicti, quae in fratris et coepiscopi nostri Leontii processit injuriam, ita convenit tolerari, dignae nunc interim ultionis immunem, ut si transgressor remediis abutitur satisfactionis et veniae, nec culpam praesentis excessus curandam futurae observantiae sedulitate promittit, redeunte querimonia, eo privilegia Viennensis Ecclesiae ad Arelatensem antistitem transferantur exemplo, quo migravere principio.
 
 
-[0031A] {#pl.58.0031a}
+[31A] {#pl.58.31a}
 I. Unde nostrae moderationis nomen tenentes, ad Veranum fratrem et coepiscopum nostrum scripta direximus, ut praedictum ex nostra delegatione conveniat, quatenus quid de eo retuleritis agnoscat: quia onerosum esse non debet, delinquentem fratrem de propriis excessibus increpare, quibus praeceptum constat frequenter ignoscere. Necesse est autem, si nullum correctionis ejus indicium sumpserimus (quod illa est professione retinendum, qua definitionem sedis apostolicae periculo ordinis sui semper conservandam sine ulla deinceps transgressione testetur), ad Arelatensem Ecclesiam easdem quatuor civitates, quarum non fuit aut non fuerit Mamertus episcopus ordinatione contentus, esse revocandas. Quod etiam tunc oportebit fieri, si ullus unquam post eum, quem nunc caritate corripimus, et ulterius ab illicitis confidimus abstinere, praesumptionis hujus imitator exstiterit.
 
 
-[0032A] {#pl.58.0032a}
+[32A] {#pl.58.32a}
 II. De hoc sane, qui licet indebite, Deensibus cognoscitur ordinatus, justitiae ratione censuimus, ut sacerdotium ejus fratris et coepiscopi nostri Leontii confirmetur arbitrio, a quo rite debuit consecrari. Deus vos custodiat, fratres carissimi, aevo longiore. Data sexto calendas Martias (anno Chr. 464) , P. C. Basilii viri clarissimi consulis.
 
 
-[58] {#pl.58.58}
+[58] {#pl.58.58.2}
 Epistolae Hilari papae collatae sunt cum tribus exemplaribus, quae epistolas omnes continebant: Pithoeano, Arelatensi et Lirinensi; postrema etiam cum aliis duobus, quorum alterum Corbeiensis monasterii, alterum S. Remigii Remensis. Et supersunt tamen non pauca quae emendatiorum codicum opem desiderant. Tum ad verba haec epistolae 8: Et retro ante positum. Ita et Lirinensis: sed magis arridet, quod ex alterius libri vestigiis eruitur: et retro omne propositum. Haec vir ille diligentissimus omissa cum aliis nonnullis in editione regia. [JAC. SIRMONDUS]. Cod. Luc. 129, quaedam quae. Cod. Luc. 129, proscriptum. Cod. Luc., ipse dissolvet. Cod. Luc., commodate. Dionys., quater. [HARD]. Cod. Luc., Domnum. Cod. Luc., in Deo serventur. Cod. Luc., non sine. Cod. Luc., legati aut testamenti jure. Lupus, et Harduinus, legati aut testamenti jure. Hoc additamentum in cod. Luc. deest. Haec epistola lecta est in concilio Romano anno Domini 465 Romae celebrato, de quo infra. Dum legeretur, Patres suas sententias acclamando et interloquendo addiderunt. Hoc igitur loco placuit eam ex Cresconio et manuscripto Vaticano ad verbum collocare, sicut a Tarraconensibus ad sedem apostolicam scripta et directa fuerat. In synodo Romana cum oppositis acclamationibus, interlocutionibus, et sententiis Patrum excusa habetur. Utrobique itaque ponenda fuit: ut quas illa ex Patrum sententiis interpositis additiones accepisset, facile constare posset. Et quanquam barbaricus furor Gothorum Hispaniarum Ecclesias prope omnes devastantium, vigorem ecclesiasticae disciplinae in Hispaniis relaxasset, Tarraconensem tamen provinciam custodem legum et canonum permansisse, Romanum pontificem observasse, omnes controversias ad eumdem velut ad supremum judicem et pastorem Ecclesiae detulisse, haec epistola manifesto satis indicat. [SEV. BINIUS]. In mss. fere semper Hilarius scribitur. [HARDUINUS]. Has epistolas Hilari cum tribus mss. contulit Sirmondus: postremam etiam cum aliis duobus. Ii sunt Pithoeaneus, Arel., Lirin., Corb., Rem. Harduinus etiam cum collectione Dionysii ms. unde emendatiores damus. Hanc epistolam (quae prioris jamdudum scriptae mentionem facit, adeoque tempore posterior est), priori illi Tarraconensium postposui hoc loco: putavi enim gratius fore ad veritatem rei gestae facilius perspiciendam, si, quae prius acta sunt, priore loco enarrentur et collocentur. In concilio Romano haec primo loco recitata, primo ordine merito collocata fuit. Acclamationes episcoporum lectioni hujus epistolae interpositas infra designabimus in praedicto concilio Romano. Memoratu digna duo continet. Unum, quod ad Romanam sedem tantum pertineat dispensare in iis, quae contra canones praesumpta sunt: alterum, quod nullius concilii provincialis tanta est auctoritas, ut inconsulta sede apostolica id praestare potuerit. [SEV. BINIUS]. Cod. Luc., Cascatensium, Calogorritanorum, Varegensium, Tritientium, Leviensium, et Derovicensium civitatum. Dionys. Varegentium, Tritiensium, Liviensium, et Veroviscensium civitatis. [HARD]. Cod. Luc., ista. Cod. Luc., Inde. Per natalem diem pontificis Hilari intellige diem ordinationis sive electionis, quo in summum pontificem electus et assumptus fuit. Solemnis enim hoc tempore consuetudo erat, ut plures episcopi singulis annis Romam convenirent, magna cum solemnitate celebraturi illum diem, quo episcopus Romanae Ecclesiae ad summi pontificatus culmen assumptus fuit. Sanctus Leo aliquos sermones de sua ordinatione, sive anniversario die assumptionis suae ad fastigium et culmen summi pontificatus habuit. Huc faciunt ea quae sanctus Augustinus habet de die natali Aurelii episcopi Carthaginensi, sermone trigesimo secundo de verbis Domini in fine, deque anniversario die ordinationis suae, homilia 24 et 25. Quomodo hoc idem nonnulli auctoritate Paulini epistola decima sexta ad Delphinum confirment, non video. Loquitur enim de solemni illa et antiquissima consuetudine, qua solebant fideles, nulla habita ratione calorum aestivorum, ad natalem diem sanctorum apostolorum Petri et Pauli concurrere: de qua egimus supra in notis epistolae illius praeambularis concilii Chalcedonensis, quam Galla Placidia scripsit ad Pulcheriam Augustam. Vide Baronium anno 465, num. 17. [SEV. BINIUS]. Cod. Luc., suam. Cod. Luc., sententiam. Cod. Luc., aliter. Cod. Luc., licet nunc te. Cod. Luc., meruerint. Cod. Luc. addit: nec secundae conjugis, sed in unius, etc. Cod. Luc., custodiri. Hujus pluriumque aliarum epistolarum pontificiarum idem et commune esse exordium, patebit facile, si prima Zephyrini, et tertia Fabiani, cum hac tertia Hilari: item si tertia sancti Leonis cum secunda Pelagii conferantur. [SEV. BINIUS]. Epistola haec scripta fuit ea occasione: Auxanius episcopus per obreptionem impetraverat, ut Ebredunensis provincia suo episcopatui quoad jurisdictionem ecclesiasticam subjiceretur. Quod cum in praejudicium Ingenui Ebredunensis episcopi, Alpium Maritimarum metropolitani, auctoritate apostolica concessum esset, ad instantiam et querelam ejusdem Ingenui, Leontio, Verano et Victuro causae inquisitionem et instaurationem jurium Ebredunensis metropolitani delegavit. Adversus illos qui insana cupiditate laborant, ut suae dioecesis fines dilatent, auream et notatu dignissimam sententiam addidit hanc: Exspectatio fructus nostri ministerii non in latitudine regionum, sed in acquisitione ponitur animarum. Baron. anno 465, num. 27. [SEV. BINIUS]. Etiamsi hic nulla mentio fiat cujus Ecclesiae Leontius episcopus fuerit, dubium tamen nullum est Forojuliensem episcopum fuisse, quem Hilarus Arelatensis in funebri oratione de sancto Honorato episcopo praedecessore summis laudibus extulit, et ad quem Sidonii Apollinaris litterae scriptae reperiuntur, cujusque sanctus Leo meminit in epistola 89 ad episcopos Galliae Viennensis. Baronius praedicto loco. [SEV. BINIUS]. Hoc exemplo constat, aures summorum pontificum falsis ac sinistris accusationibus et relationibus persaepe oppleri, adeo ut bonos atque innocentes quandoque ex malis informationibus condemnent ac opprimant. Nemo ergo miretur, quod sanctus Leo Hilarum Arelatensem, Hilarus pontifex Mamertum Viennensem, episcopos sanctitate celeberrimos acerbe exagitarint: cum et in his quae contentiosiora sunt, facillimum sit sub specie recti unumquemque decipere.[SEV. BINIUS] . De privilegiis ecclesiarum antiquitus concessis nihil innovandum esse non tantum decretis constitutum fuit. Privilegia, inquit lib. 12, cap. de Sacrosancta Ecclesia, quae generalibus constitutionibus universis ecclesiis orthodoxae religionis retro principes praestiterunt, firma et illibata in perpetuum decernimus custodiri. Omnes sanctiones, quae contra canones ecclesiasticos interventu gratiae vel ambitionis elicitae sunt, suo robore et firmitate vacuatas esse praecipimus, etc. Quid de privilegiis inviolabiliter custodiendis senserit sanctus Leo, ex ejusdem epistolis 53, 54, 55, 89, 109, cognoscere licet. [SEV. BINIUS]. Haec epistola circularis est et encyclica, ex more et consuetudine de novi pontificis creatione ad omnes Ecclesias transmissa. Haec ejusdem argumenti, eorumdemque verborum ad Leontium scripta, exstat in vetere codice Arelatensis Ecclesiae, unde cum sequentibus omnibus acceptae, ab illustrissimo cardinale Baronio primum in lucem emissae inveniuntur.[SEV. BINIUS] . Hanc Leontii epistolam primus edidit Dacherius in Spicil. tom. V, nunc III, pag. 302. Anno Christi 470 e vivis jam excesserant et Hilarus papa et Severus Augustus, qui consul fuit anno Christi 462. Mamertus, alias Mamercus, sanctissimae vitae et beatissimi obitus Viennensis episcopus, qui usum sacrum litaniarum antiquitus editum, disciplinae solutione, cultus remissione neglectum in Galliis tempore Valentiniani tertii imperatoris, anno Christi 452, ut scribit Ado Viennensis, restituit, triduoque ante Ascensionem suo exemplo et experimento utilissimo, eas quae rogationes appellatae sunt, et nunc ab universa Ecclesia receptae, celebravit. Has a Mamerto non primum in Galliis fuisse institutas, sed tantum magno cum fervore ad terraemotus, incendii, aliarumque cladium pericula avertenda reformatas, post Adonem, testatur Sidonius libro quinto, epistola quarta ad Aprum his verbis: Harum rogationum solemnitatem primus Mamertus pater et pontifex reverendissimo exemplo, utilissimo experimento invexit. Erant quidem prius (quod salva fidei pace sit dictum) vagae, tepentes, infrequentesque, atque (sic dixeris) oscitabundae supplicationes, quae semper interpellantium prandiorum obicibus hebetabantur: ad quas, ut nihil amplius dicam, figulo pariter et hortulano non oportuit convenire. In his autem, quas supra fatus summus sacerdos et protulit pariter et contulit, jejunatur, oratur, psallitur, et fletur, etc. Unde patet sanctum Mamertum episcopum non tam instituisse quam restituisse sacras rogationes, easque in meliorem formam reduxisse. Harum enim rogationum triduanarum ante Ascensionem Domini celebrari solitarum sanctus Augustinus multis annis Mamerto anterior meminit sermone 173, de Tempore, in vigilia Ascensionis: Scire debemus, inquit, et intelligere, fratres carissimi, quia dies compunctionis et poenitentiae celebramus, etc. Et circa finem: Nullus sibi de industria aliquas occupationes inquirat, per quas se de Ecclesiae conventu subducet. Sine dubio peccatorum suorum vulnera diligit qui in istis tribus diebus jejunando, orando et psallendo medicamenta sibi spiritualia non inquirit. Litanias vero et processiones temporibus sancti Gregorii Thaumaturgi et Tertulliani tertio saeculo in Ecclesia usurpatas fuisse, patet ex epistola Basilii sexagesima tertia ad Neocaesarienses, et Tertulliani libro secundo ad Uxorem. Item ex iis quae dixi supra in notis canonis decimi septimi concilii Laodiceni. Vide quae hac de re prolixe scribit Baronius anno 475, num. 11 et sequentibus, et in notis Martyrologii 25 Aprilis, verbo Litanias. Hunc Mamertum Viennenses anniversaria festivitate colunt undecimo Maii. Qualis quantusque fuerit, Sidonii Apollinaris, qui eum novit, eoque familiarissime usus fuit, epistola undecima lib. IV et prima lib. VII indicat: Alcimus Avitus, secundus post eum Viennensis episcopus, in homilia quam de rogationibus habuit; Gregorius Turonensis Hist. Franc., lib. II, cap. 34, etc. Quod itaque adversus hunc Mamertum sanctitate insignem Hilarus pontifex hac epistola, quasi alienam jurisdictionem illicite usurparit, adeo vehementer insurrexit, non est mirum. Quis nesciat saepe accidere ut falsis accusationibus et subreptionibus aures pontificum repleantur, et cum putant agere quod justum appareat, innocentem exagitent. Quod accidit Leoni pontifici sanctissimo in causa Hilarii Arelatensis, qui epistola 89, acerrime innocentem perstrinxit, idem ex obreptione Hilaro pontific in causa Mamerti accidisse potuit. [SEV. BINIUS].

@@ -1,17 +1,17 @@
 ---
-id: pl.029.2286
-sigla: pl.29.prologue-to-the-canonical-epistles
+id: pl.029.2286.la
+work: pl.029.2286
 title: "Prologue to the Canonical Epistles"
-work: "Prologue to the Canonical Epistles"
 creator: "Uncertain author (Jerome of Stridon?)"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 29"
+authority-type: father
+edition: "PL 29"
 columns: "29"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2286.xml)"
 status: current
-anchors: "sigla.reference — {#pl.29.colN}"
+anchors: "migne-column — {#pl.29.colN}"
 ---
 
 # Prologue to the Canonical Epistles
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.29.colN}"
 **Author**: Uncertain author (Jerome of Stridon?)  
 **Series**: PL 29  
 **Columns**: 29  
-
 [29] {#pl.29.29}
 Prologus Epistolarum canonicarum
 PROLOGUS SEPTEM EPISTOLARUM CANONICARUM.

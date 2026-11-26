@@ -1,17 +1,17 @@
 ---
-id: pl.185.5069
-sigla: pl.185.fragments-from-life-iii
+id: pl.185.5069.la
+work: pl.185.5069
 title: "Fragments from Life III"
-work: "Fragments from Life III"
 creator: "Geoffrey of Clairvaux"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 185"
+authority-type: father
+edition: "PL 185"
 columns: "185"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5069.xml)"
 status: current
-anchors: "sigla.reference — {#pl.185.colN}"
+anchors: "migne-column — {#pl.185.colN}"
 ---
 
 # Fragments from Life III
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.185.colN}"
 **Author**: Geoffrey of Clairvaux  
 **Series**: PL 185  
 **Columns**: 185  
-
 [185] {#pl.185.185}
 Fragmenta ex Vita III
 FRAGMENTA EX TERTIA VITA SANCTI BERNARDI AUCTORE, UT VIDETUR, GAUFRIDO MONACHO CLARAE-VALLENSIS
@@ -27,82 +26,82 @@ FRAGMENTA EX TERTIA VITA SANCTI BERNARDI AUCTORE, UT VIDETUR, GAUFRIDO MONACHO C
 I.-- Ortus et genus S. Bernardi.
 
 
-[0523D] {#pl.185.0523d}
+[523D] {#pl.185.523d}
 In territorio Lingonis civitatis situm est castrum, nobile quondam et inclytum valde, cui Castellio nomen est, multos habens proceres armis strenuos, sed multo magis legalitate praecipuos: inter quos excellebat Tecelinus quidam, cognomento Sorus; quo nomine, vulgari lingua subrufos et pene flavos appellare solemus. Erat autem vir iste genere nobilis, possessionibus dives, suavis moribus, amator pauperum maximus, summus pietatis cultor, et incredibilem habens justitiae zelum. Denique et mirari solebat, quod multis onerosum esse videret servare justitiam; et maxime (adversus quos amplius movebatur) quod aut timore, aut cupiditate desererent justitiam Dei. Erat quidem miles fortissimus, sed non minori studio laudes ipse fugiebat, quam caeteri captare videantur. Nunquam armis usus est, nisi aut pro defensione terrae propriae, aut cum domino suo, duce scilicet Burgundiae, cui plurimum familiaris et intimus erat: nec aliquando fuit cum eo in bello, quin victoria ei proveniret. Erat quidem indigena Castellionis, sed dominus minoris castri, cui Fontanae nomen est, quod famosissimo illi castro Divionis supereminet, in excelsa rupe locatum. Huic sane uxor erat, Elizabeth nomine, ex optimo genere Burgundionum, Bernardi de Monte-Barro filia, digna tanto genere et tanto viro, imo et gloria utriusque . . . . . Elisabeth filium hunc, divino edocta oraculo, tenerius omnibus dilexit. Unde et patris sui ei nomen imposuit, Bernardum eum vocans.
 
 ### II.-- Visum divinum in nocte Nativitatis Domini Bernardo puerulo oblatum.
 
 
-[0525A] {#pl.185.0525a}
+[525A] {#pl.185.525a}
 II.-- Visum divinum in nocte Nativitatis Domini Bernardo puerulo oblatum.
 Erat autem in Castellione ecclesia, tunc quidem saecularium canonicorum, sed in maxima disciplina viventium, in qua Bernardus est educatus a parvulo. Vigilia ergo Dominicae Nativitatis, dum adhuc puerulus dormiret in domo patris, videbatur sibi videre Virginem parientem, et Verbum infans nascens ex ea. Protinus autem pulsatum est ad Vigilias: et excitans eum mater, induit accurate vestibus canonicalibus 1 , et secum pariter ad ecclesiam duxit, ut solebat. De qua visione dicere ipse solebat, quod eam crederet Dominicae nativitatis horam: et quod sibi ostensum est, signum fuisse multorum quae sibi de eadem postmodum nativitate revelata sunt mysteriorum.
 
 ### III.-- De ejus patre, et fratribus.
 
 
-[0525B] {#pl.185.0525b}
+[525B] {#pl.185.525b}
 III.-- De ejus patre, et fratribus.
 Andreas Bernardo dixit: « Ecce, date operam ne quis fratrum nostrorum in saeculo maneat: alioqui scinde medium, quoniam nec a vobis, nec ab illis separari tolerabile est. » Quid virilem illius patris animum loquar? qui una die sex filios, et filios tales videns abire, non modo non doluit, sed et gavisus est valde; illud tantum monens, ut in omnibus modeste agerent: Quoniam ego, inquit, novi vos, quod aut vix, aut nunquam possit zelus vester cohiberi. » Proficiscentibus itaque fratribus, unus tantum, et ipse puerulus, remanebat, qui cum parvulis aliis in platea jocabatur. Videns ergo eum senior frater Guido: « Ecce, inquit, Nivarde, secure potestis ludere, quoniam terram multam habiturus estis. » At ille subsannans: « Cum maledictione, inquit, fiat haec distributio, ut vos coelum habeatis, ego terram. » Fugiebat ergo quotidie puer ad 1276 fratres suos, volens conversionis eorum socius fieri. Sed quia parvulus erat, remittebant eum, et reddebant patri suo. Tandem non ferentes importunitatem ejus, tradunt eum sacerdoti cuidam, ut disceret litteras: et ubi paululum crevit, factus est et ipse Novitius apud Cistercium; et suscepto post anni spatium habitu, redditus est fratribus in Clara-Valle.
 
 ### IV.-- Guidonis primogeniti conjux, abbatissa Elariaci prope Divionem.
 
 
-[0525C] {#pl.185.0525c}
+[525C] {#pl.185.525c}
 IV.-- Guidonis primogeniti conjux, abbatissa Elariaci prope Divionem.
 
 
-[0525D] {#pl.185.0525d}
+[525D] {#pl.185.525d}
 Senior frater ejus Guido, cum de conversione loqueretur ei, excusare se coepit de uxoris vinculo, quod solvere non liceat. Promisit tamen in fide, et dextram dedit, venturum sese cum fratre, si posset ab uxore licentiam obtinere. Ad quem illico frater ait: « Ut meliori sis animo, ego quoque in eadem tibi fide promitto, ante proximum Pascha, aut licentia, imo et petitione, aut certe morte ipsius, solvendum te a lege uxoris. » Et promisit in manu ipsius. Nec multo post factum est uti praedixit: et coepit juvencula nobilis et decora, cum omni instantia lacrymarum, in cubiculo, stupenti viro pro conversionis licentia supplicare. Ipsa est quae usque hodie in monasterio Lairiacus, quod prope Divionem situm est, perseverat mulier virtutis, et multarum in Christo virginum mater.
 
 ### V.-- Ludovico seniori regi praedicit mortem Philipp filii ejus primogeniti.
 
 
-[0526A] {#pl.185.0526a}
+[526A] {#pl.185.526a}
 V.-- Ludovico seniori regi praedicit mortem Philipp filii ejus primogeniti.
 Querelam episcoporum adversus regem Francorum Ludovicum seniorem, patrem ejus qui nunc est Ludovici, manifeste explicant epistolae beati Viri ad apostolicam Sedem pro hoc ipso directae. Factum est autem, ut die quadam congregarentur ad regem episcopi, et vocatus ab eis Abbas Clarae-Vallensis, qui licet adhuc juvenis, summa tamen totius Ecclesiae columna jam tunc videbatur. Procidentes autem episcopi ad pedes regis, humiliter supplicabant ei, ut qui satis ante dilexisset et honorasset Ecclesiam, parceret etiam in hac parte, ne forte durius quam vellent, contra eum agere cogerentur. At ille non satis eorum precibus acquievit. In crastinum autem durius arguebat eum venerabilis Abbas, manifeste deminans: « Quia offendisti terribilem, et eum qui aufert spiritum principum, terribilem apud reges terrae; certus esto quoniam offensa haec primogeniti tui Philippi morte mulctabitur. Vidi enim nocte praeterita, et ecce tu cum filio tuo Ludovico procidebas ad pedes episcoporum. Intellexi autem continuo moriente Philippo supplicaturum te eis, quod non possis nisi per manus eorum substituere Ludovicum. » Erat enim Philippus jam unctus in regem, magnae omnino spei adolescens, et patri (quod ex abundanti est dicere) omnino charissimus. Unde et audito sermone commota sunt viscera patris super filio suo. Et promisit satisfacturum se episcopis: sed consiliis seductus iniquis a promissione resiliens, non post multum temporis, miserabilem satis obitum filii sui Philippi ipse et tota cum eo Francia deploravit.
 
 ### VI.-- S. Bernardi epistolam ad Robertum nepotem, in pluvia sine pluvia scriptam, Gaufridus ejus notarius primam inter ejus epistolas constituit.
 
 
-[0526C] {#pl.185.0526c}
+[526C] {#pl.185.526c}
 VI.-- S. Bernardi epistolam ad Robertum nepotem, in pluvia sine pluvia scriptam, Gaufridus ejus notarius primam inter ejus epistolas constituit.
 Nepos ejus Robertus, quemadmodum seductus fuerit, cum adhuc puer esset, ipsius, de qua loqui volumus, epistolae verba declarant. Cum enim in alio 1277 Ordine jam per aliquot annos demoraretur, scripsit ad eum epistolam, erroneam ovem revocans. Exiit autem extra monasterii septa, ut dictaret secretius: et Guillelmus, qui postea in Angliis Rievallensem aedificavit abbatiam, quae dictabantur excipiens scribebat in charta. Subito autem inundante pluvia timuit qui scribebat: erant enim sub divo. Cui venerabilis Abbas: « Opus, inquit, Dei est; fac quod facis. » Res mira! madebant vestes eorum, et scribebatur grandis epistola, et chartam omnino non tetigit imber. Exstat adhuc epistola: et ego ipse primam eam constitui in corpore Epistolarum, cum audissem tam grande miraculum ab ipsius ore, qui scripsit eam in pluvia sine pluvia.
 
 ### VII.-- Ducissae Lotharingiae ad vitam meliorem conversio duplex.
 
 
-[0526D] {#pl.185.0526d}
+[526D] {#pl.185.526d}
 VII.-- Ducissae Lotharingiae ad vitam meliorem conversio duplex.
 
 
-[0527A] {#pl.185.0527a}
+[527A] {#pl.185.527a}
 Ducissa Lotharingiae (quae nunc in monasterio sanctimonialium feminarum, quod Tartum vocatur, servit Deo in humilitate et paupertate multa) cum adhuc corporis voluptatibus supra modum dedita esset, contigit venerabilem Virum pro pace quadam rogare Ducem pariter, atque ipsam. Dumque loquens extenderet manum, casu factum est, ut Ducissae chlamydem tangeret. Cui unus de astantibus arridens: « Super religiosam, inquit, mulierem extendisti manum, pater. » At ille: « Nondum venit hora ejus (Joan. VII, 30) . » Audiens Ducissa (siquidem litteras noverat) compuncta est vehementer, et usque ad medullas animae ejus sermo vivus et efficax penetravit. Eodem quoque tempore somnium vidit, quo amplius animata est, Virum Dei sentiens ab ejus utero septem serpentes horribiles manu propria extrahentem. Cui non longe post committens animam suam, saeculo abrenuntiavit: et usque hodie gloriatur se esse, de qua Pater sanctus ejecit septem daemonia.
 
 ### VIII.-- Reginae Alienordi S. Bernardus promittit obtinetque a Deo prolem.
 
 
-[0527B] {#pl.185.0527b}
+[527B] {#pl.185.527b}
 VIII.-- Reginae Alienordi S. Bernardus promittit obtinetque a Deo prolem.
 Et praecipuus hujus incentor odii [inter regem Ludovicum Juniorem, et Campaniae comitem Theobaldum] comes Viromandensium fuit, Radulfus de Perona, sororem Reginae tenens, dimissa quadam affini comitis Theobaldi. Factum est in festivitate beati Dionysii, regina Alienordis in ecclesia ipsius martyris cum Patre nostro loquebatur, conquerens quod conclusisset Dominus vulvam ejus ne pareret. Jam enim annis fere novem vixerat cum Rege: et a primis quidem annis conceperat, sed fecerat abortivum, et exinde sterilis permanebat, jam de fecunditate desperans. Cui miserabiliter conquerenti Pater venerabilis ait: « Sollicite quaere quae ad pacem sunt, et ego tibi, confisus de divina miseratione, partum promitto. » Hoc et ipse Rex per Reginae verbum cognoscens, ubi perfecta est reconciliatio, secretius 1278 alloquens beatum Virum, quod Reginae promiserat, exigebat, etc. Ipso denique anno Regina concepit, et peperit.
 
 ### IX.-- Conversio Gaufridi ipsius, et aliorum de schola Parisiensi.
 
 
-[0527C] {#pl.185.0527c}
+[527C] {#pl.185.527c}
 IX.-- Conversio Gaufridi ipsius, et aliorum de schola Parisiensi.
 
 
-[0527D] {#pl.185.0527d}
+[527D] {#pl.185.527d}
 Contigit aliquando Virum Dei pro quibusdam negotiis ad partes Galliae proficisci. Cumque in itinere et in reditu scholaribus Parisiensibus, ut solebat, fecisset de conversione sermonem, vespere coepit contristari et moestus esse, dicens Deo in orationibus suis: « Quia timeo omnino ne forte oblitus sis mei, cum praeter morem, infructuosum penitus factum sit iter meum, et neque de his propter quae veneram, aliquid obtinuerim, nec apud clericos istos in verbo tuo apertum sit mihi ostium ullum. » In ipsa enim hora ita consolatus est eum Deus, ut manifeste praescierit et praedixerit, « Quia nequaquam vacuus hinc abibo. » Sit benedicta dies illa a Domino, qua sedenti in tenebris et in umbra mortis lux orta est mihi. Sit benedicta dies, qua Sol justitiae, imo misericordiae, oriens visitavit ex alto miseram animam meam: adversum et perversum nimis hominem, in verbo uno, in momento, in ictu oculi, inaestimabili mutatione dexterae Excelsi, prorsus in alium hominem recreans, ut sim initium aliquod creaturae ejus. In aeternum non obliviscar miserationis hujus, qua tam copiose praeventus, tam subito mutatus, multorum super me animos obstupescere feci. Multi vero in illa captura dominicis retibus irretiti sunt pisces, multi et in itinere adjuncti nobis; ita ut transacto probationis anno, ex hoc collegio monachi facti simus viginti et unus. Eodem sane tirocinii nostri tempore, absente aliquando Patre nostro, coepi corpore infirmari, et affligi mente. Scio quia satanas expetivit me, ut cribraret sicut triticum: sed non latuere Patrem quae circa me agebantur; et perfecte omnia cognoscens per spiritum, quae versabantur in corde meo, sicut post reditum ejus comperi, oravit pro me ne deficeret fides mea. Ibi, ibi, supra quam essem impressisti me mirabiliter cordi ejus, Domine Deus meus. Gratias tibi, Domine, gratias tibi. Unde enim tali animae in tali pectore talis locus? Simile quiddam sibi venerabilis Albericus, qui hodie abbas est in loco, cui nomen est Benedictio-Dei, de se, cum Novitius esset, accidisse testatur.
 
 ### X.-- Mors Guidonis fratris primogeniti S. Bernardi in Pontiniaco, in festo Omnium Sanctorum.
 
 
-[0528B] {#pl.185.0528b}
+[528B] {#pl.185.528b}
 X.-- Mors Guidonis fratris primogeniti S. Bernardi in Pontiniaco, in festo Omnium Sanctorum.
 
 
-[0528C] {#pl.185.0528c}
+[528C] {#pl.185.528c}
 Senior frater ejus Guido 2 , dum cum eo a Bi turicensi territorio redit novam quippe illuc deduxerat abbatiam [ Fort. Coloniam], febre acuta correptus, diebus paucis Pontiniaci infirmatus est; et ipsa nocte, qua Sanctorum Omnium festivitas agebatur, felici eorum consortio meruit aggregari.
 
 ### XI.-- Hugonem de Vitreio ad monachatum adducit .
@@ -112,7 +111,7 @@ Dehinc profectus ibat ad constitutum locum, ubi etiam multos undique collegit. A
 ### XII.-- Galeramnus abbas apparet S. Bernardo.
 
 
-[0529D] {#pl.185.0529d}
+[529D] {#pl.185.529d}
 XII.-- Galeramnus abbas apparet S. Bernardo.
 In iisdem annis Viro Dei demoranti in sua Clara-Valle vir religiosus, primus abbas Ursi-Campi Galeramnus, cum obisset apud Igniacum, beato Patri apparuit, et ab eo licentiam et mandatum accepit introeundi in requiem Domini 5 . Quod certe et de multis aliis factum esse certissimum est, adeo ut pro nonnullis antequam ei nuntiaretur obitus, etiam Missarum solemnia celebrans divina obtulerit sacrificia, stupentibus his qui cum eo erant, et sollicite notantibus diem.
 
@@ -120,7 +119,7 @@ In iisdem annis Viro Dei demoranti in sua Clara-Valle vir religiosus, primus abb
 XIII.-- Andreae fratris S. Bernardi obitus.
 
 
-[0530A] {#pl.185.0530a}
+[530A] {#pl.185.530a}
 Eodem denique tempore, quo pacis quaerendae negotiis occupabatur, frater ejus Andraeas in Clara-Valle transitoriam hanc finivit vitam; et is quoque priusquam aliquid de infirmitate ipsius Pater sanctus audisset, per nocturum soporem assistens ei una cum Gerardo fratre suo, dedit ei osculum pacis. Intellexit autem signum licentiae esse, et post paucos dies obitum ejus audivit.
 
 ### XIV.-- De Herveio abbate Ursi-Campi, Galeramni successore.
@@ -130,10 +129,10 @@ Sed quia super venerabili Galeramno fecimus mentionem, quae de Herveio, non minu
 ### XV.-- Aliorum conversionem praenoscit S. Bernardus.
 
 
-[0530D] {#pl.185.0530d}
+[530D] {#pl.185.530d}
 XV.-- Aliorum conversionem praenoscit S. Bernardus.
 Quod autem de eo diximus, praecognitam a Sancto Domini conversionem ejus, super aliis quoque plurimis novimus contigisse. Ex quibus fuit etiam Macelinus Teutonicus adolescens illustris, et Albero vir venerabilis, qui postea abbas factus est in Suecia, et magnus vir ille Gaufridus de Peronia, qui in Clara-Valle Prioris officio functus et defunctus est. Huic quoque Gaufrido, dum adhuc esset in cella Novitiorum et sollicitus esset pro Patre suo, etc.
 
 
-[185] {#pl.185.185}
+[185] {#pl.185.185.2}
 Ut solent scilicet nonnullae piae matres vestes monasticas filiolis suis aptare. De eo supra, lib. VII, c. 10. Quae sequuntur, praetermissa a Chiffletio, in editione Mabillon. ad calcem Vitae quartae subjecta sunt; nos vero hic ea, ut in opportuniori loco, reposuimus. De eo lib. I Vitae, n. 13. Vide Vincent, Belvac. Specul hist lib. XXVII c. 5. Simonis.

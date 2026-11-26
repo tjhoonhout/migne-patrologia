@@ -1,17 +1,17 @@
 ---
-id: pl.161.7011
-sigla: pl.161.to-the-reader
+id: pl.161.7011.la
+work: pl.161.7011
 title: "To the reader"
-work: "To the reader"
 creator: "Melchior a Vosmediano"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 161"
+authority-type: father
+edition: "PL 161"
 columns: "161–1041"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7011.xml)"
 status: current
-anchors: "sigla.reference — {#pl.161.colN}"
+anchors: "migne-column — {#pl.161.colN}"
 ---
 
 # To the reader
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.161.colN}"
 **Author**: Melchior a Vosmediano  
 **Series**: PL 161  
 **Columns**: 161–1041  
-
 [161] {#pl.161.161}
 Ad lectorem
 D. MELCHIOR A VOSMEDIANO CHRISTIANO LECTORI.

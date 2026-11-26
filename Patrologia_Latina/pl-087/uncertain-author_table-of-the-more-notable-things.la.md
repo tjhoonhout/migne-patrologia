@@ -1,17 +1,17 @@
 ---
-id: pl.087.1950
-sigla: pl.87.table-of-the-more-notable-things
+id: pl.087.1950.la
+work: pl.087.1950
 title: "Table of the More Notable Things"
-work: "Table of the More Notable Things"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 87"
+authority-type: father
+edition: "PL 87"
 columns: "87"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1950.xml)"
 status: current
-anchors: "sigla.reference — {#pl.87.colN}"
+anchors: "migne-column — {#pl.87.colN}"
 ---
 
 # Table of the More Notable Things
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.87.colN}"
 **Author**: Uncertain author  
 **Series**: PL 87  
 **Columns**: 87  
-
 [87] {#pl.87.87}
 Tabula insigniorum
 TABULA INSIGNIORUM MANSIONUM MONASTERII S. GALLI.
@@ -28,17 +27,17 @@ TABULA INSIGNIORUM MANSIONUM MONASTERII S. GALLI.
 NOTA.
 
 
-[0063A] {#pl.87.0063a}
+[63A] {#pl.87.63a}
 Exstat in bibliotheca sancti Galli tabula quaedam seu (ut vocant) mappa sane perquam vetusta et ampla ex pergameno ad Gozpertum abbatem, in qua etiam totum monasterium secundum omnes etiam abjectissimas officinas descriptum est (ut quidem ego colligo ex eo quod ibi appellat auctor Gozbertum filium) ab episcopo aliquo, qui fuerit vel monachus, vel studiosus, vel certe alias demum monachis et monasterio familiaris. Eam tabulam index quidam centenarius nominat sancti Martini monasterii, ex eo, ut arbitror, quod aliquid in tergo ipsius est de Vita sancti Martini, sed ut ex titulis et situ manifestum est, non est, nisi sancti Galli monasterii, prout fuit Gozberti temporibus monasterium. Epigraphen insigniorum mansionum sic auctor carminice dicit. [CAN.]
 
 ### Oratorium sancti Petri.
 
 
-[0064A] {#pl.87.0064a}
+[64A] {#pl.87.64a}
 Oratorium sancti Petri.
 
 
-[0063B] {#pl.87.0063b}
+[63B] {#pl.87.63b}
 Hic Petrus Ecclesiae pastor sortitur honorem.
 Disticha VII columnarum quae sunt in externa parte summi templi, quod habet in longum pedes CC, in latum autem XL, quoad interiorem sui partem.
 Bissenos metire pedes interque columnas, Ordine quas isto constituisse decet.
@@ -57,7 +56,7 @@ Hic evangelicae recitatur lectio pacis.
 Super cryptam sancti Columbani, altare sanctorum Mariae et Galli, in quo est sarcophagus sancti Galli.
 
 
-[0063C] {#pl.87.0063c}
+[63C] {#pl.87.63c}
 Sancta super Cryptam sanctorum structa nitebunt.
 
 ### A tergo altaris.
@@ -88,7 +87,7 @@ Adveniens aditum populus hic cunctus habebit.
 Via ad portam.
 
 
-[0063D] {#pl.87.0063d}
+[63D] {#pl.87.63d}
 Omnibus ad sacrum turbis patet haec via templum, Quo sua vota ferant. Unde hilares redeant.
 
 ### Ad Australem viae plagam, ovile.
@@ -115,7 +114,7 @@ Hic armenta tibi lac fetus atque ministrant.
 Domus equaritiae.
 
 
-[0064B] {#pl.87.0064b}
+[64B] {#pl.87.64b}
 Hic fetas servabis equas, tenerosque caballos.
 Haec omnia cis viam versus Orientem magis.
 
@@ -145,7 +144,7 @@ Huic porticui potus quoque cella cohaeret.
 ### Officinae variorum artificum ad meridiem.
 
 
-[0064C] {#pl.87.0064c}
+[64C] {#pl.87.64c}
 Officinae variorum artificum ad meridiem.
 Haec sub se teneat fratrum qui tegmina curat.
 
@@ -167,7 +166,7 @@ Pullorum hic cura, et perpes nutritio constat.
 ### Anserum locus.
 
 
-[0064D] {#pl.87.0064d}
+[64D] {#pl.87.64d}
 Anserum locus.
 Anseribus locus hic pariter manet aptus alendis.
 
@@ -191,7 +190,7 @@ Haec quoque septa premunt discentis vota juventae.
 Ibidem, sed magis ad templum, est susceptio fratrum supervenientium: magis ad occidentem est hospitium aliud.
 
 
-[0065A] {#pl.87.0065a}
+[65A] {#pl.87.65a}
 Haec domus hospitibus parta est quoque suscipiendis.
 
 ### Ibidem ad ipsum templum est ingressus hospitum et juventutis.
@@ -203,7 +202,7 @@ Grimaldo abbati, inquit Jodocus Metzlerus, primum exstructa abbatia est, quae ja
 ### In pariete.
 
 
-[0065B] {#pl.87.0065b}
+[65B] {#pl.87.65b}
 In pariete.
 Splendida marmoreis ornata est aula columnis: En Grimwaldus ovans alto fundamine struxit, Ornavit, coluit, Ludovici principis almi Temporibus, multis laetus feliciter annis.
 
@@ -218,7 +217,7 @@ O generosa parens, cunctis gratissima doctis. O decus imperii, rectrix dignissim
 ### In pariete altero septem sapientes.
 
 
-[0065C] {#pl.87.0065c}
+[65C] {#pl.87.65c}
 In pariete altero septem sapientes.
 Continet hic paries veterum monumenta sophorum, Claro qui totum docuerunt tramite mundum.
 
@@ -237,21 +236,21 @@ Haec tibi servitii munuscula vilia parvi Strabo tuus, Grimalde Pater doctissime,
 ### Ymmoni fratri, postea abbati, Eckerhardus; de lege dictamen ornandi.
 
 
-[0066A] {#pl.87.0066a}
+[66A] {#pl.87.66a}
 Ymmoni fratri, postea abbati, Eckerhardus; de lege dictamen ornandi.
 Dictamen verbis assuesce polire superbis, Quae sibi cognata, pare fonteque sint generata Pro binis geminos, pro pulchris pone serenos, Pro pulchris laetos, pro laetis corde quietos. Pro justo, gemmam; pro nobile, sit tibi stemma, Da viti gemmas, botros tibi dicito mammas. Fructus da segeti: portum simulato quieti, Remigio alarum volucris secat aera suarum. Qui pulcher visus locus, effice sit paradisus. Deliciis plenus locus appelletur amoenus. Sic etiam prata, silvae, pomeria, strata, Hortus et hic rivo propior, fonti quoque vivo. Verbaque cognata sociabis et ante locata, Theutonicos mores caveas, nova nullaque ponas. Donati puras semper memorare figuras, Rem pulchram non semper dic speciosam. Sit sale conditum, quidquid dicendo cupitum. Florida vernabunt; fabri et arte polita micabunt. Pulchra quidem mulier formosa sit, et speciosa. Aurum sit purum, sit mundum, sit rubicundum. His quoque Germana tamen haud poterunt fore vana, Quaerenti verba florum splendore superba, Si teneant puram, non degeneremque figuram. Sit cibus et potus noster saturatio totus, Simplex est prorsus, sed currit commode versus. Sit fomes vitae cibus hic, nectarque cupitae, Iste figuratus facundior et mage gratus. Simplicitas pura, generosior ergo figura. Neutra spernenda propriisque locis retinenda. Arte loqui imbutos imitare sapore locutos. Ore disertorum rape tu quodcunque decorum.
 
 ### Item alias eidem aliqua.
 
 
-[0066C] {#pl.87.0066c}
+[66C] {#pl.87.66c}
 Item alias eidem aliqua.
 Cur geminum fratris, valeas, flos splendide matris, Tecum in floretis liceat mihi ludere laetis, Quae cruce reclusus vernans fundit paradisus, Sidera per meritum cor, Elysioque petitum. Te spes atque fides solident, quae major et his est. Si tibi per trinum sit pax, sit vita per unum, Cum quo ridebis, specie sed quando videbis Ipsum perfecte, trahe me tecum, prece macte, Quem nimis optamus, facie simul ut videamus.
 
 ### In nolam capituli versus antiqui.
 
 
-[0066D] {#pl.87.0066d}
+[66D] {#pl.87.66d}
 In nolam capituli versus antiqui.
 Praeceptor fratres hoc signo convocat omnes, Exemplo Domini cum lavat unda pedes. Nec non consilium constat si forte gerendum, Hoc moniti signo conveniunt subito. Laudibus et noctis interdum rite peractis, Captamus somnum, si dederit sonitum. Coeperit at radiis Phoebus conspergere lucem, Hoc resonante sopor ocius omnis abit.
 
@@ -262,7 +261,7 @@ Servum, Galle, tuum libri decus hoc Herimannum Divite cum voto tibi perfecisse m
 ### In calce Codicis, sed alia manu sunt sequentes.
 
 
-[0067A] {#pl.87.0067a}
+[67A] {#pl.87.67a}
 In calce Codicis, sed alia manu sunt sequentes.
 Galle, tuos famulos magna pietate reserva. Turpia verba loqui dominabus, turpia clero, In laico signum perditionis erit. Dat probitas speciem, sed non species probitatem, Qui probitate caret, nil sibi forma valet. Omnia naturae praepostera legibus ibunt, Floribus et linguis quod tam mirabile signum.
 
@@ -273,7 +272,7 @@ Munus 3 Burchardi Patris hoc servetur honori. Auferat hoc ullus, huic non sit po
 ### Et alteri.
 
 
-[0067B] {#pl.87.0067b}
+[67B] {#pl.87.67b}
 Et alteri.
 Nortbertus donum dedit hoc tibi, Galle, decorum, Huic ob mercedem, paradisum da fore sedem.
 In quodam vetustissimo opere biblico, quod pinxerat Marcellus monachus, et Gisalbertus subdiaconus, est sermo ad clericos, proverbia, etc., heroico versu, cujus tamen sint, nescio. In eodem bibliorum armario habes itidem heroico versu varios variorum bibliorum partium inscriptione Hartmuti abbatis. In antiquissimo item codice, ubi pictus est Harckerus, supersunt hi versiculi: Auferat hunc librum nullus hinc omne per aevum Cum Gallo partem quisquis habere cupit.
@@ -281,7 +280,7 @@ In quodam vetustissimo opere biblico, quod pinxerat Marcellus monachus, et Gisal
 ### Et infra:
 
 
-[0067C] {#pl.87.0067c}
+[67C] {#pl.87.67c}
 Et infra:
 Istic perdurans liber hic consistat in aevum, Praemia patranti sint ut in arce poli.
 
@@ -308,7 +307,7 @@ Bissenos magni doctoris in ordine libros Augustini in hoc corpore, lector, habes
 ### Item in ejus ipsius volumen de decem chordis sic:
 
 
-[0068A] {#pl.87.0068a}
+[68A] {#pl.87.68a}
 Item in ejus ipsius volumen de decem chordis sic:
 Exsuperat auri pretium seu topaziorum Hic Augustinus quod parat Aurelius. Tange decem chordas; Domino tres 4 tange sonoras. Septem dilecto discrimina tange propinquo.
 
@@ -327,7 +326,7 @@ Hanc partem Gallo patrat Vodalricus et Utto.
 ### In Bedam.
 
 
-[0068B] {#pl.87.0068b}
+[68B] {#pl.87.68b}
 In Bedam.
 Quam clari abbates Gozpertus et Ymmo operantes.
 
@@ -346,7 +345,7 @@ Explicat egregiae memorandum dogma sophiae, Non Jovis hanc tactam generasset bar
 ### Papienses aiunt illum morbo suo obiisse in ergastulo. Idem Codex ms. In opere Hieremiae, Abdiae, Zachariae, Malachiae, et Abacuchi leguntur.
 
 
-[0068C] {#pl.87.0068c}
+[68C] {#pl.87.68c}
 Papienses aiunt illum morbo suo obiisse in ergastulo. Idem Codex ms. In opere Hieremiae, Abdiae, Zachariae, Malachiae, et Abacuchi leguntur.
 Sors signatur in his populi partitio virgis Cornua regnorum signant haec vim variorum, Cives angelici sunt hi sub nomine fabri. Impietas immersa malis monstratur iniquis. Gentibus errorum defertur summa malorum, In quo quaesisti Jacob, quem semper amavi, Est aries victus, victor supereminet hircus.
 
@@ -357,7 +356,7 @@ Rumor de veteri faciet ventura timeri. Omnibus omnia non mea somnia dedere primu
 ### In Hieronymo super Ezechielem.
 
 
-[0069A] {#pl.87.0069a}
+[69A] {#pl.87.69a}
 In Hieronymo super Ezechielem.
 Bis septem libris Hieronymus Ezechielem Explanat bis quattuor hic lege posteriores. Quos te difficile nimis explanasse fatetur.
 
@@ -370,32 +369,32 @@ De sancta Wyborada sanctimoniale virgine prophetissa, martyre.
 Festum diem Wiboradae Virginis et martyris, Geminantem tripudium Cum coronis geminis, Una omnes veneramur Vocibus cum consonis.
 
 
-[0069B] {#pl.87.0069b}
+[69B] {#pl.87.69b}
 Isthaec postquam diu vita Desudavit practica, Desiderans jam quieta Vacare theorica, Sedem sibi eligebat Clausulae ergastula.
 In qua perfruens saepe Visione coelica, Divinitus devastandam Ab Ungeris Alemanniam Suae quoque passionis Praecognovit gloriam.
 Hujus passionis die Gratulamur annua, Postulemus unanimes Illius suffragia Mereatur consolari Ut nostra miseria;
 
 
-[0069C] {#pl.87.0069c}
+[69C] {#pl.87.69c}
 Amissaeque diu lumen Reintrare patriae, Quam lilio virginali Intraverat hodie Redimita, proprioque Roseata sanguine.
 Quod dignare nobis, simplex Trinitas, concedere Ne pretium quod profluxit, Christe, tuo latere Annuletur jam redemptis Ad perenne vivere. 5
 
 
-[0069D] {#pl.87.0069d}
+[69D] {#pl.87.69d}
 Ultima saecli generate meta Vincis antiquos lyricos poetas, Pindarum, Flaccum, reliquosque centum Carmine major.
 Tu prophetarum celebres camoenas David, Isaiae, parili decore Aemulans, 6 tempus sine laude nudum Schemate vestis.
 Gesta tu Galli domini beati Pange, decanta, modulare, psalle, Munus hoc mandat tibi Christus auctor, Arripe laetus.
 Forsan et lassus titubas, vel erras, Curro festinans, celerans levabo, Et pedes firmans teneros praeibo Calle modesto.
 
 
-[0070B] {#pl.87.0070b}
+[70B] {#pl.87.70b}
 Spiritus summi, Patris, atque Nati, Unctor, adjutor tibimet revolvat Quidquid est hujus memorare sancti Carmine dignum.
 Chare quid linguam taciturnus abdis, Laudibus Galli neque laetus instas Cujus es victu spoliisque factus . . . . . Virilis.
 Quid prodest temet studiis librorum, Tam brevis vitae morulas dicasse, Corpus ac fractum macerasse tantum Si nihil audes?
 Sic ocellorum potiaris usu, Organo vocis careas nec unquam, Munus et gaudens manuum retentes, Scribe quod hortor.
 
 
-[0070C] {#pl.87.0070c}
+[70C] {#pl.87.70c}
 Si times solus grave ferre pondus, Colla nec multum reprimantur arcta Fasce tam magno relevabo temet: Psalle vicissim.
 
 ### Rescripta Hartmanni ad epistolam Notkeri sibi prolatam.
@@ -404,13 +403,13 @@ Quid est, Pater dulcissime, Strictum jubes quod currere Artis metrorum vinculis,
 Instas precum certamine Jussu perurges jugiter, Nec passus ullam protinus Cogis, moram, rescribere.
 
 
-[0070D] {#pl.87.0070d}
+[70D] {#pl.87.70d}
 Tecum jubes colludere, Dulci vicissim carmine, Cum vate tam praenobili Rudem poetam et rusticum.
 Taurum cupis fortissimum Buclae tenellae jungere Vinumque mite disparis Gustu saporis tingere.
 Si quid tamen tu virium Tractu pari remiseris, Utcunque jam subdor jugo, Nec ferre tamen renuo.
 
 
-[0071A] {#pl.87.0071a}
+[71A] {#pl.87.71a}
 Adsit pii sanctissima Galli Patris clementia Mi jam tuis promptissime Jussis volenti cedere.
 
 ### Principium libri secundi de Vita sancti Galli, quod ideo ascribo, quod tantumdem adhuc vidi.
@@ -418,7 +417,7 @@ Principium libri secundi de Vita sancti Galli, quod ideo ascribo, quod tantumdem
 NOTKERUS. Circuitu longo vitans contingere limen Quo caleat pariter dives, inopsque simul. Ut cecinit sensu verax Horatius isto, Caetera vitandus lubricus atque vagus. Pallida mors aequo pulsans pede, sive tabernas, Aut regum turres: Vivite, ait, venio. Ac veluti David sermone probatus et actu, Quis mortis valvas effigiet patulas? Galle, tuam moestus congor describere mortem, Quem cuperem nostris vivere temporibus.
 
 
-[0071B] {#pl.87.0071b}
+[71B] {#pl.87.71b}
 HARTMANNUS. Posco, magister Inclyte Notter, Ultima Galli Verba renarra. Non ego tanta, Tam puerilis, Dogmata promam Tam senis alti.
 
 ### Habes in hoc prototypo, oratione soluta, prolegomena Notkeri in Vitam eamdem lectu dignissima, et sequentes versiculos:
@@ -428,16 +427,16 @@ NOTKERUS. Sidonius de Constantis quam nomine dicunt Urbe, volens Gallum pellere 
 ### Ibidem sequitur origo nominis Constantia et Chronberg, quem Cornelium appellant per fibulas ibi repertas frequentatum, et Githerae.
 
 
-[0072A] {#pl.87.0072a}
+[72A] {#pl.87.72a}
 Ibidem sequitur origo nominis Constantia et Chronberg, quem Cornelium appellant per fibulas ibi repertas frequentatum, et Githerae.
 
 
-[0072B] {#pl.87.0072b}
+[72B] {#pl.87.72b}
 Et NOTKERUS.
 Cumque pro Christo patriam, parentes, Rura, cognatos, genus, et caducam Gloriam mundi, simul abdicarent, Pergere certant.
 Corde laetantes, alacres et omnes, Orbe jam toto celebrata sese Cominus gaudent adiisse tecta Plena salutis.
 Caetera desunt.
 
 
-[87] {#pl.87.87}
+[87] {#pl.87.87.2}
 Innuit dormitorium subtus habens calefactoria ejusdem domus. [CAN.] Aliis valetudinarium; Scriver. not. ms. in [CAN.] Burchardus, cognomine Ingenitus, quod ex utero matris excisus, et arvinae porci, ubi incutesceret, inclusus, filius Ulrici comitis de Linzgois, Buochorn, et Monte forti, Wendelgardae comitissae de Buochorn, Henrici Ancupis ex sorore Hedwige pronepos, anno 959, creatur abbas sancti Galli. Imperatori Ottoni Magno ita charus fuit, ut eum filium appellaret. Scripsit Ottoni epistolam pro confirmando Notkero, quem propter disciplinae severitatem, piperis granum vocabant, in haec verba: Summae post Deum Majestatis dominis meis, Burchard abbas semivivus, annis meis et senio finem mihi vitae in januis habentibus; ne pastos oves, pater filios improvisos relinquam, domini mei, privilegium gratiae vestrae me sollicitavit. Misi itaque vobis, fiduciam vestri habens, dilectum meum, mihi adhuc vivo sufficiendum, a viris virtutum optimis moribus assuefactum, sancto Gallo, ut confido, vobisque placiturum. Misi autem vobis et testes meos ter tres idoneos. qui eum coram vobis ferula mea reddita, et indulgentia mihi petita, singuli eligant. Valeat Regnum vestrum et imperium in Domino dominorum. Amen. Neque enim dubito donum, de quo hic mentio, fuisse Burchardi primi; nisi quis malit referre ad Burchardum II, qui monasterii legitur thesaurum ditasse cappis, casulis, albis, palliis, libris, etc., qui cum Henrico Bavaro contra Saracenos in Campaniam profectus obiit, in Franckenmunster sepultus anno 1034, hoc epitaphio: Angelicis comitatus ovans quae sidera flammis, Praesulis vicem flammis Burchard gessit plebi suae sanctae, Celsithronum didicit precibus pulsare tonantem, Inditur aethereae felix qua spiritus aulae Transit, et altithronum gaudet modo visere regem. Tria prima praecepta Decalogi Deo, septem posteriora proximo servanda. Divus P. N. Notkerus, inquit Metzlerus, edidit post Walefridum Vitam sancti Galli metrice III libris, de quo opere, quod hactenus non vidi, nisi pauca haec, ea subjiciam. Notandum scripsisse Notkerum nostrum stylo et modo dialogi, ubi quidem interlocutore usus est primo Hartmanno Juniore discipulo suo, sancti Udalrici postea praeceptore, deinde reliquum cum Raperto Juniore patruele suo, Ratperti autem senioris nepote, quem ipse quoque docuit, absolvit. Ut habet liber ms. ex quo sequentia a me sunt descripta ( Haec Metzlerus ). Videtur alludere ad aliquam historiam, quam Hartmannus scripserit, unde forte quod tribuit Hartmanno abbati ipsius.

@@ -1,25 +1,24 @@
 ---
-id: pl.147.1178
-sigla: pl.147.fragments-from-the-ordinary
+id: pl.147.1178.la
+work: pl.147.1178
 title: "Fragments from the Ordinary"
-work: "Fragments from the Ordinary"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 147"
-columns: "147–0135A"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 147"
+columns: "147–135A"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1178.xml)"
 status: current
-anchors: "sigla.reference — {#pl.147.colN}"
+anchors: "migne-column — {#pl.147.colN}"
 ---
 
 # Fragments from the Ordinary
 
 **Author**: Uncertain author  
 **Series**: PL 147  
-**Columns**: 147–0135A  
-
+**Columns**: 147–135A  
 [147] {#pl.147.147}
 Fragmenta ex Ordinario
 FRAGMENTA Ex Ordinario ms. cathedralis ecclesiae Rotomagensis. Sequentes caeremoniae non observantur in eadem ecclesia.
@@ -28,7 +27,7 @@ FRAGMENTA Ex Ordinario ms. cathedralis ecclesiae Rotomagensis. Sequentes caeremo
 ( In Nativitate Domini, in fine I nocturni. )
 
 
-[0133C] {#pl.147.0133c}
+[133C] {#pl.147.133c}
 Omnes de secunda sede in superliciis in modum coronae cantent prosam. Cantor cum cappa sua nigra stans ante 201 formam chori incipiat Felix Maria.
 
 ### Post nonum responsorium.
@@ -43,7 +42,7 @@ Residuum officii fere concordat cum officio Dominicae in Albis.
 ### In festo sanctae Trinitatis.
 
 
-[0134C] {#pl.147.0134c}
+[134C] {#pl.147.134c}
 In festo sanctae Trinitatis.
 Nota quod ad II, V et VIII lectiones majus altare, sepulturae regum incensentur, et archiepiscopus et decanus, si praesentes fuerint, a duobus sacerdotibus canonicis in cappis, et postea chorus a duobus pueris. Et sic fiat in omnibus festis triplicibus.
 
@@ -63,7 +62,7 @@ Ad missam.
 In diebus Paschae, Pentecostes, Assumptionis, Dedicationis ecclesiae, et S. Romani, ad missam.
 
 
-[0135A] {#pl.147.0135a}
+[135A] {#pl.147.135a}
 Omnes cappae in choro, novem sint in linea [ al., in medio.]
 
 ### In Assumptione B. Mariae, ad I Vesperas.

@@ -1,17 +1,17 @@
 ---
-id: pl.112.7834
-sigla: pl.112.hymns
+id: pl.112.7834.la
+work: pl.112.7834
 title: "Hymns"
-work: "Hymns"
 creator: "Rabanus Maurus"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 112"
+authority-type: father
+edition: "PL 112"
 columns: "112"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7834.xml)"
 status: current
-anchors: "sigla.reference — {#pl.112.colN}"
+anchors: "migne-column — {#pl.112.colN}"
 ---
 
 # Hymns
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.112.colN}"
 **Author**: Rabanus Maurus  
 **Series**: PL 112  
 **Columns**: 112  
-
 [112] {#pl.112.112}
 Hymni
 SECTIO SECUNDA.--HYMNI.
@@ -222,5 +221,5 @@ XXVIII.--IN EODEM FESTO.
 Jesu, Salvator saeculi, Redemptis ope subveni, Et pia Dei genitrix Salutem posce miseris. Coetus omnes angelici Patriarcharum cunei Et prophetarum merita Nobis precentur veniam. Baptista Christi praevius Et claviger aethereus, Cum caeteris apostolis Nos solvant nexu criminis. Chorus sacratus martyrum, Confessio sacerdotum Et virginalis castitas Nos a peccatis abluant. Monachorum suffragia Omnesque cives coelici Annuant votis supplicum Et vitae poscant praemium. Laus, honor, virtus, gloria Deo Patri et Filio, Sancto simul Paraclito, In saeculorum saecula. Amen.
 
 
-[112] {#pl.112.112}
+[112] {#pl.112.112.2}
 a Libro II de Institutione clericorum, cap. 49, hymnos dici vult Rabanus quaecunque in laudem Dei carmina dicuntur; usum eorum Christi et apostolorum exemplo commendatum; et valere quidem ad movendum pie animum, et inflammandum divinae dilectionis affectum: alios afflatu superno, alios humano ingenio factos. Auctores hymnorum Ecclesiam habere praecipuos: in Occidentis Ecclesia, sanctos Hilarium et Ambrosium. Hactenus ex Rabano, qui hos aliosque aemulatus, hymnodiam contexere aggressus est, ex qua non pauca carmina in hanc diem Ecclesia usui publico consecrare, aut a majoribus accepta retinere voluit. Et hymnorum certe canendorum studium quantopere Rabanus in suorum discipulorum animis excitarit, et in caetera monasteria exemplum derivarit, docent hymni antiquorum Patrum, qui nuper ex Sangallensi bibliotheca prodierunt, tom. V Antiq. Lect. Porro hymnos nonnullos hic reperiri qui scriptoribus aliis vindicari possint, haud diffitear; et quia vetustae membranae manu non antiquissima nonnullos insertos observavimus, eos ad discrimen faciendum asteriscis insignivimus; reliquos plerosque, quia eodem charactere et titulo versuum Rabani praescripti sunt, eidem seu prolis legitima parenti, transcribere nil veromur. a Jurisconsultus clarus Henricus Canisius cum Theodolfi Aurelianensis episcopi poema recenset, quod tom. V Antiq. Lectionis evulgarat, tom. VI promit inter alia et hunc hymnum sane dulcem, de Natali Domini, metro trochaico tetrametro scriptum, et ingenue fatetur in libro quo usus est auctorem nullum prodi, ut conditione possidentium hic uti meliore liceat. a Thus, myrrham, aurum ab Ophir. Hoc postremum ad Salomonis classem, quae aurum ex Ophir apportavit, aliaque loca Scripturae veteris alludere videtur. De situ et notatione Ophir multum inquirunt Scripturae interpretes. Adi B. Ariaemotani praefationem in Phaleg. Joseph. Acost. lib. I, c. 3, etc de Novo orbe, Bochium in psal. CXIX. a Primus hic hymnus est, qui in multis Galliarum et Germaniae Ecclesiis receptus. Retulit eum in Thesaurum suum, caute, siquidem legendus, Georgius Fabricius, incerti auctoris titulo. Inspeximus hymnorum librum, Coloniae ante centum annos Henrici Quentelii typis excusum, una cum expositione, ut magna tunc temporis erat ecclesiasticorum carminum reverentia, in quo nonnulli ex his, seu in Ecclesia usitati enarrantur; v. g. IX: de Ascensione Domini, et XVIII: Praeco praeclarus, sacer et propheta, de natali S. Joannis Baptistae: tum. XIII: Fit porta Christi pervia. Denique XII: Quod chorus vatum venerandus olim, in Purificatione S. Mariae. Nam caeteri, quos Ecclesia Romana frequentat, Veni, creator Spiritus, hic X, ab aliis S. Ambrosio. Aurea luce XVII. SS. apostolorum Petri et Pauli feriis, Elpi Sever. Boetii uxori. Christe Sanctorum, XIV et XVI. Tibi Christe, splendor Patris, qui in laudem Michaelis archangeli canuntur, incerto auctori tribuuntur. a Si quaeritur utrum Rabanus carminis auctor sit necne, hoc sane memoratu dignum est, exstare in omnibus fere breviariis vetustis Germaniae, neque tamen Italiae, Angliae, etc. In hodiernis Ecclesiae libris deesse sciunt omnes. DANIEL. a Cantatur in Dedicatione S. Michaelis ad Laudes. Noli mirari, reliquorum archangelorum omniumque spirituum coelestium et Mariae, quae angelorum est regina, mentionem factam esse. Est enim festum omnium angelorum, ut in Collecta patet et lectione quarta et sequentibus. DANIEL. a SS. martyrum Marcellini et Petri gloriosa et plena miraculis exstitit translatio; quam Eginhardus, ex Caroli Magni et Ludovici filii palatino religiosus et eruditissimus abbas, quatuor libris, qui tomo VII Suriano leguntur, accurate pieque descripsit; Annalium ecclesiasticorum scriptor excerptum anno Christi 826 et sequentibus attexuit. Primus adventus martyrum ex urbe Michilunstadium, in saltu cui nomen Odonowald, inter Nicrum et Moenum, sex circiter leucis a Moeno flumine dissitum, quo in loco recens Eginhardus secessum vitae tranquilliori, et basilicam crexerat, sed eo dum tempore non dedicatam. Hic martyres depositi, multis supernae monitis urgebant discessum, donec repetitis mandatis, septem continuo diebus, perenni sanguinei humoris scatebra distillantes impetrarunt evectionem; conditique sunt basilica Mülinheimia, ubi nunc cum amplissimo monasterio, cui Eginhardus praefuit, basilica et oppidum Seligenstadium Moguntinae ditionis, ad Moenum amnem situm est. Horum itaque martyrum patrociniis indulget hic Rabanus, et memoriam sibi familiarem (nam diurno non multo amplius itinere Fulda distat) impense veneratur. b Eginhardum basilicae conditorem memorat, hujus successorem Ratlaicum presbyterum et abbatem, basilicae novam fabricam vel aulam adjecisse, qua martyres decentius accubarent, atque ad t tuli decus poposcisse ingenium amici poetae. Ratlaicus is qua consilii, virtutis, doctrinaeque praestantia, postea in Ludovici imp. palatio floruerit, ex ejus epitaphio cognoscetur. Prorsus eumdem censemus, quem Eginhardus in Actis translationis SS. martyrum, suum vocat notarium; et cujus perspicaci industria solertiaque corpora ista primum in Urbe ex crypta basilicae S. Tiburtii extracta, indeque magnis itineribus, ausu non magis forti quam felici successu ductuque coelitum, ad Moenum translata sunt, renovatis ubique, et quacunque incederent, impressis veterum sanctorum, quae in ejusmodi trajectu evenire solent, miraculorum vestigiis. Una vero littera mutata, passim Eginhardo dicitur Ratlaicus. a De sex aetatibus. b Carmen, ἄμετρον et acrostichis est alphabeti serie. Charitatis aeque bona atque avaritiae sordes ob oculos ponens; mendis scatebat, et metri inconcinnitas sermonisque barbaries dubitare suadent an in Rabani partu numerari debeat.

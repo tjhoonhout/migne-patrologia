@@ -1,17 +1,17 @@
 ---
-id: pl.011.2579
-sigla: pl.11.laws-against-the-donatists
+id: pl.011.2579.la
+work: pl.011.2579
 title: "Laws against the Donatists"
-work: "Laws against the Donatists"
 creator: "Various authors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 11"
+authority-type: father
+edition: "PL 11"
 columns: "11–1432D"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2579.xml)"
 status: current
-anchors: "sigla.reference — {#pl.11.colN}"
+anchors: "migne-column — {#pl.11.colN}"
 ---
 
 # Laws against the Donatists
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.11.colN}"
 **Author**: Various authors  
 **Series**: PL 11  
 **Columns**: 11–1432D  
-
 [11] {#pl.11.11}
 Leges in Donatistas
 LEGES IN DONATISTAS.
@@ -135,7 +134,7 @@ Caetera, et in his quidem, de exilio, et quidem solitario, episcoporum et minist
 Caeterum hujusce legis ῥητῶς, an vero legis 52 supr. an utriusque executorem post Marcellini mortem, de quo l. prox. Dulcitium tribunum et notarium Honorius in Africam miserit (quo alioquin pertinent quae Augustinus scribit lib. II Retract. cap. 59) dubium videri possit: Baronius id de hac leg. accepit: Ego non minus accipiam de superiore l. 52, ubi et Dulcitius ipse indicari videtur his verbis: Qui nisi executori exigendi, id est, fuerint praesentati, etc. Augustinus saepe meminit hujus Edicti, et per sacram Scripturam ostendit id justissimum esse: ac nominatim in tractatibus expressis super hoc, inculcat epist. 59, ad Comitem Bonifacium (cui titulus: de corrigendis moderate Romanis: epist. 61, ad Dulcitium: in libris contra Gaudentium: epist. 48 ad Vincentium, de corrigendis haereticis per vim, ut jure Romano testamenta condentes et jure divino . . . . testamentum rumperent, vid. lib. I contra Gaudentium c. 19, t. 7, p. 259; Mitiora in eos constituit Imp. exilium vobis voluit inferre, non mortem, etc. Magnam vero haec lex et d. l. 12, utilitatem attulere: vide Augustinum d. epist. 50 et epist. 48, et contra Gaudentium lib. I, c. 29, p. 61.
 
 
-[1428C] {#pl.11.1428c}
+[1428C] {#pl.11.1428c.2}
 XXXVI. Contra Donatistas ante triennium gesta, sub notione Marcellini cognitoris, hoc tempore jam mortui, perpetuam nihilominus firmitatem habere jubet hac constitutione Honorius imp. anno D. 414, subjecta generali regula (quae notanda est:) Morte cognitoris perire non debere publicam fidem. Nempe publica fide gesta, atque in publica monumenta seu acta semel relata perpetuam fidem faciunt, et ut hanc legem efferunt lib. VI, tit. I, Basilica, τὰ ἐν δικαστηρίω ἀνενεχθέντα ἐν ὑπομνήμασιν ἰσχυρῶς διαμένουσι, καὶ τελευτῶντος τοῦ δικαστοῦ, et Chrysostomus λόγω ά. εἰς τὴν ἁγίαν Πεντηκοστὴν, tom. VIII, pag. 609, ἐν δικαστηρίω ἅπερ ἅν ἐπὶ ὑπομνημάτων ὁ δικαζόμενος φθέγξηται πάντως ἐγγράφεται διηνεκῶς, καὶ ἐξαλειφθῆναι οὐκ ἓνι λοιπόν. Tantum abest mors cognitoris eis quidquam derogare valeat. Non ut alia mors solvit, ita et mors cognitoris gesta quoque publica solvit.
 
 

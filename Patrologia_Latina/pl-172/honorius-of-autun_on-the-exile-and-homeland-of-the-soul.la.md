@@ -1,17 +1,17 @@
 ---
-id: pl.172.5820
-sigla: pl.172.on-the-exile-and-homeland-of-the-soul
+id: pl.172.5820.la
+work: pl.172.5820
 title: "On the Exile and Homeland of the Soul"
-work: "On the Exile and Homeland of the Soul"
 creator: "Honorius of Autun"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 172"
+authority-type: father
+edition: "PL 172"
 columns: "172–1246C"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5820.xml)"
 status: current
-anchors: "sigla.reference — {#pl.172.colN}"
+anchors: "migne-column — {#pl.172.colN}"
 ---
 
 # On the Exile and Homeland of the Soul
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.172.colN}"
 **Author**: Honorius of Autun  
 **Series**: PL 172  
 **Columns**: 172–1246C  
-
 [172] {#pl.172.172}
 De exsilio et patria animae
 DE ANIMAE EXSILIO ET PATRIA, ALIAS, DE ARTIBUS. (Protulit in lucem ex ms. cod. inclytae carthusiae Gemnicensis in Austria ven. D. P. Leopoldus Widemann; edidit R. P. Bern. PEZIUS Thes. Anecdot. t. II, parte. I, col. 225.)

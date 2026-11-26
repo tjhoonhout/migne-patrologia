@@ -1,17 +1,17 @@
 ---
-id: pl.162.8288
-sigla: pl.162.history-of-the-monastery-of-chaumousey
+id: pl.162.8288.la
+work: pl.162.8288
 title: "History of the Monastery of Chaumousey"
-work: "History of the Monastery of Chaumousey"
 creator: "Seher of Chaumont"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 162"
+authority-type: father
+edition: "PL 162"
 columns: "162–1152B"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/8288.xml)"
 status: current
-anchors: "sigla.reference — {#pl.162.colN}"
+anchors: "migne-column — {#pl.162.colN}"
 ---
 
 # History of the Monastery of Chaumousey
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.162.colN}"
 **Author**: Seher of Chaumont  
 **Series**: PL 162  
 **Columns**: 162–1152B  
-
 [162] {#pl.162.162}
 Historia monasterii Calmosiacensis
 DE PRIMORDIIS CALMOSIACENSIS MONASTERII ORDINIS S. AUGUSTINI IN DIOECESI TULLENSI LIBRI DUO AUCTORE SEHERO PRIMO EJUSDEM MONASTERII ABBATE(Edidit D. MARTÈNE, Thesaur. Anecdot., tom. III, col. 1160, ex schedis reverendissimi Patris Hugonis, abbatis Clarifontis et coadjutoris Stivagiensis)

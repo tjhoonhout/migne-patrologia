@@ -1,17 +1,17 @@
 ---
-id: pl.157.8005
-sigla: pl.157.letters
+id: pl.157.8005.la
+work: pl.157.8005
 title: "Letters"
-work: "Letters"
 creator: "Robert of Molesme"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 157"
+authority-type: father
+edition: "PL 157"
 columns: "157–1294C"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/8005.xml)"
 status: current
-anchors: "sigla.reference — {#pl.157.colN}"
+anchors: "migne-column — {#pl.157.colN}"
 ---
 
 # Letters
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.157.colN}"
 **Author**: Robert of Molesme  
 **Series**: PL 157  
 **Columns**: 157–1294C  
-
 [157] {#pl.157.157}
 Epistolae
 S. ROBERTI EPISTOLAE.

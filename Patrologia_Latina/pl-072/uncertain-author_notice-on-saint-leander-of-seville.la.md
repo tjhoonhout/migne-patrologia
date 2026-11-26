@@ -1,17 +1,17 @@
 ---
-id: pl.072.1555
-sigla: pl.72.notice-on-saint-leander-of-seville
+id: pl.072.1555.la
+work: pl.072.1555
 title: "Notice on Saint Leander of Seville"
-work: "Notice on Saint Leander of Seville"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 72"
+authority-type: father
+edition: "PL 72"
 columns: "72"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1555.xml)"
 status: current
-anchors: "sigla.reference — {#pl.72.colN}"
+anchors: "migne-column — {#pl.72.colN}"
 ---
 
 # Notice on Saint Leander of Seville
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.72.colN}"
 **Author**: Uncertain author  
 **Series**: PL 72  
 **Columns**: 72  
-
 [72] {#pl.72.72}
 Notitia
 NOTITIA.(Ex Cave.)

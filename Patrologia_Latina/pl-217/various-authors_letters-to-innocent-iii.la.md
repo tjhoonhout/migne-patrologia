@@ -1,17 +1,17 @@
 ---
-id: pl.217.2548
-sigla: pl.217.letters-to-innocent-iii
+id: pl.217.2548.la
+work: pl.217.2548
 title: "Letters to Innocent III"
-work: "Letters to Innocent III"
 creator: "Various authors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 217"
+authority-type: father
+edition: "PL 217"
 columns: "217"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2548.xml)"
 status: current
-anchors: "sigla.reference — {#pl.217.colN}"
+anchors: "migne-column — {#pl.217.colN}"
 ---
 
 # Letters to Innocent III
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.217.colN}"
 **Author**: Various authors  
 **Series**: PL 217  
 **Columns**: 217  
-
 [217] {#pl.217.217}
 Epistolae ad Innocentium III
 VARIORUM AD INNOCENTIUM III EPISTOLAE.
@@ -28,65 +27,65 @@ VARIORUM AD INNOCENTIUM III EPISTOLAE.
 I. G. Lingonensis, R. Gabilonensis, episcoporum; G. de Cistercio, N. de Firmitate, G. de Pontiniaco, et O. de Claravalle, abbatum.--Pro militibus de Calatrava. (Anno 1198.)[HENRIQUEZ, Menologium Cisterc., II, 484,]
 
 
-[0283A] {#pl.217.0283a}
+[283A] {#pl.217.283a}
 Reverendissimo domino et Patri INNOCENTIO, Dei gratia summo pontifici, G. eadem gratia, Lingonensis episcopus, R. eadem Cabilonensis episcopus, G. de Cistercio, N. de Firmitate, G. de Pontigniaco, et G. de Claravalle dicti abbates salutem et tam devotum, quam debitum subjectionis et reverentiae famulatum.
 Sanctae Paternitati vestrae rei gestae seriem declaramus de fratribus Calatravensis militiae, qui nunc de Salvaterra dicuntur, postquam idem castrum Calatrava occupatum est a paganis, quo ordine Morimundensis domus filii facti sunt, ea ratione et obnoxietate filiationis, qua filia domus matri domui subjicitur, respicit et tenetur, quatenus si quis aliquid contra hoc moliri nititur, viso testimonio nostro, totum molimen ejus auctoritatis apostolicae judicio destruatur. Cum fratres Calatravenses ab ipsa inchoatione sua, Cisterciensem professi sint ordinem, hoc se censeri nomine gratulantes, sub quo in omnibus fere Christianitatis partibus nomen Dei a fidelibus benedicitur et laudatur. Placuit magistro et fratribus de Calatrava, ut idem magister, anno Domini 1187, se Cisterciensi capitulo praesentaret, ibique cum litteris regis Castellae et precibus magnatum de Hispania postulationem suam et suorum faceret, quatenus eidem ordini Cistercii incorporarentur arctius et junctius unirentur.
 
 
-[0283C] {#pl.217.0283c}
+[283C] {#pl.217.283c}
 Bonum visum est in oculis omnium petitio eorum, et quia de religione manabat admissa est. Praeceptum est communi assensu, et deliberatione capituli, ut essent filii Morimundi, utque abbas et domus eadem in eos jus illud filiationis haberet, quale in Morimundo noscitur habere Cistercium, id est, auctoritatem visitationem annuam faciendi, magistrum qui loco abbatis est creandi, vel amovendi; culpas quae accidunt emendandi, ultionem de excessibus exigendi, et similia. Traditum est institutum et vitae norma praescripta, et de victu et vestitu deinceps ab eis observanda traditio, ac de caeteris spiritualibus studiis, quae in ordine conservantur, quae ipsi gratanti voto et animo susceperunt, sicut in rescripto chartae, quae inter illos et Morimundenses facta fuit, quam hic ideo, ut vobis palam fiat, compegimus et scripsimus in promptu est intueri, etc.
 
 
-[0284A] {#pl.217.0284a}
+[284A] {#pl.217.284a}
 Constitutiones militum de Calatrava quae Innocentio III confirmandae proponuntur.
 « Frater Wido, Cisterciensis humilis minister, cum episcopis et abbatibus totius capituli, venerabili fratri Nunno magistro et universitati fratrum de Calatrava, salutem et fraternae charitatis affectum.
 « Laudabile propositum vestrum, quo a militia mundi ad Christi militiam conversi, inimicos fidei expugnare statuistis, plurimum approbamus, omnipotenti Deo, qui quos vult, quomodo vult ad se trahit, et alium sic, alium quidem sic ad suum obsequium convertit, gratias agentes, pro profectu vestro et augmento, merito et numero, apud eum humiliter supplicamus. Quod autem postulastis, suscipi vos videlicet in communionem beneficiorum ordinis nostri, non ut familiares, sed ut vere fratres, gratanter annuimus. Quod consequenter vivendi formam praescribi vobis auctoritate nostra exigitis, nos communicato consilio, de victu ac vestitu vestro pauca vobis capita exprimere non negligendum putavimus. Lineis itaque in femoralibus tantum uti vobis licebit; vestes moderatas, honestas, commodas ad consilium domini Morimundensis et magistri vestri habeatis, et scapulare pro habitu religionis. Vestiti et cincti dormietis, et in oratorio, et in refectorio et in dormitorio, et in coquina juge silentium tenebitis. Summopere cavebitis, ne in qualicunque veste ac superfluitatis argui, ac curiositatis possitis notari. Tribus vero in hebdomada diebus, id est, feria tertia, quinta et Dominica cum praecipuis diebus festis, carnibus vesci licebit. Uno tamen ferculo, et unius generis, quantum ad carnes pertinet, contenti eritis, et ad mensas ubique silentium tenebitis. Praeterea petitioni vestrae condescendimus, ut videlicet nulli ordinis nostri liceat quemcunque fratrum vestrorum recipere absque assensu vestro, sed et vos erga nostros eadem lege tenebimini. Cum autem ad aliquam abbatiam ordinis nostri veneritis, quoniam consuetudines nostras minus novistis, non in conventu, sed in hospitiis honeste et charitative, quantoque familiarius fieri poterit, recipiemini. Capellanos in domo vestra professos, sicut vos, in bono ordinis recipimus. Qui fratrem suum percusserit, sex mensibus ad arma et equum non accedat, tribus diebus in terra comedet. Qui magistro suo inobediens fuerit, similiter patiatur. Qui in quacunque alia obedientia positus fuerit, non contradicat. Qui in fornicatione publice deprehensus fuerit, anno uno in terra comedat, tribus diebus in septimana in pane et aqua; feria sexta disciplinam accipiat. Ab Exaltatione Sanctae Crucis usque in Pascha, tribus diebus omnes in hebdomada jejunabunt qui domi sunt; qui autem inter Saracenos, sicut magister ordinaverit, et sicut solent. De his omnibus praecipimus, ut obediatis magistro vestro et professionem faciatis sicut abbati. Qui plus aut minus his quae hic continentur quaesierit, de domo expellatur: Vos autem facimus liberos ab omni exactione abbatum. Confessiones vestras capellani, qui missas vobis cantabunt, recipient, et ipsos vos eligetis. Magister etiam capitulum quotidie teneat vobis, et duas quadragesimas jejunabitis. Si abbatias aedificare poteritis, dominus Morimundensis ordinet eas. Idem abbas Morimundi provideat quomodo per se vel per alium semel in anno visitentur. Duo monachi de eodem monasterio, postquam constructum fuerit, quoties necesse fuerit cum ipsis fratribus morabuntur.
 
 
-[0285B] {#pl.217.0285b}
+[285B] {#pl.217.285b}
 « Actum ab anno Incarnationis Domini 1198. »
 His ergo, Pater sanctissime, ita gestis et hujusmodi a capitulo taliter impetratis, idem magister ad sanctam Sedem apostolicam cum quodam monacho nuntio domini Morimundensis accessit, et haec sibi obtinuit apostolico privilegio confirmari. Qui et Morimundensis nuntius privilegium sibi innovari impetrans a praedecessore vestro piae memoriae papa Gregorio VIII super abbatiis, grangiis et possessionibus et pertinentiis, quae domus eadem possidebat, domum et ordinem et fratres de Calatrava, et omnia ad eos pertinentia, inter caetera privilegiata domui suae praedicti adjutorio reportavit. Postea vero succedentibus sibi summis pontificibus, et Morimundensibus nova a novis apostolicis privilegia requirentibus, factum est ut habeant Morimundenses in privilegiis quatuor, videlicet Gregorii, Clementis, Coelestini, Innocentii, eamdem domum, id est Calatravam in eorum qui ad ipsos pertinent annumeratione consertam. Itaque pietatem vestram quantum precum instantia possumus, exoramus, quatenus hoc jus filiationis in ipsos, quod tanto consilio et discretione concessum est Morimundensi domui, scriptis apostolicis confirmetis, ne eam contingat tali membro factione quorumlibet malignantium mutilari. Erunt forte de illis qui ad vos veniant, litteras emancipationis et avulsionis ab ordine vel translationis ad aliam domum falsis suggestionibus petituri, ambulantes in magnis, et ordini subjici dedignantes, obliti quanta in majoribus eorum humilitas fuerit; qui non in genere, non in divitiis, non in armis, non in crebris paganorum victoriis, non in reportatis locupletibus frequenter exuviis gloriantes, seipsos ordini specialiter ac fideliter Morimundo voluntarie subdiderunt. Illorum ergo temerario ab apostolica auctoritate obviandum est nisui, ne domus praedicta tam damnose et tam graviter demembretur.
 
 ### II. Juramentum fidelitatis quod fecit Joannes de Ceccano Romanae Ecclesiae, pro tuendis et conservandis regalibus sancti Petri. (Anno 1201.)MURATORI, Antiq. Ital., I, 621.
 
 
-[0286A] {#pl.217.0286a}
+[286A] {#pl.217.286a}
 II. Juramentum fidelitatis quod fecit Joannes de Ceccano Romanae Ecclesiae, pro tuendis et conservandis regalibus sancti Petri. (Anno 1201.)[MURATORI, Antiq. Ital., I, 621.]
 Anno quarto pontificatus domini Innocentii papae III, nobilis vir Joannes de Ceccano juravit fidelitatem ipsi domino papae Innocentio, de Ceccano et tota terra, quam tenet in palatio Anagnino, coram episcopis, presbyteris, diaconibus, cardinalibus, astantibus multis clericis et nobilibus Anagninis, et extraneis etiam, et militibus ipsius Joannis de Ceccano. Et recognovit Ceccanum, et totam aliam terram suam se ab Ecclesia Romana tenere. Forma vero fidelitatis haec fuit: « Ego Joannes de Ceccano, ab hac hora in antea fidelis ero beato Petro et Ecclesiae Romanae, et domino meo papae Innocentio, et successoribus ejus canonice intrantibus. Non ero in facto neque dicto, neque in consilio, aut in consensu, ut vitam perdant aut membrum, vel capiantur mala captione. Consilium, quod per se vel per nuntium, aut litteras mihi crediderint, ad eorum damnum me sciente nulli pandam. Si eorum certum damnum scivero, si possum, remanere faciam: si non possum, significabo eis per me vel per meas litteras aut nuntium, vel dicam tali personae, quam eis credam pro certo dicturam. Ceccanum et totam aliam terram meam, quam habeo, et alia regalia beati Petri, quae habet, adjutor eis ero ad defendendum: quae non habet, ad recuperandum, et recuperata ad retinendum et defendendum contra omnes homines. Haec omnia observabo bona fide, sine fraude, et malo ingenio. Sic me Deus adjuvet, et haec sancta Dei Evangelia. » Post haec mittens manus suas inter manus ipsius domini papae, fecit ei ligium hominium. Domnus autem papa investivit eum de gratia sua cum cuppa argentea deaurata. Postmodum vero eodem anno, idem domnus papa fidelitatem et servitium ipsius Joannis de Ceccano et progenitorum ejus attendens, ei castrum Sitense in beneficium assignavit.
 
 ### II bis. De fidelitate et hominio Romanae Ecclesiae praestitis ab Andrea de Calviniaco, et custodia burgi Dolensis commissa eidem. (Anno 1202.)MURATORI, Antiq. Ital., I, 623.
 
 
-[0286C] {#pl.217.0286c}
+[286C] {#pl.217.286c}
 II bis. De fidelitate et hominio Romanae Ecclesiae praestitis ab Andrea de Calviniaco, et custodia burgi Dolensis commissa eidem. (Anno 1202.)[MURATORI, Antiq. Ital., I, 623.]
 
 
-[0286D] {#pl.217.0286d}
+[286D] {#pl.217.286d}
 Anno quinto domini Innocentii III papae, nobilis vir Andreas de Calviniaco fecit fidelitatem domino papae Innocentio, de custodia burgi Dolensis, hoc modo; in Lateranensi palatio coram episcopis, praesbyteris, et diaconibus cardinalibus, astantibus militibus et clericis ipsius nobilis, abbate Dolensi, et duobus monachis suis, et multis aliis tam clericis quam laicis: In nomine Domini. Amen. Ego Andreas de Calviniaco, dominus castri Radulfi, ab hac hora in antea fidelis ero beato Petro et Ecclesiae Romanae, et domino meo papae Innocentio, et successoribus etc. (ut supra), burgum Dolense, cujus custodiam ab Ecclesia Romana teneo, et alia regalia beati Petri, quae habet, adjutor eis ero ad defendendum; quae non habet ad recuperandum: recuperata ad retinendum et defendendum contra omnes homines. Legatos et nuntios Ecclesiae Romanae honorifice suscipiam, et benigne tractabo; et per totam terram meam securum eis pro posse meo praestabo conductum. Haec omnia observabo sine fraude et malo ingenio, bona fide. Sic me Deus adjuvet, et haec sancta Dei Evangelia. Post haec mittens manus suas inter manus domini papae, fecit ei ligium hominium. Dominus autem papa investivit eumdem gratia sua de custodia burgi Dolensis.
 
 ### III. Ottonis imperatoris pactum cum Adolfo archiepiscopo Coloniensi. (Anno 1202, Sept.)Prodit jam prima vice ex codice bibl. olim Paulinae Monasteriensis, jam regiae Berolinensis, epistolas Innocentii III ad ecclesiam Coloniensem pertinentes complexo, cujus uberiorem notitiam debemus V. Cl. Roestell, diligenti operis nostri fautori, qui flagitantibus nobis, pactum utrumque Coloniense inde descriptum transmisit. Quae littera obliqua exprimuntur, in codice deleta supplere conatus sum. Causam hujus pacti ex Godefridi annalibus ad a. 1202 discimus. PERTZ, Monum. Germ. hist., Leg. II, 206. Quomodo Adolfus secundo juravit regi Ottoni et de compositione eorum.
 
 
-[0287A] {#pl.217.0287a}
+[287A] {#pl.217.287a}
 III. Ottonis imperatoris pactum cum Adolfo archiepiscopo Coloniensi. (Anno 1202, Sept.)[Prodit jam prima vice ex codice bibl. olim Paulinae Monasteriensis, jam regiae Berolinensis, epistolas Innocentii III ad ecclesiam Coloniensem pertinentes complexo, cujus uberiorem notitiam debemus V. Cl. Roestell, diligenti operis nostri fautori, qui flagitantibus nobis, pactum utrumque Coloniense inde descriptum transmisit. Quae littera obliqua exprimuntur, in codice deleta supplere conatus sum. Causam hujus pacti ex Godefridi annalibus ad a. 1202 discimus. PERTZ, Monum. Germ. hist., Leg. II, 206.] Quomodo Adolfus secundo juravit regi Ottoni et de compositione eorum.
 
 
-[0287B] {#pl.217.0287b}
+[287B] {#pl.217.287b}
 Jurabunt priores Colonienses, praepositi, abbates, decani, et scolastici, quod bona fide archiepiscopum Coloniensem inducent ad constans et fidele obsequium regis Ottonis, nec in vita Ottonis regis alii regi adhereat; quod si non servaverit, obedientiam quam ipsi debent subtrahent, et domino papae eam servabunt; obsequium autem archiepiscopo ab eis debitum regi Ottoni impendent, donec archiepiscopus ad obsequium regi Ottoni ab ipso secundum formam juramenti sui debitum revertatur. Nobiles terre qui juramentis archiepiscopo Coloniensi sunt astricti, qui nunc sunt presentes, et alii cum eorum haberi potest copia, coram rege et archiepiscopo jurabunt, quod inducent archiepiscopum Coloniensem ad constans et fidele obsequium regis Ottonis, et quod alii regi non adherebit. Quod si non fecerit, cum castris suis, et terris, ac hominibus suis, regi Ottoni servient, et non archiepiscopo, donec archiepiscopus resipiscat, et ad regem Ottonem predicto modo revertatur. Ministeriales sancti Petri 20 jurabunt pro se et pro aliis ministerialibus, ita quod alios bona fide ad idem servandum inducent, quod archiepiscopum inducent, et cetera ut supra. Quod si non fecerit, obsequium quod archiepiscopo debent, ipsi subtrahent, et regi Ottoni praestabunt, donec et cetera ut supra. 24 burgenses jurabunt pro se et pro aliis burgensibus, secundum formam juramenti ministerialium. Si autem inter regem et archiepiscopum variatum fuerit, ut rex dicat: « Archiepiscopus debito ac fideli modo mihi non adheret, » archiepiscopus econtra asserat, tres priores, tres nobiles, tres ministeriales, tres burgenses, de juratis convenient, et dictis eorum credetur vel pro rege vel pro archiepiscopo; et secundum eorum 12 dicta omnes jurati aut archiepiscopo adherebunt aut regi, secundum prescriptam formam. Ante omnia rex dabit fidem in manu domni legati 1 , quod ea quae praescripta sunt habebit rata, archiepiscopus similiter. Rex Otto monetam Aquensem a domno Walramo 2 expediet, et tam rex quam Galramus illi monetae renunciabit in perpetuum, et domnus legatus sub anathemate prohibebit monetam in Coloniensi scemate cudi Aquis nunquam, vel alibi, extra civitatem Coloniensem, et scribet Romano pontifici ut sententiam suam confirmet. Rex theloneum Dus burgense dimittet nec umquam resumet, et domnus legatus similem sententiam proferet, cum confirmatione Romani pontificis. Rex et archiepiscopus cum suis familiaribus tractabunt cum effectu, qualiter turrim regiam 3 apud Werthe cum suo theloneo destruant. Privilegium quod intercesserint inter regem et archiepiscopum legetur in publ ico, et profitebitur rex in publico, se jurasse ut diligenter ob servet quae in privilegiis scripta sunt, et quod ea numquam violabit. Archiepiscopus dabit inducias regi usque ad festum sancti Johannis Baptistae pro . . . marcis pro quibus obligaverat duci Brabantiae curtem Sinze che, et sit in optione regis in presenti fidejussores idon eos dare, vel si rex pecuniam non solverit, in festo sancti Johannis civitas Tremonia sit ypotheca archiepiscopi, donec persolvatur ei pe cunia predicta. Juramenta priorum, nobilium, et ministerialium prestab unt successores et heredes decedentium. Et si rex indebite Coloniensem archiepiscopum vel Coloniensem ecclesiam tractaverit, predicti quatuor ordines obsequium suum regi subtrahent, donec satisfaciat; et haec jurab unt. Burgenses civitatis Coloniensis jurabunt fidelitatem regi Ottoni sub hac forma: quod ab hac die in antea fidelitatem ei servabunt, Coloniensem civitatem ipsi custodient, contra omnem hominem, quamdi u ecclesia sancti Petri, archiepiscopum Coloniensem, priores, nobiles, infeodatos, et ministeriales sancti Petri, ac civitatem Coloniensem, in suo jure conservaverit.
 
 ### IV. Regis Angliae.--Orat ne ante peractum quinquennium Galfridus filius Petri peregrinetur. (Anno 1204.)RYMER, Foedera, I, 91. Claus. 6 Joh. m. 6, in Turre London.
 
 
-[0288D] {#pl.217.0288d}
+[288D] {#pl.217.288d}
 IV. Regis Angliae.--Orat ne ante peractum quinquennium Galfridus filius Petri peregrinetur. (Anno 1204.)[RYMER, Foedera, I, 91. Claus. 6 Joh. m. 6, in Turre London.]
 Reverendissimo Patri in Christo, etc. INNOCENTIO, Dei gratia summo pontifici, etc. JOANNES Dei gratia rex Angliae, etc. debitam ac devotam in omnibus reverentiam.
 
 
-[0289A] {#pl.217.0289a}
+[289A] {#pl.217.289a}
 Quoniam in tali sumus statu, quod grave esset nobis fideles nostros, qui nobis familiarius adhaerent, et de quorum fidelitate non dubitamus, et per quorum consilium terra nostra regi debet et defendi maritime; quia dies mali sunt, et de die in diem visum sit homines nostros fraudulenter et dolose a fidelitate et servitio nostro recedere, et in nos insurgere, per quod status terrae nostrae, sicut novit Sanctitas vestra, turbatur, excellentiae vestrae ea qua possumus devotione supplicamus, quatenus habita consideratione ad statum nostrum, differre velitis usque ad quatuor vel quinque annos peregrinationem dilecti et fidelis nostri Galfridi filii Petri justiciarii nostri, crucesignati; cujus praesentia nobis et terrae nostrae, ita est necessaria, quod eo nullatenus carere possimus.
 
 
-[0289B] {#pl.217.0289b}
+[289B] {#pl.217.289b}
 Et nos Domino dante, tam ipsum quam alios crucesignatos in terram Jerusalem mittemus, sicut terrae redierint.
 Moveat igitur et ad hoc inducat paternitatem vestram status nostri conditio, ita quod vobis proinde merito grates scire debeamus.
 Teste meipso, apud Winton; XXIV die Novemb.
@@ -95,29 +94,29 @@ Teste meipso, apud Winton; XXIV die Novemb.
 V. Henrici Hungariae regis.--Contra quosdam qui constitutiones ab apostolicae sedis legato promulgatas non admiserant. (Anno 1204.)[FARLATUS, Illyr. sacr., V, 46.]
 
 
-[0289C] {#pl.217.0289c}
+[289C] {#pl.217.289c}
 Venerabili in Christo Patri INNOCENTIO, Dei gratia sacrosanctae Romanae Ecclesiae summo pontifici, HENRICUS eadem gratia Hungariae, Dalmatiae, Bosniae, Serviaeque rex, salutem et fidelem in omnibus reverentiam.
 Cum humilis ac fidelis Sanctitatis vestrae capellanus Joannes ad praesentiam nostram accedens, duos principaliores ex eis, qui in terra Culini Bani, prout ferebatur, damnatam haereticorum sectam fovebant, secum adduxisset; nos inspectis orthodoxae fidei articulis, quos ad ipsius Joannis exhortationem illi, ad quos missus fuerat, non susceperunt, eadem capitula sub sigillo nostro contenta, domino illius terrae filio, scilicet memorati Culini, qui tunc apud nos erat, dedimus, districte praecipientes, ut ea et alia, si qua Romana sedes eis de caetero secundum Deum transmittere decreverit, ab omnibus in terra sua faciat inviolabiliter servari. Idem etiam cum hoc juxta voluntatem nostram admisisset, se manu nostra et J. archiepiscopi Colocensis subsequenter obligavit, quod si de caetero supradictos, vel alios homines in haeresi scienter manutenere vel defendere in terra sua praesumpserit, mille marchas argenti persolveret; quarum medietas vobis, altera vero fisco nostro medietas obveniet. Illi praeterea duo priores, qui cum praefato capellano vestro Joanne venerint, tam pro se quam pro fratribus suis, a quibus missi fuerant, in praesentia nostra jurarunt, quod constitutiones jam a dicto fideli legato vestro promulgatas, et sibi traditas, firmiter observabunt, et in perpetuum, etc.
 
 ### VI Instrumentum de castro Nympharum tradito domino papae Innocentio III. (Anno 1204.)MURATORI, Antiq. Ital., I, 677.
 
 
-[0290A] {#pl.217.0290a}
+[290A] {#pl.217.290a}
 VI Instrumentum de castro Nympharum tradito domino papae Innocentio III. (Anno 1204.)[MURATORI, Antiq. Ital., I, 677.]
 In nomine Domini, anno Dominicae Incarnationis 1204, et anno XII pontificatus domini Innocentii III papae, indictione VII, mense Aprili die XX. Nos quidem Philippus et Bartholomaeus fratres, filii quondam Lombardi, praesente et consentiente in hoc nobis domina Aldruda sorore nostra, uxore quondam Scotti cognati nostri, et omne suum jus et actionem vel exceptionem, quod quasve in omnibus subscriptis rebus habere quoquo modo videtur, tam respectu usus fructus subscriptarum rerum, quem a Joanne Paparone filio olim ejus reliquit, quam etiam aliter cujuslibet rei vel causae occasione, omnia refutante, concedente, atque donante ante praesentiam domini Joannis, Obicionis, et Henrici, Transtiberim judicum Dativorum, et Nicolai Tulli causidici, et testium subscriptorum, ad hoc specialiter rogatorum, propria nostra voluntate renuntiamus, et in omnibus et per omnia generaliter refutamus, et possessionem, quam de subscriptis rebus dominus papa, vel alter pro eo habet, modis omnibus confirmamus; vobis vero domino Octaviano, Dei gratia, domini papae Innocentii III consobrino et camerario, mandato quoque et procuratore ipsius domini papae ad hoc specialiter constituto, ad opus et utilitatem ejus, ejusque successoribus, et totius Romanae Ecclesiae perpetuo. Id est illam eamdem integram tertiam partem pro indiviso, vel plus, si nobis modo quolibet pertinet, videlicet totius castri Nympharum cum tenimentis et pertinentiis suis intus et de foris. Quam dominus Oddo filius quondam domini Petri Frajapani praedicto Scotto Paparoni, cognato nostro pro quingentis triginta libris Parvensium senatus vendidit, et in solutum concessit ac tradidit; sicut per instrumentum manu Joannis Boni scriniarii conscriptum apparet, quod vobis ad majorem curam damus. Quae vero tertia pars dicti castri cum omni jure, quod dictus olim Scottus in dicto intus et deforis habuit, nobis pertinet ex testamento Joannis Paparoni nepotis nostri filiique olim dicti Scotti, sicut pariter per instrumentum manu dicti Joannis Boni scriniarii conscriptum apparet, quod etiam vobis ad majorem cautelam damus. Quodcunque itaque jus, et quamcunque actionem personalem et in rem, sive hypothecam, tam etiam ad agendum quam ad excipiendum, quod, quamve in toto dicto castro cum tenimentis et pertinentiis suis intus et deforis, et specialiter in dicta tertia parte ipsius castri, nobis, ut dictum est, competit, vel ejus respectu adversus quamcunque personam habemus, vel habere quoquo modo possemus, videlicet tam jure vel occasione supradictae concessionis, venditionis, et in solutum dationis, ipsi olim praedicto Scotto a praedicto domino Oddone factae, quam etiam respectu vel jure donati legati, quod nobis praedictus olim nepos noster in suo testamento reliquit, vobis, ut dictum est, pro dicto domino papa et successoribus ejus procuratorio nomine refutamus, cedimus et mandamus; ita ut quidquid hactenus in dicto castro vel respectu ejus adversus quamcunque personam, nostro jure et nomine agere vel excipere seu exercere possemus, ipse dominus papa et successores ejus suo jure et nomine exerceant, agant et excipiant, et eum tanquam dominum, procuratorem in sua re constituimus, ut in loco, jure et privilegio nostro in omnibus succedant.
 
 
-[0291A] {#pl.217.0291a}
+[291A] {#pl.217.291a}
 Hanc autem refutationem, concessionem et mandatum vobis, ut dictum est, facimus pro quingentis triginta libris bonorum Parvensium senatus, quas nobis de mandato dicti domini papae, et pro eo, atque de sua pecunia, ut dictum est, procuratorio nomine datis atque persolvitis pro omni nostro jure, quod nobis in dicto castro et suis pertinentiis intus et deforis competit vel competere possit quoquo modo. De quibus omnibus, et de omni nostro jure nos bene quietos et pacatos vocamus, et non solutae pecuniae exceptioni omnino refutamus. Quarum autem quingentae minus octo librae sunt ex illis quingentis libris parvorum senatus, quas Bobo Bonfilius praedicto castro recolligendo in deposito habuit: ideoque amodo dictus dominus papa, vel alter pro eo potestatem et licentiam habeat, dictam portionem nostram denotati castri cum tenimentis, et pertinentiis suis intus et deforis tenere, et facere ex eo quidquid voluerit semper. Insuper sub poena dictae pecuniae duplae, vobis pro dicto domino papa bonae et legalis plejariae promittimus, hoc nostrum jus ac ipsam praelibatam portionem nostram nulli alii personae obligasse, concessisse, nec aliter alienasse. Praeterea vobis pro dicto domino papa et successoribus ejus procuratorio nomine, ut dictum est, pignori ponimus et obligamus, et pro nobis et nostris haeredibus et successoribus, quantum ad subscriptum, damnum, si acciderit, pertinet, amodo precario et ejus nomine possederimus, videlicet omnes res et possessiones nostras mobiles et immobiles vel sese moventes, quas infra urbem et deforis habemus vel habebimus; ita tamen si per obligationem, concessionem, vel quamlibet alienationem tam a nobis quam a dicto olim Scotto cognato nostro, et Joanne filio suo nepoteque nostro, vel etiam a dicta domina Aldruda sorore nostra, quantum ad usumfructum pertinet, modo quolibet factam, aliquo, quod absit! in tempore dictus dominus papa vel successores ejus ex hac causa damnum aliquod de jure, tam impensarum nomine, quam aliter patientur; quanti erit damnum, tantum auctoritate propria, nostroque mandato, quod eis facimus, in rebus et possessionibus nostris eis placentibus jure pignoris et plejariae nomine vindicent, capiendo et alienando et eis in omnibus satisfaciendo. Et si contradicere tentaverimus, a jure, quod in eisdem rebus habemus, omnino cadamus, et ipsum damnum duplum nomine bonae et legalis plejariae poenae nomine solvere et dare ipsi domino papae vel successoribus ejus, per vos procuratorio nomine promittimus. Et in iis omnibus refutamus omnem juris vel legum seu boni usus auxilium, quod pro nobis in hac causa introductum est, ita ut nullum jus, nullamque actionem vel exceptionem adversus dictum dominum papam et successores ejus, ad infringenda quae dicta sunt, valeamus opponere. Novissime autem pro nobis et nostris haeredibus et successoribus, vobis pro dicto domino papa et ejus successoribus procuratorio nomine, ut dictum est, quae dicta sunt, omnia observare, adimplere, et contra nulla ratione venire promittimus nomine plejariae, et principalis obligationis, sub poena legitima ex stipulatu promissa totius suprascriptae pecuniae duplae. Et soluta poena haec chartula firma permaneat. Quam scribere rogavimus Joannem Leonis Scriniarium in Mense et indictione suprascripta VII, testes Girardus Scrofani, Joannes Oddonis Romani, Rainerius Joannis Pauli, Joannes Bobonis Bonifilius, Siginulfus de Burrella, Adinulfus Oddonis.
 
 
-[0292B] {#pl.217.0292b}
+[292B] {#pl.217.292b}
 Ego Joannes Leonis, Sanctae Romanae Ecclesiae scriniarius habens potestatem dandi tutorem et curatorem, emancipandi, et decretum interponendi, et alimenta decernendi, complevi et absolvi.
 
 ### VII. Henrici fratris imperatoris Constantinopolitani.--Qualiter debellatus et captus fuit imperator Balduinus. (Anno 1205.)DUCHESNE, Rer. Franc. Script., V, 806.
 
 
-[0292C] {#pl.217.0292c}
+[292C] {#pl.217.292c}
 VII. Henrici fratris imperatoris Constantinopolitani.--Qualiter debellatus et captus fuit imperator Balduinus. (Anno 1205.)[DUCHESNE, Rer. Franc. Script., V, 806.]
 Sanctissimo Patri ac domino INNOCENTIO, Dei gratia summo pontifici, H. frater imperatoris Constantinopolitani, et moderator imperii cum debita reverentia humili et devota, pedum oscula.
 Cum universum exercitus Christiani progressum, et laborum peregrinationis nostrae seriem, Paternitati vestrae per multiplices litteras, et nuntios, frater meus et dominus imperator, usque ad Martium elapsum novissime satis lucide significaverit, eventus nostros extunc prioribus multum dissimiles, imo peccatis nostris exigentibus nimis miserabiles, vobis tanquam Patri et domino dignum duxi propalare. Contigit Graecos, qui ex magna malitia et perfidia consueta, post omne genus securitatis et cautionis proditionem semper super nos exhibent, statim post dimissionem nuntiorum ad vos ultimo directorum proditionem quam pridem conceperant, rebellione contra nos facta, detegere manifeste. Quo comperto, frater meus et dominus imperator opportune paucioribus comitatus; quippe nobis per munitiones et marchias pro magna parte dispersis, contra caput rebellionis, Andrinopolim videlicet, quae est civitas Graeciae munitissima et montibus tantum interpositis, Blancorum affinibus populis, ulciscendi animum intendens urbem regiam egressus est. Eramus enim tunc temporis sic divisi: marchio Montis-Ferrati ultra Thessalonicam erat cum multis. Ego ex altera parte brachii Sancti Georgii eram apud Andromiticum cum non paucis. Paganus de Aurelia, et P. de Braccel. versus Nicaeam ex eadem parte, E. de Tric apud Philippolim cum pluribus, et alii alibi per loca et munitiones dispersi. Porro audito a Jannicio Blancorum Domino, quod Latini in tanta virorum paucitate civitatem praedictam obsedissent, quem etiam Graeci in auxilium suum occultum, ut magis laederent evocarant, irruit subito Blachus ille Joannicius in nostros cum multitudine barbarorum, Blachis, Commanis, et aliis, quibus etiam nimis improvise obviam exeuntibus nostris, et remotius quam oportet instantibus, et per inimicorum insidias tandem vallatis undique, proh dolor! dominus imperator, Comes Lodoicus, Stephanus de Pertico, et quidam alii barones et milites, quod non sine sanguinearum lacrymarum effusione referre valeo, tanta obruti multitudine non sine damno tamen illorum ab inimicis intercepti sunt. Nescimus revera qui capti fuerunt, qui occisi; accepimus tamen ab exploratoribus nostris certissimis, et fama veridica, quod Dominus meus imperator sanus teneatur, et vivus, qui ab eodem Joannicio satis ut asseritur pro tempore honorabiliter procuratur, cum quibusdam aliis, quos tamen adhuc expresse nescimus. Sciatis autem quod ab eo die, quo Graecorum fines ingressi fuimus, usque ad diem infelicis illius congressus, quantacunque nobis et nostris concurreret multitudo, licet alii paucissimi fuerint cum triumpho tamen semper in victoria recesserunt. Inaestimabilem vero jacturam, quam tunc nobis dolemus et plangimus accidisse ex inconsulta nostrorum audacia, et peccatorum nostrorum meritis credimus contigisse. Illi itaque qui elapsi a praelio manus inimicorum evaserunt, consilio abbreviato, cum iis qui ad acceptoria servanda remanserant, absque alio damno ab obsidione recesserunt. Quibus recedentibus in urbem regiam, et inopinaliter desolatis, tantam Dominus subito dedit consolationem ut quasi in momento omnes simul quot dispersi fuerant tanquam convocati a Domino apud civitatem quamdam quae dicitur Rodestech convenirent. Marchio tamen fideliter et victoriose in suis branchiis, E. de Tric, in suis partibus per Dei gratiam incolumis morabatur, et indemnis. Inspectis igitur ibidem nostrorum viribus, urbes et castella extunc munire coepimus, quae contra Graecorum rebellionem posse tenere videbantur, et inter agendum Constantinopolim usque profecti sumus. Licet itaque in personis amissis infortunium lugubre nobis acciderit, speramus tamen in Domino, et audenter confidimus, quod inimicorum nostrorum insidias et assultus quicunque fuerint, diutius in Domino sustinere poterimus, et etiam de longinquo subventionem et auxilium exspectare. Ecce tamen quod verebamur hoc accidit, et quod fama ferebat publica, hoc quoque per litteras Blachi confederationem ipsius cum Turchis, et caeteris crucis Christi inimicis continentes edocti sumus, quas etiam a nobis cum nuntiis ipsius interceptas apostolatui vestro in utraque lingua transmisimus, licet gravius exspectato vulnus incurritur et ruina. Cujus susceptionem vobis incumbere tanquam Patri omnium et nostro patrono, et Domino, nemo est qui ambigat; praesertim cum ob Ecclesiae tantum unitatem reformandam, et Terrae Sanctae subventionem laboremus, quorum munere hactenus pendet exaltatio, sicut communis omnium Christianorum in Oriente degentium, et praecipue venerabilium fratrum militiae Templi et Hospitalis utriusque qui nobiscum sunt, clamat assertio, ut non solum ipsius liberationem haec operetur redintegratio, verum etiam omnium paganorum et crucis Christi inimicorum confusionem omnimodam apertissime procurare videatur: sicut econtra ejus disturbatio, quod Dominus avertat, non solum recuperandi partem amissam Terrae Sanctae spem auferret, imo et illam quae a praesenti Christiano cultui dedita est, procul dubio spem praecideret detinendi. Attendentes igitur sicut a principio imperfectum nostrum ad tam ardui propositi celsitudinem minus sufficere, ad vos tanquam summum et praecipuum, imo unicum spei nostrae refugium et fundamentum, qui solus prae filiis hominum, et principibus, et regibus in quantalibet potestate constitutis, nobis potestis succurrere, supplici et devota intentione et mente confugimus, ad pedes Paternitatis vestrae prona humilitate prostrati, et quanta possumus precum instantia cum lacrymis implorantes, quatenus filiis vestris in tanto periculo constitutis, et prae cunctis viventibus consilio, et auxilio vestro indigentibus, consuetum pietatis impendere non differatis affectum: quod iterato securius a Paternitatis vestrae dulcedine postulamus, quanto praeter peregrinationis nostrae votum solemne pro Ecclesia Romana corpora nostra et vitas impendimus; in quo praeter communem omnium Christianorum . . . . . . . . . . . . . sollicitudinem, et nos Paternitati vestrae, et vos nobis tanquam militibus vestris et Ecclesiae Romanae stipendiariis districte novimus obligatos.
@@ -125,42 +124,42 @@ Cum universum exercitus Christiani progressum, et laborum peregrinationis nostra
 ### VIII. Ejusdem.--Similis argumenti. (DUCHESNE, ibid. p. 807.)
 
 
-[0294D] {#pl.217.0294d}
+[294D] {#pl.217.294d}
 VIII. Ejusdem.--Similis argumenti. (DUCHESNE, ibid. p. 807.)
 Statum nostrum, et rumores qualescunque pro nuntiorum opportunitate Sanctitati vestrae dignum ducimus revelare. Satis ut credimus vobis innotuit qualiter peccatis nostris exigentibus, dominus noster imperator, occisa et capta magna parte suorum, quod sine cordis amaritudine, et dolore maximo dicere non possum, a Comannis in bello Adrianopoli captus fuerit. Postmodum cum principes et barones et milites exercitus me imperii baillivum elegerunt, egressus ex urbe regia cum exercitu Christiano, civitates et castella plurima, quae nobis rebellia fuerant subjugavimus, et munitis marchiis nostris, circa festum Sancti Remigii Constantinopolim reversi fuimus. In munitione vero cujusdam civitatis, quae Rossa dicitur, H. de Teneramunda, virum utique strenuum et discretum, cum multis militibus et serjantis reliquimus: et dum morarentur ibidem, circa Purificationem beatae Mariae significatum eis Blancos Rossam prope, castrum quoddam occupasse; qui de Rossa de nocte exeuntes armati Blancos quos illic invenerunt occiderunt, et castro dejecto cum praeda Blancorum et equitaturis eorum, versus civitatem suam rediere: quibus redeuntibus ex insidiis prope Rossam occurrit multitudo Blancorum et Comannorum, et congressu facto ex utraque parte, proh dolor! ultione divina nostri fere omnes occisi sunt vel capti; illi vero quibus custodia civitatis deputata fuerat, circiter quadraginta milites, de nocte recedentes cum serjantis ad nos sani rediere; et sic Dominus flagellum flagello adjiciens, meritis nostris perversis idipsum exigentibus, vultum indignationis suae nobis ostendit. Verumtamen quia bellorum eventus fuit, est, et erit semper anceps, nec fieri potest quod semper bene cedat bellantibus, et saepe tristia laetis miscentur, non est desperandum virtuosis viris; nam parvo tempore mutatur fortuna, et Dominus respiciet suos, et statim reddet optata gaudia desolatis; in rebus arduis virtus comprobatur, et robustos viros ipsa reddent pericula cautiores. Nam adversitas quae bonis votis objicitur non judicium reprobationis, sed probatio virtutis est. Nos ergo in his angustiis constituti, ad vos patrem omnium, imo, ut verius loquamur, nostrum in hoc facto turbationis recurrimus, vestrum implorantes auxilium et consilium: quatenus opus nostrum a nobis misericorditer incoeptum, misericordius terminetis, quolibet bono modo profectum operis nostri necessario adjuvantes 4 .
 
 ### IX. Philippi, Romanorum regis, promissa papae. (Circa annum 1205.)Vulgavit ea Harzheim in Conciliis Germaniae T. III, pag. 467, ex codice bibliothecae Ottobonianae a Schannato descripta. Adscribenda esse videntur anno 1205, quo Diethelmus episcopus Constantiensis die 12 Aprilis obiisse dicitur; certe Philippi litteras infra sequentes et legationem praecesserunt, cum haec per Ottonem de Salem, proxime sequentes per Martinum priorem Camaldulensem, tertiae demum litterae per Henricum de Smalekke Romam delatae sint. PERTZ, Monum. Germ. hist., Leg., t. II, p. 208.
 
 
-[0295C] {#pl.217.0295c}
+[295C] {#pl.217.295c}
 IX. Philippi, Romanorum regis, promissa papae. (Circa annum 1205.)[Vulgavit ea Harzheim in Conciliis Germaniae T. III, pag. 467, ex codice bibliothecae Ottobonianae a Schannato descripta. Adscribenda esse videntur anno 1205, quo Diethelmus episcopus Constantiensis die 12 Aprilis obiisse dicitur; certe Philippi litteras infra sequentes et legationem praecesserunt, cum haec per Ottonem de Salem, proxime sequentes per Martinum priorem Camaldulensem, tertiae demum litterae per Henricum de Smalekke Romam delatae sint. PERTZ, Monum. Germ. hist., Leg., t. II, p. 208.]
 
 
-[0295D] {#pl.217.0295d}
+[295D] {#pl.217.295d}
 Ego PHILIPPUS, Romanorum rex, semper Augustus, etc. Antequam Martinus, prior Camaldulensis, et frater Otto, monachus de Salem, venirent ad me, tractaturi.
 1. De pace Ecclesiae et imperii, voveram Deo et sanctis ejus, me iturum ultra mare, ad liberandum Terram promissionis a gentium feritate, et iterum post eorum adventum, audito verbo eorum de tractatu pacis, de concessione domini apostolici, in manu praedicti prioris, vice domini apostolici, vovi et promisi Deo et sanctis ejus, et eidem priori loco dicti domini apostolici, me opportuno tempore, Ecclesiae et imperio et liberationi terrae praedictae, bona fide absque omni fraude, illuc iturum, et opitulante Deo, terram illam pro posse meo liberaturum. Hujus voti testes sunt: Ditthalmus Constantiensis episcopus, Eberhardus abbas de Salem, Petrus abbas de burgo Sancti Sepulchri, frater Otto de Salem, Henricus dapifer de Wittingen, Henricus de Smalekke, Henricus marescallus de Papenheim, Henricus notarius.
 
 
-[0296B] {#pl.217.0296b}
+[296B] {#pl.217.296b}
 Insuper promisi, me facturum omnia hic subscripta:
 2. Omnia bona, tam Romanae Ecclesiae quam aliarum ecclesiarum, quae antecessores nostri, reges vel imperatores, injuste abstulerunt vel detinuerunt, vel ego abstuli vel injuste detineo, restituam et ab eis quiete ac pacifice possideri permittam.
 3. Omnes abusus, quos antecessores mei in ecclesiis habuerunt, ut puta mortuis praelatis bona ipsorum vel ecclesiarum eorum accipiebant, perpetuo relinquam.
 4. Electiones episcoporum et aliorum praelatorum canonice fieri permittemus, omnia spiritualia pontifici relinquentes.
 
 
-[0296C] {#pl.217.0296c}
+[296C] {#pl.217.296c}
 5. Monasteria irregulariter inventa, in quantum majestati imperiali congruit, cum adjutorio domini apostolici, regularibus conventibus, scilicet Cisterciensi, Camaldulensi, Praemonstratensi, subjiciemus, et operam dabo, ut tam monasterialis quam clericalis ordo, ea, qua decet, religione vivat et honestate.
 6. Advocatos, sive patronos ecclesiarum, ab exactionibus, angariis, et perangariis, in quantum potero, cessare compellam.
 7. Si omnipotens Deus regnum Graecorum mihi vel libero meo subdiderit, ecclesiam Constantinopolitanam Romanae Ecclesiae, bona fide et sine fraude, faciam fore subjectam.
 
 
-[0296D] {#pl.217.0296d}
+[296D] {#pl.217.296d}
 8. Romanae Ecclesiae in omnibus, et per omnia, fidelis et devotus atque filius et defensor semper ero.
 9. Generalem legem statuam et observari faciam semper et ubique per totum imperium, ut, quicunque excommunicatus fuerit a domino apostolico, in banno statim sit imperiali.
 10. Insuper pro pace et amicitia inter me et dominum apostolicum semper servanda, et omnimoda suspicione auferenda, ut ipse semper mihi sit benignissimus pater, et ego ei fidelissimus et optimus filius, filiam meam nepoti ejus, in conjugium dabo, et alias vel alios de cognatione mea, secundum voluntatem suam, generi suo copulari faciam.
 
 
-[0297A] {#pl.217.0297a}
+[297A] {#pl.217.297a}
 11. De omnibus excessibus meis ad mandatum et voluntatem domini apostolici Deo et Ecclesiae plene satisfaciam.
 Haec et omnia in praesentia domini episcopi Constantiensis, et domini Martini prioris Camaldulensis, et domini Eberhardi abbatis de Salem, et domini abbatis Petri de burgo Sancti Sepulcri, et fratris Odonis de Salem, praesentium latoris, Henrici dapiferi de Walpur, Henrici mareschalli de Bappenheim, Helferici notarii, me facturum et observaturum, bona fide et sine omni fraude, juravi.
 
@@ -168,13 +167,13 @@ Haec et omnia in praesentia domini episcopi Constantiensis, et domini Martini pr
 X. Philippi pactum cum Coloniensibus. (Anno 1206.)[Ex eodem codice membr. saeculi XIII, cujus supra mentionem fecimus. Quae littera obliqua exprimuntur, in codice legi non potuerunt, atque a nobis ex conjectura supplentur. PERTZ, ibid. ] Hec est forma composicionis inter Philippum regem et cives Colonienses.
 
 
-[0297B] {#pl.217.0297b}
+[297B] {#pl.217.297b}
 Hec est forma composicionis statute inter Philippum regem et cives Colonienses. Universitas civium Coloniensium bona fide per litteras et nuncios laborabit apud dominum papam pro domino Adolfo, ut ipse sedem Coloniensem optineat; et si id quoquomodo apud dominum papam poterit obtineri, vel per gratiam vel per justiciam, civitas Coloniensis gratum habebit eum, et serviet ei, in quibus debet, tanquam domino. Si vero id apud dominum papam nullo modo obtineri poterit, cives ab am icis suis et cognatis qui huic composicioni interfuerunt, videlicet, duce Lotharingie, comit e Gelrense, comite Iuliacense, comite de Monte, comite de Hostaden, comite de Kuke, Hermanno advocato, deinceps nullatenus inquietabuntur. Et quemcumque dominus re x principaliter, et dux Lotharingie, cum prescriptis magnatibus terre, pro episcopo habe re voluerint, civitas ipsum pro episcopo habebit, excepto domino Adolfo. I tem dominus rex omnia jura et consuetudines a patre vel a fratre suo imperatoribus a ugustis vel ab altero eorum per privilegia ipsis concessas, autentico privilegii sui ei confirmabit, et inviolabiliter observabit. Item quicquid cives Colonienses vel in sale vel in vino seu quacumque alia re, per indebitam exactionem cuiquam dam ni intulere, de eo ipsi de cetero absque omni juris vindicta liber i et absoluti remanebunt; et quicquid etiam occasione gwerre ipsis civibus dampni illatum est, sine omni querela inultum remanebit. Item de voluntate et gratia domini regis erit, quascumque municiones de propriis rebus et muris suis construxerint. Item clerici quicumque sive laici qui in hac forma composicionis remanere voluerint, salvi sint tam in rebus quam in personis. Qui vero eam recusaverint, pro inimicis imperii habeantur, nec aliqua eis in civitate habitacio concedatur, nec etiam aliquam vel in rebus vel in personis pacem habere debent. Item quicumque habentes possessiones infra muros civitatis, tempore gwerre a defensione civitatis se subtraxerunt, de singulis marcis redituum persolvent marcam nummorum. Item cuicumque civium Adolfus archiepiscopus quondam, vel Bruno archiepiscopus, monete vel telonii reditus impignoraverint, ipsi debitum suum recipient, et nichil praeter sortem; exceptis feodis et t eloneo de Erempozzen, qui optinebit pignora et beneficia in moneta, secundum privilegium ab Adolfo archiepiscopo sibi collatum. Ita quod predicti creditores certam debiti sui reddant rationem coram eis, quos magnates terre ad hoc constituerint; persolutis vero debitis si quid superfuerit, ad consilium regis et prescriptorum magna tum erit. Item cives Colonienses inducias habent de fidelitate facienda domino regi usque ad dominicam Invocavit me, et statim illo termino elapso facient ei fidelitatem tamquam domino et regi suo; et quod istud tunc fiat, iuratum est Colonie a duobus milibus hominum et amplius; et ne violetur hec composicio, data fide promisit dux Lotharingie, et prescripti comites. Item si occasione hujus composicionis quisquam cives Colonienses gravare praesumeret, dominus rex principaliter ipsos manutenebit, et magnates etiam terre ipsos omnibus modis juvabunt. Ipsi etiam burgenses ad hec observanda magnatibus terre assistent. Item exactiones indebitas quas facere consueverunt tempore gwerre, de cetero non recipient; et per hanc formam composicionis in continenti in gratia domini regis erunt, et salvis rebus et personis per totum imperium, quocumque voluerint, ibunt.
 
 ### XI. Philippi scriptum et legatio ad papam. (Anno 1206.)
 
 
-[0298C] {#pl.217.0298c}
+[298C] {#pl.217.298c}
 XI. Philippi scriptum et legatio ad papam. (Anno 1206.)
 [Vide Regesta Innocentii III, hujusce editionis tom. III, col. 1132.]
 
@@ -183,74 +182,74 @@ XII. Instrumentum de homagio facto a comite Ildebrandino domino papae Innocentio
 In nomine Domini, anno Incarnationis ejusdem 1207, pontificatus vero domini Innocentii III, papae, anno X, indictione X, mense Julii die ultimo.
 
 
-[0298D] {#pl.217.0298d}
+[298D] {#pl.217.298d}
 Acta publica si litterarum memoriae tradita fuerint, nube oblivionis remota, prospera inspectione clarescent. Quapropter ego Joannes de Sancto Laurentio sanctae Romanae Ecclesiae scriniarius, mandato et praecepto domini Innocentii III papae, ligium homagium nunc factum eidem domino papae in palatio Montis Flasconis a comite Ildebrandino, sicut vidi, audivi et interfui, et fidelitatem olim exhibitam eidem domino papae a praedicto comite, sicut inferius continetur, publicis litteris scribere curavi. Comes Ildebrandinus confessus fuit in palatio Montis Flasconis coram praescripto domino papa, praesentibus episcopis, cardinalibus, praefecto Urbis, et multis clericis et laicis, se jurasse fidelitatem eidem domino papae, successoribus suis et Ecclesiae Romanae coram dicto praefecto Petro Sarraceno, dicti domini papae senescalco, et Donnico ejusdem domini subdiacono, et eo tempore castellano Montis Flasconis. Et ipse comes mense et die supradicto fecit ligium homagium dicto domino papae Innocentio coram episcopis, cardinalibus, praefecto Urbis, et multis aliis tam clericis quam laicis in eodem palatio pro castro Montis Alti, comitatu de Rosellis, et aliis terris, quas tenet ab eo, sicut apparet per privilegia Romanae Ecclesiae. Et idem dominus papa investivit dictum comitem de dictis castris, comitatu, et terris, coram omnibus per cuppam argenteam. Et inter omnes hi interfuerunt dominus Theobaldus de Praefecto, dominus Petrus de Columna, dominus Stephanus de Romano Carzoli, dominus Oddo Infans de Columna, dominus Thomas de Supino, dominus Guido de Colle de Mendi, Transmundus Rubeus domini papae ostiarius, Borgognonus de Viterbo, Capitione filius Joannis de Tineos, Oddo de Graeco de Urbeveto, Guido de Prudezo, Berardus de Walmarzo, Bulgarellus de Conversano, Joannes de Conversano, Petrus de Olivero, Winezellus de Monteflascone, Bonaccursus, Bonafidanza, Bartholomaeus de Donadeis.
 
 
-[0299B] {#pl.217.0299b}
+[299B] {#pl.217.299b}
 Ego Joannes de Sancto Laurentio sanctae Romanae Ecclesiae scriniarius, sicut vidi, audivi et interfui, scripsi, complevi et absolvi.
 
 ### XIII. Philippi Augusti regis Francorum ad Innocentium papam III.--Declarat se nullam injuriam intulisse episcopo Cameracensi, nec adhaerere Philippo imperatori adversus sedem apostolicam, sed posse foedus inire cum adversariis Ottonis. (Anno 1208.)D. MARTEN., Ampl. Collect., I, 1079, ex ms. Colbertino.
 XIII. Philippi Augusti regis Francorum ad Innocentium papam III.--Declarat se nullam injuriam intulisse episcopo Cameracensi, nec adhaerere Philippo imperatori adversus sedem apostolicam, sed posse foedus inire cum adversariis Ottonis. (Anno 1208.)[D. MARTEN., Ampl. Collect., I, 1079, ex ms. Colbertino.]
 
 
-[0299C] {#pl.217.0299c}
+[299C] {#pl.217.299c}
 Reverendo in Christo Patri ac domino INNOCENTIO Dei gratia summo et universali pontifici, PHILIPPUS eadem gratia rex Francorum, salutem et tam debitam quam devotam reverentiam.
 Super eo quod nobis mandastis de episcopo Cameracensi, ut ei restitueremus ablata, et injurias emendari faceremus, quae Cameracensi eidem gentes nostrae intulerunt, pro certo noverit vestra paternitas, quod nos de rebus ejusdem episcopi nihil aut gentes nostrae habuimus vel habemus, nec civitas Cameracensis de regno est, sed de imperio; neque nos debemus emendare facta illorum qui sunt de imperio, sicut nec nos vellemus quod ipsi emendarent facta illa quae fiunt in regno nostro. Ad illud autem quod significastis, quia amorem vestrum relinquimus, et adhaesimus Philippo regi Alemanniae, noveritis indubitanter, quod dilectioni ejusdem Philippi contra vos non adhaeremus, quamvis pluries super hoc fuerimus requisiti, nec adhuc in mente habemus, et Dominus ponat in corde vestro et in mente, quod nos ad hoc non inducatis, quod alicui contra vos adhaerere debeamus. Caeterum noveritis quod omnibus illis de jure confoederari possumus, qui regem Othonem inquietant et ei adversantur. Idem enim Otho dum esset comes Pictaviae, terram nostram et ecclesias terrae nostrae combussit et depraedatus est, nec postea nobis exinde satisfecit, neque nos treugam aut pacem post illa malefacta habuimus, et quando cum Joanne rege Angliae pacem habuimus, ipsum a pace illa exclusimus. Unde mirari non debetis, si nos ipsum odio habebamus. Solus enim Deus nobis potest inspirare ut malefactores nostros diligamus. Ad illud autem quod nobis mandastis, quod episcopum Cameracensem odio habemus, vobis respondemus, quod nos nullum sacerdotem odio habemus, nec alicui sacerdoti malum faceremus, maxime illi qui est episcopus et sacerdos.
 
 ### XIV. Philippi regis Francorum.--Pro ecclesia Bituricensi. (Anno 1210. Patriarchium Bituricense. ap. LABBE, Biblioth. mss. II, 59.
 
 
-[0300A] {#pl.217.0300a}
+[300A] {#pl.217.300a}
 XIV. Philippi regis Francorum.--Pro ecclesia Bituricensi. (Anno 1210.[ Patriarchium Bituricense. ap. LABBE, Biblioth. mss. II, 59.]
 
 
-[0300B] {#pl.217.0300b}
+[300B] {#pl.217.300b}
 Sanctissimo in Christo Patri ac domino INNOCENTIO Dei gratia summo pontifici PHILIPPUS eadem gratia rex Francorum salutem, et debitam in Christo reverentiam.
 Ecclesia Bituricensis, licet sit tenuis in facultatibus, inter alias tamen regni nostri ecclesias existit nobilior, cum (sicut vestra plenius novit paternitas) primatiae obtineat dignitatem, cujus honorem, nostrum et regni proprium reputamus. Cum igitur Burdegalensis archiepiscopus praedecessorum suorum non sequens vestigia, se adeo obedientem et devotum ecclesiae Bituricensi exhibere non velit, sicut eidem praedecessores ejus fecisse noscuntur, paternitatem vestram cum quanta possumus devotione rogamus, quatenus jus Bituricensis ecclesiae intuitu Dei, et precum nostrarum obtentu conservare velitis, nec sustineatis quod tantus honor regni nostri circa haec in aliquo minuatur cum sola Bituricensis ecclesia in toto regno patriarchatus obtineat dignitatem; in cujus diminutione (quod Deus avertat!) nobis est regno nostro non mediocriter reputaremus esse detractum.
 
 
-[0300C] {#pl.217.0300c}
+[300C] {#pl.217.300c}
 Actum Parisiis anno Domini 1210, mense Maio.
 
 ### XV. P. comitis Antissiodorensis ad Innocentium papam tertium.--Declarat se tenere a comitissa Campaniae Malliacum et Vitriacum. (Anno 1210.)D. MARTEN. Thesaur. Anecdoct., I, 820, ex chartario Campaniae.
 XV. P. comitis Antissiodorensis ad Innocentium papam tertium.--Declarat se tenere a comitissa Campaniae Malliacum et Vitriacum. (Anno 1210.)[D. MARTEN. Thesaur. Anecdoct., I, 820, ex chartario Campaniae.]
 
 
-[0300D] {#pl.217.0300d}
+[300D] {#pl.217.300d}
 Sanctissimo Patri et domino INNOCENTIO, Dei providentia summo pontifici, P. comes Antissiodorensis et Tornodoriensis, pedum oscula tam debita quam devota.
 Sanctitati vestrae notum facio quod ego teneo et recognosco me tenere de charissima domina mea Blancha illustri comitissa Campaniae, et tenui de antecessoribus suis dominis Campaniae Malliacum castrum et Vitriacum, quod est de castellaria Malliaci: quamvis episcopus Antissiodorensis quasdam litteras ostendat continentes, quod ego teneo praedictum castrum Malliaci de illo. Sed dico et plane recognosco quod litterae illae non sunt verae, nec meo sigillo sigillatae. Litteras autem quas praedicta domina mea inde habet super hoc quod Malliacum castrum et omnia feoda quae sunt de castallaria Malliaci ab ipsa comitissa teneo, veras esse confiteor, et meo sigillo sigillatas, praesentibus litteris testificantibus, sigilli mei munimine roboratis.
 
 
-[0301A] {#pl.217.0301a}
+[301A] {#pl.217.301a}
 Actum anno gratiae 1210, mense Julio.
 
 ### XVI. Friderici II imp. cessio comitatus Fundani Innocentio III. (Anno 1212. April.)Ex Cencii libro Censuum cod. S. Angeli fol. 173, proponimus confirmationem comitatus Fundani Ecclesiae Romanae, editam a Raynaldo an. 1212, pag. 205. PERTZ, Monum. Germ. hist., Leg. II, 223.
 XVI. Friderici II imp. cessio comitatus Fundani Innocentio III. (Anno 1212. April.)[Ex Cencii libro Censuum cod. S. Angeli fol. 173, proponimus confirmationem comitatus Fundani Ecclesiae Romanae, editam a Raynaldo an. 1212, pag. 205. PERTZ, Monum. Germ. hist., Leg. II, 223.]
 
 
-[0301B] {#pl.217.0301b}
+[301B] {#pl.217.301b}
 Sanctissimo Patri et domino INNOCENTIO summo pontifici, FREDERICUS Dei et sui gratia rex Sicilie ducatus Apulie et principatus Capue, in Romanorum imperatorem electus et semper Augustus
 De gratia vestra quam frequentissime sumus experti indubitatam fiduciam obtinentes, presenti pagina duximus concedendum, quot cum dilectum fidelem nostrum Riccardum Fundanum comitem cedere in fata contigerit, tam de comitatu Fundano quam universa terra citra Garelianum posita libere disponatis, ipsam donando vel obligando, retinendo vel concedendo, seu commitendo cuicumque persone juxta vestre beneplacitum voluntatis. Ad hujus autem concessionis nostre memoriam presens privilegium per manus Petri notarii et fidelis nostri scribi precepimus et sigillo nostro jussimus roborari, anno, mense et indictione subscriptis.
 
 
-[0301C] {#pl.217.0301c}
+[301C] {#pl.217.301c}
 Datum Rome anno dominice incarnationis 1212, mense Aprilis, 15 indictione.
 
 ### XVII. Frederici II imp. promissio Innocentio III papae. (Anno 1213, Jul. 12.)Editam prius a Raynaldo, Goldasto et aliis, Romae constitutus ex originali tabularii Vaticani exscripsi; bulla ejus aurea deest, filo serico rubri coloris relicto; membrana nonnullis in locis injuria temporis corrosa. PERTZ, Monum. Germ. hist., Leg. II, 224.
 XVII. Frederici II imp. promissio Innocentio III papae. (Anno 1213, Jul. 12.)[Editam prius a Raynaldo, Goldasto et aliis, Romae constitutus ex originali tabularii Vaticani exscripsi; bulla ejus aurea deest, filo serico rubri coloris relicto; membrana nonnullis in locis injuria temporis corrosa. PERTZ, Monum. Germ. hist., Leg. II, 224.]
 
 
-[0301D] {#pl.217.0301d}
+[301D] {#pl.217.301d}
 In nomine sanctae et individuae Trinitatis. Fredericus secundus divina favente clementia Romanorum rex semper augustus, et rex Syciliae. Regnum nostrum tunc stabiliri credimus et confidimus, cum Altissimum, de cujus manu ea quae possidemus bona recepimus, honoramus. Tanto enim Domino qui bona tribuit nobis, ad offerendas hostias operis et devotionis astringimur, quanto ipsum misericordem in nobis et mirabilem experimur. Cognoscentes igitur gratiam quae data est nobis ab ipso, habentes quoque pre oculis inmensa et innumera beneficia vestra, karissime domine et reverentissime 5 pater, protector et benefactor noster domine Innocenti, Dei gratia summe pontifex venerande per cujus benefitium opera et tutelam aliti sumus protecti pariter ac promoti, postquam in sollicitudinem vestram mater nostra felicis memoriae Constantia imperatrix ex ipso quasi utero nos jactavit, vobis beatissime pater, et omnibus catholicis successoribus vestris, sancteque Romanae ecclesiae spetiali matri nostrae; omnem obedientiam, honorificentiam atque reverentiam, semper humili corde, ac devoto spiritu impendemus, quam predecessores nostri reges et imperatores catholici, vestris antecessoribus impendisse noscuntur, nichil ex his volentes diminui, set magis augeri, ut nostra devotio magis enitescat. Illum igitur abusum volentes abolere, quem interdum quidam predecessorum nostrorum exercuisse dinoscuntur, et dicuntur, in electionibus prelatorum, concedimus et sanccimus, ut electiones prelatorum libere fiant, et canonice, quatenus ille prefitiatur ecclesiae viduatae, quem totum capitulum vel major et sanior pars ipsius duxerit eligendum, dummodo nichil obstet ei de canonicis institutis. Appellationes autem in negotiis et causis ecclesiasticis, ad sedem apostolicam libere fiant, earum prosecutionem sive processum nullus impedire presumat. Illum quoque dimittimus et refutamus abusum, quem in occupandis bonis decedentium prelatorum aut etiam ecclesiarum vacantium nostri consueverunt antecessores committere, pro motu propriae voluntatis. Omnia vero spiritualia vobis et aliis ecclesiarum prelatis relinquimus libere disponenda, ut quae sunt Cesaris Cesari; et quae sunt Dei Deo recta distributione reddantur. Super eradicando autem hereticae pravitatis errore, auxilium dabimus et operam efficacem. Possessiones etiam quas aecclesia Romana recuperavit, ab antecessoribus nostris seu quibuslibet aliis ante detentas, liberas et quietas sibi dimittimus, ipsamque ad eas obtinendas bona fide promittimus adjuvare. Quas autem nondum recuperaverit, ad recuperandum pro viribus erimus coadjutores. Et quaecumque ad manus nostras devenient, sine difficultate ei restituere satagemus. Ad has pertinet tota terra quae est a Radicophano usque Zeperanum, marchia Anconitana, ducatus Spoletanus, terra comitissae Mathildis, comitatus Brittenorii, exarcatus Ravennae, Pentapolis, cum aliis adjacentibus terris expressis in multis privilegiis imperatorum et regum, a tempore Ludowici, ut eas habeat Romana aecclesia in perpetuum cum omni jurisditione, districtu, et honore suo. Verumtamen cum ad recipiendam coronam imperii vel pro necessitatibus aecclesiae ab apostolica sede vocati venerimus, de mandato summi pontificis, recipiemus procurationes sive fodrum ab illis. Adjutores etiam erimus ad rettinendum et deffendendum Romanae aecclesiae regnum Syciliae ac cetera jura quae ad ipsam pertinere dinoscuntur, tamquam devotus filius, et catholicus princeps. Ut autem haec omnia vobis memorato sanctissimo patri nostro domino Innocentio, sacrosanctae Romanae aecclesiae summo pontifici, vestrisque successoribus per nos et nostros successores Romanorum reges et imperatores observentur, firmaque et inconvulsa semper permaneant, presens privilegium conscriptum majestatis nostrae aurea bulla jussimus communiri. Testes autem hii sunt. Sigefridus Moguntinae sedis arciepiscopus apostolicae sedis legatus. Eberhardus Salzburgensis arciepiscopus, Berardus Barensis arciepiscopus, Chuonradus Ratisponensis episcopus, Otto Wirzinburgensis episcopus, Manegoldus Pattaviensis episcopus, Engelhardus Zizensis episcopus, Odacrius Boemorum rex, Lodwicus dux Bawariae, Liupoldus dux Austriae et Styriae, Hermannus lantgravius Thuringiae, comes Albertus de Eberstein, comes Adolfus de Sowenburc 6 , comes Burchardus de Mannesveld, comes Gerhardus de Diets, comes Ludwicus de Wirtemberch, Gebehardus burcravius Meigdeburgensis, Hainricus de Stahhelburch, Waltherus de Langenberch, Hainricus de Chalandrino, marescalcus imperii, Waltherus de Sypf, pincerna imperii, Gwaltherus Gentilis, comestabulus regni Sycilie; et alii quam plures.
 
 
-[0303B] {#pl.217.0303b}
+[303B] {#pl.217.303b}
 Signum domini Frederici secundi Romanorum regis invictissimi (L. M.) et regis Syciliae.
 Ego Chuonradus Dei et apostolicae sedis gratia Metensis episcopus, vice domini Sigefridi, Moguntini arciepiscopi et apostolicae sedis legati, ac totius Germaniae arcicancellarii, recognovi.
 
 
-[0303C] {#pl.217.0303c}
+[303C] {#pl.217.303c}
 Acta sunt haec anno Domini nostri Jesu Christi 1213, indictione prima, regnante domino Frederico secundo Romanorum rege glorioso et rege Sicilie, anno regni ejus Romani primo, Siciliae vero 16.
 Datum apud Egram per manus Bertholdi de Niffen, regalis aulae prothonotarii, quarto Idus Julii.
 
@@ -258,38 +257,38 @@ Datum apud Egram per manus Bertholdi de Niffen, regalis aulae prothonotarii, qua
 XVIII. Joannis Anglorum regis.--De conventione inter regem ipsum et reginam Berengariam quondam uxorem Ricardi regis. (Anno 1215.)[RYMER, Foedera I, 137.]
 
 
-[0303D] {#pl.217.0303d}
+[303D] {#pl.217.303d}
 Reverendo domino suo et Patri in Christo sanctissimo INNOCENTIO Dei gratia summo pontifici, JOANNES eadem gratia Angliae rex, etc., salutem et debitam tanto domino et patri cum devotione, reverentiam.
 Mittimus vobis, Pater sanctissime, transcriptum conventionis factae inter nos et reginam Berengagariam de verbo ad verbum, cujus tenor talis est:
 « Joannes, Dei gratia rex Anglorum, etc., omnibus ad quos praesens scriptum pervenerit, salutem.
 
 
-[0304A] {#pl.217.0304a}
+[304A] {#pl.217.304a}
 « Sciatis ita convenisse inter nos et dominam reginam Berengariam quondam uxorem domini Ricardi regis fratris nostri, de dote sua quam petebat, et de quadam compositione quae quondam inter nos et ipsam facta fuit super eadem dote, de qua mille marcas de nobis recipere debeat annuatim, videlicet quod nos modo ad praesens damus ei duo millia marcarum, pro omnibus arreragiis et pro solutione praesentis anni, et de caetero dabimus ei annuatim mille libras bonorum et legalium sterlingorum, scilicet quingentas libras in festo Omnium Sanctorum et quingentas libras in festo Ascensionis; hanc autem pecuniam solvemus ei in domo Novi Templi apud London.
 
 
-[0304B] {#pl.217.0304b}
+[304B] {#pl.217.304b}
 « Licebit autem dominae reginae repetere dotalitium suum ab omni detentore, extra regnum Angliae, praeterquam a nobis et successoribus nostris, et nos de hoc non erimus contra eam, nisi teneamur de jure illud ei warrantizare, et neque successores nostri poterimus capere in manum nostram res illas, super quibus ipsa in causam traxerit detentores, poterit autem ipsa regina finem facere ad suam voluntatem cum eisdem detentoribus, salvo nobis et haeredibus nostris post ejus obitum jure nostro.
 « Concedimus etiam quod ipsa regina et homines de familia ejus, liberum habeant omni tempore introitum in terram nostram, et exitum ab eadem, possintque ibi morari quandiu voluerint, et tam eos quam omnes res eorum in salvum conductum nostrum et fidelem securitatem nostram recipiemus inveniendo, in redeundo et morando, praestito sacramento quod, per eos nobis malum non eveniet aut regno.
 
 
-[0304C] {#pl.217.0304c}
+[304C] {#pl.217.304c}
 « Concedimus etiam quod in omnibus portubus maris liberum habeant transitum, quandocunque voluerint, prohibentes quod nullus ballivorum vel hominum nostrorum ipsos impediat, vel consuetudinem recipiat ab eisdem.
 « Compositionem autem istam facimus tam pro nobis quam pro haeredibus nostris, statuentes quod si forte, quod absit! nos vel aliquis successorum nostrorum ipsam conventionem infringeremus, quod facere non possumus salva fide, et infra LX dies commoniti nos vel justitiarius noster, si extra regnum fuerimus, id non emendaverimus, dotalitium suum integre restituere teneamur eidem, omni dilatione et occasione remota.
 
 
-[0304D] {#pl.217.0304d}
+[304D] {#pl.217.304d}
 « Praeterea fecimus jurare in animam nostram Gaufridum Luterell militem nostrum, quod omnia quae in charta ista continentur observabimus illibata, et ad majorem securitatem, ea omnia a Domino papa confirmari impetrabimus.
 « Rogamus etiam dominum papam et humiliter petimus ut praesenti compositioni addat securitates quas viderit expedire, et nos ratum habebimus quidquid inde statuerit, volumus enim quod omnia fideliter observentur, et nolumus quod praedicta regina possit super hoc ab aliquo in posterum molestari.
 
 
-[0305A] {#pl.217.0305a}
+[305A] {#pl.217.305a}
 « Et sciendum est quod in hoc festo Omnium Sanctorum anno regni nostri XVII, solvemus dictae reginae primas quingentas libras de supradictis mille libris sibi annuatim solvendis.
 « His testibus dominis: P. Winton., S. Exon. episcopis, magistro Pand. Narwicensi electo, H. abbate de Belloloco, fratre Alano Martell. magistro P. archidiacon. Sarr.
 « Datum per manum magistri Ricardi de Marr. cancell. nostri apud Dour. II die Septembris anno regni nostri decimo septimo. »
 
 
-[0305B] {#pl.217.0305b}
+[305B] {#pl.217.305b}
 Cum igitur, Pater reverende, volumus hanc conventionem sedis apostolicae munimen obtinere, preces sanctitati vestrae effundere decrevimus, supplicantes quatenus in majorem hujus conventionis securitatem eidem conventioni, quas videritis expedire securitates apponi jubeatis, facientes, si placet, eamdem perpetuo sedis apostolicae munimine gaudere.
 Apud Dour. IV die Septembris, anno regni nostri XVII.
 
@@ -297,12 +296,12 @@ Apud Dour. IV die Septembris, anno regni nostri XVII.
 XIX. Friderici II promissio de corona Siciliae ab imperio separanda. (Anno 1216, Jul. 1.)[Post editionem Raynaldi ad an. 1215 et Origg. Guelf. T. III, p. 830, nostram ex Regestis Honorii III in tabulario Vaticano, t. I, fol. 35, ep. 146, anni primi instituimus. PERTZ, Monum. Germ. hist., Leg. II, 228.]
 
 
-[0305C] {#pl.217.0305c}
+[305C] {#pl.217.305c}
 Sanctissimo in Christo Patri et domino suo INNOCENTIO sacrosancte Romane Ecclesie summo pontifici, FRIDERICUS Dei et sui gratia Romanorum rex et semper Augustus et rex Sicilie, cum filiali subjectione debitam in omnibus apostolice sedi obedientiam et reverentiam.
 Cupientes tam ecclesiae Romane quam regno Sicilie providere, promittimus et concedimus statuentes, ut postquam fuerimus imperii coronam adepti, protinus filium nostrum Henricum quem ad mandatum in vestrum regem fecimus coronari, emancipemus a patria potestate, ipsumque regnum Sicilie, tam ultra Farum quam citra, penitus relinquamus ab ecclesia Romana tenendum, sicut nos illud ab ipsa sola tenemus; ita quod ex tunc nec habebimus nec nominabimus nos regem Sicilie, sed juxta beneplacitum vestrum procurabimus illud nomine ipsius filii nostri regis usque ad legitimam ejus etatem per personam idoneam gubernari, que de omni jure atque servitio ecclesie Romane respondeat, ad quam solummodo ipsius regni dominium noscitur pertinere; ne forte pro eo quod nos dignatione divina sumus ad imperii fastigium evocati, aliquid unionis regnum ad imperium quovis tempore putaretur habere, si nos simul imperium teneremus et regnum, per quod tam apostolice sedi quam heredibus nostris aliquod posset dispendium generari. Ut autem hec nostra promissio, concessio et constitutio debitum sortiatur effectum, praesentem paginam aurea bulla nostra fecimus communiri.
 
 
-[0306A] {#pl.217.0306a}
+[306A] {#pl.217.306a}
 Dat. apud Argentinam anno Domini 1216 7 , Kal. Julii, indict. 4.
 
 ### XX. Joannis regis Anglorum.--Quae sit baronum contumacia narrat nec non quod propter hanc causam iter in terram sanctam suscipere nequit. (RYMER, Foedera, I, 129.)
@@ -310,39 +309,39 @@ XX. Joannis regis Anglorum.--Quae sit baronum contumacia narrat nec non quod pro
 Domino papae salutem et debitam tanto patri ac domino cum devotione reverentiam.
 
 
-[0306B] {#pl.217.0306b}
+[306B] {#pl.217.306b}
 Sanctitati vestrae grates referimus multiplices de litteris vestris pro nobis a paternitate vestra domino Cantuariensi archiepiscopo et ejus suffraganeis porrectis, nec non magnatibus et baronibus terrae nostrae, pro certo scituri quod barones nostri litteras vestras in nullo exaudierunt; dominus vero Cantuariensis archiepiscopus et ejus suffraganei mandatum vestrum exsecutioni demandare supersederunt.
 Nos vero attendentes praemissa, asserebamus nostris quod terra nostra patrimonium erat beati Petri, et eam de beato Petro et Ecclesia Romana, et de vobis tenebamus.
 
 
-[0306C] {#pl.217.0306c}
+[306C] {#pl.217.306c}
 Adjecimus etiam quod crucesignati eramus et petebamus beneficium privilegii crucesignatorum, ne turbaretur terra nostra, ne consumeretur in malos usus quod in subsidium terrae sanctae expendere proposueramus, et appellaverimus per W. mareschallum comitem Pembr. et W. comitem Warenn. contra perturbatores pacis terrae nostrae.
 Verum quia crucesignati fuimus, volentes in omnibus cum humilitate et mansuetudine procedere, salva appellatione nostra, obtulimus baronibus illis, quod omnes malas consuetudines suscitatas et per quemcumque introductas temporibus nostris, penitus aboleremus, nec non et malas consuetudines tempore regis Richardi fratris nostri subortas, exstirparemus; de consuetudinibus autem tempore patris nostri suscitatis, si quae essent quae eos gravarent, per consilium fidelium nostrorum operaremus: sed nec his, nec aliis supradictis contenti, omnia praemissa recusarunt.
 
 
-[0306D] {#pl.217.0306d}
+[306D] {#pl.217.306d}
 Videntes igitur quod ipsi manifeste nitebantur ad turbationem regni nostri, rogavimus dominum Cantuariensem archiepiscopum et ejus suffraganeos, quod exsequerentur mandatum vestrum, scilicet quod secundum tenorem litterarum vestrarum consueta nobis exhiberent servitia, et postea, si quae a nobis petere vellent, cum humilitate et sine armis ea a nobis peterent, denuntiantes eos excommunicatos, qui post praedicta eis oblata, pacem regni nostri perturbarent, et videbatur episcopo Exoniensi et magistro Pandulfo, qui praesentes erant, quod de jure per sententiam excommunicationis eos compescere debebant.
 
 
-[0307A] {#pl.217.0307a}
+[307A] {#pl.217.307a}
 Sed archiepiscopus respondens, ait quod sententiam excommunicationis in eos nullo modo proferret, quia bene sciebat mentem vestram (et videbatur nobis similiter quod ita facere debebat, quia mandavimus gentem copiosam de terris extraneorum ad succursum terrae nostrae) et promisit nobis quod, si eos revocare vellemus, non solum sententiam excommunicationis in eos inferret, verum etiam in quantum posset, eis resisteret, unde gentem nostram revocavimus.
 Postmodum autem obtulimus eis, per litteras nostras patentes, per dominum Cantuariensem archiepiscopum, et duos vel tres suffraganeos ejus eis delatas, quod nos eligeremus ex parte nostra quatuor, et ipsi ex parte sua quatuor, ita quod vos superiores constitueremini de omnibus querelis libertatum quas ipsi proponerent, et ad suas nos responderemus quod quidquid vos una cum illis octo, statueritis, super omnibus quae ipsi peterent a nobis nos gratum haberemus et teneremus.
 
 
-[0307B] {#pl.217.0307b}
+[307B] {#pl.217.307b}
 Et quamvis se humiliare noluerunt versus nos sicut debuerunt, nos tamen pro servitio Dei et succursu terrae sanctae, in tantum nos humiliavimus quod haec praedicta eis obtulimus, et praeterea eis obtulimus quod de omnibus petitionibus suis, per considerationem parium suorum, justitiae plenitudinem eis exhiberemus, quod ipsi recusarunt.
 
 
-[0307C] {#pl.217.0307c}
+[307C] {#pl.217.307c}
 Ad haec, domine, die Veneris in crastino Ascensionis, venit ad nos frater Willelmus de camera vestra, vester familiaris, deferens nobis litteras vestras, continentes quod, deposita peregrinationis nostrae itinere, sanctitatis vestrae pedibus aliquem de nostris in concilio repraesentaremus, paternitatem vestram de processu nostro et itineris nostri expeditione certificantes.
 Super quo paternitati vestrae taliter respondemus quod, cum perversis baronum praedictorum inquietationibus, ex praemissis vobis innotuit, quod affligamur, nec possumus in eis bonum pacis invenire, quo saltem concordes efficiamur ut sic facilius proposito insisteremus, vos de itinere nostro certos efficere non possumus; unum pro certo scientes, quod multi crucesignatorum, qui ad terrae sanctae succursum se accinxerunt de partibus longinquis viri magni et nobiles ut in consortio nostro eos reciperemus, benigne per litteras suas et nuntios postulaverunt, quos pro praedictis incommodis supermandatis suis adhuc certificare non possumus
 
 
-[0308A] {#pl.217.0308a}
+[308A] {#pl.217.308a}
 Praeterea, Pater reverende, in praesentia praedicti fratris Willielmi, vestri familiaris, nec non et venerabilium fratrum Wigorniensis et Conventrensis episcoporum, obtulimus praedictis baronibus, quod de omnibus petitionibus suis, quas a nobis exigunt, in vos benignissime compromitteremus, ut vos qui plenitudine gaudetis potestatis, quod justum foret statueretis, et haec omnia efficere renuunt.
 
 
-[0308B] {#pl.217.0308b}
+[308B] {#pl.217.308b}
 Igitur, pie Pater, dominationi vestrae praesentia duximus declaranda, ut de consueta benignitate vestra, quod nobis videritis expedire, inde statuatis.
 Teste meipso, apud Odiham, XXIX die Maii.
 
@@ -350,9 +349,9 @@ Teste meipso, apud Odiham, XXIX die Maii.
 XXI. G. prioris Camaldulensis.--Monasterio suo in favillas redacto, commendatitias a pontifice petit litteras pro obtinendis a fidelibus subsidiis. (MARTEN., Anecdot., I, 737, ex ms. S. Illidii Claromontani.)
 
 
-[0308C] {#pl.217.0308c}
+[308C] {#pl.217.308c}
 Vestrae intimat sanctitati G. Camaldulensis prior, et omnes qui cum eo sunt fratres, quod pridie Kalendas Junii, circa medietatem noctis, inopinatus ignis domos eorum ita repente consumpsit, quod sequenti die de omnibus quae remanserant prandium facere nequiverunt; sicque plus quam trecenti inter monachos et conversos mendicare coguntur. Eapropter petunt a clementia vestra ut per totam Italiam eis litteras concedatis in remissionem peccatorum, injungentes Christi fidelibus ut illis charitativa subsidia ministrare velint.
 
 
-[217] {#pl.217.217}
+[217] {#pl.217.217.2}
 Guidonis episcopi Prenestini. De Limburg. Vox dubia in codice. [ROESTELL.] Eorum infortuniis dominus papa compatiens pro liberatione imperatoris nuntium specialem ad praefatum Joannicium destinavit. Reventissime autnenticum. Ita charta, lege Scowenburc. Ita corrigendum; 1215 Regestum Honorii; sed in transsumpto Innocentii IV annus 1216 habetur, indictioni quartae congruus.

@@ -1,25 +1,24 @@
 ---
-id: pl.221.3946
-sigla: pl.221.index-of-astronomy-and-meteorology
+id: pl.221.3946.la
+work: pl.221.3946
 title: "Index of Astronomy and Meteorology"
-work: "Index of Astronomy and Meteorology"
 creator: "The Editors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 221"
-columns: "221–0470"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 221"
+columns: "221–470"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3946.xml)"
 status: current
-anchors: "sigla.reference — {#pl.221.colN}"
+anchors: "migne-column — {#pl.221.colN}"
 ---
 
 # Index of Astronomy and Meteorology
 
 **Author**: The Editors  
 **Series**: PL 221  
-**Columns**: 221–0470  
-
+**Columns**: 221–470  
 [221] {#pl.221.221}
 Index astronomiae et meteorologiae
 CCX. INDEX ASTRONOMIAE ET METEOROLOGIAE, ORDINE RERUM ALPHABETICO EXPONENS VARIAS SS. PATRUM SENTENTIAS DE SCIENTIIS CIRCA NOTIONEM ASTRORUM SPECIALITER AGENTIBUS.
@@ -47,7 +46,7 @@ Aquila.--Honor. Augustod., CLXXII, 144 .
 Aquilo.--Hugo de S. Victore, CLXXVII, 137 ; Vener. Gerhoh., CXCIII, 59 .
 
 
-[0458] {#pl.221.0458}
+[458] {#pl.221.458}
 Ara.--Honor. Augustod., CLXXII, 146 .
 Arctos.--Honor. Augustod. CLXXII, 143 .
 Arcturus.--Raban. Maur., CXI, 272 ; Honor. Augustod., CLXXII, 144 ; Vener. Gerhohus, CXCIII, 47 .
@@ -73,7 +72,7 @@ Bootes, Honor. Augustod., CLXXII, 144 .
 Caeteris.--Anonym., CXXIX, 1331 .
 
 
-[0459] {#pl.221.0459}
+[459] {#pl.221.459}
 Calendarium Anglicanum.--S. German., LXXII, 619 .
 Cancer.--De cancro, Honor. Augustod., CLXXII, 105 . 142 .--De solstitio in cancrum, ibid., 108 .
 Candidus circulus.--S. Isidor., LXXXII, 174 .
@@ -102,7 +101,7 @@ Confusio distincta siderum.--Tertullian., II, 1033.
 Constellatio quid.--S. August., XXXIV, 51 .
 
 
-[0460] {#pl.221.0460}
+[460] {#pl.221.460}
 Constitutio.--De mundi coelestis terrestrisque constitutione liber, Vener. Beda, 881.
 Conversio.--De septem planetis coeli et earum conversionibus, S. Isidor., LXXXIII, 986 .
 Convexa coeli.--S. Isidor., LXXXII, 172 .
@@ -126,7 +125,7 @@ Differentia.--De differentia stellarum, siderum et astrorum, S. Isidor., LXXXII,
 Diluvium.--De diluvio, Raban. Maur., CXI, 329 .--De diluvio mundi, Avitus. LIX, 345.--De diluvio Noe, S. Ambros., XIV, 379 ; Paulus Orosius, XXXI, 697 ; S. August., XLI, 566 .--Diluvium universale quoto ab Adam anno contigit, ibid., 463 .--Verno tempore acidit ut majus eo cruciarentur homines, S. Ambros., XIV, 383 .--Diluvii duratio, incrementa, decrementa, S. August., XXXIV, 550 .--Promittitur diluvium nunquam ejusmodi futurum esse, ut terram omnem corrumpat, S. Ambros., XIV, 407 .--Objectiones contra diluvium solvuntur, S. August., XLI, 566 ; XLII, 631 .--An diluvii universalis scriptores aliqui meminere, id., XLI, 566 .--Ad memoriam diluvii revocandam sacra diis falsis instituta sunt a regibus Graeciae, ibid., 69 .--De diluvio Achaiae, Paul. Oros., CXXXI, 706.--Deuca lionis, ibid., 712 ; S. August, XLI, 568 .--Ogygii, ibid., 566 .
 
 
-[0461] {#pl.221.0461}
+[461] {#pl.221.461}
 Discursus lunae.--De lunae discursu si quis signa ignorat, Beda, XC, 388 , 392 .
 Dispositio signorum.--Honor. Augustod., CLXXII, 60 .
 Distantia planetarum.--Honor. Augustod., CLXXII, 140 .
@@ -161,7 +160,7 @@ Glacies.--Raban. Maur., CXI, 327 .
 Gradus.--De gradibus et climatibus, Honor. Augustod., CLXXII, 112 .--De colligendo signo et gradu solis, Herman. Contract, CXLIII, 394 .
 
 
-[0462] {#pl.221.0462}
+[462] {#pl.221.462}
 Grando.--De grandine, S. Isidor., LXXXIII, 1006 ; Ven. Beda, XC, 254 ; Raban. Maur., CXI, 328 ; Hugo de S. Victore, CLXXVII, 148 ; Vener. Gerhoh., CXCVIII, 66 .--Grandinis generatio, Honor. Augustod., CLXXII. 137 .--Unde grando et nix, ibid., 77 .--Quare nives nunquam contingant in aestate, cum in ea contingat grando, ibid., 78 .--Liber de grandine, S. Agobard., CIV, 147.
 Gutta.--Raban. Maur., CXI, 326 .
 Hemisphaerium.--S. August., XXXIII, 217 .--De hemisphaerio, Honor. Augustod., CLXXII, 102 .--De hemisphaeriis, S. Isidor., ibid., 173 .--Hemisphaerion quod est super terram, Cassidor., LXX, 1217 .--Hemisphaerion quod dicatur esse sub terris ibid.
@@ -190,7 +189,7 @@ Iris.--De Iride, Hugo de S. Victore, CLXXVII, 140 .--De Iridis coloribus, id., C
 Iter solis.--S. Isidor., LXXXII, 175 .
 
 
-[0463] {#pl.221.0463}
+[463] {#pl.221.463}
 Januae coeli.--S. Isidor., LXXXII, 172 .
 Januarius.--De quota luna in Kalendis Januarii, Anonym., CXXIX, 1280 .--De luna in Kalendis Januarii et Kalendis Aprilis, ibid., 1311 .
 Jupiter.--De Jove, Honor. Augustod., CLXXII, 63 . 139 .--Jovis annus, ibid., 155 .
@@ -213,7 +212,7 @@ Luminaria.--De luminaribus, S. Ambrosius, XIV, 189 ; Rabanus Maur., CXL, 267 .--
 Luna.--De luna, Lactant., VI, 421 ; Vener. Beda, XC, 431 ; Raban. Maur, CXI, 267 ; Helperic. monach., CXXXVII, 46 ; Hugo de S. Victore, CLXXV, 638 ; CLXXVII, 151 ; Vener Gerhoh., CXCIII, 39 .--De natura et situ lunae, Beda, XC, 236 ; Raban. Maur., CVII, 693 .--De lumine lunae, S. Isidor., LXXXII, 176 ; LXXXIII, 991 .--Unde lumen habeat, duae sunt opiniones, S. August., XXXVI, 131 , 132.--Quare luna non habeat splendorem et calorem, Honor. Augustod., CLXXII, 71 .--Cur proprium lumen non habeat, ibid., 138 .--Quot partibus luna a sole distet, ibid., 161 .--De vicinitate lunae ad terras, S. Isidor., LXXXII, 176 .--De quantitate solis et lunae, id. 989.--De magnitudine lunae, Cassiod., LXX, 1217 ; S. Isidor., LXXXII, 174 ; Raban. Maur., CVII, 693 .--Solis ac lunae magnitudo ex illorum aspectu probatur; solvitur objectio, et de remotorum aspectu pulchre disputatur, S. Ambros., XIV, 200 .--Alia plura de luna dicuntur, ibid., XIV, 202 ; Vener. Beda, XC, 396 .-- 398 , 403 , 409 , 411 , 426 .--Luna ex aqua bona facta secundum Manichaeos; S. August., XLI, 35 ; et navis lucis, ibid. --Luna qualis creata fuerit, XXXIV, 276 .--Plenam primitus factam esse absurdum est dicere, ibid., 276 .--Omni die perfecta est, S. August., XXXIV, 236 ; semper est plena, ibid., 276 .--Manichaeorum de lunae incremento et defectu delirium, id., XXXIII, 207 .--Ejus incrementa et decrementa unde, id., XXXVI, 131 , 132.--Lunae defectus et incrementum ex eo quod magis vel minus illustretur a sole, aut si habeat suum lumen ex eo quod partem hemispherii in qua est lumen ostendat vel abscondat, id., XXXIII, 217 .--Lunam deponi imaginaria ludificatione sensuum exhibeatur, S. August., XLI, 295 .--Non luna ipsa, sed quod accenditur, variatur, id., XXXIV, 276 .--De luna quam inepte quidam mentiuntur, id., XXXVII, 1194.--De cursu lunae, S. Isidor., LXXXIII, 992 ; Anonym., CXXIX, 1298 .i--De velocitate cursus lunae, id., 1328.--De cursu lunae per signa, Ven. Beda, XC, 238 , 381 ; Rabanus Maur., CVII, 691 . 693 .--De cursu lunae, id est in quo signo currit luna, Anonym., CXXIX, 1337 .--De lunae discursu si quis signa ignorat, Ven. Beda, XC, 388 , 392 .--De argumento lunae, Anonym., CXXIX, 1288 .--De argumentis lunae libellus, Ven Beda, XC, 700 .--Argumentum de solis et lunae cursu per dies anni, Raban. Maur., CVII, 707, 710 .--Opusculum de cursu et saltu lunae, Alcuin., CL, 979 .--Annus lunaris, Helperic. monach., CXXXVII, 31 .--De cyclo lunae, Anonym., CXXIX, 1365 .--De inveniendo cyclo lunae, Honor. Augustod., CLXXII, 162 .--De cyclo solari et lunari, per digitos monstrando, Anonym., CXXIX, 1322 .--De cyclo lunari demonstrando per annos ab origine mundi, Anonym., ibid., 1330 .--De epactis lunae, ibid., 1365 .--De ratione lunae, ibid., 1335 .--De luna per duodecim signa, ibid., 1348 .--De bissexto in solis et lunae cursu, Raban. Maur., CVII, 696 .--De saltu lunae, Vener. Beda, XC, 285 ; Raban. Maur., CVII, 699 ; Anonym., CXXIX, 1297 ; Honor. Augustod., CLXXII, 104 , 159 .--De saltu lunae per 19 annos, Anonym., CXXIX, 1349 .--Unde conficiuntur saltus lunae, Helperic. Monac., CXXXVII, 32 .--De punctis lunae, Anonym., CXXIX, 1304 .--De mensibus et lunae longitudine, ibid., 1303 .--De mense et interrogatione lunae, ibid., 1304 .--Menses lunis signantur, Tertull., II, 83 .--De quatuor differentiis lunae, ibid., 1287 .--Lectiones lunares, ibid., 1382 .--Argumentum de eo quot horis luna luceat, Raban. Maur., CVII, 693 ; Honor. Angustod., CLXXII, 161 .--Quot horis luna luceat singulis noctibus, Helperic. monach., CXXXVII, 34 .--De concordia maris et lunae, Vener. Beda, XC, 422 .--De nativitate lunae, Anonym., CXXIX, 1284 .--De novilunio, Honor. Augustod., CLXXII, 71 .--De plenilunio, ibid., 71 .--De incendio lunae, Anonym, CXXIX, 1306 .--De accensione primae lunae primi mensis, Raban. Maur., CVII, 715 , 719 .--De prima luna primi mensis monstranda, Anonym., CXXIX, 1314 .--Qua hora luna accendatur vel qua in sua accensione mutet aetatem, Helperic. monach., CXXXII, 36 .--De aetate lunae, si quis computare non potest, Anonym., CXXIX, 1334 .--Quomodo quotidie luna pronuntietur, Helperic., CXXXVII, 30 .--In quo signo sit luna singulis diebus, ibid., 35 ; Honor. Augustod., CLXXII, 161 .--Quota sit luna in Kalendas quasque, Vener. Beda, XC, 394 .--Argumentum quota sit luna in Kalendis Januariis, Raban. Maur., CXIII, 712 ; Anonym., CXXIX, 128 .--De luna in Kalendis Januarii et Aprilis, ibid., 1311 .--De lunaribus partibus in XI Kalendis Aprilis, ibid., 1320 .--De luna paschali, Raban. Maur., CVII, 713 , 714 ; Anonym., CXXIX.--Argumentum ad inveniendam lunam paschalem per decem et novem annos, Alcuin., CI, 999 .--De eclipsi lunae, S. Isidor., LXXII, 177 ; LXXXIII, 994 ; Vener Beda, XC, 240 ; Raban. Maur., CVII, 693 , 694 ; Anonym., CXXIX, 1329 ; Helperic. monach., CXXXVII, 34 .--De eclipsi lunae, et quare singulis mensibus non contingat, Honor. Augustod., CLXXII, 73 .--De sole obscurato, luna et stellis in morte Christi, S. Hilar., IX, 1056 .
 
 
-[0464] {#pl.221.0464}
+[464] {#pl.221.464}
 Lunatio.--Unde sit quod in lunatione modo crescunt humores modo decrescunt, Honor. Augustod., CLXXII, 84 .
 Lux.--Inter lucem et tenebras tempus Deus divisit, S. August., XXXIV, 236 .--Lux aetherea per solem administratur, Honor. Augustod., CLXXII, 115.
 Lyra.--Honor. Augustod., CLXXII, 144 .
@@ -226,7 +225,7 @@ Medius sol.--Quod sol medius numero dicatur, Honor. Augustod., CLXXII, 107 .
 Mensis.--De mense, Anonym., CXXIX, 1304 .--De mensibus, ibid., 1303 .--Comprehensio mensium, Wandalbert., CXXI, 584 .--De duodecim mensium nominibus, signis, Wandalbert., CXXI, 625 .--Duodecim mensium puncti, ibid., 632 .--De Kalendis mensium, Anonym., CXXIX, 1288 .--Mensis primus., Raban. Maur., CVII, 716 , 719 , Anonym., CXXIX, 1314 .--Menses lunis signantur, Tertull., II, 83 .
 
 
-[0465] {#pl.221.0465}
+[465] {#pl.221.465}
 Mensura.--Libellus de mensura horologii, Vener. Beda, XC, 953 .--De mensura sive distantia planetarum, Honor. Augustod., CLXXII, 140 .
 Mercurius.--De Mercurio, Honor. Augustod., CLXXII, 64 .--De motu Mercurii, ibid., 138 .--De anno Mercurii, ibid., 155 .--Circuli Veneris et Mercurii quando liberius appareant, ibid., 65 .
 Meridies.--De meridie, Honor. Augustod., CLXXII, 105 ; Vener. Gerhoh., CXCIII, 388 .--Meridies quid sit, S. August., XXXVIII, 767 .--Meridies multifarie intelligitur, ibid., 292 .--Meridies mundi Aegyptus, ibid., 291 , 292 .--Non sunt aequales meridies et occasus, Honor. Augustod., CLXXII, 113 .
@@ -255,7 +254,7 @@ Parallelis (de).--Honor. Augustodun., CLXXII, 106 .--De parallelis solis, ibid.,
 Partes coeli.--De quatuor partibus coeli, S. Isidor., CLXXII, 172 .--De lunaribus partibus, in XI Kalend. Aprilis, Anonym., CXXIX, 1320 .
 
 
-[0466] {#pl.221.0466}
+[466] {#pl.221.466}
 Pascha.--De pascha, Anonym., CXXIX, 1329 .--De die Dominico Paschae, Raban. Maur., CVII, 720 , 722 .--De pascha computus, S. Cyprian., IV, 939 , 940 ; Cassiodorus, LXIX, 1249 .--De computo Paschali libri duo, Anonym., LIX, 545 .--Expositum de die Paschae et mensis, Julius Hilarianus, XIII, 1105 .--De sacramento temporis paschalis, Vener. Beda, XC, 287 .--De celebratione Paschae liber, ibid., 599 .--Ratio paschalis, Anonym., CXXIX, 1356, 1357 , 1361 , 1366 .--Epistolae duae de ratione Paschae, Dyonis. Exiguus, LXVII, 19 - 23 .--Ratio qualiter secundum Latinos vel Graecos argumenta paschalia tramite invenire debeas, Anonym., CXXIX, 1284 .--Calculatio quomodo possit reperiri quo die mensis, vel quota feria XIV luna Paschae occurrat per decem et novem annos, Alcuin., CI, 999 .--De luna paschali, Raban. Maur., CVII, 713 , 714 ; Anonym., CXXIX, 1308 .--Argumentum titulorum paschalium, Ven. Beda, XC, 286 .--Argumentum de terminis paschalibus, Raban. Maur., CVII, 715 , 719 ; Anonym., CXXIX, 1282 , 1283 ; Helperic., CXXXVII, 40 , 43 , 44 , 45 , 46 ; Honor. Augustod., CLXXII, 163 .--Dionysii cyclus paschalis, LXVII, 453 .
 Pedalis.--Solem duntaxat pedalem esse somniavit Epicurus, Tertull., I, 591.
 Pegasus.--Honor. Augustod, CLXXII, 144 .
@@ -280,7 +279,7 @@ Pronostica temporum.--Ven. Beda, XC, 951 .--Pronostica tempestatum, Honor. Augus
 Proportiones planetarum.--Honor. Augustod., CLXXII, 140 .
 
 
-[0467] {#pl.221.0467}
+[467] {#pl.221.467}
 Pruina.--De pruina, Raban. Maur., CXI, 328 ; Honor. Augustod., CLXXII, 137 .--De pruinis, Raban. Maur., CXI, 279 .
 Puncta lunae.--Anonym., CXXIX, 1304 .
 Quadrans.--De quadrante, Anonym., CXXIX, 1319 .--De distributione quadrantis, ita ut certas diei horas possis invenire, Hermann. Contract., CXLIII, 409
@@ -309,13 +308,13 @@ Sidera.--Sidus unde dicatur, Honor. Augustod., CLXXII, 132 .--De sideribus, Lact
 Signa.--De signorum ratione, Vener. Beda, XC, 941 .--De dispositione signorum, Honor. Augustod., CLXXII, 60 .--De signis coeli, Vener. Beda, XC, 945 .--De duodecim signis coeli, CXXIX, 1323 .--De signis zodiaci, Honor. Augustod., CLXXII, 148 --De duodetim signis, Vener Beda, XC, 232 ; Anonym., CXXIX, 1297 .--Demonstratio signorum per solis cursum, Raban. Maur., CVII, 691 .--De cursu solis per duodecim signa, Anonym., CXXIX, 1343 .--De signis duodecim obscurantibus solem, Honor. Augustod., CLXXII, 109 .--signis mensium, Wandalbert., CXXI, 625 .--De causis quibus nomina acceperunt duodecim signa, Anonym., CXXIX, 1324 .--Quomodo sol in aliquo signo esse dicatur, cum signa in coelo, sol autem in aethere feratur, Hel peric., CXXXVII, 36 .--De colligendo signo et gradu solis, Hermann. Contract., CXLIII, 394 .--De cursu lunae per duodecim signa, Raban. Maur., CVII, 691 ; Anonym., CXXIX, 1327 , 1348 .--Argumentum de cursu lunae per duodecim signa, Vener. Beda, XC, 228 .--De percipiendo cujusque signi ortu et occasu, Hermann. Contract., CXLIII, 401 .--In quo signo sint stellae, ibid. --In quo signo sit luna singulis diebus, Helperic., CXXXVII, 35 .--De his signis stellorum quae extra zodiacum sunt, Raban. Maur., CVII, 695 .--Corpus secundum duodecim signa coeli componitum volunt Priscillianistae, S. August., XLII, 44 .--Signa praegnostica, Honor. Augustod., CLXXII, 136 , 139 .--De tempestatum serenitatisque signis, S. Isidor., LXXXIII, 1009 ; Ven. Beda, XC, 255 .
 
 
-[0468] {#pl.221.0468}
+[468] {#pl.221.468}
 Signifer circulus.--Anonym., CXXIX, 1325 .--De planetarum cursu per signiferum, et de natura signiferi, Rabanus Maur., CVII, 690 .
 Situs.--De situ stellarum, S. Isidor., LXXXII, 177 .--De situ lunae, Vener. Beda, XC, 236 ; Rabanus Maur., CVII, 693 .
 Sol.--De sole, Lactant., VI, 421 ; S. Ambros., XIV, 200 ; Rabanus Maur., CXL, 267 ; Hugo de S. Victore, CLXXV, 638 ; Vener. Gerhoh., CXLIII, 37 .--Sol unde dictus, Honor. Augustod., CLXXII, 139 .--De variis nominibus solis per varias linguas, Anonym., CXXIX, 1329 .--De natura solis, S. Isidor., LXXXII, 174 ; LXXXIII, 987 .--Sol corpus, siquidem ignis, Tertull., II, 658 .--Solφαίνων a Graecis dicitur, S. August., XXXIV, 236 .--In sole tria, esse, lucere et illuminare, id., XXXII, 877 .--Solem lapidem esse ardentem dixit Anaxagoras, id., XLI, 601 .--Sol, luna et stellae mundo ut sensus Dei. ibid., 212 .--Solem et sidera animalia esse beatissima et sempiterna docebant Platonici, ibid., 309 .--Solem, lunam et stellas rationales esse potestates docebant Priscillianistae, id., XLII, 669 .--Solem non esse corpus Manichaei arbitrabantur, id., XXXVIII, 106 .--De sole quam inepta sentiant Manichaei, id., XLII, 371 .--Solem navem lucis appellabant, ibid., 35, 539 , 568.--Solem ex igne bono factum docebant Manichaei, ibid., 55 .--Solem philosophi dicunt sempiternum esse, id., XXXIII, 379 .--Ut quid sol creatus est si lux prima sufficiebat diei faciendo, id., XXXIV, 254 .--Sol solius diei vel etiam universi coelestis caloris praepositus, ibid., 1063 .--Soles duos aliquando visos esse legitur in historia gentium, id., XXXIII, 917 .--Quod sol medius numero dicatur, Honor. Augustod., CLXXII, 107 . Quod sol ducentesima sexta decima pars circuli sui dicatur, ibid., 112 .--Sol Dei Filio servit a quo ad ornamentum coeli cum aliis iuminibus creatus fuit; fecunditas a Deo terris indita non a sole, S. Ambrosius, XIV, 189 .--Altitudo solis, Honor. Augustod., CLXXII, 103 .--De concipiendo solis altitudine, Hermann Contract., CXLIII, 397 .--De vicinitate solis, Honor. Augustod., CLXXII, 103 .--Quot partibus luna a sole distet, ibid., 161 .--De sole ascendenti et quid efficiat, ibid, 109 .--De ascensu solis et descensu per totum annum quomodo crescit in unaquaque die vel quomodo decrescit, Anonym., CXXIX, 1328 .--An sol diutius sit sub terra quam super in aequinoctio, Honor. Augustod., CLXXII, 111 .--De quatuor circulis solis, ibid., 149 .--De concurrentibus solis per totum annum, Anonym., CXXIX, 1819.--De cursu solis, S. Isidor., LXXXII, 175 ; LXXXIII, 986 ; Beda, XC, 234 .--Demonstratio signorum per solis cursum, Raban. Maur., CVII, 691 .--De bissexto in solis et lunae cursu, ibid., 696 .--Argumentum de solis et lunae cursu per dies anni, Raban. Maur., CVII, 709 , 710 .--Argumenta de cursu solis per duodecim signa, Anonym., CXXIX, 1327 , 1343 .--In quo signo currit sol, ibid., 1327 .--Quomodo sol in aliquo esse signo dicatur cum signa in coelo, sol autem in aethere feratur, Helperic., CXXXVII, 26 .--De eclipsi solis, S. Isidor., LXXXII, 176 ; LXXXIII, 993 ; Vener. Beda, XC, 240 ; Anonym., CXXIX, 1329 ; Helperic., CXXXVII, 34 ; Honorius Augustod., CLXXII, 104 .--De tertia eclipsi solis, Radulph., CXLII, 695 .--De sole obscurato in morte Christi, S. Hilar., IX, 1056 .--Solis insolita, Christo moriente, defectio, in arcanis descripta, Tertull. I, 701 .--In conventu Uticensi sol, exstincto pene lumine, adeo portentum fuit, ut non potuerit ex ordinario deliquio hoc pali, ibid. --Solis defectio in passione Christi praeter canonicum siderum cursum, S. August., XLI, 92 .--Et vere prodigiosa, id., XXXIII, 917 .--Solis defectio naturalis sub Romuli interitum, id., XLI, 91 .--Solis defectus insignis ann. 418 , die 19 Julii contigit, id., XXXIII, 903 .--Sol quando luna plena est non potest deficere, ibid., 917 .--De effectu solis, S. Isidor., LXXXII, 175 .--Unicus sol hunc mundum temperat, Tertull., II, 285 .--De epactis solis, Raban. Maur., CVII, 711 ; Anonym., CXXIX, 1282 .--De die solis orientis, ibid., 1306 .--De colligendo signo et gradu solis, Herman. Contract., CXLIII, 394 .--De itinere solis, S. Isidor., LXXXII, 175 .--Sol sub Mercurio et Venere, Honor. Augustod., CLXXII, 64 .--De magnitudine solis, S. Isidor., LXXXII, 174 ; Vener. Beda, XC, 234 ; Raban. Maur., CVII, 693 ; Honor. August., CLXII, 103 , 139 .--Solis et luane magnitudo ex illorum aspectu probatur, S. Ambros., XIV, 200 .--In magnitudinem solis et lunae, Cassiod., LXX, 1217 --Solem duntaxat pedalem esse somniavit Epicurus, Tertull., I, 591 .--Terra longe majorem esse Peripatetici dixerunt, ibid., 591 .--Solem caeteris sideribus majorem esse non est mirandum, S. August., XXXIII, 80 .--De motu solis, Honor. August., CLXXII, 139 .--Sol movetur quanta velocitate, S. August., XXXVIII, 1282 .--Quare sol oblique moveatur, Honor. Augustod., CLXXII, 67 .--Ad inveniendum nadair solis, Hermann. Contractus, CXLIII, 395 .--De ortu et occasu solis, Honor. August., CLXXII, 102 .--Solem se mari immergere atque inde totum ex alia parte mane surgere, figmentum poeticum, S. August., XXXIV, 254 .--De parallelis solis, Honor. August., CLXXII, 148 .--De quantitate solis, S. Isidor., LXXXIII, 989 .--Quare radii solis et calor ad terram tendant, Honor. Augustod., CLXXII, 76 .--Quare sol calefacit terram, ibid. --De signis solis praegnosticis, ibid., 139 .--De sole hiemali, ibid., 113 .--Unde annus solaris conficiatur, Helperic., CXXXVII, 21 ; Honor. Augustod., CLXXII, 161 .--Quomodo cyclus solis inveniatur, Helperic. monach., CXXXVII, 38 .--De corpore solari, Honor. Augustod., CLXXII, 115.
 
 
-[0469] {#pl.221.0469}
+[469] {#pl.221.469}
 Solstitium.--De solstitio, Beda, XC, 283 ; Honor. August., CLXXII, 158 .--De solstitio in cancrum, ibid., 108 .--De solstitiis, Vener. Beda, XC, 431 ; Raban. Maur., CVII, 696 .--Anonym., CXXIX, 1291 , 1297 ; Helperic. monach., CXXXVII, 26 , 40 .
 Sonus planetarum cur a nobis non exaudiatur, Honor. Augustod., CLXXII, 140 .
 Sphaera coelestis.--De situ sphaerae coelestis, S. Isidor., LXXXII, 174 .--De motu ejusdem, ibid. --De cursu ejusdem sphaerae, ibid. --De circulis sphaerae et polo, Vener. Beda, XC, 937 .--Libellus de ratione inveniendi crassitudinem sphaerae, Alpertus monach., CXL, 1103 .--De sphaerae constructione, Sylvester II, papa, CXXXIX, 155 .--De distinctis sphaeris, Honor. Augustod., CLXXII, 107 .
@@ -326,7 +325,7 @@ Status stellarum.--Cassiodor., LXX, 1217 .--De statu stellarum, S. Isidor., LXXX
 Stella.--De stella, Hugo de S. Victore, CLXXVII, 161 .--De stellis, Vener. Beda, XC, 206 ; Honor. Augustod., CLXXII, 59 ; Hugo de S. Victore, CLXXV, 638 ; Vener. Gerhoh., CXCIII, 41 .--De stellis planetis, S. Isidor., LXXXII, 178 .--Stellae unde dictae, Honor. Augustod., CLXXII, 141 .--De vocabulis stellarum Latinis et Arabicis, Hermann. Contract., CXLIII, 401 .--De nominibus stellarum, quibus ex causis nomina acceperunt, S. Isidor., LXXXII, 178 ; Anonym., CXXIX, 1354 .--De differentia stellarum, siderum et astrorum, S. Isidor., LXXXII, 177 .--De lumine stellarum, ibid.; LXXXIII, 997 ; Honor. Augusdod., CLXXII, 107 .--Cur stellae in die non appareant, ibid., 141 .--Stellae solatia noctis sunt, S. August., XXXII, 866 .--De situ stellarum, S. Isidor., LXXXII, 177 .--Ursae stellae in septentrione, Tertull., II, 143.--De intervallis stellarum, S. Isidor., LXXXII, 177 .--De statu stellarum, ibid., 178 .--De positione septem stellarum errantium, id., LXXXIII, 995 .--De cursu stellarum, id., LXXXII, 177 ; LXXXIII, 994 .--De vario cursu stellarum, id., LXXXII.--De praecedentia et antegradatione stellarum, ibid., 178 .--De remotione et retrogradatione stellarum, ibid. --De infixis stellis utrum moveantur, Honor. Augustod., ibid., 59 .--In quo signo sint stellae, Hermann. Contract., CXLIII, 401 .--De numero circulari stellarum, S. Isidor, LXXXII, 178 .--Stellae omnes non possunt numerari, S. August., XLI, 500 .--De lapsu stellarum, S. Isidor., LXXXIII, 997 .--De eo quod stellae videntur aliquando cadere, Honor. Augustod., CLXXII, 79 .--Stellae quomodo de coelo casurae, in novissimo judicio, S. August. XLI, 697.--De his signis stellarum quae extra zodiacum sunt, Raban. Maur., CVII, 695 .--Stella frigida, Honor. Augustod., CLXXII, 62 .--Stella a stella differt in gloria, non in substantia, Tertull., II, 866.--Sub facto stellarum nullius hominis genesis ponitur, S. August., XLII, 212 .--De altitudine stellarum, Herman., Contract., CXLIII, 397 .--De stella et magis, Vener. Beda, XCIII, 455 .--Stella quam viderunt magi Christo non ad decretum dominabatur, sed ad testimonium famulabatur, S. August., XLIV, 212 .--Non ex illis erat quae ab initio creatae sunt, ibid. --Magis apparuit stella eo die quo Christus natus est, S. August., XXXVIII, 1033 .--Haec stella fuit lingua coeli, ibid., 1031 , 1035 .--Nunquam antea nec postea inter sidera apparuit, ibid., 1031 .
 
 
-[0470] {#pl.221.0470}
+[470] {#pl.221.470}
 Stellaria.--Unde stellaria creata sint, Honor. Augustod., CLXXII, 114 .
 Substantia stellarium.--Tertull., II, 856 .
 Taurus. -Honor. Augustod., CLXXII, 142 .

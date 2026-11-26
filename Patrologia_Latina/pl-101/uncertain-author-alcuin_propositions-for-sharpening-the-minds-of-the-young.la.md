@@ -1,17 +1,17 @@
 ---
-id: pl.101.2074
-sigla: pl.101.propositions-for-sharpening-the-minds-of-the-young
+id: pl.101.2074.la
+work: pl.101.2074
 title: "Propositions for sharpening the minds of the young"
-work: "Propositions for sharpening the minds of the young"
 creator: "Uncertain author (Alcuin?)"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 101"
+authority-type: father
+edition: "PL 101"
 columns: "101"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2074.xml)"
 status: current
-anchors: "sigla.reference — {#pl.101.colN}"
+anchors: "migne-column — {#pl.101.colN}"
 ---
 
 # Propositions for sharpening the minds of the young
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.101.colN}"
 **Author**: Uncertain author (Alcuin?)  
 **Series**: PL 101  
 **Columns**: 101  
-
 [101] {#pl.101.101}
 Propositiones ad juvenes acuendos
 PROPOSITIONES ALCUINI DOCTORIS CAROLI MAGNI IMPERATORIS AD ACUENDOS JUVENES,
@@ -530,5 +529,5 @@ Solutio.
 Ducentos igitur quatuor per XII partem divide. Horum quippe pars XII in septima decima resolvitur parte; quia sive duodecies XVII, sive decies septies XII miseris, CCIIII reperies. Sicut enim octogenarius quintus numerus septimum decimum quinarium [ Leg., quinarie] reddit numerum de se, ita et sexagenarius octavus quadrifarie, et quinquagesimus primus trifarie. Junge V et IIII et III, fiunt XII. Isti sunt homines XII. Rursusque junge LXXXV et LXVIII et LI, fiunt CCIIII. Haec sunt ova CCIIII. Veniunt ergo singulorum ex his in partes ova XVII per duodecimam partem. Septimum decimum aequa lance dividi fiunt . . . . .
 
 
-[101] {#pl.101.101}
+[101] {#pl.101.101.2}
 Iste est titulus in cod. ms. Augiae Divitis. Square brackets surrounding Roman numerals indicate that they should be multiplied by 1,000. In Migne, this is represented by a line printed above the relevant letters. Apud Bedam: De homine alios homines in via sibi obviantibus. Apud Bedam additur: Visis ciconiis. Apud Bedam additur: In campo pascentibus. Apud Bedam: De emptore in denariis centum. Square brackets surrounding Roman numerals indicate that they should be multiplied by 1,000. In Migne, this is represented by a line printed above the relevant letters. Square brackets surrounding Roman numerals indicate that they should be multiplied by 1,000. In Migne, this is represented by a line printed above the relevant letters. Square brackets surrounding Roman numerals indicate that they should be multiplied by 1,000. In Migne, this is represented by a line printed above the relevant letters. Bed., De duobus hominibus, alter alterius sororem accipientibus. Haec solutio omissa apud Bedam. Square brackets surrounding Roman numerals indicate that they should be multiplied by 1,000. In Migne, this is represented by a line printed above the relevant letters. Square brackets surrounding Roman numerals indicate that they should be multiplied by 1,000. In Migne, this is represented by a line printed above the relevant letters. Square brackets surrounding Roman numerals indicate that they should be multiplied by 1,000. In Migne, this is represented by a line printed above the relevant letters. Square brackets surrounding Roman numerals indicate that they should be multiplied by 1,000. In Migne, this is represented by a line printed above the relevant letters. Reliquos numeros, in quibus cod. ms. multipliciter fallit, omittendos censui, a quovis facile, si placet, duplicando semper ultimum supplendos. Riga idem ac sulcus. Apud Bedam: Tali igitur sicque sollicitante studio facta est navigatio, nullo fuscante inquinationis contagio. Nempe dividendo per V. Bed., Aripennos. Vide du Cange, voce Arapennis, etc. Square brackets surrounding Roman numerals indicate that they should be multiplied by 1,000. In Migne, this is represented by a line printed above the relevant letters. Square brackets surrounding Roman numerals indicate that they should be multiplied by 1,000. In Migne, this is represented by a line printed above the relevant letters. Apud Bedam hic defectus ita suppletur: Et fiunt 2, et remanent 3, quae est 3 pars 12. Sunt ergo aripenni in hoc numero 2 et 3 pars de aripenno. Legendum: De cursu canis ac fuga leporis. Substituendo consonantibus quibusdam vocales immediate antecedentes. Quod frequentius occurrit in codd. mss. Square brackets surrounding Roman numerals indicate that they should be multiplied by 1,000. In Migne, this is represented by a line printed above the relevant letters. Square brackets surrounding Roman numerals indicate that they should be multiplied by 1,000. In Migne, this is represented by a line printed above the relevant letters. Square brackets surrounding Roman numerals indicate that they should be multiplied by 1,000. In Migne, this is represented by a line printed above the relevant letters. Square brackets surrounding Roman numerals indicate that they should be multiplied by 1,000. In Migne, this is represented by a line printed above the relevant letters. Square brackets surrounding Roman numerals indicate that they should be multiplied by 1,000. In Migne, this is represented by a line printed above the relevant letters. Square brackets surrounding Roman numerals indicate that they should be multiplied by 1,000. In Migne, this is represented by a line printed above the relevant letters. Square brackets surrounding Roman numerals indicate that they should be multiplied by 1,000. In Migne, this is represented by a line printed above the relevant letters. Square brackets surrounding Roman numerals indicate that they should be multiplied by 1,000. In Migne, this is represented by a line printed above the relevant letters. Square brackets surrounding Roman numerals indicate that they should be multiplied by 1,000. In Migne, this is represented by a line printed above the relevant letters. Square brackets surrounding Roman numerals indicate that they should be multiplied by 1,000. In Migne, this is represented by a line printed above the relevant letters. Square brackets surrounding Roman numerals indicate that they should be multiplied by 1,000. In Migne, this is represented by a line printed above the relevant letters. Bed., cavana, cella vinaris. Via, spatium inter cupas seu vasa vinaria. Hucusque solutiones in Bedae Operibus; quamvis propositiones ibi absque solutionibus continuentur. Quae sequuntur ex cod. ms. Id est, Sude seu porcorum stabulo. Gloss. du Cange, voce Sudis. Square brackets surrounding Roman numerals indicate that they should be multiplied by 1,000. In Migne, this is represented by a line printed above the relevant letters. Square brackets surrounding Roman numerals indicate that they should be multiplied by 1,000. In Migne, this is represented by a line printed above the relevant letters. Square brackets surrounding Roman numerals indicate that they should be multiplied by 1,000. In Migne, this is represented by a line printed above the relevant letters. Square brackets surrounding Roman numerals indicate that they should be multiplied by 1,000. In Migne, this is represented by a line printed above the relevant letters. Square brackets surrounding Roman numerals indicate that they should be multiplied by 1,000. In Migne, this is represented by a line printed above the relevant letters. Square brackets surrounding Roman numerals indicate that they should be multiplied by 1,000. In Migne, this is represented by a line printed above the relevant letters. Square brackets surrounding Roman numerals indicate that they should be multiplied by 1,000. In Migne, this is represented by a line printed above the relevant letters.

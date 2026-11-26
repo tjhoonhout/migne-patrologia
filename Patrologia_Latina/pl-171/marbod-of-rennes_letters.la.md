@@ -1,17 +1,17 @@
 ---
-id: pl.171.6718
-sigla: pl.171.letters
+id: pl.171.6718.la
+work: pl.171.6718
 title: "Letters"
-work: "Letters"
 creator: "Marbod of Rennes"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 171"
+authority-type: father
+edition: "PL 171"
 columns: "171"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6718.xml)"
 status: current
-anchors: "sigla.reference — {#pl.171.colN}"
+anchors: "migne-column — {#pl.171.colN}"
 ---
 
 # Letters
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.171.colN}"
 **Author**: Marbod of Rennes  
 **Series**: PL 171  
 **Columns**: 171  
-
 [171] {#pl.171.171}
 Epistolae
 MARBODI REDONENSIS EPISCOPI EPISTOLAE.
@@ -109,7 +108,7 @@ ADNOTATIO IN SUPERIOREM EPISTOLAM.
 Haec est illa famosa epistola, quam nonnulli inter litteratos nominatissimi censuerunt a Marbodo 1411 inscriptam fuisse B. Roberto de Arbrissel, celebris et regalis monasterii Fontis Ebraldi piissimo fundatori. Alii inter illos non minus perspicui, supposititiam arbitrati sunt; quorum controversiam absit ut dirimere definitive audeamus. Quid tamen de illa potuerimus addiscere, benignus lector non dedignabitur accipere. Et quidem non defuere qui illam Hildeberto nostro tribuendam duxerunt, eo maxime quod in ms. Victor. n. 272 inter Hildebertinas inveniatur, nullam aliam opinionis suae rationem proferentes. Observandum tamen illam omnino nltimam et post omnes alias collocari, nec ibi ullum in capite verbum, nec ullam notam exaratam, qua conjici possit cujus sit auctoris, nec ullam etiam, quae denotet nomen ejus cui directa sit. Sic enim absolute a titulo incipit: Reprehendit quemdam, cujus religio suspecta habebatur. Deinde incipit sic: Servo Dei non solum recte offerre, sed etiam, etc. Ibi autem nullius omnino nomen, nec nota nominis apparet, quod tamen in aliis epistolis nunquam fere deest; ut inde non facile divinandum sit vel quis scribit, vel cui scribitur. Cur ergo illa Hildeberto ascribatur non video, nec etiam cur Roberto potius quam alteri directam animadverto. Merito igitur ab amanuensi Hildebertinis spontanee subjectam, eo potiori jure superadditam suspicarer: quo certum est Hildebertum continuam semper cum B. Roberto coluisse amicitiam, cujus sacrum ordinem suo et amicorum suorum patrocinio ab ipso initio fovit: cujus a Petronilla prima Fontebraldi abbatissa patronus exoptatus et impetratus est. a summo pontifice Honorio II, cujus res et negotia Anglorum regi Henrico I pathetice commendavit, et cujus jura plusquam quadraginta diplomatibus ab ipso subsignatis munivit, quae in ipso Fontebraldensi archivo diligenter et religiose asservantur.
 
 
-[1486C] {#pl.171.1486c}
+[1486C] {#pl.171.1486c.2}
 Controversiam autem dirimere videtur elegans illud epitaphium, quo Hildebertus B. Roberti memoriam decoratam voluit; et hoc autem e ms. Regio, n. 274, qui fuerat olim celebris monasterii Elnonensis, seu S. Amandi, quingentorum circiter annorum, et optimae notae; quod supra inter Hildeberti carmina retulimus ex integro pag. 1320. In hoc autem B. Robertum describit ut carnis hostem infensissimum, cujus Attrivit lorica latus, sitis arida fauces; Dura fames stomachum, lumina cura vigil. Indulsit raro requiem sibi, rarius escam; Pascebat fauces gramine, corda Deo. Legibus est attrita caro dominae rationis; Et sapor unus eis, et sapor ille Deus.
 
 
@@ -242,5 +241,5 @@ Demonstrans non convenire majora praecepta minoribus. Nemo, inquit, ponit vinum 
 Orantem pro nobis religionem tuam Christus custodiat.
 
 
-[171] {#pl.171.171}
+[171] {#pl.171.171.2}
 Al. Flumen et flumine, sed mendose; recte enim dicitur fulmine afflatus, non flumine R. Non alium designat, nisi Raynaldum-de Martigné, episcopum Andegavensem, cujus electioni tam fortiter obstiterunt, Hildebertus praecipue et Gauffridus Vindocinensis abbas et alii viri graves, utpote electioni tumultuosae, contra canones factae. De qua vide epistolas 4, 5 et 6 Hildeberti, lib. II et notas nostras ibi appositas. Vide etiam epistolam Goffridi Vindocin. 11, lib. III, ad ipsum Raynaldum, et de eadem electione ejusdem plures alias cum notis doctissimi Sirmondi, quas hic transcribere lectori taedium pareret. Huic tamen pravae electioni sic faverat Marbodus, ut cum Raynaldum, invenem licet, et sine ordine a canonibus praescripto, tamen pontificali regimini opinaretur futurum quandoque idoneum, ad illam tuendam totum se daret, et ad id etiam Romam pergeret; quo dum iret, a Stephano Andegavensi decano insidiose captus, in vincula etiam, ut notat, ferrea conjectus est. Unde tamen brevi clapsus, Turones accedens, Radulpho archiepiscopo suasit ut Raynaldum consecraret; quod et ipso Marbodo, uno ex assistentibus episcopis, ministrante, perfecit: et cujus etiam consecrationis confirmationem Marbodus Romam iterum progressus, obtinuit a summo pontifice Paschali II. Tot tamen et tantorum laborum iu prava causa impensorum dignas poenas luit Marbodus, dum Raynaldus beneficiorum ejus immemor, et in benefactorem, qua ratione nescitur, odio paulo post concitatus, illum omnibus spoliatum, e finibus Andegavensibus turpiter expulit, et quasi diris devovit. Sed tandem resipiscens, suum ipse Raynaldus damnavit ingratum animum, et ita sincere in gratiam cum Marbodo rediit, ut dum Raynaldus Romam peteret, et ibi aliquam moram faceret, Marbodo suae Andegavensis Ecclesiae regimen amice committeret. Hanc reconciliationis sincerae circumstantiam primus notavit et probavit noster D. Petrus Cosson, dum nos monuit id se didicisse ex charta quadam Fulconis Richini, in Tabulario insignis ecclesiae Sancti Mauritii asservata, unde educitur Marbodum Andegavi omnia obiisse pontificalia anno 1109 quo Raynaldus a dioecesi sua tum aberat. Illa autem charta, qua comes ille Richinus ecclesiae S. Mauritii concedit quidquid habebat apud Plaissiacum et Ruigniacum, sic habet: Donum Fulconis comitis [sc. Andegavensis] de Plaissiaco, et Ruigniaco, aut Grammario. Quidquid igitur habebat in Plaissiaco Grammatici (Gal. Crammoire), cum omnibus appendiciis suis, necnon apud Ruigniacum, cum suis, ei benigne ac libere dedit; donumque cum baculo in manu domni Marbodi Redonensis episcopi, qui tunc temporis, Raynaldo II Andegavensi episcopo Romae morante, episcopi negotia administrabat, posuit. Testes qui asseruerunt adnotavimus, quorum nomina notat subjecta descriptio. Marbodus episcopus Redonensis, Ermjardis [f. Ermengardis] comitissa Britanniae, etc. Haec porro quasi vicaria dioecesis alienae assumpta a Marbodo administratio, animum in eo probat sincere Christianum, dum inimico reconciliato, qui tot eum injuriis affecerat, quidquid amicissimo sibi exhibere potuisset, impendit officii. Vide ad hoc notas D. Loyauté in Appendice ad Epist. Hildeberti pag. 25. Consecratorem. In consecratione enim Raynaldi Marbodus fuerat unus ex assistentibus Radulpho Turonensi consecranti. Hoc verbo utitur ironice. Andegavensis malitia. Malitia scilicet Stephani decani Andegavensis, qui insidiose captum Marbodum truserat in carcerem. Carcerem et catenas. Hoc ipsum non dubitaverim ad litteram intelligendum; tanta nimirum erat temporum illorum immanitas, ut non solum gravissimorum rei vinculis ferreis innecterentur, sed si quis odio percitus inimicum captivum fecisset, statim onustum ferro in imum carcerem illum detrudebat, quin etiam et cruciatibus saepe laniabat. Hoc bis expertus est Hildebertus, qui licet nullius criminis reus, sed a Guillelmo Rufo pro juribus Ecclesiae in carcerem trusus, per annum integrum ferro onustus, pluribus cruciatibus identidem est attritus; et iterum a Rotroco proditorie incarceratus cum suo decano, ab Huberto ejus dapifero, absque ulla ordinis reverentia, vinculis ferreis constrictus et tormentis pluribus ad sui redemptionem, quam sacerdotio suo semper reputavit indignam, adactus. Hoc et Helias ipse Cenomanensis comes, dum ab Henrico I, Angliae rege, bello captus, Rothomagi sexcentis cruciatibus est afflictus. Vide Vitam Hildeberti. XXI, q. 1, c. 1, In duabus Eccl., etc. Patarini, sive Patereni. De quibus vide Matth. Paris in Historia Maj. in Henrico, an. 1236 et concil. Lateran. sub Alex. III, cap. 23. Vide Aug. cap. 11, lib. II contra Parnienianum. [Prava tamen consuetudo.] Jam tunc igitur invaluerat illa prava consuetudo, quae usque ad nos propagata est, qua quo ditiora sunt monasteria, eo ditiores a postulantibus puellis dotes exiguntur; quod quam sit iniquum ex eo patet, quod devotis et honestis puellis, sed egenis, se Dei cultui mancipare toto corde cupientibus, non sufficiat divina vocatio, nisi superiorum vel etiam monialium inordinatae cupiditati per ingentes pecunias, contractibus aut expressis, aut saltem tacitis extortas, abunde satisfiat; quod eo certe iniquius est, quo monasteria sunt opulentiora. The following manuscript versions are printed in parallel in Migne. Byrrhus, seu birrus, cujusdam vestis genus est, Martinio interprete, quod solis militum servis ex imperatorum constitutione erat interdictum (PITH. l. I Advers., cap. 16) . Illo autem byrrho, sive birro (quod in idem recidit) indutum fuisse beatum Cyprianum, cum ad supplicium duceretur, refert Paulus monachus, et Pontius ipsius sancti Cypriani diaconus, qui ejus agonem eleganter descripsit in Actis, lacernam, qua sanctus martyr indutus erat, vocat byrrhum. Hoc autem satis quadrare videtur cum verbo sequenti, seminudo crure, ut sensus sit: Ita pertuso, ita lacerato byrrho, ut per scissuras seminudum crus indecore posset quibuslibet apparere.

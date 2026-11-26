@@ -1,17 +1,17 @@
 ---
-id: pl.130.854
-sigla: pl.130.poems-of-the-carolingian-age
+id: pl.130.854.la
+work: pl.130.854
 title: "Poems of the Carolingian Age"
-work: "Poems of the Carolingian Age"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 130"
+authority-type: father
+edition: "PL 130"
 columns: "130"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/854.xml)"
 status: current
-anchors: "sigla.reference — {#pl.130.colN}"
+anchors: "migne-column — {#pl.130.colN}"
 ---
 
 # Poems of the Carolingian Age
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.130.colN}"
 **Author**: Uncertain author  
 **Series**: PL 130  
 **Columns**: 130  
-
 [130] {#pl.130.130}
 Carmina aevi Carolini
 AEVI CAROLINI CARMINA.
@@ -472,5 +471,5 @@ II
 O Dei Verbum Patris ore prodituM Rutilant nutu cujus mundi macinA Eternum tuum ut fruamur dulciteR Xpte. oramus nobis jam adveniaT Gaudium magnum scribentibus tibI Enixe cuncti petimus ut munimeN Nabum hic prestes tui almi MartinI Iubar enitens semper in his atriiS Tua et alma fulgeat hic gloriA Et gloriosum adspiret verum lumeN Infestus hostis victus sepe eat hinC Nobis et almum tuum juvamen adsiT Immense Christe Filius Dei vivI Tegamur omnes tuis sub signaculiS Inlata luce nobis tui luminiS Uirtus hunc locum summi Dei FiliI Muniat semper et sanctorum atriuM Floreat lucens sic lumine DnI Ungenti alma vigens et per seculA Nunc aula Dei claritate fulgeaT Intersit nostris Christe animis splendoR Sacre ac aule Martini episcopI Qujus precatu tua protecta manU Uigeat alma turba hic monacoruM Et gaudens sacris virtutibus floreaT Celibes facti tuo sancto SpiritU Repleti bono tue ac clementiE Inradiati fulgeamus jugiteR Sacris sic semper actibus justitiE Tua ut alma coronemur gloriA Eterni regis tutamen domus heC Ibi et cuncti tegamur suis signiS Nos habitantes sacra in hac atriA Gaudium nobis rex Jesus EmanueL Enitens donet de almo et spiritV Nostro sic regi Sancioni gloriA Inclite Christe prebe et presidiuM Tuo humili Ranimiro angelO Imperti clemens ac justitie lumeN Possint ut frui tua semper gratiA Actus est liber Era labens enim hiC Terterna ducta centena in calculO Rite decies septem anni pariteR Iuncti collectim seni sic in transitU Solutum ubi revolutum circuluM Laus sit Patri honor atque gloriA Unico Proli equali semper huiC Manenti simul cum utrisque perpetiM Ex equo almo Spiritui sanctoquE Nunc et futura secula curres AMEN
 
 
-[130] {#pl.130.130}
+[130] {#pl.130.130.2}
 Codex ille Evangeliorum a Lothario datus monasterio S. Martini Metensis, servatur in praesentiarum in Bibliotheca Regia, in cujus initio apposita est imago Lotharii de qua vers. 22: Pictus habetur, etc., [BALUZ.] Ce sont les termes de ce fameux historien, dans une de ses lettres du 3 juillet 1685, que je conserve en original. Caroli Magni filii. Urolfus. Heinricus. S. Florentii Veteris ( Saint-Florent le Vieil ) in pago Andegavensi. Monasterium Glonnense in favillas redegit anno 818 Nomenoius dux Britonum, post multa Britanniae ac finitimis regionibus damna illata. Sic cod. Voculae hujus evanuerunt ultimae litterae, sed legendum sine dubio fontem. The German and Latin versions of the following poem are printed in parallel in Migne. In bibliotheca Escurialensi asservatur. Continet concilia sexaginta unum et epistolas decretales. Quae omnia scripta sunt manu Vigilae et Sarracini monachorum Albeldensium, et cujusdam Vigilae discipuli, Garciae nomine. Labori finem impositum notant die 25 Maii aerae MXIV, id est anni Christi 976, regnantibus in Navarra D. Sancho et D. Urraca et D. Ranimiro in Viguera, de quibus specialis mentio fit in his versibus.

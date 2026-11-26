@@ -1,17 +1,17 @@
 ---
-id: pl.138.1812
-sigla: pl.138.various-proofs
+id: pl.138.1812.la
+work: pl.138.1812
 title: "Various proofs"
-work: "Various proofs"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 138"
+authority-type: father
+edition: "PL 138"
 columns: "138"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1812.xml)"
 status: current
-anchors: "sigla.reference — {#pl.138.colN}"
+anchors: "migne-column — {#pl.138.colN}"
 ---
 
 # Various proofs
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.138.colN}"
 **Author**: Uncertain author  
 **Series**: PL 138  
 **Columns**: 138  
-
 [138] {#pl.138.138}
 Probationes variae
 PROBATIONES PER AQUAM, IGNITOS VOMERES, ETC.
@@ -191,5 +190,5 @@ Proinde rogamus te Domine Deus noster, ut hanc creaturam salis sanctificando san
 Exorcizo te creatura salis per nomen Dni nri Jesu Christi, per gloriam et regnum ejus, per omnipotentiam et virtutem ejus, per illum redemptorem et salvatorem mundi te exorcizo, qui.
 
 
-[138] {#pl.138.138}
+[138] {#pl.138.138.2}
 Pertinet hoc ad purgationem, ut vocari solebat, vulgarem, canonicam, judicium Dei. Qua de re egimus Disquis. 6, c. 3, p. II, p. 553 seqq. ubi genera varia ejusmodi probationum explicavimus, eorumque usum ac fata in Ecclesia, donec penitus abrogarentur, cum in superstitionem, quo nihil proclivius fuit, deflecterent, per nimis frequentem ac promiscuum usum absque legitima auctoritate et discretione. Inde etiam accidit, ut, successu temporis multiplicarentur ejus species, prioribus abolitis. Factum id quidem initio prudenti Ecclesiae cautela, ne incertis magis eluderentur indiciis homines, exempli causa in sortium variis generibus, quarum antiquissima habentur exempla; consultusque a Januario respondet S. Augustinus, epist. 55, n. 37 de Sorte per libros divinos, propriumque exemplum narrat lib. VIII Confes. c. 12; ipse vero in re dubia remittit approbationem coram tumulo S. Felicis Nolani ep. 78. Sed non ita multo post variis in conciliis vetitae sunt quaecunque sortes sanctorum veluti in Venetensi, eodem adhuc saec. V; Agathensi, an. 506, c. 42; Aurelianensi, I, an. 511, c. 20; Altisiodorensi, an. 578, c. 4; in Capitulari etiam Caroli M. an. 789, t. I, p. 243. Add. S. Gregorius M., hom. 32 in Evang., t. I, pag. 1591 de Purgatione per juramentum; ad sepulcrum S. Petri nominatim, t. II, opp. p. 1219. Apud Gregorium Turonensem frequens habetur ejusmodi probationum memoria, de juramento etiam, ac duello legibus antiquis et exemplis auctorato, veluti Gondebaldi regis Burgundionum Ariani ad finem saeculi V; lex Gundebada, lex Burgundionum perseverabat adhuc sub S. Sigismundo filio Gondebaldi; scripsit vero Agobardus adversus legem Gundebadi et impia certamina, quae per eam geruntur. Add. capit. Ansegisi, lib. IV, c. 13. De judicio crucis a Carolo M. permisso, vid. Grets., de Cruce. Quo sanctissimo signo ipsoque sacratissimo Christi nomine ut hodieque, ita jam olim ad superstitiones abusos esse malignos S. Augustinus doluit, tr. VII, in Joan., c. I, 344. Initio saec. V S. Bricius Turonensis fertur se purgasse judicio ferri igniti, de quo S. Gregorius Turon., Hist. Franc. lib. II, c. 1, p. 43, primumque authenticum testimonium apud eumdem S. Gregorium, de Gloria confess. cap. 76, de S. Simplicio ep. Augustodunensi exstare asserit P. Petrus Brunius presbyter Oratorii in opere Gallico: Histoire critique des pratiques superstitieuses qui ont séduit les peuples et embrassé les savants, avec la méthode et les principes pour discerner les effets naturels d' avec ceux qui ne le sont pas. Ac usum quidem promiscuum hujusmodi probationum superstitiosum facit t. II, p. 221 seq., utpote ex paganismo provenientem, neque a pontificibus vel conciliis auctoratum p. 236. seq. Sicuti legibus Salica, Ripuaria, Longobardica, Capitularibus item regum Francorum saec. VIII ac deinceps saec. X, maxime frequentatum constat, inde a fine saec. VI, ut ex Baluzii utroque Capitularium tomo jam ostendit Brunius, neque etiam facta circa has probationes certa et authentica diffitetur, quae varia profert t. II, habenturque collecta exempla et auctoritates apud Hildebertum Cenomensem et Ivonem, qui etiam rem discutit nonnullis in epistolis, fassus ep. 74 fefellisse probationem. Egit de ea re dudum ante Hincmarus singulari tractatu pro Thietberga Lotharii uxore. Editus vero inter opera Agobardi a Baluzio exstat tractatus contra damnabilem opinionem putantium divini judicii veritatem igne vel aquis vel conflictu armorum patefieri. Scripsit haec Agobardus vergente saec. IX. Quo finiente, nihilominus an. 895 in concilio Triburiensi c. 1 et 22 permittitur ritus, uti etiam de proximis saeculis habetur auctoritas in conc. actis apud Labb., t. IX, p. 587 et 1022. Quod Angliam spectat, in qua Emmae exemplum memoratur in monast. Angl. p. 34, ostenditque Brunius, t. II, p. 196 seq., in Orientem etiam penetrasse. Ritum explorandae veritatis seu judicium ferri candentis, quo in dirimendis controversiis gens Ungarica olim utebatur post editionem Claudiopolitanam an. 1550, uberrimis notis illustratum recudit Matth. Belius in apparatu ad Hist. Hung., t. I, p. 191; ex multis pauca ego ad rem ex monumentis Liturg Alemanniae edo. Convenit fere codex Wertinensis saec. XI, in quo Bernonis abbatis Augiensis Ordo rituum ecclesiasticorum continetur. Apud Eccard., t. II Rer. Franc. p. 923. Agit de hoc probationis genere Brunius toto libro VI tom. II copiose, suntque ei testimonia eam in rem extra dubium posita complura etiam recentiora de lamiis praesertim hoc judicio condemnatis, de quo citatur Wier. de Praestigiis daemonum lib. VI c. 7; exstatque Scribonii epistola de Purgatione sagarum super aquam frigidam; qui etiam refutat Nevaldi exegesin purgationis sive examinis sagarum super aquam frigidam. Godelman vero Scribonii hanc refutationem refutat de Magis et Veneficis, et Lamiis noscendis et puniendis, Francof. anno 1591. Brunius Scribonii systema refutat. Quomodo haec probatio in Gallia fuerit disseminata ostendit cap. 3 et 4; tum vero, an per bonos an per malos angelos effectus fiant, disquirit cap. 5, recteque judicat § 2, p. 312 etiamsi quandoque productus fuerit effectus, temerarium esse eumdem iterare. Add. Mulierum lavatio, quam purgationem per aquam frigidam. Item vulgaris de potentia Lamiarum opinio; quod utraque Deo, naturae, omni jure, et probatae consuetudini sit contraria. Auctore Conrado ab Anten, I. U. L. Lubecae an. 1590. Vicissim vero ab eodem Brunio citatur Rickii Defensio probae, ut loquuntur, aquae frigidae, qua in examinatione maleficarum plerique judices hodie utuntur; saeculo nempe adhuc XVI. Quo finiente vixit auctor Coloniae que prodiit liber. Apud Eccardum, t. II Rer. Francic. praemittitur tit. Aquae calidae et ferri candentis judicium; eaque, quae hic desunt supplentur: tum additur judicium panis et casei. Codex hic ab initio et fine mancus, in medio quoque quasdam habet lacunas; quas aliunde supplere haud facile fuerit, unde ea solum ex Martenio litteris minusculis restituimus, quae in nostro codice vetustate vel exesa, vel atrita sunt. Facile autem liquet totam missam hic fuisse positam, quam ad faciendum judicium probationis in frigida aqua ex ms. codice S. Victoris Parisiensis exhibet idem Martenius, t. II de antiquis Ecclesiae Ritibus, p. 942. Quae enim hic habentur ab initio, ultima sunt Evangelii ibidem perperam ex Joanne citati, cum habeatur Marci XI. Sic vero orditur codex. Ultima haec desunt in Martenio.

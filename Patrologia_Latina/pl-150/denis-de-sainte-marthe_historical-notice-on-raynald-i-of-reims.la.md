@@ -1,17 +1,17 @@
 ---
-id: pl.150.8211
-sigla: pl.150.historical-notice-on-raynald-i-of-reims
+id: pl.150.8211.la
+work: pl.150.8211
 title: "Historical notice on Raynald I of Reims"
-work: "Historical notice on Raynald I of Reims"
 creator: "Denis de Sainte-Marthe"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 150"
+authority-type: father
+edition: "PL 150"
 columns: "150–1384B"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/8211.xml)"
 status: current
-anchors: "sigla.reference — {#pl.150.colN}"
+anchors: "migne-column — {#pl.150.colN}"
 ---
 
 # Historical notice on Raynald I of Reims
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.150.colN}"
 **Author**: Denis de Sainte-Marthe  
 **Series**: PL 150  
 **Columns**: 150–1384B  
-
 [150] {#pl.150.150}
 Notitia historica
 NOTITIA HISTORICA IN RAYNALDUM I.( Gall. Christ. IX, 75.)

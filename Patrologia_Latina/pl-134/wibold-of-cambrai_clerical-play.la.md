@@ -1,17 +1,17 @@
 ---
-id: pl.134.8869
-sigla: pl.134.clerical-play
+id: pl.134.8869.la
+work: pl.134.8869
 title: "Clerical Play"
-work: "Clerical Play"
 creator: "Wibold of Cambrai"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 134"
+authority-type: father
+edition: "PL 134"
 columns: "134–1012D"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/8869.xml)"
 status: current
-anchors: "sigla.reference — {#pl.134.colN}"
+anchors: "migne-column — {#pl.134.colN}"
 ---
 
 # Clerical Play
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.134.colN}"
 **Author**: Wibold of Cambrai  
 **Series**: PL 134  
 **Columns**: 134–1012D  
-
 [134] {#pl.134.134}
 Ludus clericalis
 LUDUS CLERICALIS.

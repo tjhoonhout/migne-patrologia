@@ -1,17 +1,17 @@
 ---
-id: pl.151.3451
-sigla: pl.151.diplomas
+id: pl.151.3451.la
+work: pl.151.3451
 title: "Diplomas"
-work: "Diplomas"
 creator: "Canutus rex"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 151"
+authority-type: father
+edition: "PL 151"
 columns: "151"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3451.xml)"
 status: current
-anchors: "sigla.reference — {#pl.151.colN}"
+anchors: "migne-column — {#pl.151.colN}"
 ---
 
 # Diplomas
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.151.colN}"
 **Author**: Canutus rex  
 **Series**: PL 151  
 **Columns**: 151  
-
 [151] {#pl.151.151}
 Diplomata
 CANUTI REGIS DIPLOMATA
@@ -90,5 +89,5 @@ Verum illud praecipue ex omnipotentis Patris, et Filii, et Spiritus sancti aucto
 Si quis autem quovis deinceps tempore sub aliqua occasione interrumpere atque irritum facere hujus privilegii testamentum nisus fuerit, sit a consortio piorum ultimi examinis ventilabro dispertitus. Si quis vero benevola intentione haec facere, probare, et defensare studuerit, beatissimae Dei genitricis Mariae et omnium sanctorum intercessione, amplificet Deus portionem ejus in terra viventium. Scripta est hujus privilegii donatio, et promulgata in Lignea basilica sub praesentia regis Cnutonis, anno ab Incarn. Dominica 1032, indict . . . . .
 
 
-[151] {#pl.151.151}
+[151] {#pl.151.151.2}
 Malm. Gest. reg., lib. II, c. 11.

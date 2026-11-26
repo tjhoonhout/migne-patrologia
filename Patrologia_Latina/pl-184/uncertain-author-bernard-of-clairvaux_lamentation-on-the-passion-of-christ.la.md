@@ -1,17 +1,17 @@
 ---
-id: pl.184.2211
-sigla: pl.184.lamentation-on-the-passion-of-christ
+id: pl.184.2211.la
+work: pl.184.2211
 title: "Lamentation on the Passion of Christ"
-work: "Lamentation on the Passion of Christ"
 creator: "Uncertain author (Bernard of Clairvaux?)"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 184"
+authority-type: father
+edition: "PL 184"
 columns: "184"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2211.xml)"
 status: current
-anchors: "sigla.reference — {#pl.184.colN}"
+anchors: "migne-column — {#pl.184.colN}"
 ---
 
 # Lamentation on the Passion of Christ
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.184.colN}"
 **Author**: Uncertain author (Bernard of Clairvaux?)  
 **Series**: PL 184  
 **Columns**: 184  
-
 [184] {#pl.184.184}
 Lamentatio in passionem Christi
 LAMENTATIO IN PASSIONEM CHRISTI.
@@ -30,17 +29,17 @@ NOTA.
 Quis me consolabitur, Domine Jesu Christe, qui te vidi in cruce suspensum, plagis lividum, morte pallidum; et non sum crucifixo compassus, obsecutus mortuo, ut saltem lacrymis meis loca illa vulnerum delinirem? Quomodo dereliquisti me insalutatum, cum formosus in stola tua, Rex gloriae, in alta coelorum te recepisti? Prorsus renuit consolari anima mea. Heu me miserum, unum de miseris filiis Evae elongatis a Deo! Quid faciet, altissime Domine, quid faciet ille longinquus et exsul? Heu mihi, Domine, heu animae meae! recessisti consolator animae meae, nec valedixisti mihi! Quid dicam? quid faciam? quo vadam? ubi te Dominum meum quaeram? ubi te inveniam? quem interrogabo? quis annuntiabit dilecto meo quia amore langueo? Renuit consolari anima mea, nisi te, dulcedo mea sancta, attenderem et ad osculum oris tui. O bone Jesu! cruentam bestiam aversatus non es, sed os in quo non inventus est dolus, ori in quo abundavit malitia, dulciter applicuisti. Quis audiet sine gemitu, qualiter in illa hora homicidae tibi manus injecerunt, et innocentes manus tuas, Jesu bone, constringentes, te Agnum mansuetum nihil obloquentem ad instar latronis traxerunt ad victimam? Sed nec tunc misericordia tuae dulcedinis, Christe, super inimicos tuos stillare desiit favum mellis. Nam mutilatam a discipulo tuo aurem inimici tui sanasti tangens.
 
 
-[0769B] {#pl.184.0769b}
+[769B] {#pl.184.769b}
 2. Attende, anima mea, quis est iste habens imaginem quasi regis, et nihilominus servi despectissimi confusione repletus. Coronatus incedit, sed corona ejus cruciatus est illi; quia mille puncturis speciosum ejus verticem vulneravit. Regali purpura induitur; sed in ea potius despicitur, quam honoratur. Sceptrum gestat manu; sed eo ipso venerandum ejus caput feritur. Adorant coram ipso positis in terram genibus, et regem clamant; et continuo ad conspuendum amabiles genas dissiliunt. Maxillas palmis concutiunt, et collum honorabile exhonorant. Sub crucis onere dorsum incurvare cogitur, et suam ipsius ignominiam portare jubetur. Liquesce, anima mea, igne compassionis super contritionem amabilis juvenis istius, quem in tanta mansuetudine vides tantis afflictum doloribus. Qualis est hic, quia coelum et terra compatiuntur ei? Cognosce, anima mea. Iste formosus prae filiis hominum, sed et prae millibus Angelorum, quam deformis prae filiis hominum factus est! Quia vidimus eum novissimum virorum, non habentem speciem neque decorem (Isa. LIII, 2, 3) . Respice, Domine, sancte Pater; ecce enim vox sanguinis fratris mei Jesu Christi clamat ad te de terra, id est de cruce. Intuere dulcem natum tuum toto corpore extensum. Cerne manus ejus innoxias promanantes sanguine, et remitte mihi scelera quae perpetraverunt manus meae. Considera Filii tui latus crudeli fossum cuspide, et renova me sacro fonte, quem inde credo fluxisse. Vide immaculata vestigia duris confixa clavis, et perfice gressus meos in semitis tuis (Psal. XVI) . Candet nudatum pectus; rubet cruentatum latus: hominis Dei conspice poenam, et releva hominis conditi miseriam. Misi propaginem tuam inter me et te Deum mediatorem; misi, inquam, intercessorem, per quem spero veniam. Multum quippe est quod mea meruit impietas; sed longe majus est quod reposcit Conditoris pietas. Quanto Deus superior est homine, tanto mea malitia inferior est ipsius bonitate. Dominum Jesum Christum habemus advocatum; non saevum hominem, non crudelem tyrannum habemus judicem; sed pium Dominum, qui bene meis scit infirmitatibus compati. Scio enim quod si coaeternus tibi, sancte Pater, Filius non esset, peccator homo non auderet polluta ad te labia aperire. Dat ausum loquendi Christus Deus, quem habemus sacerdotem in coelis pro nobis 522 interpellantem. In ejusmodi confido advocato, in ejus misericordia spero.
 
 
-[0770B] {#pl.184.0770b}
+[770B] {#pl.184.770b}
 3. O dilectissime Pater, quando te videbo? quando ante faciem tuam apparebo? (Psal. XLI, 3.) quando satiabor pulchritudine tua? quando videbo vultum tuum desiderabilem, in quem desiderant Angeli prospicere, qui omnes adimplet laetitia, quem omnes deprecantur divites plebis, quem sputis inquinaverunt, manibus ceciderunt, velut derisorem eum cooperuerunt, nec pepercerunt amaris vulneribus virginem carnem divellere? Quid commisisti, dilectissime puer, ut sic cruciareris? quid fecisti, amantissime juvenis, ut sic judicareris? Certe ego causa doloris tui, causa tuae culpae, et tuae offensionis occasio. O amor mirabiliter ardens, ipsam, ut ita dicam, deponens altitudinem, virtutem infirmans, exinaniens majestatem. Utquid haec omnia? Certe ut de hac paupercula meretrice exhiberet sponsam non habentem maculam neque rugam. Ipsa sponsa est anima humana, quae fornicata est cum diis multis, quia cum amatoribus suis, sub omni ligno frondoso prosternebatur meretrix. O meretrix! quid retribuam Domino pro omnibus quae retribuit mihi? Vae animae te non quaerenti, te non amanti! quae si mundum diligit, peccatis servit, nunquam quieta, nunquam secura. Nihil, quaeso, sine te mihi dulcescat, nihil placeat: nihil speciosum, nihil praeter te arrideat pretiosum; vilescant omnia praeter te. Quod tibi est adversum, mihi sit molestum; et tuum beneplacitum sit mihi indeficiens desiderium. Taedet gaudere sine te, delectat gaudere tecum, et flere tecum, et conturbari pro te. Sit nomen tuum refocillatio mea, memoria tua consolatio mea. Si peccata mea prohibent, si me delicta mea excludunt [ Suppl. benignitas tua me] . . . . . . non repellit. O bone Jesu! Memoria tua super mel dulcis; meditatio tui plus quam omnis cibus suavis, de te loqui plena refectio, te nosse perfecta consolatio: tibi adhaerere vita aeterna; a te separari mors est perpetua. O quam excelsus tu es, et quam humilis corde! Fac me gustare per amorem, quod gusto per cognitionem. Fame tui amoris languet anima mea; refocilla eam; satiet eam dilectio tua, impinguet eam affectus tuus, impleat eam amor tuus. Quid enim mihi moveat crebras lacrymas, nisi absentia Jesu Christi? O bone Jesu! si tam dulce est de te flere, quam dulce est de te gaudere! Novi quod sis lenis natura, mitis et humilis corde, blandus aspectu, et quidem unctus oleo laetitiae prae consortibus tuis. Qui non sentit odorem tuum, Christe, aut fetidus aut mortuus est. Tota dulcedo terrae humanitas Christi: tota dulcedo coeli spiritus Christi.
 
 
-[0771B] {#pl.184.0771b}
+[771B] {#pl.184.771b}
 4. O quam dulciter, Jesu Christe, cum hominibus conversatus es! quam fortiter tam indigna et aspera pro hominibus passus es! Et tu, Domine, pro injustis passus es, moriens propter delicta nostra, qui venisti gratis mortuos vivificare, servos facere fratres, cohaeredes captivos, exsules reges. Sed, o bone Jesu, quid fecisti, quod majus esset cum magis esset gaudentium 1 cum operabaris salutem in medio terrae nostrae, affigens peccata nostra cruci, damnans diabolum et salvans miseros? Vere, Domine, dignum fuit et justum ut fleres, et eadem causa flendi nobis existit hodie super filios Adam. Flevit enim Deus, ut Passio sua sufficeret redemptioni omnium, cum profuit redemptioni paucorum. O dulcis Domine, fodiendas praebes manus tuas et pedes, ut procedat coelestis thesaurus qui in illis latet, et sit nobis redemptio copiosa. O quanta est amaritudo peccatorum meorum! Vae mihi! pro iis necesse fuit Dominum vulnerari. Certe, bone Jesu, si non essent haec ad mortem aeternam, nequaquam oportuisset te mortem subiisse, ut ego viverem. Sed quid faciam? Ecce tu filius Altissimi moreris, ut 523 ego vivam. Et unde tibi dignatio tanta, charitas tam immensa? Et quid, bone Jesu, pro tali tua morte et mea vita tibi rependam? Plus enim videris diligere vitam meam, quam animam tuam, quam in manus inimicorum tradidisti pro me, Jesu Christe, ut me restitueres vitae, et ab inimicis me tam crudelibus eriperes, liberares a morte. Et quis sum ego pro cujus salute tanta fecisti, ita te exinanisti, quem tam dilexisti, pro quo etiam descendisti in carnem, in passionem, in mortem, mortem autem crucis? Heu mihi peccatori pro nimia iniquitate et impietate mea! O lacrymae, ubi vos subtraxistis? ubi estis, fontes lacrymarum? humectate maxillas meas, irrigate genas meas, fluite super faciem. Heu me miserum! omnis creatura compatitur Christo, et turbatur de morte sua, sed miserum cor meum non compatitur Creatori suo morienti pro ipso. Flete me, coelum et terra; lugete me, omnes creaturae. Melius esset me non esse creatum, quam sic induratum cor meum remanere de tanta morte. O Domine, quantum humiliasti te! Sed per mortem tuam, cui tam fuit chara anima mea, Jesu bone, libera me ab iniquitatibus meis, et per passionem tuam fuga impietatem meam. Per illa ergo vincula quae manus tuas sanctas tam acriter ligaverunt, solve vincula iniquitatis meae. Passio tua sancta et dura animam meam tam dilectam tibi liberet a morte aeterna. Amen.
 
 
-[184] {#pl.184.184}
+[184] {#pl.184.184.2}
 Hic aliquid deest.

@@ -1,17 +1,17 @@
 ---
-id: pl.096.5041
-sigla: pl.96.embassy-to-king-aistulf
+id: pl.096.5041.la
+work: pl.096.5041
 title: "Embassy to King Aistulf"
-work: "Embassy to King Aistulf"
 creator: "Garnier, Abbot"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 96"
+authority-type: father
+edition: "PL 96"
 columns: "96"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5041.xml)"
 status: current
-anchors: "sigla.reference — {#pl.96.colN}"
+anchors: "migne-column — {#pl.96.colN}"
 ---
 
 # Embassy to King Aistulf
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.96.colN}"
 **Author**: Garnier, Abbot  
 **Series**: PL 96  
 **Columns**: 96  
-
 [96] {#pl.96.96}
 Legatio ad regem Aistulphum
 GARNERIUS ABBAS. LEGATIO AD REGEM AISTULPHUM.(Morin, Histoire de l' origine et des progrès de la souveraineté temporelle des papes. )
@@ -30,5 +29,5 @@ Le pape Etienne III, pressé plus vivement que jamais par le roi des Lombards, n
 Sire, le roi de France mon maître m' a envoyé vers Votre Majesté, pour la prier de ne molester plus le pape et les Romains, et d' accomplir sa promesse, en remettant l' exarchat de Ravenne entre les mains de Sa Sainteté, sous les conditions convenues avec elle et Votre Majesté. Le roi mon maître désire grandement l' honneur de votre amitié, et vivre en bonne intelligence avec vous et avec tous les princes chrétiens. Il croit qu' une bonne paix est préférable à l' espérance d' une victoire, et que ce lui est une action chrétienne et plus glorieuse de transiger tous ses différends par la raison que par le sort d' une bataille. Toutefois, Sire, j' ai commandement de sa part, si ses prières ne sont assez puissantes pour vous persuader de rendre l' exarchat au pape, de vous déclarer qu' il passera derechef les monts pour vous y contraindre par la force; et qu' il n' y a ni difficulté, ni danger, ni puissance qui le puisse empêcher de hasarder sa vie et son Etat pour restituer au saint-siége son honneur et sa liberté. Toute l' Europe sait que vous êtes plein de courage et de valeur; mais aussi vous avez éprouvé la bénédiction de Dieu sur les armes de mon maître. Vous savez les grandes victoires qu' il a remportées sur les rebelles de son Etat, sur les Sarrasins, sur les Bavarois, sur les Allemands, sur les Saxons; comme toute sa vie s' est passée dans les armes et les combats, sans goûter les délices des villes; comme dès sa naissance il a été élevé sous les lauriers de son père, et depuis sa mort il n' a cessé de vaincre. C' est pourquoi ma profession, qui ne peut compatir avec l' effusion du sang, et qui m' oblige en mon particulier de procurer la paix entre les chrétiens, me donne la hardiesse de prier Votre Majesté de considérer religieusement en vous-même combien les événements répondent peu souvent à nos espérances, qu' il n' y a rien de plus infidèle que la prospérité, ni de plus hasardeux que de mettre en compromis le bien présent sur l' apparence d' un futur. Le coeur des plus sages s' afflige et se dessèche en la pensée de l' avenir, et après mille cuisants soucis, il prévoit tout, excepté ce qui lui doit arriver. Que Votre Majesté, Sire, ne considère pas asulement ce qu' elle peut acquérir par la guerre, mais aussi ce qu' elle peut perdre. La stabilité accompagne seulement la félicité de Dieu; quant aux hommes il ne leur en donne autre part en cette vie, que la pensée et le désir. Mais, Sire, il n' y a point d' entreprises ni d' actions sur lesquelles l' incertitude domine davantage que sur celles de la guerre. La guerre est comme les dés: quand ils sont une fois jetés, l' événement n' est plus en notre puissance, il faut subir le sort que la fortune donnera. Une bataille perdue est suffisante pour perdre les conquêtes de plusieurs siècles. Les histoires et la mémoire des hommes sont pleines de tels exemples. Il n' est pas nécessaire que Votre Majesté aille bien loin pour s' en informer. Je prendrai la hardiesse de la supplier très-humblement de jeter les yeux sur ce qui lui est arrivé. Combien promptement et contre toutes apparences est-ce que le roi mon maître a passé les Alpes, contraint vos capitaines d' abandonner la campagne, et est allé mettre le siége devant la ville capitale de votre royaume! C' est cette victoire jointe à tant d' autres qui le rend tardif à entreprendre une nouvelle guerre, et qui lui a conseillé de m' envoyer vers Votre Majesté, pour la prier et la sommer d' accomplir les conditions du traité fait avec le saintsiége. Car la continuation de son bonheur modère les bouillants désirs de son courage, et lui fait d' autant plus considérer l' instabilité des affaires humaines, qu' il en semble plus éloigné. Que Votre Majesté, Sire, ne commette donc pas à l' infidélité d' un jour tant de gloire et de puissance qu' elle possède; et que l' exécution de sa promesse lui soit en plus grande recommandation que l' espérance de retenir une petite province. La justice et non l' étendue des provinces est la vraie grandeur des rois, et rendre à un chacun ce qui lui appartient, le fondement inécroulable de leurs Etats. Tout ce qu' ils unissent à leurs empires par une autre voie, est semblable aux pieds de la statue de Nabuchodonosor, qui étaient de fer et d' argile, Non adhaerebunt sibi, dit l' esprit de Dieu, sicuti ferrum misceri non potest testae. Cette alliance attire la malédiction du ciel sur tout le corps de la statue, qui est un saint hiéroglyphique des empires du monde: car une pierre descendant de la montagne reduisit en poudre le fer, l' argile, l' airain, l' argent et l' or dont elle était composée. Donnez donc, Sire, contentement au pape: la soumission que les princes rendent à l' Eglise leur est toujours glorieuse: autrement cette pierre descendra encore une fois comme un torrent des montagnes, et éclatera comme un foudre dans les portes de Pavie.
 
 
-[96] {#pl.96.96}
+[96] {#pl.96.96.2}
 Morinus Gallicanam versionem tantum nobis servavit orationis Garnerii abbatis ad regem Aistulphum, nec de fonte ex quo hanc orationem exceperat mentionem fecit. Illam igitur in idiomate eodem ac Morinus recudendam putavimus.

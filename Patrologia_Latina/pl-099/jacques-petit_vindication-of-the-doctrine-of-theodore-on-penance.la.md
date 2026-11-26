@@ -1,17 +1,17 @@
 ---
-id: pl.099.7449
-sigla: pl.99.vindication-of-the-doctrine-of-theodore-on-penance
+id: pl.099.7449.la
+work: pl.099.7449
 title: "Vindication of the Doctrine of Theodore on Penance"
-work: "Vindication of the Doctrine of Theodore on Penance"
 creator: "Jacques Petit"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 99"
+authority-type: father
+edition: "PL 99"
 columns: "99–1230C"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7449.xml)"
 status: current
-anchors: "sigla.reference — {#pl.99.colN}"
+anchors: "migne-column — {#pl.99.colN}"
 ---
 
 # Vindication of the Doctrine of Theodore on Penance
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.99.colN}"
 **Author**: Jacques Petit  
 **Series**: PL 99  
 **Columns**: 99–1230C  
-
 [99] {#pl.99.99}
 Vindicatio doctrinae Theodori de poenitentia
 THEODORI SANCTISSIMI AC DOCTISSIMI ARCHIEPISCOPI CANTUARIENSIS DOCTRINA DE POENITENTIA Ab omni novitatis suspicione vindicata.

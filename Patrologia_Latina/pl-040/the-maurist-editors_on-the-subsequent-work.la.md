@@ -1,17 +1,17 @@
 ---
-id: pl.040.6901
-sigla: pl.40.on-the-subsequent-work
+id: pl.040.6901.la
+work: pl.040.6901
 title: "On the Subsequent Work"
-work: "On the Subsequent Work"
 creator: "The Maurist Editors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 40"
+authority-type: father
+edition: "PL 40"
 columns: "40"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6901.xml)"
 status: current
-anchors: "sigla.reference — {#pl.40.colN}"
+anchors: "migne-column — {#pl.40.colN}"
 ---
 
 # On the Subsequent Work
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.40.colN}"
 **Author**: The Maurist Editors  
 **Series**: PL 40  
 **Columns**: 40  
-
 [40] {#pl.40.40}
 De subsequenti opere
 DE SUBSEQUENTI OPERE
@@ -27,7 +26,7 @@ EX LIBRO DE PRAEDESTINATIONE SANCTORUM, CAP. IV.
 « Videtis certe quid tunc de fide atque operibus sentiebam, quamvis de commendanda gratia Dei laborarem 3 : in qua sententia istos fratres nostros esse nunc video; quia non sicut legere libros meos, ita etiam in eis curaverunt proficere mecum. Nam si curassent, invenissent istam quaestionem secundum veritatem divinarum Scripturarum solutam in primo libro duorum, quos ad beatae memoriae Simplicianum scripsi, episcopum Mediolanensis Ecclesiae, sancti Ambrosii successorem, in ipso exordio episcopatus mei. »
 
 
-[0101] {#pl.40.0101}
+[101] {#pl.40.101}
 Ibid. infra: -- « Ecce quare dixi superius, hoc apostolico praecipue testimonio (I Cor. IV, 7) etiam me ipsum fuisse convictum, cum de hac re aliter saperem; quam mihi Deus in hac quaestione solvenda, cum ad episcopum Simplicianum, sicut dixi, scriberem, revelavit. »
 EX LIBRO DE DONO PERSEVERANTIAE, CAP. XX
 « Plenius sapere coepi in ea disputatione quam scripsi ad beatae memoriae Simplicianum, episcopum Mediolanensis Ecclesiae, in mei episcopatus exordio, quando et initium fidei donum Dei esse cognovi et asserui. »
@@ -39,5 +38,5 @@ EX II TOMO EPISTOLA XXXVII.
 3. « Quaestiunculas sane, quas mihi enodandas jubere dignatus es, etsi mea tarditate implicatus non intelligerem, tuis meritis adjutus aperirem. Tantum illud quaeso, ut pro mea infirmitate depreceris Deum; et sive in iis quibus me exercere benigne paterneque voluisti, sive in aliis quaecumque nostra in tuas sanctas manus forte pervenerint, quia sicut Dei data, sic etiam mea errata cognosco, non solum curam legentis impendas, sed etiam censuram corrigentis assumas. Vale. »
 
 
-[40] {#pl.40.40}
+[40] {#pl.40.40.2}
 Vide t. 1, lib. 2, Retractationum, cap. 1, a verbis, Librorum quos episcopus, col. 629, usque ad verba, Gratissimam plane, col. 631. M. Episcopatum sumpsit Augustinus labente anno 395. Ambrosius autem obiit die 4 aprilis anni 397. Ita subsequens opus ad Simplicianum Ambrosii successorem, in exordio episcopatus Augustini scriptum, pertinet ad annum 397. In Expositione quarumdam Propositionum ex Epistola ad Romanos, tom. 3.

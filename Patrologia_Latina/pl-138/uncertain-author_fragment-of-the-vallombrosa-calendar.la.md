@@ -1,17 +1,17 @@
 ---
-id: pl.138.1183
-sigla: pl.138.fragment-of-the-vallombrosa-calendar
+id: pl.138.1183.la
+work: pl.138.1183
 title: "Fragment of the Vallombrosa calendar"
-work: "Fragment of the Vallombrosa calendar"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 138"
+authority-type: father
+edition: "PL 138"
 columns: "138–1292B"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1183.xml)"
 status: current
-anchors: "sigla.reference — {#pl.138.colN}"
+anchors: "migne-column — {#pl.138.colN}"
 ---
 
 # Fragment of the Vallombrosa calendar
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.138.colN}"
 **Author**: Uncertain author  
 **Series**: PL 138  
 **Columns**: 138–1292B  
-
 [138] {#pl.138.138}
 Fragmentum Kalendarii Vallumbrosani
 FRAGMENTUM ALTERIUS MULTO ANTIQUIORIS VALLUMBROSANI KALENDARII.

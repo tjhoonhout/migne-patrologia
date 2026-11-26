@@ -1,17 +1,17 @@
 ---
-id: pl.125.1596
-sigla: pl.125.bibliographical-notice-on-the-writings-of-hincmar-of-reims
+id: pl.125.1596.la
+work: pl.125.1596
 title: "Bibliographical notice on the writings of Hincmar of Reims"
-work: "Bibliographical notice on the writings of Hincmar of Reims"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 125"
+authority-type: father
+edition: "PL 125"
 columns: "125"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1596.xml)"
 status: current
-anchors: "sigla.reference — {#pl.125.colN}"
+anchors: "migne-column — {#pl.125.colN}"
 ---
 
 # Bibliographical notice on the writings of Hincmar of Reims
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.125.colN}"
 **Author**: Uncertain author  
 **Series**: PL 125  
 **Columns**: 125  
-
 [125] {#pl.125.125}
 Notitia bibliographica
 NOTITIA BIBLIOGRAPHICA.(Ex eadem Hist. Litt.)
@@ -28,415 +27,415 @@ NOTITIA BIBLIOGRAPHICA.(Ex eadem Hist. Litt.)
 § I.-- Scripta Hincmari quae supersunt.
 
 
-[0017C] {#pl.125.0017c}
+[17C] {#pl.125.17c}
 On a vu par le détail abrégé de l' histoire d' Hincmar que ce prélat a beaucoup écrit. Mais malheureusement les siècles qui l' ont suivi n' ont suivi n' ont point été soigneux de nous conserver toutes les productions de sa plume. Nous allons faire d' abord l' énumération de celles qui nous restent, en commençant par le recueil qu' en a publié le savant P. Sirmond. Nous y joindrons ensuite celles qui ont été découvertes depuis; nous donnerons enfin une notice de celles qui sont perdues, et dont on nous a conservé quelque connaissance. Nous souhaiterions pouvoir suivre ici l' ordre chronologique: mais le dernier éditeur ne l' a pas suivi lui-même, parce que la chose lui a paru impossible. Cela n' empêchera pas néanmoins, que nous ne soyons attentifs à attacher à chaque ouvrage sa véritable époque autant que nous pourrons la découvrir.
 1o A la tête de l' édition que nous mettons sous les yeux est placée l' épître dédicatoire d' un ouvrage qui est perdu. Nous reviendrons à cette pièce dans la suite, et nous commençons. le catalogue des écrits d' Hincmar par son grand traité sur la prédestination, par lequel commence proprement le recueil publié par le P. Sirmond. Il est intitulé: Dernière dissertation sur la prédestination de Dieu et le libre arbitre, et divisé en trente-huit chapitres, la plupart fort prolixes, sans y comprendre l' épître dédicatoire qui y sert de préface et l' épilogue qui contient six grands chapitres. On lui fait porter pour titre Dernière dissertation ou dernier traité, parce qu' il avait été précédé d' autres écrits sur le même sujet. Le P. Sirmond n' en compte qu' un autre; mais on verra par la suite que l' auteur en composa au moins trois ou quatre sur ces matières, sans parler des simples lettres à diverses personnes.
 
 
-[0017D] {#pl.125.0017d}
+[17D] {#pl.125.17d}
 Hincmar l' entreprit après le mois de juin de l' année 859 et l' exécuta à mesure qu' il put dérober quelques heures de son temps à ses autres occupations: furatis horulis a diversis occupationum distensionibus. Expression qui suppose qu' il fut un temps considérable à le finir. Il l' avait au moins achevé en 863, puisqu' il l' envoya alors à Rome au pape Nicolas, par Odon, évêque de Beauvais, qui y faisait un voyage pour d' autres affaires. A la tête est une préface presque entièrement employée à rapporter des pièces étrangères: le Sermon de Flore, diacre de Lyon; le second canon avec les cinq suivants du concile de Valence; quelques sentences des Pères tirées de l' écrit de Lyon, qu' Hincmar place entre le sixième et le septième canon; le huitiéme duconcile de Langres, et un autre tiré d' ailleurs; les quatre fameux articles de Quiercy; enfin la lettre de S. Prudence à l' assemblée de Sens. L' auteur dédie son ouvrage au roi Charles le Chauve, et s' y propose deux objets principaux: l' un de montrer que Gothescalc a renouvelé l' hérésie prétendue des Prédestinatiens, l' autre de soutenir les quatre fameux articles de Quiercy contre la censure qu' en avaient faite les Peres du IIIe concile de Valence. Il s' arrête particulièrement à ce second objet; et l' examen des six à sept premiers canons de ce concile fait le corps de l' ouvrage. Hincmar montre par là que le premier écrit qu' il avait publié quelques années auparavant sur la prédestination, et dans lequel il avait déjà attaqué ces mêmes canons, avait été jugé faible et insuffisant pour prouver ce qu' il prétendait. Celui dont il est ici question n' a pas plus de force. L' auteur y fait paraitre plus d' érudition que de jugement et de justesse d' esprit, et il n' y a proprement réussi qu' à montrer qu' il n' était pas théologien.
 
 
-[0018D] {#pl.125.0018d}
+[18D] {#pl.125.18d}
 L' érudition même dont il fait parade est sans choix et sans critique. Il y prend Hilaire, qui était un laïque, et dont il cite une lettre à saint Augustin, pour saint Hilaire, évêque d' Arles. Il suppose que le concile de cette même ville, où le prêtre Lucide se rétracta, fut tenu par ordre du pape saint Célestin, mort plus de quarante ans avant ce concile. Il y soutient que l' Hypognosticon est un ouvrage de saint Augustin, et le traité sur l' Endurcissement de Pharaon, un écrit de saint Jérôme. Comme il soupçonnait que le septième canon de Valence contre les ordinations irrégulières des évêques, avait été malicieusement fait contre lui, il s' y étend beaucoup, et en, prend occasion de rapporter l' histoire de son ordination et les Actes du concile de Soissons, où elle avait été confirmée. Flodoard faisant le dénombrement des ouvrages d' Hincmar, lui donne disertement celui-ci, qu' il a soin de distinguer des autres sur les mêmes matières, et dont il rapporte l' épître dédicatoire en entier.
 
 
-[0019A] {#pl.125.0019a}
+[19A] {#pl.125.19a}
 2o Le même auteur marque aussi dans son catalogue l' écrit qu' Hincmar composa de passages des Pères pour montrer qu' on ne doit point se servir de cette expression, Trina Deitas, contre les blasphèmes de Gothescalc, pour nous servir de son expression. Cet écrit, dont le titre est conçu presque dans les mêmes termes qu' emploie ici Flodoard, est imprimé à la suite du précédent. Hincmar l' adresse aux enfants de l' Eglise catholique, et à ses collègues dans le saint ministère. Le P. Sirmond en met l' époque en 857. Ce qui y donna occasion, fut ce que Ratramne et Gothescalc avaient publié pour la défense de la strophe de l' hymne célèbre des martyrs, Te trina Deitas, qu' Hincmar avait changée contre, Te sancta Deitas, sous prétexte que le Trina supposait trois dieux dans le mystère de la Trinité. Piqué de se voir contredit dans ce changement, il entreprit de répondre à ses adversaires par l' ouvrage en question. Quoiqu' il y attaque Ratramne, il ne cite cependant rien de son écrit. Il s' attache particulièrement à celui de Gothescalc, et suit en y répondant la même méthode que saint Prudence avait déjà suivie en réfutant le traité de Jean Scot sur la prédestination. Entreprenant d' y répondre pied à pied, il en rapporte le texte par parties avec un obèle, puis il y joint sa réponse avec un crisimon, afin de la mieux distinguer du texte de son adversaire.
 
 
-[0019C] {#pl.125.0019c}
+[19C] {#pl.125.19c}
 Il paraît dans cet ouvrage beaucoup d' érudition, et autant de subtilité. Mais il roule tout entier sur une fausse conséquence, que Gothescalc prévient dès l' entrée de son écrit, en déclarant que le Trina ne tombe que sur les personnes, et nullement sur l' essence ou la nature divine. Quant aux accusations dont Hincmar y charge Ratramne, il se contente de les avancer, sans se mettre en devoir de les prouver, quelque graves qu' elles soient. Le style qu' emploie l' auteur est véhément, et se ressent presque partout de sa mauvaise humeur contre Gothescalc. Au reste, l' Eglise n' en a pas trouvé les raisons fort concluantes, puisqu' elle a continué de chanter le Te Trina Deitas. A la fin de l' ouvrage se lisent vingt-six vers de la lettre de Gothescalc à Ratramne.
 3o L' écrit d' Hincmar sur le divorce du roi Lothaire et de la reine Thietberge, qui suit l' ouvrage précédent, consiste en trente questions qu' on avait proposées à l' auteur à deux différentes fois sur ce sujet, et les réponses qu' il y fit, avec une préface adressée aux princes régnants, aux évêques et à tous les fidèles, comme ayant tous intérêt en cette affaire. C' est ce qu' il prouve dans sa préface, où il tâche aussi de prévenir ses lecteurs contre le scandale que pourraient leur causer les faits rapportés dans les questions. Hincmar mit la main à cet ouvrage entre les années 860 et 863. Il y établit d' excellents principes; mais il y dit aussi diverses choses qui ne sont ni intéressantes, ni bien appuyées. Telles sont celles qu' il débite sur l' épreuve par l' eau chaude. En répondant à la quinzième question, il fait voir qu' il croyait qu' il y avait des sorciers. Il y a aussi du bon et du mauvais en ce qu' il dit sur la vingt-neuvième question, qui est la sixième des sept derniêres. Il établit à la vérité qu' un roi n' a personne au-dessus de lui que Dieu seul, mais il semble dire qu' il n' est roi qu' autant qu' il fait son devoir, et qu' on ne devrait pas obéir à un prince criminel.
 
 
-[0020A] {#pl.125.0020a}
+[20A] {#pl.125.20a}
 4o A la suite de cet écrit vient le recueil des capitulaires de notre prélat, qu' on a réimprimé dans la collection générale des Conciles. Le premier capitulaire, divisé en dix-sept articles, fut publié dans un synode le premier jour de novembre 852. Hincmar y recommande à chaque prêtre de son diocèse de s' instruire à fond des explications de l' Oraison dominicale et du Symbole des apôtres, afin d' être en état d' en instruire les autres; d' apprendre par coeur la préface du Canon et le Symbole attribué à saint Athanase; d' en bien comprendre le sens pour pouvoir l' expliquer au peuple; de s' appliquer à lire distinctement et correctement l' Evangile, les Epîtres, les Psaumes; de posséder les quarante homélies de saint Grégoire, de les bien entendre; de savoir par coeur le sermon du même pape sur les soixante-douze disciples du Sauveur, sur le modèle desquels, dit-il, les prêtres ont été établis dans le ministère ecclésiastique; enfin, de prendre une connaissance parfaite du comput, ou calcul nécessaire, et du chant. On voit par lá le soin qu' avait Hincmar de bannir l' ignorance de son clergé. Entre les autres points de discipline prescrits par ce capitulaire, on trouve l' eau bénite et le pain bénit pour chaque dimanche, à peu près comme cela se pratique encore aujourd' hui dans les paroisses.
 
 
-[0020B] {#pl.125.0020b}
+[20B] {#pl.125.20b}
 Le second capitulaire est compris en vingt-sept articles, dont le dernier est fort prolixe, et pent passer pour une espèce de petit pénitentiel, en ce qu' il roule sur les pénitences qu' on doit infliger aux prêtres et aux diacres. Les autres articles sont des instructions pour les doyens ruraux et autres qui étaient chargés de veiller sur les églises paroissiales et les chapelles du diocèse. Hincmar les engage à lui faire chaque année, au premier jour de juillet, un fidele rapport de ce qu' ils auront observé, conformément aux instructions qu' il leur prescrit ici.
 Le troisième capitulaire, divisé en trois articles, est proprement une addition faite au premier, en juin 857, la douzième année de l' épiscopat d' Hincmar. Par le premier article, qui est important, les curés sont chargés de veiller sur les pécheurs publics, pour les engager à se soumettre à la pénitence publique, et de rendre compte à l' évêque de quelle sorte ils s' y comporteront.
 
 
-[0020C] {#pl.125.0020c}
+[20C] {#pl.125.20c}
 Le quatrième capitulaire comprend cinq articles, qu' Hincmar donna à ses eurés dans un synode, qu' il tint en juillet 874. La même année, selon les PP. Cossart et Labbe, ou seulement trois ans après selon le P. Sirmond, notre prélat fit un autre capitulaire, qui est le cinquième et le dernier du recueil. Il contient, en treize articles une instruction pour les prêtres Gontaire et Odelhard, qu' il établissait archidiacres, et tend en particulier à les détourner dans leurs visites des exactions sordides, qui n' étaient peut-être que trop communes en d' autres diocèses. Tous ces capitulaires déposent en faveur de la sollicitude pastorale d' Hincmar pour l' observation de l' exacte discipline.
 
 
-[0020D] {#pl.125.0020d}
+[20D] {#pl.125.20d}
 5o Après eux suivent dans l' édition qui nous sert de guide, les couronnements des rois et des reines, auxquels Hincmar eut le plus de part; c' est-à-dire le recueil des discours, des bénédictions, des prières prononcées en cette sorte de cérémonies. Ces couronnements sont ceux de Charles le Chauve, en qualité de roi de Lorraine; d' Hermentrude, sa femme; de Louis le Bègue, leur fils aîné, et de Judith, leur fille, en qualité de reine de Saxons occidentaux.
 6o Le premier tome de cette édition est terminé par l' explication en prose d' un écrit en vers qu' Hincmar avait adressé au roi Charles le Chauve sous le titre de Ferculum Salomonis, le service de table, ou le mets de Salomon, et que nous n' avons plus aujourd' hui. Cette explication est un tissu de mysticités, où nous apprenons toutefois que par ce Mets de Salomon l' auteur entend l' Eglise, qui est le corps mystique de Jésus-Christ, et qu' en établissant le dogme du libre arbitre de l' homme, il a soin d' établir aussi celui de la grâce prévenante pour vouloir le bien et le mettre en pratique. Hincmar y rapporte, sous le nom de saint Ambroise, quatorze vers hexamètres sur le nombre ternaire, et finit son explication par quatorze autres vers de sa façon, mais d' une grande platitude et de différente mesure.
 
 
-[0021A] {#pl.125.0021a}
+[21A] {#pl.125.21a}
 7o A la tête du second volume est placé un traité qui porte pour titre: De regis persona et regio ministerio; de la personne du roi et de ses devoirs. Flodoard, qui marque cet écrit entre les autres de notre prélat, en donne un sommaire assez juste en disant qu' il est tiré de l' Ecriture et des Pères de l' Eglise, et que l' auteur s' y propose trois objets principaux, qu' il discute en trente-trois chapitres, savoir, les qualités et les devoirs d' un roi par rapport à l' Etat; quelle doit être sa discrétion dans les bienfaits et les grâces qu' il accorde; quelle vengeance il doit tirer de certains particuliers. Hincmar y prescrit de fort belles et très-utiles maximes pour régner heureusement. L' écrit est adressé à Charles le Chauve par une courte préface dans laquelle l' auteur explique son dessein.
 
 
-[0021B] {#pl.125.0021b}
+[21B] {#pl.125.21b}
 8o Suit un autre traité plus prolixe que le précédent, et adressé au même prince. Il est intitulé: Des vices qu' on doit éviter et des vertus qu' on doit mettre en pratique; titre qui paraît pris de Flodoard, qui l' a fait entrer sous ces mêmes termes dans le catalogue des Oeuvres de notre archevêque, et qui en parle comme d' une instruction très-utile. Elle l' est en effet; et l' auteur, après avoir exposé dans l' écrit précédent les devoirs d' un prince en qualité de souverain, traite fort au long dans celui-ci des vertus qu' il doit pratiquer en qualité de chrétien. C' est encore un recueil de passages de l' Ecriture et des Pères, rangés sous douze très-longs chapitres, dont le second est formé de la lettre du pape saint Grégoire à Récarède, roi des Visigoths en Espagne. Charles le Chauve avait demandé cette lettre à Hincmar, et ce fut apparemment ce qui lui donna occasion de composer cet écrit, dans lequel il discute presque tous les devoirs de la piété chrétienne.
 
 
-[0021C] {#pl.125.0021c}
+[21C] {#pl.125.21c}
 9o Le traité qui suit Touchant la nature de l' âme, ne porte dans les manuscrits le nom d' aucun auteur. Il y est seulement intitulé: Recueil d' un certain sage, tiré des livres de saint Augustin sur la nature de l' âme. Flodoard ne le compte point non plus entre les autres écrits d' Hincmar. Le P. Sirmond était néanmoins persuadè qu' il lui appartient; et que ce que dit l' auteur dans la préface ne peut convenir qu' à Charles le Chauve, à qui par conséquent il l' adressait. On l' a ainsi exprimé dans l' édition qu' on en a faite. Ce traité est compris en huit chapitres, dans lesquels Hincmar agite autant de questions au sujet de l' âme, sans y comprendre la preface, par laquelle il paraît que c' est Charles le Chauve qui avait proposé lui-même les huit questions. L' auteur, en y répondant, établit dans les premières que làme est spirituelle, qu' elle n' est point dans le lieu â la façon des corps, qu' elle ne se meut point non plus localement, quoiqu' elle change de volonté et de dispositions. La derniere question est employée à discuter si les justes après la résurrection verront Dieu des yeux du corps, ou seulement de ceux de l' esprit? Le traité entier est un enchaînement de passages de l' Ecriture et des Pères, où l' on fait peu d' usage du raisonnement. A la fin on a imprimé une liste d' autres passages tirés de saint Augustin, et quelquesuns de saint Jérôme, pour prouver que l' âme est dans le corps. Cette liste se trouve telle qu' on la donne ici, dans un ancien manuscrit, à la suite du traité.
 
 
-[0022A] {#pl.125.0022a}
+[22A] {#pl.125.22a}
 10o En continuant l' examen des lettres et opuscules de notre prélat, se présente la longue et belle lettre écrite à Louis, roi de Germanie, au nom des évêques de la province de Reims et de celle de Rouen, comme le porte le titre dans la collection générale des Conciles, et le recueil des capitulaires de nos rois, où cette lettre est insérée. On ne doute point cependant qu' elle ne soit une production de la plume d' Hincmar, dont on y reconnaît tout le génie. Elle contient en quinze articles d' excellents avis; mais la fable de la damnation de Charles Martel en corps et en âme, qui se lit au septième siècle, ne sert qu' à faire voir la trop grande crédulité de l' auteur. Quelques savants 1 la croient même de l' invention d' Hincmar; et l' on en voit la représentation au naturel dans l' église de Saint-Remi de Reims, vis-à-vis le grand autel, du côté de l' Epitre. Hincmar envoya par son neveu, à Charles le Chauve, une copie de la lettre entiére, et l' avertit ensuíte en une autre occasion que les avis qu' elle contient étaient encore plus pour lui que pour le roi Louis son frère.
 
 
-[0022B] {#pl.125.0022b}
+[22B] {#pl.125.22b}
 11o C' est dans la lettre suivante, adressée à Charles, qu' Hincmar nous apprend cette circonstance. Il écrivit celle-ci à ce prince lorsqu' en 859 il partait avec son armée pour aller venger l' invasion que le roi de Germanie avait faite en France l' année précédente. Le but principal de l' auteur est de porter Charles à empêcher ses soldats de se livrer au pillage, ce qui est exprimé dans le titre de la lettre. Hincmar y mêle aussi quelques autres avis pour le roi.
 12o La lettre qui suit, et qui fait le sixième opus-cule du recueil, roule sui le même sujet. Elle est écrite aux cleres de la cour, qui marchaient à la suite du roi et de la reine. Comme leurs domestiques commettaient les mêmes crimes que les gens de guerre, Hincmar représente à ces clercs qu' ils sont responsables des péchés de leurs domestiques, et qu' ils doivent non-seulement s' abstenir du mal, mais aussi en détourner les autres.
 
 
-[0022C] {#pl.125.0022c}
+[22C] {#pl.125.22c}
 13o Le septième opuscule est un mandement pour réprimer le pillage. Il fut fait la même année 859 et adressé aux curés du diocèse de Reims, avec ordre de le publier à la messe après l' épître. On était alors en carême; et Hincmar prend de ce saint temps occasion de presser ses diocésains de s' abstenir de cette sorte de crimes et autres qui les rendraient indignes de la communion pascale: ce qui le conduit à parler des dispositions pour ne pas communier indignement. Il envoya aussi ce mandement à Charles le Chauve, afin de le faire lire de temps en temps aux officiers et aux soldats de son armée.
 14o Hincmar emploie le huitième-opuscule à expliquer le dix-septième verset du cent-troisième psaume: Herodii domus dux est eorum. Le nid de la cigogne est comme le premier et le chef des autres. Il a recours à cet effet au texte hébreu, tel que saint Jérôme l' interprète, aux différentes versions du texte rapportées par le même Père, et aux autres Pères qui ont écrit sur les Psaumes, nommément saint Augustin, saint Prosper, Cassiodore. Cette explication est adressée à Louis, roi de Germanie, qui en faisant à Hincmar et à l' éveque Altfride d' autres questions sur d' autres difficultés de l' Ecriture, fit naitre celle dont il s' agit ici. L' auteur la finit par six vers élégiaques, qui contiennent des voeux de prospérité pour ce prince.
 
 
-[0022D] {#pl.125.0022d}
+[22D] {#pl.125.22d}
 15o C' est au sujet du même roi qu' a été fait le neuvième opuscule, qui est une longue lettre comprise en 42 articles, et adressée aux évêques et aux seigneurs de la province de Reims. Les premiers, ayant appris que Louis devait entrer à main armée en France, pour obliger le roi Charles, son frère, à quitter l' Italie, où il était allé recueillir la succession de l' empereur Louis, leur neveu, consultèrent Hincmar, leur archevêque, sur la conduite qu' ils devaient tenir en cette occasion. Hincmar leur répondit par cette lettre, presque toute remplie d' autorités des Pères, suivant sa maxime. Ce qu' il y dit se réduit à les conseiller de demeurer fidèles à Charles le Chauve, sans néanmoins se séparer de la communion du rei Louis, à qui ils se contenteront de représenter ses obligations, en conséquence de la foi des traités faits avec le roi son frère. La lettre est de l' année 875, comme on a eu soin de le marquer dans le titre.
 
 
-[0023A] {#pl.125.0023a}
+[23A] {#pl.125.23a}
 16o Le dixième opuscule d' Hincmar est une lettre à Louis le Bègue, écrite presque aussitôt après le couronnement de ce prince, qui se fit en décembre 877. Flodoard la marque entre les autres écrits de notre prélat, qui y donne à ce jeune roi de sages avis pour le bon gouvernement de ses Etats.
 17o On donne dans le titre du onzième opuscule une assez juste idée de ce qu' il contient. C' est une lettre à Charles le Gros, empereur, pour l' engager à veiller sur l' éducation des jeunes rois Louis et Carloman, et à leur procurer de bons conseillers pour régner heureusement. Elle est apparemment du commencement de leur règne, en avril ou mai suivant de l' année 879.
 
 
-[0023B] {#pl.125.0023b}
+[23B] {#pl.125.23b}
 18o Le douzième opuscule est une lettre au roi Louis, fils de Louis le Bègue, pour le prier de laisser libre l' élection d' un évêque à Beauvais. A la mort d' Odon, au commencement de 881, le clergé et le peuple de cette Eglise élurent pour son successeur un clerc nommé Odacre, que la cour protégeait, mais que le concile de Fismes, tenu en avril de la même année, jugea indigne de l' épiscopat. Sur cela, le concile fit une députation au roi et lui écrivit les causes du refus. La cour s' en offensa, et le roi adressa une lettre à Hincmar, en insistant en faveur d' Odacre. Ce fut pour y répondre et justifier la conduite du concile qu' Hincmar écrivit la lettre en question. Ele est vraiment épiscopale, et très-importante en ce qui regarde les élections des évêques, et la part qu' y avaient les princes en ces temps-là.
 
 
-[0023C] {#pl.125.0023c}
+[23C] {#pl.125.23c}
 19o Cette lettre attira à Hincmar de la part du roi une réponse menaçante, à laquelle notre prélat fit une réplique encore plus vigoureuse que la précécédente. C' est ce qui forme son troisième opuscule, qui contient des choses intéressantes touchant les deux puissances, la spirituelle et la temporelle. Son auteur y fait paraître une fermeté à toute épreuve, et un zèle ardent jusqu' à donner sa vie pour la défense des droits de l' Eglise. Mais ses expressions ne sont ni assez respectueuses ni assez mesurées.
 20o L' opuscule suivant, le plus considérable entre tous ceux d' Hincmar, est une instruction qu' il dressa en 882, à la prière des seigneurs de la France occidentale, pour la conduite de leur jeune roi Carloman. La principale partie de cet écrit est prise du traité que saint Adalhard, abbé de Corbie, avait composé sur l' ordre du palais.
 
 
-[0023D] {#pl.125.0023d}
+[23D] {#pl.125.23d}
 21o Hincmar emploie encore le quinzième opuscule à donner des conseils pour la conduite du même prince. Il l' adresse aux évêques, et ce qu' il y dit est presque tout tiré de l' Ecriture et des Pères. Goldast l' a fait imprimer sous le titre: De potestate regia et pontificia.
 22o C' est dans les mêmes sources qu' Hincmar a puisé son seizième opuscule contre les ravisseurs des veuves, des filles, des vierges consacrées à Dieu. Il est au nom des évêques des Gaules et des Germanies, et adressé au roi qui paraît être Louis, frère de Carloman. Il fut, par conséquent, composé avant les deux autres opuscules qui le précèdent. L' auteur y a ajouté à la fin une liste sans ordre de passages, pris des canons de quelques édits des empereurs, et particulièrement des Décrétales des papes qui ont trait à la même matière.
 23o Le dix septième opuscule est une longue lettre au pape Nicolas Ier, en réponse à celle que ce pontife lui avait écrite sur la fin de l' an 863, par Odon, évêque de Beauvais: ainsi elle est de l' année suivante 864. Flodoard l' a jugée si importante, qu' il l' a insérée en entier dans l' Histoire de notre prélat. Hincmar s' y propose quatre objets différents. D' abord il y rend raison en peu de mots pourquoi le siége de Cambrai était vacant depuis dix mois. Il lui parle ensuite de l' affaire du comte Baudouin et de la reine Judith, veuve d' Edilulfe, sur quoi il passe assez légèrement. Ce qui l' occupe davantage, est d' une part la déposition de Rothade, évêque de Soissons, et de l' autre, la cause de Gothescale. Rothade était parti pour Rome afin d' y poursuivre son appel au Saint-Siége. Hincmar n' oublie rien pour justifier la déposition de ce prélat et pour détourner le pape de penser à le rétablir; en quoi il ne réussit pas. Mais pour juger sainement de cette partie de la lettre de notre archevêque, il faut la comparer à la requête que Rothade présenta au même pape. Pour ce qui est de Gothescalc, Hincmar se plaint, en premier lieu, de ce que le pontife romain n' avait pas daigné lui faire un mot de réponse touchant les écrits qu' il lui avait envoyés par Odon de Beauvais contre les erreurs dont ce moine infortuné était accusé. Ensuite, après s' être accusé de n' avoir pas assisté au concile de Metz, où l' on devait examiner sa cause, il fait à sa mode un abrégé de sa vie, et un détail des erreurs dont on le chargeait. Au travers néanmoins de tout ce que dit ici Hincmar au sujet de son prisonnier, il laisse apercevoir que le pape en avait été autrement instruit, et qu' en conséquence il conservait quelque bonne volonté pour Gothescalc. C' est pourquoi notre prélat insinue qu' il ne manquait point d' égards pour lui.
 
 
-[0024B] {#pl.125.0024b}
+[24B] {#pl.125.24b}
 24o Le dix-huitième opuscule d Hincmar est le premier des quatre mémoires qu' il présenta aux archevêques et évêques assemblés en concile à Soissons, l' an 866, au sujet de Vulfade et des autres clercs ordonnés par Ebbon de Reims. Il tend à montrer que ces clercs ont été déposés par les évêques de cinq provinces; que leur déposition a été confirmée par deux Papes; que néanmoins Nicolas Ier, l' un d' entre eux, voulant que cette affaire fût jugée de nouveau, il y acquiesce et désire le rétablissement de ces clercs, mais qu' il demande qu' on lui fasse voir en quoi le premier jugement prononcé contre eux était contraire aux canons, sans quoi il prétend que l' intention du Pape n' était pas qu' on y touchât.
 
 
-[0024C] {#pl.125.0024c}
+[24C] {#pl.125.24c}
 25o Dans le second mémoire, qui forme le dixneuvième opuscule, Hincmar établit les preuves de la déposition d' Ebbon, son prédécesseur, et réfute les raisons qu' on apportait pour l' infirmer. Après quoi il montre la régularité de sa propre ordination faite au concile de Beauvais, en 645.
 26o Il emploie son troisième mémoire, qui est le vingtième opuscule du recueil, à exposer les raisons ou les motifs qui pouvaient permettre de recevoir les clercs dont il s' agissait, et les promouvoir à des ordres supérieurs. Les motifs qu' il indique étaient l' indulgence et l' autorité du Pape; mais il déclare que ce qu' on fera en cette occasion sera sans conséquence pour l' avenir. Au moyen de quoi il ajoute qu' il donne son consentement pour la réhabilitation des clercs.
 
 
-[0024D] {#pl.125.0024d}
+[24D] {#pl.125.24d}
 27o Le quatrième mémoire et vingt-unième opuscule est contre Vulfade en particulier. Hincmar y peint sa conduite sous des couleurs si noires, que les évêques ne purent en soutenir la lecture. Ces quatre mémoires de notre prélat font partie des Actes du troisième concile de Soissons, parmi lesquels ils sont imprimés. Ils le furent pour la première fois dans le recueil des Conciles de France par le P. Sirmond. Quiconque, au reste, voudrait s' instruire à fond de ce qui se passa dans la déposition d' Ebbon, et celle des clercs qu' il avait ordonnés, ne doit pas s' en tenir aux quatre mémoires d' Hincmar; il faut y joindre la lecture de la relation de ces clercs, dressée par un d' entre eux, que Du Chesne a publiée sur un manuscrit d' Arras. Elle est écrite avec beaucoup de candeur, et aurait dû, ce semble, trouver place dans la collection des Conciles. Il faut encore lire la lettre de Charles le Chauve au Pape Nicolas Ier sur le mème sujet, et y ajouter les deux que ce pontife écrivit à Hincmar, après la tenue du concile de Soissons, en 866, et qu' il ne reçut que l' année suivante.
 
 
-[0025A] {#pl.125.0025a}
+[25A] {#pl.125.25a}
 28o Le vingt-deuxième opuscule est une lettre de notre archevêque au même Pape, à qui il l' envoya par Egilon, archevêque de Sens, député à Rome par le concile dont on vient de parler, pour y porter les Actes de l' assemblée. Dans cette lettre, qui a été réimprimée à la fin du huitième volume des Conciles, et qui est en date du 1er septembre de la même année 866, Hincmar détaille les raisons qu' il a eues pour ne pas rétablir Vulfade et ses associés de son autorité particulière. Il assure néanmoins le Pape qu' il aura autant de joie de leur rétablissement qu' il a eu de douleur de leur déposition; ce qu' on aurait bien de la peine à concilier avec la conduite qu' il tint dans toute cette affaire. Du reste, il renvoie le Pontife romain au porteur de sa lettre, qui l' instruirait de tout de vive voix.
 
 
-[0025B] {#pl.125.0025b}
+[25B] {#pl.125.25b}
 29o Afin qu' Egilon fût en état de s' en acquitter au gré d' Hincmar, il eut soin de lui donner ses instructions, et n' oublia rien pour le mettre dans ses intérêts. C' est ce qu' il fit par une lettre qui forme le vingt-troisième opuscule du recueil de ses oeuvres, et qu' on a imprimée dans la collection des Conciles, à la suite de la précédente. Hincmar y débute par dire à Egilon qu' il lui parle en confiance comme à un autre lui-même. Quelque chose, au reste, qu' il dise dans sa lettre au Pape, de la joie qu' il aurait du rétablissement des clercs déposés, il montre sur la fin de celle-ci qu' il ne le désirait pas si fort qu' il voulait le persuader. L' auteur finit sa lettre par deux traits remarquables. Il prie Egilon d' avoir soin de lire les lettres que le Pape ferait expédier sur l' affaire en question, avant qu' on les envoyât en France, de peur, dit-il, que les secrétaires n' y commettent quelque fraude, comme on les accuse de faire. Il lui recommande enfin d' apporter les Gestes des papes, depuis le pontificat de Sergius jusqu' à l' année où Hincmar écrivait sa lettre. Quant à ceux des autres papes, il l' avertit qu' il les avait. On voit ici le zèle de notre archevêque à recueillir les monuments pour l' histoire ecclésiastique. Il y a quelque apparence que ces Gestes étaient une espèce d' annales de ce qui se passait sous chaque pontificat, plutôt que les Vies des Papes.
 
 
-[0025C] {#pl.125.0025c}
+[25C] {#pl.125.25c}
 30o L' opuscule suivant, le vingt-quatrième dans l' ordre du recueil, est encore une lettre ou instruction adressée à Egilon sur son départ pour Rome. Hincmar la lui écrivit sur la nouvelle que Gothescalc avait trouvé le moyen d' envoyer son appel au Pape, ce qui paraît l' avoir beaucoup intrigué. Il lui fait un détail abrégé des erreurs dont il continuait toujours de le charger, et prie confidemment Egilon, au cas qu' on l' interroge sur l' état de ce prisonnier, de dire qu' on a grand soin de lui fournir non-seulement tout ce qui lui est nécessaire, mais de lui offrir mème des adoucissements, comme le bain. C' est dans cette lettre qu' Hincmar nous apprend que saint Prudence de Troyes avait composé des Annales dans lesquelles il marquait que le Pape Nicolas avait confirmé la vérité des deux prédestinations et les autres points de doctrine qui étaient alors controversés. Egilon était prié de tenir cette lettre secrète.
 
 
-[0025D] {#pl.125.0025d}
+[25D] {#pl.125.25d}
 31o Hincmar lui en joignit une autre, qu' il pouvait montrer, et qui fait son vingt-cinquième opuscule. Celle-ci est toute employée à exposer au long les erreurs dont il n' avait fait qu' un court abrégé dans la précédente.
 32o Le vingt-sixième opuscule est une longue lettre au Pape Nicolas, en réponse aux deux qu' Egilon, à son retour de Rome, lui avait rendues, de la part de ce Pontife, le vingtième de mai 867. Dans cette lettre, qui fut écrite le mois de juillet suivant, Hincmar entreprend de se justifier sur les vifs reproches dont le Pape le chargeait dans les siennes, où il le représente comme un homme plein d' orgueil, qui n' agissait que par ruses, par finesses, par dissimulation, etc. De sorte que cette lettre est une apologie de la conduite d' Hincmar, mais différente de celle qu' il fut obligé d' adresser dans la suite au pape Jean VIII. Celle dont il est ici question a été insérée dans la collection générale des conciles.
 
 
-[0026A] {#pl.125.0026a}
+[26A] {#pl.125.26a}
 33o On y a aussi fait entrer une autre lettre de notre prélat, qui fait le vingt-septième de ses opuscules. Elle est encore adressée au même Pape Nicolas, et roule sur le même sujet que la précédente, dont elle n' est pour la plus grande partie qu' une répétition. C' est pourquoi les éditeurs n' en ont imprimé que ce qui ne se lit pas dans l' autre, et qui se borne presque aux excuses qu' Hincmar fait au Pape de ne lui avoir pas envoyé tous les écrits de part et d' autre qui regardaient cette grande affaire, comme il l' avait demandé. L' on a peine à comprendre comment notre archevêque écrivit ainsi coup sur coup à la même personne deux lettres aussi semblables sur le même sujet. Peut-être que le désir de se justifier auprès du Pape lui ayant fait craindre que sa premiere lettre ne lui fût pas rendue, il lui écrivit encore la seconde par une voie qui lui paraissait plus sûre.
 
 
-[0026B] {#pl.125.0026b}
+[26B] {#pl.125.26b}
 34o Le vingt-huitième opuscule du recueil est une courte instruction aux moines d' Hauvilliers, touchant la conduite qu' ils devaient garder envers Gothescalc, à l' article de la mort et après son décès.
 35o Le vingt-neuvième est une longue lettre à Charles le Chauve, en faveur d' Hincmar, évêque de Laon. Le roi ayant reçu des plaintes au sujet de celui-ci, l' en reprit publiquement; à quoi Hincmar répondit avec tant de hauteur, que le prince ne put s' empêcher de le maltraiter de paroles. Cette brouillerie alla jusqu' à faire saisir les biens de l' évêché de Laon. C' est ce qui donna occasion à la lettre dont il s' agit. Hincmar de Reims crut devoir venir au secours de son neveu, en représentant au roi que ce qu' il avait fait contre l' évêque de Laon était contraire aux lois des empereurs, aux décrets des papes et aux décisions des conciles; sur quoi il en rapporte plusieurs textes, suivant sa coutume. L' éditeur avoue que le manuscrit d' après lequel il a donné cette lettre ne lui a pas permis de l' imprimer correctement ni en son entier. Ce qui a porté M. de la Lande, qui en avait recouvré un meilleur manuscrit dans l' abbaye de Ripouil, à la faire entrer dans son Supplément aux conciles de France. Le P. Cellot l' avait déjà donnée aussi entière á la suite des Actes du concile de Douzi, comme on le dira ci-après.
 
 
-[0026C] {#pl.125.0026c}
+[26C] {#pl.125.26c}
 36o Viennent ensuite, dans l' édition des Oeuvres de notre archevêque, deux petites lettres à Hincmar, son neveu, avec les réponses de celui-ci. Elles sont comptées pour le trentième et trente-unième opuscule. L' une est au sujet de Nivin et de Bertric, et l' autre en faveur du prêtre Hadulphe, qu' Hincmar de Laon avait excommunié ce qui fut une des sources du différend entre l' oncle et le neveu.
 
 
-[0026D] {#pl.125.0026d}
+[26D] {#pl.125.26d}
 37o Le trente-deuxième opuscule d' Hincmar est une lettre écrite aux évêques de la province de Lyon, au commencement de mars 871. Après que l' auteur les a instruits en peu de mots de la révolte de Carloman contre le roi son père, et des brigandages que lui et ceux de sa faction avaient exercés dans la province de Reims en particulier, sans que ses exhortations et ses remontrances réitérées, de lui Hincmar, les eussent arrêtés, il leur annonce la peine dont il croyait devoir punir ces crimes, afin que les évêques à qui il écrit s' y conformassent dans l occasion. Le P. Sirmond n' ayant donné cette lettre qu' imparfaite, l' éditeur du Supplément aux conciles de France l' a fait réimprimer en son entier, d' après un manuscrit de M. Petau, qui appartenait alors à la reine Christine.
 
 
-[0027A] {#pl.125.0027a}
+[27A] {#pl.125.27a}
 38o De toutes les pièces qui forment le corps des opuscules d' Hincmar, il n' en est point de plus prolixe que son traité contre Hincmar de Laon, compris en 55 capitules, sans compter la préface, avec la pièce de vers qui est en tête. Cet écrit répond à deux mémoires qu' Hincmar, neveu de notre prélat, lui avait fournis à l' appui de son appel au Saint-Siége. Autant l' auteur y est appliqué à repousser les reproches de l' évêque de Laon, autant il y a d' attention à user de représailles, ce qu' il fait le plus souvent avec aigreur. L' endroit le plus intéressant de ce long écrit est celui où Hincmar parle avec un certain détail des droits des métropolitains et des conciles 2 , de l' autorité de leurs canons et des lettres des Papes. Cet ouvrage est rempli d' érudition. L' auteur y cite les écrivains profanes comme les autres. Mais il s' y trouve encore moins de critique que dans ses autres écrits. Hincmar de Laon eut soin de répliquer à celui-ci.
 
 
-[0027B] {#pl.125.0027b}
+[27B] {#pl.125.27b}
 39o Le trente-quatrième opuscule de notre archevêque est une réponse à ce que son neveu lui avait mandé de vive voix, par Heddon, prévòt de l' église de Laon, touchant certains griefs dont on lui avait donné sujet de se plaindre depuis ce qui s' était passé à Attigni.
 40o L' opuscule suivant, qui a été tiré du vingt-deuxième chapitre de l' Histoire de Flodoard, livre troisième, ne paraît pas entier; c' est un tissu de reproches vifs et amers contre Hincmar de Laon, parmi lesquels sont mêlées quelques réponses aux écrits de ce prélat qui suivirent l' ouvrage des 55 capitules.
 41o On a dans le même Flodoard des extraits d' un autre écrit, dont on a formé le trente-sixième opuscule de notre archevêque, qui y continue ses reproches contre son neveu: de sorte que, si Flodoard ne le distinguait pas de l' écrit précédent, on le prendrait pour en être une suite naturelle.
 
 
-[0027C] {#pl.125.0027c}
+[27C] {#pl.125.27c}
 42o Le trente-septième opuscule d' Hincmar fait partie du concile de Tousi. C' est une instruction adressée aux archevêques de Bourges et de Bordeaux, Rodulfe et Frotaire, au sujet du mariage qu' un seigneur de la cour avait contracté avec la fille du comte Raimond, et dont le contractant demandait la dissolution, sur la crainte de se rendre coupable d' inceste.
 43o Le trente-huitième opuscule, qui se trouve réimprimé dans la Collection générale des conciles, est une réponse à Gonthier, archevêque de Cologne, qui avait consulté Hincmar au nom de son concile provincial, anquel la réponse est adressée. Ingeltrude, femme du comte Boson, de la province de Milan, qui avait quitté son mari et s' était retirée dans le diocèse de Cologne, après avoir été excommuniée par un concile tenu à Milan, fait le sujet de la consultation. Gonthier demande de quelle manière il se devait conduire dans cette affaire; à quoi Hincmar répond avec autant de sagesse que de lumière, renvoyant au reste à d' autres décisions qu' il avait déjà données sur de semblables difficultés. Il nomme en particulier la vingt deuxiéme et la vingt-huitieme. C' est apparemment à son grand ouvrage sur le divorce de Lothaire et de Thietberge qu' il renvoie ici.
 
 
-[0027D] {#pl.125.0027d}
+[27D] {#pl.125.27d}
 44o On a déjà vu que notre archevêque se déclare en faveur de l' épreuve par l' eau chaude. Son trenteneuvième opuscule est pour ètablir celle par l' eau froide. Il l' adresse à Hildegaire, évêque de Meaux, qui l' avait prié de lui dire ce qu' il pensait de l' écrit que Raban avait composé sur le même sujet. Presque tout ce qu' Hincmar allègue ici pour soutenir son sentiment est tirè de l' Ecriture, qu' il applique comme il lui plaît, sans justesse, et souvent contre le sens naturel du texte.
 
 
-[0028A] {#pl.125.0028a}
+[28A] {#pl.125.28a}
 45o Le quarantième opuscule est remarquable pour sa singularité. C' est une absolution par lettre, adressée à Hildebolde, évêque de Soissons, qui, se trouvant dangereusement malade, avait envoyé sa confession à Hincmar, en lui demandant des lettres d' absolution. Mais c' est moins une absolution sacramentelle, comme l' observent les théologiens 3 , qu' une espèce d' indulgence et de bénédiction. C' est ce qui paraît par les paroles mêmes d' Hincmar, qui avertit Hildebolde d' avoir soin de se confesser en détail à un prêtre.
 46o Nous avons quelque chose de plus intéressant encore, dans le quarante-unième opuscule, qui est une vigoureuse lettre en réponse au Pape Adrien II. Elle est de l' année 870, et l' on y distingue deux parties. La première est employée à répondre à la lettre qu' il avait reçue d' Adrien, le 19 octobre de la même année, et dans laquelle ce Pontife se plaignait, entre autres griefs, de ce qu' Hincmar n' avait pas détourné Charles le Chauve d' usurper le royaume de Lothaire; qu' en conséquence il s' était rendu complice et même auteur de cette usurpation: qu' il lui ordonnait de se séparer de la communion de ce prince, s' il voulait demeurer dans celle du Pape, au cas cependant que le roi persistât dans sa désobéissance.
 
 
-[0028B] {#pl.125.0028b}
+[28B] {#pl.125.28b}
 A toutes ces plaintes et menaces, Hincmar répond avec beaucoup de lumière et une fermeté digne d' un évêque français, mais en mettant dans la bouche des autres ce qui lui semblait trop dur dans la sienne. On trouve dans cette partie de sa réponse plusieurs belles choses touchant les deux puissances et les droits de l' une et de l' autre, aussi bien que sur l' excommunication. C' est dans cette réponse qu' Hincmar dit que le Pape ne peut être tout ensemble roi et évêque; d' où le cardinal Baronius, en sortant de sa modération ordinaire, a pris occasion d' invectiver d' une manière si véhémente contre notre prélat, que M. Baluze s' est cru obligé de prendre sa défense.
 
 
-[0028C] {#pl.125.0028c}
+[28C] {#pl.125.28c}
 Dans la seconde partie de la lettre, Hincmar répond à ce que le Pape lui avait écrit l' année précédente en faveur d' Hincmar de Laon. Sur ce qu' Adrien lui demandait qu' il envoyât celui-ci à Rome, avec trois autres évêques députés au nom de tous ceux du royaume de Charles le Chauve, l' archevêque lui représente qu' il n' a aucun pouvoir d' envoyer un évêque, même de sa province, soit à Rome ou autre part, sans ordre du roi, ni de sortir lui-même du royaume sans sa permission.
 47o Le quarante-deuxième opuscule de notre archevêque n' est autre que la seconde lettre du roi Charles le Chauve au pape Adrien II. Hincmar l' écrivit au nom de ce prince. Cet opuscule, dans l' édition des oeuvres d' Hincmar, est compté pour le quarante-troisième, quoiqu' il ne soit réellement que le quarante-deuxième. Mais la faute n' a influé que sur l' opuscule suivant, et a été corrigee à celui qui vient immédiatement après, et qui se trouve sous le nombre qui lui convient. Le quarante-troisième, qui, pour la raison qu' on vient de dire, est marqué le quarante-quatrième, est une lettre adressée à Advence, évêque de Metz, dans laquelle Hincmar fait un détail curieux de la cérémonie de l' ordination des archevêques et des évêques.
 
 
-[0028D] {#pl.125.0028d}
+[28D] {#pl.125.28d}
 48o On a dans le quarante-quatrième opuscule un traité touchant les droits des métropolitains, adressé à tous les évêques. Hincmar le composa à l' occasion d' Ansegise, archevêque de Sens, que le pape Jean VIII avait établi, en 876, son vicaire en Gaule et en Germanie. Le but de l' écrit est de montrer que les nouvelles prétentions de ces vicaires du pape ne doivent point préjudicier aux anciens droits des métropolitains. L' auteur n' oublie pas d' y rehausser ceux de l' Eglise de Reims.
 
 
-[0029A] {#pl.125.0029a}
+[29A] {#pl.125.29a}
 49o L' opuscule qui suit est une réponse à la consultation d' un évêque touchant la translation d' Actard, évêque de Nantes, au siége métropolitain de Tours. Quoiqu' Hincmar y eût consenti au concile de Donzi, et qu' il en eùt écrit en conséquence au pape Adrien, il ne laisse pas de la combattre dans l' écrit dont il est ici question, et dans lequel il donne d' abord des raisons contre les translations en général d' un siége à un autre.
 50o On peut regarder le quarante-sixième opuscule comme un des écrits les plus utiles de notre prélat, quoiqu' il soit assez succinct. C' est un traité des devoirs d' un évêque, tant par rapport au temporel qu' au spirituel, dans lequel il parle aussi des usurpations des biens ecclésiastiques. Ce qu' il dit sur la fin touchant ceux de l' église de Beauvais montre qu' elle n' avait point encore d' évêque légitime, et que ce traite fut écrit après la mort d' Odon, en 881, lors de l' intrusion d' Odacre.
 
 
-[0029B] {#pl.125.0029b}
+[29B] {#pl.125.29b}
 51o Le quarante-septième opuscule est une longue lettre au Pape Jean VIII, sur les appellations des évêques et des prêtres au Saint-Siége, qui devenaient alors fort fréquentes dans le royaume. Cette lettre est écrite au nom de Charles le Chauve, alors empereur.
 52o Dans l' opuscule qui suit, intitulé Des Prêtres criminels, etc., Hincmar nous donne un recueil de lois ecclésiastiques et civiles, à commencer par les capitulaires de nos rois, touchant les accusations et les jugements de ces prêtres. Il y discute ce qui regarde les personnes qui les peuvent accuser, la qualité, le nombre des témoins, le juge devant lequel on peut porter l' accusation, les sujets sur lesquels elle peut tomber, la manière dont ces prêtres doivent se purger, lorsqu' il n' y a ni preuves ni témoins contre eux. Il y montre la fausseté d' un décret tiré des Actes du pape saint Silvestre, qui tend à établir qu' un clerc ne peut ètre accusé par un laïque, ni un clerc supérieur par un clerc inférieur. Il emploie le quarante-neuvième opuscule à faire des maximes générales qu' il a établies dans l' opuscule précédent, une application à un sujet particulier. Il s' y agit de quelle manière on doit discuter et juger définitivement la cause d' un prêtre nommé Theutfride, qui avait volé des ornements d' église.
 
 
-[0029C] {#pl.125.0029c}
+[29C] {#pl.125.29c}
 53o Des douze opuscules d' Hincmar dont il nous reste à rendre compte, et qui avec les précédents font le nombre de soixante-un, la plupart sont de très-courtes lettres, où il n' y a rien de fort intéressant. On a dans le cinquantième l' histoire de la vision qu' un nommé Bernold, du diocèse de Reims, eut à la suite d' une maladie mortelle, quelque temps après la mort de Charles le Chauve, et qu' il raconta à son confesseur, de qui Hincmar l' avait apprise. Il en adresse la relation à tous les fidèles, en les exhortant à être toujours en crainte pendant cette vie touchant leur état après leur mort, et à ne pas négliger les remèdes que Dieu nous a préparés. Cette vision, au reste, est de même nature à peu près que celle de Wetin de Richenou.
 
 
-[0029D] {#pl.125.0029d}
+[29D] {#pl.125.29d}
 La lettre qui suit l' histoire de cette vision a été écrite pour engager Odon, évêque de Beauvais, à répondre aux reproches des Grecs schismatiques. On a dans l' opuscule cinquante-deuxième la sentence d' excommunication qu' Hincmar prononça contre Odacre, lorsqu' il y avait déjà plus d' un an que durait son intrusion dans le siége de Beauvais. Le cinquante-huitième opuscule roule sur des mysticités tirées des nombres, pour rendre raison de la qualification de mystique qu' Hincmar, dans un de ses écrits, avait donnée au concile de Nicée. Il est étonnant qu' un prélat aussi occupé se soit amusé à de semblables minuties; et il ne l' est pas moins qu' il eût ainsi qualifié ce concile sur les raisons qu' il allègue. L' opuscule suivant est plus sérieux. Hincmar y donne son avis sur la pénitence qu' on devait imposer à Pepin, fils de Pepin roi d' Aquitaine, et neveu de Charles le Chauve, qui, bien que moine, s' était joint aux Normands et avait embrassé leur religion. Deux des opuscules précédents, qui sont deux lettres synodales, la première fort courte, ont été réimprimés dans le recueil général des Conciles.
 
 
-[0030A] {#pl.125.0030a}
+[30A] {#pl.125.30a}
 A la fin des opuscules d' Hincmar, son éditeur a publié une lettre que Pardule, évêque de Laon, lui a écrite, pour le congratuler sur le recouvrement de sa santé. Elle est curieuse pour le détail où entre l' auteur, des aliments qu' il lui prescrit pour l' entretenir. Il ne nous reste point que nous sachions, autre chose de Pardule, sinon des fragments d' une autre lettre à Amolon de Lyon, rapportés et réfutés par saint Remi son successeur.
 
 
-[0030B] {#pl.125.0030b}
+[30B] {#pl.125.30b}
 Le P. Sirmond termine l' édition des Oeuvres d' Hincmar par quelques fragments considérables de plusieurs de ses lettres à différentes personnes, que lui a fournis l' historien Flodoard. Après avoir donné en détail une notice de toutes les pièces que contient cette édition, il est de notre dessein de rendre compte de celles qui ne s' y trouvent pas et qui appartiennent à notre prélat.
 54o Il y a de lui, dans la Collection générale des conciles, une lettre sur le Baptême, adressée aux prêtres de son diocèse, pour les instruire de ce qui regarde ce sacrement et les cérémonies qui l' accompagnent. C' est un traité à peu près semblable à ceux qu' on avait vus paraître sous le règne de Charlemagne, pour répondre aux questions proposées par ce prince sur le même sujet.
 55o On ne doute point que la longue lettre synodale du concile de Tousi, en 860, ne soit l' ouvrage d' Hincmar. Elle est adressée à tous les fidèles, pour les instruire de la nature des biens consacrés à Dieu; les détourner des usurpations qui s' en faisaient alors en tant de manières, et leur inspirer de l' horreur pour toutes sortes de pillages en général.
 
 
-[0030C] {#pl.125.0030c}
+[30C] {#pl.125.30c}
 56o On conjecture que la lettre écrite au pape Nicolas Ier au nom de Charles le Chauve, dans laquelle il lui fait l' histoire de la déposition d' Ebbon de Reims et de ses suites, est de la façon d' Hincmar. La conjecture est fondée sur ce que le P. Sirmond assure l' avoir trouvée à la suite de plusieurs onvrages de ce prélat, dans deux manuscrits, l' un de Notre-Dame de Laon, l' autre de saint Laurent de Liége. Mais, outre qu' on n' y reconnaît point le style de notre archevêque, il est hors de doute qu' il ne se serait pas exprimé sur l' affaire d' Ebbon de la manière que fait le véritable auteur de la lettre.
 57o On a déjà fait l' énumération de plusieurs écrits d' Hincmar de Reims contre Hincmar de Laon, son neveu. En voici encore d' autres qu' il publia dans le cours de cette même affaire: 1o une longue requête, dans laquelle il expose ses plaintes et ses griefs contre cet infortuné prélat, et qui fut présentée et lue au concile de Douzi, en 871. Elle est comprise en trentecinq chapitres, sans compter la conclusion, où l' auteur montre que, malgré l' appel interjeté au Saint-Siége, on peut juger et prononcer sentence définitive; 2o la lettre synodale du même concile au Pape Adrien II, dans laquelle on aperçoit tout le génie de notre archevêque, président du concile, dont la sentence contre son neveu est encore l' ouvrage; 3o une lettre particulière au mème Pape, dans laquelle il lui annonce d' abord, pour lui faire sa cour, qu' il a consenti à la translation d' Actard au siége métropolitain de Tours, et lui rend ensuite compte de la cause d' Hincmar, son neveu. Il y a beaucoup d' apparence que la plainte que Charles le Chauve rendit au même concile contre cet évêque, est aussi de la façon de notre prélat. Au moins le style en est-il fort semblable à celui de ses autres écrits. Toutes ces pièces font la principale partie des Actes du concile de Douzi.
 
 
-[0031A] {#pl.125.0031a}
+[31A] {#pl.125.31a}
 58o Il y a encore de notre archevêque quatre opuscules ou mémoires présentés au roi Charles le Chauve, à l' occasion de la saisie des biens de l' évêché de Laon. Le premier de ces mémoires n' est autre que le vingt-unième opuscule d' Hincmar de Reims, dont nous avons donné une notice suffisante à l' article 35 du dénombrement de ses écrits. Les trois suivants sont à l' appui du premier, et tous les quatre en faveur du différend qu' avait Hincmar de Laon avec le roi. Dès 1658, le P. Cellot les fit imprimer, avec deux autres petites pièces de l' évêque de Laon sur le même sujet, à la fin des Actes du concile de Douzi. Le tout est illustré des notes de la façon de l' éditeur, et a été réimprimé de la sorte dans la Collection générale des conciles. Un an avant le P. Cellot, dom Luc d' Acheri, avait publié le quatrième mémoire sous le titre de lettre au roi Charles.
 59o A la suite de ces mémoires, dans le même recueil, on a publié huit lettres, presque toutes trèsprolixes, de notre archevêque, qui avaient échappé aux recherches de ses éditeurs. Elles ont été tirées d' un manuscrit du Vatican par les soins de M. Holstenius, et peuvent servir à mieux entendre ce qui se passa aux conciles de Verberie, d' Attigni et de Douzi, par rapport à la grande affaire des deux Hincmar. Les quatre premières, deux desquelles sont adressées au clergé de Laon, roulent sur l' interdit qu' y avait jeté l' évêque et sur ses suites. Les autres sont écrites à ce prélat, à qui l' oncle fait de vifs reproches dans les quatre dernières, nommément dans la huitième, qui est la plus longue de toutes, et une réponse à une autre de la part du neveu, qui paraît avoir vivement piqué l' oncle. On y lit diverses choses qui ne font honneur ni à l' oncle ni au neveu. La septième peut être de quelque utilité pour l' histoire de l' église de Laon; on y trouve la succession de ses évêques depuis Genebaud jusqu' à Hincmar. Ces huit lettres furent écrites dans le cours des années 869 et 870. On y a joint la relation de ce qui se passa entre l' oncle et le neveu, depuis l' époque de l' écrit de notre archevêque, compris en 55 capitules, dont on a parlé, jusqu' au 18 juillet 870, telle qu' elle se trouve dans le manuscrit du Vatican, à la suite de ces mêmes capitules. On ignore, au reste, qui est l' auteur de cette relation. M. Eccard, croyant que ces huit lettres n' avaient jamais été imprimées, les a publiées comme anecdotes au second volume de son Corps d' historiens, p. 375-430.
 
 
-[0031C] {#pl.125.0031c}
+[31C] {#pl.125.31c}
 60o Le P. Sirmond, dans sa savante dissertation sur l' élection et l' ordination des évêques en ces temps-là, imprimée à la suite des écrits dont on vient de faire le dénombrement, nous a donné cinq lettres d' Hincmar sur le même sujet, déjà publiées par M. des Cordes. Celle qui concerne l' ordination d' Hedenulfe, évêque, adressée au clergé et au peuple de cette église, en date de l' année 877, et signée de sept suffragants de Reims, est considérable et mérite d' être lue. M. Baluze a fait réimprimer les quatre premières à la suite des capitulaires de nos rois.
 
 
-[0031D] {#pl.125.0031d}
+[31D] {#pl.125.31d}
 61o Il faut aussi compter entre les écrits d' Hincmar les Actes du concile de Fismes, tenu en 881. Outre que notre archevêque présida à cette assemblée, ce qui nous en reste porte tous les caractères de son érudition et de son génie.
 62o Surius nous a donné, sous le nom d' Hincmar, une très ample Vie de saint Remi, évêque de Reims, avec l' histoire de deux de ses translations. Notre prélat est nommé avec ses titres ordinaires, à la tête de la préface, qu' il adresse aux curés de son diocèse; et Flodoard fait mention d' une de ses lettres à Louis, roi de Germanie, touchant cette Vie et les miracles qu' elle contient. Sigebert et l' anonyme de Molk reconnaissent qu' Hincmar est auteur d' une Vie du même saint; et ce que le premier nous apprend de cet écrit montre que c' est le même qu' on a dans Surius. Outre l' abrégé de l' ancienne Vie de saint Remi, par Fortunat de Poitiers, sur lequel, dit Sigebert, Hincmar travailla, il fit encore entrer dans celle de sa façon non-seulement tout ce que lui fournirent sur son sujet les histoires précédentes et les divers mémoires particuliers, mais encore ce qu' en publiait la tradition de son temps.
 
 
-[0032A] {#pl.125.0032a}
+[32A] {#pl.125.32a}
 Tous les habiles critiques conviennent que cet ouvrage d' Hincmar ne répond aucunement à sa réputation. C' est une longue suite de paroles qui ne disent rien de fort solide. Les faits, qui sont l' essentiel de l' histoire, y sont rares et peu certains, pour ne pas dire la plupart suspects, à cause de l' éloignement où était l' auteur. Les épisodes y sont fréquents et les citations encore davantage et presque tonjours hors d' oeuvre. Un si riche sujet touché d' une manière aussi imparfaite, montre qu' Hincmar, avec tout son savoir, n' avait ni le génie ni le talent nécessaire pour écrire l' histoire.
 
 
-[0032B] {#pl.125.0032b}
+[32B] {#pl.125.32b}
 63o Outre l' écrit précédent, Mosander, continuateur de Surius, a publié un éloge de saint Remi, par Hincmar, qui n' est proprement qu' un tissu de moralités et d' applications de l' Ecriture, dont la justesse n' est pas la qualité dominante. Cette pièce nous paraît être la même que Surius témoigne avoir lue dans quelques manuscrits, à la suite de la Vie dont on a parlé, mais qu' il n' a pas jugé à propos de faire imprimer. Il semble même qu' elle faisait originairement partie de cette même Vie. Il est au moins vrai que le début suppose que c' est une suite de quelque ouvrage. Bollandus n' a rien publié de ces deux pièces au 13 janvier, jour de la mort de saint Remi. Le P. Sirmond n' a rien fait entrer non plus dans le recueil des Oeuvres de notre archevêque.
 64o 4 On produit encore sous son nom une lettre fameuse à Charles le Chauve, au sujet de la Vie de saint Denys l' Aréopagite, écrite en grec par Méthodius, comme l' on prétend, et traduite en latin par Anastase le Bibliothécaire. On a voulu faire croire que cette lettre était de l' année 876 ou 877, puisqu' elle donne à Charles le Chauve le titre d' empereur. Le but de l' auteur est d' appuyer l' opinion d' Hilduin touchant l' aréopagitisme de saint Denys, évêque de Paris, laquelle, malgré les écrits de cet abbé pour l' établir, souffrait contradiction. Les preuves qu' il apporte pour confirmer ce sentiment sont prises du nouvel écrit de Méthodius et des Actes de saint Sanctin, qui, selon cet écrivain, le favorisaient ouvertement. Et pour donner plus de force à ce qu' il avance, il dit qu' il envoyait au roi ces Actes qu' il avait autrefois transcrits et corrigés de sa main. Il nous apprend, à cette occasion, qu' ils avaient été déterrés dans la petite abbaye de Saint-Sanctin par Wandelmar qui, après avoir appris le chant sous Teugaire à Saint-Denys, l' avait enseigné dans l' église de Meaux, et à qui l' évêque Hucbert avait donné cette petite abbaye à titre de bénéfice. Mais les savants sont aujourd' hui persuadés que cette lettre est supposée, et M. l' abbé le Beuf en donne quelques preuves.
 
 
-[0032D] {#pl.125.0032d}
+[32D] {#pl.125.32d}
 Dom Mabillon qui la regardait comme étant d' Hincmar, et qui croyait qu' elle n' avait pas été tirée de l' obscurité, l' a fait imprimer en deux endroits de ses ouvrages. Elle ne se trouve point, il est vrai, dans les recueils des écrits d' Hincmar, mais Surius l' avait publiée au 9 octobre, et, d' après lui M. de Launoy, à la suite de son jugement sur les Aréopagitiques d' Hilduin, avec des observations critiques de sa façon. Après tout, l' édition qu' en a répétée dom Mabillon, n' est point inutile. On en tire que la lettre finit à ces mots: magis splendescit in lucem. Le reste, qui se lit dans Surius et dans M. de Launoy, est une addition faite par quelque autre partisan de l' aréopagitisme de saint Denys. C' est principalement sur cette addition que roule la censure de M. de Launoy, et qu' on fonde la prétendue histoire de saint Sanctin. On ne saurait dire au juste d' où l' auteur a pris ce qu' il y débite; si c' est des Actes du saint qu' il envoyait à Charles le Chauve, ou de quelque autre monument. Mais on peut assurer, sur l' idée que l' imposteur nous en donne lui-même, que cette addition n' est point la même chose que ces Actes.
 
 
-[0033A] {#pl.125.0033a}
+[33A] {#pl.125.33a}
 65o M. Baluze, ayant recouvré une lettre d' Hincmar qui avait échappé à tous ses éditeurs, l' a publiée au septième tome de ses Miscellanea. Elle est écrite au roi Louis, fils de Louis le Bègue, tant au nom de notre archevêque que des autres prélats alors assemblés au concile de Fismes, au sujet de l' élection d' un évêque pour remplir le siége de Beauvais. Hincmar dans la première partie de cette lettre, qui est une réponse à une de celles du roi, relève l' hérésie où le scribe de la lettre était tombé, peut-être par inadvertance, en admettant deux personnes en Jésus-Christ.
 
 
-[0033B] {#pl.125.0033b}
+[33B] {#pl.125.33b}
 66o Pour ne rien omettre de ce qui nous reste des écrits d' Hincmar, nous ajouterons à tous ceux dont on vient de lire le catalogue, la profession de foi qu' il fit à son ordination, et qu' il envoya ensuite à Rome pour avoir le pallium. Quoique succincte, elle comprend tout ce qu' on peut exiger d' un métropolitain en pareil cas. Dom Marlot l' a fait entrer dans l' Histoire de notre prélat.
 67o On a dit qu' Hincmar se mêlait quelquefois de versification, et l' on a déjà indiqué les poésies de sa façon qui se trouvent jointes à ses écrits en prose. Outre celles-là, il y a encore quelques autres petites pièces de vers qui lui appartiennent. 1o L' épitaphe de saint Remi, en trente-deux vers élegiaques, qui se trouve dans Flodoard et dans Surius, à la suite de la Vie du même saint par notre prélat. 2o L' épitaphe de l' archevêque Tilpin. 3o La sienne propre, telle que nous l' avons donnée après l' avoir tirée de Flodoard. 4o Quelques vers héroïques et élégiaques pour orner l' autel de la Vierge, qu' il avait fait renouveler dans sa cathédrale. 5o Quelques autres vers, gravés près du tombeau de saint Remi. Toutes ces petites poésies ne se distinguent en rien des autres pièces de ce temps-là.
 
 
-[0033C] {#pl.125.0033c}
+[33C] {#pl.125.33c}
 68o Deux savants modernes, M. l' abbé le Beuf dans ses Dissertations et Eclaircissements sur l' Histoire de France, et Mgr. l' évêque de la Ravalière, dans un écrit imprimé dans le Mercure de décembre 1736, et dans deux lettres qui ont paru les années suivantes 1737 et 1738, soutiennent qu' Hincmar est auteur de la dernière partie des Annales dites des Saint-Bertin, c' est-à-dire de cette portion qui reprend l' histoire à l' année 861 et la conduit jusqu' à la fin de 882. Il faut avouer qu' ils ont assez bien réussi à y faire sentir le caractère et le génie de ce prélat; et nous souscririons volontiers à leur sentiment, si nous n' étions arrêtés par diverses difficultés qui méritent attention.
 
 
-[0033D] {#pl.125.0033d}
+[33D] {#pl.125.33d}
 L' on ne peut en effet attribuer à Hincmar cette suite d' Annales sans lui supposer deux vices horribles: une haine implacable contre de pieux évêques, qu' il aurait calomniés publiquement, et un amourpropre excessif, qui l' aurait porté à se louer soimême en décriant ses adversaires. Les preuves de ceci se tirent de l' écrit même en question. L' auteur affecte de le commencer par la mort de saint Prudence, évêque de Troyes, pour avoir occasion de le traduire comme un défenseur outré de l' hérésie dont on chargeait Gothescale, comme un prélat plein de fiel et d' animosité contre ses collègues dans l' épiscopat, enfin comme un auteur qui n' avait composé que des ouvrages remplis de contradictions et contraires à la foi commune de l' Eglise. Calomnies d' autant plus atroces qu' elles étaient moins fondées, et d' autant plus scandaleuses qu' elles tombaient plus directement sur un saint évêque déjà jugé par le souverain juge. De saint Prudence l' annaliste passe à Rothade, évêque de Soissons, qu' il représente comme le plus insensé des hommes, singularis amentiae; comme un autre Pharaon pour son endurcissement; en un mot, comme une bête féroce plutôt qu' un homme. Il est néanmoins constant, comme on l' a vu, que Rothade fut pleinement justifié à Rome sans qu' Hincmar, son accusateur et son juge, osât s' y présenter ni y envoyer personne pour soutenir ses accusations, et qu' il fut ensuite rétabli avec honneur dans son siége. Après ce début, qui fait horreur, l' annaliste est perpétuellement attentif à faire paraître Hincmar sur la scène et à exalter ses moindres actions. Il semble qu' il n' ait entrepris son ouvrage qu' à ce dessein.
 
 
-[0034A] {#pl.125.0034a}
+[34A] {#pl.125.34a}
 Ce n' est pas encore tout. Il est hors de contestation que ce qu' on lit sur l' année 882, et qui termine ces Annales, telles que les Duchesne les ont publiées, est de la même main que les articles précédents, sans qu' on y aperçoive le moindre indice d' addition faite après coup. Or il est constant que ce dernier article contient des événements qui n' arrivèrent qu' après la mort d' Hincmar. Telle est la protection singulière que Dieu accorda à la ville de Reims, en la préservant de la fureur des Normands, dont la crainte avait fait fuir Hincmar dans le lieu où il mourut; tel est l' avantage que le roi Carloman remporta sur ces barbares; telle est enfin leur retraite, après les conventions faites avec eux, et rapportées en détail par l' annaliste de Metz sur l' an 884.
 
 
-[0034B] {#pl.125.0034b}
+[34B] {#pl.125.34b}
 D' ailleurs l' auteur dont il s' agit, annonçant la fuite de notre archevêque à Epernai, parle de cette ville avec la même indifference qu' un autre continuateur des mêmes Annales parle de l' abbaye de Saint-Bertin, in quadam villa. Hincmar se serait-il ainsi exprimé en parlant d' un lieu où il fut quelque temps malade et où il mourut? Ajoutons une dernière réflexion qui appuie les précédentes. Est-il croyable qu' un homme qui se trouve obligé à fuir précipitamment, et déjà attaqué de la maladie dont il meurt, s' avise dans ces extrémités, où il a tant d' autres choses beaucoup plus importantes à faire, de marquer ces minuties dans des Annales, comme on les lit dans celles dont il est ici question?
 
 
-[0034C] {#pl.125.0034c}
+[34C] {#pl.125.34c}
 Voilà les difficultés qui nous paraissent suffisantes pour refuser à Hincmar cette portion d' ouvrage. Mais elles seront levées ces difficultés, et tout s' accordera, en attribuant l' écrit à quelqu' un de ses élèves et de ses plus zélés partisans, homme habile d' ailleurs et versé comme son maître dans le droit canon, qui aura entrepris et exécuté cette suite d' Annales de la manière qu' elle l' est pour faire sa cour à ce prélat, et qui n' en ayant pas tiré de son vivant ce qu' il en espérait, aura négligé ou même dédaigné d' y marquer sa mort.
 Casimir Oudin et Cave, d' après lui, ont voulu transporter à Hincmar l' honneur d' un petit poëme intitulé: De fonte vitae, et publié par le premier de ces deux savants. Mais cet écrit appartient à Audrade, chorévêque de Sens, à qui ils prétendent qu' Hincmar l' adressait.
 
 ### II.-- Scripta deperdita.
 
 
-[0034D] {#pl.125.0034d}
+[34D] {#pl.125.34d}
 § II.-- Scripta deperdita.
 En quelque quantité que soient les écrits qui nous restent d' Hincmar, ceux qu' on a négligé de nous conserver, ou qu' on n' a pas encore tirés de l' obscurité des bibliothèques, sont encore en plus grand nombre. C' est de quoi va convaincre l' énumération que nous allons faire de ceux de cette classe dont on a quelque connaissance.
 1o De tous ceux qu' il composa contre la doctrine de Gothescalc, nous n' avons point celui qu' il lui adressa à lui-même, au sujet de plusieurs passages des Pères, nommément de saint Prosper, qu' il n' entendait pas, comme le prétendait Hincmar, et que celui-ci lui expliquait à sa manière par d' autres passages de saint Augustin et d' autres Pères 5 . Outre cette discussion, l' auteur entreprenait d' y établir l' unité de prédestination à l' égard des bons seulement, et de montrer que Dieu ne fait que prévoir les méchants sans les prédestiner. Ces matières, traitées par un auteur aussi diffus que l' était Hincmar, devaient produire un grand volume.
 
 
-[0035A] {#pl.125.0035a}
+[35A] {#pl.125.35a}
 2o Notre prélat, voyant que malgré tous ses soins plusieurs prenaient le parti de Gothescalc, écrivit un traité aux reclus de son diocèse pour les précautionner contre sa doctrine. Ce fut vers la fin de l' an 849, ou au commencement de 850 qu' il y mit la main; et dès le mois de mars de cette dernière année, il l' envoya à Raban, archevêque de Mayence. Il y joignit les écrits qu' on avait dès lors publiés contre leurs sentiments: ceux de saint Prudence de Troyes, de Ratramne, et la plus ample profession de Gothescalc. Ce traité d' Hincmar aux reclus n' est point venu jusqu' à nous.
 3o Il nous manque aussi la lettre dont il l' accompagna, et qui paraît avoir été de quelque étendue 6 , pui qu' il l' employait en partie à rapporter des passages de plusieurs Pères touchant les mystère, de la Trinité et de la prédestination, sur lesquels il priait Raban de lui donner des éclaircissements. Raban y répondit par une autre fort longue lettre, qui a eu un sort plus heureux que celle d' Hincmar. Notre archevêque nous apprenait dans la sienne, entre autres choses, que Raban était alors le seul des disciples d' Alcuin qui fût au monde.
 
 
-[0035B] {#pl.125.0035b}
+[35B] {#pl.125.35b}
 4o On a aussi perdu plusieurs autres letres au sujet de Gothescalc et de a doctrine, qu' Hincmar avait écrites, tant au même Raban et Amolon, archevêque de Lyon, qu' à Rothade, êveque de Soissons et a saint Prudence de Troyes 7 . Il ne nous en reste que la notice succincte que nous en donne Flodoard, et ce qu' on en trouve dans la réfutation que saint Remi de Lyon fit de celle à Amolon, son prédécesseur.
 5o Outre les traités précédents et les lettres particulières, qui valaient des traités entiers, Hincmar composa un grand ouvrage, volumen ingens, divisé en trois livres et dédié à Charles le Chauve 8 . De cet ouvrage, dans lequel l' auteur traitait de la prédestination et du libre arbitre contre ses adversaires, nommément encore Ratramne, moine de Corbie, il ne nous reste que l' épître dédicatoire que Flodoard nous a conservce, et que le P. Sirmond a fait reimprimer à la tête de l' édition des Oeuvres d' Hincmar. Cette épître, jointe à celle par laquelle l' auteur adresse au même prince l' autre ouvrage qui nous reste sur le même sujet, nous apprend en quel temps et à quelle occasion fut compose celui dont il s' agit ici. Après le concile de Valence, en 855, Remi, archevêque de Lyon, qui y avait présidé, en porta les canons à l' empereur Lothaire, à qui la ville de Lyon obéissait. Il y joignit les dix-neuf articles de Jean Scot, condamnés dans ce concile, et les deux traités qu il avait faits, l' un contre les trois lettres, l' autre De la vérité de l' Ecriture, et pria Lothaire d' envoyer tous ces écrits à Charles le Chauve, son frère. Celuici, les ayant reçus à Verberie de la main d' Ebbon, évêque de Grenoble, que Lothaire en avait chargé avant de mourir, les remit à Hincmar au mois de septembre 856, lorsqu' ils étaient à Neaufle, maison de l' archevêque de Rouen. Ce fut donc pour y répondre, et pour réfuter aussi le traité de Ratramne sur la même matière, comme nous l' apprend Flodoard, que notre prélat entreprit l' ouvrage en question.
 
 
-[0035D] {#pl.125.0035d}
+[35D] {#pl.125.35d}
 La manière dont il l' exécuta, et qu' il l' explique lui-même, a fait juger a M. l' abbé Fleuri, cet historien si sage et si judicieux, qu' Hincmar y avait apporté plus d' artifice que de bonne foi 9 . Il prétend en effet n' avoir eu jusque-là aucune connaissance des dix-neuf articles de Jean Scot, et n' avoir pu même en découvrir l' auteur. On a VII cependant que ce fut lui-même, avec Pardule de Laon, qui engagea cet écrivain à prendre la plume, et que celni-ci leur dédia son ouvrage. Parlant des canons du concile de Valence, il les qualifie décrets synodaux, et les regarde comme l' oeuvre d' une assembl' ée d' archevêques et d' évêques distingués par leur mérite, oeuvre à laquelle Ebbon de Grenoble, contre qui il paraît irrité, et sur l' histoire duquel il s' étend un peu, avait eu la part principale. Néanmoins il se dissimule à lui-même que ces canonus soient réeliement du concile de Valence. C' est ce qui le porte à dire que, ne sacbant à qui il a affaire, il adresse sa réponse au roi Charles, qui lui avait remis les écrits qu' il entreprend de réfuter. Il avoue toutefois que ce concile avait condamné ses quatre articles de Quiercy; mais il se plaint qu' on ne les avait pas insérés dans le décret du concile, et qu' on l' avait condamné sans l' entendre.
 
 
-[0036A] {#pl.125.0036a}
+[36A] {#pl.125.36a}
 6o Hincmar traitait encore de la grâce et de la prédestination dans un poëme que Flodoard nous donne pour un excellent ouvrage, opus quoddam egregium. Il y discutait aussi ce qui regarde le mystère de l' Eucharistie, la vision de Dieu, l' origine de l' âme et la foi de la Trinité. Le poëme était intitulé: le Mets de Salomon, Ferculum Salomonis, et dédié au roi Charles le Chauve. L' auteur en ayant donné la lecture à Pardule, lui ecrivit ensuite pour le prier de lui en dire son sentiment, avant que de le présenter au prince. On y comptait quatre cent quarante-six vers élégiaques, sans y comprendre la préface, qui en contenait vingt-quatre. De tout cet ouvrage il ne nous reste que douze vers, rapportés par Durand, abbé de Troarn, et réimprimés parmi les fragments de notre prélat, qui y établit clairement les dogmes de la presence réelle et de la transsubstantiation. On a parlé plus haut de l' explication mystique qu' il donna de ce poëme, et qui termine le premier volume de ses Oeuvres.
 
 
-[0036C] {#pl.125.0036c}
+[36C] {#pl.125.36c}
 7o Outre le traité qui nous reste sur le Trina Deitas, et dont on a aussi parlé, Hincmar en composa encore un autre sur le même sujet 10 . Celui-ci était dédié à Charles le Chauve; mais on a négligé de nous le conserver.
 8o Parmi ceux qu' on nous a transmis, on a fait mention d' une lettre apologétique d' Hincmar au pape Nicolas Ier, pour justifier sa conduite. Il adressa encore au même pontife un autre écrit, que nous n' avons plus, et que nous ne connaissons que par Flodoard. Notre prélat y faisait sa profession de foi et son apologie contre l' erreur qu' il imputait à Gothescalc, et s' attachait à montrer que de là dépendait la conservation de la foi orthodoxe.
 9o Il ne faut pas confondre ces écrits apologétiques avec un autre qu' Hincmar composa apres le concile de Troyes, pour se justifier dés accusations dont on le chargeait auprès du Pape Jean VIII, sur ce qu' il rejetait l' autorité des décrétales 11 . Il y montrait, comme il l' avait déjà exposé dans ce concile, qu' il les recevait avec la discrétion convenable, c' est-à-dire autant qu' elles avaient été reçues et approuvées par les conciles. Il y discutait aussi ce qui s' était passé dans la grande affaire d' Hincmar de Laon; comment il avait été déposé et ensuite rétabli; comment Hédenulfe avait été ordonné en sa place et confirmé par le Pape. Hincmar, dans le même ouvrage, se justifiait encore de la calomnie dont on le chargeait auprès du même pape, comme s' il avait prétendu que la dignité du Pontife romain ne fût pas au-dessus de la sienne. A tout cela il joignait certains éclaircissements au sujet de Carloman, et d' autres divers objets qui avaient servi de prétexte à l' accuser. Il finissait ce grand ouvrage par déclarer qu' il lui serait aussi facile de se laver de toutes les autres calomnies dont on le couvrait; mais qu' il refusait de le faire, pour ne pas paraître repousser des injures par d' autres injures, persuadé qu' il y avait plus de gloire à mépriser ses calomniateurs qu' à les vaincre par ses réponses.
 
 
-[0037A] {#pl.125.0037a}
+[37A] {#pl.125.37a}
 10o Entre les six à sept lettres de notre archevêque au pape Léon IV qui sont perdues, il y' avait une consultation importante 12 . Elle roulait sur les chorévèques, qui s' émancipaient de conférer la confirmation, et qui, à la mort de l' évêque, faisaient toutes les autres fonctions épiscopales, ce qu' Hincmar regardait comme autant d' abus. Il parlait aussi au Pape, dans le même écrit, des clercs qu' Ebbon, son prédécesseur, avait ordonnés.
 11o Il adressa à Charles le Chauve un recueil où il avait réuni grand nombre d' autorités touchant les églises et les chapelles, pour l' opposer à ce que saint Prudence de Troyes avait établi à ce sujet 13 .
 
 
-[0037B] {#pl.125.0037b}
+[37B] {#pl.125.37b}
 12o Hincmar composa encore pour l' instruction du même prince un traité qu' il intitula Des douze abus. C' était un tissu des passages des Pères et des constitutions que les rois, ses prédécesseurs avaient publiées. Il avait soin de rappeler au prince dans cet écrit le souvenir des promesses qu' il avait faites avant la cérémonie de son sacre, tant aux grands du royaume qu' aux évêques. Nous avons parmi les ouvrages supposés à saint Cyprien et à saint Augustin, un traité qui porte le même titre. Mais ce n' est point assurément celui d' Hincmar. Outre qu' on n' y aperçoit point sa manière diffuse d' écrire, l' auteur n' y emploie que l' autorité des livres sacrés.
 13o Il nous reste, comme on l' a vu, plusieurs autres instructions que notre prélat avait faites en faveur des princes régnants. Mais on en a perdu quelques autres qui paraissent avoir été considérables, suivant l' idée qu' on nous en donne 14 . Nous n' avons point celle qu' il adressa à Charles le Chauve, où, après lui avoir appris ce que l' empereur Lothaire son frère faisait à Rome, et quand il reviendrait en France, il lui prescrivait la conduite qu' il devait tenir envers Dieu et à l' égard des hommes. Il y donnait aussi à la reine des avis salutaires, afin qu' elle engageât le prince, son époux, à mener une vie irréprochable et digne d' un roi.
 
 
-[0037C] {#pl.125.0037c}
+[37C] {#pl.125.37c}
 14o On n' a point non plus l' instruction qu' il fit pour Louis le Bègue, immédiatement après la mort de l' empereur Charles, son père, et qui est différente de celle dont nous avons parlé ailleurs 15 . Il y prescrivait à ce prince de quelle manière il devait se conduire pour bien commencer son règne, lui proposant les exemples de ses prédécesseurs, et lui donnant par articles des avis sur le bon gouvernement, le respect qu' il devait avoir pour l' Eglise, et sur divers autres points intéressants pour lui et pour l' Etat.
 15o Il nous manque encore une autre instruction d' Hincmar à Louis, fils et successeur de Louis le Bègue 16 . Il s' y agissait de la nature et constitution du conseil qu' un roi doit se former pour qu' il lui soit avantageux; de la manière d' exercer la justice et de rendre ses jugements; des avantages que produit l' observation des règles qu' il prescrivait à cette occasion, et des dommages qu' attire la négligence de les mettre en pratique.
 
 
-[0037D] {#pl.125.0037d}
+[37D] {#pl.125.37d}
 16o Parmi plusieurs lettres qu' Hincmar écrivit à Louis, roi de Germanie, il y en avait une qui méritait le titre de traité sur la manière de prier, et les qualités que doit avoir la prière 17 . Elle fut écrite en réponse à celle de ce prince, par laquelle il engageait Hincmar à prier et à faire prier par le plus de personnes qu' il lui serait possible, pour le repos de l' âme de l' empereur, son père, qui, lui étant apparu en songe, l' avait coujuré de le délivrer des peines qu' il souffrait.
 
 
-[0038A] {#pl.125.0038a}
+[38A] {#pl.125.38a}
 17o L' écrit qu' Hincmar fit sur le calcul, pour trouver le jour auquel on devait célébrer la fête de Pâques, mérite d' être remarqué 18 . Dans cet écrit, il faisait quelques observations sur le traité de même nature qu' avait composé l' abbé saint Adalhard.
 18o Hincmar écrivit quelques lettres à Eberard ou Evrard, comte de Frioul, entre lesquelles il y en avait une qui pouvait passer pour un traité de piété 19 . L' auteur, après avoir loué la conduite toute chrétienne de ce seigneur, y établissait la nénecessité d' avancer de vertu en vertu, afin de se roidir contre le penchant naturel qui conduit l' homme au vice. Il lui donnait pour principe de chercher à plaire à Dieu en toutes choses; de travailler à donner la paix à l' Eglise; de ne se pas contenter d' exhorter les princes, auprès de qui il avait du crédit, à pratiquer le bien, mais de les y pousser efficacement; de contribuer de son pouvoir à établir la tranquillité publique; de proteger les gens de bien; de résister aux méchants; de veiller avec soin sur lui-même, en pratiquant la tempérance, la justice et la piété chrétienne.
 
 
-[0038B] {#pl.125.0038b}
+[38B] {#pl.125.38b}
 19o On peut aussi regarder comme un autre traité de piété, ou une instruction chrétienne, la grande lettre que notre prélat écrivit à Roric, l' un des chefs des Normands, après qu' il se fut converti à la foi, et qu' il eut reçu le saint baptême 20 .
 20o Hincmar, à la prière de ses collegues dans l' épiscopat, avait fait aussi un traité sur le culte des images, tant celles du Sauveur que des saints 21 . L' epilogue de ce traité était en vers.
 21o Il en avait composé un autre 22 pour répondre à la question d' une certaine personne qui lui avait demandé pourquoi les baptisés qui ne sont ni prêtres ni diacres, et qui ont le malheur de tomber dans l' apostasie, reçoivent une secònde fois l' imposition des mains de l' évêque lorsqu' ils viennent à la pénitence.
 
 
-[0038C] {#pl.125.0038c}
+[38C] {#pl.125.38c}
 22o Outre ce qu' il disait des principaux mystères de notre rédemption, dans son poëme Ferculum Salomonis, il fit un écrit particulier, en prose, sur le même sujet, qu' il adressa à un archevêque de ses amis.
 23o Flodoard, qui entre dans un grand détail des écrits perdus de notre archevêque, ne fait aucune mention de celui qu' il adressa à l' Eglise de Ravenne 23 . Mais on sait d' ailleurs qu' il existait encore au XIc siècle, et qu' il était fort connu de Sigebert de Gemblours, qui en fait une mention particulière. L' écrit était pour répondre à la lettre que le clergé de cette Eglise avait écrite à Charles le Chauve touchant les habits des clercs, et que M. des Cordes a fait imprimer parmi les opuscules d' Hincmar.
 
 
-[0038D] {#pl.125.0038d}
+[38D] {#pl.125.38d}
 24o Pour abréger ce qui concerne les écrits perdus ou encore cachés de ce prélat, nous observerons, en général, que Flodoard, qui paraît les avoir eus tous sous les yeux, en fait une enumération où l' on en compte plus de quatre cents, parmi lesquels sont compris la plupart de ceux dont nous avons parlé dans cet article et plusieurs de l' article précédent. Encore cet écrivain a-t-il soin d' avertir qu' il en a omis plusieurs, comme on l' a pu remarquer dans le cataloque que nous avons donne de ceux qui nous restent. Il s' est particulièrement attaché à nous faire connaître les lettres d' Hincmar, qu' il regardait comme importantes. Elles l' étaient en effet pour la plupart, suivant l' idée qu' il nous en a laissée. Et si l' on pouvait réussir à les recouvrer, on y trouverait quantité de choses intéressantes pour l' histoire de ce temps-là, tant ecclésiastique que civile; pour la connaissance des coutumes et des usages alors observés, pour la discipline touchant la pénitence, les élections des évêques, la nomination aux cures, la présentation aux bénéfices, la forme des jugements ecclésiastiques, etc.
 
 
-[0039A] {#pl.125.0039a}
+[39A] {#pl.125.39a}
 On a, dans quelques-unes de celles qui nous restent, divers traits sur les devoirs des évêques; mais on en aurait bien davantage dans sept à huit de celles qui sont perdues. Telle est celle qu' il écrivit à Bertufle, archevêque de Trèves, au commencement de son épiscopat 24 , pour l' instruire de la manière de gouverner son diocèse et sa métropole. Telle est celle qu' il adressa à Hincmar de Laon, son propre neveu, aussitôt après son ordination, pour lui prescrire les règles d' un sage gouvernement. Il donnait aussi de salutaires avis, dans une autre lettre, à Ercanras, évêque de Châlons-sur-Marne, au sujet duquel on lui avait fait de fâcheux rapports. Celle à Guillebert, successeur du précédent, contenait aussi d' excellentes instructions pour un successeur des apôtres. La réponse qu' il fit à Wala ou Walon, évêque de Metz, qui lui avait demandé des avis sur la conduite d' un pasteur, paraît encore avoir été un écrit considérable sur le même sujet. Dans un autre, il entrait dans le détail de la conduite qu' un évêque doit tenir à l' égard des paroisses de la campagne 25 .
 
 ### III.-- De ingenio, eruditione, doctrina Hincmari atque de ejus scribendi modo.
 
 
-[0039B] {#pl.125.0039b}
+[39B] {#pl.125.39b}
 § III.-- De ingenio, eruditione, doctrina Hincmari atque de ejus scribendi modo.
 
 
-[0039C] {#pl.125.0039c}
+[39C] {#pl.125.39c}
 Ce qu' on a déjà dit d' Hincmar dans l' histoire de sa vie et le catalogue raisonné de ses écrits pourrait suffire pour faire connaître son génie. Mais on en aura une plus juste idée en rapprochant les uns des autres les divers traits qu' on n' en a donnés que séparément. Le lecteur y a pu observer un mélange de bonnes et de mauvaises qualités. C' est ce qui a fait dire au cardinal Bona qu' on aurait de la peine à définir ce qui a prévalu en lui, ou le bien ou le mal: dubio vitiorum ac virtutum temperamento. L' on ne peut en effet le bien connaître qu' en l' envisageant par ces deux faces. D' abord on aperçoit en lui un esprit vif, subtil, pénétrant, étendu, capable des plus grandes choses; une supériorité de connaissances, une régularité dans les moeurs, qui, jointes à l' éminence de sa dignité, le faisaient briller entre les autres prélats de son siècle et lui attiraient le respect des papes et des rois comme des autres. Mais on y découvre en même temps un caractère altier, inflexible, impérieux, rusé, partial, enveloppé, artificieux, entreprenant; une politique qui lui faisait adroitement mettre tout en usage pour venir à bout de ses desseins et de ses entreprises. On n' a point besoin d' autres preuves, pour asseoir ce jugement, que celles qu' on a déjà lues dans le cours de son histoire. C' est cette politique qui le portait à rejeter les décrétales, lorsqu' elles étaient contraires à ses vues, suivant le reproche qu' en faisait à ses confrères le pape Nicolas ler, et à les recevoir, lorsqu' elles lui étaient favorables.
 
 
-[0039D] {#pl.125.0039d}
+[39D] {#pl.125.39d}
 Loup de Ferrières, grand admirateur d' Hincmar, nous le représente (epist. 42) comme un prélat généreux, bienfaisant envers tout le monde; en qui la noblesse des sentiments allait de pair avec une éminente sagesse. C' était véritablement le caractère de cet archevêque à l' égard des personnes qu' il affectionnait; mais par rapport à celles qu' il ne goûtait pas, ou dont il croyait avoir reçu quelque sujet de mécontentement, il ne mettait de bornes à son indignation que par politique. Outre les divers exemples qu' on en a allégués, on peut encore produire celui de saint Prudence de Troyes. Assurément cet évêque était très-éloigné des erreurs de Jean Scot; et néanmoins Hincmar, qui n' était pas content de lui, ne craignait pas de le vouloir faire passer pour complice des excès de ce sophiste 26 .
 
 
-[0040A] {#pl.125.0040a}
+[40A] {#pl.125.40a}
 Une des excellentes qualités de notre archevêque, que tous les défauts ne sauraient jamais éclipser, fut sa fermeté à soutenir les droits de l' Eglise en général, et ceux de l' Eglise gallicane en particulier. C' est dans ces occasions qu' il ne savait point faire acception des personnes, et qu' il montrait qu' il ne craignait que Dieu seul. Entre plusieurs événements où il signala cette fermeté épiscopale, celui de l' intrusion d' Odacre dans le diocèse de Beauvais suffirait seul pour la faire voir avec tout son brillant. La cour persistait à appuyer l' intrus contre le jugement que les évêques en avaient porté en plein concile. Hincmar s' opposa toujours à cette injustice avec un zèle tout de feu, qui allait jusqu' à la disposition de verser son sang pour la défense de cette cause. De même l' impératrice Richilde ayant expulsé d' Aurigni l' abbesse légitime, pour favoriser l' intrusion d' une ambitieuse, notre prélat lui écrivit avec une vigueur à l' épreuve de tout.
 
 
-[0040B] {#pl.125.0040b}
+[40B] {#pl.125.40b}
 On a vu de quelle manière il faisait parler le roi Charles le Chauve dans les lettres qu' il écrivait aux papes, au nom de ce prince, lorsqu' il s' agissait de maintenir les droits de la royauté et les libertés de l' Eglise de France contre les prétentions de la cour de Rome. Hincmar ne parlait pas avec moins de vigueur dans ces mêmes rencontres, en écrivant en son propre nom. On en a des preuves non équivoques dans sa forte réponse au pape Adrien II, qui voulait l' engager à se séparer de la communion du roi Charles son souverain. Cette vigueur apostolique paraît encore dans tout son jour dans la lettre au même pape contre les fréquentes appellations au Saint-Siége, et dans le traité en faveur des droits des métropolitains contre le privilége que Rome avait accordé à Ansegise, archevêque de Sens 27 . Cette même vigueur, qui se trouvait soutenue dans Hincmar par l' autorité qu' il avait acquise en France, par son habileté dans le droit canonique et par son ancienneté dans l' épiscopat, lui attira la disgrâce de la cour romaine, qui s' en prenait à lui de toutes les résolutions vigoureuses que les évêques de France formaient dans leurs conciles contre les rescrits de Rome qu' ils n' approuvaient pas. C' est peut-être de la même source qu' étaient venues en partie les dispositions peu favorables du pape Nicolas pour notre archevéque, et dont quelques écrivains romains, nommément le cardinal Baronius, ont hérité en ces derniers temps.
 
 
-[0040D] {#pl.125.0040d}
+[40D] {#pl.125.40d}
 Hincmar savait beaucoup, mais il s' en faut bien que son savoir fût universel. L' Ecriture paraît lui avoir été très-familière; et il la cite fréquemment et sans gêne dans ses ouvrages. Mais il n' en avait point approfondi les mystères et ne la possédait que par mémoire. C' est ce que montre sa manière de l' appliquer: ce qu' il fait à sa fantaisie, sans justesse, et souvent contre le sens naturel du texte sacré. Il avait lu la plupart des Pères, et fait un assez fréquent usage de leur autorité 28 ; mais il n' avait point étudié ou n' avait pu goûter les sentiments de saint Augustin ni ceux des autres Pères qui pensent comme ce saint docteur.
 
 
-[0041A] {#pl.125.0041a}
+[41A] {#pl.125.41a}
 La science favorite et dominante de notre prélat était celle de la discipline de l' Eglise, qu' il avait puisée dans les canons et les autres écrits des conciles, par une étude sérieuse et journaliere. Il se portait volontiers à écrire sur cette sorte de matières, qui font l' objet de la plupart de ses ouvrages, et avait peine à finir lorsqu' il en traitait: tant il était plein de belles connaissances qu' il avait acquises par cette étude. Il a effectivement réussi à faire entrer dans ses écrits une infinité d' excellentes règles et d' autorités sur le gouvernement de l' Eglise 29 . Il n' est point d' anciens auteurs où l' on en trouve un aussi grand nombre, si bien établies, et dans lequel on puisse apprendre plus de droit ecclésiastique. Hincmar fit aussi usage de son érudition pour écrire sur des sujets de morale et de piété. Témoin les instructions multipliées qu' il fit pour plusieurs têtes couronnées, pour des archevêques, des évêques; et l' on peut dire, qu' il n' y réussit pas mal pour le temps où il écrivait.
 
 
-[0041B] {#pl.125.0041b}
+[41B] {#pl.125.41b}
 Il est toutefois surprenant de voir qu' un prélat qui savait tant de bonnes choses, et qui était aussi occupé, se soit amusé à traiter sérieusement des questions assez inutiles. Nous entendons parler de ce qu' il a écrit sur les épreuves par l' eau froide et l' eau chaude. Il ne l' est pas moins de le voir donner dans des mysticités insipides et des visions dont quelquesunes sentent la fable la plus grossière. Tels sont, d' une part, les écrits qu' il fit pour expliquer son Ferculum Salomonis, et la qualification de mystique qu' il avait donnée au concile de Nicée. Telle est, de l' autre, la fable de la damnation de Charles Martel en corps et en âme.
 On a par là des preuves que l' érudition d' Hincmar était sans goût. Elle avait encore tous les autres défauts fauts de celle de son siècle. Elle était brute, sans choix, sans critique. La plupart de ses ouvrages sont des amas, des compilations d' autorités sans ordre, sans arrangement, où, à force de vouloir faire montre d' une grande mémoire, il a laissé peu de marques de jugement et de justesse d' esprit. Il fait voir son ignorance dans la critique, non-seulement en attribuant à saint Augustin le fameux Hypognosticon, à saint Jérôme l' écrit sur l' Endurcissement de Pharaon, et un sermon sur l' assomption de la sainte Vierge en corps et en âme, mais aussi en rejetant comme apocryphes les écrits de saint Fulgence, sur ce qu' il supposait qu' ils avaient été déclarés tels par le décret du pape Gelase, qui précéda de plusieurs années l' origine des ouvrages de ce Père. Nous taisons les autres traits de meme genre que nous avons rapportés ailleurs, pour parler de ce qui regarde les fausses Décrétales. Hincmar savait qu' elles étaient d' une date fort récente, et inconnues aux siècles qui l' avaient précédé. Cependant il ne put jamais en démêler la supposition, quoiqu' il la sentît fort bien. Il aurait fallu examiner si elles étaient véritablement des anciens papes à qui l' on a prétendu en faire honneur. Mais comme il ignorait les règles de la critique, il ne put entrer dans cette discussion.
 
 
-[0041D] {#pl.125.0041d}
+[41D] {#pl.125.41d}
 Ce défaut de critique lui ayant fait confondre les bons et les mauvais auteurs, il se fit, sur ce plan défectueux, un système de religion qui ne pouvait être exact. On a vu de quelle sorte les conciles et les théologiens de son temps relevèrent les opinions qu' il avait embrassées sur la grâce, la prédestination et le libre arbitre. Quoique cependant il ait beaucoup donné à celui-ci dans ses écrits, il ne laisse pas d' y reconnaître la nécessité d' une grâce prévenante, d' une grâce qui donne le vouloir et le faire, suivant le bon plaisir de Dieu. Mais il ne se contente pas d' enseigner que le libre arbitre a part au bon usage de cette grâce, il met de niveau ces deux agents. C' est peut-être un des motifs qui lui faisaient rejeter les écrits de saint Fulgence et qui l' empêchaient de goûter ceux de saint Augustin, qu' il cite néanmoins souvent, sans l' entendre.
 
 
-[0042A] {#pl.125.0042a}
+[42A] {#pl.125.42a}
 Hincmar au reste paraît avoir pensé sainement sur les autres dogmes de la foi catholique. Il a peu écrit sur ces matières, dont il n' avait pas fait une étude assez sérieuse. Le peu qui nous reste de son Ferculum Salomonis, où il en traitait quelques-unes, montre qu' il y établissait clairement la présence réelle et la transsubstantiation de l' Eucharistie. On voit par quelques autres de ses écrits qu' il avait une juste idée de la nature de l' âme et de la royauté, au-dessus de laquelle il ne met que Dieu seul. Il est vrai qu' en cet endroit il semble avancer une opinion peu exacte, à l' égard d' un roi qui ne ferait pas son devoir.
 
 
-[0042B] {#pl.125.0042b}
+[42B] {#pl.125.42b}
 Les principes qu' il pose pour régler les moeurs dans diverses instructions qu' on a de lui, tendent à établir une morale évangélique et une piété aussi solide qu' éclairée. Ce qu' il a écrit sur la discipline est en tout conforme aux canons, dont il avait une connaissance particulière, comme en ayant fait le principal objet de son étude. En lisant ses ouvrages sur ce sujet, on s' aperçoit sans peine qu' il n' a pas tenu à lui qu' on eût observé en son temps les règles de l' Eglise sur la pénitence, l' administration des autres sacrements, les élections, les ordinations des ministres de l' autel, la forme des jugements ecclésiastiques, etc. De même, on découvre beaucoup de lumière et de sagesse dans ses réponses aux consultations de ceux qui s' adressaient à lui. Que s' il n' a pas toujours suivi lui-même, dans sa propre cause, ce qu' il prescrit aux autres, c' est une erreur de fait, qui ne doit pas tirer à conséquence.
 
 
-[0042C] {#pl.125.0042c}
+[42C] {#pl.125.42c}
 Il y a de la clarté et quelque netteté dans sa manière d' écrire, mais elle est diffuse à l' excès, et l' on n' y trouve ni élégance ni politesse. Aussi remarquet-on 30 qu' elle est plus propre pour des mémoires et des instructions que pour des ouvrages de doctrine et d' éloquence;. Elle ne convient point non plus au genre historique; et la longue légende qu' Hincmar nous a laissée de sa façon sur saint Remi annonce à tous ceux qui la lisent que son auteur n' avait ni goût, ni génie, ni talent pour écrire l' histoire, quelque habile qu' il fût d' ailleurs. Les autres caractères de sa manière d' écrire se font connaître par la diversité de ses ouvrages. Ceux qu' il a faits dans sa propre cause laissent apercevoir des traits de subtilité et une certaine adresse pour tourner à son avantage les autorités qu' il emploie. On voit d' un autre côté, dans ceux qu' il a composés contre ses adversaires, un style véhément, plein d' aigreur, d' amertume et souvent d' invectives. En d' autres termes lorsqu' il s' agit de se faire craindre, de faire valoir son crédit, de soutenir ses droits et les prérogatives de sa dignité, il parle d' un ton haut, fier, impérieux. Au contraire, y a-t-il queique sujet de craindre pour lui-même, il rabaisse son ton, prend un air de timidité et quelquefois rampant. C' est ce qu' on peut remarquer dans la plupart de ses lettres aux Papes, et dans celles adressées à l' archevêque Egilon.
 
 ### IV.-- De Hincmari Operum editionibus.
 
 
-[0042D] {#pl.125.0042d}
+[42D] {#pl.125.42d}
 § IV.-- De Hincmari Operum editionibus.
 Jusqu' en l' année 1602 il n' avait rien paru dans le public des ouvrages d' Hincmar que ce qu' en rapporte Flodoard au troisième livre de son Histoire de Reims 31 . Alors Jean Buséc, jésuite, en publia neuf opuscules avec d' autres anciens monuments et ces notes de sa facon. Ce recueil, qui est in-4o, fut imprimé à Mayence chez Jean Albin. Les écrits d' Hincmar qu' il contient sont les mêmes que les opuscules 10, 11, 14, 15, 16, 44, 47, avec les deux suivants de la dernière édition, dont on va rendre compte.
 
 
-[0043A] {#pl.125.0043a}
+[43A] {#pl.125.43a}
 Au bout de treize ans, Jean des Cordes, chanoine de la cathédrate de Limoges, en ayant recouvré environ vingt autres opuscules, tant parmi les manuscrits de la bibliotheque de M. de Thou que par le moyen de François Pithou, son ami, les mit au jour en un volume in-4o qui parut à Paris chez Nivelle, en 1615. L' éditeur y avait fait entrer plusieurs autres pièces étrangègres d' anciens auteurs, entre lesquelles nous nous contenterons de marquer la lettre d' Otfride à Liutbert, archevêque de Mayence, le Dialogue sur l' état de l' Eglise, le traité de Jessé d' Amiens sur le Baptême, la Constitution de Riculfe de Soissons, et plusieurs lettres du pape Nicolas I.
 Les principaux écrits de notre archevêque recueillis dans ce volume sont le grand ouvrage divisé en 55 capitules contre Hincmar de Laon; le traité sur le divorce du roi Lothaire et de la reine Thietberge; la reponse à la consultation de Gonthier de Cologne; plusieurs lettres aux papes Nicolas et Adrien, tant au nom d' Hincmar qu' au nom de Charles le Chauve. Il semble qu' il eût été du dessein de l' éditeur de joindre aux écrits nouvellement découverts de notre prélat ceux que Busée avait déjà donnés; mais c' est ce qu' il n' a pas fait. Il n' a point non plus jugé à propos d' y faire des notes, de peur, dit-il dans son épître dédicatoire à M. de Thou, de prévenir le jugement de ses lecteurs. Seulement il a mis à la tête de son édition les passages d' Hincmar cités par Yve de Chartres et Gratien dans son Décret, avec un extrait de l' histoire de Trèves, qui concerne le divorce de Lothaire.
 
 
-[0043B] {#pl.125.0043b}
+[43B] {#pl.125.43b}
 Le P. Sirmond, faisant ensuite des recherches pour son édition des Conciles des Gaules, recouvra d' autres écrits d' Hincmar, qu' il fit entrer en partie dans les Actes des conciles auxquels ils appartiennent, et qu' il a renvoyés en partie à la fin de son troisième volume. Mais en ayant encore découvert depuis un plus grand nombre, il forma le dessein de les joindre à ceux qu avaient déjà été imprimés et d' en donner une édition entière. C' est ce qu' il exécuta en deux volumes in-fol., qui parurent à Paris chez Sébastien Cramoisy, l' an 1645. Cette édition nous a servi de guide dans le catalogue raisonné que nous avons fait des écrits d' Hincmar; et l' on en a par là une juste idée. Nous ajouterons seulement que le P. Sirmond, ainsi que le précédent éditeur, a laissé sans aucunes notes le texte de son auteur, se bornant à mettre à la tête un très-court avertissement avec un abrégé chronologique qui indique à peu près le temps auquel chaque ouvrage qu' il publie a été composé. On a observé plus haut que le P. Sirmond n' a pas jugé à propos de donner place dans son édition à ce que Surius avait déjà fait imprimer d' Hincmar touchant saint Remi, evêque de Reims, et saint Denis de Paris. Il a refusé le même honneur à quelques lettres de notre prélat sur l' élection et l' ordination de divers évêques, quoiqu' il les eût insérées dans sa dissertation sur le même sujet, et que M. des Cordes les eût placées dans son édition.
 
 
-[0044B] {#pl.125.0044b}
+[44B] {#pl.125.44b}
 Depuis celle du P. Sirmond, le P. Cellot, son confrère, découvrit de son côté quelques écrits de notre archevêque qui avaient échappé aux recherches des éditeurs précédents, et les publia en 1658 avec les Actes du concile de Douzi. Les PP. Cossart et Labbe en trouvèrent encore depuis, et les firent entrer dans le huitième volume de leur recueil général des Conciles, comme nous l' avons déjà remarqué en un autre lieu. Duchesne a aussi inséré quelques opuscules choisis d' Hincmar au second volume de ses Historiens Français.
 
 
-[125] {#pl.125.125}
+[125] {#pl.125.125.2}
 Boll. 20 Feb. p. 213 215. Turrien et quelques autres auteurs citent sous le nom d' Hincmar un traité des Conciles, qui ne paraît autre que les chapitres 20, 21 et les quatre suivants de l' ouvrage des 55 capitules. Mor., de Sacr. poen., l. VIII, c. 25, n. 45. Mabill., Annal. tom. I, p. 59-62. Flodoard., lib. III, cap. 28. Flodoard., ibid., cap. 21. Id. ibid. Id. ibid., cap. 15. Flodoard., ibid. Flodoard., ibid., cap. 15. Id. ibid., cap. 21. Id. ibid., cap. 10. Id. ibid., cap. 18. Id. ibid. Id. ibid., cap. 19. Id. ibid. Id. ibid., cap. 20. Id. ibid., cap. 23. Id. ibid., cap. 26. Id. ibid. Id. ibid., cap. 29. Id. ibid. Mabill., Annal. tom. I, pag. 65. Flodoard., lib. III, cap. 21. Flodoard., ibid., cap. 22, 23. Vide librum de Praedest., cap. 31, pag. 231, 232. Marca., Conc. l. IV, c. 6, 12. Mab., An. l. XXXVIII, n. 62. Dupin., Hist. eccl., IXe siècle. Dupin., ibid. Bibl. Teller., pag. 26.

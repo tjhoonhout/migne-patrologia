@@ -1,17 +1,17 @@
 ---
-id: pg.086.2925
-sigla: pg.86.theodore-of-scythopolis-theodorus-scythopolitanus-episcopus
+id: pg.086.2925.grc
+work: pg.086.2925
 title: "Theodore of Scythopolis (Theodorus, Scythopolitanus Episcopus)"
-work: "Theodore of Scythopolis (Theodorus, Scythopolitanus Episcopus)"
 creator: "Theodore of Scythopolis"
 language: grc
 original-language: yes
-authority-type: patristic
-volume: "PG 86"
+authority-type: father
+edition: "PG 86"
 columns: "229–231"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Graeca (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pg/2925.xml)"
 status: current
-anchors: "sigla.reference — {#pg.86.colN}"
+anchors: "migne-column — {#pg.86.colN}"
 ---
 
 # Theodore of Scythopolis (Theodorus, Scythopolitanus Episcopus)
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pg.86.colN}"
 **Author**: Theodore of Scythopolis  
 **Series**: PG 86  
 **Columns**: 229–231  
-
 [229] {#pg.86.229}
 
 

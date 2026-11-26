@@ -1,47 +1,46 @@
 ---
-id: pl.095.3271
-sigla: pl.95.admonition-to-the-reader-on-paul-the-deacon
+id: pl.095.3271.la
+work: pl.095.3271
 title: "Admonition to the Reader on Paul the Deacon"
-work: "Admonition to the Reader on Paul the Deacon"
 creator: "Orazio Bianchi"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 95"
-columns: "95–0424C"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 95"
+columns: "95–424C"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3271.xml)"
 status: current
-anchors: "sigla.reference — {#pl.95.colN}"
+anchors: "migne-column — {#pl.95.colN}"
 ---
 
 # Admonition to the Reader on Paul the Deacon
 
 **Author**: Orazio Bianchi  
 **Series**: PL 95  
-**Columns**: 95–0424C  
-
+**Columns**: 95–424C  
 [95] {#pl.95.95}
 Monitum
 HORATII BLANCI ROMANI AD LECTOREM MONITUM.
 Cum nova Pauli Diaconi Editio collectioni huic, quae doctissimum Muratorium auctorem habet, ex praeposita ratione temporum accedere deberet, idque mihi oneris a Palatinis nostris impositum esset, ut meam in viros doctrina et sortis praestantia eximios, mihique multis nominibus beneficentissimos, observantiam et obsequium, atque in opere ipso diligentiam pro viribus ostenderem, cogitare coepi quodnam celebrati auctoris exemplum inter vulgata seligerem; plura enim circumferuntur non leviter inter se discordantia, ut ea simul conferenti patebit. Erat animus castigatiorem quoad fieri posset Editionem praebere, quodque in recudendis aliis auctoribus curavimus, id maxime in Paulo Warnefridi praestare; homo quippe nationis Langobardicae res amplissimi hujus olim regni ab adventu gentis in Italiam, unicus illitterati aevi scriptor, non inelegans pro temporum infelicitate, servavit, ita ut eodem amisso, maxima in Italica historia lacuna fieret, et inclytae huic Urbi jactura, quae ad regiae sedis majestatem elevata per universam ferme Italiam late dominabatur, et veteri labente Romano imperio, Gothorumque avulsa fortuna, Italicae potentiae decorem in se accepit, atque firmavit. Et sane si Paulum nostrum auferas, quae tenebrae in Langobardici regni rebus non inducentur, quantusque orbi decor non effluxerit, tacentibus caeteris pene scriptoribus omnibus, et verbum unum aut alterum vix ad alia properando pronuntiantibus? Quae demum juri nostro caligo induceretur, si feudorum leges a Langobardicis deductae, atque in hanc diem servatae Pauliana lectione minime juvarentur? His igitur de causis expetebat accuratiorem diligentiam Paulus, eamque ut pro viribus adhiberem, Friderici Lindenbrogii exemplum comparavi typis Plantinianis vulgatum, gratiasque iterum rependo viro doctissimo D. Joanni Gaspari Berrettae Cassinensi monacho, qui libri hujus diu frustra quaesiti usum praebuit, cum Ambrosianum alterum parem loco movere religio sit; atque Lindenbrogianam Editionem ob id potissimum caeteris praetuli, quod magni nominis vir, et antiquitatum peritia laudatissimus, manuscriptorum Codicum ope varias addidit lectiones, ac eruditissimis notis illustravit, nomine suo per initiales tantum litteras designato, quod Angelum a Nuce Cassinensem abbatem in suis notis ad Leonem Ostiensem in errorem traxerat, cum hanc a se probatam Editionem Bonaventurae Vulcanio tribuat, quae reddenda est auctori suo Lindenbrogio. Acceptiorem praeterea futuram fore litteratis viris putavi, si ex nova mea collatione cum aliis veteribus Codicibus genuina lectio cognosceretur; quamobrem doctiss. Josephi Antonii Saxii Ambrosianae bibliothecae praefecti beneficio vetus ms. Exemplum optimae notae adhibui post Historiam Miscellam eodem uno tomo alligatum, ejusque specimen characteris in sequenti tabula incisum volui ad probandam antiqui Codicis fidem. Occurrit praeterea Codex alter cum forte in Modoetiensis basilicae archivo comes Donatus Sylva doctissimus, et ego, inter fragmenta chartarum, adnitente humanissimo canonico Brenno vetera monumenta investigaremus ad Langobardos nostros pertinentia; sed refugit animus infelicem fortunam, perditamque operam, ac veterum vel calamitatem, vel negligentiam. Occurrit, inquam, inter plures mss. Codices ibidem servatos Historia Pauli nostri caeteris auctior in iis quae ad eamdem basilicam spectant, quaeque in Ascensiana Editione paucis variantibus leguntur, ut suo loco notavi; hujus etiam specimen dedi sequenti tabula, sed certiorem fortasse notam alteram aevi ejus, in quo scriptus est Codex ille, quis mecum arguet a sequenti clausula, quam idem librarius una characterum forma, et continenti serie, inter Italiae descriptionem circa finem lib. II, loco satis incongruo, inseruit, fol. ms. 23. Haec ibi leguntur.
 
 
-[0422D] {#pl.95.0422d}
+[422D] {#pl.95.422d}
 « Regnante Ottone Minore imperatore mense Augusti totum apparuit stella cometis percurrente indictione III. In ipso anno hoc fuit XIII Kal. Februarii. Luna amisit lumen suum quasi hora una. et terremotus factus est magnus. juxta gallorum cantus. pro indictione IIII.
 
 
-[0423A] {#pl.95.0423a}
+[423A] {#pl.95.423a}
 « Item regnante Ottone imperatore genitor super et scripti Ottonis Minoris pro indictione XIIII. Hoc fuit pridie Kal. Novembris apparuit signum in coelo. visa sunt veraciter ad partem sententrionis circa gallorum cantus coelum claruit sicut aurora. In ipsa claritate columna candida nimis apparuit erecta a terra. capud ejus usque ad sententrionale stellam. ex utraque parte ejus coelum flamineum erat sicut ignis et illic apparuerunt nebulae sulphureae tenebrosae plenae imbribus. Visa sunt hec omnia quasi fere hora quarta. »
 Cumque tertia indictio semel tantum in annos imperii Ottonis Minoris inciderit; is enim, etsi duplicem epochen habeat, longiorem non ultra protraxit quam ad annum imperii 16, quo post infelicem cum Graecis pugnam dum occupandae Transtyberinae Italiae inhiaret, postliminio reversus Romae occubuit anno Christi 983, ut accuratiores historici notant, hinc indictio tertia 975 anno est assignanda, quo stella cometes apparuit, et sequenti 976, quo lunaris eclypsis, et terraemotus factus est, indictio quarta; eosque duos continuos annos nostra numerandi ratione distinctos bene amanuensis iste, quisquis fuerit, unum tantum asserit; suis quippe temporibus non a Nativitate, sed ab Incarnatione annorum periodus deducebatur, eaque de causa Februarius mensis quartae indictionis in eodem anno recensetur quo tertia effluxerit indictio. Caeterum eclypsin hanc, terraemotum, atque alia phaenomena eo libentius notavi, quod nulla in ejus aevi scriptoribus hactenus mihi occurrerit mentio, atque inde asserere posse crediderim Codicem hunc Modoetiensem sub Ottone Minore scriptum fuisse; congruit enim ipsa characterum forma, ut periti cognoscent, frequensque apud veteres erat usus insigniores suorum temporum res per istas clausulas memoriae tradere, ac aliorum libris inserere, quod Mabillonius, aliique plures animadverterunt. Sed ad Pauli editionem redeo.
 
 
-[0423C] {#pl.95.0423c}
+[423C] {#pl.95.423c}
 Servato Lindenbrogiano textu, variantes ab ipso vulgatas lectiones, et meas utriusque laudati Codicis in calce adjeci, signatis initialibus litteris, nempe A. M., et L. quibus Ambrosianus, Modoetiensis, et Lindenbrogianus Codex suo quisque loco notatur cum vel minimum a praeposito exemplo discordet; placet enim eruditis viris religiosa isthaec diligentia, qua saepe vitiati auctorum loci, puritati suae restituantur; nec piguit assiduae tot aliorum scriptorum lectioni laborem hunc improbum addere, in quo adjutorem habui accuratissimum Philippum Argelatum nostrum, ut amplior tibi, lector humanissime, supellex foret, ac judicio tuo Pauli mentem in ipsa Exemplarium copia commodius investigare posses, Ambrosiani praesertim Codicis ope, qui altero antiquior ad illius tempora propius accedit, et multis in locis peculiarem habet lectionem, ut plurimum castigatiorem. Apposui praeterea Lindenbrogii notas, quibus vir eruditissimus plura in auctore nostro ex Graeca et Latina penitiori antiquitate illustravit ornavitque concinnitate maxima, et doctrina, cumque in iis perlegendis animadverterim laudatissimum virum ab iis quae ad historiam pertinent non libenter abstinuisse, quod et in epistola sua manifeste profitetur, id mihi laboris tribui suscipiendum: temere quidem, si cum viro editorum operum fama clarissimo nullius ego nominis in scenam venire cogitassem occasione affectata, sed ipso propemodum alliciente, ac opportunitate congrua, illius Manibus morem potius gessisse mihi videor, quod unice optavi. Noverat enim oculatissimus Lindenbrogius non uno in loco Paulum nostrum a veritate aberrare, in iis praecipue, quae suam aetatem praecesserant, vel temporum ordinem non satis indicasse, imo aliquoties manifesto praevertisse. Praeterea cum triplicem historiam unico filo Paulus duxerit, Graecam, Francicam, et Langobardicam, quod plurimae potentissimas has inter nationes res intercesserint, singulas non semper caeteris respondentes ita contexuit, quin erroris notetur; quae causa fuit ut severiores critici in eum acerbius insurrexerint. Verum aequioribus ingeniis jamdiu persuasum historiam hanc plurimi faciendam, si quae ab impuris fortasse fontibus bausta expurgentur. Id equidem optaverat Lindenbrogius, et observationibus suis celebratissimi viri data occasione praestiterunt, Baronius praesertim sacrae princeps historiae, cum Langobardicorum temporum seriem ex instituto suo percurreret. Id ego iterum tanti viri facem secutus perpetuis notis absolvendum tentavi, ut lectoribus praesto essent in ipsa Pauli lectione argumenta, quibus narratarum ab eo rerum ordo vel corrigatur, vel explicetur.
 
 
-[0424B] {#pl.95.0424b}
+[424B] {#pl.95.424b}
 Animum ad hanc operam dedit praestantissimorum virorum auctoritas, excellentiss. nempe comitis Caroli Archinti, et marchionis Theodori Alexandri Trivultii, qui ex doctrina peritiaque sua, non ex tenuitate mea rem aestimantes, ita me monitis et eruditionis copia frequenti apud eos de re litteraria sermone pene obstrinxerunt, ut jam erubescerem ab eorum sententia declinare, veritus ne desidiae tribueretur mea longior excusatio. Satius itaque duxi patronorum meorum arbitrio vinci, arreptoque calamo, id primum curae fuit, ut Langobardicorum regum chronologiam ab ipso Alboini adventu in Italiam, anno scilicet 368 usque ad Liutprandi obitum, quo Paulus historiam absolvit ita disponerem, ut singulorum regum anni quos noster enumerat loco suo serie continua notarentur, in quo plurimum ab eruditis viris laboratum est. Ad eos ipse investigandos non alias volui conjecturas, quam quae ab ejusdem aevi scriptoris testimoniis deducerentur, si forte occurrerent, vel ex datis regiorum diplomatum, atque utinam uberior eorum copia in vulgus prodiret, ut certiorem chronologiae rationem inire possemus cum ex hactenus vulgatis nonnulla sint in numeralibus notis vel temporum injuria, vel negligentia librariorum vitiata. Hoc ipse conatu, quandoque a recentiorum historicorum chronologia discessi, potissimum Sigonii; sed argumenta subjunxi, quibus aliorum auctoritati minime deferendum putavi. Non absimili ratione per ducum Langobardicorum aetates excurri, Camilli Peregrinii, aliorumque hujus notae virorum, sententias recensendo.
 
 
-[0424C] {#pl.95.0424c}
+[424C] {#pl.95.424c}
 In iis vero locis quibus noster veterum aliorum testimoniis fulcitur pari modo notavi, ut major homini fides accederet, et celebrem controversiam de origine gentis Langobardicae in ipso Historiae initio consulto repetii ex doctissimis viris Cluverio et Grotio: rem enim erutidione sua ita exegerunt, ut vix novi aliquid afferri possit, proderitque in ipso historiae vestibulo altius fontem repetere. His ego, lector humanissime, tuam inire gratiam putavi, et si probes gaudium, si errorem notes, lucrum a castigatione tua obveniet. Id postremo te monitum volo in hac Editione nostra, ut in aliis Lindenbrogii et Grotii, summam capitum non bene suis locis appositam. Caput enim 48 in superiori 47 initium habet ab iis verbis Apud Beneventum, etc., quo summa ejusdem retrahenda esset; ne tamen variam ab Editis capitum divisionem daremus, atque ita majus incommodum oriretur, errorem dissimulavimus. Vale.

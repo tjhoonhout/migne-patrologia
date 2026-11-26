@@ -1,17 +1,17 @@
 ---
-id: pl.172.5837
-sigla: pl.172.little-book-of-eight-questions
+id: pl.172.5837.la
+work: pl.172.5837
 title: "Little book of eight questions"
-work: "Little book of eight questions"
 creator: "Honorius of Autun"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 172"
+authority-type: father
+edition: "PL 172"
 columns: "172–1192B"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5837.xml)"
 status: current
-anchors: "sigla.reference — {#pl.172.colN}"
+anchors: "migne-column — {#pl.172.colN}"
 ---
 
 # Little book of eight questions
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.172.colN}"
 **Author**: Honorius of Autun  
 **Series**: PL 172  
 **Columns**: 172–1192B  
-
 [172] {#pl.172.172}
 Libellus VIII quaestionum
 LIBELLUS OCTO QUAESTIONUM DE ANGELIS ET HOMINE.(Eruit ex cod. ms. inclytae carthusiae Gemnicensis ven. D. P. Leopoldus Wydemann, ejusdem loci bibliothecarius; edidit R. P. Bern. PEZIUS Thes. Anecdot. t. II, p. I, col. 213.)

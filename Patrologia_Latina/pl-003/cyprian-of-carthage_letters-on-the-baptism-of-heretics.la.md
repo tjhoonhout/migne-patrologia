@@ -1,17 +1,17 @@
 ---
-id: pl.003.3763
-sigla: pl.3.letters-on-the-baptism-of-heretics
+id: pl.003.3763.la
+work: pl.003.3763
 title: "Letters on the baptism of heretics"
-work: "Letters on the baptism of heretics"
 creator: "Cyprian of Carthage"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 3"
+authority-type: father
+edition: "PL 3"
 columns: "3–1177A"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3763.xml)"
 status: current
-anchors: "sigla.reference — {#pl.3.colN}"
+anchors: "migne-column — {#pl.3.colN}"
 ---
 
 # Letters on the baptism of heretics
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.3.colN}"
 **Author**: Cyprian of Carthage  
 **Series**: PL 3  
 **Columns**: 3–1177A  
-
 [3] {#pl.3.3}
 Epistolae de baptismate haereticorum
 EPISTOLAE DE BAPTISMATE HAERETICORUM.
@@ -421,7 +420,7 @@ Primus. Ipse Cyprianus epist. 71, ad Quintum et alibi Agrippinum, decessorem suu
 Novati. More suo Eusebius hic Novati, loco Novatiani, nomen substituit. In eo, quod antecedit, viro erudito non videtur Eusebius Dionysii mentem satis feliciter assecutus; cum pro mollito jam persecutionis furore, melius sedata jam schismatis procella dixisset. Ex hoc autem loco intelligere est, in fragmento subnexo non eas narrari turbas sedatas, quas in Oriente novissime excitarat baptismi haereticorum causa, sed eas, quas aliquanto ante Novatiani factio invexerat. Non male tamen Eusebius epistolam ipsam de Baptismo haereticorum scriptam notavit: quia nimirum in prima et praecipua ejus parte de hoc argumento, ut ipse Dionysius in epistola ad Xystum meminit, multa edisseruerat, rogans et obtestans Stephanum, haud dubie ne tam difficili in causa quidquam praepropere ageret, aut pacem cum tot tamque praeclaris episcopis rumperet. [COUSTANT.]
 
 
-[1103B] {#pl.3.1103b}
+[1103B] {#pl.3.1103b.2}
 Mazabenem Aeliae. Graeci textus series postularet Mazabenem Aeliae, Marinum Tyri: quod mendum esse, olim a Rufino correctum, Valesius monuit. Alexandrum enim, cujus beatum exitum Dionysius apud Eusebium lib. VI, c. 46, Cornelio papae nuntiat, Aeliae, seu, ut citato loco loquitur Eusebius, Jerosolymorum, non Tyri episcopum. fuisse constat. [COUST.]
 
 
@@ -543,7 +542,7 @@ Ignorans feci. In libro Fuxensi additur credens nondum. Sed illud alibi non inve
 XIV.-- Patrocinantur. In undecim libris nostris et in sex Anglicanis scriptum est: Quare qui haereticis patrocinatur, non id proferat quod Paulus de fratribus posuit, sed ostendat. Dicunt quod quasi Ebor. NC. 1. Invidiae dissensione Lin. Patrocinatur, non id proferat Lam. Bod. 1, 2. Ebor. CN. 1, 2. Thu. Ostendat Lam. Bod. 1, 2. Ebor. NC. 1, 2. Thu. Putavit, aut si fidem et baptisma eorum probavit Lam. Lin. Bod. 1, 2. Ebor. NC. 1, 2. Accipere contra Ecclesiam NC. 1. Lin.
 
 
-[1119C] {#pl.3.1119c}
+[1119C] {#pl.3.1119c.2}
 XV.-- Et divina. In editione Erasmi, quae omnium prima est, legitur: Quomodo spiritualia et divina tractant. Postea Manutius, quem secuti suot posteriores editores, posuit Quomodo gerunt spiritalia aut divina tractant? Manifestum est delendam esse vocem gerunt aut vocem tractant. Itaque cum quatuordecim libri nostri et sex Anglicani non agnoscant vocem tractant, eam sustulimus.
 
 
@@ -654,7 +653,7 @@ Ante Ecclesiam matrem. Undecim libri veteres, habeat ante Ecclesiam matrem. Sed 
 Stephani fratris nostri obstinatio. Vincentius Lirinensis, c. 21, dixit tanto adamante pertinaciae, Cassiodorus, lib. IV, epist. 3, cruda obstinatione. Constitutio Gratiani et Valentiniani in titulo codicis Theodosiani de haereticis, consuetudo obstinationis pertinax. Contra pertinacia virtutis apud Valerium Maximum lib. III, cap. 2. Pertinaciam enim aliquando in bonam partem acceptam esse a Baronio nos monuimus in notis ad Capitularia, pag. 1111.
 
 
-[1131D] {#pl.3.1131d}
+[1131D] {#pl.3.1131d.2}
 VIII.-- Sacerdoti Dei. Ita sex libri nostri et quinque Anglicani. Antea legebatur: Sacerdotis Dei ratio in die judicii possit asserentis et praesumentis et in acceptum referentis blasphemantium.
 Divinae militiae sacrae. Infra in libro de Lapis, pag. 183: Christi sacramentum temeritate praecipiti solveretur. Sumpta ista ex disciplina militari. Vide Godeschalcum Stewechium ad Vegetium, ubi recte formam sacramenti militum explicavit. Vide etiam sanctum Joannem Chrysostomum in initio secundae paraenesis ad Theodorum lapsum.
 Castrorum coelestium. Antea legebatur sacrorum, nullo sensu. Restituimus veram lectionem ex fide decem veterem exemplarium.
@@ -711,7 +710,7 @@ Hortus conclusus. Hieronymus in Epistola ad Damasum de tribus hypostasibus, Ut i
 Puteus aquae vivae. Recte monent Angli haec verba non reperiri in sacro textu. Quippe non exstant consequenter post fons signatus, sed paulo infra, puteus aquarum viventium. Cyprianus hunc locum eodem modo retulit in epistola LXXIV. ad Pompeium pag 142. Sic etiam refertur ab Augustino lib. XI de Genesi ad litteram cap. 21, lib. v. de Baptismo contra Donatistas cap. 27, et lib. II. contra Cresconium cap. 15, et epist. LV. Sed aliter apud Ambrosium, qui lib. I de Virginibus cap. 8, et in libro de Virginitate cap. 13, et epist. ad Sabinum referens hunc locum non addit puteus aquae vivae post fons signatus. Quod argumento esse potest illum alia versione usum esse quam ea qua Cyprianus utebatur.
 
 
-[1140C] {#pl.3.1140c}
+[1140C] {#pl.3.1140c.2}
 Vivificare et sanctificare. Citat hunc locum sanctus Augustinus lib. VII. de Baptismo contra Donatistas cap. 50.
 Ecclesia una et: Citat hunc locum, sed mutilum, Gerochus Reicherspergensis in tractatu adversus simoniacos cap. 27. Eo vero usus est Joannes Capistranus adversus Felicem V electum papam a concilio Basileensi. Vide tractatum ejus de papae et concilii Auctoritate parte 3. Reclusa Lin. Quod et nos Bod. 3. Probans scilicet Lam. Bod. 2. Ebor. N C. 1. Expiatus et purificatus, mundi baptismo Lam. Bod. 2 Ebor. N C. 1. Clarius et manifestius Lam. Bod. 2. Purgans lavacro Lam. Bod. 2. Ebor. N C. 1.
 
@@ -898,7 +897,7 @@ XI.-- Defendunt. Multa variant in hoc loco libri veteres. Quidam habent defendun
 XIII.-- Interrogandi sunt. In quatuor codicibus antiquis scriptum est: Quid interrogandi. Ut hinc colligi debeat aut possit ista respicere ad epistolam quae a Cypriano missa erat ad Firmilianum. [BALUZ.]
 
 
-[1167C] {#pl.3.1167c}
+[1167C] {#pl.3.1167c.2}
 XIV.-- Filius Dei. Ego non dubito quin haec lectio bona sit. Et tamen in quinque libris veteribus legitur fidei; in meo, sed fideles. [BALUZ.]
 
 
@@ -919,7 +918,7 @@ Ordinatione vicaria. Vide notas nostras ad epistolam LXXXIV, Lupi Ferrariensis. 
 Pari cum eis morte. Ita restituimus ex fide unius codicis antiqui bibliothecae regiae. Hanc porro restitutionem esse legitimam ostendere videntur etiam alia vetera exemplaria, quae habent pari cum eis perierunt. Quinque et editiones praeferunt pariter. [BALUZ.] Evangelio in solo Ar. Lam. Sanctum: cujus Ar.
 
 
-[1167D] {#pl.3.1167d}
+[1167D] {#pl.3.1167d.2}
 XVII.-- Quid aliud agit. Et istum quoque locum supplevimus ex fide quatuor veterum exemplarium [BALUZ.] Habere confitetur Ar. Lam. Ebor. NC. 1. Routh. Dicat eis Ar. Lam. Ebor. NC. 1. Bod. 2. Quid aliud agit Ar. Lam. Ebor. NC. 1. Bod. 2.
 
 

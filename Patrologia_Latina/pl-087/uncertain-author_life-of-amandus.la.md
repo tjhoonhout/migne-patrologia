@@ -1,17 +1,17 @@
 ---
-id: pl.087.1985
-sigla: pl.87.life-of-amandus
+id: pl.087.1985.la
+work: pl.087.1985
 title: "Life of Amandus"
-work: "Life of Amandus"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 87"
+authority-type: father
+edition: "PL 87"
 columns: "87–1270D"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1985.xml)"
 status: current
-anchors: "sigla.reference — {#pl.87.colN}"
+anchors: "migne-column — {#pl.87.colN}"
 ---
 
 # Life of Amandus
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.87.colN}"
 **Author**: Uncertain author  
 **Series**: PL 87  
 **Columns**: 87–1270D  
-
 [87] {#pl.87.87}
 Vita Amandi
 SANCTI AMANDI EPISCOPI VITA AB AUCTORE ANONYMO.Ex Actis Sanctorum, mens. Febr. tom. I.

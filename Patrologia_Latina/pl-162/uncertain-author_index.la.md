@@ -1,17 +1,17 @@
 ---
-id: pl.162.1243
-sigla: pl.162.index
+id: pl.162.1243.la
+work: pl.162.1243
 title: "Index"
-work: "Index"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 162"
+authority-type: father
+edition: "PL 162"
 columns: "162"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1243.xml)"
 status: current
-anchors: "sigla.reference — {#pl.162.colN}"
+anchors: "migne-column — {#pl.162.colN}"
 ---
 
 # Index
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.162.colN}"
 **Author**: Uncertain author  
 **Series**: PL 162  
 **Columns**: 162  
-
 [162] {#pl.162.162}
 Index
 INDEX IN EPISTOLAS, SERMONES, ET CHRONICON IVONIS Revocatur Lector ad numeros crassiori charactere textui insertos.
@@ -85,5 +84,5 @@ X
 Z non potest interdici divini officii celebratio, 205. Vintoniensis episcopus Guacelinus, 137. Virga pastoralis, 4, 5, 101. Data a rege Ivoni electo, 129. Virgae honor, 129. Viscera consolationis, 7. Charitatis, 63. Misericordiae, 62. Pietatis, 59. Visitatio episcoporum monasteriis onerosa, 168. Vitae communis laus, 110. Vitae sanctorum aliquot locis castigatae, 132. Vizeliacum, 242. Vota quatenus Deo reddenda, 106. Walo. Vide Gualo. Walterius Senonensis archiepiscopus, 80. Wandregisilli (S.) monachi, 40. Werra, 132. Wido. V. Guido. Wigbertus antipapa, 192. Wigeria de Valoia, 121. Willelmus. V. Guillelmus. Xisti papae purgatio, 189. Zacharias papa Pipinum regem Francorum ungit, 307. Auxilio Pipini a Longobardorum vexatione liberatur, 307.
 
 
-[162] {#pl.162.162}
+[162] {#pl.162.162.2}
 In this index, Arabic numbers refer to page numbers printed in the text in bold type.

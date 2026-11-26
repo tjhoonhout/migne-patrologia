@@ -1,17 +1,17 @@
 ---
-id: pl.186.8127
-sigla: pl.186.notice-on-joscelin-of-soissons
+id: pl.186.8127.la
+work: pl.186.8127
 title: "Notice on Joscelin of Soissons"
-work: "Notice on Joscelin of Soissons"
 creator: "Denis de Sainte-Marthe"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 186"
+authority-type: father
+edition: "PL 186"
 columns: "186–1478A"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/8127.xml)"
 status: current
-anchors: "sigla.reference — {#pl.186.colN}"
+anchors: "migne-column — {#pl.186.colN}"
 ---
 
 # Notice on Joscelin of Soissons
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.186.colN}"
 **Author**: Denis de Sainte-Marthe  
 **Series**: PL 186  
 **Columns**: 186–1478A  
-
 [186] {#pl.186.186}
 Notitia
 NOTITIA.( Gall. Christ. nov. tom. IX, col. 357.)

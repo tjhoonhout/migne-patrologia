@@ -1,17 +1,17 @@
 ---
-id: pl.136.6940
-sigla: pl.136.historical-notice-on-gunzo-of-novara
+id: pl.136.6940.la
+work: pl.136.6940
 title: "Historical notice on Gunzo of Novara"
-work: "Historical notice on Gunzo of Novara"
 creator: "The Maurist Editors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 136"
+authority-type: father
+edition: "PL 136"
 columns: "136–1284B"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6940.xml)"
 status: current
-anchors: "sigla.reference — {#pl.136.colN}"
+anchors: "migne-column — {#pl.136.colN}"
 ---
 
 # Historical notice on Gunzo of Novara
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.136.colN}"
 **Author**: The Maurist Editors  
 **Series**: PL 136  
 **Columns**: 136–1284B  
-
 [136] {#pl.136.136}
 Notitia historica
 NOTITIA HISTORICA IN GUNZONEM( Histoire littéraire de la France, tom. VI, pag. 386.)

@@ -1,17 +1,17 @@
 ---
-id: pl.074.5058
-sigla: pl.74.notes-on-idatius
+id: pl.074.5058.la
+work: pl.074.5058
 title: "Notes on Idatius"
-work: "Notes on Idatius"
 creator: "Garzon, Joannes Matthaeus"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 74"
+authority-type: father
+edition: "PL 74"
 columns: "74"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5058.xml)"
 status: current
-anchors: "sigla.reference — {#pl.74.colN}"
+anchors: "migne-column — {#pl.74.colN}"
 ---
 
 # Notes on Idatius
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.74.colN}"
 **Author**: Garzon, Joannes Matthaeus  
 **Series**: PL 74  
 **Columns**: 74  
-
 [74] {#pl.74.74}
 Notae in Idatium
 127 NOTAE IN IDATIUM.
@@ -29,246 +28,246 @@ NOTAE IN IDATIUM.
 Nota I, p. 51.
 
 
-[0749B] {#pl.74.0749b}
+[749B] {#pl.74.749b}
 Caucam, quae Livio Caucia est, inter Vaccaeorum urbes numerant Plinius, lib. III, cap. 3, et Plolemaeus, in 2 Europae tabula. Eam ibi fuisse ubi nunc Coca est affinitas nominis, et situs ipse suadet; nam si Antonini Itinerario credimus, XXIX milliario Segovia Palantiam tendentibus occurrit. Gallaeciae contributam fuisse Idatius, ut vides, et ex eo explicandus Orosius, lib. V, cap. 7, testantur. Accinit Claudianus, carm. de laudibus Screnae, Honorii, Theodosii fratris filiae, ubi natale solum in ejus ortu laetitia exsultans depingit a versu 70, inquiens: Te nascente ferunt per pinguia culta tumentem Divitiis undasse Tagum, Gallaecia risit Floribus, et roseis formosus Duria ripis Vellere purpureo passim mutavit ovile. Cantaber Oceanus vicino littore gemmas Expuit . . . . .
 
 
-[0751A] {#pl.74.0751a}
+[751A] {#pl.74.751a}
 Haec Serenam in Gallaecia natam innuunt, Caucae nimirum, ubi familia Theodosii consederat. Alioquin, si Italicae nata fuisset, Baetim atque Baeticam mareque Ta tessiacum carmini suo inseruisset Claudianus, non vero Gallaeciam, Durium et Oceanum Cantabricum. Durium, inquam; nam si qui ea roseis formosus Duria ripis de Turia Edetanorum flumine interpretentur, credet his qui volet, mihi nunquam imponent. Qui enim fieri poterat ut poeta neque indiligens neque ineruditus ex Gallaecia, quam floribus ridentem depinxerat, Durio ipsius 128 provinciae fluvio praetermisso, saltu se proriperet ad Turiae ripas, nulla decori ratione habita? Durium autem Duriam dixit, uti antea Straboni dictus fuerat Dorias. Nec me quidquam movet auctoritas Melae, apud quem Duria legitur, cum de Turia illi sermo ibi sit; nam librariorum hic error est, quem Hermolaus, Pincianus, Schottus, et praeter hos Petrus Joannes Oliverius atque etiam Petrus Joannes Hunnesius, uterque patria Valentinus et eruditione clarissimus, jam olim castigaverunt. Scio Claudianum non semel Honorii originem ad gentem Ulpiam referre, quae Italicensis erat. Aurelius etiam Victor Theodosium ipsum a Trajano principe originem ducere affirmat. Esto; sed non propterea Italicae nasci debuit.
 
 ### Nota II, p. 52.
 
 
-[0751B] {#pl.74.0751b}
+[751B] {#pl.74.751b}
 Nota II, p. 52.
 Theophilus, anno 385, Alexandrinus creatus est episcopus XXIII, non vero XXI, ut ait Idatius, qui Eusebii in numerandis illius Ecclesiae praesulibus ordinem secutus, non a sancto Marco, sed a Marci successore Aniano antistitum Alexandrinorum catalogum, sicut Romanorum a Lino, et Antiochenorum ab Evodio, non autem a sancto Petro exorsus est. Ad haec ipse Idatius post Petrum, quem ultimum nominaverat Hieronymus, Timotheum praetermisit, qui Petro ante Theophilum successor datus est circa an. 380. Sancto itaque Marco atque hoc Timotheo ad itis Alexandrinorum patriarcharum numero, recte in eorum chronologia praefixa V tomo Sanctorum mersis Junii Jesuitae Antuerpienses XXIII episcopum numerant Theophilum.
 
 ### Nota III, p. 52.
 
 
-[0751C] {#pl.74.0751c}
+[751C] {#pl.74.751c}
 Nota III, p. 52.
 Consulatu Syagrii et Eucherii, qui nomen fecerunt anno aerae vulgaris 381, haec de Athanarico scribit Idatius in Fastis: Ingressus est Athanaricus rex Gothorum Constantinopolim die III Idus Januar., eodem mense diem functus idem Athanaricus VIII Kal. Februar. Eumdem annum ac mensem designat Marcellinus in Chronico; diem omittit. Porro pulcherrimus hic de hoste formidabili triumphus praemium fuit ob debellatum anno 129 superiore Arianismum religiosissimo imperatori Theodosio divinitus destinatum. Ita interpretatur sanctus Ambrosius in prologo ad lib. I de Spiritu sancto. Sed praestat audire Marcellinum, qui sub Gratiano V et Theodosio consulibus haec narrat: Theodosius Magnus, postquam de Scythicis gentibus triumphavit, expulsis continuo ab orthodoxorum ecclesia Arianis, qui eam per XL annos tenuerant, nostris catholicis orthodoxus restituit imperator mense Decembri. Ecclesiam intelligit urbis Constantinopolitanae, ad quam anno elapso directum est a Theodosio celeberrimum illud edictum l. II de fide catholica, Cod. Theod. De Constantinopoli et de Athanarico loquens Ambrosius loco laudato, inquit: Postea vero quam fidei exsules abdicavit (Constantinopolis) hostem ipsum, quem regnum semper timere consueverat, deditum vidit, supplicem recepit, morientem obruit, sepultum possidet. Nimirum quanquam Theodosius post initum principatum nondum Constantinopolim ingressus fuerat, eratque in ea haereticorum ingens potentia, par audacia, ille tamen, nihil horum veritus, statim a suscepto Thessalonicae baptismo bellum haeresi indixit felici adeo exitu, ut dum ipse pro fide ac religione pugnat, Deus illi cunctos imperii hostes subdiderit, tyrannosque Maximum et Eugenium procedente tempore conculcandos subjecerit. Sed ante haec Athanaricum, ut ait Ambrosius, deditum ac supplicem recepit.
 
 ### Nota IV, p. 52.
 
 
-[0752A] {#pl.74.0752a}
+[752A] {#pl.74.752a}
 Nota IV, p. 52.
 Orosius, lib. VII, cap. 34, de pace inter Romanos et Gothos inita anno 4 Theodosii, Christi 382, ita scribit: Universae Gothorum gentes, rege defuncto, aspicientes virtutem benignitatemque Theodosii, Romano sese imperio dederunt. Paulus Diac., lib. XI, et Marcellinus, in Chronico Orosium exscribunt. Sanctus Isidorus, in Histor. Gothor.: Gothi, inquit, proprio rege defuncto . . . inito foedere Romano se imperio dediderunt. Sed et Sinesius, in Orat. ad Arcadium, de Theodosio et de hac pace loquens, inquit: Gothos una cum uxoribus suis ad pedes ejus 130 procumbentes supplices excitavit, belli socios ascivit, civitate donavit, honores omnes communicavit et partem agri Romani attribuit. Nullus praeterea est scriptor vetus, qui de hac pace loquens malae fidei Gothos arguat. Imo divus Ambrosius, quo nemo melios res hoc tempore gestas cognovit, de his agens, epist. 22, ait: Nonne in Macedonia similia (videlicet similia his quae de Eliseo, IV Reg. VII, narrantur) Dominus per orationes sancti Acholii fecit miracula, aut prope majora? Non enim inani metu, nec superflua suspicione, sed saeviente lue et ardenti pesti entia perturbati Gothi ac territi sunt. Denique tunc fugerunt, ut evaderent; egressi postea pacem rogaverunt, ut viverent. Tangit in his Ambrosius aliquorum annorum gesta. Primo bellum innuit, de quo in Chronico Idatius, anno 371, ait: Inter Romanos et Gothos multa certamina conseruntur. Et in Fastis eodem anno victorias amborum Augustorum nuntiatas fuisse tradit. Has Ambrosius, ut vidimus, non tam armis militum quam orationibus sancti Acholii Thessalonicensium episcopi obtentas refert, cujus precibus lues pestilentiaque Gothos perculit atque fugavit. Deinde pacis, de qua nunc agimus, quaeque ad annum 382 pertinet, meminit Ambrosius, quam profecto neque Acholii meritis partam neque divinitus concessam praedicaret, si mala Gothi fide eam rogassent ac obtinuissent. Quapropter recte, opinor, pro infida, quod habent libri editi, reposui in foedera; sed si magis arridet, lege, ex Isidoro et Jornande, inito foedere. De hac Romanos inter et Gothos pace iterum Idatius scribit in Fastis consulatu Syagrii et Antonii: Universa gens Gothorum cum rege suo in Romaniam se tradiderunt die V Non. Octobr. Diem nunc exprimit, quem in Chronico praeterierat. Atque inde videtur corrigendus Marcellinus, in quo legitur: Eodem anno universa gens Gothorum. Athanarico rege suo defuncto, Romano sese imperio dedit. Mense Octobri Damasus, etc. Legendum est enim: Romano sese imperio dedit mense Octobri. Damasus, etc.; ita ut illud mense Octobri ad deditionem Gothorum referatur, non autem ad mortem Damasi, quae secundo post mense contigit. Quod Idatius ait: Cum rege suo, de Fritigerne 131 intelligo; nam tunc cum Gothis, qui sub ipso erant, de pace actum; nimirum cum illis, quibuscum post fatale illud praelium quo Valens ejusque exercitus perierunt, Theodosius bellum gessit annis 379 et 380.
 
 
-[0752D] {#pl.74.0752d}
+[752D] {#pl.74.752d}
 Ad haec Gothi, qui partes Athanarici secuti fuerant, cum illo sublato rege carerent, Theodosio sese submittere decreverunt, a quo et humanissime susceptum et splendidissime habitum regem suum laetantes audierant. Atque ita factum est ut universa Visigothorum gens, vivo ex suis regibus altero, altero exstincto, pacem a Theodosio peteret et acciperet. Quare non est cur Idatium corrigamus et quod ait cum rege suo, scilicet Fritigerne, in cum regno suo mutemus, quod tentavit Pagius, in Critica, ad annum Christi 381, n. 2.
 
 ### Nota V, p. 53.
 
 
-[0753A] {#pl.74.0753a}
+[753A] {#pl.74.753a}
 Nota V, p. 53.
 Arcadium in consortium regni ascitum a patre ait Idatius in Fastis die 16 Januarii. Sed Pagius, in Dissert. Hypat., in coss. anni 383, inaugurationis hujus diem 19 ejusdem mensis fuisse affirmat. Cujus testes adducit Marcellinum in Chronico, Paulum Diaconum et Chronicon Alexandrinum. Sed Marcellinus et Paulus Diaconus diem non exprimunt. Chronicon Alexandrinum in his frequenter errat. Quare non est cur illi potius quam Idatio credamus; praesertim si Idatio Socrates adhaerere testatur ibidem Pagius. Socratis tamen exemplar, quo utor, diem praefert 19. Quod autem in Critica, ad. an. 383, n. 12, addit idem Pagius, scilicet electum fuisse diem illum XIV Kal. Febr. ad Arcadii inaugurationem, quia eodem die Theodosius pater imperator renuntiatus est, nullius est momenti; nam et Honorius ab eodem Theodosio patre et minor Theodosius ab Arcadio Augusti nuncupati sunt alio quam ipsorum parentes die. Idatius insuper, in Fastis ad annum 383, quod de die inaugurationis Arcadii in Chronico scripserat confirmans, ait quinquennalia ipsius celebrata fuisse XVII Kal. Febr. Quod iterum suggillat Pagius, in Critica, eo anno, inquiens id esse in errore 132 perstare. Verum eidem diei initium imperii et quinquennalia ascribere, non quidem erroris, sed constantis veritatis indicium est.
 
 ### Nota VI, p. 53.
 
 
-[0753B] {#pl.74.0753b}
+[753B] {#pl.74.753b}
 Nota VI, p. 53.
 De legatione Persarum ad Theodosium, Orosius, lib. VIII, cap. 37, ait: Persae . . . ultro Constantinopolim ad Theodosium misere legatos pacemque supplices poposcerunt; ictumque foedus tunc est, quo universus Oriens ad nunc tranquillissime fruitur. Pro isto foedere cum Persis feriendo missus est a Theodosio legatus Stilico, uti nos docet Claudian., paneg. I in ipsius laudem, vers. 51, ubi inquit: Vix primaevus eras, pacis cum mitteris auctor Assyriae. Tanta foedus cum gente ferire Commissum juveni, etc.
 
 ### Nota VII, p. 53 et 54.
 
 
-[0753C] {#pl.74.0753c}
+[753C] {#pl.74.753c}
 Nota VII, p. 53 et 54.
 1. Theodosium de Greothingis triumphasse, anno imperii sui 8, aerae Dionysianae 386, nos dubitare non sinit Claudianus, Honorii IV consul., vers. 654, ubi ipsum Honorium alloquens ait: Tibi debeat orbis Fata Gothunorum debellatumque tyrannum Ister sanguineos egit, te consule, fluctus.
 Nam haec ad primum Honorii consulatum refert, quem gessit eo anno. Non id latuit Idatium: siquidem in Fastis sub eodem consulatu scribit: His consulibus victi atque expugnati et in Romaniam captivi adducti gens Greothingorum a nostris Theodosio et Arcadio. Deinde cum victoria et triumpho ingressi sunt Constantinopolim die IV Idus Octobris. Quapropter triumphum de Greothingis optime et ex auctoritate Idatii ab anno 7 Theodosii, cui ascriptus est in Editione Sirmondiana, in annum 8 transtulit Florius.
 
 
-[0753D] {#pl.74.0753d}
+[753D] {#pl.74.753d}
 2. Sub eodem anno 7 Theodosii consignatus est in Chronico Sirmondi § Priscillianus declinans, in quo Idatius ea de Priscilliano 133 narrat quae ante annum 8 Theodosii aerae communis 386 gesta esse satis certo constat, uti in scholiis per singula notatum est. Proindeque § iste Priscillianus declinans sub anno 7 Theodosii relinquendus erat, ubi eum ex Ms. exhibuit Sirmondus. Neque enim consequens est ut ad annum 8 pertineat, si ad hunc pertinet § Greothingorum, qui ante ipsum descriptus est. Namque hoc vitium in Chronicon irrepsit ex librarii oscitantia, qui a § Legati Persarum ad § Greothingorum transiit, praetermisso § Priscillianus declinans. Cumque errorem hunc suum corrigere debuisset, deleto ibi § Greothingorum, et in locum suum (ad annum scilicet 8) translato, emendatione hac contempta, satis illi fuit § Priscillianus declinans subjicere § Greothingorum, utrumque anno 7 Theodosii consignando cum hic anno 8, § vero Priscillianus declinans anno 7 ascribendus esset; quod ex Idatio et ex dictis patere existimo.
 
 
-[0754A] {#pl.74.0754a}
+[754A] {#pl.74.754a}
 3. Cum § Greothingorum sub eodem anno 8 Theodosii conjunxit Idatius § Priscillianus propter. At librarius, qui hunc locum dederat § Priscillianus declinans, coactus est § Priscillianus propter alio traducere, ne quos et loco et anno sejunxerat Idatius, ipse utroque conjungeret. Hinc post § Priscillianus declinans, quem subjecerat anno 7 Theodosii, annum adnotavit 8 et Arcadii quinquennalia. Post haec sub anno 9 conscripsit § Priscillianus propter, atque his interpolationibus trium annorum chronologiam penitus evertit. Conanti eam restituere facem mihi praetulit Idatius ipse, dum in Fastis victoriam de Greothingis anno 8, ut dictum est, adnectit, Arcadiique quinquennalia anno 9 aerae vulgaris 387; quippe sub hujus anni consulibus haec scribit; Quinquennalia Arcadius Augustus propria cum Theodosio Augusto patre suo editionibus ludisque celebravit XVII Kal. Febr. Quapropter ista sic ordinanda sunt, ut sub anno 7 consignetur § Priscillianus declinans; sub 8 § Greothingorum et § Priscillianus propter; sub 9 § Arcadii quinquennalia; quae omnia ex Chronico et Fastis Idatii desumuntur. Cujus ope quod 134 vulnera ipsimet a librariis inflicta curemus, quis reprehendat? Tantum de § Priscillianus propter dubitare quis poterit an ab Idatio alligatus sit anno Theodosii 8. Sed praeterquam quod verosimillimum est quod supra dixi, eum § a librario ejectum fuisse loco suo, cum in eum intulit § Priscillianus declinans, ea etiam quae in eo narrantur illo Theodosii 8 anno certissime contigerunt.
 
 
-[0754B] {#pl.74.0754b}
+[754B] {#pl.74.754b}
 4. Itaque Priscillianus, quemadmodum refert Prosper in Chronico sub consulibus Arcadio et Bautone, qui anno 385 nomen dederunt, damnandum se intelligens in synodo Burdegalensi, ad imperatorem Maximum provocavit. Idatius in Chronico a Sirmondo edito haec etiam alligat eidem anno 385, dum ait Priscillianum in Galliis a sancto Martino et ab aliis episcopis haereticum judicatum ad Caesarem appellasse. Cum ex his ergo praecipuum sit supplicium de Priscilliano, post concilium Burdegalense et ante invasam a Maximo Italiam, sumptum fuisse; cogimur anno 8 Theodosii, aerae Dionysianae 386, necem illius illigare. Maxime cum quae Severus, lib. II Histor. scribit inter synodum et Priscilliani necem intercessisse; ante exitum anni 385 peragi nequaquam potuerint, rursusque quae in eadem Historia et in lib. II Dialog. gesta esse narrat, a nece Priscilliani admotum in Italiam Maximi integrum ut minimum annum requirant. Atqui Maximus anno 387, autumno appetente, aut etiam antea, bellum in Italiam tulit. Hinc consequens est ut Priscillianus et socii anno. 386, Theodosii 8, plexi fuerint.
 
 ### Nota VIII, p. 54.
 
 
-[0754C] {#pl.74.0754c}
+[754C] {#pl.74.754c}
 Nota VIII, p. 54.
 
 
-[0754D] {#pl.74.0754d}
+[754D] {#pl.74.754d}
 1. Greothingos inter Ostrogothos numerant Jornandes et Ammianus Marcellinus. Nam Jornandes, in Geticis, n. 46, Hermanaricum Ostrogothorum regem appellat, eumdemque Marcellinus, lib. XXXI, regem vocat Greuthingorum. Eosdem Claudianus Gothunes ubique nominat. Quare iidem omnino sunt Greothingi Idatii, Ammiani Greuthingi et Claudiani Gothuni, quidquid contradicat 135 Salmasius in notis ad Trebellium, pag. 329. An vero hoc nomen in Claudiano depravatum sit? Alia quaestio est.
 2. Bellum cum Greothingis per legatum Promotum gessit initio Theodosius; deinde per se ipsum. De illo fuse Zosimus, lib. IV, et Claudianus, de IV consulatu Honorii, non parce; haec ex isto accipe, vers. 623: Ausi Danubium quodam tranare Gothum, In lintres fregere nemus; ter mille ruebant Per flumen plenae cuneis immanibus alni. Dux Odothaeus erat. Tantae molimina classis Incipiens aetas et primus contudit annus . . . . . Primus annus Claudiano est primus Honorii consulatus, quo haec acta sunt, ut superius observabam. Idatius in Fastis non expugnatos modo, sed et captivos in Romaniam traductos fuisse Greothingos testatur, ubi colendis agris addicti sunt alii, alii in militiam assumpti. Utrumque tradit Claudianus, lib. II in Eutropium, inquiens: Ostrogothis colitur mistisque Gothunis Phryx ager. En primum. Legio pridem Romana Gothum. Eadem habet Pacatus in panegyrico ad Theodosium, ubi: Dicamne, ait, receptos ad servitium Gothos castris militem, terris sufficere cultorem? En secundum. Ubi licet Gothunos ab Ostrogothis distinguere videatur, reipsa Gothuni sive Greothingi non magis a Gothis distinguebantur, quam Silingi a Vandalis, Gallaeci ab Hispanis.
 
 ### Nota IX, p. 54.
 
 
-[0755A] {#pl.74.0755a}
+[755A] {#pl.74.755a}
 Nota IX, p. 54.
 Una cum Priscilliano, quod Severus et Hieronymus testantur, morte multati sunt Felicissimus, Julianus, Asarinus, Aurelius, Armenus, Latronianus atque uxor Delphidii Rhetoris Eucrocia. De quorum filia Procula ait Severus: Fuit in sermone hominum, Priscilliani stupro gravidam partum sibi graminibus abegisse. Utrumque et uxoris Delphidii supplicium et filiae dedecus significat Ausonius, dum., epig. V profess. Burdeg., 136 de eodem Delphidio ait, ut jam olim adnotavit Gislenius: Medio quod aevi raptus est: Errore quod non deviantis filiae, Poenaque laesus conjugis. Alii Priscilliani sectatores, mitioribus suppliciis affecti, in exsiliumque pulsi sunt. At haeresis exstincta non est, sed in majus aucta exinde, ut ait Idatius, in Gallaeciam invasit.
 
 ### Nota X, p. 55.
 
 
-[0755B] {#pl.74.0755b}
+[755B] {#pl.74.755b}
 Nota X, p. 55.
 Maximum, quem, multorum judicio, exitus potius quam causa tyrannum fecit, cur plerique Britannum dicant vix capio. Nam quod de illo canit Claudianus, IV consulatu Honorii: Hunc saevum Britannia fudit, non patriam significat, sed provinciam ubi imperium arripuit. Zosimus profecto Hispanum fuisse affirmat, lib. IV. Depranius Theodosio ipso coram Theodosianae domus vernam indigitat tanquam in ea ortum. Coaevis his testibus et ferme oculatis quis non credat? Plura his dabit Pagius in Critica, ad annum 383, n. 4. Maximum non semel nec parce laudat Severus, et ejusdem uxoris pietatem atque religionem multis commendat dialogo II, n. 7. Orosius, lib. VII, cap. 34, Maximum virum strenuum, probum atque Augusto dignum vocat. Quin etiam Theodosius ipse (apud Suidam, verbo Valentianus ) eumdem Valentianum alloquens, de Maximo ait: Recte Christum colit, qui te non injuste ejecit, ac perversa fides tua (Arianis quippe adhaeserat) Maximo hanc fecit occasionem. Denique sanctissimus etiam pontifex Leo religionem Maximi commendat, epist. ad Thurib. Mitto Rufinum lib. II, cap. 16, ubi causas tyrannidis Maximi et rebellionis in Valentinianum hujus impietatem et haeresim fuisse indicat.
 
 ### Nota XI, p. 55.
 
 
-[0755D] {#pl.74.0755d}
+[755D] {#pl.74.755d}
 Nota XI, p. 55.
 1. De Cynegio Idatius in Fastis consulatu Theodosii II et ipsius Cynegii: Defunctus est, ait, Cynegius praefectus Orientis 137 in consulatu suo Constantinopoli. Hic universas provincias longi temporis tabe deceptas in statum pristinum revocavit, et usque ad Aegyptum penetravit et simulacra gentium evertit. Unde cum magno fletu totius populi civitatis deductum est corpus ejus ad Apostolos, die XIV Kal. April. Et post annum transtulit eum matrona ejus Achantia ad Hispanias pedestre. Videsne, lector, ut nostratem Cynegium, obitis muneribus illustrissimum, fidei catholicae et justitiae zelus illustriorem reddiderit? Nostratem, inquam; nam quo pertinet ut conjux Achantia ab urbe Constantinopolitana immenso fere itinere in Hispaniam deduceret, nisi ut eum in majorum suorum monumentum inferret? Factum id ipsum est cum Arborio eodem fere tempore, et in eadem urbe Constantinopoli vita functo, qui in patriam, sive ea Tolosa fuit, sive Burdegala, translatus est. Quod Ausonius ejusdem Arborii sororis filius prodidit laudato loco, epigr. XVII, inquiens: In patriam sed te sedem ac monumenta tuorum Principis Augusti restituit pietas.
 
 
-[0756A] {#pl.74.0756a}
+[756A] {#pl.74.756a}
 2. Cynegius igitur Hispanus erat. Sed veterum scriptorum pertinaci silentio vel aliis casibus factum est ut neque illius neque plurium aliorum Hispanorum, quos secum habuisse Theodosium necesse est, patriam ullibi litteris expressam habeamus. Claudianus profecto Hispanam nobilitatem Honorii lateri adhaesisse, in IV ejus consulatus panegyrico testatur, dum versu 582 ait: Illustri te prole Tagus, te Gallia doctis Civibus, et toto stipavit Roma senatu.
 Quidni etiam Theodosium patrem plures etiam quam filium Hispani sequerentur? Sed ad Cynegium redi; eum non ultra meritum ab Idatio laudatum fuisse, Zosimus, lib. IV, testis est minime suspectus, utpote qui Christianis viris etiam principibus iniquus frequenter est. Magnus etiam Theodosius, lib. XV de 138 Accusatoribus, Cod. Theod., cum Cynegio loquens ait: Justitia et aequitate, qua notus, etc. Plura si vis, lege Gothofredum, in Prosopog., Cod. Theod., verbo Cynegius, ubi accurate de Cynegii muneribus, comitiva Sacr. largit., Praefectura praetorii per Orientem pluribus annis et consulatu agit.
 
 
-[0756B] {#pl.74.0756b}
+[756B] {#pl.74.756b}
 3. Quoad locum quo mortuus est Cynegius, non te fallat Zosimus, diem obiisse cum ait in itinere. Ita quidem; sed Cynegio ut ex Aegypto ad Theodosium, a quo arcessitus erat, in Illyricum veniret, Constantinopoli transeundum erat, ibique, ut ait Idatius, mors illum occupavit. Lex etiam XVI de haereticis, Cod. Theod., cum inscripta sit Cynegio praef. praetorio die 6 Augusti hujus anni, inducere poterit lectorem et impellere ut ea die Cynegium nondum vita functum credat. Verum fallit ea inscriptio, ut probat lex III, de his qui super religione eodem Cod., ex qua discimus XVI Kal. Julias ejusdem anni Tatianum praefecturam illam tenuisse. Quare Cynegius ab humanis excessit prope diem 19 Martii, quo, secundum Idatium, ad Apostolos elatus est.
 
 
-[0756C] {#pl.74.0756c}
+[756C] {#pl.74.756c}
 4. In actis sancti Porphyrii, apud Surium et Bollandum, 26 Febr., praeclara fit alterius Cynegii mentio, cui Arcadius Augustus ejusque uxor Eudoxia anno 401 excidendi Marnae Gazensis delubrum curam imposuerunt. Cynegii nomen ardensque religionis studium, atque eximius in eum aulae favor, filium aut cognatum superioris Cynegii indicant. Unde inclyta gens Cynegiorum expugnandis et solo aequandis idololatriae arcibus nata videri potest. Verum hic Cynegius idem fortasse est ac cui divus Ambrosius epistolam misit 72. Pietas atque egregia illius juvenis indoles, tempus etiam quo illae litterae scriptae sunt, hanc mihi cogitationem indiderunt. Caeterum Cynegii hujus pater Paternus vocabatur, quem Ambrosius a proposito deterret sociandi hunc filium suum cum nepte sua ex filia, atque adeo ex istius Cynegii sorore nata. Horrebat religiosus juvenis has nuptias, quas cum illaesa erga patrem pietate vitare vellet, Ambrosium, qui eas patri dissuaderet, deprecatus est. Quod sanctissimus pontifex praestitit data epistola 47 139 ad Paternum lectu dignissima. Uti et a Theodosio legem datam meminit, qua patruelium fratrum et consobrinorum inter se conjugia sub severissima poena vetuit; lege, si vis, emin. Baronium, an. 390. in fine. Denique apud Ennodium, post epist. 7 lib. IV, et alibi, epitaphia legitur Cynegiae uxoris Fausti, summi viri et supremis honoribus functi, quae alicujus ex his Cynegiis neptis esse potuit.
 
 ### Nota XII, p. 56.
 
 
-[0756D] {#pl.74.0756d}
+[756D] {#pl.74.756d}
 Nota XII, p. 56.
 Eugenianae tyrannidis initium anno 391 perperam adnectunt Prosper, Marcellinus et Incertus Cuspiniani, qui diem illius designat XI Kal. Septembris. Porro Marcellinus et Anonymus rem narrant non per se ineredibilem; nam Valentiniani quam Eugenii tyrannis consecuta est, eidem anno 391 ascribunt. At Prosper, qui occisum ait Valentinianum, ut quidem occisus est, anno 392, sibi ipsi contrarius est et pugnantia scribit. Quod non animadvertens Petavius, eidem ac Prosper anno 391 arrepti ab Eugenio imperii exordium illigat.
 
 ### Nota XIII, p. 56.
 
 
-[0757A] {#pl.74.0757a}
+[757A] {#pl.74.757a}
 Nota XIII, p. 56.
 Nescio quo pacto fieri potuit ut Idatius ad annum 393 Honorium in consortium principatus a patre Theodosio assumptum non meminerit. Socrates, lib. V, cap. 24, consulatu Theodosii III et Abundatii, qui huic anno 393 nomen dederunt, Honorium Augustum renuntiatum fuisse V Idus Januarii tradit. Sed cum Theodosium non multo post in Gallias contra Eugenium profectum fuisse scribat, legesque XXXI de operibus publicis, et XXIV de haereticis, Cod. Theod., nos doceant Theodosium initio Julii insequentis anni nondum Constantinopolim dereliquisse, quis non videt Socratem sibi non constare? Nam quo pacto verum esse potest Theodosium, paulo post ascitum in regni societatem Honorium, versus Gallias Constantinopoli movisse, si post sesquiannum nondum Constantinopoli egressus erat? Quid quod Prosper et Marcellinus ita loquuntur, ut 140 eadem die qua Honorium consortem imperii renuntiavit pater, solem defecisse affirmare videantur; hic autem solis defectus anno 393, ex astronomiae regulis, cadere non potuit in diem 9 Januarii. Melius itaque praeclarissimus astronomus Petavius, Rationarii Tempor. parte II, lib. IV, cap. 2, Honorium a patre in regni consortium assumptum fuisse censet die 20 Novemb., quo illo anno 393 sol eclipsim passus est, quinque decem minus menses et amplius distat a Julio consequentis anni 394, quo Theodosius adversus Eugenium ex Oriente profectus est, quam die 9 Januarii a Socrate designata. Ptolemeus Silvius, in Kalendario, natalem Honorii consignat 18 Febr., natalem, inquam, purpurae, de quo nunc quaeritur. Quod si ab opinione Petavii recedendum sit, Silvio potius quam Socrati assentiar, quia ille in Occidente, vel etiam in ipsa Roma vixit, ubi quotannis natalis hic dies Honorii solemnis erat Silvii ipsius tempore. Ab omnibus dissentiens Anonymus Cuspiniani eclipsim ascribit diei VI Kal. Novemb. et inaugurationem Honorii X Kal. Februarii.
 
 ### Nota XIV, p. 56.
 
 
-[0757C] {#pl.74.0757c}
+[757C] {#pl.74.757c}
 Nota XIV, p. 56.
 Cum dormitans nescio quis librarius haec ita prius descripsisset: In hoc loco tantum praeter regna tantum inserta principum, vocabulum tantum ineptissime iterans, alius postea labem hanc emundare aggressus, adverbium tantum in prima sede conservavit, in secunda vero illud cum praecedenti verbo regna commiscens, ex duobus illis regna et tantum hoc unum fecit regnantum, quod hucusque in libris editis retentum est, ut monui in scholio. Interim tamen manifestum nobis indicium relictum fuit antiquae lectionis, quae adverbium istud tantum semel et quidem in ultima sede praeferebat, afficiens, ut ita dicam, verba illa propter regna. Neque unquam Idatio mens fuit ut in hoc tantum loco quinque principatus annos sub una Olympiade legeremus, nam idipsum aliquoties infra videbimus. Quotiescunque autem id fiet, sub uno anno civili imperatorios duos reperies, alterum principis excedentis, alterum principis imperium 141 adeuntis; attamen quia neuter completus est, ambo unico civili notantur. Quod autem de Olympiade monuit Idatius, monitum etiam esse debet de decadibus annorum Abrahamiticorum, ne eam undecimi anni principatus turbet adjectio. Quod Bouquetius Pagiusque non animadvertentes ab anno Abrahami 2410 ad annum 2420 annos undecim numerant. Exinde Pagius, ad annum 405, n. 14, annum 2416 Abrahami anno Honorii 5 non recte alligat, ut ad annum 400 ostendam. Bouquetius (apud Florium n. 116) errat praeterea, inquiens annum 17 Theodosii anno Abrahamitico 2410 in Idatii Chronico respondere; nam praeterquam quod hic annus Abrahami propius accedit in Chronico ad annum 16 Theodosii, reliqui omnes usque ad 2460 necessario postulant ut 2410 Theodosii 16 alligetur. Sed de his plura, si vis, invenies in dissert. praevia, n. 25 et 26.
 
 ### Nota XV, p. 57.
 
 
-[0758A] {#pl.74.0758a}
+[758A] {#pl.74.758a}
 Nota XV, p. 57.
 Dumidatius, de Arcadio et Honorio loquens, regnasse eos asserit XXX annos ab excessu patris, non utrumque eorum, sed alterum, Honorium videlicet, annum 30 regni pervenisse significare voluit. Et nec Honorium verum est solidos XXX annos imperasse. Nam Arcadius 14 imperii anno, mense quarto, obiit, nimirum Kal. Maii, anno aerae vulgaris 408; Honorius vero 29 quidem non implevit. At Idatius ejus regno ascribens quod temporis excurrit a Theodosii patris morte ad imperium Valentiniani III, anno 425, vel potius ad initium hujus anni, ubi annum 1 Theodosii minoris praefixit subductis rationibus, summam confecit annorum XXX. Hinc colligimus perspicuae Idatium aerae communis annum 424 Honorio adjudicasse. Quod etiam ex ipsa notarum chronologicarum designatione aperte comprobatur.
 
 ### Nota XVI, p. 58.
 
 
-[0758B] {#pl.74.0758b}
+[758B] {#pl.74.758b}
 Nota XVI, p. 58.
 1. In Editione Sirmondiana concilium istud Toletanum anno Arcadii et Honorii 5, Christi vero 399, alligatum est. Cl. Florius 142 illud primus huic anno 6 subjecit; et licet nullo alio Idatii testimonio correctio fulciatur, firmiter tamen tenenda mihi visa est; tum quia epigraphe ipsa concilii consulatum Stiliconis praefert, qui alius vix ac nec vix quidem esse potest quam quem gessit anno 400; tunc quia facilis fuit librarii lapsus anticipandi hunc § In provincia Carthaginensi lineola una, maxime cum illa vacaret. Attamen doctissimus Pagius antiquam lectionem retinendam censet, quia concilium istud alligasse Idatium putat, nec fallitur, anno Abrahami 2416, qui (ait Pagius, ad annum 405, n. 14) Kal. Sept. anni Christi 399 inchoatur. Sed primum si annus Abrahami 2416 inchoatus sit Kal. Septemb. an. 399, necesse est pridie Kalendas easdem anno 460 finem accepisse. Atqui concilium his an. 40 Kalendis coactum est, si coactum est consulatu I Stiliconis. Non ergo intra annum Abrahami 2416 est celebratum, sed die prima anni 2417, quod nolet Pagius. Deinde annus Arcadii et Honorii 5 secundum Idatium neque in annum Dionysianum 400, quo primum Stilico consul renuntiatus est, neque in Abrahamiticum 2416 incidere potuit, cum annus eorumdem Augustorum 1 innexus sit ab Idatio anno Abrahamitico 2410, qui cum Dionysiano 395 concurrit. Igitur quisquis concilium hoc Toletanum celebratum esse affirmet anno aerae communis 400 ac Abrahamitico 2116, nequit non ipsum conjicere in annum Arcadii et Honorii 6. Quod non animadvertisse Pagium vehementer mirarer, nisi non ipse alibi monuisset periodorum multiplicationem memoriae et animo onerosam esse; a diversa namque annos Idatianos communesque putandi ratione, quam sequitur Pagius, hunc ipsius lapsum fluxisse minime dubito.
 
 
-[0758D] {#pl.74.0758d}
+[758D] {#pl.74.758d}
 2. Natalem Theodosii junioris, qui in aliis Chronici hujus Editionibus illigatus est anno 9 Arcadii et Honorii in hunc annum 7 retraxi, nihil dubitans eidem anno ab Idatio fuisse ascriptum, librariorumque errore in illum annum 9 aerae communis 403 rejectum fuisse. Siquidem in Chronico, sub Severi Sulpicii nomine ab eruditissimo Florio promulgato anno 7 (Florius correxit 8, sed immerito), ita in Ms. legitur: 143 Theodosius junior et Augustus factus est. Constat autem fere omnia quae in eo Chronico a Theodosio Magno usque ad Anthemium scripta sunt, ex Idatio desumpta fuisse. Quapropter haudquaquam ego dubitem Idatium in Chronico ita scripsisse: VII. Thodosius Arcadii filius nascitur et Augustus factus est. Et sane in Vita sancti Porphirii episcopi Gazensis (26 Febr.) ita scriptum est: Theodosius, cum primum fuisset natus, fuit renuntiatus imperator. Quod de acclamatione et assumptione purpurae saltem interpretari possumus; verum si cui de solemni inauguratione interpretanda esse velit verba Idatii, eamque cum Marcellino et Chronico Alexandrino in diem IV Idus Januarii anni 8 Arcadii et Honorii referat, dicam Idatium haec ita distinxisse: VII. Theodosius Arcadii filius nascitur; VIII. Theodosius factus est Augustus. Solis facta defectio III Idus Novemb. Porro apud Severum, post illa verba Theodosius junior, aliquid deesse manifestum est; neque melius locum suppleas quam si legas: Theodosius junior nascitur et Augustus factus est. Atque id etiam suadent quae in eodem Si vero sequuntur; nam addit statim: Sol eclipsim passus, quae certe-eclipsis anno 8 contigit. Haec omnia satis clare demonstrant Idatium natalem Theodosii anno 7 Arcadii et Honorii adnexuisse, librariorumque oscitantia in annum ipsorum 9 delapsum esse.
 
 
-[0759A] {#pl.74.0759a}
+[759A] {#pl.74.759a}
 3. Praeterea. Idatius ad annum Honorii 30, Christi 424, de eodem Theodosio ait: Post obitum Honorii patrui monarchiam tenuit imperii cum esset annorum XXVI. Quae falsa esse necessarium est, si natus fuerit Theodosius anno 403. Verum si pro XXVI legatur XXIV, anteposita nota I notae V, cui facili lapsu postposita est, ut ego existimo, a librario, tunc omnia cohaerent, neque pugnantia scribet Idatius; namque XXIV annos si Theodosius numerabat, dum anno 425 Chronico suo eum ingerit Idatius, natum fuisse oportet anno 401; et si natus est eo anno, cum ad 426 perventum est, XXIV annorum tunc certe erat. Natus est Theodosius IV Idus Aprilis; ita Socrates, lib. VI, cap. 6, et Marcellinus, in Chronico ante Sirmondum edito et in Ms. Brugensi, quod habuit Petrus Franciscus 144 Chiffletius, at in Sirmondiano III Idus legitur. Bollandus, ex Actis sancti Porphyrii episcopi Gazensis deducit natum fuisse die 23 Martii. Sed quae in illis Actis narrantur eum diem non necessario postulant. Et fortasse natus est ejusdem mensis Martii die 29, atque in Socrate et Marcellino pro IV Kal. librarii vitio scriptum est IV Idus Aprilis.
 
 ### Nota XVII, p. 59.
 
 
-[0759C] {#pl.74.0759c}
+[759C] {#pl.74.759c}
 Nota XVII, p. 59.
 Cum Cyrillo, de quo Hieronymus, lib. de Script. eccles., n. 122, testatum reliquit, quod saepe pulsus ecclesia (Hierosolymitana) et receptus ad extremum sub Theodosio principe octo annis inconcussum episcopatum tenuit, Joannes suffectus fuerit circiter annum 387, nullus praeterquam quod idem Hieronymus in suo Chronico commemoraverat, Arianus episcopus ante Joannem Ecclesiam Hierosolymitanam occupaverat. Imo cum de orthodoxia et sanctitate Cyrilli satis abunde constet, utpote qui sanctorum fastis ascriptus est (vide Acta Jesuitarum Antuerpiensium, ad diem 28 Martii), nunquam per ea tempora legitimus fuit Hierosolymorum episcopus Arianus; nam Maximo catholico successit Cyrillus, Cyrillo vero defuncto proxime successit Joannes. Quapropter quos anno 11 duplici ex Constantini Arianos episcopos numerat. Hieronymus filiorum causa, intrusi et pseudoepiscopi dicendi sunt, et quia haeretici, et quia vivente legitimo episcopo Cyrillo, Ecclesiam illam occupaverunt.
 
 ### Nota XVIII, p. 60.
 
 
-[0759D] {#pl.74.0759d}
+[759D] {#pl.74.759d}
 Nota XVIII, p. 60.
 De ingressu Barbarorum in Hispanias Idatius consulatu Honorii VIII et Theodosii III haec tantum in Fastis scripsit: His consulibus Barbari Hispanias ingressi; nec plura. Caetera quae haec habet Chronicon suspecta mihi esse fassus sum in scholio. Equidem cum ingressus Barbarorum in Hispanias inspectante Idatio contigerit, quis ab illo scripta esse credat illa: Alii IV Kal., alii III Id. Octobr. memorant, maxime cum uno eodemque anno dies 28 Septembris et 13 Octobr. in tertiam feriam 145 incidere nequeat, in qua ingressum illum statuit Idatius? Itaque alter eorum dierum subdititius est; cur non et reliqua omnia a verbo illo ingressi? Sed qui vulgatam lectionem fueri velit, diem illum III Idus Octob. corrigat ex Chronico Parvo, legatque IV Id., vel illum penitus rejiciat, ex Excerptis Hispaniae illustratae, ubi primus tantum dies IV Kal. expressus est. Nam cum ab hoc anno ingressus Barbarorum in Hispaniam removeri nequeat, quandoquidem illum confirmat Idatius in Fastis, Isidoro, Prospero et Cassiodoro ipsi assentientibus, satius est ut diem illum III Id., qui feria 4 (habuit enim hic annus cyclum solis XXVI, litt. Dom. C ), aut mutemus in IV Id., qui fuit feria 3, uti etiam dies IV Kal. aut hunc postremum retineamus, illo prorsus abjecto.
 
 ### Nota XIX, p. 60.
 
 
-[0760A] {#pl.74.0760a}
+[760A] {#pl.74.760a}
 Nota XIX, p. 60.
 1. Cum Sirmondus, ex fide Codicis ms., annum 16 Honorii, qui fuit aerae communis 410, post relatam in Chronico Urbis irruptionem mortemque Alarici ad § Debacchantibus consignavisset, Cl. Florius eas notas loco movit et § Alaricus rex Gothorum adjecit, ut irruptio Urbis, obitusque Alarici, sub eo Honorii anno legeretur. Ego autem, quemadmodum facile assentior Idatium, mortem Alarici anno 409 non alligasse, notasque illas § Alaricus moritur adjunxisse, cui idem initium est ac illi alteri Alaricus rex, ita etiam existimo ea quae de Placidiae captivitate atque Urbis vastatione scripsit, sub anno Honorii 15, aerae vulgaris 409 adnotasse. Nam licet omnium ferme scriptorum testimonio constet Romam ab Alarico captam fuisse atque direptam anno Honorii 16, cum tamen contestatum pariter sit, Alaricum non unam tantum in urbem fecisse invasionem, ea omnia quae a § Alani et Vandali usque ad § saltem Alaricus moritur narrat Idatius, anno Honorii 15, Christi 409, non inepte illigare potuit, quia pars eorum maxima hoc anno gesta sunt. Plurimae intra et extra Urbem caedes, cives vehementer vexati; Alaricus Romam ingressus, 146 Placidiam velut obsidem initae cum senatu pacis, et ut ab Honorio confirmaretur, inde adduxit. Haec igitur narrans hoc anno 409 Idatius, cladem Urbis, quia cum iis connexa erat, adjecit. Ut ut sit, quia Ven. Beda, lib. I Histor. Anglor., cap. 2, et Ivo Carnotensis, in Chronico ms., apud Schelestratum, tom. I, dissert. 2, pag. 229, anno 409, excidium Urbis evenisse tradunt, quod novissime Pagius multis asserere aggressus est, transferendum in Idatio non putavi Honorii annum 16 ad § Alaricus rex, ne hunc sententiae suae patronum eripere ipsi velle videar.
 
 
-[0760C] {#pl.74.0760c}
+[760C] {#pl.74.760c}
 2. Caeterum vastitatem Romae illatam non fuisse ante annum 410 ego quoque firmissime assentior. Namque idipsum cuncti historici tradunt, praeter Bedam et Ivonem laudatos, de quorum tamen supputatione dubitare possumus, an quam alii observant ipsi sequantur. Deinde id ipsum rerum quae a nece Stiliconis ad postremam illam Urbis irruptionem gestae sunt magnitudine demonstratur. Siquidem Alaricus non statim ac Stilico interfectus est, in Urbem movit, sed movit non paulo post, cum etiam Eucherius Stiliconis filius extinctus fuerit. Accedente deinde ad Urbem Alarico, eamque obsidione cingente, gemina legatio a senatu ad Honorium, qui Ravennae tunc erat, pro pace cum Gotho ferienda missa est. Post haec ipse etiam Alaricus cum exercitu Ravennam accessit. Longae ibi per internuntios de pacis conditionibus inter ipsum et Honorium tractatio habita est. Praeterea Attalus semel atque iterum purpura indutus atque exutus fuit, quidquid Pagius ad an. 410, n. 10, contra perspicua Orosii et Olympiodori verba reclamet, tyrannidem secundo ab Attalo assumptam anno 414 contendens. Denique ab eodem Attalo tunc temporis expeditio in Africam instituta fuit, ob eamque, quia male cessit, quod Romano tantum milite, exclusis Gothis, suscepta fuerat, Alaricus Attalo imperium abrogavit. Haec autem omnia longiorem quam unius anni moram requirunt. Quare cum Stilico occisus sit 23 die Augusti et 24 Augusti etiam mensis Urbs a Gothis vastata, Stiliconis caedem mense Augusto anni 408, 147 postremam Urbis irruptionem eodem mense Augusto anni 410 cuncti historici consignaverunt.
 
 
-[0760D] {#pl.74.0760d}
+[760D] {#pl.74.760d}
 3. Sed praestat audire Zosimum, qui, referente in sua Bibliotheca Photio. ait: Alaricus Romam iterum obsidens, civibus ad inopiam redactis, obsidionem solvit, eisque imperatorem dedit Attalum, quem tamen deinde rursus abdicavit imperio; atque ad Honorium Augustum Ravennae tunc agentem foedus cum eo initurum misit. Assarus vero (Sarum appellant continuo reliqui), Gothus et ipse, Alarici rebus impedimentum injecit. Atque hunc (addit Photius) sexti historiarum libri finem facit Zosimus. Agnovit id ipsum Pagius, ad annum 410, n. 5, dum ait: Deinde loquitur (Zosimu) de pugna inter Alaricum et Sarum ducem habita; quo praelio ex parte narrato, opus ejus absolvitur, reliquis injuria temporum deperditis. Hinc liquide constat Romam ter a Gothis obsessam fuisse, quod diserte tradit Sozomenus, lib. IX, capp. 6, 8 et 9. Et expresse Zosimus iteratae obsidionis meminit, eamque Alaricum solvisse, deindeque de pace cum Honorio ineunda cogitasse atque serio egisse narrat, cui conciliandae impedimentum objecit Sarus. Plura non legimus in historia Zosimi, quam nunc habemus, vir Pagius ipse agnoscit, ad an. 410, n. 5. Et tamen postquam ipse historiae suae finem posuit, et Sarus injuria Alaricum lacessivit, irruptio illa subsecuta est, qua capta Roma atque vastata est. Quare incredibile prorsus fit tertiam hanc et postremam Urbis expugnationem ante annum 410 contigisse.
 
 
-[0761B] {#pl.74.0761b}
+[761B] {#pl.74.761b}
 4. Tertulli praeterea consulatus id ipsum, ut ego sentio, clarissime demonstrat, mirorque doctissimum Pagium, ad an. 410, n. 8, ex eo consulatu Urbem ab Alarico vastatam esse anno 409, collegisse. Tertullusne post Attali abdicationem, post Urbis direptionem atque Gothorum inde abitum, ausus fuisset consulis nomen usurpare? At Pagius adducto Zosimo ait: Attalum postridie (quam imperator appellatus est) senatum ingressum Tertullum consulem designasse, quod anno 409 sine dubio factum . . . Urbemque tunc ab Alarico direptam. Imprimis haec Tertulli designatio quid ad rem faciat 148 nondum capio. E contrario vero consulatus, anno 410, per aliquot menses intraque Urbis tantum moenia a Tertullo gestus, eam initio saltem illius anni a Gothis nondum depraedatam fuisse atque desertam ostendit. Quare appetente illo anno 410, turbatis maxime rebus, Gothisque circa Urbem omnia occupantibus, licuit in ea Tertullo personatum consulem agere, donec post Romae cladem, Gothis inde discedentibus mense Augusto ejusdem anni 410, ea consulatus umbra etiam evanuit. Hinc Orosius umbratilem consulem Tertullum appellat, lib. VII, cap. 42; Prosper et Marcellinus, in Chron., non modo consulatum ejus praetereunt, verum etiam expresse notant unicum eo anno consulem fuisse orientalium partium Varanem. Idatius quoque ita Tertulli consulatum asserit, ut neganti propior sit. Deinde ubinam legit Pagius Urbem captam ac direptam fuisse a Gothis, statim ac Attalus imperator et Tertullus consul designatus fuit? Zosimus tam longe abfuit ut hoc scripserit, ut disertis verbis contrarium tradat inquiens: Alaricus Romam iterum obsidens, civibus ad inopiam redactis, obsidionem solvit, et reliqua supra exhibita. Quid quod tot tantaque ab hoc tempore usque ad excidium Urbis gesta sunt, ut hic integer solidusque annus vix sufficiat; quod jam antea satis superque ostendisse me existimo. Ut autem Pagius plura de Urbis direptae anno a veritate aliena scriberet, inde natum est quod ad scribendum accesserit, sibi persuasum habens bis tantum a Gothis Romam obsessam fuisse. Hinc quod in tertia expugnatione contigit, quodque de illa antiqui scriptores narrant de secunda, quae tertiam anno uno antevertit, interpretatus est. Idatius ergo cum de Urbis calamitatibus anno superiori, quando semel et iterum obsessa est, loqui coepisset, postremae illius cladis eodem illo anno meminit ante scenae quidem finem.
 
 
-[0761D] {#pl.74.0761d}
+[761D] {#pl.74.761d}
 5. Tum etiam Placidiam ab Alarico captam in Urbe memorat; et reipsa eo anno 409 inde a Gothis abducta est. Namque Zosimus, qui historiae ante tertiam Urbis irruptionem, ut modo dictum est, finem fecit, haec de Placidia, lib. VI, scribit: Placidia soror imperatoris apud Alaricum manebat, vicem illa 149 quidem obsidii modo quodam implens, ita tamen ut honore omni cultuque regali frueretur. Ex quibus nonnulla, quae supra dicta sunt, confirmantur, et Alarici comitas et magnanimitas ostenditur, qui regiam virginem splendide et, ut cum Plauto loquar, basilice habuit.
 
 ### Nota XX, p. 60.
 
 
-[0762A] {#pl.74.0762a}
+[762A] {#pl.74.762a}
 Nota XX, p. 60.
 1. Consulto ab Idatio scriptum est, indultum esse a Gothis in Urbis excidio iis qui ad sanctorum limina confugerunt; non enim basilicae tantum Apostolorum, sed ut testatur divus Augustinus, lib. I de C vit., cap. 1, Martyrum etiam loca in illa vastatione Urbis ad se confugientes suos alienosque receperunt, ita ut quod in Romanos jure belli fieri licuisset, illicitum sibi esse judicarent Gothi. Ait ibidem, lib. II, cap. 2, Augustinus, quin etiam universum militibus suis Alaricum indixisse, ut in quantum possent, praedae inhiantes, a sanguine temperarent. Ita Orosius refert, lib. VII, cap. 39. Parsum quoque est maxima, imo omni fere ex parte, domibus atque aedificiis civitatis. Idem Orosius, cap. 40, de hac clade loquens, inquit: Cujus rei quamvis recens memoria sit, tamen si quis populi Romani multitudinem videat et vocem audiat, nihil factum, sicut etiam ipsi fatentur, arbitrabitur, nisi aliquantis adhuc existentibus ex incendio ruinis doceatur. Ita a Gothis in Romanos act in est. Quod confirmat Olympiodorus, qui quarto ab irruptione anno, praefecturam Urbis gerente Albino, eam ad pristinum rediisse statum tradit. Quicunque autem ista comparet cum iis quae Romani ipsi tum in Deum tum in homines impie crudeliterque admiserant, inveniet profecto longe eos mitiora quam quae fecerant passos fuisse.
 
 
-[0762B] {#pl.74.0762b}
+[762B] {#pl.74.762b}
 2. Nam praeter enormia quibus tunc laborabant vitia, quaeque divus Augustinus, Orosius, Salvianus, Sozomenus et alii exprobrant, quanto illi atrocius in reliquum pene orbem terrarum grassati sunt? Ut taceam praeclarissimas urbes Carthaginem, Corinthum, Syracusas, Tarentum et virtutis merito clariorem his omnibus Numantiam, innumerasque alias, unus Sempronius 150 Gracchus CCC oppida intra Hispaniae limites ferro et igne vastavit. Polybius in fragmentis id testatur. Orosius, lib. IV, cap. 20, excisa fuisse ab hoc Graccho ait oppida CCCL. Sed lege CCCV, nam libri variant et hic numerus propius accedit ad Polybianum. Quid etiam Julius Caesar in Galliis? Praeter civiles victorias, XI centena et XCII millia hominum ab eo occisa praeliis confessus est ipse. Verba sunt Plinii, Hist. lib. VII, cap. 25. Totidem uno Gallico bello victimas insanae ambitioni suae victimarius iste Julius mactavit. Sed non est cur antiquiora quaeramus. Heraclianus comes Africae hoc eodem tempore truculentius quam Gothi saeviit in Romanos suos, qui ex Urbis naufragio emergentes crudeliora, ut scribit Hieronymus, epist. 8, invenere Africae littora. Denique multa non barbarae aut ferae, imo egregiae indolis exempla dedere tunc Gothi, uti narrant Hieronymus, Augustinus, Orosius, Sozomenus atque alii. Scio duobus non retro saeculis a magno viro scriptum fuisse, Urbe a Gothis occupata, Titum Diaconum pecuniam pauperibus distribuentem tribuni barbari jussu per Gothos Arianos occisum fuisse. Quid Gothi tantum virum laeserint nescio; at quam immerito ipse Gothos Gothorumque nepotes frequenter traducat norunt omnes. Porro sanctus Prosper, necis sancti Titi testis singularis, longe aliter ad consulatum Theodosii XII et Valentiniani II reminarrat, quod jam olim viri in Gallia doctissimi adnotarunt. Verba Prosperi, infra, nota 43, exscripta reperies.
 
 ### Nota XXI, p. 60.
 
 
-[0762D] {#pl.74.0762d}
+[762D] {#pl.74.762d}
 Nota XXI, p. 60.
 Alaricus, ut narrat Isidorus in Historia Gothorum, paulo post cladem Urbis vita functus est 27 regni sui anno, Honorii 16, aerae vulgaris 410. Cum ergo Isidorus Idatium exscribat, non temere credidi Alarici mortem librariorum vitio anno Honorii 15 subditam fuisse, uti in libris editis videmus, attamen alligandam esse anno ejusdem Honorii 16, atque hanc notam a § Debacchantibus avulsam § Alaricus moritur praeponendam. Itaque tertio, non sexto die, ut perperam Marcellinus 151 in Chronico tradit, Alaricus sponte sua cum suis egressus et Campaniam Lucaniamque pervagatus, tandem in Brutiis prope Consentiam morbo correptus interiit. Eo ingenti luctu et superbo funere elato, Visigothi regnum Ataulfo ejus consanguineo (certe affini, nam uxoris Alarici frater erat) et forma et mente conspicuo tradunt. Ita Jornandes, in Geticis, n. 54 et 55, ubi alia, si vis, legere poteris. Quo autem die Alaricus mortuus sit, quove rex factus Ataulfus, certo statui non potest, cum nihil horum ab historicis litteris mandatum sit. Sed neutrum ante Novembrem anni 410 contigi se ex eo colligitur, quod capta Roma est die 24 Augusti, Paulo Diacono et Theophane testibus. Post triduum, id est, 27 aut 28 die ejus lem mensis, eam deseruit Alaricus, et in Campaniam irruens reliquam Italiam usque ad Siculum fretum peragravit, quae duos ut minimum tresve menses requirunt.
 
 ### Nota XXII, p. 62.
 
 
-[0763B] {#pl.74.0763b}
+[763B] {#pl.74.763b}
 Nota XXII, p. 62.
 1. Dum Idatius Hispanos, quae in castella sese et urbes receperunt, Barbarorum se subjecisse servituti ait, non ita illius verba accipias ut existimes suam eos libertatem amisisse. Namque his in locis cum a Barbaris expugnari non possent, ad extremum pax inter utrosque conciliata est, atque Hispani majorem quam antea libertatem quodammodo nacti sunt, cum neque Barbaris neque Romanis servire cogerentur. Siquidem a Barbaris tutos eos reddebat locorum munitio, a Romanis vero eorumque tum temporis effreno dominatu Barbari ipsi. Caeterum inter Romanos etiam tum numerari avebant Hispani ob imperii, cui diu suberant, majestatem, et ut a Romanis, si fors ferret, adjuvarentur. Quod sane saepius experti sunt Gallaeci, uti pluribus locis scriptum reliquit Idatius. Magistratus etiam ab imperatore accepisse eos puto, quotiescunque ab Urbe ipsis mittebantur. Sed raro in Gallaeciam missos crediderim, ubi ab anno 400 fusi per campestria Suevi omnia itinera commeantibus Roma in Gallaeciam claudebant. Ergo per haec 152 tempora electum a civibus in unaquaque urbe ac oppido magistratum rempublicam administrasse et libertatem suam populos servasse existimo. Quin etiam id aperte testatur Isidorus in Histor. Suevor., ubi haec ait: Gallaeci (ita leges, non Galliciae uti Grotius, neque Galliae uti Labbeus, legunt) in parte provinciae regno suo utebantur. Attamen Idatius Hispanos sese barbaris submisisse ait, quia passi sunt eos in provincia consistere, atque uberiores et fecundiores agros possidere. Quibus saepe non contenti, reliquos etiam, qui ex pacis conditionibus antiquis locorum dominis cesserant, continuo depopulabantur, urbibusque etiam ac castellis assidue imminebant. De hac igitur servitute loquitur Idatius, quae Gallaecos frequentibus et fere quotidianis Suevorum infestationibus obnoxios reddebat.
 
 
-[0763D] {#pl.74.0763d}
+[763D] {#pl.74.763d}
 2. At quantumcunque haec servitus molesta esset Hispanis, longe illos Gallosque graviorem his temporibus a Romanis, dum ipsis subjecti erant, sustinuisse testantur Orosius et Salvianus. Orosius quidem de hac re loquens, lib. VII, cap. 41, ait: Post hoc (id est post magnos cruentosque barbarorum incursus in Hispanias, quorum antea meminerat) continuo barbari exsecrati gladios suos ad aratra conversi sunt residuosque Romanos (Hispanos intelligit, qui pars fuerant imperii Romani) ut socios modo et amicos fovent, ut inveniantur jam inter eos Romani quidam, qui malint inter barbaros pauperem libertatem quam inter Romanos tributariam servitutem sustinere. Similia habet Salvianus, lib. VI de Gubern., agens de Gallis sponte sua ad Gothos declinantibus: Ad barbaros, inquit, migrant et commigrasse non poenitet; malunt enim sub specie captivitatis vivere liberi quam sub specie libertatis esse captivi.
 
 ### Nota XXIII, p. 63.
 Nota XXIII, p. 63.
 
 
-[0764A] {#pl.74.0764a}
+[764A] {#pl.74.764a}
 Idatius noster in Fastis, Lucio consule, qui anno 413 nomen dedit, ait: Occisi sunt Jovinus, Sebastianus et Heraclianus abolitus. Subscribit Prosper. At Marcellinus Jovini et Sebastiani necem anno praecedenti alligat. Potior est Idatii 153 atque Prosperi auctoritas. De iisdem tyrannis Orosius, lib. VII, cap. 42: Jovinus, inquit, vir Galliarum nobi issimus, in tyrannidem mox ut assurrexit, cecidit; Sebastianus frater ejus hoc solum, ut tyrannus moreretur, elegit; nam continuo, ut est erectus, occisus est. Olympiodorus Jovinum apud Mundiacum (lege Mogunciacum), Germaniae urbem, tyrannidem arripuisse tradit studio Goaris Alani et Guntarii (aliis est Gundicarius) Burgundionum praefecti. Addit praeterea Jovinum aegre tulisse Ataulfum sibi appropinquasse, pariterque Ataulfum Jovino succensuisse, quod is se invito Sebastianum fratrem imperatorem renuntiaverit. Quare utrique Ataulfus infestus Sebastiano caput abscidit, Jovinum vero ad Honorium vivum remisit. Haec Olympiodorus, qui in Italia, ubi erat Honorius, necem Jovino illatam aperte significat. Prosper tamen et Marcellinus Idatio consentiunt, dum utrumque fratrem in Callia interfectum fuisse narrant.
 
 ### Nota XXIV, p. 64.
 
 
-[0764B] {#pl.74.0764b}
+[764B] {#pl.74.764b}
 Nota XXIV, p. 64.
 1. De nuptiis Ataulfi et Placidiae Olympiodorus apud Photium haec prodit: « Ataulfo studio ac consilio Candidiani nuptiae cum Placidia conveniunt. Januario mense nuptiis dies dictus Narbone Galliae urbe, in domo Ingenii cujusdam primarii ejus urbis viri. Hic digniore loco residente Placidia in atrio Romano more adornato habituque regio, assedit ipsi et Ataulfus lana indutus omnique alio amictu Romano. Inter alia nuptiarum dona donatur Ataulfus ( ab Ataulfo legi debet; nam non Ataulfus a Placidia, sed Placidia ab Ataulfo his muneribus donata est) etiam quinquaginta formosis pueris serica veste indutis, ferentibus singulis utraque manu ingentes discos binos, quorum alter auri plenus, alter lapillis pretiosis vel pretii potius inaestimabilis, quae ex Romanae urbis direptione Gothi depraedati sunt. Hinc versus canuntur epithalamii, Attalo praecinente, dehinc Rusticio atque Phoebadio. Nuptiis finis datus lusu gaudioque ingenti Barbarorum simul et Romanorum, qui cum eis erant. »
 
 
-[0764C] {#pl.74.0764c}
+[764C] {#pl.74.764c}
 154 2. Hinc liquide infertur et tempus et locum harum nuptiarum ignorasse auctorem Miscellae, dum, lib. XIII, celebratas esse ait Foro Cornelii, antequam Ataulfus ab Italia discessisset. Patet deinde ex assignato ab Olympiodoro nuptiarum mense Januario doctissimum Pagium hallucinatum esse vehementer, dum persuasissimam eam imbibit opinionem de annis Idatianis ab Octobri auspicantibus. Nam si ita esset, profecto vindemiae anni 413 aerae vulgaris et nuptiae Ataulfi et Placidiae mense Januario consequente celebratae eidem anno alligatae essent ab Idatio in Chronico, nimirum anno Abrahami 2430, in cujus primum mensem vindemiae, in tertium vero nuptiae incidissent. Atqui non ita ab illo factum est; sed contra vindemias, quarum tempore Gothi ingressi sunt Narbonem, anno 19 Honorii, nuptias vero anno 20 ascripsit. Exinde igitur manifestum est Idatium annum 19 Honorii et Abrahami 2429 finem usque Decembris, qui proxime post illas vindemias insecutus est, perduxisse, eoque ibi absoluto, novum a Januario sequenti annum inchoasse, videlicet Honorii 20, Abrahami 2430, die prima anni Christiani 414. Sed hoc ipsum positus notarum chronologicarum Chronici evidentissime demonstrat.
 
 
-[0764D] {#pl.74.0764d}
+[764D] {#pl.74.764d}
 3. Denique Philostorgius, mendacissimus alioquin scriptor, Ataulfum duxisse Placidiam tradit, vivente prima ipsius uxore, quod nullus alius prodidit neque quisquam, opinor, crediturus est.
 
 ### Nota XXV, p. 64.
@@ -276,73 +275,73 @@ Nota XXV, p. 64.
 1. Idatius, in Fastis, sub consulibus Honorio X et Theodosio VI, id est anno aerae communis 415, postquam inventionem sacrarum exuviarum divi Stephani contigisse narravit, 6 feria, die 3 Decemb., addit: Exstant ex his gestis epistola sancti Luciani presbyteri et sancti Aviti presbyteri Bracarensis, qui tunc in Hierosolymis degebant. Lucianus, cui facta est revelatio, Graece historiam hujus inventionis scripsit; Avitus Latinam fecit. Exstat autem tom. X operum divi Augustini, pag. mihi 630.
 
 
-[0765A] {#pl.74.0765a}
+[765A] {#pl.74.765a}
 155 2. Avitum hunc non nemo forsan eumdem illum esse existimabit cui Hieronymus epistolam misit LIX, in qua de Origenis erroribus sermo est. Porro causa tunc non levis suberat, quamobrem Hispani Hieronymum de Origene consulerent. Ea declarat Orosius in commonitorio quod tom. VI oper. divi Augustini insertum est. Tempus deinde optime congruit: nam ea epistola est circa annum 413, quod ex illius exordio constat, ubi Hieronymus ante annos decem de eodem argumento litteras se ad Pammachium dedisse affirmat. Atqui litterae hae ad Pammachium anno circiter 404 scriptae sunt; in iisdem enim legimus a morte tum Origenis annos numerari CLI. Origenes autem mortuus est anno 253; igitur ex his omnibus annus elicitur 414. Si autem non omnes integri atque completi sint, recte eam epistolam ad Pammachium ad annum 403 referemus, et epistolam ad Avitum ad annum 413; si vero integri, altera anno 404, altera 413 scripta erit.
 
 
-[0765B] {#pl.74.0765b}
+[765B] {#pl.74.765b}
 3. Scio, doctissimum Pagium, eam ad Pammachium epistolam anno 399 ascribere, ductum testimonio ipsius Hieronymi, qui ante annos XX quam eas ad Pammachium litteras mitteret, Constantinopoli se cum Gregorio Nazianzeno fuisse significat. At deceptus est Pagius, magnusque etiam Baronius, dum credunt Hieronymum Constantinopoli Gregorium convenisse anno 379. Siquidem Gregorius post synodum Antiochenam eodem anno 379, mense Octobri, habitam, ex Syria Constantinopolim profectus est, ad eumque postea Hieronymus accessit. Nihil autem similius vero est quam quod Hieronymus istud iter non arripuerit, nisi postquam ad Orientem fama pervenit, ecclesias Constantinopoli Arianis ereptas fuisse Catholicisque restitutas Theodosii Magni edicto, quod Thessalonicae promulgatum sive conditum est III Kal. Martii anni 380 habeturque l. II de fide cath., Cod. Theod. Unde fieri vix potuit ut Hieronymus Constantinopolim advenerit, nisi eodem anno 380 labente. Substitit etiam in eadem urbe anno insequenti 381, dum generale concilium habebatur; quod testatur idemmet Baronius ad eumdem annum, colligiturque 156 ex ipso Hieronymo, lib. de Scrip. Eccles., in Gregorio Nisseno. Igitur cum ex his omnibus recte conficiatur, fieri non potuisse ut annus 20 a commoratione Hieronymi in urbe Constantinopolitana completus fuerit ante annum 402, completum autem fuisse tradit idem Hieronymus, dum ait: Habetur liber in manibus ante XX annos editus, quae sunt verba ejus in laudata epistola ad Pammachium 65, multo probabilius est, quos ab incolatu suo in urbe Constantinopolitana ad scriptam a se epistolam ad Pammachium, annos XX, et amplius quoque a scripta hac epistola ad scriptas Avito litteras annos X ipse numerat, ab anno 412 vel, ut potius, ab anno 413, retrorsum numerando, putandos esse; non vero ab anno 379. Maxime cum hic computus atque prior ille quem supra deduxi ex annis Origenianis optime inter se cohaereant.
 
 
-[0765D] {#pl.74.0765d}
+[765D] {#pl.74.765d}
 4. Quod si hic Avitus ille etiam sit qui ex Hierosolymitana peregrinatione Origenis libros in patriam secum advexit, equidem vel sanctorum locorum desiderio vel taedio patriae, quam a Barbaris dilacerari cernebat, vel Hieronymum consulturus, iterum in Palaestinam post annum 409 navigare potuit, cum semel antea eam peregrinationem confecisset, quando ex ea rediens Origenis libros attulit. Si ita est, Orosius profecto Bracarensis dicendus erit, cum ipse in Commonitorio Avitum illum civem suum appellet. Ego ex Aviti nomine (quod ea Hispaniae ora frequens jam olim fuisse constat ex antiquis incriptionibus apud Gruterum, pag. 31, n. 8; pag. 93, n. 2; pag. 252, n. 5, et apud Barveirum, in Itiner., pag. 49), item ex peregrinatione in Palaestinam per ea tempora a Gallaecis frequentata, demum ex Priscilliani erroribus, qui nullibi magis quam in Gallaecia invaluerant, quosque Orosius conjunctim cum Origenianis in eodem Commonitorio Augustino praeposuit, non omnino temere credi posse existimo, Avitum, qui libros Origenis in Hispaniam asportavit, Bracarensem, aut saltem Gallaecum fuisse. Sed tamen certum id esse non affirmo; tantummodo nostrae historiae illustrandae desiderio suspicionem hanc meam volui exponere.
 
 ### Nota XXVI, p. 65.
 
 
-[0766A] {#pl.74.0766a}
+[766A] {#pl.74.766a}
 Nota XXVI, p. 65.
 157 1. Ataulfus, ut in scholio adnotatum est, Narbonam anno superiore deseruit, et Barcinonam in Hispania occupavit, ubi insequenti anno interfectus est, qui fuit aerae vulgaris 416. Morales igitur, lib. XI, cap. 12, ingressum Gothorum in Hispaniam regnique eorum in illa initium perperam in eumdem hunc annum 416 distulit. Longius aberravit Majansius, dum in praefat. ad opera chronologiae Marchionis Mondex., n. 80, haec scripsit: El Reyno de Espana empeso ano 420 . . . quando los Godos sortearon entre si las provincias de Espana de la manera que escribe Idacio Obispo de Lamega en su Chronicon y S. Isidoro, copiandale in Vandalorum Historia, aera 459. Non recte; nam Gothicum in Hispania regnum ex Idatio anno aerae vulgaris 420 neutiquam auspicatum est, sed 415. Sortitio provinciarum a Barbaris facta est, ex eodem Idatio, anno 411, quo Gothi nondum Italia excesserant Alpesve superarant, ut in Hispaniam venirent. Quare non hi, sed Vandali, Alani, Silingi atque Suevi provincias inter sese sortiti sunt. Eamdem provinciarum divisionem Isidorus aerae 449 adnectit, non vero 459, ut ait Majansius, qui haec omnia posuit, ut exinde conficeret regni Gothici annum 985 in 1407 Dionysianum incidisse, quod ut cliceret, necesse erat ut regni Gothici exordium anno aerae vulgaris 423 illigasset. Neque melius doctissimus Pagius Ataulfi mortem retro ad annum 415 (ibi ipsum lege, n. 23), auctoritate Chronici Alexandrini, in quo sub consulibus Honorio X atque Theodosio VI haec leguntur: Mense Goripiaeo, VIII Kal. Octob., die Veneris, nuntius allatus est de caede Ataulfi barbari in partibus superioribus. Ex quibus elicit Pagius, mortem Ataulfi die 24 Sept. anni 415, in quem incidit ille consulatus, contigisse, et, Idatium a Kal. Octob. annum exordiri. Verum si Pagius de hoc annorum initio ideo nos nunc monuit, ut Idatio cum auctore Chronici Alexandrini de anno necis Ataulfi convenire nobis persuademus, frustra est; nam 24 illo die 158 Sept. Abrahami annus 2332, cui necem Ataulfi alligat Idatius, nondum in cursu erat, sed octavo post die, nempe Kalendis insequentis Octobris, Pagio affirmante, inchoatus est. Quare dicendum incunctanter, Ataulfum occisum fuisse anno aerae vulgaris 416, cui in Idatii Chronico ex integro respondet annus Abrahami 2332 et 22 Honorii; praesertim cum divus Isidorus in Hist. Gothor. sex illi regni annos tribuat, et nequidem quinque regnasset, si 24 die septembris anni 415 interfectus fuisset. Nam a mense Novembri an. 410, quo citius regnum accipere non potuisse Ataulfum nota 21 ostendi, ad 24 Sept. anni 415, quinque non integri anni numerantur. Quapropter nisi Isidoro atque Idatio, quorum testimonium in rebus praesertim Hispaniae longe potius est quam Chronici Alexandrini, refragari velit Pagius, Ataulfi necem ascribat oportet anno 416. Hinc etiam illud insuper liquet, desumptum ex Ataulfi caede argumentum nihil facere ad exordium annorum Idatianorum elicendum; nam divus Isidorus, qui annos aerae Hispanae in Januario auspicatur, caedem Ataulfi ascribit aerae 454 et anno 22 Honorii, id est anno aerae vulgaris 416, si quidem huic anno alligat regnum Sigerici. Cum ergo ex Olympiodoro constet Sigericum septem tantum regnasse dies, necesse est mortem Ataulfi demortui mense Septembri, et regnum Sigerici in eumdem annum Julianum incidisse aerae vulgaris 416; ut tradit Isidorus. Itaque de die ac mense caedis Ataulfi fortasse non falsa narrat auctor Chronici Alexandrini, tantumque ab eo peccatum erit in anno designando, dum pro Honorio et Palladio, qui consulatum gessere anno 416. Honorium atque Theodosium, et sub eis mortem Ataulfi scripsit. Denique Jornandes, in Geticis, n. 55, dum de Ataulfo ait: Tertio anno postquam Gallias Hispaniasque domuisset, occubuit, tam ambigue loquitur, ut, si velis, colligere ex eo possis Ataulfum anno 418 aut 419 obiisse.
 
 
-[0767A] {#pl.74.0767a}
+[767A] {#pl.74.767a}
 2. De interfectore Ataulfi, de necis loco et causa, haec narrat Olympiodorus: Interficitur Ataulfus, dum equos suos in stabulo 159 de more contemplatur, a Gotho quodam ejus domestico, Dobbi nomine, cum hanc veteris odii vindicandi occasionem ille captasset; hujus enim prior dominus, Gothicae partis rex, fuerat ab Ataulfo e medio sublatus. Exin Dobbium receptum Ataulfus in suam familiam asciverat, qui in ultionem prioris domini alterum hunc injecta manu violenta sustulit. Et haec Olympiodorus. At Jornandes, de rebus Geticis, n. 55, de eadem Ataulfi nece ait: Occubuit gladio illo perforato Vernulfi, de cujus solitus erat ridere statura. In his Olympiodori et Jornandis verbis interfectoris Ataulfi nomen diversum est. Reliqua neque inter se neque ab Idatianis valde discrepant, nisi quod Olympiodorus pluribus rem exponit. Qui cum plura etiam alia de Ataulfo tam distincte singillatimque describat, cum eodem Ataulfo Narbonae Barcinonaeque fuisse videtur.
 
 ### Nota XXVII, p. 65.
 
 
-[0767B] {#pl.74.0767b}
+[767B] {#pl.74.767b}
 Nota XXVII, p. 65.
 Pagius, ad an. 415, n. 25, ex XIV. Cod. Theod., de Infirmandis his quae sub tyrannis, deduci posse putat ante Kal. Mart. anni 416 inter Valliam et Honorium de pace conventum fuisse. Sed cum Vallia non ante hunc annum, verum ipso jam labente, Gothorum rex fuerit renuntiatus, quod ex supra dictis abunde constat, multo post Kal. Mart. ejusdem anni pacem illam confectam fuisse necesse est. Quid quod lex ea, ut mea quidem sententia fert, non eos respicit qui alicui ex tyrannis, sed eos qui praedae sese latrocinioque dedentes, interturbatis rebus, Bacaudarum factionem a temporibus Diocletiani fere exstinctam initio hujus saeculi in Galliis suscitaverunt, duravitque non ibi modo, sed etiam in Hispaniis centum et eo amplius annos. Hos homines, ut ad tecta et oppida redigeret ex saltibus atque inaccessis locis, allicit Honorius melioribus illis verbis ejusdem legis: Si qua per fugam aut per congregationem infelicium populorum, etc. Praeterea cum lex XI et XII de Indulg. Crim., eod. Cod., datae fuerint, quando bellum tota Italia fervebat, cur praedicta lex de Infirmandis 160 dari non potuit antequam pax cum Gothis iceretur? Igitur certius est foedus istud percussum fuisse desinente quam ineunte anno 416. Neque enim statim ab electione Valliae iniri potuit; quin imo postquam de hac electione Ravennae auditum est: Emplutius Magistrianus ad Vallium Gothorum praefectum mittitur (ab Honorio), qui pacis foedera iniret Placidiamque reciperet. Ille vero commode recepit, missaque frumentatione sexcentorum millium, Placidia Emplutio tradita ad Honorium fratrem remittitur. Haec scripta reliquit Olympiodorus, quae brevi tempore confici non potuerunt. Quare si Ataulfus vergente anno 416 interfectus est, Valliaque post ipsum accepit regnum (Sigericum non est cur modo numeremus), pax ista eodem anno desinente firmata est. Marcellinus haec anno 414 tribuit.
 
 ### Nota XXVIII, p. 65.
 
 
-[0767D] {#pl.74.0767d}
+[767D] {#pl.74.767d}
 Nota XXVIII, p. 65.
 De Constantii et Placidiae nuptiis Olympiodorus haec narrat: Honorius imperator Placidiam licet invitam Constantio in manum tradit ipso quo consulatum iniit die. Iniit autem consulatum II (nam de hoc loquitur Olymp.) Kal. Jan. anni 417. Harum nuptiarum Idatius noster, Prosper et Cassiodorus, anno 416 ideo meminerunt, quia tum Placidia desponsata est Constantio ab Honorio, licet tradita non sit ante diem primam insequentis anni.
 
 ### Nota XXIX, p. 66.
 
 
-[0768A] {#pl.74.0768a}
+[768A] {#pl.74.768a}
 Nota XXIX, p. 66.
 1. Duplex in describendo § Durante episcopo contractum est a librariis vitium; nam et de sua illum sede dejecerunt, et notis his chronologicis XXV, quas Idatius eidem certissime indiderat, spoliaverunt, eas rejicientes in § Inter Gandericum, ubi illas nunc profert Editio Sirmondiana. Ultimum hoc vitium correxit Florius, praedictasque notas suo loco restituit. Optime id quidem exque auctoritate ipsius Idatii in Fastis, ubi consulatui Monaxii et Plintae, qui in annum aerae vulgaris 419 et Honorii 25 incidit, terrae motus illos Palaestinae 161 alligat; ibi enim haec habet: Sanctus Joannes Hierosolymorum episcopus, qui supra epistolam dirigit per Ecclesias orbis terrarum, quae habetur de signis terroribusque divinitus perpetratis. Et ne quis dubitet eumdem hic Idatium loqui qui Chronicon scripsit, animadvertat, quaeso, pari utrobique errore haec sub episcopo Joanne contigisse ab auctore affirmari. Quod sane argumentum est utrumque opus ab eodem fonte manasse, ut in dissert. praevia, n. 37, observatum est. Marcellinus quoque in Chronico sub iisdem consulibus eos terraemotus Palestinae consignat.
 
 
-[0768B] {#pl.74.0768b}
+[768B] {#pl.74.768b}
 2. Sane correctione doctissimi Florii praedictus § Durante episcopo anno suo, id est Honorii 25, restitutus est, verum non suo loco; namque collocari procul dubio debuit post §§ Vandali Silingi et Alani qui, in quibus bella quae gessit Vallia anno 418 Idatius commemorat. Neque enim eo anno occisus fuit, teste Orosio, qui, finem suis Historiarum libris eodem anno faciens, haec, cap. ult. lib. VII, scribit: Nunc quotidie apud Hispanias geri bella gentium et agi strages ex alterutro Barbarorum crebris certisque nuntiis discimus. Praecipue Valliam Gothorum regem insistere patrandae paci ferunt. Refragatur tamen Pagius ad annum 417, n. 23, quo Orosium opus suum in Hispania absolvisse duplici errore affirmat. Nam primum Orosius finem operi imponere se testatur anno mundi Eusebiano (Eusebii enim chronologiam secutus est, ut constat ex cap. 1, lib. I) 5618, qui cum anno aerae communis 418 concurrit, ut calculos subducenti perspicuum fiet. Siquidem in chronologia Eusebii annus 1 aerae vulgaris respondet anno mundi 5201. Igitur annus aerae vulgaris 418 concurrat necesse est cum anno mundi 5618. Sed neque unquam fieri potest ut annorum aerae communis impar numerus, puta 417, pari annorum numero, sive mundi, sive Abrahami, sive Eusebii chronologia respondeat, cum ab impari earum epocharum numero epocha Christiana initium suum sumpserit. Quapropter 162 in Chronicon Prosperi ubi annus mundi 5618 cum Monaxii et Plintae consulatu connectitur, qui nomen dederunt anno aerae Christianae 419, mendum irrepsit; nam ibi annus mundi 5619 consignandus certissime fuerat. Verum hujusmodi vitium totum illud Chronicon foedavit, ex quo in ejus aditu inscriptus est annus mundi 5580, cum consignandus fuisset 5579, quod jam alibi demonstratum est.
 
 
-[0768D] {#pl.74.0768d}
+[768D] {#pl.74.768d}
 3. Deinde allata modo ex eodem Orosio verba evidenter ostendunt eum, dum illa scriberet, alibi quam in Hispania fuisse; ait enim: Nunc quotidie apud Hispanias bella geri . . . . crebris certisque nuntiis discimus. Haeccine ab Orosio scribi poterant in Hispania consistente? Ubi vero tum erat? In Africa; quod ipse clarissime prodit, lib. V, cap. 2. Utrumque praeterea ex epistola Severi in minori Baleari episcopi (apud Baronium, anno 418) satis certo colligitur, nam in ea Severus, de Orosio loquens, ait: Presbyter quidam sanctitate praecipuus ab Hierosolyma veniens. Magonae non longo tempore moratus est. Qui postquam transvehi ad Hispanias, sicut desideraverat, nequit, remeare ad Africam denuo statuit. Haec autem contigisse tradit Severus initio Februarii post consulatum Honorii et Constantii iterum, qui consules fuerunt anno 417. Porro ab Hierosolyma Orosium venire ait Severus, quia exinde iter in Hispanias exorsus ille est, ibique sacrarum divi Stephani exuviarum reliquias adeptus erat, in quarum honorem Deus ingentia illa prodigia, quae narrat in epistola sua Severus, operatus fuerat. Attamen Orosius, priusquam Magonem appulisset, in Africam delatus est, ut constat ex litteris Aurelii Carthaginensis et aliorum episcoporum provinciae proconsularis ad Innocentium, pontificem Romanum, ex synodo habita die 23 Augusti anni 416 datis. In eadem Africa perstitisse Orosium usque ad initium anni 418 fere certum est. Sed tum ex ea solvens, cum in minorem ex Balearibus insulam descendisset, ibique infestari omnia a Barbaris in Hispania cognovisset, remeare in Africam statuit. Ubi ab Augustino, ut puto, hospitio exceptus, ipsius rogatu libros Historiarum 163 eo anno 418 aut a capite ad calcem totos confecit, aut incoeptos antea, sive anno 416, sive 417, tum demum absolvit.
 
 ### Nota XXX, p. 67.
 
 
-[0769B] {#pl.74.0769b}
+[769B] {#pl.74.769b}
 Nota XXX, p. 67.
 Prodigia illa, quae Hierosolymis anno Christi 419 evenerunt, a Joanne, illius urbis episcopo, litteris consignata fuisse Idatius et in Fastis et in Chronico tradit. At ex epistola Zosimi papae secunda ad Aurelium et reliquos episcopos Africae certissime constat, Joanne vita functo, Praylium anno 415 aut initio sequentis episcopatum Hierosolymitanum obtinuisse. Quin etiam Praylio quoque mortuo, Juvenalis eam Ecclesiam regebat anno 418, ut ostendam nota 47. Quapropter vel in scripto illo de signis atque prodigiis quae Hierosolymis visa sunt expressum non erat episcopi nomen, et Idatius Joannem esse existimavit, vel in exemplari quod ipse habuit pro Juvenale subditus fuerat Joannes; ut ut sit, Fasti profecto sic sunt corrigendi: His consulibus Juvenalis Hierosolymorum episcopus, etc., et in Chronico quatuor illa verba, Durante episcopo quo supra, deleri debent. Attamen nobis nihil mutare licet, quia ab eodem Idatio ita scriptum fuisse videtur, cum in utroque opere Joannis nomen legatur, testatumque ipse reliquerit ad annum 435 se quo anno obierit Joannes scire non potuisse. Quae autem fuerint portenta illa atque prodigia, quae tunc Hierosolymis evenerunt, narrant Marcellinus in Chronico et divus Augustinus tomo IV Editionis Benedict., serm. 19. Irridet illa omnis pietatis irrisor Phereponus, religiosissimeque Sirmondo imponit quod in notis ad eum sermonem Augustini priora Marcellini verba prae verecundia reticuerit.
 
 ### Nota XXXI, p. 67.
 
 
-[0769C] {#pl.74.0769c}
+[769C] {#pl.74.769c}
 Nota XXXI, p. 67.
 Cum divus Isidorus in Hist. Gothor. totum exscribat Idatium, mortemque Valliae adnectat aerae Hispanae 457, quis dubitet Idatium mortem hanc sub anno Honorii 25, quem etiam 164 in Isidoro exhibent Editiones Labbei et Grotii, consignasse, et notas has XXV in § Inter Gundericum post narratam mortem Valliae non rejecisse? Itaque Vallia interiit anno aerae communis 419, et quidem, ut ego opinor, non ante autumnum. Nam cum regnum, teste Isidoro, tribus annis tenuerit, illudque adierit desinente anno 416, ut ex supradictis nota 27 constat, consequens est ut post Septembrem anni 419 obierit. Jornandes, in Geticis, per summum errorem Valliam inter vivos numerat anno quo Vandali in Africam transmiserunt; quem exteri plerique scriptores secuti sunt, Valliae vitam et regnum protrahentes ad annum usque 429. Sed neque verius eidem anno alligat Jornandes naufragium illud quod in freto Herculeo passos fuisse Gothos anno 417 Orosius (anno sequenti Historiae suae finem imponens) memoriae tradidit. At vero non ita hallucinatum fuisse Jornandem credo, dum Valliam scribit Tolosae decessisse. Filiam is reliquit, quae, viro ex regia Suevorum stirpe nupta, filium edidit Rechimerem. Id nos praecipue docet Sidonius in paneg. Anthemii, vers. 360, ubi haec ait: Ricimerem In regnum duo regna vocant; nam patre Suevo A genetrice Gethes. Simul et reminiscitur illud, Quod Tartes iacis avus hujus Vallia terris Vandalicas turmas et juncti Martis Alanos Stravit, et occiduam texere cadavera Calpen.
 
 
-[0770A] {#pl.74.0770a}
+[770A] {#pl.74.770a}
 Ubi Sidonius bellum innuit, quod Vallia cum Vandalis et Alanis gessit annis 417 et 418, cujus ait: Gaisericus reminiscitur; nam de Gaiserico ibi loquitur
 
 ### Nota XXXII, p. 67.
@@ -352,122 +351,122 @@ Theodorem Gothorum regem, qui Valliae successit, filium, seu potius generum fuis
 ### Nota XXXIII, p. 68
 
 
-[0770B] {#pl.74.0770b}
+[770B] {#pl.74.770b}
 Nota XXXIII, p. 68
 Olympiodorus, qui Placidiam Constantio traditam fuisse scribit Kal. Jan. an. 417, Honoriam ex hoc conjugio prius in lucem editam quam Valentinianum memorat. Proinde Valentinianus ante annum 419 nasci non potuit. Marcellinus, in Chronico a Panvinio edito, rursusque in Hildelbergensi Editione anni 1588, diem designat et locum natalis Valentiniani, inquiens natum fuisse Ravennae VI Non. Jul. Sub eadem die Kalendarium Ptolemei Silvii, in Actis sanctorum Antuerpiensibus, tom. VI Junii, haec habet: Natalis genuinus domini Valentiniani. Eumdem etiam diem designat Prosper in Chronico. Quapropter corrigendus est Marcellinus in Editione Sirmondiana, quae diem V Nonas praefert.
 
 ### Nota XXXIV, p. 69.
 
 
-[0770C] {#pl.74.0770c}
+[770C] {#pl.74.770c}
 Nota XXXIV, p. 69.
 1. Dum librarius ea Chronici verba scriberet: Constantius imperator Ravennae moritur in suo III consulatu, consulatum audiens, notam novi anni, scilicet 27 Honorii, iisdem verbis apposuit non aliter ac si Chronicon consulare exscriberet. Sed aperte contradicit Idatius, cum dicat Constantium mortuum fuisse tertio consulatu, qui in Fastis ejusdem Idatii anno Honorii 26 166 aerae communis 420 respondet. Similiter peccatum est a librario infra, anno 449, uti ostendam. Igitur Idatius Constantii principis tota Hispania notissimi atque celeberrimi, et sub cujus ditione ipse neque puer neque adolescens, sed pene vir, anno 420 degebat, eidem anno mortem alligavit expressis illis verbis: Moritur in suo tertio consulatu, quae non facile vitiari queunt; cum e converso notae chronologicae frequentissime a librariis depraventur, eas vel prius vel posterius quam ab auctoribus inscriptae sunt describentibus. Panvinius, lib. I de Romanis principibus, Idatio, quem non viderat, consentit, atque etiam emin. Baronius, dum ad annum 419, num. de Constantio, ait: Quem sequenti anno obiisse scimus. Prosper et Cassiodorus mortuum esse aiunt Constantium an. 421. Denique Theophanes regnum adiisse tradit 8 die Febr. anni 421, eodemque mensis Sept. die 2 obiisse. Dissentit itaque Theophanes ab omnibus antiquis scriptoribus Occidentis, a Prospero et Cassiodoro, de initio, ab Idatio vero de initio et fine imperii Constantii. At fieri potest ut dum Constantium inquit imperium adiisse VI Id Febr. anni 421, de die inaugurationis vera scripserit, licet quod narrat de anno falsum omnino est.
 
 
-[0770D] {#pl.74.0770d}
+[770D] {#pl.74.770d}
 2. Interea doctissimus Pagius ad annum 420, n. 2, Theophani, qui quadringentos fere post annos in Oriente vixit, quique in eadem Constantii narranda morte insigniter deceptus est, fidem praestare maluit quam Idatio coaevo scriptori, qui ea quae sub ejus ferme oculis gerebantur posteritati mandabat, quique Constantii mortem singulari characterismo designavit, inquiens: Moritur in suo tertio consulatu. Existimat sane Pagius Theophani suffragari praeter Prosperum et Cassiodorum (quos tamen non magis Theophani quam Idatio favere supra vidimus), leges quas ex Cod. Theod. post Sigonium et Gothofredum profert. Sed primum animadvertere oportet nullam toto imperii Constantiani tempore (siquidem 2 die Septemb, an. 420, mortuus fuerit) editam fuisse legem, in qua Constantii nomen ullo modo exprimi potuerit, etiamsi eo 167 anno a mense Februario in septembrem imperaverit. Nam in his quae a Theodosio latae sunt, cum ille Constantium in regni societatem assumere noluerit, procul dubio expressum non fuit. Honorius autem duas eo anno edidit, alteram quae est VI de Legitimis haeredit. V. Kal. Octob., alteram quae nunc in duas conscissa est, cum unica tantum fuisset, uti constat ex appendice Cod. Thod., n. 10, apud Sirmondum, tom. I, p. 409, eamque Gothofredus monuit in Aniano optimae notae subcriptam esse VIII Kal. Novemb. Igitur utraque edita est post Constantii obitum, si is mortuus est 2 Septemb. an. 420.
 
 
-[0771B] {#pl.74.0771b}
+[771B] {#pl.74.771b}
 3. Deinde ex septem legibus anno 421 editis, secunda de Repudiis in Aniano et aliis manuscriptis Codicibus data legitur VII Idus Novemb., uti testatur Gothofredus. Tum autem, juxta Theophanem, mortuus erat Constantius. Quatuor aliae, scilicet unica de Quinquen. praescript., XXIII de Bonis praescript., et XXXIX et XXX de Petit. et ult. dat., unica tantum ab initio fuit; nunc autem cum in quatuor partita est; prima, secunda et ultima, duae illae in Cod. Theod., haec in Cod. Justin., Constantii nomine carent.
 Sexta, quae est XLV de episcopis, Constantium non exprimit.
 Septima, quae est unica: Si certum petatur de chirographo, Constantii nomen retinet; sed id non satis est, ut dicamus Constantium tunc temporis nondum obiisse; quandoquidem tam saepe fallunt legum inscriptiones, ut Gratiani nomen post ejus etiam mortem sexagies et ultra nobis obtrudant. Quin etiam lex XXXI de Petit. et ult. dat., Cod. Theod., quae lata est anno 422, Constantium in fronte refert; et tamen nemini dubium est tum jam Constantium vivere desiisse. Igitur ex hujusmodi inscriptionibus, nisi firmiora argumenta aliunde habeantur, nullo pacto collegi certe potest quo anno Constantius decesserit, quaque morte mortuus fuerit, non violenta, ut narrat ibidem Theophanes (ex quo fit ut minor ipsi in his quae de Constantio tradit adhibenda sit fides), sed pleuritide correptus interiit. Quod scriptor illius temporis Olympiodorus testatur inquiens: Septimo imperii mense (quemadmodum et in somnium sic indicaverat: SEXTUS ABIIT, SEPTIMUS INCOHATUR) 168 pleuritide exstinctus est. Neque Idatius, si violenta caede periisset, scriberet moritur.
 
 
-[0771C] {#pl.74.0771c}
+[771C] {#pl.74.771c}
 4. Cardinalis Baronius, ad annum 420, doctissimus Joannes Garnerius, dissert. 3 de Constit. imperat. adversus Pelagianos, et alii, epistolam allegant Constantii ad Volusianum praefectum Urbis, quam idem Garnerius pluresque alii eruditissimi viri scriptam fuisse opinantur anno 421. Igitur Garnerius, laudato loco, postquam supra verum asserit Idatium ubique fere corruptum esse, contraque veritatem opinatum illum fuisse affirmat Constantium jam inde ab anno 419 imperium suscepisse, ex praedicta epistola initium Constantiani imperii alligandum prorsus contendit anno 419. Sed immerito, tum quia ea epistola nota diei et consulis caret; tum etiam quia titulus illius apud Garnerium Epistola Constantii imperatoris patris Valentiani Augusti III (a quo nihil quoad rem nostram differt is qui legitur apud Salmasium in Eucharistico) argumento est Codicem in quo ea epistola continebatur longe post Constantii mortem scriptum fuisse. Unde fieri potuit, et ita factum esse nequaquam dubito, ut a librario in inscriptione epistolae imperatoris nomen adderetur; quantumvis illa ante initum a Constantio imperium scripta fuisset. Equidem constat id genus epistolas ad diversos magistratus et episcopos ante imperium dedisse Constantium.
 
 
-[0772A] {#pl.74.0772a}
+[772A] {#pl.74.772a}
 5. Exemplar quoddam hujusmodi litterarum ad Symmachum P. V. datarum affert Baronius, ad annum 419, et paulo antea eodem anno binas exscribit Honorii epistolas, in quarum prima ad Aurelium Carthaginiensem ait Honorius: Et quamvis sufficerent domini germani mei Augusti scripta. In secunda vero ad Augustinum et alios: Sed quamvis sacra Domini germani mei Augusti principis ad Italiae synodum evocans auctoritas non negligenda provenerit. Honorii bas esse litteras, non autem Placidiae, quod opinatur em. Norisius, lib. I Hist. Pelag., cap. 16, constat tum ex fide manuscriptorum, quae habuit em. Baronius, tum ex ipsarum verbis. Perpendat illas lector, invenietque de Honorii Augusti auctoritate non tam humiliter demisseque locuturam fuisse 169 Placidiam maxime cum de se ipsa ita loquatur: Socianda, etiam serenitatis nostrae scripta judicamus. Quidquid non ad unum tantum Aurelium, sed ad septem alios episcopos scripsisse Placidiam incredibile est. Tandem in Append. Cod. Theod., apud Sirmondum, tom. I, pag. 417, Honorius ad Constantium scribens ait: Id, Constanti, parens charissime, ad notitiam omnium ordinariorum judicum facies pervenire. Scripta notatur haec epistola XV Kal. Feb., Honorio XI et Constantio III consulibus. Sed vix dubium est quin legendum sit Constantio II, ut ad annum referatur 417, quo cum Honorio XI consul fuit iterum Constantius; nam si ad annum 420 pertineret epistola, quo tertium consulatum cum Theodosio gessit Constantius, librarius Theodosio IX in Honorio XI commutasset, longe autem credibilius est pro Constantio II scripsisse Constantio III.
 
 
-[0772B] {#pl.74.0772b}
+[772B] {#pl.74.772b}
 6. Ex his omnibus nonnulla nobis datur colligere: 1o Constantium antequam in imperii consortium ascitus fuisset, decoratum esse ab Honorio Augusti titulo, quod alias nulli unquam viro ante solemnem inaugurationem, id est, ante imperium regnumque assumptum contigisse credo, certe non memini. 2o Eumdem Constantium postquam in matrimonium Placidiam duxit, auctoritate quadam functum fuisse, quae ipsi supremos etiam magistratus praefectos praetorio et Urbi subdebat; quam imperii vicariatum aut proconsulare imperium non omnino inepte appellare possumus. 3o Constantium hac, qua praepollebat, auctoritate praedictam ad Volusianum epistolam vel ante initum etiam imperium dare potuisse. Quamobrem nisi constet aliunde illam anno 421 scripsisse, nihil penitus actum fuerit a Garnerio. Atqui neque ex ascriptione, cum illa careat epistola, neque ex titulo Imperatoris Constantio ibi attributo id deduci potest, ut supra observatum est. Restat ergo ut ex persona illius ad quem mittitur epistola, tempus quo scripta est, eruamus. Igitur Volusianus Urbis praefecturam accepit anno ejusdem Urbis 1170, teste Rutilio Numatiano, lib. I Itiner., ubi Volusianum sibi proxime in ea 170 praefectura successisse affirmat. Rutilius autem eam administravit anno Urbis 1179, quod ipse hoc disticho testatur: Quamvis sedecies denis et mille peractis Annus praeterea jam tibi nonus eat.
 
 
-[0772D] {#pl.74.0772d}
+[772D] {#pl.74.772d}
 Urbis hunc annum cum aerae Christianae anno 417 conjungit Panvinius. Quare si anno insequente praefecturam Urbis gessit Volusianus, profecto eam gessit anno 418. At inquies, in chronologia Panvinii, qui ipsi annus est Christi 417 juxta Dionysii computum est 416, quia Panvinius epocham Christi a consulatu Caesaris et Pauli numerat, atque adeo recte cardinalem Norisium in Adventoria ad Macedum scripsisse concludes: Gessit Rufius Volusianus Urbis praefecturam anno epochae Christianae 417. Nec vacat, nec juvat examinare quam de Urbis conditu opinionem Numatianus secutus fuerit, neque an in secundo versu legendum sit nonus eat, qua i annus is quem designat etiam tum flueret, an nonus erat, quod in Editione Panvinii legitur, quodque annum jam exactum significat. Satis est ut ex Numatiani auctoritate statuamus proxime post ipsum Urbis praefecturam tenuisse Volusianum. Nam cum ex leg. IV de habitu quo uti oportet, Cod. Theod., constet die 12 Decemb. anni 416 eam praefecturam Probianum administrasse, praefectura Volusiani nequivit non incidere in annum 418, quando quidem inter ipsum et Probianum medius fuit Numatianus. Itaque deceptus est cardinalis doctissimus, et praefectura Volusiani alliganda est anno aerae vulgaris 418. Cum ergo a die 30 Aprilis ejusdem anni constitutiones atque edicta in Pelagium et Coelestinum ab Honorio Augusto et a praefecto praetorio promulgari coepta fuissent, et praefectus Urbi Volusianus negligenter nimis sanctiones principis contra fidei perduelles exsecutioni mandaret, Constantius severa eum censuit correctione admonendum, quod fecit missa ad eum epistola de qua sermo est.
 
 
-[0773A] {#pl.74.0773a}
+[773A] {#pl.74.773a}
 171 7. Ex quibus liquido consequitur nullum aliud esse fundamentum, ut hujusmodi epistola scripta fuisse dicatur anno 421, quam quod in ipsius titulo imperatoris nomen Constantio defertur. Caeterum ut eam in annum 448 referamus, suadet, 1o praefectura Volusiani, quam hoc anno administrasse modo demonstratum est; anno autem 421, eam gessisse nusquam alias, quod ego sciam, proditum est. 2o Quod insignita non sit epistola nominibus aliorum Augustorum, saltem Honorii, cum in epistola ejusdem Honorii ad Aurelium Carthaginensem episcopum de iisdem, Pelagio et Coelestio, scripta, Theodosii nomen expressum sit. 3o Id ipsum suadet edictum Volusiani, in quo ista leguntur: Hactenus Coelestium divinae fidei et quietis publicae turbatorem, judiciis, amica reis secreta subduxerunt. Jam leges et jam edicta persequentur absentem, etc. Haec Volusianus ediceret anno postquam sententia in Coelestium lata est. 4. Editum jam, an non potius olim jam in hunc divinae fidei et quietis publicae perturbatorem edicta jaculata fuisse diceret Volusianus, si edictum suum anno 421 proponeret?
 
 
-[0773B] {#pl.74.0773b}
+[773B] {#pl.74.773b}
 8. Enim vero res, ut ego existimo, ita se habuit. Ab Octobri anni 417 ad Maium insequentis anni 418 plurimis gravissimisque inter apostolicam sedem (ut refert Augustinus, lib. II ad Bonif., cap. 3) et Afros episcopos currentibus et recurrentibus scriptis ecclesiasticis, tandem Zosimus papa, quantumvis eo usque lenius cum Coelestio se gessisset, rursus in examen vocare, severiusque causam illius dijudicare constituit. Ergo cum ejus (addit ibidem Augustinus) praesentia posceretur, ut certis ac dilucidis responsionibus vel astutia hominis, vel correctio dilucesceret, et nulli ambigua remaneret, se subtraxit et negavit examini. Haec Augustinus. Eadem Marius Mercator narrat in Commonit., illud expresse adnotans, quod Coelestius huic indictae a Zosimo audientiae pleniori non solum non adfuit, sed etiam ex Romana urbe profugit. Dum haec geruntur, deventum est ad diem 30 Aprilis anni 418, quo Honorius Augustus constitutionem edidit adversus Pelagium et Coelestium, 172 quos urbe pelli cum caeteris sectatoribus jubet. Constitutionem imperatoris consecutum est edictum praefecti praetoris, praecipiens ut Pelagius atque Coelestius venerabili Urbe submoti bonorum concilio mulctarentur. Aberat tunc Roma Pelagius; attamen quia erroris magister et sacrilegae sectae auctor habebatur, in eum etiam constitutiones principum et edicta praefectorum animadvertebant; et ne illi ad Urbem accedere futuris temporibus liceret, ab ea non secus ac si praesens esset, pelli ipsum jubent. At Volusiani edictum Coelestium solum petit, et exinde non temere colligimus editum illud fuisse anno 418 aliquod post tempus quam promulgata fuit imperatoris constitutio, quia dubium erat an Coelestius Urbem reliquisset, Constantiusque aut suspicabatur aut certe cognoverat Romae delitescere. Porro Garnerius, dissert. de Auctoribus et Defens. haeresis Pelag., cap. 5, disertis verbis scripsit: Coelestium vel re ipsa non profugisse Urbe, cum se judicio subduxit, sed apud potentes praesertim feminas latuisse, vel in Urbem postquam detonuit tempestas, securum rediisse, connivente Urbis praefecto. Si ergo Coelestius ab Urbe non discessit constitutionis Honorii in eum promulgata metu, vel etiamsi ad tempus aufugit, ubi primum sese dedit occasio, in eam iterum irrepit; quis negat ante annum 419, id est anno 418 desiderare potuisse praefecti Urbis in tanta peste ab ea arcenda diligentiam?
 
 
-[0774A] {#pl.74.0774a}
+[774A] {#pl.74.774a}
 9. Sane quae hucusque dicta sunt, quam veri simillima sint, quantoque probabilius anno 418 quam 421 ascribi queant, nemo, qui ea pensiculate consideret, non agnoscet. Ita ut si in epistola adjectum Constantio Imperatoris nomen non legeretur, nemo opinor, anno 421, eam unquam adjudicandam existimasset. At quis non videt Imperatoris titulum apponi potuisse a librario, ut sciremus quisnam esset auctor illius epistolae, sicut eadem de causa in ejus fronte adjecta sunt illa patris Valentiniani Augusti III? Porro Photius cum de scriptis principum adversus Pelagianos agit, Cod. 53, Theodosium et Honorium imperatores appellat, 173 Constantium vero non ita. Igitur ab ea epistola, ut Constantium usque ad annum 421 vitam duxisse credamus, dubium admodum, ne dicam futile, argumentum desumitur. Efficacius multo efformare possumus ex consulatu quem idem Constantius gessit anno 420, ut eodem anno ad imperii fastigium ascendisse incunctanter asseramus. Id enim alias non semel factum fuisse scimus, et de alio vero testatur Spartianus, quod quia deputatus erat imperio, iterum consul designatus est. Itaque cum Honorius Constantium anno 420 Augustum nuncupare decrevisset, in eumdem hunc annum consulem designavit, ut in Kal. Jan. et consul et imperator procederet. Verum, obnitente Theodosio, qui Constantium in regni societatem assumere recusabat, atque euntibus hinc illinc et redeuntibus nuntiis, res protacta est ad diem usque VI ante Id. Febr., quo, omni spe abrupta obtinendi a Theodosio consensus, absque eo Constantius Augustus factus est eo anno 420. Hinc in Orientem, cui Theodosius imperabat, Constantii irae; hinc in ipsum meditata expeditio. Exstat apud Grut., p. 449, n. 7, lapis in quo legitur Honorium, Theodosium et Constantium, Augustos, jussisse statuam Petronio Maximo, praefecto Urbis constitui. Praefecturam autem Urbis gessisse Maximum anno 420 opinantur viri doctissimi ipsique directam fuisse autumant legem VI de legit. haeredit., quae lata est V Kal. Octob. eodem anno 420. Nam licet inscripta sit Maximo P. P., at illo anno 420 Palladium, non vero Maximum P. P. fuisse constat. Quapropter subscriptionem eam corrigunt leguntque Maximo P. U. Ex his ergo concludimus Constantium, si renuntiatus fuit Augustus mense Febr., ut ait Theophanes, non alio quam Febr. anni 420 renuntiatum fuisse eodemque anno post 6 imperii menses interiisse.
 
 ### Nota XXXV, p. 69.
 
 
-[0774C] {#pl.74.0774c}
+[774C] {#pl.74.774c}
 Nota XXXV, p. 69.
 1. Salvianus, lib. VII de Gubern. Dei, agens de praelio quod Castinus cum Vandalis commisit, ait: Ad Vandalos cum in 174 Hispania sitos nostra pars pergeret, tantamque ad debellandos eos praesumptionis fiduciam ferret, quantam proxime ad Gothos (bellum innuit Tolosanum, de quo Idatius anno 439), pari superbiae fastu, pari exitu corruerunt. Haec prima causa infelicitatis illius pugnae, despectus hostium et propriarum virium confidentia. Secundam adnotat Prosper sub consulibus hujus anni 422: Castinus, inquit, Bonifacium virum bellicis artibus praeclarum inepto et injurioso imperio ab expeditionis suae societate avertit; nam ille periculosum atque indignum ratus sequi quem discordem superbientemque expertus esset, celeriter se ad portum Urbis atque inde ad Africam proripuit. Ita Castinus dum Bonifacium a se avertit, ab hostibus superatus et victus est. Alter Prosper ad annum 8 Theodosii XX fere millia Romanorum a Vandalis occisa fuisse affirmat.
 
 
-[0774D] {#pl.74.0774d}
+[774D] {#pl.74.774d}
 2. Idatius silentio praeteriit Bonifacium tum temporis in Hispania fuisse ex eaque in Italiam properasse. Attamen ipse cum Prospero ex Italia in Africam Bonifacium contendisse testatur. Nimirum in Africam tandem rediit, unde Honorii jussu ad bellum sub Castino gerendum in Hispaniam venerat. Ita ex epist. divi Augustini (olim 70) colligo; qui praeterea Bonifacium hoc tempore, defuncta uxore, secundam extra Africam eamque Arianam duxisse refert. At cognatam eam fuisse regis Gaiserici, ut ait Baronius, neque Augustinus innuit, nomenque mulieris rendit, quod fuit Pelagia.
 
 ### Nota XXXVI, p. 70.
 
 
-[0775A] {#pl.74.0775a}
+[775A] {#pl.74.775a}
 Nota XXXVI, p. 70.
 Cum ex Fastis Idatii nostri (quidquid reclamet Pagius) liquido constet eum non ignorasse Honorium ante annum 424 vita functum esse, atque adeo 30 imperii annum non attigisse, cur triginta principatus illi annos tribuit et sub anno 424 mortem ejus ac tricennalia consignat? Si vehementer non ego fallor, Idatius, cum animadverteret epocham imperatorum mensuram esse aliarum, Abrahamiticae nimirum, et Olympiadicae, quas non singulis, ut imperatoriam, annis, 175 sed decimo quoque Abrahamiticam, quarto quoque. Olympiadicam tantum solitus sit exprimere, nullam putavit faciendam sibi esse in Chronico annorum imperatoriorum interruptionem, ne notis hujusmodi annorum deficientibus Abrahamiticorum et Olympiadicorum cunctaeque chronologiae ratio perturbaretur, ut sane turbata est infra ab anno Leonis VIII, postquam Idatius narrationem suam non digessit, nec partitus est adnotato quolibet imperii inneunte anno. Id autem ut praecaveret Idatius, interregnorum tempus his principibus qui praecesserunt ascripsit. Quod infra in Avito demonstrabo. Igitur Idatius Honorio adjudicans interregni tempus quod inter ipsum et Valentinianum III fuit, imperium ejus ad triginta usque annos produxit; et cum ad extremum pervenit, tricennalia illius mortemque enuntiavit; ne cuiquam absonum videretur exhiberi a se Honorium tricennalia ante trigesimum regni annum celebrantem et imperium post ipsam etiam mortem administrantem.
 
 ### Nota XXXVII, p. 70.
 
 
-[0775B] {#pl.74.0775b}
+[775B] {#pl.74.775b}
 Nota XXXVII, p. 70.
 
 
-[0775C] {#pl.74.0775c}
+[775C] {#pl.74.775c}
 Theodosius Arcadii filius, anno aerae Christianae 425, cui Idatius in Chronico imperii ejus annum 1 adnectit, aetatis procul dubio agebat 24, atque hunc, non autem 26 designavit isto loco Idatius. Relege quae dicta sunt nota 16. Utrobique ergo tum hic, tum ad annum 401 Idatius a librariis depravatus est. Quare non erat cur Pagius ad annum 428, ut nota praecedenti observabam, ex hoc librariorum errato in annis Theodosii describendis et ex morte Honorii ab Idatio sub anno illius 30, id est, 424 aerae vulgaris commemorata, eum quasi parum accuratum in Romana historia scribenda illiusque imperitum accusaret. Potiori jure Pagius ipse corrigendus infra veniet, quia, ad annum 448, n. 13, sui immemor, Idatio imponit auspicatum esse annos regni Theodosii ab Octobri anni 423, cum ex annis quos tribuit Honorio quoque, quod ei tribuat carpit memorato anno 428 176 Pagius, manifestissime deducatur annum 1 Theodosii anno aerae vulgaris 425 eum illigavisse.
 
 ### Nota XXXVIII, p. 71.
 
 
-[0775D] {#pl.74.0775d}
+[775D] {#pl.74.775d}
 Nota XXXVIII, p. 71.
 Olympiodorus non Caesaris, sed Nobilissimi titulum, Constantinopoli accepisse Valentinianum scribit; Caesarem vero Thessalonicae factum ipse Olympiodorus atque etiam Philostorgius tradunt. Porro Valentinianus Nobilissimi, Placidia vero Augusti titulis decorati antea fuerant; utrique tamen Theodosius conferre honores istos voluisse videtur, quia in principatus societatem ipse Constantium admittere noluerat, ex quo in uxorem Placidiam et filium Valentinianum haec prius decora promanaverant. Lex XIV de Muril et Gynaec., Cod. Theod., die 16 Octob. anni 424 lata, Valentinianum Caesarem vocat. Sed lex, eod. Cod., XXXIII de annona et tributis, quae sex ante dies edita fuerat, Theodosii solius nomen praefert. Hinc inferre utcunque licet aliquo ex illis sex diebus, qui a 10 ad 16 Octob. ejusdem anni 424 excurrerunt, Valentinianum Caesarem renuntiatum fuisse.
 
 ### Nota XXXIX, p. 71.
 
 
-[0776A] {#pl.74.0776a}
+[776A] {#pl.74.776a}
 Nota XXXIX, p. 71.
 Joannem tyrannum Aquileiae necatum fuisse affirmat Philostorgius, lib. XII. Quod quidem dubitandum non esse asseverat Pagius ad annum 42, n. 4, quia Idatius, qui Ravennae Joannem supplicio affectum fuisse tradit, de rebus extra Hispaniam, inquit Pagius, parum edoctus fuit. At Philostorgius nequidem de rebus in Graecia actitatis conscium sese prodit eodem loco, dum ibidem Placidiam scribit et Valentinianum post obitum Honorii ex Italia Byzantium profugisse. Atqui Placidia Augusta a fratre Honorio pulsa ad Orientem cum Honoria (sic enim lege, non Honorio, feminae significatu, quod improbabiliter docet alicubi Norisius) et Valentiniano filiis profecta fuit, ut narrat Prosper sub consulibus Mariniano et Asclepiodoto; eademque tradunt Cassiodorus et auctor Miscellae, 177 omniumque fusissime Olympiodorus. Idatio igitur magis quam Philostorgio fidem adhibere oportet; Joannemque neci Ravennae datum credam, quandocunque nullus melior auctor quam Philostorgius Aquileiae occisum testetur.
 
 ### Nota XL, p. 71.
 
 
-[0776B] {#pl.74.0776b}
+[776B] {#pl.74.776b}
 Nota XL, p. 71.
 Valentinianus junior apud Ravennam factus est Imperator, scribit Marcellinus, in Chronico, sub consulibus anno 425. Romae Augustus appellatur, ait Idatius, cui Olympiodorus praeiverat, dum in fine Historiae suae scripsit: Caeso Joanne Tyranno, Helion magister et patricius Romam invasit, omnibusque eo confluentibus Valentinianum jam septennem veste induit imperatoria. Septimum annum inierat Valentinianus secunda die Julii hujus anni. Quapropter septennem eum tunc fuisse non ita intelligas, quasi septimum jam tum explevisset annum. Die 8 Octob. hujus anni 425 nondum Augustum renuntiatum fuisse Valentinianum, indicio est lex XLVII de episc. Eccl. et cler., Cod. Theod., in qua ea die Caesar appellatur. Verumtamen decimo quinto post die, id est, 23 ejusdem mensis Augustus inauguratus est. Ptolemeus Silvius, in Kalendario supra laudato: X Kal. Novemb., natale Valentiniani purpurae, etc. Eadem die, qua Romae imperatoriam vestem induit Valentinianus, Constantinopoli Theodosii decreto Augustus nuncupatus est, ut ex Prospero, in Chronico, et ex Socrate, lib. VII, cap. 25, colligitur; namque in hoc sensu verba Socratis accipienda sunt.
 
 ### Nota XLI, p. 73.
 
 
-[0776C] {#pl.74.0776c}
+[776C] {#pl.74.776c}
 Nota XLI, p. 73.
 1. Vandalicum in Africa regnum initium suum sortitum est mense Maio anni 329, quod in scholio adnotatum supra. At Cuperus, et, apud ipsum, in Vita sancti Victoris Vitensis XXIII; Chiffletius atque Ruinartius Vandalorum in Africam irruptionem, ex Prosperi testimonio, in Chronico, quem de more sequitur Cassiodorus, anno 427 adnectunt. Verum 178 nemo erit qui dubitet potiorem in hac re esse auctoritatem Idatii, qui tum inter Vandalos degebat, et tertio jam anno episcopus creatus fuerat. Quid quod Prosperi Chronicon frequentibus scatet chronologicis mendis. Sane Cuperus ipse, in Chronotaxi gestorum divi Augustini, ad diem 28 Augusti, annumque 428 haec ait: Hoc vel sequenti anno Vandali Africam ingrediunter.
 
 
-[0776D] {#pl.74.0776d}
+[776D] {#pl.74.776d}
 2. Nec fefellit magnos viros, ut Pagius ad annum 428, n. 3, conjicit, modus in annis numerandis ab Idatio usurpatus (quod quia saepe inculcat vir hic doctissimus, saepe etiam a me refellendus est), nam in chronologia Idatii Majus est anni Abrahamitici 2445 idem ipsissimus Maius est anni Dionysiani 429, sive annum illum Abrahami numeret ab octobri aerae communis 428, sive a Januario insequentis anni 429. Quicunque ergo Vandalorum transitum in Africam vel anno Dionysiano 427 vel 428 alligant, non ideo decepti sunt, quia methodum non animadverterunt quam in annis numerandis tenet Idatius, sed quia Idatii testimonium obliti sunt, vel quia despectui habuerunt.
 
 
-[0777A] {#pl.74.0777a}
+[777A] {#pl.74.777a}
 3. Praeterea exinde etiam factum est ut viri illi doctissimi sibi persuaserint, Victorem Vitensem libros suos de persecutione Vandalica scribere aggressum fuisse anno 487. Cum tamen, juxta id quod scribit Idatius, annus sexagesimus Vandalici in Africa regni, quo se scribere nos monuit Victor, in annum inciderit 489, nam a 429 ad 487 non plures quam LVIII numerantur. Sexagesimus ergo, quo scribebat Victor, annus erat Dionysianus 489.
 4. Caeterum, licet ab anno 429 regnum Africanum auspicatus sit Gaisericus, attamen a capta Carthagine, id est, ab anno 439, numerari vulgo solet ab historicis, atque etiam ab eodem Victore. Nam in fine lib. I Gaisericum regnasse scribit annos XXXVII, menses III (Anonymus Augustanus a Canisio editus addit dies VI), quos a capta Carthagine, non autem ab ingressu illius in Africam numerat. Itaque cum Carthaginem occupaverit XIV Kal. Novembris anni 439, 179 ut ad eum annum asserit Idatius; si huic numero addas annos XXXVII, menses III, obiisse Gaisericum colliget an. 477, die XIV Kal. Febr., aut sexto post die, juxta Anonymum Augustanum.
 
 
-[0777B] {#pl.74.0777b}
+[777B] {#pl.74.777b}
 5. Hinc corrigendus est Victor Tunensis, qui Gaisericum decessisse ait Olybrio et Rustico consulibus, qui nomen dederunt anno aerae communis 464, Africani regni 40 anno. Victorem hunc secutus est divus Isidorus, in quo propterea tam Gaiserici quam successorum ejus cunctae epochae depravatae sunt. Sed haec jam dicere occupavit Florius ad ipsius Isidori Vandalorum Historiam.
 
 ### Nota XLII, p. 74.
@@ -475,11 +474,11 @@ Nota XLII, p. 74.
 1. Prosper consulatu Theodosii XI et Valentiniani, qui eum gesserunt anno 425: Arelas, ait, nobile oppidum Galliarum a Gothis multa vi oppugnatum est, donec, imminente Aetio, non impuniti recesserunt. Unum idemque bellum Prosperum hic Idatiumque anno 430 narrare res ipsa, verbaque utriusque, atque Isidori, quem statim adducam, ostendunt. Et tamen quinque prius annos Prosper quam Idatius illud consignat. Pagius Prospero huic adhaeret, alterumque Prosperum Pithaeanum ad Idatii sententiam propius accedentem sugillat, quia per haec tempora, inquit, Chronicon ejus quoad annos imperatorum valde depravatum est. Sed id verius Aquitano Prospero objici poterat, qui per hos annos bellum hoc Gothicum et transitum Vandalorum in Africam, bellum insuper Francicum, perturbato nimium ordine describit. Quod ad rem nunc attinet, mirum est virum eruditissimum Pagium non animadvertisse Aetio eo anno 425 primum fovendae Joannis tyrannidi, deinde Hunnis in Pannoniam deducendis intentum, bellum cum Gothis gerere non potuisse. Itaque bellum istud annos quinque Prosper antevertit. Finitum autem est foedere Romanos inter et Gothos inito, datisque a Gallis regi Theodori obsidibus, inter quos Theodorus erat, 180 Aviti propinquus; cujus meminit Sidonius carm. VII, vers. 218: Regi Getico tua Gallia pacis Pignora jussa dare est, inter quae nobilis obses Tu, Theodore, venis, quem pro pietate propinqui Expetis in media pelliti principis aula, Tutus, Avite, fide. Anno autem 425 tantae apud Gothos auctoritatis fuisse Avitum, aetate tum juvenem, utpote qui triginta post annos imperator factus est, non facile credam. Quam ob rem rursus Idatio prae Prospero assentior.
 
 
-[0777D] {#pl.74.0777d}
+[777D] {#pl.74.777d}
 2. De eodem hoc bello Isidorus, in Hist. Gothor., inquit: Theodorus regno Aquitanico non contentus, pacis Romanae foedus recusat, pleraque municipia Romanorum vicina sedibus suis occupat. Arelas, nobilissimum Galliae oppidum, multa vi oppugnat; a cujus obsidione imminente virtute Aetii, Romanae militiae ducis, non impunitus abscedit. Post quae haec statim subjungit: Remoto igitur Valentiniani imperatoris jussu a potestate militari Aetio, etc. Atqui Aetius ab exercitu Gallicano amotus est anno 432 postquam Bonifacio necem intulit. Ex tenore igitur narrationis Isidorianae satis clare deducitur, bellum hoc Gothicum Aetii a Galliis remotionem praecedere non potuisse annis septem, quotquot praecedere debuisset, si actum fuisset anno 425, cui illud adnectit Prosper.
 
 
-[0778A] {#pl.74.0778a}
+[778A] {#pl.74.778a}
 3. Quae praeterea oppugnaverit Theodorus oppida non explicat Idatius, imo neque Isidorus. Sed ut Arelatem usque penetraret, plura in itinere expugnasse necesse est.
 
 ### Nota XLIII, p. 74.
@@ -489,122 +488,122 @@ Felicis necem anno 430 alligat Prosper, haec consulatu Theodosii XIII et III Val
 ### Nota XLIV, p. 74.
 
 
-[0778B] {#pl.74.0778b}
+[778B] {#pl.74.778b}
 Nota XLIV, p. 74.
 1. Expeditionem, quam Idatius egisse ait Aetium in Galliis adversus Francos anno 431, Prosper ascribit anno 427; dein sub consulibus Felice et Tauro ait: Aetius, multis Francis caesis, quam occupaverant propinquam Rheno partem recipit Galliarum. In hoc dissidio satius est ut Idatio assentiamur, quam Prospero, siquidem Idatius tum cum Aetio in Galliis erat, nec nisi finito hoc bello anno 432 ab Aetio recessit in patriam rediturus. Clarissima Idatii verba exhibet Chronicon annis 431 et 432. Quid quod expeditionem hanc Aetii altero post Vandalorum in Africam transfretationem anno Prosper ipse commemorat. Vandali autem in Africam transmiserunt anno 429. Qui ergo Francicum illud bellum confici anno 428 potuit? Sed ut supra animadverti, et observare quilibet poterit, chronologia in Prospero valde per hos annos depravata est. Franci tum ab Aetio debellati in genitalem Nicrum retusi sunt. Hinc anno 450 aut 451 in Galliam cum Attila irruerunt, Sidonio teste, carm. VII, vers. 325. Quapropter nescio quid Aegidium Voechtium a Papebrochio 182 relatum in appendice 2 ad Exegesim de episcopis Tungrensibus, tom. IV sanctorum Maii, n. 105, impulerit, ut, contra auctoritatem Prosperi et Sidonii, scriptorum ejusdem aevi atque Gallorum, Francos omnes ab anno 406, aut 407, in Taxandriam vicinamque Tungriam ad gentiles suos Salios transiisse, neque deinceps trans Rhenum habitasse affirmaret. Neque melius alii, cum diserte Prosper bellum hoc juxta Rhenum actum fuisse testetur, huc revocant quod Sidonius, carm. V, vers. 212, de Aetio et Majoriano cum Clojone Franco decertantibus canit, inquens: Post tempore parvo Pugnastis pariter, Francus qua Clojo patentes Attrebatum terras pervaserat. Quid Attrebates ad Rhenum?
 
 
-[0778D] {#pl.74.0778d}
+[778D] {#pl.74.778d}
 2. Praeterea haec de bello cum Clodione non ad annum 427 aut 431, neque ad 437, ut tolerabilius aberravit Valesius, pertinent, sed ad annum circiter 447 spectant. Nam qui potuit (inquit Sirmondus ad hunc Sidonii locum) Majorianus bello adesse (anno 428) et tam acriter dimicare, qui XXX post annos in suo consulatu (anno 458) juvenis erat; ut patet ex eodem Sidonio, ibidem, vers. 524? Accedit auctoritas non omnino contemnenda Chronici Verdunensis, quod ad annum 446 haec habet: In Francorum terra reges regnare coeperunt, et primus eorum regnat Clodio. Interea tamen Francici scriptores, ex laudato Prosperi loco, Clodionem anno 428, et, ex Prospero Pithoeano, Pharamundum anno 418, vel citius, inter Francos cis et ultra Rhenum regnasse praedicant. Etsi Pagius, ad annum 418, n. 81, de Pharamundo, et ad annum 428 de Clodione sic loquitur, maxime de Pharamundo, ut satis liquido appareat, non suam, sed suorum assertam vulgo opinionem de initio regni Francici in Galliis exprimere voluisse. Sed de his alias fortasse plura.
 
 
-[0779A] {#pl.74.0779a}
+[779A] {#pl.74.779a}
 3. Nunc duo ipsius Pagii lapsus in Critica ad annum 428, 183 n. 9, corrigendi sunt. Alter, quod dicat Sirmondum nihil in medium protulisse, quo suam comprobet sententiam de Clodiani belli tempore. Nimirum evidens argumentum ab aetate Majoriani desumptum et a me ipsius Sirmondi verbis modo productum nihili Pagio est. Sirmondus itaque bellum illius anni 427, ut vult Prosper, vel, ut rectius observat Idatius, anno 431 a Clodiano distinguit, quod gestum esse negat per haec tempora, et post annum 445 ablegat. Rursus de Clodiano isto bello loqui existimat non solum Sidonium, sed etiam Gregorium Turonensem, Sigebertum et cum his Annales Francorum, atque in eadem tempora illud rejicere. Neque est cur Sirmondo Pagius objiciat quod Sidonius victos Francos, Sigebertus vero et Annales patriae victores fuisse praedicent; nam quando Franci apud domesticos historicos non victores? quando non triumphos agunt?
 
 
-[0779B] {#pl.74.0779b}
+[779B] {#pl.74.779b}
 4. Alter Pagii error est, quod dicat Idatium hoc loco non significare eo Abrahami anno (2448, Christi 432) Francos victos esse, sed tantum pacem eos cum Aetio pepigisse. Et post pauca: Ibi Idatius loquitur de pristina dignitate ab Aetio recuperata, quod tamen non nisi post aliquot annos contigisse videbimus. Haec Pagius, quem Idatius evidentissime refellit, dum anno 431 inquit: Idatius episcopus ad Aetium ducem, qui expeditionem agebat in Galliis, suscepit legationem. Statimque anno 432 subjungit: Superatis per Aetium in certamine Francis, et in pace susceptis, Censorius comes legatus mittitur ad Suevos, supradicto secum Idatio redeunte. Quamnam ergo agebat Aetius expeditionem in Galliis anno 431 nisi quae insequenti anno finita est, superatis per ipsum Francis et in pace susceptis? Sed taedet in his diutius immorari. Tantum in fine duo moneo: alterum, Idatium harum rerum testem fuisse oculatum et ideo periculum nullum est, nec suspicio quidem, quod eas extra locum et tempus referat; alterum, de pristina dignitate ab Aetio recuperata nullum per eos annos Idatium verbum facere.
 
 
-[0779C] {#pl.74.0779c}
+[779C] {#pl.74.779c}
 184
 Nota XLV, p. 75.
 
 
-[0779D] {#pl.74.0779d}
+[779D] {#pl.74.779d}
 De Bonifacio, commentarii vice, haec in nonnulla Idatii loca ex Augustino, Prospero, Olympiodoro et aliis summatim excerpta accipe. Bonifacius, Thrax genere, belli pacisque artibus insignis, a Castino male habitus ex bello Hispaniensi contra Vandalos, anno 432, in aulam Honorii Augusti, et inde in Africam transiit. Post Honorii mortem provinciam hanc contra Joannis tyrannidem, tribunus tunc militum, defendit, Placidiaeque et Valentiniano filio servavit. Exinde Placidia, quia sibi fidissimum Bonifacium ubique experta fuerat, comitiva domesticorum atque Africae honestatum eidem provinciae praefecit, quod Aetius tulit aegerrime. Itaque ut Placidiae suspectum redderet Bonifacium, eum apud ipsam coepit criminari, regno inhiare dictitans, et siquidem ab Africa revocaretur, non pariturum. Simulque ad Bonifacium scribit Placidiam ipsi insidias struere, quarum hoc ei erit indicium, fore ut absque ulla causa subito ad palatium acciretur. His artibus Placidia et Bonifacio circumventis, illa Bonifacium ex Africa venire ad se jubet; Bonifacius vero venire abnuit. Quare perduellionis damnatus, cum bellum in publico nomine indiceretur, Vandalos ex Hispania, ut sibi auxilio essent, advocavit. Verum detectis postea Aetii dotis abstersisque suspicionibus, quae Placidiam a Bonifacio et Bonifacium a Placidia averterant. Bonifacius quidem nihil non egit, ut Vandalos ab Africa removeret (quanquam omnia frustra fuerunt), Placidiae vero jussu in aemulationem Aetii et totius orbis (ut ait Prosper ad annum 432) pace et confessione (an consensione?) mirabili Bonifacius ab Africa ad Italiam in Urbem venit, accepta magistri militum dignitate. Aetius acrioribus propterea invidiae stimulis agitatus, Bonifacium breviore telo instructum longiore ipse aggreditur vulneratque. Hinc tertio post mense Bonifacius ex vulnere moriens uxorem suam valde locupletem, ut nulli nisi Aetio nubat, monet. Ubi observa, Aetium tunc sine uxore fuisse; namque alias importuna esset et inofficiosa 185 Bonifacii de nuptiis cum Aetio contrahendis ad uxorem admonitio. Si tamen Aetio nupsit, atque illa Gaudentii mater est, de qua loquitur Sidonius carm. V, versu 205; ex Gothica profecto gente fuit, non ex Vandalica. Quanquam Pelagiae nomen (quod Bonifacii uxorem habuisse prodidit Marcellinus) neutrum sonat, et extra Gothos et Vandalos Arianam, quam duceret, invenire potuit Bonifacius. Id autem ex Prisco et Cassiodoro constat, Actium alium habuisse filium nomine Carpilionem, qui major Gaudentio erat; nam hic apud Sidonium parvus Gaudentius a matre dicitur eo tempore quo Carpilio legationem jam obierat ad Attilam. Quare si Carpilio nondum mortuus erat, quando Gaudentio minori ejus fratri imperium quaerebatur, quid causae esse potuit, nisi quod Aetii uxor, quae apud Sidonium loquitur, mater erat Gaudentii et Carpilionis noverca. Plura de Bonifacio collegit Stiltingus commentario praevio ad Vitam sancti Augustini, § 52.
 
 ### Nota XLVI, p. 76.
 
 
-[0780C] {#pl.74.0780c}
+[780C] {#pl.74.780c}
 Nota XLVI, p. 76.
 De Aetio post interfectum ab eo Bonifacium Prosper sub consulibus Aetio ipso et Valerio, id est anno 430, haec tradit: Aetius cum, deposita potestate, in agro suo degeret, ibique cum quidam inimicus ejus repentino eum incursu opprimere tentasset, profugus ad Urbem atque illinc ad Dalmatiam, deinde Pannoniam, ad Hunnos pervenit, quorum amicitia auxilioque pacem principum et jus interpolatae potestatis obtinuit In libro Prosperi, quo utor, pro et jus quod hic exhibeo, scriptum est Aetius. Sed orae libri ascriptae ex fide Manuscriptorum sunt, exque aliis auctoribus optimae pluresque correctiones et notae, quas esse suspicor a studio magni Antonii Augustini. Ex illis una haec est quae, expuncto illo verbo Aetius, ea restituit et jus. Igitur ex descriptis Prosperi verbis nemo non videt, Aetium, interfecto Bonifacio, iram principum metuentem palatium reliquisse. Ubi Sebastianus Bonifacio succedens, tandiu ibidem permansit quandiu abfuit 186 Aetius. At hic, anno 433 ad aulam reversus, Patriciusque renuntiatus, Sebastianum paulo post aula expulit et ad Orientem navigare coegit. Quare quae Prosper de secessu Aetii in agrum fugaque in Dalmatiam et Pannoniam narrat, maxima ex parte ad annum 433 pertinent.
 
 ### Nota XLVII, p. 77.
 
 
-[0780D] {#pl.74.0780d}
+[780D] {#pl.74.780d}
 Nota XLVII, p. 77.
 1. Praylium anno 416 aut initio anni 417 Joanni in episcopatu Hierosolymitano successisse, decessisse vero ante annum 419, ejusque in locum suffectum fuisse Juvenalem, nota 30 paucis exposui. Igitur doctissimus, cui ego assentior, Papebrochius, in Hist. chronolog. episcop. Hierosol., Praylii mortem anno 418 adnectit. Clar. vero Pagius, in Critica, ad annum 429, n. 27, mortuum asserit Praylium anno 425. Verum neuter quemquam veterum scriptorum producit, qui suae sententiae presse clareque suffragetur. Quinimo Pagius ex XX episcopatus annis, quos Praylio Nicephorum et Theophanem tribuere fatetur, novem et ultra necesse est ut detrahat, et nec sic quidem computus illius constat. Papebrochius similiter in Cyrillo, scriptore Vitae sancti Euthymii (20 Januarii) qui Juvenalem successorem Praylii anno 46 episcopatus obiisse tradit, pro 46 legendum esse ait 40; namque ita chronologiam, quam astruit, requirere existimat. Nimirum tam Pagius quam Papebrochius, dum suam quisque sententiam comprobare conatur, scripta veterum vel refellit vel corrigit, quia uterque opinioni suae contraria esse cernit. Attamen Papebrochii correctio Cyrillo adhibita non tam enormis est, ut per sese patet, ac illa quam Pagius Nicephoro et Theophani adhibet, ut eos in suam sententiam trahat. Quanquam hi, ut verum fatear, severiorem longe merentur, quia longissime a veritate aberrant. Praeterea, ut ad Papebrochium redeam, facillimum fuit auctori Vitae Euthymii Cyrillo episcopatum Juvenalis numerare a morte Joannis, praetermisso ex oblivione Pravlio. Quem cum in brevi, id est, brevi tempore, 187 episcopatum tenuisse Idatius affirmet, illius testimonio efficere potuisset Papebrochius, ut ejus opinio, sin minus certa, valde tamen probabilis lectoribus videretur. Porro episcopatus decem annorum, quantum Praylio tribuit Pagius, brevis dici non potest. Si autem brevis fuit, ut tradidit Idatius, secundo a morte Joannis anno, id est, 418 obiit; Juvenalisque post ipsum electus est eodem anno.
 
 
-[0781B] {#pl.74.0781b}
+[781B] {#pl.74.781b}
 2. Emin. card. Norisius Praylium non ante annum 421 obiisse existimare se indicat, dum, in hist. Pelag., lib. II, cap. 4, scribit ab eo anno (421), qui acceptae a Theodoto sedis (Antiochenae) primus numeratur, contigisse ut Pelagius de sanctis Hierosolymorum locis ejiceretur. Duo hic astruit vir doctissimus: alterum, electionem Theodoti evenisse anno 421; alterum, Pelagium post Theodoti electionem abactum fuisse Hierosolymis. Caeterum Eusebius Cremonensis (ita conjicit magnus Baronius, ad annum 417, n. 15, vel si Cremonensis non est, certe ille videtur esse cujus meminit Hieronymus epistola nunc inter Augustinianas 202) Cyrillo Alexandrino scribens (apud Baron., ibidem) haec inquit: Quomodo nunc, cum beatae memoriae Innocentius Pelagium. Coelestiumque cum suis capitibus condemnavit, cunctis eos abjicientibus Orientalibus, Alexandrina Ecclesia in communionem receperit, quae sola et prima inter provinciales suos tales refutare debuerat? Si nunc, id est quando Innocentius, qui initio anni 417 decessit, Pelagium damnavit, Orientales hunc abjecerunt Syri et Palaestini, annon sero nimis, scilicet post quatuor aut quinque annos abactus dicitur a Norisio? Quid quod de hac Pelagii e sanctis locis ejectione sub Catilinae nomine locutus fuisse videtur Hieronymus, epist. 55 ad Riparium. At Hieronymus ante annum 421 mortuus est. Fortasse etiam clarius de ejectione Pelagii e sacris locis locutus est alias Hieronymus, scriptumque, ubi haec narrat, deperiit. Plura enim opera sancti doctoris injuria temporum perdita sunt.
 
 
-[0781D] {#pl.74.0781d}
+[781D] {#pl.74.781d}
 3. Itaque Praylius Pelagium Hierosolymis expulit post synodum Antiochenam, quae serius quam anno 417 cogi 188 non potuit. Nam cum Pelagius ex synodo Diospolitana indemnatus evasisset anno 415 desinente, orthodoxi, qui ipsius condemnationem flagrantissime concupiscebant, confestim hanc causam ad Antiochenum patriarcham, cui suberant episcopi Palaestini, detulerunt. Sed importune in eo rerum articulo evenit, ut Alexander episcopus Antiochiae moreretur, unde causa procrastinata est usque ad electionem Theodoti in annum 417. Garnerius, dissert. 2 de synodis in causa Pelagiana habitis, synodo 10, Theodotum anno 411 Alexandro successisse existimat, sed immerito. Marius Mercator, cap. 3 Commonit., postquam Pelagium Patres Diospolitanos delusisse narravit, continuo quid Antiochiae de eo actum sit commemorat, inquiens: Postmodum evidenter deprehensus (Pelagius) insistentibus accusatoribus a posteriore synodo, cui sanctae memoriae Theodotus Antiochiae praesedit episcopus, atque detectus, a sanctis quoque et venerabilibus Hierosolymorum locis est deturbatus. Ergo si postmodum, si insistentibus accusatoribus, scilicet iisdem qui in Diospolitana synodo eum accusaverant, damnatus est a Theodoto, quis aut cum Norisio anno ab ea synodo quinto, aut cum Pagio anno octavo, uti opinatur is ad annum 424, n. 8, nimirum multos etiam post annos, quam celeberrimum Zosimi decretum totum orbem percurrerat, factum id fuisse credat? Imo neque Norisium neque Pagium credituros id fuisse existimo, nisi viri doctissimi in eam ivissent opinionem, quod Theodotus longe post annum 417 Antiochenam obtinuerit sedem.
 
 
-[0782A] {#pl.74.0782a}
+[782A] {#pl.74.782a}
 4. Verum aliter omnino res se habet; namque Theodotus anno isto 417 Antiochiae factus est episcopus, ut in hist. patriarch. Antioch. praefixa tomo IV sanctorum Julii, satis liquido deducit eruditissimus Jesuita Boschius; ejusque opinio laudato Mercatoris testimonio adjunctisque Eusebii verbis supra descriptis maxime comprobatur. Cum enim Eusebius solius Innocentii rescriptum meminerit, nulla recentioris alicujus decreti (puta Zosimi) facta commemoratione, profecto gravissimum nobis praebet fundamentum, ut credamus epistolam 189 illam missam ad Cyrillum fuisse eodem anno 417. At quid ego moror? Iidem emin. Norisius ac Pagius (lege hunc, ad eum annum, n. 9) hoc ipsum fatentur, scilicet, eas Eusebii litteras scriptas fuisse initio pontificatus Zosimi, quem eodem anno 417, die 18 Martii consecratum fuisse tradit ibidem Pagius, n. 12. Cum ergo Pelagius ex sacris Hierosolymorum locis exturbatus fuerit auctoritate synodi Antiochenae, in qua sederunt Theodotus et Praylius; namque id etiam de Praylio testari videtur Mercator, qui post laudata ipsius supra verba haec statim adjicit: Quod (ejectionem Pelagii a sanctis locis Hierosolymorum) ejusdem sancti Theodoti ad reverendissimum urbis Romae episcopum et sanctae memoriae Praulii Hierosolymitani episcopi missa scripta testantur, annon ex his omnibus liquido colligitur, 1o synodum Antiochenam habitam fuisse anno 417, non autem post annum 421; 2o Theodotum jam tum Antiochiae episcopum factum fuisse, uti, contra quam opinantur Norisius et Pagius, propugnat Boschius; 3o Pelagium, etiam si post electionem Theodoti Hierosolymis expulsus fuerit a Praylio, Prayliusque e vivis excesserit vel in fine anni 418, vel initio insequentis, ab eo prorsus expelli potuisse et re ipsa expulsum fuisse anno 417, non autem post annum 421, uti contendunt Norisius et Pagius, existimantes Praylium eo anno nondum obiisse?
 
 
-[0782C] {#pl.74.0782c}
+[782C] {#pl.74.782c}
 5. At constat, inquies, Praylium propensiore in Pelagium animo fuisse initio episcopatus, et pro eo tum ad Innocentium papam litteras dedisse. Quo itaque pacto fieri potuit ut tam cito, nempe in ipso episcopatus anno primo, Pelagium abjiceret et a Palaestina expelleret? Simili ratiocinatione asserere qui poterit Tractoriam Zosimi post annum 418 editam fuisse, quia Zosimus usque ad diem 21 Martii ejusdem anni Pelagium Coelestiumque excusare conatus est, eorum accusatoribus acerrime suggillatis. Praylius utique litteras pro Pelagio ad Innocentium scripsit, illaeque perlatae sunt eo tempore quod inter primas et secundas litteras Zosimi (qui Innocentio successerat) ad Africanos episcopos excurrit. Id ex eo colligitur 190 quod cum Zosimus nullam Praylii epistolae mentionem in primis suis ad Afros litteris fecisset, facturus procul dubio, si eam jam tum accepisset; in secundis, quae datae sunt 22 die septemb. anno 417, acceptam a se meminit. Caeterum dum Praylii litterae ad Innocentium perferuntur, delatum est ad Orientem decretum ejusdem Inno entii, quo Pelagius damnabatur. Hoc decreto excitus Theodotus, et insistentibus Pelagii accusatoribus, synodum statim coegit, ubi praesente Praylio Pelagius damnatus est, et, ut aiebat supra Eusebius, a cunctis Orientalibus abjectus. Siquidem opportune tunc, id est, pontificatus Innocentii tempore, legatio Romam missa fuerat ab episcopis Orientalibus, de qua Bonitacius papa in epistolis ad quosdam Macedoniae episcopos, tom. IV Concil. Collectionis Labbeanae, col. 1708 haec habet: Ante breve tempus, id est, sub praedecessore meo beatae memoriae Innocentio Orientalium Ecclesiarum pontifices, dolentes se a beati Petri communione sejunctos, per legatos pacem, si charitas vestra retinet, poposcerunt. Nimirum sejunxerunt sese Orientales, Constantinopolitani et Aegyptii a communione Romanae sedis, recusantes nomen sancti Joannis Chrysostomi dypticis inserere, quod Innocentius urgebat. Orientalium autem legatio is auctorem Alexandrum fuisse praedecessorem Theodoti, ipse Innocentius testatur epistola ad Maximianum episcopum, tom. II Conciliorum, col. 1266; in qua haec scribit: Antiochenae Ecclesiae frater et coepiscopus noster Alexander digna legatione et prosecutus est et probavit, negotium scilicet reconciliationis Orientalium cum Ecclesia Romana. Igitur ex Italia Antiochiam redeuntibus Alexandri legatis, desinente anno 416 vel ineunte potius 417, ad alia, quae ab ipso Innocentio tradita sunt, rescripta decretum contra Pelagium recens tum editum adjunxisse tam est credibile quam quod maxime. His ergo Innocentii litteris a Theodoto acceptis, namque interim Alexander decesserat, ut se Romano pontifici magis probaret, synodum statim coegit, Pelagium damnavit et ab Oriente rejiciendum decrevit.
 
 
-[0783B] {#pl.74.0783b}
+[783B] {#pl.74.783b}
 6. Sed ecce nunc Norisius, lib. I Hist. Pelag, cap. 11, nullum 191 ab Innocentio adversus Pelagium conditum decretum contendit. Tum quia hujusmodi decreti, ait, nullibi divus Augustinus meminit; tum quia illud Zosimus pontifex Coelestio non objecit; cum tamen ab eo requisiverit ut sedis apostolicae litteris, quae a sanctae memoriae suo praedecessore manaverant, praeberet assensum, uti refert idem Augustinus, lib. II de Peccato origin., cap. 3. In Norisii sententiam pedibus, ut solet, ivit Pagius ad annum 416, n. 15 et 16. Sed imprimis esto quod illius decreti Innocentiani nullam sanctus Augustinus mentionem fecisset, non satis hoc erat ut illud exstitisse unquam negemus. Atqui id expresse tradit Gennadius, cujus testimonium tanti aliquando facit Norisius, quanti infra videbimus nota 63, a. n. 3, ubi de epistola Leonis ad Flavianum de Incarnationis mysterio dicendum est. Testatur id ipsum etiam liber Pontificalis, ut Eusebius antea laudatus non obscure indicat. Utquid enim cum Pelagianos ab Orientalibus abjectos esse ait, factum id significanter adnotat, cum beatae memoriae Innocentius Pelagium Coelestiumque cum suis capitibus condemnavit?
 
 
-[0783C] {#pl.74.0783c}
+[783C] {#pl.74.783c}
 7. Deinde nego, Augustinum non meminisse decreti Innocentiani, neque illud Coelestio Zosimum objecisse. An quia Augustinus litterarum, non vero decreti nomine utitur, ideo epistolam aut epistolas aliquas, non autem decretum significare voluisse dicendus est? At enim vel consulto, vel casu potuit decreti nomen non usurpare. Annon Possidius, in Vita ejusdem Augustini, cap. 18, de Innocentio et Zosimo loquens, inquit: At illi tantae sedis antistites suis diversis temporibus eosdem (Pelagianos) notantes . . . . datis litteris et ad Africanas Occidentis et ad Orientis partis Ecclesias eos anathematizandos et devitandos ab omnibus Catholicis censuerunt. Et hoc tale de illis Ecclesiae Dei catholicae prolatum judicium, etc. En Possidius litteras appellat tam Zosimi quam Innocentii adversus Pelagium constituta; eaque non a solo Zosimo, sed etiam ab Innocentio ad Orientis partis Ecclesias missas esse testatur. Ipse etiam Augustinus, epist. 190, alias 157, ad Optatum, de constitutis ab Innocentio et Zosimo, eodem tenore loquens, 192 ait: Pelagius et Coelestius duobus venerabilibus antistitibus apostolicae sedis papa Innocentio et papa Zosimo toto Christiano orbe damnati sunt. De quibus exempla recentium litterarum sive quae universaliter ad omnes episcopos de memorata sede manarunt, etc. At dubium non est quin Zosimus decretum contra Pelagianos ediderit. Denique emin. Baronius, Garnerius et alii assensi sunt Gennadio, lib. de Vir. illustr., de Innocentio juxta lectionem Pagii dicenti: Scripsit decretum Occidentalium et Orientalium Ecclesiis adversus Pelagium datum. Post quem successor ejus papa Zosimus latius promulgavit.
 
 
-[0784A] {#pl.74.0784a}
+[784A] {#pl.74.784a}
 8. Et sane si quo scripta sua contra Pelagium mittere debuisse et misisse Innocentium credendum est, Orientis dioecesis fuit, ubi quot et quanta perpetraverit Pelagius, tum per se episcopos deludens in synodis, tum per suae factionis homines Hieronymum et sanctas virgines Eustochium et Paulam juniorem immaniter vexans, mature cognoverat, ut patet ex ipsius Innocentii epistola, inter Augustinianas olim 95, nunc 193, exque alia, quam ad Joannem episcopum Hierosolymitanum scripsit, habesque apud Baronium ad annum 416. Sed jam nimis multa de nomine disputavimus; praesertim cum uno verbo lis dirimi possit, si dixerimus latuisse Augustinum decretum Innocentii contra Pelagium missum in Orientem, sicuti latuit ipsum concilium in eodem Oriente, in eadem causa et eodem anno habitum a Theodoto: neque enim illius synodi meminit usquam sanctus doctor; si ergo ex ejus de hac synodo silentio nemo nisi temere falsitatis arguet Mercatorem, quod et habitam dicat, et in ea damnatum fuisse Pelagium scribat; cur, quia decreti Innocentiani sub expresso nomine decreti non meminit Augustinus, falsitatis arguendi sunt Gennadius, liber Pontificalis, vel etiam laudatus supra Eusebius? Ego equidem cum haec et plura his similia lego in Historia Pelagianorum et Vindiciis Augustini ejusdem auctoris, illud, uno commutato verbo, repetere soleo: Honor regis judicium diligit. Verumtamen sive decretum contra Pelagianos ediderit Innocentius, 193 quod ad cunctas Ecclesias miserit, sive epistolarum ad Afros scriptarum exemplar in Palaestinam et Orientem transmitti curaverit; id ex Eusebii et Mercatoris testimoniis certissime constat, Orientales Pelagium abjecisse, quia illum ab Innocentio, nondum autem a Zosimo damnatum didicerant. Quod cum anno 417 vel ut serius initio 418 factum fuerit, sedente Hierosolymis Praylio, Joannes, qui hunc in episcopatu illo praecessit, tenere eum non poterat anno 419, quo terrae motus ab Idatio commemorati contigerunt. Quin etiam Praylio brevi vita functo, Juvenalis tunc temporis Hierosolymitanam sedem occupabat.
 
 ### Nota XLVIII, p. 78.
 
 
-[0784C] {#pl.74.0784c}
+[784C] {#pl.74.784c}
 Nota XLVIII, p. 78.
 I. Inter epistolas S. Cyrilli Alexandrini octava, quae incipit: Nugantur quidam, ad Nestorium directa est. De ea autem sanctus Leo epist. (mihi) 33, ad Theodosium Augustum, ait: Qua (epistola Cyrillus) Nestorium corrigere et sanare voluit, pravas praedicationes ipsius arguens et evidentius fidem Nicenae definitionis exponens; quamque ab eo missam apostolicae sedis scrinia susceperunt. Ejusdem Cyrilli epistolae meminit sanctus Flavianus in primis et secundis ad sanctum Leonem missis a se litteris, quae in antiquis Leonis Editionibus post epistolam octavam reperiuntur. Ergo in primis testatur Flavianus, ei Cyrilli epistolae omnes synodi Ephesinae Patres assensisse. In secundis verba quaedam adducit, quae cum ex eadem illa Cyrilli epistola desumpta sint, aperte demonstrant, de ea, et non de alia Cyrilli epistola locutum fuisse Flavianum in primis suis litteris, et de eadem locutos Leonem in litteris ad Theodosium, et Idatium in Chronico, dum Cyrilli epistolae unius meminit ad Nestorium missae ejus haeresim destruentis et regulam fidei exponentis.
 
 
-[0784D] {#pl.74.0784d}
+[784D] {#pl.74.784d}
 2. Quapropter immerito Quesnellus praeter hanc Cyrilli epistolam, Nugantur quidam, quae in tomo 1 Concilii Ephesini, cap. 12, initium aliud habet, scilicet: Intelligo quosdam; illam etiam, quae de pace est ad Orientales incipitque: Laetentur coeli, 194 significatam esse vult a Flaviano. Nam quod hic Idatius alia cum hac epistola missa esse testatur, interpretari possumus, et quidem consultius, de alio Cyrilli scripto, quod laudato loco designat Leo inquiens: Ephesinae etiam synodi gesta recenseat, quibus contra Nestorii impietatem a sanctae memoriae Cyrillo inserta et allegata sunt de Incarnatione Catholicorum testimonia sacerdotum. Quanquam nihil nos cogit, ut ea alia, quae allata fuisse ait Idatius, Cyrilli esse dicamus.
 
 
-[0785A] {#pl.74.0785a}
+[785A] {#pl.74.785a}
 3. Porro contra Nestorianae haeresis venenum, quod has quoque Occidentis partes afflaverat, praesentissimum scripta haec antidotum attulerunt. Nam, ut omittam Leporium monachum Massiliensem, quem in emendationis suae libello (scripto, ut opinatur Tillemontius, anno 427) apud Sirmondum tom. I opuscui. confitentem legimus: De sancta Maria non Deum ipsum natum, sed perfectum cum Deo natum hominem dicebamus: ex Hispania datis ad Capreolum Carthaginensem in Africa episcopum litteris Vitalis et Constantius scripserunt: Sunt hic quidam, qui dicunt non debere dici Deum natum; nam et haec est fides (haeresis potius) eorum, hominem purum natum fuisse de Maria Virgine, et post haec Deum habitasse in eo. Ita a religiosis his viris Vitale et Constantio scripta fuisse post Ephesinam synodum litterae Capreoli ad ipsos demonstrant, quae tom. I Operum Sirmondi, pagina 215, legi poterunt. Cum autem scripta non fuerint post occupatam a Gaiserico Carthaginem die 19 novemb. anno 429; nam ab eo tempore cuncta in illa urbe perturbatissima fuerunt; puto, Vitalem et Constantium eas litteras ad Capreolum misisse aliquo ex his annis, qui inter 432 et 439 decurrerunt. Quod si scriptas fuisse eas dicamus, antequam ad Hispanias anno 436 allata fuerint scripta quae hoc anno memorat Idatius, nihil fortasse a veritate aberrabimus.
 
 ### Nota XLIX, p. 78.
 
 
-[0785B] {#pl.74.0785b}
+[785B] {#pl.74.785b}
 Nota XLIX, p. 78.
 Semel et iterum Idatius Burgandiones contra Romanos rebellasse 195 tradit annis 436 et 437, atque in hoc ultimo bello caesa eorum XX millia testatur. De quo intelligenda sunt illa, quae Sidonius carm. VII, vers. 324, scribit: . . . . . Belgam, Burgundio quem trux Presserat, absolvit junctus tibi. Videlicet Aetius junctus Avito. Addit insuper Sidonius: Vincitur illic Cursu Herulus, Chunus jaculis, Francusque natatu, Sauromata clypeo, Salius pede, etc.
 
 
-[0785C] {#pl.74.0785c}
+[785C] {#pl.74.785c}
 Ubi utrosque Francos, Atthurios, qui ad Nicrum, et Salios, qui ad Salam aut Isalam flumina considebant, Burgundionibus adhaesisse significat. Caeterum unicus belli dux et auctor Gundiacus fuit, Burgundionum rex; reliquae vero gentes Burgundionis ductum fortunamque sequebantur. Et tamen Marianus Scotus sexto post natus saeculo sub hujus anni consulibus haec scribit: Batavos, Tungros, Menapios, Tervanos, Morinos, Ambiones, Cameracenses, Tornacenses, Attrebates, Belvacanses, et quidquid his regionibus interjacet, ultraque Sequanam et Ligerim Clodius Francorum regno adjecit. Haec cum Sidonianis contulisse refutasse est. Sirmondus ad hunc Sidonii locum Gothos Burgundionibus auxilio accurrisse, eorumque VIII, Burgundionum vero XX millia eodem tempore et loco occisa fuisse refert. Sed fallitur vir doctissimus; Gothi enim alio anno quam Burgundiones perierunt, ut constat ex Idatio; et loco etiam diverso bellum gessisse videntur, scilicet in provincia Narbonensi, cum Burgundiones in Belgica bellarent.
 
 ### Nota L, p. 79.
 
 
-[0785D] {#pl.74.0785d}
+[785D] {#pl.74.785d}
 Nota L, p. 79.
 Narraturus Idatius acta anni 439, nihil peccavit si Carthaginis, celeberrimae urbis, excidium ante omnia praemisit, ante ea etiam, quae eodem illo anno prius contigerunt. 196 Pagius tamen illum peccasse vult, imo peccare eum facit, dum sibi fingit Abrahami annum 2455, cui ad diem 19 octobris eversionem Carthaginis alligat Idatius, numerandum esse a die prima octobris anni Dionysiani 438; quod si ita esset, certe eversionem Carthaginis ascripsisset Idatius anno eidem 438. At numeret Pagius annos hujus Chronici a Januario, et incidet illud excidium in annum 439, in quem cum dubitari nequeat Idatium illud retulisse, agnoscat tandem Pagius errorem suum, desinatque inculcare toties annos Idatianos ab Octobri numerandos esse.
 
 ### Nota LI, p. 79.
 
 
-[0786A] {#pl.74.0786a}
+[786A] {#pl.74.786a}
 Nota LI, p. 79.
 De bello Tolosano, de quo Idatius anno 439, Prosper sub ejusdem anni consulibus haec scribit: Litorius, qui secundae ab Aetio patricio potestati Hunnis auxiliantibus praeerat, dum Aetii gloriam superare appetit, dumque aruspicum responsis et daemonum significationibus fidit, pugnam cum Gothis imprudenter conseruit. Merito ergo victus, captus, occisus est, qui vanitate tumidus et sacrilega impietate contaminatus pugnam conseruit. Comparat hunc catholici imperatoris ducem Salvianus, lib. VII de Gubern., cum Theodore Gothorum rege Ariano, pieque sapienterque philosophatur, dicens: Cum Gothi metuerent, praesumpsimus nos in Hunnis spem ponere, illi in Deo; pax ab illis postularetur, a nobis negaretur, illi episcopos mitterent, nos repelievemus, illi etiam in alienis sacerdotibus (erant enim, quos pacis internuncios et sequestres ad Romanos mittebant Gothi, episcopi catholici) Deum honorarent, nos in nostris contemneremus. Prout actus utriusque partis, ita et rerum terminus fuit. Itaque ille dux nostrae partis Litorius eamdem urbem hostium (Tolosam) quam eodem die victorem se intraturum esse praesumpsit, captivus intravit. Vincla quae aliis paravit, ipse sustinuit. Ut qui maximum habuerat supercilium fortis viri, mortem subiret ignavi, longo tempore et diuturna in ergastulo Barbarorum tabe consumptus. 197 Ipse rex hostium, quantum res prodidit, ac probavit, usque ad diem pugnae stratus cilicio preces fudit; ante bellum in oratione jacuit; ad bellum de oratione surrexit. Priusquam pugnam manu capesseret, supplicatione pugnavit; et ideo fidens processit ad pugnam, quia jam meruerat in oratione victoriam. Haec carptim, quia lectu illa dignissima, et quae egregiam Theodoris Gothorum nostrorum indolem ostendunt, ex Salviano descripsi. Interim observa, Idatium post dies paucos, quam captus est Litorius, occisum fuisse affirmare; Salvianus vero longo tempore et diuturna in ergastulo Barbarorum tabe consumptum ait. Salvianus et loco et tempore rebus his propior erat; nam per hos dies aut paulo post haec in Gallia scribebat.
 
 ### Nota LII, p. 79.
 
 
-[0786C] {#pl.74.0786c}
+[786C] {#pl.74.786c}
 Nota LII, p. 79.
 Pacis inter Romanos et Gothos eodem anno 439 confectae laudem Avito tribuit Sidonius carm. VII, vers. 299, ubi Aetii totiusque Galliae trepidationem post devictum a Theodore Litorium his carminibus depingit: Gallia . . . . . Getica pallebat ab ira: Nil prece, nil pretio, nil milite fractus agebat Aetius: capto terrarum damna patebant Litorio. In Rhodanum proprios producere fines Theudoridae fixum; nec erat pugnare necesse, Sed migrare, Getis.--Postquam undique nullum Praesidium ducibusque tuis nil, Roma, relictum Foedus, Avite, notas, etc.
 
 
-[0786D] {#pl.74.0786d}
+[786D] {#pl.74.786d}
 Praelicenter ista a Sidonio scripta videri poterunt, si Prospero creditur, qui de eadem hac pace loquens inquit: Pax cum Gothis facta, cum eam post ancipitis pugnae lacrymabile experimentum humilius, quam unquam ante poposcissent. Sed hunc Prosperi locum luxatum esse dubitare non possumus; tum propter Salviani testimonium, quo Sidonianum confirmatur; tum praecipue, quia Paulus Diaconus, qui Pro perum exscribere manifeste videtur, haec, lib. XIV, tradit: Pax cum Gothis 198 facta est, cum eam Romani post hujus lacrymabilis belli perniciem humilius, quam unquam antea poposcissent. Quare in Prospero vox Romani, quae librariorum negligentia inde excidit, reponenda est.
 
 ### Nota LIII, p. 80.
@@ -614,14 +613,14 @@ De Gaiserici irruptionibus, quibus maritimas utriusque imperii regiones per sing
 ### Nota LIV, p. 81.
 
 
-[0787A] {#pl.74.0787a}
+[787A] {#pl.74.787a}
 Nota LIV, p. 81.
 Exstat tomo IV Oper. divi Augustini Editionis theol. Lovaniensium disputatio inter ipsum Augustinum et Maximinum episcopum Arianum, qui, teste Possidio in Vita sancti Augustini, cap. 17, cum Gothis in Africam venerat. Ipse autem Maximinus initio disputationis Carthagine se missum Hipponem ait a comite regis; sed lege a comite Sigisvulto, quomodo legendum esse monuit Sirmondus; cujus animadversionem nescio cur ex quadam ejusdem Sirmondi nota ad sermonem 140 divi Augustini resciderunt Benedictini. Sigisvultus ergo natione Gothus bellum pro Valentiniano in Africa contra Bonifacium administravit; ipsoque ab ea recedente, recessisse etiam cum eo gentilem suum Maximinum existimo. Saltem nemo inficias ibit, post devictos a Gaiserico Asparem et Bonifacium hujusque 199 in aulam regressum anno 432, quo eum consignat Idatius, Marcellinum ab Africa discessisse. Hinc irrumpenti hoc anno 441 in Siciliam Gaiserico occurrere et Ariani regis Arianus episcopus gratiam aucupari potuit. Maximinum autem ab episcopis damnatum ideo dixit Idatius, quia sanctus Augustinus, praeter commemoratam supra disputationem, quae nunc primus est ex libris quos habemus ab Augustino contra Maximinum, duobus insuper aliis II et III eum sanctus doctor validissime refutavit.
 
 ### Nota LV, p. 81.
 
 
-[0787C] {#pl.74.0787c}
+[787C] {#pl.74.787c}
 Nota LV, p. 81.
 Bacauda non gentis, sed factionis nomen est latrociniis deditae. Quae Diocletiani tempore in Galliis ita invaluit, ut contra Bacaudas mittendus fuerit Maximianus, qui eos non tam exstinxit, quam frenavit. Post irruptiones vero Barbarorum in Hispanias Galliasque immaniter coaluere, praeterque plurima alia loca, Pyrenaeos saltus omnes a Mediterraneo ad Oceanum mare occupaverunt. Hinc Aracillitani, inde Tarraconenses Bacandae erumpentes oppida, urbes atque integras provincias vastabant. Mentio etiam eorum fit in Chronico pluribus in locis. Lege, si vis, in fine hujus operis dissertatiunculam de Bacaudis 1 .
 
@@ -630,11 +629,11 @@ Nota LVI, p. 82.
 Merobaudem, quem eximie laudat Idatius ad annum 443, eumdem illum poetam esse existimat Sirmondus, de quo Apollinaris Sidonius carm. IX, vers. 293, canit: Sed nec tertius ille nunc legatur Baetim qui patrium semel relinquens Undosae petiit sitim Ravennae. Plosores cui fulgidam Quirites, Et charus popularitate princeps Trojano statuam foro locavit.
 
 
-[0787D] {#pl.74.0787d}
+[787D] {#pl.74.787d}
 200 Patriam quidem Merobaudis tacet Idatius, Sidonius nomen; caetera tamen quae seorsim unusquisque exprimit satis sunt, ut utrumque de eo viro loqui credamus. Merobaudis poemata aut perierunt, aut hucusque latent praeter unum de Christo epigramma, cujus hoc est initium: Proles vera Dei, cunctisque antiquior annis Nunc genitus, qui semper eras, lucisque repertor. Ante tuae matrisque parens, quem misit ab astris Aequaevus genitor, verbique semina fusum Virgineos habitare sinus et corporis artus Jussit inire vias parvaque in sede morari.
 
 
-[0788A] {#pl.74.0788a}
+[788A] {#pl.74.788a}
 Reliqua in Bibliotheca Vet. PP. invenies. An Merobaudes hic filius neposve fuerit alterius Merobaudis, qui semel et iterum consulatum gessit annis 377 et 388, an nullam cum eo cognationem habuerit? Horum neutrum sine auctore, sine ullo teste, statuere valemus. Raritas quidem ac insolentia nominis intra unam familiam retentum id fuisse suadeat. Nam quem Ammianus Marcellinus, lib. XXX, et Prosper sub consulibus Clearcho et Richemere regem Gallorum et magistrum militum meminerunt, non Merobaudes, quod apud hos auctores legitur, sed Mallobaudes dicebatur. Merobaudes ille consularis sub Maximo Tyranno periit, ut narrat Latinus Pacatus in Panegyrico Theodosio dicto.
 
 ### Nota LVII, p. 83.
@@ -644,60 +643,60 @@ Idatius, anno 434 in Orientis palatium ex Ravennatensi Sebastianum aufugisse ait
 ### Nota LVIII, p. 83.
 
 
-[0788B] {#pl.74.0788b}
+[788B] {#pl.74.788b}
 Nota LVIII, p. 83.
 
 
-[0788C] {#pl.74.0788c}
+[788C] {#pl.74.788c}
 Idem Prosper sub consulibus anni 443 diligentiam sancti Leonis papae laudat, qui latentes in urbe Manichaeos e latebris suis eruit, eosque totius Ecclesiae oculis exposuit, additque: Multi Orientalium partium sacerdotes industriam apostolici rectoris imitati sunt. Imitatus est etiam Turibius Asturicensis episcopus, qui Idatium nostrum in laboris ac sollicitudinis suae societatem asciscens, Manichaeos Asturicae latentes detexit, eisque diem dixit. Gesta autem episcopalia contra hos haereticos confecta ad Antonium Emeritensem episcopum a Turibio et Idatio missa fuisse puto, quomodo ab Adigino episcopo Cordubensi circa annum 480 ad Idatium ejusdem Emeritensis Ecclesiae episcopum de Priscilliano relatum est, quod Severus, Hist. lib. II, prope finem, testatum reliquit: non quod Emeritensi metropoli aut Corduba aut Asturica subjicerentur, quod nec tunc, neque unquam postea contigit, sed vel ob illius urbis dignitatem vel ob episcoporum Antonii et Idatii famam. Ita etiam a nostratibus. Hispanis saepe alias factum est, ut etiam extra provinciam celeberrimarum urbium antistites Cuprianum et Capreolum Carthaginienses, Ambrosium et Simplicianum Mediolani de rebus gravioribus consulerent. Omnia constant ex epistola 68 Cypriani, ex epistola Capreoli, supra, nota 48, laudata, atque ex Actis concilii I Toletani.
 
 
-[0788D] {#pl.74.0788d}
+[788D] {#pl.74.788d}
 202
 Nota LIX, p. 84.
 1. Turibius, Asturicensis episcopus, ut grassantibus per Hispanias Priscillianistis obviam iret, primum commonitorium ad Orthodoxos, puto, scripsit. Deinde libellum composuit, in quo sexdecim capitulis damnatas Priscilliani opiniones perstrinxit. Sexdecim, inquam; nam 16 ultimum vocat sanctus Leo, et 17 non in hoc de Priscilliani erroribus libello, sed in epistola familiari Turibii ad se missa expressum fuisse declarat. Haec autem Turibius ad Leonem pontificem Romam misit, ut ex epistola 93, nunc 15, ipsius Leonis discimus. Qui praeter hanc ad Turibium epistolam litteras simul misit ad cunctos Hispaniae episcopos, quod haec ipsius verba declarant: Dedimus, inquit, litteras ad fratres et coepiscopos nostros Tarraconenses, Carthaginenses, Lusitanos atque Gallaicos (Baeticos addit concilium I Bracarense, neque ulla suberat causa cur eos praeteriret Leo), eisque concilium synodi generalis indiximus. Quae omnia cum a Leone per Pervincum ejusdem Turibii, diaconum missa fuisse oculatus testis Idatius diserte affirmet, nescio quae illa scripta sint, quae Leo, eodem concilio Bracarensi testante, per Turibium notarium sedis suae ad synodum Gallaeciae direxit. Maxime cum ibidem subjecerit Leo: Si autem aliquid, quod absit, obstiterit quominus possit celebrari generale concilium, Gallaeciae saltem in unum conveniant sacerdotes, quibus congregatis fratres nostri Idatius et Ceponius imminebunt, conjuncta cum eis instantia tua, quo citius vel provinciali conventu remedium tantis vulneribus afferatur. Post haec igitur neque opus erat ut quidquam aliud ad synodum Gallaeciae scriberet Leo, neque, si quid scripsit, fieri potuisse videtur ut Idatius ejusdem provinciae episcopus, et illius pars magna synodi posterioris hujus Leonis scripti nusquam meminerit.
 
 
-[0789B] {#pl.74.0789b}
+[789B] {#pl.74.789b}
 2. Neque suspicari fas est, vitium irrepsisse in concilium illud Bracarense, et in eo a collectore addita esse illa verba notarium 203 sedis suae; nam ea repetit Innocentius III, lib. II, epist. 133, ubi ait: Dicitur in I concilio Bracarensi, quod Theoribius, notarius a papa Leone ad synodum Gallaeciae (quam Gallaeciae synodum jam tum periisse affirmat ibidem Innocentius) missus fuit. Quod interea tamen simile valde vero puto, hoc sane est, Turibium illum, de quo loquitur concilium Bracarense, diversum non esse a Turibio Asturicensi, quem impropria satis significatione, neque quinto saeculo usitata, notarium appellaverit concilium vel ejus potius collector. Indistinctum etiam existimat Florius, tom. VI Hisp. sacrae, dissert. I, ad n. 200, ubi Pagium Quesnellumque refellit, cui Turibium Leonis notarium a Turibio episcopo Asturicensi distinguunt. Verum enimvero sive alter ab altero diversus, sive non diversus sit, confundendus non est Turibius Leonis notarius cum Turibio sive Theoribio illo ad quem octogesimo post anno epistolam scripsit Montanus Toleti episcopus, quae edita est post concilium Toletanum II, quaeque in addita ibi ad oram nota scripta dicitur ad Turibium Asturicensem. Quî potuit post annos octoginta? Ibi etiam epistola alia legitur ejusdem Montani ad Palentinos, in qua scripta Turibii nostri impense commendantur.
 
 ### Nota LX, p. 85.
 
 
-[0789C] {#pl.74.0789c}
+[789C] {#pl.74.789c}
 Nota LX, p. 85.
 1. Nunc quoque Pagius Idatium errare facit, illi imponens eclipsim, quam Decembri anni Abrahamitici 2463 ascribit, aerae vulgaris 446, alligare. Et quidem ita consequitur, si Idatius annos quibus Chronicon suum insignivit ab Octobri auspicatur; nam annus Abrahami 2453, ab Octobri aerae communis 446 inchoatus, eumdem cum anno isto Dionysiano Decembrem habet. At aequum erat ut Pagius Idatium toties et tam foede in errores impegisse non crederet, sed potius annos illum a Januario numerare sibi persuaderet, quo pacto tot errores antiquo huic et accurato scriptori nulla esset objiciendi causa nullumque fundamentum. Idatius ergo eclipsim illam mensi Decembri 204 anni Dionysiani 441 adnectit, quocum a prima ad ultimam diem annus Abrahamiticus 2453 concurrit. Dies tamen perperam in Chronico designatus est; nam feria tertia, qua contigisse dicitur eclipsis, dies erat 10, non autem IX Kal. Jan. Sed hoc adnotatum supra fuit in scholio.
 
 
-[0789D] {#pl.74.0789d}
+[789D] {#pl.74.789d}
 2. Pergit insuper Pagius, et ad eumdem annum 447, n. 13, suum et Calvisii errorem prodit, asserentium Theodosiani principatus annos ab anno aerae communis 423 Idatium exordiri. Falsum id evidentissime demonstrat series annorum in Chronico observata. Item numerus annorum XXX, quos Idatius Honorio tribuit a morte Theodosii patris, et suo ordine digessit ab anno aerae vulgaris 495, quo Honorii regno initium fecit. Si ergo huic primo anno XXIX adjicias, ut XXX compleas, in annum devenies ejusdem aerae 424. Ergo insequens annus, cui exordium Theodosii junioris et Placidi Valentiniani principatus adnexuit Idatius, annus fuit aerae vulgaris 425, annusque ipsorum 23, annus ejusdem aerae 447. Porro cum ex ipso Chronico evidenter constet Idatium designato anno 50 Theodosii eidem subjecisse initium imperii Valentiniani, et eadem chronologica nota deinceps utriusque regni annos designare continuasse, quis non videat, eos annos ab aerae Dionysianae 42 auspicatum fuisse, siquidem hoc anno desinente Valentinianus Augustus renuntiatus est? Praeterea cum Idatius annum 30 Honorii cum anno Abrahamitico 2440 conjunxerit, ut ipsius Chronicon demonstrat, annum Theodosii et Valentiniani 1 cum Abrahamitico 2441 alligasse necesse est. Igitur annus 23 eorumdem non potuit non concurrere cum anno Abrahami 2463, atque aerae vulgaris 447, cujus die 23 Decemb. eclipsis contigit. Non ergo erravit Idatius consignans hanc eclipsim anno 23 Theodosii et Abrahami 2463. Sed potius Calvisius Pagiusque aberrant, quorum ille sesqui anno citius Theodosii regni annos numerare Idatium coepisse, hic autem annos Abrahami ab Octobri auspicari falso affirmat.
 
 
-[0790B] {#pl.74.0790b}
+[790B] {#pl.74.790b}
 205
 Nota LXI, p. 86.
 1. Asterium Protogenis in consulatu collegam anno 449 Hispanis valde acceptum ipsique pariter acceptam fuisse gentem nostram, argumento sunt diuturna illius in Hispania commoratio et filia Hispano Meraubaudi in matrimonium collocata. Cujus pietatem commendant Sedulii Christiani ac religiosi poetae carmina ab ipso collecta et divulgata. Namque huic nostro Asterio eam carminum Sedulii edendorum curam tribuit Sirmondus, ad epist 24 lib. I Ennodii, ubi epigramma quoddam Asterii ex Codice Rhemensi protulit, cui praemissa erat haec adnotatio: Hoc opus Sedulius inter chartulas dispersum reliquit; quod recollectum adornatumque ad omnem elegantiam divulgatum est a Turcio Rufio Asterio v. c. consule ordinario atque patricio. Sequitur Asterii epigramma ad eumdem Macedonium, ad quem per epistolam opus suum Sedulius direxit. Ita illud ex emendatione Gasparis Barthii descriptum accipe: Sume sacer meritis veracis dicta poetae Quae sine figmenti condita sunt vitio; Quo caret alma fides, qua sancti gratia Christi, Per quam justus ait talia Sedulius. Asterique tui semper meminisse jubeto, Cujus ope et cura dedita sunt populis, Quem quamvis summi celebrent per saecula Fasti; Plus tamen ad meritum est, si viget ore tuo.
 
 
-[0790C] {#pl.74.0790c}
+[790C] {#pl.74.790c}
 2. Cardinalis Norisius, in Cenotaphiis Pisanis, dissert. VI, hanc Sirmondi opinationem suis despicabilem lectoribus facere voluisse videtur, dum eam tanto contemptui habitam fuisse ab Usserio et Pearsonio ait, ut nequidem in ea commemoranda voluerint immorari: quasi id solemne non sit plerisque acatholicis, ut ejusmodi professionis viros, cujus fuit magnus Sirmondus, nihili se facere videri velint. At Norisius contra virum agens eximiae probitatis, doctrinae atque modestiae, eumdemque 206 sacerdotem summisque Ecclesiae viris atque etiam Christianissimis Galliae regibus magno in pretio habitum, non his profecto armis certare debuit. Argumentum, quod habuit Sirmondus, ut collecti et adornati operis Seduliani laudem Asterio huic nostro tribueret, desumptum est ex Gennadio, ex cujus integris exemplaribus, ait Sirmondus, Sedulium Theodosio juniore, cui opus suum dedicavit, et Valentiniano regnantibus vita functum didicimus. Exstat etiam nunc carmen, ubi Sedulius eumdem juniorem Theodosium alloquens haec inter alia scribit: Haec relegas servesque diu tradasque minori Arcadio; haec ille suo generi. Haec tua semper Accipiat, doceatque suos Augusta propago.
 
 
-[0791A] {#pl.74.0791a}
+[791A] {#pl.74.791a}
 Neque insertum carmini Arcadii nomen cogit nos ut Theodosio Magno inscriptos hos versus credamus; namque hic minor Arcadius Theodosii minoris filius est, non qui jam ipsi natus esset, aut quem unquam nasci contigerit, sed quem Theodosio blandiens nasciturum ominatur poeta, sicut et ipsi Arcadio sobolem filiosque vaticinatur, cum addit: Haec ille suo generi. At minorem Arcadium vocat, quia ex more illius aevi mascula prima Theodosii proles de avi nomine appellanda erat, quod fuit Arcadius. A quo, ut distingueretur secundus hic Arcadius, minor dicendus erat, ut ipse Theodosius junior dictus est, ut ab avo Theodosio Magno distingueretur. Ne autem id de Arcadio Theodosii junioris patre dictum existimemus, ratio temporum suadet, multoque minus de Arcadia ejusdem Theodosii sorore interpretari possumus; nam, praeterquam quod in ipso carmine Arcadio legitur, non Arcadiae, cur Arcadiam potius quam Pulcheriam aut Mariam appellaret poeta?
 
 
-[0791B] {#pl.74.0791b}
+[791B] {#pl.74.791b}
 3. Secundum argumentum, quod habuit Sirmondus, ut Asterio huic Protogenis in consulatu collegae concinnationem Seduliani operis adjudicaret, desumpsit ex epigrammate supra adducto ipsius Asterii ad abbatem illum Macedonium cui idemmet 207 Sedulius opus suum mittere decreverat, et cui inscripta est epistola, quae Rhemensi in Codice carmen praecedit. Nam cum Sedulius, Gennadio teste, ante annum 450 obierit; eo enim anno obiit Theodosius, Seduliusque regnante Theodosio fato functus est, juxta Gennadium (ut omittam quod si vera esset cardinalis Norisii conjectura, qui in laudato supra carmine pro Arcadio legi vellet Arcadiae quae mortua est, ut tradit Marcellinus in Chronico, anno 444, ante hunc annum opus suum absolvisset); oppido incredibile est, Macedonium inter viros egisse quinquagesimo ferme ab obitu Sedulii anno. Atqui hoc opus erat, ut ipsi epigramma illud misisset Asturus, is qui consulatum gessit cum Praesidio anno 494, quemque Pearsonius, Usserius, Norisius et Pagius affirmant Sedulii opus collegisse et evulgasse. Ad haec, carmina tot annos inter chartulas schedasque neglecta atque dispersa facilius, quam Sibyllina oracula foliis inscripta periissent. Demum nemo hucusque evicit, ea omnianomina quae in Rhemensis Codicis adnotatione expressa sunt, Asterio nostro non congruere. E contrario aliena ab eo non esse existimavit Sirmondus, qui de nominibus mediae aetatis erudite scripsit, cujusque de hac re judicium non est cur aliorum opinamentis non praeferamus.
 
 
-[0791C] {#pl.74.0791c}
+[791C] {#pl.74.791c}
 4. Sed esto Asterius hic noster Flaverius Asterius vocatus sit, non vero Turcius Rufius Asterius, quid inde? Enim vero haec dico, Turcius Rufius affinxisse illi dicam librarios. Annon id facilius fecit, quam Sedulio affinxisse epistolam ad Macedonium et carmen ad Theodosium, quod, ut suam opinionem tueantur, factum esse dicunt qui Sirmondi sententiam contemnunt aut rejiciunt? Et carmen quidem Probae Falconiae adjudicant, quia praefixum aliquando fuit Centoni hujus poetriae: quasi non potuerit ab opere Sedulii in Centonem Falconiae transferri, sicut a carmine Falconiae in opus Sedulii translatum esse dicitur. Porro si in carmine Sedulii ad Theodosium de Arcadio jam nato sciolus aliquis sermonem esse putavit, satis hoc ipsi erat ut carmen illud Falconiae ascriberet, 208 quam sciret Theodosii Magni, qui filium habuit Arcadium, tempore vixisse. Epistolam autem ad Macedonium cur Asterio ascribendam esse velint, nescio. Nisi quod, ut dictum est, si Sedulio tribuatur, et is mortuus fuerit ante annum 450, carmen quod ad eumdem Macedonium scribit Asterius, Seduliani operis concinnator et editor, nemo unquam credet scriptum esse ab eo qui anno 494 consulatum gessit. Sane utrumque scriptum, epistolam, inquam, ad Macedonium et carmen ad Theodosium sub Sedulii nomine ipsiusque operi praefixum frequenter invenimus. Vide Bibliothecae Vet. PP. editae Lugduni anno 1677, tom. VI. In eadem, tom. V, reperies Centonem Falconiae sine eo ad Theodosium carmine.
 
 ### Nota LXII, p. 86.
 
 
-[0792A] {#pl.74.0792a}
+[792A] {#pl.74.792a}
 Nota LXII, p. 86.
 Sebastiani inclyti bello viri Gaisericus (ait Victor Vitensis, lib. I) sicut consilia necessaria habebat, ita et praesentiam formidabat. Cupiens autem illum exstinguere, occasionem mortis de religione quaesivit, nimirum ad Arianismum trahere illum pertentavit. Sed cum Gaiserici suggestionem acuta pulcherrimaque responsione retudisset Sebastianus, obmutuit quidem tum Gaisericus; verumtamen (addit Victor) alio generis argumento postea bellicosum virum occidit. Quodnam autem fuerit illud argumentum, non prodidit Victor. At si unica tantum religio apud impium regem reum fecerat Sebastianum, quocunque alio praetextu eum occiderit, ipsius nomen coeli tabula (ait emin. Baronius, ad annum 446) et liber vitae indelebili nota scriptum retinet.
 
@@ -705,128 +704,128 @@ Sebastiani inclyti bello viri Gaisericus (ait Victor Vitensis, lib. I) sicut con
 Nota LXIII, p. 87.
 
 
-[0792B] {#pl.74.0792b}
+[792B] {#pl.74.792b}
 1. Qui legat epistolam Leonis ad Ravennium Arelatensem episcopum, quae 110 est in antiquis Editionibus, intelliget profecto de illis scriptis agere hic Idatium quae sanctissimus pontifex Ravennis indixit, ut sollicitudine vigilantiae suae faceret universis fratribus innotescere, fratribus, scilicet, non Hispanis modo, 209 sed etiam Gallis. Et ad Hispanos quidem transmittendi haec scripta cura Ravennio demandatur, quia, sic provinciarum positu exigente, per Gallias ad Hispanias mitti solebant, uti constat ex epist. (mihi) 52 ipsius Leonis ad eumdem Ravennium. Quare mirari satis nequeo Paschasii Quesnelli levitatem, qui ex iis occasionem arripuit in notis ad epistolam Leonis (apud ipsum) 15, n. 9, ista effutiendi: Cum Hispaniarum Ecclesia in magna tunc ignorantia versaretur, plurimis earum episcopis vel errore infectis vel de Ecclesiae doctrina non satis instructis, admodum conveniens erat, ut earum synodis ex Gallicanorum antistitum fide ac doctrina robur accederet. Ita Quesnellus, honestiore nullo fine quam ut vanissimam Gallis suis laudem quaerat, episcopos Hispaniae dehonestat. Verum id tolerabilius, illud gravius est, quod cum ab episcopis Galliae nulla doctrinae capita, scripta nulla, nisi quae Ravennio missa sunt a sancto Leone, in Hispanias transmissae fuissent, nullo pacto fieri potuit ut ex Gallicorum antistitum fide ac doctrina synodis Hispaniae robur accederet, nisi si dixerit Quesnellus scriptis sancti Cyrilli a synodo generali Ephesina approbatis eidemque synodo insertis, atque epistolae dogmaticae pontificis summi Leonis novum a Ravennio et collegis robur accessisse, quod eadem scripta secum in Hispaniam tulerint, hujus provinciae synodis inserenda.
 
 
-[0792C] {#pl.74.0792c}
+[792C] {#pl.74.792c}
 2. At quam longe fuerint ab hac vanitate Ravennius et quadraginta tres alii episcopi Galliarum cum Ravennio in synodo congregati, ipsorum litterae ad Leonem ostendunt, quibus pro tanto munere sibi ipsis misso gratias ei agunt, profitentes Galliam totumque orbem epistolae hujusmodi radiis fuisse illustratum. Sed ipsos audiamus: Perlata ad nos, inquiunt, epistola beatitudinis vestrae, quam ad Orientem pro catholicae fidei assertione misistis . . . . . Quis apostolatui vestro pro hoc tanto munere, quod non solum Gallias, sed totum mundum velut quibusdam gemmis ornavit, dignas aestimet gratias posse persolvi? Et rursus: quae apostolatus vestri scripta ita ut 210 symbolum fidei quisquis redemptionis sacramenta non negligit, tabulis cordis ascripsit. Audin' Quesnelle! Scripta sedis apostolicae de re dogmatica, qualis est bulla Unigenitus, ut symbolum fidei tabulis cordis nostri ascribenda sunt. Quod si e converso ea praefracte Redemptoris gratiam magnificis verbis extollere videri velis, redemptionis sacramenta factis re ipsa negligis, spernis, conculcas. Sed ad incoeptum redeamus. Ex episcoporum Galliae allatis verbis, etsi caetera deessent, si clausis non erat Quesnellus oculis, videre clarissime potuit, scripta illa a Leone missa fuisse in Gallias, non ut illic ab episcopis Gallicanis nova luce ac robore donarentur, antequam deferrentur in Hispanias, sed quia ad Hispanias, ad quas sicut ad reliquas orbis provincias mittebantur, iter erat per Gallias.
 
 
-[0793A] {#pl.74.0793a}
+[793A] {#pl.74.793a}
 3. Quesnellus vim auctoritatemque epistolae Leonis obscuris ambiguisque verbis extenuare voluisse visus est. At Norisius, dum etiam inter suos concellitas privatam vitam ageret, aperte nimis atque intrepide dictatae ejusdem epistolae laudem Leoni ademptam in Prosperum transferre conatus est. Sed praestat ipsum audire, lib. II, cap. 13, Histor. Pelag., ad quam nihilo plus faciebat sermo de hac Leonis epistola, quam prolixa illa de Levinensibus, Agaunensibus et Jurensibus monachis dissertatio atque sexcenta alia. Ergo Norisius, adducto Gennadii testimonio, ubi de Prospero inquit: Epistolae quoque papae Leonis adversus Eutychen de vera Christi Incarnatione ad diversos datae et ab ipso (Prospero) dictatae creduntur, haec addit ex Baronio in notis ad Martyrologium Romanum, die 25 Junii: Ado Viennensis et alii tradunt, Prosperum fuisse ab epistolis sancti Leonis papae ab eoque scripta fertur famosissima illa epistola sancti Leonis ad Flavianum de Incarnatione Verbi. Quod non tantum Gennadius, Honorius et alii, sed et Marcellinus comes testatur in Chronico. Ex his concludit emin. Norisius, conclamatque: In tanta antiquorum consensione vix Bellarmino hac de re jure dubitandi locus superest.
 
 
-[0793B] {#pl.74.0793b}
+[793B] {#pl.74.793b}
 4. Sed imprimis cum ignorare non posset Norisius, certe non deberet, eadem Baronium de auctore hujus epistolae, 211 quam Bellarminum sentire, qua fide eos quasi inter se dissidentes lectoribus suis objecit? Porro Baronius, in Annalibus, ad annum 449, haec de ea epistola scribit: Caeterum non nisi sancti Leonis esse dixerim; etenim eamdem dictionem quae est in epistola utique recognosco in ejusdem sancti Leonis sermonibus. Bellarminus vero, lib. de Script. Eccl., in Prospero, ait: Si ulla epistola sancti Leonis est, illa omnino est, sive stylum, sive doctrinam Leonis attendas. En duo eminentissimae sanctitatis ac sapientiae viri, cum vix dubitare jure possent, si Norisio credimus, eam epistolam Prosperi esse, ipsam Leoni indubitanter adjudicant.
 
 
-[0793C] {#pl.74.0793c}
+[793C] {#pl.74.793c}
 5. Ad haec illa Adonis, Marcellini atque Honorii cum Gennadio consensio non tam antiquorum quam antiquariorum aliena scripta exscribentium consensio est. Nam ut ipse Norisius fatetur, sequenti cap. 14, Marcellinus unius Gennadii verbis loquitur; Honorius omnia ad verbum transcribit ex Gennadio. Sed et Adonis haec verba sunt: A quo (a Prospero) dictatae creduntur esse epistolae adversus Eutychen de vera Christi incarnatione. Eadem profecto quae supra ex Gennadio protuli. Ergo unus Gennadius tantam illam antiquorum turbam conficit, ex quorum consensione vix Bellarmino locus superest divinam illam epistolam sancti Leonis jure adjudicandi. E contrario vero ex obscuro insertoque quolibet ramusculo jus sibi assumere licere existimant hesterni nonnulli critici, ut contra omnis retro antiquitatis consensum (Gallicanorum antistitum supra vidimus) contra fidem coelestium signorum, quae laudato loco refert emin. Baronius, Prosperum celeberrimae illius epistolae auctorem praedicent, hominem doctum oppido atque pium, et de gratia Dei contra Pelagianos et Semipelagianos optime meritum, sed tamen laicum caeteraque ignotum. A quo proinde nemo non videt sanctum Leonem sine aliquo sui ipsius totiusque ordinis episcopalis dedecore emendicare non potuisse scriptum illud in quo quidquid de oeconomia sacratissimi mysterii fide tenendum erat, universo orbi sexcentorumque et amplius episcoporum generali concilio propositum fuit. Verum o te felicem 212 Gennadium! qui Galla credulitate (liceat cum Valerio Martiale loqui quandoquidem Gennadius ipse ait: epistolae dictatae creduntur ) sapientissimo maximoque pontifici detraxisti quod Prospero adjudicares; nam si quem ex his quos amat Norisius tetigisses, acceptus ab eo procul dubio fuisses, sicut misellus ille acceptus est Prosper Pithoeanus, quia ad annum Honorii 23 haeresis Praedestinatianorum mentionem fecit. Vid., infra, not. 68, II. 6.
 
 
-[0794A] {#pl.74.0794a}
+[794A] {#pl.74.794a}
 6. Epistola Leonis ad Ravennium scripta est III Non. Maii Valentiniano Aug. VII et Avieno consulibus, anno scilicet aerae christianae 450. Unde dubitare non possumus scripta illa quae ibi injungit Leo Ravennio, ut nota faciat fratribus, ad Hispanias non pervenisse ante hunc annum. Quod cum Idatius non ignoraret, erat enim de illorum numero ad quos eadem illa scripta mittebantur, de eorum acceptione meminisse non potuit ante annum 26 Valentiniani, quocum concurrit annus ille vulgaris aerae 450. Igitur has notas XXVI, quae vigesimum sextum annum imperii Valentiniani significant, consignare non debuit, et certo non consignavit Idatius post § De Galliis epistolae, alioquin asportationem in Hispanias eorum scriptorum alligasset anno 25 Valentiniani aerae communis 449, videlicet uno citius anno quam a Leone missa fuerunt. Itaque annum Valentiniani 36 ascripsit Idatius § Sebastianus; unde ad § Asturius extulit librarius has notas, cum ibi nomen consulis legeret, quod novi anni signum sibi visum est, uti supra etiam Honorii annum 28 ad § Constantius simili ductus errore transtulit.
 
 ### Nota LXIV, p. 88.
 
 
-[0794B] {#pl.74.0794b}
+[794B] {#pl.74.794b}
 Nota LXIV, p. 88.
 Consignatum ad § Theodosius imperator moritur annum 27 Valentiniani delevi, nihil dubitans eam istic notam non ab Idatio, sed a librariis impressam fuisse. Ex quo non unus tantum, sed plures errores in Chronicon irrepserunt, quos singulatim mox recensebo. Igitur Theodosii mors iltigari non potuit anno Valentiniani 27, qui in annum aerae vulgaris 213 incidit 451. Hunc enim annum non attigit Theodosius, cum 450 obiisset, die, si Theodoro Lectori, lib. III Collectan., credimus, 28 Julii. Vixit Theodosius annos XLIX, menses circiter III. Quare in Idatio pro quadragesimo octavo legendum est XLIX; namque hunc numerum retinet Fragmentum 1 Hispaniae illust., et in Chronico Parvo annus legitur 44, quod vehemens indicium est germanam antiquitus lectionem fuisse XLIX, atque ex ea natam fuisse illam Chronici Parvi XLIV, mutata X in V. Ex his liquido consequitur non ideo notarum chronologicarum seriem in Idatio per hos annos perturbatam fuisse, quia ante hunc § Theodosius imperator moritur Valentiniani annus 26 inscriptus est; sed quia nota anni 27 ejusdem Valentiniani eidem § adjecta est, cum rejicienda esset ad § Gens Hunnorum, ubi eam consignavit Idatius, ut mox ostendam.
 
 ### Nota LXV, p. 89.
 
 
-[0794C] {#pl.74.0794c}
+[794C] {#pl.74.794c}
 Nota LXV, p. 89.
 1. Mortem Placidiae Augustae adnotavit Tyro Prosper sub consulibus Valentiniano VII et Avieno, qui consules fuere anno aerae vulgaris 450. Alter Prosper mortis diem V Kal. Decemb., quem etiam praefert sepulcralis inscriptio quae Ravennae in ecclesia sanctorum martyrum Nazarii et Celsi visitur quamque apud emin. Baronium invenies ad annum 419, n. 167. Pseudo-Severus, qui acta hujus temporis ex Idatio describit, eidem anno obitum Theodosii et Placidiae adnectit, ut minime dubitare liceat Idatium utriusque mortem eidem notae chronologicae subjecisse, huic nimirum XXVI, quae ascripta § Sebastianus, annum designat aerae communis 450, quocum, ut dictum est, connectitur annus vigesimus sextus Valentiniani. Quapropter in reliquis Chronici Idatiani Editionibus, in quibus legitur: XXVIII Valentiniani imperatoris mater Placidia moritur apud Romam, triplici laborat vitio locus iste: 1o quod notam praeferat chronologicam XXVIII, cum Idatius sub modo dicta nota XXVI a § Sebastianus exsul ad § Gens Hunnorum decurrat; 2o quod ex duabus numeralibus 214 notis altera XXVII, altera I, una conflata sit XXVIII; 3o quod verba illa Valentiniani imperatoris mater, quae Idatii non sunt, huic loco ingesta sint.
 
 
-[0794D] {#pl.74.0794d}
+[794D] {#pl.74.794d}
 2. Idatius itaque ab anno aerae Dionysianae 451, quo Valentiniani 27 numerabatur, utriusque imperatoris tam Occidentis quam Orientis principatus annos Chronico suo inseruit: Occidentis, quia Idatius ipse sub illo; Orientis (opinor) quia legitime et diutius imperare ibi soliti principes. Cum ergo ad ea narranda quae anno illo 451 gesta sunt devenit, quod exsequitur a § Gens Hunnorum; has notas XXVII: I. ibi § apposuit, quibus significabat annum vigesimum septimum Valentiniani et primum Marciani. Verum enim vero cum has notas plures legerent atque exscriberent, unus nescio quis, rei novitate perculsus, neque quid hoc, erat intelligens (anni enim Honorii et Arcadii, rursusque anni Theodosii et Valentiniani cum ab initio aequaliter fluerent, utrorumque eorum simplici et indiscreta nota ab Idatio consignati fuerant), ex his duobus numeris XXVII et I unicum confecit XXVIII. Deide cum quae retro scripta erant relegeret, et notam anni 27 Valentiniani nullibi inveniret, eam ascripsit § Theodosius imperator moritur, totamque Idatii chronologiam interturbavit.
 
 
-[0795B] {#pl.74.0795b}
+[795B] {#pl.74.795b}
 3. Alius vero, notas illas relegens XXVII. I. earumque significatum capiens, claritatis gratia hoc modo distinxit XXVII V. I. M., quae sic exponi debuissent: vigesimo septimo Valentiniani, primo Marciani anno. Sed inventus est, qui posteriores illas notas V. I. M. ita interpretaretur: Valentiniani imperatoris mater; atque ex hoc commento et ex primo illo errore, quo duae duorum principum epochae, scilicet XXVII et I in hanc unam coaluere XXVIII, nata est illa lectio XXVIII, Valentiniani imperatoris mater Placidia, etc., quam cuncti libri praeferunt, et qua chronologia Idatii pernitus turbata est. Nam qui hanc interpretationem sive a se inventam, sive ab alio excogitatam inhaerere non posse vidit § illi Gens Hunnorum (quem enim sensum haberent ista: XXVIII Valentiniani imperatoris mater. Gens Hunorum? ) notam chronologicam et tria 215 priora verba, nimirum haec, XXVIII. Valentiniani imperatoris mater, a § Gens Hunnorum avulsit, et cum his, Placidia moritur apud Romam, quae aliquanto antea praecesserant, conjunxit, hanc periodum conficiens: XXVIII. Valentiniani imperatoris mater Placidia moritur apud Romam. Haec autem cum sensum non ineptum redderent, ablata est legentibus occasio hujus observandae labis, quae Chronicon deturbabat. At ea nunc detecta, lectionem, quam hic exhibeo, germanam esse eam et ab Idatii calamo judicaturum te, lector, confido. Nam licet quae de ratione et causa eversae per hos annos in Idatio chronologiae dicta a me modo sunt merae conjecturae sint, at praeterquam quod illae probabiles admodum sunt, maxime si conferantur cum his quae dicturus sum ad annum 7 Marciani, nota 82, n. 1, ubi aliam Chronici depravationem superiori omnino similem detegam, correctiones quas adhibui ex ipso Idatio vel ex iis qui eum exscribunt desumptae sunt.
 
 ### Nota LXVI, p. 87.
 
 
-[0795C] {#pl.74.0795c}
+[795C] {#pl.74.795c}
 Nota LXVI, p. 87.
 1. § Gens Hunnorum ascribendas esse has notas XXVII. I. quae annum vigesimum septimum Valentiniani, et I. Marciani designent, argumenta, quae supra adduxi, convincunt. Et de Valentiniani anno 27 nemo erit qui neget. At de Marciani vereor ne quis adnectendum fuisse contendat anno Valentiniani 26, aerae communis 450. Nam ab hoc anno plurimi scriptores imperium Marciani deducunt. Enim vero deducunt historici, quia reipsa Marcianus imperator renuntiatus est mense Augusto anni 450. Attamen Chronicorum et Fastorum consularium scriptores, adnotato principis ad imperium aditu eo anno quo evenit, principatus annum 1 sequenti consulatui subjecerunt. Porro Marcellinus et Cassiodorus consulatui ejusdem Marciani et Adelphii illius annum 1 alligant, qui incidit in annum 451. Apud Panvinium vero non solum consulatus designatione, sed apposita etiam margini hac nota I, exin annos Marciani auspicari apertissime significatur. 216 Et sane Idatium annum 1 Marciani cum anno 27 Valentiniani a Januario anni Dionysiani 451 inchoato ex aequo comparasse, perspicue constat ex ordine quem in caeteris ejusdem Marciani annis designandis observat. Potuisset profecto Idatius imperii Marciani exordium ejusque annum 1 anno 450 jam inchoato adnectere, et ineunti postea anno 451 annum 2 Marciani cum anno 27 Valentiniani alligare; namque ita eum observasse in Avito et aliis infra videbimus; cur autem non id ipsum in Marciano praestitit, divinare non possumus.
 
 
-[0796A] {#pl.74.0796a}
+[796A] {#pl.74.796a}
 2. Sed juvat hic animadvertere ex scriptorum in annis Marciani numerandis diversitate natum esse ut de anno et consulibus sub quibus habita fuit IV synodus, diversa atque pugnantia litteris consignata inveniantur. Cum enim in eadem synodo annus 2 Marciani ejusdemque consulatus, quem cum Adelphio gessit anno 451, ascripti sint, auctor Chronici Alexandrini in annum 2 Marciani, quem designat synodus, animum intendens, Fastosque deinde consulatus, dum in his annum 2 Marciani ex integro collatum videt cum anno aerae communis 452, seu quod idem est, cum anno qui Sporatium et Herculanum consules habuit, haec de ea synodo scripsit: Marciani anno 2 Sphoratio et Herculano consulibus, acta est IV synodus Chalcedonensis. At synodus annum 2 Marciani non a prima die Januarii anni Dionysiani 432 numerat, sed a die 24 aut 25 Augusti anni 451, quando Marcianus annum 1 ab inito imperio explevit. Cum ergo anno 451 consules fuerint Marcianus et Adelphius, et eodem anno, mense Octobri, coacta sit IV synodus, recte in ipsa Marciano et Adelphio, in Chronico vero Alexandrino perperam Sporatio et Herculano consulibus habita esse dicitur. Non minori, licet dispari, vitio laborat Panvinius de eadem synodo agens in Chronico; nam dum in consules, qui in ea ascribuntur, oculos conjicit, habitam esse ait anno 1 Marciani, consulibus eodem Marciano et Adelphio. Itaque consules eosdem ac concilium praefert; annum vero imperii Marciani diversum. Caeterum Panvinius dum 217 ita scribit, ab instituta a se imperii Marciani epocha non discedit.
 
 
-[0796C] {#pl.74.0796c}
+[796C] {#pl.74.796c}
 3. Interea Alexandrini, Onuphriani, aliorumque Chronicorum exempla fidem faciunt, non modo Idatium, sed plures etiam alios scriptores Marciani 1 annum consulatui ejusdem et Adelphii, id est anno 451, annumque 2 consulatui Sporatii et Herculani vulgaris aerae anno 452 solitos fuisse adnectere. Denique in Hist. Gothor. Isidori annus 1 Marciani et Turismundi (is Idatio Thorismo est) illigatur Hispanae aerae 490, id est, anno aerae communis 452. Sed cum idem Isidorus in Chronico annum eumdem Marciani 1 adnectat anno mundi 5649, cui juxta ipsum Isidorum respondet annus aerae Hispanae 489, Christianae vero annus 451, utrumque nec simul verum, neque ab eodem Isidoro esse potest. Quin etiam in fine Chronici annum mundi 5845 componit Isidorus cum aera Hispana 654. Si ergo ab eo anno mundi in annum 5649, cui Isidorus, ut dictum est, annum 1 Marciani alligat, retrorsum numerando ascendere velis, subducendi tibi sunt anni CLXV. Igitur eosdem subtrahe ex illa aera 654, reliqui erunt CCCCLXXXIX, non autem CCCCXC. Hinc in Historia illa Gothorum corrigendus est locus ubi Marciani et Turismundi annus 1 ascriptus est aerae 490, et reponenda aera 489.
 
 ### Nota LXVII, p. 89.
 
 
-[0796D] {#pl.74.0796d}
+[796D] {#pl.74.796d}
 Nota LXVII, p. 89.
 Catalaunicos Campos, ubi Romani et Gothi cum Attila acie decertarunt, a Catalauno, Campaniae Gallicanae ad Matronam urbe, vulgo Châlons, nomen accepisse communis est eruditorum sententia. Sed quid si a Cabillono Aeduorum oppido ita appellati sunt? Sane Cabillonum istud ad Ararim Catalaunum etiam olim vocatum fuisse indicio est, quod nunc etiam Châlons, sicut illud prius Catalaunum ad Matronam vulgo nominatur. Deinde Eumenius, in panegyrico Constantini Augusti, ubi quid egerint, quid passi fuerint Aedui pro Romanis dicendum 218 sibi unice proposuerat, cujusdam cladis Catalaunicae meminit. Atqui Cabilloni ad Matronam nihil, Cabilloni vero ad Ararim clades plurimum ad institutum suum faciebat. Praeterea planitiem circa istud Aeduorum Cabillonum oculis nostris videmus, et ipsius idem Eumenius ibidem meminit. Denique Rodericus Toletanus Euphronium Augustoduni, quae primaria Aeduorum civitas est, episcopum innumera in ea pugna occisorum millia sepelivisse narrat lib. II, cap. 8. Qui quidem Rodericus licet multo posterior fuerit, et auctorem longe se antiquiorem hujusce rei testem habuisse videtur Nam pseudo-Severus a doctissimo Florio editus, ad annum 1 Marciani haec scribit: Cadavera innumera (ex occisis in pugna Catalaunica) Eupronius episcopus Augustoduno sepelitur, ubi procul dubio legendum est. Episcopus Augustoduni sepelivit. Verum non dissimulo, in hoc Severi loco haec etiam adduntur: Aetius contra Attilam Tricasis pugnat loco Mauriacos. Tricasses autem longius distant a Cabillono ad Ararim, quam a Catalauno ad Matronam; quo, pietate duce ac comite, accurrere potuit Euphronius, etiamsi pugnae tempore longe a loco abesset; ingens enim occisorum ille numerus terrae mandari nisi pluribus diebus non potuit.
 
 ### Nota LXVIII, p. 90.
 
 
-[0797B] {#pl.74.0797b}
+[797B] {#pl.74.797b}
 Nota LXVIII, p. 90.
 1. Cum Aetio adversus Attilam non tantum Gothos, sed etiam Francos fuisse narrant locis in scholiis laudatis Jornandes, Gregorius Turonicus et auctor Miscellae. Quorum Jornandes, omnium antiquissimus, integro post haec tempora saeculo scripsit. At scriptores illius aevi Idatius et Prosper de Francis penitus silent; solos Gothos Romanis junctos contra Attilam pugnasse expresse tradunt. Idatii verba supra habes. Prosper vero consulatu Marciani et Adelphii haec ait: Cito et nostris et Gothis placuit, ut furori superborum hostium consociatis viribus repugnaretur. Tacet etiam de Francis, Gothosque tantum cum Aetio conjungit auctor Vitae sanctae Genovefae (3 Januarii) quem, 219 opinio est, prope annum 50, scripsisse, quemque nihil Francorum laudibus gloriaeque detractum aut dissimulatum de illis quidquam ire voluisse credendum est, cum jam tum hi Parisiis dominarentur. Quod autem maximi momenti est, Sidonius, qui historiam hujus belii conscribere se coepisse prodit lib. VIII, cap. 15, tam longe abest ut Francos cum Romanis conjungat, ut contra Romanos pro Attila eos stetisse disertis verbis testetur carm. VII, vers. 325. Cum Hunno enim ait: Ulvosa, quem vel Nicer abluit unda Prorumpit Francus.
 
 
-[0797C] {#pl.74.0797c}
+[797C] {#pl.74.797c}
 Itaque tacentibus vel etiam contradicentibus viris gravissimis Prospero, Idatio, atque Sidonio, qui quae suo tempore et suos ante oculos gerebantur posteritati mandabant, quis non miretur oculatissimum Pagium ista ad annum 451, n. 22, scripsisse? Ex Turonensis, inquit, et Prisci inter se collatione aliqua alias magna caligine involuta in manifestam lucem proferuntur; liquetque 1. Clodionem Francorum regem ante quadriennium demortuum duos filios reliquisse; 2. inter eosdem post ejus mortem de regni successione controversiam motam; 3. eorum unum in bello Attiliano pro Romanis pugnasse; 4. hunc fuisse Meroveum.
 
 
-[0797D] {#pl.74.0797d}
+[797D] {#pl.74.797d}
 2. Sed Turonensis imprimis, lib. II, cap. 7, nihil amplius quam quod Franci Aetio adhaeserint, scribit. Id quod si aut de tota gente, aut de tanta ejusdem multitudine, quae regnum constitueret, regemque super se haberet, interpretetur Pagius, et non potius de his Francis ita existimet, sicut de Sarmatis, Ripariolis, Ibrionibus et aliis populis, quos etiam socios adjungit Aetio Jornandes, Idatii Prosperique silentio et expresso Sidonii testimonio ita retunditur, ut quae narrat non in manifestam lucem prodiisse, sed ea potius densis adhuc in tenebris delitescere fatendum sit: maxime cum idem sanctus Gregorius, cap. deinde 9, Francorum reges inter vulgi ramusculos (nam quae ex antiquis scriptoribus desumpsit, nominatim eos appellando exprimit) quaeritans tradat: De 220 hujus (Clogionis seu Clojonis vel Clodionis) stirpe quidam Meroveum regem fuisse asserunt, cujus fuit filius Childericus. Haeccine verba sunt hominis qui Francos sub Meroveo filio Clodionis pro Romanis militasse et agnoverit ipse et posteris testatum esse voluerit?
 
 
-[0798A] {#pl.74.0798a}
+[798A] {#pl.74.798a}
 3. Sed et Priscum audiamus, qui ab ipso Pagio, ibidem, n. 20, productus ait: At Francos bello lacessendi illi (Attilae) causa fuit regum ipsorum obitus, et de regno inter liberos controversiae. Seniori Attilas studebat, juniorem Aetius tuebatur; quem Romae vidimus legationem obeuntem nondum lanugine efflorescere incipiente, flava coma et capillis propter densitatem et magnitudinem super humerum effusis. Pagius itaque defunctum regem, etsi nomen non exprimat Priscus, Clodionem, quasi liquido constaret, interpretatur. Hujus filium, cujus nomen silet etiam Priscus, Meroveum esse divinando asserit; nam Gregorius non filium Clodionis, sed de ejus stirpe fuisse Meroveum dictitari testatur. Ad haec si objicias, Meroveum post patris Clojonis obitum (quem alias anno 447 alligat Pagius) imberbem, uti eum depingit Priscus, esse nequivisse, cum ipsius filius Childericus anno post haec 11, nimirum 458, luxuriae immodicus arguatur a Turonensi, cap. 12; respondet Pagius, Priscum nullatenus Romae vidisse Meroveum anno 448, aut, quod rerum series quas narrat Priscus videtur postulare, anno 448, vel serius; sed anno 432, cum legatus a patre Clodione missus esset ad Aetium vel ad Augustum. Sed praeterquam quod acriores aliae curae distinebant eo tempore Aetium, perdendi scilicet Bonifacium, quem in palatium a Placidia accitum aegerrime ferebat, quemque tandem eodem anno de medio sustulit, ex quo ipsi in Pannoniam fugiendum fuit, idemmet Priscus non modo istud non astruit, sed ipsum aperte destruit. Nam postquam horum meminerat patris mortem, filiique legationem, declaraturus quid oratum et a quo missus ille Francus Romam ad imperatorem venisset, subdit: Hunc etiam Aetius in filium adoptaverat et plurimis donis ornatum ad imperatorem, ut amicitiam 221 et societatem cum eo faceret, miserat. Potuitne Priscus clarius exprimere, Francum illum, quem ipse legationem obeuntem Romae vidit, Aetii consiliis instructum et muneribus ornatum illuc ab eodem Aetio missum fuisse, non ut patri, sed ut sibi amicitiam et societatem cum Valentiniano conciliaret? Potuit Aetius praedicto anno 432, dum iram Valentiniani fugiens secessit in Pannoniam, ista praestare? Quapropter licet Pagius, dum has explicat tricas, in manifestam se lucem protulisse dicat, Meroveum jam tum Francis imperantem pro Romanis contra Attilam pugnasse anno 450, ut ego quidem puto (idemque fortasse judicabunt prudentissimi quique Galli, qui de Pharamundo quo modo alias loquatur observarunt), non aliter melius ostendere ille potuit, pleraque ex his quae de eo rege Annales Francici jactant, incerta prorsus atque obscura esse, utpote quae non alia luce clareant, nisi quam ab hujusmodi caliginosis conjectionibus mutuantur.
 
 
-[0798D] {#pl.74.0798d}
+[798D] {#pl.74.798d}
 4. At inter omnes historiae Francicae scriptores convenit Meroveum post Clodionem regnasse. Esto. Sed ubinam gentium regnavit? Nam si eidem Pagio credimus, frater Merovei natu major utramque Rheni ripam tenebat. De tempore quo regnum inivit etiam obscurum. Patre enim mortuo anno circiter 448, ut tradit Pagius ad annum 432, n. 19, dissidium ortum est inter fratres. Et Meroveus postquam fratri cedere coactus est, ad Aetium confugit, apud quem diutius moratum fuisse necesse est, neque enim uno die illius amicitiam adoptionemque promereri poterat. Post haec illi Romam proficiscendum fuit deprecatum imperatorem, ut Romanorum armis in paternum se regnum restitui vellet, atque praeciperet. Haec omnia non modicum tempus requirunt. Et tamen neque tunc regnum obtinuisse Meroveum, neque ad illud obtinendum adjutum fuisse a Romanis usquam legimus. Quin imo quisquis altum scriptorum illius temporis silentium, ingentes Attilae motus, Romanorumque trepidationem consideret, profecto intelliget nullum ab eis bellum pro Meroveo Pagiano ante 222 annum 453 fuisse susceptum, neque suscipi potuisse.
 
 
-[0799A] {#pl.74.0799a}
+[799A] {#pl.74.799a}
 5. Verum itaque Meroveum patrem Childerici, Clodionis vero aut filium aut cognatum aut generum nihil fortasse a veritate aberret, qui dicat, post bellum Attilianum vel etiam post Aetii mortem ex Francia transrhenana in Gallias irrupisse, atque huc referendum esse quod in Sidonio carm. VII, vers. 372, legitur: Francus Germanum primum Belgamque secundum Sternebat.
 Porro Henschenius in Exegesi de episcopis Tungren. praefixa tom. IV Maii, n. 2, Tungrorum urbem, postquam ab Attila vastata fuit, a Francis occupatam fuisse se opinari significat. Dicamus ergo Meroveum annum circiter 453 sedem in Gallia propinqua Rheno fixisse, primumque omnium Francici regni jecisse fundamentum. Quod suadet etiam prima regum Francorum in Gallia stirps a Meroveo Merovingiae nomen sortita. At regnum Clodionis (ne de Pharamundo loquar) in termino Tungrorum regnantis valde dubium est, vel potius falsum. Codices Historiae Turonensis Gregorii fere omnes non Tungrorum sed Thoringorum legunt, horumque saepe in eadem Historia mentio occurrit. Deinde de Tungris, immaniter ab Hunnis hoc bello vexatis, dum historici loquuntur, nullius aut regis aut regni aut gentis Francorum meminere. Laciniam ex Sigeberto scriptore saeculi noni Actis sancti Lupi assutam, in qua mentio fit Merovei, nihil ego moror. Itaque Clodionem in Gallias aliquando irrupisse, certum est; in ea substitisse, incertum quam quod maxime. Id non ignorant Galli, atque adeo non ignorant, ut Adrianus Valesius in Historia Francorum stomachi plenus invehi saepe soleat in sanctum Gregorium Turonensem, Francicae Historiae patrem, quia nihil de Pharamundo, de Clodione vero et Meroveo jejune admodum locutus est. Quasi ille quidquid post ipsum ex Prospero Pithoeano ineptissime interpolato rerum Francicarum scriptores de his regibus, neque 223 de his tantum, sed de Priamo quoque et Trojana Francorum origine narrant, legere potuerit; aut etiam, si nunc redivivus legeret, aliquo pacto probaturus esset. Laudandus tamen est idem Valesius, quod in notitia Galliarum ingenue fatetur, Pharamundum nihil terrarum in Gallia, Clodionem et Meroveum pleraque trans Rhenum pauca eis illum obtinuisse.
 
 
-[0799C] {#pl.74.0799c}
+[799C] {#pl.74.799c}
 6. Interpolatum dico hujus Prosperi Chronicon, quod ex fide duorum vetustissimorum Codicum ostendit Henschenius loco supra laudato, cap. 10, ubi de altero illorum anno 623 exarato, vel saltem ex alio tanti aevi descripto ait: In hoc vetustissimo Prosperi Chronico vel saltem tam vetusti exemplaris apographo nulla prorsus fit mentio Priami, Pharamundi, Clodii, Merovei. Interpolatum tamen negat Pagius, anno 418, n. 31, contenditque in exemplaribus Henschenianis haec omnia omissa fuisse non vero aliis inserta. Attamen quibus argumentis probat hoc Pagius? Habuitne Codicem ante annum 623 scriptum, aut aliquem alium, qui ex tantae aetatis Codice descriptus fideliter fuerit, qualem habuit allegavitque Henschenius? Quanquam perinde etiam est sive a librariis sive ab auctore ipso ea de Priamo Pharamundo et Clojone conficta sint. Annon jure conficta esse dicuntur, quando illius temporis scriptores, etiam cum ferebat occasio resque ipsa postulabat, eorum nunquam meminerunt. Atqui non meminisse fatetur Ibidem idemmet Pagius inquiens: Unus pseudo-Prosper in Chronico imperiali monarchiae Francicae initii meminit. Neque doctissimum virum latuisse opinor censuram, quam de eo scriptore protulit cardinalis Norisius, lib. II, cap. 15 Hist. Pelag., ubi haec scripsit: Mirari soleo homines eruditos Prospero Tyroni adeo fidenter fidem praestitisse, cum idem non tyro, sed puer in chronologia appareat totus in historia hospes, ac omnium quae litteris prodidit imperitissimus. Recenset deinde plures foedosque illius lapsus, finitque: Mallem Augiae stabulum purgare, quam tyronis hujus errores ex indice recitare. Quantis igitur sordibus fetere hunc Prosperum credimus, qui censuram hanc meruit a viro cujus ea vox est: acerbiora dicta procul esse volumus ac 224 mitissime semper loqui. Hist. de Synodo V, cap. 22. In his itaque faecibus clarissimi gloriosissimique Francorum regni initia inquirere vanum et indecorum est.
 
 ### Nota LXIX, p. 90.
 
 
-[0800A] {#pl.74.0800a}
+[800A] {#pl.74.800a}
 Nota LXIX, p. 90.
 Sanctus Isidorus in Hist. Gothor., semel et iterum Romanos et Gothos cum Attila dimicasse significat, et Theodorum in prima congressione occisum atque a Thurismundo filio altero praelio egregie vindicatum narrat. Jornandes, n. 66, equo dejectum, dum suos Gothos ad pugnam hortatur, et ab iisdem conculcatum interiisse affirmat, additque: Alii dicunt eum interfectum telo Andagis de parte Ostrogothorum, qui tunc Attilanum sequebantur regimen. Obiit rex vero magnus annum auspicatus regni 33. Atque ita intelligendus est Isidorus, dum 33 annos principatus illi tribuit, nisi mavis Isidorum ideo 33 annos Theodori ascribere, quia uno post anno quam mortuus est ejus obitum consignat, nimirum 452. Et re vera, Theodoris annum regni 33 vix attigit; nam regnare coepit anno 419 circiter autumnum, ut dictum est nota 31; obiitque eodem fere tempore anno 451. Regnum Gothicum sub hoc principe ingens incrementum accepit; nam angustis finibus initio circumclusum ad Ligerim usque et Rhodanum ab eo dilatatum est; sex filios masculos superstites reliquit, quorum nomina ex Jornande in scholio descripsi. Filiam insuper unam, quam Rechiario Suevo matrimonio junxit anno 419. Nam de altera, quam Hunnerico Gaiserici filio in Africa nuptam socer deprehensam necem sibi machinari ad patrem hunc Theodorum abscissis naribus, remisisse narrat Jornandes, non satis constat atque haec fabulae similia sunt.
 
 ### Nota LXX, p. 92.
 
 
-[0800C] {#pl.74.0800c}
+[800C] {#pl.74.800c}
 Nota LXX, p. 92.
 Prosper consulatu Sporatii et Herculani Attilam mira sancti Leonis virtute ultra Danubium abactum narrat. Exinde vero 225 nunquam alias in has Occidentis partes rediit. Quare audiendus non est Jornandes, qui iterum contra Visigothos movisse et a Thurismundo pene simili tenore ut prius in campis Catalaunicis fugatum affirmat. Attilae post hunc annum mors accidit, consultoque scripsit Idatius: Mox interiit. Prosper et Cassiodorus obitum illius illigant anno 453, Marcellinus vero anno sequenti. Jornandes multa de Attila refert in Geticis, numero autem 82 singularia de mortis genere et de ejus funere narrat, quae ibi legi poterunt. Inter caetera Attilae mortem Marciano optimo et cumprimis religioso principi divinitus praenuntiatam testatur, inquiens: Id accessit mirabile, ut Marciano principi Orientis de tam feroci hoste sollicito in somnis divinitus assistens arcum Attilae in eadem nocte (nimirum qua Attila periit) fractum ostenderet.
 
 ### Nota LXXI, p. 92.
 
 
-[0800D] {#pl.74.0800d}
+[800D] {#pl.74.800d}
 Nota LXXI, p. 92.
 Licet Prosper Thurismundi necem ascribat anno 453 eidemque assentiri videatur Isidorus, dum initium regni ejus sub aera Hispana 390 consignat, unumque tantum annum regnasse affirmat; at cum ibidem Thurismundum ad regnum provectum fuisse asserat anno primo Marciani, qui fuit aetae vulgaris 451, ut supra ostensum est, si Thurismundus post unum annum occisus est, necem ejus in annum 452 incidisse necessario consequitur. Et reipsa Isidorus cum Idatio sentire dicendus est secundum ea quae de eo Isidori loco dicta sunt nota 66, n. 3; cum utroque ergo Thurismundi caedem anno 452 ascribamus. Jornandes in Geticis, n. 72, triennio regnavisse tradit, sed audiendus non est; etiamsi Rodericus Toletanus, lib. II, cap. 8, ut hoc dissidium componat, scripsisse videatur: Thorismundus regnavit anno uno, cum patre duobus, qui patri annumerantur; nam Thurismundum cum patre regnasse falsum est. Interemptum fuisse notat Jornandes, dum sanguinem tollit de vena.
 
 
-[0801A] {#pl.74.0801a}
+[801A] {#pl.74.801a}
 226
 Nota LXXII, p. 93.
 Pagius, ad annum 453, n. 5, asserere non dubitavit emin. Norisium ex Chronico Alexandrino demonstrasse sanctam Pulcheriam obiisse XII Kal. Mart. Attamen eruditissimus Joannes Stillingus, in Vita ejusdem sanctae Pulcheriae, 10 Septembris, clarius demonstrat Norisium verba Chronici Alexandrini male intellexisse. Quapropter idem Stillingus et apud ipsum Tillemontius et Cangius Idatio subscribunt, et quidem jure merito. Nam Chronicon illud inventionem capitis sancti Joannis Baptistae et Pulcheriae mortem uno tenore narrans, non mortem Pulcheriae, sed inventionem capitis sancti Joannis in diem illum XII Kal. Martias refert, uti ex Graecis ejusdem Chronici verbis, si exacte fideliterque reddantur, perspicuum fit. Ea vide in Actis sanctorum Antuerpiensibus, loco antelaudato. Utrumque pariter Marcellinus in Chronico tradit, ejusque haec verba sunt: Hoc venerabile caput (Joannis Baptistae) sub Uranio memoratae civitatis (Emisenae) episcopo, per praefatum Marcellum presbyterum constat inventum Vincomalo et Opilione consulibus, mense Februario. die 24, media jejuniorum paschalium septimana, imperatoribus vero Valentiniano et Marciano regnantibus. Pulcheria Augusta, Marciani principis uxor, beati Laurentii atrium inimitabili opere consummavit, beatumque vivendi finem fecit. Haec Marcellinus, diem inventionis capitis sancti Joannis adnotans, tacensque obitus diem sanctae Pulcheriae. Idemque Chronicon Alexandrinum exsequitur. Quare silentibus cunctis et Idatio diserte testante Pulcheriam obiisse mense Julio, aequum est illi assentiri. Inventionem capitis sancti Joannis Marcellinus diei 24 Februarii, Alexandrinum vero Chronicon 18 tribuit. Ita quidem; non tamen audeo utri credendum sit statuere. Laudes augustae hujus et admirandae virginis patre, avis atavisque Hispanis editae, quaque nihil sanctius, majus nihil tulit illud aevum, etiam in his dotibus quae sunt supra sequiorem sexum, praedicat saepissime sanctus Leo, praedicat concilium Chalcedonense 227 et innumeri alii. Plura de ea invenies in Annalibus ecclesiasticis.
@@ -834,50 +833,50 @@ Pagius, ad annum 453, n. 5, asserere non dubitavit emin. Norisium ex Chronico Al
 ### Nota LXXIII, p. 93.
 
 
-[0801C] {#pl.74.0801c}
+[801C] {#pl.74.801c}
 Nota LXXIII, p. 93.
 1. Ad oram § Aetius dux omissas esse a librariis has notas XXX et IV, trigesimum Valentiniani et quartum Marciani annum significantes, quas ibi Idatius impresserat, duobus argumentis comprobatur in hoc genere maxime efficacibus. Primum est: Idatius post haec continuo ait Valentinianum 30 regni anno interfectum fuisse. Atqui necesse est, ut 30 occisus sit, si inter § Tertio regni anno novus non sit ascriptus numerus. Nam quod Idatius ad § Tertio regni anno Valentiniani annum 29 consignaverit, supra affatim demonstratum est. Alterum argumentum est: Idatius, de annis quos imperavit Marcianus agens, ait infra: In Orientis partibus anno 7 imperii sui moritur Marcianus. Rogo ergo te, lector, a § Tertio regni anno usque ad Marciani obitum quatuor annos reliquos quaerere. Nusquam invenies; namque haec nota I. § Romanorum XLIII adjuncta numerum annorum Marciani non auget, ut ibi ostendam; imo et ipsum Chronicon Sirmondianum, quantumcunque depravatum, per sese ostendit; namque ibi annum quartum Marciani etiam tum fluere adnotat; cum tamen praecedenti notae annorum Valentiniani nimirum XXXI hunc eumdem Marciani annum quartum alligaverit. A § ergo Tertio anno ad obitum Marciani tres tantum regni ejus anni in editis libris numerantur. Itaque annus quartus ex § Aetius dux, aut ex altero e duobus, qui hunc praecedunt, abscissus est. Caeterum ego § Aetius dux hos numeros XXX et IV apposui, quia Aetii mors certissime ad annum 4 Marciani et 30 Valentiniani pertinet; incertum autem est an ad eum annum pertineant illa quae narrat Idatius de Friderici bello adversum Bacaudes et de Gallaeciae terrae motu. Denique, Aetio occiso, Valentinianus legatos suos, qui hanc mortem nuntiarent, ad cunctas provincias misit, etiam ad Suevos, ut testatur Idatius. Cum ergo inter 228 Suevos ageret, credibilene est tempus illius mortis ignorasse et anno Christi 453, Marciani 3 innexuisse? Similiter de nece Valentiniani ratiocinari possumus, quam in vulgatis hujus Chronici Editionibus collatam videmus cum 4 anno Marciani, qui fuit aerae vulgaris 454. Haeccine scripsisse Idatium erit qui sibi persuadeat?
 
 
-[0802A] {#pl.74.0802a}
+[802A] {#pl.74.802a}
 2. Sed lubet hic deletarum e regione § Aetius dux illarum notarum XXX. IV. occasionem lectori aperire. Res, nisi ego maxime fallor, ita se habet. Anni Valentiniani 30 et Marciani 4 iisdem prorsus notis exprimuntur ac anni Valentiniani 31 et 5 Marciani, his nimirum XXX. IV, ita ut uno tantum puncto hic aut illic inscripto distinguantur. Si punctum imprimas ante I, ita videlicet XXX. IV, designabis annum trigesimum Valentiniani, et quartum Marciani. Si autem punctum post I affingas, ita scribens XXXI. V, denotabis annum Valentiniani trigesimum primum, Marciani quintum. Tantilla res. aut in Codice praetermissa, aut a librario non animadversa plagam hanc, de qua agimus, Idatio fecit. Exinde enim natum est, ut existimaret nescio quis unum eumdemque numerum notis illis significari, perque errorem bis in Chronico scriptas esse. Hoc autem errore imbutus, eas a primo loco ejecit, nimirum a § Aetius dux, servavit vero secundo loco ad § Per duos barbaros, ubi deinceps necesse fuit ut 4 annus Marciani legeretur, cum retro proxime 3 consignatus esset. Atque hoc demum pacto 5 et 6 annus Marciani ex manuscriptis Chronici exemplaribus evanuit.
 
 ### Nota LXXIV, p. 94.
 
 
-[0802B] {#pl.74.0802b}
+[802B] {#pl.74.802b}
 Nota LXXIV, p. 94.
 Si vera sunt quae Nicephorus, lib. XV, cap. 2, et alii narrant, Placidiam Valentiniani filiam, antequam Roma a Gaiserico caperetur, Olybrio desponsam fuisse, oportet Eudociam sororem filio Palladio a Maximo datam fuisse. Ni malit quis a Maximo Placidiam Olybrio ablatam fuisse, aut Olybrium, interfectis Maximo et filio Palladio, Placidiam sibi despondisse triduo illo, 229 quod a morte Maximi ad ingressum Gaiserici in Urbem defluxit, teste Victore Tunensi. Utrumque autem satis incredibile. At cum Evagrius, lib. II, cap. 7, atque etiam Priscus, contra quam alii scriptores frequenter narrant, Eudociam majorem natu Placidia fuisse tradant, veri cuique simillimum videri poterit Valentinianum, qui mascula prole carebat, quique non ignorabat se patremque suum Constantium per matrem Placidiam ad imperii fastigium ascendisse, nuptias majoris filiae Eudociae retardasse, ne dum ipse vegeta adhuc et florenti erat aetate, successorem sibi in genero ascisceret; atque Maximum ob eamdem rationem Palladio filio Eudociam potius quam Placidiam conjungere voluisse
 
 ### Nota LXXV, p. 95.
 
 
-[0802C] {#pl.74.0802c}
+[802C] {#pl.74.802c}
 Nota LXXV, p. 95.
 
 
-[0802D] {#pl.74.0802d}
+[802D] {#pl.74.802d}
 De interfectoribus Flavii Anicii Petronii Maximi, qui occiso Placido Valentiniano imperium arripuit, non convenit inter scriptores. Prosper ab Augustae Eudoxiae famulis dilaniatum, Cassiodorus a militibus exstinctum, Jornandes ab Urso milite Romano necatum, Theophanes a suis interemptum fuisse mira varietate tradiderunt. Prosper deinde breviter sed dilucide, quae ad necem Valentiniani et Maximi attinent, perstringit. Occisus est Maximus, teste Anonymo Cuspinianeo, pricie Idus Junias. Marcellinus, in Chronico, tertio tyrannidis mense, Chronicon Severo affictum septuagesimo imperii die necatum fuisse narrant. A Severo nihil differt Sidonius, qui imperium Maximo paulo amplius quam bimestre tribuit lib. II, epist. 13. Verum Idatius more suo eidem etiam interregni ascribit, quod ad diem 10 Julii, quo Avitus imperator factus est, duravit. A die autem 10 Julii, si retro numerando ascendas ad diem 17 Martii, qua Maximus imperium usurpavit, quatuor menses, septem minus dies, reperies. Quare Idatius vere exacte locutus est, dum Maximum vix quatuor regni sui menses explevisse dixit. Neque minus recte emin. Baronius interregnum a Maximi caede ad Aviti nuncupationem dierum XXVIII fuisse 230 asseruit; ideoque perperam eum corrigit Pagius anno 455, n. 10.
 
 ### Nota LXXVI, p. 95.
 
 
-[0803A] {#pl.74.0803a}
+[803A] {#pl.74.803a}
 Nota LXXVI, p. 95.
 Nihil profuit Idatio ad Arcadii et Honorii annum 1 haec edixisse: Ne Olympiadum quinque annorum turbet adjectio, propter regna tantum inserta principum. Nihil, inquam, profuit; turbavit librarios in Aviti ad imperium aditu quinque annorum numeranda Olympias, propterea quod consignari debuit primus illius annus, qui civiles annos non augeret, sicut eos non auxit 1 annus Arcadii et Honorii. Enimvero clamat toto ore Idatius se ejusdem anni res gestas persequi a § Per duos barbaros ad § (ut minimum) Suevi Carthaginenses regiones; nam primum id clarissime significat inquiens: Ipso anno Avitus; deinde dum ait: Marcianus quinto jam regni sui anno eumdem annum Marciani retinens, quem supra designaverat. Atque simile quid evenit in aliis Editionibus, in quibus per errorem non quinto, sed quarto anno legitur; perinde enim est sive quarto sive quinto legas, si eumdem annum utrobique retineas. Atqui si nota illa I § Romanorum XLIII ascripta, quae 1 annum Aviti significat, novum annum civilem indicaret, annorum Marciani numerum augere debuisset atque 6 illius annorum cum 1 Aviti conjunxisset, et deinceps 7 cum 2 et 8 cum 3, quod non facit; imo expressis dilucidisque verbis septem tantum annos imperii ei tribuit. Tandem Idatius infra Gaiserici ingressum et irruptionem in Urbem narrat, quam factam fuisse ait, priusquam Avitus Augustus fieret. Quid itaque? Nimis vecordem oportebat esse qui ad annum post initum ab Avito imperium referre id quod ipse evenisse affirmat ante illius inaugurationem. Quid autem intra illius anni 455 gesta, renuntiationem Aviti, quae posterior fuit vastatione Urbis, ante hanc commemoravit; ideo ab ipso factum est ut successorem Maximi, cujus caedes ante Gaiserici irruptionem, et perpetrata fuerat et in Chronico narrata, uno 231 tenore denuntiaret. Idatius itaque ad § Romanorum XLIII annum primum Aviti consignavir, sicut consignaverat supra ad § Romanorum XL annum 1 Arcadii et Honorii, et ut infra ad § Romanorum XLIV consignaturus est annum 1 Majoriani atque Leonis, nulliam per hoc in annos civiles innovationem inducendo. Quapropter annum 5 Marciani aerae vulgaris 455 nunc etiam in hoc § Romanorum XLIII Idatius decurrit, decurretque usque dum ad § Per Augustum Avitum perveniet; ubi numerandus erit annus Aviti 2, Marciani 6, Abraham 2472, Christi 456.
 
 ### Nota LXXVII, p. 97.
 
 
-[0803C] {#pl.74.0803c}
+[803C] {#pl.74.803c}
 Nota LXXVII, p. 97.
 
 
-[0803D] {#pl.74.0803d}
+[803D] {#pl.74.803d}
 Animadverterat olim Sirmondus a § Per Augustum Avitum excidisse notas chronologicas, cumque Idatium in lucem proferret, orae Chronici hujus apposuit Vannus Marciani, quae in sua Editione omisit doctissimus Florius. Et quidem merito, nam ea verba Sirmondi sunt, non vero Idatii. At locum quo novus designandus erat numerus, recte observavit Sirmondus, non item numerum ipsum; neque enim Marciani 5, sed 6 annus illic conscribendus erat. Utrumque videre licet in Chronico Parvo; quippe in eo statim post illa verba: Marcianus et Avitus concordes principatu utuntur imperii, haec subjunguntur VI anno Marciani, nisi quod in Manuscripto legebatur annis, quod recte correxit cl. Florius. Ita etiam legisse Isidorum ostendunt ea quae scribit tum in Historia Gothorum, ubi Theodoricum ingressum ait in Hispanias 5 regni sui anno, pauloque antea de eodem Theodorico dixerat regnare coepisse anno 2 Marciani, tum in Chronico, ubi expressis verbis ait: Hujus (Marciani) VI imperii anno Theodoricus rex Gothorum cum ingenti exercitu in Hispaniam ingreditur. Itaque librarii pessime annum 6 Marciani ubique omiserunt et 2 Aviti, quem cum 6 Marciani certissime conjunxit Idatius, in § Rechiarius ad locum a propria sede quam longissime rejecerunt.
 
 
-[0804A] {#pl.74.0804a}
+[804A] {#pl.74.804a}
 232
 Nota LXXVIII, p. 97.
 De Erulis Jornandes in Geticis, n. 43, ad Maeotidem sitos et pedestri militia insignes fuisse ex Ablavio describit. Mamertinus, in panegyrico Maximiano Augusto dicto: Cum Eruli, inquit, viribus primi Barbarorum, locis ultimi, in has provincias (Galliae) irruissent, etc., victos deinde eos excisosque ibidem ait. Ex quo intelligimus a Galliae finibus ejectos juxta Amasium seu Amisium flumen ad Oceanum Germanicum aut consedisse tunc aut cum jam antea loca illa tenerent, ad ea rediisse, finitimos Batavis fuisse, animisque conjunctos ex eo apparet, quod inter Romanos milites Eruli Batavis misti saepe memorantur. Ex iis ergo locis piraticam sicut vicini Saxones exercentes, Belgii, Galliae ac Hispaniae oras assiduis plurimos per annos irruptionibus vexaverunt: Sidonius, de Erulis, lib. VIII, epist. 9, inquit: Hic glaucis Erulus genis vagatur Imos Oceani colens recessus, Algoso prope concolor profundo. De Saxonum maritimis irruptionibus, quibus Erulorum similes omnino erant, loquitur idem Sidonius, eod. lib., epist. 6.
@@ -885,35 +884,35 @@ De Erulis Jornandes in Geticis, n. 43, ad Maeotidem sitos et pedestri militia in
 ### Nota LXXIX, p. 100.
 
 
-[0804B] {#pl.74.0804b}
+[804B] {#pl.74.804b}
 Nota LXXIX, p. 100.
 Nihil opus hic verbis est. Scriptionis et rerum gestarum ordinem tute ipse, lector, in Chronico dispice. Profecto liquido elicies quod multis jam argumentis demonstratum est, perperam a librariis annum 2 Aviti § Rechiarius ad locum ascriptum fuisse, cum is consignari debuisset § Per Augustum Avitum; qui etiamsi ad § Rechiarius pertineret, sejungendus non erat ab anno 6 Marciani; sed uterque simul inscribendus eodem loco fuerat. Itaque cuncta quae sequuntur, usque ad § Avitus posteaquam, ipso nos docente Idatio, discimus ad 233 annum qui caedem Valentiniani consecutus est, id est vulgaris aerae 456, pertinere. Neque ad excusandum librariorum errorem prodesse quidquam potest sententia Pagii, quod Idatius auspicetur annos a mense Octobri; nam Octobrem recto jam reliquit a § Mox Hispanis, quod ex ipso Chronico evidentissime constat. Imo vix alius est toto Chronico locus, ex quo opinio Pagii manifestius falsitatis arguatur.
 
 ### Nota LXXX, p. 101.
 
 
-[0804C] {#pl.74.0804c}
+[804C] {#pl.74.804c}
 Nota LXXX, p. 101.
 1. Postquam id quod gestum fuerat die 28 Octobris anni 2 Aviti et 6 Marciani, vulgaris aerae 456, narravit Idatius, subjungit Hesychium tribunum in Gallaeciam advenisse legatum ab Avito, qui eumdem Avitum de Italia ad Gallias Arelate successisse nuntiavit. Deinde necem Rechiarii commemorat, quem occisum fuisse ait mense Decembri. Ex quibus non temere colligimus Hesychium eodem anno, mense Novembri ad Gallaeciam pervenisse. Quisquis enim attente legat Idatium, dubitare vix poterit ipsum illius anni gesta non alio quam quo evenere ordine narrare. Hesychium autem postulatum venisse a Theodorico auxilia, quae hic Avito promiserat, et res ipsa suadet, innuitque infra Idatius, dum de Avito scribit: Gothorum promisso destitutus auxilio caret et vita. Atqui credere oportet Avitum, statim ac se imperio spoliatum sensit, opem auxiliumque a Theodorico postulasse. Si ergo Hesychius Theodoricum in Gallaecia convenit mense Novembri, consequens est ut Avitus a Ricimere imperio depositus fuerit mense Octobri; neque enim longiore tempore opus erat ut Hesychius ex Italia ad Gallaeciam perveniret. Verum enim vero clarissimum habemus testimonium Anonymi Cuspiniani, qui Avitum imperii fastigio dejectum fuisse tradit XVI Kal. Novemb. Verba illius consulatu Varanis et Joannis sunt: Captus est imperator (Avitus) Placentia a magistro militum Ricimere et occisus est Messianus patricius ejus XIV Kal. Novemb. Ita in eo Chronico legitur, quod Viennae in Austria descripsit anno 1683 234 Joannes Baptista Solerius (seu potius Conradus Janingus) Societatis Jesu, posteaque tom. V sanctorum Junii imprimi curavit. Huic Editioni a viro adornatae harum rerum experientissimo, quique per sese manuscriptum Cuspinianeum recens descripserat, aequius est ut credamus, plenamque adhibeamus fidem, quam antiquae Editioni Panvinii, in qua pro XVI Kal. Novemb. legitur XVI Kal. Junias. Maxime cum in ipsa Panvinii Editione ista praecedant: Occisus est Remiscus in palatio Classis XV Kal. Octob., quibus proxime succedunt illa: Captus est imperator Avitus, etc., quae si ad XVI Kal. Jun. pertinerent, profecto auctor illius Chronici ante caedem Remisci commemorasset.
 
 
-[0805A] {#pl.74.0805a}
+[805A] {#pl.74.805a}
 2. Fere nihil discrepat ab Anonymo pseudo-Severus, siquidem regnasse Avitum asserit annum I, menses III, id est septem minus dies tantum quam quos numerat Anonymus, quosque ille fortasse omisit, annum et menses rotunde designare contentus. Favet etiam inscriptio Romana apud Athingum in Roma subterranea et Sirmondum in carnem VI Sidonii, in qua legitur: DEP. THIMOTHEA. IN. PACE. D. KAL. NOV. CONS. D. N. AVITI. Si enim tanto antea, videlicet, XVI Kal. Jun. purpura exutus esset Avitus, utique Dominus non appellaretur intra Urbem a Romano cive. Quare in illa die inscriptione, quae ab iisdem Sirmondo et Arhingo adducitur: LOCUS. GERONTI. PRESB. DEPOSITUS. XIV KAL. JUL. CONS. EPARCHI. AVITI. Avitus iste consul unus aliquis est ex suffectis, non vero Avitus Augustus, cui non Eparchus, sed Fl. Maecillius Avitus nomen erat, ut constat ex nummo apud Mediobarbum, et jam olim observaverat Morales, lib. VI, cap. 28, magnusque etiam Augustinus.
 
 
-[0805B] {#pl.74.0805b}
+[805B] {#pl.74.805b}
 3. Avitus itaque imperium tenuit a die 10 Julii anni 455 ad 17 Octob. insequentis anni; ideoque imperavit annum I, menses III, dies VII. Quapropter corrigendi sunt Evagrius, qui, lib. II, cap. 7, octo tantum menses; Pagius, qui, in Critica, ad annum 456, n. 6, pravam Anonymi Cuspiniani lectionem secutus, menses X et dies VII; Valesius, qui, in notis ad Evagrium, VII duntaxat aut VIII menses Avitum imperasse tradiderunt.
 
 
-[0805C] {#pl.74.0805c}
+[805C] {#pl.74.805c}
 235 4. Quo autem loco aut tempore, quove mortis genere obierit, valde incertum est. Nam quod Idatius mortem ejus inserat anno 457, non satis est ut illum ante hunc annum non obiisse dicamus. Quippe Honorii mortem sub anno 424 adnotavit; et tamen diem ille extremum obiit ante hunc annum, scilicet anno 423. Quod quidem non ignoravit Idatius, ut ipse in Fastis suis indicavit. Verum quia interregni tempus quod tunc fuit (excluso ab imperatorum numero Joanne, uti eum excludit Idatius), Honorio ascripsit, ideo mortem ejus in Chronico siluit usque ad annum 424. Id ipsum in Avito praestitisse potuit Idatius, ipsi adjudicans interregni tempus quod renuntiationem Majoriani praecessit. Ex Idatio igitur eruere certo non possumus an Avitus ex hac vita decesserit anno 456 exeunte, an 457 incipiente. Aliquantulum temporis inter ejus abdicationem et mortem cessisse Idatius non semel significat; nam et de Italia ad Gallias Arelate successisse, imperio utique spoliatum, hic affirmat, et postmodum hanc spoliationem illiusque mortem gradatim commemorat, inquiens: Avitus posteaquam a Gallis et a Gothis factus fuerat imperator, caret imperio, Gothorum promisso destitutus auxilio caret et vita; quin etiam supra clare id expressit, dum Hesychium narrasse ait Avitum de Italia ad Gallias successisse. Ex his sane non temere deduces, Avitum Placentiae ab imperio dejectum die 17 Octob., uti narrat Anonymus, ex ea urbe in Gallias, cum primum se dedit occasio, aufugisse et ad Theodoricum in Hispanias Hesychium tribunum auxilia petitum legasse. Hesychius Theodoricum convenit in Gallaecia, ubi Idatius agebat, desinente Novembri aut initio Decembris, anno 456, nullisque a Theodorico impetratis auxiliis ad Avitum rediit, appetente anno 457. Tum Avitus, aut rerum desperatione aut necis metu, ad quam a Recimere quaerebatur, aut utroque in morbum incidit, mortemque oppetiit, ut indicat Turonensis, cujus verba statim dabo.
 
 
-[0806A] {#pl.74.0806a}
+[806A] {#pl.74.806a}
 5. Locum et genus mortis, utcunque nos docet laudatus Gregorius Turou., lib. II Hist. 11, ubi haec scribit: Avitus . . . . 236 a senatoribus ejectus apud Placentiam urbem episcopus ordinatur. Comperto autem quo adhuc indignans senatus vita eum privare vellet, basilicam sancti Juliani Averni martyris cum multis muneribus expetivit, sed impleto in itinere vitae cursu obiit, delatusque ad Brivatensem vicum ad pedes antedicti martyris est sepultus. Haec Gregorius. Ubi quod de episcopatu Placentino Avilo collato narrat (id etiam ante scripserat Victor Tunensis) verum fortasse est, certe a moribus illius aevi non abhorret. Attamen verius puto quod cum Ricimer ad illius civitatis episcopatum suscipiendum Avitum cogero vellet, ipse in Gallias nondum initiatus aufugit, ibique de imperio potius recuperando quam de episcopatu capessendo cogitavit.
 
 
-[0806B] {#pl.74.0806b}
+[806B] {#pl.74.806b}
 6. Sed quoniam inclyti martyris Juliani Brivatensis incidit mentio, juvat obiter adnotare quod idem Gregorius Turonicus, lib. II de Gloria martyrum, cap. 4 refert, scilicet, Hispanam feminam primam omnium huic sancto martyri templum seu sacellum dedicasse. Nam cum Brivate transiret, Trevirus approperans, ubi vir ejus jamjam a Tyranno Maximo neci adjudicandus erat, auditis Juliani miraculis, promisit aediculam se illi constructuram, si maritus tanto periculo eriperetur. Igitur, voti compos facta, pollicitationem quam promiserat cum immensis muneribus adimplevit.
 
 ### Nota LXXXI, p. 101.
@@ -923,199 +922,199 @@ Theodorus Lector, lib. I Collectan., post irruptionem Gaiserici in Urbem adducta
 ### Nota LXXXII, p. 102.
 
 
-[0806D] {#pl.74.0806d}
+[806D] {#pl.74.806d}
 Nota LXXXII, p. 102.
 1. Quemadmodum ad annum 1 Marciani notas quas ibi inscripserat Idatius, primum interpolatione ista XXVII V. I. M. deinde hoc commento XXVIII. Valentiniani imperatoris mater, depravaverunt librarii, ita etiam ad ipsius Marciani annum ultimum, quas consignavit Idatius notas has III, VII, quibusque significare voluit tertium annum Aviti et septimum Marciani, interpolavit primum nescio quis, ita scribens: III A. VII M., posteaque alius sic illas interpretatus est: Tertio anno Avitus septimo mense; monstrum lectionis, quod huc usque omnes qui haec legerunt turbavit. Et erat quidem cognitu difficilis depravatio illa: Valentiniani imperatoris mater, postquam notae illae: V. I. M. translatae sunt a § Gens Hunnorum ad § Placidia moritur; nam sensum reddebant non undequaque ineptum. Ideo nemo quod sciam de ea lectione, quantumvis nota, aliquando dubitavit. Verum hanc nostram, qua illud VII M. in septimum mensem, aut septem menses commutatum est, adeo suspectam, aut etiam falsam 238 habuit Sirmondus, ut in sua Editione duo illa verba septimo mense expunxerit. Henricus Valesius, qui de hac correctione Sirmondi nos docuit, ut dictum est in scholio, nihilo ipso meliorem exhibet; ait enim: Sirmondus has duas voces septimo mense in Editione sua omisit, melius facturus si duas illas tertio anno expunxisset. Florius, nota 14 in Idatium, n. 6, Valesio subscribit, nisi quod pro septimo mense scripsisse fortasse ait Idatium decimo.
 
 
-[0807B] {#pl.74.0807b}
+[807B] {#pl.74.807b}
 2. Equidem tres hi clarissimi viri Idatii textui aliquid detractum volunt. At Sirmondus illud rejicit, quod mea sententia nunquam scripsit Idatius, sed neque id locorum scribere potuit; nam exinde narrationem eorum exorditur quae acta sunt anno 457; quando autem hic annus advenit, non septem aut decem menses, sed octodecim ferme ab inauguratione Aviti effluxerant. Verum Valesius atque Florius id detrahere vellent, quod scripsit certissime Idatius. Praestantissimus criticus Pagius, Dissert. Hypat., cap. 14, dum de consulibus anni 456 agit, utramque lectionem consistere posse asserit; ipse tamen ne conatus quidem est ista componere aut ibi aut in critica, ubi iterum hunc Idatii locum retractat. Imo, n. 7, anno eodem 456, ita concludit: Verba itaque illa, de quibus quaestio est (nimirum haec duo, tertio anno) in Idatium videntur infarta.
 
 
-[0807C] {#pl.74.0807c}
+[807C] {#pl.74.807c}
 3. Pace tamen tantorum virorum dicam, notam illam III, quae annum tertium Aviti imperii significat, eradendam non esse a Chronico; ab Idatii namque calamo absque ullo dubio scripta est. Idatius igitur hunc morem ubique in Chronico servat, ut postquam cujusque principis annum primum consignavit, tot deinceps illi tribuat, quot ipse imperando civiles annos attigit; etiam si ultimum non solum non expleverit, sed nec vix quidem inchoaverit. Ita ab illo factum est in Theodosio Magno, cui annum 395 a Idixit, et tamen Thodosius 17 illius anni die extremum vitae suae obiit. Similiter Valentiniani et Marciani numeravit. Nam quidquid sit de loco de quo nunc quaerimus, expressis statim verbis septem illi regni annos ascribit, inquiens: In Orientis partibus septimo imperii sui 239 anno moritur Marcianus. Ex dictis autem liquido constat, septimum hunc annum Marciani cum 457 aerae vulgaris Idatium connectere; et tamen vix illius meniem primum vivens explevit Marcianus; nam successor ejus Leo 7 Febr. die eodem anno electus est, juxta Chronicon Alexandrinum.
 
 
-[0807D] {#pl.74.0807d}
+[807D] {#pl.74.807d}
 4. Praeterea cujusque interregni tempus, si quando intervenisse contigit, ei imperatori attribuit qui proxime praecessit. Exemplum habemus in Honorio, qui anno 423 obiit, et tamen imperium ipsius protrahit ad annum 425, quo Theodosium juniorem primo, deinde Valentinianum inserit Chronico. Ergo, juxta morem suum, Idatius, cum Aviti principatus et quod secutum est post ipsum interregnum tres annos civiles contigissent, videlicet 455, 456 et 457, tres ei annos imperii ascripsit, quos hac nota III designavit, cui adjunxit hanc aliam VII, Marciani annum septimum indicantem. Has autem notas sciolus aliquis interpolavit, ut dictum est supra; et inde nata est lectio Tertio anno Avitus septimo mense. Neque propter tres annos Avito ascriptos invecta fuisset in Chronicon ulla perturbatio, si lectores ac librarii meminissent regulae ab Idatio traditae anno 17 Theodosii Magni; ex ea enim intellexissent 1 Aviti annum eumdem esse cum anno 5 Marciani, et 1 Majoriani eumdem cum 3 Aviti; proptereaque annos civiles in Chronico augendos non esse, neque ubi 1 Aviti, neque ubi 1 Majoriani annus inscriptus est. Hoc pacto constat omnino chronologia Idatii, patetque cunctis nihil ab eo peccatum fuisse, quamvis Avito tres imperii annos adjudicaverit; nam numerandi sunt sicuti ab eodem Idatio numerantur anni 17 Majoris Theodosii, et 31 Placidi Valentiniani.
 
 ### Nota LXXXIII, p. 102.
 
 
-[0808A] {#pl.74.0808a}
+[808A] {#pl.74.808a}
 Nota LXXXIII, p. 102.
 Quisquis Idatium credidit ad § Theudoricus adversus novum annum civilem inchoasse, nae ille non modo regulae oblitus est quam anno primo Arcadii et Honorii Idatius idem 240 praescripsit, sed et clausos penitus habuisse oculos oportuit. Tam evidens namque est Idatium eo § Theudoricus aversis narrationem continuare, quam § Theudoricus Emeritam instituerat, ut si modo quis oscitanter ista non legat, nequeat id non manifesto percipere. Quippe res ipsa moram rejicit sedecim mensium, quos ut minimum decurrisse oportet a praeconcepta per Theudoricum Emeritae depraedatione ad egressum illius ab ea urbe, si § Theudoricus adversus novus annus communis numeretur. Porro sanctus Isidorus, in Hist. Gothor., haec eadem narrans, Theudoricus, ait, dum Emeritam urbem depraedari moliretur, sanctae martyris Eulaliae Ostensis perterritus cum omni protinus exercitu discedit et Gallias repetit. Theudoricum Emerita protinus discessisse dicturus erat Isidorus, si, dum haec ex Idatio describebat, existimavit notam illam I § Theudoricus adversis annexam non modo novum principatum, sed novum etiam annum significare? Sed rursus, infra, ad annum 460, ostendam Isidorum novum hoc loco civilem annum non computasse. Igitur Idatius a § III. VII. Avitus posteaquam novum annum inchoans, eidem epocham imperii Leonis et Majoriani, quae post Januarium initium suum habuit, infra innectit, consignata ad § Theudoricus adversis hac nota I, quae proinde novum principatum, non autem novum civilem annum significat.
 
 ### Nota LXXXIV, p. 104.
 
 
-[0808C] {#pl.74.0808c}
+[808C] {#pl.74.808c}
 Nota LXXXIV, p. 104.
 Cum Avitum ab imperio dejectum ex Tribuno Hesychio didicisset Theudoricus, aut ira percitus, aut subitanea correptus cupiditate regno suo adjiciendi quidquid in Gallaecia et in aliis Hispaniae provinciis juris erat Romanorum (nam hucusque fidum imperio fuisse Idatius et Sidonius non semel testantur), illa quae ab Idatio narrantur ad annum 457 a suis Gothis perpetrari passus est, vel etiam jussit. Atrocia quidem ea atque saeva et a moribus Theudorici, quos describit idem Sidonius lib. I, epist. 2, nimis aliena. Postea tamen antiquis Gallaeciae 241 possessoribus tam indignis, quam Suevis, cunctam provinciam concessit Suevisque, pro ingenita magnanimitate, ut regem e sua gente sibi asciscerent, indulsit. Rem fusius narrat Jornandes in Geticis, n. 74, inquiens: Suevi rectoris sui (regis Rechiarii) interitum contuentes, locorum sacerdotes ad Theodoricum supplices direxerunt. Quos ille pontificali reverentia suscipiens, non solum impunitatem Suevis indulsit, sed ut sibi de suo genere principem constituerent, flexus pietate concessit. Sacerdotes hi episcopi erant catholici; neque enim alii id temporis in Gallaecia erant. Eis tamen reveritus est Theudoricus, propterque illos indulgentius, quam pro jure belli cum Suevis egit. Gothorum hanc in episcopos observantiam, saepe alias a scriptoribus testatam, animadverti, verbaque Salviani de hac eadem re, supra, nota 51 adduxi.
 
 ### Nota LXXXV, p. 105.
 
 
-[0808D] {#pl.74.0808d}
+[808D] {#pl.74.808d}
 Nota LXXXV, p. 105.
 Florio religioni fuit ex § Gothicus exercitus, qui post hunc Frantanes sequitur, annum 2 Majoriani et Leonis isthuc revocare; etiam si isthuc pertinere optime noverat. Equidem nihil amplius opus est ut quilibet ita ab Idatio scriptum fuisse cognoscat, quam eumdem Idatium legere. Nam, supra, § Theudoricus adversis, unius paschatis meminit, aliusque meminit hoc § Frantanes: alius, inquam, quod nemo inficias ibit, si narrationis Idatianae seriem diligenter perpendat. Igitur primum Pascha ad annum aerae communis 457 et 1 Majoriani spectat, secundum vero ad annum 458 et 2 Majoriani, quem ad hunc § Frantanes designasse Idatium manifesto apparet.
 
 ### Nota LXXXVI, p. 106.
 
 
-[0809A] {#pl.74.0809a}
+[809A] {#pl.74.809a}
 Nota LXXXVI, p. 106.
 Portucale sub potestate Romanorum, id est Gallaecorum, qui immunes a jugo Suevorum remanserant, fuisse existimo, quando illuc Rechiarius, vi tempestatis actus, ut narrat Jornandes, appulit. Eisdem Theudoricus illud castrum reliquit, 242 simulque quidquid juris eorum erat ante bellum contra Rechiarium susceptum, quod ex ipsa Idatii narratione perspicue colligitur. Unicum tunc fuisse castrum Portucale nomine, ad annum 456, in scholio, littera P, adnotatum est. Postea novum ejusdem nominis castrum conditum fuit, quod in praeclaram civitatem mox evasit, nomenque suum Portugaliae dedit ab eo tempore quo catholici nostri reges ex Gallaecia contra Saracenos ad Austrum moventes civitatem illam sibi subjecerunt, et ex ea suburbanam regionem, et quidquid postmodum continenter in ea ora occupaverunt, Portucale dixerunt. Hinc liquet non recte Portugallia duplici ll a nonnullis scribi.
 
 ### Nota LXXXVII, p. 107.
 
 
-[0809B] {#pl.74.0809b}
+[809B] {#pl.74.809b}
 Nota LXXXVII, p. 107.
 1. Idatius de firmissima pace inter Majorianum et Theudoricum inita meminit ad annum 459. De eadem Sidonius, carm. V, vers. 571, laudes praedicans Petri, qui ab epistolis erat Majoriano, haec ait: . . . . Attamen hic nuper, placidissime Caesar, Obside percepto, nostrae de moenibus urbis Visceribus miseris insertum depulit hostem, Et quia lassatis nimium spes unica rebus Venisti, nostris primum succurre ruinis, Lugdunumque tuum dum praeteris, aspice, victor; Otia post nimios poscit te fracta labores. Cui pacem das, redde animos:
 
 
-[0809C] {#pl.74.0809c}
+[809C] {#pl.74.809c}
 Hic hostis qui tam misere lugere Lugdunum coegit, et cum quo nunc, datis obsidibus, pax composita est, non externus miles, si doctissimo Sirmondo credimus, sed miles praesidiarius erat Lugdunensibus impositus, ut eos in officio contineret. At vero Sigonius, de Occidentali imperio, lib. XIV de Gothis, qui Lugdunum occupaverant, hunc Sidonii locum interpretatur. Cui sane ego quoque assentior. Quisquis enim Idatium attento legat animo, nequibit non intelligere, Theudoricum, statim ac de Aviti abjectione certior factus est per Hesychium 243 tribunum, bellum, quod adversus Suevos instituerat, in Romanos vertisse. Et in Baetica quidem per legatos illud gessit, in Gallaecia per se ipsum. Quo, relicta Hispania, properasse Theudoricum post pascha anni 457 narrat idem Idatius.
 
 
-[0809D] {#pl.74.0809d}
+[809D] {#pl.74.809d}
 2. Porro simile valde vero est Gallos, qui Avito sumendi imperii auctores fuerant, aegre illius dejectionem tulisse, Sidoniumque, Aviti generum, atque alios maxime ex Avernis cum Theudorico egisse, ut Ricimeri, et ab ipso creato imperatori Majoriano bellum indiceret, injuriamque Avito Gallorum Gothorumque communi consilio imperatori facto illatam vindicaret. Sidonius sane non praesidii, sed hostis, neque rebellionis, sed belli, nomina ibi usurpat, seseque illi immiscuisse in praefatione fatetur inquiens: Ut tibi, Flacce, acies Bruti Cassique secuto, Carminis est auctor, qui fuit et veniae; Sic mihi, diverso nuper sub Marte cadenti, Jussisti placido, victor, ut essem animo
 Quin et ipse Sirmondus, ad epist. 13 lib. VII ejusdem Sidonii, Gothos hoc tempore Arelatem oppugnasse, et ab Aegidio comite Dei auxilio et divi Martini precibus perculsos atque fugatos, ex Paulino, in Vita sancti Martini observarat. Carmina Paulini dabo nota 93, ex quibus ista novam lucem accipient. In hoc tandem bello, quod in fine anni 459 gestum est, prostrati aliquando Gothi pacem cum Majoriano icerunt. Quod Suniericus et Nepotianus Gallaecis renuntiari curarunt, ut narrat Idatius eodem anno 459. Aderat tunc in Galliis Majorianus, et Arelate, die 17 Maii, edidit Novellas de adulteriis.
 
 ### Nota LXXXVIII, p. 107.
 
 
-[0810A] {#pl.74.0810a}
+[810A] {#pl.74.810a}
 Nota LXXXVIII, p. 107.
 Cum in Hist. Suevor. totidem fere ac Idatius verbis ingressum Maldrae in regnum et egressum e vita referat Isidorus, ejusque obitum aerae 498 alliget. satis certo colligitur, numeros Chronici aetate Isidori nondum in hac parte vitiatos fuisse, 244 eosque, ubi Maldrae mors consignata fuit ab Idatio, annum 460 aerae vulgaris, cui aera Hispana respondet, reddidisse. Praeterea cum idem Isidorus jugulatum a suis dicat Maldram tertio regni sui anno (sprevit pauculos dies quos ultra regnavit) profecto a § Suevi, qui remanserant, ubi regni illius consignatum est initium, ad hunc § Maldras in fine, tres tantum annos Julianos ab Idatio inscriptos invenisse se ostendit. Atqui designatos reperisset non tres tantum, sed quatuor, si ad § Theudoricus adversis civilium annorum numerus augeatur; nam quinquies ab uno ad alium locum numerales notas multiplicat; igitur illa nota I § Theudoricus adversis impressa annum Majoriani et Leonis primum, non autem annum civilem designat.
 
 ### Nota LXXXIX, p. 111.
 
 
-[0810B] {#pl.74.0810b}
+[810B] {#pl.74.810b}
 Nota LXXXIX, p. 111.
 De hoc defectu lunae scribit Petavius, Ration. p. II, lib. IV, cap. 13: Hoc anno 462 ineunte, feria 6, hoc est paulo post mediam noctem diei secundae Martii, obscurata est luna ad dodrantem. Itaque verti nequit in dubium, Idatium quae nunc de defectu lunae narrat ad eum Abrahami et Leonis annum retulisse, qui anno 462 aerae Dionysianae respondet; quod etiam Hispana aera 500 isthic inscripta evidenter demonstrat. Et licet ab Idatio ea non sit, ab antiquo scriptore, qui hoc loco in Idatio illum Christi annum numeravit, certo inscripta est. Chronicon Parvum alterum ex his prodigiis meminit, inquiens: In conventu Bracarensi duorum natorum portentum visum; id est, duo infantes carne invicem solidata adhaerentes. Ita ex fragmentis Hispaniae Illustratae discimus, ubi tamen pro infantes legitur albescente.
 
 ### Nota XC, p. 111.
 
 
-[0810C] {#pl.74.0810c}
+[810C] {#pl.74.810c}
 Nota XC, p. 111.
 1. Duplici mendo quo laborat Chronicon § Antiochia correctionem adhibui in scholio. Et primum legendum esse dixi Antiochiae majoris Syriae, non vero Antiochia major Isauriae, 245 quod ferunt vulgati libri; nam in Isauria nulla est major nec minor Antiochia. At majoris Syriae mentio fit in lapide Tarraconensi apud Gruterum, pag. 1091, nec mirum est librarium ex majoris Syriae fecisse major Isauriae, ex priori voce majoris duabus postremis litteris is sequenti Syriae ascitis, ex quibus vocem Issyriae confectam postea in Isauriae mutavit. Deinde ubi vulgati libri eum exhibent, legendum monui ea, ut referatur ad salutaria monita, quod praecessit. Aliter neque sensus neque grammatica constat.
 
 
-[0810D] {#pl.74.0810d}
+[810D] {#pl.74.810d}
 2. Baronius, qui ex Evagrio hanc Antiochiae cladem describit, ad annum 458, n. 27, eam Antiochenos propter haereses quas fovebant passos fuisse affirmat. Verum in Vita sancti Simeonis Stylitae (5 Jan. apud Bollandum), Antiochenses tunc ab eo sanctissimo viro reprehensos maxime fuisse dicitur ob luxum, intemperantiam aliaque id genus flagitia. Neque enim solius haeresis crimen, sed alia quoque innumera coelestem iram provocant et vindictam Dei in homines accersunt.
 3. Quod attinet ad tempus quo ille Antiochiae terrae motus contigit, fatendum est Idatium res Orientis, eas praesertim quae ad statum, publicum non pertinebant, aliquando non satis cognitas habuisse; quod supra jam vidimus, imo Idatius ipse nonnunquam confessus est. Alterum nunc etiam occurrit exem plum istud de terraemotu, nam certius est contigisse anno 458 quam 462, cui illum Idatius alligat. Verum ab Orientalibus decipi ille potuit, quippe eorum unus scripsit (et quod scripsit Evagrius, alii prius scribere potuerunt) terraemotum illum evenisse elapsis CCCXLVII annis ab eo alio terraemotu qui Trajani temporibus contigit. Atqui is alligatur ab Eusebio Abrahami anno 2130. Si ergo his addas annos CCCXLVIII, nimirum CCCXLVII, qui juxta Evagrium elapsi jam fuerant, annumque praetera qui tunc, dum hic alius terraemotus evenit, fluebat, profecto ad annum Abrahami devenies 2478. Hunc ergo ipsum annum decurrit Idatius, dum terraemotum hunc commemorat. Lege, si lubet, doctissimum 246 Pagium, ad annum 458, n. 6, ubi non unum errorem Evagrii in hac re detegit atque redarguit.
 
 ### Nota XCI, p. 111.
 
 
-[0811A] {#pl.74.0811a}
+[811A] {#pl.74.811a}
 Nota XCI, p. 111.
 1. Pagius, ad annum 457, n. 14, adducto Theophanis testimonio, Eudoxiam Augustam cum filia Placidia eodem illo anno 457 ex Africa in Orientem advenisse affirmat. At ut Idatio discessum illum Eudoxiae ex Africa anno 462 alliganti potius assentiar quam Theophani, movet me primo quod in Vita sancti Danielis Stylitae die 11 Dec. apud Surium, n. 22, de eadem Augusta legitur; siquidem haec ibi scripta sunt: Cum fama sanctum (Danielem) ubique praedicaret, ad eum (in columna degentem) venit imperatrix Eudoxia, quae nuper servata ex Africa, etc. Atqui constat Danielem columnam ascendisse post mortem Simeonis, qui vivere desiit die Parasceves, aut, quod magis arridet Pagio, Kal. Septemb., anno 440. Quî ergo fama Danielem ubique praedicare potuit, ante annum 462? Quod si re ipsa id fieri non potuit, neque Eudoxia ad Danielem venit ante hunc annum, quomodo servata nuper ex Africa dicitur, siquidem quinque ante annos ex Africa in Orientem advenerat, anno scilicet 467, ut vult Pagius.
 
 
-[0811B] {#pl.74.0811b}
+[811B] {#pl.74.811b}
 2. Deinde Eudocia Augusta hujus Eudoxiae mater obiit die 20 Octob., anno 460. Ita legitur in Vita sancti Euthymii, teste Pagio ad eum annum, n. 7, cum apud Bollandum (20 Januarii) dies emortualis Eudociae non exprimatur. Incredibile autem est Eudoxiam, ubi primum in Orientem pervenit, ad matrem non advelasse, si haec inter vivos etiam tum agebat. Pariter incredibile etiam est, si ad matrem accurrit, scriptores omnes de hoc occursu penitus tacuisse, maxime Cyrillum, qui, illam Vitam Euthymii scribens, silentio non praeteriit Eudociam corde sauciatam fuisse, cum de generi Valentiniani nece et de filiae atque neptum captivitate audivit. Porro Theophanes, ad annum juxta Alexandrinos 464, non siluit, neptem Eudociam, statim ac ex Africa rediit, Hierosolymam properasse 247 exuvias aviae veneratum. Quapropter verisimilius mihi videtur quod narrat Idatius, auctor coaevus, quique proximior erat Africae, et cum Gaiserico vixerat in Gallaecia, ubi etiam ipsius legatos videre potuit anno 458, deque ipsis quid praecedenti anno gestum erat apud Vandalos certo cognoscere, praesertim de Eudoxia ejusque filiabus, de quarum sorte magna tunc Oriens atque Occidens, in exspectatione erat.
 
 
-[0811D] {#pl.74.0811d}
+[811D] {#pl.74.811d}
 3. Immerito praeterea Pagius in suam sententiam trahit Priscum, quasi is Gaisericum liberas misisse Eudoxiam filiamque Placidiam anno 457 ullo modo significet. Nam praeterquam quod Prisci narrationes nullis chronologicis characteribus distinguuntur, quibus discerni certo possit quid cui anno singulatim ipse ascribat, hanc de assertis in libertatem Eudoxia ejusque filia sic exorditur: Genserichus cum non amplius foederibus cum Majoriano pactis stare constituisset, etc. Deinde addit: Missa est ad Genserichum legatio a Richimero, ne foedera violaret; et post, iste Eudoxiae narrat et Placidiae liberationem. Ex his autem liquido deducitur Priscum earum ex Africa reditum non nisi post pacem inter Gaisericum et Majorianum initam, imo et postquam Vandalum hujusmodi pacis taedium ceperat, Majorianoque interfecto, Severus regnabat, statuisse. Quapropter vix juxta Priscum fieri potest ut Eudoxia et Placidia ante annum 462 a Gaiserico in Orientem missae sint.
 
 ### Nota XCII, p. 111.
 
 
-[0812A] {#pl.74.0812a}
+[812A] {#pl.74.812a}
 Nota XCII, p. 111.
 Quisnam fuerit Gaiserici filius, cui a patre nuptui data est Eudoxiae et Valentiniani filia Eudocia, non una est scriptorum sententia. Idatius Gentonem, Paulus Diaconus et Golfridus Viterbiensis Trasamundum, Priscus Procopius, Victor Tunensis, Evagrius, sanctus Isidorus, Theophanes, Zonaras et alii, Hunnericum Eudoxiam duxisse affirmant. De Trasamundo non est cur disputemus, cum ex Cassiodoro, lib. V Var., epist. 43, et lib. IX, epist. 1, constet Amalafridam sororem Theodorici Italiae 248 regem habuisse uxorem. Ex his autem qui Eudociam matrimonio junctam fuisse Hunnerico asserunt si Priscum excipias, qui tamen foede errat Eudociae nomen in Honoriam commutando, reliqui centum et amplius annos postquam haec gerebantur scripserunt, atque alius ex alio quod litteris mandabat excipiebat. Insuper Procopius, praecipuae inter hos scriptores auctoritatis, multa de Gaiserici filiis et nepotibus ignorasse visus est, dum Theodoricum, Hunnerici fratrem, mortuum fuisse narrat, vivente Gaiserico, nullaque relicta prole; quae falsissima esse ex Victore, teste oculato, certo constat. At Idatius sexagenario major tunc erat, cum Eudocia ducta est in Africam, et quindecim ut minimum annos insuper vixit. Praeterea res Gaiserici, quem factus jam episcopus ex Gallaecia in Africam transfretantem viderat, fere nihil dubito quin ad unam omnes cognitas habuerit, ut etiamsi tot alii scriptores secus ac ipse narrent, nihilominus illius testimonium contemnendum non sit. Porro unus Victor Vitensis, qui rebus tunc praesens aderat, his nos dubietatibus atque hesitationibus eximere potuisset; verum nequidem Eudociae nomen tota unquam historia sua meminit. Et licet lib. III Hunnericum filium habuisse tradat Hildericum nomine, attamen qua ex uxore illum susceperit nullatenus prodit.
 
 
-[0812C] {#pl.74.0812c}
+[812C] {#pl.74.812c}
 2. Ut autem Eudociam eam fuisse non continuo assentiar, praeter Idatii auctoritatem movet me tum hoc ipsum Victoris silentium, qui, cum sororis ejus Placidiae meninerit, Eudociam non videtur taciturus, siquidem uxor Hunnerici et hujus filii Hilderici mater exstitisset; tum quod de Eudociae in Orientem fuga Hunnericum questum aliquando fuisse nullibi legitur. Quin imo Placidiae sororis rogatu ordinari episcopum permisit in Ecclesia Carthaginensi, quae sine episcopo erat annis XXIV, eidemque Placidiae possessiones, quas habebat in Africa, servavit, et per Alexandrum, illius procuratorem, a Xenone Augusto comitem creatum rerum privatarum, administrare concessit. Quae sane Hunnericum exacerbato non fuisse animo in Eudociam ejusque ad quos confugerat cognatos ostendunt. 249 At si per hujus fugam non modo uxore sed etiam filiis viduatus fuit, nemo illum credet aequo animo tantam orbitatem laturum fuisse. Nam Eudociam filios secum abduxisse, morientemque episcopo Hierosolymorum commendasse testatur Theophanes his verbis: Eudocia, Curco cujus opera et auxiliis velut sibi fidissimi, dum Honoricum conjugem fugeret, usa fuerat, cum liberis archiepiscopo Hierosolymorum commendato, in pace animam efflavit. Ut autem illud cum liberis, non de Curci, sed de ipsius Eudociae liberis, inter quos fuerit Hildericus, qui in Africa post Trasamundum regnavit, intelligamus, id quod Procopius, lib. I de bello Vandal. scribit, facit; ait enim: Erat Hildericus arctissimae amicitiae vinculo atque hospitio junctus Justiniano, nondum quidem adepto imperium, id tamen ad arbitrium moderanti.
 
 
-[0812D] {#pl.74.0812d}
+[812D] {#pl.74.812d}
 3. Ergo ista de Hilderico ab Eudocia secum in Orientem ex Africa ducto, ibique post matris obitum apud materteram Placidiam et consobrinam Anciam Julianam, Arcobindi uxorem, longo tempore commorante, non imprudenter interpretamur capimusque. Quae e converso de Hilderico, Hunnerici filio, vix intelligi queunt; hic enim Carthagine erat, quando aliquot post annos ab Eudociae fuga Hunnericus pater episcopis catholicis edici jussit: Jurate si post obitum domini nostri regis ejus filium Hildericum desideratis esse regem, vel si nullus vestrum ad regiones transmarinas epistolas diriget. Haec Victor loco supra laudato. Ex quibus novum pro Idatii narratione argumentum desumitur, non illud quidem efficacissimum, attamen non penitus exile. Nam ad quos trans mare auxilium aerumnis suis imploraturi scriberent catholici episcopi, cum, Occidentali imperio abolito, Hispanias, Gallias, Italiam Barbari tenerent? Ab Oriente vero timendum non erat Hunnerico ne communi ipsius Eudociaeque filio bellum inferretur, cum cognati illius Constantinopoli potentes admodum essent atque gratiosi. Verum quod Hunnericus timet, quod reformidat, hoc ipsum est. Nimirum Hildericus, quem Eudocia genuerat, non Hunnerici, sed Gentonis filius erat. Is, Gentone 250 patre mortuo, cum matre Eudocia in Orientem elapsus in metu ponebat Hunnericum, ne pro eo Oriens contra Hildericum filium arma susciperet. Ideo urget episcopos ut jurati promittant se nihil contra hunc suum Hildericum cum transmarinis simul machinaturos.
 
 
-[0813B] {#pl.74.0813b}
+[813B] {#pl.74.813b}
 4. Itaque Victor Vitens s de crudelitate Hunnerici, postquam is regnum adeptus est, sermonem instituens, haec, lib. II, inter alia scribit: Theodoricum fratrem filiosque ejus Gentonis fratris filios crudeliter coepit insequi. Quorum nullum dimisisset, nisi ei mors desiderii sui voluntatem auferret. Rursus de Gentonis filio: Gentonis majorem filium nomine Godagisum cum uxore atque solatio servuli aut ancillae crudeli exsilio delegavit. Ex his exque aliis supra expositis, si in re penitus obscura locus est conjecturis, quatuor haec colligo: 1o Gentonem, cum regnum assumpsit Hunnericus, fato jam suo functum fuisse; nam si inter vivos tum ageret, quis dabitet Hunnericum, sicut filios, sic etiam patrem insectaturum? 2o Eumdem Gentonem bis uxorem duxisse, et ex prima Godagisum, qui anno 477 matrimonio junctus erat, et alios fortasse filios suscepisse, ex secunda vero, eaque Eudocia, quam anno 462, ut tradit Idatius, accepit uxorem, Hildericum, et quidem non unicum, genuisse; 3o Eudociam post 16 annum a nuptiis cum Gentone contractis, anno circiter 478, cum sibi suisque filiis ab Hunnerico timeret, quem in agnatos suos omnes tam immaniter desaevire cernebat, Carthagine in Orientem aufugisse; 4o id causae fuisse quamobrem Hunnericus nihil de Eudociae fuga conquestus sit; nam neque uxor illius erat, neque ipse Gentonis fratris filios amabat, imo eos a se abigere satagebat, ut de Godagiso dictum est. Sed tamen quod Eudocia cum filiis suis ad cognatos confugisset, nullus dubito quia ipsi vehementer displicuerit; neque enim non videre poterat, exinde sibi filioque suo Hilderico aliquod belli periculum imminere. Quod ut averteret, Xenoni et Placidiae ea quae refert Victor gratificatus esse videtur. Denique Eudociam, viro suo Gentone soceroque Gaiserico viventibus, elabi ex Africa non potuisse 251 perspicuum est. Ideo post utriusque obitum, cum non ita continuo observaretur ut antea, fugam capere potuisse existimo. Sed hae conjecturae sunt, quibus liberum erit lectoribus vel assentiri vel dissentiri. Tantum ne Idatium, dum Gentoni matrimonio junctam Eudociam narrat, manifestae falsitatis teneri asseveranter pronuntient.
 
 ### Nota XCIII, p. 111.
 
 
-[0813D] {#pl.74.0813d}
+[813D] {#pl.74.813d}
 Nota XCIII, p. 111.
 1. Agrippinus comes, quem Idatius ad annum 462, ob inimicitias quas cum Aegidio comite et magistro militum gerebat, Narbonam Gothis tradidisse narrat, ab eodem Aegidio perduellionis falso accusatus dicitur in Vita sancti Lupicini, quam ad diem 21 Martii exhibent Acta sanctorum Antuerpiensia. Ex ea pauca haec, plurimis praetermissis, accipe. Vir quondam illustris Agrippinus per Aegidium comitem, tum magistrum militum, callida malitiosaque apud imperatorem arte fuerat obfuscatus, eo quod Romanis fascibus lucens, Barbaris procul dubio favere, et subreptione clandestina provincias a publica niteretur ditione dejecisse. Evocatum propterea Romam Agrippinum, indiscussum atque inauditum capitalem subire sententiam, atque interim in carcerem detrudi jussit imperator. Ex quo ad basilicam sancti Petri insigni miraculo elapsus Agrippinus, moxque Augusto praesentatus, ac suspicione detersa, ad Gallias repedavit; aditoque sancto Lupicino, cujus precibus tanto discrimine ereptus fuerat, gratias illi pro tanto beneficio coram omnibus retulit. Haec iisdem fere verbis ibi, quae quomodocunque vera sint, ad annum tamen 462 referenda non sunt, neque ab Aegidio proditionis accusatus fuisse Agrippinus coram Augusto dicendus, postquam hic Narbonam Gothis contradidit. Namque, rhetore Prisco teste, cujus verba sequenti annotatione exhibebo, Aegidius, post Majoriani necem Romanis infestus, eorum sese atque Severi imperio subtraxit, et dominatu quodam sibi in media Gallia comparato, auctoritate sua, atque auspiciis bella gerere, deque rebus omnibus disponere consuevit. 252 Quod Idatius noster annis 463 et 464 diserte prodidit. Quare si cui imperatori Aegidius delationem contra Agrippinum dedit, is Majorianus fuit, nequaquam vero Severus.
 
 
-[0814B] {#pl.74.0814b}
+[814B] {#pl.74.814b}
 2. Ergo post duos aut tres annos, quam Agrippinus apud imperatorem perduellionis accusatus est, Gothis Narbonam prodidit. Atqui hoc ipsum, etsi caetera deessent, satis est ut narrationem, supra ex Vita sancti Lupicini adductam, suspectam habeamus. Nam cum semel Agrippinus proditionis manifestus teneatur, quis credat callida et malitiosa arte de hoc apud imperatorem crimine accusatum fuisse ab Aegidio, quem, ut ait Idatius, fama commendat virum esse Deo bonis operibus placentem, quemque non modo Idatius, sed etiam Paulinus, qui Vitam sancti Gregorii Turonensis eodem tempore scribebat, summis laudibus celebrat, ita de eo lib. VI canens: Illustrem virtute virum, sed moribus almis Plus clarum, magnumque fide, qua clarior exstat, Aegidium hostilis vallaverat agmine multo Obsidio, objectis, quae moenia sepserat, armis.
 
 
-[0814C] {#pl.74.0814c}
+[814C] {#pl.74.814c}
 Elogia haec Aegidii perspicua sunt. Pergit deinde Paulinus ea enarrare quae obsidionis tempore actitata sunt, et illius finem perstringens inquit: Verum praesidio Domini dejecta fugantur Millia, et egressum portis bipatentibus agmen Restaurat solidas securo principe vires.
 Ergo hoste fugato atque depulso, ait Paulinus, milites, qui civitatem defenderant, de salute Majoriani (de Majoriano enim intelligi illud debet securo principe ) solliciti obviam illi procedunt, eumque salvum et securum offendentes, ingenti alacritate ac laetitia gestiunt. Ex his autem facile intelligitur periculosissimum fuisse hoc bellum, quod cum Gothis gestum fuisse ostendi nota 77. Post haec redit Paulinus ad Aegidium, et quis de eo populorum esset sensus, declarat, dum cunctos 253 pavidos, moestos, et de salute illius perquam sollicitos atque anxios depingit. Sed praestat Paulinum ipsum audire, cujus haec verba sunt: Interea trepido vicinia moesta pavore Pallebat tanti proceris (Aegidii) discrimine, et omnis Anxia pendebat populorum cura paventum, Dum se quisque putat similem perferre procellam, Inque uno nutat, quidquid consistit in uno.
 
 
-[0814D] {#pl.74.0814d}
+[814D] {#pl.74.814d}
 Denique quod prius dixerat, Dei ope atque auxilio civitatem ab hostibus liberatam et in ea Aegidium ipsum, id sancti Martini precibus ascribit, inquiens: Obsidione urbem Martino orante solutam Atque ipsi donasse Deum populumque ducemque.
 Urbs autem, sub cujus moenia tam insigni prodigio Gothi prostrati sunt, eam fuisse ait: Praecipitem Rhodanum molli quae ponte subegit Et junxit geminas connexo tramite tipas.
 Quae Arelatensem civitatem clare significant, ut ad epist. 13 lib. VII Apollinaris Sidonii observavit olim doctissimus Sirmondus. Haec igitur, quae historica proprietate cecinit Paulinus vera esse confirmant illa, quae poetice Sidonius ipse scripsit Carm. V, vers 555, ubi de Aegidio nostro, magistro tunc militum, inquit: Dignus cui cederet uni Sylla acie, genio Fabius, pietate Metellus, Appius eloquio, vi Fulvius, arte Camillus.
 
 
-[0815A] {#pl.74.0815a}
+[815A] {#pl.74.815a}
 Quare non erat cur Pagius hujus viri gloriae, Idatiique de eo testimonio detractum ire voluerit, auctoritate inductus scriptoris Vitae sancti Lupicini. Nam praeterquam quod quisnam ille fuerit, et quonam praecise tempore scripserit, ignoratur, 254 unde comparandus non est coaevis et magnae certaeque fidei viris, Idatio, Paulino atque Sidonio, scriptiuncula ipsa non ab omnibus probatur; imo aliquibus supposititia aut saltem interpolata visa est. Lege Papebrochium, tom. II Maii, pag. 805 Venetae Editionis.
 
 ### Nota XCIV, p. 112.
 Nota XCIV, p. 112.
 
 
-[0815B] {#pl.74.0815b}
+[815B] {#pl.74.815b}
 Post mortem Majoriani, acre inter Romanos qui sub Aegidio militabant et Gothos bellum exarsit. Narbona a Gothis occupata est, tradente Agrippino, et Fredericus Gothus ab Aegidianis in praelio occisus. Meminit hujus belli Priscus, cujus in Excerptis legationum ad historiam hujus temporis facientia haec verba accipe: Occidentalibus Romanis Marcellini incrementa timorem injiciebant, ne is, tantis viribus auctus, bellum ipsis inferret. Prorsus enim tunc temporis res illorum variis modis perturbatae erant, hinc Vandalis imminentibus, illinc Aegidio, viro ex Callia oriundo, qui Majorianum in bellis comitatus fuerat, magnasque circa se copias habebat, et ob Majoriani imperatoris coedem erat infensus. Sed eum a bello Italis inferendo avocaverat ortum ipsi cum Gothis in Gallia dissidium. De contermina enim regione cum illis certans fortiter bellum gerebat, simulque viri strenui in bello facinora edidit. Hinc discimus: 1o Aegidium origine fuisse Gallum; 2o eumdem, Majoriani optimi principis necem pertaesum, proptereaque Romanis vehementer iratum, exercitus Gallicanos atque provincias (quantum ex illius temporis monumentis elicere possumus) Lugdunensem, Senoniam, Belgicam secundam et conterminarum aliquam partem sub se retinuisse. Quin etiam Annales Francici ex Gregorio Turonense regem eum frequenter appellant, et Francos, abjecto expulsoque Childerico rege suo gentili, sese Aegidio submisisse affirmant. Quod immerito vertere in dubium voluit Calmetus in Chronico. 3o Docet nos Priscus, bellum cum Gothis gessisse Aegidium, et quidem diuturnum. Quae si cum his quae narrat Idatius conferantur, 255 nihil videri poterit vero propius quam quod Agrippinus invidia percitus, tradita Gothis Narbona, eos in Aegidium stimulaverit, et ad bellum ipsi indicendum accenderit. Haec autem rursum suspectam valde reddunt historiam de Agrippino a sancto Lupicino mire servato, de qua supra. Interim vero animadverte, lector, quam misere Occidentale imperium undique dilacerabatur, dum, imperatoribus umbratilem tantum principatus speciem gerentibus, cuncta ad se Recimer trahebat. Unde in sola Gallia Aegidius, Agrippinus et Arvandus ad aliquam dominationis partem comparandam, diversis licet artibus, excitati sunt.
 
 ### Nota XCV, p. 113.
 
 
-[0815D] {#pl.74.0815d}
+[815D] {#pl.74.815d}
 Nota XCV, p. 113.
 Notam hanc VIII indicem anni octavi Leonis praeponendam esse illis Chronici verbis: Nepotianus recedit e corpore, docui in scholio. Quonam autem pacto fieri potuit ut cardinalis Norisius retinuerit eo loco anni 7 Leonis notam, nulla ego ratione assequi potui: maxime cum quae ipse ex Idatio assumit librarii lapsum tam evidenter redarguant, ut nihil clarius in confirmationem correctionis a me nunc adhibitae adduci queat. En, lector, verba eminentissimi viri, ex Historia Pelag., lib. II, cap. 3: Aegidii et Agrippini tempus pluribus chronologicis notis Idatius in Chronico illustrat, annum (quo Agrippinus prodidit Narbonam Gothis) ait fuisse 6 Leonis, aera Hispana 500, quo anno sexto Nonas Martias ab occasu solis luna defecit feria 6. Alligavit ergo Idatius, fatente Norisio, annum 6 Leonis anno aerae vulgaris 462. Addit deinde: Scribit Marius Aventicensis Basilio et Viviano. His consulibus pugna facta est inter Aegidium et Gothos, etc. Fuit annus 463, atque ideo 7 Leonis. Pergit iterum vir doctissimus: Anno insequenti (videlicet 464) Aegidium obiisse Idatius, illius temporis scriptor, affirmat, nobilibus etiam characteribus eumdem annum demonstrans; quod esset 7 Leonis, quando XIII Kal. Aug., feria 2, solis eclipsis accidit ab hora tertia ad 256 horam sextam. Et quidem anno 464, Leonis 7, die 20 Julii, etc. Idatiusne annum 464 demonstravit eo characterismo, quod esset 7 Leonis annus? Porro si aera 500, id est anno 462, ante diem VI Nonas Martias, numerabat annum Leonis 6, post annos duos et quinque fere menses, qui ab eo lunae defectu, qui VI Non. Mart. anni memorati 462 contigit, ad diem 21 Julii anni 464, quando eclipsis illa solis accidit, defluxerant, nisi penitus caecutiret Idatius, annum Leonis 8 numerare debuit. At, inquies, Chronicon quod ante oculos habuit Norisius annum 7 eo in loco exhibebat. Ita sane. Verum tamen quis non miretur potuisse tantum chronologum et criticum non animadvertere a librario, non vero ab Idatii manu, annum ibi Leonis 7 pro anno 8 scriptum fuisse? Equidem potuisse cernimus. Nos autem librariorum errorem agnoscamus, et, Idatio ipso nos docente annum 8 § Nepotianus recedit restituamus.
 
 ### Nota XCVI, p. 115.
 
 
-[0816B] {#pl.74.0816b}
+[816B] {#pl.74.816b}
 Nota XCVI, p. 115.
 In dissertatione praevia, n. 30, ex Isidori verbis, praefatus sum ab anno 8 Leonis ad finem usque Chronici praetermissas in eo fuisse notas quae acta quinque saltem annorum, quos ulterius decurrit Idatius, in annales digererent ac partirentur; proindeque laboris in nobis relictum fuisse, ut annorum Leonis 9, 10, 11, 12 et 13 notas propriis in locis statuamus. Caeterum cum tres Anthemii 1, 2 et 3 cum 11, 12 et 13 Leonis concurrerint, et hi Anthemii anni jam olim adnotati in Chronico fuerint, sive ab ipso Idatio, sive ab alio, Leonis 12 et 13 cum 2 et 3 ex integro conferemus, 11 paulo ante 1 Anthemii consignabimus, eo quod ex eadem Idatii narratione constat, labente jam anno 467, qui fuit Leonis annus is 11, Anthemium imperii sui annum 1 auspicatum fuisse. Igitur reducta in sedem suam, a qua remota fuit anni 8 Leonis, nota, ejusdem annus 9 et Severi 4, qui connexi fuerunt cum anno aerae vulgaris 465, nullibi 257 melius quam § Aegidius moritur consignabuntur. Nam legationes quas Idatius commemorat § Legatos Remismundus et § Legati eodem anno ad diversos annos pertinere liquidissime constat; cum autem priores illae de quibus § Legatos Remismundus, ad annum Leonis 8 Severi 3 et aerae communis 464 spectent, posteriores profecto legationes anno Leonis 9, Severi 4, aerae communis 465, Idatium alligasse dubitari minime potest. Si autem quaeras cur has notas § Aegidius moritur potius quam alteriae duobus sequentibus apposuerim, ingenue fateor, argumentum modo propositum id solum probare, sub his notis conscribendum esse § Legati eodem anno. Attamen quia Chronicon Virdunense Aegidii mortem anno ab Incarnatione 416 illigat, verisimilius mihi visum est eum post annum a Christi nativitate 464 obiisse. Ideo § Aegidius moritur, ubi ejus obitum narrat Idatius, notas has IX, IV, annum nonum Leonis et quartum Severi significantes, apposui, quia is annus fuit aerae vulgaris annus 465.
 
 ### Nota XCVII, p. 115.
 
 
-[0816D] {#pl.74.0816d}
+[816D] {#pl.74.816d}
 Nota XCVII, p. 115.
 1. De anno mortis Aegidii quid Chronicon Virdunense narrat jam vidimus. Addit deinde interfectum fuisse a Childerico, Merovei filio, qui regnum ejus invasit. Idatius contra, Gothos eam Galliae partem, quam Aegidius tucbatur, hoc mortuo, invasisse diserte affirmat, nullam de Francis mentionem faciens Eodem tempore, Severo decedente, interregnum subsecutum est atque rerum ingens perturbatio. Quae Arvando praefecto Galliarum animos fecerunt, ut provinciam misere vastaret, et ut in rempublicam hostile nescio quid moliretur. Hujusmodi criminis testes a provincialibus productae sunt litterae ab Arvando dictatae, et ad regem Gothorum missae, foedus cum Graeco imperatore (Leonem intelligeret an Anthemium, incertum) ne feriat suadentes, Britannos super Ligerim sitos expugnari oportere suadentes, cum Burgundionibus jure gentium Gallias dividi debere confirmantes. Haec Sidonius, lib. I, epist. 7, judicium 258 exponens, quo Arvandus secundo posthac anno majestatis damnatus est. Ubi cum nullam ab Arvando mentionem de Francis fieri neque inter illos quibuscum pugnare, neque quibuscum Galliam dividere deberent Gothi, videamus, profecto non imprudenter existimabimus, Francorum res in Gallia aut nullas aut nimium tum exiles fuisse, et Childericum neque cum Aegidio pugnare, neque Aegidium in pugna caedere potuisse.
 
 
-[0817B] {#pl.74.0817b}
+[817B] {#pl.74.817b}
 2. Itaque in re satis obscura et a nullo scriptorum illius aevi litteris clare ac distincte tradita liceat quod probabilius puto verbis etiam exprimere. Aegidius igitur anno 465 extremum diem obiit. Post ejus mortem, hi qui inter Francos (exiguam sane manum et a Sidonio propterea nunquam per hos annos commemoratam) Childerico favebant, ut is e Thoringia revocaretur, effecerunt. Childericus ergo circa annum 466, octavo postquam a suis Francis abjectus erat et in ipsius locum Aegidius ab iisdem rex appellatus est, ut testatur Turonensis, lib. II, cap. 12, in Galliam rediit, et cum Syagrio, Aegidii filio, et aliis bellum annis insequentibus gessit. Sane de bellis ipsius nihil aliud quisquam ex laudato loco Turonensis eliciet. Nam quod ibi ait, regnantibus Aegidio et Childerico, Basina, relicto viro suo, ad Childericum venit, non opus est ut de Childerico in interiori Gallia regnante intelligamus; sed intelligere possumus de eo ad Rhenum et Treviros bellum administrante, quando, ut narrat Rorico, lib. I, Coloniam occupavit; cujusque belli meminit auctor de Gestis Francorum, cap. 8, insuper adnotans, tum temporis Aegidium obiisse. At Childericum tunc nondum regnum suum firmasse, neque radices in interiori Gallia egisse, ostendunt ea quae Sidonius, lib. VIII, cap. 3, de Eurico, Gothorum rege, longe post Francis ad Vahalim pacem concedente prodidit.
 
 
-[0817C] {#pl.74.0817c}
+[817C] {#pl.74.817c}
 3. Judicium de Arvando habitum fuisse dixi anno 467 (exeunte scilicet), quia ex eadem Sidonii epist. 7, lib. I, supra laudata, fere certo constat judicium illud habitum fuisse tum cum Sidonius praefecturam Urbis nondum adeptus fuerat; alioquin Arvandus non illi exprobrasset indignum esse praefectorio patre, 259 quod exprobrasse sibi narrat ibi Sidonius, sed potius objiceret indignum esse praefectura. Hanc autem Sidonius administravit anno 468. Dixi iterum Childericum in Galliam rediisse anno 466. Pagius anno 464 rediisse affirmat ad eum annum, n. 6. Sed contradicit Turonensis laudato loco, ubi vocatum e Thoringia asserit Childericum, cum octavo anno regnaret Aegidius. Cum autem Aegidius clarescere inceperit sub Majoriano imperatore, neque ante annum 458 regnare (ut loquitur Turonensis) potuerit inter Francos, consequens est ut annus hujusmodi regni Aegidii 8 coeperit anno Christi 465 finieritque anno 466.
 
 ### Nota XCVIII, p. 116.
 
 
-[0817D] {#pl.74.0817d}
+[817D] {#pl.74.817d}
 Nota XCVIII, p. 116.
 De Severi Augusti morte Marcellinus comes sub consulibus Hermenerico et Basilisco, qui nomen dederunt anno Dionysiano 455: Severus, ait, qui Occidentis arripuit principatum, Romae interiit. Anonymus laudatus a Sirmondo in carmen II Sidonii, vers. 317, inquit: Severus Romae imperavit annis IV, ibique religiose vivens obiit. Denique Anonymus Cuspinianeus eodem anno: Defunctus est Severus imperator Romae XVIII Kal. Sept. At inter Novellas constitutio quaedam est Severi, quae data dicitur VII Kal. Octobr. sub iisdem consulibus. Habes annum, diem et locum mortis Severi. De veneno quod addit Cassiodorus, non credo, quando tres laudati scriptores simul et Idatius naturali ipsum morte interiisse significant.
 
 ### Nota XCIX, p. 117.
 
 
-[0818A] {#pl.74.0818a}
+[818A] {#pl.74.818a}
 Nota XCIX, p. 117.
 Anthemio Augusto Procopius pater fuit, quem egregie laudat Sidonius, carm. II, a vers. 68, inquiens: Procopio genitore micas, cui prisca propago Augustus venit a proavis; quem dicere digno Non datur eloquio.
 Lege, si vis, reliqua in Sidonio et in notis Sirmondi ad eum locum. A patre igitur adeo illustri merito Idatius Anthemium 260 commendat. At commendare ipsum voluisse a fratre, quem Procopium nomine nequidem habuisse uspiam legitur, quis sibi persuadeat?
@@ -1127,65 +1126,65 @@ Si ad § Expeditio in Africam notam hanc I, quam ubique consignare solitus est I
 ### Nota CI, p. 117.
 
 
-[0818C] {#pl.74.0818c}
+[818C] {#pl.74.818c}
 Nota CI, p. 117.
 Nisi si duplex expeditio in Africam suscepta est, atque utraque navalis, altera anno 467, altera 468, quod non credo, praemature eam isthic commemoravit Idatius. Nam ex Marcellino in Chronico, et ex Sidonio, cujus verba mox describam, certissime constat classem, quae conjunctis utriusque 261 imperii viribus apparata fuit per haec tempora in Vandalos, non nisi anno 468 sub praefecto Basilisco in Africam movisse. Verumtamen, quia anno 467 praeparari et instrui coepta est, vulgatumque quaquaversum fuit eodem anno in Africam extensuram (quod tamen factum non est aut reflantium ventorum importunitate, aut, quod verius existimo, quia non omnia in tempore disposita atque parata fuerant), ideo expeditionem istam sub anno I Anthemii aerae Dionysianae 467 alligavit Idatius, seu quisquis in hac Chronici postrema parte numeros chronologicos inscripsit. Nam quod recens Ecclesiasticae Historiae scriptor, lib. XXXV, n. 12, narrat, a Ricimere, anno 466, instructam fuisse hanc classem, dum interregnum, Severo mortuo, in Occidente durabat, sine ullo antiquo teste dictum existimo. Igitur expeditio in Africam anno 468 peracta est ingenti militum naviumque instructa classe. Sidonius panegyrico, Anthemio dicto, anno eodem, Kal. Januar., de hac expeditione, vers. 540, inquit: Attamen, o princeps, quae nunc tibi classis et arma Tractantur, quam magna geras, quam tempore parvo
 
 
-[0818D] {#pl.74.0818d}
+[818D] {#pl.74.818d}
 Quae sane perspicue demonstrant Anthemium, ex quo in Occidentem venit praecedenti anno, apparando in Vandalos bello curas suas omnes intendisse. Illud eodem anno inferendum fuisse, et timuit in Africa Gaisericus et tota Europa creditum est, ut indicat Chronicon, § Gothi, qui ad Vandalos.
 
 ### Nota CII, p. 118.
 
 
-[0819A] {#pl.74.0819a}
+[819A] {#pl.74.819a}
 Nota CII, p. 118.
 1. Isidorus in Historia Gothorum Theudorici necem et Eurici in regnum aditum 8 Leonis anno ascribit. At cum haec ibidem alliget aerae Hispanae 504, pugnantia profecto scribit; nam aera 504 cum anno Leonis 10, Christi vero 466, concurrit. Hujusce rei testem habemus ipsum Isidorum in Chronico, in quo imperii Leonis initium anno mundi 5670 innectit, quocum connexa est aera 495. Ab hac autem aera ad 504, si 262 utriusque extremum annum in summam conferas, non VIII tantum annos sed prorsus X invenies. Deinde in ipsa Historia Gothorum paulo ante scribebat Isidorus Theudoricum annos XI I regnasse, ejusque regni initium aerae 471 illigavit. Haec sane vera esse non possunt, si Theudoricus anno Leonis 8 interfectus est. Si enim CCCCXCI addas XIII, efficies DIV. Haec autem aera annum Dionysianum 466 refert, et Leonis 10, ut dictum est. Isidorus, dum Euricum ait Theudorico successisse anno 8 Leonis, aut depravatus est a librario, aut in Codicem ipse Idatii vel vitiatum vel notis chronologicis carentem incidit; indeque factum est ut cuncta quae ab eo loco ubi notam 7 anni Leonis invenit, ad finem usque Chronici, ex eodem desumpsit, eidem anno Leonis 8 adjudicaverit.
 
 
-[0819B] {#pl.74.0819b}
+[819B] {#pl.74.819b}
 2. Caeterum neque Isidorus concors cum Idatio erit, etiamsi Theudorici mortem et exordium Eurici anno Leonis 10 atque ae ae Hispanae 504 ascribat. Nam Idatius utrumque adnectit anno quo Anthemius Augustus renuntiatus est, ut ex ipso Chronico patet. Anthemius vero imperium inivit anno Leonis 11, Christi 467, aera Hispana 505. Idatio adhaeret Marius Aventicensis, qui licet Velsero auctor sit parvi pretii, cum consentientem habeat Idatium, scriptorem coaevum harumque rerum pene oculatum testem, amborum testimonium non exigui meriti est. Quare, occiso Thorismondo anno 452, cum ab eodem anno Theudoricus ad 467 regnaverit, ipsum XIV et amplius annos regnum tenuisse, non autem XIII tantum, ut plerique omnes numerant, atque Euricum eodem anno 467 regnum arripuisse, dicendum est. Diligentissimus Morales haec de fine Theudorici et exordio Eurici acute vidit, et in hunc annum retulit. At tam ipse quam Mariana, cum Idatium nunquam integrum vidissent, Theudorici regno initium cum Isidori anno 454 fecerunt. Hos secuti sunt posteri, et exinde invaluit error eorum qui Theudorico X II tantum annos regni tribuunt. Denique Sidonius amplissimum Theudorico elogium confecit lib. I, epist. 2, ubi ejus virtutes, magno quolibet rege dignas, egregie laudat.
 
 
-[0819C] {#pl.74.0819c}
+[819C] {#pl.74.819c}
 263
 Nota CIII, p. 121.
 1. Eurici bella hoc ordine recenset Isidorus in Historia Gothorum: Partes Lusitaniae magno impetu depraedatur. Inde Pampilonam et Caesaraugustam misso exercitu capit. Superiorem quoque Hispaniam in potestate sua mittit. Tarraconensis etiam provinciae nobilitatem, quae ei repugnaverat, exercitus irruptione evertit. In Gallias autem reversus, Arelatum urbem et Massiliam bellando obtinuit, suoque regno utramque adjecit. Iste quodam die congregatis in colloquio Gothis, etc., quae in scholio exhibui. Nimirum Euricus cum dominatui universae Hispaniae, quae Romanis parebat, inhiaret, postquam hos a Gaiserico in Africa victos anno 468 intellexit, anno insequenti 469 arma movit in Hispaniam, et a Lusitania, in cujus fines ab anno 456 pedem intulerant Gothi, ibique militare, ut opinor, praesidium constituerant, bellum inchoavit, suorumque manum Emeritam, quod narrat Idatius, primum misit. Ibi autem Gothi audientes Olisiponem (sic hujus civitatis nomen scribendum est, namque ita perpetuo lapidibus incisum est, non autem Ulissipo, quidquid deceptus a Clusio dicat Ortelius) a Lusidio traditam Suevis, quos extra Gallaeciam dominationem proferre nolebant, eosdem Suevos Lusitanosque his subjectos aggrediuntur, expugnant, depraedantur. Mox in Austrum et Eurum arma vertentes totam fere Hispaniam sibi subjiciunt, Romanumque in ea nomen tantum non penitus delent imperiumque evertunt; sed haec postea. Bello huic Hispaniensi Gallicum successit, in quo Euricus Arelatem et Massiliam suo regno adjecit circa annum 473, Anthemio et Olybrio Augustis fato functis. Ita ex Jornande discimus, qui in Geticis, n. 75, scribit: Euricus, Vesigothorum rex, crebram mutationem Romanorum principum cernens, Gallias suo jure nisus est occupare. Et n. 76: Euricus Arvernam Galliae civitatem occupavit, Anthemio principe jam defuncto. Occupavit quidem non vi, sed eam ipsi cedente Nepote Augusto. Plura de his Sidonius, et ad epist. ejusdem 1, lib. III, Sirmondus.
 
 
-[0820A] {#pl.74.0820a}
+[820A] {#pl.74.820a}
 2. Verum, caeteris omissis quae nunc ad institutum nostrum 264 faciunt, duo haec certa sunt: 1o Idatium anno 469 Chronico finem imposuisse; utpote qui nullum Eurici bellum meminerit, praeterquam quod in Lusitania gessit, quod ultra eum annum differre non possumus, juxta ea quae dicta sunt in scholio; 2o portentum illud de telis cothorum in varios colores permutatis anno 468 contigisse, cui alligat Idatius, atque adeo aliquot ante annos quam Euricus trans Rhodanum arma tulerit et Arelatem occupaverit.
 
 ### Nota CIV, p. 121.
 
 
-[0820B] {#pl.74.0820b}
+[820B] {#pl.74.820b}
 Nota CIV, p. 121.
 Incertus Cuspiniani, anno 468: Marcellinus, inquit, occisus est in Sicilia mense Augusto. De anno et loco caedis assentitur Anonymo Cassiodorus. Marcellinus comes, in Chronico, eodem anno, haec habet: Marcellinus Occidentis patricius, idemque paganus, dum Romanis contra Vandalos apud Carthaginem pugnantibus opem auxiliumque fert, ab iisdem dolo confoditur, pro quibus palam venerat pugnaturus. Ubi Marcellinum non in Sicilia, sed in Africa interfectum fuisse significat. At praestat anonymo coaevo scriptori atque Cassiodoro credere quam Marcellino. Damasius, apud Photium, Cod. 262, pag. 370, narrat Gaisericum, audita Marcellini caede, dixisse: Romani sinistra manu dexteram amputarunt.
 
 ### Nota CV, p. 121.
 
 
-[0820C] {#pl.74.0820c}
+[820C] {#pl.74.820c}
 Nota CV, p. 121.
 Anthemius Augustus, apud Ennodium, in Vita Epiphanii, episcopi Ticinensis, aiebat: Quis veterum retro principum fecit unquam ut inter munera quae pellito Getae (Ricimeri) dare necesse erat pro quiete communi filia poneretur? Invitus ergo Anthemius filiam Ricimeri nuptui collocavit. Sed nuptiae anno 467 desinente, non vero 469, quando earum meminit Idatius, conjunctae sunt, uti ex Sidonio, lib. I, epist. 5, et carm. II, vers. 543, manifeste colligitur. De patriciatu etiam dubium ingerit Anonymus saepe laudatus, dum consulatu Constantini et Rufi, hoc est anno 457 aerae Dionysianae, haec scribit: His consulibus Ricimer, magister militum, patricius factus est pridie Kal. Mart. Ergo ante Anthemium Ricimer patriciatus 265 honore decoratus fuerat. Quanquam id verum sit, duplici ex causa novos patriciatus codicillos ab Anthemio expetere potuit Ricimer. Nam priores illos interregni tempore, dum turbatae nimium res erant, accepit, aut ipse sibi confecit, et foedis postea in Majorianum et Severum criminibus ab eo honore excidisse videri poterat. Deinde, cum patricius, ex leg. I instit., tit. XII, in patrem imperatoris eligatur, sanctius putavit Ricimer Anthemio futurum sui patriciatus nomen, quod idem Anthemius ipsi praestitisset. Namque is quem ipse sibi princeps patricium elegerat, singularis ejus patricius habebatur. Quod indicat anonymus Cuspinianeus, dum consulatu Joannis et Varannis Messianum Aviti patricium vocat.
 
 ### Nota CVI, p. 122.
 
 
-[0820D] {#pl.74.0820d}
+[820D] {#pl.74.820d}
 Nota CVI, p. 122.
 1. Marcellinus, in Chronico, consulatu Leonis IV et Probiani, anno aerae vulgaris 471, haec de Aspare ejusque filiis tradit: Aspar primus patriciorum cum Ardabur et Patriciolo filiis, illo quidem olim patricio, hoc autem caesare, generoque Leonis principis appellato, Arianus cum Ariana prole, spadonum ensibus in palatio vulneratus interiit. Haec Marcellinus breviter quidem, sed dilucidius atque etiam verius quam Idatius, vel quisquis illius Chronicon hoc addimento auxit, de Aspare et filiis narrat. Caeterum Candidus, apud Photium, Cod. LXXIX, scribit Patriciolum caesarem excepta plaga salvum evasisse.
 
 
-[0821A] {#pl.74.0821a}
+[821A] {#pl.74.821a}
 Cassiodorus eidem ac Marcellinus anno haec ascribit, eoque jam desinente contigisse necesse est; siquidem Theophanes id ad annum Incarnationis secundum Alexandrinos 464 refert, qui Kal. Septemb. anni Dionysiani 471 inceptus fuit.
 2. Igitur de Asparis filiorumque casu Idatius in Gallaecia ante annum 472 vix ac ne vix quidem scire potuit. Quapropter, si haec, ubi de Aspare agitur, ipse scripsit, consequens est ut ante eum annum non excesserit. Quod si non ab Idatio scripta, sed ab alio assuta sunt Chronico, caetera quae sequuntur cuinam anno, cujusnam etiam calamo tribuemus? Ego quidem ita judico, Idatium omnia scripsisse, et ad annum 469 pertinere cuncta praeter ista quae de Aspare et filio 266 narrantur. Haec enim a legatis, quorum paulo ante meminerat, non accepit Idatius, sed aliquot ab eorum reditu annis nuntiata sunt et addita Chronico. Alioquin si haec quae anno 471 acta sunt Idatio legati retulere, cur de exitu expeditionis in Africam nihil, sed tantum bellicum apparatum immissamque in Vandalos classem nuntiarunt? Nam quis credat, finem illius belli scivisse Idatium, eumque silentio praeteriisse? Quid quod minus etiam credibile est, legatos ab anno 467, quo filiam Anthemius in uxorem dedit Ricimeri, usque ad finem 471, quo de Aspare et filiis supplicium sumptum est, apud imperatorem substitisse? Itaque legati Roma discedentes, postquam nuntiatum est classem versus Africam vela fecisse, ad Gallaeciam pervenerunt, aut exeunte anno 468, aut 469 ineunti, ibique ea narraverunt quae Idatius Chronico inseruit, expressitque ab initio illius § Legati qui ad imperatorem ad ea usque Patricium factum. Caetera vero ad finem ejusdem §, vel ab Idatio vel ab alio margini, ut puto, primum inscripta, postmodum a librario aliquo cum iis quae ibidem conscripsit certo Idatius (non quod cuncta ad annum 469 pertinerent, sed quia tunc, ut ipse ait, a legatis nuntiata sunt), eodem tenore ac reliqua in interius Chronicon relata fuerunt. Atque haec ita interpretatus sum auctoritate Marcellini, Cassiodori et Theophanis. Si quis tamen malit adhibere fidem Chronico Alexandrino, dicet, Idatium optime quod de Aspare et filio narrat audire potuisse anno 469, cum Chronicon istud, sub consulibus Joanne et Pusaeo, anno 467, id accidisse affirmet.
 
 
-[0822B] {#pl.74.0822b}
+[822B] {#pl.74.822b}
 3. Quod autem de Aspare et filiis additum est, nimirum animadversum in eos fuisse, quia inventum est Vandalis ipsos favere, Theophanes confirmat, inquiens: Aspar et Ardaburius, Arii sectatores, Basilisco (illius Africanae expeditionis duci et praefecto) imperium se pollicebantur tradere, si modo classem cum toto exercitu Gaiserico, qui una cum ipsis Arianas opiniones sequebatur, proderet. Qua de causa Basiliscum ad exercitum prodendum inclinasse dicunt.
 
 
-[74] {#pl.74.74}
+[74] {#pl.74.74.2}
 Hanc dissertationem ab auctore elucubratam non fuisse, dictum est in praefatione.

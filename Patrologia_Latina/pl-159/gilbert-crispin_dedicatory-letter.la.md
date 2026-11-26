@@ -1,17 +1,17 @@
 ---
-id: pl.159.5206
-sigla: pl.159.dedicatory-letter
+id: pl.159.5206.la
+work: pl.159.5206
 title: "Dedicatory Letter"
-work: "Dedicatory Letter"
 creator: "Gilbert Crispin"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 159"
+authority-type: father
+edition: "PL 159"
 columns: "159"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5206.xml)"
 status: current
-anchors: "sigla.reference — {#pl.159.colN}"
+anchors: "migne-column — {#pl.159.colN}"
 ---
 
 # Dedicatory Letter
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.159.colN}"
 **Author**: Gilbert Crispin  
 **Series**: PL 159  
 **Columns**: 159  
-
 [159] {#pl.159.159}
 Epistola nuncupatoria
 EPISTOLA NUNCUPATORIA. Gislebertus hanc disputationem examinandam ad S. Anselmum transmittit.
@@ -34,5 +33,5 @@ Paternitati et prudentiae vestrae 2 discutiendum mitto libellum, quem nuper scri
 Sic ergo Judaeus ille disputator, aliis pluribus interpositis, me provocando adorsus est.
 
 
-[159] {#pl.159.159}
+[159] {#pl.159.159.2}
 Ms. Rem. et Vict., futuro. Ms. Rem., et S. Ger., tuae. Ms. R. omit. amico. Ms. R., votum. Ms. S. Ger., proposita; Ms. Vict., ad propositum. Ms. Vict., utens, eidem. Ms. R., concessa. Ms. Vict. S. Ger., discentatiunculam. Ms. Vict., resecetur . . . resecari.

@@ -1,17 +1,17 @@
 ---
-id: pl.049.3511
-sigla: pl.49.epistle
+id: pl.049.3511.la
+work: pl.049.3511
 title: "Epistle"
-work: "Epistle"
 creator: "Castor of Apt"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 49"
+authority-type: father
+edition: "PL 49"
 columns: "49"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3511.xml)"
 status: current
-anchors: "sigla.reference — {#pl.49.colN}"
+anchors: "migne-column — {#pl.49.colN}"
 ---
 
 # Epistle
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.49.colN}"
 **Author**: Castor of Apt  
 **Series**: PL 49  
 **Columns**: 49  
-
 [49] {#pl.49.49}
 Epistola
 EPISTOLA S. CASTORIS APTENSIS EPISCOPI AD DOMNUM CASSIANUM ABBATEM MASSILIENSEM.

@@ -1,17 +1,17 @@
 ---
-id: pl.211.1300
-sigla: pl.211.index-to-peter-of-poitiers
+id: pl.211.1300.la
+work: pl.211.1300
 title: "Index to Peter of Poitiers"
-work: "Index to Peter of Poitiers"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 211"
+authority-type: father
+edition: "PL 211"
 columns: "211"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1300.xml)"
 status: current
-anchors: "sigla.reference — {#pl.211.colN}"
+anchors: "migne-column — {#pl.211.colN}"
 ---
 
 # Index to Peter of Poitiers
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.211.colN}"
 **Author**: Uncertain author  
 **Series**: PL 211  
 **Columns**: 211  
-
 [211] {#pl.211.211}
 Index in Petrum Pictaviensem
 INDEX RERUM ET VERBORUM QUAE IN QUINQUE LIBRIS SENTENTIARUM PETRI PICTAVINI CONTINENTUR. Revocatur Lector ad numeros crassiores textui insertos.
@@ -60,5 +59,5 @@ U
 V Repudii libellum scribentes tempore legis mortaliter peccabant, 251, 331. Sacerdos quot modis ligat et absolvit, 201. Sacerdos postposito praecepto episcopi, subjiciens se praecepto papae, non peccat contra episcopum, 256. Sacramentum aeque vim habet a malo sicut a bono celebratum, 200. Sacramentorum Veteris et Novi Testamenti in quo sita differentia, 250, 307. Sacramentum quid sit, 307. Eorum institutionis causa, ibid. Sanctorum quilibet Novi Testamenti statim quando decedit fruitur visione Dei, 244, 338. Sancti nos orantes et supplicantes intelligunt, 343. Nobis prosunt suis suffragiis, ibid. Sapientia Patris et Sapientia ingenita quomodo dicantur, 55. Vide plura ibi. Sapientia cur appropriatur Filio, 61. Sapientiae et scientiae discrimen, 203. Satisfactio cur injungatur in confessione, 188. Non semper sufficit ad delendam poenam, 201. Scientia Dei. Ubi plura de ea, 36. Non potest Deus plura vera scire quam sciat; potest tamen scire alia vera quae non scit, et alio non scire quae scit, et quomodo, 38. Scientiae quadruplex acceptio, 210. Servitus triplex, debita, pia et constituta, 224. Similitudo seu fictio alia bona, alia mala, et quae, 257. Spes quid, 214. Spiritus S. cur dicatur in eo esse unitatis et aequalitatis concordia, 62. Spiritus S. charitas est qua Deum diligimus: sed error est in Petri doctrina, 89. Non omnis habet Spiritum sanctum in quo est Spiritus sanctus, ibid. Spiritus S. duplex missio, 99. Spiritus sanctus antonomastice charitas dicitur, 100. Spiritus S. quando invisibiliter mittitur, 100. Cur dicitur donum Patris, 103. Spiritus S. processionem a Filio Graeci negant et refutantur, 88 Num prius procedat a Patre quam a Filio, ibid. An plenius aut magis a Patre quam a Filio, ibid. Substantia prout a substando aut a subsistendo derivatur quid discriminis habet, 12. Substantialis forma duplex, ibid. Suffragia pro mortuis quibus prosint, 335. Tenebrae exteriores quid sunt, 191, 343. Timoris variae species, 203. De servili timore plura in sequentib. De initiali. Vide consequenter. Timor conscientiae, experientiae et cautelae, 208. Transsubstantiatio fit per verba consecrationis, 309. Nullum aliud verbum magis exprimit conversionem eucharisticam quam transsubstantiatio, 320. Trinitas quid, et quid hoc nomine intelligendum, 90. Trinitas tota infusa est Apostolis in linguis igneis; non tamen apparuit in linguis igneis, 100. Trinus est Deus sed non triplex, 95. Unitas cur dicatur esse in Patre, 62. Virginem suscitare post ruinam quo sensu non possit Deus, 20. Illud a S. Hieronymo dictum hyperbolice. ibid. Virgo Maria. V. Maria. Virtus quid sit, 176. Virtutes omnes ut simul infunduntur, ita omnes sibi cooperantur in suis actibus, 241. An in quocunque sunt sint pares, ibid. Voluntas quotupliciter de Deo dicatur, 26 Voluntatis divinae signa quae sint, ibid. Vult Deus omnes homines salvos fieri, id est nullus salvatur nisi quem vult salvum fieri, 30. Vide sequentia. Voluntates hominis duae, rationis et sensualitatis, 27. Voluntas multipliciter dicitur, 138. An voluntas et actio ex ea proveniens sit idem peccatum, 135
 
 
-[211] {#pl.211.211}
+[211] {#pl.211.211.2}
 The following index applies only to the works of Petrus Pictaviensis found between columns 0789 and 1280 of this volume.

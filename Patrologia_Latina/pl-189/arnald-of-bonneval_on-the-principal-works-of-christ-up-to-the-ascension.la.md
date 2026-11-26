@@ -1,17 +1,17 @@
 ---
-id: pl.189.4552
-sigla: pl.189.on-the-principal-works-of-christ-up-to-the-ascension
+id: pl.189.4552.la
+work: pl.189.4552
 title: "On the Principal Works of Christ up to the Ascension"
-work: "On the Principal Works of Christ up to the Ascension"
 creator: "Arnald of Bonneval"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 189"
+authority-type: father
+edition: "PL 189"
 columns: "189–1675D"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4552.xml)"
 status: current
-anchors: "sigla.reference — {#pl.189.colN}"
+anchors: "migne-column — {#pl.189.colN}"
 ---
 
 # On the Principal Works of Christ up to the Ascension
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.189.colN}"
 **Author**: Arnald of Bonneval  
 **Series**: PL 189  
 **Columns**: 189–1675D  
-
 [189] {#pl.189.189}
 De cardinalibus operibus Christi usque ad Ascensum
 ERNALDI ABBATIS LIBER DE CARDINALIBUS OPERIBUS CHRISTI USQUE AD ASCENSUM EJUS AD PATREM AD ADRIANUM IV PONTIFICEM MAXIMUM.( Opp. S. Cypriani ex edit. Nicolai Rigaltii, p. 393.--Paris., 1648, fol.)

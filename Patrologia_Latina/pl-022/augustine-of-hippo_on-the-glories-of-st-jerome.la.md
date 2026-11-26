@@ -1,17 +1,17 @@
 ---
-id: pl.022.2781
-sigla: pl.22.on-the-glories-of-st-jerome
+id: pl.022.2781.la
+work: pl.022.2781
 title: "On the Glories of St. Jerome"
-work: "On the Glories of St. Jerome"
 creator: "Augustine of Hippo"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 22"
+authority-type: father
+edition: "PL 22"
 columns: "22"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2781.xml)"
 status: current
-anchors: "sigla.reference — {#pl.22.colN}"
+anchors: "migne-column — {#pl.22.colN}"
 ---
 
 # On the Glories of St. Jerome
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.22.colN}"
 **Author**: Augustine of Hippo  
 **Series**: PL 22  
 **Columns**: 22  
-
 [22] {#pl.22.22}
 De magnificentiis S. Hieronymi
 AUGUSTINI HIPPONENSIS EPISCOPI AD CYRILLUM JEROSOLYMITANUM EPISCOPUM, DE MAGNIFICENTIIS BEATI HIERONYMI.

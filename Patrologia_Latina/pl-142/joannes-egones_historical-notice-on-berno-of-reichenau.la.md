@@ -1,17 +1,17 @@
 ---
-id: pl.142.4495
-sigla: pl.142.historical-notice-on-berno-of-reichenau
+id: pl.142.4495.la
+work: pl.142.4495
 title: "Historical notice on Berno of Reichenau"
-work: "Historical notice on Berno of Reichenau"
 creator: "Joannes Egones"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 142"
+authority-type: father
+edition: "PL 142"
 columns: "142–1050A"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4495.xml)"
 status: current
-anchors: "sigla.reference — {#pl.142.colN}"
+anchors: "migne-column — {#pl.142.colN}"
 ---
 
 # Historical notice on Berno of Reichenau
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.142.colN}"
 **Author**: Joannes Egones  
 **Series**: PL 142  
 **Columns**: 142–1050A  
-
 [142] {#pl.142.142}
 Notitia historica
 NOTITIA HISTORICA.(Ex Joannis Egonis libro De viris illustribus Augiae Divitis, apud Bernardum Pezium, Thesaur. I, III, 687.)

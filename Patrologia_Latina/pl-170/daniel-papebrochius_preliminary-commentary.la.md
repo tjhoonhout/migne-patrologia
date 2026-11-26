@@ -1,17 +1,17 @@
 ---
-id: pl.170.7328
-sigla: pl.170.preliminary-commentary
+id: pl.170.7328.la
+work: pl.170.7328
 title: "Preliminary Commentary"
-work: "Preliminary Commentary"
 creator: "Daniel Papebrochius"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 170"
+authority-type: father
+edition: "PL 170"
 columns: "170"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7328.xml)"
 status: current
-anchors: "sigla.reference — {#pl.170.colN}"
+anchors: "migne-column — {#pl.170.colN}"
 ---
 
 # Preliminary Commentary
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.170.colN}"
 **Author**: Daniel Papebrochius  
 **Series**: PL 170  
 **Columns**: 170  
-
 [170] {#pl.170.170}
 Commentarius praevius
 AD VITAM SANCTI NORBERTI COMMENTARIUS PRAEVIUS AUCTORE DANIELE PAPEBROCHIO SOCIETATIS JESU( Acta sanctorum Bolland., Junii t. I, pag. 809)
@@ -152,5 +151,5 @@ Si gloriosum sibi esse putaverint plures Asiae populi, Colophonii, Chii, Salamin
 28. Hactenus scripseram et prelo paraveram, cum perillustris, dom. Jacobus baro Le Roy, editis marchionatus S. R. I. et Galio Brabantiae notitiis clarus, ad me detulit feliciter redemptum Chronicon Alberici monachi Trium Fontium, in eoque legendum exhibuit locum, etiam ab Andrea du Chesne inter probationes ad lib. VI Historiae genealogicae familiarum Guisnensis, Ardrensis, Gandavensis et Cociacensis, descriptum pag. 333, ubi initium ordinis explicatur, ad annum 1119, his verbis: « Ordo Praemonstratensis coepit hoc tempore, per virum mirabilem dominum Norbertum, cum natione Teutonicum. Et fundata est Ecclesia sub episcopo Bartholomaeo in dioecesi Laudensi [Laudunensi], et in praesentia viri nobilis Thomae de Cocy, et filii ejus Ingelranni. Habebat hic ordo trecentas quinquaginta abbatias. » Desinit scribere auctor iste, in iis quae saeculi sui sunt, fide dignissimus, anno 1241. Pergit deinde nobilium istorum, sub quibus fundata est domus illa, Praemonstratensis, antiquitatem genealogice explicare; quod nostri hoc loco instituti non est.
 
 
-[170] {#pl.170.170}
+[170] {#pl.170.170.2}
 Vide tom. VI Junii par. I, pag. 21, col. 2. Vide tom. VI Junii, part. I, p. 22, c. 1. Vide tom. VI, Junii, p. 1, pag. 22, col. 2. Egerat Vitriacus cap. 21 praecedenti de canonicis regularibus, cui hoc subjungit. Pagius lib. I, cap. 3, explicans textum Vitriaci, asserit horum « essentialem habitum esse tunicam laneam et niveam cum scapulari candido et laneo. » Idem cap. 4 ait hanc S. Augustini Regulam ipsis confirmasse summos pontifices Alexandrum Lucium, Urbanum, Clementem, Innocentium, Honorium, sui quemque nominis tertium, item Gregorium IX, Innocentium IV, Urbanum et Gregorium X, aliosque, quorum privilegia libro III idem Pagius profert, et privilegio 105 Gregorius X plurium decessorum exemplar allegat. Regulam praedictus Pagius cap. 4 libri primi exhibet, et sectionibus 19 exponit. Abstinentia a carnibus perpetua relaxata fuit a Pio papa II anno 1460, ac dein a Sixto IV, Alexandro VI. et Julio II. Consule caput 6 Pagii. Modificatum dein auctoritate eorumdem pontificum jejunium, et redactum ad Adventum Domini, Quinquagesimam, ferias sextas totius anni, Vigilias Deiparae Virginis et similes, docet Pagius cap. 7. Auctoritate Clementis VI usum vestium lanearum ad carnem, praelatorum arbitrio et dispensationi relictum, tradit Pagius cap. 8. Scilicet ut otium fugiatur, caeterum praeferri studia litterarum labori manuum palam est. Capitulum generale de annuali factum est triennale anno 1605, sub Francisco a Longoprato Praemonstrati abbate. Curiae sunt curtes, grangiae, villae seu praedia, in quibus, si duo vel plures presbyteri collocentur, appellantur prioratus. Fuerunt monasteria per XXX circarias seu provincias distributa, et haec indicat Pagius a p. 318, quae ibi videri possunt. Huc facit quod Miraeus, ad calcem Indicis monasteriorum, post Chronicon Praemonstratense inveniendi, ex ms. Steinfeldensi recitat, tanquam in coenobio Cellae superioris apud Herbipolim lectum: « Haec est summa claustrorum sive monasteriorum ordinis Praemonstratensis. Mille abbatiae, trecentae praepositurae, coenobia vero sanctimonialium sunt quingenta. Insuper in ordine praefato sunt sexdecim episcopatus: de his sunt septem archiepiscopi, et novem dioecesani episcopi. » Quam quidem summam ita credo collectam intra primum aut sesquiprimum saeculum ordinis; nam, teste eodem Miraeo, Slagae in Austria sic legitur parietibus aulae inscriptum: « Dinumerata sunt ubique terrarum hujus candidae familiae coenobia, ante annum millesimum ducentesimum, canonicorum quidem mille trecenta, sanctimonialium vero quingenta, exceptis prioratibus et aliis domibus minoribus. »

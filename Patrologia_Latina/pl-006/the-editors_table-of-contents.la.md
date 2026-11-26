@@ -1,17 +1,17 @@
 ---
-id: pl.006.4466
-sigla: pl.6.table-of-contents
+id: pl.006.4466.la
+work: pl.006.4466
 title: "Table of contents"
-work: "Table of contents"
 creator: "The Editors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 6"
+authority-type: father
+edition: "PL 6"
 columns: "6–1099"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4466.xml)"
 status: current
-anchors: "sigla.reference — {#pl.6.colN}"
+anchors: "migne-column — {#pl.6.colN}"
 ---
 
 # Table of contents
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.6.colN}"
 **Author**: The Editors  
 **Series**: PL 6  
 **Columns**: 6–1099  
-
 [6] {#pl.6.6}
 Syllabus rerum
 SYLLABUS RERUM QUAE IN HOC TOMO CONTINENTUR.

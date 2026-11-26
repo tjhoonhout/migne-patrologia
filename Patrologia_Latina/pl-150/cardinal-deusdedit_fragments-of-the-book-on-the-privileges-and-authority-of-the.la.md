@@ -1,17 +1,17 @@
 ---
-id: pl.150.3800
-sigla: pl.150.fragments-of-the-book-on-the-privileges-and-authority-of-the
+id: pl.150.3800.la
+work: pl.150.3800
 title: "Fragments of the book on the privileges and authority of the Roman Church"
-work: "Fragments of the book on the privileges and authority of the Roman Church"
 creator: "Cardinal Deusdedit"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 150"
+authority-type: father
+edition: "PL 150"
 columns: "150"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3800.xml)"
 status: current
-anchors: "sigla.reference — {#pl.150.colN}"
+anchors: "migne-column — {#pl.150.colN}"
 ---
 
 # Fragments of the book on the privileges and authority of the Roman Church
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.150.colN}"
 **Author**: Cardinal Deusdedit  
 **Series**: PL 150  
 **Columns**: 150  
-
 [150] {#pl.150.150}
 Fragmenta libri de privilegiis et auctoritate Ecclesiae Romanae
 FRAGMENTA LIBRI De privilegiis et auctoritate Ecclesiae Romanae statusque ecclesiastici, et adversus rerum ecclesiasticarum invasores, Simoniacos et schismaticos, Guibertinos et Henricianos.(BARON. Annal. ad an. 1059, n. 31; 1080, n. 31; 1081, n. 32.)
@@ -54,5 +53,5 @@ Hujus rei causa et Ecclesiae pene totius regni desolatae, et Christiana religio 
 Idem vero Guibertus, qui multo rectius papa demens quam Clemens dici debuit 1 , in oppidulo suo, quod Argentum dicitur, quasi ad sui munitionem celsa turri fabricata praestolatur Simoniacos angelos cum quibus volando, in puditissimas Stygias paludes corruat fractis cruribus, scilicet rebus suis, Deo nobis propitio, jam propemodum confractis, et ad nihilum redactis. Cui nemo apostolicam reverentiam sive obedientiam exhibuit praeter suum Neronem, et sceleratos complices ejus, vel qui se illi propter avaritiam, « quae est idolorum servitus, » vel perpetuo, vel ad tempus, pacto jurejurando vendidere: quorum plurimi, quibus perfidia claruerat, dum exsecranda sacrificia celebrat, ne interessent aufugiebant, scientes eumdem nulli Romanorum successisse pontificum, sed praescripto modo perjurum et invasorem ac Simoniacum, Henricum videlicet regem, domino Gregorio papae fuisse superindictum, etc.
 
 
-[150] {#pl.150.150}
+[150] {#pl.150.150.2}
 Eadem Leo Ostiensis lib. III, c. 69.

@@ -1,25 +1,24 @@
 ---
-id: pl.031.5472
-sigla: pl.31.dedication-letter
+id: pl.031.5472.la
+work: pl.031.5472
 title: "Dedication Letter"
-work: "Dedication Letter"
 creator: "Sigebert Havercamp"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 31"
-columns: "31–0637"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 31"
+columns: "31–637"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5472.xml)"
 status: current
-anchors: "sigla.reference — {#pl.31.colN}"
+anchors: "migne-column — {#pl.31.colN}"
 ---
 
 # Dedication Letter
 
 **Author**: Sigebert Havercamp  
 **Series**: PL 31  
-**Columns**: 31–0637  
-
+**Columns**: 31–637  
 [31] {#pl.31.31}
 Epistola dedicatoria
 EPISTOLA DEDICATORIA SIG. HAVERCAMPI.
@@ -31,6 +30,6 @@ Quare si extra belli pericula posito non insuave est certamina cernere ambigua, 
 Quae me imprimis causa impulit, excellentissime et generosissime vir, ut hujus tam utilis scriptoris novam editionem tuo lubens consecrem nomini. Nam, licet in omni scriptorum genere, quae paucae supersunt a negotioso munere, vacuas colloces horas, tamen saepe affirmantem audivi, in nullis majori cum voluptate ponere, quam in veteribus historicis. Itaque his, inter reliquos selectissimos ex omni studiorum voluptate libros, selecta cura congestos, merito prae caeteris tua splendet bibliotheca. Non tamen ut solo ornatu placeat, et laudatorum ad sese trahat oculos, sed ut domini et amicorum pateat usibus; his quidem varia de causa, illi, ut monita colligat et praecepta, in splendido quod gerit munere, veterum cum novis collatione facta, usui futura; optimi enim consultores mortui; praeterea, ut, ubi fessus a curis requiem captat animus, quaerat potissimum eam, non in inani aurium oculorumve voluptate, sed in solida praestantium exemplorum atque ingeniorum admiratione.
 
 
-[0637] {#pl.31.0637}
+[637] {#pl.31.637}
 Inter illos igitur, qui vivos docere solent, mortuos, Orosio nostro locum ut des rogo, jam a saeculo et quod excurrit, ab exteriori ornatu et typorum, qua hodie praestat veterum auctorum felicitas, nitore male habito, neque sedula satis cura ab residuis mendis purgato. Eum nos pro ingenii captu, et ductu vetustissimarum membranarum, a capite ad calcem, cum cura recensuimus, neque de externo habitu ut puderet, quantum a nobis fieri potuit, curavimus.
 Lugd. Bat. kalend. Decemb. 1737.

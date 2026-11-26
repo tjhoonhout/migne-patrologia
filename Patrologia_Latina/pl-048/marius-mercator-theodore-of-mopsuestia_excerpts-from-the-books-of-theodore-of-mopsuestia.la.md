@@ -1,17 +1,17 @@
 ---
-id: pl.048.6754
-sigla: pl.48.excerpts-from-the-books-of-theodore-of-mopsuestia
+id: pl.048.6754.la
+work: pl.048.6754
 title: "Excerpts from the books of Theodore of Mopsuestia"
-work: "Excerpts from the books of Theodore of Mopsuestia"
 creator: "Marius Mercator; Theodore of Mopsuestia"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 48"
+authority-type: father
+edition: "PL 48"
 columns: "48–1059B"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6754.xml)"
 status: current
-anchors: "sigla.reference — {#pl.48.colN}"
+anchors: "migne-column — {#pl.48.colN}"
 ---
 
 # Excerpts from the books of Theodore of Mopsuestia
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.48.colN}"
 **Author**: Marius Mercator; Theodore of Mopsuestia  
 **Series**: PL 48  
 **Columns**: 48–1059B  
-
 [48] {#pl.48.48}
 Excerpta ex libris Theodori Mopsuesteni
 I. THEODORUS MOPSUESTENUS.
@@ -55,7 +54,7 @@ EXPOSITIO PRAVAE FIDEI THEODORI.
 1. Qui nunc primum in ecclesiasticis erudiuntur dogmatibus liquido cognoscendis, aut ab haeretico errore converti decreverint ad veritatem, doceri eos oportet quoniam credimus in unum Deum Patrem sempiternum, non qui postmodum coeperit ut esset, sed qui ab aeterno sit sempiternus Deus; nec qui postea factus sit Pater, quoniam semper erat Deus, semper erat Pater.
 
 
-[1043B] {#pl.48.1043b}
+[1043B] {#pl.48.1043b.2}
 2. Credimus et in unum Filium Dei unigenitum, qui est de substantia vel essentia Patris, tamquam vere Filius, et ejusdem essentiae cum illo, cujus [ Gerb. cum eo, cujus; Baluz. in id quod est] est et creditur esse Filius.
 3. Et in Spiritum sanctum, qui sit de Dei substantia, vel essentia, non qui Filius sit; Deus autem essentia, tamquam qui sit illius essentiae cujus est Deus Pater, ex quo secundum essentiam est: Nos enim, inquit Scriptura, non spiritum mundi hujus accepimus, sed Spiritum, qui est ex Deo (I Cor. II, 12) ; ab omni eum creatura alienans, Deo vero conjungens et copulans, ex quo, vel de quo est secundum essentiam, speciali videlicet ratione, supra omnem omni modo creaturam, quae non secundum essentiam Dei, sed secundum quod factura est, causam habens, ex Deo esse putatur: quem neque Filium, neque per Filium existentiam accepisse putamus.
 
@@ -96,7 +95,7 @@ REFUTATIO THEODORIANI SYMBOLI A MERCATORE.
 3. Vis igitur hoc ex isto sensu conficere, quod sane tuo assuas capiti [ Corr. quod sane tuo scias capite dictum], natum jam Christum ex Virgine per Spiritum sanctum, adhaesisse, vel conjunctum esse, ut saepissime garris, Verbo Dei Deo, atque ex illius societate meritum et vocabulum conquisisse; vocabulo autem tantum, non natura, appellandum esse Filium Dei, et caetera habere privilegia, non genuina, sed per gratiam praestita; dissimulans quod scriptum est: Verbum caro factum est, et habitavit in nobis (Joan. I, 14) . Quod cum audis ab objicientibus tibi, calumniaris tamquam Deum in carnem versum esse sentientibus; quod absit, ut quis hoc, vel dementissimus, dicat et sentiat. Factus est enim homo, quod non erat, Filius Dei Deus Verbum, non deponens quod erat, sed manens Deus in Divinitatis, cum Patre et Spiritu sancto, substantia vel natura.
 
 
-[1046B] {#pl.48.1046b}
+[1046B] {#pl.48.1046b.2}
 4. Numquid enim anima, saltem hominis cujuslibet, mixta et connexa corpori amittit, vel immortalitatem naturae suae, vel quod invisibilis, quodque incorporea est? Non utique.
 5. Huic vanissimae atque inani calumniae opponenda etiam trium angelorum in Sodomorum eversione descendentium illa fidelissima et sacratissima historia, quae eos exceptos ab Abraham prius, et manducasse, et pedes lavisse designat (Genes. X, 1) . Num illi in assumptione illa corporum ex angelica versi et commutati esse substantia in corporum naturam dicendi sunt? Avertat hanc dementiam Deus, non utique, quia manentes in immortali atque incorporea sua natura et substantia, in corporibus constituti ad tempus, divinitus imperatum sibi officium impleverunt.
 
@@ -173,7 +172,7 @@ Leontius: Contra primam religionis Christianae informationem stat, et deificum s
 Quae vero symboli dogmata primam religionis Christianae fidem destruant, ostendunt satis laudati auctores. Nam cum trinitate personarum divinarum, incarnatione Verbi, et gratia Christi, fides maxime constet, alii tria circa trinitatem personarum divinarum arguunt; alii totidem circa incarnationem Verbi; tertium quoddam genus erroris de gratia Christi, seu fine ac effectu incarnationis deprehendimus in dissertatione postrema ad priorem partem Operum Mercatoris.
 
 
-[1050A] {#pl.48.1050a}
+[1050A] {#pl.48.1050a.2}
 Arguunt vulgo recentiores fere omnes verba quae numero 3 leguntur de Spiritu sancto, quem neque filium esse, neque per filium existentiam accepisse putamus. Quae verba Manuel Calecas trahere conatur in bonum sensum, quasi Spiritus sanctus dicatur, non perinde per Verbum, ac creata quaelibet alia, exstantiam accepisse; sed nihil admodum sua illa benigna, sive interpretatione, sive violentia, profecit.
 Arguunt alii, quorum nomen Facundus reticet, quod quarta in Trinitate persona induci videatur; cum enim dictum esset: Credimus in Deum Patrem, et in Dei Filium unigenitum, atque Spiritum sanctum, numero 5, fit sermo de Domino Jesu Christo, in quem sane credere nos oportet, tamquam ab aliis tribus diverso. Verum futilis est objectio.
 In libro qui Justiniani nomine vulgatus est, objicitur Sabellianismus auctori symboli, quasi jam non quartam subintroducat personam, sed tres alias in unicam contrahat. Objiciendi causam dedisse visa sunt haec numeri 4 verba: Confitemur autem Patrem in persona perfectum et Filium similiter, sanctum Spiritum itidem, etc. Ipsis enim allatis subjungit libri auctor: Oportet autem auditorem inspicere, quia in sanctae Trinitatis persona dicens, SIMILITER et ITIDEM, unam personam astruatur dicere trium nominum sanctae Trinitatis secundum Sabellii insaniam. Objectionem ejusmodi, ut non est procul dubio gravissima, facile Facundus depulit.
@@ -334,7 +333,7 @@ Itaque sicubi filium hunc, qui sumptus est, divina Scriptura commemorat, relatio
 13. 18 Hodie Jesus factus est immortalis; quando ad eum accessit Maria post resurrectionem, dicit ei: Noli me tangere; aestimabat enim illa ipsum Dominum esse qui fuerat; et nesciebat quia post resurrectionem perfectus fuerat factus.
 
 
-[48] {#pl.48.48}
+[48] {#pl.48.48.2}
 Infinita prope scripsit Theodorus, ut ex Facundo, Leontio, aliisque veteribus, et ipso etiam Theodoro discimus: ex tribus tamen Operibus excerpsit Mercator quae nunc exhibet, ex libris nimirum qui adversus Augustinum, libro Ad baptizatos, et libris qui de Incarnatione inscribuntur. De priori opere, quia pertinet ad rem Pelagianam, dictum est ad primam partem Operum Mercatoris: rursus tamen hic edendum visum est, ut series verborum Mercatoris apertius constaret. De secundo nihil admodum scitur; de postremo nunc agendum.--Hunc Baluzius titulum habet aliter exscriptum, scilicet: Ejusdem Theodori ex octavo sermone catacismi, folio septimo, subditque notas sequentes: « Ejusdem Theodori. Sequentia non exstant in editione Italica. Additus est autem titulus iste ex codice Vaticano, cum non habeatur in Bellovacensi. Et tamen Garnerius hunc titulum posuit tamquam exstaret in antiquis exemplaribus: Ejusdem Theodori ex alio quopiam libro adversus Dominum Jesum Christum et ejus incarnationem. Et mox annotat libros istos postremos inscripsisse Theodorum Περὶ ἐνανθρωπήσεως τοῦ Μονογενοῦς, sed quia in his verae incarnationis ratio non exponitur, sed evertitur, maluisse Mercatorem adversus Dominum et ejus incarnationem scribere. Istud vero verum non esse evincit verus titulus sequentis fragmenti erutus ex codice Vaticano. » -- « Catacismi. Sive catechismi, ut patet ex Facundo, qui lib. IX, cap. 3, primas lineas hujus fragmenti refert ex alia versione, et sumptas ait ex Libro ad baptizatos. At in collatione quarta concilii V constanter scribitur Ad baptizandos, non solum in editionibus, sed etiam in antiquis exemplaribus calamo exaratis, quod melius videtur. » [EDIT.]
 
 
@@ -353,7 +352,7 @@ Verum ergo non est, quod nonnulli aiunt apud Miraeum, id operis tribuendum esse 
 Neque etiam verum, quod eruditis quibusdam videtur, Theodorum Mopsuestenum episcopum a Theodoro Antiochenae Ecclesiae presbytero, cujus Gennadius Photiusque meminerunt, esse diversum. Certum enim est a Mopsuesteno conscriptos esse libros quos Antiocheno tribuunt Gennadius et Photius. Cur ergo, inquies, vocatur Antiochenae Ecclesiae presbyter? More consueto hujus temporis, quo inscribebatur libris gradus auctorum, in quo positi libros conscripserant.
 
 
-[1058B] {#pl.48.1058b}
+[1058B] {#pl.48.1058b.2}
 Ex his autem observatis colligo primum, scripsisse Theodorum libros de Incarnatione, non solum priusquam fieret episcopus, atque adeo ante annum 394, quo primum sedere coepit, scripsit enim presbyter, et 36 annos sedit; sed etiam ante annum 390, siquidem hunc codicem composuisse se testatur triginta annis antequam de Apollinario et ejus haeresi scriberet, quod opus elucubravit aliquot annis ante obitum: obiit vero ann. 428, ut tradit Theodoretus.
 
 
@@ -369,7 +368,7 @@ Facundus docet qui fuerit liber ille ex quo Mercator excerpsit quod ex Theodoro 
 Observandum porro Mercatorem vestigiis Theodori inhaerere; ut enim Theodorus idem agit hoc in libro quod in symbolo, ita et Mercator nunc id ipsum quod in refutatione symboli. Demonstrat scilicet a Theodoro duos introduci filios Dei, unum natura, qui aeternus; alterum adoptione, qui temporalis; atque ita Filium Virginis, seu Emmanuel, ac Christum esse purum reipsa hominem, sola σχέσει unitum Verbo, ut Deo sancti et prophetae. Callidius nihil ad dialecticam dici potuit. Tradunt enim artis illius magistri, non coalescere in numerum, nisi quae sunt ejusdem denominationis, nec ejusdem esse denominationis, nisi quae eodem modo eamdem formam habeant, quam Aristoteles vocatοὐσίαν κατὰ τούνομα . Quo ex principio Theodorus infert: ergo licet Verbum et homo non unianturκαθ ὑπόστασιν , sed σχέσει tantum; duo tamen filii, duoque domini dici non possunt: quoniam etsi filietatis ac denominationis formam eamdem habeant, non tamen eodem modo habent, Verbum siquidem natura, homo sola conjunctione: unde audita voce Filii Dei, omniumque domini, Verbum per se etκυρίως atque simpliciter intelligitur, homo κατά τι atqueὀμωνύμως .
 
 
-[1059A] {#pl.48.1059a}
+[1059A] {#pl.48.1059a.2}
 In V synodo haec περικοπή dicitur excerpta ex libro Theodori Ad baptizandos, Facundus scribit Ad baptizatos. Facundo favet ipsamet V synodus; nam 36 excerpto dicitur: Renatus alter factus est, non jam pars Adam mutabilis, etc., quae verba praeteriti sunt temporis, non futuri.
 
 

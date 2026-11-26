@@ -1,17 +1,17 @@
 ---
-id: pl.120.1362
-sigla: pl.120.index-of-things-and-words
+id: pl.120.1362.la
+work: pl.120.1362
 title: "Index of things and words"
-work: "Index of things and words"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 120"
+authority-type: father
+edition: "PL 120"
 columns: "120"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1362.xml)"
 status: current
-anchors: "sigla.reference — {#pl.120.colN}"
+anchors: "migne-column — {#pl.120.colN}"
 ---
 
 # Index of things and words
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.120.colN}"
 **Author**: Uncertain author  
 **Series**: PL 120  
 **Columns**: 120  
-
 [120] {#pl.120.120}
 Index rerum et verborum
 INDEX RERUM ET VERBORUM NOTABILIUM EXPOSITIONIS IN MATTH., IN PSAL. XLIV ET IN THRENOS. ( Revocatur Lector ad numeros crassiori charactere in textu expressos. )

@@ -1,17 +1,17 @@
 ---
-id: pl.155.5244
-sigla: pl.155.history-of-the-translation-of-st-augustine-of-the-english
+id: pl.155.5244.la
+work: pl.155.5244
 title: "History of the Translation of St. Augustine of the English"
-work: "History of the Translation of St. Augustine of the English"
 creator: "Goscelin of Canterbury"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 155"
+authority-type: father
+edition: "PL 155"
 columns: "155"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5244.xml)"
 status: current
-anchors: "sigla.reference — {#pl.155.colN}"
+anchors: "migne-column — {#pl.155.colN}"
 ---
 
 # History of the Translation of St. Augustine of the English
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.155.colN}"
 **Author**: Goscelin of Canterbury  
 **Series**: PL 155  
 **Columns**: 155  
-
 [155] {#pl.155.155}
 Historia translationis S. Augustini Anglorum
 HISTORIA TRANSLATIONIS S. AUGUSTINI EPISCOPI ANGLORUM APOSTOLI Aliorumque sanctorum qui in ipsius monasterio Cantuariensi quiescebant. AUCTORE GOCELINO EJUSDEM LOCI MONACHO AEQUALI.(MABILL. Acta SS. Bened., tom. IX.)
@@ -39,14 +38,14 @@ In arce sapientiae ad mensam coelestis philosophiae, ecclesiastice princeps, pri
 ### LIBER PRIMUS.
 
 
-[0016] {#pl.155.0016}
+[16] {#pl.155.16}
 LIBER PRIMUS.
 
 ### CAPUT I. Translationis hujus festum aliis SS. commune.
 CAPUT I. Translationis hujus festum aliis SS. commune.
 
 
-[0015A] {#pl.155.0015a}
+[15A] {#pl.155.15a}
 Post antiqua evangelici protoparentis anglorum Augustini solemnia coelo triumphata, quae nuper egimus laude festiva, nova nobis oritur gloria, nova laetitia, solemnitas nova. Ipsa est sua sanctorumque collegarum suorum translatio nova, quae post centum 1 fere lustra in nova ejus facta jam lucet Ecclesia, etc.
 
 ### CAP. II. Nova ecclesia amplior exstruitur.
@@ -56,21 +55,21 @@ Sublimatum augustius novae Augustini ecclesiae presbyterium totum illud cum ampl
 ### CAP. III. Illaesae inter ruinas SS. reliquiae.
 
 
-[0016A] {#pl.155.0016a}
+[16A] {#pl.155.16a}
 CAP. III. Illaesae inter ruinas SS. reliquiae.
 At vero ipsis primoribus, videlicet Augustino, Laurentio, Mellito, Justo, Honorio, Deusdedit in praedicta obrutione relictis, divina protectione quasi manum submittente, saxa et ligna pepercere, quibus durior humana obstinatio non pepercit. Nam ubi tantae moles lapidum, trabium tectorumque plumbatorum, quae sacrosancta corpora obruerant, sunt ablatae, omnes illae illorum sepulcrales aedificulae cum essent fractiles et lateritiae, sed et sculpturae et imagines angelicae cum Dominica majestate 5 super tumbam magnifici Augustini mirifice formatae, cunctis miracula Dei acclamantibus illaesae apparuere.
 
 ### CAP. IV.
 
 
-[0016B] {#pl.155.0016b}
+[16B] {#pl.155.16b}
 CAP. IV.
 Restabat interim paries australis, qua parte almus Augustinus, sacerque Deusdedit quiescebant; qui tandem multo ariete solutus, dum certo nutu sanctos oppressurus crederetur, protinus inaestimabili Dei virtute, quasi in saltum excutitur, et ad austrum contra impellentes totus integra soliditate prosternitur; quantumque vastus et cacuminatus erat, tantum spatii jacens occupabat. Vix evasissent securi impugnatores, nisi his superna clementia sanctorum meritis pepercisset. Tum vero ad tam evidens signum clamor laudisonus attollitur omnium. Nam qui superius dilectos obrutos servaverat, hic ne obrueretur, vetabat. Sic plerumque ipse sanctorum mirificator alios in mediis ignibus protegebat, ab aliis etiam ignes fugabat; istos per profundum maris sicco vestigio transtulit, alios super undas currere fecit.
 
 ### CAP. V. Sub dio relictae.
 
 
-[0016C] {#pl.155.0016c}
+[16C] {#pl.155.16c}
 CAP. V. Sub dio relictae.
 Jacuere tunc per novem hebdomadas illae coelestes exuviae sub dio ac si vulgaria funera expositae, et ad omnem impetum aeris ac sordium patuere. Adeo, proh dolor! terrestris dissimulabat indignitas, quibus angelos concives frequentasse credimus excubias. Certabat tamen fratrum devotio pro suo modulo defensacula speciali principi suo parare Augustino.
 
@@ -81,7 +80,7 @@ Composuere tugurium assiculis [ id est parvis asseribus], et unus aut duo pro ar
 ### CAP. VII. Ornamenta mire servantur
 
 
-[0017A] {#pl.155.0017a}
+[17A] {#pl.155.17a}
 CAP. VII. Ornamenta mire servantur
 Deinde candela oblata, candelabro negligenter affixa, super tumulum sancti linteis et palliis solemniter ornatum decidit, ibique trium pedum tractum signante favilla (aberant enim custodes) exarsit. Tandem superventum est, candela, ablata, favilla excussa, lintea et pallia prorsus intacta fulsere; quo miraculo omnes Deo gratias exsultanter reddidere.
 
@@ -89,34 +88,34 @@ Deinde candela oblata, candelabro negligenter affixa, super tumulum sancti linte
 CAP. VIII.-- Gundulfus ep. Roffensis translationem facit.
 
 
-[0017B] {#pl.155.0017b}
+[17B] {#pl.155.17b}
 Jam dies propositus gratissime illuxerat sacrae translationis. Adest venerabilis pontifex ecclesiae Roffensis Gundulfus, qui tunc archipraesulis defuncti 6 auctorali vice pollebat. Progreditur cum abbate et Patribus ac officialibus hymnidicis ad illud Sanctum sanctorum, ad illud Domini sacrarium ac propitiatorium. Jubet primum summi Augustini aperiri; nemo approximare praesumpsit, timor omnes absterrunt. Videres artifices tanquam reos sub judicibus et quaestoribus ac fulmine trepidantes. Viderant pridem egregium juvenem monasterii artificem celeri morte multatum, qui jussu abbatis primus hanc sacram porticum impulit; nec ille tam officiosus excusari potuit, quia praeceptori obedivit, quin poenam praesumptricis gratiae luerit, sed fidentissimus episcopus jam triduana abstinentia praelibata a fratribus, armatus fide, prece ac devotione, ultro ferramentum invadit, ictum in tumbae frontem dedit, suoque exemplo et hortatu reliquos in opus animavit.
 
 ### CAP. IX. Odor suavis e sepulcro S. Augustini.
 
 
-[0017C] {#pl.155.0017c}
+[17C] {#pl.155.17c}
 CAP. IX. Odor suavis e sepulcro S. Augustini.
 Primo praestantissimus artificum magister, templique spectabilis dictator Blitherus, expetita pontificis benedictione, trepide, lacrymose et prostratim accedit, altareque capitis summi Augustini ad pavimentum exhaurit. Ibi complanatum areae Parii marmoris candens saxum quadratum offendit. Quo paululum evecto, erumpens vapor nardifluus quaesitorem suum in ora reverberavit, et se adesse qui quaerebatur, sua suavitate pulsanti respondit. Intellexit vir prudens ultro oblatum, quem alto fossatu et laborioso quaesitu formidaverat vix inveniendum; stupensque et tremens lapidem reposuit, atque hoc mirificum thymiamaterium occlusit, perpendens sapienter non sui esse officii ulterius progredi. Cedit illico, testatus summisse quaesitum pignus adesse; nec tacebat interea jugis psalmodia. Protinus jussu abbatis fratrum manibus removetur praedictus lapis. Tum vero ingens spiritus suavissimorum aromatum velut a pectore et ore dormientis Augustini exsiliit, longeque ventilatus, omnes tam mira quam inexperta prius dulcedine replevit. Quoque magis haec balsamatica apotheca reserabatur, eo profusius odor coelestis jaculabatur. Continuo locus ob gloriam Patris et impetum populi cortinis ambitur, intusque a fidelibus domesticis desiderantissimus thesaurus perscrutatur.
 
 ### CAP. X. Aperitur tumulus.
 
 
-[0018A] {#pl.155.0018a}
+[18A] {#pl.155.18a}
 CAP. X. Aperitur tumulus.
 Jam patente ostio clara luminaria ingeruntur, et ecce Angliae Christianitatis institutor primicerius, tot saeculis absconditus, tam desideratus, tam magno quam insperato gaudio ostensus, post annos fere quingentos conspicitur. Sane tot tempestatibus bellorum, tanto diluvio paganorum, exterminio populorum, subversione urbium et ecclesiarum, mira Dei protectione Augustinianum vestibulum, ut arca Noe, semper manebat intactum. Unde et ubi, et sicut primitus ipse cum beatis collegis suis a die dormitionis est conditus, eodem loco et eodem modo immotissimus est inventus. Patebat forma et quantitas corporis, pietas et qualitas antiquae obsecutionis, primaeque tumulationis. Cernitur cum casula, alba, stola, baculo, sandaliis caeterisque pontificalibus instrumentis, ut putaretur adhuc carneae integritatis, nisi tactus probasset conditionem mortalitatis; quae tamen est ad augmentum gloriae immortalis. Omnium ergo votis speluncam illam inestimabilis pretii thesaurariam fratres idonei cum summo ingrediuntur tremore ac reverentia, cum prece et laude Davidica. Colligunt in scrinia linteata, et palliata illa aurea, ac gemmea pignora, compagine et harmonia corporali rite composita. Asserit etiam aliquis illorum veridica constantia se inter illum pulverem pigmentarium solidas adhuc carnes quingentarii depositi manu contigisse, et suppliciter fovisse: unde hic merito estimatur haec sacra gleba in custodia supernae gratiae, longiturna durasse incorruptione.
 
 ### CAP. XI. Fit magna solemnitas. S. Augustini corpus transfertur.
 
 
-[0018C] {#pl.155.0018c}
+[18C] {#pl.155.18c}
 CAP. XI. Fit magna solemnitas. S. Augustini corpus transfertur.
 Interea indicta a praesule summa et omni nitore laetitiae colenda festivitate, totum monasterium adornatur tanquam Paschali dignitate. Extemplo tantae novitatis fragrantiam procul odoratur turba remota, confluit urbs tota, inundat Cantia, undique concurrunt populorum examina. Gratulantur immensum Augustinum suum jam quasi de morte reductum, etc. Exportatur itaque cum omni ornatu et processu ac jubilo celebritatis ecclesiasticae, cum vocum ac cymbalorum modulatione, cum supernorum et infimorum socia congratulatione, atque cum hac altisona gloria, ante authenticum altare summorum apostolorum, velut depositum coeleste componitur, donec parato decenter thoro collocetur. Tanta vero gratiarum Christi charismata refundebantur in populum de tanti Patris dulcedine, ut velut incensum passim stillarent lacrymis laetitiae, quibus ille dies paternae praesentiae eo tenus inestimatus potuisset clarescere.
 
 ### CAP. XII. Aegri sanantur.
 
 
-[0019A] {#pl.155.0019a}
+[19A] {#pl.155.19a}
 CAP. XII. Aegri sanantur.
 Nec vacat interea a salute ille locus prioris quietis, ille lectulus prolixae dormitionis; calet magni incolae accubitu, sudat opifera balsama, et odore suo curat morbida: aegri, languidi, debiles, contracti veniunt vespere, et incolumes redeunt mane, etc.
 
@@ -127,63 +126,63 @@ Magna erant tunc de Augustini praesidio miracula corporalium sanitatum, sed majo
 ### CAP. XIV. Congaudent angeli.
 
 
-[0019B] {#pl.155.0019b}
+[19B] {#pl.155.19b}
 CAP. XIV. Congaudent angeli.
 Superna quoque agmina his solemniis congratulari sunt visa. Contigit haec celebrabilis translatio in Sabbato, cui sanctae Dei Genitricis Nativitas succedebat die tertio. In ipso Sabbato et subsequente nocte Dominica, pervigil suorum custos Augustinus cum pernoctantibus psalmicanis ante apostolicum altare praestolabatur apparatum requietionis suae. Est autem Cantiensis civis presbyter notissimus, probatae fidei ac veriloquii, qui tunc forte hospitatus Wintoniae ( Wincester ), in ipsa nocte Dominica circa lucem parabat domum redire. Ecce autem inter somnolentiam vel exstasim, ut ille jurejurando adstipulatur, vidit eminus coelum apertum super Augustinianum templum, scalamque flammeo fulgore radiantem ab ipsa superna janua usque in caput ejusdem ecclesiae, qua sanctus Domini accubabat, quasi columnam libratam, angelorumque chorum candidissimo ac splendidissimo habitu per illam descendentem usque in ipsam apostolicam aulam; totum vero monasterium quasi ingens globus flammivomum tantus fulgoris radius cum ipsa scalae extremitate involvebat, ut repercusso intuitu, quid intrinsecus, vel circa ea loca ageretur perpendere nequiret, etc.
 
 ### CAP. XV. Populorum oblationes.
 
 
-[0019D] {#pl.155.0019d}
+[19D] {#pl.155.19d}
 CAP. XV. Populorum oblationes.
 Deinde post illa Sabbati festa recentia, affulgente Dominica, alia Augustino festivitatis secundatur gloria, cum universa chorea iterum candidata et purpurata, cum praecipiti populorum fluvio et altisono laudum jubilo adornato solemnissime thalamo collocatur, ubi nunc a fronte et facie ecclesiae pervigil speculator, et custos domus, urbisque, et totius Angliae suae aurosa aedicula excubans, rite ab omnibus veneratur, atque ut omnium interventor adoratur. Quis vero tantam vidit oblationem in auro, argento, ceris et candelis, aliisque resellis fidelium? Miraculo erat omnibus tam insueta copia, non capiebant haec altaria, non sufficiebant colligentium certamina, noctes et dies non quiescebat offerentium turba, etc.
 
 ### CAP. XVI. Transferuntur et alii sancti.
 
 
-[0020A] {#pl.155.0020a}
+[20A] {#pl.155.20a}
 CAP. XVI. Transferuntur et alii sancti.
 Volebant tunc et beatos ejus consortes transferre, quatinus una ejusdem diei celebritas unius astringeret mentis collegas. Verum et ipso die et sequenti, quae erat, ut praedictum est, Nativitatis Matris Altissimi Verbigenae, in uno Augustino componendo manus dedere; nec suffecerant prorsus, intercurrente jugi plebium glomeratione, opus explere. Tertio demum die, id est tertia feria, vix aediculam et opertorium accubantis ducis confecere. Quarta tandem die, quae est quarta feria, quasi expeditis lacertis ad beatissimos contubernales et successores suos, Laurentium ac Mellitum 7 , ad ipsum principem devehendos accessere. Laurentius cum ipso duce Augustino primus venit, cum quo et diaboli aciem primus rupit, primusque ab ipso adhuc vivente ordinatus archipontifex, ut quondam sanctus Clemens summo Petro superstiti successit; Mellitum vero electissimum praecellentissimus Gregorius Augustino postmisit auxiliarium, in procinctu Christi strenue succenturiatum. De beato Laurentio dulce esset memoratu quomodo mortuum suscitaverit, super undas maris pedibus cucurrerit, igne de coelo evocato virtute Eliae impios conflagraverit; quomodo fontem aridis locis productum in perpetuum rivum effuderit, qua poena arceatur omnis feminarum accessus ab ecclesia, quae ejus apostolatui exstructa et consecrata est in Scottia; ut nuper regina Scottiae inclyta Margareta 8 , cum oblationibus aditum tentare ausa, subito sit percussa atque repulsa, sed clericorum prece restituta. Verum haec loci artitudine exclusus praetermitto, alibi Deo aspirante retexenda. Mellitissimi vero Melliti, archipraesulis a primitivo Augustino tertii, probatissima sanctitas in Historia fidelissimi Bedae, conflagrantem urbem Doroberniae semet ignibus opposito liberat, flammas retrorsum tempestate et turbine violentius propulsat, a cujus facie recidunt ventique rogique, pereuntque citius cum suo terrore. Hujus etiam primi pontificis et illuminatoris Lundoniae condignis meritis adscriptum legitur, quomodo inclytam ecclesiam Westmonasterii ( Westminster ) nocte Dominicae diei, qua dedicaturus erat in honore Principis apostolorum, ipse claviger arduum opus praevenerit, et per piscatorem transvectus Tamensem fluvium ( la Tamise ), omne officium et solemnia dedicationis ecclesiastico ordine exegerit; quod claris indiciis intueri fuit, atque in signum facti xenium pontifici insignem piscem miserit.
 
 ### CAP. XVII. Quo ordine disposita SS. corpora.
 
 
-[0020D] {#pl.155.0020d}
+[20D] {#pl.155.20d}
 CAP. XVII. Quo ordine disposita SS. corpora.
 Pium est etiam posteros audire, quod jam non est videre, qua hic sancti prius requieverint positione. Primus Augustinus suae porticus australe latus possidebat, et sacris vestigiis orientalem maceriam pulsabat; ab ejus laeva primus successor et lateralis Laurentius, ut praemonstratum est, simili spatio protendebatur, tantummodo remotus quantum loci altare beatissimi auctoris sui Gregorii, hinc inde utrumque adsciscens, occupabat. Cetera pars aquilonaris latitudinis a sinistra almi Laurentii Adrianum sanctum exceperat; virgo autem Christi Mildretha, unica patrum gemma, a boreali pariete australi Augustino concordi respondebat regione, quos supra translatos extulimus. Ejus vertici ut beati Augustini altare astabat; at capiti sacro Laurentii Mellitus ut proximus successor in producta ecclesiae area imminebat. Mellitus justifluum Justum secundum suam successionem sibi accommodat ad caput: a Justi vero dextera beatus Honorius successor Justi, a dextra Honorii sanctus et a Deo datus Deusdedit successionis suae ordine subjungebatur. Is nempe a capite summi Augustini ejusdem australis parietis thorum commeruit, quos tantum medium ostium, quo intrabatur discrevit. Sic tamen erant omnia illa angelorum Dei mausolea distincta, ut transitus haberetur inter singula.
 
 ### CAP. XVIII. Ignoti sancti tumulus. Appellatur Deonotus.
 
 
-[0021B] {#pl.155.0021b}
+[21B] {#pl.155.21b}
 CAP. XVIII. Ignoti sancti tumulus. Appellatur Deonotus.
 Igitur efferendo beati Laurentii corpore, dum pavimentum, quod coram Gregoriano altare inter ipsum et praeclarum Augustinum patebat, prius evellendum censeretur, quatinus a latere fracta tumba facilior exitus sancto pararetur, mirum dictu! ferramenta et ingenia omnium ridebat durities laterum. Sane haec tam solida structura prodebat thesaurum nostra latentem saecula. Sed quoniam labor omnia vincit, imo fides, quae in Deo persistit, sude ferri robustissima ab anteriori margine suffodiunt et impellunt. Tandem rebellis fortitudo crebris ictibus subjicitur; nec tamen munitissimus laterculorum textus solvitur. Verum, mirabile visu! quasi ligneum tabulatum conclavatum ad spatium amplae januae integer sustollitur. Dumque sic excrustato pavimento evulsa crates erigitur, sepulcralis cryptula, quae coram ipso, vel sub ipso altari latebat, evulso pariter lapillo violatur. Ita modico foramine facto, protinus ingens vapor inexpertae suavitatis ebulliens, non solum astantes ut vehemens flatus in faciem percussit, sed et totum claustrum monasterii ac fratres in eo residentes nova aromatum virtute perflavit. Ad tam insperatum miraculum dicebant astantes: « Quis iste est? » dicebant absentes: « Quid est hoc? » Ita hic omnibus ignotus persona et nomine, omnibus et praesentibus et absentibus innotuit meritorum charismate. Adeo enim erat omni nostro aevo jam abolitus, ut nihil minus quisquam animadverteret, quam quod sub illa pavimenti planitie aliquid praeter humum latitaret. Gratias Deo omnium bonorum largitori! pro noto patrono Laurentio, quem quaerebamus, ignotum consortem invenimus; crescitque duplicatum gaudium nostrum, dum utrumque habemus: verum hic uno dolore indignitas nostra tabescit, quod dum scimus quid sit quod habemus, quis sit nescimus, nisi quod illum de intimis Patris Augustini pignoribus fuisse, qui tali loco consepeliri meruerit autumamus. Nomen vero, quia antiquum perdidimus, novum et familiare sibi fideliter imposuimus, ut usque in diem revelationis vocetur nobis sanctus Deonotus. Sub eodem itaque Gregoriano altari, sacrosancta gleba sepulti ad ipsum orientalem parietem contiguum, sicuti Augustini et Laurentii porrigebatur, qui tanquam filius geminorum patrum aeque medius, velut utriusque alis fovebatur. Reserata ergo illa aromatum apotheca magis ac magis annitentes populos reficiebat divina fragrantia. Unde raptum pulvisculum quidam naribus applicuit, et paradisi amoenitatem aestimavit; quoque magis stupeas, cum statim pulverem reposuerit, manus ejus diutius inde fragravit. Quia itaque die illa propter impetum populi non poterant, ipsius Deonoti sacratissimam glebam plumbea theca susceptam mane, id est quinta feria, in novam ecclesiam transtulere, et post novum altare novae porticus memoratissimi papae Gregorii decenter reposuere. Habemus unum ex senioribus monasterii adeo notae probitatis, ut ejus assertioni non credere injuria sit. Testatur hic sibi postera nocte per soporem quasi hujus sancti faciem et formam praeclare conspectam, staturae proceritate et monachili schemate condignam, seque ita allocutam: « Gratias amicabiles habeo et mercedem perpetuam imprecor, aiebat, vestrae fraternae devotioni, pro diligentia et labore, quem pridie exhibuistis meo transferendo ac componendo corpori. At equidem non sum ille quem me esse censebatis. » Conferebant enim fratres inter se, hunc esse Rufinianum illum, quem beatus papa Gregorius quondam cum beatis Mellito ac Justo destinaverat in adjutorium Evangelii sacratissimo Augustino, aut aliquem ex illius sacro contubernio. « Nescitis, inquit, quis sim, nec adhuc scietis; scietis autem postea ad nutum supernae dispositionis.
 
 ### CAP. XIX. Transferuntur SS. Laurentius et Mellitus. Miles sanatur.
 
 
-[0022C] {#pl.155.0022c}
+[22C] {#pl.155.22c}
 CAP. XIX. Transferuntur SS. Laurentius et Mellitus. Miles sanatur.
 Isto igitur praeveniente vel, ut jucundius dicam, supplantante priorum Laurentii ac Melliti translationem, ad ipsos cum nostro stilo redeatur. Enucleantur tumbae illorum a latere, nec minus quam supra diximus, irruenti turbae cynnamoma et balsama sua effudere. Jamque paratus Laurentius dignum consortem Mellitum praestolatur. Compositis utrisque in adornatis digne loculis, prior effertur, alter subsequitur: procedente candida concione gloriosus in sanctis suis Dominus altisone glorificatur. Jam Laurentius ostium novae ecclesiae intraverat, Mellitus exterius imminebat, ibi pium ac celebrandum Dei miraculum ad intellectum bonum populos animavit. Aderat quidam miles, cujus oculum dextrum carbunculus, quod malum Franci per antiphrasim Bonum-malannum vocant, adeo possederat, ut non modo de visu, sed et de vita periclitaretur. Ipse orbis, ipsa supercilia, nasusque spatium suum a tumore excesserant, tota facies largius extuberabat. Instabat, impingebat, anhelabat, ut ad unum remedium suum Augustinum pertingeret; sed turba, sicut in Evangelio caeco, clamanti obstabat, et confertissima acie reprimendo accessum vetabat: sed vicit, ut assolet, perseverantia, vicit ut potuit, et salutem violentia rapuit. Itaque impellens et irrumpens densatos cuneos elatum brachium protendit, ac desuper nitens extremam partem vectis, quo beati Melliti feretrum portabatur, summis digitis contigit; ipsumque tactum quasi collyrium, quasi emplastrum, quasi optimum unguentum morbido oculo infricuit, simulque, « O sancte Augustine, subveni, » proclamavit. O Dei potentiam! o sanctorum gratiam! o hominis confidentiam! cum illius mali tyrannis aliqua laesione irritata magis minetur exitium, statim ad sacrum tactum ut incantatus anguis crepuit, sanies pestifera defluxit, visus et vultus detumuit, omnemque dolorem subita salus et lux tenebras profligavit, etc.
 
 ### CAP. XX. Caeca illuminatur.
 
 
-[0023B] {#pl.155.0023b}
+[23B] {#pl.155.23b}
 CAP. XX. Caeca illuminatur.
 Interea depositis sanctis ante altare praesidis Augustini, agitur de ipsis missa celeberrima, ut decebat sanctos sacerdotes Domini, in qua habito sermone ad populum, illorum praeclara exponuntur merita. Unde fide illuminata anus quaedam, quae intererat, diu carens luce mundana, dum fideliter clementissimos patres interpellat, reseratis extemplo luminibus, clare diem captat, etc. Post missas adjunguntur Augustino digni consacerdotes, prior Laurentius a dextris, secundus Mellitus a sinistris.
 
 ### CAP. XXI. Transferuntur caeteri, Deusdedit, Justus, Honorius, Nothelmus.
 
 
-[0023C] {#pl.155.0023c}
+[23C] {#pl.155.23c}
 CAP. XXI. Transferuntur caeteri, Deusdedit, Justus, Honorius, Nothelmus.
 His ita in quinta feria compositis, sextam feriam nanciscuntur reliquis sanctis Justo, Honorio ac Deusdedit 9 afferendis. Sed nimirum divina dispensatio Sabbatum his itendit, quae dies translationis Augustini jam erat octava, quatinus istorum sanctorum amplius innovaretur gratia, et omnibus per suos dies translatis consecraretur festiva, omnesque conjungeret ac solemnizaret pariter haec una dies ut charitas una. Ipsa ergo sexta feria itum est ad praenominatos sanctos, quasi facillime ac celerrime adducendos; acceditur ad sacratissimum Deusdedit, qui, ut praenotatum est, australem parietem post Augustinum possedit. Incredibile sed verum dicemus. Totum illum diem, totam sequentem noctem in frangendo vel reserando ipsius mausoleo attritis viribus consumpserunt, mane tandem Sabbati anhelo sudore cryptulam ejus perruperunt. Deinde cryptae beati Justi usque ad horam primam attentius insudarunt, et vix eam tandem reserarunt. Postremo sancti Honorii, qui horum medius accubabat, pertusa in latere crypta sancto egressum dabat. Hic ergo interroga vitam almiflui Deusdedit, mira odoramentorum suavium gratia de ejus erumpens tumba enarrabit. Sciscitare quis sit Justus, exponet tibi coelestium aromatum domus: Honorii quoque virtutes et merita uberrima loquitur apothecae suae fragrantia. Omnium ergo horum patriarcharum unica paterni affectus viscera, et pectora una proclamat divinarum nardorum praerogativa. Translata sunt itaque haec tria coram summa Trinitate radiantia candelabra in hac die Augustini octava, quod ad hoc, ut credimus, superna distulit ac retardavit benevolentia, quatinus, uti praetulimus, amplius consecretur et solemnizetur in tot hierarchis haec eadem dies octava, totaque septimana festive exacta, octava reddatur prima: jamque mysterium resurrectionis in his sanctis operetur, quae post septena volumina saeculi, octava interminabilis nascetur. Nec ab his separamus beatae memoriae archipraesulem et consortem suum Nothelmum, intra altare sancti Gregorii inter eos ante reconditum, et nunc secundo cum eis translatum, quem auctorem et indicem historiae Anglorum scriptor Beda praeconatur 10 . Ducebat hos duces suos ut priores solemnissima processio et canora laudatio; ipsisque coram altare praesidis Augustini, donec suis sedibus inthronizarentur, missa festiva celebratur.
 
 ### CAP. XXII-XXIII
 
 
-[0024B] {#pl.155.0024b}
+[24B] {#pl.155.24b}
 CAP. XXII-XXIII
 Hac etiam die irradiata claris miraculis favere superna benignitas dignata est sanctis suis, etc.
 
@@ -191,289 +190,289 @@ Hac etiam die irradiata claris miraculis favere superna benignitas dignata est s
 CAP. XXIV. Nova reliquiarum dispositio.
 
 
-[0024C] {#pl.155.0024c}
+[24C] {#pl.155.24c}
 Nunc autem hi senatores nostri et Patres conscripti pariter ut primitus compositi requiescunt, sicut unus spiritus, una fides, una charitas, una religio et gratia erat in eis. Majordomus Augustinus frontem et principalem ecclesiae porticum possidet cum primo successore laureato Laurentio, sibi proximo a laeva, et mellifluo Mellito, successore secundo, apposito a dextra. Ipse principale caput suaviter reclinat assito altari sanctae Trinitatis. Post Laurentium justissimus Justus et Dei dato assumptus Deusdedit subjuncti a sinistris honorificentissimo Honorio, et theorito Theodoro respondent a dextris. Hi sunt septem oculi Domini, per quos nos propitius respicit. Hi septem stellae in dextera ejus, et septem candelabra aurea coram se lucentia, quibus septiformi gratia Spiritus sui septempliciter Ecclesiam suam illuminat. Horum exterioris alae, borealis Mildreda et australis Adrianus proprias tenent porticus, et altaria ad capita ut Augustinus. Mildreda altari praenitet sanctorum Innocentum, quos omnes virginali fovet gremio, et cum eis cytharizat et cantat canticum novum Sponso suo et Agno, illum quocumque ierit pariter sequendo. Adrianus Protomartyris Stephani, nec non Laurentii ac Vincentii martyrum tenens altarium, martyriali vita martyrum testatur consortium. Item e regione boreali suum quique in meridiem salutant successorem, Laurentius Mellitum, Justus Honorium, Deusdedit Theodorum, Mildreda cum temporali thalamo patrem Adrianum, omnesque praesidem efferunt Augustinum.
 
 ### CAP. XXV. Justi elogium. Epistola Bonifacii papae S. Justo scripta.
 
 
-[0025A] {#pl.155.0025a}
+[25A] {#pl.155.25a}
 CAP. XXV. Justi elogium. Epistola Bonifacii papae S. Justo scripta.
 Sed quia horum tres altissimae Trinitatis confessores, Justus, Honorius ac Deusdedit hanc hodiernam Augustini octavam, sua propria translatione vindicant primam; illorum dissimulare dignitatem, aestimamus injuriam. Sane quia Beda Venerabilis in multiplici historia sua minus horum declaravit miracula, non ideo a fide nostra obliterari debent tantorum merita; an non sufficere tarditati duritiae nostrae potuit, quod Augustinum cum ipsis suis sociis apostolicam vitam et virtutes cum innumerabilibus signis imitari, atque pro ipsa quam praedicabant fide mori paratos descripsit? Parvaene sanctitatis testimonium aestimandum est, inter alia praeconia, quod sacratissimus papa Bonifacius, a praecipuo Gregorio quartus 11 , beatum Justum apostolicis litteris collaudet, ejusque meritis ac coelorum praemiis gentium conversionem adscribat, quod ipsa Epistola partim annotata gratius clarebit. « Dilectissimo fratri Justo, Bonifacius. Quam devote, quamque etiam vigilanter pro Christi Evangelio elaboraverit vestra fraternitas, non solum Epistolae directae a vobis tenor, imo inducta desuper operi vestro perfectio indicavit, » etc. Integra habetur apud Bedam lib. II Hist., cap. 8.
 
 ### CAP. XXVI. Honorii elogium.
 
 
-[0025C] {#pl.155.0025c}
+[25C] {#pl.155.25c}
 CAP. XXVI. Honorii elogium.
 Honorium nihilominus sanctissimum Justi successorem ( anno 634) ab Augustino primario quintum, beati papae Honorii successoris praescripti Bonifacii apostolicae litterae ut fortissimum Christi agonistam victoriosa corona triumphant. Pulchre vero et grata divinae gratiae consonantia, uno tempore eadem sanctitate atque eodem nomine iste isti occurrit, ut Romanus orbis suum habeat Honorium, orbisque Anglicus pariter suum. Pulchre, inquam, ille huic univoca praerogativa hoc unanime dilectionis mittit exenium. « Dilectissimo fratri Honorio, Honorius. Inter plurima quae Redemptoris nostri misericordia suis famulis dignatur bonorum munera praerogare, illud etiam clementer collata suae pietatis munificentia tribuit, quoties per fraternos affectus unanimem dilectionem quadam contemplatione alternis aspectibus repraesentat, » etc. Integram exhibet Beda lib. II, cap. 18. Nec illud parvae gloriae [ejus] praeconium est, quod per sanctum Felicem 12 a se ordinatum Orientalium Anglorum praesulem, illam quoque ad Christum converterit gentem. De cujus nuperrima revelatione parum quid sed magnum fidei monumentum hic inserimus. Derogabat quidam aemulus huic sancto, praeferens illi quemdam saecularis opulentiae episcopum, qui Ecclesiam Dei multis opibus et ornatibus exstruxerit, cum istum tale aliquid utilitatis in vita sua fecisse nullum vestigium sit. Quod ubi ejus loci alumnus prior nuntiatum aegre ferret, nocte subsecuta cuidam seniori aetate et moribus venerabili quidam honorificentissimus in visu adstitit, ita praeclare, ut recolat adhuc cujus formae illum assimilare potuerit, attonitoque de tam spectabili et magnifica persona sic ait: « Quare ille talis hesterno sanctum domini Honorium abusiva lacerare voluit detractione, in pontificis laudati praelatione? Cur his relatis, prior ex sancto Evangelio non respondit, quia omnibus aurosis et copiosis largitionibus divitum plus duae minutae valuerunt pauperculae apud Judicem justum? »
 
 ### CAP. XXVII. Deusdedit, etc. a Beda laudati.
 
 
-[0026B] {#pl.155.0026b}
+[26B] {#pl.155.26b}
 CAP. XXVII. Deusdedit, etc. a Beda laudati.
 Beatum quoque Deusdedit 13 sanctitate adjungimus consimili, qui beati Augustini apostolatui sextus subjungi, et eidem tam proxime meruit consepeliri. Hi sunt ergo omnes viri misericordiae, quorum justitiae oblivionem non acceperunt: quia enim praetatus historiographus (Beda) singulorum gesta describere nimium aestimavit, in fine omnium merita sic conclusit: De his omnibus recte et veraciter dici potest, quia corpora eorum in pace sepulta sunt, et nomina eorum vivunt in generationes et generationes. De caeteris vero, id est, regibus, praesulibus, abbatibus, aliisque sanctis translatis nunc est subsedendum; de quibus jam alibi dictum est, vel suo tempore dicendum, cum parato templo thorum perceperint destinatum.
 
 ### CAP. XXVIII. Odor suavis ex S. Melliti tumba.
 
 
-[0026C] {#pl.155.0026c}
+[26C] {#pl.155.26c}
 CAP. XXVIII. Odor suavis ex S. Melliti tumba.
 Post hoc ergo Sabbatum, cum in subsequente Dominica tapetia, quae fracta et exhausta sanctorum corporibus monumenta tegebant, pluvia et lutum sordidaret, custos illorum venerabilis haerebat animo utrum auferre tentaret, an in ipsorum obsequio, qui meliora reddere possent corrumpi sineret; rursumque recogitabat quod illorum gloria ornamentorum ecclesiae detrimenta non ambiret. Tandem accedens trepide cum incensu psalmodiae ad beati Melliti similiter perruptam et evacuatam cryptulam pallium ab apertura paululum seduxit; et ecce expertus pridie vigor coelestium odoramentorum ver nantissime hunc repercussit. Ille perculsus prodigio: « Quid est, inquit, Domine Deus, quid est hoc? Unde spirat gratia? An quatriduo vacua tumba adhuc sudat etiam absentia balsama? » Talia secum senior ille stupido corde volutans, reposuit tegmina nardifluo foramini, ardens cujus esset haec gratia certius experiri. Illico obtrusus odor velut exclusus lucis radius evanuit. Rursus ille detexit, rursus facta via effusus odor redolevit, etc
 
 ### CAP. XXIX. Item ex S. Augustini tumba.
 
 
-[0027A] {#pl.155.0027a}
+[27A] {#pl.155.27a}
 CAP. XXIX. Item ex S. Augustini tumba.
 Secunda dehinc feria, patente spatio, structura navis ecclesiae procedit; fundatur columna spatiosa in aquilonari serie, ipso loco unde opulentissimus thesaurus Augustini corporis assumptus est. Cujus tumbae vel cryptulae sacratos laterculos alvo capaci pro sacris pignoribus illa complectitur. Substrati vero pavimenti, cui beatissima gleba incubuit, lateres puniceos, nitidos, plano tabulatu contextos, et crocea nardo fumantes certatim excrustantur, et in altari novae porticus beati Gregorii supra memorato reconduntur. Sub his lateribus inventa est terra mundissima semipedis spissitudine fundamento, quod de pariete veteri Augustinianae porticus praeeminebat superjecta; haec quoque terra penetrante lateres Augustini odore, mirifica fragrabat suavitate. Quam ad praedicti fundamenti silices exhaustam per sacrata busta Laurentii, Melliti ac Justi, quae ecclesiasticae structurae persecutionem evaserant, distribuendam ac servandam censuerunt. Ne vero posteri nostri, hi qui fuerint filii dilectionis tanti patris, se nescire doleant hactenus descriptum ejus antiqui monumenti locum; notet qui voluerit hanc columnam, quam paulo ante designavimus, ejus continere lateritiam tumbam, numeretque et sciat ab illa, quae turri orientali arcuatur, tertiam. Quid enim piis haeredibus non videbitur dulce de tanto progenitore dinoscere? Quid vero non sit triste ejus gratiae ignorare? Verum de illis balsamaticis lateribus praescriptus senior fidelissimus, qui se hujus gratiae innotesci repellit, unum clanculo subduxit, ne dicam, furtim subripuit. Laudabilis haec culpa, quam fides adornat, charitas justificat: quia ille languentium remedio pio sacrilegio hoc prospiciebat. Nam divino instinctu haec sacra eum reservasse consequentia miraculorum probat.
 
 ### CAP. XXX, XXXI, XXXII. Miracula.
 
 
-[0027C] {#pl.155.0027c}
+[27C] {#pl.155.27c}
 CAP. XXX, XXXI, XXXII. Miracula.
 Orientalium Saxonum provincia illustrem virum Francigenam novit incolam, cujus uxor diutino languore jam desperabat salutem et vitam: revelatum illi tandem in somnis est, quatinus propere ad sanctum Augustinum Cantuariae mitteret, et laterem, qui ipsius salutifero corpori subjacuerat, aqua ablui expetat; quae inde bibens de Augustini virtute confidat, quia indubitatae sospitatis remedium percipiat. Quod factum est. Capp. 2 seqq. alia quoque miracula narrantur.
 
 ### CAP. XXXIII. Pulvis et lateres ex tumulo S. Augustini pro reliquiis.
 
 
-[0028A] {#pl.155.0028a}
+[28A] {#pl.155.28a}
 CAP. XXXIII. Pulvis et lateres ex tumulo S. Augustini pro reliquiis.
 Reliquias de pretioso Augustini corpore plurimi imploravere: sed nemo (tanta tamque pia est paterni thesauri servandi avaritia) vel unum capillum inde potuit obtinere. Verum de praescripto latere data beneficia adhuc loqui nos cogunt miracula, cujus servator supra memoratus dum hospitatus coenobio Ramesensi 14 sermocinaretur de virtutibus ipsius praestantissimi patroni, narrabat etiam ipsos thuriferos lateres, quibus incubuerat sepultus, sanitatum charismate redundare. Rogatus ergo a fratribus inde reliquias sub conditione celebrandae perpetuo translationis suae, adduxit secum fratrem ex illo contubernio idoneum, praemittensque eum cum signo ad condignum seniorem, dictum Elfwinum, hujus fidei amicissimum apud sanctum Augustinum, ipse opperiebatur ejus reditum ad Bertingam, provide scilicet dissimulans, ne quis de ipso sacro arcano praesentisceret aliquid abducendum. Ille particulam pulveris, quem de sepulcrali crypta sancti Augustini exhauserat, et duo laterum fragmina, quibus sanctus indormierat, praefato fratri remittit in bustula, qui Bertingensi 15 et Ramesensi ecclesiae aeque divideret utriusque gratiae xenia. Susceptor itaque horum sacrorum, ut fui metuens deprehendi, aut ut thesaurifer depraedari, ocius de sancto Augustino ad Christi 16 ecclesiam se rapuit, ibique consueta benignitate fratrum susceptus, nocte illa cum ipsis requievit. Mantica ejus servatrix sacri mysterii foris cum famulis remansit: famuli autem insolescentes, et tantae virtutis praesentiam vel reverentiam ignorantes, ea nocte tanto terrore et horripilatione exagitantur, quantum nunquam in vita perpessi sunt, ut jam interituros, aut in amentiam transituros crederent, cum cur, aut unde haec formido esset, aut quid portenderet prorsus nescirent. Ipsum quoque fratrem vox divina increpuit per soporem: « Quare, inquit, frater, creditum tibi pignus tam negligenter exposuisti? » Sequenti nihilominus nocte ipso in Roffensi ecclesia ( Rochester ) hospitato, rursus mantica sacrorum thesauraria cum famulis relicta, iterum brutos animos divinarum rerum indociles anterior pavor reverberavit, et plurimum noctis ut vecordes occupavit. Tertia die in Bertingam ad Augustinianum monachum Augustiniana pignora exhibuit, quae ille laetissime excipiens, nocte imminente secum servavit.
 
 ### CAP. XXXIV. Monachi visio, et abbatissae.
 
 
-[0028D] {#pl.155.0028d}
+[28D] {#pl.155.28d}
 CAP. XXXIV. Monachi visio, et abbatissae.
 Ipsa nocte hic sacrorum aerarius magnis visionum agitur mysteriis, etc. Ut ergo diluculum hausit, illas pulvereas sed mirificas reliquias ecclesiae intulit, ipsique Deo amabili Animae abbatissae, quam ob gratiosam sinceritatem Charam-gratiam patres appellavere, rem omnem visionis et prodigiorum exposuit ordine. Illa dum ejus miratur relationem, amplius admirando propriam sic ingreditur eodem fere tempore declaratam exponere visionem, etc.
 
 ### CAP. XXXV.
 
 
-[0029A] {#pl.155.0029a}
+[29A] {#pl.155.29a}
 CAP. XXXV.
 Ornatis itaque sacerdotibus et clericis, nec non sororia processione festive induta, excipitur sua medietas sacrati lateris, et pigmentati pulveris a devotissima ecclesia cum laude dulcimoda, altera medietate alteri ecclesiae, quam praemonstravimus, reservata. Colligitur hoc pretium pompose decorato scrinio, circumfertur claustro a sacerdotibus in benedictionem cum jubilo, comitatur paternis laudibus virginalis concio. Agitur in beata Augustini memoria missa solemnissima, modulante angelica camina, et superante aerea organa virginum melodia. Tanto adeo decertant triumpho, ac si Augustinum tenuissent corpore solido; missam personat Augustinensis monachus, servator et distributor suorum sacrorum fidissimus. Hic ergo, sacra praefatione finita cum angelico hymno summae Trinitati sacrato, grande apparuit prodigium, nostroque saeculo tam obstupescendum quam insuetum.
 
 ### CAP. XXXVI. Apparet ipse Augustinus.
 
 
-[0029B] {#pl.155.0029b}
+[29B] {#pl.155.29b}
 CAP. XXXVI. Apparet ipse Augustinus.
 Soror aevo maturior, quae administrabat altari, dum adstat psalmis et orationibus intenta, aspicit palam praesignatum sacerdotem, sicut dominicis sacramentis conficiendis assistebat, etc. Eadem ergo solemnitate processionis, modulorumque et ornatuum, atque missarum, suscepta est altera medietas saepefati lateris et pulveris quae obvenit Ramesensi monasterio: et ita celebrari in perpetuum translationem dignissimi patris Augustini promissum et confirmatum est sicut in Bertinga.
 
 ### CAP. XXXVII. Translationis festum.
 
 
-[0030A] {#pl.155.0030a}
+[30A] {#pl.155.30a}
 CAP. XXXVII. Translationis festum.
 Hanc itaque semper recolendam sanctorum translationem festivam, annus incarnati Salvatoris millesimus nonagesimus primus, octavo Idus Septembris nostro aevo gratissime consecravit, quo juniorem Willelmum regem Anglia, et Widonem abbatem hujus festi latorem Augustinia habuit, cui Roffensis praesul Gundulfus memorabilis pro archiepiscopo amabiliter obsecundavit. Ipso quoque abbate volente, placuit praestantissimo archipraesuli Anselmo caeterisque pontificibus, haberi in perpetuum hanc octavam praecipuam ac celeberrimam pro prima, quatenus tam Augustino duci quam caeteris collegis suis, Romanae scilicet Ecclesiae alumnis et legatis, atque Angliarum principibus, ipsorumque successoribus in commune omnibus consecretur; in qua omnium facta translatio, ut jam supra memoratum est, comprobatur. Sequuntur miracula ad finem hujus libri, quae omisimus.
 
 ### LIBER SECUNDUS.
 
 
-[0030B] {#pl.155.0030b}
+[30B] {#pl.155.30b}
 LIBER SECUNDUS.
 
 
-[0029] {#pl.155.0029}
+[29] {#pl.155.29}
 Primitivus noster Augustinus, cum posterius translatus sit cum suis lateralibus, prima narrationis serie anticipatur: caeteri hujus amici ante ipsum translati post ipsum recensentur. Ordo praeposterus, sed necessario commutatus. Quare? Quia et cui potissimum haec solemnitas praescribitur primatus debetur, et esurientibus paternas dapes citius medetur, ne longo suspendio diuturnae ambagis, antequam ad triclinium perveniatur, aeger exspectator exanimetur. Nunc ergo quia grata occasio renovati templi hunc nobis in assumpto Augustino caeterisque primatibus peperit triumphum, congruum videtur a superioribus patribus id ipsum parturientibus textum secundare, et, intercurrentibus miraculis, gratiam tam ipsorum quam nostrorum dierum celebrare. Sic ambitus causarum [pensabit] moras colligendorum de pratis Elysiis florum, [et] diversas translationes praecedentium sanctorum ad Augustini jam translati referemus sacrarium.
 
 ### CAP I. Almerus abbas S. Augustini. Item Elfstanus.
 
 
-[0029D] {#pl.155.0029d}
+[29D] {#pl.155.29d}
 CAP I. Almerus abbas S. Augustini. Item Elfstanus.
 Primo igitur Augustinensis abbas Almerus 17 , quasi quodam voto et praesagio futurae translationis, arcus et columnas super sanctorum corpora Romana elegantia sollemniter aedificatos abstulit, quantumque audebat, viam exsurgendi illis paravit: de ipsis vero columnis et arcubus monasterii sui claustrum exornavit. Hinc de abbate in pontificem mire renitens assumptus est Scirebourne, Elfstano condigno, qui beatissimam Mildredam ad suum Augustinum transtulit, succedente. Verum ipse judicio Dei misericordiae, verberantis quos diligit, caecitate percussus, episcopatum tam voluntarie deserens, quam invite susceperat, ad paternum Augustini sinum rediit, et in cella infirmorum degens, otium suum in psalmodiis et orationibus exercuit. Nec praetermittenda est hic admirabilis super eo visio. Jacebat ejus minister vir honorabilis in ecclesia sancti Mauritii, adhaerente ipsi cellulae infirmorum: vidit quadam nocte ut accubabat, plene vigilans, duas personas venerabiles episcopum de eadem cella, in qua quiescebat, hinc inde in ipsam Thebaeorum martyrum basilicam adducentes, ibique illum sibi medium familiariter assidentes, multamque cum eo sermocinationem, quam ille contemplator palam audire, etc.
 
 ### CAP. II. Henricus imp. desiderat reliquias S. Augustini.
 
 
-[0031A] {#pl.155.0031a}
+[31A] {#pl.155.31a}
 CAP. II. Henricus imp. desiderat reliquias S. Augustini.
 Praestantissimus autem abbas Aelstanus Romam proficiscens, a praecellentissimo imperatore Henrico ob gratiam famosissimi patris Augustini magnifice suscipitur 18 , ubi cum de tanto hierarcha sermones solemnizarent, exclamat imperator: « O si vel minimum articulum, vel aliquem capillum, vel tandem extremum pulvisculum de tanto thesauro nancisci mererer, quantis rerum pretiis id emptum vellem! quod inaestimabilis splendoris bravium! quantum Anglia adeptum gaudet, tantum Roma ademptum fleret, nisi fides utrobique eum adesse, et ubique prodesse de regno superno crederet. » Haec dicens piissimus princeps insistebat magnopere venerando abbati, quatenus illud tam preciosum decus Romani imperii, ac generis humani jam transferret, sibique aliquid tam sacrorum pignorum conferret: quod si obtineret, quidquid vellet in terris, vinetis, auro et argento sublimiter impetraret; insuper ipse tanti thesauri scrinium auro purissimo pretiosissimisque gemmis augustaliter ambiret. Sed abbas, quamvis eum accessum ad paternum aspectum, quem nostra dies meruit, cunctis opibus terrae praeponderaret, tamen pro cunctis opibus rerum, nec suo, nec imperatoris desiderio obsequi auderet. Regressus domum, dum post monasterii sui provectum strenuissime actum quadriennio ante obitum langueret, egregium sui gregis arietem Vultricum 19 , saeculari et ecclesiastica ac litterali eruditione praeclarum, abbatem sibi ad apostolicum sancti Petri altare, antiqua videlicet Romani privilegii ac libertatis consuetudine, apostolica auctoritate primitus firmata, ordinari fecit.
 
 ### CAP. III. De Vulfrico abbate.
 
 
-[0031C] {#pl.155.0031c}
+[31C] {#pl.155.31c}
 CAP. III. De Vulfrico abbate.
 At Vulfricus, qui in dilatatione reipublicae commissae omnes antecessores studebat aequiparare, in ecclesiae tandem suae restauratione omnes certabat evincere. Verum impraesumptum caeteris conatum verebatur inconsulte praesumere, et illud tam antiquum, tam primarium, tam innumerabilium sanctorum domicilium sine auctoritate publica temerare. Interea illud splendidissimum ac sanctissimum jubar nostri saeculi papa Leo 20 Simoniacam haeresim in Galliis debellabat, nummulariorum mensas et cathedras vendentium columbas evertebat, omnemque negotiationem avaritiae de templo Domini ejiciebat. Mittitur ad illum Anglicarum Ecclesiarum principis Augustini vicarius ipse Vulfricus, pro ecclesiasticis magistratibus et gente sua responsurus, a rege scilicet Edwardo destinatus, ut erat in transmarina regna et summa negotia mitti tam assuetus quam idoneus; comites illi adduntur spectabiles, Dudeco Sumersate episcopus, et Ramesensis abbas Aelfeuvinus. Tunc magnus sacerdos (Leo IX) Domini Remensem ecclesiam Sancti Remigii dedicabat, et fidum Christi dispensatorem miraculis ostendebat. Discussis ordinibus sacris, quis per ostium intraverit, quis aliunde ascenderit, Anglos innocentiores Christi consul invenit; Anglos, et maxime Augustinensem legatum pro tanti nominis dignitate, ampliori benignitate excepit. Nam antea venerabilis memoriae pontifex Seriberiae Heremannus 21 , cui laterales adhaerebamus, Romae in amplissimo pontificum senatu 22 lucide disputaverat coram ipso beatissimo Leone, de Anglorum inexcusata omnigenis, vel peregrinis, vel civibus hospitalitate; de ipsa Anglia ecclesiis ubique repleta, quae quotidie novis locis adderentur novae; de innumera ornamentorum et signorum per oratoria distributione, regumque et divitum in haereditatem Christi amplissima largitate. Gaudebat summus amicus Domini Leo, adeo ut elatis manibus gratias ageret Deo. Addidit etiam praefatus episcopus nobilitatem Anglicae hierarchiae exponere, quod scilicet Cantuariensis praesul apostolica auctoritate, Romae assidere debeat sanctae Ruffinae pontifici 23 ; Augustinensis vero abbas abbati castri Casini. Quaesitum est in decretis et inventum, ibique papae atque omnium assensu corroboratum. Hujusmodi favoribus idem beatissimus papa Anglos familiarius habuit; Vulfrico vero ob sancti Augustini gratiam, atque suam concinnitatem deditior exstitit: omnia rememorantem de ipso sancto suisque condignis collegis amantissime audivit; suggerenti monasterii sui restaurationem gratissime annuit, ac benedixit. Sic Nathan David regis desiderio in aedificando templo favit: sed cum esset uterque propheta, uterque hic a Dei consilio ut homo erravit, nec quisquam quicquam poterit, nisi cui et quando Deus decreverit. Hoc desideriosus abbas non perpendens, et ad sibi inconcessum opus frustra nitens, facta legatione, templum suum a fronte diruit, beatissimam virginem Mildredam ante principale altare Apostolorum conditam in porticum patris Augustini transtulit, et juxta Aquilonarem parietem contra sanctum Augustinum collocavit. Partem quoque ab occidente oratorii sanctae Dei Genitricis cum porticibus, quibus circumcingebatur, dejecit, et inter utramque ecclesiam, fratrum cimiterio quod adjacebat purgato, totum spatium ad fabricam corripit, parietes erigit, columnas et arcus componit. Laetabatur novo opere Cantia, quanquam monasticae habitationi incongruum fecisset artificum imperitia.
 
 ### CAP. IV. Vulfricus ob dirutam S. M. ecclesiam punitus.
 
 
-[0033A] {#pl.155.0033a}
+[33A] {#pl.155.33a}
 CAP. IV. Vulfricus ob dirutam S. M. ecclesiam punitus.
 At offensa est Regina poli de injuria templi sui: hoc suum sacrarium; hoc, juxta Anglicum elogium, suum vestiarium; hoc multorum sanctorum sinus erat et gremium. Hic, ut in consequentibus patebit, audiebatur concentus angelorum, hic organa virginum, hic assiduabatur virtus miraculorum. Haec rerum Domina per visum apparere dignata cuidam anui: « Vade, inquit, et dic Vulfrico abbati, quia morte punietur ob destructionem oratorii mei. » Hoc semel, hoc denuo, hoc tertio mulier admonita, tandem per sororem abbatis bene religiosam, quia illum verebatur, mandat sibi coelica mandata. Ille reformidans ad tantae Dominae majestatem, sed renuens credere quasi aniles fabulas ad nuntii vilitatem, tenuit propositi intentionem, et sidereae querelae neglexit satisfactionem. Ruit enim plerumque humanus impetus irrevocabiliter, juxta illud Nasonis: Difficiles aditus impetus omnis habet. Incidit itaque reus in sententiam divinam, percussus est lethali sagitta aegritudinis circa Coenam Domini: quotidie tamen et in ipsa Coena, et in Parasceve, et Sabbato sancto, et die Paschae, secunda quoque ac tertia feria, majores missas in congregatione seipso et ipsa infirmitate fortior complevit; subsequenti vero nocte, repentino transitu, priusquam fratres accurrere possent, decessit 24 , et festos dies suos eis in lamenta convertit: opus autem suum, innumeris sumptibus et laboribus frustratis, ad destructionem aliis reliquit. Nemo tamen judicet tantum virum post ultionem Dei misericordia destitutum, nec bonae voluntatis suae fructu exinanitum. Prophetae inobedientiam quaestor leo punivit, sed de exstincti cadavere, quasi jam purgati, jam justificati, non comedere, nec ipsum ejus asellum laedere praesumpsit.
 
 ### CAP. V. Egetsinus abbas privilegio donatur.
 
 
-[0033C] {#pl.155.0033c}
+[33C] {#pl.155.33c}
 CAP. V. Egetsinus abbas privilegio donatur.
 
 
-[0033D] {#pl.155.0033d}
+[33D] {#pl.155.33d}
 Post hunc domnus Egelsinus monasteriarcha attollitur, et in palatio regis consecratur, qui Romam profectus ab Alexandro papa mitra et sandaliis sacerdotalibus donatur, hisque uti pontificali vice jubetur. Hunc, inquit, apicem habere perpetuo rectorem decernimus Augustinensem, ob ipsius scilicet et Romanorum alumni et Anglorum apostoli Augustini dignitatem. Hanc itaque praerogativam ille domum revexit, et interim in Augustini potentatu habuit: sed ubi abbatiam mutavit, Augustinensi successori sua jura alibi impraesumpta reliquit.
 
 ### CAP. VI. De Scotlando abbate.
 
 
-[0034A] {#pl.155.0034a}
+[34A] {#pl.155.34a}
 CAP. VI. De Scotlando abbate.
 Interea Willelmus, dux Northmannorum, Deo dispensante eruditionem plebis suae, in regem transiit 25 Anglorum, a quo domnum Scotlandum, virum probum et prodige eruditum, Augustiniana domus Patrem suscepit accommodum. Hic, ut caeteri antecessores, ordinatus in suo monasterio, cum in ecclesiae suae longius protendendae aedificium, largum extenderet animum, graviter offendebat eum adstans opus impediose productum, offendebat et angustum decretae machinae spatium: terrebat vero Dei Genitricis in abbatem superiorem de praerupta ecclesia sua judicium; terrebat de veteri monasterio longa carie consumpto ruinae periculum. In his angoribus rapitur legatione regia Romam ad Alexandrum papam. Ibi post regia responsa, consilium accipit ab ipso papa et benedictionem de transferendis sanctis, de destruenda et reformanda basilica sua pro suis votis, ac nutu supernae largitatis. Dehinc reverendus apostolicus de eadem antemurali ecclesia quam proxime muris civitatis immineret; praecellentissimus Augustinus et decentissimi consortes sui qua parte ecclesiae, quo ordine, simul an distinctis porticibus requiescerent, cum diligentissime indagaret, et praeclarus abbas ad omnia optata satisfaceret: « Haec, inquit, est arx civitatis praeeminentissima, ac decentissima totius regni regia, ubi ille dux suae propagationis ecclesiarum, princeps comitum beatorum, hoc est, princeps principum, et in suo apostolatu sanctus sanctorum Augustinus, suum thorum, suumque ad coelos porrectum posuit triumphum. Quam praeclara domus tot et tantorum coeli siderum! quam veneranda aula universae genti Anglorum! quam beata patria sanctorum radiis illustrata patronorum! »
 
 ### CAP. VII. Aegre destruit oratorium beatae Mariae, in quo sepulti sancti abbates et reges.
 
 
-[0034C] {#pl.155.0034c}
+[34C] {#pl.155.34c}
 CAP. VII. Aegre destruit oratorium beatae Mariae, in quo sepulti sancti abbates et reges.
 Tum abbas fidelis ad tantum tanti viri testimonium obstupescens et gratias agens, domum properat, inchoatam molem novi operis subvertit. Verum residua pars virginalis oratorii summae Mariae ejus impetum morabatur; nostrae quoque orationis cursum hic modo remoratur. Occurrunt hujus sacrarii superna praeconia, et in ejus gremio adjacentium sanctorum miracula. Hic ipsa praecelsa parens Altissimi saepius visa, et cum dulcimodo virginum choro ineffabili suavitate coelestis harmoniae noscitur audita. Huic candidissimo contubernio angelum Domini exercituum, et post Augustinum suosque consortes nitidissimum decus Anglorum, familiarius ac frequentius interfuisse beatissimum constat Dunstanum 26 : et ut cervum sitientem ad fontes aquarum, ita illum supernae modulationis dulcedine captum inexplebiliter assiduasse hunc sanctorum paradisum. Ne etiam nostris temporibus hujus fidei desit experimentum, ipse Dominici gregis custos Scollandus, quadam nocte ante nocturnas vigilias expergefactus a somno, uti accubabat in vicina ipsi ecclesiae cella, chorus mire dulcisonus alternatim auditur psallentium, tamquam virorum et puerorum gratissimam consonantiam diapason reddentium, dum modo junctis modulis concinerent, modo distinctis organis parvuli viris responderent. Haerebat in insueta melodia, tamen nondum animadvertens coelestia carmina, cogitabat fratres jam expletis matutinalibus sacris processionem, ut tunc dies et noctes solebant, in ipsa agitasse ecclesia. Rogat excitatos socios an signa matutinalia audierint, omnes negant. Rogat an sibi auditos cantus audiant, omnes se plane audire et monachi et laici asseverant. Mittit eo fidelissimum fratrem, Sinvoldum nomine, rei certitudinem explorare: venit, et ostia clausa invenit, nec quemquam ibi cernit, nec ullum jam sonum audit. Regressus omnes lectos fratrum circuit, omnesque dormientes reperit. Quod ubi patri retulit, ille inclinis lectulo modice obdormivit, et ecce vocale signum matutinorum intonuit. Tum vero obstupescens, intellexit incunctanter cum omnibus audientibus vere in illo loco olympica convenisse agmina, saepiusque ante narrata miracula verissima sibi claruisse experientia, et vere supernos cives haec incolere habitacula. Nam hunc locum Deo et omni saeculo amabilis Patris nostrique post summum Augustinum optimi institutoris Adriani 27 , irradiabat praecipue signi potentissima gleba, simul et sancti Albini 28 discipuli et successoris sui, necnon beati Johannis, superiori tempore abbatis, veneranda corpora. Ad hoc plures sancti episcopi et abbates numerosi, quatuor quoque reges, cum regalibus conjugibus et liberis ac longa nepotum genealogia aulam Dominicam illustrabant et nobilitabant dormitione sua.
 
 ### CAP. VIII. De Ebaldo.
 
 
-[0035C] {#pl.155.0035c}
+[35C] {#pl.155.35c}
 CAP. VIII. De Ebaldo.
 Horum autem regum primus noscitur Edbaldus, tertii Anglorum regum, sed primi Christicolae Aedelberti filius, qui ab errore idololatriae velut ab Acheronte emergens, per beatum archipraesulem Laurentium apostolo Petro pro desperata ove pastorem verberante ad Christi sinum confugit, paternaeque pietatis aemulator hanc ecclesiam praecelsae Dei Genitrici condidit et dedicavit; in qua hactenus requievit, haereditans quod fecit, et possidens quod dedit, cum justis scilicet, quos in nomine Justi suscepit. Hanc abbate et ordine monastico ut Augustiniano coenobio incorporaretur religiose informavit, ornamentis et opibus regiis, terris et rerum necessariis abundantissime ditavit, interque regalem villam Northburna appellatam adjecit; praeterea Christianae fidei propagandae beatis Patribus adjutorem et cooperatorem devotum se exhibuit
 
 ### CAP. IX. De Lothario.
 
 
-[0036A] {#pl.155.0036a}
+[36A] {#pl.155.36a}
 CAP. IX. De Lothario.
 Secundus erat Lotharius, rege Edbaldo avo, et rege Erconberto patre, ac Deo dilectae virginis Mildrethae avunculo editus. Cujus mater sanctissima regina Sexburga, in insula Scapeia monasterium Dei Genitrici prima fundavit et sanctimonialium choro instituit, ibique, mutato in sacrum velum regni diademate, ancillis Christi se conjunxit, ipso filio suo favente, terrasque et divitias inibi suffecturas regaliter adjiciente. Quae postea pretiosae virgini, germanae suae Etheldrethae 29 , in Eligensis monasterii successit regimen. Lotharius, dum post fratrem suum Egbrihtum, Raculfensis coenobii fundatorem, duodecim annis regnasset, bello Australium Saxonum a nepote suo Edrico, fratris sui Egberti filio, oppugnatus, ibique vulneratus, dum medetur emoritur. Edrico autem post annum et dimidium regni adepti sublato, reges externi 30 et incerti dominati sunt tempore aliquanto: quorum unus, nomine Mulus, consepultus erat superioribus ordine tertius.
 
 ### CAP. X. De Withredo.
 
 
-[0036B] {#pl.155.0036b}
+[36B] {#pl.155.36b}
 CAP. X. De Withredo.
 Quartus erat legitimus rex Withredus, alter superioris Egbrihti regis filius, qui virtute et religione potens paternum regnum ab exteris tyrannis eripuit. Ipse, jubente sibi beato Martino per visum, in ejus honore ad Doveram constituit primus monasterium, ac Dei famulis regalibus donis perpetuo reddidit copiosum; Augustinensi vero Mariae et beatissimo incolae ejus Adriano inter cetera munera principe digna regiam mansionem, quae Listleburna appellatur, perpetualiter largitus est; sicque in ea domo requiem haereditavit quam opibus auxit.
 
 ### CAP. XI. Transfertur S. Adrianus.
 
 
-[0036C] {#pl.155.0036c}
+[36C] {#pl.155.36c}
 CAP. XI. Transfertur S. Adrianus.
 Igitur tot sanctis cum sublimibus personis, ante ipsius ecclesiae dejectionem transferendis, praelustris abbas. magna supremi Regis Genitrice suis devotorumque fratrum jejuniis, orationibus ac lacrymis placata, primo ad eversionem altaris et tumbae patris Adriani exportandi venerabiliter accedit. Instrumentum operis areae complanatur, et Sancti sepulcralis lapis attentissime expurgatur; thesaurus assumendus, quasi ad manum elatus, in noctem differtur, ne quo forte inexperta spes laedatur. Nocte cum luminibus suae lucis gaudium abducere paratis animis redeunt, sepulcralem lapidem auferunt, prosperato sancti corpore quasi parietem a fundamento surgentem inveniunt. Extemplo confusa pectora nox moeroris occupat, gelid usque per ima cucurrit ossa tremor, putantibus omnibus se tanti Patris praesentia fraudatos. Sed jussu abbatis illa obstructione lapidum eversa, altius fodientibus, a laeva cryptula offertur, qua pertusa, coelesti odore nuntio prorumpente, sanctus Albinus ostenditur; a dextris vero ingens candidi marmoris sarcophagum respiciunt, moxque animi et gaudia de inventione optatissimi Adriani redeunt. Quod circumfodientes dum operculi amovendi casso laborare nituntur, ad pedes inductum sarcophago lapidem contemplantur. Hoc exempto, subito testis et praeco quaesiti desiderii exsiliit, paradisum Domini spirans fragrantia. Sed ad gratiorem laetitiam iterum tentantur tristitia, dum a quodam fratre timide inspiciente proclamatur tumba vacua. Ast aliorum cura perspicacius intuita respondetur potius vere plena vera sancti corporis gleba, quae ita videbatur formosa, ut putaretur adhuc sicut primitus erat impositus, carne jacere integra. Tandem ipse dux gregis inspexit, vidit, atque illico magna exsultatione, Gloria tibi, Christe, proclamavit. « Vere, inquit, haec est beati Adriani pretiosissima corporis margarita, in splendoribus sanctorum vere resuscitanda. » Ad haec unus fratrum, David nomine, Britto genere, in sanctum corpus temerarie extendit digitum, experiri curiosus an illud adhuc esset solidum. Expertus est autem ejus virtutem, cujus tentare ausus est conditionem. Compungitur digitus velut acu confixus, aut ardenti ferro aut virulento hydro percussus; nec solum digitus, sed tota cum intolerabili cruciatu extuberat manus. Cumque prae angustia clamantem abbas interrogaret causam, ostendit tumidam praesumptricis manus poenam. Respondet Pater, jure id factum in tam temerarium. At ille reliquum noctis cum insomni ejulatu trahebat. Hinc princeps monasterii incertus aestuat duplici mole curarum: cum nec tutum foret sanctum corpus tangere, nec cum tanto lapidis pondere videretur efferri posse. Absterruerat enim praesumptor et illos quibus sancti tactus foret salubris. Ponit itaque ut ad tantum thesaurum usque in diem custodes, intus fratres orantes, foris milites vigiles. Jubet illico totum monasterium auleis candescere, palliis, purpura et auro omnique ornatu paschaliter splendescere. Aderat tunc Cantuariae Bajocensis pontifex Odo, frater regis, et sub rege absente praeceptor Angliae. Ipse lucis crepusculo ab abbate adsciscitur, audit et videt virtutem sancti; consultus hortatur abbatem ne eum emitteret ab antiquo dormitionis suae toro, sed cum eo, quo primum a sanctis obsecutoribus positus est, efferret sarcophago. Obsequitur consilio auditor prudens, rebusque paratis, cum candidata ac purpurata solemniter fratrum caterva, et populo certatim irrumpente, ad illa sancti sanctorum ornatissime procedit. Totus itaque desiderabilis Adrianus cum saxosa mole sua speciose adornata, robustissimis trabibus excipitur, cum dulcimodis laudum organis astra ferientibus effertur, in porticum desiderantissimi patris Augustini gratissimus collega deponitur, et inter beatissimos ipsius consortes, ac juxta primum ejus successorem Laurentium, archipraesulem sanctissimum condigna sanctitate reconditur. Fit ingens turbis tam Francigenis [ id est Northmannis] quam Angligenis exsultatio, fit irruendi et considerandi summa intentio, currunt lacrymae prae gaudio. Addit sanctus tripudium miraculo clementiae, qui terruerat miraculo poenae. Expleta celeberrime et candidissime de ipsius gloria missa, supradictus tentator cum turgida manu miserabilis accurrit; candelam, cujus mensura ejus tumbam circumplexus est, cum lugubri poenitudine, cum interventu fratrum astantium obtulit, et, o piissimi Patris virtutem! illico omnis dolor evanuit, manus detumuit, salus et laetitia post angores gratior redit. Tum ille geminam expertus potentiam, severam et serenam, addidit de tam salutiferis pignoribus aliquid exposcere, jurans super ipsa sancta, si vel minimum inde impetraret, quod suo loco in Britannia monasterio Sancti Salvatoris Redonis 31 deferre posset, se effecturum, ut annuatim ejus festivitas in cappis celebraretur, uti monasteriali usu dicitur. Cumque benignitas abbatis annueret, sumptumque parvulum articulum sibi porrigi juberet; porrectum tanto tremore refugit, ut ad suscipiendum nulla ratione persuaderi posset. Videres hominem ardentem in se faculam expavisse, acriusque repercutiendam dexteram, si auderet contingere. Percunctante itaque datore, cur tam pavide renueret, quod tam avide exorasset: « Totius, inquit, mundi promissio jam mihi hoc non infliget. » Ita petitore absterrito, sacrum munus suo reponitur loculo, integrum scilicet electo loco servare se dignante sancto.
 
 ### CAP. XII. Puella sanatur.
 
 
-[0038C] {#pl.155.0038c}
+[38C] {#pl.155.38c}
 CAP. XII. Puella sanatur.
 Clausa igitur odoriferi corporis apotheca, supervenit de suburbio puella jam multis annis intestinorum cruciatu immedicabili attrita, et post orationem sciscitatur fratres de sui morbi medela. At illi abluta fratris manu, quae sancti contigerat articulum, propinant morbidae potum. O fidem ad omnia potentem! o Christi confessorem ad omnia credentibus in Christo praestabilem! tactus sancti corporis sicut praesumptuoso obfuit, ita officioso ut et aliis prodesse contulit. De hujus itaque tactus ablutione gustata plenam sospitatem actutum hausit aegrota.
 
 ### CAP. XIII. Transferuntur alia corpora.
 
 
-[0038D] {#pl.155.0038d}
+[38D] {#pl.155.38d}
 CAP. XIII. Transferuntur alia corpora.
 Sic ergo praestantissimo Adriano translato et mirificato, jam post praedicta missarum solemnia, dum inter easdem missas reliqui omnes qui erant transferendi elevarentur a speluncis suis, et pararentur ad exportandum, dispensator Dominicae familiae regreditur cum candidissima processione, transferensque praesulum, abbatum reliquorumque sanctorum pignora cum vocum et cymbalorum alta resultatione, in occidentali turri monasterii omnia composuit ante sanctae Dei Genitricis altare, donec, nova ecclesia reaedificata, novo reconderentur honore. Nec defuere quatuor reges supra memorati huic translationi, cum conjugibus et sua progenie evecti.
 
 ### CAP. XIV. Altare B. Mariae diruitur. Ibi reliquiae ignotae.
 
 
-[0039A] {#pl.155.0039a}
+[39A] {#pl.155.39a}
 CAP. XIV. Altare B. Mariae diruitur. Ibi reliquiae ignotae.
 Deinde principale altare virginalis ecclesiae diruitur, ibi quoque opus protelatur, noster etiam sermo subsequens prolongatur. Affulserunt ibi sacrosancta sanctorum pignora, eburneo candore et rubore interfusa, omnique suavitate redolentia, a sanctissimo archipraesule Mellito ibi quondam, quando hoc altare cum ecclesia consecrabat, decentissime reposita Nomina eorum et indicia chartulis inscripta, atque in modum crucis cavato lapidi indita ac distincta, apparuit ibi aliquando flammis absumpta. Dolemus et horum et tot aliorum sanctorum notitiam terris abolitam, cum hoc damnum nostram redarguit inertiam, cum nec illos digne laudare quos novimus, nec ipsa tot tam multorum gesta relegere assurgimus, etc
 
 ### CAP. XV. Parvuli corpus.
 
 
-[0039B] {#pl.155.0039b}
+[39B] {#pl.155.39b}
 CAP. XV. Parvuli corpus.
 Igitur assumptis supradictis reliquiis, ante ipsum altare exstirpatum offenduntur aliae opes, aliae margaritae. Germinat ibi sacra spelunca unius parvuli nivea et lactea membra, ita minuta ut vix possent teneri, ita dura ut difficillime possent frangi. Mirantibus cunctis insuetam et tenultatem et soliditatem atque candorem, quidam astantium jam maturi aevi prorupit in hanc relationem: « Cum puer essem, ego et coaetanei mei pueri sacros cantus in hac ecclesia discebamus. Interea cum quadam nocte, expletis matutinis, concineremus ex more, contigit unum ex nobis aevo et animo promotiorem, quasi spasmantem subito concidere, et velut exanimem sine sensu et voce jacere. Tandem respirans ac suspirans, percunctantibus nobis trepide quid pateretur: An vos, inquit, visum mihi miraculum non vidistis? Negantibus omnibus. Vidi, ait, in ingressu chori parvulum astantem, instar nivis candentem, tensis in coelum palmulis orantem, post orationem flexa in meridiem via ad altare properantem, sicque inter sanctum Adrianum ac principale altare evanescentem. » Haec dum ille contemplator tremens et pallens exposuisset, ita omnes et magister et discipuli exterriti sumus, ut pariter ab ecclesia, magistro praevio et hortatore, praecipites fugeremus, etc. Sed te, o puer, quem praescripsimus, et forte indisciplinatis pueris indignatum pensamus; te, inquam, licet nomine ignoremus, meritis Bethlehemitis innocentibus fide ascribimus.
 
 ### CAP. XVI. Crypta B. M. exstruitur.
 
 
-[0039D] {#pl.155.0039d}
+[39D] {#pl.155.39d}
 CAP. XVI. Crypta B. M. exstruitur.
 Sic itaque praedicta ecclesia suis pignoribus evacuata, ad solum evertitur et complanatur, moxque in ipsa fronte arietata novae facies aulae erigitur, totumque illum veteris spatii uterum, cum ampliori capacitate complectitur. In ipso priori atque electissimo loco suo cryptam novam altissima Virgo nanciscitur, et Augustini thalamus, et principum apostolorum domus desuper cacuminatur. Summae autem Mariae suus torus receptabilis sequentibus signis declaratur.
 
 ### CAP. XVII-XXII. Caeca illuminata.
 
 
-[0040A] {#pl.155.0040a}
+[40A] {#pl.155.40a}
 CAP. XVII-XXII. Caeca illuminata.
 Necdum erat crypta regia perfecta, et reginae nostrae arrisit gratia. Erat alma dies Palmarum, in qua Filii Dei et sui mundus celebrabat triumphum. Fecit Ecclesia festiva floridam et palmatam processionem, suscipiens suum cum antiquis Hierosolymitis regem, apud homines asello sedentem, et super cherubim coelo regnantem. Interea anus quaedam oculorum caecitate et diutina aegritudine tribulata, sola remanserat in crypta cum Salvatoris genitrice ac mundi salvatrice Maria. Miserata est mater misericordiae miserae calamitatem, et ante peractam processionem caecae reddidit oculorum lumen, et languidae reliqui corporis plenam sospitatem, etc. Sequuntur complura miracula, quae videsis apud Bollandianos.
 
 ### CAP. XXIII, XXIV.
 
 
-[0040B] {#pl.155.0040b}
+[40B] {#pl.155.40b}
 CAP. XXIII, XXIV.
 Alii item fratri, aevo et moribus venerabili, nomine Gregorio quadam nocte ante nocturnos hymnos adhuc sopito, clare auditur ab eadem crypta mira supernae harmoniae modulatio, adeo ut prae illo dulci sono expergeretur a somno, Quiescebat aeger tunc, ut hodie tenus, in infirmorum cella fronti et ipsi cryptae monasterii contigua. Residet auditor lectulo et auscultat, cantabatur officium, quod ibi quotidie in gratiam Virginis devotio fratrum assiduat: Salve, sancta parens, enixa puerpera regem, et caetera usque in finem, in saecula saeculorum. Putabat ille matutinis expletis conventum fratrum assuetam missam celebrare, nisi quod stupidum reddebat inaudita prius suavitas cantilenae. Festinavit interesse missae, venit ad ostium cryptae, invenit obstructum clave et vecte, stratus fratrum explorat, cunctos sopor altus habebat, et jam inexperta melodia tacebat. Unde necdum mota, et postea sonata signa matutinorum certum sibi dedere testimonium, quod mortalibus dormientibus coelestem audierit concentum. Summa itaque devotione est animadvertendum, quod [ad] nostros cantus, resultet chorus coelestium, et reginam coeli hoc dignatam dare indicium, se more nostri obsequii salutari et laudari dignari cantibus superorum, etc.
 
 ### CAP. XXV, XXVI. Sancti e veteri ecclesia translati. Lamberti episc. Cantuariae virtutes et miracula.
 
 
-[0040D] {#pl.155.0040d}
+[40D] {#pl.155.40d}
 CAP. XXV, XXVI. Sancti e veteri ecclesia translati. Lamberti episc. Cantuariae virtutes et miracula.
 Cum igitur super cryptam reaedificata et parata basilica fratres in choro suo ad divinas laudes recepisset, reliquum corpus veternosae ecclesiae jam ruiturae supra memoratus abbas Scotlandus, ne quem obrueret, parans diruere, sanctorum corpora, quibus tota erat plena, curat prius eruere. De plurimis electissimi primo transferuntur quinque Cantuariae archipraesules, velut quinque Dominicae aulae praetores, praecluentissimus scilicet ac sanctissimus Theodorus, suique sancti successores Brituvaldus, Tatuvinus, Nothelmus, Lambertus 32 . Longum est de singulis dicere, cum in singulorum elevatione merita singulorum superna prodiderit fragrantia ac virtutum evidentia. Primo autem et ultimo sua monet gratia paululum suppeditare. Lambertus, ex Augustinensi abbate in Cantuariensem archipraesulem assumptus, multas persecutiones propter justitiam est passus. Inter alia coeperat rex Merciorum Offa Dorobernensem archiepiscopatum in sui regni primatum ad Lichfeldensem Ecclesiam transferre, ut ubi de caetero foret caput Ecclesiarum Angliae, contra perpetuam scilicet auctoritatem primitivae institutionis beati papae Gregorii. Restitit armiger Christi Lambertus in virtute Heliae, et inter crebras regum minas ac repulsas, atque itiones frequentes ad apostolicam Romae reclamationem, tandem palmam justi primatus ad propriam revexit sedem. Cui inter has aliasque praeclarae sanctitatis virtutes tanta fuit virtutum thesauraria humilitas, ut se juberet in capitolio fratrum apud primicerium Augustinum post obitum tumulari, indignum se judicans in sanctorum ecclesia, et inter tot sacratissimos praecessores suos pontifices admitti. Ita eum post finem in capitolio 33 , velut abjectiori loco, sepultum saepe effusa desuper aethereae lucis columna coelesti honore sanctorum probavit dignum. Cumque illum tandem propter haec et alia miracula reserato busto in ecclesia recondendum curarent efferre, totum undique claustrum mirifice redolebat nardifluo thymiamate. Ibi etiam ab abbate illius temporis a dextro latere altaris ipso venerabiliter reposito, solita signa comitabantur favore supremo; quae nunc praeterimus taediosis parcendo. Unam tantum ipsius subnectimus revelatiunculam, qua probemus ejus perpetuam super suae dormitionis domicilium vigilantiam, etc.
 
 ### CAP. XXVII. S. Theodorus.
 
 
-[0041C] {#pl.155.0041c}
+[41C] {#pl.155.41c}
 CAP. XXVII. S. Theodorus.
 Praenominatissimi autem Theodori remoto in translatione tumbae operculo, sua omnibus affatim satisfecit thurificatio, ita ut in claustrum fratrum etiam haec erumperet oblectatio. Jacebat, uti a primordio erat depositus, integra forma, metropolitani sacerdotii pallio, et monachili tantum obductus cuculla. Tanta erat gratia ut arbitraretur adhuc solida vigere carne, et appositis manibus fratres eum niterentur velut integrum assumere. Verum antea immotus pulvis integritatis praetendebat imaginem, tactus autem probavit resolutionis fidem, resolutio vero gratiam sanctitatis addidit venerabiliorem. Nam ille pretiosissimus cinis gloriae beatae resurrectionis destinatus, ita ex tactu potentiori vernabat fragantia, ut ex tritura solent prorsus redolere aromata. Excipit itaque theca plumbea illa sacrosancta pignora attentissime pro gemmis optimis collecta; induitur praecipuis ornatibus; imponitur feretro a duobus quam leviter fratribus, verum non ea levitate effertur. Intonatur responsale praeconium; procedit solemne collegium; invadunt electi quatuor fratres exponendum lucis ferculum; haeret humi gleba quasi radicata. Duplicatur auxilium; nituntur totis viribus cum precibus et octonis humeris vix assumitur; gravissime evehitur, et cum summo labore vix ad gradus presbyterii pervenitur. Ibi tandem omnium ferentium vel succurrentium conatus et robur concidit; onus praeponderans omnes fixit: quoque plures successerant, eo inaniori nisu anhelantes velut exanimes reddidit. Jamque obruendi erant sua sarcina, cum tandem ad preces et lacrymas conversi, pectus tundere, indignitatem suam accusare, veniam poscere, emendationem vitae spondere coepere: tantum sanctus pateretur efferri se. His ille placatus votis, continuo fit levis, et ad principale altare locumque paratum gestatur a paucis, qui paulo ante non poterat a cunctis. Mirantur gaudenter Dei templum et Spiritus sancti habitaculum tam grave vacuis, tam suave devotis effectum. Reconditur itaque in dextro latere altaris in tumba parata, in qua a duobus tantum fratribus deponitur cum plumbea theca. Reliqui quoque quatuor supra nominati sancti sui successores et coepiscopi dum transferuntur, cujus essent meriti ex odoris virtute produntur; in quibus Dominum suavitatis perpetuam mansionem fecisse, suique amoris incensum cremasse mota ipsorum sarcophagorum thymiamateria praedicavere.
 
 ### CAP. XXVIII. Aethelbertus rex. Letardus. Berta. Ethelberti regis laudes. Ecclesias fundat. Monasterium S. Augustini. Petri abbatis sanctitas. Ejus monasterii laus. Regis mors. Inter sanctos cultus.
 
 
-[0042C] {#pl.155.0042c}
+[42C] {#pl.155.42c}
 CAP. XXVIII. Aethelbertus rex. Letardus. Berta. Ethelberti regis laudes. Ecclesias fundat. Monasterium S. Augustini. Petri abbatis sanctitas. Ejus monasterii laus. Regis mors. Inter sanctos cultus.
 Translatus est etiam sanctus ac Deo amabilis rex Aethelbertus 34 apostolici templi ut primus conditor, ita perpetuus haeres et possessor, tertius quidem regum Anglorum, sed primus ascensor regni coelorum; beatissimi quoque pontificis Letardi 35 , cujus sacrosancta ossa majora abbas Vulfricus jam olim aureo scrinio assumpserat, reliquum autem corporis in sarcophago remanserat. Sed et venerabilis reginae Bertae agitur translatio pia, cum qua, et pro qua in fide Christi servanda, non timuit ipse Dei athleta in hac vastissima gentilitatis peregrinari ac manere barbarie. Jacebant in porticu beatissimi praesulis Martini, rex in dextro latere altaris ad parietem australem. Pontifex econtra in sinistro ad aquilonem, regina post regem. Illi habebant altaria sua ad tumbae suae verticem. De beato Letardo dicentur imposterum non posthabenda miracula. De Aethelberto nunc textum exigunt evidentissima per Angliam merita; scilicet quod Anglia credit Christo suum est. Quidquid protodoctor Augustinus suique commanipulares evangelici in vinea et messe Domini profecere, salva praeventrice Christi gratia, huic debetur primo, etc. Construxit per Augustinum Domini Salvatoris ecclesiam et archiepiscopatum in regia metropoli sua, ubi ipse Augustinus et omnes successores sui principaliter praesiderent; construxit et monasterium principale extra urbis muros, a fronte orientali, in honore principum apostolorum Petri et Pauli, ubi et rex et pontifex cum omnibus successoribus suis perpetualiter requiescerent. Orientalium autem Saxonum beatissimus Mellitus primus docter et primus episcopus emicuit, quem huic genti auctor Augustinus dedit ac consecravit, qui sibi post in suum apostolatum tertius successit. Hic quoque Aethelbertus Dei amicus in ipsius provinciae metropoli Lundonia ecclesiam apostoli Pauli, quae usitate Paules-Berig appellatur, condidit, et ad hanc episcopium regaliter fecit ac provexit. Similiter Roffensis praesulatus, cum praesulari basilica beati Andreae apostoli, ab ipso principe primitus fundatus et sufficienter ditatus. Justissimum suoque nomine dignissimum suscepit Justum, quem inde Dorobernensis metropolis ab Augustino assumpsit quartum. Eligensis quoque monasterii ipse fundator in antiquis chartis legitur; quanquam etiam beata virgo Aetheldreda, post longam desolationem suam, hinc primatum mereatur. Haec et alia inclyta vel pontificia vel monasteria, quantum liberalissimus rex et superni regni cultor amantissimus, cum caeteris minoribus oratoriis sublimaverit, non indiget exponi, quod reipsa magis hodietenus elucescit. Illud vero apostolicum domicilium, quo cum suo apostolo Augustino cunctaque successione, ut praenotatum est, ex decreto beati papae Gregorii requiem haereditaret, tanto scilicet praestantius nobilitare curavit, quanto specialius hoc sibi cum tot sanctis et excelsis divinitus praerogatum fore perpendit; foris hoc regiis amplificavit possessionibus, intus decoravit regiis ornatibus, regia libertate cum apostolica auctoritate perpetuis stabilivit sanctionibus.
 
 
-[0043D] {#pl.155.0043d}
+[43D] {#pl.155.43d}
 Sunt chartae, sunt privilegia ipsius ac tot primorum testimonio signata. Primum abbatem huic sacro contubernio a sanctis institutoribus suis electum praefecit Petrum 36 , quem in sacra legationis obedientia martyrialiter mari submersum, et ejectum aethereae lucis radius singulis noctibus desuper affusus ostendit civem supernum, donec digniori loco habeat sepulcrum. Requiescit celebriter Bononiae 37 in ecclesia canonicorum, ubi nuper factum prodigium videtur memorandum his adeo, qui ignotis sanctis derogant, in exemplum. Loci aedituus ipsius sanctum corpus de ecclesia ejecit in coemeterium, indignatus in ecclesia honorari quem ipse nescisset, cum etiam nesciret quantus esset quem inhonorasset: qui cum censeret priores suos, qui sanctum sic honoraverant, errasse, suo potius captus est errore. Sequenti enim nocte cum lecto recubans arrogaret se magnifice fecisse, qui ecclesiam purgasset a tam ignobili funere, supervenit ei repente abbas in cuculla et cambutta visus manifeste. Quem increpans aspectu terrifico ac minaci: Adeone, inquit, placet tibi quod me de ecclesia projecisti? Interrogante aedituo exterrito quis esset: Abbas, ait, sum, nomine Petrus, qui asto Deo sanctus inter sanctos in coelestibus: unde nunc scies quem elaboraveris ante destituere quam cognoscere. Insequitur minas effera multa, percutit ac percutit ipsa quam manu gestabat pastorali virga, ferit caput, tundit latera, conquassat omnia membra; tandem, illo semimortuo et immobili relicto, divinus ultor abscessit. Cumque matutinae usque in ortum solis morarentur sonitore damnato, nec esset qui pulsantibus et clamantibus aperiret, tandem infractis ostiis, ad contritum prorupere, auditaque ab eo querelosa causa, susceptum linteo exportavere, postera die mortuum in coemeterio sepeliere de fratre gementes; sanctum vero de ipso coemeterio honorifice receptum in ecclesia recondidere, tanto prodigio proditum gaudentes. Hujus fidei testis est hesternus abbas Scollandus, qui tunc aderat cum haec recenter facta celebrarentur.
 
 
-[0044C] {#pl.155.0044c}
+[44C] {#pl.155.44c}
 Haec in beati regis Aethelberti memoraverim reverentiam, ne quis ejus praejudicet merita, quanquam ignorentur miracula; sed de ipso ac suae habitationis coenobio caetera solemnizet sermo. In proxima metropoli regnavit, hic requiescit; sic et evangelicus ejus genitor Augustinus ibi sedem, hic habet requiem; ibi est suus thronus, hic thalamus; utrique ergo ecclesiae sub Christo principatur; illam regit, hanc incolit, etc. Huc etiam suus post plurima lustra cohaeres sacratissimus Dunstanus, ut cervus ad fontes aquarum crebris noctibus veniebat, et assuetas sibi visiones, et hymnos supernorum civium frequentabat. Qui hoc etiam fertur expertissime dixisse, quod ubicunque vel in ecclesia, vel in coemeterio pedem vertisses, super aliquem sanctorum calcares, adeo locus plenus esset sanctorum. Nec vero magno caret sacramento, quod divinus Augustinus cum suis extra portam locum elegit, ab exitu mundano velut in exitu Israel de Aegypto, ut videlicet exiret cum Domino extra portam passo. Verum Aethelbertus migravit ad Dominum, mutato regno in coelestibus, die vicesimo quarto mensis Februarii, anno imperii sui quinquagesimo sexto, adventus beati Augustini ad se, ac susceptae Christianitatis vicesimo primo, Dominicae autem Incarnationis sexcentesimo decimo sexto. « Qui, ut Bedae verba ponamus, inter caetera bona, quae genti suae consulendo conferebat, etiam decreta illi judiciorum, juxta exempla Romanorum, cum consilio sapientum constituit: quae conscripta Anglorum sermone hactenus habentur, et observantur ab ea. In quibus primitus posuit, qualiter id emendare deberet, qui aliquid rerum vel ecclesiae vel episcopi, vel reliquorum ordinum furtim auferret, volens scilicet tuitionem eis, quos et quorum doctrinam susceperat, praestare. » Prosequitur idem venerabilis historiographus altam genealogiam regis, ad quem lectorem mittimus. Ejus autem sanctitatis testis est antiquitas, veterumque sanctorum favens auctoritas. Quod scilicet antiquitus a primordio inter sanctos ipsius celebrata sit solemnitas. Quod nec amore, nec errore, nec temeritate ab aliquo inter tot sapientes et religiosos, ut credimus, praesumeretur, nisi ille vitae puritate et coelestibus indiciis dignus probaretur; cum filii sui aliique successores, boni ac magnarum virtutum reges, tantum inter fideles defunctos memorentur: nec illum fidelis Beda primum Anglorum regum conscendisse regnum coelorum scripsisset, nisi meritum didicisset. Nam et multos post eum celeberrimae sanctitatis reges Anglia protulit et veneratur, etc.
 
 ### CAP. XXIX. Letardi sanctitas.
 
 
-[0045B] {#pl.155.0045b}
+[45B] {#pl.155.45b}
 CAP. XXIX. Letardi sanctitas.
 Nunc beati Letardi exhibeantur induciae. Dignus Deo antistes Letardus, praecursor et janitor venturi Augustini apparuit. praevenit hunc ut Lucifer solem; paravit ei viam, ingressum et locum ut ille pararet Domino. Prodigus ingentis animae non timuit ferinam gentilium barbariem, saeculi principibus terribilem. Ipse Dei famulae reginae Bertae, dum Aethelberto adhuc gentili Christiana a paterno regno Francorum mitteretur, dux, comes, doctor, servator ac totius pietatis instigator, etc. Quis digne aestimet quanta miracula post tot merita exhibuerit in vita, cujus tanta crebrescunt nostris temporibus post tot sui obitus saecula, de quibus injuria est non memorare aliqua.
 
 ### CAP. XXX. Caecam illuminat.
 
 
-[0045C] {#pl.155.0045c}
+[45C] {#pl.155.45c}
 CAP. XXX. Caecam illuminat.
 Sub abbate superius memorato Vulfrico puellam a nativitate caecam, ut ipse testis erat idoneus, ad ipsius sancti tumulum a parentibus deductam, Dei lucifer ignota prius luce donavit, et natalibus tenebris obvolutae mundum cum sole attribuit.
 
 ### CAP. XXXI. Contractum erigit.
 
 
-[0045D] {#pl.155.0045d}
+[45D] {#pl.155.45d}
 CAP. XXXI. Contractum erigit.
 In quadam Quadragesima mulier natum suum inolitis in terga calcaneis contractum ad ejus tumulum deposuit, et hortatu nunnae 38 religiosae, quae illum locum servabat, relicto misero, abscessit. Interea ad vesperas hymnus Dei Genitricis Magnificat anima mea Dominum decantatur, et puer a naturalibus vinculis resolutus in clamore versatur. Solutis inversis calcaneis, extenduntur incurvae tibiae, fluxus de concreta carne ubertim cruentat pavimentum, puer extensis lacertis sancti tumbam apprehendere contendit; mox in pedes erectus constitit. Populus ad clamorem pueri irrumpere certavit; sed nunna ostium obdidit, donec fratres advenirent, et hymnum laudis pro miraculo decantarent: puer domum redit pedibus propriis qui advenerat alienis.
 
 ### CAP. XXXII. Ejus ope annulus amissus invenitur.
 
 
-[0046A] {#pl.155.0046a}
+[46A] {#pl.155.46a}
 CAP. XXXII. Ejus ope annulus amissus invenitur.
 Egregium artificem novimus abbatem Abbendoniae 39 picturae, sculpturae et aurificii probatissimum, Speraver nomine. Is annulum reginae Edgithae, pretiosissimum perdiderat, quo ubique frustra quaesito, etiam spem omnem inveniendi perdiderat. Tandem ad sanctum Letardum, nam hic tunc apud sanctum Augustinum invitatus ab abbate Elstano operabatur, confugit, precibus et lacrymis quas angustia potentis depositi extorserat, ejus clementiam exposcit. Res mira! illico sibi annulus, ubi orabat, reluxit, ubi ille nunquam se posuisse, vel amisisse jurare innoxie poterat. Continuo rapit eum tanta admiratione et laetitia, quanta perdiderat desperatione et molestia; nec solus gaudebat, sed et omnes fratres tanti relatione miraculi festive laetificabat. Nec solum tanti beneficii memor exstitit, sed ut diutius haec memoria perseveraret elaboravit. Ejus quippe et venerabilis reginae Bertae, quae suae peregrinationis est corona, imagines enormi magnitudine ac decore effigiavit, ac super ipsius tumulum solemniter erexit. Sequuntur alia miracula quae omisimus ad cap. 40.
 
 ### CAP. XLI. Scollandus abbas obit.
 
 
-[0046C] {#pl.155.0046c}
+[46C] {#pl.155.46c}
 CAP. XLI. Scollandus abbas obit.
 Igitur omnibus de veteri ecclesia sublatis, et in paratiorem translationem reconditis, saepe memoratus abbas Scollandus ipsam ecclesiam jam excidium minantem, jam ruere parentem diruit, et nova ibi aedificia usque ad ipsam porticum ac translationem praecluentissimi Augustini ejusque consortum attollit; verum hunc ulterius progredi superno nutu mors obvia vetuit. Praevenit autem faciem Domini pia eleemosynarum caeterorumque bonorum actuum exsecutione, et famosissimo archipraesule Lanfranco omnem ordinem obsequii persolvente, multis hunc lugentibus placido fine quievit. Praecessit uno die obitum regis Willelmi, qui condignum filium reliquit haeredem nominis et regni sui: cujus in ecclesia et sanctis provehendis sollicitum desiderium, quod gratuitae Dei largitati ac si jam peractum ad remunerandum sufficit, successor ejus explevit uti primus libellus disseruit.
 
 
-[155] {#pl.155.155}
+[155] {#pl.155.155.2}
 Obiit an. 707. Id est anno 1091. Scollandus, ut dicitur infra cap. ultimo libri II, obiit uno die ante Guillelmum regem, id est die VIII Septembris anno 1087. Guillelmus enim Conquestor Rothomagi defunctus est IX Septembris ejusdem anni, ex Orderico Vitali et aliis auctoribus: hinc emendandus Guillelmus Thorn, qui Scollandi obitum die III Nonas Septembris consignavit. Scollando successit Wido, ex monasterii gremio assumptus. Is erat Guillelmus Rufus, qui ex Northmannia hoc anno, mense Augusto reversus, in Malcholmum regem Scottorum Northumbriam infestantem movit. Id est SS. Trinitatis seu Christi. Sedes Cantuariensis ab anno 1089, quo defunctus est Lanfrancus, vacua fuit usque ad S. Anselmi ordinationem anno 1093 factam. Gundulfus apud Beccum in Northmannia monachus fuerat sub Herluino abbate. Ejus Vita edita est tom. II Angliae sacrae p. 273. Eorum Vitam dedimus Saeculo II Benedictino. Laurentius colitur II Februarii, Mellitus XXIV Aprilis. Malcolmi uxor, quae adeo pietate enituit, ut inter sanctas locum meruerit. Obiit anno 1097, die X Junii. Justus colitur die X Novemb., Honorius XXX Septemb., Deusdedit XV Julii. In prologo Historiae. Nothelmus nusquam in Martyrologiis ut sanctus celebratur, dicitur a Godwino die XVII Octobris, anno 741, obiisse. Legendum quintus, nam hic fuit Bonifacius hoc nomine quintus, qui et quintus quoque fuit pontifex post B. Gregorium, et infra isti Bonifacio successisse dicitur Honorius, numero sequenti. At quidem hic Bonifacius quartus esse non potuit, qui tertius post Gregorium fuit, et obiit anno 614. Justus vero anno 625 ex Roffensi ad Cantuariensem sedem translatus est, quo anno mense Octobri exstinctus est Bonifacius quintus. Justo, qui defunctus est anno 634, successit Honorius. De hoc Bollandiani die VIII Martii. B. Honorio successit anno 653. Cantuariensi Ecclesiae praefuit usque ad annum 664. De Ramesiensi coenobio plura habentur in Vita S. Oswaldi, qui ejus monasterii auctor fuit, Saec. praeced. ad an. 992, pag. 727. Legendum forte Berkingense, cujus nominis parthenon exstitit haud procul Lundonio in comitatu Essekiensi. Certe infra reliquiarum delator pernoctasse dicitur in Roffensi ecclesia, quae urbs inter Cantuariam et Berkingam medio prorsus itinere sita est. Id est de monasterio suburbano S. Augustini ad ecclesiam cathedralem Christo Salvatori sacram. Utraque ecclesia monachorum Benedictinorum fuit ad Henrici VIII tempora. Seu Elmerus; Vulfrico successit anno 1006, et anno 1022 factus est episcopus Schireburnensis. De quo Wilhelmus Thorn ait quod licet pie sanctus credatur, ipsius tamen festivitas absque auctoritate apostolicae sedis celebrari nequit. Id Romae seu in Italia contigisse videtur, ubi erat S. Henricus hoc ipso anno, quo Aelstanus factus abbas Romam petiit. Vulfricus, hujus nominis secundus, Aelstano successisse dicitur anno 1047. Leo nonus, qui anno 1049 Simoniacos est insecutus in concilio Remensi, cui Vulfricus abbas cum Dudecone ex Anglia adfuit. Ejus concilii acta et Remigiani archimonasterii basilicae, in qua habitum est, dedicationis historiam habes parte I hujus Saeculi Tunc Hermannus Wiltoniensis erat episcopus, sed cum sedem suam anno 1078 Sarisberiam transtulerit, noster auctor ex nova sede eum denominat. In concilio, ut videtur, Romano, anno 1049, paulo antequam Leo in Gallias ad dedicandam basilicam Remigianam veniret. Is erat unus e septem episcopis cardinalibus, cujus sedes Portuensi episcopatui unita est. Hinc patet falsos fuisse eos qui Vulfrici mortem anno 1049 consignant. Hoc quippe anno mense Octobri Remis interfuit concilio in ecclesia Remigiana habito. Anno 1066 Willelmus Angliam occupavit. Egelsino abbati Augustinensi, qui regis indignationem incurrerat, non comparenti Scotlandus Nortmannus suffectus est. Ejus Vica data est Saeculo superiori ad annum 988. Missus fuit a Vitaliano papa in Angliam, simul cum Theodoro archiepiscopo. De his Saec. II ad annum 690, ex Beda, etc. Colitur IX Januarii. Is ex Anglis primus Augustiniano monasterio praefuit saeculo VIII labente. Bedae Historiae scribendae auctor fuit. Nusquam inter sanctos colitur, sicut nec Joannes abbas infra memoratus, qui secundus ejusdem monasterii abbas fuit. Obiisse dicitur an. 618. Ethildritae Vita a Thoma Eliensi monacho scripta habetur Saec. II Bened. ad an. 679, pag. 738, ubi plura de Sexburga et Mildtretha hic memoratis, sicut et de Eliensi monasterio. Cedwala, Westsaxiae rex, et Wolf, ejus frater, a nonnullis Mulus dictus. Monasterium Rotonense in minori Britannia S. Salvatori dicatum, vulgo Rhedon, hodieque celebre sub S. Mauri Congregatione. Aliis Jambertus, ex abbate Augustinensi factus archiepiscopus an. 763. Theodori Vitam dedimus ad an. 690. De aliis egimus Saeculo sequenti ad an. 732, pag. 528. Papebrochius substituit pro hac voce, capitulo; sed capitolium passim medii auctores vocabant. Is Augustinum, ut omnes norunt in Angliam advenientem suscepit, a quo et ad fidem adductus est. Vide ipsius Augustini Vitam cap. 16, etc., saec. XI, pag. 511. De eo plura inferius. Fuerat Silvanectensis in Belgica II episcopus, quem Berta, Chariberti regis Francorum filia, cum in Angliam venit Aethelberto nuptura, secum adduxit. Ejus festivitas infra dicitur mense Maio celebris De hoc Bollandus die 6 Januarii. Ea in urbe alteram olim sedem habebat episcopus Morinorum. Hodie Tervannensi episcopatu in tres dioeceses diviso, episcopum proprium habet Bolonia qui suffraganeus est archiepiscopi Remensis. Eo nomine, etiam Anglorum leges sanctimonialem feminam designabant. Vetustissimum monasterium comitatus Berkeriae ad Tamesis et Occae confluentes.

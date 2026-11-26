@@ -1,25 +1,24 @@
 ---
-id: pl.219.3999
-sigla: pl.219.index-on-clerics
+id: pl.219.3999.la
+work: pl.219.3999
 title: "Index on clerics"
-work: "Index on clerics"
 creator: "The Editors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 219"
-columns: "219–0734"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 219"
+columns: "219–734"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3999.xml)"
 status: current
-anchors: "sigla.reference — {#pl.219.colN}"
+anchors: "migne-column — {#pl.219.colN}"
 ---
 
 # Index on clerics
 
 **Author**: The Editors  
 **Series**: PL 219  
-**Columns**: 219–0734  
-
+**Columns**: 219–734  
 [219] {#pl.219.219}
 Index de clericis
 LXXXV. INDEX DE CLERICIS, REFERENS ORDINE LOGICO MINISTRORUM INFERIORUM JURA, VARIAS OBLIGATIONES, ET DE ILLIS SS. PATRUM SENTENTIAS.
@@ -28,13 +27,13 @@ LXXXV. INDEX DE CLERICIS, REFERENS ORDINE LOGICO MINISTRORUM INFERIORUM JURA, VA
 I.-- De causis clericorum.
 
 
-[0731] {#pl.219.0731}
+[731] {#pl.219.731}
 De modo recipiendi accusationem adversus clericos, S. Eutychianus papa, V, 172.--Nulli clerico licere causam in publico examinare, S. Silvest. papa, VIII, 835 . Nemo clericum in publico examinet, ibid., 839 . Nullus clericus, vel diaconus aut presbyter, propter suam causam intret curiam, ibid. --De accusationibus clericorum, S. Julius papa, VIII, 986 , 988 .--Si intra annum causam suam agere neglexerit, vocem ejus deinceps nemo audiat, S. August., XXXIII, 234 .--Causae clericorum, S. Leo Magnus, LVI, 867 .--Clericorum causae ad episcopum pertinent, S. Gregor. Magn., LXXVII, 653 , 1150 et seq., 1217 . Presbyterorum causas difficiliores ad se evocabat, ibid., 653 . Presbyterorum causae ad canonum normam definiendae, ibid., 707 . Mulieres testes producuntur adversus clericos, ibid., 633 , 634. Clericos sacros carne lapsos irrevocabiliter deponunt antiqui canones, ibid., 694 , 695 , 464 , 724 . Non solum propter crimina publica, sed et propter occulta irrevocabiliter deponebantur clerici, ibid., 988 . Presbyter qui post depositionem ad ministerium accedere ausus est, communione usque ad mortem privatur, ibid., 728 , 729 . Clerici stupratores deponuntur et in monasterio poenitentiam acturi includuntur, ibid., 637 . Presbyter in idololatriam et sodomiam lapsus in carcerem retrudendus, ibid., 1069 . Is poenam canonicam sustinere non debet, contra quem canonica non est prolata sententia, ibid., 612 . Ne coram laicis in jus vocentur clerici, ibid., 802 .--Clerici judices saeculares non adeant, Carol. Magn., XCVII, 767 . Ne clerici cujuslibet ordinis apud alios quam apud episcopos accusentur, ibid., 802 . Accusatores clericorum sine probatione non recipiantur, ibid., 808 . Clerici a suis metropolitanis vel a comprovincialibus audiantur, ibid., 810 . Nullus clericus vel abbas ad judicia saecularia sine jussione proprii episcopi ire praesumat, ibid., 817 . Accusatio clericorum intra provinciam fiat, ibid., 891 . Clericus inconsulto episcopo ad judicem saecularem non pergat, ibid., 908 .--Quod non oporteat clericos habentes adversus invicem negotium proprium episcopum relinquere, et ad saecularia judicia convolare, Amal. Met., CV, 881 ; Isidor. Mercat., LXXX, 307 . Clerici publica judicia non appellent, ibid., 329 ; Burchardus, CXL, 655 . Clerici ab alienis judicibus non constringantur, ibid., 659 .--Nullus clericorum alium nisi scripto criminetur, Ivo Carnot., CLXI, 497 . De depositione clerici maledicti, ibid., 748 . Clericus foenerator deponatur, ibid., 804 . Proprii gradus amissione multentur militaria arma clerici ferentes, ibid., 1169 . De negotiis et causis clericorum, ibid., 1189 . Apud saecularem judicem nullus clericus conveniatur nisi permissu ipsius episcopi, ibid. Intra provinciam et a comprovincialibus tantum causa est audienda, ibid., 1190 . Qualiter volens accusare sacerdotem debet se habere, ibid. Populus sacerdotem arguere vel increpare non debet, ibid., 1191 , 1192 . De Accusationibus, ibid., 1194 . Sacerdotes nonnisi a viris idoneis et probatis accusari possunt, ibid., 1195 . Nec clerici in accusatione laicorum, nec laici in accusatione clericorum sunt suscipiendi, ibid. De Testibus in accusatione recipiendis, ibid., 1199 . De Appellationibus, ibid., 1207 . De clericis sola infamia absque testibus accusatis, ibid., 1211 .--Adulator vel proditor clericus ab officio degradetur, Gratian., CLXXXVII, 243 . Removeatur ab officio clericus maledicus, ibid. Degradetur clericus qui usuras accipere detegitur, ibid., 246 . De sacris ordinibus lapsi reparari non possunt, ibid., 258 . Juramentum a sacerdotibus non est exigendum, ibid., 603 . Sacerdos a populo accusatus juramento innocentiam suam asserat, ibid., 604 . Laicus clericum non accuset. ibid., 638 , 639 , 640 . Quod clericus apud saeculares judices accusandus non sit, ibid., 819 , 820 , 821 . Presbyter apud episcopum tantum judicari debet, ibid., 832 . Sacerdotes a regibus sunt honorandi, non judicandi, ibid., 833 .
 
 ### II.-- De iis quae clericis praecipiuntur.
 
 
-[0732] {#pl.219.0732}
+[732] {#pl.219.732}
 II.-- De iis quae clericis praecipiuntur.
 Clerici nonnisi altari et sacrificiis deservire debent, S. Cyprian., IV, 399 .--Clericorum officium in sepeliendis cadaveribus, S. Hieronym., XXII, 330 . Oculos castos servent clerici et linguam, id., XXVI, 538. Abstinentia vini eis praecipitur, id., XXII, 536 . Fugiant mulieres, ibid., 531 . Ad prandia non eant, ibid., 536 . Nunquam de manibus clerici sacra lectio deponatur, ibid., 533 . Clericorum coelibatus, id., XXIII, 340 .--Clerici quantumvis eruditi artificio victum quaerant, S. Leo Magn., LVI, 886 . Victum et vestimentum sibi artificiolo vel agricultura absque officii sui detrimento praeparent, ibid., 883 . Poena clericorum qui ad gradum ampliorem nolunt promoveri, id., CLVI, 873 , 877 .--Clerici orationem Dominicam quotidie dicere debent, S. Benedictus, LXVI, 448, 450.--Clerici in Ecclesia officium persolvunt, S. Gregor. Turon., LXXI, 864 .--Clerici itinerantes recitando breviario obstricti, S. Germ. Paris., LXXII, 411 . Clericorum recitandi cursus seu Breviarii obligatio quae, ibid., 409 .--Clerici suam Ecclesiam deserentes, etiam alterius curandae causa, coercendi, S. Gregor. Magn., LXXVII, 1000 , 1001 . Clericorum vita et officia, id., LXXXIII, 1156 .--Clericus in ecclesia in qua praetitulatus est, permaneat, Carol. Magn., XCVII, 708 . Omnes clerici episcopis suis subjecti sint, ibid., 711 .--Artificio victum quaerant, Isid. Mercat., CXXX, 341 . De clericis qui ad matutinum vel vespertinum non conveniunt, ibid., 578 .--Clerici episcopis suis obtemperent, Atto Vercell., CXXXIV, 37 .--Clericus honesto artificio victum sibi quaerat, Ivo Carnot., CLXI, 486 . Clerici superflua pauperibus erogent, ibid., 888 .--Clerici culparum suarum (leviorum) confessionem alternatim facere debent in capitulo, Robert. Pull., CLXXXVI, 1082 .--Corripiantur clerici, qui officiis matutinis vel vespertinis se subtrahunt, Gratianus, CLXXXVII, 427 .--De scientia clericorum, Philipp. de Harveng., CCIII, 693 . De justitia clericorum, ibid., 707 . De continentia clericorum, ibid., 727 . De obedientia clericorum, ibid., 840 . Clericis quaedam praecepta propria, ibid., 715 .--Clericus dives in conscientia pauper sit in pecunia, Petrus Cantor., CCV, 74.--Clerici ad residentiam personalem apud suas Ecclesias compellantur, Innocentius III, CCXIV, 93 .
 
@@ -45,7 +44,7 @@ Vetitum de clericis tutorem vel curatorem testamento suo constituere, S. Cyprian
 ### IV.-- De juribus clericorum.
 
 
-[0734] {#pl.219.0734}
+[734] {#pl.219.734}
 IV.-- De juribus clericorum.
 An patrimonio spoliandi, S. Ambros, XVI, 68 .--Clerici ab omnibus publicis functionibus immunes, S. August., XLIII, 777 . Eorum immunitates violat Chilpericus, id., LXXI, 345 . Clericis poenitentiae vel morum conversionis gratia licet ad monasteria confugere, id., LXXVII, 496 . Clericis Ecclesiae fideliter deservientibus stipendia debentur, ibid., 834 .--Nemo ecclesiasticus testificari compellatur, Carol. Magn., XCVII, 809 .--Licere clericis si injuste fuerint excommunicati, vicinos adire episcopos, Isid. Mercat., CXXX, 273 .--Clerici possunt fieri monachi, Regin. Prum., CXXXII, 384 .
 

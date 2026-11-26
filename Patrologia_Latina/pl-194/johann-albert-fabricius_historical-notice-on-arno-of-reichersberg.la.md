@@ -1,17 +1,17 @@
 ---
-id: pl.194.4787
-sigla: pl.194.historical-notice-on-arno-of-reichersberg
+id: pl.194.4787.la
+work: pl.194.4787
 title: "Historical notice on Arno of Reichersberg"
-work: "Historical notice on Arno of Reichersberg"
 creator: "Johann Albert Fabricius"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 194"
+authority-type: father
+edition: "PL 194"
 columns: "194"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4787.xml)"
 status: current
-anchors: "sigla.reference — {#pl.194.colN}"
+anchors: "migne-column — {#pl.194.colN}"
 ---
 
 # Historical notice on Arno of Reichersberg
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.194.colN}"
 **Author**: Johann Albert Fabricius  
 **Series**: PL 194  
 **Columns**: 194  
-
 [194] {#pl.194.194}
 Notitia historica
 NOTITIA HISTORICA.(FABRIC. Biblioth. med. et inf. Lat., tom. I, pag. 137)

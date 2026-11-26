@@ -1,17 +1,17 @@
 ---
-id: pl.098.2223
-sigla: pl.98.sermon-on-the-founding-of-a-basilica
+id: pl.098.2223.la
+work: pl.098.2223
 title: "Sermon on the Founding of a Basilica"
-work: "Sermon on the Founding of a Basilica"
 creator: "Uncertain author (Charlemagne?)"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 98"
+authority-type: father
+edition: "PL 98"
 columns: "98"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2223.xml)"
 status: current
-anchors: "sigla.reference — {#pl.98.colN}"
+anchors: "migne-column — {#pl.98.colN}"
 ---
 
 # Sermon on the Founding of a Basilica
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.98.colN}"
 **Author**: Uncertain author (Charlemagne?)  
 **Series**: PL 98  
 **Columns**: 98  
-
 [98] {#pl.98.98}
 Sermo de fundatione basilicae
 APPENDICULA AD SCRIPTA B. CAROLI MAGNI. Caroli Magni imperatoris sermo de fundatione Aquisgranensis basilicae Marianae, illiusque consecratione per Leonem III papam. (Ex Miraeo, Opera Diplomatica.)
@@ -54,5 +53,5 @@ Decrevimus etiam ex assensu et benevolentia omnium principum regni, qui ad hoc f
 Nunc ergo quia locum hunc majestate regiae sedis, domni apostolici decreto, et nostra imperiali potentia, nostro assensu exaltavimus, honestate vero hujus templi et plurimorum sanctorum veneratione magnificavimus, decet nec incongruum videtur (cum ad hoc nimium figitur noster animus) ut petitio mea, cujus vos non solum auditores, sed benevolos factores fieri exoravi, apud vos obtineat, quatenus non solum clerici et laici, loci hujus indigenae, sed et omnes incolae et advenae, hic inhabitare volentes, praesentes et futuri, sub tuta et libera lege sine omni servili conditione vitam agant, ac omnes pariter, ex avis et atavis ad hanc sedem pertinentes, licet alibi moram facientes, ab hac lege quam dictavero in praesentiarum, a nullo successore nostro vel ab aliquo machinatore, legum subversore, infringantur, nunquam de manu regis alicui personae nobili vel ignobili in beneficio tradantur.
 
 
-[98] {#pl.98.98}
+[98] {#pl.98.98.2}
 Etsi nonnulla titulorum seu dignitatum vocabula suspectum mihi reddant hunc sermonem, nolui tamen omittere nobilissimae apud Germanos inferiores basilicae encomium. Perstat ea hodieque forma rotunda, cum duplici ordine columnarum e marmore praestantissimo, cum cancellis aereis et alio pretiosissimo ornatu, quem Eginhartus in Caroli Magni Vita, et Petrus Becanus, canonicus Aquisgranensis, in sua historia Aquisgranensi, fuse describunt. Sigebertus noster in chronico ad an. 795: « Carolus Magnus exstruxit Aquisgrani basilicam plurimae pulchritudinis, ad cujus structuram a Roma et Ravenna columnas et marmora devehi fecit. » Carolus Magnus, dicit legem Salicorum esse distinctam a lege Francorum. Granus. Hunc Neronis imperatoris fratrem faciunt, sed nullo auctore classico fulti. Nemo certe e vetustis scriptoribus illius meminit. Leone. Leo III papa ex Italia in Galliam ad Carolum Magnum bis, nimirum an. 799 et 804 venit. Nisi fallor, consecratio basilicae Aquisgranensis ad prius Leonis iter est referenda. Declarat duplicem esse Franciam, Orientalem et Occidentalem

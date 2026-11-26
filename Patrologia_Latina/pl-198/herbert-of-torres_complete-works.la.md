@@ -1,17 +1,17 @@
 ---
-id: pl.198.5528
-sigla: pl.198.complete-works
+id: pl.198.5528.la
+work: pl.198.5528
 title: "Complete Works"
-work: "Complete Works"
 creator: "Herbert of Torres"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 198"
+authority-type: father
+edition: "PL 198"
 columns: "198"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5528.xml)"
 status: current
-anchors: "sigla.reference — {#pl.198.colN}"
+anchors: "migne-column — {#pl.198.colN}"
 ---
 
 # Complete Works
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.198.colN}"
 **Author**: Herbert of Torres  
 **Series**: PL 198  
 **Columns**: 198  
-
 [198] {#pl.198.198}
 Opera omnia
 OPERA OMNIA HERBERTI TURRITANI.

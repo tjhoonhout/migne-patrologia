@@ -1,17 +1,17 @@
 ---
-id: pl.211.1298
-sigla: pl.211.index-to-marianus
+id: pl.211.1298.la
+work: pl.211.1298
 title: "Index to Marianus"
-work: "Index to Marianus"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 211"
+authority-type: father
+edition: "PL 211"
 columns: "211"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1298.xml)"
 status: current
-anchors: "sigla.reference — {#pl.211.colN}"
+anchors: "migne-column — {#pl.211.colN}"
 ---
 
 # Index to Marianus
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.211.colN}"
 **Author**: Uncertain author  
 **Series**: PL 211  
 **Columns**: 211  
-
 [211] {#pl.211.211}
 Index in Marianum
 INDEX IN MARIANUM ADAMI ABBATIS PERSENIAE Revocatur Lector ad numeros crassiores texui insertos.
@@ -57,5 +56,5 @@ U
 V Refrigerium congregationum sanctarum B. Virgo, 117 Refugium tutissimum B. Virgo, 173. Regina angelorum B. Virgo, 12, 24, 127. Regina coelorum B. Virgo. Regina justitiae B. Virgo, 50, 178, 179. Regina mundi B. Virgo, 133, 144, 209. Regina virtutum B. Virgo, 19, 151. Remedium nostrum B. Virgo, 118. Revocatio errantium B. Virgo, 133. Rosa mystica B. Virgo, 228. Sacerdos spiritualis B. Virgo, 213, 214. Salus certa B. Virgo, 133. Sanctitas B. Virginis dicitur via virtutis, 52. Sanitas a B. Virgine obtinetur, 21, 170, 171, 172, 173. Satietas congregationum sanctarum B. Virgo, 117. Scala dicitur B. Virgo, 171. Scirpus B. Virginis inconsumptibilis, 143. Semita nostra ad coelum B. Virgo, 130. Signum praedestinationis pietas in Mariam, 227. Silentium B. Virginis, 26, 27. Simon Wagnerech laudatus, 208, 209. Sol dicitur B. Virgo, 134, 135. Spes desperatorum B. Virgo. 173. Spes veniae unica B. Virgo, 133. Sponsa Dei B. Virgo, 133, 172. Sponsa Numinis undique purissima B. Virgo, 186. Stella maris B. Virgo, 127, 136, 152, 204. Suavitas singularis, B. Virgo, 133. Subsidium in tribulatione B. Virgo, 133. Subventio in oppressione B. Virgo, 134. Terminus miseriae B. Virgo, 28. Terra nova Virginis uterus, 64. Thesauri indeficientes in B. Virgine, 133. Umbraculum mundi B. Virgo, 209. Uncta oleo invisibili B. Virgo, 142, 213, 214. Uterus Mariae summi Regis cathedra, 141. Uterus Virginis terra nova, 64. Utilitas ex amore B. Virginis, 155. Vallis virgineae humilitatis, 28. Vasculum purum virginitatis B. Virgo, 172. Vellus dicitur Mariae virginitas, 129, 130. Vena vitae amoena B. Virgo, 229. Venire Dei quid sit, 44, 45, 46 Via communis salutis B. Virgo, 131. Via Dei B. Virgo, 49, 131, 174. Via expers asperitatis et duritiae, expers ignorantiae, et erroris B. Virgo, 131. Via nostra ad Deum B. Virgo, 50, 175. Via virtutis dicitur sanctitas B. Virginis, 52. Via vitae, per quam ad nos venit Rex virtutum B. Virgo, 50, 51, 118, 176. Via multipliciter B. Virgo, 175, 176. Vinea nostra B. Virgo, 29. Virga Aaron B. V. et quare, 19, 169, 170. Virga directionis. B. V. 19. Virga fortis et ferrea, qua mundi princeps prosternitur, B. V. 24. Virga Moysis B. V. et quare, 19, 163, 164, 165, 166, 167, 168, 169. Virga nostrae correctionis B. V. 23, 37. Virga pietatis B. Virgo, 36. Virga qua corrigitur mundus B. V. 17. Virga, qua corripitur iniquitas orbis B. Virgo, 145. Virga de radice Jesse B. Virgo, 12, 14, 15, 16, 18, 19, 30, 34, 35, 36, 41, 158, 159, 160, 161. Virga virtutis Dei B. V. 18, 19, 38. Virginitas Mariae dicitur vitis, 19. Item vellus, 129, 130. Humilitatis merito fecunda, 145. Designata per aurum, 147. Ejus cum fecunditate nexus, 186. In partu aucta, 2, 6, 207. Virtutes Mariae ultimi fines dicuntur, 115, 116. Virtutes omnes in B. Virgine congestae, 179. Vita B. Virginis quae fuerit, 142, 143. Vitia recursu ad B. Virginem vincuntur, 119, 120, 127. Vitis dicitur Mariae virginitas, 29.
 
 
-[211] {#pl.211.211}
+[211] {#pl.211.211.2}
 The following index applies only to the works of Adamus Perseniae found between columns 0695 and 780 of this volume.

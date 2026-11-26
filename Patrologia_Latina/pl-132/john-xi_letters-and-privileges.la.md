@@ -1,17 +1,17 @@
 ---
-id: pl.132.6182
-sigla: pl.132.letters-and-privileges
+id: pl.132.6182.la
+work: pl.132.6182
 title: "Letters and privileges"
-work: "Letters and privileges"
 creator: "John XI"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 132"
+authority-type: father
+edition: "PL 132"
 columns: "132"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6182.xml)"
 status: current
-anchors: "sigla.reference — {#pl.132.colN}"
+anchors: "migne-column — {#pl.132.colN}"
 ---
 
 # Letters and privileges
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.132.colN}"
 **Author**: John XI  
 **Series**: PL 132  
 **Columns**: 132  
-
 [132] {#pl.132.132}
 Epistolae et privilegia
 JOANNIS PAPAE XI EPISTOLAE ET PRIVILEGIA.
@@ -92,5 +91,5 @@ In nomine Dei Patris, ego JOANNES papa notificamus omnibus sanctae Dei Ecclesiae
 Signum + Joannis papae, qui hunc privilegium fieri jussit.
 
 
-[132] {#pl.132.132}
+[132] {#pl.132.132.2}
 Haec bulla non est a suspicione remota. [JAFFE.]

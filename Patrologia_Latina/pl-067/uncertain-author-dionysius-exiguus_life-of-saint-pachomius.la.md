@@ -1,17 +1,17 @@
 ---
-id: pl.067.2405
-sigla: pl.67.life-of-saint-pachomius
+id: pl.067.2405.la
+work: pl.067.2405
 title: "Life of Saint Pachomius"
-work: "Life of Saint Pachomius"
 creator: "Uncertain author; Dionysius Exiguus"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 67"
+authority-type: father
+edition: "PL 67"
 columns: "67"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2405.xml)"
 status: current
-anchors: "sigla.reference — {#pl.67.colN}"
+anchors: "migne-column — {#pl.67.colN}"
 ---
 
 # Life of Saint Pachomius
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.67.colN}"
 **Author**: Uncertain author; Dionysius Exiguus  
 **Series**: PL 67  
 **Columns**: 67  
-
 [67] {#pl.67.67}
 Vita S. Pachomii
 VITA SANCTI PACHOMII A DIONYSIO LATINE ADORNATA.

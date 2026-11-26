@@ -1,17 +1,17 @@
 ---
-id: pl.072.6808
-sigla: pl.72.various-verses
+id: pl.072.6808.la
+work: pl.072.6808
 title: "Various verses"
-work: "Various verses"
 creator: "Martin of Braga"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 72"
+authority-type: father
+edition: "PL 72"
 columns: "72"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6808.xml)"
 status: current
-anchors: "sigla.reference — {#pl.72.colN}"
+anchors: "migne-column — {#pl.72.colN}"
 ---
 
 # Various verses
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.72.colN}"
 **Author**: Martin of Braga  
 **Series**: PL 72  
 **Columns**: 72  
-
 [72] {#pl.72.72}
 Varii versus
 B. MARTINI DUMIENSIS EPISCOPI VARII VERSUS.
@@ -31,7 +30,7 @@ Post evangelicum bisseni dogma senatus, Quod regnum Christi toto jam personat or
 ### EJUSDEM IN REFECTORIO.
 
 
-[0052C] {#pl.72.0052c}
+[52C] {#pl.72.52c}
 EJUSDEM IN REFECTORIO.
 Non hic auratis ornantur prandia fulcris: Assyrius murex nec tibi sigma dedit. Nec per multiplices abaco splendente cavernas, Ponentur nitidae codicis arte dapes. Nec scyphus hic dabitur, rutilo cui forte metallo Crustatum stringat tortilis ansa latus. Vina mihi non sunt Gazetica, Chia, Falerna, Quaeque Sarapteno palmite missa bibas. Sed quidquid tenuis non complet copia mensae, Suppleat hoc petimus gratia plena tibi.
 
@@ -40,5 +39,5 @@ EPITAPHIUM EJUSDEM.
 Pannoniis genitus, transcendens aequora vasta, Galliciae in gremium divinis nutibus actus, Confessor, Martine, tua hac dicatus 1 in aula Antistes, cultum instituit ritumque sacrorum; Teque, patrone, sequens famulus Martinus eodem Nomine, non merito, hic in Christi pace quiesco.
 
 
-[72] {#pl.72.72}
+[72] {#pl.72.72.2}
 Sic Bollandiani Act. sanct. Martini tom. III, pag. 89, num. 13. Al., dicatur.

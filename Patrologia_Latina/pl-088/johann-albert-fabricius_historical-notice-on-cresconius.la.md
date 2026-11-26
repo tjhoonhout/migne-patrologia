@@ -1,17 +1,17 @@
 ---
-id: pl.088.4701
-sigla: pl.88.historical-notice-on-cresconius
+id: pl.088.4701.la
+work: pl.088.4701
 title: "Historical notice on Cresconius"
-work: "Historical notice on Cresconius"
 creator: "Johann Albert Fabricius"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 88"
+authority-type: father
+edition: "PL 88"
 columns: "88"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4701.xml)"
 status: current
-anchors: "sigla.reference — {#pl.88.colN}"
+anchors: "migne-column — {#pl.88.colN}"
 ---
 
 # Historical notice on Cresconius
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.88.colN}"
 **Author**: Johann Albert Fabricius  
 **Series**: PL 88  
 **Columns**: 88  
-
 [88] {#pl.88.88}
 Notitia historica
 NOTITIA HISTORICA IN CRISCONIUM.(Fabric. Bibl. med. et inf. aetatis.)

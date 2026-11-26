@@ -1,17 +1,17 @@
 ---
-id: pl.035.2835
-sigla: pl.35.questions-on-the-gospels
+id: pl.035.2835.la
+work: pl.035.2835
 title: "Questions on the Gospels"
-work: "Questions on the Gospels"
 creator: "Augustine of Hippo"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 35"
+authority-type: father
+edition: "PL 35"
 columns: "35"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2835.xml)"
 status: current
-anchors: "sigla.reference — {#pl.35.colN}"
+anchors: "migne-column — {#pl.35.colN}"
 ---
 
 # Questions on the Gospels
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.35.colN}"
 **Author**: Augustine of Hippo  
 **Series**: PL 35  
 **Columns**: 35  
-
 [35] {#pl.35.35}
 Quaestiones Evangeliorum
 S. AURELII AUGUSTINI HIPPONENSIS EPISCOPI QUAESTIONUM EVANGELIORUM LIBRI DUO.
@@ -45,7 +44,7 @@ LIBER PRIMUS. Quaestiones in Evangelium secundum Matthaeum.
 ### QUAEST. I. MATTH. c. XI, V\ 27.
 
 
-[1323] {#pl.35.1323}
+[1323] {#pl.35.1323.2}
 QUAEST. I. [MATTH. c. XI, V\ 27.]
 Cum diceret, Nemo novit Filium nisi Pater, non dixit, Et cui voluerit Pater revelare; quemadmodum cum diceret, Nemo novit Patrem, nisi Filius, addidit, et cui voluerit Filius revelare. Quod non ita intelligendum est, quasi Filius a nullo possit cognosci, nisi a Patre solo; Pater autem non solum a Filio, sed etiam ab eis quibus revelaverit Filius. Sic enim potius dictum est, ut intelligamus et Patrem et ipsum Filium per Filium revelari; quia ipse est menti nostrae lumen: ut quod postea intulit, et cui voluerit Filius revelare, non tantum Patrem, sed etiam Filium accipias: ad totum enim quod dixit, illatum est. Verbo enim suo ipse Pater declaratur: verbum autem non solum id quod per verbum declaratur, sed etiam seipsum declarat.
 
@@ -56,7 +55,7 @@ Quod discipuli Domini coeperunt vellere spicas, et manducare, quod nisi confrica
 ### III. Ib. XII, 20.
 
 
-[1324] {#pl.35.1324}
+[1324] {#pl.35.1324.2}
 III. [Ib. XII, 20.]
 In lino fumigante 6 notandum quia et desertum lumine facit putorem.
 
@@ -592,5 +591,5 @@ Quod scriptum est de Domino, Finxit se longius ire, non ad mendacium pertinet. N
 43 Quod Dominum in passione exuerunt veste propria, et induerunt fucata (Matth. XXVII, 28) , significati sunt hi haeretici, qui eum aiunt non verum corpus habuisse, sed fictum.
 
 
-[35] {#pl.35.35}
+[35] {#pl.35.35.2}
 De subsequente opere vide librum 2, cap. 12, Retractationum, col. 634, a verbis, Sunt quaedam expositiones, usque ad col. 635, verbis, Non ita scriptum est. M. Scripti versus Christi annum 400. Horum librorum aetatem colligimus non modo ex Retractationum serie, ubi locum habent inter opuscula circiter annum Christi 400 edita; sed etiam ex illis Augustini verbis, lib. 2, quaest. 13: « Jam clarificata, inquit, Ecclesia et liberato populo Gentium a dominatione daemoniorum, in abditis agunt sacrilegos ritus suos qui Christo credere noluerunt. » Quae profecto verba significant id temporis non licuisse palam colere idola: quam in rem leges anno 399 dedit imperator Honorius. Quaestionum Evangeliorum libri duo emendati sunt ad Mss. Victorinos duos, ad Sorbonicum, Vaticanum, Michaelinum Cisterciensem, Arnuliensem, Corbeiensem qui annos fere 900 praefert: ad lectiones variantes Lovaniensium ex tribus quatuorve codicibus: ad editos etiam Rat. Am. Er. et Lov. Comparavimus praeterea eas omnes editiones initio Retr. et Confess. t. 1, memoratas. M. Quaestionum titulos ab Erasmo et Lovaniensibus immerito rejectos huc revocamus ex Mss. et antiquioribus editis. In editis haec quaestio sic incipit, trundinem quassatam Judaeos dicit, propter quod et unum erant, et ab invicem discrepabant. tum sequitur, In lino fum gante, etc. At in Mss. omnibus caret prima illa parte; adeoque in Quaestionum elencho praenotatur, non, de arundine quassata; sed hocce titulo, de lino fumigante. Am. Er. et Lov. sic cum expulsa esset justitia, negligentia subsecuta est. Emendamus ad octo Mss. et ad editionem Ratisponensen. Mss. Corb. et Sanvictorini duo, virtutum spiritibus. Rat. Am. Er. et octo Mss., sanctitatem. Er. Lugd. Ven. Lov. habent, zizania dicitur. Quod primo separatur, zizania dicitur. [M.] Sic Rat. et Ms. Cisterciensis. At alii codices, lex. II Retract. cap. 12. Tres Mss., Convenienter enim etiam nunc fulgur, etc. Alii totidem, Convenienter etenim jam nunc fulgur, etc. Editio Am., sexies quim eos, etc. Sic etiam plerique Mss. apud quos rursum paulo infra legebamus, sexies quini: ubi in editis habetur, sexies quinque impressam, etc. In Mss. quaestio quadragesima quinta incipit ab istis verbis, Error haereticorum: nec praemittuntur illa, Quod Petrus necdum solidatus, etc., horum tamen loco in quibusdam codicibus ponitur, De trina, vel, In trina Petri negatione. Praeterea in editis Rat. Am. et Er. ad istam quaestionem haec subjiciuntur: Notandum, quod Petrus semel ante primum galli cantum negavit Dominum, illos significasse qui Christum ante resurrectionem Deum esse non putaverunt, ejus morte turbati. Illud autem quod bis ante secundum galli cantum, eos qui nunc in illo vel secundum Deum, vel secundum hominem, vel secundum utrumque errant, et ideo veritatem negant ante Ecclesiae resurrectionem: ut primus galli cantus intelligatur capitis resurrectio, hoc est ipsius Domini; secundus autem ipsius, sed in corpore universae Ecclesiae: quae absunt a caeteris codicibus, excepto uno Ms. Cisterciensi. Retract. lib.2, cap12. Rat. Am. et novem Mss., ante horam. Post Honorii leges contra idola datas anno 399. Vid. lib. 18 de Civit. Dei, cap. 54. Rat. et Ms. Cisterciensis, ministerium. Sic octo Mss. At editi excepto Rat., senescit. Et incidit in latrones, diabolum et angelos ejus. Editi, centies tantum. At Mss. codices, suffragante Eugypio, septies tantum. Sic profecto Augustinus in opere super Epistolam ad Galatas, cap. 2, v. 6, etc. Forte pro graeco, ecatontaplasiona, quod exstat. Matth. cap. 19, v. 29, et Marc. cap. 10, v. 30, legerat interpres, heptaplasiona. Duo Mss., spiritualis. Rat. et Ms. Cisterciensis, salvatores. Lugd. Ven. Lov., mensa est inops. [M.] Sic plerique Mss. At editi, quod in Scriptura de humanitate Christi dicitur, quam nec ipsi intelligere. De reliqua parte hujus quaestionis nihil habet ipsius titulus in Elencho, supra, pag. 1324. Exstat tamen etiam apud Eugypium, cum titulo auctiore his verbis: « Et de hydropico, vel de muliere curvata. » Editi, refragantibus Mss. addunt hic, assimilavit: pro quo subaudiendum est, comparamus. Et mox Rat. Am. et Er. habent, terrenis opinionibus vel operibus. Sic Ven. et Lov. dant hunc locum: vires sunt . . . ostendunt simplicitatem christiani populi . . . in affectu constituti. Sic etiam Lugd., ea tamen discrepantia, quod uncis septae sint hae voces, sunt, ostendunt, populi. [M.] Lov., participationem. Alii codices, partitionem: melius, uti supra, quaest. 17. Sic Rat. et quatuor Mss. At Am. et Er., Israelitis consideratoribus. Lov., Israelitis considerationibus. Ms. Michaelinus Israelitis consideratioribus. Rat. et duo Mss., Spiritu sancto plenos. Ita melioris notae Mss. necnon Rat. Am. et Er., nisi quod in his editionibus pro, Ecclesiam, legitur, Ecclesia. At apud Lov. habetur sic: Quae similiter in sacerdotes, atque in levitas Judaei, quisque operatur in Christi Ecclesia. Mss. paululum sibi refrigerari. Forte, palatum sibi, etc. Quatuor Mss. praesentia. Rat. et Ms. Cisterciensis, vinum populis praebitura. Mss. nostri omnes, jactantiam: et paulo infra pro, colorum fucis, habent, colorum locis. Editi, videbantur esse aliquid. Mss. quatuor, videntur. Qui codices, aliique e Mss. non addunt, esse aliquid: quod etiam ab antiquis Corbeiensibus versionis Vulgatae Bibliis abest; neque in graeco textu Apostoli est nisi, toîs dokoûsi, id est, juxta Augustini expositionem in Epistola ad Galatas, eis qui eminebant in Ecclesia. Tres probae notae Mss., secundum Catholicae regulam edisserat; omisso, fidei. Alius, secundum catholicam regulam edisserat. Rat. et quinque Mss., doctoribus. Sic Mss. At editi, cui adhibentur ad mysterium insinuandae aut requirendae veritatis. Rat. et duo Mss., immiserunt persecutiones Apostolis: moxque alii tres e Mss., et praedicatores Evangelii, etc. Hanc in templum annotationem Augustinus in praefixo huic operi Quaestionum elencho non recenset. Apud Lov. incipit sic, « Templum in Evangelio ipsum Deum hominem factum intelliges: » at alii codices nec « Deum » addunt, nec « factum. » Sic Er. Lugd. Ven. Lov., et in aliis locis ipse Augustinus. In B., verbum. [M.] Isthaec annotatiuncula neque computatur in Elencho superius proposito, neque hic omnibus in Mss.; sed in plurimis tamen atque etiam in Corbeiensi antiquissimo reperitur. Abest ab editis Am. et Er. At apud Rat. necnon in Ms. Sorbonico pertinet ad subsequentem librum Quaestionum in Matthaeum.

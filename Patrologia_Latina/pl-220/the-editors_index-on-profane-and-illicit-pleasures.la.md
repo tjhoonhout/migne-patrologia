@@ -1,25 +1,24 @@
 ---
-id: pl.220.4055
-sigla: pl.220.index-on-profane-and-illicit-pleasures
+id: pl.220.4055.la
+work: pl.220.4055
 title: "Index on profane and illicit pleasures"
-work: "Index on profane and illicit pleasures"
 creator: "The Editors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 220"
-columns: "220–0938"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 220"
+columns: "220–938"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4055.xml)"
 status: current
-anchors: "sigla.reference — {#pl.220.colN}"
+anchors: "migne-column — {#pl.220.colN}"
 ---
 
 # Index on profane and illicit pleasures
 
 **Author**: The Editors  
 **Series**: PL 220  
-**Columns**: 220–0938  
-
+**Columns**: 220–938  
 [220] {#pl.220.220}
 Index de profanis et illicitis voluptatibus
 CLXXI. INDEX DE PROFANIS ET ILLICITIS VOLUPTATIBUS, SENTENTIAS, DICTA, SERMONES, TRACTATUS, ET IPSOS LIBROS SS. PATRUM ET OMNIUM SCRIPTORUM PATROLOGIAE LATINAE COMPLECTENS.
@@ -35,7 +34,7 @@ INDEX DE PROFANIS ET ILLICITIS VOLUPTATIBUS.
 ### I.-- Amor profanus ex concupiscentia seu libidine procedens.
 
 
-[0891] {#pl.220.0891}
+[891] {#pl.220.891}
 I.-- Amor profanus ex concupiscentia seu libidine procedens.
 TERTULLIANUS.--Nihil amari potest sine eo per quod est id quod est, II, 759.--Dilectio perfecta est fugatrix daemonum et animatrix confessionis, 147.--Decor naturaliter invitator libidinis, I, 1317 .--Non de integra conscientia venit studium placendi per decorem, ibid. --Pulchritudinis usus et fructus, luxuria, 1319 .
 ARNOBIUS.--Mentem excaecat libido, exempla dantur, V, 1207.--Ad libidinem homines. proni atque ad voluptatum blanditias naturae infirmitate proclives, 1044.
@@ -46,12 +45,12 @@ ZENO (S.) Veron.--Necessario unicuique sinceri amoris est noscenda proprietas . 
 AMBROSIUS (S.).--Libidinis commotiones plerumque excitantur a diabolo, XIV, 1025 .--Homo avertere debet oculos animae, ne videant sentinam libidinum, XV, 1268 .--Libidini quisquis subditus est, servus est, XIV, 650 .--Carnis natura disciplinae repugnat, quia voluptati obtemperat, XIV, 363 .--Caro semper exaestuat, 368 .--Ejus fragilitas describitur, 167 , 168 , 825 .--Corde qui uritur, comburetur corpore, 891 .--Multa de cavenda libidine, ibid. --Saevus criminum stimulus libido est, quae nunquam quietum manere patitur affectum; nocte fervet, die anhelat, de somno excitat, a negotio abducit, a ratione revocat, aufert consilium, amantes inquietat, lapsos inclinat, castis insidiatur, potiendo inflammat, usuque accenditur, 538.--Tenera est amoris titillatio, quae improvisum affectum excitat, XVI, 1318 .--Non est vehementior natura ad diligendum quam gratia, 30 .--Quid tam insitum naturae, quam ut diligentem diligas, 113 ?--Lascivia plerumque latet sub tristi amictu mentis, 1318 .--Aerugo nostra lascivia est, aerugo nostra luxuria est, 742 .--Libido velut festuca, cito accenditur, propere consumitur, 1045 .--Juvenilis levitas obnoxia est mundi cupiditatibus, 296 .--Voluptas sola nos paradiso exuit, 1193 .
 
 
-[0892] {#pl.220.0892}
+[892] {#pl.220.892}
 HIERONYMUS (S.)--Amor impudicus quid agit, XXII, 1195 seqq. --Amare aliquid necesse est, 405 .--Verba dulcia amantium, 532 .--Blandas et dulces litterulas sanctus amor non habet, ibid. --Amare et amari saepe evenit magicis artibus, XXVI, 415.--Amor amore expulsus, XXII, 1080 .--Illiciti amores in sene evelli difficile, 957 .--Libidinosa mens ardentius inhonesta prosequitur, ibid. --Nemo potest duobus amoribus possideri, si carnis amator es, amorem spiritus non capis, XXIII, 1121 .--Fomenta libidinis, 553.--Amatorum misera conditio, 1071 .--Idolis servire, quid, XXII, 350 .--Idolum uniuscujusque id quod diligit, 400 .
 AUGUSTINUS (S.).--Amatores lubrici, ut sint formosi fallaces, non curant reprehensores veraces, XXXVI, 282 .--Semper se et suum corpus amat homo, XXXIV, 27 , 29 .--Amor pondus est quo animus fertur, XXXII, 858 ; XXXIII, 677 ; XLI, 342 .--Amate, sed quid ametis videte, XXXVI, 260 .--Amor aut ascendit, aut descendit, XXXVII, 1629.--Amor, cum pravus est, vocatur cupiditas aut libido, XXXVI, 124 .--Est amor qui ad omne recte factum, et amor qui ad omne peccatum ducit, 1026.--Amare non sic debemus homines, quomodo gulosi turdos, XXXV, 2038 .--Creatura, si diligatur ab homine qui Deum negligit, fit poenalis dilectori suo, XXXII, 138 .--Vitia quae sunt in amore, XLI, 632 .--Amor rerum inordinatus, non ipsa res in vitio est, 356 .--Inordinatus amor creaturae est peccatum, XXXVIII, 143 .--Amor rerum temporalium viscum est pennarum spiritalium, 646 , 1415 .--Amor illicitus, XXXIX, 1530 --Amor tartareus, XXXVII, 1816--Deum esse amorem turpis et vitio favens fingit libido, XLII, 374 .--Vis amoris impuri, XXXVIII, 584 , 883 .--Quantas molestias habeat, XXXVII, 1331.--Amor immundus in ima praecipitat, amor sanctus ad superna levat, 1618.--Quisquis amat carnaliter, necesse est ut cum zelo pestifero amet, XXXVI, 310 .
 
 
-[0893] {#pl.220.0893}
+[893] {#pl.220.893}
 Libido quid sit, XL, 496 .--Voluptas est sensuum. XLIV, 770 , 771 .--Libido vulgo de obscenis motibus corporis intelligi solet, XLI, 624 .--Libidines discernendae a sensibus, XLV, 1367 , 1368 .--Libidinis auctor diabolus, XLIV, 801 .--Malum peccati originalis, 142 .--Mala est libido spiritui resistens, XLV, 1161 .--Morbus, XLIV, 469 , 765 .--Vulnus naturae, 732 .--Poena peccati, 120 , 287 .--Latibulum quaerit, XLI, 426 , 427 .--Prae caeteris cupiditatibus turpis est, XLIV, 756 .--Merito pudet, XLI, 425 , 428 , 431 .--Quare, 431 ; XLV, 1161 .--Libidinis motus cur aliis magis pudendus est, XLI, 427 , 430 .--Libidinis morbus a nuptiarum negotio distinguendus, XLV, 1090 .--Libido non est fami caeterisque molestiis comparanda, XLIV, 773 .--Mentem absorbet, ibid. --Non sinit sancta cogitare, 808 .--Totum hominem commovet ac sibi vindicat, XLI, 424 .--Libido etiam inter conjugis frenanda, XLIV, 716 , 717 .--Cum vincitur, vincitur diabolus, 801 .--Libidinis impetus cantus gravitate fractus, 798 .--Libido pertinet ad naturam pecoris, ad poenam hominis, XLV, 1360 , 1363 , 1372 .--Libidinosi describuntur, XXXIV, 97 .
 JOANNES CASSIANUS.--De colluctatione carnis et spiritus, XLIX, 591 , 600 .--De libidine, 870 .--Libidinis memoria penitus excludenda, 1146.
 PROSPER (S.).--Concupiscentiae malae languores animae, LI, 285 .--Concupiscentia carnis adversus spiritum minui vel augeri potest, 349 .--Cum ea non pax sed bellum esse debet, 656 .--Quomodo homines diligendi, 465 .--De diversitate humanae affectionis, 448 .--Creaturis non adhaerendum, 438 .
@@ -65,7 +64,7 @@ BOETIUS.--Ebrio similis est qui bonis caducis adhaeret, LXIII, 724.
 FULGENTIUS (S.) Rusp.--Amor inordinatus, initium peccati, LXVII, 167 .--Defectus a summo bono ad infimum bonum, hoc est peccatoris proprium et voluntarium malum, ibid. --Amor mundanus cur vitiosus, ibid.
 
 
-[0894] {#pl.220.0894}
+[894] {#pl.220.894}
 VITAE PATRUM.--Amor impudicus amore divino vincitur, LXXIII, 563 .--Libido vivit etiam in senibus, 883 .--Libidinis tentatio molestiis superanda, 810 .--Libidinem daemones incendunt, 566 .
 GREGORIUS (S.) MAGNUS.--Voluptatis perfectio frustra quaeritur, LXXV, 667 .--Omnis descensus est in voluptate, 782 .--Deus nos docet carnis voluptates cavere, LXXVI, 363.--Contra mundi voluptates invehitur, 1113 .--Diabolus ad tentandum tempus observat, LXXV, 566 .--Quanta diaboli in decipiendo astutia, 1047 .--Ejus suggestiones variae, 1063 ; LXXVI, 716.--Malae cogitationes, unde procedant interrogandae et repellendae, LXXV, 587 , 628 , 629 .--Ab iis nemo immunis, 1146 .--Ratio instar dominae, si redeat, ordini redeunt cordis cogitationes et foris dejicitur immundus spiritus, 546 .--Libido carnem et per hunc omnia bene acta consumit, 201 .--Luxuria ignis est usque ad perditionem devorans, ibid. --Virus libidinis de radice nascitur elationis, 364 .--Concupiscentiae ostia consensus noster aperuit, unde innumera mala. LXXV, 660 .--Cor hominis abyssus, LXXVI, 77.--Custodiae cordis et vigilantiae necessitas, 118.--A rebus exterioribus ad cor redeundum, 330.--Humana corda dum terrena appetunt, diabolo conterenda se sternunt, 594.--Luxuriosi caecitas, quanta, LXXV, 1162 .--Luxuriosus tumultuantem cogitationum turpium in se turbam gestat, 667 .--Quandiu vivimus concupiscentiae incendium metuendum, LXXVII, 336 .--Quid iis qui concupiscentia repentina peccant faciendum sit, 113.--Voluptas et adolescentia vanae, 324.
 TAIO, Caesaraug. episc.--De luxuria, LXXX, 945 .
@@ -82,7 +81,7 @@ RABANUS MAURUS.--De concupiscentiae origine in peccato primi parentis, CVII, 491
 EULOGIUS (S.) Toletan.--De impio Mahumeti dogmate, sic habet: Sic fautor immunditiae et libidinum voluptatibus serviens omnes vos perennis luxuriae impuritatibus dedicavit, CXV, 767 .
 
 
-[0895] {#pl.220.0895}
+[895] {#pl.220.895}
 HAYMO Halberstat.--Illi ad custodiam animae sunt eligendi, qui per longa exercitia incentivum libidinis vel cupiditatis ardorem exstinguere didicerunt, CXVIII, 123 .--Semper nos carnalia trahere conantur ad inferna quibus omnimodis resistere debemus et insistere bonis et justis laboribus in castitate et continentia, 506 .
 PASCHASIUS RADBERTUS.--Discinctus miles ab impudicitiae incentore cito vincitur, CXX, 187, 188 .
 HINCMARUS Rhemensis.--Talis frequenter est pietas ex qua nascitur non semel impietas; cum vincente carnis affectu, charitati illi quae Deus est, charitas praeponitur corporalis, CXXV, 855 .--Quidam in vano accipiunt animam suam, dum ei curam carnis anteponunt, 850 .--Antiquus hostis vel per elationem, vel per luxuriam premit humanum genus, 873.--Luxuriae frena, quo liberius laxantur, eo noxius delectatur, ibid. --Perpendant luxuriosi qualem inhabitatorem, scilicet diabolum, habeant, qui, Scriptura docente, in locis humentibus, id est in lascivis et luxuria tepentibus cordibus requiescit, quos secum ad aeterna tormenta praeparat, 873, 874.--Qui ad perversa desideria ex carnis fetore arserunt olim cum sulfure et igne perierunt, 874.--Sic luxuriae crimen Job definiit ( XX, 12 ): Ignis usque ad perditionem devorans, 875.
@@ -98,7 +97,7 @@ ANDREAS, Vallumb. monac.--Sancti Arialdi modestia a teneris, CXLIII, 1440 .--Cle
 PETRUS DAMIANUS (S.).--Certe dignum est ut dilectio spiritualis amorem superet carnis, CXLIV, 346 .--Est enim amor inutilis aridus et insulsus, qui sic se occupat circa proximum ut non etiam porrigatur in Deum, 278 .--Cum tantopere non exigenti naturae sed impatienti gulae deserviunt, velint, nolint, libera libidinis frena luxantur, 231 .--Arguuntur qui in matrimonio, non gignendae proli, sed ingenitae deserviunt voluptati; qui non tam mariti, quam prolectarii, non conjuges, sed potius sunt amatores, 232.--Qui virtutum lapidibus festinat atrium sublime construere, prius necesse est inhorrentia carnalium delectationum dumeta purgare, 426 .--Si desideriorum passionumque carnalium sentes in carnis agro pullulare sinuntur, fame boni crescente; tota intus virtutum structura collabitur, 427 .--Ager pigri et stulti hominis urticis spinisque repletur, cum caro cujuspiam otiose viventis, non per disciplinam continui laboris excolitur, sed in voluptatis atque lasciviae mollitur desiderio et enutritur, ibid. --Homines pro quibus natus est Virginis Filius luxuriae volutabro delectantur, 232.--Incentivae libidinis fomites sunt avaritiae et materia cupiditatis, 233 .--Infelix cor meum, quod evangelica tenere mysteria centies perlecta non sufficit, semel aspectae formae memoriam non amittit 458 .
 
 
-[0896] {#pl.220.0896}
+[896] {#pl.220.896}
 BERNOLDUS.--De caelibatu sacerdotum utilis altercatio, CXLVIII, 1079 .
 ANSELMUS, (S.) Lucensis.--Canones de clericorum, sacerdotumque continentia, CXLIX, 516, 519.--Canones de conjugatis, 523, 524, 527, 528.
 LANFRANCUS (S.)--Illos qui carnaliter se amant, intervalla locorum quo prolixiora sunt, eo a mutuo amore impensius separant; eos vero quis sincera Christianae religionis jungit charitas, corporalis absentia minime disjungit, CL, 518 .--Hanc dilectionem propter Deum indeficientem confitetur, 520 .--Vere amicis est qui in misericordia nos increpat, hostis vero qui adulatur, ibid.
@@ -110,7 +109,7 @@ GOFFRIDUS, Vindoc. abb.--Anima carnem infecit, non caro animam, CLVII, 176 .--Lu
 ANSELMUS (S.), Cantuar.--Nihil amatur, nisi quod cognoscitur, CLVIII, 200 , 413 .--Ea homo diligit quae sine tristitia non amittit, 1140 .--Si adversitas earum rerum quas servus Dei contemnere debet, vos contristat, probatis vos plus quam oportet transitoria diligendo, minus quam decet aeterna diligere, 1140 .--Duo amores sunt, alter bonus, alter malus; alter dulcis, alter amarus, 897 .--Non se simul capiunt in uno pectore, ibid. --Concupiscentia, cupiditas, voluntas est, 335 .--Est bona et mala concupiscentia sicut est bona et mala voluntas. ibid. --Voluptas seu concupiscentia carnis est malum super omnia mala, 870 .--Cum homine nascitur, crescit, nec nisi mortuum deserit, ibid. --Non sentire appetitus, sed eis consentire peccatum est, 437.--Unicuique sua cupiditas est tempestas, 601 .--Infima haec suas habent delectationes, suos amores, 896 .--Quantum distat voluptas carnalis etiam licita a Christi et castitatis delectatione, CLIX, 190.--Quid est lutum fecis, nisi fetor carnalis voluptatis? CLVIII, 718 .--Non oblectet te hic terrena delectatio, 678 .--Melius est mori quam libidine maculari, 679 .--Bella libido movet; tu primos cedis ad ictus, et tua das fedo colla premenda jugo! 695, 696.--Debita virtuti frena libido tenet, 700.
 
 
-[0897] {#pl.220.0897}
+[897] {#pl.220.897}
 IVO Carnot. (B.).--Inordinati populorum mores capillis comparantur pectine egentibus, CLXII, 16 .--In missae sacrificio satagendum ut, sicut exteriora abluuntur inquinamenta manuum, sic interiora purgentur illecebrosa desideria mentium, 561 .
 ANSELMUS Laudun.--Quando aperta fuerit porta concupiscentiae, CLXII, 1297 .--Quisquis amorem suum in aliqua terrena applicat, in terra thesaurizat, 1310 .--Multi, inventa via veritatis, capti saeculi voluptatibus, non revertuntur, 1316 .--Impiae comparantur Jezabel qui immunditiae et voluptati subduntur, 1311 .--Item Babyloni meretrici, 1560 et seqq. --Homo in sensualitate similis est brutis animalibus, 1589 .
 BRUNO (S.), Astensis.--Beati illi qui sic pugnant, qui omnia vitia, omnes voluptates carnisque concupiscentias in se interficiunt, CLXV, 754.--Miseri adolescentes quos diabolus perflat et ventilat, 772 .--Non omnes casti virgines, nec omnes virgines casti sunt, 930.
@@ -123,7 +122,7 @@ GUILLELMUS, S. Theodorici abbas.--Formae carnales amore suo nos detinent, CLXXX,
 BERNARDUS (S.) Claraevall.--Amor caeteros affectus omnes absorbet, CLXXXIII, 1182 .--Magna res amor, si tamen ad suum recurrat principium, 1183 .--Suspectus est mihi amor cui aliud quid adipiscendi spes suffragari videtur, ibid. --Amor et odium judicium corrumpunt, CLXXXII, 947 .--Amanti nihil difficile, CLXXXIII, 255 .--Amor impatiens, 815 .--Ubi amor est, non labor est, sed sapor, 1191 .--Concupiscentia omnium vitiorum et malorum origo, 611 .--Libertatem non perimit, CLXXXII, 1023 .--Sed minuit voluntarium, 1174.--Non nocet sine consensu, 618 .--Ejus motus indeliberati non sunt peccata, 1176.--Concupiscentiae carnales tollunt compassionis affectum, 698 .--Voluptates fugiendae, CLXXXII, 708 --Quam exiguae et vanae sint, 841 .--Voluptas modicant et pietatis non modica jactura, 589 .--Voluptas peccati pertransit, foeditas permanet, 803 .--Perversae et immundae cogitationes separant a Deo, CLXXXIII, 332 .--Carnaliter viventes mortui sunt, 284 .--Carnalis affectus vino similis, 819 .--Mollior affectus excaecat hominem, CLXXXII, 755 .
 
 
-[0898] {#pl.220.0898}
+[898] {#pl.220.898}
 GILLEBERTUS de Hoillandia.--Varii amantium affectus, quia casus varii, CLXXXIV, 11 .--Affectus in amore loquitur, verba autem interrumpit, ibid. --Malus hic dies qui vitiorum denudavit semitas, illicientes species demonstravit, et oculo concupiscentiae sollicitantem ingessit materiam, 15 .--Fides in portu est sed pravae consuetudinis impetus et cumulus tentationum adhuc est frangendus, 67 .
 GUERRICUS Cisterc.--Annon vermis luxuria? Nescio si alter nocentior! CLXXXV, 49 .--Vermis luxuriae ingreditur blandiendo, mordet ridendo, transforat delectando, perimit consensu voluntario, ibid.
 ROBERTUS PULLUS.--Post primi parentis culpam mutua exaestuans lascivia ruborem generavit titillationeque carnis latebras quaesivit, CLXXXVI, 752 .--Concupiscentiae motus ut comprimantur necesse est, 835 .
@@ -136,7 +135,7 @@ HILDEGARDIS (Sta). Manum Dei praedicit mox ulturam injuriam sibi a pravis moribu
 ADAMUS SCOTUS.--Amor est porta mortis vel vitae; bonus vel malus est: malus cupiditas, bonus charitas vocatur, CXCVIII, 809 .--Concupiscentiae damna, 373 .--Figura illius sunt Putipharis uxor et Dalila, 814 .--Concupiscentia et ignorantia, duo Satanae vincula a Christo in electis disrupta, 255 .--Libido mentem excaecat, 536 .--Voluptatum corporearum appetentia plena est anxietatis, 383 .--Amori succedit amaritudo ut factum est in insensato Ammone, 384 .--Carnalis vitae initium suave ut vinum bonum, finis autem miser ut vinum deterius, 436 .--Caro est refrenanda sed non perdenda, 256 .
 
 
-[0899] {#pl.220.0899}
+[899] {#pl.220.899}
 JOANNES Saresber.--Unde veteres philosophiae sectatores traditi sint in passiones ignominiae, CXCIX, 479 .--Concupiscentia lepra generalis quae omnes inficit, 480 .--Voluptas veneris hirci fetorem habere videtur, 755.--Petulantia in vitiis abjectissima, ibid. --Luxuriam per se turpem esse nemo ambigit, 762 .
 ARNULFUS, Lexovien.--Girardo Montis Pessulano episc. et S. Sedis invasoris fautori exprobrat ignominiosam libidinum spurcitiam, CCI, 182 .--Si quis in majoribus intemperans est et petulans numquid in minoribus temperabit? 177 .--Parcendum obscenitati verborum, 179 .
 PETRUS CELLENSIS.--Laboras si non amas, CCII, 428.--Superflua carnis delectatio multum quaesita, multum appetita, multumque a multis amplexata, 429 .--Delectatio carnis dicitur radix peccati, totius honestatis tinea, fovea vitiorum, puteus daemonum, vorago animarum, fera pessima, 430 .--Timendae et cavendae sunt diaboli versutiae, 634 .--Luxuriae familia quae, 686 .--Carnis pruritus et impetus nescit virginitas, 723 .--Remedia luxuriae quae, 730 .--Voluptas carnalis musca est quae inquietat, contaminat et perdit unguenti suavitatem, 758 .--Diabolus et juveniles medullas et mortuos decrepitorum sensus inflammat libidine, 821 .--Clibanus libidinis, 1018 .
@@ -148,7 +147,7 @@ PETRUS BLESENSIS.--Praelati cujusdam vitia increpat, CCVII, 66 et seqq. --Spado 
 MARTINUS (S.), Legion.--Divinitatis intelligentia ab inferiorum amore tanto disjungitur quanto ad sola aeterna sublevatur, CCXIII, 346 .--Per abstinentiam renum incentiva et luxuria motus restringuntur, 356 .--Cur electis detur stimulus carnis suae, 371 .--Dum caro in delectationem rapitur, etiam a sua rectitudine spiritus infirmatus inclinatur, 393 .--Luxuriosa vita cito debilitat, 490 .--Concupiscentiae animae dicitur laqueus, 677 .
 
 
-[0900] {#pl.220.0900}
+[900] {#pl.220.900}
 ALANUS DE INSULIS.--Amoris venerei descriptio egregia, CCX, 455.--Mentis est atrox tinea, ibid. --scelera, eo instigante, perpetrata, ibid. --Fuga praesertim vincitur, 456 .--Amoris fervor maximus, 280 .--Amoris mobile, ibid. --Lascivia comes juventutis, 551 .--Libidinis malitia, 239 .--Remedia contra libidinem, 470 , 471 .--Luxuriae descriptio, 121 .--Quanta mala importat, ibid. --Sterquilinio foedior est, 203 .--Luxuriae arma, visus, alloquium, contactus, oscula, factum, 122.--Melius est mori quam libidine maculari, 121 .--Qui luxuriatur vivens mortuus est, ibid. --Pestis est quae familiarem habet cum gehenna similitudinem, 122.--Bursam evacuat, corpus enervat, animum inebriat, statum mentis effeminat, animum commaculat, famam perdit, proximum offendit, Deum amittit, ibid. --Lucem odit, tenebras appetit, velamen quaerit, ibid. --Fugatur fugiendo, recedendo caeditur, ibid.
 ABSALO, abbas.--Quilibet amator castitatis a carnis concupiscentia impugnatur, CCXI, 42 .--Caro quotidie machinatur castitati in illicitis desideriis, 41 - 42 .--Concupiscentia est quae docet hominem quaecunque ad carnis pertinent voluptates, 46 .--Currunt tria Babylonis flumina inter coelum et terram, quae deorsum rapiunt ascendere cupientes, quorum primum est inundatio carnalium cupiditatum; secundum spiritalium tentationum; tertium imminentium molestiarum, 184 .
 STEPHANUS, Tornac.--Sanctitas hominem interiorem perficit et consummat, honestas exteriorem disponit et ordinat, CCXI, 572.--Ab ordinibus arcentur, jugem scabiem habentes, fervore libidinis prurientes, 573 .
@@ -166,7 +165,7 @@ HILARIUS (S.) Pictav.--Cantu profano caeremoniarum ante Christum omnis mundus re
 ZENO (S.) Veron.--Quid fidei expediat, et detrimentum quid afferat, XI, 887 .--Non est vera fides quae factionibus pollet, cujus fabulantur professi secreta, quae mavult novellae traditioni suae credi, quam antiquitati, 265.
 
 
-[0901] {#pl.220.0901}
+[901] {#pl.220.901}
 AMBROSIUS (S.)--Mortiferi cantus et acroamata scenicorum mentem emolliunt ad amores, XIV, 157 .--Cantus Christianorum quales, XV, 1667 et seqq. --Qui primus philosophiae nomen invenit quotidie priusquam cubitum iret tibicinem jubebat mollia canere, XVI, 225 .--Nec versus poeticos refugit Apostolus, ut fabulas destruat poetarum, XV, 1698 .--Otiosorum fabulae sunt, quibus obtrectatio seritur, malignitas proditur, XVI, 1201 .--Librorum impiorum conditores quae perpetrent mala. XIV, 887 et seqq.
 HIERONYMUS (S.)--Turpia verba non intelligat (virgo Christiana); cantica mundi ignoret, XXII, 871 .--Cantica idolis servientium, non carmina in Deum, sed ululatus, XXV, 880 .--Cantorum vitium inter amicos, ut rogati nunquam cantent, injussi nunquam desistant, XXII, 338 .--Audiant haec adolescentuli, Deo non voce sed corde cantandum, nec in tragoedorum modum guttur et fauces dulci medicamine collinendus, ut in Ecclesia theatrales moduli audiantur et cantica . . . et non introducatur spiritus nequam Saulis in eos qui de Dei domo scenam fecere populorum, XXVI, 528 , 529 .--Narrant fabulae, cantibus sirenarum nautas isse in saxa praecipites, XXII, 957 .--Lector iniquus quis, 495 .--Lector prudens quid agere debeat, 501 .--Cito deprehendit cuniculos et insidias quibus veritas subvertitur, 357.--Quid caute legendum, XXVI, 419.--Libri pene omnes eruditionis doctrinaeque saecularis sunt pleni, XXII, 689 .--Ex stylo et saliva librum auctoris cognoscimus, 830 .--Multi ob ignorantiam Iberas naenias libris authenticis anteponunt, 742 .--Imperitorum libri lectores inveniunt, XXIII, 412 .--Libros quos maximo labore componunt homines, segnibus et otio torpentibus saepe tradunt, 1032 .
 AUGUSTINUS (S.)--Cantare amantium negotium, XXXVIII, 207 .--Non valde attendas ad vocem cantantis, sed ad mores operantis, XXXVII, 1950.--Canticum nullum aliud nos docuit Deus nisi fidei, spei et charitatis, 1171.--Canticum amatorium Manichaeorum, XLII, 507 .--Cantionum vanarum periculosa delectatio, XXXVIII, 79 .--Ad cantiones vanas quam ad salutaria monita audienda major hominum propensio, ibid. --Cantica profana et saltationes pulsae de ecclesia ubi sepultus est, S. Cyprianus, 1415 .--Cantantes turpia corripiuntur, XXXVI.--Cantat ipse in nobis, cujus gratia cantamus, XXXIII, 558 .--Delectatio carnis cavenda etiam in cantu divino, XXXII, 799 .--Peccatur cum cantus amplius delectat quam res, ibid. --Cantus gravitate furentium adolescentium petulantia sopita, XLIV, 797 .--Cantant Donatistae psalmos humano ingenio compositos miscentque ebrietates, XXXIII, 120 , 220 .--Musicae consonantia nobis insita naturaliter, XLII, 889 .--Musicae voluptuariae amatores, XXXIV, 98 .--David musicam piam amavit, XXXIII, 369 .--Consule opusculum De musica, S. Aug, 368 .--Cantica diabolica, XL, 1172.--Canticum luxuriosum ex ore ubi corpus Christi ingreditur proferri non est justum, XXXIX, 2239 , 2268 .--Canticorum turpium loco psalmi cantandi, 2325 .
@@ -175,7 +174,7 @@ Legentium error triplex, XXXVIII, 72 .--Lectiones perversum studium reprehenditu
 PETRUS CHRYSOLOGUS (S.)--Luxus absistat, fugetur effusio, saltatricum pestis, lenocinia cantorum, voluptatum fomenta abscindantur, LII, 552 .--Chrysologus non abjicit cantilenam honestis verbis conflatam et ad laborem sublevandum aptam quam decentem piamque supponit, 215.--Hinc naularum, agricolarum et militum diversae dantur cantilenae in quibus neque mores, neque pietas offenduntur, 214 -215.--Quid fecerit concilium impietatis, 322 , 333 --Assertio fidei in ore haeretici est venenata, 525. Homines mendaces cognoscere nequeunt veritatem, judex animus invenire verum non potest inter nuntia falsitatum, 559.
 
 
-[0902] {#pl.220.0902}
+[902] {#pl.220.902}
 PROSPER (S.)--Fabulae vanarum opinionum ab iniquis narratae, LI, 350 .--In iis nihil utile reperitur, ibid.
 SALVIANUS.--Philosopho nihil turpius obscena vitia sectante, LIII, 84 .--Diabolo locus non est dandus, ut qui stantes impulit in ruinam, lapsos praecipitat in mortem, 185 .--Omnis error errantis perditione multatur, 230 .
 LEO MAGNUS (S.).--Nihil dissonum deprehendatur in vocibus, nihil discordabile reperiatur in moribus, LIV, 505 .--Per invidiosos interdum sonos mollibus ictibus pulsatur auditus, ut animi soliditas illecebrosa modulatione salvatur, et lethalium consuetudine suavitatum incanta et parum sobria corda capiantur, 445 .--Dum fabulosis narrationibus incautus delectatur auditus in diaboli laqueos inciditis, LIV, 179 .
@@ -194,7 +193,7 @@ ANSELMUS (S.) Cantuar.--Effunde dum tempus est lacrymas, ne in alio saeculo sine
 IVO (B.) Carnot.--Canticum turpe vel luxuriosum circa ecclesias atque in atriis ecclesiae fieri omnino interdicimus; quod ubique vitandum est. (Concil. Carth.). CLXI, 1092 .--De quadam cantilena adversus clericum Turon. cujus mores suspicabantur, fit mentio, CLXII, 81 .
 
 
-[0903] {#pl.220.0903}
+[903] {#pl.220.903}
 BRUNO ASTENSIS (S.).--Meretrices Veneris, luxuriaeque amatores plangentes, et amatoria carmina componentes, CLXV, 772 .
 RUPERTUS Tuitiens.--Damnantur omnia lenocinia voluptatum quae per auditum exercentur, CLXIX, 1154.--Carmen sanctorum in coelo quod sit, 1158 .--Idololatria omne genus musicae adhibuit ad alliciendos homines, et ut festiva sonorum suavitate inebriati caderent ante statuam superbiae et voluptatis, 1348 .--De ore bestiae spiritus exivit, qui adulando homines figmentis poeticis in deos evexit, et in coelum translatos fabulosis naeniis decantavit, 1124.
 HUGO A S. VICTORE.--Canticum novum est nova vita; canticum vetus, vita vetus. Qui bene vivit bene cantat, qui male vivit male cantat, quia discordat, CLXXVII, 926 .--Non placet vox cujus vita displicet, 927 .--Sirenarum seu meretricum cantus lethiferi, 78 .
@@ -211,7 +210,7 @@ TERTULLIANUS.--Nunc in feminis prae auro nullum leve et membrum, I, 304.--Vestes
 De capillorum cura, I, 1322, 1323.--In Deum peccant feminae quae cutem medicaminibus ungunt, genas rubore maculant, oculos fuligine collinunt, I, 1325.--Oculi mulierum in exordiis nigro pulvere ornati, 1306, 1321.
 
 
-[0904] {#pl.220.0904}
+[904] {#pl.220.904}
 CYPRIANUS (S.).--Cultus pretiosae vestis induitur, IV, 489 .--Accipere pretiosa ornamenta et monilia elaborata cum damno divini ornatus, 498 .--Licet auro et gemmis et margaritis te condecores, sine Christi decore, deformis es, ibid. --Mulier ornari non debet saeculariter, 755 .--Virgines auro et margaritis ornatae ornamenta cordis perdiderunt, 462 .--Virgo non vestium quaerat ornamenta sed morum, ibid. --Increpantur viri et mulieres qui Dei imaginem adulterant, IV, 454 , 436.
 HILARIUS (S.), Pictav.--Luxu dissoluti daemonum sunt habitatio, IX, 980 .--Placendum Deo etiam corpore, 426 .--Placendum hominibus quantum licet, ibid. --Placere tantum hominibus velle, Deo displicere, 333 .--Vestium modestia commendatur, X, 550 , 551 .--Ornatus mundanus naturae contumelia, IX, 612 , 613 .
 ZENO (S.).--Lasciva mulier miris excolit artibus sese, faciemque suam in se quam non habet quaerit, XI, 294 et seq.
@@ -223,7 +222,7 @@ AUGUSTINUS (S.).--Vestimenta linea interiora, XXXVIII, 224 .--Vestimentis lineis
 Corporis humani fabrica quam pulchra et admirabilis, XLI, 470 , 790 .--Corporis structura et compositio, opificium indicat artificem suum, Deum verum, XLII, 392 .--Quomodo factum sit ad Dei similitudinem, XL, 32 .--Corpus imaginem Dei non capit, XLIV, 537 .--Corpore melior quaelibet incorporea natura etiam vitiosa et misera, XXXIII, 561 .--Corpore praestantissimo anima vilissima praestantior est, XXXVII, 1885.--Corpora diligendo, quomodo peccamus, XLII, 109 .--Corpus fidelium, templum Dei, XLIV, 433 .--Corpora nostra empta sunt sanguine Christi, XXXVIII, 886 .--Ornamenta exterioris hominis, quanto magis appetuntur, tanto sunt interioris detrimento, 884 .--Corpus nunc onus, post resurrectionem honor; nunc sarcina, tunc levamen, 1259 .--Ornatus maxime Christianorum et Christianarum mores boni sunt, XXXIII, 1060 .--Auri circumpositio et intorsio crinium, et caetera hujusmodi, quae vel ad inanem pompam, vel ad illecebram formae adhiberi solent, merito reprehenduntur, 1080 .--Cogente viro, excusabiles uxores videntur in superbo cultu, si cor humile retineant, 1081 .--Pulchritudo est bonum Dei, XLI, 467 .--Pulchritudo vera in anima, XXXIII, 65 .--Pulchritudo seducit sui consectatores, XXXIV, 139 .--Cur saepe fallat, 150 .--Quandonam male amatur, XLI, 467 .--Mulieres candore ac rubore simulato et pigmentis illito vultu viros fallentes, XL, 446 .
 
 
-[0905] {#pl.220.0905}
+[905] {#pl.220.905}
 PROSPER (S.).--Corpus antea nobis ornamentum postea compedes factum, LI, 438 .--Nemo est in hac vita cujus animam corruptibile corpus non aggravet, 340 .
 PETRUS CHRYSOLOGUS (S.).--Terrena indumenta splendent novitate, vetustate sordescunt, LII, 432 .--Terreni terrenis velantur vestimentis, ibid. --Dives malus purpura induebatur et bysso. Quid est, o dives, ab aestu byssus nonne detendit? purpura resistitne inferno? Remanserunt ista, te deseruerunt, et nunc ipse nudus sudas, aestuas, qui aliquando aestibus insultabas, artificiosa nuditate vestitus, 335.--Contra eos qui simulacrorum habitum et vultum in ludis fingebant sic invehit: Si tanta est de assensione damnatio, quis satis lugeat eos qui simulacra faciunt semetipsos? nonne isti amiserunt imaginem Dei, similitudinem perdiderunt, Christi exuti sunt indumento? Ne dicas: Non sunt haec sacrilegiorum studia, vota sunt haec jocorum, et hoc esse novitatis laetitiam, non vetustatis errorem . . . erras, homo, non sunt haec ludicra, sunt crimina, LII, 611 .--Si quae sunt viscera pietatis in nobis, si quae fraternae salutis affectio, abstrahamus eos qui sic ad perditionem currunt, rapiuntur ad mortem, trahuntur ad tartara, festini in gehennam. Abstrahat pater filium, servum Dominus, civem civis, homo hominem, qui se bestiis compararunt, exaequarunt jumentis, aptaverunt pecudibus, daemonibus formaverunt, ibid.
 MAXIMUS (S), Taurin.--Viros corripit qui in Kalendis Januarii insanientes muliebres ornatus induebant, LVII, 255 et seq.
@@ -241,7 +240,7 @@ GUIGO, prior Carthus.--Pretiosis ornati vestibus, herminiis et griseis confoti p
 ANSELMUS (S.) Cantuar.--Effunde, dum tempus est, lacrymas, ne in alio saeculo sine utilitate plangas: hic enim risus, ibi vero fletus; hic ornatus vestium, ibi cruciatus vermium, CLVIII, 678 .--Quid acquires de pretiosi vestimenti cura nisi aeterna supplicia? 679 .--Porta semper verecundiam in vultu . . . pudorem in facie, 680 .--Incede deposita facie, abjecto vultu, moesto ore, percusso corde, lugubri veste, 681 .--Despice temporalia et caduca ut tanquam eximius belligerator, pompam relinquens saeculi, possis bravium post victoriam promereri, 679 .--Serva corpus et membra ea dignitate qua decet, 713 .--Ipse Christus in te dignatur habitare, seipso vestit te, munit et ornat, ibid. --Versus contra corporis et vestium luxum, 701, 702.--Corporis senio decidentis descriptio, 694.
 
 
-[0906] {#pl.220.0906}
+[906] {#pl.220.906}
 ANSELMUS, Laudun.--Docet nos vestis Joannis Baptistae ut asperis utamur vestibus ad carnem domandam, CLXII, 1263 .--Qui non inquinavere vestimenta sua, 1513 .--Meretrix Babylon in superbo vestitu describitur, 1561 .
 RUPERTUS, Tuitiens.--Exemplum impiae reginae Jezabel quae audito Jehu introitu, depinxit oculos suos stibio, ornavit caput suum et per fenestram ut seduceret prospexit, ex quo dejecta est, CLXIX, 885.--Mulierem Apocalypseos purpura circumdatam, coccino et auro, lapidibus et margaritis, tenentem poculum in manu abominatione plenum exponit, 1132 .
 HILDEBERTUS, Cenoman.--De Joanne Baptista: Cum asperis, ait, induitur, ad domandam carnem laboribus informat, cum pellicea zona lumbos cingit ad castitatem invitat, CLXXI, 657.--Pretiosa vestimenta Deo non placent, 838 .
@@ -254,7 +253,7 @@ GRATIANUS.--Decret. circa habitum cleric.: condemnantur clerici qui claris fulgi
 PETRUS VENERABILIS Cluniac. abb.--Quosdam usus in vestibus arguit apud Claraevallenses solitos, CCXXXIX, 113.--Varietas coloris in monachorum vestibus divisionis schismatisque causa esse non debet nec jactantiae, 333, 334.--Parvi refert utrum albus nigerve sis, 404.--Etiam in sordido habitu diabolus quod suum est quaerit, et humilitatis vestibus quandoque texturam superbiae interserit, 944.--Christi indumento quae sint adhibenda? 960.--Statuta ordinis Cluniac. circa vestimenta quibus mollities et fastus praesertim exstirpantur, 1030, 1031.
 
 
-[0907] {#pl.220.0907}
+[907] {#pl.220.907}
 GERHOHUS, praeposit.--Sanctimoniales arguit quae accipiunt de foris vestes pretiosas, seu alia quaelibet ornamenta, CXCIV, 1279 , 1283 .
 AELREDUS abbas.--Vestimenta cilicina, lanea, linea, et purpurea mystice exponuntur de statu animae, CXCV, 358 , 359 .
 RICHARDUS A S. VICTORE.--Corpus statim ut anima exit voluntarium motum et omnem sensum amittit, CXCVI, 210.--Omni hora deberet homo memorari novissima sua, ibid. --O cum quanta confusione ad Deum redibit . . . qui Dei in se similitudinem conculcavit, foedavit, oblitteravit! 211 .--Mulieres cum tortis crinibus auro et veste pretiosa ornatas arguit; 336 .
@@ -272,7 +271,7 @@ HELINANDUS, abbas.--Quis clericus erubescit comptus procedere in publicum? Quis 
 SICARDUS, Clemonen.--De habitu clericorum tum sacro, tum domestico et ejusdem significatione mystica, CCXIII, 57 et seqq., 72 , 84 .--Arma non portant, quia non homines sed daemones impugnant, 60 .--Cingulo lumbos praecingere est luxuriosos impetus refrenare, 74 .--Subdiaconi induunt poderem talarem (l' aube) ut discant munditiam corporis et castitatem induere. Deinde balteo (le cordon) renes accingunt, ut, sub timore Domini, discant carnales concupiscentias refrenare, 85 .
 
 
-[0908] {#pl.220.0908}
+[908] {#pl.220.908}
 Gesta Innocentii III. --Ut videbat magnam regnare superfluitatem in saeculo et maxime in praelatis ut liberius eos possit corripere, ad summam reduxit mediocritatem domum suam, CCXIV, CCXXV.--Pelles hermelinas et griseias commutavit in agninas, ibid.
 
 ### IV.-- Ebrietas.
@@ -292,7 +291,7 @@ ALCUINUS (B).--Quanta mala generat ebrietas nemo est qui nesciat, C, 166.--Sobri
 HINCMARUS Rhem.--Apud multos ex usu ebrietas non solum tenetur, sed etiam de ea quasi pro virtute se jactant et gloriantur, CXXV, 876 .
 
 
-[0909] {#pl.220.0909}
+[909] {#pl.220.909}
 PETRUS DAMIANUS (S.).--Luxuriosa res est vinum et tumultuosa ebrietas, ventrem namque vino et epulis assuescere, quid est aliud quam hostibus animae ut ingrediatur aditus aperire, 428.
 RADULPHUS ARDENS.--Ebrietas quid sit, CLV, 1670 .--Quae mala pariat, ibid.
 ANSELMUS (S.), Cantuar.--Qui vult ebrietatem seu immoderatam bibendi voluptatem, sua culpa perdit gratiam, quam accepit, CLVIII, 525 .--Esuri et siti, abstine et aresce: nisi jejuniis erudiaris, non potes tentationes vincere, 680 .--Versibus corripit ebriosos et crapulae deditos, 701.
@@ -319,7 +318,7 @@ HILARIUS (S.), Pictav.--Liber viventium alius est a libro justorum, IX, 485 .
 AMBROSIUS (S.).--Gula de paradiso regnantem expulit, XIV, 700 .--Malae dominae servitur gulae, quae semper expetit, nunquam expletur, 706 .--Quae non propter ventrem pericula? 705 .--In utero ambulant qui ventri et gulae serviunt, 312 .--Tetendit diabolus laqueum gulae, 325 --Plurimos gula sua occidit, nullum frugalitas, 326 .--Libido pascitur conviviis, nutritur deliciis, vino accenditur, ebrietate inflammatur.
 
 
-[0910] {#pl.220.0910}
+[910] {#pl.220.910}
 HIERONYMUS (S).--De exquisitis cibis, XXII, 533 .--Convivia saecularium fugienda, 536 .--Quid prodest oleo non vesci, et molestias quasdam, difficultatesque ciborum quaerere? 537 .--Pinguis venter non genuit sensum tenuem, 537 .--Multo melius est corpori imperare quam servire, 479 .--Quid nos ventris animalia tale unquam fecimus? quos vel si secunda hora legentes invenerit, oscitamus: manu faciem defricantes, continemus stomachum, 478 .--Epularum largitas corpus frangit et animam, XXIII, 301 .--Difficile inter epulas pudicitia servatur, XXII, 957 .--Plenus venter facile de jejuniis disputat, 580 .
 AUGUSTINUS (S.).--Cibum et potum non nisi gratia conservandae salutis lex aeterna admittit, XLII, 426 .--Alimenta sumenda tanquam medicamenta, XXXII, 797 .--Magnus ille est qui in cibo non rapitur aliquantulum extra metas necessitatis, 799 .--Quod saluti satis est, parum est delectationi, 797 .--Cibus sine voluptate non sumitur ut vivatur, XLI, 622.--Ciborum necessitas calamitas est et deliciae vocantur, XXXII, 797 .--In cibo insidiatur laqueus concupiscentiae, ibid. --Cibus qui in ventre jam non sapit, in memoria quasi sapit, 786 .--Cibi aviditas major in curis, 924 .--Cibi viles et electi, nihil amplius praestant, XXXVIII, 413 .--Cibus spiritalis praestantior corporali, XXXVIII, 1481 .--Cibus noster Deus; solus reficit nec deficit, XXXVI, 597 .--Gulosi describuntur, XXXIV, 97 .
 JOANNES CASSIANUS.--Spiritui gastrimargiae seu gulae colluctandum, XLIX, 205 , 217 , 223 , 229 , 236 , 636 et seqq --Deliciae cibi et potus vitandae, 625.
@@ -336,7 +335,7 @@ ALCUINUS (B.).--Quid conviviorum frequentia quae animam a religione melioris vit
 HALITGARIUS.--De ventris ingluvie, CV, 667 .--De remedio gulae, ibid.
 
 
-[0911] {#pl.220.0911}
+[911] {#pl.220.911}
 JONAS, Aurelian.--Vehementer arguit eos qui deliciosis cibis ventribus distentis et diversissimis potionibus irrigatis non ad laudes Dei, sed ad cachinnationes ora dissolvunt, CVI, 164 .--Terrendi sunt epulis multiloquioque vacantes damnatione illius purpurati divitis qui micas Lazaro indigenti dare noluit, 165 .--Nunc vix sumitur cibus sine detractione, sine simulatione, sine insultatione, sine histrionum saltatione, et obscoena jocatione, et turpiloquiis et scurrilitatibus et caeteris innumeris vanitatibus quae christianum animum emolliunt, ibid.
 RABANUS MAURUS.--In luxurioso impuroque Herodis convivio cruentae allatae sunt epulae, CVII, 960 .--Carnalis populus Judaeorum, coelestem cibum spernens, voluptatem carnalium desiderabat, CVIII, 661 .--Alia carnis tentatio nascitur dum carni immoderatius in refectione servitur, CX, 937.--De natura, tyrannide et remediis gulae, CXII, 1367 et seqq.
 PASCHASIUS RADBERTUS.--Per gulam concupiscentiarum fomes nutritur, incentiva libidinum in nobis acrius inflammantur, CXX, 188 .
@@ -352,7 +351,7 @@ IVO (B.), Carnot.--Mens repleta torpescit et irrigata terra corporis hujus spina
 ANSELMUS, Laudun.--Gula porta est et initium caeterarum voluptatum, CLXII, 1271 .--Per eam praesertim homines tentat diabolus, 1272.--In cibo Joannis Baptistae docemur ut asperis cibis et naturalibus utamur, non multum solliciti circa extraneos et remotos cibos, 1263 .--Anima plus quam esca, 1312 .
 
 
-[0912] {#pl.220.0912}
+[912] {#pl.220.912}
 BRUNO (S.), Astens.--Crapula et ebrietas sunt peccata quae corda gravant, corpus corrumpunt, libidinem provocant, mentem evertunt, exteriorem hominem debilem reddunt, CLXV, 936 .--Majus est abstinere a vitiis quam a cibis, 937.
 RUPERTUS, Tuitien.--Laetitia satietatis, praenuntia tribulationis, CLXVIII, 968 .--Exactor clamans venter est, 1167 .--Convivii Balthazaris finis terribilis, 1359 et seqq.
 HILDEBERTUS, Cenoman.--Cives sunt diaboli qui comessationibus, ebrietatibus et luxuriis student, CLXXI, 865.--Ex saturitate ad libidinem homo inflammatur, 427 .--Asper est cibus, sed salutaris; amarus est gustu, sed cum deglutitus fuerit dulcorabitur super mel et favum, 431 .--In primae mulieris peccato, primum oculis capta est et odoratu, ejus auditum deliniverunt verba serpentis, inde tactus ministravit et gustus peccatum consummavit, 842.
@@ -371,7 +370,7 @@ RICHARDUS A S. VICTORE.--Gula est velut famulatrix et ministra luxuriae, CXCVI, 
 HILDEGARDIS (S.).--Cum homo carnem suam moderate pascit, laetos et mansuetos mores habet; sed cum in nimietate ciborum et conviviorum vivit, quodlibet nocivum vitium pullulare facit, CXCVII, 336 .
 
 
-[0913] {#pl.220.0913}
+[913] {#pl.220.913}
 ADAMUS SCOTUS.--Frenanda est gulae inhonestas, CXCVIII, 256 .--Non minus sobrietatis modum excedis cum a corpore tuo necessaria excludis, quam cum superflua impendis, 256 .--Cibi voluptas et deliciae vitandae sanis, indulgentur aegris, 532 .
 RADULPHUS, Lexoviens.--Episcopo cuidam exprobrat conviviorum luxum et sumptus nimios, CCI, 181 .--Item thuris odorem in epulas transtulisse eumdem arguit, ibid. --Tantae sensualitatis miseri fructus, 182 .--Cibi potusque sobrietatem in Alexandro III papa collaudat, 183 .
 PETRUS CELLENSIS.--Excessibus gulae abstinere gaudet natura, paucis contenta, CCII, 430 .--Monstri hujus scilicet gulae facies blanda est ut decipiat, ibid. --Sceptrum regni carnis delatione obtinente, quae pax super Israel? ibid. --Ubi sine licentia comeduntur carnes, nonne Adae praevaricatio renovatur? ibid. --Gula porta et infusorium ventris, 643 .--Epularum abundantia et ciborum repletio fomentum parant titillationibus et incentivis carnis, 681 .--Gulae familia quae, 686 .--Remedium gulae diaeta seu abstinentia, 730 .--Diaboli esca quae, 782 .
@@ -394,7 +393,7 @@ CYPRIANUS (S.).--Colloquia cum malis vetita, III, 829 .--Colloquia incesta, IV. 
 HILARIUS (S.), Pictav.--Saepe quod pudet dici, non pudet cogitare, IX, 325 .--Linguae periculosus et promptissimus lapsus, 826 .--Linguae homicidae gladii et spicula, 410 .
 
 
-[0914] {#pl.220.0914}
+[914] {#pl.220.914}
 AMBROSIUS (S.).--Loquacitas innocentiae virtutisque naufragium, atque incentivum prolapsionis et culpae, XIV, 981 - 982 .--Cave ne imprudenter loquaris, 335 .--Mella distillabunt a labiis mulieris fornicariae . . . postea vero amariorem felle invenies, 324 .--Meretrix oculos delectat, aures demulcet, sed mentem inquinat; multa mentitur, falsa adjungit, aufert disciplinam, ibid. --Colloquia aequalium plerumque mores bonos corrumpunt, XV, 1210 .
 HIERONYMUS (S.).--Stultiloquium esse existimo eorum qui aliqua narrant turpia ut risum moveant et fatuitate simulata magis illudant in quibus placere desiderant, XXVI, 519 .--Magis stultiloquium ad fatuas et ineptas fabulas transfertur, 520.--Fugiendum est persuasiones et decipulas fraudulentas quae videntur florem quemdam sermonum habere et blandiri peccantibus, 622 .
 AUGUSTINUS (S.).--Loqui bona non possunt mali, neque mala boni, XXXVIII, 473 .--Loqui dolum, quid sit, 123 .--Peccatores cum iniquitatem et cum justitiam loquuntur, falsa loquuntur, XXXVI, 677 .--Loquentes vanitatem non audiunt loquentes veritatem, XXXVII, 1866.--Recte non loquitur homo, nisi quantum Dominus adjuvat, XXXIV, 355 .--Adulari, adulatores, XXXIII, 571 ; XXXVII, 1921; XXXVIII, 579 , 1229 ; XL, 46.
@@ -414,7 +413,7 @@ HINCMARUS Rhemensis.--Pastoralis necessitas habet, ne per plures serpant dira co
 ODO (S.), Cluniac.--Non est timor Dei ante oculos eorum, quorum guttur est ut sepulcrum patens, CXXXVIII, 568 .
 
 
-[0915] {#pl.220.0915}
+[915] {#pl.220.915}
 RATHERIUS Veron.--Juvenem decet a coaequaevorum loquelis se continere, ut parviloquio assuescat, ne se rudis adhuc aetatis, facile ad illicita loquendo labatur, CXXXVI, 210 .
 FULBERTUS (S.), Carnot.--Omnis sermo malus facile mentem audientis inficiat, cum assidua colloquia et diuturnus usus pestem animis infundere soleant, CXLI, 361 .--Patet fallaciae aetas juvenilis et facile decipitur, cum fraudulentorum insidiis circumvenitur, ibid.
 PETRUS DAMIANUS (S.).--De falsis amicis dicit: Dum blandiloquii sui suavitate demulcent, dum adulationis oleo caput audientis impinguunt, interiores oculos, ne solita luce perfruantur excaecant, 279.--Audiat lingua vaniloqua, audiat lingua otiosa, audiat lingua scabiosa, quae velut scabiem quamdam atque pruritum patitur, nisi semper acuto quodam modo supervacuae locutionis ungue scalpatur, 916.--Malae cogitationi pravae locutionis janua est aperta, 842.--Lingua, membrum inquietum, membrum mortiferum, ibid.
@@ -434,7 +433,7 @@ PETRUS CANTOR.--Adulari nescit contemptus munerum, CCV, 82 .--Adulatio oleum est
 PETRUS BLESENSIS.--Multi sunt qui de calice Babylonis tibi proditoriae adulationis venena propinant, CCXVII, 113.--Non desunt garruli et loquaces in domibus magnatum, 178.--Lingua dolosa pessime cor depravat, ibid. --Corrumpunt bonos mores prava consortia, 228.--Adversus adulatores, 238.
 
 
-[0916] {#pl.220.0916}
+[916] {#pl.220.916}
 ALANUS DE INSULIS.--Adulationis descriptio egregia, CCX, 469 , 470 .--Adulationis malignitas, ibid. --Adulatio hominem oppugnat, 573 .--Quinam adulatione magis infici soleant, 469 .--Consortium quale quis frequentet diligenter attendendum, 592.--Consortia prava fugienda, 582.--Consortia prava quam periculosa, 492 .
 ABSALO, abbas--Criminosus etsi multam habeat scientiam, silentium ei indicitur, eo quod tortuosa et nociva frequenter loquatur, impellente affectu pravae voluntatis, 116.
 STEPHANUS TORNAC.--Suspectum est illud poculum, cujus exteriora lita sunt melle, interiora vinum non sapiunt sed venenum, CCXI, 519 .--Utere consilio meliorum et majorum, ne sequaris vestigia Roboam, 539 .
@@ -458,7 +457,7 @@ ACTA S. BERNARDI, Claraev. abb.--Sanctus tesseris clericum lucratur; alium, data
 GILLEBERTUS DE HOILANDIA.--Suspecta mihi sunt lucra, quorum incertus proventus, vicinum propriae periculum salutis, certum internae suavitatis damnum, CLXXXIV, 154 .
 
 
-[0917] {#pl.220.0917}
+[917] {#pl.220.917}
 GERHOHUS praeposit.--Arguuntur clerici pravorum surculi, qui etsi nec inveniantur in suis officiis interdicti, sunt tamen lascivi, aleatores, venatores, scurrilitati servientes, CXCIV, 1418 .
 JOANNES SARESB.--De alea et usu et abusu ejus, CXCVIII, 398 .--Aleae, taciturniores nugae, ibid. --Aleator non tam vivit quam perit ex tesserarum gratia, 399 .--Jucundum quidem et fructuosum numerorum nosse certamina, iis nempe qui depraedationi inveniuntur obnoxii, 399 .--Quinam olim celebres fuerint aleatores, ibid. --Varia hujus ludi genera, ibid. --Alea a regione morum jure exterminatur, ibid.
 PETRUS CANTOR.--Quam detestandum clericorum exemplum in alea ludentium, CCV, 98.--Alea quot mala pariat, 416 not.--Ludus spiritualis Wiboldi Cameracensis episc., 416 not.
@@ -478,7 +477,7 @@ ZENO (S.), Veron.--Describitur mundana mulier, XI, 292 et seqq. --Inter nuptam e
 AMBROSIUS (S.).--De periculis a muliere provenientibus, XIV, 891 .--Non est desidiosa petulantia meretricis, non otiosa lascivia, quae facit juvenum volare corda, ita ut huc atque illuc fervido amore rapiantur, 892 .--Quantus pudor debeat esse mulierum, 438 .--Luxuria hominum, quanta, 324 .--Luxurioso carere deliciis poena est, XV, 1770 .--Mulieribus periculosa est copula adolescentis et species juventutis, 1838 .--Omnibus modis lascivae mulieris cavendum occursum, XIV, 891 . Asperiores sunt tentationes quae fiunt per mulieres, XVI, 999 .--Muliere nihil perfidiosius, 987 .--Adversus fornicantes, XVII, 215 .
 
 
-[0918] {#pl.220.0918}
+[918] {#pl.220.918}
 GAUDENTIUS (S.).--Stupri assiduitas non cohibet luxuriam, sed potius accendit, XX, 941.
 HIERONYMUS (S.).--Hospitiolum tuum aut raro aut nunquam mulierum pedes terant, XXII, 531 .--Omnes puellas et virgines Christi aut aequaliter ignora aut aequaliter dilige: ne sub eodem tecto mansites, nec in praeterita castitate confidas, ibid. --Solus cum sola, secreto et absque arbitrio vel teste non sedeas, 532 .--Quibus in periculis versetur frequenter juvenis mulier, 956 et seqq. --Matronarum colloquia devitanda, 584 .--Virgines et viduas quae otiosae et curiosae domos circumeunt matronarum, quasi quasdam pestes abjice, 415 .--Caput omnium malorum mulieres, XXIII, 1070 .--Samson leone fortior et saxo durior in Dalilae mollescit amplexibus, XXII, 401 .--Davidis et Salomonis exempla sequuntur, ibid. --Quot quotidie virgines ruant, ibid.
 AUGUSTINUS (S.).--Mulieris aspectus devitandus, XXXVI, 586 .--Mulier etsi longe, libido prope, 587 .--Mulier ante virum tentata, quia infirmior, XLI, 419 .--Mulieres, candore ac robore simulato, et pigmentis illito vultu, viros fallentes, XL, 446 .--Mulieri major adhibetur custodia, quia major infirmitas, XXXVIII, 84 .--Feminarum prostitutio unde prohibita, XLII, 432 .--Femina non solo tactu, sed affectu quoque et aspectu appetitur et appetit, XXXIII, 961 .--Nil magis ex arce dejicit animum virilem quam blandimenta feminea, 878 . Per feminam mor; per feminam vita, XL, 303 .--Per feminam venenum; per feminam salus, XXXVIII, 334 --Fornicatio, grande malum, XXXIV, 743 .--Lethalis culpa, XL, 378 .--Excludit a regno Dei, XXXVIII, 779 , 1462 .--Fornicationis vitio corrumpitur in homine imago Dei et templum, 86 .--Parce in te Christo; agnosce in te Christum, 878 --Cor tornicantis servum fit corporis, 887 , 888 .--Meretrices cur toleratae, XXXII, 1000 .--Meretricis domus, inferni imaginem tenet, XXXIX, 1642 .
@@ -493,7 +492,7 @@ ISIDORUS (S.), Hispal.--Mulier et femina unde dicta, LXXXII, 417 .--Nimius amor 
 ALCUINUS (B.).--Callida mulier pretiosas animas virorum rapit, et cum in mentem miseri amatoris inciderit, trahit eum in praeceps, quasi laqueus et sagena cor adolescentis innectit, C, 698.--Membra nostra Deo dicantur, non fornicationi, CI, 626 .--De fornicatione, 633 .--Omnibus peccatis major est fornicatio, 1194 .--Ex ea nascitur caecitas mentis, inconsideratio, inconstantia, praecipitatio, amor sui, odium Dei, affectus praesentis saeculi, horror sive desperatio futurorum, ibid.
 
 
-[0919] {#pl.220.0919}
+[919] {#pl.220.919}
 SEDULIUS SCOTUS.--In verba Apostoli, Bonum est homini mulierem non tangere expositio, CIII, 140 .--Adversus fornicationem invehitur, ibid. --De mulieris seductione a diabolo, 233 .
 JONAS Aurelian.--De sanctitate matrimonii, CVI, 167 et seqq. --Adversus fornicationem loquitur, 188 et seqq.
 RABANUS MAURUS.--De excaecatione regis Salomonis per mulierum concupiscentiam, CIX, 198 .--De Davidis adulterio, 98.--Luxuriam eo erubescunt homines quod eam turpem esse noverunt, 99.--Vide ejusdem Poenitentiale ubi leguntur canones circa variae luxuriae peccata, CX, 485 et seqq. --Omnes meretrices mercedem ab amatoribus suis accipere solent, 684 .--Plenus est furor viri contra uxorem adulteram et nullo pretio redimi potest, 686.--Quaenam in eligenda uxore ad amorem impellere virum soleant, CXI, 193.--Fornicatio arguitur, CXII, 49.--Omnis carnalis voluptas a diabolo est, 50.--Vide insuper, 63 et seqq. 1370 et seqq.--Exemplum Mariae Magdalenae ex peccatrice conversae, 1434 .
@@ -511,7 +510,7 @@ PETRUS DAMIANUS (S.).--Mulieres corripit quae in viris corpus tantum diligunt, a
 URBANUS II, papa.--Non vos demulceant illecebrosa blandimenta mulierum rerumque vestiarum, quin eatis; nec vos deterreant perferendi labores, quatenus remaneatis, CLI, 568 .--Vae nobis qui in hanc tam periculosi temporis descendimus miseriam, occiduntur sacerdotes et levitae, coguntur virgines fornicari aut per tormentum perire, nec matronis aetas maturior suffragatur, 570 .
 
 
-[0920] {#pl.220.0920}
+[920] {#pl.220.920}
 BRUNO (S.), Carthus. institut.--Mulieres, cum orant, velo caput tegant, CLIII, 180 .--Mulierem tentavit diabolus quam sensit magis sensualitate premi quam ratione erigi, 182 .--Mulieris ornamenta quae sunt, CLIII, 438 .--Vidua quae est in deliciis carnis, vivens mundo, mortua est Deo, 449 .
 GUIGO, prior Carthus.--De impudentia animae fornicantis, CLIII, 616 .
 ANONYMUS.--De beata Ida Bullionensi comitissa legitur quod, ejus filiis adhuc in cunabulis jacentibus, non sinebat alienis sed propriis lac dari uberibus, timens ne pravis contaminarentur moribus, CLV, 440 .--De ejus mirabili castitate in conjugio, 439 .
@@ -529,7 +528,7 @@ ALGERUS Leodien.--Ex Augustino. Pudicitia mulieri a violento stupratore eripi ne
 BERNARDUS (S.), Claraev. abb.--Mulierum nomine etiam designantur carnales animae, CLXXXIII, 976 .--Item spiritualis anima dicitur pulchra inter mulieres seu inter animas terrenas et quae non sunt sicut ipsa, ibid. --Mulierum cohabitatio quam noxia, CLXXXII, 199 , 200 .--Cum femina semper esse et feminam non cognoscere, plus est quam mortuum suscitare, CLXXXIII, 1091 .--Non aeque comitatio ut cohabitatio suspicioni patet, ibid. --Quotidie ad latus juvenculae, in oculis, in colloquio te video; et continens vis putari? esto ut sis, sed ego suspicione non careo, ibid. --Heus tu, bone vir! Quaenam haec mulier, et unde tibi? 1092 .--Si non vis scandalizare Ecclesiam, ejice feminam, ibid. --Guerrinum abbatem gratulatur quod feminas penitus e monasterio arceat, CLXXXII, 459 .--Monasterium S. Dionysii non probat eo quod feminis interdum pateat, 193 .--Fornicationis spiritus injuriis superatus, CLXXXIII, 576 .--Fornicationis consuetudo gravis et perniciosa catena, 575 .
 
 
-[0921] {#pl.220.0921}
+[921] {#pl.220.921}
 ROBERTUS PULLUS.--De conjugio et ejus officiis, CLXXXVI, 845 et seqq.
 GRATIANUS.--Decreta circa mulierum consortia, et peccata inde manantia, CLXXXVII, 1475 et seqq.
 PETRUS VENERABILIS, Cluniac. monac.--Quid sentiendum sit de connubio in quo unus castitati, alter libidini servit; unus sanctitati, alter impuritati, CLXXXIX, 438 .
@@ -547,7 +546,7 @@ PETRUS CANTOR.--Matrona munuscula ab amatore recipiens corruptionis suspecta est
 PETRUS BLESENSIS.--Diaconum quemdam increpat quod in mulierum dilaberetur affectum et nuptias ipsas ambiret, quarum multa incommoda eidem describit, CCVII, 243 et seqq. --Ciceronis responsum quo declaravit se philosophiae et uxori vacare non posse, 246 .--Mulier quantumcunque honesta sit et pudica, quam citius potest deponere vestem, solet abjicere honestatem, 245 .--Tale matrimonium seu potius contubernium a diacono Ecclesiae contractum nonnisi infaustos habere potest eventus, 246 .--Videmus hodie sacerdotes sedentes cum Balthassar in conviviis cum uxoribus et concubinis, 725.--Mulieres, dum curam carnis in desideriis agunt, vitam perdunt aeternam pro momentanea voluptate, 744 .--Virginitas absque humilitate Deo non placet, 746 .--Virgines fatuae quae, ibid. --Aegypti musica vobis frequenter insibilat et occulta inimici tentatio redire ad saeculum vos invitat, 749 .
 
 
-[0922] {#pl.220.0922}
+[922] {#pl.220.922}
 MARTINUS (S.), Legionensis.--Per poenitentiam Rahab meretrix typus facta est Christi Ecclesiae, CCVIII, 44 .--Haeretici nuptias ut malas habentes repelluntur, 484 .--Mulier quae adultera est non ideo conjux non est, 487 .--Mulier a serpente seducitur, et per mulierem vir, 587 , 588 .--De fornicatione nascuntur turpiloquia, scurrilitas, ludicra et stultiloquia, 721.
 ALANUS DE INSULIS.--Mulieribus non est fidendum, CCX, 581 .--Ad conjugatos exhortatio, 193 .--Grandis inhonestas conjugii violatio, ibid. --Fornicatio duplex, 238 .--Si mentem plus objectat delectatio fornicationis quam amor castitatis, adhuc in homine regnat peccatum, 121 .--Pestis est omni monstro damnosior, 122.
 ABSALO, abbas.--Mulier in paradiso facta est, vir autem extra paradisum, tamen citius et amplius peccavit mulier quam vir, CCXI, 18.--Eva peccatrix et janua perditionis, 21.
@@ -567,7 +566,7 @@ ZENO (S.)--Venenis ejus (libidinis) quotidie totus exaestuat mundus, XI, 277.--O
 AMBROSIUS (S.)--De mundi vanitate quam frequenter David disseruerit, XIV, 835 .--Inane est omne quod magnificum reputat, 582 .--Haec terra captivitatis est, alia terra est libertatis, 987 .--Mundum et saeculum fugiendum, 569 .--Quid sit fugere mundum, 578 .--Cur fugere eum debeamus, 582 .--Fugere, quomodo, 590 .--Quo fugiendum, 587 .--Nihil jam debes mundo, cui semel renuntiasti, 485 .--Mundum hunc si effugias, et ipse te effugiet, 1007 .--Mundum quasi fetidum vito, quasi luem caveo, quasi nociturum relinquo, XV, 1698 .--Mundi lucta et certamen, XVI, 1130 .--Luxuriosi addunt domum ad domum, villam ad villam, et effodiunt terram ut elementum eorum cedat habitaculis, XVI, 1072 .--Nemo se luxui committit, nisi qui recedit a veri Dei praeceptis, 1182 .--Consule lib. De Nabuthe, XIV, 731 ; XV, 1768 .
 
 
-[0923] {#pl.220.0923}
+[923] {#pl.220.923}
 BACHIARIUS.--Lubrica est via saeculi hujus, XX, 1045 .--Ager est hic mundus . . . sancti seminant providentes bona non solum coram Deo, sed etiam coram hominibus, 1051.
 GAUDENTIUS (S.)--Quid quod argentum novum quotidie lucrari moliris? domos marmoribus exstruis, vestes sericas comparas? pudet dicere, poenitet recordari! XX, 939.
 HIERONYMUS (S.)--Plus placent mundo, qui Christo displicent, XXII, 584 .--Diabolus mundum exstruxit vitiis, sceleribus condidit, et iniquitate complevit, 487 .--Contemptus mundi exempla, 881 , 882 .--Mundi hujus omnis gloria instabilis, XXV, 41 .--Omnia orta in mundo occidunt et aucta senescunt, 75 .--Mundus diabolus dicitur, XXVI, 466.--In saeculo nulla securitas, et quomodo, XXII, 350 , 351 .--Hostium plena sunt omnia in hoc saeculo, 393 .--Qui in rebus confidit saeculi, obliviscitur Dei, XXIV, 769 .--Vanitas divitum, XXVI, 540 .--Instar undarum ac fluctuum, succedentibus sibi dominis occupantur, XXII, 965 .--Filius hominis non habet ubi caput reclinet, et tu amplas porticus et ingentia tectorum spatia metiris, cohaeres Christi esse non poteris.
@@ -577,7 +576,7 @@ SALVIANUS.--Luxui sui temporis sobrietatem opponit atque simplicitatem veterum R
 LEO MAGNUS (S.)--Felicior semper est parca temperantia quam profusa luxuria, LIV, 457 .--Damnantur qui foris sunt splendidi, intus obscuri; abundantes temporalium, inopes aeternorum, 165 .--Prudentibus mundi sapientia sua caecitas facta est, nec potuerunt per illam Deum cognoscere, LIV, 211 .--Abjicienda sunt exosa Domino sapientiae mundanae argumenta, 294 .--Mundi pax quam periculosa, 383 .
 
 
-[0924] {#pl.220.0924}
+[924] {#pl.220.924}
 MAXIMUS (S.), Taurin.--Mundi amatores plurima inutiliter perferunt, LVII, 711 , 712 .--Mundanae sollicitudines, suffocant in corde verbum Dei, 688 .--In hujus mundi pelago valde nobis pertimescendum est, ne navem nostram aut procella tempestatis abripiat, aut fluctus absorbeat, aut in aeternam praedam pirata crudelis abducat, 419, 420.--Divites viam regni coelestis difficile arripiunt, LVIII, 325 .--Plerique in domibus auro sunt, divites tamen in Ecclesia justitia sunt mendici, 475.--Divitiae insipientibus fomenta sunt improbitatis, sapientibus alimenta salutis, 732.
 SIDONIUS APPOLLINARIS.--Luxum domesticum describit, LVIII, 447 et seq.
 PAULINUS (S.), Nolan.--Mundus hominis hostis, LXI, 295 .--Mundus fugiendus ut coelum assequamur, 670 .--Mundi vitiis non sordescere laudabile, 630, 631.
@@ -593,7 +592,7 @@ RABANUS MAURUS.--Hi sunt Dei electi, qui omnia mundi hujus oblectamenta tota des
 HAYMO, Halberstat.--Hoc patitur corpus Christi a mundi amatoribus quod passus est a Judaeorum murmurationibus, CXVIII, 341 .--Mundus appellatur in malis hominibus, qui toto terrarum orbe diffusi sunt, 391 .--Advena et peregrinus aut hospes non cogitat quod in domo sit aliena; sic et nos quantum possumus, Domino largiente, ista omnino debemus despicere, 506 .
 
 
-[0925] {#pl.220.0925}
+[925] {#pl.220.925}
 PASCHASIUS RADBERTUS.--Stella Maris sive illuminatrix Maria inter fluctivagas undas pelagi, fide ac moribus sequenda est, ne mergamur undis diluvii, sed per eam illuminemur, CXX, 94.--Omnis mundus laqueorum tentamentis ubique plenus, 184 .--Christus solitudinem petiit ne mundi premeretur angustiis, 185.--Quicunque saeculi se dederit voluptatibus curisque istius mundi, panem coelestem et cibum verum nonnisi inter spinas comedit, attamen in sudore et labore nimio, 489 .
 RATHERIUS, Veron.--Luxum scandalosum quorumdam sui temporis episcoporum aegre reprehendit, CXXXVI, 291 , 294 .
 PETRUS DAMIANUS (S.).--Dum a contemplationis arce ad terrena vel immunda quaelibet exsequenda devolvitur, consequens est ut in Ecclesia probrosae derisionis obtrectationibus mordeatur, CXLIV, 382.--Anima quaelibet quam, suadente diabolo, mundus ad se conatur attrahere, ac negotiorum saecularium tenebris excaecare, illaesum contemplationis oculum servat, si omnino resistens, in suae quietis proposito perseverat, ibid. --Mundus totus hoc tempore, nihil est aliud nisi gula, avaritia atque libido, 231 .--Vitiis totus immersus, ibid. --Mundus amatores suos obcaecat, 381.--Contemne haec omnia, quia omnia contemnenda, et de his omnibus fac sarcinam tuam contemptum mundi, 837 .--Mundus similis pelago, 313 .--Incentiva libidinis fomites sunt avaritiae et materia cupiditatis: nam cum luxuria multis sumptuum indigere non ambigitur expensis, nisi multiplicibus exuberent commodis, fluere nequeunt in oblectationibus voluptatis, CXLIV, 233 .
@@ -607,7 +606,7 @@ ANSELMUS, Laudun.--Mundus praesentia bona ostendens, et invisibilia deridens hom
 RUPERTUS, Tuitiens.--Mundus Christi mysteria capere non potest, CLXIX, 756 et seq --Mundi ultimum incendium miserrimum, 1153 , 1154.--Mundus in maligno positus, 1446 .
 
 
-[0926] {#pl.220.0926}
+[926] {#pl.220.926}
 HILDEBERTUS, Cenoman.--Mundus appellatur et indigne quia mundos non facit nos, sed immundos, CLXXI, 467 .--Civitas Dei et civitas diaboli portae contra portas; portae Sion contra portas Babylonis, 497 .--Mundus iste verum sterquilinium, 365 , 696.--Quam vana hujus mundi prosperitas, 837 .--In mundo tria sunt odio habenda, concupiscentia carnis et oculorum et superbia vitae, 848 .--Amor mundi ab initio dulcis, in fine amarus, 206 .
 HONORIUS, Augustod.--Mundus figuratur in Babylone quae interpretatur confusio, CLXXII, 879 .--Mundus quomodo fugiendus, ibid. --Mundum fugerunt SS. Paulus, Cyprianus, Theophilus, Sta Maria Magdalena, Maria Aegyptiaca, Thais, 881 .
 GODEFRIDUS Admont.--Saeculum homini justificato fugiendum, CLXXIV, 145 .--Desertum dicitur. 68 .--Curae saeculi sepulcro similes, 391 .--Privant dulcedine divinae visitationis, 546 .--Saeculi negotia majore curantur solertia quam salutis, 527 .--Mundus mari et rapido fluvio similis, 633 , 638 .--Omnia in ea fluctuant inconstantia, 674 .--Omnia fluxa, 944 .--Lucrum hujus mundi est voluptas carnis, vanitas cordis, et superbia mentis, 715 .--Divites in epulone habent quod discant, et quod timeant, 387 .--Honores mundani a coelestibus nuptiis nos retrahunt, 615 .--Sudarium vocari potest saeculum, 777 .--Saeculi amatores osores sunt humilitatis, 698 .
@@ -619,7 +618,7 @@ GUERRICUS (S.), abbas.--Quidquid mundus dare potest aut promittere, non modo vil
 PETRUS VENERABILIS, Cluniac. abbas.--De mirabili exemplo Henrici Ludovici VII regis fratris qui luxum et pleno cornu fluentes mundi delicias conculcavit, CLXXXIX, 398 .--De brevi et fugitiva rerum humanarum specie, 404 .--Mundus vallis lacrymarum dicitur, 411 .--Mundus in quo Satanas princeps de mortalibus sicut de avibus ludit, 416 .--Diabolus tentat, mundus illicit, peccatum occidit, 957.
 
 
-[0927] {#pl.220.0927}
+[927] {#pl.220.927}
 GARNERIUS A S. VICTORE.--Ebrii vocantur, qui hujus mundi amore confusi, mala jam non sentiunt, quae patiuntur, CXCIII, 134 - 135 .--Mundus praesens Aethiopia dictus, CXCIII, 354 .--Mundi fructus ruina, 388 .
 GERHOHUS praeposit.--Equus dicitur hic mundus, cujus ascensor diabolus, CXCIV, 1019 .--Arca coelestis aedificii quae in terra fabricatur nequaquam ad altiora sine aquis diluvii sublimatur, 1196 .--Quantum intersit episcopis non implicari saecularibus negotiis, 1266 .--Clerus servit non mundo sed altari, 1272 .--Magna res est immaculatum se custodire ab hoc saeculo, 1327 .
 AELREDUS (B.), abbas.--Qui mundum periturum diligunt cum mundo peribunt, CXCV, 212 .--Christus signum est cui totus contradixit mundus, 262 .--Mundi dilectores consolationem quaerunt in divitiis, in honoribus, in multis curiositatibus, in desideriis carnis et voluptatibus. Miseri quando tristantur, sed multo miseriores quando sic consolantur, 341 , 342 .--Fortis est illa anima quae saeculum relinquit; quae carnis desideria calcat, quae mundi gloriam spernit, 333 .--De superbia vitae et vanitate, 574 .--De dominandi libidine, ibid.
@@ -634,7 +633,7 @@ PETRUS CANTOR.--Mundi pompae difficulter caveri possunt, CCV, 46 .--In mundi rui
 PETRUS BLESENSIS.--Mundi pompa et favor populi fumus est et aura subito evanescens, CCVII, 114 .--Si esset in saeculo, universa tibi exuberarent ad votum, dum omnis risus, omnis lascivia, omnis saeculi voluptates a te modo relegantur, ibid. --Quemdam hortatur ad sarcinam vanae supellectilis deponendam, 130 .--Mundi sapientia stultitia est apud Deum, 106.--Jam advesperascit vobis et vitae vestrae inclinati sunt dies, 130 .--Divitiae hujus vitae fallaces et opes proditoriae, 168 .--Quemdam arguit monachum quod ambiret amicitias principum et mundi plausus, 386 .--Displicet mihi, si, ut mundo placeas, Deo displicere non times, ibid. --Pugna est inter nos et mundum, 624 .--Vincamus mundum ne vincamur ab eo, 733 .
 
 
-[0928] {#pl.220.0928}
+[928] {#pl.220.928}
 MARTINUS (S.), Legion.--Seminare nos oportet dum in hoc mundo sumus, CCVIII, 62 .--Anima fidelis carnalia abjicit, prospera mundi contemnit, transitoria vilipendit, aeterna appetit, 81 .--Per terram gradiuntur qui in conjugiis implicantur, ii vero in terra non ambulant sed ut nubes volant, qui dum coelestia appetunt de terrenis desideriis nihil tangunt, 160 .--Quidam praeponuntur ut regant, contra procellas et turbines saeculi foris laborantes, 532 .--Sunt qui in occulto delicias appetunt, dum in publico abstinentes apparere volunt, 786 .
 ALANUS DE INSULIS.--Mundus saepe accipitur pro mundi amatoribus, CCX, 310 .--Mundanarum deliciarum vanitas, 358 , 584.--Mundus procellis obnoxius, 582.--Mundus totus in maligno positus, 545 , 546.--De mundi contemptu, 114 .--Mundanorum multifaria pericula, 466.--Fastus maxime vitandus, 552 .--De contemptu timoris mundani, 133 .
 ABSALO, abbas.--Luget monachorum sortem qui memores pristinae conversationis, amatores esse saeculi incipiunt, voluptatesque et honores appetunt, 19.--Haec vita saeculi procellis perenniter impetita, 67.--In quodam sensu Verbum caro fit in his qui Christi legem negligentes carnis illecebras appetunt, 55.--Ambulant per campum floridum mundi hujus amantes divitias, aurum et argentum possidentes, sed ad Deum pervenire nequeunt, nisi amne transmisso, 90.--Quatuor portae amoris mundi, quae, 103.--Ut relinquatur mundus exhortatio, 173.
@@ -652,7 +651,7 @@ HIERONYMUS (S.). Projecit Deus festivitates eorum qui fugiunt leonem et incurrun
 AUGUSTINUS (S.).--Religiones falsae martyrum passione sublatae, XLI, 136 .--Error ex hoc provenit quod pro Deo colatur creatura, XXXIV, 130 --Varia falsae religionis genera, 169 .--Religio vera non est apud paganos quaerenda, nec apud haereticos, 163 .--Superstitionum varia genera, 50 .--In quo noxia sit superstitio, XXXIII, 377 .--Dies observare ad aliquid operandum, grande peccatum, XL, 270 .--Pluviae comparatur superstitio, XXXV, 1308.--Superstitiosum quid, XXXIV, 50 .--Superstitiosi quinam dicebantur, XLI, 137 .--Paganorum ludi ritusque sacrorum turpissimi, XXXIII, 415 ; XLI, 50 .--Ludendi et saltandi mos receptus in solemnitatibus paganorum, XXXIV, 473 .--Imitatione deorum suorum pejores fiunt, XXXIII, 414 .--Festi dies paganorum in abundantia epularum et ebrietate, 118 , XXXVIII, 272 .--Saltandi mos ubi sepultus fuerat S. Cyprianus, diligentia episcopi quasi abusus sublatus, 1415 .--Saltatio cum caninis cadaveribus supplicium, XLIII, 579 .--Turpes saltationes Primianistarum, 106, 107.
 
 
-[0929] {#pl.220.0929}
+[929] {#pl.220.929}
 PETRUS (S.) CHRYSOLOGUS.--Adversus ludos in Kalendis Januarii solitos acerrime invehitur.--Irrisores sunt, non cultores, qui deos quos venerantur illudunt, injuriis afficiunt, LII, 609 .--Sed dicet aliquis: Non sunt haec sacrilegiorum studia, sed vota jocorum; erras, homo, non sunt haec ludicra, sunt crimina, 611 .--Nemo de impietate ludit aut de sacrilegio jocatur, ibid. --Saltatricum pestis, lenocinia cantorum, voluptatum fomenta abscindantur, 552 .--Joannes Christi praecursor, metator Domini, Dei testis datur incestae, traditur adulterae, addicitur saltatrici, 547.--Saltatricis turpissimae descriptio, 654.--Non jam puella dicitur, sed nova bellua, 551.
 SALVIANUS.--Per sacrilegas superstitiones majestas divina violatur, LIII, 120 .--Qui dii coluntur in theatris, ibid. --Ubique universa daemonum monstra, ibid.
 LEO (S.) MAGNUS.--Variae notantur superstitiones, LIV, 218 .--Brevia et caduca sunt terrenarum gaudia voluptatum, quae ad aeternitatem vocatos a semitis vitae conantur avertere, LIV, 147 .
@@ -671,7 +670,7 @@ AELREDUS (B.), abbas.--Arguit lascivas cantantium gesticulationes, meretricias v
 PETRUS CELLENSIS.--Remotione joculationis inordinatae, excluduntur vana gaudia, risus, effusio animi, irreligio et effrenatio sensualitatis, CCII, 730 .
 
 
-[0930] {#pl.220.0930}
+[930] {#pl.220.930}
 PETRUS CANTOR.--Eos arguit qui in diebus festivis nonnisi propter pecuniam cantant vel ob pastum et refectionem, CCV, 98.--Et eos qui ludis vacant in his diebus, ibid.
 ABSALO, abbas.--Puella saltatrix in convivio Herodis maxime peccavit, minus tamen quam Judas in coena Domini, CCXI, 18.--Religioso haec insufflat superbia: cum eras in saeculo ambulabas ubi volebas, libere currebus ad exitus viarum, ad conventicula chorearum; ubi erat impetus spiritus illuc gradiebaris, 41 .
 SICARDUS, Cremonens.--Pompae diaboli sunt spectacula, choreae, ludi, lasciviae, uno verbo omnes honores vani et superflui, CCXIII, 279 .
@@ -689,7 +688,7 @@ AUGUSTINUS (S.).--Oculi mentis fenestrae, XXXVI, 468.--Oculi sensuum principes, 
 PETRUS CHRYSOLOGUS.--Aspectus illecebrosus prostravit mulierem, salutaris levavit, LII, 409.--Aspectus fumo obscuratur, 410.--Mulieris oculos diabolo claudente, vetitae arboris ipsam maculavit aspectus, 419.--Hypocrisis, dum cupit captivare oculos, oculis fit ipsa captiva, 205 .--Oculus auctor praevaricationis et alia mala oculorum, 573.--Vagus oculus, lascivus intuitus, improbus aspectus suas non respicit ad ruinas, ibid. --Caecus ad sua crimina, lucidus ad aliena, ibid. --Quae ira, quae ultio sic in Deum de idolis exsequeretur offensam, ut eos quos vetustas aris, incensa, victimis, gemmis, auro deos esse mentita est, posteritas turpi cultu homines fuisse turpissimos judicaret, et eorum vitam, mores, actus ipsis eorum signaret in vultibus ac doceret fugiendos esse potius quam colendos . . . quorum formant adulteria in simulacris, quorum fornicationes imaginibus mandant, quorum titulant incesta picturis, crudelitates commendant libris, quorum obscoena ludunt, LII, 610.
 
 
-[0931] {#pl.220.0931}
+[931] {#pl.220.931}
 SALVIANUS.--Petulci impudicorum intuitus noxa adulterii non carent, LIII, 64.--Oculi januae cupiditatum, ibid. --Nunc jubentur oculi custodire censuram, 199 .--In illis imaginibus fornicationum omnis omnino plebs animo fornicatur, LIII, 112 .
 LEO MAGNUS (S.).--Tela inimici trahunt oculos ad varias cupiditates, ut de mundi pulchritudine, aut concupiscentiae accendantur faces, aut superstitionum gignantur errores, LIV, 444 .
 MAXIMUS (S.), Taurin.--Lascivientes obtutus valde criminosi, LVII, 750 .--Dominus noster totius turpitudinis emendator petulantiam humanorum refraenat aspectuum, ibid. --Si oculus tuus dexter scandalizat te, hoc est, si intentione illicita delectaris videre quod possit occidere, 810 .--Visus divini vigoris frenis subjiciendi, ne miles Christi fluxis vincatur cogitationum illecebris; neve casta femina ludentibus oculis serpentinis nexibus teneatur, ibid. --Cautius aspiciamus, ne subripiat otioso cordi nostro circumvagantium luminum indisciplinatus aspectus, 751 .
@@ -707,7 +706,7 @@ PETRUS DAMIANUS (S.).--A venustioribus atque fucatis oculis proprios tanquam pue
 ANSELMUS (S.), Cantuar.--Peccati pudore oculos tuos attollere erubesce, CLVIII, 680 .--Deridentur qui sibi oculos reficere fuco nituntur, 696.--Lascivi risus, ardentis nutus ocelli et tua garrulitas displicuere mihi, 697.--Quidquid molle juvat, quod visu, quodque decorum est concupiscit libido, 702.--Si speciosa cupis, quis eo (Deo) speciosior? 708.--Oculi tui oculi Christi sunt, 713 .--In mortis articulo, claudentur oculi ad interiora capitis reflexi, quorum saepe vanis et perniciosis vagationibus delectabar, 620.--Oculos a petulantia compesce, tolle occasionem, et materiam aufer delinquendi, 684 .
 
 
-[0932] {#pl.220.0932}
+[932] {#pl.220.932}
 IVO Carnot.--De quinque sensuum circumcisione, CLXII, 573 .
 ANSELMUS, Laudun.--De oculorum concupiscentia, CLXII, 1297 .--Oculi praesertim intelligentiam designant, ibid., 1311 .
 HILDEBERTUS, Cenoman.--Concupiscentia oculorum quam perniciosa, CLXXI, 469 .--Quam diligenter praecavenda, 710 .--Mulier in paradiso visu decepta, 842. Oculorum mortificatio ad servandam castitatem quantum necessaria, 306 ,--Oculus alius interior, et alius exterior, 815.
@@ -727,7 +726,7 @@ STEPHANUS (S.), Grandimont. fundator.--Vir religiosus cum aliquid concupiscibile
 PETRUS CANTOR.--Oculos ante et retro quinam habere debeant, CCV, 74, 117 .--Oculorum privatio maxime corpus deturpat, 117 .--Mortis hora semper ob oculos habenda est, 353 .--Tentatio est hominis concupiscentia oculorum, 331 .
 
 
-[0933] {#pl.220.0933}
+[933] {#pl.220.933}
 ABSALO abbas.--Concupiscentia oculorum abyssus est exterior in quo misere laborant carnales, CCXI, 230 .
 ADAMUS, Perseniae abbas.--Qui sinceriter alterum diligit a dilecto respectus sui oculum vix reflectit, CCXI, 566 .--Fumus oculis molestus esse solet et naribus, 599.--Quot te mirantur et dolent in Dei dilectione potius fumare quam flammare, 599.
 SICARDUS, Cremon.--Sine collyrio gratiae lippus est oculus tam naturae quam litterae, CCXIII, 173 .
@@ -744,7 +743,7 @@ HIERONYMUS (S.).--A spectaculis removeamus oculos. Arenae, circi, theatrorum, et
 AUGUSTINUS (S).--Ludi scenici in rebus divinis positi a Varrone XLI, 132 , 137 .--Ludos scenicos non turpes judicaverunt Graeci, 135 .--Iidem scenicos actores in reipublicae administratione receperunt, 55 .--Ludi scenici deorum jussis Romae instituti, quare, 44 , 53 , 58 , 73 , 132 .--Quam periculsoi, 75 , 76 , 134 .--Quam turpes, 50 , 51 .--Licet turpes eos ibi exhiberi jusserunt 158 , 237 .--Quod turpe est dicere, 239 .--Ludi scenici, pestis morum, 97 .--Ludis scenicis majestas divina non placatur quibus humana dignitas inquinatur, 78 .--Deos habere qui ludis scenicis delectantur simile est furoris, XLI, 187 .--Nugatoria iniquitatis ludi et spectacula vana, XXXVIII, 81 , 83 , 88 .--Poetarum mendacia, XXXII, 1014 .--Comoediae et tragoediae inter opera liberalia, XLI, 53 .--Poetarum fabulae minus obscoenae quam deorum sacra, ibid. Poetae non minus digni infamia quam scenici, 58 .--Poeta scenici libidinem inflammant, 59, 60 .--Spectacula theatrorum illicita, XXXVIII, 868 --Quam periculosa, XLI, 44 , 45 .--Et editoribus et intuentibus perniciosa, XXXVII, 1918.--Spectacula prohibita fuere persuasione Scipionis Nasicae, XLI, 44 , 45 , 51 .--A spectaculis deterrentur christiani, XXXVIII, 548 .--Spectaculorum studiis fiunt homines daemonibus similes, XL, 329 , 330 .--Spectacula permittere non veri pastoris est, XXXVIII, 274 .--Spectacula christiani quae, XXXV, 1440 ; XXXVI, 439 ; XXXVII, 1851, 1919, 1923; XXXVIII, 333 ,--Gladiatores publicae turpitudinis professores, XL, 220 .
 
 
-[0934] {#pl.220.0934}
+[934] {#pl.220.934}
 PETRUS CHRYSOLOGUS (S.).--Herodiadis scelus quo, impleta turpissime comoedia, nefandam illico cecinit tragoediam, LII, 653 .--Sermo adversus spectacula in principio anni habita, 600 et seqq.
 SALVIANUS.--Quomodo, o Christiane, spectacula post baptismum sequeris quae opus esse diaboli confiteris? LIII, 114 .--Rideamus, quaeso, laetemur quamlibet jugiter, dummodo innocenter . . . . Spectacula vero et pompae juxta professionem nostram opera sunt diaboli, ibid. In spectaculis non voluptas, sed mors, 115 .--Spernitur Dei templum ut curratur ad theatrum, 116 .--Cujuslibet civitatis incolae Ravenam aut Romam venerint, pars sunt Romanae plebis in circo, pars sunt populi Ravennatis in theatro, 118 --Carthaginensis Ecclesia insaniebat in circis, luxuriabat in theatris, 122 .--Vestigia Salvatoris sequimur in circis, in theatris; tale nobis Christus reliquit exemplum? Quem flevisse legimus, risisse non legimus LIII, 114 .--Spernitur Dei templum ut curratur ad theatrum. Ecclesia vacuatur, circus impletur, 116 .--Dum in theatris et circis ludimus deperimus, 120 .
 LEO MAGNUS (S.).--Pudet dicere, plus impeditur daemoniis quam apostolis et majorem obtinent frequentiam insana spectacula quam beata martyria (templa), LIV, 433 .--Quis hunc urbem saluti reformavit? quis a captivitate eruit? quis a caede defendit? ludus circensium an cura sacerdotum, ibid.
@@ -763,7 +762,7 @@ BERNARDUS (S.), Claraevall.--Caeterum spectacula vana, rogo, quid corpori praest
 AELREDUS abbas.--Cum tota die inanibus spectaculis dediti a nobis quodammodo exierimus, revertentes iterum ad nos, vanitatum imagines introducimus, noctes ducimus insomnes, CXCV, 573.
 
 
-[0935] {#pl.220.0935}
+[935] {#pl.220.935}
 JOANNES SARESBER.--Histrionum professio turpis, CXCIX, 404 , 405 .--Admissa sunt spectacula et infinita vanitatis tyrocinia, 406 .--Variae histrionum species, ibid. --Turpia publice exercentes, ibid. --Non tantum histriones peccant, sed etiam qui eos sustentant et in tali arte confirmant, ibid.
 PETRUS CELLENSIS.--De sanctorum gloria sic: Celebrantur in foro nundinae solemnes; et non curris, o peccator? Pulcherrima praeparantur spectacula, et oculos claudis? CCII, 882 .
 ALANUS DE INSULIS.--Spectaculum turpe ad voluptatem turpiter mentem accendit, CCX, 255 .
@@ -789,7 +788,7 @@ EULOGIUS (S.), Toletan.--Omnis vaniloquus condemnandus veniet in judicium, CXV, 
 HAYMO, Halberstatensis.--Discant viduae non circuire domos, nec deliciose vivere, non fabulis otiosis occupare linguam, CXVIII, 88 .--Circumcidenda est lingua a maledictionibus, perjuriis, falsitatibus, murmurationibus et a consuetudine otiosi sermonis, 96.--Puer Jesus non repertus est vacans otio aut fabulis, sed in templo audiens doctores et interrogans, 123 .
 
 
-[0936] {#pl.220.0936}
+[936] {#pl.220.936}
 PASCHASIUS RADBERTUS.--Verba nostra otiosa si, omissis seriis, de rebus frivolis loquamur fabulasque narremus antiquas, CXX, 474 .
 RATHERIUS, Veron.--Quidam noctibus psalmodiis et orationibus instant, diebus vero detractionibus, praviloquiis, otiositati et desidiae vacant, CXXXVI, 697 .
 ANSELMUS (S.), Cantuar.--Ab otioso sermone linguam compesce; ne garrias verba inania, vanus enim sermo cito mentem polluit, CLVIII, 683 .--Sint verba tua pauca; multiloquium non declinat peccatum, ibid.
@@ -816,9 +815,9 @@ GERHOHUS praeposit.--Arguuntur clerici venatores, CXCIV, 1418 .
 JOANNES SARESBER.--De venatica, de auctoribus et speciebus ejus; de illius exercitio licito et illicito, CXCIX, 390 .--Nemrod et Esau venatores coram, id est, contra Dominum, 394.--Venatorum exsultatio non modice vana et ridicula super praedae caput; regem Cappadocum captum credas, 391.--Venationis et libidinis affinitas in mente antiquorum poetarum, 390 , 391.--Venatio pars eorum qui a Deo peregrinantur, 394, 395.-- Ubi sunt, ait propheta, qui in avibus coeli ludunt? ibid. --Venatio voluptatem parit quae amica epulis est, potationibus, conviviis, modulationibus, et ludis, cultibus operosius exquisitis, stupris et variis immunditiis. Quomodo ratio habenda sit locis, temporibus, modo et personis ut licita sit venatio, 398 .
 
 
-[0937] {#pl.220.0937}
+[937] {#pl.220.937}
 PETRUS BLESENSIS.--Walterium episcopum octogenarium hortatur ut a studio venandi cesset, multis rationibus, CCVII, 169 .--Item quemdam Saresber. archidiaconum a voluptate aucupii dissuadet, 181 .--Non bene conveniunt cilicium et accipiter, afflictio carnis et exercitium voluptatis, 182.--Non decet Christi discipulum currere et clamare post aves voluptuosas, 183.
 
 
-[0938] {#pl.220.0938}
+[938] {#pl.220.938}
 ABSALO, abbas.--Nonne tibi videtur Verbum caro factum in his qui de patrimonio crucifixi viventes, exinde pascunt non pauperes, sed canes, accipitres, histriones? CCXI, 55 .

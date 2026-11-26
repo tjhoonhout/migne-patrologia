@@ -1,17 +1,17 @@
 ---
-id: pl.139.6522
-sigla: pl.139.admonition-on-the-following-work-and-saint-abbos-english-jou
+id: pl.139.6522.la
+work: pl.139.6522
 title: "Admonition on the Following Work and Saint Abbo's English Journey"
-work: "Admonition on the Following Work and Saint Abbo's English Journey"
 creator: "Jean Mabillon"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 139"
+authority-type: father
+edition: "PL 139"
 columns: "139"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6522.xml)"
 status: current
-anchors: "sigla.reference — {#pl.139.colN}"
+anchors: "migne-column — {#pl.139.colN}"
 ---
 
 # Admonition on the Following Work and Saint Abbo's English Journey
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.139.colN}"
 **Author**: Jean Mabillon  
 **Series**: PL 139  
 **Columns**: 139  
-
 [139] {#pl.139.139}
 Admonitio
 DE OPUSCULO SUBSEQUENTI ADMONITIO Et de S. Abbonis Anglicano itinere. (Apud MABILL., Annalium Benedictinorum lib. XLIX, tom. IV, pag. 29.)

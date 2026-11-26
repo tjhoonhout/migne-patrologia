@@ -1,17 +1,17 @@
 ---
-id: pl.146.409
-sigla: pl.146.life-of-st-john-gualbert
+id: pl.146.409.la
+work: pl.146.409
 title: "Life of St. John Gualbert"
-work: "Life of St. John Gualbert"
 creator: "Andrew of Strumi"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 146"
+authority-type: father
+edition: "PL 146"
 columns: "146"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/409.xml)"
 status: current
-anchors: "sigla.reference — {#pl.146.colN}"
+anchors: "migne-column — {#pl.146.colN}"
 ---
 
 # Life of St. John Gualbert
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.146.colN}"
 **Author**: Andrew of Strumi  
 **Series**: PL 146  
 **Columns**: 146  
-
 [146] {#pl.146.146}
 Vita S. Joannis Gualberti
 S. JOANNIS GUALBERTI VITA, AUCTORE BEATO ANDREA ABBATE STRUMENSI, Ex ms. Vallumbrosano, quod nuper e latebris eruit R. D. Joannes Aurelius Casari.
@@ -28,553 +27,553 @@ S. JOANNIS GUALBERTI VITA, AUCTORE BEATO ANDREA ABBATE STRUMENSI, Ex ms. Vallumb
 CAPUT PRIMUM. S. Joannis Gualberti natales, ingressus in monasterium, Simoniaci abbatis derelictio, et in Vallem Umbrosam adventus.
 
 
-[0765D] {#pl.146.0765d}
+[765D] {#pl.146.765d}
 [1. Tempore quo Simoniaca 1 , et Nicolaitarum 2 naereses per Tusciam, et pene per totam Italiam, diebus Henrici 3 Imperatoris Ecclesiam Catholicam in locis plerisque foedabant, erat quidam nobilis, Gualbertus nomine, vir militaris, patria Florentinus, habens duos filios, quorum unus Ugo; alter Johannes vocabatur. Qui, secundum etymologiam sui nominis gratia Dei 4 , variis virtutum operibus insignitus est, ut in hoc opusculo de ipsius sacra conversione, ac piis moribus, in sequenti clarebit. Iste dum satis carus parentibus ac vicinis, et qui eum noverant, pro honestate morum suorum vehementer existeret, accidit ut quidam, maligno spiritu commotus, quemdam propinquum ejus occideret; unde occursum ejus, aliorumque parentum, qui de consanguinitate defuncti erant, praefatus homicida modis omnibus devitabat.
 
 
-[0767A] {#pl.146.0767a}
+[767A] {#pl.146.767a}
 2. Sed jam propinquaverat tempus, quo gratia divina misericorditer declararet in Joanne, quis futurus esset; et qualis ac quantus in exemplum humilitatis et misericordiae fidelibus multis esse deberet. Qui dum uno die cum armigeris suis Florentiam ire disponeret, in eodem itinere praefatum homicidam qui propinquum ejus interfecerat, ex improviso obvium habuit, in loco, quem sic arcta semita comprimebat, ut neuter posset in partem aliam declinare. Quem dum homicida praedictus venientem eminus conspexisset, desperatus vita, protinus semetipsum equo projiciens, in terram vultu demisso, expansis manibus in modum Crucis, moribundus suum interitum expectabat. Juvenis autem benignus videns eum taliter ex nimio timore solo procumbentem, misericordia motus in eum, pro sanctae Crucis reverentia, quam brachiis et manibus signabat, indulgere sibi 5 disposuit, et ut concite surgeret, nec timeret, admonuit.
 
 
-[0767B] {#pl.146.0767b}
+[767B] {#pl.146.767b}
 3. Postquam autem inimicum in pace transire permisit, ac de cetero libere, quocumque vellet, abire concessit, progressus paululum, ad quamdam venit ecclesiam; quam cum oraturus ingreditur, Crucem ejusdem ecclesiae caput sibi flectere contuetur, quasi gratias eidem redderet, quia pro reverentia ipsius suo inimico miseri orditer pepercisset. Et quid mirum, si Omnipotens sibi hujusmodi reverentiam per imaginem suae Crucis tunc voluit exhibere, quem suo timori subditum, obsequio deditum, et circa proximum visceribus charitatis undique plenum vidit? Ipse se amantes amat, servientes remunerat, seque glorificantes glorificat. Eadem vero Crux pro indicio tanti miraculi, in Monasterio sancti Miniatis tunc usque 6 sub multa cautela servatur. Famulus autem Domini hoc videns, admiratus et nimis pavidus factus, coepit secum cogitare, quomodo melius posset Deo placere, credens et in animo suo saepe volvens quanta foret praemia recepturus in coelo, si Domino pro viribus deserviret, qui tantum tamque praeclarum miraculum pro parvo obsequio, sicut ei videbatur, apparuisse cognoverat.
 
 
-[0767D] {#pl.146.0767d}
+[767D] {#pl.146.767d}
 4. Disposuit itaque intra semetipsum odium mundi concipere, terrenos honores falsasque divitias ejus prorsus abjicere, ac sollicite cogitare quanta gloria justis, quanta poena promittatur injustis, et quam vanum sit spem in caducis rebus prius ponere, et post aeternis suppliciis subjacere. Dum talia, progrediens itinere quo tendebat, anxius cogitaret, venit juxta civitatem, ubi suo armigero praecipiens ait: Vade ad hospitium ubi solemus descendere, et quae nobis et equis sunt necessaria, concitus praepara. Socius autem, sicut ei dominus imperaverat, fideliter est executus. Recedente eo, servus Domini Johannes, afflatus divino spiritu, ab itinere, quod coeperat, divertit, et ad Monasterium sancti Miniatis absque mora pervenit. Et descendens equo, Monasterii Abbatem mox quaesitum humiliter postulat audire desiderium suum, et ad effectum ex charitate Dei producere, aperiens sibi misericordiam quam praedicto homicidae clementer impenderat, et qualiter ecclesiam post ingressus Crucem sibi flectere caput aspexit, unde suae conversionis initium concepisset.
 
 
-[0768B] {#pl.146.0768b}
+[768B] {#pl.146.768b}
 5. Tunc Abbas, audito de Cruce quod ei intimaverat, inauditum miraculum, et stupendum fore 7 perpendens, consuluit ei mundum ejusque gloriam per omnia derelinquere. Verumtamen optans ejus velle plenius scire constantiam, et perseverantiam probare, coepit ei dura et aspera praedicere, et quod homo, corpore validus, juventute floridus, non facile posset monasticam pauperiem tolerare. Cui Johannes: Non, inquit, appetenda est gloria temporalis, quae cito transit, nec corporis fortitudo, quae quotidie deficit. Cumque haec et his similia loquerentur, nec Abbas ad plenum voluntati suae responderet, famulus quem Florentiam miserat, dominum suum non venire considerans, domum rediit, et quae facta fuerant de eo genitoribus retulit.
 
 
-[0768C] {#pl.146.0768c}
+[768C] {#pl.146.768c}
 6. Unde pater turbatus Florentiam venit, et totam civitatem per notos inquirit, quid de filio suo factum esset scire desiderans; per ecclesias quoque discurrens, et ad Monasterium sancti Miniatis veniens idem inquirit. Quid multa? Dum illic filium suum esse audit Gualbertus rogat Abbatem ut filium suum ad se deducat.] Deridet 8 , nunc tamen vocetur, et veniat. Ad quem accersendum Abbas per semetipsum accedens, cumque alloquitur sic: Pater tuus adest, et causa te videndi advenit huc. Tu autem vade, et cum eo, quid agendum est, age. Et ille: Desine, Pater mi, desine si placet, quia super hoc tuis precibus obsecundare non audeo: ne forte cum eum adivero, vi me abstrahat de monasterio, secumque reducat. Cumque haec Gualbertus ille paululum persensisset, ut mos est obstinatis animo hominibus magna minari, cum aliquando nec possint facere parva, coepit magnis vocibus obstrepere, terribiliter minari ac dicere: Nisi protinus redditus fuerit filius meus, in quibus praevaleo, fortiter hoc monasterium adversabor.
 
 
-[0769A] {#pl.146.0769a}
+[769A] {#pl.146.769a}
 7. Tunc magnanimis ille Johannes sancti Spiritus igne adustus, cum patrem audisset talia perstrepentem, ex Fratrum vestimentis unum secum assumit, concitusque ecclesiam petivit, eumque super Altare posuit, et comam capitis sibi semetipse totondit, apprehensoque e regione utraque manu vestimento, se induit, et in claustrum reversus arrepto libro legere coepit. Nihilominus Abbas cum haec, quae erant gesta, perpendisset, blanditer leniterque sciscitari coepit dicens: Filius tuus non ad te venire vult; tu autem, si libet, veni ad eum. Et cum ad eum venisset Walbertus, et ut erat compositus, vidisset, tam ille quam omnes, qui cum eo venerant, coeperunt pectus tundere, capillos vellere, vestimenta scindere, et in terram semetipsos percutere, magnisque vocibus ejulare, ac dicere: O dulcissime, atque amantissime, quare nobis sic fecisti ut clam, nobis dimissis, sic abires? Cumque haec et alia, atque diu multumque replicassent, tandem Pater ad semetipsum reversus, eum benedixit, et ad propria recessit.
 
 
-[0769B] {#pl.146.0769b}
+[769B] {#pl.146.769b}
 8. Post haec igitur ille Deo fidelissimus Johannes, gratia Dei undique circumfusus, permansit in eodem monasterio in omni obedientia, et sancta conversatione, usque ad obitum Abbatis, qui eo tempore in eodem monasterio degebat. Tunc itaque in eodem monasterio erat quidam callidus et ingeniosus monachus, nomine Ubertus 9 , qui gloria cupiditatis captus et illectus, per pecuniam regimen ab episcopo Florentinae civitatis, qui illi monasterio praeerat accepit. Quod beatus Joannes comperiens, cum alio sibi favente clam exinde discessit, et civitatem ingressi, ad quemdam magnum, et famosissimum senem, nomine Teuzonem 10 , venerunt, qui venerabilis vitae tunc intra Florentinae urbis moenia in quadam parva cellula juxta monasterium Beatae Mariae semper Virginis 11 praefatae civitatis se concluserat, de qua cunctis salubria dabat monita, et salutifera nemini negabat consilia.
 
 
-[0769C] {#pl.146.0769c}
+[769C] {#pl.146.769c}
 9. Hic publice Simoniacam [haeresim] damnabat, quae totum Ecclesiasticum Ordinem tempore multo penitus invaserat. Ad quem Vir Dei Joannes accedens, his verbis alloquens: Obsecro, ait, mi Pater, ut mihi in haesitatione posito non modica, sancta tua ne deneges consilia. Sub simoniaco Patre vivere timeo valde, et qualiter id declinem penitus ignoro. Cui respondit senex: Quod dicis gratum satis habeo, sed quod consilium tibi dem, penitus ignoro. Nam ut sub Simone Mago milites, a me nullo modo consilium accipies. Ad aliud si te in his partibus transferas monasterium, cum te putas dentes fugere leonis, morsum non evades serpentis. Cui Joannes: Nec, Pater, omittas, quin consilium praebeas; nam paratus sum pro sequenda veritate quidquid jusseris facere.
 
 
-[0770A] {#pl.146.0770a}
+[770A] {#pl.146.770a}
 10. Cernens igitur senex viri fidem et constantiam, gratulans dixit ad eum: Perge itaque cum tuo sodale, et in foro publico civitatis, coram omnibus Episcopum et Abbatem exclama esse Simoniacos, et tunc demum cede locum. Qui ejus monita complens, ad forum die, quo sciebat omnes adesse, veniens, Episcopum et Abbatem appellavit Simoniacos. Quod factum, magnum omnibus intulit pavendum errorem [ leg. terrorem], proclamantibus multis: Nullatenus evadat, sed occidatur. Tunc quidam propinquorum illius eruentes eum, clam dimiserunt. Qui ad magnum senem reversi retulerunt quid evenisset sibi. Et ille congratulans praecepit in Romaniae 12 partibus pergere, et aptum monasterium inquirere, ubi possent Christo servire.
 
 
-[0770B] {#pl.146.0770b}
+[770B] {#pl.146.770b}
 11. Pergentibus itaque per diversa monasteria per aliquantos dies, quidam pauper in una die se illis obvium tulit, deprecans ut sibi misericordiam tribuerent. Tunc Vir Dei Johannes ad suum comitem: Mitte manum, inquit, in peram, Frater, et panem, quem habemus, divide, medietatemque pauperi tribue. Renuente illo atque dicente: Per diversa ostia hodie iste gradietur, et abundanter ei tribuetur; nos autem, qui non nisi unum panem habemus, unde sustentabimur? Et ille: Ne cuncteris, Frater, tribuere. Accepto itaque pane pauper gratias agebat; et rursum imperat sodali aliam medietatem tribui. Quo peracto, imperat castrum ingredi, et sumptus sibi necessarios per domos inquiri. Perlustrante itaque eo per diversas domos, ad ultimum reversus: En, inquit, qui panem jussisti tribuere, per totum castrum circumiens non nisi tria ova acquisivi. Tunc quidam pastorum haec inspicientes, ad castrum pergentes, quaecumque viderant intro nuntiaverunt. Et quidam misericordia motus, illis occurrens, unum panem porrexit, necnon et quaedam femina nitenti linteo aliunde tulit, tertium quoque alius condonavit. Tunc Johannes: En Frater, accipe quod dedisti.
 
 
-[0770D] {#pl.146.0770d}
+[770D] {#pl.146.770d}
 12. Peragrantes itaque diversa monasteria, non admodum sibi apta inveniebant: ad Camaldulas 13 venire decrevit, ubi per multos dies degens, abstinentiam et conversationem illorum inspexit, necnon et injuriam pertulit. Tunc Prior, qui illo tempore aderat, ad sacrum Ordinem eum promovere volens, et ut stabilitatem daret, renuit, quia ejus fervor nonnisi in coenobitali vita erat, ut beati Benedicti Regula indicat. Imperat ille discedere, suumque desiderium adimplere. Fertur namque, divino revelante Spiritu, dixisse: Vade, et tuum institutum incipe. Qui inde progrediens, ad Vallis Umbrosanum 14 perrexit videre locum. Ubi cum pervenisset, susceptus est gratanter a duobus Fratribus ibidem morantibus, licet sejunctis. Cui cum placuisset locus, firmare deliberavit gressum.
 
 ### CAPUT II. S. Joannes Gualbertus varios discipulos pietate illustres sibi adsciscit, novosque rigide exercet, a quibus ob eximiam virtutem abbatis officium acceptare cogitur.
 
 
-[0771A] {#pl.146.0771a}
+[771A] {#pl.146.771a}
 CAPUT II. S. Joannes Gualbertus varios discipulos pietate illustres sibi adsciscit, novosque rigide exercet, a quibus ob eximiam virtutem abbatis officium acceptare cogitur.
 
 
-[0771B] {#pl.146.0771b}
+[771B] {#pl.146.771b}
 13. Quo ibi morante, et in sancta conversatione proficiente, non est Deus passus diu lucernam latere, quam disposuerat ad multorum animas illuminandas super Ecclesiae ponere candelabrum. Ad comprobandam namque ejus vitam venerabilem, Creator omnium rerum Deus miraculum ibidem ab ipso sui adventus tempore, usque nunc demonstrare dignatur. Nam arbor quaedam, quae vulgo fagus vocatur, supra non longe a loco eminens, per singulos annos ante omnes flores producit, foliisque vestitur.
 14. Nam dum ejus paulatim fama per vicinitatem diffundi coepisset, coeperunt ad eum venire laici, et clerici gratia visitationis et conversionis. Inter quos ille tunc venerabilis qualitatis, et in Religione ferventissimus Herizo 15 , qui custos Fratrum et Prior existens, supra triginta annos in eodem monte ita stabilis perseverans, ut in his nec semel [descenderit de] moute ad villas. Tunc ille summae gravitatis et praecipuae discretionis venerabilis Albertus 16 , qui supra quadraginta annos ejusdem coenobii Cellararius fuit et coquus; nec umquam pro labore cellae deseruit officium coquinae, nec pro labore coquinae, curam omisit cellae. Tunc ille Teuzo 17 magnanimis venit, qui ita usque ad senectam charitate fervens exstitit, ut non solum animas, sed etiam omnia vellet mederi corpora.
 
 
-[0772A] {#pl.146.0772a}
+[772A] {#pl.146.772a}
 15. Exierant de praefato coenobio Fratres plerique exemplo et amore Joannis, et ad eum venientes, novam cum eo apprehenderunt conversionem. Hi Magistri exemplo et exhortatione, dum in sancta fervere coepissent conversione, tantorum virorum coepit fama spargi undique. Hoc audiens Itta, sancti Ylaris 18 Abbatissa, cujus juri locus pertinebat, gavisa nimis, misit eis librorum et victuum quantulumcunque subsidium. Sed, ut ait Apostolus: Omnes qui pie volunt vivere in Christo Jesu, persecutionem patiuntur; tam gravem infestationem a quibusdam viris iniquis, instigantibus spiritibus malignis, tunc sunt passi, de loco volentibus expellere eos, ut eos etiam taederet vivere. Qui innocentiam et patientiam amplectentes, ejus verbis et actibus bona pro malis reddentes, post multa certamina adepti sunt gratiam et victoriam.
 
 
-[0772B] {#pl.146.0772b}
+[772B] {#pl.146.772b}
 16. Manserunt tempore multo, ligneum tantummodo habentes Oratorium. Indigentiam victuum tantam perpessi sunt, ut plerumque tres per diem unum dividerent panem. Quaecumque erant camerulae et vestiarii unius capacitas continebat sacci 19 . In qua diu penuria ita erant exultantes et gaudentes, velut solent laetari homines ceteri deliciis multiplicibus ferculati, et opibus nimiis ditati. Coeperunt confluere ad eum de diversis partibus etiam longinquis clerici, et laici gratia conversionis. Tunc venit ille magnus Rodulfus 20 , [qui tempore multo in eodem loco curam hospitalitatis habuit, et post monasterii Muscetani 21 curam gessit in abbatis officium. Petrus 22 quoque, qui diu procurator asinorum, post vaccarum fuit, deinde in Passiniano 23 Prioris gessit officium, exhinc Abbas in Piciclo 24 , et in ultimo Romanae Ecclesiae Cardinalis, et Episcopus Albanensis exstitit. Tunc laetus 25 vultu et nomine venit, qui fuit Abbas de Passiniano, et Rusticus 26 qui, donec Joannes Pater vixit, curam exteriorem gessit, et tertius ob obitum sancti viri Joannis multo tempore totius Congregationis curam Prior obtinuit.
 
 
-[0773A] {#pl.146.0773a}
+[773A] {#pl.146.773a}
 17. Cernens igitur Pater Johannes tot talesque viros sibi coelitus in auxilium missos, disposuit cum eisdem beati Benedicti Regulam in omnibus observare, coepitque noviter venientes ea probatione suscipere, quam insinuat Regula. Advenientibus siquidem causa conversionis hospitibus, non facilis dabatur receptionis responsio, illorum perseverantiam volens cognoscere, an videlicet in ea devotione ac supplicatione persisterent, dura scilicet eis et aspera praedicendo, et secundum Regulam eos in omnibus comprobando. Hi enim tales si diu recusati persisterent, seque non corde ficto saeculum relinquere, ac monasticam vitam velle profiteri ostenderent, porcorum eis primitus jungebatur cura, multa inserebantur opprobria, fame et siti, calore et frigore affligebantur, labore et nuditate, vilitate et extremitate, jejunio quoque ac silentio exercebantur.
 
 
-[0773B] {#pl.146.0773b}
+[773B] {#pl.146.773b}
 18. His atque aliis modis sollicite aforis comprobati, et in omnibus voluntariae patientiae et obedientiae ac humilitatis cogniti, ducebantur iterum comprobandi regulariter in interiorem cellam, ubi multoties eis Regula legebatur; et sic anno completo examinati, recipiebant monasticas vestes, regularem inde professionem publice facientes in manibus et praesentia ejusdem Patris Johannis. Quibus non licebat exinde aliquid sumere, vel quaerere, sed a patre Priore] eis dabantur omnia, ut praecipit Regula. Habebat enim et hanc gratiam singularem Joannes Pater, ut in prima cum eo locutione et visione nosceret, si corde veniret quilibet recto, an ficto. Et hoc ei donum a Jesu Christo collatum est, ut personam potentis vel divitis non libentius sumeret, nec aliter tractaret, quam infimi et pauperis. Et amabilius recipiebat pauperem cum mortificatione vere venientem, quam divitem cum tota sua substantia. Magnum aiebat diviti esse impedimentum ad cor humiliandum, ipsam quam defert pecuniam ad monasterium.
 
 
-[0774A] {#pl.146.0774a}
+[774A] {#pl.146.774a}
 19. Videns denique Itta Abbatissa 27 locum crescere in nomine et religione, coelitus inspirata tradidit eidem loco per scriptum diffinitas terminationes in ejus circuitu. Tradidit etiam tunc vineam Pitigianam 28 , quae grata tunc, et est nunc usibus Fratrum. Similiter in diversis locis diversas mansas 29 . Per idem tempus dum Joannes Christi famulus, nomen et officium gerens Prioris, Fratrum animas et corpora sollicite procuraret, permaximam abstinentiam et praevalidum laborem sibi imposuit. Nam quando tempus reficiendi erat, parvissimo cibo vel potu suae necessitati subveniebat; ita ut non videretur se recreare, sed utcumque periculum famis et sitis temperare. Cum vero ante reficiendi tempus, utpote operi manuum anxie frequenter insudans, sitiebat, in frigidam aquam manus et pedes mittebat, ut ex nimio aquae frigore, sitis utcumque periculum effugeret. In omnibus enim, prout possibilitas erat, observans Regulae mandata, nullo modo extra constitutam horam comedere vel bibere volebat.
 
 
-[0774B] {#pl.146.0774b}
+[774B] {#pl.146.774b}
 20. Sed debilitas corporis id ferre non valens, in illam syncopen fracto stomacho cecidit, quam pertulisse legimus beatum Gregorium. Nisi enim eum frequenter reficerent, emittere spiritum funditus videretur. Quam usque ad senectam, immo usque ad obitum pertulisse cunctis, qui eum noverunt, claret. Unde secum solebat semper portare quod inevitabili necessitate cogente posset saepe manducare. Quando autem famis violentiam frequenter se [ id est ipsum] deprimentis indiscrete superare voluisset, aut refectionum differre conabatur, prae nimietate infirmitatis adeo dentes ejus constringebantur, quod, nisi eos aliquis cultellum intromittendo divideret, et aliquem liquorem in os poneret, expirare continuo crederetur.
 
 
-[0774C] {#pl.146.0774c}
+[774C] {#pl.146.774c}
 21. Verumtamen sic incredibili languore jugiter cruciatus nullatenus murmurabat, sed suis hoc peccatis deputans, continuis laudibus divinam justitiam commendabat. Qui priusquam infirmabatur tantae fortitudinis sibi et caeteris, tantaeque abstinentiae fuerat, ut nisi ille, cui cantamus: Domine, inclina coelos tuos, sub infirmitatis hujus occasione mentem ejus humiliasset, valde rarus existeret, qui posset ejus instituta servare. Cognita vero et experta propria infirmitate, tantae misericordiae tantaeque discretionis effectus est, ut nemo misericordior eo crederetur. Qui licet corpore foret infirmus, in omni tamen custodia et sollicitudine mente pervigil erat.
 
 
-[0775A] {#pl.146.0775a}
+[775A] {#pl.146.775a}
 22. Quod videntes Fratres ejusdem loci, decreverunt ipsum eligere Abbatem, quem noverant sanum et infirmum, pervigilem Priorem et sollicitum fuisse custodem. Itaque Florentini Teuzonis consilio convenerunt de urbe, et de castellis religiosi Clerici ac fideles Laici, sancti Hilari Abbatissa id maxime cupiente, et cum Fratribus ejusdem loci, ipsum praedictum Patrem elegerunt in Abbatis officium. Quem nolentem, et totis viribus resistentem, de lecto traxerunt, et ipsum, licet invitum, in majori sede constituerunt. Qui, dum ad id violenter cogeretur, dixisse fertur astantibus: Quid insanitis? Si pelicano nomen accipitris imposueritis, nunquam erit nisi pelicanus 30 .
 
 ### CAPUT III. S. Joannes factus abbas exacte regulas observari jubet, et discipulorum numero aucto varia monasteria aedificat et pia opera exercet.
 
 
-[0775B] {#pl.146.0775b}
+[775B] {#pl.146.775b}
 CAPUT III. S. Joannes factus abbas exacte regulas observari jubet, et discipulorum numero aucto varia monasteria aedificat et pia opera exercet.
 23. Itaque Vir Dei, sumpto officio, nullum Monachorum permittebat ad mercata, vel ad loca saecularia ire, infirmos extra monasterium visitare, ac sensum Regulae diligenter inspiciens, ejus observationi operam dabat. Vetuit defuncta 31 ad monasterium deferenda; prohibuit accipere Capellas 32 ad hoc, quod aliquando a monachis regi deberent; Canonicorum, non monachorum hoc esse officium dicebat. Viderat enim, sub talibus occasionibus falsae obedientiae, multos monachorum ire per abrupta, et inrecuperanda animarum incidere detrimenta. Nam id, quod duo vel tres monachi quolibet loco sub occasione obedientiae, absque praesenti pastore morantur, detestabatur, et suis id facere omnino interdicebat.
 
 
-[0775C] {#pl.146.0775c}
+[775C] {#pl.146.775c}
 24. In animarum enim fervens custodia, constituit ut nullus monachorum [extra] limitem Claustrae 33 progredi praesumeret, nec etiam ad ipsa olera colligenda, nisi tres una progrederentur, exceptis his, quibus suscipiendorum hospitum cura erat injuncta, et obedientia exteriorum procuranda. Vestitos cucullis, aut scapularibus, et cinctos omnes dormire praecepit; hunc esse rectum sensum Regulae, constanter affirmabat. Nec patiebatur esse Dormitorium nocte sine claro lumine. Dicebat enim levius ferendum sine lumine esse in nocte Oratorium, quam Dormitorium, si egestas id in loco fore utroque non sinit. Fratres vero, absque omni controversia vel contentione aliqua, prompto animo observabant quaecumque Pater praecipiebat. Nam ejus admonitione, pariterque exemplo in tantum amorem observandae Regulae venerunt, ut nec manuum opera, nec alia, quae videtur Regula praecipere, gravia omitterent, quin cuncta laeto animo complerent. Vilitatem et extremitatem secundum consilium Regulae ita apprehenderunt, ut nec ipsas panum incisiones, cum comederent, super mamilia ponerent, liceat ea coram haberent, sed super mensam nudam. Cilicina vero tunc veste ita uti coeperunt, ut nec ad portandum quis, eam ferre non valens, cogeretur, nec ad fereadum volens prohiberetur.
 
 
-[0776B] {#pl.146.0776b}
+[776B] {#pl.146.776b}
 25. Procuraverant Fratres pro sustentatione vestium habere gregem ovium; quas cum providus Pater diversi coloris esse cerneret, nigredinis scilicet et albedinis, timuit, ne si seorsum faceret nigram, et seorsum albam, alter aliquando pannum vellet nigrum, alter album, et hac de causa inter Fratres oriretur diversitas mentium, sicut exterius esset diversitas vestium: qua de causa fieri praecepit pannum promiscuum 34 . Quod Dei actum est providentia, ut deinceps nosceretur hujus designatione, omnis monastica persona, qua de tanti Patris esset schola. Licet, proh dolor! tempore moderno appareant, qui se de hac schola esse vestibus, non moribus ostendant.
 
 
-[0776C] {#pl.146.0776c}
+[776C] {#pl.146.776c}
 26. A diebus, quibus monachi coeperant ad eum venire, Deus qui est inspector puri cordis, et cujus dilectione ejus filius curabat monachos constringere sub districtione Regulae, misit ei fideles laicos 35 diversi ordinis, tam puram conversionem ostendentes in omnibus modis exhortatione pii Patris, ut pene nihil differrent a monachis. Quibus nec proprium habere, nec carnem comedere, nec ad mensam loqui, nec a parentibus, vel amicis quidquam sumere licebat. Et nihil omnino a monachis distabant, praeter quod permittebantur uti lineis vestibus in nimio fervore aestatis, et praeter silentium, quod in exterioribus occupati observare nequibant.
 
 
-[0776D] {#pl.146.0776d}
+[776D] {#pl.146.776d}
 27. Nam ea probatione recipiebantur noviter venientes, ut eis per totum annum non daretur permanendi verbum certum, sed sequestrati comedebant, et ad Capitulum, vel ad Communionem cum caeteris Conversis communicare eis libere non erat licitum. Tales igitur probatos Conversos Pater ad mercatum, et ad omnia exteriora procuranda, mente mittebat secura. Si igitir aliquis horum, postquam esset receptus, inveniretur in aliqua reprehensione de supra scriptis rebus, peracta culpa, acerrima mulctabatur poena. Nam si inveniretur, a Patre non accepta res aliqua in aliquo, coram cunctis igne comburebatur, et praevaricator talis peculiaritatis publice disciplinabatur duris flagris.
 
 
-[0777A] {#pl.146.0777a}
+[777A] {#pl.146.777a}
 28. Erat Johannes Pater tantae austeritatis et increpationis contra delinquentes, ut cui irascebatur, sibi irasci terra et coelum, immo ipse Deus videretur. Sed post paululum tanta benignitate et tanta tranquillitate ad increpatum et correptum convertebatur, ut non nisi materna habere videretur viscera. Qua de re, qui eum pure amabant, nimis metuebant; et qui timebant, valde amabant. Fama itaque tantae conversionis et tanti fervoris ita longe lateque coepit crebrescere, ut Henricus 36 Rex Florentiae, tunc veniens, eam audiret. Cui audita sic placuerunt, ut Episcopum Catholicum 37 illuc ad consecrandum locum dirigeret; et Regina 38 etiam grata mitteret enxenia.
 
 
-[0777B] {#pl.146.0777b}
+[777B] {#pl.146.777b}
 29. De virtute denique euntes in virtutem, Officium sacerdotale in tantam habere coeperunt venerationem, ut ministrare Altari eorum nullus praesumeret, si forte a Simoniaco Simoniace, vel etiam gratis esset ordinatus. Similiter si concubinam vel ante, vel post ordinationem habuerit, sive in aliquo crimine post Baptismum acceptum esset prolapsus, ministerio fungi Altaris nullomodo praesumebat. Et merito: nam eorum Magister et Pater tantam circa omnes Ecclesiasticos gradus reverentiam semper habuit, ut nullatenus aliquando potuerit cogi, nec etiam Ostiarius fieri; sed cum ecclesiam ingredi vellet, et fores essent clausae, eas ingredi nullo modo praesumebat, donec Ostiarius, qui illas aperiret, vocaretur.
 
 
-[0777C] {#pl.146.0777c}
+[777C] {#pl.146.777c}
 30. Per idem tempus coeperunt ad tantum Patrem concurrere de diversis partibus Viri nobiles et fideles. Alii ei offerebant loca cum supplicatione nimia ad aedificanda noviter coenobia; alii vetusta, et dissoluta offerebant monasteria, et instabant precibus nimiis et importunis, ut ea ipse in suo sumeret regimine, et ad suam normam studeret corrigere. Tunc sancti Salvii 39 famosum coenobium noviter aedificavit. Tunc in Musceta alterum in honore sancti Petri apostolorum Principis. Tunc in Razolum 40 in honore sancti Pauli. Tunc in suo regimine vetustum suscepit Passinianum, et alterum in Romania sub nomine et honore sanctae Reparatae 41 . Tunc aedificavit aliud in Scalario monte 42 .
 
 
-[0778A] {#pl.146.0778a}
+[778A] {#pl.146.778a}
 31. Directis itaque Fratribus, et ordinatis Praepositis per singula loca, Pater ea, cum ab infirmitate sublevaretur, visitare, et qualitatem cunctorum diligenter noscere studebat. Quae vero corrigenda erant, sollicite corrigebat, et quae ordinanda caute et provide ordinabat. Nam si quilibet de Praepositis nova super vetera condere reperisset, si tamen tunc pauperes egestas opprimeret, duris increpationibus tenacem arguebat, et exhortabatur, ut potius in Deum quam in horreis confiderent plenis.
 
 
-[0778B] {#pl.146.0778b}
+[778B] {#pl.146.778b}
 32. Quodam tempore, quibusdam monasterii visitatis, coepit ad Vallimbrosam reverti. In itinere vero positus, nimia stomachi infirmitate constrictus, dixit conviatori suo, ut aliquid ad comedendum sibi tribueret, antequam ex toto deficeret. Sed cum ille diceret non nisi panem adesse, et sanctus Joannes responderet se panem sine alia re convenienter edere non posse, nimietate languoris coactus, praecepit tandem ut parvulum scyphum tolleret, ac in fluviolo, qui juxta influebat, ablueret. Cumque homo mitteret scyphum in parvam aquam fluvioli, piscis unius palmi repente supra scyphum prosilivit; quem ille mox apprehendit, et sancto Joanni detulit, quem ipse statim coquere fecit, comedit, et discessit. Nullus certe in illo flaviolo piscem unquam viderat nec piscem vivere posse in tam parvissima aqua credi poterat.
 
 
-[0778C] {#pl.146.0778c}
+[778C] {#pl.146.778c}
 33. Alio quoque tempore, cum apud Passinianum esset, Leo papa 43 cum multo comitatu supervenit, atque juxta monasterium cum suis refectionem accepturus requievit. Tunc sanctus Joannes oeconomum interrogavit, si pisces in coenobio haberentur, ut papae suisque comitibus darentur? Cognoscens vero pisces minime haberi, quibusdam Conversis in lacum quemdam, monasterio proximum, piscatum ire praecepit. Omnibus autem dicentibus nunquam in lacu illo pisces fuisse, jussit tamen ut pergerent, ac Domini patrocinium sine dubitatione affuturum crederent. Perrexerunt tandem, et cunctis admirantibus duos magnos lucios invenerunt, eosque statim comprehendentes beato Joanni attulerunt, quo ipse gaudens recepit, et papae continuo praesentari fecit.
 
 
-[0779A] {#pl.146.0779a}
+[779A] {#pl.146.779a}
 34. Venerat inter caeteros Teuzo, qui adhuc superest, venerandus pater et senex, quem Joannes Pater Fratribus in Razolo praefecit. Hunc semper multum ex corde dilexit, eo quod in charitate ferventem prae caeteris, et ejus manum ad porrigendum largam experimento invenit. Erat enim Joannes pater multum misericors, ita ut pluviales, quos ecclesiam Vallis Imbrosae habebat, tempore egestatis venderet, et pretium pauperibus tribueret. Quae enim lingua, etiamsi esset ferrea, ipsius cuncta posset referre bona? Ipso exhortante, et magnum auxilium impendente, super diversas aquas firmissimi aedificati sunt pontes. Quae usque ad suum tempus per Tusciam erant hospitalia? Quae clericorum congregatio vitam erat ducens communem? Quis clericorum propriis et paternis rebus solummodo non studebat? Quin potius perrarus inveniretur, proh dolor! qui non esset uxoratus, vel concubinatus. De Simoniaca quid dicam? Omnes pene ecclesiasticos Ordines haec mortifera bellua devoraverat, ut, qui ejus morsum evaserit, rarus inveniretur.
 
 
-[0779B] {#pl.146.0779b}
+[779B] {#pl.146.779b}
 35. Posita itaque a Jesu Christo omnium dispositore bonorum tam clara lucerna super Ecclesiae candelabrum, et verbis et exemplis lucente coram cunctis, clerici, spretis connubiis et concubinis, in unum coeperunt convenire, et apostolicam regulam sequentes exhinc vitam communem ducere. Hospitalia tot et tanta hujus exemplo et exhortatu jam videmus nunc per Tusciam aedificata, et ecclesias vetustissimas tot renovatas, ut nos cogant dicere: Ecce transierunt caetera, et facta sunt omnia nova. Indumentis semper vilissimis utebatur venerandus Pater; fulcrum in tot et tanta sua infirmitate sibi supponi nullo modo patiebatur, etiam plumeum capitale non ferebat sibi poni sub capite.
 
 
-[0779C] {#pl.146.0779c}
+[779C] {#pl.146.779c}
 36. Antequam infirmaretur inscius litterarum, et quasi idiota erat; sed cum decumberet ita die noctuque, sanctos coram se faciebat libros legere, ut peritissimus divinae legis et divinarum sententiarum efficeretur. Cuculla decumbens et pergens ac equitans semper utebatur. Erat enim tantae largitatis ut, cum alicui aliquid dare deberet, sive hominem sive pecus, vel aliud aliquid, semper studebat dare melius, et tenere deterius. Erat tantae religionis ut quilibet suorum nullo modo auderet die Dominico cum asinis oneratis nec de modo egredi, nec domum reverti. Monachum equitare die Dominico omnimodo non sinebat, nisi inevitabilis cogeret necessitas.
 
 
-[0780A] {#pl.146.0780a}
+[780A] {#pl.146.780a}
 37. Annuum et celebre officium in nocte sanctae Resurrectionis debite agendum, quis in Tusciam mutavit de die nocte, nisi ipse? Nam negligentia subrepente, et cogente edacitate, ad Nonam id officium in Sabbato agebatur 44 , quod nunc juste et digne, id Joanne patre nostris temporibus instituente et incipiente, agitur in sancta nocte. Per idem tempus comes Bulgar 45 sub Patris Joannis regimine deliberavit suum committere coenobium Septimense 46 . Quod cum post multum laborem, post longam et obnixam precem, tandem impetrare promeruisset, valde gavisus est: erat enim nimis inflexibilis ad sumenda vetera sub suo regimine monasteria, sed accepta constans nimis ad retinenda erat, etiamsi dura acciderent adversa
 
 ### CAPUT IV. Varia miracula quae S. Joannes Gualbertus in vita patravit.
 
 
-[0780B] {#pl.146.0780b}
+[780B] {#pl.146.780b}
 CAPUT IV. Varia miracula quae S. Joannes Gualbertus in vita patravit.
 38. Coepit praeterea ita in miraculis clarescere, ut uni profecto ex antiquis Patribus possit coaequari. Quippe Berizo 47 abbas votum moriendi habebat, non in suo, sed in Vallimbrosano coenobio: unde et communem patrem Joannem saepe rogaverat ut suis hoc impetraret precibus. Qui die quadam cum eum venisset invisere, praedicto Patri nuntiatum est, qui referenti ter asseruit dicens: Mihi credito; moriturus venit; mihi credito; moriturus venit. Deinde eum praesentem percontatus est dicens, utrum obedientiam cuperet adimplere? Cui ille: Juxta Dei, inquit, voluntatem et tuam, Pater, devotissime opto. Post haec verba super cubilis pulvinar caput ponens gravi se corripiente languore, die tertia defunctus atque sepultus est. Fratres itaque conquerentes inter se, quod ventilare non poterant, eo quod nulla traheret aura, mox ipse cum fratribus accedens ad aream, in manibus accepit ventilabrum: Statim competens ventus perflare coepit.
 
 
-[0780C] {#pl.146.0780c}
+[780C] {#pl.146.780c}
 39. Quodam tempore, dum nimia eum indigentia premeret, et quid secum commorantibus daret, praeter tres panes solummodo non haberet [ id est, cellario] cellarario suo praecepit, ut tres illos panes divideret, et unicuique fratri fragmen unum apponeret. Praecepit iterum ut unum arietem mactaret, et edendum fratribus illum ministraret, atque de larga Dei misericordia in egestate securius speraret. Hodie, inquit, egemus, cras vero, Deo praestante, abundabimus. Quod cum dixisset, ad monasterium sancti Salvii, sicut disposuerat, coepit pergere confidens, quod suos famelicos nunquam Deus desereret. Fratres vero hora prandii ad mensam pergentes, carnem sibi appositam perexhorrentes, parvissima fragmenta panis cum gratiarum actione comederunt, carnem autem nullo modo tetigerunt. Alio vero die secundum beati Joannis prophetiam, multi homines venerunt cum asinis onustis panibus, frumento, farina, dicentes quod nobiles homines Florentiae fratribus miserint: sed qui essent, qui illos misissent, nunquam sciri potuit.
 
 
-[0781A] {#pl.146.0781a}
+[781A] {#pl.146.781a}
 40. Alio quoque tempore, cum oeconomus omnes cibos consumpsisse se diceret, et beatum Joannem quid fratribus dare judicaret, inquireret; jussit ut unus ex tribus bubus quos tunc habebat, occideretur, et fratribus edendus daretur. Cui oeconomus: Quid, inquit, faciemus postquam istum manducaverimus? Ille vero: Uno, ait, comesto, occides alium; quo consumpto, dabis et tertium: Beatus enim Joannes nec de Dei largitate dubitabat, nec peccatum se incurrere credebat, si fratribus carnes daret, cum nihil aliud haberet; justius credens carnibus reficere, quam fame illos interficere. Oeconomus vero jussa complevit, carnes coxit, mensae superposuit. Fratres autem hora constituta ad mensam perrexerunt, visisque carnibus obstupentes, easque nullatenus tangentes, silenter patienterque steterunt. Qui cum sic starent, quidam coepit monasterii portas pulsare. Cellararius vero hoc audiens, festinato ivit, quemdam hominem cum pulchro manutergio panibus pleno invenit, quos laetanter accipiens, fratribus velociter apponens, quis esset qui eos duxisset, quisve eos misisset, interrogare neglexit. Sed cum ad hominem, gratias et manutergium redditurus, rediret, nequivit illum invenire, vel quis fuisset, unde venisset ulterius scire, et quoscunque de illo interrogabat; nullum hominem eo die ibi cum panibus se vidisse dicebant.
 
 
-[0781C] {#pl.146.0781c}
+[781C] {#pl.146.781c}
 41. Quando ex praecepto Comitissae Beatricis 48 venerunt milites, ut eum raperent, ac de Tuscia Longobardis. sanctitatis causa, aut consentientem, aut invitum secum perducerent; hoc ille cognito, cum Domino in ecclesia intentissime preces funderet, tanta pluviarum tempestatumque diffusio, tanta quoque exstiterunt tonitrua, ut praefati milites vix redire inlaesi valerent.
 
 
-[0781D] {#pl.146.0781d}
+[781D] {#pl.146.781d}
 42. Alio quoque tempore, vir quidam plenus insania in ejusdem Patris morabatur coenobio. quem ille medendi gratia Passinianum transmisit: qui ad fluvium, cui vocabulum est Arnus 49 , repertam intravit scapham, atque ab illa, ut sua eum compellebat insania, se in amnem projiciens dixit: Hic quis Joannes, et qualis ejus vita sit prorsus cunctis patebit. Quem cadentem mox aqua suscipiens super se, ne mergeretur sustinuit, eumque sancti Viri comitatum meritis de ripa una ad alterum sanum salvumque, quasi leve lignum portavit. Hic luco clarius constat quam carum, quamque mirabilem atque dilectum Virum hunc apud se Deus habuerit, quando, ejus memorato solummodo nomine tam velociter, tamque benigne miserum de morte eripuit. »
 
 
-[0782A] {#pl.146.0782a}
+[782A] {#pl.146.782a}
 43. Quodam namque tempore, dum idem venerabilis Pater, aliis coenobiis visitatis, de quibus illi magna inerat cura, ad proprium reverteretur, prospexit inesse pervalidam indigentiam per plurimos. Dum in monasterium introiret, dispensatorem familiae, nomine Giosfredum 50 , et Rusticum 51 fratrem procuratorem monachum evocans ait: Inspiciamus nostrum horreum, quomodo se habeat, reperitque tunc illud abundantius repletum. Quibus ironice: Hem, inquit, quam plurimi ab instanti necessitate opprimuntur, vos autem uberius abundatis! Praecepitque vasculum quemdam capientem quatuor vel quinque modios impleri, et sic per semetipsum ab hora circiter tertia usque nonam, et eo amplius praeoccupatus, inde, nullatenus progressus, unicuique, qui convenerant, cui multum, cui parum distribuit; et semper plenus exstitit.
 
 
-[0782B] {#pl.146.0782b}
+[782B] {#pl.146.782b}
 44. Qui cum in beati Salvii extra Florentinam urbem demoraretur coenobio, praefato jam viro 52 , qui in reclusione degebat, per Azonem 53 , qui postmodum beatae Reparatae rexit coenobium, ciborum pro benedictione transmisit exenia 54 . Qui cum praedicta munuscula detulisset, eodemque rediret itinere, via digrediens quoddam intravit tugurium, et Fratribus, quos ibi reperit, quae et quanta voluit verba locutus est, atque ad Patrem rediit. Cui per se cunctanti: Unde venis? cum respondisset, quo missus fuerat, isse ac redisse, mox ab eo audivit: Ego quidem non te unde venis mandavi; ac deinceps digressum de via, et ingressum tugurii, atque verba, quae cum inventis habuit Fratribus per spiritum recognoscens, cuncta luce clarius patefecit per ordinem.
 
 
-[0782C] {#pl.146.0782c}
+[782C] {#pl.146.782c}
 45. Eo tempore, quo Simoniaca haeresis per Tusciam pullulaverat, cum praedictus Pater in eodem Florentino coenobio moraretur, quidam religiosus vir, ex generosa Florentinorum progenie ortus, cujus filius gravi languore in lecto constrictus decubans vicinam opperiebatur mortem, ad eum, ut sibi aegrum natum sanaret ac redderet, rogaturus accessit. Cui cum ille, haec non sua, sed apostolorum esse diceret, ille gemebundus ejus prostratus vestigiis, tamdiu precibus institit, donec pius Pater, miseratione commotus, eum remittens ad propria, se pro eo Deum rogaturum promisit; et, eo descendente, convocatis Fratribus, suppliciter orationi incubuit. Quibus humiliter in terram prostratis atque orantibus, ille, in cujus manibus cunctorum salus consistit, aegrotum per dilecti intercessionem integrae sanitati restituit. Hoc quoque miraculum ille cui per Joannem beneficium sanitatis impensum est, ita evenisse, ut dicimus, usque hodie viva voce testatur.
 
 
-[0783A] {#pl.146.0783a}
+[783A] {#pl.146.783a}
 46. Quodam itaque tempore, cum monasteria, quae sub suo erant regimine, solito more inviseret, venit ad coenobium, cui vocabulum est Muscetum, ubi, cum casas cerneret grandiores pulcrioresque quam vellet, accersito venerabili viro domno Rodulfo 55 , qui eas construxerat, et ab illo ibi ordinatus fuerat abbas, severissimo vultu dixit: Tu in isto loco haec tibi fabricasti palatia? Et conversus ad parvissimum rivum, qui inibi juxta currebat, dixit: O Rigambule 56 , si me de Rodulfo, et istis ejus domibus vindicaveris, utrem, aqua Sevae 57 fluminis plenum, undis tuis augebo. Et haec dicens sine mora discessit. Cujus imperium, ac si rationabilis homo, rivus ille suscipiens, illo recedente intumescere coepit, et nescio unde largissima aquarum fluenta congregans, relicto proprio alveo de monte praecipitanter ruit, gravissimos petrarum scopulos atque arbores secum trahens, [in] praedictas domos illisus terratenus eas dejecit. Qua ultione completa, quasi pro mercede, quod promiserat, Pater recepit. Qua pro re Abbas ille turbatus cum Fratribus, de loco mutare disponebat coenobium. Quibus ille haec consolationis verba locutus est: Nolite, inquit, timere, ne habitetis, quia rivus ille nec quidquam mali vobis facturus est, nec ultra vobis nocebit. Quod ejus vaticinium verum firmumque usque hodie permanet. Denique ille saepe dictus rivulus, quod tunc casu, immo plus imperio Patris acciderit, nec antea fecerat, nec ulterius fecit.
 
 
-[0783C] {#pl.146.0783c}
+[783C] {#pl.146.783c}
 47. Alia quoque vice, cum intimatum esset ei, quod vir quidam ad conversionem veniens, patrimonium suum totum sibi scripsit in cartula, secumque ad monasterium detulit; mox festinus ad praedictum venit coenobium, atque abbati loci, qui cartam susceperat, imperavit, ut sine mora eam sibi deferret; quam ab eo acceptam ungulis eam minutatim discerpens, in terram cuncta frusta projecit, Deumque et apostolum ejus invocans dixit: Deus Omnipotens, et Petre apostolorum omnium princeps, ulciscimini me de coenobio isto. Et haec dicens, confestim discessit iratus. Quo non longe digresso, repentinus inibi accensus est ignis, qui praedictum monasterium ex omni parte combussit. Quod incendium pedissequus ejus dum cerneret, eique nuntiaret, nec retro respexit, neque ad locum rediit, sed via, qua coeperat, ad Vallimbrosanum coenobium festinanter perrexit.
 
 ### CAPUT V Alia ejusdem sancti miracula.
 
 
-[0784A] {#pl.146.0784a}
+[784A] {#pl.146.784a}
 CAPUT V Alia ejusdem sancti miracula.
 48. Alio quoque tempore, cum in praedicto Musceto adesset, et papa Leo [ Leg. Stephanus] 58 per illam viciniam pergeret, suos legatos ad eum misit, eumque ad se ire rogavit. Cumque infirmitate gravatus ad eum nec posset ire, nec vellet, legati ad papam revertuntur, sibique illum ad se venire non posse asserunt. Ille vero dixit: Ite, sibique dicite, quod si aliter non potest venire, in lecto faciat se adducere. Qui mox ad ipsum revertentes, et voluntatem papae sibi nuntiantes, statim ecclesiam intravit, Deumque et sanctos ejus exoravit, ut aliquod sibi impedimentum daret, ne ad supradictum papam ire valeret. Oratione completa ad legatos papae exiens, lectoque se projiciens, aliquantos Conversos venire fecit, et se ad papam portari praecepit. Cumque a monasterio paululum abscessisset, mox se aer validissime turbavit, ventorum nimietas, pluviaeque immensitas proruit. Quod cum legati papae vidissent, illum vere sanctum credentes, ad monasterium reverti fecerunt, et concito cursu ad papam redierunt. Hoc autem cum cognosceret, ipsumque Sanctum esse dicerent, ait: Nolo illum ultra ad me venire, sed in coenobio cum Dei benedictione quiete manere.
 
 
-[0784C] {#pl.146.0784c}
+[784C] {#pl.146.784c}
 49. Alio quoque tempore quidam miles ex Cerlianensi 59 castello graviter fuerat ex quadam infirmitate detentus, qui ex amicitiae gratia beatae recordationis 60 Joanni Abbati notus erat. Cum quidam ejus familiaris servus ad Muscetanum coenobium, ubi tunc venerabilis vitae Joannes manebat, venisset, ut eum conspexit, statim ad se vocavit, et de suo domino interrogare curavit. Qui respondens ait: Domine Pater, jam per duos, et eo amplius menses valde gravatur infirmitate. Quod cum venerabilis Joannes audivit, panem accepit, eique pro benedictione misit: comedit, sanatus est. Post quartam diem per semetipsum ad eum venit, et pro sanitate quam receperat, ei plenam gratiam rependit.
 
 
-[0784D] {#pl.146.0784d}
+[784D] {#pl.146.784d}
 50. Post multum vero temporis, cum idem vir iterum aegrotaret, et se jam jamque mori crederet, equum, cui sedere consueverat, sancto Joanni judicavit 61 , suoque filio, ut illum sibi deferret, postquam eum sepelisset, praecepit. Quo mortuo ac sepulto, filius ejus equum beato Joanni minavit, atque ut ipsum reciperet, et pro patre intercederet rogavit. Sed sanctus Joannes transitoria despiciens, paupertatem diligens, coelestia concupiscens, equum homini reddidit, et ut cum eo ad propria rediret, praecepit. Cumque vehementer obsisteret, et se equum non reducturum assereret, coactus tandem praecepto sancti Joannis, cum equo ad propria repedavit 62 .
 
 
-[0785A] {#pl.146.0785a}
+[785A] {#pl.146.785a}
 51. In eodem autem Muscetano coenobio cuidam fratri venerabilis Pater medicamen quoddam pro quadam sua infirmitate manu sua tradidit, et extemplo, urgente causa necessitatis, ad aliud monasterium secessit. Qui nihilominus non se, ut decuit, cautius habuit, et intra paucos dies expiravit. Ad memoriam cujus retinendam jam dicti monasterii Pater per Vallimbrosanam cunctam congregationem, sicut ex eorum mortuis mos est, ejus obitum per apices 63 designavit. Et tunc non multum post praedictus Pater, abbatem Joannem visitandi gratia adiit, a quo continuo requisitus de illo fratre qualiter defecisset, et ille ei cuncta ordinatim retulisset, inquiens illi: Vade quantocius, et ex cuncta congregatione ejus memoriam dele. Quod et factum est.
 
 
-[0785B] {#pl.146.0785b}
+[785B] {#pl.146.785b}
 52. Tunc demum evoluto aliquantum temporis, cuidam monacho ex eodem monasterio circa medium diem apparuit. Ad quem inquiens: Numquid tu non es monachus talis? Sum, inquit prorsus illi: Qualiter agis nunc? Tum ille: Sum excommunicatus, et a consortio sanctorum separatus. Et ille: Quare? Quia abbas Joannes dissociavit me a congregationum coetu. Inquiens illi: Quomodo juvare te possumus? Ait: Si domnus Joannes vult, reconciliari possum. Qui statim ad abbatem Joannem adiit, et cuncta ei seriatim per ordinem retulit. Tunc ille, mente piissimus ut erat, praedictum abbatem accersiri praecepit et pro excommunicati fratris anima officium et eleemosynam, nec non et per congregationem totam, quasi eodem die obisset, instanter agere praecepit. Qui omnia fideliter adimplevit. Et tunc iterum, defunctus post dies XXX cuidam monacho similiter apparuit, eique dixit: Vade, et domno Joanni pro me gratias age, et inferens [ id est et refer] quia ego sum reconciliatus in electorum coetu.
 
 
-[0785D] {#pl.146.0785d}
+[785D] {#pl.146.785d}
 53. Alio quoque tempore, quidam ejus conversus suasione diaboli, saeculum dereliquisse, et ad monasterium se venisse poenituit. Unde cum beatum Joannem importunis precibus frequenter rogaret, ut redeundi ei ad saeculum licentiam daret, illeque praedicando coelestia, denuntiando infernalia, ne id faceret, admoneret, illoque in sua obstinatione, diabolo inobligante 64 , persistente, beatus Joannes praecepit ei tandem irato animo, ut discederet Cumque paulum a monasterio Vallimbrosano esset, diabolo deducente, digressus, de alta rupe per quam ibat, ab eodem, quem sequebatur, praecipitatus animam continuo exhalans, praesentibus est subtractus. Unde patenter ostenditur quam periculosum fuerit vel beatum Joannem relinquere, aut ejus iram incurrere.
 
 
-[0786A] {#pl.146.0786a}
+[786A] {#pl.146.786a}
 54. Quodam autem tempore fuit vir quidam, videlicet Florentius 65 nomine urbanae quidem eloquentiae, verum etiam et civis 66 omnimodo, tamen Simoniaca perfidia cujusdam episcopi defensione erat valde maculatus. Qui cum quadam die gravissimam incidisset in aegritudinem, mori se funditus desperavit. Sed inter gravissimos suorum lacrymarum luctus, crebrosque singultus, e suis nobilibus amicis aliquantos ad se accersiri fecit, quos ad venerabilem Joannem quantocius ire rogavit, quatenus eorum supplicationibus in monachico habitu ei poenitentiae locum concederet. Qui euntes ad venerabilem Joannem ex votis amici, ceu rogaverat, retulerunt. Sed nobilis Joannes eorum precibus minime renuit, nec statim omnimodo concessit. Propter illud quod dicitur: Probate spiritus, si ex Deo sunt. Quo cum dilatione suscepto, monachicum habitum ei tradidit, et paucos dies sic factus est convalescens, ita sane ut claustra monasterii, bacillo se sustentante, circumquaque lustraret.
 
 
-[0786C] {#pl.146.0786c}
+[786C] {#pl.146.786c}
 55. Sed non multum post, cum haec eadem infirmitas eum repeteret, ad extrema deductus est. De quo cum relatum fuisset abbati Joanni, adhibitis secum Fratribus, lectum aegroti festinus petivit. Interim Fratres, quibus poterant precibus Deo eum commendando juvabant, qui in proximo erat moriturus. Sed ille ex pallio, unde erat coopertus, saepius replicando coepit cum torvis oculis vultum operire. Ad quem abbas Joannes: Quid est hoc, quod agis? Tum ille pallens et tremens inquit: Terribilibus oculis diabolum prope assistentem video, ex cujus ore mirae magnitudinis flamma, et ex naribus sulphureus et immensus nimis fumus egreditur. Prorsus illi: Ubi est, inquis? Ecce ibi est, Domine Pater. Tunc beatus Joannes raptim ex ejus manibus, qui eam tenebat, crucem adstulit, et diabolum ex ea fortiter percussit, qui statim ex oculis mirantis velut fumus evanuit. At ille voce, qua poterat, clamare coepit, dicens: Deo gratias, Deo gratias, ecce fugit, ecce recessit. Et ecce nunc adest beata Virgo Domini mater, necnon et beatus Petrus simul cum sancto Benedicto. Vix necdum verba compleverat, mox spiritum exhalavit vitae.
 
 
-[0787A] {#pl.146.0787a}
+[787A] {#pl.146.787a}
 56. Quidam rusticus ad eum veniens, genibus ejus provolutus, strictimque exosculans, magnis vocibus coepit obtestare, atque obnixe rogare pro unico nato suo, in agone constituto, ut suis sanctis precibus ab instanti periculo liberare dignaretur. Qui nimium compatiens, Fratres imperat adesse, et pro illo Domini misericordiam jubet exorare. Quid multa? Fratres in ecclesia, illeque solo, ubi decumbebat, prostratus, magnis gemitibus Christi misericordiam supplicans, panem transmisit, statimque sanitati reddidit.
 
 
-[0787B] {#pl.146.0787b}
+[787B] {#pl.146.787b}
 57. Quodam namque tempore praedictus Pater ante fores monasterii permanens, vaccarum pinguium gregem, in nemoroso jugo Alpium dum pascerentur, conspexit, atque unam ex illis beato Paulo petivit dicens: O sancte Paule, si pauperibus istis unam dares ex illis mihi. Haec eo dicente, una ex illis deorsum ruit, statimque exstincta est; cujus cadaver dispertiri jussit pauperibus. Qua consumpta, eodem ordine orando, secundam, et tertiam, et quartam accepit, tribuitque pauperibus semper. Qua de causa pastores tristes effecti, ex alio montis latere vaccarum gregem duxerunt. Sed iisdem vir sanctus dum non haberet quid tribueret pauperibus, iterum beato Paulo petivit, dicens: Sancte Paule, isti locum mutando fugerunt, te tamen, qui loci patronus es, effugere non possunt. Ergo tribue mihi, quid pauperibus tribuam, adhuc. Haec eo dicente, confestim quinta corruit, et exstincta similiter distributa est pauperibus. Hoc etiam de VI, VII, VIII, VIIII, eodem ordine accidit.
 
 
-[0787C] {#pl.146.0787c}
+[787C] {#pl.146.787c}
 58. Extrema vero consumpta, pro damno contristati pastores venerunt ad eum, magnas inclamantes adversus eum querelas: Melius, aiunt, in tuo Valimbrosano coenobio stares, quam huc tot animalia occisurus venires. Quibus ille placido vultu respondit: Scio vos de hoc, quod largitus sum, tristes; nec amplius vultis impendere. Nolite ergo timere, quia nulla earum hoc tempore amplius morietur. Quod et factum est. Et sic, eo orante, ruina vaccarum, et mors semper secuta est, et mox ut cessavit orare, juxta quod pollicitus est, incolumes permanserunt. Interea sanctissimus pater Joannes, cujus cor flamma urebat charitatis, cernens adhuc famelicorum inopia, et se animalium carnes sine gravissimo scandalo non posse largiri, totum earum lac distribuere jussit pauperibus, et sic diutius lactis praebendo liquorem, usque ad septem viros de famis morte eripuit.
 
 
-[0788A] {#pl.146.0788a}
+[788A] {#pl.146.788a}
 59. In illis diebus etiam cum venerabilis Pater ad Valimbrosanum reverteretur coenobium, ad quamdam curiam 67 devenit cui vocabulum est Ronta 68 ; accersitoque ejusdem curiae villico, promisit ei berbicum 69 gregem mittere, in quo plurimi habebantur arietes. Simulque praecepit, ut de praedictarum ovium lacte, se suumque, quem habebat, nepotem, et quantos posset pauperes, quam competentius valeret, quotidie aleret: praedictos vero arietes, donec superesset ex illis, opportune largiretur pauperibus: cum illis etiam magnum hircum, quem inibi solum habebat. Sicque factum est.
 
 
-[0788B] {#pl.146.0788b}
+[788B] {#pl.146.788b}
 60. Quidam ejus famulus ex Razolensi coenobio Valimbrosae ad illum pervenit nuntians ursum depopulationem quam maximam facere vaccarum. Qui praecipiens dixit: Vade et amodo interfice eum. Qui regressus, vaccas in pascuis, praedictumque ursum in antro quodam arboris stantem invenit. Itaque securim manu tenens, arborem repercutiens, et nihil verens 70 , dicebat: Egredere, quia domnus abbas imperavit ut te occidam. Egressus namque, ab illo est interfectus.
 61. Quadam itaque die venerabilis Pater inde transiens, venit ad locum, vidensque obstaculum arboris, et se viam ullatenus declinare non posse, modice turbatus queritando coepit dicere: Heu! quid faciemus! Cujus audita querela socius, qui eum praeibat, Ugo nomine, sancti Joannis Majoris 71 plebanus, tentans si undecunque posset irrumpere, super equum, cui assidedat, se sub illa inclinans, arborem levavit in collo, cujus pondus multorum paria boum ullatenus movere non possent, eamque ac si leve virgultum, aliquandiu, ut ipse testatus est, sustulit. Sicque venerandus pater Joannes, praedictusque plebanus transierunt inlaesi. Hocque actum est non longe a Razolensi coenobio, in loco qui dicitur: Ad cellas Veteres.
 
 
-[0788C] {#pl.146.0788c}
+[788C] {#pl.146.788c}
 62. De Joanne quodam jam antiquissimo fratre a praedicto patre Joanne septennis suscepto. Qui dum graviter doleret oculum, mulierculam ad se curandum conduxerat. Cujus medicamina dum ergo nihil proficerent, ad monasterium praedicti Patris reversus est. Quem ille dure arguens, eo quod cum illa vel confabulationem, vel ab ea quaesisset medelam, ei tantummodo bonum fimum calidum super oculis poni jussit, et mox sincerissimae sanitati restituit. Quod ille adhuc superstes sic actum fuisse, et illa, quae superius diximus, viva voce testatur. Et non solum illa, sed etiam, quae inferius subjungemus.
 
 
-[0789A] {#pl.146.0789a}
+[789A] {#pl.146.789a}
 63. Item praedictus Pater boum custodibus contra morem die tota necessitatis obtentu arare praecepit, et in nocte carpere pabula. Cumque illi responderent: Quomodo, inquiunt, Pater, hoc perficere possumus, cum ursos ac lupos, nocturnosque timeamus latrones? Respondit: Sinite, inquit, sinite; Deus enim, ejusque Paulus apostolus de illis possunt habere custodiam, eosque conservare illaesos. Remanserunt itaque nocte illa contra morem sine custodia boves. Tunc duo latrones supervenerunt, qui unum ex bubus funiculo ligaverunt per cornua, cumque rapere, secumque usque mane nitebantur perducere. Sed bos immobilis permanens de loco ulla ratione moveri non potuit. Sed mane a custodibus inventus bos, ligatus lacrymasque more hominum fudisse repertus est. Hoc cum praedicto Patri nuntiatum fuisset, accessit, bovisque caput leniter demulcens, dixit: O bos, bos vade, tuumque officium imple; non enim te beatus Paulus adhuc perdere voluit.
 
 ### CAPUT VI. Cordis arcana cognoscit, aliaque praebet sanctitatis argumenta.
 
 
-[0789B] {#pl.146.0789b}
+[789B] {#pl.146.789b}
 CAPUT VI. Cordis arcana cognoscit, aliaque praebet sanctitatis argumenta.
 64. Quidam vir ex Poniensi territorio, Gerardus scilicet nomine, renuntians saeculum, Passiniano se ad praedictum Patrem contulit. Qui quasi respuens, et, ut abiret, indignans jussit. Sed ille, ut sui misereretur supplicans, quatenus ei pro suorum omnium delictorum, quae illi ex integro professus est per omnia confiteri 72 , in monasticae vitae regula locum poenitentiae tribueret. Nec immerito ille sane omnibus ad Deum confugientibus, ut erat mitissimus, ut sibi visum fuit, precibus pie petenti non renuit, sed quod rogavit concessit, et ejus animae salutis curam habuit. Qui non assecutor voti, quod promisit, reatum suum ex parte prodidit, et, erubescente conscientia, majora infra seipsum retinuit. Pauco tunc itaque interjecto tempore, ad susceptionem hospitum, et ministerium peregrinorum, ob salutem suae animae, eum exterius locavit.
 
 
-[0789C] {#pl.146.0789c}
+[789C] {#pl.146.789c}
 65. Et cum quadam die idem Gerardus, quibusdam supervenientibus hospitibus, victu alimenta ministraret, abbas Joannes tum superveniens, eumque ex nomine vocans, ait: Gerarde, Gerarde, quare mihi sic fallere voluisti? Qua de re, domine mi, inquit? Et ille: Cum vacaveris, occurre quantocius, et dicito mihi quod professus es. At ille praeceptum Patris fideliter adimplens, cum opportunum tempus invenit, adiit ad Patrem. Inquiens illi: Nunquid non dixisti quia ex integro patefaceres secreta tui cordis mihi? Utique dixit. Et ille: Et si ita dixisti, quare tam crudelissimum facinus, quod in die sanctae Apparitionis Domini, et ejusdem diei Vigilia cum uxore illius talis hominis commisisti, mihi patefacere noluisti? Et addens: Insuper non sufficiebat tibi tam terribile malum, nisi nunc ad confusionem tui iterum disponis in mente, ut ad tam grande piaculum revertaris? Tunc ille mente confusus, videns se in captionis laqueo deprehensum, confestim ad terram corruit, et poenitentiam sui criminis quaesivit, et ita omnia esse, ut sanctus pater indicaverat, dixit.
 
 
-[0790A] {#pl.146.0790a}
+[790A] {#pl.146.790a}
 66. Quodam itaque tempore quidam vir inter saeculares valde nobilis, Ubaldus nomine, qui in Figlinensi 73 castro, et in aliis quam pluribus fuerat nimis gloriosus: Hic erat beatae recordationis Joanni abbati valde notissimus, et inter mundiales amicos familiarissimus. Qui cum quodam tempore in aegritudinem incidisset, ad extrema videbatur deduci; convocatisque suis militibus, et familia cuncta, de domo propria disponere curavit. Tunc uxor ejus unum ex suis nobilibus, Benzonem nomine, marito jam in agone constituto, ad se accersivit, et ad Passinianense coenobium, unde praedictus erat compatronus, nuntiare sui funeris adventum quantocius ire praecepit. At ille, moestus ut erat, sine cunctatione, festinanter pergere praecepit.
 
 
-[0790B] {#pl.146.0790b}
+[790B] {#pl.146.790b}
 67. Jam eo in medio itinere appropinquante, quidam curialis 74 ei occurrens, requisivit quo tenderet. Dixit eventum rei. Sed quanquam moestus similiter illum requirit. Tum ille: A coenobio sancti Cassiani 75 venio, ubi domnum abbatem Joannem Valimbrosanum visitandi gratia perrexi. At ille, ut hoc audivit, ad praefatum coenobium illico pervenit. Quem nescio de psalmis, aut quid aliud mumurantem ante fores monasterii invenit. Qui cum eum officiosissime salutasset, et satis ab eo hilariter resalutatus requisivit qualiter illi esset. Respondit: Tristis et moerens nimis me esse confiteor pro nobili viro, et vestro fideli amico, qui nunc videtur e saeculo exire. Ad quem inquit: Quis ille est? Et ille: Illustris Ubaldus vester valde fidelissimus. Statim venerabilis Joannes versis ad orientem luminibus, parumper subsistit et oratione completa Benzonem respexit, eum ire praecepit, eique dixit: Quantocius ad propria revertere, quia infirmus ille, super quo moestus eras, incolumem invenies. Quod ut dixit, ita actum est.
 
 
-[0790D] {#pl.146.0790d}
+[790D] {#pl.146.790d}
 68. Cap. de domno Gregorio VII, apostolicae sedis pontifice, qui, cum archidiaconatus in eadem apostolica sede officium gereret ob illius patientiam comprobandam eum dure increpare curabat. Mox ad ejus intuitum mutavit mentem, ac praeordinata, quae se putabat dicere, oblitus est verba. Qua ejus perfectione ab eo ita comperta, tantus deinceps inter utrumque firmatus est amor, quantus inter charissimos, atque uterinos solet esse germanos. Haec namque a venerabili viro abbate Rodulfo Passinianensis coenobii, qui tunc ibi aderat, saepius audivimus, atque de tali teste dubitare nihil debemus 76 .
 
 
-[0791A] {#pl.146.0791a}
+[791A] {#pl.146.791a}
 69. Qui dum quodam tempore nimis aegrotus pulmentum, quod aegroto convenit, ante se coctum teneret, quidam religiosus frater, Gerardus nomine, visitationis gratia advenit, atque ante illum praesentatus est. Cui mox praedicti pulmenti particulam quamdam porrexit, qui nec recusare, nec nutu quolibet resistere [ausus], eam accepit, silenterque comedit, et inter edendo, se reum, se reprehensibilem atque lupum accusare coepit, atque per cogitationem rixando multa dicere verba, quod vel semel hoc non refutasset, quod almus pater porrexerat. Quem ille per spiritum recognoscens, et audiens, quasi lingua proferret, expleta refectione, dixit: Si plus vel minus ex hoc, quod per cogitationem dixisti narravero, te ipsum volo habere testem. Et mox arcanum sui pectoris patefaciens, quaeque cogitaverat, quaeque per cogitationem dixerat, lucide enarravit.
 
 
-[0791B] {#pl.146.0791b}
+[791B] {#pl.146.791b}
 70. Cui discessuro, insanum quemdam fratrem commendans, segregatim nocturnali expleto officio, ut secum duceret imperavit. Cujus jussionem et libenter audivit, et dulciter se adimplere promisit. Nocte vero surgens, nocturnali expleto officio, [dum] cum socio abire disponeret, siti gravissima laborare coepit. Hoc Joannes Pater per cordis illuminatorem recognoscens, ministrum suum, qui ei solebat assistere, nutu advocans, non parvum scyphum vino aqua mixto summatim implere fecit. Deinceps discessurum fratrem, si adesset, ad se venire signavit. Cui ad se accedenti porrectum scyphum sumere, vinumque fecit bibere.
 
 
-[0791C] {#pl.146.0791c}
+[791C] {#pl.146.791c}
 71. Vir quidam in vicinitate Valimbrosae permanens, beato Joanni valde fidelis et devotus existens, quodam die ad eum cum canibus venit, seque in venatu diu frustra laborasse, nullam venandam bestiam videns, asseruit. Beatus vero Joannes mox sibi praecepit ut comederet, esum lassis canibus tribueret, et postea ad venandum rediret, quia captura, Deo praestante, statim perveniret. Quo facto, in agrum, qui est monasterio contiguus, illico exivit, quosque mox lepores in nive, qua tota tunc terra erat cooperta, vidit; post quos canibus concitatis, ambos cum omni festinatione comprehendit. Post haec vero ad sanctum Joannem remeans et ei, quae sibi, Deo miserante, et ipso patrocinante, acciderant nuntians, salutaribus ab eo verbis instructus, gaudens et exultans reversus est ad propria.
 
 
-[0792A] {#pl.146.0792a}
+[792A] {#pl.146.792a}
 72. Alio quoque tempore cum nimia nix terram tegeret, quidam lepus ex nive egressus, tugurium, in quo beatus Joannes tunc cum quibusdam fratribus stabat, est ingressus. Quem quidam fratrum mox apprehendit, et in gremio brachiis circumplectens abscondit, coepitque fratribus dicere quod licenter illum, utpote divinitus datum, possent edere, maxime cum nihil fere praeter ipsum ad edendum haberent. Beatus vero Joannes, quod acciderat, quod dictum fuerat, Deo revelante, cognoscens, fratrem quid in gremio absconditum teneret requirens, manifestatum leporem sibi dari imperavit, quem blanda manu diu attrectavit. Dicendo sibi: Follis, follis 77 cur huc venisti? Postea vero leporem 78 miseratus, portas coenobii egressus, illum terrae supposuit, ac liberum abire permisit. Sequenti autem die quidam rusticus asinum panibus oneravit, sanctoque Joanni in magna inedia cum suis fratribus portavit.
 
 
-[0792B] {#pl.146.0792b}
+[792B] {#pl.146.792b}
 73. De clerico, qui fama reverendi Patris audita, et cum vita qualis esset ejus doctrina, cuncta, quae possidebat in saeculo, vendidit, et plurima numismata exinde sumens, eaque crumena includens, ad coenobium praedicti Patris venit. Cumque inde Patri se placere crederet, unde amplius erat odibilis, fiducialiter ad locum accedens, se venisse significat. Quem cum ille, paupertatis amicus, nummatum fore cognosceret atque audiret, qua pro causa advenerat, sic eum alloquitur: Quandiu, inquit, unum ex his super te nummum habueris aut reservaveris apud te, nec mecum participare poteris, nec me habebis amicum. Haec itaque clericus audiens recessit, pretium sui patrimonii quod deicola spreverat, illis totum distribuit qui possessione carebant, libenterque manum porrigebant munificis. Deinde remeavit ad illum, qui Deum auro, et seminudos praeponebat divitibus. Hoc Joannes pater audiens, et quid egisset, discutiendo reperiens, qui ante locupletem spreverat, factum pro Christo pauperem, dilectum suscepit in filium.
 
 ### CAPUT VII. S. Joannes Gualbertus alios excitat ad exstirpandam Simoniacam haeresim.
 
 
-[0792C] {#pl.146.0792c}
+[792C] {#pl.146.792c}
 CAPUT VII. S. Joannes Gualbertus alios excitat ad exstirpandam Simoniacam haeresim.
 74. Contra Simoniacam autem haeresim ita Pater sanctus zelo divini amoris exardescebat, ut totis nisibus, in quibus valebat, circumquaque exhortando et admonendo videretur repugnare. Denique episcopo Voluternensi 79 melliflua atque salutifera scripta direxit, quae hic pro magna utilitate conscribi necessarium duximus: Herimanno 80 Voluternensi Dei nutu episcopo, Joannes indignus servus servorum Dei, cum omnibus suis monachis et fratribus quidquid melius fit apud Deum hominibus. Petitionibus vestris consulere dignum duximus, maxime cum non de saecularibus et mundanis, sed de ecclesiasticis et divinis, quae in Dei cultu ad salutem animarum fiunt, quaereretis. Requisitis enim adjutorium in exhortatione pastorali, ex his quae in vestra cura et studio sub Dei protectione permanere videntur. Quae fructum bonis operis tunc germinant boni, cum populi obedientia nec in minimis contra pastorem rebellat. Sed sanctitas et sapientia pastoris talis debet semper apparere et esse, ut delinquentes Dei judicio terreat, et obedientes divinis praeceptis digna remuneratione demulceat.
 
 
-[0793B] {#pl.146.0793b}
+[793B] {#pl.146.793b}
 75. Unde oportet vestram vigilare sollicitudinem ut, postquam omnia divina praecepta sine reprehensione percurrerit, omnia quae clero et populo imperaveris, de sanctarum Scripturarum studeat proferre sententiis. Scilicet ut clerus secundum statuta apostolorum et canonum praecepta permaneat, et populus secundum mandata sanctorum in omnibus illis obediant. In primis quia oportet episcopum irreprehensibilem esse, quod etiam ad omnem pertinet clerum. Deinde ut omnem sollicitudinem episcopus cum clero et populo impendant, ut innocentes in innocentia sua permaneant, et peccantes peccare desinant, et poenitentiam agentes de bono in melius crescant; certissime credentes ut qui in malis dies suos finiunt, aeternam luant vindictam, et qui in bonis, aeternam suscipiant palmam. His promissionibus confortentur boni, et his nimis terreantur mali
 
 
-[0793C] {#pl.146.0793c}
+[793C] {#pl.146.793c}
 76. Interea sollicite satagendum est ne alicujus haeresis quamvis parvae aliquis eorum immunditia sordeat, quia quandiu quis in ea permanserit, etiamsi pro Christi nomine sanguinem fundat, nihil ei proderit. Heu! quam pessimum et grande peccatum, quod nec in praesenti etiam pro morte, nec in futuro pro multo tempore pene poterit solvi. Ergo tam pessimum nefas cito dimittere, et anathematizare debemus et poenitendo delere, ut cum Christo in praesenti et in futura via possimus manere. Quia quandiu quis in aliqua haeresi manserit, nullum ejus bonum opus Deo placebit. Simoniaca igitur haeresis, quae prima et pessima ante omnes alias haereses jam diu ante nos usque ad nostra tempora viguit, quam Deus nostro tempore sua miseratione detegendo destruxit, omni sollicitudine a vobis abjiciatur. Et cum illa haeresis ante omnes haereses in ipso initio Ecclesiae a principe apostolorum percussa palluerit, miramur, quomodo a quibusdam, pessimis indumentis palliata, vivido colore, quasi Christianae fidei cultrix operosa monstretur: scimus enim quia, quod Christus odit, nullus, qui Christianus est, diligit. Si autem dilexerit, Christianus esse non potuit. Christus igitur Simoniacam haeresim odit. Ipse enim dixit: Qui in Spiritum sanctum peccaverit, neque in hoc saeculo, neque in futuro dimittetur ei.
 
 
-[0794A] {#pl.146.0794a}
+[794A] {#pl.146.794a}
 77. Itaque dum tempus ordinandi clericos ad divinum cultum advenerit, non alicujus pretii datione palam vel occulte aliquis ad ecclesiasticum promoveatur officium, non aliquis indignus, vel ignarus officii, non alicujus reatus vel infamia tactus, nonnisi virgo, aut monogamus, et hic qui virginem secundum sacros canones duxerit; non superbus, non elatus, non alicujus honoris cupidus, sed humilis et mansuetus et timens Deum. A nullo clerico aliquid commodi pro sacro officio requiratur, neque ab archipresbyteris, neque ab archidiaconis, neque ab illorum subjectis. Dum autem paroecias per ecclesias baptismales, quas plebes 81 dicunt, episcopus circuit, et ne forte aliquid mali, aut criminis, aut inimicitiarum causas inveniat, investiget, nil quaestus, nil pecuniae exinde requirat, nec eos qui ibi fuerint, pro suo suorumque cibo affligat, sed quasi pater filiis misereatur, et emendatis culpis, omnes in pace relinquat, ut omnes pro suo episcopo et sacerdote Dominum benedicant, et pro ejus salute tam corporis quam animae, Dei misericordiam petant.
 
 
-[0794B] {#pl.146.0794b}
+[794B] {#pl.146.794b}
 78. Taliter enim episcopo faciente, populus cum clero apud Deum salvabitur, et idem episcopus a Deo remunerabitur. Si autem contra haec fecerit, vel pecuniam requisierit, Simoniacus haereticus judicabitur atque damnabitur. Igitur ante omnia Simoniacam haeresim persequendo abjicite, sacerdotes cum omni clero sanctae regulae ecclesiasticae vivendo subjicite, populum tam majores, quam minores sanctis suasionibus ad bene agendum sollicite invitate, peccatores ut resipiscant et poeniteant, praedicate; qui poenitere noluerint excommunicate; qui ad poenitentiam reverti voluerint sacris canonibus subjugate, viam salutis omnibus demonstrate, circa omnes benignitatem ostendite; et Deus judex justus omnia secundum justitiam vestram vobis restituet. Si enim omnia, quae supra dicta sunt, in vestro episcopatu studueritis observari, dum tempus fuerit et facultas, ad vos veniemus si expedierit, et quidquid vobis necessarium et nobis licitum et possibile fuerit faciemus. Valete.
 
 
-[0794D] {#pl.146.0794d}
+[794D] {#pl.146.794d}
 79. Post haec cum longe lateque odor tantae sanctitatis perflagrasset, coeperunt de diversis terris, et regnis ad eum certatim currere monachi, et clerici, et fideles laici. Praecipue Mediolanenses, et Cremonenses, atque Placentini. Monachi vero sua monasteria relinquentes, et longam peregrinationem sumentes, ad eum veniebant. Alii siquidem pro apprehendenda sub eo audita laudabili conversione [ forte conversatione]; alii vero ut a tanto instruerentur Patre qualiter Simoniacam haeresim deberent vitare. Audierant enim Joannem Patrem hanc cum suis fratribus publice damnare, et contra hanc exardescere multos mortales.
 
 
-[0795A] {#pl.146.0795a}
+[795A] {#pl.146.795a}
 80. Quis itaque ad eum umquam venerit, postquam viderit illum et audierit, se dispendium pertulisse, vel laborem longi itineris sumpsisse poenituerit? Nam si cor dubium, vel fortasse tepidum, vel evacuatum marsupium aliquis veniens detulerit, alacer repedabat, et cor in fide confirmatum reportans, et marsupium profecto non vacuum. Acceperat enim a Jesu Christo dono et vultum omnibus gratum, et sermonem cunctis placidum, et ad largiendum amplissimam manum. Jam causa expetit ut referam, quam Joannes Pater cum suis contra Simoniacam toto coram mundo sumpserit pugnam.
 
 
-[0795B] {#pl.146.0795b}
+[795B] {#pl.146.795b}
 81. Per idem tempus quidam Papiensis 82 Petrus sedem Florentinae ecclesiae invaserat clam interventu pecuniae, quod Joannem Patrem ejusque fratres minime latuit. Elegerunt itaque vitam mortalem potius perdere quam veritatem celare. Ideoque Papiensem Petrum esse publice Simoniacum et haereticum coeperunt dicere. Facta est denique inter clerum et populum contentio pervalida. Alii quidem temporalia intuentes commoda, ipsum defendebant. Alii cum monachis jam illorum creduli verbis vehementer impugnabant.
 82. Cum igitur contentio haec inter clerum et inter populum per dies haberetur multos, et seditio inde frequenter oriretur, aestimavit haereticus Petrus populum terrere et clerum, si faceret necare monachos, a quibus verba sibi adversa sumpsere principia. Qua de re missa multitudine equitum et peditum nocturno tempore, jussit sancti Salvii coenobium igne comburi, et monachos quos reperissent interfici. Joannem vero Patrem ibi tunc existimavit inveniri. Ipse quidem die altero recesserat.
 
 
-[0795C] {#pl.146.0795c}
+[795C] {#pl.146.795c}
 83. Ingressi igitur ecclesiam, cum nocturnum fratres celebrarent officium, evaginatis ensibus coeperunt Christi mactare oves, ut immites carnifices. Alii siquidem in fronte tam grave infixerunt vulnus, ut perveniret acies ferri usque ad testudinem cerebri 83 . Alterum vero tam impie graviterque sub oculis percusserunt, ut nasus et dentes superiores cum superno labio a sua dividerentur compagine, et cuncta dependerent super barbam. Alii quidem infigentes aciem gladii vulnusque ad interiora perduxerunt. Hujuscemodi igitur plagis multis in diversis perlatis, everterunt altaria, et depraedati sunt, quae invenerunt omnia, et igne in domibus apposito, monachis tunc in ecclesia septem Psalmos cum Laetaniis decantantibus, in nullo reluctantibus, nec silentium fragentibus, ipsisque nudatis, et semivivis relictis, abierunt.
 
 
-[0796A] {#pl.146.0796a}
+[796A] {#pl.146.796a}
 84. Nam ejusdem monasterii Abbatem, nomine Dominicum 84 , aetate vetustum, conversatione sanctissimum, omni nudaverunt amictu. Qui tantum sic nudus coepit sollicite quaerere, si quid invenire posset quod se indueret. Tandem pelliceum indumentum, quod ob incuriam inter fratrum lectos ceciderat, invenit, seque illud dissutum, et conscissum ac vetustate dilapsum induit. Sed unde inimicus acquirere putavit victoriam et exaltationem, inde invenit detrimentum et confusionem: nam multi de populo et clero, qui hactenus ejus videbantur fautores, ipsius intuentes impietatem, facti sunt ipsi deinceps omnimodis adversi.
 85. Altera quoque die tam homines, quam mulieres Florentiae ad supradictum monasterium perrexerunt, et quaecumque poterant, necessitatibus fratrum necessaria fideliter detulerunt. Felicem se quisque credebat si aliquem monachorum videre valebat, vel ex eorum sacro sanguine, ex terra, lapidibus, et lignis, suis pannis possent extergere, volentes illum pro magnis reliquiis habere.
 
 
-[0796B] {#pl.146.0796b}
+[796B] {#pl.146.796b}
 86. Beatus autem Joannes, Valimbrosae tunc positus, hoc quod acciderat audiens, martyrii flagrans amore, ad Sanctum Salvium festinato veniens, abbatem caeterosque flagellatos fratres, caesos, nudatosque considerans, dixit: Nunc vere monachi estis: sed cur sine me haec perferre voluistis? Valde enim doluit quod praefatae persecutioni defuit, in qua tamen ipse martyrii obtinuit bravium, qui ad tolerandum martyrium suos tam strenue instituit discipulos. Ad hoc enim venit, quod se credebat teneri, flagellari, detruncari, quod etiam pro amore Dei, et defensione catholicae fidei cupiebat, si posset millies, occidi.
 
 
-[0796C] {#pl.146.0796c}
+[796C] {#pl.146.796c}
 87. Monachi vero tanto fortiores deinde sunt effecti, quanto securiores de corona, quam jam gustaverant, martyrii. Nam euntes Romam tempore synodi, constanter et publice proclamaverunt Petrum Simoniacum et haereticum, se igne proferentes intraturos ad id comprobandum. Alexander vero papa qui tunc Sedi Apostolicae praesidebat, nec tunc accusatum voluit deponere, nec igneam declarationem sumere: favebat enim maxima pars episcoporum parti Petri, et omnes pene erant monachis adversi. Sed Archidiaconus Ildeprandus 85 monachorum in omnibus est factus adjutor et defensor.
 
 
-[0796D] {#pl.146.0796d}
+[796D] {#pl.146.796d}
 88. Lite itaque tunc permanente, immo deinceps nimis crescente, facta est persecutio tanta adversus clerum Florentinum catholicum, ut eam ferre non valentes Archipresbyter caeterique quam plures de civitate exeuntes, ad Septimense confugerent coenobium. Quos Joannes Pater benigne suscipiens, omni benignitate et charitate praebebat eis pro posse subsidium: favebat enim dux Gotifredus 86 parti Simoniaci Petri, ita ut minaretur interimere monachos et clericos eidem adversarios. Qua de causa Petri pars tunc valde praevaluit: quae enim lingua fari potest persecutiones et angustias quas tempestate illa catholici perpessi sunt? Nam tempore illo, cum praefatus papa Florentiam venit, praeparata et coadunata sunt ligna ad ignem accendendum, quem monachi inniabant ingredi ad comprobandum, saepe factum [ an non, saepe fatum?] Petrum esse Simoniacum et haereticum. Quod papa tunc recipere renuit, sed clero et populo in lite relicto, recessit. Sed hanc omnipotenti Deo qualiter sedare placuerit, tempus et causa, ut id intimetur, inquirit. Ad hoc ergo noscendum hic Florentinae ecclesiae Epistola, papae praefato directa, per ordinem ponatur, et tunc quod omnipotens Deus ostendere est dignatus ad fidem corroborandam Petri, et ad detestandum errorem Simonis Magi, legenti liquido patebit, et audienti.
 
 ### CAPUT VIII. Epistola cleri et populi Florentini ad Alexandrum Pontificem data, qua prodigiosa ignis probatio contra Simoniacos facta exponitur.
 
 
-[0797B] {#pl.146.0797b}
+[797B] {#pl.146.797b}
 CAPUT VIII. Epistola cleri et populi Florentini ad Alexandrum Pontificem data, qua prodigiosa ignis probatio contra Simoniacos facta exponitur.
 89. Alexandro Primae Sedis Reverendissimo ac Universali Episcopo, clerus et populus Florentinus sincerae devotionis obsequium. Jam diu taedium et laborem nostrum, necnon certamen monachorum contra Simoniacam haeresim, Paternitas Vestra bene novit. Et nunc quoque dignum est ut qualis Deus excelsus pie ac misericorditer scrupulum hujus rei de cordibus nostris abraserit pernoscatis. Signa enim et mirabilia Dominus noster in nobis fecit, et per ea caecitatem ignorantiae, et dubietatis caliginem, ac tenebras erroris de pectore hominum pepulit, et fidem nobis augendo et dilatando, et in se solidando, lux mentibus nostris suae veritatis clementer infulsit. Pastor quidem bonus de coelo venit, et ovibus assistentibus, atque ad se totis cordis medullis clamantibus, sententiam sereno clariorem, soleque lucidiorem, omnique dicto aptiorem, omnique visu certiorem, de medio ignis populo suo dedit. Quid vero plebi Florentinae de Petro Papiensi, qui se nostrum episcopum haberi volebat, tenendum sit, in suo tremendo judicio declaravit. Sed licet miraculorum narratio videatur aliquantulum protelari, causas tamen, unde ad haec ventum est, nequaquam inutiliter putamus debere succincte praescribi.
 
 
-[0797D] {#pl.146.0797d}
+[797D] {#pl.146.797d}
 90. Quadam etenim die omnes Florentinae civitatis clerici una congregati, coepimus tam de clericis, de locis suis expulsis, quam etiam de nobis ipsis ante Papiensem Petrum conqueri. De abjectis enim, quia consilium et solatium eorum amiseramus, et quia etiam Prior et Archipresbyter noster metu haeresis e civitate secesserant; de nobis autem, quia bona pars civium nostrorum nos haereticos acclamabat. Nam videntes nos ire ad eum, dicebant: Ite, ite haeretici ad haereticum. Ite, quia per vos haec civitas voragini dabitur, qui Christum impietate vestra de ipsa expellitis, et beatum Petrum apostolum expugnantes, Simonem Magum pro Deo inducendo colitis? Quid plura? Rogamus eum ut tam nos quam se ab infamia liberet, dicentes: Ecce nos, si te mundum senseris, si tu nobis jusseris, Dei pro te judicium subire non dubitamus; aut si probationem, quam monachi hic et Romae facere voluerunt, recipere vis, ad eos imus, eosque obnixe rogamus
 
 
-[0798A] {#pl.146.0798a}
+[798A] {#pl.146.798a}
 91. Ad haec ille, se inquit neutrum jubere, neutrum velle, neutrum recipere: Quin etiam edictum a Praeside per legatos suos impetravit, ut quicunque laicorum, quicunque clericorum se, ut episcopum, non coleret, suique imperio non obediret, ad Praesidem vinctus non duceretur, sed traheretur; si autem quis nostrum his minis territos de civitate fugeret, ad dominium Potestatis 87 assumeretur quidquid possedisset. Clerici vero, qui sub tutelam beati Petri apostoli agendo contra Simoniacam haeresim in Oratorium ejus confugerant, aut sibi conciliarentur, aut sine spe audientiae extra civitatem pellerentur. Hincque factum est ut, vesperascente sabbato in initu jejunii, cum apud praedictam ecclesiam beati Petri apostoli, ipsi clerici lectionum ac responsoriorum sequentis Dominicae recordarentur, municipalis Praesidis, eo quod se eum salva reverentia Petri apostoli Simoniaco haeretico non posse obedire responderint, illos extra emunitatem [ id est immunitatem] Oratorii, beatum Petrum apostolorum principem parvipendens, ejiceret.
 
 
-[0798C] {#pl.146.0798c}
+[798C] {#pl.146.798c}
 92. Fit denique pro hoc scelere concursus catholicorum virorum, et maxime feminarum, velamina capitum projicientium, et sparsis crinibus flebiliter incedentium; pectora pugnis, miserabiles ad Deum voces mittendo, dure tundentium, et super virorum ac filiorum mortem triste lamentantium: nam in plateas luto plenas se prosternentes aiebant: Heu, heu! o Christe, tu hinc ejiceris, et quomodo nos desolatas relinquis? Tu nobiscum habitare non sineris et quomodo nos hic habitamus? Vidimus quia non potes nobiscum manere, sed vadis, quia Simon Magus te non permittit. O sancte Petre, numquid a Simone Mago vinceris, quia ad te confugientes non defendis? Nos putavimus eum in infernalibus poenis esse vinctum et catenatum, sed ecce cernimus illum ad tuum dedecus hostiliter suscitatum. Virorum quippe alii ad alios dicebant: Videtis, et aperte videtis, Christus hinc discedit. Abit, qui legem suam adimplens, se pellenti non resistit. Et nos, viri fratres, civitatem hanc, quo haeretica pars ea non gaudeat, incendamus atque cum parvulis et uxoribus nostris, quocunque Christus ierit secum eamus. Si Christiani sumus, Christum sequamur.
 
 
-[0798D] {#pl.146.0798d}
+[798D] {#pl.146.798d}
 93. His ergo ejulatibus, hisque doloribus, nos quoque clerici, qui ipsi Papiensi videbamur fautores et assectae, et qui ab aliis haeretici acclamabamur, eo quod ipsum sequebamur, permoti, seramus 88 ecclesias, et moerore projectorum 89 non tangimus campanas, populis non psalmos, non denique canimus missas. Nec mora, nobis congregatis, fit Domino inspirante consilium. Ad Dei monachos, qui Septimo in monasterio sancti Salvatoris degunt, communi voto quosdam nostrum mittimus petentes et orantes, dubietatem hujus rei velle perdere, et veritatem cognoscere, cognitamque firmiter promittententes tenere.
 
 
-[0799A] {#pl.146.0799a}
+[799A] {#pl.146.799a}
 94. Responsum est autem nobis, quia si catholicam fidem pro viribus vellemus tenere atque defendere, et Simoniacam haeresim impugnando destruere, virtus Salvatoris tam hujus negotii dubietatem quam etiam caecitatem de cordibus nostris eliminaret. Fatemur, promisimus de hac re hoc sequi quod et ipsis, si suis factum compensarent dictis. Quid plura? Statuitur dies omni voto quaesita, in qua et dubietatem perdidimus, et ex qua veritatem, quam monachi dicebant, pro posse defendendo tenemus. Quarta namque feria, in prima hebdomada. Quadragesimae dies constituitur. Secunda et tertia feria specialiter pro hoc Deum oramus, et ut Deus, qui unica est veritas, veritatis hujus reseraret ostium, obsecramus.
 
 
-[0799B] {#pl.146.0799b}
+[799B] {#pl.146.799b}
 95. Illucente vero quarta feria a quodam nostrum itur ad virum Papiensem, qui rogans eum inquit: Fac, Domine, pro Dei tremore, proque remedio animae tuae, si est de te, quod monachi dicunt, noli clericos, noli populum in eundo laboribus afficere, noli Deum experiendo tentare, sed hujus negotii veritatem ad Dominum te convertendo pande, aut si hoc te noscis immunem reatu nobiscum venire dignare. Ad quem ille respondet: Nec ego venio illuc, neque te, si tu me diligis, ire volo. Ad hoc vero dictum est sibi: Profecto Dei judicium, quia omnes vadunt, videre ibo, et quid ibi agatur solerter curabo, et quodcunque Deus judex justus in judicio suo recto monstraverit, secundum meum valere defensabo. Nec tibi molestum sit meum iter, quia te hodie, qualis sis, sententia Dei recte ostendet. Aut enim te hodie magis, quam unquam fueris, habebimus carum, aut viliorem et contemptum.
 
 
-[0799C] {#pl.146.0799c}
+[799C] {#pl.146.799c}
 96. Nos interim, quasi coelesti praemoniti oraculo, non exspectamus nuntium; curriturque a nobis clericis, et laicis, et feminis ad Septimum, in quo est Sancti Salvatoris monasterium. O mira Domini potentia, miraque clementia, qui voluntates non solum expeditis, sed etiam praegnantibus vires ad eundum donavit! Numquid enim longitudo itineris matronas? numquid via coenulenta multitudine aquarum delicatas terruit? numquid pueros jejunium exasperavit?
 
 
-[0799D] {#pl.146.0799d}
+[799D] {#pl.146.799d}
 97. Congregatis denique omnibus clericis et laicis promiscui sexus et aetatis, fere ad tria millia, ad praedictum monasterium, interrogamur a servis Dei: Cur, fratres, venistis? Respondetur a nobis: Ut illuminemur, et errorem relinquentes, veritatem sequamur. Quomodo, inquiunt, illuminari vultis? Nos inquam respondentes: Ut copioso igne probetur, quod de Papiensi Petro dicitis. Quem, inquiunt, fructum hoc facto habebitis? aut quem honorem inde Deo redditis? Respondemus omnes: Erimus vobiscum, rectam fidem defendentes, et Simoniacam haeresim abominando, Deo semper gratias agentes. Quid longius moramur? Fiunt statim a populo duae strues lignorum altrinsecus juxta se in longitudine positae. Singulatim vero longitudo utriusque fuit pedum decem, latitudo autem ambarum singillatim quinque pedum, et dimidium dimidii pedis. Altitudo denique utriusque separatim fuit quatuor pedum et dimidii. Inter utrasque vero pyras in longitudine semita unius brachii exstitit, et ipsa strata siccis lignis, et ad ardendum bene paratis.
 
 
-[0800B] {#pl.146.0800b}
+[800B] {#pl.146.800b}
 98. Interea fiunt pro hac re Letaniae, psalmodiae supplicationes. Monachus intraturus ignem eligitur, jussuque abbatis Joannis celebraturus missam ad altare procedit. Missa vero cantatur cum magna devotione et supplicatione omnium. Chorus monachorum, et clericorum, nec non et laicorum ex corde lacrymatur. Ut autem ventum est ad Agnus Dei, quatuor monachi, unus imaginem Crucifixi Domini, alter aquam sanctificatam, tertius duodecim cereos benedictos accensos, quartus thuribulum thure plenum bajulantes, procedunt ad succedendum lignorum praescriptas pyras.
 
 
-[0800C] {#pl.146.0800c}
+[800C] {#pl.146.800c}
 99. His igitur visis clamor omnium in coelum attollitur Kyrie eleison flebilissime pleno ore cantatur, Jesus Christus creberrime, ut exsurgat, causamque suam defendat oratur. Maria ejus Mater, ut hoc sibi suadeat, multum a viris, plurimumque a feminis supplicatur. Petri apostoli nomen, quod Simonem perdendo damnet, millies ingeminatur. Gregorius urbis praesul, ut ad suas verificandum properet sanctiones, suppliciter obsecratur. Interea dum pro ingenii capacitate ab omnibus Deus oratur, presbyter, perceptis salutis mysteriis, et expleta missa, exutaque casula, caeterisque sacerdotii indumentis, Crucem Christi portans, cum abbatibus et monachis Letanias faciendo, ad strues lignorum, jam rogos fieri incipientes, appropinquat. Ibique, quam multipliciter ac uniformiter ab omnibus oratur, nulla lingua fari, nullus sensus colligendo valet meditari.
 
 
-[0800D] {#pl.146.0800d}
+[800D] {#pl.146.800d}
 100. Tandem silentium cunctis imponitur. Et ut conditionem rei, pro qua haec fiebant, intente audiamus, et bene intelligamus, monemur. Eligitur denique abbatum unus, clamosus in voce, apertus in lingua, qui aperte ad intelligendam orationem, in qua conditio petitionis ad Deum continebatur, populo legit. Collaudantibus autem cunctis conditionem, tunc iterum alius abbatum silentium petit, elevansque [vocem] alloquitur omnes dicens: Viri fratres et sorores, pro salute animarum vestrarum, teste Deo, hoc facimus, ut deinceps a Simoniaca lepra, quae fere jam totum mundum [infecit] caveatis. Hujus autem leprae contagium tam magnum esse sciatis, quod ipsius immanitati caetera crimina comparata, sunt quasi nihil.
 
 
-[0801A] {#pl.146.0801a}
+[801A] {#pl.146.801a}
 101. His ergo expletis, cum utrique rogi jam se ex majori parte in flammivomos vertissent carbones, et cum media semita ignivomarum copia prunarum tanta aestuaret, ut usque ad talos pedis euntis, sicut post in probationem patuit, in prunas infigi possent, sacerdos et monachus jussu abbatis hanc orationem cum magna voce, audientibus et flentibus fere tribus millibus, fudit ad Dominum: Domine Jesu Christe, vera lux omnium in te credentium, tuam misericordiam peto, tuam clementiam exoro, ut si Petrus Papiensis qui Florentinus episcopus dicitur, interventu pecuniae, id est munere a manu, quod est Simoniaca haeresis, Florentinam arripuit sedem; nunc tu Fili aeterni Patris, salus mea, in hoc tremendo judicio ad adjuvandum me festina, et me illaesum sine combustionis macula mirabiliter conserva, sicut quondam illaesos salvasti tres pueros in camino ignis ardentis. Qui cum coaeterno Patre tuo, et Spiritu sancto omnia cooperaris, et vivis, et regnas in saecula saeculorum.
 
 
-[0801B] {#pl.146.0801b}
+[801B] {#pl.146.801b}
 102. Cumque omnes, qui aderant, respondissent, Amen: pacis osculum fratribus dedit et accepit. Interrogamur omnes: Quandiu vultis ipsum in igne manere? Responsum est ab omnibus: At, at, quid dicitis? Sufficit, Domine, satis, eum solemni gravitate pedetentim ignem flammasque transire: jubetur quidem sacerdoti et monacho voluntati nostrae satisfacere. Tunc ipse sacerdos contra ignis ardorem salutare signum faciens, Crucemque Christi bajulans, ipsamque, non flammarum multitudinem attendens, intrepidus mente, hilaris vultu cum quadam celebritate gravitatis, illaesus in corpore, illaesus et in omnibus, quae secum portabat, in virtute Jesu Christi mirabiliter ignem pertransiit.
 
 
-[0801C] {#pl.146.0801c}
+[801C] {#pl.146.801c}
 103. Nam flammae undique concurrentes, et circumquaque exsurgentes Albam quasi byssinam 90 intrabant, et implendo inflammabant, sed naturae suae immemores, nihil sibi ustionis inferre poterant. Manipulum denique et stolam, eorumque fimbrias more ventorum sustollendo huc illucque varie ferebant, sed calore perdito, ipsas in nullo comburere valebant. Pili quoque pedum ejus inter flammosos carbones mittebantur, sed o mira Domini potentia! o Christi laudanda clementia! eorum nulli odore ignis laedebantur. Inter capillos nempe flammae circumsurgentes intrabant, eosque flando levabant et relevabant, sed nec summitatem alicujus eorum vires suas oblitae, adurendo retorquere valebant. Erant quippe flammae ex omni parte ipsum concludentes, ad Salvatoris miraculum, non ad ardoris incendium. Ardorem Catholicae fidei sentiebant, ideoque non ardebant. Deus profecto noster ignis consumens aderat, ideoque, ipso nolente, corporeus ignis nihil nocere poterat. Procul dubio verum erat, quod a servis Dei dicebatur, quia illorum testis, veritate juvante, ab igne miraculose liberatur. Veritas enim semper liberat quos falsitatis macula non coinquinat.
 
 
-[0802A] {#pl.146.0802a}
+[802A] {#pl.146.802a}
 104. Postquam autem egressus est de igne, dum iterum vellet focum repedare, capitur a populo; deosculantur pedes prae desiderio. Prae gaudio quidem beatum se quisque putabat, qui vestimentorum quamcunque particulam deosculari valebat. Gravi namque premebatur angustia populorum, sed cum magna difficultate liberatur viribus clericorum. Laus Deo ab omnibus una prae gaudio, etiam flendo cantatur, certi jam quia verbum Dei nunquam mutatur. Simon Petrus magnis laudibus sublimatur, Simon denique Magus ut stercus pedibus conculcatur. Nomen Petri apostoli in ore omnium super mel et favum cum laudibus magis magisque dulcescit: nomen impii Simonis super fel et sulphur cum vituperationibus magis magisque putrescit. Magnitudinem quippe horum Christi signorum, copiamque gaudii nostri, ac quotidianam gratiarum actionem, nec cordis sensus cogitare, nec linguae plectrum exprimere, nec manus, sicut est, unquam sufficient scribere.
 
 
-[0802B] {#pl.146.0802b}
+[802B] {#pl.146.802b}
 105. Sed quia sapienti de multis pauca sufficiunt, demum ad Paternitatem Vestram supplicandum concurrimus. Per ipsum vero Beatitudinem Vestram oramus, cujus Vicarium, tam in coelis quam in terris etiam vos esse desideramus: dignamini plebi, longa peste demolitae, consilium pariter, et defensionis auxilium impendere: dignamini nos miseros ab importunis luporum faucibus, abstrahendo eripere: dignamini, precamur, arma contra hostes Petri apostoli movere, acies struere, sancta bella committere, et nos oves Christi, beato Petro, tibique vice ejus commissas, contra Simoniacos praeliando de captivitate liberare. Plerisque etenim nostrum beatus ipse Apostolus, ut olim a Nerone in cruce confixus, in visu noctis apparet, et passionem suam ostendendo, ut a Simoniacorum societate declinemus, pie suadet. Sicut, inquiens me Simoni Mago nunquam conjunxi, sic quoque vos, si Christi esse vultis, si oves pascuae ejus estis, si me clavigerum regni coelestis creditis, si me vobis portas regni coelorum aperire cupitis, Simoniacis nolite sociari, nolite conjungi, nolite communicari.
 
 
-[0802D] {#pl.146.0802d}
+[802D] {#pl.146.802d}
 106. Nunc itaque, Domine sancte, quia fiducia recuperationis nostrae secundum Deum in sancta Sede Romana est posita, vos, qui ipsi praesidetis oramus, ut rapacibus lupis ex adverso ascendatis, atque auctoritatem sacerdotalis culminis, pro ovibus vobis vice Petri creditis, opponatis. Iterum iterumque cernui sollicitudinem vestram oramus Pater, ut quod Pastoris est, nobis dilaniatis ovibus ne pigritemini clementer impendere. His cognitis, quantocius Papa curavit de omni Episcopali officio praefatum Petrum deponere.
 
 ### CAPUT IX. Zelus ejus pro Catholica fide ac fraterna charitate; pia mors et sepultura; varia monasteria post obitum ejus aedificata.
 
 
-[0803A] {#pl.146.0803a}
+[803A] {#pl.146.803a}
 CAPUT IX. Zelus ejus pro Catholica fide ac fraterna charitate; pia mors et sepultura; varia monasteria post obitum ejus aedificata.
 107. Ostendimus itaque quam ferventissimam Joannes Pater habuerit fidem, et quam indefessam contra Simoniacam haeresim sumpserit pugnam, immo quam obedientes, et in fide ferventes educaverit discipulos. Reliqua; quae in senectute gessit, et qualiter de saeculo migravit, prosequamur. Videns denique supradictus Comes Bulgar, qui Catholicus extiterat adjutor, etiam in omnibus defensor, tantam fidem, tantamque religionem, tam Joannis Patris quam ejus discipulorum, deliberavit suum monasterium Ficiclense 91 sub ejus committere regimine; quod nimiis et obnixis precibus tandem obtinuit. Ubi senex Pater in regimine Abbatis illum constituit Fratrem qui obediens transierat per ignem.
 
 
-[0803B] {#pl.146.0803b}
+[803B] {#pl.146.803b}
 108. Quodam die cum apud praefatum monasterium, quod est in Septimo, esset, et octo ex monachis cum uno tantum sarculo foras ire videret, interrogavit quo tenderent, et cur nonnisi unum sarculum deferrent. Illi vero mox, quo ibant, et quid facere deliberaverant, exponunt, seque ad id, quod disposuerant, perficiendum, non nisi uno indigere sarculo afferunt. Ad haec ille: Nec ipsum, inquit, unum sarculum vobiscum reducetis, sed, illic quo pergitis, relinquetis. Quod ut dixit coeperunt ipsi valde mirari, et dicere: Magna nos negligentia et oblivio deprimet, si, cum octo simus, istud sarculum non reduxerimus. Adhortatique sunt seipsos ut pro sarculo unanimiter solliciti existerent, ut si sanctus Joannes illud verbum veraciter protulisset, cognoscerent. Cumque ad locum, quo decreverant, pervenerunt, et quid disposuerant perfecerunt, reversi (sunt) ad monasterium, ubi se coeperunt aspicere vicissim, et quis, eorum sarculum reduxisset, inquirere. Sed cum nullus illorum inventus est ipsum reportasse sarculum, cognoverunt nimirum sanctum Joannem prophetiae habere spiritum.
 
 
-[0803C] {#pl.146.0803c}
+[803C] {#pl.146.803c}
 109. Dilexerat enim a principio bonos clericos, quemadmodum monachos. Et ipse ab eis diligebatur, ceu esset eorum pater: nam omnimodo studebat cum bonis clericis canonicas ordinare ecclesias, sicut cum monachis monasteria. Ad quod probandum, unum saltem de multis ponam exemplum. Venerunt clerici catholici per idem tempus, et fideles laici de civitate Mediolanensi ad senem Patrem, illius terrae referentes miseriam; scilicet quod per multos retro annos innumerabilis multitudo tam virorum quam mulierum illius civitatis, pro timore Simoniacae haeresis, nec Poenitentiam, nec Communionem ab aliqua sumpserat persona mortali. A quibus se profitebantur esse missos ad pietatem senis Patris, ut pro charitate, qua isdem in caeteris flagrabat, animabus eorum auxilium pro posse impenderet. Quibus misericordia motus ait: Et quod vobis consilium possum impendere? At illi: Pater, inquiunt, sancte, si tot miseris vis subvenire, fac clericos, qui ex nostra terra pro vitando haereticorum consortio ad te confugerunt, catholice ordinari; illos illuc remitte, et Christianitatem, jam pene deletam, poterunt renovare.
 
 
-[0804A] {#pl.146.0804a}
+[804A] {#pl.146.804a}
 110. Quid multa? Non solum illos, qui in civitate morabantur, nimia commotus pietate solito more, sed etiam quos jam in interiore cella Novitiorum habebat, et qui pro accipienda veste monastica venerant, inde abstraxit, et a Rudolfo Tudertino episcopo 92 viro sanctissimo et catholico ordinari gradatim fecit, eosque Mediolano direxit. Hunc episcopum papa ad tegendum episcopatum Florentinum direxerat post depositionem Simoniaci Petri, et quoniam majus his fecit, majus dicam; ipsum scilicet episcopum postea cum viris eruditis praefato Mediolano misit, ut viris catholicis id omnimodo optantibus et petentibus, officio subveniret episcopali, qui fidelium consolaretur corda, catholico pastore diu destituta. Si enim voluero cuncta sancti Viri narrare bona, prius deficient dies et horae, immo tempora, quam dicenda.
 
 
-[0804B] {#pl.146.0804b}
+[804B] {#pl.146.804b}
 111. Post haec igitur venit dies ab eo diu desideratus, scilicet ut dissolveretur et esset cum Christo, quod concupierat omnimodo. Ingravescente itaque infirmitate, quod vitae terminus propinquaret, evidenter coepit dicere. Missa igitur legatione, ad se discipulos quos Fratribus praeposuerat, fecit venire. Quos visos et benedictos, illico cogebat remeare ad commissi custodiam gregis. Qui licet moerentes et nimium flentes, Patris jussioni contradicere non audentes, revertebantur. Remanserunt cum eo tantummodo domnus Rusticus, et domnus Laetus abbas, pater coenobii Passinianensis, in quo decumbebat Pater. Hi in eadem, qua obiit hebdomada, ad eum accedentes humili depoposcerunt prece, ut aliquam exhortationem Fratribus relinqueret de unitate charitatis, et de concordia pacis. Tunc dicta haec dictari et scribi jussit:
 
 
-[0804C] {#pl.146.0804c}
+[804C] {#pl.146.804c}
 112. Joannes Abbas omnibus Fratribus in amorem fraternitatis secum junctis salutem et benedictionem. Me sub gravi infirmitate diu laborante, Deus ut animam recipiat, corporis mei terra quatenus ad pulverem revertatur, unde materiam sumpsit, quotidie expecto. Et hoc mirum non est, quia aetas etiam absque tantae infirmitatis oppressione hoc me admonet quotidie exspectare. Et hinc transire quasi sub silentio aestimabam, sed locum et nomen, quod in hac terra corruptibili, quamvis, non sicut decuit, tenui pensans; utile duxi, vobis aliquid de vinculo charitatis loqui; in hoc non a nobis, nec noviter, sed, quae quotidie auditis, transcurrendo replicare breviter. Certe haec est illa virtus, quae omnium rerum Creatorem effici compulit creaturam. Haec est illa, quam ipse in vice suorum omnium mandatorum apostolis commendans ait: Hoc est praeceptum meum, ut diligatis invicem.
 
 
-[0805A] {#pl.146.0805a}
+[805A] {#pl.146.805a}
 De ista Jacobus apostolus loquitur dicens: Qui totam legem observaverit, offendat autem in uno, factus est omnium reus. Ista est, de qua beatus Paulus apostolus dicit: Charitas cooperit multitudinem peccatorum.
 113. Hinc vero colligere possumus, tenendo charitatem, omnia peccata operiri posse; caeteras vero virtutes aestimantibus se obtinere, sine hac nil valere. Sed haec audiens quisque superbus et inobediens, hanc in veritate cogitat habere, si se corporaliter in communione fraterna viderit perdurare. A qua, ut ita dicam, opinione falsa, unumquemque beatus Gregorius, verae charitatis finem indicando, excludit dicens: Ille perfecte Deum diligit, qui sibi de se nihil relinquit. Quid vero de charitate singulariter loquar ignoro, quoniam omnia mandata ab hac pullulare radice scio. Quia si multi sunt rami boni operis, una est tamen radix charitatis. In cujus calore reprobi nequaquam possunt diu perdurare, Domino Salvatore dicente: Refrigescet charitas multorum. Quos frigidos et ab unitate divisos apostolus Joannes plangit dicens, et gemit: Ex nobis exierunt, sed non erant ex nobis: nam si fuissent ex nobis, permansissent utique nobiscum.
 
 
-[0805C] {#pl.146.0805c}
+[805C] {#pl.146.805c}
 114. Et si ita est, immo quia ita est, debet unusquisque fidelis semper pensare, qualiter se tam summo bono possit copulare, secumque, quos habeat in via Dei socios, anxie quaerere. Et sicut reprobi hanc relinquendo, a Christi corpore abscinduntur, sic electi eam in veritate amplectendo, eidem corpori Christi confirmantur. Ad hanc vero inviolabiliter custodiendam valde utilis est fraterna unitas, quae se constringit sub unius personae cura. Quoniam sicut flumen a suo alveo siccatur, si in multis rivulis dividatur, sic unitas fraterna minus valet ad singula, si fuerit sparsa per diversa. Idcirco, ut in longo ista charitas inviolabilis permaneat vobiscum, volo ut in domno Rodulfo vestra cura et consilium post meum obitum pendeat, saltem sicut in me pependit in mea vita. Valete.
 
 
-[0805D] {#pl.146.0805d}
+[805D] {#pl.146.805d}
 115. Tertia denique antequam obiret die, vidit juvenem sibi assistentem, quem ejus angelum fuisse aestimamus. Quem et cum solus et nullus alius cerneret, ait fratribus: Quare fratrem illum non vocastis vobiscum, cum comedistis? Cui fratres: De quo, inquiunt, fratre dicis, Pater? Et ille: De illo pulchro, inquit, juvene, qui ad nos venit, et nobiscum moratur ingrediens et egrediens. Et subjunxit: Unde est, et quo nomine vocatur? Cui beatus Laetus, abbas de Passiniano, Deo revelante, dixit. Nescis quia de monte Domini, et Benignus appellatur? Tunc ille, Spiritu sancto docente, angelum esse intellexit, et vere de monte Domini, id est de coelo, esse, talique nomine ( id est Benignus) illum appellari dixit.
 
 
-[0806A] {#pl.146.0806a}
+[806A] {#pl.146.806a}
 116. Et recte beato Joanni Deus talis nominis angelum deputaverat, qui tantam sibi benignitatem misericorditer plus quam caeteris fere mortalibus infuderat. Quo audito ierunt, et supra mensam unius hominis victum posuerunt, supra victualia constituta fratrum. Quo adimpleto quievit. Denique cum ad exitum appropinquaret, fecit sibi in breviculo 93 scribi, et in manu poni haec: Ego Joannes credo et confiteor fidem, quam sancti Apostoli praedicaverunt, et sancti Patres in quatuor conciliis confirmaverunt; ut crederetur intimo eam corde tenuisse, quam videbatur verbis et operibus viriliter defendisse.
 
 
-[0806B] {#pl.146.0806b}
+[806B] {#pl.146.806b}
 117. Post haec Christo tradidit spiritum corporis et sanguinis ipsius perceptione munitum, in quem integra fide crediderat, quem pure dilexerat, cui pia intentione servierat; secum videlicet talentum sibi creditum reportans centuplicatum. Obiit in ferventissimo aestatis ardore, quarto scilicet Idus Julii. Patres itaque praesentes, qui aderant, spe certa credentes posse Deum sine foetore in aestatis fervore servare magistrum, qui in igne sine combustione servaverat discipulum, deliberaverunt cadaver Patris insepultum retinere, donec abbates ex utraque congregarentur parte.
 
 
-[0806C] {#pl.146.0806c}
+[806C] {#pl.146.806c}
 118. Hac itaque de causa insepultum mansit per triduum. In quibus vero ad celebrandas communis Patris exequias, clericorum et monachorum convenit multitudo pene innumerabilis. Per hos quippe dies et noctes Christo indefesse gratias agentes, debitum honorem Patri impendentes, sepulturae post haec sancti Viri corpus tradiderunt. Ita immune ab omni foetore, quemadmodum fidem ab omni erroris contagione servaverat immunem, et ceu discipuli transeuntis per ignem Christus incombustas vestes servaverat et carnem.
 119. Quo sepulto, sumpsit domnus Rodulfus 94 obedientiam sibi a Patre injunctam; quam per triennium, prae oculis habens memoriam et timorem Patris, sancte et regulariter rexit. Sub cujus regimine se caeteris adhaeserunt coenobium Vagianum, et Toanis Fontana, nec non et Coneum. Post cujus obitum, totius Congregationis regimen sumpsit Pater Rusticus, et eam per annos sedecim rexit fideliter, paterne et discrete. Sub quo coenobium sancti Angeli juxta Pistoriam est noviter aedificatum. Alterum ad honorem Christi, ejusque Genitricis Mariae in Nerana. Porro illud, quod est in Sofena, ad honorem sancti aedificatum est Salvatoris, et alterum, quod in Strumis, ad honorem Dei, ejusque sancti Martyris Fidelis, nec non et illud Pisanum ad honorem Dei, sanctissimique Pauli, sub hujus regimine Patris adjuncta et concorporata sunt Vallis Imbrosae consuetudini et Congregationi. Similiter id quod in monte Armato, et alterum, quod in Osellae Castellanis in partibus, noviter sunt aedificata, sub hoc sunt instituta Patre 95 .
 
 
-[0807A] {#pl.146.0807a}
+[807A] {#pl.146.807a}
 120. Horum quippe rectores annuatim conveniunt, memoria retinentes bonitatem et sanctitatem, nec non instituta boni et primi Patris, sibi offerunt alteri alterutris quaecumque sub sua habent cura, personas videlicet et substantias secundum imperium Vallis Imbrosae abbatis, quem super se electum habent in vice Joannis primi abbatis. Et sunt in fide una, unum cor et animam habentes, potius parati mori, quam ab alterutro dividi. In qua unitate Christus, omnipotens pastor, eos in perpetuum dignetur conservare, qui suos electos ante mundi constitutionem dignatus est eligere. Qui cum Deo Patre, sanctoque Spiritu ex utroque procedente vivit et regnat Deus per omnia saecula saeculorum. Amen.
 
 ### CAPUT X. Varia miracula maxime post obitum ejus patrata.
 
 
-[0807B] {#pl.146.0807b}
+[807B] {#pl.146.807b}
 CAPUT X. Varia miracula maxime post obitum ejus patrata.
 121. Quod scribimus a venerabili Fratre didicimus Joanne, qui in eodem Passinianensi coenobio, ubi domnus archimandrita Joannes ad coelestia migravit, per multos annos cellae ministerium et vestiarii officium nobiliter gessit. Qui adhuc eo tempore in laicali habitu constitutus, dum persensisset venerandum Patrem morti proximare, aestuare coepit, quid in tanta parandi copia ciborum ageret, praesertim cum cerneret tantam turbam monachorum, et clericorum, nec non et laicorum ex diversis partibus ad funus tanti Patris advenire. Quid multa? Tandem ad semetipsum reversus, in Deo confisus, meritisque tanti Patris praesumens, dixit: Qui ex quinque panibus quinque millia homines pavit, potest hodie multiplicare nostra olera, simulque et legumina. Tunc vascula, quae more solito Fratribus suffecerant, assumpsit, et sancti Patris Joannis invocato nomine, ad prunas composuit, et ad coquendum cibaria per eas ordinavit. Mira res! de quibus vasculis solitam annonam Fratribus tribuit, et a mane usque ad expletum diem omnibus supervenientibus ibidem hospitibus sufficienter administravit.
 
 
-[0807D] {#pl.146.0807d}
+[807D] {#pl.146.807d}
 122. De domno GG. VII apostolicae Sedis papa, qui ad sacrosancta Missarum solemnia compunctive solebat accedere. Cui cum continuis tribus diebus consueta deesset compunctio, nomen et sanctitas praedicti Patris Joannis in memoriam venit, eumque in suum invitavit auxilium, et mox ejusdem sanctae compunctionis gratiam, copiam multum largius quam solebat resumpsit sicut domnus Petrus Albanensis episcopus ipsius ore se testabatur audisse.
 
 
-[0808A] {#pl.146.0808a}
+[808A] {#pl.146.808a}
 123. De domno Teuzo Razolensi abbate de primis maximisque ejus discipulis, quod ei contigit, ipso saepissime testificante. Qui dum quadam die cum Plebano sancti Joannis Majoris, nomine Ugo, Vallimbrosam iter ageret, gravissimo illorum dolore intolerabiliter ac saepius pulsatus est. Cumque inter has doloris angustias fluctuaret, praedictum Patrem Joannem attentius coepit rogare, quatenus suis meritis, precibusque ei clementer succurreret. Statimque languor, qui eum cruciabat, prorsus deletus est. Item de praedicto domno Teuzo, cui cum obitus domni Rustici magni Prioris nuntiatus fuisset, et ipse tanto constringeretur languore, ut se movere non posset, calliculam 96 tanti [ al., sancti] praedicti Patris fiducialiter tetigit, mox sanissimus effectus, celeriter ad defunctum perrexit.
 
 
-[0808B] {#pl.146.0808b}
+[808B] {#pl.146.808b}
 124. De Fratre Girardo saepius in vita ejus memorato. Qui dum quadam die equo sedens iter ageret, praedicti Patris pedulem 97 gestabat in sinu. Qui casu de equo descendens, manu fraenum amisit. Equus vero ante illum fugiens, per longa terrarum spatia, eo nolente atque contristante, cucurrit. Qui cum equum nullatenus stare cerneret, nec eum posset ascendere, pedulem, quem gestabat, foras traxit de sinu, orationemque hujusmodi fudit ad Dominum, ut si venerandus Pater Joannes hoc erat, quod dicebatur, et ipse credebat, meritis ejus figeret equum. Haec eo orante, equus quasi simulacrum stetit. Ad quem ipse accedens tenuit et ascendit, et via, qua coeperat laetus cum eo abiit.
 
 
-[0808C] {#pl.146.0808c}
+[808C] {#pl.146.808c}
 125. In virtute similis miraculi, ejus nihilominus sanctitas claruit. Nam cum supradictus venerabilis Rusticus die quadam a Vallimbrosa veniret, et ad Sanctum Salvium cum quodam venerabili presbytero iret, cum ad quoddam diversorium venerunt, de mulis, quibus insedebant, ob necessitatem corporis descenderunt. Interea mulus presbyteri repente diffugiit, concitoque gradu per diversa se contulit. Sed cum sacerdos post mulum pergeret cursim, ut eum, si fieri posset, apprehenderet, secumque reduceret, dixit ei Rusticus: Cur frustra laboras, cum illum velocius te currere videas ipsumque taliter apprehendere nequeas? Veni ergo et domnum Joannem deprecemur, ut ipse nobis mulum reducere dignetur. Qui cum dixisset, et presbyter redisset, genua curvavit, ac beatum Joannem, ut mulum reduceret, rogavit. Mox ad prima orantis verba, tanta velocitate mulus rediit, quanta nec ante discessit, seque ad tenendum et sedendum, mansuetissimum reddidit.
 
 
-[0808D] {#pl.146.0808d}
+[808D] {#pl.146.808d}
 126. Matrona quaedam nobilissima, nomine scilicet Adalascia, gravissimis per unum integrum annum febribus aestuans, ante sepulcrum ejus jacuit; illico sanitate recepta, incolumis remeavit ad propria. Vere non solum ipse magna et innumerabilia fecit miracula, verum etiam quamplurimi in ipsius nomine mira valde fecerunt. Erat tunc temporis presbyter quidam, Zenobius scilicet nomine, qui Brozensem plebem 98 per 40 annos et eo amplius rexit. Qui cum quadam die sole ad occasum vergente, acceleraret se per celebrare 99 vespertinam synaxim, ut mos est rusticorum, accensa candela ecclesiae lampadem festinabat ignire. Et cum olei liquorem in ea minime invenisset, et alio ex eo minime haberet, unde eam reficere posset, saepius replicando eam ignivit, quam aqua, quae in ea sola manebat, sine mora exstinguebat.
 
 
-[0809A] {#pl.146.0809a}
+[809A] {#pl.146.809a}
 127. Tunc furibundus animo ille ut erat dixit: Si vera sunt quae de Walberte Joanne propriis oculis vidi et audivi, in ipsius nomine praecipio tibi ut, celeriter accensa, inextincta permaneas. Quae cum tanta velocitate est accensa ac si divinitus ei imperatum fuisset. Et tunc demum usque mane tam clare arsit, velut ex purissimo oleo repleta fuisset. Ille qui gessit, nobis scribens, haec dictando mandavit. Ante sepulchrum quippe ejus tunc priori tempore lampas una constituta, et in nocturnis temporibus accendenda per multos annos permansit; quam saepe in terram corruisse, et semper illaesam permansisse, me, qui scribo, vidisse profiteor.
 
 
-[0809B] {#pl.146.0809b}
+[809B] {#pl.146.809b}
 128. Quidam magnae simplicitatis et obedientiae vir ad quamdam obeditiunculam 100 de praefato Passinianensi coenobio ad conversionem 101 venit. Qui cum quadam die aliquantos mercenarios ex praecepto ejusdem obedientiae Prioris ad excolendam agriculturam conduxisset, cum eis per totam diem in ruris exercitio devotus permansit; et cum sol ad occasum diverteret, et omnes qui in vicino laborabant propriam repedarent domum, ait ad suos: Eamus et nos similiter ad nostrum metatum 102 . Tunc propriis superpositis sarculis atque abeuntes, invenerunt oviculam vagantem per rura. Quid hic agis, inquiunt? Tetra nox jam appropinquat, et a luporum morsibus eris devoranda. Tunc, qui superstabat, ait illis: Nobiscum eam deferte, ut ei cujus est illaesam valeamus reddere. Et apprehensam eam domi secum detulerunt.
 
 
-[0809C] {#pl.146.0809c}
+[809C] {#pl.146.809c}
 129. Praeterea invenientes ibidem de jam dicto coenobio quemdam Vicarium, retenta secum ove, omnes salutandi gratia occurrunt. A quo resalutati cum omnes essent, ait illis: Quid sibi vult ovis quam vobiscum defertis? Qui dixerunt: Invenimus ovem cujusdam errantem, et qui nobis praeerat praecepit ut nobiscum eam conduceremus. Ubi est ille, inquit? Qui mox vocatus advenit. Quid, inquit, tibi et ovi alterius? Praecipio tibi itaque ex parte domni Joannis abbatis majoris, ut statim abstracta ab ea pelle, et tibi ex integro tegumento cervici superposita, ad locum unde tulistis quantocius deferas.
 
 
-[0810A] {#pl.146.0810a}
+[810A] {#pl.146.810a}
 130. At ille sine cunctatione mox omnia peregit; et iter aggressus; Episcopus Aretinae civitatis cum multo sibi comitante equitatu, in itinere incurrit. Qui omnes in magna nimis admiratione conversi, interrogare eum coeperunt dicentes: Quid est hoc? Cur hoc agis? Tamen aestimaverunt eum esse amentem. Nimirum ipse nihil dixit, donec ad Episcopum ventum est. Ad quem Episcopus: Quare hoc agis? At ille seriatim ei per ordinem pandit. Et Episcopus: Ego te absolvo, inquit, ab hoc reatu. Et ille: Tu, inquit, non es meus Abbas abdictus 103 , sed tantummodo tuae civitatis Episcopus. Ex cujus absolutione nihil curans, ut coeperat suam obedientiam festinus adimplere pertentans, et eo, unde alii abstulerunt, loco eam devote reposuit, et continuo domum laetus remeavit. Haec namque ideo posuimus, ut obedientiae bonum, quam perfecte etiam in simplicioribus pro reverentia tanti Patris exercebatur, significaremus.
 
 
-[0810B] {#pl.146.0810b}
+[810B] {#pl.146.810b}
 131. Sed et hoc quod subinfero a venerabili Fratre Teberto, qui in eodem Passinianensi coenobio monasticae religionis vitam optime conduxit, pro certo scimus. Qui, ex nobili prosapia ortus, quemdam nepotem habuit, nomine Benzonem, virum in armis strenuum; et in bellicis actibus diligenter instructum; et ut ita dicam, quod majus est, quanquam in saeculari habitu positus, in Domini praeceptis erat devotus. Praeterea quadam die quidam heroes, ob invidiam nimis magnam ex longo tempore jam procreatam, ad invicem commiserunt, et ab alterutro superati, cum jam praedictus vir interesset, ab adversa parte est deprehensus. Itaque in arcta nimis custodia cum constrictus esset, desperavit se funditus quocumque modo ex ea eripi posse.
 
 
-[0810C] {#pl.146.0810c}
+[810C] {#pl.146.810c}
 132. Tunc praedictus Tebertus pro charitatis sive consanguinitatis affectu in nepotis afflictione commotus, recurrit ad patrem Joannem, et petivit dicens: Gloriosissime pater et domine, deprecor tuam misericordissimam clementiam ut me famulum tuum clementer audias, et de quo rogo propter tuam magnam pietatem cito subvenire digneris, ut famulum tuum illum Benzonem a tali et a tanto exitiabili periculo, sine pretio et aliqua conventione abstrahas liberum. Et cum hoc feceris, tunc demum spondeo eum ad tua vestigia perventurum, et, quoadusque vixerit tempore, devotum tibi servum adfuturum. Tunc venerabilis Joannes abbas, se ex corde precantes semper juvare paratus, pie factae orationi mox annuit, et pro quo rogaverat, cito de ejus oppressione auxilium sensit. Mira res! Qui in mirae magnitudinis turris custodia positus cum esset, per semetipsum ex improvisu depositus est ex ea cum parvo funiculo. Et sic per tegulas in tegulas, diu eum satellitibus perquirentibus, inimicorum manus evasit.
 
 
-[0811A] {#pl.146.0811a}
+[811A] {#pl.146.811a}
 133. De domno Bernardo Parmensis urbis Episcopo 104 . Qui cum adhuc Cardinalis esset Presbyter. atque trans Tiberim apud Sanctum Chrysogonum positus, cum ei quadam die, vel quid in cibum sumeret, vel pretium, unde emeret, omnino deesset, praedictum Patrem Joannem adducens, suppliciter rogare coepit ut ei, quid sumeret, largiretur. Eadem vero hora ex improvisu duo advenientes viri, unus sex solidos, alius. . . . cim 105 in panno ligatos devotissime obtulerunt. Deinceps ciborum grandis copia a quibusdam est oblata. De eodem domno Bernardo, qui epistolam transmisit Regi, in qua testimonium inseruit, quod postea retractans 106
 
 
-[146] {#pl.146.146}
+[146] {#pl.146.146.2}
 Haeretici sic dicti a Simone Mago, quia res sacras vendebant et emebant. De qua re vide Petrum Damiani lib. II, Epist. 2. Clerici uxorati, inquit S. Petrus Damiani libr. IV, Epist. 3, Nicolaitae vocantur, quoniam a quodam Nicolao, qui hanc dogmatizavit haeresim, hujus modi vocabulum sortiuntur. Is verosimiliter est S. Henricus, qui imperium electus est rex Germaniae; anno autem 1014 coronatus Imperator, post decem annorum anno 1002 obiit, ut vide in ejus Actis, 14 Julii Alludit auctor ad nomen hebraicum Joannis, quod gratiosum significat. Sibi pro ipsi est phrasis isto saeculo usitatissima, et saepe in his Actis recurrens: quod semel notasse sufficiat. Crux illa, teste Mabillonio saec. VI Benedict. part. 2, pag. 269, nuper translata est in Florentinam sanctae Trinitatis ecclesiam, quae Vallumbrosani est Ordinis, suburbana sancti Miniatis basilica monachorum caetu destituta. De hac cruce fusius egimus in Comment. praev. a num. 19, et ejus translationem dabimus in Appendice post utraque Acta. Fore pro esse; quem loquendi modum isto saeculo usitatum etiam alibi observavimus. Hic incipit textus B. Andreae, qui cum praecedentibus aliunde suppletis non cohaeret; ita ut hic aliquid deesse satis appareat. Forte is Ubertus idem est, qui apud Ughellum et Mabillonium vocatur Obertus, ad quem Benedictus IX scripsit epistolam, quam exhibet Ughellus tom. III Ital., col. 82. Qui de Teuzone distinctius instrui cupit, videat Baronium ad annum Christi 1063, et Guidonem Grandum Dissert. 2, cap. 4, num. 13. Juxta Mabillonium in notis ad Vitam S. Joannis Gualberti saec. VI, part. 2, fol. 270, est celebre hactenus Ordinis Benedicti coenobium in ipsa urbe Florentina. Puto hic indicari Romandiolam Florentinam vulgo la Romagna Fiorentina, quae versus Apenninum montem subest magno duci Hetruriae, estque pars Romandiolae majoris; cujus urbes et terminos recenset Baudrand tom. II Geographiae, pag. 177. Id est ad eremum Camaldulensem, quae triginta passuum millibus distat Florentia versus Orientem aestivum. Exacte locus descriptus est ab Augustino Florentino in Historia Camaldulensi, lib. 1, cap. 30. Vallis-Umbrosa etiam antiquitus scribitur Vallis Imbrosa; qua de re sic scribit Xantes Perusinus in Vita S. Joannis Gualberti: Ab imbribus, quos Vallis crebros gignit, sunt qui Imbrosam vocant. Mihi magis placent, qui ab umbra Umbrosam dictam volunt. Hic Herizo, Erizzo, Ericius, Ericus (varia haec nominis inflexio eamdem personam significat) in Catalogo Venantii Simii dicitur obiisse 9 Februarii anno 1098, eumque Locatellus, Wion, Menardus, Dorganius, Ferrarius, aliique Beati titulo exornant; sed Bollandus noster eo die tom. II Februarii fol. 276 illum inter praetermissos collocavit, eo quod decretam ei publicam ab Ecclesia venerationem nondum comperisset. Hunc Albertum etiam Beati nomine compellant Franchius lib. 5 pag. 117, Locatellus lib. 2 cap. 5, Simius in Catalogo, pag. 2; qui videri possunt, si quis plura de hoc viro nosse desideret. Diversus est a B. Alberto ejusdem Ordinis abbate, de quo actum est 20 Maii, tom. V pag. 254. Alius videtur a || Teuzone, de quo capite praecedenti actum est: Nam alter jam senex erat, quando S. Joannis Gualberti eum consilii causa adiit; hic vero mortuus dicitur anno 1095, 6 Augusti, quo die annuntiatur a Martyrologio Benedictino. Nos isto die cultum ejus examinabimus. Vide ejus elogium apud Locatellum lib. 2 cap. 8, et in Catalogo Simii pag. 287 et 288. Alibi scribitur Hillari, etsi in instrumento donationis Ittae abbatissae Hilarii legatur, ut est apud Ughellum tom. I Ital. Sac. col. 299. Sensus hic nonnihil obscurus est. Vult significare, adeo curtam fuisse monachis supellectilem, ut omnia, quae ad cellam seu cubiculum et vestiarium spectabant, uni sacco possent imponi. Rodulfus hic post mortem S. Joannis Gualberti fuit totius Ordinis Generalis, et obiit 22 Novembris, anno 1076, ut habent Tabulae Vallumbrosanae. Inter Beatos refertur a Martyrologio Benedictino et scriptoribus Vallumbrosanis. In Actis nostris suo tempore locum habebit, si de cultu constiterit. Interim vide ejus elogium apud Venantium Simium in Catalogo pag. 258, Eudoxium Locatellum lib. 2, cap. 1, aliosque. De hujus monasterii situ et constructione vide Didacum Franchium lib. 8, pag. 234. De titulo autem abbatiae et immunitate videri potest Augustinus Lubinus in Brevi Notitia Abbatiarum Italiae, pag. 244. Hic est famosus ille S. Petrus, cognomento Igneus, eo quod illaesus per ignem transierit; de quo multa habes apud scriptores Vallumbrosanos, aliosque passim obvios. Passinianum monasterium situm est in dioecesi Fesulana apud viam, quae Florentia Senas ducit, distatque a Florentina civitate quatuordecim passuum millibus. De ejus antiquitate et praerogativa plura invenies apud Lubinum citatum pag. 284. Teste Lubino in Notitia abbatiarum Italiae, pag. 151, haec abbatia vulgo vocatur de Fucecchio, quae forte nomen trahit a Fucecchio, vico ad lacum ejusdem nominis sito, et viginti tribus passuum millibus Florentia distante occidentem hiemalem versus. De hoc Laeto egerunt majores nostri inter praetermissos tom. II Martii pag. 416, et eodem tomo ante Acta B. Torelli, pag. 500. Is Rusticus, qui etiam a scriptoribus Vallumbrosanis Beatus appellatur, fuit tertius Ordinis Generalis. Vitae illius compendium reperies apud Locatellum lib. 2, cap. 1, et Simium in Catalogo pag. 264 et seqq. De hujus Abbatissae donatione actum est in Commentario praevio num. 45 et 49. In instrumento donationis, quod habet Ughellus tom. III Ital. Sac. col. 300, puto agi de hac vinea Pitigiana his verbis: Concedo in Pitiano mansum unum, quod detinet Gherardus et Martinus, et vienam unam. Mansa, mansus vel mansum Sirmondo est fundus cum certo agri modo: et scriptoribus Italis quantitas terrae, quae sufficit duobus bobus in anno ad laborandum. Franchius lib. 7, pag. 157, varios citans ornithologos, ait, per pelicanum intelligi avem ignavam et ingratam; quam Graeci onocrotalum vocant, asseritque pelicani nomen Germanis in usu fuisse ad significandum hominem amentem et imprudentem. Suspicor S. Joannem noluisse ut defuncta corpora in monasterio sepelirentur, ne per pompam funebrem monachorum quies turbaretur, quod etiam ex sequentibus aliquo modo colligi videtur. Per capellas hic intelliguntur sacella, quibus annexa sunt publica, vel, ut vulgo nunc dicimus, pastoralia officia. Claustrae pro claustri: nam claustra feminini generis reperiri probat Cangius in Glossario. Per pannum promiscuum intelligitur pannus ferruginei coloris, quem vulgo griseum vocant: unde S. Antoninus Historiarum parte 2, tit. 15, cap. 23, § 2, Vallumbrosanos appellat monachos griseos. 5. Franciscum Assisiatem eodem ferme cum Vallumbrosanis colore usum fuisse probat Franchius lib. 7, pag. 189, ex traditione quadam, qua fertur abbas Benignus circa annum 1224 dedisse suum cucullum S. Francisco imbribus madido. De hujus coloris mutatione vide Comment. Praev. num. 55. De his laicis vide Franchium lib. 7, p. 194, et seqq., et Anonymum Gallum tom V De Ordinibus Militaribus et Religiosis, pag. 304. Judico cum Baronio in Annalibus ad annum Christi 1055, hic agi de Henrico II Imp. tum rege, qui anno 1037, cum patre suo Conrado Imperatore, Florentiam venerat, sicut pluribus ostendit Grandus Dissert. 2 cap. 4, num. 11. Fuit is juxta instrumentum authenticum Ittae abbatissae, quod exstat apud Ughellum tom. III Ital. Sac., col. 299, Rodulphus episcopus Padeburnensis, id est Paderbornensis. Guido Grandus Dissert. 2, cap. 4, num. 12, dicit hanc reginam Henrici 11 jam dicti uxorem, nominatam fuisse Chuneildim, regis Daniae Chnuti filiam, quae paulo post peste exstincta est. Vallumbrosani, qui duplicem Oratorii consecrationem distinguunt, mutant haec nomina, de quo vide Grandum citatum in Comment. praev. num. 112 et 113. Situm est S. Salvii coenobium, teste Mabillonio in Notis ad Vitam a B. Attone scriptam, prope Florentiam, ubi etiam nunc subsistit. De hac abbatia agit Lubinus, jam saepe citatus pag. 323. Haec abbatia dioecesis Faventinae, teste Xante Perusino, est in faucibus Romandiolae, nihil admodum amoenitatis habens. Plura vide apud Franchium lib. VIII, pag. 239. Mons Scalarius juxta Franchium lib. VIII, pag. 237, sic dictus, quia ad eum per continuos montes, tanquam per scalas, ascenditur. Hoc miraculum Baronius in Annalibus ad annum Christi 1051, aliique Leoni IX accidisse narrant. Unde Andreas Januensis perperam Leoni IX Stephanum X substituit. Adi Franchium lib. VII, pag. 216, de hoc abusu sublato fusius disserentem. De Comitis hujus donatione et familia vide Franchium lib. VIII, pag. 255. De nomine hujus monasterii sic scribit Andreas Januensis; Propterea dictum monasterium vocatur Septimense, quia septem milliariis distat a civitate Florentina. Berizo erat abbas S Salvii, ut patet ex privilegio Henrici Imperatoris anno 1055 dato, quod refert Franchius lib. VIII, pag. 294, ad marginem. Satis nota est piissima haec comitissa in Annalibus Baronii aliisque historiis, quae S. Joannem in Lombardiam duci cupiebat, ut collapsam pietatem, et monasticam disciplinam exemplo suo et exhortationibus erigeret. Fluvius Tusciae, qui oritur ex monte Apennino, et postea aliis fluviis auctus, Florentiam bifariam secat, ac tandem in mare Tyrrhenum se exonerat. Nescio an is Gioffredus idem sit cum Goffredo, quem Simius in Catalogo pag. 114 Beatum et individuum S. Joannis Gualberti comitem vocat. Existimo hunc Rusticum esse eumdem, de quo supra cap. 2, actum est. Praefatus ille vir est Teuzo, qui juxta monasterium Florentinum B. Mariae reclusus erat, uti clare exprimitur in Vita per B. Attonem scripta. De Azone vel Azzone meminit Franchius lib. VIII, pag. 239. Exenia, vel enxenia idem apud scriptores mediae et infimae latinitatis est quod xenia, dona, munera vel oblationes. Hic idem est Rodulfus, de quo cap. 2 actum est. Arbitror hoc nomen barbaro Latine deductum esse ab Italico rigagnolo, quod rivum significat. Seva forte Latine factum est a Siena amne, qui in agro Florentino fluit, et aquis suis Arnum auget. S. Antoninus, Binius, Baronius, aliique scriptores merito id Stephano papae attribuunt. Quare hic amanuensis oscitantia Leo Stephano substitutus est. De loco hoc vulgo Castello di cerliano, vide Franchium lib. X, pag. 335. Haec expressio non favet Guidoni Grando, quia B. Andreas illa post sancti mortem scripsit. Plura de hac re vide in Comment. praev., § 10. Judicare hic accipitur pro adjudicare vel concedere; atque hoc sensum verbum illud saepe est usurpatum in legibus Gothicis et Longobardicis. Repedavit, id est rediit; quae phrasis in auctoribus mediae Latinitatis saepissime occurrit. Per apices, id est per litteras; qua voce crebro usi sunt inferioris aevi scriptores. Id est instigante, sicut ex sensu satis colligitur. Florentius ille, juxta Locatellum, lib. I, cap. 59, et Franchium, lib. X, p. 358, aliosque scriptores Vallumbrosanos, faverat Petro Simoniaco, de quo postea pluribus agetur, unde patet in his actis nullum temporis ordinem servari, sed quaedam citius narrari, quae serius contigerunt. Puto quod auctor significatum velit, illum Florentium non tantum rhetoricae, sed etiam juris civilis fuisse peritum; sic enim reperimus civilistam pro jurisconsulto, vel eo qui juri civili dat operam. Curia saepe significat praedium rusticum, ut constat ex innumeris donationum instrumentis. Locus, Ronta nomine, in mappis geographicis collocatur inter colles montis Apennini, qui facile a Valle Umbrosa distat viginti passuum millibus versus septentrionem. An sit idem de quo hic agitur nescio. Berbix detortum est ex Latino vervex, Italisque dicitur berbice. Est animal satis notum. Verens pro veritus. Plures solecismos alibi occurrentes, eosque et frequentes et crassos, annotare non semper lubet, modo sensus intelligatur. Haec ecclesia S. Joannis, teste Franchio, lib. X, pag. 343, sita est quinque passuum millibus infra monasterium Razolense. Confessio haec non erat sacramentalis, sed monastica, quae in usu erat apud veteres monachos, qui abbati, etiam non sacerdoti, sua delicta pandebant. Locus ille, vulgo Figline, situs est inter plures colles, quos ab utroque latere habet, distatque a Valle Umbrosa duodecim fere passuum millibus versus meridiem. Haec vox aliquando significat aulicum, qui curiam frequentat; aliquando curionem seu parochum; utrum ex duobus hic indicet, non est promptum divinare. Indicat monasterium Montis Scalarii, quod S. Cassiano dedicatum fuit, cujus situm describit Franchius, lib. VIII, pag. 237. Hoc miraculum fuse examinavimus in Comment. Praevio, § 8. Follis pro stulto vel fatuo. Sic Joannes Diaconus, lib. IV Vitae S. Gregorii papae, cap. 69: At ille more Gallico sanctum senem increpitans follem, ab eo quidem virga leviter percussus est. Nescio cur Breviarium Vallumbrosanum, et recentiores hujus ordinis scriptores asserant daemonem sub hujus leporis forma latuisse, cum in B. Andrea nulla sit vox quae hoc indicet. Frustra itaque Franchius, lib. X, pag. 355 et seqq., nititur hoc probare, et rationem reddere, quare daemon hujus animalis formam assumpserit. Id est Volaterrano. Volaterrae autem est urbes antiqua Hetruriae, sita prope Eram fluviolum et Cecinam, distatque trigina quatuor milliaribus Florentia in meridiem. Herimannus vel Hermannus, episcopus Volaterranus, ab Ughello tom. I Ital. sac., col. 346, mortuus perhibetur anno 1077. Incertum tamen est quo anno episcopatum inchoaverit. Plebes, Italis pieve, est ecclesia parochialis; unde extat hic versus Ebrardi. Plebs hominum dicas, sed plebes ecclesiarum. Petrus Simoniacus vocatur Papiensis vel Ticinensis a patria sua Papia, quae et Ticinum dicitur. Per testudinem cerebri auctor hic intelligit cranium, ut opinor. Hujus Dominici elogium vide apud Simium in Catalogo pag. 91 et seqq. Ildeprandus vel Hildebrandus fuit postea Gregorius VII, summus Pontifex. Gotifredus vel Godefredus dux Tusciae, animi inconstantia in historiis satis notus. Potestas apud Italos significat supremum civitatis magistratum; colligo ex sensu hic indicari Fiscum, cui fugientium bona addicerentur. Serare pro claudere vel obserare, ut habet Rodericus Toletan. in Hist. Arabum cap. 45. Forte vult significare quod propter moerorem eorum qui e civitate ejecti vel projecti erant, non tetigerint suas campanas. Vel etiam quod aliorum qui ecclesias suas deseruerant, ac moerore projecti et afflicti erant, campanas non tetigerint. Id est ex tenui lino confectam. Id secundum monasterium, quod Comes Bulgar S. Joanni Gualberto tradidit. De hoc Tudertino episcopo vide Ughellum tom. III Italiae sacrae col. 100; tom. II, col. 1081, et tom. V, col. 1544. In Breviculo, id est indiculo vel compendio. Vox haec est diminutiva a Brevi. Id est, assumpsit munus Generalis abbatis, sibi a S. Joanne Gualberto impositum. De omnibus his monasteriis videri potest Locatellus lib. II, cap. 1, et 2, Franchius lib. VIII, pag. 254. Lubinus in Abbatiarum Italiae brevi notitia ordine alphabetico concinnata. Callicula vel Gallicula est genus vestis. et etiam interdum significat tegumentum capitis. Pedules, pedum indumenta seu tibialia, ab Italico Pedule, quod infimam tibialium partem significat. Plebs Brozensis Italice dicitur Pieve di Brozzi, a loco Florentiae vicino. Per celebrare Italicismus est per ad celebrandam vespertinam synaxim. Obeditiuncula hic significat parvam villam rusticam a monasterio dependentem, quam antiqui vulgo vocant grangiam. Conversio aliquando monachismum, aliquando laicorum obsequium monachis oblatum significat. Metatus vel Metatum significat proprium domicilium et interdum hospitium. Opinor in hoc sensu aedes proprias significari. Abdictus hic idem significare debet, quod constitutus vel declaratus, ut ex sensu pronum est intelligere. Hujus sancti viri vitam edidit Thesaurus Velius Romae anno 1612. Videri etiam potest Locatellus, fuse de eo disserens, lib. 2, cap. 11, ac novissime Venantius Simius in Catalogo pag. 62. De eo agemus cum Martyrol. Rom. IV Decembris. Franchius lib. 10, pag. 368, et Thesaurus Velius dicunt fuisse duodecim solidos. Malui ego fideliter ponere, prout inveni. Satis manifestum est hic aliqua deesse.

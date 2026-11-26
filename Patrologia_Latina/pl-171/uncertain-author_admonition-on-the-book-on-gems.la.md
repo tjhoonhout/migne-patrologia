@@ -1,17 +1,17 @@
 ---
-id: pl.171.1505
-sigla: pl.171.admonition-on-the-book-on-gems
+id: pl.171.1505.la
+work: pl.171.1505
 title: "Admonition on the Book on Gems"
-work: "Admonition on the Book on Gems"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 171"
+authority-type: father
+edition: "PL 171"
 columns: "171–1737"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1505.xml)"
 status: current
-anchors: "sigla.reference — {#pl.171.colN}"
+anchors: "migne-column — {#pl.171.colN}"
 ---
 
 # Admonition on the Book on Gems
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.171.colN}"
 **Author**: Uncertain author  
 **Series**: PL 171  
 **Columns**: 171–1737  
-
 [171] {#pl.171.171}
 Monitum
 IN LIBRUM DE GEMMIS MONITUM.

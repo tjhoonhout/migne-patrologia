@@ -1,17 +1,17 @@
 ---
-id: pl.045.3915
-sigla: pl.45.on-the-book-of-responses
+id: pl.045.3915.la
+work: pl.045.3915
 title: "On the Book of Responses"
-work: "On the Book of Responses"
 creator: "The Editors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 45"
+authority-type: father
+edition: "PL 45"
 columns: "45"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3915.xml)"
 status: current
-anchors: "sigla.reference — {#pl.45.colN}"
+anchors: "migne-column — {#pl.45.colN}"
 ---
 
 # On the Book of Responses
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.45.colN}"
 **Author**: The Editors  
 **Series**: PL 45  
 **Columns**: 45  
-
 [45] {#pl.45.45}
 De libro responsionum
 DE LIBRO CUJUS INSCRIPTIO ERAT, S. AURELII AUGUSTINI HIPPONENSIS EPISCOPI, AD ARTICULOS SIBI FALSO IMPOSITOS RESPONSIONES.

@@ -1,17 +1,17 @@
 ---
-id: pl.160.8322
-sigla: pl.160.life-of-king-sigebert
+id: pl.160.8322.la
+work: pl.160.8322
 title: "Life of King Sigebert"
-work: "Life of King Sigebert"
 creator: "Sigebert of Gembloux"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 160"
+authority-type: father
+edition: "PL 160"
 columns: "160"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/8322.xml)"
 status: current
-anchors: "sigla.reference — {#pl.160.colN}"
+anchors: "migne-column — {#pl.160.colN}"
 ---
 
 # Life of King Sigebert
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.160.colN}"
 **Author**: Sigebert of Gembloux  
 **Series**: PL 160  
 **Columns**: 160  
-
 [160] {#pl.160.160}
 Vita Sigeberti regis
 VITA SANCTI SIGEBERTI REGIS AUCTORE SIGEBERTO GEMBLACENSI.

@@ -1,17 +1,17 @@
 ---
-id: pl.141.5466
-sigla: pl.141.life-of-angelrannus
+id: pl.141.5466.la
+work: pl.141.5466
 title: "Life of Angelrannus"
-work: "Life of Angelrannus"
 creator: "Hariulf of Saint-Riquier"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 141"
+authority-type: father
+edition: "PL 141"
 columns: "141"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5466.xml)"
 status: current
-anchors: "sigla.reference — {#pl.141.colN}"
+anchors: "migne-column — {#pl.141.colN}"
 ---
 
 # Life of Angelrannus
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.141.colN}"
 **Author**: Hariulf of Saint-Riquier  
 **Series**: PL 141  
 **Columns**: 141  
-
 [141] {#pl.141.141}
 Vita Angelranni
 VITA V. ANGELRANNI ABBATIS CENTULENSIS.(Edidit Dom MABILLON, Acta SS. ord. S. Bened. Saec. VI, parte I. pag. 494, ex Hariulfo, Chronici Centulensis scriptore subaequali, apud Acherium Spicil. tom. IV, et cum ms. cod. autographo contulit.)
@@ -155,5 +154,5 @@ Acta sunt haec anno incarnati Filii Dei 1045, ind. XII.
 24. Is ipse honorabilis vir posteritati consulens descripsit catalogum rhythmicum de Patribus sancti hujus loci, non quidem omnes designans, sed tantummodo illos memorans quorum nomina vel chartae, vel quaelibet pittaciola insinuare videbantur, vel etiam Vita sancti Richarii specialiter notificabat. Haec quidem honorabilis Angelrannus.
 
 
-[141] {#pl.141.141}
+[141] {#pl.141.141.2}
 Romanum Roberti iter commemorat vetus Chronicum a Beslio laudatum, quod anno 1026 nonnulli consignant. At ex Historia translationis SS. Saviniani, etc., quam supra edidimus, patet Robertum multo antea iter illud suscepisse. Etenim ibi, cap. 26. Constantia regina cum parvulo filio Hugone Tillo remansisse, et, anxia ne Berta eam supplantaret, a S. Saviniano confortata dicitur. Cum vero illa ignoraret quis esset Savinianus, a Theoderico, qui postea factus est episcopus Aurelianensis, id accepit. Obiit autem Theodericus, ut ad ejus Vitam diximus, anno 1022, mense Januario. Ebalus Remensem Ecclesiam ab anno 1024 tenuit usque ad annum 1033 quo e vivis excessit; sepultus est in sua ecclesia prope gradus chori. Exstant ad ipsum epistolae nonnullae Fulberti Carnotensis. Richardus II, filius Richardi I et Gunnoridis, fratrem habuit Robertum Rothomagensem archiepiscopum, de quo paulo inferius. Annis quadraginta et octo Ecclesiam Rothomagensem rexit, ab anno scilicet 989 ad 1037, quo obiit. De eo agit Ordericus Vitalis, eique Fulbertus Carnotensis aliquot litteras scripsit. Sancti Audoeni celebre monasterium Rotomagi hodieque a monachis Benedictinis congregat. S. Mauri incolitur. Et tamen jam saeculo nono recepta erat Omnium Sanctorum festivitas, quam Ludovicus Pius, adhortante Gregorio IV summo pontifice, in Gallia et Germania celebrari mandavit. Vide Thomassinum in tractatu De festis, lib. II, cap. 21. Hodieque S. Vigoris corpus apud se servari asserunt nostri Centulenses. In capite scilicet 20 hujus quarti libri Chronici Centulensis, in Gestis beati Gervini, quae dabimus in altero hujus saeculi tomo. Prima scilicet ejus translatio ex veteri proprio Centulae; ejusdem Natale celebratur die 26 Aprilis; relatio autem die 2 Junii. Vide observationes praevias, num. 2. Hic in codice titulus capitis 9, sic habetur: De miraculis sancti Richarii, quae ejus tempore acciderunt. At caput ipsum desideratur, quod forte nihil aliud esset a libello de relatione ejusdem S. Richarii. Guido post Fulconem ipsius fratrem, qui in synodo Remensi sub Leone IX papa exauctoratus fuit, Ambianensem thronum ascendit. Obiit anno 1074 ex Chronico Centulensi. Infra, num. 22, archidiaconus dicitur. Hanc sedem obtinuit Drogo ab anno 1031 ad 1078. Interfuit concilio Remensi sub Leone IX elevationi corporis sancti Bertini. De eo jam non est semel actum est. Non solum abbas Centulensis non potuit esse Fulco, vivente Angelranno, sed et nec ullius omnino loci, ut ex sequentibus patet. Hunc ipsum diem assignat Necrologium Centulense his verbis: VIII Kal. Maii obiit Cuido abbas, qui fuit frater Angelranni abbatis. Multa hic habet de Gervino, quae suo loco ad annum 1074 proferemus. Feuquières. Hunc episcopum poeticae artis amantissimum fuisse asserunt Guillelmus Gemmeticensis lib. VII Historiae, cap. 44, et Ordericus Vitalis libro III, ubi aiunt ipsum edidisse librum heroico carmine De expeditione Guillelmi Conquaestoris in Angliam.

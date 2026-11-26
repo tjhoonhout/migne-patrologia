@@ -1,17 +1,17 @@
 ---
-id: pl.143.7117
-sigla: pl.143.letters-and-diplomas
+id: pl.143.7117.la
+work: pl.143.7117
 title: "Letters and diplomas"
-work: "Letters and diplomas"
 creator: "Nicolaus II"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 143"
+authority-type: father
+edition: "PL 143"
 columns: "143"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7117.xml)"
 status: current
-anchors: "sigla.reference — {#pl.143.colN}"
+anchors: "migne-column — {#pl.143.colN}"
 ---
 
 # Letters and diplomas
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.143.colN}"
 **Author**: Nicolaus II  
 **Series**: PL 143  
 **Columns**: 143  
-
 [143] {#pl.143.143}
 Epistolae et diplomata
 NICOLAI II PAPAE EPISTOLAE ET DIPLOMATA.
@@ -256,7 +255,7 @@ Joannes episcopus Taracinensis. Deest in Vaticano, nisi forte idem sit episcopus
 Atto episcopus Teatensis. Male in Vaticano episcopus Reatensis. Nam Ughellius, qui non aliam lectionem, nisi hanc Vaticanam viderat, ex illa dare Reatensibus Attonem episcopum cogitur, cum maluisset Jocundum a monumentis Reatinis oblatum. Teatinae vicissim Tabulae Attonem annuntiant.
 
 
-[1322C] {#pl.143.1322c}
+[1322C] {#pl.143.1322c.2}
 Joannes Permensis forte est Joannes Pennensis, qui hoc anno privilegium a Nicolao papa impetravit, legendum apud Ughellium in Pennensibus.
 Gotofredus episcopus Perusinus. Bene congruunt haec Ughellio, et in Vaticano catalogo deest.
 Gotofredus episcopus Atellanensis. Optime et episcopum hunc in seriem Atellanorum episcoporum Ughellius non accensuit ex vitiata Vaticani lectione prohibitus; habet enim Vaticanus Avellanensis. Quae haec sedes?
@@ -739,5 +738,5 @@ XL. Epistolae S. Petri Damiani ad Nicolaum II.
 (Vide Patrologiae tom. CXLIV, col. 210.)
 
 
-[143] {#pl.143.143}
+[143] {#pl.143.143.2}
 B. Richeza, alias Ritza S. Annonis archiep. Colon. neptis, Micceslai Poloniae regis conjux, mater fuit B Casimiri, ex Cluniacensi monacho et diacono, dispensante papa, Poloniae regis. Mortua est anno 1057, sepulta in ecclesia B. Mariae virginis ad Gradus Coloniae. Colitur dic XX Martii. The callout number for this note is printed in the text as (2). 3 Concilium hoc mense Aprili et in tertia septimana post Pascha habitum ex Nicolai II papae epistola ad archiepiscopum Remensem colligitur; ex epistola autem ejusdem ad episcopos Galliae dicitur a SS. Patribus videlicet CXIII episcopis, exceptis abbatibus, et clericis religiosis ac laicis celebrata; quod repetit Nicolaus initio Actorum hujus concilii: in Romana synodo nuper celebrata coram CXIII episcopis. Verum ex Vaticano codice infra exhibiti in subscriptionibus hujus concilii non reperiuntur subscripti nisi LXIII episcopi; hinc forte legendum LXIII loco CXIII episcopis in citatis locis Nicolai: frequenter enim haec nota L exscribitur loco C, et e converso. In hoc concilio Widonem archiep. Mediolanensem ab Arialdo et Landulpho Cotta Simoniacae labis insimulatum, Oddo vel Atto Novariensis episcopus cum Astensi et Taurinensi episcopis defendere conatus est, ex Ughello, tom. IV de ep. Novarien., n. 48. Asserit insuper de archiepiscopis Mediolanen. hunc Widonem interfuisse huic concilio, atque primo loco subscripsisse, uti ex actis apud Vaticanum; verum ex actis infra exhibitis primo loco subscripsit V. archiepiscopus Bomegradensis patriarcha, non Mediolanensis archiep., qui nullibi, sicut nec Astensis episcopus, subscriptus legitur. Summi quidam pontifices litterarum suarum inscriptioni verba haec addiderant; verum Nicolaus II post salutem datam, primus constanti modo et uniformi adhibuit apostolicam benedictionem. (Hist. litt., t. VII, p. 521) . Gerardus, sive Gerardus II electus est episcopus Sistaricensis in magno concilio Avenionensi a S. Hugone abbate Cluniacensi, legato Nicolai papae II. Missus a concilio ad Nicolaum, ab ipso consecratur in episc. Sittaric. Hac bulla seu epistola munitum, papa eum direxit ad sedem suam. Indigne habitus a Sittaricensibus, venit Forcalquierum, ubi honorifice est exceptus. Concilium hoc Avenionense praetermissum est in conciliorum collectionibus. Honoratus Bouche observat ipsius acta olim asservata fuisse in archivo Forcalqueriensi, nunc vero desiderari. Tempus habiti hujus concilii non potest differri ultra annum 1061, quo vivere desiit Nicolaus II, sub cujus pontificatu fuit celebratum. (Gall. Christ. nov., tom I, col. 483.) Haec reddituum ecclesiae divisio quatuor in partes est S. Gregorii scribentis ad S. Augustinum Cantuariensem archiepiscopum (lib XI, epist. 64.--Gall. Christ.) .

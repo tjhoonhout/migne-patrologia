@@ -1,17 +1,17 @@
 ---
-id: pl.158.1487
-sigla: pl.158.admonition-on-the-epistles-of-st-anselm-of-canterbury
+id: pl.158.1487.la
+work: pl.158.1487
 title: "Admonition on the Epistles of St. Anselm of Canterbury"
-work: "Admonition on the Epistles of St. Anselm of Canterbury"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 158"
+authority-type: father
+edition: "PL 158"
 columns: "158"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1487.xml)"
 status: current
-anchors: "sigla.reference — {#pl.158.colN}"
+anchors: "migne-column — {#pl.158.colN}"
 ---
 
 # Admonition on the Epistles of St. Anselm of Canterbury
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.158.colN}"
 **Author**: Uncertain author  
 **Series**: PL 158  
 **Columns**: 158  
-
 [158] {#pl.158.158}
 Monitum
 311 MONITUM.

@@ -1,17 +1,17 @@
 ---
-id: pl.078.7475
-sigla: pl.78.roman-order-xv
+id: pl.078.7475.la
+work: pl.078.7475
 title: "Roman Order XV"
-work: "Roman Order XV"
 creator: "Pierre Amiel"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 78"
+authority-type: father
+edition: "PL 78"
 columns: "78"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7475.xml)"
 status: current
-anchors: "sigla.reference — {#pl.78.colN}"
+anchors: "migne-column — {#pl.78.colN}"
 ---
 
 # Roman Order XV
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.78.colN}"
 **Author**: Pierre Amiel  
 **Series**: PL 78  
 **Columns**: 78  
-
 [78] {#pl.78.78}
 Ordo Romanus XV
 ORDO ROMANUS XV. VEL LIBER DE CAEREMONIIS S. R. E. Auctore PETRO AMELIO, ep. Senegalliensi.
@@ -1784,5 +1783,5 @@ Item in fine capellae ex opposito altaris illud idem.
 Item de aliis parvis candelis de uncia vel media, aut pro libra ponantur XX habentia per murum, et distribuantur laicis et clericis.
 
 
-[78] {#pl.78.78}
+[78] {#pl.78.78.2}
 Psalmus Laetatus sum dicebatur ante communionem, inferius, in cap. 43. Id est significantur cardinalibus, etc. Huc spectat rubrica Sacramentarii Gregoriani in vigilia apostolorum Petri et Pauli, scilicet quod apostolicus, quando celebrat duas Missas una die, non lavat os nisi post officium. Id non passus est Fredericus tertius imperator, in Musei Italici tomo I, pag. 263. Id est in libro Cencii camerarii superius edito, qui in hoc Caeremoniali passim Politicus, rectius Polyptychus, aliquando Camerarius appellatur. Hinc corrigenda lectio Jacobi Gaietani, supra, pag. 341, versu ultimo, et legendum, ut hoc loco, capellani honoris. Legendum videtur non venit. Confer Caeremoniale Petri Gaietani cap. 77. Etsi haec vox regiae non raro portas basilicae significat apud alios auctores, in his tamen libris passim sumitur pro cancellis altaris, ut infra, cap. 21 et 35. Vide supra Jacobum Gaietani, c. 76 et c. 20 Commentarii nostri praevii. Certe hujusmodi bulla ibidem appendi solet etiam nunc, atque ita factum vidimus die festo sancti Petri in basilica Vaticana, ubi ad unam e columnis, quae ciborium sustinent, haec bulla posita est. Legesis Iter nostrum Italicum, pag. 56. Eadem voce papamet, id est papa ipsemet, utitur auctor inferius non semel; sic in superiori libro pontifexmet, pag. 369. Ita in superioris Caeremonialis cap. 80. Similiter papa vocatur in titulo capitis sequentis antistes, et in contextu dominus antistes. Hinc patet saeculo XV jam usum invaluisse ut Salutatio angelica praemitteretur in principio sermonis seu concionis, sive id intelligas absolute de principio ante exordium, ut fit hodie quoque in quibusdam Italiae et Germaniae locis, quod commodius et opportunius videtur; sive de principio post exordium, uti apud nos. Confer cap. 131 infra de secundis Vesperis omnium Sanctorum, in quibus incensatur cophinum ubi stat Corpus Christi; et Constitutiones Lateranenses, infra, num. 18. Id est eis praecinendo, uti hactenus fieri consuevit. Umbellam appellamus seu baldachinum. Sic infra, in cap. 88, ubi de Sabbato in Albis, quando dantur agnus Dei; et in cap. seq., agnus Dei duo, et paulo post, tres agnus Dei. Adde caput 90. Addidit in Codice non nemo recentiori manu: Imo optime servare. Nam et Christus comedit cum mulieribus. Itaque recte fecerunt Innocentius, Alexander, et reliqui. Verum id magnopere improbat in Alexandro Jacobus, Diarii ipsius Alexandri auctor. Id patet ex antiquioribus libellis Ordinis Romani, quos supra retulimus. Eadem vox infra, non semel, in cap. 85. Id observatum ob legem communionis paschalis, in propria cujusque ecclesia sumendae. Vide supra, cap. 61, initio. Supple altari, vel calice. Mendosus locus, qui videtur ita restituendus: Anno Domini 1390, primo pontificatus domini Bonifacii IX, in die sanctae Trinitatis celebravit Cosmas, scilicet cardinalis Bononiensis, de quo in capite centesimo Hic ritus nostro tempore non est in usu; nec unquam remittitur Octava in diem sequentem. Anno Domini 1483, pontificatu Sixti IV, Purificationis solemnitatem, quae in Sexagesimae Dominicam incidit, jussit pontifex in diem sequentem transferri, et in eodem die vetus mos candelarum servatus est, teste Jacobo Maphaeo in Diario suo Id est cardinalibus, qui olim simpliciter fratres appellabantur. De eodem cophino actum est superius in cap. 1. In margine haec ascripta leguntur: Fecit papa Nicolaus V, ita quod omnes cardinales exiverunt lacrymantes. Id est lagenas, Italis vulgo botte.

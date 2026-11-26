@@ -1,17 +1,17 @@
 ---
-id: pl.017.984
-sigla: pl.17.on-the-orthodox-faith-against-the-arians
+id: pl.017.984.la
+work: pl.017.984
 title: "On the Orthodox Faith Against the Arians"
-work: "On the Orthodox Faith Against the Arians"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 17"
+authority-type: father
+edition: "PL 17"
 columns: "17"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/984.xml)"
 status: current
-anchors: "sigla.reference — {#pl.17.colN}"
+anchors: "migne-column — {#pl.17.colN}"
 ---
 
 # On the Orthodox Faith Against the Arians
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.17.colN}"
 **Author**: Uncertain author  
 **Series**: PL 17  
 **Columns**: 17  
-
 [17] {#pl.17.17}
 De fide orthodoxa contra Arianos
 DE FIDE ORTHODOXA, CONTRA ARIANOS, ALIAS DE FILII DIVINITATE ET CONSUBSTANTIALITATE, TRACTATUS.
@@ -27,295 +26,295 @@ DE FIDE ORTHODOXA, CONTRA ARIANOS, ALIAS DE FILII DIVINITATE ET CONSUBSTANTIALIT
 CONFESSIO FIDEI.--
 
 
-[0549A] {#pl.17.0549a}
+[549A] {#pl.17.549a}
 Credimus in Deum, Patrem omnipotentem, omnium visibilium et invisibilium factorem, et unum Dominum nostrum Jesum Christum, Filium Dei, natum de Patre unicum, hoc est, de substantia Patris: Deum de Deo, lumen de lumine, Deum verum de Deo vero, natum non factum: unius substantiae cum Patre, quod Graeci dicunt ὁμοούσιον; per quem omnia facta sunt, sive quae in coelo, sive quae in terra; qui propter nos homines, et propter nostram salutem descendit, et incarnatus est, et homo factus est, passus est, resurrexit tertia die, ascendit ad coelos, inde venturus est judicare vivos et mortuos: et Spiritum sanctum. Eos autem qui dicunt: Erat quando non erat, et priusquam nasceretur, non erat, et mutabilem, vel convertibilem esse Filium Dei; hos anathematizat catholica et apostolica Ecclesia, amen.
 
 ### PROLOGUS.--
 
 
-[0549B] {#pl.17.0549b}
+[549B] {#pl.17.549b}
 PROLOGUS.--
 Amore catholicae fidei ductus, jampridem adversus Arianos libellum edideram, quem cum amico legendum dedissem, quia placuit, credidit transcribendum. A quo hoc ego magnopere postulavi, ut interim dissimulato auctore, doctis viris et prudentibus legeret; ut si quem movisset, quod illic plus aut minus positum videretur; posset plurimorum consilio emendari. Nemo est enim qui sibi tam arroganter summam doctrinae coelestis assumat, ut putet se omnia mysteria liquido comprehensa retinere, cum Paulus apostolus dicat: Qui ergo putat se aliquid scire, necdum scit quemadmodum oporteat scire (I Cor. VIII, 2) ; et, modo per speculum in aenigmate videmus; tunc facie ad faciem (Ibid. XIII, 12) . Sin vero cunctis omnia, quae illic scripta erant, juxta fidem veram constare viderentur, tum et ipse petentibus non negaret. Quod eum ita fecisse manifestum est. Et quia res digna tam catholicae confessioni, quam 346 haereticae responsioni, universorum judicio aestimata est, multi eum vel legere vel describere voluerunt.
 
 
-[0550A] {#pl.17.0550a}
+[550A] {#pl.17.550a}
 Sed non defuit qui vel pro studio doctrinae, vel pro charitatis officio, ea quae a nobis dicta sunt, scrupulosius retractaret; et quaedam ille vel superflua, vel ambigua diceret, quae aliter possent a quibusdam, quam a me dicta sunt, accipi. Proinde rursus ea ipsa planiori sermone in hoc libello digessi, ut et simplicitatem sensus mei ostenderem, et scrupulum legentibus amputarem.
 
 
-[0550B] {#pl.17.0550b}
+[550B] {#pl.17.550b}
 Nam hoc est quod aiunt posse reprehendi, quod ubi Verbum Dei ex persona Filii posuimus, tale hoc Verbum intelligere putemus, quale grammatici tradunt spiritu oris aerem offensum, intelligibilem auditu. Sed nos sapientiam non hujus mundi, quae destruitur, sed illam quae ex Deo est, novimus, quae Verbum Dei Deum insinuat, cum dicit: In principio erat Verbum, et Verbum erat apud Deum, et Deus erat Verbum. Omnia per ipsum facta sunt, et sine ipso factum est nihil (Joan. I, 1 et seq.) . Unde mirari me fateor hoc ita sentiri potuisse, quasi nos personam propriam Verbi, quod est Filius, negaremus. Nemo verbo tenus nominat, quem vere esse in persona sua saepius profitetur: nam quomodo aut verum Filium, aut verum Patrem confessi sumus, si non vere proprietatem personarum tam Patris quam Filii servavimus.
 
 
-[0551A] {#pl.17.0551a}
+[551A] {#pl.17.551a}
 Sed quia unius Dei vocabulum diximus, personas negasse putamur. Et hinc verisimile visum est, quod posuimus. Nos Patrem et Filium ita nominamus, ut unum Deum in his personis et nominibus assignemus. Porro iterum Pater et Filius, etsi duo nomina appellantur; ratione tamen et substantia unum sunt: et cum Patrem et Filium statuo, unitatem assigno generis.
 347 Haec omnia intelligi posse aestimata sunt, quasi ista vocabula inter Patrem et Filium ita posita sint, ut est nomen et cognomen, unius tamen personae; cum ex superioribus aut inferioribus dictis potuerit haec suspicio non admitti. Qui enim Filium Dei non aliunde natum dixeram, quam proprie de Patre, totum de toto, integrum de integro, perfectum de perfecto, consummatamque virtutem; quomodo potui ipsum Patrem, ipsum sibi Filium ponere, et hoc modo unam personam duobus nominibus appellare; quippe cum et hanc sectam, id est, Sabellianam in eodem libello damnaverim, et personarum distinctionem secundum vocabulum scripserim? Nam et nemo pro una persona potest, unum sunt, dicere, vel unitatem generis, nisi personis assignare.
 
 
-[0551B] {#pl.17.0551b}
+[551B] {#pl.17.551b}
 Quis autem catholicorum ignorat Patrem vere esse Patrem, Filium vere Filium, et Spiritum sanctum vere esse Spiritum sanctum? sicut ipse Dominus ad apostolos suos dicit: Euntes baptizate omnes gentes in nomine Patris, et Filii, et Spiritus sancti (Matth. XXVIII, 19) . Haec est perfecta Trinitas in unitate consistens, quam scilicet unius substantiae profitemur. Non enim nos secundum corporum conditionem divisionem in Deo facimus; sed secundum divinae naturae potentiam, quae in materia non est, et nominum personas vere constare credimus, et unitatem divinitatis esse testamur.
 
 
-[0551C] {#pl.17.0551c}
+[551C] {#pl.17.551c}
 Nec extensionem partis alicujus ex Patre (ut quidam putaverunt) Dei Filium dicimus, nec verbum sine re, ut velut sonum vocis accipimus: sed tria nomina, et tres personas unius esse essentiae, unius majestatis atque potentiae credimus. Et ideo unum Deum confitemur, quia unitas majestatis plurium vocabulo deos prohibet appellari.
 
 
-[0551D] {#pl.17.0551d}
+[551D] {#pl.17.551d}
 Denique Patrem et Filium catholice nominamus, duos autem deos dicere nec possumus, nec debemus; non quod Filius Dei Deus non sit, immo verus Deus de Deo vero: sed quia non aliunde, quam de ipso uno Patre Dei Filium novimus, perinde unum Deum dicimus. Hoc enim prophetae, hoc apostoli tradiderunt, hoc ipse Dominus docuit, cum dicit: Ego et Pater unum sumus (Joan. X, 30) . Unum ad unitatem divinitatis, ut dixi, refert: sumus autem personis assignat. Sed et Apostolus ait: Unus est, inquit, Deus Pater, ex quo omnia: et nos in ipso: et unus Dominus Jesus Christus, per quem omnia; et nos per ipsum. Sed non in omnibus est scientia (I Cor. VIII, 6) .
 
 
-[0552A] {#pl.17.0552a}
+[552A] {#pl.17.552a}
 Qua de re explanatis his verbis, quae scrupulum, non mihi qui scio quod dixerim, sed aliis inferebant, puto occasionem malae interpretationis fuisse sublatam. Nam et professio fidei manifesta est, et persona cum vocabulis constat, et una divinitas assignata est.
 Vel si adhuc aliquid quod legentibus ambiguum videatur in verbis, ad sensus debent verba conferri, quia non simplicitas verborum, sed mali intellectus obstinatio culpam olet. At cum sensus noster cum veritate concordet, et verba debent cum ratione sincerissima. Unde a simplicitate christiana academicus disputator abscedat.
 
 ### CAPUT PRIMUM.--
 
 
-[0552B] {#pl.17.0552b}
+[552B] {#pl.17.552b}
 CAPUT PRIMUM.--
 Multas quidem et graves haereses novimus a plurimis ebullire, et veneni vice, ad intimum pectus canceris sui virus infundere: sed vinci illi vel facile possunt, vel facile vitari, quorum prima propositione omne consilium pectoris proditur. At vero ii quibus multa nobiscum paria sunt, facile possunt innoxias mentes, et soli Deo deditas, fraudulenta societate percutere, dum malorum suorum virus per bona nostra defendunt. Nihil enim periculosius his haereticis esse potest, qui cum integre per omnia decurrant; uno tamen verbo, ac si veneni gutta, meram illam ac simplicem fidem Dominicae, et exinde apostolicae traditionis inficiunt.
 Unde vehementer nobis cavendum est, ne se vel sensibus vel auribus nostris hujusmodi aliquid latenter insinuet; quia nihil tam cogit in mortem, quam sub obtentu fidei fidem violare. Ut enim gypsum aqua permixtum lac colore mentitur, ita hic per verisimilem confessionem traditio inimica suggeritur. Qua de re non similitudo confessionis, sed sensus mentis est ponderandus, quo confessio ipsa firmatur.
 
 
-[0552C] {#pl.17.0552c}
+[552C] {#pl.17.552c}
 Denique si diligentius et accuratius attendatis, cur voluerint de evangelica et apostolica fide, et de Patrum traditione 348 substantiae nomen auferri, procul dubio probatis haeresim Arianam subtili compendio breviatam, sublato hoc nomine intromissam. Nec hoc quidem 1 ego suspicione aut opinione collectum affirmo, nec uti ipsi putant, academicus disputator assisto, ut simplices sensus verborum subtilitate contorqueam: sed ut contortos et pravos tenui argumento compositos in lucem cognitionis exponam; quo facilius possit cognita et comperta iniquitas ab hominibus evitari.
 
 
-[0552D] {#pl.17.0552d}
+[552D] {#pl.17.552d}
 Quae etenim causa, 2 quaeve ratio exstitit, ut quod docendum, et quod credendum cunctis Ecclesiis fuerat traditum, quodque Patres nostri apostolici viri contra universas haereses, et maxime Arianam, quasi quemdam obicem veritatis, quo omnes aditus pestiferae doctrinae obstruerent, 3 sancto Spiritu mundati, catholica ratione posuerunt, non sine magno nisu ab his, qui 4 elogio Arianae labis addicti sunt, laboretur auferri; nisi ut Filium Dei mutabilem et convertibilem, ut pote non de propria Patris substantia constitisse confingant: cui et initium ex tempore, et ortum ex nihilo, nomen ex altero, ut semper docuerunt, propter quod et saepe damnati sunt, nunc jam libere, et secure, incunctanterque Ecclesiis tradere et insinuare possint?
 
 ### CAPUT II.--
 
 
-[0553A] {#pl.17.0553a}
+[553A] {#pl.17.553a}
 CAPUT II.--
 Videtis ergo omnia eos in tractatu ipsorum, non evangelica fide, sed subdola malignitate ad seducendos simplices quosque posuisse. Non jam tam suspectum, quam manifestum omnibus esse debet ita eos Deum de Deo posuisse, ut Arius tradere solebat, ut ex Deo factus sit, non ex Deo natus. Qui si natus est, unius substantiae est: si factus est, verus Filius non est: et si verus Filius non est, nec verus Deus est: aut si verus Deus est, et de Patre non est, duo sunt habentes singuli et voluntates proprias, et imperia diversa: vel si concordia tantum et societate unum sunt, non tamen et substantia verus, ut jam dixi, Deus non est.
 
 
-[0553B] {#pl.17.0553b}
+[553B] {#pl.17.553b}
 Sic erit Deus, ut Moyses Pharaoni (Exod. VII, 1) , potestate, non genere: Filius quoque ita credendus erit, ut per Esaiam populo dictum est: Filios genui et exaltavi (Esai. I, 2) ; et alibi: Dii estis et filii Altissimi omnes (Psal. LXXXI, 6) . Sed et primogenitus ita habebitur, quomodo et Israel a Deo primogenitus filius appellatus est (Exod. IV, 22) . Nec non et primogenitus totius creaturae, quasi in ordine factorum primogenitus habeatur; ut ex eo seriem quamdam creandis mundi rebus assignent.
 
 
-[0553C] {#pl.17.0553c}
+[553C] {#pl.17.553c}
 Denique sublato ὁμοούσιον, id est, unius substantiae 5 vocabulo, ὁμοιούσιον, id est, similem factori suo, posuerunt; cum aliud sit similitudo, aliud veritas. Nam et homo ad imaginem et similitudinem Dei factus est (Gen. I, 26) , nec tamen Deus est: nec quod Deus est, homo exstitisse credendus est. Ita et Filium Dei similem volunt, ut eum aliunde similem, non de ipsa una sancta et beata Patris substantia dicant. Qui si de Patris substantia non est, ἐξ οὐκ ὄντων est, id est, ex nullis exstantibus, ut idem Arius tradidit; sublato enim eo quod Pater est, undecumque fuerit Filius, necesse est ut et initium ex nihilo, et ortum ex tempore habeat: nihil enim sine initio, nisi solus Deus.
 
 
-[0553D] {#pl.17.0553d}
+[553D] {#pl.17.553d}
 Unde et Filius, sicut ipse Dominus ait: Ego et Pater unum sumus (Joan. X, 30) . Quod ideo dixit, ut duarum personarum 6 vocabula in unius deitatis majestate monstraret, sicut et Propheta ex voce Dei: Eructavit, inquit, cor meum Verbum bonum, dico ego opera mea regi (Psal. XLIV, 1) . Vides ergo hoc Verbum bonum Filium Dei esse, quem non aliunde quam de paterno pectore, et, ut ita dixerim, de utero cordis Dei credimus natum. Et proinde eum regem appellat, quia ipse est rex regum: Deum Dominum, cui omnia divina opera succumbunt, qui dixit: Omnia quae Pater habet, mea sunt (Joan. XVI, 15) .
 
 
-[0554A] {#pl.17.0554a}
+[554A] {#pl.17.554a}
 De hoc et Evangelista: In principio, inquit, erat Verbum, et Verbum erat apud Deum, et Deus erat Verbum. Omnia per ipsum facta sunt, et sine ipso factum est nihil (Joan. I, 1 et seq.) . Igitur quod in principio erat, semper fuisse credendum est: sed nec aliunde esse, quam ex eo qui principium non habet, id est, de corde Patris; quia eructavit, inquit, cor meum Verbum bonum (Psal. XLIV, 2) . Non enim dixit: In principio factum est Verbum; sed in principio, inquit, erat Verbum. Quodcumque principium Verbi assignare volueris, praejudicatum habebis, quia in principio, inquit, erat.
 
 
-[0554B] {#pl.17.0554b}
+[554B] {#pl.17.554b}
 349 Non quod duo principia ex rerum diversitate dicamus, sed quia Sermo Filius semper cum Patre est, et de Patre natus est. Ac proinde cujus origo principium non habet, sempiternus cum Patre credendus est; quia nec Pater potest umquam sine Filio nominari, nec Filius sine Patre vocari: ac per hoc semper Filius, quia semper Pater.
 Et Deus, inquit, erat Verbum. Quod Deus est, semper est; ne si semper non fuerit, verus Deus esse non possit, sicuti et in Sophiae nomine, quia secundum Apostolum ipse est Sapientia Patris (I Cor. I, 24) . Ego, inquit, ex ore Altissimi prodivi (Eccl. XXIV, 5) . Non ergo aliunde quam de Patre, quia semper cum Patre. Et ideo Sapientia Dei appellatur, ut numquam Pater sine Sapientia, hoc est, sine Filio suo fuisse credatur. Haec est illa Sapientia ineffabilis, 7 quae initium viarum Dei apud Salomonem vel condita, vel genita, vel creata describitur (Prov. VIII, 22) ; quam tamen sic conditam dicit, ut semper eam cum Deo fuisse ostendat. Quod enim initium Deo dabis, ut initium possis Sapientiae ipsius consignare? Non enim ita Deus Sapientiam suam condidit, quasi aliquando sine Sapientia fuerit: sed cum initium viarum suarum dicat, initium motus operis alicujus ostendit, ut hoc initium habeat Sapientia Dei, quod de Deo processit ad creanda omnia, tam coelestia quam terrestria, non quo coeperit esse in Deo. Creata est ergo Sapientia, immo genita, non sibi quae semper erat, sed his quae ab ea fieri oportebat; ut quia quanta et qualis esset sciri non poterat, de effectu operum suorum virtus ejus et potentia nosceretur: 8 ut quod de conditis aestimamus, tunc magis timeremus, cum facta miramur.
 
 
-[0554D] {#pl.17.0554d}
+[554D] {#pl.17.554d}
 Caeterum si tu ita creatam Sapientiam dicas, ut Filium Dei creaturam intelligas; occurrit tibi Apostolus, condemnans eos qui creaturam colunt, dicens: Propter quod tradidit illos Deus in desiderium cordis eorum in immunditiam; ut contumeliis afficiant corpora sua in semetipsis: qui commutaverunt veritatem Dei in mendacium, et coluerant et servierunt creaturae potius quam Creatori, qui est benedictus Deus in saecula (Rom. I, 24 et 25) .
 
 
-[0555A] {#pl.17.0555a}
+[555A] {#pl.17.555a}
 Haec est, inquam, illa Sapientia Dei, quae dicit: Ego ex ore Altissimi prodivi (Eccli. XXIV, 5) , universitatis conditrix et effectrix, id est, Filius Dei, per quem omnia, et in quo omnia; quia ut Apostolus dixit: In ipso constituta sunt universa in coelis et in terra, visibilia et invisibilia, sive Throni, sive Dominationes, sive Virtutes, sive Principatus, sive Potestates: omnia per ipsum, et in ipso condita sunt, et ipse est ante omnia, et omnia in ipso constant (Coloss. I, 16) . Hinc et Salomon: Cum sit, inquit, una, omnia potest; et permanens in se, omnia innovat, et per nationes in animas sanctas se transfert (Sap. VII, 27) . Quod confirmans Apostolus, ait in interiore homine habitare Christum (Ephes. III, 16) ; ut per quem a principio omnia facta sunt, per ipsum et in fine cuncta salventur.
 
 ### CAPUT III.--
 
 
-[0555B] {#pl.17.0555b}
+[555B] {#pl.17.555b}
 CAPUT III.--
 Sed dicis mihi ὁμοούσιον, id est, unius substantiae nomen ob hoc potius quam Creatorem adorant, servantes eadem utique quae Apostolus dixit: Ut in nomine Jesu omnes genuflectant, coelestium, terrestrium, et infernorum, et omnis lingua confiteatur (Philip. II, 10) . Et Moyses: Adorent, inquit, eum omnes angeli Dei (Deut. XXXII, 43) . Et David: Omnes reges adorabunt eum (Psal. LXXI, 11) . Quod quidem in Scripturis non diceretur, sed quia ipse est Sermo Filius omnium opifex.
 
 
-[0555C] {#pl.17.0555c}
+[555C] {#pl.17.555c}
 Sed dicis ὁμοούσιον nominari non oportere, quia in Scripturis divinis non contineatur. Quaero et ego, homo, qui hoc prohibes; si ideo nominari non debet, quia scriptum non est, an quia ita credi non liceat?
 Quod si ita credendum est, cur non ita profitendum? Corde enim, inquit Apostolus, creditur ad justitiam: ore autem confessio fit ad salutem (Rom. X, 10) .
 Aut si ideo nominandum non est, quia nec ita credendum; obtinuit arianae labis assertio, quae ideo Patrem et Filium unius substantiae denegavit; quia Filium Dei modo ex nihilo, modo ex Patre, sed ab alia substantia, quando voluit et quomodo voluit, et unde voluit factum inducit; dummodo aliunde eum, et non de eo quod Pater est, exstitisse confingat. Quem etsi natum dicit, sed hoc dicto tenus; 350 quia rursum omne quod natum est, factum intelligit, eo quod et nos a Deo geniti appellemur, quos constat esse facturam.
 
 
-[0555D] {#pl.17.0555d}
+[555D] {#pl.17.555d}
 Vel si Arianus non es, et verum Filium de vero Patre natum non factum agnoscis; cur non eum cum Patre unam substantiam dicis? Frustra times, homo, profiteri quod credis; et frustra credis, si ita non credis, et merito haereticus denotaris. 9 Et quamquam immutaveris dictum, quo putaris prohibuisse Dei Filium nuncupari facturam; sed cum subjungit: Sicuti aliquid horum, quod factum est; ex aperto ostendis non ob hoc 10 facturam dici noluisse, quasi non debeat factus intelligi; sed non ita factum vis, sicut aliquid horum, quod factum est, sed tamen factum. Aliter enim dicis factum, utpote perfectam creaturam, per quem facta sunt omnia; dummodo et ipsum factum intelligas, licet non ita ut caetera.
 
 
-[0556A] {#pl.17.0556a}
+[556A] {#pl.17.556a}
 Sed ut ad id revertar, quod dicis in Scripturis divinis ὁμοούσιον, id est, unius substantiae vocabulum non inveniri, finge hoc interim sic sit, eo quod ubicumque substantia legitur, res Dei non Deus accipiatur; quamquam et aliud quod scriptum non est, pariter profitearis, id est, Deum ex Deo, lumen ex lumine: quid ad haec dicis? Aut totum mecum tene, aut totum omitte. Si enim unius substantiae vocabulum inde times dicere, quia scriptum non est; timere identidem debes Deum ex Deo, et lumen ex lumine profiteri.
 
 
-[0556B] {#pl.17.0556b}
+[556B] {#pl.17.556b}
 Sed ego probo Deum de Deo, lumen de lumine, et unius substantiae vocabulum 11 in divinis Scripturis contineri. Cum enim ipse Dei Filius, qui Deus est, in Evangelio suo dicat: Ego de Patre exivi (Joan. XVI, 27) ; jure et merito Deum de Deo profitemur, quia de Deo Patre Filium Dei Deum verum de Deo vero natum esse cognoscimus. Sed non eo genere, ut nos dii sumus appellati (Psal. LXXXI, 6) , vel ut Moyses Pharaonis deus est dictus (Exod. XVII, 1) ; sed quia verus est Filius, 12 de vero Patre natus est; vere et confidenter Deus de Deo dicendus, et sic lumen ex lumine.
 
 
-[0556C] {#pl.17.0556c}
+[556C] {#pl.17.556c}
 Quod scriptum non est, mecum quidem dicis, sed mecum omnino 13 non sentis. Et quia scriptum est de Patre: Deus lux est (I Joan. I, 5) ; et de Filio: Erat lux vera, quae illuminat omnem hominem venientem in hunc mundum; et: Lux lucet in tenebris, id est, Christus in saeculo; et tenebrae eam non sunt assecutae (Joan. I, 9) ; ii scilicet homines quorum corignorantiae tenebris obcaecatum est, Christum verum Deum, et verum Dei Filium non agnoverunt. Sed ipse Dominus: Ego sum, inquit, lux mundi: qui me secutus fuerit, non ibit in tenebris; sed habebit lumen vitae (Joan. VIII, 12) . Ergo quia lumen Pater, et lux Filius, recte lumen de lumine.
 
 
-[0556D] {#pl.17.0556d}
+[556D] {#pl.17.556d}
 Sed lumen ex lumine ita asseris, quasi a Patre qui verum lumen est, aliud lumen sit factum, quod de ipsa Patris substantia non sit: sed sicuti aliud quodlibet lumen, quamquam a Deo sit factum, longe tamen aliud sit ab eo, qui fecerit; et ideo lumen ex lumine, non de lumine dicis. Cum ergo haec praelocutus sum, licet mecum non intelligas, tamen quomodocumque ipsa pronuntias, cum scripta non sint. An non et unius substantiae vocabulum, quod in Scripturis non putas contineri, mecum pariter profiteris: nisi quia illic habuisti quomodo malignos sensus tuos occulta fraude in utroque contegeres; ut mecum hoc ipsum sono vocis exprimeres, sed tamen longe dicti intelligentiam separares?
 
 
-[0557A] {#pl.17.0557a}
+[557A] {#pl.17.557a}
 Sicuti et illi haeretici qui resurrectionem carnis negant, ad decipiendas 14 animas simplicium, vae dicunt his qui in carne non resurgunt. Sed si discutias eos cur hoc dixerint, cum scias illos carnis resurrectionem omnino negare, dicent tibi: Vae utique illi erit, qui in carne baptizatus non fuerit, ut anima ipsius dum in corpore est, de morte delictorum suorum, ut de sepulcro criminum per baptisma, in eadem resurgat. Solius enim animae per lavacri vitalis gratiam resurrectionem in carne defendunt; nam et ipsius carnis salutem excludunt. Et hi per verisimilem confessionem innocentium mentes occulta fraude seducunt. Et ut solet lethale poculum mellis dulcedine temperatum, suavitate fallente, perimere; sic et hoc malum per blandimentum aurium, 351 audientium sensus quadam labe contaminans, contagione vitii adhaerentis inficit.
 
 ### CAPUT IV.--
 
 
-[0557B] {#pl.17.0557b}
+[557B] {#pl.17.557b}
 CAPUT IV.--
 Denique et nunc possent ὁμοούσιον sicuti et caetera verbo tenus nominare, si haberent quomodo illud ad aliam intelligentiam scaevo sensu perverterent: sed cum viderent se in hoc verbo concludi, nullam omnino mentionem hujus fieri voluerunt; ne aut profitendo hoc crederent, aut credentes professi viderentur: subtili ingenio excusantes, quod aut scriptum non esset, aut Deum in substantia dici non oportere, ne corporeus crederetur.
 
 
-[0557C] {#pl.17.0557c}
+[557C] {#pl.17.557c}
 Deus etenim, inquiunt, efficit ut sit substantia, non tamen ut ipse Deus in substantia deputetur; quippe, aiunt, cum omnis substantia contraria recipiat. Deus vero qui nihil diversum admittere potest, substantia dici non debet.
 Ignoscerem tibi si hoc simpliciter diceres, si rationem rei velles scire, si rudis ad hanc quaestionem accederes, si non ipse esses, qui semper vel de alia substantia, vel de nullis exstantibus Dei Filium asserebas: at cum idem ipse sis qui hinc saepe convictus, saepe confessus, saepe negasti, saepius aliter immutando damnatus es: qui etiam 15 nunc vi, ambitione et potentia exagitans, turbas omnia; quomodo putas me ignoscere tibi posse frequentius eadem retractanti? Sed ne videatur haec perversitas praejudicata magis quam examinata damnari, breviter tibi de hac oppositione respondeam.
 
 
-[0557D] {#pl.17.0557d}
+[557D] {#pl.17.557d}
 Prohibes itaque in Deo substantiam nominari, quasi omne quod substantia dicitur, res ipsa unius generis habeatur. An ignoras aliter coelestia, aliter terrena constare; sed et in ipsis coelestibus rebus atque mundanis magnam differentiam interesse? Aliter enim angeli, aliter singulae virtutes constitutionum suarum substantias acceperunt, sicuti Apostolus ait: Alia claritas solis, alia claritas lunae, alia claritas stellarum (I Cor. XV, 41) . Sic et in hoc mundo, ut diversa genera rerum, ita et diversa corpora animantium, et omnibus sui cujusque generis substantia, sicut Apostolus dicit: Non omnis caro eadem caro (Ibid., 39) .
 
 
-[0558A] {#pl.17.0558a}
+[558A] {#pl.17.558a}
 Si ergo ea quae a Deo facta sunt, diversas qualitates substantiarum suarum habent; tu putas in Deo talem esse substantiam, qualem habet aliquid horum quod factum est ut possit contraria recipere? Absit. Quae est enim substantia Dei? Ipsum quod Deus est, simplex, singulare, purum, nulla concretione permixtum, limpidum, bonum, perfectum, beatum, integrum, sanctum totum. An tu putas inane aliquid esse et vacuum, quod est Deus? Hoc enim dici blasphemia est, ut inane putetur, per quem cuncta constiterunt, qui omnia verbo edidit, ratione composuit, virtute perfecit, cujus nutu et imperio universa reguntur, cuncta deserviunt.
 
 
-[0558B] {#pl.17.0558b}
+[558B] {#pl.17.558b}
 Et bene de Deo legis scriptum: Ego sum, qui sum (Exod. III, 14) ; et: Qui est, misit me (Ibid.) . Et ipse salvator Dominus: Haec est, inquit, vita aeterna, ut cognoscant te solum verum Deum, et quem misisti Jesum Christum (Joan. XVII, 3) . Est ergo 16 in substantia essentia sua Deus, cujus cognitio vita aeterna est, qui et tantus est, quantus dici non potest. Qui tunc digne aestimatur, cum inaestimabilis dicitur, utique velis ac nolis.
 
 
-[0558C] {#pl.17.0558c}
+[558C] {#pl.17.558c}
 Ergo ipsum quod est, hoc est substantia ejus rei, quae esse defenditur; quod tamen jam dictum est, quantum et quale sit, nec mente concipi, nec sensu aestimari, nec animo definiri potest; dummodo constet esse, quod esse creditur; ut de eo ipso quod Deus est, inde sit Filius, ut verus sit Filius, et verus sit Pater in Filio, et Filius in Patre. Hoc erit ὁμοούσιος, id est, unius substantiae cum Patre, sicut ipse Dominus ait: Ego in Patre, et Pater in me (Joan. XIV, 10) ; et: Ego et Pater unum sumus (Ibid., X, 30) ; et: Ego de Patre exivi (Ib., XVI, 28) ; et: Qui me videt, videt et Patrem (Ib., XIV, 9) .
 Non immerito, quia Filius Dei de Deo Patre natus est; et ideo de unitate substantiae, et de majestate deitatis unum sunt, sicuti et Hieremias prophetavit: Quis stabit in substantia Domini, et videbit Verbum Domini (Hier. XXIII, 18) ? Et iterum: Si stetissent in substantia mea, et si audissent verba mea, avertissem eos ab studiis eorum pessimis (Ibid., 22) . Et apud Salomon: Substantia mea, dulcedo mea est (Sap. XVI, 21) .
 
 ### CAPUT V.--
 
 
-[0558D] {#pl.17.0558d}
+[558D] {#pl.17.558d}
 CAPUT V.--
 
 
-[0559A] {#pl.17.0559a}
+[559A] {#pl.17.559a}
 Cum ergo hanc unitatem substantiae in Patre et Filio non solum prophetica, sed et evangelica auctoritate 352 cognoscas; quomodo dicis in scripturis divinis ὁμοούσιον non inveniri, quasi aliud sit ὁμοούσιον quam quod dicit: Ego de Deo Patre exivi (Joan. XVI, 28) ; et: Ego et Pater unum sumus (Ibid., X, 30) : vel quod prophetae ex aperto substantiam Dei intimabant?
 Haec est autem nominis ratio, ut in Patre et Filio unitatem substantiae credas, licet rem ipsam, quae est inenarrabilis, definire non possis; ut sive lumen de lumine dicas, sive verbum de verbo, sive spiritum de spiritu, sive dominum de domino; quodcumque de eo dixeris, unius tamen essentiae Patrem et Filium credas: et de eo ipso quod Pater est, Filium intelligas. Nam si aliquam comparationem de rebus his quae videntur, in eo facias; ipsa dissimilitudine rerum non rationem ostendes, sed altercationem disputationum induces, 17 ut cujus voce descriptum est: Cui me comparabitis (Esai. XLVI, 5) ? Ac proinde Deus cui assimilari nihil potest, sufficiat credit, quod ipse sentitur, quem ipse credi se voluit, non indicari.
 
 
-[0559B] {#pl.17.0559b}
+[559B] {#pl.17.559b}
 Denique si de hoc ipso quod mecum profiteris, ad aliquam similitudinem velis in Deo conferre, nescio an quod comparaveris, possis expressius definire: ut puta cum dicis lumen ex lumine, si ad explanandum illud scrupulosa narratione cogaris, quaero quomodo lumen ex lumine credas? Utrum quasi lucernam ex lucerna, vel quasi solem ex sole; ut aut duas lucernas, aut duos soles, quasi duos deos sub hoc exemplo inducas? Aut splendorem luminis ejusdem lucernae, vel claritatem solis de eodem sole fulgentem, lumen de lumine consignes, ut in matricem luminis Patris figuram assimiles, Filium vero in splendorem claritatis ostendas; quod de eo Propheta dixerit: Apud te est fons vitae, et in lumine tuo videbimus lumen (Ps. XXXV, 10) ; vel Salomon, cum dicit: Candor est lucis aeternae, et speculum sine macula Dei majestatis, et imago bonitatis illius (Sap. VII, 26) ; vel Apostolus hic praedicaverit Salvatorem nostrum imaginem esse invisibilis Dei, eo quod imago 18 solis lux sua sit, quae de eodem sole procedit (Coloss. I, 15) .
 
 
-[0559C] {#pl.17.0559c}
+[559C] {#pl.17.559c}
 Sed quanta ad haec responderi possunt, quae lites generant, quod Apostolus prohibet (II Tim. II, 24) , longum est dicere: quippe cum constet lumen illud quod Deus est, aestimari, comprehendi et definiri non posse: nec vere aliquid ex his, quae in hoc mundo sunt, majestati divinae comparari; quia nihil de omnibus istis, quae videntur aut dicuntur, secundum id quod Deus est, condigna similitudine aestimari potest, quippe cum ipsis intellectibus et sensibus major sit.
 
 
-[0559D] {#pl.17.0559d}
+[559D] {#pl.17.559d}
 Ideo praemonuit ut divinitatem substantiae crederes, et verum Filium de vero Patre cognosceres: de qualitate autem rei requirere non deberes; quia quale aut quantum sit, scire non possis. Hoc enim prophetae, hoc apostoli praedicarunt.
 
 ### CAPUT VI.--
 
 
-[0560A] {#pl.17.0560a}
+[560A] {#pl.17.560a}
 CAPUT VI.--
 Denique pro captu, pro viribus, pro fide nostra intueamur Deus quid sit, et videamus an ei aliquid possit comparari. Certe hic est, de quo et cum dicitur, non potest dici: cum aestimatur, non potest aestimari: cum comparatur, non potest comparari: cum definitur, ipsa sua definitione crescit. Qui coelum manu sua operit, pugno omnem ambitum mundi claudit. Quem totum omnia nesciunt, et metuendo sciunt. Cujus nomini et virtuti famulatur hic orbis, et ipsa elementorum sibi succedentium momentanea vicissitudo testatur. Vide ergo si potest aliquid esse, cui possit Pater comparari et Filius; quia talis est Filius, qualis et Pater; non enim ipse se unum cum Patre diceret, nisi talem se, qualis est Pater, sciret.
 
 
-[0560B] {#pl.17.0560b}
+[560B] {#pl.17.560b}
 Ratio quaedam est, quae apud Graecos λόγος nuncupatur, quae inter Patrem et Filium personas vel vocabula distinguit; quia et ipse Filius ratio dicitur. Quae tamen ratio multis nominibus appellatur: modo verbum, modo virtus, modo sapientia, modo dextera, modo brachium, modo margarita, modo thesaurus, modo retia, modo aratrum, modo fons, modo petra, modo lapis angularis, modo agnus, modo homo, modo vitulus, modo aquila, modo leo, modo via, modo veritas, modo vita. Et ita cum sit Deus omnia in omnibus, ut per haec vocabula divinarum dispositionum mysteria cognoscantur, non ut ipsa majestas Filii Dei proprie definita monstretur.
 
 
-[0560C] {#pl.17.0560c}
+[560C] {#pl.17.560c}
 Quid est enim Filius de eo quod Pater est? Alius idem. Nam 19 et ob hoc Verbum nuncupatur, quia ex proprio 353 divino ore processit, et nihil Pater sine eo aut jussit, aut fecit. Virtus dicitur, quia vere de Deo et semper cum Deo est, et omnis potestas Patris in ipso consistit. Sapientia appellatur, quia de corde Patris adveniens, arcana coelestia credentibus reseravit. Dextera nuncupatur, quia per eum omnia opera divina perfecta sunt. Brachium dicitur, quia ab ipso omnia continentur. Margarita appellatur, ut nihil illo pretiosius habeatur. Thesaurus dicitur, ut in ipso omnes opes et divitiae regnorum coelestium conditae agnoscantur. Retia dicitur, quia per ipsum, et in ipso de mari saeculi diversa gentium multitudo sicut piscium per aquam baptismatis in Ecclesia congregatur, ubi bonorum malorumque discrimen agnoscitur. Aratrum nuncupatur, quia signo crucis suae dura pectora subjiciuntur, 20 ut necessario semini ipsa praeparentur. Fons aquae vivae appellatur, quia ex eo sitientia corda coelestis aquae gratia irrigentur. Petra dicitur, quia credentibus fortitudinem, incredulis duritiam praestat. Lapis angularis dicitur, quia utrosque parietes novi et veteris Testamenti unus et mediator in semetipso continens copulavit. Agnus dicitur, ut innocentia Christi et passio demonstretur. Homo dicitur, quia secundum carnem propter nos homines nasci dignatus est. Vitulus dicitur, quia propter nostram salutem pati sustinuit. Aquila dicitur, quia post venerabilem resurrectionem, 21 ut rex alitum ad Patris pervolat sedem, Leo dictus est, quia ipse est rex regum, qui mortem ac zabulum virtutis suae potestate comminuit. Via est, quia per ipsum ascensus est. Veritas, quia mendacium nescit. Vita est, quia ipse universa vivificat.
 
 
-[0561A] {#pl.17.0561a}
+[561A] {#pl.17.561a}
 Vides ergo per haec vocabula significationes et dispositionum et operum divinorum praeostensas; non tamen ipsum Deum proprie definitum? Est ergo Pater Deus immensus, aeternus, incomprehensibilis, inaestimabilis. Est et Filius ejus Deus et Dominus noster, tantus, quantus est et Pater: sed non aliunde quam de Patre: quia ego, inquit, de Patre exivi (Joan. XVI, 28) , hoc est, lumen de lumine.
 
 ### CAPUT VII.--
 
 
-[0561B] {#pl.17.0561b}
+[561B] {#pl.17.561b}
 CAPUT VII.--
 Sed ne ex eo occasionem aliquam haereticus capiat, cum duo nomina, vel duas personas, id est, Patris et Filii statuo, quasi duos deos dicam, ut illi duos ex diversitate confingunt: nos autem Patrem et Filium ita nominamus, ut unum Deum in his personis et nominibus consignemus. Viderint philosophi, viderint haeretici discipuli eorum, qui potestatum diversitate variantur: Nobis tamen unus Deus est Pater, ut Apostolus dixit, ex quo omnia, et nos ex ipso: et unus Dominus Jesus Christus, Deus Dei Filius, per quem omnia, et nos per ipsum (I Cor. VIII, 6) .
 
 
-[0561C] {#pl.17.0561c}
+[561C] {#pl.17.561c}
 Nam per duo quid aliud intelligitur, quam duorum per partes divisa substantia, 22 et cum nominibus ipsis dissociata natura agendi ac jubendi tam voluntas, quam imperia divisa? Porro Pater ac Filius etsi duae personae creduntur, ratione tamen et substantia unum sunt. Nam inaequalium societas melioris offensa es, et in injuriam ejus, qui verus Deus est, non verus alius comparatur. Cum autem ego Patrem et Filium statuo, unitatem generis assigno: et si illam in personis divido; discretiones tamen personarum rursus eadem nomina in unitatem sui naturali legis foedere consignant.
 Unde et tantus est Filius, quantus videbitur Pater, totus de toto, integer de integro, perfectus de perfecta consummataque virtute, sicut Apostolus dicit: In quo omnis plenitudo divinitatis corporaliter habitat (Coloss. II, 9) . Nam 23 et Hieremias receptissimus prophetarum, hanc unitatem divinitatis in Patre et Filio sciens ait: Hic est Deus noster, et non deputabitur alius absque illo: qui invenit omnem viam prudentiae, et dedit eam Jacob puero suo, et Israel dilecto suo. Post haec in terris visus est, et cum hominibus conversatus est (Baruc. III, 36, et seq.) . Et Esaias hoc ipsum praedicat dicens: Haec dicit Dominus Deus: fatigata est Aegyptus, et negotiatio Aethiopum, et Sabain, viri excelsi ad te transient, tui erunt servi, et post te ambulabunt vincti compedibus, et te deprecabuntur; quoniam in te Deus est, et non est alius Deus praeter te: tu es enim Deus (Esai. XLV, 14) .
 
 
-[0562A] {#pl.17.0562a}
+[562A] {#pl.17.562a}
 354 Quod ne putes me eo supercilio dixisse, quo Sabellius fertur, qui ipsum Patrem, ipsum Filium profitetur, non ita nos totum in unam sententiam cogimus, ut aliorum haereticorum fraude capiamur. Sed quia in ipso nomine personarum auctoritas indiscreta cognoscitur, et Filius non genere, sed personaliter a Patre nominatur; proinde totum Patri ascribimus, quod est Filius: et totum Filio, quod Pater est. Nihil non videbitur Patris, quod judicabitur Filii: nec Filii, quod defenditur Patris; quia unitas majestatis non sinit deos plurali vocabulo appellari: quippe cum constet Patrem et Filium unius esse substantiae, unde uterque unus Deus est dictus.
 
 
-[0562B] {#pl.17.0562b}
+[562B] {#pl.17.562b}
 Illud ante cuncta metuentes, 24 quia nisi Pater et Filius unum non sint, in invidiam recurrat auctoris interpolata nativitas; hoc enim placuit haereticis, ut Deus ille omnipotens, invisibilis, immensus degeneraret in Filio, 25 non modo potestate, sed conditione mutata, quasi non potuerit Pater de semetipso talem habere, qualis et ipse est. Proinde nos verum Filium de vero Patre, qui semper fuit, et est unius substantiae cum Patre, defendimus. Et hoc est, quod Graeci ὁμοούσιον appellant, id est, cum uno aliud ipsum; 26 ut personae audientia nominatim fierent, et non ut substantiam vocabula separarent.
 
 ### CAPUT VIII.--
 
 
-[0562C] {#pl.17.0562c}
+[562C] {#pl.17.562c}
 CAPUT VIII.--
 Sed ut omne mysterium haeresis Arianae traducam, cur nolint Filium de Patris substantia credi, breviter intimabo. Aiunt enim: Cum sit Deus Pater omnipotens, invisibilis, inconvertibilis, immutabilis, perfectus, semper idem, aeternus: Filius vero visibilis, quia saepe patribus visus est; et convertibilis atque mutabilis, quia in variis figuris quibusque sese monstravit: qui si de Patris, inquiunt, esset substantia, numquam fieri posset, ut ante carnis assumptionem aut visibilis aut mutabilis cerneretur; quin potius in aequalitate qua Pater est, permansisset, ex cujus substantia erat; quia quod de Patre est, nec videri, nec mutari, nec converti posse credendum est.
 
 
-[0562D] {#pl.17.0562d}
+[562D] {#pl.17.562d}
 Accedit ad causam, quia cum illapsus est in Mariam, cum Virginis uterum opplevit, aliud utique ex illa, quam quod venerat, natum est. Unde jam, inquiunt, corrupta substantia 27 statum vertit, ordinem perdit, continuo immutatione ipsa formandus de Deo in hominem, de spiritu in carnem. Et utique translatio omnis interemptio est pristini. Ac per hoc aiunt: Si Filius de Patris substantia esset, jam et Patrem minorem videri substantiae suae vel traditione, vel fine: et proinde Filium ex alia substantia credere maluerunt, quod converti, et mutari, et videri possit; quia hoc de Patris substantia credi non liceat.
 
 
-[0563A] {#pl.17.0563a}
+[563A] {#pl.17.563a}
 Haec est causa erroris, haec origo haeresis Arianae; dum non intelligunt virtutem Dei, neque tanti sacramenti dispositionem agnoscunt, ut Deum humanis conditionibus comparent. 28 Quibus primo respondendum in loco Filium Dei non ita visum, ut Deus erat, sed ut homo capere poterat de Deo; deinde variis figuris non mutabilem et convertibilem ipsum esse, sed hoc esse potentiae Dei, ut cum se singulis, prout vult, revelare dignatur, habitum mutet, non substantiam vertat: nec proprietatem qualitatis amittat, sed juxta meritum videntis temperamentum majestatis adhibeat; ipse tamen idem, ut semper est, in substantiae suae proprietate permaneat, sicut scriptum est: Mutabis eos et mutabuntur: tu autem idem ipse es, et anni tui non deficient (Psal. CI, 28) .
 
 
-[0563B] {#pl.17.0563b}
+[563B] {#pl.17.563b}
 Nam etsi multa sunt ex his, quae in hoc mundo videntur, quae ex alio convertantur in aliud, ut desinant esse quod erant, et hoc sint quod retro non fuerant; ut limus cum in hominem figuratur, limus esse jam desinit: aut pisces, aut aves cum de aqua procedunt, ex eo jam non aqua, quia aliud: ut lutum figuli cum solidatur in testam: ut lapis, cum dissolvitur decoctus in calcem: ut arena cum mutatur in vitrum, et caetera, quae longum est recensere. Sed multum interest, stulte haeretice, inter ea quae factasunt, et eum qui omnia, quemadmodum voluit, fecit. Quae facta sunt, ascriptae conditioni deserviunt: qui vero fecit, 355 suae voluntatis et proprii juris est. Neque potest in aliud, quam quod est, aliquo cogente, mutari: sed prout vult, et cui vult, se demonstrat. Nam si Angeli in figura hominum saepe sunt visi, et tamen aliud non sunt, quam quod se esse norunt, neque substantiam mutant, cum formam humani corporis sumunt; quanto magis ipse Dominus noster qui omnia fecit, qui ipsis Angelis ut hoc possent, sua institutione concessit!
 
 
-[0563D] {#pl.17.0563d}
+[563D] {#pl.17.563d}
 Huc accedit quod sic Filium Dei, ut jam dictum est, visum a Patribus approbamus, ut non totum in illo, quod Deus est, videretur: sed dispositiones rerum futurarum, quae suis quibusque temporibus complendae erant, in illo per imaginem cernerentur. Nam quis Filium Dei videre potuit, antequam conspicabilem materiam, sicut ei placuit, assumpsit, vel ipsum hominem induere dignatus est?
 
 
-[0564A] {#pl.17.0564a}
+[564A] {#pl.17.564a}
 Qui etsi Abrahae visus est (Gen. XVIII, 1) , sed in forma humani corporis visus est, quo scilicet postremis temporibus in homine venturus esse ostenderetur.
 Jacob etiam alibi in angelo (Gen. XXVIII, 13) , alibi aeque videtur in homine. Qui ideo se in angelo demonstravit, ut nuntium se magni consilii indicaret: in homine vero, cum quo et colluctatus fuisse describitur; ut imaginem futurae colluctationis, quam cum Israel habiturus erat, cum secundum hominem advenisset, praecipue indicaret. Sed ut Dominum crederet, cum quo tanto certamine sub figura hominis luctabatur, Israel, id est, homo videns Deum, nomen accepit (Gen. XXXII, 24) . Vidi, inquit, Deum facie ad faciem, et salva facta est anima mea (Ibid., 30) . Et utique figuram hominis viderat, quam Deus Dei Filius induerat.
 
 
-[0564B] {#pl.17.0564b}
+[564B] {#pl.17.564b}
 Moysi in rubo in flamma ignis apparuit (Exod. III, 2) , ut lumen credentibus, incredulis judicium demonstraret; quia Christus credentibus salus est, non credentibus poena, ut Apostolus ait: Aliis odor vitae in vitam, aliis odor mortis in mortem (II Cor. II, 16) .
 Populum Israel in columna nubis per diem, et per noctem in columna ignis quasi dux itineris praecedebat (Exod. XIII, 21) ; ut baptismi gratiam per nubem, et donum sancti Spiritus per ignem ostenderet; quia apostolus Paulus in nube Patres baptizatos scribit (I Cor. X, 2) , et Spiritum sicut ignem esse apostolorum Acta declarant (Act. II, 3) .
 
 
-[0564C] {#pl.17.0564c}
+[564C] {#pl.17.564c}
 Vides ergo per omnia, haeretice, characteres divinarum Scripturarum in honorem Dei Patribus praeostensos; non tamen ipsum Deum, ut est proprie revelatum. Denique cum Moyses oraret ut faciem Dei pure videret, quid ad illum continuo Deus? Non poteris, inquit, videre faciem meam; non enim videbit homo faciem meam, et vivet (Exod. XXXIII, 20) . Hoc ipso quod negatur aspectus, claritas assignatur, quae scilicet tanta est, quanta credenda est, quae invisibilis indicatur. Cum ergo Moyses qui et situm coeli, et ordines mundi, et elementorum vices, totius denique orbis ornamenta digesserit, indicarit, expresserit; cui ipse Dominus testimonium perhibuit dicens: Nemo erit ex prophetis ut servus meus Moyses, cui facie ad faciem, ore ad os locutus sum (Num. XII, 7, 8) ; Deum tamen pure videre non potuit. Merito quidem prophetia omni dignus, sed non usque adeo ut intueri Deum valeret, qua homo tantummodo esset.
 
 
-[0564D] {#pl.17.0564d}
+[564D] {#pl.17.564d}
 Et utique haec omnia Filii verba defendimus, quem in monte Sina cum Moyse locutum esse scimus (Exod. XXXI, 18) , qui agendis explicandisque rebus a Patre advenerat; quia omnia a principio per ipsum et ordinari, et explicari, et manere convenerat, ut habendi Filii haec praecipua ratio constaret. Et tamen sic visus accipitur, ut alicujus conspicabilis, ut dixi, materiae dispositione assumpta videretur, salva scilicet invisibilitate ejus, quam a conspectu omnium majestas interfusa seposuit. Non enim sic humanis aspectibus revelatus est, ut tota in illo deitas appareret: sed ad vicem speculi cum conceptos intra lucem suam vultus quasi ad plenam effigiem hominis includit; 29 ita majestatis ejus praeeunte fulgore, intra id visum est, quod imaginem veritatis, non ipsum Deum proprie demonstraret.
 
 
-[0565A] {#pl.17.0565a}
+[565A] {#pl.17.565a}
 Sic et cum hominem induere dignatus est, non labem aeternitati intulit; ut spiritum in carnem mutaret, sed ut suscepto homini immortalitatem atque aeternitatem coelestis vitae praestaret. Nam etsi Apostolus semetipsum exinanisse dicit: formam servi suscipiendo, non utique sic exinanitum accipimus, ut aliud, quam quod fuerat, 30 idem Spiritus fieret: 356 sed ut seposito interim majestatis suae honore, humanum corpus indueret, quo suscepto, salus gentium fieret. Ut enim sol cum nube tegitur, claritas ejus comprimitur, non caecatur; et lumen illud, quod toto orbe diffusum claro splendore cuncta perfundit, parvo admodum obstaculo nubis includitur, non auferitur: sic et homo ille quem Dominus Jesus, Salvatorque noster, id est, Deus Deique Filius induit; 31 Deum tamen in illo non intercepit, sed abscondit.
 
 
-[0565B] {#pl.17.0565b}
+[565B] {#pl.17.565b}
 Denique cum in monte se paululum extra ipsum hominem extulisset, fulgore luminis ejus pene obcaecati apostoli in terram quippe homines ceciderunt (Matth. XVII, 6) , periclitati vitam, nisi eis Dominus compresso rursum majestatis suae honore ut misericors subvenisset, secundum illam sententiam: Nemo vidit Deum, et vixit (Exod. XXXIII, 2) . Ut ergo claritas solis, 32 cum non usque ad nostros emicat visus, sibi salva est; quia quod non videtur, infirmitatis est nostrae, quorum oculos nubium texit obscuritas: 33 ita probat se non suo detrimento proprii latuisse fulgoris; sed carnis, ut dixi, beneficio, cujus causa Filius Dei filius hominis esse sustinuit.
 
 
-[0565C] {#pl.17.0565c}
+[565C] {#pl.17.565c}
 Nempe enim de Spiritu Dei Virgo concepit, et quod concepit, hoc peperit, id est, Deum homini suo, ut jam dixi, sociatum, sicut ipse dixit: Quod nascitur de carne, caro est: et quod nascitur de spiritu, spiritus est (Joan. III, 6) ; quia Deus spiritus est, et de Deo natus est. Sicut et Angelus ad Mariam Virginem dixit: Spiritus Dei veniet in te, et virtus Altissimi obumbrabit te. Propterea quod nascetur ex te sanctum, vocabitur Filius Dei (Luc. I, 35) .
 
 
-[0565D] {#pl.17.0565d}
+[565D] {#pl.17.565d}
 Vides ergo ipsum Spiritum, id est, Filium Dei venisse ad Virginem; et inde Dei et hominis Filium processisse: nec tamen ipso indumento carnis Dei Filium esse mutatum; sed eumdem ipsum esse in homine, qui fuerat ante mundum cum Patre; per quem facta sunt omnia, et sine quo factum est nihil, sicut Evangelista ait: Mundus per ipsum factus est, et mundus eum non cognovit (Joan. I, 10) .
 
 
-[0566A] {#pl.17.0566a}
+[566A] {#pl.17.566a}
 Caeterum amentis est credere ab eo posse liberari, qui ut liberaret, amissus est; ut nasceretur, oppressus est: ut immortalitatem reciperet, transivit ad mortem. Sed absit, haeretice, ut sensus tuae iniquitatis a catholicis admittatur; nos enim credimus immutabilem et inconvertibilem, Verbum et spiritum, id est, Filium Dei; qui cum hominem induit, non statum vertit, non ordinem perdidit, non substantiam immutavit: sed illuvias ejusdem corporis aeterno claritatis suae lumine illustravit; ut ad nos per tramitem corporis ejus lux Sancti Spiritus, et aeternae vitae gratia redundaret.
 
 
-[0566B] {#pl.17.0566b}
+[566B] {#pl.17.566b}
 Quem etsi passum credimus et sepultum, sed homo ille passus est, quem Filius Dei suscepit, quem induit, quem portavit. Sed quia totum ad auctorem referebatur, quidquid homo ille patiebatur; ideo mors et passio Domini judicatur; nam constat immortale esse, quod Dei est: hominis, quod caducum.
 Tertia quoque die resurrexit non Deus in hominem, sed homo potius in Deum.
 Ascendit in coelos, obtulit Patri suo hominem illum gratissimum munus, consedit ad dexteram Patris, secundum quod scriptum est: Dixit Dominus Domino meo: Sede ad dexteram meam (Psal. CIX, 1) .
 
 
-[0566C] {#pl.17.0566c}
+[566C] {#pl.17.566c}
 Misit nobis Spiritum sanctum de propria sua, et ipsa una substantia sua, protectorem, sanctificatorem, et deductorem in vitam aeternam, sicut scriptum est ex voce Dei: Effundam de Spiritu meo super servos meos, et ancillas meas (Joel II, 29) . Et iterum: Spiritus ex me prodibit (Esai. LVII, 16) . Et ipse Dominus Salvatorque noster: De meo, inquit, accipiet (Joan. XVI, 15) ; ex eo utique quod est Filius, quia et Filius de eo quod Pater est.
 Exinde praefinito tempore venturus, vivos mortuosque judicaturus; ut reddat credentibus praemia, non credentibus vero supplicia.
 Cujus regnum aeternum, immortale; nec initium habet, nec terminum: cui est honor et gloria in saecula saeculorum.
@@ -323,10 +322,10 @@ Cujus regnum aeternum, immortale; nec initium habet, nec terminum: cui est honor
 ### CONCLUSIO.--
 
 
-[0566D] {#pl.17.0566d}
+[566D] {#pl.17.566d}
 CONCLUSIO.--
 Haec qui legis, per Deum obsecro, ne simplicitatem sensus in ambiguum torqueas, aut alias quam dicta sunt, trahas; quia nos Patrem verum Patrem confitemur, et Filium Dei verum Filium Dei, et Spiritum sanctum vere Spiritum sanctum credimus: tres personas unius substantiae, et unius divinitatis confitentes. Sabelli autem, et Photini, nec non Arii sectam, et si qua alia sunt, quae contra regulam veritatis veniunt, condemnamus. Nicaenae autem synodi tractatum omni animi nisu ex tota fide servantes, amplectimur; hunc enim tractatum scimus contra omnes haereses invicta veritate oppositum.
 
 
-[17] {#pl.17.17}
+[17] {#pl.17.17.2}
 Mss. Laet. et Tell., ego suscipio, nec aut opinione, etc. melius omnes edit. ut in textu. Tell. cod. et Amerb., quae vera ratio existit. Vigiliana edit., Spiritu sancto inundati. Elogium aliquando idem significat, ac formula quaedam condemnationis. Ita edit. Rom. et Chifflet.; vet. autem ac mss., vocabulo similem gestori suo posuerunt. Laet cod., vocabula unius deitatis majestatem monstraret. Mss. Tell. et Laet. nec non vet. et edit. quae initio; et infra, sed cum initio: Rom. et Vigil., sed cum initium. Vigil. edit., ut dum conditorem de conditis . . . . . timeamus. Tell. cod. et Vigil. edit., quamquam non immutaveris dictum. Haud recto sensu. Gill. et Rom. edit., facturam dici voluisse. Perperam. Teller., in Scripturis dominicis. Vigil. edit., de vero Patre natus, non factus est. Omnes exarati atque editi cod. Ambrosii nomen praeferentes, non sentis, ut quia scriptum est de Patre: Deus lux est quae illuminat omnem hominem . . . . id est, Christus in coelo; et tenebrae . . . . Hi scilicet homines . . . non agnoverunt: sed ipse, etc. Nos vero locum ex edit. Vigil. restituimus. Hunc etiam locum nobis edit. Vigil. restituit, cum haberetur in mss. et edit. Ambrosianis in haec verba, animas simplicium, dicunt his quia in carne non resurgant . . . . , dicent tibi: Utique ille erit, etc. inepto sensu. Ambr. edit. cum. ms. Tell., nunc in ambitione exagitans: Vigil. edit. cum Laet. cod., vi, ambitione, sed sola edit. Vig. addit, et potentia. Ita omnes edit. et cod. Laet.; at Vigil. edit. resecuit, essentia sua, pro quibus Tell. cod. substituit, sententia sua Verum recepta lectio non est mutanda; idem ea significat, ac si scribatur, in ordine substantiae per essentiam suam. Vigil. edit. sola, Et quia ex voce Dei scriptum est. Vox solis in edit. desideratur, quam e cod. Tell. restituimus integritati sensus non inutilem. Ambr. edit., Nam et hoc Verbum: melius Vigil. et codex Tell. Nam et ob hoc, id est, ob hanc rem, etc. Edit. Amb., ut necessariora in ipsa; codex Tell., ut necessaria in ipsa: optime Vigil. ut in textu. Ita codex Tell. et edit. Vigil.: Amb. vero, ut rex altam ad Patris, etc. Ambr. edit. cum cod, Tel. et Laet., et cum omnibus ipsi dissociata; Vigil. concinnius, ut in textu. Rom. edit. sola, Nam et Baruc. Sed et hunc Hieremiae nomine etiam ab Ambrosio citari jam ante non semel advertere licuit. Vet. edit., quod ubi Pater; Vigil., ne si Pater; mss., quia nisi Pater. At seq. membro ubi vet. edit. ac mss., invidia recurrat, multo melius Vigil., in invidiam recurrat. Ita edit. Vigil. cum in aliis ac mss. habeatur: Non modo potest esse de conditione; nullo sensu. Vet. edit., ut personae audientis nominatim; Vigil. et mss., ut personae audientia nominum; mss. nominatim. Quod autem ad dictionem ὁμοούσιον auctor explicat cum uno aliud ipsum; hoc Ambrosius paulo fusius exhibet lib. III de Fide cap. 15, num. 126, quem locum a Basilio desumptum videri annotavimus. Ambr. edit. et cod. Laet. statim vertit ordinem, perdit continuo immutationem, ipsa formando; Tell . . . mutationem ipsam formando; secunda manu, ipsa formandi: aptius edit. Vigil. ut in contextu. Tell. cod. et Vigil. edit. Quibus primi in loco respondendum est Filium, etc. Vet. edit. et ms. Tell., ita majestas ejus . . . intra id visum esset: magis concinne Vigil. edit. cum Laet. ms., ita majestatis ejus . . . intra id visum est, hoc est, sub his conditionibus visio conceditur. Gill. et Rom. edit., idem Christus fieret; aliae ac mss., idem spiritus fieret. Minime male; supra enim scriptum legimus, ut spiritum in carnem mutaret. Vigil. edit., divinitatem in illo, etc. Ambr. edit. ac mss., cum usque ad nostros: Vigil. edit. negationem adjicit, quam quidem illic necessario sensus exigit. Vigil. edit., ita et majestas illa divina, quae, ut dixi, corpus induerat, probat se non suo, etc.

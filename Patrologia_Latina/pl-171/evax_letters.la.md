@@ -1,17 +1,17 @@
 ---
-id: pl.171.4619
-sigla: pl.171.letters
+id: pl.171.4619.la
+work: pl.171.4619
 title: "Letters"
-work: "Letters"
 creator: "Evax"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 171"
+authority-type: father
+edition: "PL 171"
 columns: "171–1778C"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4619.xml)"
 status: current
-anchors: "sigla.reference — {#pl.171.colN}"
+anchors: "migne-column — {#pl.171.colN}"
 ---
 
 # Letters
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.171.colN}"
 **Author**: Evax  
 **Series**: PL 171  
 **Columns**: 171–1778C  
-
 [171] {#pl.171.171}
 Epistolae
 EPISTOLAE.

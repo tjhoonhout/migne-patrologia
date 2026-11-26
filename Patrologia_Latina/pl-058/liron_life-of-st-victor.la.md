@@ -1,112 +1,111 @@
 ---
-id: pl.058.6411
-sigla: pl.58.life-of-st-victor
+id: pl.058.6411.la
+work: pl.058.6411
 title: "Life of St. Victor"
-work: "Life of St. Victor"
 creator: "Liron"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 58"
-columns: "58–0177B"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 58"
+columns: "58–177B"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6411.xml)"
 status: current
-anchors: "sigla.reference — {#pl.58.colN}"
+anchors: "migne-column — {#pl.58.colN}"
 ---
 
 # Life of St. Victor
 
 **Author**: Liron  
 **Series**: PL 58  
-**Columns**: 58–0177B  
-
+**Columns**: 58–177B  
 [58] {#pl.58.58}
 Vita S. Victoris
 VIE DE VICTOR, ÉVÊQUE DE VITE EN AFRIQUE, HISTORIEN ECCLÉSIASTIQUE.
 Victor était Africain (Liv. V, n. 1) , mais nous ne savons pas en quelle ville ni en quelle province il a pris naissance. Quelques-uns ont cru pouvoir inférer d' un endroit de son Histoire qu' il était de Péradamie, ville de la Byzacène. Ils n' ont pourtant pas osé insister sur l' expression de Victor. En effet on pourrait dire par la même raison, qu' il était de Tamalluma dans la même province (Liv. I, n. 1) , et même de Carthage (Liv. I, n. 14) , puisqu' il appelle notre Armogaste ce saint confesseur qui vivait à Carthage dans la maison de Théodoric, fils du roi Genseric, et qui y mourut.
 
 
-[0169B] {#pl.58.0169b}
+[169B] {#pl.58.169b}
 Ce qu' il y a donc de probable est que Victor est né dans une ville qui avait le titre de cité, dont saint Papinien était évêque l' an 430, dans le temps que les Vandales mirent le siége devant la ville d' Hippone (Liv. I, n. 3) . Ce fut pour lors, dit Victor, que le vénérable Papinien, évêque de notre cité, eut tout le corps brûlé avec des lames de fer toutes rouges. Si le concile de Thélepte ou de Telle n' est point supposé, on y voit que Papinien était évêque dans la province Byzacène l' an 418 (Conc. tom. II, col. 157) . Ainsi il est apparemment le même que celui dont parle Victor. Quand il dit donc que Papinien était évêque de sa ville ou de sa cité, nous l' entendons de la ville de sa naissance, et non de celle dont il était évêque. Ce n' est pas que Victor ne fût peut-être déjà évêque lorsqu' il écrivait ceci; mais Vite, dont il a été évêque, n' étant pas une cité, puisqu' il n' en est parlé dans aucun monument, et que les manuscrits de Victor l' appellent un canton ou un petit pays (Ruin. praef. § 4 et 5) , il est nécessaire, et nous nous croyons obligés d' entendre cette expression de la ville où il avait pris naissance, plutôt que de celle qu' il gouvernait en qualité d' évêque.
 
 
-[0169D] {#pl.58.0169d}
+[169D] {#pl.58.169d}
 Victor décrit si particulièrement tout ce qui s' est passé de mémorable à Carthage depuis que Genseric, roi des Vandales, se fut emparé de cette grande ville, l' an 439 (Hist. persec. V and., passim) , il marque et nomme si exactement tous les lieux où les actions se sont passées dans la ville et aux environs; on l' y trouve si souvent pendant le règne de Huneric; il y connaissait un si grand nombre de personnes; enfin il entre dans un si grand détail de tout ce qui est arrivé dans l' Eglise de Carthage, qu' il n' y a point lieu de douter qu' il n' y ait passé la plus grande partie de sa vie.
 
 
-[0170B] {#pl.58.0170b}
+[170B] {#pl.58.170b}
 Nous croyons qu' il fut prêtre de cette célèbre Eglise, dont le clergé était composé de 500 personnes, ou même davantage. Il apprit l' histoire admirable des saints martyrs Martinien, Saturien, de leurs deux frères, et de l' illustre vierge Maxime, de la bouche de celui-là même qui les avait gardés en prison, et du B. Fauste, évêque de Buronitie. Maxime vivait encore l' an 487, apparemment dans la province proconsulaire, où elle gouvernait un grand nombre de vierges, et Victor la connaissait très-bien (Liv. II, n. 9; liv. V, n. 9; liv. I, n. 10; liv. I, n. 11; liv. I, n. 4) .
 Genseric, ayant renouvelé la persécution, envoya un certain Proculus dans la province proconsulaire, pour contraindre les évêques à lui livrer les vaisseaux sacrés et les livres des Eglises (Liv. I, n. 12) . Ce fut dans ce temps-là que S. Valérien, évêque d' Abbenza, s' étant opposé généreusement à cette profanation, fut chassé hors de la ville, avec défense à toutes sortes de personnes de lui donner retraite ni dans leurs maisons, ni dans leurs champs; de sorte que ce vénérable vieillard, âgé de plus de quatre-vingts ans, demeura longtemps dans le grand chemin, dépouillé de tout, exposé à toutes les injures des saisons. Victor dit qu' il eut le bonheur de le saluer dans ce cruel exil. Il parle de cette action avec un grand sentiment de piété et d' humilité. Cela arriva, comme nous croyons, après la mort de S. Deogratias, évêque de Carthage, qui mourut l' an 457 (Liv. I, n. 8) .
 
 
-[0170D] {#pl.58.0170d}
+[170D] {#pl.58.170d}
 Victor avait aussi connu particulièrement les illustres confesseurs Armogaste, Archinime et Satur, qui demeuraient à Carthage, où ils confessèrent la foi catholique, et résistèrent avec une force admirable aux promesses et aux cruautés du roi Genseric et de ses enfants, Huneric et Théodoric (Liv. I n. 14, 15, 16) ; on ne saurait lire ce qu' en écrit Victor qu' on ne se sente obligé de reconnaître qu' il vivait à Carthage dès le temps de Genseric.
 Ce prince étant mort l' an 477, après avoir régné trente-sept ans et trois mois en Afrique depuis la prise de Carthage, Huneric, son fils aîné, lui succéda. Ce prince, si fameux par ses cruautés détestables, se comporta d' abord avec assez de douceur et de modération envers les catholiques (Liv. II, n. 1) , jusque-là qu' il souffrit qu' ils s' assemblassent publiquement dans les églises, ce que Genseric avait défendu. Il permit même, à la prière de Placidie, sa belle-soeur, veuve d' Olybre et de l' empereur Zénon, que PEglise de Carthage, qui n' avait point eu d' évêque depuis vingt-quatre ans, en élût un librement et le fit ordonner. Mais Huneric, sous cette apparencé d' humanité, commenca à faire connaitre aux catholiques ce qu' il méditait contre eux. Il envoya à l' Eglise de Carthage Alexandre, ambassadeur de Zénon, afin que le peuple choísît en sa présence un évêque qui fût digne de ce rang; mais il le fit accompagner de son secrétaire nommé Vitarit, qui portait un édit pour être lu publiquement. Le roi déclarait par cet édit qu' il permettait que l' église de Carthage se fit ordonner quel évêque elle voudrait, mais à condition que les évêques ariens qui étaient à Constantinople et dans les provinces de l' Orient auraient la liberté dans leurs églises, sur un ordre de Zénon, de prêcher et d' instruire le peuple en quelles langues ils voudraient et de suivre la loi chrétienné (c' est-à-dire les dogmes des ariens); que si cela ne s' exéculait pas à leur égard, l' évêque qui serait ordonné à Carthage, et ses cleres, et les autres évêques avec leurs eleres qui étaient dans toutes les provinces d' Afrique seraient envoyés chez les Maures.
 
 
-[0171B] {#pl.58.0171b}
+[171B] {#pl.58.171b}
 Cet édit ayant été lu le 18 de juin, ou, selon quelques éditions, le 19 de mai l' an 481, à toute l' Eglise assemblée, Victor qui était aussi présent, commenca à gémir et à se plaindre, parce qu' il paraissait que l' on cherchait des prêtextes pour persécuter et accabler lés catholiques; c' est pourquoi ce généreux ministre de Jésus-Christ déclara publiquement à l' ambassadeur Alexandre que si cela était ainsi, et si l' on permettait à des conditions si dangereuses que l' Eglise de Carthage eût un évêque, elte aimait mieux n' en point avoir; que Jésus-Christ, qui avait toujours daigné la gouverner, la gouvernerait encore. Telle fut la générosité de Victor, qui crut, en qualité d' un des principaux membres du clergé, devoir faire connaitre le véritable avantage des Eglises d' Afrique, et en particulier de celle de Carthage; mais sa remontrance fut inutile, l' ambassadeur Alexandre n' y fit point attention, et ne s' en mit point en peine; d' ailleurs le peuple, qui voulait avoir un évêque, jeta des cris insupportables, en sorte qu' on ne put pas l' apaiser par un autre moyen. Eugène fut done élu. C' était un homme saint et agréable à Dieu, dont la vertu était, si éclatante, que les Vandales mêmes le respectaient. Si son ordination combla de joie tous les fidèles de l' Eglise de Carthage, sa réputation excita bientot l' envie des évêques ariens, et particulièrement de Cyrila, un des principaux d' entre eux, de sorte qu' ils l' accablaient tous les jours de nouvelles calomnies. Ils portèrent le roi à lui ordonner de ne point s' asseoir sur le trône épiscopal, et de ne point instruire le peuple selon la coutume. Le roi voulut ensuite que le saint évêque défendit l' entrée de l' église à tous ceux qui portaient l' habit des Vandales. Mais Eugène ayant répondu que la maison de Dieu était overte à tout le monde, Huneric commenca la persécution en attaquant ceux qui portaient l' habit de sa nation, parce qu' ils avaient des emplois dans sa maison. On leur arrachait toute la peau de la tête avec les cheveux (Liv. II, n. 4) . Plusieurs en moururent; d' autres perdirent les deux yeux. On trainait les femmes en cet état dans toutes les places de la ville pour les montrer à tout le monde, et joindre la confusion à la cruauté; mais, malgré ces mauvais traitements, Victor assure qu' il en connaissait un grand nombre, et qu' aucun de tous ces illustres catholiques ne s' éloigna en aucune chose du droit chemin de la vérité.
 
 
-[0172B] {#pl.58.0172b}
+[172B] {#pl.58.172b}
 Huneric avait un violent désir de laisser le royaume à ses enfants (Liv. II, n. 5) , contre la constitution de son père Genseric, qui avait ordonné que ce serait le plus âgé de ses petits-fils et de ses descendants qui succéderait toujours a la couronne (Procop. lib. I Hist. Vandal.) . Ce prince cruel, pour venir a bout de son dessein, commença à persécuter ouvertement son frèré Théodoric et ses enfants, aussi bien que ceux dé son frère Genton; et, parce que le premier de ses évêques, que les Vandales appelaient patriarche, nommé Jocunde, était très-honoré et aimé dans la maison de son frère, dont les enfants auraient pu obtenir le royaume par le suffrage et le crédit de ce prélat, Huneric le fit bruler tout vif au milieu dé Carthage en présence de tout le peuplé. Victor fut témoin de cette impiété criminelle, et, considerant dans cette action les maux qui allaient fondre sur les catholiques, il avoue qu' ils se disaient les uns aux autres, qu' un prince qui était si cruel envers son évêque, n' était pas pour épargner la religion catholique et ceux qui en faisaient profession. Cela se passa l' an 481, deux ans avant le grand feu de la persécution (Liv. II, n. 6) , que Dieu fit connaitre par plusieurs visions et plusieurs signes dont il honora plusieurs saints personnages, afin que ses serviteurs ne fussent pas surpris et eussent le temps de se fortifier contre tant de maux.
 
 
-[0172C] {#pl.58.0172c}
+[172C] {#pl.58.172c}
 Victor, toujours attentif sur les biens et les maux de l' Eglise, récueillit exactement ces visions, en ayant appris plusieurs de la bouche de ceux qui en avaient été favorisés. La premíere meme fut rapportée en sa prêsence au saint éveque Eugène. Nous marquerons ici celle de l' évêque Quintien, parce que Victor en a donné l' explication. Ce saint prélat était assis sur une haute montagne, d' ou il voyait dans la plaine un troupeau de brebis, dont la multitude était innombrable. Au milieu de ce grand troupeau il y avait deux chaudieres sur le feu; il y avait aussi des bouchers qui tuaient les brebis et qui jetaient leurs chairs dans l' eau bouillante, et par ce moyen tout ce grand troupeau fut détruit et consommé. Victor dit que ces deux chaudières marquaient les deux villes de Sicca et de Lara, où l' on assembla d' abord cette grande multitude de confesseurs qui furent envoyês en exil dans les dèserts de l' Afrique, ou qu' elles signifiaient le roi Huneric et Cyrila, son évéque, qui fut le principal auteur de la persécution, selon Victor (Liv. II, n. 18) .
 
 
-[0173A] {#pl.58.0173a}
+[173A] {#pl.58.173a}
 Huneric tenta plusieurs moyens très-criminels pour avoir occasion d' exciter une persécution publique et générale dans toute l' Afrique (Liv. II, n. 7) ; mais, n' ayant pu y réussir ni déshonorer l' Eglise de Jésus Christ, il leva le masque, et ayant fait ramasser 4976 évêques, prêtres, diacres et autres membres de l' Eglise, il les envoya en exil dans le désert. Entre ces saints confesseurs il y en avait plusieurs affligés de la goutte, et d' autres que le grand âge avait privés de la vue. Entre ceux-là éclatait le B. Félix, évêque d' Abbir, ville de la Proconsulaire, qui étant tombé dans une violente paralysie, ne sentait plus rien et ne parlait plus du tout. Notre Victor se trouva fort embarrassé d' un tel accident, et ayant considéré qu' il était impossible de transporter le saint vieillard sur un cheval, il s' adressa à quelques Vandales de la cour qui prièrent le roi d' ordonner que, puisque Félix allait bientôt mourir, il pût au moins demeurer à Carthage, d' autant qu' on ne pouvait en aucune manière le conduire au lieu de l' exil. Mais le tyran leur répondit avec fureur: « S' il ne peut pas se tenir à cheval, qu' on l' attache avec des cordes à des boeufs indomptés pour le traîner où j' ai commandé. » Victor fut donc obligé de lier le vénérable évêque de travers sur un méchant cheval, et de le faire porter pendant tout le chemin comme une pièce de bois. Tous ces saints confesseurs furent assemblés dans les villes de Sicca et de Lara, où les Maures avaient ordre de se rendre, parce que l' on devait leur y livrer les saints pour les conduire dans le désert. C' était une vaste solitude, remplie d' une si grande quantité d' animaux vénéneux et de scorpions (Liv. II, n. 12) que ce que l' on en disait paraissait ineroyable à ceux qui ne le savaient pas. Il y avait même quelques-unes de ces bêtes qui empoisonnaient de leur souffle ceux qui en étaient fort éloignés. Telle était la demeure qu' Huneric avait destinée aux confesseurs.
 
 
-[0173C] {#pl.58.0173c}
+[173C] {#pl.58.173c}
 Pendant qu' ils étaient dans les deux villes que nous avons marquées, le roi y envoya deux comtes (Ibid., n. 9) qui tâchèrent, par de belles paroles et des promesses, de corrompre les serviteurs de Jésus-Christ; mais ce fut fort inutilement, car tous ces saints n' y répondirent qu' en renouvelant à haute voix leur confession de foi. C' est pourquoi on les enferma dans une fâcheuse prison, où ils étaient néanmoins assez au large. Victor même, que nous croyons avoir été député et envoyé par saint Eugène de Carthage, son évêque, avec des sommes considérables d' argent pour secourir les confesseurs en tout ce qu' il pourrait, jusqu' à ce qu' ils fussent arrivés au lieu de leur exil, Victor, dis-je, eut permission d' y entrer, de prècher et exhorter les frères, et d' y célébrer les divins mystères (Liv. II, n. 9, 10) .
 
 
-[0174A] {#pl.58.0174a}
+[174A] {#pl.58.174a}
 Les Vandales persécuteurs n' ayant donc pu corrompre personne, non pas mème un seul enfant, recherchèrent les lieux les plus étroits et les plus affreux pour y enfermer l' armèe du Seigneur. On refusa aux confesseurs toute sorte de consolation, et on ne permit à personne de les visiter. Pour rendre les gardes plus exacts et plus cruels, on les frappa à coups de bâton, et on les tourmenta beaucoup. On jeta les confesseurs de Jésus-Christ les uns sur les autres comme des sauterelles; et, comme ils ne pouvaient sortir pour les nécessités naturelles, ils firent de leur étroite demeure un lieu d' horreur qui était plus insupportable que les plus affreux supplices. Dans cette extrémité, Victor ne perdit point courage: il donna un jour, pendant que les Vandales dormaient, de grands présents aux Maures, qui lui permirent à peine d' entrer en secret dans ce lieu, où il enfonça dans l' ordure jusqu' aux genoux. Le pieux Victor s' est contenté de nous exposer en deux mots ce qu' il fit pour les saints confesseurs en cette occasion importante; car, aussitôt après, les Maures leur commandèrent à tous avec de grands cris de se préparer au voyage qu' ils devaient faire (Liv. II, n. 10) .
 
 
-[0174B] {#pl.58.0174b}
+[174B] {#pl.58.174b}
 Ces barbares traitèrent les saints avec une extrême cruauté: ils les forcaient de courir en leur jetant des pierres et les percant avec la pointe de leurs lances. Lorsque les vieillards et les personnes délicates furent hors d' état de pouvoir marcher, ces hommes sans pitié les lièrent par les pieds et les traînèrent parmi les pierres, jusqu' a ce qu' ils eussent rendu l' esprit. Le nombre de ceux qui moururent de la sorte fut si grand, que Victor ne put pas les compter (Liv. II, n. 11, 12) .
 
 
-[0174C] {#pl.58.0174c}
+[174C] {#pl.58.174c}
 Il eut pourtant dans cette triste occasion un grand sujet d' édification qu' il ne faut pas oublier ici. Pendant ce voyage, qui fit tant de martyrs, Victor, accompagnant cette grande armée de confesseurs, vit un jour une pauvre femme âgée qui portait un sac et quelques habits; elle tenait par la main un petit enfant qu' elle consolait en lui disant: Courez, mon seigneur, voyez-vous comment tous ces saints marchent avec joie et se hâtent d' arriver à la couronne? » Victor la reprit de ce qu' elle agissait à contre-temps et contre les règles de la prudence, de se joindre à une compagnie d' hommes, et de s' unir aux confesseurs. Elle lui répondit: « Bénissez, bénissez-moi, et priez pour moi aussi bien que pour cet enfant, mon petit-fils; car quoique pécheresse, je suis fille de l' ancien évêque de la ville de Zura. » Cette ville de la province Proconsulaire étant très-éloignée du lieu où les confesseurs étaient pour lors, Victor lui répliqua: « Pourquoi marchez-vous dans une si grande pauvreté, et quelle raison avez-vous de venir ici de si loin? » Cette pieuse femme lui répondit: « Je m' en vais en exil avec ce petit enfant, votre serviteur, de peur que l' ennemi ne le trouve seul et ne le tire de la voie de la vérité pour le précipiter dans la mort. « A ces paroles, Victor, les yeux baignés de larmes, ne put rien dire autre chose, sinon que la volonté de Dieu s' accomplit. Les plus vigoureux des confesseurs étant arrivés dans le désert, Victor, qui s' était acquitté de sa commission, et qui ne pouvait plus rien faire pour ces saints, se rendit promptement à Carthage auprès de son évêque, S. Eugène (Liv. II, n. 9, 12) .
 
 
-[0175A] {#pl.58.0175a}
+[175A] {#pl.58.175a}
 Cependant Huneric méditait quelque chose de plus horrible contre l' Eglise, que ce que nous venons de rapporter; et après avoir attaqué quelques membres, il résolut de perdre tout le corps. Le jour que l' Eglise célèbre la fète de l' Ascension de Notre-Seigneur, il envoya à l' évêque Eugène un édit pour être lu au milieu de l' église, en présence du comte Régin, ambassadeur de l' empereur Zénon. Régin était catholique, et nous avons encore les lettres que saint Fulgence (Epist. 18) et Ferrand, diacre de Carthage, lui écrivirent longtemps après pour répondre à ses questions. Pendant que l' on portait l' édit du roi à l' église de Carthage, les couriers partirent en diligence pour en porter des copies à tous les évêques catholiques qui étaient dans toutes les provinces d' Afrique et dans les iles de Sardaigne, de Majorque, de Minorque et d' Yvica, qui obéissaient aux Vandales. Le tyran ordonnait par cet édit à tous les évêques, sans exception, de venir à Carthage le premier jour de février de l' année suivante pour rendre compte de leur foi, ou pour en conférer et disputer avec les évêques ariens (Liv. II, n. 13) .
 
 
-[0175B] {#pl.58.0175b}
+[175B] {#pl.58.175b}
 Victor, qui était présent à la lecture de cet édit, eut le coeur brisé de douleur, et ne put retenir ses larmes. Il crut que Huneric disant qu' il ne voulait pas qu' il y eût de scandale dans les provinces que Dieu lui avait accordées, il avait marqué fort clairement qu' il ne voulait point qu' il y eût de catholiques dans son royaume. On délibéra sur ce qu' il y avait à faire, et l' on ne trouva point de meilleur remède à un si grand mal, que de présenter une requête au nom d' Eugène, évèque de Carthage; mais Huneric, qui avait pris résolution de perdre les catholiques, n' y eut aucum égard (Liv. II, n. 14) .
 
 
-[0175C] {#pl.58.0175c}
+[175C] {#pl.58.175c}
 Le premier jour de février de l' année 484, les évêques d' Afrique se trouvèrent à Carthage au nombre de 466 ou environ, accablés de douleur et de tristesse. Notre Victor n' oublie rien de ce qui se passa de considérable dans cette triste conjoncture; et comme les évêques avaient demandé que le peuple fût présent à la conference, il est au moins probable que Victor, qui était à Carthage l' année précédente, et que nous y trouverons encore après la conférence pendant la persécution, assista aussi à cette assemblée. Le patriarche des Vandales, Cyrila, qui avait excité cet incendie, et qui ne se sentait pas capable de soutenir le choc des catholiques, employa l' artifice, les mensonges, les calomnies et la violence pour rompre la conférence et pour ne point entrer en matière, en quoi il ne réussit que trop heureusement, parce que Huneric se conduisait uniquement par ses conseils, Mais les évêques catholiques, qui avaient prévu tout cela, avaient aussi dressé une longue profession de leur foi, qu' ils envoyèrent au roi par quatre évêques, le 20 d' avril. Ce livre fut composé à Carthage depuis l' arrivée des évêques; et ainsi on peut croire qu' il fut écrit par S. Eugène, notre Victor et quelques autres (Liv. II, n. 18; liv. IV, n. 1) .
 
 
-[0176A] {#pl.58.0176a}
+[176A] {#pl.58.176a}
 Je ne rapporterai pas ici les suites affreuses de cette prétendue conférence, et la cruauté plus que barbare que le roi vandale exerca contre un si grand nombre d' évêques. Il suffit de dire qu' ils furent tous enfin exilés, les uns dans l' île de Corse, et les autres en différents endroits de l' Afrique; mais tous hors de leurs Eglises. Aprés quoi ce prince inhumain envoya des hommes semblables à lui dans toutes les provinces, qui n' épargnèrent que ceux qui succombèrent à leurs violences. Il n' y eut ni lieu, ni maison qui fût exempt de la persécution; les pleurs et les gémissements se firent entendre partout. Victor, qui était prêtre de Carthage, demeura dans cette ville pour soutenir les fidèles: car ce fut là que la violence de la persécution fut plus grande, à cause de la présence du roi et de son patriarche. Le pieux historien, qui ne décrit que quelques faits particuliers arrivés dans les provinces, n' omet rien de ce qui se passa devant ses yeux dans la capitale de l' Afrique. Il fut témoin de la violence que Cyrila fit exercer contre un enfant d' environ sept aus, fils d' une dame de qualité, lequel ce prélat fit rebaptiser par force (Liv. IV, n. 5; liv. V, n. 1, 4) .
 
 
-[0176B] {#pl.58.0176b}
+[176B] {#pl.58.176b}
 Dieu, ayant purifié son Eglise par cette effroyable persécution, jeta enfin au feu les verges dont il s' était servi pour la châtier. Il ne tomba pas une seule goutte d' eau dans l' Afrique, et la famine fut si grande, que cette vaste province en fut dépeuplée, et les Vandales ne souffrirent pas moins que les naturels du pays. Enfin le malheureux Huneric, après sept ans et dix mois de règne, alla recevoir les chàtiments qui étaient dus à son impiété. Il mourut mangé par les vers (Liv. V, n. 14) .
 
 
-[0176C] {#pl.58.0176c}
+[176C] {#pl.58.176c}
 Guntabond, fils de son frère Genton, lui succéda conformément à la loi de Genseric, car il était le plus âgé des princes de la maison royale. Guntabond fut assez favorable aux catholiques; il rappela d' exil S. Eugène, évêque de Carthage, et, dans la troisième année de son règne, qui était l' an 487, il fit rendre aux catholiques de Carthage le cimetière de Saint-Agilée martyr, comme nous l' apprenons d' un ancien auteur et très-exact, qui a continué la chronique de Prosper. Ce fut vers le même temps que S. Eugène, étant de retour à Carthage, ordonna, comme nous croyons, notre Victor, évêque de Vite, à la place d' un autre Victor qui était mort trois ans auparavant: c' est ce que nous jugeons devoir inférer des manuscrits de l' Histoire de Victor, qui lui donnent tous la qualité d' évêque de Vite.
 
 
-[0176D] {#pl.58.0176d}
+[176D] {#pl.58.176d}
 Le bon évêque crut que Dieu, qui avait permis qu' il fût témoin d' une si cruelle persécution, l' avait conservé afin qu' il en écrivit l' histoire pour l' édification de l' Eglise et l' instruction des siècles suivants. Il entreprit ce travail à la prière d' un de ses amis, dont le nom ne nous est pas connu, l' an 487 de Jésus-Christ, 60 ans depuis l' entrée des Vandales en Afrique (Vict. in prologo; lib. I, n. 1) .
 
 
-[0177A] {#pl.58.0177a}
+[177A] {#pl.58.177a}
 Ce que nous venons de rapporter des actions de Victor fait voir que, quoiqu' il ne paraisse pas avoir rien souffert en sa personne, il a pourtant eu beaucoup de part à tout ce qui s' est passé sous Huneric, et qu' il n' y avait peut-être personne dans toute l' Afrique qui ait été mieux informé que lui de toutes les particularités de cette célèbre persécution des Vandales, dont il a laissé la mémoire à la postérité. Nous l' avons divisée en cinq livres, quoiqu' il n' y ait pas de preuve que cette division soit de son auteur. Elle est écrite d' un style simple, mais fort touchant, et les couleurs en sont très-vives. On a raison de la regarder comme l' un des monuments les plus considérables qui nous soient restés, non-seulement de l' Eglise d' Afrique, mais même de toute l' antiquité chrétienne.
 
 
-[0177B] {#pl.58.0177b}
+[177B] {#pl.58.177b}
 Nous ne trouvons plus rien de notre Victor depuis l' an 487, parce que nous ne croyons pas que ce que l' on en dit soit fondé, ni que ce soit lui dont il est parlé dans la Vie de S. Fulgence, évêque de Ruspe. Ceux qui liront avec attention ce que nous avons rapporté de Victor trouveront sans doute qu' il y a de grands rapports entre la vie de S. Luc et la sienne. Il n' a pas été aussi connu qu' il méritait de l' être, comme nous l' avons remarqué dans la Dissertation. Le prologue même qu' il a mis à la tête de son histoire est si corrompu, qu' il n' est pas possible d' en tirer aucun fait certain. Mais les auteurs des martyrologes se sont beaucoup servis de son ouvrage. Son nom ne se trouve pas dans les anciens manuscrits des martyrologes. Pierre Galesinius semble être le premier qui l' a mis dans le sien, sous le nom de Victor d' Utique, et de là il est passé dans le Romain. Mais s' il est vrai que ce soit Pierre Natal qui a donne lieu à cette addition, lorsque sur le 20 d' avril il a fait mention de Victor, évêque de Carthage, quoiqu' il ait voulu parler de Victor, évêque de Cartenne, on voit assez que le culte de notre Victor de Vite n' a aucun fondement dans l' antiquité. Il y a bien d' autres saints personnages qui ne se trouvent pas marqués dans les fastes de l' Eglise: et, après tout, on ne saurait lire l' Histoire de Victor, que l' on n' y reconnaisse sa foi, sa charité, sa piété singulière, son zèle pour la religion et le salut des âmes, son humilité et ses autres vertus, qui, jointes à sa science, lui donnent un rang considérable parmi les grands hommes qui ont édifié et instruit l' Eglise de Dieu.

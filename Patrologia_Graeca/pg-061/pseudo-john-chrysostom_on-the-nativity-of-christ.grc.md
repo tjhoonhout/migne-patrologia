@@ -1,17 +1,17 @@
 ---
-id: pg.061.3379
-sigla: pg.61.on-the-nativity-of-christ
+id: pg.061.3379.grc
+work: pg.061.3379
 title: "On the Nativity of Christ"
-work: "On the Nativity of Christ"
 creator: "Pseudo-John Chrysostom"
 language: grc
 original-language: yes
-authority-type: patristic
-volume: "PG 61"
+authority-type: father
+edition: "PG 61"
 columns: "737"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Graeca (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pg/3379.xml)"
 status: current
-anchors: "sigla.reference — {#pg.61.colN}"
+anchors: "migne-column — {#pg.61.colN}"
 ---
 
 # On the Nativity of Christ
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pg.61.colN}"
 **Author**: Pseudo-John Chrysostom  
 **Series**: PG 61  
 **Columns**: 737  
-
 [737] {#pg.61.737}
 
 ### Εἰς τὴν Χριστοῦ γέννησιν.

@@ -1,17 +1,17 @@
 ---
-id: pl.208.4563
-sigla: pl.208.to-the-reader
+id: pl.208.4563.la
+work: pl.208.4563
 title: "To the reader"
-work: "To the reader"
 creator: "Antonio Espinosa"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 208"
+authority-type: father
+edition: "PL 208"
 columns: "208"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4563.xml)"
 status: current
-anchors: "sigla.reference — {#pl.208.colN}"
+anchors: "migne-column — {#pl.208.colN}"
 ---
 
 # To the reader
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.208.colN}"
 **Author**: Antonio Espinosa  
 **Series**: PL 208  
 **Columns**: 208  
-
 [208] {#pl.208.208}
 Ad lectorem
 TYPOGRAPHUS LECTORI.

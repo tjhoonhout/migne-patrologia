@@ -1,17 +1,17 @@
 ---
-id: pl.027.4236
-sigla: pl.27.nomenclature-of-authors
+id: pl.027.4236.la
+work: pl.027.4236
 title: "Nomenclature of authors"
-work: "Nomenclature of authors"
 creator: "The Editors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 27"
+authority-type: father
+edition: "PL 27"
 columns: "27"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4236.xml)"
 status: current
-anchors: "sigla.reference — {#pl.27.colN}"
+anchors: "migne-column — {#pl.27.colN}"
 ---
 
 # Nomenclature of authors
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.27.colN}"
 **Author**: The Editors  
 **Series**: PL 27  
 **Columns**: 27  
-
 [27] {#pl.27.27}
 Nomenclatura auctorum
 NOMENCLATURA AUCTORUM, QUORUM SCRIPTA ADDUCUNTUR IN HIS CHRONICIS.
@@ -30,5 +29,5 @@ Africanus, 1240, 1584, 2230. Apollodorus Atheniensis, 908, 1101, 1218. Archiloch
 FINIS TOMI VIGESIMI SEPTIMI.
 
 
-[27] {#pl.27.27}
+[27] {#pl.27.27.2}
 In this index, Arabic numbers refer to column numbers printed in the text in bold type.

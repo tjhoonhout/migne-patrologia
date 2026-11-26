@@ -1,17 +1,17 @@
 ---
-id: pl.174.5462
-sigla: pl.174.chronicle-of-saint-riquier
+id: pl.174.5462.la
+work: pl.174.5462
 title: "Chronicle of Saint-Riquier"
-work: "Chronicle of Saint-Riquier"
 creator: "Hariulf of Oudenburg"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 174"
+authority-type: father
+edition: "PL 174"
 columns: "174"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5462.xml)"
 status: current
-anchors: "sigla.reference — {#pl.174.colN}"
+anchors: "migne-column — {#pl.174.colN}"
 ---
 
 # Chronicle of Saint-Riquier
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.174.colN}"
 **Author**: Hariulf of Oudenburg  
 **Series**: PL 174  
 **Columns**: 174  
-
 [174] {#pl.174.174}
 Chronicon Centulense
 CHRONICON CENTULENSE AUCTORE HARIULFO.( Spicilegium Dachery, edit. De La Barre tom. II, p. 291.)
@@ -1094,7 +1093,7 @@ CAPUT PRIMUM. De ortu domini Angelranni, et de doctrina ejus.
 Cum igitur omnis mundus Unigeniti Dei descensione per carnis assumptionem se gratuletur redemptum, sitque universalis exsultatio liberatio communis, proprium tamen quorumdam locorum dignoscitur esse gaudium viros habuisse tales qui sanctitatis ac doctrinae praerogativa Patres non immerito vocentur et pastores. Hoc privilegio potita situ et nomine dulcis Pontiva provincia, praecelsorum saepius laetata est virorum genitura. Ipsa denique illud fulgentissimum sidus, beatum scilicet Richarium, olim protulit, cujus patrocinio et corporali praesentia se beatam exsultat Centula. Ipsa etiam post illos, quos supra meruisse legitur, gloriosae recordationis virum protulisse scitur Angelrannum, qui quoniam omnem sui temporis laudem excedit, sui nominis memoriam usquequaque protendit.
 
 
-[1306C] {#pl.174.1306c}
+[1306C] {#pl.174.1306c.2}
 Natus est Angelrannus deifer parentibus juxta saeculi pompam non adeo generosis, quamvis omnino ingenuis, sed plane Dei timore elegantissimis. Qui quantae opinionis, quamque boni odoris foret futurus, ante suam nativitatem divinitus praemonstratum est. Vidit namque ejus genitrix quadam dormiens nocte quasi ex se leniter sertum procedere quod totius Centulae muros procingens, omnium ora in sui laudem, et admirationem solvebat. Quod postquam religioso marito insinuavit, ille gratia doni coelestis afflatus, dixit pro certo hoc fore praesagium optimae prolis quam Domini dono proxime essent accepturi, quae bonorum odore operum universos afflaret.
 
 
@@ -1700,5 +1699,5 @@ EPITAPHIUM SCRIPTORIS.
 [ Pontivo natus, pronus studiis Hariulfus, Almi Richarii claustra puer subiit: In quibus imbutus deceat quid nosse magistrum, Aldemborgensis tertius abba fuit. Rem sibi commissam pro viribus amplificavit, Crescere, Petre, tuis semper opes sitiens. Fratribus exemplum praetendens compatientis, Multa simis tacuit quaeque loqui decuit. Centula quos fratres retinet coluit seniores, Illis quod sit honor cernere semper amans. Centula, diligo te, doctricis captus amore; Ultima cum tibi do munuscula, mater aveto. Atque vicem referens die noto natu valeto. ]
 
 
-[174] {#pl.174.174}
+[174] {#pl.174.174.2}
 Christi. Ita emendavimus, codicem Centulensem secuti; nam antea editum erat, tibi. Servitutis. Sic codex Centul. prior editio, salutis. Austrasiorum. Ita codex Centul. ex fide historiae: antea legebatur, regnum suum, male. Sanctitatis. Hic etiam codicem Centul. sequimur; nam quod Acherius ediderat senectutis, non placet. Se coram modum. Inepta lectio, quam repraesentat codex Centul.; nam hoc loco lacuna est in priori editione: Lege sua cura modo. Moxultrum. Totum hoc quod uncis inclusum est, per se quidem lector intelligit adjectum esse e codice Centul. verum id eum moneri necessarium est quod Italicis litteris editum est, a nobis ex conjectura esse descriptum, cum aliquot voces librarii cultro essent erasae. Moxultrum, nunc Maisoutre ad ripam meridionalem Alteiae. Ratum aestimans. In eodem cod. Centul. ex quo haec exscripta sunt, legitur in ora libri: Dagobertus iste regnavit annis XVI. Sedente ad. In codice legebatur sedis pedes, perspicue male. Conquirere. Sic edendum curavi ex conjectura; nam editum erat concurrere. Buticum. Conjicio buticum idem esse ac ciborium, quod columnis quatuor octove constans super altaria sanctorumque tumulos erigi mos erat. [MABILL.] Edita in Operibus Alcuin. pag. 1147. Quam praetermisimus quod ad hanc historiam non spectet. Hactenus edita. Praedicta. Lege dignitatis. Ubi Dictys. Sic restituit Baluzius: editum erat, ubi dicit. Hlotharius fallitur et fallit; nam privilegium quod hoc loco editur, nec Lotharii imperatoris est, nec ejus cognominis filii, sed Lotharii regis Francorum, quo natus est Ludovicus ultimus e Caroli stirpe Francorum rex; et Hugo dux cujus in illo privilegio fit mentio, idem est qui post Ludovicum regnavit parens inclytae stirpis, quae hucusque feliciter regnat. Post aliquot. Acherius in suo codice ad marginem haec reperit: Post domnum Ludovicum praefuisse dicitur domnus Nithardus; et quia tum persecutio gravis insistebat paganorum, etiam maritima ora comitatum suscepit. Eadem leguntur in codice Centulensi. Anno Karoli XX. Obiit III Non. Novembris. Pagano. Id est Normanno. Karlomannus. Haec in ora codicis sui monet a se reperisse Acherius: Lectori. Haec quae de hoc venerabili Karlomanno feruntur, vera esse pro certo comperimus, quia tantam patris gratiam in tantum offendit, ut postmodum ab eodem patre suo sit caecatus, quia vero qua occasione sit factum nescimus, monemus ut quaeratur et scribatur inventa occasio. Episcopo Suessionensi. Arnulfus. Haec in ora sui codicis reperit Acherius, quae etiam leguntur in codice Centulensi: Arnulfus iste Remorum archiepiscopus, filius fuit regis Clotarii: et quia prodere voluit regnum Francorum Lothariensibus, ob hoc, facto concilio, depositus est jussa Hugonis tunc regis, dudum ducis. Cui concilio interfuerunt et Godismannus Ambianorum episcopus, et Ingelardus abbas Centulensis. In margine codicis quo Acherius usus est legitur Alguidis. Id est, ni fallor, de cereo paschali, seu de illa lampade quae Jerosolymis accendebatur singulis annis in vigilia Paschae. [MAB.] Is est beatus Eduardus confessor, qui ab anno 1043 usque ad anni 1066 initia regnum Angliae tenuit. Quo defuncto Haraldus comitis Godwini filius, regnum invasit; at Guillelmus Nothus, Northmanniae dux, Haraldo victo et in praelio caeso, Angliae rex paulo post ab omnibus agnitus est. [MAB.] XXXV oras. Ad hunc locum hoc adnotatur in eo codice quo Acherius usus est: Sicut apud Francos XII denarii habentur pro solido, sic Angli XVI denarios faciunt solidum, et ipsum vocant oram. Septem vitia, ut vocant, capitalia, vulgo tantum enumeramus; plerique tamen veterum, maxime e Graecis, octo enumerabant. Vide ea de re Cassianum in Institutionum libris. [MAB.] Haec sunt Hariulfi de seipso verba, epilogi instar ad Centulam monasterium suum.

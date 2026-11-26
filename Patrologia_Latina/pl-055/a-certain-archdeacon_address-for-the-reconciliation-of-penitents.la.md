@@ -1,17 +1,17 @@
 ---
-id: pl.055.516
-sigla: pl.55.address-for-the-reconciliation-of-penitents
+id: pl.055.516.la
+work: pl.055.516
 title: "Address for the reconciliation of penitents"
-work: "Address for the reconciliation of penitents"
 creator: "A certain Archdeacon"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 55"
+authority-type: father
+edition: "PL 55"
 columns: "55"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/516.xml)"
 status: current
-anchors: "sigla.reference — {#pl.55.colN}"
+anchors: "migne-column — {#pl.55.colN}"
 ---
 
 # Address for the reconciliation of penitents
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.55.colN}"
 **Author**: A certain Archdeacon  
 **Series**: PL 55  
 **Columns**: 55  
-
 [55] {#pl.55.55}
 Allocutio pro reconciliatione poenitentium
 ALLOCUTIO ARCHIDIACONI AD EPISCOPUM PRO RECONCILIATIONE POENITENTIUM.

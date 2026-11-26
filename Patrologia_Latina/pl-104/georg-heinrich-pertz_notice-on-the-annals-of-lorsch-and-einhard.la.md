@@ -1,17 +1,17 @@
 ---
-id: pl.104.7425
-sigla: pl.104.notice-on-the-annals-of-lorsch-and-einhard
+id: pl.104.7425.la
+work: pl.104.7425
 title: "Notice on the Annals of Lorsch and Einhard"
-work: "Notice on the Annals of Lorsch and Einhard"
 creator: "Georg Heinrich Pertz"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 104"
+authority-type: father
+edition: "PL 104"
 columns: "104"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7425.xml)"
 status: current
-anchors: "sigla.reference — {#pl.104.colN}"
+anchors: "migne-column — {#pl.104.colN}"
 ---
 
 # Notice on the Annals of Lorsch and Einhard
@@ -19,56 +19,55 @@ anchors: "sigla.reference — {#pl.104.colN}"
 **Author**: Georg Heinrich Pertz  
 **Series**: PL 104  
 **Columns**: 104  
-
 [104] {#pl.104.104}
 Monitum in Annales
 MONITUM IN ANNALES LAURISSENSES ET EGINHARDI. (Apud Pertzium, Monumenta Germ. hist.)
 
 
-[0355D] {#pl.104.0355d}
+[355D] {#pl.104.355d}
 Annales Laurissenses et Eginhardi tanta invicem affinitate conjunguntur, ut de utrisque disquisitio separari nequeat. Utrique ab anno 741 ad annum usque 829 pertingunt, atque easdam fere res, sententiarum ordine non multum diverso, et majore sui parte, scilicet inde ab ultimo octavi saeculi decennio, iisdem plane verbis (paucissimis tantum exceptis) enarrant: ita ut vel alteros ex alteris, vel utrosque ex communi fonte derivandos esse pateat. Annales Laurissenses, qui primum a Canisio, deinde a Chesnio et Bouqueto editi, huc usque sub plebeiorum vel Loiselianorum appellatione venibant, eo nomine donavimus, quod primam operis originem ad monasterium Laureshamense referendam esse, non solum ejus cum Annalibus Laurissensibus minoribus affinitas, sed et quod antiquissimum ejus exemplar in eo monasterio repertum sit, clare ostendat. Habentur in ipso usque ad annum 788, quem primum auctorem non excessisse eo apparet, quod duplex inde continuatio, altera quam et in Annalibus Laureshamensibus deprehendas, ab anno 789-793 in codice Laureshamensi, altera ab anno 788 ad an. 829 in reliquis succedat. Utriusque partis ratio valde diversa; nam cum priori stylus incompositus et rudis atque scribendi ars plane nulla plebeiorum olim vel rusticorum annalium nomen pepererint, et veritatis studium, in rebus saltem Saxonicis satis suspectum, haud integram ei apud viros doctos fidem conciliaverit, altera e contra eodem quo Eginhardi Annales stylo eademque opinione nobilitatur: quamvis et prioris auctorem, si non omnibus, rebus tamen post annum 768 narratis aequalem fuisse dubitari nequeat. Nam licet Pippinum regem nunquam vocabulo magni aut gloriosissimi ut filium ejus donet, totius tamen scripti ratio, illud circiter anno 768 incoeptum, et singulis annis auctum esse persuadet; et anno 774 sanctum Bonifacium novissimum martyrem vocat, et anno 776 multos usque adhuc manere, qui ea se vidisse dicant, testatur. Eginhardi Annales, cum per septuaginta et novem annos quos complectuntur, unum eumdemque stylum, idem ubique videndi scribendique genus ostendant, ab uno auctore, Eginhardo ipso, profectos esse oportet. Nomen ejus prodidit anonymus (quem Mabillonius Odilonem S. Medardi monachum esse putat) scriptor libri de translatione et miraculis sancti Sebastiani, initio saeculi decimi editi, in praefatione sua ad Ingrannum S. Medardi Suessionensis abbatem ita locutus: « Agenardus cognomine Sapiens ea qui tempestate habebatur insignis, hujus reverentissimi coelicolae mentionem in gestis Caesarum Caroli Magni et filii ipsius Ludovici faciens, inter alia quae annotino cursu dictabat, non inoperosum duxit mortalia acta immortali astipulatione roborare, ita dicens: « Dum haec aguntur, Hilduinus abba monasterii sancti Dionysii Romam mittens, annuente precibus ejus Eugenio sanctae sedis apostolicae tunc praesule, ossa beatissimi martyris Christi Sebastiani accepit, et ea apud Suessionem civitatem in basilica sancti Medardi collocavit. Ubi dum inhumata in loculo, in quo allata fuerant, juxta tumulum sancti Medardi jacerent, tanta signorum ac prodigiorum multitudo claruit, tanta virtutum vis in omni genere sanitatum per divinam gratiam in nomine ejusdem beatissimi martyris enituit, ut a nullo mortalium eorumdem miraculorum aut numerus comprehendi, aut varietas verbis valeat explicari. Quorum quaedam tanti stuporis esse narrantur, ut humanae imbecillitatis fidem excederent: nisi certum esset Dominum nostrum Jesum Christum, pro quo idem beatissimus martyr passus esse dignoscitur, omnia quae vult per divinam omnipotentiam facere posse, in qua illi omnis creatura in coelo et in terra subjecta est. » Quae cum iisdem omnino verbis in Annalibus nostris sub finem anni 826 legantur, nec de auctore, nec de summa operis fide dubitari amplius posse quisque intelligit, et ejusdem testimonii a Chesnio 1 primum prolati vis Mabillonium, qui in Annalibus Benedictinis anno 774 Cointii rationibus in adversam se partem abduci passus fuerat, anni 826 historiam contexere aggressum ita perstrinxit, ut et ipse Eginhardum auctorem operis agnosceret. Contra Trithemii locus, quo Eginhardus « Vitam et gesta Caroli imperatoris Magni, lib. III; translationem quoque praedictorum martyrum, lib. I; historiam transacti temporis, lib. I; et quaedam alia » scripsisse legitur, quamvis ne ab adversariis quidem impugnatus, frustra tamen a Chesnio in medium adducitur, cum Trithemii opinionem solida ratione nulla niti, sed errorem potius vocandam esse, initium sententiae vitam et gesta Caroli . . . lib. III, satis ostendat: hinc enim Trithemium codicem (quales hodieque Hannoverae, Vindobonae, Monachii, Cassellae et Modenae supersunt) nactum fuisse patet, in quo Eginhardi Vitae Caroii et Annales nostri et duo monachi Sangallensis de gestis Caroli libri subjuncti essent, eaque omnia male confusa in unum Eginhardi nomen transtulisse. Nec tamen Odilonis testimonium unicum, quo Eginhardus operi auctor asseratur, argumentum habemus; nam ut primum a Cointio, omnium adversae opinionis duce, in Annalibus eccles. Francorum ad annum 774, § 127-133, objecta breviter refellamus, illa cui plurimum tribuit, quaeque vel Mabillonium initio abripuerat, narratio de monasterii Laureshamensis consecratione anno 774, in omnibus hucusque editionibus, Nuenariana, Freheriana, Chesniana, Bouquetiana et reliquis inde derivatis conspicua, a nullo omnino codice agnoscitur, sed Nuenariano libro a monacho quodam Laureshamensi inserta est; quin imo nec fontem, unde eam accepit, ignoramus, cum eamdem plane sententiane supra in Annalibus Laurissensibus minoribus efferri meminerimus. Ita et altera illa sententia in Eginhardi laudem composita: Heinardus sui temporis prudentissimus virorum sanctae devotionis incitatus ardore, etc., quam in Reuberi editione anno 827 legimus, ex anonymi Vita Ludovici Pii deprompta est. Praecipuo igitur Cointii argumento convulso, quid reliqua ab eo collata valeant, judicare proclive est. In id enim redeunt, quod Vitae auctor Pippinum a Stephano papa coronatum, de Caroli infantia nihil sibi compertum, Carolomannum biennio post regni sui initia obiisse, et biennio post Saxonicum Langobardicum bellum incoepisse dicat, annalista vero Zachariam papam regiae dignitatis Pippino conferendae auctorem predicet, nec Carolum. puerum una cum patre coronatum, nec Carolomannum anno 771 fatis concessisse ignoret, et belli Langobardici principium ad annum 773 referat: quae nullius momenti esse facile intelligitur. Contra cum modestia, tali viro digna, qua annalista anno 827 translationis sanctorum Marcellini et Petri auctorem reticet, cum tamen anno 826 in re simili Hilduinum nominavisset, quaque anno 806 nomen suum tantum non plane intercidere patitur, tum tota operis institutio, stylus multo purior solito nec nisi cum Vita Caroli conferendus, eadem videndi ac narrandi ratio, a reliquis ejus aevi scriptoribus plane aliena, sed quae vel maxime historicum deceat (Cf., exempli gratia, anno 778, locum de pugna cum Wasconibus, qui statim tibi Vitae Caroli caput 9 in mentem revocabit, an. 787, 789, 792, 793, narrationem de Tassilonis ruina, de bello Wiltzico, quae et cap. 12 Vitae Caroli habetur, de conjuratione Fastradae crudelitate excitata, de haeresi Feliciana), incorruptus denique veritatis amor, annales istos aeque ac Caroli Magni Vitam Eginhardo vindicant. Quae cum ita sint, in fontes operis non diu inquirendum erit. Prior siquidem pars inde ab anno 741 ad annum usque 788 Annalibus Laurissensibus nititur, ita tamen, ut, mendaciis vel minus recte dictis correctis, parvis omissis et majoribus additis, totum opus a tali viro diligenter recognitum, emendatum meliusque dispositum, multo perfectius inde evaserit. Annorum vero 789-829, quibus ipse regni negotiis a Carolo et Ludovico adhibitus et in summo fere fastigio versatus esset, historiam propriis auspiciis absolvit. Quod num inter ipsa reipublicae administrandae negotia, an per otium Seligenstadense fecerit, non satis in aprico est; magis tamen in eam partem inclino, ut per singulos annos, dum ipse rebus gerendis magna ex parte praeesset, scripsisse existimem. Nam licet et post voluntariam rerum saecularium abdicationem; tam vivente quam defuncto Ludovico Augusto, rebus publicis se immiscuisse exploratum habeamus, ideoque nec ab historia scribenda temperare debuisse credendus sit, tamen in annalibus anno 806 de eclipsibus, annis 825 et 823 de puella Commerciacensi dicta, ipsis annis composita esse apparet. Dumque circa Rhenum scripsisse eo intelligimus, quod anno 821 de glacie fluviorum in Gallia et Germania, Rheni, Danubii, Albis ac Sequanae locutus, adjiciat « cujus resolutio non modicum villis juxta Rheni fluenta constitutis damnum intulit, » hoc non Seligenstadi fuisse, constans de Germania quasi trans Rhenum sita sermo (exempli gratia, an. 795, 826) nobis persuadet. Secundam igitur operis partem per singulos annos, dum ipse aulae imperatoriae adhaereret, et Aquisgrani praecipue, ab Eginhardo compositam esse propono. Hinc et altum de Adalhardi et Walae abbatum ruina (nam restitutionem memorat) silentium, et cur opus ultra annum 829 non excreverit, declaratur.
 
 
-[0359A] {#pl.104.0359a}
+[359A] {#pl.104.359a}
 Ut igitur paucis sententiam meam de utroque opere absolvam, Annales Laurissenses, usque ad an. 788 in monasterio sancti Nazarii compositos, ultimo saeculi octavi decennio ad manus Eginhardi, magni Laureshamensium amici, devenisse, et ab eo continuatione annorum 788-829, qualem Annalium Laurissensium codices exhibent, donatos, opere vero ad finem perducto, priorem etiam partem monacho debitam, quam opera sua plurimum indigere intellexisset, ab Eginhardo recognitam, atque una cum continuatione paucis verbis immutata suo sub nomine editam esse censeo. Quae si cui minus placuerint, alia nos docere non supersedeat.
 
 
-[0359B] {#pl.104.0359b}
+[359B] {#pl.104.359b}
 Ad temporum rationem quod pertinet, annum suum Laureshamensis monachus et Eginhardus a nativitate Domini inchoant, quod iis annis quibus per hiemem etiam res gestae sunt, exempli gratia, 768, 776, 781, 785, 787, 800, 801, 802, 806, 807 initio et fine, 808, etc., extra dubitationem venit; hieme tamen per quietem ducta, uterque recentem annum nonnisi post veris initium inchoare, et Natalem Domini et Pascha anno proxime elapso adjungere videtur; quod neminem in errorem ducere potest.
 
 
-[0359C] {#pl.104.0359c}
+[359C] {#pl.104.359c}
 Editionem ita institui, ut cum utrique Annales inde ab anno 801 ad litteram fere consentiant, exinde secundam tantum editionem, quam ultimam auctori placuisse existimo, typis exprimerem, diversis alterius lectionibus non solum servatis, sed et uncinarum ope textui insertis. Monendum restat, in annotationibus annorum 801-829 littera A Annalium Eginhardi, littera B Annalium Laurissensium codices significari.
 Editiones anteriores omnes codici tum Laureshamensi, Loiseliano et Baronis de Crassier, tum Nuenariano, cardinalis d' Armagnac et Casselano innituntur; praeter quae si nulla subsidia alia nactus fuissem, scriptores qui posterioribus saeculis annales nostros in usum suum verterunt, in auxilium vocare animus fuit, sed multo melioribus potitus sum, cum Societatis beneficio codices praestantissimos per Germaniam et Italiam inspicere, aliorumque lectionibus uti mihi contigerit. Editionis igitur nostrae Annalium Laurissensium subsidia fuerunt:
 
 
-[0359D] {#pl.104.0359d}
+[359D] {#pl.104.359d}
 1. Codicis Laureshamensis « membranacei pervetusti » apographum, a Canisio Lectt. Antiqq. tom. III, p. 187 seqq., vulgatum. Pertingit usque ad finem anni 788, continuatione annorum 789, 790, 791, 792, 795, subjecta, quam cum, ab altera continuatione plane diversam, in Annalibus Laureshamensibus reperire liceat, hic tantum ultima ejus verba, satis corrupta, exhibenda sunt: » Sed et in Burgundia et Francia pervalida fuit. Et cum dominus Pippinus rex inde pergeret, Sarraceni qui in Hispania erant, existimantes quod Avari contra regem dimicassent, egressi de finibus suis in aliquam Indiae partem, conjungentes se invicem ad partem nostram, multi ibidem ceciderunt de utraque parte. » De fide editionum Canisii cum alias jam satis constet, non est quod miremur, stylum et alia non pauca (si quidem certa conjectura ducimur) ab illo bonae Latinitatis nimium studioso immutata esse. Quod ut clarius prodeat, pauca exempla vel uno anno 787 desumpta sufficient Ubi Codices legunt: Et tunc rebellati sunt iterum Saxones, Quo audito a supradicto filio domni Caroli regis, obviam eis accessit, ut in Benevento non introisset, et omnes voluntates praefati domni regis adimplere cupiebant, unde et domnus apostolicus multum se interponens postolando iamdicto domno rege. Et ipse domnus rex respondit apostolico hoc se voluisse, apostolicus vero cum cognovisset de instabilitate vel mendacia eorum, statim supra ducem eorum vel suis consentaneis anathema posuit, Canisius edidit: Saxones tunc iterum rebellarunt, Quo audito, supradictus filius domni Caroli regis obviam ivit eis, ne Beneventum intraret, quia vellet omnes voluntates regis adimplere, unde et domnus apostolicus multum se interponens precando domnum regem, qui respondit se voluisse, apostolicus vero cum cognovisset instabilitatem mandati eorum, statim supradictum ducem cum consentaneis suis anathemate feriit. Quae cum ita sint, hanc editionem, ob nominis Laureshamensis reverentiam primo certe loco collocandam, minus tamen presse secutus sum.
 
 
-[0360B] {#pl.104.0360b}
+[360B] {#pl.104.360b}
 2. Plurimum e contra codici bibliothecae Christinae reginae num. 617 signato tribuendum erat, quem ab excellentissimo domino libero barone de Stein detectum, Romae in usus nostros verti. Est membranaceus, formae quam dicunt in octavo, saeculi noni, ut ectypon huic paginae adjectum testatur, manu fida et diligenti, quaeque raro a vero aberraret, exaratus. Excidit initium operis usque ad anni 777 vocem placitum hoc vocabulo, tum folium unum anno 787, alterum annis 791-794, et finis Annalium post anni 813 vocem recesserunt. Opus inde ab anno 741 incoepisse, ex numero cuilibet anno adjecto apparet, cum, exempli gratia, annus 778 pro capitulo 37 computetur; iidem numeri in codicibus 5 et 7 occurrunt. De origine codicis nihil constat; ego eum a
 
 
-[0360C] {#pl.104.0360c}
+[360C] {#pl.104.360c}
 3. Petaviano, cujus aliquot lectiones Chesnius in margine editionis suae excerpsit, non alium esse, persuasum mihi habeo; nam omnes lectiones illae cum Vaticanis accuratissime concordant, nec dubium movere debet quod anno 778 ordiri dicitur, cum ultima quae exstant anni praecedentis verba a Chesnio neglecta esse possint. Alexandri Petavii libros magna ex parte in Christinae reginae bibliothecam transisse satis constat, et codex 617 Petavii nomine inscriptus est. Chesnii tamen tempore folium, quod jam an. 791-794 desideratur, nondum exciderat.
 
 
-[0360D] {#pl.104.0360d}
+[360D] {#pl.104.360d}
 4. Primum Annalium Fuldensium auctorem ex codice Annalium, qui proxime ad codicem 2 sive 3 accederet, hausisse, ex iis quae anno 792 et 804 referunt patet. Cum vero consilio et dictione opus plane diversum a nostro habendi sint, raro ad eorum auctoritatem recurrimus.
 5. Codex bibliothecae Caesareae Vindobonensis, in catalogo historiae ecclesiasticae numero 90 signatus atque sub finem saeculi IX scriptus, praeter Annales nostros gesta Romanorum pontificum, gesta regum Francorum cum continuatione usque ad annum 741, et nonnulla alia minoris momenti complectitur, a scriptore rubricis appositis ita conjuncta, ut ecclesiasticam inde civilemque historiam ab exordio Romanae Ecclesiae et gentis Francorum usque ad Lotharii imperatoris tempora effingeret. Hoc fuit, quod, cum de Caroli majoris domus obitu in fine Continuationis Fredegarii jam relatum esset, annus Annalium 741, que alia de re nulla sermo est, omitteretur, annoque 768, cui ab initio idem quod in caeteris Annalium codicibus legitur ascriptum esset, una linea erasa, rubrica Incipit Gesta Caroli Magni regis et Carlomanni fratris eius insereretur. Anno 814 vocem excessit excipit rubrica Finiunt Gesta domini Karoli Magni et praecellentissimi Francorum imperatoris, sequiturque pars secunda Vitae ab Eginhardo scriptae et reliqua pars Annalium, rubrica Incipit Gesta Hludovvici imperatoris filii Karoli Magni imperatoris insignita.
 
 
-[0363A] {#pl.104.0363a}
+[363A] {#pl.104.363a}
 6. Alter codex Vindobonensis, catal. historiae profanae num. 989, item membranaceus in quarto, saeculi undecimi, omissis annis 741-770, reliquis titulum Incipiunt certamina Magni Karoli regis contra Saxones et alias multas gentes praeponit. Est ejusdem ordinis ac codex quintus, uterque una cum Annalibus Eginhardi et Fuldensibus anno 785 conjurationem Hardradi a caeteris omnibus omissam recenset, atque anno 793 Pippini conjurationem eo quo illi loco collocat. Quoad scribendi rationem et orthographiam nonnunquam codicis secundi lectionem fideliter refert, aliquoties tamen longius ab ea recedit.
 
 
-[0363B] {#pl.104.0363b}
+[363B] {#pl.104.363b}
 7. Quem Chesnius nactus erat codicem vetustum Antonii Loiselii, postea Francisci Thuani, codicis secundi apographum esse, nemini dubium erit, qui utrumque in verbo recesserunt anno 813 deficere resciverit; nobis igitur Chesnianae editionis auctoritas quasi nulla, praecipue cum non integrum codicem suum exhibeat, sed Canisii temeritatem secutus, haud raro pannos ejus novos mutuatus togae vetustae assuat. Exemplo sunt voces anno 776 adhuc et, 778 grassati, 778 in fine reliqui, in nullo codice obviae, et a Canisio, relicto antiquo vocabulorum ordine vel sensu auctoris non intellecto, perperam introductae.
 7b. Cum in codicibus jam enumeratis narratio de oppugnatione Buriaburgensi, quae tota codici Laureshamensi deest, anno 774, in caeteris autem anno 773 ascripta sit, Reginonis Chronicon, quod illos sequitur, hoc loco attingamus necesse est.
 
 
-[0363C] {#pl.104.0363c}
+[363C] {#pl.104.363c}
 8. Perpaucae codicis baronis de Crassier lectiones a Bouqueto prolatae, eum codicibus nostris 2, 5, 6, persimilem esse evincunt.
 9. Annales Bertiniani nostros perpaucis adjectis integre describunt, ita ut vel anno 807 verba adnotare potuimus de stella Mercurii dicta retineant, ideoque, ubi Chesnii manus effugerunt, genuinae lectioni, qualis in codicibus 2, 5, 6, 8, servatur, confirmandae conducunt.
 9b. Idem locum habet in Annalibus Metensibus, qui ex Bertinianis et Reginone prodierunt;
@@ -76,7 +75,7 @@ Editiones anteriores omnes codici tum Laureshamensi, Loiseliano et Baronis de Cr
 11. In Caroli Magni Vita auctore monacho coenobii sancti Eparchii Engolismensis, a Chesnio ex codice vetustissimo bibliothecae Thuanae, tom. II, p. 68-87, vulgata;
 
 
-[0363D] {#pl.104.0363d}
+[363D] {#pl.104.363d}
 12. In Annalista Saxone, apud Eccardum in Corp. SS. medii aevi, tom. I, p. 133 sqq.
 Tribus praeterea fragmentis uti licuit:
 13. Chisiano membranaceo saeculi X exeuntis. Chronico Benedicti monachi sancti Andreae, fragmenta annorum 760-64, 766-768, 773, 774-776, 780, 781, 783, 786-788, 794, 796, 799, 804, 805, 808, 810, 814, 815-824, 826, 827, 829, inspersa sunt, oratione in pessimum versa.
@@ -86,43 +85,43 @@ Tribus praeterea fragmentis uti licuit:
 Quorum ope an genuinam operis lectionem restituerimus, penes lectorem judicium esto.
 
 
-[0364A] {#pl.104.0364a}
+[364A] {#pl.104.364a}
 In edendis Eginhardi Annalibus hi codices et editiones ad manus fuerunt:
 1. Codex bibliothecae Caesareae Vindobonensis, in Catalogo historiae profanae n. 654 signatus, membranaceus, in 4o, saeculi X, Vitam Caroli Annalibus praemittit. Est omnium quos videre licuit aetate, arte et diligentia scriptoris praestantissimus, cujus igitur lectionem semper aut adoptavimus, aut in notis retulimus. Ut plurimum scribit adspirare, adgredi, etc.; conpono, contemno aut contempno, inmaturus, etc.; operiri, opidum, incolomis, hii, saepius regi loco rei; anno 777 privare loco carere; 779 revertisset; 798-799 verteretur et versio loco reverteretur et reversio. Anno 822 et 823 duo folia exciderunt; aliam lacunam an. 824 et 825 offendimus. De origine codicis nihil comperi; apographum ejus exstat in bibl. Caesarea in catal. hist. prof. n. 154 chart. in fol.
 2. Codex olim monasterii celebris Beccensis, jam bibliothecae Regiae Parisiensis n. 5924, cujus collationem diligentissimam D. Carolo Weber debemus. Excidit initium usque ad vocem an. 743 Carlomannus et Pippinus junctis copiis, tum folium unum an. 773, 774, 775, et voces graviter fuerant desolati an. 824. Quae cum et in codicem Beccensem, cujus apographa chartacea in bibl. Caesarea Vindobonensi catal. Theologorum n. 269 anni 1540, et in bibliotheca Vaticana n. 3849 saeculi XVI cum editis contuli, et in regium Parisiensem, et in Duchesnii lectiones ex codice cardinalis d' Armagnac excerptas cadant, codicem illum Beccensem primum in cardinalis tum in regis bibliothecam illatum esse conjicimus. Cui quidem sententiae firmandae caeterae omnes lectiones conferunt, praeter paucas a Chesnio allatas, quas editori vitio vertas. Ipse vero codex saeculo X aut XI scriptus, a Vindobonensi raro et nonnisi in minimis recedit.
 
 
-[0364B] {#pl.104.0364b}
+[364B] {#pl.104.364b}
 3. Codex bibliothecae publicae Trevirensis, cujus collationem vir. cl. Wyttenbach, bibliothecario Trevirensi et socio rei nostrae studiosissimo debemus, membranaceus, saeculi XI in universum cum anterioribus concordat, nonnunquam tamen lectionem minus sinceram exhibet. Anno 751 et 752 loco vacuo dedicationem monasterii Laureshamensis multo post perfectam refert.
 
 
-[0364C] {#pl.104.0364c}
+[364C] {#pl.104.364c}
 4. Codex bibliothecae regiae Hannoveranae, membr., in 4o, saeculi XII, Vitam Caroli, Annales et monachum Sangallensem continet. Codici primo adhaeret, scribendi modus in vocibus iustitia, opportunus, sollempnis et his similibus paulo diversus.
 5. 6. Eadem exhibent codices bibliothecae Caesareae Vindobonensis saeculi XIV, membranacei, in 4o, Catal. hist. ecclesiasticae n. 110, et historiae profanae n. 990, qui Hannoverani vestigia tam presse legunt, ut si non ex eo, saltem ex eodem eum illo fonte fluxisse judicandi sint. Ratione enim habita quod in saeculi XIV codicibus lectiones degenerare par erat, plerumque tamen tam quartus cum quinto, et quintus cum sexto, quam sextus cum quarto vel in vitiis suis concordant. Qua de re, exempli gratia, quae in lectionibus ad an. 800, 813, 819, 820, 822, 824, 826, retulimus, conferenda sunt.
 
 
-[0364D] {#pl.104.0364d}
+[364D] {#pl.104.364d}
 7. Freheri editio in corpore Francicae Historiae, tom. II, p. 381 sqq., codice monasterii sancti Germani Parisiensis nititur, qui ejusdem quidem ordinis ut codices 1, 2, 3, 4, nonnullas tamen interpolationes, tam de rebus S. Germani, quam ex anonymi Vita Ludovici Pii desumptas, praefert. Dictionem aut scriba aut editor aliquoties immutavit; singulas praeterea lectiones, ut ex libro bibliothecae Guelferbytanae ab Eberto nostro mecum communciato apparet, Freherus nunc Nuenarianas servavit, nunc ex codice suo alias substituit, ita ut, exempli gratia, an. 768 lectio marginalis, al. Orowicus, ad codicem S. Germani, an. 733, al. Viburg, ad editionem principem pertineat.
 8. Codex bibliothecae regiae Monacensis a sociis quidem nostris collatus erat, sed collationis ipsius miro fortunae lusu hucusque compotes fieri non potuimus, nec tamen eapropter editionem parum inde utilitatis percepturam reprimere visum est. Liber, ut Docenius refert ( Archiv. d. G., tom. II, p. 89 sqq. ) olim monasterii S. Mangi in Stadt-am-Hof saeculi XII, in 4o, foliorum 167, quatuor libris Eginhardi Vitam Caroli, Annales et monachi Sangallensis Gesta Caroli et alia nonnulla continet, quamobrem haud magis Annalium quam monachi Sangallensis lectionem a codicibus 4, 5, et praecipue 6, discrepare, credo.
 
 
-[0367A] {#pl.104.0367a}
+[367A] {#pl.104.367a}
 9. Nuenarii editio princeps, an. 1524 Coloniae in 4o vulgata, anno 774 ex annalibus Laurissensibus minoribus eadem de monasterio Laureshamensi addit, quae in codice Treverensi annis 751 et 752 adjecta sunt; nec in aliis, dictione excepta, quam Nuenarius pro voluntate sua formaverit, ita longe inter se distant; verbi gratia anno 811 in utroque Bernardus comes deest, anno 820 utrobique Carniolenses qui Carcasavum fluvium habitant legitur.
 
 
-[0367B] {#pl.104.0367b}
+[367B] {#pl.104.367b}
 10. Fragmentum Ambergense, viri cl. Moritz, professoris et bibliothecarii publici, manu descriptum et nobiscum summa humanitate communicatum, codicibus 1 et 2 constanter adhaeret. Est membranaceum, et inde a voce in terram Sclavorum qui dicuntur Sorabi anno 806 usque filios suos regni anno 821 pertingit.
 11. Codex chartaceus saeculi XV, quem anno 1823 in bibliotheca Modenensi lustravi, Caroli Vitam, Annales et monachum Sangallensem pro quatuor libris computatos continet; una anni 743 lectio Ochsenburg, quominus in eo conferendo oleum et operam perderem, suffecit.
 
 
-[0368A] {#pl.104.0368a}
+[368A] {#pl.104.368a}
 12. Codex bibliothecae electoralis Casselanae inter historicos n. 5 signatus, praeter alia eosdem quatuor libros eodem ordine anno 1498 scriptos exhibet, nec vox Ochsenburg desideratur. Aliquot ejus lectiones margini secundae editionis Reuberianae adjectae sunt.
 Caeterae editiones, Coloniensis anni 1561 (1562) in 12o, Lipsiensis an. 1616 in 4o, Reuberiana prima et secunda an. 1584, et 1726, Chesniana an. 1636, Leukfeldiana an. 1707, nec non Bouquetiana an. 1744, Nuenarianam rursus exprimunt. Lectiones aliquot codicis cardinalis d' Armaguac a Chesnio primum excerptas Bouquetus textui subjecit, quibus tamen raro ad textum emendandum usus est. Nostrae editionis ratio ea est, ut codicum quos recensuimus auctoritate textum genuinum restitueremus, lectiones praecipuas, cum editionum Nuenarii et Freheri, tum codicibus, 1, 2, 3, 4, 5, 6, proprias afferremus, parvipensis quae editorum arbitrio innovata essent. Notas ex instituti nostri consilio paucas adjecimus.
 
 
-[0368B] {#pl.104.0368b}
+[368B] {#pl.104.368b}
 Ex scriptoribus medii aevi, quorum non pauci opere nostro, quale in Annalium Laurissensium continuatione usque ad an. 829 exhibetur, usi sunt, hic tantum praeter Eginhardum, Annalium Fuldensium usque ad annum 838, quo obiisse existimandus est, scriptorem, subaequalem Vitae Ludovici Pii auctorem adducimus, in narratione annorum 814-829 nostros aperte secutum: Eginhardi annales poeta Saxo Lamspringensis Arnulfo regnante versibus expressit.
 
 
-[104] {#pl.104.104}
+[104] {#pl.104.104.2}
 Nuenarius, quemdam Benedictinae religionis monachum; Freherus, praefatione in Anonymi Vitam Ludovici Pii, ut opinor, ductus, Adelmum sive Adhemarum auctorem praedicaverat.

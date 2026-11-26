@@ -1,17 +1,17 @@
 ---
-id: pl.204.6975
-sigla: pl.204.literary-notice-on-saint-stephen-of-muret
+id: pl.204.6975.la
+work: pl.204.6975
 title: "Literary notice on Saint Stephen of Muret"
-work: "Literary notice on Saint Stephen of Muret"
 creator: "The Maurist Editors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 204"
+authority-type: father
+edition: "PL 204"
 columns: "204"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6975.xml)"
 status: current
-anchors: "sigla.reference — {#pl.204.colN}"
+anchors: "migne-column — {#pl.204.colN}"
 ---
 
 # Literary notice on Saint Stephen of Muret
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.204.colN}"
 **Author**: The Maurist Editors  
 **Series**: PL 204  
 **Columns**: 204  
-
 [204] {#pl.204.204}
 Notitia litteraria
 NOTITIA LITTERARIA.( Histoire littéraire de la France par des religieux Bénédictins, t. XII, p. 416.)
@@ -44,5 +43,5 @@ Il a paru deux éditions in-12 des Maximes de saint Etienne, à Paris, en latin 
 5o D. Montfaucon indique parmi les manuscrits de la bibliothèque de Saint-Victor de Paris, une lettre de saint Etienne: Stephani primi patris Grandimontanorum.
 
 
-[204] {#pl.204.204}
+[204] {#pl.204.204.2}
 Vit. S. Steph. ap. Mart., t. VI, Coll., p. 1056; Mab. Ann. lib. LXIV, n. 112. T. VI, Ann. lib. LXXIV, n. 91. An. lib. LXIV, n. 37 et n. 112. An. lib. LXIV, no 37 et 112. Polycrat., lib. VII, c. 23. Préf. de la trad., p. 7. Préf., p. 14. Vit. Hug. apud Mart., t. VI Ampl. Coll., p. 1155. Préf. p. 8. Vide c. 3, 4, 5, 6, 7, 8, 9, 10, 12, 16. Mart. Ampl. Coll. t. VI, p. 1043 et suiv. Sic et sic admonent nos, ignorantes equidem sub specie bonitatis, fieri Simoniacos; sed absit a nobis divinum vendere officium! Opus est enim mercenarii tunc orare cum aliquid datur, et a precibus cessare, cum nihil datur.

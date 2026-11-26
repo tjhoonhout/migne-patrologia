@@ -1,25 +1,24 @@
 ---
-id: pl.218.3957
-sigla: pl.218.statistical-index-of-authors
+id: pl.218.3957.la
+work: pl.218.3957
 title: "Statistical Index of Authors"
-work: "Statistical Index of Authors"
 creator: "The Editors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 218"
-columns: "218–0264"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 218"
+columns: "218–264"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3957.xml)"
 status: current
-anchors: "sigla.reference — {#pl.218.colN}"
+anchors: "migne-column — {#pl.218.colN}"
 ---
 
 # Statistical Index of Authors
 
 **Author**: The Editors  
 **Series**: PL 218  
-**Columns**: 218–0264  
-
+**Columns**: 218–264  
 [218] {#pl.218.218}
 Index auctorum statisticus
 VI. INDEX AUCTORUM STATISTICUS NOVO DIGESTUS ORDINE, IN QUO SCILICET UNUSQUISQUE SCRIPTOR AD SUAM REVOCATUR DIOECESIM. (Numerus primus, annum; secundus, tomum; tertius, columnam designat.)
@@ -42,7 +41,7 @@ Egbertus (S.) archiep., 729, LXXXIX, 378 . Alcuinus diacon., Caroli Magni magist
 ### In dioesesi Exoniensi.
 
 
-[0238] {#pl.218.0238}
+[238] {#pl.218.238}
 In dioesesi Exoniensi.
 Bartholomaeus episc., 1171, CXCIX. 305 , CC, 1461 .
 
@@ -81,7 +80,7 @@ Eardulfus episc., 756, XCVI, 833 . Gandulfus episc., 1108 , CLIX, 836 . Ernulfus
 ### In dioecesi Schireburnensi.
 
 
-[0239] {#pl.218.0239}
+[239] {#pl.218.239}
 In dioecesi Schireburnensi.
 Aldhelmus (S.) episc., 709, LXXXIX, 64.
 
@@ -127,7 +126,7 @@ Ansbaldus monach., 712, LXXXIX, 544 , 545 . Columbanus abb. S. Trudonis, 850 , C
 ### In dioecesi Mechliniensi.
 
 
-[0240] {#pl.218.0240}
+[240] {#pl.218.240}
 In dioecesi Mechliniensi.
 Philippus Parcensis abb. saec. XII, CXCVII, 276 . Franco abb. Affligemensis, 1125, CLXVI, 716 . Fulgentius abb. Affligemensis, 1125 , CLXVI, 717 .
 
@@ -161,7 +160,7 @@ Constantius episc., 651, LXXXVII, 217 , 258 . Evantius abb. Troclarensis, saec. 
 ### In dioecesi Ambianensi.
 
 
-[0241] {#pl.218.0241}
+[241] {#pl.218.241}
 In dioecesi Ambianensi.
 Berthefredus episc., 662, LXXXVIII, 1178 . Angilbertus (S.) Centulensis abbas, 804 , XCIX, 842. Adalhardus (S.) abb. Corbeiens., 826 , CV, 533 . Jesse episc., 834 , CV, 780 . Druthmarus Christianus Corb. monach., 850 , CVI, 1261 . Nithardus S. Richarii abbas. 853, CXVI, 36. Paschasius Radbertus abb. Corb., 865 , CXX, 9 . Ratramnus Corb. monach., 868, CXXI, 9, 1153 . Angilbertus Corb. abb., 890 , CXXIX, 84 . Angelrannus abb. S. Richar. Centul., 1045 , CXLI, 1421. Guido episc., 1077 , CXLVI, 1507 . Fulco abb. Corb., 1090 , CL, 1431. Godefridus (S.) episc., 1115 , CLXII, 732. Gerwinus episc., 1119 , CLXII, 647 , 658 . Guarinus episc., 1138 , CLXXXIX, 1065 . Gaufridus major comm. S. Richarii, saec. XII; CLXXXVI, 1363 . Nicolaus abbas Corbeiae, 1150 , CLXXXVI, 1416 . Theodoricus episc., 1148 , CLXXXVI, 1359 , 1362 . Walterius Camerarius Corb., 1148 , CLXXXIX, 1181 . Hugo de Folieto, 1174 , CXCVI, 1553. Algrinus decan., 1200 , CCVI, 20 . Nicolaus, 1203, CLX, 409 .
 
@@ -192,7 +191,7 @@ Suavius abb. S. Severi in capite Vasconiae, 1107, CLVII, 476.
 ### In dioecesi Audomarensi.
 
 
-[0242] {#pl.218.0242}
+[242] {#pl.218.242}
 In dioecesi Audomarensi.
 Felix presbyter, 745, LXXXVIII, 1304 , 1305 . Adalardus, Sithivensis abbas, 853 , CXXXVI, 1229 , 1273 . Folquinus monach. Sanbertinian., 975 , CXXXVI, 1181. Bovo abbas S. Bertini, 1065 , CXLIII, 1369 ; CXLVII, 1141 . Folcardus Sithiv. monach., 1080, CXLVII, 1084 . Ebrardus Watinensis monasterii canonic. Regul., 1089 , CXLIX, 1513 .
 
@@ -231,7 +230,7 @@ Leo episc., 460, LIII, 1013 . Sulpicius (S.), cognomine Pius, episc., 640, LXXX,
 ### In dioecesi Blesensi.
 
 
-[0243] {#pl.218.0243}
+[243] {#pl.218.243}
 In dioecesi Blesensi.
 Theobaldus comes, 1145, CLXXXV, 986 ; CLXXXVI, 1352 , 1365 , 1403 , 1405 ; CC, 1447 . Petrus Blesensis, 1200 , CCVII, 2.
 
@@ -258,7 +257,7 @@ Ageradus episc., 696, LXXXVIII, 1228 . Gosbertus, saec. IX, CXXIX, 1447. Fulbert
 ### In dioecesi Catalaunensi.
 
 
-[0244] {#pl.218.0244}
+[244] {#pl.218.244}
 In dioecesi Catalaunensi.
 Bertoendus episc. 692, LXXXVIII, 1225 . Theudoinus praepositus, 868 , CXXI, 385 . Mantio episc., 902 , CXXXI, 24 . Philippus episc., 1118 , CLXII, 665 , 667 . Guillelmus de Campellis episc., 1121 , CLXIII, 1037 Gaufridus episc., 1142 , CLXXIII, 1393. Bartholomaeus episc., 1151 , CLXXXI, 1722.
 
@@ -321,7 +320,7 @@ Victurius episc., saec. V, LIV, 232 . Amedeus comes, 1025 , CXLII, 1042 . Bruno 
 ### In dioecesi Kemperlegiensi.
 
 
-[0245] {#pl.218.0245}
+[245] {#pl.218.245}
 In dioecesi Kemperlegiensi.
 Gurhedenus monachus Kemperleg., 1118, CLXXII, 1327 .
 
@@ -344,7 +343,7 @@ Warnaharius (S.) presbyt., 615, LXXX, 186. Sichelmus dux, 663 , LXXXVIII, 1167 .
 ### In dioecesi Lugdunensi.
 
 
-[0246] {#pl.218.0246}
+[246] {#pl.218.246}
 In dioecesi Lugdunensi.
 Eucherius (S.) episc., 449, L, 685. Viventiolus episc., 540, LXVII, 994 ; LIX, 272 . Veranus (S.) episc., 586 , LXXII, 700 . Annemundus (S.) episc., 656 , LXXXVII, 474 ; LXXXVIII. 1164 . Leidradus episc., 816 , XCIX, 854 . Agobardus (S.) episc., 840 , CIV, 30 . Amulo episc., 853 , CXVI, 77 . Florus diac., 860 , CXIX, 9 . Remigius (S.) episc., 865 , CXXI, 985 . Halinardus episc., 1052 , CXLII, 1333 . Unibertus archiep., 1072 , CLXXXVI, 1411 . Gebuinus archiep., 1082 , CXLVII, 1209 . Hugo archiep., 1136 , CLXXII, 1326 . Jocerannus archiep., 1136 , CLXXII, 1326 . Falco archiep., 1141 , CLIII, 1125 . Guichardus archiep., 1180, CXCIX, 1092 . Joannes de Belmeis archiep., 1193 , CCIX, 877 . Rainaldus archiep., 1213, CLIII, 936 .
 
@@ -371,7 +370,7 @@ Widericus comes, 626, LXXXVIII, 1159 . Abbo (S.) episc., 651 , LXXXVII, 217 , 26
 ### In dioecesi Monspeliensi et Magalonensi.
 
 
-[0247] {#pl.218.0247}
+[247] {#pl.218.247}
 In dioecesi Monspeliensi et Magalonensi.
 Benedictus (S.) Anianensis abb., 821, CIII, 394 . Galterus ab Insulis episc., 1110, CLVII, 714 .
 
@@ -406,7 +405,7 @@ Germanus (S.) episc., 576, LXXII, 77. Blidegisillus diaconus, 640 , LXXXVIII, 11
 ### In dioecesi Petragoricensi.
 
 
-[0248] {#pl.218.0248}
+[248] {#pl.218.248}
 In dioecesi Petragoricensi.
 Paulinus, 490, LXI, 1007. Willelmus episc., 1121 , CLXVI, 851 . Heribertus monach., 1150, CLXXXI, 1720.
 
@@ -437,7 +436,7 @@ Remigius (S.) archiep., 533, LXV, 961 . Mappinius episc., 550 , LXVIII, 44 . Son
 ### In dioecesi Rothomagensi.
 
 
-[0249] {#pl.218.0249}
+[249] {#pl.218.249}
 In dioecesi Rothomagensi.
 Victricius (S.) episc,, 408, XX, 438 . Audoenus (S.) episc., 659 , LXXXVII. 482 . Maurilius (B.) episc., 1067 , CXLIII, 1376 . Joannes archiep., 1079 , CXLVII. 9 . Joannes Fiscamnensis abb., 1079 , CXLVII, 444. Willelmus Calculus Gemmetic. monach. 1087 , CXLIX, 780 . Rogerius monach. Beccensis, 1090, CL, 1431. Theodoricus S. Audoeni monach., 1090 , CL. 1188 . Guillelmus archiep., 1111 , CLXII, 650 , 683 . Hugo archiep., 1164 , CXCII, 1112 ; CLXXXVI, 1399 , 1430 , CLXXIX, 670 . Rotrodus archiep., 1183 , CXC, 672 . Nicolaus de Monte Rothomag., 1170 , CXC, 679 . Alexander Gemmeticensis abb. 1200 , CCV, 920. Walterius archiep., 1207, CCVII, 1166 , 1179 . Franciscus Carreus Beccensis coenobita, an. incert., CL, 691
 
@@ -464,7 +463,7 @@ Drauscius episc., 666, LXXXVIII, 1183 . Engelmodus episc., 864 , CXX, 25. Pascha
 ### In dioecesi Sylvanectensi. (Senlis)
 
 
-[0250] {#pl.218.0250}
+[250] {#pl.218.250}
 In dioecesi Sylvanectensi. (Senlis)
 Frollandus episc., 1065, CXLIII, 1369 . Simon comes, 1076 ; CLIX. 966 . Hugo episc., 1095, CLIX, 974 .
 
@@ -495,7 +494,7 @@ Auspicius (S.) episc., 470, LXI, 1005 . Frotharius episc, 844 , CVI, 864 . Wiber
 ### In dioecesi Turonensi.
 
 
-[0251] {#pl.218.0251}
+[251] {#pl.218.251}
 In dioecesi Turonensi.
 Martinus (S.) episc. 399, XVIII, 9 . Eustochius episc., 460 , LIII, 1013 . Perpetuus episc., 482, LVIII, 752; LXXI, 1149 . Gregorius (S.) episc. an. 595 , LXXI. Chrodobertus episc., 670 , LXXXVII, 1131; LIV, 1424 . Ibbo episc., 720 , LXXXVIII, 1264 . Fredegisus abb. monasterii S. Martini Turon., 834 , CV, 751 . Herardus archiep., 871, CXXI, 761. Hebernus archiep., 891 , CXXIX, 1036 . Martinianus monach., 906 , CXXXI, 24 . Bartholomaeus (B.) abb. Majoris monasterii, 1084 , CXLIX, 394 . Gaunilo Majoris monasterii monach., 1109 , CLVIII, 241 . Gerbaldus donator. saec. XI. CLXII, 1114 . Gislebertus archiep., 1120 , CLXXII, 1325 . Lisiardus cleric. saec. XII, CLXXIV, 1590 Joannes abb. Baugezens., 1200 , CCV, 827 .
 
@@ -541,7 +540,7 @@ Gundobadus rex, 500. LIX, 236 . Clodoveus I rex Francorum, 511, LXXII, 1118. The
 ### II.-- Duces, comites, comitissae, etc.
 
 
-[0252] {#pl.218.0252}
+[252] {#pl.218.252}
 II.-- Duces, comites, comitissae, etc.
 Pipinus dux Austrasiae, 687, LXXXVIII, 1215 , 1219 , 1246 . Drogo dux Burgundiae et Aquitaniae, 691 . Arnulfus dux Burgundionum, 706 , LXXXVIII, 1249 ; LXXXIX, 549 . Carolus majordomus, 741 , LXXXVIII, 1302 ; LXXXIX, 699 . Dodana duci Septimaniae nupta, 840 , CVI, 109 . Willelmus, cognomine Pius, Arvernorum comes et dux Aquitan., 910 , CXXXIII, 843. Odo comes, 1024 , CXLI, 938 . Rodulfus dux Burgundiae, 1019 , CXLII, 1039 , 1041 . Richardus Northmannorum comes II, 1027, CL. 579 . Rodulfus III, cognomento Pius, Burgundionum dux, 1032 , CLI, 1021 . Bernardus Bigorrensis comes, 1064 , CLIX, 958 , 963 Godefridus Bullonius Lotharingiae dux, 1100 , CLV, 369 , 390 . Theobaldus comes Campaniae, 1109 , CLIX, 943 . Balduinus Flandriae comes, 1112, CLXVI, 845. Clementia comitissa Flandriae, 1112 , CLIX, 939 ; CLXII; 664 ; CLXVI, 845. Theodoricus Lotharingiae dux, 1115 , CLXIII, 468 . Conanus dux Britanniae, 1118, CLXXII, 1327 . Theodericus comes Flandriae, 1142 , CLXXXV, 983 , 1826 , 1383 . Matthaeus dux Lotharingiae, 1142 , CLXXXV, 1411 . Radulfus comes Viromandensis, 1147 , CLXXXVI, 1352 , 1355 , 1369 , 1391 , 1403 . Philippus comes Flandriae, 1180, CXCVII, 187 ; CC, 1392 . Balduinus comes Flandriae, 1197 , CCIX, 914 . Margarita comitissa Burgundiae, 1200, CLXXXV, 1458 . Odo dux Burgundiae, 1206 , CCI, 1378 . Gasto vicecomes de Bearn., 1212 , CCXVI, 848 . Guido comes Flandriae, 1297, CLXXXV, 1854 , 1861 .
 
@@ -552,7 +551,7 @@ Drepanius Florus, saec. V, probabiliter idem ac Florus diac. Lugdun.; scribit en
 ### SCRIPTORES GERMANICI, BOHEMIAE, SAXONIAE, BAVARIAE.
 
 
-[0253] {#pl.218.0253}
+[253] {#pl.218.253}
 SCRIPTORES GERMANICI, BOHEMIAE, SAXONIAE, BAVARIAE.
 
 ### In dioecesi Augustana.
@@ -614,7 +613,7 @@ Thietmarus episc., 1018, CXXXIX, 1184
 ### In dioecesi Mindensi.
 
 
-[0254] {#pl.218.0254}
+[254] {#pl.218.254}
 In dioecesi Mindensi.
 Henricus episc., 1149, CLXXXIX, 1219 , 1328 , 1330 , 1343 . Wernerus episc., 1156 , CLXXXIX, 1439 .
 
@@ -669,7 +668,7 @@ Adalbertus presbyt. et monach. Nemetensis, 1079, CXCVIII, 1141 , 1166 . Heymo mo
 ### In dioecesi Trevirensi.
 
 
-[0255] {#pl.218.0255}
+[255] {#pl.218.255}
 In dioecesi Trevirensi.
 Nicetius (S.) episc., 551, LXVIII, 361; LXXI, 1166 . Angelbertus donator, 709, LXXXIX, 542 . Adela abbatissa Palatioli juxta Treviros, 732 , LXXXVIII, 1286 . Amalarius archiep., 805 , CI, 1288. Theganus chorepisc., 843, CVI, 401 . Wandalbertus Prumiensis monach., 870 , CXXI, 574 . Smaragdus monach. S. Maximini Trevir., 900 , CXXIX, 1022 . Teutgaudus archiep., saec. IX, CXXIX, 1390 . Ratbodus archiep., saec. IX, CXXIX, 1396 . Regino Prumiensis abb., 915 , CXXXII, 9 , 483 . Sigehardus monach. S. Maximini Trevir., 963 , CXXXIII, 965. Poppo archiep., 1045 , CXLI, 1398 , 1368 . Guenricus scholast., 1054 , CXLIII, 1361 . Theodericus monach. S. Matthiae Trevir., 1010 , CLIV, 1234, 1252. Eberwinus abb. S. Martini Trevir., saec. XI, CLIV, 1214. Thiofridus abb. Efternacensis, 1108, CLVII, 294 . Berengosus abb. S. Maximi Trevir., 1112 , CLX, 936. Placidus coenobii Nonantulani prior, 1119, CLXIII, 613 . Albero archiep., 1147 , CLXXXVI, 1361 . Eckbertus abb. Schonaug., 1165 , CXCV, 9. Arnoldus archiep., saec. XII, CXCVII, 181 . Heldericus praepositus S. Simeonis Trevir., saec. XII, CXCVII, 312 . Hillinus archiep., saec. XII, CXCVII, 166 . Richardus abb. Sprinckirsb., saec. XII, CXCVII, 296 . Absalon abb. Sprinckirsb., 1203, CCXI, 12. Godefridus abb. S. Eucharii, 1208 , CCXI, 1305 .
 
@@ -695,7 +694,7 @@ HELVETICI SCRIPTORES.
 ### In dioecesi Aventicensi.
 
 
-[0256] {#pl.218.0256}
+[256] {#pl.218.256}
 In dioecesi Aventicensi.
 Marius episc., 595, LXXII, 792 .
 
@@ -741,7 +740,7 @@ Prudentius poeta, 405, LIX-LX. Maximus episc., 644, LXXX, 610 , 618 . Braulio (S
 ### In dioecesi Compostellana.
 
 
-[0257] {#pl.218.0257}
+[257] {#pl.218.257}
 In dioecesi Compostellana.
 Gerardus presbyt. canonic., 1134, CLXX, 876 . Gerardus familiaris Didaci episc., forte idem ac praeced., CLI, 267.
 
@@ -812,7 +811,7 @@ Alphonsus VIII rex Hisp., 1157, CLIX, 938 , 973 . Fernandus rex Hisp., 1172, CC,
 ### SCRIPTORES PORTUGALLIAE.
 
 
-[0258] {#pl.218.0258}
+[258] {#pl.218.258}
 SCRIPTORES PORTUGALLIAE.
 Potamius Ulyssiponensis episc., 366, VIII, 1409 . Idatius Aquaeflaviensis episc., 460 , LI, 869, 874 , LXXIV, 704 Martinus (S.) Dumiensis, Bracar. episc., 572 , LXXII, 18 . Joannes Biclarensis abb., 595 , LXXII, 860. Fructuosus (S.) Bracar. episc., 670 , LXXXVII, 1088 . Hugo Portucalensis episc., 1134 , CLXX, 876 . Henricus comes Portugalliae, saec. XI, CLIX, 944 . Sancia regina Portugalliae, 1134, CLXXXV, 982 . Alphonsus I Portugalliae rex 1183 , CLXXIX, 935 ; CLXXXII, 675 ; CLXXXVIII, 1675.
 
@@ -870,7 +869,7 @@ Gratianus monach. S Felicis Bonon., 1151, CLXXXVII.
 ### In dioecesi Brixiensi.
 
 
-[0259] {#pl.218.0259}
+[259] {#pl.218.259}
 In dioecesi Brixiensi.
 Philastrius (S.) episc., 387, XII, 1112 . Gaudentius (S.) episc., 420 , XX, 792 , 828. Valerianus episc., 761 , LXXXVII, 1390 . Liodoaldus, 761 , LXXXVII, 1390 . Adelmannus episc., 1061 , CXLIII, 1290 .
 
@@ -929,7 +928,7 @@ Ambrosius (S.) episc., 397, XIV-XVII. Paulinus diacon., 418, XX, 703 . Eusebius 
 ### In dioecesi Nolana.
 
 
-[0260] {#pl.218.0260}
+[260] {#pl.218.260}
 In dioecesi Nolana.
 Paulinus (S.) episc., 431, LXI, 7.
 
@@ -980,7 +979,7 @@ Novatianus presb. Roman. 270. III, 862 , 885 . Symmachus Aurel. praefectus Urbis
 ### In dioecesi Sabinensi.
 
 
-[0261] {#pl.218.0261}
+[261] {#pl.218.261}
 In dioecesi Sabinensi.
 Joannes episc., 1059, CXLIII, 908.
 
@@ -1051,7 +1050,7 @@ Galerius M. imper. Rom., 311, VII, 249 . Constantinus Magn. imper., 337 VI, 32 ,
 ### SCRIPTORES IN IMPERIO ORIENTIS.
 
 
-[0262] {#pl.218.0262}
+[262] {#pl.218.262}
 SCRIPTORES IN IMPERIO ORIENTIS.
 Nestorius patriarc. Constantinop., 439, XLVIII, 757 , 841 , L, 438 , 442 . Flavianus Constantinop. episc., 449 , LIV, 723 , 743 , 749 , 1259 . Eutyches haereticus, abbas Constantinop., 451 , LIV, 713 . Anatolius Constantinop. episc., saec. V, LIV, 854 , 775. Acacius Constantinop. episc., 467 , LVIII, 46 . Epiphanius Constantinop. episc., saec. VI, LXIII, 494, 497, 506, 523 . Joannes Constantinop. episc., 519, LXIII, 443 , 449 . Paulus Constantinop. episc., 647 , LXXXVII, 92 . Maximus (S.) confessor, monach. Constantinop., 662, LXXX, 483 , CXXII, 1194. Joannes Constantinop. archiep., 715 , LXXXIX, 341 . Theodorus (S.) Studita presbyt., 826 , CXXIX, 730 . Tarasius patriarch. Constantinop., saec. VIII, CXXIX, 202 . Nicephorus episc., Constantinop., 828, CXXIX, 511 . Hugo abb. et prior S. Joannis Constantinop., saec. XII, CLV, 127 , CC, 1375 . Alexius imp., 1095 , CLV, 465 . Balduinus Flandriae comes imp. Constantinop., 1197, CCIX, 914 . Henricus frater imp. Constantinop., 1205, CCXV, 706 .
 
@@ -1085,7 +1084,7 @@ Tertullianus presbyt., 245, I - III. Pontius (S.) diacon., 257, III, 1478 . Cypr
 ### In dioecesi Castellensi.
 
 
-[0263] {#pl.218.0263}
+[263] {#pl.218.263}
 In dioecesi Castellensi.
 Cerealis episc., 485, LVIII, 757 .
 
@@ -1171,7 +1170,7 @@ Palladius episc., 417, LXXIII, 1065 .
 ### In dioecesi Hierosolymitana.
 
 
-[0264] {#pl.218.0264}
+[264] {#pl.218.264}
 In dioecesi Hierosolymitana.
 Magnes presb., 280, V, 344. Moschus (J.) saec. VI, LXXIV, 120. Sophronius episc., 640 , LXXIII, 672. Gibertus Magister Hospitalis, 1100 , CLV, 1264 , 1270 Ansellus Cantor S. Sepulcri, 1108, CLXII, 730. Euremarus patriarch., 1117 , CLXII, 677 . Arnulfus patriarch., 1124 , CLV, 1115 , 469 . Willelmus patriarch., saec. XII, CLV, 1111 , 1117 , 1130. Fulco rex Hierosol., 1137, CLV, 1123, 1181. Petrus prior S. Sepulcri 1144, CLV, 1176, 1177, 1189. Milisindis regina, 1152, CLV, 1137. Aimericus rex; saec. XII, CLV, 1238. Amalricus patriarch., 1184, CLV, 1178, 1208, 1221 . Beretinus militiae Templi Magister saec. XII, CLV, 1281 . Terricus Magnus Templariorum praeceptor, 1187, CCI, 1408 .
 

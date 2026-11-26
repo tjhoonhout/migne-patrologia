@@ -1,17 +1,17 @@
 ---
-id: pl.142.1220
-sigla: pl.142.hymn-for-st-odilo
+id: pl.142.1220.la
+work: pl.142.1220
 title: "Hymn for St. Odilo"
-work: "Hymn for St. Odilo"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 142"
+authority-type: father
+edition: "PL 142"
 columns: "142–1044A"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1220.xml)"
 status: current
-anchors: "sigla.reference — {#pl.142.colN}"
+anchors: "migne-column — {#pl.142.colN}"
 ---
 
 # Hymn for St. Odilo
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.142.colN}"
 **Author**: Uncertain author  
 **Series**: PL 142  
 **Columns**: 142–1044A  
-
 [142] {#pl.142.142}
 Hymnus de S. Odilone
 HYMNUS DE S. ODILONE.

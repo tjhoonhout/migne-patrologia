@@ -1,17 +1,17 @@
 ---
-id: pl.032.2780
-sigla: pl.32.on-the-teacher
+id: pl.032.2780.la
+work: pl.032.2780
 title: "On the Teacher"
-work: "On the Teacher"
 creator: "Augustine of Hippo"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 32"
+authority-type: father
+edition: "PL 32"
 columns: "32"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2780.xml)"
 status: current
-anchors: "sigla.reference — {#pl.32.colN}"
+anchors: "migne-column — {#pl.32.colN}"
 ---
 
 # On the Teacher
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.32.colN}"
 **Author**: Augustine of Hippo  
 **Series**: PL 32  
 **Columns**: 32  
-
 [32] {#pl.32.32}
 De magistro
 S. AURELII AUGUSTINI HIPPONENSIS EPISCOPI DE MAGISTRO Liber unus.
@@ -205,5 +204,5 @@ Num hoc magistri profitentur, ut cogitata eorum, ac non ipsae disciplinae quas l
 46. Sed de tota utilitate verborum, quae si bene consideretur non parva est, alias, si Deus siverit, requiremus. Nunc enim ne plus eis quam oportet tribueremus, admonui te; ut jam non crederemus tantum, sed etiam intelligere inciperemus quam vere scriptum sit auctoritate divina, ne nobis quemquam magistrum dicamus in terris, quod unus omnium magister in coelis sit (Matth. XXIII, 8-10) . Quid sit autem in coelis, docebit ipse a quo etiam per homines signis admonemur et foris, ut ad eum intro conversi erudiamur: quem diligere ac nosse beata vita est, quam se omnes clamant quaerere, pauci autem sunt qui eam vere se invenisse laetentur. Sed jam mihi dicas velim, quid de hoc toto meo sermone sentias. Si enim vera esse quae dicta sunt nosti, etiam de singulis sententiis interrogatus ea te scire dixisses: vides ergo a quo ista didiceris; neque enim a me, cui roganti omnia responderes. Si autem vera esse non nosti, nec ego nec ille te docuit: sed ego, quia nunquam possum docere; ille, quia tu adhuc non potes discere. Ad. Ego vero didici admonitione verborum tuorum, nihil aliud verbis quam admoneri hominem ut discat, et perparum esse quod per locutionem aliquanta cogitatio loquentis apparet: utrum autem vera dicantur, eum docere solum, qui se intus habitare, cum foris loqueretur, admonuit; quem jam, favente ipso, tanto ardentius diligam, quanto ero in discendo provectior. Verumtamen huic orationi tuae, qua perpetua usus es, ob hoc habeo maxime gratiam, quod omnia quae contradicere paratus eram, praeoccupavit atque dissolvit; nihilque omnino abs te derelictum est, quod me dubium faciebat, de quo non ita mihi responderet secretum illud oraculum, ut tuis verbis asserebatur.
 
 
-[32] {#pl.32.32}
+[32] {#pl.32.32.2}
 Scriptus circiter annum Christi 389. Collatus est (hic liber) cum Mss. Fiscannensi, Michaelino, Beccensi, Victorinis tribus, Navarricis duobus, Remensis ecclesiae uno, Vaticanae Bibliothecae uno; cum lectionibus trium Belgicorum per Lovanienses vulgatis; cumque editionibus Bad. Am. Er. et Lov. Comparavimus praeterea eas omnes editiones initio Retractationum et Confessionum memoratas. [M]. Vide praeterea librum 1, cap. 12, Retractationum, col. 602, a verbis, Per idem tempus, usque ad verba, Velle cum loquimur? [M.] Ναὶ καὶ οὔ. Mss. habent, dixerit praeceperitque rectissime. Ita Mss. At in Edd., ut viveres? uterque tamen ex eadem regula locutus est. In editione Bad. et nostris Mss. hic et infra constanter scribitur per r sarabarae; quo pacto etiam Tertullianus scripsit in libro de Pallio, et in libro de Resurrectione Carnis. Porro autem textus graecus, Dan. cap. 3, V. 94, habet in neutro genere, ta sarabara, quem scribendi modum non pauci sequuntur; improbat vero Hieronymus in Dan. cap. 3, V. 21, vultque legendum saraballa. Ad haec Mss. Fiscannensis et Michaelinus pro, quaedam capitum, habent, quaedam pedum tegmina; et consentanee postea praeferunt, aut quid sint pedes, etc.; cum dicimus pedes, aures, etc.; pedes notans, etc.; denique omittunt, capitum, eo loci ubi legimus, tegmina quidem illa capitum. Contigit isthaec varietas ex varia vocabuli istius interpretatione, quod quibusdam significat tegmina capitum, ut refert Isidorus, lib. 19, cap. 23; aliis, fluxa ac sinuosa vestimenta, ut ipsi Isidoro ibidem placet: pallia, Vatablo aliisque scripturae interpretibus sonat; nonnullis etiam, calceamenta; Hieronymo demum in loco citato braccas seu tibialia. In editione Bad. et nostris Mss. hic et infra constanter scribitur per r sarabarae; quo pacto etiam Tertullianus scripsit in libro de Pallio, et in libro de Resurrectione Carnis. Porro autem textus graecus, Dan. cap. 3, V. 94, habet in neutro genere, ta sarabara, quem scribendi modum non pauci sequuntur; improbat vero Hieronymus in Dan. cap. 3, V. 21, vultque legendum saraballa. Ad haec Mss. Fiscannensis et Michaelinus pro, quaedam capitum, habent, quaedam pedum tegmina; et consentanee postea praeferunt, aut quid sint pedes, etc.; cum dicimus pedes, aures, etc.; pedes notans, etc.; denique omittunt, capitum, eo loci ubi legimus, tegmina quidem illa capitum. Contigit isthaec varietas ex varia vocabuli istius interpretatione, quod quibusdam significat tegmina capitum, ut refert Isidorus, lib. 19, cap. 23; aliis, fluxa ac sinuosa vestimenta, ut ipsi Isidoro ibidem placet: pallia, Vatablo aliisque scripturae interpretibus sonat; nonnullis etiam, calceamenta; Hieronymo demum in loco citato braccas seu tibialia. Er. Lov. si autem ille non sensit. [M.]

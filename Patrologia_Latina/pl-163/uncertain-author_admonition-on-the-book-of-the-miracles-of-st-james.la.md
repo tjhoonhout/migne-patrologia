@@ -1,17 +1,17 @@
 ---
-id: pl.163.1490
-sigla: pl.163.admonition-on-the-book-of-the-miracles-of-st-james
+id: pl.163.1490.la
+work: pl.163.1490
 title: "Admonition on the Book of the Miracles of St. James"
-work: "Admonition on the Book of the Miracles of St. James"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 163"
+authority-type: father
+edition: "PL 163"
 columns: "163–1367"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1490.xml)"
 status: current
-anchors: "sigla.reference — {#pl.163.colN}"
+anchors: "migne-column — {#pl.163.colN}"
 ---
 
 # Admonition on the Book of the Miracles of St. James
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.163.colN}"
 **Author**: Uncertain author  
 **Series**: PL 163  
 **Columns**: 163–1367  
-
 [163] {#pl.163.163}
 Monitum
 MONITUM.( Histoire littéraire de la France, t. X, p. 532.)

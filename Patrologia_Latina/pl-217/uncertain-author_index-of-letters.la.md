@@ -1,17 +1,17 @@
 ---
-id: pl.217.1284
-sigla: pl.217.index-of-letters
+id: pl.217.1284.la
+work: pl.217.1284
 title: "Index of letters"
-work: "Index of letters"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 217"
+authority-type: father
+edition: "PL 217"
 columns: "217"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1284.xml)"
 status: current
-anchors: "sigla.reference — {#pl.217.colN}"
+anchors: "migne-column — {#pl.217.colN}"
 ---
 
 # Index of letters
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.217.colN}"
 **Author**: Uncertain author  
 **Series**: PL 217  
 **Columns**: 217  
-
 [217] {#pl.217.217}
 Index epistolarum
 INDEX EPISTOLARUM INNOCENTII III SECUNDUM LITTERAM INITIALEM ORDINATUS. PRIOR NUMERUS LIBRUM, POSTERIOR EPISTOLAM INDICAT.

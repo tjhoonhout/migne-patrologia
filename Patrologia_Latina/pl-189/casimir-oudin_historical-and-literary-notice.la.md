@@ -1,17 +1,17 @@
 ---
-id: pl.189.7297
-sigla: pl.189.historical-and-literary-notice
+id: pl.189.7297.la
+work: pl.189.7297
 title: "Historical and literary notice"
-work: "Historical and literary notice"
 creator: "Casimir Oudin"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 189"
+authority-type: father
+edition: "PL 189"
 columns: "189–1511"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7297.xml)"
 status: current
-anchors: "sigla.reference — {#pl.189.colN}"
+anchors: "migne-column — {#pl.189.colN}"
 ---
 
 # Historical and literary notice
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.189.colN}"
 **Author**: Casimir Oudin  
 **Series**: PL 189  
 **Columns**: 189–1511  
-
 [189] {#pl.189.189}
 Notitia historico-litteraria
 NOTITIA HISTORICO-LITTERARIA.OUDIN, Script. eccles., t. II, pag. 1288.

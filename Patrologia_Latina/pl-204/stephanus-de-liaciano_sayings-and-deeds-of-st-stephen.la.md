@@ -1,17 +1,17 @@
 ---
-id: pl.204.8440
-sigla: pl.204.sayings-and-deeds-of-st-stephen
+id: pl.204.8440.la
+work: pl.204.8440
 title: "Sayings and Deeds of St. Stephen"
-work: "Sayings and Deeds of St. Stephen"
 creator: "Stephanus de Liaciano"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 204"
+authority-type: father
+edition: "PL 204"
 columns: "204"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/8440.xml)"
 status: current
-anchors: "sigla.reference — {#pl.204.colN}"
+anchors: "migne-column — {#pl.204.colN}"
 ---
 
 # Sayings and Deeds of St. Stephen
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.204.colN}"
 **Author**: Stephanus de Liaciano  
 **Series**: PL 204  
 **Columns**: 204  
-
 [204] {#pl.204.204}
 Dicta et facta S. Stephani
 S. STEPHANI DICTA ET FACTA, Stephani de Liciaco, uti conjicimus, jussu conscripta, et a Gerardo Iterii in Vita ejusdem a se composita inserta.
@@ -148,5 +147,5 @@ Incipiunt versus de virtutibus ejusdem.
 Grandimontensis fundator relligionis Post Christum Stephanus trivit caput ambitionis. Hic fuit Arvernus, natalis gloria gentis, Rex erat aeternus tutela viri sapientis. Christi discipulus fuit in Christo studiosus, Excelsi famulus fuit excelso pretiosus. Se Domino junxit, Deus hunc intrinsecus unxit. Ipse Dei cultor, rigidusque sui fuit ultor. Regi sidereo servire fruique trophaeo Vir contendebat, carnemque domare studebat, Miles regalis mundi scelus exitialis Vincere sudabat, sursumque volare parabat. Nigris praeclarus fuit hostibus hostis amarus, Actibus et dictis erat oppositus maledictis. Hic animam fovit, cui carnem subdere novit. Se Domino vovit, quae sunt removenda removit. Urbis opes sprevit, meritorum culmine crevit. Justitia plenus, dives fuit hic et egenus; Maximus et minimus fuit, et sublimis et imus, Hinc divina virum fecit clementia mirum. Felici vita felix erat hic eremita, Vir fuit angelicus, divinae legis amicus. Provida simplicitas in Patre sacro renitebat; Florida virginitas in Patre pio redolebat; Intima nobilitas hunc maturum faciebat. Cum decus esset ei sublimis progeniei, Nobilitas morum magis hunc reddebat honorum. Virgo columbinus fuit a colubro peregrinus; Vir Domino plenus fuit, a lubricis alienus; Vir Domino gratus meritis erat irradiatus. Diutius lotum cor fixit in aethere totum. In Stephano nituit lumen vivae rationis; In Stephano viguit robusti sudor agonis, Agnus eum docuit fraudem vitare draconis; Agnus ei tribuit robur cassare leonis. Summopere studuit placare caput bonitatis, Et, quantum valuit, caput obruit impietatis. Junctus amore polo gaudebat principe solo. Princeps praeclarus, famulo super omnia charus, Illi solamen felix erat atque juvamen, Et dilectoris custos erat omnibus horis; Vir mentis mundae gemitus promebat abunde, Anxius et laetus fundebat flumina fletus, Culpae culpator, gregis exstitit aedificator. Pacis plantator, litis fuit evacuator, Juris servator, fraudis fuit annihilator. Intus et exterius fieri cupiens homo divus. Stantia quaerebat, labentia despiciebat, Christo vivebat, mundoque mori satagebat, Regia captabat, se regi sacrificabat, Lucida curabat, virtutum luce micabat. Patris sedulitas erroris facta cavebat, Hermicolae bonitas pietatis gesta gerebat, Belligeri probitas inimici tela ferebat, Virginis integritas amplexum regis amabat. Hic caruit vitio tenebrosae duplicitatis, Quod nituit radio reverendae simplicitatis, Credere consilio non cessavit deitatis, Affectu nimio sociari glorificatis, Gliscens corde suo coluit regem pietatis. Ebrius ille fuit dulcedine spirituali, Militiae studuit fore consors imperiali. Hic sibi displicuit luxus miserae brevitatis, Quod sibi rex tribuit vel perpetuae novitatis. Multimodae viguit virtutis nobilitate, Inde frui meruit paradisi prosperitate. Simplex et rectus coelesti melle refectus, Tam dape carnali quam cibo spirituali, Multos pascebat, nudos vestire studebat, Christo reddebat quod Christus ei tribuebat, Pastor laudandus, mirabilis et venerandus, Summi pastoris vigil inquisitor honoris. Impia nolebat, divinum velle volebat. Pectore prudenti plaudebat Cunctipotenti. Regi glorifico psallebat corde pudico. Patri mirando resonabat pectore blando. Regi festivo jubilabat pectore vivo. Laus Psalmatoris vox ejus cordis et oris, Is respondebat menti Dominoque placebat. Nectare divino perfusum pectus habebat, Aures divinas cordis clamore replebat, Et precis ejus odor plus thure Deo redolebat. Ad Domini nutum Domino parere statutum, Dives ditavit, mirandus mirificavit, Summus honoravit, sublimibus adnumeravit. Flos eremitarum lucrum sitiens animarum, Quod nocet horrebat, quod proficit esuriebat, Noxia vellebat, semenque salubre serebat. Saevos mulcebat, lascivos corripiebat, Duros flectebat, depressis subveniebat; Quod lupus urgebat ad ovile redire monebat, Quod manet ardebat, quidquid fugit effugiebat.
 
 
-[204] {#pl.204.204}
+[204] {#pl.204.204.2}
 Confer cap. 57 Sententiarum, Infra. Confer cap. 63 Sentent.

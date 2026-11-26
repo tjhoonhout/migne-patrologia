@@ -1,17 +1,17 @@
 ---
-id: pl.115.505
-sigla: pl.115.historical-notice-on-st-prudentius-of-troyes
+id: pl.115.505.la
+work: pl.115.505
 title: "Historical notice on St. Prudentius of Troyes"
-work: "Historical notice on St. Prudentius of Troyes"
 creator: "Nicolaus Anthony"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 115"
+authority-type: father
+edition: "PL 115"
 columns: "115"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/505.xml)"
 status: current
-anchors: "sigla.reference — {#pl.115.colN}"
+anchors: "migne-column — {#pl.115.colN}"
 ---
 
 # Historical notice on St. Prudentius of Troyes
@@ -19,72 +19,71 @@ anchors: "sigla.reference — {#pl.115.colN}"
 **Author**: Nicolaus Anthony  
 **Series**: PL 115  
 **Columns**: 115  
-
 [115] {#pl.115.115}
 Notitia historica
 NOTITIA HISTORICA IN S. PRUDENTIUM.(Apud Antonium, Biblioth. vet. Hisp.)
 Alphonsi Magni regis tempore, et sub Carolo Crasso Galliis imperante, PRUDENTIUS, Hispanus natalibus, Trecensem in ea gente, ut Hispani, alias alii, Ecclesiam obtinuit. GALINDONEM, seu GALINDUM, cognomento PRUDENTIUM, vocant eum Annales Bertiniani 1 ad annum 861, ut inde magis confirmetur natione Hispanum fuisse: quod in iisdem legitur Annalibus, auctoris fere aequalis, qui ad annum usque 882 res in Francia gestas persecutus est. Hispaniensem quippe hanc fuisse appellationem, Galindus Aragoniae comes II, Azenarii filius, e monumentis hujusce regni antiquis affatim notus 2 , dubitare nos haud sinit. Quid vero impedit ex eadem progenie cum Galindo nostro Prudentio fuisse? nam et vixisse pares; obitus Galindi comitis post annum saecularem octingentesimum, ut fama est, contingens, evincit manifeste. Galindo item Eneconis apud Eulogium martyrem in epist. ad Wiliesindum Pampilonensem episcopum istius regionis homo fuit: ad quem Eulogium scriptis scholiis Ambrosius Morales in tabularii Compostellanae Ecclesiae tribus vetustissimis diplomatibus affixum Galindonis nomen sese vidisse ait.
 
 
-[0966C] {#pl.115.0966c}
+[966C] {#pl.115.966c}
 De patria incertus auctor Rerum Frodoberti abbatis, quem Barthius Advers. lib. XVIII, cap. 11, laudat: Erat, inquit, per idem tempus praefatae sedis antistes Prudentius nomine, natione Hispanus, pontificalis vitae institutione clarissimus, in divinis rebus undecunque non mediocriter eruditus. Imo et ipse Prudentius in carmine quodam ad codicem Evangeliorum praevio Hispania genitum se, ac Celtas deductum, ibique altum ait. Apprime litteris eruditum virum anonymus idem Bertinianus auctor appellat. Multus quoque est Lupus Ferrariensis in eo laudando. Inter recentiores Barthius sui saeculi litteratorum facile principem vocat lib. XLIV Adv., cap. 19, ubi et subjungit: Eruditissimum eum episcopum fuisse clamant coaetanei omnes, et imitatio optimorum auctorum eo aevo admodum rara. Et lib. XVIII, cap. 11: Cordatum et scientem antiquitatis vocat.
 Interfuisse legitur pluribus Galliarum synodis episcopus, Parisiensi anno 846; Turonensi IV (alias Parisiensi ex observatione Philippi Labbei 3 anno 849; Suessionensi II, 853. Ad eum directam S. Leonis papae IV epistolam habemus in Conciliorum editionibus 4 ; meminitque Baronius non uno loco 5 . Alia autem, quae ad Nominoium priorem, uti vocant, comitem scilicet Britannicae gentis, a pluribus episcopis, e quorum numero Prudentius Tricassinorum est episcopus, directa, quae inter alias Servati Lupi edita demum a Baluzio fuit: ipsa est synodalis concilii Turonensis sive Parisiensis, cujus antea mentionem fecimus. Sed et ejusdem Lupi ad Prudentium aliam 6 indidem habemus: ex qua destinatum a Carolo utrumque novimus visitandis ac reformandis regni sui coenobiis: quae quidem summae amborum dignitatis et apud regem existimationis praecipua quaedam nota est. Scribit et idem Prudentius cum Senonensis provinciae aliis praesulibus epistolam 99 inter Lupi jam dictas, ad clerum et monachos Ecclesiae Parisiorum, de Aeneae episcopi electione ab iis facta. Habitae inter nostrum atque Remensem antistitem Hincmarum hujus aevi celeberrimum consuetudinis memoria exstat in Flodoardi Remensis Historiae lib. III, cap. 21.
 
 
-[0967B] {#pl.115.0967b}
+[967B] {#pl.115.967b}
 De scriptis vero ejus calumniose et inique censuit jam laudatus auctor Annalium Bertinianorum. Galindo, cognomento Prudentius, inquit, Tricassinae civitatis episcopus, natione Hispanus, apprime litteris eruditus, qui ante aliquot annos Gotescalcho Praedestinatiano restiterat: post felle commotus contra quosdam episcopos secum haeretico resistentes, ipsius haeresis defensor acerrimus, indeque non modica inter se diversa et fidei adversa scriptitans, moritur. Sicque, licet diutino labore fatigaretur, ut vivendi ita et scribendi fidem fecit 7 . Pensanda haec sunt quae de doctrina et scriptis praesumit: quae quidem, uti diximus, calumniose et inique dicta contra Prudentium, Gilbertus Maguinus 8 infra laudandus, et veritas ipsa jam explananda satis convincent.
 Gotescalchus certe, monachus monasterii Orbei dioecesis Suessionensis, hoc tempore quosdam doctrinae de praedestinatione Dei redemptioneque Christi articulos in medium proposuit, multosque sectatores habuit, usque dum in Moguntino concilio, cui Rabanus praefuit ejus urbis antistes, auditus fuit atque damnatus 9 . Idem a Galliae Belgicae episcopis in conventu apud Carisiacum anno 849 denuo in judicium vocatus, iterumque condemnatus, ad Hincmarum tunc Remensem archiepiscopum fuit remissus, ut in custodia detineretur, ut ex epistola Hincmari ejusdem constat ad Nicolaum papam I, quae apud eumdem Flodoardum legitur 10 . Suscitasse hic dicitur ab Hincmaro Gotescalchus Praedestinatianorum antiquam haeresin, in Africa olim Galliaque damnatam, hoc est Pelagianae membrum, de qua idem multis agit Hincmarus, de Praedestinatione Dei et libero Arbitrio ad Carolum Calvum scribens. Cujus Praedestinatianorum sectae, quam Gotescalchus propugnare credebatur, Hincmaro isthaec erant praecipua capita: 1o Deum praedestinasse quosdam ad vitam, pariterque alios ad mortem aeternam. 2o Deum non velle omnes homines salvos fieri, sed eos tantum quos ad vitam praedestinavit. 3o Christum non fuisse mortuum pro omnibus, sed pro his duntaxat qui salvantur. Tria haec unius commatis sunt et ordinis, sed et quartum addidit, quod Deitas triplex sit.
 
 
-[0968A] {#pl.115.0968a}
+[968A] {#pl.115.968a}
 Adversus has haereses Hincmarus praedictus calamum strinxit duabus editis lucubrationibus, quarum prioris pro defensione capitulorum Carisiacensis synodi adversus Gotescalchum, quae Lugdunenses scriptis suis impugnaverant, nuncupatoriam epistolam servavit Flodoardus, lib. III, c. 15. Altera lucubratio integra exstat inter hujus Hincmari opera, cujus etiam Flodoardus capite proxime sequenti recordatur. In his Prudentium nostrum carpit eo quod Gotescalchanis de praedestinatione capitibus consentanea senserit in quadam epistola ad Wenilonem Senonensem, atque hujus provinciae episcopos, de ordinando Aenea Parisiorum episcopo: quam epistolam in praefatione hujus sui De praedestinatione Dei commentarii Hincmarus protulit, passimque toto opere traduxit.
 Sed vere catholicae sunt Prudentii sententiae indignaeque Hincmari censura. Dicit enim: 1o Quosdam a Deo fuisse gratuito praedestinatos ad vitam, quosdam imperscrutabili justitia praedestinatos ad poenam. Sed statim id explicat: Ut id videlicet, sive in salvandis, sive in damnandis, praedestinaverit: quod se praescierat esse judicando facturum, dicente Propheta: Qui fecit quae futura sunt. Consule Suarezium lib. I de Praedestin., cap. 5; Macedum, in doctrinae S. Thomae et Scoti collat. 11, dissert. 3, sect. 1.--2o Sanguinem Christi pro omnibus fusum credentibus; non vero pro his qui nunquam crediderunt, nec hodie credunt, nec unquam credituri sunt. Vide Lupum Ferrariensem, in Collectan., quaest. 3, De sanguine Christi, editum a Maguino cum aliis de Praedestinatione auctoribus: qui Maguinus videndus etiam in Dissertatione histor., cap. 29.--3o Deum omnipotentem omnes quoscunque vult salvare; nec aliquem posse salvari, nisi quem ipse salvaverit; et qui non salvantur, non esse Dei voluntatis ut salventur. De voluntate antecedenti et subsequenti S. Thomas ad I Sent., dist. 46, quaest. 1, art. 1, et in I parte, quaest. 19, art. 6 ad 1; Scotus, I parte in 1, dist. 46, quaest. unic., § ad primum; Macedus ubi proxime, collat. 12, dissert. 2, sect. 1. Quae omnia rectum sensum et catholicum habent 11 .
 
 
-[0968C] {#pl.115.0968c}
+[968C] {#pl.115.968c}
 Plane inter Galliarum episcopos, atque alios doctrina eximios theologos, magnis undique animis decertata hoc nono fuit saeculo de Praedestinatione Dei disquisitio ista Gotescalchi, atque ejus causae et confessionum occasione, commisitque parti eorum partem, provincias provinciis, viros viris. Hinc Rabanus Moguntinus, Hincmarus Remensis, Pardulus Laudunensis antistes, excitatusque a duobus ultimis ad dicendam de scripto sententiam, tum Amalarius quidem, tum Joannes Scotus, cognomento Erigena, Caroli regis gratia florens, stetere. Illinc Prudentius noster, Tricassinus episcopus, Lupus Servatus, Moguntinus presbyter, alter Lupus Ferrariensis abbas (duo enim sunt, non unus 12 quod Baluzius credidit), Ratramnus Corbeiensis monachus, S. Amolo, et S. Remigius ejus successor, Lugdunenses archiepiscopi, Florus magister cum Lugdunensi tota Ecclesia, quorum sententiam concilium Valentinum III, anno 855 13 , et Lingonense paulo post celebratum 14 , confirmavere.
 
 
-[0969A] {#pl.115.0969a}
+[969A] {#pl.115.969a}
 At hujus controversiae omnes quotquot sunt scriptores, et utriusque partis propugnatores, si Hincmarum demas (qui ex operibus ejus a Jacobo Sirmondo jam editis innotuerat) cum Veterum auctorum qui saeculo nono de praedestinatione scripserunt titulo Gilbertus Maguinus Galliarum Regi a consiliis, et in suprema monetarum curia praeses, duobus voluminibus anno 1650 a se collectos in publicum dedit: quorum posterius ita inscriptum voluit: Vindicias praedestinationis et gratiae, continentes historicam et chronicam synopsin, cum gemina dissertatione, et pacifica operis coronide. Nempe doluerat eum, et alios Galliae doctos viros, Jacobum Sirmondum Hincmari partibus addictum, in quo recentiorum societatis suae De gratia et auxiliis ejus, seu De praedestinatione doctrinam adjuvare sibi visus fuit, Praedestinatum, sive praedestinatorum haeresis, et libri S. Augustino temere ascripti refutationem, tanquam ab auctore qui ante annos 1200 vixisset editam, anno 1643 publici fecisse usus; et post biennium Hincmari de Praedestinatione opus; anno autem 1647 Historiam Praedestinatianam et alia inde similia adjunxisse.
 
 
-[0969B] {#pl.115.0969b}
+[969B] {#pl.115.969b}
 Meram enim fabulam esse hanc Praedestinatorum haeresin, ac Semi-Pelagianorum inventum, integris lucubrationibus contenderunt Sirmondo respondentes cum Avuraeus, Theologiae doctor Sorbonicus, Gallice conscripta Censura Praedestinati Sirmondiani, quae in Latinum postea fuit translata, annoque 1645 edita cum Praedestinato ipso; tum nuper laudatus Maguinus in Gotescalchanae controversiae historica et chronica, cujus meminimus Dissertatione, in qua prolixe docteque Gotescalchum ab omni haeresis nota liberum contendit 15 , Praedestinatianam haeresin Hincmari fuisse commentum asserit 16 , Hincmarum accusat obstinationis, calumniarum, crudelitatis 17 , Prudentioque sanctitatem, nec minus catholicae doctrinae praeconium, in his quae hac in causa elucubravit, multis consignat 18 .
 
 
-[0969C] {#pl.115.0969c}
+[969C] {#pl.115.969c}
 Scripta vero haec Prudentii, absque illo esset jam laudato Maguino, in tenebris adhuc latuissent: adeo ut neque summa Gerardi Joannis Vossii industria in colligendis hujus controversiae Gotescalchanae uti Pelagianae historiae appendicis momentis et monumentis omnibus adepta sit navatae a Prudentio alicujus in re operae notitiam 19 , nullus ex scriptorum ecclesiasticorum celebratoribus tam antiquis quam recentibus hujus viri recordatus sit; neque (ut de Magdeburgensibus Centuriatoribus, apud quos de nostro altum silentium, nunc taceam) inter saeculi noni (cui, atque decimo, illustrandis, peculiarem commentarium panxit Boeclerus) aliquem inter ejus aevi litteris aut fama illustres viros Prudentio locum dederit. Imo Nicolaus Faber, sive Andreas Duvallius, Trecensem episcopum cum Floro magistro confundit 20 .
 Plane, ut hujus doctrinae meritum ab Annalium Bertinianorum et quorumcunque aliorum similiter de re obscura diuque per Gallias decertata, pro ingenio aut partium amore scribentium imputatione et impressione longe habeamus: abunde erit sanctitatis Prudentii episcopi communis famae testes advocare Democharem, Camuzatum, Ferrarium, Bollandum, Saussaium, Trecensemque ipsam ejus quondam ecclesiam, quae in catalogis suorum praesulum sanctum vocat, et uti mirabilium operum a Deo impetratorem cultu atque officio prosequitur 21 . Adjungimus Hincmarum ipsum adversarium, qui vel mortuum Prudentium, antequam is posteriorem de Praedestinatione commentarium qui superest scribere aggressus esset, etiam cum doctrinae ejus derogare intendit, dominum Prudentium cum elogio honoris saepius vocat. Sed Bertinianus Anonymus, Hincmari metropolitae sui velificatus partibus, non cum hoc tantum Prudentio, sed et cum Rothado Suessionensi episcopo, atque cum ipso Nicolao I, sanctissimo pontifice, quos omnes Hincmarus sibi adversantes habuit, indignissime atque iniquissime agit 22 . Nec verum est Prudentium Gotescalcho obstitisse unquam, diversave aut Fidei contraria scripsisse, quod aiunt calumniosi Annales praedicti. Quod satis, ne actum a Maguino agamus.
 
 
-[0970B] {#pl.115.0970b}
+[970B] {#pl.115.970b}
 Scripsit ergo Prudentius de hoc argumento ea quae subjicimus.
 I. Opusculum ad Hincmarum Rhemensem et Pardulum Laudunensem, scriptum anno 849, quod sua manu Jacobus Sirmondus descripsit ex ms. codice S. Arnulphi Metensis; nec tamen edidit, contentus data Maguino supradicto facultate exscribendae ex isto ejus apographo praefationis quam ipse publicavit 23 . Incipit: Dominis praedicabilibus. Meminit hujus opusculi Rabanus ad Hincmarum epistola 24 , et Prudentius ipse auctor in opere statim laudando, Hincmarusque de Praedestinatione, cap. 34. Agit de hoc Maguinus Vindiciarum parte I, cap. 13. Caeterum excitato, Hincmari impulsu, ad scribendum contra Gotescalchum Joanne Scoto, seu Erigena, cujus de divina Praedestinatione librum Maguinus idem primus in lucem protulit: idem noster Prudentius reposuit 25 .
 II. De praedestinatione contra Joannem Scotum, cognomento Erigenam; seu librum Joannis Scoti correctum a Prudentio sive a caeteris Patribus, videlicet a Gregorio, Hieronymo, Fulgentio atque Augustino (ita concepta est epigraphe), ad Guenilonem seu Venilonem, archiepiscopum Senonensem. Incipit: Blasphemias tuas, Joannes, etc. Quae duo Joannis et Prudentii scripta ex antiquissimo et integerrimo bibliothecae Corbeiensis ms. codice Maguinus publicavit, desideratum a Barthio, ut videre est lib. 18 Adversar., cap. 11. Scripsit opus suum Prudentius anno 852, de quo Maguinus Vindiciarum part. I. cap. 19 26 .
 
 
-[0970C] {#pl.115.0970c}
+[970C] {#pl.115.970c}
 III. Tractoriam epistolam, quam per vicarium suum Arnaldum misit ad Senonensem synodum pro ordinatione Aeneae Parisiensis episcopi. Incipit: Quantum ad meritum peccatorum. Ordinandus nempe a Patribus fuit episcopus Parisiensis Aeneas, quem debere priusquam ordinaretur profiteri, et subscribere quatuor propositionibus contendit et obtinuisse creditur Prudentius: quarum contrarias Hincmarus in palatio Carisiaco a rege Carolo et quibusdam episcopis subscribi curaverat; meminit Hincmarus ipse de Praedestinatione cap. 5. Deque ejus historia consulere eumdem Maguinum cap. 34 pretium erit operae, qui hanc Tractoriam edidit Vindiciarum parte altera 27 . De tractoriae epistolae vocabulo videsis, post Franciscum Ferrarium, Philippum Priorium de Litteris canonicis dissertatione, cum appendice de Tractoriis et synodicis, ubi de hac Prudentii loquitur 28 .
 
 
-[0971A] {#pl.115.0971a}
+[971A] {#pl.115.971a}
 Omnia dogmata haec confirmasse Nicolaum papam in Annalibus Bertinianis legimus, auctoris licet Hincmaro addictissimi, nec minus Nicolao et Prudentio infensi, ad annum 859. Necnon et ipse confirmat Prudentius in Annalibus. Nam ad alia opera non dogmatica ut jam transeamus, scripsit etiam noster.
 IV. Annales, seu Annale regum Franciae, teste Hincmaro in epistola 24, ad Egilonem Senonensem episcopum. Qui etiam dominus Prudentius (ait), in Annali gestorum nostrorum regum, quae composuit ad confirmandam suam sententiam, gestis anni Dominicae Incarnationis 859, indidit dicens: Nicolaus papa pontifex Romanus de Gratia Dei et libero Arbitrio, de veritate geminae Praedestinationis, et de Sanguine Christi, ut pro credentibus omnibus fusus sit, feliciter confirmat et catholice decernit. Quod per alium (Hincmarus infit) non audivimus, nec alibi legimus. Et mox: Ipsum autem Annale quod dico rex habet, et ipse est liber quem coram vobis in ecclesia ubi vos nobis commendavit, coram vobis ab illo mihi praestitum ei reddidi. Periit opus tamen aut latet adhuc.
 
 
-[0971B] {#pl.115.0971b}
+[971B] {#pl.115.971b}
 V. Praecepta quoque ex Veteri et Novo Testamento in usum et utilitatem publicam excerpta servari ms. in bibliotheca Petaviana, testis est laudatus toties Maguinus Vindiciarum priore parte, cap. 44 29 .
 
 
-[0972A] {#pl.115.0972a}
+[972A] {#pl.115.972a}
 VI. Poemata quaedam et alios versus, quos ex ms. codice Evangeliorum Tricassinae ejus Ecclesiae publicavit Nicolaus Camusatius in catalogo episcoporum Tricassinorum sive Trecensium 30 , dum de nostro ageret. Quoddam horum carmiuum, ut in codice praedicto Evangeliorum legeretur ab eo scriptum, Gaspar Barthius illustrat lib. Adversar. XVIII, cap. 11, hortatus Camusatium, et exoptans ut quae alia hujus nostri cum blattis hactenus rixantia haberet, publico non diutius invideret bono. Ab eodem habemus quoque.
 VII. Vitam beatae Maurae virginis Trecensis (cujus Maurolycus, Felicius et Ferrarius in Matyrologiis meminere die 21 Septembris) prorsa oratione: quam idem Barthius vidit emendationibusque atque explanationibus nonnullis exornavit lib. XLIV Adversar., cap. 19. Ob hanc, non propter Annales, de quibus non audierat Vossius, historicis annumeravit Prudentium lib. III, part. IV, de Hist. Latin., cap. 4.
 
 
-[0972B] {#pl.115.0972b}
+[972B] {#pl.115.972b}
 Servantur mss. in bibliotheca regis Galliarum 31 Prudentii cujusdam Collectanea ex CL psalmis, quod non est alienum a nostri Prudentii more argumentum 32 . Obiit diem suum Prudentius, ut ex Bertinianis Annalibus discimus, hujus saeculi anno sexagesimo primo.
 
 
-[115] {#pl.115.115}
+[115] {#pl.115.115.2}
 Hoc est, habiti ex Bertiniani monasterii codice, tomo III Hist. Francorum, pag. 212. Vide Blancam in Aragon. Rerum commentariis, tomo III Hisp. Illust., pag. 596. Suritam in Indicibus Aragon., eodem tomo, pag. 6, et lib. I Hist. Aragon., vulgaris, cap. 4. Joann. Briz, lib. I Hist. de S. Juan de la Peña, cap. 46, in fine. Tomo VIII Concil., edit. Paris. ann. 1671, col. 58 et 61. Ibid., col. 30. Tom. X, ad ann. 847, num. 23, et n. 19. Epist. 63. Annalium Bertinianorum partem quae ad res Hispaniae praecipue historicas pertinet, vulgavit cl. Florezius, tom. X, a pag. 570; e Duchesnio tom. III Hist. Franc. Script. Elegiam integram de Prudentii patria et scriptis Barthius Advers. XVIII, c. 11, col. 911, 912. Vindiciarum dissertatione historica, seu Vindiciarum de Praedestinatione, c. 44. Exstat Rabani de hoc epistola ad Hincmarum, de Praedestinatione, c. 2. Lib. III, cap. 13, Hist. Remensis, et apud Baron., tom. X, ad annum 848, n. 5 et seq. De tribus his Prudentii capitulis eorumqueὀρθοδοξία vide Cellierium, tom. XIX, pag. 28, a n. 2. atque item de ejusdem doctrina, eloquentia et sanctitate. Maguinus in dissert. hist. de qua infra cap. 10, et Vindiciarum parte altera, pag. 10. Idem dissertat., cap. 36. Idem, c. 40. Per totam dissertationem priorem. In Confutat. hist. Praedest. Sirmondi, quae est Vindiciarum dissertatio altera. Primae dissertationis cap. 46 et seqq. Cap. 44. Ut apparet ex Hist. ejus Pelagianae lib. VII, part. IV. In Notis ad lib. Eccles. Lugdun. De tribus epistolis Vindiciarum Maguini, parte II, pag. 170. Vide D. Maguinum, cap. 44. Ad ann. 858, 861, 865, 867. Parte II Vindiciarum, pag. 6, et parte I, pag. 107. Veterum auctorum, etc., tomo I, p. 5. Exstare in Escurialensi bibliotheca, lit. r, plut. II, n. 7, sub Anonymi titulo, indicat specimen characteris ex eo codice desumptum in quo legitur: De Praedestinatione. LVI. Gemina est praedestinatio sive electorum ad requiem, sive reproborum ad mortem. Utraque, etc. In hoc verbo desinit. Exstat in Bibliotheca regis Galliarum, part. III, tom. III, pag. 281, n. 2445, in codice saeculi X. Pag. 176. Pag. 166, edit. Paris. 1675. Pag. 348. Fol. 163. Labbeus in Biblioth. Ms., p. 308. Habentur in ejus Bibliothecae part. III, tom. III, p. 453, sub n. 3761, hoc titulo: Prudentii Tricassini Flores CL Psalmorum. Cellierius hos psalmorum Flores Psalterio ven. cardinalis Thomasii, Romae 1741 edito, tomo II, part. II, pag. 464, subditos fuisse ait; atque eidem tribuit Instructionem pro iis qui ad sacros ordines promovendi sunt; additque sub Prudentii nomine citari Poenitentiae canonem, aliaque plurima quae ad nos non pervenerunt. Fabricius Bibl. med. et inf., tom. VI, pag. 19, Tractatum Super aedificium, sive: Descriptionem domus Dei in Apocalypsi propositae, seu: Commentarium in poema cui Prudentius (et subdit nescio quis) titulum aedificii praefixerat, exstare ait in bibliotheca S. Martini Sagiensis ( de Seez ). Item Prudentii cujusdam librum de Septem peccatis mortalibus et septem virtutibus oppositis, inter mss. Quedlimburgenses Eckarti; quem tamen scriptoris Prudentio recentioris esse censet.

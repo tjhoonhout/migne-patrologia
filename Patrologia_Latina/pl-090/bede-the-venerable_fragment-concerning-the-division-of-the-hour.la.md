@@ -1,17 +1,17 @@
 ---
-id: pl.090.3028
-sigla: pl.90.fragment-concerning-the-division-of-the-hour
+id: pl.090.3028.la
+work: pl.090.3028
 title: "Fragment concerning the division of the hour"
-work: "Fragment concerning the division of the hour"
 creator: "Bede the Venerable"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 90"
+authority-type: father
+edition: "PL 90"
 columns: "90"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3028.xml)"
 status: current
-anchors: "sigla.reference — {#pl.90.colN}"
+anchors: "migne-column — {#pl.90.colN}"
 ---
 
 # Fragment concerning the division of the hour
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.90.colN}"
 **Author**: Bede the Venerable  
 **Series**: PL 90  
 **Columns**: 90  
-
 [90] {#pl.90.90}
 Fragmentum de divisione horae
 FRAGMENTUM.

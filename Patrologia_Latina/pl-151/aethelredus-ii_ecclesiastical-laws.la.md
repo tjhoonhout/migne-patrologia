@@ -1,17 +1,17 @@
 ---
-id: pl.151.130
-sigla: pl.151.ecclesiastical-laws
+id: pl.151.130.la
+work: pl.151.130
 title: "Ecclesiastical Laws"
-work: "Ecclesiastical Laws"
 creator: "Aethelredus II"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 151"
+authority-type: father
+edition: "PL 151"
 columns: "151–1168B"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/130.xml)"
 status: current
-anchors: "sigla.reference — {#pl.151.colN}"
+anchors: "migne-column — {#pl.151.colN}"
 ---
 
 # Ecclesiastical Laws
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.151.colN}"
 **Author**: Aethelredus II  
 **Series**: PL 151  
 **Columns**: 151–1168B  
-
 [151] {#pl.151.151}
 Leges ecclesiasticae
 LEGES ECCLESIASTICAE AETHELREDI(MANSI, Concil. tom. XIX, col. 319.)

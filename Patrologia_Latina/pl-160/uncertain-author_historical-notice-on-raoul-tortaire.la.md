@@ -1,17 +1,17 @@
 ---
-id: pl.160.1638
-sigla: pl.160.historical-notice-on-raoul-tortaire
+id: pl.160.1638.la
+work: pl.160.1638
 title: "Historical notice on Raoul Tortaire"
-work: "Historical notice on Raoul Tortaire"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 160"
+authority-type: father
+edition: "PL 160"
 columns: "160–1178B"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1638.xml)"
 status: current
-anchors: "sigla.reference — {#pl.160.colN}"
+anchors: "migne-column — {#pl.160.colN}"
 ---
 
 # Historical notice on Raoul Tortaire
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.160.colN}"
 **Author**: Uncertain author  
 **Series**: PL 160  
 **Columns**: 160–1178B  
-
 [160] {#pl.160.160}
 Notitia historica
 NOTITIA HISTORICA.( Histoire littéraire de la France, tom. X, pag. 88.)

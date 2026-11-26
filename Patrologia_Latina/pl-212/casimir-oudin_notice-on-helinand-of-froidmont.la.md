@@ -1,17 +1,17 @@
 ---
-id: pl.212.7282
-sigla: pl.212.notice-on-helinand-of-froidmont
+id: pl.212.7282.la
+work: pl.212.7282
 title: "Notice on Helinand of Froidmont"
-work: "Notice on Helinand of Froidmont"
 creator: "Casimir Oudin"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 212"
+authority-type: father
+edition: "PL 212"
 columns: "212"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7282.xml)"
 status: current
-anchors: "sigla.reference — {#pl.212.colN}"
+anchors: "migne-column — {#pl.212.colN}"
 ---
 
 # Notice on Helinand of Froidmont
@@ -19,43 +19,42 @@ anchors: "sigla.reference — {#pl.212.colN}"
 **Author**: Casimir Oudin  
 **Series**: PL 212  
 **Columns**: 212  
-
 [212] {#pl.212.212}
 Notitia
 NOTITIA HISTORICO-LITTERARIA(OUDIN, De Script. eccles., III, 19)
 Helinandus, Frigidi Montis monachus, Hermanno nobili Flandro, sed in Galliam profugo, genitus est, ut ipsemet in suo Chronico ad annum 1127 innuit, cujus causam declarat Caroli Flandriae comitis 1 necem a rege Galliae vindicatam: qua vindicta multi innocentes quae non rapuerant tunc exsolverunt. Inter quos, inquit, fuerunt pater meus Hermannus, et frater ejus Ellebandus, qui pueri nobiles et pulcherrimi, magnis haereditatibus perditis, de Flandriis in Franciam aufugerunt. Helinandus itaque, genere nobilis, ingenio acer et promptus, facie venustus, corpore elegans, et cunctis naturae fortunaeque bonis adeo instructus, ut nullus illo in Gallia prior, imo vix ei aequalis reperiretur. Sed admodum levis et inconstans fuit, monachum tandem professus est apud Frigidum Montem, qui seipsum ita depingit sub nomine Guillelmi ad Gualterum scribens, apud Vincentium Bellovacensem in Speculo historiali, lib. XXIX, cap. 107, in libro De reparatione lapsi, et tomo VII Bibliothecae veterum Patrum Ordinis Cisterciensis, pag. 318, ut de me taceam, inquit, quantos tibi possum ostendere, qui de vita delicatissima ad hunc ordinem, quem appellas durissimum, se transtulerunt, nec tamen adhuc ab eo resilierunt, quamvis et aetate juniores te sint, et natura teneriores et debiliores viribus, et ut de tot millibus unum excipiam, unum tibi excipio, qui certe solus ad omnium, sufficit exemplum. Ipse quidem spectaculum factus est angelis et hominibus levitate miraculi, qui prius eis spectaculum fuerat miraculo levitatis: dum non scena, non circus, non theatrum, non amphitheatrum, non forum, non platea, non gymnasium, non arena sine eo resonabat. Nosti Helinandum, si quis novit hominem, si tamen hominem. Neque enim tam natus erat homo ad laborem, quam avis ad volandum, circumiens terram et perambulans eam, quaerens quem devoraret, aut adulando aut objurgando. Ecce in claustro clausus est, cui totus mundus solebat esse non solum quasi claustrum, sed etiam quasi carcer. Quomodo ergo non potes, quod ipse potest? Neque etenim ipse tam levis erat, quam ipsa levitas: unde et tanta levitas tam leviter mutata, apud plures nihil aliud putatur quam levitas. Hinc est quod jam quinquennis ejus conversatio vix facit alicui fidem futurae: quia nimirum quantum in se ipso dedit experimentum inconstantiae, tantum perseveraturae constantiae nunc debilitat argumentum. Idem Vincentius Bellovacensis ibidem, c. 108, ad annum 1208, cujus verba cum in eximiam Helinandi commendationem tendant, hic praetermittere non possum: His temporibus in territorio Belvacensi fuit Helinandus monachus Frigidi Montis, vir religiosus ac facundia disertus, qui et illos versus De morte in vulgari nostro, qui publice leguntur, tam eleganter et utiliter, ut luce clarius patet, composuit: et etiam Chronicam diligenter ab initio mundi usque ad tempus suum in maximo quodam volumine digessit. Et hoc quidem opus dissipatum est et dispersum, ut nusquam totum reperiatur: fertur enim quod idem Helinandus cuidam familiari suo, scilicet bonae memoriae domino Guarino Sylvanectensi episcopo, quosdam ejusdem operis quaterniones accommodaverit: sicque sive per oblivionem, sive per negligentiam, sive alia de causa penitus amiserit. De hoc tamen opere, prout invenire potui, in hoc quoque nostro opere, multa per diversa loca inserui. Hic autem etiam quaedam ejus operis notabilia, quae nusquam sunt superius posita, inserere volui, et etiam de quibusdam aliis ejus scriptis, unde flores excerpsi. Scripsit enim, ut legitur, epistolam, cujus titulus est De reparatione lapsi, missam scilicet ad Gualterum clericum, qui fuerat novitius in ordine Cisterciensi, et canonicus in ordine Praemonstratensi: et tamen, quasi liberum se a voto existimans, eo quod minime fuisse professus, rediens ad saecularem vitam, duxit uxorem nomine Rixendam. Super quibus rogatus Helinandus a Guillelmo, scilicet fratre ejusdem Galteri, socio et conclaustrali ipsius Helinandi, scripsit epistolam ad eumdem Galterium sub ejusdem Guillelmi persona, ita ut ipsius esse videatur. Scripsit etiam idem Helinandus Sermones aliquos peroptimos. Haec sunt autem quae de praefatis ejus opusculis excerpsi, et in unum hic apposui, etc. Idem Joannes Tinnaouth, Anglus, in Historia sua, quam verbotenus ex Vincentio Bellovacensi desumpsit, ut habet Guillelmus Cavus in Historia rei litterariae, ad annum 1212, p. 707.
 
 
-[0479A] {#pl.212.0479a}
+[479A] {#pl.212.479a}
 Porro in Bibliotheca veterum Scriptorum ordinis Cisterciensis, quam variis in folio tomis imprimendam curavit Bertrandus Tissier, prior Bonifontis in Thierascia, et quae Parisiis apud Ludovicum Billaine venditur, exstant tomo VII, p. 73, sequentia Helinandi opuscula: Chronicon ab anno 635 ad annum 1202. Hoc autem Chronicon, cujus solum superesse ultimam partem conqueritur Bertrandus Tissier in Praeludiis ad opera Helinandi a se edita, eamque quartam decimam duntaxat Chronici quod olim exstitit, opinor non esse verum, sed integrum ad nos pervenisse dicti Helinandi Chronicon. Nam Historia haec, quae adhuc exstat in ms. originali, quod olim ad me ex Frigido Monte transmissum, fuitque per tres hebdomadas in cellula mea, dum Bucilliaci manerem, aliud nihil est quam nonnullae tabulae diversarum successionum, ut patriarcharum, regum Israel, Persarum, Medorum, Assyriorum, Romanorum, et aliorum ejusmodi, ab initio mundi: quae sola fere nomina continent, nihil autem historicum, vixque ab oculatissimis et attentissimis, ob characteris parvitatem et attritionem legi possunt. Unde si Chronicon hoc continuit libros XLVIII, necessum est ut quisque hujus Chronici liber fuerit modicissimus, vixque aequaverit justam hodiernorum unius ejusdemque libri capitulorum magnitudinem. Adde quod ejusmodi nudae nominum tabulae, vel successionum transcriptae nomenclaturae, aut nullius vel modici usus hodierna die sint. Inspecta autem attentius et in otio, Historia Helinandi monachi, quae ad annum 1203 excurrit, originali, illam puto XLVIII libris scriptam fuisse: cujus prima pars libris sexdecim summatim, ut supra diximus, per solas fere nomenclaturas: De rebus ab orbe condito, ad Darii Nothi tempora ageret; secunda libris totidem vel sequentium temporum paulo latius ad Christi nativitatem complecteretur; tertia libris XII, a Christo nato ad annum 636; quarta ultimorum temporum, libris quatuor, etc., quae sola utilis visa, prelo data est. Ita quidem ex allato ad me originali ipsius Helinandi e Frigidi Montis abbatia ad Buciliensem in Therascia ordinis Praemonstratensis. Verum lectis catalogis mss. codicum bibliothecarum Angliae, qui annis 1696 et 1698 duobus in folio tomis Oxonii prodierunt, conjecturae meae in hoc pertimui, ne falsa vel incerta esset. Nam in catalogo mss. codd. Cottonianae bibliothecae, p. 40, col. 2, littera Claudius B., codice IX, num. 1, legitur Chronicorum Helinandi monachi, ordinis Cisterciensis, pars prima, a creatione mundi ad tempora Darii Nothi et Archelai, libris sexdecim. Atque codex optimae notae videtur, nec procul ab aetate Helinandi conscriptus.
 
 
-[0480A] {#pl.212.0480a}
+[480A] {#pl.212.480a}
 Sermones ejusdem Helinandi, ibidem, pag. 206, numero XXVIII, de variis festivitatibus et argumentis. Horum sermonum, quos etiam habes mss. apud Frigidum Montem cum Chronico integro ejusdem, exstant nonnulli etiam mss. in bibliotheca Sancti Victoris Parisiensis, littera R. R. 3. Ex quo codice ms. Helinandum aliquandiu post conversionem suam Tolosae mansisse constat, ibique ad scholares aliquos habuisse sermones.
 Opusculum De cognitione sui ipsius, ibidem, pag. 306, ad illud Apollinis oraculum: Nosce te ipsum, quod totum transcripsit Vincentius Bellovacensis, ut ipse supra fatetur.
 
 
-[0480B] {#pl.212.0480b}
+[480B] {#pl.212.480b}
 Epistola Helinandi ad Galterum clericum, scripta nomine Guillelmi, fratris ejusdem Galteri, quae inscribitur Liber de reparatione lapsi, ibidem, p. 316; de qua loquitur idem Vincentius Bellovacensis, qui etiam in mss. codicibus appellatur Liber de laude vitae claustralis. Illic enim per encomium commodorum vitae claustralis et caelibis Gualterum ordinis Praemonstratensis canonicum ad professionem factam revocare conatur, despecta ac relicta uxore Rixenda, quam post canonicam professionem palam duxerat.
 Insuper Antonius Loisel in sua Historia Bellovacensi, Gallice edita, scribit se anno 1594 curasse imprimi versus Gallicos Helinandi, de morte, quos mire extollit et laudat praefixa epistola ad dominum Fouchet, primum monetarum praesidem, continente ipsius Helinandi vitam, ex qua plura puncta suis jam dictis inseruit Historiis Bellovacensibus. Colligit dictus Antonius Loisel ex his versibus De morte, auctorem fuisse valde familiarem principibus et episcopis diversis ob ingenium lepidum ac vividum, nominatim Philippo de Dreux, episcopo Bellovacensi, Henrico de Dreux, ejus fratri, episcopo Aurelianensi, itemque episcopo Noviomensi Reginaldo, comiti Boloniensi, et Godefrido episc. Sylvanectensi.
 
 
-[0480C] {#pl.212.0480c}
+[480C] {#pl.212.480c}
 Exstant pariter sub Helinandi nomine: Agon, seu Martyrium sancti Gereonis et sociorum ejus, quod evulgavit Surius, tomo V, ad diem 10 Octobris 2 , dignum plane lectu ob stylum longe insigniorem, quam in Legendis aliorum sanctorum. Porro Helinandum hujus esse Martyrii auctorem, fatetur quoque Caesar Baronius in Notis ad Martyrologium Romanum, 10 Octobris, his verbis: Gereonis et sociorum, quorum Acta ex antiquis tabulis excerpta ab Helinando, habet Surius tom. V. Haec de impressis, nunc de manuscriptis.
 
 
-[0480D] {#pl.212.0480d}
+[480D] {#pl.212.480d}
 Scripsit Commentarium insignem in Apocalypsim Joannis, desumptum ex scriptis vetustiorum doctorum, quem vidi bis manuscriptum cum proprio nomine auctoris, in bibliotheca Longipontis, ut supra dixi, exstatque etiam in bibliotheca Morimundi, ejusdem ordinis Cisterciensis, in episcopatu Lingonensi, quem etiam anonymum vidi in Regia Galliarum Bibliotheca.
 
 
-[0481A] {#pl.212.0481a}
+[481A] {#pl.212.481a}
 Suavissime cantabat Helinandus, unde eum rex Galliarum saepius mensae suae accumbere jubebat, uti discimus ex quibusdam versibus Gallicis, quos refert Saeculum IV Universitatis Parisiensis, p. 746, in catalogo illustrium Academicorum. Charissimus itaque Philippo Augusto, scripsit etiam illo instante tractatum seu librum De regimine regum, ms. in nonnullis bibliothecis Belgicis, ut refert Carolus Vischius. Exstat autem anonymus in Bibliotheca Galliarum Regia, codice 6608, cujus initio pauca carmina ita incipiunt: Omne ministerium tritido quod praeminet orbe Arte gubernandum; sunt artis plurima dona, etc.
 
 
-[0481B] {#pl.212.0481b}
+[481B] {#pl.212.481b}
 Opusculum autem: Postquam regale sceptrum regnique gubernacula rector Christianus susceperit, etc. 3 , De hoc opusculo Chronicon Guillelmi de Nangis, ad an. 1210: Helinandus . . . . scripsit . . . . librum De regimine principum.
 Obiit Helinandus uti vixit, sanctissime, anno 1227 4 . De eo loquuntur Bellarminus et Labbeus in libro uterque suo De scriptoribus ecclesiasticis; Antonius Possevinus in Apparatu sacro, tomo I, fol. 721; Carolus Vischius in Bibliotheca scriptorum ordinis Cisterciensis, pag. 140 et 142. Advertendum autem est Gerardum Joannem Vossium ex uno Helinando duos fecisse, atque incidisse in eumdem ferme errorem in quem Carolus Vischius in sua Bibliotheca. Itaque Vossius lib. II De historicis Latinis, cap. 54, pag. 441, unum appellat Elimandum Frigidi Montis in agro Bellovacensi monachum, cui attribuit Chronicon libris XLVIII contextum, post Vincentium Bellovacensem. Et cap. 55, p. 445, alterum appellat Helinardum Frigidi Montis monachum, cui, immemor sui, attribuit Historiarum opus lib. XLVIII, quos ab orbe condito orditur. Nullus qui illic hallucinationem non agnoscat, quod homini plurimis attendenti, frequens esse potest. Caesar Egassius Bullaeus Saeculo IV Historiae Universitatis Parisiensis, fol. 746, et alii, ejusdem mentionem faciunt.
 
 
-[212] {#pl.212.212}
+[212] {#pl.212.212.2}
 Cognomine Boni. Ejus Acta vide Patrologiae, t. CLXVI, col. 943. In Actis sanctorum Bollandianis deinde recusum et notis illustratum Octobris t. V. Opusculum De instituendo rege quod in codice regio 6608 continetur, aliud omnino esse ab eo quod nobis partim seu integre transmisit Vincentius Bellovacensis, testatur D. Brial (Hist. litt. de la France, t. XVIII, p. 99) , qui ait ad frontem codicis haec legi manu recenti dubitanter scripta: Forte Helinandi Frigidi Montis monachi. De Helinandi anno emortuali nihil certi definiri potest. Oudinum sequitur Fabricius, sed qua auctoritate, silet. Bulaeus annum 1212 affert, Tissier 1204. Anno 1229 in vivis adhuc egisse conjicit D. Brial in Hist. litt. de la France (XVIII, 92) .

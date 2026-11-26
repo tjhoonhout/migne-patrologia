@@ -1,17 +1,17 @@
 ---
-id: pl.207.5184
-sigla: pl.207.excerpts-from-the-prefaces-of-the-oxford-edition
+id: pl.207.5184.la
+work: pl.207.5184
 title: "Excerpts from the prefaces of the Oxford edition"
-work: "Excerpts from the prefaces of the Oxford edition"
 creator: "Joannes Allen Gillesius"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 207"
+authority-type: father
+edition: "PL 207"
 columns: "207"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5184.xml)"
 status: current
-anchors: "sigla.reference — {#pl.207.colN}"
+anchors: "migne-column — {#pl.207.colN}"
 ---
 
 # Excerpts from the prefaces of the Oxford edition
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.207.colN}"
 **Author**: Joannes Allen Gillesius  
 **Series**: PL 207  
 **Columns**: 207  
-
 [207] {#pl.207.207}
 Excerpta ex praefationibus editionis Oxoniensis
 EXCERPTA EX PRAEFATIONIBUS EDITIONIS OXONIENSIS CURANTE D. J.-A. GILES LL. D. Ecclesiae Anglicanae presbytero et collegii Corporis Christi Oxoniensis olim socio (Oxonii et Londini 1846.)
@@ -58,5 +57,5 @@ In bibliotheca Grai' s Inn Londoniensi exstat ms. opusculum Breviloquii titulo d
 Continuationem Ingulfi Petro Blesensi falso ascriptam fuisse hodie apud eruditos constat.
 
 
-[207] {#pl.207.207}
+[207] {#pl.207.207.2}
 Vide Patrologiae t. CLXXIX.

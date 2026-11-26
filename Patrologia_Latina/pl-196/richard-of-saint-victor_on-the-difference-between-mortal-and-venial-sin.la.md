@@ -1,17 +1,17 @@
 ---
-id: pl.196.7966
-sigla: pl.196.on-the-difference-between-mortal-and-venial-sin
+id: pl.196.7966.la
+work: pl.196.7966
 title: "On the Difference Between Mortal and Venial Sin"
-work: "On the Difference Between Mortal and Venial Sin"
 creator: "Richard of Saint Victor"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 196"
+authority-type: father
+edition: "PL 196"
 columns: "196–1194B"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7966.xml)"
 status: current
-anchors: "sigla.reference — {#pl.196.colN}"
+anchors: "migne-column — {#pl.196.colN}"
 ---
 
 # On the Difference Between Mortal and Venial Sin
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.196.colN}"
 **Author**: Richard of Saint Victor  
 **Series**: PL 196  
 **Columns**: 196–1194B  
-
 [196] {#pl.196.196}
 De differentia peccati mortalis et venialis
 DE DIFFERENTIA PECCATI MORTALIS ET VENIALIS.

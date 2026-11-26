@@ -1,17 +1,17 @@
 ---
-id: pl.142.3621
-sigla: pl.142.letter-for-the-renewal-of-the-feast-of-saint-remigius
+id: pl.142.3621.la
+work: pl.142.3621
 title: "Letter for the renewal of the feast of Saint Remigius"
-work: "Letter for the renewal of the feast of Saint Remigius"
 creator: "Gallican Clergy"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 142"
+authority-type: father
+edition: "PL 142"
 columns: "142"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3621.xml)"
 status: current
-anchors: "sigla.reference — {#pl.142.colN}"
+anchors: "migne-column — {#pl.142.colN}"
 ---
 
 # Letter for the renewal of the feast of Saint Remigius
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.142.colN}"
 **Author**: Gallican Clergy  
 **Series**: PL 142  
 **Columns**: 142  
-
 [142] {#pl.142.142}
 Epistola pro renovanda S. Remigii festivitate
 EPISTOLA CLERI GALLICANI PRO RENOVANDA SANCTI REMIGII FESTIVITATE.

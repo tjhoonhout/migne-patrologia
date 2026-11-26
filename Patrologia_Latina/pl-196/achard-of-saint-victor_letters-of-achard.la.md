@@ -1,17 +1,17 @@
 ---
-id: pl.196.19
-sigla: pl.196.letters-of-achard
+id: pl.196.19.la
+work: pl.196.19
 title: "Letters of Achard"
-work: "Letters of Achard"
 creator: "Achard of Saint-Victor"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 196"
+authority-type: father
+edition: "PL 196"
 columns: "196"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/19.xml)"
 status: current
-anchors: "sigla.reference — {#pl.196.colN}"
+anchors: "migne-column — {#pl.196.colN}"
 ---
 
 # Letters of Achard
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.196.colN}"
 **Author**: Achard of Saint-Victor  
 **Series**: PL 196  
 **Columns**: 196  
-
 [196] {#pl.196.196}
 Epistolae Achardi
 EPISTOLAE ACHARDI ABBATIS POSTMODUM ABRINCENSIS EPISCOPI.
@@ -41,5 +40,5 @@ Domino illustrissimo et omni dignissimo reverentia A. 2 episcopo Lexoviensi, A. 
 Benignitati vestrae dignas referre grates non possumus, quia domum nostram et miro coluit affectu, et amplis sibi obligavit beneficiis. Illi igitur referendas committimus, cui facitis quidquid uni ex minimis suis facitis. Porro vestram flagitamus celsitudinem, et precibus obsecramus instantissimis, ne vester ille tepescat affectus, quem, vivente piae memoriae patre et praedecessore meo Gilduino abbate, vestra erga nos habuit pietas, ne contrahatur aliquatenus illa pristina vestrae charitatis latitudo; sed quo magis nunc indigemus, eo magis amplietur in dies. Vobis omnino sumus obnoxii omnes nos devoti servi vestri paratissimi pro vobis, ut debemus, promptissima facere voluntate quidquid potest humilitas nostra. Vestri nobis memoriam nullo die subducit oblivio. De caetero fratrem ad vos Reynerum mittimus pro qua causa ipse insinuabit. Sciatis autem ita se habere negotium pro quo mittitur, ut idem asseret, unde serenitati vestrae multas porrigimus preces, ut pio negotio piam porrigatis manum, et ut sua pauperibus debita solvantur impedendatis et consilium et opem. Beatitudinem vestram custodiat Christus Jesus, domine illustrissime et omni dignissime reverentia.
 
 
-[196] {#pl.196.196}
+[196] {#pl.196.196.2}
 Achardus secundus S. Victoris abbas Gilduino successit, qui obiit anno 1155, 13 Aprilis. Arnulfo, qui ex archidiacono Sagiensi factus est episcopus Lexoviensis.

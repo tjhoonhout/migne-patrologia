@@ -1,17 +1,17 @@
 ---
-id: pl.142.6766
-sigla: pl.142.epitaph-of-guido
+id: pl.142.6766.la
+work: pl.142.6766
 title: "Epitaph of Guido"
-work: "Epitaph of Guido"
 creator: "Guillaume Marlot"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 142"
+authority-type: father
+edition: "PL 142"
 columns: "142"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6766.xml)"
 status: current
-anchors: "sigla.reference — {#pl.142.colN}"
+anchors: "migne-column — {#pl.142.colN}"
 ---
 
 # Epitaph of Guido
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.142.colN}"
 **Author**: Guillaume Marlot  
 **Series**: PL 142  
 **Columns**: 142  
-
 [142] {#pl.142.142}
 Epitaphium Guidonis
 EPITAPHIUM GUIDONIS.(D. MARLOT, Metropol. Rem. II, 111.)

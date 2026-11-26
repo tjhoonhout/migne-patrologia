@@ -1,17 +1,17 @@
 ---
-id: pl.160.7172
-sigla: pl.160.book-on-the-unjust-steward
+id: pl.160.7172.la
+work: pl.160.7172
 title: "Book on the Unjust Steward"
-work: "Book on the Unjust Steward"
 creator: "Odo of Cambrai"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 160"
+authority-type: father
+edition: "PL 160"
 columns: "160"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7172.xml)"
 status: current
-anchors: "sigla.reference — {#pl.160.colN}"
+anchors: "migne-column — {#pl.160.colN}"
 ---
 
 # Book on the Unjust Steward
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.160.colN}"
 **Author**: Odo of Cambrai  
 **Series**: PL 160  
 **Columns**: 160  
-
 [160] {#pl.160.160}
 Liber de villico iniquitatis
 BEATI ODONIS EPISCOPI CAMERACENSIS LIBER SEU HOMILIA DE VILLICO INIQUITATIS(MARTENE, Anecd. V, 853, ex ms. Pratellensis monasterii.)
@@ -197,5 +196,5 @@ Homo quidam erat dives, qui habebat villicum; et hic diffamatus est apud illum, 
 38. Idcirco bonus Medicus sciens medicinam infirmitati contrariam efficacem curationis, dixit: Facite vobis amicos de mammona iniquitatis. Sed quos? Utique lucis filios maxime; sed ideo noluit determinare, quia vult suos, secundum apostoli Pauli doctrinam, omnibus maximae domesticis fidei sua bona communicare (Gal. VI, 10) . Potest autem intelligi per amicos hic ipsos fructus eleemosynarum significari; qui utique suis factoribus tunc invenientur amici, quia pro ipsis ad Deum orabunt, ut ab externis mansionibus non patiatur eos separari. Hoc nobis innuit illud Spiritus sancti praeceptum: Date eleemosynam, et ipsa orat pro vobis ad Dominum (Luc. XI, 41) . Isti amici vere suos amicos in aeterna tabernacula cum defecerint recipient, quia cum ob praecedentia peccata jure damnationi subdendi sint, eorum excusatores et causa salvationis fient. In aeterna enim tabernacula dicuntur illos recepturi, quia causa sunt quare beatam sint vitam possessuri; quae per tabernacula ideo designatur, quia et multas habet mansiones, et quisquis eam ingreditur, velut milites in tabernaculis a labore militiae diurnae, ab omni labore temporalis vitae sine fine refrigeratur. Quam nos introducat, et a miserabili labore hujus viae refrigeret qui haec quae utcunque tractavimus docuit, et ad imitandum proposuit Jesus Christus Dominus noster, cui non solum est gloria, sed et sibi obtemperantes incomparabiliter merita transcendendo glorificat in saecula saeculorum. Amen.
 
 
-[160] {#pl.160.160}
+[160] {#pl.160.160.2}
 Deest aliquod verbum puta introire.

@@ -1,17 +1,17 @@
 ---
-id: pl.184.1226
-sigla: pl.184.on-the-antiphon-salve-regina
+id: pl.184.1226.la
+work: pl.184.1226
 title: "On the antiphon Salve Regina"
-work: "On the antiphon Salve Regina"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 184"
+authority-type: father
+edition: "PL 184"
 columns: "184"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1226.xml)"
 status: current
-anchors: "sigla.reference — {#pl.184.colN}"
+anchors: "migne-column — {#pl.184.colN}"
 ---
 
 # On the antiphon Salve Regina
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.184.colN}"
 **Author**: Uncertain author  
 **Series**: PL 184  
 **Columns**: 184  
-
 [184] {#pl.184.184}
 In antiphonam Salve Regina
 IN ANTIPHONAM SALVE REGINA SERMONES IV.
@@ -144,5 +143,5 @@ Ante, pererratis amborum finibus, exsul Aut Ararim Parthus bibet, aut Germania T
 6. Haec decem Legis praecepta suos observatores tanquam clypei muniunt, et a tormentis inferni defendunt, quapropter optimi decem clypei sunt. Denarius porro linearis numerus est, solam habens longitudinem, quae solo duntaxat capitur intellectu. Decem itaque clypeos habet. At si denarius in altum extendatur atque quadretur, centenarium videlicet parit. Eadem quoque ratione si Decalogus post scientiam memoria firmetur, et dilatetur affectu, centum profecto clypei possidentur. Postremo denarius exaltatus atque solidatus millenarium perficit: sic nimirum Decalogum de affectu in bonam producens operationem, optatos certe mille coepit clypeos possidere. Non est dubium te benedictam intellectu et affectu, et actu, hunc super omnes mortales Decalogum habuisse et observasse: unde prorsus merito mille clypei ex te dicuntur pendere. Et non solum clypei, sed et omnis armatura fortium. Nihil est enim virtutis quod ex te non resplendeat: et quidquid singuli habuere sancti, tu sola possedisti. Lectulus es Salomonis, de quo in Canticis: En lectulum Salomonis septuaginta fortes ambiunt ex fortissimis Israel, omnes tenentes gladios, et ad bella doctissimi (Cantic. III, 7, 8) .
 
 
-[184] {#pl.184.184}
+[184] {#pl.184.184.2}
 Nimirum in quatuor solemnitatibus in honorem beatae Virginis tunc temporis institutis, Purificatione, Annuntiatione, Assumptione et Nativitate: nam aliae postmodum inductae sunt. Sed de quo tandem Ordine intelligendus hic locus? Hujus usum Antiphonae auctore Petro Venerabili apud Crunacenses fuisse receptum in festis praecipuis, Statutum ejus ultimum fidem facit; quod etiam de ordine Cisterciensi mox dicetur. Hujus antiphonae auctorem fuisse Hermannum Contractum, monachum Benedictinum, pluribus probat Wion Ligni Vitae, lib. V, cap. 105, variis recentiorum adductis testimoniis, quibus hic contextus nonnihil adversari videtur; nam Hermannum sancti nomine insignitum nullibi lego. Praeterea Joannes Eremita, lib. II Vitae S. Bern., num. 7, refert S. Bernardum « voce angelica audivisse decantari antiphonam Salve Regina, ex integro usque ad finem: quam cordetenus et postea scripsisse, atque D. papae Eugenio transmisisse refertur, inquit, ut ex praecepto auctoritatis apostolicae per ecclesias solemnis haberetur . . . Quod et factum est, » etc. Quo ex loco angeli istius orationis auctores dicendi essent; ad quod alludere videntur alia hujus Sermonis verba superius relatis proxima, « A summis labiis Canticum istud effusum venit. » Paulo aliter hanc historiam refert Albericus in Chronico ad ann. 1130, ubi commemorat S. Bernardum Divione apud S. Benignum aliquando hospitio exceptum, « quam, inquit, abbatiam semper dilexit, eo quod mater sua ibi sit sepulta, audivisse ante horologium circa altare ab angelis antiphonam Salve Regina dulci modulamine decantari, primoque credidisse fuisse conventum ac dixisse abbati die sequenti: Optime decantastis antiphonam de Podio hac nocte circa altare B. Virg. Dicebatur autem Antiphona de Podio, eo quod Haimerus episcopus Podiensis eam fecerit . . . . . Unde in quodam capitulo generali Cisterc., veniam suam accepit, qualiter haec antiphona ab omni Ordine reciperetur, quod et factum est. » Haimerus seu Aimarus, Ademarusve, fuit episcopus Aniciensis, beatae Virginis in primis cultor, tempore Urbani papae II. Verum a Guillelmo Durando in Rationalis lib. IV, cap. 22, Petrus Compostellanus episcopus hanc antiphonam composuisse perhibetur, quod etiam asserit Claudius a Rota in notis ad pseudo Liutprandum. Idem auctor ibidem etiam asserit, quatuor hosce Sermones a Bernardo archiepiscopo Toletano editos fuisse. At cum quaedam ex S. Bernardi sermone 16 in Cantica de verbo referantur in sermone 3, non possunt hi sermones ascribi Bernardo Toletano, qui ante S. Bernardum, id est Gregorii VII pontificatu ad finem saeculi XI floruit. Imitatur Virgil. Aeneid. lib. VI, vers. 625. 626. Virgil. Aeneid. lib. I, vers. 611-614. Haec et sequentia ex Sermone 16 S. Bernardi in Cantica. Ex Sequentia de B. Virg. secundum Coloniense, et alia quaedam Missalia. Virg., Eclog. 1, vers. 61-63.

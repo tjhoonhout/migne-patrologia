@@ -1,17 +1,17 @@
 ---
-id: pl.143.5154
-sigla: pl.143.diplomas
+id: pl.143.5154.la
+work: pl.143.5154
 title: "Diplomas"
-work: "Diplomas"
 creator: "Gervase of Reims"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 143"
+authority-type: father
+edition: "PL 143"
 columns: "143–1404A"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5154.xml)"
 status: current
-anchors: "sigla.reference — {#pl.143.colN}"
+anchors: "migne-column — {#pl.143.colN}"
 ---
 
 # Diplomas
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.143.colN}"
 **Author**: Gervase of Reims  
 **Series**: PL 143  
 **Columns**: 143–1404A  
-
 [143] {#pl.143.143}
 Diplomata
 GERVASII DIPLOMATA.

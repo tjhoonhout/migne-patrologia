@@ -1,17 +1,17 @@
 ---
-id: pl.116.4737
-sigla: pl.116.historical-and-bibliographical-notice-on-haymo-of-halberstad
+id: pl.116.4737.la
+work: pl.116.4737
 title: "Historical and bibliographical notice on Haymo of Halberstadt"
-work: "Historical and bibliographical notice on Haymo of Halberstadt"
 creator: "Johann Albert Fabricius"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 116"
+authority-type: father
+edition: "PL 116"
 columns: "116"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4737.xml)"
 status: current
-anchors: "sigla.reference — {#pl.116.colN}"
+anchors: "migne-column — {#pl.116.colN}"
 ---
 
 # Historical and bibliographical notice on Haymo of Halberstadt
@@ -19,53 +19,52 @@ anchors: "sigla.reference — {#pl.116.colN}"
 **Author**: Johann Albert Fabricius  
 **Series**: PL 116  
 **Columns**: 116  
-
 [116] {#pl.116.116}
 Notitia historica
 NOTITIA HISTORICA ET BIBLIOGRAPHICA.(Fabric., Bibliotheca med. et inf. Lat.)
 HAYMO, Alcuini discipulus, una cum Rabano Mauro, qui eum amicum coluit, et libros XXII de Universo illi dedicavit: Henrici Antisiodorensis praeceptor: Bedae imitatus studia et industriam: ex monacho Fuldensi ord. Bened. monachus magister 1 an. 839 Hersfeldensis, et ab anno 841 ad 853 2 episcopus Halberstadiensis. Interfuit synodo Moguntinae an. 848, in qua damnari Gothescalcum contigit: et a Joanne a Winnigstedt in Chronico ms. 3 traditur templum cathedrale Halberstadiense insigni bibliotheca, non parvis collecta sumptibus, locupletasse, sed quae incendio ferali periit anno 1179. Melchior Neofanius in Catalogo episcoporum Halberstadiensium de Haymone: Exemplum pietatis erat, studioque dicatus Assidue, sacro sacros longo ordine libros Edidit et scholiis divina volumina doctis Liquit adaucta . . . . . Etiam Winnigstadio teste ( pag. 12) idem Haymo Explicat ingenio Biblia tota suo.
 
 
-[0185B] {#pl.116.0185b}
+[185B] {#pl.116.185b}
 Quae tamen ex ejus commentariis exstant hactenus edita, haec sunt:
 In Psalmos explanatio, quam ille, veluti spiritualis apicula, ex omnium veterum hortis ac pratis florentissimis (Augustini, Cassiodori, etc.) decerpsit: edita Friburgi, Antw. Coloniae, Paris., 1533, 8o, vulgante Erasmo, cujus vide lib. XXVIII, epist. 11. Huic explanationi subjiciuntur scholia in canticum Isaiae XII; Ezechiae regis, Is. XXXVIII; Annae, matris Samuelis, I Reg. II; Mosis, Exod. XV; Abacuci prophetae, c. III, et Mosis, Deut. XXXII.
 In Isaiam libri III, a Nicolao Herborn, ordinis Minorum, vulgati Colon. 1531, 8o.
 In XII prophetas et in Cantica canticorum enarratio. Colon. 1533, 8o. Miror Oseam excipi a Guilelmo Crovaeo, p. 165 Elenchi scriptorum in Scripturam, et Jacobo Longo, p. 766 Biblioth. sacrae: primus enim in hoc volumine se offert Commentarius in Oseam: in quo, sicut in aliis quoque, Hieronymum libenter Haymo sequitur. Levi porro conjectura nituntur qui enarrationem in Cantica vel Cassiodoro tribuunt vel Thomae Aquinati. Certe inter Haymonis scripta commentarium in Cantica canticorum omnes referunt, etiam Anonymus Mellicensis, cap. 76.
 
 
-[0185C] {#pl.116.0185c}
+[185C] {#pl.116.185c}
 Homiliarum sive Concionum popularium in Evangelia diebus Dominicis, feriarum et de Sanctis, pars aestivalis et hiemalis. Colon. 1534, 8o, 2 volum., edente Godfrido Hittorpio, et emendatius 1540, 8o.
 Etiam in Homiliario Pauli Diaconi in Evangelia annua, nonnullae homiliae Haymonis leguntur. Vide infra Homiliarius. Inde etiam in Combefisii Bibliotheca Concionatoria.
 
 
-[0186A] {#pl.116.0186a}
+[186A] {#pl.116.186a}
 Commentarii in Epistolas Pauli omnes, ex Hilario diacono, qui illi est Ambrosius, Augustino, Origene, etc., 1528, 8o, sine loci nota: et Colon. 1539, 8o.
 Hos sub falso 4 Remigii Rhemensis nomine, edidit Joan. Baptista Villalpandus Rom. 1598, fol., recusos Moguntiae 1614, fol.
 Alii Remigio Lugdunensi 5 , alii verisimilius Remigio Antissiodorensi 6 tribuere voluere: vide Richardum Simonem libr. III Hist. critic. Novi Testam., cap. 26. Ex commentario in priorem Epistolam ad Corinthios petitum esse breve scriptum Haymonis de corpore et sanguine Domini, quod sermonibus ejus subjectum in Codice San-Germanensi reperit ediditque Dacherius, tom. XII Spicilegii, pag. 27, notatur ab curatoribus editionis novae Spicilegii, tom. I, p. 42. Sed in commentario Haymonis ad I Corinth. XI, nihil tale invenio: quod si scriptum ab Haymone est, nullum facile antiquiorem testem aut apertiorem μετουσιώσεως suffragatorem dabitur citare, cujus tam expressa sit confessio: « Credimus et fideliter confitemur et tenemus, quod substantia panis et vini per operationem divinae virtutis substantialiter convertatur in aliam substantiam, id est in carnem et sanguinem. » Etiam Pauli Diaconi locus, quem Haymoniano praemittit Mabillonius tom. I Analect., pag. 215 (edit. novae p. 497) , multum abest ut pro tam diserto testimonio haberi possit.
 
 
-[0186B] {#pl.116.0186b}
+[186B] {#pl.116.186b}
 In Apocalypsin libri VII, Paris. 1535, 8o, ex Ansberto, Primasio, Beda, etc.
 Plura non vidi, quanquam apud Trithemium atque inde apud Baleum, XIII, 8; Pitseum, pag. 147, aliosque memorantur Haymonis in quinque libros Mosis, in Josuam, Judicum, Ruth, in quatuor libros Regum et Paralipomenon duos, Esdram, Nehemiam, Esther, Tobiam, Judith, Jobum, Jeremiam, Ezechielem, Danielem, in Actus apostolorum et in Epistolas canonicas libros VII, nec non librum de S. Trinitate. Honorius IV, 7, de S. E., etiam librum Haymonis de Voluptate mundi celebrat. Sed qui brevem expositionem canonum laudaverit, cujus in diss. de Vita et doctrina Haymonis, pag. 14, fit mentio, non reperi: neque qui quatuor libros Commentariorum in IV evangelistas, quos memorat Pitseus pag. 147.
 
 
-[0186C] {#pl.116.0186c}
+[186C] {#pl.116.186c}
 De Christianarum rerum memoria 7 a Christo nato usque ad tempora Theodosii Magni, libri decem: compendium succinctum ex Eusebii et Rufini Historia Ecclesiastica. Prodiit, edente Alex. Brassicano, Haganoae 1531, 8o, Colon. 1531, 8o, et 1573; 1600, 12; et curante Marco Zuerio Boxhornio, cum rudimentis primis religionis Christianae, scriptis vetusta lingua Alemannorum Saxonumque, Lugd. Bat. 1650, 12; et ex recensione Joannis Joachimi Maderi Helmst. 1671, 4o, et cum Petri Galesinii notis Rom. 1564, fol., subjunctum Salviano, Maximo Taurinensi, Paciano, Sulpicio Severo et Dorotheo Tyrio. Et Gallice, Claudio Espencaeo interprete, Paris. 1573, 8o. Latini Latinii castigationes quaedam obviae in ejus Bibliotheca sacro-profana, p. 166.
 
 
-[0187A] {#pl.116.0187a}
+[187A] {#pl.116.187a}
 De varietate librorum, sive de amore coelestis Patriae, lib. III, Colon. 1531, 8o, et Paris.* Qui commentariorum Haymonis in Isaiam editionem Coloniensem anni 1531 curavit et dedit, Eucharius Cervicornus, in sua ad opus istud praefatione admonuit eo ipso tempore quo typi libro huic edendo sudabant, prodiisse alicubi librum commentariorum Haymonis, qui esset hujus, quem ipse premebat, veluti recensio (recognitio) ab ipso eodem Haymone adornata. Sibi vero ait id nequaquam persuaderi ut Haymo in idem opus bis incubuerit, cum nec ejus rei unquam ille meminerit, nec Germanica archiva commentariorum Haymonis in Isaiam nisi unicum offerant. Censet igitur postremum istum sive alterius Haymonis fetum esse, ejusque forte Haymonis Franciscanae familiae alumni, in classe scriptorum ecclesiasticorum a Trithemio relati, sive personati alicujus auctoris commentum. Novus iste Haymonis commentarius in Isaiam, ille forte est quem eodem anno 1531 Parisienses vulgarunt. Cum vero codicem quemdam bibliothecae Canonicorum majoris Ecclesiae Lucensis evolverem, inter excerpta multa Patrum ab anonymo quodam collecta in expositionem mysterii SS. Trinitatis, nonnulla etiam offendi ex Haymonis commentariis in Isaiam, ut titulus ipse ferebat, descripta. Haec dum confero cum commentariis Haymonianis Coloniae vulgatis, reperi omnino ab istis discrepare, et, nisi quibusdam pauculis exceptis, in quibus conveniunt, in reliquis abire in diversa. Suspicor igitur fragmenta haec codicis Lucensis illorum Haymonis commentariorum lacinias esse, easque, cum excusum Parisiense opus rari viderint, descripsi, quarum unam ad specimen hic exhibeo. De auctore vero nihil habeo quod promam; maluissem tamen Haymoni illi tribuere Cantuariensi archidiacono, saeculi XI scriptori, cui inter caetera scripta et in Isaiam commentarios assignari ab Anglis scriptoribus Fabricius testatur.
 
 
-[0187C] {#pl.116.0187c}
+[187C] {#pl.116.187c}
 Proferam modo speciminis gratia ex fragmentis mss. unicum, cui et subjiciam simile aliud quod in editis Coloniensibus legitur.
 « Seraphim stabant super illud; sex alae uni, et sex alae alteri, duabus velabant faciem, et duabus velabant pedes ejus, et duabus volabant. Et clamabat alter ad alterum, et dicebant: Sanctus, Sanctus Dominus Deus exercituum, plena est omnis terra gloria ejus. Seraphim interpretantur incendentes, juxta quod alibi legimus: « Qui facit angelos suos spiritum, et ministros suos ignem urentem. » Dominus in seraphim ex parte ostenditur, ex parte celatur. Faciem enim ejus et pedes operiunt. Quia et praeterita ante mundum, et futura post mundum scire non possumus, sed media tantum, quae in sex diebus facta sunt, contemplantur. Nec mirum hoc de seraphim credere, cum et apostoli Salvatorem credentibus aperiant, infidelibus abscondant. Et velum ante arcam fuerit testamenti. Alas quoque habere dicuntur propter velocitatem, et in cuncta discursum, sive quia semper in altioribus commorantur. Neque enim illud quod de ventis dicitur, « qui ambulat super pennas ventorum, » vere ventos juxta fabulas poetarum, pictorum licentiam pennas habere testatur. Sed celerem in cuncta discursum, et singulis senas alas qui de fabricatione tantum mundi etiam praesentis saeculi novimus. Quod autem « clamat alter ad alterum » vel juxta Hebraeos « iste ad istum » id est unum ad unum invicem, se ad laudes Domini cohortantur, et dicunt « Sanctus, Sanctus, Sanctus Dominus exercituum, » ut mysterium Trinitatis in una divinitate demonstrent. Et nequaquam templum Judaeorum sicut prius, sed omnem terram illius gloria plenam esse testantur, qui pro nostra salute dignatus est humanum corpus assumere, ad terrasque descendere. Quidam Latinorum duo seraphim Vetus et Novum Instrumentum intelligunt: quod tantum de praesenti saeculo loquitur. Unde et sex alas habere dicatur, et faciem Dei pedesque velare, et certatim proferre testimonium veritatis, et omne quod clamat Trinitatis sacramenta monstrare, et mirari ad invicem quod Dominus Sabaoth in forma Dei Patris potius servi formam acceperit, et humiliaverit se usque ad mortem, et mortem crucis, et nequaquam ut patrem coelestia eum tantum, sed et terra cognoscant. »
 
 
-[0188B] {#pl.116.0188b}
+[188B] {#pl.116.188b}
 Editus Coloniae 1531 sic habet: « Seraphim stabant super illud. Seraphim duo Testamenta Novum et Vetus, intelliguntur. Seraphim enim incendens sive incendium interpretatur. Et si quaerimus ubi sit hoc incendium salutare, nulli dubium est quin in sacris voluminibus, e quorum lectione universa hominum vitia purgantur, et cordis intima in Dei ac proximi dilectione succenduntur. » Reliqua cum ms. nihil omnino cohaerent. »
 Homiliarum opus nunquam satis, ut credo, discussum est a scriptoribus rei litterariae. Sapientissimi scriptores Historiae Litterariae Gallicanae, tom. V, pag. 118, animadverterunt duas esse Homiliarum Haymonis editiones inter se valde discretas; alteram sub hoc titulo: D. Haymonis episcopi, etc., Homiliarum, seu mavis, sermonum ad plebem opus praeclarum super Evangelia totius anni; pars hiemalis. Coloniae 1531, 8o, cura Gotfridi Hittorpii. Alteram, cujus est inscriptio: Homiliae D. Haymonis episcopi, etc., in Evangelia Dominicalia. Prius illud opus sincerum esse Haymonis fetum pronuntiant, alterum tribuunt Haymoni priori in abbatia Hirsaugiensi, qui munus illud coepit an. 1091. Opus Haymonis excusum primum Coloniae per Cervicornium dicunt an. 1531, 8o. Manu verso Homiliarum Haymonis partem hiemalem absque impressoris nomine excusam Coloniae an. 1537 impensis M. Gotfridi Hittorpii. In cujus epistola dedicatoria, ab Hittorpio data, lego expressam esse hanc editionem ad exemplar codicis accepti a Petro Drolshagio, abbate Heysterbacensi. Monet autem Hittorpius prodiisse parum ante illud tempus ( nuper ) Homiliarum Haymonis opus « boni fortasse auctoris, aut proprio nomine defraudati, aut si fuerit illi nomen Haymo, certe non is fuit quem nos nunc damus, nempe Halberstadensis episcopus. » Signatur epistola illa an. 1532, pridie Nonas Augusti. Ex hoc vero colligo Coloniensem sinceram an. 1432 prodiisse. Quomodo ergo asseruerint Gallici illi scriptores Coloniensem ab Hittorpio curatam editionem an. 1531 paruisse? Nec ibi pariter Eucharii Cervicornii impressoris nomen ullum legitur. Si quae igitur fuit Coloniensis anni 1531 editio, altera plane est a sincera per Hittorpium curata. Demum Coloniensis haec anni 1537 editio a nemine quem legerim, indicata est. Aestivalis pars earumdem homiliarum est pariter apud me signata anno 1537, per Cervicornium, cujus nomen ibi legitur, impressa. Titulus vero est hujusmodi: D. Haymonis, etc. Homiliarum nunc quarto diligenter excusarum pars aestivalis. Aucta pars haec est appendice Homiliarum Haymonis trium et viginti super Epistolas Dominicarum post festum Pentecostes, quae hactenus desideratae nunc primum exceptis quatuor antea semel impressis recens typis sunt excusae. Accesserunt praeter has et aliae duae homiliae in duas ex Apocalypsi lectiones, quarum prior ante hac semel tantum impressa; posterior ante hunc diem typis excusa fuit nusquam. Nulla praefatione instruitur postremum istud volumen. Titulus autem iste sic diligenter relatus plane demonstrat non satis accurate editiones hujus operis relatas hucusque et discussas fuisse a scriptoribus rei litterariae, ut conferenti ea quae dicunt, patebit. Iidem quoque scriptores Gallici non satis se capere dicunt quid velit Croweius, in suo Elencho scriptorum in sacram Scripturam scribens annexam esse huic operi in omnes Epistolas canonicas enarrationem. Ego vero unde hoc acceperit Anglicus ille scriptor, deprehendisse me blandior; ita enim lego in titulo Homiliarum hiemalium editionis ejusdem antea indicatae: Additi sunt sermones aliquot pulcherrimi ejusdem Haymonis in Epistolas canonicas. Sed evolventi diligenter volumen illud nuspiam eos reperire datum est.
 
 
-[116] {#pl.116.116}
+[116] {#pl.116.116.2}
 Abbatem fuisse scripsit Trithemius, c. 257, quem alii sequuntur: negat Christoph. Browerus Antiquitat. Fuldens. lib. I, cap. 13, et D. Paulus Antoniusὁ Μακαρίτης in diss. de Vita et doctrina Haymonis, Halae Sax. 1700, p. 5 seq. Non 834, ut Trithem.; nec 858, ut Combefisius in Bibl. Concionatoria. Apud D. Antonium, p. 8. Rivetus, Critici Sacri lib. IV, cap. 27. Blondellus, pag. 87 sq. de Episcopis. Albertinus, de S. Eucharistia, pag. 937. Hic genuinus titulus in mss. obvius et apud Vincentium Bellov., XII, 9, Speculi Hist., Trithemium aliosque. Apud Turrianum, pag. 37 Apologiae pro Canonibus apostolorum citatur Haymo de Rerum Christianarum memorabilibus.

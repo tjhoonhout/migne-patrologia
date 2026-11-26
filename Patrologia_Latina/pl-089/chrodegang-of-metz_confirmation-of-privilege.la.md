@@ -1,17 +1,17 @@
 ---
-id: pl.089.3582
-sigla: pl.89.confirmation-of-privilege
+id: pl.089.3582.la
+work: pl.089.3582
 title: "Confirmation of Privilege"
-work: "Confirmation of Privilege"
 creator: "Chrodegang of Metz"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 89"
+authority-type: father
+edition: "PL 89"
 columns: "89"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3582.xml)"
 status: current
-anchors: "sigla.reference — {#pl.89.colN}"
+anchors: "migne-column — {#pl.89.colN}"
 ---
 
 # Confirmation of Privilege
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.89.colN}"
 **Author**: Chrodegang of Metz  
 **Series**: PL 89  
 **Columns**: 89  
-
 [89] {#pl.89.89}
 Confirmatio privilegii
 CONFIRMATIO PRIVILEGII PRAECEDENTIS.
@@ -30,5 +29,5 @@ In Dei nomine Chrodegangus, ac si peccator, Metensis urbis episcopus, dum in vol
 Actum in Compendio palatio publice in synodo congregata anno ab Incarnatione Domini 756, ind. 9, epac, 15, conc. 4, anno 6, (seu 4, ut alii malunt) regni Pippini gloriosi regis, sub die X Kal. Junii.
 
 
-[89] {#pl.89.89}
+[89] {#pl.89.89.2}
 Poterat aequo jure Sirmondus noster Compendiense illud, sive decretum voces, sive concilium, revocare ad annum 756 proxime praecedentem, atque ad praesentem 757, cum certissimis atque extra omnem controversiam positis constet judiciis synodum fuisse in Compendio palatio anno 756 celebratam. Fidem omni exceptione majorem facit diploma Chrodogangi Metensis antistitis, eo loci firmatum subscriptionibus episcoporum in confirmationem privilegii Gorziensis abbatiae ab eo fundatae. Illud debebis, lector, humanitati R. P. Alexandri Wilthemii societatis nostrae viri eruditissimi, qui ad me, ante aliquot annos, Luciliburgo misit, cum diplomate fundationis nobilissimae Prumiensis sancti Salvatoris abbatiae concesso die 13 Aug., anno 11 regnante eodem Pippino gloriosissimo rege, aliisque quam plurimis.[PH. LABBE.] Forte, et commutationes. [HARD.] Forte, nobis et illis. [HARD.] Forte, ut neque. [HARD.] Forte, vel Deum. [HARD.] Vide Ducangium, in Glossario, verbo Mundibardus. [HARD.] Forte, pro lucranda, ut mox legitur, pro lucrandis. [HARD.] Forte, a pontificibus. [HARD.] Forte, ut autem hoc. [HARD.]

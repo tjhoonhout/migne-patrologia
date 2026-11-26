@@ -1,17 +1,17 @@
 ---
-id: pl.031.8602
-sigla: pl.31.letter-to-bivarius
+id: pl.031.8602.la
+work: pl.031.8602
 title: "Letter to Bivarius"
-work: "Letter to Bivarius"
 creator: "Gabriel de Treio"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 31"
+authority-type: father
+edition: "PL 31"
 columns: "31"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/8602.xml)"
 status: current
-anchors: "sigla.reference — {#pl.31.colN}"
+anchors: "migne-column — {#pl.31.colN}"
 ---
 
 # Letter to Bivarius
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.31.colN}"
 **Author**: Gabriel de Treio  
 **Series**: PL 31  
 **Columns**: 31  
-
 [31] {#pl.31.31}
 Epistola ad Bivarium
 EPISTOLA AD BIVARIUM EDITOREM.

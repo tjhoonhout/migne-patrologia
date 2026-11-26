@@ -1,17 +1,17 @@
 ---
-id: pl.078.5312
-sigla: pl.78.roman-order-xiii
+id: pl.078.5312.la
+work: pl.078.5312
 title: "Roman Order XIII"
-work: "Roman Order XIII"
 creator: "Gregory X"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 78"
+authority-type: father
+edition: "PL 78"
 columns: "78"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5312.xml)"
 status: current
-anchors: "sigla.reference — {#pl.78.colN}"
+anchors: "migne-column — {#pl.78.colN}"
 ---
 
 # Roman Order XIII
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.78.colN}"
 **Author**: Gregory X  
 **Series**: PL 78  
 **Columns**: 78  
-
 [78] {#pl.78.78}
 Ordo Romanus XIII
 ORDO ROMANUS XIII, VEL CAEREMONIALE ROMANUM Editum jussu GREGORII X.
@@ -129,5 +128,5 @@ ORDO ROMANUS XIII, VEL CAEREMONIALE ROMANUM Editum jussu GREGORII X.
 27. In Dominica prima post festum Pentecostes, quae caret Octava, die Sabbati in Vigilia ipsius Dominicae usque ad Dominicam primam de Adventu Domini, fit officium de die et nocte, ut continetur in Ordinario, et utitur Ecclesia colore viridi.
 
 
-[78] {#pl.78.78}
+[78] {#pl.78.78.2}
 Cencius, in cap. 14, habet: ad palatium Censii Muscae in Punga. Confer cap. 20 Jacobi Caietani. Ergo jam tunc coena seu refectio diebus jejunii fiebat ad meridiem. Nota ritum adorandi Eucharistiam in Missa; quem ritum hodie retinent Carthusiani. Nunc Ecclesia Gallicana ritum Romanum observat. Nempe ob triduum Rogationum, quae abstinentia hodie quoque servatur, non vero jejunium in vigilia Ascensionis.

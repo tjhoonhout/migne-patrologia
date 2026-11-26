@@ -1,17 +1,17 @@
 ---
-id: pl.078.7609
-sigla: pl.78.excerpts
+id: pl.078.7609.la
+work: pl.078.7609
 title: "Excerpts"
-work: "Excerpts"
 creator: "Peter Mallius"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 78"
+authority-type: father
+edition: "PL 78"
 columns: "78"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7609.xml)"
 status: current
-anchors: "sigla.reference — {#pl.78.colN}"
+anchors: "migne-column — {#pl.78.colN}"
 ---
 
 # Excerpts
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.78.colN}"
 **Author**: Peter Mallius  
 **Series**: PL 78  
 **Columns**: 78  
-
 [78] {#pl.78.78}
 Excerpta
 EXCERPTA Ex libro PETRI MALLII canonici sancti Petri ad Alexandrum III.
@@ -133,5 +132,5 @@ In unaquaque istarum stationum scholae palatii, scilicet presbyteri et diaconi c
 Si vero absens fuerit pontifex, et venerint cardinales solemniter cantare Missam; in quacunque statione totam medietatem altaris habent praedictae scholae. Cardinalis vero qui cantat Missam, habet tertiam partem oblationis; sed si habet aliquem socium, non fit ita, sed oblatio, ut mos est, communiter dividatur per scholas.
 
 
-[78] {#pl.78.78}
+[78] {#pl.78.78.2}
 Forte de carna levanda, pro Dominica Quinquagesimae, quae apud veteres aliquando vocatur Dominica ad carnes tollendas seu levandas. Ita legitur in Codice, tam Vaticano, quam regio. Occurrebat conjectura pro mineis. Sed quid ad rem? Apud Cencium legitur in cap. 5: Ecclesia sancti Petri dat quindecim libras cereas pro his cereis. Verum id huic loco non facit satis.

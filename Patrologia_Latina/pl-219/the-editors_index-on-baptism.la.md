@@ -1,25 +1,24 @@
 ---
-id: pl.219.3995
-sigla: pl.219.index-on-baptism
+id: pl.219.3995.la
+work: pl.219.3995
 title: "Index on baptism"
-work: "Index on baptism"
 creator: "The Editors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 219"
-columns: "219–0848"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 219"
+columns: "219–848"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3995.xml)"
 status: current
-anchors: "sigla.reference — {#pl.219.colN}"
+anchors: "migne-column — {#pl.219.colN}"
 ---
 
 # Index on baptism
 
 **Author**: The Editors  
 **Series**: PL 219  
-**Columns**: 219–0848  
-
+**Columns**: 219–848  
 [219] {#pl.219.219}
 Index de baptismo
 XCVI. INDEX DE BAPTISMO, ORDINE LOGICO REFERENS VARIAS SS. PATRUM SENTENTIAS DE HUJUS SACRAMENTI NATURA, INSTITUTIONE, NECESSITATE, ETC.
@@ -35,7 +34,7 @@ Baptismi aqua felix sacramentum, Tertull., I, 1197. Baptismus obsignatio fidei e
 ### II.-- De figuris baptismi.
 
 
-[0839] {#pl.219.0839}
+[839] {#pl.219.839}
 II.-- De figuris baptismi.
 Baptismi figurae, Tertull., I, 1209; S. Ambros., XVI, 423 . Diluvium baptismi figura, S. Optat., XI, 894 ; S. Augustin., XLII, 263 ; S. Fulgent., LXV, 543 ; S. Gregor. Magn., LXXVIII, 321 ; S. Bruno Carthus., CLIII, 414 ; Rupert., CLXVII, 340 ; Joannes Beleth., CCII, 115 . Baptismi figura circumcisio, S. Optat., XI, 895 ; S. Aug; XLIV, 833 . Mare Rubrum figura fuit baptismatis, S. Ambros., XIV, 867 ; Sedulius, XIX, 567 ; S. August., XXXV, 1723 ; XXXVI, 917 ; XXXVII, 1037, 1411 1420; XXXIX, 1551 , 1555 , 1562 , 1635 ; S. Gregor. Turon., LXXI, 168 , S. Gregor. Magn., LXXVII, 1162 ; S. Hildefons., XCVI, 119 ; Ivo Carnot., CLXII, 507; S. Bruno Astens., CLXIV, 1103 ; Rupert., CLXVII, 1659 ; Honor., CLXXII, 672 . Corvus et columba emissa de arca Noe typus baptismi, S. Hieronym., XXIII, 176 . Jordanis fluminis conversio baptismi signum, S. Ambros., XV, 1548 .
 
@@ -50,7 +49,7 @@ Materia baptismi et virtus, Tertullianus, I, 1203. In baptismo ter caput mergeba
 ### V.-- De forma baptismi.
 
 
-[0840] {#pl.219.0840}
+[840] {#pl.219.840}
 V.-- De forma baptismi.
 Baptismus in Patre et Filio et Spiritu sancto, S. Hilarius, X, 39. Baptismus confertur in nomine S. Trinitatis, S. Hieron., XXII, 466 . Verum baptisma in Spiritu sancto, et mysterio S. Trinitatis, id., XXV, 935 . Apostoli baptizant in nomine Patris et Filii et Spiritus sancti, ibid., 139 . Baptismus in nomine sanctae Trinitatis datur, S. Augustinus, XXXVIII, 803 . Baptizandum est in nomine Patris et Filii et Spiritus sancti, S. Petrus Chrysologus, LII, 427 . Baptismus in nomine Patris et Filii et Spiritus sancti datur, Gennad., LVIII, 993 , 1026 . Baptismus in nomine Jesu quomodo validus, Vigil. Taps., LXII, 324. Datur baptisma in nomine Trinitatis S. Fulgentius, LXV, 300 . Baptismus a quibuscunque haereticis collatus modo in nomine Patris et Filii et Spiritus sancti, non est iterandus, S. Fulgent. Ruspens., LXV, 692 . De baptismo in nomine Jesu, Facundus, LXVII, 534 . S. Trinitatis in baptismo invocatio requisita, Gregor. Turon., LXXI, 227 . Baptismi forma, S. Gregor. Magn., LXXVIII, 343 . In Patre et Filio et Spiritu sancto salutaria baptismi dona consistunt, S. Isidor. Hispal., LXXXIII, 821 . Si omissa qualibet Trinitatis persona, baptisma detur, manifeste in regenerationis solemnitate nihil agitur, nisi tota Trinitas invocetur, ibid. Poena ejus qui non baptizaverit in nomine S. Trinitatis, XCIX, 1023 . Quod in nomine Trinitatis detur baptismus., S. Hildefonsus Tolet, XCVI, 168 . Nullatenus baptismi mysterium perfici potest, nisi sub invocatione sanctae Trinitatis, Theodulfus, CV, 232. Si quis episcopus aut presbyter non baptizaverit in nomine Patris et Filii et Spiritus sancti, abjiciatur, Isidor. Mercator, CXXX, 20 ; Burchard., CXL, 732 . De presbytero, qui grammaticam ignorabat et tamen in Trinitate baptizabat, Burchard. Wormat., CXL, 735 . Baptizare in nomine Patris tantum, vel in nomine Filii tantum, vel in nomine Spiritus sancti non licet, Ivo Carnot., CLXI, 1059 . Baptizati in nomine Domini sunt baptizandi in nomine sanctae Trinitatis, ibid. Baptizatus sine invocatione Trinitatis sacramentum regenerationis non habet, ibid. Forma baptismi sunt ista verba, in nomine Patris et Filii et Spiritus sancti, vel aequipollentia, Zacharias, CLXXXVI, 102 . Invocatio Trinitatis verbum dicitur quo baptisma consecratur, Petrus Lombard., CXCII, 843 . Forma hujus sacramenti, Magister Bandinus, CXCII, 1095 ; Stephan. Tornac., CCXI, 312 , 313 ; Petrus Pictav., ibid., 1230 .
 
@@ -61,7 +60,7 @@ Sine baptismo salus nemini competit, Tertull., I, 1213. Quo tempore lex baptismi
 ### VII.-- De unitate baptismi, quod non sit iterandum.
 
 
-[0841] {#pl.219.0841}
+[841] {#pl.219.841}
 VII.-- De unitate baptismi, quod non sit iterandum.
 Baptismus unus omnino est, tam ex Domini Evangelio, quam ex apostolorum litteris, Tertull., I, 1216. Baptisma unum in Ecclesia, S. Cyprian., III, 407 , 408 , 412 ; S. Hilar., X, 399 , 400 . Baptisma non est iterandum, S. Optatus, XI, 1044 , 1045, 1048 ; S. Ambros., XV, 1789 ; S. August., XXXV, 1484 ; XLIII, 54 , 70 , 72 , 77 , 158, 159 , 162 , 190 , 192 , 197 , 199 , 206 , 219 , 223 , 226 , 227 , 232 , 234 , 237 , 346 , 515 , 601 , 602 , 605 , 804. Domini baptisma unum est lavandis animabus et corporibus, S. Petrus Chrysologus, LII, 647 ; Gennad., LVIII, 993 . Baptismus non iterandus, S. Leo Magn., LIV, 1193; Primas., LXVIII, 445; S. Hildefons., XCVI, 160 , 161 ; Isidor. Mercator, CXXX, 319 , 678 ; S. Petrus Damian., CXLV, 164 ; Rupert., CLXIX, 264 ; Hugo de S. Victore, CLXXV, 629 ; id., CLXXVI, 458 ; Alanus de Insulis, CCX, 353 .
 
@@ -72,7 +71,7 @@ Baptismus secundus, seu sanguinis per martyrium, Tertull., I, 1217. Plurima bapt
 ### IX.-- De baptismo Christi et Joannis.
 
 
-[0842] {#pl.219.0842}
+[842] {#pl.219.842}
 IX.-- De baptismo Christi et Joannis.
 Baptismus Joannis an coelestis, an terrenus, Tertull., I, 1210. Joannes se dicit baptizare in poenitentiam, S. Hilar., IX, 926 . Baptisma Joannis diversum a baptismo Christi, S. Optatus, XI, 1053, 1054 . De baptismo Joannis, quando et cur post ipsum baptisma Christi collatum, ibid. Baptismus Joannis oculus supplicationum est, baptismus Christi oculus gratiarum, S. Ambros., XIV, 1010 . Aqua Joannes baptizabat, Christus Spiritu, S. Ambros., XV, 1840 . Legis typum accipiens Joannes baptizavit in poenitentiam, Christus ad gratiam, S. Ambros, XVI, 1043 . Baptisma Joannis, Juvencus, XIX, 105 . Quo sensu in remissionem peccatorum, ibid., 108 . Baptismus Christi et Joannis, Chromat., XX, 328 , 329 . Baptismi Joannis finis, S. August., XLIII, 182 . Joannis baptismo regeneratio non fiebat, ibid., 255 . Baptismum Joannis suscepit Christus, ibid., 256 ; XLIII, 174 . Suscepit ad ipsius sacramenti consecrationem, id., XXXVIII. 1335 . Baptismus Joannis crimina non delet, id., XXXIX, 2010 . Quare susceptus a Christo, id., XXXV, 2195 , 2249, 2250. Baptismo Christi aquae nostrae baptismati consecratae, id., XXXIX, 2010 , 2012 , 2015 . De baptismo Christi, S. Petrus Chrysolog., LII, 616 ; S. Leo Magn., LIV, 701 ; S. Maximus, LVII, 292 , 294 , 298 ; Prudent., LIX, 679 . Baptismi S. Joannis Baptistae effectus, S. Paulinus Nolanus, LXI, 447. Baptismus Joannis et Christi, S. Paschasius, LXII, 31. Salvator a Joanne accepit baptismum, quare, Beda V., XCII, 138 . Baptismus Christi ad aquae sanctificationem, S. Paulinus Aquil., XCIX, 173 . Baptisma Joannis non fuit in remissionem peccatorum, sed praeparatio ad baptismum Christi, S. Hildefons., XCVI, 116 . Baptizatus est Christus, non ut ejus ulla dilueretur iniquitas, sed ut ejus magna commendaretur humilitas, Alcuinus, CI, 49 . Baptisma Christi non fuit in aqua tantum sicut Joannis, sed in Spiritu sancto, ibid., 158 , 238 . Joannes baptizat in aqua poenitentiae, Christianus Druthmarus, CVI, 1293 . Ob tres causas venit Dominus ad baptismum Joannis, ibid., 1294 . Christus Joanne baptizari voluit, ut discant omnes fideles neminem absque baptismo justificari quamvis innocenter ac juste vivat, Gerardus, CXLII, 1275 . Baptismus Joannis figura baptismi Christi, Lanfrancus, CL, 670 . Baptizari Dominus voluit, non quia remissione peccati egeret, sed ut legem impleret, Ivo Carnot., CLXI, 1050 . Baptismi Joannis et baptismi Christi non eadem est virtus, ibid. Baptisma Joannis baptisma servi, baptisma Christi baptisma est Domini, Rupertus, CLXVII, 1643 . Baptismus Joannis praeparatio fuit ad baptismum Christi, Hi debert., CLXXI, 409 . Baptismus Christi baptismus remissionis dicitur, baptismus vero Joannis baptismus poenitentiae, Hugo de S. Victore, CLXXV, 845 . Quid distet inter baptismum Joannis et Christi, id., CLXXVI, 451 . Baptismus Joannis sola corpora abluebat, a peccatis vero non mundabat, Petrus Lombardus, CXCII, 842 . De forma baptismi Joannis et de baptizatis ab eo, ibid. Joannes baptizabat in aqua, Jesus in aqua et Spiritu sancto, Richardus, CXCVI, 1016 . Baptismus Christi dignior baptismo Joannis, Philippus de Harveng., CCIII, 763. Cur Christus venit ad aquas Jordanis, Petrus Blesensis, CCVII, 591 . Coepit perfectum baptisma a Jesu Christo; ipse enim baptizavit primum in Spiritu sancto, S. Martinus Legion., CCVIII, 273 . Non ideo Christus baptizatus est quod baptismo indiguerit, sed ut aquis vim regenerativam conferret, Alanus de Insulis, CCX, 350 . Differentia baptismi Joannis ad baptismum Christi, Petrus Pictav., CCXI, 1237 .
 
@@ -83,7 +82,7 @@ Baptismus in qua vitae aetate conferendus, Tertull., I, 1220. Baptismi dilatio a
 ### XI.-- De ministro baptismi.
 
 
-[0843] {#pl.219.0843}
+[843] {#pl.219.843}
 XI.-- De ministro baptismi.
 Baptismum dandi jus habet summus sacerdos, qui est episcopus, Tertull., I, 1218. Dehinc presbyteri et diaconi, non tamen sine episcopi auctoritate. Etiam laicis jus est, ibid. De iis qui a schismaticis aut a malis ministris baptizati sunt in fide, non dubitandum quin ratum haberi debeat eorum baptisma, S. Optatus, XI, 765. Baptismus fit per sacerdotes Christi, S. Ambros., XV, 1227 . Presbyter et diaconus jus non habet baptizandi sine jussione episcopi, S. Hieron., XXIII, 165 . Necessitate cogente, licet laicis baptizare, ibid. Baptismus a presbytero confertur, S. August., XLI, 842 . Baptismum dandi jus in ordinatione habetur, id., XLIII, 71 . Laicus in necessitate baptizat, ibid. Baptisma in necessitate ministrare etiam laicis conceditur, S. Leo Magn., LVI, 695. Solis sacerdotibus tractandum est baptisma, S. Isidor. Hispal., LXXXIII, 822 . Mulier baptizare non praesumat, Theod., XCIX, 1023 . Quod solis sacerdotibus liceat dare baptismum, excepta necessitate periculi, S. Hildefons. Tolet., XCVI, 159 . Baptismus recte confertur etiam a malis, S. Agobard., CIV, 142 . Baptizare potest diaconus absente episcopo et presbytero, Regino, CXXXII, 142 . Baptismi administratio sacerdotibus commissa, Joann. Rothomag., CXLVII, 232, 233 . Constat baptisma solis sacerdotibus traditum, Ivo Carnot., CLXI, 82 . Baptizare potest mater filium, mortis urgente periculo, ibid., 1051 . Baptizare nullus praesumat nisi sacerdos seclusa necessitate, ibid., 1052 . Laico in necessitate baptizare conceditur, Honor., CLXXII, 674 ; Algerus, CLXXX, 838 , 882 ; Gratianus, CLXXXVII, 1799 ; Magist. Bandin., CXCII, 1094 . Quibus liceat baptizare, Petrus Lombard., CXCII, 852 .
 
@@ -94,7 +93,7 @@ Baptisma haereticorum non reiterandum, Stephan., I, 1009, 1010. Omnia inania et 
 ### XIII.-- De tempore conferendi aut suscipiendi baptismi.
 
 
-[0844] {#pl.219.0844}
+[844] {#pl.219.844}
 XIII.-- De tempore conferendi aut suscipiendi baptismi.
 Baptismi conferendi tempus, Tertull., I, 1222; S. Siricius, XIII, 1134 . Intra quos dies baptizandi sunt infantes, S. Cyprian., III, 1015 , 1017 , 1018 . Baptismus in Pascha et in Pentecoste confertur, S. Hieron., XXV, 1528 . Baptismus in Sicilia solemniter celebratus in die Epiphaniae, S. Leo Magn., LIV, 696 . Celebrandus in Paschate, ibid., 698 . Et in Pentecoste, ibid. Ex apostolico exemplo baptisma in Pentecoste celebrari, ibid., 700 . Nocte paschali baptisma collatum, ibid., 609 . Leo vetat celebrari in Epiphania, ibid., 698 . In necessitatis casu omni tempore baptizandum, ibid., 700 . Baptismus quibus anni temporibus apud Graecos conferri solitus, S. Gregor., Magn., LXXVII, 925 . Quibus apud Latinos, ibid. Ut post duas hebdomadas Quadragesimae ad baptismum nullus suscipiatur, Criscon., LXXXVIII, 828 . Parvuli non praesententur ad baptismum nisi in duobus temporibus praescriptis, Carol. Magn., XCVII, 770 . De tempore et loco baptizandi, S. Hildefons. Tolet., XCVI, 157 . Certis temporibus Paschae et Pentecostes baptismata fiant, excepta causa infirmitatis, Herard., CXXI, 766 ; Burchard., CXL, 729 ; S. Anselm., CXLIX, 521; Ivo Carnot., CLXI, 79 . Baptismus solemnis in die Paschae non Epiphaniae fieri debet, Rupert., CLXX, 84 . Quod tantum bis in anno canonice baptismus celebretur, Honor. Augustod., CLXXII, 673 . Nisi necessitate cogente inter Pascha et Pentecostem nullus baptizare praesumat, Gratian., CLXXXVII, 1799 . In baptizandis electis duo tempora sunt servanda, Petrus Lombard., CXCII, 854 .
 
@@ -105,20 +104,20 @@ In baptismo est regeneratio, Tertull., II, 280 , 862. Et remissio peccatorum, ib
 ### XV.-- De caeremoniis baptismi.
 
 
-[0846] {#pl.219.0846}
+[846] {#pl.219.846}
 XV.-- De caeremoniis baptismi.
 Baptismi ritus, Tertullianus, II, 806 . In baptismo renuntiamus ore nostro diabolo pompae et angelis ejus, id., I, 635; II, 79. E baptismo egressi perungebantur, id., I, 1206 . Manus eis imponebantur, ibid., 1207 . Lacte et melle reficiebantur, id., II, 79, 262 .--In baptismo sponsiones factae, S. Zeno, XI, 470. In baptismi collatione solemnis hymnus canebatur, ibid., 478 . Inter caeremonias baptismi Zenonis tempore denarius tradebatur, ibid., 481 . Duplex unctio in baptismate, ibid. Lotio pedum ante vel post baptismum, ibid. --Baptizatus diabolo et operibus ejus abrenuntiat, S. Ambrosius, XIV, 129 . Renuntiat et mundo, id., XV, 1802 . Trina mersio in collatione baptismi, id., XVI, 429 . In baptismo sacerdos aquas consecrat, ibid., 391 . Non potest quis nisi trina confessione purgari, ibid., 765 .--Solemnis interrogatio in baptismo, S Hieronymus, XXIII, 166 . Egressis e fonte baptismatis quare unctio fiat in capite, cur etiam pedum lotio post baptismum, ibid., 398.--Baptismi forma seu ritus, S. Augustinus, XXXIII, 97 ; XLIV, 145 . Baptizandi parvuli ad ecclesiam deferuntur, ibid., 1333. Baptizandus interrogabatur utrum ad Deum converteretur et in illum crederet, id., XLIII, 352 . An saeculo renuntiaret, ibid., 190 . Cur pro eo qui respondere potest, non debet alius respondere, ibid., 175 . Baptizandis symbolum tradebatur, reddendumque reposcebatur, id., XI., 206. Baptizamur regulam fidei confitentes, id., XXXIX, 1614 . Fidei professio de loco eminentiori coram fidelibus memoriter fieri Romae consueverat a baptizandis, id., XXXII, 751 . Baptizatus unctus oleo, id., XL, 693 . Imponitur ei manus, id., XXXVIII, 1445 . In baptismo osculum dabatur infantibus, id., XLIV, 625 . Baptizati recens vestibus albis induti, id., XXXVIII, 678 , 1092 . Baptizandi chrisma et oleum benedictionis accipiunt, id., XXXIX, 1828 . Baptizandi interrogantur de fide Trinitatis, XL, 1209. Baptismate impleto caput chrismate infunditur, id., XL, 1211 . Recens baptizati sumunt vestem candidam, id., XXXIX, 2070 . Pedes eis abluuntur, id., XL, 1211 .--Quae olim praeparatio ad baptismum, S. Leo Magnus, LIV, 702 . Pactum, professio, et renuntiatio in baptismo, ibid., 366 .--De variis ritibus ad baptismum pertinentibus, Joannes diaconus, LIX, 399 --Scrutinium et exorcismi ante baptismum, Fulgentius, LXV, 378 . Symboli recitatio et orationis Dominicae, ibid. --Baptizati oleo perungebantur, et frons illis cruce signabatur, Arator, LXVIII, 90 .--Baptismi ritus, S. Germanus, LXXII, 362 ; Sacrament. Gelas., LXXIV, 1084 .--Baptizandus apud Latinos ungitur in pectore, scapulis, etc., S. Gregorius Magnus, LXXVIII, 322 . Baptizandorum nomina descripta, ibid., 342 .--De abrenuntiatione in baptismate, S. Bonifacius Moguntinus, LXXXIX, 870 .--De sacra unctione, Leidradus Lugd., XCIX, 863 . De vestimentis albis, ibid., 865 .--De significationibus sacri baptismatis, Leidradus Lugd., XCIX, 855 .--De tactu narium et aurium: ob quam causam secundum traditionem ecclesiasticam ab omnibus catholicis Christi sacerdotibus fiat. Leidradus Lugd., XCIX, 857 . Quid significat quod infans aquis immergitur, S. Hildefonsus Tolet, XCVI, 159 . De abrenuntiatione Satanae, vel quae sint opera ejus et pompae, ibid., 858 .--Epistola de caeremoniis baptismi, Amalarius Trevir., XCIX, 893 .--Variae caeremoniae baptismi et earum significationes, Alcuinus, C, 292 . Alcuini de baptismi caeremoniis ad Oduinum presbyterum epistola, id., CI, 612 .--Caeremoniarum baptismi explicatio, Magnus Senon., CII, 981 ; Theodulfus, CV, 224 ; Jesse, CV, 781 .--Collectanea de antiquis ritibus baptismi, Maxent., CVI, 54 .--De tinctione baptismi et unctione chrismatis, Raban. Maur., CXII, 1176 .--Qualiter baptismi sacramenta celebrari oportet, Atto Vercellens., CXXXIV, 32 .--Quod in baptismo si necesse fuerit, unus patrinus possit esse, Burchardus Wormat., CXI, 732 . Ut presbyteri a patrinis requirant si symbolum teneant, ibid. --In baptismo abrenuntiandum diabolo, Ivo Carnot., CLXI, 84 .--Symbolum fidei credendum, ibid., 84 , 85 . Quare trina mersio fieri debet in baptismo, id., CLXI, 1058 .--Enumerantur variae baptismo caeremoniae, ibid. et seq.; Honorius, CLXXII, 672 , 673 ; Hugo de S. Victore, CLXXVII, 391 et seq., 456 ; Gratianus, CLXXXVII, 1821 .--Cur patrini puero in baptismo sunt necessarii, Robertus Pullus, CLXXXVI, 844 ; Joannes Belethus, CCII, 113 , 114 ; Odo de Soliaco, CCXII, 59 .
 
 ### XVI.-- De agendi ratione post baptismum tenenda.
 
 
-[0847] {#pl.219.0847}
+[847] {#pl.219.847}
 XVI.-- De agendi ratione post baptismum tenenda.
 Baptismus novus natalis, Tertullianus, I. Ex fide per baptismum in novitate vivendum, id., II, 862. Tentationes post baptismum cohibendae, id., I, 1223 .--Baptismo renati meminerint se non suam carnem habere, sed Christi, ut in consortium carnis Christi introeant, carnem cum vitiis et concupiscentiis affligant, S. Hilarius, IX, 499 .--Servanda vestis qua nos sacro Dominus emergentes fonte vestivit, S. Ambrosius, XV, 1642 .--Abluti semel estis baptismo salutari: nolite de fonte in coenum regredi; servate donatam munditiem, S. Gaudentius, XX, 904 .--Baptismus datur ut et moriamur et reviviscamus, S. Augustinus, XL, 253 . Tempus est post baptismum cavendi omnia futura peccata cum omnia deleta sunt praeterita, id., XLI, 40 . Baptizati recens monentur, ut morum innocentiam praeseferant, id., XXXIX, 1560 . Baptismo non condigne utitur, ideoque damnabitur, qui veterem hominem non deponit, id., XLV, 1781 .--Qui gaudes baptismi perceptione, vive in novi hominis sanctitate, S. Prosper Aquit., LI, 478 .--Oportet renovatos per baptismum mensae Dominicae applicari, Leidradus, XCIX, 866 .--Si quis ad ea quibus renuntiavit redierit, necnon et post tantae fidei perceptionem in apostasiam, etc., prolapsus fuerit, procul dubio utriusque pactionis transgressor existit, Jonas, CVI, 128 .--Si omnia peccata, nobis dimissa sunt in baptismo, quare obedimus vitiis et suggestionibus carnis, Haymo, CXVII, 410 . Post baptisma abstinendum a carnalibus peccatis, ibid. --Mortui per baptismum peccato, non debemus ei iterum vivere, Hervaeus, CLXXXVII, 670 .--Qui baptizantur in Christo, mundo mori et sepeliri debent opere, verbo et affectu, Henricus, CCIV, 301 .--Pactum in baptismate factum nulla ratione licet transgredi, Garnerius, CCV, 787 .
 
 ### XVII.-- Sermones, Epistolae, Libri de baptismo tractantes.
 
 
-[0848] {#pl.219.0848}
+[848] {#pl.219.848}
 XVII.-- Sermones, Epistolae, Libri de baptismo tractantes.
 Liber de baptismo adversus Quintillam., Tertullianus, I, 1197.--Epistola S. Cypriani de haereticis baptizandis, S. Cyprianus, III, 1103 .--Epistola S. Cypriani ad Pompeium contra epistolam Stephani de haereticis baptizandis, ibid., 1127 . Epistola S. Cypriani ad Magnum de baptizandis Novatianis, et de iis qui in lecto gratiam consequuntur, ibid., 1137 . Liber anonymi de rebaptismate, ibid., 1184 .--Sermo de baptismo, S. Pacianus, XIII, 1089 .--De baptismo contra Donatistas libri VII; S. August., XLIII, 107. De baptismo parvulorum libri tres, id., XLIV, 109 .--Tractatus de baptismo, S. Maximus Taurin., LVII, 772.--Liber de cognitione baptismi, S. Hildefonsus, XCVI, 112 .--Liber de Sacramento baptismi, Leidradus, XCIX, 853 .--Epistola de caeremoniis baptismi, Amalarius Trevir., XCIX, 892 .--Libellus de mysterio baptismatis, Magnus Senon., CII, 981 .--De ordine baptismi ad Magnum Senon. Theodulfus, CV, 223 . Jesse epistola de baptismo, id., CV, 781 .--Collectanea de antiquis ritibus baptismi, Maxentius Aquil., CVI, 54 .--De baptismatis Sacramento, Rabanus Maurus, CVII, 309 . Tractatus de ordine sacri baptismatis, id., CXII, 1173 .--De Sacramento baptismi, Ivo Carnot., CLXI, 1046 .--Tractatus de baptismo, S. Bernardus Claraevall., CLXXXII, 1031 .--De Sacramento baptismi, Hugo de S. Victore, CLXXVI, 441 ; CLXXVII, 388 .--De baptismi incremento et mersione, et causis baptizandorum, Walafridus Strabus., CXIV, 957 .--De baptismo, Petrus Lombardus CXCII, 843 .

@@ -1,17 +1,17 @@
 ---
-id: pl.102.1620
-sigla: pl.102.historical-notice-on-remigius-of-chur
+id: pl.102.1620.la
+work: pl.102.1620
 title: "Historical notice on Remigius of Chur"
-work: "Historical notice on Remigius of Chur"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 102"
+authority-type: father
+edition: "PL 102"
 columns: "102–1093"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1620.xml)"
 status: current
-anchors: "sigla.reference — {#pl.102.colN}"
+anchors: "migne-column — {#pl.102.colN}"
 ---
 
 # Historical notice on Remigius of Chur
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.102.colN}"
 **Author**: Uncertain author  
 **Series**: PL 102  
 **Columns**: 102–1093  
-
 [102] {#pl.102.102}
 Notitia historica
 NOTITIA HISTORICA IN REMIGIUM.Hartzheim, conc. Germ., tom. II.

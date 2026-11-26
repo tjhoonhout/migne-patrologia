@@ -1,17 +1,17 @@
 ---
-id: pl.095.2337
-sigla: pl.95.index-of-glosses
+id: pl.095.2337.la
+work: pl.095.2337
 title: "Index of glosses"
-work: "Index of glosses"
 creator: "Uncertain author (Angelo Mai?)"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 95"
+authority-type: father
+edition: "PL 95"
 columns: "95–1724"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2337.xml)"
 status: current
-anchors: "sigla.reference — {#pl.95.colN}"
+anchors: "migne-column — {#pl.95.colN}"
 ---
 
 # Index of glosses
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.95.colN}"
 **Author**: Uncertain author (Angelo Mai?)  
 **Series**: PL 95  
 **Columns**: 95–1724  
-
 [95] {#pl.95.95}
 Index glossarum
 INDEX GLOSSARUM, VERBORUM ET RERUM MEMORABILIUM.

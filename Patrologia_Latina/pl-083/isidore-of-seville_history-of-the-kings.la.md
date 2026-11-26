@@ -1,17 +1,17 @@
 ---
-id: pl.083.6038
-sigla: pl.83.history-of-the-kings
+id: pl.083.6038.la
+work: pl.083.6038
 title: "History of the Kings"
-work: "History of the Kings"
 creator: "Isidore of Seville"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 83"
+authority-type: father
+edition: "PL 83"
 columns: "83–1082C"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6038.xml)"
 status: current
-anchors: "sigla.reference — {#pl.83.colN}"
+anchors: "migne-column — {#pl.83.colN}"
 ---
 
 # History of the Kings
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.83.colN}"
 **Author**: Isidore of Seville  
 **Series**: PL 83  
 **Columns**: 83–1082C  
-
 [83] {#pl.83.83}
 Historia de regibus
 107 SANCTI ISIDORI HISPALENSIS EPISCOPI HISTORIA DE REGIBUS GOTHORUM, WANDALORUM ET SUEVORUM.
@@ -363,7 +362,7 @@ PRAEF. N. 1. Hoc elogium Hispaniae, sive praefatio in Historiam Gothorum desider
 4. Romulea. Al., Romula. Ibid. Victrix, Ita Cod. Legionensis; alii, victus, aut victam. Ibid. spoponderit; al., desponderit, aut possederit. Ibid. Regias infulas; al., regna, insulas. Jam Chronicon ipsum quod sequItur, Joan. Baptista Perez nonnullis notis illustravit.[AREV.]
 
 
-[1059C] {#pl.83.1059c}
+[1059C] {#pl.83.1059c.2}
 1. Hieronym., in Quaest. Heb., Genes. X: Et certe Gothos omnes retro eruditi magis Getas quam Gog et Magog appellare consueverant.
 
 
@@ -407,19 +406,19 @@ Ibid. In Editione Grialii, anno imperii et Arcadii. Fortasse Editor voluit, anno
 23. Anno imperii Honorii 25. Ita Florezius ex Labbeo, Editio Grialii, anno imperii nono Theodosii Minoris, omisso nomine Honorii. Probat Florezius omittendum potius Theodosii Minoris nomen, neque annum ejus nonum, sed decimum incurrisse in aeram 457. Pro Theuderedus, alii scribunt Theodoricus. Londenbrogius posuit aeram 467, et annum vicesimum Theodosii Minoris, ac consequenter XXIII annos tantum Theuderedo assignavit. [AREV.]
 
 
-[1065D] {#pl.83.1065d}
+[1065D] {#pl.83.1065d.2}
 25. Populatione. Al., depopulatione. [AREV.]
 26. Grialius, effectus est. Ibid. Tam ingenti. Florezius cum Labbeo in tam ingenti. [AREV.]
 27. Irruptis. Labbeus, interruptis. [AREV.]
 30. Omnia exemplaria consentiunt in aera 490, et anno primo Marciani; et id videtur esse positum ex mente Isidori, ut patet ex aeris sequentibus, et ex Idacii Chronico interpolato, cui haec supputandi ratio congruit. Caeterum alii aliam chronologiam sequuntur; ex quorum sententia Marcianus regnare coepit anno 450, cui respondet aera 488. Grialius, filius Theuderedis. [AREV.]
 
 
-[1066D] {#pl.83.1066d}
+[1066D] {#pl.83.1066d.2}
 31. Portucale. Al., Portumcalem, vel Portucalem, vel Portalem. [AREV.]
 32. Eulaliae. Florezius, tom. VI Hisp. sacr., append. 7, edidit Chronicon martyrum auctoris vetustissimi, in quo mentio fit sanctae Eulaliae Emeritensis, non Barcinonensis. Vide commentar. ad Prudent., pag. 941. Pro Maldram, et, num. seq., Maldrae, Editio Grialii habet Masdram, et Masdrae, sed praeferendum videtur Maldram, etc. cum Florezio, et ita scribitur hoc nomen in Historia Suevorum, num. 88. [AREV.]
 
 
-[1067C] {#pl.83.1067c}
+[1067C] {#pl.83.1067c.2}
 34. (Col. praeced.) Partes. Al., partem. Ibid. Nobilitatem, quae ei repugnaverat; al., civitates quae ei repugnaverant. Ibid. Evertit; al., peremit. Ibid. In potestatem submittit; al., in potestate sua mittit; et utramque pro utrasque. [AREV.]
 35. Sub hoc rege, etc. De origine juris Gothici sermonem habui in Isidorianis, cap. 92, num. 8 et seqq., ubi adverti, ante Euricum aliquas videri fuisse leges Gothicas, quamvis primus Euricus eas cum aliis in unum corpus redegerit. [AREV.]
 
@@ -431,7 +430,7 @@ Ibid. Aera 521, anno 10. Ita plerique Isidoriani Codices, quod Isidorianae Chron
 38. Alii, atque ab Ebbane Theuderici regis duce. Masdeus, tom. X Historiae Hisp., pag. 311, affert Chronicam regum Visigothorum, et Gisalicum refert regnasse annos tres, et unum in latebra. Alii dicunt regnasse annos quindecim, fortasse quia ejus regnum conjungunt cum sequenti Theodorici. [AREV.]
 
 
-[1068C] {#pl.83.1068c}
+[1068C] {#pl.83.1068c.2}
 39. Odovacro; al., Odoacre, vel Odoacro; mox, in Italia victor regnasset. Pro superstes, quod cum Grotio et antiquis Editionibus Florezius retinuit, Editio Grialii et Labbeus, superstiti. Pro urbi Romae, alii Urbis regia, vel regiae urbi. Theudericus annis XI fuit in Hispania, inde Italiam repetens, per consortium regnavit cum Amalarico, qui post mortem Theuderici solus regnavit annis quinque, ut mox dicitur.[AREV.]
 
 
@@ -453,7 +452,7 @@ Ibid. Aera 521, anno 10. Ita plerique Isidoriani Codices, quod Isidorianae Chron
 49. Aera 606. Labbeus, Aera 607, quod rationi temporum non congruit. Grotius et Labbeus, adepto Hispaniae principatu, omisso Galliae. Pro praeclare sortitus est, Labbeus praeda resortitus est. Pro Sabaria, alii historici Sabaudia. Florezius, cum Grotio: Fudit quoque diverso praelio Justini milites, quos Athanagildus ad auxilium evocaverat, et quaedam castra, etc. De sancti Hermenegildi bello et martyrio recole, si placet, dicta in Isidorianis, cap. 79, n. 25 et seqq.[AREV.]
 
 
-[1071D] {#pl.83.1071d}
+[1071D] {#pl.83.1071d.2}
 51. Exstitit, etc. Sermo est de Leovigildo, ut perspicuum est. Riscus, tom. XXX Hisp. sacr., pag. 130, merito reprehendit Ambrosium Morales, et Franciscum de Padilla, qui id de Vincentio Caesaraugustano acceperant. [AREV.]
 52. Anno quarto. Ita correxit Florezius ex Biclarensi et aliis locis hujus Chronici, cum in Editione Grialii legeretur anno tertio. Pro gentis imperium, alii gentem imperio. Pro detersa, Florezius, cum Editione Grialii, deserta. Grotius, Labbeus et auctor Vitae sancti Isidori, apud Bollandianos, detersa. Vide notam ad num. 13 hujus Vitae in Isidorianis, appendice 2, tom. II. [AREV.]
 
@@ -464,7 +463,7 @@ Ibid. Aera 521, anno 10. Ita plerique Isidoriani Codices, quod Isidorianae Chron
 55. Florezius nonnulla addidit, quae Labbeus charactere diverso edidit: Rexit. Multi quoque adversus eum tyrannidem assumere cupientes, detecti sunt, suaeque machinationis consilium implere non potuerunt. Fuit autem, etc. [AREV.]
 
 
-[1073C] {#pl.83.1073c}
+[1073C] {#pl.83.1073c.2}
 57. (Col. praeced.) Florezius, cum Editione Grialii et Biclarensi, annum 19 Mauricii designat; alii alios annos minus bene indicant. Vide not. ad num. 52. [AREV.]
 
 
@@ -483,7 +482,7 @@ Ibid. Difficultatem quam Perezius attigit, cur Isidorus hoc loco Suintilam tanto
 65. Concessu patrio; al., consessu patrio; et ascensione pro successione, et comparatis vel comportatis, pro computatis. [AREV.]
 
 
-[1075C] {#pl.83.1075c}
+[1075C] {#pl.83.1075c.2}
 66. In titulo, pro recapitulatio, alii capitulatio. Et illico: Gothi de Magog, Japhet filio, orti, et cum Scythis una probantur origine sati. Unde, etc. Pro Septentrionis, al. Occidentis, et Danubium transeuntes, pro transgressoque Danubio; et arma sumunt, pro regem sibi ex sua turba legunt. [AREV.]
 
 
@@ -492,7 +491,7 @@ Ibid. Difficultatem quam Perezius attigit, cur Isidorus hoc loco Suintilam tanto
 Nec non et illud, Getes, inquit, quo pergit equo. Unde et illud exstat poetae: Hinc Dacus premat, inde Getes occurrat. Ego sum, ego sum; quem Alexander vitandum putavit, Pyrrhus pertimuit, Caesar exhorruit. De nobis quoque et noster Hieronymus dicit, Cornu habet in fronte, longe fuge. Florezius, ex nota marginali Biblioth. veter. Hisp. tom. I, pag. 349, primae Editionis, observat falso illos versus Virgilio tribui. Isidorus quidem Virgilium non nominat. [AREV.]
 
 
-[1076C] {#pl.83.1076c}
+[1076C] {#pl.83.1076c.2}
 68. Hos, etc. Al. Hi Europae omnes trivere gentes; et quantum opinione, pro quam opinione. [AREV.]
 
 
@@ -503,7 +502,7 @@ Nec non et illud, Getes, inquit, quo pergit equo. Unde et illud exstat poetae: H
 72. In textu Grialii designatur aera 456, et in nota pro varia lectione aera 446, quae omnino cum Labbeo praeferenda, quamvis Florezius rationibus non contemnendis probet substituendam aeram 447. Pro discursionibus, alii discursibus. [AREV.]
 
 
-[1077C] {#pl.83.1077c}
+[1077C] {#pl.83.1077c.2}
 73. In Editione Grialii perperam exprimitur aera 459, pro 449. Gundericus, Godiglisci patris successor, regnasse dicitur in Gallaecia annos 18, computato anno 411, quo Vandalis sors in Gallaeciae regnum obvenit, et anno 428, quo obiit, quamvis jam ab anno 420 ad Baeticam secessisset. De hoc Gunderico plura commentatus sum in proleg. ad Dracontium, num. 96, pag. 72, et rursus num. 115, pag. 89. Montes Erbasi, qui hic memorantur, videntur esse montes nunc dicti de Arbas inter Ovetum et Legionem. Alii appellant montes Erbasorum, alii Nervasios, aut Nervosos. Vide Florezium, tom. XV Hisp. sacr., pag. 61. Idem Florezius, tom. IX, pag. 100 seq., observat ex Idacio, et aliis, basilicam sancti Vincentii fuisse olim ecclesiam principem Hispalis, quae tamen distincta fuerit ab ecclesia nunc sancto Vincentio dicata, et quae exstiterit in loco ubi nunc est ecclesia cathedralis. [AREV.]
 
 
@@ -519,7 +518,7 @@ Ibid. Alii, Romanorum, relicta Urbe, uxorem Valentiniani. [AREV.]
 78. In Editione Grialii aera notatur 508, in aliis 501. Florezius astruit aeram 506, ex Idacio aliisque rationibus. Vide num. 74, cum nota. Pro Giserici filius, alii Gunderici filius; et infra, et cunctos sacri ordinis clericos. [AREV.]
 
 
-[1079C] {#pl.83.1079c}
+[1079C] {#pl.83.1079c.2}
 79. Labbeus, episcopus quem contagii labes Ariani venenis maculare non potuit. Ugnericus, etc. [AREV.]
 80. Florezius, cum Labbeo adoptat aeram 514. Editio Grialii 515. [AREV.]
 
@@ -539,7 +538,7 @@ Ibid. Florezius reposuit aeram 447, ex Idacii Chronico et aliis monumentis. Gria
 Ibid. Annis IX. Annis VIII in vet. Cod.
 
 
-[1081B] {#pl.83.1081b}
+[1081B] {#pl.83.1081b.2}
 88. Nec mora. Id genuinum puto cum Labbeo et aliis. Grialii editio, nec mox. [AREV.]
 89. Remismundum; al., Reccimundum; al., Recchimundum, vel Rechimundum. Pro Auregensium, quod Florezius praeferendum ait, alii Auriensium; alii, Arigensium. [AREV.]
 
@@ -549,7 +548,7 @@ Ibid. Annis IX. Annis VIII in vet. Cod.
 Ibid. Revocatis. Florezius, cum Labbeo, vocatis. [AREV.]
 
 
-[1082B] {#pl.83.1082b}
+[1082B] {#pl.83.1082b.2}
 91. Miro coepit aera DCIX, ex concil. II Bracchar.[PEREZ.]
 Ibid. Labbeus, contra Romanos Roccones. In nota Perezii, Ruccones in vet. cod., quod ipsum exstat in textu, atque adeo fortasse in nota legendum esset Roccones. Vide Biclarensem, ad annum 572, infra, Labbeus: Adversus rebellem filium ad expugnandam Hispalim venit, et vitae terminum clausit. [AREV.]
 

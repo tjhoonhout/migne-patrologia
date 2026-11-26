@@ -1,17 +1,17 @@
 ---
-id: pl.137.5864
-sigla: pl.137.history-of-the-conversion-of-proterius
+id: pl.137.5864.la
+work: pl.137.5864
 title: "History of the Conversion of Proterius"
-work: "History of the Conversion of Proterius"
 creator: "Hrotsvitha of Gandersheim"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 137"
+authority-type: father
+edition: "PL 137"
 columns: "137–1111"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5864.xml)"
 status: current
-anchors: "sigla.reference — {#pl.137.colN}"
+anchors: "migne-column — {#pl.137.colN}"
 ---
 
 # History of the Conversion of Proterius
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.137.colN}"
 **Author**: Hrotsvitha of Gandersheim  
 **Series**: PL 137  
 **Columns**: 137–1111  
-
 [137] {#pl.137.137}
 Historia de conversione Proterii
 HISTORIA DE CONVERSIONE DESPERATI ADOLESCENTIS SERVI Proterii PER SANCTUM BASILIUM. Offert Hrotsuitha librum Gerbergae abbatissae suae.
@@ -39,7 +38,7 @@ Qui velit exemplum veniae comprendere certum, Nec non larga Dei pietatis munera 
 ARGUMENTUM
 
 
-[1111] {#pl.137.1111}
+[1111] {#pl.137.1111.2}
 146 Erat vir quidam nobilis, Proterius nomine, Caesariensis civitate, in Asia Minori, attissimus. Is filiam speciosam et unicam habuit, quam castitati devovit. Erat illi servus delicatus, qui, amore puellae correptus, Magum adibat, super connubio puellae consulens. Is respondit se velle puellae animum implere, et amore suo insanam reddere, si se suamque animam diabolo devoveret. Annuit servus, datoque chirographo daemoni, puella potitur, nuptiae celebrantur. Postea autem quam puella comperit illum diis manibus devotum, matrimonii divortium petit, in ecclesiam ducit, et a sancto Basilio chirographus a daemone repetitur, ille fidei Christianae et Ecclesiae restituitur.
 
 ### SEQUITUR HISTORIA.

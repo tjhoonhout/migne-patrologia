@@ -1,17 +1,17 @@
 ---
-id: pl.184.1235
-sigla: pl.184.on-the-parable-of-the-ten-virgins
+id: pl.184.1235.la
+work: pl.184.1235
 title: "On the Parable of the Ten Virgins"
-work: "On the Parable of the Ten Virgins"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 184"
+authority-type: father
+edition: "PL 184"
 columns: "184"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1235.xml)"
 status: current
-anchors: "sigla.reference — {#pl.184.colN}"
+anchors: "migne-column — {#pl.184.colN}"
 ---
 
 # On the Parable of the Ten Virgins
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.184.colN}"
 **Author**: Uncertain author  
 **Series**: PL 184  
 **Columns**: 184  
-
 [184] {#pl.184.184}
 In parabolam de decem virginibus
 IN PARABOLAM EVANGELICAM DE DECEM VIRGINIBUS SERMO. 710 Est satis elegans, non tamen videtur esse Bernardi.
@@ -63,5 +62,5 @@ Simile est regnum coelorum decem virginibus, etc. (Matth. XXV, 1-13.)
 9. Et clausa est janua. Quae janua? Illa quae nunc patet venientibus ab Oriente et Occidente, ut recumbant cum Abraham, Isaac, et Jacob in regno coelorum: illa quae ait, Eum qui venerit ad me, non ejiciam foras (Joan. VI, 37) . Ecce quomodo patet nunc, quae tunc in aeternum claudetur. Veniunt homicidae, et admittuntur; veniunt publicani et meretrices, et recipiuntur; veniunt sodomitae, molles, adulteri, fures, et quicunque hujusmodi, et patens eis janua non negatur. Multus enim est ad ignoscendum, praestabilis super malitia qualicunque et quantacunque. Tunc autem quid dicit? Clausa est janua. Janua pietatis et misericordiae Christi, quae nunc lacrymis, gemitibus, suspiriis et precibus poenitentium facile patet, clausa est. Nullius poenitentia, nullius oratio, nullius gemitus amplius admittetur. Clausa est illa janua, quae Aaron post idololatriam recepit, quae David post adulterium, post homicidium admisit, quae Petrum post trinam negationem non solum non repulit, sed claves suas ei observandas tradidit. Vigilate itaque, quia nescitis diem neque horam: quia vigilantibus et orantibus, non dormientibus et pigritantibus regnum coelorum praestatur per Dominum nostrum Jesum Christum, cui est honor et gloria in saecula saeculorum. Amen.
 
 
-[184] {#pl.184.184}
+[184] {#pl.184.184.2}
 Constantinus presbyter in Vita S. Germani, lib. II, cap. 7, apud Sur. 31 Julii. Vide Augustinum, De civitate Dei, lib. XVIII, cap. 23. Vide Augustinum, De civitate Dei. Vide Augustinum, loco citato, lib. XXI, capp. 4, 5.

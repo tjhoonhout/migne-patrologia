@@ -1,17 +1,17 @@
 ---
-id: pl.148.2260
-sigla: pl.148.fragment-of-an-exposition-on-matthew
+id: pl.148.2260.la
+work: pl.148.2260
 title: "Fragment of an exposition on Matthew"
-work: "Fragment of an exposition on Matthew"
 creator: "Uncertain author (Gregory VII?)"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 148"
+authority-type: father
+edition: "PL 148"
 columns: "148"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2260.xml)"
 status: current
-anchors: "sigla.reference — {#pl.148.colN}"
+anchors: "migne-column — {#pl.148.colN}"
 ---
 
 # Fragment of an exposition on Matthew
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.148.colN}"
 **Author**: Uncertain author (Gregory VII?)  
 **Series**: PL 148  
 **Columns**: 148  
-
 [148] {#pl.148.148}
 Fragmentum expositionis in Matthaeum
 II. FRAGMENTUM EXPOSITIONIS IN MATTHAEUM.(FABRIC. Bibl. med. et inf. Lat. III, 92.)

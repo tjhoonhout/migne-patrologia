@@ -1,17 +1,17 @@
 ---
-id: pl.150.6951
-sigla: pl.150.historical-notice-on-fulcoius-of-meaux
+id: pl.150.6951.la
+work: pl.150.6951
 title: "Historical notice on Fulcoius of Meaux"
-work: "Historical notice on Fulcoius of Meaux"
 creator: "The Maurist Editors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 150"
+authority-type: father
+edition: "PL 150"
 columns: "150"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6951.xml)"
 status: current
-anchors: "sigla.reference — {#pl.150.colN}"
+anchors: "migne-column — {#pl.150.colN}"
 ---
 
 # Historical notice on Fulcoius of Meaux
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.150.colN}"
 **Author**: The Maurist Editors  
 **Series**: PL 150  
 **Columns**: 150  
-
 [150] {#pl.150.150}
 Notitia historica
 NOTITIA HISTORICA( Histoire littéraire de la France, tom. VIII, pag. 113)
@@ -58,5 +57,5 @@ Le lecteur attentif aura sans doute observé qu' on n' a pas gardé dans le manu
 A ce grand nombre de poésies dont nous venons de faire l' énumeration Foulcoie promettait d' ajouter encore un traité sur les arts libéraux. Mais s' il a exécuté ce dessein projeté, qui aurait fait plaisir aux curieux, son écrit est encore enseveli dans l' obscurité de quelque bibliothèque, ou peut-être perdu sans ressource. On a déjà fait sentir que la poésie de Foulcoie n' a rien au-dessus de celle des autres versificateurs de son siècle. Il était plus laborieux que délicat, plus fécond que scrupuleux poëte.
 
 
-[150] {#pl.150.150}
+[150] {#pl.150.150.2}
 Dans l' inscription des poésies de Foulcoie, telle qu' elle se lit dans le manuscrit de Beauvais, l' auteur est nommé Fulco et Fulconus.

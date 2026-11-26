@@ -1,17 +1,17 @@
 ---
-id: pg.064.1568
-sigla: pg.64.letter-of-cyril-of-alexandria
+id: pg.064.1568.grc
+work: pg.064.1568
 title: "Letter of Cyril of Alexandria"
-work: "Letter of Cyril of Alexandria"
 creator: "John Chrysostom"
 language: grc
 original-language: yes
-authority-type: patristic
-volume: "PG 64"
+authority-type: father
+edition: "PG 64"
 columns: "109–111"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Graeca (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pg/1568.xml)"
 status: current
-anchors: "sigla.reference — {#pg.64.colN}"
+anchors: "migne-column — {#pg.64.colN}"
 ---
 
 # Letter of Cyril of Alexandria
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pg.64.colN}"
 **Author**: John Chrysostom  
 **Series**: PG 64  
 **Columns**: 109–111  
-
 [109] {#pg.64.109}
 
 ### NILUS MONACHUS AD ARCADIUM IMPERATOREM, EPIST. 279, LIB. III, P. 435; LIB. II, EPIST. 265; AD SEVERUM EXCONSULEM, LIB. II, EPIST. 199, P. 392, EDIT. ROME, FOL., ANNO 1668.

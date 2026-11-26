@@ -1,17 +1,17 @@
 ---
-id: pg.050.3440
-sigla: pg.50.on-the-holy-theophany
+id: pg.050.3440.grc
+work: pg.050.3440
 title: "On the Holy Theophany"
-work: "On the Holy Theophany"
 creator: "Pseudo-John Chrysostom"
 language: grc
 original-language: yes
-authority-type: patristic
-volume: "PG 50"
+authority-type: father
+edition: "PG 50"
 columns: "805–807"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Graeca (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pg/3440.xml)"
 status: current
-anchors: "sigla.reference — {#pg.50.colN}"
+anchors: "migne-column — {#pg.50.colN}"
 ---
 
 # On the Holy Theophany
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pg.50.colN}"
 **Author**: Pseudo-John Chrysostom  
 **Series**: PG 50  
 **Columns**: 805–807  
-
 [805] {#pg.50.805}
 
 

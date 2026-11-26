@@ -1,17 +1,17 @@
 ---
-id: pl.139.6767
-sigla: pl.139.historical-notice-on-the-election-of-archbishop-arnulf-of-re
+id: pl.139.6767.la
+work: pl.139.6767
 title: "Historical notice on the Election of Archbishop Arnulf of Reims"
-work: "Historical notice on the Election of Archbishop Arnulf of Reims"
 creator: "Guillaume Marlot"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 139"
+authority-type: father
+edition: "PL 139"
 columns: "139–1542D"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6767.xml)"
 status: current
-anchors: "sigla.reference — {#pl.139.colN}"
+anchors: "migne-column — {#pl.139.colN}"
 ---
 
 # Historical notice on the Election of Archbishop Arnulf of Reims
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.139.colN}"
 **Author**: Guillaume Marlot  
 **Series**: PL 139  
 **Columns**: 139–1542D  
-
 [139] {#pl.139.139}
 Notitia historica
 NOTITIA HISTORICA.(Dom MARLOT, Metropolis Remensis Historia, tom. II, pag. 39.)

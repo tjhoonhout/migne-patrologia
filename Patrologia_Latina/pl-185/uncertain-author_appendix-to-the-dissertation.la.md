@@ -1,17 +1,17 @@
 ---
-id: pl.185.782
-sigla: pl.185.appendix-to-the-dissertation
+id: pl.185.782.la
+work: pl.185.782
 title: "Appendix to the Dissertation"
-work: "Appendix to the Dissertation"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 185"
+authority-type: father
+edition: "PL 185"
 columns: "185–1544A"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/782.xml)"
 status: current
-anchors: "sigla.reference — {#pl.185.colN}"
+anchors: "migne-column — {#pl.185.colN}"
 ---
 
 # Appendix to the Dissertation
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.185.colN}"
 **Author**: Uncertain author  
 **Series**: PL 185  
 **Columns**: 185–1544A  
-
 [185] {#pl.185.185}
 Appendix ad Diatribam
 619 APPENDIX AD DIATRIBAM DE ILLUSTRI GENERE S. BERNARDI CLAREVALLENSIS ABBATIS In qua et Charta Fontenetensis vulgo dicta excutitur, et balteus argenti et coccini ductu gemino tessellatus qua ratione ad S. Bernardum pertineat, ostenditur; et de tota ejus consanguinitate atque affinitate accuratius disputatur.
@@ -205,7 +204,7 @@ His addit Albericus, Fulconi de Sarcellis, antequam Tecelini matrem sibi despond
 Ignoti nominis aviam paternam S. Bernardi fuisse domo 639 et familia Granceianam conjectura est primum ex Chronico Granceiano, quod etsi in multis fabulosum est, in hoc tamen haud spernendum videtur quod ait prisco aevo de Granceiani toparchae filiabus unam fuisse ex marito dominam de Fontanis. Nam in castro Granceio adhuc exstat vetusta turris, quae dicta est post omnem memoriam et hodieque dicitur Turris S. Bernardi, quod ipse, dum cognatos suos subinde inviseret, in ea diversatus fuisse credatur. Nihilominus cum potuerit Guido S. Bernardi frater primogenitus ex Granceiana familia duxisse uxorem, quae per illum fuerit domina de Fontanis, in hoc dubio nolim definite quidquam affirmare; sed tantum cum disjunctione, nimirum quod ex matre Tecelini, aut Guidonis uxore, alterutra fuerit aut Eva de Castellione, aut Granceiana, ita ut si prior fuit Granceiana, fuerit posterior Castellionensis; et vicissim, si prior fuit Castellionensis, altera fuerit Granceiana.
 
 
-[1516B] {#pl.185.1516b}
+[1516B] {#pl.185.1516b.2}
 Caeterum ex his Tecelini uterinis fratribus manasse videtur S. Bernardi consanguinitas sive affinitas cum matre Ascelinae sanctitate clarae virginis, quae ut in Chronico Clarevallensi ex Goswino refertur, beati Bernardi, et episcopi Godefridi fuit consanguinea, de villa juxta Firmitatem super Albam procreata. Itemque cum Josberto domino ejusdem Firmitatis ad Albam, cujus ille asseritur secundum carnem propinquus, Vitae libro I, cap. 9, in quo et primum signum fecisse dicitur novus abbas. Quod si, ut verisimile est, jure propinquitatis obvenit Josberto Firmitas, quam paucis ante annis possederat S. Simon ex comite monachus S. Claudii seu S. Eugendi Jurensis; vel hinc deprehendere est Josberti, adeoque S. Bernardi 640 genus perquam illustre, cum S. Simonem constet etiam Francorum Anglorumque reges, legitimae originis sanguine contigisse, uti alio in opere nondum edito, pluribus a nobis demonstratum est. De Josberto filio, opinor, potius quam de parente cognomine accipiendum est illud tabularii Clarevallensis, quod Odo Campaniensis et Sibylla ejus uxor laudaverunt totam eleemosynam quam Josbertus de Firmitate dederat fratribus de Claravalle. Cumque Josberti hujus magna exstent in Clarevallenses beneficia, opinari licet irrepsisse mendum in historiam Pontificum Romanorum et S. R. E. cardinalium, Romae anno 1630, typis Vaticanis editam, ubi habetur in Paschali papa II, pag. 461, monasterium Clarevallense Roberti viri illustris impensa fuisse aedificatum. Reponendus enim videtur Josbertus pro Roberto, cum Roberti per illa initia de Clarevallensibus bene meriti, nulla in eorum tabulis fiat mentio.
 
 
@@ -418,7 +417,7 @@ A metropoli Sequanorum Vesontione tribus fere horariis leucis, Ornacum inter et 
 SIMON de Clerone. Uxor Joanna de Domprey, pag. 608, num. 78; pag. 609, num. 86.
 
 
-[1531] {#pl.185.1531}
+[1531] {#pl.185.1531.2}
 OTHENINUS. Uxor MARIA de Saigny, pag. 606, num. 67, 68; pag. 607, num. 74, 75; pag. 608, num. 78, 79, 80, 82; pag. 609, num. 84, 85, 86; pag. 610, num. 88, 89, 90. SIMON abbas Montisbenedicti, et Golliae, pag. 608, num. 78. CLAUDIUS dominus de Scay, pag. 608, num. 78; pag. 609, num. 86. JOANNES canonicus Bisontinus, pag. 608, num. 78; pag. 609, num. 86. JOANNES dominus de Belmont, pag. 609, num. 86.
 CLAUDIUS, pag. 610, nu. 88, 89, 90. GUIDO. Uxor PHILIBERTA de Moisy, pag. 610, num. 88, 89, 90, 91, 92, 93, 94. JOANNES, pag. 610, num. 88. BARBARA, uxor PETRI de Montigny, pag. 610, num. 88, 91. CHRISTIANA uxor JOACHIM Du Bois, domini de Posanges, pag. 610, nu. 89; pag. 611, num. 98. ANTONIA, uxor JOANNIS de Colombier, pag. 610, num. 92
 ARVERIUS, p. 611, num. 96, 98. JOACHIMUS. Uxor FRANCISCA de Pracontal, pag. 611, num. 95, 96, 97, 98, 99. BERNARDA uxor FRANCISCI de Pontescisso. pag. 610, num. 3.

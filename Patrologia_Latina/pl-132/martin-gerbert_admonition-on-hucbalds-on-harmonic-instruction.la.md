@@ -1,17 +1,17 @@
 ---
-id: pl.132.5127
-sigla: pl.132.admonition-on-hucbalds-on-harmonic-instruction
+id: pl.132.5127.la
+work: pl.132.5127
 title: "Admonition on Hucbald's On Harmonic Instruction"
-work: "Admonition on Hucbald's On Harmonic Instruction"
 creator: "Martin Gerbert"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 132"
+authority-type: father
+edition: "PL 132"
 columns: "132"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5127.xml)"
 status: current
-anchors: "sigla.reference — {#pl.132.colN}"
+anchors: "migne-column — {#pl.132.colN}"
 ---
 
 # Admonition on Hucbald's On Harmonic Instruction
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.132.colN}"
 **Author**: Martin Gerbert  
 **Series**: PL 132  
 **Columns**: 132  
-
 [132] {#pl.132.132}
 Monitum
 MONITUM.

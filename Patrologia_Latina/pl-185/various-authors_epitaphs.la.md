@@ -1,17 +1,17 @@
 ---
-id: pl.185.2563
-sigla: pl.185.epitaphs
+id: pl.185.2563.la
+work: pl.185.2563
 title: "Epitaphs"
-work: "Epitaphs"
 creator: "Various authors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 185"
+authority-type: father
+edition: "PL 185"
 columns: "185–1254B"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2563.xml)"
 status: current
-anchors: "sigla.reference — {#pl.185.colN}"
+anchors: "migne-column — {#pl.185.colN}"
 ---
 
 # Epitaphs
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.185.colN}"
 **Author**: Various authors  
 **Series**: PL 185  
 **Columns**: 185–1254B  
-
 [185] {#pl.185.185}
 Epitaphia
 ILLUSTRIUM ALIQUOT VIRORUM EPITAPHIA. (Ex ms. codice monasterii Caritatis dioecesis Bisontinae, ordinis Cisterciensis.)
@@ -41,7 +40,7 @@ Epitaphium Ludovici Francorum regis, compositum a magistro Stephano, abbate Sanc
 I. Epitaphium sancti Bernardi abbatis Claraevallis.
 
 
-[1251C] {#pl.185.1251c}
+[1251C] {#pl.185.1251c.2}
 (Hoc Epitaphium editum est cum operibus sancti Bernardi, tacito nomine auctoris.) Ecce latet Claraevallis clarissimus abbas, Qui summis summus, qui sibi parvus erat. Religionis apex, lux mundi, laus monachorum, Vox Verbi, pacis sanctio, juris amor. Instructus, velox; sublimis, pauper, abundans, Artibus, ingenio, sanguine, veste, bonis Laudis eget titulo, cujus laus non fit ad omnes, Cujus honor, cujus crescere fama potest. Hunc vero quem plangit adhuc, quem praedicat orbis, Si laudare velim, laus mea laude caret. Dura, malum, cunctos, tulit, horruit, aedificavit, Vana, Deum, requiem, sprevit, amavit, habet.
 
 ### II. Item ejusdem versus de episcopo Autisiodorense Hugone, quondam abbate Pontiniaci.

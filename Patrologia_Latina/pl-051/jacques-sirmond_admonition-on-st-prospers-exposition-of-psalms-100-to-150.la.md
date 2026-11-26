@@ -1,25 +1,24 @@
 ---
-id: pl.051.8346
-sigla: pl.51.admonition-on-st-prospers-exposition-of-psalms-100-to-150
+id: pl.051.8346.la
+work: pl.051.8346
 title: "Admonition on St. Prosper's Exposition of Psalms 100 to 150"
-work: "Admonition on St. Prosper's Exposition of Psalms 100 to 150"
 creator: "Jacques Sirmond"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 51"
-columns: "51–0277"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 51"
+columns: "51–277"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/8346.xml)"
 status: current
-anchors: "sigla.reference — {#pl.51.colN}"
+anchors: "migne-column — {#pl.51.colN}"
 ---
 
 # Admonition on St. Prosper's Exposition of Psalms 100 to 150
 
 **Author**: Jacques Sirmond  
 **Series**: PL 51  
-**Columns**: 51–0277  
-
+**Columns**: 51–277  
 [51] {#pl.51.51}
 Admonitio
 ADMONITIO IN S. PROSPERI PSALMORUM AC USQUE AD CL EXPOSITIONEM.
@@ -29,5 +28,5 @@ Priori conjecturae favet re vera quod de Psalmo centesimo septimo nihil se scrip
 Cum autem in psalmum centesimum quadragesimum quartum disserendo expresse impugnet errorem illum qui duplicem in Christo Jesu personam fingebat, de quo nihil omnino in eadem Augustini enarratione legitur, patet id ab eo dictum, propter natam jam, immo et damnatam haeresim Nestorii. Quo fundamento nixi id operis Prosperiani anno citius 434 assignavimus. Hoc in libro facile animadvertas eloquentiam illam validam et concisam, qua ut charactere proprio Prosper dignoscitur; observesque sanctum nostrum non in sola circa gratiam Christi doctrina tradenda, sed etiam in aliis omnibus magni Augustini se exhibuisse discipulum.
 
 
-[0277] {#pl.51.0277}
+[277] {#pl.51.277}
 Quo in opere legendo, ne idem quod de Sententiarum Breviorum libro dicturi sumus contingat, ut scilicet ex brevitate locorum quorumdam nonnullis supersit obscuritatis querela, et quia plerisque in locis quidem ipsa verba Augustini nihil mutando descripsit, in aliis autem voces diversos substituens, sensus dumtaxat sanctissimi sui magistri secutus videtur; ideo nos lectorum commodo consulentes, ea quibus opus esse videbatur loca fusius ex Augustini ipsius Enarrationibus legenda, in appendicis nostrae secunda parte exhibebimus, apposita in margine sequentis operis nota, Vide, quae locum ibi exhibitum indicabit.

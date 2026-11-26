@@ -1,17 +1,17 @@
 ---
-id: pl.184.2207
-sigla: pl.184.on-the-canticle-of-the-blessed-virgin-mary
+id: pl.184.2207.la
+work: pl.184.2207
 title: "On the Canticle of the Blessed Virgin Mary"
-work: "On the Canticle of the Blessed Virgin Mary"
 creator: "Uncertain author (Bernard of Clairvaux?)"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 184"
+authority-type: father
+edition: "PL 184"
 columns: "184"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2207.xml)"
 status: current
-anchors: "sigla.reference — {#pl.184.colN}"
+anchors: "migne-column — {#pl.184.colN}"
 ---
 
 # On the Canticle of the Blessed Virgin Mary
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.184.colN}"
 **Author**: Uncertain author (Bernard of Clairvaux?)  
 **Series**: PL 184  
 **Columns**: 184  
-
 [184] {#pl.184.184}
 In Canticum B. Virginis Mariae
 SERMO IN CANTICUM B. VIRGINIS MARIAE.
@@ -70,5 +69,5 @@ NOTA.
 11. Sicut locutus est ad patres nostros, Abraham et semini ejus in saecula. Ultimus iste versus est, qui decalogum adimplet; qui decem cortinis consummat tabernaculum. In hoc versu et promissorum Dei veritas, et utriusque Testamenti auctoritas, et omnium credentium unitas comprobatur, et convenienter ad omnia, et ad singula quae superius dicta sunt, refertur: quasi diceret: Hoc et hoc fecit mihi qui potens est, et misericors et justus, et verax in omnibus verbis 1 et operibus suis. Ita, inquam, opere complevit omnia: Sicut locutus est ad patres nostros, Et semel quidem locutus est Deus qui creavit omnia; sed quod in ipso semel aeternaliter factum est, his quae temporaliter decrevit, semel indicari non potuit. Unde multifariam multisque modis locutus est Deus patribus (Hebr. I, 1) : sed tamen non nisi perperam et obscure, et perpauci de hoc verbo cognoverunt; donec novissime locutus est nobis in Filio, qui semetipsum expressius intimavit. Necdum tamen verbum illud nisi per speculum in aenigmate, et a paucissimis videtur, donec tandem novissime in splendoribus sanctorum ex utero Patris ante luciferum genitus, ab electis cognoscetur. Ab initio ergo locutus est ad patres nostros, quod in fine saeculorum coepit declarare; ut unus idemque lapis et antiquos, et novos filios in unius fidei charitatisque compagem colligaret, essetque una columba, et una speciosa, et quae venturum credidisset, et quae venientem excepisset. Inter quos utique patres, egregius et princeps et maximus fuit Abraham, in cujus semine aestimantur fideles omnes: 768 quibus etiam non loquitur Deus per columnam nubis in die, et per columnam ignis in nocte, et loquetur in saecula superventura, non per speculum, aut per visionem, aut per somnium, sed per se ipsum loquetur semel in omnibus, facie ad faciem, cum tradiderit regnum Deo et Patri, et erit Deus omnia in omnibus (I Cor. XV, 28) .
 
 
-[184] {#pl.184.184}
+[184] {#pl.184.184.2}
 Hic desinit codex Gemmeticensis.

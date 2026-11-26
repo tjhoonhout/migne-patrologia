@@ -1,17 +1,17 @@
 ---
-id: pl.088.1339
-sigla: pl.88.index-of-things
+id: pl.088.1339.la
+work: pl.088.1339
 title: "Index of things"
-work: "Index of things"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 88"
+authority-type: father
+edition: "PL 88"
 columns: "88"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1339.xml)"
 status: current
-anchors: "sigla.reference — {#pl.88.colN}"
+anchors: "migne-column — {#pl.88.colN}"
 ---
 
 # Index of things
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.88.colN}"
 **Author**: Uncertain author  
 **Series**: PL 88  
 **Columns**: 88  
-
 [88] {#pl.88.88}
 Index rerum
 INDEX RERUM QUAE CONTINENTUR IN FERRANDI BREVIATIONE CANONUM, ET CRISCONTI BREVIARIO CANONICO.
@@ -91,5 +90,5 @@ U
 V -- 190 -- 85 -- 252 -- 136 75 -- 34 -- 71 -- -- 280 -- 51 119-125 -- -- 217 221 -- -- 207 115-123 -- -- 44 -- 28 -- 252 24 -- 25 -- 25 -- -- 230 -- 226 -- 236 164 -- 164 -- 129 -- -- 8 -- 230 -- 237 98 -- -- 107 129 -- -- 28 -- 108 16 -- 127 -- 18 -- -- 145 -- 241 Abjectum clericum alia non admittat Ecclesia-- 240 Aborsum quae necant mulieres, vel abortum.-- 286 Abrenuntiantes qui ad saeculum revertuntur.95 -- Absit ab Ecclesia episcopus non plus tribus hebdomadibus.47 -- Accubitus in Ecclesia prohibiti.-- 252 Accusare non potest calumniator.-- 233 Accusatio episcopi.225 -- Accusatio episcopi, presbyteri et diaconi.-- 169 Accusatio quid observandum requirit in episcopo.-- 96 Accusator episcopi aut clerici.-- 153 Accusator esto sine crimine.80 -- Accusator excommunicatus ne esto-- 152 Accusator ne sit qui est inter reos.-- 215 Accusator ne sit servus, libertus, histrio, haereticus, paganus, Judaeus.130 -- Accusator ut tuto loco perstet.-- 20 Accusatus accusare non potest.221 -- Accusatus clericus intra annum causam dicat.-- 241 Accusatus episcopus ab episcopis quinque discutitor.-- 156 Accusatus episcopus in Ecclesia ad judicia publica ne transferto.-- 255 Accusatus et accusator.132 -- Accusatus presbyter a sex vel septem episcopis auditor.26 -- Accusati episcopi sedem nemo usurpet.150 -- Acolythos non faciant presbyteri.-- 128 Acquisita episcopus Ecclesiae reddito.-- 129 Actores ne ordinantor.-- 100 Adam omnes laesit.30 -- Adjudicatus episcopus.-- 286 Administratio judiciorum saecularium.121 -- Adulter.-- 240 Adultera uxor bigamum maritum facit.-- 101 Adulteram uxorem clericus deserat.-- 106 Adulteris mulieribus qui junguntur.91 -- Adulteras uxores qui habent.-- 255 Adulterium non minus viro quam feminae nterdictum.-- 258 Adulterium qui commisit agat poenitentiam.48 -- Aegritudo. In aegritudine baptizatus ne fiat presbyter.-- 132 Aegrotus si baptizatur.148 -- Aegroti si baptizantur, recuperata valetudine symbolum discant.149 -- Aegroti baptizentur si pro eis testimonium quis dicat.157 -- Aetas ordinandorum.-- 294 Aetas presbyterorum.-- 2
 
 
-[88] {#pl.88.88}
+[88] {#pl.88.88.2}
 These indices apply only to columns 0815 to 0942. The numbers refer to the paragraph or chapter numbers within the two texts.

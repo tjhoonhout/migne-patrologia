@@ -1,17 +1,17 @@
 ---
-id: pl.114.8791
-sigla: pl.114.epitaph-of-count-gerold
+id: pl.114.8791.la
+work: pl.114.8791
 title: "Epitaph of Count Gerold"
-work: "Epitaph of Count Gerold"
 creator: "Walafrid Strabo"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 114"
+authority-type: father
+edition: "PL 114"
 columns: "114"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/8791.xml)"
 status: current
-anchors: "sigla.reference — {#pl.114.colN}"
+anchors: "migne-column — {#pl.114.colN}"
 ---
 
 # Epitaph of Count Gerold
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.114.colN}"
 **Author**: Walafrid Strabo  
 **Series**: PL 114  
 **Columns**: 114  
-
 [114] {#pl.114.114}
 Epitaphium Geroldi comitis
 EPITAPHIUM GEROLDI COMITIS.

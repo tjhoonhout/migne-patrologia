@@ -1,17 +1,17 @@
 ---
-id: pl.157.3305
-sigla: pl.157.preliminary-commentary
+id: pl.157.3305.la
+work: pl.157.3305
 title: "Preliminary Commentary"
-work: "Preliminary Commentary"
 creator: "Bollandiani"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 157"
+authority-type: father
+edition: "PL 157"
 columns: "157–1268C"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3305.xml)"
 status: current
-anchors: "sigla.reference — {#pl.157.colN}"
+anchors: "migne-column — {#pl.157.colN}"
 ---
 
 # Preliminary Commentary
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.157.colN}"
 **Author**: Bollandiani  
 **Series**: PL 157  
 **Columns**: 157–1268C  
-
 [157] {#pl.157.157}
 Commentarius praevius
 AD VITAM SANCTI ROBERTI COMMENTARIUS PRAEVIUS.( Acta sanctorum Bolland., Aprilis tom. III, die 29, pag. 662.)

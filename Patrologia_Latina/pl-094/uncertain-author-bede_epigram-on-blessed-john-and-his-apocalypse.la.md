@@ -1,17 +1,17 @@
 ---
-id: pl.094.2176
-sigla: pl.94.epigram-on-blessed-john-and-his-apocalypse
+id: pl.094.2176.la
+work: pl.094.2176
 title: "Epigram on Blessed John and his Apocalypse"
-work: "Epigram on Blessed John and his Apocalypse"
 creator: "Uncertain author (Bede?)"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 94"
+authority-type: father
+edition: "PL 94"
 columns: "94"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2176.xml)"
 status: current
-anchors: "sigla.reference — {#pl.94.colN}"
+anchors: "migne-column — {#pl.94.colN}"
 ---
 
 # Epigram on Blessed John and his Apocalypse
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.94.colN}"
 **Author**: Uncertain author (Bede?)  
 **Series**: PL 94  
 **Columns**: 94  
-
 [94] {#pl.94.94}
 Epigramma de B. Joanne et ejus Apocalypsi
 EPIGRAMMA DE BEATO JOANNE ET EJUS APOCALYPSI.

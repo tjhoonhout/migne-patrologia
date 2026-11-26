@@ -1,17 +1,17 @@
 ---
-id: pl.091.3002
-sigla: pl.91.allegorical-exposition-on-the-canticle-of-habakkuk
+id: pl.091.3002.la
+work: pl.091.3002
 title: "Allegorical exposition on the Canticle of Habakkuk"
-work: "Allegorical exposition on the Canticle of Habakkuk"
 creator: "Bede the Venerable"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 91"
+authority-type: father
+edition: "PL 91"
 columns: "91"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3002.xml)"
 status: current
-anchors: "sigla.reference — {#pl.91.colN}"
+anchors: "migne-column — {#pl.91.colN}"
 ---
 
 # Allegorical exposition on the Canticle of Habakkuk
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.91.colN}"
 **Author**: Bede the Venerable  
 **Series**: PL 91  
 **Columns**: 91  
-
 [91] {#pl.91.91}
 Allegorica expositio in Canticum Habacuc
 SUPER CANTICUM HABACUC PROPHETAE ALLEGORICA EXPOSITIO
@@ -166,5 +165,5 @@ Quoniam ficus non 65 afferet fructum, et non erit generatio in vineis. Mentietur
 Explicit in canticum Habacuc prophetae ad sororem Christi virginem.
 
 
-[91] {#pl.91.91}
+[91] {#pl.91.91.2}
 Al., cultorum Al., turbatur. Al., malum. Al., in terras eduxit sub exemplo. Al., oportet. Al., ipsa. Al., auditionem. Al. deest in medio. Al., obscuro. Al., mandatum. Al., fuerit. Al., exemplo; al., ex tempore Al. deest suae. Al., nostrae mentis esuriem. Al. addit et videbatur. Al., ipsa. Al., dejiceret. Inclusa parenthesi desunt in Floriacensi. Al., cornuum. Al., instruendi. Al., dignas. Al., lumine. Al., auditoris. Al. deest montes. Al., inspirante. In Floriacensi deest simul ac praedicando. Al., mererentur. Al., omnem terram. Al., exirent. Al., instabilis. Al., ascendens; al., ascendis. Al., per quos. Al., flumina. Al., ingrediantur. Ita Floriacensis et Corb. Codices antiquissimi, Michaelinus habet multi Codices. Al., deest annon. Al., ablueretur Al., intulerunt. Al., praecipit. Mich. omisso addidit, repetit textum. In lumine jacula tua eunt. Al, damnantur. Ita Mich. Sed Flor. et Corb. habent pro aeterna. Al. judicet. Al., salvetur. Al., quod. Al., verticem Al., obtulit. Al., crediderant. Al., verticem. Al., verticem Al., stravit. Al., manicis. Al., irretiti. Al., moventur. Al., montatae. Al., prosequendos. Al., suum. Al., interior. Al., interimi. Al., fremente. Al., Flor., ossuum; Corb., ossum. Al, designavit. Al. deest praemiorum. Al., acturum. Al., affert. Al., carnalis quisque Al., bonorum. Al.: promissi et consolationis ipsius, quo dixit. Al., typi. Al., obligatione. Al., abundabant Al., colligenda. Al., Domine. Al., pro nihili. Al., deest fiat.

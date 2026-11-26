@@ -1,17 +1,17 @@
 ---
-id: pl.143.3296
-sigla: pl.143.acts-of-arialdo-and-herlembald
+id: pl.143.3296.la
+work: pl.143.3296
 title: "Acts of Arialdo and Herlembald"
-work: "Acts of Arialdo and Herlembald"
 creator: "Bollandiani"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 143"
+authority-type: father
+edition: "PL 143"
 columns: "143–1438A"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3296.xml)"
 status: current
-anchors: "sigla.reference — {#pl.143.colN}"
+anchors: "migne-column — {#pl.143.colN}"
 ---
 
 # Acts of Arialdo and Herlembald
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.143.colN}"
 **Author**: Bollandiani  
 **Series**: PL 143  
 **Columns**: 143–1438A  
-
 [143] {#pl.143.143}
 Acta Arialdi et Herlembaldi
 SANCTORUM MARTYRUM ARIALDI ET HERLEMBALDI ACTA. DE VENERATIONE ANTIQUA SEPULCRORUM, ACTORUM SCRIPTORIBUS ET CERTAMINUM, SOCIO LUITPRANDO PRESBYTERO.(Apud BOLLAND., Acta sanctorum, Junii, t. V, die 27, p. 280.)

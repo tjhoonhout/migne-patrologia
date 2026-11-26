@@ -1,25 +1,24 @@
 ---
-id: pl.219.3993
-sigla: pl.219.index-on-the-human-soul
+id: pl.219.3993.la
+work: pl.219.3993
 title: "Index on the human soul"
-work: "Index on the human soul"
 creator: "The Editors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 219"
-columns: "219–0060"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 219"
+columns: "219–60"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3993.xml)"
 status: current
-anchors: "sigla.reference — {#pl.219.colN}"
+anchors: "migne-column — {#pl.219.colN}"
 ---
 
 # Index on the human soul
 
 **Author**: The Editors  
 **Series**: PL 219  
-**Columns**: 219–0060  
-
+**Columns**: 219–60  
 [219] {#pl.219.219}
 Index de anima humana
 XXXVIII. INDEX DE ANIMA HUMANA IN QUO EXHIBETUR, ORDINE LOGICO, QUIDQUID SCRIPSERE PATRES DE ANIMAE ORIGINE, NATURA, IMMATERIALITATE, DOTIBUS, IMMORTALITATE, EXCELLENTIA, ETC., ETC.
@@ -41,7 +40,7 @@ II.-- De natura animae humanae.
 Anima substantia est simplex; sic recte quasi ἀναίμα, id est, a sanguine longe discreta vocatur, cum post mortem corporis perfectam ejus constet esse substantiam. Quidam dicunt animam sic appellatam, eo quod animet atque vivificet sui corporis substantiam. Animus appellatur, quia velocissima ejus cogitatio ad similitudinem venti motu celeri pervagatur; mens dicitur a μήνη, id est, luna, quia licet mutetur vicissitudine varia, se tamen restituit in id quod fuit quadam novitate perfecta; spiritus etiam dicitur, sive quia inspirat quod vult, universa complet, totus in orbe, immobilis loco, sive quatenus est substantia tenuis nobisque invisibilis; sive quatenus per totum corpus emissum atque receptum per eum vita mortalium continetur. Una est anima quae, dum contemplatur, spiritus est; dum sentit, sensus; dum sapit, animus; dum intelligit, mens; dum discernit, ratio; dum consentit, voluntas; dum recordatur, memoria; dum membra vegetat, anima est. Variae de natura animae opiniones referuntur et errores refelluntur varii.
 
 
-[0056] {#pl.219.0056}
+[56] {#pl.219.56}
 Tertullianus, I, 610; II, 182 , 654- 656 , 667 , 668 , 672 , 682 , 686 , 775 , 805, 814 , 817, 956.--Arnobius, V, 831 , 832, 836 , 838 , 839 , 853 , 854, 858 , 865 , 866, 889, 890 .--Lactantius, VI, 779 ; VII, 68 .--S. Zeno, XI, 340.--Philastrius, XII, 1210, 1252 , 1253 .--S. Ambrosius, XIV, 403 , 466 , 504 , 560 ; XVI, 1074 ; XVII, 491 , 529 .--S. Hieronymus, XXII, 796 , 824 .--S. Augustinus, XXXIV, 358 , 362 , 363 , 365 , 366 , 372 , 425 , 426 , 480 ; XXXVII, 1887; XL, 194 , 671 , 727 , 784 , 803 , 814 ; XLI, 287 , 326 , 773 ; XLII, 11 , 46 , 47 , 93 , 94 , 255 , 981 , 982 ; XLIV, 363 , 364 , 426 , 480 , 534 , 538 - 541 , 543 , 544 ; XLV, 1318 , 1510 .--Cassianus, XLIX, 507 , 605 , 774 .--S. Prosper, LI, 241, 414 , 493 .--S. Leo Magnus, LIV, 682 .--Gennadius, LVIII, 1021 , 1022 .--Prudentius, LIX, 693 ; LX, 475 .--S. Fulgentius, LXV, 284 , 285 .--Cassiodorus, LXX, 1283 , 1287 , 1289 .--S. Isidorus Hispal., LXXXIII, 83 , 85 ; LXXXIV, 746 .--B. Alcuinus, CI, 664 , 1103 .--Rabanus Maurus, CX, 1110.--Isidorus Mercator, CXXX, 564, 894.--Wernerus, CLXVII, 1175 , 1176 .--S. Bruno Astens., CLXIV, 161 , 470 , 959 .--Hugo de S. Victore, CLXXV, 418 , 419 ; CLXXVII, 179 , 180.--S. Bernardus, CLXXXIV, 340 .--Isaac de Stella, CXCIV, 1878 .--Adamus Scotus, CXCVIII, 806 .
 
 ### III.-- De animae immaterialitate.
@@ -57,7 +56,7 @@ Tertullianus, I, 295, 680, 686; II, 654, 656 , 659, 726 , 750 , 751 , 772, 775 .
 ### V.-- De immortalitate animae.
 
 
-[0057] {#pl.219.0057}
+[57] {#pl.219.57}
 V.-- De immortalitate animae.
 In hoc articulo afferuntur omnia argumenta quibus conati sunt Patres astruere animae immortalitatem; recensentur etiam variae de illa opiniones, et errores refelluntur.
 Tertullianus, I, 610, 1264; II, 648 , 720 , 795 , 796 , 798 .--S. Cyprianus, III, 781 , 782 ; IV, 247 , 309 , 430 , 476 , 477, 493 , 585 , 586 , 596 , 598 , 603 , 750-752, 791 , 792 .--Arnobius, V, 475 -477, 484 - 486 , 852 - 854 , 855 - 859 . Lactantius, VI, 26 , 379 , 380 , 381 , 609 , 665 , 765 , 770 , 776 , 777 , 855 , 856 .--S. Hilarius, IX, 411 , 589 , 590 , 632 , 633 , 861 , 865 , 931 , 932 ; X, 26 , 27 , 30 , 31 , 396, 397 , 411 , 412 , 640 , 641 , 861 , 862 , 1045 , 1046 ,--S. Zeno, XI, 340.--S. Philastrius, XII, 1121 , 1210.--S. Ambrosius, XIV, 358 , 359 , 559 - 541 , 553 - 555 , 557 , 538, 1174 , 1175 ; XV, 1498 , 1499 , 1508 , 1509 ; XVI, 592 , 922 , 923 , 1309 , 1310 , 1320 , 1321 , 1328 , 1352 , 1353 , 1371 , 1373 .--Rufinus, XXI, 666 , 667 , 682 , 1004 , 1086 , 1087 .--S. Hieronymus, XXII, 467, 589 , 590 ; XXIII, 1060 - 1062 ; XXVI 190 , 191 .--S. Augustinus, XXXII, 713 , 719 , 720 , 896 , 1021 , 1023 , 1025 , 1028 , 1029 ; XXXIII, 269 ; XXXIV, 457 ; XXXVI, 322 , 352 , 355, 354 670 , 760 ; XXXVII, 1678, 1679, 1682, 1702, 1703, 1782, 1906; XXXVIII, 206 , 220 , 232 , 233 , 428 , 588 , 721 , 799 , 1288 , 1385 , 1414 , 1445 , 1450 , 1475 , 1476 ; XXXIX, 1578 ; XL, 281 , 607 , 1023 , 1096 , 1580-1582; XLI, 255 , 299 , 607, 758 , 765 , 768 , 771 , 772 ; XLII, 384 , 1023 ; XLIV, 110 , 747 .--Cassianus, XLIX, 314 , 356 , 370 , 499 - 501 , 529 , 530, 643 , 644, 703 , 704.--S. Prosper, LI, 132 , 133 , 157 , 158 , 174 , 175 , 231 , 232, 436 , 410 , 441 , 456 , 457 , 599 , 600 , 621 , 622.--S. Petrus Chrysolog., LII, 214 -217, 226 , 228, 375 , 376, 501 - 503 , 536 , 537, 549 , 550, 555 , 556 , 616 - 620 .--S. Valerianus, LII, 736 738 , 742 , 743 .--S. Salvianus, LIII, 171.--S. Leo Magnus, LIV, 25 , 28, 87 , 88 , 126 , 128 , 168 , 169 , 213 , 244 , 253 , 301 , 302 , 306 , 356 , 379 , 380 .--S. Maximus Taurin., LVII, 377 , 425 , 683 , 792, 811 , 812 .--Gennadius, LVIII, 985 , 1004 , 1005 , 1021 .--S. Faustus, LVIII, 836.--Pomerius, LVIII, 836.--Prudentius, LIX, 664 ; LX, 712 , 778 .--S. Paulinus Nolan., LXI, 200 , 201 , 208 , 213 , 217 , 221 , 349 - 351 , 462 , 463 .--Eugyppius, LXII, 684 , 685 , 750-752, 783 , 784 , 810 , 812 , 853 , 860 , 861, 899, 900, 943 , 944 , 1021, 1022 ,--Boetius, LXIII, 713 ; LXIX, 1403.--S. Fulgentius, LXV, 153 , 154 .--Cassiodorus, LXIX, 882 , 1035 , 1036 ; LXX, 1283 - 1285 .--S. Gregorius Turon, LXXI, 540, 1138 , 1139 .--S. Gregorius Magnus, LXXV, 640 , 641 , 713 , 714 ; LXXVII, 140-142, 320 - 322 , 328 - 330 , 404 , 405 .--S. Isidorus Hispal., LXXXIII, 83 , 946 - 949 , 1185 , 1244 .--S. Paulinus Aquil., XCIX, 244 , 245 .--B. Alcuinus, C, 519, 520, 565 , 566 ; CI, 1099 - 1102 .--S. Agobardus, CIV, 201, 202 .--Rabanus Maurus, CVIII, 1148 , 1167 ; CIX, 709 ; CX, 1109 -1111.--S. Lupus, CXIX, 492. 493, 624, 625.--Liethertus, CXLVI, 1173.--Joannes Rothomag., CXLVII, 228, 229 .--Lanfrancus, CL, 123 , 124 , 131 , 132 .--Manegaldus, CLV, 111 .--S. Anselmus, CLVIII, 213 . 214 , 216 , 218 , 794, 795 .--S. Ivo Carnot., CLXI, 973 , 1001 , 1002 , 1004 .--S. Bruno Astens., CLXV, 162 .--Rupertus abbas, CLXVII, 356 - 358 .--Hugo a S. Victore, CLXXV, 486 - 488 ; CLXVII, 747 .--Herveus, CLXXXI, 575 .--S. Bernardus, CLXXII, 238 , 239 ; CLXIII 210 , 211 , 1172 , 1173 --Petrus Lombardus, CXCII, 36 - 38 , 43 , 937 , 1110 .--Garnerus, CXCIII, 88 , 198 . 199 . Gerhohus, CXIV, 497 .--Wolbero, CXCX, 1021.--S Hildegardis, CXCVII, 747 . Philippus de Harveng, CCIII, 206 , 207 , 602 , 603 , 1286 , 1287 .--Ermengaudus, CCIV, 1242 , 1252 , 1253 .--Petrus Blesensis, CCVII, 752 , 753 .--Alanus de Insulis, CCX, 232 , 233 , 328 - 331 .--Petrus monac, CCXIII, 558- 560 .--Innocentius III, CCXVII, 378 .
@@ -70,7 +69,7 @@ Tertullianus, II, 671, 672 .--Lactantius, VI, 775 . 1005 ; VII, 69 .--S. Zeno, X
 ### VII.-- De animae excellentia.
 
 
-[0058] {#pl.219.0058}
+[58] {#pl.219.58}
 VII.-- De animae excellentia.
 Anima humana, Dei insignita imagine, decorata similitudine, desponsata fide, dotata spiritu, redempta sanguine, capax beatitudinis, haeres bonitatis, rationis particeps, quoddam habet Trinitatis vestigium; imaginis seu Verbi magnitudinem et rectitudinem refert; nihil illa potentius, nihil sublimius, etc.,
 Tertullianus, II, 668 , 805.--S. Hilarius, IX, 566 , 709 .--S. Ambrosius, XIV, 256 , 258 , 259 ; XVI, 1074 .--S. Hieronymus, XXIII, 299 XXIV, 489; XXVI, 130 .--S. Augustinus, XXXII, 1276 , 1279 , 1287 ; XXXIV, 364 ; XXXV, 1451 , 1585 ; XXXVII, 1885; XXXVIII, 429 ; XXXIX, 552; XL, 787 , 805 , 806 , 809 ; XLI, 229 , 264 ; XLII, 1221 .--S. Prosper, LI, 495 .--B. Alcuinus, CI, 639 , 640 , 642 , 1101 .--S. Anselmus, CLVIII, 213 , 216 .--S. Bernardus, CLXXXII, 979 ; CLXXXIII, 448, 667 , 916 , 917 , 1181 ; CLXXXIV, 489 , 490 , 547 .--Thomas abb., CCVI, 109 .
@@ -83,7 +82,7 @@ Tertullianus, II, 296 , 719 , 720 .--S. Ambrosius, XIV, 260 , 317 , 351 , 366 , 
 ### IX.-- De statu animae in morte et post mortem.
 
 
-[0059] {#pl.219.0059}
+[59] {#pl.219.59}
 IX.-- De statu animae in morte et post mortem.
 Anima justi a corpore discedens, videt omnia opera bona sua, et ideo gaudet; mox eam accipit angelus qui eam custodivit, et eam ante thronum Dei locat; anima vero peccatoris cum incipit a vinculis carnis absolvi, amaro terrore conculitur, mordacis conscientiae stimulis laceratur: recolit vetita quae commisit, dolet: manere satagit, ire compellitur; erubescit, etc. Anima justi post obitum, si nihil purgandum habeat, statim evolat ad coelum; anima vero peccatrix detruditur in inferos, etc. Hic etiam recensentur et refelluntur variae opiniones de metempsychosi. Quoad poenas animae peccatricis et justorum praemia indices de coelo et de inferno adeat lector.
 Tertullianus, II, 444 et seqq., 697 , 741 , 742 , 745 - 747 , 749, 751 , 819.--S. Augustinus. XXXIV, 48 , 360 361 , 376 , 481 ; XXXV, 1751 , 2232; XXXVI, 361 ; XXXVII, 1437, 1911; XXXVIII, 1132 , 1135 , 1154 ; XL, 795 , 800 , 801 , 812 , 1024 , 1026 , 1063 , 1065 , 1184 ; XLI, 265 , 310, 375 , 392 , 711 , 794 ; XLII, 45 , 47 , 226 , 231 , 383 , 384 , 1069 , 1220 ; XLIV, 499 , 978 .--Prudentius, LIX, 886 , 887 ; LX, 357 .--Vitae Patrum, LXXIII, 154 , 1043, 1125 .--S. Gregorius Magnus, LXXVII, 331 , 356 , 357 , 365 , 380 , 381 , 405 .--Idalius, XCVI, 478 - 481 , 492 .--B. Alcuinus, C, 342 .--S. Petrus Damian., CXLIV, 738 ; CXLV, 738 .--S. Anselmus, CLVIII, 734 .--S. Bernardus, CLXXXIII, 659 , 663 .
@@ -94,7 +93,7 @@ Liber de anima, Tertullianus, II, 641 .
 De immortalitate animae, Lactantius, VI, 761 .
 
 
-[0060] {#pl.219.0060}
+[60] {#pl.219.60}
 De aeternitate animae, Lactantius, VI, 764 .
 De anima et corpore, de conjunctione eorum, et de discessu et reditu, id., VI, 771 .
 De anima, ac testimonia de ejus aeternitate, Id., VI, 777 .

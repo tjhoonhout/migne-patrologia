@@ -1,17 +1,17 @@
 ---
-id: pl.172.8439
-sigla: pl.172.treatise-on-the-sacrament-of-the-altar
+id: pl.172.8439.la
+work: pl.172.8439
 title: "Treatise on the Sacrament of the Altar"
-work: "Treatise on the Sacrament of the Altar"
 creator: "Stephanus de Balgiaco"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 172"
+authority-type: father
+edition: "PL 172"
 columns: "172"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/8439.xml)"
 status: current
-anchors: "sigla.reference — {#pl.172.colN}"
+anchors: "migne-column — {#pl.172.colN}"
 ---
 
 # Treatise on the Sacrament of the Altar
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.172.colN}"
 **Author**: Stephanus de Balgiaco  
 **Series**: PL 172  
 **Columns**: 172  
-
 [172] {#pl.172.172}
 Tractatus de sacramento altaris
 STEPHANI DE BALGIACO AUGUSTODUNENSIS EPISCOPI TRACTATUS DE SACRAMENTO ALTARIS.( Biblioth. Patr. Lugd. t. XX, p. 1872.)
@@ -197,5 +196,5 @@ CAP. XX. De additis ad officium Missae per summos pontifices.
 Nota quod, sicut magister docuerat, apostoli se et alios communicando, consecrationem corporis et sanguinis Domini facere coeperunt, et fieri per universas Ecclesias praedicando instituerunt. Primo sine aliquo ordinatu fiebat canonis mysterium, postea cum canone legebantur epistola et evangelium. Deinde a Romanis pontificibus quibusdam additis ad ornatum et decoratum Ecclesiae, celebranda aliqua susceperunt. Coelestinus papa CL psalmos cum antiphonis cantari instituit. Et hac institutione mos inolevit, ut omissis psalmis ex illis introitus, graduale, offertorium, communiones exciperentur. Gregorius a Graecis Kyrie, eleison assumpsit, et a solo clero sonora modulatione cantari praecepit, et orationem Dominicam dici decrevit. Symmachus Gloria in excelsis Deo in festivis diebus addidit. Telesphorus papa tantum in natali Domini missas in ipsa nocte cantari voluit; et quae sequuntur verba angelorum dictavit. Gelasius praefationes composuit. Innocentius pacis osculum adjecit. Damasus Credo in unum Deum ex decreto concilii Constantinopolitani post evangelium cantari instituit. Alexander aquam vino misceri, ut nec vinum sine aqua, nec aqua sine vino offeratur, ad repraesentandum utrumque de latere Domini fluxisse. Sixtus Sanctus triplicatum modulavit. Sergius Agnus Dei inter communicandum terno concentu cecinit.
 
 
-[172] {#pl.172.172}
+[172] {#pl.172.172.2}
 Vid. S. Cyprianum, lib. III, epist. 17; Bellarminum, lib. I De Sacramento ordinis, cap. 6.

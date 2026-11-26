@@ -1,17 +1,17 @@
 ---
-id: pl.080.3355
-sigla: pl.80.hymn
+id: pl.080.3355.la
+work: pl.080.3355
 title: "Hymn"
-work: "Hymn"
 creator: "Braulio of Zaragoza"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 80"
+authority-type: father
+edition: "PL 80"
 columns: "80"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3355.xml)"
 status: current
-anchors: "sigla.reference — {#pl.80.colN}"
+anchors: "migne-column — {#pl.80.colN}"
 ---
 
 # Hymn
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.80.colN}"
 **Author**: Braulio of Zaragoza  
 **Series**: PL 80  
 **Columns**: 80  
-
 [80] {#pl.80.80}
 Hymnus
 HYMNUS DE S. AEMILIANO.

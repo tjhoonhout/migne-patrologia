@@ -1,17 +1,17 @@
 ---
-id: pg.080.1833
-sigla: pg.80.testimonies-of-the-ancients-testimonia-veterum
+id: pg.080.1833.grc
+work: pg.080.1833
 title: "Testimonies of the Ancients (Testimonia veterum)"
-work: "Testimonies of the Ancients (Testimonia veterum)"
 creator: "Theodoret of Cyrus"
 language: grc
 original-language: yes
-authority-type: patristic
-volume: "PG 80"
+authority-type: father
+edition: "PG 80"
 columns: "29–35"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Graeca (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pg/1833.xml)"
 status: current
-anchors: "sigla.reference — {#pg.80.colN}"
+anchors: "migne-column — {#pg.80.colN}"
 ---
 
 # Testimonies of the Ancients (Testimonia veterum)
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pg.80.colN}"
 **Author**: Theodoret of Cyrus  
 **Series**: PG 80  
 **Columns**: 29–35  
-
 [29] {#pg.80.29}
 
 
@@ -31,42 +30,16 @@ anchors: "sigla.reference — {#pg.80.colN}"
 ### Gennadii presbyteri, in libro De viris illustribus, cap. 89.
 
 ### Joannis Euchaitæ in Elogiis scriptorum ecclesiasticorum.
-Ἱστορήσας τοὺς σοφοὺς διδασκάλους
-Καὶ τὸν Θεοδώρητον αὐτοῖς ἐγγράφω,
-Ὡς ἄνδρα θεῖον, ὡς διδάσκαλον μέγαν,
-Ὡς ἀκράδαντον ὀρθοδοξίας στύλον.
-Ἄν δʼ ἐκλονήθη μικρὸν ἔκ τινος τύχης,
-Ἄνθρωπος ἦν, ἄνθρωπε, μὴ κατακρίνῃς·
-Οὐ γὰρ τοσοῦτον δυσσεβὴς ἦν ὁ κλόνος,
-Ὅσον μετεῖχε τῆς ἐριστικῆς βίας.
-Τί γάρ; Κύριλλον πανταχοῦ νικᾶν ἔδει,
-Καὶ δογματιστὴν ὄντα, καὶ λογογράφον.
-Ὅμως δὲ τούτῳ καὶ διώρθωται πάλιν.
-Τὰ δʼ ἄλλα πάντα τῶν μεγίστων ποιμένων
-Βλέπων τὸν ἄνδρα μηδενὸς λελειμμένον,
-Ἐνταῦθα τούτοις εἰκότως συνεγγράφω.
+Ἱστορήσας τοὺς σοφοὺς διδασκάλους Καὶ τὸν Θεοδώρητον αὐτοῖς ἐγγράφω, Ὡς ἄνδρα θεῖον, ὡς διδάσκαλον μέγαν, Ὡς ἀκράδαντον ὀρθοδοξίας στύλον. Ἄν δʼ ἐκλονήθη μικρὸν ἔκ τινος τύχης, Ἄνθρωπος ἦν, ἄνθρωπε, μὴ κατακρίνῃς· Οὐ γὰρ τοσοῦτον δυσσεβὴς ἦν ὁ κλόνος, Ὅσον μετεῖχε τῆς ἐριστικῆς βίας. Τί γάρ; Κύριλλον πανταχοῦ νικᾶν ἔδει, Καὶ δογματιστὴν ὄντα, καὶ λογογράφον. Ὅμως δὲ τούτῳ καὶ διώρθωται πάλιν. Τὰ δʼ ἄλλα πάντα τῶν μεγίστων ποιμένων Βλέπων τὸν ἄνδρα μηδενὸς λελειμμένον, Ἐνταῦθα τούτοις εἰκότως συνεγγράφω.
 
 
 [33] {#pg.80.33}
-(*) Τῆς εὐεπείας καὶ λόγων εὐγλωττίας
-Καὶ ῥητορικῆς δεινότητος καὶ τέχνης
-Ὡς ἄγαμαί σε καὶ τέθηπά σε πλέον,
-Ὦ συγγραφεῦ ἄριστε καλλίστων λόγων.
-Ὄντως διαυγεῖς καὶ φαεινοὶ λυχνῖται,
-Καὶ μάργαροι στίλβοντες οἱ σοὶ δὴ λόγοι
-Καὶ πρόξενοι μὲν ἀρετῆς τῆς ἐνθέου,
-Τῆς ἀθέου δὲ στηλιτευταὶ κακίας.
+(*) Τῆς εὐεπείας καὶ λόγων εὐγλωττίας Καὶ ῥητορικῆς δεινότητος καὶ τέχνης Ὡς ἄγαμαί σε καὶ τέθηπά σε πλέον, Ὦ συγγραφεῦ ἄριστε καλλίστων λόγων. Ὄντως διαυγεῖς καὶ φαεινοὶ λυχνῖται, Καὶ μάργαροι στίλβοντες οἱ σοὶ δὴ λόγοι Καὶ πρόξενοι μὲν ἀρετῆς τῆς ἐνθέου, Τῆς ἀθέου δὲ στηλιτευταὶ κακίας.
 
 ### Claudii de Sainctes, episcopi postea Ebroicensis, de Theodoreto Hexastichon.
-Sacrorum interpres nemo sine numine divum;
-Si apte, si breviter, munera dupla putant.
-Nemo inter Græcos brevius, nemo aptius isto
-Scripturas aperit, hæreticosque premit.
-Certe illi faciunt divina charismata nomen,
-Ad sacra perque Deum est sarta tuenda datus.
+Sacrorum interpres nemo sine numine divum; Si apte, si breviter, munera dupla putant. Nemo inter Græcos brevius, nemo aptius isto Scripturas aperit, hæreticosque premit. Certe illi faciunt divina charismata nomen, Ad sacra perque Deum est sarta tuenda datus.
 
-### TESTIMONIA QUÆDAM
-De Theodoreti commentariis in Octateuchum, in libros Regum ac Paralipomenon.
+### TESTIMONIA QUÆDAM De Theodoreti commentariis in Octateuchum, in libros Regum ac Paralipomenon.
 
 ### Theodoretus ipse in Præfatione ad libros Regum singula commemorat.
 Ἐπειδὴ τῆς θείας χάριτος ἀπολαύσαντες Μωϋσέως τοῦ νομοθέτου τὰς βίβλους, καὶ Ἰησοῦ τοῦ προφήτου, καὶ τῶν Κριτῶν, καὶ τῆς Ῥοὺθ ἡρμηνεύσαμεν· φέρε πάλιν τοῦδε τοῦ φωτὸς τὴν αἴγλην λαβεῖν ἱκετεύσαντες, τὰς τῶν Βασιλειῶν ἀναπτύξωμεν ἱστορίας.

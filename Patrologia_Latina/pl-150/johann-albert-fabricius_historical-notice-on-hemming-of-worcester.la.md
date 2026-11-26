@@ -1,17 +1,17 @@
 ---
-id: pl.150.4773
-sigla: pl.150.historical-notice-on-hemming-of-worcester
+id: pl.150.4773.la
+work: pl.150.4773
 title: "Historical notice on Hemming of Worcester"
-work: "Historical notice on Hemming of Worcester"
 creator: "Johann Albert Fabricius"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 150"
+authority-type: father
+edition: "PL 150"
 columns: "150"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4773.xml)"
 status: current
-anchors: "sigla.reference — {#pl.150.colN}"
+anchors: "migne-column — {#pl.150.colN}"
 ---
 
 # Historical notice on Hemming of Worcester
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.150.colN}"
 **Author**: Johann Albert Fabricius  
 **Series**: PL 150  
 **Columns**: 150  
-
 [150] {#pl.150.150}
 Notitia historica
 NOTITIA HISTORICA(Ex FABRICIO, Bibliotheca med. et inf. lat. III, 206)

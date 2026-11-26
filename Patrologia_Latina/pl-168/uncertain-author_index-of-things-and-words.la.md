@@ -1,17 +1,17 @@
 ---
-id: pl.168.1365
-sigla: pl.168.index-of-things-and-words
+id: pl.168.1365.la
+work: pl.168.1365
 title: "Index of things and words"
-work: "Index of things and words"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 168"
+authority-type: father
+edition: "PL 168"
 columns: "168"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1365.xml)"
 status: current
-anchors: "sigla.reference — {#pl.168.colN}"
+anchors: "migne-column — {#pl.168.colN}"
 ---
 
 # Index of things and words
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.168.colN}"
 **Author**: Uncertain author  
 **Series**: PL 168  
 **Columns**: 168  
-
 [168] {#pl.168.168}
 Index rerum et verborum
 INDEX RERUM ET VERBORUM. Revocatur lector ad numeros crassiores textui insertos.
@@ -100,5 +99,5 @@ V Tuba canere est praedicare poenitentiam, 97. Tuba canere est judicium Dei prae
 Z Visio Eliphaz amici Job, 437. Visio differt a divinatione, 205. Visiones duplices sunt, 164. In visione non substantia, sed imago Dei apparet, 320. Visio manus et tremor, facta per noctem, 407. Visiones factae Ruperto, 407. Et Prologus in Cantica canticorum, 373, 399, 680. Visio claritatis divinae enarrari non potest, 698. Vita hominum est velut fuga, 247. Vitam breviorem quare post diluvium habuerint homines, 255. Vita nostra dies tribulationis est, 282. Vitam aliam futuram post hanc non credunt impii Epicurei, 531. Vitam austeriorem amplecti est egredi ad terram Aquilonis, 328, 401. Vita corporis sine anima inutilis esset, 403. Vita laudabilis praecedit praedicationem, 407. Vita praesens instabilis est, 441. Brevis est, 445. Termini ei a Deo constituti, 452. Vita aeterna desideranda, 441. Vitae activae laus, 439. Vitia septem contraria septem virtutibus Mariae, 396. Vitulus est Christus, 676. Vituli significant Judaeos, tauri gentiles, 674. Vitulus et aries dicitur Christus, 676. Volucres coeli significant daemones, 34, 630. Voluntas divina et humana in Christo aliquando non idem volunt, 348, 176. Voluntas est accepta secundum id quod habet, 610. Voluntas Dei non est in malis, sed in honis, 615. Est ut vivamus et salvi fiamus, 615. Votum virginitatis prima Maria vovit, 397. Monasticum consilii est et non praecepti, 630. Vota Deo facta reddenda sunt, 536. Vox Christi in cruce, Heli, Heli, quid significet, 96. Voci divinae obediunt creaturae insensibiles, 346. Turturis significat praedicationem Evangelii, 387. Nostra dulcis sunt lacrymae et gemitus, 387. Vox Dei pulsat intus in anima et loquitur, 387. Vox Domini cum terrore habet etiam doctrinam, 691. Vox et rugitus differunt, 691. Vulnera Christi fuerunt etiam vulnera Mariae, 387. Vultus uniformitas, est uniformitas cogitationum, 397. Zacharias typum Christi, gessit, 311. Interpretatur memor Domini, 571. Significat populum gentilem, 371. Zelus Dei ad Ecclesiam suam excitat electos ad petendum cum majori instantia, 99. Bonus est diligere homines et odisse vitia, zelus vero diaboli econtra, 335. Sanctorum in impugnatione hostium Christi videtur, 424. Zorobabel significat Christum, 309.
 
 
-[168] {#pl.168.168}
+[168] {#pl.168.168.2}
 In this index, Arabic numbers refer to column numbers printed in the text in bold type.

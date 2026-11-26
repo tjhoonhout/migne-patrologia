@@ -1,17 +1,17 @@
 ---
-id: pl.194.550
-sigla: pl.194.shield-of-the-canons
+id: pl.194.550.la
+work: pl.194.550
 title: "Shield of the Canons"
-work: "Shield of the Canons"
 creator: "Arno of Reichersberg"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 194"
+authority-type: father
+edition: "PL 194"
 columns: "194"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/550.xml)"
 status: current
-anchors: "sigla.reference — {#pl.194.colN}"
+anchors: "migne-column — {#pl.194.colN}"
 ---
 
 # Shield of the Canons
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.194.colN}"
 **Author**: Arno of Reichersberg  
 **Series**: PL 194  
 **Columns**: 194  
-
 [194] {#pl.194.194}
 Scutum canonicorum
 SCUTUM CANONICORUM
@@ -120,5 +119,5 @@ Et hae fuerunt duae tubae ductiles, videlicet cum orationis valido ac pertinaci 
 Hoc, Patres et domini, vestrae sanctitati, contra importunos, defensionis scutum simul, et cautelae commonitorium ex mea humilitate directum est, ut, sicut facere coepistis, communis vitae in clero reformandae per annuos conventus curam habeatis, non ut semper ad non parcendum corpori nova edicta prodeant, sed ne illa, in quibus religionis vigor est, videlicet silentium, opus, et lectio, obedientia prioribus exhibenda, proprietatum abdicatio, orationum suo tempore instantia, et vitae sanctimonia, subintrantibus per negligentiae sentinam otiositate, verbositate, vagatione, contemptu, et caeteris ejusmodi pestibus, dissolvantur, quae nisi cauta diligentia continuo subintrantia exhauriat, tota communis vitae sanitas periclitabitur, et contemptui non solum Dei et angelorum, sed et hominum subjacebit, juxta quod scriptum est: « Qui modica spernit, paulatim decidet (Eccli. XIX) , » et quod per virum Dei a Domino dictum est ad Heli: « Quicunque glorificaverit me, ego glorificabo eum, qui autem contemnunt me, erunt ignobiles (I Reg. II) . » Nunc vero divina favente clementia, vestraque annitente diligentia, ordo canonicus sicut palma florebit, et sicut cedrus Libani multiplicabitur in domo Domini.
 
 
-[194] {#pl.194.194}
+[194] {#pl.194.194.2}
 Illud tum hoc, cum praecedentibus saeculis factum fuisse decreta synodalia, summorumque Pontificum, quae caus. 19, q. 3 videntur, non obscure indicant. Anno post C. N. 257 impp. Valeriano et Gallieno. Urbanus I, secundum nostri temporis Chronologos XVII, a B. Petro numeratur. Nostrum autem eos secutum fuisse, suspicor, qui Cletum cum Anacleto confudere. Urbani porro Epistolam, quam noster allegat, habet Binius tom. I Concil. in qua explicate vitam communem et votum paupertatis inter clericos illo tempore viguisse asseritur. Sive caelibatus in Clero defensores. Vid. Pag. in Crit. t. IV. Adscripsit hic in codice Tengnagelius: hinc liquet auctorem fuisse Salzburgensem, sed, ut scite pro more suo advertit Cl. Gentilottus, paulo ante Herlebaldum Mediolanensem suum quoque appellavit. Addo ego, Arnonem non sui, sed ordinis canonici nomine hic perorare. Transcriptoris hic vitio error irrepserit, nam verba nunc adducta non in concil. Tolet. III, sed in IV, capitulo 40, vel ut alii 41 habentur. Videatur de ejectione c. Cum in Ecclesiis de majorit. et obedient. C. Mandamus 19, q. 3. Habetur etiam in lib. V Miscell. Baluzii. Est hic Conradus I qui canonicos Regul. sub norma D. Augustini Salisburgi instituit, 1147 fato functus. Hist. Salisb. C. Scimus 12, q. 1. Id est Berctholdsgadensi, non ita procul a Salisburgo dissito, cujus praepositus est elector Coloniensis. Baluzius legit Berthersgadmensi. C. nullus 19, q. 3. Presbyter et abbas S. Victoris Parisiensis ord. canon. reg. S Aug., natione Saxo. Ita Trithem. de Script. Eccl. Meibomius, tom. III Rer. German. De hoc Anonymum Mellicensem in fine Bibliothecae Benedictino-Maurianae positum adeat lector. Hinc colligitur aetas Auctoris. Eugenius III factus pontifex an. 1145-1153.

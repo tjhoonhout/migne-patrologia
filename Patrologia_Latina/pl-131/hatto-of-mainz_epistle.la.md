@@ -1,17 +1,17 @@
 ---
-id: pl.131.5470
-sigla: pl.131.epistle
+id: pl.131.5470.la
+work: pl.131.5470
 title: "Epistle"
-work: "Epistle"
 creator: "Hatto of Mainz"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 131"
+authority-type: father
+edition: "PL 131"
 columns: "131"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5470.xml)"
 status: current
-anchors: "sigla.reference — {#pl.131.colN}"
+anchors: "migne-column — {#pl.131.colN}"
 ---
 
 # Epistle
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.131.colN}"
 **Author**: Hatto of Mainz  
 **Series**: PL 131  
 **Columns**: 131  
-
 [131] {#pl.131.131}
 Epistola
 HATTONIS EJUSQUE SUFFRAGANEORUM EPISTOLA AD JOANNEM IX PAPAM. De morte Arnulphi imperatoris, de Ludovico ejus filio septenni, rege Germaniae salutato, de archiepiscopatu apud Moravos erecto. (Apud Labb. Concil. general., tom. IX, col. 496.)
@@ -37,5 +36,5 @@ Noverit igitur sublimitas vestrae sanctitatis, quod nulla fratrum unanimitas san
 Insuper etiam pietati vestrae intimamus quod fratres et coepiscopi nostri Bawarienses se apud nos conquerentes, et alta suspiria trahentes gemebant, qualiter Maravenses populi Francorum potestati rebelles, jactent se ab illorum consortio esse divisos, et seorsum metropolitano gloriantur a vestra concessione esse sublimatos, cum nunquam metropolitana sedes inter illos haberetur, sed semper illorum provinciae et dioecesi cohaererent. Dolebant se etiam apud nos, quod quorumdam machinatione, magna infamia circa vestram celsitudinem essent denotati, scilicet, ut cum paganis foedus et pacem inirent, et ipsi pagani consilio eorum agerent tam multa nefaria et illicita. De his omnibus consilium a nobis quaerentibus Bawariensibus episcopis, justum respondimus esse fratrum solatio semper adhaerere. quia propheta inquit: « Ecce quam bonum et quam jucundum habitare fratres in unum (Psal. CXXXI) . » Illi vero non in unum habitant, qui fratrum se solatio subtrahunt, aut fratribus insidias praeparant. Nos illorum tristitiae compatientes, nolumus illis consilium de talibus objectionibus praebere, priusquam ad vestram interrogationem per epistolam nostram veniremus. Semper nos scimus carnales spiritales solere persequi, et malevolos benevolos infirmare et lacerare. Praevidere ergo summopere debent omnes qui sacerdotes Domini persequuntur tam occulte quam manifeste, ne ad illos pertineat quod Propheta dixit: « Cogitaverunt malitias in corde suo, tota die constituebant praelia; exacuerunt linguas suas sicut serpentis: venenum aspidum sub labiis eorum (Psal. CXXXIX) . » Et paulo post: « Cadent super eos carbones, in ignem dejicies eos (ibid.) . » Et iterum: « Vir linguosus non dirigetur in terra; virum injustum mala capient in interitu (ibid.) . » Et per Jeremiam inquit Dominus: « Omnes in sanguine judicantur, unusquisque proximum suum tribulat. Omnes in malum manus suas praeparant. » Non debent enim alieni episcoporum aut accusatores aut judices fieri. Unde de Lot est scriptum: « Ingressus es ut advena, nunquid ut judices? (Gen. XIX.) » Accusator autem episcoporum nullus sit servus, aut libertus, nullaque persona suspecta aut infamis, repellantur inimici, et omnes laici. Isti fratres et coepiscopi nostri Bawarienses, veraces Dei cultores, et boni pastores, pervigili custodia custodiunt gregem sibi commissum, ne lupi rabies aliquam sancti gregis oviculam rapiat in praedam suam. Stant pro muro domus Israel, ne aliqua vis inimica firmamentum Ecclesiae dissolvat. Qui tales inquietat, et sua malitia impugnat, licet praesentem, futuram tamen non evadet poenam, quia scriptum est: « Qui vos tangit, tangit pupillam oculi mei (Zach. II) . » Haec autem omnia perscripta vobis ideo dirigimus, qui estis caput totius sanctae Ecclesiae, quaecunque per orbem diffunditur, et solamen moerentium, quaecunque tristia vobis contigerunt menbris vestris: quia sanctissimi pastores Christi superius dicti in nulla re a catholica fide deviantes, sed eamdem sanctis operibus, et ecclesiasticis officiis ornantes, apud nos conquerentes postulaverunt ut vestrae notitiae manifesta faceremus, quia et illi per seipsos vobis eadem innotescere vita comite promittebant. Unde poscimus ut vestra consolatio illorum moerorem ad laetitiam reformet, et semper talia membra summo capiti, quod estis vos, se gaudeant adhaerere. Illi autem Maravenses, ut nostris auribus illatum est, in occasionem superbiae suae assumunt, quia a vestra concessione dicunt se metropolitanum suscipere, et singulariter degentes aliorum episcoporum consortia refutant. Si hac confidentia diutius inflantur, usque ad sanguinis effusionem, ut multi arbitrantur, prosilient. In quantum praesumimus, admonemus quatenus vestra auctoritas, priusquam hoc contingat, ad humilitatis viam illos corrigendo deponat, ut tandem cognoscant cui dominatui subjici debeant. Nos siquidem debitores esse cognoscimus, si quid a sanctae matris Romanae Ecclesiae scilicet contigerit elabi, vos inde certificari, ut vestra potentia ad rectitudinis lineam perducatur. Quod si vestra admonitio illos non correxerit, velint, nolint, Francorum principibus colla submittent, et credimus absque effusione sanguinis et mutua caede ex utraque parte tunc posse bene contingere. Iterum iterumque vestrae dignitatis auribus replicamus quod tam episcopi quam laici Bawarienses in religione Christianitatis nulla gente inferiores esse probantur, neque unquam Franci absque illorum auxilio aut in ecclesiasticis rebus, vel in bellicis negotiis nominatim vel fama dignum aliquid peregerunt. Sicut neque illi absque istis.
 
 
-[131] {#pl.131.131}
+[131] {#pl.131.131.2}
 Arnulphus imperator, cujus hic obitus nuntiatur, mortuus est 20 Novembris, anno 899. Stephano VI pontifice. Non tamen ad eum, sed ad ejus successorem Joannem haec scripta est epistola, quod facile intelligitur ex querela de Moravorum archiepiscopatu, quem a Joanne institutum esse praesens epistola declarat. Cur autem tam sero scribant hi episcopi, causam his ipsis in litteris afferunt.[COSSART.]

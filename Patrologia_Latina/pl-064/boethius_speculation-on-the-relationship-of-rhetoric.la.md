@@ -1,17 +1,17 @@
 ---
-id: pl.064.3292
-sigla: pl.64.speculation-on-the-relationship-of-rhetoric
+id: pl.064.3292.la
+work: pl.064.3292
 title: "Speculation on the Relationship of Rhetoric"
-work: "Speculation on the Relationship of Rhetoric"
 creator: "Boethius"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 64"
+authority-type: father
+edition: "PL 64"
 columns: "64"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3292.xml)"
 status: current
-anchors: "sigla.reference — {#pl.64.colN}"
+anchors: "migne-column — {#pl.64.colN}"
 ---
 
 # Speculation on the Relationship of Rhetoric
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.64.colN}"
 **Author**: Boethius  
 **Series**: PL 64  
 **Columns**: 64  
-
 [64] {#pl.64.64}
 Speculatio de rhetoricae cognatione
 AN. MANL. SEV. BOETII SPECULATIO DE RHETHORICAE COGNATIONE.
@@ -76,5 +75,5 @@ De singulis igitur nunc quidem in commune tractavimus: de unoquoque vero separat
 EXPLICIT SPECULATIO COMMUNIS DE RHETORICAE COGNATIONE.
 
 
-[64] {#pl.64.64}
+[64] {#pl.64.64.2}
 Ita loquitur auctor etiam ff. 11. Cod., illa. Cod., illa. Num pro utitur? Ita cod. At infra, hisdem. Cod., et pro quae. Cod., nam in exordiis sint. Cod., earum. Deest in cod. rhetoricae. Cod., causam. Fit epilogus. Recole autem ff. 2.

@@ -1,17 +1,17 @@
 ---
-id: pl.147.5099
-sigla: pl.147.life-of-st-adalhard
+id: pl.147.5099.la
+work: pl.147.5099
 title: "Life of St. Adalhard"
-work: "Life of St. Adalhard"
 creator: "Gerald of La Sauve-Majeure"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 147"
+authority-type: father
+edition: "PL 147"
 columns: "147"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5099.xml)"
 status: current
-anchors: "sigla.reference — {#pl.147.colN}"
+anchors: "migne-column — {#pl.147.colN}"
 ---
 
 # Life of St. Adalhard
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.147.colN}"
 **Author**: Gerald of La Sauve-Majeure  
 **Series**: PL 147  
 **Columns**: 147  
-
 [147] {#pl.147.147}
 Vita S. Adalhardi
 VITA SANCTI ADALARDI ABBATIS CORBEIENSIS, AUCTORE SANCTO GERALDO ABBATE SILVAE-MAJORIS.(Apud MABILL. Acta Bened., tom. V, pag. 345.)
@@ -236,5 +235,5 @@ VITA INCIPIT.
 58. Subsequitur vox animam Christo commendantium, et singultus voces interrumpent um. Quis enim non fleret, etiamsi de lapide natus esset? Plurimae res intercedunt, quae lacrymas elicere possunt. Stant filii orphani, et Corbeia mater eorum vidua, quorum dolor et luctus penetrat etiam coeli palatia. Stant oves sine pastore: crescit dolor mutus sine voce. Ipse enim erat, bone Jesu, quem in toto ex omnibus solum abbatem reperi 6 : ipse ab universis, quem alterius plusquam sua quaerentem inveni. Qu sicut mater amat unicum filium, ita quosque tenerrime diligebat, atque ut solidiora caperent invitabat.
 
 
-[147] {#pl.147.147}
+[147] {#pl.147.147.2}
 Nimirum in libello De Eucharistia, qui ab Ludovico Cellotio editus est sub titulo Anonymi in appendice ad Historiam Gottescalci: quo in libello multis laudatur Paschasius Radbertus. Hujus auctoris nomen deprehendi in ms. codice Gemblacensi in quo exstat libellus iste cum hoc titulo, et initio: DICTA DOMNI ABBATIS HERIGERI de corpore et sanguine Domini. Sicut ante nos dixit quidam sapiens, etc. Herigerus porro vivere desiit anno 1008. Nimirum Gerardus ipse, qui Corbeiae primum aedituus, dein cellerarius fuit. Forte philocompus, φιλόκομπος, fastuosus; nam auctor postea subit pompolentus, quod idem est ac philopompus. Librum hunc statutorum Adalhardi appellant, de quo in Observationibus praeviis. Hujus Theodradi non meminit Paschasius, nec incoeptae per Adalhardum ante exsilium conditionis Corbeiensis. Gerardus utrumque accepit ab auctore anonymo, qui translationem S. Viti descripsit, infra. Verum quod hac de re scripsit Paschasius in libro I De vita Walae abbatis praeferendum est. Haec verba a Paschasio prolata usurpat Gerardus hoc loco. Ex quo intelligas magno delectu in his dijudicandis opus esse, ne interpolatorem pro auctore primario temere usurpes.

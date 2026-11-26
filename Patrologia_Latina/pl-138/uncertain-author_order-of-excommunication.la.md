@@ -1,17 +1,17 @@
 ---
-id: pl.138.1717
-sigla: pl.138.order-of-excommunication
+id: pl.138.1717.la
+work: pl.138.1717
 title: "Order of Excommunication"
-work: "Order of Excommunication"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 138"
+authority-type: father
+edition: "PL 138"
 columns: "138"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1717.xml)"
 status: current
-anchors: "sigla.reference — {#pl.138.colN}"
+anchors: "migne-column — {#pl.138.colN}"
 ---
 
 # Order of Excommunication
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.138.colN}"
 **Author**: Uncertain author  
 **Series**: PL 138  
 **Columns**: 138  
-
 [138] {#pl.138.138}
 Ordo excommunicationis
 ORDO EXCOMMUNICATIONIS.
@@ -47,5 +46,5 @@ Cum aliquis (excommunicatus) vel anathematizatus poenitentia ductus veniam postu
 Leo episcopus 2 servus servorum Dei dilectissimis fratribus et filiis archiepiscopis, atque suffraganeis eorum abbatibus, et monachorum congregationibus in Francia commanentibus salutem perpetuam. Indicatum est nobis filii kmi, quod in vestris regionibus malignorum hominum perversitas creverit; ita ut res vestras in suis pravis usibus redigere cupiant. Quapropter ex auctoritate Dei Patris omnipotentis, et Filii ejus Dni nri Jhu Xpi et Spiritus sancti paracliti, atque ex vice beati Petri apostoli, nec non et beatae Mariae matris Domini, et per beatos angelos, et apostolos, martyres, confessores, ac virgines excommunicamus eos atque maledicimus, qui possessiones servorum sancti Martini, et quidquid ad illos pertinet, tollunt, et perperam invadunt. Sit pars illorum cum Dathan et Abyron, quos terra pro sua superbia vivos absorbuit, et cum Juda proditore, qui Dominum in pretio vendidit. Amen. « Fiant filii eorum orphani, et uxores eorum viduae. Nutantes transferantur filii eorum, et mendicent. Eiiciantur de habitationibus suis. Scrutetur fenerator omnem substantiam eorum. » Et iterum: Omnes qui dixerunt haereditate possideamus sanctuarium Dei, Deus meus pone illos ut rotam, et sicut stipulam ante faciem venti. Amen. Sicut ignis, qui comburit silvam, et sicut flamma comburens montes; ita persequeris illos in tempestate tua, et impleas facies eorum ignominia, ita ut erubescant, et confundantur et pereant. » Sintque maledictiones illae, quas Dominus super filios Israel per Moysen promulgavit super illos, qui bona et villas sancti Martini depraedantur. Sintque maledicti in civitate, maledicti in agro, et in omni loco. Amen. Maledicta cellaria eorum, maledictus fructus ventris eorum, et fructus terrae eorum. Amen. Maledicta omnia, quae illorum sunt, et maledicti egredientes, et regredientes. Amen. Disperdat eos Dominus de terra velociter. Amen. Percutiat eos Dominus de terra velociter. Amen. Percutiat eos Dominus fame et siti, egestate, frigore, et febri, donec pereant. Tradat illos Dominus corruentes ante hostes eorum, sintque cadavera eorum in escam cunctis volatilibus coeli, et bestiis agri. Percutiat eos Dominus ulcere pessimo, scabie quoque et prurigine, amentia et caecitate. Amen. Palpentque in meridie, sicut palpare solus (solet) caecus in tenebris. Amen. Et sicut Dominus beato Petro apostolo, eiusque successoribus, cuius vicem tenemus quamvis indigni, potestatem dedit, ut quodcunque ligarent super terram, ligatum esset et in coelis; ita illis si emendare noluerint, coelum claudimus, et terram ad sepeliendum negamus, et demergantur in inferno inferiori, solvantque quod gesserunt sine fine. Amen. Si autem ad poenitentiam, et emendationem venerint, et secundum nomen culpae fructus dignos poenitentiae fecerint, omnia mala ista avertat Deus ab illis, et nos parati sumus ad recipiendum et orandum pro illis. Si autem ad emendationem noluerint venire, perpetuo anathemate feriantur: ita ecclesiam Dei non intrent, pacem cum Christianis non habeant, nec ullam participationem faciant. Corpus et sanguinem Domini nec in die mortis percipiant; sed aeternae oblivioni traditi, tanquam pulvis ante faciem fiant venti, et cum diabolo et angelis eius perpetuis ignibus tradantur, et sicut lucerna ista extinguitur, sic et extinguantur animae eorum in fetore inferni. Amen.
 
 
-[138] {#pl.138.138}
+[138] {#pl.138.138.2}
 Pleraque haec ad verbum in hodierno adhuc Pontificali Rom. leguntur; desideratur vero ritus sequens exstinguendi projiciendique candelas. De quo primum exemplum in synodo Lemovicensi sub pontificatu Benedicti IX P. habetur apud Labb., t. IX Conc. p. 891, t. X pag. 406 in conc. Quintilinoburg., c. 13. Haec leguntur apud Bertholdum Constant., ad annum 1085, ea de re: In fine synodi sententia anathematis cum ardentibus candelis promulgata est in Guibertum haeresiarcham sedis apostolicae invasorem. Memorat S. Petrus Damiani in synodali disceptatione cum regio advocato: Gerardus Galeriae comes a plenaria Nicolai II synodo excommunicatus est, et exstinctis luminaribus sub perpetuo anathemate condemnatus. Romualdus Salernitanus in Chron. ad an. 1177 affert formulam adhibitam in conciliata pace ab Alexandro III cum Friderico I sub anathematis poena in violatorem: Sicut hae candelae exstinguuntur, sic eorum, qui pacem violaverint animae lumine aeternae visionis et claritate priventur. Ejus ritus passim fit mentio in diariis Caeremon. Rom. Annexa immediate in ms. cit. reperi quae hic sequuntur sub ementito nomine vicarii Christi, conficta a nonnemine, qui legem Christi excussit animo, dum haec consarcinavit maledicta.

@@ -1,17 +1,17 @@
 ---
-id: pl.101.99
-sigla: pl.101.on-the-antichrist
+id: pl.101.99.la
+work: pl.101.99
 title: "On the Antichrist"
-work: "On the Antichrist"
 creator: "Adso of Montier-en-Der"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 101"
+authority-type: father
+edition: "PL 101"
 columns: "101"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/99.xml)"
 status: current
-anchors: "sigla.reference — {#pl.101.colN}"
+anchors: "migne-column — {#pl.101.colN}"
 ---
 
 # On the Antichrist
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.101.colN}"
 **Author**: Adso of Montier-en-Der  
 **Series**: PL 101  
 **Columns**: 101  
-
 [101] {#pl.101.101}
 De Antichristo
 ADSONIS ABBATIS DERVENSIS LIBELLUS DE ANTICHRISTO.
@@ -104,5 +103,5 @@ Debemus etiam firmissime credere quod cum Antichristus occisus fuerit, non [ 31 
 36 Ecce, domna regina, ego fidelis vester, quod praecepistis, fideliter implevi; paratus de caeteris obedire, quae fueritis dignata imperare.
 
 
-[101] {#pl.101.101}
+[101] {#pl.101.101.2}
 Sanderus, Bibl. ms., part. I, pag. 156. Rupertus Tuitiensis in Vita S. Herib., cap. 1, num. 1; Act. SS., tom. II Martii, pag. 476. Frodoardus in Chron. ad hunc annum. D. Ceillier, Hist. Gén. des Auteurs sacrés, tom. XIX, pag. 700; Auctores Hist. Litt. Franciae, tom. VI, pag. 43, num. 58. Adso monachus Luxoviensis, posthac ob praeclara merita in abbatia Dervensi successit Alberico circa annum 968. Scripsit vero hanc epistolam nondum abbas, nimirum ante annum 954, quo Ludovicus Transmarinus obiit mense Octobri. Vide Hist. Lit. Franciae tom. V, pag. 471, etc. Gerberga, uxor Ludovici Transmarini, soror Ottonis I imp. (Frodoardus.) De Roricone episcopo Laudunensi consule Galliam Christianam, tom. IX, edit. Paris., anni 1751, pag. 521. Codd. mss.: « Ergo de Antichristo scire volentes primo notabitis quare sic vocatus sit. Scilicet. » etc. Cod. Vat.: « Non autem quod dico, ex proprio sensu fingo vel excogito. » Uncis inclusa omitt. in codd. mss. Cod. Vat.: « introibit in uterum matris ejus, et virtute diaboli confovebitur et conturbabitur in ventre matris, et virtus diaboli semper cum illo erit. » Omissis quae uncis comprehenduntur. Cod. Vat.: « Ecce audistis qualiter nascetur, audite etiam locum ubi » , etc. Cod. Vat.: « in civitate Babylonia; in hac videlicet civitate. » Addita ex cod. Vat. Ex cod. Vat. Uncis inclusa omitt. in cod. Vat. Ex cod. Vat. Omiss. in cod. Vat. Ex cod. Vat. Hanc prophetiam famosam quidem at simul insipidam vocat D. Rivet. Hist. lit. Franciae, tom. VI, pag. 480, D. le Beuf, Recueil de div. ecrits, tom. II, pag. 41, not., observat, illam non legi in exemplari quod servatur in abbatia S. Victoris Parisiis. Omitt. in Aug. Omitt in cod. Vat. Ex cod. Reg. et Aug. Recipient diabolum. In cod. Vat. et apud Rabanum ita pergitur: « Sive etiam in templo Dei sedebit Antichristus, id est, in sancta Ecclesia, omnes Christianos cupiens facere martyres; et elevabitur et magnificabitur, et in ipso erit caput omnium malorum diabolus, qui est rex super omnes filios superbiae: sed ne subito et improvise Antichristus veniat, et totum simul humanum genus suo errore decipiat et perdat, ante ejus exortum duo magni prophetae mittentur in mundum. » Enoch et Elias, etc., ut infra, omissis quae ex sibyllinis versibus hic afferuntur. Ex Cod. Vat. In cod. Vat. et Aug. haec inseruntur: « Docentes et praedicantes tribus annis et dimidio; filios autem Israel, quicunque in tempore fuerint inventi, hi duo magni prophetae et doctores ad fidei gratiam convertent, et a pressura tanti turbinis in parte electorum insuperabiles reddent. Tunc implebitur Scriptura » , etc. Cod. Vat.: « Postquam ergo per tres annos et dimidium praedicationem suam compleverit, mox incipiet excandescere Antichristi persecutio, et contra eos primum sua arma corripiet, eosque interficiet » , etc. Cod. Vat.: « Postquam ergo isti duo interfecti fuerunt, inde caeteros persequens martyres eos gloriosos faciet, aut apostatas reddet. » Differt in sequentibus cod. Vat., in quo ita pergitur: « Spiritu oris sui, sive Dominus Jesus interfecerit illum, potentia jussionis suae; sive archangelus Michael interfecerit illum, per virtutem Domini occidetur in Babylone in solio suo, in illo loco contra quem ascendet Dominus ad coelos. » S. Greg. lib. XXXII Moral., cap. 15, num. 27: « Sine manu quippe conteretur (Antichristus), quia non angelorum bello, non sanctorum certamine, sed per adventum Judicis solo oris spiritu aeterna morte ferietur. » S. Hieron., in Dan. cap. XI, v. 45: « Tunc veniet, inquit, Antichristus usque ad summitatem montis ejus, hoc est, montanae provinciae, id est, verticem montis Oliveti, qui inclytus vocatur, quia ex eo Dominus atque Salvator ascendit ad Patrem, et nullus Antichristo poterit auxiliari, contra se Domino saeviente. Et asserunt ibi Antichristum esse periturum, unde Dominus ascendit ad coelos. » Ex cod. Vat. Cod. Vat. et Aug.: « Quadraginta dies Dominus concedet electis, ut agant poenitentiam. » Apud Rabanum: « Non statim veniet ad judicium, sed exspectabit Dominus quosdam, sicut ex Daniele intelleximus, qui seducti sunt, ut ad poenitentiam revertantur. Postquam vero hanc poenitentiam » , etc. Hic finitur in cod. Vat. et aliis mss. S. Aug., serm. 172 et 173 de Verbis Apost. II Thess. IV, 12. Verum ibi de his nihil. Ad Evervinum. Leg. ad Minervium et Alexandrum, quae est epist. 119 in edit. Veron. Haec clausula exstat in mss. unde ipsam epistolam ad Gerbergam reginam accepere editores Operum S. Augustini.

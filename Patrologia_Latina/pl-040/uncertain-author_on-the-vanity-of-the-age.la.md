@@ -1,17 +1,17 @@
 ---
-id: pl.040.1042
-sigla: pl.40.on-the-vanity-of-the-age
+id: pl.040.1042.la
+work: pl.040.1042
 title: "On the Vanity of the Age"
-work: "On the Vanity of the Age"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 40"
+authority-type: father
+edition: "PL 40"
 columns: "40"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1042.xml)"
 status: current
-anchors: "sigla.reference — {#pl.40.colN}"
+anchors: "migne-column — {#pl.40.colN}"
 ---
 
 # On the Vanity of the Age
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.40.colN}"
 **Author**: Uncertain author  
 **Series**: PL 40  
 **Columns**: 40  
-
 [40] {#pl.40.40}
 De vanitate saeculi
 SERMO DE VANITATE SAECULI. Habetur supra, in Eligii tractatu de Rectitudine catholicae conversationis, nn. 21, 22 et 23, praeter versus circiter decem in fine ab istis verbis, Benedicamus igitur Dominum, etc.

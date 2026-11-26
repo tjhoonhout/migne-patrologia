@@ -1,17 +1,17 @@
 ---
-id: pl.040.6881
-sigla: pl.40.admonition-on-honorius-of-autuns-knowledge-of-life
+id: pl.040.6881.la
+work: pl.040.6881
 title: "Admonition on Honorius of Autun's Knowledge of Life"
-work: "Admonition on Honorius of Autun's Knowledge of Life"
 creator: "The Maurist Editors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 40"
+authority-type: father
+edition: "PL 40"
 columns: "40"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6881.xml)"
 status: current
-anchors: "sigla.reference — {#pl.40.colN}"
+anchors: "migne-column — {#pl.40.colN}"
 ---
 
 # Admonition on Honorius of Autun's Knowledge of Life
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.40.colN}"
 **Author**: The Maurist Editors  
 **Series**: PL 40  
 **Columns**: 40  
-
 [40] {#pl.40.40}
 Admonitio
 ADMONITIO IN SUBSEQUENTEM LIBRUM.

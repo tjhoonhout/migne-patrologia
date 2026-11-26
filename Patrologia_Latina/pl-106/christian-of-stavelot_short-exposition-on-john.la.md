@@ -1,17 +1,17 @@
 ---
-id: pl.106.3579
-sigla: pl.106.short-exposition-on-john
+id: pl.106.3579.la
+work: pl.106.3579
 title: "Short Exposition on John"
-work: "Short Exposition on John"
 creator: "Christian of Stavelot"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 106"
+authority-type: father
+edition: "PL 106"
 columns: "106–1520B"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3579.xml)"
 status: current
-anchors: "sigla.reference — {#pl.106.colN}"
+anchors: "migne-column — {#pl.106.colN}"
 ---
 
 # Short Exposition on John
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.106.colN}"
 **Author**: Christian of Stavelot  
 **Series**: PL 106  
 **Columns**: 106–1520B  
-
 [106] {#pl.106.106}
 Expositiuncula in Joannem
 CHRISTIANI DRUTHMARI CORBEIENSIS MONACHI EXPOSITIUNCULA IN JOANNEM EVANGELISTAM.(Bibl. vet. Patr. ibid.)

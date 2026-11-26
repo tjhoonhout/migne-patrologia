@@ -1,17 +1,17 @@
 ---
-id: pl.135.3084
-sigla: pl.135.letters-and-privileges
+id: pl.135.3084.la
+work: pl.135.3084
 title: "Letters and privileges"
-work: "Letters and privileges"
 creator: "Benedictus VI"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 135"
+authority-type: father
+edition: "PL 135"
 columns: "135"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3084.xml)"
 status: current
-anchors: "sigla.reference — {#pl.135.colN}"
+anchors: "migne-column — {#pl.135.colN}"
 ---
 
 # Letters and privileges
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.135.colN}"
 **Author**: Benedictus VI  
 **Series**: PL 135  
 **Columns**: 135  
-
 [135] {#pl.135.135}
 Epistolae et privilegia
 BENEDICTI VI PAPAE EPISTOLAE ET PRIVILEGIA.
@@ -108,5 +107,5 @@ Quoniam concedenda sunt quae rationabilibus desideriis pertinere noscuntur, nost
 Scriptum per manum Petri diaconi sanctae Romanae Ecclesiae et concellarii sacri palatii in mense Decembrio die XVI, indictione XV.
 
 
-[135] {#pl.135.135}
+[135] {#pl.135.135.2}
 Dubium.

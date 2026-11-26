@@ -1,17 +1,17 @@
 ---
-id: pl.131.6677
-sigla: pl.131.historical-notice-on-pope-anastasius-iii
+id: pl.131.6677.la
+work: pl.131.6677
 title: "Historical notice on Pope Anastasius III"
-work: "Historical notice on Pope Anastasius III"
 creator: "Giovanni Domenico Mansi"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 131"
+authority-type: father
+edition: "PL 131"
 columns: "131–1182D"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6677.xml)"
 status: current
-anchors: "sigla.reference — {#pl.131.colN}"
+anchors: "migne-column — {#pl.131.colN}"
 ---
 
 # Historical notice on Pope Anastasius III
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.131.colN}"
 **Author**: Giovanni Domenico Mansi  
 **Series**: PL 131  
 **Columns**: 131–1182D  
-
 [131] {#pl.131.131}
 Notitia historica
 NOTITIA HISTORICA IN ANASTASIUM.(Apud Mansi, Concil., tom. XVIII, pag. 311.)

@@ -1,17 +1,17 @@
 ---
-id: pl.050.2291
-sigla: pl.50.on-the-miracle-of-genesius
+id: pl.050.2291.la
+work: pl.050.2291
 title: "On the Miracle of Genesius"
-work: "On the Miracle of Genesius"
 creator: "Uncertain author (Hilary of Arles?)"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 50"
+authority-type: father
+edition: "PL 50"
 columns: "50–1274B"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2291.xml)"
 status: current
-anchors: "sigla.reference — {#pl.50.colN}"
+anchors: "migne-column — {#pl.50.colN}"
 ---
 
 # On the Miracle of Genesius
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.50.colN}"
 **Author**: Uncertain author (Hilary of Arles?)  
 **Series**: PL 50  
 **Columns**: 50–1274B  
-
 [50] {#pl.50.50}
 De miraculo Genesii
 SERMO SEU NARRATIO DE MIRACULO S. GENESII MARTYRIS ARELATENSIS. (Ex Surio die 25 Augusti.)

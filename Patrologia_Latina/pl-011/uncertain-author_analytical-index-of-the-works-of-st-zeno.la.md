@@ -1,17 +1,17 @@
 ---
-id: pl.011.1268
-sigla: pl.11.analytical-index-of-the-works-of-st-zeno
+id: pl.011.1268.la
+work: pl.011.1268
 title: "Analytical index of the works of St. Zeno"
-work: "Analytical index of the works of St. Zeno"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 11"
+authority-type: father
+edition: "PL 11"
 columns: "11"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1268.xml)"
 status: current
-anchors: "sigla.reference — {#pl.11.colN}"
+anchors: "migne-column — {#pl.11.colN}"
 ---
 
 # Analytical index of the works of St. Zeno
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.11.colN}"
 **Author**: Uncertain author  
 **Series**: PL 11  
 **Columns**: 11  
-
 [11] {#pl.11.11}
 Index analyticus operum S. Zenonis
 INDEX ANALYTICUS OPERUM SANCTI ZENONIS. Numerus arabicus designat paginas sermonum crassioribus characteribus in nostra editione expressas, Romanus Prolegomenorum: litterae vero adn. cum subjecto numero arabico numerum adnotationum indicat.
@@ -92,5 +91,5 @@ V Hilarius, 59, adn. 26. Christianorum ecclesiae dictae arces 109. Loca orationi
 Z S. Zenonis sermones antiquis codicibus, multisque testibus, et Veronensis Ecclesiae antiqua traditione vindicantur, LXI et seqq. Ejusdem tractatus quidam olim in Ecclesia Veronensi publicis in officiis legebantur, VII. V. Veronensi in Ecclesia. Tractatuum ejus collectio inter omnes latinorum PP. antiquissima, LXXV. Quantum utilis antiquae disciplinae cognoscendae, praecipuisque dogmatibus statuendis, Veronensium priorum antistitum antiqua series exponitur atque defenditur. LXVI. Veronensi in Ecclesia olim publice legebantur S. Zenonis sermones, VII, XIII, 99 , adn. 1. 147 , adn. 1, 192 , adn. 1. 199, adn. 1. 240 , adn. 1. 246 , adn. 1. 248 , adn. 1. 250 , adn. 1. 257 , adn. 1. 261, adn. 1. 269 , adn. 1. 273, adn. 1. 275, adn. 1. 278 , adn. 1. 282 , adn. 1. 298 , adn. 1. 300 adn. 1. Apud Veronensem Ecclesiam quo cultu habitus sit S. Zeno. CXLIV. Veronenses ecclesiae, in quibus stationes paschali hebdomada habebantur. 273, adn. 1. Vestales quanto in honore fuerint apud Gentes, 39 , adn. 3. Ad virginitatis professionem vi adigebantur, 40 , adn. 7. Quando desierint. LVIII. Vians tis. 75 et adn. 6. 83 . Vicarii filii, qui in mortuorum locum suscipiuntur, 207 et adn. 12. Vicaria laudis mercede remunerari. 35 . Victimae sertis ornatae trahebantur apud Gentes. 212 . Vicentinae dioecesis ecclesiae S. Zenonis nomini dicatae, CL. Victorini Marii vindiciae a censura Petavii, ejusque sententia de divini Verbi generatione. XCVI. Viduatur. 216 . Viduitas persuadetur. 54 et seqq. Vineae cultura accurate descripta, 321 et seqq. Ejus significatio. 231, 233 , et seqq. 235 . Vini conficiendi apud veteres ratio, 232 . Melius veterascendo redditur. 233 . Virgilius poeta sapientissimus, 138 . Ejusdem versus recitantur. 128 , 138 . Virgines christianae Gentibus summae admirationi fuere, 39 et adn. 3. Virgines suas, etsi non felices, habebant Gentes, 37 et adn. 23 . Virginitas vera et fructuosa duntaxat apud Christianos. 40 et adn. 77 . Virginitas persuadetur atque commendatur, 52 et seqq. Obloquebantur nonnulli adversus eos, qui eam persuaderent. 53 et adn. 2. Virginitas perpetua B. Mariae praedicatur. 54 , et 169 , adn. 5. Vivacitas et vivacior. 55 . Vocabulum. 165 , adn. 13. Volens. 168 . Voluntati nostrae commissa est electio, 98 . Cui se jungit parti, praebet victoriam. Ibid. Voluntate pro libertate. CVI. Vultus pro imagine. 26 et adn. 39 . S. Zeno unde ortum habuisse videatur, CXXII. E Syria venit in Italiam, ibid. Quo anno ac die ordinatus fuerit episcopus Veronensis, LXXII, CXXIII. Saeculo IV floruisse demonstratur, XLIV et seqq., LXV et seqq. Arianis se opposuit, XLVI. Paganis se objecit, CXXV. Gentes eum concionantem audiebant, ibid., 30 et adn. 1. Quamplures simul in paschate baptizabat, CXXV. Veronam ab erroribus purgavit, ac ad veram religionem perduxit, CXIII. In dedicatione novi templi sermonem habuit, 109 , adn. 1. Agapes in libidinem et ebrietatem conversas reprehendit, atque eliminavit. 121, adn. 18 . Ejus judicio probata, et sanctificata benedictione virgo Indicia, LXVI, CXXVII. Pauper erat, 277 , CXXVII. Auditores, in quibus fides ac pietas manebat, commendat, 84 . Veronensium liberalitatem in captivorum redemptione praestitam eximiis laudibus effert, 88 . Miraculis celeber, CXXVIII. Quo anno circiter ac die obierit, CXXIX. Cur alio die ab emortuali variis in locis ejus natalis celebretur, CXXIX. Ejus aetas certis finibus statuitur, LXXI. S. Zenonem floruisse Gallieno imperante fabulam esse demonstratur, LXX. V. Coronatus. Martyrne obierit, CXXXI. An Confessor tantum, CXXXIV. Ecclesia antiqua, ubi primum ejus corpus quiescebat, quae fuerit, CXL, CXLI. Miraraculum Athesis ad ejus ecclesiam a S. Gregorio descriptum, CXL, CXCVII. Quo anno contigerit, CXL. Quo die, CXXIX. Translatio S. Zenonis quando peracta, CXL. Ejus translationis historia, ibid., et CLXXII et seqq. Ejus corpus per aliquod tempus irruptionis Hungarorum causa in Cathedrali depositum fuit, CXLII. Quo anno, ibid. In suam ecclesiam restituitur, et adhuc religiose servatur, ibid. Reliquiae S. Zenonis variis in locis custoditae, ibid. Cultus S. Zenonis quam antiquitus ac late pervagatus sit, CXLIII et seqq. Nullum alium Zenonem episcopum praeter sanctum magnum Patronum agnovit umquam Veronensis Ecclesia. LXIV. ibidem. Tractatus cur breves paschali tempore S. Zeno habuerit, XLIII, 238 . Non nulli sunt praefationes potius quam tractatus, ibid. Cur aliqui similes sententias habeant, XL, 238 , 239 . Non fuerunt ab Auctore editi, sed ab aliquo antiquo amanuensi, non multum post mortem ejus ex schedis collecti, XVI, 239 . Hi sermones saeculo IV scripti probantur, XLIV. Paschalem canonem ab eo editum quidam perperam produnt, CXXVII. Num scripserit epistola, 3, adn. 1. Ejusdem tractatus de fide Germanice redditus, ibidem. Quidam sermones a Barthio illustrati. V. Barthius. Sermones XI. Olim S. Zenoni perperam tributi, suis auctoribus restituuntur, 307 , XXXVII. S. Zeno Nicaenum dogma adversus Arianam haeresim quam diserte asseruerit, XLVI et LXXIX. Difficilia aliquot ejusdem testimonia vindicantur, atque explicantur, LXXX et seqq. S. Zeno in Virgilii lectione exercitatus, 128 , 138 . Lac tantium imitatus est, XL, LVI. V. Lactantium. Et S. Hilarium, XXXIX, LVI. V. S. Hilarium. S. Zenonem auctor incertus imitatus, non nulla ex eodem exscripsit. 203 , adn. 1 et 4.
 
 
-[11] {#pl.11.11}
+[11] {#pl.11.11.2}
 In this index, Arabic numbers refer to column numbers printed in the text in bold type between Migne' s columns 253 and 760. The letters "adn" followed by arabic numbers refer to the numbers of the notes.

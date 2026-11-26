@@ -1,17 +1,17 @@
 ---
-id: pl.087.1218
-sigla: pl.87.hymns
+id: pl.087.1218.la
+work: pl.087.1218
 title: "Hymns"
-work: "Hymns"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 87"
+authority-type: father
+edition: "PL 87"
 columns: "87–1275"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1218.xml)"
 status: current
-anchors: "sigla.reference — {#pl.87.colN}"
+anchors: "migne-column — {#pl.87.colN}"
 ---
 
 # Hymns
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.87.colN}"
 **Author**: Uncertain author  
 **Series**: PL 87  
 **Columns**: 87–1275  
-
 [87] {#pl.87.87}
 Hymni
 HYMNI DUO ANTIQUI IN HONOREM SANCTI AMANDI.Ex Actis Sanctorum, mens. Febr.

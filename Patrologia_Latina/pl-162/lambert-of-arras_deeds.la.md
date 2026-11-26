@@ -1,17 +1,17 @@
 ---
-id: pl.162.6294
-sigla: pl.162.deeds
+id: pl.162.6294.la
+work: pl.162.6294
 title: "Deeds"
-work: "Deeds"
 creator: "Lambert of Arras"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 162"
+authority-type: father
+edition: "PL 162"
 columns: "162"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6294.xml)"
 status: current
-anchors: "sigla.reference — {#pl.162.colN}"
+anchors: "migne-column — {#pl.162.colN}"
 ---
 
 # Deeds
@@ -19,18 +19,17 @@ anchors: "sigla.reference — {#pl.162.colN}"
 **Author**: Lambert of Arras  
 **Series**: PL 162  
 **Columns**: 162  
-
 [162] {#pl.162.162}
 Gesta
 I. INCIPIUNT GESTA Quibus Atrebatensium civitas sub Urbano Romanae et apostolicae sedis episcopo, excusse Cameracensium subjectionis jugo, in antiquam reformatur dignitatem.
 Anno igitur Dei Christi millesimo nonagesimo secundo, tertio Idus Augusti, defuncto domno Gerardo juniore Cameracensi episcopo, qui et Atrebatensi sedi praefuerat, Atrebatensis Ecclesia, quae diu proprii pastoris solatio caruerat, in aures domni Urbani II papae diutinum laborem et calamitatem rerumque suarum exspoliationem gemebunda effudit. Ipse igitur papa, omnium Ecclesiarum gerens sollicitudinem, et Atrebatensis Ecclesiae reminiscens dignitatem, imo Remensi metropoli duodecim episcopatus redintegrare cupiens, domno Raynoldo venerabili Remorum archiepiscopo pro praefata Atrebatensi Ecclesia scripsit in haec verba:
 
 
-[0627C] {#pl.162.0627c}
+[627C] {#pl.162.627c}
 « Urbanus episcopus, servus servorum Dei, Raynoldo venerabili Remorum archiepiscopo, salutem et apostolicam benedictionem.
 
 
-[0627D] {#pl.162.0627d}
+[627D] {#pl.162.627d}
 « Noverit tua fraternitas, » etc. Vide in Urbano II, Patrologiae tom. CLI.
 « Urbanus episcopus, servus servorum Dei, clero et populo Ecclesiae Atrebatensis, salutem et apostolicam benedictionem.
 « Atrebatensis Ecclesia, » etc. Vide ubi supra.
@@ -42,7 +41,7 @@ Reverentissimo Patri Raynoldo Remorum archiepiscopo, Atrebatensis Ecclesiae cler
 ### Epistola Rainoldi archiepiscopi Remensis Atrebatensi Ecclesiae delegata.
 
 
-[0628D] {#pl.162.0628d}
+[628D] {#pl.162.628d}
 Epistola Rainoldi archiepiscopi Remensis Atrebatensi Ecclesiae delegata.
 Raynoldus Remorum archiepiscopus, Atrebatensi Ecclesiae, salutem et benedictionem in Domino Jesu.
 Noverit vestra fraternitas quoniam Cameracenses clericos ut Remis ad concilium quod in Dominica qua canitur Oculi mei semper celebraturi sumus veniant, et ut secum privilegia sua afferant, quorum auctoritate Ecclesiam vestram episcopi sui dominio velint subjugare monuimus. Mandamus itaque vobis quatenus ad idem concilium auctoritatibus sententiisque Patrum fulti, quas insuper a beato Remigio institutore vestro habetis, veniatis, et eas in conspectu concilii non timide proferatis. Quod si rationes vestrae victoriae locum obtinuerint, ex domni papae praecepto et totius concilii consilio a vestro desiderio non vos fraudari patiemur.
@@ -50,61 +49,61 @@ Noverit vestra fraternitas quoniam Cameracenses clericos ut Remis ad concilium q
 ### Taliter Atrebatensis Ecclesia ad concilium invitata in conspectu totius concilii hanc diutinae calamitatis querimoniam effudit:
 
 
-[0629A] {#pl.162.0629a}
+[629A] {#pl.162.629a}
 Taliter Atrebatensis Ecclesia ad concilium invitata in conspectu totius concilii hanc diutinae calamitatis querimoniam effudit:
 Audiat domni archiepiscopi providentia, audiat et hujus sanctae synodi congregatio devota querimonias quas in necessitate sua facit soror Atrebatensis Ecclesia. Haec civitas olim suo proprio pastori dicata et subnixa sub sola sancta Remensi Ecclesia, una ex antiquis et nobilioribus civitatibus totius Remensis metropolis, valuit in omni ecclesiastica disciplina. Quod vero civitatis et nomen et dignitatem obtinuerit testatur Orosius presbyter in libro contra paganos, saepius in suo tractatu de ipsa faciens mentionem. Sed et chronicales libri de conditoribus urbium certissime tractantes Romam et Remis a Romulo et Remo, Suessiones vero et Atrebatum a Cneo Pompeio, reliquas circa civitates a quibusdam Gallis fuisse referunt institutas. Quod autem haec civitas sit, et episcopum proprium habuerit, in Ecclesia Arelatensi, Viennensi, Lugdunensi, imo in hac sancta Remensi, ex sanctorum canonum epilogio colligitur, ubi Gallicanae metropoles et earum suffraganeae enumerantur, inter quas et haec civitas Atrebatum a Remensi quarta et ante Cameracum posita invenitur. Hinc legitur in Vita sancti Remigii: Per idem tempus ab Anastasio imperatore codicillos Hludowicus rex pro consulatu accepit. Sed et Hormisdas Romanae sedis pontifex sancto Remigio antiquae metropolis episcopo, quae tunc temporis habebat sub se duodecim civitates et totidem episcopos eisdem praesidentes, vices suas in regno Hludowici commisit. Item in Vita beati Vedasti: Sanctus igitur Remigius divina dispensatione et salubri sacerdotum consilio beatum Vedastum ordinavit episcopum, et ad praedicandum verbum vitae Atrebatae urbi eum direxit, etc. Item testamentum beati Remigii ab ipso editum Atrebatae urbi principaliter episcopum fuisse confirmat hoc modo: Ego Remigius Ecclesiae Atrebatensi, cui Domino annuente Vedastum fratrem meum charissimum episcopum consecravi, ex dono Hludowici regis duas villas in alimoniis clericorum, Orcos videlicet et Sabucetum, deputavi, quibus etiam pro memoria nominis mei viginti solidos dari jubeo. Ego Remigius testamentum meum relegi, signavi, subscripsi, et in nomine Patris et Filii et Spiritus sancti Deo adjuvante complevi. Prosecuta autem excommunicatione in hujus testamenti violatorem primus respondit Vedastus episcopus: Cui pater meus Remigius maledixit maledixi, et cui benedixit benedixi. Interfui quoque et subscripsi Geneboldus episcopus. Lupus episcopus, Medardus episcopus, Benedictus episcopus, Eulogius episcopus idem dixerunt. Quoniam igitur Atrebatensem Ecclesiam tot et tantis auctoritatibus fretam principalem episcopum patens est habuisse, civitas eadem ultra priorem modum populosa, clerus et populus patrii pastoris absentiam diutius sustinere non valens, quem olim amisit, sibi proprium efflagitat restitui. Anno siquidem Dei Christi millesimo nonagesimo secundo, III Idus Augusti, defuncto domno Gerardo juniore Cameracensi episcopo, qui et Atrebatensi sedi sic utinam studuisset prodesse quomodo contigit et praeesse, praedicta Ecclesia interius et exterius miserabiliter afflicta in aures domni Romani pontificis Urbani diutinum laborem et dolorem effudit. Ipse igitur pater prudentissimus intelligens advenisse tempus miserendi ejus, habens vero potestatem male ordinata in pristinam revocare dignitatem, Atrebatensi Ecclesiae liberam contulit potestatem quatenus secundum instituta sanctorum canonum sibi proprium eligerent episcopum. Tibi etiam, Pater venerabilis Raynolde, ut electum consecrare non differas delegavit. Quod autem eidem Ecclesiae pastorem habere desideranti, eo quod et civitas sit et valde populosa et aliquando habuerit, pastor restitui debeat ex sanctorum Patrum sententiis subsequentibus colligi potest. Inde enim in una epistolarum beati Clementis papae sic legitur: Episcopos autem per singulas civitates quibus Petrus magister meus non miserat prudentes et simplices nobis mittere praecepit. Vos autem per vestras dioeceses episcopos consecrate et mittite. In singulis vero civitatibus singulos, et non binos vel ternos, nec in villis vel castellis vel modicis civitatibus, ne vile eorum nomen fiat. Hinc pulchre prosecutum in Sardicensi concilio episcopum esse ordinandum in his civitatibus quae episcopos habuerunt, aut si qua talis aut tam populosa est civitas quae mereatur habere episcopum. Inde etiam Felix episcopus Selemselitanus in secundo concilio Africano ita dixit: Etiam, si hoc placet sanctitati vestrae, insinuo ut dioeceses quae nunquam acceperunt episcopos non habeant, et illa dioecesis quae aliquando habuit habeat proprium, et si abscedente tempore, crescente fide, Dei populus multiplicatus desideraverit proprium rectorem habere, ejus videlicet voluntate in cujus potestate est dioecesis constituta, habeat proprium episcopum. Ab universis dictum est: Placet. Quod autem praedictus papa hanc rem laudabiliter definivit, et in ejus sit arbitrio conjunctos disjungere et plures episcopatus unire ex beati Gregorii Vita vel Registro colligitur, qui tres vel quatuor saepe univit, et saepe unitos disjunxit. Inde etiam Felici episcopo Acropolitano ita scribit: Quoniam Velina, Buxentina, et Blandana, quae tibi in vicino sunt constitutae, sacerdotis vacare noscuntur regimine, propterea fraternitati tuae earum solemniter operam visitationis injungimus. Item Januario episcopo Caralis Sardiniae: Pervenit aa nos in loco qui intra provinciam Sardiniam (situs est et Phausiana dicitur consuetudinem fuisse episcopum ordinari, sed hanc pro rerum necessitate longis abolevisse temporibus. Quia autem nunc sacerdotum indigentia quosdam illic paganos remanere cognovimus et ferino degentes modo Dei cultum penitus ignorare, hortamur fraternitatem tuam ut illic secundum pristinum morem ordinare festinet antistitem, talem videlicet qui ad hoc opus moribus ac verbo aptus existat et aberrantes ad gregem Dominicum pastorali studeat aemulatione deducere; quatenus eo illic animarum vacante compendio, nec vos inveniamini superflua poposcisse, nec olim destructa frustra nos reformasse poeniteat. Quocirca, sancti Patres et domini, sub obtentu sancti Spiritus, sub cujus nomine convocati estis, respicite sororem vestram, Atrebatensem Ecclesiam eripite a jugo servitutis diu injuste captivatam, ne tandem aliquando taedio affecta post vestigia gregum incipiat vagari a pastore destituta.
 
 
-[0631B] {#pl.162.0631b}
+[631B] {#pl.162.631b}
 Haec in pleno concilio proclamatione sed et Ecclesiae suae, ut praemoniti fuerant, Atrebatenses deliberatione perlecta, cum e contra Cameracenses clerici non solum privilegia quibus Atrebatensem Ecclesiam sibi possidendam vindicarent non afferrent, sed nec auctoritates ibi perlectas ratione aliqua infirmare praevaluissent, domnus archiepiscopus, ut pius pater, de ejusdem Ecclesiae restitutione sollicitus, apostolicas litteras ad se directas in medium afferri et legi praecepit haec continentes:
 « Urbanus episcopus, S. S. D. dilecto confratri Raynoldo Remorum archiepiscopo, salutem et apostolicam benedictionem. Noverit tua fraternitas quod Ecclesia Atrebat., » etc., ut supra.
 Ipso denique archiepiscopo jubente allatus est sanctorum canonum liber. Quo assumpto, notarius hanc sententiam in conspectu omnium perlegit:
 
 
-[0631C] {#pl.162.0631c}
+[631C] {#pl.162.631c}
 Osius episcopus in Sardicensi concilio dixit: Licentia ordinandi episcopum danda passim non est. Si enim subito aut vicus aliquis aut modica civitas, cui satis est unus presbyter, voluerit sibi episcopum ordinari, ad hoc ut vilescat nomen episcopi et summi honoris auctoritas, non debent illi ex alia provincia invitati facere episcopum nisi aut in civitatibus quae episcopos habuerunt, aut si qua tam populosa est civitas vel locus qui mereatur habere episcopum. Synodus respondit: Placet.
 Exsurgentes etiam domnus Burchardus abbas de Sancto Basolo, Dudo quoque capellanus, qui nuper a facie apostolici fuerant regressi, eumdem papam de hoc negotio archiepiscopo per eos mandasse et praecepisse testati sunt, ut scilicet in Atrebatensi Ecclesia episcopum sine dilatione ordinaret. Super his igitur omnibus ab episcopis ibidem residentibus, domno scilicet Hugone Suessionensi, domno Elinando Laudunensi, domno Rabbodo Viromandensi, domno Fulcone Belvacensi, domno Gerwino Ambianensi, domno Gerardo Morinensi, et ab universo concilio consilium expetivit. Cum vero episcopi cum archidiaconis et altioribus praesentis cleri personis et quibusdam abbatibus a consilio rediissent inducias tanti diffiniendi negotii ab archiepiscopo postulaverunt. Videns autem Galcherus Cameracensium archidiaconus cum aliis ejusdem Ecclesiae clericis domnum archiepiscopum induciarum petitioni nolle acquiescere, sed potius ad obediendum Apostolici definitioni instare, prosiliens in medium causam Atrebatensis Ecclesiae conatus est perturbare dicens Atrebatensem Ecclesiam non debere jure aliquo proprium pontificem habere seque ipsum vel Cameracenses clericos in praesentia domni papae hoc ipsum esse paratos probare. Hoc archiepiscopus audiens domno Galberto praeposito caeterisque Atrebatensibus id dedit consilii quatenus gratia confirmationis causae suae et pro reclamantium satisfactione praesentiam Apostolici non dubitarent repetere. Annuente igitur universo concilio statuti sunt octo dies, a Dominica scilicet ante ascensionem Domini usque ad subsequentem, in quibus utraque pars apostolico se praesentaret, et prius veniens alteram exspectaret. Facto igitur silentio, domnus archiepiscopus sic tandem causam istam diffinivit. Et ut hoc pro certo scirent, toti synodo contestans denuntiavit quod si pars Atrebatensium ire negligeret, de hoc negotio eos amplius non audiret. Si vero Cameracenses ire in respue rent, in Ecclesia Atrebatensi secundum praeceptum domni papae sine dilatione ordinaret episcopum. Qualiter autem Atrebatenses clerici, Joannes scilicet et Drogo, novem diebus in praesentia apostolici demorati sunt, qualiter etiam domnus papa quod prius statuerat tunc secundo confirmaverit, ex ejusdem litteris perpenditur sic archiepiscopo dicentibus:
 
 
-[0632C] {#pl.162.0632c}
+[632C] {#pl.162.632c}
 « Urbanus episcopus, servus servorum Dei, dilecto in Christo fratri et coepiscopo Raynoldo Remensi, salutem et apostolicam benedictionem.
 « Atrebatenses clerici, » etc. Vide ubi supra.
 His litteris ab archiepiscopo reverenter susceptis et lectis, cum a praedictis litterarum latoribus secreto quaesisset quam personam Atrebatensis Ecclesia sibi in episcopum eligendum disposuisset, illi autem trium personarum nomina, sicut velle Ecclesiam suam suspicabantur, archiepiscopo intimassent, unam inter alias specialius laudavit, commendavit domnum scilicet Lambertum Ghisnensem, et ut eligeretur consilium dedit. Praefatis vero clericis suscepto archiepiscopi consilio instantibus ut suas cum apostolici litteris transmitteret respondit non esse necessarium nec idoneum ut litteris domini papae jam secundo Ecclesiae Atrebatensi de ordinatione episcopi diffinitae praecipientibus suas ulterius litteras subjungeret. « Vestrum enim, inquit, est eligere, nostrum consecrare. » Iidem itaque clerici archiepiscopi sui consilio instructi Atrebatum venientes, ejusdem Ecclesiae clero et populo litteras apostolici detulerunt, quarum forma haec est:
 
 
-[0632D] {#pl.162.0632d}
+[632D] {#pl.162.632d}
 « Urbanus episcopus, servus servorum Dei, dilectis filiis clero et populo Atrebatensi, salutem et apostolicam benedictionem.
 « Duo Ecclesiae vestrae clerici, » etc. Vide ubi supra.
 
 
-[0633A] {#pl.162.0633a}
+[633A] {#pl.162.633a}
 Cognoscens igitur clerus et populus Atrebatensis domni papae voluntatem atque auctoritatem ut sibi episcopum eligerent jam denuo missam, indicto triduano jejunio et litaniis, VI Idus Julii faciendae electionis diem communiter statuerunt. Ad hanc ergo diem non solum propriae sedis clericos, sed et convicinae dioecesis quosdam, inter quos familiarius Insulanae congregationis canonicos, sicut fraternitatis et societatis suae amicos, et maxime quia in eadem Ecclesia thesaurum quem desiderabant commorari noverant, scripto sigillato invitare studuerunt. Scriptum igitur illis missum hujusmodi est:
 « Gualbertus Ecclesiae Atrebatensis praepositus, cum decano et universis Ecclesiae filiis, domno Gualtero Insulensi praeposito, decano, et caeteris fratribus, salutem et dilectionem in Christo Jesu.
 
 
-[0633B] {#pl.162.0633b}
+[633B] {#pl.162.633b}
 « Sicut, fratres dilectissimi, vobis non est incognitum, Ecclesia nostra olim Cameracensium oppressione praediis suis et ornamentis et omni terreno decore privata, his diebus, cum domno Gerardo defuncto pastore careret, apostolici Urbani misericordiam adiit, suamque illi calamitatem anxia patefecit. Ipse igitur pater prudentissimus intelligens advenisse tempus miserendi ejus, ut sibi proprium deligerent denuntiavit. Quocirca, fratres charissimi, per charitatem Dei et dilectionem proximi et per amorem sanctae matris Ecclesiae obtestamur et obsecramus quatenus ad hanc electionem, quam proxima die Dominica statuimus fiendam, tres aut quatuor ex vestris fratribus qui nobis tanto operi, cooperante Spiritu sancto, consilium et auxilium subministrent, dignemini transmittere; inter quos, propulsa omni occasione, domnum Clarembaldum, domnum Cantorem Lambertum, alium quoque Lambertum de Cummines mittere elaborate. Valete. »
 
 
-[0633C] {#pl.162.0633c}
+[633C] {#pl.162.633c}
 Itaque VI Idus Julii, quae tunc dies Dominica habebatur, cum convenisset cleri et populi maxima multitudo in ecclesia sanctae genitricis Mariae, finitis missarum solemniis, invocato Spiritu sancto, recapitulatis etiam in pulpito domni papae litteris in praesenti sede episcopum ordinari praecipientibus, domnus Lambertus natione Ghisnensis, titulo autem Insulanae congregationis canonicus et praecentor, a Deo vocatus, et ab omni Ecclesia praefata diu desideratus, in capitulo beatae Mariae prius a domno praeposito Gualberto, Guiberto decano, caeterisque canonicis concorditer ex nomine designatus, in conspectu totius Ecclesiae manifestatur. Sic igitur Domino annuente electus a clero et tertio acclamatus et collaudatus a populo, licet invitus et multum renitens, eligitur, capitur, et in sede pontificali inthronizatur. Illo itaque flente et in nullo ut episcoparetur consentiente, decano autem suo Ingelrano caeterisque Insulanis canonicis graviter flentibus et quasi depraedationem concanonici et praecentoris sui aegre ferentibus, recitata est sententia domni apostolici continens hanc formam: Ei vero qui canonico consensu cleri et populi electus fuerit apostolica auctoritate interdicimus ne impositam sibi electionem dissimulatione aliqua hujus novae ordinationis subterfugiat. Perpendentes autem Insulani canonici interdictum apostolici, etsi inviti, hac conditione acquieverunt quatenus Ecclesia Atrebatensis ab Insulana congregatione eum sibi in episcopum legitime dari, sicut canonicum est, expeterent. Quod et Ecclesia Atrebatensis sollicite studuit adimplere. Congratulante igitur tota civitate pro tam canonica diu desiderati pastoris patrata electione, archiepiscopo litteras ut praedictum electum consecraret destinaverunt. Rescriptum archiepiscopi hujusmodi fuit:
 
 
-[0634B] {#pl.162.0634b}
+[634B] {#pl.162.634b}
 « Raynoldus gratia Dei Remorum archiepiscopus, domno Gualberto universaeque Atrebatensis Ecclesiae congregationi, salutem et benedictionem in Domino Jesu.
 « Scripsistis nobis quatenus terminum vobis rescriberemus in quo electum vestrum consecrare vellemus. At quia consecratio illa non solum ad nostram, verum etiam ad coepiscoporum nostrorum potestatem juxta canonum sanctionem pertinere videtur, diem vobis hujus consecrationis absque eorumdem consilio haudquaquam rescribendum esse dignum duximus. Sed cum in festo sanctae Mariae mediante Augusto magnum et episcoporum et clericorum conventum Remis habituri simus, illud quod ab eis super hoc consilium acceperimus et terminum in quo eumdem electum vestrum debeamus consecrare vobis mandare non differemus. Valete. »
 
 
-[0634C] {#pl.162.0634c}
+[634C] {#pl.162.634c}
 Ad hanc ergo diem Atrebatensis Ecclesia iterum se domno archiepiscopo Remis in his personis praesentavit, domno scilicet Abone, Heriberto, Joanne, et altero Joanne; a quibus iterum hujus consecrationis secundas inducias usque ad Omnium Sanctorum solemnitatem expetivit. Sed saepefata Ecclesia desolationis diuturno taedio affecta, protelationibus tantis non canonicis annuere non valens, domni papae mansuetudinem jam tertio repetere procuravit. Ad hoc itaque duo clerici missi, cantor scilicet Ecclesiae Odo, cum Joanne diacono, has litteras domno papae praesentaverunt:
 
 
-[0634D] {#pl.162.0634d}
+[634D] {#pl.162.634d}
 « Venerabili magnificoque totius sanctae Ecclesiae papae Urbano, devotus clerus et populus Atrebatensis, orationem continuam atque subjectionem prona mente omnimodam.
 « Gratias immensas conditori atque reparatori nostro pleno corde agimus omnium, qui inspirando movendoque cor tuum, hactenus per multa annorum volumina depressos gementesque visitare ac liberare dignatus es a jugo novercae nostrae, scilicet Cameracensis Ecclesiae, ut ad pristinam libertatem canonico rediremus scripto, et apostolica auctoritate roborasti, testando Atrebatensem Ecclesiam unam ex nobilioribus civitatibus Remensis metropolis et principalem sedem episcopatus fuisse, suam dioecesim et caetera pontificalia jura habuisse, ac ut secundum sacros canones nobis dignum Deo et hominibus eligeremus pastorem praecepisti, quod et fecimus in imitatione sanctorum Patrum jejunio triduano, precibus lacrymabilibus, et eleemosynis nonnullis, Lambertum videlicet Ghisnensem, virum religiosum, corda fidelium largo fonte praedicationis irrigantem, ita ut a multis millibus piae plebis clametur quia propheta magnus surrexit in nobis et quia Deus visitavit plebem suam. Hunc itaque catena obedientiae tuae vinculatum tenemus, praestolantes misericordiam Dei, a quo omnes procedunt benedictiones, per te nobis impleri. Nos etenim, rector sancte, ut jussit clementia tua, obediendo tibi per omnia, bis misimus jam pro ipsius consecratione archiepiscopo Remensi legationem ut eum aut consecraret aut cum litteris suis tibi consecrandum dirigeret. Ipse vero tuo sancto canonicoque praecepto differens obedire, dilationem invenit animabus fidelium periculosam ac nulla ratione subnixam, ut dignitas tua praesentium fratrum perpendere poterit relatione. Nunc igitur, pie Pater, hac tam gravi necessitate compulsi ad te nostrum solum sub Deo refugium cogimur redire, ut quod sancte Deoque digne cepisti, amore ipsius cujus sanguine sumus abluti ne differas adimplere. Idque humiliter petimus ut summa obedientia infra terminum tuae dispositioni placitum archiepiscopo eum praecipias consecrare, aut adduci jubeas consecrandum dignitati tuae, ne diverticulando jussio tua jam tertio archiepiscopo injuncta ac in omnibus pene Galliae partibus divulgata videatur annullari. »
 
 
-[0635C] {#pl.162.0635c}
+[635C] {#pl.162.635c}
 Compatiens igitur domnus papa Ecclesiae Atrebatensis fatigationi, imo archiepiscopi tarditatem in hoc tam sacro finiendo admirans negotio, scriptum sigillatum eidem archiepiscopo direxit in haec verba:
 « Urbanus episcopus, servus servorum Dei, reverentissimo confratri et coepiscopo Raynoldo Remensi, salutem et apostolicam benedictionem.
 « Quod de Atrebatensi Ecclesia constituimus, » etc. Vide ubi supra.
@@ -113,7 +112,7 @@ Compatiens igitur domnus papa Ecclesiae Atrebatensis fatigationi, imo archiepisc
 Epistola domni papae ad electum Atrebatensem delegata.
 
 
-[0635D] {#pl.162.0635d}
+[635D] {#pl.162.635d}
 « Urbanus episcopus, servus servorum Dei, dilecto confratri et consacerdoti Lamberto Ecclesiae Atrebatensis electo, salutem et apostolicam benedictionem.
 « Laetamur propter te in Domino, frater charissime, » etc. Vide ubi supra.
 Igitur receptis et lectis archiepiscopo domni papae litteris, electo Atrebatensi scripsit in haec verba:
@@ -121,44 +120,44 @@ Igitur receptis et lectis archiepiscopo domni papae litteris, electo Atrebatensi
 « Litteras quas nobis pro consecratione tua domnus papa direxit suscepimus, sed et earum quae tibi directae sunt exemplar vidimus: quas cum perlegissemus, coepiscopo nostro Suessionensi eas transmisimus, et ut ipse caeteris suffraganeis transmitteret praecepimus, quatenus ab eis accepto consilio tuae fraternitati respondeamus. Ideoque tibi usque octavas sancti Andreae aliquem legatum tuum ad nos deleges mandamus, per quem tuae dilectioni rescribamus quid super omnibus illis quae de te domnus papa injunxit acturi sumus. Vale. »
 
 
-[0636A] {#pl.162.0636a}
+[636A] {#pl.162.636a}
 Nos vero ( id est Atrebatenses clerici) die statuto legatos nostros ei misimus. Sed nec terminum certum consecrationis nec ejus litteras accepimus. Tamen nos a coepto opere desistere recusavimus. Electum nostrum cum his subjunctis litteris misimus ipsi:
 « Dilecto et in veritate diligendo et honorando Patri et domino Raynoldo Dei ordinatione Remorum archiepiscopo, clerus et populus Atrebatensis Ecclesiae cum Lamberto etsi inutili sanctitatis suae servo, veram dilectionem cum orationibus et obedientia.
 
 
-[0636B] {#pl.162.0636b}
+[636B] {#pl.162.636b}
 « Vestrae excellentiae dignitati multiplices referimus gratias quia hactenus gratanter nobis ut pius pater juvamen exhibuistis et benignum vos erga nos in cunctis causae nostrae fore promisistis. Sed paternitatem vestram miramur plurimum in calce nostri negotii infrigidatam existere, cum infra terminum ab apostolico vestrae magnificentiae electi nostri consecrationis injunctum nec solemniter litteris vestris, ut arbitrabamur, ad consecrationem electum nostrum vocastis, nec diem certum infra terminum designastis. Nunc autem, cum consecratio deinceps infra tricennalem metam nequit fieri, saltem litteras vestrae auctoritatis, quae apostolico deferantur, ut ipse jussit, pro consecratione nostri electi nobis dare velitis plurima pace precamur. Valete. »
 
 
-[0636C] {#pl.162.0636c}
+[636C] {#pl.162.636c}
 Atrebatensis itaque electus ex obedientia domni papae, etsi non multum rationabili invitatione domni Raynoldi metropolitani sui ad consecrationem vocatus, tamen ne arrogantiae aut injustitiae ascriberetur, XVI Kal. Januarii, quae tunc dies Dominica habebatur, Remis se archiepiscopo praesentavit juxta tenorem et terminum sibi a domno papa constitutum. Archiepiscopus vero, accepto astutiori quam prudentiori consilio, electum Atrebatensem cum adstipulatione et suarum et Atrebatensis Ecclesiae litterarum misit Romam ad domnum papam. Igitur Atrebatensis electus, et domnus Odo cantor, et Achardus magister scholarum, et Drogo Albiniacensis praepositus, cum servientibus suis IX Kal. Januarii, quae tunc vigilia natalis Domini erat, urbem Remorum egreditur, et apud urbem Catalaunorum in monasterio omnium sanctorum a domno Odone venerabili abbate canonicorum ibidem communiter viventium honeste colligitur, et in natali beati protomartyris Stephani per fratrem Nevelonem praedicti monasterii sacerdotem et canonicum usque Trecas urbem conducitur. Et licet apud Trecas cum periculo et timore sit demoratus pro odio Philippi regis Francorum, et Roberti comitis Flandriae, tamen Deo miserante usque Molismum in terram Odonis ducis cum pace pervenit; ibique domnum Gualterium Duacensem aliquando Castellanum virum religiosum, licet laicum, exspectavit. Laetificatus tandem et consolatus ex adventu domni Gualterii Duacensis, laborem viarum et difficultatem aggreditur, et apud Divionem memorabile ducis Burgundiae castellum propter recreandos et equos et equites suos per duos hospitatus est dies. Cum autem demoraretur, supervenit ibi lucerna ardens et lucens in domo Domini laudabiliter honorabilis et honorabiliter laudabilis domnus Hugo Lugdunensis primas et apostolicae sedis legatus. Cognita Atrebatensis electi causa, venerabilis praedictus primas et apostolicae sedis legatus domnus Hugo ipsum electum et omnes suos secum per magni nominis et religionis virum domnum abbatem Cluniacensem amicum et aequivocum suum deduxit, et apud Lugdunum per sex dies pro nimia aquarum inundantia et hiemis asperitate detinuit et quaeque necessaria abunde subministravit. Accepta tandem tanti pontificis benedictione Atrebatensis electus et conviatores sui securius iter arripiunt, et post multa viarum et hiemis discrimina porticum beati Petri apostolorum principis feria sexta ante Dominicam Esto mihi in Deum protectorem ingrediuntur. Ne autem a Guibertinis aliqua illis inferretur injuria, subsequenti sabbato summo in mane domno Urbano papae suum praemittunt electum Romae apud sanctam Mariam Novam tunc commoranti. Ad pedes autem domni papae Urbani electus se prosternens, cum lacrymis petiit a domno papa se ab illa electione absolvi, dicens se non esse idoneum, nec debere vocari ad tam importabile onus, tum pro infestatione Henrici excommunicati imperatoris, ad cujus imperium Cameracus hactenus pertinebat, tum pro insectatione clericorum et laicorum Cameracensium divitum, potentum, et secundum saeculum valde sapientium, necnon etiam pro nimia vastatione et paupertate rerum et religionis Atrebatensis Ecclesiae. Beatissimus vero papa, facta absolutione et data benedictione, sicut mos est apostolicae sedis, suscepit eum in osculo sancto, et floccipendens haec omnia dixit ei: Frater, non sunt condignae passiones hujus temporis ad futuram gloriam quae revelabitur in nobis, et caetera verba confortatoria quae ad plenum nunc memoriae non occurrunt. Ad ultimum subjecit: Esne, frater, hospitatus? et: Ubi sunt comperegrini tui? Respondit: Nondum sum hospitatus, sed socios meos apud beatum Petrum in porticu dimisi. Hoc audiens papa statim praecepit adesse domnum Daibertum Pisanum archiepiscopum, et ait illi: Hunc fratrem nostrum Lambertum Atrebatensem electum in hospitium collige, et qualiter sui et sua de porticu Sancti Petri ad nos cum securitate deducantur tu et Petrus Leonis quantocius providete. Quod et factum est.
 
 
-[0637D] {#pl.162.0637d}
+[637D] {#pl.162.637d}
 Cum autem opportunitatem sibi et locum loquendi domnus papa mandavit, iterum sicut et prius prostravit se ad pedes ejus, rogans eum quatenus propter Deum ab hac imposita sibi electione illum absolveret. Sed domnus papa nec huic petitioni assensit. Sed et praedicti canonici et qui cum eo Romam venerant domnum papam instanter exorant ut eorum et Ecclesiae suae misereatur et electum suum consecrare non differat. Accepto domnus papa consilio, die statuto, absente electo, in praesentia episcoporum et cardinalium suorum et Romanorum fecit recitare omnem Ecclesiae Atrebatensis actionem. Quam Romani audientes petierunt ut sibi Ostiensis ordinaretur episcopus. Domnus vero papa, sicut vir prudens, ne novella Atrebatensis Ecclesiae plantatio eradicaretur, Romanorum preces in hac parte non suscepit, sed post aliquot dies secreto alloquitur saepedictum electum, et in nomine Domini et ex parte beati Petri praecepit ei hanc obedientiam subire in remissionem peccatorum suorum. Ille tandem acquiescens divinae ordinationi et apostolicae obeditioni consecratur in episcopum Romae apud Sanctam Mariam Novam a saepius jam dicto domno apostolico Urbano anno Dei Christi 1093, XIV Kal. Aprilis, quae tunc Dominica Laetare Jerusalem habebatur, sub testimonio venerabilium episcoporum Joannis Tusculani, Humbaldi Sabinensis, Joannis Portuensis, Brunonis Signiensis, domni quoque Daiberti Pisanorum archiepiscopi, et cardinalium prosbyterorum, et maximae multitudinis Romanorum.
 
 
-[0638C] {#pl.162.0638c}
+[638C] {#pl.162.638c}
 Confirmatus autem episcopus Atrebatensis, sicut canonicum est, privilegio et auctoritate litterarum apostolicae sedis, praemisit Drogonem cum quibusdam sociis suis, postmodum vero Odonem cantorem et Achardum magistrum scholarum. Ipse vero associatus domno Radulpho Turonensi archiepiscopo, retento secum Gualtero Duacensi, in sexta feria de Dominica Quasi modo geniti Romam egreditur, et apud Ostiam mare intrat, et post aliqua tempestuosa pericula portum Pisanum satis desideratum occupant, et inde Odonem cantorem et Gualterum Duacensem ad Clusam praemittunt. Ibi invento Auxiensi 1 archiepiscopo Petro, rursum Turonensis archiepiscopus et Atrebatensis episcopus mare intrant et apud Januam anchoram figunt. Dimisso ibi Auxiensi archiepiscopo, Turonensis et Atrebatensis comperegrini apud Clusam Longobardorum associati, conviatoribus Odone cantore et Gualtero Duacensi, usque Lugdunum prospere perveniunt, ibique discedunt. Et sic, Deo miserante, domnus Lambertus in die Pentecostes a clericis et civibus Atrebatensibus devote suscipitur, et ante horam tertiam in pontificali sede per auctoritatem beati Petri et obedientiam Romanae Ecclesiae inthronizatur. Quoniam vero compendiosam digressionem fecimus, ad rei gestae ordinem rursum stylum nostrum convertamus.
 
 
-[0638D] {#pl.162.0638d}
+[638D] {#pl.162.638d}
 « Domino et reverentissimo sanctae et apostolicae sedis papae Urbano, Raynoldus, licet indignus, Dei gratia Remorum archiepiscopus, salutis, obsequii debitaeque subjectionis munus uberrimum in Domino.
 
 
-[0639A] {#pl.162.0639a}
+[639A] {#pl.162.639a}
 « Post directas primum nobis a paternitate vestra litteras placuit vestro, serenissime Pater, apostolatui ut iterum alias nobis dirigeretis, praecepto praecipientes quatenus infra triginta dierum spatium postquam vestras litteras videremus Atrebatensis Ecclesiae electum in episcopum consecrare non differremus. Addidit et hoc solertia vestra, ut si aliqua nobis occurreret causa qua munus illud aggredi formidaremus, eum vobis cum litterarum nostrarum adstipulatione consecrandum dirigeremus. Susceptis igitur hujus vestrae praeceptionis apicibus, ne quid inconsultis coepiscopis nostris et consacerdotibus praesumeremus, cum constet utique tam ex eorumdem quam ex nostra auctoritate eamdem pendere consecrationem, mandatorum vestrorum schedulam ad universos ad quos potuimus direximus, singulorumque sciscitati sumus sententiam quatenus illud nobis super hac re consilium providerent quod nec vestrae obeditioni obversaretur et ex quo Remensis Ecclesiae dignitas non imminueretur. Itaque haec omnium et episcoporum et clericorum nostrorum una vox fuit et sententia ut nos quidem ab electi illius consecratione manum suspenderemus, sed eum vobis, cum hoc vestrae praeciperent litterae, transmitteremus, et quidquid inde altitudinis vestrae solertia faciendum decerneret arbitrio vestro relinqueremus. Timuerunt enim et timent ne Cameracenses ex hoc facto accepta occasione se a Remensi Ecclesia abrumperent, cum et civitas eorum alterius regni habeatur, et regni cujus rex nobis et Ecclesiae Romanae jam et ex longo tempore inimicatur. Addiderunt etiam damnosam admodum fieri commutationem, si dum Remensis Ecclesia Atrebati episcopum fieri consentiret, Cameracum, quae sexies quam Atrebatum et continentior et Ilocupletior est, amitteret. Obsecramus ergo excellentiam vestram, Pater sanctissime, obsecrant et episcopi et clerici nostri, quatenus vos, qui in arce et in specula omnium Ecclesiarum praesidetis, negotium ita temperetis, ut nec quisquam, quod absit! decretorum vestrorum inde dispositionem reprehendat, nec Remensis Ecclesia ullam suae dignitatis jacturam vestris in temporibus sustineat. Nos tamen, qui vestris obsecundandum deliberationibus perpetuo proposuimus, quicunque sit modus consecrationis, ubi cum dignitas vestra consecrarit, consecratum benigne suscipiemus, susceptumque sicut episcopum et suffraganeum nostrum deinceps honorabimus. Caeterum vestram nosse volumus celsitudinem nos nequaquam rem hanc ideo tandiu distulisse ut aut vestris unquam jussionibus obsistere enitamur, aut ut Domino illi in aliquo derogemus. Eum non hoc duntaxat honore dignum esse censemus, sed cujusvis alterius promotionis apicem ei merito conferendum adjudicamus. Valeat beatitudo vestra incolumis in Domino. »
 
 
-[0639D] {#pl.162.0639d}
+[639D] {#pl.162.639d}
 « Urbano Dei gratia papae, zelo boni ferventissimo, ac Ecclesiarum restauratori excellentissimo, Ecclesia Atrebatensis summatim respirans, depulso jugo indebitae servitutis, vivere vigereque perenniter in Christo, cum orationum et obedientiae munere. »
 
 
-[0640A] {#pl.162.0640a}
+[640A] {#pl.162.640a}
 « Sanctitatis vestrae paternitati praedicabili agimus quamplures gratias, et licet quaterno itinere fatigati, virtutem tamen in vobis perseverantiae et extollimus et amplectimur, quoniam in restitutione Ecclesiae nostrae non invenitur in vobis est et non, sed Spiritu sancto innuente visitati a vobis antiquae donamur libertati et propriae dioecesis jura mancipamus. Omne igitur collegium perfectorum, quia sospitas recuperata unius commembri fit gaudium totius corporis Christi. Sicut autem jussit vestra sublimitas, litteras vestras de nostri electi consecratione archiepiscopo tradidimus, eumdemque electum infra tricennalem terminum a vestra auctoritate constitutum praesentavimus. Quod vero eum consecrare distulerit, non ipsius negligentiae, sed Dei, a quo omnis potestas, ordinationi attribuimus. Quas tamen dilationis protulerit causas fratribus referentibus seriatim scietis. Nunc ergo ad vestram excellentiam cum paucis fratribus pro temporis angustia, periculorum instantia, rerum quoque diu afflictae Ecclesiae penuria, transmittimus consecrandum, obnixe pro Christo et in Christo supplicantes ut sublimatus pontificali infula nobis indilate remittatur noster electus, quia nobis plurimum est necessarius, existens animarum nostrarum peritissimus medicus. Hinc etiam sanctitatem vestram affluentem misericordia precamur quo servulis vestris hoc privilegium velitis dare, ne deinceps quibuslibet forte proclamationem excitantibus hujus canonicae incardinationis debeamus respondere: quoniam quod semel constat bene diffinitum, perpetualiter debet manere inconvulsum. Simulque praecipiat auctoritas vestra ut divisio duorum regnorum, Francorum scilicet et Teutonicorum, sit episcopatus nostri meta, sicut antiquis temporibus fuisse per successorum relationem et alia certa indicia cognovimus, ne aliquando lis inde oriatur, vel nefas discordiae efficiatur. Decet namque sanctitatem vestram ad finem usque bonum perducere quod constat vos laudabiliter incoepisse. »
 
 
-[0640D] {#pl.162.0640d}
+[640D] {#pl.162.640d}
 « Urbanus episcopus, servus servorum Dei, dilecto fratri et coepiscopo Raynoldo Remensi, salutem et apostolicam benedictionem.
 « Decuerat fraternitatis tuae prudentiam ad reparandam dignitatem commissae tibi Ecclesiae diligentius insudare, » etc. Vide in Urbano II, Patrologiae tom. CLI.
 « Urbanus episcopus, servus servorum Dei, dilectis fratribus et coepiscopis Raynoldo Remensi et suffraganeis ejus, salutem et apostolicam benedictionem.
@@ -166,59 +165,59 @@ Confirmatus autem episcopus Atrebatensis, sicut canonicum est, privilegio et auc
 Urbanus episcopus, servus servorum Dei, Alardo Atrebatensi, Bernardo Obstrevandensi archi liaconis, et omnibus praepositis atque decanis, cum omnibus clericis qui in praedictis archidiaconiis sunt, salutem et apostolicam benedictionem.
 
 
-[0641A] {#pl.162.0641a}
+[641A] {#pl.162.641a}
 « Apostolicae sedis nos compellit auctoritas, » etc. Vide ubi supra.
 « Urbanus episcopus, servus servorum Dei, dilectis filiis Aloldo Sancti Vedastis, Richardo Marcianensi, Alberto Hasnonensi, Hamerico Aquicinensi abbatibus; item abbatissae Sanctae Ragenfredis, et abbatissae Strumensi, salutem et apostolicam benedictionem.
 Apostolicae sedis, » etc. Vide ubi supra.
 « Urbanus episcopus, servus servorum Dei, dilecto filio Roberto Flandrensium comiti, salutem et apostolicam benedictionem.
 
 
-[0641B] {#pl.162.0641b}
+[641B] {#pl.162.641b}
 « Magna tibi exsultatione gratulandum est, » etc. Vide ubi supra.
 « Urbanus episcopus, servus servorum Dei, dilecto in Christo fratri Lamberto Atrebatensi episcopo nostris manibus consecrato ejusque successoribus canonice substituendis in perpetuum.
 « Liquet sanctorum canonum institutis, » etc. Vide ubi supra.
 Recitatum est autem hoc privilegium in Claromontensi concilio ex praecepto domni Urbani papae II, cui ipse praesedit, et cum eo cardinales Romani, archiepiscopi XIII, episcopi CC et XXV, abbates vero XC, et ex eo amplius, exceptis honestis et religiosis diversarum regionum et provinciarum clericis et laicis; et intente et sub magno silentio ab omni consessu concilii auditum, collaudatum, et confirmatum est IV Kal. Decembris, indictione III, anno Dominicae Incarnationis 1094, pontificatus autem domni Urbani II papae VIII.
 
 
-[0641C] {#pl.162.0641c}
+[641C] {#pl.162.641c}
 « Reverendis Patribus domino Manasse praeposito, L. decano, cum omni capitulo sanctae Remensis Ecclesiae, Lambertus Atrebatensis sedis servus inutilis, se ipsum et aeternam in Domino salutem.
 « Cum sciamus non latere diligentiam vestram quod quantocius potuimus domno archiepiscopo litteras domni papae Urbani sibi et suffraganeis suis pro me missas per domnum Lambertum monachum virum religiosum miserim, litteras quoque impedimenti mei veniendi ad sanctam Remensem sedem non praetermiserim, postmodum vero per domnum Hugonem Sancti Dionysii abbatem excusationes canonicas mandaverim, satis miror quod necdum aliquid consolationis aut pietatis nec ab ipso nec a vobis suscipere meruerim, sed me praeoccupatorem Atrebatensis sedis et quasi contemptorem sanctae Remensis Ecclesiae per abbatem Aquicinensem et per monachos Marcianenses nos nominare complacuit. Sed novit Dominus, cujus oculis sunt nuda et aperta omnia, insuper apostolica sedes, quam rogatus, quam coactus, imo apostolicae obedientiae auctoritate ligatus praedictae Atrebatensi sedi deservire compulsus fuerim. De quasi contemptu autem veniendi apud sanctam Remensem sedem, unde placuit domno archiepiscopo nos arguere, satisfacere vobis paratus sum per praesentes fratres nostros. Nostis enim et inopiam sedis nostrae et difficultatem viarum et tempestatem bellorum et odium Cameracensium in nos et quorumdam aliorum in via positorum. Prostratus itaque sanctitatis vestrae pedibus, ut me in verbo veritatis audiatis et excusatum me habere velitis suppliciter exoramus ut domno archiepiscopo suggerere velitis ut super nos et super Ecclesiam nobis commissam viscera misericordiae suae aperiens secundum tenorem litterarum a domno papa sibi transmissarum, easdem litteras suis suffragiis prosequatur. Ut autem omnem occasionem contemptus a nobis removeatis, professionem nostram per hos fratres nostros praesentamus. eamdem facturi cum ad vos Deo miserante cum salute advenire poterimus. »
 
 
-[0642B] {#pl.162.0642b}
+[642B] {#pl.162.642b}
 « Reverendo Patri et domino suo Raynoldo Dei gratia Remorum archiepiscopo, Lambertus sanctae Atrebatensis sedis servus inutilis cum debita subjectionis reverentia, quod oculus non vidit, et auris non audivit, nec in cor hominis ascendit.
 « Cum paternitati vestrae quantocius potuimus litteras domni papae Urbani, nostras quoque nostr impedimenti causas continentes mitterestuduerimus valde durum nobis videtur quod neque ex tenore litterarum domni papae neque ex supplicatione litte rarum nostrarum aliquid nobis rescribere placuit sed per abbatem Hamericum Aquicinensem, quod mansuetudinem vestram non decuisset, litteras nobis delegastis, in quibus nos praeoccupatorem sedis Atrebatensis nominastis, et ne abbates ad obedientiam Ecclesiae nostrae, secundum quod missae eis a domno Papa litterae praecipiunt, commonerem mandastis. Nos vero rursus per communem filium vestrae et nostrae Ecclesiae domnum Hugonem Sancti Dionysii abbatem causas impossibilitatis nostrae veniendi ad vos impraesentiarum discretioni vestrae intimare studuimus. Sed super his omnibus nec primo nec secundo aliquid ex affectu pietatis nec alicujus compassionis legationem vestram suscipere meruimus; sed per monachos Marcianenses pro causa domni Alardi archidiaconi et pro excommunicato in assultu Ecclesiae sine confessione et viatico defuncto, quanquam vobis aliter relatum sit, litteras direxistis, in quibus nos quasi contemptorem Remensis Ecclesiae insinuare voluistis; quanquam non lateat prudentiam vestram nos hanc sedem non praeoccupasse, sed coactos et constrictos et apostolicae auctoritatis obedientia eamdem sedem obtinuisse. Ne autem quasi contemptor sanctae Remensis Ecclesiae videar in oculis misericordiae vestrae, hos fratres nostros in persona et verbo nostro pro excusatione nostra satisfacturos transmittimus. Precamur itaque clementiam vestram ut per praesentes fratres nostros, tum pro charitate Spiritus sancti, tum pro dilectione et reverentia domni papae, nostram professionem interim suscipiatis, consimile opus misericordiae nobiscum facientes quod in apostolica benevolentia tempore vestrae professionis consecuti estis. Cum autem Deo miserante ad vos proficiscendi facultas attributa fuerit, quod nunc per fratres nostros facimus, tunc Deo volente in propria persona nos facturos profitemur. Exoramus etiam paternitatem vestram ut litteras domni papae, quemadmodum vobis scripsit, vestris suffragiis prosequamini. Domnum Alardum archidiaconum et abbates et causas eorum intuitu vestri amoris, si litteris domni papae obedierint, benigne tractabimus. Bene valete in Domino semper, reverende Pater et domine. »
 
 
-[0643A] {#pl.162.0643a}
+[643A] {#pl.162.643a}
 « Ego Lambertus Atrebatensis sedis ordinatus episcopus tibi, pastor Raynolde, et privilegio Remorum Ecclesiae tuisque successoribus secundum sacros canones et decreta sedis apostolicae ex sacris canonibus ac legibus promulgata, pro scire et posse me obediturum promitto. Pro ejusdem quoque metropolitani publicis et privatis negotiis studio, consilio, societate me elaboraturum et absque illius consensu nullum me praebere in magnis negotiis vel ordinationibus assensum nisi in eo quod pertinet ad propriam parochiam meam profiteor, et huic professioni meae coram Deo et sanctis ejus, sub testimonio quoque praesentis Ecclesiae, subscribo in nomine Patris, et Filii, et Spiritus sancti. Amen. »
 
 
-[0643B] {#pl.162.0643b}
+[643B] {#pl.162.643b}
 Facta est autem haec professio Remis mense Septembri, XI Kal. Octobris, die natali beati Matthiae apostoli et evangelistae, indictione II, anno autem Dei Christi 1094.
 
 
-[0643C] {#pl.162.0643c}
+[643C] {#pl.162.643c}
 « Rainoldus Dei gratia Remorum archiepiscopus, gloriosissimo principi domno Roberto Flandrensium comiti, salutis et benedictionis ubertatem in Domino.
 « Dilectionis vestrae litteras benigne suscepimus, susceptasque gratanter perlegimus. Quoniam itaque in ipsis ut nobis quid animi super ordinatione dilectissimi fratris nostri Lamberti Atrebatensis episcopi haberemus rogastis vellemus remandare, nolumus lateat charissimam nobis prudentiam vestram nos ipsum plurimis diebus, ut quod de eo agendum erat legitime ex episcoporum nostrorum consilio fieret, detinuisse, ad ultimum in concilio quod Remis cum coepiscopis nostris atque principibus multis XV Kal. Octobris habuimus juxta domni papae Urbani praecepta, quibus inobedire nefas est, consilio et assensu coepiscoporum nostrorum more ecclesiastico ipsius professionem suscepimus ejusque consecrationem confirmantes confirmavimus. Unde vestrae mandamus sollicitudini quatenus eumdem amodo cum debito honore, cum debita reverentia suscipiatis, ejusque laboribus publice et privatim pro amore Dei communicetis, sed et in quantum ecclesiastica permittit ratio ei ut pastori vestro, ut episcopo vestro obediatis. Valete. »
 
 
-[0643D] {#pl.162.0643d}
+[643D] {#pl.162.643d}
 « Rainoldus Dei gratia Remorum archiepiscopus, charissimo filio suo Lamberto consacerdoti et coepiscopo, quod sibi in Domino.
 
 
-[0644A] {#pl.162.0644a}
+[644A] {#pl.162.644a}
 « Canonicum istum, videlicet Engelbertum, scias a nobis absolutum esse. Caeteros vero qui excommunicationis nostrae causa jam ad te pervenerunt vel venturi sunt volumus et mandamus quatenus et illos absolvas et sub regulari regimine, ubi corporis et animae consolationem habere possint, collocare studeas quousque illorum Ecclesia resipiscat, sicque post per nostram absolutionem atque licentiam illos ut proprios filios recipiat. Vale. »
 « Rainoldus Dei gratia Remorum archiepiscopus, dilectissimo confratri et consacerdoti suo Lamberto Atrebatensium episcopo, salutem et benedictionem in Domino Jesu.
 « Dilectioni vestrae insinuandum dignum duximus nos nuperrime domni papae Urbani epistolam suscepisse et ab eo ut vestra convocata fraternitate circa medium Februarii proximi ad concilium quod intra Tusciam vel Longobardiam tunc temporis celebraturus est ad praesentiam ejus accedere curemus sollicitudinem vestram monitam esse. Et nos igitur ad ipsius monitionem vestram monemus fraternitatem, quatenus circa praedictum terminum vestram ipsi praesentiam cum omnibus abbatibus vestris ad ipsum concilium exhibere curetis. Valete. »
 
 
-[0644B] {#pl.162.0644b}
+[644B] {#pl.162.644b}
 « Hugo Lugdunensis archiepiscopus, apostolicae sedis legatus, Roberto nobilissimo comiti Flandrensium, salutem.
 « Venerabilem in Christo fratrem nostrum Atrebatensem episcopum, » etc. Vide in Hugone Lugdunensi, Patrologiae tom. CLVII.
 
 
-[0644C] {#pl.162.0644c}
+[644C] {#pl.162.644c}
 « Urbanus episcopus, servus servorum Dei, dilecto filio Gualchero Cameracensi electo, salutem et apostolicam benedictionem
 « Meminisse te convenit, » etc. Vide in Urbano II, Patrologiae tom. CLI.
 « Urbanus episcopus, servus servorum Dei, dilecto filio Roberto Flandrensium comiti et optimatibus ejus, salutem et apostolicam benedictionem.
@@ -226,17 +225,17 @@ Facta est autem haec professio Remis mense Septembri, XI Kal. Octobris, die nata
 Anno igitur Dei Christi 1099, dominus Urbanus papa II qui jam prius ad Claromontem generale celebraverat concilium, rursum Romae in ecclesia beati Petri apostoli pro errore et haeresibus Graecorum diversarum regionum et provinciarum primates, archiepiscopos et episcopos ad celebrandum concilium studuit convocare in secunda Dominica post Albas qua Misericordia Domini cantatur. Huic quoque concilio cum caeteris Remensis provinciae episcopis interfuit Lambertus Atrebatensis episcopus. Qualia autem decreta praedictus papa de Latina et Graeca Ecclesia et de ministris altaris et de ordinatis a Simoniacis et de beneficiis et officiis ecclesiasticis per pecuniam adeptis ante corpus beati Petri dederit studiosus lector legendo invenire poterit.
 
 
-[0644D] {#pl.162.0644d}
+[644D] {#pl.162.644d}
 Igitur in praedicto Dei Christi 1099, IV Kal. Augusti, indictione VII, ingressus est viam universae carnis dignae memoriae religiosus papa Urbanus II, et sepultus est in ecclesia beati Petri apostoli juxta sanctum Leonem papam et Ephesini concilii auctorem. Urbano autem in apostolica sede succedit domnus Rainerus venerabilis cardinalis de titulo Sancti Clementis, cognomento Paschalis II, papa.
 
 
-[0645A] {#pl.162.0645a}
+[645A] {#pl.162.645a}
 « Paschalis episcopus, servus servorum Dei, venerabili fratri Lamberto Atrebatensi episcopo ejusque successoribus canonice substituendis in perpetuum.
 « Quae juste a patribus constituta sunt, » etc. Vide in Paschali II, Patrologiae tom. CLXIII.
 « Paschalis episcopus, servus servorum Dei, venerabili fratri Radulpho Remensi archiepiscopo, salutem et apostolicam benedictionem.
 
 
-[0645B] {#pl.162.0645b}
+[645B] {#pl.162.645b}
 « Quod de Atrebatensis episcopatus restitutione, » etc. Vide ubi supra.
 Harum exemplar litterarum cum bulla scias conservari Remis in ecclesia beatae Mariae semper Virginis dominae nostrae, in sacrario in locello aureo qui vulgo dicitur berceolum.
 « Paschalis episcopus, servus servorum Dei, clero et populo Atrebatensium, salutem et apostolicam benedictionem.
@@ -244,28 +243,28 @@ Harum exemplar litterarum cum bulla scias conservari Remis in ecclesia beatae Ma
 « Paschalis episcopus, servus servorum Dei, dilecto filio Balduino Flandrensium comiti et spectabili Clementiae matri ejus comitissae, salutem et apostolicam benedictionem.
 
 
-[0645C] {#pl.162.0645c}
+[645C] {#pl.162.645c}
 « Quod de Atrebatensis episcopatus, » etc. Vide ubi supra.
 « Raynoldus, Dei gratia Remorum archiepiscopus, dilectissimo fratri et consacerdoti suo Lamberto Atrebatensium episcopo, salutem et benedictionem in Domino Jesu.
 « Dilectissimam nobis fraternitatem vestram ignorare nolumus quoniam domni papae Urbani epistolam nuperrime suscepimus, quae nos ut ad concilium quod in octavis sancti Martini, XIV videlicet Kal. Decembris, apud Arvernensem, quae et Clarimontis dicitur, ecclesiam celebraturus est praesentialiter accederemus praemonuit, et ut omnes nostrae metropolis suffraganeos, convocatis tam abbatibus quam caeteris Ecclesiarum primoribus, sed et excellentioribus principibus, ad ipsum concilium invitaremus praecepit. Et nos sane apostolicae monitioni obviam, quod nefas est, incedere nolentes, concilium quod in octavis Omnium Sanctorum insumpseramus, propter hoc, ut justum est, dimittendum dignum putavimus. Vestram ergo sollicitudinem litteris praesentibus monemus quatenus omni occasione seposita vestram ad idem concilium praesentiam exhibere et, ut praedictum est, et abbates et caeterarum Ecclesiarum vestrarum primores et dioeceseos vestrae principes, et maxime Balduinum comitem de Montibus, monere curetis. Nulli autem vel inopiae vel alicujus necessitatis occasio quin veniat praebeat audaciam, cum nos nisi personas non ingenti quidem famulorum caterva stipatas requiramus. Quicunque autem post hanc admonitionem nostram se ab hoc concilio absentaverit, noverit proculdubio quoniam et ordinis sui periculum incurret, et domni papae iram, nec impune quidem, sibi thesaurizabit. Valete. »
 
 
-[0646A] {#pl.162.0646a}
+[646A] {#pl.162.646a}
 « Urbanus episcopus, servus servorum Dei, dileto fratri Lamberto Atrebatensi episcopo, salutem et apostolicam benedictionem.
 « Noverit dilectio tua, » etc. Vide in Urbano II, Patrologiae tom. CLI.
 Taliter itaque Lambertus Atrebatensis episcopus ad Claromontense concilium domni papae Urbani invitatus proficiscitur die natalis apostolorum Simonis et Judae, quae tunc dies Dominica habebatur, et cum eo domnus Clarembaldus archidiaconus suus, et venerabiles domnus Aloldus Sancti Vedasti et domnus Hamericus Aquicinensis abbates, domnus quoque Gualbertus praepositus, Odo cantor, Achardus magister scholarum, Hugo presbyter et canonicus, Mascellinus archipresbyter, religiosus etiam diaconus Joannes de monte Sancti Eligii postmodum Atrebatensis archidiaconus, et Drogo praedicti episcopi oeconomus, et Otbertus scholasticus de Bethunia. Perveniens itaque apud Proviniacum comitis Stephani celebre castellum, VIII Idus Novembris Proviniacum egreditur, et ipsa eadem die a Guarnerio quodam milite de castello Pont de via sua trahitur, capitur, et captus episcopus cum clericis suis a Garnerio praedicto milite et suis satellitibus detinetur. Abbas Sancti Vedasti praecesserat episcopum cum gratia et benedictione sua. Guarnerius vero increpatus a Philippo fratre suo Trecensi episcopo, et Dei omnipotentis miseratione visitatus, V Idus Novembris summo in mane ad pedes episcopi et archidiaconi sui Clarembaldi et reliquorum clericorum suorum prostratus cum lacrymis veniam postulavit, dolens ac poenitens se stulte et prave egisse quia manum miserit in christum Domini. Episcopus vero prostratum militem erigens discalciatum ad monasterium praecessit, ibique eum poenitentiam cum suis qui eum ceperant agentem absolvit. Et eodem die episcopus a praedicto milite cum omnibus suis clericis et laicis detinetur, servitur, et per manum ejus usque Antissiodorum cum securitate conducitur. Domnus vero Urbanus papa, audiens Atrebatensem episcopum captum, quantocius scripsit Guarnerio de Pont et Richerio venerabili Senonum archiepiscopo in haec verba:
 
 
-[0646D] {#pl.162.0646d}
+[646D] {#pl.162.646d}
 « Urbanus episcopus, servus servorum Dei, dilecto filio Guarnerio Pontionis filio, salutem et apostolicam benedictionem, si obedierit.
 « Venerabilem fratrem nostrum Atrebatensem episcopum ad concilium venientem te cepisse audivimus, » etc. Vide ubi supra.
 « Urbanus episcopus, servus servorum Dei, charissimo fratri Richerio Senonum archiepiscopo, salutem et apostolicam benedictionem.
 
 
-[0647A] {#pl.162.0647a}
+[647A] {#pl.162.647a}
 « Audivimus Guarnerium Pontionis filium venerabilem fratrem nostrum Atrebatensem episcopum ad concilium venientem cepisse captumque retinere, » etc. Vide ubi supra.
 Apud Antissiodorum autem Atrebatensis episcopus perveniens, associatur comitatui domni Richerii Senonensis archiepiscopi et consuffraganeorum suorum Remensis provinciae domni Gerwini Ambianensis, domni Gerardi Tarvanensis episcoporum. Et sic XV Kal. Decembris in octavis sancti Martini, quas tunc dies Dominica festiviores reddidit, urbem Claromontensem ingreditur, et a venerabili primate Lugdunensi domno Hugone, apostolicae sedis legato, necnon et ab ipso domno papa benigne in osculo sancto suscipitur, atque apostolica benedictione cum suis laetificatus exhilaratur. Deinde domnus papa IV Kal. Decembris, indictione IV, concilium Claromontense concludens praecepit recitari privilegium renovationis et restitutionis Atrebatensis Ecclesiae in conspectu totius concilii; in quo cardinales Romani consederunt ei, et archiepiscopi XIV, episcopi CC et XXV, et abbates XC et amplius, exceptis honestis atque religiosis diversarum regionum atque provinciarum clericis et laicis quorum numerum leviter quisquam scire prae multitudine non potuit. Recitatum est autem Atrebatensis Ecclesiae privilegium et distincte et aperte lectum, atque ab omni consessu concilii sub magno silentio intente auditum, collaudatum, et confirmatum est anno Dei Christi 1095, cui cum Patre et Spiritu sancto est aequalis honor et gloria per infinita saecula saeculorum. Amen.
 
 
-[162] {#pl.162.162}
+[162] {#pl.162.162.2}
 Leg. Axiensi, id est, Aquisextiensi. Atrebatenses clerici nesciebant Latine reddere nomen istius archiepiscopi, qui vulgo vocatur l' archevêque d' Aix.

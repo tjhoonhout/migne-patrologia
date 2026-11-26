@@ -1,17 +1,17 @@
 ---
-id: pl.149.476
-sigla: pl.149.canonical-collection
+id: pl.149.476.la
+work: pl.149.476
 title: "Canonical collection"
-work: "Canonical collection"
 creator: "Anselm of Lucca"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 149"
+authority-type: father
+edition: "PL 149"
 columns: "149"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/476.xml)"
 status: current
-anchors: "sigla.reference — {#pl.149.colN}"
+anchors: "migne-column — {#pl.149.colN}"
 ---
 
 # Canonical collection
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.149.colN}"
 **Author**: Anselm of Lucca  
 **Series**: PL 149  
 **Columns**: 149  
-
 [149] {#pl.149.149}
 Collectio canonica
 SANCTI ANSELMI EPISCOPI LUCENSIS COLLECTIO CANONICA IN LIBROS XIII DISTRIBUTA.

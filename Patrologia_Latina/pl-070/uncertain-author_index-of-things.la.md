@@ -1,17 +1,17 @@
 ---
-id: pl.070.1337
-sigla: pl.70.index-of-things
+id: pl.070.1337.la
+work: pl.070.1337
 title: "Index of things"
-work: "Index of things"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 70"
+authority-type: father
+edition: "PL 70"
 columns: "70–1460"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1337.xml)"
 status: current
-anchors: "sigla.reference — {#pl.70.colN}"
+anchors: "migne-column — {#pl.70.colN}"
 ---
 
 # Index of things
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.70.colN}"
 **Author**: Uncertain author  
 **Series**: PL 70  
 **Columns**: 70–1460  
-
 [70] {#pl.70.70}
 Index rerum
 INDEX RERUM ET VERBORUM, QUAE IN HOC TOMO CONTINENTUR.

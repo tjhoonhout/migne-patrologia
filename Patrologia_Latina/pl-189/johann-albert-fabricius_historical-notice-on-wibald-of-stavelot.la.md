@@ -1,17 +1,17 @@
 ---
-id: pl.189.4786
-sigla: pl.189.historical-notice-on-wibald-of-stavelot
+id: pl.189.4786.la
+work: pl.189.4786
 title: "Historical notice on Wibald of Stavelot"
-work: "Historical notice on Wibald of Stavelot"
 creator: "Johann Albert Fabricius"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 189"
+authority-type: father
+edition: "PL 189"
 columns: "189"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4786.xml)"
 status: current
-anchors: "sigla.reference — {#pl.189.colN}"
+anchors: "migne-column — {#pl.189.colN}"
 ---
 
 # Historical notice on Wibald of Stavelot
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.189.colN}"
 **Author**: Johann Albert Fabricius  
 **Series**: PL 189  
 **Columns**: 189  
-
 [189] {#pl.189.189}
 Notitia historica
 NOTITIA HISTORICA(FABRIC. Bibliotheca mediae et inf. Latinitatis, t. VI, p. 319.)

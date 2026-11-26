@@ -1,17 +1,17 @@
 ---
-id: pl.162.7957
-sigla: pl.162.letters-and-diplomas
+id: pl.162.7957.la
+work: pl.162.7957
 title: "Letters and diplomas"
-work: "Letters and diplomas"
 creator: "Richard of Narbonne"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 162"
+authority-type: father
+edition: "PL 162"
 columns: "162"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7957.xml)"
 status: current
-anchors: "sigla.reference — {#pl.162.colN}"
+anchors: "migne-column — {#pl.162.colN}"
 ---
 
 # Letters and diplomas
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.162.colN}"
 **Author**: Richard of Narbonne  
 **Series**: PL 162  
 **Columns**: 162  
-
 [162] {#pl.162.162}
 Epistolae et diplomata
 RICARDI CARDINALIS NARBONENSIS ARCHIEPISCOPUS EPISTOLAE ET DIPLOMATA.
@@ -81,5 +80,5 @@ Richardus archiepiscopus firmat.
 Aimerius vicecomes firmat.
 
 
-[162] {#pl.162.162}
+[162] {#pl.162.162.2}
 Haec epistola est Richardi cardinalis, qui postea fuit abbas Massiliensis S. Victoris, ab Alexandro II creatus cardinalis, et a Gregorio VII et Urbano II missus legatus in Hispaniam. Scripta est autem ad Sancium V, Navarrae regem, quem quidam de crudelitate et injustitia insimulant.

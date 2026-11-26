@@ -1,17 +1,17 @@
 ---
-id: pl.163.2221
-sigla: pl.163.life-of-st-james-of-tarentaise
+id: pl.163.2221.la
+work: pl.163.2221
 title: "Life of St. James of Tarentaise"
-work: "Life of St. James of Tarentaise"
 creator: "Uncertain author (Callixtus II?)"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 163"
+authority-type: father
+edition: "PL 163"
 columns: "163"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2221.xml)"
 status: current
-anchors: "sigla.reference — {#pl.163.colN}"
+anchors: "migne-column — {#pl.163.colN}"
 ---
 
 # Life of St. James of Tarentaise
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.163.colN}"
 **Author**: Uncertain author (Callixtus II?)  
 **Series**: PL 163  
 **Columns**: 163  
-
 [163] {#pl.163.163}
 Vita S. Jacobi Tarentasiensis
 VITA SANCTI JACOBI EPISCOPI TARENTASIENSIS.( Acta sanctorum Bolland., Januarii tom. II, die 16, pag. 26.--Ex veteri ms. eruit Petrus Franciscus Chiffletius societatis Jesu.)
@@ -94,5 +93,5 @@ CAPUT III. Iter ad principem variis miraculis illustre.
 13. Viro Dei postquam res innotuit, solita motus pietate properanter regreditur, aulam intrat principis, precesque coram Domino fundens, aegrum a validissimis febribus curat. Pro hoc siquidem subito, et tam evidenter per sanctum virum divinitus facto miraculo, omnis domus principis multipliciter exhilarata est; et magnificata virtute sancti viri, unanimiter immensas Domino laudes retulerunt. Princeps miro modo exhilaratus pro optata sanitate, precibus sancti episcopi adepta, multas Deo, eidemque servo Dei gratias referens, rogavit eum, ut indubitanter ab eo peteret quidquid vellet impetrare; non enim ullatenus pateretur repulsam. Ad haec vir sanctus: « O mi gloriose monarcha Galliae totiusque Burgundiae, desiderio vos videndi, tam longi difficultatem itineris aggressus, non aurum, non argentum a vobis expeto; sed quia locus meae dioecesis inter arduas et astrictas continetur montium Alpes, et non est congrue spatiosus ad habitandum, expedit nobis ut terminos aliquantulum curet ampliare vestra dignatio. Celsitudinis igitur vestrae misericorditer precor magnificentiam, ut respectu Dei et amore B. Petri, principis apostolorum, atque propter perpetuam nominis vestri memoriam, aliquod augmentum de rebus vestri regni, in circuitu nostrae rudis Ecclesiae conjacentibus, nostris et successorum usibus profuturum, atque per seriem firmissimi praecepti vestri perpetualiter possidendum, ad honorem Dei, et B. Petri apostoli conferre nobis dignemini. » Ad quem princeps: « Quidquid petere volueris, fiet tibi. » Cui vir sanctus: « Hoc quod a vobis postulo, mihi quidem valde congruum atque necessarium est, sed vobis leve ad dandum, atque facillimum esse potest: hoc est, quamdam rupem prominentis saxi, quam antiquo vocabulo incolae ipsius loci Pupim . . . . . 8 . »
 
 
-[163] {#pl.163.163}
+[163] {#pl.163.163.2}
 Vere ergo S. Hilarius in S. Honorati Vita cap. 3, num. 17: « Et enim quae adhuc terra, quae natio in monasterio illius cives suos non habet? quam ille barbariem non mitigavit? » etc. Videtur deesse dimittens aut simile quodpiam verbum. Multa de hoc dracone fabulatur apocryphae vitae S. Honorati textor. Miranda de serpentum, ac boarum praesertim, magnitudine scribit Plinius lib. VIII, cap. 14, et Solinus cap. 2. Id est aedem sacram. Sic Plinius lib. XII, cap. 23, « etiam ab Hammonis oraculo, juxta quod gignitur arbor. » Papirius Massonus lib. de fluminib. Galliae, tradit Centronem vicum, unde populis iis nomen, « hodie pene ignobilem esse, et si nomen id suum hodie non retineret, plane obscurum. » Gundicarius Burgundionum rex intelligi videtur, qui ab Aetio victus, pacem obtinuit, et Sabaudiam cum indigenis dividendam; sed dilatavit deinde ipse, ac filii ejus, imperium. καῦμα, calor, aestus solis. Hic me lacerae membranae destituunt. Colitur S. Jacobus Tarentasiensium apostolus in sua dioecesi, et aliis finitimis XVII Kalendas Februarii, qua die et ejus magister S. Honoratus episcopus Arelatensis.

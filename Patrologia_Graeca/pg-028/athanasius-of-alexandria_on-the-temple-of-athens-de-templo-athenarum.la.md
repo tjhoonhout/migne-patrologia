@@ -1,0 +1,36 @@
+---
+id: pg.028.3636.la
+work: pg.028.3636
+title: "On the Temple of Athens (De templo Athenarum)"
+creator: "Athanasius of Alexandria"
+language: la
+original-language: no
+translation-of: pg.028.3636.grc
+authority-type: father
+edition: "PG 28"
+columns: "1428–1432"
+source: "Patrologiae Cursus Completus, Series Graeca (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pg/3636.xml)"
+status: current
+anchors: "migne-column — {#pg.28.colN}"
+---
+
+# On the Temple of Athens (De templo Athenarum)
+
+**Author**: Athanasius of Alexandria  
+**Series**: PG 28  
+**Columns**: 1428–1432  
+[1428] {#pg.28.1428}
+
+### De templo, de scholis et theatris quæ Athenis exstant. ATHANASII MAGNI COMMENTARIUS DE TEMPLO ATHENARUM.
+Iis qui sacras Scripturas ignorant, suadere debemus, ut ex ipsa rerum natura de Dei cognitione verba faciant. Videmus namque inter res creatas, substantias quasdam, quæ non secundum naturam, sed supra ipsam naturam, sibi mutuo ministrant. Qualis exempli gratia est, aquæ natura, quæ fluida est ac deorsum tendit; quomodo conspicimus tamen eam a siphonibus, ut vocant, a mari ad nubes usque deduci: quodque mirum dictu est, quæ salsa ascendit aqua marina, in pluvia dulcis delabitur? Quomodo item cum corpora natura sua in imum tendant, in aquis tamen Marmaricæ Pentapoleos, neque in imum tendunt, neque demerguntur? Quin etiam cum aqua et ignis contraria sint natura, una tamen aliquando erant (27) in Lyciæ monte quem Olympum vocant, ut innumeri viderunt homines, et hactenus etiam vident qui eo loci versantur. Et alia his similia in rerum natura videntur et admirationi habentur; quæ sane omnia non ita supra naturam fieri possent, nisi esset aliqua Dei substantia quæ his dominaretur, iisque imperaret non sibi mutuo adversari. O gentiles! qui fit ut ingenti facto tonitru, tota hominum natura tremat, horrescat, obstupescat. Quo utique indicio ostendit se Domino subjici tonitruorum auctori. Et hæc quidem sunt argumenta, quæ gentilium rudiores et imperitiores ad Dei cognitionem deducere possint. Ad illorum autem sapientes dicimus, ex antiquis præstantibusque philosophis, multa de Dei cultu testimonia, quosdam Græcorum sapientes protulisse, imo etiam Christi œconomiam seu Incarnationem præsignificasse. Etenim multis ante Christi adventum annis, sapiens quidam Apollo nomine, divinitus, ut puto, permotus, templum Athenis exstruxit, in cujus altari hanc inscriptionem posuit: «Ignoto Deo.» Eo igitur in loco convenere primi Græcorum philosophi, ut de templo illo ipsum interrogarent, necnon de prophetia et de Dei cultu, quorum nomina proferemus. Primus, Titon; secundus, Bias; tertius, Solon; quartus, Chilon; quintus, Thucydides; sextus, Menander; septimus, Plato. Hi septem philosophi Apol-
+
+
+[1430] {#pg.28.1430}
+li, dixerunt : Vaticinare nobis, o propheta, o Apollo. Quis est hic, dic, cujus est altare cui tu astas? Tum Apollo ait : Quæ quidem ad virtutem et decorem spectant, quæque vos facere pertimescitis, facite tamen. Ego namque mando ter unum superne regnantem, cujus verbum non vocale, in puella inclusus erit, qui quasi arcus ignita mittens tela, totum mundum captum Patri in donum offeret. Maria autem est puellæ nomen. Prophetiæ vero hæc est explicatio.... de templo primus sermo intelligitur. Quæcumque, ait, ad templi ornatum et decorem præstare poteritis, Deo et hominibus placita erunt. Ego namque arbitror esse in cælo, in tribus hypostasibus magnum altissimum Regem. Hujus (filius) expers initii Deus et Verbum, innupta in virgine incarnatur, et quasi arcus ignita mittens tela, seu ut quidpiam eo validius, totum mundum pisoeabitur, homines scilicet quasi pisces ex profundo indifidelitatis et ignorantiæ extrahet, quos Patri in donum offeret. Maria autem nomen ejus erit. Et hæc quidem vaticinando dixit Apollo. Titon dixit.... Cœlestem Dei et Patris 528 Filium viri expers puella in utero gestat. Bias inquit : Hic est qui de cælo venit, quique flammantem æternum ignem submittet : quem tremunt cælum, terra, mare, tartari, et in profundo demersi dæmones, imperator felicissimus. Solon ait : Vel sero tandem in hac navicula ad terram appellet Deus, et absque peccato fiet caro infatigabilis deitatis, quæ insanabilibus morbis medelam allatura est. Hic ad tantillum temporis spatium, populi invidiæ subjicietur. In altum suspensus, quasi ad mortem damnatus, erga omnia mansuetus cadet. Chilon inquit : Infatigabilis erit Dei natura, ex ipso autem est qui substantia est atque Verbum. Thucydides ait : Deum venerare, ac discito illum : ne tamen quæras quis aut quomodo sit. Non enim est tempus quo ille non sit, ut exsistentem cole, atque ita edisce illum. Impius namque mente est, qui velit ediscere quid sit Deus. Menander ait : Antiquus novus, et novus antiquus : Pater solus et solus Pater : Unum tria et tria unum : carnis expers carnale. Terra peperit cœlestem regem. Plato dixit : Quoniam bonus est Deus, non omnium esse causa potest. Multorum non est ille causa. Et bonorum quidem nulla alia causa potest esse : malorum non item. Rursum ii septem dixere, ita quidem de Christi œconomia, et de Trinitate (dictum sit). Alius porro Græcorum fuit, vir sapiens, Æsculapius nomine, cum quibusdam aliis : philosophisque omnibus interpretationem aliquam postulantibus, atque de Deo reconditioris philosophiæ verba audire cupientibus; accepto Mercurius calamo, hæc scripsit : Nisi providentia quædam esset omnium Domini, nunquam hujusmodi sermonem revelare vellent, neque nos ille in ejusmodi operibus detineret, ut de his quæstiones haberentur. Neque enim viris
+
+
+[1432] {#pg.28.1432}
+non in itiatis inpossibile est ejusmodi tradi mysteria, sed audite, ac mente attenti estote. Unum solum erat. Lux spiritualis ante lucem spiritualem : erantque illa, conjunctio mentis cum luce et cum Spiritu. Omnia ex ipso et in ipsum, in prolificum ex prolifico. Descendens in prolificam aquam, prægnantem effecit aquam. Viden' quo pacto Græci prophetavcre, ac eum qui ante omne principium erat, quique una cum illo expers principii est, Filium et Verbum : necnon ejusdem throni participem et consubstantialem Spiritum, itemque venerandam crucis passionem prænuntiarunt. Ipsi gloria et imperium, cum Patre principio carente, et sanctissimo Spiritu, in sæcula sæculorum. Amen.
+
+### IN TRACTATUM DE CORPORE ET ANIMA MONITUM. En tibi, Lector erudite, eum sistimus tractatum, quem memoravit Gerardus Vossius in Gregorii Thaumaturgi editione Parisiensi anno 1622, p. 120. Ubi ait ille, exstare Græce Romæ in bibliotheca Sfortiana num. 77, pulchram sancti Athanasii episcopi Alexandrini tractationem, de natura corporis et animæ, et de separatione animæ a corpore. At vereor ut vir eruditus æquus hac in parte rerum æstimator deprehendatur. Tumetsi namque quædam hic sunt, quæ non abs re dicuntur, alia tamen sunt futilia et Athanasio magno indigna, cujusmodi est frigida illa animæ definitio, et similia quæ tute advertas. Unde porro jam prodeat hoc opusculum, ex hisce Joannis Guilloti nostri verbis accipe, qui sua manu exscripsit, nobisque transmisit. Ex cod. Græco bibliothecæ Vaticanæ, num. 700, in charta papyracea, videtur habere 400 annos. Est eleganti manu, sed minusculis litteris exaratus. Est collectio diversorum operum, et fragmentorum SS. Patrum. Continet inter cætera sequens opusculum.

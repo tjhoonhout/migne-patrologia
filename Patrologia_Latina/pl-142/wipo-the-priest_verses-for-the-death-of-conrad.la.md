@@ -1,17 +1,17 @@
 ---
-id: pl.142.8920
-sigla: pl.142.verses-for-the-death-of-conrad
+id: pl.142.8920.la
+work: pl.142.8920
 title: "Verses for the Death of Conrad"
-work: "Verses for the Death of Conrad"
 creator: "Wipo the Priest"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 142"
+authority-type: father
+edition: "PL 142"
 columns: "142"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/8920.xml)"
 status: current
-anchors: "sigla.reference — {#pl.142.colN}"
+anchors: "migne-column — {#pl.142.colN}"
 ---
 
 # Verses for the Death of Conrad
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.142.colN}"
 **Author**: Wipo the Priest  
 **Series**: PL 142  
 **Columns**: 142  
-
 [142] {#pl.142.142}
 Versus pro obitu Conradi
 VERSUS PRO OBITU CONRADI IMPERATORIS.

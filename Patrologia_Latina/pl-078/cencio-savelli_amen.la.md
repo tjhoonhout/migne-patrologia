@@ -1,17 +1,17 @@
 ---
-id: pl.078.3538
-sigla: pl.78.amen
+id: pl.078.3538.la
+work: pl.078.3538
 title: "Amen"
-work: "Amen"
 creator: "Cencio Savelli"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 78"
+authority-type: father
+edition: "PL 78"
 columns: "78"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3538.xml)"
 status: current
-anchors: "sigla.reference — {#pl.78.colN}"
+anchors: "migne-column — {#pl.78.colN}"
 ---
 
 # Amen
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.78.colN}"
 **Author**: Cencio Savelli  
 **Series**: PL 78  
 **Columns**: 78  
-
 [78] {#pl.78.78}
 Amen
 IN CHRISTI NOMINE AMEN Breve recordationis, de consuetudine altaris sancti Salvatoris, quid scilicet clericis ejusdem ecclesiae, vel ipsi ecclesiae competat, de medietate scilicet episcoporum.
@@ -79,5 +78,5 @@ In nomine Domini amen. Anno 1232, indict. 5, conventio talis facta est inter Lat
 Insuper ipse primicerius recipit ab ecclesia II solidos Provisinorum senatus pro mercede; et unusquisque canonicorum XII denarios, computatis in praesente summa denariis illis qui dantur cantoribus pro responsoriis. Hoc autem utraque pars observare tenetur in omnibus illis festis quae Lateranensis ecclesia voluerit praedicto ordine celebrare, et ad ea primicerium cum schola duxerit invitandos. Sed in omnibus stationibus Lateranensis ecclesiae primicerius et schola, etiam non invitati, venire debent ad serviendum in officio Missae tantum, pro sua mercede nihil aliud percepturi, nisi sextam partem oblationum majoris altaris tantum, sicut supra scriptum est.
 
 
-[78] {#pl.78.78}
+[78] {#pl.78.78.2}
 Hoc ex Codice Cencii eruit Onufrius, nosque ex ipso Onufrio. Nempe suffitu et odoribus, ut quidem videtur. Petrus Mallius supra, tria capita, tres monetas interpretatur. Hic coena vocatur una illa refectio quae in Quadragesima sumenda erat ad Vesperam. Sic in vigiliis passim datur vinum ante vigiliam, quod coenulae nostrae quoddam praeludium est. An cincturae? pro illis ornamentis quibus cingunt imagines.

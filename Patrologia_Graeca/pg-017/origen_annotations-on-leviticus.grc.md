@@ -1,17 +1,17 @@
 ---
-id: pg.017.3225
-sigla: pg.17.annotations-on-leviticus
+id: pg.017.3225.grc
+work: pg.017.3225
 title: "Annotations on Leviticus"
-work: "Annotations on Leviticus"
 creator: "Origen"
 language: grc
 original-language: yes
-authority-type: patristic
-volume: "PG 17"
+authority-type: father
+edition: "PG 17"
 columns: "17–19"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Graeca (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pg/3225.xml)"
 status: current
-anchors: "sigla.reference — {#pg.17.colN}"
+anchors: "migne-column — {#pg.17.colN}"
 ---
 
 # Annotations on Leviticus
@@ -19,14 +19,11 @@ anchors: "sigla.reference — {#pg.17.colN}"
 **Author**: Origen  
 **Series**: PG 17  
 **Columns**: 17–19  
-
 [17] {#pg.17.17}
 
-### ΩΡΙΓΕΝΟΥΣ ΕΚΛΟΓΑΙ
-ΕΙΣ ΤΟ ΛΕΥΙΤΙΚΟΝ.
+### ΩΡΙΓΕΝΟΥΣ ΕΚΛΟΓΑΙ ΕΙΣ ΤΟ ΛΕΥΙΤΙΚΟΝ.
 
-### ORIGENIS ADNOTATIONES IN LEVITICUM.
-(Ex Bibliotheca Gallandiana.)
+### ORIGENIS ADNOTATIONES IN LEVITICUM. (Ex Bibliotheca Gallandiana.)
 
 ### ΚΕΦ. Δ'.
 Στίχ. κζ'. Ψυχὴ ἐὰν ἁμάρτῃ ἀκουσίως, φησὶ, καὶ μὴ ποιήσῃ ἀπὸ πασῶν τῶν ἐντολῶν Κυρίου, ὧν οὐ δεῖ ποιεῖν.

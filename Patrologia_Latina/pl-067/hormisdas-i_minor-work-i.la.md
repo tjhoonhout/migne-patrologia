@@ -1,17 +1,17 @@
 ---
-id: pl.067.5852
-sigla: pl.67.minor-work-i
+id: pl.067.5852.la
+work: pl.067.5852
 title: "Minor Work I"
-work: "Minor Work I"
 creator: "Hormisdas I"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 67"
+authority-type: father
+edition: "PL 67"
 columns: "67–1286B"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5852.xml)"
 status: current
-anchors: "sigla.reference — {#pl.67.colN}"
+anchors: "migne-column — {#pl.67.colN}"
 ---
 
 # Minor Work I
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.67.colN}"
 **Author**: Hormisdas I  
 **Series**: PL 67  
 **Columns**: 67–1286B  
-
 [67] {#pl.67.67}
 Opusculum I
 OPUSCULUM PRIMUM SIVE EPISTOLA HORMISDAE PAPAE Qua summus ille pontifex varia a Caesario constituta obfirmat, postulataque annuit. (Ex Bolland.)

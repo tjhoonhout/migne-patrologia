@@ -1,17 +1,17 @@
 ---
-id: pl.135.6585
-sigla: pl.135.preliminary-observations
+id: pl.135.6585.la
+work: pl.135.6585
 title: "Preliminary Observations"
-work: "Preliminary Observations"
 creator: "Jean Mabillon"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 135"
+authority-type: father
+edition: "PL 135"
 columns: "135–1010A"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6585.xml)"
 status: current
-anchors: "sigla.reference — {#pl.135.colN}"
+anchors: "migne-column — {#pl.135.colN}"
 ---
 
 # Preliminary Observations
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.135.colN}"
 **Author**: Jean Mabillon  
 **Series**: PL 135  
 **Columns**: 135–1010A  
-
 [135] {#pl.135.135}
 Observationes praeviae
 OBSERVATIONES PRAEVIAE.

@@ -1,17 +1,17 @@
 ---
-id: pl.114.8836
-sigla: pl.114.life-of-saint-blaitmaic
+id: pl.114.8836.la
+work: pl.114.8836
 title: "Life of Saint Blaitmaic"
-work: "Life of Saint Blaitmaic"
 creator: "Walafrid Strabo"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 114"
+authority-type: father
+edition: "PL 114"
 columns: "114"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/8836.xml)"
 status: current
-anchors: "sigla.reference — {#pl.114.colN}"
+anchors: "migne-column — {#pl.114.colN}"
 ---
 
 # Life of Saint Blaitmaic
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.114.colN}"
 **Author**: Walafrid Strabo  
 **Series**: PL 114  
 **Columns**: 114  
-
 [114] {#pl.114.114}
 Vita S. Blaitmaici
 VITA SANCTI BLAITMAICI ABBATIS HIIENSIS ET MARTYRIS.(Apud Mabillonium, Acta Sanctorum ordinis S. Bened., saec. III, ex Canisio et Bollando.)
@@ -89,5 +88,5 @@ X. CONCLUSIO.
 Ille igitur Christi factus pro nomine martyr, Testis, fert ut fama, loco requiescit eodem: Multa ubi pro meritis dantur miracula sanctis, Quo colitur Dominus digno veneranter honore Cum sanctis, quorum meritis mea crimina solvi, Credo, quibus laudum supplex donaria misi. Nil negat his Christus, cui maxima lucra tulerunt, Qui cum Patre pio, sanctoque in saecula Flatu Regnat, et aeterno pollet sine fine decore.
 
 
-[114] {#pl.114.114}
+[114] {#pl.114.114.2}
 Nunc brah sive braa Hibernis pulchrum sonat, mac filium; ex Bollando. Aliis Jova et Hii insula, in qua Hiiense monasterium. Dani adjacentesque Britanniam insulam vexaverunt non semel. Hanc irruptionem contigisse puto anno 793, quo Lindisfarnensis ecclesia per eos destructa est. Diem mortis 19 Januarii signant recentiora Martyrologia et Benedictinum.

@@ -1,17 +1,17 @@
 ---
-id: pl.174.5464
-sigla: pl.174.life-of-saint-arnulf
+id: pl.174.5464.la
+work: pl.174.5464
 title: "Life of Saint Arnulf"
-work: "Life of Saint Arnulf"
 creator: "Hariulf of Oudenburg"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 174"
+authority-type: father
+edition: "PL 174"
 columns: "174"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5464.xml)"
 status: current
-anchors: "sigla.reference — {#pl.174.colN}"
+anchors: "migne-column — {#pl.174.colN}"
 ---
 
 # Life of Saint Arnulf
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.174.colN}"
 **Author**: Hariulf of Oudenburg  
 **Series**: PL 174  
 **Columns**: 174  
-
 [174] {#pl.174.174}
 Vita S. Arnulfi
 VITA SANCTI ARNULFI EPISCOPI SUESSIONENSIS AUCTORE HARIULFO COAEQUALI Et a Lisiardo, episcopo Suessionensi, item coaequali, ut videtur, recognita. (MABILLON., Acta sanctorum ord. S. Bened., Saec. VI, parte II, pag. 502, ex ms. codice abbatiae Longipontis cum aliis collato.)
@@ -674,5 +673,5 @@ XIX. De 37 note I. De igneo splendore et crucifixo prosiliente. II. De pulvere c
 ### CAPITULUM XIX.
 
 
-[174] {#pl.174.174}
+[174] {#pl.174.174.2}
 In altero codice et apud Surium habetur, et omnium bonorum plenitudinem. Balduinus Insulanus dictus, qui Philippi regis adhuc junioris tutor fuit. Adela ejus uxor, Roberti regis Francorum filia, Messinense nobilium virginum Benedictinarum monasterium condidit prope Ipras, ab Alexandro II velum suscepit, ac tandem in dicto parthenone pie obiit an. 1079. Apud ejus aevi auctores passim laudatur. Quae hic ansulis inclusa habentur, ex Surio descripsimus. Id est, ad refectiones quae causa charitatis dabantur. Paulus, cognomento Simplex, cum a beato Antonio jussus fuisset silere, septem annis non locutus est. Celebris est apud veteres, cujus Vitam scripsit Palladius in Lausiaca et Rufinus in Vitis Patrum. Adi Bolland. 7 Martii. Is est dubio procul S. Theobaldus ex Campaniae comitum familia ortus, cujus Vitam supra dedimus ad ann. 1066. Casati erant ecclesiae feudatarii, seu qui ex ecclesiae bonis beneficia acceperant. Vide Glossarium Cangianum. Theobaldus, de Petra-fonte dictus, Suessionensem ecclesiam rexit ab anno 1072 ad 1080 quo sedente conditum est celebre monasterium S. Joannis de Vineis, in quo canonici regulares sunt instituti. Translationis S. Sebastiani ad monasterium S. Medardi historiam suo loco dedimus saeculo IV, parte I, pag. 383 Exstat etiamnunc in hoc loco, qui vulgo dicitur Hensiennes, praepositura in honorem S. Georgii, monasterio S. Medardi subjecta. Legendum forte Dunciredium. Hic quippe designatur, ut quidem videtur, oppidum Doncheri dictum, in dioecesi Remensi situm, haud procul ab urbe Sedano, ubi habetur etiamnunc insignis prae positura monasterii Sancti Medardi. Horum SS. corpora in monast. S. Medardi supersunt, caetera ab haereticis Calvinianis dissipata sunt. Ejus Vitam habes infra ad annum 1095, ubi vide in observationibus praeviis quid de hac Geraldi electione sentiendum. Alii codd. Bertradam, sed nostra lectio melior est, uti ex nota subsequenti apparet. Hujus prophetiae veritatem eventus probavit; nam Philippus, subintroducta Bertrada Fulconis Andegavorum comitis uxore, Bertam expulit. Simile miraculum de B. P. Benedicto narrat Gregorius Magnus lib. II Dialog., cap. 8. Hujus Simonis Vitam vide supra ad annum 1082. In alio codice legitur quid sibi manducaverit. Hunc Guidonem putat Dormasius historiae Suessonicae lib. V, cap. 15, fuisse dominum Castilionis oppidi supra Matronam, cujus uxor Ermengardis erat Alberici comitis Codiciacensis soror, de quibus hic etiam agitur. Hic puer, nomine Petrus, postea factus est Ecclesiae Suessionensis archidiaconus, de quo Lisiardus in libri III praefatione infra loquitur. Oppidum Campaniae dioecesis Catalaunensis, ubi duo monasteria, unum monachorum ordinis nostri, alterum vero monialium ordinis sancti Augustini. De hac prophetia iterum Lisiardus libro III, infra. Haec quae sequuntur non habentur apud Surium, sed eorum loco elogium breve Ludovici regis. Atque is est, inquit, Ludovicus, qui modo Francorum regni habenas moderatur, bella intestina pro viribus compescit, hostilia fortiter exagitat, quanto quidem in ipso est pacis studiosus, in armis strenuus, in verbis cautus, prudens in consilio, in bello imperterritus, bonorum amans, ejus quae rem decet probitatis, et integritatis cultor: cui tamen si quid regiae perfectionis deest, non tam illi quam regni proceribus deputandum est. Ea est ecclesia cathedralis Suessionensis, quae sub SS. Gervasii et Protasii titulo Deo dicata est. De Avitiano comite agit Sulpicius Dialogo 3 De virtutibus S. Martini. Calvus-Mons, vulgo Chaumont, oppidum dioecesis Remensis prope Castrum Porcense, vulgo Chàteau-Porcien. Ecclesiam de qua hic mentio, abbatiae titulo illustratam nunc possident Praemonstratenses, ut notat Marlotus Metrop. Rem. tom. II. Robertus Friso, vulgo dictus, qui pulsis Richilde Balduini comitis relicta ac ipsius filiis, comitatum Flandriae occupavit. Hodie urbs est Flandriae insignis, imo ejus caput, vulgo Lille. Vitam S. Ursmari abbatis Laubiensis dedimus ad an. 713, Saec III, part. I, pag. 246, cum Appendice in qua nonnihil habetur de hac ecclesia Aldeburgensi ab eodem Ursmaro exstructa. Eodem modo istud miraculum refert Sigebertus auctor aequalis, in Chronico, ad hunc annum 1081. Ecclesia Remensis ob pravos Manassis archiepiscopi mores, nonnihil detrimenti passa est. Verum paulo post sub Reginaldi, Radulfi, Samsonis et aliorum illustrium praesulum regimine, splendorem suum recepit. Ejus Vitam habes Saeculo II, ad an. 640, pag. 157. Al cod. Gitaleniensis cum Ricardo. Hujus epitaphii auctor apud Surium fuisse dicitur Regemarus S. Bertini monachus. In edit. Suriana haec habentur: In calcelibelli mei meus cudendus est apologeticus, etc., ut in Observationibus praeviis, num. 1. Illud concilium habitum fuit anno 1119, occasione investiturarum, ubi Henricus imperator excommunicatus est. Quinque canones in eo editi sunt. Ibi adfuit Ludovicus VI Francorum rex, qui multum coram Patribus de Anglorum rege conquestus est. Nihil omnino de eo episcopo habetur in hoc libro. Et quidem Hilgotus episcopus Suessionensis, de quo haec epigraphe videtur debere intelligi, cito non periit, sed post annos circiter duodecim regiminis, in Monasterium Majus prope Turonos secessit, anno scilicet 1088, ubi postea abbas factus est. Ejus apologiam fecit Ivo Carnotensis episcopus in Epistola ad Paschalem II summum pontificem. Id videtur intelligi debere de cantico Magnificat, nec enim alia pars sancti Evangelii cantata fuisse videtur tunc temporis in synaxi vespertina. Hanc synodum habitam fuisse anno 1120 ex eo conjicimus, quod infra cap. 17 dicatur elevatio facta mense Maio, anno 1121. Scilicet Guillelmus de Campenis vulgo dictus, a natali solo in Parisiensi dioecesi. Id est schedulam, ut alias jam notavimus. In capitulorum indice nulla mentio de his, quae in eo capite habentur, sed ponitur argumentum sequentis.

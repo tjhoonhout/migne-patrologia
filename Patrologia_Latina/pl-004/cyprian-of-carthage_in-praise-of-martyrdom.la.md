@@ -1,25 +1,24 @@
 ---
-id: pl.004.3752
-sigla: pl.4.in-praise-of-martyrdom
+id: pl.004.3752.la
+work: pl.004.3752
 title: "In Praise of Martyrdom"
-work: "In Praise of Martyrdom"
 creator: "Cyprian of Carthage"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 4"
-columns: "4–0799D"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 4"
+columns: "4–799D"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3752.xml)"
 status: current
-anchors: "sigla.reference — {#pl.4.colN}"
+anchors: "migne-column — {#pl.4.colN}"
 ---
 
 # In Praise of Martyrdom
 
 **Author**: Cyprian of Carthage  
 **Series**: PL 4  
-**Columns**: 4–0799D  
-
+**Columns**: 4–799D  
 [4] {#pl.4.4}
 De laude martyrii
 LIBER DE LAUDE MARTYRII.
@@ -28,151 +27,151 @@ LIBER DE LAUDE MARTYRII.
 ARGUMENTUM.
 
 
-[0787A] {#pl.4.0787a}
+[787A] {#pl.4.787a}
 Laudem martyrii sublimi dicendi genere prosequitur, tria potissimum toto libro late pertractans: quid nempe sit, quantum sit, et cui rei prosit. Pulchris interim similitudinibus et argumento a quotidianis funeribus sumpto, ad mortem pro Christo lubenter obeundam hortatur. Jam inter virtutes martyrii enumerat, quod universi doloris expertes martyres Domini propitiatio coronet, ita ut in eos non competat illud Christi, usque quadrantem ultimum reddere. Praemii vero loco proponit, tum a gehennae metu securitatem, tum vitae aeternae consecutionem, paucis poetico quodam more utraque describens, deinde quod quibusdam sit coronae loco martyrium, aliis qui sanguine suo lavantur peccatorum redemptio. Postremo, ubi scripturis aliquot ad confessionem nominis Christi eos animavit, ut sui memores sint rogat, cum in eis Dominus martyrium coeperit honorare, utpote quibus petentibus non negare credatur Dominus.
 
 
-[0787B] {#pl.4.0787b}
+[787B] {#pl.4.787b}
 2 I. ETSI incongruens est, fratres charissimi, in hoc favore dicendi aliquid trepidationis afferre, minimeque deceat gloriam tantae devotionis infringere ex eo quod fatear me coepisse dubitare, tamen identidem dico ipsa animum deliberatione confringi 3 , cum exequendae laudis cupiditate succenditur, et a loquendo magnitudine virtutis inhibetur, cum aut non deceat tacere, aut periculosum sit parum dicere, nisi quod aestuanti haec res sola subvenit quod videatur ignosci ei facile posse qui non timuit audere. Quamobrem, charissimi fratres, etsi potentia 4 rei oneratur facultas ingenii, ut, quantum se in exprimenda martyrii dignitate protulerit, tantum ipso pondere laudis oppressa atque aestimatione rerum omnium de quibus cum maxime loquitur debilitata ac fracta, intra se ipsam illaqueata oratione deficiat, nec habenis liberis ac solutis in apertum sermonis eloquium vim tantae laudis expromat 5 , tamen erit aliqua, nisi fallor, in eloquendo facultas 6 , quae ipsius operis oratione munita 7 vage fundat 8 quod a dicendo impar ingenii conscientia submovebat. Cum igitur, fratres charissimi, tot tantisque rebus impliciti, ad comprobandos 9 salutis eximios pulcherrimosque proventus omni studio ac labore nitamur, non vereor ne quo ignaviae metu territus vel revocer vel extinguar, cum si quis ad id voluerit de quo agimus intueri, spe devotionis expensa, atque ipsa ejus magnitudine ponderata, magis miretur audere potuisse in quo 344 me positum et amplitudo rei premeret et confusam gaudio mentem in angustias animi voti sui fervor urgeret. Nam quis est quem non ista res terreat? quis quem non admirationis suae pavore subvertat?
 
 
-[0789A] {#pl.4.0789a}
+[789A] {#pl.4.789a}
 10 II. Est enim profecto, nisi fallor, etiam in ipso conscientiae robore admiranda formido 11 quae nos exagitet pariter et inflammet; cujus quanto penitius inspexeris potestatem, tanto ex ipso venerandae claritatis aspectu religionis suae praemittat horrorem 12 . Considerare enim utique debetis quantae sit gloriae vitae quamlibet maculam et sordes polluti corporis et longa vitiorum tabe concreta contagia tantoque temporis tractu mundi crimen exceptum unius ictus remediis expiare, quo et augeri merces et crimen possit excludi. Unde omnis consummatio et status vitae in martyrio est collocatus. Hoc fundamentum vitae et fidei, hoc praesidium salutis, hoc vinculum libertatis et honoris; et quamvis sint et alia per quae adipisci lux possit, tamen ad proximitatem muneris repromissi poenis patrocinantibus melius pervenitur.
 
 
-[0789B] {#pl.4.0789b}
+[789B] {#pl.4.789b}
 13 III. Quantae enim sit gloriae ponderate, hujus vitae cupiditatibus relegatis 14 , atque ab omni animum naturae mundique commercio segregatum, contra adversantis discrimen opponere, nec saevitiam torquentis horrere, animari hominem dolore quo credatur extingui, et id sibi in augmentum virtutis assumere quod cruciatui putat prodesse qui punit. Nam praedurantibus licet costis resultans ungula recurrat in vulnus, et euntibus flagris cum avulsa corporis parte rediens avena ducatur, stat immobilis tamen poenis suis fortior, hoc solum secum ipse convolvens, quod in illa crudelitate carnificum plus pro quo patitur Christus ipse patiatur. Nam quando, si negaverit Dominum, pro eo crimen subeat pro quo vicisse debebat, necesse est eum videri cuncta tolerare cui victoria debetur et poena 15 .
 
 
-[0790A] {#pl.4.0790a}
+[790A] {#pl.4.790a}
 16 IV. Igitur, quoniam res summa martyrium est, tria sunt quae ex eo nobis proposuimus esse dicenda: quid sit 17 , quantum sit, cui rei prosit. Quid est ergo martyrium? Delictorum finis, periculi terminus, dux salutis, patientiae magister 18 , domus vitae, quo profecto etiam ea occidunt quae in futuro discrimine potuissent tormenta reputari. Per hoc et testimonium nomini redditur, et majestas nominis redampliatur; non quod per se ipsa minui possit vel de scelere retractantis 19 magnitudo ejus infringi, sed quod redundet ad gloriae cumulum, dum circumstrepentis populi terror impavidos animos dat dolori, et minis frendentis invidiae addit ad titulum quod tantum sibi mens crescat in pugna quantum se ille putaverit vincere per quem Christus hominem voluerit coronare. Tunc ergo omne fidei robur expeditur, tunc credulitas comprobatur, cum in sermones vulgi atque in opprobrium veneris, cumque te contra illas populare insanias religiosa mente firmaveris, convincens scilicet ac repugnans quicquid sub persona tua in injuriam Christi profanus sermo jactaverit; ut cum adverso mari moles opposita reluctatur, feriant licet fluctus, et revolutum aequor identidem pulset, tamen haeret immobilis virtus, nec undis circumspumantibus adoperta succumbit, donec per scopulos vis digesta se supprimat, et superjacens saxis in aperta littoris spatia victum aequor evadat.
 
 
-[0790C] {#pl.4.0790c}
+[790C] {#pl.4.790c}
 20 V. Quid enim est in illis aliud quam sermo vacuus et inane colloquium et inanium voluptas prava verborum, sicut scriptum est: Oculos habent et non vident, aures habent et non audiunt (Psal. CXIII, 13) . Gravatum est cor insipiens eorum, nequando convertantur et sanem illos 21 (Isa. VI, 10) . Non enim dubium est quin hoc de omnibus 345 dixerit quorum dura mens semper et obstinata pectoris feritas a devotione vitali fugata dissentit, ducente dementia, furore rapiente, omni denique illos immanitate vexante, qua instigantur pariter ac feruntur; ut cum illis ad poenam sua facta sufficerent, poenam ipsam persecutionis agitatae crimen oneraret.
 
 
-[0791A] {#pl.4.0791a}
+[791A] {#pl.4.791a}
 22 VI. Totum hoc in laudem martyrii spectat, totum gloriam passionis illuminat; in qua spes futuri temporis cernitur, in qua Christus ipse operatur, cujus aguntur exempla quae petimus, cujus et virtus est qua repugnamus. Et quia in hoc loco aliquid proferre suppetit, summa nimirum est ista atque admiranda dignatio, et quam nec mente concipere nec verbis valeamus implere. Quid enim nobis amplius potuisset larga pietate largiri quam ut in se primus ostenderet quod in aliis coronaret? Mortalis factus est ut immortales esse possemus, et humanae sortis exitum 23 pertulit, per quem reguntur humana; atque, ut nobis videretur praestitisse quod passus est, confessionem tribuit, martyria subjecit, omnia denique quibus lux opprimi 24 posset in remedium salutare nativitatis suae meritis relegavit, humilitate praecipua, virtute divina. Cujus rei quique digni esse meruerunt morte caruerunt, omnem hanc mundi teterrimam, labem subacta mortis conditione, vicerunt.
 
 
-[0791B] {#pl.4.0791b}
+[791B] {#pl.4.791b}
 25 VII. Non enim dubium est quantum a Domino consequantur qui saluti suae nomen Dei praetulerunt, ut in illa judicii die meliores cruor faceret, sanguisque fusus immaculatos esse 26 monstraret. Mors quippe integriorem facit vitam, mors magis deducit ad gloriam. Sic quotiescumque, laetantibus stipulis 27 , distenta imbribus frumenta turgescunt ac foecundae messes coguntur aestate 28 , sic quoties ferro vitis abscinditur, erumpentibus pampinis melius uva vestitur. Nam in et augmentum proventuri temporis cedit quicquid injuria sua proficit. Flammas quippe plerumque agris juvit immittere quo calore vagantis incendii caeca terrae spiramenta laxentur. Juvit leves stipulas crepitanti igne torrere, ut se altius gravida seges tolleret et parturientibus culmis densior arista floreret 29 . Igitur talis et martyrii primo casus, postmodum fructus est, qui mortem tam contemnat ut vitam morte custodiat.
 
 
-[0791C] {#pl.4.0791c}
+[791C] {#pl.4.791c}
 30 VIII Quid enim tam eximium atque sublime est, quam inter tot instrumenta carnificum devotione robusta cunctam fidei reservare virtutem 31 ? Quid tam magnum atque pulcherrimum, quam inter tot circumstantium gladios libertatis suae Dominum ac salutis auctorem repetita saepius voce profiteri? et maxime si ante oculos tuos ponas nihil detestabilius esse dedecore, nihil foedius servitute, nihil aliud te debere jam petere, aliud optare quam eripiendum esse cladibus saeculi, exuendum malis mundi, et inter ruinas orbis jam jamque perituri alienum a terrena contagione versari? Quid enim tibi cum hac luce, cui lux aeterna promissa est? Quid cum hoc vitae naturaeque commercio quem coeli amplitudo deposcit? Sane teneat cupiditas ista vivendi, sed quos inexpiabili malo saeviens ignis aeterna scelerum ultione torquebit. Teneat cupiditas ista vivendi, sed quibus et mori poena est et durare tormentum. Tibi jam et mundus ipse succumbit et terra cedit, qui morientibus cunctis ad hoc reservatus es ut martyr esse potuisses. An non quotidiana cernimus funera, cernimus novos exitus corporis diu tracti 32 , saevientibus morbis inexpertae cujusdam cladis exitia, ac stragem populatarum urbium intuemur, unde 33 possimus agnoscere quanta martyrii habenda sit dignitas, ad cujus gloriam nos cogere etiam lues coepit.
 
 
-[0792B] {#pl.4.0792b}
+[792B] {#pl.4.792b}
 34 IX. Etenim, charissimi fratres, respicite 346 ad hoc, quaeso vos, plenius, in quo et salus vertitur et sublimitas computatur, licet non sim nescius etiam vos plenissime nosse stantium omnium nos judiciis contineri, neque ignorare hanc esse nobis traditam disciplinam, ut sine ullo terrore militiae vim tanti nominis tueamur; quippe quos pridem a desiderio lucis istius cupiditas aeternae memoriae deduxerit, quos futurorum vota divellerint 35 , quosque ab omnibus vitiis optanda Christi societas segregarit, nisi si exitio succumbere, morti animam dubitamus offerre, nec jam retinenda sunt nobis et amplectenda beneficia divina quorum ultra rerum ardorem tanta sit merces quantum in dicendo humana mediocritas vix possit implere. Sanguini nostro patet coelum, sanguini nostro gehennae cedit habitaculum, et inter omnia gloriae pulchrior sanguinis titulus et integrior corona signatur.
 
 
-[0792C] {#pl.4.0792c}
+[792C] {#pl.4.792c}
 X. Sic, quoties de hoste triumphalibus spoliis onustus miles ingreditur, vulneribus suis gaudet. Sic, quoties tempestatibus diu nauta fatigatus littora tuta contigerit, felicitatem suam de perpesso periculo ducit. Est enim profecto, nisi fallor, labor laetus per quem securitas invenitur. Igitur toleranda sunt omnia, patienda cuncta, nec appetendum quomodo brevi gaudeas tempore et perpetuo puniaris ardore. Meminisse enim debes velut quadam te foederis pactione constrictum, ex qua aut capessendae salutis sit justa conditio, aut poenae merita formidolositas, inter adversa pariter ac prospera, arma inter et tela; hincque te saecularis ambitio, inde coelestis admonet magnitudo.
 
 
-[0793A] {#pl.4.0793a}
+[793A] {#pl.4.793a}
 36 XI. Si salutem times perdere, scito te mori posse. Porro autem contemnenda tibi mors est, cui Christus occisus est. Ante oculos tibi, quaeso, concurrant Dominicae passionis exempla, concurrant oblata et praemia et parata discrimina, et quantam inter se habeant difficultatem res utrasque conspicito. Nec enim poteris confiteri, nisi scias quantum noceas 37 si negaveris. Coelo martyres gaudent, veritatis inimicos ignis absumet. Paradisus Dei testibus floret, negatores gehenna complexa aeternus ignis inardescet. Et, ut de caeteris taceam, hoc nos utique magis debet hortari, quod confessio vocis unius Christi perpetua confessione servetur, sicut scriptum est: Qui me confessus fuerit in terris coram hominibus, et ego confitebor eum coram Patre meo et coram Angelis ejus (Luc. XXII, 8) . Adhuc accedunt ad gloriae cumulum ornamenta virtutum. Ait enim: Fulgebunt justi tamquam scintillae in arundineto discurrentes, judicabunt nationes, et dominabuntur populis (Sap. III, 7) .
 
 
-[0793B] {#pl.4.0793b}
+[793B] {#pl.4.793b}
 38 XII. Magna est enim, fratres charissimi, claritas vitam salutis aeternae honestate passionis ornare, magna sublimitas ante ora Domini aspectumque Christi potestatis humanae tormenta contemnere nec horrere. Sic Daniel minas regis et leonum frementium rabiem per constantiam fidei 39 suae vicit, dum adorandum nullum alium esse quam Deum credidit. Sic in camino pueris constitutis in se arsit incendium, dum ignes justi tolerant quos 40 de gehenna Domino credendo metuebant. Unde et retulere condigna, non in posterum tracti, non salutis aeternae praemio reservati. Fidem illorum Deus vidit, ut quod sibi post exitum promiserant videre mererentur in corpore. Nec enim poterit aestimari quanta in praesenti tribulatione sit merces 41 , si saevitia fugit, si cessit flamma 42 . Erat enim una mens omnibus, quam nec violentia frangeret, nec ira subverteret, nec a devotionis obsequio timor mortis inhiberet. Unde per gratiam Domini factum est ut sic in illis rex potius videretur punitus esse, dum evadunt quos se crediderat occidere.
 
 
-[0794A] {#pl.4.0794a}
+[794A] {#pl.4.794a}
 43 XIII. Nunc jam ad 347 eam rem, fratres charissimi, veniam ex qua ostendere satis possim quanta martyrii virtus habeatur; quae tametsi omnibus est nota proque ingenitae claritatis insignibus expetenda, tamen plus addidit necessitas temporis desiderio voluntatis 44 . Etenim est in muneribus magnis 45 , si eo tempore quis coronetur quo coronatum se putat, si forte moriatur. Igitur, cum sit sublime excelsumque martyrium, nunc magis est necessarium quando mundus ipse subvertitur, partimque orbe concusso natura deficiens ultimi exitus momenta testatur. Nam et cum coelo imber incumbit, pluviam tristem aer praetendit 46 , et quoties atra tempestas horrenti imminet pelago, per inter aperta nubium nocte coruscantium fulmina relucescunt; sed et cum mare magnis fluctibus volvitur, paulatim unda se tollit, paulatimque aequor albescit, donec cernas ita postmodum ruere ut in illis 47 quibus retunditur saxis spumam altius jaciat quam undam tumidum pelagus expuebat. Legis scriptum esse usque quadrantem 48 nos ultimum reddere. Sed 49 solis haec pars est ablata martyribus. Etenim qui salutis aeternae cupiditatibus freti vitae hujusce desideria vicerunt, hos expertes doloris universi Domini praecepta fecerunt 50 . Igitur hinc primum, charissimi fratres, poterimus exponere quanta martyrii virtus possit implere.
 
 
-[0794B] {#pl.4.0794b}
+[794B] {#pl.4.794b}
 51 XIV. Atque, ut transeam cuncta, meminisse debemus quanta sit gloria ad Christum immaculatum venire, consortem passionis existere, perpetuaque cum Domino aeternitate regnare, carere exitiis imminentibus saeculi, nec inter cruentam morborum populantium stragem communi cum caeteris sorte misceri. Atque, ut sileam de corona, si tibi in his naturae lubricis malis posito vitae promitteretur excessus, nonne omni mente gauderes? Si, inquam 52 , te in hujus mundi turbinibus fluctuantem vicina arcesseret requies, nonne mortem pro remedio computares? Positus inter arma carnificum ac tela probantium quaestionum, stans sublimis ac fortis, considerans quanta sit poena negare eo tempore quo frui saeculo nequeas, cujus causa negares: quoniam quidem gravia tormenta ac puniendi noxias artes in perniciem nostram Dominus sciebat armari, quo fortes ad omnem tolerantiam faceret. Fili, inquit, accedens ad servitutem Dei, sta in justitia et timore, et praepara animam tuam ad tentationem (Eccli. II, 1) . Sed et beatissimus Paulus apostolus exclamavit et dixit 53 : Mihi vivere Christus est et mori lucrum (Philip. I, 21) .
 
 
-[0795A] {#pl.4.0795a}
+[795A] {#pl.4.795a}
 54 XV. Quamobrem, charissimi fratres, fide firma, devotione robusta, contra minas 55 saeculi atroces et asperos insequentium fremitus adversa virtute resistendum est nec timendum, quorum spes aeternitatis et vita coelestis est, quorumque ardor in cupidinem lucis accenditur, et salus de promissa immortalitate laetatur. Hoc vero quod catenis arctantibus manus strictae et circumacti graves cervicibus nexus solido deprimunt pondere, vel quod equuleo corpus extensum cadentes stridet ad laminas, non expetendi sanguinis sed tentationis est causa. Nam et ipsam martyrii dignitatem 56 quemadmodum possemus agnoscere, nisi illam etiam cum damno corporis nostri cogeremur optare? Sensi equidem, nec me veritas fallit, cum saevae 57 incumbentium manus membra divellerent, artusque laniatos tortor saeviens exararet, nec tamen vinceret, circumstantium verbis 58 , magnum istud est, profecto nescio quod 59 , non doloribus subigi, non poenis angentibus frangi. Sed erant aliae dicentium voces; et puto liberos habet. Nam est illi socia in penatibus conjux: et tamen nec vinculo pignorum cedit, nec obsequio pietatis abductus a proposito suo deficit. Noscenda res est et virtus penitus scrutanda visceribus. Nec enim levis est 348 ista quaecumque confessio propter quam homo patitur, et mori posse.
 
 
-[0795C] {#pl.4.0795c}
+[795C] {#pl.4.795c}
 XVI. Etenim, charissimi fratres, virtus est tanta martyrii, ut per illam 60 credere etiam ille cogatur qui te voluit occidere. Scriptum est et legimus: In dolore sustine, et in humilitate tua habe patientiam, quoniam per ignem probatur aurum et argentum (Eccli. II, 4) . Quoniam ergo nos terrenis tentationibus probat Dominus, et his saeculi malis scrutator Christus expendit, gratulandum nobis est atque laetandum quod non illis nos perennibus reservet exitiis, sed gaudeat ab omni contagione purgatos. Caeterum ab his quos haereditatis participes adsciscit 61 et in regna coelorum libenter assumit, quid utique aliud quam integritatis ambitum quaerit? Sua ipse dixit universa, et quae jacentibus se explicant campis, et quae in obliquos se erigunt colles, sed et quod coeli magnitudo circumvenit, et quod pelago circumfluente lubricum aequor includit. Quod si illi adjacent omnia, nec a nobis exposcit nisi facta sincera, auro, ut ipse dixit, similes esse debemus. Aurum quippe cum relucentibus terris tremulo videris splendere sub lumine 62 et in liquidum flammis torrentibus resolvi, nam et artificis gratia fere sic est, caminis quoties anhelantibus aestuans ignis evomitur, aditu terrae canali angusto dives 63 flamma elicitur; et refluentibus glebis arena retinetur. Unde necesse est universa sufferre, quo possimus omni scelere carere, sicut per Prophetam suum dixit: Et si corum hominibus tormenta passi sunt, tamen spes illorum immortalitate plena est, et vexati in paucis, in multis bene disponentur, quoniam Deus tentavit illos, et invenit illos dignos se 64 , et quasi holocausti hostiam accepit illos (Sap. III, 4) .
 
 
-[0796B] {#pl.4.0796b}
+[796B] {#pl.4.796b}
 65 XVII. Quod si te dignitas ambitiosa deterret, et congesta in thesauris pecuniae magnitudo admonet, quae semper propositum 66 bonae mentis avertit, et devotam Domino suo animam furiali agit horrore, quaeso, repetas verba coelestia. Nam et ipsa vox dicentis est Christi: Qui perdiderit animam suam pro nomine meo, recipiet in hoc saeculo centuplum, et in futuro vitam aeternam possidebit (Matth. X, 39) , qua utique nihil majus, nihil utilius computare debemus. Nam, licet pretiosarum vestium more purpura in imagines currat, et lentescentibus filis aurum erret ad speciem, nec de effossis gravia quibus incumbis desint metalla thesauris, vacua tamen, nisi fallor, ista atque inania computabuntur, si adjacentibus 67 tibi cunctis, sola salus deesse videatur, sicut Spiritus sanctus loquitur nihil nos in vicem animae nostrae posse dare. Ait enim: Si totum orbem lucrifeceris, et animam tuam perdideris, quid proderit tibi. aut quam homo commutationem dabit 68 pro anima sua? (Matth. XVI, 26) . Vacua sunt enim universa quae cernimus, et quae infirmis radicibus posita soliditatis suae vim nequeant sustinere. Nam quod de saeculo capitur, vetustate temporis frustratur. Unde, ne quid esset dulce vel charum quod salutis aeternae praeferri cupiditatibus possit, Dominicis amputata praeceptis, jure proprio ac lege privata sunt, ne in tormentis scilicet 69 patrem positum filius frangeret, neve obstrictum durati roboris pectus in aliam voluntatem affectus mutaret. Solam veritatem salutemque solam inter magnos complectendam esse cruciatus suo Christus jure constituit, in quo conjux et liberi et nepotes, in quo omnis viscerum soboles felici usurpanda victoria est.
 
 
-[0797A] {#pl.4.0797a}
+[797A] {#pl.4.797a}
 XVIII. Nam et Abraham sic Deo placuit; qui tentatus a Deo, et filio suo non pepercit; pro quo ignosci forsitan posset, si illum dubitasset occidere. Armavit manus religiosa devotio, et omnes pietatis affectus Domini jubentis imperio 70 pietas paterna neglexit. Nec horruit quod nati funderet sanguinem, nec intremuit ad vocem, et adhuc 349 pro eo Christus non fuerat occisus. Quid enim charius eo qui, ne quid invitus hodie sustineres, prius passus est quod doceret? Quid eo dulcius qui, cum ipse sit Deus noster et Dominus, tamen patientem pro se hominem regni coelestis efficit cohaeredem? O grande nescio quid, sive quia illud conscientiae ratio vix sustinet capere, quamvis magna semper miretur ad munera, sive quia tam larga est majestas Dei, ut insperantibus cunctis etiam ea offerat quae nobis contemplatione factorum nefas fuerat optare. Etenim, si tantum salus daretur aeterna, pro ipsa perpetuitate vivendi haberemus in gratia 71 . At nunc, cum coelum et judicandi de caeteris facultatem perenni saeculo largiatur, quid est in quo non se parem his omnibus possit humana mediocritas experiri? Si injuriis ageris, prior actus est ille. Si contumeliis premeris, Dei munus imitaris. Unde et parum est quicquid pertuleris pro eo, qui nihil amplius potes facere, nisi quod in hoc salus universa consistit, quia martyrio totum ille promisit. Denique Apostolus, cui cordi fuere semper universa, cum instar munerum promissorum penitus miraretur, Aestimo, inquit, non esse condignas passiones hujus temporis ad superventuram claritatem quae revelabitur 72 in nobis (Rom. VIII, 18) . Etenim secum ipse volvebat quantae mercedis existeret ut ei cui sufficeret morte carere non tantum salutis daretur praemium, sed et conscendere coelum, coelum quod nec fugata lux cogit in noctem, nec alternis vicibus dies aperit in lucem, sed aeris liquidi serena temperies per sudum igneo fulgore rutilantem puram explicat claritatem.
 
 
-[0798A] {#pl.4.0798a}
+[798A] {#pl.4.798a}
 XIX. Jam superest, charissimi fratres, ut debeamus ostendere cui rei martyrium prosit, atque, ut illud profecto doceamus quod nos ad hunc gloriae titulum metus excitet futurorum. Etenim quibus magna promissa sunt, magis magna sunt quae metuenda illis esse videantur. Nam nec se in arma miles accendit priusquam inimica hostes tela commoverint: nec navem aliquis statione subducit nisi animum pelagi pavor strinxerit: sed et intentans suis opibus scrutator agricola non ante felici terram suscitat vomere quam in pulverem imbre concepto putris gleba solvatur. Ita est omnis naturalis hic usus, nescire quid prosit nisi agnoveris quod occidit. Unde et datur sanctis omnibus praemium, dum infliguntur injustis tormenta factorum. Igitur quae suis promiserit Dominus nemini qui nesciat dubium, sed nec dubium quantos minetur ignes suppliciorum. Et, quoniam ita se attulit sermo ut de utrisque habeatur ratio, paucis, ut de utrisque dixi, breviter exponam.
 
 
-[0798B] {#pl.4.0798b}
+[798B] {#pl.4.798b}
 73 XX. Saeviens locus, cui gehenna nomen est, magno plangentium murmure et gemitu 74 et eructantibus flammis per horrendam spissae noctis caliginem saeva semper incendia camini fumantis expirat, globus ignium arctatus obstruitur et in varios poenae exitus relaxatur. Tunc saeviendi plurima genera, dum in se ipse convolvit 75 quicquid ardoris emissi edax flamma cruciarit. Hos quibus recusata vox Domini et imperia fuere contempta disparibus coercet exitiis; proque merito salutis exactae vires suas suggerit, dum pars sceleri 76 discrimen imponit. Et alios quidem moles intolerabilis curvat, alios per abruptum clivosi tramitis collem vis saeva praecipitat, et catenarum stridentium nexum 77 grave pondus inclinat. Sunt et quos agens strictim rota 78 et indefessa vertigo, et quos tenaci inter se densitate constrictos adhaerens corpori corpus includit, ut et absumat incendium, et gravet ferrum, et se cruciet turba multorum.
 
 
-[0799A] {#pl.4.0799a}
+[799A] {#pl.4.799a}
 XXI. Quibus autem inquisitus semper fuit Deus aut notus, numquam excidit Christi locus; ubi jacet gratia, ubi virentibus campis terra luxurians alumno350 se induit gramine, et redolente pascitur flore; ubi altum nemora tolluntur in verticem, et ubi densior arborem coma vestit quicquid curvantibus ramis scena dejiciens inumbrarit. Omnia illic non frigoris, nec ardoris, nec ut in autumno arva requiescant, aut iterum vere novo tellus foecunda parturiat. Unius cuncta sunt temporis, unius poma feruntur aestatis; quippe cum nec mensibus suis tunc luna deserviat, nec per horarum sol momenta decurrat, aut in noctem lux fugata concedat. Habet populos quies laeta, sedes tenet placida, ubi fons scaturiens medius sinu alvei prorumpentis emergit, et rauco per intervalla circuitu sinuosis flexibus labitur, ut in ora nascentium sibi fluminum dividatur. Hinc ergo magna laus martyrum, hinc nobilis corona victorum, quibus majora his repromissa sunt, quibus auctiora sunt praemia. Quod vero vel feris corpus objicitur, vel imminens gladius non timetur, dignationis ostenditur ratio, manifestatur electio. Etenim incongruens fuerat ut quem aequum tanti muneris judicasset, inter terrena vitia sordesque retineret.
 
 
-[0799B] {#pl.4.0799b}
+[799B] {#pl.4.799b}
 79 XXII. Merito enim nihil vobis, o boni martyres, denegatum, quos spes aeternitatis alit et lucis, quorumque devotio universa et mens coelesti dedita cernitur servituti. Merito, inquam, merito nihil vobis velle non licitum, quorum animo despectus hic mundus et alienata saeculi facies velut confusa tenebrarum inhorruit caecitas, cui est semper hic mundus loco carceris, tecta pro claustris, in vita semper habita commeatus. Sic quippe triumphante victoria de his malis rapitur quem non pompatico gressu vana subjecit ambitio, aut popularis extulit magnitudo, sed quem coelesti cupiditate flagrantem suo Christus addidit regno.
 
 
-[0799C] {#pl.4.0799c}
+[799C] {#pl.4.799c}
 XXIII. Nihil itaque tam magnum atque venerandum quam quod liberat a morte et facit vivere et dat perpetuo regnare. Sanctis Dei hoc aptum, miseris necessarium, omnibus gratum, quo laetantur boni, relevantur abjecti, coronantur electi. Etenim Deus omnium cultor velut quoddam martyrio 80 remedium vitae dedit quando aliis illud pro merito eorum tribuit, aliis pro misericordia sua tradidit. Vidimus quippe ad hunc nominis 81 titulum fide nobiles venisse plerosque ut devotionis obsequium mors honestaret. Sed et alios frequenter aspeximus interritos stetisse, ut admissa peccata redimentes, cruore suo loti haberentur in sanguine, et reviviscerent interempti qui viventes computabantur occisi. Mors quippe integriorem facit vitam, mors amissam invenit gloriam. Nam hoc spes jam amissa percipitur, hoc salus cuncta reparatur. Sic cum arentibus campis 82 sementa defecerint, et herbis terra morientibus aestuarit, supinis e collibus fluvium juvit elicere et scaturientibus rivis arva sitientia temperare, quo se in uberes culmos victa agri jejunitas funderet, et pluviali imbre mentito seges densior inhorreret.
 
 
-[0800A] {#pl.4.0800a}
+[800A] {#pl.4.800a}
 XXIV. Quid igitur, fratres charissimi, potissimum referam, quidve dicam? Sic in unum convenientibus titulis dignitatis, turbatur animus, deducitur sensus, et in ipso conatu nitentis eloquii impar sermo vanescit. Quid enim est dici quod satis esse possit, cum si vim aeternae salutis expresseris, occurrat ambitio, si ambitum dixeris, praeveniat magnitudo? Res simulque congruunt simulque concurrunt; nec est quod dignum proferendum esse videatur. Ita impetus orationis audentis velut implicitos irretitosque obviam ex adverso martyrii exempla tenuerunt. Quae vox, quae latera, quae vires instar muneris tanti capiant sustinere? Confessione vocis unius adversa succumbunt, laeta proveniunt, patent regna, parantur imperia, devincitur poena, mors subjicitur, vita profertur, et 351 infestantis inimici repugnantia arma solvuntur 83 . Si delictum est, occidit; si crimen, absistit. Unde, quaeso vos, vestris hoc mentibus ponderate, tantumque de nostra oratione percipite quantum sciatis vos posse sentire.
 
 
-[0800B] {#pl.4.0800b}
+[800B] {#pl.4.800b}
 XXV. Veniat ante oculos vestros qui dies ille sit cum spectante populo, atque intuentibus cunctis, contra terrenas cruces et minas saeculi inconcussa devotio reluctetur, quam suspensi animi mentesque sollicitae de ancipiti trepidatione, gratulantium formidinis pavidae quatiantur horrore, quae illic anxietas quae exoptatio precum, quae vota memorentur, cum adhuc nutante victoria, atque in incertos exitus casu victrix capiti corona dependeat, cumque illa pestilens ac furibunda confessio accendatur ira, inflammetur insania, omni denique pectoris rabie ac minis frendentibus torreatur. Etenim quantum hoc sit quis ignorat, ut non doloribus vulnerum, non ictibus quaestionum, velut despecta nostra fragilitas et humanae virtutis inopinata cedat audacia, stare hominem nec moveri, torqueri nec tamen vinci, sed poena ipsa potius qua cruciatur armari.
 
 
-[0800D] {#pl.4.0800d}
+[800D] {#pl.4.800d}
 XXVI. Considerate quid sit, charissimi fratres, omnem martyrii firmitatem sensibus vestris animisque proponite. Ecce enim in passione cujuslibet vocati gaudent jampridem acciti e saeculo martyres, gaudent bonorum omnium nuntii, gaudent pariter electi. Ibi laetatur milite suo Dominus, laetatur teste nominis sui Christus. Parum est quod dico, fratres charissimi, parum est. Ita magna mihi ratio in hoc genere dicendi ac moles admiranda suscepta est; sed arbitrii, quaeso vos, gravitas ab intentione propria non desit, sciens tantum de martyrio posse dici quantum potuerit aestimari. Unde et haec sola exequendae laudis fuit causa, non quo parem me gloriae ejus atque idoneum judicarem, sed quod tantam, in illo cernerem esse virtutem, ut, etsi parum de eo dicerem, plurimum me dixisse profiterer. Nam praeferatur licet bono fidei custodia justitia, melioremque se inter omnium laudes virginitas immaculata cognoscat, cedat tamen necesse est sanguini 84 summittaturque cruori. Illi elegerunt bonum, hi imitati sunt Christum.
 
 
-[0801A] {#pl.4.0801a}
+[801A] {#pl.4.801a}
 XXVII. Nunc vero, charissimi fratres, ne quis me arbitretur omnem salutem non alio statu quam in martyrio collocasse, hoc primo profecto respiciat, neque me tantum esse qui loqui videor, neque ita se habere ordinem rerum, ut immortalitatis spes repromissa unius partis latere nitatur. Sed, quoniam ita Dominus suo ore testatus est, esse habitacula penes patrem multa, nihil majus credidi ea gloria qua probantur hi homines qui saeculari indigni sunt vita 85 . Igitur, charissimi fratres, aemula religione certantes, velut incentivo quodam mercedis agitati 86 , omnem virium copiam tolerantiamque subeamus. Non enim movere nos debent caduca, quae semper in eversionem suam, non modo lege proposita, sed etiam ipso fine temporis urgentur. Exclamat Joannes et dicit: Jam securis ad radicem arboris posita est (Joan. XII, 35) , monstrans scilicet et ostendens ultimam esse rerum omnium senectutem. Sed et ipse Dominus: Ambulate, inquit, dum lucem habetis, ne vos tenebrae comprehendant (Matth. III, 10) . Quod si illo tempore ambulandum nobis esse praedixit, utique ut nos magis 87 ambularemus ostendit.
 
 
-[0801C] {#pl.4.0801c}
+[801C] {#pl.4.801c}
 XXVIII. Atque ut ad laudem martyrii redeam, vox est beatissimi Pauli dicentis: Nescitis quoniam qui in agone currunt, multi certant, unus autem accipit palmam? Vos autem sic currite ut omnes comprehendatis (I Cor. IX, 24) . Sed et alibi, quod ad martyrium possit hortari, cohaeredes nos Christi vocavit. Quin etiam, ne quid omitteret, Si cum Christo, inquit, commortui estis, quid tamquam viventes in hoc saeculo decernitis (Coloss. II, 20) ? Etenim, 352 charissimi fratres, qui resurrectionis praemia sustinemus, qui judicii diem quaerimus, qui denique regnaturos nos esse cum Christo confidimus, saeculo mortui esse debemus. Nam nec poteris optare martyrium, nisi ante oderis saeculum, nec pervenire ad Dei praemium, nisi amaveris Christum. Qui autem amat Christum, non amat saeculum. Christus enim abjectus est saeculo, sicut et saeculum Christo, ut scriptum est: Mundus mihi crucifixus est, et ego mundo (Gal. VI, 14) . Nemini amabilis fuit mundus quem non ante damnaverit Dominus, nec salute potuit frui aeterna qui mundi gloriatus est vita. Vox est ista Christi dicentis: Qui in hoc saeculo amaverit animam suam, in futuro perdet illam; qui autem in hoc saeculo oderit illam, in futuro inveniet eam (Matth. X, 39) . Sed et apostolus Paulus: Imitatores, inquit, mei estote, sicut et ego Christi (I Cor. VI, 1) . Et alibi 88 ipse: Volo vos omnes, ait, si fieri potest, imitatores meos esse (I Cor. VII, 7) .
 
 
-[0802A] {#pl.4.0802a}
+[802A] {#pl.4.802a}
 XXIX. Dixit hoc ille qui passus est et qui ad hoc passus est ut imitaretur Dominum, utique et nos ad hoc voluit pati ut per ipsum imitaremur Christum. Si justus es et Deo credis, quid pro eo sanguinem fundere metuis quem pro te toties passum esse cognoscis? In Esaia sectus, in Abel occisus, in Isaac immolatus, in Joseph venundatus, in homine crucifixus est. Et, de caeteris quidem taceo, quae nec oratio potest dicere nec animus sustinere. Vincitur conscientia humilitatis exemplo; et quanta considerat quae dum pateretur acciderint, miratur passum propter quem cuncta trepidarint. Dies fugit in noctem, in tenebras lux cuncta concessit, atque inclinato per alternas vices pondere, omnis terra commota dissiluit, turbati manes, monumenta nudata sunt, et sepulchris in hiatum dehiscentibus terrae, reddita luci corpora restiterunt 89 , fluxu sanguinis mundus intremuit, scissa quae foribus dependebant vela, templum omne mugiit. Unde magnum est imitari eum qui moriendo 90 arguit saeculum. Igitur, cum ad exemplum Dominicae passionis atque ad omne testimonium Christi animam tuam ponas nec fundere sanguinem metuas, martyrio totum necesse est cedat. Martyrii inaestimabilis gloria, infinita mensura, immaculata victoria, inaestimabilis titulus, triumphus immensus; quippe qui et propria confitentis laude 91 praefertur, velut socio Christi cruore decoratur.
 
 
-[0802C] {#pl.4.0802c}
+[802C] {#pl.4.802c}
 XXX. Itaque, charissimi fratres, licet sit hoc totum Dominicae promissionis et muneris, licetque tribuatur ex alto, nec capiatur nisi ejus imperio, sed nec aut mente concipi aut exprimi verbis aut oratione percurri aut quibuslibet eloquentiae viribus possit impleri, tamen erit hoc benevolentiae vestrae, erit charitatis et amoris, si volueritis nostri memores esse cum in vobis Dominus martyrium coeperit honorare. Vos intra se sanctum illud altare, vos intra se magna illa venerandi nominis sedes, veluti sinu quodam gremii amplectentis includit, vos imperia perennis temporis sustinent, et illud quo regnaturi semper estis semperque victuri. O beati et quibus vere dimissa sunt peccata; si tamen qui Christi compares estis, aliquando peccastis. O beati quos a primordio mundi Domini sanguis infecit, et quos merito splendor iste nivei amictus induerit, et candor stolae ambientis ornarit. Videor denique ipse mihi jam cernere proque arbitrio mentis humanae ante oculos et aspectum divinum illud mihi et insigne concurrit, videor, inquam, mihi jam cernere ut ille vere nobilis numerus Christi sui gloriam interque comitetur. Ibit ante ora ejus felix caterva victorum 92 , et se densantibus turmis, velut solis exortu totum illuminatum agmen inferet potestatem, Et utinam perabjecto mihi istud videre contingat! Sed hoc Dominus poterit efficere quod vobis petentibus creditur non negare.
 
 
-[0804A] {#pl.4.0804a}
+[804A] {#pl.4.804a}
 His D. Cypriani operibus dubiis in editione Baluziana subjectus cujusdam anonymi de Rebaptismate libellus, quem opportuniori loco in tomo praecedenti inseruimus.
 
 
-[0787C] {#pl.4.0787c}
+[787C] {#pl.4.787c}
 DE LAUDE MARTYRII.--Hic liber editus fuit ab Erasmo ex codice Gemblacensi admodum mendoso. Ait autem Erasmus in annotationibus suis neminem fore tam obesae naris quin illico sensurus sit stylum hujus operis longe lateque discrepare a dictione Cypriani. Contra, Baronius censet esse Cypriani, et opinionem Erasmi de diversitate styli convellit argumento suscepto ex libro IV sancti Augustini de Doctrina Christiana, ex quo collegit Cyprianum non semper servare idem dicendi genus, nempe interdum sublime sectari et verborum exuberantia copiosum esse, aliquando vero humili atque submisso dicendi genere. Quod verum est. Bellarminus quoque existimat esse Cypriani. Aliqui colligunt hoc opus non esse Cypriani, quod directus sit ad Moysem et Maximum, et quod constet Moysem mortuum esse ante electionem papae Cornelii, adeoque ante luem et pestem quae universum orbem depasta est anno 252, cujus occasione Cyprianus scripsit librum de Mortalitate. Verum ista argumentatio nullius est momenti. Habemus enim plurimos codices optimos et vetustissimos in quibus nulla mentio Moysis et Maximi, et in titulo libri scriptum est simpliciter: Incipit de Laude Martyrii, vel aliquid simile. Moysis ergo et Maximi nomina adjecta sunt ab aliquo studioso, qui intelligens ex verbis istius libri opus esse directum ad confessores, sibi persuasit eos non esse alios quam Moysem et Maximum et caeteros confessores ad quos Epistolae XV et XXIV sunt directae. Adde in favorem hujus operis, illud ubique in omnibus codicibus antiquis reperiri constanter inter ea opera sancti Cypriani, quae nullam habent difficultatem quin sint Cypriani. Ejus praeterea varia loca descripsit Florus, diaconus ecclesiae Lugdunensis, in excerptis suis ex operibus sancti Cypriani, in quibus nulla loca refert quae non sint vere Cypriani. Nam quod ad stylum spectat, possum ego eodem argumentandi genere uti quo usus est vir doctissimus Jacobus Billius, ut assereret Gregorio Thaumaturgo Metaphrasim in Ecclesiastem, quamquam reclamante stylo, quia inter germana ipsius opera reperiebatur in codice reginae litteris capitalibus scripto ac Gregorii antiquitatem propemodum aequante, id quod magni apud se momenti esse ait. Ita quoque ego dicere possum de libro de Laude Martyrii, qui exstat in codice Seguieriano scripto litteris majusculis ante mille annos. Habui autem sexdecim vetera illius exemplaria ad quae illum emendavi. Non afferam autem varias illorum lectiones: quasdam tantum annotabo quae mihi videntur esse alicujus momenti. Illud autem in primis monebo, nescire me quo fato evenerit ut magna pars istius operis omissa sit in codice Thuano et in Metensi sancti Arnulphi, in quibus post illa verba in pagina 343, oneratur facultas, multa desunt omissa a librariis usque ad haec in pagina 343, summa nimirum. Rursum eodem errore in pagina 350, post coronantur electi, caetera desunt omissa similiter a librariis, et illic, ut id quoque dicam, legitur in codicibus illis curantur pro coronantur.
 
 
-[0788D] {#pl.4.0788d}
+[788D] {#pl.4.788d}
 I.-- Animum. Codex S. Arnulphi et Thuanus habent animi mei deliberatione. Sic etiam codex S. Dionysii Rem. nisi quod librario excedit vox mei. Nicolaus Faber ita etiam emendavit in libro suo impresso, in quo annotavit varias lectiones ex codicibus mss.
 In eloquendo facultas. Ita editio Manutii. Nam antea legebatur fides, quam lectionem habent etiam quidam libri veteres.
 
 
-[0789D] {#pl.4.0789d}
+[789D] {#pl.4.789d}
 Oratione munita. Ita veteres editiones et plures libri veteres. Remensis habet orationem muniat ac vage. Ipsa animi mei deliberatione confringi: nam Lam. Ebor. NC. 1. Confringam Thu. Quamobrem etsi potentia Lam. Ebor. NC. 1. Tantae laudis exprimat Lam. Lin. Eloquendo fides Lam. Ebor. NC. 1. Lin. Ratione munita Lam. Ebor. NC. 1. Large Oxon. Vage fundat Lam. Lin. Ebor. NC. 1. Corroborandos Lam. Ebor. NC. 1.
 II.--606 Formido. Non quae terreat, sed quae proficiscitur ex reverentia qua prosequimur eos quos veremur et honoramus, ut dixi ad librum I Testimoniorum cap. 21, p. 281, in voce formidolosi.
 Vitae et fidei. Quidam libri veteres non habent vitae, etc. Fortitudo Lam. Honorem Lam. Ebor. NC. 1. Lin.
 III.-- Relegatis. Quidam libri veteres habent debellatis, alii revelatis. Relevatis Lam. Ebor. NC. 1. Sic Oxon. Lam. Ebor. NC. 1. et Imp.
 
 
-[0790D] {#pl.4.0790d}
+[790D] {#pl.4.790d}
 IV.-- Redampliatur. Id est augetur.
 Circumstrepentis populi. Vide supra p. 455.
 Immobilis virtus. Vox virtus, quae non est necessaria, deest in quibusdam libris veteribus. Et pronum est existimare vocem immobilis referri ad molem.
@@ -180,41 +179,41 @@ Victum aequor. Quidam libri ictum, unus meus ipsum. Quid sit hoc Lam. Ebor. NC. 
 V.-- Inanium. Quinque libri veteres alienat animi. Sic Lam. Ebor. NC. 1. Salvem Oxon.
 
 
-[0791D] {#pl.4.0791d}
+[791D] {#pl.4.791d}
 VI.-- Teterrimam labem. Codex sancti Arnulphi et Thuanus, deterrimam. Nicolaus Faber posuit in suo libro deterrima, quo etiam modo scriptum est in codice sancti Dionysii Remensis. Exitium Lam. Ebor. NC. 1. Opprimi Lam. Ebor. NC. 1. Supprimi Oxon.
 VII.-- Messes coguntur. Quatuor libri veteres, coquuntur. Et sanguis suus esse Lam. Ebor. NC. 1. Quos sanguis suus martyres esse Oxon. Latentibus stipulis Lam. Ebor. NC. 1. Coquuntur aestate Oxon. ex codd. Lam. Ebor. NC. 1. Arista floreat Lam. Ebor. NC. 1.
 VIII.-- Instrumenta. Codex sancti Arnulphi, stramenta. Vide supra p. 464. Reserare Lam. Ebor. NC. 1. Exitus corporis diu tractati Lam. Ebor. Unde possimus Lam. Ebor. Lin. Ut possimus Oxon.
 IX.-- Novos exitus. Duo libri veteres et editio Morellii, exitus diversos factis et saevientibus.
 
 
-[0792D] {#pl.4.0792d}
+[792D] {#pl.4.792d}
 Lues coepit. In quibusdam libris veteribus scriptum est coeperit. Respicit autem auctor ad luem et pestem quae tunc depasta est orbem, cujus occasione Cyprianus scripsit librum de Mortalitate.
 Stantium. Codex sancti Arnulphi et Thuanus statu.
 Inter omnia gloriae. Codex sancti Arnulphi, inter omnia gloriarum. Sic etiam Thuanus, nisi quod habet omnium. Diu fefellerint Lin.
 
 
-[0793D] {#pl.4.0793d}
+[793D] {#pl.4.793d}
 XI.-- Dominicae passionis. Iidem codices promissionis. Noceat Lam. Ebor. NC. 1.
 XII.-- Occidere. Iidem codices et quidam alii occidisse. Per substantiam fidei Lam. Ebor. Lin. NC. 1. Quos Lam. Ebor. Lin. NC. 1. Praesenti tribulatione Lam. Ebor. NC. 1. In praesenti tributa sit merces Oxon. Consedit Lam Ebor. NC. 1. Si saevitia fuit, cessit; si flamma constitit Oxon.
 XIII.-- Nunc magis. Codices sancti Arnulphi et Thuanus, nonne magis.
 
 
-[0794D] {#pl.4.0794d}
+[794D] {#pl.4.794d}
 Domini praecepta. Tres libri veteres, promissa.
 Exponere. Codex sancti Arnulphi, expendere. Desiderio voluntatis Lam. Ebor. NC. 1. Voluptatis Oxon. Est muneris magni Lam. Ebor. NC. 1. Pluvias aer tristis ostendit Oxon. Praetendit Lam. Ebor. Lin. NC. 1. Illisis Oxon. ex codd. Lam. Ebor. NC. 1. Imp. In illis. Usque ad novissimum quadrantem Lam. Ebor. NC. 1. Sed est solis Lam. Ebor. NC. 1. Promissa fecerunt Lam. Ebor. NC. 1. Domini propitiatio coronat Oxon.
 XIV.-- Populantium. Male vapulantium in codice sancti Arnulphi. Si qua Lam. Ebor. Lin. NC. 1. Exclamat et dicit Lam.
 
 
-[0795D] {#pl.4.0795d}
+[795D] {#pl.4.795d}
 XV.-- Socia in penatibus. Editio Erasmi et quidam libri veteres praeferunt societas. Contra omnes Lam. Ebor. NC. 1. Dignationem Lin. Saepe Lam. Ebor. Lin. Verbis dici Lam. Ebor. NC. 1. Nescio quid Lam. Ebor. Lin. NC. 1. Dici profecto, non doloribus Oxon. Illud Lam. Ebor. NC. 1. Adscivit Lam. Ebor. NC. 1. Lumine prodest Lam. Ebor. NC. 1. Dives omnis Lam. Ebor. NC. 1. Sic Lam. Ebor. NC. 1. Sui Oxon.
 XVII.-- Purpuro in imagines. Ista explicare videtur Tertullianus in libro de Pudicitia, ubi agit de vestibus purpura oculandis. Quae saepe propositum Lam. Ebor. NC. 1. Si adjacentibus Lam. Ebor. Lin. NC. 1. Dare potest Lam. Ebor. Patrem positum Lam. Ebor. NC. 1. Imperiis Lam. Ebor. NC. 1. Ingrati Oxon ex codd. Lam. Ebor. NC. 1. Revelatur Oxon. revelabitur Lam. Ebor. NC. 1.
 
 
-[0797D] {#pl.4.0797d}
+[797D] {#pl.4.797d}
 XX.-- Cui gehenna nomen, Gehennae descriptio exstat in libro ad Demetrianum p. 224.
 Eructantibus flammis. Supra, Epist. XV, p. 25: In Domini area constituti, exuri paleas inextinguibili igne conspicitis. Epist. LV, p. 81: Cum in tormentis cruciabundus flammae cremantis ardoribus aduretur. Epist. LVI, p. 94: Persecutores nostri flammae poenalis perpetuo ardore flammare. Ad Demetrianum p. 224: Cremabit addictos ardens semper gehenna et vivacibus flammis vorax poena. Vide Arnobium, lib. II, et Lactantium, lib. VII, cap. 26.
 Et alios quidem. Istic instituit enumerationem tormentorum quibus in tartaro cruciantur damnati; idque facit eo ferme modo quo Gentiles poenas sui tartari exprimebant. Nam et in Epistola XXXI, p. 44, tartarum dixit pro inferno. Erunt fortassis qui ex ea descriptione tartari quam istic instituit auctor istius libri colligent ista non esse Cypriani, quod illa nimis accedere videatur ad opiniones gentilium de tartaro. Ad istam objectionem nihil reponi potest, nisi quod Cyprianus, cum vellet inculcare Christianis horrendas poenas damnatorum, ut etiam ea enumeratione tormentorum eis persuaderet omni ope nitendum esse ut pie viverent et secundum regulas Evangelii, ne in illas poenas inciderent, excurrisse more rhetorum per ea poenarum genera quae gentiles putabant esse apud inferos, quia, ut ait Cicero in libro II de Legibus, multos divini supplicii metus a scelere revocat. Vide Prosperum, lib. III, cap. 12: De Vita contemplativa, et sanctum Gregorium, lib. IX Moralium in Job, cap. 39, sive penultimo. Vide etiam notas nostras ad illum locum libri III Salviani, aeterni ignis tormenta. Murmurat genitu Lam. Ebor. NC. 1. Totum in se ipse convolvit cum Lam. Ebor. NC. 1. Tum in se Oxon. Pamel. Sceleris Pamel. Oxon. Pars sceleri Lam. Ebor. NC. 1. Nexu Lam. Ebor. NC. 1. Rotet indefessa Lam.
 
 
-[0799D] {#pl.4.0799d}
+[799D] {#pl.4.799d}
 XXII.-- Nihil vobis denegatum. Supra, Epist. XV, p. 26: Quid enim petitis de indulgentia Domini quod non impetrare mereamini. Sic Imp. Quoddam in martyrio Oxon. Lam. Ebor. NC. 1. Homines Lam. Ebor. NC. 1. Glebis Lam. Ebor. NC. 1. Resolvuntur. Lam. Ebor. NC. 1. Cedat tamen sanguini Oxon. Necesse est Lam. Ebor. NC. 1. Sic Lam. Ebor. NC. 1. Imp. Indigni sunt. Igitur. Agitatione Lam. Ebor. NC. 1. Sic Imp. Ut nunc Oxon. Lam. Ebor. NC. 1. Sic Lam. Ebor. Lin. NC. 1. Constiterunt Oxon. ex codd. Lam. Ebor. NC. 1 Imp. restituerunt. Sic. Lam. Ebor. NC. 1. Imp. Scissa quae foribus dependebant vela, templum omne mugiit: qui moriendo. Consistentis Lam. Ebor. Lin. NC. 1. Sic Lam. Imp. Virorum.

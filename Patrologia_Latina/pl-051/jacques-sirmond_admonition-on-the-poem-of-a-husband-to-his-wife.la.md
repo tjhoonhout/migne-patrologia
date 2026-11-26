@@ -1,25 +1,24 @@
 ---
-id: pl.051.8351
-sigla: pl.51.admonition-on-the-poem-of-a-husband-to-his-wife
+id: pl.051.8351.la
+work: pl.051.8351
 title: "Admonition on the Poem of a Husband to His Wife"
-work: "Admonition on the Poem of a Husband to His Wife"
 creator: "Jacques Sirmond"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 51"
-columns: "51–0611"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 51"
+columns: "51–611"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/8351.xml)"
 status: current
-anchors: "sigla.reference — {#pl.51.colN}"
+anchors: "migne-column — {#pl.51.colN}"
 ---
 
 # Admonition on the Poem of a Husband to His Wife
 
 **Author**: Jacques Sirmond  
 **Series**: PL 51  
-**Columns**: 51–0611  
-
+**Columns**: 51–611  
 [51] {#pl.51.51}
 Admonitio
 ADMONITIO DE POEMATE CONJUGIS AD UXOREM.
@@ -28,6 +27,6 @@ Hinc etiam prohiberi se testatur idem auctor ne carmen illud Paulino assignet, q
 Quae porro Paulini historiae prorsus non respondere videntur viro docto, rerum temporumque circumstantiae carmine de quo hic agitur descriptae, Prosperi personae congruentius forsan aptarentur: quippe quem sub exitum quarti saeculi et consequentis initium Christianae pietatis studia magis afficere primum potuerunt, suam ut conjugem (si tamen conjugatus vixit aliquando) ad pares ausus tam suavium consiliorum incitamentis stimularit.
 
 
-[0611] {#pl.51.0611}
+[611] {#pl.51.611}
 Ad id etiam facit Bedae in fine libri de Arte metrica testificatio, qui carmen istud Tironi Prospero diserte ascribit. « Metrum Anacreonticum, inquit, quo usus est Prosper Tiro in principio exhortationis ad conjugem, ita dicens: Age jam precor, etc. »
 Sed (si praefato critico doctissimo creditur) nec omnino carent Prosperianis lineamentis haec carmina; et castissimis Prosperi sensibus plena sunt, ejusque veros affectus sincere reddunt, et locutiones non raro eosdem exhibent. Nec tamen ille, quantumvis aveat quaecumque potest cum aliquo fundamento Prospero vindicare Opera, quid certi de tali carmine audet statuere, post quasi cohibitum repressumque circa illud aliorum judicium, animique etiamnum pendere se fatetur: nam etsi hinc paulo comptius et elegantius agnoscatur quam reliqua poetice scripta Prosperi, inde retinet aetatis circumstantia qua elucubrari debuit. Cum enim conversionis initio digestum esse pateat, et minus tunc erat coelestibus assuefactus atque distentus Aquitanus noster, ita magis juvenilis ejus animus arti et concinnitati studens hanc elegantiam affectare potuit, quam maturior sanctiorque factus postea respuerit vel neglexerit. Quibus perpensis, dum meliora ab aliis otiosius rem totam librantibus opperitur, judicio suspensus manet et indeterminatus. Post hanc eruditorum fluctuationem, quid securius nobis et ab omni temeritatis nota magis alienum erit, quam si hoc opus nec inter veros, nec inter spurios suppositosque Prosperi fetus, sed inter dubios exhibeamus.

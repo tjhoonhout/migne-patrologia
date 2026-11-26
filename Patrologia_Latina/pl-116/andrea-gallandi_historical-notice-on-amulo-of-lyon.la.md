@@ -1,17 +1,17 @@
 ---
-id: pl.116.5003
-sigla: pl.116.historical-notice-on-amulo-of-lyon
+id: pl.116.5003.la
+work: pl.116.5003
 title: "Historical notice on Amulo of Lyon"
-work: "Historical notice on Amulo of Lyon"
 creator: "Andrea Gallandi"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 116"
+authority-type: father
+edition: "PL 116"
 columns: "116"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5003.xml)"
 status: current
-anchors: "sigla.reference — {#pl.116.colN}"
+anchors: "migne-column — {#pl.116.colN}"
 ---
 
 # Historical notice on Amulo of Lyon
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.116.colN}"
 **Author**: Andrea Gallandi  
 **Series**: PL 116  
 **Columns**: 116  
-
 [116] {#pl.116.116}
 Notitia historica
 NOTITIA HISTORICA.(Apud. Galland., veterum Petrum Biblioth., tom. XIII.)

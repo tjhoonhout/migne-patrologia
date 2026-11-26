@@ -1,25 +1,24 @@
 ---
-id: pl.033.6912
-sigla: pl.33.chronological-order-of-letters
+id: pl.033.6912.la
+work: pl.033.6912
 title: "Chronological order of letters"
-work: "Chronological order of letters"
 creator: "The Maurist Editors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 33"
-columns: "33–0048"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 33"
+columns: "33–48"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6912.xml)"
 status: current
-anchors: "sigla.reference — {#pl.33.colN}"
+anchors: "migne-column — {#pl.33.colN}"
 ---
 
 # Chronological order of letters
 
 **Author**: The Maurist Editors  
 **Series**: PL 33  
-**Columns**: 33–0048  
-
+**Columns**: 33–48  
 [33] {#pl.33.33}
 Epistolarum ordo chronologicus
 Epistolarum ORDO CHRONOLOGICUS ARGUMENTIS DEMONSTRATUS.
@@ -33,11 +32,11 @@ Ut primum locum in Retractationibus tenent libri contra Academicos, in agro Cass
 Quanquam haec facilis et expedita chronologiae ratio videatur, in ea tamen constituenda necesse est paulum immorari. Nam quoniam ex lib. 3 contra Petil. litt. c. 25, liquet Augustinum non repetiisse Africam, nisi post Maximi tyranni necem, quae exeunte julio vel augusto an. 388 contigit; cumque ex lib. 9 Confess capp. 8, 10, 11, aeque certum sit Monnicam ad Ostia Tiberina, cum Augustinus in Africam post baptismum in Paschali solemnitate Mediolani perceptum remearet, seseque simul navigationi instaurarent, ex hac vita migrasse, anno aetatis ipsius Augustini 33, hinc fit ut viri eruditi in diversas abeant opiniones; velintque alii Possidium, ubi Augustinum annos 76 vixisse scribit, ipsius annos ex Consulum fastis numerare, proque anno primo perbreve illud computare spatium temporis a die 13 novemb. quo in lucem editus est Augustinus, ad diem 1 januarii; tum pro septuagesimo sexto id censere quod a 1 die januarii ad 28 augusti extenditur. Sicque Augustinum natum esse 13 novemb. an. 355, conversum an. 387, baptizatum an. 388, et reipsa vixisse annos non 76, sed 74 supra novem aut decem menses. Dicunt alii Augustinum, tum in lib. 3 contra Academicos, supra laudato loco. tum in cap. 10 lib. 1 Soliloquiorum (quod etiam opus ante suum baptisma perfecit), ubi se 33 annum agere profitetur, non inchoatum currentemve annum, sed transactum prorsus et elapsum intelligere. Sic enim suos annos numerare solitum suspicantur ex lib. 6 Confess. c. 11, in quo se tricenariam aetatem gerere ait, posteaquam c. 6 meminit se landes Imperatoris recitasse, illum ipsum panegyricum esse rati, quem Bantoni consulatum ineunti dixit Kal. jan. an. 385, ex lib. 3 cont. Petil. litt. c. 25, licet verisimilius sit hanc aliam fuisse panegyrim, quam Imperatoris laudes appellat. Horum igitur calculo pertinet Augustini ortus ad an. 354, conversio secessusque ad an. 387: baptisma denique refertur ad an. 388, quo jam Augustinus, aetatis 33 expleto anno, tricesimum quartum decurrebat.
 
 
-[0014] {#pl.33.0014}
+[14] {#pl.33.14}
 Verum hae duae sententiae verba Augustini Possidiique a genuino sensu per vim detorquent, nulla id exigente causa. Quid enim obstat quominus intelligamus Augustino sub matris obitum ad suos navigare paranti moram allatam fuisse aliquo casu? quidve cogit credere ipsum statim ab obitu matris in Africam solvisse, cum id minime dicat? Quin potius in 1 Retractat. libro, capp. 7, 8, 9, recenset opuscula post baptismum a se Romae conscripta, quibus profecto perficiendis sat esse non potuisset tantillum temporis, quo in Urbe ante matris suae mortem resedisset; quandoquidem ab itineris labore, quem Mediolano rediens cum suis toleraverat, nondum recreatus erat, cum ad Ostia Tiberina pervenit: Illic enim, inquit, post longi itineris laborem instaurabamus nos navigationi. Quapropter ejus commoratio Romae non ante, sed post obitum Monnicae reponenda, credendumque est quidpiam ei fuisse impedimento, quominus in Africam tam cito remearet.
 
 
-[0015] {#pl.33.0015}
+[15] {#pl.33.15}
 Nam illius temporis historia prodit Maximum tyrannum hoc ipso anno 387, circiter mensem augustum infesto agmine descendisse in Italiam, et pulso ex ea Valentiniano, Africam pariter occupasse. Fieri ergo potuit ut de his certior factus Augustinus, cum aegritudine matris, cujus obitum in mensem augusto citeriorem referre nihil verat, ad Ostia Tiberina detineretur, mutato subinde consilio, hujus tumultus exitum opperiri Romae statuerit, ubi a civilis belli cladibus tutior quam Thagaste degere poterat. Ad haec si Augustini conversionem referas in annum 387, dicere cogeris eum in secessu prope Mediolanum ruri quievisse, illa ipsa tempestate, qua universa Italia Maximo invadente turbabatur; et ex ea Valentinianus Imperator expellebatur, hoc est in medio belli turbine, qui circa Mediolanum praecipue detonabat, cum in ea urbe Comitatus Imperatoris plerumque resideret: quo tempore censet Baronius ex Ambrosii verbis intelligi posse Mediolanenses cives de fuga cogitasse.
 
 ### II.-- Scripta circa idem tempus.
@@ -55,7 +54,7 @@ Ex eodem agro Cassiciaco dedit epistolam hic quartam ad Nebridium, qua illi sati
 ### V.-- Scripta circa fin. an. 388.
 
 
-[0016] {#pl.33.0016}
+[16] {#pl.33.16}
 V.-- Scripta circa fin. an. 388.
 Quinta est ea quam a Nebridio recepit, cum esset Thagaste in Africa; quo ex Italia rediit post Maximi tyranni necem, quae an. 388, mense julio vel augusto accidit. Miratur Nebridius Augustinum se Thagastensium civium negotiis interpellatum non impatienter ferre, doletque nondum redditam ipsi fuisse, quam tantopere exoptabat, a mundanis curis cessationem. Videtur itaque collocanda isthaec epistola in fine ejusdem anni 388, aut in sequentis anni exordio. Nam Augustinus Thagastem reversus, haudquaquam sustinuit, quin conceptum jam inde a suo baptismate consilium secedendi cum amicis in agros, quos ad Thagastem possidebant, exsequeretur quamprimum liceret. Et reipsa illic in secessu, a se jam alienatis curis saecularibus, transegit ferme triennium, ex Possidio, cap. 3, donec Hipponem data quadam occasione profectus, ibi presbyter ordinaretur, quod anno 391 ineunte contigit. Attamen dici potest ipsum suo etiam in secessu, cum nimium ille et a civibus suis amaretur, et ex aequo cives suos redamaret, suscepisse interdum curam graviorum negotiorum, quae ad ipsum perferebantur.
 
@@ -74,7 +73,7 @@ Epistolam ad Romanianum. quae hic ordine quinta decima est, scriptam ab Augustin
 ### XVI, XVII.-- Scriptae circa an. 390.
 
 
-[0017] {#pl.33.0017}
+[17] {#pl.33.17}
 XVI, XVII.-- Scriptae circa an. 390.
 Septima decima ad Maximum Madaurensem, a quo litteras prius acceperat Augustinus, data videtur ex Thagastensi secessu. Quod colligimus non modo ex eo quod nonnullam Augustino cum ethnico illo consuetudinem fuisse indigitet; fortean quia non procul ab invicem agebant, cum esset Madaura Thagasti finitima: sed praesertim ex eo quod nullum aut episcopatus aut sacerdotii ejus exstet in ea vestigium; quodque idolorum cultus (qui sub initium an. 391, Imperatorum lege prohibitus fuit) adhuc publicus foret, ut hic passim ipse subinnuit. Unde licet inferre scriptam fuisse anno 390.
 
@@ -93,7 +92,7 @@ Effluxerant ab ejus ordinatione dies bene multi, cum epistolam vigesimam secunda
 ### XXIII.-- Scripta circa idem tempus.
 
 
-[0018] {#pl.33.0018}
+[18] {#pl.33.18}
 XXIII.-- Scripta circa idem tempus.
 Vigesima tertia ad Maximinum vel ipsa inscriptione intelligitur scripta ab Augustino, cum adhuc presbyter esset, quo autem anno minime compertum est.
 
@@ -120,7 +119,7 @@ Ad annum eumdem 395 referre visum est eximiam illam Alypio datam epistolam, quae
 ### XXX.-- Scripta an. 395.
 
 
-[0019] {#pl.33.0019}
+[19] {#pl.33.19}
 XXX.-- Scripta an. 395.
 Trigesimam epistolam scripsit Paulinus antequam Augustini rescriptum, quae superius est XXVII epistola, a Romaniano recepisset. Nempe vir ille sanctus incredibili Augustini desiderio ex ipsius lectione incensus, cum nuntium quem ante hiemem in Africam transmiserat, in itinere videret remorari, ac de litteris suis perlatis dubius foret, officium suum diutius suspendere non valuit; sed ad Augustinum secundas litteras dedit Romano et Agili, ut sui in eum animi studium et observantiam, simulque ejus visendi desiderium flagrantissimum restaretur.
 
@@ -135,7 +134,7 @@ Verum de annis 395 et 396, uter illorum Augustini ordinatione insignitus sit, re
 ### XXXII.-- Scripta paulo post superiorem.
 
 
-[0020] {#pl.33.0020}
+[20] {#pl.33.20}
 XXXII.-- Scripta paulo post superiorem.
 Reversis ex Africa Romano et Agili, non continuit sese Paulinus, quin continuo nuntios gratissimos exinde acceptos de sanctis viris, atque in primis de Augustini ad episcopatum provectione, communicaret cum Romaniano, ad quem hanc epistolam trigesimam secundam postera die dedit super ea ipsa re, de qua apud illum, prout sanctum Dei hominem laetari par erat, gratulatur.
 
@@ -162,7 +161,7 @@ Epistola trigesima septima praefigi solet libris Quaestionum ad Simplicianum, qu
 ### XXXVIII.-- Scripta circa medium an. 397.
 
 
-[0021] {#pl.33.0021}
+[21] {#pl.33.21}
 XXXVIII.-- Scripta circa medium an. 397.
 Epistola trigesima octava scripta fuit exacto propemodum mense a morte Megalii Numidiae primatis, ex n. 2. Megalius porro paulo ante obierat, quam concilium Carthagine an. 397, die 28 augusti haberetur. Hoc enim in concilio testatur Aurelius litteras a Crescentiano sibi transmissas fuisse, quibus se ipse Crecentianus Numidiae primatem esse insinuabat. Quapropter hanc epistolam sub medium annum 397 reponimus; quod ejus tempus ex alio itidem capite facile investigatur. Nam cum ad Profuturum perlata sit epistola per Victorem, qui Constantinam perrecturus, de eo praemonuerat Augustinum, ex n. 3 non potest in dubium vocari, quin iste Profuturus ille ipse sit Cirtae seu Constantinae episcopus, qui in cap. 16, lib. de unico Baptismo cont. Petit. circiter an. 400 edito, ante paucissimos annos defunctus, et Fortunati tunc sedem illam occupantis praedecessor dicitur. Nempe Profuturus anno 394 aut 395 ordinatus episcopus, non multo post e vita decessit, uti collatis epistolis XXVIII, n. 1, et LXXI, c. 1, n. 2, cum epistola LXXII, c. 1, n. 1, intelligitur. Et sane ipsum Megalio nonnisi perbreve tempus supervixisse oportet quando ipsius successor Fortunatus prius ordinatus fuit, quam Megalii proximus, ut putant, successor Possidius; quemadmodum ex eo probe colligit Henricus de Noris in lib. 2 hist. Pelag. c. 8, quod in collatione Carthaginensi an. 411, et in epistola Milevitanae synodi an. 416 Fortunatus ante Possidium nominetur. Is enim inter Africanos patres ordo religiose servabatur, qui pro suscepto episcopatu cuique competebat. De quo more constanter retinendo actum est in synodo Milevitana an. 402, die 27 augusti celebrata.
 
@@ -177,7 +176,7 @@ Sub idem tempus secundas etiam ad Hieronymum litteras, epistolam scilicet quadra
 ### XLI.-- Scripta sub initium episcopatus Augustini.
 
 
-[0022] {#pl.33.0022}
+[22] {#pl.33.22}
 XLI.-- Scripta sub initium episcopatus Augustini.
 Ad annos episcopatus Augustini priores referendam ducimus epistolam quadragesimam primam, conscriptam nomine Alypii et Augustini, qui Aurelio Carthaginensi gratulantur ob hanc praecipue causam, quod presbyteris se praesente verbum Dei apud populum tractare jamjam permittat. Aliud enim ferebat consuetudo per Africanas Ecclesias ubique recepta; in quam offendisse vituperabatur Valerius, qui Augustino presbytero potestatem fecisset praedicandi Evangelii praesente ipso episcopo. Sed observat Possidius, c. 5, cum fama sacrarum concionum, quas ad populum Hipponensem habebat Augustinus, longe lateque diffunderetur, consultius visum esse episcopis aliis, Valerii exemplum aemulari. Qua in re Aurelium reliquis praeivisse fas est existimare; et vero satis intelligitur ex hac ipsa epistola; quae proinde in ulteriores annos remittenda non fuit.
 
@@ -191,7 +190,7 @@ Duae subsequuntur Glorio, Eleusio Felicibusque inscriptae, epistolae quas nihil 
 Aequum vero est demonstrare quandonam Augustinus ad istud Fortunii colloquium venerit. Id enim eruditos viros Baronianis annalibus insistentes ad Christi annum 412 referre passim videmus. A quorum opinione revocant nos subjecta rationum momenta. Cum Tibursico Augustinus Cirtam pergeret, ut fert haecce epistola XLIV, n. 1, id iter agebat, non quidem, quod Baronio visum est, occasione synodi (quam Lovaniensium editio Cirtensem, priores vero editiones et antiqui MSS. constanter Zertensem nominant, cum in Retract. libro 2, c. 40, tum in epistola CXLI), sed episcopi ordinandi causa eo vocatus, uti disertis verbis ipse testatur Augustinus in hac epistola XLIV, c. 6, n. 13. Porro sufficiendus erat successor, si non ipsi Fortunato, qui anno 416 Cirtensem Ecclesiam adhuc regebat, inter Milevitanae synodi patres ante Possidium nominatus, certe Profuturo, qui episcopatum anno 394 aut 395 adeptus, brevi post tempore defunctus est. Atqui huic successit ipse Fortunatas cujus ordinatio ultra initium anni 398 remitti vix possit ex dictis supra ad epistolam XXXVIII.
 
 
-[0023] {#pl.33.0023}
+[23] {#pl.33.23}
 Ast etiam aliunde constat huncce Augustini cum Fortunio congressum contigisse ante annum 411, idque intelligere est vel ex ipso Augustini animo a persequendis haereticis adhuc alieno hic c. 4 et 5. Et prorsus patet Donatistas tunc temporis quietos fuisse, totaque epistola eos plena gaudere libertate notat: quod nunquam accidit ab anno 411. Liquet pari er Augustinum, cum ei Fortunius pseudo-Sardicensis seu Philippopolitani concilii epistolam exhibuit c. 2, n. 6, quid hoc esset tunc ignorasse. At illud in libris contra Cresconium ante annum 411 scriptis jam notum habet, et ut Arianorum conventum explodit in lib. 3, c. 34. Est etiam perspicuum ex Augustini verbis, c. 1, n. 1. hunc Fortunium fuisse antiquiorem ipso episcopum, qui tamen episcopus non erat anno 411, cum Januarius Tibursicensis in Numidia episcopus ex parte Donatistarum interfuerit collationi Carthaginensi; adeoque Fortunius post annum 411 in vivis esse non potuit: quem idcirco facilius crediderimus esse illum ipsum, qui decimus numeratur inter trecentos et docem episcopos concilii Bagaiensis a Donatistis anno 394 celebrati. Itaque ex his rationum momentis conficimus colloquium istud ante annos circiter 15 quam retulit Baronius, constituendum esse.
 Neque id silentio transeundum, ubi in eodem colloquio de Ambrosio sermo incidit, in hac epistola, c. 4, n. 7, Augustini verba movere posse, ut sanctus ille antistes in vivis adhuc egisse credatur: atque ubi actum est de persecutione Donatistarum in Maximianistas, nihil omnino dictum reperiri de Praetextato et Feliciano, quos illi tamen receperant sub initium anni 397. Ex quibus forte nonnemo reputaverit haud serius ineunte praedicto anno 397, habitum fuisse illud Tibursicense colloquium. Verum, ut id constet, statuere oportet in primis obiisse Megalium medio circiter anno 395, quandoquidem Profuturus Megalio superstes fuit, atque Augustino ad ordinandum Profuturi successorem proficiscente habitum est cum Fortunio colloquium. Itaque inter Megalium et Crescentianum primas aliquis erit inserendus, aut certe dicendum erit annum prius effluxisse, quam is renuntiaretur, qui Megalio in officio primatus jure antiquitatis succederet. Nam Crescentianus primatum non adiit ante annum 397, paulo ante concilium Carthaginense die 28 augusti celebratum, in quo Aurelius testatur se litteras non ita pridem accepisse a Crescentiano, primae sedis Numidiarum. ut ipse insinuat, inquit: qua ex clausula patet nesciisse tunc Aurelium. eum esse primatem; quod tamen in primis scire debuerat. Licet autem Megalium inter et Crescentianum primatem interseri nihil vetet; ut tamen id ita contigisse arbitremur, non exigunt superius allatae rationes. Quocirca maluimus istud colloquium reponere in fine anni 397, sive potius in principio anni 398. quo tempore Gildonis tyranni occasus persecutionis metum Donatistis, propter Optatum suum Gildonis satellitem, injicere poterat. Eo enim spectare videntur, quae dicta narrantur in hac epistola, c. 5, n. 11.
 
@@ -206,7 +205,7 @@ Quadragesima sexta Publicolae est S. Augustinum consulentis, ut episcopum jam au
 ### XLVIII.-- Scripta forte an. 398.
 
 
-[0024] {#pl.33.0024}
+[24] {#pl.33.24}
 XLVIII.-- Scripta forte an. 398.
 Epistola quadragesima octava ad Eudoxium insulae Caprariae, ut antiqui codices praeferunt, Abbatem, creditur scripta sub annum 398, quoniam in ea, n. 4, laudat Augustinus duos probatae vitae monachos, qui inde in Africam trajecerant, Eustasium et Andream, quorum Eustasius jam ibi defunctus erat. Nempe putant esse illos ipsos qui Mascezil Romani exercitus ducem comitabantur. Hic enim sub anni hujus initium navigans in Africam adversus Gildonem tyrannum, Caprariam insulam adiit, ut scribit Orosius in lib. 7, c. 36, unde secum sanctos servos Dei aliquot permotos precibus suis sumpsit: cumque his in orationibus, jejuniis, psalmis, dies et noctes continuans, sine bello victoriam meruit, ac sine caede vindictam.
 
@@ -234,7 +233,7 @@ Ad idem circiter tempus epistolam quinquagesimam tertiam ad Generosum referre li
 LIV, LV.-- Scriptae circa an. 400.
 
 
-[0025] {#pl.33.0025}
+[25] {#pl.33.25}
 Epistolae quinquagesima quarta et quinquagesima quinta, qui sunt libri duo ad inquisitiones Januarii, locum in Retractationibus medium tenent inter opuscula circiter annum 400 elaborata; recensenturque aliquanto ante libros contra litteras Petiliani non serius anno 402 scriptos: quandoquidem Anastasius, qui hoc ipso anno decessit, in Romana cathedra sedebat eo die quo scribebatur, cap. 51, lib. 2, contra praedictas litteras Petiliani, uti testatur illic Augustinus.
 
 ### LVI, LVII.-- Scriptae circa an. 400.
@@ -264,7 +263,7 @@ Epistola sexagesima secunda et sexagesima tertia ad Severum scriptae fuerunt in 
 ### LXIV.-- Scripta paulo post Natal. Christi an. 401.
 
 
-[0026] {#pl.33.0026}
+[26] {#pl.33.26}
 LXIV.-- Scripta paulo post Natal. Christi an. 401.
 In epistola sexagesima quarta ad Quintianum, paulo post Christi Natalem, sicuti ex n. 2 habetur, conscripta significat Augustinus n. 3, statutum esse recenti concilio, ut de aliquo monasterio qui recesserint vel projecti fuerint, non fiant alibi clerici, aut praepositi monasteriorum, quod non aliud procul dubio est nisi Carthaginensis concilii 13 septemb. an 401 decretum istud: Item placuit, ut si quis de alterius monasterio repertum, etc. In Cod. can. Afric. c. 80.
 
@@ -287,7 +286,7 @@ Epistola sexagesima nona ad Castorium conferenda est cum synodo Milevitana die 2
 ### LXX.-- Scripta forte circa hoc tempus.
 
 
-[0027] {#pl.33.0027}
+[27] {#pl.33.27}
 LXX.-- Scripta forte circa hoc tempus.
 Post annum 400 scriptam credimus epistolam septuagesimam ad Naucellionem sive mortuo jam praetextato. Non enim venit in mentem alia ratio cur nunc de illo sileat Augustinus, solumque commemoret Felicianum, nisi quia hic solus superstes erat. Nam cum una fuisset amborum causa, una in ambos dicta sententia, eaedem etiam postea adversus ambos, ut e suis pellerentur ecclesiis, intentatae lites; atque eadem occasione, compellente nimirum Optato Gildoniano, iisdemque demum conditionibus facta amborum reconciliatio; producebantur antehac simul ab Augustino, ubicumque S. Doctor argumentum istud contra Donatistas retorquebat, ostendens frustra a schismaticis objici in Catholicos, quae ipsi in Maximianistarum causa, et praesertim erga Praetextatum et Felicianum perpetrassent.
 
@@ -306,7 +305,7 @@ Hoc interim tempore, id est post Cypriani profectionem in Palaestinam, cum Augus
 ### LXXIV.-- Scripta cum superiore.
 
 
-[0028] {#pl.33.0028}
+[28] {#pl.33.28}
 LXXIV.-- Scripta cum superiore.
 Epistola septuagesima quarta ad Praesidium data est occasione superioris epistolae, quam per eum Hieronymo mitti, imo etiam Hieronymum per ejus litteras sibi placari postulat Augustinus. Porro Praesidius, qui hic consacerdos, id est episcopus appellatur, videtur omnino is esse quem Hieronymus ex Palaestina trajicientem commendabat Augustino per epistolam XXXIX, anno forte 397 scriptam, diaconum eum vocans, et significans sibi esse germanissimum.
 
@@ -325,7 +324,7 @@ Subsequuntur super Bonifacii et Spei causa epistolae duae, quas vivente adhuc Pr
 ### LXXIX.-- Scripta forte an. 404.
 
 
-[0029] {#pl.33.0029}
+[29] {#pl.33.29}
 LXXIX.-- Scripta forte an. 404.
 Epistola septuagesima nona data est ad quemdam Manichaeum presbyterum, quem suspicamur non alium esse a Felice illo, qui ab Augustino publica disputatione convictus fuit anno 404, mense decembri, ex Actis cum Felice tom. 6; sicque sentit Bernardus Vindingus, eo quod istius presbyteri praecessor dicatur Fortunatus: hunc ipsum enim Felicis fuisse praecessorem videtur innuere Augustinus in lib. 1 Retract. c. 8.
 
@@ -360,7 +359,7 @@ Quod a Caeciliano petitur in epistola octogesima sexta, ut qui per alias Africae
 ### LXXXVII.-- Scripta forte an. 405, certe ante an. 411.
 
 
-[0030] {#pl.33.0030}
+[30] {#pl.33.30}
 LXXXVII.-- Scripta forte an. 405, certe ante an. 411.
 De tempore epistolae octogesimae septimae ad Emeritum, duo certa sunt: primum nondum Emeritum viderat Augustinus, neque omnino virum nisi fama noverat, ex num. 1, 4 et 10, adeoque nondum habita fuerat Carthaginensis collatio, qua nimirum in collatione Emeritus, unus eorum septem quos Donatistae pro suae causae defensione delegerant, in eadem causa maxime laboravit, inquit Augustinus in lib. 2 Retract. c. 51. Deinde quod non minus liquidum est, jam Honorius tulerat leges anni 405 paulo severiores quam impetrare voluissent legati synodi Carthaginensis anni 404. Nempe cum legati Romam venerunt, uti in subsequenti epistola, n. 7 narratur, jam cicatrices episcopi catholici Bagaitani horrendae ac recentissimae Imperatorem commoverant, ut leges tales mitterentur, quales et missae sunt. Hoc ipsum est quod Emerito significat August. hic n. 8.
 
@@ -380,7 +379,7 @@ Jamvero observare convenit, illius ad Curtium legis promulgationem factam fuisse
 ### XCII.-- Scripta circa an. 408.
 
 
-[0031] {#pl.33.0031}
+[31] {#pl.33.31}
 XCII.-- Scripta circa an. 408.
 Epistola nonagesima secunda, qua Augustinus Italicam super obitu mariti consolatur, data est paulo ante XCIX Italicae eidem inscriptam. In ista enim XCIX, n. 3, parvulos ipsius resalutat, indicatque hoc ipso eam non ita pridem viro suo viduatam.
 
@@ -396,7 +395,7 @@ Nonnihil negotii nobis hoc loco exhibuit opinio viri eruditi, qui hasce duas epi
 ### XCVI.-- Scripta an. 408, circa init. septemb.
 
 
-[0032] {#pl.33.0032}
+[32] {#pl.33.32}
 XCVI.-- Scripta an. 408, circa init. septemb.
 Audito provectum esse Olympium ad celsiorem dignitatem, Augustinus mox ad ipsum scripsit epistolam nonagesimam sextam, cum utrum vera esset fama quae in Africam de ipsius provectione pervenerat, nondum fuisset confirmatum, ut ait n. 1. Porro munus magistri officiorum, quod hic notatur, adeptus est Olympius Stilichone anno 408, die 23 augusti interempto. Quocirca isthaec epistola non procul a septembris initio data videtur.
 
@@ -423,7 +422,7 @@ Epistolae centesimae primae ad Memorium perlator fuit Possidius episcopus Calame
 ### CII.-- Scripta circa idem tempus.
 
 
-[0033] {#pl.33.0033}
+[33] {#pl.33.33.2}
 CII.-- Scripta circa idem tempus.
 Epistola centesima secunda ad Deogratias, qui liber est inscriptus ab Augustino, Sex quaestiones contra Paganos expositae, nullum aetatis suae characterem praefert. Hunc ei locum assignamus, quoniam inter libros post annum 406 et ante annum 411 editos recensetur in lib. 2 Retract. c. 31.
 
@@ -442,7 +441,7 @@ Epistola centesima sexta scripta est ad Macrobium episcopum, ordinatum nuper, ju
 ### CIX, CX.-- Scriptae forte versus an. 409.
 
 
-[0034] {#pl.33.0034}
+[34] {#pl.33.34}
 CIX, CX.-- Scriptae forte versus an. 409.
 Duae subsequuntur non ita determinatae aetatis epistolae, scilicet centesima nona Severi ad Augustinum, et centesima decima Augustini ad eumdem Severum; non abbatem, qui titulus ab Erasmo et Lovaniensibus ipsi tribuebatur, sed episcopum; cum ipse Augustinum, tunc certe episcopum, fratrem, Augustinus vero ipsum consacerdotem appellet. Neque Severus ille, quem secum tam stricte conjunctum profitetur hic Augustinus, alius est a Milevitano antistite, de quo item ipse in epist. LXXXIV ad Novatum, n. 1, scribit: Quantumlibet valeat germanitas tui sanguinis, non vincit amicitiae vinculum, quo nobis invicem ego et frater Severus inhaeremus . . . Qui mecum tamen nunc vix et interdum per exiguas chartulas loquitur. Porro Severus obiit an. 426 ut patet ex epist. CCXIII. Videturque praedictam CIX epistolam scripsisse perlectis Confessionum libris, aliisque piis Augustini opusculis, in quibus voluptatem fructumque plurimum se capere significat.
 
@@ -454,7 +453,7 @@ In annum 409 apprime convenit, quae in principio epistolae centesimae undecimae 
 CXII.-- Scripta exeunte an. 409 aut ineunte 410.
 
 
-[0035] {#pl.33.0035}
+[35] {#pl.33.35}
 Epistola centesima duodecima ad Donatum jam exproconsulem scripta est, ac paulo postquam ille curis publicis expeditus fuisset, uti ex n. 1 intelligitur. Quonam autem die vel mense proconsulatum Africae posuerit Donatus, haud a nobis comperiri potuit, nisi quod accidisse ante 25 junii an. 410, ex lege ad Macrobium Africae proconsulem eo die data didicimus.
 
 ### CXIII-CXVI.-- Scriptae circa hoc tempus, sive non ante 409 nec post 423.
@@ -477,7 +476,7 @@ Paulini epistolam hic ordine centesimam vigesimam primam, esse apparet et aliqua
 CXXII.-- Scripta circa idem tempus.
 
 
-[0036] {#pl.33.0036}
+[36] {#pl.33.36}
 Epistola centesima vigesima secunda, qua suos Hipponenses ob ingruentium malorum metum in eleemosynarum erogatione refrigescentes inflammat Augustinus, refertur a Baronio ad finem anni 409, eo quod tempori huic quo inferitus Romani timebatur imperii, valde congruat. Verum non minus quadrat in finem anni 410, quo Alaricus capta Roma et direpta Italia transire in Siciliam moliebatur juxta Orosium in lib. 7, c. 43, inde ad subigendam Africam navigaturus juxta Jornandem in lib. de Geticis rebus.
 
 ### CXXIII.-- Scripta forte sub finem an. 410.
@@ -507,7 +506,7 @@ Ejusdem temporis est epistola centesima vigesima nona, qua nimirum episcopi Cath
 CXXX.-- Scripta versus an. 412.
 
 
-[0037] {#pl.33.0037}
+[37] {#pl.33.37}
 Epistola centesima trigesima ad Probam data est aliquanto tempore post ipsius in Africam adventum, et habito jam aliquoties ab ipsa colloquio cum Augustino, ut ex n. 1 perspicitur. Porro Proba cum filia Juliana et Demetriade nepte se recepit in Africam mox ut barbarorum nanus, in quas capta Urbe inciderat, effugere licuit: de quo legenda est Hieronymi epist. VIII ad Demetriadem. Quocirca potest Augustini prior ad ipsam epistola collocari anno 411, aut anno 412, certe non multo serius, tum quia n. 30, ubi ipsius nurus Julianae viduae meminit, viduas virginesque sub cura Probae constitutas ad studium orationis exhortans, nullum verbum habet de Demetriade, quam procul dubio laudasset hoc loco, si illa jam virginitatem professa fuisset; quod ipsa anno 413 praestitit: tum etiam quia hanc epistolam commemorat in fine libri de Bono Viduitatis. quem Demetriade virginitatis institutum recens amplexa conscripsit, juxta illud ibidem c. 19, quae modo coepit
 
 ### CXXXI.-- Scripta circa idem tempus.
@@ -541,7 +540,7 @@ Aetatem centesimae quadragesimae epistolae ad Honoratum, qui liber est de Gratia
 ### CXLI.-- Scripta 14 junii an. 412.
 
 
-[0038] {#pl.33.0038}
+[38] {#pl.33.38}
 CXLI.-- Scripta 14 junii an. 412.
 Epistola centesima quadragesima prima Concilii Zertensis ad Donatistas, diem et Consulem adscriptum habet.
 
@@ -572,7 +571,7 @@ Librum de videndo Deo ad Paulinam, et Commonitorium ad Fortunatianum Siccensem s
 ### CXLIX.-- Scripta sub an. 414.
 
 
-[0039] {#pl.33.0039}
+[39] {#pl.33.39}
 CXLIX.-- Scripta sub an. 414.
 Vix ante annum 414 collocari possit epistola centesima quadragesima nona ad Paulinum: tum quia hanc inter et CXXI epistolam anno 410 rescriptam a Paulino, cujus quaestionibus iterato solutionem adhibet Augustinus, missae sunt ultro citroque epistolae aliquot quae exciderunt ex n. 2, tum etiam quia hic n. 32 fit mentio Urbani Siccensis episcopi, qui si idem est ac Urbanus presbyter in epistola CXLIII, n. 1, commemoratus, nondum episcopalem dignitatem anno 412 in finem inclinante consecutus fuerat. Vix etiam possit serius reponi. Quippe Peregrinus diaconus, qui Urbano ad sarcinam episcopatus subeundam pergente cum eo simul profectus fuerat, nondum remeaverat Hipponem, cum hancce epistolam dictaret Augustinus, uti in fine testatur.
 
@@ -599,7 +598,7 @@ Quod ad Evodii litteras Augustinique ad ipsum rescripta attinet, ea praepostere 
 ### CLXV.-- Scripta non multo post an. 410.
 
 
-[0040] {#pl.33.0040}
+[40] {#pl.33.40}
 CLXV.-- Scripta non multo post an. 410.
 Centesima sexagesima quinta Hieronymi est, ad Marcellinum Tribunum in Africa agentem transmissa, ex n. 1. Egit vero Marcellinus in ea regione tres circiter annos a 410 ad 413, quo anno mense septembri haereticorum dolis occisus in Martyrum numerum migravit. Vide Not. in hanc epist.
 
@@ -639,7 +638,7 @@ Centesima septuagesima quarta ad Aurelium non citius anno 416 reponi potest, cum
 CLXXV.-- Scripta an. 416.
 
 
-[0041] {#pl.33.0041}
+[41] {#pl.33.41}
 Concilii Carthaginensis ad Innocentium epistola, hic ordine centesima septuagesima quinta, refertur in annum 416, primum quia Orosius Presbyter, qui Africanis patribus synodum de more agentibus scribendae hujusce epistolae occasionem, Herotis videlicet et Lazari in Pelagium litteras protulit, rediit ex Palaestina hoc ipso anno verna tempestate. Tum quia rescriptum Innocentii ad eamdem synodum consignatur die VI Kal. Febr. post Consulatum Theodos. VII, et Junii Quarti V. C. id est an 417.
 
 ### CLXXVI.-- Scripta paulo post superiorem.
@@ -681,7 +680,7 @@ Tempus centesimae octogesimae sextae epistolae ad Paulinum datae monstrant compl
 ### CLXXXVII.-- Scripta sub medium an. 417.
 
 
-[0042] {#pl.33.0042}
+[42] {#pl.33.42}
 CLXXXVII.-- Scripta sub medium an. 417.
 Liber ad Dardanum inter Augustini epistolas in hactenus editis recensitus, pertinet ad medium circiter annum 417. Quippe aestate labente conscriptum a se prodit Augustinus n. 1, tribuitque eidem libro in Retractationibus medium locum inter librum de Gestis Pelagii exeunte anno 416 aut ineunte 417 elaboratum, et libros de Gratia et Peccato originali scriptos versus mensem maium anni 418.
 
@@ -700,7 +699,7 @@ Aetatem epistolae centesimae nonagesimae ad Optatum habes partim ex n. 22 et 23 
 ### CXCI-CXCIII.-- Scriptae sub finem an. 418.
 
 
-[0043] {#pl.33.0043}
+[43] {#pl.33.43}
 CXCI-CXCIII.-- Scriptae sub finem an. 418.
 Tres subsequentes epistolas centesimam nonagesimam primam ad Sixtum, centesimam nonagesimam secundam ad Coelestinum, et centesimam nonagesimam tertiam ad Mercatorem una eademque occasione Albini Romanae Ecclesiae acolythi ex Africa profecturi rescripsit Augustinus, postquam remeasset Hipponem, uti ipse initio cujusque harum epistolarum profitetur, id est post suum reditum ex Mauritania Caesariensi, juxta epistolam CXCIII, n. 1, adeoque post diem 20 septembris, quo die apud Caesaream confecta notantur Acta cum Emerito.
 
@@ -738,7 +737,7 @@ Quae ducentesima secunda hic est, earum quas Hieronymus scripsit, epistolarum om
 ### CCIII.-- Scripta forte circa an. 420.
 
 
-[0044] {#pl.33.0044}
+[44] {#pl.33.44}
 CCIII.-- Scripta forte circa an. 420.
 Epistola ducentesima tertia ad Largum eo tempore scripta est, quo ille res prosperas ante expertus, versabatur in adversis, potestque ad annum circiter 420 revocari; siquidem Largus iste, qui dominus insignis et praestantissimus salutatur, quique Eximietatis titulo donatur, haud immerito creditur idem cum eo, qui proconsulatum in Africa gerebat annis 415, 418 et 419.
 
@@ -761,7 +760,7 @@ Ducentesima septima ad Claudium, cum quatuor contra Julianum libris transmissa e
 ### CCVIII.-- Scripta forte versus an. 423.
 
 
-[0045] {#pl.33.0045}
+[45] {#pl.33.45}
 CCVIII.-- Scripta forte versus an. 423.
 Si epistola ducentesima octava, quae Feliciae data est, cum CCIX ad Coelestinum comparetur, venit in mentem exorta scandala, quibus virgo illa ex Donatistarum schismate ad Ecclesiae unitatem conversa perturbabatur, posse in Antonium episcopum referri; qui nimirum Antonius praefectus Fussalensi plebi, quae ex Donatistis redierat ad Catholicam communionem, huic Ecclesiae pravis suis moribus perverse adeo consulebat, ut ejus regimine sententia episcoporum privatus fuerit. Quae, nos conjectura si non fallit, pertinet epistola ad annum circiter 423.
 
@@ -785,7 +784,7 @@ Sub finem epistolae ducentesimae duodecimae de Stephani martyris reliquiis, quae
 CCXIII.-- Scripta 26 septembris 426.
 
 
-[0046] {#pl.33.0046}
+[46] {#pl.33.46}
 Acta ecclesiastica in designando Augustini successore Eraclio confecta, quae hic epistolae ducentesimae decimae tertiae loco exhibentur, diei et Consulum notam praeferunt.
 
 ### CCXIV, CCXV.-- Scriptae circa Pascha an. 426, aut 427.
@@ -815,7 +814,7 @@ Epistola ducentesima vigesima ad Bonifacium, data est tempore belli in ipsum tan
 ### CCXXI-CCXXIV.-- Scriptae an. 427 et 428.
 
 
-[0047] {#pl.33.0047}
+[47] {#pl.33.47}
 CCXXI-CCXXIV.-- Scriptae an. 427 et 428.
 Quodvultdei epistolae duae, Augustinique ad eas rescripta ejusdem sunt temporis et argumenti, nisi quod priores ad an. forte 427 pertinent, posteriores ad an. 428. Certe in ea quae ordine est CCXXIV, testatur Augustinus libros duos Retractationum, quos anno 427, vel ut serius 428, emisit in publicum, jam esse antehac absolutos.
 
@@ -842,6 +841,6 @@ Dario comiti epistolam ducentesimam vigesimam nonam scripsit Augustinus sub ulti
 ### EPISTOLAE QUARTAE CLASSIS, Quarum tempus minus compertum.
 
 
-[0048] {#pl.33.0048}
+[48] {#pl.33.48}
 EPISTOLAE QUARTAE CLASSIS, Quarum tempus minus compertum.
 Reliquae sunt epistolae numero triginta novem, in Classe quarta comprehensae, quibus proprium certumque locum praescribere ex aetate haudquaquam licuisset. Nam facile quidem intelliguntur scriptae omnes Augustino jam episcopo: paucae vero in illis sunt, quae definiti paulo amplius temporis characterem gerant. Scilicet suspicio est Honorii ipsius leges contra idola anno 399, aut alias an. 408 sancitas indicari in CCXXXII ad Madaurenses epistola n. 3, his verbis: Videtis certe simulacrorum templa partim diruta, partim clausa, partim in usus alios commutata; ipsaque simulacra vel confringi, vel incendi, etc., atque ipsas hujus saeculi potestates . . . . contra eadem simulacra . . . . impetus suos legesque vertisse. Tum quae ad Pascentium diriguntur, prodiisse Augustino nondum sene; quando se ipse in CCXXXVIII, n. 1, aetate ac dignitate Pascentio inferiorem profitetur: sed eo tamen tempore, quo S. Doctor famae celebritate jam clarissimus evaserat, uti ex eadem epist., n. 8, apparet. Denique ad ultimos Augustini annos pertinere CCL, ad Auxilium, apud quem de sententia in Classicianum ab eo lata sic expostulat n. 2: En adsum, senex a juvene, et episcopus tot annorum a collega necdum anniculo paratus sum discere. Itemque CCLIX ad Cornelium, et CCLXIX ad Nobilium, in quibus se provectiorem aetatem degere significat. Has ergo aliasque longe minus explorati temporis epistolas visum est habita argumenti ratione sic ordinare, ut primum locum occuparent quae Christianae fidei hostes, Paganos, Manichaeos, Priscillianistas, Arianos spectant: tum demum quae ad recte informandos mores conferunt, officiosaeque aliquot S. Doctoris litterae succederent.

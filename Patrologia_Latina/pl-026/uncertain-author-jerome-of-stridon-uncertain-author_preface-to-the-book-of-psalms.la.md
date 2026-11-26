@@ -1,17 +1,17 @@
 ---
-id: pl.026.2290
-sigla: pl.26.preface-to-the-book-of-psalms
+id: pl.026.2290.la
+work: pl.026.2290
 title: "Preface to the Book of Psalms"
-work: "Preface to the Book of Psalms"
 creator: "Uncertain author (Jerome of Stridon?); Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 26"
+authority-type: father
+edition: "PL 26"
 columns: "26"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2290.xml)"
 status: current
-anchors: "sigla.reference — {#pl.26.colN}"
+anchors: "migne-column — {#pl.26.colN}"
 ---
 
 # Preface to the Book of Psalms
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.26.colN}"
 **Author**: Uncertain author (Jerome of Stridon?); Uncertain author  
 **Series**: PL 26  
 **Columns**: 26  
-
 [26] {#pl.26.26}
 Praefatio de libro Psalmorum
 PRAEFATIO DE LIBRO PSALMORUM.
@@ -55,5 +54,5 @@ Nonum. Confitebor tibi in toto corde meo, pro eo quod, gratias ago. Narrabo omni
 Principium psalmorum David secundum historiam quae in libro Regnorum continetur: CXLIII, adversus Goliath cum stetit; LVIII, cum misit Saul et custodivit domum ejus, ut interficeret eum; LVI, cum fugit a facie Saul in spelunca; XXXIII, cum venit ad Abimelech sacerdotem, et commutavit vultum suum coram Abimelech rege et dimisit eum, et abiit; CXLI, cum fugit de Geth, et venit in spelunca Modollam; LI, cum venit Doech Idumaeus et annuntiavit Saul, et dixit ei: Venit David in domum Achimelech; LXXII, cum esset in deserto Judaeae; LIII, eum venerunt Zephaei, et dixerunt Sauli: Nonne ecce David absconditus est penes nos; LV, quando tenuerunt eum allophyli in Geth; XXVI, post mortem Saul priusquam ungeretur in regem; XCV, cum domus aedificata est post captivitatem, et arca Domini reducta est; XXVIII, in consummatione Tabernaculi, in quo arca posita est; XXIX, in dedicatione domus David; LIX, cum Joab percussisset Mesopotamiam Syriae, et Syriam Soba, et vallem Salinarum, duodecim millia; L, cum venit ad eum Nathan propheta, et intravit ad Bethsabe; III, cum fugit a facie Absalon filii sui; VII, pro verbis Cusi filii Gemini; CXLII, cum eum persequeretur Abessalon filius suus; XVII, in die qua liberavit eum Dominus de manu omnium inimicorum suorum, et de manu Saul.
 
 
-[26] {#pl.26.26}
+[26] {#pl.26.26.2}
 In codice ms. Memmiano et in Sangermanensi nostro praefatio isthaec Hieronymo ascribitur: Incipit praefatio Hieronymi presbyteri in libro Psalmorum. Melius Carcassonensis codex, qui non retinet nomen Hieronymi. [MART.]--Diximus in praefixa huic appendici admonitione, conferendam hanc praefationem esse cum Eusebii Hypothesibus, quae huc magna ex parte, tametsi parum felicibus auspiciis, ab auctore translatae sunt. Duos laudat Martianaeus codd. mss. Memmianum unum, alterum Sangermanensem, qui Hieronymo scriptionem hanc tribuunt. Nos cum uno Ambrosianae Bibliothecae I littera ac num. 6 praenotato contulimus, qui nullum habet auctoris nomen ascriptum, et saepe melioris est frugis. De Synagoga magna Judaeorum, quae floruisse dicitur circa aetatem Esdrae, aperte satis loquitur auctor hujus praefationis. Quod diligenter notari velim, quia solus est, ni fallor, inter scriptores veteres ecclesiasticos, qui Synagogae Judaeorum meminit: etsi ejus auctoritate consecratum velint recentiores Canonem Esdrinum sacrorum Bibliorum. [MART.] Codex Ambrosian., in ordine ut jacere, etc. Ex hoc loco et aliis consequentibus manifeste comprobari potest, Eusebium Caesariensem scriptorem fuisse verborum hujus prologi: sunt enim Hypotheses ipsius in Psalterio, quae Graece exstant tom. VI Polyglottorum, Londin. p. 137, et Latine apud Thomas. Carum praefationibus in Psalterium. At qui Eusebium in hoc prologo per pannos et segmenta Latinis tradit, ordinem Hypotheseῶν subvertere studuit, ne furtum agnosceremus. [MART.] Emendamus ex Ambrosian. ms. Antea in recto erat Filii. Negandi particulam cod. Ambrosianus ignorat. Scholiastes in psal. CXVIII, tom VI Polyglott. Hoc etiam Eusebius expresse dixit, Praep. Ev. lib. XI, cap. 5. [MART.] Addit cod. idem, et decimum septimum. Iterum addit cod., idem, et sexagesimum quintum, et sexagesimum sextum. Econtrario hic cod. centesimum trigesimum tertium, quartum, quintum et sextum reticet. Dicitur in Ambrosian cod., centesimus trigesimus primus. Iste centesimus quadragesimus nonus in Ambrosian. ms. desideratur. Hic quoque septuagesimus nonus ab Ambrosian. ms. abest. Hoc etiam ab Eusebio mutuatus est imperitus interpres iste Latinus. [MART.] Intellige obelum, qui superflua jugulat. E margine in contextum irrepserant duo isthaec verba, asteriscis obolus; quod ante nos observavit vir eruditus J.-B. Cotelerius jam supra laudatus. [MART.] --Addit hic Ambrosian. liber asteriscus et obolus. Imperitissime dicit LXX interpretes sub apostolis Scripturas Graece transtulisse, cum trecentis plus minus annis ante Christum interpretatio LXX perfecta sit. [MART.] Interserit idem ms. adverbium quando. Rursum ex eodem ms. hic David nomen interseruimus. Idem ms., prophetavit spiritu de Israel.

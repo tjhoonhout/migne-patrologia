@@ -1,17 +1,17 @@
 ---
-id: pl.128.1241
-sigla: pl.128.index
+id: pl.128.1241.la
+work: pl.128.1241
 title: "Index"
-work: "Index"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 128"
+authority-type: father
+edition: "PL 128"
 columns: "128"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1241.xml)"
 status: current
-anchors: "sigla.reference — {#pl.128.colN}"
+anchors: "migne-column — {#pl.128.colN}"
 ---
 
 # Index
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.128.colN}"
 **Author**: Uncertain author  
 **Series**: PL 128  
 **Columns**: 128  
-
 [128] {#pl.128.128}
 Index
 INDEX IN VITAS PONTIFICUM ROMANORUM.
@@ -99,5 +98,5 @@ Y
 Z Vigiliae et festa sanctorum 204. Vide Festa. Vigiliae a Paschali primo de more celebratae Sabbato in basilica S. Petri 437. Vigilius factus papa constanter negat se promissum Theodorae Augustae uxori Justiniani imperatoris praestiturum, hoc est Antinium patriarcham restituturum dicens: « Prius locutus sum insipienter, nunc autem nullo modo consentio in hominis haeretici revocatione » 103. Roma pellitur; Constantinopoli honorifice recipitur; cum resisteret imperatrici, alapa ei impingitur 106. Augusta fune in collum injecto jubet eum trahi per urbis vias usque in carcerem, clericos vero ejus damnari ad metalla. Tandem revocatus Romam, moritur in Sicilia 108. Vincentius diaconus, et martyr 25. Vir illustris 80, 110. Viri separatim a mulieribus in ecclesiis 197. Virga crucis 526, argenteae 366. Virtus, id est militia, 166. Vitalis episcopus legatus sedis apostolicae corruptus pecunia et damnatus 53. Viterbium, sive laternium, 212, 308. Vitra colorata fenestris apposita 408. Vittigildus pater Pelagii secundi 112. Voluntates duae in Christo Domino 143. Contra monothelitas assertae. Vide Monothelitae. Vota grata 35. Votarea imago continens sex synodos universales 173, 180. Waldipertus presbyter 266, 269 Abstrabitur ab ecclesia S. Mariae ad Martyres 274, 275. Witiges Gothorum rex integro anno obsidet Romam contra Belisarium, sed frustra 98, 99. Xeniorum pretia 616. Xenodochia quatuor Romae 228, 229, 383, 102, 112. Pauperum ei senum 112. Xenodochium Valerii 274. Firmis 385, 402. Tucium 408. Xystus diaconus et archidiaconus 24. Ypati 142. Zacharias papa sanctissimus a Luitprando Longobardorum rege precibus multa oppida et castra Romanae Ecclesiae recuperavit 214. Pacem a Ratchis rege Longobardorum impetrat ad viginti annos 217. Dialogos XIII S. Gregorii in linguam Graecam transtulit 226. Zacharias protospatharius Justiniani 161.
 
 
-[128] {#pl.128.128}
+[128] {#pl.128.128.2}
 This index refers to columns 1003 to 1595 of PL 127 and to PL 128. In this index, Arabic numbers refer to page numbers printed in the text in bold type.

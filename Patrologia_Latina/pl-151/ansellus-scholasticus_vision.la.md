@@ -1,25 +1,24 @@
 ---
-id: pl.151.429
-sigla: pl.151.vision
+id: pl.151.429.la
+work: pl.151.429
 title: "Vision"
-work: "Vision"
 creator: "Ansellus Scholasticus"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 151"
-columns: "151–0651"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 151"
+columns: "151–651"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/429.xml)"
 status: current
-anchors: "sigla.reference — {#pl.151.colN}"
+anchors: "migne-column — {#pl.151.colN}"
 ---
 
 # Vision
 
 **Author**: Ansellus Scholasticus  
 **Series**: PL 151  
-**Columns**: 151–0651  
-
+**Columns**: 151–651  
 [151] {#pl.151.151}
 Visio
 VISIO ANSELLI SCHOLASTICI.(Edidit D. Edelestand DU MÉRIL, Poésies latines populaires, t. I, p. 200.)
@@ -27,6 +26,6 @@ In Salomonis ferculo, Quod construxit de Libano Ex lignis mirabilibus, Mystica s
 Les historiens placent ce miracle au baptême de Clovis: « Sanctificato denique fonte, nutu divino chrisma defuit: sanctus autem pontifex, oculis ad coelum porrectis, tacite traditur orasse cum lacrymis, et ecce subito columba seu nix advolat candida, rostro deferens ampullam coelestis doni chrismate repletam. » Flodoard, Historia Remensis, l. I, ch. 13; voyez aussi Hincmar, Opera, t. I, p. 744. C' est une réminiscence des Géorgiques, l. IV, v. 515: Flet noctem, ramoque sedens miserabile carmen Integrat et moestis late loca questibus implet. Ansellus se rappelle ici la str. 2 du poëme 3 du liv. III des Odes d' Horace: Dux inquieti turbidus Hadriae, Nec fulminantis magna manus Jovis, Si fractus illabatur orbis, Impavidum ferient ruinae. Peut-être faut-il lire: Vinclo, nexu quadruplici. Quadrupli manque dans tous les glossaires. Quae qui se trouve dans le ms. 4587 est nécessaire pour le sens; mais à moins d' être éliminé par une élision tout à fait exceptionnelle, il donne au vers une syllabe de trop. Du temps de saint Grégoire, qui mourut en 604, on croyait dejà à l' efficacité du sacrifice de la messe pour délivrer les âmes du purgatoire; Dialogorum t. IV, ch. 55, t. II, col. 464, édit. de Paris, 1705. L' origine de cette croyance populaire est dans l' Evangile de Nicodème. « Et cum haec ad invicem loquerentur Satan et princeps inferni, subito facta est vox ut tonitruum et spiritualis clamor: Tollite portas, principes, vestras, et elevamini portae aeternales, et introibit Rex gloriae. » Haec autem cum audisset princeps tartari, dixit ad Satan: « Recede a me et exi de meis sedibus foras; si potens es praeliator, pugna adversum Regem gloriae: sed quid tibi cum isto? » Et ejecit foras Satan de sedibus suis. Et dixit princeps ad suos impios ministros: « Claudite portas, crudeles, aereas, et vectes ferreos supponite, et fortiter resistite, ne captivi ducamur in captivitatem . . . . Supervenit in forma hominis Dominus majestatis, et aeternas tenebras illustravit, et indissolubilia vincula disrupit, et invincibili virtute visitavit sedentes in profundis tenebris delictorum, et in umbra mortis peccatorum. » 6 (Nicodemi Evangelium, chap. 21, ap. Fabricium, Codex apocryphus Novi Testamenti, pag. 282.) On ne saurait douter de la grande publicité de ce passage, puisqu' une partie est entrée dans l' office du dimanche des Rameaux; nous en citerons quelques autres preuves empruntées à différentes langues: Ille dein princeps barathri petit arma sueta Queis genus humanum subdidit ipse sibi; Sed mox ut vidit ruitantia limina fracta, Territus, attonitus fugit ad ima domus. Non tamen evasit tenebrosa per antra tyrannus. Fortior intravit qui sua vasa tulit. Attractus, captus, vinctus, strictisque catenis Detentus, domitus, pulsus ab arce prius Qua mundi princeps elatus sederet olim Bestia saeva, vorax, atque diu indomita. Sed victor mundi, praestantior omnibus unus, Totum collisit comminuitque caput. Joannes Scotus, Christi descensus ad inferos, V. 5; ad. Mai, Classicorum auctorum fragmenta, t. V, p. 439. E mieg d' ifern a mes Sathan, Al col li pauza. I. Carcan; Los pes e' ls mas fortz l' a liatz E mieg d' ifern escrobantatz. Evangile de Nicodème en vers provençaux, ap. Raynouard, Lexique Roman, t. I, p. 511. Nous n' avons rencontré nulle part cette idée, mais on croyait généralement, qu' en souvenir de la résurrection du Christ les souffrances des damnés étaient suspendues: Sunt et spiritibus saepe nocentibus Poenarum celebres sub Styge feriae, Illa nocte sacer qua rediit Deus Stagnis ad superos ex Acheronticis. . . . . . . . . . . . . Marcent suppliciis tartara mitibus, Exsultatque sui carceris otio Umbrarum populus liber ab ignibus, Nec fervent solito flumina sulphure. (AURELIUS PRUDENTIUS, Cathemerinon, hymn. V, vers. 125.)
 
 
-[0651] {#pl.151.0651}
+[651] {#pl.151.651}
 Il vaudrait mieux pour le sens que l' on changeât ces deux vers de place: Dum VENITE protrahitur, Qui morose dum canitur, Quartus et nonagesimus, Tunc satis potes surgere.
 Mais les deux manuscrits les placent de la même manière, et l' on s' écartait alors sans aucun scrupule de l' ordre grammatical des mots. Probablement il faut lire auditus; signierit, aura sonne, du vieil allemand sing, cloche, qui s' est conservé dans tocsin Les clercs à haulte voiz et clere TE DEUM LAUDAMUS chantèrent Les SEINS et les cloches sonnèrent Dans l' hymne de Flavius, Ad lotionem pedum in Coena Domini, Opp. S. Gregorii, t. III, p. 334, il y a: Trux lupe, Juda pessime. Fers agno miti basia.

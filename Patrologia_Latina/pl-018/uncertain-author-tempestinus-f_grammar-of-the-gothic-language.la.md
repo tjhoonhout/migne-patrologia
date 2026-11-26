@@ -1,17 +1,17 @@
 ---
-id: pl.018.2417
-sigla: pl.18.grammar-of-the-gothic-language
+id: pl.018.2417.la
+work: pl.018.2417
 title: "Grammar of the Gothic language"
-work: "Grammar of the Gothic language"
 creator: "Uncertain author; Tempestinus, F."
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 18"
+authority-type: father
+edition: "PL 18"
 columns: "18"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2417.xml)"
 status: current
-anchors: "sigla.reference — {#pl.18.colN}"
+anchors: "migne-column — {#pl.18.colN}"
 ---
 
 # Grammar of the Gothic language
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.18.colN}"
 **Author**: Uncertain author; Tempestinus, F.  
 **Series**: PL 18  
 **Columns**: 18  
-
 [18] {#pl.18.18}
 Grammatica Gothicae linguae
 GRAMMATICA GOTHICAE LINGUAE E GERMANICO SERMONE IN LATINUM VERSA, INTERPRETE F. TEMPESTINI.
@@ -37,7 +36,7 @@ Jam vero quoniam ex elucubratione hujus operis pluries occasionem habuimus, lacu
 EMENDATIONES GLOSSARII.
 
 
-[0881] {#pl.18.0881}
+[881] {#pl.18.881}
 Aiwatundi § 73. anabusn § 53, 3); balvavesei § 92; bistuggq § 205, annot. 2; brawa § 69, annot. 5; § 191, annot. 1); gadikis § 69; gaitein § 191, a) dd); gaits § 77; grefts § 48, 3); dobnan § 26, annot. 2; hakuls § 66, annot. 1; þiuþspillon § 167, annot. 2; þvahl § 56, 3); manauli § 145 aa ), annot.; nauhan § 134, annot. 2; ugk § 106, annot. 1; uhtiug § 31, 1); undarleija § 150, annot.; sauraufynikiska § 27, annot. 1; slahals § 150 b); sprauds § 56, 3); veinuls § 150 b); vippja § 55, 3); voþi § 99, 3) a); vopjan § 239, 1) 1; fadrein § 93, 3); fastubni § 70; freijhals § 34, 2); fret § 25, 4); frijondi § 73; waiteis § 70, annot. 2).
 
 ### EMENDATIONES TEXTUS ET VERSIONIS.
@@ -47,16 +46,16 @@ Mth. III, 11 § 134 4); VIII, 14 § 192, 2); XI, 12 § 178 annot. 1; XI, 16 § 2
 ### INTRODUCTIO.
 
 
-[0882] {#pl.18.0882}
+[882] {#pl.18.882}
 INTRODUCTIO.
 
 
-[0881] {#pl.18.0881}
+[881] {#pl.18.881.2}
 § 1. GOTHICA LINGUA ( gutiska razda 2 ) communis est sermo orientalium Germanorum, qui generali nomine Gothorum designantur.
 « 3 Indigenum Gothorum nomen est Guthos (non autem Gutans, ut Zeuss scribit, Die Deutschen, 134), quemadmodum in Calendario gothico occurrit, in quo gutþiuda gothicam gentem indicat. Eos Graeci nuncupabant, aspirata dentali, Γόθοι, vel potius geminata,Γότθοι ; Romani autem sine geminatione, Gothi, vocalem o sempe in versibus corripientes (hinc apud Gruterium, Inscript. 161, 2, ubi eam metrum exigit longam, legitur: Qui potuit rigidas Gotthorum subdere mentes [Arnold. Mercat.], loco Gothorum ). Sed e graeco non oriuntur formae Gotti, Gotticus, quae in Historia imperatorum, auctore Coelio Spartiano ( Anton. Carac. 10 et Anton. Geta 6), usurpantur. Pristina et primitiva scribendi hujus nominis ratio invenitur adhuc in antiquo latino scripto, quod e plurimis caracteribus a Gotho ipso scriptum esse conjicitur, scilicet in glossa marginali codicis parisiensis acta concilii aquileiensis continentis, a Waitzio vulgata, in qua p. 13 legitur lingua gotica, nec non et in neapolitano Documento ad sextum saeculum circiter medium pertinente, in quo ecclesia gotica scribitur. Genuina scribendi ratio in veteri Germanorum superiori lingua asservata est, quippe cum in glossis octavi saeculi occurrat sub forma: Guti et Gudi (vid. Graff, Althochdeutschen Sprachsch. IV, 173 sq.) , et apud chronistas (gall. chroniqueurs ) ejusdem saeculi, pars Galliae meridionalis a Gothis occupata Gutiae et Goziae nomen habeat (vid. Zeuss, Die Deutschen, 420) . Ejusdem stirpis sunt Gotones et Gothones apud Tacitum (Annal. 2, 62; Germ. 40) , Gutones apud Plinium (Hist. nat. 4, 14; 37, 2) , et Γύθωνες apud Ptolemaeum. Quoad Βούτονες apud Strabonem 7, 1, in Γούτονες commutandum, propter quantitatem vocalis o audacius conjiceretur. Gutones autem eodem modo ad Gutos (Guti ) sane referuntur atque Burgundiones ad Burgundos (Burgundi). Errat vero Zeuss, qui loco laudato, 134, nomina apud graecos latinosque auctores occurrentia modo chronologico ordinans, Gothos e Gutones, etc., graecum autem autem Γότθοι ex Gutþiuda derivasse putat. Saepe etiam Gothi Getae vocantur, vel huic stirpi alluditur (vid. Zeuss, loc. laud. 403) , ut etiam Jornandi factum est, qui, ipse Gothus, suae gentis historiam inscripsit: De geticae gentis origine ac rebus gestis; hinc in posterioribus temporibus linguae geticae nomen sermoni gothico impositum, ut apud Bonav. Vulcanium invenire est, coll. § 2.--Non ad Gothos continentis, sed Scandinaviae referenda sunt nomina Γουταί (incorrecte Γοῦται vulgo scriptum) apud Ptolemaeum et Γαυτοί apud Procopium ( De bell. goth. 2, 15), quae Zeuss, loc. laud. 158 et 511 sagaciter revisit, coll. § 3. Qui vero scire desiderat, quid nomen Gutos significet, hoc ante omnia componere debet tam gothico guþ (Deus) et gods, (bonus), quam caucaseis vocabulis gots, kodji, katsi (homines), hanc ultimam derivationem sectante Castillionaeo Corinth. II, praef. p. X; quoad veteres Scandinaviae doctores, suos Gothos ( Gotnar ) interpretantur: errabundos, viatores et viros, vid. Edda Soem. I, 41, 530 b correcte ex gautr. (vir sagax ) deducentes; qui tandem nomen istud cum giota comparare velit, in vagina nationum vel fabrica gentium, ut Jornandes (p. 83 Lindenbr. ) Scandinaviam vocat, explicationem inveniet. Sed pro nostris continentalibus Gothis derivatio difficile ex giutan, gaut, gutun, gutans (fundere) tolerabilis peteretur, quippe cum probari nequeat utrum giutan etiam gignere, creare significet, ut Zeuss loc. laud. 134 contendit. Nos igitur concludentes libenter fatebimur omnino nescire, quid nomen Gothorum designet.
 
 
-[0883] {#pl.18.0883}
+[883] {#pl.18.883}
 « Jam Grimmius (Gram. XLV [1 a edit.]) consulte animadvertit, linguam de qua nunc quaestio est, moesogothicam incorrecte vocari; si enim Ulfilas, qui primus verisimiliter gothico sermone scripsit, vel saltem cujus sunt antiquissima monumenta scripta (vid. § 6 et 11) , Gothis Moesiam habitantibus interfuit, hi tamen Gothi, licet a caeteris fratribus anterius discesserint, certo autem linguam cum istis communem habuerunt. Immo et documenta gothica quae ad nos usque pervenerunt, quaeque dominantibus Ostrogothis in Italiam prodierunt, eodem sermone omnino sunt conscripta, quo Bibliorum versiones; jam vero si Ostrogothi hac eadem lingua loquebantur, ergo et Wisigothi, quorum pars Moesiam incolebant. Igitur sermo noster omnibus Gothis communis erat, coll. § 4. »
 § 2. Gothica lingua ad indogermanicam stirpem attinet, et e germanicae familiae linguis ea est, quae antiquissima monumenta praebeat; ita ut, prima certo omnium scripta, in sua sinceritate ad nos usque servata pervenerit.
 « In his hodiernis temporibus apud exteros ( Germaniae ) probare tentatum, est Gothos ad germanicam stirpem non pertinere; inter alios Stephanus Horvat Tudományos Gyütemény 1834, 4 fascicul.) eos habet ut gentem sociam simul et parentem Hunnorum, Polovtzium 4 , Comanorum 5 , etc. Sed erravit vir doctus deceptus nomine arabico Guss pro Us vel Uz 6 , qui verisimiliter idem sunt ac Cumani. Ad aliam stirpem etiam adscriberentur Gothi, si unum et idem ac Getae esse crederentur, vid. § 1; sed de facto Gothi nihil habent commune cum Getis, nisi quod, ad utramque ripam inferioris Danubii vicini degentes, quandoque commixti habitaverint. Caeterum Gothos germanicae originis esse tum ex Ethnographia tum e Linguistica constat, nec jam a nemine in dubium revocatur. »
@@ -64,7 +63,7 @@ INTRODUCTIO.
 « Licet principium non retractemus, quod in praetatione ad glossarium 7 exposuimus, nec nostro in animo sit relationes gothicae linguae ad sanskritum et alios Asiae cognatos sermones discutere et exhibere, attamen hic apprime venit quod Bopp ( Conjugationssystem p. X) de his respectibus dicit: « ich glaube Sanskrit zu lesen, wenn ich den ehrwürdigen Ulfila lese; seine Sprache hält, so zu sagen, die Mitte zwischen Sanskrit und Deutsch, » id est, sanskritum credo legere, venerandum Ulfilam legens; ejus enim sermo medius stat inter sanskritum et germanicum. Hoc insuper absque exaggeratione verissimum est et animadversu dignissimum ad notandam affinitatem gothici cum aliis germanicae familiae sermonibus, quod Bopp (Vergleichende Grammatik I, p. 115 ** et II, praef. p. VII sq.) dicit: « das Gothische ist der wahre Ausgans- und Lichtpunkt, der wahre Grundpfeiler deutscher Grammatik, das germanische Sanskrit, » id est, gothicum esse lucis et explanationis fomitem verumque germanicae grammaticae cardinem, uno verbo, germanisantem sanskritum. Miram optionem praebet Castillionaeus de relatione gothicae linguae ad alias germanicas: cum enim quamdam Fuldae annotationem legerit, ubi asseritur gothicum nullius germanicorum sermonum exclusive fundamentum esse, sic sensum suum illustrare non dubitat (Corinth. II, praef. p. IV, sq.) : « Aut idem evenit de gothica lingua, quod serius de latina, quae cum quasi mater et fons facta esset plurium affinium linguarum, licet in his multae latinae voces obsoleverint, tamen in unaquaque per innumeras reliquas est adhuc conspicua; aut econtrario censeri potest, quod germanica gente Gothorum aevo magnam Europae partem occupante, in pluresque populos divisa, dialectorum copulatio Gothorum linguam mixtam reddiderit. » Sed animadvertere obvium est, nec quisquam inficiabitur, quod gothica, superior germanica, islandica, etc., singulae tandem linguae, ex unica stirpe communi proveniant; jam vero tantum contendimus gothicam prius quam caeterae exortam fuisse, licet de hoc ortu plura nos fugiant. Si enim verum esset, ut olim, auctore Jornande, per longum tempus creditum est, atque etiam nunc amore patriae apud Suecos creditur (Geijer, Geschichte schwedens, german. interprete Lefflerio, I, 10 sq.), quod scilicet continentis Gothi iidem sint ac Scandinaviae (vid. contra Zeuss, 403, 437; Grimm. praef. ad gramm. servicam Wuki Stephanowitsch p. XXIV *, tunc arctissimae simul et pleraeque affinitatis relationes septentrionales linguas inter et gothicam sine dubio innotuissent; jam vero res non ita se habent; et maxima gothici sermonis affinitas ad superiorem germanicum refertur. Haec porro affinitas potissimum apparet in admotione, et praecipue in vocalisatione et similitudine specierum flexionis, quadam insuper gothici relatione ad scandinavicos sermones in vocalium expulsione (gall. déplacement ). Gr. Gr. LI [1a edit.] I, 8, 9 [3a edit.]) existente. Si quid vel quid majus ex aliis orientalium Germanorum, Longobardorum scilicet, Herulorum, Rugiorum 8 , Thuringorum, Marcomanorum et Quadorum 9 (gall. les Quades ) linguis superstes fuisset, in eis probabiliter inveniremus quo conjungantur gothicus sermo et vetus sup. germanicus; idemque de caeteris germanicae familiae linguis dicendum est. »
 
 
-[0885] {#pl.18.0885}
+[885] {#pl.18.885}
 § 4. Quoad dialectos gothicae linguae, nihil certi definiri potest.
 « Nec in quibusdam duplicibus formis, ut aglaitei et aglaiti, nec in nonnullis variis scribendi modis, ut gaþarhjan pro gatarhjan, vestigia dialecti legitime quaererentur, quemadmodum contendit Castillionaeus II Corinth. praef. p. VI et ad Galat. II, 11; quippe cum in priori casu si diversa est forma, diversa significatio cogitari possit, et in posteriori, menda sit librarii, qui etiam alibi þ in t frequenter commutat. Quin immo, etiamsi in his vel aliis ejusmodi casibus certa dialecti deprehenderetur discrepantia, nulla tamen utilitas nobis exinde oriri posset, nescientibus cuinam dialecto haec vel illa pertineant.
 « Ut gothicae affines Grimmius ( Gr. I, 2 [3a edit.]) habet Gepidarum, Vandalium, Herulorum et forsitan Bastarnarum 10 linguas. Procopius expresse dicit ( De bello vandal. I, 2) quod Wisigothorum, Vandalium et Gepidarum erat φωνὴ μία, γοτθικὴ λεγομένη. Sed ex mera certe conjectura, quam Zeuss (p. 441) et ipse Grimmius admittere repugnant, Procopius Vandales ejusdem stirpis atque Gothos credit, cum vandalica nomina, quae ad nos pervenerunt, conspicuum discrimen a gothicis evidenter praeseferant. Si enim, fide huic γοτθικὴ λεγομένη habita, concludi posset linguam eam esse, quam Constantinopoli gothicam vocabant, ejus identitas cum nostra gothica periculose assereretur. Equidem Gothi presbyteri Vandalium doctores erant (coll. Zeuss p. 453**); sed exinde non sequitur eosdem fuisse utriusque populi sermones, quemadmodum ex vehementibus Saviani diatribis in arianismum Gothorum et Vandalium (a Massmanni Skeir. p. 109 allatis), necnon et ex auctorum silentio de vandalica bibliorum versione immerito conjiceretur cum Castillionaeo (ad Philipp. p. 65) Vandales gothica versione non fuisse usos. »
@@ -72,55 +71,55 @@ INTRODUCTIO.
 « Exaggerat certo Castillionaeus dicens (Corinth. II, praef. p. IV) : « Vix unum aut alterum superest linguae gothicae vocabulum, cui aliud affine aut in recentioribus germanicis dialectis aut saltem in vetustiorum reliquis non inveniatur; » non pauca econtrario dantur gothica vocabula, quibus in tota germanicarum dialectorum serie, et quantum scire possumus, affinia reperiantur, vid. praef. ad glossarium. Sunt equidem nonnulla vocabula gothica, quae in reliquiis germanicarum linguarum deperdita, ex indicis explicantur (vid. Bopp, Conjugationssystem p. X) , quaeque sanskrita praesertim germanicis idiomatibus suppeditavit; sed alia sunt longe plura, quae Gothi ex alieno fonte hauserunt, coll. Grimm. Gr. I, 9 [3a edit.]. De slavicis et lithuanicis jam in praefatione ad glossarium mentionem fecimus; quoad finnica, ea sunt sane quae Ihre ( Ulfil. illustr. p. 266) jam scythica merito vocavit, quaeque eo magis nunc hodie illustranda sunt, quod eorum relatio ad germanica statuta sit. Porro ex his nonnulla eadem remanent in utroque sermone, ut goth. paida, finn. païta (quoniam p in gothicis vocabulis mutum occurrit); et alia plurima gothicis congruentia Grimmius (in opere periodico Hoferii ad scientiam linguae I, 10 sqq.) exhibet, nec supponit vir ille doctus quin alterutra lingua ab alia mutuata sit. Scilicet: goth. maþa finn. mato marei meri namo nimi meki miekka mulda multa ahana akana runa runo (poema) gulþ kulta aiþei äeti dauhtar tytti quibus et sequentia addi possent: goth. sama finn. sama manags moni mitaþ mitta hansa kansa audag autuas miton miettiä aggvu angen vasti waatet waþo wahto auþja autia kiusan kiusata vald-ufni walta hlaibs leibä coll. Castill. ad Timoth. II, I, 5.
 
 
-[0886] {#pl.18.0886}
+[886] {#pl.18.886}
 « Ab Hunnis nomina propria tantum, auctore Jornande (p. 90 Lindenb.), mutuati sunt Gothi; Romanorum autem multo minor in gothicam linguam extilit influxus, qui tamen ex eo facile explicatur, quod lingua latina ad totam Moesiam extenderetur, quique majorem fuisse videretur, si gothica scripta eo tempore composita quo Gothi superiorem Italiam romanasque Galliae et Hispaniae provincias incoluerunt, penes nos fuissent. E latino sermone mutuatus est gothicus vel admisit: militon (militari), kavtsjo (cautio), laiktjo (lectio), assarjus (assarius), aurali (orale), faskia (fascia), kaisar (caesar), karkara (carcer), kapillon (capillus), lukarn (lucerna), kumbjan (cumbere), pund (pondo), etc. E Graecis autem majorem influxum experti sunt Gothi ad Danubium habitantes, quippe qui semper foederati remanserint cum metropoli imperii graeci, ex quo christianismum receperant et inde e graeco fonte Bibliorum versionem hauserint. Sic e Graecis mutuati sunt, ex. gr.: markreitus (μαργαρίτης), pistikeins (πιστικός), spyreida (σπυρίς), aipistaule (ἐπιστολή), ackklesjo (ἐκκλησία), paurpaura (πορφύρα), drakma (δραχμή), smyrn (σμύῤῥον), saban (σάβανον), apaustaulus (ἀπόστολος) etc. Sed quam facile decipi possit, qui vocabulorum consonantiam nimium urget, patet ex Castillionaei annotatione ad Corinth. I, XIII, 1, qua vir ille doctus, de klismoklis disserens, haec graecae originis manifeste esse contendit, cum aliunde hoc inter nota Graecorum instrumenta nunquam annumeratum fuisse certum sit.
 
 
-[0887] {#pl.18.0887}
+[887] {#pl.18.887}
 « Nullus autem alienus influxus apparet in flexionis forma; nam influxus vocari nequit, quod saepius nominibus propriis, ex alieno fonte desumptis, aliena sit flexio vel alienam imitans, vocabulis indigenis nihil simile experientibus. Nec in syntaxim exteri ullo modo influxerunt; ita saltem ab omnibus prius admittebatur, quam de versione ulfilana e graeco serviliter facta actum est, vid. prolegg. ad Ulfilam. Quos autem hellenismos agnoscimus, etiam ad indolem gothicae linguae accommodantur, cum et non praeeunte graeco alibi occurrant, ut, v. g., attractio; qua de re vid. syntaxim. »
 § 6. Quod de litteratura gothica ad nos usque pervenit, non nisi inops et indigens est; praeter enim fragmenta Bibliorum versionis et quae Skeireins nomine nota sunt, quaedam tantum insulsae superstites sunt reliquiae.
 « Quod litteraturam proprie efficit, prius apud omnes populos apparuit, quam ipsa litteratura, carmina scilicet et cantiones; jam vero rem eamdem apud Gothos sese habuisse constat ex vocabulis indigenis, quibus ad illa designanda utebantur: cantio enim (ὠδή) hic dicitur saggvs (Eph. V, 19; Col. III, 16) , a siggvan (ἄδειν); et carmen, liuþ, a liuþan (Rom. XV, 9) , pro ψάλλειν etiam usurpato. Praeter has designationes generales, dantur et nonnullae appellativae, ut pro hymno, hazeins (ὕμνος Eph. V, 19; Col. III, 16) ; in naiteins (coll. vet. lith. neizjan, Gf. II, 1128), quod Mc. II, 7; III, 28; Luc. V, 23, pro βλασφημία ponitur, stirps germanica facile agnoscetur, qua ironicum et declamatorium carmen exprimitur, tali carmine apud Gothos forsan neiþ vocato, ut apud vet. septentr. nid, coll. Gf. II, 1031. Carminibus religiosis nulla fuerunt propria vocabula, vel saltem Bibliorum interpretes e graeco psalma (Luc. XX, 42) vel psalmo (Cor. I, XIV, 26; Eph. IV, 8 marg.; V, 19; Col. III, 16) mutuati sunt, licet proψαλμός etiam liuþ (vid. supra) usurpare potuissent. De gnomis vid. infra. Aenigma vocabatur frisahts (Cor. I, XIII, 12) ; similitudo, gajuko (vid. glossar. h. v.); fabulae, parabolae, narrationes, spill (vid. glossar. h. v.). Non solum autem fuisse cantus apud Gothos ex eo concludimus, quod propriis nominibus designentur, sed etiam ex expresso Jornandis testimonio, qui eos tum cantiones (p. 93 ed. Lind.), tum carmina (p. 83) vocat, affirmans insuper historicos et heroicos fuisse cantus, in quibus, ex. gr. Gothorum exitus e Scandinavia in continentem, Vandalium subjectio, eorum per Scythiam ad mare Nigrum transitus (p. 83), immo « facta Ethesparmae, Hanalae, Fridigerni, Vidiculae et aliorum, quorum in hac gente magna opinio est, quales vix heroas fuisse miranda jactat antiquitas (p. 86), » celebrabantur. Quoad vero rhythmum horum carminum, nihil omnino novimus; fuerunt probabiliter iterativa, quemadmodum caeterorum Germanorum cantus; certum est autem ea heroico Graecorum metro non fuisse induta, uti infeliciter Massmannus de versu in epist. ad Tit. I, 12 laudata conjecit. Caeterum nec erant nec fuerunt scripturae mandata, sed, ut mos erat apud alias germanicas gentes, a certis cantatoribus orali modo tradebantur. Jam vero nos fugit gothicum horum cantatorum nomen; nam liuþarjos, ut Hebraeorum cantantes levitae (ἄδοντες) apud Esr. II, 41 et Neh. VII, 1 gothice vertuntur, dici nequeunt, quippe cum Hebraei more nostro, Germani autem more potius recitativo, conjunctis citharae modulationibus (Jornand. p. 86) canerent. Atqui eo modo canere gothice est siggvan, et compositum ussiggvan, id est, recitare (ἀναγινώσκειν), unde saggvjans his cantatoribus nomen accommodatius. Quoad rationem quare Gothorum carmina scripta non fuerint, facile percipi potest. In pristinis enim temporibus hic non erat usus, et posito quod Gothi ante ulfilanam aetatem scripturam habuerint (vid. § 11) , haec carminibus obvia et congruens fuisse creditu difficile est. Cum autem ea scriptura illis fuit, quae conveniret, deerunt Moecenae, nec litteris libenter indulgere potuerunt, nisi cum politica quiete gaudentes, patrios mores simul et amorem propriae litteraturae recepissent. Adde etiam quod apud Gothos scriptura diu solis presbyteris fuerit reservata, presbyterique ad defendendam et propagandam religionem ea primo usi sint, et consequenter carminibus indulgere non potuerint, etiamsi mens illis fuisset.
 
 
-[0888A] {#pl.18.0888a}
+[888A] {#pl.18.888a}
 « Non pauci etiam, quodam loco Jornandis innixi, crediderunt pristinis Gothis scriptas leges fuisse. Hic locus, etiam sub alio respectu conspicuus, sic se habet, p. 93 Lind.: « Diceneus omni pene philosophia eos (Gothos) instruxit: nam ethicam eos erudivit, ut barbaricos mores ab eis compesceret; physicam tradens, naturaliter propriis legibus vivere fecit, quas usque nunc conscriptas bellagines nuncupant; logicam instruens eos rationis supra caeteras gentes fecit expertos; practicen ostendens in bonis actibus conversari jussit; theoricen demonstrans signorum duodecim et per ea planetarum cursus omnemque astronomiam contemplari docuit, etc. Elegit prudentiores viros, quos theologiam instruens numina quaedam et sacella venerari suasit. » Quamvis certum sit gothicam gentem non eo modo philosophice institutam esse, quo hic Jornandis locus indecente et indigesta eruditione plenus nos persuasos habere voluerit, hinc tamen Gothos non incultam gentem, sed de humanis et divinis, de terrestribus et coelestibus rebus varie eruditam fuisse consequitur. Jam vero sive vicinas sive remotas gentes comparantibus nobis constat, quibus eaedem fuerunt institutiones, quaedam collectio fuit sententiarum; sic Indis Puranas, Graecis Gnomi Hesiodique dies et opera, Scandinavis dives et poeticum sententiarum corpus (vid. Dietrich, Altnord. Lesebuch praef. XXXIII) , nec non et Germanis. Simile ergo sententiarum corpus apud Gothos invenire deberemus, et huic verisimiliter alludit supra laudatus Jornandis locus. Mentionem enim facit de quodam sententiarum corpore, scripturae mandato, nomineque Bellaginium indigitato. Sed quid hae Bellagines vel correctius Bilagînes (vel Bilageineis )? Pene omnes has habuerunt ut veras leges et, innuente Jornande, codicem legum gothicarum: inde nonnulli quaedam monumenta scripta ante Ulfilam fuisse censuerunt; alii de authenticitate hujus codicis dubitaverunt (coll. Manso, Gesch. der Ostgothen, 91 i), et equidem merito, cum nonnisi regnante Euricho, in saeculo scilicet quinto, Wisigothi codicem legum habuerint (Aschbach, Gesch. der Westgothen, 157). Sed contextus, si examinetur, hanc interpretationem minime justificat. Hic enim lacuna evidenter adest; nam quaecunque leges vel statuta supponi possint, nullus unquam philosophus, physicam docens, leges civiles tulit, et sunt hic ad physicam adscriptae, sed de investigatione tantum naturae et essentia rerum disseruit; deest igitur in textu scientia vere philosophica, Politia scilicet, seu vitae civilis institutrix: unde facile patet, quod erroris fundamentum in naturaliter jaceat, sic forsan semtentia primitive concepta: physicam tradens naturam rerum ut discerent, politiam docens naturaliter, etc. Non est insuper necessum, ut per has leges positivae intelligantur; sed econtrario legitime supponi potest, ea esse tantum naturalia aequitatis principia quibus vita civilis instituitur. Nec non et formulas incantationis et conjurationis, quales nobis e Graecis, Scandinavis et Germanis tradidit antiquitas, in voce cantiones locum Jornandis modo laudatum sequentes suspicari possemus, nisi etiam contextus ad minus usitatam significationem cantus vocem cantio restringere suaderet.
 
 
-[0889] {#pl.18.0889}
+[889] {#pl.18.889}
 « De Bibliorum versione, quae ad quartum circiter saeculum ab Ulfila incoepta, ab alio, nisi forsan ab eo ipso continuata fuit, jam supra in prolegg. ad ulfilanum textum quaestio fuit. Quoad vero Skeireins, hoc aliud gothicae litteraturae majus fragmentum a Massmanno editum, ad quodnam tempus referendum, utrum versio sit vel originale scriptum, denique a quonam Gothorum doctore confectum sit, hoc adhuc in dubio remanet, coll. Löbe, Textberichtigung der Skeireins, Altenburg 1839.
 « Plures insuper alias versiones theologicosque tractatus plures conscripsit Ulfilas, ut e documentis primo recenter consultis et a Waitzio ( Ueber das Leben und die Lehre des Ulfila, Hannov. 1840) editis indubitanter constat; ibi enim dicitur (pag. 14) quod: « et ipse (Ulfilas) tribus linguis (graeca, latina et gotica) plures tractatus et multas interpretationes volentibus ad utilitatem et ad aedificationem, sibi ad aeternam memoriam et mercedem post se dereliquit. » Ad anteriorem epocham pertinet historicum opus ab Ablavio, et geographica scripta, vel potius quoddam itinerarium totius Germaniae ab Athanarito, Hildebaldo, Markomiro, ad sextum saeculum conscriptum, quodque geographus Ravennas saepissime refert (vid. Grimmium Gr. XLVI [1a edit.]) .
 
 
-[0890] {#pl.18.0890}
+[890] {#pl.18.890}
 « Ad litteraturae dominium referenda sunt nec Calendarium gothicum, nec gothicae subscriptiones nonnullorum documentorum in Italia latine conscriptorum (vid. goth. glossar. praef.), licet nobis magni sint alias momenti; multo minus ea spuria quae Massmannus multis quidem sudoribus comparata, e fonte nimium fallaci hausit, et in opere periodico Hauptii Alterthum I, 294 sqq. nomine gothicorum minorum inscripta in lucem edidit, coll. § 7. »
 § 7. Gothica lingua non nisi brevi tempore floruit; in Moesia nobis extinguitur, sese extinguentibus indigenis Gothis a torrente novorum populorum in Danubianas regiones irruentium; in occidentalibus autem terris, ubi Gothos Ostro-et Wisigothi supplantaverunt, haec probabiliter prius quam populus ipse, influente latino sermone, extingui debuit.
 « Gothica lingua in litterariam provecta, vel saltem primo scriptura stabilita est in Moesia, ubi scripturam Ulfilas adinvenit (vid. § 11) versionemque Bibliorum incoepit. Hic floruit gothicus sermo, etiam mortuo Ulfila (383), ut ex Tertulliani 11 epistola circa an. 403 scripta patet. Haec porro epistola (Hieronymi operum tom. I, epist. CVI; Patrol. tom. XXII, edit. Migne; epp. II, p. 626 ed. Paris.) responsum continet Sunniae et Fretelae, Gothis presbyteris, de nonnullis Veteris Testamenti locis divum doctorem interrogantibus, quaque non ad institutionem oralem tantum, sed ad quoddam opus scriptum certo usi sunt. Quin immo ad nonum usque saeculum apud Gothos Danubii inferioris, ut Walafrido Straboni a missionariis narratum est, in gothico sermone divina officia recitabantur. « Gothi, inquit (De rebus eccles. 7), qui et Getae, eo tempore, quo ad fidem Christi perducti sunt, in Graecorum provinciis commorantes, nostrum, id est theodiscum sermonem habuerunt, et, ut historiae testantur, postmodum studiosi illius gentis divinos libros in suae locutionis proprietatem transtulerunt, quorum adhuc monumenta apud nonnullos habentur. Et fidelium fratrum relatione didicimus, quod quasdam Scytharum gentes, maxime Tomitanos, eadem locutione divina hactenus recitari officia. » Cum autem Olaus Rudbeck (Atlant. III, 210) narrat, quod sua etiam aetate (in saeculo 17o) in plurimis Walachiae locis vestigia gothici sermonis supererant, hoc ad fabulas adscribendum est, quibus abundat hujus auctoris opus; immo etiamsi verum esset, ut ille affirmat, quod ipse viderit hominem quemdam ab his regionibus ad regem Suecorum legatum, qui Ulfilam gothice legeret, hinc tamen gothicam linguam tunc temporis in Walachia extitisse immerito concluderetur. Castillionaeus equidem (II Corinth. p. 83) haec gothicae linguae vestigia in ista regione per Saxones Transylvaniae colonos explicare potuit; quis autem credat Saxonem Ulfilam eo modo legere potuisse, ignotis scriptura linguaque gothicis?
 
 
-[0891] {#pl.18.0891}
+[891] {#pl.18.891}
 « Quoscunque Gothi subjecerunt populos, eis nunquam suum idioma imposuerunt, jura patriosque mores simul atque linguam servari permittentes. Ea fuit in Italia Ostrogothorum agendi ratio. Hic in medio relinquemus, utrum Manso punctum tetigerit, dicens ( Geschichte des ostrogoth. Reichs, 135) Gothos intellexisse, quod a legibus et sermone Romanorum nonnisi discere et accipere possent (nam vir ille doctus mirifice de lingua gothica putat, cum vulgo contendens eam nondum satis perfectam fuisse, ut necessarias vitae civilis cogitationes exprimere valeret); sed de facto gothica lingua nullo modo apud Italos introduci potuit: peculiares enim sunt casus peculiaribus explicandi rationibus, cum Romani quidam gothice locuti sunt (coll. Cassiod. 8, 21); econtra nova haec regio urbana moribus, productionibus opulenta, voluptatibus unica, Gothorum adeo animos seduxit, eorumque nationalitatem infirmavit, ut jam Theodoricus ad gymnasia romana frequentanda suos innixe incitaret. Quod autem in Italia Gothi gothice locuti sint, hoc probatur tum ex inscriptionibus neapolitani et aretini documenti, tum e sejunctis tribunalibus Gothorum et Italorum (de quo suum sensum aperuit Glöden, Das römische Recht in ostgothischen Reiche, Jena 1843); et verisimillimum est reliquias omnes gothici sermonis, quales nunc habemus, ex Italia fuisse deductas; coll. Castill. spec. IV et ad II Cor. p. 83; W. Grimm. Jahrb. der Lit. XLIII, 29.
 « Nec ulterius Wisigothi in victoria abutendo progressi sunt, postquam in Franciam et Hispaniam irruissent; quemadmodum enim in sacris, ita et in profanis tolerantes se praebuerunt. Gothi ipsi suos mores, leges sermonemque per ducentos annos servarunt, donec regnante Reccaredo (601) Romani fierent. Hic enim Gothos et Romanos sibi subjectos unum populum unamque gentem effici desiderans, in hoc consilio exsequendo, influente clero, totus incubuit. Itaque tulit legem ad utrosque pertinentem; cum autem subjectorum Romanorum longe major esset numerus, lex ista latine redigi debuit, ita ut latinus reipublicae sermo factus sit; christianae fidei devotus erat; hinc divina officia latine celebrari jussit, ita ut hujus Ecclesiae sermo deinceps latinus fuerit; aulicis suis nomina latina dedit, ita ut aulica lingua jam latina evaserit (coll. Aschbach, Gesch. der Westgothen, p. 230 seq.); confectis his mutationibus, poteratne gothica scriptorum lingua superesse? Equidem lingua in ultimis temporibus dominationis gothicae paulatim ab ore populi decidere visa est, et exceptis paucissimis germanicis vocabulis, quae in hispanica inducta sunt (coll. goth. glossar. praef.), nonnulla tantum e rusticana Hispaniae dialecto, quae forsan non sine ratione germanica (a vet. germ. gau, rus, gauer, ruricola) nuncupatur, ex germanicis illustrantur, ut: ledro, sinister, goth. hleidumea, a stirpe hleid, led; mundo, facies, goth. munþs, os; etiam fortasse godo, dexter, goth. god, bonus (ut aliunde expressio dexterum latus significans etiam pro bono valet); navio, corpus, cadaver, goth. naus, navis; anclas, manus, goth. agga, articulus, corpus, coll. angl. ancle, infer. germ. enkel. Neque in his investigationibus longius progredi licet, cum alia nonnulla, specie germanica, romanae tamen sunt originis, ut: asas, aures, equidem goth. ausa, sed hispan. asa, auris; meter, comedere, equidem goth. matjan, sed hispan. meter, introducere; bufar, clamare, vocare, equidem goth. vopjan, sed hispan. bufar, mugire; ipsum navio hispan. navio (navis) esse posset, coll. Vocabulario de Germania an den Romances de Germania, editum a Joan. Hidalgo, Madrid 1779. Ex gothicis scriptis, quae ad nos pervenerunt, ullum in Hispania confectum fuisse cum quadam certitudine statuere non possumus; qui enim codicem carolinum et fragmenta Veteris Testamenti hic composita fuisse assereret, eo fundamento nixus, quod prior originibus Isidori hispalensis superscriptus sit, et posteriora textui complutentsis Bibliae conveniant, intolerabilem tueretur sententiam. Neque tamen audiendus est Lembke ( Gesch. Spaniens I, 245) dicens: nullum superesse vestigium, ex quo deduci possit, in Hispania gothice scriptum fuisse; qua de re coll. Massmannum in Hauptii Zeitschrift I, 378. Caeterum si gothici libri commemorantur, non equidem quod gothico sermone fuerint compositi, sed quod ad officium gothicum, id est, ad liturgiam generalem, a concilio Toletano in ecclesia gothica Hispaniae et Septimaniae introductum ut libri rituales pertinerent (Aschbach, 350).
 
 
-[0892] {#pl.18.0892}
+[892] {#pl.18.892}
 « Constantinopoli, in qua civitate ad finem versus quarti saeculi et initium quinti schola, curante Chrysostomo, aperta fuerat, ut Gothi gothice docerentur (vid. Massmann. Skeir. 91) , de gothico sermone saepius quaestio est; hic etiam saeculo decimo memoratur adhuc quoddam Gotthikon apud Constantin. Porphyrogen. de Caeremon. aulae byzant. I, 83. Hoc porro Gotthikon non proprie cantus erat, sed species ludi vel spectaculi (et expresse dicebatur παίζειν τὸ γοτθικόν), nono die duodecim noctium, in imperiali palatio inter epulas a Venetis et Prasinis introductum. Duo erant castra: ex utraque parte duo Gothi, qui, veste pilosa induti faciemque larva cooperti, sinistra manu clypeum, dextra autem virgam gerebant. Cantus, qui spectaculum comitabatur, alternis vicibus referebatur partim graece a choristis, partim barbare a Gothorum persona indutis. Jam vero hi posteriores ludum aperientes, mediis strepitibus clypeorum virgis percussorum pleno ore clamabant: tul, tul! tum orbico motu ludum componentes, iterumque ad utramque partem secedentes, comitantibus panduris 12 , recitabant: « Γαύζας· βόνας· βηκηδίας· ἅγια· γαυδέντες· ἑλκηβόνιδες· ἐνκέρτυς· ἅγια· βονα· ὥρα· τούτου· βάντες· βόνα ἀμόρε· ἐπισκύαντες· ἰδεσαλβάτους· νανά· δέους· δέους· σεβακιβα· νανἀ· δαιμονογυγγύβελε· γυβίλους· γυβέλαρες· νανά· γυβίλους· γυβέλαρες· νανά· τοῦ γεγδεμα· δὲ τούλβελε· νικάτω τουλδο· νανά. » Deinde vocabula graeca sequebantur, quibus haec barbara iterum succedebant: « ἰβερ· ἐβεριεμ· τοῦ ἰγγερουα· γεργερεθρω· νανά· σικαδιασε περέτουρες. Quae verba ad cum finem tantum huc attulimus, ut unicuique pateat quod cantus ille (nam sine dubio verba sunt cantus) non gothicus sit, quodque ipsius auctor, sive sponte sua, sive alterius consilio, gothicitatem, ut ita dicam, horum verborum hebetasse videatur, cum asserat Gothos dicere τὰ Γοτθικὰ ἅτινά εἰσι ταῦτα. Hic vero nomen Gothorum conspicuum est. Undenam igitur huc venire potuerunt Gothi, qui aliis gentibus germanicis in imperio constantinopolitano imperatorumque aula jam ex aetate justiniana cesserant? Nonne hi Gothi dicti, vel potius Jutae 13 erant illi inferioris Germaniae incolae, qui sub imperatoribus ut Barangae stipendia merebantur aulaeque vacabant? Saltem refert Georgius Kodinos de Offic. aul. Constant., p. 90, quod hi Barangae primo anni incipientis die Caesarem κατὰ τὴν πάτριον γλῶσσαν αὐτῶν, ἤγουν ἰγκλιστί, congratulari solebant. Quoad ludum vel spectaculum Gothorum dictum, plane congruit cum sueco Julbock et inferioris Germaniae incolarum Schoduvellopen (sup. germ. Schauteufellaufen, gall. la course au diable ), quod a Ducangio Cervula (vid. h. v.) explicatum et a nonnullis mediae aetatis auctoribus etiam Jottici nuncupatum, a Reiskio autem ad Const. Porphyr. p. 112 Lips., male ludi gothici dicitur. Quod unicum germanicam stirpem sapit vocabulum in isto Gotthikon, estἀμπαατῶ, quo choristae bysantini Gothos adhortabantur, ut saltationem inciperent. Gothice deduceretur a andbahtjan, sed sub hac forma ἀμπαατῶ, nordgermanico ambaht, etc., magis congruit, vid. goth. glossar. Neque praetermitti potest, quod γούνας ( gunna, pelliceae vestes), quibus induebantur Gothi, ad inferiorem Germaniam (Saxoniam) pertineant, in anglico gown, toga, asservatae; vid. Reiz l. l. p. 113. Nihil etiam gothici in hoc Gotthikon invenire potuit Massmannus (in Hauptii Zeitschrift I, 366 sqq.); et jul a tul longius aequo peteretur.
 
 
-[0893] {#pl.18.0893}
+[893] {#pl.18.893}
 « Diutissime superfuit gothica lingua, si tamen viatoribus fides adhibenda sit, in Taurica Chersoneso (gall. Crimée ), ubi Gothi tetraxiti habitabant. Referente Procopio (De bell. goth. IV, 4, 5) , hoc primus omnium agnovit brabantinus Minorit Wilhelm Ruysbroek ( Rubruquis ), qui anno 1253 hanc regionem peragravit, cujusque unica relatio: « inter quos erant multi Goti, quorum ydioma est teutonicum, » ab interpretibus maxime deformata fuit, vid. Massmannum l. l. 351; aliquid vero certius invenitur apud Josaphat Barbaro, qui anno 1436 a Venetis Asow in urbem legatus est: Gotthi, inquit, parlano in todesco, et so questo, perche havendo un famiglio todesco con mi, parlavano insieme, et intendevansi assai ragionevolmente, cosi come si intenderia un Forlano con un Fiorentino, id est, lingua teutonica utebantur Gothi; idque compertum habui, quod cum apud me teutonica familia esset, cum illis loquens, intelligenter audiebatur et vice versa, eodem prope modo ac si Forlanus et Florentinus inter se colloquerentur (apud Ramusium II, 97) ; Busbeck, qui annis 1557-64 ut Imperii legatus Constantinopoli degens duos viros cognoverat, a Crimensibus Constantinopolim missos, in Legationis turcicae epist. IV, p. 2577 (edit. Francf. 1595) recensionem exhibet vocabulorum quae, sine dubio germanica, pro magna parte omnino sunt gothica, ex. gr.: Plut, germ. Blut, sanguis; stul, germ. Stuhl, sella; hus, germ. Haus, domus; wingart, germ. Weinberg, vinetum; reghen, germ. Regen, pluvia; bruder, germ. Bruder, frater; schwester, germ. Schwester, soror; alt, germ. alt, vetus, senex; salt, germ. Salz, sal; fisct, germ. Fisch, piscis; handa, germ. Hand, manus; brunna, germ. Brunnen, puteus; schwalt, mors, vid. apud Massmann. l. l. p. 357 sq. Sed nomen Gothorum circumeundo deperditum esse videtur, neque hodie ulla hujus sermonis vestigia jam inveniuntur, vid. Pallas, Voyages dans les gouvernements méridionaus de l' empire de Russie, II, 396 sq.; coll. Zeuss, Die Deutschen p. 432 sq.; Castill. Spec. XXIII sq. »
 
 
-[0894] {#pl.18.0894}
+[894] {#pl.18.894}
 § 8. Quamvis gothica lingua nobis mature extincta fuerit ejusque litteraturae nonnisi paucissima fragmenta ad nos usque pervenerint, quae tamen supersunt abunde sufficiunt, ut ejus linguae notitiam perfectissimam comparemus; ex his enim sermonis thesauro, formatione, conspicua qua in alia idiomata vertitur facilitate cognitis, hinc grammaticale artificium construere possumus. Caeterum neminem fugit gothicam grammaticam, grammaticae Germanorum praecipue congruere.
 « Gothos non esse rudem barbaramque gentem, uti de his et aliis Germanis olim fama erat nuncque est hodie, jam Grimmius (Gr. XLVI [1a edit.]) comprobavit; neque in perficienda lingua segnes fuisse jam confessi sunt mediolani speciminis editores, qui p. XII asserunt « aetate Ulfiloe Gothorum sermonem jam tantum fuisse, ut cum cultioribus linguis certare posset. » Hujus tamen confessionis adeo postea obliti sunt, ut Majus in praefatione ad tomum octavum novae collectionis scriptorum veterum iterum « barbariem linguae » gothicae commemoret, et Castillionaeus in annotationibus ad paulinas epistolas a se editas haud semel imbecillitatis et imperfectionis ut « linguam rudem » insimulet, immo semel asserat (ad Timoth. II, II, 16) in gothica lingua esse « usum licet per se absurdum, tamen gothicis scriptoribus utpote in lingua adhuc rudi haud infrequentem. » Adeo perdifficile est, ut qui alienae gentis est de nostro sermone 14 recte aestimare possit. Neque enim gothicae linguae vitio verti potest, quod nonnullis verbi formis careat, quibus alii sermones gaudent, cum eas constructionibus tam mire suppleat, multo minus, quod propria vocabula rebus et ideis non excuserit, populo prorsus ignotis; coll. goth. gloss. praef. Si igitur sermo iis indigeat vel pauper sit vocabulis, quibus marina designentur, non tam mirum est, quam fuisset, si gens iter per mare fecisset marique fuisset assueta; sed novum est indicium quod ab antiquis dicta de Gothis e Scandinavia emigrantibus eorumque navigationibus mera figmenta sint et fabulae (vid. supra § 1) . Quo enim pacto Gothi, quemadmodum septentrionales gentes sua skipbrot, skibbrud, skeppsbrote, ita skipabruka non formassent, si rem prius cognovissent? Praeterea mirumne ulli videri posset, quod Gothi nullum vocabulum pro nepote habeant, hunc per barne barna exprimentes? Nullo enim alio modo significatur apud veteres linguas: vet. norv. barnabörn, dan. boerneboern, suec. barnbarn, vet. sup. germ. chindeschind, chindo chind; etiam apud rec. sup. germ. kindeskinder, et cognatos sermones; quin immo apud Homerum nepoti nullum datur proprium vocabulum, sed aequivalenter exprimitur:παίδων παῖδες. Jam vero ex eo quod gothica lingua verborum ad civilem vitam pertinentium inopia laboret, Manso ( Ostgothen, 135) Gothos in Italia pedem non firmum posuisse infert; sed hoc tantum deduci potest, quod Gothi, gens candidis moribus assueta facilique imperio subjecta, non eam linguam haberent, quae Romanorum licentiam et vitia, decora et indecora prope infinita omnigenorum munerum exprimere potuisset. De caetero, quod certe negari nequit, si adhuc Longobardorum sermo ad efformanda nomina pene innumeralia munerum aptus est, cur hanc aptitudinem et Gothicus non habuisset?
 
 
-[0895] {#pl.18.0895}
+[895] {#pl.18.895}
 In eo gothica lingua potissimum praestat, quod synonymis ditissima sit; vocabula res et ideas omnino novas exprimentia efformare possit; possideat completas flectionis formas, et consequenter ea transponendi vocabula facultate gaudeat, qua, prosaicis auctoribus audaciam saxonicorum et borealium poetarum habentibus (Gr. Gr. IV, 552, coll. II, 920), poetae gothici, sub isto saltem respectu, parum sint desiderandi; orthographiam habeat adeo determinatam, ut scribentis arbitrio nihil relinquat definiendum; denique alienae litteraturae scripta, immo abstractas sententias in se facillime converti sinat (Gr. Gr. XLVI 1a edit.]; nostra prolegg. ad Ulfilam). Unde quod Ihre, Gloss. Suigoth I, 29 dicit: « linguam gothicam adeo cultam et concinnam esse, ut elegantia nulli, ne graecae quidem et latinae quidquam concedat, » verum est, quoad principium, quoad vero consecutionem, lingua diutius vivente, verum fieri potuisset.
 Utrum gothica lingua sit reipsa cognitu ita facilis, ut Majus et Castillionaeus semel asseruerunt ( Spec. VI: « neque ulphilana lingua perdifficilis est, neque ejus primorem notitiam quivis etiam sine magistro non brevi obtinebit ), e majori minorive cognitione, quam comparare velis, consequitur; hoc tamen bene compertum habeas, quod plusquam cognitione inchoata opus est, ut quis sana mente de gothico sermone judicare possit.
 
 
-[0896] {#pl.18.0896}
+[896] {#pl.18.896}
 § 9. Quae grammaticales annotationes de lingua gothica sive a veteribus sive a recentioribus conscriptae sunt, eas retulit Massmannus (in Hauptii Zeitschrift fur deutschen Alterthum I, 298 sqq.); quae vero grammaticae e peculiari textus ulfilani studio ab aetate Junii vulgatae sunt, eas Zahn ( Einleitung zum Ulfilas p. 61 sq.) commemoravit, suo modo dijudicans. Grammatica quae prima hujus nominis non indigna fuit, auctorem habuit Fuldan; primum vero sanae doctrinae corpus in germanica grammatica Grimmii reperies.
 « De indigenis Gothorum grammaticis non novimus; et aliunde sermo brevioris fuit vitae, quam ut corruptionis periculum adire potuerit, indigenarum grammaticarum causam communiorem. Gothicus alphabetus nonnullaeque regulae ad determinandam quorumdam sonorum prolationem primo inveniuntur apud viennense manuscriptum (Membran. Salisb. Nr. 140, olim Salisb. 71 fol. 20), quod Wilh. Grimmius (43o tomo Jarhbucher für Literatur, p. 5 sqq.) primo edidit, de quo vid. Massmannum l. l. 296 sqq.
 « Tum a Bonaventura Vulcanio vulgatus est libellus, auctore anonymo, hoc nomine inscriptus: De litteris et lingua Getarum sive Gothorum; cui adjunctus est Commentariolus de lingua gotthica, Leyden 1597, vid. Massmannum l. l. 311 sqq., qui nonnulla e textu excerpta et annotationes in nonnullas litteras nonnullorumque vocalium rectam prolationem continet: idem etiam invenire est in Gruterii inscriptionibus.
@@ -134,12 +133,12 @@ Utrum gothica lingua sit reipsa cognitu ita facilis, ut Majus et Castillionaeus 
 « Joh. von Ihre, De verbis Moesogothorum, in Büschingii collectione Scriptorum versionem ulfilanam et linguam moesogothicam illustrantium, Berlin 1773, 4o vol. p. 149-71.
 
 
-[0897] {#pl.18.0897}
+[897] {#pl.18.897}
 « Ejusdem, De nominibus substantivis et adjectivis Moesogothorum, 1769, ibid. p. 221-56.
 « Alb. Wellmanu, Das Gothische adjectivum, Stettin, 1835.
 
 
-[0898] {#pl.18.0898}
+[898] {#pl.18.898}
 « Ad. Ziemaun, Gothisch hochdeutsche Wortlehre, Quedlinburg, 1834.
 
 ### CAPUT PRIMUM. DE SCRIPTURA ET PROLATIONE.
@@ -148,23 +147,23 @@ CAPUT PRIMUM. DE SCRIPTURA ET PROLATIONE.
 ### A DE SCRIPTURA.
 
 
-[0897] {#pl.18.0897}
+[897] {#pl.18.897.2}
 A DE SCRIPTURA.
 § 10. Gothica lingua viginti et quinque litteras ( bokos ) habet, quae sequuntur: &agoth; a &bgoth; b &ggoth; g &dgoth; d &egoth; e &qgoth; q &zgoth; z &hgoth; h &dhgoth; dh (þ) &igoth; i &kgoth; k &lgoth; l &mgoth; m &ngoth; n &jgoth; j &ugoth; u &pgoth; p &rgoth; r &sgoth; s &tgoth; t &vgoth; v &fgoth; f &xgoth; x &wgoth; w &ogoth; o
 « § 11. Annotatio 1.--Adinventio gothicae scripturae Ulfilae adscribitur: Philostorgius (Hist. eccl. 2, 5) eum vocat « εὑρετὴν γραμμάτων οἰκείων, » et Socrates (Hist. eccl. 4, 32) asserit quod « γράμματα ἐφεῦρε γοτθικά, » quod plures alii deinde repetierunt (vid. Waitz, Leben des Ulfilas p. 51). Crediderunt equidem, asserente Jornande, quia Bilagineis scriptae fuerant (vid. § 6) , scripturae artem etiam ante Ulfilam apud Gothos notam et usurpatam fuisse, et eruditis italis vix credibile videtur, quod linguae iis pollenti dotibus, quas in suis operibus prodit Ulfilas, scriptura defuerit; si autem haec ratiocinatio legitima esset, cum deinde Castillionaeus (ad Philipp. I, 18) , ex eo quod gothica lingua futuro indigeat et interpretis oscitantiae de passivo convertendo nimium relinquat, eam rudem barbaramque improbavisset, exinde legitime concludi posset, etiam aetate Ulfilae nullam adhuc apud Gothos fuisse scripturam. Sed principium, quod organica sermonis perfectio e scriptura pendeat, nullo fundamento nititur (coll. W. Grimm. Deutsche Runnen, p. 45). Econtrario ostendit W. Grimmius cum multa argumentorum vi, jam in Bibliorum versione ideas scribendi, legendi, litterae, libri, plutei, etc., indigenis nominibus designari, vid. ad § 18. Waitz equidem (l. l. 53) artem scripturae apud Gothos jam ante Ulfilam retrofert; contendit autem, non eas litteras, quas induxit Ulfilas, sed runicas tunc in usum fuisse; conclusio sine scrupulo admittenda, ut quae speciosam contradictionem monumentorum ante Ulfilam scriptorum, et scripturae ab Ulfila adinventae, de quibus factis, historice loquendo, nihil est cur dubitemus, apprime explicet.
 « Jam vero ex tabula patet, gothicas litteras, nulla fere excepta, graecis latinisque plane congruere, ita ut nihil aliud fecerit Ulfilas, nisi has gothicae linguae accommodaverit. Hic vero quaeretur, plerisque gothici alphabeti litteris graecis et latinis convenientibus, quemnam horum alphabetorum suum Ulfilas fecerit? Cuinam etiam alii alphabeto tribuendae sint eae litterae, quae sive forma sive significatione neutri graeco latinove congruunt? Hic alphabetus ex omnium consensu runicus est, jam ante ulfilanam aetatem apud Gothos notus. Quoad primam quaestionem, Ihre ( Diss. de cod. argenteo et litteratura Maesogothorum ) et W. Grimm. (l. l. 28 sqq.), ne gothicum alphabetum e pluribus aliis arbitrarie exceptum esse faterentur, asserunt eum primitus fuisse jam ante Ulfilam ex eodem fonte atque graecum et latinum haustum. Quam contra sententiam non tantum militat, quod, ut certa fama est, Ulfilas gothicam scripturam adinvenerit, sed etiam quod characteres ipsi ita latinis et graecis conveniant, ut ad propriam et absolutam eorum formam cogitare non liceat; et insuper quis est iste pristinus alphabetus, gothici simul, graeci et latini parens? Eum equidem Ihre vocat pelasgicum, alphabetum nobis omnino ignotum; W. Grimmius nullum equidem affert, sed adeo inexpugnabilis est congruentia gothicarum litterarum cum graecis et latinis, ut fateri coactus fuerit graeco-latinum alphabetum e contactu populorum in gothicum rursus influxisse, quo confesso quaestio regreditur, non solvitur. Verum punctum tetigere Waitz (l. l. 51 sqq.) et Baumlein ( Untersuchungen über, etc., die Entstehung des gothischen Alphabets, 97 sqq.), qui graecum alphabetum ut gothici typum habent, licet e latino et, fateri debemus, runico quosdam characteres Ulfilas mutuatus erit. Ea erat etiam Jacobi Grimmii sententia, cum in praefatione ad servicam grammaticam Wuki Stephanowitsch p. X dicit: « Ulfilas legte seiner Arbeit das griechische und lateinische Alphabet mit Zuziehung runischer oder willkürlicher Zeichen fur die besondern Laute gothischer Sprache unter, » id est, Ulfilam opus suum instituisse ex graeco et latino alphabeto, quibusdam signis e runico vel arbitrarie exceptis, ut peculiares gothicae linguae soni scriptura repraesentaret; sed vir doctus contrariam sententiam recenter admisisse videtur, dicens ( Deutsche Grammatik I, 25 [3a edit.]): « In gothische Alphabet sint griechische und lateinische Buchstaben unter runische genommen verden, » id est, in gothico alphabeto graecas et latinas litteras interunicas exceptas fuisse.
 
 
-[0898] {#pl.18.0898}
+[898] {#pl.18.898.2}
 « Jam vero si quis absque partium studio gothicas litteras consideraverit, persuasum habebit ad graecum alphebetum pertinere; &agoth;, &bgoth;, &ggoth;, &egoth;, &zgoth;, &igoth;, &kgoth;, &lgoth;, &mgoth;, &ngoth;, &pgoth;, &tgoth;, &vgoth;, &ogoth;, &xgoth;; ad latinum: &dgoth;, &qgoth;, &hgoth;, &rgoth;, &sgoth;, &fgoth;, ita tamen, ut e prioribus plures etiam latinae sint, ut: &agoth;, &bgoth;, &egoth;, &igoth;, &kgoth;, &ngoth;, &tgoth;; ad gothicum tandem proprie spectant, sin forma, saltem significatione: &dhgoth; et &wgoth; e graecis Ψ et Θ; &jgoth; et &ugoth; e latinis G et n; si haec ultima littera formae latinae cursivi n minus congrueret, extranea esse posset vel forsan indigena (vid. § 12) . Runico autem nihil remanet adscribendum. Offensi sunt plures ex eo quod Ulfilas ex arbitrio quaedam signa elegisse assereretur; sed merito cogitari potest eum imprimis voluisse, ut suae linguae soni cum alienis signis quam maxime congruerent; porro quibusdam characteribus sonis non respondentibus et aliis sermonibus nonnullos sonos gothico proprios non habentibus, haec signa legitime pro libitu suo mutuari potuit, in hoc potius laudandus quam vituperandus. Etiam in quaerendis characteribus ad certos sonos accommodatis conati sunt Simonides et Epicharmos pro graeco alphabeto, Caesar Claudius, pro latino (vid. Schneider, Formenlehre der lat. Sprache I, 4 sqq.), Chilpericus, pro Francorum alphabeto (Gregor. Turon. Hist. Francorum V, 45) et imprimis Cyrillus slavicum alphabetum e graeco decucens.
 
 
-[0899] {#pl.18.0899}
+[899] {#pl.18.899}
 « Cum gothica scriptura etiam post Gothorum tempora commemoratur, non credendum est eam esse, quae in gothicis scriptis usurpatur. Gothica enim in Hispania vocabatur scriptura, quae alibi sub nomine toletanae indigitata, e gothicis et latinis litteris commista est, et a Francis assumpta (Aschbach, Gesch. der Westgothen , 353 sq.), concilio leonensi (1091) abrogata est. Necnon et in Italia runica signa improprie gothica nuncupata sunt, vid. Massmannum, Skeir. pag. XV et Hauptii Zeitschrift für deutsches Alterthum I, 377. Quod autem gothica scriptura in Italia asservata fuerit, et bresciana inscriptio primae tabulae in Specimine Ulfilae partium ineditarum hac eadem fuerit conscripta, hoc unico superstite monumento, stabiliter affirmari nequit, coll. Grimm. Jahrb. der Lit. XLIII, 21. »
 § 12. Annotatio 2.--Quod ad formam, habitum et potentiam litterarum attinet, erroneam Maji conjecturam (Spec. XVI) prius notare debemus, quod scilicet Ulfilas majorem et minorem alphabetum adinvenerit. Equidem in codicibus litterae majori minorive sunt statura, prout quam sedem occupant; sic majoribus litteris conscripta sunt initia capitum et versuum; minoribus vero, ubi textus extra lineam determinatam in margine conscriptus est. Sed utraeque litterae ejusdem sunt typi. Potiori jure, et ea forsan erat Maji sententia, distinxit Massmannus ( Die gothischen Urkunden von Neapel et Arezzo p. 6 seq.) scripturam rectam atque solidam ad manuscriptos codices, libros et inscriptiones usurpatam, alteram vero inclinatam et cursivam ad usus vitae quotidianos. In eo prior, ait vir doctus, a posteriori discrepat, quod nonnullae litterae, etiam absolutae, majores calami ductus admittant, dum in scriptura cursiva minori delineamento exarantur. Quod praeter &agoth; et &dgoth;, de &dhgoth; dicendum est. Hac scriptura cursiva etiam conscriptae sunt glossae et annotationes in manuscriptis codicibus, vid. tabulam ad Massmanni Skeireins, exceptis eis in codice argenteo existentibus, quae rectis solidisque, sed minoribus, licet pulchris saepe, et a scripturae textus distinctis litteris scriptae sunt; nonnullae tantum, ut quae ad Luc. VI, 27 et XVI, 13 pertinent, cursivam scripturam praebent, unde constat, eas sive diverso tempore, sive manu diversa fuisse conscriptas.
 
 
-[0900] {#pl.18.0900}
+[900] {#pl.18.900}
 « Quod ad diversum habitum quem nonnullae litterae in codicibus diversis prae se ferunt, nihil certi olim conjici potuit, quia deficientibus facsimilibus, merae delineationes, saepius infideles, praesto erant. Nunc vero facta sunt facsimilia omnium codicum: mediolanorum a Majo et Castillionaeo, viennensium a W. Grimmio, Skeireinsis et neapolitani documenti a Massmanno, codicum argentei et carolini a nobis, qui inde tabulam exscriptam instituimus.
 « Nunc vero de nonnullis litteris sint sequentes animadversiones:
 « &dgoth; Vid. infra § 13.
@@ -172,7 +171,7 @@ A DE SCRIPTURA.
 « &dhgoth; Nullo fundamento nixus conjecit Lye (Gram. goth. XXIX) , quod &dhgoth; ex conjunctis T et H evasisset, ita ut proprie fuerit , unde et denique &dhgoth;; vel ex duobus ex adverso positis &dgoth; (). Neque verius est, hanc litteram ex eo originem duxisse, quod semicirculus linea transversali figeretur (W. Grimmius, Runen 44) ; nam duo cornua diversis apicibus efformantur (vid. Tab.) . Datur et alia hujus litterae forma, qua, cornibus ad superiorem partem conclusis, graeco Φ assimilatur (W. Grimm. Wien. Jahrb. XLIII, 5) . Nec runico signo forma congruit gothicum (W. Grimm. Runen 44; J. Grim. Gram. I, 3) , licet in manuscriptis codicibus scriptura latina conscriptis illud pro &dhgoth; usurpetur. &dhgoth; forma idem est atque graecum Ψ (ps); sed Ulfilas pro ps illo non utitur, duplicem consonantem duplici signo reddens; cum autem nec in graeco nec in latino alphabeto characterem gothico dh respondentem inveniret, illud huic sono accommodavit. In visigothicis monetis pro graeco Θ gothicum &dhgoth; occurrit in CINDASVIN&wgoth;VS et &rgoth;&egoth;CC&egoth;SVIN&wgoth;VS (vid. apud Aschbach 360) , quia verisimiliter his posterioribus Gothis purus sonus dh sensim deperditus erat, cujusin locum th et, ablata aspiratione, t intrus sum fuit, sicut horum nominum terminationes etiam probant. Theodoricus Ostrogothorum rex, edicta sua subscribere debuit &dhgoth;&egoth;&ogoth;&dgoth; (vel &wgoth;&egoth;O&dgoth;), nam Anonymus Valesianus apud Muratorem (Antiq. Ital. II, 305) expresse dicit: « Theodoricus illiteratus erat et sic obruto sensu, ut in decem annos regni sui quatuor litteras subscriptionis edicti sui discere nullatenus potuisset, de qua re jussit laminam auream interrasilem fieri, quatuor litteras regis habentem TH&egoth;OD, ut, si subscribere voluisset, posita lamina super chartam, per eam penna duceretur, et subscriptio ejus tantum videretur. » Cum autem his verbis asseritur regem quatuor tantum litteris subscribere, TH&egoth;OD autem quinque constare, infelicius conjecit Reiske ad Constant. de Caerim. aul. bysantin. p. 140, edit. Lips., loco TH&egoth;OD aliquid aliud, forsan LEGI, legendum. Hinc facile solvitur Massmanni quaestio, Skeir. praef. p. X**), utrum Theodorici sigillum scripturam gothicam contineret.
 
 
-[0901] {#pl.18.0901}
+[901] {#pl.18.901}
 « &igoth; et I in eo sunt discriminanda, quod prius incipiente, posterius metio et desinente vocabulo usurpetur, vid. ad § 17.
 « &jgoth; est G Latinorum. Librarius codicis viennensis (vid. § 9) &jgoth; et Γ habet et usurpat pro eadem littera, ea tamen discrepantia, quod prius, latinum, debile j, posterius, graecum, asperum G valeat; deinde, ut prolationem gothicorum sonorum ignotorum determinet, vocabula cognitae prolationis affert genuit et Gabriel, ut ita dicere intendat: ubi debilior est prolatio, ut in genuit, gothicum &jgoth;; ubi vero asperior, ut in Gabriel, Γ adhibetur. Eodem modo rem intellexerunt W. Grimmius et Massmannus, quorum prior in viennensi Jahrb. p. 13, posterior in Hauptii Zeitschrift p. 299, affirmant quidem hoc exemplum genuit rei nullam afferre lucem, seque malle vocabulum per J incipiens, ut, forsan, judaius. Hoc etiam obiter dicendum est, immerito Lye p. XXXIX, &jgoth; pro graecoι accepisse ideo, quod goth. ïskarjotes, graeco Ἰσκαριώτης responderet; et Ihre p. 202 (edit. Büsch.) cum leni sibilantis sono illud proferendum asseruisse, qui eruditus vir in hoc conjiciendo ξ eamdem sedem occupans in alphabeto graeco atque &jgoth; in gothico ante oculos verisimiliter habuit.
 « &ugoth;, si e latino n non deducitur, proprium esset gothici alphabeti signum; sed nemo sane negare potest, hoc runico Ur () similius esse, quam ut unum et idem non asseratur, praeeuntibus Lye p. XXXIX, Grimmio, Runen 43, et Waitzio, l. l. 52. Caeterum altera prolatio causa est, cur graeco-latinum O pro sono u non electa fuit: forma enim latina U pro vocali usurpata nondum a consonanti V discriminabatur.
@@ -181,30 +180,30 @@ A DE SCRIPTURA.
 « &fgoth; est Latinorum F; Grimmius quidem ( Runen 41) hoc habet tanquam digamma aeolicum: sed obstat, quod istud aliam atque gothicum f habeat prolationem, quam aliunde novit Ulfilas, v usurpans, ubique vocabula graeca digammate proferenda essent. Si autem Ulfilas nullum signum latino alphabeto mutuatus esset, gothicum &fgoth; ut runicum eo magis haberetur, quod lateat, cur graecum Φ pro sono F potius non elegerit, cum graec. φ semper hoc signo transcribat, ex. gr.: Filippus, Φίλιππος; Fygailus, Φύγελλος; Filemon, Φυλήμων; Nymfa, Νυμφᾶ, etc.
 
 
-[0902] {#pl.18.0902}
+[902] {#pl.18.902}
 « &wgoth; Licet in eo omnes consentiant, quod ad ignotum alphabetum hoc signum pertineat, et Waitzius saltem asserat hoc non esse graecum, cum tamen jam perspectum habuimus, Ulfilam graecas litteras, quibus in sua lingua nullus sonus respondebat, ad designandos alios sonos gothico sermoni proprios usurpavisse, nihil obstat, quin dicamus &wgoth; Gothorum non proprium esse signum, sed tantummodo Θ Graecorum. Nemo insuper non videt, quod Ulfilas in suo alphabeto graeca Ψ et Θ interverterit, id est, goth. &dhgoth; in locum graec. Θ et goth. &wgoth; in locum graec. Ψ subdiderit.
 « &ogoth;, auctore W. Grimmio ( Runen 43) , runicum est; sed hoc ( oedil ) codicis viennensis ( Wiener Jahrb. ), pertinet, ut alia, ad scripturam lineolis luxuriantem, quae ut exemplar proponi nequit; aliunde danicus sonus () gothico (o) minime congruit; &ogoth; igitur, innuentibus Lye XXXIX, et Waitzio 52, est potius Ω Graecorum. O huic signo omnino simile occurrit etiam in inscriptione adumbrata apud Grotefend, Altitalien V, tab. II, 4. »
 « § 13. Annotatio 3.--His viginti et quinque litteris addantur duo episemata, scilicet:
 « 1) &goth90; Quamvis hoc signum nusquam ut littera, sed tantum ut cifra in codice argenteo appareat, hoc tamen Ihre (p. 205 edit. Büsch) habet ut vera littera, quam, quemadmodum russico characteri tsk (tsch) valenti forma convenit, ita et potentia convenire contendit. Sed contra militat, quod nunquam Ulfilas duplicem sonum unico signo reddiderit, et in tota gothica scriptura compositus sonus tsk nusquam appareat. Quam conjecturam Ihrei licet jam a Zahnio in annotationibus ad gothicum alphabetum gothicae grammaticae Fuldae praepositis ut merum figmentum explosam, de novo, alio tamen modo exagitavit W. Grimmius ( Wien. Jahrb. p. 7) , in hoc signo litteram, et quidem dh valentem iterum agnoscens; sed huic sono respondet &dhgoth;, ut infra (§ 50) ostendetur. Neque Jacobo Grimmio ( Wien. Jahrb. p. 40) displicebat, &goth90; litteram esse, negabat autem vir ille doctus, quod ad gothicum alphabetum haec littera necessario pertineret, eam adscribens ad alphabetum ex quo ille prodierat; confert equidem slavicum; hanc vero litteram non esse dentalem, sed gutturalem contendit. Utcunque se habent ista, signum de quo nunc agitur, non est gothica littera, sed tantum numeralis nota, 90 valens, koppa Graecorum, vid. Schneider, Formlehre I, 322; Matthiä Griech. Gram. I, 22; Buttmann, Griech. Gram. I, 12. Inde W. Grimmius graeco koppa gothicum &qgoth; infelicius assimilavit, quod latino q proprie respondet. De caetero &qgoth; et &goth90; eodem modo inter se convenire, atque graecum kappa et koppa, nemo est qui neget. Adest etiam, auctore Grimmio ( Wien. Jahrb. 7 et 41) , alia forma τοῦ &dgoth;, quod, ubi ejus ansula ad exteriorem partem inclinata altius producta esset, et hasta magis ad laevum protracta, evadit, cumque nostro &goth90; commutatum est; sic eo habitu donatur in viennensi codice et in visigothica moneta, ubi GON&egoth;MAR pro Gondemar legitur (vid. Aschbach 359) . Sed nihil est commune hoc signum inter et episema &goth90;.
 
 
-[0903] {#pl.18.0903}
+[903] {#pl.18.903}
 « 2) &goth900; In ulfilana versione Novi Testamenti hoc signum non occurrit; sed apud Esdram II, 36, numero 900 per numerale vocabulum niunhunda expresso, optimo jure conjecit Castillionaeus, Spec. p. 2, dubitandum esse, an apud Gothos pro numero 900 peculiare signum fuerit; neque enim in vaticano alphabeto reperitur ( Wien. Jahrb. p. 4) . Primum ut numerale signum apparuit in viennensis codicis serie numerica, quam W. Grimmius ( Wien. Jahrb. 16 sq.) e primo Moseos libro excerptam merito conjecit, coll. prologg. col. 464 (Massmannus, in Hauptii Zeitschrift p. 303, se hanc agnovisse in Ezechiele et libris Macchabaeorum asserit). Caeterum hoc signum Graecorum est Sampi, vid. Buttmann, Griech. Gram. I, 12; II, 378; Matthiä, Griech. Gram. I, 22 sq.; Bockh. Staatsh., der Athener I, 386, et in hac forma, graeco alphabeto verisimiliter excerpta, jam in tabula apud Ihre (ad pag. 200 edit. Büsch.) et in alpahabeto graeco viennensis codicis occurrit.
 « Nunc vero mirum est, quod Ulfilas, postquam duo supra memorata episemata Graecis mutuatus erit, et tertium, bau scilicet vel vau, numerum 6 valens et formae S, non receperit (coll. Ihre, p. 210 edit. Büsch.) ; sed in locum hujus signi suum q subdiderit, quo numerus sextus significaretur. Unde patet, Ulfilam, in componendo alphabeto, arbitrium consuluisse. »
 § 14. Annotatio 4.--Quoad potentiam numericam litterae gothicae et episemata valent, ut sequitur: &agoth; 1 &bgoth; 2 &ggoth; 3 &dgoth; 4 &egoth; 5 &qgoth; 6 &zgoth; 7 &hgoth; 8 &dhgoth; 9 &igoth; 10 &kgoth; 20 &lgoth; 30 &mgoth; 40 &ngoth; 50 &jgoth; 60 &ugoth; 70 &pgoth; 80 &goth90; 90 &rgoth; 100 &sgoth; 200 &tgoth; 300 &vgoth; 400 &fgoth; 500 &xgoth; 600 &wgoth; 700 &ogoth; 800 &goth900; 900
 « Hae litterarum potentiae innotescunt e diversis Bibliorum versionis, Skeireins et documentorum locis, in quibus numeri litteris designantur; sic: a (1) Neh. V, 18; b (2) Joan. VI, 9; Skeir. VII, d; g (3) Esdr. II, 35; e (5) Joan. VI, 9; Skeir. VII, a, d; q (6) Neh. V, 18; h (8) Esdr. II, 16; i (10) Neh. V, 18; ib (12) Mth. IX, 20; Skeir. VII, c, d; id (14) Cor. II, 12;? Cod. Aj iz (17) Esdr. II, 39; k (20) Joan. VI, 19; l (30) Mc. IV, 8; m (40) Skeir. VII, d; Neh. V, 15; me (45) Esdr. II, 8; n (50) Neh. V, 17; nb (52) Esdr. II, 29; j (60) Mc. IV, 8; Docum. neap.; jq (66) Esdr. II, 14; ud (73) Esdr. II, 36; ud (74) II, 40; ye (95) II, 20; (100) Mc. IV, 8; rib (112) Esdr. II, 18; rk (120) Docum. neap.; rkb (122) Esdr. II, 27; rkg (123) II, 21; rkh (128) II, 23; rlg (133) Docum. aret.; rmq (146) Esdr. II, 22; rnq (156) II, 30; rnh (158) II, 24; skg (223) II, 19; smz (247) II, 38; snd (254) II, 31; t (300) Joan. XII, 5; tk (320) Esdr. II, 32; tlg (333) II, 17; tme (345) II, 34; vnd (454) II, 15; xib (612) II, 26; xkg (623) II, 11; xl (630) II, 35; xmb (642) II, 10; xjq (666) II, 13; wke (725) II, 33; wmg (743) II, 25; wj (760) II, 13; wuq (776) II, 12. Innotescunt insuper e fragmento Calendarii gothici, in quo numeri a 1o ad 30um reperiuntur (vid. Goth. gloss. praef.) ; e numeris marginalibus, quibus sectiones codicum designantur, addito quod in codicis argentei margine etiam loca parallela caeterorum evangeliorum notantur, vid. Castillionaeum, Spec. XIX ad Corinth. II, I, 3, et imprimis nostra prolegg. ad Ulfilam; denique ex reclamationibus (gall. réclames ou signatures ), quibus in manuscriptis numeri quaternionum indicantur, Massmann. Skeir. 57. Notandum est etiam librarium, Cor. I, XIV, 26, in vocabulo, quod male prius scripserat &agoth;, et in altero, quod praeire debebat, &bgoth; superposuisse, vid. Castil. ad h. l.: nec non et alphabetus vaticani codicis ( Wien. Jahrb. p. 4) numeros juxtapositos ad &rgoth; usque continet, ultimo &goth900; omnino deficiente.
 
 
-[0904] {#pl.18.0904}
+[904] {#pl.18.904}
 « Ut autem litterae numerales ab aliis discrimen habeant, a ) illas super lineae vel , eodem modo ac in graecis codicibus (vid. Bast, Comment. palaeogr., p. 850 in Schaferii editione Gregorios Korinthios) ducuntur, et tunc deficiunt puncta diacritica τοῦ ï, ex. gr.: 5, 10, 100, etc.; quandoque etiam subter, ut in subscriptione Viljarith neapolitani documenti: b ) figitur insuper punctum ante et post litteram, communius unicum, ex. gr.: 2, 40, 12 etc.; in neapolitano autem documento duplex, ex. gr.: in subscriptione Sunjafrithas 60, 120. Loco punctorum Viljarith adhibet c ) parvulos uncinos: , ut etiam Gudileb in aretino documento: . Similibus uncinis reclamationes (gall. réclames ou signatures ) includuntur: , vid. Massmann. Skeir. 57. Ufitahari singulas litteras duplicis numeri eo modo notat: , et Viljarith eas puncto separat: ; in quo etiam animadvertas quasi virgulam unicuique litterae suppositam. Ex diversis numerorum indicandorum modis in viennensi codice (Wien. Jahrb. p. 11) patet, eos diversis fontibus adscribendos esse; prior series sic se habet: 130), (807), (840), (912), et W. Grimmius p. 16 eos e Geneseos libro excerptos esse probavit; posterior autem series lineae ductu gaudet: (60), (30), (590), (70), (890). »
 « § 15. Annotatio 5.-- « Potentia numeralis litterarum earum ordinem in alphabeto etiam indicat; qui ordo idem se habet, in quo litterae § 10 fuerunt instructae. Haec porro instructio reperitur in alphabeto vaticano dicto § 14, in alio alphabeto viennensis codicis No 140, fol. 20b (Wien. Jahrb. 5 sq.) , et ibidem juxta runicum alphabetum gothice scriptum, qui tamen ulterius quam u non progreditur (Wien. Jahrb. 1 sq.) ; eodem ordine Ihre in tabula ad p. 200 edit. Büsch. gothicas litteras instruxit. Ad normam alphabeti latini, quem serius in septentrione etiam imitati sunt in ordinando runico, instructus est gothicus alphabetus in alia viennensis codicis serie: &agoth;, &bgoth;, &ggoth;, &dgoth;, &egoth;, &fgoth;, &jgoth;, &hgoth;, &igoth;, &kgoth;, &lgoth;, &mgoth;, &ngoth;, &ugoth;, &pgoth;, &qgoth;, &rgoth;, &sgoth;, &tgoth;, &vgoth;, &ogoth;, &xgoth;, &wgoth;, &dhgoth;; cum litterae &wgoth; et &dhgoth; ignotae originis librario essent, ad finem ab eo rejectae sunt; quoad &ogoth;, ut w habitum esse videtur. Arbitrarie ab Hickesio p. 1 ordinata sunt signa Gothis propria: &agoth;, &bgoth;, &ggoth;, &dgoth;, &egoth;, &fgoth;, &jgoth;, &hgoth;, &igoth;, &kgoth;, &lgoth;, &mgoth;, &ngoth;, &ogoth;, &pgoth;, &wgoth;, &kgoth;, &sgoth;, &tgoth;, &dhgoth; &ugoth;, &qgoth;, &vgoth;, &xgoth;, &zgoth;, quem ordinem assecuti sunt etiam Lye, p. XXXIX et Zahn ad frontem fuldanae grammaticae, hoc tamen animadverso, quod posterior episema &goth90; &wgoth; inter et &kgoth; posuerit. Massmannus autem ordinem omnino peculiarem adhibuit in glossario ad Skeireins, scilicet: &agoth;, &bgoth;, &dgoth;, &egoth;, &fgoth;, &ggoth;, &hgoth;, &wgoth;, &igoth;, &jgoth;, &kgoth;, &lgoth;, &mgoth;, &ngoth;, &ogoth;, &pgoth;, &qgoth;, &rgoth;, &sgoth;, &tgoth;, &dhgoth;, &ugoth;, (&xgoth;), &vgoth;, (&zgoth;).
 
 
-[0905] {#pl.18.0905}
+[905] {#pl.18.905}
 « § 16. Annotatio 6.--Gothicarum litterarum nomina ad nos usque non pervenerunt, cum lingua ab indigenis grammaticis non fuerit elaborata. Unicum tantum nomen in bibliorum versione occurrit, scilicet jota, Mth. V, 18, atque etiam graecum est. Quod insuper &bgoth; bi nuncupetur, mera est Benzelii ad Matth. II, 2 conjectura; neque meliori fundamento Ihre p. 210 edit. Büsch. asserit &qgoth; bau vel vau, et Lye p. XXXIX &kgoth; chon vocari. In viennensi quidem alphabeto (Wien. Jahrb. 5 sq.) suum cuique litterae nomen exhibetur, scilicet: &agoth; aza &bgoth; bercna &ggoth; geuua &dgoth; daaz &egoth; eyz &fgoth; fe &jgoth; gaar &hgoth; haal &igoth; iiz &kgoth; chozma &lgoth; laaz &mgoth; manna &ngoth; noicz &ugoth; uraz &pgoth; pertra &qgoth; quetra &rgoth; reda &sgoth; sugil &tgoth; tyz &vgoth; uuinne &ogoth; utal &xgoth; enguz &zgoth; ezec &wgoth; uuaer &dhgoth; thyth Sed quam mirae et obscurae horum nominum sunt formae! Nam etiamsi omnes W. Grimmio (Wien. Jahrb. p. 19) concinerent, nos tamen nunquam ejus conjecturam, quod haec nomina gothicum sapiant, admittere possemus, multo minus cum eo dicere, eorum librarium gothica calluisse lingua. Jacobus Grimmius (ibid., p. 41) in slavico sermone quaerit, quo haec difficilia nomina illustret, et quantumvis mira atque inaudita illi nonnulla videantur, ea tamen gothicas litteras reipsa designare, asserere non dubitat. Sed cuinam vel probabile erit, quod gothicarum litterarum nomina, pluribus saeculis ab extincta lingua elapsis, ad tempus quo scripta sunt traditione servata fuerint? Caeterum quaecunque de hac re cogitentur et judicentur, certum est tamen haec nomina adeo esse deformata, ut vel habitum gothicum non jam habeant, neque J. Grimmio ipso, neque Massmanno (in Hauptii Zeitschrift p. 301), licet ingeniosissime excogitaverint, aliquid recti conjicientibus. Nihil tutius de his nominibus dici potest, nisi quod elementum germanicum adhuc praeseferant, coll. Waitz. p. 52 3. »
 
 
-[0906A] {#pl.18.0906a}
+[906A] {#pl.18.906a}
 § 17. Annotatio 7.--Quod ad signa lectionis pertinet, sequentia sunt notanda:
 « 1) Diacritica signa. Hujusmodi tantum sunt puncta super ï initiale posita, vid. Lye XXXIX; Maj. Spec. XX. Haec communissima designatio gothicae linguae omnino est propria; si enim et in manuscriptis graecis recentioris epochae duo appareant puncta super i posita, ea ita sunt usu particularia, ut in aliis super i tantum initiale vocabuli, in aliis super alium, in aliis tandem punctum diaereticum inserviat, vid. Bast, Commentationem palaeograph. p. 718 sq. Judice Lye, secundum gothicae linguae indolem ì pungitur in pluribus bibliorum manuscriptis, ex. gr. in codice alexandrino, cantabrigiensi, colbertino, etc., nulla tamen sequente consecutione. Ex deficiente puncto in akaikus, gaius, ïudaivisks probatur, quod Gothi ai ut sonum unicum haberent, Graecis hunc semper divisum proferentibus, ut etiam nunc Ἀχαϊκός, Γάϊος, ἰουδαϊκός scribitur. Nos vero hoc gaïus Rom. XVI, 23; Cor. I, I, 14 incorrecte olim scriptum, in hac editione sedulo emendavimus. Immerito ymainaïus Tim. II, II, 17 a Castillionaeo scribitur, quod tribus punctis i superscriptus erat; tamen secundum Tim. I, I, 19 ymenaius legendum est.
 « Diaereticum punctum spectaretur in au, ubi hae vocales duplici sono emittuntur, ex. gr. in laudeikaia, Col. IV, 13, 15, 16, quod graeco Λαοδικεία respondens, la-u-deikaia legendum est.
@@ -212,7 +211,7 @@ A DE SCRIPTURA.
 « 3) Vocabulum, in duobus lineis scribendum, non ex etymologiae principiis partitur, sed arbitrarie et pro spatio dividitur (Massmann. Skeir. 58 sq.); nonnisi autem rarissime peculiari signo ( partitoria nota, equiv. gall. trait-d' union ) partitio vocabuli indicatur: sic nullum occurrit in codice argenteo, in Skeireins primus Castillionaeus, codicem de novo revisens, in quodam loco signum - in fine prioris lineae positum (quemadmodum apud nos mos est) III, a (fol. 25, a, 1) eo modo jai- nar animadvertit; in aliis vero locis idem signum ad eumdem finem usurpatur, non autem in fine prioris lineae, sed initio sequentis positum, vid. Castillionaeum ad Tim. I, I, 1, ubi scribitur ve -nais.
 
 
-[0907] {#pl.18.0907}
+[907] {#pl.18.907}
 « Et aliud signum Col. IV, 7 occurrit, quod Castillionaeus habet ut duplex magnum comma inversum. »
 « Hoc ultimum signum si invertatur, quasi comma alteri suppositum factum in Phil. IV, 12 occurrit, ut, quam syllabam librarius scribendo omiserat et super lineam restituit, interponendam esse indicet, signum interpositionis, cujus loco in Skeir. IV, d signum vocabulo includendo praeponitur.
 « 4) Signa quibus citata loca a textu discrepent ( antilambda, gall. guillemets ), vel sunt simplices uncini () vel duplices, (), qui lineae cuique, textum citatum continenti, in margine praeponuntur, Ihre, p. 190 edit. Büsch.; Massmann. Skeir. 58; ultimo modo indicantur in graecis manuscriptis loca poetarum laudata vel textui intermixta, vid. Bast. Comment. palaeogr. p. 859. In Skeireins, ubi simplex antilambda usurpatur, ad primam lineam etiam , ad ultimam vero signum inversum additur. In Skeireins VIII, c, ubi versus non ad integrum citatus occurrit, etiam simplex adhibetur uncinus ad finem lineae positus, qua versus interrumpitur.
@@ -221,7 +220,7 @@ a ) alia pro certis litteris adhibentur, nempe vel inversum pro n, et vel pro m,
 « b ) Alia vocabulum epitomatum esse indicant, scilicet communius , vel , ultimo etiam in graecis manuscriptis usurpato, vid. Schäfer et Bast ad Gregor. Kor. p. 116, 295, 785 sq., 815; rarius autem uncinus vocabulo epitomato ante- et postpositus, ut &lgoth;&kgoth;&ngoth; 16 , in docum. neapol., pro diakaun. Regulariter epitomantur vocabula guþ, ïesus, xristus, frauja, vid. Gordon, Spec. animadv. crit. in priscam evangeliorum vers. goth., p. 52 ap. Büsch.; Knittel, Ulfilae versio epistolae Pauli ad Rom. p. 321; Castill. Spec. p. XIX; Massmann. Skeir. p. 58, et equidem eo modo gþ, gþs, gþa; is, iuis, iua, iu,;xs, xaus, xau, xu; fa, fins, fin, fan. 17 . Ex his compendiis ea quae ad xristus et ïesus spectant, diu sola fuerunt merito agnita, licet incorrecte ïaisus scribatur. Signo autem compendii deleto vel non apparente, ïs et is 18 ab editore, et forsan quandoque ab ipso librario commutata fuerunt, vid. ad Mc. I, 42. Praesente signo compendii, deficiunt puncta diacritica τοῦ i. Guþ, quod alias goþ scribitur, primus judiciose conjecit Lye p. XLIII; in fa 19 , quod alias fan, fanins, etc., legebatur, veram lectionem Gordon l. l. suspicatus est, vid. Zahn ad Mth. V, 33. In Skeireins, nulla fere exceptione data, punctum compendiis gþ, gþs, fa, fins 20 a tergo figitur; non autem compendio gþa, vid. Masmann. Skeir. 58 *. Abest compendii signum a gþs tantummodo in Skeir. II, c, quia vocabulum omissum superscribitur, quo nulli signo relinquitur locus. In compositis autem haec vocabula non epitomantur (vid. Castill. ad Timoth. I, I, 8) ; neque guþ, quando falsum deum significat, ut Joan. X, 34; neque frauja, quando non de Deo, sed de domino terrestri usurpatur, vid. glossar. V. Frauja, ubi laudatis locis etiam Col. (III, 22) IV, 1 addendus est; neque tandem ïesus, quando non Christi, sed aliorum virorum nomen est, ut Col. IV, 11; Esdr. II, 36, 40.
 
 
-[0908] {#pl.18.0908}
+[908] {#pl.18.908}
 « c ) Nonnisi raro occurrunt sequentes abbreviaturae:
 pro ïohannes in porticis (vid. tabul. Iam) textui codicis argentei suppositis, ubi etiam hoc animadvertas, quod super ï stent puncta diacritica, quae in deficiunt, vid. supra b ).
 pro lukas ibid.
@@ -238,7 +237,7 @@ pro &hgoth;&tgoth; Irhe p. 192, Col. IV, 4 et, uti ad hunc locum conjicit Castil
 « § 18. Annotatio 8.--Scriptura litterali nondum adinventa, Gothi runicam probabiliter usurpabant, qua et alii Germani utebantur. Hanc runicam verisimiliter vocaverunt a gothico runos, quod, licet in bibliorum versione nunc adhuc μυστήριον significet, etiam pro βουλή et συμβούλιον usurpatur (vid. gloss.): pariter anglosaxonicum run has omnes significationes habet. Hastae litterarum (elementa) gothice dicuntur stabeis (στοιχεῖα, coll. Gal. IV, 3, 9; Col. II, 20) ; variae lineolae, uncini, puncta, cornua, vritos (κεραῖαι, Luc. XVI, 17) , strikos (κεραῖαι, Mth. V, 18) , stikos (στιγμαί, coll. Luc. IV, 15) . Scripturam nuncupabant boka, vel communius in plurali numero bokos; neque aliud nomen habent litterae, charta testificatoria, in neapol. documento, quam boka, alias in plur. bokos, necnon et charta creditoria, sponsatoria (γράμματα, Luc. XVI, 6, 7) ; charta pignoratoria (χειρόγραφον, Col. II, 14) est vadjabokos; libellus repudii (ἀποστάσιον, Mc. XIX, 4; Mth. V, 31) , bokos afsateinais vel bokos afstassais, denominatio etiam pro epistola (ἐπιστολῆ) usurpata, vid. glossar., h. v.; liber autem (βίβλος, βιβλίον) vid. ibid., in sensu christiano, id est, significans librum librorum, biblia (γραφαί) eodem vocabulo boka, bokos, designatur. Boka tandem littera, graeco γράμμα etγράμματα, necnon et latino littera, litterae, respondet (Rom. VII, 6; Cor. II, III, 6; imprimis Gal. VI, 11) , et bokos pro scientia, scripturarum cognitione adhibetur (Joan. VII, 15) . Consequenter scripturae eruditi apud Judaeos (γραμματεῖς) nomen bokarjos habent (vid. gloss. h. v.), quod proprie scribam significat, vid. docum. neapol. Pro epistola (ἐπιστολῆ)) paulinarum epistolarum interpres graecum aipistaule (vid. gloss. h. v.) in sensu litterarum apostolicarum usurpavit. Sigljo sigillum (σφραγίς) et sigljan, gasigljan sigillare (σφραγίζειν) gothicae linguae proprium est (vid. gloss. hh. vv.). Praeter bokos valens scriptum, scripturam, sacram praecipue adest et mela (Mc. XII, 24; Luc. IV, 21; Joan. V, 47) et gameleins (Joan. VII, 38, 42; Cor. II, III, 7; Tim. I, V, 18) , vel frequentius þata gamelido (vid. gloss. h. v.), participium praet. a gameljan, quod simul atque simplex meljan scribere (γράφειν) significat; unde ufmeljan subscribere, ufarmeljan inscribere (ἐπιγράφειν, vid. ibid.) cum ufarmeli vel ufarmeleins inscriptio (ἐπιγραφή, vid. ibid.).
 
 
-[0910] {#pl.18.0910}
+[910] {#pl.18.910}
 « De materia autem in qua scripserunt primo Gothi, nihil certi novimus; quod enim arborum corticem in hunc usum converterint nomenque boka ab arboris nomine, quemadmodum liber mutuati fuerint, e mera conjectura constat. Postea vero societate cum Graecis inita, pergamenum adhibuerunt, vel saltem pro eo nomen maimbrana (Tim. II, IV, 13) acceperunt, e graeco μεμβράνα exscriptum. Jam vero omnes gothici manuscripti codices qui ad nos usque pervenerunt, in pergameno sunt conscripti; inter quos eminet codex argenteus in rubro pergameno, litterisque argenteis et aureis exaratus, vid. Prolegg. col 489 sq.; in papyro quidem conscribitur documentum neapolitanum, sed non ex integro gothicum est. Mature in librum folia coadunare debuerunt, cum jam in bibliorum versione voc. spildos (πινακίδια, πλάκες Luc. I, 63; Cor. II, III, 3) , occurrat.
 « Quoad vero instrumentum quo in scribendo utebantur, penna erat nigra, svartisl vel svartisla (μέλαν, gloss. h. v.), verisimiliter calamus, raus, quemadmodum aliae calamorum species (κάλαμος), vid. gloss. h. v., utrumque gothicae linguae vocabulum. Legere et recitare, siggvan et ussiggvan, idem est vocabulum, cantionem vel declamationem popularium cantilenarum significans; unde lectio (ἀνάγνωσις Tim. I, IV, 13) saggvs exponitur. »
 
@@ -246,21 +245,21 @@ pro &hgoth;&tgoth; Irhe p. 192, Col. IV, 4 et, uti ad hunc locum conjicit Castil
 B. DE PROLATIONE.
 
 
-[0909] {#pl.18.0909}
+[909] {#pl.18.909}
 § 19. Si quidem pene est impossibile plena securitate sermonis extincti prolationem definire, certa tamen remanent indicia, quibus pensatis, ad fugaces sonos scripturae signis circumvestitos pervenire possumus. Jam vero quae indicia gothicus sermo singulariter prae se fert, ad sequentia referuntur: 1) litterarum habitum, prout e lingua nobis non ignota ortum ducant; 2) scriptionem vocabulorum peregrinorum et nominum propriorum; 3) litteras inter se commutatas, sive hoc fiat ex regula, sive ex librariorum menda; denique 4) analogiam cognatorum sermonum.
 
 
-[0910] {#pl.18.0910}
+[910] {#pl.18.910.2}
 Licet autem infra, auxiliantibus his indiciis, sonos gothicae linguae instaurare intendamus, animadvertere tamen abs re non est nos quarto indicio, cognatorum scilicet sermonum analogia, nonnisi maxima cautione usos fore, et hoc ex multiplici ratione. Etenim gothica lingua, quasi ramus germanicae stirpis emortuus, in cognatis linguis nulla sui parte jam superstitit, neque ulli ejusdem aetatis componi potest, cum Longobardorum, Vandalium, Burgundinorum et caeterorum linguae similiter extinctae sint. Vetus Germanorum superior sermo ipse, qui omnium ad gothicum proxime accedit, neque ab eo tam immediate oritur, ut ejus prognatio dici queat, neque aetate tam vicinus, ut ejus consocius nuncupari possit. Eo igitur in investigandis gothicae linguae sonis ex analogia veteris germanicae major cautela habenda est, quo proprium hujus systema confusius est et peritissimi viri nunc adhuc hodie incerti magis in contraria scinduntur. Abstractis etiam his ingratis circumstantiis, semper imprudenter agit, qui sonos linguae collatis cognatae sonis comparare velit, cum sermones etiam cognatissimi saepius sonis plurimum discrepent.
 
 ### I. DE VOCALIBUS.
 
 
-[0912] {#pl.18.0912}
+[912] {#pl.18.912}
 I. DE VOCALIBUS.
 
 
-[0911] {#pl.18.0911}
+[911] {#pl.18.911}
 § 20. Sunt gothicae linguae quinque simplices vocales: a, e, i, u, o, et quatuor diphthongi: ai, au, ei, iu.
 « Annotatio.--Sexta vocalis, y, in solis vocabulis peregrinis occurrit nec ad gothicam linguam proprie pertinet, vid. § 27. »
 § 21. Vocales sunt vel breves vel longae; longae vocales duobus brevibus aequivalent et ordinario sunt breves sive productae, sive geminatae; unde vocales breves ut primitivae spectandae sunt.
@@ -270,7 +269,7 @@ A
 2.) Nulla vocalis frequentioris est usus quam a; itaque in vocabulis quamcunque sedem occupare potest, ante vel post quamlibet consonantem stare non repugnans. Sic:
 
 
-[0912] {#pl.18.0912}
+[912] {#pl.18.912.2}
 a ) Initio: aba, agis, adam, aqizi, azets, aha, aþþan, ak, alls, ammo, ana, ajukduþs, apaustaulus, ara, asans, atta, avo, af, axaja, awa, etc.
 b ) Medio: badi, blandan, brakja, gaggan, glaggvuba, gras, dags, dragk, qaþ, qrammiþa, zakkaius, haban, hlas, hramjan, þagkjan, þlahsjan, þragjan, þvahan, kalds, niuklahs, land, manna, namo, jah, papa, plats, praggan, rahnjan, sakan, tagl, valdan, fastan, was; graban, lagjan, vadi, þlaqus, razda, faheds, laþon, staks, malan, sama, fani, bajoþs, skapjan, þarba, vas, mats, skavjan, hafjan, zaxxaius, saw, etc.;
 c ) Fine: giba, liga, bida, sigqa, batiza, slaha, qiþa, leika, vaila, ïmma, ïna, alja, vairpa, skura, lisa, maita, speiva, hlifa, pasxa, leiwa, etc.
@@ -280,7 +279,7 @@ c ) Fine: giba, liga, bida, sigqa, batiza, slaha, qiþa, leika, vaila, ïmma, ï
 5) Quamvis a pro graeco α tam longo quam brevi usurpetur, in gothica tamen lingua non nisi breve est, sive radicali, sive formativae syllabae pertineat. Quod innotescit tum ex formatione secundae conjugationis, tum ex circumscriptione τοῦ a in o (quae circumscriptio a populo facta non ab interprete) in rumoneis pro Romani vid. infra 7).
 
 
-[0913] {#pl.18.0913}
+[913] {#pl.18.913}
 6) Salva brevitate, a etiam acutum fieri potest, quod ante liquidas s, z et h praecipue accidit. Ratio est, quia liquidae s et z sunt sive redundanter geminatae, ut in nasseinais Thess. I, V, 8, ïasson (Ἰάσων) Rom. XVI, 21, lazzarus (Αάζαρος) Luc. XVI, 23, kannt Cor. I, VII, 16; sive vice versa simplificatae, ita ut liquida simplex adhibeatur, ubi etymologice duplex spectaretur, ut in branjan Joan. XV, 6 (a brinnan ), coll. § 55, annot. 1, 2, quod fit praecipue, quando per compositionem tonus a syllaba de qua agitur excedit, ex. gr.: alaþárba (ab alls ) manamaúrþrja (a manna ). A ante h fit acutum praesertim in vocabulo jah, cum h sequenti consonanti assimiletur (§ 56).
 « Annotatio 2.--E simili principio oriri potuit geminatioτοῦ d in gaddarenus pro Γαδαρηνός, vid. gloss. h. v.
 « Annotatio 3.--De a debilitato vid. § 32, 4. »
@@ -291,7 +290,7 @@ I
 a ) Initio: ïakob, ïbai, ïggqis, ïdveit, ïesus, ïzei, ïþ, ïk, ïm, ïn, ïja, ïs, ïlan, ïftuma, ïohannes;
 
 
-[0914] {#pl.18.0914}
+[914] {#pl.18.914}
 b ) Medio: bida, blinds, brinno, giba, glitmunjan, grids, digrei, drigkan, qiþan, hilpan, hlifan, hnivans, hrisjan, þivi, þriskan, kilþei, klismo, kniva, krispus, ligan, miþ, niman, saijiþ, pistikeins, plinsjan, priska, rimis, sijis, skildus, skritnan, slindan, smiþa, snivan, spillon, stiks, striks, svibls, timrja, triva, tvis . . . . , vinds, vlits, vrikan, finþan, frijei, wileiks; siai, siau, libains, gibla, stibna, trigo, ligrs, svignjan, siggvan, sigqan, sidus, bidjan, fidvor, riqis, þize, mizdo, andavizn, vlizjan, nih, aggviþa, niþjis, viþra, mikils, stikls, svikns, andtilon, silba, milds, filhan, vilþeis, filleins, usfilma, vilja, hilpan, sviltan, gilstr, qiman, himma, simle, mimz, trimpan, fimf, blinds, minznan, gasinþa, vinja, þinsan, kintus, frijon, skip, vipja, ganipnan, hiri, hirjiþ, vis, trisgan, vrisqan, fisks, klismjan, vissa, lists, hulistr, sitan, sitls, þivi, sifan, hliftus, lifnan;
 c ) Fine: arbi, aigi Joan. VI, 40, fauragaggi, vadi, bandi, aqizi, þvohi Tim. I, V, 10, aveþi, meki, aurali, nemi, Mc. XII, 2, fani, hropi, wilftri, usvissi, nati, hivi, sewi Mc. VIII, 23.
 2) Vocalibus, quibuscum diphthongum non efformat, in simplicibus gothicae linguae vocabulis non nisi raro postponitur, et equidem tantummodo post ai et au: saiïþ Cor. II, IX, 6, tauï, sauïl, stauïda.
@@ -301,7 +300,7 @@ c ) Fine: arbi, aigi Joan. VI, 40, fauragaggi, vadi, bandi, aqizi, þvohi Tim. I
 4) I, quemadmodum a primitive breve est; cum autem in prolatione ad ei et e proxime accedat, horum quandoque ut longum personam gerit; ponitur ergo a ) pro ei in: digan Rom. IX, 20, ufarassiþ Tim. I, I, 14, þagkiþ Gal. VI, 3, visandin (pro visandein ) Tim. I, I, 4; Skeir. VII, 6, laisaris Luc. VI, 40, silubrins Mth. XXVII, 3, gabigs Mth. XXVII, 57 et saep., coll. ad Gal. VI, 3; praesertim in nominibus propriis, ut ananias Neh. VII, 2, ïairiko Mc. X, 46, bainiamein Phil. III, 5 h. l., ïsraelites Rom. IX, 4; b ) pro e: spidists Tim. I, IV, 1, azitizo Mc. X, 25, svigniþa Luc. I, 44, birusjos II, 41, snivun Mc. VI, 53, nimeina Luc. VI, 34, qimi VII, 3, qiþeina VIII, 56; IX, 21, qiþeiþ XVII, 6, usdribeina IX, 40, galagidideina V, 18, tavidideina VI, 11, ufkunþidun Neh. VI, 16, fravaurhti Rom. VII, 5, spilli Tit. I, 14, herodis Luc. IX, 7, ïohannis Mc. VI, 14. In monetis gothicis Reccaredus et Reccaridus commutantur, vid. Aschbach. Westg. 358.
 
 
-[0915] {#pl.18.0915}
+[915] {#pl.18.915}
 « Annotatio 3.--Eamdem apud Latinos animadvertere est commutationem, et quemadmodum e ad pristinam et rusticam, i vero ad recentiorem et urbanam eorum linguam pertinet (coll. Schneider. Lat. Formenlehre ), ita et apud Gothos res eadem fuisse videtur.
 « Annotatio 4.--Ubi autem i longum est, ruptio (§ 32, 5) quae alias ante quasdam consonantes communiter adhibetur, nullam sedem habere potest; hinc bi rusjos (loco berusjos), hiri (ab her); nih ex ni-uh contractum est. »
 5) Ei longum est τοῦ i, ut sive ex graecorum vocabulorum exscriptione (§ 30, 2 b), sive ex formarum doctrina (§ 64, 5; § 128) comprobatur. Sed propter affinitatem, saepius i et ei promiscue usurpantur, quemadmodum supra 4) ostensum est fusiusque infra § 30, 3) ostendetur.
@@ -314,7 +313,7 @@ c ) Fine: du, þu, ju, nu, ïnu, faihu, gairu, handu, aggva, siju.
 2) In peregrinis vocabulis exscribendis u pro graecoου, et quandoque o, praesertim in terminationibus, regulariter usurpatur. Sic igitur stat a ) pro graecoου in: fanuel Φανουήλ, ïairusalem Ἱερουσαλήμ, ïesus Ἰησοῦς, ïdumaia Ἰδουμαία, ïturaia Ἰτουραία, ïudas Ἰούδας, ïudaia Ἰουδαία, kusa Χουζᾶ, lukas Λουκᾶς, maþusal Μαθουσαλά, naum Νοούμ, odueia Ὠδουίας; b ) pro graeco ο in: paintekuste πεντηκοστή, aipistule Neh. VI, 17, 19 ἐπιστολή, puntius Πόντιος, ïairusaulyma Ἱεροσόλυμα, laudeikaia Λαοδικεία, diakun διάκονος, diabulus διάβολος, apaustaulus ἀπόστολος, barþulomaius Βαρθολομαῖος, et in nominibus propr. in ος, ut: paitrus Πέτρος, pavlus Παῦλος, filippus Φιλιππος, alaiksandrus Ἀλέξανδρος, akajus Ἀχαιός; quae terminatio adeo praevalet, ut etiam pro graeco ης quandoque usurpetur, ut in praufetus προφήτης, kreskus Κρήσκης, skyþus Σκύθης.
 
 
-[0916] {#pl.18.0916}
+[916] {#pl.18.916}
 « Annotatio 1.-- U etiam pro o ponitur in latinis vocabulis: pund pondus, kustanteinus Constantinus, quemadmodum u nominum gothorum graeco et latino o exscribitur.
 « Annotatio 2.--Nonnisi per exceptionem adhibetur etiam pro graeco ω et υ: ïuse Ἰωσῆ, spaikulatur σπεκουλάτωρ, rumoneis Ῥωμαῖοι, Romani, paurpura πορφύρα, saur Σύρος, tukeikus Τυχικός; ïakubos Luc. IX, 54 librarii menda est pro ïakobus. »
 3) U breve est et longum, et quidem longum primitive, non per accidens, quemadmodum i loco ei et e usurpatum. Jam vero u reipsa longum esse, ex sequentibus rationibus comprobatur:
@@ -329,7 +328,7 @@ E
 a ) Medio: berun, blesan, gebun, gredus, qens, heþjo, hleþra, þevis, kelikn, letan, megs, nemun, jer, garedan, sels, skevjan, slepan, speds, svegnjan, teva, vesun, vrekei, fera, flekan, fret; vegs, unleds, gafehaba, garehsns, neþla, meki, mel, qemun, mena, vepna, ferja, mes, andasets, lev, newa,
 
 
-[0917] {#pl.18.0917}
+[917] {#pl.18.917}
 b ) Fine: ne, þe, we, sve, simle, svare, unte, þande, hidre, jaindre, wadre, bisunjane, et in genit. plur. fiske, vaurde, etc.
 c ) Aliis autem vocalibus e nunquam praeponitur, excepto tamen i quocum in diphthongum ( ei ) incidit.
 2) In exscriptis vocabulis peregrinis, graeco η regulariter respondet: esav Ἢσαῦ, ïesus Ἰησοῦς, ïairusalem Ἱηρουσαλήμ, ïsrael Ἰσραήλ, kaidmeiel Καδμιήλ, ïosef Ἰωσήφ, ïoses Ἰωσῆ, kefas Κηφᾶς, kreta Κρήτη, nazorenus Ναζωρηνός, gaddarenus Γαδαρηνός, gainnesaraiþ Γεννησαρέτ.
@@ -338,7 +337,7 @@ c ) Aliis autem vocalibus e nunquam praeponitur, excepto tamen i quocum in dipht
 4) In plurimis casibus e longum τοῦ a esse videtur, quemadmodum apud Graecos η longum estτοῦ a. Sic ponitur wammeh, warjammeh, ainummehun loco wamma-uh, warjamma-uh, ainamma-hun, quae exempla ex eo tantum illustrantur, quod longior forma cum e primitiva, ante particulam encliticam servata sit, dum alias in a correpta est, vel quod hic etiam, quemadmodum supra (§ 22, 7) conjecimus, primitiva enclitica in vocalem terminationis producendo influxerit. Eodem modo pluralia gebun, nemun, producto a, ex singularibus gaf, nam, sunt deducenda. Necnon et terminatio 2 pers. sing. praet secundae conjugationis, des, simili ratione explicanda est, modo semel admittatur in hac terminatione praeteritum forte cum vocabuli stirpe confusum esse, nempe dad, dast, dad, dedum, deduþ, dedun, quod in singulari numero suum d (t ) rejecisset et in sola 2 persona suam vocalem positione longam, a et e commutatis, iterum assumpsisset ( dast, das, des ), vid. § 127. Equidem suspicandum est fret apud Luc. XV, 30 ex fra-at exortum esse; sed tutius esset conjicere hoc non pro fraet (quidnam enim gothicorum verborum in sing. praet. ind. in e desinat?), sed mendum esse librarii pro frat.
 
 
-[0918] {#pl.18.0918}
+[918] {#pl.18.918}
 5) E proferri potuit ut e Latinorum, vel e Germanorum in vocabulis See, Meer (gall. e fermé et allongé. Interp. ); sed serius ad i propius accedens, suggessit quo ipsius frequens commutatio cum i et ei explicaretur.
 O
 § 26. 1) O saepius occurrit quam e; sed nonnisi rarissime vocabulorum a fronte positum, frequentissime in medio et in fine invenitur.
@@ -352,7 +351,7 @@ c ) Fine: o, þo, so, wo, lailo, saiso, vaivo, spillo, holo, airino, luto, aglo,
 « Annotatio 2.--Vice versa tojis cum taujan absque necessitate usurpari videtur, nisi collatis stojan, stauïda explices. Sed ratio non patet, cur dauhnan in dobnan transierit. Quae forsan, invita vicina significatione, etymologice sunt separanda et dobnam prius ad dumbnan (fortasse pro dubnan? ) referendum (§ 38, 3) . »
 
 
-[0919] {#pl.18.0919}
+[919] {#pl.18.919}
 5) De o ut longo τοῦ a considerando, vid. quae supra diximus (§ 22, 7) .
 Y
 27. Y, ut vocalis, in solis graecis vocabulis occurrit, in quibus τοῦ υ vicem regulariter gerit, ex. gr.: ymainaius, hymainaius Ὑμέναιος, skyþus Σκύθης, tykeikus Τυχικός, tyra Τύρος, syria Συρία, nymfa Νυμφᾶ, fygailus Φύγελλος, symaion Συμεών, synagoge Συναγωγὴ syntyke Συντύχη, kyreinaius Κυρηναῖος, ïairusaulyma Ἱεροσόλυμα, þymiama θυμίαμα, praizbytaireis πρεσβύτερος, spyreida σπυρίς, byssus βυσσός, smyrn σμύῤῥον, hyssopo ὕσσωπος, martyr μάρτυρ, lysanius Λυσάνιος.
@@ -366,7 +365,7 @@ c ) Fine: bai, þai, jai, jabai, ïbai, nibai, sai, tvai, vai, gibai, anstai, al
 2) In graecis vocabulis et nominibus propriis tam ε quam αι supplet. Ponitur igitur a ) pro ε in: aibair Ἐβέρ, aizaikeia Ἐζεκία, aizleim Ἐσλί, aikklesjo ἐκκλησία, aileiaizair Ἐλιέζερ, aileisabaiþ Ἐλισάβετ, aimmeira Ἐμμήρ, baiailzaibul Βεελζεβούλ, baineiamein Βενιαμίν, bauanairgais βοανεργές,, spaikulatur σπεκουλάτωρ, gainnesaraiþ Γεννησαρέτ, þaiaufeilus Θεόφιλος, ïaireiko Ἱεριχώ, ïairaimias Ἱερεμίας, kaidron Κεδρών, hairaisis αἵρεσις ; b ) pro αι in: zaibaidaius Ζεβεδαῖος, zakkaius Ζακχαῖος, kyreinaius Κυρηναῖος, ïudaius Ἰουδαῖος, ymainaius Ὑμέναιος, haileisaius Ἐλισσαῖος, haibraius Ἑβραῖος, þaddaius Θαδδαῖος, ïdumaia Ἰδουμαία, ïturaia Ἰτουραία, kaisar Καῖσαρ, ïaissais Ἰεσσαί, praitoriaun πραιτώριον.
 
 
-[0920] {#pl.18.0920}
+[920] {#pl.18.920}
 « Annotatio 1.--Etiam pro αι separato usurpatur in ïudaivisks ἰουδαϊκός, akaikus ἀχαϊκός, gaius Γάϊος (vid. supra § 17, 1) , non autem in baiþsaïdan Luc. X, 13 Βηθσαϊδά, esaïas Mth. VIII, 17 Ἢσαΐας, in quibus, ut formae beþsaeidan, esaeias probant, i ut longum habendum est.
 « Annotatio 2.--Pro εε simpliciter ponitur ai in naiman Νεεμάν, licet auris gothica geminato ai minime repugnet, cum aiaik, gaiainna, baiailzaibul alias occurrant.
 « Annotatio 3.--Graecum ευ per aiv (ante vocalem etiam aivv ) gothice exscribitur: aivaggeljo εὐαγγέλιον, aivlaugia εὐλογία, aivxaristia εὐχαριστία, aivva Ε ὐα, laivveis Λευίς.
@@ -376,7 +375,7 @@ c ) Fine: bai, þai, jai, jabai, ïbai, nibai, sai, tvai, vai, gibai, anstai, al
 5) Ut ut est ai idem sonat atque ä Germanorum vel e apertum in vocabulis Berg, Feld, Recht (gall. e ouvert in excès, procès ). Quod ea sit haec prolatioτοῦ ai in quibusdam saltem casibus, jam a veteribus grammaticis in cod. vindobon. (vid. Wien. Jahrb. XLIII, 11) fuit assertum, et in genere semper animadversum; quonam enim alio modo sonus graeci ε significari potuisset? Sed quaeritur insuper, utrum praeter hanc prolationem non detur et altera, germanicae proxima, ita ut, ad discriminandas has duas prolationes, aliam per aí, alteram vero per ái designaverint. Quam discrepantiam ut admittamus, sequentium rationum nos commovet auctoritas:
 
 
-[0921] {#pl.18.0921}
+[921] {#pl.18.921}
 a ) Aí ex i per ruptionem nascitur et est breve, ái vero diphthongus est et longum;
 b ) Aí et ái diversis vocalibus respondent in exscriptione vocabulorum peregrinorum, igitur ipsa inter se discrepare debent;
 c ) Ai adhibetur tam pro graeco ε quam pro αι, profertur ergo in priori casu aí, in posteriori ái;
@@ -385,7 +384,7 @@ e ) Ai quandoque in aj incidit, ergo utraque vocalis in proferendo audiri debuit
 Sed, vere ut dicamus, nec impugnabiles istae sunt rationes, nec ex monumentis gothicae linguae ullo modo comprobatur illa distinctio, ad perturbandam gothicorum sonorum doctrinam, in se simplicem et regularem, magis, quam ad illustrandam inserviens. Primum igitur ad ullam compositionem vel conjunctionem recurrere necessum est, ut varia prolatio τοῦ ai explicetur, cum pari jure proferri potuerit e e et ai, ai. Caeterum eo modo in viennensi codice (vid. Wien. Jahrb. XLIII, 11) prolatio vocabuli libaida, allato libeda, statuitur, hoc expresse addito: « diptongon ai pro e longa. » Quoad vicinarum linguarum analogiam, huc afferri nequit, quippe cum gothica omnium germanicae stirpis nobis sit antiquissima, et illegitima proinde omnis conjectura ex recentiori, scilicet, veteri germanica, quae multimodis corrupta, necnon sonorum systemate neque constans, neque determinata, mediocriter tantum causae profuisset. Nunc vero si ai graeco ε et αι vicissim respondet, non inde concludas gothicam diphthongum duplicem habuisse sonum, sed legitime tantum asseras veteres Graecos, illi saltem qui Ulfilae coaevi erant, αι, quemadmodum recentiores Graeci, ut ε protulisse, quod factum, ab omnibus fere hodiernis philologis generaliter admissum, ab eo insuper vim obtinet, quod voc.Γραικός, Graecus, gothice kreks exscriptum sit. Nec minus equidem certum est voc. maiza a radice MAH et terminatione comparativa iza ortum ducere, quam ai in nonnullis paucis casibus in aj incidere; sed ex hac circumstantia valor quidem etymologicus, non autem phonicus exsurgit. Enimvero, ut rem nostram exemplo congenere illustremus, quemadmodum ex eo quod tauï, invito praeterito tavida, genitivum tojis efformet, etymon quidem TIVAN, TAU (rad. TAV ) innotescit, non autem sonus, nisi quod au τῶ o affinis est, ita maiza ex ma - iza componi potuit, quin duo elementa in prolatione necessario separari debeant. Res eadem se habet in sanskrita lingua, in qua a et i ex regula constanti in e confunduntur. Quoad vero ai in aj transiens, hoc etiam animadvertendum est, quod in solis aiv, ajukduþ, vai, vaja (non autem in bai, bajoþs a BA ) locum habeat; quas formationes lingua gothica, qualis nobis tradita fuit, nullo fere modo explicare potest, quaeque, sicut maiza, sine dubio ad ea pristina sermonis tempora adscribenda sunt, quibus sensus etymologicus nondum erat hebetatus. Si ergo nullis argumentis ai in duplicem diversum sonum dividendum esse statuitur, jam quaeritur quomodo Gothus, cujus lingua sonorum systema tam regulare et simplex exhibet, sonos ipsos, quales i, ei, e, qui mirifice alii in aliis incedunt, adeo secure et praecise discreverit, ut in omnibus fere casibus et invita scriptionis fluctuatione in nonnullis codicibus, facile sit recte et indubitanter conjicere? Quomodo Gothus sonos tantam diversitatem prae se ferentes, quantam e et aí, o et au eodem et unico signo significare potuerit? Nunc vero si aí et ái nullo discrimine habuit, si cuivis accentuationi prorsus alienus fuit, si aliunde nulla necessitate talis discrepantia desideratur, sermonem gothicum sane torqueret, qui hanc discrepantiam introducere tentaret. Caeterum ai et au ejusdem sunt conditionis: cum ergo confidentius adhuc probaverimus, au semper sicut o apertum proferri et quamlibet differentiam aú inter et áu rejiciendam, novum erit argumentum, quo distinctio illorum aí et ái iterum impugnabitur. Ex consectariis falsis idem insuper statuitur: aí ( aú ) enim regulariter ante r et h (et w ) adhiberi debet, et tamen plurima vocabula his consonantibus ái ( áu ) praepositum praebent et alia diverse diversum accentum usurpant; quae fluctuatio praecipue patet in casibus, ut gatáih et gataíhum, áihta et aíhtron, sái et saíwan, dráusna et draúhsna.
 
 
-[0922] {#pl.18.0922}
+[922] {#pl.18.922}
 AU
 § 29. 1) Au ut sonus simplex tam frequenter occurrens quam ai, quamlibet vocabuli sedem occupare potest et quibusvis consonantibus conjungi:
 a ) Initio: audags, augo, auhuma, auhsa, auþs, aukan, aurali, aurtja, auso, aufto;
@@ -395,7 +394,7 @@ c ) Fine: dau, þau, jau, snau, ahtau, sunau, etc.
 2) In exscriptis vocabulis graecis pro ο regulariter ponitur, ex. gr.: bauaus Βοὸζ, bar þaulaumaius Βαρθολομαῖος, diakaunus διάκονος, eikaunio Ἰκόνιον, zauraubabil Ζοροβάβελ, ïaurdanus Ἰόρδανος, Kaurazein Χοραζίν, nicaudemus Νικόδημος, pauntius Πόντιος, praufetus προφήτης, saudauma Σόδομα, saulaumon Σολομῶν, aunisimus Ὀνήσιμος, apaustaulus ἀπόστολος, bairauja Βέροϊα.
 
 
-[0923] {#pl.18.0923}
+[923] {#pl.18.923}
 « Annotatio 2.--Per exceptionem ponitur a ) pro graeco ου: saillaum Σελλούμ, maisaullam Μεσουλάμ, rabbaunei ῥαββουνί, banauï Βανουί, nabau (? gen. nabavis )Ναβού, assaum Ἀσούμ; b ) pro graeco ω: praitauria Joan. XVIII, 33; XIX, 9 πραιτώριον, dauriþaius Δωρόθεος, trakauneitidus Τραχωνῖτις, adauneikam Ἀδωνικάμ, coll. § 26, 2, b; c ) pro graeco υ: saur Σύρος, paurpaura Luc. XVI, 19 πορφύρα; d ) pro graeco α: kaurbanaun κορβανᾶν. »
 3) Au frequenter commutatur cum u, non solum in nominibus propriis, sed etiam praecipue in terminationibus substantivorum in us, ex. gr.: fairwaus Gal. VI, 14 pro fairwus, sunaus Luc. IV, 3 pro sunus, barteimaiaus Mc. X, 46 pro barteimaius, dauþau Joan. VIII, 52; Cor. I, XI, 26; Tim. II, I, 10 pro dauþu, coll. ad Mc. VII, 32; Tim. I, I, 16. Vice versa occurrit sunus Eph. IV, 13; Gal. II, 20 pro sunaus, apaustaulus Cor. II, XII, 12 h. l. pro apaustaulaus, xristu Gal. V, 6; Eph. V, 24 pro xristau, teimauþaiu Thess. I, III, 6 pro teimauþaiau, coll. ad Luc. I, 54. In vocativo casu uniuscujusque declinationis u et au adeo promiscue usurpantur, ut difficile definiri possit, quaenam vocalis sit regularis, coll. ad Luc. XVIII, 38. Qua commutatione τῶν au et u non agnita, Castillionaeus hic totidem librarii menda commentatus est (ex. gr. ad Phil. III, 8, 19; coll. III, 5; Thess. I, III, 6; Tim. I, I, 16) .
 « Annotatio 3.--De au in o commutato vid. § 26, 4. »
@@ -404,7 +403,7 @@ c ) Fine: dau, þau, jau, snau, ahtau, sunau, etc.
 Etiam pro au duplicem excogitaverunt prolationem, quae partim τῶ o, partim τῶ au responderet, duplicemque adhibentes notam, priori, aú, posteriori áu assignarunt, coll. aí et ái (§ 28, 5) . Sed hanc contra sententiam pugnat, quod ex diversa quantitate diversa prolatio concludi nequeat, neque ulla conjectura in gratiam gothicae linguae antiquissimae nec non et purissimae, ex dialectis longe posterioribus partimque jam extinctis ullo pacto duci possit. Et ex ipsa lingua gothica haec distinctio τοῦ au multo minus, quam distinctio τοῦ ai adstrueretur; quippe cum haec diphthongus in exscriptis vocabulis peregrinis tum graeco ε tum graeco αι respondeat, illa autem pro graeco ο tantum regulariter usurpata, neque graeco αυ neque latino au unquam congruat, his diphthongis per gothicum av semper transcriptis, ex. gr.: ragav Ῥαγαῦ, esav Ἢσαῦ, pavlus Παῦλος, daveid Δαυίδ, kavtsjo (non autem kautsjo Grimm. III, 559) cautio, sed loco avgustus Αὔγουστος, in quo concursus τῶν v et g gothicam aurem offendere potuisset, usurpatur in Luc. II, 1 non equidem augustus, sed agustus. Immo et in vocabulis gothicis au ex certis regulis cum o commutatur (§ 26, 4) ; quae ultima vocalis, non autem au, frequentem etiam illustrare potest commutationem τοῦ au cum u, cujus affinitatem phonicam cum o jam supra (§ 24, 4) innuimus. Sed objicitur áu etiam in av incidere, ex. gr.: taujan, tavida, MAUJA, mavi, quam objectionem mere speciosam esse ex eo patet, quod huic taujan etiam tojis, et huic tavida etiam tauï respondeant, ita ut cogemur etymologiam et sonum hic etiam discernere, et in gothica lingua similem respectum agnoscere, quem in sanskrita, ubi pariter a et u confunduntur in ô, quod iterum in av resolvitur.
 
 
-[0924] {#pl.18.0924}
+[924] {#pl.18.924}
 EI
 § 30. 1) Ei ejusdem est comprehensionis atque ai et au, initio tamen nonnisi rarissime occurrens;
 a ) Initio: tantummodo in ei, eis, eisarn;
@@ -414,13 +413,13 @@ c ) Fine: nei, þei, sei, þatei, aiþei, gabei, managei, etc., et imperativi so
 « Annotatio 1.--Quandoque etiam ponitur pro η (cujus prolatio jam aetate ulfilana ad ῖ proxime accedebat): aimmeira Ἐμμήρ, kyreinaius Κυρηναῖος, aþeineis Ἀθῆναι, nazoreinus Ναζωρηνός, obeid Ὠβήδ, eiram Ἢράμ, airmogaineis Ἑρμογένης, auneiseifaurus Ὀνησίφορος, paraskaivein Mth. XXVII, 62 παρασκευήν drakmein Luc. XV, 9 δραχμήν, vid. h. l. Per exceptionem pro ε: makeibis Μαγεβίς. »
 
 
-[0925] {#pl.18.0925}
+[925] {#pl.18.925}
 3) Ei cum e frequenter commutatur, ita ut non solum e pro ei stet (§ 23, 6) , sed etiam vice versa ei pro e adhibeatur, ex. gr.: leitan Mth. IX, 6; Mc. XV, 9 et saep., greitan Mc. XIV, 72; Luc. VII, 38 et saep., qeins Luc. I, 5; II, 5, faheiþs Luc. VIII, 13, manaseiþs Luc. IX, 13 et saep., speidiza Mth. XXVII, 64, bireiks Cor. I, XV, 30, leivjan Joan. VI, 64, teikan Col. II, 21, amasaisleip Luc. VIII, 23, usmeitum Cor. II, I, 12 h. l., veiseis Joan. XI, 32, veisun Neh. V, 15; VI, 17, veisjau Neh. V, 14, dalei Luc. III, 5, fareisaiei V, 33, ïudaiei Joan. XI, 45; XII, 11, gardei Luc. X, 5, þizeiei Phil. III, 19, ïzei Joan. VII, 50; Cor. II, IX, 2, 14, þizei Mc. XIV, 69; Luc. XIV, 15; Joan. VII, 50; Cor. II, IV, 18; Gal. II, 10; Tim. II, II, 14, þizeiei Gal. III, 19; hidrei Luc. IX, 41, þandei Luc. I, 34, et saep., svarei Cor. II, VI, 1, iohannein Luc. III, 15, visseis Luc. XIX, 22.
 « Annotatio 2.-- Ei quandoque etiam pro i usurpatur, ex. gr.: kunnei Joan. XVII, 23, dreibeina Mc. IX, 18, greteiþ Rom. IX, 27, flauteiþ Cor. I, XIII, 4, siukeiþ Cor. II, XIII, 3, baireiþ Gal. VI, 5. »
 4) Quamvis ei quandoque stet, ubi, consulto graeco, i breve spectaretur, semper tamen longum remanet, quippe cum in genuinis vocabulis gothicis tum ut longum τοῦ i, tum ut ex ii efformatum videatur; sic in plurali gasteis a GASTI, cum vigos a VIGA, in conj. vandeiþ pro vandi-iþ. Etymologice loquendo ei ejusdem est conditionis atque ji, ex. gr.: lagjiþ cum vandeiþ, harjis cum hairdeis, gavairþjis cum gavairþeis, vid. ad Luc. I, 23; sed immerito assereretur ei in istis casibus ex ji ortum duxisse. Utriusque discrepantia facile patet ex praecedentis syllabae quantitate; cum enim haec radicalis syllaba brevis est, corroborandi causa inducitur ji, ut in harjis, lagjiþ; cum autem longa est syllaba, quae vel tali corroboratione non indiget, vel syllabam derivativam huic corroborationi incompatibilem praecedit, tunc ei adhibetur, ut in haïrdeis, vandeiþ, sokeiþ, mikileiþ, laisareis.
 
 
-[0926] {#pl.18.0926}
+[926] {#pl.18.926}
 5) Ei appellatur ut e et i, quorum prolatio satis distincta esset, ut non confundantur, non autem satis, ut auri dividatur. Quam probat non solum ex eo quod ei etymologice valeat i vel ii, sed ex eo quod frequenter commutetur cum e et i, nec non et pro graeco ι regulariter adhibeatur.
 IU
 § 31. 1) Iu, gothicarum vocalium ultima, magis usu restringitur, quam aliae; in solis enim radicalibus syllabis occurrens, nec in syllabis derivativis (excepto unico et consequenter dubio uhtiug Cor. I, XVI, 12) nec in exscriptione vocabulorum peregrinorum invenitur. Ex sequentibus exemplis ejus usus innotescet:
@@ -434,7 +433,7 @@ c ) Fine: triu, kniu, þiu.
 1) Productio est transitus vocalis brevis in suam longam respondentem, ut a in o (§ 22, 7) , i in ei (§ 23, 6) , u in iu (§ 31, 2) .
 
 
-[0927] {#pl.18.0927}
+[927] {#pl.18.927}
 2) Correptio vocalis per consonantem sequentem efficitur. Liquidae praesertim, necnon s, z, h et f vocalem praecedentem regulariter corripi jubent, cum scilicet una vel plures consonantes in eadem syllaba sequuntur, ex. gr.: balgs, allai, malmo, valdan, halbs, hals, salt, milds, filleins, hilms, hilpan, dulgs, fulls, mulda, vamba, mammo, svimmam, trimpan, dumbs, andanumts, laggs, band, dragk, fanþ, manna, ansts, briggan, drigkan, sigqan, vinds, vinnan, gaminþi, juggs, bistugqs, mundrei, kunnan, kunþs, vargs, arms, þarbs, vardja, varþ, bairgan, svairban, vairdus, vairþs, fairra, fairzna, baurgs, þaurfts, vaurd, vaurts, maurþr, wass, asts, ïst, fisks, brusts, razn, andavizn, anabuzns, mahts, raihts, sauhts, hafts, gifts, skufts.
 « Annotatio 1.--Vocalis autem non corripitur, quando consonans liquidam sequens non ad eamdem radicis syllabam, sed ad terminationem pertinet, ex. gr.: smals, fuls, sums, vans, muns, gaurs, valjan, gramjan, sunja, harjis, gabaurjaba, gataurnan.
 « Annotatio 2.--In plurimis casibus litterae l, m, n, r, s in se et propter se correptionem attrahere videntur, unde fieri potest, ut in scriptione vel sine necessitate geminentur, vel, ubi etymologia geminationem postularet, simplices adhibeantur (§ 55, annot. 1, 2) . »
@@ -446,14 +445,14 @@ bindan, band, bundun, bundans; niman, nam, nemun, numans; giban, gaf, gebun, gib
 In prima, secunda et tertia classibus a pura radicis vocalis praevalet, in quarta i, in quinta u, in sexta autem, omnium imperfectissima, iterum apparet a, in quo latens longum o radicis per absonantiam corripi videtur; qua de causa quaeritur, utrum haec classis secundariam radicum formationem ex secunda et tertia classibus non exhibeat, ut, ex. gr., ganoh derivatur a nahan, quod ipsum ad verbum primae classis deperditum pertinet (§ 26, 4) , vel ut vrohjan ad quoddam vrakan, vrok referendum, quod ex vrikan, vrak deductum est. Pro hac affinitate etiam militant, quod plurima verba, ad hanc classem pertinentia, in praesenti j advocant, id est, debiliter conjugantur. Ad sextam et alia absonantiae classis, rarior equidem, proxime accedit, nempe:
 
 
-[0928] {#pl.18.0928}
+[928] {#pl.18.928}
 7a classis: ai,e o o ai,e quae in verbis reduplicatis tantummodo occurrit (§ 126) . In hac classi e praesentis primitiva esse videtur, ante alias vocales non remanens equidem (§ 25, 1, c) , sed in verbis, quorum radicalis syllaba vocali desinit, cum ai ejus sono affini commutata, eodem prorsus modo atque in similibus casibus (§ 26, 3) au τοῦ o personam gerit.
 « Annotatio 1.--Quod autem tres priores classes maximam inter se habeant relationem, vel primo intuitu patet. In his enim triadem vocalium gothicarum sese evolventem vidimus, unde non immerito propter a dominans, eis, ut primitivis, primam sedem adscripsimus. In quarta et quinta classibus, quae arctissimam quoque affinitatem inter se habent, a prorsus deficit, iterum tantummodo apparens hic i, illic u, quorum absonantia sive per productionem ( ei, iu ), sive per ruptionem ( ai, au ) efficitur. Nunc vero cum productio et ruptio latiorem simplicis sonorum systematis evolutionem supponit, has classes proinde ut posteriores habuimus; sextam autem, sive quia e prima deducta est, sive quia recentissima aut saltem imperfectissa, immamediate post eas ad ultimum locum remisimus.
 « Annotatio 2.--Quamvis absonantia in formanda conjugatione forti praecipue appareat, dantur tamen nonnulli casus, in quibus evidenter ad hanc conjugationem referri nequit, ut in dogs, a dag, hobains a haban, ganohs a nahan, quae omnia ad analogiam sextae classis efformantur, licet verbum dagan, dog, haban, hob mirum simul et inadmissibile videatur (propter conjectum NAHAN, NOH, vid. § 26, 4). Aliud exemplum absonantiae irregularis praebet briggan, brahta, quod primam classem sapiens, primitivum forsan brigan, brag conjiciendum exhibet, ex quo per introductionem nasalis (ut in standan, stoþ, vel in þagkjan, þahta ) novum praesens, et per latiorem formationem praeteriti, etiam in nonnullis aliis verbis occurrentem (coll. mag, mahta, og, ohta etc.), novum praeteritum cum debili flexione exortum est. »
 4) Quem influxum habet absonantia in vocalem syllabae radicalis, eum etiam habet debilitatio in vocalem syllabae formativae. Huic affectioni sola vocalis a subjacet, quae sub ejus influxu cum i vel u commutatur; atqui debilitatio tum ex natura vocalis consonantem vel praecedentis vel sequentis, tum ex additione longioris syllabae formativae dependet nec non et in formatione sive declinationis sive conjugationis formarum adhibetur. Jam vero usus ejus ex sequentibus praeceptis regulari potest:
 
 
-[0929] {#pl.18.0929}
+[929] {#pl.18.929}
 a) A in i debilitatur:
 aa ) Ante dentales et sibilantes, ex. gr.: in declinatione VIGA gen. vigis (§ 64, 4) , in conjugatione lagj a , lagj i s, lagj i þ, lagj a m, lagjiþ, lagj a nd, particip. lag i þs (§ 113) ;
 bb ) Cum syllabam formativam altera cum a sequitur; sic eo modo dativus hanin a radice HANAN illustrandus est (§ 88, 4) , licet suum a, dativi characteristicum, commutaverit; nam formas hanana, hanina, ut ad hanin deveniat, percurrisse censetur. Eadem ratio fortasse valet pro i ante substantivorum terminationes þa, lo, etc., ex. gr.: daubiþa a DAUBA, kauriþa a KAURA, svikniþa a SVIKNA, barnilo a BARNA, in quibus eo magis i ad dentales inclinare videtur, quod si dicatur quidem magula a MAGU, non autem agluþa, manvuþa ab AGLU, MANVU, sed agliþa, manviþa.
@@ -463,7 +462,7 @@ b) A finale in u tunc debilitatur, cum in conjugatione a syllabae radicalis per 
 ### Ex. gr.:
 
 
-[0930] {#pl.18.0930}
+[930] {#pl.18.930}
 ex. gr.:
 bairan, bar, berun, baurans; vairþan, varþ, vaurþun, vaurþans; saiwan, saw, sewun, saiwans; leiwan, laiw, laiwun, laiwans; tiuhan, tauh, tauhun, tauhans.
 6) Apocope est rejectio vocalis a fine vocabuli; sic se habent in declinatione dativi hanin, vatin loco hanina, vatina; composita cum uh enclitico, ut þammuh, anþaranuh, loco þamma-uh, anþarana-uh; et etiam þat-ïst, kar-ïst, nist, nibai, loco þata ïst, kara ïst, ni ïst, ni ïbai.
@@ -475,12 +474,12 @@ bairan, bar, berun, baurans; vairþan, varþ, vaurþun, vaurþans; saiwan, saw, 
 II. DE CONSONANTIBUS.
 
 
-[0929] {#pl.18.0929}
+[929] {#pl.18.929.2}
 § 33. Consonantes dividuntur in semi-vocales (j, v), liquidas (l, m, n, r), mutas (g, h, k, x, q, w, b, f, p, d, þ, t ) et sibilantes (s, z ).
 Semi-vocales medium tenent vocales inter et consonantes, siquidem j ad i, v ad u coordinentur et saepius cum his commutentur. Ad semi-vocales proxime accedunt liquidae, aliquid vocalicum ipsae prae se ferentes, siquidem per se ipsas tenorem habeant et una ex illis, r, vestigium purae vocalium naturae servaverit. Mutae autem in triplicem classem iterum partiuntur, scilicet: gutturales (g, h, k, x, q, w), labiales (b, f, p ) et linguales (d, þ, t ); nec non et sunt vel mediae (b, d, g ), vel aspiratae (f, þ, h ) vel denique tenues (p, t, k ). Reliquae gutturalium, partim in solis vocabulis peregrinis occurrunt ( x ), partim proprii sunt soni ( q, w ) ad quae formanda plura vocis organa concurrere videntur. Sibilantes denique ad lingualium classem referuntur, in quibus juxta certas sonorum leges incidere possunt. Hinc totum gothicarum consonantium systema sequenti modo ordinari potest:
 
 
-[0930] {#pl.18.0930}
+[930] {#pl.18.930.2}
 1. Semi-vocales: j, v
 2. Liquidae: l, m, n, r 3. Mutae:mediae,aspiratae,tenues a ) Gutturales: g, h, k, (x), q, w b ) Labiales: b, f, p c ) Linguales: d, þ t
 4. Sibilantes: s, z.
@@ -491,7 +490,7 @@ J
 § 34. 1) J initio tantum syllabarum et vocabulorum occurrit, nunquam autem fine vel ante consonantem, ex. gr.: jabai, jains, jau, jer, jiuka, juggs, vajamereins, bajoþs, saijiþ, taujan, fijands, undarleija (?), niujis, stojan, galaubjan, lagjan, daddjan, hazjan, saggqjan, vaihjo, fraþjan, vrakja, anaviljei, qemjau (Mth. V, 17; X, 34) , sunjus, namnjan, afwapjan, warjis, laisjan, laistjan, aurtja, hnaivjan, ufjo, newjan.
 
 
-[0931] {#pl.18.0931}
+[931] {#pl.18.931}
 « Annotatio.--In unico tantum vocabulo a tergo syllabae invenitur, scilicet in freijhals Cor. II, III, 17; Gal. II, 4, ubi lectio freihals sine dubio praeferendaest. »
 2) J adhibetur pro graeco ι (lat. i ) sive inter duas vocales incluso, sive post consonantem aut initio posito, ex. gr.: kajafa Καϊάφας, akaja Ἀχαία, abjaþar Ἀβιάθαρ, ïskarjotes Joan. XIV, 22 Ἰσκαριώτης, marja Μαρία, antiokja Ἀντιοχεία, laiktjo lectio, kavtsjo cautio, jaeirus Ἰάειρος, janna Ἰαννά, jannis Ἰαννῆς, jaurdanus Ἰόρδανος, judas Joan. XII, 4 Ἰούδας, justus Ιοῦστος, jota ἰῶτο
 « Annotatio 1.--In istis casibus frequenter commutatur cum i, quod in ïskariotes, ïaeirus, ïaurdanus, ïudas regularius est. »
@@ -507,7 +506,7 @@ b ) Medio: slavan, favai, mavi, gavi, havi, tavida, hnaivjan, aivs, snaivs, saiv
 c ) Fine: aiv, hlaiv, snaiv, saiv, lev, gaidv, þivadv, vaurstv, praeterita hnaiv, spaiv, valv et imperativi hneiv, speiv, vilv.
 
 
-[0932] {#pl.18.0932}
+[932] {#pl.18.932}
 « Annotatio 1.--De v ut y usurpato vid. supra § 27. »
 2) Ponitur pro graeco υ post vocalem: pavlus Παῦλος, esav Ἢσαῦ, daveid Δαυίδ, coll. kavtsjo lat. cautio; paraskaive παρασκευή, aivlaugia εὐλογία, aivneika Ε ὐνίκη, aivxaristia εὐχαριστία, εὐαγγέλιον.
 « Annotatio 2.--In eo casu quandoque geminatur: aivva Ε ὖα, laivveis Λευίς, laivveitus Λευίτης, coll. Schneider, Lat. Formenlehre I, 367. Pariter Livvigild in monetis gothicis inscriptum (vid. apud Aschbach, Westg. 357) pro Leovigild, Livigild sumi potuit. Quandoque etiam praetermittitur: aiodia εὐοδία, agustus Αὔγουστος. Akvila autem e graeco Ἀκύλας minus, quam e latino aquila ortum duxisse videtur. Alias lat. v per b gothice exscribitur (§ 46, 2) . »
@@ -532,7 +531,7 @@ c ) Fine: qam, nam, manageim, nim, sum, qinom, etc.
 2) Ponitur pro graeco μ, cui prolatione omnino respondet, ex. gr.: moses Μωσῆς, hymainaius Ὑμέναιος, naum Ναούμ. Quandoque etiam in fine vocabulorum redundanter jacet, ex. gr.: mariam Μαρία nisi Gothus Μαριάμ in suo codice legerit), coll. bailiam Cor. II, VI, 15, cum Graecus Βελίαλ, Βελίαρ velΒελίαν habet.
 
 
-[0933] {#pl.18.0933}
+[933] {#pl.18.933}
 N
 § 58. 1) N easdem sedes atque m occupare potest; sed frequentius occurrit:
 a ) Initio: naqaþs, naiteins, nauh, newa, neiþ, niman, niun, nuta, nota, etc.;
@@ -555,7 +554,7 @@ Declinatio thematis BROPR sicut VAIRA.
 Praesens formatio.Vocalica declinatio. Sing. nom. broþar broþr sicut vair acc. broþar broþ--vair dat. broþr broþr--vaira gen. broþrs broþrs--vairis Plur. nom. broþrjus broþrs--vairos acc. broþruns broþrns--vairans dat. broþrum broþrm--vairam gen. broþre broþre--vaire
 
 
-[0934] {#pl.18.0934}
+[934] {#pl.18.934}
 Ad agnoscendam perfectam utriusque declinationis analogiam, considerandum est:
 a) A in nom. et acc. sing. ( broþar ) vocalem esse euphonicam, ideo huc advocatam, quia R vocale ( R consonanti sono congruens) deficit;
 b ) Ex declinatione pluralis innotescere, quod R vocale in tono cum u commutatum fuerit, unde pro r semper ru, pro r rju (loco riu § 31, 3) adhibuerunt. In gen. sing. autem, ubi pariter consonans R vocale sequitur, hoc equidem in u non incidit, quia in declinandis aliis vocabulis ille casus vocalem debilitari jubet, sed saltem vocalis omnino deficit.
@@ -574,7 +573,7 @@ c ) Fine: mag, daig, bang, veg, steig, etc.
 5) Sequente alia gutturali, sonum nasalem, ut graecumγ comparat, ex. gr.: aggelus ἄγγελος, naggai Ναγγαί, necnon et in gothicis vocabulis briggan, siggvan, þagkjan, ïgqis, etc. Sequentibus k vel q frequenter geminatur, ut in driggkan, þaggkjan, uggkis, þuggjan, siggqan, stiggqan, ïggqis. Mendosa autem videtur haec geminatio in geiggan Cor. I, IX, 20 loco geigan, cum nulla sequatur gutturalis. Vice versa unicum g quandoque pro duplici stat: fauragagja Luc. VIII, 3; XVI, 1 loco fauragaggja, unmanarigvai Tim. II, III, 3 cod. A loco unmariggvai, hugridai Cor. I, IV, 11 loco huggridai, qaagvein Skeir. I, c loco gaaggvein. In derivatis autem vocabulis hoc g nasale deficit sive compensatum sive non (coll. quod de n § 38 dictum est) , hinc juhiza a juggs, huhrus a hugrjan, gahts a gaggan, brahta a briggan, þahta a þagkjan, þuhta a þugkjan.
 
 
-[0935] {#pl.18.0935}
+[935] {#pl.18.935}
 « Annotatio.--Loco g nasalis quandoque apud Lucam n mendose scribitur, ex. gr.: þankeiþ Luc. XIV, 31, bringiþ XV, 22, þank XVII, 9, ïnqis XIX, 31, quod sine dubio influxui romano adscribendum est, quo vigente, noster textus Lucae recenseri potuit. E romanis Accius scribit etiam aggelus loco angelus, vid. Varron. ap. Priscian. p. 37. »
 H
 § 41. 1) H etiam in quavis sede vocabuli occurrit et initio ante l, n et r adesse potest:
@@ -589,7 +588,7 @@ c ) Fine: frah, jah, gataih, þauh, nauh, hauh, tauh, tiuh, -uh, skoh.
 4) Quoad prolationem diversa esse videtur, prout h ante vocalem, vel consonantem, vel fine vocabuli reperitur. Ante vocalem positum spiritui aspero Graecorum congruisse potuit, spiritus ipse; ante consonantem contra germanico ch respondet, gutturali littera in initialibus hl, hn, hr vel finalibus ht, hs evidenter audita. In fine tandem vocabulorum minus fortasse auditum, h ad id praecipue inservit, ut praecedentem vocalem acuat, atque adeo sive sequenti consonanti facile assimilatur (§ 56) sive praetermittitur (vid. supra 3).
 
 
-[0936] {#pl.18.0936}
+[936] {#pl.18.936}
 K
 § 42. 1) K initiale, medium vel finale esse potest; initiale autem cum l, n et r conjungi valet.
 a ) Initio: kalds, kaupon, kelikn, keinan, kintus, kiusan, kustus, klismo, kniu, krusts;
@@ -605,7 +604,7 @@ Q
 a ) Initio: qam, qainon, qens, qiþan, qinjan, qums, consonanti praepositum in solo dubio qrammiþa reperitur;
 
 
-[0937] {#pl.18.0937}
+[937] {#pl.18.937}
 b ) Medio: þlaqus, vraiqo, suqon, etc.;
 c ) Fine: sagq, bistugq, etc.
 2) Vocabulorum peregrinorum in solo qartus graec. Κούαρτος, lat. Quartus occurrit, igitur pro latino qu ponitur; cum autem in akvila per kv exscribitur, q videtur ejusdem fuisse prolationis.
@@ -625,7 +624,7 @@ c ) Fine: halb, dumb, bisvarb (hinc in glossar. svarf in svarb emendandum est), 
 3) In fine vocabuli et ante t in f ordinario incidit, et vice versa f, sequente vocali, in b transmutatur, ex. gr.: hlaif, hlaifs a HLAIBA, laufs a LAUBA, gif, gaf, gaft, a giban, hafts a haban, svaif a sveiban, skauf a skiuban, þarf, þaurfta a þarban, grof a graban, econtrario asabis ab asaf, tvalibim a tvalif, ubuh ab uf, abu ab af. Etiam in fine vocabuli f in b transit, ex. gr: hlaibs Luc. IV, 3, hlaib, tvalib, grob (vid. supra 1, c) , necnon in terminatione ubni-ufni.
 
 
-[0938] {#pl.18.0938}
+[938] {#pl.18.938}
 « Annotatio.--In timbrjan loco timrjan euphoniae causa b interjectum est. »
 4) Prolatio τοῦ b et paulo debilior fuisse et lainto v propius accessisse videtur, cum pro eo sit usurpatum.
 F
@@ -646,7 +645,7 @@ c ) Fine: raip, saislep, skip, iup, hup, wop.
 C. DE LINGUALIBUS. D
 
 
-[0939] {#pl.18.0939}
+[939] {#pl.18.939}
 § 49. 1) D initio, medio et fine frequenter ponitur; initio litteras r et v post se non repugnat
 a ) Initio: dags, dails, dauþus, deds, deigan, digrei, diups, dulþs, doms, dragan, driusan, drobnan, dvals,
 b ) Medio: badi, paida, daudjan, garedaba, beidan, bida, liudan, gudja, flodus;
@@ -664,7 +663,7 @@ b ) Medio: waþar, aiþei, dauþus, heþjo, seiþu, qiþan þiuþeigs, bruþs, b
 c ) Fine: praeter casus, in quibus cum d commutatur (§ 49, 3) , et sequentes: ïþ, miþ, guþ, bloþ, qaþ, froþ, stoþ, varþ, hanþ, fanþ, etc.
 
 
-[0940] {#pl.18.0940}
+[940] {#pl.18.940}
 2) In graecis vocabulis et nominibus propriis proθ regulariter ponitur: þaddaïus Θαδδαῖος, þaiaufeilus Θεόφιλος, þymiama θυμίαμα, þomas Θωμᾶς, naþan Ναθάν, sabakþani σαβαχθανί, salaþiel Σαλαθιήλ, maþusal Μαθουσαλά, kaurinþo Κόρινθος, mahaþ Μαάθ, sabaoþ Σαβαώθ, nazaraiþ Ναζαρέθ; raro pro τ: aleisabeiþ Ἐλισάβετ, gannesaraiþ Γεννησαρέτ, et geminatum pro τθ: maþþaius Ματθαῖος.
 3) Frequenter cum d (§ 49, 3) et quandoque etiam cum t commutatur, ex. gr.: hnuto loco hnuþo, þeimauþaius loco teimauþaius, fratvjan loco fraþvjan (?), usbloþains Cor. II, VIII, 4 loco usbloteins, bloþan loco blotan, unsahþaba Tim. I, III, 16 loco unsahtaba, gaþarhiþs Gal. II, 11 loco gatarhiþs, afleþanda Mc. II, 9 loco afletanda.
 4) Ex d regulariter nascitur, quando scilicet hoc in fine vocabuli, vel ante s alioquin inveniretur, ex. gr. in faþs a FADI, staþs a STADI, aviliuþ ab AVILIUDA, liuhaþ a LIUHADA, naqaþs a NAQADA, et in participiis praet. ut habaiþs a HABAIDA, sokiþs a SOKIDA , spilloþs a SPILLODA. Necnon et in praeterito τοῦ kunnan loco d ponitur: kunþa loco kunnda. E contrario remanet d post alias liquidas in hujusmodi anomalis verbis: skulda a skulan, munda a munan.
@@ -679,7 +678,7 @@ c ) Fine: at, mat, plat, vait, hlaut, fralet, usmet, andabeit, vit, hrot, etc.
 2) In vocabulis peregrinis et nominibus propriis pro graeco τ, latino t adhibetur, quibus aliunde omnino convenit, ex. gr.; taleiþa ταλιθά, teimaius Τιμαῖος, tykeikus Τυχικός, galatia Γαλατία, ïturaia Ἰτουραία, kananeites Κανανίτης, kreta, Κρήτη, laiktjo lectio, lystra Λύστρα, matþat Ματθάτ, mattaþius Ματταθίας.
 
 
-[0941] {#pl.18.0941}
+[941] {#pl.18.941}
 3) Pro d et þ adhibetur, sequenti muta vel sibilanti, nempe in praeterito anomalorum verborum aihta, mahta, ohta, brahta, þahta, þuhta, bauhta, þaurfte, mosta loco aih-da, mah-da, etc.; in formationibus vocabulorum hliftus, þuhtus, kustus cum vratodus, auhjodus; aihts, andabauhts, gifts, usdrusts cum gabaurþs, gaqumþs, etc. Cum gaqumþs (a qiman ) subrepsit andanumts (a niman ), cujus loco audanumþs spectaretur.
 4) De hujus litterae transitu in sibilantes s et z vid. §§ 52, 4; 53, 4.
 
@@ -701,7 +700,7 @@ a ) In flexionibus, cum scilicet alia dentalis immediate sequitur:
 aa ) In 2 persona sing. praet. verborum fortium: anabaust Luc. XIV, 22 loco anabaudt a biudan, qast Mc. XII, 32 loco qaþt a qiþan, varst Joan, IX, 34 loco varþt a vairþan, bilaist Mth. XXVII, 46 loco bilaiþt a bileiþan, ufsnaist Luc. XV, 30 loco ufsnaiþt ab ufsneiþan, gastost Rom. II, 20 loco gastoþt a gastandan, haibaist Tim. I, VI, 12 loco haihaitt a haitan.
 
 
-[0942] {#pl.18.0942}
+[942] {#pl.18.942}
 « Annotatio 2.--Evidenter redundans est in saisost Luc. XIX, 21 loco saisot a saian; hic forsan analogiaτοῦ gastost influxit; aliquid simile etiam invenitur in formatione τοῦ blostreis a blotan, nisi forma blosreis primitiva sit, in qua t euphonicum ad litteras s et r facilius connectendas fuit inductum. »
 bb ) In praeterito verborum irregularium motan, kaupatjan et vitan, quae praeteriti terminationem da ad radicem immediate figunt (ut skulda a skulan, vilda a viljan, munda a munan ). Hic enim τὸ d terminationis propter t praecedens in t transit (coll. § 51, 3) , et deinde prius t in s incidit, eo modo: mot-da, motta, mosta; kaupat-da, kaupatta, kaupasta. In vitan mutatio ulterius extenditur, cum et posterius t praecedenti s assimiletur: vit-da, vitta, vista, vissa.
 b ) In formationibus, cum praecipue verbalium substantivorum dentalem et altera dentalis ut elementum formationis vocabuli sequitur, quo in casu, utraque s evadit. Sic se habent igitur stass a standan (rad. STAþ), qiss a qiþan, viss a vidan, prorsus ut kunþs a kunnan, qumþs a qiman, aihts ab aigan, gifts a giban, etc.; vissei autem a vitan prorsus ut baurþei a bairan, dum staþþs, qiþþs, vidþs, vitþei ut primitiva forma spectanda est, ex qua, duabus dentalibus in sibilantibus commutatis et s terminationis rejecto, praesens forma deducta est. Latior adhuc dentalis in sibilantem ante n commutatio datur in formandis anabusns ab anabiudan, usbeisns ab usbeidan. Necnon eodem forsan modo garehsns ex garaihtjan ortum duxit?
@@ -717,7 +716,7 @@ e ) Fine pro s: minz, riqiz; et etiam mimz, aiz pro mims, ais.
 3) Cum s frequenter commutatur, ex gr.: riqiz Mth. VI, 23; Joan. XII, 35; Eph. V, 8 loco riqis, minz Cor. II, XII, 15 loco mins, saizlep Joan. XI, 11 coll. Cor. I, XV, 6 loco saislep, mosez Cor. II, III, 13 cod. A loco moses; ïosez Mth. XXVII, 50 mendum est librarii loco ïosezis; anabuzns Mc. XII, 28 loco anabusns non est nisi falsa lectio Stiernhielmii, quae e glossario expungenda est. Casus autem inversus permutati s in z nusquam probatur.
 
 
-[0943] {#pl.18.0943}
+[943] {#pl.18.943}
 4) Z quemadmodum s ex dentalibus, praesertim sequente n, oritur: vleizns, vlizjan a vleitan.
 5) Z ut debile s prolatum fuisse videtur. Nam licet pro graeco ζ ponatur, hujus tamen sonum, ds valentem, habere nequit, siquidem Ulfilas hoc alias per ds, vel saltem non per simplicem litteram reddidit, et aliunde ex ejus phonica relatione pateat, z non esse nisi s debilius. Cum insuper ad simplicem sonum s, non autem ad duplicem ds ex geminato z in lazzarus cogitandum est, sequitur, quod etiam in nominibus propriis z debilioris soni esse potest, sive graecum ζ aetate Ulfilana hunc sonum reipsa habuerit, sive ejus asperior sonus gotho fuerit prolatu ita difficilis, ut hunc cum gothico z illi magis noto permutaverit.
 § 54. 1) Jam vero consonantibus singulatim disquisitis, earum nunc compositiones varias percurrere necessum est. Quae quidem initio reperiuntur, ad singulas consonantes jam fuerunt relatae; sed eas semel adhuc revocabimus, ut sinoptice instruamus, juxta ultimam partem compositi ordinantes, scilicet: -v -l -m -n -r -p -k -t dv vl sm hn vr dr sp sk st þv gl kn gr þr tv hl bn hr tr sv kl sn kr skr bl qr spr fl br str pl fr þl pr sl
@@ -726,7 +725,7 @@ MN: namnjan; MR: timrjan; MB: lamb, vamba, dumbs, kumbjan; MF: fimf; MP: trimpan
 NV: manvus; NF: hanfs; NG, etc., vid. ad GG; ND: and, land, andeis, handus, vandus, ulbandus, sandjan, tandjan, standan, blandan, skanda, bindan, vindan, vinds, grindafraþjis, slindan, blinds, hindar, kindins, hund, hunds, afgrundiþa, kunds, vunds, junda, pund, aiwatundi, undar, sundro, mundrei, bandvo; Nþ: anþar, nanþjan, gamainþs, vinþjan, finþan, hinþan, sïnþ, svinþs, gaminþi, munþs, kunþs, tunþus; NT: sinteins, kintus, vintrus, unte; NS: ans, hansa, gansjan, plinsjan, þinsan, mins, urruns, uns, hunsl, ansts, bansts, brunsts; NZ: minznan.
 
 
-[0944] {#pl.18.0944}
+[944] {#pl.18.944}
 RV: arvjo, sparva, sarva; RM: arms, barms, varms, tarmjan, vaurms; RN: arniba, barn, eisarn, tarnjan, smarna, stairno, qairnus, gairnjan, fairnis, wairnei, haurn, kaurn, maurnan, þaurnus, undaurns; RG: vargs, bairgs, bairgan, baurgs, saurga, maurgjan, maurgins; RH: gatarhjan, bairhts, fravaurhts, faurhts, þairh, þvairhs; RK: arka, marka, airknis, þairko, aurkeis, vaurkjan, staurknan; RW: arwazna, fairwus; RB: arbi, þarba, warbon, arbaiþs, wairban, svairban, þaurban; RF: þarf, þaurfts; RP: snarpjan, vairpan, þaurp; RD: hardus, vardja, hairda, gairdan, vairdus, baurd, vaurd, spaurds, haurds; Rþ: varþ, usfarþo, vairþs, vairþan, airþa, smairþr, hairþra, gabaurþs, gataurþs, maurþr; RT: svarts, hairto, aurtja, vaurts; RS: vairs, daursan, þaursus, þaurstei vaurstv; RZ: marzjan, airzis, fairzna.
 GV: bidagva; alias tantummodo post nasale g occurrit: aggvus, saggvs, bliggvan, triggvs, stiggvan, skuggva; GL: aglus, tagl, nagljan, sigljan, sviglon, fulgs, tuggl; GM: bagms; GN: rign, svegnjan, liugn; GR: tagr, fagrs, filegri, ligrs, digrei, figgrs, huggrjan; GG, GK, GQ vid. ad G; GD: gahugds.
 HL: þvahl; HM: ahma, hiuhma, lauhmuni; HN: rahnjan, þraihns, auhns; HR: svaihra, huhrus; HT: mahts, flahta, þahta, brahta, ïnsahts, rahton, ahtau, vahtvo, leihts, raihts, gaþlaihts, slaihts, aihtron, slauhts, dauhts, ustauhts, ïnrauhtjan, gadrauhts, sauhts, bauhta, þuhta, bruhta, liuhtjan, uhteigs, uhtvo, biuhts; HS: ahs, þlahsjan, vahstus, saihs, maihstus, vaihsta, taihsvo, auhsus, drauhsna, garehsns, þeihs, veihs, niuhseins, rohsns, skohsl, þreihsl.
@@ -741,7 +740,7 @@ TV: gatvo, usfratvjan (veitvods); TL: sitls; TM: glitmunjan; TR: baitrs, snutrs,
 SV: taihsvo; SL: skohsl, þreihsl, hunsl, svumsl; SM: klismo; SN: asneis, anabusns, barusnjan, ufartrusnjan, usbeisns, hlaivasna; SG: intrusgjan; SK: þriskan, fisks, atisk, andhruskan et adjectiva terminationis -isks; SQ: hnasqus, vrisqan; ST: asts, fastan, rasta, vasti, þvastiþa, frats, gasts, laistjan, maists, aistan, ïst, lists, urrists, svistar, qistjan, ganists, beist, kriustan, brusts, lustus, kustus, krusts, vaurstv, gistra, navistron, avistr, hulistr, blostreis, gilstr.
 
 
-[0945] {#pl.18.0945}
+[945] {#pl.18.945}
 ZV: ïzvis, ubizva; ZL: svartizla; ZN: arwazna, razn, vizn, andavleizns, fairzna; ZG: azgo; ZD: gazds, razda, mizdo, huzd.
 § 55. Altera connexarum consonantium species est geminatio, id est repetitio ejusdem litterae. In genuinis gothicis vocabulis non geminantur, excepto nasali gg, nisi liquidae, dentales et sibilantes, eo modo:
 a ) Liquidae: LL: alls, hallus, ufsvalleins, fill, spillon, vulla, fulls; MM: vamm, svamm, stamms, dammjan, mammo, hlamm, et in terminationibus dativi þamma, anþaramma, ïmma, himma, ainummehun; NN: manna, anno, kannjan, rannjan, ïnna, kinnus, brinnan, vinnan, spinnan, duginnan, aflinnan, rinnan, minniza, sunno, brunna, munnan, kunnan, runnun, etc.; RR: fairra, qairrus, andstaurran;
@@ -751,7 +750,7 @@ c ) Sibilantes: SS: wass, ungatass, usstass, gaviss, gaqiss, misso, missa-, viss
 « Annotatio 2.--Vice versa quandoque simplex adhibetur consonans, ubi spectaretur geminata: fulnan Luc. II, 21; Eph. III, 19, frakuni Rom. XIV, 3, manhun Tim. I, V, 22, visedun Luc. II, 43, coll. ad Mc. III, 13; X, 45, tvadje Tim. I, V, 19.
 
 
-[0946] {#pl.18.0946}
+[946] {#pl.18.946}
 « Annotatio 3.--Quoad reliquias consonantes non geminantur nisi in nominibus propriis et vocabulis peregrinis, ex. gr.: laivvi, aivva, abba, rabbi, filippus, aiffaþa, aikklesjo, zaxxaius; sakkus et smakka vere gothica vocabula certo non sunt, et vippja Joan. XIX, 2 mendum est librarii pro vipja.
 Quamdam geminationem efficit assimilatio, qua consonans finalis vocabuli vel partis vocabuli in consonantem initialem sequentis incidit. Huic praesertim subjacent τὸ h particularum nih, jah, uh, et τὸ s praepositionis us, ex. gr.: niþ-þan, jas-sa, jan-ni, vasuþ-þan, ur-reisan, etc. Plura exempla in glossario reperies hh. vv.
 § 56. Jam ad singulas consonantes de ipsarum transitionibus in alias monuimus; hae transitiones igitur triplicis sunt speciei:
@@ -770,24 +769,24 @@ CAPUT SECUNDUM. DE VOCABULORUM FLEXIONE.
 ### A. DE DECLINATIONE.
 
 
-[0945] {#pl.18.0945}
+[945] {#pl.18.945.2}
 A. DE DECLINATIONE.
 § 58. Gothicae linguae sunt novem orationis partes. substantivum, adjectivum, numerale, pronomen, verbum, adverbium, praepositio, conjunctio, interjectio. Quatuor ultima, ut quae flexionem non subeant, inflexibilia, aliae vero flexibilia dicuntur. Ex his autem quatuor priora declinantur, posterius tandem, id est, verbum conjugatur.
 
 ### I. DE SUBSTANTIVO.
 
 
-[0946] {#pl.18.0946}
+[946] {#pl.18.946.2}
 I. DE SUBSTANTIVO.
 
 
-[0945] {#pl.18.0945}
+[945] {#pl.18.945.3}
 § 59. In gothica lingua pro substantivis tria dantur genera, masculinum scilicet, neutrum et femininum. Saepius equidem hoc grammaticale genus generi naturae seu sexuum convenit, ex. gr.: atta masc. pater, aiþei fem. mater, haubiþ neutr. caput, non ea tamen regula nullas exceptiones patitur, immo plura sunt vocabula, inanimata, proprietates, artes, affectionesve animi, etc., exprimentia, quae, per personificationem omnibus linguis communem masculino femininove genere donata sunt, ut bagms masc. arbor, airþa fem. terra, doms masc. judicium, muns masc. sententia, gahugds fem. cogitatio, vens fem. spes, etc. Vice versa nonnulla sunt vocabula, personas significantia, quae rerum genus, id est, neutrum prae se ferunt, sive eorum genus indefinitum remanere voluerint, ut in barn τὸ παιδίον, infans, gaman ὁ πλησίος, proximus, sive per contemptum personas in rerum classem deprimere intenderint, ut in þevis neutr. mancipium, gaskalki neutr. conservus. Aliud est genus commune pro vocabulis, quae animata utriusque generis seu sexus exprimunt et consequenter ut masculina vel feminina usurpantur, ut asilus, masc. asinus, fem. asina. Qui casus non nisi raro occurrunt, cum ordinario mutato genere commutatur forma, ut in svaihra masc. socer, fem. svaihro socrus, þius masc. famulus, fem. þivi famula, magus masc. puer, fem. mavi (loco magvi? Grimm. III, 336) puella. Haec aliunde fusius ubi de formatione vocabulorum (§ 142 sqq.) evolventur. Hic relative ad declinationem dicere sufficit, quod neutrum semper accusativum formet nominativo similem, et femininum pleniores vocales in flexione diligat. In nonnullis tamen vocabulis suae cuique generi dantur diversae terminationes, ita ut magis minusve sit dijudicatu difficile, quodnam genus haec vocabula habeant. Jam vero hae terminationes sunt:
 
 ### 1) In declinatione vocalica:
 
 
-[0948] {#pl.18.0948}
+[948] {#pl.18.948}
 1) In declinatione vocalica:
 a ) Masculina: α)sing. nom. -s gen. -is plur. nom -os, -eis --β)---- -eis -- -eis ---- -jos --γ)---- -jis -- -jis ---- -jos --δ)---- -us -- -aus ---- -jus --ε)---- -ar -- -rs ---- -rjus b) Neutra: α)sing. nom--gen. -is plur nom. -a --β)---- -i -- -jis ---- -ja --γ)---- -u -- -vis ---- -va --δ)---- -u -- -au ----deest c ) Feminina: α)sing. nom. -a gen. -os plur nom. -os --β)---- -i -- -jos ---- -jos --γ)---- -s -- -ais. ---- -eis --δ)---- -us -- -aus ---- -jus --ε)---- -ar -- -rs ---- -rjus
 
@@ -803,7 +802,7 @@ Nominativus terminatur in vocalem vel in -s, neutro etiam in alias consonantes f
 ### A. VOCALIA DECLINATIO.
 
 
-[0949] {#pl.18.0949}
+[949] {#pl.18.949}
 A. VOCALIA DECLINATIO.
 § 64. Vocalica declinatio in eo essentialiter consistit, quod forma radicalis vocabulorum ad hanc pertinentium in vocalem terminetur. Jam vero in terminatione radicalis formae tres tantum vocales occurrunt, a, i et u, quae quidem in declinatione varias subeunt affectiones, sive debilitatae, sive productae, sive etiam in quibusdam casibus omnino rejectae: a saepissime, i nonnisi raro, u autem nunquam omittitur. Nunc vero ad formandos casus vocalicae declinationis sequentes inserviant regulae:
 1) Nominativus sing. in masc. et fem. ad radicalem formam s addit, dum vocalis, si u est, immutata remanet, si i rejicitur, si tandem a, tum rejicitur, tum in i debilitatur. Femininum tantum modo hanc servat, n terminationis non accepto. Neutrum idem atque masculinum se habet, excepto quod s terminationis non capiat.
@@ -813,7 +812,7 @@ A. VOCALIA DECLINATIO.
 5) Nominativus et vocativus plur. masc. et plur. terminationem s assumunt et producitur vocalis radicalis ( a in o , in ei, u in ju loco iu ), neutr. autem terminationem a recipit.
 
 
-[0950] {#pl.18.0950}
+[950] {#pl.18.950}
 6) Accusativus pluralis, qui in neutro nominativo convenit, in masc. et fem. ad radicalem formam appendit terminationem ns, cujus loco, ubi haec forma in -a desinit, in fem. s tantum adhibet, vocali radicali producta, ita ut hic etiam accusativus nominativo congruat.
 7) Dativus pluralis ad radicalem formam constanter adjicit m, cujus loco, ubi vocalis radicalis est a, hanc vocalem in fem. tantum in o iterum producit.
 8) Genitivus plur. tandem habet terminationem e, pro qua in fem. tantum et ubi forma radicalis in a finitur, hanc vocalem produci jubet.
@@ -833,12 +832,12 @@ Sing.Plur. Nom. fisks piscis fiskos pisces Voc. fisk piscis fiskos pisces Acc. f
 Sic declinantur: aiþs jusjurandum, asts ramus bagms arbor, andbahts famulus (plur. andbahtos, non autem andbahteis, ut mendose in glossario irrepsit dags dies, himins coelum, hlaifs panis, hunds canis hors adulter, þiubs fur, þiudans rex kreks graecus laufs folium, ligrs cubile, sitls sedes, skalks servus skatts argenteus nummus, skilliggs denarius, stains lapis, stols sedes, tains surculus, dauravards atriensis, vigs via, vinds ventus, vulfs lupus, figgrs digitus, fugls avis.
 
 
-[0951] {#pl.18.0951}
+[951] {#pl.18.951}
 « Annotatio 1.--De plurimis vocabulis, quae in plur. pro significatione occurrere nequeunt, vel quorum nominativus, accusativus vel dativus plur. in monumentis saltem exstantibus non reperiuntur, in dubio remanet, utrum eorum radicalis forma in a vel i desinat; talia sunt akrs campus, biuds mensa, gadiliggs consobrinus, gazds flagellum, daigs massa, doms judicium, qums adventus, hakuls (non hakul, ut in gloss. traditum est) pallium, hlains collis, hlauts sors, þagks gratia, þlauhs fuga, faihuþraihns divitiae, katils lebes, kindins vicarius, maiþms donum, maurgins mane, megs gener, munþs os, oris, run cursus, saivs mare, snaivs nix, stikls calix, striks ductus lineae, vaurms vermis, vigans bellum, vaips corona, vlits facies, vrits litura, vraks persecutor.
 « Annotatio 2.--De aliis autem incertum remanet, utrum masculina vel neutra sint: akeits vel akeit acetum, aþns vel aþn annus, ans (gen. anzis ) trabs, auhns vel auhn fornax, atisks vel atisk satum, gaggs vel gagg incessus, gilds vel gild tributum, gramsts vel gramst festuca, dals vel dal vallis, hilms vel hilm ulmus, hruks vel hruk cornix, þaurps vel þaurp campus, usluks vel usluk apertura, mails vel mail macula, maþls vel maþl emporium, mods vel mod ira, nadrs vel nadr vipera, plats vel plat pannus, puggs vel pugg pera, raips vel raip corrigium, sikls vel sikl siclus, saggqs vel saggq occidens, sauns vel saun redemptio, sinaps vel sinap sinapis, skauts vel skaut fimbria, spaiskuldrs vel spaiskuldr saliva, skufts vel skuft capilli, skohs vel skoh calceamentum, sleps vel slep somnus, svamms vel svamm spongia, svibls vel svibl sulfur, soþs vel soþ satietas, tveifls vel tveifl dubium, vaggs vel vagg paradisus, vairþs vel vairþ pretium, vamms vel vamm macula, andavleizns vel andavleizn facies, vokrs vel vokr usura, gafahs vel gafah captura, fulliþs vel fulliþ plenilunium, frums vel frum initium. Grets vero est forsan femininum.
 
 
-[0952] {#pl.18.0952}
+[952] {#pl.18.952}
 « Annotatio 3.--Radice in s desinente, hoc s in nominativo sing. a terminatione deficit: ans trabs, gen. anzis, drus casus, gen. drusis, veinnas (?) ebriosus, hals cervix. Idem dicendum est de nonnullis vocabulis, quorum radix in r terminatur: gabaur commune prandium, convivium, vair vir, stiur vitulus.
 « Annotatio 4.-- Vegs fluctus habet in nominativo plur. vegos Mc. IV, 37, in dativo autem plur. vegim Mth. VIII, 24. Vice versa aivs aevum in dativo plur. est aivam Rom. XI, 36, in accusativo autem plur. aivins Mth. VI, 13.
 « Annotatio 5.-- Reiks stirps et veitvods testis habent in nominativo plur. formas apocopatas reiks Joan. VII, 26; Rom. XIII, 3, et veitvods Cor. I, XV, 15; genitivus autem et dativus plur. reike, reikam, etc., regulariter sonant. »
@@ -848,7 +847,7 @@ Sic declinantur: aiþs jusjurandum, asts ramus bagms arbor, andbahts famulus (pl
 Sing. nom. hairdeis pastor harjis exercitus voc. hairdi pastor hari exercitus acc. hairdi pastorem hari exercitum dat. hairdja pastori harja exercitui gen. hairdeis pastoris harjis exercitus Plur. nom hairdjos pastores harjos exercitus voc. hairdjos pastores harjos exercitus acc. haidrjans pastores harjans exercitus dat. hairdjam pastoribus harjam exercitibus gen. hairdje pastorum harje exercituum
 
 
-[0951] {#pl.18.0951}
+[951] {#pl.18.951.2}
 Ad normam hairdeis declinantur vocabula, in quibus vel syllaba derivata vel radicalis longa terminationis syllabam praecedit, ut: andeis finis, aurkeis olla, asneis famulus, beruseis plur. berusjos veteres, guþblostreis Dei contemptor, fauramaþleis praesul, silbasiuneis testis ocularis, faurstasseis praesul, vitodafasteis legisperitus, waiteis frumentum; bokareis scriba, laisareis magister, liuþareis cantor, motareis publicanus, sokareis scrutator, vullareis fullo, ragineis consiliarius, siponeis discipulus.
 Ad normam harjis declinantur vocabula, quae brevem syllabam radicalem immediate ante terminationem habent, quae syllaba per j interjectum producitur, ut: niþjis gener, sakjis pugnator, andastaþjis adversarius, silbaviljis voluntarius.
 « Annotatio.--De laisaris Luc. VI, 40 loco laisareis vid. ubi de sonis § 23, 4. »
@@ -858,7 +857,7 @@ Ad normam harjis declinantur vocabula, quae brevem syllabam radicalem immediate 
 Sing.Plur. Nom. þius famulus þivos famuli Voc. þiu famule þivos famuli Acc. þiu famulum þivans famulos Dat. þiva famulo þivam famulis Gen. þivis famuli þive famulorum
 
 
-[0952] {#pl.18.0952}
+[952] {#pl.18.952.2}
 Non datur aliud hujus formae paradigma.
 b. Neutrum.
 
@@ -868,7 +867,7 @@ Sing.Plur. Nom. vaurd verbum vaurda verba Voc. vaurd verbum vaurda verba Acc. va
 Eo modo declinantur: agis metus, ahs spica, aiz, oes, aibr donum, aigin proprietas, avistr ovile, akran fructus, alev oleum, aljan zelus, aviliud gratia, gabaur tributum, balsan balsamum, barn infans, baurd asser, beist fermentum, andabeit labes, bloþ sanguis, gaidv defectus, gund ulcus, gulþ aurum, gras herba, daur porta, gadikis (non autem gadik, ut in glossar. traditur) figmentum, dius animal, dragk potus, eisarn cibus, anaqal quies, faurhah velum, hais lampas, hairþra plur. tant. viscera, andahait confessio, bihait rixa, gahait promissio, haubiþ caput, haurn cornu, hatis odium, hlaiv sepulcrum, huzd thesaurus, hulistr velum, hunsl oblatio, hus domus, hrot tectum, þeihs tempus, þevis servus, þivadv servitium, þiuþ bonum, þreihsl angustia, gaþrask area, þvahl lotio, kaurn frumentum, kas vas, kelikn turris, lamb ovis, laud regio, laun merces, leik corpus, sildaleik prodigium, lein linum, aflet remissio, fralet id., lev occasio, galiug simulacrum, liugn mendacium, liuhaþ lux, lukarn lucerna, bimait circumcisio, gaman socius, mel tempus, maurþr homicidium, miliþ mel, mimz caro, usmet conversio, neiþ invidia, andanem acceptatio, jer annus, juk jugum, pund pondus, ragin consilium, razn domus, raus arundo, rign pluvia, riqiz obscuritas, rimis quies, saban linum, sair dolor, salt sal, sauïl sol, sarva plur. tant. arma, sigis victoria, silubr argentum, skip navis, skohsl spiritus malus, smyrn myrrha, smairþr adeps, svartisl nigredo, andstald oblatio, spill fama, sves proprietas, svumsl piscina, tagl capillus, tagr lacrymae, vaurstv opus, veihs pagus, vein vinum, vepna plur. tant. arma, andavizn sustentatio, vis tranquillitas, ïdveit opprobrium, fraveit vindicta, fairveitl spectaculum, vitoþ lex, bifaih fraus, derisio, anafilh traditio, gafilh, usfilh sepultura, þrutsfill, lepra, fraiv, semen, frius frigus.
 
 
-[0953A] {#pl.18.0953a}
+[953A] {#pl.18.953a}
 « Annotatio 1.--Huc pertinent alia vocabula, de quibus in incerto est utrum sint masculina vel neutra, quae vid. § 66 annot. 2.
 « Annotatio 2.--Ad hanc nostram declinationem referendum est secundum formam etiam guþ Deus, cum anomalis gen. guþs, nom. plur. guda, licet ab Ulfila, influente probabiliter doctrina christiana (coll. gloss. V. unhulþo ) in sing. ut masc. usurpetur.
 « Annotatio 3.--De genitivo plur. dalei Luc. III, 5 loco dale et spilli Tit. I, 14 loco spille, vid. ubi de sonis §§ 23, 4; 30, 3.
@@ -881,7 +880,7 @@ Sing.Plur. Nom. kuni genus kunja genera Voc. kuni genus kunja genera Acc. kuni g
 Sic declinantur: aglaiti impudicitia, azeti deliciae, aivaggeli evangelium, aveti pecus, aiviski opprobrium, andaugi facies, aurali sudarium, arbi haereditas, ataþni annus, badi lectum, andbahti ministerium, barniski infantia, biari animal, basi bacca, biuhti mos, fauragaggi administratio, gavi rus, gairuni passio, fauradauri via, unhaili morbus, haimoþli campus, hauhisti altitudo, hauri pruna, havi foenum, hivi color, gaþagki circumspectio, þiubi spelunca latronum, kunþi cognitio, andalauni merces, unledi paupertas, galeiki similitudo, galigri nuptiae, fauramaþli principatus, manvi impensa, manauli species, meki gladius, ufarmeli inscriptio, gaminþi memoria, andanahti verperus, nati rete, reiki imperium, garuni consilium, gaskalki conservus, unsuti seditio, stiviti dolor, fauratani signum, tauï factum, tevi cohors, trausti foedus, vaggari pulvinar, gavairþi laetitia, andvairþi facies, andvairþi pretium, valdufni potentia, andavaurdi responsio, gavaurdi sermocinatio, lausavaurdi loquacitas, gavaurki lucrum, vadi pignus, usvissi vanitas, unviti ignorantia, vitubni cognitio, fairguni mons, fani lutum, filegri cavitas, fulhsni absconditum, fraþi intelligentia, frumisti principium, fastubni retinentia, observantia, fastubni jejunium ( fastubnja Cor. I, VII, 19 non ut femininum sing., licet tale gloss. p. tradat, sed ut neutrum plur. habendum est).
 
 
-[0954] {#pl.18.0954}
+[954] {#pl.18.954}
 « Annotatio 1.--Quomodo tauï in gen. sing. tojis, nom. plur. toja etc., habeat, jam ubi de sonis explicavimus.
 « Annotatio 2.--Praeter formam genitiv. sing. in -jis, etiam altera in -eis occurrit (vid. ad. Luc. I, 23) , ut gavairþeis Cor. II, XIII, 11; Eph. IV, 9; Thess. II, III, 16, andbahteis Luc. I, 23, fauramaþleis Neh. V, 14. 18, valdufneis Skeir. VII, a, trausteis Eph. II, 12. Haec videtur esse forma recentius in eis casibus ad analogiam masculini usurpata, in quibus duae consonantes terminationem praecedebant. Hinc waiteis Joan. XII, 24 genitivum a waiti deducendum manifestum est, licet hic una tantum consonans terminationem praecedat, et insuper vocabulum in ea versionis parte reperiatur, quam priorem fuisse confectam probavimus. »
 
@@ -899,7 +898,7 @@ Sic declinantur: ahana palea, airþa terra, aleina ulna, arka arca, arwazna telu
 ### 73. β. Forma radicalis -ja: BANDJA, SUNJA.
 
 
-[0956] {#pl.18.0956}
+[956] {#pl.18.956}
 § 73. β. Forma radicalis -ja: BANDJA, SUNJA.
 Sing. nom. bandi vinculum sunja veritas voc. bandi vinculum sunja veritas acc. bandja vinculum sunja veritatem dat. bandjai vinculo sunjai veritati gen. bandjos vinculi sunjos veritatis Plur. nom. bandjos vincula sunjos veritates voc. bandjos vincula sunjos veritates acc. bandjos vincula sunjos veritates dat. bandjom vinculis sunjom veritatibus gen. bandjo vinculorum sunjo veritatum
 Ad normam bandi ea declinantur vocabula, quae ante terminationem vel syllabam derivatam vel syllabam radicalem longam habent (coll. § 67), ut gabindi vinculum, þiudangardi regnum, hropi clamor, mavi (a radicali forma MAUJA ) puella, þivi (a rad. forma þIUJA ) ancilla, aqizi securis, hulundi altitudo, lauhmuni fulgur, wolftuli gloria; necnon et gabundi vinculum, haiþi campus, haiti mandatum, aiwatundi sentis (βάτος Mc. XII, 26; Luc. VI, 44; XX, 37 in gloss. h. v. supplendum est) , vasti vestis, wilftri feretrum, usvandi circuitus, kalki (vel kalkjo ) pellex, frijondi (non frijondja, ut gloss. incorrecte habet) amica, vundufni vulnus, fraistubni tentatio, jukuzi jugum, aurahi sepulcrum.
@@ -930,7 +929,7 @@ Sing.Plur. Nom. ansts gratia ansteis gratiae Voc. anst gratia ansteis gratiae Ac
 Sic declinantur: aihts res, ajukduþs aeternitas, alþs senectus, arbaiþs labor, asans messis, gabaurþs nativitas, usbeisns exspectatio, andabauhts pretium redemptionis, faurbauhts redemptio, anabusns auris, allbrunsts holocaustum, bruþs nurus, ïnnagahts introitus, fragifts mutuatio, gagrefts mandatum, grids passus, gaits capra (nam juxta felicem Massmanni conjecturam Neh. V, 18 gaits ·a· loco gaitsa, quod in textu et in glossario induximus, legendum est) dails pars, dauhts convivium, dauns odor, missadeds scelus, dulþs festum, usdrusts via ardua, qens mulier, gaqumþs conventus, haurds porta, andahafts responsum, haifsts rixa, gahugds cogitatio, þaurfts indigentia, gaþlaihts consolatio, gakusts probatio, gakunds persuasio, gakunþs apparitio, lists dolus, fralusts detrimentum, mahts potentia, magaþs virgo, gamainduþs communio, gamainþs ecclesia, managduþs multitudo, turba, mikilduþs magnitudo, gamunds memoria, nauþs necessitas, andanumts acceptatio, ganists salus, garehsns ordinatio, urrists resurrectio, rohsns vestibulum, gasahts vitium, ïnsahts narratio, frisahts imago, sokns disquisitio, manaseþs mundus, sauhts contagio, siuns facies, gaskafts creatio, slauhts immolatio, taikns signum, gataurþs destructio, ustauhts consummatio, vaihts res, usvahsts incrementum, usvaurhts justitia, fravaurhts peccatum, vens spes, vailavizns sustentatio, vists scientia, vunns dolor, vrohs accusatio, fadreins genus, faheþs pax.
 
 
-[0957] {#pl.18.0957}
+[957] {#pl.18.957}
 « Annotatio 1.--Huc referenda sunt etiam verbalia in -eins, in hoc tantum particularia, quod in nominativo plur. in -os, et in genitivo plur. in -o desinant, ex. gr.: galaubeins fides, daupeins baptisma, anastodeins principium, naiteins calumnia, bisauleins macula. Necnon et in dativo plur. terminatio -om pro -im per exceptionem occurrit in unkaureinom Cor. II, II, 9. Quoad verbalia in -ons, ut mitons cogitatio, laþons invitatio, salbons unguentum, sunjons justificatio, regulariter declinari videntur, occurrit saltem nominativus plur. mitoneis Mc. VII, 21, genitivus mitone Eph. II, 3, sed etiam mitono Rom. XIV, 1. Eo etiam modo flecti videntur verbalia in -ains, ut bauains habitatio, þulains patientia, libains vita, lubains spes, etc., quorum tamen non occurrit nisi genitivus plur. þulaine Cor. II, I, 5 sqq.
 « Annotatio 2.--Post s radicale s terminationis in nominativo sing. rejicitur, ex. gr.: garuns via, gen. garunsais, los sors, afstass divortium, usstass resurrectio, anaqiss calumnia, gaqiss, þiuþiqiss, etc. Vaurts vero s in singulari (gen. vaurtsais ) retinet, rejicit autem in plurali ( vaurteis ).
 « Annotatio 3.-- Haims pagus declinatur in singulari ad instar praesentis declinationis, in plurali autem ad instar prioris (nom. haimos, etc).
@@ -938,7 +937,7 @@ Sic declinantur: aihts res, ajukduþs aeternitas, alþs senectus, arbaiþs labor
 « Annotatio 5.--Vocabulorum ahaks columba, astaþs veritas, grets fletus, krusts crepitaculum, sauls columna, staks macula, bistugqs offensio, fulleiþs plenitudo, genus dubium est, licet probabiliter huc referenda sint. De midumai Mc. III, 2 etc., potest nominativus midums, ad instar secundae, vel miduma ad instar primae declinationis flecti. »
 
 
-[0958] {#pl.18.0958}
+[958] {#pl.18.958}
 VOCALICA DECLINATIO TERTIA. Radic. vocalis u. a. Masculinum.
 
 ### 78. α. Forma radicalis -u: SUNU.
@@ -966,7 +965,7 @@ c. Femininum.
 Sing. Plur. Nom. handus manus handjus manus Voc. handu manus handjus manus Acc. handu manum handuns manus Dat. handau manui handum manibus Gen. handaus manus handive manuum
 
 
-[0959] {#pl.18.0959}
+[959] {#pl.18.959}
 Sic declinantur: asilus asina, kinnus genae, vriþus grex.
 § 82 β. Forma radicalis -ju: VADDJU.
 Sing.Plur. Nom. vaddjus murus Voc. vaddju mure Acc. vaddju murumnon occurrit Dat. vaddjau muro Gen. vaddjaus muri
@@ -995,7 +994,7 @@ b. Femininum.
 Sing. Plur. Nom. baurgs urbs baurgs urbes Voc. baurg urbs baurgs urbes Acc. baurg urbem baurgs urbes Dat. baurg urbi baurgim urbibus Gen. baurgs urbis baurge urbium
 
 
-[0960] {#pl.18.0960}
+[960] {#pl.18.960}
 Sic declinantur: alhs templum, brusts pectus, dulþs festum, mitaþs mensura, miluks lac, nahts nox, spaurds stadium, vaihts res, negotium.
 « Annotatio.-- Dulþs et vaihts regulariter etiam declinantur: gen. dulþais, vaihtais, etc. Nahts habet in dat. plur. nahtam Mc. V, 5.
 
@@ -1019,7 +1018,7 @@ Sing.Plur. Nom. hana gallus hanans galli Voc. hana galle hanans galli Acc. hanan
 Sic declinantur: halsagga cervix, aha sensus, ahma spiritus, amsa humerus, ara aquila, atta pater, blinda caecus, bloma flos, brunna puteus, broþrahan plur. tant. fratres, fauragagga praesul, praesidens, galga crux, garda stabulum, gibla pinaculum, guma homo, gadaila participator, gadauka hospes, drakma drachma, drobna seditio, hiuhma turba, gahlaiba socius, hliuma auris, auditus, unhulþa malignus (spiritus), hoha aratrum, uzeta praesepe, galaista comes, manleika imago, galeika concorporale, usliþa paralyticus, liuta hypocrita, lofa manus arida, magula parvulus, maimbrana pergamen, malma arena, mela modius, mena luna, milhma populus, ganauha sufficientia, nuta captor, nota puppa, gajuka socius, garazna vicinus, sinista maxime natus, gasinþa socius, skula debitor, skuggva speculum, smakka ficus, snaga vestis, sunna sol, sparva passer, spilla praedicator, spyreida sporta, gataura fissura, vaihsta angulus, gavaurstva cooperator, veiha presbyter, fana pannus, fula plenitudo; et formationes in -ja: aurtja hortulanus, arbja haeres, baurgja civis, bandja captivus, fauragaggja oeconomus, ïngardja inquilinus, gauja accola, gudja sacerdos, vaidedja malefactor, afdrugkja, veindrugkja ebriosus, bihaitja rixosus, dulgahaitja creditor, haurnja buccinator, hlija tabernaculum, afetja estor, kasja figulus, manamaurþrja homicida, newundja proximus, arbinumja haeres, unkja uncia, gasinþja socius, skattja nummularius, skilja carnifex, sviglja tibicen, timrja lignarius faber, vaurstvja operarius, vardja custos, vilja voluntas, faskja fascia, fiskja piscator, frauja dominus.
 
 
-[0961] {#pl.18.0961}
+[961] {#pl.18.961}
 « Annotatio 1.--Incertae sunt declinationis maþa vermis, skeima lucerna.
 « Annotatio 2.-- Auhsa bos, et aba homo habent in genitivo plur. auhsne Luc. XIV, 19 et abne Cor. I, XI, 3, 4, in dativo plur. abnam Eph. V, 22. Hic quoque a syllabae formativae rejectum est et consequentem a terminationis in dativo plur. servatum, coll. § 88, 8. »
 b. Neutrum.
@@ -1039,7 +1038,7 @@ Sic declinantur: aglo afflictio, azgo cinis, anno stipendium, armaio eleemosyna,
 ### 92. β. Forma radicalis: -ein: MANAGEIN.
 
 
-[0962] {#pl.18.0962}
+[962] {#pl.18.962}
 § 92. β. Forma radicalis: -ein: MANAGEIN.
 Sing.Plur. Nom. managei turba manageins turbae Voc. managei turba manageins turbae Acc. managein turbam manageins turbas Dat. managein turbae manageim turbis Gen. manageins turbae manageino turbarum
 Sic declinantur: aglaitei impudicitia, aiþei mater, unagei intrepiditas, gaaggvei coarctatio, airzei error, audagei beatitudo, ïnahei disciplina, bairgahei regio montana, bairhtei manifestatio, baitrei amaritudo, barniskei puerilitas, baurei, baurþei onus, balþei audacia, usbeisnei patientia, bleiþei mansuetudo, braidei latitudo, gairnei desiderium, gaitei capra, gaurei moestitia, gabei divitiae, gagudei pietas, gastigodei hospitalitas, daubei induratio, usdaudei zelus, filudeisei astutia, digrei abundantia, diupei profundum, undivanei immortalitas, drugkanei ebrietas, qairrei dulcedo, mansuetudo, lausqiþrei jejunium, hauhhairtei superbia, harduhairtei duritia cordis, armahairtei misericordia, viljahalþei beneplacitum, hauhei altitudo, profunditas, handugei sapientia, hlutrei puritas, hrainei mundities, hropei clamor, þaurstei sitis, þramstei locusta, þvairhei ira, kilþei uterus, niuklahei pusillanimitas, laggei longitudo, latei molestia, anþarleikei diversitas, analaugnei absconditum, liuhadei illuminatio, liutei dolus, magaþei virginitas, marei mare, vajamerei blasphemia, mikilei eminentia, laggamodei longanimitas, mukamodei mansuetudo, mundrei scopus, naqadei nuditas, garaihtei justitia, selei bonum, unselei malum, siukei morbus, gaskaidei divisio, distinctio, guþaskaunei divina forma, usstiurei luxuria, unsverei infamia, allsverei simplicitas, sviknei castitas, svinþei potentia, filuvaurdei multiloquium, vaurstvei virtus, unvammei sinceritas, balvavesei iniquitas (κακἱα Cor. I, V, 8 est in glossario adjiciendum) , varei astutia, hindarveisei dolus, anaviljei modestia, vrekei persecutio, veitvodei testimonium, ainfalþei simplicitas, faurhtei metus, usfilmei stupefactio, ufarfullei superabundantia, gafraþjei modestia, frijei libertas, frumadei primatus, frodei prudentia, faihufrikei avaritia, wairnei calvarium.
@@ -1048,7 +1047,7 @@ ANOMALA.
 1) Manna homo, quod suos casus tum ex radice MANNA, tum ex radice MAN efformat, sequenti modo: Sing.Plur. Nom. manna homo mans, mannans homines Voc. manna homo( mans ) homines Acc. mannan hominem mans, mannans homines Dat. mann homini mannam hominibus Gen. mans hominis manne hominum
 
 
-[0963] {#pl.18.0963}
+[963] {#pl.18.963}
 2) Eodem modo fon, neutr. ignis, in singulari tantum occurrens, suos casus a radicibus FONA et FUNAN: Nom. fon ignis Acc. fon ignem Dat. funin igni Gen. funins ignis
 3) Fadrein, quod, licet juxta formam, neutrum sit singulare, in nominativo et accusativo ut masculinum plurale usurpatur, ex. gr.: þai fadrein Joan. IX, 20, þans fadrein IX, 18. Loco caeterorum casuum regularis plur. fadreina (Cor. II, XII, 14) communius adhiberi videtur, ex. gr.: fadreinam Col. III, 20; Tim. II, III, 2. Unde quaeri potest, utrum fadrein, ut in glossario scribitur, proprie indeclinabile, an potius tanquam defectivum habendum sit.
 
@@ -1063,7 +1062,7 @@ b. Femininum.
 Eo modo declinantur non pauca nomina et vocabula peregrina, ut akaja, antiaukia, asia, galatia, dalmatia, ïairusaulyma, kileikia, lauïdja, makidona vel makidonja, paurpura, seidona, syria, trauada, tyra, filippa, etc.; quae tamen in genitivo terminationem -ais loco -os, recipiunt, ex. gr.: asiais Cor. I, XVI, 19, kileikiais Gal. I, 21. Regularius ïairusaulymos apud Luc. II, 38 occurrit. Synagoge e contrario, quod alias consonanter flectitur, genitivum synagogais apud Luc. VIII, 41 et Joan. IX, 21 habet; dativus autem lauïdja Tim. II, I, 5 mendum est librarii pro lauïdjai.
 
 
-[0964] {#pl.18.0964}
+[964] {#pl.18.964}
 2. Radic. vocalis i. Masculinum.
 Eo modo tantum flectuntur nomina gentilitia, ut saur Syrus, dat. plur. saurim Luc. II, 2, praesertim in plurali: makidoneis, rumoneis, seidoneis, saudaumeis (Luc. XVII, 29) , galateis, ïairusaulymeis. Nonnulla etiam in nominativo sing. graecam terminationem es habent: ïsraeleites, samareites, ïairusaulymeites.
 3. Radic. vocalis u. Masculinum.
@@ -1074,7 +1073,7 @@ B. CONSONANTICA DECLINATIO. a. Masculinum.
 Juxta hanc quoque declinationem plurima flectuntur feminina, ut aiodia, beþania, gaiainna, maria, marþa, samaria, sarra, et probabiliter alia plura, ut aivva, raibaikka, priska, susanna, saudauma, etc. Pariter occurrit accusativus plur. aipistulans Neh. VI, 17, 19 ab aipistule. Ex dativo herodiadein (pro herodiadin? ) Luc. III, 19 et genitivo herodiadins Mc. VI, 17, 22 conjicere licet nominativum herodiada, cujus tamen loco herodias solemnius fuisse videtur, vid. ad Mc. VI, 19.
 
 
-[0965] {#pl.18.0965}
+[965] {#pl.18.965}
 b. Femininum.α Forma radicalis -on:
 Damasko, eikaunio, kaurinþo, aifaiso, ïaireiko, psalmo, aikklesjo, skaurpjo, laiktjo, kavtsjo.
 β. Forma radicalis -ein:
@@ -1086,7 +1085,7 @@ Beþsfagei, aipiskaupei, praizbytairei. Quaedam vocabula, graecam terminationem 
 Sing. nom. huc praeter nomina supra citata in -as, -es et e etiam adducenda sunt magdalene, salome; praufeteis (προφῆτις); herodias.
 
 
-[0966] {#pl.18.0966}
+[966] {#pl.18.966}
 Acc. Iudaian Luc. II, 4; Joan. VII,; zeloten Luc. VI, 15, ïskarioten Mc. III, 19; Luc. VI, 16, kananeiten Mc. III, 18, ïohannen Mth. XI, 7,; Mc. V, 37, paintekusten Cor. I, XVI, 8, synagogen Mc. I, 21 et fortasse etiam quae supra memoravimus cum ei loco e (coll. § 30, 3) aipistaulein, paraskaivein, synagogein, syntykein; byssaun Luc. XVI, 19, teitaun Cor. II, II, 13; VIII, 6, alabalstraun Luc. VII, 37; praitoriaun Mc. XV, 16; Joan. XVIII, 28; coll. kaurbanaun Mth. XXVII, 6; seimona Mc. III, 18; XV, 21.
 Dat. aivneika Tim. II, I, 15, arabia Gal. IV, 25, idumaia Mc. III, 8, ïudaia Luc. III, 1; Cor II, I, 16; ïaurdane Mc. I, 5, 9, ïohanne Mth. XI, 4, 11, mose Mc. IX, 4, 5, magdalene Mc. XVI, 9 (et etiam fortasse synagogei Joan. XII, 42 loco synagoge); gazaufilakio Joan. VIII, 20; faraoni Rom. IX, 17.
 Gen. Areimaþaias Mth. XXVII, 57; Mc. XV, 43 beþanias Joan. XI, 1, galeilaias Mc. I. 9, 28, ïudaias Mc. X, 1; Luc. I, 5; ïturaias Luc. III, 1, kaisarias Mc. 8, 27; daikapaulaios Mc. VII, 31; synagogeis Luc. VIII, 41 (nisi hic synagogais legendum sit).
@@ -1099,31 +1098,31 @@ Dat. lystros Tim. II, III, 11 (nisi forsan lystron legendum sit, cum g alias Got
 II. DE ADJECTIVO.(Coll. Welman, Das gothische Adjectivum, Stettin 1835.)
 
 
-[0965] {#pl.18.0965}
+[965] {#pl.18.965.2}
 § 97. In declinatione adjectivi eadem fere ac in declinatione substantivi redeunt consideranda; triplex scilicet primo evolvitur pro triplici generum numero; subdividitur deinde in vocalicam et consonanticam declinationem, et tandem varias subit affectiones, prout ejus radicalis forma una trium vocalium a, i vel u desinit. Id autem animadvertas, quod adjectiva in i non tam substantivis simili radice gaudentibus (§ 75 sqq.) quam subtantivis in a cum i praecedente (§§ 67, 70, 73) respondeant, ita ut forsan meliori jure radicalis forma -ja illis attribueretur. Caeterum adjectivo casus sunt et numerus sicut et substantivo. Nunc vero ratione habita terminationum nominativi, sequens generalis tabula exaratur:
 
 ### Vocalica declinatio
 
 
-[0966] {#pl.18.0966}
+[966] {#pl.18.966.2}
 Vocalica declinatio
 Masc.Neutr.Fem. Radicalis forma -a: s --, ata a -- -i (ja ): is, s, eis, jis -- i, jata --, i, ja -- -us us u us
 
 ### Consonantica declinatio
 
 
-[0965] {#pl.18.0965}
+[965] {#pl.18.965.3}
 Consonantica declinatio
 Masc.Neutr.Fem. Radicalis forma -a: a o o -- -i (ja ): ja jo jo -- -u jo ja jo
 
 ### A. VOCALICA DECLINATIO.
 
 
-[0966] {#pl.18.0966}
+[966] {#pl.18.966.3}
 A. VOCALICA DECLINATIO.
 
 
-[0967] {#pl.18.0967}
+[967] {#pl.18.967}
 § 98. 1. Radicalis forma -a: GODA.
 
 ### Singularis.
@@ -1136,7 +1135,7 @@ Nom. godai boni goda bona godos bonae Voc.. . . . . . . . . . . . . . . . Acc. g
 Sic declinantur: abrs fortis, agls turpis, ïnahs prudens, unairkns impius, framaldrs aetate provectus, alls omnis, arms miser, bairhts manifestus, baikrs amarus, bauþs mutus, biuhts assuetus, blinds caecus, braids latus, gaurs tristis, afguds impius, gaguds pius, gods bonus, -dogs -duanus 23 daubs stupidus, usdauds sollicitus, diups profundus, dumbs mutus, dvals fatuus, gadobs decorus, lausquiþrs jejunus, hafts affectus, haihs luscus, -hairts -cors 24 , ushaists egenus, halbs dimidius, halks miser, halts claudus, hauhs altus, hauns humilis, hanfs debilis 25 , hulþs propitius, hlutrs purus, gaþaurbs modestus, þaurfts necessarius, þarbs necessarius, þarihs impexus, novus, hauhþuhts, mikilþuhts superbus, þvairhs iracundus, ïbns simplex, ïbuks retrorsus, kalds frigidus, niuklahs recens natus, aljakuns alienus, etc., airþakunds terrestris, etc., kunþs notus, etc., laggs longus, samalauds aequalis, similis, etc., lasivs infirmus, lats piger, unleds pauper, galeiks similis, etc., fralets manumissus, liubs dilectus, galaubs, galubs pretiosus, etc., galings mendosus, liuts simulator, uslukns reclusus, lustusams desideratus, mahts possibilis, gamaids infirmus, impotens, untilamalsks protervus, friaþvamilds pius, naqaþs nudus, ganohs sufficiens, andaneiþs adversarius, andanems acceptus, juggs juvenis, garaids constitutus, raihts rectus, rauds ruber, unmanariggvs immansuetus, rums spatiosus, gariuds verecundus, urrugks reprobatus, saþs saturatus, unandsoks impugnabilis, siuks aegrotus, skulds debitus, gaskohs calceatus, slaihts planus, smals parvus, snutrs prudens, aglaitgastalds turpe lucrum sectans, stamms mutus, svarts niger, svers honoratus, svikns innocuus, svinþs fortis, tils opportunus, untals stultus, triggvs fidelis, unvahs irreprehensibilis, anavairþs futurus, andvairþs praesens, viþravairþs oppositus, vairþs dignus, vans deficiens, defectus, lausavaurds vaniloquus, etc., handuvaurhts manufactus, etc., gavaurts radicatus, vars sobrius, veihs sanctus, vilvs rapax, gavamms impurus, unvamms immaculatus, ïnvinds perversus, unvits inscius, fullavits perfectus, vulþrs potior, vunds vulneratus, vods insanus, fagrs utilis, -falþs plex 26 , faurhts timidus, gafaurs dispositus, unfaurs garrulus, þrutsfills leprosus, fulls plenus, froþs prudens, faihufriks avarus, gawairbs jungibilis, etc., weihts levis, unweils continuus, weits albus; ahmeins spiritualis, airþeins terrenus, aiveins aeternus, barizeins hordeaceus, gulþeins aureus, eisarneins ferreus, þaurneins spineus, leikeins corporalis galaubeins fidelis, liuhadeins lucidus, muldeins pulvereus, pistikeins pisticus, riqizeins tenebrosus, seiteins quotidianus, silubreins argenteus, staineins lapideus, triveins ligneus, filleins pelliceus; unaivisks inconfusibilis, barnisks parvulus, gudisks divinus, haiþivisks sylvestris, mannisks humanus, funisks igneus; ansteigs gratus, usbeisneigs longanimis, gabeigs dives, hroþeigs victor, þiuþeigs bonus, laiseigs aptus ad docendum, listeigs astutus, mahteigs potens, andanemeigs curans, uhteigs otiosus, sineigs senex, gavairþeigs pacificus, vaurstveigs efficax, gavizneigs laetus, audags beatus, gredags famelicus, unhunslags non libans, manags multus, modags iracundus, vulþags nobilis; unbarnahs filiis orbatus, stainahs petrosus, vainahs miser, vaurdahs litteralis; handugs sapiens, uhtiugs otiosus; leitils parvus, mikils magnus, ubils malus; unfairins, usfairins inculpatus, fulgins absconditus; samasaivals unanimis; skaþuls noxius; ainakls unicus, derelictus.
 
 
-[0968] {#pl.18.0968}
+[968] {#pl.18.968}
 « Annotatio 1.--Adjectiva quorum radix in s desinit, s terminationis in nominativo sing. masc. ad instar substantivorum rejiciunt: gaqiss consentiens, hlas laetus, laus vacuus, sves particularis, ungatass inordinatus, usviss vanus, hindarveis dolosus, etc., unvis incertus.
 « Annotatio 2.--Dubitatur utrum, radice in v terminata, hoc post i et a veniens in u, quemadmodum pro substantivis contingit, in nominativo sing. masc. et neutr. convertatur, et qius, faus, usskaus, aut favs, usskavs, ut ea glossarium exhibet, legenda sint. Immutatum autem v syllabae derivativae remanet in lasivs Cor. II, X, 10.
 « Annotatio 3.-- R autem praecedente, subsistit in nominativo sing. masc. s radicale, ex. gr.: svers, vars, gaurs, excepto tamen anþar alius
@@ -1147,7 +1146,7 @@ Sic declinantur: abrs fortis, agls turpis, ïnahs prudens, unairkns impius, fram
 ### A. Masculinum.
 
 
-[0969] {#pl.18.0969}
+[969] {#pl.18.969}
 a. Masculinum.
 Sing. nom. sutis hrains niujis vilþeis acc. sutjana hrainjana niujana vilþjana dat. sutjamma hrainjamma niujamma vilþjamma gen. sutjis hrainjis niujis vilþeis Plur. nom. sutjai hrainjai niujai vilþjai acc. sutjans hrainjans niujans vilþjans dat. sutjaim hrainjaim niujaim vilþjaim gen. sutjaize hrainjaize niujaize vilþjaize
 
@@ -1165,14 +1164,14 @@ b ) Ï finale deest in hrains mundus Mth. VIII, 3, aljakuns alienus Rom. XI, 24,
 c) I vero in ei dilatatur in alþeis senex Joan. III, 4, vilþeis agrestis Rom. XI, 17; quod fit etiam praecedentibus duabus consonantibus, quarum prior liquida est, ut fairneis senex, airzeis falsus, mildeis mollis, tener, ïngardeis inquilinus. Eadem terminatio etiam probabiliter adhibetur, quemadmodum in substantivis, ubi brevis syllaba formativa praecedit, ex. gr.: framaþeis alienus, qua de re tamen non exstat argumentum. Denique dubium est, utrum dauþubleis vel dauþublis mortalis dicendum sit;
 
 
-[0970] {#pl.18.0970}
+[970] {#pl.18.970}
 d ) Radice vocalice finita, vocalem inter et terminationem j immittitur, ut in niujis novus Cor. I, V, 7, ubillojis malefactus, fullatojis perfectus; vel, cum vocalis radicalis est i, hoc et i terminationis in ei commiscentur, ut in freis liber Cor. I, VII, 21, 22. Sicut niujis etiam undarleijis infimus spectandum est, modo Eph. III, 8 lectio sit legitima.
 e ) Necnon quando syllaba radicalis brevis est simul et consonantice finita, idem j terminationi praeponitur, ut in sakjis litigiosus Tim. I, III, 3 (nisi hoc sit substantivum), warjis quis Luc. IX, 46; sic insuper in aljis alius, grindafraþjis pusillanimis, samafraþjis unanimis, unkarjis incurius, unsibjis iniquus, gaviljis volens, midjis medius.
 2) Neutrum:
 a ) Quae adjectiva in masculino i rejiciunt, hoc etiam in neutro communiter expungunt, ex. gr.: hrain Mth. VIII, 3, analaugn Mc. IV, 22, unsel Mth. VI, 23, audaset Luc. XVI, 15, gamain Rom. XIV, 14, andanem Luc. IV, 19, bruk Tim. II, II, 21; attamen occurrit etiam vailameri Phil. IV, 8, unde masculinum vailameris concludi potest. Anasium Skeir. II, d ex novis Castillionaei investigationibus falsa est lectio in anasiun convertenda;
 
 
-[0971] {#pl.18.0971}
+[971] {#pl.18.971}
 b ) Quae in masculino in eis desinunt, neutrum in i formant, ut vilþi Mc. I, 6, h. l.;
 c ) Quae tandem radicalem syllabam brevem vel vocalice finitam habent, non nisi plena forma -jata probabiliter gaudent, ut niujata Mth. IX, 17.
 3) Femininum:
@@ -1204,7 +1203,7 @@ Pluralis.
 Nom. godans godona godons Voc. godans godona godons Acc. godans godona godons Dat. godam godam godom Gen. godane godane godono
 
 
-[0972] {#pl.18.0972}
+[972] {#pl.18.972}
 Eo modo declinantur adjectiva, quorum radicalis forma i- vel -u habet, addito tamen, quod j terminationi praeponatur, ex. gr.: niuja, niujo, niujo; hardja, hardjo, hardjo.
 Plurima adjectiva in consonantica tantum forma occurrunt, ex. gr.: usfairina, unfairina inculpatus, usvena sperans, usfilma perterritus, ushaista pauper, alaþarba indigens, inops, unvita inscius, fullavita perfectus, ïngardja inquilinus, usgrudja segnis, unkarja incurius, svultavairþja morti proximus, moribundus.
 « Annotatio.--Ab ainaha unicus, femininum ainoho irregulariter efformatur. »
@@ -1226,7 +1225,7 @@ PARTICIPIORUM DECLINATIO.
 Jam vero participium duplex, activum scilicet et passivum; passivum autem duabus gaudet formis, prout ad verbum prioris vel duarum posteriorum conjugationum pertinet. Participium act., si nominativum et vocativum sing. masc. excipias, consonantice tantum, participium autem pass. tam vocalice quam consonantice declinatum occurrit. Animadverso insuper, quod participium act. addita terminatione ei, ad instar comparativorum (§ 102, 1) femininum efformet.
 
 
-[0973] {#pl.18.0973}
+[973] {#pl.18.973}
 1. PARTICIPIUM ACTIVUM.
 
 ### Singularis.
@@ -1238,7 +1237,7 @@ Pluralis.
 Nom. gibandans gibandona gibandeins Voc. gibandans gibandona gibandeins Acc. gibandans gibandona gibandeins Dat. gibandam gibandam gibandeim Gen. gibandane gibandane gibandeino
 
 
-[0974] {#pl.18.0974}
+[974] {#pl.18.974}
 2. PARTICIPIUM PASSIVUM.
 a. CONJUGATIO PRIOR.
 
@@ -1266,13 +1265,13 @@ III. DE NUMERALI.
 ### A. CARDINALIA.
 
 
-[0973] {#pl.18.0973}
+[973] {#pl.18.973.2}
 a. CARDINALIA.
 § 104. Tres priores cardinales numeri prorsus sunt declinabiles, caeteri autem ad 19 in genitivo tantum, vel ubi substantive usurpantur, in dativo flectuntur. E decadibus 20 ad 60 omnes suos casus habent, reliquae vero indeclinabiles remanent, hecatontadibus et chiliadibus iterum flectendis. Masc.Neutr.Fem. 1 ains ain, ainata aina
 ut adjectiva regulariter declinatur, unde etiam in plurali occurrit significans unicus Luc. VI, 4. Masc.Neutr.Fem. 2 Nom. tvai tva tvos Acc. tvans tva tvos Dat. tvaim tvaim tvaim Gen. tvaddje ( tvaddje )( tvaddjo ) 3 Nom.( þreis ) þrija ( þreis, þrijos ) Acc. þrins þrija þrins Luc. IX, 33. Dat. þrim þrim Gen. þrije þrije ( þrijo ) 4 Nom. acc. fidvor, dat. fidvorim Mc. II, 3. 5 fimf. 6 saihs. 7 sibun. 8 ahtau. 9 Nom. acc. niun, gen. niune Luc. XV, 7. 10 taihun. 11 Nom. acc. ainlif, dat. ainlibim Cor. I, XV, 5. 12 Nom. acc. tvalif, tvalib, dat. tvalibim Mc. IV, 10; XI, 11, gen. tvalibe Mc. V, 42; Luc. VIII, 42; Joan. VI, 71. 13 ( þrijataihun ). 14 fidvortaihun. 15 Nom. acc. fimftaihun, dat. fimftaihunim Joan. XI, 18. 20 tvaitigjus, dat. tvaimtigum Luc. XIV, 31. 30 ( þreistigjus ), acc. þrinstiguns Mth. XXVII, 3, gen. þrijetigive Luc. III, 23. 40 fidvortigjus, acc. fidvortiguns Mc. I, 13; Luc. IV, 2; Cor. II, XI, 24. 50 fimftigjus, acc. fimftiguns Luc. VII, 41; IX, 14. Joan. VIII, 57 (fimtiguns Luc. XVI, 6) . 60 saihstigjus, dat. saihstigum Tim. I, V, 9. 70 sibuntehund Luc. X, 17, acc. sibuntehund Luc X, 1. 80 ahtautehund. 90 niuntehund Esdr. II, 16, acc. niuntehund Luc XV, 4, gen. niuntehundis Luc. XV, 7. 100 taihuntaihund (taihuntehund ). 200 tvahunda, dat. tvaimhundam Joan. VI, 7. 300 þrijahunda. 500 fimfhunda, dat. fimfhundam (fifhundam ) Cor I, XV, 6. 900 niumhunda. 1000 þusundi, femininum est et semel (Esdr. II, 15) neutrum. 2000 tvos þusundjos Mc. V, 13 et tva þusundja Esdr. II, 15. 3000 ·g· þusundjos Esdr. II, 35 4000 fidvor þusundjos Mc. VIII, 9, dat. fidvor þusundjom Mc. VIII, 20. 5000 fimf þusundjos Luc. IX, 14; Joan. VI, 10, acc fimf þusundjos Skeir. VII, b, dat. fimf þusundjom Mc. VIII, 19. 10000 taihun þusundjos, dat. taihun þusundjom Luc. XIV, 31. 20000 tvaitigjus þusundjo Luc. XIV, 31.
 
 
-[0974] {#pl.18.0974}
+[974] {#pl.18.974.2}
 « Annotatio.--Pro bino numero datur insuper determinatum bai uterque, ambo, cujus sequentes occurrunt formae: Masc. nom. bai Luc. VI, 39; Eph. II, 14, acc. bans Eph. II, 16, dat. baim Luc. VII, 42; neutr. nom. ba Luc. I, 6, 7, acc. ba Luc. V, 7. Ejus aequivalens bajoþs reperitur tantum in nom. Luc. V, 38; Eph. II, 18, dat. bajoþum Mth. IX, 17; Skeir. II, d; III, a. »
 
 ### B. ORDINALIA.
@@ -1282,7 +1281,7 @@ b. ORDINALIA.
 ### C. DISTRIBUTIVA.
 
 
-[0975] {#pl.18.0975}
+[975] {#pl.18.975}
 c. DISTRIBUTIVA.
 Tveihnai binus, vocalice declinatur. De caeteris distributivis deest argumentum.
 
@@ -1290,7 +1289,7 @@ Tveihnai binus, vocalice declinatur. De caeteris distributivis deest argumentum.
 d. MULTIPLICATIVA.
 
 
-[0976] {#pl.18.0976}
+[976] {#pl.18.976}
 Multiplicativa ainfalþs simplex, fidurfalþs quatruplex, etc., aliorum adjectivorum ad instar flectuntur; de eorum formatione vid. § 168.
 
 ### E. ITERATIVA.
@@ -1303,7 +1302,7 @@ IV. DE PRONOMINE.
 ### A. PRONOMINA PERSONALIA.
 
 
-[0975] {#pl.18.0975}
+[975] {#pl.18.975.2}
 A. PRONOMINA PERSONALIA.
 § 106. Pronomina personalia nullius sunt generis, excepta tertia persona, cui cum reflexivo sine genere etiam aliud cum genere conceditur. Nec non et pro personali pronomine praeter singularem et pluralem numerum datur dualis, qui in substantivis et adjectivis exsolevit.
 aa. PRONOMEN SINE GENERE.
@@ -1332,7 +1331,7 @@ Masc Neutr. Fem. Nom. ïs is ïta id si ea Acc. ïna ïta ] ïja Dat. ïmma ïmm
 ### Pluralis.
 
 
-[0976] {#pl.18.0976}
+[976] {#pl.18.976.2}
 Pluralis.
 Nom eis ïja ( ïjos ) Acc. ïns ( ïja ) ïjos Dat. ïm ïm ïm Gen. ïze ( ïze ) ïzo
 
@@ -1361,7 +1360,7 @@ Dualis.
 Sing. nom. ïgqar ïgqar ïgqara
 
 
-[0977] {#pl.18.0977}
+[977] {#pl.18.977}
 Occurrit tantum in dativo sing. fem. ïgqarai Mth. IX, 29.
 
 ### Pluralis.
@@ -1400,7 +1399,7 @@ Pluralis.
 Nom. þaih þoh þozuh Acc. þanzuh þoh þozuh Dat. þaimuh þaimuh þaimuh Gen. þizeh þizeh þizoh
 
 
-[0978] {#pl.18.0978}
+[978] {#pl.18.978}
 γ. jains ille.
 Ut adjectivum, licet in vocalica tantum declinatione, regulariter flectitur.
 δ. his is.
@@ -1436,7 +1435,7 @@ Nom.( wai )( wo )( wos ) Acc.( wans )( wo )( wos ) Dat.( waim )( waim )( waim ) 
 « Annotatio 2.--Formae plurales equidem non occurrunt, sed ex indefinito wasuh partim suppleri possunt; accusativus fem. waisos Thess. I, IV, 2 in warjos pariter est emendandus. »
 
 
-[0979] {#pl.18.0979}
+[979] {#pl.18.979}
 β. waþar uter?
 Occurrit tantum in nominativo sing. masc. et neutr. et sicut unsar declinandum esset, uti ex compositis waþaruh, ainwaþaruh concluditur.
 γ. warjis quisnam?
@@ -1462,7 +1461,7 @@ Ut adjectivum regulariter flectitur.
 ### Singularis.
 
 
-[0980] {#pl.18.0980}
+[980] {#pl.18.980}
 Singularis.
 Masc.Neutr.Fem. Nom. wasuh wah woh Acc. wanoh wah woh Dat. wammeh wammeh ( wizaih ) Gen. wizuh wizuh ( wizozuh )
 In plurali numero reperitur tantum accusativus masc. wanzuh Mc. VI, 7; Luc. X, 1.
@@ -1487,7 +1486,7 @@ G. CORRELATIVA.
 B. DE CONJUGATIONE.
 
 
-[0979] {#pl.18.0979}
+[979] {#pl.18.979.2}
 (Vid. Gräfe de forti et debili conjugatione in Petropolitano ( St.-Petersbourg) Bulletin scientifique, 1837, no 15.)
 § 113. In conjugatione persona, numerus, modus, tempus et geuus sunt examinanda.
 Persona et numerus triplex; nam praeter singularem et pluralem verbo est insuper dualis, cui tamen tertia persona non subjicitur (vid. § 187, 2) . Personarum terminationes in praesenti sequentes primitus fuisse videntur: Sing. 1 a, 2 is, 3 iþ; Dual. 1 os, 2 ats; Plur. 1 am, 2 iþ, 3 and.
@@ -1496,13 +1495,13 @@ Modus in verbo triplex: indicativus scilicet, conjunctivus (subjunctivus) et imp
 Tempora vero tantum sunt duo: praesens nempe et praeteritum. Utrum in bairaiþ Gal. V, 10, svignjaiþ Col. III, 15 et tiuhaiþ Thess. I, IV, 14 peculiaris conjunctivi recentior forma lateat, dubium est, de qua vid. § 182, annot. 7 et § 186, annot. 4.
 
 
-[0980] {#pl.18.0980}
+[980] {#pl.18.980.2}
 Genus tandem verborum triplex est: activum, passivum et medium, neque passivum est completum, neque medium occurrens nisi in nonnullis fragmentis.
 § 114. Discrepante significatione, discrepat formandi ratio; porro tres dantur conjugationes: fortis scilicet, debilis et mixta, ex. gr.: vakan, vakjan, vaknan--ganahan, ganohjan, ganohnan--þairsan, þaursjan, þaursnan. Jam vero forma radicalis primae seu fortis conjugationis per consonantem, secundae vero seu debilis conjugationis per vocalem, tertiae tandem seu mixtae per litteram n ad formativam pertinentem desinunt.
 Primae conjugationis verba intransitivam significationem plerumque habent, in secundam vero transeuntia fiunt transitiva, ex. gr.: sitan sedere, satjan ponere, ligan jacere, lagjan jacere, vindan volvi, vandjan volvere, vertere, sigqan, (siggqan ) mergi, sagqjan mergere, brinnan uri, branjan urere, nisan sanari, nasjan sanare, hneivan declinare, hnaivjan humiliare, reisan surgere, raisjan excitare, driusan cadere, drausjan jacere. Urrinnan exire, urranjan oriri facere. In tertia vero conjugatione transitivae vel activae primae et secundae conjugationum significationes evadunt neutrae passivitatemque sapiunt, ex. gr.: bindan ligare, bundnan ligari, giutan fundere, gutnan fluere, dishniupan disrumpere, dishnaupnan disrumpi, þairsan siccare, þaursnan arere, fraliusan perdere, fralusnan perire, lukan claudere, luknan recludi, disskreitan scindere, disskritnan scindi, gatairan destruere, gataurnan destrui, skaidan separare, skaidnan separari, aukan augere, auknan crescere, blindjan caecare, blindnan caecari, gabigjan locupletare, gabignan locupletem esse, dauþjan occidere, dauþnan mori, drobjan turbare, drobnan terrere, fraqistjan perdere, fraqistnan perdi, gaqiujan vivificare, gaqiunan vivificari, gahaftjan ligare, gahaftnan ligari, adhaerere, hailjan sanare, hailnan sanari, ufarhafjan extollere, ufarhafnan extolli, superbire, þlahsjan terrere, þlahsnan turbari, mikiljan magnificare, mikilnan gloriari, afslauþjan terrere, afslauþnan terreri, svinþjan corroborare, svinþnan corroborari, gagavairþjan reconciliare, gagavairþnan reconciliari, veihan sanctificare, veihnan sanctificari, fulljan replere, fullnan repleri.
 
 
-[0981] {#pl.18.0981}
+[981] {#pl.18.981}
 § 115. Tres conjugationes in formando praeterito praesertim discrepant, quippe cum hoc in prima per absonantiam et duplicationem, in secunda et tertia per propriam terminationem ad radicem verbi affixam et ex forti verbo absolute existenti adhuc dignoscendam (§ 127) efficiatur. Secunda vero et tertia conjugationes in eo inter se discriminantur, quod praesens in secunda debiliter, id est per vocalem terminatione praepositam, in tertia vero, fortiter, ut in prima, id est, per terminationem radici verbi consonantice finitae immediate praefixam, formetur. Nec non in imperativo eadem adest discrepantia, cum in prima et tertia conjugationibus consonantice, in secunda vero vocalice desinat.
 Ex gravi influxu, quem in totam gothicam linguam absonantia exercet, hoc concludendum est, quod conjugatio absonans, id est, prima, antiquissima sit et longe primitiva. Cum absonantia etiam geminatio a primaevis temporibus viguisse videtur, quae vero, ubi absonantia ad discriminanda tempora suffecit, exsolere potuit, atque non nisi exceptione, in lingua, uti nunc apparet, cum absonantia simul usurpari. Serius autem, permittente sermonis indole, partim ex nominalibus radicibus, partim, auxiliante absonantia, ex verbis primae conjugationis, secunda et tertia primam originem habuerunt.
 § 116. Sequitur tabula generalis formas conjugationis sub uno intuitu exhibens.
@@ -1515,7 +1514,7 @@ Praesens. Praeteritum forte. debile. Sing. 1 -a (o ) -- -da 2 -s -t -des 3 -þ -
 ### B. Conjunctivus.
 
 
-[0982] {#pl.18.0982}
+[982] {#pl.18.982}
 b. Conjunctivus.
 Sing.1 -au (o ) -jau -dedjau 2 -s -eis -dedeis 3 -ai (o ) -i -dedi Dual.1 -va ( -eiva )( -dedeiva ) 2 -ts -eits ( -dedeits ) Plur.1 -ma -eima -dedeima 2 -þ -eiþ dedeiþ 3 -na -eina dedeina
 
@@ -1538,7 +1537,7 @@ Act. -nds fortedebile Pass. -ans -þs
 « e ) Quod 2 persona praes. ind. est α) in verbis fortibus: bigitats Mc. XI 2; Luc. XIX, 30, drigkats Mc. X, 39, andbindats Luc. XIX, 33, bidjats Mc. X, 38; β) in verbis debilibus: taujats Mc. XI, 3, 5, galaubjats Mth. IX, 28;
 
 
-[0983] {#pl.18.0983}
+[983] {#pl.18.983}
 « f ) Quod 2 persona praes. conj. nonnisi ex forma forti qiþaits Mc. XI, 3; XIV, 14; Luc. XIX, 31 concludi potest, sed ex collatis conjunctivis praes. fortis debilisque conjugationum legitime asseritur, hoc habaits, sokjaits, spillots etiam exstitisse. Animadvertes praeterea
 « g ) 2 personam imper. α) verborum fortium: gateihats Luc. VII, 22, saiwats Math. IX, 30, gaggats Mc. XI, 2; XIV, 13; Luc. XIX, 30; hinc pro attiuhits Mc. XI, 2 attiuhats vel attiuhaits legendum est; β) verborum autem debilium solum exemplum hirjats Mc. I, 17 invenitur;
 « h ) 2 personam praet. ind. α) verborum fortium: gasewuts Luc. VII, 22, coll. vituts et maguts Mc. X, 38;β ) verborum debilium: gahausideduts Luc. VII, 22.
@@ -1548,7 +1547,7 @@ Act. -nds fortedebile Pass. -ans -þs
 ### II. PASSIVUM.
 
 
-[0984] {#pl.18.0984}
+[984] {#pl.18.984}
 II. PASSIVUM.
 Indicativus.Conjunctivus Sing.1 -d -( ai)dau 2 -za -( ai)zau 3 -da -( ai)dau Plur.1 -nda -( ai)ndau 2 -nda -( ai)ndau 3 -nda -( ai)ndau
 
@@ -1562,14 +1561,14 @@ I. ACTIVUM.
 ### CONJUGATIO PRIMA.
 
 
-[0983] {#pl.18.0983}
+[983] {#pl.18.983.2}
 CONJUGATIO PRIMA.
 a. ABSONANS (ABSQUE DUPLICATIONE).
 § 117. Ex diversis absonantiae speciebus sequentes dantur primae conjugationis subdivisiones: Praes.Praet. sing.Praet. plur.Part. pass. 1. i a u u 2. i a e u 3. i a e i 4. ei ai i i 5. iu au u u 6. a o o a
 « Annotatio 1.--In tribus prioribus classibus dominans radic. vocalis est a, in quarta, i, in quinta u. Porro tres priores in eo discriminantur, quod in verbis primae classis duae consonantes, quarum prior liquida vel s est, in verbis secundae simplex liquida, in verbis tandem tertiae muta, sibilans vel semi-vocalis radicalem vocalem sequatur. Caeterum secunda tertiaque classis irregulares formae videntur esse primae, quae ut primitiva consideranda est, nam; 1) in his classibus, quarum radic. vocalis est i et u, vocalis participii pass. vocali praeteriti plur. respondet; ergo idem est spectandum de radic. vocali a; 2) prima classis verborum est, in quibus duae consonantes radic. vocalem sequuntur, hic ergo quaelibet mutatio, sive debilitatione sive productione, vocalis legibus absonanticis requisitae quam minime saltem possibilis erat; 3) plura simul et antiquissima verba, quae in praesenti fortem praeteriti formam habent, ex qua iterum debile praeteritum efficiunt (§ 133, 2) , prima absonantiae classe reguntur, licet simplicem tantum consonantem post radic. vocalem sumant, ex. gr.: skal, skulun a SKILAN, man, munun a MINAN. A pari ergo stal, stulun (loco stelun ) a stilan, etc., primitus exstitisse debuit.
 
 
-[0984] {#pl.18.0984}
+[984] {#pl.18.984.2}
 « Annotatio 2.--Quod autem in his omnibus absonantiae classibus i et u ante r, h et w in ai et au rum pantur, vid. § 32, 5.
 § 118. 1. Rinnan fluere (currere).
 
@@ -1589,7 +1588,7 @@ Act. rinnands Pass. runnans
 Sic conjugantur: brinnan urere, duginnan incipere, aflinnan cessare, spinnan nere, vinnan pati, svimman natare, bindan ligare, slindan sorbere, vindan volvere, hinþan capere, finþan experiri, þinsan trahere, stiggan pungere, bliggvan percutere, siggvan canere, sigqan mergi, stigqan committere (bellum), drigkan bibere, trimpan ire, ruere, gildan valere, sviltan mori, hilpan adjuvare, filhan abscondere, þriskan triturare, trisgan inserere, bairgan praeservare, gairdan cingere, vairþan fieri, þairsan siccare, svairban desiderare, wairban ambulare, vairpan jacere.
 
 
-[0985] {#pl.18.0985}
+[985] {#pl.18.985}
 § 119. 2. Niman capere.
 
 ### Indicativus.
@@ -1621,7 +1620,7 @@ Imperativus.
 Sing.2 lig Dual.2 ligats Plur.1 ligam 2 ligiþ
 
 
-[0986] {#pl.18.0986}
+[986] {#pl.18.986}
 Participium.
 Act. ligands Pass. ligans
 Sic conjugantur vigan agitare, giban dare, vidan ligare, qiþan dicere, niþan juvare, bigitan invenire, ïtan comedere, mitan metiri, sitan sedere, ( fitan? gignere), lisan colligere, ganisan sanari, visan remanere, divan emori, snivan properare, saiwan videre; etiam fortasse rikan colligere, stikan figere, vrikan persequi (vid. supra § 119) .
@@ -1647,7 +1646,7 @@ Act. steigands Pass. stigans
 Sic conjugantur; deigan formare, veigan pugnare, þeihan proficere, þreihan angustare, gateihan praedicare, beidan exspectare, leiþan ire, sneiþan metere, beitan mordere, skreitan, scindere, smeitan ungere, veitan videre, urreisan surgere, leisan discere, dreiban pellere, sveiban cessare, greipan prehendere, veipan coronare, hneivan declinare, speivan spuere, leiwan mutuari, keian germinare, skeinan splendere.
 
 
-[0987] {#pl.18.0987}
+[987] {#pl.18.987}
 § 122. 5. Driusan cadere.
 
 ### Indicativus.
@@ -1680,7 +1679,7 @@ Imperativus.
 Sing.2 slah Dual.2 slahats Plur.1 slaham 2 slahiþ
 
 
-[0988] {#pl.18.0988}
+[988] {#pl.18.988}
 Participium.
 Act. slahands Pass. slahans
 Sic conjugantur: þvahan lavare, usanan mori, svaran jurare, faran ire, transire, alan nutrire, malan molere, agan pavescere, dragan trahere, sakan certare, vakan vigilare, graban fodere, daban convenire, draban caedere, skaban tondere, hlaþan onerare.
@@ -1701,7 +1700,7 @@ Sing. 1 hahau haihahjau 2 hahais haihaheis 3 hahai haihahi Dual. 1 hahaiva haiha
 ### Imperativus.
 
 
-[0989] {#pl.18.0989}
+[989] {#pl.18.989}
 Imperativus.
 Sing.2 hah Dual2 hahats Plur.1 haham 2 hahiþ
 Participium.
@@ -1732,7 +1731,7 @@ CONJUGATIO SECUNDA.
 In praesenti formando i radicis ante vocalem posita vel in j transit, vel in ei cum sequente alio i contrahitur; ai vero ante vocalem terminationis deficit, nisi i fuerit, quod post ai rejicitur; sed contra post o omnes terminationis vocales abeunt ita, ut in omnibus terminationibus vocalis o immutata remaneat.
 
 
-[0990] {#pl.18.0990}
+[990] {#pl.18.990}
 Praeteritum ex radice cum praeterito verbi fortis didan, dad, dedun (unde deds factum) composito efformatur (coll. § 25, 4) , quod verbum in indicativo dual. et plur. et in toto conjunctivo adhuc manifeste perspicuum est. In indicativo sing. tantum, quod proprie -dad, -dast, -dad sonare deberet, finalis consonans rejicitur, et in 2 persona, ut quantitas vocalis antea per positionem longae, sed tali rejectione detractae probabiliter compensaretur, longa vocalis pluralis ( e ) in locum brevis a inducitur -da, -des, -da.
 1. FORMA RADICALIS -i.
 § 128. Hic in formandis praesenti et imperativo quoddam est discrimen. Ubi enim longa radicalis syllaba vel brevis derivativa syllaba praecedit, i radicalis formae cum i terminationis in ei contrahitur; ubi vero brevis praecedit syllaba radicalis, haec ita producitur, ut i formae radicalis in j incidat. Caeterum idem transitus in j locum habet ad vitandum hiatum.
@@ -1759,7 +1758,7 @@ Participium.
 Act. sokjands lagjands Pass. sokiþs lagiþs
 
 
-[0991] {#pl.18.0991}
+[991] {#pl.18.991}
 Ut sokjan conjugantur: α) verba vocalem naturaliter longam vel diphthongum in syllaba radicali habentia:
 aa) levjan tradere, skevjan iterfacere, gatevjan ordinare, meljan scribere, aivaggeljan evangelizare, venjan sperare, merjan praedicare, unverjan indignari, svegnjan gaudere, newjan propinquare, gaunledjan pauperem facere, praufetjan prophetizare, fetjan ornare;
 bb) goljan salutare, domjan judicare, siponjan discipulum esse, ogjan pavescere, svogjan suspirare, vrohjan accusare, drobjan turbare, hropjan clamare, vopjan clamare, rodjan loqui, dustodjan incipere, fodjan enutrire, veitvodjan testari, þroþjan exercere, gasoþjan saturare, botjan (sic enim tantum, non autem botan, ut in glossario irrepsit, occurrit) prodesse, gamotjan occurrere, wotjan objurgare;
@@ -1772,7 +1771,7 @@ gg) sniumjan festinare, riurjan corrumpere, stiurjan constituere, gadiupjan fode
 aa) balþjan audere, balvjan male afficere, malvjan conterere, valvjan volvere, talzjan docere, valtjan volvere, faurdammjan prohibere, anavammjan vituperare, namnjan vocare, kannjan notificare, gabrannjan exurere, urrannjan oriri facere, sandjan mittere, tandjan accendere, vandjan volvere, bandvjan significare, anananþjan audere, manvjan parare, gaaggvjan coarctare, afsvaggvjan fluctuantem reddere, dragkjan bibere, sagqjan mergere, gastagqjan procidere, tarmjan erumpere, varmjan calefacere, gatarnjan occultare, gavargjan damnare, gatarnjan defamare, gaþarbjan abstinere, atsnarpjan adedere, gahardjan indurare, fravardjan permutare, usagljan molestare, ganagljan affigere, lagrjan lacrymari, rahnjan numerare gafahrjan accommodare, þlahsjan terrere, andbahtjan ministrare, anamahtjan fortificare, potentem facere, gafrisahtjan effingere, biabrjan tremere, haftjan ligare, skaftjan creare, þrafstjan consolare, daddjan sugere, ufarskadvjan obumbrare, maþljan loqui, usfraþvjan sapientem reddere, ufarassjan multiplicare, gaþvastjan confirmare;
 
 
-[0992] {#pl.18.0992}
+[992] {#pl.18.992}
 bb) gablindjan obcaecare, svinþjan prohibere, disvinþjan conquassare, plinsjan saltare, timrjan aedificare, sigljan sigillare, rignjan pluere facere, gaïbnjan adaequare, klismjan tinnire, usqistjan corrumpere;
 cc) dulþjan festum celebrare, tulgjan confirmare, fulljan implere, anakumbjan recumbere, gasvikunþjan manifestare, hunsljan offerre, huggrjan esurire, knussjan genuflectere, barusnjan pie colere, ufartrusnjan supersalire, ïntrusgjan inserere, huzdjan thesaurum colligere;
 dd) gairnjan cupere, bairhtjan manifestare, vaifairwjan flere, gagavairþjan reconciliare, airzjan errare facere (seducere), garaihtjan constituere;
@@ -1787,7 +1786,7 @@ cc) huljan abscondere, suljan fundare, faurmuljan os alligare, hunjan conari, hu
 « Annotatio 1.--Per exceptionem ponitur hropjiþ Luc. IX, 39 loco hropeiþ; sed contra andhafeiþ Mc. XI, 30 loco andhafjiþ (Mth. XXV, 45) . De ufarassiþ Tim. I, I, 14 loco ufarasseiþ vid. § 23, 4.
 
 
-[0993] {#pl.18.0993}
+[993] {#pl.18.993}
 « Annotatio 2.--In 2 persona sing. imper. ei pro duplici formae regulariter adhibetur, ex. gr.; nasei Mth. VIII, 25, atlagei IX, 18, ufrakei Mc. III, 5, fraþei Tim. II, II, 7; excipitur tantum adverbiale hiri.
 « Annotatio 3.--Cum hausjan occurrit etiam infinitivus hausjon Mc. IV, 33; Luc. V, 15; Joan. VI, 60; Tim. II, II, 14; nec non et loco suþjan datur suþjon Tim. II, IV, 3, et cum beistjan etiam participium pass. unbeistjoþs Cor. I, V, 7 reperitur.
 « Annotatio 4.--Nonnulla hujus conjugationis verba i radici et terminationi interjectum expellunt ita, ut tenuis vel media radicis in aspiratam, t in s transeat, et d terminationis post mutam veniens in t induretur: bimaminjan deridere, praet. bimaminda, kaupatjan colaphizare, praet. kaupasta, þagkjan, praet. þahta, þugkjan, praet. þuhta, brukjan, praet. bruhta, bugjan, praet. bauhta. »
@@ -1812,7 +1811,7 @@ c) þulan tolerare, munan arbitrari, trudan (?) vindemiare, andhruskan examinare
 d) sveran glorificare;
 
 
-[0994] {#pl.18.0994}
+[994] {#pl.18.994}
 e) blotan offerre;
 f) faian vituperare; fairaihan participare, aistan aestimare;
 g) bauan habitare, trauan confidere, bnauan vellere, maurnan sollicitum esse, saurgan curare, andstaurran fremere;
@@ -1847,7 +1846,7 @@ ii) aviliudon gratias agere, liuþon cantare.
 b ) Verba cum syllaba derivativa: airinon legatione fungi, drauhtinon militem esse, stipendia facere, gudjinon sacerdotio fungi, fraujinon dominare, skalkinon servire, ministrare, raginon regere, reikinon gubernare, leikinon sanare, horinon moechari, faginon gaudere, fairinon vituperare, aljanon studere, þiudanon regem esse, hatizon irasci, valvison volvi, ïdreigon se poenitere, aiviskon improbare, ganavistron sepelire, midumon mediatorem esse, militon militare, stipendia facere, kapillon tondere.
 
 
-[0995] {#pl.18.0995}
+[995] {#pl.18.995}
 « Adnotatio.--Nonnulla verba ante terminationem j admittunt, quod tamen in flexionem minime influit. Talia sunt: auhjon tumultuari, sunjon justificare, gavadjon despondere, frijon amare, gasibjon se reconciliare; coll. hausjon, suþjon (§ 128, annot. 3) . »
 
 ### CONJUGATIO TERTIA.
@@ -1865,7 +1864,7 @@ Sing. 1 fullnau fullnodedjau 2 fullnais fullnodedeis 3 fullnai fullnodedi Dual. 
 ### Imperativus.
 
 
-[0996] {#pl.18.0996}
+[996] {#pl.18.996}
 Imperativus.
 Sing.2 fulln Dual.2 fullnats Plur.1 fullnam 2 fullniþ
 Participium.
@@ -1878,7 +1877,7 @@ b ) Inter verba e secunda conjugatione derivata: gaqiunan reviviscere, gahailnan
 II. PASSIVUM.
 
 
-[0995] {#pl.18.0995}
+[995] {#pl.18.995.2}
 § 132. In duabus tantum prioribus conjugationibus existit passivum, tertia passivam significationem per se habente, addito, quod in solo praesenti ind. et conj. occurrat. Quomodo autem caetera tempora et modi exprimantur, edocebit Syntaxis § 177.
 
 ### CONJUGATIO PRIOR.
@@ -1892,12 +1891,12 @@ Verba in passivo occurrentia sequuntur:
 a ) Ex prima conjugatione: siggvan Cor. II, III, 15, fraslindan V, 4, vilvan Thess. I, IV, 17, usgildan Luc. XIV, 14, vairpan Mth. VIII, 12; nimam Mc. II, 20 qiman Gal. V, 15, bairan Joan. 3, 3, tairan VII, 23; giban Luc. VI, 38, vrikan Gal. V, 11, qiþan Cor. I, X, 30, mitan Luc. VI, 38, bigitan Cor. I, IV, 2, lisan Mth. VII, 16; speivan Luc. XVIII, 32 veipan Tim. II, II, 5, teihan Rom. IX, 17, þreihan Cor. II, I, 6, bileiþan Luc. XVII, 34; kiusan Tim. I, 3, 10, lukan, Neh. VII, 3, tiuhan Luc. XVIII, 31, skaban Cor. I, XI, 6, sakan XIV, 24, fraþjan Phil. II, 5; laikan Gal. VI, 7, haitan Mth. XXVII, 17, maitan VII, 19, fraisan Gal. VI, 1, fahan VI, 1, saltan Mc. IX, 49; saian IV, 15, letan II, 5, blesan Cor. I, XIII, 4.
 
 
-[0996] {#pl.18.0996}
+[996] {#pl.18.996.2}
 b ) Ex secunda conjugatione:
 α) merjan Mc. XIV, 9, levjan XIV, 41, rodjan XIV, 9, domjan Luc. VI, 37, sokjan Cor. I. IV, 3, dailjan Mc. III, 24, hnaivjan Luc. III, 5, hrainjan VII, 22, ïnmaidjan Cor. I, XV, 51, daupjan Mc. 10, 38, gadrausjan Luc. X, 15, ushauhjan XIV, 11, lausjan Cor. I, I, 17, gadauþjan Rom. VIII, 36, gaurjan XIV, 15, skeirjan Joan. IX, 7, gasleiþjan Cor. II, VII, 9, ïdveitjan Tim. I, IV, 10, stojan Luc. VI, 37, ananiujan Cor. II, IV, 16, marzjan Mth. XI, 6, ïnbrannjan Joan. XV, 6, ïnsandjan Rom. X, 15, afvandjan Gal. I, 6, fravardjan Cor. II, IV, 16, gatalzjan Tim. I, I, 20, anavammjan Cor. II, VI, 3, faurdammjan XI, 10, anamahtjan Mth. XI, 12, rahnjan Rom. IX, 8, gaþrafstjan Cor. II, I, 6, timrjan Cor. I, VIII, 10, afairzjan XV, 33, bairhtjan Mc. IV, 22, fulljan Luc. I, 20, hunsljan Tim. II, IV, 6, ïntrusgjan Rom. XI, 19, mikiljan Phil. I, 20, usskavjan Tim. II, II, 26, gavaljan Tim. I, V, 9, ïngramjan Cor. I, XIII, 5; afagjan Thess. I, III 3, lagjan Mth. VII, 19, vagjan Mc. XIII, 25, distahjan Joan. XVI, 32, satjan Mc. IV, 21, nasjan Luc. VIII, 50, huljan Mth. X, 26, bugjan X, 29, brukjan Col. II, 22;
 
 
-[0998] {#pl.18.0998}
+[998] {#pl.18.998}
 β) gafastan Luc. V, 38, trudan VI, 44, sveran Joan. XII; 23, liugan Luc. XX, 34, gajiukan Rom. XII, 21, gaveihan Tim. I, IV, 5, faian Rom. IX, 19;
 γ) frijon Cor. II, XII, 15, supon Luc. XIV, 35, gakroton XX, 18, qafaihon Cor. II, II, 11, h. l., galeikon Mth. VII, 26, aviliudon Cor. II, I, 11, gaaiginon II, 11, gaaiviskon Rom. IX, 35.
 
@@ -1905,7 +1904,7 @@ b ) Ex secunda conjugatione:
 III. MEDIUM.
 
 
-[0997] {#pl.18.0997}
+[997] {#pl.18.997}
 § 133. Medii pauca tantum vestigia supersunt in gothica lingua; ad sequentes formas reducuntur:
 
 ### Praesens.
@@ -1915,7 +1914,7 @@ Et hoc ex sequentibus argumentis: 3 pers. ind. sing.: gavasjada Cor. I, XV, 54, 
 « Annotatio.--Si lectio sunjodama Cor. II, XII, 19 codicis B legitima esset, medialem formam 1 personae plur. praeberet; sed potius mendum est librarii pro sunjoma (cod. A). »
 
 
-[0998] {#pl.18.0998}
+[998] {#pl.18.998.2}
 ANOMALA CONJUGATIONIS
 
 ### CAPUT TERTIUM. DE FORMATIONE VOCABULORUM.
@@ -2433,20 +2432,20 @@ C. SENTENTIA COMPOSITA.
 ### I. CONJUGATIO PRIMA.
 
 
-[1184] {#pl.18.1184}
+[1184] {#pl.18.1184.2}
 I. COORDINATAE SENTENTIAE.
 
 ### 1. COPULATIVAE SENTENTIAE.
 
 
-[1183] {#pl.18.1183}
+[1183] {#pl.18.1183.2}
 § 257. Respectus varii, in quibus sententiae coordinatae inter se construi possunt, hi sunt: vel enim una aliam extendit et amplificat, unde COPULATIVA sententia; vel una alteri opponitur, unde ADVERSATIVA sententia; vel una ab alia perimitur, unde DISJUNCTIVA sententia; vel tandem una aliam explicat aut probat, unde EXPLICATIVA SEU EPEXEGETICA et CAUSALIS sententia evadunt. Ubi autem in utraque sententia verbum idem est, tunc isto semel tantum adhibito componuntur et per solam cogitationem copulantur.
 1. COPULATIVAE SENTENTIAE.
 § 258. Duae sententiae copulantur
 1) Positive per conjunctiones jah et, etiam, - uh -que, quod est encliticum, jah--jah tam--quam (gall. aussi bien--que ), ubi ambae cogitationes aeque procedunt; ni þatainei--ak jah non solum--sed etiam, ubi alterutra in lucem proferenda est: Joan. III, 23 þaruh qemun jah daupidai vesun; Mc. I, 39 vas ïesus merjands ïn synagogim ïze jah unhulþons usvairpands; Joan. III, 26 sah daupeiþ jah allai gaggand du ïmma; 4 ïbai mag manna alþeis visands ïn vamba aiþeins aftra galeiþan jag--gabairaidau? Gal. IV, 20 vilda qiman at ïzvis nu jah ïnmaidjan stibna meina; 22 abraham tvans aihta sununs, ainana us þiujai jah ainana us frijai; Math. IX, 6 qaþ ïesus du usliþin· nim ligr þeinana jah gagg ïn gard þeinana. jah galaiþ ïn gard seinana; V, 39 jabai was þuk stautai bi taihsvon þeina kinnu, vandei ïmma jah (etiam) þo anþara; Eph. V, 28 saei seina qen frijoþ, jah (etiam) sik silban frijoþ; Mc. II, 11 urreis nim-uh (sumeque,καὶ ἆρον ) badi þein jah gagg du garda þeinamma; XVI, 7 gaggiþ qiþiduh (ὑπάγετε, εἴπατε); XIV, 13 ïesus ïnsandida tvans siponje seinaize qaþuh (dixitque,καὶ λέγει ) du ïm; Luc. X, 30 manna ïn vaidedjans frarann, þaiei jah (καί, tam) biraubodedun ïna, jah (καί, quam) bandjos analagjandans ïddjedun; Mth. X, 28 ogeiþ þana magandan jah (καί) saivalai jah (καί) leika fraqistjan; alia exempla vid. gloss. v. Jah 6); Rom. IX, 24 kasa armaions guþ laþoda uns ni þatainei us ïudaium, ak jah us þiudom, Cor. II, IX, 12 andbahti þis gudjinassaus ni þatainei ïst usfulljando gaidva þize veihane, ak jah ufarassjando þairh managa aviliuda guþa; Rom. XII, 17; XIII, 5; Cor. II, VII, 7; VIII, 10, 21; Eph. I, 21.
 
 
-[1184] {#pl.18.1184}
+[1184] {#pl.18.1184.3}
 « Annotatio 1.--Quandonam autem jah consonanti initiali sequentis vocabuli assimiletur, vid. gloss. V. Jah.
 « Annotatio 2.--Et etiam, et pariter, et quidem gothice est jah sa, et jah ïs, vid. § 202 I, 1) annot. 2.
 « Annotatio 3.--Encliticum uh graeco τε non convenit, quod Gothus modo per ïþ (Joan. VI, 18) vertit, modo omnino negligit, ut Rom. VII, 7 unte lust (τήν τε ἐπιθυμίαν) nih kunþedjau; ubi praecipue estτε--καί Luc. II, 16 bigetun mariam jah ïosef, τήν τε Μαρίαν καὶ τὸν Ἰωσήφ; Rom. X, 12; Cor. I, I, 24; modo etiam absque necessitate usurpat: Luc XV, 26 athaitands sumana magive frahuh; XVIII, 31 ïþ eis qeþunuh du ïmma. Cum particulis praesertim adversativis et transitivis plerumque occurrit, vid. § 259 annot. 2. Ubi ad prius sententiae vocabulum affigitur, etiam ad praepositiones appendere potest: Joan. XIX, 12 fram uh þamma; Mth. XI, 25 ïn uh jainamma mela; Luc VI, 45 uz uh allis ufarfullein, etc.; imo in compositis verbis saepe radicem inter et praepositionem interjicitur: Joan. XVII, 1 uz uh ïddja; VII, 32 ïn uh sandidedun; Luc. XVII, 7 an uh kumbei. Relative ad formam hoc de uh affixo animavertendum est, quod, ubi vocabulum, cui affigitur, per vocalem desinit, semper cuidam elisioni locus sit, nempe a ) eliditur u enclitici, ubi vocabulum, cui appendet, per diphthongum vel vocalem longam terminatur, sic sumaih, viljauh, sah, soh, bih, biþeh pro sumai-uh, viljau-uh, sa-uh, so-uh, bi-uh, biþe-uh; b ) eliditur vero vocalis finalis vocabuli, ubi brevis est, eo modo: þatuh, qiþuh, anþaranuh pro þata-uh, qiþa-uh, auþarana-uh. De h assimilato vid. gloss. V. Uh.
@@ -2569,13 +2568,13 @@ Aþþan: Cor. II, VII, 12 aþþan (ἄρα) jabai melida, ni ïn þis anamahtjan
 II. SUBORDINATAE SENTENTIAE.
 
 
-[1197] {#pl.18.1197}
+[1197] {#pl.18.1197.2}
 § 263. Haec compositarum sententiarum species ad simplicem reduci potest, modo secundaria seu subordinata sententia, ut circumscriptio attributi vel objecti simplicis sententiae spectetur. Jamvero ad circumscriptionem attributi refertur sententia cum relativo (sententia relativa); ad circumscriptionem vero objecti, objectiva sententia praecipue, et causalis, necnon modalis et temporalis sententia.
 1. ATTRIBUTIVA SENTENTIA, RELATIVA SENTENTIA.
 § 264. 1) Pronomen relativum saei (ὅς, ὅστις, ὃς ἄν, ὅσος) substantivo, quod stricte determinat, in numero et genere congruit; excipiuntur tamen collectiva de quibus § 209 3) dictum est, et ubi relativum ad plura substantiva refertur, valet quod § 209 4) b) praecepimus; quoad autem casum, is adhiberi debet, quem verbum sententiae relativae regit (excepto casu attractionis § 266): Skeir. VII, a ïst magula her, saei habaiþ ·e· hlaibans barizeinans jah tvans fiskans; Luc. VIII, 2 vesun miþ ïesua qinons, þozei vesun galeikinodos sauhte, jah marja, sei haitana vas magdalene, us þizai ei usïddjedun unhulþons sibun; Mc. XI, 21 smakkabagms þanei fraqast, gaþaursnoda; XII, 20 ïn þize gavalidane, þanzei gavalida, gamaurgida þans dagans; VII, 13 ni blauþjaiþ vaurd guþs anabusnai ïzvarai, þo ei anafulhuþ; Skeir. IV, d afguda haifsts sabailliaus jah markailliaus, þaiei ainana anananþidedun qiþan attan jah sunu; Col. II, 23 bi anabusnim jah laiseinim manne þoei sind sveþauh vaurd habandona handugeins; Cor. I, XVI, 19 goleiþ ïzvis akvila jah priska, at þaimei jah salja; Rom. IX, 23 gakannida guþ gabein vulþaus seinis bi kasam armaions, þoei (grammatice relatum) fauragamanvida du vulþau, þanzei (ad synesim relatum) jah laþoda uns; Skeir VIII, c so managei þaiei ni kunnun vitod; Thess. II, III, 17 so goleins meinai handau, þatei (scilicet salutatio mea manu Pauli, qui) ïst bandvo ana allaim aipistauleim meinaim; Luc. V, 3 galaiþ ïn ain þïze skipe, þatei (πλοῖον ὅ) vas seimonis; IX, 50 ni ainshun ïst manne, saei (Vulg. nemo est qui) etc.
 
 
-[1198] {#pl.18.1198}
+[1198] {#pl.18.1198.2}
 « Annotatio 1.--Aliquando relativum non equidem substantivo, ad quod refertur, sed praedicato relativae sententiae in genere congruit: Mc. XV, 42 vas paraskaive, saei ïst fruma (scilicet dags ) sabbato; Eph. VI, 17 nimaiþ meki ahmins, þatei ïst vaurd guþs. Quamvis Gothus Joan. XV, 26 þan qimiþ parakletus, þanei ïk sandja ïzvis, ahman sunjos, etc., correcte interpretatus fuerit, attamen dubium est, an ahman ut appositionem ad relativam sententiam, loco ad parakletus habuerit, graeco neutroπνεῦμα occasionem praebente. In conspicuo loco Tim. I, III, 16 Gothus unsahtaba mikils (?) ïst gagudeins runa, saei gabairhtiþs varþ ïn leika, cum optimis codicibus (probabiliter, vid. ad h. l.) legit. Si autem aliquando neutrum sing. ad plura praecedentia objecta refertur, ut Col. II, 16 sq. ni manna ïzvis bidomjai ïn mata aiþþau ïn dragka, aiþþau ïn dailai dagis dulþais aiþþau fulliþe aiþþau sabbaþum, þatei ïst skadus þize anavairþane, hoc fit more graeco, neutro singulari loco pluralis usurpato, vid. § 196, annot. 7.
 
 
@@ -2814,7 +2813,7 @@ D. APPENDIX.
 ### PLEONASMUS.
 
 
-[1223] {#pl.18.1223}
+[1223] {#pl.18.1223.2}
 PLEONASMUS.
 284, 1) Pleonasmus in eo consistit, quod attributum vel objectum expresse adjiciatur, cujus idea jam in verbo vel nomine jacet: Mth. IX, 23 haurnjans haurnjandans σαλπιγκτὰς (ααλπίζοντας); Luc. II, 29 fraujinond frauja (δεσπόζον) δεσπότα; Tim. II, IV, 9 sniumei qiman sprauto (etiam graece); Mth. XXVI, 72 afaiaik miþ aiþa svarands (μεθ ὅρκου); Mc. I, 40 qam þrutsfill habands bidjands ïna jah knivam knussjands (γονυπετῶν, pro quo X, 17 simpliciter knussjaads occurrit); alios cum instrumentali pleonasmos vid. § 240, annot.; Mth. V, 35 fotubaurd fotive (etiam graece); Mc. XII, 14 kaisaragild giban kaisara.
 2) Ex tautologia potius duae particulae adhibentur, quae eadem pollent significatione, ut Luc. VIII, 1 varþ biþe afar þata (ἐν τῶ κατεξῆς); Joan. XI, 7 þaþroh þan afar þata (ἔπειτα μετὰ ταῦτα) qaþ du siponjam; item Eph. II, 12 unte vesuþ þan ïn jainamma mela (ὅτι ἦτε ἐν τῶ καιρῶ ἐκείνω); Luc. XV, 19 ju þanaseiþs ni (οὐκέτι) ïm vairþs, ei haitaidau sunus þeins; XVI, 2 ni magt ju þanamais (ἔτι) fauragaggja visan; Thess. I, III, 1; Mc. III, 6 jah gaggaudans þan fareisaieis garuni gatavidedun proκαί ; Luc. I, 66 jah þan (καί) handus fraujins vas miþ ïmma; Mc. I, 31 jah qemun þan (οὖν); Luc. VI, 6 jah varþ þan (ἐγένετο δέ); VII, 8; XVII, 3; Joan. XIV, 3, 21 (XV, 27); XVI, 22; XVIII, 18; Luc. VIII, 23 þaruh þan (δέ) sve faridedun; I, 26 þanuh þan (δέ) ïn menoþ saihstin; Mth. IX, 17 biþeh þan (δέ) jah vein usgutniþ Mth. XXVII, 46 ïþ þan (δέ) bi weila niundon; Luc. XVII, 15 ïþ ains þan (δέ) ïze, vid. § 260, annot. 2; Mc. VI, 17 sa auk raihtis (γάρ) herodes gahabaida ïohanne; IX, 41 saei auk allis (γάρ) gadragkjai ïzvis; Joan. VIII, 42 nih þan auk (γάρ) fram mis silbin ni qam; XII, 10; Luc. XIX, 27 aþþan sveþauh (πλὴν) fijands meinans briggiþ her, vid. § 260, annot. 4; Cor. II, XI, 21 qiþa sve þatei (ὡς ὅτι) veis siukai sijaima. Frequenter imprimis occurrit svaei nu (ὥστε) Cor. I, XIV, 22; XV, 58; II, IV, 12; Phil. IV, 1; Thess. I IV, 18.
@@ -2921,5 +2920,5 @@ VOCABULORUM CONSTRUCTIO 53 .
 GRAMMATICA GOTHICAE LINGUAE ABSOLVITUR.
 
 
-[18] {#pl.18.18}
+[18] {#pl.18.18.2}
 In editione germanica glossarium prius quam grammatica editum est. [ Interpr. ] Razda gothicum est vocabulum loquelam populi, ut γλῶσσα, λαλιά, gall. langage, designans, vid. Gr. Gr. I, 1 (3a edit); tuggo autem loquelae instrumentum, linguam (la langue) notat, Mc. VII, 33, 35; Luc. I, 64, et maþleins verbum, sermonem quem loquuntur (λαλιάν), Joan. VIII, 43. Quae intra anti-lambda (gall. guillemets [ « -- » ]) includuntur, minoris sunt momenti et ad eruditos potius quam ad tirones spectant. Qui ergo hanc grammaticam omnino rudis accesserit, ea, si velit, praetermittat, ad ea tum reversurus, cum de caeteris sufficienter tritus erit. [ Interpr. ] Polovtsis vel Polovtzes, id est, in Russorum diomate, venatores, iidem sunt ac populi quos vulgo vocant Cosakos (les Cosaques ) e Slavis originem ducentes.[ Interpr. ] Comani (les Comans), etiam Kumyks vel Koumyks vocati, e Tartaris ortum trahunt, ad Caucasum habitantes. [ Interpr. ] Glossarium in germanica editione grammaticam praecedit, in nostra postmissum. [ Interpr. ] Glossarium in germanica editione grammaticam praecedit, in nostra postmissum. [ Interpr. ] Primitivi Pomeraniae ulterioris incolae. [ Interpr. ] Moraviam, confinia Siliciae, Hongriam superiorem et partem Austriae Danubium inter et Moraviam jacentem habitantes. [ Interpr. ] Ad Daciam habitantes. [ Interpr. ] Quomodo in editionem germanicam, aliunde tam exquisitam, subrepserit ille gravis error, prorsus nescimus. Non enim doctos editores fugit nullam unquam vel minimam laudatam fuisse epistolam Tertulliani, qui aliunde anno circiter 216 obiit. Hic igitur calami tantum lapsus adest: HIERONYMUM ponere volens, mendose TERTULLIANUM scripsit.[ Interpr. ] Species instrumenti. [ Interpr. ] Veteres Daniae incolae. [ Interpr. ] Germanico. [ Interpr. ] Double-click on the ornament icon which follows to view this character as it appears in Migne. Double-click on the ornament which follows to view these characters as they appear in Migne. Double-click on the ornament icon which follows to view this series of characters as they appear in Migne. Double-click on the ornament icon which follows to view these characters as they appear in Migne. double-click on the ornament icon which follows to view these characters as they appear in Migne. Double-click on the ornament icon which follows to view this series of characters as they appear in Migne. Quoniam vocabulo germ. Ablaut nullum latinum perfecto, ut video, respondet, ne periphrasi utar, quod interpretationi semper incommodum est, novum vocabulum excogitare malui. Itaque in hujus operis decursu ubique aderit voc. absonantia transitionem vocalis seu soni in alium, lector benevole, intelligas. [ Interpr. ] Vocalica, consonantica, nova vocabula ad novam ideam reddendam excogitata. [ Interp. ] Ut v. g. ahtau-dogs octiduanus, fidur-dogs quadriduanus. Interpr. Ut v. g. arma-hairts misericors. Interpr. Proprie manum unicam habens. Interpr Ut v. g. ainfalþs simplex, etc. Interpr. Proprie germ. ich soll, quod verbum nulli latino respondet, necessitatem quamdam, obligationem officiumque indicans. Interpr. Juxta graecum textum adesse deberet þo liubon τὴν ἢγαπημένην, quippe cum valde obscurum videatur, ad quodnam nomen hoc neutrum plur. referendum sit; insolens est haec forma consonantica praedicato, quae vocalice esse deberet liuba, quemadmodum Cor. I, IX, 22 vas þaim unmahteigam sve unmahteigs; XIV, 25. Caeterum huic feminino conferri potest Phil. III, 2 ubi Gothus βλέπετε τὴν κατατομήν per saiwiþ þo gamaitanon (videte hanc concisam) convertit. Nonne hic femininum, ut managein vel simile aliquid, supplendum esset? Quod haec praeferenda sit lectio pro ea consueta, a Schmellerio ( Gloss. Hell. v. uhta ), licet posterius, et Halbersma conjecta, ad Mth. VI, 26; Gal. II, 6 diximus. De þusundja et þusundjos genere discrepantibus vid. ad Esdr. II, 15. In codice etiam a Castillonaeo iterum inspecto, legitur waþaramma, quod est falsum, interrogativo vocabulo hic nullam significationem habente. Waþarammeh proprie scribendum est. Eo enim modo, comparante Castillionaeo, in codice satis evidenter legendum est, pro Massmanni sunau et nostra ipsorum conjectura sunjai. Sic enim in codice legitur, uti nobis scripsit Castillionaeus, pro ainwarjanoh, quod conjeceramus, et ainwarjamma, legente Massmanno. Sic legendum est secundum Castill. Add. p. 66, non autem ainwarjizoh, uti nos juxta ejusdem Castillionaei textum in editione admisimus, neutro hic usurpato, utpote ad virum et uxorem aeque relato. Οὐ enim simpliciter et positive negat:πρῶτον μὲν οὖν οὐκ ἀθυμητέον primum ergo animus non demittendus est (Dem.); μή autem conditionaliter et hypothetice:δέδοικα μὴ πολλ ἄγαν εἰρημέν ἦ vereor ne plura nimis jam dicta fuerint (Soph.) Interpr. Genitivus subjectivus seu activus dicitur, cum vocabulum in genitivo positum subjectum est affectionis vocabulo regente expressae, ex. gr.: providentia Dei, id est, qua Deus providet. Interpr. Genitivus objectivus seu passivus dicitur, cum vocabulum in genitivo positum objectum est affectionis vocabulo regente expressae, ex. gr.: amor Dei, id est, quo Deus amatur, qui ad Deum dirigitur. Interpr. Hi omnes genitivi reipsa in passivum verti possunt: capiuntur pisces, in Deum creditur, metuuntur Judaei, etc. Interpr. Hanc annotationem, licet ad solos Germanos pertineat, integre vertimus, sive quia grammaticam Gothicam vel minima parte defraudari noluimus, sive quia eis, quibus collatio linguarum placet, rem haud ingratam fecisse putavimus. Interpr. Aliquando eo modo, aliquando simplici accusativo latine exprimitur. [ Interpr, ] Germani et Galli hunc dativum per fur, pour, a, sur, pro, in, etc., vertunt. [ Interpr. ] Galli genitivo etiam utimur: Cette génération demande des signes; afin qu' on lui donnât des fruits de sa vigne, etc. [ Interpr. ] Karïst verbum est impersonale (§ 219, 3) quod latine nullum habet correspondens; germanice vertitur: es kummert, gall. il inquiète. [ Interpr. ] Vid. notam ad calcem voluminis. In germanico sermone sententia subordinata cum dass et infinitivo formanda est. [ Interpr. ] In germanico sermone per zu, um zu, gall. pour, et infinitivum. [ Interpr. ] Aliis verbis vel objectum est simpliciter regimen verbi principalis sententiae, vel effectus actionis vel finis actionis. [ Interpr. ] Hic menda in textum irrepsit, cum kunnjai non sit correcta forma; si levissime emendaveris in kunnjau, facile supponi potest, Gothum γνῶ (cognoscam) pro γνῶ (cognoscat, novit) legisse, salvo aliunde sensu: ut cognoscam, quid de vobis est, ut vice versa Eph. VI, 22 ei kunneiþ wa biugk ïst. Graece est εἰς αὐτὸ τοῦτο in eo quod, gothice communiter du þamma (Cor. II, V, 5; Eph. V, 28) versum; ïn þize contra, propter quod significat, sed Gothus LXX interpretibus, quorum locus (ἕνεκεν τούτου Exod. IX, 16) hic laudatur, convenit. Vel potius post verba, quorum actio ratione, motivo, seu causa indiget, ut existat, ut laetari mirari, etc., de aliquo, propter, etc. [ Interpr. ] Aþþan enim pro aiþþau legendum est, vid. ad Cor. II, IV, 16; aiþþau autem ex Gal. II, 21 non conjici potest, quippe cum hic particula adversativa non opus sit, ut illic post negativam sententiam. Vice versa Rom. XI, 22 pro aþþan aiþþau legendum est, vid. ad h. l. Fieri tamen potest, ut recentioribus temporibus, ad quae epistolarum versiones pertinent, haec duae particulae usu jam non discrepaverint. Cic. Top. 3. Conjugata dicuntur, quae sunt ex verbis generis ejusdem, ejusdem autem generis verba sunt, quae orta ab uno varie commutantur, ut sapiens, sapienter, sapientia, haec verborum conjugatioσυζυγία dicitur. Constructio scilicet physica, non grammatica vocabulorum. [ Interpr. ]

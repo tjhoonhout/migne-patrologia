@@ -1,17 +1,17 @@
 ---
-id: pl.153.4637
-sigla: pl.153.notice-on-guigo-ii
+id: pl.153.4637.la
+work: pl.153.4637
 title: "Notice on Guigo II"
-work: "Notice on Guigo II"
 creator: "Johann Albert Fabricius"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 153"
+authority-type: father
+edition: "PL 153"
 columns: "153"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4637.xml)"
 status: current
-anchors: "sigla.reference — {#pl.153.colN}"
+anchors: "migne-column — {#pl.153.colN}"
 ---
 
 # Notice on Guigo II
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.153.colN}"
 **Author**: Johann Albert Fabricius  
 **Series**: PL 153  
 **Columns**: 153  
-
 [153] {#pl.153.153}
 Notitia
 NOTITIA IN GUIGONEM(FABRIC., Bibliotheca mediae Latinitatis, III, 135.--De aliis vide infra Praefationem Petri Francisci Chiffletii)

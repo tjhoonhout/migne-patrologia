@@ -1,25 +1,24 @@
 ---
-id: pl.185.722
-sigla: pl.185.admonition-on-the-lives-and-deeds-of-saint-bernard
+id: pl.185.722.la
+work: pl.185.722
 title: "Admonition on the Lives and Deeds of Saint Bernard"
-work: "Admonition on the Lives and Deeds of Saint Bernard"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 185"
-columns: "185–0223"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 185"
+columns: "185–223"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/722.xml)"
 status: current
-anchors: "sigla.reference — {#pl.185.colN}"
+anchors: "migne-column — {#pl.185.colN}"
 ---
 
 # Admonition on the Lives and Deeds of Saint Bernard
 
 **Author**: Uncertain author  
 **Series**: PL 185  
-**Columns**: 185–0223  
-
+**Columns**: 185–223  
 [185] {#pl.185.185}
 Admonitio
 ADMONITIO IN LIBROS SEQUENTES DE VITA ET RES GESTIS S. BERNARDI, Ubi de illustri genere ejusdem.
@@ -29,7 +28,7 @@ III. Vitam a Guillelmo inchoatam mortuo Bernardo persecutus est secundo libro Er
 IV. Superioribus duobus libris tres adjecit Gaufridus, non alius sine dubio quam ipsius Bernardi notarius; distinguendus utique a Gaufrido de Perona, cujus mentio in lib. IV, num. 16; itemque a Godefrido Bernardi consanguineo, et conversionis socio, postmodum priore Clarae-Vallensi, ac demum episcopo Lingonensi, qui tandem ad privatam Clarae-Vallensium vitam sese recepit, ibidemque mortuus est VI Idus Novembris anni 1164. Gaufridus vero in Praefatione trium sequentium librorum lugens scribit, post annos a sua ipsius conversione circiter tredecim, acerba morte ab se avulsum fuisse Bernardum: atque adeo Gaufridi conversio anno 1140 accidisse dicenda est. Is patria Autissiodorensis, ante suam conversionem Petri Abaelardi discipulus fuit, et quidem clericus, ut patet ex libro Declamationum, cujus et ipse auctor est, num. 13: « Postremo et nos in clero fuimus. » Post conversionem Bernardi una cum Nicolao Clarae-Vallensi notarius, ac peregrinationum socius, dein Bernardo mortuo Igniaci primum, tum Clarae-Vallis post Fastredum abbas anno 1162, cui loco quadrienno circiter praefuit, ex Chronico Clarae-Vallensi apud Chiffletium: sed postmodum a suis vexatus, abbatiam dimisit anno 1165, et ad Fossam-Novam in Italia se recepit; ubi et abbas postmodum fuit, ac demum Altae-Cumbae, ut fusius in eodem Chronico legitur. Ibidem quaedam ejus opera recensentur, nempe opus insigne super Cantica canticorum, Vita sancti Petri archiepiscopi Tarentasiensis, et plures alii libri et sermones. Exstat apud Baronium ejusdem epistola ad Henricum cardinalem et episcopum Albanensem, atque domini papae vicarium seu legatum, scripta de quadam nova controversia, quam reversus in Galliam comperit, scilicet « de substantia aquae, quae vino mista in calice offertur, an et ipsa similiter cum eodem vino in sanguinem Domini convertatur. » Item ejusdem est libellus contra capitula Gilleberti Porretani Pictaviensis episcopi, quem libellum post libros de Vita Bernardi cum aliis ejus Opusculis referemus. Denique scripsit etiam contra Abaelardum, ut mox dicemus, et sermonem edidit de sancto Bernardo inferius edendum cum ejusdem commentariolo in Orationem dominicam. An autem Bernardi Vitam, cujus fragmenta tertio loco proferemus; secundamque partem libri sexti de miraculis Bernardi, praeter libros tres jam memoratos, composuerit, nunc dispiciendum.
 
 
-[0223] {#pl.185.0223}
+[223] {#pl.185.223}
 V. Quinque libris de Vita Bernardi mox dictis subjicimus libros duos Miraculis ejusdem: unum, a variis auctoribus scriptum; alterum, ex Magno Exordio Cisterciensi collectum, atque ex fragmentis Herberti ex monacho Clarae-Vallensi archiepiscopi Turritani in Sardinia, qui libros tres de Miraculis suorum Cisterciensium composuit, editos apud Chiffletium. Prior liber Miraculorum dividitur in tres partes: quarum prima scripta est a Philippo monacho Clarae-Vallensi ad Samsonem Remorum archiepiscopum; altera, ab aliis Clarae-Vallensibus, quibus Philippus ipse hanc curam injunxit. Ex his unus est Gaufridus, 1059-1060 tertiae partis item scriptor in epistola ad Hermannum episcopum Constantiensem, de miraculis scilicet, quae a Spira usque Leodium a Bernardo facta viderat. Huic alia ejusdem argumenti succedit epistola Gaufredi monachi « magistro suo charissimo Archenfredo et utrique capitulo fratribus suis uterinis. » Hunc porro Gaufridum eumdem esse, qui tres posteriores Vitae libros scripsit, non dubito. Neque enim assentior Carolo de Visch, qui hos libros Gaufrido notario tribuit; illam vero partem libri de Miraculis Gaufrido Autissiodorensi: quem a Gaufrido notario minime distinguendum esse probat Helinandus monachus in Chronico his verbis: « Hujus Petri, scilicet Abaelardi, aliquando fuerat discipulus Gaufredus Autissiodorensis, qui multo tempore fuit notarius sancti Bernardi; qui inter caetera de eodem Petro dixit: Ego mihi aliquando recolo magistrum fuisse illum, qui pretium redemptionis nostrae evacuans, nihil aliud in sacrificio Dominicae passionis commendabat, nisi virtutis exemplum, et amoris incentivum, etc. Benedictus Deus, qui mihi simul et vobis magistrum dedit meliorem, » Bernardum, « per quem prioris redarguit ignorantiam, et insolentiam confutavit: secundum quem tria specialia in passione sua Christus nobis exhibuit, exemplum virtutis, incentivum amoris, et sacrificium redemptionis. » (Apud Bernardum tomi secundi Opusculo XI, num. 25.) « Haec et alia multa, » addit Helinandus, « dictus Gaufredus contra Petrum magistrum suum fortiter et catholice scripsit. » Ad Gaufridum Nicolaus Clarae-Vallensis scripsit epistolam 42, pro episcopo Aletensi. Haec de Gaufrido aliisque vitae prioris et miraculorum scriptoribus sufficiant: de aliis scriptoribus post ipsa miracula agendum.
 VI. Non est praetermittendum hoc loco, Petrum Franciscum Chiffletium, Societatis Jesu presbyterum eruditum, anno 1660 Divione vulgasse Diatribam de illustri genere sancti Bernardi, ut ostenderet Romani Breviarii clausulam, qua sanctus Bernardus honesto loco natus dicitur, esse infra ejus dignitatem: cum illum utroque parente fuisse constet perquam nobilem. Diatribae appendicem cum probationibus variisque monumentis adjecit. Haec in pauca contrahere juvat.
 VII. Tecelinus, Bernardi pater, « vir antiquae et legitimae militiae, » id est, probatae nobilitatis, quam equestrem vocamus, fuisse perhibetur a Guillelmo abbate, cap. 1. Huic agnomen erat Sorus, id est Subrufus, a colore scilicet capillitii, in diplomate Hugonis, secundi Burgundiae ducis pro Cabillonensi Sancti-Marcelli monasterio: cui diplomati primo loco post Rainerium Ducis dapiferum subscribit Tecelinus ante Bernardum de Monte-Forti, Warnerium de Sumbernone, aliosque nobilissimos viros. « Guido de Acro-Monte, » testante Alberico Trium-Fontium monacho, « fuit ex parte matris frater Tesselini Sori de Fontanis, qui fuit pater Bernardi Clarae-Vallensis abbatis; fuitque ex alia parte frater Ulrici, sub quo fundata est abbatia Morimundi. » Guidonis nobilitas probatur ex ejus conjunctione cum Hescelina domina de Mulleio, » Holdoini filia, qui Holdoinus « Gaufridum Jonae-Villae dominum habuit fratrem. » Haec de linea paterna.

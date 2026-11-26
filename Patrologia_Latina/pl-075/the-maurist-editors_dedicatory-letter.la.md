@@ -1,17 +1,17 @@
 ---
-id: pl.075.6908
-sigla: pl.75.dedicatory-letter
+id: pl.075.6908.la
+work: pl.075.6908
 title: "Dedicatory Letter"
-work: "Dedicatory Letter"
 creator: "The Maurist Editors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 75"
+authority-type: father
+edition: "PL 75"
 columns: "75"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6908.xml)"
 status: current
-anchors: "sigla.reference — {#pl.75.colN}"
+anchors: "migne-column — {#pl.75.colN}"
 ---
 
 # Dedicatory Letter
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.75.colN}"
 **Author**: The Maurist Editors  
 **Series**: PL 75  
 **Columns**: 75  
-
 [75] {#pl.75.75}
 Epistola nuncupatoria
 MONACHORUM BENEDICTINORUM EPISTOLA NUNCUPATORIA. SANCTISSIMO PATRI CLEMENTI XI, PONTIFICI MAXIMO.
@@ -30,7 +29,7 @@ Hae fere rationes, beatissime Pater, quae nos impulerunt ut ad tua provoluti ves
 Et quidem inde nobis affulsit consilium aggrediendi tanti operis, et auxilium ad perficiendum. Cum enim sancti hujus doctoris vitam vulgassemus, eamque felicis recordationis Innocentio XII gratissimam fuisse nos docuisset litteris suis eminentissimus cardinalis Spada (8 Aprilis 1698), et ad majora tentanda, impertita nomine summi pontificis apostolica benedictione, provocasset; statim de divina ope quasi certi, ad publicanda quoque novis curis, novisque typis Gregorii Magni opera nos accinximus. Quod igitur coeptum est auspice antecessore tuo, nunc absolutum, tibique summa cum animi demissione oblatum accipere non dedignetur Sanctitas tua. Etsi vero prae tantae celsitudinis formidine ad thronum tuum accedere, ac editum a nobis Gregorium Magnum offerre trepidaremus; ille nostris e manibus elapsus in sinum tuum ultro involaret, sedem videlicet sibi notam et amicam hospes familiarissimus et charissimus.
 
 
-[0011] {#pl.75.0011}
+[11] {#pl.75.11}
 Attamen unum est, quod ne tibi minus placeat in Gregorio Magno plurimum veremur, beatissime Pater. Diligis, ut diximus, qui moneant, et laudantes odisti. Te nihilominus ab aequissimo pontifice laudatum iri ne dubites, qui optimos episcopos 1 laudibus ad coelum tollere consuevit. Ah! quanta exsultatione tibi gratulatur, quem juxta promulgatas a se leges in libro Regulae Pastoralis (Reg. Past. in exordio) ad sancti Petri cathedram vocatum, ex earumdem praescripto vivere, docere, regere, hisce perditissimis temporibus; nec minus infirmitatem suam quotidie agnoscere, pene admirabundus conspicit! Quam laetus delineatam in suis aut scriptis aut gestis eximii Pastoris imaginem, in te feliciter expressam agnoscit!
 Haec quam invitus audias nos non latet, Pater sanctissime, cum non semel ut a tuis laudibus temperaremus, imperaveris. At patere ut posteritati, ut aeternitati commendemus (quod Ecclesiae, quod aevo nostro certe perhonorificum) quanta tibi cum Gregorio, pontificum fere omnium qui post Petrum Romanam cathedram obtinuerunt, maximo, similitudo sit et convenientia.
 Etenim si natales attendimus, genus utrique patricium aut senatorium; parentes religione magis quam nobilitate conspicui. Si studia quaerantur, Gregorius noster « disciplinis liberalibus, grammatica, rhetorica, dialectica, a pueritia ita est institutus, ut nulli in Urbe hac, licet florerent hic studia litterarum, putaretur secundus (Paulus Diac.). » Te vero, beatissime Pater, a prima aetate litteris humanioribus Latinis et Graecis excultum Roma suspexit nondum duodecim annos natum, ac de futura eruditione in omni disciplinarum et scientiarum maxime sacrarum genere augurium sumpsit. Cujus quidem specimen fuerunt nonnullae sanctorum Patrum homiliae, 2 Menologiumque vetus: quae cum e Graeco in Latinum convertisses, luce dignissima, severiorum etiam censorum aestimatione judicata sunt. Dehinc sodalem te habere ambierunt 3 celebres academiae, et virorum eruditorum coetus.
@@ -41,18 +40,18 @@ His gradibus, beatissime Pater, ad supremi pontificatus fastigium ascendisti, om
 Utinam, sanctissime Pater, ad majorem tui pontificatus cum Gregoriano similitudinem, non conferrent terraemotus aliaeque calamitates, quibus Romam totamque Italiam attritam lugemus. Et his quidem divinae justitiae flagellis ita saevientibus, Gregorius olim reconciliator accedens, populum ad poenitentiam gravi oratione commovit (In fine homil. in Evang., tom. I Gregor. Turon.) , quae miro plausu statim excepta, per orbem volitavit Christianum; nec non institutis publicis supplicationibus, vim Deo gratam faciens, angelum ultorem exarmavit. Tu vero non dissimili eventu, cum terraemotibus quassata Roma periclitaretur, eleganti aeque ac efficaci adhortatione, in omnes orbis Christiani provincias mox disseminata, poenitentiae opera trepidantibus et fugientibus a facie arcus imperasti; ac fusis lacrymis precibusque inter Deum et populum stans velut alter Phinees placasti, et cessavit quassatio. Quo tempore collectam et alias orationes in terraemotibus dicendas elucubrasti, quibus ditandum non immerito censuimus librum Sacramentorum sancti Gregorii denuo a nobis editum (Tom. III) ; ut in hoc etiam tibi, sanctissime pontifex, cum Gregorio conveniat, quod utrique sacer ille Codex suum debeat incrementum.
 
 
-[0013] {#pl.75.0013}
+[13] {#pl.75.13}
 Quandoquidem coepimus de re sacra loqui, commemorare liceat homilias illas Gregorianis jure meritissimo aequiparandas, quas inter missarum solemnia jam plurimas habuisti ad populum. In his nihil fucatam redolet eloquentiam: Sermo vivus et efficax; quippe totus ex Dei verbo et sacrae Scripturae sententiis contextus, quam, ob assiduam ejus meditationem, mira facilitate ad quodlibet argumentum pertractandum adducis, non invitam trahis. Quantus est populi Romani plausus, quando te sacro e suggestu oracula fundentem avide audit; recordaturque Leonis Magni et Gregorii Majoris, qui Romanis ex pontificibus pene soli ante te hoc pastorali officio functi sunt: ob infinita scilicet quibus distinebantur negotia. Earumdem, imo majorum curarum sustinet molem Sanctitas tua; tota fere Italia, orbe Christiano prope universo bellis et odiis conflagrante, quae incendia restinguere sollicitus, animum in omnes versas partes. Attamen ad scribendas elegantes homilias tibi vacat quod in Gregorio nostro merito suspexit Bernardus (Lib. I de Consid., cap. 9) . Admirationem auget infirma utriusque valetudo, quae feriari a labore suadere solet.
 De coelesti pane frangendo et subditis tibi populis apponendo, dum ita satagis, beatissime Pater, de ministrando cibo nutriendis corporibus necessario non minus curas; ut propensissimum Gregorii animum in pauperes aemulari jure dicatur Clemens, largus quidem et prodigus in egenos, sibi autem fratri dignissimo, fratris filiis optimae indolis et spei adolescentibus, suis denique omnibus parcissimus. Ut vero singulorum necessitatibus providere possis, eos jubes certis diebus convenire, ac supplicantibus aures manusque aperis.
 Gregorius prae caeteris pauperibus eos fovere solebat, quos amor Christi spoliarat, monachos videlicet ac sanctimoniales, ut ex tot ejus epistolis intelligitur. Iis abunde necessaria suppeditavit, fundatis etiam plurimis monasteriis, eorumque tranquillitati, concessis variis privilegiis prospexit. Qua in re sedulo ipsius vestigiis insistis; cum enim ante pontificatum duplicis religiosae familiae protector fuisses (Chartusianorum et Minimorum), pontifex creatus, factus es pater omnium. Quod ad nos spectat dissimulare non possumus, beatissime papa, quam paterno affectu nostram complectaris congregationem, et maxime ipsius alumnos qui in recensendis sanctorum Patrum operibus laborant; quod est etiam observantiae tuae erga primarios illos Ecclesiae doctores argumentum et similitudinis cum Gregorio, qui summam in sanctos Patres, maxime in Augustinum reverentiam ubique profitetur (Lib. X, epist. 37) . Quam sitibundo ore tanti magistri doctrinam hauserit, altaque mente repositam servarit sanctissimus pontifex, pleraque ejus clamant scripta; nolebat enim tritam a suis decessoribus viam deserere. Sed quis ex Romanis pontificibus Augustinianae doctrinae 4 vindex magis strenuus quam Clemens, cum non ita pridem damnavit libellum sanctissimo Patri, gratiae Christi assertori fortissimo injuriosum?
 Ut institutam comparationem paucis absolvamus, Gregorius Francorum reges officiosissimos semper expertus est ac beneficos; maxime cum pro fide apud Anglos aut praedicanda aut confirmanda eorum ope indiguit. Hinc in epistolis ad illos reges scriptis 5 toties gratiarum actiones occurrunt, quas hoc loco referre operae pretium non est. At vero dissimulare non possumus elogium istud Childeberto regi, ob ipsius in catholicam fidem studium ab aequissimo pontifice repensum: « Quanto caeteros homines regia dignitas antecedit, tanto caeterarum gentium regna, regni vestri profecto culmen excellit. Esse autem regem, quia sunt et alii, non mirum est: sed esse catholicum, quod alii non merentur, hoc satis est. »
 
 
-[0015] {#pl.75.0015}
+[15] {#pl.75.15}
 Praeconium hoc, beatissime Pater, Christianissimo regi Ludovico Magno jure debitum, etsi taceremus, quis non intelligeret? Bellicam laudem et innumera propemodum terra marique praeclare gesta, quibus caeteros reges antecellit, dissimulemus, quando Clementem alloqui nobis datur, communem scilicet Christianorum Patrem, cujus est bella sopire, pacemque inter dissidentes filios conciliare. At de Ludovici Magni in catholicam fidem studio silere non licet; ejectos a perduellibus Anglis ob fidem orthodoxam sanctum regem, piissimam reginam, regium puerum, eorum subditos adhuc in fide integros, religionis olim in Anglia Gregorii Magni opera fundatae veluti reliquias, hospitio exceptos, ac facultatibus pro regia munificentia et dignitate sustentatos; haeresim e regno, vel summo cum discrimine profligatam; Europae maximam partem ea de causa in Christianissimum regem regnumque armatam, haeresis praeconibus vel antesignanis classicum canentibus, bellique facem circumferentibus: neque tamen regum maximum adduci unquam potuisse, ut alicui pacis conditioni quae haeresi tantisper favere videretur consentiret; quid Ecclesiae primogenito dignius?
 Ad haec vero quid dicturus esset Gregorius Magnus? Quas in laudes crumperet, si foret superstes? At vivit adhuc in Clemente; nec dubium quin pro tantis in Ecclesiam collatis beneficiis, gratum se probaturus sit aequissimus pontifex erga regem christianissimum.
 Haec sunt, sanctissime Pater, praecipua lineamenta, quibus in te Gregorii Magni effigies perfectius exprimitur, qualibet imagine aut in aere incisa, aut coloribus depicta. Hinc ipsam in operum ejus veluti limine affigendam pro more censuimus; ut sit monimentum quovis aere perennius tum devoti erga sanctissimum Doctorem animi, tum singularis observantiae in apostolicam sedem, tum demissi obsequii quod pollicentur.
 
 
-[75] {#pl.75.75}
+[75] {#pl.75.75.2}
 Legendae epistolae ad Eulogium Alex., Anastasium Antioch., Dominicum Carthag., Leandrum Hispalensem, etc. Laudatur aliquando a Bollandianis. Academiae de gl Umoristi, Reginae Sueciae, etc. « Romanorum pontificum praedecessorum nostrorum, qui ejusdem sancti Doctoris (Augustini) praecelsam doctrinam magno semper in pretio habuerunt, totoque mentis affectu amplexi fuerunt, laudabilibus vestigiis firmiter inhaerere volentes, » etc. (Damnatio et prohibitio libelli typis editi sub titulo: Véritable tradition de l' Eglise sur la Prédestination, etc.) Ad Theodericum, Theodebertum, Clotarium, Brunichildem.

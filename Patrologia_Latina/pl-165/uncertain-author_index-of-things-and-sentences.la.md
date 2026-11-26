@@ -1,17 +1,17 @@
 ---
-id: pl.165.1353
-sigla: pl.165.index-of-things-and-sentences
+id: pl.165.1353.la
+work: pl.165.1353
 title: "Index of things and sentences"
-work: "Index of things and sentences"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 165"
+authority-type: father
+edition: "PL 165"
 columns: "165"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1353.xml)"
 status: current
-anchors: "sigla.reference — {#pl.165.colN}"
+anchors: "migne-column — {#pl.165.colN}"
 ---
 
 # Index of things and sentences
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.165.colN}"
 **Author**: Uncertain author  
 **Series**: PL 165  
 **Columns**: 165  
-
 [165] {#pl.165.165}
 Index rerum et sententiarum
 INDEX RERUM ET SENTENTIARUM MEMORABILIUM. Revocatur lector ad numeros crassiori charactere textui insertos.

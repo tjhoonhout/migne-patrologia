@@ -1,17 +1,17 @@
 ---
-id: pl.005.1330
-sigla: pl.5.index-of-things
+id: pl.005.1330.la
+work: pl.005.1330
 title: "Index of things"
-work: "Index of things"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 5"
+authority-type: father
+edition: "PL 5"
 columns: "5–1308"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1330.xml)"
 status: current
-anchors: "sigla.reference — {#pl.5.colN}"
+anchors: "migne-column — {#pl.5.colN}"
 ---
 
 # Index of things
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.5.colN}"
 **Author**: Uncertain author  
 **Series**: PL 5  
 **Columns**: 5–1308  
-
 [5] {#pl.5.5}
 Index rerum
 INDEX II RERUM.

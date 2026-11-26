@@ -1,17 +1,17 @@
 ---
-id: pl.138.1436
-sigla: pl.138.martyrology-of-the-church-of-auxerre
+id: pl.138.1436.la
+work: pl.138.1436
 title: "Martyrology of the Church of Auxerre"
-work: "Martyrology of the Church of Auxerre"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 138"
+authority-type: father
+edition: "PL 138"
 columns: "138"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1436.xml)"
 status: current
-anchors: "sigla.reference — {#pl.138.colN}"
+anchors: "migne-column — {#pl.138.colN}"
 ---
 
 # Martyrology of the Church of Auxerre
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.138.colN}"
 **Author**: Uncertain author  
 **Series**: PL 138  
 **Columns**: 138  
-
 [138] {#pl.138.138}
 Martyrologium ecclesiae Antissiodorensis
 MARTYROLOGIUM INSIGNIS ECCLESIAE ANTISSIODORENSIS.
@@ -1189,5 +1188,5 @@ II Kal. Jan. Romae natale S. Silvestri papae et confessoris, cujus actus clari h
 Obiit Anseisus Tricasinensis episcopus.
 
 
-[138] {#pl.138.138}
+[138] {#pl.138.138.2}
 Hic error, nam verius Romae via Appia. Goscelinus decamus, cujus hac die consignatur obitus, vivebat anno 1133 et 1137, quo vigebat adhuc vita communis inter canonicos Antissiodorenses, ut patet ex hoc loco.

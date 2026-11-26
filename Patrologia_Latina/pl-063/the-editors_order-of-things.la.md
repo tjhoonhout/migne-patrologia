@@ -1,17 +1,17 @@
 ---
-id: pl.063.4275
-sigla: pl.63.order-of-things
+id: pl.063.4275.la
+work: pl.063.4275
 title: "Order of things"
-work: "Order of things"
 creator: "The Editors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 63"
+authority-type: father
+edition: "PL 63"
 columns: "63–1452"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4275.xml)"
 status: current
-anchors: "sigla.reference — {#pl.63.colN}"
+anchors: "migne-column — {#pl.63.colN}"
 ---
 
 # Order of things
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.63.colN}"
 **Author**: The Editors  
 **Series**: PL 63  
 **Columns**: 63–1452  
-
 [63] {#pl.63.63}
 Ordo rerum
 ORDO RERUM QUAE IN HOC TOMO CONTINENTUR.
@@ -81,14 +80,14 @@ LIBER QUARTUS. Metrum VIII. 752 Prosa IX. 754 Metrum IX. 758 Prosa X. 763 Metrum
 LIBER QUINTUS. Prosa V. 809 Metrum V. Prosa VI. Metrum VI. 820 Prosa VII. 823 Metrum VII. 826 Prosa prima. 829 Metrum primum. 832 Prosa II. 834 Metrum II. 837 Prosa III. 838 Metrum III. 843 Prosa IV. 846 Metrum IV. 850 Prosa V. 853 Metrum V. 856 Prosa VI. 857
 
 
-[1447] {#pl.63.1447}
+[1447] {#pl.63.1447.2}
 APPENDIX AD LIBROS DE CONSOLATIONE PHILOSOPHIAE.
 JOANNIS MURMELLII ET RODOLPHI AGRICOLAE IN LIBROS DE CONSOLATIONE PHILOSOPHIAE COMMENTARIA.
 SEV. BOETII DE ARITHMETICA LIBRI DUO.
 LIBER PRIMUS. Variae lectiones. 863 VARIA MONUMENTA LITTERARIA quae libris de Consolatione in Glareani editione praefiguntur. 869 Joannes Murmellius Rodolpho Langio. Ibid. Joannes Caesarius Juliacensis in quadam ad Murmellium epistola. 870 Nicolaus Crescius Antonio Lanfredino C. I. Ibid. Praelectio Jacobi Bononiensis in Boetium. 871 Joannis Murmellii praelibatio in Boetii de Philosophiae Consolatione opus. 878 LIBER PRIMUS. 885 LIBER SECUNDUS. 951 LIBER TERTIUS. 991 LIBER QUARTUS. 1043 LIBER QUINTUS. 1061 CATALOGUS auctorum, tam Graecorum quam Latinorum, quorum pulcherrima dicta in Commentariis Murmellii in lib. de Consolatione Philosophiae vel recitantur vel nominantur. 1073 SEV. BOETII DE UNITATE ET UNO. 1075 Praefatio. 1079 CAPUT PRIMUM.--Divisio mathematicae. 1079 CAP. II.--De substantia numeri 1083 CAP. III.--De diffinitione et divisione numeri, et diffinitione paris et imparis. Ibid. CAP. IV.--Diffinitio numeri paris et imparis secundum Pythagoram. Ibid. CAP. V.--Alia secundum antiquiorem modum diffinitio paris et imparis. 1084 CAP. VI.--Diffinitio paris et imparis per alterutrum. 1085 CAP. VII.--De principalitate unitatis. Ibid. CAP. VIII.--Divisio paris numeri. Ibid. CAP. IX.--De numero pariter pari ejusque proprietatibus. Ibid. CAP. X.--De numero pariter impari ejusque proprietatibus. 1087 CAP. XI.--De numero impariter pari ejusque proprietatibus. 1089 CAP. XII.--Descriptionis ad impariter paris, in latitudine, in longitudine, ad pariter paris naturam pertinentis expositio. 1091 CAP. XIII.--De numero impari ejusque divisione. 1092 CAP. XIV.--De primo et incomposito. Ibid. CAP. XV.--De secundo et composito. 1093 CAP. XVI.--De eo qui per se secundus et compositus, ad alium primus et incompositus est. Ibid. CAP. XVII.--De primi et incompositi, secundi et compositi, et ad se quidem secundi et compositi, ad alterutrum vero primi et incompositi procreatione. 1094 CAP. XVIII.--De inventione eorum numerorum qui ad se secundi et compositi sunt, ad alios vero relati, primi et incompositi. 1096 CAP. XIX.--Alia partitio paris secundum perfectos, imperfectos et ultra quam perfectos. 1097 CAP. XX.--De generatione numeri perfecti. 1098 CAP. XXI.--De relata ad aliquid quantitate. 1099 CAP. XXII.--De speciebus majoris inaequalitatis et minoris. 1100 CAP. XXIII.--De multiplici ejusque speciebus, earumque generationibus. Ibid.
 
 
-[1448] {#pl.63.1448}
+[1448] {#pl.63.1448.2}
 LIBER SECUNDUS. CAP. XXIV.--De superparticulari ejusque speciebus, earumque generationibus. 1101 CAP. XXV.--De quodam utili ad cognitionem superparticularibus accidente. 1102 CAP. XXVI.--Descriptio per quam docetur caeteris inaequalitatis speciebus antiquiorem esse multiplicem, et digestae formulae ratio et expositio. 1103 CAP. XXVII.--Ratio atque expositio digestae formulae. Ibid. CAP. XXVIII.--De tertia inaequalitatis specie quae dicitur superpartiens, deque speciebus ejus earumque generationibus. 1106 CAP. XXIX.--De multiplici superparticulari. 1107 CAP. XXX.--De eorum exemplis in superiore formula inveniendis. 1109 CAP. XXXI.--De multiplici superpartiente. Ibid. CAP. XXXII.--Demonstratio quemadmodum omnis inaequalitas ab aequalitate processerit. 1110 CAPUT PRIMUM.--Quemadmodum ad aequalitatem omnis inaequalitas reducatur. 1113 CAP. II.--De inveniendo in unoquoque numero quot numeros ejusdem proportionis possit praecedere, eorumque descriptio, descriptionisque expositio. 1115 CAP. III.--Quod multiplex intervallum ex quibus superparticularibus medietate posita intervallis fiat, ejusque inveniendi regula. 1117 CAP. IV.--De per se constante quantitate, quae in figuris geometricis consideratur; communis ratio omnium magnitudinum. 1119 CAP. V.--De numero lineari. 1121 CAP. VI.--De planis rectilineis figuris, quodque earum principium sit triangulus. Ibid. CAP. VII.--Dispositio triangulorum numerorum. 1122 CAP. VIII.--De lateribus triangulorum numerorum. 1123 CAP. IX.--De generatione triangulorum numerorum. Ibid. CAP. X.--De quadratis numeris. Ibid. CAP. XI.--De eorum lateribus. 1124 CAP. XII.--De quadratorum generatione, rursusque eorum lateribus. Ibid. CAP. XIII.--De pentagonis eorumque lateribus. Ibid. CAP. XIV.--De generatione pentagonorum. 1125 CAP. XV.--De hexagonis eorumque generationibus. Ibid. CAP. XVI.--De heptagonis eorumque generationibus, et communis omnium figurarum inveniendae generationis regula descriptionisque. 1126 CAP. XVII.--Descriptio figuratorum numerorum in ordine. 1127 CAP. XVIII.--Qui figurati numeri ex quibus figuratis numeris fiant, atque quod triangulus numerus omnium reliquorum principium sit. Ibid. CAP. XIX.--Pertinens ad figuratorum numerorum deptionem speculatio. 1128 CAP. XX.--De numeris solidis. 1129 CAP. XXI.--De pyramide, quod ea sit solidarum figurarum principium, sicut triangulus planarum, et de speciebus. Ibid. CAP. XXII.--De his pyramidis quae a quadratis vel a caeteris multiangulis figuris proficiscuntur. 1129 CAP. XXIII.--Solidorum generatio numerorum. 1130 CAP. XXIV.--De curtis pyramidis. 1132 CAP. XXV.--De cubis, vel asseribus, vel laterculis, vel cuneis, vel sphaericis et parallelipipedis numeris. Ibid. CAP. XXVI.--De parte altera longioribus numeris, antelongioribus, eorumque generationibus. 1134 CAP. XXVII.--De antelongioribus numeris, et de vocabulo numeri parte altera longioris 1135
 
 

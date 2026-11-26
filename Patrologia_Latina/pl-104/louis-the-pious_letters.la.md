@@ -1,17 +1,17 @@
 ---
-id: pl.104.6491
-sigla: pl.104.letters
+id: pl.104.6491.la
+work: pl.104.6491
 title: "Letters"
-work: "Letters"
 creator: "Louis the Pious"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 104"
+authority-type: father
+edition: "PL 104"
 columns: "104"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6491.xml)"
 status: current
-anchors: "sigla.reference — {#pl.104.colN}"
+anchors: "migne-column — {#pl.104.colN}"
 ---
 
 # Letters
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.104.colN}"
 **Author**: Louis the Pious  
 **Series**: PL 104  
 **Columns**: 104  
-
 [104] {#pl.104.104}
 Epistolae
 LUDOVICI PII EPISTOLAE.
@@ -180,5 +179,5 @@ In nomine Dei et Salvatoris Jesu Christi, Ludovicus, divina repropitiante clemen
 Notum tibi esse volumus quia perventum est ad nos quod monachi ex monasterio Sancti Carilephi egressi sunt de proprio monasterio, aliena loca quaerentes, immemores propriae promissionis eorum, in qua promiserunt obedientiam et stabilitatem loci, atque renuntiaverunt propriis voluntatibus secundum regulam sancti Benedicti, obliti etiam sententiam evangelicam, in qua Dominicum exemplar audivimus: Non veni, inquit, facere voluntatem meam, sed ejus qui misit me (Joan. VI, 38) ; oblitique sunt apostolicae sententiae ita dicentis: Subjecti estote omni creaturae, sive regi quasi praecellenti, sive ducibus tanquam ab eo missis (I Petr. II, 13). Et hoc non ob aliud fecerunt nisi quod abbas eorum nobis inobediens apparuit, et nos eidem abbati idem monasterium tulimus, et illud Aldrico episcopo ecclesiaeque sibi commissae legaliter, sicut a suis praedecessoribus possessum et constructum fuit, reddidimus, sicut lator ejus epistolae tibi dicere poterit, quia prolixum est nobis in hac epistola omnia inserere qualiter actum definitumque rationabiliter fuit, et quia in nullo sentimus contrarium esse auctoritati canonum monachos subjectos episcopis fieri debere. Quaporpter volumus ut missus noster sis una cum Henrico abbate, et eosdem monachos plena auctoritate canonum et regulari atque nostra ad proprium monasterium redire compellatis. Si vero quispiam eorum vos non ab obaudierit, volumus ut compellatis eum venire nostram praesentiam in proximo placito, quod habituri sumus Domino annuente apud Carisiacum. Bene vale, et ora pro nobis ad Dominum.
 
 
-[104] {#pl.104.104}
+[104] {#pl.104.104.2}
 Tam laudabile Ludovici Pii consilium, quod auctores illorum temporum summopere celebrarunt, alii, re minus considerata, reprobarunt posterioribus saeculis; et ut opinioni suae potiorem fidem conciliarent, quidam finxerunt vocem insigni prodigio coelitus eidem exprobrasse Ludovico, quod Ecclesiae venenum addidisset. Quapropter Cointius anno 817, num. 140 et seqq., examinat quid Petrus Damiani, qui scripsit opusculum XXIV contra canonicos, qui licet in commune fructibus ecclesiarum alerentur, pecuniam aliaque bona seorsum possidebant; quid Joannes Mauburnus, qui Livriacensi monasterio dioecesis Parisiensis praeerat anno 1500, in regulam Aquisgranensem et in ipsum Ludovicum scripsit: eosque hac in re deceptos esse ostendit, ut ibidem legere est. Vide etiam Pagium ad an. 816, num. 16 et 17. Duas alias epistolas de eodem argumento misit Ludovicus, alteram Sichario archiep. Burdegalensi per Adalelmum, alteram Arnoni archiep. Salzburgensi per Nothonem. Agobardus Lugdunensis erat archiepiscopus, Nibridius Narbonensis. Corrigit Cointius, coadunavit e vobis, et disseminare. Hic Ludovicus Pius vocatur imperator Francorum, non vero imperator Romanorum. Graeci enim nec Carolum Magnum nec ejus in imperium Occidentale successores, quantumcunque eis indiguerint, Augustos et imperatores Romanorum unquam appellarunt. Narrat Michael imper. motus a Thoma viro seditioso concitatos, ejusque necem: multa mentitur de Leonis imper. morte, et de adepto a se imperio. Id est post reportatam de Thoma tyranno victoriam. Michael regnare coepit anno 820. Fortunatus, itinere Romam cum oratoribus Michaelis imper. suscepto, mortuus est in Francia. Postea Michael imperat. catholicos calumniatur, multaque narrat falsa et quae virum haereticum arguunt. Conjicit Cangius has duas voces prasinovultim et milinovultim efformatas ex Graeco πρασινοβλάττην etμηλινοβλάττην. Prasinum viride, melinum luteum, blatta vermiculus, purpura. Tyrium, purpura Tyria, pannus purpureus. Dirodinum, pro diarhodinum, palliam rosei coloris. Diventum, vox ignota. Regia urbe, id est Constantinopoli. Halitgarius episcopus erat Cameracensis, Amalarius Trevirensis. Conventus iste Parisiensis habitus est anno 825, ut patet ex epistola episcoporum in eo congregatorum ad Ludovicum Augustum. ( vide epist. 4.) Baronius ad annum 825 referens hunc locum, ut eum molliat, haec adnotat in margine: « Pertinacia pro Constantia hoc saeculo usurpari solita, inter alios sanctus Eulogius suis scriptis docet. » Istam opportunam occasionem insurgendi adversus Baronium non passus est Goldastus sibi elabi: « Sane pertinaciam perseverantiae finitimam esse scripsit alicubi Tullius, sed cum pertinaciae vocabulum, ubicunque reperitur, semper in malam partem accipiatur, difficile est existimare hic aliam habere posse significationem, praesertim si quis singulas epistolae partes attente consideret. Ita Baluzius Deest in codice ms. Vide Frotar., Tull. Episc., 18. Has clades, quas ab aliquot annis patiebantur Franci, diabolus hoc ipso anno 828 inter exorcismos per os cujusdam puellae obsessae declaravit; ut videre est apud Eginhardum in lib. III de Translatione SS. Marcellini et Petri martyrum, cap. 13. ( Patrologiae tom. CIV. ) His verbis designantur tam Saraceni, quibus Aizo se junxit in Marca Hispanica, quam Bulgari, qui Pannoniam vastarunt anno 827. Ex praefatione hujus synodi quaedam referre juvat: « Cum liquido pateat Ecclesiam, quam Christus, qui eam suo proprio sanguine redemit, suisque orthodoxis famulis Ludovico et Lothario gloriosis Augustis regendam tuendamque committere occulta sua dispensatione voluit, diversorum morborum generibus affici, cladibus multifariis conteri, divinum contra se mucronem interius exteriusque, meritis exigentibus, grassari, plagasque quas Dominus suis jussis obedire nolentibus, sed potius ad mala quae vetuit labentibus interminatus est, incessanter experiri; iidem Deo pleni principes coelitus inspirati, consulto ad Deum dignam conversionem judicaverunt esse faciendam . . . . . eorum saluti, juxta ministerium nobis collatum, consulere cupientes, anno Incarnationis Domini DCCCXXIX, Ludovico filioque ejus Lothario, sub die VIII Iduum Juniarum, nos indigni episcopi, ex dioecesi scilicet Duyocoytoyum nec non et dioecesi Senonica et Turonica atque Rothomagica, apud Parisiorum urbem convenimus et qualiter de paulo superius praemissis causis, juxta admonitionem eorumdem principum, egerimus vel tractaverimus, in subsequentibus breviter capitulatim adnotare curavimus. » Visio quam monachus San-Dionysianus, post Dagoberti obitum, Joanni eremitae Siculo primus ostensam finxit, fabulis accensenda. Hisce litteris Hilduinus adjecit lucubrationem satis prolixam, in qua contendit Dionysium Areopagitam, dimisso Atheniensi episcopatu, atque alio episcopo in ejus locum suffecto, Romam venisse; eumdemque Dionysium in Gallias, ubi martyrium postea consummarit, a Clemente Romano pontifice missum fuisse. Hilduini lucubrationem confutat Cointius ad an. 835, num, 115 et seqq.

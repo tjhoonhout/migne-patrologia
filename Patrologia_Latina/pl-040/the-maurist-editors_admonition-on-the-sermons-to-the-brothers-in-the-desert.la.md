@@ -1,17 +1,17 @@
 ---
-id: pl.040.6891
-sigla: pl.40.admonition-on-the-sermons-to-the-brothers-in-the-desert
+id: pl.040.6891.la
+work: pl.040.6891
 title: "Admonition on the Sermons to the Brothers in the Desert"
-work: "Admonition on the Sermons to the Brothers in the Desert"
 creator: "The Maurist Editors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 40"
+authority-type: father
+edition: "PL 40"
 columns: "40–1233"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6891.xml)"
 status: current
-anchors: "sigla.reference — {#pl.40.colN}"
+anchors: "migne-column — {#pl.40.colN}"
 ---
 
 # Admonition on the Sermons to the Brothers in the Desert
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.40.colN}"
 **Author**: The Maurist Editors  
 **Series**: PL 40  
 **Columns**: 40–1233  
-
 [40] {#pl.40.40}
 Admonitio
 ADMONITIO IN SERMONES AD FRATRES IN EREMO.

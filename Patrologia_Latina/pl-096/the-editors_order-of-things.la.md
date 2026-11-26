@@ -1,17 +1,17 @@
 ---
-id: pl.096.4307
-sigla: pl.96.order-of-things
+id: pl.096.4307.la
+work: pl.096.4307
 title: "Order of things"
-work: "Order of things"
 creator: "The Editors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 96"
+authority-type: father
+edition: "PL 96"
 columns: "96–1612"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4307.xml)"
 status: current
-anchors: "sigla.reference — {#pl.96.colN}"
+anchors: "migne-column — {#pl.96.colN}"
 ---
 
 # Order of things
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.96.colN}"
 **Author**: The Editors  
 **Series**: PL 96  
 **Columns**: 96–1612  
-
 [96] {#pl.96.96}
 Ordo rerum
 ORDO RERUM QUAE IN HOC TOMO CONTINENTUR.

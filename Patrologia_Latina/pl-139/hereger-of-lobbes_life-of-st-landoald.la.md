@@ -1,17 +1,17 @@
 ---
-id: pl.139.5539
-sigla: pl.139.life-of-st-landoald
+id: pl.139.5539.la
+work: pl.139.5539
 title: "Life of St. Landoald"
-work: "Life of St. Landoald"
 creator: "Hereger of Lobbes"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 139"
+authority-type: father
+edition: "PL 139"
 columns: "139"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5539.xml)"
 status: current
-anchors: "sigla.reference — {#pl.139.colN}"
+anchors: "migne-column — {#pl.139.colN}"
 ---
 
 # Life of St. Landoald
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.139.colN}"
 **Author**: Hereger of Lobbes  
 **Series**: PL 139  
 **Columns**: 139  
-
 [139] {#pl.139.139}
 Vita S. Landoaldi
 VITA S. LANDOALDI Jussu Notgeri episcopi Leodiensis ab Herigero scripta. (Apud Bolland., Martii t. III, die 19, pag. 35, ex variis mss. et Surio. )
@@ -154,5 +153,5 @@ LIBER SECUNDUS. Translatio reliquiarum Gandavum
 9. Sequenti demum die sancto Pentecostes, quod est 41 secundo Kalend. Junii. quidam Theodoricus, nervis totius corporis per annos multos contractus, multis veridicis testibus coram astantibus, omnino sospitatem est adeptus. Deinde tertio Nonas Julii, feria quinta ejusdem hebdomadae, mulier caeca ex pago 42 Brachbantensi, sanctos cum auxiliatum invocasset, et luminare deferendum eis pro posse parasset, non mora exstitit, et lumen oculorum recepit. De eodem pago exstitit et altera mulier, quae nimio renum affecta dolore, per unius ferme anni spatium ad nullius, ut ipsa fatebatur, officii commoditatem valuit exsurgere. Haec ubi sanctorum pignora delata didicit, et per ea illic mira operari cognovit, candelam pro readipiscenda salute devovit; ut sui in tanto dolore misererentur, oravit: continuo sospitati pristinae reddita, candelam sanctis devote offerens, cinctorium simul protulit, pro indepta incolumitate gratias Deo per sanctorum merita immensas retulit.
 
 
-[139] {#pl.139.139}
+[139] {#pl.139.139.2}
 Womarus creatus Abbas Gandensis anno 965, mortuus 982. Consule Gandavum Sanderi. Haeret diutius suspensus sensus, hoc modo cum fine periodi tandem jungendus: ut ex mirabilibus . . . . debeamus vestrae petitioni facere satis, quia ex nostra dioecesi, etc. Otto I Imperator mortuus est 7 Maii feria 4 ante festum Pentecostes, ex quo tempore hic annus Ottonis II appellatur octavus; qui tamen vivo patre fuerat a Pontifice Romano coronatus sub finem 967, et sic numeratur saepe dictus annus Christi 980, imperii ejus 13. Regni Francorum principium et progressum cum accurato calculo regum deduximus 1 Februarii ad Vitam S. Sigeberti regis. Chlodoveo I baptizato anno 494. Intermediis Chlothario I et Childerico, successit hujus filius, Chlotharius II monarcha factus anno 613. Heraclius, Phoca 27 Martii anni 610 occiso, lactus est imperator, adeoque 14 annus regni ejus et 40 Chlotharii cadunt in annum 623. Anno regni ejus 38, Christi 621, aut, ut alii, sequente. Sunt hi duo simul episcopi ordinati 4 Maii anno 646. Coluntur, Eligius Noviomensis 1 Decemb., et Audoenus Rotomagensis 24 Augusti. Est hic S. Arnulfus ex episcopo Metensi eremi Vosagi incola, et colitur 18 Julii. At Romanicus abb. Luxoviensis 8 Decemb.; sed hic in aula Theodeberti regis diu ante vixerat. Ad Vitam S. Amandi late omnia deduximus 6 Febr., et correximus errores Notgeri et aliorum. Coluntur, S. Austregisilus 20 Maii, et S. Sulpitius 17 Januar. De situ et amplitudine Taxandriae late egimus libro I diatribae nostrae De episcopis Trajectensibus, cap 2. Colitur S. Lambertus 17 septemb. S. Hubertus sedem Trajecto Leodium transtulit, et resumptum est nomen episcopatus Tungrensis, ut alibi ostendimus. De S. Huberto agemus 3 novemb. Haec ex Actis S. Amandi contracta. Consule cap. 4 et 5, et ad ea nostras notas, uti et commentarium praevium. Σφάλμα hic ingens chronologicum est, et ad Vitam S. Amandi explicatum. Est tertium iter Romanum post relictum episcopatum Trajectensem anno 650 assumptum, quando S. Martinus erat pontifex Romanus. S. Joannes Agnus jam annis aliquot ante mortuus, scilicet anno 646, die 25 Julii. Dagobertus jam ante anno 644, 19 Januarii, e vivis decesserat, tribus scilicet annis antequam S. Martinus crearetur papa. Fuit S. Amandus episcopus Trajectensis, regnante apud Austrasios S. Sigeberto. Uno errore posito plures sequuntur. S. Amando immediate successit S. Remaclus, ut clare demonstratur ad illius Vitam. Non meminerunt hujus institutionis antiquiores Vitae S. Lamberti scriptores, Godescalcus et Stephanus episcopus Leodiensis: at quae dicuntur referri, pro certo postmodum affirmarunt Nicolaus canonicus et Reinerus monachus in hujus Vita. Diximus ad Vitam S. Amandi, non videri S. Lambertum natum esse ante annum 650, et episcopum esse consecratum anno 677, ac potuisse S. Landoaldum numerari inter viros sapientes a quibus tradunt Godescalcus et Stephanus, S. Lambertum sacris litteris edoctum. Wintershovum, in lege Salica ibi lata legitur etiam Windohaim seu Widohaim; etiamnum pagus inter civitates Tungros et Hasletum, aliquantum ab amne dissitus. Describunt sequentia Nicolaus, Reinerus, Aegidius, absque mentione fluvii. Childericus incepit puer regnare cum Imnechilde vidua Sigeberti patrui ab anno 664, factus monarcha anno 676, occisus anno 679. Exstant diplomata Childerici signata Trajecti, ubi videtur saepe fuisse. Sedes ejus et aliorum regum Austrasiorum potissimum fuit urbs Metensis. Distat Trajecto Winteshovium 30 circiter millibus passuum. Intelligi videtur irruptio facta anno 881, quando devastata et incensa leguntur in Annalibus Fuldensibus, Trajectum, Leodium, Tungri, pagus Hasbanicus et vicina loca. Ms. Rubeae Vallis, Hungarorum. Hungari anno 954 Hasbaniam flamma et rapinis vastarunt, evocati a Conrado duce Lotharingiae, ut Frodoardus, Sigebertus et alii testantur. Dispersis per Normannicam irruptionem monachis, quando Elias abbas Lauduni anno 895 obiit, ibidem in ecclesia S. Vincentii sepultus. Monachos postmodum congregavit S. Gerardus abbas Broniensis, et monasterium reaedificavit circa an. 940. Infra et in superiore relatione Lantzo dicitur. Euraclus, in ms. Gandensi, apud Surium Eurapus, in ms. Rub. Val. Everardus, Anselmus in Gestis pontificum Leodiensium apud Chapeavillum cap. 47 de eo agit et Eraclium vocat, sive ut alia mss. habent, Everacum et Euraclum. Sedit ab anno 959 ad an. 970. Dicitur in Officio ecclesiastico Gandensium Landoaldi Vitam et translationem justo libro descripsisse, quod alibi non legimus. Belisia, aliis Bilsena, oppidum a Wintershovio 5 millibus passuum dissitum, habet amplissimum virginum canonicarum monasterium. Colitur S. Amelberga 10 Julii. Inserebatur hic Vita S. Landradae, in ms. Gandensi. Totum hoc caput deest in ms. Rubeae Vallis, ut et sequens libri II. Lewa seu Leuwa oppidum Brabantiae in confiniis agri Leodiensis, 4 millibus passuum a Trudonopoli distat. Apud Surium legitur Lena. Ms. Gandense Levekin. Dicto anno 980, quo cyclo lunae 12, solis 4 litteris Dominicalibus D C, Pascha fuit celebratum 11 Aprilis. Surius Schult. Idem Wentiae. Hic finit ms. Gandense, sequentibus tribus foliis chartae purae, substitutis, ut par est credere, in locum foliorum elaceratorum. Mendum irrepserat, et III Kalend. pro II erat positum, cum tunc littera Dominicalis esset C, et patet ex sequentibus, ubi feria V cum III Nonas Junii conjungitur, et novo mendo Julii erat excusum; cum scriptura esset finita XIII Kal. Julii. Indicatur vicimus ager Alostanus, ubi tunc erat regio Brachbantensis.

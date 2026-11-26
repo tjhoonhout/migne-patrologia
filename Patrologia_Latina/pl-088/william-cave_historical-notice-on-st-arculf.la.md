@@ -1,17 +1,17 @@
 ---
-id: pl.088.3530
-sigla: pl.88.historical-notice-on-st-arculf
+id: pl.088.3530.la
+work: pl.088.3530
 title: "Historical notice on St. Arculf"
-work: "Historical notice on St. Arculf"
 creator: "William Cave"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 88"
+authority-type: father
+edition: "PL 88"
 columns: "88"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3530.xml)"
 status: current
-anchors: "sigla.reference — {#pl.88.colN}"
+anchors: "migne-column — {#pl.88.colN}"
 ---
 
 # Historical notice on St. Arculf
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.88.colN}"
 **Author**: William Cave  
 **Series**: PL 88  
 **Columns**: 88  
-
 [88] {#pl.88.88}
 Notitia historica
 NOTITIA HISTORICA IN S. ARCULFUM.(Cave, Hist. litt. p. 392.)

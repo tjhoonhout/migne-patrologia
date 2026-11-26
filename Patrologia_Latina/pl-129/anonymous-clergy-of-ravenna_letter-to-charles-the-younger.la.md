@@ -1,17 +1,17 @@
 ---
-id: pl.129.3622
-sigla: pl.129.letter-to-charles-the-younger
+id: pl.129.3622.la
+work: pl.129.3622
 title: "Letter to Charles the Younger"
-work: "Letter to Charles the Younger"
 creator: "Anonymous Clergy of Ravenna"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 129"
+authority-type: father
+edition: "PL 129"
 columns: "129–1270B"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3622.xml)"
 status: current
-anchors: "sigla.reference — {#pl.129.colN}"
+anchors: "migne-column — {#pl.129.colN}"
 ---
 
 # Letter to Charles the Younger
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.129.colN}"
 **Author**: Anonymous Clergy of Ravenna  
 **Series**: PL 129  
 **Columns**: 129–1270B  
-
 [129] {#pl.129.129}
 Epistola ad Carolum Juniorem
 EPISTOLA CLERI RAVENNATIS AD CAROLUM JUNIOREM.(Ex Biblioth. PP. max.)

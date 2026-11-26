@@ -1,17 +1,17 @@
 ---
-id: pl.129.7653
-sigla: pl.129.admonition-on-anamodus-of-regensburgs-emmeram-traditions
+id: pl.129.7653.la
+work: pl.129.7653
 title: "Admonition on Anamodus of Regensburg's Emmeram Traditions"
-work: "Admonition on Anamodus of Regensburg's Emmeram Traditions"
 creator: "Bernhard Pez"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 129"
+authority-type: father
+edition: "PL 129"
 columns: "129"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7653.xml)"
 status: current
-anchors: "sigla.reference — {#pl.129.colN}"
+anchors: "migne-column — {#pl.129.colN}"
 ---
 
 # Admonition on Anamodus of Regensburg's Emmeram Traditions
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.129.colN}"
 **Author**: Bernhard Pez  
 **Series**: PL 129  
 **Columns**: 129  
-
 [129] {#pl.129.129}
 Monitum ad opus sequens
 MONITUM AD OPUS SEQUENS.(Apud Pizium, Thesaurus Anecdotorum novissimus, tom. I, part. III, pag. 192.)

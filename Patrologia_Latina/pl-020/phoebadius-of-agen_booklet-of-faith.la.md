@@ -1,17 +1,17 @@
 ---
-id: pl.020.7690
-sigla: pl.20.booklet-of-faith
+id: pl.020.7690.la
+work: pl.020.7690
 title: "Booklet of Faith"
-work: "Booklet of Faith"
 creator: "Phoebadius of Agen"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 20"
+authority-type: father
+edition: "PL 20"
 columns: "20"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7690.xml)"
 status: current
-anchors: "sigla.reference — {#pl.20.colN}"
+anchors: "migne-column — {#pl.20.colN}"
 ---
 
 # Booklet of Faith
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.20.colN}"
 **Author**: Phoebadius of Agen  
 **Series**: PL 20  
 **Columns**: 20  
-
 [20] {#pl.20.20}
 Libellus fidei
 III. LIBELLUS FIDEI.

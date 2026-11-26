@@ -1,17 +1,17 @@
 ---
-id: pl.160.6136
-sigla: pl.160.speech-to-the-roman-people
+id: pl.160.6136.la
+work: pl.160.6136
 title: "Speech to the Roman people"
-work: "Speech to the Roman people"
 creator: "John of Marsica"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 160"
+authority-type: father
+edition: "PL 160"
 columns: "160"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6136.xml)"
 status: current
-anchors: "sigla.reference — {#pl.160.colN}"
+anchors: "migne-column — {#pl.160.colN}"
 ---
 
 # Speech to the Roman people
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.160.colN}"
 **Author**: John of Marsica  
 **Series**: PL 160  
 **Columns**: 160  
-
 [160] {#pl.160.160}
 Concio ad populum Romanum
 JOANNIS MARSICANI TUSCULANI EPISCOPI CONCIO AD POPULUM ROMANUM Ut injuriam summi pontificis, cum suis ab Henrico imperatore tenti et conviciis affecti ulciscantur(BARON., Annal., ad an. 1111, n. 11, 13.)

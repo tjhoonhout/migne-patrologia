@@ -1,17 +1,17 @@
 ---
-id: pl.018.675
-sigla: pl.18.admonition-on-two-ascetic-works
+id: pl.018.675.la
+work: pl.018.675
 title: "Admonition on Two Ascetic Works"
-work: "Admonition on Two Ascetic Works"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 18"
+authority-type: father
+edition: "PL 18"
 columns: "18"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/675.xml)"
 status: current
-anchors: "sigla.reference — {#pl.18.colN}"
+anchors: "migne-column — {#pl.18.colN}"
 ---
 
 # Admonition on Two Ascetic Works
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.18.colN}"
 **Author**: Uncertain author  
 **Series**: PL 18  
 **Columns**: 18  
-
 [18] {#pl.18.18}
 Admonitio
 ADMONITUM IN SEQUENTIA DUO OPUSCULA ASCETICA.

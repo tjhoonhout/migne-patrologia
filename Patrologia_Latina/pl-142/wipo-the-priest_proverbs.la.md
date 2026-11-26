@@ -1,17 +1,17 @@
 ---
-id: pl.142.8918
-sigla: pl.142.proverbs
+id: pl.142.8918.la
+work: pl.142.8918
 title: "Proverbs"
-work: "Proverbs"
 creator: "Wipo the Priest"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 142"
+authority-type: father
+edition: "PL 142"
 columns: "142"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/8918.xml)"
 status: current
-anchors: "sigla.reference — {#pl.142.colN}"
+anchors: "migne-column — {#pl.142.colN}"
 ---
 
 # Proverbs
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.142.colN}"
 **Author**: Wipo the Priest  
 **Series**: PL 142  
 **Columns**: 142  
-
 [142] {#pl.142.142}
 Proverbia
 PROVERBIA WIPPONIS EDITA AD HENRICUM CUONRADI IMPERATORIS FILIUM.(Apud Marten. Ampl. Collect. IX, 1095, ex manuscripto S. Matthiae Trevirensis annorum 500.)
@@ -101,5 +100,5 @@ Amor patriae coelestis: Si carcer talis, Deus, o tua mansio qualis!
 Expliciunt proverbia. In linguae plectro tibi mors et vita servata. Ne sis bilinguis, ne des exempla malignis. Charus erit minime, qui quod scit ventilat omne. Charo charus erit, qui non commissa tacebit. Lingua susurronis est pejor felle draconis. Verba beant justum, non centum verbera stultum. Nulla lues servo pejor potest esse maligno. Doctus ab indocto distat virtutibus octo. Lapsa suam non post solidabit virgo ruinam. Mens robusta viri levitate cadit muliebri. Vim frangunt cordis variae modulamina vocis. Absque modo tractus saepissime frangitur arcus. Gutta cavat lapidem, consumitur annulus usu. In psalmis et laude Dei torpescere noli. Gaudia sunt populi rector pius atque benignus. Quanto nobilius tanto magis flexile collum. Saepius exclusum foris obliviscimur intus. Praemia sunt tecum, mors aufert caetera secum. Divitiis posuisse modum non ultima laus est. Munera quae donat moriens, haec munera non sunt, Nulli ferme daret, uti si longius posset. Virtus est pueri praecepta servare magistri.
 
 
-[142] {#pl.142.142}
+[142] {#pl.142.142.2}
 Quando nimirum est involuntaria.

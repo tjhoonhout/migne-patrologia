@@ -1,17 +1,17 @@
 ---
-id: pl.101.2073
-sigla: pl.101.homilies
+id: pl.101.2073.la
+work: pl.101.2073
 title: "Homilies"
-work: "Homilies"
 creator: "Uncertain author (Alcuin?)"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 101"
+authority-type: father
+edition: "PL 101"
 columns: "101"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2073.xml)"
 status: current
-anchors: "sigla.reference — {#pl.101.colN}"
+anchors: "migne-column — {#pl.101.colN}"
 ---
 
 # Homilies
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.101.colN}"
 **Author**: Uncertain author (Alcuin?)  
 **Series**: PL 101  
 **Columns**: 101  
-
 [101] {#pl.101.101}
 Homiliae
 HOMILIAE QUATUOR B. ALCUINO SUPPOSITAE.
@@ -98,5 +97,5 @@ HOMILIA IV. IN FESTO OMNIUM SANCTORUM.
 Hanc homiliam vide inter Opera ven. Bedae, hujusce Patrologiae tomo XCIV, col. 450.
 
 
-[101] {#pl.101.101}
+[101] {#pl.101.101.2}
 Lib. I Capitul., cap. 158, apud Baluz., tom. I, pag. 732. Caroli M. verbis respondens. At vero id nullo adhuc argumento constat, hanc responsionem esse ipsius Alcuini ad Caroli interrogata, cum possit esse alterius viri docti illius temporis. Imo ex ipso illius sermonis seu responsionis epilogo manifestum est auctorem non ad Caroli Magni, sed ad aliorum, fraterna sibi charitate junctorum, interrogata respondisse, ita enim ait: « Suscipiat igitur hunc sensum fraterna charitas vestra, secundum quod spiritus Christi inspiravit. Ostensa sunt ex parte, quae taliter me hortata sunt dicere. » Confirmant eamdem stylus Alcuini. Hunc ego quidem in illo tractatu non deprehendo; neque tam familiaris est, quali utitur in aliis epistolis et responsionibus ad Carolum Magnum. Responsiones ad interrogata. Non addit Baleus quaenam illa interrogata fuerint. Cumque ipse Lambecius agnoscat a Carolo magno alias quoque sacras quaestiones Alcuino esse propositas, incertum manet quasnam responsiones et ad quae interrogata intellexerit Baleus. Hunc titulum habet cod. ms. cit. Hoc sobrie intelligas, quatenus per ipsam Redemptorem accepimus. Protevangelium S. Jacobi et Evangelium Apographum de Nativitate Mariae, quod a Seleuco, saec. II litteris fuisse demandatum opinio est. Vid. S. Hieron., tom. V Operum, pag. 441; vide du Pin Dissert. praelimin., etc., tom II, pag. 90, § IV et V; Calmet., Dissert. sur les Evangiles apocryphes, tom. I, Comment. littéral. sur l' Evangile de saint Matthieu, pag. CXIII, num. 6. Evangelium de Transitu Virginis inter Apographa relatum a Gelasio papa, reperitur in nonnullis Bibliothecis Cod. Labb. 453! Lambec. lib. IV Bibl. Vindob., 232, 244, et lib. V pag. 24. Alicubi tribuitur S Jacobo fratri Domini, alibi S. Joan. evangelistae. Latet adhuc ineditum, nec publici interest ut prodeat. Calmet., l. cit., pag. CXXV, num. 25. In Codice oblitterata illa vix leguntur: Creditur tamen aliter legi non posse.

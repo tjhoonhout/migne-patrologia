@@ -1,17 +1,17 @@
 ---
-id: pl.058.8358
-sigla: pl.58.elucidation
+id: pl.058.8358.la
+work: pl.058.8358
 title: "Elucidation"
-work: "Elucidation"
 creator: "Jacques Sirmond"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 58"
+authority-type: father
+edition: "PL 58"
 columns: "58"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/8358.xml)"
 status: current
-anchors: "sigla.reference — {#pl.58.colN}"
+anchors: "migne-column — {#pl.58.colN}"
 ---
 
 # Elucidation
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.58.colN}"
 **Author**: Jacques Sirmond  
 **Series**: PL 58  
 **Columns**: 58  
-
 [58] {#pl.58.58}
 Elucidatio
 SIRMONDI ELUCIDATIO DE PROPRIIS NOMINIBUS MEDIAE AETATIS, UNDE SUMI SOLITA, ET QUID A PRISCO ROMANORUM USU DISCREPARINT.

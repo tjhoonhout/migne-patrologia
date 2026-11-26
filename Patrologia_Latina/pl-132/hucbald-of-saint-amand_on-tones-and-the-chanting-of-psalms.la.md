@@ -1,17 +1,17 @@
 ---
-id: pl.132.5877
-sigla: pl.132.on-tones-and-the-chanting-of-psalms
+id: pl.132.5877.la
+work: pl.132.5877
 title: "On Tones and the Chanting of Psalms"
-work: "On Tones and the Chanting of Psalms"
 creator: "Hucbald of Saint-Amand"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 132"
+authority-type: father
+edition: "PL 132"
 columns: "132"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5877.xml)"
 status: current
-anchors: "sigla.reference — {#pl.132.colN}"
+anchors: "migne-column — {#pl.132.colN}"
 ---
 
 # On Tones and the Chanting of Psalms
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.132.colN}"
 **Author**: Hucbald of Saint-Amand  
 **Series**: PL 132  
 **Columns**: 132  
-
 [132] {#pl.132.132}
 De tonis et psalmis modulandis
 INCIPIT COMMEMORATIO BREVIS DE TONIS ET PSALMIS MODULANDIS.
@@ -158,5 +157,5 @@ Probe notandum est sequens (quod in ms. immediate annectitur commemorationi brev
 MIRA VIDES LECTOR JUNIORIS VERBA CATONIS. HAS COLE VIRTUTES, SALVA SIT ALMA FIDES.
 
 
-[132] {#pl.132.132}
+[132] {#pl.132.132.2}
 In order to view the following list as it is printed in Migne, double-click on the ornament icon which follows. In order to view the text which follows as it is printed in Migne, double-click on the ornament icon. In order to view the text which follows as it is printed in Migne, double-click on the ornament icon. In order to view the text which follows as it is printed in Migne, double-click on the ornament icon. In order to view the text which follows as it is printed in Migne, double-click on the ornament icon. In order to view the text which follows as it is printed in Migne, double-click on the ornament icon. In order to view the text which follows as it is printed in Migne, double-click on the ornament icon. In order to view the text which follows as it is printed in Migne, double-click on the ornament icon. In order to view the text which follows as it is printed in Migne, double-click on the ornament icon. In order to view the text which follows as it is printed in Migne, double-click on the ornament icon. In order to view the text which follows as it is printed in Migne, double-click on the ornament icon. In order to view the text which follows as it is printed in Migne, double-click on the ornament icon. In order to view the text which follows as it is printed in Migne, double-click on the ornament icon. In order to view the text which follows as it is printed in Migne, double-click on the ornament icon. In order to view the text which follows as it is printed in Migne, double-click on the ornament icon. In order to view the text which follows as it is printed in Migne, double-click on the ornament icon. In order to view the text which follows as it is printed in Migne, double-click on the ornament icon. In order to view the text which follows as it is printed in Migne, double-click on the ornament icon. In order to view the text which follows as it is printed in Migne, double-click on the ornament icon. In order to view the text which follows as it is printed in Migne, double-click on the ornament icon. In order to view the text which follows as it is printed in Migne, double-click on the ornament icon. In order to view the text which follows as it is printed in Migne, double-click on the ornament icon. In order to view the text which follows as it is printed in Migne, double-click on the ornament icon. In order to view the text which follows as it is printed in Migne, double-click on the ornament icon. In order to view the text which follows as it is printed in Migne, double-click on the ornament icon. In order to view the text which follows as it is printed in Migne, double-click on the ornament icon. In order to view the text which follows as it is printed in Migne, double-click on the ornament icon. In order to view the text which follows as it is printed in Migne, double-click on the ornament icon. In order to view the text which follows as it is printed in Migne, double-click on the ornament icon. In order to view the text which follows as it is printed in Migne, double-click on the ornament icon. In order to view the text which follows as it is printed in Migne, double-click on the ornament icon. In order to view the text which follows as it is printed in Migne, double-click on the ornament icon. In order to view the text which follows as it is printed in Migne, double-click on the ornament icon. In order to view the text which follows as it is printed in Migne, double-click on the ornament icon.

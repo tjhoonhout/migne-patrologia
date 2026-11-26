@@ -1,17 +1,17 @@
 ---
-id: pl.170.2981
-sigla: pl.170.donations
+id: pl.170.2981.la
+work: pl.170.2981
 title: "Donations"
-work: "Donations"
 creator: "Bartholomew of Laon"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 170"
+authority-type: father
+edition: "PL 170"
 columns: "170–1364A"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2981.xml)"
 status: current
-anchors: "sigla.reference — {#pl.170.colN}"
+anchors: "migne-column — {#pl.170.colN}"
 ---
 
 # Donations
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.170.colN}"
 **Author**: Bartholomew of Laon  
 **Series**: PL 170  
 **Columns**: 170–1364A  
-
 [170] {#pl.170.170}
 Donationes
 BARTHOLOMAEI LAUDUNENSIS EPISCOPI DONATIONES PIAE S. NORBERTO ET PRAEMONSTRATENSIBUS FACTAE.(HUGO, Sacri et canonici ordinis Praemonstratensis Annales, Nanceii, 1734, fol.)

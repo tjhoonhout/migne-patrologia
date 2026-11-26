@@ -1,17 +1,17 @@
 ---
-id: pl.185.213
-sigla: pl.185.amplified-posthumous-glory
+id: pl.185.213.la
+work: pl.185.213
 title: "Amplified posthumous glory"
-work: "Amplified posthumous glory"
 creator: "J. Albani"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 185"
+authority-type: father
+edition: "PL 185"
 columns: "185–1548B"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/213.xml)"
 status: current
-anchors: "sigla.reference — {#pl.185.colN}"
+anchors: "migne-column — {#pl.185.colN}"
 ---
 
 # Amplified posthumous glory
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.185.colN}"
 **Author**: J. Albani  
 **Series**: PL 185  
 **Columns**: 185–1548B  
-
 [185] {#pl.185.185}
 Amplificata gloria posthuma
 S. BERNARDI GLORIA POSTHUMA AMPLIFICATA. ( Decreta authentica Congregat. Sac. Rit. t. VIII, Romae, 1849, in-4, n. 4510 et 4516.) S. BERNARDUS ABBAS CLAREVALLENSIS DOCTORIS TITULO DECORATUS. ROMANA SEU ORDINIS CISTERCIENSIUM.

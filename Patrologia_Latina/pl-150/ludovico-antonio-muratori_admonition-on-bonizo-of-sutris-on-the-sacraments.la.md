@@ -1,17 +1,17 @@
 ---
-id: pl.150.7072
-sigla: pl.150.admonition-on-bonizo-of-sutris-on-the-sacraments
+id: pl.150.7072.la
+work: pl.150.7072
 title: "Admonition on Bonizo of Sutri's On the Sacraments"
-work: "Admonition on Bonizo of Sutri's On the Sacraments"
 creator: "Ludovico Antonio Muratori"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 150"
+authority-type: father
+edition: "PL 150"
 columns: "150"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7072.xml)"
 status: current
-anchors: "sigla.reference — {#pl.150.colN}"
+anchors: "migne-column — {#pl.150.colN}"
 ---
 
 # Admonition on Bonizo of Sutri's On the Sacraments
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.150.colN}"
 **Author**: Ludovico Antonio Muratori  
 **Series**: PL 150  
 **Columns**: 150  
-
 [150] {#pl.150.150}
 Admonitio
 IN OPUSCULUM SUBSEQUENS ADMONITIO.(MURATORI, Antiq. Ital., III, 599.)

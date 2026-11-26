@@ -1,17 +1,17 @@
 ---
-id: pl.158.457
-sigla: pl.158.prayer
+id: pl.158.457.la
+work: pl.158.457
 title: "Prayer"
-work: "Prayer"
 creator: "Anselm of Canterbury"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 158"
+authority-type: father
+edition: "PL 158"
 columns: "158–1035A"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/457.xml)"
 status: current
-anchors: "sigla.reference — {#pl.158.colN}"
+anchors: "migne-column — {#pl.158.colN}"
 ---
 
 # Prayer
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.158.colN}"
 **Author**: Anselm of Canterbury  
 **Series**: PL 158  
 **Columns**: 158–1035A  
-
 [158] {#pl.158.158}
 Oratio
 ORATIO Dicenda ante perceptionem corporis et sanguinis Domini edita ab ANSELMO archiepiscopo .

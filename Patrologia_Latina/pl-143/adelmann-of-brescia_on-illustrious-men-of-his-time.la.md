@@ -1,17 +1,17 @@
 ---
-id: pl.143.71
-sigla: pl.143.on-illustrious-men-of-his-time
+id: pl.143.71.la
+work: pl.143.71
 title: "On Illustrious Men of His Time"
-work: "On Illustrious Men of His Time"
 creator: "Adelmann of Brescia"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 143"
+authority-type: father
+edition: "PL 143"
 columns: "143"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/71.xml)"
 status: current
-anchors: "sigla.reference — {#pl.143.colN}"
+anchors: "migne-column — {#pl.143.colN}"
 ---
 
 # On Illustrious Men of His Time
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.143.colN}"
 **Author**: Adelmann of Brescia  
 **Series**: PL 143  
 **Columns**: 143  
-
 [143] {#pl.143.143}
 De viris illustribus sui temporis
 ADELMANNI EX SCHOLASTICO LEODIENSI EPISCOPI BRIXIENSIS Rythmi alphabetici. DE VIRIS ILLUSTRIBUS SUI TEMPORIS.(Apud MABILL. Analect. nov. edit., pag. 382.)
@@ -77,5 +76,5 @@ Ad litteram S agitur de Wathone, sub quo Legia magnarum artium nutricula floruis
 Sub littera X agitur de Warino, qui videtur fuisse clericus Leodiensis, tum monachus in coenobio Gorziensi, demumque abbas in Metensi asceterio Sancti Arnulfi, ut patet ex ipsius Warini epistola. Praesul ille durus, qui Warino xerapelinos ornatus cum paucis jugeribus reposcenti denegasse hic memoratur, Durandus est Leodiensis episcopus, cujus nomen inter lineam ascriptum est in codice ms. Ergo hic Warinus a Durando Leodicensi episcopo pauca jugera sibi dari petierat cum aliqua in Leodicensi Ecclesia dignitate, aut qua alia, cujus insigne erat vestis xerampelina. Quae cum durus antistes Warino negavisset, ille iratus clam Metensem in urbem fugit, ubi cum abbatia S. Arnulfi multas opes nanctus est. Xerampelinos ornatus Gemblacensis codex ita interpretatur: « Xerapelinae vestes dicuntur veteres et praesiccae, pampineum habentes colorem; et ponuntur hoc loco pro quibuscunque antiquis vestibus. » Quae interpretatio docet nos hoc loco legendum xerampelinos ornatus. Quae vox Graeca ex duabus composita est. scilicet ξηρὸς, quae aridum siccumve, et ἄμπελος, quae vineam significat. Itaque xerampelini ornatus dicuntur vestes pampini sicci, colorem qui color siccae rosae dicitur imitantes, ut viri docti in Juvenalem observarunt.
 
 
-[143] {#pl.143.143}
+[143] {#pl.143.143.2}
 Fulberte.

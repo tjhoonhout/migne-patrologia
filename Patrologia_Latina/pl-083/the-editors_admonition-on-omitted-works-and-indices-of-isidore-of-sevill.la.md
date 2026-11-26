@@ -1,17 +1,17 @@
 ---
-id: pl.083.4221
-sigla: pl.83.admonition-on-omitted-works-and-indices-of-isidore-of-sevill
+id: pl.083.4221.la
+work: pl.083.4221
 title: "Admonition on Omitted Works and Indices of Isidore of Seville"
-work: "Admonition on Omitted Works and Indices of Isidore of Seville"
 creator: "The Editors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 83"
+authority-type: father
+edition: "PL 83"
 columns: "83"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4221.xml)"
 status: current
-anchors: "sigla.reference — {#pl.83.colN}"
+anchors: "migne-column — {#pl.83.colN}"
 ---
 
 # Admonition on Omitted Works and Indices of Isidore of Seville
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.83.colN}"
 **Author**: The Editors  
 **Series**: PL 83  
 **Columns**: 83  
-
 [83] {#pl.83.83}
 Monitum
 MONITUM De nonnullis praetermissis, et de indicibus qui sequuntur .

@@ -1,17 +1,17 @@
 ---
-id: pl.078.3089
-sigla: pl.78.roman-order-xi
+id: pl.078.3089.la
+work: pl.078.3089
 title: "Roman Order XI"
-work: "Roman Order XI"
 creator: "Benedict the Canon"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 78"
+authority-type: father
+edition: "PL 78"
 columns: "78"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3089.xml)"
 status: current
-anchors: "sigla.reference — {#pl.78.colN}"
+anchors: "migne-column — {#pl.78.colN}"
 ---
 
 # Roman Order XI
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.78.colN}"
 **Author**: Benedict the Canon  
 **Series**: PL 78  
 **Columns**: 78  
-
 [78] {#pl.78.78}
 Ordo Romanus XI
 ORDO ROMANUS XI SEU BENEDICTI, BEATI PETRI CANONICI LIBER POLLICITUS, Auctore BENEDICTO, B. Petri canonico Ad Guidonem de Castello, tunc cardinalem sancti Marci, qui postmodum factus est Coelestinus II.
@@ -293,5 +292,5 @@ ORDO ROMANUS XI SEU BENEDICTI, BEATI PETRI CANONICI LIBER POLLICITUS, Auctore BE
 76. In festivitate sancti Andreae debet esse dominus pontifex cum omnibus scholis ad sanctum Andream in Vaticano, ibique honorifice, sicut in festivitate sancti Petri, Vesperas et vigilias celebrare. Matutinum vero ad fratrem ejus facere, 153 id est ad altare sancti Petri. Mane canitur Missa super altare beati Andreae, ut omnis populus cum Benedictione laetus recedat. Praefectus cum adjutorio decimae illuminat ecclesiam, et facit prandium curiae. Deo gratias.
 
 
-[78] {#pl.78.78}
+[78] {#pl.78.78.2}
 Proinde scriptus fuit hic liber ante annum 1143 quo Guido iste ad pontificatum assumptus est, dictus Coelestinus II. Nempe de epistola Leonis Magni ad Flavianum, quae magna cum dignitate explicat mysterium Incarnationis contra errorem Eutychetis, de qua infra, num. 9. Hic distinctio manifesta inter vigilias et Matutinum, quod duplex officium in dominica 3 Adventus ad sanctum Petrum dicebatur. Aliquid hic videtur desse ad significandum diem. Ita cancellum appellant, eum ad modum quo Graeci στήθεα vocant columellas ordine dispositas, ac superiori epistilio junctas, ut ex Goaro in Cedrenum observat doctissimus Cangius. Crux stationalis, quae solita deferri ad stationes, quae solebat reponi super altare, inferius, num. 29. Observa hic distingui Vigilias a Matutino, licet idem sit officium, quod illa summa nocte divisis nocturnis, quasi totidem vigiliis, hae mane celebrarentur. Vide num. 60 et 63, infra. Amalarius hanc distinctionem designat in Antiphonarii cap. 15. Reperi, inquit, in Romano Antiphonario duo officia nocturnalia in una eademque nocte posita, scilicet in Nativitate. Infra, num. 40, cum linteo extenso super caput ejus. Hinc mappularii dicti, quibus id muneris concessum est, de quibus in sequenti libello Cencii. Quippe hic liber scriptus est vivente ac sedente pontifice Innocentio secundo, cui hae laudes aptantur. Hinc vulgatum manciae vocabulum pro dono clientibus facto profluxisse existimo. Id est mittit, modo Italis hodie quoque familiari. Sequentia haec erat illa quae incipit a voce Laetabundus, ex Caeremoniali Urbani VI. Haeret etiam nunc hic loquendi modus apud nos, du vin de sa bonche. De his imaginibus iterum infra, num. 33. Non alius, sed idem qui dixerat Flectamus genua, primis illis temporibus subdebat Levate, ut superius vidimus. Additur infra, num. 52, ubi cecidit Simon Magus. Id est in ipsa cathedra sancti Petri, quam hodie quoque basilica Vaticana asservat. Id est propterea quod dictum sit Kyrie eleison, in praemissa litania, infra, num. 35. Sic appellabant veteres ellychnium in lucernis et cereis adhibitum. Adi Glossarium Cangianum ad vocem Papyrus. De hac rosa videsis observata in Glossario Cangiano. Forsan Epistolae ad Hebraeos ex cap. XI: Christus assistens pontifex, etc. Nimirum Laudes matutinae, et aliae Horae diurnae. Omittitur hoc tempore. Quid sit levare mensam de altari, de quo etiam mentio in sequenti libro Cencii, num. 19, patet ex praecedente decimo Ordine Romano, num. 7. Sic almutia (quae vocant) nonnulli collo circumponebant contra frigus. Observandus hic locus de capsula corporalium, in quo Eucharistia a Coena Domini in sequentem Parasceven asservabatur. Confer primum libellum Ordinis Romani initio, num. 8. Non dicit de vino consecrato ex coniactu particulae Eucharistiae in calicem immissae. Haec est missio cardinalium ad baptizandum infantes in ecclesiis baptismalibus, quae Romae non paucae erant: qualis in primis ecclesia sanctae Mariae Majoris, de qua infra, num. 45. Vide Cencium infra. Id est cum equis, more quorumdam veterum. Sic infra, num. sequenti, pontifex prius dat pacem priori episcopo, deinde secundo, qui reversus ad locum suum, dat pacem priori suo. Idem ritus superius in primis Ordinibus Romanis. In alio codice, quod nominatur arcus Galliani, nunc sancti Viti in macello Nardini, transiens per Merulanam, ascendens ad palatium Cimbrum juxta Fulloniam. Alius Codex habet, commentarii, ut conjicio, vice, ante palatium sancti Stephani in piscina di Bachi. Item idem Codex addit explicandi causa, sanctae Mariae Rotundae, Pantheon Nota hic septiformem, quinqueformem, triformem, et simplicem litaniam. Septiformem litaniam instituit Gregorius Magnus, quae in septem choros distributa erat. Lege Menardum, in notis ad Sacramentarium, pag. 94. Confer etiam primum Ordinem Romanum supra, num. 43. Hic iterum, ut supra in Nativitate, distinguuntur Vigiliae a Matutino. Amalarius, in Antiphonarii cap. 60, duas vigilias vocat. Ex Romano, inquit, Antiphonario posui duas vigilias in nostro Antiphonario, scilicet pro festo sancti Petri. In Sacramentario Gregoriano assignatur pro hoc festo prima Missa de nocte, pag. 120, apud Menardum. Id est reliquias, ut ex consequentibus intelligitur. Idem duobus Codicibus desunt haec verba, et sanctuaria a Palatio.

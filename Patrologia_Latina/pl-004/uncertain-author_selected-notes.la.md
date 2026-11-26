@@ -1,17 +1,17 @@
 ---
-id: pl.004.1532
-sigla: pl.4.selected-notes
+id: pl.004.1532.la
+work: pl.004.1532
 title: "Selected notes"
-work: "Selected notes"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 4"
+authority-type: father
+edition: "PL 4"
 columns: "4–1138B"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1532.xml)"
 status: current
-anchors: "sigla.reference — {#pl.4.colN}"
+anchors: "migne-column — {#pl.4.colN}"
 ---
 
 # Selected notes
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.4.colN}"
 **Author**: Uncertain author  
 **Series**: PL 4  
 **Columns**: 4–1138B  
-
 [4] {#pl.4.4}
 Notae selectae
 OXONIENSIS EDITIONIS SELECTAE IN CYPRIANUM NOTAE.

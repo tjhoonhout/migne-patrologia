@@ -1,17 +1,17 @@
 ---
-id: pl.004.6706
-sigla: pl.4.order-of-the-epistles-and-treatises
+id: pl.004.6706.la
+work: pl.004.6706
 title: "Order of the Epistles and Treatises"
-work: "Order of the Epistles and Treatises"
 creator: "Prudent Maran"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 4"
+authority-type: father
+edition: "PL 4"
 columns: "4"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6706.xml)"
 status: current
-anchors: "sigla.reference — {#pl.4.colN}"
+anchors: "migne-column — {#pl.4.colN}"
 ---
 
 # Order of the Epistles and Treatises
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.4.colN}"
 **Author**: Prudent Maran  
 **Series**: PL 4  
 **Columns**: 4  
-
 [4] {#pl.4.4}
 Ordo epistolarum et tractatuum
 ORDO EPISTOLARUM ET TRACTATUUM SANCTI CYPRIANI, ACCOMMODATUS AD EA QUAE IN VITA S. MARTYRIS DISSERUIMUS.

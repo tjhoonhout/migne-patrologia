@@ -1,17 +1,17 @@
 ---
-id: pl.002.8233
-sigla: pl.2.to-the-reader
+id: pl.002.8233.la
+work: pl.002.8233
 title: "To the reader"
-work: "To the reader"
 creator: "Josephus Maria Scaresius"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 2"
+authority-type: father
+edition: "PL 2"
 columns: "2"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/8233.xml)"
 status: current
-anchors: "sigla.reference — {#pl.2.colN}"
+anchors: "migne-column — {#pl.2.colN}"
 ---
 
 # To the reader
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.2.colN}"
 **Author**: Josephus Maria Scaresius  
 **Series**: PL 2  
 **Columns**: 2  
-
 [2] {#pl.2.2}
 Ad lectorem
 CANDIDO LECTORI JOSEPHUS MARIA SUARESIUS AVENIONENSIS SALUTEM.

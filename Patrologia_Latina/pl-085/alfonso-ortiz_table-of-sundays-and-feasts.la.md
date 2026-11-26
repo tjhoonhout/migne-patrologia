@@ -1,17 +1,17 @@
 ---
-id: pl.085.7228
-sigla: pl.85.table-of-sundays-and-feasts
+id: pl.085.7228.la
+work: pl.085.7228
 title: "Table of Sundays and Feasts"
-work: "Table of Sundays and Feasts"
 creator: "Alfonso Ortiz"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 85"
+authority-type: father
+edition: "PL 85"
 columns: "85"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7228.xml)"
 status: current
-anchors: "sigla.reference — {#pl.85.colN}"
+anchors: "migne-column — {#pl.85.colN}"
 ---
 
 # Table of Sundays and Feasts
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.85.colN}"
 **Author**: Alfonso Ortiz  
 **Series**: PL 85  
 **Columns**: 85  
-
 [85] {#pl.85.85}
 Tabula dominicarum et festarum
 TABULA AD INVENIENDUM QUE CONTINENTUR IN ISTO MISSALI: ET PRIMO TABELLA DOMINICARUM CUM SINGULIS FERIIS SEQUENTIBUS.
@@ -77,5 +76,5 @@ INCIPIUNT MISSE VOTIVE. Missa unius Martyris, 421. Missa unius Martyris Pontific
 Ad laudem omnipotentis Dei, necnon virginis Mariae matris ejus, omnium sanctorum sanctarumque, expletum est Missale Mistum secundum regulam beati Isidori dictum Mozarabes, maxima cum diligentia perlectum et emendatum per reverendissimum in utroque jure doctorem dominum Alphonsum Ortiz canonicum Toletanum; impressum in regali civitate Toleti, jussu reverendissimi in Christo Patris domini D. Francisci Ximenes, ejusdem civitatis archiepiscopi, impensis nobilis Melchioris Gorricii Novariensis, per magistrum Petrum Bagembach Alemanum, anno salutis nostrae millesimo quingentesimo, die vero nona mensis Januarii.
 
 
-[85] {#pl.85.85}
+[85] {#pl.85.85.2}
 In this index Arabic numbers refer to the numbers printed in the text in bold type.

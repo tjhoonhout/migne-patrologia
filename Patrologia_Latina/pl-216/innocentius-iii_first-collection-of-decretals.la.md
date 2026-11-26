@@ -1,17 +1,17 @@
 ---
-id: pl.216.6005
-sigla: pl.216.first-collection-of-decretals
+id: pl.216.6005.la
+work: pl.216.6005
 title: "First Collection of Decretals"
-work: "First Collection of Decretals"
 creator: "Innocentius III"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 216"
+authority-type: father
+edition: "PL 216"
 columns: "216"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6005.xml)"
 status: current
-anchors: "sigla.reference — {#pl.216.colN}"
+anchors: "migne-column — {#pl.216.colN}"
 ---
 
 # First Collection of Decretals
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.216.colN}"
 **Author**: Innocentius III  
 **Series**: PL 216  
 **Columns**: 216  
-
 [216] {#pl.216.216}
 Prima collectio decretalium
 PRIMA COLLECTIO DECRETALIUM INNOCENTII III Ex tribus primis Regestorum ejus libris composita a RAINERIO diacono et monacho Pomposiano, nunc primum in lucem edita ex vetustissimo codice ms. S. Theodorici Remensis.(Baluz. Epist. Innocentii III, t. I, p. 543.)
@@ -1101,5 +1100,5 @@ IDEM YDRONTINO ARCHIEPISCOPO.
 126 Per tuas nobis litteras intimasti quod Racd. a Ceresia ex muliere quadam, quam secundum opinionem majoris partis viciniae in concubinam habebat, prole suscepta, et quamdam prius, et aliam, ea defuncta, duxit uxorem, et ea ex qua susceperat prolem, virum sibi alium copulavit. Processu vero temporis idem R. in praesentia multorum firmavit proprio juramento quod eam quam habere visus fuerat concubinam, prius affidaverat in uxorem quam ex ea filiam genuisset, et cum post juramentum illud per sex annos et ultra vixisset, dum ageret in extremis, eum quem ex ipsa susceperat, filium legitimum appellavit, instituit in testamento. Cum autem tuae fuisset inquisitioni et decisioni commissum an filius sic susceptus legitimus esset haeres ipsius R. et ad ejusdem patrimonium admittendus, tu, praeter id quod ex quadam decretali bonae memoriae Alexandri papae praedecessoris nostri standum esse super hoc verbo viri et mulieris credebas, testes a filio ejusdem R. productos provide suscepisti, quibus legitime comprobavit dictum R. matrem suam in capella Sancti Sergii affidasse: propter quod eum ipsius R. haeredem esse legitimum judicasti. Nos igitur, attendentes quod plus est quod in veritate agitur quam quod simulate concipitur, licet tam dictus R. quam ea, quam ut concubinam habuerat, cum ad alia vota transivit, videatur ex ipso facto quod matrimonium inter eos fuerit denegasse, quia tamen desponsatio per testes legitimos comprobata eos matrimonialiter fuisse conjunctos ostendit, sive desponsatio ipsa fuerit de praesenti, ut per consensum legitimum et verbis de praesenti expressum, sive de futuro, ut per sequentem carnis copulam matrimonium inter eos fuerit celebratum, non tam decretali dicti praedecessoris nostri, quae in casu dissimili loquitur, quam inductis probationibus innitentes, te processisse legitime respondemus, et sententiam tuam auctoritate apostolica confirmamus, et praesentis scripti patrocinio communimus, auctoritate tibi praesentium injungentes ut sententiam facias monitione praemissa per censuram ecclesiasticam inviolabiliter observari.
 
 
-[216] {#pl.216.216}
+[216] {#pl.216.216.2}
 Edita ab Ant. August. in Addendis ad tertiam Collect. decretal. Cap. 1 De major. et obed. in tertia Collect. et in Gestis Innoc. III. Vide supra lib. I, epist. 401, et lib. II, epist. 294. Lib. I, epist. 401. Lib. II, epist. 209, et in Gestis Innocentii III. Lib. II, epist. 277, et tom. VI Ital. sac., pag. 406. Cap. Nullus, dist. 61. Cap. 4 De elect. in tertia Collect. Dist. 56. Concil. Later. sub Alex. III, cap. 3. Lib. I, epist. 523. Lib. I, epist. 264. Lib. I, epist. 552. Cap. Episcopus, dist. 67. Vide lib. I, epist. 447. Lib. I, epist. 117. Cap. Quoniam, dist. 100. Lib. I, epist. 50. Lib. II, epist. 77. Lib. II, epist. 212. Lib. II, epist. 60. Lib. II, epist. 5. Lib. II, epist. 135. Cap. Cum ad quorumd., De excess praelat. Lib. I, epist. 568. Vide lib. V De concordia sac. et imper., cap. 51, § 4 et seq. Lib. I, epist. 516. Lib. II, epist. 242. Cap. Tua. 1, De judic., in tertia Collect. Lib. II, epist. 227. Lib. II, epist. 70. Lib. I, epist. 312. 16, q. I, cap. Quoniam. 12, q. 2, cap. 52. Concil. Lateran. sub Alex. III, cap. 41. Lib. I, epist. 450. Lib. II, epist. 141. Lib. II, epist. 142. Lib. II, epist. 2. Lib. II, epist. 235 Lib. I, epist. 349. Cap. Quam gravit., De falsariis, in tertia Collect. Cap. Ad falsariorum, De falsar., in tertia Collect. Lib. I, epist. 83. Lib. I, epist. 279. Lib. I, epist. 62. Lib. I, epist. 58. Lib. I, epist. 290.--Cap. ex ore., De his quae fit a maj. par. capituli. Lib. I, epist. 317, 318.--Cap. Cum tempore, De arbitris. Lib. I, epist. 84. Lib. II, epist. 282. Lib. II, epist. 91. Leg. Floreiae. Nam causa abbatis de Ferentillo exstat lib. I, epist. 377. Lib. I, epist. 33.--Cap. Significante, De pignorib. Cap. Sicut nostris, De Constitutionib. in tertia Collect. Lib. II, epist. 28. Lib. I, epist. 415. Vide lib. II, epist. 204. Lib. I, epist. 143. Lib. II, epist. 265. Lib. II, epist. 63. Lib. I, ep. 276. Lib. II, ep. 260. Cap. Dilectus, De Simonia. Lib. II, epist. 260. Lib. I, epist. 513. Lib. I, epist. 362. Lib. I. ep. 543.--Cap. Quod ad, De sent. et re jud. Lib. I, epist. 351. Cap. Saepe, De appell. Lib. I, epist. 389. Lib. I, epist. 399. Cap. Tuas dudum, De usuris. Cap. Per miserabil., De usuris. Lib. I, epist. 37. Lib. II, epist. 283. Cap. Cum super, De cav. pass. Cap. 2, De confess. Lib. I, epist. 377. Cap. 5, De dolo et contum. Lib. I, epist. 376. Lib. II, epist. 48. Cap. 13, De sent. et re judic. Vide Gesta abbatum S. Germani Altissiodor., c. 13. Lib. II, epist. 166. Cap. 27, De sent. excomm. Lib. I, epist. 554. Vide Baluzii notas ad concil. Narbon., an. 1090. Lib. I, epist. 381. Cap. 31, De sent. excom. Lib. II, epist. 66. Dist. 83, c. Error. Vide lib. II, ep. 27. Lib. II, epist. 61. Cap. 32, De sent. exc. Cap. 13, De temp. ordin. Lib. I, epist. 381. Cap. 13, De homic. Cap. 36 eod. Cap. 14 eod. Cap. 7, De imm. eccl. Lib. V Capitular., c. 155, et Addit. III, c. 30. Concil. Aurelian. I, c. 3. Cap. 5, De statu monach. Lib. I, epist. 517. Lib. I, epist. 36. Lib. I, epist. 455. Cap. 13 De regul. Lib. II, epist. 232. Cap. 8, De voto et vo. red. Cap. 7, De fide instrum. Lib. I, epist. 29. Lib. I, epist. 48. Cap. Tuas, De spon. duo. Cap. 6, De eo qui cognov. Cap. Super eo, De consang. Lib. I, epist. 333. Cap. 5, De conv. conjug. Lib. I, epist. 325. Lib. II, epist. 261. Lib. II, epist. 50. Cap. Si infidelis, 28, q. 2 Cap, Deus qui De divor. et cap. 6, De vit. et hon. Cap. 8, De divor. Cap. 15. Qui filii sint legit. Lib. I., epist. 322.

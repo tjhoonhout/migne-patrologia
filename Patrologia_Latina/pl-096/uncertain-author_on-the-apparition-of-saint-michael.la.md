@@ -1,17 +1,17 @@
 ---
-id: pl.096.946
-sigla: pl.96.on-the-apparition-of-saint-michael
+id: pl.096.946.la
+work: pl.096.946
 title: "On the Apparition of Saint Michael"
-work: "On the Apparition of Saint Michael"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 96"
+authority-type: father
+edition: "PL 96"
 columns: "96"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/946.xml)"
 status: current
-anchors: "sigla.reference — {#pl.96.colN}"
+anchors: "migne-column — {#pl.96.colN}"
 ---
 
 # On the Apparition of Saint Michael
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.96.colN}"
 **Author**: Uncertain author  
 **Series**: PL 96  
 **Columns**: 96  
-
 [96] {#pl.96.96}
 De apparitione S. Michaelis
 INCIPIT DE APPARITIONE S. MICHAELIS.
@@ -85,5 +84,5 @@ CAPUT VII. De miraculis in eodem loco patratis.
 Apud beati vero basilicam archangeli, ipso opitulante virtutes efficiuntur innumerae: illuminantur namque ibidem caeci, gressum recipiunt claudi, merentur auditum surdi, fugantur ex obsessis corporibus spiritus immundi, Domino Deo nostro praebente auxilium per ministerium angelorum. Autbertus autem praesul venerabilis quia memoratum locum sub honore sanctissimi dedicaverat archangeli Michaelis: alias vero quae nunc videntur in undenarium crevisse numerum, crescente devotione et amore, fidelium exstruxit manus, ubi divina praestantur beneficia, adjuvante Domino nostro Jesu Christo.
 
 
-[96] {#pl.96.96}
+[96] {#pl.96.96.2}
 Mons Garganus sexto milliari distat a Siponto novo seu Manfredonia, Apuliae urbe maritima, Gelasio I summo pontifice sancti Michaelis archangeli apparitione et cultu consecratus. Montem ad duas Tumbas appellant Odo abbas Glannafoliensis in epistola ad Adelmodum, et alii quidam, ob duas videlicet montis crepidines, de quibus infra. Hic mirari subit audaciam pseudo-chronologi sub nomine et larva Lucii Dextri, qui haec omnia ad Hispaniam detorquet, ad annum Christi 526. Codex Chesnianus habet: ab Oceano (ut aestimatur) octo millibus distantibus, etc. Nempe una in honorem sancti Stephani protomartyris, alia in honorem sancti Symphoriani, quae amplius non exstant. Non Camaraci, ut putavit Baronius, cognominis Autberti longe ante Camaracensis episcopi vocabulo deceptus. Hic certe locus erat agendi de impressione illa, qua Michael Autberti cunctabundi caput ad penetrationem usque percussisse dicitur. Nimirum Bainus cum duodecim filiis. Et tamen vulgi traditio fert, infantem unum impulsu pedis id praestitisse. Nunc locum occupant sexdecim canonici saeculares, quos Garganicos vocant. Nunc locus a lumine feminae restituto vocatur Beauvoir, qui olim Asteriacus. Nihil hic de ritu dedicationis ab ipso Christo Servatore, (ut ferunt) celebrato; imo Autbertus ipse locum dedicasse dicitur infra cap. 7. Odo abbas Glannafoliensis in epistola ad Agelmodum Cenomannicum episcopum de inventione vitae sancti Mauri, meminit « cujusdam clerici qui Petrus vocabatur, qui Romam ex pago Abrincatino de loco sancti Michaelis qui ad duas vocatur Tumbas per rexerat. » Hactenus codex noster.

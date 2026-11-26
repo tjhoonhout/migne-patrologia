@@ -1,17 +1,17 @@
 ---
-id: pl.083.796
-sigla: pl.83.ancient-archbishops-of-toledo
+id: pl.083.796.la
+work: pl.083.796
 title: "Ancient Archbishops of Toledo"
-work: "Ancient Archbishops of Toledo"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 83"
+authority-type: father
+edition: "PL 83"
 columns: "83–1108A"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/796.xml)"
 status: current
-anchors: "sigla.reference — {#pl.83.colN}"
+anchors: "migne-column — {#pl.83.colN}"
 ---
 
 # Ancient Archbishops of Toledo
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.83.colN}"
 **Author**: Uncertain author  
 **Series**: PL 83  
 **Columns**: 83–1108A  
-
 [83] {#pl.83.83}
 Archiepiscopi Toletani veteres
 APPENDIX II. 178 ARCHIEPISCOPI TOLETANI VETERES. Ex Editione Grialii, et tom. III Patrum Toletanorum.

@@ -1,17 +1,17 @@
 ---
-id: pl.087.309
-sigla: pl.87.charters
+id: pl.087.309.la
+work: pl.087.309
 title: "Charters"
-work: "Charters"
 creator: "Amandus of Utrecht"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 87"
+authority-type: father
+edition: "PL 87"
 columns: "87"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/309.xml)"
 status: current
-anchors: "sigla.reference — {#pl.87.colN}"
+anchors: "migne-column — {#pl.87.colN}"
 ---
 
 # Charters
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.87.colN}"
 **Author**: Amandus of Utrecht  
 **Series**: PL 87  
 **Columns**: 87  
-
 [87] {#pl.87.87}
 Chartae
 S. AMANDI CHARTAE.Ex Brequigny, Diplomata, Chartae, Leges.
@@ -43,5 +42,5 @@ II. Codicillus sancti Amandi, de sepultura sui corporis 7 ( ann. 675).
 In nomine Domini Jesu Christi, ego Amandus miserrimus et peccator. Credimus ubique divinam nos pietatem regere et clementer salvare velle, quia et ingressum nostrum in mundum et exitum de mundo ante saecula ipse praenoscit. Proinde omnibus non habetur incognitum qualiter nos, longe lateque per universas provincias seu gentes, propter amorem Christi seu verbum Dei annuntiare, vel baptismum tradere, discursum habuimus; et nos de multis periculis pietas Dei eripuit, et usque tempore ipso perducere dignatus est. Sed dum jam corpore fesso et multis laboribus fatigato, jam in summa senectute pene corpore praemortuo exitum de hoc mundo in proximo habere speramus, et quia nos Deus in istum locellum qui vocatur Elnonis perducere dignatus est, quem super largitate regia proprio labore visi fuimus construxisse; si nos ibi Deus de hoc mundo decreverit emigrare, peto, et coram Christo Jesu Filio Dei, conjurare praesumo ut nulli episcoporum vel abbatum, seu saecularium virorum, aut quibuslibet potestatibus hoc contrarium sit, ut corpusculum meum in ipso monasterio quod superius diximus 8 Elnone, inter illos fratres requiescat, ubi jam nos ad ipsos fratres et corpore et anima commendavimus; et si itinere, aut ubiubi finis noster provenerit, ad ipsum locum quem superius memoravimus corpusculum nostrum licentiam habeant fratres vel abba de ipso monasterio Elnone ibidem revocare. Si quis vero contradicere, aut de ipso monasterio corpus meum per fortia abstrahere, aut temerario spiritu contradicere voluerit, imprimitus sanctae Trinitatis incurrat offensam, et ab omnibus Ecclesiis catholicis excommunicatus appareat, et a societate sanctorum extraneus efficiatur, et damnationem quam Dathan et Abiron sustinuerunt, quos infernus vivos absorbuit ipse sustineat, et sit anathema maranatha, quod est perditio, in adventu Domini nostri Jesu Christi; et nec sic nostram voluntatem mutare valeat, sed haec deliberatio nostra in perpetuo firma et inviolata permaneat; et, ut certius credatis, manu propria subscripsi et omnibus hominibus Deum timentibus ut subscribant supplicamus et rogamus. Quam epistolam fratri nostro Baudemundo presbytero fieri rogavimus. Facta epistola in monasterio Elnone, anno secundo regni domini nostri Thodorici gloriosi regis, sub die decima quinta Kalendas Maii. Ego Amandus peccator hanc epistolam a me factam consensi et subscripsi. Ego in Christi nomine Reolus, ac si peccator subscripsi. Ego in Christi nomine Mummolenus episcopus subscripsi. Ego in Christi nomine Vindicianus ac si peccator episcopus, hanc epistolam, rogante domno Amando, consensi et subscripsi. Ego Bertinus abba subscripsi. Ego Aldebertus abba subscripsi. Ego Johannes, rogatus a domno Amando, consentiens hanc epistolam subscripsi. Ego Baudemundus peccator, jubente domno meo Amando, hanc epistolam deliberationis suae scripsi et subscripsi.
 
 
-[87] {#pl.87.87}
+[87] {#pl.87.87.2}
 Edimus ex apographo in chartophylacio nostro reposito, exscripto anno 1773 a domno Queinsert congregationis Sancti Mauri, ex chartulario XIII saeculi, in archivo Elnonensis monasterii. Jam Cointius, Annal. t. IV, pag. 863, et Mabillonius, Act. SS. ord. S. Ben. saec. II, pag. 1044, chartam hanc vulgaverant, ex eodem, ut videtur, chartulario depromptam. Italico charactere scripta expungit Cointius, quasi textui inserta, cum regulam sancti Benedicti non impositam fuisse ascetis Barisiacensibus ab Amando contendat In Cinciniaco, id est, in territorio loci de Ciceri, qui parum a Barisiaco distat. Male in editis uno verbo Jucinciniaco. Annus V regni Childerici II concordat cum anno Christi 664 aut 665. Vox autem Childerici deest in editis a Cointio et Mabillonio. Voces Ego Willo presbyter subscripsi desunt in editis. Voces Gislehardus subscripsi, pariter in editis omissae. Variae lectiones, si quae aliae, nullius momenti visae sunt. Editus in sancti Amandi Vita, apud Boll. ad diem 6 Februarii, a Philippo Harvengio, abbate Bonaespei, scripta saeculo XII; a Mabillonio recusus in Actis SS. ordinis sancti Benedicti, saeculo II, pag. 703, ex codice Inonensi, in quo belle depictae erant imagines subscribentium, quas aeri incidendas curavit idem Mabillonius, in Annalibus, tom. I, pag. 628. Iterum Amandi codicillum typis mandaverunt Cointius, Ann. tom. III, pag. 742, Miraeus quoque, Oper. dipl. tom. I, pag. 8, et Fast. Belgic. ad diem 6 Febr. Editionem Mabillonii sequimur. Foppenus, in notis ad opera Miraei diplomatica, ubi supra, hoc instrumentum referendum censet ad annum Christi 661; et, ut id cum nomine regis tunc regnantis conciliet, conjicit legendum annum 2 Chlotarii, pro anno 2 Theodorici. Sed nomen Theodorici servandum esse arguit Cointius, ann. ubi supra, ex subscriptionibus episcoporum, abbatum, et ipsius Baudemundi scriptoris, quas omnes expendit. Mensis autem Aprilis anni 2 regni Theodorici III incidit in annum Christi 675. Votum assecutus est Amandus; sepultus enim fuit in monasterio Elnonensi, teste Baudemundo, qui et codicillum exaraverat, et Vitam sancti Amandi litteris commendavit. Obiit Amandus anno aetatis nonagesimo, aerae Christianae 679.

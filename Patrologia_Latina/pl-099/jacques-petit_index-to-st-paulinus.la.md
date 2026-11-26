@@ -1,17 +1,17 @@
 ---
-id: pl.099.7445
-sigla: pl.99.index-to-st-paulinus
+id: pl.099.7445.la
+work: pl.099.7445
 title: "Index to St. Paulinus"
-work: "Index to St. Paulinus"
 creator: "Jacques Petit"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 99"
+authority-type: father
+edition: "PL 99"
 columns: "99"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7445.xml)"
 status: current
-anchors: "sigla.reference — {#pl.99.colN}"
+anchors: "migne-column — {#pl.99.colN}"
 ---
 
 # Index to St. Paulinus
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.99.colN}"
 **Author**: Jacques Petit  
 **Series**: PL 99  
 **Columns**: 99  
-
 [99] {#pl.99.99}
 Index in S. Paulinum
 INDEX IN SANCTUM PAULINUM. INDEX RERUM ET VERBORUM Quae tum in textu sancti Paulini, tum in notis continentur. (A col. hujus voluminis 10 usque ad 684.) Numeri Arabici respondent numeris crassioribus textui insertis; Romani, tenuioribus in Prolegomenis inter uncos positis.
@@ -100,5 +99,5 @@ X
 Z Zacharias papa ad consecrationem capellae sancti Petri Lubniae, XIX.--Zacharias papa transtulit in Graecum Dialogos sancti Gregorii Magni, 230. Locus ejus de Spiritu Westremirus episcopus Toletanus, 225. Wicthpertus episcopus Augustanus, 205. Xerophagia jejunia quid importent, 1. sancto a Graecis uti fuit corruptus, ibid. Male habitus a Basnagio, 231. Zambri adulteri imitatores haeretici, 69. Zancto, seu Anto cum fratribus fundat monasteria Sexti et Salti, 255. Zani (Nicolaus), 278. Zanoni (Antonius), VII. Zebedaei filiis non esse Christi dare regnum quomodo intelligi debeat, 156. Zenus (Apostolus) laudatur, IV. Zizania est cogitatio mala, 41.
 
 
-[99] {#pl.99.99}
+[99] {#pl.99.99.2}
 In this index, Arabic numbers refer to column numbers printed in the text in bold type.

@@ -1,25 +1,24 @@
 ---
-id: pl.028.6905
-sigla: pl.28.dedication-letter
+id: pl.028.6905.la
+work: pl.028.6905
 title: "Dedication Letter"
-work: "Dedication Letter"
 creator: "The Maurist Editors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 28"
-columns: "28–0031"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 28"
+columns: "28–31"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6905.xml)"
 status: current
-anchors: "sigla.reference — {#pl.28.colN}"
+anchors: "migne-column — {#pl.28.colN}"
 ---
 
 # Dedication Letter
 
 **Author**: The Maurist Editors  
 **Series**: PL 28  
-**Columns**: 28–0031  
-
+**Columns**: 28–31  
 [28] {#pl.28.28}
 Epistola dedicatoria
 S. P. INNOCENTIO XII P. M.
@@ -27,14 +26,14 @@ Hieronymus Christi vestem in Romana urbe suscipiens, cathedrae Petri inviolata c
 Neque vero erit, sanctissime Pater, quod affatus tuos etiam minimi paveamus, cum nobis audientiam facturum sit immortale illud ingenium cum suo sacrarum interpretationum amplissimo munere, quod nos venerabundi nomini tuo consecramus. Quid enim piissimo Christianorum Patri acceptum magis gratumve fuerit, quam restituta in omnes Ecclesiae utilitates Divina Hieronymi Bibliotheca, coelestium scilicet mandatorum thesaurus, unde proferuntur nova et vetera, quibus sese, ac concreditum sibi gregem alere queat pastor bonus et dispensator fidelis? Quidni jucunda nunc fuerint Innocentio sacra Scripturarum volumina, quae castae erant deliciae sancti Pontificis Damasi, cujus insignia haec sunt verba ad ipsum Hieronymum scripta? Neque vero ullam puto digniorem disputationis nostrae confabulationem, quam si de Scripturis sermocinemur inter nos, id est, ut ego interrogem, tu respondeas. Qua vita nihil puto in hac luce jucundius: quo animae pabulo omnia mella superantur. Quam dulcia, inquit propheta, gutturi meo eloquia tua? super mel ori meo (Epist. 124) .
 
 
-[0029] {#pl.28.0029}
+[29] {#pl.28.29}
 Multa quidem praeclare facta tua, Pater sanctissime, dum apud duces, reges, imperatoresque internuntii olim officio fungereris, divinis te legibus addictum, ac sanctorum Patrum documentis probe affectum demonstrabant: nunc autem summae potestatis particeps, Christique vicarius effectus, tot ac tanta pietatis praebes argumenta, ut omnes Christianae plebes sibi gratulentur, quod in te habeant scribam doctum in regno coelorum, cujus voluntas sit in lege Domini diu noctuque meditanda. Nam unde tibi vox illa toto jam orbe percelebris, Domus Romani Pontificis, domus est egenorum? Et iterum ad ipsos pauperes oculis captos, Non libertatem vobis eripio, sed dux viae, ac vester oculus esse volo. Unde, inquam, Sanctitati tuae hujusmodi voces, quae dulcissime sonant in auribus Ecclesiae virginis, nisi ex adytis et oraculo divinarum Scripturarum, e quo sermonem istud eloqui didiceras: Oculus fui caeco, et pes claudo, pater eram pauperum (Job. XXIX) . Quod enim ab inclyto illo inter Orientales quondum principe sciebat actitatum religioso humanitatis affectu, id ipsum Sanctitas tua orbi jam universo conspicua imitandum sibi proposuit, plurimorum largitione munerum membra Christi confovens; vagosque inducens in domos Pontificias.
 Nec uno tantum humanitatis ac misericordiae beneficio Ecclesiam Dei sublevasse contentus, Papa venerabilis, omnes etiam divites aere percusso praemonere voluisti, ne sperarent in incerto divitiarum, aliena concupiscentes, propria non erogantes, suisque in propriam perniciem abutentes; dicis enim: Pecunia ista non sit nobiscum in perditione. Quid plura? Ut exsultaret e Christiana republica simulacrorum servitus avaritia, et cupiditas radix omnium malorum, decreto singulari statuit Apostolica tua sollicitudo, ne deinceps venalia forent Judicum tribunalia, sed gratis tribuerentur probis hominibus, qui juxta praeceptum Legislatoris Prophetae constituti, judicent populum justo judicio, nec in alteram partem declinent munera accipientes, quae excaecant oculos sapientum, et mutant verba justorum (Deut. XVI) . Maxima utique hoc modo praestas largitatis ac munificentiae munera: summoque in Pontifice digniora vix desiderari possunt facinora, nisi forte in Innocentio XII, qui quodam futurorum bonorum vaticinio, numeri duodenarii sortitus est nomen, ut in eo virtutis Apostolicae quasi plenitudinem sperare nobis liceret. Ecquis vivit illo hodie moderatius, qui, Ecclesiae proventibus e nobilissima Pignatelli familia prorsus abdicatis, debitum parentibus amoris affectum in pauperes totum ex decreto transferre curavit? Persuasum nempe ipsi fuerat ab Hieronymo, gloriam episcopi in eo maxime collocatam, si pauperum inopiae providerit, nec propriis studuerit divitiis (Epist. 2) .
 Ergo in te, beatissime Pater, factis aequalibus expressa dignoscuntur quaecumque egregius Doctor, divino potius quam rhetorico afflatus spiritu, de abnegandis pro Christo Nepotibus vel Nepotianis, nec saeculi lucris in Dei militia quaerendis, familiarissimos suos litteris monere contendit (Epist. 1, 2) . Nam Hieronymo cum Innocentio quam bene conveniat, hinc epistolae illinc decreta testantur. Solum pietatis genus esse volunt, per calcatum patrem ad vexillum crucis evolare; et in exstincto Parentum affectu crudeles dici gloriantur. Tantam rerum verborumque consonantiam mirabuntur alii in maximo Doctore, et in summo Pontifice: apud nos quidem justam habet venerationem quidquid excellit; sed admirationem non habuit antiqua ac explorata sanctorum Virorum consensio. Innocentio XII fidem scimus praedicatam familiariter ab Hieronymo, dum ejus praecessorem hoc nomine primum Demetriadi Virgini sequendum ita proponit: Illud te pio caritatis affectu praemonendam puto, ut sancti Innocentii, qui apostolicae cathedrae, et supradicti viri successor, et filius est, teneas fidem: nec peregrinam, quamvis tibi prudens, callidaque videaris, doctrinam recipias (Epist. 8) . Nec mirum quod Innocentii praedicata sit fides ab eo qui filius ejus declaratur in concilio Milevitano, ubi nova et nimium perniciosa haeresis, peregrina illa Pelagii doctrina aeternum damnata erat. Verumtamen multo plures, inquit synodus Milevitana epist. ad Innocentium papam, qui ejus sensus diligentius indagare potuerunt, adversus eum pro Christi gratia et Catholicae fidei veritate confligunt; sed praecipue sanctus filius tuus, frater et compresbyter noster Hieronymus.
 Plura congeri potuissent, sanctissime Pater, ut ex fide sua, tuorum praedecessorum laude, ac Romanae sedis veneratione perpetua acceptissimus apud te Hieronymus haberetur. At quid in iis recensendis diutius immoremur, cum audito solo Doctoris sancti nomine exsultantem te praesentes conspiciant? Oblatam enim Operum Hieronymi nostro labore adornatam novam editionem tam benigne tamque grate suscepisti; ut cum restituto a nobis Hieronymo, Damasum in tua Sanctitate redivivum invenisse multum gaudeamus. Accipe igitur pretiosissimum antiquitatis sacrae monumentum, Eusebii Hieronymi Divinam Bibliothecam antehac ineditam; et quasi florente adhuc aetate de Gallia Romam redeuntem doctissimum virum hilari vultu amplectere. Multam secum defert interpretationum Scripturae sacrae supellectilem, quae temporum injuria nobis omnino periisse credebantur. Nec sine nutu divino factum est, quod ad nostram aetatem usque ista e tenebris non prodierint in lucem. Congruum quippe fuerat ut sub tanto pontifice, solita maximi Scripturarum interpretis Hieronymi ministeria repeterentur (Dist. 15, cap. Sancta Romana Ecclesia) . Lubens docebit in Israel praeceptum et judicium, si te adjutorem ac patronum habere meruerit, Pontificiae vocis tuae oraculo probatus confirmatusque. Nec exsurgentes hujus temporis quosdam Rufini gregales morabitur supra laudatus Innocentii filius, si te sanctissimum suum Patrem audierit cum Gelasio et concilio Romano proclamantem: Illa sentimus, quae Beatum Hieronymum sentire cognoscimus; et non solum de Rufino, sed etiam de universis, quos vir saepius memoratus, zelo Dei et fidei religione reprehendit.
 
 
-[0031] {#pl.28.0031}
+[31] {#pl.28.31}
 Post multam operam nostram, quam in res obscuras atque difficiles contulimus, tuum est, Pater beatissime, Hieronymo evangelizanti multam in Ecclesia virtutem tribuere (Epist. 58) . Ita in solio cum duodecim judicaturus sedeas: ita municipatum coeli cum Paulo consequaris. Felicem prorsus ac providum laborem nostrum litterarium reputabimus, si profectus noster, et tua gloria fuerit: cumque nos omnes, quos pro officio sacerdotii filiorum loco Sanctitas tua diligit, Apostolica etiam benedictione sua prosequetur.
 Sanctitati Tuae
 Offerebant humillimi Monachi Benedictini Congregationis Sancti Mauri.

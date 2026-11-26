@@ -1,17 +1,17 @@
 ---
-id: pg.020.304
-sigla: pg.20.title-page
+id: pg.020.304.grc
+work: pg.020.304
 title: "Title Page"
-work: "Title Page"
 creator: "Eusebius of Caesarea"
 language: grc
 original-language: yes
-authority-type: patristic
-volume: "PG 20"
+authority-type: father
+edition: "PG 20"
 columns: "5"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Graeca (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pg/304.xml)"
 status: current
-anchors: "sigla.reference — {#pg.20.colN}"
+anchors: "migne-column — {#pg.20.colN}"
 ---
 
 # Title Page
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pg.20.colN}"
 **Author**: Eusebius of Caesarea  
 **Series**: PG 20  
 **Columns**: 5  
-
 [5] {#pg.20.5}
 
 ### ΕΥΣΕΒΙΟΥ ΤΟΥ ΠΑΜΦΙΛΟΥ, ΕΠΙΣΚΟΠΟΥ ΤΗΣ ΕΝ ΠΑΛΑΙΣΤΙΝΗ ΚΑΙΣΑΡΕΙΑΣ, ΤΑ ΕΥΡΙΣΚΟΜΕΝΑ ΠΑΝΤΑ.

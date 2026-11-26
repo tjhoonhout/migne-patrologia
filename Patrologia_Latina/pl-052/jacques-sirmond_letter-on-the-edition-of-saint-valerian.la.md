@@ -1,17 +1,17 @@
 ---
-id: pl.052.8360
-sigla: pl.52.letter-on-the-edition-of-saint-valerian
+id: pl.052.8360.la
+work: pl.052.8360
 title: "Letter on the Edition of Saint Valerian"
-work: "Letter on the Edition of Saint Valerian"
 creator: "Jacques Sirmond"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 52"
+authority-type: father
+edition: "PL 52"
 columns: "52"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/8360.xml)"
 status: current
-anchors: "sigla.reference — {#pl.52.colN}"
+anchors: "migne-column — {#pl.52.colN}"
 ---
 
 # Letter on the Edition of Saint Valerian
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.52.colN}"
 **Author**: Jacques Sirmond  
 **Series**: PL 52  
 **Columns**: 52  
-
 [52] {#pl.52.52}
 Epistola de editione S. Valeriani
 J. SIRMONDI EPISTOLA AD FRANCISCUM CARDINALEM BARBERINUM. DE HAC S. VALERIANI EDITIONE.
@@ -36,9 +35,9 @@ II. Alterum ad doctrinae istius criminationem spectat, quam volunt in nonnullis 
 De Valeriano rursus, ut de Sancti nomine ac titulo sit controversia, negari non potest stetisse illum semper, dum vixit, in pace et communione Ecclesiae catholicae. Cujus rei fidem facit epistola 52 S. Leonis papae ad ipsum et alios episcopos Galliae scripta, et horumce altera ad S. Leonem. Concilium item Reiense, cui adfuit, et cum caeteris subscripsit. Tum etiam quod ejus quocumque honorifica fit mentio in epistola evocatoria 2 synodi Arelatensis III, in qua transactum est de concordia inter Faustum abbatem insulae Lirinensis et vicinos tres episcopos, quorum unus fuit Valerianus.
 
 
-[0683] {#pl.52.0683}
+[683] {#pl.52.683}
 Homiliae praeterea istae ab annis XX, cum excusae Parisiis primum fuere, recusae postea in Germania fuerunt, et Lugduni non semel, lectaeque ab omnibus sine offensione et cum fructu, ac piam revera et religiosam doctrinam continent, utilemque imprimis ad stabiliendam invocationem sanctorum, et cultum sacrarum reliquiarum. Adeo ut non defuerit vir magni nominis, qui diceret scriberetque, quando in Germaniam allatae sunt, divina factum providentia videntia videri, ut hoc potissimum tempore ad confutandos haereticos repertae sint. Neque hactenus apud nos auditum est quempiam praeter Denuntiatorem exstitisse, qui earum lectionem non probaret.
 
 
-[52] {#pl.52.52}
+[52] {#pl.52.52.2}
 Haec epistola, et quod instar dissertatiunculae subnexum est, ex autographo SIRMONDI desumpta sunt. Tom. I Concil. Galliae, p. 120.

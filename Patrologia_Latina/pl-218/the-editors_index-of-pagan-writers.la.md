@@ -1,17 +1,17 @@
 ---
-id: pl.218.4191
-sigla: pl.218.index-of-pagan-writers
+id: pl.218.4191.la
+work: pl.218.4191
 title: "Index of pagan writers"
-work: "Index of pagan writers"
 creator: "The Editors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 218"
+authority-type: father
+edition: "PL 218"
 columns: "218–1288"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4191.xml)"
 status: current
-anchors: "sigla.reference — {#pl.218.colN}"
+anchors: "migne-column — {#pl.218.colN}"
 ---
 
 # Index of pagan writers
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.218.colN}"
 **Author**: The Editors  
 **Series**: PL 218  
 **Columns**: 218–1288  
-
 [218] {#pl.218.218}
 Index scriptorum ethnicorum
 XXVIII. INDEX ALPHABETICUS SCRIPTORUM ETHNICORUM A QUIBUS PATRES ARGUMENTA MUTUATI SUNT, ET QUORUM VIRTUTES LAUDARE, VITIA ET ERRORES DEBELLARE CONATI SUNT. Alphabetice hic ordinavimus ethnicos auctores quibus subnectimus et nomina et varios locos Patrum qui ab istis dicta quaedam usurparunt, numero romano tomum, arabico columnam indicantes.

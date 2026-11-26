@@ -1,17 +1,17 @@
 ---
-id: pl.058.5081
-sigla: pl.58.excerpt
+id: pl.058.5081.la
+work: pl.058.5081
 title: "Excerpt"
-work: "Excerpt"
 creator: "Alard Gazaeus"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 58"
+authority-type: father
+edition: "PL 58"
 columns: "58"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5081.xml)"
 status: current
-anchors: "sigla.reference — {#pl.58.colN}"
+anchors: "migne-column — {#pl.58.colN}"
 ---
 
 # Excerpt
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.58.colN}"
 **Author**: Alard Gazaeus  
 **Series**: PL 58  
 **Columns**: 58  
-
 [58] {#pl.58.58}
 Excerptum
 EXCERPTUM EX VINDICIIS ALARDI GAZAEI PRO CASSIANO.

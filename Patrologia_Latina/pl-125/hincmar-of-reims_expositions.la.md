@@ -1,17 +1,17 @@
 ---
-id: pl.125.5806
-sigla: pl.125.expositions
+id: pl.125.5806.la
+work: pl.125.5806
 title: "Expositions"
-work: "Expositions"
 creator: "Hincmar of Reims"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 125"
+authority-type: father
+edition: "PL 125"
 columns: "125"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5806.xml)"
 status: current
-anchors: "sigla.reference — {#pl.125.colN}"
+anchors: "migne-column — {#pl.125.colN}"
 ---
 
 # Expositions
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.125.colN}"
 **Author**: Hincmar of Reims  
 **Series**: PL 125  
 **Columns**: 125  
-
 [125] {#pl.125.125}
 Expositiones
 XII. EXPOSITIONES HINCMARI RHEMENSIS AD CAROLUM REGEM Pro Ecclesiae libertatum defensione. (Ex Actis prov. eccl. Rhem.)
@@ -360,5 +359,5 @@ Et sanctus Stephanus papa et martyr: « Quidquid in sacratis, loquitur, Deo rebu
 Et Carthaginense concilium sub Grato episcopo, judicavit ut « Si quis statuta supergressus corruperit, vel pro nihilo habenda putaverit, si laicus est, communione, si clericus est, honore privetur 24 . » Quia, ut sanctus papa Hilarius decernens dicit: « Non minus in sanctarum traditionum delinquitur sanctiones, quam in injuriam Domini prosilitur. » Unde necesse est ut quae juste et rationabiliter vovistis et promisistis Domino conservetis, jubente Dei Spiritu per prophetam: Vovete, et vota vestra reddite Domino Deo vestro (Psal. LXXV) . »
 
 
-[125] {#pl.125.125}
+[125] {#pl.125.125.2}
 Conc. Afric., can. 13. Conc. Antioch. an. 341, can. 24 et 25. Conc. Gangrens., an. 325, can. 7 et 8. Conc. Chalcedon., can. 25. Conc. Tolet., an. 400, can. 11. Conc. Afric., can. 15. Ibid. can. 104. Vid. conc. Rhem. an. 630, can. 18. Conc. Afric., can. 19 Ibid., can. 15. Ibid., can. 104. Conc. Afric., can. 30. Conc. Carthag., an. 397, can. 10 Conc. Chalcedon., can. 9. Conc. Afric., can. 122. Spatam, épée. Conc. ap. Confluent., an. 860. Conc. Afric., can. 15. Ibid., can. 19. Conc. Afric., can. 30. Ibid., can. 120. Conc. Antioch., can. 24 et 25. Conc. Gangrens., can. 7 et 8. Conc. Chalcedon., can. 25. Conc. Carthag., an. 348, can. 14.

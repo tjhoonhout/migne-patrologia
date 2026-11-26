@@ -1,17 +1,17 @@
 ---
-id: pl.109.7321
-sigla: pl.109.commentary-on-the-same-book
+id: pl.109.7321.la
+work: pl.109.7321
 title: "Commentary on the same book"
-work: "Commentary on the same book"
 creator: "Jacques Pamelius"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 109"
+authority-type: father
+edition: "PL 109"
 columns: "109"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7321.xml)"
 status: current
-anchors: "sigla.reference — {#pl.109.colN}"
+anchors: "migne-column — {#pl.109.colN}"
 ---
 
 # Commentary on the same book
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.109.colN}"
 **Author**: Jacques Pamelius  
 **Series**: PL 109  
 **Columns**: 109  
-
 [109] {#pl.109.109}
 Commentarium in eumdem librum
 APPENDIX AD RABANI MAURI EXPOSITIONEM IN LIBRUM JUDITH. JACOBI PAMELII COMMENTARIUM IN EUMDEM LIBRUM.
@@ -27,105 +26,105 @@ APPENDIX AD RABANI MAURI EXPOSITIONEM IN LIBRUM JUDITH. JACOBI PAMELII COMMENTAR
 ### PRAEFATIO.
 
 
-[0593] {#pl.109.0593}
+[593] {#pl.109.593}
 PRAEFATIO.
 Calamitoso hoc saeculo nostro quo quisque pro libito quidvis aut reprobat aut approbat, pervicaciores quidam et multa alia quae pro sacra Scriptura Ecclesia retinet, et hunc librum a canone sacrae Scripturae removent, argumento moti quod inter canonicas eum Scripturas Hebraei non recipiant, confirmantes id D. Hieronymi in lib. Reg. Praefatione, ubi libris ab Hebraeis receptis in canonem prius enumeratis concludit. Quidquid ergo extra Job est, inter apocrypha ponendum est, et igitur Sapientia quae vulgo Salomonis inscribitur, et Jesu filii Syrach, liber Judith, Tobias, non sunt in canone. Verum ut paucis ad haec responsum demus, non statim est consequens, si apud Hebraeos in auctoritate non sint, non esse recipiendos apud Christianam Ecclesiam, quae divinitus edocta, totum Novum Testamentum (quod Judaei rejiciunt) cum quibusdam libris ante Evangelia editis in canonica auctoritate tenet et praedicat. Sunt quidem eloquia Dei ab Hebraeis translata et devoluta ad Christi Ecclesiam, et manent veteris instrumenti Scripturae, Judaeis et Christianis communes et in diem usque hodiernum; Judaei vero jam Christum, finem omnium prophetarum abnegantes, veram earumdem Scripturarum intelligentiam perdiderunt, et volumina quae palam Christum sonant multa in suarum Scripturarum canonem non recipiunt, recepta postmodum ab Ecclesia Christiana; de quibus quod sint verissima et divino Spiritu edita, jam olim Ecclesiis innotuit, inter quae merito et hic liber, quem prae manibus habemus, connumerandus est. Hieronymus vero in dicto prologo: « Diligenter attendenti manifestius est, quam ut probatione egeat, canonem enumerare secundum Hebraeorum sententiam, tribuens ordines et nomina librorum secundum eorum consuetudinem, summam ejus infra citandi melior erit opportunitas. » Jam quod a principio sive Ecclesiae primitivae et inter canonicas sit habita haec Scriptura, et tanquam talis citata a Patribus declarandum est. Inprimis itaque qui circa annum 196 claruit Origenes, etsi in Scripturarum canone, quem enumerat in comm. Psal. I, citante Eusebio lib. VI Ecclesiast. Histor., c. 8, non meminerit hujus Scripturae, ut pote canonem non Ecclesiae sed Hebraeorum referens (ut ex addita particula: Sic Hebraei tradunt, manifestum est), idem tamen, uti reliquis Scripturis ab iis a canone resecatis, sic et hanc citat historiam hujusmodi sacram homilia ultima super libros Judicum: plura fortasse loca diligens in eo lector inveniet. Chrysostomus etiam ex variis et magnis locis hom. 10 jejunii commendationem ex hac vel maxime sumit historia. Similiter Ambrosius cum officio lib. III, c. 3, Epistol. lib. X, epist. 83, de Virginibus lib. II et de Inst. virgin. c. 2, tum latissime in lib. de Viduis, historiam hanc tanquam canonicam prosequitur, etiam expositione eam dignatus pro non exigua sui parte. Augustinus autem etsi lib. XVIII de Civ. Dei, cap. 26, dicat librum Judicum a Judaeis in canonem non recipi, idem tamen, serm. 229 et 230, latissime hanc historiam ad populum prosequitur, et idem sensisse se, quod de Machabaeorum libris ejusdem lib., c. 36 (quod etsi Judaeorum non recipiat Ecclesia, Christianorum tamen in canonem eos recipiat) apertissime subjudicat lib. II de Doctrina Christiana, dum canonem Scripturarum recitans ejusdem facit ordinis hanc et alias Scripturas, de quibus nobis est controversia cum libris Job, Esther et Esdrae. Alius est ordo, inquiens, in quo sunt historiae tanquam ex diverso ordine, quae neque superioribus libris, neque inter se convertuntur, sicut est Job, Tobias, Esther, Judicum, Machabaeorum duo, et Esdrae duo. Augustini habes sententiam, jam quae Hieronymi fuerit paucis discutiamus. Inprimis itaque Nicaenam dicit synodum librum hunc inter sacras Scripturas computasse in prologo super hunc librum. Deinde quod et ipse eum talem habuerit, manifestum est ex variis locis, ubi hanc historiam uti alias sacras in confirmationem dictorum suorum affert. Quanquam enim quibusdam restrictionem addat locis, ut in epistola ad Furiam, si cui tamen placeat hunc librum recipere, et super Aggaei c. 1: si quis tamen vult librum accipere mulieris (quem locum nota, an ne forte velit a muliere, ipsa nempe Judith esse conscriptum); aliis tamen locis et potissimum in epistola ad Silvinam de viduitate nulla restrictione utitur, sed pari citat modo hanc historiam quo Esther et locum Evangelii de Anna filia Phanuelis. Sed objicies fortasse, quod in dicto prologo promittit Hieronymus, et similiter Symbolum illud, quod Cypriano a quibusdam, ab aliis Rufino inscribitur, auctoritatem hujus ad roboranda illa quam in contentionem veniunt minus idoneam judicari; verum nihil id obstat, quia et ibi ex sententia non sua se loqui significat, cum praemittit apud Hebraeos, et utitur verbo, judicatur. Potest et illud responderi, ne forte urgeatur, quod dictum symbolum dicit. Haec omnia Patres in Ecclesia legi voluerunt, non tamen ad auctoritatam ex his fidei corroborandam. Quod ejusmodi libri tametsi non sint idonei ad confirmandam fidem contra Judaeos, qui illos extra canonem locant; in Christianorum tamen Ecclesiis habeantur tanquam libri divino Spiritu editi. Quod et ex conciliis confirmari potest tum ex Nicaeno illo a Hieronymo citato, quod tanquam quatuor Evangelia venerari se tradit Gregorius, tum ex concilio Carthaginensi III, cui ipse Augustinus interfuit, ubi canone 4 definientes qui libri in Ecclesia legi et cantari debeant Augustinus etiam hunc inter alios recenset. Patres, eodem fere ordine quo supra citato loco, ita suppleverunt quod in concilio Laodiceno can. ultim. omissum erat. Eumdem servat ordinem et Innocentius I in epistola decretali ad Exuperium, c. 7, et Gelasius in concilio Rom. in exordio, et postea secuta concilium Constantiense et Tridentinum. Unum itaque jam pateat, ex hoc libro, ut et ex reliquis Scripturae libris, egregios tractatores etiam proximos apostolicis successoribus accepisse testimonia, tanquam divina, consequens est praeter tres illos ordines, quos ex sententia Hebraeorum recenset Hieronymus Prolog. super lib. Reg., etiam quartum apud nos esse ordinem librorum Veteris Testamenti, quos etsi Hebraei inter apocrypha numerent, Christiana tamen Ecclesia inter divinos libros honorat et praedicat.
 
 
-[0595A] {#pl.109.0595a}
+[595A] {#pl.109.595a}
 Porro jam tractandum occurrit, quo tempore, quove sub rege contigerit, et quo auctore conscripta sit haec historia. Hic vero tanta est scriptorum varietas, ut vix duos comperias, qui sibi constent; nos aliquot sententiis recitatis, quae maxime probabilis videatur, quanto poterimus brevissime Deo favente demonstrabimus. Primo itaque se duae offerunt, prorsus, ut videtur, rejiciendae. Alteram perperam ex Aug. colligit, qui indicem in omnia ejus opera contexuit, quod nempe sub Cyro contigerit, quod quam vero sit absimile, ut pote quod is Judaeis ad extremum usque vitae spiritum, quam maxime faverit, cuivis notius est, quam ut probatione egeat. Altera est ea, quam sequitur Eusebius in Chronicis, et ejus sequaces Aug. lib. XVIII de Civ. Dei, c. 26 (nam ea potius inde potest colligi quam jam dicta), et Beda de Temporibus, quam etiam Zieglerus recentiorum quidam falso Philoni attribuit: hallucinatur ex eo, ut opinor, quod regem sub quo contigisse contendit Assuerum, priscum Artaxerxem Cyro successisse dicit, quem ipse Cambysem existimat, cum revera, ut postea latius ostendetur, Darium Histaspem intelligat. Ea est quod sub dicto Cambyse contigerit: verum obstat, in primis imperii ejus tempus brevius quod 12 ann., cum omnium historicorum suffragio non octo plenis annis regnasse constet, nec satisfacit id quod dicunt quidam ab iis enumerari tantum tempus, quo post patris obitum imperaverit, prius vero 6 annis regnasse, Cyro in bellum Scythicum profecto; nam id quidem verissimum esse ex Metasthene constat; verum tradunt saeculares historiae, si Sabellico et Carioni fides adhibenda sit, brevissimo eum tempore patri supervixisse, ut pote non duorum annorum spatio, cum etiam Graeci tantum 7 ann., menses 5, imperio ejus attribuant: obstat et illud quam maxime, quod cap. 4 hujus historiae Eliachim et Joachim summi pontificis (synonyma enim sunt Syris et Aegyptiis secundum Philonem haec nomina) fiat mentio, quem certum pontificatum obtinuisse longo post Cambysem tempore, cum Jesus filius Josedech, sub quo filii Israel ex captivitate reducti sunt 36 annis primum et postea 20, pontificatum gesserit, cui demum successit in pontificatu Joachim hic ejus filius: sunt et alia plura obstantia quae brevitatis causa omittimus.
 
 
-[0595D] {#pl.109.0595d}
+[595D] {#pl.109.595d}
 Sunt et aliae duae quas non prorsus ausim reprobare, cum quibusdam fundamentis nitantur satis solidis, approbare tamen omni ex parte nequaquam possum. Prior est Ziegleri supradicti et recentiorum quorumdam qui contigisse putant, non post, ut plerique, sed ante captam Hierosolymam, sub Josia nempe rege nondum adulto ut pote, quod legamus IV Reg. XXII, regnare eum coepisse anno aetatis octavo. Quare durante ejus pueritia curam provinciae confirmandae commissam summo sacerdoti, primum Helciae, Eliachim deinde ejus filio cujus fit mentio IV Reg. XVIII, et Isaiae XXII, si non summo pontifici, sed tantum secundi ordinis sacerdoti; ob singularem tamen auctoritatem electo a collegio sacerdotum ob compertam pietatem quam custodissent ipse et pater inviolatam sub regibus impiis, Manasse et Amon; regem autem hunc qui regnavit in Ninive, Nabuchodonosorem intelligunt, Priscum dictum primum ejus nominis, tertium tamen Chaldaeorum regem, sed octavum Babyloniorum, patrem magni Nabuchodonosoris, qui vastavit Hierosolymam, de quo habetur IV Reg. XXIV, quod Jechoniam cum uxore et liberis sponte deditum in Assyriam traduxerit, et Sedeciam regem constituerit. Arphaxat autem contra quem bellum gesserit fuisse putant, aut Phraartem Medorum regem, quem apud Medos regnasse dicunt 12 ann. Nabuchodonosor, aut Dejocum patrem ejus, qui, ut auctor est Herodotus, longe majori adhuc quam hic describitur magnificentia, Ecbatanam condidit; quanquam priori magis opinioni de Phraarte faveant, eo quod Dejocus, ille circa annum Nabuchodonosoris 12 sit mortuus. Et plausibilior caeteris videretur haec sententia, nisi essent quaedam in ipso progressu libri quae obstant vel maxime; nam cum teste Eusebio in Chronicis Assyriis sibi repugnantibus rex Medorum Cyaxares, qui Phraoti successit, pater Astyagis Niniven sive, ut ipse vocat, Ninum civitatem funditus deleverit, idque Josiae tempore contigisse testetur Hieronymus ex Herodoto in Prologo super comment. Jonae prophetae, quidni conjectare liceat, Phraote Medorum rege a Nabuchodonosore superato, filium ejus Cyaxarem sive ut vocat eum Metasthenes Astybarum una cum filio suo Axanda, quem nos Astyagem vocamus imperantem (quod nota eo quod Hieronymus ab Astyage subversam dicat) ultionem sumpsisse de Nabuchodonosore, belloque illi illato, ut ille regiam Medorum Ecbatana sic ipse Assyriorum regiam ad id usque temporis Niniven, expugnaverit; plausibilis cuique videtur haec sententia; utrum, obstat in primis quod Joachim sive Eliachim (nam varietatem illam nominum non urgeo) cujus hic fit mentio, summus pontifex appelletur cap. 15, qualem non fuisse illum Eliachim ex Josepho manifestum est, qui vin lib. Antiq. cap. 10, seriem pontificum enumerans Helciae non Eliachim, sed Sareiam filium ejus substituit, nisi forte eo quod contrariae sententiae favere videatur tum cap. XXII Isaiae, tum Hieron. in Comment. et illius et 36 cap. Sareiam eumdem esse existimemus variis appellatum nominibus. Deinde obstat et illud quod cap. ult. vixisse tradatur Judith in domo viri sui annos 115; in omni autem spatio vitae ejus non fuisse qui perturbaret Israel et post mortem ejus multis annis. Jam vero ex sacra constat historia annis non pluribus quam 42 aut circiter post regem Josiae vastatam Hierosolymam. Postremo quid ad praecedentia, fortasse quis evasionem excogitare possit, quid ad hoc respondeant omnino non video quod dicit Achior ad Holofernem cap. V. Nuper autem reversi ad Dominum Deum suum ex dispersione qua dispersi fuerant, adunati sunt, quod praemisisset; et plurimi eorum captivi ducti sunt in terram non suam, ex quo plane convinci videtur, post reditum ex captivitate haec contigisse. Quod, ut opinor, advertens Severus Sulpitius Historiae suae sacrae lib. II ad alteram sententiam propendet, et proinde traditum dicens post captivitatem contigisse, rejecta Eusebii de Cambyse sententia ob non correspondentes annos ejus imperii, modeste praefatus, si in historia opinari liceat, sub Ocho rege, qui post Artaxerxem secundus fuit, sub quo Esther claruit, haec gesta putat: idque vel ex hoc, quod idem Ochus natura immitis humanique sanguinis et bellorum sitientissimus fuerit, si gentilibus historiis fides sit adhibenda; nam praeterquam quod magnam exercuit tyrannidem, proprios etiam fratres interemit; Aegyptum etiam quae ante multos annos desciverat ad Persarum monarchiam, iterum adierit; quo tempore etiam sacra eorum, et Apim in Deum receptum (quale quid et de Cambyse traditum, movisse videtur Eusebius et alii) irrisisse traditur, quod postea Bagues spado ejus natione Aegyptius indignatus morte regis ultus est. Meminit autem Baguae cujusdam haec Historia, cum ab eo ad cubile Holofernis deducta legitur Judith XII, et iterum cap. XIII et XIV. Unde non immerito in argumentum suae opinionis adductum se dicit, ut regem Nabuchodonosorem Ochum fuisse existimaret, annis etiam correspondentibus, ut pote qui plusquam annis 23 imperavit. Quam sententiam etiam id confirmare videtur, quod Orosio teste lib. III suae Histor., cap. 7, multos Judaeorum in transmigrationem egerit, atque in Hyrcania ad Caspium mare habitare praeceperit, quos etiam suo tempore ibi fuisse tradit opinione constanti, quandoque inde erupturos esse. Quid autem huic sententiae obstet aliud non video, nisi quod praeterquam quod contra communem omnium sententiam historiam hanc, historiam Esther putent posteri, etiam quis fuerit summus ille pontifex Joachim, sive Eliachim (nam Septuaginta etiam priori loco legunt Joachim) non videam: cum ex Philone constet Joachim pontificem Jesu filium non vixisse nisi ad annum usque 12 magni Artaxerxis, sub Ocho vero duobus mediis pontificibus obtinuisse pontificatum 23 annis Joachim, ad finem usque vitae ipsius Ochi, nisi forte eidem nomen utrumque adaptari dicamus fine nominis tantum variato, verum etiamsi id quod minus tamen probabile est, sequeremur, quem Arphaxat hunc faciamus non video, sed studiosis id historiarum indagandum penitius relinquens, ad eam, quae omnibus tutissima videtur Philonis (si tamen liber suum auctorem non mentiatur) properandum puto.
 
 
-[0597B] {#pl.109.0597b}
+[597B] {#pl.109.597b}
 Philo itaque in Breviario de temporibus, contigisse tradit, sub Assuero Prisco Artaxerxe, qui Cyro successit, quem non Cambysem esse, ut Zieglerus existimavit, sed Darium Histaspem, vel ex eo est manifestum, quod successisse illi dicit filium ejus Darium Artaxerxem Longimannum, jam illum Darii hujus non Cambysis filium fuisse cuivis notum est, quod vero Methastenem secutus in enumerandis his regibus nec Cambysis meminerit, nec Xerxis, hinc factum videtur, tum quod ille, ut supra dictum est, minimo temporis intervallo post patris regnarit obitum, tum quod iste statim a principio regni in Graeciam se conferens regnum Orientis Artaxerxi administrandum reliquit, et quia non praesens mansit Xerxes in Oriente, hinc apud Hebraeos ignotus fuisse videtur; sicque optime concordari poterit catalogus horum regum, qui apud Graecos est historicos, cum eo qui apud Metasthenem. Addit Philo, qui cum bellum hic pararet contra Arphaxat (sic eum enim appellat factionis Tamaritinae fautorem, qui Assyrios ad defectionem compulerat, Medosque, et Persas, missum ad eum Jesum pontificem intercessum pro Hebraeis, eo quod contra eos, duces Syriae ad regem scripserant, relicto in pontificatu ann. 12 Assueri, filio suo Joachim, qui et Eliachim, quem tamen non auditum ab eo, quod bello esset occupatus. Joachim itaque pontificatum administrante, historiam hanc contigisse dicit, unde et anno sequenti, audita Holofernis caede, vetuisse edicto publico ut in lib. Esdrae habemus, templum erigi. Et haec est ejus sententia. Jam argumenta quibus moventur alii ut ante captivitatem contigisse putent hanc historiam, paucis respondendum est. Et primum ad ea quae ex ipsa historia fundamentum habere videntur.
 
 
-[0597D] {#pl.109.0597d}
+[597D] {#pl.109.597d}
 Quorum primum est, quod cap. IV de timore filiorum Israel jam consternatorum dicitur, tremor et horror invasit sensus eorum, ne hoc faceret Hierusalem et templo Domini, quod caeteris civitatibus et templis fecerat; constat enim tempore hujus Darii Histaspis, tantum jacta fundamenta templi, unde metus esse non debuerit, aiunt, ne templum profanaretur, quod necdum esset, multo vero minus, ne civitas, nam et illa necdum coepta erat aedificari. Verum ad illud facile erit respondere, si diligentius attendamus, quid in Graeco textu, quem Septuaginta interpretibus plerique attribuunt, quasi explicationis gratia id sit additum. Quia recenter ascenderant de captivitate et nuper omnis populus ex Judaea congregatus, et vasa, et altare, et domus a profanatione sanctificata erant, ex quo liquido intelligitur quod per templum altare jam erectum accipiatur, in quo jam holocausta offerebant divina et nocturna, attestante id I Esdrae III; collocaverunt autem altare Dei super bases suas, et obtulerunt super illud holocaustum Domino mane et vespere, etc., et per Hierusalem jacta jam fundamenta, cum iis, in quibus degebant habitaculis, unde in Graeco quasi explicationis causa et domus eorum legitur, ut jam dictum est.
 
 
-[0598A] {#pl.109.0598a}
+[598A] {#pl.109.598a}
 Minoris porro momenti est quod secundo afferunt loco ex sexto capite desumptum quod, cum paulo ante e captivitate reversi essent filii Israel, ita ut recens adhuc esset eorum memoria, non potuerit ignorare ea omnia Holofernes, quae tamen serio exquirit a principibus Moabitis et Ammonitis; possunt enim ea verba accipi tanquam ex admiratione et furore nimio dicta, quasi diceret: Quis, qualisve est hic populus qui ausit resistere, aut quibus quaeso animantur auxiliis? qui sensus certe non alienus est. Deinde possit fortasse et aliud effugium reperiri, dicendo ducem Holofernem, non Assyrium, aut Persam, sed ex ulterioribus mundi regionibus oriundum fuisse, qui ob egregia facinora ad tantam evectus sit dignitatem, et proinde haec illi fuisse incognita. Postremo si clavum clavo, ut in proverbio est, pellere licet, ad id ab eis velim responderi, primum quod mox in sequentibus ab Achior dictum supra citavimus: Nuper autem reversi ad Dominum Deum suum ex dispersione, etc., quibus correspondet et lectio Septuaginta, qui praeterea praemittunt his verbis, et civitates eorum devastatae, et templum desolatum. Jam vero quod de Ninive deleta, et Medorum monarchia, jam a Persis occupata, afferunt, ejusdem est firmitatis. Cum enim, si Hieronymo loco supra citato credendum est, deleta sit Ninive sub Josia inter quem et hunc Darium, centum anni elapsi sunt, quid inopinari liceat, tam Niniven reaedificatam, in qua deficientibus, a se et ex Philone mox dixi, Assyriis, Medis, et Persis regnaverit, quam Ecbatanam; nam ex interpretatione Septuaginta saepius citata, clarum est non tantum ab hoc Nabuchodonosore, nam commune id nomen regibus Assyriis fuit, ut Persis, Darii, et Artaxerxis; superatum ipsum Arphaxat, sed et ipsam civitatem Ecbatanam expugnatam, cum cap. I sic legant inter multa alia, quae habent amplius, quam nostra communis versio: Et pervenit usque Ecbatana, et obtinuit turres, et destruxit plateas ejus, et ornatum ejus dedit in opprobrium. Quam tamen sub successore hujus Dario Longimano (nam sub eo templum consummatum sentit Philo) iterum reaedificatam fuisse constat ex I libr. Esdrae c. VI, ubi inventum dicitur in Ecbatanis id volumen, in quo decretum Cyri descriptum fuit, de Israelitis e captivitate emittendis, unum id et Josephus testatur libr. XVIII, apud Ecbatana Danielem turrim magnificentissimam instruxisse, in qua usque ad sua tempora Persarum reges condi soleant. Quod afferunt autem neque Niniven, neque Medos circa haec tempora reges habuisse, nullius momenti est, neque enim si penitius textum introspiciamus, Nabuchodonosor rex Ninive dicitur, sed in ea regnasse forte sola residua, ut pote etiam Babylone expulsus, si Herodoto, Justino et aliis historicis credendum est, quam tamen postea Zopyri cujusdam recuperavit opera. Similiter pro eo, quod noster legit textus Arphaxat Medorum rex, LXX sensum melius exprimunt, dum sic vertunt, Arphaxat, qui regnavit Medis in Ecbatanis, tanquam dicerent, regnum occupavit, sicut autem suam confirmat sententiam Severus Sulpitius, eo quod Baguae cujusdam in hoc libro fiat mentio, pari sane modo, et haec confirmari potest, cum praefecti cujusdam hujus Darii eodem nuncupati nomine aperte mentionem faciat Sabellicus, per quem necem Oliganis cujusdam suae vitae insidiantis procuraverit. Et de his hactenus, nunc quis auctor hujus sit libri paucis subjiciamus.
 
 
-[0599A] {#pl.109.0599a}
+[599A] {#pl.109.599a}
 Sicut autem in praecedentibus, sic et hic Philonis videtur amplectenda opinio, qui Joachim summum pontificem, cujus in hoc libro fit mentio, et hujus et libri Esther auctorem facit, ut pote qui pontificatum summum administrarit, primum in legationem misso patre, quo tempore haec contigit historia annis 8, quo tempore et hanc historiam conscripserit, et anniversariam liberationis memoriam quotannis agendam instituerit; postea vero patre interim intermedio post reditum, jam secundo annis 48 a 20 Longimani anno ad 12 usque magni Artaxerxis, Assueri, sub quo Esther claruit. Videretur interim fortasse cuipiam ex Comm. Hieron. super cap. I Aggaei, ab ipsa Judith conscriptum, cum dicat: « Si quis tamen librum vult recipere mulieris: » verum ejusmodi conjecturis saepe fallimur.
 
 ### JACOBI PAMELII IN LIBRUM JUDITH COMMENTARIUM.
 
 
-[0600A] {#pl.109.0600a}
+[600A] {#pl.109.600a}
 JACOBI PAMELII IN LIBRUM JUDITH COMMENTARIUM.
 
 ### CAPUT PRIMUM. Nabuchodonosor, victo Arphaxat, qui regnum Medorum adeoque suum omne vi occuparat, cunctis regnis nititur imperare.
 
 
-[0599] {#pl.109.0599}
+[599] {#pl.109.599}
 CAPUT PRIMUM. Nabuchodonosor, victo Arphaxat, qui regnum Medorum adeoque suum omne vi occuparat, cunctis regnis nititur imperare.
 « Arphaxat itaque rex Medorum subjugaverat multas gentes imperio suo. » Secundum ea quae in praefatione latius diximus, Arphaxat iste, sive Artaxat (ut eum vocat Philo), factionis fuit Thamariticae fautor, ejus nempe qua per Thamarim reginam Scytharum, Cyrus devictus et expugnatus est; qua elati victoria Schytae, etiam imperii ejus invasores exstiterunt; fuitque inter primos eorum jam dictus Artaxat, qui, teste Philone, Assyrios, Medos et Persas ad defectionem compulit, quin quod hac factione, etiam Babylone exutus sit Darius Histaspis, qui hic dicitur Nabuchodonosor, testibus Herodoto et Justino historiographis. Atque, id est, quod hic dicitur Arphaxat rex Medorum, sive (ut clarius habet textus Graecus) qui regnavit Medis in Ecbatanis, subjugaverat imperio suo, et ad defectionem compulerat gentes multas. Rex enim Medorum non alia ratione dicitur quam quod regnum occuparat.
 
 
-[0599C] {#pl.109.0599c}
+[599C] {#pl.109.599c}
 « Et ipse aedificavit civitatem potentissimam, quam appellavit Ecbatanis. » Ecbatanis sive Ecbatana, ut I Esdrae VI, metropolis est majoris Mediae, ubi reges eo quod frigida sit, aestivare solent, condita juxta Herodotum, lib. I, a Dejoco Medorum regi cui Phraotes successit avus Astyagis, quem Cyrus regno expulit; vel si Volaterrano, lib. XII, credendum, a Seleuco; atque hinc non recte vertit noster interpres aedificavit, sed potius vertendum erat, amplificavit aut simile quidpiam; consentit enim etiam textus Graecus, ut infra citabimus.
 « Ex lapidibus quadratis et sectis fecit muros ejus in altitudine cubitorum septuaginta, et in latitudine cubitorum triginta. Turres vero ejus posuit in altitudine cubitorum centum, per quadrum vero earum, latus utrumque vicenorum pedum spatio tendebatur, posuitque portas ejus in altitudine turrium. » Latius describit magnificentiam aedificii dictae civitatis, tam quoad pulchritudinem quam quoad fortitudinem, idque clare satis, nihil itaque hic immorandum est; id tantum notandum, quod nonnihil discrepet textus Graecus, qui sic habet: Et aedificavit in Ecbatanis, (nota quod prius monuimus, quod indicet non recens ab Arphaxat aedificatam hanc civitatem, sed tantum munitam et ampliatam:) circumcirca muros ex lapidibus sectis in latitudinem cubitorum trium in longitudinem cubitorum sex, et fecit altitudinem muri cubitorum septuaginta, et latitudinem ipsius cubitorum quinquaginta, et turres ejus statuit super portis ejus cubitorum centum, et fecit portas ejus, portas sublatas ad altitudinem cubitorum septuaginta, et latitudo ipsarum cubiti quadraginta. Et gloriabatur quasi potens in potentia exercitus sui, et in gloria quadrigarum suarum. Nec hic aliud est quidpiam, quam modus ille veteribus usurpatus, e turribus et quadrigis pugnandi, ut videre est in lib. Josue, Judicum et Regum.
 
 
-[0600B] {#pl.109.0600b}
+[600B] {#pl.109.600b}
 « Anno igitur duodecimo regni sui Nabuchodonosor rex Assyriorum. » Nabuchodonosor commune nomen est regum omnium. Assyriorum, secundum Philonem, quemadmodum Aegyptiorum Pharao, et imperatorum Romanorum Caesar et Augustus. Quis autem hic intelligendus sit, latius in praefatione disputavimus, et eam tanquam verisimillimam amplexi sumus sententiam, quae est apud Philonem in Breviario de temporibus ut nempe intelligatur Darius Histaspis, quem ipse Assuerum, Priscum Artaxerxem vocat, qui Cambysi et Xerxi successit.
 « Qui regnavit in Ninive civitate magna. » Ninive civitas fuit Assyriorum, quam aedificavit Assur, ut est Genes. X, quae ab aliis Ninus, ab Eusebio, Nisibis appellatur. Magna autem appellatur, fere ubicunque ejus fit mentio, unde illud Jonae I: Vado in Niniven civitatem magnam. Magnitudo porro ejus ibidem describitur. Et Ninive erat civitas magna itinere trium dierum. Regnasse autem videtur dictus Nabuchodonosor in Ninive, eo quod tum toto fere imperio, tum etiam Babylone regia sua exutus fuerit a dicta factione Thamaritica, vel supra ex Justino et Herodoto adduximus.
 
 
-[0600C] {#pl.109.0600c}
+[600C] {#pl.109.600c}
 « Pugnavit contra Arphaxat, et obtinuit eum in campo magno, qui appellatur Ragau. » Multum hic a textu nostro variat textus Graecus, ut pote qui hic tantum praeparationem ponat ad bellum, postea vero in fine capitis victoriam talem prosequatur, atque hic inprimis sic legitur, fecit, ac si dicat praeparavit bellum contra Arphaxat in campo magno; hic est campus in terminis Ragau, est itaque secundum nostrum textum locus conflictus, secundum Graecum vero locus in quo suas collegit copias.
 « Circa Euphratem et Tigrim, et Jadasan in campo Erioch regis Elicorum. » Explicare videtur circa quae loca fuerit iste campus, quodque fuerit campus, aut ditio regis Elicorum, in quo conflictus factus sit. Quia tamen secundum cosmographos longius ab invicem sunt dissiti hi fluvii, quorum hic fit mentio, Euphrates, Tigris, et Jadasa, sive Histaspis, ut legit textus Graecus, quam ut ad omnes eos pertingat iste campus Ragau, aut regis Elicorum, multo explicatior hic esse videtur Graeci exemplaris lectio. Et occurrerunt ad eum omnes habitantes montana, et omnes habitantes Euphratem, et Tigrim et Histaspem, et campum Erioch regis Elicorum, et convenerunt gentes multae valde in praelium filiorum Gelod. Nominibus itaque locorum gentes denotatae, sicut enim scribunt cosmographi, a flumine Indo, qui est ab Oriente usque Tigrim, qui ab occasu, hae regiones sunt, Aracusia, Parthia, Assyria, Persia, et Media montuosae et asperae, quae a septentrione habent Caucasum montem. A meridie mare Rubrum, et sinum Persicum, in medio sui flumina praecipua Histaspem et Ardivum. In his sunt gentes viginti duae, quali tamen nomine dicitur Parthia, saepe et Media vocatur a Tyri usque ad Euphraten. Significat itaque hic convenisse ad eum in praelium, omnes illi subditas gentes.
 
 
-[0601A] {#pl.109.0601a}
+[601A] {#pl.109.601a}
 « Tunc exaltatum est regnum Nabuchodonosor, et cor ejus elevatum est. Et misit ad omnes, qui habitabant in Cilicia et Damasco, et Libano, et ad gentes, quae sunt in Carmelo, et Cedar, et inhabitantes Galilaeam in campo magno Esdrelon, et ad omnes qui erant in Samaria et trans flumen Jordanem, usque Hierusalem, et omnem terram Jesse, quosque perveniatur ad montes Aethiopiae. Ad hos omnes misit nuntios Nabuchodonosor rex Assyriorum. » Varias gentes enumerat, ad quas misit Nabuchodonosor secundum nostram versionem, ut se illi subjicerent; secundum textum Graecum, ut auxilio sibi essent in expugnando Arphaxat. Notiores autem sunt hae regiones, quam ut explicatione sit opus, nisi quod terrae Jesse, sive Gesen (ut legitur Graece) nomine, Aegyptus veniat accipienda, a parte regionis ejus, quam quondam Jacob patriarcha inhabitavit cum suis, Gessen appellata Genes. XLVI, quan Hieron. in Hebrai. Institut. Thebaidem fuisse existimat. Samariam autem inhabitantes illi accipiendi sunt, qui adhuc residui erant ex captivitate decem tribuum, in quibusdam civitatibus Samariae; id est, regni decem tribuum, sic enim frequenter in sacra Scriptura accipitur, has iterum gentes paulo aliter in hunc modum textus Graecus recenset. « Et misit ad omnes habitantes Persiam, et ad omnes habitantes usque occidentem, et habitantes Ciliciam et Damascum, et Libanum, et Antilibanum, et omnes habitantes contra faciem maritimae regionis, et eos qui in gentibus Carmeli et Galaad, et superiorem Galilaeam, et campum magnum Esdrelon, et omnes qui in Samaria, et civitates ejus, et trans Jordanem atque Hierusalem, et Bethsame, et Chellus et Cades, et flumen Aegypti et Taphne, et Ramesse, et omnem terram Gesen, quousque perveniatur ad terga Tanais, et Memphis, et omnes habitantes Aegyptum quousque perveniatur ad terminos Aethiophiae. »
 
 
-[0601C] {#pl.109.0601c}
+[601C] {#pl.109.601c}
 « Qui omnes uno animo contradixerunt, et remiserunt eos vacuos, ac sine honore abjecerunt. » Nolentes nempe ei subjici, si nostrum textum inspiciamus: Graecus vero sic habet: « Et vili penderunt omnes verbum Nabuchodonosor, et non convenerunt illi in bellum, etc. » Notandus est autem hic locus adversus eos, qui Cambysen hic intelligunt. (Quod non sub nomine Cambyse contigerit haec historia Nabuchodonosor.) Constat enim ex II libr. Herodoti, eum omnes dictas regiones paratas accepisse praeter unam Aegyptum, quam postea armis pervasit, et suo adjecit imperio.
 « Tunc indignatus Nabuchodonosor rex ad omnem terram illam juravit per thronum et regnum suum, quod defenderet se de omnibus regionibus his. » Hoc est, quod vindictam de eis sumeret, conformiter enim ex Graeco, vertitur: « Et juravit per thronum et regnum suum, ulturum se omnes terminos Ciliciae, Damasci, et Syriae, et interempturum gladio omnes habitantes in terra Moab et filios Ammon, et omnem Judaeam, et omnes qui in Aegypto, donec perveniatur ad terminos duplicis maris. » Additur autem ibi, quod noster textus non habet: « Et aciem instruxit in potentia sua contra Arphaxat regem in anno septimodecimo, et confortatus est in bello suo, et omnes currus sui, et dominatus est civitatibus ejus, et pervenit usque ad Ecbatana, et obtinuit turres, et destruxit plateas ejus, et ornatum ejus dedit in opprobrium, et cepit Arphaxat in montibus Ragau, et jaculatus est eum in jaculis suis et disperdidit eum, et reversus est postea in Niniven, ipse et omnis confoederatus illi, multitudo virorum bellatorum magna valde, et erat ibi torpens et convivia faciens ipse et exercitus ejus per dies centum viginti.
 
 ### CAPUT II. Holophernes a Nabuchodonosore mittitur omnia regna et populos rebelles vastaturus.
 
 
-[0601D] {#pl.109.0601d}
+[601D] {#pl.109.601d}
 CAPUT II. Holophernes a Nabuchodonosore mittitur omnia regna et populos rebelles vastaturus.
 « Anno tertio decimo Nabuchodonosor regis, vicesima et secunda die mensis primi, factum est verbum in domo Nabuchodonosor regis Assyriorum ut defenderet se. » Nimis libera hic est Lyrani sententia, qua dicit hunc decimum tertium annum fuisse secundum regni Cambysis annum post mortem patris. Non enim potest ex historiis colligi tempus quo regnavit vivo patre amplius sexennio, et tum ex Sabellico, cum ex Carione non amplius quam biennio patri supervixisse constat, quin quod Graeci integro ejus imperio non plures quam septem annos, menses quinque attribuant; non posset itaque hoc ullo constare pacto, cum textum Graecum quantumcunque etiam admitteremus decem annis vivo patre ipsum regnasse. Sic enim habet: « Anno decimo octavo Nabuchodonosor, etc. » Ubi iterum explicatius, quam in nostro textu, ut ulcisceretur omnem terram, legitur. Mensis autem primus apud Hebraeos Martius fuit circa finem cujus aptum est tempus praeparando bello.
 
 
-[0602B] {#pl.109.0602b}
+[602B] {#pl.109.602b}
 « Vocavitque omnes majores natu, omnesque duces et bellatores suos, et habuit cum eis mysterium consilii suit. Dixitque cogitationem suam in eo esse, ut omnem terram suo subjugaret imperio. Quod dictum, cum placuisset omnibus, vocavit Nabuchodonosor rex Holophernem principem militiae. » Clariora sunt haec quam ut expositione indigeant, tantum id notandum, quod addat exemplar Graecum, principem militiae suae, secundum existentem ab ipso.
 « Et dixit ei: Egredere adversum omne regnum Occidentis, et contra eos praecipue, qui contempserunt imperium meum. Non parcet oculus ulli regno omnemque urbem munitam subjugabis mihi. » Regnum vocat Occidentis, eo quod omnes hae regiones Occidentales erant respectu Assyriorum, qui imperio Nabuchodonosoris parebant.
 
 
-[0602C] {#pl.109.0602c}
+[602C] {#pl.109.602c}
 « Tunc Holophernes vocavit duces et magistratus virtutis Assyriorum, et dinumeravit viros in expeditione centum viginti millia peditum pugnatorum, et equites sagittarios duodecim millia. » Convenientius e Graeco vertitur: « Et dinumeravit viros electos in praelium, » et fortasse etiam hic legendum est « in expeditionem. » Major autem fuit peditum numerus, eo quod secundum Veget. de Re Militar., robur exercitus in peditatu consistat. Equites etiam sagittarios notanter dicit, eo quod equitibus usitatum erat sagittis pugnare, quomodo etiam Mauris.
 « Omnemque expeditionem suam fecit venire in multitudine innumerabilium camelorum cum his quae exercitibus sufficerent copiose, boum quoque armenta gregesque ovium, quorum non erat numerus. Frumentum ex omni Syria in transitu suo parari constituit, aurum vero et argentum de domo regis assumpsit multum nimis. » Latius describit apparatum belli tam quoad commeatum amplissimum, quam quoad thesaurum auri et argenti ad solvendum militum stipendia.
 
 
-[0602D] {#pl.109.0602d}
+[602D] {#pl.109.602d}
 « Et profectus est ipse et omnis exercitus cum quadrigis et equitibus, et sagittariis, qui cooperuerunt faciem terrae sicut locustae. » Descripto exercitus apparatu, describitur ejus ad bellum profectio. Est autem hic hyperbole ad exprimendam magnam populi multitudinem.
 « Cumque pertransisset fines Assyriorum, venit ad magnos montes Auge, qui sunt a sinistro Ciliciae, ascenditque omnia castella eorum et obtinuit omnem munitionem. » In Graeco textu paulo latius haec profectio in hunc describitur modum: Et exierunt a Ninive viam trium dierum super faciem campi, Bectileth, et castrametati sunt in Bectileth prope montem, qui est ad sinistram superioris Ciliciae, etc. Ubi nota, quod montem dicit, non montes; qui enim hic montes Auge dicuntur, Taurus mons est qui inter Assyriam et Armeniam extenditur, prorsus versus Occidentem.
 
 
-[0603A] {#pl.109.0603a}
+[603A] {#pl.109.603a}
 « Effregit autem civitatem opinatissimam Melothi. » Opinatissimam vocat famosissimam, idque propter mercium abundantiam. Invasit autem hanc tum ob munitionem loci, tum ob opportunitatem Ciliciae armis pervagandae. Opinandum est autem hanc esse, quam Mallum vocat Ptolomaeus, cujus populi dicuntur Mallothae, quorum mentio fit II Machabaeor. IV. Contingit Tharsenses, et Mallothas seditionem movere. Graecus interim textus multo aliter, sed obscurius: « Et abiit (inquit) inde in montana, et incidit Phud et Jud.
 « Praedavitque omnes filios Tharsis, et filios Ismael qui erant contra faciem deserti, et ad austrum terrae Chellon. » Tharsis in Scripturis varie accipitur. Nonnunquam pro Carthagine, ut notavit Hieronymus in interpretat. locor. Hebr. eo quod in Ezechiele, ubi nos secundum LXX legimus Carthaginem, in Hebraeo Tharsis scriptum reperiatur; nonnunquam mare Mediterraneum secundum quosdam, ut apud Jonam prophetam et Psalm. LXXI: « Omnes naves Tharsis. » Alii rursum Indiam significari putant, III Reg. X. Hic interim salvo doctiorum judicio plane existimant a Tharsis filio Javan, cujus fit mentio Genes. X. Imo de eadem mentionem fieri est verisimile tum dicto lib. Regum, tum Psalm. LXXI, tum Isaiae II, tum Ezech. X. Hinc et ejus regionis Metropolis, Theta mutato in Tau, Tarsus nomen obtinuit, quae patria fuit Pauli ut est in Actis apostol. Hoc interim notandum, quod Graece (modo menda non sit) pro Tharsis, Praeses legitur. Hoc item, quod quanquam Lyrano teste, pro Ismael quidam codices habuerint Israel, mendosos fuisse eos codices cum correspondeat etiam Graecus textus, et Agareni posteri Ismaelis fere in desertis habitare consueverint, non ita filii Israel.
 
 
-[0603C] {#pl.109.0603c}
+[603C] {#pl.109.603c}
 « Et transivit Euphratem, et venit in Mesopotamiam, et fregit omnes civitates excelsas, quae erant ibi a torrente Mambre usquequo perveniatur ad mare. » Mesopotamia majoris Asiae, Syriaeque pars regio est inter Babyloniam et Arabiam, ad laevam Tigridis fluvii, imo intra duos amnes Tigridem et Euphratem a septentrione Tauro excepta, unde et ipso vocabulo Graeco, in medio fluminum sita monstratur, Mesos medius, Potamos vero fluvius interpretatur. Quis autem sit iste torrens Mambre invenire non potui, Graece vocatur Arbonai.
 « Et occupavit terminos ejus a Cilicia usque ad fines Japhet, qui sunt ad Austrum; adduxitque omnes filios Madian et praedavit omnem locupletationem eorum, omnesque resistentes sibi occidit in ore gladii. » Per fines Japhet, quantum ex cosmographis conjectari licet, intelligit Africam. Scribit enim Berosus, Japhet filium Noe Africam tenuisse, ex quo gentiles sint orti. Deinde scribit Plinius in Prolog. lib. III Africam tertiam esse orbis partem. . . ad Austrum sitam, multum itaque huic favere videtur sententiae, quo dicitur ad Austrum; plus interim addit Graecus textus, « ad austrum et faciem Arabiae, » qui etiam pro adduxit legit circumdedit. Madian autem civitas est trans Arabiam ad meridiem Judaeae sita in deserto Saracenorum, contra orientem maris Rubri, dicta a Madian filio Abraham ex Caetura de quo Genes. XXV
 
 
-[0603D] {#pl.109.0603d}
+[603D] {#pl.109.603d}
 « Et post haec descendit in campos Damasci in diebus messis, et succendit omnia sata, omnesque arbores, et vineas fecit incidi, et cecidit timor illius super omnes inhabitantes terram. » In Graeco est, « super omnes inhabitantes regionem maritimam, qui erant in Sidone, et Tyro, et habitantes Sur et Ocina et Temnaan, et habitantes in Azoto et Ascalone; » et continuo subjungitur: « Et miserunt ad eum legatos verbis pacificis dicentes, » etc.
 
 ### CAPUT III. Holophernes etiam sese sponte dedentibus non parcit, nec urbibus, nec diis eorum.
@@ -134,16 +133,16 @@ CAPUT III. Holophernes etiam sese sponte dedentibus non parcit, nec urbibus, nec
 « Qui venientes ad Holophernem dixerunt: Desinat indignatio tua super nos. Melius est enim ut viventes serviamus Nabuchodonosor regi magno, et subditi simus tibi quam morientes cum interitu nostro, ipsi servitutis nostrae damna patiamur. Omnis civitas nostra omnisque possessio, omnes montes, et colles campi, et armenta boum gregesque ovium et caprarum, equorumque et camelorum et universae facultates nostrae, atque familiae in conspectu tuo sunt, sint omnia sub lege tua. Nos etiam et filii nostri servi tui sumus. Veni nobis pacificus dominus, et utere servitio nostro sicut placuerit tibi. » Aliud hic nihil significatur quam maximus metus omnium dictarum regionum et earum subjectio, qua se servituti magis dedere maluerunt, quam ipsi morti traderentur suis civitatibus deletis.
 
 
-[0604B] {#pl.109.0604b}
+[604B] {#pl.109.604b}
 « Tunc Holophernes descendit de montibus eum equitibus in virtute magna, et obtinuit omnem civitatem munitam, et omnem inhabitantem terram. De universis autem urbibus assumpsit sibi auxiliarios viros fortes, et electos ad bellum. » Ostenditur hic dura dominatio Holophernis, ut pote, qui etiam subjectis non parceret. Notandus est autem hic usitatus Scripturis loquendi modus, quo omnem terram accipit pro particulari aliqua terra, ac si dicat omnem terram jam dictam.
 
 
-[0604C] {#pl.109.0604c}
+[604C] {#pl.109.604c}
 « Tantusque metus provinciis illis incubuit, ut universarum urbium habitatores principes et honorati simul cum populis exirent obviam venienti, excipientes eum cum coronis et lampadibus, ducentes choros in tympanis et tibiis. Nec ista tamen facientes ferocitatem ejus pectoris mitigare potuerunt, nam et civitates eorum destruxit, et lucos eorum excidit. » Majoris explicationis gratia denuo ferocitatem Holophernis exaggerat.
 « Praeceperat enim illi Nabuchodonosor rex, ut omnes deos terrae exterminaret, videlicet ut ipse solus diceretur Deus ab his nationibus quae potuissent Holophernis potentia subjugari. » Describitur hic magna impietas et superbia hujus regis, qua se solum tanquam Deum venerari voluit, reliquis diis omnibus exstinctis.
 
 
-[0604D] {#pl.109.0604d}
+[604D] {#pl.109.604d}
 « Pertransiens autem Syriam Sobal, et omnem Apamaeam omnemque Mesopotamiam, venit ad Idumaeos in terram Gabaa, accepitque civitates eorum, et sedit ibi per triginta dies, in quibus diebus adunari praecepit universum exercitum virtutis suae. » Idumaei intra Jordanem sunt, quorum metropolis est Hierichus, extra montes regionis Arrabienae, qui prohibuerunt Holophernem ne in Judaeam intraret facile. Graecus interim textus sic legit: « Et venit contra faciem Esdraelon prope Dothaim, quae est contra terram magnam Judaeae, et castrametatus est inter Gabaa et Scytharum urbem. » Sunt autem hae duae urbes in tribus Juda finibus.
 
 ### CAPUT IV. Filii Israel se muniunt adversus Holophernem, hortantes eos ad hoc Eliachim sacerdote.
@@ -151,36 +150,36 @@ CAPUT IV. Filii Israel se muniunt adversus Holophernem, hortantes eos ad hoc Eli
 « Tunc audientes haec filii Israel, qui habitabant in terra Judae, timuerunt valde a facie ejus, tremor etiam et horror invasit sensus eorum ne hoc faceret Hierusalem et templo Domini quod fecerat caeteris civitatibus. » Postquam descripta est qualis persecutio aliarum gentium, jam ad persecutionem descendit filiorum Israel, prius tamen eorum apparatum ad bellum hoc capite recensens. Est autem iste unus ex iis locis, ex quibus probare nititur Zieglerus non post captivitatem contigisse hanc historiam, aut tempore Cambysis, aut tempore Darii Histaspis, ut nostra est sententia, sed ante; constat enim tempore hujus Darii Histaspis, tantum jacta fundamenta templi, unde metus esse non debuerit, inquit, ne templum profanaretur, quod necdum esset, multo vero minus ne civitas deleretur, quae necdum coepta erat aedificari. Verum, ut supra etiam in praefatione monuimus, templi nomine altare jam erectum intelligendum est, in quo jam teste I Esdrae III, holocausta offerebantur diurna et nocturna, et per Hierusalem jacta jam fundamenta cum iis, in quibus jam degebant habitaculis. Atque istud liquido manifestum evadit e Graeco textu, ubi tum reditus eorum a captivitate meminit, tum altaris jam recens sanctificati. Sic enim habet: Et pro Hierusalem, et pro templo Domini Dei turbati sunt, quia fuerant recenter ascendentes de captivitate et nuper omnis populus congregatus fuerat ex Judaea, et vasa et altare et domus eorum a profanatione sanctificata erant. Nihil itaque istud obstat nostrae sententiae.
 
 
-[0605B] {#pl.109.0605b}
+[605B] {#pl.109.605b}
 « Et miserunt in omnem Samariam per circuitum usque Jericho, et praeoccupaverunt omnes vertices montium. Et muris circumdederunt vicos suos, et congregaverunt frumenta in praeparationem pugnae. » Aptissima est descriptio apparatus bellici, tam quoad munitionem oppidorum quam quoad commeatum, quae duo inprimis sunt necessaria. Samaria autem hic ut etiam supra in I cap. est annotatum, sicut ibi, non pro sola civitate illa capitur, sed pro toto regno decem tribuum, intelligit itaque illos, quicunque e captivitate adhuc erant in illis finibus reliqui. Quod satis etiam indicat Graecum exemplar, quod sic habet: Et miserunt ad omnes terminos, et vicos Samariae, et Bethoron et Belmen, et Jericho, et ad Choba et Esora, et vallem Salem, et praeoccupaverunt, et caetera, uti enumerantur civitates aliquot sitae in decem tribubus. Jericho autem civitas fuit opulentissima in tribu Benjamin ab Hierosolymis centum quinquaginta, ab Jordane sexaginta distans stadiis, nobilis palmetis et balsami viridariis. Hujus pulchram descriptionem videre est apud Josephum de bello Judaico lib. V cap. 4.
 
 
-[0605C] {#pl.109.0605c}
+[605C] {#pl.109.605c}
 « Sacerdos etiam Eliachim. » Quaedam exemplaria legunt enim. Hoc etiam notandum, quod exemplar Graecum constanter legat: « Joachim sacerdos magnus, qui erat in diebus illis in Hierusalem, » idque eo magis, quod infra cap. XV hic idem Joachim appelletur. Unde et notat Philo synonyma esse Syris et Aegyptiis haec nomina: Eliachim, Elich, et Joachim; fuisse autem hunc, cujus hic fit mentio Joachim filium Jesu filii Josedech sub quo reversi sunt e captivitate filii Israel, refert enim illum Jesum missum fuisse ad Darium saepius nominatum intercessum pro Hebraeis, eo quod contra eos duces Syriae ad regem scripserant, relicto in pontificatu, anno duodecimo Assueri nostri, sive Nabuchodonosor, filio suo Joachim, qui et Eliachim; hoc itaque pontificatum summum administrante, contigisse hanc historiam. Est autem hoc loco potissimum nostrae quam sequimur sententiae fundamentum, eo quod, ut in praefatione latius declaravimus, non possint commode docere, quotquot aliam amplectuntur sententiam, quis fuerit iste Eliachim, sive Joachim sacerdos magnus, unde et ipse Lyranus, qui in praecedentibus mordicus sententiam eam est amplexus, quae de Cambyse intelligit, hoc argumento motus, frigida responsione praemissa, quod binonymus fuerit Jesus filius Jesedech, videns nondum argumento satisfactum, aut, inquit, fatendum erit tempore Cambysis non contigisse hanc historiam, sed longo postea temporis intervallo; plura quod ad hunc attinet locum, qui desiderat, ad praefationem ipsam remitto, in qua latius aliorum sententias refutavimus.
 
 
-[0606A] {#pl.109.0606a}
+[606A] {#pl.109.606a}
 « Scripsit ad universos qui erant contra Esdrelon quae est contra faciem campi magni juxta Dothaim et universos per quos transitus viae esse poterat, ut obtinerent ascensus montium, per quos via esse poterat ad Hierusalem et illic custodirent, ubi angustum iter esse poterat inter montes. Et fecerunt filii Israel secundum quod constituerat eis sacerdos Domini Eliachim. » Multis hic describit summi sacerdotis diligentiam in apparatu belli faciendo. Videtur autem ista civitas Esdrelon, cujus jam etiam aliquoties in exemplaribus Graecis facta est mentio, sita fuisse non procul a Samaria, eo quod addatur, juxta Dothaim, quem constat locum esse, ubi Joseph reperit fratres suos, pecora pascentes Genes. XXXVII, quem etiam suo tempore superfuisse testis est Hieronymus in duodecimo a Sebaste (ea quondam Samaria dicebatur) milliario contra Aquilonis plagam, cujus etiam fit mentio IV Regum VI. Graecus porro textus etiam hic nonnihil variat, et addit in hunc modum: « Scripsit iis qui habitabant Bethulia et Bethsemesthan, quae est contra Esdrelon, » et caetera.
 
 
-[0606B] {#pl.109.0606b}
+[606B] {#pl.109.606b}
 « Et clamavit omnis populus ad Dominum instantia magna, et humiliaverunt animas suas in jejuniis et orationibus, ipsi et mulieres eorum. » Postquam quantum ad vires pertinet humanas, se muniverunt, scientes plagas a Deo non immitti, nisi ob peccata, nec esse malum in civitate, quod non fecit Dominus, ad preces et jejunia confugerunt, omnibus nobis in exemplum, ut in afflictionibus constituti, id inprimis unice curemus, ut Deus peccatis nostris reconcilietur, ac sic Deo negotium omne nostrum commendemus, non dubium, quin sicut isti exaudiendi simus.
 
 
-[0606C] {#pl.109.0606c}
+[606C] {#pl.109.606c}
 « Et induerunt se sacerdotes ciliciis, et infantes prostraverunt contra faciem templi Domini, et altare Domini induerunt cilicio. » Modus iste antiquitus usurpatus est agendi poenitentiam ut videre est tum Johel I et II, tum Jonae III, tum aliis Scripturae locis quam plurimis. Videtur autem hic ad complementum deesse sententiae praepositio, se, ut legatur: « Et postraverunt se; » unde et in Graeco textu sic legitur: « Ipsi et mulieres eorum, et jumenta eorum et omnis advena, et mercenarius et servus, imposuerunt cicilia super lumbos suos, et omnis vir et mulier et pueri, ceciderunt contra faciem templi. »
 « Et clamaverunt ad Dominum Deum Israel unanimiter, ne darentur in praedam infantes eorum, et uxores eorum in divisionem, et civitates eorum in exterminium, et sancta eorum in pollutionem, et fierent in opprobrium gentibus. » Graecus textus post unanimiter, subjungit assidue, per quod docemur orationis conditionem, ut exaudiatur, vel praecipuam eam esse debere, ut assidua sit et perseverans, unde et infra hoc eodem cap. Eliachim victoriam pollicetur, si modo perseveraverint filii Israel in jejuniis et orationibus, de qua conditione ad orationem requisita pulcherrime tractat Chrysostomus supra Psalm. IV, et rursum VII, ubi praeter hanc quoque conditiones affert requisitas ad exauditionem.
 
 
-[0606D] {#pl.109.0606d}
+[606D] {#pl.109.606d}
 « Tunc Eliachim sacerdos Domini magnus circumivit omnem Israel, allocutusque est eos dicens: Scitote quoniam exaudiet Dominus preces vestras, si manentes permanseritis jejuniis et orationibus in conspectu Domini. » Rursum hic Graecum exemplar legit Joachim: deinde sermo ille, « si manentes manseritis, » Hebraismus est Scripturis usitatissimus, cujusmodi est illud « desiderio desideravi, » et multa similia, quae passim reperire est. Sensus autem est, ac si dicat: Si assidue permanseritis in jejuniis et orationibus. Atque id est, quod jam diximus exprimi conditionem ad orationem requisitam. Est autem et locus iste notandus, contra Lutheranos, qui jejunium omne abrogare conantur ut hinc sicut et aliis innumeris Scripturae locis, et utilitas, et efficacia jejunii ostendatur, deinde et illud, quod non mirum sit, si hodie a praefectis Ecclesiae jejuniorum modus instituatur, cum id etiam antiquitus usurpatum habeamus.
 
 
-[0607A] {#pl.109.0607a}
+[607A] {#pl.109.607a}
 « Memores estote Moysi servi Domini, qui Amalec confidentem in virtute sua, et in exercitu suo, et in clypeis suis et in equitibus suis non ferro pugnando sed precibus sanctis orando dejecit. Sic erunt universi hostes vestri si perseveraveritis in hoc opere quod coepistis. » Per exempla sanctorum corroborat eos. Sic et Paulus ad Hebr. II fidem commendans, patrum copiosa adducit exempla, qui per fidem vicerunt regna, operati sunt justitiam. Historiam autem, quam hic attingunt, reperire est Exodi XVII. Similiter et Joannes Chrysostomus, alibi vires orationis et efficaciam commendans: « Quis, inquit, non hostem orando devicit orationibus? Danielis visa panduntur, sopiuntur flammae, ferae hebetescunt, cadunt hostes, inimici vincuntur. Quanto igitur purior frequentiorque fuerit oratio, tanto erit celerior de hoste vindicta. »
 
 
-[0607B] {#pl.109.0607b}
+[607B] {#pl.109.607b}
 « Ad hanc igitur exhortationem ejus, deprecantes Dominum permanebant in conspectu Domini ita ut etiam hi qui offerebant Domino holocausta, praecincti ciliciis, offerrent sacrificia Domino, et erat cinis super capita eorum. Et ex toto corde suo omnes orabant Deum ut visitaret populum suum Israel. » Diligentiam eorum et assiduitatem in orationibus multis prosequitur, quae quomodo exauditae fuerint, statim infra recensebitur.
 
 ### CAPUT V. Achior monet Holophernem, ne contra Judaeos temere pugnet.
@@ -188,58 +187,58 @@ CAPUT V. Achior monet Holophernem, ne contra Judaeos temere pugnet.
 « Nuntiatumque est Holopherni principi militiae Assyriorum, quod filii Israel praepararent se ad resistendum ac montium itinera conclusissent, et furore nimio exarsit in iracundia magna. Vocavitque omnes principes Moab et duces Ammon. » Postquam descripta est persecutionis filiorum Israel specialis occasio, jam describitur et describi incipitur ipsa persecutio, et inprimis inquisitio Holophernis de statu Judaeorum ab Ammonitis et Moabitis, quibus ob vicinitatem regionis erant notissimi, variat interim hic nonnihil textus Graecus in eo inprimis quod pro ad resistendum legat ad praelium, tum rursum sic addit: « Et munivissent omnem verticem montis excelsi et posuissent in campis scandala; » et tertio post mentionem ducum Ammon, adjicit: Et omnes satrapes regionis maritimae. »
 
 
-[0607D] {#pl.109.0607d}
+[607D] {#pl.109.607d}
 « Et dixit eis: Dicite mihi quis sit populus iste, qui montana obsidet; aut quae et quales, et quantae sint civitates eorum, quae etiam sit virtus eorum, aut quae multitudo eorum, vel quis rex militiae illorum, et quare prae omnibus, qui habitant in Oriente, ipsi contempserunt nos, et non exierunt obviam nobis, ut susciperent nos in pace? » Varia inquirit: primum quae origo eorum; deinde quales et quanti, ut audeant resistere, quaeve vires et audacia eorum; tertio quis rex eorum, quam providus et sapiens; postremo, si nihil tale illis sit, cur magis resistant quam reliquae omnes, quas jam subjugaverat gentes, atque ea de causa, quomodo, inquit Zieglerus, potuit iste omnia haec ignorare qui quaerit, cum filios Israel, si paulo ante e captivitate reversi fuerint, notissimos habere debuerit, sufficienti itaque, inquit, sunt argumento vetustiorem captivitate Babylonica esse hanc historiam. Verum ut supra etiam in praefatione, in primis oppono illi responsionem Achior, quam nunc afferemus. Itaque reversi ex dispersione; deinde accipi possunt haec verba tanquam ex admiratione dicta, ac si dicat: Quis qualisve iste est populus aut quo rege, aut quibus animatur auxiliis, ut ausit resistere; non enim multum a textu alienum est. Postremo, si id magis plane verisimile Holophernem non Assyrium, aut Persam, sed in ulterioribus multo mundi partibus oriundum fuisse, qui ut frequenter fit ob egregiatam Assyriis navalem operam ad tantam dignitatem evectus sit, et proinde non mirum, si haec illi sint incognita; postremae autem huic conjecturae multum favet, quod (si textum Graecum sequamur) omnes istos principes ad quos loquitur, filios Chanaan; at constat Ammonitas et Moabitas, multos alios fuisse a Chananaeis. Deinde et illud, quod cum supra cap. II a rege Assyriorum regnum Occidentis, ut pote a petitiore ejus rei appellentur hae regiones; ipsa hic easdem habitare dicat in Oriente. Quanquam interim ad postremum hoc Lyranus respondeat, quod quanquam respectu Assyriorum ad Occidentem esset, respectu tamen totius terrae habitabilis Judaea, et jam dictae regiones magis Orienti quam Occidenti vicinae sint. Sed illi rursum objicitur non esse verisimile tam exactum fuisse mathematicum eum, qui perpetuo arti militari operam dederat.
 
 
-[0608B] {#pl.109.0608b}
+[608B] {#pl.109.608b}
 « Tunc Achior dux omnium filiorum Ammon respondens ait: Si digneris audire, domine mi, dicam veritatem in conspectu tuo, de populo isto qui in montanis habitat, et non egredietur verbum falsum ex ore meo. » Sequitur hic responsio ad interrogata ipsius Achior ducis Ammonitarum. Ut pote, qui in ipso de Judaeorum genere natus esset, de Loth, ut pote et ita eorum agnoscens gentem. Primum autem modeste praefatus captat benevolentiam a praefata ejus rei, de qua interrogabatur, scientia, ac sic tandem de origine eorum secundum ordinem interrogatorum narrationem sic accipit. Populus iste ex genere Chaldaeorum est. Sic habetur Genes. XI. Tulit itaque Thare Abraham filium suum, et Loth filium Aram filii sui, et Sarai nurum suum, et eduxit eos de Ur Chaldaeorum, id enim nomen urbis fuit de qua oriundi erant. Achior autem ad Holophernem, quanquam infidelis aliquid utile conatus est, inquit Hieron. in VII cap. Matth. I, sicut Jetro socer Moysi arbor mala utique in Deum Israel non credebat, dedit consilium Moysi bonum.
 
 
-[0608C] {#pl.109.0608c}
+[608C] {#pl.109.608c}
 « Hic primum in Mesopotamia habitavit, quoniam noluerunt sequi deos patrum suorum, qui erant in terra Chaldaeorum. Deserentes itaque caeremonias patrum suorum, quae in multitudine deorum erant, unum Deum coeli coluerunt. » Addit textus Graecus, « Deum quem cognoverant, » et rursum addit: « Et habitaverunt ibi diebus multis, » usque ad mortem nempe Thare patris Abraham. « Qui et praecepit eis, ut exirent inde, et habitarent in Charran. » Sic etiam appellatur haec civitas Actor. VII. In Genes. vero loco dicto vocatur Haram; est autem locus in Mesopotamia, ubi cum suis ad mortem usque commoratus est Thare. Quoniam aut nullum peculiare praeceptum est in Genesi, quo in tharran habitare praecipiuntur, sed tantum post mortem patris Thare. Abraham praeceptum accipit Genes. XII ut, relicta habitatione et terra sua, in terram Chanaan transmigret; rectius multo hic legere videtur textus Graecus hoc pacto, ut exirent de habitatione sua, et irent in terram Chanaan, et habitaverunt ibi, et repleti sunt auro et argento, et in jumentis multis nimis, ac tum demum subjicit illud nostri textus.
 
 
-[0608D] {#pl.109.0608d}
+[608D] {#pl.109.608d}
 « Cumque operuisset omnem terram fames, descenderunt in Aegyptum, illicque per quadringentos annos multiplicati sunt, ut dinumerari eorum non posset exercitus. » Paucis enarrat, tum descensum eorum in Aegyptum, de quo Genes. XLVII, tum tempus quo illic habitarunt, quod similiter omnino exprimitur Genes. XV, quadringentorum nempe annorum. Sunt interim, ut completum habeas numerum, hi anni computandi, a quinto anno 1 Isaac autem ismael domum Abrahae, si numerentur, ut Actor. VII, quadringenti et decem anni computandi sunt a septuagesimo quinto anno Abrahae non peregrinatus est in Aegyptum, quem secuturum erat semen suum.
 
 
-[0609A] {#pl.109.0609a}
+[609A] {#pl.109.609a}
 « Cumque gravasset eos rex Aegypti atque in aedificationibus urbium suarum in luto et labore subjugasset eos, clamaverunt ad Deum suum, et percussit totam terram Aegypti plagis variis. » De isto gravamine et promissione Aegypti in plagis multis habes in Exodo statim a principio usque ad caput XIII. Addit autem textus Graecus: « Plagis variis in quibus non erat sanitas. »
 « Cumque ejecissent eos Aegyptii a se, et cessasset plaga ab eis, et iterum eos vellent capere, et ad suum servitium revocare, fugientibus his Deus coeli mare aperuit, ita ut hinc inde aquae quasi murus solidaretur, et illi pede sicco fundum maris perambulando transirent. » Paucis recenset, quod late describitur Exodi XIII et XIV. Non est itaque hic immorandum, cum nudam recenset historiam, cujus tractatio non ad hunc, sed ad illum spectat.
 
 
-[0609B] {#pl.109.0609b}
+[609B] {#pl.109.609b}
 « In quo loco cum innumerabilis exercitus Aegyptiorum eos persequeretur, ita aquis coopertus est, ut non remaneret, vel unus, qui factum posteris nuntiaret. » Quanto serior vindicta peccantium est, tanto justior in similitudinem Pharaonis, qui dire plagis admonitus non punitus, in duritia perseverans, ad extremum Rubri maris fluctibus est obrutus. Sic Hieron. super cap. XXXII Jeremiae.
 « Egressis autem mare Rubrum, deserta Sina montis occurrerunt, in quibus nunquam homo habitare potuit, vel filius hominis requievit. » Quorum exemplaria paulo aliter, sensu tamen eodem sic legunt: « Egressi etiam, etc., deserta etiam occupaverint. » Cum autem secundum cap. Exod. XV primum occupaverint, et primum occurrerit eis desertum Sur, et alia quaedam, ad desertum vero Sinai tantum tertio mense egressionis venisse dicuntur Exod. XIX. In hoc notandum, non servari omnino ejusdem hic ordinem qui in Exodo, sed tantum breviter repeti historiam exitus filiorum Israel, recensitis non omnibus locis, per quae transierint, sed tantum praecipuis. Ideo plus notandum quod Hieron. ad Effabiolam tractat. in quadraginta duas mansiones filiorum Israel, quando octavam mansionem tractat. Sciendum, inquit, quod omnis usque ad montem Sinai eremus Sin vocatur et ex tota provincia etiam locus nomen unius mansionis accepit. Istud, inquam, notandum, quia alioqui non possit commode intelligi, quod hic dicit textus, in desertis Sina, sive Sin fontes amaros obdulcatos, sic enim sequitur:
 
 
-[0609C] {#pl.109.0609c}
+[609C] {#pl.109.609c}
 « Illic fontes amari obdulcati sunt eis ad bibendum, et per annos quadraginta annonam de coelo consecuti sunt. » Alludit ad illud Exodi XV: « Et venerunt in Marath, nec potuerunt bibere aquas de Marath, eo quod essent amara; unde et congruum loco nomen imposuit Marath, id est, amaritudinem, etc. » Deinde ad cap. ejusdem lib. Exod. XVI, ibi de coelo primum carnes, deinde manna datum est eis, quo postea usi sunt per quadraginta annos, quibus manserunt in solitudine.
 
 
-[0609D] {#pl.109.0609d}
+[609D] {#pl.109.609d}
 « Ubicunque ingressi sunt, sine arcu et sagitta, et absque gladio et scuto Deus eorum pugnavit pro eis. » Hactenus originem et progressum filiorum Israel late deduxit; nunc quibus viribus confidunt, consequenter ostendit, ut pote non suis sed Dei. Quanquam enim pugnaverint cum Amalec et aliis armati, non tamen obtinuerunt victoriam per arma, sed virtute divina. Unde 2 Amalec. cap. praeceden. 2 Jos. XVII, Moysi debellatus dicitur, et in pugna Josue contra reges Chanaan, lapides grandinis interfecerunt adversarios, et sol stetit immobilis, ut Josue X invenire est. Reliqua quae sequuntur patent in decursu Judic. et IV Regum.
 
 
-[0610A] {#pl.109.0610a}
+[610A] {#pl.109.610a}
 « Denique Chananaeum regem et Jebusaeum et Chaereseum, et Hevaeum, et Hethaeum et Amorrhaeum, et omnes potentes in Esebon prostraverunt, et terras eorum et civitates eorum ipsi possiderunt, et usque dum non peccarent, erant cum illis bona, etc. » Melior est, quae hic tangitur historia ex libris Numeri. Deuteron. et Josu. quam ut inhaerendum sit; omnes reges, qui hic breviter, latius commemorantur Jos. XII ad numerum usque 30, etc. Erant autem hae gentes habitantes in ea terra, quam toties se daturum promiserat Abraham, Isaac et Jacob.
 « Nam et ante hos annos cum recessissent a terra quam dederat illis Deus ut ambularent in ea, exterminati sunt praeliis a multis nationibus, et plurimi eorum abducti sunt captivi in terram non suam. » In primis tempore transmigrationis Joachim et captivitatis suae sub Sedechia exterminati sunt praeliis per reges Assyriorum, et Aegypti, ut patet in IV Reg. et plurimi eorum captivi abducti sunt, primum per Theglath Philasar IV Reg. XV. Secundo per Salmanasar IV Reg. XVII. Possent autem haec verba, ut facit Zieglerus, intelligi tantum de exterminio regni Israel; sed tum lectio Graeca, tum verba sequentia omnino addunt etiam intelligi debere de transmigratione regni Juda et Babylone, primo tempore Joachim filii Josiae, secundo tempore Joachim filii ejus, IV Reg. XXV. Graece enim additur: « Et civitates eorum devastatae, et templum desolatum; quod constat non contigisse, nisi in ultima illa transmigratione Juda et Babylone. Verba vero sequentia sic habent:
 
 
-[0610B] {#pl.109.0610b}
+[610B] {#pl.109.610b}
 « Nuper autem reversi ad Dominum Deum suum ex dispersione, qua dispersi fuerant, adunati sunt, et ascenderunt haec montana, et iterum possident Hierusalem, ubi sunt saecula saeculorum. » Obstat, inquam, illud sententiae Ziegleri quam maxime, quia nusquam legimus reversos fuisse filios Israel, illos, inquam, qui erant subjecti regno decem tribuum, nisi fortasse simul cum aliis Judaeis omnibus, tempore Cyri Persarum regis. Deinde ante Josiae tempora Hierusalem perdita non fuit, ut dici potuerit, « nunc iterum possident Hierusalem. » Quanquam enim in libris Regum semel atque iterum spoliatum legamus Hierusalem, semper tamen usque ad vastationem quae per Nabuchodonosor facta est, in possessione ejus permanserunt. Plane itaque convincit textus intelligendum hoc de reditu ex dispersione et captivitate sub Cyro, cujus fit mentio statim in principio I Esdrae I. Hierusalem interim proditione Hierosolymitana commode accipienda, et sic nihil nobis obstabit, quod objiciunt alii, nondum consummatam fuisse tempore regis Nabuchodonosor, Darii Hystaspis aedificationem civitatis.
 
 
-[0610C] {#pl.109.0610c}
+[610C] {#pl.109.610c}
 « Nunc ergo, mi domine, perquire, si est aliqua iniquitas eorum, in conspectu Dei eorum, et ascendemus ad illos, etc. » Narrata Judaeorum historia, finem imponit, concludens per consilium quod Holopherni dat, quomodo se gerere debeat, in instanti negotio, ut nempe cognoscat non se posse filios Israel superare, nisi per offensam Dei sui, quale quid et Balaam olim secutus est, qui docebat, ut dicitur Apocal. II, Balac mittere scandalum filiis Israel edere et fornicari, quanquam meliori fuerit iste intentione, quam Balaam.
 
 
-[0610D] {#pl.109.0610d}
+[610D] {#pl.109.610d}
 « Et factum est cum cessasset loqui Achior verba haec, irati sunt omnes magnates Holophernis et cogitabant interficere eum, etc. » Post narrationem Achior subjungitur maxima cum Assyriorum reliquorum, tum hoc loco, tum ipsius ducis Holophernis sequent. cap. indignatio, eo quod diceret non posse eos sua virtute Judaeorum gentem sibi subjugare, in qua indignatione subsecutum est, ut nec ipsi Achior minarentur, ubi primum superati essent hostes, quod tantopere commendarat filiis Israel, atque, id est, quod inter caetera subjungunt:
 
 
-[0611A] {#pl.109.0611a}
+[611A] {#pl.109.611a}
 « Ut ergo agnoscat Achior quoniam fallat nos. » Hoc est, fallere nos omnibus nititur modis, ascendamus in montana, in Judaeam, inquam, quae montuosa erat.
 « Et cum capti fuerint potentes eorum, tunc cum eisdem gladio transverberabitur, ut sciat omnis gens quoniam Nabuchodonosor deus terrae est, » etc. Non dicunt deus coeli, sed terrae. Videntur enim ejus erroris fuisse, qui dicebant coelestem providentiam ad coelestia se tantum extendere secundum illud Job XXII: « Circa cardines perambulat nec nostra considerat. »
 
@@ -248,74 +247,74 @@ CAPUT VI. Achior ab Holopherne in manus Judaeorum traditur.
 « Factum est autem, cum cessasset loqui, indignatus Holophernes vehementer dixit ad Achior: Quoniam prophetasti nobis dicens, etc. » Exprimitur hic indignatio etiam ipsius Holophernis, quibus quod prius duces ejus inter se conceperant, ipse repetit primum verbis durissimis iisdem fere ac deinde facto exsequitur, et verba ipsa explicatione non indigent.
 
 
-[0611B] {#pl.109.0611b}
+[611B] {#pl.109.611b}
 « Porro autem si prophetiam tuam veram existimas, non concidat vultus tuus, etc. » Non mirum est si timebat Achior, tum quia in medio ipsorum constitutus resistere non posset, si quid acerbius in eum molirentur, tum quod quanquam firmiter crederet, eum posse filios Israel tutari et defendere, nesciret tamen num ipsi Deum jam offendissent. Recte autem prophetiam vocat. Neque enim aliud quidquam est prophetia (inquit Chrysost. de verbis Isaiae, Vidi Dominum, hom. 2) quam rerum futurarum enarratio fidelis.
 « Tunc Holophernes praecepit servis suis, ut comprehenderent Achior, et ducerent eum in Bethuliam, et traderent eum in manus filiorum Israel, etc. » Dicta sua mandato nunc exsequitur Holophernes. Bethulia autem civitas est montana Palaestinae regionis, ex eo latere quo montes occidentem respiciunt, sita contra Schytopolim, tribus leucis a Tiberiade distans, ubi castrorum Holophernis adhuc vestigia constant.
 
 
-[0611C] {#pl.109.0611c}
+[611C] {#pl.109.611c}
 « Sed cum appropinquassent ad montana exierunt contra eos fundibularii. Illi autem divertentes a latere montis ligaverunt Achior ad arborem manibus et pedibus, etc. » Enarrat modum quo venit Achior in manus filiorum Israel, et in Bethuliam, sive Bethuluam colligit Graecus textus, qui et hoc addit: « Ad montana et ad fontes, qui erant sub Betulua. » Funda aut instrumentum est e funiculo factus, quo funduntur, hoc est, jactantur lapides, qui primum inventi sunt in Balearibus insulis. Hinc eo utentes instrumento funditores, et fundibularii appellantur, nec est sequenda hic interpretatio nominis, quam affert Lyranus, non magis quam illorum qui sacerdotium facinorum interpretantur.
 
 
-[0611D] {#pl.109.0611d}
+[611D] {#pl.109.611d}
 « Porro filii Israel descendentes de Bethulia venerunt ad eum, etc. » Hinc vides filiorum Israel in vinctum misericordiam, qua vinctum solventes, in civitatem duxerunt, eamque ingressi prae admiratione, cur ita vinctus esset disquirere incipientes, constituerunt eum in medio totius populi.
 « In diebus illis erant ibi principes, Ozias filius Micha de tribus Simeon, et Charmi qui et Gothoniel. » Graecus textus tres enumerat, « Ozias inquiens, filius Micha, etc. » Chabris filius Gothoniel, et Charmi filius Melchiel, sicque etiam habuisse olim Latinos codices manifestum videtur ex historia, quae inscribitur scholastica, auctore Comestore, quae duos dicit in Bethuliam missos de Hierusalem principes sacerdotem et principem Oziam de tribus Simeon. Nominantur autem isti eo quod in medio et conspectu ipsorum collocatus fuerit Achior. Atque, id est, quod sequitur:
 
 
-[0612A] {#pl.109.0612a}
+[612A] {#pl.109.612a}
 « In medio itaque seniorum et in conspectu omnium Achior dixit omnia, quae locutus fuerat ab Holopherne interrogatus, » etc. Praeponit hic textus Graecus, quod in nostro non habemus, et ad latiorem pertinet historiae explicationem: « Et convocaverunt omnes seniores civitatis, et concurrerunt omnes seniores civitatis eorum et mulieres ad congregationem, » ac deinde subjungit: « in medio itaque eorum. »
 « Cumque Achior universa haec exposuisset, omnis populus cecidit in faciem adorans Dominum, et communi lamentatione, et fletu, unanimes precessuas effuderunt dicentes, » etc. Jam sequitur consolatio, qua consolati sunt Achior, et id inprimis per devotam, et communem populi orationem, quantum enim valeant communes Ecclesiae preces, cum multis aliis Scripturae locis, tum ex eo solo est manifestum, quod alibi Christus dicit: « Ubi duo aut tres fuerint congregati in nomine meo, ego in medio ipsorum sum. » Si itaque est in medio eorum, qui duo tantum aut tres simul sunt congregati, quid existimandum est valere communes illas Ecclesiae preces.
 
 
-[0612B] {#pl.109.0612b}
+[612B] {#pl.109.612b}
 « Domine, Deus coeli et terrae, intuere superbiam eorum et respice ad nostram humilitatem, et faciem sanctorum tuorum attende, » etc. Noverant ipsi illud Sapientis: « Oratio humiliantis se penetrat nubes, » ideo humillimam hanc et brevem tamen orationem ipsorum hic est advertere. Est praeterea etiam hic locus notandus, contra modernos adversarios, qui omnem aspernantur sanctorum invocationem. Vides enim quomodo non suis confisi meritis, per majores suos, jam olim defunctos sanctos Abraham nempe, Isaac, Jacob, et aliorum sanctorum patrum orationem suam exaudiri petunt.
 « Finito itaque fletu, et per totam diem oratione completa, consolati sunt Achior, » etc. Jam confortati divinitus in fine orationis ad consolationem Achior se conferunt, fiduciam suam illi proponentes, qua non dubitabant orationes suas exauditas, et proinde perpetuam etiam illi secum habitandi liberam concedunt licentiam, ut ex textu satis supra colligitur.
 
 
-[0612C] {#pl.109.0612c}
+[612C] {#pl.109.612c}
 « Tunc Ozias finito consilio suscepit eum in domum suam, et fecit ei coenam magnam, » etc. Quali humanitate Achior a principe ipsorum Ozia exceptus sit commemorat, ut qui in ejus gratiam omnes presbyteros et seniores populi ad coenam instructissimam convocarit, jam enim ita divinitus confirmatus erat eorum animus, ut in mediis hostibus convivium celebrarent.
 « Postea vero convocatus omnis populus per totam noctem intra ecclesiam oraverunt, petentes auxilium a Deo Israel. » exemplo sunt isti omnibus in angustiis constitutis, quomodo semper ad Deum confugiendum sit. Ecclesiam vero synagogam vocat particularem, quae erat in Bethulia, ut in singulis aliis civitatibus Israel.
 
 ### CAPUT VII. Holophernes obsessos in Bethulia siti cruciat, obstructo aquae ductu ipsorum, ita ut fere in seditionem populus versus sit.
 
 
-[0612D] {#pl.109.0612d}
+[612D] {#pl.109.612d}
 CAPUT VII. Holophernes obsessos in Bethulia siti cruciat, obstructo aquae ductu ipsorum, ita ut fere in seditionem populus versus sit.
 « Holophernes autem altera die praecepit exercitibus suis, ut ascenderent contra Bethuliam. » Addit textus Graecus: « et omni populo suo qui in auxilium venerant. »
 « Erant autem pedites bellatorum centum viginti millia, et equites viginti duo millia, » etc. Copias Holophernis paucis recenset, in quarum tamen numero nonnihil etiam dissentit Graecus codex, qui legit peditum centum septuaginta, et equitum tantum duodecim millia.
 « Et venerunt per crepidinem montis, usque ad apicem qui respicit super Dotahim, a loco qui dicitur Belma, usque ad Gelmon qui est contra Esdrelon. » Per crepidinem montis intelligere communitatem ejus praecipitur. Describit autem circuitum civitatis Bethuliae, et quo loco castra metati sunt, quod interim apertius explicat codex Graecus: « Et castrametati sunt, inquit, in valle prope Bethuliam supra fontem, et extenderunt in latitudinem super Dothaim, usque Belmaim, et in longitudinem a Bethulia, usque ad Giamonem, quae est contra Esdrelon. »
 
 
-[0613A] {#pl.109.0613a}
+[613A] {#pl.109.613a}
 « Filii autem Israel ut viderunt multitudinem illorum, prostraverunt se super terram, etc. Et assumentes arma sua sederunt per loca, quae angusti itineris tramitem dirigunt inter montuosa, et erant custodientes ea tota die et nocte. » Jam denuo primum omnium ad humiles preces, et ad Deum confugiunt, deinde etiam humanitus se praeparant. Quoniam interim non est usque adeo verisimile, quod tanto exercitu tam vicino ausi fuerint extra civitatem agere praesidia, commodior videtur lectio Graeci codicis. Et assumentes unusquisque arma sua bellica, et incendentes pyram super turribus suis, manserunt custodientes die ac nocte.
 
 
-[0613B] {#pl.109.0613b}
+[613B] {#pl.109.613b}
 « Porro Holophernes, dum circumit per gyrum, reperit quod fons, qui influit aquaeductum illorum a parte australi extra urbem dirigeret, » etc. Hoc est, invenit, quod fons ille, unde aquae ductus ipsorum initium sumebat ad austrum extra urbem ortum suum haberet, unde, ut frequentissimum est in bellis, incidi praecepit aquae ductum. Quale quid I Reg. XIII legimus, ubi Philisthiim percontarant, ut faber ferrarius non esset in Israel, et sic vires ipsis resistendi adimerentur.
 « Sed filii Ammon et Moab accesserunt ad Holophernem dicentes: Filii Israel non in lancea, nec in sagitta confidunt, sed montes defendunt illos, » etc. Ut odium, quo prosequebantur Judaeos, isti complerent, et quaerentes Holopherni in eo complacere, consilium dant ei, ad obstruendum etiam illos parvos vos fontes, qui erant reliqui. Quod enim semper filios Israel odio prosecuti sint, patet etiam ex libris Judicum, et ex libris Regum. Ideo est autem, ac si dicat: Filii Israel non habent arma, nec exercitium praeliandi, et proinde nec descendunt contra nos in aciem. Ideoque si ponantur custodes prohibentes aditum fontium siti, aut ad mortem, aut ad deditionem compellantur.
 
 
-[0613C] {#pl.109.0613c}
+[613C] {#pl.109.613c}
 « Et placuerunt verba haec coram Holopherne, et coram omnibus satellitibus ejus, et constituit per gyrum centenarios, per singulos fontes. » Explicatur hic quomodo consilium dictorum Ammonitarum et Moabitarum exsecutioni demandatum sit. Latius interim hoc prosequitur textus Graecus in hunc modum: « Et placuerunt verba haec coram Holopherne, et recesserunt castra filiorum Ammon, et cum eis millia quinque filiorum Asur, et castrametati sunt in valle, et praeoccupaverunt aquas et fontes aquarum filiorum Israel. Et ascenderunt filii Esau, et filii Ammon, et castrametati sunt in montanis contra Dothaim, et miserunt ex eis ad austrum, et subsolanum contra Ecrebel, quae est prope Chusi, quae est super torrentem Mochmir, et reliquus exercitus Assyriorum crastrametati sunt in campo, et cooperuerunt faciem terrae. » Ubi totum factum totius exercitus latissime depingens eos ipsos dicit missos ad impediendum aquationem eorum, qui erant in Bethulia, qui ad id consilium dederant.
 
 
-[0613D] {#pl.109.0613d}
+[613D] {#pl.109.613d}
 « Cumque ista custodia per dies viginti fuisset expleta, defecerunt cisternae, » etc. Numero huic dierum consentit etiam historia Scholastica; Graecus tamen codex per dies legit 34. Explicat autem hic extremam aquae penuriam, ita ut ad mensuram debuerit distribui singulis.
 « Tunc ad Oziam congregati sunt viri, feminaeque juvenes et parvuli omnes simul una voce dixerunt: Judicet Dominus inter nos et te, » etc. Ponitur hic quericulosa murmuratio plebis adversum Oziam principem civitatis; multitudo enim afflicta siti volebat dari civitatem, quod Ozias et sacerdotes impediebant; propter quod multitudo principem ad judicium Dei vocat, imputans superbiae talem defensionem, atque id est, quod subdit:
 
 
-[0614A] {#pl.109.0614a}
+[614A] {#pl.109.614a}
 « Et propter hoc vendidit nos Deus in manibus eorum, » etc. Hoc est, propter hanc nostram rebellionem totaliter tradidit nos in manus eorum, omne suum subsidium nobis subtrahendo, ut pote qui siti cruciamur. Unde tanquam conclusionem quamdam inferunt:
 « Nunc congregate universos, qui in civitate sunt, ut sponte tradamus nos, » etc. Petunt, inquam, ut dedatur civitas, idque non sine ratione quam sublegunt, quod nempe melius esset, et minus malum servire Holopherni quam siti perire, ac postremo videntes omnibus suis verbis nihil se proficere tandem subjiciunt:
 « Contestamur hodie coelum et terram, et Deum patrum nostrorum, qui ulciscitur nos secundum peccata nostra, ut jam tradatis civitatem, » etc. Ac si dicat: Contra te et sacerdotes in testimonium hodie adducimus, et coelum, et terram, et Deum patrum nostrorum, quod inique nobiscum agatis, nisi tradatis civitatem; videmus enim jam iram Dei in nos desaeviisse, et velle ulcisci peccata nostra.
 
 
-[0614B] {#pl.109.0614b}
+[614B] {#pl.109.614b}
 « Et cum haec dixissent, factus est fletus, et ululatus magnus in ecclesia ab omnibus, et per multas horas clamaverunt ad Deum dicentes: Peccavimus cum patribus nostris, » etc. Cum ad praecedentem murmurationem, quasi desperatione quadam compulsi essent, rursum mentis interiora penetrantes auxilium a Deo postulant, peccatis suis inprimis ignosci cupientes, quae omnium malorum causam esse noverant.
 « Tu quia pius es miserere nostri, aut in tuo flagello vindica iniquitates nostras, et noli tradere confidentes in te populo qui ignorat te, ut non dicant inter gentes, Ubi est Deus eorum? » Mirae efficaciae et devotionis est haec oratio, ac si dicant, Flagella nos quantum tibi placuerit, sed flagello tuo non hominum infidelium, in quorum manus precamur, ne tradas nos. Est autem simillima huic David precatio, II Reg. ult., quanquam praeelegit a Deo flagellari, quam ab hominibus. Videtur itaque processisse haec oratio ex ore sacerdotum et justorum, qui magis timebant destructionem cultus divini, quam propriae incolumitatis.
 
 
-[0614C] {#pl.109.0614c}
+[614C] {#pl.109.614c}
 « Et cum fatigati his clamoribus, et his fletibus siluissent, exsurgens Ozias infusus lacrymis, dixit: Aequo animo estote fratres, et hos quinque dies exspectemus a Domino misericordiam, » etc. Indiscretam hic videre est principis cum civibus conventionem, qui promiserit civitatem dedere, nisi ante quinque dies veniret subsidium, non in hoc quidem quod distulerit civitatis deditionem, id enim certe ferunt, sed praescribendo terminum divinae misericordiae, quare et cap. sequenti, ea de causa a Judith reprehenditur, ut ibi videbitur.
 
 ### CAPUT VIII. Judith vacillantes et prae timore deditionem cogitantes Judaeos consolatur et firmat.
@@ -324,107 +323,107 @@ CAPUT VIII. Judith vacillantes et prae timore deditionem cogitantes Judaeos cons
 « Quae erat filia Merari, filii Idex, filii Joseph, filii Ozia, filii Elaci, filii Jannor, filii Gedeon, filii Raphaim, filii Achilob, filii Melchiae, filii Evan, filii Nathaniae, filii Salathiel, filii Simeon, filii Ruben. » Deducit autem omnem ejus progeniem a patre in Merari usque ad Simeon filium Jacob, unde constat fuisse et ex tribu Simeon filium Jacob, unde constat fuisse etiam ex tribu Simeon; nam quod Simeon postremo loco ponitur, filii Ruben existimo mendum esse; hic cum in Graeco codice postremo loco ponatur filii Israel, et nusquam legamus Ruben habuisse filium ejus nominis, cujus tamen filii enumerantur, Gen. XLVI, et I Paralip. V. Et proinde legendum erit ultimo loco filii Israel, nisi malimus sequi sententiam Lyrani non improbabilem, qua in sequenti cap. ubi patrem suum vocat Simeonem illum, qui ultus est stuprum Dinae sororis suae, existimat non enumerari omnes proavos, etiam usque ad illum Simeonem patriarcham, ut latius ibi ex ipso afferemus.
 
 
-[0615A] {#pl.109.0615a}
+[615A] {#pl.109.615a}
 « Et vir ejus fuit Manasses, qui mortuus est in diebus messis hordeaceae; instabat enim super alligantes manipulos in campo, et venit aestus super caput ejus, et mortuus est in Bethulia civitate sua, et sepultus est illic cum patribus suis. » Non recenset de qua tribu fuerit vir ejus, eo quod id omnibus sit manifestum commune fuisse apud Judaeos connubia contrahi inter eos, qui ejusdem erant tribus; Graecus interim codex addit: « de tribu et cognatione ejus. » Enumerat autem simul et originem morbi, quo Manasses diem obiit, quod nempe tempore messis hordeaceae, cum instaret operariis alligantibus manipulos, ut sedulo magis quod sui est officii exsequerentur venerit aestus super caput ejus, ex quo in lectum deciderit, ut addit Graecus textus, et mortuus sit. Aestum autem hunc existimarunt quidam idem esse, quod catharrum vocant nostri medici; quod unde habeant nescio. Mihi magis videtur probabile, ut intelligatur nimio aestu caput ejus afflictum, ut frequenter fieri videmus, et vehementi illi capitis dolori accessisse morbum quempiam alium, ex quo mors secuta sit. Addit interim ex Graeco codice locum, in quo sepultus fuit: « in agro qui est inter Dothaim et Balamo. »
 
 
-[0615B] {#pl.109.0615b}
+[615B] {#pl.109.615b}
 « Erat autem relicta ejus vidua, jam annis tribus et mensibus sex. Et in superioribus domus suae fecit sibi secretum cubiculum, in quo cum puellis suis clausa morabatur. » Graecus codex legit, « mensibus quatuor, » locum autem hunc citans lib. de Viduis. Ambros. Sed ut discas, inquit, naturae viduitatis affectum, seriem ipsam prosequere Scripturarum. A diebus enim viri sui, quibus ille defunctus est, vestem jucunditatis deposuit, moeroris assumpsit, per omnes dies intenta jejunio, sacrarumque temporibus feriarum non refectioni indulgens, sed religioni deferens. Mire autem commendatur hic ejus continentia, quod cum adhuc esset juvencula, a marito relicta vidua ad secundas noluerit transire nuptias, quod ut facilius facto exsequeretur ad evitandos aspectus hominum, et colloquium, secretum sibi in quo sola cum puellis degeret, aedificavit cubiculum.
 
 
-[0615C] {#pl.109.0615c}
+[615C] {#pl.109.615c}
 « Et habens super lumbos suos cilicium, jejunabat omnibus diebus vitae sua praeter sabbata, et neomenias, et festa domus Israel. » Interponit codex Graecus, « praeter, ante Sabbata, » per quae videtur intelligere vigilias sabbatorum. Jejunio autem usque adeo se dedidit ad refrenandos motus illos concupiscentiae. Jejunium enim (inquit Aug. serm. 230 de Tempore) purgat mentem, sublevat sensum, nec non spiritui subjicit; jejunium cor facit contribulatum et humiliatum quod Deus non spernit; jejunium concupiscentiae nebulas dispergit; libidinum ardores exstinguit, castitatis verum lumen accendit, et caetera quae ibidem sequuntur, in eamdem sententiam exsecuta est nunc ipsa opere, quod de justis dicit Paulus ad Gal. V: Qui autem Christi sunt crucifixerunt carnem suam cum vitiis et concupiscentiis, istud autem vere est carnem suam crucifigere.
 
 
-[0615D] {#pl.109.0615d}
+[615D] {#pl.109.615d}
 « Erat autem eleganti aspectu nimis, » etc. Duo dona ejus magna enarrat, quae multis infinitorum sunt occasio malorum, divitias et formam; quibus tamen ipsa non tantum non abusa sit, quin potius multum inde illi lucri accesserit ad veram pietatem. Plurimum autem in Scripturis commendationis habuit, quae cum potuerit transgredi, non est transgressa, etc.
 « Et erat haec in omnibus famosissima, quoniam timebat valde, » etc. Simile est illud Sapientis: « Mulier timens Deum laudabitur et laudent eam in eis portis, et opera ejus. »
 
 
-[0616A] {#pl.109.0616a}
+[616A] {#pl.109.616a}
 « Haec itaque cum audisset quoniam Ozias promisisset, etc., misit ad presbyteros Chambri et Charmi, » et quod ipsa ad sacerdotes non iverit, non fuit ex superbia, sed ex zelo castitatis vidualis, quo inhonestum ducebat per vicos discurrere.
 « Quid est hoc verbum in quo consensit Ozias, » etc. Verba sunt Judith plena sapientiae, et perpetuae pietatis erga Deum. Quanquam autem videatur prima facie ex his verbis Oziam nondum fuisse praesentem, sed supervenisse cum haec diceret, verisimile tamen facit textus Graecus, eum adfuisse a principio, qui sic habet in praecedenti: « Et misit ad Oziam, et Chabrin et Charmin, et venerunt ad illam, » etc. Dirigit interim sermonem suum potissimum ad sacerdotes, quasi magis culpabiles, ut qui magis deberent esse pro cultu Dei solliciti quam principes; capta enim hac civitate facilis erat ad Hierusalem aditus, et sic periculum magnum instabat divino cultui, ideoque necesse erat civitatem hanc defendere, quam diu possent, etiam in maxima afflictione.
 
 
-[0616B] {#pl.109.0616b}
+[616B] {#pl.109.616b}
 « Et qui estis vos, qui tentatis Dominum, » etc. In quo tentarint Dominum ipsa nunc explicat, cum subdit:
 « Posuistis vos tempus miserationis Domini, » etc. Eadem enim differentia laboravit Ozias princeps, qua olim per quadraginta annos filii Israel, eadem itaque et tentavit Deum desperans sic de Dei providentia circa se, si non primum atque optasset, adesset votis. Unde et Paulus, I Cor. X: « Neque tentemus Christum, sicut quidam eorum tentaverunt, et a serpentibus perierunt. » Dicentes enim illi, Eduxit nos ex Aegypto, ut moreremur in solitudine, Deum tentabant; nam qui experiri bonitatem, aut virtutem divinam cupit, de illo diffidere se ostendit. Idem autem hoc factum esse manifestum est.
 « Sed quia patiens Dominus est, in hoc ipso poeni teamus, » etc. Insigne exemplum patientiae, et fiduciae plenae in Deum in rebus adversis. Postquam enim peccatum illis suum demonstravit, ad poenitentiam hortatur, idque ex mira Dei patientia. Unde et subjungit:
 
 
-[0616C] {#pl.109.0616c}
+[616C] {#pl.109.616c}
 « Non enim quasi homo, sic Deus comminabitur, » etc., ac si dicat: Quod homo comminatur, statim implere conatur, inquantum potest; Deus aliquando comminatur quod facere non intendit, ut patet Jonae, III de Ninivitis, et de Ezechia rege Juda IV Reg. XX, et Isaiae XXXVIII. Tales enim comminationes proferuntur, non secundum ordinem divinae praescientiae, sed secundum existentiam demeritorum, quae est mutabilis quidem, quanquam praesentia Dei sit immutabilis.
 « Et ideo humiliemus illi animas nostras, et cum spiritu constituti humiliato, servientes illi; dicamus flentes Domino ut secundum voluntatem suam sit faciat nobiscum, » etc. Quia jejunium et cor contritum sine oratione parum valere scribat, hinc ad orationem hortatur Judith; confidebat enim preces populi omnes exauditum iri a Domino. Idque quia (sicut pulchre docet Aug. dicto sermone, 230) quemadmodum sine potu non est plena refectio, sic et jujunium sine oratione non potest animam perfecte nutrire. Quid autem, inquit, oratio, nisi ascensio animae de terrestribus ad coelestia, inquisitio supernorum, invisibilium desiderium?
 
 
-[0616D] {#pl.109.0616d}
+[616D] {#pl.109.616d}
 « Quoniam non sumus secuti peccata patrum nostrorum, » etc. Causam explicat cur confidat et non dubitet orationes eorum exaudiri, quod nempe non essent secuti multiplicem illam idololatriam majorum, de qua late tractat in IV Reg. II, et Paralip. X. A reditu enim captivitatis Babyloniae non legitur populus Israel in haec usque tempora idola coluisse. Est proinde et hic locus notandus contra sententiam Ziegleri. qui tempore Josiae contigisse hanc existimat historiam, cum tamen sub Josia et Manasse atque aliis praedecessoribus Josiae, si unquam alias vel maxime idololatria etiam in tribu Juda viguerit. « Exspectemus humiles consolationem ejus, » etc. Similis est locus ille Psalmi: « Exspecta Dominum et viriliter age, et custodiet te Dominus. » Unde est et illud Salvatoris: « Qui perseveraverit usque in finem, hic salvus erit. »
 
 
-[0617A] {#pl.109.0617a}
+[617A] {#pl.109.617a}
 « Et nunc, fratres, qui estis in populo Dei, et ex vobis pendet anima illorum, » etc. Nunc ad sacerdotes, ut pote populi doctores sermonem dirigit, monens eos sui officii et oneris, quo reddere tenentur rationem omnium subditorum suorum secundum illud Hieron. 39: Fili hominis, speculatorem te dedi domui Israel, si me dicente ad impium, Impie morte morieris, non fueris locutus, ut se custodiat impius a via sua, sanguinem ejus de manu tua requiram, etc. Cujusmodi etiam ad verbum fere videre est apud eumdem prophetam cap. III.
 « Ut memores sint, quia tentati sunt patres vestri ut probarentur, si vere colerent Deum, » etc. Quali modo corda ipsorum erigere possint sacerdotes paucis monet. Est autem similis locus Deut. XIII, ubi dicitur: « Tentat vos Dominus Deus vester, ut palam fiat utrum diligatis Deum an non. » Utrobique autem ostenditur modus, quo Deus hominem tentare dicitur, ut tentare Dei aliud nihil sit, quam probare fide. Unde Aug. alludens ad locum Jacobi I, « Deus enim intentator malorum est, » id est, non tentat ad malum quempiam; ipse enim neminem tentat. De Verbis Domini: Est tentatio, inquit, inducens peccatum, qua Deus neminem tentat; est et tentatio probans fidem, qua tentare hominem Deus dignatur. Cui similia sunt et alia loca apud August. epist. 136, ad Constantium lib. III de peccator. meritis et remiss. cap. 4; et de bono perseverant; cap. 6, ubi tractat illud: « Et ne nos inducas in tentationem, » quamdam utilem tentationem distinguens secundum quod dicitur: « Proba me, Domine, et tenta me, Psalm. XXV, » aliam noxiam, qua secundum Jacobum neminem Deus tentat, est quam significat Apostolus. I. Thessal. III: « Ne forte tentaverit vos is qui tentat, » diabolus nempe.
 
 
-[0617C] {#pl.109.0617c}
+[617C] {#pl.109.617c}
 « Memores esse debent, quomodo pater noster Abraham tentatus est, etc. Et omnes qui placuerunt Deo, per multas tribulationes transierunt fideles, » etc. Similis est locus ad Timoth: « Omnes qui pie volunt vivere in Christo, persecutionem patientur. » Similis est locus Pauli ad Hebraeos, XI et XII: Et iterum apertior, vehementer eos increpantes et dicentes: Obliti estis consolationis, quae vobis tanquam filiis locuta Proverb. nempe III: « Fili mi, noli negligere disciplinam Domini, neque fatigeris, dum ab eo argueris. Quem enim diligit Dominus castigat, flagellat autem omnem filium quem recipit. » Affert autem exemplum tentationis Abrahae, Isaac, Jacob, et Moysi. Tentatus est enim Abraham super filio Isaac, super sui immolatione Gen. XXII; Jacob super fuga persecutionis fratris sui Esau, Gen. XXVII et XXVIII; Moyses autem ubi tentatus fuerit, non attingunt commentarii; fortasse tamen recte tentatus dicetur, quando ipsi in rubo apparens, tria dedit signa quibus populum Israel ad credendum moveret, et tamen ipse respondit: « Domine, non solum eloquens ab hodie et nudius tertius, » etc.
 
 
-[0617D] {#pl.109.0617d}
+[617D] {#pl.109.617d}
 « Illi autem, qui tentationes suas non susceperint cum timore Domini, » etc. Sicut exemplo bonorum admoneri, ita malorum exemplo terreri vult populum, alludit autem ad illud, Num. II, ubi propter murmur populi adhuc carnibus existentibus in dentibus eorum furor Domini concitatus in populum, percussit eum plaga magna nimis, aut ad cap. XIV, ubi agitur de seditione et murmure ad reditum exploratorum in terra Chanaan, aut ad cap. XVII, ubi de seditione Dathan et Abiron agitur. Et sic, tam hic quam I Cor. X, ubi similiter dicitur: « Et perierunt ab exterminatore; » exterminatoris nomine aut angelus in quem Deus vindictam exercebat, aut exitialis quaedam Dei potentia, et virtus peccata vindicans intelligenda venit; de posteriori autem punitione per serpentes ignitos locus est Exodi XXI, ubi late tractatur.
 
 
-[0618A] {#pl.109.0618a}
+[618A] {#pl.109.618a}
 « Et nos ergo non ulciscamur nos pro his quae patimur, » etc., retorquendo nempe poenas, quas sustinemus in Deum et murmurando contra Deum, nisi dicamus fuisse fortassis tantae malitiae quospiam, ut tanquam ex vindicta quadam ex impatientia contra Deum tradi noluerint civitatem Bethuliae, quasi in ultionem contra Deum, eo quod multum periculi immineret Dei cultui in Hierusalem hac capta civitate ab hostibus.
 « Sed reputantes peccatis nostris haec ipsae supplicia minora esse. » Alludit prorsus ad illud Sapientis, Proverb. III supra citatum. Est autem simillima plane et pulchra exhortatio divi Chrysostomi, homil. ad pop. Antioch. Ne cadamus, inquit, in tribulationibus, sed in omnibus agamus gratias, ut aliquid magni lucremur, ut apud Deum inveniamur probabiles, qui tribulationes permittit. Ipsorum lucrum Paulus novit super caput, loco citato, dicit ad Roman. octavo. Tribulatio patientiam operatur, patientia vero probationem, probatio autem spem, spes vero non confunditur. Alludit autem in fine suorum dictorum etiam ad illud, Deus non vult mortem peccatoris, sed ut convertatur et vivat.
 
 
-[0618B] {#pl.109.0618b}
+[618B] {#pl.109.618b}
 « Et dixerunt illi Ozias et presbyteri, etc. Nunc ergo ora pro nobis Dominum, » etc. Ponitur affectus gratiosus orationis Judith, quam ad eos habuit, ita ut ipsam, ut pro eis oret, deprecentur; conceperant enim tum in vita, tum ex verbis ejus sanctis gratiam Dei in ea esse. Ideo respondit Judith:
 « Sicut quod potui loqui Dei esse cognoscitis, ita quod facere disposui probate si ex Deo est, et orate, » etc. Non quod velit eos anxie inquirere quod postea factura est, nam infra dicit, « Nolo actum meum scrutemini, » sed idem ac si dicat: Sicut quod locuta sum Dei esse cognoscitis, sic exspectate eventum futurum, et videbitis quod ubi facta fuerit populi liberatio, ex Deo esse quod cogitavi facere. Est interim etiam hic notanda humilitas Judith, qua non sibi soli, nec orationibus, et jejunio suis solis confisa, sed etiam orationem pro se fieri postulet, tum a sacerdotibus, tum a populo; unde et subjungit: « Nihil aliud fiat nisi oratio pro me ad Dominum, » etc. Unde et valedicens illi princeps cum sacerdotibus, « Valde, inquit, in pace, Dominus sit tecum, » etc.; ac si dicat: Prout petisti, nolumus amplius actum tuum scrutari; tu quod bonum videbitur, et inspiratum a Deo fuerit, exsequere.
 
 ### CAPUT IX. Judith oratorium ingressa, cilicio induta et caput cinere conspersa, Deum orat pro populo suo prostrata in terram.
 
 
-[0618C] {#pl.109.0618c}
+[618C] {#pl.109.618c}
 CAPUT IX. Judith oratorium ingressa, cilicio induta et caput cinere conspersa, Deum orat pro populo suo prostrata in terram.
 « Quibus abscedentibus, Judith ingressa est oratorium suum, et induens se cilico, » etc. Cum Holofernes ille (inquit August. serm. 228, de tempore) filiorum Israel, sui exitii inimicus, exterarum gentium sibi jus vindicaret, atque obsidione, armis ignibusque pugnaret, nec non et multarum gentium campos, canis messibus oneratos, in cinerem pascente flamma converteret, Judith sanctissima, cujus precibus patuit coelum, orationis ante arma suscitavit, quibus adversa confligeret, et pavescentes viros femina vindicaretur; non enim suffecerunt illi preces aliorum tantum quotquot erant in civitate, nisi et ipsa se quantum potuit, humilians eisdem operam daret, sciens illud Eccl. XXXV: « Oratio humiliantis se penetrat nubes. » Cilicio autem dicitur induta etiam exterius; nam ut supra praeced. cap. dictum est, habens super lumbos suos cilicium, jejunabat omnibus diebus vitae suae.
 
 
-[0618D] {#pl.109.0618d}
+[618D] {#pl.109.618d}
 « Domine Deus patris mei Simeon. » Intelligit Simeonem patriarcham; unde et supra cap. praecedent. ostendimus paucis Judith fuisse de tribu Simeon, non Ruben. Quia tamen ibi Ruben postremo ponitur loco, existimarunt quidam, teste Lyrano, ex paterno eam fuisse de tribu Ruben; ex materno vero de tribu Simeon. Verum non videtur habuisse tam sancta mulier parentes qui legem non observarent, cum itaque lege praeceptum fuerit, ut quilibet de sua tribu exiens diceret, Num. XXVI, id non videtur verisimile; quare aut dicendum erit ut supra mendum esse in praecedenti capite et legendum « Filii Israel, » non « filii Ruben; » cui favet et codex Graecus, qui id postremo loco ponit, nec Ruben mentionem facit, quanquam et ibi deesse videntur, « Filii Simeon, » quod in nostro textu habemus; aut (quod non minus est probabile) sequenda erit Lyrani sententia, quod cap. praecedent. non omnes generationes Judith ad Simeon deduxerit, sed tantum proximos enumerarit parentes, quod nullum facit verisimile, prolixum illud annorum spatium, quod interest inter nativitatem Simeon, et aetatem qua Judith claruit utpote annorum mille ducentorum sexaginta et amplius, qui faciunt plus quam generationes triginta. A nativitate enim Isaac ad exitum usque de Aegypto anni fluxerunt quadringenti, ut patet Gen. XV; quibus si subtrahas annos 108, a nativitate Isaac usque ad nativitatem Ruben et Simeon, manent adhuc residui 300, minus annis 8. Jam ab exitu de Aegypto, usque ad fundationem templi per Salomonem anni fluxerunt 480 (III Reg. VI) , et inde usque ad destructionem ejus per Nabuchodonosor anni 410 secundum Hebraeos, et possent probari per tempora regum, qui regnaverunt a tempore Salomonis usque ad annum undecimum Sedechiae, quo nulla dissensio facta est; inde rursum usque ad quartum annum Cyri, in quo fundatum est secundum templum, anni, ut minimum 70, et inde rursum 8 usque ad Cambysen, efficiunt itaque simul anni 1260; quibus si addas adhuc 8 annos Cambysis, et reliquos Darii, sub quo contigisse dicimus historiam, etiam plures erit reperire. Quod autem spatio hoc annorum fuerint ad minimum 30 generationes, patet tum inde quod omnes generabant tot annorum existentes 40, tum in genealogia Christi, Matth. I, ubi ab Abraham usque ad transmigrationem Babylonis generationes sunt 28, et tamen omittuntur ibi tres generationes regum Juda, teste Hier. in Comm., et rursum sub nomine Booz ponuntur tres generationes pro una, et iterum a transmigratione Babylonis usque ad Darium, sub quo contigit haec historia, fluxerunt anni 86, aut circiter, qui ut minimum duas faciunt generationes: secundum hanc, inquam, sententiam, Ruben iste erit alius quidam de tribu Simeon, in quo desinat genealogia Judith, eo quod vir fuerit magni nominis.
 
 
-[0619C] {#pl.109.0619c}
+[619C] {#pl.109.619c}
 « Qui dedisti illi gladium in defensionem alienigenarum, qui violatores exstiterunt in coinquinatione sua, » etc. Sicut in praeced. cap. I, sic et hic defensio pro ultione accipienda est; unde et codex Graecus legit « in ultionem. » Arguit autem manifesto locus iste ipsam loqui de Simeon patriarcha, ut pote cum non possit istud alteri cuipiam historiae accommodari, nisi occisione Sichimitarum ob constuprationem Dinae filiae Jacob, de qua Gen. XXXIV, quae facta est per Simeon et Levi fratres Dinae, posset interim etiam intelligi, datus huic gladius in defensionem (ut notat Lyranus) eo quod non ausi fuerint propinqui gentiles, Jacob et filios persequi credentes, ut in Gen. XXXV, territi a Deo, et ex furto Simeon et fratrum ejus. Bene autem in oratione actum Simeonis commemorat, qui cum Levi stuprum sororis Dinae ultus est, futurum enim etiam erat ut Holophernes, qui in Judith voluit explere immunditiam libidinis, gladio feriretur ultionis.
 
 
-[0619D] {#pl.109.0619d}
+[619D] {#pl.109.619d}
 « Qui zelaverunt zelum tuum, » etc. Quanquam enim modus ulciscendi eo fuerit non commendandus, quod pactum frangerent cum Sichimitis, interim zelus tamen ulciscendi stuprum fuit licitus et justus, eo quod non haberet judicem etiam qui furtum puniret, cujus auctor erat princeps civitatis et populus ejus fautor, et eo modo loquitur hic Judith; secundum priorem vero modum, Jacob Genes. XLIX, rex Senner malum dicent ( sic ), Simeon et Levi fratres vasa iniquitatis bellantia.
 
 
-[0620A] {#pl.109.0620a}
+[620A] {#pl.109.620a}
 « In consilium eorum non introcat anima mea, » etc., nisi id dicere velimus respexisse cum magis ad prophetiam de Christo.
 « Tu enim fecisti priora et illa, post illa cogitasti, » etc. Graecus codex sic habet: « Tu enim fecisti priora illorum et illa, et posteriora, et praesentia, et supervenientia cogitasti, » abi paulo clarior est sensus, Tu enim fecisti, quae nunquam ante illa tempora facta sunt (ut illorum genitivus more Graeco pro ablativo ponatur); a creatione nempe mundi et usque tempus, et illa etiam et quae nunquam postea facta sunt, quam quae nunc fuerunt, et supervenientia futuraque cogitasti, ordine, inquam, disposuisti omnia.
 « Respice contra castra Assyriorum, nunc, sicut tunc castra Aegyptiorum videre dignatus es, » etc. Sicut luxuriosum Holophernem luxuriosis prius Sichimitis, sic et superbos superbis Assyrios Aegyptiis comparat, ac si dicat: Sicut divina ostensa est potentia in illorum, sic et in istorum subversione manifestabitur. Alludit autem ad illud Exod. XIV: « Respiciens Dominus super castra Aegyptiorum per columnam ignis et nubis interfecit exercitum eorum, » et illud Psalm.: « Vultus autem Domini super faciem maris. »
 
 
-[0620B] {#pl.109.0620b}
+[620B] {#pl.109.620b}
 « Et tenebrae fatigaverunt eos, » etc., alludit ad illud ejusdem capitis: « Erat autem nubes tenebrosa ex parte Aegyptiorum, sic et illuminans noctem, ex parte Hebraeorum, ita ut ad se invicem toto noctis tempore accedere non valerent. »
 « Qui conteris bella ab initio, » etc. Hoc est ab antiquis temporibus, ut patet de Amalec. contra filios Israel pugnante, Exod. XVII; de Og rege Basan, et Sem rege Amorrhaeorum, Num. XXI, de regibus contra Josue pugnantibus, Jos. X, et pluribus aliis in locis.
 
 
-[0620C] {#pl.109.0620c}
+[620C] {#pl.109.620c}
 « Cadat virtus eorum in iracundia tua, qui promittunt se violare sancta tua, » etc. Ut magis Deum ad misericordiam commoveat, ponit ei ante oculos cultus divini destructionem, quam meditabantur Assyrii, et contra Bethuliam, sine magna difficultate opere complevissent; promiserunt enim istud regi Nabuchodonosori, ut ipse solus dominaretur in Cara, et deus nominaretur, ut supra dictum est, Sap. III.
 « Fac, Domine, ut gladio proprio ejus superbia amputetur, » etc. Hoc non dicit delectatione poenae, sed amore justitiae: sic et prophetae, quidquid in sapientia justo judicio vident futurum, et inde sapientiam petunt ut fiat, quale est illud Psalm. LXVIII: « Fiat mensa eorum coram ipsis in laqueum, » etc., et illud Act. XXIII: « Percutiet te, Deus, paries dealbate. » Videtur autem hic prophetice loqui, eo quod postea contigerit ut petivit, amputato capite Holophernis proprio ipsius gladio, ut infra cap. XIII.
 
 
-[0620D] {#pl.109.0620d}
+[620D] {#pl.109.620d}
 « Capiatur laqueo oculorum suorum in me, et percuties eum ex laqueis charitatis meae, » etc. Ac si dicat: Sic alliciatur aspectu oculorum meorum, ut ex eo illi familiaris efficiar, ut postulata adimplere valeam, et si oculis solis id exsequi nequivero, etiam verbis meis id fiat, amorem praetendentibus, unde Graecus codex legit, « labiis deceptionis meae. » Quomodo autem istud fecerit Judith, et an petierit a Deo simpliciter, an aliter, tractabimus cap. seq. ubi de ejus compositione dicemus, non ex libidine, sed ex virtute fuisse.
 « Da mihi in animo constantiam. » etc. Quia quod petebat arduum erat, potissimum ut a muliere cujus fere natura inconstans est perpetraretur, petit a Deo constantiam sibi dari, ut nec timeat hostem, nec horrore deterreatur a perpetrando facinore in caede Holophernis. Causam autem suae petitionis subdit, dicens:
 
 
-[0621A] {#pl.109.0621a}
+[621A] {#pl.109.621a}
 « Erit enim hoc memoriale nominis tui, » etc. Ac si dicat, cum per feminam istud patratum fuerit opus tam mirabile, et sexus fragilis tantum ausus fuerit, soli tibi Deo ascribetur gloria, nec enim in multitudine est virtus tua sita, cum solo possis nutu subvertere.
 « Nec superbi ab initio placuerunt tibi, sed humilium et mansuetorum semper tibi placuit deprecatio, » etc. Rursum superbiam hostium et sui populi, suamque praedicat humilitatem, sciens quod Deus superbis resistat, humilibus autem dat gratiam. In Graeco interim codice plura sunt verba majorem affectum exprimentia, sic enim legitur: Sed humilium es Dominus et miserorum adjutor, defensor impotentium, desperantium protector, spe carentium salvator. » Concludens autem orationem suam:
 « Memento, inquit, Domine, testamenti tui, » etc. Ac si dicat: Si tuam hanc misericordiam non mereantur nostra merita aut humilitas nostra, recordare promissionis jam olim factae, et si nobis non parcis, parcas saltem cultui nominis tui, et efficias ne blasphemetur nomen tuum in gentibus.
@@ -432,47 +431,47 @@ CAPUT IX. Judith oratorium ingressa, cilicio induta et caput cinere conspersa, D
 ### CAPUT X. Judith ornamentis compta, urbem egreditur cum ancilla, quae ab exploratoribus retenta, ducitur ad Holophernem.
 
 
-[0621B] {#pl.109.0621b}
+[621B] {#pl.109.621b}
 CAPUT X. Judith ornamentis compta, urbem egreditur cum ancilla, quae ab exploratoribus retenta, ducitur ad Holophernem.
 « Factum est autem cum cessasset clamare ad Dominum, surrexit de loco, in quo jacuerat prostrata ad Dominum, » etc. Postquam munivit se armis orationis, incipit se praeparare ad exsecutionem eorum quae proposuerat, vocataque abra sua, id est juniore ancillula (id enim significare dicunt Graecam vocem ejus linguae periti), descendens e superiori, quod sibi a morte viri aedificarat, cubiculo, exuit se in primis cilicio et vestibus viduitatis.
 « Et lavit corpus et unxit se myrto optimo, et discriminavit crinem capitis sui, et imposuit mitram super caput, » etc. Latius explicat ornatum, quo se ornavit; pro eo autem quod nos habemus « myrto optimo, » Graecus codex legit « unguento pingui, » interim redit utrumque in eumdem sensum, et diversitas orta videtur ex vicinitate nominum; myron enim unguentum ab Homero vocatur. Si autem legamus ut noster textus, intelligendus erit de unguento confecto, aut ex myrrha, aut ex myrto, cum utraque sit herba odorifera unde unguenta confici solent. Mitra autem muliebrem coronam significat ad ornatum capitis, qua uti solent adolescentulae, ex qua pendebant fasciolae, quae phylarae dicebantur, quoniam florum instar dependerent. Ponit autem et inter ornamenta mulierum multa Isaias capite tertio ubi et plura alia enumerat « rnamenta, quorum hic fit mentio.
 
 
-[0621C] {#pl.109.0621c}
+[621C] {#pl.109.621c}
 « Et induit sandalia pedibus suis, assumpsit dextrariola, et lilia, et inaures, et annulos, » etc. Sandalia genus calceorum dicit esse Lyranus aestualium, qui corio desuper non sunt contecti. Variat autem et hic nonnihil codex Graecus, quod non fiat ibi mentio liliorum, nec sandaliorum, sed sic legatur, « Et induit brachiorum ornamenta, et dextrariola et inaures, » etc. Unde fortasse non omnino male colligat quispiam, primo loco poni explicationem posterioris, ut dextrariola intelligantur esse brachiorum ornamenta. Quod enim aut quale ornamenti genus ea vox significet, valde incertum est, nam apud scriptores invenimus quidem usurpatas has voces, dextrale et dextrocherium, verum vox quae hic ponitur, an apud ullum inveniri possit nescio. Potest itaque accipi, vel pro dextrali, quod dextera est ornamentum tam viris quam mulieribus, aut pro dextrocherio, quod muliebre est ornamentum ex auro in annuli lati formam gemmis pretiosissimis intextum, vulgo bracolellen vocamus. Utitur autem ea voce Julius Capitolinus, cum scribit Maximianum pollice fuisse tam vasto, ut uxoris dextrocherio pro annulo uteretur; facit autem pro posteriori hoc sensu vox Graeca ta psellia, quae vel Ammonio teste armillas significat. Armillae autem pro ornamentis brachiorum a plerisque accipiuntur, nec obstat quod ejusmodi ornamenta olim viri militares sibi ab imperatoribus donata non in dextris, sed sinistris brachiis ferre consueverint, quae brachialia vocat Cyprianus, quia mulieres in utroque brachio et potissimum dextro iis uterentur. Lilia autem videntur esse fasciolae illae a mitra dependentes, de quibus supra, quae phylarae dicebantur, quoniam florum instar dependebant, aut in illarum extremitate bullulae aureae dependentes in fili similitudinem; quale quid videntur fuisse liniulae illae, quarum mentionem facit Isaias cap. dict. secundum Hieron.
 
 
-[0622A] {#pl.109.0622a}
+[622A] {#pl.109.622a}
 « Et omnibus ornamentis suis ornavit se, » etc. Addit codex Graecus, « quibus ornabatur in diebus vitae viri sui Manasse. » Diuturnis igitur moeroribus (inquit Ambros. lib. de Viduis) et quotidianis roborata jejuniis sancta Judith, quae saeculi oblectamenta non quaereret, periculi negligens, mortisque contemptu fortior, ut non mente strueret dolum, vestem illam jucunditatis, qua vivente viro vestiri solebat, se induit, quasi placitura viro, si patriam liberaret, sed virum alium videbat cui placere quaerebat, illum, utique de quo dictum est, « Post me venit vir, qui ante me factus est. » Sed rursum lib. II de Virginibus: Judith, inquit, se ut adultero placeret, ornavit; quae tamen quia hoc religione, non amore, faciebat, nemo eam adulteram judicabat, bene sumpsit exemplum; nam si illa quae se commisit religioni, et pudorem servavit et gratiam, et nos servando religionem servabimus et castitatem. Quod si Judith pudicitiam religioni praeferre voluisset, et pudicitiam perdidisset et patriam.
 
 
-[0622B] {#pl.109.0622b}
+[622B] {#pl.109.622b}
 « Cui etiam Dominus contulit splendorem, quoniam omnis ista compositio non ex libidine, sed ex virtute pendebat. » etc. Ad intellectum hujus et. praecedentium, atque etiam sequentium notandum duplicem hic esse commentarium, quibusdam dicentibus affectionem illam ad liberandum populum in Judith licitam fuisse et honestam, per simulationem vero ejus affectionis fecisse, et dixisse, et petiisse quaedam illicita, et eo modo petiisse ardorem libidinis excitari in Holophernem, eaque de causa se ornasse, et plura per mendacia Holopherni et suis praesumpsisse, propter prius itaque illud ipsum in Scriptura commendari, et orationes ejus exauditas et pulchritudinem ejus divinitus augmentatam, sicut Exodi primo obstetrices commendantur de bona affectione, quam habuerunt ad servandum pueros Hebraeorum, non autem de suo mendacio; et aliis contra negantibus illam in aliquo hic peccasse, nec in oratione praedicta, nec in sui ornatu, nec etiam in verbis, quae videntur mendacia in sequentibus. Dicunt enim quod Judith aliud intendebat, aliud providebat; intendebat enim sic fieri grata Holopherni, ut cum eo conversando familiariter posset ad caedem ipsius pertingere, sed praevidebat amorem illum illicitum Holophernis circa se, nec tamen propterea debuit propositum non complere, quemadmodum nec Deus peccatorem minus punit, ex eo quod praesciat ipsum sic pejorem effici, vel sic saltem ambiebat familiaritatem Holophernis ut vellet se in rigorem ducere, et sic opportunitatem exspectaret perpetrandae caedis; nec talis interfectio insidiosa peccatum fuit, nam in bello justo licitum est insidiis uti, ut patet Jos. VIII. Bellum autem filiorum Israel contra Holophernem erat justissimum ut pote pro cultu Dei. Atque istud valde conforme est huic loco, et dictis verbis Ambrosii, quae alioqui falsa viderentur, an vero simili modo mendacium ejus sit excusandum, agemus infra.
 
 
-[0622D] {#pl.109.0622d}
+[622D] {#pl.109.622d}
 « Imposuit itaque abrae suae ascopam vini. » Existimo prorsus legendum ascoperam, cum correspondeat textus Graecus et ejus interpretes, et vox ea usurpata sit pro utre pelliceo, sive marsupio, ab asmos, quod uter, et pyra, quod peram significat; eo autem vocabulo et Suetonius usus est in Nerone, alterius (inquiens) collo ascopera deligata, nihil itaque aliud ascopera vini, quam utrem vini significat.
 
 
-[0623A] {#pl.109.0623a}
+[623A] {#pl.109.623a}
 « Et vas olei, et polentam, et lapates, et panes, et caseum, et profecta est. » Paulo aliter iterum hic legit codex Graecus, « Et peram implevit farina, et palatha et panibus mundis; » ex quo videtur fuisse ascopera simul cum utre, etiam marsupium, in quo cibos ferre liceret. Est autem haec lectio, ut videtur, probabilior, quod commodius faciunt, quam si polentam deferre secum licuerit, et rursum in eo quod legat palatha, videtur enim in nostro textu vitiose prorsum legi lapates, sed potius legendum palathas, cum vox illa scriptoribus prorsus ignota sit. Palati vero Hesichio teste massam significat raricarum et ficuum; dicitur autem quasi inter palas compressa. Eamdem etiam vocem reperire est II Reg. XVI: « Apparuit Siba puer Miphiboseth in occursum David cum duobus asinis, qui onerati erant ducentis panibus, et centum alligaturis uvae passae, et septem massis palatharum, » pro quo legit Graeci codicis interpres, ficuum aestivalium; quanquam enim proprie massam integram significet ficuum siccarum, sive raricarum, utrobique tamen accipi videtur pro ipsis finibus usus, et in plurali ponitur.
 
 
-[0623B] {#pl.109.0623b}
+[623B] {#pl.109.623b}
 « Nihil tamen interrogantes eam dimiserunt transire, » etc. Obtemperant mandato, quod ipsis praeced. cap. injunxerat, ne facta ejus scrutarentur; tractans autem locum hunc Ambrosius libro tertio Officiorum cap. tertio: « Quanta, inquit, honestatis auctoritas, ut consilium de summis rebus femina sibi vendicaret, ac principibus populi committeret! Quanta honestatis auctoritas ut Deum adjutorem praesumeret, quanta gratia ut inveniret cum!
 
 
-[0623C] {#pl.109.0623c}
+[623C] {#pl.109.623c}
 « Factum est autem cum descenderet montem circa ortum diei, » etc. Jam narratio instituitur, quomodo in manus hostium Judith devenerit, egressa est autem circa ortum diei ut clam custodibus egressa crederetur, et sic facilius eis imponeret; solent enim fere illa hora se ad somnum vigiles componere.
 « Ideo ego fugi a facie eorum quoniam futurum cognovi, quod dentur vobis in depraedationem, » etc. Haec et sequentia verba an excusanda sint a mendacio dicemus cap. seq.
 « Et dixerunt ad eam: Conservasti animam tuam; duxeruntque illam ad tabernaculum Holophernis, » etc. Paulo latius hoc narrat codex Graecus: « Et elegerunt ex eis viros centum et currum junxerunt ei, et ancillae ejus, et duxerunt, » etc. Prodit (inquit Aug. sermone 228, de tempore) secura unius pucilae comitatu contenta, et hostium securis gressibus properavit in castra. Intra muros sollicita fuit, secura fit cum ad timenda pervenit; in qua femina insidiosae pulchritudinis novitatem hostilis exercitus vehementer expavit, ut in ejus obsequio vires amitterent, arma projicerent, et colla curvarent. Deducitur ad praetorium subjectis ordinibus, fraus Holophernis, et lugentis victoria civitatis.
 
 
-[0623D] {#pl.109.0623d}
+[623D] {#pl.109.623d}
 « Cumque intrasset ante faciem ejus, statim captus est in oculis suis Holophernes, » etc. Hoc est, statim accensus est immoderata concupiscentia ejus. An autem concupierit eam pro concubitu fornicario tantum, an vero pro conjugali, ex textu non clare patet, nam sequentia aliquando huic, aliquando illi videntur favere sensui; sufficit interim intentio Judith bona, ut supra dictum est, ut non peccaverit in sui ornatu, unde dicto loco sic Aug.: « Quam cum videret, inquit, Holophernes solutus est sensibus, animam cum capite perditurus. Jacuit enim mulieris vultu captivus, licuit mulieri inarmare juvenes et debellare victores, sollicitam defendere civitatem, et barbarum subvertere bellatorem. Decepit sincera corruptum, fefellit casta pollutum. Illa enim tam barbaros animos insidiosi sui vultus fraude confuderat, ut redderet inter exercitus victum et inter arma captivum.
 
 
-[0624A] {#pl.109.0624a}
+[624A] {#pl.109.624a}
 « Videns itaque Judith Holophernem sedentem in conopaeo, » etc. In cathedra nempe supra quam ad magnificentiam sedis appositum erat conopaeum, cortina, inquam, instar papilionis in modum pyramidis facta. Primum autem institutum est id genus ad arcendum culices a thoro; unde eo maxime utuntur Alexandrini, quod eo ex Nilo culices confluant, quos Graeci conopas dicunt. Possit interim eo modo appellatum intelligi a Conope Aegypti oppido, id enim et alias supra in similibus derivatum putat Lyranus a cono, in quo fusius terminari absurdum est.
 
 ### CAPUT XI. Interrogata Judith ab Holopherne super causa fugae, verborum suorum lenocinio pulchre illi imponit.
@@ -481,17 +480,17 @@ CAPUT XI. Interrogata Judith ab Holopherne super causa fugae, verborum suorum le
 « Et dixit illi Judith: Sume verba ancillae tuae, quoniam si secutus fueris verba ancillae tuae, faciet Dominus perfectam rem tecum. » Ac si dicat: Faciet te Dominus pervenire ad propositum scopum. Quanquam autem tam hic, quam in praecedenti capite in verbis quae ad vigiles locuta est conantur quidam Judith a mendacio excusare, et verba ejus veritatem habere possint secundum quemdam sensum mysticum, quia tamen secundum sensum litteralem, qui primo omnium ante reliquos constituendus est, non videtur posse excusari, amplectendum hic existimo eorum sententiam, qua mendacia haec officiosa fuisse dicuntur, et proinde peccata venialia, a quibus non mirum est, si Judith non excusetur, cum etiam de se dicat Joannes evangelista ille et Apostolus sup. I epist., cap. I: « Si dixerimus quia peccatum non habemus, nos ipsos seducimus; nec obstat commendatio ejus in Spiritura, quaedam enim in ea commendantur, non propter perfectam virtutem, sed propter quamdam virtutis indolem, scilicet quia apparebat in illis aliquid laudabilis affectus, ex quo movebantur ad quaedam insolita facienda. Quemadmodum itaque obstetrices Exodi I commendantur, et commemorationem acceperunt, eo quod timuerunt Deum, non eo quod mentitae sunt, sic et Judith laudatur non ob mendacium, quo mentita est Holopherni, sed propter affectum liberationis populi, cujus gratia periculis se exposuit.
 
 
-[0624D] {#pl.109.0624d}
+[624D] {#pl.109.624d}
 « Vivit enim Nabuchodonosor rex terrae et vivit virtus ejus quae in te est, etc., » ut fallacem fallat, et illusorem illudat. Primum magnifice extollit potentiam tam ejus quam domini ipsius; non est autem istud censendum juramentum, cum alioqui a mortali peccato excusari non possit, sed tantum simplex falsi assertio.
 « Nec hoc latet, quod locutus est Achior, » etc. Ut illudat magis, etiam eam Holophernis sententiam approbat, qui Achior devictis Israelitis morti destinarat, idque ita futurum confirmat ob peccata populi, quibus quod offensus esset, Deus nuntiasset per suas prophetas. Et interim hoc inter mendacia numerandum; si enim ita fuisset, peccasset ipsa impediendo ne dederetur civitas.
 
 
-[0625A] {#pl.109.0625a}
+[625A] {#pl.109.625a}
 « Denique hoc ordinant, ut interficiant pecora sua, et bibant sanguinem eorum. » Videtur et hoc falsum fuisse, cum vel maxime prohibitum eis fuerit sanguinem comedere. Quomodo interim possit hoc verificari, etiam secundum litteram, cui lubet videre, licebit apud Lyranum.
 « Et sancta Domini Dei sui quae praecepit Deus non contingi in frumento, vino, et oleo, haec cogitaverunt impendere, sic volunt consumere, quae nec manibus deberent contingere, » etc. Videtur prima facie sensus, quod sancta vasa decreverant impendere in emptionem frumenti, vini et olei; verum cum non visa in Hierusalem vasa ejusmodi fuerint, sanctorum nomine intelligenda sunt hic primitiae, et decimae sacerdotibus debitae, ut apte explicat codex Graecus sic habens: « Et primitias frumenti et decimas vini et olei, quae servaverunt sacrificantes sacerdotibus astantibus in Hierusalem ante faciem Domini Dei nostri, decreverunt consumere, quae neque manibus conveniebat contingere quempiam e populo. » Ubi etiam in postrema particula mendacium est, eo quod necessitatis tempore poterant comedi, ut patet de Davide, I Reg. XXI, qui cum suis panes propositionis comedit etiam de voluntate summi sacerdotis; ejusmodi sunt et reliqua ejus quae sequuntur verba.
 
 
-[0625B] {#pl.109.0625b}
+[625B] {#pl.109.625b}
 « Placuerunt autem omnia verba haec coram Holopherne, » etc. Ejus approbationem verborum Judith per Holophernem et principes ejus, ita ut si sic succedant omnia, videntur illi suum conjugium promittere, et cultum Dei ipsius, an autem id vere, an sub dolo non refert.
 
 ### CAPUT XII. Judith in domum thesaurorum introducta, propriis vescendi cibis facultatem obtinet et nocte ad orationem egrediendi; inducta autem coram Holopherne ad convivium simul comedit.
@@ -500,68 +499,68 @@ CAPUT XII. Judith in domum thesaurorum introducta, propriis vescendi cibis facul
 « Nunc non potero manducare ex his quae mihi tribuis, » etc. Ac si diceret: Excusatum me habeas parvo tempore, ne fortasse offensus Deus, quae jam dixi non perficiat. Videntur enim inter hos cibos, quaedam fuisse cibariorum genera lege prohibita, quia ut patet Gal. II, nefas ducebant Judaei cum gentibus edere. Quid autem (inquit Ambros. de Vid.) ejus sapientiam praedicemus, quod hujusmodi commenta est consilium, ut dum potentem elicit, intemperantia inferiores arceret, occasionem pararet victoriae, abstinentiae meritum, et pudicitiae gratiam conservaret? Nec enim cibo ut legimus maculata nec adulterio, non minus servatae castitatis ex hostibus evexit tropaeum quam patriae liberatae. Et rursum epist. 82: Judith luxurioso Holopherni nequidquam inflixit convivio, solo titulo sobrietatis desperatum, animis virilibus reportavit triumphum, patriam obsidione exuit, ducem militiae suis manibus occidit, Aegyptum docuit, quod et illum terribilem populis bellatorem virum luxuria sua emollivit, et hanc feminam temperantia cibi viris aequalem fecit. Non hic in sexu suo victa est natura, sed in cibo suo victa est, et regem superbum suis inclinavit jejuniis.
 
 
-[0625D] {#pl.109.0625d}
+[625D] {#pl.109.625d}
 « Et dixit Judith, etc: Non expendet haec omnia ancilla tua, donec faciat Deus in manu mea haec quae cogitavi, » etc. Hic verissima dicit et velut prophetare videtur, nam prius est per eam interfectus Holophernes, atque id ipsa facere cogitabatquanquam aliud exspectaret ipse Holophernes.
 
 
-[0626A] {#pl.109.0626a}
+[626A] {#pl.109.626a}
 « Et introiens munda manebat in tabernaculo, usque dum acciperet escam suam in vespere, » etc. Hoc est munda manebat a consortio gentilium; dicitur autem « usque dum, » non quod tunc etiam non munda manserit, sed modo loquendi Scripturis usurpato, quo donec et usque saepe tem, pus infinitum significant, ut est illud Matth. I: « Donec peperit filium suum primogenitum, » et illud Matth. XXVIII: « Ego vobiscum sum usque ad fines saeculi. » De cujusmodi locis pluribus pulcher est tractatus apud Hieron. contra Helvidium. Manifestum est interim ex his verbis, quod etiam in castris Holophernis, usque ad vesperam jejunarit Judith, quo ejus magis exaudiretur oratio. Unde Chrysostomus ex variis in Matth. locis hom. 10: « Dum laetitia (inquit) vultus Judith tegitur, de hoste triumphum victoriae reportavit. »
 « Et factum est quarto die, Holophernes fecit coenam servis suis, et dixit ad Varao ennuchum suum, » etc. Nunc transit ad occasionem, qua usa est Judith ad caedem Holophernis. Videtur autem celebrasse hanc coenam ipse tanquam nuptialem, ut pote qui in animo haberet ipsi nocte sequenti connubere. Instabat autem hic maximum Judith castitati periculum, nisi Deus juvaret: Utique, inquit de Offic. lib. III Ambrosius non expavit mortis periculum; sed nec pudoris, quod est gravius bonis feminis, non unius ictum carnificis, sed nec totius exercitus tela formidavit, stetit inter cuneos bellatorum femina, inter arma victricia, secura mortis. Honestatem igitur secuta est Judith, et dum eam sequitur, utilitatem invenit. Honestatis enim fuit prohibere ne populus profanis se dederet, ne ritus patrios et sancta proderet, ne sacras virgines, viduas, graves pudicas matronas barbaricae subjiceret impuritati, ne obsidionem deditione solveret; honestatis fuit se malle pro omnibus periclitari, ut omnes eximeret periculo. Hoc autem hic notandum, quod Graecus codex paulo aliter in hunc legat modum: « Et dixit Varoa eunucho, qui erat praefectus super omnia quae ejus, » atque sic etiam olim lectum fuisse Barua nempe aut Baroa, non Varao, ut noster legit textus, patet vel ex Severo Sulpicio, Historia Sacra, libro secundo, ubi suam sententiam, qua existimat historiam hanc contigisse diu post historiam Esther, sub Ocho rege, qui post Artaxerxem vicit Longimanum, eo vel maxime confirmat argumento, quod Baquas spado ipsius Ochi natione Aegyptius injuriam, quam ille regi Aegyptiorum irridendo eum fecerat, devicta Aegypto morte regis ultus sit, Historia autem haec meminerit cujusdam Baquae et hoc cap. II et sequent. Sicut interim ille tali argumento suam confirmat sententiam, simili plane et nostram licebit confirmare (ut in praefatione diximus), eo quod clarius ille Hystaspis, sub quo contigisse dicemus historiam, praefectum quemdam habuerit Baquae nomine, per quem (teste Sabellico) necem Oliganis cujusdam procuravit vitae suae insidiantis.
 
 
-[0626D] {#pl.109.0626d}
+[626D] {#pl.109.626d}
 « Cui Judith: Quae ego sum, ut contradicam Domino meo, » etc. Possunt haec verba intelligi illusorie dicta, et ambigue loquendo, illusorem ipsum decepisse. Intelligebat enim Vagao aut Baques (ut codex Graecus) eam loqui de Holopherne, ipsa vero locuta videtur de Domino Deo.
 « Et surrexit et ornavit se vestimentis suis, et ingressa stetit ante faciem ejus, » etc. Ornavit se tanquam sponsa, jam sponso matrimonio jungenda. Paulo interim latius hic exspatiatur codex Graecus in hunc modum. « Ornavit se vestimento suo, et omni ornatu muliebri, et introivit ancilla ejus, et stravit ei ante Holophernem in terram pelles, quas acceperat a Bagoa ad quotidianum usum vitae suae, ut reclinata manducaret super illas, et ingressa accubuit Judith. « Cor autem Holophernis concussum est, » etc. Hoc est nimio ardore libidinis commotum quanquam autem etiam istud accipiatur, ut eam voluerit tanquam uxorem cognoscere, id tamen facturus est ardore libidinis, non spe prolis.
 
 
-[0627A] {#pl.109.0627a}
+[627A] {#pl.109.627a}
 « Et dixit Judith: Bibam, domine, quoniam magnificata est anima mea hodie, » etc. Videbat enim appropinquare horam liberationis populi: Paratur (inquit Augustinus sermone ducentesimo vigesimo octavo) convivium regi, Judith interesse jubetur, illa consentit, ut vincat, accedit ad convivium, nihil de cibis aut poculis hostium gustatura, quae suis utensilibus voluit esse contenta. Quamvis ille bellator armorum tam castae feminae male sanus attenderet vultum, illa tamen quare venerat, de ejus capite cogitabat, quo sublato ea fortis civibus subveniret, et multa capita liberaret, defenderet, vindicaret.
 « Et jucundus factus est Holophernes ad illam, bibitque vinum multum nimis, » etc. Ut pote qui ex ardore libidinis jam perdiderat discretionem cavendi sibi ab excessu vini. Vino autem (inquit Hieronymus, libro tertio in Epistolam ad Galatas) sensus hominis evertitur, pedes, caput, mens vacillat, libido succenditur. Unde Apostolus Ephesaeorum quinto. « Nolite inebriari vino, in quo est luxuria. » Habet unusquisque suae sententiae potestatem, ego Apostolum sequor, in vino esse luxuriam, in vino ebrietatem; ebrietatem autem in luxuria inter carnis opera numerari, nec ille potest negare, qui eisdem passionibus vincitur. Est autem eadem de re, de ebrietate nempe vitanda, pulcherrimus sermo Aug. 231 de tempore.
 
 ### CAPUT XIII. Ebrii Holophernis Judith caput proprio ipsius ense abscidit, quod ad concives efferens, ad gratiarum hortatur actiones.
 
 
-[0627B] {#pl.109.0627b}
+[627B] {#pl.109.627b}
 CAPUT XIII. Ebrii Holophernis Judith caput proprio ipsius ense abscidit, quod ad concives efferens, ad gratiarum hortatur actiones.
 « Ut autem sero factum est, festinaverunt servi illi ad hospitia sua, et conclusit Vagao ostia cubiculi, et abiit. Erant autem omnes defatigati a vino, eratque Judith sola in cubiculo, » etc. Praemissa hic dispositione ad Holophernis interfectionem, mox subjungetur ejus jugulatio; magnam autem hic sobrietatis commendationem, et e contra, ebrietatem quanta sequantur incommoda, hinc est advertere. Unde Ambr. sup. in dict. lib. de Vid. Temperantia, inquit, est virtus feminarum, qua inebriatis vino et somno sepultis abstulit vidua gladium, exacuit manum, bellatoris abscidit caput, per medias hostium acies intemerata processit. Advertatis igitur, quantum mulieribus nocere possit ebrietas, quando viros vina sic solvunt, ut vincantur a feminis. Nam si Judith bibisset, dormisset cum adultero; sed quia non bibit, haud difficile ebrios exercitus unius sobrietas et vincere potuit, et illudere.
 
 
-[0627C] {#pl.109.0627c}
+[627C] {#pl.109.627c}
 « Dixitque Judith puellae suae ut staret foras ante cubiculum, » etc. Valde prudenter opus quod conceperat, aggressa est; exisse autem oportuit cubiculum, ut hoc illi nuntiaret, cum ipsam solam in cubiculo fuisse in praecedent. dictum sit, ipsaque ita ad observandum ne quis superveniat foris, relicta rursum introiit; regressa autem sciens orationem ad omne opus utilem, rursus ad orationes confugit, et dicit:
 
 
-[0627D] {#pl.109.0627d}
+[627D] {#pl.109.627d}
 « Confirma me, Domine Deus Israel, et respice in hac hora ad opera manuum mearum, ut sicut promisisti, Hierusalem civitatem tuam erigas, » etc. Ac si dicat: Cum in hujusmodi factis soleat mens potissime mulieris multum expavescere, confirma mentem et manus, ut quod propositum est opere compleam, idque ut promissa tua effectum consequi possint, quibus per prophetas sicut etiam ob peccata delenda, ita post poenitentiam iterum reaedificandum promisisti, per Isaiam nempe, Jeremiam, Zachariam, Aggaeum et alios.
 « Cumque evaginasset pugionem, apprehendit comam capitis ejus et bis percussit in cervicem ejus, et abscidit ejus caput, » etc. Aug. saepius dicto sermone ducentesimo vigesimo octavo pro bis, tertio legit: Ubi, inquiens, sagina convivii fines excessit, et gravis calicibus somnus successit, videns Judith, inimici corporis inclinatas ebrietate cervices, surgens, ipsius cruentum arripuit collum, comam quoque barbari capitis manu occupavit. Domine, inquit, confirma brachium meum, et percussit tertio in collo ejus, et amputavit caput ejus. Exiens foras tradidit illud puellae, et misit in peram. Et post pusillum exivit foras quasi ad orationem secundum consuetudinem. Ecce castitas. Orationis favore castitas proprium pudorem servavit intactum et quietum, decepitque alienum. Jacet inclusum cadaver, et jam foris est caput.
 
 
-[0628A] {#pl.109.0628a}
+[628A] {#pl.109.628a}
 « Et evolvit corpus ejus truncum, » etc. Interpretatur hoc Lyranus ac si de lecto volverit ad terram, ut ne quis interior statim caedem factam adverteret. Sed cum cap. seq. Vagao dicatur primum plausum fecisse manibus ante cortinam, non videtur id fuisse factum, fortassis enim evolvisse dicenda est e conopaeo quod secum abstulit.
 « Et dixit Judith a longe custodibus murorum, » etc. Hactenus descripta est caedes Holophernis; nunc describitur ejus manifestatio, quomodo nempe primum a custodibus intromissa, deinde a senioribus, a sacerdotibus, et toto populo honorifice excepta sit, eo quod speraverunt, id est, metuerunt maxime (secundum illud Virgilii magnum sperare, id est, metuere dolorem) ne reverteretur. Jam itaque intromissa, toto populo circumstipata:
 
 
-[0628B] {#pl.109.0628b}
+[628B] {#pl.109.628b}
 « Ascendens in eminentiorem locum jussit fieri silentium, » etc. Commoditatem omnem et opportunitatem quaerit, quo possit audiri facilius a toto populo, et ita omnes ad gratiarum actiones incitare. Astruit autem hunc reditum ejus pulchris verbis loco saepius dicto August.: Cum palmifera castitate Judith ad cives sollicite festinat, nec prohibetur regressu, cui quasi ad orationem ante ire erat concessum. Jam recipit attonita civitas tantae victricis palmas triumphales, jam luctus convertuntur in gaudium, jam portae plenissima securitate panduntur, jam pendet muris victoribus caput, ubi enim assiduis pulsata orationibus coelum, potentia semper calcatur armorum. Ecce gloriosae feminae castitatem servavit oratio, et hostem servare non potuit multitudo, integram civitatem una femina valuit vindicare, et tantus exercitus regem non potuit custodire.
 
 
-[0628C] {#pl.109.0628c}
+[628C] {#pl.109.628c}
 « Cumque omnes tacuissent, dixit Judith: Laudate, omnes, Dominum Deum nostrum, » etc. Sciens omnem illius victoriae triumphum Deo ascribendum, ad gratiarum hortatur populum actionem, quo facto, et caput illis ipsius Holophernis, et conopaeum in confirmationem dictorum demonstrat. Quo facto:
 « Vivit Deus, inquit, quoniam custodivit me angelus ejus, et hinc euntem, et ibi commorantem, » etc. Ne fortasse suspicio oriretur aliqua, quod ab Holopherne, aut alio quopiam damnum suae castitatis passa esset, juramento id nunc coram omni populo confirmat, orationem suam finit quam coeperat, ita concludens laudibus Domini Dei et adhortatione ad confessionem laudis ejus, et gratiarum actionem, pro tanta et tam subita, tamque mirabili victoria.
 
 
-[0628D] {#pl.109.0628d}
+[628D] {#pl.109.628d}
 « Universi autem adorantes Dominum, dixerunt ad eam: Benedixit te Deus in virtute sua. » etc. Jam sequitur commendatio et benedictio Judith, primum per populum universum, deinde et per principem populi, qui ubi inter caetera dicit:
 « Qui te direxit in vulnera capitis principis inimicorum nostrorum, » etc. Legit codex Graecus, et, ut videtur, convenientius, in singulari numero, in vulnus capitis, et caetera, quanquam interim etiam bis in carnem ejus percutiendo verisimile sit eam plura vulnera inflixisse.
 « Ut non recedat laus tua de ore hominum, qui memores fuerint virtutis Domini, » etc. Ipsa enim ab hominibus laus homini justo, quantacunque provenerit, non ibi esse debet (inquit Augustinus super illud CXVIII Psalm.: Averte oculos meos ne videant vanitatem) finis boni, sed etiam ipsa referenda sunt ad laudem Dei, propter quae bona faciunt viri boni.
 
 
-[0629A] {#pl.109.0629a}
+[629A] {#pl.109.629a}
 « Porro Achior vocatus venit, » etc. Non habet hoc Graecus paraphrastes hoc loco, sed capite sequenti statim post principium, ubi de Achior fit mentio, istud illis verbis proponitur, et certe ordo ille multo videtur convenientior.
 « Videns autem Achior caput Holophernis, angustiatus prae pavore, » etc. Non prae pavore angustiatus fuit, ut pote ille jam liberatus a timore mortis, sed potius prae nimio stupore et admiratione consternatus fuit, ut fere fieri videmus, ubi nuntiari contingit subitos aliquos casus, qui laetitiae causa nobis sint, multum enim mirabile, per manum feminae tantum facinus perpetratum, unde statim deliquium quoddam animae passus est, id enim significat, quod habemus:
 « Et aestuavit anima ejus, » pro quo tamen quaedam exemplaria legunt, haesitavit, postquam ad se ipsum reversus est, velut de somno quodam laethargico expergefactus.
 
 
-[0629B] {#pl.109.0629b}
+[629B] {#pl.109.629b}
 « Adoravit eam et dixit: Benedicta tu a Deo tuo in omni tabernaculo Jacob, » etc. Adoravit eam sicut Abraham in Gen. dicitur adorasse populum terrae, non adoratione latriae (inquit August. quaest. serm. 61), sed duliae, ut vocant.
 
 ### CAPUT XIV. Holophernis capite in muro suspenso, Achiorque circumciso, Judaei irruunt in Assyrios, qui cum Holophernem excitarent, mortuum invenerunt.
@@ -569,24 +568,24 @@ CAPUT XIV. Holophernis capite in muro suspenso, Achiorque circumciso, Judaei irr
 « Dixit autem Judith ad omnem populum. Audite me, suspendite caput hoc super muros nostros, eritque cum exierit sol, accipiat unusquisque arma sua, » etc. Post perpetratam necem Holophernis Judith ad destructionem exercitus ejus populum adhortatur, quoque magis hostium animos frangat, ut caput e muris suspendatur, praecipit. Suspenso enim Holophernis capite (inquit Ambros. de Viduis) quod virorum consilio non potuit excogitari, suorum erexit animos, hostium fregit, suos pudore excitans, hostes quoque pudore percellens, eo quod caesi sint et fatigati. Ita unius viduae temperantia atque sobrietas, non solum naturam suam vicit, sed quod est amplius fecit viros etiam fortiores.
 
 
-[0629C] {#pl.109.0629c}
+[629C] {#pl.109.629c}
 « Tunc exploratores necesse est ut fugiant ad principem suum, » etc. Ut pote sine cujus voluntate non liceat bellum committere; non solum enim bellare (inquit Histor. de bello Judaico), sed etiam vincere sine duce, apud Romanos erat vituperabile.
 « Tunc Achior videns virtutem quam Deus fecit Israel, » etc Hic primum, ut supra dictum est, resumuntur quae capite praecedenti de Achior dicta sunt, quibus ista subjunguntur; describitur autem hic quomodo visis mirabilibus divinis opibus, relicto gentilitatis ritu, Deo crediderit, et circumcidi se jusserit Achior, ita ut inter proselytos constitutus fuerit tam ipse quam omnes ejus posteri.
 
 
-[0629D] {#pl.109.0629d}
+[629D] {#pl.109.629d}
 « Mox autem ut ortus est dies, suspenderunt super muros caput Holofernis, » etc. Interposita circumcisione Achior, quomodo effectum suum sit sortitum consilium Judith explicatur, quomodo nempe capite e muro suspenso, exercitu gregali in castra hostium irrumpunt.
 « Quod videntes exploratores ad tabernaculum Holophernis cucurrerunt, » etc. Jam mors Holophernis manifestatur, quomodo facta sit describitur eodem nempe ordine, quo Judith praedixerat.
 « Nullus enim audebat cubiculum virtutis Assyriorum pulsando aut intrando aperire, » etc. Virtus Assyriorum princeps militiae eorum dicitur, in quo robur exercitus consistere existimabant, sicut virtus corporis naturaliter existit in corde. Unde Vegetius de Re Militari: Sicut cor est in medio corporis, ita princeps in medio exercitus debet collocari. Cum itaque appropinquantes viderent isti Judaeos quod alioqui facere non audebant, conati sunt exsequi; congregati itaque principes, ac tribuni exercitus, cubicularios, ut pote qui familiarius ingredi possent, aggressi sunt.
 
 
-[0630A] {#pl.109.0630a}
+[630A] {#pl.109.630a}
 « Intrate et excitate illum (inquientes), quoniam egressi mures de cavernis suis ausi sunt provocare nos ad bellum. » Uti vides, quam contemptibiliter et opprobriose de Judaeis loquuntur, sed mox poenas sui opprobrii daturi.
 « Tunc ingressus Vagao cubiculum ejus, etc., cum nullum motum jacentis sensu aurium caperet, accessit proximus ad cortinam, et elevans eam, vidensque cadaver, » etc. Paucis explicat quomodo ad imperium ducum exercituum, ipse Baques, sive Vagao, tanquam primus cubicularius tabernaculum Holophernis ingressus, mortuum Holophernem et truncum cadaver sine capite reperit, etiam Judith in fugam versa, unde et exclamavit:
 « Una mulier Hebraea fecit confusionem in domo Nabuchodonosor, » etc. Ac si dicat: Nimis probrosum est nobis ita a muliere expositum; id enim maximi opprobrii loco semper fuit habitum. Unde et Judicum IX Abimelech a muliere lapidis ictu vulneratus, per armigerum suum se jussit interfici, ne diceretur quod mulier interfecisset eum.
 
 
-[0630B] {#pl.109.0630b}
+[630B] {#pl.109.630b}
 « Quod dum audissent principes virtutis Assyriorum, sciderunt omnes vestimenta sua, » etc. Jam describitur confusio, et turbatio totius exercitus Holophernis, quod etiam in causa fuit, ut minus se praepararent ad resistendum irrumpentibus Israelitis; turbati enim minus provident, teste Philosopho. Scindere autem vestimenta, usitatius est in Scripturis; quod fieri solebat, tum ob tristitiam nimiam, tam ob indignationem, tum ob perturbationem, quam ut explicatione sit opus.
 
 ### CAPUT XV. Fugiunt Assyrii persequentes Judaeos, qui inde spolia colligentes valde laetati sunt, unde Judith a populo, et Joachim summo pontifice benedicitur.
@@ -594,89 +593,89 @@ CAPUT XV. Fugiunt Assyrii persequentes Judaeos, qui inde spolia colligentes vald
 « Cumque omnis exercitus decollatum Holophernem audisset, fugit mens et consilium ab eis, » etc. Cognita Holophernis decollatione, tunc exercitus ejus consternatus in fugam se proripit; et usque adeo unus alterum praevenire conabatur, ut omnia sua ornamenta, thesaurosque omnes diripiendos reliquerit ab hostibus.
 
 
-[0630C] {#pl.109.0630c}
+[630C] {#pl.109.630c}
 « Videntes itaque filii Israel fugientes, secuti sunt illos, descenderuntque clangentes tubis, et uluiantes post ipsos, » etc. Cognita itaque fuga Assyriorum Judaei, magna festinatione ipsos insequuntur, ad majorem terrorem eorum, ut in signum victoriae tubis clangentes, non secus ac olim Gedeon, Judicum cap. VII, contra Madianitas pugnaturus tubis, et lampadibus se armans eos exterritos superavit.
 « Misitque Ozias nuntios per omnes civitates et regiones Israel, » etc. Ut quam paucissimi hostium fuga possent evadere, non contentus suis vibus Ozias, ad omnes misit terminos Israel nuntios, quibus ut eos persequerentur hortabatur. Ad nuntium itaque ipsius omnes paratissimi ad extremos usque fines persecuti sunt. Latius autem ista prosequitur in hunc modum Graecus paraphrastes: « Et misit Ozias in Beromasthen, et Bebe, et Chobe, et Cota et in omnem terminum Israel, qui annuntiarent ea quae facta erant, et ut omnes diffunderentur super inimicos in interitum eorum. Ut autem audierunt filii Israel, unanimiter ceciderunt eos usque Chobe. Similiter autem et qui ex Hierusalem advenerunt, et ex omnibus montanis et qui in Galaad, et qui in Galilaea, dissipaverunt eos plaga magna usquequo praeterierunt Damascum et fines ejus. »
 
 
-[0630D] {#pl.109.0630d}
+[630D] {#pl.109.630d}
 « Reliqui autem qui erant in Bethulia ingressi sunt castra Assyriorum, » etc. Residui qui remanserant in Bethulia intrantes castra hostium, spoliis et praeda eorum repleti sunt; tantus enim fuit in castris hostium thesaurus, tantaque omnium omnis generis ornamentorum vis, ut etiam omnibus illis quotquot inhabitabant Bethuliam, daretur; reliqui etiam qui eos ad extremos usque fines erant persecuti, jam revertentes abunde satis invenerunt, quo et ipsi onusti praeda in patriam quisque suam evaserit, id enim est quod subditur:
 
 
-[0631A] {#pl.109.0631a}
+[631A] {#pl.109.631a}
 « Hi vero qui victores reversi sunt ad Bethuliam, et omnia quae illorum erant abstulerunt secum, » etc. Ac si dicatur praeda, quam isti reversi adhuc invenerunt, residua, nullo pacto comparanda fuit, et multo major praeda quam alii abstulerant, ita ut omnes ditescerent de praedationibus ipsorum.
 « Joachim autem summus pontifex, de Hierusalem venit in Bethuliam cum universis presbyteris suis, » etc. Quod idem sit ejusdem nomen Joachim et Eliachim, satis superque declaratum est, tum supra IV cap., tum latius in praefatione. Notandum autem hic quali honore Judith affecta sit, ita ut videndi ejus gratia tantum, tum summus pontifex, tum universi sacerdotes Bethuliam venirent.
 « Quae cum exiisset ad bellum benedixerunt illam omnes, » etc. Prima facie videtur velle textus, quod veniens eo pontifex ipsam inibi non reperit, ut pote ad bellum profectam, atque ideo commodior mea sententia erit lectio si legatur: Quae quod exisset ad bellum, etc. Ut explicetur causa benedictionis, qua benedixerunt illi; benedictio autem ipsa satis manifesta est, in qua interim hoc notandum, quod castitati ejus ascribat, quod a Deo exaudita fuerit; unde notandus est hic locus in encomium castitatis.
 
 
-[0631B] {#pl.109.0631b}
+[631B] {#pl.109.631b}
 « Porro autem universa, quae Holophernis fuisse probata sunt, dederunt Judith, » etc. Postquam benedixerunt illi, tam pontifex quam universus populus acclamando Amen, sive, Fiat, fiat, spiritualiter, benedictio etiam temporaliter Judith impenditur dando illi omnia ea quaecunque ad Holophernem pertinuerant; esse enim etiam quamdam temporalem benedictionem, patet ex illo Gen. XXX quod dixit Jacob ad Laban: « Dives effectus es, benedixitque tibi Dominus ad interitum meum. »
 
 
-[0631C] {#pl.109.0631c}
+[631C] {#pl.109.631c}
 « Et omnes populi gaudebant cum mulieribus, et virginibus, et juvenibus in organis et citharis. » Nomen organi in Scripturis usitatum est, hinc illud Psalm. CL: « Laudate eum in chordis et organo, » et illud Job XXI: « Tonant tympanum et citharam, et gaudent ad sonitum organi, » et similia multa. Organa tunc in primis per excellentiam dicuntur omnia musicorum instrumenta, secundum August. super Psalmum LVI et CXX. Quale autem sit peculiare illud instrumentum omnibus notum est. Paulo interim diversa et magis sonora fuisse patet ex epistola Hieronymi ad Dardanum de variis musicorum instrumentorum generibus, ubi de organo agens, de duabus (inquit) elephantorum pellibus concavum conjungitur, et per duodecim fabrorum sufflatoria compulsatur, per quemdam cytharae aereae in sonitum nimium, quas in modum tonitrui concitat, ita ut per mille passuum spatia sine dubio sensibiliter utique et amplius audiantur. Sic apud Hebraeos de organis, quae ab Hierusalem usque ad montem Oliveti et amplius sonantur, et audiuntur, comprobatur. Duo interim genera organorum a plerisque esse dicuntur, primum quod praediximus, et aliud quod de peregrinatione populi Israelitici apud Babylonios scribitur: « Super flumina Babylonis, » etc. Citharae etiam in Scripturis frequentissima est mentio, ut locis jam dictis, et rursum Psalm. XLII: « Confitebor tibi in cythara Deus Deus meus, » et alibi saepius, ita ut dicto loco scribat idem Hieron. cap. praeced. consuetudinis esse apud Hebraeos. Est autem idem instrumentum quod lyra appellatur, unde ubi LXX legunt Psalm. CL: « Laudate eum in psalterio et cythara, » notat Chrysost. quosdam vertisse, per nablum et lyram. Scribit autem Hieron. effici in modum majusculae litterae Delta et chordis viginti quatuor componi, et per digitos variis vocibus, tinnulisque, ictibus et diversis modis concitari. Est autem simile psalterio, nisi quod, teste ibidem Hier., psalterium in modum clypei tantum chordis componatur secundum illud Psalm. XXXI: « Psalterio decem chordarum psallam tibi. » Unde dictis locis, et rursum Psalm. LVI fere, psalteria ponuntur, tum dicitur ibi: « Exsurge, psalterium et cythara. » Interim et illud interesse dicit tam Hieron. quam August., Chrysost., et ideo super psalm. CXLIX et CL, item August. super psalm. XXXII et XXXVI, quod cythara desursum percutitur, psalterium sursum; cythara deorsum habet concavum, psalterium desursum, illud concavum lignum, quod pendet et tactum resonat, quia concipit aerem psalterium superiore parte, cythara in inferiore parte illud habeat.
 
 ### CAPUT XVI. Cantat canticum Judith ob victoriam, quo populum ad gratiarum adhortatur actionem, et tandem plena dierum moritur.
 
 
-[0632A] {#pl.109.0632a}
+[632A] {#pl.109.632a}
 CAPUT XVI. Cantat canticum Judith ob victoriam, quo populum ad gratiarum adhortatur actionem, et tandem plena dierum moritur.
 « Tunc cantavit canticum hoc Domino Judith dicens: Incipite Domino in tympanis, cantate Domino in cymbalis, modulamini illi psalmum novum, » etc. Adversarii dejectione et fidelis populi liberatione exsultans cantisum hoc spiritu inspirata divino Judith decantat. Fuit enim ab initio fidelibus id consuetudinis ut parta victoria statim canticum aliquod componerent, quo perpetua rei contineretur memoria. Quale est in primis illud canticum Moysi: « Cantemus Domino, » etc. Exodi XV, quod Maria soror Moysi tympano in manu sumpto, in eumdem fere modum quo Judith ad excitandas in laudem Dei reliquas etiam feminas decantasse ibidem legitur. Tympana autem et cymbala instrumenta sunt, multum in Scripturis usurpata. Tympana quidem omnibus nota, quae de sono extensoque corio facta, una ex parte plana, intus vacua baculo pulsantur, quae in manibus fere mulierum portari solent, teste Hieronymo supra loco citato. Cymbala vero etiam nota sunt, olim in sacris Cybelis matris deum multum usurpata, quae bacillo sic mutuo tangunt, ut certum edant sonum.
 
 
-[0632C] {#pl.109.0632c}
+[632C] {#pl.109.632c}
 « Dominus conteret bella, » etc. Ea nempe quae contra suum populum excitantur, ut patuit non solum in hac de qua agimus historia, verum et in Pharaone, Exodi decimo tertio; et in Amalech, Exodi decimo septimo; in regibus Chananaeorum, Josue decimo. Item in Sennacherib et octuaginta quinque illis millibus una nocte interfectis tempore Ezechiae; et alias frequentissime.
 « Qui posuit castra in medio populi sui, ut eripiat nos de manu omnium inimicorum nostrorum. » Interprete Hugone de Sancto Victore locum hunc de custodia angelorum quo ex Genesi, cap. trigesimo secundo, Jacob de angelis sibi obviantibus dixit: « Castra Dei sunt haec, » et certe secundum nostrum textum, quis alius sensus conimode dari possit non video. Alio longe spectat, et clarior est codex Graecus, sic legens:
 « Quoniam in castris in medio populi eripuit me de manu persequentium me. » Ubi Deum laudat primum de liberatione sui, ac deinde ad liberationem populi enarrandam pergit, cum dicitur.
 
 
-[0632D] {#pl.109.0632d}
+[632D] {#pl.109.632d}
 « Venit Asur ex montibus ab Aquilone in multitudine fortitudinis suae, » etc. Assur vocat principem militiae, et exercitus Assyriorum Holophernem quem ita vocat a primo illo Assur de stirpe Noe, qui Genes. cap. decimo dicitur egressus de terra Chanaan aedificasse Niniven, a quo dicti sunt Assyrii, « Dixit se incensurum fines meos, » etc. Enumerata potentia et magnitudine exercitus ejus, jam minas ejus paucis prosequitur; omnia haec enim, quanquam Judaeis interminatus fuerit, nihil tamen eorum suum effectum est sortitum, unde et addit adversativum.
 « Dominus autem omnipotens monuit eum. » etc. Sicut in aliis innumeris, sic et hoc loco manifestum est, non multum fuisse curiosum interpretem Gram maticalium regularum, nisi fortasse mendum esse dicamus; nihil autem sibi, sed Domino totam victoriam tribuit, idque oratione quali potest; non enim sufficit mortalis eloquentia, inquit Augustinus loco supra citato, justorum omnium orationes eximias atque triumphos, praeclarasque referre virtutes, quas omnipotens Deus dedit eis, quibus solet conferre victoriam, qui viros et feminas vigere permisit, et insidiosos exercitus capite sublato mundavit; recitat autem quam potest brevissime totam, sicut contigit, historiam, quae quoniam ex praecedentibus manifesta est, paucissimis perstringemus.
 
 
-[0633A] {#pl.109.0633a}
+[633A] {#pl.109.633a}
 « Horruerunt Persae constantiam ejus, et Medi audaciam ejus, » etc. Est etiam iste locus notandus contra Zieglerum. Tempore enim suo, Nabuchodonosor ille, qui tempore Josiae claruit, non habuit Persas sibi subjectos, quin quod paulo post filii ejus a Cyro Persa impio exuti sint, Darius autem noster Hystaspes, tam Persis, quam Medis, et Assyriis imperavit, sub quo jam vigebat monarchia Persica.
 « Adonai, Domine, Deus magnus es tu, » etc. Hic idem videre est quod dicit Hieronymus super illud psalmi: Domine Deus noster, quod cum in Hebraeo legitur, nomen Deus geminatum, primum sit tetragrammaton, secundum vero sit Dei commune, id quod ostendendum hoc modo; Adonai Domine, Adonai enim Hieronymus Exodi sexto transtulit pro nomine Dei tetragrammaton, id est, quatuor litterarum, quanquam alibi fere interpretetur Dominus. Unde et ipse epistola ad Marcellum inter varia Domini nomina mystica istud enumerans, Dominus interpretatur. Notandum autem quod quatuor istae litterae hujus nominis, sc. he, vau, he, iod, non sint compactae ad hoc, ut ex eis dictio aliqua formetur, et idcirco nomen esse ineffabile, quod Hebraeis revera ineffabile dici videatur, quod tunc eis revelatum non fuerit Trinitatis sacramentum, etsi litteris fuerit adumbratum. Hinc Exodi sexto, « Et nomen meum, he, vau, he, iod, non indicavi eis » quod si in syllabas cogeretur, pronuntiareturque, esse vel essentiam, aut generationem significaret. Nec ignorandum quod iod, nun, daleth, aleph, Adonai, Domini mei, numero multitudinis significet, quando scribitur eisdem litteris, et punctis quibus pronuntiatur; in translatione autem Chaldaica, pro hoc nomine Dei tetragrammaton semper ponitur triplex iod ad mysterium Trinitatis significandum, ut videtur.
 
 
-[0633C] {#pl.109.0633c}
+[633C] {#pl.109.633c}
 « Montes a fundamentis manebunt cum aquis, » etc. Alludere videtur ad extremum judicium, quo imminente, ut est Lucae vigesimoprimo, « in terris erit pressura gentium prae confusione sonitus maris et fluctuum, et montes, et petrae, sicut cera liquescent igne conflagrationis. »
 « Qui autem timent te, magni erunt per omnia. » Latius istud in hunc modum legit Graecus Paraphrastes. Timentibus autem te tum propitiaberis, quoniam parum tibi omne sacrificium in odorem suavitatis et minimus omnis adeps in holocaustum tuum, at qui timet Dominum, magnus semper. Et sic erit idem istud cum illo Psalmi. « Sacrificium autem et oblationem noluisti, » et illo quod dixit Samuel ad Saulem, « Melior est obedientia, quam victimae, etc.
 
 
-[0633D] {#pl.109.0633d}
+[633D] {#pl.109.633d}
 « Vae genti insurgenti super genus meum, » etc. Jam velut spiritu quodam prophetico omnibus iis qui fideles prosequuntur judicium minatur extremum, et damnationem aeternam. Unde et subdit:
 « Dabit enim ignem et vermes in carnes eorum, » etc. Sic enim fere Scriptura ubique designat poenas inferni, ipsasque his nominibus notat, quale et illud Isaiae ultimo: « Vermis eorum non morietur, et ignis non exstinguetur, » id est enim quod et hic subdit: « Ut crucientur et sentiant usque in sempiternum. » Quod quomodo fieri possit, ut nempe semper ardeant corpora damnatorum, et nunquam tamen consumantur, quomodo autem id fiat tractans Augustinus libro vigesimo primo de Civitate Dei, capite primo, secundo, tertio, « Hoc erit tunc in corporibus, inquit, damnatorum, quod nunc esse scimus in animis hominum, quod nempe dolorem pati possit animus, mori non possit. » An autem ille ignis corporeus sit, tractans ibidem capite decimo: « Cur non dicamus, inquit, quanquam miris, tamen veris modis etiam spiritus incorporeos posse poena corporalis ignis affligi, si spiritus hominum etiam ipsi profecto incorporei, et nunc potuerunt includi corporalibus membris, et tunc poterunt corporum suorum vinculis insolubiliter alligari. » Gehenna itaque illa, quae stagnum ignis, vel sulphuris alibi dicitur, corporeus ignis erit, et cruciabit damnatorum corpora. » Si quaeratur autem ubi, et qualis sit ignis ille, respondet ibidem capite decimo sexto Augustinus: Ignis aeternus cujusmodi sit, et in qua mundi vel rerum parte futurus sit, hominem scire arbitror neminem, nisi forte cui Spiritus divinus ostendit. » Finito autem cantico Judith jam commemorato, redit iterum auctor libro primo ad historiae continuationem.
 
 
-[0634B] {#pl.109.0634b}
+[634B] {#pl.109.634b}
 « Et factum est post haec, omnis populus post victoriam venit in Hierusalem adorare Dominum, » etc. In gratiarum actionem profectus est omnis populus in Hierusalem, quo ubi venere et purificati sunt aqua lustrationis secundum formam descriptam Numerorum decimo nono. Holocausta et incensa Domino obtulerunt, secundum facultates quisque suas.
 « Porro et Judith universa vasa bellica Holophernis, quae dedit illi populus, et conopaeum, quod sustulerat de cubili ejus, obtulit in anathema oblivionis. » Notanda est hic reverentia erga Deum ipsius Judith, quae non ausa est sibi conservare spolia sibi jure data, sed obtulit ea Deo et sacerdotibus in Hierusalem, idque in anathema oblivionis, id est, ea conditione, ut eis nemo unquam uteretur, sed asservarentur tantum in memoriam perpetuam tantae tamque mirabilis per feminam factae victoriae.
 
 
-[0634C] {#pl.109.0634c}
+[634C] {#pl.109.634c}
 « Erat autem populus jucundus secundum faciem sanctorum, » etc. Istud additur, ne existimetur gaudio dissolutior fuisse factus iste populus, sed potius devote, et in Domino gavisus fuisse secundum illud Apostoli: « Semper in Domino gaudete. » Illud enim secundum faciem sanctorum idem est, ac si dicat: sicut decet sanctos.
 « Et Judith praeclarior erat universae terrae Israel. » Eclipsis esse videtur, et supplendum, universae terrae mulieribus, aut simile quidpiam.
 « Erat autem virtuti castitas conjuncta, » etc. Nunc ostendit quomodo reliquae vitae suo tempore non minus sanctam et castam, quam antea a principio viduitatis vitam egerit; nec elata victoria mens ejus in laqueos diaboli inciderit; erat interim diebus festis in magna gloria, non ex superbia, aut vana gloria, sed ad perpetuam commemorationem tanti beneficii.
 
 
-[0634D] {#pl.109.0634d}
+[634D] {#pl.109.634d}
 « Mansit autem in domo viri sui annis centum et quinque, » etc. Hunc locum nostra sententia contra Ziegleri plane confirmat sententiam, quomodo enim potuit Judith centum quinque annis manere in domo viri sui, quando annis non amplius quadraginta duobus, a tempore Josiae, et templum sit destructum, et omnis populus, tam Juda quam Israel in Babylonem ductus captivus.
 « Et defuncta est et sepulta cum viro suo in Bethuliam, et luxit eam omnis populus diebus septem. » Varia loca in Scripturis invenire est, quibus defunctos luxerunt proximi in vivis degentes. Sic Genesis vigesimo tertio, planxit et deflevit uxerem suam Saram Abraham. Sic Genesis trigesimo quinto, ob luctum quem fecit Israel eum filiis in morte Debborae nutricis Rebeccae appellatus est locus ille quercus fletus. Sic mortuo Jacob luxerunt cum Joseph omnes seniores domus Pharaonis; veneruntque ad aram Achad, quae sita est trans Jordanem; ubi celebrantes exsequias planctu magno atque vehementi impleverunt septem dies; et idcirco vocatum est nomen loci illius planctus Aegypti. Genesis ultimo, quod et in principio ejusdem capitis dicitur: « Flevitque tum Aegyptus illa septem diebus. » Sic Numerorum vigesimo. « Omnis multitudo videns occubuisse Aaron, flevit super eo triginta diebus, per cunctas familias suas. » Sic et Deuteronomii ultimo: « Mortuo Moyse, fleverunt Israel in campestribus Moab triginta diebus. » Unde de excessu fratris capite primo Ambrosius tractans, an lugendi sint mortui: « Non omnis infidelitatis, inquit, aut infirmitatis est fletus. Alius est naturae dolor, alia tristitia diffidentiae, et plurimum refert desiderare quod habueris, et lugere quod amiseris. Fecerunt et magnum planctum sui, cum patriarchae sepelirentur: lacrymae ergo probitatis sunt indices, non illiciti doloris. » Hinc et Chrysostomus homilia sexta super Joannem. « Non lugere, inquit, sed imprudenter lugere veto. Non sum immanis atque crudelis; video naturam dolere, et quotidianam requirere consuetudinem; non licet nullo affectu moveri nec lacrymari, sed leniter et prudenter, et cum Dei timore; » cujusmodi etiam plura videre est apud eumdem in fine homiliae trigesimae secundae super Matthaeum.
 
 
-[0635B] {#pl.109.0635b}
+[635B] {#pl.109.635b}
 Notandum est interim hic quod dicit Judith sepultam in Bethulia, idque contra toties repetitam sententiam Ziegleri, ad id enim quod statim diximus de destructione Hierosolymae, tum statim secuta tempora ipsius Josiae, quaerit ipse effugium, dicendo ipsam mansisse cum suis contribulibus, sicut et aliae multae reliquiae decem tribuum remanserant. Verum rursum obstat, quod capta Hierosolyma Nabuchodonosor omnem populum in captivitatem transtulit exceptis paucissimis, quibus Godoliam filius Archan praefuerat, ipsi non diu postea timentes Galilaeos, in Aegyptum migrarunt. Deinde posito quod parcitum fuisset quibusdam reliquiis decem tribuum, hinc non fit ullo pacto verisimile, quod Bethuliae parcitum fuisset, ob quam tantam cladem accepisset ipse ejusdem Nabuchodonosoris exercitus; hic vero dicitur sepulta in Bethulia: posset interim fortassis effugii quid ad ista reperire, sed plane ejus sententiam falsam arguit, quod sequitur:
 
 
-[0636A] {#pl.109.0636a}
+[636A] {#pl.109.636a}
 « Tunc autem omni spatio vitae ejus non fuit, qui perturbaret Israel, et post mortem ejus annis multis. » Quomodo enim non censebitur perturbatus Israel in tanta afflictione in Babylonem translatus, quod contigisse manifestum est, non amplius quam 42 annis a tempore Josiae. Si vero nostram de Dario Hystaspe sequamur sententiam, non invenimus perturbatum fuisse Israel ad tempora usque Machabaeorum sub Antiocho; nam quod vetuerit etiam ipso Philone teste post mortem Holophernis noster Artaxerxes sive Nabuchodonosor perfici templum, paucissimis annis id duravit, nempe tantum usque ad imperium Darii Longimani. Unde nec perturbatio vere dici posset.
 
 
-[0636B] {#pl.109.0636b}
+[636B] {#pl.109.636b}
 « Dies autem victoriae hujus festivitatis ab Hebraeis in numero sanctorum dierum recipitur, » etc. Magnam gratitudinem populi Israelitici ostendit ob victoriam a Deo tam mirabilem concessam, unde et anniversariam ejus memoriam instituerunt. Quomodo et Esther cap. LX institutum est, ut quartam decimam et quintam decimam mensis Adae pro festis susciperent.
 
 
-[109] {#pl.109.109}
+[109] {#pl.109.109.2}
 Videtur aliquid deesse.

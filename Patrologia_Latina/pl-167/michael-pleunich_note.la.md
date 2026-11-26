@@ -1,17 +1,17 @@
 ---
-id: pl.167.7706
-sigla: pl.167.note
+id: pl.167.7706.la
+work: pl.167.7706
 title: "Note"
-work: "Note"
 creator: "Michael Pleunich"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 167"
+authority-type: father
+edition: "PL 167"
 columns: "167"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7706.xml)"
 status: current
-anchors: "sigla.reference — {#pl.167.colN}"
+anchors: "migne-column — {#pl.167.colN}"
 ---
 
 # Note
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.167.colN}"
 **Author**: Michael Pleunich  
 **Series**: PL 167  
 **Columns**: 167  
-
 [167] {#pl.167.167}
 Nota
 CLARISSIMIS PLURIMUMQUE COLENDIS RECENTIS ISTIUS EDITIONIS PRIMIS SOCIIS MICHAEL PLEUNICH S. P. D.

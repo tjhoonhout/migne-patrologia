@@ -1,17 +1,17 @@
 ---
-id: pl.172.7148
-sigla: pl.172.letter-to-count-thomas
+id: pl.172.7148.la
+work: pl.172.7148
 title: "Letter to Count Thomas"
-work: "Letter to Count Thomas"
 creator: "Odo of Reims"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 172"
+authority-type: father
+edition: "PL 172"
 columns: "172"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7148.xml)"
 status: current
-anchors: "sigla.reference — {#pl.172.colN}"
+anchors: "migne-column — {#pl.172.colN}"
 ---
 
 # Letter to Count Thomas
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.172.colN}"
 **Author**: Odo of Reims  
 **Series**: PL 172  
 **Columns**: 172  
-
 [172] {#pl.172.172}
 Epistola ad Thomam comitem
 EPISTOLA AD THOMAM COMITEM De quodam miraculo S. Thomae apostoli

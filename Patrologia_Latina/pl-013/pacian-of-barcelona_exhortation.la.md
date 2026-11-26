@@ -1,17 +1,17 @@
 ---
-id: pl.013.7311
-sigla: pl.13.exhortation
+id: pl.013.7311.la
+work: pl.013.7311
 title: "Exhortation"
-work: "Exhortation"
 creator: "Pacian of Barcelona"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 13"
+authority-type: father
+edition: "PL 13"
 columns: "13"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7311.xml)"
 status: current
-anchors: "sigla.reference — {#pl.13.colN}"
+anchors: "migne-column — {#pl.13.colN}"
 ---
 
 # Exhortation
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.13.colN}"
 **Author**: Pacian of Barcelona  
 **Series**: PL 13  
 **Columns**: 13  
-
 [13] {#pl.13.13}
 Paraenesis
 SANCTI PACIANI PARAENESIS, SIVE EXHORTATORIUS LIBELLUS, AD POENITENTIAM.
@@ -70,5 +69,5 @@ XI. Scio quosdam ex fratribus et sororibus vestris cilicio pectus involvere, cin
 XII. Mementote, fratres, quia apud inferos exomologesis non est; nec poenitentia tunc tribui poterit, consumpto tempore poenitendi (Eccle. IX, 10; Eccli. XIV, 17) . Festinate, dum in vita estis, dum cum adversario iter facitis. Saeculares ecce ignes timemus, et carnificum ungulas expavescimus: comparate cum his aeternas torquentium manus, apicesque flammarum nulla aetate morientium. Rogo vos per Ecclesiae fidem, fratres: per sollicitudinem meam, per communes omnium animas obtestor et deprecor: ne pudeat in hoc opere; ne pigeat opportuna quam primum remedia salutis invadere, dejicere moeroribus animum, sacco corpus involvere, cinere perfundere, macerari jejunio, moerore conficere, multorum precibus adjuvari. In quantum poenae vestrae non pepercistis, in tantum vobis Deus parcet. Est enim mitis et patiens, et multae miserationis, 6 et qui sententiam flectat adversus malitias irrogatam (Joel. II, 13, sec. LXX) . Ecce promitto, polliceor, si ad Patrem vestrum vera satisfactione redeatis, nihil ulterius errando, nihil pristinis adjiciendo peccatis, dicendo etiam humile aliquid et flebile, Peccavimus in conspectu tuo Pater; jam non sumus digni nomine filiorum (Luc. XV, 22) : continuo de vobis et pecus illud recedet immundum, et siliquarum esca deformis. Continuo revertentes, et stola 7 vestiti, et annulus honorabit, et paternus iterum complexus accipiet. Ecce ipse loquitur: Nolo mortem peccatoris, quantum ut revertatur et vivat (Ezech. XVIII, 23; XXIII, 11) . Et iterum: Nonne, ait, qui ceciderit, resurget; et qui aversatus fuerit, convertetur (Jerem. VIII, 4) . Et Apostolus dicit: Potens est Deus statuere illum (Rom. XIV, 4) . Apocalypsis etiam septem Ecclesiis, nisi poenitentiam egerint, comminatur. Nec utique, non poenitentibus comminaretur, nisi ignosceret poenitentibus. Etiam ipse Deus dicit: Memento ecce unde cecideris, et age poenitentiam (Apoc. II, 5) . Et iterum: Cum conversus ingemueris, tunc salvaberis, et scies ubi fueris (Isa. XXX, 15, sec. LXX) . Nec quisquam adeo peccatricis animae vilitate desperet, ut se jam non necessarium Deo credat. Neminem nostrum perire vult Dominus: etiam modici et minimi requiruntur. Si non creditis, intuemini: ecce in evangelio drachma requiritur, et vicinis inventa monstratur. Ovicula, suppositis reportanda cervicibus, non est onerosa pastori. Super unum peccatorem poenitentiam agentem in coelis Angeli gaudent, et chorus coelestis exsultat. Heus tu peccator, rogare ne desinas: vides ubi de tuo reditu gaudeatur. Amen.
 
 
-[13] {#pl.13.13}
+[13] {#pl.13.13.2}
 Condere. A n condire? Cervulus ille . . . . Cervulum fuere. S. Hieronymus lib. de Viris illustr. cap. 106, inter varia Paciani opuscula, illud primo loco recenset, Cervus inscriptum: quod jamdiu interiit. Ludicri nimirum speciem exagitabat eo in opere S. Pater, de quo plura homines eruditi. Vide sis prae caeteris Cangii utrumque Glossarium verb. Κερβούκολος et Cervula. Al. coarctetur. [ID]. Sed nolo curari stomachum. Hoc . . . quid stultius. Legendum videtur cum Latinio: Sed nolo curari. Stomachandum hoc erat: sed videte quod stultius. Aethna Siculus et Ves. Lectionem editorum mendosam, Aethna et Lisaniculus et Ves. sic restituit, ut rescripsimus, ex veteri libro Carthusiae majoris Baluzius ad Cyprianum pag. 568 edit. Paris. Atque ita legendum conjecerat antea Latinius. [GALLAND]. Et qui sententiam flectat , etc. De hoc Joelis loco juxta LXX relato, videsis quae superius observabamus ad epist. 1, num. 5. [ID]. Stola vestiti . Ex contextu legendum videtur cum Tilio, stola vestiet. [ID].

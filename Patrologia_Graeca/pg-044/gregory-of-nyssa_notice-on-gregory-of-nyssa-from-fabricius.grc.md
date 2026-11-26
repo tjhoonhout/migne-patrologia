@@ -1,17 +1,17 @@
 ---
-id: pg.044.573
-sigla: pg.44.notice-on-gregory-of-nyssa-from-fabricius
+id: pg.044.573.grc
+work: pg.044.573
 title: "Notice on Gregory of Nyssa from Fabricius"
-work: "Notice on Gregory of Nyssa from Fabricius"
 creator: "Gregory of Nyssa"
 language: grc
 original-language: yes
-authority-type: patristic
-volume: "PG 44"
+authority-type: father
+edition: "PG 44"
 columns: "7–43"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Graeca (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pg/573.xml)"
 status: current
-anchors: "sigla.reference — {#pg.44.colN}"
+anchors: "migne-column — {#pg.44.colN}"
 ---
 
 # Notice on Gregory of Nyssa from Fabricius
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pg.44.colN}"
 **Author**: Gregory of Nyssa  
 **Series**: PG 44  
 **Columns**: 7–43  
-
 [7] {#pg.44.7}
 
 

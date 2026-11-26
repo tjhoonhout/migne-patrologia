@@ -1,17 +1,17 @@
 ---
-id: pl.125.5781
-sigla: pl.125.to-the-nobles-of-the-kingdom
+id: pl.125.5781.la
+work: pl.125.5781
 title: "To the nobles of the kingdom"
-work: "To the nobles of the kingdom"
 creator: "Hincmar of Reims"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 125"
+authority-type: father
+edition: "PL 125"
 columns: "125–1008A"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5781.xml)"
 status: current
-anchors: "sigla.reference — {#pl.125.colN}"
+anchors: "migne-column — {#pl.125.colN}"
 ---
 
 # To the nobles of the kingdom
@@ -19,78 +19,77 @@ anchors: "sigla.reference — {#pl.125.colN}"
 **Author**: Hincmar of Reims  
 **Series**: PL 125  
 **Columns**: 125–1008A  
-
 [125] {#pl.125.125}
 Ad proceres regni
 IX. AD PROCERES REGNI, PRO INSTITUTIONE CAROLOMANNI REGIS, ET DE ORDINE PALATII ( ex Adalardo ).(Apud eumdem ex eodem.)
 HINCMARUS episcopus ac plebis Dei famulus.
 
 
-[0993B] {#pl.125.0993b}
+[993B] {#pl.125.993b}
 CAP. I. Pro aetatis et sacri ordinis antiquitate, posteriores tempore, boni et sapientes viri, rogatis exiguitatem meam, ut qui negotiis ecclesiasticis et palatinis, quando in amplitudine et unitate regni prospere agebantur interfui, et consilia doctrinamque illorum qui sanctam Ecclesiam in sanctitate et justitia rexerunt, sed et eorum qui soliditatem regni tempore superiore prosperius disposuerunt audivi, quorum magisterio traditionem majorum suorum didici, post obitum etiam domni Ludovici imperatoris, in eorum obsequio, qui pro filiorum ejus tunc temporis regum nostrorum concordia sategerunt, pro modulo meo frequentibus itineribus, verbis et scriptis laboravi, ad institutionem istius juvenis et moderni regis nostri, et ad reerectionem honoris et pacis Ecclesiae ac regni, ordinem ecclesiasticum, et dispositionem domus regiae in sacro palatio, sicut audivi et vidi demonstrem, quatenus in novitate sua ea doctrina imbuatur, ut in regimine regni Deo placere, et in hoc saeculo feliciter regnare, et de praesenti regno ad aeternum valeat pervenire. Experimento quippe cognoscimus, quia vas novum, quo prius sapore et odore imbutum fuerit, illud in posterum diu retinebit, sicut et quidam sapiens dicit. Quo semel est imbuta recens servabit odorem Testa diu. (Horat. l. I, epist. 2.) Et legimus (Quintil. l. I. c. 1) quomodo Alexander in pueritia sua habuit bajulum nomine Leonidem, citatis moribus et incomposito incessu notabilem, quae puer quasi lac adulterinum sugens ab eo sumpsit. Unde in adulta aetate sapiens et rex fortis seipsum reprehendebat, et vitare volebat, sed ut legitur, cum omnia regna vicerit, in hoc seipsum vincere non potuit.
 
 
-[0993D] {#pl.125.0993d}
+[993D] {#pl.125.993d}
 CAP. II. Intelligat igitur dominus rex, ad quod officium est provectus, et obaudiat commonitionem atque comminationem Regis regum dicentis ei cum aliis regibus: Et nunc reges, inquit, intelligite, erudimini qui judicatis terram. Servite Domino in timore, et exsultate ei cum tremore. Apprehendite disciplinam, ne quando irascatur Dominus, et pereatis de via justa. Sicut multos hanc commonitionem et comminationem negligentes perisse legimus, audivimus, et etiam nostro tempore scimus. Obaudiat etiam sanctam Scripturam sibi praecipientem: Diligite justitiam qui judicatis terram. Sentite de Domino in bonitate, et in simplicitate cordis quaerite illum; quia in malivolam animam non introibit sapientia, nec habitabit in corpore subdito peccatis (Sap. I, 1) .
 
 
-[0994B] {#pl.125.0994b}
+[994B] {#pl.125.994b}
 CAP. III. Ego autem, et pro imposito ministerio, et pro bona et rationabili vestra jussione, aggrediar exsequi quod rogatis, non meo sensu, neque verbis meis, sed ut praemisi majorum traditione, attendens dicentem Dominum ad prophetam: Tu autem audiens nuntiabis eis ex me (Ezech. III, 17) . Ex me, inquit, et non ex te: quia sicut ipse dicit: Qui a semetipso loquitur, gloriam propriam quaerit (Joan. VII, 18) . Sancta Scriptura in omni ordine et professione unicuique administratori praecipit, ut intelligat cuncta quae ait: Quoniam si intelligit administratio quam gerit unde exordium cepit, sollicitius satagit, ut de administrationis talento sibi credito rationem redditurus, Omnes enim astabimus ante tribunal Christi, ut referat unusquisque quae per corpus gessit, sive bonum, sive malum (Rom. XIV, 10) . Non audiat a justo judice, quod Dominus in Evangelio servo malo et pigro responsurum se fatetur, sed audire mereatur: Euge, serve bone et fidelis, quia super pauca fuisti fidelis, supra multa te constituam, intra in gaudium Domini tui (Matth. XXV, 21) .
 
 
-[0994D] {#pl.125.0994d}
+[994D] {#pl.125.994d}
 CAP. IV. Legimus in sancta scriptura Veteris Testamenti, quia David rex simul et propheta, praefigurans Dominum nostrum Jesum Christum, qui solus rex simul et sacerdos fieri potuit, duos in sacerdotibus ordines constituit, in summis videlicet pontificibus, et in minoris ordinis sacerdotibus, qui nunc presbyteratus funguntur officio; ea videlicet provisione, ut dum quilibet Pontificum vita decederet, quicunque sacerdotum optimus putaretur, ei in pontificatum succederet. Et in Novo Testamento, Dominus noster Jesus Christus de multitudine discipulorum suorum, sicut in Evangelio legimus, duodecim elegit, quos et Apostolos nominavit. Horum in Ecclesia locum tenent episcopi, sicut sacra Scriptura et catholici doctores ostendunt. Designavit etiam alios septuaginta duos (Luc. VI, 13) , qui sub duodecim apostolis figuram presbyterorum, id est secundi ordinis sacerdotum praemonstraverunt: ut decedentibus episcopis, de his secundi et inferioris ordinis sacerdotibus, secundum sacros canones spiritu Dei conditos, et totius mundi reverentia coonsecratos, ad summi sacerdotii apicem loco decessorum episcoporum provehantur, sicut sacra Scriptura Actuum apostolorum patenter ostendit, dicente Petro ad confratres suos, quando Judas, qui connumeratus fuerat in ordine apostolorum, et sortitus sortem ministerii apostolatus, abiit in locum suum: Oportet, inquiens, ex his viris, qui nobiscum congregati sunt in omni tempore, quo intravit et exivit inter nos Dominus Jesus, testem resurrectionis ejus nobiscum fieri unum ex istis (Act. I, 21) . Et venit electio divina super Mathiam, qui annumeratus est cum undecim apostolis.
 
 
-[0995C] {#pl.125.0995c}
+[995C] {#pl.125.995c}
 CAP. V. Et in sacra Regum historia legimus, quia principes sacerdotum, quando sacra unctione reges in regnum sacrabant, coronam significantem victoriam ponentes super capita eorum, legem in manum ejus dabant, ut scirent qualiter seipsos regere, et pravos corrigere, et bonos in viam rectam deberent dirigere. Unde sicut beatus papa Gelasius ad Anastasium imperatorem (epist. 10) ex sacris Scripturis demonstrat, et in his quae nuper apud martyrium sanctae Macrae in synodo gesta sunt continetur, duo sunt quibus principaliter una cum specialiter cujusque curae subjectis mundus hic regitur, auctoritas sacra pontificum, et regalis potestas: in quibus personis sicut ordinum sunt divisa vocabula, ita sunt et divisa in unoquoque ordine ac professione ordinationum officia. Diligenter igitur quisque debet in ordine et professione sua quo nomine censetur attendere, et magnopere providere ne a nomine discordet officio. « Primum namque, » ut beatus Cyprianus dicit (de Abus., cap. 10) , « ab episcopo quid sui nominis dignitas teneat inquiratur, quoniam episcopus, cum Graecum nomen sit, speculator interpretatur. Quare vero speculator ponitur, et quid a speculatore requiratur, Dominus ipse denudat, cum sub Ezechielis prophetae persona, episcopo officii sui rationem denuntiat, ita inquiens: Speculatorem dedi te domui Israel (Ezech. III, 17) . » Speculatoris officium est, ut commisso sibi populo, exemplo et verbo qualiter vivere debeat incessanter annuntiet: sicut de Christo, qui sequi se, id est imitari, praecipit, scriptum est, quae coepit Jesus facere et docere (Act. I, 1) . Et sic vitam ac mores sibi commissorum speculetur attendere, et postquam attenderit, sermone si poterit et actu corrigere, et si non poterit, juxta evangelicam regulam scelerum operarios debet declinare.
 
 
-[0996A] {#pl.125.0996a}
+[996A] {#pl.125.996a}
 CAP. VI. Et rex in semetipso nominis sui dignitatem custodire debet. Nomen enim regis intellectualiter hoc retinet, ut subjectis omnibus rectoris officium procuret. Sed qualiter alios corrigere poterit, qui proprios mores ne iniqui sint non corrigit? quoniam justitia regis exaltatur solium, et veritate solidantur gubernacula populorum. Quae vero sit justitia regis, idem beatus Cyprianus in nono abusionis gradu sufficientissime monstrat.
 
 
-[0996B] {#pl.125.0996b}
+[996B] {#pl.125.996b}
 CAP. VII. Habet quippe ordo sacerdotalis leges divinitus promulgatas, qualiter quisque ad culmen regiminis, videlicet episcopatus, venire debeat, atque ad hoc recte perveniens, qualiter vivat, et bene vivens, qualiter doceat, et recte docens, infirmitatem suam quotidie quanta consideratione cognoscat: qualiter etiam ministros sibi suppositos regere debeat: quam pura etiam intentione sacros ecclesiasticos ordines dispensare: et qua discretione ligare vel solvere subditos debeat. De quibus legibus in eisdem scriptum est ita (Coelest., ep. 3) : « Nulli sacerdoti suos liceat canones ignorare, nec quidquam facere quod Patrum possit regulis obviare. Quia non minus in sanctarum traditionum delinquitur sanctiones quam in ipsius Domini injuriam prosilitur. » Quod tale est, quia, ut sacra monstrat auctoritas, cognata sunt schisma et haeresis; ac si aliis verbis dicatur: Non minus schismaticus delinquit, cum praevaricatione sanctarum regularum per contemptum se ab unitate sanctae Ecclesiae, quae corpus Christi est, dividit, quam haereticus, qui de Deo, capite videlicet ipsius Ecclesiae, male sentit.
 
 
-[0996C] {#pl.125.0996c}
+[996C] {#pl.125.996c}
 CAP. VIII. Et sicut dictum est de legibus ecclesiasticis, quod nulli sacerdoti suos liceat canones ignorare, nec quidquam facere quod Patrum possit regulis obviare: ita legibus sacris decretum est, ut leges nescire nulli liceat, aut quae sunt statuta contemnere. Cum enim dicitur, nulli liceat leges nescire, vel quae sunt statuta contemnere, nulla persona in quocunque ordine mundano excipitur quae hac sententia non constringatur. Habent enim reges et reipublicae ministri leges quibus in quacunque provincia degentes regere debent: habent Capitula Christianorum regum ac progenitorum suorum, quae generali consensu fidelium suorum tenere legaliter promulgaverunt. De quibus beatus Augustinus dicit (lib. de vera Relig., c. 31) , quia licet homines de his judicent, cum eas instituunt, tamen cum fuerint institutae atque firmatae, non licebit judicibus de ipsis judicare, sed secundum ipsas.
 
 
-[0996D] {#pl.125.0996d}
+[996D] {#pl.125.996d}
 CAP. IX. Multo minus autem regi vel cuilibet in quocunque ordine contra leges divinas licet agere per contemptum. Unde principi terrae magnopere providendum atque cavendum est, ne in his Deus offendatur, per quos religio Christiana consistere debet, et caeteri ab offensione salvari. Et ideo, quia res ecclesiasticas divino judicio tuendas et defensandas suscepit, consensu ejus, electione cleri ac plebis, et approbatione episcoporum provinciae, quisque ad ecclesiasticum regimen absque ulla venalitate provehi debet: quia, sicut Dominus in Evangelio dicit: Qui non intrat per ostium in ovile ovium, sed ascendit aliunde, ille fur est et latro (Joan. X, 1) . Ecclesiasticis regulis sine difficultate omnimodis debet favere, si non vult Regem regum offendere. Et sicut episcopi ac rex providere debent, ut nullius rei intuitu eligatur episcopus, nisi Dei solius, id est non pro aliquo munere dationis, nec pro aliquo obsequio humano, vel propinquitate consanguinitatis, seu amicitia, vel servitio temporali, aut aliqua occasione, quae contraria esse possit veritati, aut divinae auctoritati: ita rex custodire debet, sicut sanctus Augustinus demonstrat (de Civit. Dei lib. V, c. 24) , ne muneribus, vel blanditiis cujusquam scelerati pelliciatur, et adulationibus decipiatur: nec quibuscunque propinquitatis necessitudinibus conjunctis, contra Deum sanctamque Ecclesiam atque rempublicam perverse agentibus, affectu carnali parcat, dicente Dei spiritu per David prophetam: Nonne eos qui oderunt te, Deus, oderam, et super inimicos tuos tabescebam? Perfecto odio oderam illos, inimici facti sunt mihi (Psal. CXXXVIII, 21, 22) . Inimicos enim Dei perfecto odio odisse est, ad quod facti sunt diligere, et quod faciunt increpare, mores pravorum premere, vitae prodesse.
 
 
-[0997C] {#pl.125.0997c}
+[997C] {#pl.125.997c}
 CAP. X. Tales etiam comites et sub se judices constituere debet, qui avaritiam oderint, et justitiam diligant, et sub hac conditione suam administrationem peragant, et sub se hujusmodi ministeriales substituant. « Et quicunque in omni ordine et professione in dominatione constituuntur, et domini appellantur, sicut sanctus Cyprianus in sexto Abusionis gradu demonstrat (cap. 6) , dominationis virtutem auctore et cooperatore Domino teneant: quia nihil proficit dominandi habere potestatem, si dominus ipse non habeat et virtutis rigorem. Sed hic virtutis rigor non tam exteriori fortitudine, quae et ipsa saecularibus dominis necessaria est, indiget, quam animi interiori fortitudine, bonis moribus exerceri debet: saepe enim dominandi per animi negligentiam perditur fortitudo. Tria ergo necessaria hos qui dominantur habere oportet, terrorem scilicet, et ordinationem, et amorem. Nisi enim ametur dominus pariter et metuatur, ordinatio minime constare illius potest. Per beneficia ergo et affabilitatem procuret ut diligatur, et per justas vindictas, non propriae injuriae sed legis Dei, studeat ut metuatur. Propterea quoque, dum multi pendent in eo, ipse Deo adhaerere debet, qui illum in ducatum constituit, qui ad portanda multorum onera ipsum veluti fortiorem solidavit. Paxillus enim nisi bene forte firmetur, et alicui fortiori adhaereat, omne quod in eo pendet cito labitur, et ipse solutus a rigore suae firmitatis, cum oneribus ad terram delabitur. Sic et princeps nisi suo conditori pertinaciter adhaeserit, et ipse, et omne quod continet, cito deperit. » Et sciat, quod sicut in principatu hominum primus constitutus est, ita quoscunque peccatores sub se in praesenti habuit, nisi se et illos correxerit, supra se modo implacabili in illa futura poena habebit.
 
 
-[0998A] {#pl.125.0998a}
+[998A] {#pl.125.998a}
 CAP. XI. In memoratis namque gestis apud martyrium sanctae Macrae, et de his quae ad sanctae Ecclesiae ac rectorum ipsius honorem et vigorem, et de his quae ad regis et regni soliditatem atque curam pertinent, necnon et de domus regiae dispositione, ex catholicorum secundum sanctarum Scripturarum tramitem promulgationibus, atque ex Christianorum regum constitutionibus, per capitula breviter ac salubriter, si teneantur et exsequantur, collecta continentur. Verumtamen quia Samaritanus, verus videlicet custos humani generis, stabulario, id est pontificali ordini, cujus curae vulneratum quemque commiserat ad sanandum, dans duos denarios, Vetus scilicet ac Novum Testamentum, dixit: Quod supererogaveris, ego cum rediero reddam tibi (Luc. X, 35) , eisdem gestis, velut ex supererogatione, quae praemissa sunt in hoc opusculo, et quae sequentur, adjicere studeo.
 
 
-[0998B] {#pl.125.0998b}
+[998B] {#pl.125.998b}
 CAP. XII. Adalhardum senem et sapientem domni Caroli magni imperatoris propinquum, et monasterii Corbeiae abbatem, inter primos consiliarios primum in adolescentia mea vidi. Cujus libellum de ordine palatii legi et scripsi, in quo inter caetera continetur duabus principaliter divisionibus totius regni statum constare, anteposito semper et ubique omnipotentis Dei judicio. Primam videlicet divisionem esse dicens, qua assidue et indeficienter regis palatium regebatur et ordinabatur; alteram vero, qua totius regni status secundum suam qualitatem studiosissime providendo servabatur.
 
 
-[0998C] {#pl.125.0998c}
+[998C] {#pl.125.998c}
 CAP. XIII. In prima igitur dispositione, regis palatium in ornamento totius palatii ita ordinatum erat. Anteposito ergo rege et regina, cum nobilissima prole sua, tam in spiritalibus, quam et in saecularibus, atque corporalibus rebus, per hos ministros omni tempore gubernabatur. Videlicet per apocrisiarium, id est responsalem negotiorum ecclesiasticorum: cujus ministerium ex eo tempore sumpsit exordium, quando Constantinus magnus imperator Christianus effectus, propter amorem et honorem sanctorum apostolorum Petri et Pauli, quorum doctrina ac ministerio ad Christi gratiam baptismatis sacramenti pervenit, locum et sedem suam, urbem scilicet Romanam, papae Silvestro edicto privilegii tradidit, et sedem suam in civitate sua, quae antea Byzantium vocabatur, nominis sui civitatem ampliando aedificavit: et sic responsales tam Romanae sedis, quam et aliarum praecipuarum sedium, in palatio pro ecclesiasticis negotiis excubabant.
 
 
-[0999A] {#pl.125.0999a}
+[999A] {#pl.125.999a}
 CAP. XIV. Aliquando per episcopos, aliquando vero per diaconos apostolica sedes hoc officio fungebatur. Quo officio beatus Gregorius in diaconi ordine functus fuit, et ex aliis praecipuis sedibus per diaconos id officium exsequebatur, sicut sacri canones jubent. Et in his Cisalpinis regionibus, postquam Ludovicus praedicatione beati Remigii ad Christum conversus, et ab ipso cum tribus millibus Francorum in vigilia sancti Paschae baptizatus exstitit, per successiones regum sancti episcopi ex suis sedibus, et tempore competenti palatium visitantes, vicissim hanc administrationem disposuerunt. A tempore vero Pippini et Caroli interdum per presbyteros interdum per episcopos regia voluntate, atque episcopali consensu, per diaconos vel presbyteros magis quam per episcopos hoc officium exsecutum exstitit: quia episcopi continuas vigilias supra gregem suum debent assidue exemplo et verbo vigilare, et non diutius secundum sacros canones a suis abesse parochiis.
 
 
-[0999B] {#pl.125.0999b}
+[999B] {#pl.125.999b}
 CAP. XV. Neque juxta decreta ex sacris canonibus promulgata beati Gregorii, praetoria, quae nunc regia, et usitatius palatia nominantur, debent inutiliter observare, ne incurrant judicium, ut contra placita canonum sibi in ordinatione sua tradita facientes, ipsi se honore privent ecclesiastico. Et ut de licitis exempla ponamus, et de illicite usurpatis non taceamus, tempore Pippini et Caroli hoc ministerium consensu episcoporum per Fulradum presbyterum, tempore etiam Caroli per Engelramnum et Hildiboldum episcopos, tempore denique Ludovici per Hilduinum presbyterum, et post eum per Fulconem item presbyterum, deinde per Drogonem episcopum, exstitit hoc ministerium exsecutum.
 
 
-[0999C] {#pl.125.0999c}
+[999C] {#pl.125.999c}
 CAP. XVI. Apocrisiarius autem, quem nostrates capellanum, vel palatii custodem appellant, omnem clerum palatii sub cura et dispositione sua regebat. Cui sociabatur summus cancellarius, qui a secretis olim appellabatur, erantque illi subjecti prudentes et intelligentes ac fideles viri, qui praecepta regia absque immoderata cupiditatis venalitate scriberent, et secreta illis fideliter custodirent. Post eos vero, sacrum palatium per hos ministros disponebatur, per camerarium videlicet, et comitem palatii, senescalcum, buticularium, comitem stabuli, mansionarium, venatores principales quatuor, falconarium unum.
 
 
-[0999D] {#pl.125.0999d}
+[999D] {#pl.125.999d}
 CAP. XVII. Et quamvis sub ipsis, et ex latere eorum, alii ministeriales fuissent, ut ostiarius, sacellarius, dispensator, scapoardus, vel quorumcunque ex eis juniores, aut decani fuissent, vel etiam alii ex latere, sicut bersarii, veltrarii, beverarii, vel si qui adhuc supererant: verumtamen, quamvis et ipsi singuli juxta suam qualitatem ad hoc intenti essent, non tamen ad eos, sicut ad caeteros principaliter, ut subter insertum est, totius regni confoederatio in majoribus vel minoribus, singulis quibusque quotidianis necessitatibus occurrentibus, cum palatio conglutinabantur. Sed nec ipsi superiores omnes aequaliter, propter ministeriorum diversitatem, qualitatem, vel convenientiam, prodesse poterant: cum tamen nullus se, propter fidei servandam veritatem regis et regni, ut praedictum est, subtrahero potuisset, vel etiam voluisset. De quorum personis vel ministeriis, quanquam plura sint quae dicantur, haec tamen praecipue habebantur.
 
 

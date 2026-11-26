@@ -1,17 +1,17 @@
 ---
-id: pl.068.8709
-sigla: pl.68.fragment
+id: pl.068.8709.la
+work: pl.068.8709
 title: "Fragment"
-work: "Fragment"
 creator: "Victor of Capua"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 68"
+authority-type: father
+edition: "PL 68"
 columns: "68"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/8709.xml)"
 status: current
-anchors: "sigla.reference — {#pl.68.colN}"
+anchors: "migne-column — {#pl.68.colN}"
 ---
 
 # Fragment
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.68.colN}"
 **Author**: Victor of Capua  
 **Series**: PL 68  
 **Columns**: 68  
-
 [68] {#pl.68.68}
 Fragmentum
 FRAGMENTUM VICTORIS CAPUANI DE CYCLO PASCHALI.(Ex libro Bedae Ven. de Rat. Temp. cap. XLIX.)

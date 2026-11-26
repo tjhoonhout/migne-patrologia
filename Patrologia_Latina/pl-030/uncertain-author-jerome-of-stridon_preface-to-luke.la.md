@@ -1,17 +1,17 @@
 ---
-id: pl.030.2285
-sigla: pl.30.preface-to-luke
+id: pl.030.2285.la
+work: pl.030.2285
 title: "Preface to Luke"
-work: "Preface to Luke"
 creator: "Uncertain author (Jerome of Stridon?)"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 30"
+authority-type: father
+edition: "PL 30"
 columns: "30"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2285.xml)"
 status: current
-anchors: "sigla.reference — {#pl.30.colN}"
+anchors: "migne-column — {#pl.30.colN}"
 ---
 
 # Preface to Luke
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.30.colN}"
 **Author**: Uncertain author (Jerome of Stridon?)  
 **Series**: PL 30  
 **Columns**: 30  
-
 [30] {#pl.30.30}
 Praefatio in Lucam
 PRAEFATIO Falso ascripta beato Hieronymo presbytero in Evangelium secundum Lucam.

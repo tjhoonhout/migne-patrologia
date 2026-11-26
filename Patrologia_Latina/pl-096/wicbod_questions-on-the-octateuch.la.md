@@ -1,17 +1,17 @@
 ---
-id: pl.096.8870
-sigla: pl.96.questions-on-the-octateuch
+id: pl.096.8870.la
+work: pl.096.8870
 title: "Questions on the Octateuch"
-work: "Questions on the Octateuch"
 creator: "Wicbod"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 96"
+authority-type: father
+edition: "PL 96"
 columns: "96"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/8870.xml)"
 status: current
-anchors: "sigla.reference — {#pl.96.colN}"
+anchors: "migne-column — {#pl.96.colN}"
 ---
 
 # Questions on the Octateuch
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.96.colN}"
 **Author**: Wicbod  
 **Series**: PL 96  
 **Columns**: 96  
-
 [96] {#pl.96.96}
 Quaestiones in Octateuchum
 QUAESTIONES IN OCTATEUCHUM.
@@ -71,7 +70,7 @@ M. Fabricam describit mundi et hominis conditionem, cataclysmum et divisionem te
 ### JUNILIUS.
 
 
-[1106B] {#pl.96.1106b}
+[1106B] {#pl.96.1106b.2}
 JUNILIUS.
 D. Haec Scriptura, quae de praesenti saeculo loquens significet, nosse cupio.
 
@@ -1180,5 +1179,5 @@ ISIDORUS 74 .
 Per flammeam frameam, id est per temporales tribulationes peccata sua agnoscendo et gemendo, et per cherubim, id est plenitudinem scientiae, quae est charitas, perveniet ad arborem vitae Christum, et vivet in aeternum. Cherubim namque plenitudo scientiae interpretatur, framea vero versatilis posita ad custodiendam viam ligni, vitae temporales, ut diximus, poenae intelliguntur. Nemo enim potest pervenire ad arborem vitae, nisi per has duas res, tolerantiam videlicet molestiarum et plenitudinem scientiae, id est per charitatem Dei et proximi, plenitudo enim legis charitas.
 
 
-[96] {#pl.96.96}
+[96] {#pl.96.96.2}
 Forte meruisti sorde. Hic est spatium unius versus vacuum in ms. Uncis inclusa non lego in editis. Uncis inclusa in editis non leguntur. Uncis inclusa in editis non leguntur. In editis legitur, Erat lumen verum quod. In editis, de qua consequenter hoc loco dicitur. In editis desunt haec verba, ut jam diximus. Editi legunt, non sentitur. Cum editis lege, superferebatur super aquam. Editi legunt, cum in confuso adhuc esset. Lege cum editis, appellare. Editi legunt, dictum est ergo coelum. Ex Augustino, de Genesi ad litteram, lib. I, cap. 1. Quaest. Hebr. Imo Augustinus, lib. primo de Genesi ad litteram, cap. 7. Lib. II de Genesi ad litteram, cap. 3 seqq. Ita in vetustis codicibus solet scribi spera pro sphaera. Leg. Augustinus. Isidorus in Gen., c. 2. Augustinus de Gen. ad litt.; lib. imperf., cap. 10. Isidorus in Gen., c. 2. Greg., lib. XXIX Moral., c. 2. Greg., lib. V Moral., cap. 35. August., lib. II de Genesi ad litt., c. 15. Isid., Comment. in Genes., cap. 2. In editis, Scripturae sanctae. August., lib. III de Genesi ad litt., c. 1 seqq. Haec non videtur dicere sanctus Ambrosius lib. VI in Exameron, cap. 6, ubi solum ait venenosa animalia ad terrendum homines creata esse a Deo. Aug., lib. III de Gen. ad litt., c. 19. Aug. lib. VI de Gen. ad litt., c. 24. Quaest. Hebr. Lib. IV de Gen. ad litt., c. 12. Aeneid. II, 20. Isid. in Gen., cap. 3. Aug. de Gen. ad litt., cap. 14. Aug., lib. VII de Gen. ad litt., cap. 11, 17 seqq. Apud Augustinum, lib. VII De Genesi ad litteram, c. 26, legitur, Et Deo placendum. In editis sancti Hieronymi legitur mecedem. Aug., lib. VIII de Gen. ad litt. capp. 1-7. In Gen. cap. 3. Aug. de Gen. ad litt., lib. IX, cap. 3. Quaest. Hebr. Aug. de Gen. ad litt., lib. IX, c. 17. In editis, Omnis iste naturae usitatissimus cursus habet quasdam naturales leges suas. Lib. X de Gen. ad litt., cap. 1-15. Apud Augustinum, quonam modo. Editi, ut in carne peccati. Editi, tribueretur. Desideratur in editis sacramentum. Editi, a sermone. Lib. XI de Gen. ad litt., cap. 1-14 Lege depravarunt, ut apud Augustinum. Apud Augustinum, malam vero voluntatem. Comment. in Gen., cap. 4, 5. Aug., lib. XI de Gen. ad litt., cap. 31. Lib. XXIII Moral., cap. 3, 10. Lib. IV Moral., cap. 27. Lib. XXII Moral., cap. 15. Editi, calliditatem et versutias. Editi, omnes gressus ejus nequitiae essent et fraudes. Editi, et tu conteres calcaneum ejus. Isid., comment. in Gen., cap. 5. Quaest. Hebr. Ibid. Edit., hic et infra, voluntas. Quaest. Hebr. Greg., lib. IV Moral., cap. 3. Comm. in Gen., cap. 5. Lib. XXV Moral., cap. 3. Aug. de Gen. ad litt., lib. XI, cap. 39. Quaest. Hebraic. In editis desiderantur haec verba, ut alii putant. Isid., comment. in Gen., cap. 5.

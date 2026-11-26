@@ -1,17 +1,17 @@
 ---
-id: pl.112.8799
-sigla: pl.112.rabanuss-latino-barbaric-glosses
+id: pl.112.8799.la
+work: pl.112.8799
 title: "Rabanus's Latino-barbaric Glosses"
-work: "Rabanus's Latino-barbaric Glosses"
 creator: "Walafrid Strabo"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 112"
+authority-type: father
+edition: "PL 112"
 columns: "112"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/8799.xml)"
 status: current
-anchors: "sigla.reference — {#pl.112.colN}"
+anchors: "migne-column — {#pl.112.colN}"
 ---
 
 # Rabanus's Latino-barbaric Glosses
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.112.colN}"
 **Author**: Walafrid Strabo  
 **Series**: PL 112  
 **Columns**: 112  
-
 [112] {#pl.112.112}
 Glossae Latino-barbaricae Rabani
 B. RABANI GLOSSAE LATINO-BARBARICAE DE PARTIBUS HUMANI CORPORIS. WALAFRIDUS STRABUS MAURI DISCIPULUS.
@@ -158,7 +157,7 @@ Calcaneum, inferior pars pedis, dictum quia vestigia terrae imprimimus.
 Nomina mensium secundum Theodiscam.
 
 
-[112] {#pl.112.112}
+[112] {#pl.112.112.2}
 Vuintarmanoth. Hornung. Lengizinmanoth. Ostarmanoth. Vunnimanoth. Bracmanoth. Heuuimanoth. Aranmanoth. Vuitumanoth. Vuindunmanoth. Heriuistmanoth. Januarius,Heilugmanoth.
 Nomina ventorum secundum Theodiscam.
 Subsolanus,Ostroniuuint. Eurus,Ostsundroni. Euroauster,Suntostroni. Auster,Sundroni. Austerafricus,Sunduuestroni. Africus,Vuestsundroni. Zephyrus,Vuestroni. Chorus,Vuestnordroni. Circius,Nortuuestroni. Septentrio,Nordroni. Aquilo,Nortostroni. Vulturnus,Ostnordroni.

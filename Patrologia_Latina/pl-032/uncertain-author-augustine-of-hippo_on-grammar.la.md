@@ -1,17 +1,17 @@
 ---
-id: pl.032.2104
-sigla: pl.32.on-grammar
+id: pl.032.2104.la
+work: pl.032.2104
 title: "On Grammar"
-work: "On Grammar"
 creator: "Uncertain author (Augustine of Hippo?)"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 32"
+authority-type: father
+edition: "PL 32"
 columns: "32"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2104.xml)"
 status: current
-anchors: "sigla.reference — {#pl.32.colN}"
+anchors: "migne-column — {#pl.32.colN}"
 ---
 
 # On Grammar
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.32.colN}"
 **Author**: Uncertain author (Augustine of Hippo?)  
 **Series**: PL 32  
 **Columns**: 32  
-
 [32] {#pl.32.32}
 De grammatica
 DE GRAMMATICA LIBER.
@@ -195,5 +194,5 @@ CAPUT XXIX.-- Epilogus. Et de nominibus numerorum.
 Omnes partes orationis decursae a nobis sunt, quae ad compendium sufficiant, aut occupatis, aut negligentibus. Sane quae omisimus, in tractatu nominis reddimus. Scire enim debemus nomina numerorum a quatuor usque ad centum ἄπτωτα esse, et generis omnis: ut quatuor viri, quatuor feminae, quatuor mancipia. Sic per omnes casus, quatuor dicimus: ut puta virorum quatuor, mulierum quatuor, mancipiorum quatuor. Sic dativo viris quatuor, feminis quatuor, mancipiis quatuor. Sic accusativo viros quatuor, feminas quatuor, mancipia quatuor. Sic vocativo o viri quatuor, o feminae quatuor, o mancipia quatuor. Sic ablativo a viris quatuor, a feminis quatuor, a mancipiis quatuor. Sed ideo dixi, a quatuor ἄπτωτα esse usque ad centum, quia duo declinantur, duorum, duobus, duos vel duo, o duo, ab his duobus, Sic declinantur et currunt per casus: N. hi et hae tres, G. horum et harum trium, D. his tribus, A. hos et has tres, V. o tres, A. ab his tribus. A genere neutro, haec tria, horum trium, his tribus, haec tria, o tria, ab his tribus. Ex hac ergo forma intelligimus quomodo declinemus: hic duumvir, quasi duorum hominum unus vir. Sic triumvir, trium hominum unus vir. Ergo hic admisit genitivum. Jam quatuor ubi indeclinabile est, quatuorviri dicimus, vel quinqueviri, vel sexviri. Unde Lucanus, Septemvirque epulis: pro genitivo posuit, septem. A ducentis usque ad nongentos declinantur nomina numerorum, ut hi ducenti, hae ducentae, neutro ducenta: mille, declinabile est.
 
 
-[32] {#pl.32.32}
+[32] {#pl.32.32.2}
 Indeclinabile diceret Augustinus, qui in latino sermone graeca vocabula non usurpat sine necessitate, ex lib. 1 de Musica. cap. 12, n. 23. Absit hoc dictum ab Augustino. Edd. omnes omittunt vocem, ons, quae tamen necessaria videtur ex infra prolatis exemplis. Dein ferunt, ars pro ar, quod restituimus ut insequentibus exemplis magis accommodatum.[M.] At Augustinus passim jungit accusativum.

@@ -1,17 +1,17 @@
 ---
-id: pl.050.725
-sigla: pl.50.admonition-to-virgins
+id: pl.050.725.la
+work: pl.050.725
 title: "Admonition to virgins"
-work: "Admonition to virgins"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 50"
+authority-type: father
+edition: "PL 50"
 columns: "50–1212D"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/725.xml)"
 status: current
-anchors: "sigla.reference — {#pl.50.colN}"
+anchors: "migne-column — {#pl.50.colN}"
 ---
 
 # Admonition to virgins
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.50.colN}"
 **Author**: Uncertain author  
 **Series**: PL 50  
 **Columns**: 50–1212D  
-
 [50] {#pl.50.50}
 Admonitio ad virgines
 ADMONITIO AD VIRGINES

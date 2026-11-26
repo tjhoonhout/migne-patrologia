@@ -1,17 +1,17 @@
 ---
-id: pl.110.7816
-sigla: pl.110.on-magic-arts
+id: pl.110.7816.la
+work: pl.110.7816
 title: "On Magic Arts"
-work: "On Magic Arts"
 creator: "Rabanus Maurus"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 110"
+authority-type: father
+edition: "PL 110"
 columns: "110"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7816.xml)"
 status: current
-anchors: "sigla.reference — {#pl.110.colN}"
+anchors: "migne-column — {#pl.110.colN}"
 ---
 
 # On Magic Arts
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.110.colN}"
 **Author**: Rabanus Maurus  
 **Series**: PL 110  
 **Columns**: 110  
-
 [110] {#pl.110.110}
 De magicis artibus
 DE MAGICIS ARTIBUS.

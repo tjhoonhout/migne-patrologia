@@ -1,17 +1,17 @@
 ---
-id: pl.140.5506
-sigla: pl.140.constitution-of-rimini
+id: pl.140.5506.la
+work: pl.140.5506
 title: "Constitution of Rimini"
-work: "Constitution of Rimini"
 creator: "Henricus II imperator"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 140"
+authority-type: father
+edition: "PL 140"
 columns: "140"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5506.xml)"
 status: current
-anchors: "sigla.reference — {#pl.140.colN}"
+anchors: "migne-column — {#pl.140.colN}"
 ---
 
 # Constitution of Rimini
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.140.colN}"
 **Author**: Henricus II imperator  
 **Series**: PL 140  
 **Columns**: 140  
-
 [140] {#pl.140.140}
 Constitutio Ariminensis
 S. HENRICI CONSTITUTIO ARIMINENSIS. ( Dat. die 4 mensis April. )(Apud Mansi Concil. tom. XIX, col. 357.)

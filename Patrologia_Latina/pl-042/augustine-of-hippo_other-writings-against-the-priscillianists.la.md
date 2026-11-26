@@ -1,17 +1,17 @@
 ---
-id: pl.042.2718
-sigla: pl.42.other-writings-against-the-priscillianists
+id: pl.042.2718.la
+work: pl.042.2718
 title: "Other writings against the Priscillianists"
-work: "Other writings against the Priscillianists"
 creator: "Augustine of Hippo"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 42"
+authority-type: father
+edition: "PL 42"
 columns: "42"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2718.xml)"
 status: current
-anchors: "sigla.reference — {#pl.42.colN}"
+anchors: "migne-column — {#pl.42.colN}"
 ---
 
 # Other writings against the Priscillianists
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.42.colN}"
 **Author**: Augustine of Hippo  
 **Series**: PL 42  
 **Columns**: 42  
-
 [42] {#pl.42.42}
 Aliae scriptiones adversus Priscillianistas
 AUGUSTINI SCRIPTIONES ALIAE ADVERSUS PRISCILLIANISTAS HAE SUNT:

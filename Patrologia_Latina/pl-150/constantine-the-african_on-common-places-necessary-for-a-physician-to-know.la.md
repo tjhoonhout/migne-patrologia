@@ -1,17 +1,17 @@
 ---
-id: pl.150.3709
-sigla: pl.150.on-common-places-necessary-for-a-physician-to-know
+id: pl.150.3709.la
+work: pl.150.3709
 title: "On Common Places Necessary for a Physician to Know"
-work: "On Common Places Necessary for a Physician to Know"
 creator: "Constantine the African"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 150"
+authority-type: father
+edition: "PL 150"
 columns: "150–1563"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3709.xml)"
 status: current
-anchors: "sigla.reference — {#pl.150.colN}"
+anchors: "migne-column — {#pl.150.colN}"
 ---
 
 # On Common Places Necessary for a Physician to Know
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.150.colN}"
 **Author**: Constantine the African  
 **Series**: PL 150  
 **Columns**: 150–1563  
-
 [150] {#pl.150.150}
 De communibus medico cognitu necessariis locis
 DE COMMUNIBUS MEDICO COGNITU NECESSARIIS LOCIS.

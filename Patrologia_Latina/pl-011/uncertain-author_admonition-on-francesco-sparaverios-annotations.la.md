@@ -1,17 +1,17 @@
 ---
-id: pl.011.627
-sigla: pl.11.admonition-on-francesco-sparaverios-annotations
+id: pl.011.627.la
+work: pl.011.627
 title: "Admonition on Francesco Sparaverio's Annotations"
-work: "Admonition on Francesco Sparaverio's Annotations"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 11"
+authority-type: father
+edition: "PL 11"
 columns: "11"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/627.xml)"
 status: current
-anchors: "sigla.reference — {#pl.11.colN}"
+anchors: "migne-column — {#pl.11.colN}"
 ---
 
 # Admonition on Francesco Sparaverio's Annotations
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.11.colN}"
 **Author**: Uncertain author  
 **Series**: PL 11  
 **Columns**: 11  
-
 [11] {#pl.11.11}
 Admonitio
 ADMONITIO IN SPARAVERII ANNOTATIONES.

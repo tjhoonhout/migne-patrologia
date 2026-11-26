@@ -1,17 +1,17 @@
 ---
-id: pg.007.2845
-sigla: pg.7.excerpts-from-the-prolegomena
+id: pg.007.2845.grc
+work: pg.007.2845
 title: "Excerpts from the Prolegomena"
-work: "Excerpts from the Prolegomena"
 creator: "Irenaeus of Lyon"
 language: grc
 original-language: yes
-authority-type: patristic
-volume: "PG 7"
+authority-type: father
+edition: "PG 7"
 columns: "407–419"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Graeca (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pg/2845.xml)"
 status: current
-anchors: "sigla.reference — {#pg.7.colN}"
+anchors: "migne-column — {#pg.7.colN}"
 ---
 
 # Excerpts from the Prolegomena
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pg.7.colN}"
 **Author**: Irenaeus of Lyon  
 **Series**: PG 7  
 **Columns**: 407–419  
-
 [407] {#pg.7.407}
 
 

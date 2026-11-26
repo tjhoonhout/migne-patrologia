@@ -1,17 +1,17 @@
 ---
-id: pl.142.3215
-sigla: pl.142.life-of-saint-meginrad
+id: pl.142.3215.la
+work: pl.142.3215
 title: "Life of Saint Meginrad"
-work: "Life of Saint Meginrad"
 creator: "Berno of Reichenau"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 142"
+authority-type: father
+edition: "PL 142"
 columns: "142"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3215.xml)"
 status: current
-anchors: "sigla.reference — {#pl.142.colN}"
+anchors: "migne-column — {#pl.142.colN}"
 ---
 
 # Life of Saint Meginrad
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.142.colN}"
 **Author**: Berno of Reichenau  
 **Series**: PL 142  
 **Columns**: 142  
-
 [142] {#pl.142.142}
 Vita S. Meginradi
 VITA SANCTI MEGINRADI EREMITAE ET MARTYRIS APUD HELVETIOS. Auctore Bernone abbate Augiensi. (Mabill., Acta SS. Saec. IV, part. II, p. 63, ex Christophoro Harimanno et Bollando. )
@@ -53,7 +52,7 @@ PROLOGUS AUCTORIS
 INCIPIT VITA.
 
 
-[1177] {#pl.142.1177}
+[1177] {#pl.142.1177.2}
 2. Temporibus Caroli gloriosissimi imperatoris Francorum, qui primus inter ipsos Caesaris nomen accepit, praedictus vir in Alemannia natus est, in pago quem ex villa Sulichgewe 1 vocavit antiquitas. Parentes 2 vero ejus ex Alemannis fuerunt, morum nobilitate magis conspicui quam divitiis perituris. Qui cum eam attigisset aetatem qua aptari posset litterarum studiis, a patre ducitur ad insulam, quam veteres Sindlochesaugiam vocabant, a nomine cujusdam presbyteri 3 , qui, Sindloch appellatus, primo in ea habitacula monachorum construxit, et secum Pirminium cum sociis ad habitandum eo induxit, jussu Berchtoldi nobilissimi Alemannorum ducis, temporibus Pippini regis Francorum; suoque ex nomine nomen indidit insulae. Huc ergo puer praefatus a patre ductus commendatur viro per omnia honestissimo Erlebaldo 4 monacho, qui etiam praedicto puerulo propagine carnali affinis fuit. Is, cum infantulum bonae indolis conspiceret, gratanter nutriendum suscepit, studiose docuit, atque eo usque imbuendo produxit, ut sanctarum Scripturarum scientiam infudisset. Nam puer a primaeva aetate jocos atque errores quibus tenerior aetas implicari solet vitavit, atque ad ea mentem occupavit suscipienda quae docuerat magister.
 
 
@@ -113,5 +112,5 @@ INCIPIT VITA.
 16. Candela autem quam ad caput viri Dei posuerant, et quae coelitus accensa est, ardebat usque ad stramenta quae superposita fuerant defuncto corpusculo. Quorum etiam partem ipse ignis invasit, et pervenit usque ad membra defuncti; quae dum attigisset, sicut divinitus accensus fuerat, ita etiam Dei nutu extinctus est. Illico autem diffamatur de morte ejus. Qua comperta, venerabilis abbas Waltherus 14 et fratres sub ipso degentes, corpus viri Dei ex ipsa eremo auferentes, atque ad monasterium Augiam deferentes, ibi digno sepelierunt honore. Passus est autem sanctus martyr duodecimo Kalendas Februarii, anno ab Incarnatione Domini octingentesimo sexagesimo tertio 15 regnante Ludovico rege in orientalibus Francis, anno vicesimo octavo regni ejus.
 
 
-[142] {#pl.142.142}
+[142] {#pl.142.142.2}
 Hodie Sulgovia, vulgo Sulgen, aliis Sulgaw, juxta Danubium. Patrem Bertholdum Sulgoviae comitem vocat Hartmannus. Imo comitis, qui sancto Pirminio locum dedit tempore Caroli Tuditis, Pippini regis patris. Lege Vitam S. Pirminii in Saeculo III. Hermannus Contractus: Anno 822 Augiae Heitone abbate et episcopo privatam et quietam vitam adoptante, Erlebaldus abbas tertius decimus praefuit annis XIII. Adi Walafridum Strabum in carmine de Wetino. Bollingam vocat Hartmannus, eamque locat in dextro laci Tigurini margine supra vicum Jonam. Altendorf scilicet in montis Ecelii radice, teste Hartmanno. Ibi nunc quoque sacellum sancti Meginradi in Ecelio dictum. Secessum hunc ad annum 832 revocat Hartmannus. Praefero annum 828, siquidem obierit anno 860: nam in eremo Ecelii septem, in silva Nigra viginti sex annos vixit. Asportasse secum ex Ecelii cella regulam S. Benedicti, scripta Cassiani, Missale, librum Homiliarum, Hartmannus tradit ex monumentis Augiensibus. Hartmannus interpretatur Hildegardem Ludovici Germanici regis filiam, cui tum pater Tiguri coenobium Frawenmunster dictum aedificabat. Endigem scilicet, ubi deinde oppidum Rappervilla cum arce constructum, ut ex Vita Germanica notat Bollandus. Id est superposuerunt, quo sensu etiam ab aliis auctoribus mediae aetatis nonnunquam sumitur. Ekkehardo juniore cap. 1, ubi Grimaldus crucem argento deaurato vestitam analogio nocturnali supposuisse dicitur, apud Goldastum, pag. 38, an scribarum vitio? Goldastus in notis ad Ekkehardi caput 5, filtra interpretatur fila vel funiculos, citato balbi Catholico. Rectius v. cl. Carolus Fresnius in Glossario, feltrum seu filtrum lanam coactilem esse dicit, vulgo feutre. Bernardus Prior Portarum in epistola ad Inclusum, filtrum numerat inter suppellectilem lectariam. Hunc esse puto Adalbertum, quem Ludovicus Germaniae rex anno 841 in Rhaetiensi territorio prostravisse fertur apud Hermannum Contractum. De alio Adalberto agit Hepidannus his verbis: Anno 906 Adalbertus decus Francorum occiditur. Waltherus Folcwino abbati Augiensi successit anno 848, mortuus anno 864, teste Hermanno. Hermannus Contractus et Trithemius Meginradi obitum reponunt anno 860. Hepidannus Sancti-Gallensis monachus et Marianus Scottus anno sequenti. Utrorumque eadem sententia. Cum enim Meginradus mense Januario caesus sit, qui anni initium a Martio seu a Paschate ducebant, annum 860; qui vero a Januario, annum 861 numerabant. Unde stare malim horum scriptorum auctoritati, qui hanc Vitam (ut simile veri est) legerant, in qua forsan olim aliter numeri ascripti erant: nam et Surius annum 860 legisse videtur. Anno 1039, ut scribit Hartmannus in Embrico abbate sexto, pridie Nonas Octobris, Einsidlensibus redditae sunt reliquiae sancti Meginradi, quem multis hactenus miraculis celebrem eodem tempore Benedictus papa nonus sanctorum numero inseruerat. Anno 1599 Breviario Ecclesiae Constantiensis novo insertum sancti Meginradi nomen, decretum officium, quale de martyribus fieri consuevit, ritu duplici; sed 23 Januarii, propter sanctae Agnetis, quae 21 agitur festivitatem, uti Bollandus observavit.

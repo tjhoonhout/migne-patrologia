@@ -1,17 +1,17 @@
 ---
-id: pl.146.7608
-sigla: pl.146.on-the-antiquity-and-improvement-of-the-island-of-maillezais
+id: pl.146.7608.la
+work: pl.146.7608
 title: "On the Antiquity and Improvement of the Island of Maillezais"
-work: "On the Antiquity and Improvement of the Island of Maillezais"
 creator: "Peter of Maillezais"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 146"
+authority-type: father
+edition: "PL 146"
 columns: "146–1272B"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7608.xml)"
 status: current
-anchors: "sigla.reference — {#pl.146.colN}"
+anchors: "migne-column — {#pl.146.colN}"
 ---
 
 # On the Antiquity and Improvement of the Island of Maillezais
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.146.colN}"
 **Author**: Peter of Maillezais  
 **Series**: PL 146  
 **Columns**: 146–1272B  
-
 [146] {#pl.146.146}
 De antiquitate et commutatione in melius Malleacensis insulae
 PETRI MALLEACENSIS AD GODERANNUM ABBATEM LIBRI DUO: DE ANTIQUITATE ET COMMUTATIONE IN MELIUS MALLEACENCIS INSULAE, ET TRANSLATIONE CORPORIS SANCTI RIGOMERI; SIVE Qualiter fuit constructum Malleacense monasterium, et corpus sancti Rigomeri translatum

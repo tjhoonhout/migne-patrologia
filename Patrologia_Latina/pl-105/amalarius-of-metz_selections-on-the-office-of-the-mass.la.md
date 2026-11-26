@@ -1,17 +1,17 @@
 ---
-id: pl.105.8471
-sigla: pl.105.selections-on-the-office-of-the-mass
+id: pl.105.8471.la
+work: pl.105.8471
 title: "Selections on the Office of the Mass"
-work: "Selections on the Office of the Mass"
 creator: "Amalarius of Metz"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 105"
+authority-type: father
+edition: "PL 105"
 columns: "105–1330C"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/8471.xml)"
 status: current
-anchors: "sigla.reference — {#pl.105.colN}"
+anchors: "migne-column — {#pl.105.colN}"
 ---
 
 # Selections on the Office of the Mass
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.105.colN}"
 **Author**: Amalarius of Metz  
 **Series**: PL 105  
 **Columns**: 105–1330C  
-
 [105] {#pl.105.105}
 Eclogae de officio missae
 SYMPHOSII AMALARII PRESBYTERI METENSIS ET CHOREPISCOPI ECLOGAE DE OFFICIO MISSAE. (Baluz., Capitul., ex ms. S. Galli in Helvetia.)

@@ -1,17 +1,17 @@
 ---
-id: pl.211.7280
-sigla: pl.211.notice-on-guibert-martin-of-gembloux
+id: pl.211.7280.la
+work: pl.211.7280
 title: "Notice on Guibert Martin of Gembloux"
-work: "Notice on Guibert Martin of Gembloux"
 creator: "Casimir Oudin"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 211"
+authority-type: father
+edition: "PL 211"
 columns: "211"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7280.xml)"
 status: current
-anchors: "sigla.reference — {#pl.211.colN}"
+anchors: "migne-column — {#pl.211.colN}"
 ---
 
 # Notice on Guibert Martin of Gembloux
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.211.colN}"
 **Author**: Casimir Oudin  
 **Series**: PL 211  
 **Columns**: 211  
-
 [211] {#pl.211.211}
 Notitia
 NOTITIA(OUDIN, Comment. de script. eccles., II, 1591)
@@ -34,5 +33,5 @@ Guibertus Martinus, Gemblacensis abbas, ob specialem quamdam in sanctum Martinum
 Factus ergo est anno 1188 Guibertus Martinus abbas Florinensis, anno autem 1194, abbas Gemblacensis, quas praefecturas cum anno 1206 abjecisset, anno tandem 1208, die 22 Februarii mortuus legitur, aetatis anno circiter 88, sacerdotii 63. Nihil hujus scriptoris editum puto, praeter [epistolas et] narrationem destructionis vel potius combustionis monasterii Gemblacensis, quae anno 1137 facta est, quam quidem Guibertus, post ejusdem monasterii factus abbas ac monasterii etiam Florinensis, litteris consignavit, libro II. Commentariorum Bibliothecae Caesareae Vindobonensis, cap. 8, pag. 904, ubi et mentionem facit librorum suorum qui in hac destructione abrepti fuerant. Meminit Guiberti Martini ejusque scriptionum Hervardus Leodiensis archidiaconus, in epistola ad G. Laudunensem canonicum, et anonymus auctor Chronici Gemblacensis, tom. II Analect Mabillonii, p. 544; Valerius Andreas in Bibliotheca Belgica, p. 303 editionis 1643, Lovanii in 4, ubi mss. codices Operum Guiberti varios in Belgicis bibliothecis recenset; Petrus Lambecius libro II. Commentariorum bibliothecae Caesareae Vindobonensis, cap. 8, pag. 904, ubi de codice ms. 296 Datino Ambrosianae arcis in Caesaream allato, loquitur.
 
 
-[211] {#pl.211.211}
+[211] {#pl.211.211.2}
 Vide infra.

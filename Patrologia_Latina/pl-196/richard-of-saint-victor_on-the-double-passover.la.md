@@ -1,17 +1,17 @@
 ---
-id: pl.196.7970
-sigla: pl.196.on-the-double-passover
+id: pl.196.7970.la
+work: pl.196.7970
 title: "On the Double Passover"
-work: "On the Double Passover"
 creator: "Richard of Saint Victor"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 196"
+authority-type: father
+edition: "PL 196"
 columns: "196–1071C"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7970.xml)"
 status: current
-anchors: "sigla.reference — {#pl.196.colN}"
+anchors: "migne-column — {#pl.196.colN}"
 ---
 
 # On the Double Passover
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.196.colN}"
 **Author**: Richard of Saint Victor  
 **Series**: PL 196  
 **Columns**: 196–1071C  
-
 [196] {#pl.196.196}
 De gemino paschate
 TRACTATUS DE GEMINO PASCHATE.

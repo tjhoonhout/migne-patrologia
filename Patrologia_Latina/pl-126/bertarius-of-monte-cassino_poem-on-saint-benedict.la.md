@@ -1,17 +1,17 @@
 ---
-id: pl.126.3219
-sigla: pl.126.poem-on-saint-benedict
+id: pl.126.3219.la
+work: pl.126.3219
 title: "Poem on Saint Benedict"
-work: "Poem on Saint Benedict"
 creator: "Bertarius of Monte Cassino"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 126"
+authority-type: father
+edition: "PL 126"
 columns: "126"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3219.xml)"
 status: current
-anchors: "sigla.reference — {#pl.126.colN}"
+anchors: "migne-column — {#pl.126.colN}"
 ---
 
 # Poem on Saint Benedict
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.126.colN}"
 **Author**: Bertarius of Monte Cassino  
 **Series**: PL 126  
 **Columns**: 126  
-
 [126] {#pl.126.126}
 Carmen de S. Benedicto
 SANCTI BERTARII CARMEN DE SANCTO BENEDICTO.(Apud Mabill. tom. I, Act. SS. ord. S. Bened., ex Prosperi Martinengii tom. III.)

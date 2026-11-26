@@ -1,17 +1,17 @@
 ---
-id: pl.023.6788
-sigla: pl.23.commentary-on-the-book-of-hebrew-names
+id: pl.023.6788.la
+work: pl.023.6788
 title: "Commentary on the Book of Hebrew Names"
-work: "Commentary on the Book of Hebrew Names"
 creator: "Jean Martianay"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 23"
+authority-type: father
+edition: "PL 23"
 columns: "23"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6788.xml)"
 status: current
-anchors: "sigla.reference — {#pl.23.colN}"
+anchors: "migne-column — {#pl.23.colN}"
 ---
 
 # Commentary on the Book of Hebrew Names
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.23.colN}"
 **Author**: Jean Martianay  
 **Series**: PL 23  
 **Columns**: 23  
-
 [23] {#pl.23.23}
 Commentarius in librum nominum Hebraicorum
 COMMENTARIUS IN LIBRUM NOMINUM HEBRAICORUM.
@@ -507,5 +506,5 @@ Magnam aliunde praebere potest militatem apud studiosos liber Hebraicorum Nominu
 Praeter jam commemoratas Libri Nominum utilitates multiplices, praecipuam aliam habet in obscuris sacrorum Bibliorum illustrandis sermonibus, ac trium Scriptorum, quos parentes agnoscit, allegorico sensu probe manifestando. Multa enim clausa ac tenebris obsepta manent in libris sacris, inque Philonis, Origenis, et Hieronymi Commentariis, nisi lucem facemque lectori praeferat ad intelligentiam volumen Hebraicorum Nominum. Sed quia longum est argumenta omnia et exempla singula recensere, quibus utilitas illa peculiaris approbari possit, et eam explicare prope res unius est voluminis: sufficiat prudentibus antea significasse ad quid maxime valeat; et quasi in quadam brevi tabella situs pinxisse terrarum, totiusque orbis vastitatem et ambitum oceani, angusto monstrasse compendio. Nec necesse est super hoc saepe admonere lectorem, et prudentiae ejus studioque diffidere.
 
 
-[23] {#pl.23.23}
+[23] {#pl.23.23.2}
 Misere se toto hoc capitulo Martianaeus torquet, minime advertens Hesychii verba cubare in mendo. Expedita tamen res est, si pro Ἀβδιοῦ ἑρμοῦ legas, atque emendes, Ἀβδιοὺδ ἑρμηνεύεται: sive pro Abdiou Mercurii servus confitens, vertas Abdiud interpretatur servus confitens. Est autem cum primis manifestum, ipsique notatum Martianaeo ad Lexicum Origenianum, Graecos Abdiae nomen efferre solitos Ἀβδιὺδ quemadmodumἈβιοὺδ pro Abia, atque his similia, quae in gignendi casu, non recto proponuntur. Et vero Abdiud optime reddi servum confitentem, sive confessum, a verbis , et , nemo qui Hebraicas attigerit litteras, diffitetur. Jam pro ἑρμοῦ, reponendum ἑρμηνεύεται res ipsa loquitur. Abdiud interpretatur servus, non Abdiud Mercurii servus: quorsum enim hic Mercurius? Facile Graeculo descriptori fraudi fuit compendiaria verbi ἑρμηνεύεται scriptura hujusmodiἙρμην ut lineolam pro circumflexo accentu habuerit, atque adeo ἑρμοῦ temere ex ingenio rescripserit. Talis locus est in Comment. Mich. II: « Zara in lingua nostra dicitur semen, vel oriens, cum semen , oriens dicatur: ut nullo modo possint hic adhiberi characteres Hebraici. » Hieron. Hag. 1. « Pro siccitate LXX Ῥομφαίαν, gladium, transtulerunt; sed et in Hebraico tribus litteris scriptum reperi Heth, Res, Beth. Quod si Hereb legimus, gaudium sonat: si Horeb, καῦμα, quod nos transtulimus siccitatem, licet melius in urentem ventum transferre possis. » Et sane pro Esau ponendum Seir apud Josephum, sive legendum una serie Ἤσαυον τὸν καὶ Σήειρον λεγόμενον: Esau, qui et Seir dicebatur, docti viri contendunt.

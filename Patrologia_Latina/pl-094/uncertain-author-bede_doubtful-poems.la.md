@@ -1,25 +1,24 @@
 ---
-id: pl.094.2139
-sigla: pl.94.doubtful-poems
+id: pl.094.2139.la
+work: pl.094.2139
 title: "Doubtful Poems"
-work: "Doubtful Poems"
 creator: "Uncertain author (Bede?)"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 94"
-columns: "94–0637B"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 94"
+columns: "94–637B"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2139.xml)"
 status: current
-anchors: "sigla.reference — {#pl.94.colN}"
+anchors: "migne-column — {#pl.94.colN}"
 ---
 
 # Doubtful Poems
 
 **Author**: Uncertain author (Bede?)  
 **Series**: PL 94  
-**Columns**: 94–0637B  
-
+**Columns**: 94–637B  
 [94] {#pl.94.94}
 Carmina dubia
 CARMINA DUBIA.
@@ -31,6 +30,6 @@ Primus adest Aries, obscuro lumine labens, Proximat inde sequens projecto corpor
 ### HYMNUS II. De aetatibus.
 
 
-[0637B] {#pl.94.0637b}
+[637B] {#pl.94.637b}
 HYMNUS II. De aetatibus.
 Ter binos deciesque novem super exit in annos Justa senescentum quos implet vita virorum, Hos novies superat vivendo garrula Cornix, Et quater egreditur cornicis saecula Cervus, Aeripedem cervum ter vincit Corvus et illum Multiplicat novies Phoenix reparabilis Ales, Quem nos perpetuo decies praevertimus aevo Nymphae Hamadryades quarum longissima vita est Haec cohibet finis vivacia freta animantum, Caetera secreti novit Deus arbiter aevi.

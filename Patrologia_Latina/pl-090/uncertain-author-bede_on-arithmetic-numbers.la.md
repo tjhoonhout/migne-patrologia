@@ -1,25 +1,24 @@
 ---
-id: pl.090.2143
-sigla: pl.90.on-arithmetic-numbers
+id: pl.090.2143.la
+work: pl.090.2143
 title: "On Arithmetic Numbers"
-work: "On Arithmetic Numbers"
 creator: "Uncertain author (Bede?)"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 90"
-columns: "90–0648"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 90"
+columns: "90–648"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2143.xml)"
 status: current
-anchors: "sigla.reference — {#pl.90.colN}"
+anchors: "migne-column — {#pl.90.colN}"
 ---
 
 # On Arithmetic Numbers
 
 **Author**: Uncertain author (Bede?)  
 **Series**: PL 90  
-**Columns**: 90–0648  
-
+**Columns**: 90–648  
 [90] {#pl.90.90}
 De arithmeticis numeris
 DE ARITHMETICIS NUMERIS LIBER.
@@ -28,17 +27,17 @@ DE ARITHMETICIS NUMERIS LIBER.
 I. DE NUMERIS.
 
 
-[0641D] {#pl.90.0641d}
+[641D] {#pl.90.641d}
 Numerus est multitudo ex unitatibus constituta; nam unio semel, non potest esse numerus. Arithmetica autem est disciplina numerorum. Graeci enim numerumῥυθμὸν vocant. Numeri disciplinam apud Graecos primum Pythagoram perhibent conscripsisse, ac deinde a Nicomacho diffusius esse dispositam. Cum apud Latinos primum Apuleius, deinde Boetius transtulerunt. Numero, nummus nomen dedit, et a sui frequentatione vocabulum ei indidit. Unus, a Graeco nomen trahit: Graeci enim unum, ἕνα dicunt. Sic duo et tres, quos illi δύο et τρία appellant. Quatuor vero, a figura quadrata nomen sumpsit; sic et reliqua numerorum nomina a Graeca lingua etymologiam trahunt. Datum est nobis etiam ex aliqua parte sub numerorum consistere disciplina, quando et horas per eam discamus, quando de mensium circulis disputamus. Quo etiam spatium redeuntis anni agnoscimus: per numerum siquidem, ne eum confundamus, instruimur. Tolle numerum in rebus, et omnia pereunt. Adime saeculo computum, et cuncta ignorantia caeca complectentur, nec differri possunt a caeteris animalibus, qui calculi nesciunt rationem. Divisio numerorum de paribus et imparibus est. Numerus siquidem dividitur in paribus et in imparibus. Par numerus dividitur in his pariter: Par pariter, impar, impariter. Par, impar numerus, dividitur in his: Primum et simplum, secundum et compositum, tertium mediocrem, qui quodammodo primus et compositus. At videamus ordinem et figuram numerorum. Cardinales numeri. Ordinales numeri. Dispertivi numeri. Adverbiales numeri. Ponderales numeri. Unus, una, unumPrimus, prima, primumSinguli, lae, laSemelSimplum Duo, duae, duoSecundus, da, dumBini, binae, binaBisDuplum Tres, tres, triaTertius, tertia, tertiumTerni, ternae, ternaTerTriplum QuatuorQuartus, quarta, quartumQuaterni, nae, naQuaterQuadruplum QuinqueQuintus, quinta, quintumQuini, quinae, quinaQuinquiesQuintuplum SexSextus, sexta, sextumSeni, senae, senaSexiesSextuplum SeptemSeptimus, ma, mumSepteni, nae, naSeptiesSeptuplum OctoOctavus, va, vumOctoni, nae, naOctiesOctuplum NovemNonus, nona, nonumNoveni, nae, naNoniesNonuplum Decem.Decimus, ma, mumDeni, denae, denaDeciesDecuplum VigintiVigesimus, ma, mumUndeni, nae, naUndeciesUndecuplum TrigintaTrigesimus, ma, mumDuodeni, nae, naDuodeciesDuodecuplum QuadragintaQuadragesimus, a, umTerdeni, nae, naTredeciesTredecuplum QuinquagintaQuinquagesimus, a, umQuaterdeni, nae, naQuaterdeciesQuaterdecuplum SexagintaSexagesimus, ma, mumQuindeni, nae, naQuindeciesQuindecuplum SeptuagintaSeptuagesimus, a, umDeniseni, nae, naSedeciesSexdecuplum OctuagintaOctogesimus, ma, mumDenisepteni, nae, naSeptiesdeciesSeptiesdecuplum NonagintaNonagesimus, a, umDenioctoni, nae, naOctiesdeciesOctiesdecuplum Centum.Centesimus, ma, mumDeninoveni, nae, naNoniesdeciesNoniesdecuplum DucentiDucentesimus, a, umViceni, nae, naVigiesVigiesdecuplum TrecentiTrecentesimus, a, umTriceni, nae, naTrigiesTrigiesdecuplum QuadringentiQuadringentesimus, a, umQuadrageni, nae, naQuadragiesQuadragiesdecuplum QuingentiQuingentesimus, a, umQuinquageni, nae, naQuinquagiesQuinquagiesdecuplum SexcentiSexcentesimus, a, umSexageni, nae, naSexagesiesSexagesiesdecuplum SeptingentiSeptingentesimus, a, umSeptuageni, nae, naSeptuagiesSeptuagiesdecuplum OctingentiOctingentesimus, a, umOctuageni, nae, naOctuagiesOctuagiesdecuplum NongentiNoningentesimus, a, umNonageni, nae, na.NonagesiesNonagiesdecuplum Mille.Millesimus primus, a, umCenteni, nae, naCentiesCentuplum Duo milliaMillesimus secundus, a, umDucenteni, nae, naDucentiesDucentuplum Tria milliaMillesimus tertius, a, umTrecenteni, nae, naTrecentiesTricentuplum Quatuor milliaMillesimus quartus, a, umQuadricenteni, nae, naQuadrincentiesQuadrincentuplum Quinque milliaMillesimus quintus, a, umQuingenteni, nae, naQuingentiesQuingentuplum Sex milliaMillesimus sextus, a, umSexcenteni, nae, naSexcentiesSexcentuplum Septem milliaMillesimus septimus, a, umSeptingenteni, nae, naSeptingentiesSeptingentuplum Octo milliaMillesimus octavus, a, umOctingenteni, nae, naOctingentiesOctingentuplum Novem milliaMillesimus nonus, a, umNongenteni, nae, naNongentiesNongentuplum Decem milliaMillesimus decimus, a, umMilleni, nae, naMilliesMillecuplum Millenteni, nae, naMilies
 
 
-[0643] {#pl.90.0643}
+[643] {#pl.90.643}
 Distat enim inter sextuplum et sescuplum; nam sextuplum de multiplici genere, ubi minor a majore sexies habetur. Sescuplum vero, de superparticulari genere, ubi minor a majore totus cum sua altera idem dimidia habetur.
 
 ### II. DE DIVERSIS SPECIEBUS NUMERORUM.
 
 
-[0643A] {#pl.90.0643a}
+[643A] {#pl.90.643a}
 II. DE DIVERSIS SPECIEBUS NUMERORUM.
 Plures igitur species numerus habet, sed tamen omnes ab una origine nascuntur, quia:
 Aut cardinales sunt numeri (ut jam diximus) veluti unus, duo, tres, quatuor, quinque, sex, septem, et caeteri juxta hunc ordinem;
@@ -46,7 +45,7 @@ Aut ordinales, velut primus, secundus, tertius, quartus, quintus, sextus, septim
 Aut adverbiales, ut semel, bis, ter, quater, quinquies, sexies, septies, octies, nonies, et reliqui;
 
 
-[0643D] {#pl.90.0643d}
+[643D] {#pl.90.643d}
 Aut dispertivi, ut singuli, bini, terni vel trini, quaterni, quini, seni, septini, octoni, et caeteri;
 Aut ponderales, ut simplum, duplum, triplum, quadruplum, quintuplum, et caeteri;
 Aut denuntiativi, ut solus, alter, vel alius.
@@ -56,12 +55,12 @@ Sunt item adverbialiter prolati, ut simpliciter, dupliciter, tripliciter, quadru
 Sunt et aliae species derivatorum numerorum, a superioribus derivatae veluti est singularis, dualis, ternarius, quaternarius, quinarius, senarius, septenarius, octonarius, novenarius, denarius, undenarius, duodenarius, et caeteri his similes. Potest etiam in adjectivo hic modus numerandi perduci, veluti, ternaria ternarium, quaternaria quaternarium, quinaria quinarium, senaria senarium, septenaria septenarium, octonaria octonarium, novenaria novenarium, denaria denarium, undenaria undenarium, duodenaria duodenarium, atque in hunc modum caeteri.
 
 
-[0644A] {#pl.90.0644a}
+[644A] {#pl.90.644a}
 Item quae ex asse componuntur: Assis; dussis rarum, vel dipondius; tressis, quadrassis, quinquassis, sexis, septussis, octussis, nonussis, dessis vel decussis vigessis, trigessis, quadragessis, quinquagessis, sexagessis, septuagessis, octuagessis, nonagessis, centussis. Post quem numerum (teste Varrone) non componuntur cum asse numeri.
 Item, nomina unciarum, ut deunx, dextans, dodrans, bessis vel besse, septunx, quinqunx vel quincunx, triens, quadrans, sextans, sexcunx, sextula, libra.
 
 
-[0644D] {#pl.90.0644d}
+[644D] {#pl.90.644d}
 Item, a libra composita, ut bilibris, trilibris, quadrilibris, et similia alia.
 Item, ab anno derivata, ut Anniculus vel annuus, biennis, triennis, quadriennis, quinquennis, et his similia.
 Item, a mense composita: Bimus, trimus, quadrimus, etc.; bimulus, etc.; bimestre, trimestre, quadrimestre, etc.
@@ -70,7 +69,7 @@ Item, a capite composita: Biceps, triceps, quatriceps, centiceps, etc.
 Item, a faria composita, ut bifaria, trifaria, quadrifaria, quinquefaria, etc.; multifaria, etc. Etiam bifariam, trifariam, quadrifariam, quinquefariam, etc., multifariam, et his similia.
 
 
-[0645] {#pl.90.0645}
+[645] {#pl.90.645}
 Item, a die composita: Biduum, triduum, quatriduum, et his similia.
 Item, a corpore composita: Bicorpor, tricorpor, et his similia.
 Item, a patens composita: Bipatens, tripatens, et caetera his similia.
@@ -97,7 +96,7 @@ Secunda pars Mensae Pythagoricae.
 ### IV. NUMERALES LITTERAE.
 
 
-[0647] {#pl.90.0647}
+[647] {#pl.90.647}
 IV. NUMERALES LITTERAE.
 Septem litterae in alphabeto sunt, quae dinumerationibus inserviunt, scilicet:
 I V X C L D M;
@@ -107,6 +106,6 @@ Quarum litterarum valor talis est: I vel i valet Unum1 V valet Quinque5 X valet 
 Hae autem litterae, non modo valent pro unitatibus et denariis et centuriis, ut hic vides: sed etiam pro millenariis, ut sequitur, linea tamen superposita: quoniam I valet Unum Mille1000 V valet Quinque millia5000 X valet Decem milla10000 L valet Quinquaginta millia50000 C valet Centum millia100000 D valet Quingenta millia500000 M valet Millies mille1000000
 
 
-[0648] {#pl.90.0648}
+[648] {#pl.90.648}
 Quare nonnulli eumdem numerum sic notabant MM.
 Sic ex istis septem litteris, potest quivis dinumerationem discrete in infinitum ducere.

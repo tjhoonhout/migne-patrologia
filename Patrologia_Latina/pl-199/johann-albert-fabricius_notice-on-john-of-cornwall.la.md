@@ -1,17 +1,17 @@
 ---
-id: pl.199.4668
-sigla: pl.199.notice-on-john-of-cornwall
+id: pl.199.4668.la
+work: pl.199.4668
 title: "Notice on John of Cornwall"
-work: "Notice on John of Cornwall"
 creator: "Johann Albert Fabricius"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 199"
+authority-type: father
+edition: "PL 199"
 columns: "199"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4668.xml)"
 status: current
-anchors: "sigla.reference — {#pl.199.colN}"
+anchors: "migne-column — {#pl.199.colN}"
 ---
 
 # Notice on John of Cornwall
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.199.colN}"
 **Author**: Johann Albert Fabricius  
 **Series**: PL 199  
 **Columns**: 199  
-
 [199] {#pl.199.199}
 Notitia
 NOTITIA(FABRIC., Bibliotheca mediae et inf. Latinit., IV, 67)

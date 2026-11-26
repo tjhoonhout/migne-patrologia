@@ -1,17 +1,17 @@
 ---
-id: pg.156.2707
-sigla: pg.156.other-morning-prayers-ejusdem-aliae-preces-matutinae
+id: pg.156.2707.grc
+work: pg.156.2707
 title: "Other Morning Prayers (Ejusdem aliae preces matutinae)"
-work: "Other Morning Prayers (Ejusdem aliae preces matutinae)"
 creator: "Manuel Palaeologus Imp"
 language: grc
 original-language: yes
-authority-type: patristic
-volume: "PG 156"
+authority-type: father
+edition: "PG 156"
 columns: "573–575"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Graeca (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pg/2707.xml)"
 status: current
-anchors: "sigla.reference — {#pg.156.colN}"
+anchors: "migne-column — {#pg.156.colN}"
 ---
 
 # Other Morning Prayers (Ejusdem aliae preces matutinae)
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pg.156.colN}"
 **Author**: Manuel Palaeologus Imp  
 **Series**: PG 156  
 **Columns**: 573–575  
-
 [573] {#pg.156.573}
 
 ### ΑΛΛΗ ΤΟΥ ΑΥΤΟΥ ΕΥΧΗ ΕΩΘΙΝΗ.

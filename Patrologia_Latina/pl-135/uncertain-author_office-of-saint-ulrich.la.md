@@ -1,17 +1,17 @@
 ---
-id: pl.135.1680
-sigla: pl.135.office-of-saint-ulrich
+id: pl.135.1680.la
+work: pl.135.1680
 title: "Office of Saint Ulrich"
-work: "Office of Saint Ulrich"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 135"
+authority-type: father
+edition: "PL 135"
 columns: "135–1080A"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1680.xml)"
 status: current
-anchors: "sigla.reference — {#pl.135.colN}"
+anchors: "migne-column — {#pl.135.colN}"
 ---
 
 # Office of Saint Ulrich
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.135.colN}"
 **Author**: Uncertain author  
 **Series**: PL 135  
 **Columns**: 135–1080A  
-
 [135] {#pl.135.135}
 Officium S. Udalrici
 OFFICIUM SANCTI UDALRICI.(Dom GERBERT, Scriptores ecclesiastici de musica, II, 117.)

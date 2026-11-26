@@ -1,17 +1,17 @@
 ---
-id: pl.079.7350
-sigla: pl.79.prologue
+id: pl.079.7350.la
+work: pl.079.7350
 title: "Prologue"
-work: "Prologue"
 creator: "Paterius notarius Gregorii I"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 79"
+authority-type: father
+edition: "PL 79"
 columns: "79"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7350.xml)"
 status: current
-anchors: "sigla.reference — {#pl.79.colN}"
+anchors: "migne-column — {#pl.79.colN}"
 ---
 
 # Prologue
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.79.colN}"
 **Author**: Paterius notarius Gregorii I  
 **Series**: PL 79  
 **Columns**: 79  
-
 [79] {#pl.79.79}
 Prologus
 PROLOGUS PATERII IN SECUNDA PARTE EXCEPTIONUM EX OPUSCULIS BEATI GREGORII PAPAE.

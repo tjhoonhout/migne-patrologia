@@ -1,17 +1,17 @@
 ---
-id: pl.142.3632
-sigla: pl.142.index-to-st-brunos-commentary-on-the-psalms
+id: pl.142.3632.la
+work: pl.142.3632
 title: "Index to St. Bruno's Commentary on the Psalms"
-work: "Index to St. Bruno's Commentary on the Psalms"
 creator: "Johannes Cochlaeus"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 142"
+authority-type: father
+edition: "PL 142"
 columns: "142–1454"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3632.xml)"
 status: current
-anchors: "sigla.reference — {#pl.142.colN}"
+anchors: "migne-column — {#pl.142.colN}"
 ---
 
 # Index to St. Bruno's Commentary on the Psalms
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.142.colN}"
 **Author**: Johannes Cochlaeus  
 **Series**: PL 142  
 **Columns**: 142–1454  
-
 [142] {#pl.142.142}
 Index ad S. Brunonis Commentarium in Psalmos
 INDEX AD S. BRUNONIS COMMENTARIUM IN PSALMOS Hujus voluminis init.( Bibliotheca Patrum XVIII, 68 ex editione Joannis Cochlaei.)

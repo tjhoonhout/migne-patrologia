@@ -1,17 +1,17 @@
 ---
-id: pl.188.1797
-sigla: pl.188.preface
+id: pl.188.1797.la
+work: pl.188.1797
 title: "Preface"
-work: "Preface"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 188"
+authority-type: father
+edition: "PL 188"
 columns: "188"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1797.xml)"
 status: current
-anchors: "sigla.reference — {#pl.188.colN}"
+anchors: "migne-column — {#pl.188.colN}"
 ---
 
 # Preface
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.188.colN}"
 **Author**: Uncertain author  
 **Series**: PL 188  
 **Columns**: 188  
-
 [188] {#pl.188.188}
 Praefatio
 PRAEFATIO
@@ -39,7 +38,7 @@ Sic de seipso pius monachus locutus est, in principio libri quinti Historiae sua
 Primo itaque praeceptis venerandi Rogerii abbatis, et postea vestris optavi parere, opusculum incipiens de statu Uticensis Ecclesiae, quod priores nostri sese mutuo exhortati sunt facere, sed nullus eorum voluit hoc incipere. Nam quisque silere quam loqui maluit, et securam quietem edaci curae transactas res indagandi praeposuit. Libenter quippe legissent actus abbatum, fratrumque suorum, et parvarum collectionem rerum suarum, quae ab egenis sed devotis fundatoribus tenuiter auctae sunt ingenti sollicitudine patrum; sed ad dictandi seu scribendi sedimen suum renuerunt curvare ingenium. Tandem ego, de extremis Merciorum finibus decennis Angligena huc advectus, barbarusque et ignotus advena callentibus indigenis admistus, inspirante Deo, Normannorum gesta et eventus Normannis promere scripto sum conatus.
 
 
-[0011] {#pl.188.0011}
+[11] {#pl.188.11}
 Jam duos, 6 opitulante Deo, libellos edidi, quibus de reparatione sedis nostrae et de tribus abbatibus nostris, cum quibusdam casibus temporis illius breviter inserui, veraciter allegans, prout ab annosis senioribus diligenter exquisivi.
 Amodo tertium, ab anno Incarnationis Dominicae 1075 libellum exordiar, et de abbate meo ac Uticensi concione et de rebus per XII annos, scilicet usque ad Guillelmi regis obitum, gestis loquar.
 A praefato nempe anno placet inchoare praesens opusculum, quo in hanc lucem XIV Kalendas Martii matris ex utero profusus sum, Sabbatoque sequentis Paschae, apud Ettingesham in ecclesia Sancti Eattae confessoris, quae sita est super Sabrinam fluvium, per ministerium Ordrici sacerdotis, sacro fonte renatus sum. Post quinquennium Siwardo nobili presbytero litteris erudiendus a genitore traditus sum, cujus magisterio prima percipiens rudimenta quinque annis subjugatus sum.
@@ -52,7 +51,7 @@ Nam Sabbato Paschae apud Attingesham baptizatus sum, qui vicus in Anglia situs e
 Non tibi placuit ut illic diutius militarem, ne inter parentes, qui servis tuis multoties oneri sunt et impedimento, paterer inquietudinem, vel aliquod detrimentum in observatione legis tuae per parentum carnalem affectum incurrerem. Idcirco, gloriose Deus, qui Abraham de terra, patrisque domo et cognatione egredi jussisti, Odelerium patrem meum aspirasti, ut me sibi penitus abdicarer, et tibi omnimode subjugarer. Rainaldo igitur monacho plorans plorantem me tradidit, et pro amore tuo in exsilium destinavit, nec me unquam postea vidit. Paternis nempe votis tenellus puer obviare non praesumpsi, sed in omnibus illi ultro acquievi, quia ipse mihi spopondit ex parte tua, si monachus fierem, quod post mortem meam paradisum cum innocentibus possiderem. Gratanter facta inter me et te, genitore meo proloquente, conventione hujuscemodi, patriam et parentes, omnemque cognationem, et notos et amicos reliqui; qui lacrymantes et salutantes benignis precibus commendaverunt me tibi, o summe Deus Adonai. Orationes illorum, quaeso, suscipe, et quae mihi optaverunt, pie Rex Sabaoth, clementer annue.
 
 
-[0013] {#pl.188.0013}
+[13] {#pl.188.13}
 Decennis itaque Britannicum mare transfretavi, exsul in Normanniam veni, cunctis ignotus, neminem cognovi. Linguam, ut Joseph in Aegypto, quam non noveram audivi. Suffragante tamen gratia tua, inter exteros omnem mansuetudinem et familiaritatem reperi. A venerabili Mainerio abbate in monasterio Uticensi, XI aetatis meae anno, ad monachatum susceptus sum, undecimoque Kalendas Octobris Dominico clericali ritu tonsoratus sum. Nomen quoque Vitalis, pro Anglico vocamine, quod Normannis absonum censebatur, mihi impositum est; quod ab uno sodalium Sancti Mauricii martyris, cujus tunc martyrium celebrabatur, mutuatum est.
 In praefato coenobio LVI annis, te favente, conversatus sum, et a cunctis fratribus et contubernalibus multo plus quam merui amatus et honoratus sum. Aestus et frigora, pondusque diei perpessus in vinea Sorech inter tuos laboravi, et denarium, quem pollicitus es, securus quia fidelis es exspectavi. Sex abbates, quia tui fuerunt vicarii, ut patres et magistros reveritus sum, Mainerium et Serlonem, Rogerium et Guarinum, Richardum et Ranulfum. Isti nempe Uticensi conventui legitime praefuerunt; pro me et pro aliis tanquam rationem reddituri vigilaverunt, intus et exterius solertiam adhibuerunt, nobisque necessaria, te comitante et juvante, procuraverunt.
 Idus Martii cum XVI essem annorum, jussu Serlonis electi, Gislebertus Lexoviensis praesul ordinavit me subdiaconum. Deinde post biennium VII Kalendas Aprilis, Serlo Sagiensis antistes mihi stolam imposuit diaconi. In quo gradu XV annis tibi libenter ministravi. Deinde XXXIII aetatis meae anno, Guillelmus archiepiscopus Rothomagi XII Kalendas Januarii oneravit me sacerdotio. Eodem vero die CCXLIV diacones et CXX consecravit sacerdotes, cum quibus ad sanctum altare tuum in Spiritu sancto devotus accessi; jamque XXXIV annis cum alacritate mentis tibi sacra ministeria fideliter persolvi. »
@@ -66,5 +65,5 @@ Parte tertia denique, sive libro septimo ad ultimum tertium decimum usque, plura
 De Orderico nostro Antonius Pagi, ad annum 1141, Annal. ecclesiast. no 7, sic discurrit: « Ex Orderici Historia multa ad supplendos annales ecclesiasticos mutuati sumus; nam licet hic autor non raro in chronologiam peccet, multa tamen scitu dignissima in medium profert et sincere narrat. Existimo eum ante mortem opus suum revisisse; librum enim primum finiens, ait tunc Lotharium dominari Alemannis, Ludovicum Francis, Stephanum Anglis et Ranimirum monachum Hispanis, et tamen Lotharius imperator anno 1137 obiit, eodemque anno Ranimirus regnum Aragoniae dimisit, et in suum monasterium reversus est. Praeterea librum suum XIII in Stephani regis captivitate absolvit. »
 
 
-[188] {#pl.188.188}
+[188] {#pl.188.188.2}
 Historiae Normannorum Scriptores antiqui, res ab illis per Galliam, Angliam, Apuliam et Orientem gestas explicantes. Lutet. Paris., 1619, in fol. Scriptores rerum Francicarum, tom. IX, p. 10.; tom. X, p. 234; tom. XI, p. 221; tom. XII, p. 585. Orderici Vitalis Historiae ecclesiasticae, edit. a A. Le Prévost, 4 vol. in-8o 1838-1852. Id est anno 1107. Guarinus de Essartis, abbas monasterii Sancti Ebrulfi Uticensis fuit a 24 Maii 1123 ad 20 Junii 1137. De tertio et quarto sui operis libris hic loquitur Ordericus, nam primus et secundus posterius aliis additi sunt. Mainerius, quartus Uticensis abbas, ab anno 1066 ad annum 1089.

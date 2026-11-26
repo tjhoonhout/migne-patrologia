@@ -1,17 +1,17 @@
 ---
-id: pl.182.3190
-sigla: pl.182.tonary
+id: pl.182.3190.la
+work: pl.182.3190
 title: "Tonary"
-work: "Tonary"
 creator: "Bernard of Clairvaux"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 182"
+authority-type: father
+edition: "PL 182"
 columns: "182–1166B"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3190.xml)"
 status: current
-anchors: "sigla.reference — {#pl.182.colN}"
+anchors: "migne-column — {#pl.182.colN}"
 ---
 
 # Tonary
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.182.colN}"
 **Author**: Bernard of Clairvaux  
 **Series**: PL 182  
 **Columns**: 182–1166B  
-
 [182] {#pl.182.182}
 Tonale
 TONALE S. BERNARDI. Scriptores ecclesiastici de musica, sacra potissimum, publica luce donati a Martino GERBERTO, S. Blasii in Silva Nigra abbate. Typis San-Blasianis 1784, 4o, tom. II, pag. 265.
@@ -136,13 +135,13 @@ Glo - ri - a se - cu - lo - rum a - men. A. Pri - mum quae ri - te reg - num De 
 Discipulus.
 
 
-[1157B] {#pl.182.1157b}
+[1157B] {#pl.182.1157b.2}
 Quid est secundus tonus?
 M. Regula plagalem primae maneriae determinans.
 D. Quae est illa?
 
 
-[1158B] {#pl.182.1158b}
+[1158B] {#pl.182.1158b.2}
 M. Quilibet cantus regularis plagaliter depositus vel compositus, finem faciens in D. vel in a. plagalis, est primae maneriae. Quae autem sit plagalis depositio vel compositio, superius dictum est.
 
 
@@ -156,28 +155,28 @@ Glo - ri - a. se - cu - lo - rum a - men. A. Se - cun - dum au - tem si - mi - l
 Discipulus.
 
 
-[1159] {#pl.182.1159}
+[1159] {#pl.182.1159.2}
 Quid est tertius tonus?
 M. Regula authentum secundae maneriae determinans.
 D. Quae est illa?
 M. Quilibet cantus regularis authentice elevatus vel compositus terminatus in E. vel in authentus est secundae maneriae.
 
 
-[1160] {#pl.182.1160}
+[1160] {#pl.182.1160.2}
 D. Quot differentias habet?
 M. Duas, alteram inferioribus, alteram superioribus principiis satis commode deputatas: ut docet subjecta formula.
 Glo - ri - a. se - cu - lo - rum a - men. A. Ter - ti - a di - es est quo haec fa - cta sunt. A. Cum for - tis ar - ma - tus. A. Ni - gra sum. A. Ma - los ma - le. A. Quo - ni - am. A. Do - mi - ne. A. Glo - ri - a. se - cu - lo - rum a - men. A. Qui de ter - ra est. Glo - ri - a Pa - tri et Fi - li -o est Spi - ri - tu - i san - cto.
 Discipulus.
 
 
-[1159] {#pl.182.1159}
+[1159] {#pl.182.1159.3}
 Quid est quartus tonus?
 M. Regula plagalem secundae maneriae determinans.
 D. Quae est illa?
 M. Quilibet cantus regularis plagaliter depositus vel compositus, finem faciens in E. vel , plagalis est secundae maneriae.
 
 
-[1160] {#pl.182.1160}
+[1160] {#pl.182.1160.3}
 D. Quot differentias habet?
 M. Duas, unam principiis cantuum mature incedentium, alteram reliquis omnibus congruentem: ut subjecta docet descriptio.
 Glo - ri -a. se - cu - lo - rum a - men. A. Quar - ta vi - gi - li - a ve - nit ad e - os. A. Lau - da - bo A. Nos sci - en - tes. A. Rubum quem vi - de - rat. A. Ste - tit An - ge - lus. A. I - ste cog - no - vit. Glo - ri - a. se - cu - lo - rum a - men. A. O - cu - li me - i. A. In pro - le ma - tris. A. Ni - si di - li gen - ter. A. In do - mum. Glo - ri - a Pa - tri et Fi - li - et Spi - ri tu - i san - cto.
@@ -198,26 +197,26 @@ Glo - ri - a. se - cu - lo - rum a - men. A. Quin - que pru - den - tes in - tra
 Discipulus.
 
 
-[1161] {#pl.182.1161}
+[1161] {#pl.182.1161.2}
 Quid est sextus tonus?
 M. Regula plagalem tertiae maneriae determinans.
 D. Qaue est illa?
 M. Quilibet cantus regularis plagaliter depositus vel compositus, finem faciens in F. vel in C. plagalis est tertiae maneriae.
 
 
-[1162] {#pl.182.1162}
+[1162] {#pl.182.1162.2}
 D. Quot differentias habet?
 M. Unam, universis ejus principiis arridentem, ut subjecta formula declarat.
 Glo - ri - a. se - cu - lo - rum a - men. A. Sex - ta ho - ra se - dit su - per pu - te - um. A. O ad - mi - ra - bi - le com - mer - ci - um. A. Be - ne - di - ctus Do - mi - nus. Glo - ri - a Pa - tri et Fi - li - o et Spi - ri - tu - i san - cto.
 Discipulus.
 
 
-[1161] {#pl.182.1161}
+[1161] {#pl.182.1161.3}
 Quid est septimus tonus?
 M. Regula authentum quartae maneriae determinans.
 
 
-[1162] {#pl.182.1162}
+[1162] {#pl.182.1162.3}
 D. Quae est illa?
 
 
@@ -232,14 +231,14 @@ Glo - ri - a se - cu - lo - rum a - men. A. Sep - tem sunt spi - ri - tus an - t
 Discipulus.
 
 
-[1163] {#pl.182.1163}
+[1163] {#pl.182.1163.2}
 Quid est octavus tonus?
 M. Regula plagalem quartae maneriae determinans.
 D. Quae est illa?
 M. Quilibet cantus regularis plagaliter depositus vel compositus, terminatus in G. plagalis est quartae maneriae.
 
 
-[1164] {#pl.182.1164}
+[1164] {#pl.182.1164.2}
 D. Quot differentias habet?
 M. Duas, alteram servientem principiis cantuum in quarta a finali incipientium: alteram caeteris ipsius omnibus principiis deputatam: ut subjecta docent.
 Glo - ri - a. se - cu - lo - rum a - men. A. O - cto sunt bea - ti - tu - di - nes. A. Scri - ptum est. A. Nu - pti - ae. A. Ad - o - ra - te Do - mi - num. A. Dum me - di - um. A. Glo - ri - a se - cu - lo - rum a - men. A. Ec - ce an - cil - la. A. Do - mi - nus di - xit. A. De pro - fun - dis. A. In ae - ter - num. Glo - ri - a Pa - tri et Fi - li - o et Spi - ri - tu - i san - cto.

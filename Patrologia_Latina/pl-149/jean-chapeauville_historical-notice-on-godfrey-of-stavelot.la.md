@@ -1,17 +1,17 @@
 ---
-id: pl.149.3560
-sigla: pl.149.historical-notice-on-godfrey-of-stavelot
+id: pl.149.3560.la
+work: pl.149.3560
 title: "Historical notice on Godfrey of Stavelot"
-work: "Historical notice on Godfrey of Stavelot"
 creator: "Jean Chapeauville"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 149"
+authority-type: father
+edition: "PL 149"
 columns: "149"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3560.xml)"
 status: current
-anchors: "sigla.reference — {#pl.149.colN}"
+anchors: "migne-column — {#pl.149.colN}"
 ---
 
 # Historical notice on Godfrey of Stavelot
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.149.colN}"
 **Author**: Jean Chapeauville  
 **Series**: PL 149  
 **Columns**: 149  
-
 [149] {#pl.149.149}
 Notitia historica
 NOTITIA HISTORICA IN GODEFREDUM(CHAPPEAVILLE, Qui gesta pontificum Tungrensium, Trajectensium et Leodiensium scripserunt, auctores praecipui, etc., II, 516-575.)

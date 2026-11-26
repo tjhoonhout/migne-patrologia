@@ -1,17 +1,17 @@
 ---
-id: pl.204.3619
-sigla: pl.204.letters-and-privileges
+id: pl.204.3619.la
+work: pl.204.3619
 title: "Letters and privileges"
-work: "Letters and privileges"
 creator: "Clemens III"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 204"
+authority-type: father
+edition: "PL 204"
 columns: "204"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3619.xml)"
 status: current
-anchors: "sigla.reference — {#pl.204.colN}"
+anchors: "migne-column — {#pl.204.colN}"
 ---
 
 # Letters and privileges
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.204.colN}"
 **Author**: Clemens III  
 **Series**: PL 204  
 **Columns**: 204  
-
 [204] {#pl.204.204}
 Epistolae et privilegia
 CLEMENTIS III PONTIFICIS ROMANI EPISTOLAE ET PRIVILEGIA. De libris adhibitis vide indicem tomo Patrologiae CLXXIX praefixum.
@@ -2608,5 +2607,5 @@ Si quis autem hoc attentare praesumpserit, in extremo examine divinae ultioni su
 Datum Laterani, IV Nonas Junii, pontificatus nostri anno secundo.
 
 
-[204] {#pl.204.204}
+[204] {#pl.204.204.2}
 Vide Patrologiae tom. CLXXIX. Vide ubi supra. Quarta pars marcae. Pro XVIII Aprilis, leg. XVI Kal. April. Vide Patrologiae tom. CCI, in Lucio III, sub num. 68. Vide Patrologiae t. CLXXX, an. 1153, April. 10, sub num. 577. Aut falsa est bulla aut testium nomina ex aliis litteris casu, nescio quo, transposita in apographum sunt. [JAFFE.] Substitue an. 1189, et concordat chronologia. Supple: vobis liceat alium quemcunque volueritis adire antistitem qui, nostra fretus auctoritate, possit proprios novitios, etc. Dubium.

@@ -1,17 +1,17 @@
 ---
-id: pl.143.4974
-sigla: pl.143.admonition-on-gozechin-the-scholastic-and-his-letter-to-valc
+id: pl.143.4974.la
+work: pl.143.4974
 title: "Admonition on Gozechin the Scholastic and his Letter to Valcher"
-work: "Admonition on Gozechin the Scholastic and his Letter to Valcher"
 creator: "Andrea Gallandi"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 143"
+authority-type: father
+edition: "PL 143"
 columns: "143"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4974.xml)"
 status: current
-anchors: "sigla.reference — {#pl.143.colN}"
+anchors: "migne-column — {#pl.143.colN}"
 ---
 
 # Admonition on Gozechin the Scholastic and his Letter to Valcher
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.143.colN}"
 **Author**: Andrea Gallandi  
 **Series**: PL 143  
 **Columns**: 143  
-
 [143] {#pl.143.143}
 Monitum
 MONITUM DE GOZECHINO SCHOLASTICO ET OPUSCULO SUBSEQUENTI.(Apud Galland. Biblioth. Patr., tom. XIV, Proleg., pag. VIII)

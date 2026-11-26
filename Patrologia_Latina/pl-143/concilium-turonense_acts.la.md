@@ -1,17 +1,17 @@
 ---
-id: pl.143.3702
-sigla: pl.143.acts
+id: pl.143.3702.la
+work: pl.143.3702
 title: "Acts"
-work: "Acts"
 creator: "Concilium Turonense"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 143"
+authority-type: father
+edition: "PL 143"
 columns: "143–1412C"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3702.xml)"
 status: current
-anchors: "sigla.reference — {#pl.143.colN}"
+anchors: "migne-column — {#pl.143.colN}"
 ---
 
 # Acts
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.143.colN}"
 **Author**: Concilium Turonense  
 **Series**: PL 143  
 **Columns**: 143–1412C  
-
 [143] {#pl.143.143}
 Acta
 CONCILIUM TURONENSE, In quo multa de disciplina ecclesiastica a Stephano cardinale legato apostolico, et decem episcopis, constituta sunt anno Christi 1060, indictione XIII, Kal. Martii. (MANSI, Concil., t. XIX, col. 925.)

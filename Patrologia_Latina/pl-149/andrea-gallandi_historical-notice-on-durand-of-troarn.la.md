@@ -1,17 +1,17 @@
 ---
-id: pl.149.5005
-sigla: pl.149.historical-notice-on-durand-of-troarn
+id: pl.149.5005.la
+work: pl.149.5005
 title: "Historical notice on Durand of Troarn"
-work: "Historical notice on Durand of Troarn"
 creator: "Andrea Gallandi"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 149"
+authority-type: father
+edition: "PL 149"
 columns: "149–1375"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5005.xml)"
 status: current
-anchors: "sigla.reference — {#pl.149.colN}"
+anchors: "migne-column — {#pl.149.colN}"
 ---
 
 # Historical notice on Durand of Troarn
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.149.colN}"
 **Author**: Andrea Gallandi  
 **Series**: PL 149  
 **Columns**: 149–1375  
-
 [149] {#pl.149.149}
 Notitia historica
 NOTITIA HISTORICA.(GALLAND., Veterum Patrum Bibliotheca, t. XIV, Proleg. p. IX.)

@@ -1,17 +1,17 @@
 ---
-id: pl.078.1957
-sigla: pl.78.testimony
+id: pl.078.1957.la
+work: pl.078.1957
 title: "Testimony"
-work: "Testimony"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 78"
+authority-type: father
+edition: "PL 78"
 columns: "78"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1957.xml)"
 status: current
-anchors: "sigla.reference — {#pl.78.colN}"
+anchors: "migne-column — {#pl.78.colN}"
 ---
 
 # Testimony
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.78.colN}"
 **Author**: Uncertain author  
 **Series**: PL 78  
 **Columns**: 78  
-
 [78] {#pl.78.78}
 Testimonium
 DE LIBRO SACRAMENTORUM INSIGNE TESTIMONIUM.(Ex Petri Lambecii tomo secundo bibliothecae Caesareae, cap. 5, pag. 298, num. 14.)

@@ -1,32 +1,31 @@
 ---
-id: pl.221.4110
-sigla: pl.221.index-of-geology-and-paleontology
+id: pl.221.4110.la
+work: pl.221.4110
 title: "Index of geology and paleontology"
-work: "Index of geology and paleontology"
 creator: "The Editors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 221"
-columns: "221–0480"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 221"
+columns: "221–480"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4110.xml)"
 status: current
-anchors: "sigla.reference — {#pl.221.colN}"
+anchors: "migne-column — {#pl.221.colN}"
 ---
 
 # Index of geology and paleontology
 
 **Author**: The Editors  
 **Series**: PL 221  
-**Columns**: 221–0480  
-
+**Columns**: 221–480  
 [221] {#pl.221.221}
 Index geologiae et palaeontologiae
 CCXII. INDEX GEOLOGIAE ET PALAEONTOLOGIAE, ORDINE RERUM ALPHABETICO REFERENS QUIDQUID SCRIPSERE PATRES DE ORBE TERRESTRI ET DE VARIIS ILLIUS IMMUTATIONIBUS, DE DILUVIO UNIVERSALI ET EJUS CONSECTARIIS, DE TERRAE MOTIBUS, ETC.
 Abyssus.--De abysso, Raban. Maur., CXI, 314 .
 
 
-[0473] {#pl.221.0473}
+[473] {#pl.221.473}
 Acheruntia cremata a seipsa., Lupus Protaspat., CLV, 141 .
 Aestus.--De aestibus vel fretis, Raban. Maur., CXI, 315 .
 Aetna.--De monte Aetna, S. Isidor, LXXXIII, 1016 .--Ex Aetna monte ignis erupit, S. Hieronym., XXVII, 456 .--Aetna mons flammarum flumina evomuit. Aetneis ignibus ita ferbuisse mare legitur, ut rupes urerentur, navium pices solverentur. Catinensis urbis tecta vi favillae ex Aetna erumpentis diruta, S. August., XLI, 111 .--Incendium Aetnae, Ven. Beda, XC, 276 ; Freculph. CVI, 1060 .--De Aetnae et Liparae incendiis, Luc. Dexter, XXXI, 938 , 945 .--De Aetnae eructatione, ibid., 930 .--De terraemotu Siciliae atque aestu gravi Aetnae, Freculph., CVI, 1005 .--Quo in tempore Aetna ultra modum insolitos evomuit ignes, ibid., 1057 .--Empedocles in Aetnam sese praecipitem dedit, Tertull., II, 702 .
@@ -34,7 +33,7 @@ Africa.--Terraemotus in Africa et Thracia, S. August., XXXV, 2174 .--Terraemotus
 Antiochia.--Terraemotus Antiochiam pene totam subruit, Flavius Lucius Dexter, XXXI, 617 ; Marcellus comes, CLI, 941 ; Hermann. Contract., CXLIII, 63 ; Monument. Gregorian., CXLVIII, 1308; Ekkehard., CLIV, 465 .--Terraemotus Antiochiam civitatem pene totam subruit et alias per orbis partes civitates, S. Ado, Viennens. archiepisc., CXXIII, 82 .--Antiochia terraemotu concussa, Anastas., CXXVII, 496 .--Maximus terraemotus Antiochiae refertur, in quo 250 millia hominum perierunt die 29 Maii, Anast., CXXVII, 754 .--Terraemotus magnus Antiochiae factus est, Ekkehard., CLIV, 784 .--De subversione Antiochiae terraemotu, Sicard., CCXIII, 504 .--In suburbio Antiochiae terra motu dehiscens turres multas et adjacentes domos cum habitatoribus absorbuit, Sigebert. Gemblac., CLX, 241 .--Antiochia Isauriae terra dehiscente mergitur, piis aliquantis relictis, Anast., CXXVII, 714 .
 
 
-[0474] {#pl.221.0474}
+[474] {#pl.221.474}
 Andegavensis terraemotus.--S. Gregor. Turon., LXXI, 422 .
 Apuleia.--Terraemotus per totam Apuleiam, Lupus Protospat., CLV, 141 .
 Aqua.--Aqua cuncti liquoris materia, S. August., XXXV, 2163 .--Aquarum congregatio est ipsarum formatio, id., XXXIV, 181 , 232 .--Aquarum congregatio quomodo facta, ibid., 255 ; XLII, 612 .--Collectio aquarum una et continua est, S. Ambros., XIV, 161 .--Terra altior est quam aqua, S. August., XXXIV, 383 , 750 .--De natura aquarum duplici,, Ven. Beda, XC, 257 .--De diversitate aquarum, Raban. Maur., CXI, 309 .--Aquis terra nectitur, Ven. Beda XC, 262 .--Aqua in lapides versa, S. August., XXXV, 2169 .--Aquarum frequens inundatio, id., XXXIX, 2077 .--Magna aquarum inundatio et illuvies, fulmina, terraemotus, homines terruere, Monument. Gregor., CXLVIII, 1334.--Aquae salsae peroptimae terrae humum infusae dulcescunt, et dulces per marinorum olerum cineres haustae salsiorem Oceani aquis saporem reddunt, S. August., XXXV, 2167 , 2168 .
@@ -47,7 +46,7 @@ Barathrum.--De barathro. Raban., CXL, 874 .
 Bohemia.--Innundatio aquarum in Bohemia, Cosmas Pragensis, CLXVI, 229.
 
 
-[0475] {#pl.221.0475}
+[475] {#pl.221.475}
 Bura.--Magno terraemotu Helice et Bura Peloponesi urbes absorptae sunt, S. Hieronym, XXVII, 466 .
 Burdigalensis terraemotus, S. Gregor. Turon., LXXI, 549, 601 ; Aimoinus monach., CXXXIX, 716 .
 Burgundia.--In Burgundia XV Kal. Februar., ann. 1155, ter in una nocte fuit terraemotus, quo etiam diversa aedificia dicuntur fuisse subversa, Sigebert. Gembl., CLX, 394 .
@@ -69,7 +68,7 @@ Cyzicus.--Cyzicus civitas terraemotu concussa, Marcell. LI, 930 .
 Diluvium.--De diluvio, Gregor. Turon., LXXI, 164 , 572, 598 , 676 ; Raban. Maur., CXI, 329 .--De diluvio mundi, Avitus, LIX, 345.--Diluvium universale, S. Prosper, LI, 536 ; S. Isidor. LXXXIII, 1021 ; S. Ado, archiepisc. Vienn., CXXIII, 27 ; S. Nicephor., CXXIX, 514 ; Ekkehard., CLIV, 503 ; Claudius Taurin., CIV, 919 ; Freculph., CVI, 932 , Annales Lamberti, CXLI, 452 , Marian. Scot., CXLVII, 624; Luc. Dexter, XXXI, 697 .--Diluvium universale temporibus Noe, S. August., XLI, 566 .--Quoto anno ab Adam contigit, ibid., 463 .--Diluvii duratio, incrementa, decrementa, id., XXXIV, 350 .--Diluvium non tantummodo campestre fuit, ut existimabat Plato, sed totum orbem abolevit, Tertull., I, 483 ; II, 1033.--Hoc probant conchae et buccinae in montibus repertae, ibid. --In forma mutavit orbis in diluvio, ibid. --Sed et nunc localiter mutat habitus, cum situs laeditur. ibid. --In diluvio etiam ardua fluitabant, ibid. --Urbes omnes diluvio posteriores, id., 482.--Cur ingresso Noe in arcam post septem dies diluvium factum si S. Ambros., XIV, 379 .--Diluvium verno tempore accidit ut magis eo cruciarentur homines, et sexcentesimo anno Noe, ut hominum interitus cum eorum creatione congrueret, ibid., 388 .--Promittitur diluvium nunquam ejusmodi futurum esse, ut terram omnem corrumpat, ibid., 407 .--Quod alio die imminuta aqua, alio siccata terra memoretur, ibid., 395 .--Objectiones contra diluvium solvuntur, S. August., XLI, 566 ; XLII, 631 .--De diluvio haeresis, S. Philastrius, XII, 1247 .--An diluvii universalis aliqui scriptores meminere, S. August., XLI, 566 .--De diluvio Achaiae, Lucius Dexter, XXXI, 706 .--Anno 2200 diluvium factum est in Achaia, sub Ogyge; in Aegypto quoque diluvium fuit, Ekkehard., CLIV, 509 , 510.--De diluvio sub Deucatione, S. Hieronym., XXVII. 176 ; Lucius Dexter, XXXI, 707; Freculp., CVI, 955 ; Ekkehard., CLIV, 513, 514.--Deucationis diluvium quo tempore contigit, ad Aegyptum non pervenit, S. August., XLI, 568 .--Diluvium Ogygis, S. Hieronym., XXVII, 142 ; S. August., XLI, 566 ; Ekkehard., CIV, 509 , 510 .--Diluvium subitaneum et vehemens grando fruges assumpsit, anno 865 , Annales Lamberti, CXLI, 487 . Diluvia in Avernis, S. Gregor. Turon., LXXI, 348 .--De aquae diluvio quodam, Paul. Winfrid., XCV, 525 .--Dyrrachium terraemotu corruit, S. Hieron., XXVII, 683 ; Marian. Scot., CXLVII, 705.
 
 
-[0476] {#pl.221.0476}
+[476] {#pl.221.476}
 Erebus.--De Erebo, Raban. maurus, CXI, 374 .
 Flumen.--De fluminibus, ibid., 318.--De nominibus maris et fluminum, S. Isidor., LXXXIII, 1013 .
 Fons.--De fontibus, Raban. Maur., CXI, 317 .
@@ -94,7 +93,7 @@ Loca.--De locis aestivis, Raban., CXI, 372 .--Amoenis, ibid., 371 .--Apricis, ib
 Longobardia.--Terraemotus in Longobardia, Ekkehard., CLIV, 1035 .--Terraemotus etiam maximus factus est in Longobardia (ann. 1118 ), Sigebert. Gemblac., CLX, 425 .
 
 
-[0477] {#pl.221.0477}
+[477] {#pl.221.477}
 Lucania olim Italiae juncta, Tertull., I, 481.--Lucaniam Italiae vis undarum abscissam in Siciliae nomen relegavit, Tertull., II, 1034.
 Lucus.--De lucis, Raban. Maur., CXI, 367 , 371 .
 Lues multas provincias occupavit, Roma ex parte vexata (ann. 170), S. Hieronym., XVII, 629 .
@@ -121,7 +120,7 @@ Pantheon Romae fulmine concrematum (ann. 112), S. Hieronymus, XXVII, 609 .
 Pestilentia tanta per totum orbem fuit, ut pene usque ad internecionem Romanus exercitus deletus fuerit (ann. 175), S. Hieronymus, XXVII, 629 .--Pestilens morbus multas totius orbis provincias occupavit, maximeque Alexandriam et Aegyptum (ann. 255 ), ibid., 649 .
 
 
-[0478] {#pl.221.0478}
+[478] {#pl.221.478}
 Phaeton.--Incendium quod sub Phaetonte factum est, S. Hieronymus, XXVII, 176 ; Freculp., CVI, 955 ; Ekkehard., CLIV, 513, 514.--His temporibus (ann. 2649) adeo ingens et gravis aestus incanduit, ut sol per devia transcendens, universum orbem non calore affecisse, sed igne terruisse dicatur, unde ridicula Phaetontis texitur fabula, S. Ado Vienn., CXXIII, 35 .
 Pictavum.--Incendium urbis Pictavae, S. Gregorius Turon., LXXI, 1003 .
 Pompei.--Pompeiorum et Tarpeiorum urbem Campaniae, de monte suo perfudit ignis, Tertull., I, 485, 571; II, 1034.
@@ -149,7 +148,7 @@ Terra.--De terra, S. Isidor., LXXXII, 495 .--Terra quando creata, S. August., XX
 Terraemotus.--S. Isid., LXXXIII, 1015 ; Ven. Beda. XC, 275 ; Anast. CXXVIII, 685, 1307; Hermann. Contract., CXLIII, 57 , 63 , 134 , 182 ; Monumenta Gregorian., CXLVIII, 1307, 1308; Ekkehard., CLIV, 466 , 471 , 774 , 932 , 957 ; Sigebert. Gemblac. CLX, 360 ; Helinand. monach. CCXII, 1019 , 1023 ; Sicard. CCXIII, 504 .--Terraemotus multas urbes subvertit, Hermann. Contract., CXLIII, 62 , 79 , 80 ; Monumenta Gregorian., CXLVIII, 1308, 1312; Ekkehard., CLIV, 471 .--Terraemotus multas urbes subruit et aurea domus incendio perit, Ekkehard., CLIV, 465 .--Terraemotus per dies plurimos fuit coelumque ardere visum est, S. Prosper, II. 588.--Urbs regia quadraginta dies continuos terraemotu quassatur, Marcellin. comes, LI, 932 ; Anastas., CXXVII, 724 .--Terraemotus est et mortalitas subsecuta, Ekkehard., CLIV, 483 .--Terraemotus factus est et cometa visa est, ibid., 485 .--Ingenti terraemotu per loca varia imminente plurimi urbis Augustae muri cum quinquaginta septem turribus corruerunt, saxa quoque ingentia in foro Tauri plurimaeque statuae collapsa sunt, plurimis nihilominus civitatibus collapsis, Marcellin. Comes, LI, 927 .--Anno Passionis J. C terraemotus factus est in toto mundo, Ekkehard., CLIV, 23, 472 .--De terraemotu et tenebris quae in Passione Domini contigerunt, quod scriptores Gentium senserunt, seu Josephus historiographus, Freculp., CVI, 1121 .--Terraemotus Achaiae collatus cum Constantinopolitano, Luc. Dexter, XXXI, 806 .--In Asia tres urbes terraemotu conciderunt, Laodicea, Hierapolis, Colossae, S. Hieronym., XXVII, 588 .--Terraemotu quatuor urbes Asiae subversae, Elaea, Myrrhina, Pitanae, Cymae; et Graeciae duo, Opuntio rum et Oritorum. S. Hieronym., XXVII, 606 ; S. Prosper LI, 557 ; Marian. Scot, CXLVII, 661; Ekkehard., CLIV, 681.--Terraemotu tredecim urbes corruerunt, Ephesus, Magnesia. Sardis, Morthene, Aegaea, Hierocaerea, Philadelphia, Tmolus, Temnus, Cymae, Myrrhina, Apollonia, Hyrcania, S Hieronym., XXVII, 566 , 567 ; Herman. Contract., CXLIII, 56 . Ekkehard., CLIV, 461 .--Terraemotu Dyrrachium corruit, ac tribus diebus ac noctibus Roma nutavit plurimaeque Campaniae urbes vexatae, S. Hieronym., XXVII, 683 Marian. Scot., CXLVII, 705.--Anno 399 , terraemotus per dies plurimos fuit, coelumque ardere visum est, S. Hieronym., XXVII, 708.--Anno 502, ingens terraemotus cum coruscationibus magnis atque grandine ac totius coeli ac terrae commotione factus, Victor Vitensis, LXVIII, 949 .--Anno 618, terraemotus major mense Augusto, Sigebert. Gemblac., CLX, 117 .--Anno 632 , terraemotus factus est, Sigebert. Gemblac., CLX, 119 .--Anno 801 , terraemotus, Gregor. Catinens., CXXVII, 337 .--Anno 823 , terraemotus, Sigebert. Gemblac, CLX, 157 .--Anno 1000, terraemotus factus permaximus, cometes apparuit, Sigebert. Gemblac., CLX, 198 .--Anno 1013, terraemotus factus est maximus circa meridiem, XIV Kalend. Decembris, Sigebert. Gemblac., CLX, 201 .--Anno 1020, ecclesia S. Resurrectionis, ante basilicam beati Eparchii terraemotu subversa est. Ademar. monach., CXLI, 64 .--Anno 1081 , VI Kal. Aprilis magnus terraemotus cum gravi terrae mugitu factus est, Sigebert. Gemblac., CLX, 220 .--Anno 1117 , in Octava S. Joannis evangelistae, late per orbem terribili et inaudito hactenus terraemotu terra concutitur. In Italia montium collisione et subversione Aedissae fluminis meatus obruitur; Verona corruit; in Parma et Venetia aliisque urbibus non pauca hominum millia interierunt, Ademar. monac., CXLI, 599 .--Anno 1117 , terraemotus accidit alias clementior, alias validior, Sigebert. Gemblac., CLX, 241 , 242.--Anno 1117 , terraemotus factus est magnus, Cosmas Pragensis, CLXVI, 226.--Anno 1139 , terraemotus magnus factus, Falco Benevent., LXXXIII, 1256 .--Anno ** terraemotus in Adventu, XIII Kalend. Januar., ona nocte factus, Sigebert. Gemblac., CLX, 399 .--Terramotus magnus XI Kal. Maii, Hermann, Contract., CXLIII, 168 .--Terraemotus XV Kal. Februar., vespere factus, ibid., 178 .--Terraemotus magnus Kalend. Januar., factus, ibid., 185 .--Terraemotus magnus VII. Idus Octobris factus, ibid., 188 .--Terraemotus factus est XVI Kal. Maii, ibid., 215 .--Terraemotus magnus IV Idus Maii, ibid., 231 ; Ekkehard., CLIX, 489.--Terraemotus magnus factus est nocte, III. Idus Octobris, Hermann. Contract., CXLIII, 251 .--Sexto Idus Februarii terraemotus, fulgura et tonitrua facta sunt, ibid., 269 .
 
 
-[0480] {#pl.221.0480}
+[480] {#pl.221.480}
 Testa ex argilla facta non est amplius argilia, Tertull., II, 776 .
 Thizaha.--Terraemotus prope fluvium Thizaha, Monument Gregor., CXLVIII, 1410.
 Thracia--Terraemotus in Africa et Thracia, S. August., XXXV, 2174 .

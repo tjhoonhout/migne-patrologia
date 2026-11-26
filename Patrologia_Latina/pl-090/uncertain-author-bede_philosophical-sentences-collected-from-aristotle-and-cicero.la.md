@@ -1,17 +1,17 @@
 ---
-id: pl.090.2196
-sigla: pl.90.philosophical-sentences-collected-from-aristotle-and-cicero
+id: pl.090.2196.la
+work: pl.090.2196
 title: "Philosophical Sentences Collected from Aristotle and Cicero"
-work: "Philosophical Sentences Collected from Aristotle and Cicero"
 creator: "Uncertain author (Bede?)"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 90"
+authority-type: father
+edition: "PL 90"
 columns: "90–1090B"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2196.xml)"
 status: current
-anchors: "sigla.reference — {#pl.90.colN}"
+anchors: "migne-column — {#pl.90.colN}"
 ---
 
 # Philosophical Sentences Collected from Aristotle and Cicero
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.90.colN}"
 **Author**: Uncertain author (Bede?)  
 **Series**: PL 90  
 **Columns**: 90–1090B  
-
 [90] {#pl.90.90}
 Sententiae philosophicae collectae ex Aristotele atque Cicerone
 VENERABILIS BEDAE SENTENTIAE, SIVE AXIOMATA PHILOSOPHICA EX ARISTOTELE ET ALIIS PRAESTANTIBUS COLLECTA, UNA CUM BREVIBUS QUIBUSDAM EXPLICATIONIBUS AC LIMITATIONIBUS.
@@ -31,68 +30,68 @@ SECTIO PRIMA. SENTENTIAE EX ARISTOTELE COLLECTAE.
 A
 
 
-[0965B] {#pl.90.0965b}
+[965B] {#pl.90.965b}
 A Deo dependet coelum et tota natura (XII Metaphysicorum) . Illa auctoritas sic intelligitur, quod coelum et tota natura dependent a Deo, et quoad fieri, seu produci, et quoad conservari. Secundum Aristotelem tamen, qui falso opinatus est materiam primam esse Deo coaeternam, et ipsum mundum fuisse ab aeterno, intelligitur duntaxat quoad conservari, non autem quoad fieri. Materia enim prima secundum ipsum non est facta nec mundus, sed fuere ab aeterno. Nisi forte dicendum videatur, et secundum Aristotelem materiam et mundum a Deo fuisse producta, non quidem de novo et ex nihilo (juxta ipsum enim ex nihilo nihil fit primo [Phys. text. 33 et 34, et in VII Metaph., text. 22] ), sed per simplicem quamdam emanationem seu naturalem quemdam processum, qualem nos verissime credimus solum in personis divinis.
 
 
-[0965C] {#pl.90.0965c}
+[965C] {#pl.90.965c}
 Actus separat et distinguit (VII Metaph. et III de Anima) . At quandoque aliqua distinguuntur, non solum per formas, verum etiam per materias, dantur enim materiae propriae, sicut et formae propriae. Respondetur sensum esse, quod materia bene separat et distinguit per actus inclusos, quia materia ex sui natura nullius est activitatis. Vel melius et brevius, actus separat et distinguit, scilicet, principaliter.
 
 
-[0966B] {#pl.90.0966b}
+[966B] {#pl.90.966b}
 Arguendo ab esse ad posse bona fit consequentia. Intelligitur hoc axioma sic: Arguendo affirmative et sine distributione et sine dictione includendo negationem. Unde non sequitur: A est maximum corpus quod est, ergo A est maximum corpus quod potest esse. Consequentia non valet, quia antecedens potest esse verum sine consequente.
 
 
-[0966C] {#pl.90.0966c}
+[966C] {#pl.90.966c}
 Album fit ex nigro, musicus fit ex non musico (I Phys.) . Ibi dicitur quod ex importat circumstantiam ordinis, sed quando dicitur: lignum debet componi ex suis medietatibus, ibi ly ex, importat circumstantiam temporis.
 Album de per accidens est quantum (Per Philosophum in Praedicamentis ). Ibi dicitur quod Philosophus vult quod ille terminus Album ponitur in praedicamento quantitatis, de per accidens. Albedo enim per se ponitur in praedicamento qualitatis, ratione albedinis vero ponitur ibidem id quod album est.
 Agente eodem modo existente, et materia, erit idem effectus (II Metaphys.) . Intelligitur sic, tam de agentibus principalibus quam instrumentalibus, ita quod sit omnino idem agens, et idem passum eodem modo dispositum, tunc non fiunt diversi affectus, sed unus tantum.
 Appetitus materiae non est nisi motus ad formam (Commentator, I Physicorum) . Respondetur quod Commentator capit motum valde large, sive improprie, videlicet pro naturali inclinatione.
 
 
-[0967A] {#pl.90.0967a}
+[967A] {#pl.90.967a}
 Aliqua res naturalis distinguitur ab artificiali (II Phys., in principio) . Dicitur ibi quod Philosophus loquitur ibi indefinite vel particulariter, et sic illa est vera; vel dicitur quod solum voluit quod res naturales differant ab artificialibus ratione et non re, quia eadem est res.
 Alchimistae dicunt quod ex ferro vet cupro potest fieri aurum per eorum artem. Ubi dicitur quod ex ferro vel cupro fit aurum vel argentum apparenter, non autem existenter. Et ratio est, quia per nullam artem forma substantialis potest poni in esse specifico alterius formae.
 Ars simpliciter facit materiam (I Phys.) . Dicitur quod intelligitur de materia secunda, non autem de materia prima, quia materia prima non est facta, quia est ingenerabilis et incorruptibilis, ut patet ibidem.
 Accidentis non est accidens (IV Phys.) . Intelligitur sic, accidentis non est accidens tanquam subjecti originalis; et sic stat bene, quod albedo est in superficie, quae etiam est unum accidens, et linea habet rotunditatem et corruptibilitatem, sed hoc non tanquam subjectum originale, quia originaliter est in substantia.
 
 
-[0967B] {#pl.90.0967b}
+[967B] {#pl.90.967b}
 Accidens definitur per subjectum suum (VII Metaphys.) . Et sic album est subjectum, habens sufficientem albedinem per sui denominationem. Et intelligitur sic definitione descriptiva, non autem essentiali, quia oportet quod talis detur per verum genus, et per differentiam essentialem; et talis indicat quid est esse rei, ut patet, I Topicorum.
 Anima, quantum ad partem intellectivam, nullius corporis est actus (II de Anima) . Scilicet subjective dependens a corpore. Sic enim tantum dependet secundum partem sensitivam et vegetativam.
 Actui repugnat accidere actum (Per Averroem in substantiam orbis ). Respondetur quod actus substantialis non potest recipere alium actum substantialem, sed bene accidentalem.
 
 
-[0967C] {#pl.90.0967c}
+[967C] {#pl.90.967c}
 Arca non est lignum (IX Metaphys.) . Respondetur quod Philosophus ponit modum loquendi vulgarium. Vel potest dici quod ipse vult quod totum compositum non verificatur de sua materia. Et ideo vult quod arca non est lignum tanquam ista materia, quia alias totum esset sua pars, et e converso. Vel potest dici quod Philosophus vult quod materia non dicitur de toto composito in abstracto, sed bene in concreto, ut: arca est lignea.
 Actus sunt suppositorum (I Metaph.) . Respondetur quod Philosophus vult quod actus sunt suppositorum denominative, cum hoc tamen bene stat, quod non sunt suppositorum effective.
 A primis substantiis nulla erit praedicatio (Per Philosophum in Praedicamentis ). Respondetur quod intelligitur: a primis substantiis nulla erit praedicatio, quae est superioris de inferiori, quia primae substantiae non habent inferius saltem essentialiter in praedicatione vera, directa et affirmativa.
 
 
-[0967D] {#pl.90.0967d}
+[967D] {#pl.90.967d}
 Animal est animantius planta (Auctor sex principiorum, cap. 3 de Passione) . Quod intelligitur sic: Animal est perfectius animatum quam planta. Vel dicitur quod animal plures habet potentias animae quam planta, quia animal habet potentiam vegetativam et sensitivam, planta autem caret sensitiva.
 Anima vegetativa est animarum prima (I et II de Anima) . Ibi dicitur quod Philosophus loquitur de communitatis prioritate, non de prioritate perfectionis, et vult quod in pluribus reperitur anima vegetativa, quam sensitiva vel intellectiva.
 Actus activorum sunt in patiente praedisposito (In II de Anima) . Intelligitur sic: si aliquid activum vel agens debet actum aliquem agere, vel producere aliquem effectum in ipso patiente, tunc oportet ipsum patiens esse bene dispositum ad illum actum suscipiendum: sicut enim ex nihilo nihil fit, sic nec ex quolibet quodlibet.
 
 
-[0968A] {#pl.90.0968a}
+[968A] {#pl.90.968a}
 Ab insufficiente nihil fit (I Phys.) Intelligitur: ab insufficiente nihil fit de solo, sed cum addito superiorum et insufficienti bene aliquid fit.
 Anima est abstracta a corpore (Per Commentatorem III de Anima) . Intelligit Commentator Averroes, sed falso, animam intellectivam non esse formam hominis informantem, sed tantum assistentem, nec dantem esse, sed tantum operationem, hoc est, intellectionem. Juxta veritatem autem sic debet intelligi, quod tametsi anima intellectiva essentialiter sit actus informativus corporis, tamen neque in fieri neque in esse dependet a corpore (creatur enim ex nihilo, et potest separari a corpore) neque in operatione sua propria, hoc est, intellectione communicat cum corpore tanquam subjecto aut instrumento.
 Accidentia magnam partem conferunt ad cognoscendum quod quid est (I de Anima) . Illa auctoritas secundum Themistium de accidentibus per se et propriis intelligitur, quia dicit: Non enim dicit idem Aristoteles, cognosco ignem per fumum, sed per calorem. Etiam intelligitur de accidentibus communibus secundum se sumptis, et ad invicem combinatis, ut: cognosco Socratem, per illa accidentia simul sumpta et combinata, scilicet, habens rufos crines, et est albus, habens nigrum capitium, blancam tunicam.
 
 
-[0968B] {#pl.90.0968b}
+[968B] {#pl.90.968b}
 Accidentium non est scientia demonstrativa (I Posterior. cap. 6, text. 18) . Verum est hoc in accidentibus quae non sunt per se et propria.
 A proportione minoris inaequalitatis non fit actio. Notandum quod duplex est proportio: una est proportio quantificativa, mediante qua unum extensivum quantum alteri proportionatur; alia est proportio actionis, et de illa intelligitur auctoritas. Unde corpus ad non corpus bene est proportio secunda, secundum aliquam virtutem, sicut inter corpus et animam. Brevius et melius: a proportione minoris inaequalitatis non fit actio, scilicet, non fit actio vincens, fit tamen reactio.
 
 
-[0968C] {#pl.90.0968c}
+[968C] {#pl.90.968c}
 Ars et scientia distinguuntur (VI Ethic.) . Debet intelligi capiendo scientiam stricte solum pro habitu speculativo, et etiam capiendo artem stricte solum pro habitu practico. Sed capiendo aeque communiter tam pro habitu practico quam speculativo, tunc non distinguuntur.
 A majori debet fieri denominatio (VI Phys.) . Intelligitur de qualitatibus positivis, et maxime intensivis; non autem oportet de privativis fieri denominationem, sicut tenebrae denominant tenebrosum. Et valet tantum, sicut a majori, id est, a digniori debet fieri denominatio.
 Actus et potentia sunt maxime contraria sive opposita (Per Commentatorem, I de Anima) . Intelligitur sic hoc axiom. quod sint maxime opposita sive contraria, id est, communissime opposita, quia dicit, quod circumeunt omnia praedicamenta, et si non vult quod sint contraria proprie dicta.
 
 
-[0968D] {#pl.90.0968d}
+[968D] {#pl.90.968d}
 Ad corruptionem subjecti sequitur corruptio scientiae (Primo Posteriorum ). Respondetur quod hoc intelligitur de subjecto inhaesionis, et non attributionis. Nam dato etiam quod corrumpatur rosa in hyeme, tamen attributa ipsius adhuc scientifice de ipsa cognoscuntur.
 Animal est prius homine (Per Porphyrium ). Intelligitur in suppositione materiali, ut: Ly animal est prius homine; id est, ille terminus animal est communior quam homo.
 Accidentis non est esse, sed inesse (VII Metaph.) . Intelligitur propriissime, capiendo esse, et non communiter. Nam sic quoque extendit se ad inesse.
@@ -100,31 +99,31 @@ Accidens non migrat de subjecto in subjectum (VII Metaph.) . Intelligitur de sub
 Absurdum est simul quaerere scientiam et modum sciendi (II Metaph.) . Illa auctoritas dupliciter intelligitur: uno modo, ut in verbis stat simpliciter, et sic est vera sine glossa. Alio modo, si per scientiam intelligitur metaphysica, et per modum sciendi logica, tunc sensus est: Absurdum est simul acquirere metaphysicam et logicam, quia metaphysica praesupponit logicam; ergo logica debet praesciri.
 
 
-[0969A] {#pl.90.0969a}
+[969A] {#pl.90.969a}
 Ad agens uniforme sequitur actus et effectus uniformis (Primo de Coelo ). Intelligitur dummodo agens totale concurrit uniformiter, tunc talis effectus, saltem principaliter intentus, manet uniformis.
 Ab eodem non possunt produci diversa specifice distincta (II de Generatione) . Intelligitur: ab eodem ente naturali non possunt procedere diversa et specifice distincta. Secus est de agente artificiali.
 Aurum est incorruptibile (Secundum alchimistas ). Intelligitur sic: Aurum est incorruptibile, id est, valde durativum inter omnia alia metalla, quia durat ultra ordinationem humanam.
 A voluntate antiqua non procedit actio nova (Commentator, VIII Phys.) . Intelligitur sic a voluntate antiqua, id est, a Deo non procedit actio nova, id est, novum volitum, quia Deus non incipit aliquid de novo velle, quia quidquid Deus voluit, ab aeterno voluit. Unde etiamsi mundus factus est in tempore, non tamen mutata fuit voluntas Dei. Ab aeterno enim voluit eum tunc fieri.
 
 
-[0969B] {#pl.90.0969b}
+[969B] {#pl.90.969b}
 Ad productionem effectus sufficiunt duo, scilicet, voluntas et potestas (Per Boet. de Consolatione philosophiae, prosa. II, lib. IV) . Intelligitur non absolute, sed limitate, verbi gratia: ego volo et possum legere; ergo lego absolute non valet, sed bene valet: Ego nunc et pro nunc volo et possum legere, ergo nunc lego.
 A privatione in habitum impossibilis est regressus (Per Philosophum, in Praedicamentis ). Intelligitur de illa privatione quae privat actum et potentiam simul; non autem de illa quae privat solum actum, quia ibi bene est possibilis regressus.
 
 
-[0969C] {#pl.90.0969c}
+[969C] {#pl.90.969c}
 Actio et passio sunt actus diversarum potentiarum (II. de Anima) . Ibi dicitur quod diversarum potentiarum sunt diversi actus. Potentiae enim distinguuntur per actus. Sed quia actio et passio sunt diversarum potentiarum, igitur sunt distincta; quod est contra Philosophum (III Phys.) , qui dicit quod omnis actio est passio: patet antecedens, quia actio est actus potentiae activae, passio vero dicitur actus potentiae passivae. Respondetur quod auctoritas ista intelligitur particulariter, et non universaliter, quia actio et passio sunt idem materialiter, sed differunt formaliter.
 Ab abstracto ad concretum est bona consequentia (II Topic.) . Ibi dicitur quod verum est in praedicationibus quidditativis et essentialibus, non autem in accidentalibus; igitur, etc.
 A simili causa in specie non procedunt diversi effectus (Per Commentatorem, IX Metaph.) . Respondetur quod ly idem capitur multipliciter, scilicet pro eodem in numero, in specie, in genere: modo a simili causa in specie bene procedunt diversi effectus numero, sed non specie, vel genere.
 
 
-[0969D] {#pl.90.0969d}
+[969D] {#pl.90.969d}
 Animal est substantia hominis et equi, secundum naturam communem (Per Commentatorem I Metaphys.) . Et si sic, tunc natura communis esset ponenda. Ibi dicitur quod ly est capitur in actu signato, sic quod ille terminus animal significat substantiam hominis et equi, secundum naturam communem, id est, sub ratione generis, vel sub conceptu communi illi termino animal correspondente.
 Aqua alii ignem (III de Anima) . Ubi dicitur quod aqua non capitur pro humido simpliciter, sed capitur pro humido pingui et subtili, quia hoc nutrit ignem, sicut videmus ad experientiam, ut butyrum, oleum subtile, vinum combustum. Et ultra debet intelligi de nutritione improprie dicta, quia nullum purum elementum nutrit.
 Accidentia dicuntur entia ad aliquid (V Metaph.) . Intelligitur quod accidentia non habent esse per se, nisi in comparatione ad aliquid et ad subjectum.
 
 
-[0970A] {#pl.90.0970a}
+[970A] {#pl.90.970a}
 Accidentia assimilantur propagini (V Metaph.) . Intelligitur quod propago non est arbor, sed aliquid arboris a qua derivatur arbor; ita accidentia non sunt entia, sed entis, id est substantiae, a qua propagantur, et oriuntur (V et VII Metaphys) .
 Animal constituitur ex corpore et anima tanquam a regente et recto (I Politic.) . Intelligitur quod in animali anima habet se ut regens, et corpus habet se ut rectum, quia est instrumentum animae.
 Animalia mansueta digniora sunt aliis animalibus non mansuetis (I Politicorum) . Intelligitur in quantum animalia mansueta participant aliquo modo regimen. Sed si oppositum invenitur, secus est.
@@ -132,41 +131,41 @@ Abstinentia cibi confert febricitanti sanitatem (V Ethic.) . Respondetur ideo, q
 Actio et passio non continentur sub invicem (VI Phys.) . Intelligitur quod unum non praedicatur de alio, quia illa praedicatio non est bona, actio est passio.
 
 
-[0970B] {#pl.90.0970b}
+[970B] {#pl.90.970b}
 Ars imitatur naturam in quantum potest (II Physic.) . Item illa auctoritas vera est, dummodo natura sit fundamentum illius artis.
 Ars acquisitiva cibi est naturalis animalibus (I Polit.) . Intelligitur quod natura est sollicita ad providendum de cibis animalibus cum primo generat. Vel sic, quando aliquis aliquid acquirit quod natura requirit, tale acquirere est naturale.
 Actiones principantes non sunt bonae de se (VII Polit.) . Intelligitur quod non sunt bona, nisi principans differat ab aliis in bonitate naturali et acquisita, in tantum quantum vir differt a muliere, servus a domino.
 Actiones justitiae necessariae sunt in civitate, sed non eligibiles, secundum se (VII Polit.) . Ibi dicitur quod per actiones justitiae intelliguntur sententiae et supplicia condemnatorum, et necessariae sunt in civitate; et tamen secundum se non sunt eligibiles, sed ut eo melius civitas gubernetur et salvetur.
 
 
-[0970C] {#pl.90.0970c}
+[970C] {#pl.90.970c}
 Actiones quae sunt circa divitias et honores, non sunt simpliciter eligibiles (II Ethic.) . Ratio est quia sunt quaedam dispositiones ad bonum, et ad operationem bonorum, ut patet septimo Politicorum.
 Animalia omnia alia ab homine sola naturali intentione habent suas actiones, ut colligitur ibidem, et quaedam animalia parva habent suas actiones ex consuetudine, seu assuefactione, ut canes; sed homo inter animalia dirigit actiones suas secundum rationem, adeoque omnia alia animalia non tam agunt quam aguntur propter finem, solus homo etiam se ipse et sua in finem suum dirigit et ordinat.
 Accusans debet esse melior accusato (II Polit.) . Ratio quia officium accusantis est ostendere causas accusationis in adversario seu accusato. Etiam ideo, quia accusans habet se ut agens, accusatus ut patiens. Modo omne agens praestantius est suo passo.
 Actus intellectus et appetitus sunt ad invicem concordes (IV Ethic.) . Respondetur: Hoc est verum de virtutibus moralibus.
 
 
-[0970D] {#pl.90.0970d}
+[970D] {#pl.90.970d}
 Affirmatio et negatio sunt in mente (IV Ethic.) . Intelligitur sic, quod in mente, id est, in intellectu practico sunt affirmatio et negatio, sed in appetitu est persecutio et fuga.
 Agricolae magis appetunt lucrum quam honores (VI Ethic.) . Intelligitur quod delectabilius est eis laborare, et lucrari, quam principari et dominari.
 Agriculturae possessio est maxime naturalis et justa (I Oeconomicorum) . Et hoc ex triplici de causa. Prima est, quia ipsa non sit inhumaniter et bestialiter, vel cum peccato et violenter, scilicet cum offensione proximi. Alia causa, quia ab agricultura sumitur nutrimentum tanquam a materia, et tale nutrimentum est naturale. Alia potest esse ratio, quia agricultura confert sanitatem, et superfluos et malos humores expellit.
 Amatio generatur ex quadam consuetudine (IX Ethic.) . Ratio est secundum Albertum, quia amatio importat impetuosam inclinationem amoris, in ipsum appetitum, quae inclinatio causatur ex consuetudine.
 
 
-[0971A] {#pl.90.0971a}
+[971A] {#pl.90.971a}
 Amicitia paternalis major est quam filialis (VIII Ethic.) . Ratio est quia parentes magis cognoscunt quam filii, qui sunt ex eis procreati, propter imperfectionem et cognitionem filiorum quam habuerunt, quando nascebantur filii.
 Amicitia conjugalis non solum est propter creationem filiorum, sed etiam propter virtutem (VIII Ethic.) . Intelligitur quod amicitia conjugalis non est solum propter creationem filiorum, sed etiam propter virtutem veram, si ambo sunt virtuosi, quia vera amicitia non est nisi inter virtuosos juxta Aristotelem.
 Amicus est alter ego (IX Ethic.) . Hoc est verum, non quoad essentiam, sed quoad ea bona quae sibi homo vult et amico suo. Vel quod secundum effectum dilectionis repraesentat quandoque alterum, quia homo est condolens alteri in adversis, gaudet in prosperis sicut sibi ipsi.
 
 
-[0971B] {#pl.90.0971b}
+[971B] {#pl.90.971b}
 Amicus debet se tenere ad amicum, sicut genu ad tibiam (IX Ethicor.) . Hoc est verum, prout ly sicut importat aliquam consuetudinem.
 Amicorum omnia sunt communia (IX Ethicorum et II Politicorum) . Hoc est verum ex consensu et favore, non autem ex jure. Vel aliter: Amicorum omnia sunt communia, id est, necessaria solum in necessitate, capiendo ly omnia distributive, quod tantum valet, quod quodlibet commune utile est commune illi qui est in necessitate positus, sic quod unus non potest ei prohibere. Vel intelligitur de utili victuali, quoad ejus sufficientiam, non autem intelligendo quoad alium usum.
 Amore venereo non est aliquem hominem possibile plures mulieres vehementer amare (VIII Ethic.) . Hoc est verum de amore qui attenditur in coitu, sed de vero amore dilectionis non habet veritatem.
 Amor divitiarum crescit in infinitum (I Politicorum) . Hoc est verum, quoad manifestationem actus, vel est verum de amore inordinato, non autem ordinato.
 
 
-[0971C] {#pl.90.0971c}
+[971C] {#pl.90.971c}
 Actus est melior et honorabilior potentia (IX Metaphysicorum, tex. com. 19) . Intelligendum est hoc axioma in bonis; nam in malis accidit actum esse deteriorem potentia.
 Animal vigilans semper laborat (VII Ethic.) . Intelligitur in aliqua operatione, non curando an talis operatio sit magna vel parva, bona vel mala.
 Ambobus existentibus amicis, veritate nimirum et homine, sanctum est praehonorare veritatem (I Ethic.) . Intelligitur de amicitia vera et speciali; amicus enim Plato, amicus Socrates, sed magis amica veritas.
@@ -174,124 +173,124 @@ Accidens et suum subjectum sunt idem numero (X Ethic.) . Intelligitur de acciden
 Album solum qualitatem significat (Per Philosophum in Praedicamentis ). Illa est vera in significatione formali, non autem in significatione materiali, quia ut sic significat substantiam, et connotat qualitatem.
 
 
-[0971D] {#pl.90.0971d}
+[971D] {#pl.90.971d}
 Accidentis non est definitio (VII Metaph. et VI Topic.) . Sensus istius propositionis desumendus est ex alio axiomate, quod habetur in eodem VII Metaphys. Accidentia quidditatem quidem habent aliquam, non tamen quidditatem simpliciter. Unde et definitionem habent quodammodo, et quodammodo non habent. Nam si per definitionem, inquit Averroes, intelligatur illud quod dat quidditatem rei propriam sibi, et convenit sine additamento, tunc definitio non erit, nisi substantiarum: sin aliter accipiatur definitio generaliter, videlicet prout est manifestatio conveniens naturae rei, sive res illa sit per se, et definiri plene possit sine additamento, sive non, tunc utique etiam accidentium est definitio non tantum descriptiva, sed etiam essentialis, ut si dicas: Albedo est color disgregativus visus, etc.
 Avarus et justus sunt circa bona, quae sunt simpliciter bona (V Ethic.) . Respondetur eo loco vocem illam simpliciter non significare aliud quam quod bona ista externa sint bona secundum se: huic autem non obstat, quin eis abuti possimus, ita ut etiam mala sint nobis; sed non secundum se, uti dictum est, verum per accidens, videlicet ratione nostri abusus.
 
 
-[0972A] {#pl.90.0972a}
+[972A] {#pl.90.972a}
 Actio naturae semper agit eodem modo (II Phys.) . Et sic videtur quod sensus nunquam decipiatur circa proprium sensibile, eo quod sensatio est operatio naturae. Ibi dicitur quod Philosophus ponit differentiam inter operationem naturalem et fortuitam. Nam dicitur quod actio naturalis semper fit eodem modo: et illud dictum est intelligendum, quod natura agendo circa eamdem speciem caeteris paribus semper producit eumdem effectum, sed actio fortuita nunc fit sic, nunc aliter: hinc bene fieri potest quod aliquando visus erret, quando non ponuntur omnia requisita ad recte videndum.
 
 
-[0972B] {#pl.90.0972b}
+[972B] {#pl.90.972b}
 Aliqua anima nullius corporis est actus (II de Anima, tract. 1) . Intelligitur sic uno modo, quod anima nullius corporis est actus, qui est eductus de potentia materiae: et hoc sic est verum de anima intellectiva. Vel nullius corporis est actus tanquam instrumenti proprium, quia intellectus non indiget instrumento proprio, vel organo corporali; vel sic: nullius corporis est actus secundum inhaerentiam.
 Agens et patiens debent communicare in materia (II de Generatione) . Intelligitur de agente proprio, et patiente proprio. Sed intellectus proprie non patitur, sed improprie, quia passione perfectiva seu salvativa, ut loquuntur, patitur, non autem alterativa et corruptiva. Deinde hoc axioma intelligitur de his quae re agendo patiuntur. Unde tametsi sol et reliqua astra vere agant in haec inferiora, quia tamen non patiuntur in re agendo, non est necessarium dicere ea communicare in materia cum his inferioribus.
 Ad principia non est ratio (Per Commentatorem, II Top.) . Hoc debet intelligi de principiis mediatis, vel ad principia non est ratio approbativa a priori, licet ibi bene sit ratio a posteriori.
 
 
-[0972C] {#pl.90.0972c}
+[972C] {#pl.90.972c}
 Album non est substantia, sed quale (IV Top.) . Dicitur quod verum est, quod album non sit substantia, id est, terminus substantialis quoad significatum formale, sed quoad significatum materiale.
 Ad idem non sequuntur duo opposita (I Prior.) . Intelligitur quod ad idem contingens non sequuntur duo opposita, sed bene ad idem impossibile. Et debet addi ad auctoritatem copulative vel conjunctim, quia ad unam propositionem bene sequuntur duo opposita disjunctive, ut bene sequitur: Homo currit, ergo homo currit, vel non currit.
 A pluribus terminis simpliciter sumptis ad plures terminos, secundum magis et minus communiter est bona consequentia (II Top.) . Ex illa auctoritate elicitur illa: sicut simplex ad simplex, sic magis ad magis, sic proximum ad proximum. Et intelligitur sic, quod debet argui a terminis simpliciter sumptis ad terminos minus sumptos, secundum magis et minus, sic quod antecedens et consequens sunt propositiones categoricae: et sic bene sequitur: Justus est virtuosus, ergo magis justus est magis virtuosus, et maxime justus est maxime virtuosus. Et illo modo valet septem conditionibus additis. Prima quod termini simpliciter sumpti sunt tot alia extrema consequentis: propter hoc non sequitur. Album est dolce, ergo magis album est magis dulce. Secunda conditio, quod utrumque extremum sit praedicabile, secundum magis et minus, ergo non sequitur: Homo est animal, ergo magis homo est magis animal. Tertia conditio, quod in antecedente sit praedicatio per se, ergo non sequitur: Bibere est bonum, ergo magis bibere est magis bonum. Quarta, quod ibi sit praedicatio propriae passionis, de suo subjecto. Quinta, quod utrobique sit praedicatio directa. Sexta, quod sumatur constantia subjecti. Septima, quod praecise sit eadem copula in antecedente et consequente, et praedicatum antecedentis restringetur per subjectum consequentis, vel per aliquod sibi proportionabile.
 
 
-[0973A] {#pl.90.0973a}
+[973A] {#pl.90.973a}
 Arguendo ab affirmativa de praedicato finito ad negativam, de praedicato infinito valet consequentia (II περὶ Ἑρμηνείας) . Ut Socrates est albus, ergo non Socrates est non albus. Et intelligitur materialiter, formaliter non valet, quia arguitur a non distributo ad distributum: sed si argumentum debet valere secundum regulam, tunc semper a parte subjecti debet poni terminus singularis, vel terminus consequentis restrictus ad unum suppositum: ergo consequentia non valet. Homo est albus, ergo homo non est non albus, quia oppositum consequentis non repugnat antecedenti, sed stat in veritate cum antecedente.
 Arguendo de negativo praedicato finito ad affirmativam de praedicato infinito, valet consequantia (II περὶ Ἑρμηνείας) . Ut Socrates non est niger, ergo Socrates est non niger. Illa regula tenet verum, sed tribus conditionibus salvis. Prima, quod arguatur in propositionibus, deest, 3 adjacente; secunda quod non arguatur a non distributo ad distributum: ergo non sequitur: Omne animal non est asinus, et omne animal est, ergo omne animal est non asinus; tertia, quod semper in antecedente distribuatur praedicatum: ergo non sequitur: Omne animal non est, ergo omne animal est non animal, quia praedicatum non distribuitur in antecedente.
 
 
-[0973B] {#pl.90.0973b}
+[973B] {#pl.90.973b}
 Arguendo ab affirmativa de praedicato infinito ad negativam de praedicato finito, valet consequentia (II περὶ Ἑρμηνείας) . Ut: homo est non justus, ergo homo non est justus. Illa regula tenet veritatem salvis tribus casibus. Primus, quando tam in affirmativa quam in negativa praedicatum distribuatur pro qualibet differentia temporis, quia si hoc non fieret, stante illo casu, quod Socrates pro una medietate temporis alicujus horae non sit albus, et pro alia medietate ejusdem temporis sit albus, tunc arguendo fit: Socrates est non albus, ergo Socrates non est albus: consequentia non valet, quia antecedens convenit Socrati, et tamen ei non convenit consequens; sed si deberet valere, oportet quod sic arguatur secundum Marsil.: Socrates est non albus pro qualibet parte temporis praesentis, ergo Socrates non est albus. Secunda conditio, quod solum totale praedicatum infinitetur, ergo non sequitur: Hoc est praedicabile, non essentialiter, ergo non est praedicabile essentialiter, quia stat quod idem sit praedicabile essentialiter et accidentaliter respectu diversorum. Similiter patet per hoc, quod omnes rationes auctoris consequentiarum non valent in nominibus adjectivis; et similiter in aliis, ut ibi habetur, quia semper deficit illa secunda conditio. Tertia conditio, quod arguatur in propositionibus categoricis de in esse, et non in modalibus; ergo non sequitur: Socrates non potest esse non albus, ergo Socrates non potest esse albus. Si autem negatio postponitur modo in secunda propositione, tunc bene sequitur, ut sic: Socrates potest esse non albus, ergo Socrates potest esse non albus, et sic bene valet.
 
 
-[0973D] {#pl.90.0973d}
+[973D] {#pl.90.973d}
 Arguendo a divisis ad conjuncta est bona consequentia (II περὶ Ἑρμηνείας) . Ibi sciendum, quod per conjunctum sive per praedicatum, conjunctum debet intelligi, aggregatum ex determinatione et determinabili, et praedicatum divisum est unum illorum. Illa regula habet veritatem servatis duabus conditionibus. Prima quod illa duo praedicata divisa, non sint accidentia alicujus ly. Vel quando unum per accidens videtur inesse alteri, tunc consequentia non valet, quia non sequitur: Socrates est albus, et Socrates est monachus, ergo Socrates est albus monachus. Etiam non sequitur: Socrates est magnus, et Socrates est monachus, ergo Socrates est magnus monachus, supposito quod sit parvae staturae, et magnus in scientia, quia antecedens potest esse verum sine consequente. Secunda conditio, quod unum praedicatum non includat aliud, ne committatur nugatio, quare non sequitur: Socrates est homo, et Socrates est animal, ergo Socrates est homo animal.
 
 
-[0974A] {#pl.90.0974a}
+[974A] {#pl.90.974a}
 Arguendo a conjunctis ad divisa est bona consequentia (περὶ Ἑρμηνείας). Et habet veritatem servatis quatuor conditionibus. Prima, quod praedicata accidentalia debent determinare idem in antecedente et consequente; et quando hoc non est, tunc regula non valet. Secunda conditio, quod unum praedicatum non sit dictio distrahens respectu alterius; ergo non sequitur: Socrates est albus ut carbo, ergo Socrates est albus. Tertia conditio, quando arguitur cum dictione ampliativa, sic quod ampliatio non varietur; et ergo non sequitur: Chimaera est ens ampliatum imaginabile, ergo Chimaera est ens, et Chimaera est ampliabilis: consequens autem est una copulativa, cujus una pars est falsa, ergo tota. Quarta, quando unum praedicatum est aequivocum, tunc non valet, quia non sequitur: Hoc est canis latrabilis, ergo hoc est canis, et hoc est latrabilis, quia prima pars consequentis est propositio plures.
 
 
-[0974B] {#pl.90.0974b}
+[974B] {#pl.90.974b}
 Anima est substantia in subjecto actu existens (Per Commentatorem, VI Metaphys.) . Ibi dicitur, quod vult per subjectum Commentator, et per substantiam in actu intelligere subjectum organisatum, quia omne animal requirit subjectum organisatum. Subjectum autem organisatum est illud quod habet partes diversimode complexionatas, ad diversa officia exercendo deputatas.
 Aliud est magnitudo et magnitudinis, et caro et carnis esse (III De Anima) . Illa auctoritas debet sic intelligi, quod Philosophus vult ostendere modum intelligendi ipsius intellectus, et sic per magnitudinem et carnem intelligit universale, vel ista sua ratione communis conceptus; sed per magnitudinis et carnis esse, intelligi debet singulare, scilicet, ista eadem sub conditionibus individuantibus; vult ergo tantum quod aliud est intelligendum universaliter, et aliud est intelligendum singulariter. Et hoc est verum, et ponuntur duplicia exempla metaphysicalia, ut magnitudinem et magnitudinis esse, et naturalia, ut aquam esse aquam, modo cognitione sensitiva possumus cognoscere aquae esse similiter magnitudinis; sed per intellectum possumus solum cognoscere magnitudinem, quae hic sumitur per universale. Sed objicies: Philosophus dicit quod non est quidem caro et carnis esse, idem in quibusdam, at in quibusdam est idem; modo nequaquam est idem intelligere universaliter et singulariter. Respondetur quod Philosophus vult quod ipse intellectus non solum cognoscit universaliter, sed etiam particulariter, sed sensus cognoscit singulariter solum. Et ergo sensitiva cognitio convenit solum intellectui materiae conjuncto, et sic quando dicit Arist. quod in quibusdam est idem caro et carnis esse, vult tantum quod sint ejusdem potentiae ipsius intellectus.
 
 
-[0974C] {#pl.90.0974c}
+[974C] {#pl.90.974c}
 Accidentia non habent materiam (VII Metaph.) . Respondetur quod verum est de materia ex qua: quia illam non habent, sed bene in qua habent, scilicet, in qua sunt subjective.
 
 
-[0974D] {#pl.90.0974d}
+[974D] {#pl.90.974d}
 Actus et potentia circumeunt omnia praedicamenta (Per Commentatorem, I de Anima) . Intelligitur uno modo sic, quod in quolibet praedicamento sunt termini verificabiles de prima substantia, mediante illo verbo est, vel potest. Vel ponuntur praedicabilia cum illis verbis est, potest, et sic est vera: quia verum est dicere in genere substantiae: Homo est, vel potest esse animal, et sic de aliis praedicamentis. Alio modo intelligitur sic, quod in quolibet genere praedicamentali invenitur aliquid quod habet rationem actus, et quod habet rationem potentiae. Sic iterum est vera, quia in quolibet genere reperiuntur genera et differentiae, et sic ibi sunt actus et potentiae, eo quod habent rationem materiae, ut patet per Porphyr., et etiam reperitur forma vel differentia, quae est actus qui distinguit et separat, ut patet per Philosophum (III de Anima) . Alio modo sic: Actus et potentia in quolibet praedicamento reperiuntur, id est, termini magis et minus commune, et sic magis commune habet se, ut potentia; minus commune, ut actus. Vel dicitur quod tantum vult quod isti termini, actus et potentia, in communi non sunt in aliquo praedicamento, sed bene modo restricto.
 
 
-[0975A] {#pl.90.0975a}
+[975A] {#pl.90.975a}
 Anima componitur ex intellectu agente et possibili (III de Anima) . Intelligitur sic recte: Sicut sensus ad intellectum concurrit quandoque active, quandoque passive, sic intellectus concurrit quandoque active, et tunc dicitur intellectus agens; quandoque passive, et sic dicitur intellectus patiens, scilicet, quando recipit illas passiones, sive species. Sed non debet intelligi secundum realem compositionem, sed dicitur actus agens, quando actu format intellectum.
 Anima est corruptibilis (III de Anima) . Intelligitur non secundum essentiam, sed secundum quamdam operationem instrumentalem.
 
 
-[0975B] {#pl.90.0975b}
+[975B] {#pl.90.975b}
 Anima praedicatur aequivoce de animabus (Per Commentatorem, III de Anima) . Intelligitur analogice sic, quod anima per prius dicitur de anima intellectiva, et hoc prioritate dignitatis, et per posterius de aliis animabus, scilicet, sensitiva et nutritiva. Etiam potest intelligi de intelligentiis secundum analogiam perfectionis.
 Accidentia solum sunt sensibilia (II de Anima) . Intelligitur quod solum sunt sensibilia per se et directe, cum hoc tamen stat, quod substantiae per accidens et indirecte sunt sensibiles.
 Animal est animal propter sensum tactus (II de Anima) . Intelligitur quod ly propter non importat causam efficientem, sed convertibilitatem, ita quod omne quod est animal habet sensum tactus; et e converso, omne quod habet sensum tactus est animal.
 Animal habens unum sensum est imperfectissimum (I Metaph.) . Intelligitur quoad totam speciem, non autem quoad certum individuum.
 
 
-[0975C] {#pl.90.0975c}
+[975C] {#pl.90.975c}
 Anima est in corde sicut aranea in tela: Ex de sensu et sensato ). Intelligitur quod anima sedet in corde principaliter et originaliter, et minus principaliter in aliis membris. Quod si objicias: Sed aranea non est in qualibet parte telae, igitur anima non est in qualibet parte corporis. Respondetur quod Philosophus loquitur opinative de illis qui dixerunt animam tantum esse in corde, et dirigere suas operationes per omnia membra, sic quod illae operationes regerent tota membra. Sed illa opinio reprobatur per Philosophum ibidem, quia nullum agens instrumentale potest producere aliquam operationem, non coagente agente principali: unde non oportet hic omnimodam similitudinem quaerere inter animam et araneam.
 Anima es in corpore sicut monarcha in civitate bene disposita (Philosophus, in lib. de Motibus naturalium) . Intelligitur quoque ad sensum improprium, quod ly debet importare non omnimodam similitudinem, sed aequalem et sufficientem, sic quod anima est regens ipsum corpus, sicut monarcha in civitate.
 
 
-[0975D] {#pl.90.0975d}
+[975D] {#pl.90.975d}
 Aliqua qualitas non est activa (II de Generat.) . Intelligitur non quod aliqua qualitas, scilicet siccitas et humiditas, nullo modo sit activa, sed sic, quod sit minus activa quam alia, quia siccitas et humiditas sunt qualitates minus activae quam caliditas et frigiditas.
 Aliud est videre per visum, et aliud discernere (II de Anima) . Ibi dicitur quod Philosophus non innuit duos sensus exteriores visus, sed duos sensus visus: unum exteriorem, alium interiorem, et per hoc quod dicit: Aliud est per visum discernere, angit sensum interiorem, scil., sensum communem interiorem; sed per hoc quod dicit: aliud videre, tangit sensum visus exteriorem, et hoc vult Philosophus.
 Anima est species specierum (III de Anima) . Intelligitur sic: Anima est species specierum, id est, forma formarum, quia dignissima forma in istis inferioribus est anima humana. Vel sic: Anima est forma omnium specierum, id est, formarum intelligibilium, scilicet receptive, quia est recipiens species intelligibilium omnium rerum.
 
 
-[0976A] {#pl.90.0976a}
+[976A] {#pl.90.976a}
 Anima est locus (II de Anima) . Ibi dicendum est quod locus dupliciter capitur. Uno modo proprie, et sic ultima superficies locati dicitur locus, sic est pars integralis alicujus. Alio modo locus capitur pro continente, et sic anima est locus specierum, quia continet in se species, id est, scientias et virtutes.
 Accidentis esse est inesse (VII Metaphys. et I Phys.) . Sensus est non quod accidens actu substantiae a qua dependet inhaereat, sed quod possit et debeat sua natura inhaerere, nisi aliunde impediatur.
 Ad philosophum pertinet invenire prima principia medicae scientiae (Ex de Sensu et sensato ). Ibi dicitur quod ubi philosophus desinit, ibi medicus incipit, et ergo necessarium est medicum esse philosophum.
 
 
-[0976B] {#pl.90.0976b}
+[976B] {#pl.90.976b}
 Alimentum est contrarium alito (II de Anima) . Intelligitur sic, accipiendo contrarietatem improprie, scilicet, quod tantum valet, quantum dissimile. Deinde intelligitur in principio, non in fine, quod enim principio dissimile est, in fine simile est, simile enim simili nutritur et augetur.
 Apes et canes sunt prudentiora caeteris animalibus brutis (II Metaph.) . Intelligitur quod majorem habent industriam quam alia animalia bruta, quia possunt sibi discernere convenientiam, et fugere disconvenientiam. Et capiendo ly prudentiam proprie, prout et recta ratio rerum agibilium, ut est habitus intellectualis, tunc solum convenit hominibus, et non apibus, vel canibus.
 Anima sensitiva est in corpore extensa (II de Anima) . Intelligitur quidem de anima rationali, continente gradum sensitivum non secundum suam ipsius substantiam, sed quoad organa, vel ad dispositiones requisitas ad actum sentiendi, sic quod requirit organa extensa. De anima vero sensitiva bruti intelligitur simpliciter etiam quoad ipsam ejusmodi animae substantiam. Anima enim sensitiva bruti ex potentia materiae quantae et extensae producitur atque exoritur, et ideo etiam ipsa, quanta extensa est.
 
 
-[0976C] {#pl.90.0976c}
+[976C] {#pl.90.976c}
 Aliqua animalia solum habent unum sensum, et aliqua tres (III de Anima) . Ibi dicitur quod Philosophus est locutus de animalibus imperfectis.
 Arguendo a positivo ad comparativum, est bona consequentia (II Topic.) . Intelligitur quod arguendo negative, et non affirmative, et capiendo comparativum proprie. Bene enim concludo: Socrates non est albus, ergo Socrates non est albior. Non tamen perinde: Socrates est albus, ergo est albior.
 Aliqua est materia omnium liquefactibilium (V Metaph.) . Ibi respondetur quod materia non capitur proprie; sed vult quod omnia liquefactibilia conveniunt in materia aliqua, quia in humiditate.
 
 
-[0976D] {#pl.90.0976d}
+[976D] {#pl.90.976d}
 Anima tam prius vivit vitam animalis, quam vitam hominis, ut dicit Philosophus (In de Animalib. ). Intelligitur quod anima prius apparet exercere operationes animalis quam hominis, et ex hoc non sequitur quod anima sensitiva sit plus in homine quam intellectiva.
 Ab uno agente non provenit nisi unum (Colligitur ex Aristot., II de Gener. et cor., in tex. com. 56; et XII Metaphys., in com. 44, ubi idipsum expresse etiam Averroes). Intellige sic: Ab uno, ut sic, non potest nisi unum procedere, praesertim immediate et sine ordine quodam. Vel melius et clarius: A simpliciter uno, quoad essentiam, et quoad virtutem, non potest nisi unum provenire. Sed ab uno simpliciter, quantum ad essentiam, multiplici autem quoad potentiam et virtutem, possunt immediate plura provenire.
 Ad interrogationem factam per quid, de prima substantia convenientius respondetur species quam genus (Philosophus, in Praedicamentis ). Intelligitur prout ly convenientius non valet in tantum, sicut magis notius, quia tunc fit e converso; sed vult, prout convenientius valet tantum, sicut magis determinate.
 
 
-[0977A] {#pl.90.0977a}
+[977A] {#pl.90.977a}
 Activum et passivum secundum potentiam dicuntur ad aliquid (II et V Metaph.) . Intelligitur quod dicibilia importantia actionem et passionem includunt terminos ratione quorum ordinantur, secundum dici in praedicamento ad aliquid, non autem secundum esse et proprie.
 A comparativo ad positivum est bona consequentia (II Topic.) . Intelligitur, dummodo non superveniat aliqua negatio, vel dictio, habens vim negationis, et quando tenetur proprie.
 Arguendo ab interpretatione ad interpretatum, valet consequentia, et e converso (Per Philosophum, in Topic. ). Ibi dicitur quod dictum Philosophi intelligitur negative, non autem affirmative. Etiam valet illa consequentia, capiendo ab interpretato ad interpretatum affirmative, ut sequitur bene: Ille est officialis, ergo ponitur loco episcopi.
 
 
-[0977B] {#pl.90.0977b}
+[977B] {#pl.90.977b}
 Anima non est alterabilis (VII Phys.) . Ibi dicitur quod anima non alteratur alteratione corruptiva, sed bene salvativa, seu perfectiva, ab ignorantia in scientias.
 Actus non parum distat a potentia (I de Anima, et IX Metaph.) . Ibi dicitur quod verum est capiendo actum pro actu potentiae, et sic omne illud dicitur in actu potentiae, quod actualiter est, et vocatur actus objectivalis, huic opponitur potentia objectiva. Unde potentia objectiva vocatur illud quod non est, sed potest esse, et sic actus et potentia sunt maxime opposita.
 Appetitus est ratione carentiae (I Phys.) . Intellige non quod semper absit cujus est appetitus. Utique enim materia etiam appetit illam formam quam habet. Sed quod soleat exoriri hujusmodi appetitus ex carentia. Vel aliter, verum est de appetitu desiderii, non autem complacentiae. Nam illa quae nondum habemus desiderare solemus, in illis quae habemus complacere nobis.
 
 
-[0977C] {#pl.90.0977c}
+[977C] {#pl.90.977c}
 Ad substantiam non fit motus (V Phys.) . Et ratio est, quia substantiae nihil est contrarium, sed omnis motus fit de contrario in contrarium.
 Ab experientia singularium accipimus universalem scientiam (VII Phys.) . Intelligitur quod ex veritate singularium infertur veritas universalis.
 Anima intelligit quando vult, sed non sentit quando vult (II de Anima) . Et ratio est diversitas objectorum, quia objectum intellectus est in ipsa anima, adeo ut et seipsam possit intelligere. At objectum sensus non est in ipso sensu. Non enim sensus sentit seipsum.
 Aquae magnae plus fluunt de nocte quam de die (III Meteororum) . Et hoc est ideo propter absentiam humoris solaris.
 
 
-[0977D] {#pl.90.0977d}
+[977D] {#pl.90.977d}
 Artifex est sapientior experto, et architector manuali artifice (I Metaphys.) . Ad sapientem pertinet omnia in universali scire, et difficilia, et habere scientiam, quae sui ipsius tantum causa est, et non causa alterius.
 Audire fabulas est impedimentum cognitioni veritatis (II Metaph.) .
 Antiqui philosophi acquisitis vitae necessariis primo coeperunt philosophari (I Metaphys.) .
@@ -302,7 +301,7 @@ Animalia respirant in humido (In de Morte et vita ).
 Apes habent regem, qui non exit, nisi cum omnibus apibus (Ibid.) .
 
 
-[0978A] {#pl.90.0978a}
+[978A] {#pl.90.978a}
 Anima infunditur corpori jussu Dei (In lib. de Proprietatibus elementorum) .
 A mulieribus non regitur civitas (II Pol.) .
 Anima pretiosior est corpore in omni possessione (VII Polit.) .
@@ -316,50 +315,50 @@ B
 Bonum est adulterari cum uxore tyranni tempore belli. Intelligitur sic: Utile, seu expediens est, tempore belli, adulterari cum uxore tyranni, ut ipsa revelet secreta; et sic bonum non debet dici bonitate moris, quia non est bonum morale, sed malum, sed importat utilitatem, ut dictum est. Caute igitur haec Aristotelis sententia legenda, ne quis ullo tempore licitum esse putet adulterari.
 
 
-[0978B] {#pl.90.0978b}
+[978B] {#pl.90.978b}
 Bonum et malum sunt contrarie opposita (Per Philosophum, in Praedicamentis ). Intelligitur sic, prout bonum et malum sunt differentiae artis, non sunt opposita contrarie, sed contradictoriae, quia malum entis non est ens, sed bonum entis est ens; sed tunc ad Philosophum dicitur quod loquitur de bonitate moris, et non de bonitate entis.
 Bonum utile non est melius bono honesto (Per Senecam ). Intelligitur de bono utili, in quantum non est bonum honestum, quia idem bene potest esse bonum utile et bonum honestum.
 Bonum connumeratum bono facit ipsum melius (I Ethic.) . Intelligitur sic: Si bonum infinitum connumeratur bono finito, facit ipsum melius, id est, nobilius; sed si bonum finitum comparatur bono infinito, non facit ipsum melius, quia omnia bona cum primo motore et totum universum non facit ipsum magis bonum quam primus motor seorsum, eo quod est bonum infinitum.
 
 
-[0978C] {#pl.90.0978c}
+[978C] {#pl.90.978c}
 Bis tria non sunt sex (V Metaph., tex. 19) . Ibi notandum est quod illa propositio, bis tria non sunt sex, est distinguenda. Nam ly bis dupliciter sumitur. Uno modo capitur copulative, ita quod conjunctio inclusa ly bis causat propositionem hypotheticam copulativam; et illo modo tantum valet: Bis tria non sunt sex, et sic est vera, et illo modo eam capit Philosophus. Alio modo capitur, ut conjunctio inclusa in ly bis, scilicet, sit, et tunc tenetur copulatim, et facit propositionem categoricam de conditionato extremo; et tunc tantum valet: Tria et tria non sunt sex, et sic ipsa est falsa. Alexander Aphrodis. super hunc locum sic explicat: Si sex simpliciter accipiamus hoc numerus est, sin autem sex accipias, ut bis tria, tunc cum qualitate dicetur. Vide porro Fonsecam (lib. VIII, cap. 7, de fallacia compositionis et divisionis) , et alios.
 
 
-[0978D] {#pl.90.0978d}
+[978D] {#pl.90.978d}
 Bonum animae est optimum bonum (VII Polit.) . Intelligitur comparative, scilicet, quod bonum, quod est bonum hominis, est optimum respectu illorum duorum, sicilicet, boni utilis, et boni delectabilis.
 Bonum reperitur in quolibet praedicamento (I Top.) . Intelligitur de bono entitativo, et non de bono morali, quia illud non reperitur in quolibet praedicamento.
 Brutum est animantius arbore (Per auctorem Sex principiorum ). Intelligitur quod animal habet plures virtutes vel potentias animae, quam arbor. Vide supra axioma: Animal est animantius quam arbor.
 Bonum quanto communius, tanto divinius (I Eth. et II Top.) . Verum est de bono ejusdem speciei. Unde licet uxoratum esse communius sit quam religiosum esse, divinius tamen est hoc quam illud. Rursus quando propter communem usum alicujus boni non derogatur habenti illud bonum, propter hoc enim quamvis habere equum cum decem sociis est communius quam se solo habere, tamen non est divinius, quia derogat habenti.
 
 
-[0979A] {#pl.90.0979a}
+[979A] {#pl.90.979a}
 Basiliscus solo visu interficit hominem (Per commune dictum ). Respondetur quod non est intelligendum quod per actum per se et per speciem visibilem interficit hominem, sed est intelligendum ad istum sensum, quod basilisci sunt aquei et humidi, et maxime porosi, et per eos fiunt evaporationes quae inficiunt aerem, et ille aer attractus ab homine interficit hominem. Et sic simili modo dicitur de muliere menstruosa, quae solo visu maculat speculum.
 Bonum et malum sunt in rebus, verum et falsum sunt in mente (VI Metaph., tex. 8; et III de Anima) . Sensus est non quod bonum non sit etiam in anima, sed quod non terminatur ad animum sicut verum, quia bonum non habet rationem terminandi appetitum, secundum esse cognitum, quod habet in anima, sed secundum esse reale, quod habet extra. Veritas autem et falsitas fundantur in re, et terminantur ad animam, quia, ut dicit Comment. (In 1 disput, lib. Destruct., in solut. 22 dubii) , veritas est adaequatio rei ad intellectum. Unde quando res ostendit se intellectui sicut est, dicitur habere completam veritatis rationem.
 
 
-[0979B] {#pl.90.0979b}
+[979B] {#pl.90.979b}
 Bona sine tristitia sunt eligibiliora quam bona cum tristitiis (III Topic.) . Intelligitur quod bona sine tristitia, et sic dummodo praeeminentia bonitatis non convenit bonis cum tristitiis. Dicitur notanter bona propter crapulose vivere, et temperate vivere, quia crapulose vivere non est bonum; ergo non est plus eligendum quam temperate vivere. Dicitur etiam, dummodo praeeminentia quia temperate vivere sine tristitia non est eligendum, quam facere justitiam cum tristitia. Respondendum est quod bonum cum tristitia quaerit bonitatis vim cum praeeminentia veri; sed facere justitiam cum tristitia, est potentia.
 
 
-[0979C] {#pl.90.0979c}
+[979C] {#pl.90.979c}
 Bonum ex circumstantiis est eligibilius bono necessario (III Topic.) . Intelligitur quod bonum ex circumstantiis, ut sic est, eligibilius bono necessario, ut bonae naturae naturatae; ut sic dicitur notanter naturae propter bonum moris, quod etiam est necessarium; tunc etiam additur naturae naturatae propter Deum, et additur ut sic, quia stat idem esse bonum ex circumstantiis, et bonum naturae naturatae, ut bonum vivere est bonum ex circumstantiis, et etiam est bonum naturae.
 Bonum simpliciter est eligibilius bono particulari (III Top.) . Intelligitur de quocunque est, verum est dicere quod sit bonum sine addito, et sic auctoritas debet intelligi cum reduplicatione.
 Bonum nobilius est eligibilius bono minus nobili (III Top.) . Et sic sequeretur quod latro nobilis esset melior rustico bono moraliter; similiter etiam quod tyrannus esset eligibiliter comite bono moraliter. Respondetur quod sic intelligitur, quo omne nobilius, ut sic, in eadem specie nobilitatis est magis eligendum suo minus nobiliori, vel nobili caeteris paribus, scilicet dummodo alteri non veniat una alia nobilitas aliam excedens.
 
 
-[0979D] {#pl.90.0979d}
+[979D] {#pl.90.979d}
 Bonum proprium est magis eligendum quam bonum commune (III Top.) . Et sic sequeretur quod proprium bonum est magis eligendum quam summum bonum, quod tamen falsum est. Ibi sciendum quod bonum est duplex. Quoddam est bonum commune, propter cujus communitatem derogatur habenti, et illud bonum commune non est melius bono proprio, sed de quanto magis proprium, de tanto magis est eligendum, ut est equus, vel tunica. Aliud est bonum propter communitatem, quod nullo derogatur, ut splendor solis, vel candelae in domo. Et hoc bonum de quanto communius de tanto divinius, et melius, de illo intelligitur dictum Philosophi (I Ethic.) . Sed de primo bono communi praesens auctoritas intelligitur, et intelligitur cum specificatione, scilicet, dummodo caetera sint paria, et dummodo bono communi conveniat praeeminentia.
 
 
-[0980A] {#pl.90.0980a}
+[980A] {#pl.90.980a}
 Bonum et ens convertuntur (IV Metaph.) . Intelligitur de bonitate entis, et non de bonitate artis, de quo loquitur Philosophus (I Eth.) dicens, quod in diversis artibus est aliud et aliud bonum, et sic quaelibet ars designat aliquid bonum; nec etiam auctoritas intelligatur de bonitate moris, de qua loquitur in Ethic., quod bonus est honorandus secundum virtutem. Etiam non debet bonum capi pro bonitate perfectionis, ita quod illud dicitur bonum, quod alterum perficit. Et de illo loquitur Philosophus, cum dicit: Tempus est quoddam bonum.
 Bonum universi consistit in ordine (XII Metaph.) . Quia omnia ordinem habent ad primum bonum.
 Bonum voluntarium est, quod simpliciter est bonum (II Ethic.) .
 Benefactores plus amant beneficiatos, quam amentur ab eis (IX Ethic.) .
 
 
-[0980B] {#pl.90.0980b}
+[980B] {#pl.90.980b}
 Bona fortuna est impetus naturaliter factus a Deo, movente totam naturam (Philosophus, in libro de Fortuna ).
 Bonam vitam scientia perfecta efficit (Seneca, ad Lucilium discipulum suum ).
 Bonum ens, seu sapientia, nec commodatur, nec emitur, si venalis esset, non haberet emptorem; sed malum ens quotidie emitur (Ibid., epist. 4) .
@@ -373,128 +372,128 @@ Bona consuetudo excutere debet quod mala introduxit (Ibid.) .
 C
 
 
-[0980C] {#pl.90.0980c}
+[980C] {#pl.90.980c}
 Conveniens fit a convenienti (VII Metaph., com. 28) . Limitat Averr. (XII Metaph., com. 18) quod non est omnibus modis ista convenientia, sed oportet ut ista convenientia sit isto modo, ut agens sit tale in potentia et virtute, quale est effectus in actu.
 Contraria non possunt esse simul in eodem subjecto (V Phys.) . Verum est in esse completo et perfecto, tamen bene esse possunt in esse refracto (Averr., in V Phys., in com. 6, 19, 52) .
 Conservativum unius contrarii est destructivum alterius contrarii. Verum est de agente particulari, fallit autem de agente universali. Nam coelum, mediante motu et lumine, conservat omnia elementa virtute caloris coelestis.
 Circa compositionem et divisionem veritas propositionum consistit (I περὶ Ἑρμηνείας) . Intelligitur quod circa compositionem, id est, circa propositionem affirmativam et negativam est veritas et falsitas; hoc tamen non est objective.
 
 
-[0980D] {#pl.90.0980d}
+[980D] {#pl.90.980d}
 Corpora coelestia non habent materiam (Per Commentatorem, I Phys., I Coeli, et VIII Metaph.) . Dicitur quod Philosophus capit materiam proprie, scilicet, quod coelum non habet materiam ejusdem rationis cum materia inferiorum, quia si sic, tunc coelum esset generabile et corruptibile. Unde idem Commentator alibi ait in materia coelesti potentiam esse tantum ad ubi, non autem potentiam istam contradictionis, quae reperitur in his inferioribus.
 Coelum est corpus simplicissimum (I Coeli) . Intelligitur haec propositio, id est, non compositum ex materia et forma secundum Averroem, sed solum materiae actu existens, vel compositum quidem ex materia et forma, sed nec compositum ex alio corpore priori specifice, sicut mista componuntur cum corporibus elementorum, nec ullas admittens impressiones peregrinas, vel alterationes corruptivas, quemadmodum ipsa admittunt elementa, sed quasdam alterationes salvativas duntaxat, seu perfectivas.
 
 
-[0981A] {#pl.90.0981a}
+[981A] {#pl.90.981a}
 Carnis determinata est quantitas et magnitudine et parvitate (I Phys., tex. 38) . Non enim quodcunque totum potest indifferenter esse sub quacunque quantitate perfectum; ergo nec ejus partes. Nam totum a partibus dependet. Itaque sicut animal non potest esse sub quacunque quantitate perfectum, ita nec ejus partes, ossa, caro, nervi, etc., maxime autem haec determinatio quantitatis apparet in totis heterogeneis eorumque partibus.
 Cor est primum vivens et ultimum moriens (In de Morte et Vita ). Intelligitur quoad operationes vitales, quae prius apparent in corde quam in aliis membris.
 Cor, hepar, cerebrum, sunt principia intrinseca animalis (Ut dicunt medici ). Hoc videtur contra Philosophum, qui dicit quod tantum tria sunt principia rei naturalis, scilicet, materia, forma, et privatio. Ibi respondetur quod medici non proprie loquuntur de principiis simplicibus, sed magis de principiis principiatis. Modo auctoritas Philosophi intelligitur de principiis essentialibus et intrinsecis.
 
 
-[0981B] {#pl.90.0981b}
+[981B] {#pl.90.981b}
 Cujuslibet transmutationis naturalis principia intrinseca sunt contraria (I Phys.) . Intelligitur sic, quod cujuslibet transmutationis naturalis principia definitiva sunt contraria, large capiendo contraria. Insunt enim enim ista principia, terminus a quo, et terminus ad quem, privatio et habitus, potentia et actus.
 Certissimum sensum tactus habet homo (II de Anima) . Intelligitur dupliciter. Uno modo secundum facilitatem intelligendi, judicandi et apprehendendi; et sic aranea habet certiorem modum tangendi, sive tactum quam homo. Alio modo, quoad modum discernendi differentias tangibilium, et sic homo habet certiorem tactum; et non vult Arist. quod homo habet certissimum tactum per comparationem ad alios sensus exteriores, quia nos judicamus certius per visum; sed vult quod nos habemus certissimum tactum per comparationem ad alia animalia bruta, et hoc quoad modum discernendi.
 
 
-[0981C] {#pl.90.0981c}
+[981C] {#pl.90.981c}
 Color est proprium objectum visus (II de Anima) . Intelligitur dupliciter. Uno modo, quidquid videtur, hoc videtur ratione, quo habet colores in se. Alio modo intelligitur, quod ly est capitur in actu signato, et sic color est proprium objectum visus, id est, color significat proprium objectum visus, et adaequatum. Vel dicitur quod Philosophus voluit illam: Proprium objectum visus est color, sic quod ly color stat confuse tantum, et sic non oportet dari certum colorem.
 Causa materialis et efficiens nunquam coincidunt (II Phys.) . Verum est de materia proprie dicta, quae vocatur materia ex qua, sed non de materia in qua, scilicet, improprie dicta.
 Conceptus non sunt aequivoci (I περὶ Ἑρμηνείας) . Intelligitur quod conceptus rerum non sunt aequivoci ad illa quorum sunt naturales similitudines.
 Convertibile non probat suum convertibile (Per communem regulam ). Intelligitur de convertibili ignotiori, ut sunt exponentes unius expositae.
 
 
-[0981D] {#pl.90.0981d}
+[981D] {#pl.90.981d}
 Circulariter definire est impossibile (II Poster.) . Intelligitur de absolutis in eodem genere definiendi, non autem est inconveniens, saltem a priori, vel posteriori, secundum respectus, et in diversis generibus definiendi.
 Contingit plura scire, unum solum vero intelligere (III Top.) . Respondetur quia scientia totalis, videlicet de qua hic sermo, est unus aliquis habitus multarum demonstrationum; ipsum vero intelligere actuale, si comparetur ad hujusmodi habitum, unius est, non multorum.
 Cuilibet innata est scientia et notitia (I Poster.) . Intelligitur virtualiter secundum suas causas, et eo quod intellectus naturaliter assentitur primis principiis.
 Causae contrariae sunt contrariorum effectuum (In IV Meteor., text. com. 40) . Intelligitur per se; nam idem per se non erit eidem causa contrarii, per accidens autem non inconvenit, quod causa eadem faciat contrarios effectus, sed unus erit per se, reliquus autem erit per accidens. Nam caliditas per se calefacit, sed per accidens infrigidat. Sic enim eadem erit causa contrariorum, ubi dicit Philosophus (II Physic., tex. com. 30) . Et datur exemplum de nauta, qui sui praesentia est causa salutis navis, et sui absentia est causa submersionis: manifestum est autem quod absentia nautae non est causa per se submersionis navis, quia effectus per se positivus requirit aliquam causam per se positivam: talis autem causa sunt venti. Similiter causae contrariae sunt contrariorum effectuum, vera est propositio de causis immediatis et proximis, fallit autem in causis mediatis et remotis. Unde digestio est causa tenuitatis et grossitiei in urina, ut dicunt medici, quia est causa remota et communis. Amplius autem motus coeli et lumen sunt causae omnium quae sunt hic. Nam (VIII Physic.) motus est tanquam vita omnium natura constantium.
 
 
-[0982A] {#pl.90.0982a}
+[982A] {#pl.90.982a}
 Coelum est indivisibile et inalterabile (I Coeli) . Intelligitur secundum separationem; est tamen divisibile secundum assignationem partium, quia in coelo diversae possunt partes assignari. Et sunt differentiae positionum, et est alterabile alteratione salvationis, seu perfectionis, non autem corruptionis.
 
 
-[0982B] {#pl.90.0982b}
+[982B] {#pl.90.982b}
 Cessante motu coeli cessat motus inferiorum (II Coeli) . Intelligitur sic: Cessantibus illis tribus scilicet, motu, lumine, et influentia, cessat motus inferiorum, quia staret quod influentia in inferiora influeret cessante motu coeli, et hoc per suam influentiam, sicut sol per suum lumen, et planetae per influentias, et tunc motus non omnino cessaret in istis inferioribus, eo modo quo tam dictum est.
 Contraria ambo debent esse positiva (II Metaph.) . Intelligitur de contrariis proprie dictis, prout contrarietas distinguitur contra oppositionem privativam.
 Coelum est ligatum inter generabilia et ingenerabilia (I Coeli) . Respondetur quod Philosophus loquitur secundum opinionem Platonis, et ponit eam assertive. Alio modo dicitur quod Philosophus loquitur de medio continente; sic quod sub coelo sunt entia generabilia et ingenerabilia, extra coelum sunt entia optimam vitam ducentia, ut inquit Philosophus ibidem.
 
 
-[0982C] {#pl.90.0982c}
+[982C] {#pl.90.982c}
 Causa finalis habet rationem optimi (III Phys.) . Ibi dicitur quod Philosophus loquitur in illa auctoritate, de fine cujus, non autem de fine cui. Deus enim, v. g., est finis hominis, cujus gratia omnia facit homo. Nemo autem ipse est finis, cui fruitio ejusmodi summi boni quaeritur.
 Causa est, ad cujus esse sequitur aliud (II Phys., et per auctorem causarum in de Causis) . Intelligitur de causa totali et sufficienti, quia posita tali causa, etiam statim sequitur effectus, sed sic non est de causa partiali. Nisi velis dicere: Causa est, ad cujus esse sequitur aliud pro natura istius esse.
 Corpus est genus supremum ad substantiam (Per Commentatorem, I de Anima) . Intelligitur sic, quod corpus sit genus generalissimum inter omnia genera subalterna, sed non simpliciter.
 
 
-[0982D] {#pl.90.0982d}
+[982D] {#pl.90.982d}
 Cujus finis bonum est, ipsum quoque bonum est (III Topic.) . Intelligitur de bonitate morali et particulari, ut patet; sic cujus finis particularis cum debitis circumstantiis est bonus, ipsum quoque moraliter est bonum. Alio modo intelligitur de fine universali, et de bonitate entis, et sic iterum est vera.
 Circulum demonstrare est impossibile (I Poster.) . Intelligitur demonstrando in eodem genere, sed in diversis est bene possibile.
 Causa finalis, et causa idem sunt (Per Commentatorem, I Metaph.) . Ibi dicitur quod Philosophus capit causam propriissime seu strictissime solum pro causa finali, quia talis est potissima causa sive causarum, ut patet ibidem.
 Coelum non suscipit peregrinas impressiones (I Meteor.) . Intelligitur quod coelum non suscipit corruptivas qualitates, cum hoc tamen bene stat, quod capit qualitates salvativas, sicut sunt lumen et motus, quia coelum movetur.
 
 
-[0983A] {#pl.90.0983a}
+[983A] {#pl.90.983a}
 Causa est praestantior suo effectu (Per auctorem de Causis; IX Metaph. et II de Anima) . Intelligitur de causis subordinatis sic quod subordinans praestantior est subordinato suo. Vel sic, quod omnis causa nobiliori modo habet se in causando, quam effectus in praedicando, cum hoc tamen stat quod aliquando dignitates vel bonitates possunt convenire effectui, quas tamen non habet causa.
 Conveniens fit a convenienti (XII Metaphys.) . Propositio haec verificatur tribus conditionibus, scilicet, ut fit in agente non instrumento, et propinquo non in remoto, et in agente essentialiter non accidentaliter. Paulo ante etiam explicata.
 Causa est nobilior seu perfectior causato (IV Meteor.) . Falsa est haec propositio simpliciter, sed accidentaliter est vera: fallit enim in materia, nam (VII Metaph., tex. com. 7) compositum est magis ens quam materia, et ratio est quia compositum est in actu, et materia est in potentia. Plura de hoc axiomate vide apud Scotum in suis Theoremat. copiose et bene explicantem ac limitantem idem.
 
 
-[0983B] {#pl.90.0983b}
+[983B] {#pl.90.983b}
 Causa et causatum sunt simul (II Phys. et VII Metaph.) . Intelligitur de causa in facto esse, et non in fieri, sive de causa actuali, et non potentiali.
 Corrupto subjecto corrumpitur et suum accidens (Philosophus in Praedicamentis ). Sed diceres: Si sic, tunc corrupto homine corrumpitur et felicitas hominis, ex quo felicitas est accidens hominis. Pro quo nota quod felicitas hominis habet duo subjecta: Unum totale, et illud est homo; aliud est partiale, et illud est anima. Aliter dicitur quod homo est subjectum denominationis felicitatis, qua homo denominatur felix a felicitate, sed anima est subjectum inhaesionis felicitatis, modo primum corrumpitur, secundum verum manet. Et sic conceditur quod accidens denominationis migrat de subjecto in subjectum, et hoc non est inconveniens, nec contra Philosophum (VII Metaphysicorum) ; vel dicitur quod corrumpitur subjectum totale, et adhuc tamen manet partiale, quod est anima, ut dictum est.
 
 
-[0983C] {#pl.90.0983c}
+[983C] {#pl.90.983c}
 Causa efficiens est principium motus et quietis (II Physic.) . Intelligitur: Causa est principium motus, scilicet, secundum operationem, et est principium quietis, scilicet, secundum operis cessationem.
 Cujus effectus bonus, ipsum quoque bonum (Regula in Topic. ). Intelligitur cujus effectus particularis bonus est ipsum efficiendo erit bonum efficientis, id est, agentis; et loquitur tam de bono entis quam de bono moris.
 Causae per se sunt finitae, sed causae per accidens sunt infinitae (II Phys., tex. 50) . Utitur ibi Philosophus argumento hoc a simili. Sicut causae per accidens indeterminatae sunt, quia multa uni accidunt, causa vero per se una est, ita effectus per se unus, et unius rationis. Effectus per accidens multi sunt; unde cum hujusmodi sint a fortuna, effectus fortuiti sunt indeterminati.
 
 
-[0983D] {#pl.90.0983d}
+[983D] {#pl.90.983d}
 Cujus corruptio vel abjectio est magis fugienda, ejus contrarium est magis eligendum (III Topic.) . Et si sic, tunc sequeretur quod aer esset magis eligendus quam domus, quia corruptio ejus est magis fugienda. Respondetur quod corruptio capitur dupliciter: uno modo pro infectione alicujus, ut aeris, vel alterius rei. Secundo modo sumitur proprie pro mutatione rei, quae tunc dicitur de esse ad non esse, et illo modo scilicet, ultimo capitur hic. Et diceres: si sic, tunc sequeretur quod prodigalitas magis esset eligenda quam parcitas. Ibi dicitur, quod intelligitur, cujus bonum contrarium est bonum, vel eligibile, modo parcitus non est bona, eo quod est vitium.
 Consilium mulierum ἄκηρον est, hoc est invalidum, sive parum firmum et ratum (I Polit. cap. 13) . Dicit hoc Aristot., non quod mulieres careant ingenio et acie mentis (nam acutae sunt, ac verum saepe vident), sed quod earum consilium impediant motus animorum quibus valde obnoxiae sunt. Unde nos vulgo dicere solemus quod subito feminis in mentem venit, egregium consilium esse; cum vero tempus cogitandi nactae fuerint, variari ipsum, juxta illud Virgil.: Varium et mutabile semper femina. Nam aut ira, aut amore, aut odio, aut propria utilitate a vero abducuntur.
 
 
-[0984A] {#pl.90.0984a}
+[984A] {#pl.90.984a}
 Causa finalis est cujus gratia aliquid fit, et finis aliarum, quae est potissima causarum (II Phys.) . Intelligitur sic: Causa finalis est cujus gratia aliquid fit, id est, propter quam fit effectus. Tunc addit unam conditionem, et dicit, quod causa finalis est potissima causarum, id est, optima, quia omnes aliae causae ordinantur ad ipsum tanquam ad finem. Sed diceres: Omnis causa debet esse principium; causa finalis non est hujusmodi, ergo non est causa. Major est Philosophi (Metaph. IV) . Respondetur, secundum Commentatorem, quod causa finalis consideratur dupliciter, uno modo via generationis, et sic non est principium, sed ultimum. Alio modo consideratur via perfectionis, quia finis perfectior est omnibus, quae sunt ordinata ad finem. Et sic illo modo est principium.
 
 
-[0984B] {#pl.90.0984b}
+[984B] {#pl.90.984b}
 Causae sunt sibi invicem causae (II Phys.) . Intelligitur quod causae possunt ad invicem demonstrari, non tamen in eodem genere causae, sed in diversis causis.
 Cujuslibet syllogismi altera praemissarum debet esse universalis (I Prior.) . Verum est de syllogismo, de medio communi existente in modo et figura.
 Continua sunt, quorum ultima sunt simul (II Coeli, et III Phys.) . Distingue non per contactum etiam proximum, sic enim et contigua ac continentia proxima dici possent continua, sed per communionem unius termini. Continua enim sunt quorum partes copulantur ad unum aliquem terminum communem, qui idem et finis fit unius partis, et simul principium alterius.
 Compositum non intelligit, sed anima (I de Anima) . Uti Philosophus non vult quod homo intelligat. Cum enim anima sit pars hominis, utique si anima intelligit, etiam homo intelligit. Sed vult quod anima non intelligat secundum corpus, sive ita, ut in sua tellectione communicet cum corpore tanquam instrumento. Etsi enim in intelligendo objective dependet a corpore, non tamen subjective; plane enim inorganica operatio est intellectio, ut quae nec efficiatur corpore aliquo, nec recipiatur in corpore aliquo, sed sine organo aliquo corporeo a sola anima efficitur, et in sola anima recipitur.
 
 
-[0984C] {#pl.90.0984c}
+[984C] {#pl.90.984c}
 Corruptibile et incorruptibile sunt contraria (I Metaph.) . Hoc est verum capiendo contrarietatem communiter, prout extendit se ad oppositionem privativam.
 Contraria maxime distant (Philosophus, in Praedicamentis ). Verum est loquendo de graduali distantia, non autem perfectionali, seu logicali.
 Causa finalis et agens coincidunt (VIII Phys.) . Intelligitur uno modo, secundum aliquos, quod illa non sit simpliciter vera; secundum autem alios, dicitur quod causa finalis et agens coincidunt in causis per se, sed in causis per accidens non oportet. Alio modo dicitur quod causa finalis et agens idem sunt sine reduplicatione, sed cum reduplicatione non oportet, quod coincidunt.
 
 
-[0984D] {#pl.90.0984d}
+[984D] {#pl.90.984d}
 Contraria debent esse in eodem genere (VII Metaph.) . Intelligitur quod debent esse in eodem genere praedicamentali, quia si non tunc non essent contraria, ut patet ex eorum definitione.
 Contrarietas in omnibus praedicamentis est quaesita, in sola qualitate reperta (Per Boetium ). Intelligitur capiendo contrarietatem strictissime; sed capiendo contrarietatem large, tunc etiam convenit relationi, actioni et passioni; et intelligitur quod contrarietas per se convenit qualitati, et per accidens relationi, passioni, et etiam actioni, scilicet, in ordine ad qualitatem.
 Corpora physica sunt maxime in substantia (II de Anima) . Illa est intelligenda, quod corpora physica habent magis vel plus de entitate quam aliae substantiae; sed dicuntur maxime substantiae, quia sunt manifestae substantiae. Et plus apparent sensibus nostris esse substantiae, quam aliae, quae non sunt physicae, scilicet, artificialis, quia tales solum sunt substantiae propter materiam. Physicae autem substantiae sunt non solum propter materiam, sed etiam ratione formae; modo Philosophus ibidem dicit: Corpora naturalia sunt principia artificialium.
 
 
-[0985A] {#pl.90.0985a}
+[985A] {#pl.90.985a}
 Cujus privatio est pejus ens, habitus est melior (II Top.) . Et sic sequeretur quod anima vegetativa esset melior quam intellectiva, ut patet, quia privatio vegetativa est pejor. Probatur quia ad privationem animae vegetativae tolluntur omnia animalia, tam homines quam alia animalia; sed ad privationem animae vegetativae tolluntur omnia viventia, non solum homines, sed etiam alia animalia. Respondetur quod illa auctoritas non est universaliter vera, sed intelligitur de illis ubi unum non praesupponit alterum, modo potentia intellectiva praesupponit potentiam vegetativam.
 
 
-[0985B] {#pl.90.0985b}
+[985B] {#pl.90.985b}
 Contra negantem principia non est amplius disputandum (I Phys.) . Intelligitur quod non amplius disputandum contra illum in illa scientia cujus talia principia sunt. Quare etiam dicit quod nullus artifex habet stabilire sua propria principia, sed metaphysicus habet stabilire omnia.
 Consilium non est de praeteritis, sed de futuris (VI Eth.) . Ratio est, quia quod factum est non potest esse non factum, quia facere genitum, et non genitum, hoc solo posse privatur, ut patet per Philosophum, ibidem.
 Communiora sunt faciliora (I Physic.) . Contra, metaphysicus considerat pura communissima, ergo metaphysica erit facillima, quod tamen videtur falsum. Dici potest quod communiora sunt faciliora et notiora cognitione confusa, sed non distincta. Rursus quod metaphysica non tantum versatur circa illa communiora, sed etiam circa substantias abstractas, sive intelligentias, tanquam principaliorem partem sui objecti. Cum ergo a principaliori fiat denominatio, merito metaphysica dicitur difficillima.
 
 
-[0985C] {#pl.90.0985c}
+[985C] {#pl.90.985c}
 Circa idem versatur logica et metaphys. (IV Metaph.) . Intelligitur quod tam logica quam metaphysica sunt scientiae communes, quoad applicationem.
 Contrariorum contrariae sunt causae (II de Generat.) . Ibi dicitur quod idem particulare est causa oppositorum, et non intelligitur de agente universali, quia tale potest esse causa oppositorum, ut patet II Phys. et II Metaphys., in tractatu de Causis.
 Caro est organum tactus (II de Anima) . Respondetur quod per carnem sentimus tanquam per medium. Dicitur etiam quod tactus est in carne tanquam in medio, vel dicitur quod tactus est intra carnem, et hoc etiam dicit Philosophus (II de Anima) . Et hoc secundum communem sententiam, quod nervus sit organum tactus: secundum quosdam vero, ipsa etiam caro est organum tactus.
 
 
-[0985D] {#pl.90.0985d}
+[985D] {#pl.90.985d}
 Cujus usus malus, ipsum quoque malum (Regula Top. ). Intelligitur: cujus usus per se est malus, ipsum quoque est malum.
 Consilium non est de fine, sed de his quae sunt ad finem (III Ethic.) .
 Consulto oportet velociter operari, consiliari autem tarde (VI Ethic.) .
@@ -506,7 +505,7 @@ Consilium oportet esse de his quae possunt aliter habere (VI Ethic.) .
 Cum consideratione promitte, et plenius quam promiseris praesta (Ibid.) .
 
 
-[0986A] {#pl.90.0986a}
+[986A] {#pl.90.986a}
 Casus est incombinatae rei eventus ex causis confluentibus in his quae generantur (Boetius, V de Consolatione) .
 Consuetudo est altera natura (VII Ethic.) .
 Compositum ex materia et forma, non dicitur unum, nisi quod sua forma est una (Commentator, II de Anima) .
@@ -519,101 +518,101 @@ De infinito habetur scientia (III Topic.) . Ibi dicitur verum privative, et per 
 Descendentem a generalissimis ad specialissima, necesse est ire per multitudinem (Per Porphyr. ). Ibi dicitur, quod auctoritas in sensu diviso est falsa, quia non est necesse ipsum descendentem ire per multitudinem, sed debet concedi in sensu composito, ut necesse est descendentem ire per multitudinem a generalissimo ad specialissima.
 
 
-[0986B] {#pl.90.0986b}
+[986B] {#pl.90.986b}
 Dans formam, dat omnia consequentia formam (VIII Phys.) . Intelligitur uno modo: Dans formam dat omnia consequentia necessaria ad formam, modo scire, et virtutes non sunt necessariae ad formam, quia sunt de bene esse ipsius formae, eo quod sint formae accidentales perficientes ipsum intellectum. Alio modo sic intelligitur et melius: Dans formam dat sibi formaliter, vel virtualiter, omnia consequentia formam; nam sic Deus dat scientiam virtualiter, quia creavit formam intellectivam, sic quod habet naturalem inclinationem ad acquirendum scientiam.
 Deus est infinitus (Ibid.) . Intelligitur quod Deus est infinitus in vigore et perfectione, sed non extense, sive in quantitate.
 
 
-[0986C] {#pl.90.0986c}
+[986C] {#pl.90.986c}
 De multiplicibus seu aequivocis non est scientia (II Poster.) . Ibi dicitur quod, secundum sanctum Thomam, de aequivocis et multiplicibus in tota sua communitate manentibus, non est scientia, sed capiendo aliquid aequivocum in certa ejus significatione, tunc de eis bene potest haberi aliqua scientia.
 De ente per accidens non habetur scientia (VI Metaph.) . Intelligitur quod de propositione per accidens vera non habetur scientia, tanquam de scibili propinquo, sed bene de re significata per conclusionem.
 De corruptibilibus et possibilibus aliter se habentibus non est scientia (I Poster.) . Intelligitur quod de propositionibus singularibus categoricis non est scientia tanquam de scibili propinquo, cum hoc tamen stat, quod de talibus est scientia tanquam de rebus significatis per propositiones sive tanquam de scibili remotissimo.
 Demonstratio circularis est impossibilis (Ibid.) . Intelligitur in eodem genere demonstrandi respectum ejusdem generis causae, non de multis, scilicet, demonstrationibus ad eamdem conclusionem, et secundum idem genus causae pertinentibus.
 
 
-[0986D] {#pl.90.0986d}
+[986D] {#pl.90.986d}
 Definitum est notius suis partibus definientibus (I Phys.) . Ibi dicitur quod Philosophus vult quod facilius sit habere conceptus definiti quam conceptus definitionis, cum tamen stat quod conceptus definitivus sit notior conceptu definibili; unde ad habendum conceptum definitionis non sufficit concipere conceptum generis, vel differentiae, ut dicit Buridanus. Sed ad habendum conceptum definiti sufficit habere conceptum speciei.
 Decem praedicamenta sunt decem principia rerum naturalium (Porphyr. ). Intelligitur de principiis definitivis supponentibus pro rebus naturalibus, et non loquitur de principiis essendi.
 Dicens species esse separatas, recte dicit (VII Metaph.) . Et sic videtur quod universalia realia sunt ponenda, si essent separata a singularibus. Ibi dicitur quod Philosophus comparat ibi universale primo modo, et secundo modo dictum ad invicem, quia qui ponunt universalia realia esse a singularibus separata, melius et notabilius dicunt quam illi qui dicunt esse conjuncta; et sic non vult quod talia sint ponenda, sed vult quod Plato cum suis sequentibus melius et notabilius dixit.
 
 
-[0987A] {#pl.90.0987a}
+[987A] {#pl.90.987a}
 Deus et studiosus possunt prava agere, tametsi non sint hujusmodi (IV Top.) . Intentum Arist. hic est neminem dici pravum quod prava possit agere id quod bifariam approbat. Tum primo, quia studiosus et Deus, quos constat non esse pravos, possunt prava agere. Id quod de studioso nihil habet ambiguitatis, scilicet, quod possit prava agere, juxta illud Damasceni: Omne creatum de se est vertibile secundum electionem. De Deo si pro absoluto illo immense bono sumatur, id sentire nefas est, tametsi possit quae nunc prava videri possint, quae si ageret, bona essent. Vel potest intelligi illa propositio de Deo sub conditione, cujus antecedens est impossibile, ut si dicamus quod potest Deus prava agere, si velit; nihil enim prohibet conditionalem esse veram cujus antecedens et consequens est impossibile. Ut si dicatur, Si homo est asinus, habet quatuor pedes. At de diis gentium nemo non concedit, secundum quorum fortasse morem Aristoteles hic locutus est. Sic et Ovidius: Vir magnus bello, nulli pietate secundus, Aeneas, odiis Junonis pressus iniquae. Ubi Junonem iniquam appellat, quae a gentibus Dea credebatur. Denique etiam non sine probabilitate dici potest, quod ille terminus Deus uno modo capitur substantive, et illo modo capitur XII Metaphys., ubi dicitur quod Deus est animal optimum et sempiternum, et sic non capitur hic. Alio modo capitur adjective, et sic idem est quod deificus et studiosus, id est, virtuosus, et sic tunc capitur in praedicta auctoritate, et I Polit.
 
 
-[0987C] {#pl.90.0987c}
+[987C] {#pl.90.987c}
 Deus est anima mundi (I Coeli, et similiter vocat ibidem omnes intelligentias animas ). Respondetur quod anima capitur ibi improprie, secundum quamdam similitudinem, quae talis est, quia sicut anima proprie dicta regit et distinguit, et movet corpus, sic etiam intelligentia facit suo orbi, cui appropriatur.
 Definitio est in praedicamento (II Top.) . Respondetur quod Philosophus loquitur ibi figurative, ponendo totum pro parte, et vult quod definitio ponitur in praedicamento non secundum se totam, sed solum secundum suas partes.
 Differentia sumitur a forma (Per Porphyr. ). Dicitur quod forma debet in tantum valere, sicut conditio formalis, seu perfectionalis.
 Demonstrationes non sunt de his quae sunt per accidens (I Post.) . Intelligitur, juxta Averr. (IV Phys., com. 20) , de his quae sunt per accidens raro, fallit autem de his quae sunt per accidens semper; nam de his quae sunt per accidens semper possunt fieri demonstrationes verae non essentiales, quae dicuntur demonstrationes dialecticae.
 
 
-[0987D] {#pl.90.0987d}
+[987D] {#pl.90.987d}
 Dialectica non est scientia (XII Metaph. et I Top.) . Ibi dicitur quod vult quod dialectica non est scientia specialis, sed est scientia communis, vel quod ibi loquitur de scientiis realibus, quae videlicet tractant de rebus, non de ente rationis et similibus.
 Duo habitus contrarii non sunt simul in eodem (II Poster.) . Intelligitur quod licet verum sit, quod non sunt in eodem actualiter, cum hoc tamen stat, quod unus actualiter, et alter potentialiter sive habitudinaliter, stant simul in eodem.
 Deus est animal optimum et sempiternum (XII Metaph.) . Dicendum quod Philosophus loquitur secundum opinionem vulgarium, qui dixerunt deos esse animalia, et posuerunt plures deos universaliter. Dicitur etiam quod per Deum intelligitur corpus coeleste, ut sit sensus: Deus, id est, corpus coeleste est animal optimum et sempiternum.
 
 
-[0988A] {#pl.90.0988a}
+[988A] {#pl.90.988a}
 Dabilis est minimus ignis (Per Commentatorem, VII Phys.) . Respondetur inter ignes actuales, et quod in certo ordine est dare minimum ignem, sed respective non est minimum ignem simpliciter dare.
 Definitum est notius definitione (VII Top.) . Intelligitur secundum rationes universales apprehensas per intellectum, et intelligitur de cognitione imperfecta, et quoad nos; sed de cognitione perfecta non est verum, ut patet intuenti.
 Definitio totius conveniens parti non est bona (VI Top.) , toti enim adaequatur. Diuturniora sunt meliora (I Eth.) . Intelligitur uno modo sic: Aliqua sunt diuturniora ratione actus et potentiae, et sic conceditur quod illud quod est bonum et diuturnius est melius. Si autem ratione materiae, tunc est falsum, quia tunc lapis esset melior quam homo, quia lapis diuturnior est quam homo; vel secundum Rupertum, intelligitur de illis quae sunt ejusdem speciei, vel etiam dummodo minus diuturniori non sit annexa melior conditio, propter quod non oportet materiam primam melioris esse conditionis, et dignioris formae substantiali.
 
 
-[0988B] {#pl.90.0988b}
+[988B] {#pl.90.988b}
 De definitis seu individuis potest esse scientia (XII Metaph.) . Intelligitur secundum rationes universales, et per intellectum apprehensas.
 Deus nihil intelligit extra se (XII Met.) . Et sic sequeretur quod Deus non intelligat ista inferiora. Respondetur quod Deus nihil intelligit extra se tanquam per aliquod quod est extra Deum, cum hoc tamen stat, quod Deus intelligit extra se per suam nudam essentiam. Vel dicitur quod non intelligit extra se per medium et phantasma, sed secundum suam simplicem essentiam. Sed diceres tamen: Dicitur III de Anima: Oportet quemcunque intelligentem phantasmata speculari. Respondetur quod hoc intelligitur de intellectu humano sive dependente, et non de divino.
 De partibus autem animae dicimus (II de Anima) . Ubi videtur velle quod habeat partes. Respondetur quod Philosophus loquitur de partibus subjectivis, seu de potentiis animae, et hoc secundum rationem, et non secundum rem.
 
 
-[0988C] {#pl.90.0988c}
+[988C] {#pl.90.988c}
 Differentiae ultimae rerum non recipiunt magis et minus (Porphyr., et VIII Metaph., text. com. 10) . Verum est in formis substantialibus perfectis, secundum se consideratis, fallit autem in accidentibus; ita glossat Comment. (VIII Metaph., in tex. com. 10) , ubi inquit quod forma substantialis non recipit magis, neque minus, homo enim non est majoris humanitatis quam homo, et si fuerit erit secundum quod est forma in materia. Nam quod accidentia recipiant magis et minus, clarum est, ut testatur etiam Porphyrius et Aristot. in Praedicamentis.
 De rebus per accidens non habetur scientia (VII Metaph.) . Intelligendum, quod de per accidens vel contingenter veris, non habetur scientia per propositiones categoricas de inesse et de praesenti.
 
 
-[0988D] {#pl.90.0988d}
+[988D] {#pl.90.988d}
 Demonstratio debet fieri ex primis, veris, immediatis, necessariis, notioribusque causis conclusionis (I Poster.) . Intelligitur de demonstratione propter quid, quae procedit ex propositionibus primis et immediatis; propter hoc non sequitur: Demonstratio non procedit ex primis immediatis, ergo non est bona.
 Duo accidentia non possunt esse in eodem subjecto (XII Metaph.) . Intelligitur quod duo accidentia naturalia et extensa non possunt esse in eodem subjecto praecise et adaequate, et secundum eamdem partem subjecti, licet tamen accidentia spiritualia possunt esse in eodem subjecto.
 Deus est substantia aeterna, et actus simplex, movens sicut intelligibile, appetibile, causa agens et finalis totius universi, summa delectatio et optima, et omnimode immutabilis, inalterabilis, impossibilis, transmutabilis (XII Metaph.) . Ubi Philosophus vult quod omnia perfecta perfectionalis, nullam imperfectionem includentia conveniunt Deo, et sunt Deus. Nam quidquid convenit Deo, est Deus. Et intelligitur sic: Deus est substantia incorporea, capiendo ly corpus quovis modo, scilicet, tam pro corpore composito quam substantiali; et aeterna, id est, non habens principium neque finem, et actus purissimus nullam potentiam includens, simplex, id est, non compositus, movens omnia mobilia, sicut intelligibile et appetibile.
 
 
-[0989A] {#pl.90.0989a}
+[989A] {#pl.90.989a}
 Deus est ens, quo melius excogitari non potest (IV Phys.) . Ex illo habetur, quod Deus est ens perfectissimum, et hoc est simpliciter verum.
 De futuris contingentibus non est determinata veritas (I περὶ Ἑρμηνείας) . Dicitur quod hoc est verum de futuro contingente, cujus veritas non dependet ex propositione, quae est de praesenti determinate vera; modo veritas illius propositionis, Homo movebitur, dependet ex veritate illius, de praesenti scilicet homo movetur.
 Ditiores sunt magis fideles communitati ad communiora (III Polit.) . Intelligitur quod ut in plurimum sunt magis fideles, non quoad commune bonum procurandum, sed magis ad conventiones et pacta. In illis enim magis creditur divitibus quam pauperibus.
 
 
-[0989B] {#pl.90.0989b}
+[989B] {#pl.90.989b}
 Duo corpora non sunt in eodem loco (IV Phys. et II de Anima.) . Intelligitur de loco proprio, non autem communi: quia locus proprius est qui continet solum locatum, sicut est aer. Item naturaliter: per potentiam enim supernaturalem penetrative possunt esse plura corpora in eodem loco.
 Dimensiones in materia prima sunt perpetuae (Per Commentatorem ). Videlicet ex sententia Averr. qui et materiam cum Aristotele aeternam posuit, eique dimensiones quasdam interminatas attribuit, quae terminarentur et modificarentur ab unoquoque agente, pro ratione formae introducendae.
 Dispositio medio inter agens et patiens, respectu agentis dicitur actio, et patientis passio (Per commentatorem, IX Metaph.) . Intelligitur sic: quod res, quae est actio in ordine ad agens, dicitur actio; et in ordine ad patiens, dicitur passio: cum hoc stat quod actio et passio non sunt proprie ad aliquid; nam reciprocatio et denominatio non sufficit ad hoc quod aliquid sit proprie in relatione, sed ultra hoc requiritur, quod talia dicibilia praedicentur de se invicem, mediante ly, ad aliquid essentialiter, Modo sic, non est de ly agens et patiens.
 
 
-[0989C] {#pl.90.0989c}
+[989C] {#pl.90.989c}
 Definitio non debet dari per opposita (VI Top.) . Sensus hujus axiomatis est, quod oppositum non rite definiatur per oppositum, nisi definiatur ut oppositum, quia ut sic intelligi non potest sine opposito. Proinde cum relativorum esse, sit esse ad aliud, hoc est, cum tota eorum ratio et omnis natura, in respectu quodam seu oppositione consistat, non potest ejusmodi unum oppositum recte definiri, nisi definiatur per alterum oppositum: contra vero non est definiendus habitus per privationem, calor per frigus, bonum per malum: quia istorum esse non consistit in tali aliquo respectu. Si tamen haec ipsa definiantur, quatenus opposita, oppositorum etiam fiat mentio in definitionibus eorum. Et dicetur habitus esse qui opponitur privationi, calor qui opponitur frigori, bonum quod opponitur malo. Plura de hoc axiomate vide infra in littera N. Ibi, Nulla bona definitio, etc.
 
 
-[0989D] {#pl.90.0989d}
+[989D] {#pl.90.989d}
 Deus solum simplex est (VI Metaph.) . Videtur igitur quod forma substantialis non sit simplex. Respondetur quod simplex capitur dupliciter. Uno modo ut privat compositionem partium inter se, et non aliunde, et sic anima intellectiva dicitur simplex, ex quo non est composita ex partibus, sed tamen aeque bene est componibilis cum materia. Altero modo dicitur simplex, nec est compositum ex altero, nec est componibile cum altero. Et sic utique anima non est simplex: Deus autem simplex, quia non est compositus, nec tamen aliquo modo componibilis. Dici praeterea potest: quod Deus nullam prorsus habet compositionem neque physicam, neque metaphysicam: nihil enim impotentiae et imperfectionis, sed est purissimus actus. Aliae vero omnes res habent aliquam ejusmodi compositionem, videlicet actus et potentiae, etc.
 
 
-[0990A] {#pl.90.0990a}
+[990A] {#pl.90.990a}
 De aequipollentibus idem est judicium, regula communis. Intelligitur quoad sequelam, scilicet ab uno ad aliud: est bona consequentia: non autem oportet quoad omnia, quia quoad modum significandi non oportet, ut patet de ly homo et risibile, quia ly homo significat sua significata absolute, sed ly risibile connotat.
 Deus et natura nihil faciunt frustra (Coeli, et III de Anima) . Intelligitur quod verum est, secundum totam speciem, vel ut in pluribus individuis, sed natura bene facit aliquid frustra, secundum unum individuum, ut producendo unum hominem cum sex vel octo digitis.
 Dubitare de singulis non est inutile (Per Philosophum in praedicamento Relationis et Metaph. ). Intelligitur dubitare per rationes de singulis non per se manifestis, et sufficienter determinatis, hoc est, non inutile. De manifestis enim dubitare, et jam sufficienter determinatis, non solum inutile, sed etiam stultum et perniciosum est ambigere. Unde non immerito etiam dicunt theologi quod dubius in fide infidelis sit, qui videlicet videns decretum oecumenici alicujus concilii, vel unanimem consensum sanctorum Patrum, etc., de dogmate aliquo, adhuc sibi licitum putat de eo dogmate dubitare. Satis certus enim est Scripturae sacrae interpres, hujusmodi consensus similiter judicium ejusmodi legitimi et generalis concilii, etc. Potissimum itaque ex hoc (circa unumquodque non est inutile dubitasse, sed uti passim recitari solet: Dubitare de singulis non est inutile) habet locum in iis quae per se nota sunt minime, et multum involvunt perplexae obscuritatis, in quibus ad utramque partem argumentari potentes, facile verum assequuntur, uti dicitur in primo Topicorum. Non inutile est ergo in talibus utrinque ambiguis dubitare, neutri parti omnino firmiter adhaerendo. Nam (ut vulgari jactatum est proverbio) Qui nihil scit, nihil dubitat, etc. Eodem pertinet illa aliorum expositio: Dubitare de singulis non est inutile, non ita debet accipi, quasi omnia sunt incomprehensibilia; ac de iis nihil statui ac decerni possit, quid verum, quid falsum, uti Academici et Pyrrhoni fecerunt de omnibus dubitantes, ac nos nihil scire posse affirmantes: qua ἀποῤῥήτικοι, id est ambigentes, appellati sunt, ut Gellius, lib. II, cap. 5, testatur. Sed is est Aristotelis sensus: Dubitare de utraque parte contradictionis propter rationes probabiles ad dubitandum urgentes, est valde utile. Unde si quis sine ratione dubitat, tunc erit potius inutile.
 
 
-[0990C] {#pl.90.0990c}
+[990C] {#pl.90.990c}
 Dimittere sensum, et sequi rationem, debilitas est intellectus (II et VIII Phys.) . Intelligitur si quis certe noverit sensus, et tamen propter modicam notionem, quam habet per intellectum, aliter definit per intellectum, hoc est, bene debilitas intellectus, quia male judicat. Alioqui enim certissimum est, non raro judicio intellectus corrigendum esse judicium sensus, nam variis ex causis modisque sensum falli contingit.
 
 
-[0990D] {#pl.90.0990d}
+[990D] {#pl.90.990d}
 Diversae operationes arguunt diversas formas (Per Commentatorem, XII Metaph.) . Intelligitur diversis suppositis, non autem in eodem supposito.
 Deus non intelligit simplicia (Per Avicennam ). Intelligitur quod Deus non intelligit eodem modo per species, sicut nos intelligimus.
 Deus est innominabilis aliquo nomine (Per Commentatorem, de Causis ). Intelligitur: Deus est innominabilis aliquo nomine perfecto, omnem perfectionem importante seu exprimente, quam homo in eo cognoscere potest propter quod multa nomina attribuuntur Deo, ut est sapientia, prudentia, salvator et consimilia, propter quod non unum tantum, sed multa nomina.
 
 
-[0991A] {#pl.90.0991a}
+[991A] {#pl.90.991a}
 De natura contrariorum est se mutuo expellere (I Metaph.) . Intelligitur quod contraria non possunt esse in eodem subjecto inhaesive et formaliter, sed bene apprehensive et contentive, quia ab eodem continentur.
 De quanto aliquis est majoris passibilitatis, de tanto est minoris posse. Intelligitur de posse activo; stat tamen cum hoc, quod sint invicem potentiae passivae, ut est materia prima, sicut patet I Phys.
 Diaphnum est invisibile (II de Anima) . Intelligitur quod vix et difficulter est visibile. Et ratio est, quia non videtur per speciem propriam, sed per speciem extrinsecam, vel per colorem.
@@ -622,7 +621,7 @@ Denarius est mensura omnium rerum, quia est fidejussor in qualibet re qua indige
 Deterius semper est gratia melioris (VII Polit.) .
 
 
-[0991B] {#pl.90.0991b}
+[991B] {#pl.90.991b}
 Duplex est jus, scilicet legale et naturale. Naturale est quod habet eamdem potentiam apud omnes homines; legale vero est quod est statutum ex lege (V Ethic.) .
 Difficile est resistere consuetudini, quia assimilatur naturae: facilius est transmutare consuetudine (VII Ethic.) .
 Delectationes bestiae pravae sunt ex natura, sed pravorum hominum est consuetudo (Ibid.) .
@@ -633,7 +632,7 @@ Duplex est appetitus hominis, scilicet intellectivus, et ille dicitur voluntatis
 Doctrina naturaliter procedit ab homine secundum operationem quam habet doctrina ad discipulum (In libro I Poet. Arist.) .
 
 
-[0991C] {#pl.90.0991c}
+[991C] {#pl.90.991c}
 Differentia sumitur a forma (Per Porphyr. ).
 Dimidium est prius toto secundum potestatem, totum autem est prius dimidio secundum actum (VI Metaph., tex. com. 16) .
 Discipulus debet esse docilis, attentus et benevolus. Docilis cum ingenio, attentus in exercitio, benevolus animo ad audiendum (In Boetio, de Disciplina scholarium ).
@@ -643,7 +642,7 @@ Disciplina bonos mores facit, et ergo illud sapiat unusquisque quod dedit (Senec
 Divitiis utendum, sed non est eis abutendum (Seneca de Moribus ).
 
 
-[0991D] {#pl.90.0991d}
+[991D] {#pl.90.991d}
 De dubiis non definies, sed suspensam teneas sententiam (Seneca de formali Vita ).
 Deum amabis, sed illum in hoc imitaberis ut omnibus prodesse et nulli nocere possis (Ibid.) .
 Deus malum facere non potest, sed nihil quod Deus facere non potest: ergo malum nihil est verum positive (Boetius, III de Consolatione) .
@@ -654,39 +653,39 @@ E
 Eadem sunt principia omnium praedicamentorum (XII Metaph. tex. 19) . Intelligitur quod sunt eadem proportine: in omni enim praedicamento est aliquid simile materiae, et aliquid simile formae, et aliquid simile privationi. Similiter etiam veritatem habet de principiis remotis, fallit de proximis (Averr. com. 22, Ibid.) .
 
 
-[0992A] {#pl.90.0992a}
+[992A] {#pl.90.992a}
 Eadem sunt principia essendi et cognoscendi (II Metaph.) . Respondetur quod Philosophus vult, quod principia sunt eadem in eadem demonstratione propter quid generis: quid sicut habet esse in demonstratione per suam rationem propter quid, sic etiam habet cognosci, ut patet ex quid nominis demonstrationis propter quid Vel intelligitur de principiis intrinsecis et essentialibus.
 Ex duobus entibus in actu non fit unum tertium (VII Metaph.) . Scilicet unum per se, sed unum per accidens: ex materia vero et forma per se fit unum, quia alterum est in actu, alterum in potentia.
 Entia nolunt male disponi (II Metaph.) . Ex illa auctoritate sequeretur quod omnia entia naturalia totius mundi seu universi essent bene et optime disposita, et sic nulla essent monstra: dicendum quod licet monstrum secundum se non sit bene dispositum, tamen in ordine ad decorem universi est dispositum bene, et ex tali relucet decor universi.
 
 
-[0992B] {#pl.90.0992b}
+[992B] {#pl.90.992b}
 Ens et unum convertuntur (IV Metaph.) . Sunt enim transcendentia, quorum illud se habet sicut subjectum, hoc ut propria passio.
 Effectus gerit similitudinem suae causae (Per auctorem de Causis ). Intelligitur de causis particularibus, sed non de universalibus, id est, de Deo et intelligentiis, de quibus non oportet.
 Entia metaphysicalia sunt abstracta a sensibus (II Phys. et IV Metaph.) . Ibi dicitur quod Aristot. non vult, quod sunt realiter distincta, sed quoad modum considerandi: sic quod metaphysicus considerat de illis quae non habent respectum ad modum, vel quoad materiam, vel quoad qualitates sensibiles. Et per hoc consideratio metaphysici differt a consideratione physici. Et hoc propterea quia licet illa transcendentia: Ens, unum, bonum, verum, et alia id genus reperiantur in materialibus et sensibilibus, reperiuntur tamen in immaterialibus et in insensibilibus. Et ideo dicuntur abstracta per indifferentiam, et bene possunt considerari sine materia, et sine subjecto sensibili. De intelligentis autem quae item pertinent ad considerationem metaphysicam, clarum est quod secundum rem et rationem abstractae sunt a materia et sensibus.
 
 
-[0992C] {#pl.90.0992c}
+[992C] {#pl.90.992c}
 Ex ente et ente non fit ens per se, nisi secundum accidens (II Phys.) . Hoc est, ex duobus entibus in actu non fit unum ens per se.
 Essentiae praedicamentorum sunt impermixtae (Per Themistium, II de Anima) . Intelligitur quod terminus unus praedicamenti non praedicatur essentialiter de termino alterius praedicamenti.
 Efficiens et materia coincidunt (II Phys.) . Intelligitur de materiali causa ex qua: sed non prohibet quod materia in qua, ut subjectum scientiae, scilicet intellectus sit causa efficiens.
 Ex nihilo nihil fit (I Phys.) . Intelligitur per naturalem actionem. Omnis enim naturalis actio praesupponit subjectum. Vel aliter, ex nihilo nihil fit, scilicet ab agente naturali, sed bene ab agente supernaturali, scilicet Deo: is enim hoc universum ex nihilo creavit, hodieque singulas animas rationales ex nihilo creat.
 
 
-[0992D] {#pl.90.0992d}
+[992D] {#pl.90.992d}
 Entia non mota non sunt physicae considerationis (II Top.) . Intelligitur sic, Entia quae non considerantur sub ratione motus, vel tanquam causae effectus, vel tanquam principia ad principiata, ista non sunt physicae considerationis, modo anima reducitur ad ens mobile tanquam ad causam efficientem.
 Entis passio est bonitas (IV Metaph.) . Intelligitur de ente extra animam, et de ente in actu, quia tali primo competit, nam, VI Metaph. text. com., ult. bonum et malum etiam in rebus, et verum et falsum sunt in anima.
 Ex non quanto fit non quantum (II Coeli) . Verum est, quod ex non quanto non fit quantum continuum, licet bene discretum: et licet tres conclusiones grammaticae scientiae, non sunt quantitas continua, quia simplices qualitates in anima, sunt tamen quantitas discreta, quia numerus.
 
 
-[0993A] {#pl.90.0993a}
+[993A] {#pl.90.993a}
 Ex uno nihil sequitur (II Prior.) . Intelligitur quod ex una propositione nihil sequitur syllogistice, sed ex una bene sequitur enthymematice.
 Ejusdem effectus non sunt diversae causae (Per Auctorem de Causis ). Intelligitur sic quod ejusdem effectus non sunt diversae causae subordinatae: ergo etiam non sequitur, Intellectus infert, ergo non praemissae, quia praemissae et intellectus sunt causae subordinatae tanquam ad efficiens et ad instrumentum.
 Ens nec est univocum, nec aequivocum (IV Metaph.) . Intelligitur quod ens aequivocum a casu, sed bene a consilio seu per analogiam, quia per prius de substantia, et per posterius de accidente.
 Entis diversae sunt species (I Phys.) . Intelligitur capiendo species pro terminis minus communibus, non autem ens pro habitibus proprie dictis. Ens enim non est genus, sed analogum respectu suorum inferiorum.
 
 
-[0993B] {#pl.90.0993b}
+[993B] {#pl.90.993b}
 Aequale est de esse quantitatis (I Coeli, et in Praed.) . Intelligitur de quantitate finita, non autem infinita.
 Ex vero nihil nisi verum (II Prior.) . Intelligitur quod in consequentia bona, et formali, ex antecedente vero nihil sequitur nisi verum.
 Aeterno nihil est prius (Octavo Phys. ). Hoc est verum secundum tempus, cum hoc tamen stat, quod aliquid sit prius secundum naturam.
@@ -695,20 +694,20 @@ Aeterna non sunt in tempore (Quarto Phys ). Intelligitur commensurative, adaequa
 Ea quae scimus sunt minima, respectu eorum quae ignoramus (Per Themistium ). Verum est quod ea quae scimus determinate et in speciali, et non in universali, seu confuso modo, quia in universali scimus omne ens per istam propositionem: Omne ens vel est, vel non est.
 
 
-[0993C] {#pl.90.0993c}
+[993C] {#pl.90.993c}
 Excellens sensibile corrumpit sensum (II de Anima) . Et si sic, tunc unum illorum non est alterum, quorum unum contingit pati corruptive, et aliud non. Sed sensum contingit pati corruptive ex auctoritate, intellectum vero non; ergo sensus et intellectus sunt idem. Ibi dicitur quod sic intelligitur quod excellens sensibile corrumpit sensum, quoad dispositionem, non autem quoad essentiam, et sic sensus materiam, sed non materiam sensus corrumpit propter apellationem.
 Embryo primo vivit vita vegetativa, et postea sensitiva. Intelligitur quod prius apparent in embryone operationes potentiae vegetativae, quam potentiae sensitivae.
 Eligibilius est bonum circumstantionatum, quam necessariorum, et sine circumstantia (Philosophus, in Eth. ). Intelligitur de bono naturae naturatae, et non de bono naturae naturantis, quia primum est bonum simpliciter, et summum bonum est maxime eligendum.
 
 
-[0993D] {#pl.90.0993d}
+[993D] {#pl.90.993d}
 Esuries est calidi et sicci, et sitis est frigidi et humidi (II de Anima) . Intelligitur sic: Esuries est appetitus calidi et sicci nutritivi ad confortandum calorem naturalem, sed sitis est appetitus frigidi et humidi, et hoc ad restaurandum humidum radicale, in quo cogit calor naturalis.
 Echo differt specie a sono primario (Per Commentatorem, II de Anima) . Intelligitur quod echo et sonus differunt specie secundum rationem specivocam, cum hoc tamen stat, quod sit unum et idem sonus in re. Vel dicitur quod differunt secundum apparentiam auditus.
 Ex non homine fit homo (Phys. I) . Intelligitur quod ex non non debet dicere circumstantiam causae materialis, sed circumstantiam temporis, id est, post non hominem fit homo.
 Ejusdem rei non debent plura esse principia (I Coeli et I Phys.) . Intelligitur in eodem genere causandi, non autem in diversis, quia prima causa est causa omnium in genere causae efficientis seu conservantis, et etiam forma, vel anima est causa in genere causae formalis.
 
 
-[0994A] {#pl.90.0994a}
+[994A] {#pl.90.994a}
 Ens est prius Deo (Philosophus, in Praedicamentis ). Intelligitur quod ens est prius quoad sequelam, non autem quoad naturam essendi.
 Effectus non est causa (V Metaph.) . Intelligitur cum reduplicatione, quod effectus, ut sic, non est causa.
 Ejusdem non sunt plures actus (Commentator de Substantia orbis ). Verum est inter se specivoci, et essentialiter distincti.
@@ -716,13 +715,13 @@ Aeternae sunt species rerum. Intelligitur formaliter vel virtualiter, secundum s
 Ea quae volumus agere ad amicos, sunt eligibiliora quam ad quoscunque alios (III Top.) . Intelligitur de vera amicitia, id est, de illa quae fit propter bonum honestum, et sic illa amicitia amasiae non est vera amicitia, eo quod non fit propter bonum honestum.
 
 
-[0994B] {#pl.90.0994b}
+[994B] {#pl.90.994b}
 Ex aequalitate scitorum arguitur aequalitas scientiarum (Per communem animi conceptionem ). Respondetur quod hoc simpliciter non est verum, sed intelligitur ex praecisa aequalitate scitorum et modorum sciendi, aeque perfecte arguitur aequalitas scientiarum et ergo illa consequentia non valet: Intellectus humanus scit tot sicut Deus, ergo est sciens sicut Deus.
 Ens extra animam dividitur in decem praedicamenta (V Metaph.) . Ubi videtur velle, quod nullum ens in anima sit in praedicamento, et per consequens videtur quod grammatica, logica, rhetorica, non sunt in praedicamento. Dicitur quod in praedicamento nullum ens est, quod non existat, nisi in anima objective et imaginarie, cum hoc tamen stat, quod ens in anima existens inhaesive, ut scientia, sit in praedicamento.
 Ens et verum convertuntur, similiter falsum, et non ens (VI Metaph.) . Dicitur quod verum est, prout sunt passiones entis sed non tenet veritatem, prout sunt passiones propositionis.
 
 
-[0994C] {#pl.90.0994c}
+[994C] {#pl.90.994c}
 Ejus qui eruditur interest in unoquoque genere, eatenus certitudinem exigere, quatenus ejus natura rei recipit simile (Ethic. capite II) . Videtur quippe a mathematico persuasionem recipere, et ab oratore demonstrationem requirere; ita etiam, inquit Boeth., in I de Trinitate. Disciplinati hominis est unoquoque genere certitudinem quaerere, secundum quod natura subjecta postulat.
 Eadem numero sunt, quorum materia est una (V Metaph.) .
 Exemplorum non requiritur verificatio sed manifestatio (Commentator, II de Anima) .
@@ -732,85 +731,85 @@ Ex eo quod res est, vel non est, oratio vera vel falsa dicitur (Per Philosophum,
 F
 
 
-[0994D] {#pl.90.0994d}
+[994D] {#pl.90.994d}
 Finis est optimum et melius sic, non simpliciter, sed ad unius cujusque substantiam (II Phys., text. 74) . Nota finis dicitur optimum et melius, non simpliciter, id est, respectu omnium rerum, sed sciendum, quod respectu eorum quae ad finem sunt.
 Frustra dicitur, cum non fiat, quod propter aliud est, illius gratia (II Phys., tex. 62) . Sensus est frustra dicitur, quod non consequitur finem propter quem est factum, ut. si quis deambulet gratia ventris purgandi, si non purget, frustra dicetur deambulatio, dummodo tamen illud quod fit sit aptum ad talem finem consequendum, alias non dicitur frustra; si enim quis lavet manus ut sol eclipsetur, si postea non eclipsatur, non ob id lotio dicetur frustra, quia nihil faciebat ad illum finem.
 Flamma est magis ignis quam carbo (Per Philosophum in Topicis ). Intelligitur quod flamma plus lucet quam carbo, non autem quoad essentiam est perfectior, seu magis ignis, sed quoad lucem est perfectior.
 
 
-[0995A] {#pl.90.0995a}
+[995A] {#pl.90.995a}
 Finis est principium in intentione, et ultimum in exsecutione (I Phys.) . Intelligitur de agentibus a proposito et cum deliberatione, non autem in agentibus mere naturaliter, seu in actione naturae. In his enim non est illa apprehensio finis.
 Formae est agere, materiae vero pati (I de Generatione) . Verum est principaliter, interim tamen actio formae quatenus materialis, subjective, atque denominative, etiam in toto est composito.
 Fama, quam omnes homines famant vel exclamant, non prorsus solet esse vana et falsa (VII Ethic.) . Et de somno et vigilia, quod ab omnibus vel pluribus dicitur, fidem habet quod ita sit. Dicitur: illud quod plures famant, praestat fidem, unde ait commentator, ibidem, quod aliquod dictum famosum, secundum se totum esse falsum est impossibile. Et intelligitur de sapientibus, omnimode fide dignis. Si plures sapientes dicerent et famularent, illud praestaret fidem. Nam, ut ait Arist. in Elencho, non oportet attendere quid quisque dicat, sed quid sapientes, etc.
 
 
-[0995B] {#pl.90.0995b}
+[995B] {#pl.90.995b}
 Formae non est forma (VII Metaphys., et per auctorem Sex principiorum) . Intelligitur quod formae non est forma essentialiter et compositive, sic quod una forma non componit aliam essentialiter, sed bene accidentaliter, sicut scientiae sunt formae ipsius animae.
 Forma est simplex et indivisibilis (II Phys., text. com. 31, et per auctorem Sex principiorum) . Intelligitur quod forma est simplex, id est, non componitur ex partibus diversarum rationum divisibilium, et intelligitur, quod non est in partes diversarum rationum divisibilis. Quidditas enim cujusque rei consistit in indivisibili, quantumvis res illa secundum esse physicum sit extensa, et divisibilis.
 Finis est melior iis quae sunt ad finem. Verum est hoc axioma de fine cujus, non autem est universaliter verum de fine cui; et ita locum tantum habet de fine principali, non secundario.
 
 
-[0995C] {#pl.90.0995c}
+[995C] {#pl.90.995c}
 Felicitas humana est quid optimum, delectabilissimum, eligibilissimum (I Eth.) . Intelligitur quod felicitas humana inter operationes humanas est quid optimum.
 Falsum dicitur non ens (V et VI Metaph.) . Scilicet, ut sic. Vel aliter etiam intelligitur capiendo non ens improprie, scilicet, pro non vero.
 Frustra est illa potentia, quae non reducitur ad actum (I Coeli, text. 32, et III de Anima, text. 45) . Verum est de potentia, qua secundum speciem non reducitur ad actum, non autem dicitur esse frustra, etiamsi non in quolibet individuo non reducatur ad actum. Pleniorem explicationem hujus axiom. vide etiam infra.
 Finis movet causam efficientem (II Phys.) . Eo scilicet modo, quo apta est hujusmodi causa efficiens moveri. Unde cum Deus prorsus sit immutabilis, et efficiat quidem omnia, sed propter se tanquam finem, non nisi plane metaphorice et abusive dicitur moveri a fine.
 
 
-[0995D] {#pl.90.0995d}
+[995D] {#pl.90.995d}
 Forma est prior materia (VII Metaphys.) . Et si sic, tunc sequeretur quod forma esset ingenerabilis et incorruptibilis, quod est falsum, et contra Philosophum ( Primo Physicorum ), eo quod forma est generata. Dicitur quod Philosophus vult quod forma est prior materia, hoc est, prior prioritate dignitatis et perfectionis, non autem prioritate naturae et generationis.
 Forma est, quae dat esse (II Phys.) . Intelligitur quod forma substantialis, quae est intrinseca et essentialis rei naturalis, illa dat esse formale rei, id est, media. Dicitur forma substantialis propter formam accidentalem: dicitur rei naturalis, propter rem inde pendentem, quae est Deus. Dicitur causa intrinseca, propter extrinsecas, ut sunt corpora supercoelestia. Dicitur essentialis propter qualitates primas, quae sunt causae qualitatis accidentales, sicut sunt caliditas et frigiditas, humiditas, siccitas. Dicitur, quae dat esse rei, scilicet, formale propter materiam, quae est de esse entitativo. Ex sua enim natura materia non habet actum formalem, sed tantum entitativum, propter quem scilicet, et actu ens. Attamen informe et indeterminatum, et prorsus potentiale.
 
 
-[0996A] {#pl.90.0996a}
+[996A] {#pl.90.996a}
 Frustra est potentia illa, quae non reducitur ad actum (I Coeli et Mund., text. 32) . Et ratio ejus est, quia, ut inquit ibidem, Deus et natura nihil frustra faciunt; et idem asseverat in III de Anima, text. 45. Respondetur, verum est de potentia, quae secundum speciem non reducitur ad actum, non autem dicitur esse frustra, etiamsi non in quolibet individuo non reducatur ad actum. Non enim inconvenit aliquam potentiam secundum individuum frustrari, quia natura in agendo potest impediri, ut probat Arist. in lib. de Som. et Vigil. Secundum alios respondetur aliter, quod si vera propositio, quando illa potentia principaliter, ordinatur ad illum actum, ad quem dicitur esse in potentia. Si vero non respicit illum principaliter, non oportet, quod frustra talis potentia sit, si ad actum non deducatur, v. g., esto quod quantitas coeli esset in potentia ad actum divisionis; si nunquam reducatur ad actum, non est frustra, quia istud possibile quod est quantitas coeli, non ordinatur principaliter ad divisionem per suam potentiam, quae plura respicit, sed magis ad disponendum ipsum coelum ipsi intelligentiae, ad hoc quod possit recipere mediante ipsa qualitates suae naturae convenientes, et suis propriis operationibus, ad quas principaliter ordinatur, et jam licet non reducatur ad actum divisionis, propter hoc non dicitur frustra ejus potentia, et eodem modo est de potentia divisionis in minimis rerum naturalium. Nam I Physicae Auscul. datur minima caro, ut patet tex. com. 36; nam licet potentia divisionis in talibus non reducatur ad actum, quia non datur minus minimo, quod sit naturaliter dispositum, tamen illa potentia in quantitate non est frustra, quia ejus potentia, quae plura respicit, non principaliter ordinatur ad hoc, sed potius ad disponendum materiam ipsi formae, ad hoc quod subjectum, cujus est possit recipere dispositiones convenientes suae naturae pro suis propriis operationibus, ad quas principaliter ordinatur, et ista sunt quae communiter dici solent circa hoc. Plura vide apud Zimaram, fol. 88.
 
 
-[0996C] {#pl.90.0996c}
+[996C] {#pl.90.996c}
 Fortuna est causa per accidens eorum quae fiunt propter hoc, extra, semper et frequenter, habentibus propositum (II Phys., tex. 52) . Intelligitur quod fortuna est causa propter effectum fortuitum, qui effectus non est causa, et per consequens non est fortuna. Dicitur per accidens causa, id est, indeterminata, ad denotandum quod fortuitus effectus non procedit ex causis determinatis. Et ideo dicit Philosophus quod fortuna est causa indeterminata et immanifesta. Dicitur eorum quae fiunt, etc., id est, respectu effectuum non intentorum, et dicitur hoc idem propter effectus intentos, qui non sunt fortuna. Et sunt duplices effectus, qui veniunt praeter intentionem. Quidam primo sunt otiosi, et sunt illi, qui non sunt alicujus bonitatis vel malitiae, ut frictio barbae et hujusmodi. Alii sunt praeter intentionem, per oppositum videlicet non otiosi, et in talibus debet fieri fortuna. Tunc dicitur etiam semper et frequenter, id est, quod fortuna habet fieri in effectibus contingentibus, ut raro. Et dicit Albertus Magnus, si aliquem euntem ad forum contingeret semper invenire aurum, hoc non diceretur fortuna, nec fieri a fortuna. Et nota quod aliquid dicitur fieri extra semper et frequenter dupliciter. Uno modo ex raritate temporis, ut eclipsis solis. Alio modo ex causis, quia raro eveniunt ex determinatis causis, et de illo intelligitur auctoritas; et sic patet, quod eclipsis solis non dicitur fortuna, quia non fit ex raritate causae, sed ex raritate temporis. Dicitur in agentibus a proposito, ad denotandum quod fortuna solum habet fieri in agentibus ex deliberatione: propter hoc casus non est fortuna, quia fit in non habentibus propositum. Et ex illo patet quod infantes et animalia bruta non habent aliquam fortunam, sed casum.
 
 
-[0997A] {#pl.90.0997a}
+[997A] {#pl.90.997a}
 Finitum est, cui potest fieri additio. Propositio non est universaliter vera, non enim omni finito additio fieri potest. Nam circulus figura finita est, non tamen sibi additio fieri potest (I Coeli, com. 12, et II Coeli, tex. com. 23) . Quod autem circulus figura sit finita, manifestum est, quia est uno contenta termino. Deinde entia finita in vigore uti loquuntur, non possunt recipere additionem secundum rem in propria natura, quia unumquodque ens emanat a principio secundum quod est aptum natum emanare, et non aliter. Et ideo talia sunt perfecta in genere, sed non sunt perfecta simpliciter, quia perfectio simpliciter non competit, nisi Deo glorioso, sicut dicit Comment. V Metaph., in cap. de perfecto. Tale autem est ens infinitum in vigore.
 Finis est causa causarum (II Phys. 31) . Nota hic finem sumi proprie pro fine principali, quia ille est, qui movet ipsum agens. Intelligitur vero propositio respectu formae et ipsius esse, fallit autem respectu privationis. Ad esse igitur positivum praecipua causa est ratio finis, quia illa necessitas agens, et agens formam, et forma materiam. Unde respectu corruptionis non est aliquis finis in se, sed ut inde aliquid generetur, et tamen illa corruptio non fit sine corrumpente.
 
 
-[0997B] {#pl.90.0997b}
+[997B] {#pl.90.997b}
 Forma est quodammodo privatio (II Phys.) . Intelligitur quod duplex est forma, scilicet, positiva, et privativa, modo privatio bene potest esse forma privativa, sed nunquam compositiva, sive positiva.
 Forma non est separabilis a materia (XII Metaph.) . Intelligitur de forma materiali, cujusmodi cum non sit anima rationalis (non enim educitur de potentia materiae), sed a Deo creatur ex nihilo incorporea et indivisibilis, bene potest separari a materia.
 Formae substantiales elementorum suscipiunt magis et minus (Per Commentatorem, I Coeli) . Intelligitur de formis accidentalibus: vel dicitur quod Commentator est locutus secundum propriam sententiam, quod formae substantiales elementorum sint quasi mediae inter formas accidentales et formas substantiales alias, convenientes quidem cum his, quatenus dant esse, cum illis autem quatenus possunt, ut illae, intendi et remitti.
 
 
-[0997C] {#pl.90.0997c}
+[997C] {#pl.90.997c}
 Figura est quae termino vel terminis clauditur (I Metaph. et I Euclidis) . Intelligitur per se ad excludendum substantiam, quae termino vel terminis clauditur per accidens, scilicet mediante magnitudine, ut patet I Meteor.
 Finiti ad infinitum nulla est proportio (I Coeli, tex. 52) . Intelligitur determinate, sed bene indeterminate. Vel aliter intelligitur de proportione commensurationis, non autem de proportione ordinis. V. g., si aqua maris infinita esset, utique a finita spongia exhauriri non posset, attamen ejusmodi spongia in eam immergi, eique uniri posset: sic quoque juxta fidem catholicam in Christo veniuntur duae naturae, una infinita, videlicet divinitas, et altera finita, scilicet humanitas, non propter commensurationem unius naturae cum altera, sed propter convenientiam seu ordinem quemdam unius naturae ad alteram. Ordinatur enim natura humana ad divinam, tanquam ad suam causam et complementum, et tanquam imago ad suum exemplar, etc. Nil igitur mirum, si hujusmodi duae naturae uniantur, etiamsi una infinita, altera finita, etc.
 
 
-[0997D] {#pl.90.0997d}
+[997D] {#pl.90.997d}
 Finitum et infinitum soli quantitati conveniunt (III Physic.) . Ut igitur quantitas dicitur dupliciter, tum de quantitate molis, tum de quantitate perfectionis, ita finitum et infinitum contingit dici hoc vel illo modo.
 Forma est tota quidditas hominis (VII Metaph.) . Intelligitur quod forma est perfecta quidditas hominis, et quidditas formalis perfectior est quam quidditas materialis.
 Forma est magis substantia quam materia (I Phys.) . Intelligitur prout ly magis dicit perfectionem.
 
 
-[0998A] {#pl.90.0998a}
+[998A] {#pl.90.998a}
 Fit autem quodlibet a quolibet (Ibid.) . Ibi dicitur quod Philosophus non loquitur assertive, sed tanquam receptum ab antiquis, quia Anaxagoras dixit quod formae latitarent in materia: vel dicitur quod Philosophus vult jam, quod quodlibet ens naturale, quod fit vel aptum natum est fieri, fit a quolibet alio, id est a materia, quia eadem est materia in omnibus generabilibus et corruptibilibus.
 Frigiditas non ingreditur opus naturae (IV Met.; Aver., VII Metaph., com. 3) . Limitatur propositio per Averroem eodem in loco, quod videlicet frigiditas per se non operatur ad formam, tamen per accidens in quantum contemperat calorem, qui est eam per se dans formam, potest, et de facto concurrit frigiditas in operationibus naturae illo modo, quia contemperando calorem, reddit ipsum proportionatum actionibus naturae, unde sic per accidens et secundaria intentione cooperatur.
 Forma est quoddam divinum, optimum et appetibile (I Phys.) . Intelligitur sic quod forma est principium intrinsecum et essentiale existens, et quoddam divinum secundum assimulationem, quia assimulatur primo enti, et capiendo ly divinum non essentialiter, quia ut sic, solus Deus est divinus.
 
 
-[0998B] {#pl.90.0998b}
+[998B] {#pl.90.998b}
 Phantasia est virtus activa (II de Anima) . Id est, virtus reservativa plurium phantasmatum, potens se referre super illa quotiescunque vult.
 Forma simplex nullius est subjectum (secundum Boet. ). Intelligitur de forma simplici simpliciter prima, sicut est Deus, qui nullius est subjectum.
 Fortuna est occulta et immanifesta hominibus (II Phys., text. 53) . Cujus ratio est, quia cum effectus fortuitus non habeat causam per se, nisi per accidens, potest multas habere causas, quia variis effectibus per se potest conjungi, ut occurrere rectori in via potest esse, aut quia deambulatum ieras, aut negotiatum, aut emptum, aut aliis ex causis. Cum igitur non habeat determinatam causam is effectus, a qua per se procedat, merito dicetur occultus.
 
 
-[0998C] {#pl.90.0998c}
+[998C] {#pl.90.998c}
 A fortuna possumus dicere, quod nihil fit, et quod aliquid fit, utrumque enim vere et cum ratione dicitur (Ibid.) . Nihil enim fit per se a fortuna, fit autem per accidens, hoc autem est secundum quid fieri.
 Fortuna quodammodo est causa, et non est causa (II Phys. text. 54) . Intelligitur sic: Fortuna non est quidem causa simpliciter, sed est causa secundum accidens, et dicit Arist. ibid. has causas per accidens esse infinitas, id est, numero indeterminatas, et exemplo pulchre ostendit ibidem.
 Forma corporeitatis nunquam separatur a materia (Per Commentatorem, I Phys.) . Respondetur, quod ibi non loquitur Averroes de forma corporeitatis, quam posuit Avicenn. quem ipse hoc nomine pluribus in locis coarguit, sed loquitur de dimensionibus illis interminatis et perpetuis in materia. Unde secundum ipsum materia prima haudquaquam est ens in actu formali substantiali.
 
 
-[0998D] {#pl.90.0998d}
+[998D] {#pl.90.998d}
 Facilius est aliquid facere quam recte facere (VI Top., cap. 1) .
 
 ### G
@@ -819,25 +818,25 @@ Generare sibi simile est naturalissimum operum in viventibus (II de Anima, text.
 Gravissimum omnium, quod est in medio (I Meteor.) . Terra enim est grave simpliciter, quia residet sub omni corpore, ut patet (IV Coeli et mundi, text. com. 16) . Intelligitur propositio inter corpora simplicia, sed fallit comparando eam ad corpora mista, quia datur aliquod mistum, gravius ipsa terra, ut plumbum. Haec Averr. in III Coeli, com. 9.
 
 
-[0999A] {#pl.90.0999a}
+[999A] {#pl.90.999a}
 Generationis non est generatio (II de Generatione) . Forma enim et compositum generantur per generationem, non ipsa generatio.
 Gaudeant universalia, quae si sunt, monstra sunt (Ibid.) . Respondetur quod Porphyrius loquitur ironice et subsannative contra Platonem, qui ponit universaliter realia, distincta a singularibus, ut equum communem, et hominem communem, a quibus singularia haberent esse.
 Generatio et corruptio sunt motus contrarii (V Phys.) . Large loquendo de motu, ut nihil aliud significet quam mutationem quamdam physicam, sive instantanea sit, sive successiva. Vel accipiendo generationem et corruptionem pro aggregato, videlicet ex generatione et praevia alteratione, vel pro corruptione et praevia alteratione. Sic enim sumendo pro aggregato, bene possunt dici motas contrarii generatio et corruptio, propter qualitates scilicet illas contrarias per quas unum et idem subjectum alteratur ad generationem unius formae substantialis, et ad corruptionem alterius formae substantialis.
 
 
-[0999B] {#pl.90.0999b}
+[999B] {#pl.90.999b}
 Genus est materia speciei (Porphyr. ). Intelligitur similitudinarie, non autem proprie; quia sicut materia prima est indifferens inferre quamcunque formam, sic etiam ipsum genus est indifferens ad quamcunque speciem.
 Generans non congregat inter diversa (Per Comment., XII Metaph.) . Dicendum est, quod verum est, quorum quodlibet ens est ens in actu, bene enim congregat materiam et formam, quorum unum est in potentia, alterum in actu.
 Generans et generatum debent esse ejusdem speciei (VII Metaph.) . Intelligitur de generatione univoca et particulari, non autem de generatione universali et aequivoca.
 Generare est generans (I Phys.) . Respondetur quod generare capitur dupliciter. Uno modo concretive, et sic generatio est generans; alio modo abstractive, et sic non est verum.
 
 
-[0999C] {#pl.90.0999c}
+[999C] {#pl.90.999c}
 Generatio unius est corruptio alterius (I de Generatione) . Intelligitur quod ad generationem unius sequitur corruptio alterius, quia quando generatur cadaver, corrumpitur ipsum animal: et sic habet veritatem de generatione elementorum. Et debet addi ad minus, quia quandoque ad generationem unius sequitur generatio multorum, ut patet in divisione anguillae, et talis generatio multorum potest fieri artificialiter: et ergo debet dici quod auctoritas principaliter debet intelligi de generatione naturali, et non artificiali. Vide Toletum, I Phys. q. 3.
 Grave movetur in medio, ratione medii, sicut homo in navi (Per Commentatorem, I Coeli) . Ibi dicitur quod Philosophus vult recte, sicut homo movetur in navi non per se, sed ad motum navis: sic etiam grave simplex existens, in medio non movetur, nisi medium moveatur cum eo.
 
 
-[0999D] {#pl.90.0999d}
+[999D] {#pl.90.999d}
 Grave existens sursum movetur, deorsum a gravante suam gravitatem, vel a remanente, prohibens etiam (Ibid.) . Respondetur quod tantum vult, quod si aliquid secundum naturam suam esset grave, et quiesceret violenter sursum, et tale debet incipere deorsum moveri, tunc necessarium est vel erit remanere prohibens, scilicet gravitatem sic, quod illud grave post quietem non possit inchoare suum motum, nisi per aliquod gravans gravitatem, et remanens prohibens, et sic illa auctoritas est vera.
 Generatio substantialis non habet ens in actu (I de Generat.) . Scilicet pro subjecto, quod enim dicitur alteratione mutari, est compositum totum. At quod generatione mutatur, et idem manet sub utroque termino mutationis, est materia prima. Nam compositum, quod antea erat, non manet, quod autem succedit, antea non erat: neutrum igitur compositum seu ens in actu mutatur: quod enim mutatur, debet idem sub utroque termino mutationis manere. Subjectum igitur generationis et corruptionis non est ens in actu, sed ens in potentia, videlicet materia prima.
 

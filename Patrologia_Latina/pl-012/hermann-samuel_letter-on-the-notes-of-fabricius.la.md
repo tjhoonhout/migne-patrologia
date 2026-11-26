@@ -1,17 +1,17 @@
 ---
-id: pl.012.8230
-sigla: pl.12.letter-on-the-notes-of-fabricius
+id: pl.012.8230.la
+work: pl.012.8230
 title: "Letter on the Notes of Fabricius"
-work: "Letter on the Notes of Fabricius"
 creator: "Hermann Samuel"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 12"
+authority-type: father
+edition: "PL 12"
 columns: "12"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/8230.xml)"
 status: current
-anchors: "sigla.reference — {#pl.12.colN}"
+anchors: "migne-column — {#pl.12.colN}"
 ---
 
 # Letter on the Notes of Fabricius
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.12.colN}"
 **Author**: Hermann Samuel  
 **Series**: PL 12  
 **Columns**: 12  
-
 [12] {#pl.12.12}
 Epistola de notis Fabricii
 EPISTOLA HERMANNI SAMUELIS NOTAS POSTHUMAS J. A. FABRICII AD PHILASTRIUM REIMARO TRANSMITTENTIS.
@@ -30,5 +29,5 @@ Litterae ab Eminentia Tua scriptae ad Fabricium, mihi genero post ejus obitum, q
 Dabam Hamburgi Id. Octob. 1736.
 
 
-[12] {#pl.12.12}
+[12] {#pl.12.12.2}
 Has Notas a se ad Eminentissimum Cardinalem Quirinum missas commemorat idem Hermannus Reimarus Commentario de Vita et Scriptis Joan. Alberti Fabricii, edito Hamburgi 1737, p. 167, qui etiam in altera Epistola ad eumdem Eminentissimum data IV kal. Februarii 1737 scribit virtutum ejusdem Eminentissimi venerationem apud se haud mediocriter auctam, postquam illas (sic eum Reimarus alloquitur) mirifice mihi praedicavit amicus meus Conradus Widovius, senator Hamburgensis, multum tecum in aedibus Longuerveianis Lutetiae versatus.

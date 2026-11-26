@@ -1,17 +1,17 @@
 ---
-id: pl.157.4795
-sigla: pl.157.historical-notice-on-lietbert-of-saint-ruf
+id: pl.157.4795.la
+work: pl.157.4795
 title: "Historical notice on Lietbert of Saint-Ruf"
-work: "Historical notice on Lietbert of Saint-Ruf"
 creator: "Johann Albert Fabricius"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 157"
+authority-type: father
+edition: "PL 157"
 columns: "157"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4795.xml)"
 status: current
-anchors: "sigla.reference — {#pl.157.colN}"
+anchors: "migne-column — {#pl.157.colN}"
 ---
 
 # Historical notice on Lietbert of Saint-Ruf
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.157.colN}"
 **Author**: Johann Albert Fabricius  
 **Series**: PL 157  
 **Columns**: 157  
-
 [157] {#pl.157.157}
 Notitia historica in Lietbertum
 NOTITIA HISTORICA IN LIETBERTUM.(FABRIC. Biblioth. med. et inf. lat., IV, 271).

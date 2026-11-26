@@ -1,17 +1,17 @@
 ---
-id: pl.220.4139
-sigla: pl.220.index-of-all-works-on-christian-and-religious-perfection
+id: pl.220.4139.la
+work: pl.220.4139
 title: "Index of All Works on Christian and Religious Perfection"
-work: "Index of All Works on Christian and Religious Perfection"
 creator: "The Editors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 220"
+authority-type: father
+edition: "PL 220"
 columns: "220"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4139.xml)"
 status: current
-anchors: "sigla.reference — {#pl.220.colN}"
+anchors: "migne-column — {#pl.220.colN}"
 ---
 
 # Index of All Works on Christian and Religious Perfection
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.220.colN}"
 **Author**: The Editors  
 **Series**: PL 220  
 **Columns**: 220  
-
 [220] {#pl.220.220}
 Index omnium operum de Christiana et religiosa perfectione
 CXLII. INDEX ALPHABETICUS OMNIUM DE CHRISTIANA ET RELIGIOSA PERFECTIONE OPERUM VEL ETIAM OPUSCULORUM DE QUIBUS IN DUABUS ASCETICIS PATRUM LATINORUM BIBLIOTHECIS PRAECEDENTIBUS AGITUR.

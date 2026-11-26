@@ -1,17 +1,17 @@
 ---
-id: pl.114.7839
-sigla: pl.114.two-books-of-maccabees
+id: pl.114.7839.la
+work: pl.114.7839
 title: "Two Books of Maccabees"
-work: "Two Books of Maccabees"
 creator: "Rabanus Maurus"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 114"
+authority-type: father
+edition: "PL 114"
 columns: "114"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7839.xml)"
 status: current
-anchors: "sigla.reference — {#pl.114.colN}"
+anchors: "migne-column — {#pl.114.colN}"
 ---
 
 # Two Books of Maccabees
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.114.colN}"
 **Author**: Rabanus Maurus  
 **Series**: PL 114  
 **Columns**: 114  
-
 [114] {#pl.114.114}
 Machabaeorum libri duo
 MACHABAEORUM LIBRI DUO.

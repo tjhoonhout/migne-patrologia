@@ -1,25 +1,24 @@
 ---
-id: pl.136.2937
-sigla: pl.136.admonition-on-the-synodal-letter-of-ratherius-of-verona
+id: pl.136.2937.la
+work: pl.136.2937
 title: "Admonition on the Synodal Letter of Ratherius of Verona"
-work: "Admonition on the Synodal Letter of Ratherius of Verona"
 creator: "Pietro Ballerini; Girolamo Ballerini"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 136"
-columns: "136–0553"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 136"
+columns: "136–553"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2937.xml)"
 status: current
-anchors: "sigla.reference — {#pl.136.colN}"
+anchors: "migne-column — {#pl.136.colN}"
 ---
 
 # Admonition on the Synodal Letter of Ratherius of Verona
 
 **Author**: Pietro Ballerini; Girolamo Ballerini  
 **Series**: PL 136  
-**Columns**: 136–0553  
-
+**Columns**: 136–553  
 [136] {#pl.136.136}
 Admonitio
 ADMONITIO IN SEQUENTEM SYNODICAM.
@@ -29,6 +28,6 @@ III. Duas autem formulas, quae in sententiis ac fere etiam in verbis plane conco
 IV. Velserus, qui solam Admonitionem, seu Sermonem synodalem ex Augustano codice cognovit, S. Udalricum episcopum Augustanum ejusdem auctorem conjecit, propterea quod pleraque, quae idem sanctus in capitulis clericorum solebat inquirere teste Gerardo in ejus Vita cap. 6, praeceptionibus ipsius Admonitionis seu Sermonis omnino respondent. Verum haec solum probant S. Udalricum ea Admonitione, seu verius Inquisitione usum fuisse: de iis enim Gerardus loquitur, quae ille visitando inquirebat. Alii Admonitionem, seu Sermonem synodalem a Leone IV conditum putant, cui quidem eum ascribit codex Vaticanus continens librum Censuum, ex quo editus est tom. IX Conciliorum Venet. edit. col. 1031 hoc titulo: Homilia Leonis papae IV de cura pastorali, ejusve officio ac munere, quam per episcopos omnibus sacerdotibus curam animarum gerentibus intimari voluit. Ad eumdem pontificem referri potest etiam inscriptio, quae eidem sermoni synodali praefigitur in alio ms. Vat. 1355 pag. 370. Sermo in synodo dicendus, quem S. Leo papa composuit. Cur vero ejusmodi Sermonem, seu Admonitionem, nulli Romano pontifici tribui posse credamus, colliges ex not. 29. Cum porro nonnulla disciplinae capita ibidem praescripta ex Gallicana Ecclesia originem ducant; eamdem Admonitionem in Galliis conditam arbitramur. Stephanus Baluzius in notis ad Reginonem, pag. 534 eam Leone IV antiquiorem, aevo S. Bonifacii archiepiscopi Moguntini exaratam putat, aut certe non multo post. Idem censendum de Inquisitione, quae ob earumdem sententiarum verborumque concordiam eumdem parentem agnoscit. In hoc enim tantum ea Inquisitio et Admonitio inter se differunt, quod quae verba decreti formam exhibent in Admonitione, interrogationis formam in Inquisitione recipiunt. callicanam certe hujus originem confirmare potest Hincmarus archiepiscopus Rhemensis, qui capitulare secundum inscribens: De his quae magistri, et decani per singulas Ecclesias inquirere, et episcopo renuntiare debent; hanc utique Inquisitionem prae oculis habuit: capitula enim, quae subjicit, eadem sunt, quae in laudata Inquisitione leguntur. Haec fusius praemonenda visa sunt, ut pateat ex quo fonte Ratherius septem memorata capitula in suam synodicam inseruit.
 
 
-[0553] {#pl.136.0553}
+[553] {#pl.136.553}
 V. Hic autem fons cum multo vetustior sit, illud potissimum animadvertendum est, ne quis omnia, quae in capitulis ex Admonitione transcriptis continentur, Ratheriano aevo, et Veronensi ejusdem aetatis populo aut clero attribuat. Qui enim integra ejusdem Admonitionis capitula iisdem verbis in suam synodicam transtulit, nil demere, nihil immutare voluit. Huic quaedam occurrent aliis regionibus ac vetustiori aetati congruentia, quae si quis decimo saeculo et Veronensibus hujus aevi aptanda crederet, nimium aberraret. Ita cum num. 11, in fine praecipitur sacri chrismatis custodia sub sera et sub sigillo propter quosdam infideles; haud credendi sunt aliqui infideles Veronae saeculo decimo exstitisse. Hac eadem de causa Baluzius in notis ad ea verba Inquisitionis libro primo Reginonis praefixae num. 18: Et nullus praesumat tradere communionem laico aut feminae ad deferendum infirmo, scite monuit pag. 536: « Vir clarissimus Henricus Valesius, cum non animadverteret 407-408 Admonitionem istam multo antiquiorem esse aevo Ratherii episcopi Veronensis, et Udalrici episcopi Augustani, ex hoc loco collegit, usum illum tradendi communionem laicis ac feminis ad deferendum infirmis, perseverasse in Ecclesia usque ad decimum saeculum: quam conjecturam amplexus postea est vir eruditus, qui nuper in lucem emisit historiam eucharistiae. Falsa argumentatio: nam si isto argumentandi genere uti liceret, pari ratione necessario colligeremus rem, quam omnes scimus esse falsissimam, nimirum eumdem usum mittendi eucharistiam infirmis per laicos ac feminas, etiam num perseverare in Ecclesia, cum in admonitione synodali, quae per universas Occidentis Ecclesias singulis annis legitur ab episcopis in suis synodis dioecesanis, scriptum habeatur in Pontificali Romano: Nullus praesumat, » etc., totidem verbis ut supra.
 VI. Cum porro Ratherii capitula ex Admonitione exscripta fuerint, hujus editiones e diversis codicibus productae, quae cum ejus celebritatem comprobant, tum vero nobis usui erunt, potissimum commemorandae sunt. Praeter illas, quibus ea Admonitio legitur in ordine Romano Hittorpii, in Pontificali, ac in Sacerdotali, eamdem ex ms. Augustano evulgavit Gretserus tom. VI Operum novissimae editionis pag. 232. Bis profertur in conciliis Labbei primum tom. IX Ven. edit. 1031, iterum tom. II, col. 1075. Eamdem impressit Hugo Mauthoud in observationibus ad Robertum Pullum pag. 403, item Baluzius triplici exemplo in appendice ad Reginonem pag. 602 et seqq. postea PP. Martene et Durandus tom. VII collect. Vet. scrip. pag. I, cum hac peculiari inscriptione: Commonitorium cujusdam episcopi ad presbyteros; ac tandem Dominicus Georgius tom. III appendicis liturgiae Romanae. Cum vero exemplaria antiqua, etsi fere conveniant, in nonnullis tamen levioribus discrepent; illud exemplar, quo Ratherius usus est magis accedit ad lectiones ejus Admonitionis, quae Homiliae Leonis papae IV titulo in Conciliis legitur tom. IX, col. 1031, ut patebit ex notis, ac praesertim ex not. 975. Cum quasdam lectiones ex Inquisitione allegabimus, editio Reginonis, quam Parisiis anno 1671 curavit Stephanus Baluzius, usui erit.

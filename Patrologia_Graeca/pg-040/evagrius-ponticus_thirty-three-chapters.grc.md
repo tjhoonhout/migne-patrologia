@@ -1,17 +1,17 @@
 ---
-id: pg.040.519
-sigla: pg.40.thirty-three-chapters
+id: pg.040.519.grc
+work: pg.040.519
 title: "Thirty-Three Chapters"
-work: "Thirty-Three Chapters"
 creator: "Evagrius Ponticus"
 language: grc
 original-language: yes
-authority-type: patristic
-volume: "PG 40"
+authority-type: father
+edition: "PG 40"
 columns: "1265–1267"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Graeca (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pg/519.xml)"
 status: current
-anchors: "sigla.reference — {#pg.40.colN}"
+anchors: "migne-column — {#pg.40.colN}"
 ---
 
 # Thirty-Three Chapters
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pg.40.colN}"
 **Author**: Evagrius Ponticus  
 **Series**: PG 40  
 **Columns**: 1265–1267  
-
 [1265] {#pg.40.1265}
 
 ### CAPITULA XXXIII.
@@ -51,7 +50,7 @@ anchors: "sigla.reference — {#pg.40.colN}"
 ΚΔ΄. Βδέλλα, ἔστι φύσις ἀκάθαρτος τὸ δίκαιον αἷμα ἐκ τῶν λογικῶν ψυχῶν ἐκμυζῶσα.
 ΚΕ΄. Ἅδης, ἔστιν ἄγνοια φύσεως λογικῆς κατὰ στέρησιν τοῦ Θεοῦ θεωρίας ἐπισυμβαίνουσα.
 ΚϚ΄. Γυνὴ, ἔστιν ἀφροσύνη λογικὰς ψυχὰς ἐπὶ ἀκαθαρσίαν προσκαλουμένη.
-ΚΖ΄. Γῆ, ἔστιν ἕξις χειρίστη ἐξ ἀσεβείας καὶ παρανομίας  συλλεγομένη.
+ΚΖ΄. Γῆ, ἔστιν ἕξις χειρίστη ἐξ ἀσεβείας καὶ παρανομίας συλλεγομένη.
 ΚΗ΄. Πῦρ, ἔστι κακία φύσεως λογικῆς φθαρτικὴ τῶν τοῦ Θεοῦ ἀρετῶν.
 ΚΘ΄. Ὕδωρ, ἔστι γνῶσις ψευδὴς σβεστικὴ γνώσεως ἀληθοῦς.
 Λ΄. Ὀφθαλμὸς καταγελῶν, ἔστι φύσις ἀκάθαρτος τῆς τοῦ Θεοῦ καταγελῶσα γνώσεως καὶ ἀτιμάζουσα τὴν ἐν τοῖς γεγονόσι σοφίαν.

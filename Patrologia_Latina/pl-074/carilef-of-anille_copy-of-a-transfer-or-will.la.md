@@ -1,17 +1,17 @@
 ---
-id: pl.074.3464
-sigla: pl.74.copy-of-a-transfer-or-will
+id: pl.074.3464.la
+work: pl.074.3464
 title: "Copy of a Transfer, or Will"
-work: "Copy of a Transfer, or Will"
 creator: "Carilef of Anille"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 74"
+authority-type: father
+edition: "PL 74"
 columns: "74"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3464.xml)"
 status: current
-anchors: "sigla.reference — {#pl.74.colN}"
+anchors: "migne-column — {#pl.74.colN}"
 ---
 
 # Copy of a Transfer, or Will
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.74.colN}"
 **Author**: Carilef of Anille  
 **Series**: PL 74  
 **Columns**: 74  
-
 [74] {#pl.74.74}
 Exemplar traditionis, vel testamenti
 SANCTI CARILEFI, SACERDOTIS ET MONACHI, EXEMPLAR TRADITIONIS, VEL TESTAMENTI.(Mabillon., Vet. Anal. )
@@ -30,5 +29,5 @@ Sequitur exemplar traditionis vel testamenti, quod fecit sanctus Karileffus, sua
 Dum fragilitas humani generis pertimescit, ultimum vitae temporis subitanea transpositione ventura, oportet ut non inveniat unumquemque hominem imparatum, ne sine aliquo boni operis respectum migret de saeculo. Igitur ego in Dei nomine Carileffus, indignus sacerdos atque monachus, pertractavi de Domini misericordia pro remedium animae meae et remissionem peccatorum meorum, ut aeternam mercedem in futurum apud Dominum consequi merear, ut aliqua cellula ac monasteriolum aedificare, adjuvante Domino, coeperam, ubicumque locum aptum invenirem. Dum haec cogitans et mente revolvens, ubi hoc facere poteram, quaerendo loca ire coeperam, Domino ducente, perveni in pago Cenomannico, in condita Lavarcininse, in loco quodam qui ab antiquis dicebatur Casa-Gayani, supra fluvium Anisolam, quod secundum nomen ipsius fluminis nuncupatur Anisola, ubi domnus Turibius, ejusdem parrochiae pontifex, dudum in rebus senioris et matris civitatis Ecclesiae, cui praesidebat, ecclesiam in honore sancti Petri principis apostolorum fecerat, quae tamen destructa propter imminentes necessitates fuerat; sed adhuc de ipsis maceriis aliqua pars ipsi erat. Ibique ego Carileffus quaerendo loca, ubi auxiliante Domino aliquam cellulam facere ad animas lucrandas atque salvandas remotiori loco potuissem, adveniens, inveni quamdam partem antiquarum maceriarum, ubi et quoddam tugurium faciens in circuitu ejus, prout melius potui, stirpare coepi. Haec autem agens, et in eo desudans, quadam die Childebertus rex, suam exercens venationem, usque ad nos pervenit; et haec videns, quamvis ei primo displicuisset, postea vero, instigante Domino, cum sua uxore et suis consiliariis cepit concilium ut mihi ad hoc perficiendum aliquod faceret ex rebus fisci sui adjutorium. Quod et fecit, atque concessit, ut quantum in una die circuire cum asello meo valerem, totum mihi dedit. In his autem laboriosius atque delectabilius postea laborare et stirpare, vineasque plantare coepi, ab aliis etiam nobilibus et francis personis ex rebus eorum ditatus sum. Dum hoc agens et ecclesiam facere coepi, quodam die domnus Innocens, ipsius parochiae pontifex, ad me veniens, me valde increpavit, quare hoc absque ejus consilio vel permissu facere auderem, sive in rebus in quibus antecessores sui olim ecclesiam sub eorum jure et dominatione fecerunt talia facerem. Qui et me mox recognoscens, erga illum me humiliavi, et quod antea infra me cogitabam illi patefeci idem, quod et me, et animolas quas ibi lucrare Domino cupiebam, sive res et omnia quae mihi ex qualibet parte datum vel traditum fuerat, sive futuris temporibus adquirere meruissem, ecclesiae civitatis senioris, et ipsi praedicto pontifici domno Innocenti tradere cupiebam, sub cujus mundiburde vel defensione tam ego, quam et ipsae res sive homines ibidem degentes, futuris temporibus esse meruissemus. Cujus manibus me cum aliquibus Monachis qui mecum erant libenter tradidi, et omnes res quas adquirere potui sive quas in futuro adquirere potuissem, perpetualiter per haec strumenta cartarum ad possidendum ei, vel suis successoribus, per licentiam et permissum, sive concessum, domni Childeberti, benefactoris mei regis, una cum suo misso nomine Wilirico comite legaliter tradidi atque confirmavi. A praedicto enim domno Innocente episcopo de rebus ecclesiae suae idem sanctae Mariae et sancti Gervasii et Protasii valde ditatus sum ad ipsum monasteriolum perficiendum, ipsiusque pontificiis adjutoriis fultus, cellulam ibi aedificare merui. Quam, ut dictum est, ipsi vel ecclesiae suae sedis perpetualiter ad possidendum, jubente et hortante praedicto domno Childeberto rege, contradidimus atque confirmavimus; eo videlicet modo, ut futuris temporibus monachi ibi semper regulariter viventes sub potestate pontificis permaneant; et hoc illis coram Deo committentes, ut ita fiat humiliter supplicamus, ea scilicet ratione atque praetexto, ut rem datam pontificis, simulque ecclesiasticorum omnium pontificalium, seu publicorum omnium potestate privandas, nullas functiones vel exactiones, neque exquisita et lauta convivia, neque gratiora, vel insidiosa munuscula, neque etiam caballorum partus, aut paravereda, vel angaria, aut quodcumque functionis titulum judiciaria potestate dici potest, de praescripta facultate penitus non requiratur, sed sub integra emunitate facultaticula, sicut a nobis hucusque possessa est, in jure oratorio sancti Petri et sancti Martini, et praedictorum sanctorum apostolorum, sub jure et potestate ac dominatione sanctae Mariae matris Domini nostri Jesu Christi, vel sanctorum Martyrum Gervasii et Protasii, et eorum rectoribus atque pontificibus debeat, Deo protegente et opitulante, eo nomine insistere. Licet in cessionibus poenam adnecti non sit necesse, sed nobis pro omni firmitate placuit inserendum. Si quis vero, quod futurum esse non credimus, si nos ipsi, quod absit, aut aliquis de heredibus aut proheredibus nostris, seu quaelibet persona calliditate commotus aut cupiditate praeventus, ullo umquam tempore comprehensam epistolam cessionis nostrae, quam propter nomen Domini et veneratione ipsius sancti loci spontanea voluntate fieri decrevimus, venire aut aliquid agere voluerit, aut tergiversator exstiterit, anathema sit; et cum suprascriptis sanctis ante tribunal Christi deducat rationes; insuper inferat juxta poena 1 saeculi, eum cogente fisco, partibus ipsius ecclesiae vel eorum rectoribus auri lib. D, argentum pondera mille solvere faciat, et quod repetit nullatenus valeat vindicare, sed praesens cessio atque voluntas nostra omni tempore inviolata permaneat cum stipulatione subnixa. Et ut haec cessio firmior habeatur et inviolabiliter conservetur, manu nostra subterfirmavimus, et aliorum bonorum virorum decrevimus roborari. Actum monasteriolum Anisola. Data VIII Id. Januarii, anno XIIII regnante Childeberto rege. Ego Karileffus indignus monachus hanc donationem a me factam subscripsi, et affirmare rogavi. In Dei nomine Turonicae urbis episcopus, peccator, deprecante misso Karileffo monacho subscripsi. In Christi nomine Landolenus episcopus subs. Ego Magnolenus, acsi peccator episcopus, subs. Winimundus, licet indignus episcopus, subs. Oldomarus, quamvis indignus episcopus, subs. Abbo, misericordia Christi episcopus, subs. Rotfredus indignus subs. In nomine Domini Hildemannus, indignus episcopus, subs. Signum Gundoino comite. Signum Hostremundo comite. Signum Gundeleno comite. Signum Wilirico comite. Signum Wintemaro comite. In Christi nomine Bernehardus, indignus episcopus, subs. Ego Landolenus abbas subs. Signum Aldauvino vicecomite. Signum Octrumum. Signum Hildericum. Signum Richardo. Signum Emmonem. Heriardus subs. Signum Inghilgatio. Signum Wistremaro. Signum Bernericho. Ego Winitmundus scripsi et subs.
 
 
-[74] {#pl.74.74}
+[74] {#pl.74.74.2}
 Forte leg., justas poenas.

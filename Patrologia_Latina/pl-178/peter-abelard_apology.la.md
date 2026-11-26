@@ -1,17 +1,17 @@
 ---
-id: pl.178.7453
-sigla: pl.178.apology
+id: pl.178.7453.la
+work: pl.178.7453
 title: "Apology"
-work: "Apology"
 creator: "Peter Abelard"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 178"
+authority-type: father
+edition: "PL 178"
 columns: "178"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7453.xml)"
 status: current
-anchors: "sigla.reference — {#pl.178.colN}"
+anchors: "migne-column — {#pl.178.colN}"
 ---
 
 # Apology
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.178.colN}"
 **Author**: Peter Abelard  
 **Series**: PL 178  
 **Columns**: 178  
-
 [178] {#pl.178.178}
 Apologia
 PETRI ABAELARDI APOLOGIA SEU FIDEI CONFESSIO.
@@ -31,7 +30,7 @@ Solum Filium Dei incarnatum profiteor, ut nos a servitute peccati et a jugo diab
 Jesum Christum sicut verum et unicum Dei Filium ex substantia Patris ante saecula genitum, ita tertiam in Trinitate personam, Spiritum quoque sanctum tam ab ipso Filio quam a Patre procedentem et credens assero et asserens credo.
 
 
-[0107] {#pl.178.0107}
+[107] {#pl.178.107}
 Gratiam Dei ita omnibus necessariam, ut nec naturae facultas, nec arbitrii libertas sine illa sufficere possit ad salutem. Ipsa quippe gratia nos praevenit ut velimus, ipsa subsequitur ut possimus, ipsa nos consociat, ut perseveremus.
 Deum ea solummodo posse facere credo quae ipsum facere convenit; et quod multa facere potest, quae nunquam faciet.
 Mala [ al. Multa quoque] per ignorantiam facta, culpae sunt ascribenda, maxime cum per negligentiam nostram contingat nos ignorare quae nobis necessarium erat praenosse. Qualis ille fuit de quo Psalmista dicit: « Noluit intelligere ut bene ageret (Psal. XXXV, 4) . »
@@ -50,5 +49,5 @@ Quod autem capitula contra me scripta tali fine amicus noster concluserit, ut di
 Si qua igitur consolatio in Christo Jesu, si qua sunt viscera pietatis, fraternam pietatem vestram exoro ne innocentiam meam, quam a culpa veritas liberat, nemo [ al. veneno] respergendo delinquat. Charitatis quippe est opprobrium non accipere adversus proximum (Psal. XIV, 3) , et quae dubia sunt in meliorem partem interpretari, et illam semper Dominicae pietatis sententiam attendere: « Nolite judicare, et non judicabimini; nolite condemnare, et non condemnabimini (Matth. VII, 1.) »
 
 
-[178] {#pl.178.178}
+[178] {#pl.178.178.2}
 Aug. serm 52, ad fratres in eremo. Hom. 9, lib. I super Ezechiel.

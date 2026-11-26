@@ -1,17 +1,17 @@
 ---
-id: pl.105.6091
-sigla: pl.105.letters
+id: pl.105.6091.la
+work: pl.105.6091
 title: "Letters"
-work: "Letters"
 creator: "Jeremiah of Sens"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 105"
+authority-type: father
+edition: "PL 105"
 columns: "105"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6091.xml)"
 status: current
-anchors: "sigla.reference — {#pl.105.colN}"
+anchors: "migne-column — {#pl.105.colN}"
 ---
 
 # Letters
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.105.colN}"
 **Author**: Jeremiah of Sens  
 **Series**: PL 105  
 **Columns**: 105  
-
 [105] {#pl.105.105}
 Epistolae
 JEREMIAE EPISTOLAE.

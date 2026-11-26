@@ -1,17 +1,17 @@
 ---
-id: pl.005.3731
-sigla: pl.5.admonition-on-the-fragments-of-dionysius-of-alexandria
+id: pl.005.3731.la
+work: pl.005.3731
 title: "Admonition on the fragments of Dionysius of Alexandria"
-work: "Admonition on the fragments of Dionysius of Alexandria"
 creator: "Pierre Coustant"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 5"
+authority-type: father
+edition: "PL 5"
 columns: "5"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3731.xml)"
 status: current
-anchors: "sigla.reference — {#pl.5.colN}"
+anchors: "migne-column — {#pl.5.colN}"
 ---
 
 # Admonition on the fragments of Dionysius of Alexandria
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.5.colN}"
 **Author**: Pierre Coustant  
 **Series**: PL 5  
 **Columns**: 5  
-
 [5] {#pl.5.5}
 Monitum
 MONITUM IN SUBJECTA FRAGMENTA.

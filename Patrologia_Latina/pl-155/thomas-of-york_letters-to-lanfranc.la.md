@@ -1,17 +1,17 @@
 ---
-id: pl.155.8583
-sigla: pl.155.letters-to-lanfranc
+id: pl.155.8583.la
+work: pl.155.8583
 title: "Letters to Lanfranc"
-work: "Letters to Lanfranc"
 creator: "Thomas of York"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 155"
+authority-type: father
+edition: "PL 155"
 columns: "155"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/8583.xml)"
 status: current
-anchors: "sigla.reference — {#pl.155.colN}"
+anchors: "migne-column — {#pl.155.colN}"
 ---
 
 # Letters to Lanfranc
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.155.colN}"
 **Author**: Thomas of York  
 **Series**: PL 155  
 **Columns**: 155  
-
 [155] {#pl.155.155}
 Epistolae ad Lanfrancum
 EPISTOLAE AD LANFRANCUM.

@@ -1,17 +1,17 @@
 ---
-id: pl.138.1018
-sigla: pl.138.on-the-meal-of-monks
+id: pl.138.1018.la
+work: pl.138.1018
 title: "On the Meal of Monks"
-work: "On the Meal of Monks"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 138"
+authority-type: father
+edition: "PL 138"
 columns: "138–1348D"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1018.xml)"
 status: current
-anchors: "sigla.reference — {#pl.138.colN}"
+anchors: "migne-column — {#pl.138.colN}"
 ---
 
 # On the Meal of Monks
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.138.colN}"
 **Author**: Uncertain author  
 **Series**: PL 138  
 **Columns**: 138–1348D  
-
 [138] {#pl.138.138}
 De prandio monachorum
 De Prandio monachorum qualiter monasteriis in Romana Ecclesia constitutis est consuetudo. (Gerbert, Monum. vet. liturg. Alem. ex ms. Sangall. saec. IX.)

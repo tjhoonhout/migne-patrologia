@@ -1,17 +1,17 @@
 ---
-id: pl.105.6666
-sigla: pl.105.historical-notice-on-pope-eugene-ii
+id: pl.105.6666.la
+work: pl.105.6666
 title: "Historical notice on Pope Eugene II"
-work: "Historical notice on Pope Eugene II"
 creator: "Giovanni Domenico Mansi"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 105"
+authority-type: father
+edition: "PL 105"
 columns: "105"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6666.xml)"
 status: current
-anchors: "sigla.reference — {#pl.105.colN}"
+anchors: "migne-column — {#pl.105.colN}"
 ---
 
 # Historical notice on Pope Eugene II
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.105.colN}"
 **Author**: Giovanni Domenico Mansi  
 **Series**: PL 105  
 **Columns**: 105  
-
 [105] {#pl.105.105}
 Notitia historica
 NOTITIA HISTORICA IN EUGENIUM II.(Apud Mansi, concil. Ampl. Coll., p. 411.)

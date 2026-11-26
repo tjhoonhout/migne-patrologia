@@ -1,25 +1,24 @@
 ---
-id: pl.212.3846
-sigla: pl.212.preface
+id: pl.212.3846.la
+work: pl.212.3846
 title: "Preface"
-work: "Preface"
 creator: "Carolus Georgius Dumge"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 212"
-columns: "212–0259"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 212"
+columns: "212–259"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3846.xml)"
 status: current
-anchors: "sigla.reference — {#pl.212.colN}"
+anchors: "migne-column — {#pl.212.colN}"
 ---
 
 # Preface
 
 **Author**: Carolus Georgius Dumge  
 **Series**: PL 212  
-**Columns**: 212–0259  
-
+**Columns**: 212–259  
 [212] {#pl.212.212}
 Praefatio
 PRAEFATIO EDITORIS.
@@ -28,7 +27,7 @@ Quapropter trium fere saeculorum continuo plausu exceptum testantur octo edition
 Haec ego mecum reputans, et juvenum studiosorum, quin imo forsan et eruditorum, me gratiam initurum sperabam, si praeclarum scriptorem, temporibus nostris accommodatum concinno typo evulgarem. Atque operae quidem summa in eo posita videbatur, ut, antecedentium editionum vitatis incommodis, in hanc novam cunctarum commoda, qua possem aucta, conferrem. Textum utcunque Rittershusianum, quippe correctissimum secutus, Augustanae principis auctoritatem diligenter adhibui, non nisi manifesta necessitate ab illa discedens, et neque tunc quidem absque indicio. Eruditorum vero conjecturas, quotquot nancisci contigerat, ubique semper subjeci, appositis modo judicii signis, iisque non arrogantiae sed brevitatis, rationes alibi additurus. Historiam operis litterariam singulari dissertatione complexus sum, ut nullus antea editorum. Denique et primum Friderici Aug. decennium leviter adumbravi, ut esset isagoge quaedam in Ligurini libros. Proximum notarum volumen editionem selectas, omissis mere alienis, puta theologicis, ethicis, technico-politicis aliisque id genus quisquiliis, exhibebit. Illarum in locum neglecta plurima substituam, e potioribus, quae tulit aetas, historiarum auxiliis petita, eaque vel omnino nova, vel diligentius exponenda. Denique binas eidem dissertationes praemittam, quarum una brevior, de poetarum veterum exemplis auctori cum primis familiaribus, altera prolixior, de reipublicae Germanicae universa facie, qualis illa Friderici I temporibus agnoscitur, disputabit.
 
 
-[0259] {#pl.212.0259}
+[259] {#pl.212.259}
 Superest ut grates hicce publicas, haud equidem pares illas, tamen sincerrimas laetissimasque rependam iis, quorum me humanissimae liberalitati praecipua quaevis et paratissima laborum subsidia, perbrevi tempore collecta, debere recordor. Etenim talibus tantisque officiis cum maxime attribuam paratam editionem, ejusque meo Marte vulgandae constitutum consilium, qualicunque scilicet studio condonata demeriturus.
 Atque inprimis appellandus vir illustrissimus, generis splendore non magis quam summa doctrinae elegantioris laude conspicuus L. B. ab Ittner, sereniss. M. D Bad. a consil. intimis, apud diaetam Helvet. minister plenipotent. et circuli ad Lacum supremus director, cujus egregium monumentum divi Caroli Friderici M. D. Bad. manibus, antiqua styli gravitate, dicatum una cum principis immortalis memoria et durabit et praedicabitur. Praeclaram deinde nobis operam navavit vir solida variae scientiae gloria, luculentisque in rem litterariam meritis nobilissimus, Bibl. Regiae Goettingensis antistes, Jerem. Dav. Reussius, plurima confestim eaque optatissima adjumenta, suopte manu nitide descripta, nostris precibus transmittens. Parisiis vota nostra explevit, quin imo diligentia exsuperavit vir penitioris eruditionis ac urbanissimae facilitatis, multisque nominibus ille charus atque colendus Carolus Hase, Vinariensis, biblioth. Imperiali-Regiae a custodia, nuper egregia adhuc ignoti pene scriptoris, Joannis Lydi editione litterarum orbi notissimus. Monachii summa cum humanitate percontantem excepit, promptissimoque favore edocuit bibliothecae Regio Bavaricae laudatissimus custos, Bern. Josephus Docen, monumentorum ille Germaniae veteris sospitator insignis. Perscriptis Romam quoque desideriis paratissime respondit indefessus antiquitatum Germanicarum eo loci indagator et vindex, Ferdinandus Gloeckle, Ingelheimensis, bibliothecae Vaticanae scriptor, proxime plurimis iisque egregiis industriae titulis celebrandus. Nequaquam porro tacenda nobis amicissima studia praenobilis ac eruditissimi Sulpicii Boisseré, Coloniensis, cimeliorum artis prisco-Germanicae possessoris instructissimi et liberalissimi, mox operoso et splendido laborum specimine artis cultoribus extollendi. Tum etiam viri doctrinae multijugae scriptis dudum clarissimi, Jo. Caroli Hoeckii, illustriss. Comit. Limburgo-Solmens. regimini a consiliis, qui rariora muneris otia litterarum augmentis conferre gaudet. Gratissima denique in nos exstitit humanissimorum bibliothecae Albertinae Friburgensis et Aulicae Carolsruhanae antistitum benignitas, qua vix non omnium Ligurini editionum percommodus usus indulgebatur. His itaque laborum praesidiis, atque potioribus temporum adminiculis ut plurimum debemus, quidquid in isto labore profecisse videbimur. Neque enim aliam nobis gloriolam, quam voluntatis, expetimus, et procul est vana persuasio, virorum celeberrimorum studiis momenta nos aliqua addidisse.
 Illud tandem in votis praecipuum libere profitemur, ut florentissimae olim reipublicae nostrae, revocata imago, aliquando adhuc animos inveniat non prorsus alienos. Etenim vivitur magnis exemplis, et omnis aevi nobilissimae gentes priscorum patrum praeceptis ac imitatione steterunt, spretis contra vetustis moribus debilitatae conciderunt. Quapropter laudabili majorum nostrorum instituto, domesticae antiquitatis illustria documenta studiose in scholis exhibita, quemadmodum et Ligurinum, vix adhuc typis innotescentem, in celeberrimis patriae gymnasiis lectitatum invenimus. Forsan et nostris cum maxime temporibus ejusmodi fomenta convenirent, quandoquidem in tenera adhuc aetate plurimum efficitur, et amor patriae tantum decrepitus veluti cum lacte rursus infundi possit ac recreari. Sane majores nostri Graecae et Romanae vetustatis exempla non otiosa curiositate vel admiratione contemplantes, sed propriae nobilitatis memores, et gloriae gentilitiae comparatione elati, fortiter ipsi agentes, factis et scriptis illa tanto felicius expresserunt.

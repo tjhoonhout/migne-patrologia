@@ -1,17 +1,17 @@
 ---
-id: pl.002.992
-sigla: pl.2.on-the-judgment-of-the-lord
+id: pl.002.992.la
+work: pl.002.992
 title: "On the Judgment of the Lord"
-work: "On the Judgment of the Lord"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 2"
+authority-type: father
+edition: "PL 2"
 columns: "2"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/992.xml)"
 status: current
-anchors: "sigla.reference — {#pl.2.colN}"
+anchors: "migne-column — {#pl.2.colN}"
 ---
 
 # On the Judgment of the Lord
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.2.colN}"
 **Author**: Uncertain author  
 **Series**: PL 2  
 **Columns**: 2  
-
 [2] {#pl.2.2}
 De judicio Domini
 INCERTI AUCTORIS. DE JUDICIO DOMINI.
@@ -103,5 +102,5 @@ CAPUT XI.
 Hoc quoties olim sancti cecinere Prophetae, Flatu et Saepe Dei moniti dixere futura; Nemo suas (miserum) nemo, eheu! praebuit aures. Sed Deus omnipotens voluit sua praemia nosci, Atque minas positae per plurima talia legis. Mittendo statuit plures, et verba sonantes Divina; excitosque jubet prodire sepulcris Secum, cum fracto surrexerat ipse sepulcro. Obstupuere quidem plures patuisse sepulcra, Et cerni in clara praemortua corpora luce; Miratique pios sermones, dulcia dicta, Ipsa voce suas tendunt ad sidera palmas, Gratanturque Deo, et victori talia Christo, Illos non tumulos certum est repetisse silentes, Amplius aut terrae retineri viscere clausos; Relliqua sed recubat nunc turba cubilibus imis; Ille dies donec, completo tempore, magnus Adveniat. Cuncti Dominum jam agnoscite verum 6 , Qui solus facit hanc animam sua cernere luce, Eamdemque potest in tartara subdere poenis, Et cui cuncta patet vitae mortisque potestas, Posse Deum, nam velle sat est, factumque loquendo Implet, et obstando plane nihil impedit illum. Ille meus solus, cui credo sensibus imis. At quoniam leto cursus concluditur omnis, Quicumque est hodie, secum putet omnia mente, Atque ideo dum vita manet, dum cernere lucem, Dum vitam mutare licet; quam terminus aevi Obruat incautos, et nescia lumina solvat Ultimus ille dies, mortis quia lege tenetur; Quod pretium superest, carae invigilate saluti, Et faciles certique bonum decurrite cursum. Abstergete piis commissa piacula sacris, Atque vagas nimium mundi vitate procellas; Tum rectas et adite vias, et sancta tenete. Hinc laetis animis pravum depellite crimen; Et concreta diu proluatur pectore culpa, Commissasque mali labes abolete nefandas. Aeternisque Deum precibus placate tremendum. Pessima cuncta bonis cedant mortalia vivis, Et servate novam jamjam sine crimine vitam, Incipiantque bonis verisque assuescere mentes, Laudibus et faciles divinis reddite voces. Sic meliora piis flagrabunt omnia vobis, Sic quoque coelestis capietis munera vitae, Cumque Deo longum semper vivetis in aevum, Aurea siderei cernentes gaudia regni.
 
 
-[2] {#pl.2.2}
+[2] {#pl.2.2.2}
 Hinc omnis pullulat aetas, etc. Eodem spectat quod subjicit Auctor: pueri, et: Infantumque gemens resonat vagitibus orbis. Sed sane haec intelligenda sunt, quod nempe etiam pueri et infantes resurgent; non tamen in eadem aetate, sed (juxta quod Apostolus scribit Ephes. II) in mensuram aetatis plenitudinis Christi. Quia unusquisque (inquit B. Aug. lib. XXII de Civ. Dei c. 15) suam recipiet mensuram corporis, quam vel habuit in juventute, etiam si senex obiit, vel fuerat habiturus, si ante est defunctus. Aetas vero erit illa, ad quam pervenit Christus, citra 30 annos. Inde nitet Prasinus, etc. Appellatur Plinio Prasius, sive uti Auctor: Prasinus, e gemmarum viridantium genere, lib. XXXVII, cap. 8: at Prasinus colorem viridem significat. De carbunculo et smaragdo vide supra lib. II, adv. Marc. cap. 10, num. 64. Hic et odoriferis nascuntur cynnama virgis, Et spisso laetum folio conflagrat amomum, etc. Auctorem non modo in caeteris hujus capitis, sed maxime in hoc loco videtur imitatus Lactantius carmine de Phoenice, ubi dixit: Cynnama dehinc, auramque procul spirantis amomi Congerit . . . . De Cynnamo vero, sive Cynnamomo, vide Plinium lib. XII, cap. 19. De Amomo ejusdem lib. cap. 13. Emendavimus vero virentesque, etc. ramos, pro: viventesque, sicuti post aliquot lineas: Et pulchre redolet munus medicabile Cretae, pro: pulchrae redolent; ubi alludit ad herbarum Cretensium varia genera, quorum in medicinis usus est praecipuus, utpote quod in ea insula nullum venenatum nascatur animal. Justis fortasse melius. Annon potius impete. Cuncti Dominum jam agnoscite verum.--Castigamus vero: sua cernere luce, pro: suam cernere lucem. E more suo accipit Auctor: quam, pro: antequam, cum subjicit: . . . . Quam terminus aevi, Obruat incautos, et nescia lumina solvat. Ultimus ille dies; ubi in eo quod sequitur, emendamus: mortis quia lege tenetur, pro: qui. Incipientes novam periodum ibi. Quod pretium superest, carae invigilate saluti; quanquam vox: pretium, corrupta sit, nisi accipiatur pro: precum.

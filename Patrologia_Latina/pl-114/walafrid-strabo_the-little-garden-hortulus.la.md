@@ -1,17 +1,17 @@
 ---
-id: pl.114.8801
-sigla: pl.114.the-little-garden-hortulus
+id: pl.114.8801.la
+work: pl.114.8801
 title: "The Little Garden (Hortulus)"
-work: "The Little Garden (Hortulus)"
 creator: "Walafrid Strabo"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 114"
+authority-type: father
+edition: "PL 114"
 columns: "114"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/8801.xml)"
 status: current
-anchors: "sigla.reference — {#pl.114.colN}"
+anchors: "migne-column — {#pl.114.colN}"
 ---
 
 # The Little Garden (Hortulus)
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.114.colN}"
 **Author**: Walafrid Strabo  
 **Series**: PL 114  
 **Columns**: 114  
-
 [114] {#pl.114.114}
 Hortulus
 WALAFRIDI STRABI HORTULUS AD GRIMALDUM, MONASTERII SANCTI GALLI ABBATEM.
@@ -199,5 +198,5 @@ DICATIO OPUSCULI.
 Haec tibi servitii munuscula vilia parvi Strabo tuus, Grimalde pater doctissime, servus Pectore devoto, nullius ponderis offert. Ut cum conseptu viridis consederis horti Super opacatas frondenti germine malos, Persicus imparibus crines ubi dividit umbris, Dum tibi cana legunt tenera lanugine poma Ludentes pueri, schola laetabunda tuorum, Atque volis ingentia mala capacibus indunt; Grandia conantes includere corpora palmis: Quo moneare habeas nostri pater alme laboris Dum relegis quae dedo volens, interque legendum Ut vitiosa seces deposco, placentia firmes. Te Deus aeterna faciat virtute virentem, Immarcescibilis palmam contingere vitae; Hoc Pater, hoc Natus, hoc Spiritus annuat almus.
 
 
-[114] {#pl.114.114}
+[114] {#pl.114.114.2}
 Id est corona. Ne fors, Hanck., not. ms. Graece, ἐλελίσφακος. Versus quidem claudicare videtur: sed si primam, more hujus aetatis, in praefulget corripias, stabit; vel, si malis, primam verbi elelifagus syllabam verbo versus praecedentis ultimo absorptam intelligas, legendo tamen primo pro prima. [EDIT.] Ingeniosum est illud caput de cucurbita, nec a melioribus auctoribus melius concinnatum videtur.[BARTHIUS.] Hanck., meatu. Barth., vigeant Barth., indiguae. Sclarea nostra non assurgit stipite. [SCRIVERIUS], not. ms.

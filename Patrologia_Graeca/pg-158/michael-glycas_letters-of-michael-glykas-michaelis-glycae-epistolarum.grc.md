@@ -1,17 +1,17 @@
 ---
-id: pg.158.2730
-sigla: pg.158.letters-of-michael-glykas-michaelis-glycae-epistolarum
+id: pg.158.2730.grc
+work: pg.158.2730
 title: "Letters of Michael Glykas (Michaelis Glycae Epistolarum)"
-work: "Letters of Michael Glykas (Michaelis Glycae Epistolarum)"
 creator: "Michael Glycas"
 language: grc
 original-language: yes
-authority-type: patristic
-volume: "PG 158"
+authority-type: father
+edition: "PG 158"
 columns: "9–14"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Graeca (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pg/2730.xml)"
 status: current
-anchors: "sigla.reference — {#pg.158.colN}"
+anchors: "migne-column — {#pg.158.colN}"
 ---
 
 # Letters of Michael Glykas (Michaelis Glycae Epistolarum)
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pg.158.colN}"
 **Author**: Michael Glycas  
 **Series**: PG 158  
 **Columns**: 9–14  
-
 [9] {#pg.158.9}
 M. GLYCE EPISTOLARUM LECENSIO.
 rabilem monachum atque stylitam dominum Jeannem Sinaitam: Num animum ad eos advertere oporteat qui dicunt, evangelicam sententiam, qua habet, « Pater major me est », non ita accipiendam, ut Christi humanitas unam habeat hypostasin. Incipit: Καὶ δι᾿ ἄλλα μὲν ἅπερ οὐδ᾿ αὐτὸς ἀγνοεῖς, ὁσιώτατε ἄνερ, μείζονα λέγεται τὸν αὐτοῦ Πατέρα καλεῖν ὁ Κύριος, etc.
@@ -86,4 +85,3 @@ XXXV. Fol. 119, pag. 2. Πῶς δὲ ἐκληπτέον καὶ τὸ ἐν �
 XXXVI. Fol. 120. Τῷ πανσεβάστῳ σεβαστῷ κ-ρῷ Κωνσταντίνῳ τῷ Παλαιολόγῳ, εἰ χρὴ προσέχειν τοῖς λέγουσιν, ὅτι προωρισμένα εἰσὶ τὰ καθ᾿ ἡμᾶς· πάντα, αἱ ἀρεταὶ, αἱ εὐπραγίαι, οἱ πειρασμοὶ, καὶ αὐτὸς ὁ θάνατος. Ad augustissimum dominum Constantinum Palaeologum : Quomodo auscultare oporteat eos qui dicunt omnia nobis praefinita esse, virtutes, bona opera, tentationes, ipsam denique mortem. Incipit : Εἰ δὲ καὶ ἀπαιδεύτους τὰ θεῖα καὶ ἀμυήτους τινὰς οἱ τοῦ προορισμοῦ καὶ τῆς εἱμαρμένης λόγοι, etc.
 XXXVII. Fol. 133. Τῷ αὐτῷ, εἰ χρὴ προσέχειν τοῖς λέγουσιν, ὅτι ὅρῳ ὑπόκειται ἡ ἑνὸς ἑκάστου τῶν ἀνθρώπων ζωή. Ad eumdem, num animum advertere oporteat ad eos qui dicunt, termino quodam circumscribi uniuscujusque hominis vitam. Incipit : Ὅτι μὲν οὖν οὐκ εὐσεβὲς εἶναι δοκεῖ τὸ λέγειν ὅτι τήξει καὶ ὅρῳ τὰ τῆς ζωῆς ἡμῶν ὑπόκειται, τοῦτο ἡμῖν ὡμολόγηται, etc.
 XXXVIII. Fol. 149, pag 2. Τῷ τιμιωτάτῳ μοναχῷ κυρῷ Στεφάνῳ διαπορουμένῳ πῶς· ἐξ ἀντιπράξεως τοῦ οὐρανίου σώματος τὸν ἐναποληφθέντα ἐντὸς ἀέρα σκότος βαθὺ διεδέξατο. Ad venerabilem
-61 ANNALES, PART I. 62 pleasure, just as for that same reason we call tame beasts *papa swa* [gentle/tame animals], as if they were grateful and lovely creatures. Thus, while the sun rises and sets, light and darkness necessarily follow, being contrary to one another, yet both necessary for mankind; for the one contributes to the work of human beings and reveals things done, while the other gives them rest and dissolves the weariness originating from work. Night, moreover, is found to be useful to mankind in this respect also: for, situated as it is between the days, it causes time to be measured. For if light had remained without succession, we would not have learned the cycles of years, and one day would have seemed by all means to be the measure of the present age. This we believe the expected age to come will possess; for to those who are becoming immortal and without succession, such an age is appropriate. In the present time, however, it was necessary to know the measures of time, so that, seeing it passing by, we might take care of ourselves and prepare for our departure; wherefore God most wisely ordained that night should intervene. In this way, then, the sun both rising and setting, it is necessary that either light or darkness should follow; which two things indeed are opposed to each other, yet both are useful to men. For light provides no small service to man for performing work, and points out to him things that fall under his gaze: but darkness, in turn, cherishes mortals through rest, and dissipates all the trouble conceived from labor. We also discern night to be useful to mankind in another respect. For since it is interposed between the days, it effects a measurement of time. For if light were continuous without any interruption, we would not have noticed the orbits and revolutions of the years, but the duration of the whole age would have seemed to be one day entirely, which we believe will be the case in the age about to follow. For since we shall be immortal in it and exempt from changes, such an age will also be suitable for us. But in this age it was necessary that the measures of time be known to us, so that, seeing it glide by swiftly, we might be solicitous about ourselves and prepare for our migration. And for this reason we see that God most wisely interposed nights between the days. And thus the prophets of the Spirit think and speak concerning the original production and constitution of the stars; but those who are always busying themselves with empty things—who say they are wise, but, to speak with Paul, have become foolish—have given themselves over to myriads of opinions on these matters. For immediately Anaxagoras conjectured these things concerning the nature of the stars: he said that stones were snatched up from the rotation of the universe, and these, being ignited and fixed on high, were named stars. The same view also appears to Democritus regarding this. Diogenes said they were like pumice, having certain pores. But he also argues that some of them fall into the earth, and being extinguished, it is proven that they possess the nature of stones. And he uses as evidence the one that once fell at Aegos-Potami in a fiery manner. Anaximander [held] that they were certain systems of air full of fire, compressed in the manner of a wheel, emitting flames from certain vents. Xenophanes said the sun and moon were ignited clouds, while others said they were a fiery mass or stones. Philolaus philosophized that the sun was glass-like, receiving the reflection of the fire existing in the world, and filtering it to us. Such were the vain things these wise men thought regarding the nature of the stars; for, ignorant of God their Maker, they did not allow a rational cause to preside over the genesis of all things. Hence the great Basil, lamenting them, says that they will be condemned and [suffer] more than others on the day of judgment, because they turned themselves so towards vain things.

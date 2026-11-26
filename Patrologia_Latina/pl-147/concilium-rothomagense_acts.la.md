@@ -1,25 +1,24 @@
 ---
-id: pl.147.3700
-sigla: pl.147.acts
+id: pl.147.3700.la
+work: pl.147.3700
 title: "Acts"
-work: "Acts"
 creator: "Concilium Rothomagense"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 147"
-columns: "147–0272C"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 147"
+columns: "147–272C"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3700.xml)"
 status: current
-anchors: "sigla.reference — {#pl.147.colN}"
+anchors: "migne-column — {#pl.147.colN}"
 ---
 
 # Acts
 
 **Author**: Concilium Rothomagense  
 **Series**: PL 147  
-**Columns**: 147–0272C  
-
+**Columns**: 147–272C  
 [147] {#pl.147.147}
 Acta
 CONCILIUM ROTOMAGENSE In basilica S. Mariae Rotomagi ab Joanne archiepiscopo, cum suis suffraganeis Willelmo Anglorum rege Normanniam gubernante, celebratum, anno Christi 1072, Alexandri II papae anno XI, Philippi I Francorum regis anno XIII.(LABBE, Concilia, IX, 1225.)
@@ -31,20 +30,20 @@ I. Ut episcopus chrisma et oleum hora competenti, et cum duodecim sacerdotibus c
 ### PRAEFATIO.
 
 
-[0268C] {#pl.147.0268c}
+[268C] {#pl.147.268c}
 PRAEFATIO.
 Anno ab incarnatione Domini 1072, congregatum est concilium in metropolitana Rotomagensis urbis sede, in basilica beatae et gloriosae Dei genitricis semper virginis Mariae, cui Joannes ejusdem urbis archiepiscopus praeerat, et vestigia Patrum secutus utilitati ecclesiasticae omnimodis consulebat, cum suffraganeis suis, Odone Bajocensi, Hugone Luxoviensi, Rodberto Sagiensi, Michaele Abrincatensi, et Gisleberto Ebroicensi. In primis disputatum est de fide sanctae et individuae Trinitatis, quam secundum statuta sanctorum conciliorum, scilicet Nicaeni, Constantinopolitani, primi Ephesini, Chalcedonensis concilii, corroboraverunt, sanxerunt, se toto corde credere professi sunt. Post hanc catholicae fidei professionem, annexa sunt haec subscripta catholicae fidei doctrinae capitula.
 
 ### CANONES.
 
 
-[0268D] {#pl.147.0268d}
+[268D] {#pl.147.268d}
 CANONES.
 
 ### I. Ut episcopus chrisma et oleum hora competenti et cum duodecim sacerdotibus consecret.
 
 
-[0269A] {#pl.147.0269a}
+[269A] {#pl.147.269a}
 I. Ut episcopus chrisma et oleum hora competenti et cum duodecim sacerdotibus consecret.
 In primis statutum est a nobis ut, secundum statuta Patrum, chrismatis et olei, baptismatis et unctionis consecratio, competenti hora, id est post nonam, secundum statuta sanctorum Patrum, fiat. Hoc etiam debet episcopus praevidere ut in ipsa consecratione duodecim sacerdotes, sacerdotalibus vestibus indutos, vel quamplures, secum habeat.
 
@@ -55,7 +54,7 @@ Item in quibusdam provinciis mos detestabilis inolevit quod quidam archidiaconi,
 ### III. Qua cura distribui a decanis chrisma et oleum debeant.
 
 
-[0269B] {#pl.147.0269b}
+[269B] {#pl.147.269b}
 III. Qua cura distribui a decanis chrisma et oleum debeant.
 Item chrismatis et olei distributio a decanis summa diligentia et honestate fiat ita ut interim, dum distribuerint, albis sint induti; et talibus vasculis distribuatur ut nihil inde aliqua negligentia pereat.
 
@@ -70,7 +69,7 @@ Item nullus sacerdos baptizet infantem, nisi jejunus et indutus alba et stola, n
 ### VI. Ut viaticum et aqua benedicta ultra octo dies non serventur, et consecratae hostiae iterum non consecrentur.
 
 
-[0269C] {#pl.147.0269c}
+[269C] {#pl.147.269c}
 VI. Ut viaticum et aqua benedicta ultra octo dies non serventur, et consecratae hostiae iterum non consecrentur.
 Item sunt quidam qui viaticum et aquam benedictam ultra octavum diem reservant; quod et damnatum est. Alii vero, non habentes hostias, consecratas iterum consecrant; quod terribiliter interdictum est.
 
@@ -82,14 +81,14 @@ Item, donum sancti Spiritus, ut non detur nisi jejunis, et a jejunis; neque ipsa
 VIII. Ut ordines sacri post diem Sabbati, vel die Dominica mane, jejunis a jejunantibus conferantur.
 
 
-[0269D] {#pl.147.0269d}
+[269D] {#pl.147.269d}
 Hoc etiam statutum est ne in dandis sacris ordinibus apostolicae auctoritatis violatores inveniamur. Legitur enim in decretis Leonis papae quod non passim diebus omnibus sacri ordines celebrentur; sed post diem Sabbati, in ejus noctis exordio quae in prima Sabbati lucescit, his qui consecrandi sunt, jejunis a jejunantibus sacra benedictio conferatur. Quod ejusdem observantiae erit, si mane ipso Dominico die, continuato Sabbati jejunio, celebretur. A quo tempore praecedentis noctis initium non recedit quo diem resurrectionis, sicut etiam in Pascha Domini declaratur pertinere non dubium est.
 
 ### IX. Ut Quatuor Temporum exacta sit observatio.
 IX. Ut Quatuor Temporum exacta sit observatio.
 
 
-[0270A] {#pl.147.0270a}
+[270A] {#pl.147.270a}
 Item, Quatuor Temporum observatio competenti tempore secundum divinam institutionem communi observantia a nobis servetur, id est, prima hebdomada Martii, secunda Junii, tertia Septembris, eadem Decembris ob reverentiam Dominicae nativitatis. Indignum enim valde est ut sanctorum institutio aliquibus occupationibus vel mundiali sollicitudine destituatur.
 
 ### X. Quod depositione digni sunt, qui furtim aut indebite ad sacros ordines provehuntur.
@@ -99,7 +98,7 @@ Item, clerici, qui non electi, nec vocati, aut nesciente episcopo, sacris ordini
 ### XI. De his qui coronas relinquunt; et ut ordinandi ad episcopum feria quinta veniant.
 
 
-[0270B] {#pl.147.0270b}
+[270B] {#pl.147.270b}
 XI. De his qui coronas relinquunt; et ut ordinandi ad episcopum feria quinta veniant.
 Item, qui coronas benedictas habuerunt et reliquerunt, usque ad dignam satisfactionem excommunicentur. Clerici, qui ordinandi sunt, in quinta feria veniant ad episcopum.
 
@@ -110,7 +109,7 @@ Item, monachi et sanctimoniales, qui relictis suis ecclesiis per orbem vagantur,
 ### XIII. Ne curae pastorales vendantur et emantur.
 
 
-[0270C] {#pl.147.0270c}
+[270C] {#pl.147.270c}
 XIII. Ne curae pastorales vendantur et emantur.
 Item, emuntur et venduntur curae pastorales, scilicet ecclesiae parochianae, tam a laicis quam a clericis, insuper etiam a monachis; quod ne amplius fiat interdictum est.
 
@@ -121,14 +120,14 @@ Item, nuptiae non in occulto fiant neque post prandium; sed sponsus et sponsa je
 ### XV. De clericis uxoratis, ut ecclesiis non ministrent, nec fructus percipiant; et quales esse debeant archidiaconi et decani.
 
 
-[0270D] {#pl.147.0270d}
+[270D] {#pl.147.270d}
 XV. De clericis uxoratis, ut ecclesiis non ministrent, nec fructus percipiant; et quales esse debeant archidiaconi et decani.
 De sacerdotibus, et Levitis et subdiaconibus qui feminas sibi usurpaverunt, concilium Luxoviense observetur, ne ecclesias per se atque per suffraganeos regant, nec aliquid de beneficiis habeant. Archidiaconi, qui eos regere debent, non permittantur aliquam habere nec concubinam, nec subintroductam mulierem, nec pellicem; sed caste et juste vivant, et exemplum castitatis et sanctimoniae subditis praebeant. Oportet etiam ut tales decani eligantur qui sciant subditos redarguere et emendare, quorum vita non sit infamis, sed merito praeferatur subditis.
 
 ### XVI. Ut nullus mortua uxore illam accipiat de qua ante fuerat infamatus.
 
 
-[0271A] {#pl.147.0271a}
+[271A] {#pl.147.271a}
 XVI. Ut nullus mortua uxore illam accipiat de qua ante fuerat infamatus.
 Item, interdictum est ne aliquis, qui vivente sua uxore de adulterio calumniatus fuerat, post mortem illius unquam de qua calumniatus fuit accipiat. Multa enim mala inde evenerunt. Nam plurimi hac de causa suas interfecerunt.
 
@@ -143,7 +142,7 @@ Item, si uxor viri qui peregre aut alias profectus fuerit alii viro nupserit, qu
 ### XIX. Ne clerici in publicum crimen lapsi sacris ordinibus facile restituantur.
 
 
-[0271B] {#pl.147.0271b}
+[271B] {#pl.147.271b}
 XIX. Ne clerici in publicum crimen lapsi sacris ordinibus facile restituantur.
 Item, statutum est ne hi qui publice lapsi in criminalibus peccatis inveniuntur citissime in sacris ordinibus restituantur. Si enim lapsis, ut ait beatus Gregorius, ad suum ordinem revertendi licentia concedatur, vigor canonicae procul dubio frangitur disciplinae, dum per reversionis spem pravae actionis desideria quisque concipere non formidat. Unde hoc ratum manere oportet ut in crimine publico lapsus, ante peractam poenitentiam in pristino gradu nullatenus restituatur, nisi summa necessitate, post dignam quidem longae poenitentiae satisfactionem.
 
@@ -151,14 +150,14 @@ Item, statutum est ne hi qui publice lapsi in criminalibus peccatis inveniuntur 
 XX. Ut episcopus, qui ad lapsi depositionem venire non potest, vicarium mittat.
 
 
-[0271C] {#pl.147.0271c}
+[271C] {#pl.147.271c}
 Item, si aliquis lapsus dignus depositione repertus fuerit, et ad eum deponendum tot coepiscopos quot auctoritas postulat, scilicet in sacerdotis sex, in diaconi depositione tres; unusquisque qui adesse non poterit, vicarium suum cum sua auctoritate transmittat.
 
 ### XXI. Ut ante horam vespertinam in Quadragesima non edatur.
 XXI. Ut ante horam vespertinam in Quadragesima non edatur.
 
 
-[0272A] {#pl.147.0272a}
+[272A] {#pl.147.272a}
 Item, statutum est ut nullus in Quadragesima prandeat, antequam, hora nona peracta, vespertina incipiat. Non enim jejunat qui ante manducat.
 
 ### XXII. Ut Sabbati Paschae officium ante horam nonam non inchoetur.
@@ -168,7 +167,7 @@ Item, statutum est ut in Sabbato Paschae officium ante nonam non incipiatur. Ad 
 ### XXIII. De sanctorum festivitatibus transferendis.
 
 
-[0272B] {#pl.147.0272b}
+[272B] {#pl.147.272b}
 XXIII. De sanctorum festivitatibus transferendis.
 Item, si alicujus sancti festivitas in ipsa die evenerit, in qua celebrari non possit, non ante, sed infra octavum diem celebretur.
 
@@ -177,5 +176,5 @@ XXIV. Ut generale baptisma, nisi Sabbato Paschae et Pentecostes, non fiat. Parvu
 Item, juxta sanctorum Patrum decreta, scilicet Innocentii papae et Leonis, statuimus ne generale baptisma nisi Sabbato Paschae et Pentecostes fiat. Hoc quidem servato, quod parvulis, quocunque tempore, quocunque die petierint, regenerationis lavacrum non negetur. Vigilia vel die Epiphaniae ut nullus, nisi infirmitatis necessitate, baptizetur omnino interdicimus.
 
 
-[0272C] {#pl.147.0272c}
+[272C] {#pl.147.272c}
 Huic concilio consenserunt Joannes archiepiscopus, Rotomagensis, Odo Bajocensium episcopus, Michael Abrincatensis episcopus, Gislebertus Ebroicensis episcopus, et quamplures etiam venerabiles abbates, quibus, eo tempore coenobia Normanniae nobilitor pollebant, et monachicum rigorem servabant.

@@ -1,17 +1,17 @@
 ---
-id: pl.129.3095
-sigla: pl.129.exposition-on-the-seven-visions-of-the-book-of-revelation
+id: pl.129.3095.la
+work: pl.129.3095
 title: "Exposition on the Seven Visions of the Book of Revelation"
-work: "Exposition on the Seven Visions of the Book of Revelation"
 creator: "Berengaudus"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 129"
+authority-type: father
+edition: "PL 129"
 columns: "129"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3095.xml)"
 status: current
-anchors: "sigla.reference — {#pl.129.colN}"
+anchors: "migne-column — {#pl.129.colN}"
 ---
 
 # Exposition on the Seven Visions of the Book of Revelation
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.129.colN}"
 **Author**: Berengaudus  
 **Series**: PL 129  
 **Columns**: 129  
-
 [129] {#pl.129.129}
 Expositio super septem visiones libri Apocalypsis
 EXPOSITIO SUPER SEPTEM VISIONES LIBRI APOCALYPSIS.

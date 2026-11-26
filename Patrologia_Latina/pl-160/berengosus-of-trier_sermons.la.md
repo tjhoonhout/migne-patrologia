@@ -1,17 +1,17 @@
 ---
-id: pl.160.3098
-sigla: pl.160.sermons
+id: pl.160.3098.la
+work: pl.160.3098
 title: "Sermons"
-work: "Sermons"
 creator: "Berengosus of Trier"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 160"
+authority-type: father
+edition: "PL 160"
 columns: "160–1032C"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3098.xml)"
 status: current
-anchors: "sigla.reference — {#pl.160.colN}"
+anchors: "migne-column — {#pl.160.colN}"
 ---
 
 # Sermons
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.160.colN}"
 **Author**: Berengosus of Trier  
 **Series**: PL 160  
 **Columns**: 160–1032C  
-
 [160] {#pl.160.160}
 Sermones
 BERENGOSI ABBATIS SERMONES( Bibliotheca Patrum, tom. XII, pag. 376.)

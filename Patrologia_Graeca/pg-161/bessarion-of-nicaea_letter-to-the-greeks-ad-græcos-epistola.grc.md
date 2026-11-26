@@ -1,17 +1,17 @@
 ---
-id: pg.161.2780
-sigla: pg.161.letter-to-the-greeks-ad-græcos-epistola
+id: pg.161.2780.grc
+work: pg.161.2780
 title: "Letter to the Greeks (Ad Græcos Epistola)"
-work: "Letter to the Greeks (Ad Græcos Epistola)"
 creator: "Bessarion of Nicaea"
 language: grc
 original-language: yes
-authority-type: patristic
-volume: "PG 161"
+authority-type: father
+edition: "PG 161"
 columns: "447–449"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Graeca (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pg/2780.xml)"
 status: current
-anchors: "sigla.reference — {#pg.161.colN}"
+anchors: "migne-column — {#pg.161.colN}"
 ---
 
 # Letter to the Greeks (Ad Græcos Epistola)
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pg.161.colN}"
 **Author**: Bessarion of Nicaea  
 **Series**: PG 161  
 **Columns**: 447–449  
-
 [447] {#pg.161.447}
 
 

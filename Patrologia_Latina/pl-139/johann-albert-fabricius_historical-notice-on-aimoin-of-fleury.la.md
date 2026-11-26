@@ -1,17 +1,17 @@
 ---
-id: pl.139.4760
-sigla: pl.139.historical-notice-on-aimoin-of-fleury
+id: pl.139.4760.la
+work: pl.139.4760
 title: "Historical notice on Aimoin of Fleury"
-work: "Historical notice on Aimoin of Fleury"
 creator: "Johann Albert Fabricius"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 139"
+authority-type: father
+edition: "PL 139"
 columns: "139"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4760.xml)"
 status: current
-anchors: "sigla.reference — {#pl.139.colN}"
+anchors: "migne-column — {#pl.139.colN}"
 ---
 
 # Historical notice on Aimoin of Fleury
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.139.colN}"
 **Author**: Johann Albert Fabricius  
 **Series**: PL 139  
 **Columns**: 139  
-
 [139] {#pl.139.139}
 Notitia historica
 NOTITIA HISTORICA.(Apud FABRIC., Biblioth. med. et inf. Lat., tom. I, pag. 33.)

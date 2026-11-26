@@ -1,17 +1,17 @@
 ---
-id: pl.104.1621
-sigla: pl.104.historical-notice-on-einhard
+id: pl.104.1621.la
+work: pl.104.1621
 title: "Historical notice on Einhard"
-work: "Historical notice on Einhard"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 104"
+authority-type: father
+edition: "PL 104"
 columns: "104"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1621.xml)"
 status: current
-anchors: "sigla.reference — {#pl.104.colN}"
+anchors: "migne-column — {#pl.104.colN}"
 ---
 
 # Historical notice on Einhard
@@ -19,56 +19,55 @@ anchors: "sigla.reference — {#pl.104.colN}"
 **Author**: Uncertain author  
 **Series**: PL 104  
 **Columns**: 104  
-
 [104] {#pl.104.104}
 Notitia historica
 NOTITIA HISTORICA IN EGINHARDUM Ex Fabricio, Biblioth. med. et inf. Latinitatis.
 
 
-[0351C] {#pl.104.0351c}
+[351C] {#pl.104.351c}
 Eginhardus, Eynardus, Einartus, Aeginardus, Agenardus, Egvinardus, Einchardus, Emchardus, Heinardus, Eginerius 1 , Germanus Oedenwaldensis, 2 cognomento Sapiens 3 , Carolo Magno anno 814 defuncto, cujus gener, archicapellanus, cancellarius et palatii regalis notarius 4 fuit, per multos annos superstes, Lotharium Ludovici Pii filium instituit, variasque gessit abbatias, Blandinensem, Fontanellensem, S. Joannis Ticinensis, Gandensem, aliasque, defunctus post annum 840. Epitaphium ei positum a Rabano Mauro, legitur inter Rabani opera tomo VI, pag. 228. Plura de Eginhardo, praeter editores ac praecipue C. V. Joannem Hermannum Schminckium, Mabillonius saec. IV Benedictin., parte I; Joannes Weinskensius 5 in Navarchia Seligenstadiana et in Eginharto illustrato ac vindicato, Francof. 1714, fol.; Franciscus Dionysius Camusatus ad Bibliothecam Alphonsi Ciacconii 6 , et Nicolaus Hieronymus Gundlingius secundo tomo Otiorum, cap. 5.
 
 
-[0351D] {#pl.104.0351d}
+[351D] {#pl.104.351d}
 Inter ejus scripta primum locum meretur Vita Caroli Magni, non minus accurate et fideliter scripta quam cultiore stylo, ita ut Suetonii et meliorum imitatorem scriptorum facile agnoscas. Edita primum in lucem est dicataque Carolo V imperatori a comite Hermanno a Nuenare. Coloniae 1521, in-4 cum Annalibus ab anno 741 ad 829. Paucaque admodum sunt et a codicis ms. varietate profecta potius 7 , quae aliter ille exhibet, quam ut interpolatotoris sibi partes sumere, vel auctori suo fidem vel testimonium detrahere voluisse possit jure argui. Prodiit hinc in collectione antiquissima Historicorum Hervagiana, cujus notitiam hoc loco in gratiam lectoris subjungere liceat. Offeruntur igitur in illa: Witichindi Saxonis, monachi Benedictini, rerum ab Henrico et Otthone I imperatoribus gestarum libri III, una cum annotationibus in eumdem, per Martinum Frechtum scriptis pag. 1. Vita Henrici IV imperatoris Augusti a quodam coaetaneo scripta, pag. 53. Ducis Bavariae septem epistolae, aliquot Henrici IV ad pontificem Romanum et alios principes, pag. 73. Conradi Vecerii, regii secretarii, libellus de rebus gestis imperatoris Henrici VII, pag. 84. Hermanni, comitis Nuenarii, brevis narratio de origine et sedibus priscorum Francorum, ad Carolum V Caesarem, pag. 102. Vita et gesta Caroli Magni, Francorum regis fortissimi, et Germaniae suae illustratoris imperatorisque optime meriti, per Eginhardum, sive, ut alii habent, 8 Alcuinum conscripta pag. 107. Aeneae Sylvii, tit. S. Sabinae cardinalis Senensis, de Bohemorum, et ex his imperatorum aliquot origine et gestis. Opus et integris periodis locupletatum, et ab innumeris repurgatum mendis, idque ex fide manuscripti exemplaris bonae notae. Ad Alphonsum, regem Arragonum, pag. 126. Luitprandi, Ticinensis Ecclesiae levitae, rerum ab Europae imperatoribus ac regibus gestarum libri VI. Ad Raymundum, Liberitanae Ecclesiae in Hispania episcopum, pag. 219. Epitome Imperatorum Germanicorum, opera Jacobi Wimphelingii, Selestadiensis et suorum contexta, ac nuper per eruditum quemdam recognita. Ad Thomam Wolphium juniorem, pontificii juris interpretem, p. 315. Chronicon rerum Moguntiacarum, per Conradum episcopum conscriptum, cum praefatione Joannis Hervagii Ad Beatum Arnoaldum Selestadiensem, Caroli V Caesaris secretarium, Basil., 1532, fol., apud Joannem Hervagium, cum praemisso rerum memorabilium indice.
 
 
-[0353A] {#pl.104.0353a}
+[353A] {#pl.104.353a}
 Ab eo tempore Eginhardus de Caroli Magni Vita iterum subjectus praelis cum Beati Rhenani an. 1542 defuncti libris III rerum Germanicarum, Basileae, 1551, fol., et cum anonymi Benedictini Annalibus regum Francorum Pippini, Caroli Magni et Ludovici Pii ab anno 751 ad 829, Coloniae, 1561, 1562, in-12; nec non in limine scriptorum de rebus Germanicis editorum a Justo Reubero, Francofurti, 1584, recusorumque Hanov., 1619, et Georgio Christiano Joannis curante, qui Reuberianam syllogen variis auctariis ornavit, et Eginhardo ex Schminckiana varias lectiones addidit, Francof., 1726, fol.; cujus tamen editionis Joanneae exempla plura 9 in incendio Francofurtensi ejusdem an. 1726 feruntur periisse. Vita et gesta Caroli Magni per Eginhartum, illius quandoque alumnum et scribam adjuratum, in Marquardi Freheri Corpore Francicae historiae veteris atque sincerae, pag. 435, Hanov. 1613, fol. Praeter editionem Lips. 1616, in-4o, cum Annalibus ab anno 741 ad 829, et praefatione comitis Nuenarii. Dicitur etiam Eginhardum edidisse et commentario illustrasse an. 1631 Christophorus Helwich, vicarius Moguntinus, qui an. 1632 rebus humanis valedixit, et Francofurti an. 1631, in-4o, vulgavit Antiquitates coenobii Laurishamensis, recusas in laudati Georgii Christiani Joannis tomo novo Scriptorum historiae Moguntinensi inservientium, Francofurti, 1727, fol. Exstat vero Vita Caroli Magni Eginhardiana in Andreae du Chesne Scriptoribus Rerum Francicarum, tomo II, pag. 93, Parisiis, 1636, fol., recensita ad quinque codices mss. Vita et conversatio gloriosissimi imperatoris Caroli regis Magni atque invictissimi Augusti, edita ab Eginhardo sui temporis impense doctissimo, nec non liberalium experientissimo artium viro, educato a praefato principe, propagatore et defensore religionis Christianae. Et cum notis Joannis Bollandi in Actis Sanctorum 28 Januarii, tom. II, pag. 877, Antwerpiae, 1643, fol., collatis duobus ms. et variis editionibus. Joannes etiam Joachimus Frantzius Argentoratensis, historiae Caroli Magni, quam ipse juvenis adhuc ex scriptoribus illorum temporum concinnavit, Eginhardi Carolum pag. 97, sed sine notis, addidit, Argentin., 1644, in-4o, cum praefatione Joannis Henrici Boecleri. Singulariter autem laudandum studium Joannis Friderici Besselii Filsena Prussi, qui Eginhardum cum eruditis annotationibus publicavit Helmstadii 1667, in-4o, ad quem deinde praestantissimus Meibomius misit lectiones codicis ms. Florentini, cujus varias lectiones annotavit etiam V. C. Tobias Eckartus in vita Alberti Stadensis, pag. 54 seqq., quem observat ex Eginhardo multa repetere ad verbum, ita ut emendando illi vel constituendae genuinae lectioni interdum utiliter inserviat. Obvia quoque Vita et gesta Caroli Magni Eginhardo scriptore in Joannis Michaelis Heineccii et Joannis Georgii Leukfeldii Scriptoribus rerum Germanicarum Francofurti, 1707, fol. Denique optimam hujus Vitae editionem debemus clariss. viro Joanni Hermanno Schminkio 10 excusam nitide et emendate Trajecti ad Rhenum 1711, in-4o. Post praemissam historicam dissertationem de vita et scriptis Eginhardi, sequitur Eginhardus ipse distributus in capita 34 cum notis integris Besselii, Bollandi atque editoris. Deinde post ineditas antea Goldasti animadversiones, et Marquardi Freheri diatribam de statura Caroli Magni ad caput Eginhardi 22 cum florum sparsionibus et notis Henrici Guntheri Thulemarii, ex editione 1682, in-12, volumen claudit Hermanni comitis Nuenarii brevis narratio de origine et sedibus priscorum Francorum, et praefatio ejusdem primae Eginhardi editioni an. 1521 praemissa ad Carolum V, et variantes lectiones ad Eginhardum ex variis ms. In bibliotheca Hohendorfiana, quae in Caesaream nuper transiit, parte III, pag. 282, memoratur Eginhardus cum notis mss. et pag. 269, Lettre de M. Pean à M. Schmincke au sujet de son édition d' Eginhard, écrite en 1712. Notes et Observations du Sr. Pean sur ladite édition d' Eginhard. In eadem Caesarea bibliotheca codices mss. Eginhardi, e quibus plura loca emendavit Lambecius tomo II, pag. 263, 323 seq., 390, atque alibi. Praeclari viri Joannis Davidis Koeleci dissertatio de bibliotheca Caroli Magni ad Eginhardi, cap. 33, prodiit Altdorfii, 1727, in-4o. Germanica 11 versione Eginhardum donavit Joannes Augustinus Egenolfus, Lipsiae, 1728, in-12o.
 
 
-[0354B] {#pl.104.0354b}
+[354B] {#pl.104.354b}
 Caetera Eginhardi scripta sunt: Epistolae 62 editae ex codice ms. Laudunensi ab Andrea du Chesne, tomo II Scriptorum de rebus Franc., pag. 695 seq., et in Joannis Weinkensii Eginhardo Vindicato et illustrato, Francofurti, 1714, fol.
 
 
-[0354C] {#pl.104.0354c}
+[354C] {#pl.104.354c}
 De translatione sanctorum martyrum Marcellini et Petri, quorum sub Diocletiano et Maximiano circa annum 303 passorum corpora ad abbatiam Seligstadensem dioeceseos Mogunt. Ordinis Benedictin. ex urbe Roma circa annum 826 adducta esse feruntur, libri IV prosa scripti, quos edidit Surius, 2 Junii, unde repetita in Actis Sanctorum, tom. I Junii, pag. 181, collata cum ms. Christinae, reginae Suecorum. Conferenda quoque eadem Acta tom. VI, pag. I seq., et qui libros Eginhardi quatuor carmine epico reddidit Johannes Weinckens., Francofurti, 1714, fol.
 Acta Martyrii eorumdem sanctorum, expressa carmine trochaico, quod incipit: Erat quidam exorcista (sanctus) Petrus nomine. Hoc sine nomine auctoris in eodem codice repertum Eginhardo tribuit Surius, ex quo idem offertur in Actis Sanctorum, Tomo I Junii, p. 174.
 
 
-[0354D] {#pl.104.0354d}
+[354D] {#pl.104.354d}
 Annales ab anno 741 ad 829, qui sub Chronici Laureshamensis nomine quibusdam veniunt, a Nuenario, aliisque sed sine nomine auctoris editi cum Eginhardo de Vita Caroli Magni, parum probabili conjectura ad Eginhardum tanquam auctorem ab Andrea du Chesne referuntur.
 Breviarium Chronologicum, sive Abbreviatio Chronici ex Beda ab orbe condito ad annum Christi 809, res brevissime percurrens ac perstringens, quam ex codice Caesareo edidit Lambecius tom. II, pag. 395, 398, atque Eginhardo deinceps vindicare conatur argumentis quibus pro captu suo vel tribuet quisque vel denegabit fidem.
 
 
-[0355A] {#pl.104.0355a}
+[355A] {#pl.104.355a}
 Rodolphi monachi de miraculis sancti Alexandri, sanctae Felicitatis filii, liber a M. Eginhardo absolutus, cum ejusdem Eginhardi Epistola ad Sundroltum presbyterum ms. apud Federicum Pacium, Lugduni Batavorum tantae antiquitatis, ut ipsum Meginharti (ita enim nomen exprimit in schedio, quod publicavit hoc ipso anno 1734) autographum esse et saeculo IX exaratum non dubitet.
 Diploma donationis loci in silva Odonawalda, an. 815, a Ludovico Pio ad Eginhardum exstat apud Reuberum in praefatione: et in Actis Sanctorum tom. I Junii, pag. 177.
 Deperdita Eginhardi sunt: Liber De adventu, moribus, bellis et superstitione Saxonum, ex quo fragmenta quaedam apud Adamum Bremensem lib. I Hist. Eccles., cap. 6 seqq.
 
 
-[0355B] {#pl.104.0355b}
+[355B] {#pl.104.355b}
 Libellus De Cruce adoranda ad Lupum Ferrariensem, qui epistola quarta ad Eginhardum, « libellum, inquit, De adoranda cruce, meo judicio utilissimum, quam meo nomini dedicastis, ut par fuit, amplexus sum. »
 Indiculus eorum ad quos exstant Eginhardi epistolae.
 
 
-[104] {#pl.104.104}
+[104] {#pl.104.104.2}
 A misso Dominico, 22. Amalhario, 3. Ansgiso, 1. Blidtrhut sorori, 15. Magno Domino servus modicus, 42. Dominae, 40. Egilolfo et Humberto, 6. Episcopo, 31. Eremberto vicedomino et Luithardo presb., 12. Ev. S. S., 26. G. comiti atque optimati, 45. N. W. et G., 61. Gobeino comiti, 9. Gerwardo, 14. Gozberto abbati, 2. Hattoni comiti, 16. Hermengardi imperatrici Augustae, 62. N. 24, 32, 36, 38, 47, 48, 50, 51, 53, 55, 56, 58. Hetti archiepiscopo, 10. Hludovici imp., 19, 20, 21, Ad Emeritanos, 39. Hirabano abbati (Fuldensi), 17. Hruotberto comiti, 11. Humberto et Egilolfo, 6. Jacobo episcopo, 5. Ad Lotharium imperatorem admonitio, 34. Luithardo presbytero et Eremberto vicedomino, 12. Lupo Ferrariensi. Eginhardi epistola tertium locum occupat inter epistolas Lupi a Baluzio illustratas, ut Lupi ad Eginhardum, quem praeceptorem suum vocat, sunt prima, secunda, quarta, quintaque. Magistro et praecipuo capellano domnae imperatricis, 59. Marchrado vicedomino, 18. Hunc puto Marcwardum, cujus mentio in Lupi epistola quinta. Missis imperatoris comiti, judici, 33. Venerabili, 25. Comiti, 27, 28, 56, 57. Summi Dei sacerdoti, 29. Abbati. 35, 46, 54, Vicedomino, 37. Episcopo, 43. Optimati, 49. Presbytero et vicedomino, 52. R. G. R. O. episcopo, 8. Otgario archiepiscopo, 4. Popponi comiti, 7, 13. E. E. S. S., 44. M. V., 60. Vicedomino, 23. Vide Eremberto. Vussin, 30. N. W. et G. 61.
 
 
-[0356B] {#pl.104.0356b}
+[356B] {#pl.104.356b}
 Nemo hucusque prodidit, quid rei sit libellus Eginhardi de Psalmis, qui legitur in catalogo vetustissimo Bibliothecae Bobiensis vulgato a Muratorio Antiq. med. aevi tom. III, pag., 822, his verbis, Libellus Einardi de Psalmis. In bibliotheca Caesarea vidi ego libellum Psalmorum dono missum a Carolo Magno rege ad Adrianum papam I, cui apparatus quidam in libros sacrae Scripturae praemittitur. Praecedunt omnia versus more epistolae, quam dedicatoriam dicimus. Num forte haec omnia praeter versus ab altero utique auctore dictatos Alcuino tribuenda sunt? Viderint docti.
 
 
-[104] {#pl.104.104}
+[104] {#pl.104.104.3}
 Vide illustris Leibnitii Epistolas ad diversos, pag. 391. D. Nicolai Hieronymi Gundlingii Otia, tom. II, pag. 302 seq. Ita vocatur ab Odilone in historia translationis S. Sebastiani martyris. D. Teulet, in sua editione Eginhardi Operum, quae Parisiis duobus voluminibus in lucem prodiit an. 1840, negat Eginhardum Caroli Magni unquam fuisse generum, archicapellanum, cancellarium et palatii regalis notarium, sed operum publicorum ducem ( chef des travaux publics ). Consule, si placet Notitiam in Eginhardum tom. II editionis supradictae, pag. V. [EDIT]. Acta Eruditorum, edita Germanice parte 26 et 27, tom. III, p. 143, 210. Bibliothèque Raisonnée, tom. VII, pag. 114 seq. Confer laudati Gundlingii Otia, tom. II, p. 213 seq. Sunt nonnulli, inquit laudatus Schminkius, qui hanc Vitam Caroli Eginhardo abjudicant, et Alcuino tribuunt, ut ms. Cajogonvillense, Albericus monachus ad annum 770. Blondus, Petrarcha, etc. Sed in errorem deducti videntur, quod et Alcuinus res gestas Caroli conscripserit, ut doctissimus Duchesnius ex ms. Moissiacensi in fine hujus libri notavit, quos fetus ignorantia inter se permutarunt ac confuderunt, tot enim exstant mss. quae Eginharti nomen praeferunt, tot scriptores, qui in rebus Caroli cum κατὰ πόδα sequuntur et auctorem agnoscunt, ut nullum de genuino hujus libelli parente relinquatur dubium. Quibus accedit Lupus, abbas Ferrariensis, testis omni exceptione major, qui in Epistola sua prima ad Eginhartum, quam certissime librum hunc vero suo auctori vindicat. Gelehrte Zeitungen anno 1726, pag. 533 et 741. Acta Eruditorum an. 1711, pag. 529. Memoirs of literature, tom. I, pag. 229. History of the works of the learned, 1711, p. 429. Metaphrasis Vitae Caroli Magni versibus Teutonicis, sed ex alio Latino scriptore quam Eginhardo adornata ante annos quadringentos, ms. in Bibliotheca Caesarea teste Lambecio tomo II, pag. 385 seq. In Bibliotheca Gothana vide Rev. D. Ernesti Sal. Cypriani Catalogum mss. pag. 104 seq. Titulus libri: Daz ist der Kunc Karl, dem dient Rome unde Arl.

@@ -1,32 +1,31 @@
 ---
-id: pl.006.6022
-sigla: pl.6.propositions-of-lactantius-to-be-read-with-caution
+id: pl.006.6022.la
+work: pl.006.6022
 title: "Propositions of Lactantius to be read with caution"
-work: "Propositions of Lactantius to be read with caution"
 creator: "Isaeus, Josephus"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 6"
-columns: "6–0094C"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 6"
+columns: "6–94C"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6022.xml)"
 status: current
-anchors: "sigla.reference — {#pl.6.colN}"
+anchors: "migne-column — {#pl.6.colN}"
 ---
 
 # Propositions of Lactantius to be read with caution
 
 **Author**: Isaeus, Josephus  
 **Series**: PL 6  
-**Columns**: 6–0094C  
-
+**Columns**: 6–94C  
 [6] {#pl.6.6}
 Propositiones Lactantii caute legendae
 PROPOSITIONES QUAE IN LACTANTIO REPERIUNTUR AD FIDEM PERTINENTES, A CATHOLICIS CAUTE LEGENDAE, IN NOTIS, VEL PIO SENSU EXPLICATAE, VEL CONFUTATAE, EX EDITIONE ISAEI DESUMPTAE.
 Eae sunt numero quatuor et nonaginta: loca vero, ubi toto in opere sparsim antehac periculose legebantur, supra centum et septuaginta.
 
 
-[0091B] {#pl.6.0091b}
+[91B] {#pl.6.91b}
 1. Deum, amotis Angelis, solum vel solitarium esse, lib. I Institut., cap. 7; lib. IV, cap. 8.
 2. Deum Angelos, vel homines genuisse, lib. I, cap. 7; lib. II, cap. 13.
 3. Deum ex se ipso genitum, factum, vel procreatum esse, lib. I, c. 7; lib. II, c. 9.
@@ -37,7 +36,7 @@ Eae sunt numero quatuor et nonaginta: loca vero, ubi toto in opere sparsim anteh
 8. Hominem esse hominis animam: corpus autem hominis animae ipsius vas, receptaculum, hospitium, domicilium, vestem, indumentum esse, lib. II, c. 2, 3 et 13; lib. III, c. 18; lib. IV, c. 24 et 26; lib. V, c. 22; lib. VII, c. 12; lib. de Opificio Dei, c. 1, 4 et 20.
 
 
-[0091C] {#pl.6.0091c}
+[91C] {#pl.6.91c}
 9. Brutis rationem inesse, et ab homine sola religione differre, lib. II, c. 3 et 9; lib, III, c. 10; l. VII, c. 9; lib. de Ira Dei, c. 7.
 10. Sapientiam omnibus hominibus aequaliter a Deo datam esse, lib. II, c. 8; lib. III, c. 25.
 11. Deum ad excogitandum prudentissimum esse, lib. II, c. 9. (Vide p. 143, not. ad lin. 5.)
@@ -50,7 +49,7 @@ Eae sunt numero quatuor et nonaginta: loca vero, ubi toto in opere sparsim anteh
 18. Corpus hominis esse animae septum, vinculum, laqueum, custodiam, carcerem, l. II, c. 9; l. VII, c. 2, 5, 8, 12. Haec jam supra, propositione 8.
 
 
-[0092B] {#pl.6.0092b}
+[92B] {#pl.6.92b}
 19. Duo principia, et duos rerum duces esse, alterum bonarum, alterum malarum, l. II, c. 10, 15, 18; l. VI, c. 3 et 6.
 20. Animae materiam in calore esse, l. II, c. 10.
 21. Animam humanam ignem esse, I. II, c. 13.
@@ -62,7 +61,7 @@ Eae sunt numero quatuor et nonaginta: loca vero, ubi toto in opere sparsim anteh
 27. Eis Deum praecepisse, ante omnia, ne terrae contagione maculati substantiae coelestis amitterent dignitatem, ibid.
 
 
-[0092C] {#pl.6.0092c}
+[92C] {#pl.6.92c}
 28. Eos subinde a diabolo ad vitia pellectos, et mulierum congressibus inquinatos fuisse, ibid.
 29. Idcirco propter eorum peccata non ultra receptos in coelum, in terram decidisse, ibid.
 30. Eorum autem filios, quia neque Angeli, neque homines fuerunt, sed mediam quamdam naturam gerentes, nec ad inferos nec in coelum receptos fuisse, ibid.
@@ -76,7 +75,7 @@ Eae sunt numero quatuor et nonaginta: loca vero, ubi toto in opere sparsim anteh
 38. Animae humanae originem e coelo esse, l. II, c. 19, l. VII, c. 9 et 12.
 
 
-[0093A] {#pl.6.0093a}
+[93A] {#pl.6.93a}
 39. Coelum, terram, mundum denique rotundae, sive orbicularis figurae non esse, l. III. c. 24.
 40. Diabolum non statim post transgressionem ad poenam detrusum, sed in hunc mundum manere permissum, etc., l. III, c. 29; l. VII, c. 26.
 41. Divina providentia aversos fuisse philosophos, ne scire possent veritatem, l. IV, c. 2.
@@ -88,7 +87,7 @@ Eae sunt numero quatuor et nonaginta: loca vero, ubi toto in opere sparsim anteh
 47. Angelos Dei spiritus esse ex Dei naribus tacite prolatos, l. IV, c. 8.
 
 
-[0093B] {#pl.6.0093b}
+[93B] {#pl.6.93b}
 48. Hominis spiritus dissolubiles esse, l. IV, c. 8.
 49. Christum, cum carnem humanam sumpsit, hominem induisse, gessisse, l. IV, c. 10.
 50. Christum passum esse anno quinto decimo Tiberii Caesaris, lib. IV, c. 10.
@@ -98,7 +97,7 @@ Eae sunt numero quatuor et nonaginta: loca vero, ubi toto in opere sparsim anteh
 55. Hierosolymam a Salomone conditam fuisse, l. IV, c. 13 et c. 18.
 
 
-[0093C] {#pl.6.0093c}
+[93C] {#pl.6.93c}
 56. Christum mediam inter Deum et hominem substantiam gessisse, sive medium inter Deum, et hominem esse, l. IV, c. 13 et c. 25.
 57. Christum Deum et hominem fuisse ex utroque genere permistum, l. IV, c. 13.
 58. Christum initio adolescentiae suae baptizatum fuisse, l. IV, c. 15.
@@ -112,7 +111,7 @@ Eae sunt numero quatuor et nonaginta: loca vero, ubi toto in opere sparsim anteh
 66. Patrem a Filio fieri, et Filium vicissim a Patre, l. IV, c. 29. ( Haec etiam plano sensu explicantur: quod enim constituit patrem, vel paternitatem est filius vel filiatio; sicut paternitas constituit filiationem. )
 
 
-[0094A] {#pl.6.0094a}
+[94A] {#pl.6.94a}
 67. Usum luminum in templis supervacuum, l. VI, c. 2.
 68. Qui sciens peccat, apud Deum veniam non habere, l. VI, c. 13.
 69. Qui ab operibus malis abstinet, satis justum esse, l. VI, c. 13.
@@ -123,7 +122,7 @@ Eae sunt numero quatuor et nonaginta: loca vero, ubi toto in opere sparsim anteh
 74. Deum corpore praeditum esse, lib. VII, cap. 5, Epitom. 10, de Ira Dei, 2 et 18, de Opific. 2 et 8.
 
 
-[0094B] {#pl.6.0094b}
+[94B] {#pl.6.94b}
 75. 76. Mentem humanam in quiescentibus somno sopiri, in furiosis penitus extingui, contagio corporeae imbecillitatis aegrescere, lib. VII, cap. 12, Opific. cap. 18.
 77. Animam humanam emissam corporis claustro ad sedem suam revolare, l. VII, c. 12.
 78. Mundum sex millibus annorum duraturum, l. VII, c. 14 et 25 Epitom., c. 11.
@@ -134,7 +133,7 @@ Eae sunt numero quatuor et nonaginta: loca vero, ubi toto in opere sparsim anteh
 83. Post praedicationem illius prophetae Antichristum oriturum, l. VII, c. 17.
 
 
-[0094C] {#pl.6.0094c}
+[94C] {#pl.6.94c}
 84. Malo spiritu Antichristum generatum iri, l. VII, c. 17.
 85. Impios non resurrecturos in judicium, l. VII, c. 20.
 86. Animam humanam spiritum esse, et ideo corpore exutam parem levibus ventis esse, lib. VII, c. 20.

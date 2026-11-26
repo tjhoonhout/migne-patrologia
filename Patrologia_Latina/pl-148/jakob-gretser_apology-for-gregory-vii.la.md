@@ -1,344 +1,343 @@
 ---
-id: pl.148.5317
-sigla: pl.148.apology-for-gregory-vii
+id: pl.148.5317.la
+work: pl.148.5317
 title: "Apology for Gregory VII"
-work: "Apology for Gregory VII"
 creator: "Jakob Gretser"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 148"
-columns: "148–0220C"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 148"
+columns: "148–220C"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5317.xml)"
 status: current
-anchors: "sigla.reference — {#pl.148.colN}"
+anchors: "migne-column — {#pl.148.colN}"
 ---
 
 # Apology for Gregory VII
 
 **Author**: Jakob Gretser  
 **Series**: PL 148  
-**Columns**: 148–0220C  
-
+**Columns**: 148–220C  
 [148] {#pl.148.148}
 Apologia pro Gregorio VII
 APOLOGIA PRO GREGORIO VII CONTRA SECTARIOS In qua insunt hactenus inedita quaedam pro eodem pontifice opuscula BERNALDI Constantiensis presbyteri, Auctore et editore Jacobo GRETSERO, Societatis Jesu theologo.( Opp. tom. VI, pag. 6.)
 Incredibile prorsus et inexplicabile est, quanto odio hodierni novatores in pontifices Romanos, priscos juxta ac recentiores ardeant; et quot modis hoc suum non humanum, sed plane Tartareum odium testentur, palamque faciant; in quibus primum locum obtinent mendacia, maledicta, convicia, figmenta, commenta innumerabilia, quibus omnes propemodum libros suos complent ac inferciunt; tam immodice et impotenter, ut multi ex horum officina profecti libri nil videantur aliud esse quam unum quoddam perenni et nusquam interrupto filo contextum mendacium et convicium. Nec ullius superi vel inferi reverentia moveri se sinunt, ut moderatius agant, et sobrii hominis cogitationem vel ad punctum temporis suscipiant; et quamvis apertissimae falsitatis convincantur, et in manifestariis pseudologiis et loedoriis deprehendantur, nullum tamen ruboris signum edunt, sed calumnias, etsi ab omni vero alienissimas, ingerunt, oggerunt, occinunt, recinunt, privatimque et publice ingeminant, ut pontifices Romanos omnibus exosos invisosque efficiant, memores illius Dolus an virtus, falsitas an veritas, quis in hoste requirat?
 
 
-[0189B] {#pl.148.0189b}
+[189B] {#pl.148.189b}
 Quanquam autem vix inveniatur haereticus, praesertim verbi praeco, et sectae suae per scriptorum monumenta propugnator, qui in hac arte non excellat, omnibus tamen, ut omnium primus, palmam praeripuit Lutherus, cujus chartae usque adeo maledicentia in summos pontifices refertae sunt, ut vix me capiam prae admiratione, quomodo fiat, ut ullus mortalium maledicentissimo et furiosissimo huic conviciatori fidem habeat? Quid, fidem habeat? imo et locum inter prophetas et propemodum inter ipsos evangelistas et apostolos concedendum suffragio suo decernat. Non longe abierim. Vel ultimum Lutheri librum De papatu per diabolum fundato et erecto inspice; quem vicinus jam et maturus Stygi composuit et in publicum dedit; qui nihil aliud est nisi continuus quidam in papam furor, isque nec humanus, nec belluinus, sed plane diabolicus, ita ut nulla dubitatio me teneat, ipsum salutis nostrae capitalem hostem, et omnium calumniatorum archistrategum et progeneratorem, libri hujus parentem esse: et quaecunque in eo continentur, Lutherum, dictante diabolo, in chartam retulisse.
 
 
-[0189C] {#pl.148.0189c}
+[189C] {#pl.148.189c}
 Verum enim vero fremant isti, frendeant, insaniant, manus, pedes, calces et capita demum sua in petram, super quam sedes apostolica fundata est, illidant; qui habitat in coelis, irridebit eos, et Dominus subsannabit eos (Psal. II) . Conviciis tonent, fulminent, fulgurent, millenis maledictis et mendacissimis figmentis apostolicae sedis antistites lacerent ac lancinent; nos cum D. Augustino lib. II Contra Petilianum, cap. 51, palam et intrepide illis recinimus: Cathedra quid tibi fecit Ecclesiae Romanae, in qua Petrus sedit, et in qua hodie Anastasius (Paulus V) sedet: vel Ecclesiae Hierosolymitanae, in qua Jacobus sedit, et in qua hodie Joannes sedet: quibus nos in catholica unitate connectimur, et a quibus vos nefario furore separastis? Quare appellas cathedram pestilentiae, cathedram apostolicam? si propter homines, quos putas legem loqui, et non facere, nunquid Dominus Jesus Christus propter Pharisaeos, de quibus ait: « Dicunt enim, et non faciunt; » cathedrae in qua sedebant ullam fecit injuriam? Nonne illam cathedram Moysi commendavit, et illos, servato honore cathedrae, redarguit? Ait enim: « Super cathedram Moysi sedent: quae dicunt facite; quae autem faciunt, facere nolite: dicunt enim, et non faciunt. » Haec si cogitaretis, non propter homines quos infamatis blasphemaretis cathedram apostolicam, cui non communicatis, sed quid est aliud quam nescire quid dicere, et tamen non posse nisi maledicere?
 
 
-[0190B] {#pl.148.0190b}
+[190B] {#pl.148.190b}
 Porro ut aliqui vita et moribus minus laudabiles et commendabiles cathedram Petri obtinuissent, vel tenuissent, quid inde? Quandoquidem de praepositis mali, ut ait S. Augustinus, epist. 166, securam fecit plebem suam, ne propter illos doctrinae salutaris cathedra deseratur, in qua coguntur etiam mali bona dicere. Neque enim sua sunt, quae dicunt; sed Dei, qui in cathedra unitatis doctrinam posuit veritatis. Etiamsi in illum ordinem episcoporum, inquit idem S. Augustinus, epist. 165, qui ducitur ab ipso Petro usque ad Anastasium (Paulum V) , qui nunc eamdem cathedram sedet, quispiam traditor (improbus) per illa tempora subrepsisset, nihil praejudicaret Ecclesiae, et innocentibus Christianis, quibus Dominus providens ait, de praepositis malis: « Quae dicunt facite, quae autem faciunt nolite facere.
 
 
-[0190C] {#pl.148.0190c}
+[190C] {#pl.148.190c}
 Memento, inquit S. Augustinus lib. II Contra Petilianum, cap. 47 et 61, sacramentis nil obesse mores malorum hominum, quo illa vel omnino non sint, vel minus sancta sint, sed ipsis malis hominibus, ut haec habeant ad testimonium damnationis, non ad adjutorium sanitatis. Hinc propter Pharisaeos facinorosos et improbos, non praecepit Dominus deseri cathedram Moysi, in qua utique figurabat suam; dicens quippe illos super cathedram Moysi sedentes dicere et non facere; monet tamen populos facere quae dicunt et non facere quae faciunt: ne cathedrae sanctitas deseratur, et propter pastores malos, gregis unitas dividatur. Praesertim cum ex tot pontificibus paucissimos sectarii designent, quibus nominatim scelera et flagitia objectent, idque non ex certis probatisque testibus et auctoribus, sed ex illis, quibus veritas in postremis erat; qualis nostra aetate sectarii illi potissimum, qui res gestas pontificum sese litteris commendare professi sunt, inter quos Balaeus Latine, et Nigrinus Germanice suis in operibus plures mendacissimas fabulas de pontificibus confinxerunt, vel a sui similibus ardelionibus confictas chartis intexuerunt, et ad posteros suos transmiserunt, quam noctu, cum sudum est, stellae in coelo luceant; quibus contumeliis et criminationibus impulsae et ventilatae leves paleae extra aream Dominicam evolant et avolant; non item ii, quorum pedes supra petram statuti et firmati sunt, quae crimina et scelera, si etiam vera et praesentia videremus, inquit S. Augustinus, epist. 162, ad episcopos Donatistarum, et zizaniis propter frumenta parcentes, pro unitate toleraremus, non solum nulla reprehensione, sed etiam non parva laude nos dignos diceret, quicunque Scripturas sanctas non corde surdus audiret. Tolerat Aaron multitudinem idolum exigentem, et fabricantem, et adorantem. Tolerat Moyses adversus Deum tot millia murmurantia, et toties offendentia sanctum nomen ejus. Tolerat David Saulem persecutorem suum, sceleratis moribus coelestia deserentem, magicis artibus inferna quaerentem occisum vindicat. Christum etiam Domini propter sacramentum venerandae unctionis appellat. Tolerat Samuel nefandos filios Heli perversosque filios suos, quos populus, quia tolerare noluit, divina auctoritate accusatus, divina severitate corruptus est. Tolerat denique ipsum populum superbum, contemptorem Dei. Tolerat Isaias, in quos tam multa vera crimina jaculatur. Tolerat Jeremias, a quibus tanta perpetitur. Tolerat Zacharias Pharisaeos et Scribas, quales illo tempore fuisse Scriptura testatur. Scio, me multos praetermisisse: legant, qui volunt; legant, qui possunt eloquia coelestia; invenient omnes sanctos Dei servos, et amicos semper habuisse, quos in suo populo tolerarent, cum quibus tamen, illius temporis sacramenta communicantes, non solum non inquinabantur. sed etiam laudabiliter sustinebant, studentes, sicut ait Apostolus, « servare unitatem spiritus in vinculo pacis (Ephes. IV) . » Attendant etiam post Domini adventum, ubi multo plura hujus tolerantiae per totum orbem inveniremus exempla, si omnia scribi, et in auctoritatem redigi potuissent: tamen haec ipsa, quae habemus, advertite. Tolerat ipse Dominus Judam, diabolum, furem et venditorem suum: sinit accipere inter innocentes discipulos, quod fideles noverunt, pretium nostrum. Tolerant apostoli pseudoapostolos, et inter sua quaerentes non quae Jesu Christi; Paulus, non sua quaerens, sed quae Jesu Christi, cum gloriosissima tolerantia conversatur. Haec pulcherrime S. Augustinus.
 
 
-[0192A] {#pl.148.0192a}
+[192A] {#pl.148.192a}
 Si ergo unitatis et concordiae gratia, ut schisma vitetur, malae oves tolerari debent, quanto magis eum ob finem ferre oportebit malum pastorem, si quando obtingat?
 Nec verbis et libris solum injuriosissimis et contumeliosissimis in pontifices Romanos haeretici desaeviunt, sed et sculpturis, caelaturis, statuis, imaginibus, picturis turpissimis, et quarum aliquas nullus honestus oculus absque rubore vultus intueri queat. Nimirum sectarii mutuantur ab ethnicis, haereticis et schismaticis non tantum perversas opiniones et perniciosa dogmata sed etiam criminandi, et tam profana quam sacra subsannandi libidinem, praesertim illam, quae Ecclesiae praesules et ordines picturis et imaginibus incessit; idque, ut demonstrem, non repetam veterem illum in frustrandis bestiis mercenarium noxium, qui, ut est apud Tertullianum in Apologetico: Picturam proposuit cum ejusmodi inscriptione: Deus Christianorum ononychites. Is erat auribus asininis, altero pede ungulatus, librum gestans, et togatus: dicere enim possent novatores, factum hoc cessisse in ignominiam ipsius Christi; quasi, quae ipsi, pari propemodum ludificatione commiserunt in vicarium et servos Christi, non redundent in contemptum Christi. Sed praeteribo, ut dicebam, mercenarii hujus nequitiam, ut ex Niceta vitam Ignatii patriarchae Constantinopolitani conscribente planum faciam, istos verissimos et plane germanos imitatores esse Photii et Photianorum schismaticorum, in primis Gregorii Syracusani, qui, ut sanctum Ignatium, verum et legitimum patriarcham, omnibus exosum invisumque redderent et de sede deturbarent, infinitas adversus illum criminationes commenti sunt, composito etiam libro, non sine contumeliosis imaginibus, opera Gregorii Syracusani pictoris et fictoris egregii concinnatis, de quibus haec, quae sequuntur, jam jam nominatus Nicetas:
 
 
-[0192D] {#pl.148.0192d}
+[192D] {#pl.148.192d}
 Ut vero omnis iniquitas, quae contra sanctum illum Ignatium fuerat perpetrata, manifestior fieret, Deus, « qui comprehendit sapientes in astutia eorum, et consilia pravorum dissipat (Job V, 13) , » in Basilii imperatoris animum consilium ingerit, ut mittat ad Photium, et omnia scripta, quae a patriarchio discedens acceperat, absque ulla temporis mora, ut mitteret, ei praeciperet. Ille vero jurejurando affirmabat, licet falso, nihil tale se inde accepisse propter festinationem recedendi. Dum vero haec a Photio praeposito Bahanae dicerentur, ipsius Photii famuli magna cum festinatione septem saccos scripturarum plenos, plumbeo sigillo signatos ad Calamonem illi propinquum locum transtulerunt, occultandi causa. Quod cum famuli praepositi vidissent, et ab eorum manibus illos abstulissent, ad imperatorem attulerunt. Quibus apertis, inveniunt duos libros auro et argento deforis bracteatos, et serico tectos, intus vero litteris valde pulchris et ornatis descriptos; quorum alter continebat septem actiones synodicas, quae nunquam exstiterunt nec actae sunt, adversus Ignatium; sed tantum diabolico consilio frustra sunt excogitatae, et singularum actionum haec, quae sequuntur, initio depicta habebantur, opera videlicet, Syracusani illius Gregorii cognomento Asbestae. Erat enim bonus ille vir pingendi peritus, puto pro additamento suorum malorum. Et depictus ibi erat Ignatius.
 
 
-[0193B] {#pl.148.0193b}
+[193B] {#pl.148.193b}
 In prima quidem actione Ignatium depinxit, qui trahebatur et vapulabat. Supra vero illius caput ita scripsit: DIABOLUS. Non horruisti blasphemiae excessum? Si enim patremfamilias Beelzebub vocavit, quid facere debebat familiaribus ejus? (Matth. X, 25.)
 In secunda iterum actione Ignatium depinxerat sputis conspurcatum, magna vi tractum, cujus inscriptio talis erat: PRINCEPS PECCATI.
 In tertia vero actione Ignatium exauctoratum pinxerat, et ejus inscriptio haec erat: FILIUS INIQUITATIS.
 In quarta itidem actione, eumdem Ignatium anathemate atque exsilio damnatum posuit, et inscriptio erat: SIMON MAGUS.
 
 
-[0193C] {#pl.148.0193c}
+[193C] {#pl.148.193c}
 In principio deinde quintae actionis vinculis Ignatium circumdatum pinxerat et vinctum, cujus erat inscriptio: EXTOLLENS SE SUPER OMNE QUOD DICITUR DEUS.
 In sexta vero actione depinxit Ignatium damnationi traditum; ejus est inscriptio: ABOMINATIO DESOLATIONIS.
 In septima tandem et extrema actione depinxit Ignatium protractum, ut illi caput amputaretur; et inscriptio talis erat: ANTICHRISTUS.
 An non vides, amice lector, prodromos sectariorum nostrorum, imo doctores et magistros? An non sicut illi olim Ignatium, ita hodierni novatores; Ecclesiae catholicae praesules, praesertim summum pontificem, ignominiose et probrose depingunt? Picturisque probrosissima quaeque scommata adjungunt. Videsis, oro, imaginem illam papae, quae frontispicio ejus libri, qui Apiarium inscribitur, praefixa est. Vide illam, quam praeposuit Spannenbergerus, praedicans Lutheranus famoso libello, cui titulum fecit: Wider die bosen Sitten ins Teuffels-Kahrnoffelspihl. Item illam, quae apparet in vestibulo libri, cui nomen, das Wolffgesang. In tomis Latinis et Germanicis Lutheri invenies Papasellum, commentariis Philippi illustratum, quem Illyricus pro cognatione et affinitate sua cum illo, denuo separatim evulgandum, et novis glossis, vel potius calumniis et mendaciis illustrandum censuit.
 
 
-[0193D] {#pl.148.0193d}
+[193D] {#pl.148.193d}
 Quid dicam de Passionali Lutheri, quod exstat, tom. I novorum operum German. Lutheri, quae Aurifaber collegit? Ejusdem farinae est Passio illa Christi, ubi Pontifex, cardinales, episcopi, monachi Caiphae, Annae, Pilati, Herodis, lictorum et carnificum Christi personas gerunt.
 
 
-[0194A] {#pl.148.0194a}
+[194A] {#pl.148.194a}
 Anno 1527 evulgavit impius Paracelsus triginta imagines dedecoris et probri in pontificem Romanum plenissimas. Exstant in Appendice ad tomum X Operum Paracelsi. Quarum ne ipse auctor videretur, commentus est, se eas nescio quibus in antiquis monumentis vel parietibus invenisse, quas hoc ipso anno 1608 fanaticus quidam sectarius Joannes Rudrauff in commentitio illo suo de cometa anni superioris commentario (quem jure omnis stultitiae et vesaniae promptuarium appellaveris) rursus in lucem protulit, et vanissimis exegesibus illustratum scilicet ivit.
 
 
-[0194B] {#pl.148.0194b}
+[194B] {#pl.148.194b}
 Retulit easdem cum Paracelsi adnotationibus, notisque marginalibus Adami Durischii, et exegesibus Joannis Adrasderi, terrae filii, ignobilis sectarii, in suum duodecimum Centenarium Joannes Wolfius, qui id unicum curae studioque habuit ut quidquid usquam in pontifices, episcopos, monachos, moniales, totumque ecclesiasticorum et religiosorum statum et ordinem probrosum ac contumeliosum legerat, audierat vel ab aliis acceperat, id in unum fascem comportaret ac colligaret, ut scurris et sannionibus semper esset in promptu copiosa materia, quotiescunque linguam vel stylum in pontificem et alios stringere lubet; quando autem non lubet? Nec refert quod Paracelsus, Wolfius et hujus tribus alii nomen Joachimi abbatis praetexerunt, quia nemo ignorat istos sic esse fictos et factos ut sub aliorum nominibus, quasi velamentis, suam nequitiam et improbitatem, quantum fieri potest, operiant. Nec dissident ab his vaticinia triginta Joachimi abbatis, ut vocat Wolfius, centenario mendaciorum duodecimo, contumeliosis imaginibus, haereticorum studio, expressa.
 
 
-[0194C] {#pl.148.0194c}
+[194C] {#pl.148.194c}
 Ejusdem generis est ejusdem Paracelsi Prognosticatio triginta duabus figuris seu imaginibus constans, quam a Schramo, praedicante Neoburgico, ex Germanico in Latinum sermonem translatam idem Wolfius decimo sexto mendaciorum et calumniarum suarum centenario intexuit, ut et antitheses Christi et Antichristi, a nescio quo sectario, Simone Rosario maledicentissimis versibus compositas, additis nefariis et flagitiosis iconismis, ut odium papae, quem fanaticus poetaster semper Antichristum et Plutonem appellitat, per ipsos oculos profundius in lectorum et spectatorum mentes delabatur. Quo etiam pertinet gemina effigies Julii II pontificis, anno 1512 et 1513, et duplex illa quam Wolfius exhibet anno Christi 1580, nimirum, in decimo sexto impudentiae haereticae centenario, utramque effinxit Wolfius, ex epistolis Bezae, testis fide dignissimi, scilicet qui, ut omnem suspicionem novi plasmatis devitet, antiquitatem comminiscitur, quae forsan aetatem nostram non transcendit; aut si transcendit, ab aliquo Wiclevista, vel Hussita descendit.
 
 
-[0195A] {#pl.148.0195a}
+[195A] {#pl.148.195a}
 Mirum dictu! novatores nostros, quando sculpturam, picturam, vel caelaturam quampiam inveniunt, oculos nunquam ad se et suos reflectere, sed e vestigio ad pontificem et pontifici addictos, praesertim sacerdotes et monachos recurrere, totumque illud symbolum de his, non de se et suis interpretari. Tales sunt illae imagines, quas in decimo sexto mendaciorum suorum centenario, et Lutherano Herbrando refert et explicat Wolfius, inventas, si non mentiuntur novatores, Argentorati in primario templo. Cur enim asinus stans ad aram catholicum sacerdotem, divini sacrificii mysteria peragentem, significet, et non potius praedicantem mensae suae astantem, et Lutheranae vel Calvinianae coenae fercula coquentem, maxime talem qui, ut orthodoxorum sacerdotum simius, vestibus certis indutus, missam Germanicam celebrat, ut in nonnullis ubi Lutheranismus regnat, urbibus fieri solet. Tu dicis esse sacrificum. Ego praedicantem esse contendo, et evincam cum evictionis tempus venerit.
 
 
-[0195B] {#pl.148.0195b}
+[195B] {#pl.148.195b}
 Pari modo asinum ex libro, quem catus tenet, mysteria, quae non ego, sed praedicantes norunt, lectitantem, aio esse praedicantem, seu Lutheranum seu Calvinianum. Nec alios quam istos repraesentat illa imago, in qua porcus et hircus gestant funus, vulpem scilicet dormientem. Eodem spectat illa quae ursum aquae consecratae urceum gestantem; et lupum crucis bajulum, ac leporem daduchum, et ut voce ecclesiastica utar, ceroferarium nobis exhibet. Omnia haec aptissime in praedicantes quadrant, ut facili labore ostendi posset, si res et occasio ferret.
 
 
-[0195C] {#pl.148.0195c}
+[195C] {#pl.148.195c}
 Eosdem ad vivum repraesentat effigies, quam ibidem Wolfius, seu Lupus, nomini suo consentaneis moribus praeditus fabulator, ex Herbrando lectorum oculis contemplandam proposuit. Lupus indutus cuculla monastica (in cujus capputio ab humeris dependente anser prominet) in suggestu stat, prioribus pedibus, quasi manibus librum tenens, ex quo nonnulla recitare videtur, mihi equidem ignota, sed Wolfio et Herbrando, aliisquae lupinae linguae gnaris notissima. Infra cathedram vulpecula adest, quasi in insidiis. E regione anseres complures, singuli rostris suis rosaria tenentes, et Lupo concionanti auscultantes. Astat et juxta anseres quasi custos, fatuus in suo habitu. Elegans profecto Lutheranorum et Calvinianorum praedicantium inconismus et delineatio. Qui volet, commentarium adjungat, reperiet uberem commentandi materiem.
 
 
-[0195D] {#pl.148.0195d}
+[195D] {#pl.148.195d}
 Quam bene Wolfius suam operam locasset, si haec talia τυπώματα et ἔκτυπα, eo quo spectant, hoc est ad suos praedicantes, retulisset. Nunc quid aliud egit quam quod se incredibili calumniandi pruritu arsisse palam ostendit? Et tamen tomos suos Lectionum memorabilium et reconditarum titulo venditat? Anne lectio memorabilis, legere et coacervare ea, quae quivis ex infimae plebis caemento in papas, sacerdotes, monachos et moniales exspuit? An lectio recondita, colligere et in unum cumulum conglobare, quidquid infamium chartarum ab ullo unquam propemodum scurra foras protrusum et in vulgus datum fuit? Recondita sane lectio evolvere talium tenebrionum fimeta, oleta, cloacas, et quidquid sordium continent; id studiose egerere, inque faciem et os lectorum et spectatorum ingerere.
 
 
-[0196A] {#pl.148.0196a}
+[196A] {#pl.148.196a}
 At misso nunc aliquandiu immani isto Lupo, seu Wolfio, de imagine Babylonicae meretricis bestiae septem capitibus, et decem cornibus praeditae insidentis, et poculum aureum manu tenentis, mora mera fuerit dicere. Nil certius est apud sectarios quam hac effigie papam Romanum ad vivum repraesentari. Quapropter nusquam non est obvia, procumbentibus ante eam, venerationis et adorationis gratia, ipsis terrarum regibus et imperatoribus, nec absterret eos, quamvis in imperio degentes, ab hac sacrilega temeritate catholici imperatoris metus et reverentia, quia jam pridem omnem metum ex pectore omnemque reverentiam ex vultu absterserunt.
 
 
-[0196B] {#pl.148.0196b}
+[196B] {#pl.148.196b}
 Quo animo Lutherus in papam, cardinales, episcopos totumque ecclesiasticum ordinem fuerit, planum testatumque facit cum alias saepissime, tum in libro illo diabolico contra Papatum, de quo supra; ubi ita furit Islebius Furippus, interprete ex Germanico Matthaeo Judice, clamosissimo et seditiosissimo praedicante: Nunc agite, o Caesar, reges, principes, et magnates, et quicunque prehendere potestis, apprehendite. Maledicta sit manus otiosa et ignava. Et primum eripite pontifici Romam, Romandiolam, Urbinum, Bononiam, et omnia quae tenet et possidet eo nomine quod pontifex sit; nam ille est possessor pessimae fidei; mendaciis ac fraudibus acquisivit omnia. At, quid dico mendaciis et caedibus? Imo blasphemiis suis, et idololatriis imperio Romano subtraxit, et eripuit, et sibi subjecit, et mercedis loco sua superstitione innumeras animas ad inferos deduxit, sicut ipse jactitat, d. 40, cap. si papa, etc. Deinde, magistratus debebat pontificem, et cardinales, et reliquos ejus ordinis, et superstitionis, et impurae sanctitatis consortes capere, eisque, ut blasphemi solent puniri, linguas per cervicem extrahere et praecidere, ac patibulo eas ex ordine redigere, ad eum plane modum, quo ipsi bullis suis signa appendere solent, licet haec poena longe inferior et mitior esset ipsorum blasphemiis et idololatriis. His rite peractis, posset eis sane concedi ut in patibulo inter corvos, aut in inferno inter diabolos, unum aut quot, pro arbitratu suo, vellent, celebrarent concilia.
 
 
-[0196D] {#pl.148.0196d}
+[196D] {#pl.148.196d}
 In eodem libro sic insanit vesanus apostata: Ego vero, si Caesaris essem loco, hoc actutum agerem: cunctos nebulones illos nefarios, pontificem, cardinales, et reliquos ejus farinae homines, una quasi catena connexos et succinctos, haud longius quam ad tria milliaria, Ostiam nimirum, abigerem, soluti enim et discincti, vix tam procul abirent eo quo nollent. Est autem in eo loco piscina quaedam, quam Latini mare Tyrrhenum vocant, salubre balneum contra omnes lues, languores, et morbos immundae sanctitatis pontificiae, et omnium cardinalium et totius cathedrae pestilentiae. In id vero istos mollissime collocatos, lavarem strenue. Quod si contingeret ut aquam ferre abhorrerent, quemadmodum male feriati et obsessi solent ad aquam trepidare, aliquid illis adjicerem de petra, supra quam ipsi et Ecclesia eorum fundata est; imo clavibus illis aliquid annecterem, quibus omnia possent solvere, quae in coelo, et in terra sunt, ut aquae imperarent quae vellent. Pastorale etiam pedum ac clavam illis oporteret in procinctu esse, quibus aquae impingerent alapas, adeo graves ut sibi ex ore et naribus sanguis exundaret. Postremo etiam cum illis vaderent pascua sua, quibus in balneo se recrearent ac reficerent, nimirum universa decreta, decretalia, sexti, Clementinae, extravagantes, bullae, indulgentiae, litterae butyrales, caseales, lacteales, de collis ipsorum suspensae, propter omnimodam securitatem. Ausim quidvis deponere, si non ad dimidiam horam in eo balneo in fundum submersi, ab omni sua aegritudine, languore, et lue liberentur. Haec Lutherus.
 
 
-[0197B] {#pl.148.0197b}
+[197B] {#pl.148.197b}
 Qui, ut inquit Matthaeus Judex praedicans, eamdem sententiam paucis annis ante obitum suum pinxit imaginibus illis, quae Witebergae impressae sunt, et postea Jenae recusae, in quibus pontifex et cardinales patibulo, seu cruce suspenduntur, circumvolitantibus cacodaemonibus, qui animas eorum excipiunt, et in infernum deferunt, hoc inscripto titulo: Digna merces papae Sathanismi, et cardinalium suorum, his subjectis rhythmis Germanicis: Wie zeitlich gestrafft solt werden Bapst und Cardinal auf Erden, Ihr Lasterung verdienet het, Wie ihr Recht hie gemalet steht. Quod si poena corporali Nunc essent afficiendi Et cardinales et papa, Vere eorum blasphemia Istam merita mercedem Quam sic cernis hic depictam.
 
 
-[0197C] {#pl.148.0197c}
+[197C] {#pl.148.197c}
 Haec nefarius Judex de sacrilego Luthero. Quae et Schlusselburgius libro de Adiaphoristis repetit, ne seditionum scintillae olim accensae exstinguantur.
 Neque solum Lutherus coloribus supplicium, quod papae, cardinalibus, episcopis et omnibus ecclesiasticis infligendum censebat, efformandum curavit, sed alia non pauca, quae spurcissime et foedissime contra papam eo in libro eructaverat depingi voluit; quae picturae adeo sunt foedae, spurcae et abominandae ut, teste ipso Illyrico, in libello contra Interimistas et Adiaphoristas, multi ex Lutheranis earum conspectu gravissime offensi fuerint, totumque hoc contumeliarum infandum genus ex potu vel senio deliranti jam Luthero assignandum existimaverint, quamvis Illyricus, ut erat crassae Minervae filius, longe aliter statuat, et istas Lutheri imagines in hara et cloaca pictas, tantum non adoret, contra proprium suum de imaginibus non adorandis decretum.
 
 
-[0197D] {#pl.148.0197d}
+[197D] {#pl.148.197d}
 In colloquiis symposiacis Lutheri, titulo de Antichristo, mentio fit imaginis Luthero oblatae; in qua papa Romanus cum Juda ex loculis et clavibus suis suspensus visebatur. Mirifice placuit Luthero haec effigies; inque eum sensum accepit quasi divini numinis justa vindicta adversus papam fuerit; ut qui Lutherum cum suo Evangelio damnare non formidasset, laqueo dignus per hanc picturam declararetur.
 
 
-[0198A] {#pl.148.0198a}
+[198A] {#pl.148.198a}
 At de conviciis et contumeliis verborum, et picturarum, quibus adversarii Romanos pontifices petulantissime et flagitiosissime traducunt, et ludibrio exponere student, copiosissime a nobis dictum est in quatuor apologiis contra Misenum, et in responso ad theses Hunnianas. Non pauca itidem attigimus lib. III De pontifice, ubi de Antichristo actum, cujus occasione istiusmodi maledicta et mendacia, quae sectarii inflatis faucibus crepant, quantum satis erat, castigavimus et profligavimus.
 
 
-[0198B] {#pl.148.0198b}
+[198B] {#pl.148.198b}
 Tametsi autem haeretici, hac tempestate, in Romanos praesules summo furore incurrunt et debacchantur, nihilominus quosdam ex eorum censu et ordine delegerunt, quos impotentius et impudentius insectarentur et conviciis dilacerarent. Ex horum numero praecipuus esse videtur Gregorius VII, prius Hildebrandus dictus, qui pontificatum iniit anno Redemptoris 1073, mortuus anno 1085, ut quidem cardinalis Baronius tomo II tempora putat. Hunc pontificem ita passim venenato suo ore, stylo, calamo flagellant sectarii, ut eum vix sinant esse hominem; sed procul infra naturam et societatem humanam ablegent; ducem et auspicem secuti partim insitam sibi mentiendi, et omnes pontifices Romanos criminandi pruriginem; partim Bennonem pseudocardinalem, qui de Gregorio VII commentarium mendaciis et inscitia refertissimum posteritati raliquit, quem, ut gemmam pretiosissimam, catalogo testium Lutheranae veritatis Illyricus intexuit; ex quo centuriatores quoque undecimam suam centuriam multarum pseudologiarum et criminationum accessione locupletiorem reddiderunt; quo insuper Wolfius mendaciorum suorum centenarium undecimum insigniter exornavit. Quem item Reinerus Reineccius Lutheanus vel Calvinianus haereticus, anno salutis 1081, Francofurti cum Helmoldo et Arnoldo Lubecensi iterum typis excudendum curavit; quod pauca, ut ait, Bennonis superessent exemplaria, grandi scilicet reipublicae Christianae jactura; cujus multum interest, ut hujusmodi calumniarum centones durent ac perennent, ut qui calumniandi et mentiendi artem discere et factitare cogitant, exemplar, et quidem perfectissimum in quod intueantur et cum quo se conforment, habeant.
 
 
-[0198D] {#pl.148.0198d}
+[198D] {#pl.148.198d}
 Ante hos omnes anno Domini 1535 publicavit Bennonem Orthuinus Gratius cum aliis quibusdam male sanis chartis, quas se, nescio, in quo manuscripto codice reperisse dicit. Bellarminus probabile arbitratur hunc librum, titulo Bennonis, ab aliquo haeretico Lutherano fuisse confictum et publicatum. Vociferatur Sutlivius: Mendacium et impudentiam Bellarmini redarguit Orthuinus Gratius in Fasciculo rerum expetendarum et fugiendarum, qui librum hunc, licet alioqui pontifici amicissimus, edidit. Quam Gratius Romano pontifici amicus fuerit, satis superque indicat Fasciculus, vel potius fascis ille calumniarum et criminationum, quem exiguo sane bono Ecclesiae, et nullo cum honore suo in lucem dedit. Quam bonum factum fecisset, si codicem illum tineis et blattis depascendum reliquisset.
 
 
-[0199A] {#pl.148.0199a}
+[199A] {#pl.148.199a}
 Nec bona est haec consecutio; nec Bellarmini suspicionem enervat: Orthuinus edidit Bennonem: ergo non est ab aliquo Lutherano confictus; nam ab anno Domini 1517 usque ad annum 1535 varia a Lutheranis confingi potuerunt, et reipsa itidem conficta sunt. Nec ea solum, quae Lutherum antecesserunt, conjecit Gratius in suum Fasciculum, sed et alia Luthero synchrona; ut testantur Gravamina Germaniae in comitiis Norimbergensibus oblata; epistola Adriani VI ad principes Germanos, declamatio Hutteni contra donationem Constantini. Constitutio ad removendos abusus, et ordinatio ad vitam cleri reformandam, Laurentii cardinalis, et alia hujus generis. Nam quod Sutlivius dicit, similia Bennonianis de Gregorio scribi ab Urspergensi, et Sigeberto, et auctore Vitae Henricianae, impudens commentum est. Licet enim Urspergensis Gregorio parum benevolus fuerit, multoque minus Sigebertus, neuter tamen illorum horribilium criminum de quibus a Bennone accusatur, eum insimulavit; imo nec auctor Vitae Henricianae neque etiam is qui pro Henrico IV apologiam conscripsit, ut infra suis locis monebo. Nec nisi perfricta fronte Sutlivius Schaffnaburgensem opponit: nihil enim in eo Bennonianum apparet, ut nec in Helmoldo, quorum de Gregorio VII testimonia paulo post producentur.
 
 
-[0199C] {#pl.148.0199c}
+[199C] {#pl.148.199c}
 Licet autem cardinalis Bellarminus lib. VI De pontifice, cap. 13, Gregorium nostrum copiosissime et doctissime ab haereticorum criminationibus asseruerit, allatis plurimis iisque gravissimis scriptoribus, quorum multi eo ipso saeculo vixerunt, quo Gregorius apostolicam sedem rexit, et partim quoque non tantum eruditione, sed et vitae sanctimonia ac miraculis claruerunt; qui longe alia et aliter scribunt et testantur, quam mendaciorum ille faber et architectus Benno; quia tamen pauci sunt, quibus copia suppetit omnium eorum auctorum, quos Bellarminus pro Gregorii VII innocentia haereticae impudentiae opponit, visum est non abs re fore, si ipsorum testimonia verbatim exscriberentur, et lectorum oculis subjicerentur, et postea breviter mendacia et probra Bennonica refellerentur, si tamen opus refellere, quae tot tantisque testibus adductis et auditis sponte sua corruunt. Agmen igitur ducat.
 
 
-[0199D] {#pl.148.0199d}
+[199D] {#pl.148.199d}
 I. Anselmus, episcopus Lucensis, cujus exstant tomo VI antiquae lectionis cl. viri D. Henrici Canisii libri duo apologetici pro Gregorio VII contra Guibertum archiepiscopum Ravennatem, antipapam, sub Clementis III nomine, quem imperator Henricus III, vulgo quartum appellitant, Gregorio legitimo pastori opposuerat. In primo itaque lib. sic compellat Anselmus Guibertum pseudopontificem: Noli itaque dicere, quia universalis Ecclesiae curam suscepimus. Quomodo enim tibi commissa est Ecclesia: quem constat non intrasse per ostium, quod Christus est, sed aliunde ascendisse, ut furem? (Joan. XX, 1.) Apostolica enim, et universalis Ecclesia suum habebat pastorem. Ut enim de B. Gregorio, patre nostro, dicam, quae de Cornelio scripsit Cyprianus: factus est episcopus de Dei et Christi ejus judicio, de clericorum pene omnium, et, ut verum dicam, omnino omnium testimonio, de plebis, quae tunc adfuit, suffragio, de sacerdotum antiquorum et virorum bonorum collegio, cum nemo ante se factus esset, cum Alexandri locus, Petri, vel gradus cathedrae sacerdotalis vacaret. Quo occupato, et de Dei voluntate, atque omnium nostrum consensu ordinato, quisquis jam episcopus fieri voluerit, foras fiat necesse est, nec habeat ecclesiasticam ordinationem, qui Ecclesiae non tenet unitatem. Quisquis ille fuerit, licet de se multum jactans, et sibi plurimum vendicans, profanus est, alienus est, foris est; et cum post primum secundus esse non possit, quisquis post unum, qui solus esse debet, factus est, non secundus ille, sed nullus est.
 
 
-[0200B] {#pl.148.0200b}
+[200B] {#pl.148.200b}
 Citat et recitat haec verba abbas Urspergensis in Chronico, ex epistola, ut ait, Anselmi ad Guibertum: quae videtur fuisse diversa ab his duobus libris, ut etiam arbitratur Baronius in Appendice ad tomum XII Annalium. Nec improbabile est Anselmum ad eam alludere verbis illis in ipso primi libri vestibulo occurrentibus: Scripsi tibi pauca cum multo dolore et sincerae charitatis affectu, ut cognoscens errorem tuum redires ad cor, etc.; sed quia verba tua iniquitas et dolus, et noluisti intelligere, ut bene ageres (Psal. XXXV, 4) , audi interea, etc. Qui sic etiam Guibertum alloquitur: Tu vero aliunde ascendisti, et non vocatus a Deo accessisti, noli usurpare tibi tanti curam regiminis. Sicut enim jam dictum est: Si Gregorius in Ecclesia fuit, qui apud te etiam constitit, judex a nullo condemnari potuit, manifestum est, te ab Ecclesiae radice praecisum aruisse, nihilque habere potestatis ac juris.
 
 
-[0200C] {#pl.148.0200c}
+[200C] {#pl.148.200c}
 Quis vero iste Anselmus Lucensis? an unus ex trivio, cujus testimonium primo statim auditu difflari et dissipari queat? Minime vero. Audi Urspergensem in schismaticorum, quam in Gregori VII partes caeteroqui proniorem: Anselmus episcopus, vir litteris apprime eruditus, ingenio acutissimus, facundia praecipuus, et quod omnibus majus est, in Dei timore et sancta conversatione nominatissimus, adeo ut tam in vita, quam post mortem referatur miraculis clarus.
 
 
-[0200D] {#pl.148.0200d}
+[200D] {#pl.148.200d}
 De eodem Anselmo auctor, qui Vitam ejus litteris mandavit apud Baronium, tomo II, anno Christi 1086: Anno Incarnationis Domini nostri Jesu Christi millesimo octogesimo sexto, episcopatus vero sui decimo tertio, indictione nona, finitis jam annis septem excommunicationis Henrici quondam regis, post transitum autem felicissimi papae Gregorii VII mense nono, die vero vigesimo tertio, obdormivit in Domino venerabilis dominus et Pater noster Anselmus Lucensis episcopus, decimo quinto Kal. Aprilis, in civitate Mantuana, praesidente reverentissimo episcopo Ubaldo, atque dominante ibidem nobilissima duce et marchionissa domina Mathilda.
 
 
-[0201A] {#pl.148.0201a}
+[201A] {#pl.148.201a}
 Subdit idem auctor: Tertia nocte post sanctissimi Patris (Anselmi) venerandam dormitionem, quaedam contracta persona, quae una semper manu et posterioribus serpebat potius, quam gradiebatur; quae etiam in domo nepotis episcopi annum unum, et duos menses, ac dimidium manserat apud praedicti Patris tumbam, meritis ipsius sana erecta est in prima noctis vigilia: sequenti vero die circa tertiam (ut visum est) horam, fertur, quod quaedam a nativitate caeca ibidem fuerit illuminata, quam Brixiensis comitatus incolam tunc audivimus.
 
 
-[0201B] {#pl.148.0201b}
+[201B] {#pl.148.201b}
 Brevitatis causa describere praetermittimus, inquit Baronius, octoginta insignia miracula, quae ibidem a sancto edita fuerunt usque ad quinquagesimum diem ab ejus obitu, quo idem auctor ille scribebat. Hic igitur tantus vir, doctrina et miraculis celebratissimus, an non vel solus sufficeret oppilandis impuris faucibus Bennonis et similium Gregorii VII calumniatorum, licet nullus alius exstitisset, qui contra mendaciloquum Bennonem pro Gregorio VII staret?
 II. Auctor, qui Vitam S. Anselmi Lucensis scripsit, Gregorio et Anselmo synchronus, imo hujus etiam discipulus: Ille (Gregorius) mitram capitis sui transmisit isti, Anselmo videlicet, tanquam potestatem suam ligandi, et solvendi, sed et miracula, credo, faciendi. Nam non multo post, cognoscentibus nobis omnibus, per ipsius consilium, et fidem magnam, praeclara quaedam fecit Deus per eamdem mitram mirabilia. Inter alia enim reverentissimus dominus Ubaldus, Mantuanus scilicet episcopus, multis jam annis gravissime spleneticus, toto corpore ulceratus, praesertim in cruribus, sic, ut vix quomodolibet stare posset, vix etiam jacere vel sedere; qui et multa in medicos erogaverat, nihilque profecerat, apposita eadem mitra, ubi major ingrueret dolor, pristinae redditus est sanitati.
 
 
-[0201C] {#pl.148.0201c}
+[201C] {#pl.148.201c}
 Beatus itaque talis, et tantus magister Gregorius, miracula fecit multa vivus, et mortuus: fecit quidem et bonus discipulus ejus Anselmus; magister quidem in Deo, discipulus in Deo, et in beatissimo magistro, etc. In extremis suis, sicut ab ipsius capellanis suis didicimus religiosis: Post omnia, inquit, dilexi justitiam, et odio habui iniquitatem (Psal. CXVIII, 163) ; idcirco morior in exsilio. Et quidem in vita sua, quod magister ac discipulus docuerunt, hoc et in morte quasi testamento confirmaverunt. Ille, nempe Gregorius, quos obedientes tibi vivens adhuc benedixit, moriens quoque commendavit. Henricianos vero penitus penitusque, nisi post magnam demum conversionem et poenitentiam reprobavit: hic, nempe Anselmus, praesentibus nobis, et in verbo Domini praecepit, ut in fide et doctrina beatissimi papae Gregorii permaneremus. Haec auctor ille.
 
 
-[0202A] {#pl.148.0202a}
+[202A] {#pl.148.202a}
 Testatur et Berchtoldus Constantiensis, in suo Chronico, S. Anselmum, et vivum et vita functum, plurimos incitasse et confirmasse, ne ad schismaticorum castra transitionem facerent. Verba Berchtoldi sunt haec: Beatus Anselmus quondam Lucensis episcopus, ipso eodem suae depositionis anno, innumerabilibus coepit miraculis coruscare; qui post obitum venerabilis papae Gregorii VII fideles S. Petri contra tyrannidem Henrici, adhuc in carne vivens, multum incitavit; sed multo plus post obitum suum miraculis coruscans, eosdem contra eumdem persistere confortavit, unde et pars Henrici de die in diem coepit deficere, catholici autem in fidelitate S. Petri non cessaverunt proficere.
 
 
-[0202B] {#pl.148.0202b}
+[202B] {#pl.148.202b}
 Idem auctor Vitae S. Anselmi: Ante omnia id studii semper habuit, quatenus sanctissimum magistrum suum papam Gregorium imitaretur in omnibus, adeo ut discrepare ab illo prorsus nollet, etiam in aliquo. Illius semper meritis tribuit quidquid in ipso fuit, dum vitam rememoravit monasticam, et solitariam, quam se crebro flevit amisisse, etc.
 Idem scriptor Vitae S. Anselmi: Defuncto papa Alexandro, dum sanctissimus Gregorius in Romanum pontificem, Spiritus sancti instigatione, ac voto communi clericorum et laicorum diu renitens esset electus, ut sequeretur eum ipse in omnibus, in Lucanam Ecclesiam est et ipse electus episcopus, atque ab illo postmodum consecratus. Igitur, dum aliquanto tempore non semel, aut bis, sed saepius cum eodem religiosissimo ordinatore suo moraretur, vitam ejus consideravit ineffabiliter mirabilem, et mirabiliter ineffabilem; quia, cum de omnibus et singulis finibus saeculi fieret ad eum concursus, omnibus satisfaceret; veritas vera, ac justitia nunquam ori ejus defuit. Primo (quod magis est mirandum) in ipsis saecularibus negotiis saepius excessit mente, exhilarato spiritu suo coelesti contemplatione: at si privatus interdum exstiterit, revelationibus etiam divinis jucundatus et confortatus. Hujus, inquam, vestigia dum exsequi ferventer desiderat, incipit oblivisci mundum, etc.
 
 
-[0202C] {#pl.148.0202c}
+[202C] {#pl.148.202c}
 III. Acta Vaticana de rebus gestis Gregorii VII apud Baronium, tomo XI, anno 1073: Defuncto Alexandro papa, et in Lateranensi Ecclesia honorifice tumulato, dum Hildebrandus archidiaconus esset in ejus exsequiis occupatus, repente factus est in ipsa Ecclesia maximus cleri et populi Romani concursus, clamantium et dicentium: Hildebrandum archidiaconum B. Petrus elegit. Quo audito, idem archidiaconus nimis expavit, et quasi extra se raptus, cucurrit ad pulpitum, cupiens populum ipsum frequentem sedare, et a sua intentione recedere et retrahere: sed Hugo Candidus cardinalis, ubi omnium vota in archidiaconum convenisse indubitanter cognovit, citius praecucurrit, et populum ipsum in hunc modum allocutus est dicens: Ecce, charissimi fratres, scitis et indubitanter cognoscitis quod a diebus beati Leonis papae hic archidiaconus, tanquam vir prudens atque probatus, hanc sacrosanctam Romanam Ecclesiam plurimum exaltavit, et civitatem ipsam ab imminentibus periculis liberavit. Unde, quia idoniorem ad Ecclesiae regimen invenire nequimus, nos, episcopi cardinales, unanimiter ipsum nobis, et vobis in pastorem, et episcopum animarum nostrarum eligimus. Et continuo universitate populi et cleri acclamante: Dominum Gregorium papam S. Petrus elegit; indutus rubea chlamyde (sicut est mos) et papali mitra insignitus, invitus et moerens in B. Petri cathedra fuit inthronizatus.
 
 
-[0203A] {#pl.148.0203a}
+[203A] {#pl.148.203a}
 IV. Acta publica electionis Gregorii VII prout exstant in Regesto epistolarum ipsius Gregorii, tomo III epist. decretalium Rom. pontif., et tomo III conciliorum novae edit. Colon.: Regnante Domino nostro Jesu Christo anno clementissimae Incarnationis ejus millesimo septuagesimo tertio, indictione et luna undecima, decim. Kal. Maii, feria secunda, die sepulturae domini Alexandri, bonae memoriae, secundi papae: ne sedes apostolica diu lugeat proprio destituta pastore, congregati in basilica B. Petri ad Vincula, nos sanctae Romanae catholicae et apostolicae Ecclesiae cardinales, clerici, acolythi, subdiaconi, diaconi, presbyteri, praesentibus venerabilibus episcopis et abbatibus, clericis et monachis, consentientibus plurimis turbis utriusque sexus, diversique ordinis acclamantibus, eligimus nobis in pastorem et summum pontificem, virum religiosum, geminae scientiae prudentia pollentem, aequitatis et justitiae praestantissimum amatorem, in adversis fortem, in prosperis temperatum, et juxta Apostoli dictum, bonis moribus ornatum, pudicum, modestum, sobrium, castum, hospitalem, domum suam bene regentem (I Tim. III, 2) , in gremio hujus matris Ecclesiae a pueritia satis nobiliter educatum et doctum, atque pro vitae merito in archidiaconatus honorem usque hodie sublimatum, Hildebrandum videlicet archidiaconum, quem amodo usque in sempiternum et esse, et dici Gregorium papam, et apostolicum volumus, et approbamus. Placet vobis? Placet. Vultis eum? Volumus. Laudatis eum? Laudamus. Acta Romae X Kal. Maii, indictione undecima.
 
 
-[0203C] {#pl.148.0203c}
+[203C] {#pl.148.203c}
 V. Lambertus Schaffnaburgensis in Chronico, anno 1073: Alexander papa, qui et Anselmus, decessit: cui Romani protinus, inconsulto rege, successorem elegerunt Hildebrandum, virum sacris litteris eruditissimum, et in tota Ecclesia, tempore quoque priorum pontificum, omni virtutum genere celeberrimum. Is quomodo zelo Dei ferventissimus erat, episcopi Galliarum protinus grandi scrupulo permoveri coeperunt, ne vir vehementis ingenii, et acris erga Deum fidei, districtius eos pro negligentiis suis quandoque discuteret; atque ideo communibus omnes consiliis regem adorti, orabant ut electionem, quae ejus injussu facta fuerat, irritam fore decerneret; asserentes quod, nisi impetum hominis praevenire maturaret, malum hoc non in alium gravius, quam in ipsum regem redundaturum esset. Statim rex a latere suo Eberhardum comitem misit, qui Romanos proceres conveniens, causam ab eis sciscitaretur, quare praeter consuetudinem majorum, rege inconsulto, Romanae Ecclesiae pontificem ordinassent, ipsumque si non idonee satisfaceret, illicite accepta dignitate, abdicare se praeciperet. Is veniens Romam, benigne a praedicto viro susceptus est. Cumque illi mandata regis exposuisset, respondit se, teste Deo, honoris hujus apicem nunquam per ambitionem affectasse, sed electum se a Romanis, et violenter sibi impositam fuisse ecclesiastici regiminis necessitatem; cogi tamen nullo modo potuisse, ut ordinari se permitteret, donec in electionem suam tam regem quam principes Teutonici regni consensisse, certa legatione cognosceret; hac ratione distulisse adhuc ordinationem suam, et sine dubio dilaturum, donec sibi voluntatem regis certus inde veniens nuntius intimaret. Hoc ubi regi est renuntiatum, libenter suscepit satisfactionem, et laetissimo suffragio, ut ordinaretur, mandavit; quod et factum est anno sequenti in Purificatione sanctae Mariae.
 
 
-[0204B] {#pl.148.0204b}
+[204B] {#pl.148.204b}
 Idem Lambertus non procul a fine sui Chronici, ubi agit de absolutione Henrici imp. ab excommunicatione: Ita absoluto eo ab excommunicatione, papa missarum solemnia celebravit, confectaque sacra oblatione, regem cum caetera, quae frequens aderat, multitudine ad altare evocavit, praeferensque manu corpus Dominicum: « Ego, inquit, jam pridem a te, tuisque fautoribus litteras accepi, quibus me insimulabas sedem apostolicam per Simoniacam haeresim occupasse, et aliis quibusdam, tam ante episcopatum quam post acceptum episcopatum criminibus vitam maculasse, quae mihi secundum scita canonum, omnem ad sacros ordines accessum obstruxerint. Et licet multorum idoneorum certe testium astipulatione crimen refellere queam, eorum scilicet, qui omnem vitae meae ab ineunte aetate institutionem integerrime noverunt, et eorum, qui meae ad episcopatum promotionis auctores fuerunt; ego tamen, ne humano potius quam divino niti videar testimonio, ut satisfactionis compendio omnem omnibus scandali scrupulum de medio auferam, ecce corpus Dominicum, quod sumpturus ero, in experimentum mihi hodie fiat innocentiae meae, ut omnipotens Deus suo me hodie judicio vel absolvat objecti criminis suspicione, si innocens sum; vel subitanea interimat morte, si reus. » Haec, et alia (ut solemne est) praefatus verba terribilia, quibus Deum causae suae aequissimum judicem, et innocentiae assertorem adesse precabatur, partem Dominici corporis accepit et comedit. Qua liberrime absumpta, cum populus in laudes Dei innocentiae ejus congratulatus, aliquandiu acclamasset, tandem impetrato silentio conversus ad regem: « Fac ergo, inquit, fili, si placet, quod me facere vidisti, etc. Si te innocentem nosti, et existimationem tuam ab aemulis tuis per calumniam falsis criminationibus impeti, libera compendiose et Ecclesiam Dei scandalo, et teipsum longae concertationis ambiguo, et sume hanc residuam partem Domini corporis, ut, comprobata, Deo teste, innocentia tua, obstruatur omne os adversum te iniqua garrientium, et me deinceps causae tuae advocato, et innocentiae tuae vehementissimo assertore, principes tibi reconcilientur, regnum restituatur, » etc. Ad haec ille inopinata re attonitus aestuare, tergiversari, consilia cum suis familiaribus segregatus a multitudine conferre, et, quid facto opus esset, qualiter tam horrendi examinis necessitatem evaderet, trepidus consulere, etc.
 
 
-[0205A] {#pl.148.0205a}
+[205A] {#pl.148.205a}
 Refert idem Lambertus horribilem exitum Wilhelmi episcopi Trajectensis, qui hostili prorsus odio Gregorium VII persequebatur: Wilhelmus Trajectensis episcopus causam regis contra bonum et aequum abstinate tuebatur, et studio partium regis, multa in injuriam Romani pontificis, omnibus pene diebus solemnibus, inter missarum solemnia rabido ore declamabat: perjurum eum, adulterum et pseudoapostolum appellans, et tam a se, quam a caeteris episcopis saepenumero excommunicatum pronuntians. Is brevi posteaquam rex, exactis paschalibus feriis, Trajecto discesserat, repente gravissima aegritudine correptus est. Cumque per acerrimos cruciatus animae ac corporis urgeretur, miserabili ejulatu coram omnibus, qui aderant, vociferabatur, justo Dei judicio se et praesentem vitam amisisse et aeternam: quod regi ad omnia, quae perperam intendisset, operam suam, summo adnisu praebuisset, atque in spem gratiae ejus Romano pontifici sanctissimo, et apostolicarum virtutum viro graves contumelias sciens, et prudens innocenti irrogasset. In hanc vocem, ut asserunt, sine communione, sine ulla satisfactione exspiravit.
 
 
-[0205C] {#pl.148.0205c}
+[205C] {#pl.148.205c}
 VI. Idem de hoc Wilhelmo tradunt Annales Magdeburgenses, apud Paulum Langium in Chronico Citizensi: In ipso loco, inquit, in quo Romano pontifici derogabat, ipse mala valetudine corripitur, in qua usque ad miserandum vitae terminum detinetur. Itaque morbo magis ac magis ingravescente, cum eo, dum quidam homo regis eum rogaret, ut se cum suo mandato remitteret ad regem: « Hoc, inquit, mitto ei mandatum, quod ipse, et ego, et omnes iniquitati ejus faventes, sumus damnati in perpetuum. Cumque a suis qui aderant clericis, ne talia loqueretur, esset admonitus: Quid aliud, inquit, loquor, nisi quod verum esse visibiliter intueor? Ecce enim daemones lectum meum circumstant, quatenus me mox, ut exspiravero, rapiant. Itaque cum fuero e corpore eductus, rogo vos et omnes fideles ne se fatigent pro me faciendo supplicationes. » Hic igitur in desperatione defunctus, diu jacebat insepultus, donec Romam mittitur. Et inde quaesito consilio, ne populus foetore corrumperetur, apostolico jussu, sine commendationibus sepelitur.
 
 
-[0205D] {#pl.148.0205d}
+[205D] {#pl.148.205d}
 VII. Subdit Langius, et iste septimus sit testis pro innocentia Gregorii VII. Quem sectarii eo libentius admittent, quo nascenti Lutheranae sectae sub finem sui Chronici se benigniorem et aequiorem exhibuit: Et ita alii complures Henrici fautores male interiere. Udo, Trevirensis archipraesul, repentina morte obiit. Burghardus, Misnensis praefectus, ex equo cadens exspiravit. Sic et Godefridus dux, hostis Saxoniae, percussus, sine confessione periit. Ita et Eppo episcopus noster, magnus Henrici fautor et assentator, morte mala conclusit, de qua in praedictis Chronicis Magdeburgensis Ecclesiae ita ad verbum scribitur: Eppo, Citizensis episcopus, dum in episcopio S. Chiliani quemdam rivum forti sedens in equo transiret, quem quilibet pedes sine periculo transire posset, ubi nec timor ullus fuit; equo cadente moriens sic interiit, sancto Chiliano sic disponente, ut, qui ejus rebus violentus incubuerat, vinumque illius saepe injuste biberat, aquam quoque suam juste bibendo ultra merum non quaerat. Et, quia nobis inconciliabilis permansit, Deo irreconciliatus, ab hac vita migravit. Haec ad verbum in praenarratis Magdeburgensis Ecclesiae Annalibus leguntur.
 
 
-[0206B] {#pl.148.0206b}
+[206B] {#pl.148.206b}
 VIII. Chronica Thuringensia apud eumdem Langium. Anno Domini 1073, Hildebrandus professione monachus et Romanae Ecclesiae archidiaconus, natione Tuscus, omnium cardinalium consensu solemniter atque canonice electus fit papa, in numero 147 et vocatus est Gregorius septimus. Sedit annis 12, mense uno, diebus 4. Istius prudentia non modo in ipsa Italia, sed etiam in Teutonicis provinciis, sacerdotum refrenata est incontinentia. Hic, ut Martinus ait, concilio 110 episcoporum habito, Henricum imperatorem excommunicavit, quasi Ecclesiae Romanae scissorem; sed tandem absolvit, et post, iterum excommunicavit; quia dissidium in Ecclesia procuravit, pueritia et inexperientia sua existente in causa.
 IX. Marianus Scotus lib. III Chronici: Interea domino Alexandro apostolico de medio sublato, suscepit sedem apostolicam Gregorius septimus, qui et Hildebrandus, professione monachus. Iste, querimoniis et clamoribus catholicorum justis adversum Henricum et scelerum ejus immanitatem auditis, zelo Dei accensus, jam dictum regem excommunicatum pronuntiavit, maxime propter Simoniam. Quod factum catholicis quidem viris bene placuit; Simoniacis vero ac fautoribus regis nimium displicuit: qui dicebant, nunquam fuisse auditum, regem aliquando excommunicationi subditum. Facta est igitur maxima divisio in Ecclesia Dei; catholicis domino apostolico studiose faventibus ac praeceptis ejus, schismaticis Henrico et cooperatoribus ejus ex corde obedientiam exhibentibus. Inter quos erat princeps et signifer justitiae, dilectus Deo et hominibus, beatus Anno Coloniensis archiepiscopus (cujus memoria in benedictione est) cum reverendissimis Ecclesiarum rectoribus, Sigefrido Moguntino, Vezelino Magdeburgensi, Rucherio Halverstadensi aliisque episcopis et abbatibus, monachis et clericis, assentientibus quoque principibus totius Saxoniae, Ottone duce, Magno duce, Udone marchione, Ludovico comite, cum aliis innumerabilibus tam nobilium quam infimorum militaribus viris. Quorum fidei devotionem ac fervorem justitiae venerabilis papa Gregorius audiens, et contra eos saevitiam Henrici, fautorumque ejus, quemadmodum et contra semetipsum insurgere videns ne deficerent in tribulationibus, quas sustinebant ab iniquis, sed fortiores, imo constantiae virtute solidiores efficerentur; missis ad eos litteris, paucis, haereticorum audaciam, garrulitatem et superbiam, auctore Henrico ac defensore, ad injuriam et contumeliam sanctae sedis apostolicae perstrinxit elatam. Quamobrem quod regem anathematis vinculo alligaverit, litteris insinuavit, quibus catholici ad resistendum iniquis haereticis constantiores effecti sunt.
 
 
-[0207A] {#pl.148.0207a}
+[207A] {#pl.148.207a}
 Idem Marianus ibidem: Gregorius igitur praesul venerabilis, haereticorum insaniam, catholicorum quoque, astipulante veritate, cognoscens constantiam, Rodolpho regi missis litteris, apostolicam mandavit benedictionem: in quibus etiam omnibus Christi fidelibus, beato Petro, ac sibi vicario ejus, obedientiam profitentibus, universaliter insinuavit, Henrico propter superbiam, inobedientiam ac falsitatem, regni dignitatem ablatam, Rodolpho vero regi pro sua humilitate, obedientia et veritate, auctoritate S. Petri collatam.
 
 
-[0207B] {#pl.148.0207b}
+[207B] {#pl.148.207b}
 X. Dodechinus continuator Mariani: Ipse Urbanus venerabilis papae Gregorii scripta et dicta contra schismaticos habita confirmavit. Et anno 1090 beatae memoriae papam Gregorium nominat.
 XI. Stephanus episcopus Halberstatensis causam Gregorii VII fortissime contra Henricum regem egit in ea epistola quam scripsit ad Waltramum Ecclesiae Magdeburgensis (sic habet Pistoriana editio Dodechini) episcopum, sub nomine Ludovici comitis, quem Waltramus ad partes Henrici pellicere studuerat. Exstat apud Dodechinum anno Christi 1090. Inter caetera sic loquitur: Audi vera, non fucata: Audi fortia, non faceta. Omnis qui dignitates spirituales vendit, haereticus est. Dominus autem Henricus, quem regem dicunt, episcopatus et abbatias vendit. Etenim Constantiensem, Babenbergensem, Moguntinensem et plures alios, pro pecunia; Ratisponensem, Augustensem, Strasburgensem, pro gladio; abbatiam Fuldensem, pro adulterio; Monasteriensem episcopatum (quod dicere et audire nefas est!) pro Sodomitica immunditia vendidit. Quae, si impudenter negare volueris, teste coelo, teste terra, omnes etiam a furno redeuntes scioli concludent: Ergo, dominus Henricus haereticus est. Pro quibus nefandis malis ab apostolica sede excommunicatus, nec regnum nec potestatem aliquam super nos, quia catholici sumus, poterit obtinere.
 
 
-[0207D] {#pl.148.0207d}
+[207D] {#pl.148.207d}
 Infra idem Stephanus: Quod vero papam Gregorium, regem Rodolphum, marchionem Eggebertum pessimi interitus damnas, et dominum tuum, quia illis superstes est, bonificas; liquet profecto ab omni spirituali te cognitione manere vacuum. Nonne beatius est bene mori, quam male vivere? « Beati enim, qui persecutionem patiuntur propter justitiam (Matth. V) » Jam et Neronem, quia apostolis Petro et Paulo; jam et Herodem, quia Jacobo apostolo; jam et Pilatum, quia Domino Jesu Christo supervixerint, beatos aestimas. Qua opinione quid insanius aut infelicius dici potest?
 
 
-[0208A] {#pl.148.0208a}
+[208A] {#pl.148.208a}
 XII. S. Anselmus Cantuariensis, in praefatione ad librum De fermentato et azymo, nullam salutem dicere vult Waleramo vel Walramo Nuvenburgensi episcopo, quod partes Henrici sequeretur, et excommunicatus esset. Si certus essem, inquit, prudentiam vestram non favere successori Julii Caesaris, et Neronis, et Juliani, et potestati contra successorem et vicarium Petri apostoli, libentissime vos, et amicissimum et reverendum episcopum salutarem; quoniam autem ad defensionem veritatis contra Graecos, qui ad vos venerunt, quaeritis; secundum posse nulli deesse debemus: opusculum vobis misi, quod de processione Spiritus sancti edidi contra illos.
 Et epistola octava ad Wilhelmum abbatem docet idem Anselmus sententiam excommunicationis contra Henricianos, Simoniacos et clericos incontinentes latam esse justam, ac proinde tales, ut ecclesiastica communione privatos, declinari debere. Utriusque epistolae, videlicet ejus quae est ad Walramum, episcopum Naumburgensem, et ejus quae est ad Wilhelmum abbatem, magna cum commendatione mentionem facit Dodechinus in Appendice ad Marianum anno Domini 1094.
 
 
-[0208B] {#pl.148.0208b}
+[208B] {#pl.148.208b}
 XIII. Compilatio chronologica incerti auctoris, tomo I script. Germaniae quos claris. vir D. Joannes Pistorius olim edidit: Anno Domini 1076 (error est in tempore), Gregorius papa hujus nominis VII a B. Petro 167 ordinatur, etc. Iste vocabatur Hildebrandus, et fuit in Scripturis valde eruditus, etc. Iste papa etiam stricte sub poena auguria inhibuit, et sortilegia, et incantationes, et magicas artes.
 
 
-[0208C] {#pl.148.0208c}
+[208C] {#pl.148.208c}
 XIV. Godefridus Viterbiensis: Ipse Gregorius papa ad Simoniam exstirpandam et clericorum incontinentiam reprimendam intendens, imperatorem ipsum ad synodalia pro hujusmodi frequenter vocavit. Connubia clericorum, a subdiaconatu et supra, per totum orbem Romanum, edicto decretali, in aeternum prohibuit, ac seipsum athletam Dei pro domo Domini murum constituit.
 XV. Fasciculus temporum, seu Wernerus Rolewinck: Iste Gregorius fuit vir sanctus, et multas persecutiones pro justitia perpessus est. Hic antea dicebatur Hildebrandus, prior Cluniacensis; et fuit legatus in Gallia, et dure processit contra Simoniacos. Quemdam etiam episcopum miraculose vicit de Simonia; quia non potuit contradicere Spiritui sancto. Factus autem papa, synodum celebravit, in qua contra eos simili zelo processit, et contra presbyteros uxoratos, amovendo eos a divino officio. Fuerunt enim tempora satis arida. Et quia justitiae rigorem visus est tenere solito more, contra eum multi insurrexerunt. Et primo Cinthius, praefecti filius, eum coepit, cum primam missam in nocte Nativitatis celebraret, et in turri sua posuit; sed Romani turrim destruunt, et papam liberant, et Cinthium extra urbem ejiciunt. Deinde imperatorem excommunicavit propter dissidium. Qui post veniens ad ipsum, et pluribus diebus nudis pedibus super glaciem stans, vix absolutionem impetravit. Sed imperator non perseveravit in humili obedientia, quam coepit.
 
 
-[0209A] {#pl.148.0209a}
+[209A] {#pl.148.209a}
 XVI. Paulus Bernriedensis.
 XVII. Gerochus Reicherspergensis, de utroque ista Aventinus libro V Annalium Bojorum: Legi multos, praesertim Paulum Bernriedensem, Gerochum Reicherspergensem antistitem, Augustinianos mystas, in Bojaria ortos. Uterque de hujuscemodi discordia perniciosa libros edidit; uterque pars hujus tumultus fuit: ille, Reginoburgii; hic, Augustae primariae aedis sacerdos. Ambo rebus Hildebrandi studuere, etc. Heinricum stupris, amoribus, impudicitiae et adulterii flagrasse infamia, ne amici quidem negant, etc. Gregorium virum sanctissimum pervicaciorem exstitisse Paulus Bernriedensis, qui ejus Vitam libris duobus complexus est, et reliqui ejus partium acerrimi propugnatores produnt.
 
 
-[0209B] {#pl.148.0209b}
+[209B] {#pl.148.209b}
 Quaesivi duos hosce auctores in Bavaria et extra diligenter, partim mea, partim amicorum opera, nec reperi; cum tamen certum sit utriusque monumenta visa et lecta, forsan et expilata esse ab Aventino, qui eodem libro quinto haec, quae de Wilhelmo Trajectensi accipienda videntur: Paulus Bernriedensis narrat episcopum quemdam, dum pro concione Hildebrandum vituperaret, fulmine tactum esse, dumque ageret animam, dixisse: « Ignea catena constrictus trahor ad inferos; ite, nuntiate Caesari, ut resipiscat, et flagitium in Deum, divum Petrum, ejus vicarium commissum, officiis compenset, nisi me antecedentem ad aeterna supplicia subsequi malit. » Eodem quoque die, nempe paschalibus quarto Kal. Martii, ut idem Paulus recitat, episcopus Spirensis, Gregorio septimo iniquus, ab eodem Kalendis Martiis devotus, animam efflavit. Gregorio Salernum profugo intrante, civis quidam dixerat: Auctor dissensionis, qui totum orbem terrarum armis et bellis involvit, hujus urbis quoque quietem conturbaturus advenit. Mox ille, his dictis, obmutescit; deductus ad Gregorium, errorem suum confitetur, ad eodem sanitati restituitur.
 
 
-[0209C] {#pl.148.0209c}
+[209C] {#pl.148.209c}
 XVIII. Bertholdus Constantiensis, in Chronico, si tamen diversus est a Bernaldo Constantiensi, cujus nova pro Gregorio VII testimonia jam primum in lucem promimus: Romae Alexander papa decessit; pro quo venerabilis Hildebrandus, Romanae Ecclesiae archidiaconus, communi omnium consilio expetitur papa constituendus. Quo audito, ipse archidiaconus se viribus esse imparem tanto honori, imo oneri, reputans, inducias respondendi petiit, et sic fuga elapsus, aliquot dies ad Vincula S. Petri occultatus latuit. Sed tandem vix inventus, et ad apostolicam sedem vi perductus, papa CLIX septimo Kalend. Maii ordinatur, et Gregorius VII appellatur. Cujus prudentia, non solum in Italia, sed etiam in Teutonicis partibus, refrenata est sacerdotum incontinentia: scilicet, quod praedecessor ejus in Italia, hoc ipse in tota Ecclesia catholica prohibere studuit.
 
 
-[0209D] {#pl.148.0209d}
+[209D] {#pl.148.209d}
 De eodem pontifice idem Bertoldus anno Christi 1076: Cincius quidam Romanus civis Gregorium papam, die Nativitatis Domini, missarum solemnia celebrantem comprehendit; quem ita comprehensum quidam ex militibus ejusdem Cincii occidere destinavit. Sed cum gladium supra caput ejus vibraret, nimio terrore correptus, corruit, nec incoeptum ictum explere potuit.
 
 
-[0210A] {#pl.148.0210a}
+[210A] {#pl.148.210a}
 Recenset idem Bertoldus nonnulla divinae vindictae exempla in adversarios Gregorii VII et Henrici regis asseclas. Quae ascribere lubet: Vercellensis episcopus, depositi regis cancellarius, cum omnibus suis sequacibus colloquium generale circa Kalendas Maii in Rumalibus condixit, ut, si aliquo modo posset, Gregorium papam deponeret; sed ipse, ad eumdem terminum absque ecclesiastica communione, vitam simul et episcopatum, heu miserabiliter! deposuit, quo ille papam nefaria praesumptione statuit deponere. Non multo post ejus interitum, praefectus Romanae urbis, indefessus miles S. Petri contra schismaticos, a quodam fautore Henrici crudeliter occiditur; ad cujus corpus in parvo tempore, plus quam viginti miracula contigerunt, ut fidelium virorum relatione didicimus. Imbrico Augustensis episcopus, qui in praeterito Pascha Rudolpho regi fidelitatem juravit, nil de perjurio curans, Henrico advenienti adhaesit, et apud illum quadam die missam faciens, hanc sibi conditionem miser imposuit ut sacra oblationis perceptio in judicium ei proveniret, si Dominus ejus Henricus regnum sibi injuste usurparet. Post hanc temerariam perceptionem, parvo quod supervixit tempore usque ad mortem nunquam se sanum de lecto levavit. Nam circa Kal. Julii absque ecclesiastica communione defunctus est. Item Sigehardus Aquileiensis patriarcha in auxilium Henrico contra bannum apostolici, armata manu veniens, in amentiam vertitur apud Ratisponam, et ex ipso itinere repentina morte intercipitur, sicque domum, non sine aliquibus suorum funeribus, in corpore et anima mortuus, reportabatur.
 
 
-[0210C] {#pl.148.0210c}
+[210C] {#pl.148.210c}
 Idem Bertoldus, anno 1085: Sed jam Deus omnipotens famulum suum Gregorium papam nolens diutius laborare, imo pro laboribus suis digne remunerare volens, de hujus vitae ergastulo eum vocavit. Nam aliquanto tempore graviter corpore infirmatus, sed in defensione justitiae usque ad mortem firmissimus, Salerni diem clausit extremum. De cujus obitu omnes religiosi utriusque sexus, et maxime pauperes doluerunt. Erat enim catholicae religionis ferventissimus institutor, et ecclesiasticae libertatis strenuissimus defensor. Noluit sane ut ecclesiasticus ordo manibus laicorum subjaceret, sed eisdem, et morum sanctitate, et ordinis dignitate praeemineret; quod illum latere non poterit, quicunque ejusdem apostolici regestum diligenter perlegerit. Postquam autem in gubernatione sedis apostolicae, imo totius Ecclesiae duodecim annos et unum mensem legitime decertavit, tandem ex hac luce, anno Incarnationis Dominicae 1085, indictione octava, VIII Kal. Junii subtractus, superae vocationis βραβεῖον accepisse non dubitatur, sepultus Salerni in ecclesia Sancti Matthaei, quam ipse eodem anno dedicavit. Sed Guibertus haeresiarcha multum de obitu ejus laetabatur, licet parum prosperitatis suae parti in eo lucraretur. Nam omnes catholici post mortem domini apostolici non minus quam ante, eidem haeresiarchae restiterunt, ipsumque de Roma Ravennam repedare compulerunt.
 
 
-[0211A] {#pl.148.0211a}
+[211A] {#pl.148.211a}
 XIX. Bernardus, primum Constantiensium scholarum magister, postea monachus Corbeiensis in Saxonia, pro Gregorio VII apologiam scripsit, de quo Bertoldus Constantiensis in Chronico ad annum 1088: Bernardus Constantiensium magister scholarum, vir eruditissimus, in causa S. Petri ferventissimus, in Saxonia sub monastica professione migravit ad Dominum.
 
 
-[0211B] {#pl.148.0211b}
+[211B] {#pl.148.211b}
 De eodem, ad annum 1091, idem Bertoldus: Bernardus quoque Constantiensium scholarum magister, multa nobis sui ingenii monumenta reliquit, multaque pro catholicis contra schismaticos sui temporis elegantissime scripsit, et primum quidem ad quosdam suos amicos, de judicio Gregorii papae VII super schismaticis, et de sacramentis extra Ecclesiam usurpatis. Postea etiam ad venerabilem Hartungum Magdeburgensem episcopum de eadem causa magnum librum luculentissimum composuit, ex persona sanctae Ecclesiae; in quo testimoniis sanctorum Patrum omnes insidiosas cavillationes eorumdem schismaticorum prudenter annulasse videtur. Sed in eisdem scriptis nimio zelo ductus, alicubi modum excessisse notatur, videlicet ubi agit de sacramentis schismaticorum. Negat enim omnino ab eis et ab eorum communicatoribus sacramenta posse confici, ita ut ab illis ordinatos, si resipiscant, iterum ordinandos censeat. Caeterum si quis haec plenius nosse desiderat, scriptum cujusdam ad eumdem Bernardum, de eadem quaestione directum, diligentissime perlegat; in quo testimoniis sanctorum Patrum evidentissime docebitur quid SS. Patres de illa quaestione censuerint sentiendum. Verum, idem venerabilis Bernardus in ista, sicut et B. Cyprianus in rebaptizationis sententia, non pertinaciter contra Ecclesiam egerunt, sed utcunque, nimium contra schismaticos zelantes, aliquantulum regulam ecclesiasticam excesserunt.
 
 
-[0211C] {#pl.148.0211c}
+[211C] {#pl.148.211c}
 Bernardum hunc ita sensisse satis liquet ex epistola ejus ad Bernaldum Constantiensem, quam infra inter opuscula Bernaldi reperies, et ex primo tractatu Bernaldi De sacramentis excommunicatorum, quem rogatu Bernardi, Corbeiensis postea monachi, composuisse videtur, de quo plura inferius.
 
 
-[0211D] {#pl.148.0211d}
+[211D] {#pl.148.211d}
 XX. Gebehardus archiepiscopus Salisburgensis, de quo Bertoldus, anno 1088: Gebehardus venerandae memoriae Juvaviensis archiepiscopus, in causa S. Petri praecipuus, qui schismaticos publice dictis et scriptis confutare consuevit, de hac luce subtractus XVIII Kalend.,--magnum moerorem catholicis dereliquit.
 XXI. Auctor, qui Vitam S. Gebehardi scripsit, tomo VI Antiquae Lectionis: Post aliquot annos excommunicatur rex Henricus in synodo Romana, et episcopi singuli, missis a papa Gregorio epistolis: praemoniti sunt, etiam obsecrati pro observanda S. Petro et ejus vicario obedientia, inbanniti quoque et sub obtentu sui officii sunt astricti ne regi anathematizato et ejus consiliariis nominatis communicarent. Hoc novum, sive rarum in regem anathema, utrum ex venditione episcopiorum et abbatiarum, an ex alia infamia causas sumpserit penes earum conscios sui et judices. Nobis sententia pastoris timenda est, sive justa, sive injusta. Praedictus enim piae memoriae papa Gregorius, velut alter Elias, spiritu Dei plenus, et zelo justitiae et veritatis accensus, sacerdotes Baal, non quadringentos, sed infinita millia trucidaverat, quia, vel eos qui per Simoniam episcopatus, abbatias, praeposituras, praebendas vel ecclesias obtinuerant, vel, qui in sacerdotio aut diaconatu uxores habuerant, vel, qui a Simoniacis vel schismaticis ordinati fuerant, gladio Petri omnes simul truncaverat. Proinde istorum instinctu, Henricus imperator Guibertum Ravennatem haeresiarcham, expulso praefato papa Gregorio, Romae inthronizavit. Videres nunc naviculam beati Petri, quasi dormiente interim Jesu, propemodum mergi et tempestatum procella vexari, dum omnes veritatem et fidem beato Petro et ejus vicario servantes, aut in undas mortis dirum fremens ac fervens salum trahebat, aut in longum exsilium, patria, honoribus, rebus extorres jactabat. Tempora nimirum tunc valde periculosa instabant, cum, praeter Christi athletam nostrum dominum Gebehardum archiepiscopum Salzburgensem, Altmannum Pataviensem, Adalberonem Wirzburgensem, Hermannum Metensem, Meginwardum Frisingensem, praeter hos solos quinque, in toto regno Teutonico episcopus catholicus inveniri non poterat. Ea igitur tempestate iste noster dominus, saepefatus archiepiscopus fidelis Romanae Ecclesiae, et veritatis catholicae propugnator eminebat, qui, velut alter Machabaeus lorica fidei se succinxerat, et gladio verbi sui castra Ecclesiae in toto regno Teutonico protegebat.
 
 
-[0212C] {#pl.148.0212c}
+[212C] {#pl.148.212c}
 XXII. Micrologus, seu Guido, Aretinus cap. 14, lib. De officiis ecclesiasticis: Sedi Romanae, nostro tempore talem Deus gubernatorem, reverendae memoriae Gregorium papam imposuit; qui sub decem suis antecessoribus a puero Romae nutritus et eruditus, omnes apostolicas traditiones diligentissime investigavit, et investigatas studiosissime in actum referre curavit. Hunc ergo doctorem, religione et auctoritate praecipuum, imo apostolicam traditionem per ipsum in consecrandis mysteriis potissimum imitari decrevimus, etc. Reverendae memoriae Gregorius papa fecit, etc.
 
 
-[0212D] {#pl.148.0212d}
+[212D] {#pl.148.212d}
 XXIII. Domnizo presbyter qui Vitam Mathildis versibus descripsit. In qua lucubratione exstant varia Gregorii VII et Anselmi Lucensis elogia. Multa ex ejus libro describit Baronius, tomo XI, passim in annis pontificatus Gregorii VII.
 XXIV. Leo Ostiensis in Chronico Cassinensi lib. III, cap. 64: Anno Dominicae Incarnationis 1085, indictione octava, cum venerabilis semperque recolendae memoriae Gregorius papa VII Salerni magna vi morbi premeretur, ante tertium sui obitus diem, rogatus ab episcopis et cardinalibus, qui forte tunc aderant una cum Desiderio, quid de Romanae sedis post obitum suum ordinatione juberet, hortatus est ut, si quo pacto possent, ipsum Desiderium pontificem facerent, etc.
 
 
-[0213A] {#pl.148.0213a}
+[213A] {#pl.148.213a}
 Narrat idem Leo eodem lib. III, cap. 55, visum quoddam coeleste columbae niveae, super Gregorio residentis, cum sacra missarum solemnia celebraret; quod visum, cum, qui vidit, evulgare cunctaretur, his verbis divinitus patefacere jussus est: Vade celeriter, et hoc ipsum auribus papae intimato, ut constanter vigore sancti Spiritus quod coepit exsequatur.
 XXV. Otho Frisingensis, lib. VI: Anno sequenti Alexander vita et sacerdotio perfunctus decessit, sedemque Hiltprando archidiacono suo, qui Gregorius VII dictus est, reliquit. Exhinc schisma gravissimum, eo quod absque consensu regis per electionem constitutus fuerat, oritur. Ipse autem, qui per multum temporis ad libertatem Ecclesiae obtinendam privatus laboraverat, jam ad sacerdotalem dignitatem provectus, a coepto desistere indignum ducens, tam ob hoc quam pro Simonia exstirpanda ac incontinentia clericorum reprimenda, plurimum desudabat. Denique non solum regem pro ejusmodi ad synodalia responsa crebro vocavit, sed et datis decretis, clericorum, a subdiaconatu et supra, connubia in toto orbe Romano cohibuit, formaque gregis factus, quod verbo docuit exemplo demonstravit, ac fortis per omnia athleta, murum se pro domo Domini ponere non timuit, etc.
 
 
-[0213C] {#pl.148.0213c}
+[213C] {#pl.148.213c}
 Idem Otho: Praedictus pontifex Gregorius a rege urbe pellitur, Guibertusque Ravennatensis episcopus in locum ejus subtruditur. Porro Gregorius, Salerni manens, appropinquante vocationis suae tempore, dixisse fertur: Dilexi justitiam, et odivi iniquitatem, propterea morior in exsilio. Quia ergo in principe suo regnum, ab Ecclesia praecisum, graviter percussum fuit, Ecclesia quoque tanto pastore, qui inter omnes sacerdotes et Romanos pontifices praecipui zeli ac auctoritatis erat, orbata, dolorem non modicum habuit.
 Idem lib. VII, cap. 1: Defuncto Salerni beatae memoriae summo pontifice Gregorio, etc.
 XXVI. Bruno in Historia belli Saxonici. Exstat tomo I Scriptorum illustrium Germaniae, quos Calvinianus Freherus evulgavit. Tota haec Historia est contra Henricum et Henricianos pro Gregorio VII et illis qui causam S. Petri tuebantur. Enumerat ipse quoque tragicos interitus quorumdam schismaticorum; de quibus supra ex Schafnaburgensi et Chronico Citizensi aliquid dictum: Patriarcha, inquit Bruno, qui legatus apostolici, maximus auctor abjurationis exstiterat Henrici, et novi regis instituendi, postquam, exregi quasi regi sociatus, retrogradus efficitur, repentina morte praeventus, quod communicabat excommunicatis, incommunicatus et inconfessus huic vitae subtrahitur. Verum, quod tantae dignitatis virum non decebat ire solum ad infernum, quinquaginta (sicut audivimus) de suis habuit socios, eadem morte repentina correptos, ne quos habebat in iniquitate consortes, in retributione non haberet participes.
 
 
-[0214A] {#pl.148.0214a}
+[214A] {#pl.148.214a}
 Udo Trevirensis archiepiscopus, omni pietate plenus, dum nimis mansuetus tyrannidi non resistens, Henrico plus quam decebat obsequitur, ejus flammeo furori suae consensionis oleum ministrat, et ut ecclesiae depraedentur licentiam donat, mox in crastino mane mortuus invenitur, ut omnibus aperte constaret ideo tali eum morte obiisse quod in ecclesiarum praedatione non timuit assensum praebere.
 De Eppone Citizensi episcopo, de quo hic etiam Bruno, supra jam diximus: Godefridus dux, qui fuit maximus hostis Saxoniae, periit in secretiori corporis parte perfossus saevo mucrone, nec purgatus ultima confessione, nec munitus sacra communione.
 
 
-[0214B] {#pl.148.0214b}
+[214B] {#pl.148.214b}
 Godebaldus, dum equo suo noviter ferrato pedem posteriorem levaret, ut an apte ferrum esset impositum perspiceret, ab ipso pede in fronte percutitur et sic ab hac vita abstrahitur.
 Burchardus Misnensis praefectus, dum in quadam sua, cui praeerat, urbe ab urbanis invaditur, equo cui insidebat frustra calcaribus vulnerato, fugere molitur; qui equus saepe prius de velocitate laudatus, modo cum maxime maximo cursu opus erat, fit stationarius, quasi diceret: Mihi non licet eum nunc a vobis eripere qui, dum sibi licuit, nolebat se corrigere. Moritur ergo cum magno animae suae periculo, quod saepe consensum praebuit periculoso saevissimi regis consilio.
 
 
-[0214C] {#pl.148.0214c}
+[214C] {#pl.148.214c}
 Luipoldus frater Berthaldi, regis consiliarii, qui et ipse ejus consiliarius erat, dum quadam die juxta regem equitans cum eo quoslibet sermones conferret, accipiter, quem sinistra portabat, volitare coepit, quasi capturam peteret; ille vero post avem parumper se inclinans, ab equo gravis cecidit; et ensem, quo cinctus erat, e vagina lapsum capulo terrae defixo, in pectore medio recepit, et qui saepe pravi consilii consors vel auctor fuit, sine consilio perpetuae salutis ab hac vita recessit.
 XXVII. Helmoldus, lib. I Chronic. Slavorum, cap. 28: Post paucos autem dies, principes Saxonum, praeter voluntatem regis captivitate absoluti, in propria reversi sunt, nec unquam de caetero promissionibus regis fidem praebuerunt. Missa ergo relatione Saxonum principes ad apostolicam sedem conquesti sunt reverendissimo papae Gregorio VII qualiter rex, divinae legis contemptor, Ecclesiis Dei in statuendis episcopis omnem canonicae electionis libertatem adimeret, ponens per violentiam episcopos quos voluisset. Insuper quod, more Nicolaitarum, de uxore sua publicum fecisset prostibulum, subjiciens eam per vim aliorum libidini; aliaque perplurima, quae inconvenientia visa sunt et auditu difficilia. Quamobrem dominus apostolicus, zelo justitiae permotus, missis legatis, vocavit regem ad apostolicae sedis audientiam. Qui secundam et tertiam vocationem dissimulans, ad ultimum familiarium consiliis astrictus, timentium ne regno juste deponeretur, ivit Romam, etc.
 
 
-[0215A] {#pl.148.0215a}
+[215A] {#pl.148.215a}
 XXVIII. Albertus abbas Stadensis in Chronico eadem fere scribit quae Helmoldus. Haec item anno 1085: Hildebrandus papa, qui et Gregorius, apud Salernum moritur; cui Desiderius cardinalis Romanus, et abbas Cassinensis, verus Christi famulus, licet multum renitens, substituitur assensu Nordmannorum, et Mathildis potentissimae per Italiam feminae, cunctorumque ejusmodi sectam aemulantium. Et hi quidem, qui videbantur perfectiores et columnae in domo Dei, adhaeserunt sicut Gregorio, ita et Desiderio; caeteri vero, quos aut timor aut favor Caesareus agebat, secuti sunt Guibertum, qui et Clemens, etc.
 Certe cum successorem Gregorii, quem Gregorio addictissimum fuisse probe norat, tantis laudibus afficiat, non potuit de Gregorio sinistre sentire, vel ex suo sensu scribere, cum eadem prorsus fuerit causa successoris, quae Gregorii antecessoris.
 
 
-[0215B] {#pl.148.0215b}
+[215B] {#pl.148.215b}
 XXIX. Alphanus archiepiscopus Salernitanus in Oratione metrica apud Baronium, tomo XI: Archiapostolici qui culmine fulget honoris Protege Gregorium, scis quem amare Petrum Septimus in numero vigilantum munera septem Possideat semper flaminis ille tui.
 XXX. Deusdedit presbyter cardinalis in commentario De privilegiis Romanae Ecclesiae apud Baronium, tomo XI, anno 1080: Post praestita domino suo beatae memoriae septimo Gregorio papae fidelitatis sacramenta, et obedientiam VIII annis exhibitam, apostolicum thronum invasit. Loquitur de Guiberto antipapa.
 
 
-[0215C] {#pl.148.0215c}
+[215C] {#pl.148.215c}
 XXXI. Magnum Chronicon Belgicum, editum nuper a clarissimae et laudatissimae memoriae D. Joanne Pistorio: Gregorius VII natione Tuscus, etc., Hildebrandus prius vocatus, etc., postmodum vero cardinalis, propter laudabilem ejus vitam in papam a cardinalibus est electus, etc. Infra: Defuncto Salerni beatae memoriae summo pontifice Gregorio, etc.
 XXXII. Wilhelmus Tyrius, lib. I Belli sacri, cap. 13, ubi loquens de Investituris episcopatuum ab Henrico conferri solitis, sic scribit: Quod dominus papa contra omnem fieri honestatem considerans, et jura in eo facto conculcari ecclesiastica perpendens, semel, secundo, ac tertio eumdem imperatorem commonuit, ut a tam detestabili desisteret praesumptione. Quem praeceptis salutaribus commonitum, cum revocare non posset, vinculo anathematis innodavit, etc.
 
 
-[0215D] {#pl.148.0215d}
+[215D] {#pl.148.215d}
 XXXIII. Vincentius in speculo lib. XXV, cap. 44, Gregorium miraculis et charismate arcana pectorum cognoscendi claruisse scribit.
 XXXIV. S. Antoninus, parte secunda Summ. Hist., tit. 16, cap. 1, § 21: Erat vir iste (Gregorius VII) religiosus ac timens Deum, justitiae et aequitatis amator, in adversis constans, in prosperis moderatus, fuit et valde cordatus, Ecclesiae jurium defensor acerrimus, et qui praeter Deum, in his quae ad justitiam pertinebant, nil timuisset efficere.
 XXXV. Blondus Decadis secundae lib. III ubi res a Gregorio gestas copiose cum ejusdem laude exsequitur.
 
 
-[0216A] {#pl.148.0216a}
+[216A] {#pl.148.216a}
 XXXVI. Epitomator Blondi Aeneas Sylvius in compendio Blondi.
 XXXVII. Joannes Villanus lib. IV Hist. Florentinae.
 XXXVIII. Martinus Polonus in Chronico: Hic propter laudabilem vitam est in papam electus a cardinalibus, etc. Salerni mortuus est miraculis coruscando.
@@ -347,51 +346,51 @@ XL. Volaterranus lib. XXII Anthropologiae: Hic (Gregorius VII) praeter omnes, qu
 XLI. Trithemius in Chronico Hirsaugiensi, anno Domini 1073: Mortuo papa Alexandro successit Hildebrandus abbas Sancti Pauli ordinis nostri, et Romanae Ecclesiae archidiaconus, et praefuit annis duodecim, dictusque est Gregorius hujus nominis septitimus, vir certe multae doctrinae, magnaeque pietatis, prudentiae, justitiae, constantiae et religionis, qui multa pro defensione libertatis ecclesiasticae et fecit bona, et sustinuit adversa. Hic primum fuit monachus Cluniacensis, et a Leone papa IX S. R. E. archidiaconus ad monasterium S. Pauli ordinatus, hoc anno post Alexandrum omnium consensu summus pontifex creatus est.
 
 
-[0216B] {#pl.148.0216b}
+[216B] {#pl.148.216b}
 XLII. Nauclerus in Chronico Generat. 36 et 37.
 XLIII. Albertus Crantzius lib. V. Metropolis, cap. I: Gregorius VII, Hildebrandus ante vocatus, natione Etruscus, cum multa pro Romanis pontificibus egisset, acclamante clero et populo, Hildebrandum a B. Petro electum successorem, magnis votis et concordibus eum designavere Patres. Multus illi labor erat cum Henrico IV, multiplex colluctatio, sed superavit veritas, et justitia, obtinuitque pontifex ut ad annum decimum tertium perveniret.
 
 
-[0216C] {#pl.148.0216c}
+[216C] {#pl.148.216c}
 XLIV. Philippus Bergomensis in supplemento Chronicorum: Gregorius VII papa, natione Etruscus, etc. Vir certe Deo et hominibus gratissimus, prudens, justus, clemens, pauperum pupillorumque ac viduarum patronus et pater, nec non et Ecclesiae Romanae contra haereticorum improbitatem et malorum principum potentiam, res ecclesiasticas per vim occupare conantium unicus et acerrimus defensor.
 
 
-[0216D] {#pl.148.0216d}
+[216D] {#pl.148.216d}
 Paulo infra de capto pontifice eodem.
 Sed die sequenti, Romani cognito facinore, ipsum Cincium prosequuntur et pontificem sanctum liberant, turrimque evertunt, etc.
 Post pauca de Mathilde: Mathildis comitissa nobilissima et optima atque illustris femina, virtute et rebus optime gestis clara et inclyta ubique praedicatur. Guibertum autem illum (Clementem dictum) antipapam vocat. Hic, subdit post paululum, malorum omnium caput, morte subitanea correptus scelerum suorum poenas dedit.
 XLV. Andreas Ratisbonensis in Chronico manuscripto Bibliothecae ad S. Emmeramum Ratisbonae: Gregorius VII, natione Tuscus, quondam Hiltprandus prior Cluniacensis, propter laudabilem vitam a cardinalibus in papam electus, Wichpertum Ravennensem archiepiscopum, qui dictus est Clemens, habuit antipapam.
 
 
-[0217A] {#pl.148.0217a}
+[217A] {#pl.148.217a}
 Et paulo infra: Qui post in Apuliam descendens Salerni mortuus est miraculis coruscans. Infra refert miraculum quod legatus Lugdunum fecit circa archiepiscopum Eberudunensem Simoniacum, qui non potuit ante depositionem dicere: Gloria Patri et Filio et Spiritui sancto; post expedite dixit: et Spiritui sancto. Eamdem historiam refert Gobelinus in suo Cosmodromio, aetate VI, cap. 57.
 XLVI. Platina in Vita Gregorii VII.
 XLVII. Onuphrius, in lib. De summis pontificibus, et in Annotationibus ad Platinam, ubi dicit se Vitam hujus pontificis quinque libris conscripsisse.
 
 
-[0217B] {#pl.148.0217b}
+[217B] {#pl.148.217b}
 XLVIII. Sigonius, libro IX De regno Italiae, ubi in hujus pontificis laudem plura eleganter ex antiquioribus monumentis depromit.
 XLIX. Joannes archiepiscopus Lugdunensis epist. ad Ivonem Carnotensem (est epist. 239 inter Ivonianas) : Nunquid incusas Gregorium VII qui regem Henricum ob sua scelera damnavit?
 Quinquagesimus ergo testis pro innocentia Gregorii VII sint haec opuscula Bernaldi Constantiensis, nunc primum in lucem deprompta; cum enim haeretici tam diligentes sint in evulgando mendacissimo suo Bennone, summo Gregorii hoste et criminatore, haud decet ut orthodoxi a conquirendis Gregorii defensoribus et advocatis cessent.
 Est autem observandum haec opuscula fuisse composita a Bernaldo, occasione decretorum, quae Gregorius pontifex contra Simoniacos, concubinarios, et clericos conjugatos diversis temporibus sub poena excommunicationis promulgaverat, addito interdicto ne quis hujusmodi sacerdotum missis interesset. Hujus sanctionis plerique ex supra dictis auctoribus mentionem faciunt, quae et a Gratiano in volumen Decretorum relata est distinct. 81: Si qui sunt presbyteri, diaconi vel subdiaconi qui in crimine fornicationis jaceant, interdicimus eis, ex parte Dei omnipotentis et S. Petri auctoritate, ecclesiae introitum, usque dum poeniteant et emendent. Si qui vero in suo peccato perseverare maluerint, nullus vestrum officium eorum audire praesumat, quia benedictio eorum vertitur in maledictionem, et oratio in peccatum, testante Domino per prophetam: « Maledicam, inquit, benedictionibus vestris (Mal. II) . » Qui vero huic saluberrimo praecepto obedire noluerit, idololatriae peccatum incurrit, Samuele testante: « Peccatum ariolandi est, non obedire, et quasi scelus idololatriae, non acquiescere (I Reg. XV) ; » et beato Gregorio astruente: Peccatum igitur paganitatis incurrit quisquis, dum Christianum se asserit, sedi apostolicae obedire contemnit.
 
 
-[0217D] {#pl.148.0217d}
+[217D] {#pl.148.217d}
 Hinc nonnulli, quorum haud postremus Sigebertus in Chronico, ansam arripuerunt calumniam struendi Gregorio, quasi crederet sacramenta ab improbis et excommunicatis valide administrari non posse, errore jam olim in priscis haereticis, nominatim in Donatistis, damnato. Nonnulli etiam, quamvis Gregorio addictissimi, non malo animo, sed nimirum nimio adversus schismaticos, Simoniacos et concubinarios zelo provecti, defendere hoc ipsum institerunt, quasi rectae et sanae doctrinae, atque adeo ipsi etiam sedi apostolicae consentaneum; ex quorum numero unus fuit Bernardus ille Corbeiensis, ut apparet ex epistola ejus quam infra habes, et supra id etiam ex Bertoldi Constantiensis Chronico adnotavimus.
 
 
-[0218A] {#pl.148.0218a}
+[218A] {#pl.148.218a}
 Erant praeterea non pauci qui Gregorii decreta vellicarent, traducerent et repudiarent, quod carni et sanguini, et corruptissimis cleri moribus parum grata et amica acciderent. Quocirca ubicunque promulgabantur, clerici propemodum in rabiem versi quidvis potius ferre volebant, quam licentiae suae imponi fibulam. Audi Lambertum: Hildebrandus papa cum episcopis Italiae conveniens jam frequentibus synodis decreverat ut secundum instituta antiquorum canonum, presbyteri uxores non habeant; habentes, aut dimittant, aut deponantur; nec quisquam omnino ad sacerdotium admittatur qui non in perpetuum continentiam vitamque caelibem profiteatur. Hoc decreto per totam Italiam promulgato, crebras litteras ad episcopos Galliarum transmittebat, praecipiens ut ipsi quoque in suis Ecclesiis similiter facerent, atque a contubernio sacerdotum omnes omnino feminas perpetuo anathemate resecarent. Adversus hoc decretum protinus vehementer infremuit tota factio clericorum; hominem plane haereticum, et vesani dogmatis esse clamitans; qui oblitus sermonis Domini, quo ait: « Non omnes capiunt verbum hoc; qui potest capere, capiat (Matth. XIX) » : et Apostolus; « Qui se non continet, nubat; melius est enim nubere quam uri (I Cor. VII) ; » violenta exactione homines vivere cogeret ritu angelorum; et dum consuetum cursum naturae negaret, fornicationi et immunditiei frena laxaret. Quod si pergeret sententiam confirmare, malle se sacerdotium quam conjugium deserere, et tunc visurum eum, cui homines sorderent, unde gubernandis per Ecclesiam Dei plebibus angelos comparaturus esset.
 
 
-[0218C] {#pl.148.0218c}
+[218C] {#pl.148.218c}
 Nihilominus ille instabat, et assiduis legationibus episcopos omnes socordiae ac desidiae arguebat; et nisi ocius injunctum sibi negotium exsequerentur, apostolica se censura in eos animadversurum comminabatur. Archiepiscopus Moguntinus sciens non parvo constare operam hanc, ut tanto tempore inolitam consuetudinem revelleret atque ad rudimenta nascentis Ecclesiae senescentem jam mundum reformaret, moderatius agebat cum eis; et primo eis in dimidium annum inducias et deliberandi copiam dedit, hortans eos, ut quod necessario faciendum sit, sponte faciant; et tam sibi quam Romano pontifici necessitatem adimant aliquid in eos quod secus sit decernendi. Ad ultimum, congregata synodo in Erfordia mense Octobri, pressius jam imminebat, ut, relegata omni tergiversatione in praesentiarum, aut conjugium abjurarent, aut sacri altaris ministerio se abdicarent. Multa, econtra illi rationes afferebant, quibus instantis perurgentisque improbitatem eludere sententiamque cassare niterentur. Cumque adversus apostolicae sedis auctoritatem, qua se ille ad hanc exactionem, praeter voluntatem propriam, compulsum obtendebat, nihil argumenta, nihil supplicationes precesque proficerent, egressi, tanquam ad consultandum, consilium ineunt, ut in synodum non redeant, sed injussi omnes in domos suos discedant. Nonnulli etiam confusis vocibus clamitabant melius sibi videri ut, in synodum regressi, ipsum episcopum, priusquam exsecrabilem adversum eos sententiam promulgaret, cathedra episcopali deturbarent, et meritu morte mulctato, insigne monumentum ad posteros transmitterent, ne quis deinceps successorum ejus, talent sacerdotali nomini calumniam struere tentaret, etc. Haec Lambertus de clericis, eodem argumentandi genere usis, quo hodie Lutherani et Calviniani praedicantes contra coelibatum utuntur.
 
 
-[0219B] {#pl.148.0219b}
+[219B] {#pl.148.219b}
 Rex quoque et aulici invitissimi tam lautos et opimos bolos ecclesiasticorum bonorum, quos jam avidis faucibus apprehenderant, eripi sibi patiebantur, nec libertatem ecclesiasticam regio et regiorum dominatu miserabiliter oppressam in libertatem pristinam revocari volebant. Hinc in Gregorium commune omnium ordinum odium, et ex odio, ut fit, maledicta, figmenta, mendacia et quidquid splendida bilis suggerit.
 Ut igitur his et id genus aliis Bernaldus noster obviam iret, has lucubrationes edidit, et sacramenta ab excommunicatis valide administrari in primo tractatu et in aliquot epistolis demonstravit. De continentia itidem epistolarem velitationem cum Alboino iniit; qui initio pro conjugiis clericorum dimicans, iis propemodum hastis rem gessit quibus hodie haeretici continentiam universim oppugnant. Integram quoque pro synodalibus Gregorii decretis apologiam contexuit, oculatus testis eorum quae tunc a schismaticis in imperio turbulenter et flagitiose gerebantur. Nec Gregorius VII unquam ea causa fidelibus interdixit, ne concubinariorum missas adirent, quasi arbitraretur, sacramentum corporis et sanguinis Christi valide ab illis non confici et immolari; sed quia inveteratus et nulla facili medicina expugnabilis morbus, hoc tam durum remedium eo tempore exposcebat, nempe nullatenus convenit, ait S. Anselmus in Epistola ad Wilhelmum abbatem Hirsaugensem, ut ibi reverenter astetur, ubi pertinaciter, aperta et impudenti libidine fetentes; Dei et sanctorum prohibitionem contemnendo, sacris altaribus deserviunt; imo non deserviunt, sed quantum ad ipsos, commaculant. Non, quo quis ea quae tractant contemnenda, sed, tractantes, exsecrandos existimet, ut, qui Dei ei angelorum praesentiam non reverentur, vel hominum detestatione repulsi, sacra contaminare desistant. Nec ullatenus oportet ut illi sint consortes de altari participantium, qui per immunditiam se faciunt exsortes altari deservientium. Verum enimvero antequam ipsum Bernaldum audimus, non abs re erit disquirere quis iste Bernaldus fuerit. Sic igitur habeto.
 
 
-[0220C] {#pl.148.0220c}
+[220C] {#pl.148.220c}
 ( Vide infra in Monumentis Gregorianis. )

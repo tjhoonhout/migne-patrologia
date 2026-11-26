@@ -1,17 +1,17 @@
 ---
-id: pl.061.5019
-sigla: pl.61.prolegomenon
+id: pl.061.5019.la
+work: pl.061.5019
 title: "Prolegomenon"
-work: "Prolegomenon"
 creator: "Andrea Gallandi"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 61"
+authority-type: father
+edition: "PL 61"
 columns: "61"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5019.xml)"
 status: current
-anchors: "sigla.reference — {#pl.61.colN}"
+anchors: "migne-column — {#pl.61.colN}"
 ---
 
 # Prolegomenon
@@ -19,28 +19,27 @@ anchors: "sigla.reference — {#pl.61.colN}"
 **Author**: Andrea Gallandi  
 **Series**: PL 61  
 **Columns**: 61  
-
 [61] {#pl.61.61}
 Prolegomenon
 PROLEGOMENON.(Ex Galland.)
 I. Mirum inter eruditos de Orienti patria, professione ac aetate qua floruit, discidium. Baronius Tarraconensem existimat 1 , qui postea episcopus fuerit Illiberitanus; eumdemque ducit cum Oresio cui Sidonii epistola exstat inscripta 2 . « Id enim opinari, ait vir magnus, patriae nomen ac studium poeticae facultatis, et in scribendo suavitas aeque a Sigeberto 3 atque a Sidonio laudata, facile persuadent. » In Baronii sententiam alii complures concessere: Delrius 4 , Nicolaus Antonius 5 , Caveus 6 , Schurtzfleischius 7 , Leyserus 8 , Basnagius 9 , alii. Ab his dissidet Fabricius 10 qui Orientium quidem episcopum Ausciensem agnoscit, sed ab eo diversum fuisse Orientium Commonitorii auctorem sibi persuadet. Caeteros mittimus aliter opinantes: quos inter Sammarthanus, qui veteri Ecclesiae Ausciensis instrumento innixus sub initium saeculi XII confecto, sedem illam ab anno 323 ad 344 Orientium occupasse perhibet 11 . Contra vero multo accuratius re inspecta, magis congruentia tradidere post Martenium 12 et Oudinum 13 eruditissimi Gallicae Historiae litterariae scriptores 14 : quos ergo de Orientio verba factur prae caeteris affectabimur.
 
 
-[0974C] {#pl.61.0974c}
+[974C] {#pl.61.974c}
 II. Et primum quidem Orientium, non Oresium, Orentium aut Orontium, vocat se ipsum auctor, sic inquiens 15 : Ut peccatores vincens Orientius omnes. Sic item eum appellat Venantius Fortunatus, qui medio saeculo VI scripsit in Gallia 16 : Paucaque perstrinxit florente Orientius ore. Neque aliter codices mss. unde sumptum ejus opusculum. At Sigebertus Gemblacensis 17 : Orentius Commonitorium scripsit metro heroico, ut mulceat legentem suavi breviloquio. Porro natione Gallum aut saltem in Galliis agentem fuisse Orientium, qui et clades per Gothos medio saeculo V genti Gallicae illatas spectarit, ipsemet his versibus luculenter testatur 18 : Per vicos, villas, per rura et compita, et omnes Per pagos, totis inde vel inde viis Mors, dolor, excidium, strages, incendia, Inctus Uno fumavit GALLIA TOTA rogo. Hinc itaque temporis notationem colligimus quo claruit noster auctor, circa scilicet annum 440. De ipsius autem episcopatu silent quidem Fortunatus et Sigebertus: at eorum silentium non est demum tanti ducendum, ut inde satis firmum argumentum eruere quis posse videatur, quo episcopalis dignitas Orientio abjudicetur: imprimis vero si spectemus, rem uno versiculo transigere Fortunatum antiquiorem. Verum hac de re difficultatem demum, si qua sit, tollere censentur Acta sancti Orientii episcopi Ausciensis, quae vulgata primum a Philippo Labbeo 19 , Actis sanctorum Bollandianis fuere deinceps intexta 20 : quae quidem licet primaevam antiquitatem non referant, in iis tamen nonnulla gesta enarrantur, quae variis Orientii Commonitorii locis plane congruere intelliguntur: adeoque fidem omnino iisdem Actis detrahere haud aequo jure quis valet, ut recte statuunt eruditi viri superius laudati 21 .
 
 
-[0975B] {#pl.61.0975b}
+[975B] {#pl.61.975b}
 III. Produnt itaque hujusmodi Acta 22 , beatissimum Orientium, mundanae lubricitatis squalore deposito, se totum casta mente divinae majestati devovisse, et altioribus honoribus adeptis, pontificalis Auxio civivitate cathedrae dignitatem ascendisse. Hic vero in antecessum improbanda occurrit Basnagii 23 et Fabricii 24 conjectatio, ex verbis mox adducendis minus recte acceptis efficta, Orientium videlicet fuisse primo idololatriae addictum. Pergunt porro eadem Acta: Ecclesiasticis namque dogmatibus apprime eruditus, commissum sibi populum sacro sermone correxit, PAGANORUMQUE PERVERSITATEM DESTRUXIT: et ita plenissime doctus tanta doctrina eos erudivit, ut SPRETA IDOLORUM VILITATE auctorem suum cognoscerent, et ad legem ejus, baptismatis gratiam accipiendo pertingerent. Quae quidem verba, ut cum Martenio loquar 25 , quam bene conveniunt iis quae scribit Orientius 26 ! Et nos a faece ethnicorum emersimus, Eamque tandem rupimus caliginem, Dum spiritales exaudimus angelos. Optima sane viri docti interpretatio. Ecquis enim demum non videat Orientium hic non sui, sed neophytorum suorum nomine quibus erudiendis hanc Orationem composuit, fuisse locutum? qui dum spiritales exaudierunt angelos, id est episcopos, quos ita nominatos in Apocalypsi novimus 27 , laetantur se a faece ethnicorum emersisse, eamque tandem rupisse caliginem. Facessat igitur de Orientii idololatria inane commentum.
 
 
-[0975D] {#pl.61.0975d}
+[975D] {#pl.61.975d}
 IV. Praeterea ex iisdem Actis erudimur 28 , Orientium cum provectae jam esset aetatis, rogatu Theodorici Gothorum regis, qui tum Tolosae residebat ac late per Aquitaniam et Novempopulaniam dominabatur, cuique proinde suberat sanctus praesul, legationem suscepisse, quo suis precibus terribilem impetum Aetii ac Litorii ducum Romanorum adversus Gothorum regem averteret. Cujus quidem legationis egregiam descriptionem exibet Salvianus 29 , iis prorsus consonam quae in Actis nostris enarrantur. Hinc vero arrepta Orientio strages et incendia describendi occasio, quibus fumavit Gallia tota, ut superius intelleximus. Hoc autem bellum a Litorio adversus Gothos infeliciter gestum, anno Christi 439 contigisse tradunt Idacius, Prosper et Cassiodorius in Chronicis: cui proinde anno illiganda esse quoque Orientii legatio ad eumdem Litorium perhibetur. Quo autem anno posthac e vivis excesserit beatus antistes, omnino incompertum. In talibus ecclesiasticis recolitur ejus memoria calendis Maii: cujus elogium sub eadem die in Usuardi martyrologio sincero ita effertur 30 : Apud civitatem Auscium, sancti Orientis episcopi, qui virtutibus ornatus sancto fine quievit. Quibus porro ista ex Sammarthano addere placet 31 : « Monasterium, inquit, sancti Orientii in civitate Ausciensi lucupletissimum, quod legimus fundatum a Bernardo Othone comite Fidentiacensi, ejus sacris reliquiis gloriatur. Saltem ibi quiescebat anno 1068. »
 
 
-[0976B] {#pl.61.0976b}
+[976B] {#pl.61.976b}
 V. Jam vero ut de scriptoris nostri litterarum monumentis nonnulla subjiciamus, ea potius cl. Martenii verbis exponere juverit 32 : « Habes hic, lector, inquit, COMMONITORIUM SANCTI ORIENTII, inter antiquos poetas Christianos celeberrimi. Carmen istud hactenus desideraverant viri eruditi, maxime vero illustrissimus Annalium ecclesiasticorum concinnator cardinalis Baronius 33 , dolens nobilis ingenii omnia periisse monimenta, imo et nomen ipsum pene oblivione sepultum; quod vix tandem eruderatum obtectaque rubigine purgatum reddere liceat. Ejus votis aliqua ex parte fecit satis Martinus Delrio Societatis Jesu presbyter eruditus, qui reperto in ms. codice Aquicinctensis monasterio Commonitorii libro primo, tanquam invento thesauro pretioso exsultavit, eumque quam citius cum omnibus etiam quibus scatebat, mendis et lacunis anno 1600 typis mandari curavit: ratus nihilhominus in illo suo codice integrum Orientii opus non contineri, sed plura deesse, minimum de caeteris peccatis, gula, acidia, superbia, fors et plura. Nec sane sua eum fefellit opinio: nam revera deerat integer liber secundus, quem cum aliis ejusdem auctoris versibus, de Nativitate, de Trinitate, de nominibus Domini et Orationibus, ex pervetusto codice insignis ecclesiae sancti Martini Turonensis ab annis circiter 800 exarato, beneficio cl. viri Gatiani de Galiczon tunc praecentoris ejusdem ecclesiae, nunc episcopi Agathopolis, descriptum, obtectaque rubigine purgatum aliquibus abhinc annis (anno 1700) publici juris feci, ac denuo ad ms. codicem emandatum iterum profero (anno 1717), erratis quae in editione Delrii occurrerant correctis ac repletis lacunis: tametsi religio mihi fuerit, ea omnia in quibus aliquando auctor in exactas artis poeticae leges peccavit, immutare. Nam et in antiquis scriptoribus vel ipsa menda venerari debemus. » Huc usque vir doctus. Caeterum reliqua de operis pretio eruditorum judicia, nec non varias ejusdem editiones hic recensere omittimus, quae apud Leyserum, Fabricium, atque Gallicae Historiae litterariae auctores II. cc. facile occurrunt.
 
 
-[61] {#pl.61.61}
+[61] {#pl.61.61.2}
 Baron., ad ann. 484, § 138. Sidon., lib. IX, epist. 12. Sigeb., de Script. eccl. cap. 34. Delr., in praefat. ad Orient. Common. Nic. Ant., Bibl. Hisp. vet. lib. IV, cap. 1, tom. I, pag. 206. Cav., Hist. littér., tom. I, pag. 503. ( g ) Schurtz., in praefat. ad Orient. Common. Leyser., Hist. poet. med. aev., pag. 77. Basnag., ad Canis. Thes., tom. I, pagg. 164 seqq. Fabric., Bibl. Lat. med. aev., tom. V, pagg. 508 seqq. EDIT. Hamb. Sammarth., Gall. Christ. nov., tom. I, pag. 973. Marten., ad Common. Orient., tom. V, Thes. nov. Anecdot., pag. 19. Oudin., Comment. de Script. eccl., tom. I, pagg. 1068 seq. Hist. littéraire de la France, tom. II, pagg. 254 seqq. Orient., Common. lib. II, vers. 417. Venant. Fort., lib. I de Vit. B. Martin., vers. 17, Bibl. PP. Paris. tom. VIII, pag. 753. Sigeb. Gembl., l. c. Orient., Common. lib. II, vers. 181-184. Labb., Bibl. nov. mss. libr., tom. II, sect. 3, pagg. 596 seq. Bolland., Act. SS. Maii, Tom. I, pagg. 61 seq. Hist. littéraire de la France, l. c. Bolland., Act. SS., l. c., pag. 61, num. 1. Basnag., l. c., pag. 164, § 2. Fabric., l. c., pag. 509. Marten., l. c., pag. 19. Orient., Orat. 24, vers. 56 seqq., infra, pag. 196. Apoc. I, 20; II, 1, 8, 12, 18; III, 1, 7, 14. Act. SS., l. c., num. 3. Salvian., de Gubern. lib. VII, capp. 9 et 10. Usuard., Martyrol. sincer., pag. 74 EDIT. Paris. 1718. Sammarth., Gall. Christ. nov., tom. I, pag. 974. Marten., l. c., pag. 17. Baron., ad ann. 484, § 138.

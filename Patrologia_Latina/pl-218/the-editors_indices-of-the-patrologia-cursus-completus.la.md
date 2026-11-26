@@ -1,17 +1,17 @@
 ---
-id: pl.218.4208
-sigla: pl.218.indices-of-the-patrologia-cursus-completus
+id: pl.218.4208.la
+work: pl.218.4208
 title: "Indices of the Patrologia Cursus Completus"
-work: "Indices of the Patrologia Cursus Completus"
 creator: "The Editors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 218"
+authority-type: father
+edition: "PL 218"
 columns: "218"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4208.xml)"
 status: current
-anchors: "sigla.reference — {#pl.218.colN}"
+anchors: "migne-column — {#pl.218.colN}"
 ---
 
 # Indices of the Patrologia Cursus Completus
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.218.colN}"
 **Author**: The Editors  
 **Series**: PL 218  
 **Columns**: 218  
-
 [218] {#pl.218.218}
 Indices Patrologiae Cursus Completi
 TABLES DU COURS COMPLET DE PATROLOGIE. PREMIÈRE PARTIE.--TABLES GÉNÉRALES. INDICES PATROLOGIAE CURSUS COMPLETI.
@@ -128,7 +127,7 @@ DEUXIÈME PARTIE.--TABLES SPÉCIALES. PARS SECUNDA.--INDICES SPECIALES.
 SERIES QUARTA.
 
 
-[XXX] {#pl.218.xxx}
+[XXX] {#pl.218.xxx.2}
 29. Index de Deo et de variis illius Attributis, logico referens ordine quidquid scripsere Patres de Divinitate et de illius exsistentia, essentia, unitate, praescientia, et de perfectionibus quibus est ens necessarium, etc.
 30. Index de Trinitate, logice exhibens SS. Patrum sententias de illius mysterii incomprehensibilis congruentia cum ratione, de fide circa illud habenda et de erroribus quibus fuit impugnatum.
 31. Index de Providentia, qua Deus res a se creatas perpetuo conservat, et sapientissime semper gubernat, in quo proponuntur Patrum sententiae de illius exsistentia et beneficiis erga homines ordine naturali et supernaturali, etc.
@@ -740,5 +739,5 @@ Hic explicit Indicum series quos in prima hujusce tomi editione ad manus habuimu
 232. Index mss. in quibus Patrum scripta reperire est.--233. Index directivus.--234. Index methodicus.--235 Index generalis analyticus, sub num. 24 memoratus tantum.--Index generalis Scripturae.--236. Conspectus Patrum et scriptorum ecclesiasticorum qui ab Innocentii III aevo ad Tridentini concilii tempora in Ecclesia Latina floruerunt; ab em. card. Pitra exaratus.--237. Conspectus patristico bibliographicus universorum operum sive typis jam excusorum sive simpliciter manuscriptorum, a temporibus apostolicis usque ad saeculum XVI; eodem auctore.--238. Ejusdem conspectus ad editionem novam Conciliorum.--239. Terminologia Scholastica.--240. Coronidis tandem vice index alter indicum, at ille alphabetice dispositus.
 
 
-[218] {#pl.218.218}
+[218] {#pl.218.218.2}
 The Latin and French versions of the following document are printed in parallel in Migne. The Latin and French versions of the following text are printed in parallel in Migne.

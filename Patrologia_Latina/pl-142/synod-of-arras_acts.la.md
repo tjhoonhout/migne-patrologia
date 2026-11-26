@@ -1,17 +1,17 @@
 ---
-id: pl.142.8475
-sigla: pl.142.acts
+id: pl.142.8475.la
+work: pl.142.8475
 title: "Acts"
-work: "Acts"
 creator: "Synod of Arras"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 142"
+authority-type: father
+edition: "PL 142"
 columns: "142"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/8475.xml)"
 status: current
-anchors: "sigla.reference — {#pl.142.colN}"
+anchors: "migne-column — {#pl.142.colN}"
 ---
 
 # Acts
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.142.colN}"
 **Author**: Synod of Arras  
 **Series**: PL 142  
 **Columns**: 142  
-
 [142] {#pl.142.142}
 Acta
 ACTA SYNODI ATREBATENSIS IN MANICHAEOS.( Actes de la province ecclésiastique de Reims, tom. II, pag. 6.)
@@ -434,5 +433,5 @@ Connubia autem quibus concessa sunt, Dominus et discipuli ejus, doctorque gentiu
 Si quis autem contra hanc catholicam institutionem senserit, sortem inter fideles habere non poterit. Verum quia illi qui paulo [ante] haeretica infidelitate tenebantur, haec quae Latina oratione dicebantur, non satis intelligere poterant, audita per interpretem vulgarem excommunicationis [sententia], expositaque sacrae fidei professione, pari voto se, et quod damnatum fuerat [abjurare], et quod a fidelibus creditum fuerat credere se professi sunt. Sed ad confirmandum suae fidei testamentum, unusquisque eorum in modum crucis hujusmodi + quemdam characterem conscripsit, ut hoc illis signum in extremo judicio, si fidem hanc servarent, repraesentaretur ad salutem; si autem praevaricarentur eam, fieret eis in confusionem. Sic itaque omnes, Deo gratias in commune reddentes, et a domno episcopo benedictionis munere donati redierunt feliciter in sua 2 ,
 
 
-[142] {#pl.142.142}
+[142] {#pl.142.142.2}
 On remarque que cette hérésie attaquait déjà les points combattus dep is par Luther et Calvin: la justification, le baptême, la pénitence, l' eucharistie, le purgatoire, l' invocation des saints, le culte des images, etc. Les actes du synode d' Arras n' ont pas été insérés dans les grandes collections, parce qu' ils n' avaient pas encore été publiés. Le P. Hardouin, dont l' edition est postérieure à celle de Labbe, se contente de les indiquer à la table du tome VI. Ces actes ont été donnés au public par D. L. d' Achery dans son Spicilége, tom. XIII, in-4o, et tom. I, in-fol.

@@ -1,17 +1,17 @@
 ---
-id: pg.086.2975
-sigla: pg.86.analytical-indices
+id: pg.086.2975.grc
+work: pg.086.2975
 title: "Analytical Indices"
-work: "Analytical Indices"
 creator: "PG 86 (anthology)"
 language: grc
 original-language: yes
-authority-type: patristic
-volume: "PG 86"
+authority-type: father
+edition: "PG 86"
 columns: "3335–3351"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Graeca (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pg/2975.xml)"
 status: current
-anchors: "sigla.reference — {#pg.86.colN}"
+anchors: "migne-column — {#pg.86.colN}"
 ---
 
 # Analytical Indices
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pg.86.colN}"
 **Author**: PG 86 (anthology)  
 **Series**: PG 86  
 **Columns**: 3335–3351  
-
 [3335] {#pg.86.3335}
 νεται· κατ' ἐξοχὴν δὲ οὕτω καλεῖται (12) διὰ τὴν ὑπερβολὴν τῆς κακίας.
 

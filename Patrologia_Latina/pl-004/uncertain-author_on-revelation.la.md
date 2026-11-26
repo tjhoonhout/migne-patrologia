@@ -1,84 +1,83 @@
 ---
-id: pl.004.1024
-sigla: pl.4.on-revelation
+id: pl.004.1024.la
+work: pl.004.1024
 title: "On Revelation"
-work: "On Revelation"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 4"
-columns: "4–0935D"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 4"
+columns: "4–935D"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1024.xml)"
 status: current
-anchors: "sigla.reference — {#pl.4.colN}"
+anchors: "migne-column — {#pl.4.colN}"
 ---
 
 # On Revelation
 
 **Author**: Uncertain author  
 **Series**: PL 4  
-**Columns**: 4–0935D  
-
+**Columns**: 4–935D  
 [4] {#pl.4.4}
 De revelatione
 DE REVELATIONE CAPITIS BEATI JOANNIS BAPTISTAE TRACTATUS, INCERTO AUCTORE.
 1 I. NARRAT Josephus vinctum fuisse abductum Joannem Baptistam in castellum Macheronta, ibique caput ejus truncatum fuisse; narrat historia ecclesiastica sepultum in Sebaste, civitate regionis Palestinae, quae quondam Samaria est appellata. Post longum vero tempus, monumentum ejus pagani invaserunt, et ossa per campi planitiem dissipaverunt, rursumque collecta igne concremaverunt, et postea per agros cremata projecerunt. Postea vero advenerunt quidam monachi, religiosi viri, de Hierosolymis ad locum ejusdem monumenti, audientes ea quae Joanni acciderant, et quicquid potuerunt ex ossibus illius colligentes, ad patrem suum Philippum detulerunt Hierosolymam, et ille transmisit ea cum aliis viris religiosis Athanasio Alexandriae pontifici fidelissimo. Ibique miro modo fuerunt servata, usque ad tempus Theophili ejusdem urbis episcopi. Qui Theophilus, jubente Theodosio principe, omnia idolorum fana in illa regione, Christo favente, destruxit, et ecclesiam mirae magnitudinis construxit, et in honorem ejusdem sancti Joannis Baptistae consecravit, et illius ossa quae sibi direxerat suprascriptus Athanasius, in eadem ecclesia congregatis ibi vicinis pontificibus ex omni parte catervatim, omnibusque ordinibus clericorum et populorum, honorifice constituit. Igitur, accedente Paschali festivitate, decollatus est Joannes Baptista imperante nequissimo Herode, qui dari saltanti puellae caput ejus jussit; et multo post decollationem ejus, accedente illo anno quo constructa est ecclesia in nomine ejus, et ossa ejus ibidem collocata a Theophilo pontifice, jubente Theodosio principe, in honore ejus consecrata est quarto kalendas septembris. Solemnitas namque ejus mirifice est consecrata in dedicando. Caput autem illius tunc temporis repositum erat in loco quo illud in absconso uxor Herodis deposuerat, nemine sciente, postquam a filia in disco suscepit.
 
 
-[0933B] {#pl.4.0933b}
+[933B] {#pl.4.933b}
 2 II. Si quis omnia plenius voluerit scire, Chronicam Marcellini principis legat; et ibi reperiet duos monachos ab Oriente in Hierusalem venisse causa orationis in tempore Marciani imperatoris. Quibus monachis in visione angelica dictum est: « Ite ad palatium Herodis, qui quondam hic fuit perfidus princeps: introeuntes perspicite diligenter, et ubi fumum e terra ascendentem videritis, fodientes ibi, caput Joannis Baptistae incunctanter invenietis. » Et ita fecerunt, et cum magno honore clanculum secum Hierosolymam deportaverunt. Et non multo post a latronibus raptum est: qui mittentes in quemdam specum, ibidem dimiserunt, donec idem Joannes, Christo auxiliante, cuidam viro religioso nomine Marcello, sacerdoti, qui in eodem specu morabatur ut eremita, revelavit, dicens: « Accipe caput meum, quod in hoc specu depositum est a latronibus, et defer illud Juranno episcopo, qui nunc praeest Alexandriae civitati post Theophilum Deo charum, ubi reliquiae corporis mei requiescunt. » Et sic fecit Marcellus, Christo annuente. In eadem igitur solemnitate collectionis reliquiarum illius translationis et ecclesiae consecrationis, allatum est caput Joannis Baptistae ad civitatem Alexandriae a Marcello presbytero, et datum Juranno episcopo, quarto kalendas septembris. Et Jurannus suscepit illud, collocans mirabiliter in eodem loco perpetim custodiendum. Et ideo hodierna festivitas collectio reliquiarum beati Joannis Baptistae, non decollatio nominanda, Christo annuente, et inventio ac revelatio capitis ejus. Jamque idem vir Domini Jurannus episcopus, et Marcellus sacerdos feliciter ad Dominum ex hoc mundo in pace migraverant.
 
 
-[0934B] {#pl.4.0934b}
+[934B] {#pl.4.934b}
 III. Annis evolventibus non plurimis, cuidam viro religioso sacerdoti ac monacho, Felici nomine, qui orationis gratia ab occidentali parte in illis diebus Hierosolymam adierat, angelica visione dictum est: « Felix, surge concitus, et pergens ad civitatem Alexandriae, invenies ibi ecclesiam in honorem sancti Joannis Baptistae consecratam, ubi caput ejus cum tribus parvulis Innocentibus reconditum est. Quod accipiens transfer in partibus Galliarum in regione Aquitaniae in locum quem tibi ostendero. » De qua visione certus et expergefactus reverendus senex, gaudio amplissimo repletus, pergens illico ubi jussus fuerat, sicut ei dictum fuerat, cuncta reperiens, rectori sui itineris grates innumeras rependit, properansque ad locum, thesaurum sibi a Deo destinatum in unius sportellae conclusit sinu: statimque retro iter arripiens, junctis sibi sociis septem fratribus suis, qui cum eo abierant, vallansque clam omnem regionem illam, perveniens ad littora maris, invenit navem cum remigiis ac gubernaculis a Deo paratam; quam ingressus est cum thesauro et magni pretii margaritis. Igitur fratres et socii ejus descendentes cum eo in navi, gratias agentes, in hymnis et laudibus Deum benedicentes, alta petunt aequora.
 
 
-[0935A] {#pl.4.0935a}
+[935A] {#pl.4.935a}
 IV. Cumque in mare iter agere coepisset, Felix, elevatis oculis, ad coelum palmas tetendit, dicens: « Domine Jesu Christe, qui fecisti coelum et terram, mare et omnia qui in eis sunt, et profundum abyssi intueris, qui super undas maris siccis pedibus ambulasti, et Petrum mergentem manu erexisti, et Paulum ter de naufragio liberasti; libera nos de magnis fluctibus hujus pelagi, ut viventes benedicamus nomen tuum in saecula saeculorum. Mittere etiam, Domine, dignare sanctum Angelum tuum de coelis, ut sit dux itineris nostri, sicut fuit quondam patribus nostris, quando eduxisti eos de terra Aegypti in fortitudine magna, et in manu tua valida; et perduc nos recto itinere ad locum optatum, ad sanctas et pretiosas margaritas collocandas. »
 
 
-[0935B] {#pl.4.0935b}
+[935B] {#pl.4.935b}
 3 V. Haec et his similia orante beato Felice, ecce nubes lucida descendit supra navem, et de medio nubis egressa est columba ad instar nivis candida, et super puppim navis immobilis perstitit, tam in die quam in nocte, usque dum in partibus Aquitaniae ad littus maris Oceani pertingerent. Cumque non longe a terra se esse cognovissent, diverterunt ad portum qui appellatur Angolismensis, qui est situs in pago Alniensi. Ibique euntes de navi ad terram, paulisper requieverunt. Moventes autem ex eodem loco, duobus milliaribus peractis, in venerunt eminus corpora mortuorum, regem videlicet Wandalorum cum omni exercitu suo jacentem super faciem terrae, ut opinor, quasi viginti millia virorum: quoniam egressus fuerat idem populus crassa cervice de vagatione sua per mare cum classe magna, et ventus vehemens irruit in eos, et transvexit in partes Occidentis in supradictum portum Angolismensem. Nuntiatumque est Pipino regi Aquitarum, quod gens Wandala regnum ejus invaderet: misitque in omnes terminos Aquitanorum ac Xanctonicae, nec non Angolismae, sive omnes terminos eorum, ut contra eos pergerent ac dimicarent: quia idem rex Pipinus tunc morabatur in territorio Alniensi super fluvium Vultronae, in palatio quod vocatur Engeriacum, inter medios fines Pictavorum ac Xanctonicae. Denique, cum idem rex Pipinus cum omni multitudine armatorum occurreret hostibus suis, fecit Dominus salutem magnam omni exercitui suo, ita ut nullus evaderet ex hac multitudine, qui non caede vastaretur. Supradictus autem rex videns sibi a Domino auxilium de coelo fuisse praestitum, et ultionem de inimicis, ita ut non minuerentur de exercitu suo, nisi viginti viri quos prae caeteris valde diligebat. Quos accipiens, singulis deposuit feretris. Laetus pro victoria, moestus pro amissorum funeribus exercitum revocat, pergere cupiens ad propria.
 
 
-[0936A] {#pl.4.0936a}
+[936A] {#pl.4.936a}
 VI. Cumque ab hac caede quasi quatuor milliaribus disjuncti essent, figere tentoria imperat; pressusque somno, stratum suum parari in papilionibus jubet. Tunc, pro lassitudine somno ingruente, vox divina oblata est, dicens ad eum: « Cur te piger somnus ita pressit? Noveris magni viri Joannis Baptistae caput ex transmarinis partibus ab Oriente cum tribus parvulis Innocentibus ad hunc pagum deferri, et propter ejus meritum in hoc praelio divinitus victoriam tibi a Deo esse collatam. » Respondit ei rex Pipinus in visione, dicens: « Si tanta beneficia propter ejus meritum in me vigent, indica mihi quid agam, aut quemadmodum investigare vel invenire potero eum. » Respondit et vox divina, dicens: « Ecce post tergum tuum sequuntur te septem fratres in habitu peregrinorum, et unus qui caeteris praeesse videtur, Felix vocatur. Vade in occursum eorum cum paucis, et in humilitate cordis benigne suscipe: adornatasque pretiosissimas margaritas pacifice tecum ducere coneris, et videbis magnalia Dei. » Vir autem Domini Felix, visa tanta multitudine caesorum corporum, pavore perterritus, tamen de adjutorio Dei confisus, confortat socios, et ut paulisper iter agerent, admonet. Divertentesque ex adverso, parvulum sibi statuerunt habitaculum, ut eadem nocte usque mane in eodem permanere potuissent.
 
 
-[0936B] {#pl.4.0936b}
+[936B] {#pl.4.936b}
 VII. Praedictus autem rex Pipinus a somno evigilans, intra semetipsum cogitare tacitus coepit ex visione quam viderat, quid agere deberet; recogitans quia in antiquis est sapientia, et multorum peritorum prudentia. Mittensque concitus accersiri jubet virum prudentem ac bonis operibus pollentem, nomine Felicem, ut de tanta manifesta visione Dominum pulsaret, ut ei salubre consilium suggerere dignaretur. Igitur consilio inventum est ut exutis vestibus et calceamentis suis in cinere et cilicio nudis plantis incedentes, sicuti oraculo divino admonitus fuerat, obviam famulis Dei procederent. Cumque se mutuo conspexissent, jacentes, tam ipse quam omnes qui aderant, proni in terram tamdiu adoraverunt, quoadusque famuli Dei ad locum ubi jacebant, pertingerent. Cumque Dominum benedixissent, et se invicem salutassent, osculum pacis sibimet dederunt. Levantesque se a terra, lacrymabiliter interrogabant se invicem, qua causa haec quae viderant et audierant, accidissent. Vir autem Domini Felix cuncta intelligens a Deo esse manifestata, retexit historias quemadmodum Hierosolymam adierat orationis gratia, et thesaurum absconditum divina misericordia ei revelaverat. Et facta oratione cum omnes respondissent: Amen, elevatis Felix pretiosissimis margaritis, capite scilicet Joannis Baptistae et reliquiis sociorum ejus beatorum martyrum Innocentium; cum hymnis et laudibus psallentium dirigit chorum.
 
 
-[0937A] {#pl.4.0937a}
+[937A] {#pl.4.937a}
 VII. Quo audito, cunctus exercitus qui in castris erat, quasi unus vir ei obviam processit numero triginta millia virorum. Exsequias vero mortuorum qui in praelio corruerant, secum deferentes, petebant auxilium de coelo a Domino per praecursorem suum Joannem, ut cujus reliquiae deportarentur divina gratia manifestare dignaretur; promittentes se tantam fidem habere, ut quidquid peteretur, sanctus Joannes Domino annuente tribuere posset: apprehendentesque sportellam, in qua beati Joannis Baptistae caput continebatur, singulis feretris imposuerunt, mortuos tangentes. Miro atque inaestimabili modo, mox ut tetigit ossa jacentium, vita per mortuum mortuis reddita est. Surrexerunt autem eadem hora ab officio funeris, viginti viri tam celeriter ac si a somno essent excitati; et qui a flentibus amicis portabantur ad tumulandum, iisdem gaudentibus ad vitam redeunt. Videns autem rex Pipinus et cunctus exercitus magnalia quae circa eos Dominus gesserat per praecursorem suum Joannem Baptistam; plaudentes manibus benedicebant Dominum, qui fecit mirabilia in coelo et in terra. Vir autem Domini Felix et socii ejus gaudio repleti, una cum rege Pipino et exercitu ejus, levantes caput beati ac praecellentissimi praecursoris Christi Joannis Baptistae et beatorum Innocentium, cum gaudio et laetitia iter agere coeperunt. Cumque nulla mora fieret in eundo, pervenerunt ad quamdam villam, quae appellatur Vultronia. Cumque ibidem paulisper quievissent, obvius eis quidam caecus factus est, qui statim sanus effectus est per beatissimi Praecursoris merita. Cumque de eodem loco eis moveri placuisset, arripiunt iter per viam quae ducit ad paludem cognomine Mathevallis. Cumque eis aliquantulum ibi requiescere placuisset, ecce quidam debilis pedibus qui se erigere omnino nequibat, rependo se trahens obviam eis processit. Qui invocans meritum beati Joannis, ita redditus est sanitati, ut firmus et stabilis sine dolore incederet cum turbis.
 
 
-[0937C] {#pl.4.0937c}
+[937C] {#pl.4.937c}
 VIII. Jamque propinquantes ad locum quo tendebant, super fluvium Vultroniae ad palatium nomine Engeriacum pervenerunt. Audiens autem omnis populus, a maximo usque ad minimum, a viro usque ad mulierem, omnes simul in unum conglobati obviam eis processerunt. Cumque ibidem ante palatium regis Pipini pervenissent, in basilica beatissimae et gloriosissimae semper Virginis Mariae, cum magno fervore et studio, illico ad custodiendum deposuerunt. Laetatusque est universus populus laetitia magna, et celebraverunt solemnitatem hujus diei quarto kalendas septembris, et reversi sunt unusquisque ad habitacula sua. Igitur beatus Felix et socii ejus cum venerando rege inter caetera Dominum deprecabantur, ut eis salubre consilium suggereret, quonam in loco sancta membra locarent. Aedificantesque basilicam, et in ea concavum ciborium cum sex columnis marmoreis mirifici operis bene compositis, non longe a Vultroniae littore, sed, ut arbitror, centum stadiis. In quo cum aromatibus et plurimis bonis odoribus condientes caput beati Joannis Baptistae almi praecursoris Christi, et beatorum trium Innocentium corpora simul in hoc ciborio concluserunt, bitumineque sigillato munierunt. Domino autem auxiliante, hoc aedificium completum est feliciter. Fecit etiam idem rex fontem ductorium, qui a duobus fere milliaribus per profundissimos terrae meatus ad palatium ejus ductus decurreret, et in ipsam basilicam per ferrum et aes introduceretur, ac subtus ciborium per concavam marmoream columnam ebulliret: ibique sacri baptismatis ablutio fieret: sicque iterum ad primos aditus reflecteretur. Convocans igitur rex Pipinus et beatus Felix pontifices et sacerdotes, omnesque patriae nobiles, benedicentes ecclesiam, atque in honore ejusdem Joannis Baptistae dedicando mirifice consecrantes, praediis ac possessionibus suis a progenitoribus sibi dimissis eam nobiliter dotaverunt. Ordinatisque omnibus necessariis, monachos ibidem Deo in perpetuum servituros statuerunt, postmodum multa Domino mirabilia operante per famulum suum Joannem Baptistam. Tandem vero metam narrationi ponentes, eremus immensitatem bonitatis Christi, ut sua potenti dextra suffultos nos ad aeternae quietis stationem perducat, qui vivit et regnat cum Patre et Spiritu sancto per omnia saecula.
 
 
-[0931D] {#pl.4.0931d}
+[931D] {#pl.4.931d}
 I.-- Narrat Josephus. Stupendissimam hanc narrationem subnectimus, ne quid Cypriano olim appensum desideraretur. Laterem videtur lavare Pamelius, qui notis suis mendaciorum sentinam purgare satagit. OXON.-- Narrat Josephus. Lib. nempe XVIII Antiq., c. 10, seu juxta novam versionem 7. Quod ipsum ex illo repetit Eusebius lib. I Hist. Eccl., cap. 11, seu juxta graecum exemplar 11; et postea Beda in cap. XIV Marci, ubi cum iisdem verbis utatur, atque ideo illinc haec transcripta ad verbum videantur, non sum veritus reponere, in castellum Mache ronta abductum. [PAM.]
 Narrat historia ecclesiastica, etc. Sic lego, quia nullam hujus rei facit mentionem Josephus, sed Hist. Eccl. lib. XI, cap. 28, auctore Ruffino, in sua ad Eusebium Appendice. [PAMEL.]
 
 
-[0932D] {#pl.4.0932d}
+[932D] {#pl.4.932d}
 Post longum vero tempus. Tempore nempe apostatae Juliani, inquit Beda cum Ruffino: qui etiam rectius narrant adfuisse tunc quum dispergerentur ossa Joannis Bapt. monachos, non postea advenisse. Ex quibus etiam omnino legendum censeo Philippum pro Josephum, praesertim consentientibus Petro Trecensi in Historia Scholastica, ut omittam ms. quemdam de hac re tractatum, et Adone in Martyrol. ad 4. kal. Septem., qui cum Ruffino missa dicunt haec ossa Athanasio per Julianum diaconum. [PAMEL.]
 
 
-[0933C] {#pl.4.0933c}
+[933C] {#pl.4.933c}
 II.-- Chronicam Marcellini principis. Antea mendose legebatur Marcelli. Citat enim etiam Beda loco citato chronicam Marcellini comitis. Is enim ad Chronicum Eusebii et Hieron. Appendicem scripsit, et produxit ad tempora usque Justiniani, quae excusa est cum fastis consularibus Onuphrii Panvinii. [PAMEL.]-- Chronica cod. mss. olim. [BALUZ.]
 
 
-[0933D] {#pl.4.0933d}
+[933D] {#pl.4.933d}
 Mittentes in specum quemdam. Quod auctor a latronibus, Marcellinus comes et Simeon Metaphrastes a figulo quodam raptum dicunt sacrosanctum Baptistae caput. Atque hinc factum puto ut maluerit Beda cum loco citato, tum in Hom. de Collocatione seu Natali D. Joannis Baptistae, non aliud scribere quam incuriae culpa deperditum. Quod de verbo ad verbum etiam transcriptum est in Bedae et Adonis martyrologiis ad 6 kal. martii, quem Peritium vocat Metaphrastes. Quibus locis, uti et apud Usuardum, legendum esse Emessam, seu potius Emesium Phoeniciae civitatem, non Edessam, patet ex Marcellino, Metaphraste et Petro Trecensi, tum ex dicta narratione, et martyrol. D. Donatiani ms. et ipsius Adonis Chronicis.[PAMEL.]
 Juranno episcopo. Beda legit Julioramo. Petrus Trecensis Juliaramo. Illud accedit magis ad lectionem Metaphrastis, qui cum ms. cod. legit Uranio, praesertim quum Marcellinus comes legat Juliuranio. Qui tamen non Alexandrinus, sed Emissenus episcopus fuisse ab illis omnibus perhibetur; atque adeo videtur auctor memoria lapsus, dum Alexandriae episcopum facit et successorem Theophili, neque enim inter Alexandrinos episcopos Uranius recensetur, aut Julioranus. [PAMEL.]
 
 
-[0934D] {#pl.4.0934d}
+[934D] {#pl.4.934d}
 Ad civitatem Alexandriae. Etiam hic sui oblitus videtur auctor, fortassis ex eo quod apud Alexandriam, uti prius dixit, ossa D. Joannis Baptistae essent recondita, et in ejus honorem aedificata ecclesia. Nam etiam pro aliis facit quod habet Sigebertus in Chronico ad annum Dom. 761, caput Joannis Bapt. ex Edessa (nam sic legendum censeo, pro eo quod est in ) civitate transfertur. Nam de translatione in Gallias, id intelligi patet ex Vincentio Bellovacensi, Petro Trecensi et Antonio, item ex Chronico quodam ms. Guilielmitarum incerti auctoris. [PAMEL.]
 
 
-[0935D] {#pl.4.0935d}
+[935D] {#pl.4.935d}
 V.-- Regem videlicet Wandalorum. Intelligendum est istud aut de strage Chilxingi Arvernensi et Amingi Pictaviensis comitum, quale quid indicat Sigebertus qui in auxilium venerant duci Aquitaniae contra Pipinum: aut de ipsa caede Vuaylarii ducis ceu regis, interfecti apud Petragoricos, juxta Adonem et Aimoinum, ut Wandalos illos nuncupet, quod a Vasconibus, atque adeo et Wandalis orti essent. Aut certe reliquiae quaepiam Wandalorum rursum Gallias tunc infestantium, quemadmodum eos fecisse scribit Robertus Gaguinus paulo antequam regnaret Carolus Martellus, Pipini pater. [PAMEL.]

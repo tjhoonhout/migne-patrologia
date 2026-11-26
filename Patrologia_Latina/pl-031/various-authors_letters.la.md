@@ -1,17 +1,17 @@
 ---
-id: pl.031.2537
-sigla: pl.31.letters
+id: pl.031.2537.la
+work: pl.031.2537
 title: "Letters"
-work: "Letters"
 creator: "Various authors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 31"
+authority-type: father
+edition: "PL 31"
 columns: "31"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2537.xml)"
 status: current
-anchors: "sigla.reference — {#pl.31.colN}"
+anchors: "migne-column — {#pl.31.colN}"
 ---
 
 # Letters
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.31.colN}"
 **Author**: Various authors  
 **Series**: PL 31  
 **Columns**: 31  
-
 [31] {#pl.31.31}
 Epistolae
 EPISTOLAE.

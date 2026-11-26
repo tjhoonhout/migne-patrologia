@@ -1,17 +1,17 @@
 ---
-id: pl.202.6694
-sigla: pl.202.historical-notice-on-pope-gregory-viii
+id: pl.202.6694.la
+work: pl.202.6694
 title: "Historical notice on Pope Gregory VIII"
-work: "Historical notice on Pope Gregory VIII"
 creator: "Giovanni Domenico Mansi"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 202"
+authority-type: father
+edition: "PL 202"
 columns: "202"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6694.xml)"
 status: current
-anchors: "sigla.reference — {#pl.202.colN}"
+anchors: "migne-column — {#pl.202.colN}"
 ---
 
 # Historical notice on Pope Gregory VIII
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.202.colN}"
 **Author**: Giovanni Domenico Mansi  
 **Series**: PL 202  
 **Columns**: 202  
-
 [202] {#pl.202.202}
 Notitia historica
 NOTITIA HISTORICA(MANSI, Concil., XXII, 526)

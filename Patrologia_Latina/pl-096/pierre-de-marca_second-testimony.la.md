@@ -1,17 +1,17 @@
 ---
-id: pl.096.8950
-sigla: pl.96.second-testimony
+id: pl.096.8950.la
+work: pl.096.8950
 title: "Second testimony"
-work: "Second testimony"
 creator: "Pierre de Marca"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 96"
+authority-type: father
+edition: "PL 96"
 columns: "96–1252B"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/8950.xml)"
 status: current
-anchors: "sigla.reference — {#pl.96.colN}"
+anchors: "migne-column — {#pl.96.colN}"
 ---
 
 # Second testimony
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.96.colN}"
 **Author**: Pierre de Marca  
 **Series**: PL 96  
 **Columns**: 96–1252B  
-
 [96] {#pl.96.96}
 Testimonium alterum
 DE EODEM CHRONICO TESTIMONIUM ALTERUM.(D. Marca, Historia Benearnensis, Paris., 1640.)

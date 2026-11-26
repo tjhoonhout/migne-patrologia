@@ -1,17 +1,17 @@
 ---
-id: pl.023.5696
-sigla: pl.23.on-the-ten-names-of-god
+id: pl.023.5696.la
+work: pl.023.5696
 title: "On the Ten Names of God"
-work: "On the Ten Names of God"
 creator: "Jerome; Uncertain authors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 23"
+authority-type: father
+edition: "PL 23"
 columns: "23"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5696.xml)"
 status: current
-anchors: "sigla.reference — {#pl.23.colN}"
+anchors: "migne-column — {#pl.23.colN}"
 ---
 
 # On the Ten Names of God
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.23.colN}"
 **Author**: Jerome; Uncertain authors  
 **Series**: PL 23  
 **Columns**: 23  
-
 [23] {#pl.23.23}
 De X nominibus Dei
 DE DECEM DEI NOMINIBUS.
@@ -65,7 +64,7 @@ Propter Hebraicam de Domino notationem haec dicenda sunt. Decem nominibus apud H
 Codex Colbertinus.
 
 
-[1271] {#pl.23.1271}
+[1271] {#pl.23.1271.2}
 Διὰ τὴν Ἑβραϊκὴν ἐπὶ τοῦ κυρίου 2 παρασημείωσιν ταῦτα λεκτέον. Δέκα ὀνόμασι παρ Ἑβραῖοις ὀνομάζεται ὁ θεός· &rbEgvgr;ν μὲν Ἀδωναΐ λέγεται ὃτι κύριος. &rbEgvgr;τερον δὲ ἴα, ὅ καὶ αὐτὸ ἐν τῶ ἑλληνικῶ εἰς τὸ κύριος μετελήφθη. &rbEgvgr;τερον δέ τι παρὰ ταῦτά ἐστι τὸ τετράγραμμον ἀνεκφώνητον ὂν, ὃ παρ Ἑβραῖοις ἀδωναΐ λέγεται, παρὰ δὲ ἡμῖν κύριος. Τοῦτο δέ φασιν ἐπὶ τῶ πετάλω, τῶ χρυσῶ, τῶ ἐπὶ τῶ μετώπω τοῦ ἀρχιερέως γεγράφθαι, κατὰ τὸ ἐν τῶ νόμω εἰρημένον, Ἐκτύπωμα σφραγίδος, ἁγίασμα κυρίω . . . . . τε αρ ἴαω. ἐλωῒ. ἀδωναῒ. σαβαὼθ. σαδαῒ. ἰέαι. ἐκχέαι.
 
 ### Hieronymus.
@@ -76,5 +75,5 @@ Hieronymus.
 Primum nomen Dei est El, quod Septuaginta Deum, Aquila etymologiam ejus exprimens ἰσχυρὸν, id est, fortem interpretatur. Deinde Eloim et Eloe, quod et ipsum Deus dicitur. Quartum Sabaoth, quod Septuaginta, Virtutum, Aquila, Exercituum, transtulerunt. Quintum Elion quod nos Excelsum dicimus. Sextum Eserieie, quod in Exodo legitur: Qui est misit me (Exod. III, 14) . Septimum Adonai, quem nos Dominum generaliter appellamus. Octavum la, quod in Deo tantum ponitur, et in Alleluia extrema quoque syllaba sonat. Nonum Tetragrammum, quod ἀνεκφώνητον, id est, ineffabile putaverunt, quod his litteris scribitur IOD, E, VAU, E. Quod quidam non intelligentes propter elementorum similitudinem, cum in Graecis libris repererint, III III legere consueverunt. Decimum, Saddai, et in Ezechiele non interpretatum ponitur, etc.
 
 
-[23] {#pl.23.23}
+[23] {#pl.23.23.2}
 In Migne, the sections of text headed Interpretatio Latina, Codex Colbertinus and Hieronymus are printed in parallel. Legerat Martian. περασμίως, quam corruptam vocem postea ipse emendavit: nos subinde Latinam interpretationem et Hieronymianam castigamus.

@@ -1,25 +1,24 @@
 ---
-id: pl.012.920
-sigla: pl.12.readings-concordant-with-syriac-and-other-versions
+id: pl.012.920.la
+work: pl.012.920
 title: "Readings Concordant with Syriac and Other Versions"
-work: "Readings Concordant with Syriac and Other Versions"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 12"
-columns: "12–0918C"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 12"
+columns: "12–918C"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/920.xml)"
 status: current
-anchors: "sigla.reference — {#pl.12.colN}"
+anchors: "migne-column — {#pl.12.colN}"
 ---
 
 # Readings Concordant with Syriac and Other Versions
 
 **Author**: Uncertain author  
 **Series**: PL 12  
-**Columns**: 12–0918C  
-
+**Columns**: 12–918C  
 [12] {#pl.12.12}
 Concordantes lectiones cum versionibus Syriaca etc.
 CONCORDANTES LECTIONES EVANGELIARII CODICIS VERONENSIS CUM VERSIONIBUS SYRIACA, ARABICA, PERSICA ET AETHIOPICA IN LOCIS ABEUNTIBUS AB EDITIONE VULGATA.
@@ -28,7 +27,7 @@ CONCORDANTES LECTIONES EVANGELIARII CODICIS VERONENSIS CUM VERSIONIBUS SYRIACA, 
 S. MATTHAEUS.
 
 
-[0901A] {#pl.12.0901a}
+[901A] {#pl.12.901a}
 CAP. I.
 13. Codex Veron.; Eliachim, et ita Versio Arabica: Persica vero, Eliakim.
 20. Veron., ex ea nascetur. Arab., is quem pariet. Aethiop., ex ea genitus erit.
@@ -44,7 +43,7 @@ CAP. II.
 CAP. III.
 
 
-[0901B] {#pl.12.0901b}
+[901B] {#pl.12.901b}
 11. Veron., post me venit; et ita Arab.; Pers. vero, pone me venit.
 14. Veron., venisti; et ita Syr.
 CAP. IV.
@@ -61,7 +60,7 @@ CAP. VI.
 5. Veron., amant stare: et ita Syr. et Arab.
 
 
-[0901C] {#pl.12.0901c}
+[901C] {#pl.12.901c}
 6. Veron. addit, in pala (pro in palam ) Syr., in propatulo. Pers., palam. Arab. et Aethiop., manifeste.
 11. Veron. quotidianum. Pers., qui diei necessarius est. Aethiop. cujusque diei nostri.
 12. Veron., remittimus; et ita Syr., Pers. et Aethiop.
@@ -77,14 +76,14 @@ CAP. VIII.
 12. Veron., ibunt in tenebras. Pers., in tenebras exibunt.
 
 
-[0901D] {#pl.12.0901d}
+[901D] {#pl.12.901d}
 CAP. IX.
 1. Veron., ad civitatem, omisso suam. Aethiop., ad urbem.
 3. Veron., remissa sunt tibi; et ita Pers. et Arabica hic et versu 5.
 15. Veron., jejunare; et ita Syr. et Pers.
 
 
-[0902A] {#pl.12.0902a}
+[902A] {#pl.12.902a}
 17. Veron., rumpentur . . . effundetur . . . peribunt. Et ita Aethiop.--Ibid. Veron., servabuntur. Aethiop. conservabuntur.
 CAP. X.
 19. Deest quomodo in Veron., Pers. et Arab.
@@ -99,7 +98,7 @@ CAP. XII.
 8. Veron., Dominus est enim Sabbati filius hominis, omisso etiam; et ita Syr., Pers., Arab. et Aethiop.
 
 
-[0902B] {#pl.12.0902b}
+[902B] {#pl.12.902b}
 11. Deest in Veron. et Pers., homo.
 29. Veron. addit, ipsum. Syr., Pers. et Aethiop., illum.
 31. Veron., qui autem in Spiritum sanctum blasphemaverit, non remittetur illi peccatum. Pers., sed blasphemia, quae in Spiritu sancto est, hominibus nequaquam condonabitur. Arab., blasphemia autem in Spiritum sanctum non condonabitur. Aethiop., et qui Spiritum sanctum blasphemavit, non remittetur ei.
@@ -111,7 +110,7 @@ CAP. XIII.
 3. Veron., seminator; et ita Syr.-- Ibid. Veron. addit, semen suum. Pers., semen.
 
 
-[0902C] {#pl.12.0902c}
+[902C] {#pl.12.902c}
 13. Veron., ut videntes non videant, etc. Syr., quippe qui videant et non videant.
 33. Veron., tribus mensuris; et ita Pers. et Arab.
 35. Veron., ante constitutionem mundi. Syr., ante jacta mundi fundamenta. Pers., prius quam initium coepit mundus.
@@ -127,13 +126,13 @@ CAP. XVI.
 12. Deest in Veron. et Aethiop., et Sadducaeorum.
 
 
-[0902D] {#pl.12.0902d}
+[902D] {#pl.12.902d}
 20. Deest in Veron., Syr., Pers. et Arab., Jesus.
 21. Veron., post tertium diem. Arab., post tres dies.
 26. Veron., commutationem animae suae. Syr., permutationem animae suae.
 
 
-[0903A] {#pl.12.0903a}
+[903A] {#pl.12.903a}
 27. Veron., in majestate. Pers., cum magnificentia. --Ibid. Veron., Syr. et Pers. addunt, sanctis.
 CAP. XVII.
 14. Veron., rogans eum, et dicens. Arab., adorans eum, dicens. Aethiop., et obsecrabat eum, et dicit ei.
@@ -146,7 +145,7 @@ CAP. XVIII.
 19. Veron., amen dico vobis; et ita Arab.--Ibid. Veron., si convenerint. Aethiop., si convenerunt.
 
 
-[0903B] {#pl.12.0903b}
+[903B] {#pl.12.903b}
 31. Deest in Veron. et Pers., valde.
 CAP. XIX.
 5. Veron., relinquet; et ita Syr. Concinit huic lectioni etiam Pers.
@@ -166,7 +165,7 @@ CAP. XXII.
 7. Veron., misit exercitum suum; et ita Arab.: Persica vero, misso exercitu.
 
 
-[0903C] {#pl.12.0903c}
+[903C] {#pl.12.903c}
 30. Deest Dei in Veron. et Pers.
 35. Veron., convenerunt ad eum. Arab., convenerunt ad eum simul. Aethiop., congregati fuerunt ad eum.
 44. Veron., dicit; et ita Aethiop.--Ibid. Veron., sub pedibus tuis; et ita Arab.; Syr., subter pedes tuos.
@@ -178,7 +177,7 @@ CAP. XXIII.
 37. Veron., et noluistis; et ita Pers., et Aethiop.: Syr. vero, nec voluistis. Arab., nec acquievistis.
 
 
-[0903D] {#pl.12.0903d}
+[903D] {#pl.12.903d}
 38. Veron., relinquitur; et ita Syr.
 CAP. XXIV.
 7. In Veron. et Arab. deest, pestilentiae.
@@ -192,7 +191,7 @@ CAP. XXV.
 20. Veron., alia quinque super. Aethiop., alia duodecim (lege decem, ut ex contextu conjicio) cum lucro suo.
 
 
-[0904A] {#pl.12.0904a}
+[904A] {#pl.12.904a}
 30. Veron., projicite foras. Pers., extra ferte.
 34. Veron., qui . . . sunt; et ita Aethiop. et Pers.
 41. Veron., sinistris ejus; et ita Arab.
@@ -209,7 +208,7 @@ CAP. XXVI.
 58. Veron., finem rei. Pers., finem negotii. Aethiop., finem sermonis.
 
 
-[0904B] {#pl.12.0904b}
+[904B] {#pl.12.904b}
 61. Veron., audivimus hunc dixisse: Possum destruere hoc templum Dei. Pers., audivimus quidem hunc, quem cepistis, dicere: Hanc domum Dei demoliar.
 64. Veron., ad dexteram virtus, et venientem. Syr., a dextera potentiae, et venientem. Pers., ad manum dexteram terribilis sedentem. Arab., sedentem a dextris virtutis, et venientem. Aethiop., sedentem in dextera virtutis, et venientem.
 74. Veron., devotare se. Arab., imprecari sibi.
@@ -221,7 +220,7 @@ CAP. XXVII.
 37. Deest in Veron. et Arab., Jesus.
 
 
-[0904C] {#pl.12.0904c}
+[904C] {#pl.12.904c}
 40. Veron., libera te . . . et descende. Syr., libera animam tuam . . . et descende. Pers., te ipsum libera, et descende.
 41. Veron., et Pharisaeis; et ita Syr., Arab. et Pers.
 49. Veron. et Arab., dixerunt.
@@ -237,7 +236,7 @@ CAP. XXVIII.
 S. JOANNES.
 
 
-[0904D] {#pl.12.0904d}
+[904D] {#pl.12.904d}
 CAP. I.
 4. Veron., et vita est lux hominum; et ita Syr.: Pers. vero, et vitae lux hominum sunt.
 11. Veron., in sua propria. Syr., ad suos. Pers., ad proprios suos. Arab., ad peculium suum. Aethiop., in suos.
@@ -250,7 +249,7 @@ CAP. I.
 42. Veron., filius Joannis; et ita Aethiop.
 
 
-[0905A] {#pl.12.0905a}
+[905A] {#pl.12.905a}
 44. Veron., a Betsaida, ex civitate; et ita Arab.; Syr. vero, Pers. et Aethiop., ex Bethsaida, ex civitate.
 51. Veron., Syr., Arab. et Aethiop., ad filium hominis.
 CAP. II.
@@ -262,7 +261,7 @@ CAP. II.
 15. Veron. et Syr., numos. Aethiop., numismata.
 
 
-[0905B] {#pl.12.0905b}
+[905B] {#pl.12.905b}
 22. Veron., verbo quod dixerat. Et ita Arab. Syr. quoque, Pers. et Aethiop. concordant in verbo, dixerat.
 CAP. III.
 5. Deest in Veron., Syr., Pers. et Arab., sancto.
@@ -277,7 +276,7 @@ CAP. IV.
 6. Deest, sic, in Veron., Syr., Pers., Arab. et Aethiop.
 
 
-[0905C] {#pl.12.0905c}
+[905C] {#pl.12.905c}
 10. Veron., tu magis petisses. Aethiop., tu iterum petiisses. Arab., tu quidem peteres.
 33. Veron. et Syr., dicunt.
 35. Deest in Veron. et Aethiop., jam.
@@ -291,7 +290,7 @@ CAP. V.
 24. Veron., Pers. et Aethiop., non veniet. Syr., non subibit. Arab., non aderit.
 
 
-[0905D] {#pl.12.0905d}
+[905D] {#pl.12.905d}
 29. Veron., et resurgent . . . in resurrectionem. Pers., et surgent . . . ad resurrectionem.
 37. Veron., testimonium perhibet. Syr., et Arab., testatur. Aethiop., testis est.
 41. Veron., honorem. Pers., laudem. Syr. et Arab., gloriam.
@@ -305,7 +304,7 @@ CAP. VI.
 39. Deest, patris, in Veron., Syr., Pers. et Arab.
 
 
-[0906A] {#pl.12.0906a}
+[906A] {#pl.12.906a}
 40. Verba, qui misit me, desunt in Veron., Syr., Pers., Arab. et Aethiop.
 44. Veron., nisi . . . adtraxerit. Pers., nisi . . . attrahat.
 45. Veron., et didicerit. Arab., et doctus fuerit.
@@ -318,7 +317,7 @@ CAP. VII.
 14. Veron., cum autem jam dies festus medius esset. Syr., cum autem dimidiati essent dies festi. Et ita Arab.
 
 
-[0906B] {#pl.12.0906b}
+[906B] {#pl.12.906b}
 18. Veron., Syr., Arab. et Aethiop., iniquitas.
 31. Veron. et Aethiop., fecit.
 32. Veron. et Arab. addunt, Sacerdotes.
@@ -331,7 +330,7 @@ CAP. VIII.
 25. Veron., in primis quia loquor vobis. Syr., et si coeperim loqui vobiscum. Arab., equidem licet jam coeperim alloqui vos. Aethiop., primus et locutus sum vobis.
 
 
-[0906C] {#pl.12.0906c}
+[906C] {#pl.12.906c}
 31. Veron., crediderant. Pers., fidem habuerant.
 39. Veron., si filii Abrahae essetis . . . faceretis; et ita Syr., Pers., Arab. et Aethiop.
 50. Veron. et Arab., qui quaerit et judicat. Pers., qui vult, et judicat.
@@ -347,7 +346,7 @@ CAP. IX.
 31. Veron., Pers. et Aethiop., scio. --Ibid. quod non exaudit; et ita Arab.
 
 
-[0906D] {#pl.12.0906d}
+[906D] {#pl.12.906d}
 CAP. X.
 1. Veron., in cohortem a Graeco χόρτος: hinc verbum Italicum, corte.
 10. Veron. et Pers., et occidat.
@@ -365,7 +364,7 @@ CAP. XI.
 47. Veron. Principes Sacerdotum; et ita Syr., Pers. et Aethiop.: Arab. vero, Summi Sacerdotum.
 
 
-[0907A] {#pl.12.0907a}
+[907A] {#pl.12.907a}
 49. Veron., Pers., et Aethiop., Princeps Sacerdotum.
 56. Veron., ad alis alium (pro, alius ad alium ); et ita Syr.--Ibid. Veron., Principes Sacerdotum; et ita Syr., Pers. et Aethiop.
 CAP. XII.
@@ -377,7 +376,7 @@ CAP. XII.
 29. Veron. et Arab., tonitruum factum est. Pers. et Aethiop., tonitru est.
 
 
-[0907B] {#pl.12.0907b}
+[907B] {#pl.12.907b}
 35. Veron., adhuc modicum tempus lux in vobis est, Syr., modicum adhuc ad tempus lux vobiscum est. Pers. parvo tempore adhuc lux vobiscum est. Favent etiam Arab. et Aethiop.
 40. Veron., ut non videant . . . et intellegant; et ita Syr. et Arab.
 44. Veron., qui credit in me, credit et in eum, qui misit me. Arab., qui credit in me, non credit in me tantum, sed in eum, qui misit me.
@@ -387,7 +386,7 @@ CAP. XIII.
 2. Veron., cum diabolus jam se misisset in cor, conformiter Aethiop. quae habet, intravit Satan in cor.
 
 
-[0907C] {#pl.12.0907c}
+[907C] {#pl.12.907c}
 3. Veron., sciens autem Jesus. Syr., ipse autem Jesus cum sciret. Pers., Jesus autem sciebat. Arab., et cum vidisset Jesus.
 6. Veron., Syr., Pers., Arab. et Aethiop., dixit. --Ibid. deest in Veron. et Aethiop. Petrus.
 8. Veron. et Aethiop., non habes partem mecum. Syr., nullam habes partem mecum.
@@ -400,7 +399,7 @@ CAP. XIV.
 9. Veron., Pers., et Aethiop., qui vidit me, vidit: Syr. vero et Arab. habent, vidit, tantum secundo loco.
 
 
-[0907D] {#pl.12.0907d}
+[907D] {#pl.12.907d}
 10. Veron., non credis; et ita Syr., Pers., Arab. et Aethiop.
 17. Veron., Syr., Arab. et Aethiop., cognoscitis. --ibid. Veron., Aput vos manet, et vobiscum est. Syr., Apud vos manet, et in vobis est. Favent huic lectioni etiam Pers., Arab. et Aethiop.
 23. Veron., diligit eum; et ita Pers.
@@ -410,7 +409,7 @@ CAP. XV.
 24. Veron., in eos (pro in eis ), ut habet Aethiop.
 
 
-[0908A] {#pl.12.0908a}
+[908A] {#pl.12.908a}
 CAP. XVI.
 9. Veron., quia non credunt in me; et ita Syr.
 13. Veron., deducet vos in veritate omni; et ita Aethiop.: Syr. vero, deducet vos in omnem veritatem. Arab., diriget vos ad omnem veritatem.
@@ -425,7 +424,7 @@ CAP. XVII.
 20. Veron. et Arab., sed pro his. --Ibid. Veron., per sermonem eorum; et ita Syr. et Arab.
 
 
-[0908B] {#pl.12.0908b}
+[908B] {#pl.12.908b}
 23. Veron. et Aethiop., et dilexi eos, sicut et tu me dilexisti. Syr., meque eos dilexisse, etc. Pers. et ego eos dilexi, etc. Arab., et quod dilexerim eos, etc.
 CAP. XVIII.
 1. Veron., trans torrentem fluminis Cedri. Aethiop., trans flumen Cedron. Arab., trans alteram ripam torrentis Cedri.
@@ -440,7 +439,7 @@ CAP. XIX.
 4. Deest iterum in Veron. et Pers. --Ibid. Veron. habet, non invenio causam in eo. Pers., in hoc speciem culpae non inveni, omisso, ullam.
 
 
-[0908C] {#pl.12.0908c}
+[908C] {#pl.12.908c}
 5. Veron., Syr. et Arab. addunt, foras. --Ibid. Veron., Syr., Pers., Arab. et Aethiop., et dixit eis.
 12. Veron., si hunc dimittes (pro, dimiseris ), ut habet Syr. Aethiop. legit, si servaveris hunc. --Ibid. Deest enim in Veron. et Aethiop.
 21. Veron., principes. Syr., Arab. et Aethiop., principes sacerdotum. --Ibid. Deest ipse in Veron. et Pers.
@@ -451,7 +450,7 @@ CAP. XIX.
 31. Veron., Syr. et Aethiop., erat enim magnus dies illius Sabbati.
 
 
-[0908D] {#pl.12.0908d}
+[908D] {#pl.12.908d}
 34. Veron. et Arab., lancea latus ejus pupugit.
 37. Veron., in quem compunxerunt. Arab., quem pupugerunt.
 CAP. XX.
@@ -464,7 +463,7 @@ CAP. XX.
 31. Veron., et Pers., quia Jesus Christus est filius Dei. --Ibid. Veron., Syr., Pers., Arab. et Aethiop., post vitam, addunt aeternam.
 
 
-[0909A] {#pl.12.0909a}
+[909A] {#pl.12.909a}
 CAP. XXI.
 15. Veron. et Aethiop., oves meas.
 23. Veron. et Arab., quia discipulus ille non moreretur. Favent huic lectioni Syr., Pers. et Aethiop. --Ibid. Veron. et Aethiop., non dixit ei Jesus: non morietur. Syr., Jesus autem nequaquam dixerat: non morietur.
@@ -481,7 +480,7 @@ CAP. I.
 36. Veron., quae vocabatur sterilis. Pers. habet, pro eo quod sterilis vocata fuerit.
 
 
-[0909B] {#pl.12.0909b}
+[909B] {#pl.12.909b}
 39. Veron., Syr. et Pers., Judaeae.
 50. Veron., saecula saeculorum. Pers., in aeternum et saecula.
 51. Veron., disparsit superbos mente corde ipsorum, conformiter Aethiopicae. Notandum, quod τὸ ipsorum, habetur etiam in Syr., Pers. et Arab.
@@ -495,7 +494,7 @@ CAP. II.
 21. In Veron. et Arab., ut circumcideretur, omisso puer.
 
 
-[0909C] {#pl.12.0909c}
+[909C] {#pl.12.909c}
 22. Veron., Pers., Arab. et Aethiop., purificationis.
 33. Veron., Syr., Pers., et Arab., Joseph, et mater ejus. Aethiop., Joseph pater ejus, et mater ejus.
 34. Veron., Pers. et Arab., in casum, et resurrectionem. Aethiop., in casum, et in resurrectionem.
@@ -508,7 +507,7 @@ CAP. III.
 14. In Veron., Syr., Pers. et Arab. deest. et.
 
 
-[0909D] {#pl.12.0909d}
+[909D] {#pl.12.909d}
 21. Veron. Syr. et Arab., cum baptizatus esset omnis populus. Aethiop., postquam baptizati erant omnes populi.
 23. In Veronensi, generationes sunt 72. S. Irenaeus lib. III contra Haereses, cap. 22, num. 3, pag. 219, scribit: Propter hoc Lucas genealogiam, quae est a generatione Domini nostri, usque ad Adam, septuaginta duas generationes habere ostendit; finem conjungens initio, et significans, quoniam ipse est, qui omnes gentes exinde ab Adam in semetipso recapitulatus est. Porro gentium, et linguarum numerum Generationibus aequare videtur Irenaeus, atque in hoc consentientes habet plures e Patribus Graecis. In Versionibus Syr. et Pers. generationes sunt 77; in Arabica vero, 78; et in Aethiop., 80.
 CAPUT IV.
@@ -516,7 +515,7 @@ CAPUT IV.
 4. Veron. et Pers. addunt, et dixit. Syr., et dixit ei. Arab., dicens. Aethiop., et recitavit ei.
 
 
-[0910A] {#pl.12.0910a}
+[910A] {#pl.12.910a}
 In Veron. post versum 4 sequentes hoc ordine digeruntur, videlicet, 9, 10, 11, 12, 5, 6, 7, 8, 13. Syr. vero, Pers., Arab. et Aethiop. tenent ordinem Vulgatae editionis.
 8. Veron. addit, Vade post me, Satanas. Arab., evanesce a me, Satan.
 16. Veron., venit in Nazareth. Pers., venit in Nazreh.
@@ -530,7 +529,7 @@ CAPUT V.
 10. Veron. eris homines vivificans. Syr., piscaturus es homines ad vitam, Pers., venator eris hominum ad vitam.
 
 
-[0910B] {#pl.12.0910b}
+[910B] {#pl.12.910b}
 12. Deest et videns Jesum in Veron. et Pers.-- Ibid. Veron., rogabat eum. Syr., efflagitabat ab eo.
 14. Veron., Syr. et Pers., sacerdotibus. --Ibid. Veron., offers munus. Syr., offer oblationem. Pers., oblationem fac.
 19. Veron., et discoperuerunt tectum. Aethiop., destruxerunt tegulas.
@@ -541,7 +540,7 @@ CAPUT V.
 33. Ante edunt et bibunt, Veron., Arab. et Aethiop. addunt, discipuli.
 
 
-[0910C] {#pl.12.0910c}
+[910C] {#pl.12.910c}
 34. Veron., numquid possunt filii sponsi jejunare, quandiu cum illis est sponsus? Aethiop., non possunt filii sponsi jejunare, dum adest sponsus cum illis. Pers. filii thalami, quandiu sponsus cum eis fuerit, non possunt jejunare.
 36. Veron., Syr. et Pers., dixit. Aethiop., locutus est.
 CAP. VI.
@@ -550,7 +549,7 @@ CAP. VI.
 10. Veron., illis omnibus, conformiter Syr. et Aethiop.--Ibid. Veron., in ira dixit. Arab., cum ira dixit. Aethiop., cum indignatione dixit. --Ibid. Veron. addit, sicut alia. Arab. et Aethiop., sicut altera. Syr., sicut socia ipsius. Pers., instar manus alterius.
 
 
-[0910D] {#pl.12.0910d}
+[910D] {#pl.12.910d}
 14. 15 et 16. Ante singulorum Apostolorum nomina ponitur copulativa et in Veron., Syr., Arab., Pers. et Aethiop.
 30. Veron., qui auferet. Syr. et Pers., qui abstulerit. --Ibid. Veron., noli prohibere. Aethiop., ne prohibeas.
 32. In Veron. et Aethiop. deest est.
@@ -564,7 +563,7 @@ CAP. VII.
 16. Veron., visitavit Deus plebem suam in bono, Arab., visitavit Deus plebem suam in bonum.
 
 
-[0911A] {#pl.12.0911a}
+[911A] {#pl.12.911a}
 24. Veron., arundinem a vento moveri? Aethiop., arundinem ne, quae movetur a vento?
 31. Deest in Veron., Syr., Pers., Arab. et Aethiop., ait autem Dominus. --Ibid. Deest in Veron. et Pers., et cui similes sunt.
 33. In Veron. et Aethiop. desunt verba, panem et vinum.
@@ -579,7 +578,7 @@ CAP. VIII.
 32. Deest in monte in Veron. et Pers.
 
 
-[0911B] {#pl.12.0911b}
+[911B] {#pl.12.911b}
 36. Veron., quomodo salvus factus est, qui a daemoniis vexabatur, conformiter Syr., Pers., Arab. et Aethiop.
 42. Veron., Pers. et Arab. addunt, Jesus. Syr., ipse Jesus.
 49. Veron., a principe Synagogae. Aethiop., a domo procuratoris Synagogae.
@@ -592,7 +591,7 @@ CAP. IX.
 34. Veron. et Aethiop. addunt, autem. --Ibid. Veron., Et timuerunt. Et intrantibus illis in nubem, vox, etc., conformiter Pers. Juxta enim Italicam, vox de coelo facta est, cum Moyses et Helias in nubem ingressi sunt.
 
 
-[0911C] {#pl.12.0911c}
+[911C] {#pl.12.911c}
 37. Veron., Arab. et Aethiop., occurrit ille, nempe, Jesu.
 44. In Veron., Syr., Pers. et Arab. additur Jesus. In Aethiop., Dominus Jesus. --Ibid. Veron., in auribus vestris; et ita Syr. et Pers.
 49. Veron., quia non sequitur te nobiscum, conformiter Syr., Pers. et Aethiop.
@@ -605,7 +604,7 @@ CAP. X.
 6. Veron. et Aethiop., super vos.
 
 
-[0911D] {#pl.12.0911d}
+[911D] {#pl.12.911d}
 11. Veron., qui adhaesit nobis . . . in pedibus. Syr., qui adhaesit nobis in pedibus nostris. Pers. et Arab., qui adhaesit pedibus nostris.
 16. In Veron. additur, qui autem me audit, audit eum, qui me misit. Aethiop., et qui me audivit, audivit eum, qui misit me.
 17. Veron., Syr., Arab. et Aethiop., LXX.
@@ -616,7 +615,7 @@ CAP. XI.
 4. Veron., debitoribus nostris. Arab., iis, qui debent nobis. Favent etiam Syr. et Pers.--Ibid. Veron. et Pers. addunt, sed libera nos a malo. Syr. et Arab., sed libera nos a maligno. Aethiop., sed libera nos ab omni malo.
 
 
-[0912A] {#pl.12.0912a}
+[912A] {#pl.12.912a}
 8. Deest. in Veron., Syr., Pers., Arab. et Aethiop., et si ille perseveraverit pulsans.
 13. Veron., bonum datum. Aethiop., bonum donum Spiritus sancti.
 15. Veron., Belzebul. Arab. et Aethiop., Beelzebul.
@@ -628,7 +627,7 @@ CAP. XI.
 52. Veron., et . . . . . . absconditis. Aethiop., et . . . . . . abscondistis. --Ibid. Veron. et Aethiop., introitis.
 
 
-[0912B] {#pl.12.0912b}
+[912B] {#pl.12.912b}
 53. Veron., coram omni plebe. Arab., coram populo. Aethiop., coram toto populo. --Ibid. Veron., male habere. Syr., aegre ferre. Favet etiam Pers.
 CAP. XII.
 3. Deest in Veron. et Aethiop., in cubiculis. --Ibid. Veron., super tecta, necnon et in plateis. Aethiop., in templis, et tectis.
@@ -640,7 +639,7 @@ CAP. XII.
 45. Veron., Syr., Pers., Arab. et Aethiop., Dominus meus. --Ibid. Veron. et Pers., pueros, pro servos, quod tamen idem sonat in Scripturis.
 
 
-[0912C] {#pl.12.0912c}
+[912C] {#pl.12.912c}
 53. Veron., dividetur socrus in sponsam suam, et sponsa in socrum suam, conformiter Persicae.
 CAP. XIII.
 1. Veron., venerunt, conformiter Syr., Pers., Arab. et Aethiop.
@@ -655,7 +654,7 @@ CAP. XIV.
 16. In Veron., et Pers. deest ei.
 
 
-[0912D] {#pl.12.0912d}
+[912D] {#pl.12.912d}
 18. Veron. et Syr., excusare se. --Ibid. in Veron., Pers. et Arab. deest ei.
 32. Veron., Arab. et Aethiop., mittet. Ibid. Veron., rogans pacem. Arab., et rogabit pacem ejus.
 34. Veron., quoque, conformiter Syr.
@@ -671,7 +670,7 @@ CAP XVI.
 9. Veron., tabernacula sua; et ita Syr. Favent etiam Pers. et Arab.
 
 
-[0913A] {#pl.12.0913a}
+[913A] {#pl.12.913a}
 21. Verba, et nemo illi dabat, desunt in Veron., Syr., Pers., Arab. et Aethiop.
 22. Veron., Lazarus mendicus. Pers., Lazarus pauper.
 30. Veron., persuadebit illis. Favet Aethiop.
@@ -683,7 +682,7 @@ CAP. XVII.
 33. Veron. et Aethiop. addunt, propter me. --Ibid. Veron., salvam faciet illam. Syr. et Aethiop., servabit eam.
 
 
-[0913B] {#pl.12.0913b}
+[913B] {#pl.12.913b}
 CAP. XVIII.
 11. Deest in Veron. et Aethiop., apud se.
 14. Veron., magis . . . quam ille Pharisaeus. Syr., potius quam Pharisaeus ille. Aethiop., potius quam ille. Pers., justior, quam Pharisaeus. Arab., justificatior illo.
@@ -699,7 +698,7 @@ CAP. XXII.
 2. Veron., Syr., Pers. et Arab., eum, pro Jesum.
 
 
-[0913C] {#pl.12.0913c}
+[913C] {#pl.12.913c}
 4. Veron., Syr., Arab. et Aethiop., et Scribis.
 5. In Veron. et Pers. deest, et gavisi sunt.
 17. Veron., et accepto calice, gratias egit, et dixit: accipite hoc. Aethiop., et traditus fuit calix, et gratias egit, et dixit iis: accipite hoc.
@@ -709,7 +708,7 @@ CAP. XXII.
 47. Veron. addit, Hoc enim signum . . . (supple, dedit, ex Matth. cap. XXVI, vers. 47) eis dicens: quemcumque osculatus fuero, hic est: tenete eum. Syr., nam hoc signum dederat eis: quemcumque osculatus fuero, ipse est. Pers., ea de causa, quod signum ita dederat, et adversariis dixerat: quemcumque ego osculatus fuero, vos ipsum prehendite. Aethiop., et hoc fuit signum, quod dederat iis, et dixit iis: quem osculatus sum. is est, ipsum apprehendite.
 
 
-[0913D] {#pl.12.0913d}
+[913D] {#pl.12.913d}
 49. Deest in Veron. et Aethiop., quod futurum erat.
 59. Deest in Veron., Syr., Pers., Arab. et Aethiop., quasi.
 62. Veron., Arab. et Aethiop. addunt, hodie.
@@ -725,7 +724,7 @@ CAP. XXIII.
 44. Veron., et erat fere hora sexta diei, Aethiop., et cum meridies esset tempore sextae horae.
 
 
-[0914A] {#pl.12.0914a}
+[914A] {#pl.12.914a}
 51. Deest in Veron., Syr., Pers. et Arab., et ipse.
 10. Veron., Pers., Arab. et Aethiop., Johanna.
 20. Veron., Syr. et Aethiop., principes sacerdotum.
@@ -743,7 +742,7 @@ CAP. I.
 13. Deest in Veron., Syr. et Pers., et quadraginta noctibus.
 
 
-[0914B] {#pl.12.0914b}
+[914B] {#pl.12.914b}
 17. Deest fieri, in Veron., Syr., Pers., Arab. et Aethiop.
 20. Deest statim, in Veron., Pers. et Aethiop.: in Syr. vero, et Arab., statim praeponitur verbo reliquerunt. --Ibid. Deest, in navi, in Veron., Syr. et Pers.
 25. Veron. addit, spirite immunde. Aethiop., spiritus immunde.
@@ -755,7 +754,7 @@ CAP. I.
 42. Deest in Veron., Syr., Arab. et Pers., et cum dixisset. --Ibid. Deest, et mundatus est, in Veron. et Aethiop.
 
 
-[0914C] {#pl.12.0914c}
+[914C] {#pl.12.914c}
 43. Deest, ejecit illum, in Veron., Arab. et Pers.
 44. Veron., Sacerdoti; et ita Arab. et Aethiop., Syr. vero et Pers., Sacerdotibus. --Ibid. Veron., pro purgatione tua; et ita Syr. Pers. vero, pro purgatione tui. Aethiop., propterea quod purgatus es.
 CAP. II.
@@ -769,7 +768,7 @@ CAP. II.
 19. Haec verba, quanto tempore habent secum sponsum, non possunt jejunare, desunt in Veron., Arab. et Aethiop. In Syr. vero, solum legitur minime.
 
 
-[0914D] {#pl.12.0914d}
+[914D] {#pl.12.914d}
 21. Veron., commissuram panni novi. Favent nostro codici Syr., Pers., Arab. et Aethiop.
 23. Progredi deest in Veron. et Pers.
 24. Veron. addit, discipuli tui; et ita Aethiop. ac Pers.
@@ -781,7 +780,7 @@ CAP. III.
 14. Veron., et fecit XII ut secum essent. Syr., et delegit XII qui secum essent.
 
 
-[0915A] {#pl.12.0915a}
+[915A] {#pl.12.915a}
 28. Verba, quibus blasphemaverint, desunt in Veron. et Aethiop.
 29. Veron. et Syr., sed reus est.
 32. Veron. et Aethiop., foris stant.
@@ -794,7 +793,7 @@ CAP. IV.
 38. Veron., non est tibi cura, eo quod perimus. Pers., non est tibi cura, quod perimus. Syr. non est tibi curae, quod perimus.
 
 
-[0915B] {#pl.12.0915b}
+[915B] {#pl.12.915b}
 40. Veron., mare, et venti obaudiunt eum. Aethiop., cui auscultant mare, et venti. Syr. quoque habet, mare, et venti.
 CAP. V.
 2. Veron., de monumento. Pers., e medio sepulchreti.
@@ -806,7 +805,7 @@ CAP. V.
 30. Deest in Veron., Arab. et Aethiop., in semetipso. --Ibid. Veron., Syr., Pers., Arab. et Aethiop., dixit.
 
 
-[0915C] {#pl.12.0915c}
+[915C] {#pl.12.915c}
 33. Deest in Veron. et Pers., sciens quod factum esset in se.
 35. Veron., veniunt ad principem Synagogae dicentes ei: filia tua mortua est. Arab., venerunt ad principem Synagogae dicentes: filia tua mortua est. Aethiop., venerunt ad procuratorem Synagogae, et dixerunt ei: filia tua mortua est.
 36. Verba, quod dicebatur, desunt in Veron. et Arab.
@@ -817,7 +816,7 @@ CAP. VI.
 3. Veron., nonne hic est Fabri filius, et Mariae? Aethiop., nonne hic est filius Fabri, et filius Mariae? Arab., nonne hic est filius Lignarii, et filius Mariae? --Ibid. Deest et, ante sorores, in Veron. et Pers.
 
 
-[0915D] {#pl.12.0915d}
+[915D] {#pl.12.915d}
 5. Veron., et non faciebat ibi ullam virtutem. Arab., et non fecit ibi virtutem ullam.
 7. Veron. addit, discipulis; et ita Pers.--Ibid. In Veron., Pers. et Aethiop., misit.
 8. Veron., in zonis. Arab., in zonis suis. Syr. et Aethiop., in ipsorum marsupiis.
@@ -828,7 +827,7 @@ CAP. VI.
 25. Deest petivit, in Veron., Syr., Pers., Arab. et Aethiop.
 
 
-[0916A] {#pl.12.0916a}
+[916A] {#pl.12.916a}
 27. Veron. addit, confestim; et ita Syr., Arab., protinus. Aethiop., statim. --Ibid. Veron. addit, isque abiit. Syr., profectus. Pers., et abiens. Arab., abiit ergo. Aethiop., abierunt, relate ad spiculatores.
 31. Veron., ibant; et ita Syr. et Arab. Pers., abibant.
 33. Veron., convenerunt illuc. Pers., venerunt ad eos. Syr., anteverterunt eum illuc.
@@ -839,7 +838,7 @@ CAP. VI.
 53. Veron., Gennesar. Syr. et Arab., Genesar. -- Ibid. Verba, et applicuerunt, desunt in Veron., Syr. et Pers.
 
 
-[0916B] {#pl.12.0916b}
+[916B] {#pl.12.916b}
 CAP. VII.
 2. Hic versus cum praecedenti in nostro codice copulatur, ut etiam in Persica versione, quae eidem adamussim respondet.--Ibid. Verba, communibus manibus, id est, desunt in Veron., Syr., Pers., Arab. et Aethiop.--Ibid. Deest vituperaverunt, in Veron., Pers. et Aethiop.
 3. Veron. et Pers., autem. --Ibid. Veron., non manducant panem. Aethiop., non edunt panem.
@@ -850,7 +849,7 @@ CAP. VII.
 21. In Veron. τὸ furta ponitur in secundo loco, ut in Pers. et Aethiop.--Ibid. Veron., avaritia, nequitia . . . impudicitia. Favent Syr., Pers. et Arab.: Aethiop. vero, avaritiae.
 
 
-[0916C] {#pl.12.0916c}
+[916C] {#pl.12.916c}
 26. Veron., erat autem Graeca; et ita Arab., omisso verbo mulier, quod deest etiam in Aethiop.
 30. Veron . . . addit, ab ea; et ita Syr. Favent etiam Pers., Arab. et Aethiop.
 36. Veron., at illi magis tantum (pro tanto magis) praedicabant, et eo amplius admirabantur, dicentes. Arab., at illi praedicabant multum, et stupebant magnopere, dicentes, omissis verbis illis, quanto autem eo praecipiebat.
@@ -861,7 +860,7 @@ CAP. VIII.
 6. Veron., benedixit, fregit, et dedit. Syr., benedixit, fregitque, ac dedit. Pers., benedictione peracla fregit, et dedit. Arab., benedixit, ac fregit, deditque. --Ibid. Veron., Syr. et Arab., turbis.
 
 
-[0916D] {#pl.12.0916d}
+[916D] {#pl.12.916d}
 10. In Veron., Pers. et Aethiop., deest statim, pro quo habet noster codex, ipse. Pers. vero, Christus. --Ibid. Veron., in partem Magedam. Arab., in partes Magedal.
 19. Deest plenos, in Veron. et Pers.
 21. Veron., quomodo non intellexistis? Pers., quomodo . . . non intellexistis?
@@ -871,7 +870,7 @@ CAP. VIII.
 32. Veron. post verbum increpare, haec addit, dicens: Domine propitius esto: nam hoc non erit. Pers., dixit: absit, o Domine, quod hoc fiat.
 
 
-[0917A] {#pl.12.0917a}
+[917A] {#pl.12.917a}
 35. Veron., omisso propter me, habet propter Evangelium; et ita Aethiop.
 CAP. IX.
 4. Veron., Syr., Arab. et Aethiop. nobis.
@@ -882,7 +881,7 @@ CAP. IX.
 25. In Veron. additur, ille spiritus; in Syr., illud daemonium; in Pers., ille daemon. --Ibid. Veron. addit, infans. Arab., filius. Pers., puer. --Ibid. Veron., ita ut multi crederent. Pers., adeo ut multi putarent.
 
 
-[0917B] {#pl.12.0917b}
+[917B] {#pl.12.917b}
 42. Veron., si scandalizat. Pers., si te offendat.
 44. Deest in Veron., Syr. et Pers., ignis inextinguibilis. In Arab. vero legitur tantum, in ignem.
 47. Deest in Veron. et Arab., ignis. --Ibid. Veron., vermes eorum non morientur, et ignis eorum non extinguetur. Favent huic lectioni Aethiop. et Pers.
@@ -895,7 +894,7 @@ CAP. X.
 27. In Veron. hoc tantum habetur, apud homines hoc impossibile est, apud Deum autem omnia possibilia sunt. Aethiop., apud homines hoc impossibile est; sed apud Deum quodcumque possibile est. Favet etiam Pers.
 
 
-[0917C] {#pl.12.0917c}
+[917C] {#pl.12.917c}
 33. Deest, et senioribus, in Veron., Syr., Pers., Arab. et Aethiop.
 40. Veron., Syr. et Arab., non est meum dare, omisso vobis.
 46. Veron., et proficiscente illo inde. Pers. et cum illinc in locum alium iret.
@@ -905,11 +904,11 @@ CAP. XI.
 3. Veron., quid solvitis pullum? Pers., quo fertis?
 
 
-[0917D] {#pl.12.0917d}
+[917D] {#pl.12.917d}
 4. Veron., in transitu. Aethiop., ad transitum. -- Ibid. Et solverunt, Veron., Aethiop. et Arab.
 
 
-[0918A] {#pl.12.0918a}
+[918A] {#pl.12.918a}
 13. Deest, in Veron. et Pers., cum venisset.
 15. Veron., et venit . . . Hierosolymam; et ita Aethiop. Pers., et . . . ingressus est Hierosolymam.
 22. Veron., si habueritis fidem Dei. Pers., si fides Dei in vobis fuerit.
@@ -921,7 +920,7 @@ CAP. XII.
 5. Veron., quosdam caeciderunt, quosdam vero occiderunt. Pers., quosdam caedebant, et quosdam occidebant. Arab., et percusserunt quosdam, et occiderunt quosdam. Favent etiam Syr. et Aethiop.
 
 
-[0918B] {#pl.12.0918b}
+[918B] {#pl.12.918b}
 6. Veron., forsitan; et ita Syr., Pers. et Arab.
 8. Veron. ex Matthaei cap. XXI, vers. 39, et adprehensum, occiderunt extra vineam. Aethiop., et prehenderunt eum, et ejecerunt cum foris e vinea, et trucidarunt eum.
 12. Veron., quoniam de eis . . . dixisset. Pers., quod . . . de ipsis dixisset. Aethiop., quod de illis . . . dixerat.
@@ -929,7 +928,7 @@ CAP. XII.
 20. Veron., fuerunt ergo apud nos septem fratres. Arab., fuerunt autem apud nos septem fratres. Aethiop., fuerunt igitur septem fratres.
 
 
-[0918C] {#pl.12.0918c}
+[918C] {#pl.12.918c}
 23. Veron., septem . . . eorum. Syr. et Aethiop., septem illi.
 29. Veron., Dominus Deus noster, unus est; et ita Pers.; Syr. vero, Dominus Deus noster, Dominus unus est.
 33. Veron. et Aethiop., hoc majus est omnibus.

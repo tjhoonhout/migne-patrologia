@@ -1,25 +1,24 @@
 ---
-id: pl.062.8108
-sigla: pl.62.poems-on-the-history-of-the-old-and-new-testament
+id: pl.062.8108.la
+work: pl.062.8108
 title: "Poems on the History of the Old and New Testament"
-work: "Poems on the History of the Old and New Testament"
 creator: "Rusticus Helpidius"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 62"
-columns: "62–0546C"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 62"
+columns: "62–546C"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/8108.xml)"
 status: current
-anchors: "sigla.reference — {#pl.62.colN}"
+anchors: "migne-column — {#pl.62.colN}"
 ---
 
 # Poems on the History of the Old and New Testament
 
 **Author**: Rusticus Helpidius  
 **Series**: PL 62  
-**Columns**: 62–0546C  
-
+**Columns**: 62–546C  
 [62] {#pl.62.62}
 Carmina in historiam Testamenti Veteris et Novi
 RUSTICI HELPIDII IN HISTORIAM TESTAMENTI VETERIS ET NOVI CARMINA.
@@ -31,7 +30,7 @@ Evae, viperea, vetitum decerpere pomum Invidus, arte parat, tantae quae nescia f
 ### ANGELI AD MARIAM ADVENTUS.
 
 
-[0543D] {#pl.62.0543d}
+[543D] {#pl.62.543d}
 ANGELI AD MARIAM ADVENTUS.
 Angelus illaesum Mariae per somnia Joseph Connubium servare monet : hic dote repleta Spiritus hoc quod si flagrans, salvatur honore.
 
@@ -42,14 +41,14 @@ Pellibus accincti, peccati signa ferentes, Poenarum famuli linquunt felicia regn
 ### LATRO IN PARADISUM INTRODUCITUR.
 
 
-[0544C] {#pl.62.0544c}
+[544C] {#pl.62.544c}
 LATRO IN PARADISUM INTRODUCITUR.
 Sacrati nemoris, Domino per amoena vireta Felix latro, duce, hospitium vitale meretur, Fortificata fides vincit tot crimina vitae.
 
 ### NOE ARCAE, PRAECEPTO DOMINI, INCLUDIT OMNIA.
 
 
-[0544D] {#pl.62.0544d}
+[544D] {#pl.62.544d}
 NOE ARCAE, PRAECEPTO DOMINI, INCLUDIT OMNIA.
 Hic volucres, armenta, viros, genus omne ferarum, Ne quid diluvii perdat violentia, Noe Colligit, atque unam, tot condita, condit in arcam.
 
@@ -60,7 +59,7 @@ Reptilium pecudumque genus, cunctasque volucres Discus habet, quae cuncta jubet 
 ### TURRIS CONFUSIONIS DESTRUITUR.
 
 
-[0545A] {#pl.62.0545a}
+[545A] {#pl.62.545a}
 TURRIS CONFUSIONIS DESTRUITUR.
 Exstruit immensis opibus vesania turrim, Sed facit ora Deus, summus discordia rector. Ne quid stulta manus supra sua jura pararet.
 
@@ -79,7 +78,7 @@ Nummi dira fames compellit vendere Judam In poenam regale caput, commercia tanti
 ### ABRAHAM FILIUM AD IMMOLANDUM DUCIT.
 
 
-[0545B] {#pl.62.0545b}
+[545B] {#pl.62.545b}
 ABRAHAM FILIUM AD IMMOLANDUM DUCIT.
 Codis in expensas fert hostia propria lignum, Nam carum genitor pignus mactare paratus Ducit Abraham : fidei meritum est, nec parcere nato.
 
@@ -102,7 +101,7 @@ Veridicae Moses pandit penetralia legis, Quae summus cunctis unus sit rector et 
 ### CHRISTUS IN MONTE DOCET.
 
 
-[0546A] {#pl.62.0546a}
+[546A] {#pl.62.546a}
 CHRISTUS IN MONTE DOCET.
 Montis valle sedens, grave et immutabile verbum Et pia justitiae populis praecepta profatur, Quaque it, qua pergit, sese sapientia monstrat.
 
@@ -121,7 +120,7 @@ Insipidi quondam latices elementa, saporem Flagrantis sumpsere meri, nam providu
 ### MULIER A CHRISTO CURATUR.
 
 
-[0546B] {#pl.62.0546b}
+[546B] {#pl.62.546b}
 MULIER A CHRISTO CURATUR.
 Dat dextram miseris, miseransque attollit amice Quam longinqua sui curvarant tormina morbi, Surgit recta fides, credentis mundaque mens est.
 
@@ -136,7 +135,7 @@ Moerebat genitrix ignara mente cadaver, Cui mundique hominum salus, in limine po
 ### ZACHAEUM CHRISTUS VIDET IN ARBORE.
 
 
-[0546C] {#pl.62.0546c}
+[546C] {#pl.62.546c}
 ZACHAEUM CHRISTUS VIDET IN ARBORE.
 Dulcis honor Domini Zachaeo fulsit amico, Majestate sonans : hodie mihi proficis hospes, Ad majora dehinc ramis descende relictis.
 

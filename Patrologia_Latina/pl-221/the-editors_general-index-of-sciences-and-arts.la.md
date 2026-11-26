@@ -1,25 +1,24 @@
 ---
-id: pl.221.4107
-sigla: pl.221.general-index-of-sciences-and-arts
+id: pl.221.4107.la
+work: pl.221.4107
 title: "General index of sciences and arts"
-work: "General index of sciences and arts"
 creator: "The Editors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 221"
-columns: "221–0442"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 221"
+columns: "221–442"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4107.xml)"
 status: current
-anchors: "sigla.reference — {#pl.221.colN}"
+anchors: "migne-column — {#pl.221.colN}"
 ---
 
 # General index of sciences and arts
 
 **Author**: The Editors  
 **Series**: PL 221  
-**Columns**: 221–0442  
-
+**Columns**: 221–442  
 [221] {#pl.221.221}
 Index generalis scientiarum et artium
 CCVII. INDEX GENERALIS SCIENTIARUM ET ARTIUM, ORDINE RERUM EXARATUS ALPHABETICO, ILLARUM ORIGINEM ET, LABENTIBUS ANNIS, PROGRESSUS EXHIBENS.
@@ -36,7 +35,7 @@ Anatomia animantium.--Tertullianus II, 703.--Lactantius, VII, lib. De opif. Dei,
 Anatomia hominis.--Tertullianus, I, 312, 387; II, 132, 582 , 622, 656 , 662, 674 , 682 seq., 691 soqq., 693 , 696 , 714, 716 , 758 , 771, 787 , 882 seqq. 885 , 905, 909, 953 .--Minucius Felix, III, 287 .--Arnobius Afer, V, 954 seq. Lactantius, 257 , 264 seq., 305 seq., 311 seq. 713 , seq., 749 seq.; VII, integre --S. Ambrosius, XIV, 257 seq. --S. Augustinus, XXXIV, 155 ; XXXVI, 146 ; XXXVIII, 1146 .--S. Paulinus, LXI, 612.--Eugyppius, abb. Afric., LXII, 737 .--Dionysius Exiguus, LXVII, 347.--S. Isidorus Hispal., LXXXII, 397 .--S. Eugenius, Tolet. episc., LXXXVII, 391 .--Rabanus Maurus, CXI, 137 ad 179 .-- Vide Indicem de Anatomia et de Anthropologia.
 
 
-[0430] {#pl.221.0430}
+[430] {#pl.221.430}
 Animantium domesticorum educatio (agricultura).--Tertullianus, I, 1255; II, 688, 1036 .--Novatianus presb., III, 887.--S. Isidorus Hispal., LXXXII, 423 , 727 .--Rabanus Maurus, CXI, 199 , 612 .-- Vide Indicem de Agricultura.
 Anni, anni Jubilaei, lustra, Olympiades, etc., (Astronomia).--Minucius Felix, III, 285 .--Lactantius, VI, 307 seq. 325 , 782 .--S. Augustinus, XXXIV, 236 , 451 , 572 ; XXXVII, 1143; XLI, 358 , 451 ; XLII, 450 , 893 .--S. Isidorus Hispal., LXXXII, 221 ; LXXXIII, 9 , 71 .--V. Beda, XC, 284 seq. --Rabanus Maurus, CVII, 688 ; CXI, 304 .--Anonymus, CXXIX, 1278 ad 1369 .--S. Abbo, abb. Floriac., CXXXIX, 570 .--Joannes Constantiensis, CLXIII, 1479 .--Honorius Augustod., polygr., CLXXII, 145 ad 164 .-- Vide Indicem de Astronomia.
 Anni tempora Quatuor in genere (astronomia).--Minucius Felix, III, 285 seq. --Lactantius, 280 , 307 seq. --S. Isidorus Hispal., LXXXII, 220 ; LXXXIII, 974 .--V. Beda, XC, 283 .--Alcuinus, C, 259 , 263 .--Rabanus Maurus, CVII, 687 ; CXI, 302 .--Honorius Augustod., CLXXII, 153 .--Arnulphus, Lexov. episc., CCI, 197 .-- Vide Indicem de Astronomia.
@@ -46,7 +45,7 @@ Arbores (Botanica).--Tertullianus, I, 453, 683; II, 94 , 686 seq., 890 .--Minuci
 Architectura Aedium in genere.--Lactantius, VI, 734 .--Paulus Orosius, XXXI, 758, 914 .--Cassiodorus, LXIX, 642 , 651 , 718 , 760 .--S. Isidorus Hispal., LXXXII, 527 , 552 .--Rabanus Maurus, CXI, 375 , 409 , 559 , 563 .-- Vide Indicem de Archaeologia.
 
 
-[0431] {#pl.221.0431}
+[431] {#pl.221.431}
 Architectura templorum Christianorum, etc.--S. Ambrosius, XV, 1962 , 2218 , passim; XVI, 1020 .--Sulpicius Severus, XX, 186 .--S. Augustinus, XXXIV, 660 .--Sidonius Apollinaris, LVIII, 620 , 486 .--S Paulinus Nolan. episc., LXI, 246 , 338 , 598 , 663 .--Cassiodorus, LXIX, 625 , 628 .--S. Gregorius Turon., LXXI, 226 . seq. --Venantius Fortunatus. LXXXVIII, 59 .--Adamannus abb., ibid., 779 .--B. Carolus Magnus, rex et imper., XCVII, 913 , 1082 .--S. Eigilis, Fuld. abb., CV., 415 seq. --S. Anselmus monach., CXLII. 1418 seq. --Sugerius, abb. S. Dionysii, CLXXXVI, 1239 .-- Vide Indicem de Archaelogia.
 Architectura templorum, etc., ethnicorum.--Tertullianus, I, 347, 640; II, 1041.--Lactantius, VII, 199 , 206 .--Rufinus, XXI, 440 , 529.--Paulus Orosius, XXXI, 1091.--S. Augustinus, XXXVIII, 611 . V. Beda, XC, 961 .-- Vide Indicem de Archaelogia.
 Argentum (mineralogia).--Tertullianus, I, 1309 seq., 1311, 1328; II, 803 .--Sidonius Apollinaris, LVIII, 660.--S. Isidorus Hispal., LXXXII, 585 .--Rabanus Maurus, CXI, 476 .-- Vide Indicem de Mineralogia.
@@ -62,7 +61,7 @@ Astra in genere. (Astronomia).--Tertullianus, II, 142.--Minucius Felix, III, 286
 Astrologia et magia.--Tertullianus, I, 268, 347, 405.-- Tables tournantes, parlantes, etc., 411.--Mensae praestigiis daemonum divinantes, tam Tertulliani aetate quam nostra, ibid., 459, 495, 612, 642, 671 seq.: II, 46 , 260 , 266 , 339, 619, 671, 693 , 747 , 1050.--Arnobius, V, 773 --Lactantius, VI, 158 seq.; 287 seqq., 366 seqq., 558 , 796 ; VII, 141 , 148 .--Constantinus Magnus, VIII, 451.--Philastrius. episc. Brixiensis, XII, passim. --S. Hieronymus, XXIII, 38 ; XXIV, 123.--S. Augustinus, XXXII, 693 , 802 ; XXIII, 393 , 1061 , 1073 ; XXXIV, 50 , 53 , 278 ; XXXV, 2089 ; XXXVIII, 74 , 562 ; XXXIX, 1439; XL, 28 ; XLI, 141 , 223 , 243 , 255 , 277 , 286 , 579 , 717 , 728 .--Claudius Marius Victor, LXI, 969 seq. . . --Leo Magnus papa, LIV, 331 , 434 , 679, 685 .--S. Prosper Aquitanus, LI, 631.--S. Petrus Chrysologus, LII, 614 , 620 .--Maximus Taur., 405, 488 seq. . . --S. Avitus Alcimus Ecdicius, LIX, 335.--Eugyppius abbas Africanus, LXII, 585 , 592 , 723 , 949 , 951 .--Cassiodorus, LXIX, 624 .--S. Gregorius Turon., LXXI, 572.--S. Isidorus Hispal., LXXXII, 309 .--Alcuinus Flacc., C, 269 .--S. Agobardus, episc. Lugdun., CIV, 147.--Rabanus Maurus, CX, 1095-1110; CXI, 420 , 422 .--V. Hildebertus, archiepisc. Turon., CLXXI, 1366.--Honorius Augustodun., CLXXII, 125 .--Jonnnes Saresber., CXCIX, 405 ad 409 .-- Vide Indicem de scientiis occultis.
 
 
-[0432] {#pl.221.0432}
+[432] {#pl.221.432}
 Astronomia in genere.--Tertullianus, I, 375; II, 703, 1032 , 1050.--Minucius Felix, 246 seq., 284 , 288 .--Novatianus presb., III, 886 .--S. Cyprianus, IV, 786 .--Arnobius, rhetor Afric., 720 , 824 , 865 , 898 , 987 , 1012 .--Lactantius, VI, 277 ad 280 , 306 , 369 , 751 , 780 seq.; VII, 98 ad 106 , 115 .--S. Augustinus, XXXII, 1014 ; XXXIV, 56 , 173 seq, 245 seq., 263 seq. . . --Cassiodorus Senator, LXX, 1216 .--S. Isidorus Hispal., LXXXII, 169 - 471 .--V. Beda, XC, 192 seq., 701 - 953 , 1127 -1178; XCIV, 637 seq. --Rabanus Maurus, CVII, 689 ad 726 ; CXI, 257 .--Anonymus, CXXIX, 1278 ad 1369 .--Helpericus, Sangall. monach., CXXXVII, 17 .--Hermannus Contractus, CXLIII, 381 seq. . . --Willelmus, abb. Hirsaug., CL, 1639 seqq. . . --Honorius August., CLXXII, 57 - 164 .
 Athletica ars gymnastica, et ludi circenses.--Tertullianus, I, 636, 638, 641, 644, 664.--Arnobius, V, 1272, 1275.--Lactantius, 755.--S. Hilarius, episc. Pict., IX, 540 .--S. Hieronymus, XXII, 1108 ; XXIII, 36 , 37.--S. Augustinus, XXXII, 724 ; XXXVI, 679 ; XXXVIII, 85 , 274 , 332 , 548 , 868 ; XL, 329 seq., 638 ; XLI, 44 , 51 .--Aurelius Prudentius poeta, LX, 151 , 271 .--Dracontius poeta, LX, 852 .--Sidonius Apollinaris, LVIII, 738.--Eugyppius, abbas Afric., LXII, 592 .--S Isidorus Hispal., LXXXII, 651 , 653 , 657 .--Rabanus Maurus, CXI, 548 - 552 .
 Atomi (physica) et elementa materiae.--Tertullianus, II, 703.--Arnobius, V, 730, 824, 825 .--Lactantius, VI, 320 , VII, 98 , 100 - 106 .--S. Hieronymus, XXII, 969.--S. Augustinus, XXXIV, 178 .--S. Isidorus Hispal., LXXXII, 472 seq. . . --V. Beda, XC, 195 .--Rabanus Maurus, CXI, 262 .--Honorius Augustod, CLXXII, 48 , 121 .--S. Hildegardis, abbatissa, CXCVII, 1210.-- Vide Indicem de Cosmogonia.
@@ -78,7 +77,7 @@ Bellica tormenta (res militaris).--Tertullianus, II, 1031 seq. --S. Ambrosius, X
 Bestiolae seu insecta (zoologia).--Tertullianus, II, 261 , 1039--Minucius Felix, III, 313 .--Lactantius, VI, 155 , 248 , 374 .--S. Ambrosius, XIV, 233 .--Rufinus, XXI, 350 .--S. Augustinus, XXXII, 1372 ; XXXIV, 288 , 399 ; XLI, 475 ; XLII, 875 seq.; XLV, 1646 .--J. Cassianus, 208.--Eugyppius, abbas Afric., LXII, 588 , 725, 727, 766.--S. Isidorus Hispal., LXXXII, 448 .--Rabanus Maurus, CXI, 235 , 255 .-- Vide Indicem de Zoologia.
 
 
-[0433] {#pl.221.0433}
+[433] {#pl.221.433}
 Bestiolae marinae (zoologia).--S. Ambrosius, XIV, 221 .--Cassiodorus Senator, LXIX, 505 seq. . . -- Vide Indicem de zoologia.
 Botania in genere.--Symposius poeta, VII, 289 seq. --S. Ambrosius, XIV, 51 .--S. Augustinus, XXXIV, 56 .--Eugyppius, abb. Afric., LXII, 588 .--S. Adhelmus, episc., Shireburg., LXXXIX, 184 seq. . . --S. Hildegardis abbatissa, CXCVII, 1226.
 Caementaria ars.--Rabanus Maurus, CXI, 559 ad 562 .
@@ -97,7 +96,7 @@ Corporis hominis descriptio (zoologia.)--Minucius Felix, III, 287 .--Lactantius,
 Cosmogonia (geologia).--Minucius Felix, III, 292 ad 297 .--Novatianus presb., III, 886 ad 892 .--Antonius (seu potius S. Paulinus Nolanus), ibid., 278 seq. --Arnobius Afer, ibid., 825 .--S Victorinus, episc. Patav., ibid., 302 .--Lactantius, VI, 277 , 294 seq., 401 , 740 , 747 , 760 , 779 seq. --Claudius Marius Victor., LXI, 937 seq. --S. Augustinus, XXII, 811 , 815 , 826 , 844 ; XXXIV, 173 seq., 219 seq., 245 seq., 279 seq., 263 seq.; XLI, 321 seq. --Dracontius poeta, LX, 679 seq. --S. Hilarius, Arelat. episc., L, 1287.--Avitus Alcimus Ecdicius, episc. Vienn., LIX, 323 .--S. Isidorus Hispal., LXXXIII, 213 .--S. Eugenius, episc. Tolet., LXXXVII, 369 seq. --V. Beda, XC, 187 seq.; XCI, 9 , 10 seq. --Wicbodus, XCVI, 1101 seq. --Rabanus Maurus, CVII, 443 .--Wandalbertus, monach. Prum., CXXI, 635 .--S. Hildebertus Cenom., Turon. archiepisc., CLXXI, 1213 .--Honorius Augustodun., CLXXII, 48 , 55 , 121 .--Petrus Abaelardus, CLXXVIII, 731 .--Ernaldus, abb. Bonaeval., CLXXXIX, 1507.--Hugo Ambian., Rothom. archiepisc., CXCII, 1247 .--Petrus Comestor, CXCVIII, 1046 .-- Vide Indicem de Cosmogonia.
 
 
-[0434] {#pl.221.0434}
+[434] {#pl.221.434}
 Dies (astronomia).--Tertull., I, 579; II, 810 .--Minucius Felix, III, 285 .--Lactantius, VI, 307 seqq. --S. Augustinus, XXXIV, 311 .--S. Isidorus Hispal., LXXXII, 215 ; LXXXIII, 963 seq. --V. Beda, XC, 279 .--Rabanus Maurus, CVII, 679 ; CXI, 287 .--Honorius Augustodun., CLXXII, 149 . Vide Indicem de Astronomia.
 Diluvii vestigia (geologia).--Tertullianus, II, 1033, Buccinae et maris conchae in montibus peregrinantur.-- Vide Indicem de geologia.
 Diluvium, etc. (geologia).--Tertullianus, I, 481 seq., 1209; II, 1033.--S. Cyprianus, IV, 487 .--Arnobius Afer, V, 726.--Lactantius, VI, 313 seq., 326 , 742 .--S. Ambrosius, XIV, 227 .--Paulus Orosius, XXXI, 708.--Claudius Marius Victor, poeta, LXI, 953.--Dracontius poeta, LX, 798 .--Maximus, Taurinensis episc., LVII, 574.--S. Avitus Alcimus Ecdicius, poeta, LIX, 345.--S. Isidorus Hispal., LXXXII, 494 ; LXXXIII, 229 .--Rabanus Maurus, CXI, 329 .--Honorius Augustodun., CLXXII, 83 .-- Vide Indicem de Geologia.
@@ -118,7 +117,7 @@ Forma terrae (astronomia).--Tertullianus, I, 570.--Minucius Felix, III, 286 .--N
 Fructus (botanica).--Tertullianus, I, 453; II, 890 .--Novatianus, III, 955.--Lactantius, VII, 115 seq. --S. Ambrosius, XIV, 179 seq. --S. Hieronymus, XXIII, 878 ; XXV, 1524 .--S. Augustinus, XLII, 435 .--Venantius Fortunatus, poeta, LXXXVIII, 355 , seq. ad 358 .-- Vide Indicem de Botanica.
 
 
-[0435] {#pl.221.0435}
+[435] {#pl.221.435}
 Fullonica ars.--Lactantius, VI, 213 .
 Funera.--S. Hieronymus, XXII, 466 , 904 .--S. Augustinus, XXXII, 776 ; XXXVII, 1352.--S. Petrus Chrysologus, LII, 253 .--S. Gregorius Turon., LXXI, 906.--Rabanus Maurus, CXI, 408 .
 Gemmaria ars.--Tertullianus, I, 302, 304, 685, 1306, 1309, 1328; II, 85.--S. Cyprianus, IV, 439 seq. --S. Hilarius, episc. Pictav., IX, 612 seq. --Paulus Orosius, XXXI, 891.--S. Hieronymus, XXII, 428 , 642 , 1074 ; XXIV, 68 , 523, 524.--S. Augustinus, XLI, 100 .--S. Isidorus Hispal., LXXXII, 701 .--S. Audoenus, episc. Rothomag., LXXXVII, 482 seq. --S. Hildefonsus, XCVI, 287 seq. --S. Angilbertus, abbas S. Richarii, XCIX, 841 seq. --Rabanus Maurus, CXI, 464 , 472 , 582 .--Marbodus, Rhedon. episc., CLXXI, 1737 .--Hariulfus, abb. Aldenb., CLXXIV, 1257 .
@@ -142,7 +141,7 @@ Lapicidinaria ars (Metallurgia).--S. Cyprianus, IV, 546 .--Sidonius Apollinaris,
 Lapidaria ars, seu Machionis opus.--S. Cyprianus, IV, 225 .--S. Augustinus, XLI, 80 .--Cassiodorus Senator, LXIX, 512 , 527 , 547 , 565 seq., 568 , 581 , 586 , 592 , 599 , 603 , 604 , 651 , 719 , 803 .--S. Isidorus Hispal., LXXXII, 671 seqq.
 
 
-[0436] {#pl.221.0436}
+[436] {#pl.221.436}
 Libraria ars et archiva.--Tertullianus, I, 379, 381, 583, 610; II, 370, 562.--Anonymus, III, 14 .--Arnobius, V, 806 .--S. Eusebius, Vercell. episc., XII, prolegomena.--S. Ambrosius, XVII, 824 .--Paulus Orosius, XXXI, 1100.--S. Hieronymus, XVII, 824 ; XXII, 512 .--Appendix S. Augustini, XLIII, 794 .--S. Isidorus Hispal., LXXXII, 235 , 240 .--Rabanus Maurus, CXI, 121 .--Hariulfus, abb. Aldenb., CLXXIV, 1258 .
 Linea (geometria).--S. Augustinus, XXXII, 1042 .--Silvester II, papa (Gerbertus), CXXXIX, 94 .
 Loquendi per gestus ars.--V. Beda, XC, 685 .
@@ -163,7 +162,7 @@ Messes (agricultura).--Tertullianus, II, 871.--Novatianus, III, 887, 935.--Lacta
 Metalla in genere (Mineralogia).--S. Isidorus Hisp. LXXXII, 583 .--Rabanus Maurus, CXI, 474 .
 
 
-[0437] {#pl.221.0437}
+[437] {#pl.221.437}
 Metalloides (Mineralogia).--Tertullianus, I, 1310, 1312; II, 660.--S. Cyprianus, IV, 439 , 440 seqq. --S. Ambrosius, XIV, 704 , 738 .--S. Hieronym., XXII, 616 seqq., 621 , 642 , 875 , 1074 ; XXIV, 68 , 523, 524 seqq., 786 ; XXV, 268 , ad 270, 1073, 1463 .--S. Augustinus, XXXIV, 47 ; XXXVII, 1758, 1914; XLI, 713 , 715 .--Sidonius Apollinaris, LVIII, 706.--Eugyppius, abb. Afric., LXII, 786 .--S. Gregorius Turon., LXXI, 277, 903 .--S. Isidorus Hispal., LXXXII, 559 - 582 .--S. Eugenius, Tolet. episc., LXXXVII, 392 .--S. Aldhelmus, LXXXIX, 184 seqq. --Rabanus Maurus, CXI, 457 , 474 .--S. Hildegardis abbatissa, CXCVII, 1247.
 Metallurgia.--Tertullianus, I, 459, 1306.--S. Cyprianus, IV, 424 , 546 .--Cassiodorus Senator, LXIX, 590 , 768 .
 Meteora (astronomia).--Tertullianus, I, 527, 701; II, 295, 703, 1034.--Minucius Felix, III, 247 seqq. --S. Cyprianus, IV, 549 , 794 .--Lactantius, VII, 116 seq. --S. Augustinus, XXXIV, 284 ; XXXVII, 1664.--S. Isidorus Hispal., LXXXII, 476 , 479 ; LXXXIII, 1001 seqq. --V. Beda, XC, 244 seqq., 609 seqq., 945 ad 951 .--S. Agobardus, episc. Lugdun., CIV, 147.--Rabanus Maurus, CXI, 275 - 284 , 326 - 329 .--Honorius Augustodun., CLXXII, 75 , 136 .
@@ -179,7 +178,7 @@ Musica in genere.--Tertullianus, I, 265, 644.--S. Augustinus, XXXII, 1013 , 1081
 Tractatus ex professo de musica.--S. Augustinus, XXXII, 1081 .--Boetius Severinus, LXIII, 1167 .--S. Isidorus Hispal., LXXXII, 163 seq. --V. Beda, XC, 909-919.--Hucbaldus, monach. S. Amandi, CXXXII, 905 .--B. Rabanus Maurus, CXI, 495 - 500 .--Remigius, monach. Antiss., CXXXI, 931 seqq. --B. Notkerus monach., CXXXI, 983 .--S. Odo, Cluniac abb., CXXXIII, 751 .--Adelboldus, episc. Traject., CXL, 1109 .--Guido Aretinus, CXLII, 379 .--Odorannus monach., CXLII, 808 .--Berno abbas, Aug. Divitis, ibid., 1097 .--Hermannus Contractus, ibid., 413 .--Aribo Scholasticus, CL, 1307 .--Willelmus, abbas Hirsaug., CL, 1147 .--Joannes Cotto, musicus, CL, 1391 .--Bernelinus, musicus, ibid. 653 .--Anonymus I, musicus, ibid., 674 .--Anonymus II, ibid., 681 .--Anonymus III, ibid., 685 .--Anonymus IV, monach. Boet. mensura, ibid., 687 .--Otkerus, mon. Ratisb., ibid., 691 .--Encheriades, musicus, monach., ibid., 693 .--Theogerus, Metens. episc., CLXIII, 777 .--Joannes Saresber., Carnot, episc., CXCIX, 401 .
 
 
-[0438] {#pl.221.0438}
+[438] {#pl.221.438}
 Musicae Notae.--Guido Aretinus, musicus, CXLI, 382 seqq.
 Naturae prodigia (physica).--Lactantius, VI, 791 .--S. Augustinus, XXXIII, 698 , 704 .
 Naturales scientiae, in genere.--Lactantius, VI, 360 .--S. Ambrosius, XIV, 123 , integre.
@@ -207,7 +206,7 @@ Pictura, in genere.--Rabanus Maurus, CXI, 563 .
 Pictura in specie, pictura apud Christianos.--S. Paulinus Nolanus, LXI, 660.
 
 
-[0439] {#pl.221.0439}
+[439] {#pl.221.439}
 Pictura apud paganos.--Arnobius rhet., V, passim. --Lactantius, VI, 259 ; VII, 235 .
 Pictura udo tectorio notatur.--Tertullianus, I, 1312.
 Pigmentaria ars.--S. Hieronymus, XXII, 1074 .
@@ -227,7 +226,7 @@ Ratio temporum, in genere.--Tertullianus, II, 283 .--Novatianus, III, 887.--Lact
 Historiae, chronica, computa, etc.--Liberius papa, XIII, 441 seqq. --Anonymi duo, ibid., 675 seqq. --Paulus Orosius, XXXI.--S. Hieronymus, XXVII, 39 seqq. --Dexter Flavius Lucius, XXXI, 55 .--S. Prosper Aquitanus, LI, 535 .--Idatius, episc. Aquae Flav., ibid., 857, 891.--Marcellinus comes, ibid., 917 .--Dionysius Exiguus, monach., LXVII, 483 .--Victor, episc., Tunun., LXVIII, 941 .--Cassiodorus Senator, LXIX, 1213 .--Joannes Biclar., abb., LXXII, 863 .--S. Gregorius Turon., LXXI, passim. --Marius, Aventicensis episc., LXXII, 793 .--S. Isidorus, Hispal., LXXXII, 224 ; LXXXIII, 1018 .--Maximus, Caesaraug. episc., ibid., 619 .--Eutrandus, Ticin. diac., ibid., 633 .--S. Julianus, episc. Tolet., XCVII, 809 .--V. Beda, XC, 277 , 293 - 607 , 647 seqq.; XCV, 285 seqq --Anonymus, XCIV, 1161 seqq. --Isidorus Pacensis, XCVI, 1249 .--B. Alcuinus, Flac. abb., Cl, 1113 .--Claudius, Taurin. episc., CIV, 917 .--Freculphus, Lexov. episc., CVI, 917 .--Haymo, Halberst. episc., CXVIII, 817 .--Rabanus Maurus, CVII, 676 - 726 ; CXI, 286 ad 308 .--S. Ado, archiepisc. Vienn., CXXIII, 23 .--Andreas, Bergom. presb., CLI, 1266 .--Hincmarus, Remens, archiepisc., CXXV, 1203 .--Anastasius Biblioth., CXXVII; CXXVIII; CXXIX, 511 .--Petrus Biblioth., CLI, 1279 .--Erkembertus monach., CXXIX, 745 seqq. --Sebastianus, Salmant. episc., ibid., 1111 .--Anonymus, Abeldense Chronicon, ibid., 1127 .--Regino, abb. Prum., CXXXII, 15 .--Radbodus, Traject. episc., ibid., 548 .--Dado, episc. Virdun., ibid., 779 .--Liutprandus, Cremon. episc., CXXXVI, 787 .--Helpericus, monach. Sangall., CXXXVII, 17 .--Widukindus, monac. Corbeien., ibid., 115 .--Benedictus S. Andr. monach., CXXXIX, 9.--Joannes, diac. Venet., ibid., 739 , 875 .--Thietmarus, Merseburg., episc., ibid., 1183 .--Alpertus monach., CXL, 453 .--Anonymi, CXLI, 443 .--Anonymus, S. Benign. Divion., ibid., 875 .--Odorannus monach., CXLII, 769 .--Hermannus Contractus, CXLIII, 55 .--Bertholdus, presb. Const., CXLVII, 343 .--Mariannus Scottus, ibid., 624.--Ebrardus, Watinensis monach., CXLIX, 1525 .--Hugo abb. Flaviniac., CLIV, 15 .--Ekkehardus, Uraug. episc., ibid., 459 .--Anonymus, monach. S. Huberti, ibid., 1337 .--Lupus Protospath., CLV, 121.--Sigebertus, Gemblac. monach., CLX, 9 .--Anonymus Polonus, ibid., 833.--Ivo Carnot., episc., CLXII, 611 .--Joannes monach. Bez, ibid., 861 .--Cosmas, Prag. decan., CLXVI, 9.--Franco, abb. Afflig., ibid., 813 .--Landulphus Junior, CLXXIII, 1249 .--Rupertus abb. Tuitiensis, CLXX, 671 .--Leo Marsicanus, et Petr. diac., CLXXIII, 440.--Falco Benevent., ibid., 1149.--Hariulfus, abb. Aldenburg., CLXXIV, 1212, 1451 .--Teulfus, monach. Mauriniac., CLXXX, 131 .--Godefridus Viterb., XC, 879 .--Robertus de Torrineio, abb., CCII, 1321 .--Helinandus, monach. Frig. Mont., CCXII, 771 .--Sicardus, episc. Cremon., CCXIII, 437.
 
 
-[0440] {#pl.221.0440}
+[440] {#pl.221.440}
 Remedia (pharmacia).--Tertullianus, I, 1248.--S. Ambrosius, XIV, 169 .--S. Hieronymus, XXIV, 396 .--S. Eugyppius, abb. Afric., LXII, 838 .--S. Isidorus Hispal., LXXXII, 193 .--S. Benedictus Crispus, episc. Mediol., LXXXIX, 369 seqq.
 Reptilia (zoologia).--Tertullianus, II, 121 seqq., 1036 , 1198 .--Lactantius, VI, 747 ; VII, 118 .--S. Ambrosius, XIV, 206 seqq. --S. Augustinus, XXXII, 891 ; XXXIV, 283 ; XLIV, 831 .--Eugyppius, abb. Afric., LXII, 588 , 815.--S. Isidorus Hispal., LXXXII, 442 .--S. Eugenius Tolet. episc., LXXXVII, 391 .--Rabanus Maurus, CXI, 228 .--S. Hildegardis abbatissa, CXCVII, 1339 .
 Saltatio (musica).--Tertullianus, I, 360, 362, 576, 649.
@@ -245,7 +244,7 @@ Stannum (mineralogia).--S. Isidorus Hispal., LXXXII, 589 .--Rabanus Maurus, CXI,
 Stellae (astronomia).--Tertullianus, II, 142, 143.--Lactantius, VI, 237 seqq., 279 , 280 , 307 , 354 .--S. Augustinus, XXXIV, 51 ; XLI, 500 , 697; XLII, 212 .--Aurelius Prudentius, poeta, LIX, 973 .--S. Isidorus Hispal., LXXXII, 177 seqq., LXXXIII, 994 , 997 .--V. Beda, XC, 206 .--Rabanus Maurus, CXI, 271 .--Honorius Augustod., ibid., 58 , 141- 146 .
 
 
-[0441] {#pl.221.0441}
+[441] {#pl.221.441}
 Stibium ( antimoine ).--S. Hieronymus, XXII, 553 .
 Superficies (geometria).--S. Augustin., XXXII, 1042 seqq. --Boetius Senator, LXIII, 1037 seqq. --S. Isidorus Hispal., LXXXII, 162 .--Silvester II, papa (Gerbertus), CXXXIX, 94 .--Franco Scholasticus, CXLIII, 1373.
 Sutoria ars.--Tertullianus, I, 670; II, 1043 seqq. --Lactantius, VI, 213 .--S. Isidorus Hispal., LXXXII, 704 .--Rabanus Maurus, CXI, 585 .
@@ -260,7 +259,7 @@ Venatio (zoologia).--Sulpicius Severus, presb., XX, 208 .--S. Paulinus, Nolanus 
 Ver (astronomia).--Tertullianus, II, 732 .--Minucius Felix, III, 286 .--Lactantius, VI, 280 .--S. Petrus Chrysologus, LII, 209.--Ennodius, episc. Ticin., LXIII, 312 seqq., 315 , 317.--S. Isidorus Hispal., LXXXIII, 974 .--V. Beda, XC, 283 .--Milo monach., CXXI, 983 .--Honorius Augustod., CLXXII, 154 .--Arnulfus Lexov., CCI, 196 .
 
 
-[0442] {#pl.221.0442}
+[442] {#pl.221.442}
 Vestificina et lanificium.--Tertullianus, I, 301, 302, 531, 685, 687 seqq.; II, 143, 892 seqq., 899, 910 seqq, 1030 seqq., 1038 seqq., 1044 seqq., 1046, 1048, 1050.--S. Cyprianus, IV, 439 seqq. --Lactantius, VI, 214 , 270 , 273 ; VII, 226 .--S. Hieronymus, XXII, 641 , 875 .--S. Augustinus, XXXIV, 74 , 451 ; XLV, 1357 .--Cassiodorus Senator, LXIX, 505 .--S. Isidorus Hispal., LXXXII, 683 , 696 .--Rabanus Maurus, CXI, 568 , ad 579 .--Hariulfus, abb. Aldenb., CLXXIV, 1257 .
 Vestificina sacra.--S. Hieronymus, XXII, 612 - 622 .--S. Angilbertus, abb., Centul., XCIX, 841 seqq. --Symphosius Amalarius, presb. Met., CV, 1093 seqq. --Rabanus Maurus, CXI, 568 .--Honorius Augustod., CLXXII, 604 - 616 .--Hariulfus, abb. Aldenb., CLXXIV, 1257 .
 Vinitoria ars (agricultura).--Tertullianus, I, 302 seqq, 1288.--Lactantius, VI, 213 .--S. Hieronymus, XXII, 599 , 537 , 554 , 818 , 819 , 1089 ; XXIV, 317.--Cassiodorus Senat., LXIX, 863 .--S. Isidorus Hispal., LXXXII, 716 .--Petrus, archiepisc. Blesens., CCVII, 1155.

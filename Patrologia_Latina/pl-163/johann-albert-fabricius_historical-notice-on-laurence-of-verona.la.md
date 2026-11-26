@@ -1,17 +1,17 @@
 ---
-id: pl.163.4784
-sigla: pl.163.historical-notice-on-laurence-of-verona
+id: pl.163.4784.la
+work: pl.163.4784
 title: "Historical notice on Laurence of Verona"
-work: "Historical notice on Laurence of Verona"
 creator: "Johann Albert Fabricius"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 163"
+authority-type: father
+edition: "PL 163"
 columns: "163"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4784.xml)"
 status: current
-anchors: "sigla.reference — {#pl.163.colN}"
+anchors: "migne-column — {#pl.163.colN}"
 ---
 
 # Historical notice on Laurence of Verona
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.163.colN}"
 **Author**: Johann Albert Fabricius  
 **Series**: PL 163  
 **Columns**: 163  
-
 [163] {#pl.163.163}
 Notitia historica
 NOTITIA HISTORICA IN LAURENTIUM(FABRIC., Bibl. med. et inf. lat., IV, 251)

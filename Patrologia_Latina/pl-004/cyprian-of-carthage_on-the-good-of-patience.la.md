@@ -1,25 +1,24 @@
 ---
-id: pl.004.3748
-sigla: pl.4.on-the-good-of-patience
+id: pl.004.3748.la
+work: pl.004.3748
 title: "On the Good of Patience"
-work: "On the Good of Patience"
 creator: "Cyprian of Carthage"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 4"
-columns: "4–0637C"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 4"
+columns: "4–637C"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3748.xml)"
 status: current
-anchors: "sigla.reference — {#pl.4.colN}"
+anchors: "migne-column — {#pl.4.colN}"
 ---
 
 # On the Good of Patience
 
 **Author**: Cyprian of Carthage  
 **Series**: PL 4  
-**Columns**: 4–0637C  
-
+**Columns**: 4–637C  
 [4] {#pl.4.4}
 De bono patientiae
 247 LIBER DE BONO PATIENTIAE.
@@ -29,185 +28,185 @@ ARGUMENTUM.
 Scripti hujus occasionem ita paucis exponit ipse Cyprianus sub finem Epist. ad Jubaianum: « Servatur a nobis patienter et leniter charitas animi, collegii honor, dilectionis vinculum, concordia sacerdotii. Propter hoc etiam nunc libellum de Bono Patientiae, quantum valuit nostra mediocritas, permittente Domino et inspirante, conscripsimus, quem ad te, pro mutua dilectione, transmisimus. » Postquam itaque initio, patientiam veram a falsa philosophorum distinxit, a patientia Dei, Christi ac justorum omnium, patientiam christianam commendat. Deinde non utilem modo, sed et necessariam illam esse, tum Scripturis, tum rationibus probat, exemplis item Job et Tobiae; et ut ex opposito sibi vitio magis patientiae bonum elucescat, impatientiae quantum malum sit prosequitur. Postremo vindictae cupiditatem vituperat, docetque Deo, juxta Scripturas, permittendam potius, quam nobis arrogandam ultionem. Si quo alio autem in libro hoc certe, Tertullianum imitatur, librum nempe ejus de Patientia. [PAMEL.]
 
 
-[0622C] {#pl.4.0622c}
+[622C] {#pl.4.622c}
 3 I. DE patientia locuturus, fratres dilectissimi, et utilitates ejus et commoda praedicaturus, unde potius incipiam quam quod nunc quoque ad audientiam vestram patientiam video esse necessariam, ut nec hoc ipsum quod auditis et discitis, sine patientia facere possitis. Tunc enim demum sermo 4 et ratio salutaris efficaciter discitur, si patienter quod dicitur audiatur. Nec invenio, fratres dilectissimi, inter caeteras coelestis disciplinae vias quibus ad consequenda divinitus praemia spei ac fidei nostrae secta dirigitur, quid magis sit 5 vel utilius ad vitam vel majus ad gloriam, quam ut qui praeceptis dominicis obsequio timoris ac devotionis innitimur, patientiam maxime tota observatione tueamur 6 .
 
 
-[0623A] {#pl.4.0623a}
+[623A] {#pl.4.623a}
 7 II. Hanc se sectari philosophi quoque 8 profitentur. Sed tam illic patientia falsa est, quam et falsa sapientia est. Unde enim vel sapiens esse vel patiens possit qui nec sapientiam nec patientiam Dei novit 9 ? quando ipse de his qui sibi sapere in mundo videntur moneat et dicat: Perdam sapientiam sapientium, et prudentiam prudentium reprobabo (Isa. XXIX, 14) . Item beatus apostolus Paulus, plenus Spiritu sancto et vocandis formandisque 10 Gentibus missus, contestetur et instruat dicens: Videte ne quis vos depraedetur per philosophiam et inanem fallaciam, secundum traditionem hominum, secundum elementa mundi, et non secundum Christum, quia in ipso habitat omnis plenitudo divinitatis (Coloss. II, 8) . Et alio loco: Nemo se, inquit, decipiat. Si quis se putat sapientem esse in vobis, mundo huic stultus fiat, ut fiat sapiens. Sapientia enim mundi hujus stultitia est apud Deum. Scriptum est enim: Reprehendam 11 sapientes in astutia ipsorum. Et iterum: Cognovit Dominus 12 cogitationes sapientium, quia sunt stultae (I Cor. III, 18-20) . Quare, si sapientia illic vera non est, esse non potest et vera patientia. Nam si sapiens 13 ille est qui est humilis et mitis, philosophos autem nec humiles videmus esse nec mites, sed sibi multum placentes, et hoc ipso quod sibi placeant Deo displicentes, apparet illic 14 veram non esse patientiam ubi sit insolens affectatae libertatis audacia et exerti ac seminudi pectoris inverecunda jactantia.
 
 
-[0623C] {#pl.4.0623c}
+[623C] {#pl.4.623c}
 15 III. Nos autem, fratres dilectissimi, qui philosophi non verbis sed factis sumus, nec vestitu sapientiam, sed veritate praeferimus, qui virtutum conscientiam magis quam jactantiam novimus, qui non loquimur magna sed vivimus, quasi servi 16 et cultores Dei, patientiam quam magisteriis coelestibus discimus obsequiis spiritalibus praebeamus. Est enim nobis cum Deo virtus ista communis. Inde patientia incipit, inde claritas ejus et dignitas caput sumit. Origo et magnitudo patientiae Deo auctore procedit. Diligenda res homini quae Deo chara 17 est: bonum quod amat majestas divina commendat. Si dominus nobis et pater Deus est, sectemur patientiam domini pariter et patris: quia et servos oportet esse obsequentes, et filios non decet esse degeneres.
 
 
-[0624A] {#pl.4.0624a}
+[624A] {#pl.4.624a}
 18 IV. Qualis vero in Deo et quanta patientia, 248 quod, in contumeliam suae majestatis et honoris instituta ab hominibus profana templa et terrena figmenta et sacra sacrilega patientissime sustinens, super bonos et malos aequaliter facit diem nasci et lumen solis oboriri, et cum imbribus terras rigat, nemo a beneficiis ejus excluditur quominus justis similiter et injustis indiscretas pluvias largiatur! Videmus inseparabili aequalitate patientiae nocentibus et innoxiis, religiosis et impiis, gratias agentibus et ingratis, Dei nutu tempora obsequi, elementa famulari, spirare ventos, fontes fluere, grandescere copias messium 19 , fructus maturescere vinearum, exuberare pomis arbusta, nemora frondescere, prata florere. Et cum crebris immo continuis exacerbetur offensis Deus, indignationem suam temperat, et praestitutum semel retributionis diem patienter exspectat. Cumque habeat in potestate vindictam, mavult diu tenere patientiam, sustinens scilicet clementer et differens, ut, si fieri potest, multum malitia protracta aliquando mutetur, et homo in errorum et scelerum contagione volutatus vel sero ad Deum convertatur, ipso monente et dicente: Nolo mortem morientis, quantum ut revertatur et vivat (Ezech. XXXIII, 11) . Et iterum: Revertimini ad me, dicit Dominus (Malach. III, 7) . Et iterum: Revertimini ad Dominum Deum vestrum, quoniam misericors et pius et patiens et multae miserationis, et qui sententiam flectat adversus malitias irrogatas 20 (Joel II, 13) . Quod item beatus apostolus Paulus commemorans et peccatorem ad poenitentiam revocans, proponit et dicit: An numquid opulentiam bonitatis ejus et sustinentiam et patientiam contemnis 21 , ignorans quoniam patientia et bonitas Dei ad poenitentiam te adducit? Tu autem, secundum duritiam tuam et cor impoenitens, thesaurizas tibi iram in die irae 22 et revelationis justi judicii Dei, qui reddet unicuique secundum opera sua (Rom. II, 4-6) . Justum judicium Dei dixit esse, quia serum est, quia diu multumque differtur, ut homini ad vitam longa Dei patientia consulatur. Tunc repraesentatur poena impio et peccatori, quando jam non potest poenitentia prodesse peccati 23 .
 
 
-[0625A] {#pl.4.0625a}
+[625A] {#pl.4.625a}
 24 V. Atque ut plenius intelligere possimus, fratres dilectissimi, quia patientia Dei res est, et quisquis lenis et patiens et mitis est, Dei Patris imitator est, cum in Evangelio suo Dominus praecepta in salutem daret, et divina monita depromens ad perfectum 25 discipulos 26 erudiret, posuit et dixit: Audistis quia dictum est: Diliges proximum tuum 27 , et odio habebis inimicum tuum. Ego autem dico vobis: Diligite inimicos vestros, et orate pro eis qui vos persequuntur, ut sitis filii Patris vestri qui in coelis est, qui solem suum oriri facit super bonos et malos, et pluit super justos et injustos. Si enim dilexeritis eos qui vos diligunt, quam mercedem habebitis? Nonne sic et publicani faciunt 28 ? Et si salutaveritis fratres vestros tantum? quid amplius facitis 29 ? Nonne et ethnici idipsum faciunt. Estote itaque 30 vos perfecti? sicut Pater vester 31 coelestis perfectus est (Matth. V, 43-48) . Sic perfectos dixit fieri Dei filios, sic consummari ostendit et docuit coelesti nativitate reparatos, si patientia Dei Patris maneat in nobis, si similitudo divina, quam peccato 32 Adam perdiderat, manifestetur et luceat in actibus nostris. Quae gloria est similem Deo fieri! qualis et quanta felicitas habere in virtutibus quod divinis laudibus possit aequari!
 
 
-[0625C] {#pl.4.0625c}
+[625C] {#pl.4.625c}
 33 VI. Nec hoc, fratres dilectissimi, Jesus Christus Deus et Dominus noster tantum verbis docuit, sed implevit et factis. Et quia ad hoc descendisse se dixerat ut voluntatem Patris faceret 34 , inter caetera mirabilia 35 virtutum suarum quibus indicia divinae majestatis expressit, paternam quoque patientiam tolerantiae tenore servavit. Omnes denique 36 actus 249 ejus ab ipso statim adventu patientia comite signantur 37 , quod primum 38 de illa sublimitate coelesti ad terrena descendens non aspernatur Dei Filius carnem hominis induere et, cum peccator ipse non esset, aliena peccata portare. Immortalitate interim posita, fieri se et mortalem patitur, ut innocens pro nocentium salute perimatur 39 . Dominus baptizatur a servo; et, remissam peccatorum daturus, ipse non dedignatur lavacro regenerationis corpus abluere. Diebus quadraginta jejunat, per quem caeteri saginantur: esurit et famem sentit, ut qui in fame sermonis et gratiae fuerant coelesti pane saturentur. Cum diabolo tentante congreditur, et inimicum tantum vicisse contentus, nihil ultra verba conatur. Discipulis non ut servis dominica potestate praefuit, sed benignus et mitis fraterna eos charitate dilexit. Dignatus est etiam pedes Apostolorum lavare, ut, dum circa servos talis est dominus, exemplo suo doceret qualis circa compares et aequales debeat esse conservus. Nec mirandum 40 quod circa compares obaudientes 41 talis extiterit qui Judam potuit usque ad extremum longa patientia sustinere, cibum cum inimico capere 42 , hostem domesticum scire nec palam ostendere, traditoris osculum non recusare. In Judaeis vero tolerandis aequanimitas quanta et quanta patientia! incredulos ad fidem suadendo flectere, obsequio ingratos fovere, contradicentibus respondere leniter, superbos sustinere clementer, humiliter persequentibus cedere, Prophetarum interfectores et adversum Deum semper rebelles usque ad crucis et passionis horam velle colligere.
 
 
-[0626C] {#pl.4.0626c}
+[626C] {#pl.4.626c}
 43 VII. Sub ipsa autem passione et cruce, priusquam ad crudelitatem necis et effusionem sanguinis veniretur, quae conviciorum probra patienter audita, quae contumeliarum tolerata ludibria, ut insultantium sputamina 44 exciperet, qui sputo suo caeci oculos paulo ante formasset; et in cujus nomine a servis nunc ejus diabolus cum angelis suis flagellatur, flagella ipse pateretur; coronaretur spinis qui martyres floribus coronat aeternis, palmis in faciem verberaretur qui palmas veras vincentibus tribuit, spoliaretur veste terrena qui indumento immortalitatis caeteros vestit, cibaretur felle qui cibum coelestem dedit, aceto potaretur qui salutare poculum 45 propinavit! Ille innocens, ille justus, immo innocentia ipsa et ipsa 46 justitia, inter facinorosos deputatur, et testimoniis falsis veritas premitur, judicatur judicaturus, et Dei Sermo ad victimam tacens ducitur. Et cum ad crucem Domini confundantur sidera, elementa turbentur, contremiscat terra, nox diem claudat, sol, ne Judaeorum facinus aspicere cogatur, et radios et oculos suos subtrahat, ille non loquitur, nec movetur, nec majestatem suam sub ipsa saltem passione profitetur. Usque ad finem perseveranter ac jugiter tolerantur omnia, ut consummetur in Christo plena et perfecta patientia.
 
 
-[0627B] {#pl.4.0627b}
+[627B] {#pl.4.627b}
 VIII. Et post ista omnia 47 , adhuc interfectores suos, si conversi ad eum venerint, suscipit; et patientia salutari ad conservandum benignus et patiens 48 , Ecclesiam suam nemini claudit. Illos adversarios, illos blasphemos, illos nominis sui semper inimicos, si poenitentiam delicti agant, si admissum facinus agnoscant, non solum ad indulgentiam criminis, sed et ad praemium regni coelestis admittit. Quid potest patientius, quid benignius dici? Vivificatur Christi sanguine etiam qui fudit sanguinem Christi. Talis est Christi ac tanta patientia; quae nisi talis ac tanta existeret, Paulum quoque apostolum Ecclesia non haberet.
 
 
-[0628A] {#pl.4.0628a}
+[628A] {#pl.4.628a}
 IX. Quod si et nos, fratres dilectissimi, in Christo sumus, si ipsum induimus, 250 si ipse est salutis nostrae via, qui Christum vestigiis salutaribus sequimur, per Christi exempla gradiamur, sicut Joannes apostolus instruit dicens: Qui dicit se in Christo manere, debet quomodo ille ambulavit et ipse ambulare (I Joa. II, 6) . Item Petrus, super quem Ecclesia Domini dignatione fundata est, in Epistola sua ponit et dicit: Christus passus est pro nobis, relinquens vobis 49 exemplum, ut sequamini vestigia ejus; qui peccatum non fecit, nec dolus inventus est in ore ejus; qui cum malediceretur, non remaledicebat 50 , cum pateretur 51 non comminabatur; tradebat autem se judicanti se injuste 52 (I Pet. II. 21) .
 
 
-[0628B] {#pl.4.0628b}
+[628B] {#pl.4.628b}
 53 X. Invenimus denique et Patriarchas et Prophetas et justos omnes, qui figuram Christi imagine praeeunte portabant, nihil magis custodisse in laude virtutum suarum quam quod patientiam forti et stabili aequanimitate tenuerunt. Sic Abel 54 originem martyrii et passionem justi 55 hominis initians primus et dedicans adversus fratrem fratricidam 56 non resistit nec reluctatur, sed humilis et mitis patienter occiditur. Sic Abraham Deo credens et radicem ac fundamentum fidei primus instituens, tentatus in filio, non dubitat neque cunctatur, sed praeceptis Dei tota patientia devotionis obsequitur. Et Isaac, ad hostiae Dominicae similitudinem praefiguratus, quando a patre immolandus offertur, patiens invenitur. Et Jacob, fugatus a fratre de terra sua patienter excedit, et majore patientia postmodum supplex adhuc magis impium et persecutorem muneribus pacificis ad concordiam redigit. Joseph, venundatus a fratribus et relegatus 57 , non tantum patienter ignoscit, sed et gratuita frumenta 58 venientibus largiter 59 et clementer impertit. Moyses ab ingrato et perfido populo contemnitur frequenter et pene lapidatur, et tamen lenis et patiens pro eisdem Dominum deprecatur. In David vero, ex quo secundum carnem Christi nativitas oritur, quam magna et mira et christiana patientia, habuisse 60 in manu saepe ut Saul regem persequentem se et interficere concupiscentem posset occidere, et tamen subditum sibi et traditum maluisse servare, nec rependisse inimico vicem, sed occisum adhuc insuper et vindicasse! Tot denique Prophetae interfecti, tot martyres gloriosis mortibus honorati, qui omnes ad coelestes coronas patientiae laude venerunt. Neque enim potest accipi dolorum et passionum corona, nisi praecedat in dolore et passione patientia.
 
 
-[0629B] {#pl.4.0629b}
+[629B] {#pl.4.629b}
 61 XI. Quam sit autem patientia utilis et necessaria, fratres dilectissimi, ut manifestius possit et plenius nosci, Dei sententia cogitetur quam in origine statim mundi et generis humani Adam, praecepti immemor et datae legis transgressor, accepit 62 . Tunc sciemus quam patientes esse in isto saeculo debeamus, qui sic nascimur ut pressuris istic et conflictationibus laboremus: Quia audisti, inquit, vocem mulieris tuae, et manducasti ex illa arbore de qua sola praeceperam tibi ne manducares 63 , maledicta terra erit in omnibus operibus tuis: in tristitia et gemitu edes ex ea omnibus diebus vitae tuae, spinas et tribulos ejiciet tibi 64 , et edes pabulum agri; in sudore vultus tui edes panem tuum donec revertaris in terram de qua sumptus es; quia terra es, et in terram ibis (Gen. III, 17 sqq.) . Hujus sententiae vinculo colligati omnes et constricti sumus, donec, expuncta 65 morte, de isto saeculo recedamus. In tristitia et gemitu simus necesse est omnibus diebus vitae nostrae, edamus panem necesse est cum sudore et labore.
 
 
-[0630A] {#pl.4.0630a}
+[630A] {#pl.4.630a}
 66 XII. Unde unusquisque nostrum cum nascitur 67 et hospitio mundi hujus excipitur, initium sumita a lacrymis, et quamvis adhuc omnium nescius et ignarus, nihil aliud novit in illa psa prima nativitate quam flere. Providentia naturali lamentatur, 251 vitae mortalis 68 anxietates et labores et procellas mundi quas ingreditur, in exordio statim suo ploratu et gemitu rudis anima testatur. Sudatur enim quamdiu istic vivitur et laboratur. Nec sudantibus et laborantibus possunt alia magis quam patientiae subvenire solatia: quae cum apta sint et necessaria in isto mundo universis, tum magis nobis, qui diabolo impugnante plus quatimur; qui, in acie quotidie stantes, inveterati et exercitati hostis colluctationibus fatigamur; quibus, praeter varias et assiduas tentationum pugnas, in persecutionum quoque certamine patrimonia relinquenda sunt, subeundus carcer 69 , portandae catenae, animae impendendae, gladius, bestiae, ignes, cruces, omnia denique tormentorum ac poenarum genera fide et virtute patientiae perferenda, Domino ipso instruente et dicente: Haec locutus sum vobis ut in me pacem habeatis: in mundo autem pressuram habebitis, sed fidite 70 , quoniam ego vici mundum (Joan. XVI, 33) . Si autem qui diabolo et mundo renuntiavimus, pressuras et infestationes diaboli et mundi crebrius ac violentius patimur, quanto magis patientiam tenere debemus, qua adjutrice et comite omnia infesta toleremus?
 
 
-[0630B] {#pl.4.0630b}
+[630B] {#pl.4.630b}
 71 XIII. Domini et magistri nostri 72 salutare praeceptum est: Qui toleraverit 73 , inquit, usque ad finem, hic salvus erit (Matth. X, 22) . Et iterum; Si permanseritis, inquit, in verbo meo, vere discipuli mei eritis 74 , et cognoscetis veritatem, et veritas liberabit vos (Joan. VIII, 31) . Tolerandum et perseverandum est, fratres dilectissimi, ut, ad spem veritatis et libertatis admissi, ad veritatem et libertatem ipsam pervenire possimus; quia hoc ipsum quod Christiani sumus, fidei et spei res est; ut autem spes et fides ad fructum sui possint pervenire, patientia opus est. Non enim praesentem gloriam sequimur, sed futuram, secundum quod et Paulus 75 apostolus monet dicens: Spe salvati sumus 76 . Spes autem quae videtur non est spes: quod enim videt quis quid sperat? Si autem quod non videmus speramus 77 , per patientiam exspectamus (Rom. VIII, 24) . Propterea exspectatio et patientia necessaria est ut id quod coepimus impleamus, et quod credimus et speramus Deo repraesentante 78 capiamus. Denique alio in loco idem apostolus justos et operantes et divini foenoris incremento coelestes thesauros sibi recondentes ut patientes quoque sint instruit et docet dicens: Ergo, dum tempus habemus operemur quod bonum est ad omnes, maxime vero ad domesticos fidei. Bonum autem facientes non deficiamus; tempore enim suo metemus 79 (Gal. VI, 9) . Admonet ne quis impatiens in operatione deficiat, ne quis tentationibus aut avocatus aut victus in medio laudis et gloriae itinere desistat, et pereant praeterita, dum quae coeperant desinunt esse perfecta, sicut scriptum est: Justitia justi non liberabit eum in quacumque die exerraverit (Ezech. XXXIII, 12) . Et iterum: Tene quod habes, ne alius accipiat coronam tuam (Apoc. III, 11) . Quae vox adhortatur patienter et fortiter perseverare, ut qui ad coronam laude jam proxima nititur 80 , durante patientia coronetur.
 
 
-[0631B] {#pl.4.0631b}
+[631B] {#pl.4.631b}
 81 XIV. Patientia autem, fratres dilectissimi, non tantum bona custodit, sed et repellit adversa. Spiritui sancto favens et coelestibus ac divinis cohaerens contra facta carnis et corporis, quibus anima expugnatur et capitur 82 , virtutum suarum propugnaculo reluctatur. Inspiciamus denique pauca de multis, ut de paucis intelligantur et caetera. Adulterium, fraus, homicidium, mortale crimen est. Sit fortis et stabilis in corde patientia 83 ; et nec adulterio sanctificatum corpus et Dei templum polluitur, nec justitiae dicata innocentia contagione fraudis inficitur, nec post gestatam Eucharistiam 84 manus gladio et cruore maculatur.
 
 
-[0631C] {#pl.4.0631c}
+[631C] {#pl.4.631c}
 XV. Charitas fraternitatis vinculum est, fundamentum252 pacis, tenacitas ac firmitas unitatis, quae et spe et fide major est, quae et opera et martyria praecedit, quae nobiscum semper aeterna apud Deum in regnis 85 coelestibus permanebit. Tolle illi patientiam, et desolata non durat. Tolle illi sustinendi tolerandique substantiam, et nullis radicibus ac viribus perseverat. Apostolus denique, cum de charitate loqueretur, tolerantiam illi et patientiam junxit. Charitas, inquit, magnanima est, charitas benigna est, charitas non aemulatur, non inflatur, non irritatur, non cogitat malum 86 , omnia diligit, omnia credit, omnia sperat, omnia sustinet (I Cor. XIII, 4-7) . Ostendit inde illam perseverare tenaciter posse quod noverit omnia sustinere. Et alio in loco: Sustinentes, inquit, invicem in dilectione, satis agentes servare unitatem spiritus in conjunctione pacis (Ephes. IV, 2) . Probavit nec unitatem servari posse nec pacem nisi se invicem fratres mutua tolerantia foveant, et concordiae vinculum patientia intercedente custodiant.
 
 
-[0632B] {#pl.4.0632b}
+[632B] {#pl.4.632b}
 87 XVI. Quid deinde, ut non jures neque maledicas, ut tua ablata non repetas, ut, accepta alapa, et alteram maxillam verberanti praebeas, ut fratri in te peccanti non tantum septies, sed septuagies septies 88 , sed et omnia omnino peccata dimittas, ut diligas inimicos tuos, ut pro adversariis et persecutoribus precem facias? Porisne 89 ista perficere 90 , nisi patientiae et tolerantiae teneas firmitatem? Quod factum videmus in Stephano 91 ; qui, cum a Judaeis vi et lapidibus necaretur, non sibi vindictam, sed interfectoribus veniam postulabat dicens: Domine, ne statuas illis hoc peccatum (Act. VII, 59) . Sic esse oportuit primum martyrem Christi, qui martyres secuturos gloriosa morte praecurrens, non tantum Dominicae passionis praedicator esset 92 , sed et patientissimae lenitatis imitator. Quid dicam de ira, de discordia, de simultate, quae in Christiano esse non debent? Sit patientia in pectore, et haec illic locum habere non possunt; aut si adire tentaverint, cito exclusa discedunt, ut domicilium pacificum perseveret in corde ubi Deum pacis delectet habitare. Admonet denique Apostolus et docet dicens 93 : Nolite contristare Spiritum sanctum Dei, in quo signati estis in diem redemptionis 94 . Omnis amaritudo et ira et indignatio et clamor et blasphemia auferatur a vobis (Ephes. IV, 30) . Si enim Christianus a furore et contentione carnali, tamquam de maris turbinibus, excessit, et tranquillus ac lenis in portu Christi esse jam coepit, nec iram nec discordiam debet intra pectus admittere, cui nec malum pro malo reddere liceat nec odisse.
 
 
-[0633A] {#pl.4.0633a}
+[633A] {#pl.4.633a}
 XVII. Necnon ad varia quoque carnis incommoda et crebros corporis durosque cruciatus, quibus humanum genus quotidie fatigatur et quatitur, patientia necessaria est. Nam, cum in illa prima transgressione praecepti firmitas corporis cum immortalitate discesserit, et cum morte infirmitas venerit, nec possit firmitas recipi nisi cum recepta et immortalitas fuerit, oportet in hac fragilitate atque infirmitate corporea 95 luctari semper et congredi. Quae luctatio et congressio non nisi patientiae viribus potest sustineri. Examinandis autem nobis atque explorandis 96 diversi importantur dolores, et multiplex tentationum qualitas irrogatur, de jacturis facultatum, de ardoribus febrium, de cruciatibus vulnerum, de amissione charorum. Nec aliud magis 97 inter injustos discernit et justos, quam quod in adversis per impatientiam queritur et blasphemat injustus, patientia justus 98 probatur, sicut scriptum est: In dolore sustine, et in humilitate tua patientiam habe, quoniam in igne probatur aurum et argentum 99 (Eccli. II, 4) .
 
 
-[0633C] {#pl.4.0633c}
+[633C] {#pl.4.633c}
 100 XVIII. Sic Job examinatus est et probatus et ad summum fastigium laudis patientiae virtute 253 provectus. Quanta adversus eum diaboli jacula emissa, quanta admota tormenta! Jactura rei familiaris infligitur, numerosae sobolis orbitas irrogatur. Dives in censu dominus, et in liberis pater ditior, nec dominus repente nec pater est. Accedit vulnerum vastitas, et tabescentes ac fluentes artus edax quoque vermium poena consumit. Ac, ne quid omnino remaneret quod non Job in suis tentationibus experiretur, armat diabolus et uxorem, illo antiquo nequitiae suae usus ingenio, quasi omnes per mulierem decipere posset et fallere, quod fecit in mundi origine; nec tamen Job gravibus ac densis conflictationibus frangitur quominus inter illas angustias et pressuras suas Dei benedictio 101 victrice patientia praedicetur. Tobias quoque, post justitiae et misericordiae suae opera magnifica, luminum amissione tentatus, in quantum patienter caecitatem pertulit, in tantum granditer Deum patientiae laude promeruit.
 
 
-[0634A] {#pl.4.0634a}
+[634A] {#pl.4.634a}
 102 XIX. Atque, ut magis, fratres dilectissimi, patientiae bonum luceat, quid mali 103 e contrario impatientia importet consideremus. Nam, ut patientia bonum Christi est, sic e contra impatientia diaboli malum 104 ; et sicut in quo habitat et manet Christus, patiens invenitur, ita impatiens semper existit cujus mentem diaboli nequitia possidet. Exordia denique ipsa videamus. Diabolus hominem 105 ad imaginem Dei factum impatienter tulit: inde et periit primus et perdidit. Adam, contra coeleste praeceptum, cibi lethalis impatiens, in mortem cecidit, nec acceptam divinitus gratiam patientia custode servavit; et ut fratrem Cain perimeret, sacrificii ejus et muneris impatiens fuit; et quod Esau de majoribus ad minora descendit, primatus suos per impatientiam lentis 106 amisit. Quid Judaïcus populus circa beneficia divina perfidus et ingratus, nonne quod a Deo primum recessit, impatientiae crimen fuit, dum Moysi cum Deo 107 colloquentis moras non potest ferre, profanos deos ausus est postulare 108 , ut itineris sui duces nuncuparet 109 caput bubulum et terrestre figmentum; nec umquam ab eadem impatientia destitit, quominus, semper docilitatis et divinae admonitionis impatiens, Prophetas suos et justos quosque perimendo, ad crucem quoque et ad sanguinem Domini prosiliret. Impatientia etiam 110 in Ecclesia haereticos facit, et, ad Judaeorum similitudinem, contra Christi pacem et charitatem rebelles ad hostilia et furiosa odia compellit. Et, ne longum sit singula recensere, omnia omnino quae patientia operibus suis aedificat ad gloriam, impatientia destruit ad ruinam.
 
 
-[0634C] {#pl.4.0634c}
+[634C] {#pl.4.634c}
 XX. Quare, fratres dilectissimi, et bonis patientiae et impatientiae malis diligenter expensis, patientiam, per quam in Christo manemus, ut venire cum Christo ad Deum possimus 111 , plena observatione teneamus; quae copiosa et multiplex non augusto fine concluditur, nec brevibus terminis coercetur. Late patet patientiae virtus; et ubertas ejus et largitas de unius quidem nominis fonte proficiscitur, sed, exundantibus venis, per multa gloriarum itinera diffunditur; nec proficere aliquid in actibus nostris potest ad consummandam laudem, nisi inde consummationis accipiat firmitatem 112 . Patientia est quae nos Deo et commendat et servat. Ipsa est quae iram temperat, quae linguam fraenat, mentem gubernat, pacem custodit, disciplinam regit, libidinis impetum frangit, tumoris violentiam comprimit, incendium simultatis extinguit, coercet potentiam divitum, inopiam pauperum refovet, tuetur in virginibus beatam integritatem, in viduis laboriosam castitatem, in conjunctis et maritatis individuam charitatem. Facit 254 humiles in prosperis, in adversis fortes 113 , contra injurias et contumelias mites. Docet delinquentibus cito ignoscere; si ipse delinquas, diu et multum rogare. Tentationes expugnat, persecutiones tolerat, passiones et martyria consummat. Ipsa est quae fidei nostrae fundamenta firmiter munit: ipsa est quae incrementa spei sublimiter provehit 114 . Ipsa actum 115 dirigit, ut tenere possimus viam Christi, dum per ejus tolerantiam gradidimur: ipsa efficit ut perseveremus filii Dei, dum patientiam Patris imitamur.
 
 
-[0635B] {#pl.4.0635b}
+[635B] {#pl.4.635b}
 116 XXI. Sed, quoniam plurimos scio, fratres dilectissimi, vel pondere injuriarum angentium vel dolore de iis qui adversum se grassantur et saeviunt, vindicari velociter cupere, nec illud in extrema 117 parte reticendum est, ut, in istis fluctuantis mundi turbinibus et Judaeorum sive gentilium et haereticorum quoque persecutionibus constituti, patienter exspectemus ultionis diem, nec ad vindictam doloris nostri querula festinatione properemus, cum scriptum sit: Exspecta me, dicit Dominus, in die resurrectionis meae 118 in testimonium, quoniam judicium meum ad congregationes gentium, ut excipiam reges et effundam super eos iram meam (Soph. III, 8) . Exspectare nos jubet Dominus 119 et futurae ultionis diem forti patientia sustinere. Qui et in Apocalypsi loquitur dicens: Ne signaveris verba prophetiae libri hujus, quia jam tempus in proximo est ut et ii qui perseverant nocere noceant, et qui in sordibus est sordescat adhuc, justus autem adhuc justiora faciat, similiter et qui sanctus est 120 , sanctiora. Ecce venio cito, et merces mea mecum est, reddere unicuique secundum facta sua (Apoc. XXII, 10-12) . Unde etiam clamantes martyres et ad vindictam suam, dolore erumpente, properantes exspectare adhuc jubentur et temporibus consummandis implendisque martyribus praebere patientiam: Et cum aperuisset, inquit, quintum sigillum 121 , vidi sub ara Dei animas occisorum propter verbum Dei et martyrium suum, et clamaverunt voce magna dicentes: Quousque, Domine sanctus et verus, non judicas et vindicas sanguinem nostrum de iis qui in terris inhabitant? Et datae sunt eis singulae stolae albae 122 , et dictum est eis ut requiescerent brevi adhuc tempore, donec impleatur numerus conservorum et fratrum eorum qui postea 123 occidentur exemplo ipsorum (Apoc. VI, 9-11) .
 
 
-[0636B] {#pl.4.0636b}
+[636B] {#pl.4.636b}
 XXII. Quando autem veniat sanguinis justi divina vindicta, declarat per Malachiam prophetam 124 Spiritus sanctus dicens: Ecce dies Domini venit ardens velut clibanus; eruntque omnes alienigenae et omnes iniqui stipula 125 , et succendet 126 illos adveniens dies, dicit Dominus (Malach. IV, 1) . Quod item legimus in Psalmis, ubi Dei judicis praedicatur adventus censurae suae majestate venerandus: Deus manifestus veniet, Deus noster, et non silebit. Ignis ante eum ardebit, et in circuitu ejus procella nimia 127 , Advocabit 128 coelum sursum et terram deorsum, ut separet populum suum. Colligite illi justos ejus, eos qui disponunt testamentum ejus in sacrificiis; et annuntiabunt 129 coeli justitiam ejus, quoniam Deus judex est (Psal. XLIX, 3-6) . Et Esaias 130 eadem praenuntiat dicens: Ecce enim Dominus sicut ignis veniet, et sicut procella currus ejus, retribuere in ira vindictam. In igne enim Domini judicabuntur, et in gladio ejus vulnerabuntur (Isa. LXVI, 15) . Et iterum: Dominus Deus virtutum prodibit et comminuet bellum, excitabit certamen 131 , et clamabit super inimicos suos cum fortitudine. Tacui, numquid semper tacebo (Isa. XLII, 13) ?
 
 
-[0637A] {#pl.4.0637a}
+[637A] {#pl.4.637a}
 XXIII. Quis autem est hic qui tacuisse se prius dicit et non semper tacebit? Utique ille qui sicut ovis ad victimam ductus est, et sicut agnus coram tondente se 132 , sine voce non aperuit os suum 133 ; utique ille qui non clamavit, neque in plateis vox ejus audita est; utique ille qui non fuit contumax, neque contradixit, cum dorsum suum poneret ad flagella et maxillas253 ad palmas, faciem autem suam non avertit a foeditate sputorum; utique ille qui, cum accusaretur a sacerdotibus et senioribus, nihil respondit et, admirante Pilato, patientissimum silentium 134 tenuit. Hic est qui 135 , cum in passione tacuerit 136 , in ultione postmodum non tacebit. Hic est Deus noster, id est, non omnium, sed fidelium et credentium Deus, qui, cum in secundo adventu manifestus 137 venerit, non silebit. Nam, cum in humilitate prius fuerit occultus, veniet in potestate manifestus.
 
 
-[0637B] {#pl.4.0637b}
+[637B] {#pl.4.637b}
 XXIV. Hunc exspectemus, fratres dilectissimi, judicem et vindicem nostrum, Ecclesiae suae populum et ab initio mundi justorum omnium 138 numerum secum pariter vindicaturum. Qui ad vindictam 139 suam nimium festinat et properat, consideret quia necdum vindicatus est ipse qui vindicat. Pater Deus praecepit Filium suum adorari, et apostolus Paulus, divini praecepti memor, ponit et dicit: Deus, exaltavit illum, et donavit illi nomen quod est super omne nomen 140 , ut in nomine Jesu omne genu flectatur 141 coelestium, terrestrium et infernorum (Philip. II, 9, 10) . Et in Apocalypsi Angelus Joanni volenti adorare se resistit et dicit 142 : Vide ne feceris, quia conservus tuus sum et fratrum tuorum. Jesum Dominum adora 143 (Apoc., XXII, 9) . Qualis Dominus Jesus et quanta patientia ejus! ut qui in coelis adoratur, necdum vindicetur in terris. Hujus patientiam, fratres dilectissimi, in persecutionibus et passionibus nostris cogitemus. Hujus adventui plenum exspectationis obsequium praebeamus. Nec defendi ante Dominum servi irreligiosa et inverecunda festinatione 144 properemus. Insistamus potius 145 et elaboremus 146 et toto corde vigilantes 147 atque ad omnem tolerantiam stabiles Dominica praecepta servemus; ut, cum ille irae et vindictae dies venerit, non cum impiis et peccatoribus puniamur, sed cum justis et Deum timentibus honoremur 148 .
 
 
-[4] {#pl.4.4}
+[4] {#pl.4.4.2}
 De Patientia Bod. 4. Lin. August.
 
 
-[0621D] {#pl.4.0621d}
+[621D] {#pl.4.621d}
 DE BONO PATIENTIAE.--Hujus sui operis mentionem facit Cyprianus in calce Epistolae ad Jubaianum, pag. 137. Ejusdem argumenti librum scripsit Tertullianus. Item Augustinus. Etiam quidam Paulus episcopus olim scripsit, ut testatur Gennadius, librum de Patientia.
 
 
-[0622D] {#pl.4.0622d}
+[622D] {#pl.4.622d}
 I.-- Fidei nostrae secta. Supra Epist. XXII, p. 32: Humilitate ac timore sectae nostrae verecundus. Item in Epistola ad Quirinum praefixa libris Testimoniorum pag. 274: Quaedam capitula ad religiosam sectae nostrae disciplinam pertinentia. Sermo Domini Bod. 4. Aliquid magis vel utile ad vitam, vel magis ad gloriam esse necessarium Bod. 4. Teneamus Pem. Voss. 1.
 
 
-[0623D] {#pl.4.0623d}
+[623D] {#pl.4.623d}
 II.-- Sapientia hujus mundi. Hanc Pauli apostoli sententiam Celsus malevolo adversum Christianos animo vertebat in contrarium sensum, dicendo illos vulgo jactare malam rem esse in vita sapientiam, bonam vero stultitiam. Quod Origenes adversus eum scribens, ait esse meram sycophantiam, uti revera est, cum sit expresse contra verba Apostoli. Philosophi quique Ver. Novit: quomodo et Lam. Ebor. NC 1. Servandisque gentibus Lin. Comprehendam Voss. 1. Reprehendens Pem. Lin. Voss. 2. NC. 2. Reprehendes Sup. l. III ad Quir. c. 69. Deus Saris. Ver. Nam utique si patiens Lam. Ebor. NC. 1. Pem. Ar. MR. Thu. Foss. Sapiens Rigalt. Illic non esse patientiam Lam. Ebor. Lin. Bod. 1, 2, 3, 4.
 587 III.-- Non loquimur magna. Minutius Felix: Nos non habitu sapientiam, sed mente praeferimus. Non loquimur magna, sed vivimus. Ut servi Saris. Quia servi Bod. 4. Chara est, ac bonum Bod. 1.
 
 
-[0624D] {#pl.4.0624d}
+[624D] {#pl.4.624d}
 IV.-- Maturescere. Ita veteres editiones et sex libri veteres. Quae lectio sane optima est. Alia, quae habet mitescere, quam Erasmus invexit, bona etiam est, et habet plures libros veteres consentaneos.
 Mavult diu tenere. Supra Epist. IX, pag. 18: Diu patientiam meam tenui. Ruricius lib. II, Epist. 4: Tenenda est in tentatione patientia.
 Revertimini ad me. Hoc segmentum, quod habetur in editionibus antiquis, Manutiana sustulit; Morellius reposuit. Recte sane; exstat enim in octo libris veteribus.
 Sustinentiam et patientiam. Dubitari non potest quin haec emendatio certa sit, cum ita legatur in capite 35 libri III Testimoniorum, in octodecim codicibus nostris, in septem Anglicanis et in excerptis Flori. Sic etiam in Affligemensi scriptum fuisse testatur Pamelius, et in Veronensi et Beneventano Rigaltius. Infra in hoc ipso libro pag. 252: Tolle sustinendi tolerandique substantiam, et nullis radicibus ac viribus perseverat. Candescere copias messium Morel. Fructus maturescere Foss. Nitescere Vict. Fructus maturatus Lin. Malitiam irrogatam Ben. Bod. 1, 2, 3, 4. Saris. Sustinentiam et patientiam Ver. Ben. Saris. Bod. 1, 3, 4. Ar. Sup. ad Quir. l. III, c. 35. Sustinentiae et patientiae Oxon. et anter. edd. In diem irae Bod. 1, 4. Ver. Sic Lam. Ver. Thu. Foss. Peccanti Oxon.
 
 
-[0625D] {#pl.4.0625d}
+[625D] {#pl.4.625d}
 V.-- Publicani. Id est qui vectigalia redimentes, inquit Erasmus in hunc locum Matthaei, unde et redemptores dicuntur. Genus hominum olim infame apud Judaeos, nunc apud Christianos cum primis honestum. Nec id sane mirum, cum institores ac mensarii omnibus pene anteponantur apud utriusque reipublicae summates, quos nec Aristoteles nec Tullius inter honestos cives haberi vult.
 
 
-[0626D] {#pl.4.0626d}
+[626D] {#pl.4.626d}
 Publicani,--ethnici. Vide Cotelerii notas ad lib. IV Constitutionum apostolicarum cap. 6. Ad profectum Ebor. Bod. 3. Discipulos suos Pem. Voss. 1. Proximum tibi, et odio habebis inimicum tibi, Lam. Lin. Bod. 1, 2, 4. Ver. Nonne et publicani hoc faciunt Bod. 1. Thu. Amplius facietis Bod. 1, 2. Lam. Foss. Eritis itaque Bod. 1, 2, 3. Thu. Foss. Ver. Quomodo pater Bod. 1, 2, 3, 4. Ver. Quam peccando Adam Bod. 3.
 VI.-- Capere. Antea legebatur sumere. Nos maluimus lectionem quam praeferunt viginti libri nostri et quinque Anglicani.
 Ostendere. Tertullianus in libro de Patientia: Deum ipsum ostendens patientiae exemplum. Voluntatem patris adimpleret Bod. 3. Magnalia Ver. Omnis denique Bod. 1, 2, 3, 4. Lam. Thu. Signatur Bod. 1, 2, 3, 4. Lam. Thu. Primum quod Lam. Ebor. Salute puniatur Bod. 3. Mirandum si Bod. 1. Obaudientes Lin. NC. 2. Obedientes alii. Compares Undenam? nullum fontem vocis hujus indigitat Baluz. Inimico capere Ar. Bod. 1, 2. Lam. Ebor. Ben. Ver.
 
 
-[0627C] {#pl.4.0627c}
+[627C] {#pl.4.627c}
 VII.-- Sputamina exciperet. Erasmus scripsit sputamina patienter exciperet. Mirum est quanto favore acceptum sit hoc adverbium. Omnes editiones quae prodiere post Erasmicam illud retinuerunt. Et tamen ego illud nuspiam reperi in tanto numero veterum exemplarium quibus usus sum quam in Lamoniano. Deest etiam in septem Anglicanis. Itaque non arbitror quemquam me temeritatis insimulare posse quod sustulerim, praesertim cum certum sit illud istic minime necessarium esse. Infra pag. 255: Faciem suam non avertit a foeditate sputorum. Tertullianus in libro de Fuga in persecutione: Faciem non avertit a sputaminibus.
 
 
-[0627D] {#pl.4.0627d}
+[627D] {#pl.4.627d}
 Ipsa et ipsa. Ita plerique libri veteres. Alii multi habent ipse et ipse. Utraque lectio bona est. Sputamina exciperet Ar. Saris. Lam. Bod. 1, 2, 3, 4 Ver. Patienter add. Oxon. Salutari poculo Bod. 4. Salutaria pocula Lam. Ebor. NC. 1. Bod. 2. Salutari poculo Thu. Ipse et ipse Bod. 1, 2, 3. Thu. Foss. Post ista adhuc Lam. Ebor. NC. 1. Lin. Bod. 1, 2, 3, 4. Benignus, Ecclesiam Oxon. ed. Ar. Saris. Lam. Ebor. NC. 1. Pem. Voss. 1. Lin. Ver. Vet. innom. Spir. Man. Benignus et patiens Imp. Nobis Ver. Remaledixit Lin. Bod. 4. Saris. NC. 2. Ver. Thu. Maledicebat Oxon. Qui cum pateretur Voss. 1. Judicanti injuste Ar.
 X.-- Fratricidam. Ego hanc lectionem praefero, tum quia vox est admodum latina, et quia eam habent veteres editiones, etiam Morelliana, et aliquot libri veteres, tum etiam quia, cum remota sit ab usu vulgari, puto eos qui posuerunt parricidam existimasse aliam lectionem non esse bonam. Cyprianus de hac ipsa re agens in libro de Bono Patientiae pag. 250, Cain vocat fratricidam. Cicero in Oratione pro Domo sua ad Pontifices. Extra ordinem ferri nihil placuit Clodio. Quid de me quod tulisse te dicis, parricida, fratricida, sororicida, nonne ista extra ordinem tulisti? Priscianus lib. I: Pro parenticida per syncopen factum patricida, frater fratris fratricida, soror sororis sororicida. Tertullianus in libro de Patientia: Cain ille primus homicida et primus fratricida, et in libro de Spectaculis, a fratricida institutore. Lucifer Calaritanus lib. II pro sancto Athanasio: Cain quoque fratricidae comparetur, in morte manere designetur. Cur me hoc opus implere compellebas quod me ut Cain fecisset fratricidam et filium diaboli? Philastrius cap. 128: Est haeresis quae non recte intelligit de Cain quod post fratricidium quod commiserat rogat Dominum mori potius quam dimitti. Salvianus lib. I de Gubernatione Dei, cap. 6, de hac ipsa re agens scripsit: Fratricidium Deo teste facturus. Cassianus, lib. IX, cap. 9: Post fratricidium poenitere, et Collat. VIII, cap. 21: A fratricida et impio. Primasius in Epistolam Pauli ad Romanos: Signum Christi portavit homicida, sicut Cain fratricida portavit. Germanus, episcopus Parisiensis, in epistola ad Brunechildem reginam: Unus ex ipsis Cain fratricidium perpetravit. Gregorius Turonensis lib. I Hist. cap. 2: In fratrem sanguinis effusione novus fratricida consurgens. Concilium Wormaciense cap. 30: Statuimus ut parricidae et fratricidae. Concilium Trosleianum cap. 13 loquens de crimine Cain: Et ipse usque ad septimam generationem fratricidii et invidiae suae vagus profugusque poenas lueret. Alcunius sive quis alius in libro de divinis Officiis, cap. 13: Fratricida qui fratrem occidit. Honorius papa III 588 apud Odoricum Raynaldum, an. 1225, § 29: Crudelior Cain fratricida. Georgius Pogiebracius rex Bohemiae in Epistola apologetica ad regem Hungariae Matthiam generum suum in tomo IV Spicilegii Dacheriani, p. 411, vocat Cain fratricidam. Parricidam tamen posse dici matris aut fratris interfectorem tradit Quintilianus, lib. VIII, cap. 6. Abel in origine mundi martyrium Voss. 1. Justi initians Ar. Bod. 2. Ver. Fratrem homicidam Lam. Fratricidam Foss. Parricidam Oxon. Ligatus Lam. Pem. Voss. 2. Gratis Pem. Voss. 2. Grana et frumenta Bod. 3. Largitur Bod. 3. Habuisse dignoscitur Bod. 3.
 
 
-[0629D] {#pl.4.0629d}
+[629D] {#pl.4.629d}
 XI.-- Dei sententia cogitetur. Citat hunc locum sanctus Augustinus lib. IV contra duas Epistolas Pelagianorum, cap. 8. Accepta gratia non tenuit, sed amisit Voss. 1. Manducares ex ea Bod. 1. Germinabit tibi NC. 1. Extincta morte Bod. 4. Extincti morte Bod. 3.
 
 
-[0630D] {#pl.4.0630d}
+[630D] {#pl.4.630d}
 XII.-- In mundo. Duo libri veteres habent in mundo, et supra lineam vel saeculo. Hinc factum ut, cum nonnulli mallent mundo, alii saeculo, alterutra earum lectionum posita sit in exemplaribus antiquis pro arbitrio librariorum. Unusque cum nascitur Bod 1, 2, 3, 4. Saris. Vitae temporalis Ver. Subeundus est Bod. 3. Sed credite NC. 1. Lam. Bod. 1, 2.
 
 
-[0631D] {#pl.4.0631d}
+[631D] {#pl.4.631d}
 XIII.-- Repraesentante. Ego non inficior quin vulgata lectio, quae praestante habet, sit optima. At cum nostra nitatur auctoritate novemdecim exemplarium nostrorum et sex Anglicanorum, tum etiam testimonio Flori, arbitratus sum eam reddendam esse Cypriano.
 Ad coronam. Multum variant in hoc loco vetera exemplaria. Quaedam enim exhibent lectionem quam nos retinuimus, alia ad coronam laudis, alia et veteres editiones ad coronam et laudem jam proximam. Ex illis lector eam eliget quae sibi magis arriserit. Magistri nostri Lam. Ebor. Lin. Saris. Bod. 1, 2, 3, 4. Magistri salutare Oxon. Qui perseveraverit Lin. Discipuli mei estis Ar. Saris. Bod. 1, 2, 3, 4. Secundum quod et Paulus Bod. 1, 2, 3, 4. Salvi facti sumus Lam. Ebor. Pem. Bod. 2. Exspectationem speramus Saris. Ar. Bod. 2, 4. Ver. Deo repraesentate Bod. 1, 2, 3, 4. Saris. Lin. Ver. Benev. Benet. Deo praestante Oxon. Metemus non fatigati NC. 1. Coronam laudis jam proximam Bod. 1 3, 4. Voss. 1. Laudem quam proxime Morel. Et laudem jam proximam Foss. Eras.
 
 
-[0630D] {#pl.4.0630d}
+[630D] {#pl.4.630d.2}
 XIV.-- Gestatam. Omnes veteres editiones et sexdecim libri veteres, etiam Seguierianus, habent gustatam, octo, et in his Veronensis, gestatam. Istam vero lectionem Pamelius retulit in contextum, eam videlicet ob causam quod manu non gustetur Eucharistia, sed olim gestari solita sit in manu. Quod Rigaltius probavit. Itaque visum est hanc lectionem, quae praeterea nititur auctoritate octo veterum exemplarium, esse retinendam. Nam Cyprianus in libro de Lapsis, pag. 188, ait: Et quod non statim Domini corpus inquinatis manibus accipiat. Vide Joannem Stephanum Durantum, lib. I, cap. 16, de Ritibus Ecclesiae catholicae, Henrici Valesii annotationes ad Eusebium, lib. VI, cap. 43, et lib. VII cap. 9, Cardinalem Bonam, lib. II Rerum Liturgicarum, cap. 17, et Hospinianum, lib. I de Templis, cap. 5. Quatitur Pem. Voss. 2. Bod. 2. 4. Sic forti et stabili manente in corde patientia, nec adulterio Saris. Gustatam Eucharistiam Bod. 1, 2. MR. Thu. Foss. Voss. 1, 2. Lam. Ebor. et omnes Imp. ante Pamel. Gestam Eucharistiam Lin. Aeterna in regnis Ar. Lam. Ebor. NC. Lin. Bod. 1, 2, 3, 4. Cogitat malum, non gaudet super iniquitatem, collaetatur autem in veritate Lin.
 
 
-[0632D] {#pl.4.0632d}
+[632D] {#pl.4.632d}
 XVI.-- Non tantum septies. Ita veteres editiones, etiam Morelliana, et duo libri veteres. Quod sumptum est ex capite XXVIII Matthaei. Itaque hic locus videtur esse mutilus in antiquis codicibus, qui non habent hanc particulam. Eam Manutius sustulit, Morellius reposuit, Pamelius rursum sustulit. Codex sancti Arnulphi, non tantum septuaginta et septem. Ea argumentatione et auctoritate usus est Catholicus Armenorum anno 1247 ad Innocentium Papam IV scribens, ut ei suaderet parcendum esse Friderico imperatori, adversus quem vehementer exarserat iracundia Papae. Vide Odoricum Raynaldum anno 1247, § 34. Vide supra pag. 463. Septuaginta et septem Bod. 4. Non poteris ista Bod. 1. 3. Perferre Ar. Saris. Lam. Ebor. Foss. A Stephano Lam. Ebor. Bod. 2. Meruit praedicator esse Saris. Monet dicens Bod. 1. Admonet denique apostolus Paulus Ver. Die redemptionis Saris. Bod. 1, 2. Vict. Corporis luctari semper Bod. 3, 4. Probandis diversi importantur labores Ver. Magis justos discernit Saris. Bod. 1, 2, 3, 4. Justi Voss. 1. Homines vero receptibiles in camino humiliationis Bod. 1.
 
 
-[0633D] {#pl.4.0633d}
+[633D] {#pl.4.633d}
 XVIII.-- Dei benedictio. Quidam libri veteres praeferunt: Dei benedictionem victrice patientia comitetur. Seguierianus: Dei benedictio vitrice patientia praedicetur. Sic etiam codex sancti Arnulphi. Benedictionem victrice patientia praedicaret Voss. 1. Pem. Bod. 4. NC. 2.
 XIX.-- Impatientia diaboli malum. Vide librum Tertulliani de Poenitentia, qui totus in hoc argumento versatur.
 
 
-[0634D] {#pl.4.0634d}
+[634D] {#pl.4.634d}
 Periit primus. Siricii papae Epistola ad universos episcopos: Non patitur quietos nos ab incursatione sua vacare hostis antiquus, ab initio mendax, inimicus veritatis, aemulus hominis, quem ut deciperet, se ante decepit. Et quid mali Saris. Malum est Bod. 1. 4. Deum superiorem se et hominem ad Vict. Mentis Bod. 1. 3. Deo loquentis Ar. Bod. 2. Foss. Vict. Ausus est postulare Lam. Ebor. Lin. NC. 1. Bod. 1, 2, 3, 4. Est omitt. Oxon. Duces diceret Ar. Etiam in Ecclesia Lan. Ebor. Lin. NC. 1, 2. Et venire cum Christo ad Deum possumus Lam. Ebor. Lin. NC. 1. Bod. 1, 2, 3, 4. Firmamentum Lin. Pem. Et in adversis fortes Bod. 1. Subtiliter provehit Ar. Ipsa agnitionem actuum Ben. NC. Ebor. Lam. Bod. 2.
 
 
-[0635D] {#pl.4.0635d}
+[635D] {#pl.4.635d}
 XXI.-- Nec illud in extrema. Restituimus lectionem veterum editionum, quam confirmant XXIII libri nostri et XII Anglicani. Coacti sumus delere ea quae mutata et addita fuerant in editione Morellii, quamvis ea quoque reperissemus in tribus antiquis codicibus, quamvis sciremus Pamelium ea quoque invenisse in quatuor antiquis. Haec autem sunt quae nos delevimus, si qui tanti aestiment scire quae illa sint: Nec in illum extremi judicii diem malorum retributionem differre, nobiscum hortamur, interim amplectimini patientiae bonum, ut in istis, etc.
 
 
-[0636D] {#pl.4.0636d}
+[636D] {#pl.4.636d}
 Querula. Pamelius ex codice Camberonensi addit et invidiosa. At ego hoc additamentum nuspiam reperi in libris antiquis, neque in editionibus quae Pamelianam antecesserunt.
 Stolae albae. In undecim libris manuscriptis legitur: Data est singulis stola alba.
 Justorum omnium. Codex Laetiensis, Justos omnes secum pariter vindicaturum.
 
 
-[0637C] {#pl.4.0637c}
+[637C] {#pl.4.637c}
 Omne genu flectatur. Septem libri veteres habent curvetur, septem vero, omnes genu curvent.
 Pater Deus . . . infernorum. Haec desunt in libro sancti Arnulphi, per oscitantiam nimirum, ut puto, librarii. Exstant enim in aliis libris veteribus et in editionibus. Sic Lam. Ebor. Lin. NC. 1, 2. Ben. Saris. Bod. 1, 2, 3, 4. Thu. Foss. Nec in illum extremi judicii diem malorum retributionem differre, nobiscum, hortamur, interim amplectimini patientiae bonum, ut in extr. Morell. Pam. Oxon. Retributionis meae Bod. 3. Fratres dilectissimi add. Oxon. Sanctus sanctiora Lam. Ebor. Bod. 1, 2, 3, 4. Ver. Man. Quintum signum Lam. Ebor. Saris. Bod. 2, 3, 4. Ver. Thu. Data est singulis stola alba Thu. Paulo post, Ut sustinerent Bod. 1. Quinque postea Lam. Pem. Lin. Ebor. Saris. NC. 1. Voss. 1, 2. Thu. Foss. Vict. Occiderentur Pem. Malachiam Spiritus Ver. Sicut stipula Pem. Voss. 1. Ut Bod. 1. Accendit Bod. 1. Ejus tempestas Bod. 3. Valida Pem. Bod. 3. Vocabit Bod. 1, 2, 3, 4. Ar Lam. Ver. Nuntiabunt Saris. Bod. 1, 2, 3, 4. Nam et Isaias Bod. 1. Foss. Concitabit certamen Voss. 2. Pem. Coram tondente Bod. 1, 2, 3, 4. Ver. Sic non aperuit Lam. Ebor. Patientissimus silentium NC. 2. Hic qui Lam. Ebor. Bod. 2. In passione prius Ver. Manifestius Lin. Justos omnes Voss. 1. Vindictam sui Bod. 1. Ut sit super omne nomen Ar. Lam. Ebor. Ver. Omnes genu curvent NC. 1. Lam. Ebor. Bod. 1. Ver. Restitit Lam. Ebor. Voss. 1. NC. 1. Bod. 1, 2, 3. Adora. Hujus Ar. Lin. Pem. Voss. 2. Perdita festinatione Saris. Insistamus autem Saris. Laboremus Lam. Ebor. Ver. Vigilantes ad Deum Bod. 3. Coronemur Vict.

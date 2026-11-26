@@ -1,17 +1,17 @@
 ---
-id: pl.147.294
-sigla: pl.147.poems
+id: pl.147.294.la
+work: pl.147.294
 title: "Poems"
-work: "Poems"
 creator: "Alphanus of Salerno"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 147"
+authority-type: father
+edition: "PL 147"
 columns: "147"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/294.xml)"
 status: current
-anchors: "sigla.reference — {#pl.147.colN}"
+anchors: "migne-column — {#pl.147.colN}"
 ---
 
 # Poems
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.147.colN}"
 **Author**: Alphanus of Salerno  
 **Series**: PL 147  
 **Columns**: 147  
-
 [147] {#pl.147.147}
 Carmina
 ALPHANI PRIMI SALERNITANI ARCHIEPISCOPI GREGORII VII PONF. MAX. COAETANEI CARMINA, ALIAQUE PAUCA IN QUIBUS MULTA AD SACRAM HISTORIAM PERTINENTIA ADNOTANTUR. Quorum exemplar ex vetusto manuscripto codice litteris Longobardicis exarato, bibliothecae Casinensis haud unius opera petitum, nunc primum publico donatur commodo. (UGHELLI, Italia sacra, tom. X, col. 47.)
@@ -858,5 +857,5 @@ a Cum populis gentes Dominum laudate decenter, Quae cupitis munus conquirere mar
 a Magnificat Dominum Sabinae spiritus almus, Gaudet et exsultat, nec contristabitur ultra. Hanc humilem Christus foris ut respexit et intus, Auxit et ornavit, coeli super astra locavit.
 
 
-[147] {#pl.147.147}
+[147] {#pl.147.147.2}
 Postrema pars hujus hymni apud Ughellium desideratur. Reliqua ex codice Casinensi n. 47, folio 22 verso, edidit D. Ozanam in libro cui titulus. Documents inédits pour servir à l' histoire littéraire de l' Italie, depuis le VIIIe siècle jusqu' au XIIIe.

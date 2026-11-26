@@ -1,17 +1,17 @@
 ---
-id: pl.021.6237
-sigla: pl.21.four-books-to-bishop-turbantius
+id: pl.021.6237.la
+work: pl.021.6237
 title: "Four Books to Bishop Turbantius"
-work: "Four Books to Bishop Turbantius"
 creator: "Julian of Eclanum"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 21"
+authority-type: father
+edition: "PL 21"
 columns: "21"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6237.xml)"
 status: current
-anchors: "sigla.reference — {#pl.21.colN}"
+anchors: "migne-column — {#pl.21.colN}"
 ---
 
 # Four Books to Bishop Turbantius
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.21.colN}"
 **Author**: Julian of Eclanum  
 **Series**: PL 21  
 **Columns**: 21  
-
 [21] {#pl.21.21}
 Libri quatuor ad Turbantium episcopum
 AD TURBANTIUM EPISCOPUM, ADVERSUS LIBRUM PRIMUM SANCTI AUGUSTINI DE CONCUPISCENTIA, LIBRI QUATUOR.

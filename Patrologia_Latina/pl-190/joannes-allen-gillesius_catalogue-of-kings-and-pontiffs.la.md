@@ -1,17 +1,17 @@
 ---
-id: pl.190.5178
-sigla: pl.190.catalogue-of-kings-and-pontiffs
+id: pl.190.5178.la
+work: pl.190.5178
 title: "Catalogue of Kings and Pontiffs"
-work: "Catalogue of Kings and Pontiffs"
 creator: "Joannes Allen Gillesius"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 190"
+authority-type: father
+edition: "PL 190"
 columns: "190"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5178.xml)"
 status: current
-anchors: "sigla.reference — {#pl.190.colN}"
+anchors: "migne-column — {#pl.190.colN}"
 ---
 
 # Catalogue of Kings and Pontiffs
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.190.colN}"
 **Author**: Joannes Allen Gillesius  
 **Series**: PL 190  
 **Columns**: 190  
-
 [190] {#pl.190.190}
 Catalogus regum et pontificum
 CATALOGUS REGUM ET PONTIFICUM Qui cum Gilberto contemporanei fuerunt.

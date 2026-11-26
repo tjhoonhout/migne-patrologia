@@ -1,25 +1,24 @@
 ---
-id: pl.013.1512
-sigla: pl.13.feast-days-of-some-saints
+id: pl.013.1512.la
+work: pl.013.1512
 title: "Feast Days of Some Saints"
-work: "Feast Days of Some Saints"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 13"
-columns: "13–0692A"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 13"
+columns: "13–692A"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1512.xml)"
 status: current
-anchors: "sigla.reference — {#pl.13.colN}"
+anchors: "migne-column — {#pl.13.colN}"
 ---
 
 # Feast Days of Some Saints
 
 **Author**: Uncertain author  
 **Series**: PL 13  
-**Columns**: 13–0692A  
-
+**Columns**: 13–692A  
 [13] {#pl.13.13}
 Natales aliquot Sanctorum
 NATALES ALIQUOT SANCTORUM EX FASTIS CONSULARIBUS EXCERPTI.
@@ -34,7 +33,7 @@ Censorino et Salvino. Cicerone et Antonino.
 His coss. Augustus nomen accepit.
 
 
-[0688] {#pl.13.0688}
+[688] {#pl.13.688}
 Augusto et Tullio. Augusto VI et Agrippa.
 His coss. Carthago restituta est Idus Julias.
 Augusto VII et Agrippa. Saturnino et Cinna.
@@ -66,7 +65,7 @@ His coss. sol eclipsim passus est.
 119. Hadriano et Rustico. Antonino IV et Aurelio.
 
 
-[0689] {#pl.13.0689}
+[689] {#pl.13.689}
 A Gaio Julio Caesare usque ad duos Augustos anni sunt CCXLIV.
 161. Duobus Augustis. 203. Plautiano et Geta.
 His coss. passae sunt Perpetua et Felicitas, nonas Martias.
@@ -109,7 +108,7 @@ His coss. Gildo occisus est prid. Kal. Augustas.
 400. Fl. Stilicone et Aurelio. 401. Vincentio et Franito.
 
 
-[0690] {#pl.13.0690}
+[690] {#pl.13.690}
 His coss. natus est Theodosius Constantinopoli Idus April. et intravit Alaricus in Italiam XIV Kal. Decembr.
 402. Arcadio V et Honorio V. 403. Theodosio et Rumorido.
 His coss. Theodosius levatus est. imp. Constantinopoli IV Idus Januarias. Et levatus est Maximus imp. XVI Kal. April. et occisus est prid. Idus Jun. Et intravit Gesericus Romam et praedavit eam per dies XIV. Et levatus est imperator in Galliis Avitus VI Idus Julias. Et eversa est Sabaria a terrae motu VII Idus Septembris die Veneris.
@@ -142,7 +141,7 @@ His coss. occisus est Branila a rege Odoacro V Idus Julias Ravenna.
 478. Hello unico cons. 480. Basilio Jun. VI cons.
 
 
-[0691] {#pl.13.0691}
+[691] {#pl.13.691}
 His coss. occiditur Nepos imp. VII Idus Maias.
 481. Placido unico cons.
 His coss. occisus est . . . . VII Idus Octobris.
@@ -163,5 +162,5 @@ Hoc consule ingressus est Ravennam rex Theodoricus III Non. Martii et occisus es
 Atque haec quidem e primo catalogo excerpta sunt: quibus nos nihil addendum putavimus, quam annos aerae vulgaris quibus nominati consules processerunt, ad sublevandam lectoris memoriam; utque inde numerus consulatuum, qui multis consulibus perperam ascribitur forte ex incuria librariorum, facilius corrigi possit. Alter catalogus, de quo meminimus, multo turbatior ac vitiosior est, pluraque continet, quae ad historiam profanam, quam quae ad sacram spectent. Ponit Duobus Geminis consulibus, qui anno XXIX aerae vulgaris consules fuere, Christum passum esse VIII Kal. Apr. die Veneris, luna III, anno XXXI adventus ejus. Credidero scriptum ab auctore fuisse, ut scribi debuit, anno XXIX; quia proximo post Geminos consulatu notat Unicium et Longinum, qui fuerunt anno XXX aerae vulgaris. Habet quoque nonnullas temporum notas. Puta quod fuerint a Passione Domini usque ad consulatum Nigri et Aproniani, anni LXXXIV. Item quod fuerint ab adventu Domini usque ad consulatum Viatoris anni quingenti. Fuerunt consules Niger et Apronianus anno aerae vulgaris CXVII; Viator vero, CCCXCIV. Videat lector, an inde aliquid commodi haurire possit, et quae errata in catalogo animadverterit, per se emendet: ego plura non prosequor.
 
 
-[0692A] {#pl.13.0692a}
+[692A] {#pl.13.692a}
 Superest nobis et aliud opusculum ms. antiquum sub Liberio papa, anno CCCLII creato, absolutum; quod enumerat eatenus pontifices Romanos, indicans, quis, quantum temporis praesederit Ecclesiae; quibus consulibus Romanis coeperit, quibus desierit. Verum quia id ipsum pridem ex eodem ms. nostro Bucherius edidit in suo, ad Victorii Aquitani Canonem paschalem commentario, pag. 269; ac praecipue quia Henschenius noster ante tomum primum de Actis Sanctorum Aprilis denuo illud recudit, multisque sollicite illustravit; eo sciendi cupidum lectorem remittimus; ut hic tandem acta sanctorum primi semestris, sive sex priorum anni mensium a P. Joanne Bollando inchoata, a P. Godefrido Henschenio formata, a P. Daniele Papebrochio mirifice promota finiamus; progressuri nunc, Deo sanctisque adjuvantibus, ad alterum semestre, quo decurso, qui tunc operi allaborabunt, denique recudent et in duplum augebunt menses Januarium et Februarium, qui, ut principium operis, imperfectiores sunt, multaque accessione actorum, postea ac praecipue anno MDCLX ab Henschenio et Papebrochio, per Germaniam, Italiam, Galliam ea propter peregrinatis collectorum indigent. Non tam indigent reliqui menses, qui post praedictum annum editi fuerunt.

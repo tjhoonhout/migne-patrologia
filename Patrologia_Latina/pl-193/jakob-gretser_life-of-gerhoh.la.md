@@ -1,17 +1,17 @@
 ---
-id: pl.193.5325
-sigla: pl.193.life-of-gerhoh
+id: pl.193.5325.la
+work: pl.193.5325
 title: "Life of Gerhoh"
-work: "Life of Gerhoh"
 creator: "Jakob Gretser"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 193"
+authority-type: father
+edition: "PL 193"
 columns: "193"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5325.xml)"
 status: current
-anchors: "sigla.reference — {#pl.193.colN}"
+anchors: "migne-column — {#pl.193.colN}"
 ---
 
 # Life of Gerhoh
@@ -19,92 +19,91 @@ anchors: "sigla.reference — {#pl.193.colN}"
 **Author**: Jakob Gretser  
 **Series**: PL 193  
 **Columns**: 193  
-
 [193] {#pl.193.193}
 Vita Gerhohi
 GERHOHI VITA.(Ex Reicherspergensi Chronico excerpsit Gretserus Opp. tom. VI, pag. 238.)
 Anno 1132 magister Gerhohus suscepit praeposituram Reicherspergensis loci a Chunrado Salzburgensis Ecclesiae archiepiscopo. Dominus Goteschalcus ejusdem loci praepositus sponte in manum ejusdem episcopi ipsam praeposituram resignaverat.
 
 
-[0481C] {#pl.193.0481c}
+[481C] {#pl.193.481c}
 Anno 1169 obiit sanctae memoriae magister Gerhohus in senectute bona V Kalendar. Julii, postquam strenue et fideliter praefuisset coenobio Reicherspergensi paulo minus quam XXXVIII annis. Qui quoniam in modico fidelis inventus est, fideliter talentum sibi a Domino creditum erogando, super multa constitutus, non dubitatur jam ingressus in gaudium Domini sui, expletis annis vitae suae LXXVI, indict. II, et sacerdotii sui XLIII.
 Pueritia Gerhohi et patria. --Hic praedicandus Pater ab ipso puerili aevo secutus Dominum memoratur. Cum enim ex placito parentum litteris discendis applicatus fuisset in domo paterna seu patria, quae Pollinga dicebatur, omnes coaevulos suos vivacitate ingenioli ac tenacitate memoriae visus est transcendere; cum tamen alias in his quae a pueris in pueritia geri solent, caeteris simplicior ac doli incapacior inveniretur. Inde et lineam sui generis factis et dictis suo in tempore extulit, bibens jam in pueritia quod ructuavit postea. Hinc cum XVI esset annorum, percussusque esset plaga et dolore importabili, pueri Joseph imitator est factus, pudore bono repletus. Nam sanatus ab eadem infirmitate, ad propositum castitatis mentem aptavit totusque ex tunc scholasticis exercitamentis inservivit in civitate Frisinga simul et Moseburg.
 
 
-[0482C] {#pl.193.0482c}
+[482C] {#pl.193.482c}
 Gerhohus fit Magister scholarum Augustae, postmodum canonicus Augustanus. --Postea factus jam adolescens, ac satis honeste instructus, in Saxoniam, in locum qui dicitur Hildensheim, ad scholas iter convertit; ubi consummatis in studio tribus annis, in patriam remeavit. Eo tempore in civitate Augusta scholae principales magistro vacabant. Igitur ad illud officium advocatus et assumptus est, malas jam habens mediocri barba suffusas, vultu decorus, et sicut in omni vita fuit, moribus compositus; unde et ab omnibus amabatur, maxime autem ejusdem Ecclesiae episcopo, nomine Hermanno, gratus erat et valde acceptus: propter quod et eum canonicum ejusdem Ecclesiae cum unanimi fratrum assensu instituit.
 Gerhohus recedit a communione episcopi schismatici. --Erat illo tempore magna discordia inter regnum et sacerdotium sub Heinrico juniore imperatore V. Qua sedata tandem per gratiam Dei, et pace Ecclesiae reddita sub papa Calixto, ipse magister Gerhohus interea dum haec actitarentur, non vacabat; quin potius, stante adhuc discordia illa, incipiebat jam audere obsistere adversariis legis Dei, subtrahendo se nimirum a communione episcopi Augustensis Hermanni, qui eum tunc assumpserat adhuc in diaconatus ordine positum, pro eo quod ipse episcopus imperatori et parti suae favebat et communicabat. Faciebat autem hoc primo non in manifesto, sed quasi in occulto. Postea vero et palam confessus est quod cum Ecclesia et pro Ecclesia sentiret in illo tempore malo, negando communionem quibusdam etiam laicis nobilibus et honoratis parti imperatoris astantibus. Pro qua re tota fere civitas contra eum commota est, judicans eum quasi insanum et temerarium, qui ausus esset iram Caesaris contra se et civitatem provocare.
 
 
-[0483A] {#pl.193.0483a}
+[483A] {#pl.193.483a}
 Gerhohus meditatur vitam monasticam. --His autem, ut dictum est, finitis et sedatis, jam dictus episcopus in gratiam Romanae Ecclesiae, ipso mediante, receptus est. Ita gratus et acceptus erat jam tunc ipsi Romano pontifici et toti curiae Romanae. Jam vero diu erat quod etiam vitae coenobitalis propositum gestabat in animo. Ad quam rem, ut liberior fieret, non solum fratres suos, sed et patrem ac matrem novae in Christo et sanctae conversationi parturivit. Itaque duobus fratribus suis adhuc pueris, patre quoque ac matre sub regularis vitae proposito in Reitenbuchensi coenobio collocatis; et ita ab omnibus, quae ad eum pertinebant, expeditus, coenobitalis vitae propositum, quod diu mente conceperat, jam ut in partum erumperet, tempus erat.
 
 
-[0483B] {#pl.193.0483b}
+[483B] {#pl.193.483b}
 Consecrat se Deo in monasterio Reitenbuchensi 1 . Ejus studia in vita monastica. --Igitur dimissa praediviti canonica et nobili civitate Augusta, ad monasterium clericorum praenominatum Reitenbuch divertit, magis eligens cum pauperibus pauperem vitam gerere, quam habitare in tabernaculis, vel in domibus laqueatis peccatorum. Illic ergo quasi angelus Domini susceptus est: ubi veste pretiosa, et coma capitis deposita ac mutato saeculari habitu, gregibus Dominicis conformatus et consociatus est. Tum vero, quanto ardore ac studio iter communis vitae arripuerit, quantoque zelo rectitudinis accensus vixerit, testis est ei omnis illa Ecclesia Reitenbuchensis: testes sunt ei omnes longe vel prope positi, ad quos fama sanctae conversationis ejus pervenit; testes sunt, inquam, qualiter exardescere coeperit zelus ejus initio conversionis suae, ita videlicet ut ex instantia orationum et lectionum divitiarum in tantum eloquium Domini inflammaverit eum, ut et eloquium ejus ignitum fieret vehementer; et verbum ejus, sicut de Elia scriptum est, tanquam facula arderet. Unde, confratres suos non solum dictis, sed et exemplis ad servandas bonas consuetudines arctioris vitae et instituta sanctorum Patrum sine intermissione provocabat, quin etiam arguebat, obsecrabat, increpabat secundum Apostoli praeceptum (II Tim, III) . In omnibus se ipsum praebens exemplum, in vigiliis multis, in frequenti meditatione ac lectione sacrarum Scripturarum, in multa patientia, in castitate (II Cor. VI) , atque in omni exercitatione bonarum virtutum, postremo in universa morum honestate praeclarum se reddebat. Unde etiam ab omnibus bonis ac religiosis valde amabatur.
 
 
-[0483D] {#pl.193.0483d}
+[483D] {#pl.193.483d}
 Gerhohus corpus castigat; sedule Regulam S. Augustini indagatur et sectatur; fervore suo concitat in se aliorum odia. --Domitor etiam corporis sui ita vehementissimus exstitit, ut a necessariis quoque cibis sumendis aliquanto immoderatius abstineret, adeo ut absumptis inedia carnibus, cutis fere ossibus cohaereret. Ardebat itaque totus incomparabiliter per inexstinguibilem sanctissimae dilectionis ignem ad Deum; et per infatigabile animi ejus studium ad communis vitae decorem. Nec enim satiabatur illis diebus dulcedine illa mirabili, quam inveniebat legendo, in excerpto de dictis sanctorum, de vita canonica, quo et eatenus pro regula usi fuerant fratres sui, sed, exquirebat, omni adnimadversione, quomodo sibi vivendum esset, secundum regulam S. Patris nostri Augustini; vel, quae esset illa regula, secundum quam vivere, professus fuerat. Nihil enim sufficere pro regula visum est ei, quod illa non esset, quam professus fuerat. Quae regula tamen tunc in illis locis non inveniebatur, sed nec in aliis locis ejusdem professionis. Pro qua re necessarium duxit Romanum adire pontificem cum quibusdam fratribus de claustro, quatenus regulam, quam una cum omnibus communiter fuerat professus, claustro illi, cui erat obligatus, stabiliret: quod et factum est. Hinc contigit ut quorumdam invidorum ac desidiosorum, quorum vita dissimilis fuit, per hoc animos et odia contra se vehementissime concitaret, ita ut et usque ad vitae periculum in eodem loco postea tribularetur. Quia etiam alios excessus quosdam non ferendos inibi arguebat, ut ei jam tunc non inconvenienter potuisset aptari illud Dominicum dictum: Beati qui persecutionem patiuntur propter justitiam, etc. (Matth. V) .
 
 
-[0484B] {#pl.193.0484b}
+[484B] {#pl.193.484b}
 Postulatur Gerhohus ab episcopo Ratisbonensi. Dissidium inter Conradum et Lotharium creat Gerhoho pericula. Venit Salisburgum. --Interjecto autem aliquanto tempore expetitus multo desiderio a venerabili Chunone, Ratisbonensis Ecclesiae episcopo a praeposito et fratribus de coenobio Reitenbuchensi; postulanti in auxilium datus est: a quo et presbyter succedente tempore ordinatus est. Illis diebus Chunradus postmodum rex, tunc autem tyrannide assumpta contra Lotharium regem; quem principes communi decreto sibi regem fecerant, se regem haberi voluit. A cujus communione et susceptione, quia se praedictus episcopus subtrahebat, simulque cum eo magister Gerhohus, ipse tyrannus cum fautoribus ac clientibus, atque conjuratis suis, eis infestus erat, in tantum ut non semel eis insidias strueret. Minas autem ac laesiones in corporibus eis intentantes frequenter deterrebant eos, ita ut et vita jam dicti magistri saepe periclitaretur. Quia ipse tyrannidem ac schisma illud Chunradi in publica ac solenni statione detestatus fuerat. Unde et Ecclesiam plebalem, cujus curam ei episcopus Chouno injunxerat, parochiam videlicet quae Champe dicitur, deserere coactus est, non ferens injurias et infestationes eorum: ubi et ipse coenobium communis vitae intenderat suscitare auxilio episcopi, quibusdam clericis in hoc idem propositum sibi associatis: sed taliter, ut dictum est, impeditus fuit. Post discessum autem felicis memoriae jam dicti Chounonis episcopi ex hac vita, ipse a Chunrado seniore Salzburgensi archiepiscopo assumptus est; a quo et aliquibus vicibus Romam ad apostolicum in legatione sua peragendis causis ecclesiasticis directus est.
 
 
-[0484C] {#pl.193.0484c}
+[484C] {#pl.193.484c}
 Gerhohus fit praepositus Reicherspergensis. Qualem in regimine se exhibet. Inculpatur vita ejus. Gerhohus gratus etiam arguens. --Dehinc anno 1132 cura et praepositura Reicherspergensis coenobii, quod Ecclesiam Salzburgensem respiciebat; et eo tempore provisore carebat, ei cum assensu omnium injuncta est, a jam dicto archiepiscopo, exsultante eo uberius, hominem sibi talem datum divinitus, qui in doctrina sana aedificare Ecclesiam esset idoneus. Igitur in regimine positus, qualem se exhibuerit, qualiterque a Deo confortatus in omnibus postmodum Ecclesiae tribulationibus, nunquam ei defuerit; sed veritatem constanter coram regibus et principibus non sine vitae suae periculo saepissime confessus sit ac tuitus, testis est ei tota Germania, lumine doctrinae ejus et ipsa illustrata, et fervore spiritus ejus super multis excessibus et abusionibus redarguta. Testes sunt ei omnes hi, inter quos conversari, vel quibus commanere ei aliquandiu contigit. Maxime autem sanctum fratrum ejus simul et sororum novit collegium; quam sancte, quamque irreprehensibiliter inter eos jam per XI fere annos vitam duxerit. Noverunt omnes, quam quietus in vacando lectionibus et orationibus exstiterit; quam nullas horas a pietatis exercitiis vacuas habuerit. Nam corporalis exercitatio ad modicum utilis esse ei cum Apostolo visa est, nisi cum monasterii necessitas poposcisset. Quin etiam usque in exteras terras lampas cordis et oris ejus radiavit. Non Francia, non Bohemia, non Hungaria, sed neque Graecia gratiae, quae de corde et ore ejus radiavit, expertes factae sunt. Tanta namque gratia diffusa erat in labiis ejus, ut his ipsis, quos arguebat, gratus existeret.
 
 
-[0485A] {#pl.193.0485a}
+[485A] {#pl.193.485a}
 Libertas ejus in arguendo. Studium Gerhohi in sacris libris. --Unde et Romani pontifices, Dominique cardinales semper eum, licet in multis arguentem se, dilexerunt. Non reges ac potentes pertimuit, quominus nuntiaret eis id quod justum et salutare fuit, cum se opportunitas id faciendi obtulisset. Magnates, mediocres ac populares, sive in publicis Ecclesiae conventibus, sive in privatis colloquiis ad oris ejus dulcia et salutaria verba pendebant. Sic namque divino Spiritu adeo potatus fuit, ut pene semper et indeficienter flumina de ventre ejus fluerent aquae vivae sive loquentis sive scribentis aliquid ad utilitatem et eruditionem proximorum. Sanctam vero canonicam Scripturam Veteris ac Novi Testamenti, in tanta, sicut dignum et justum est, veneratione habuit, ut ne in uno iota de ejus veritate et constantia dubitaret. Nec passus est quidquam de ejus lectione praeterire, dum in via vel occupatione qualibet maneret, quod non legendo vel audiendo recompensaret. Et hanc consuetudinem ac studium erga sanctam canonicam Scripturam per totam vitam suam conservabat. Noverunt omnes quam promptus et largus in docendo, quam alacer et efficax in exhortando, quam severus in increpando exstiterit. Ita pium patris, et dirum [ f. durum] magistri inter suos servans affectum, ut cum debitam ei reverentiam exhiberent, plus omnibus amori quam timori existeret. Ipse denique exemplar morum, ipse formula religionis, ipse profectus incitamentum fuit; atque ut verbum breviatum dicatur, ipse currus Israel et auriga exstitit (IV Reg. III) .
 
 
-[0485C] {#pl.193.0485c}
+[485C] {#pl.193.485c}
 Profectus monasterii Reicherspergensis sub Gerhoho. --Evidens est autem valde quantum ipse locus quem regendum susceperat sub eo suo labore profecerit, quantumque cum ipse eum non multum divitem invenerit, per ejus industriam ditatus sit in praediis aliisque possessionibus, tum ex concessione et liberalitate pontificum Salzburgensis et Pataviensis, quos idem locus respiciebat, in adjectione videlicet ecclesiarum plebalium, id est parochiarum cum decimis earum, aliorumque praediorum; tum ex largitione principum, tum oblatione plurimorum nobilium, aliorumque fidelium, se suaque omnia suo magisterio subdentium, et sanctis ejus institutionibus ac disciplinis informari cupientium.
 
 
-[0485D] {#pl.193.0485d}
+[485D] {#pl.193.485d}
 Disciplina monachorum et clericorum sub Gerhoho. Otium exsulabat a Gerhohiano coetu. Exercitationes singulorum. --Jam vero quam bene ordinata sub eo fuerit tota sancta ejus congregatio, maxime autem clerus, quam decens ordo ac disciplina in ipso clero, quanta honestate et patientia praefulserit, quanta gravitas in senibus, quanta benignitas in juvenibus, quam juge studium, quanta scientia litterarum, quantus decor in servitio Dei, quanta munditia et pulchritudo in ministerio divinorum fuerit, quae lingua poterit explicare? Nullus inter eos desidiosus, nemo otiosus inveniebatur. Si quis erat, minime ferebatur. Plurimi eorum valde nobiles habebantur; omnes simul aut servitio Dei, aut privatis orationibus instabant, aut lectionibus simul vacabant horis et temporibus constitutis; suo tempore in scribendis libris, aut aliis operibus se occupabant: juvenes ac pueri diversis artibus insudabant; quibus et ipse per se frequenter nunc benignus monitor, nunc severus correptor instabat.
 
 
-[0486A] {#pl.193.0486a}
+[486A] {#pl.193.486a}
 Inter haec ipse beatum se reputabat, cum discipulos suos velut examina apum in spiritualibus occupationibus fervere considerabat, nullumque ex ipsis deficere: quinimo omnes certatim de virtute in virtutem proficere, ac sic vivendo, Deum deorum tandem in Sion videndum esse memorabat: cum omnes sobrie, juste pieque viventes ad hoc insimul omnes laborarent, ut decenter cum munditia mentis ac corporis, atque cum alacritate, et voluntarie divina mysterio celebrarentur et tractarentur; et ad hoc omnes niti debere tam doctos, quam indoctos; hocque opus unum et solum esse, pro quo et sua de saeculo venientes relinquerent, et simul habitare eligerent.
 Pium votum Gerhohi. --His aliisque documentis innumerabilibus fratres suos in collationibus exhortabatur: jucundabaturque frequenter et hoc commemorans se optare, et Deum orare, ut sua congregatio sic se opponeret adversariis malignantibus, id est, principibus tenebrarum harum, qui semper militant adversus animam, ut esset eis terribilis ut castrorum acies ordinata: et ut esset sicut grex tonsarum, quae ascendunt de lavacro, de quibus memoratur in Canticis, quod sunt omnes gemellis fetibus, et sterilis non sit inter eas.
 
 
-[0486B] {#pl.193.0486b}
+[486B] {#pl.193.486b}
 Gerhohus monasterii aedificia restituit. Multi sequuntur Gerhohi exemplum. --Aedificia ipsius coenobii interiora et exteriora, nec non et officinarum omnium; quae omnia lignea, et valde vetusta ac ruinosa invenerat, in meliorem statum renovavit, et in aptiorem dispositionem ordinavit per fratres suos, quos ad hanc partem sollicitudinis idoneos et aptos in congregatione invenit. Nam pondera curarum exteriorum ipse, ut se totum sanctae vacationi dedere posset, fratribus suis imponebat, maxime autem fratribus laicis fidelibus et prudentibus, quos ei Dominus non paucos dederat, fama sanctae opinionis ejus ad eum attractos. Inter hos plerique erant valde nobiles et nominati, ac bene religiosi, sicut et reliqui. Nihil enim inordinatum, aut quod contrarium esset religioni in congregatione sua patiebatur permanere. Hos similiter in collationibus suis exhortabatur praecipue ad obedientiam, exponens eis obedientiam patris nostri Abrahae, patientiam Isaac, laborem ac sufferentiam Jacob, ut ipsi similiter obedienter et patienter laborantes manibus suis quod bonum est, finem ipsius Domini attenderent et longanimitatem: addens, quod nemo manum mittens ad aratrum, et respiciens retro, aptus sit regno coelorum (Luc. IX) . Monebat etiam, ut essent in commisso fideles; sicque conversationem et pudicitiam atque castitatem suam inter saeculares, cum quibus eis frequenter commanendum esset, propter negotia exteriora custodirent, ut ipsi videntes opera sua bona, imitatores eorum fierent, et glorificarent Patrem qui in coelis est (Matth. V) .
 
 
-[0486D] {#pl.193.0486d}
+[486D] {#pl.193.486d}
 Instituit monasterium monialum. Nobilissimae virgines dicant se Gerhohi opera exstructo monasterio. --Monasterium sanctimonialium sub regula B. Augustini viventium ipse primus in eodem loco instituit, ejusque obtentu ipsa earum ecclesia, quam a fundamentis ipse construxit, dedicata est a venerabili Romano Gurcensi episcopo, praesente archiepiscopo Chunrado, anno Dom. Incarnat. 1138, animabus sanctis, quas aggregaverat, jam tunc inibi velut in arcam ingressis, et a foris clausis ad honorem Dei et S. Mariae perpetuae virginis, cui idem monasterium dedicatum est. Ibi ergo illae felices animae inchoati operis cupientes consummare effectum, praestolantur nunc, ut veniente Sponso (Matth. XXV) , apertis januis summi regni perducantur in thalamum regis aeterni, pro mundi, contemptu stolas candidas et splendidas coronas accepturae cum caeteris consodalibus suis, quae illuc ex ipso tempore congregatae sunt, quasque similiter Dominus virginitatis honore dicavit; quarum non parvum numerum ipse bonus pastor moriens reliquit; inter quas quaedam filiae erant nobilium et nominatorum virorum, et filiae duae principis unius de nobilissimis et maximis regni principibus.
 
 
-[0487A] {#pl.193.0487a}
+[487A] {#pl.193.487a}
 Gerhohus gratus summis pontificibus. Favor curiae Romanae in Gerhohum. --Caeterum quam notus et gratus, quamque acceptus fuerit ipse beatus ipsis summis Romanis pontificibus, qui suo tempore Romanae sedi praesederunt, Calixto papae primum superius commemorato, et deinde singulis successoribus illius usque ad Papam Alexandrum; quamque venerabiliter ipsi Romani pontifices fervorem religionis suae, et studium atque doctrinam, nec non et scripta sua susceperint, collaudaverint et approbaverint: quam etiam celerem effectum consecutus semper fuerit in omnibus negotiis suis, quotiescunque: Romanam curiam interpellare necesse habuit aut per se ipsum, aut per nuntios, sive per solas litteras suas pro qualibuscunque causis, testantur litterae apostolicae, nec non et litterae dominorum cardinalium frequenter aut pro eo ad alios missae, aut ad eum specialiter destinatae. Vel, quas ipse per se ab Urbe saepius veniens de causa sua, vel aliorum, detulit: quarum omnium exemplaria adhuc inveniuntur. Quantum etiam ipsi Romani pontifices pro ipsius reverentia et dilectione ad petitionem ejus ipsum locum, quem regebat, coenobium videlicet Reicherspergense, sub sua et B. Petri protectione susceptum, honoraverint, et manu tenuerint; et saepe contra graves inimicos et infestatores defenderint, qualemque libertatem et justitiam ipsi loco concesserint, et firmaverint in perpetuum sua auctoritate, indicant privilegia papae Innocentii, et papae Eugenii eidem loco ejus industria elaborata ac impetrata.
 
 
-[0487B] {#pl.193.0487b}
+[487B] {#pl.193.487b}
 Benevolentia in Gerhohum variorum principum et episcoporum. --Hos post haec pie imitati pontifices Salzburgensis Chunradus senior et Eberhardus, ejus successor; nec non et principes regni, duces videlicet et comites, quique pro suo jure plurimis privilegiis eumdem locum munierunt. Similiter et alii pontifices, scilicet Babenbergensis, Pataviensis, Frisingensis praedia et possessiones eidem loco, aut per se ipsos, aut per alios in suis episcopatibus collata, suis privilegiis eidem coenobio firmaverunt. Novissime etiam ipse dominus imperator Fridericus ipsum Reicherspergense coenobium cum omnibus eo pertinentibus in suam imperialis majestatis, et omnium successorum suorum regum et imperatorum tutelam suscepit, et privilegio suo eidem loco antiquam et primitivam libertatem confirmavit, interventu episcoporum Eberhardi Salzburgensis archiepiscopi, et Eberhardi Bambergensis; atque Hartmanni Brixinensis episcoporum, secundum postulationem hujus saepe dicti Patris.
 
 
-[0487D] {#pl.193.0487d}
+[487D] {#pl.193.487d}
 Labor ejus pro pace instauranda, sublato schismate. Libri Gerhohi. --Quam sanae autem et Catholicae fidei apostolicaeque doctrinae fuerit, quantum a juventute sua dictis et scriptis laboraverit pro diversis causis ecclesiasticis, atque pro bonis consuetudinibus et disciplinis canonico ordini obtinendis et conservandis; quantum contra abusiones et abominationes, et contra pessimas novitates, quas in Ecclesia suo tempore increscere doluit, decertaverit; quantum concordiam inter regnum et sacerdotium suaserit, scriptis suis missis in curiam Romanam, et in curiam imperatoris: quantum exsecratus fuerit et caverit schisma quod circa finem vitae suae exortum est; quantum esurierit et sitierit justitiam: denique quomodo vel qualiter, aut quantum dilexerit omnem justitiam, et omnem viam iniquitatis odio habuerit, legentibus et scire volentibus patet in diversis opusculis suis, quae scripsit ad papam Innocentium, et ad papam Eugenium, et ad dominos cardinales, et in aliis opusculis ad diversos scriptis. Similiter et in epistolis suis patet, quas ad diversos diversis temporibus scripsit: quae etiam fere omnes adhuc inveniuntur 2 in Registro, et epistolario suo libro in duobus voluminibus.
 
 
-[0488A] {#pl.193.0488a}
+[488A] {#pl.193.488a}
 Pro defensione quoque sententiae de gloria hominis in Deum assumpti, et in Deum nati; in qua diversos et graves contradictores atque impugnatores semper per omnem vitam suam a juventute habuit. Scripsit diversa opuscula et epistolas primum hac de causa, auctoritate Romanorum pontificum et dominorum cardinalium, et aliorum plurimorum Patrum qui videbantur columnae esse in Ecclesia eo tempore.
 
 
-[0488B] {#pl.193.0488b}
+[488B] {#pl.193.488b}
 Fecit expositionem Psalmorum in octo voluminibus 3 . Scripsit et opusculum contra discipulos Petri Abailardi. Ad episcopum Frisingensem Ottonem fratrem regis Chuonradi, et ad ipsos Frisingenses diversa opuscula et scripta. Item plurima scripta ad episcopum Pragensem Danielem libellum De fide rogatu Heinrici cardinalis presbyteri. Opusculum ad papam Adrianum, Dialogum inter Graecos et Latinos. Libellum De glorificatione Filii hominis ad archiepiscopum Salzburgensem Eberhardum. Novissime opuscula ad papam Alexandrum et ad dominos cardinales; et ad episcopum Babenbergensem Eberhardum de eadem re. Praeterea alia multa ad diversos scripsit, quos omnes commemorare longum esset.
 Mors Gerhohi. --Verbum Dei usque ad ipsam suam aegritudinem, imo ad ipsum, et in ipsum usque diem dormitionis suae inpraetermisse alacriter et fortiter sana mente, sanoque consilio in sancta Ecclesia praedicabat membris omnibus sui corporis incolumis, integro aspectu atque auditu. Tandem vocante eum Domino, coram positis omnibus fratribus et orantibus dormivit cum patribus suis V Kalend. Julii, media nocte ante biduum divina refectione saginatus et Christo incorporatus, quem, ut decuit, semper amavit, et in quem credidit, quemque dilexit et honoravit, id est in die natalis S. Joannis Baptistae. Ipsa enim die in publica statione, sicut mos ejus erat, solemniter missarum solemnia per se celebraverat, bene valens, et sermonem ad populum ultimum, tanquam vale dicturus omnibus in longum valde protraxerat. Sepultus est autem cum maximo luctu omnium in monasterio, ad latus altaris S. Crucis honorabiliter III Kal. ejusdem mensis Julii.
 
 
-[0488C] {#pl.193.0488c}
+[488C] {#pl.193.488c}
 Hactenus Chronicon Reicherspergense. Ad imaginem Gerhohi Reicherspergae ascriptum est hoc elogium: « Anno Domini MCXXXII, Dominus Gerhohus SS. theologiae doctor insignis, tertius hujus loci praepositus creatur. Hic in corrigendis magnatum moribus laboravit, ac monasterii sanctimonialium B. Virginis exstitit fundator. » Porro ex tot libris quos Gerhohus scripsit, nulli Reicherspergae supersunt, ut manifestum fit ex Catalogo bibliothecae monasterii illius accurate conscripto, praeter duos libros De inquisitione Antichristi, et sermonem De assumptione B. Virginis; et commentarios in Psalterium; quamvis tertia et quinta partes, nescio quorum incuria, desiderentur. Octavae tamen parti lucubrationum in Psalmos adjunctus est tractatus De fide, et alius De quarta vigilia noctis. Tertius denique De ordine donorum Spiritus sancti.
 
 
-[193] {#pl.193.193}
+[193] {#pl.193.193.2}
 Est id in Bavaria. Vide Hundium in Metropoli. Utinam invenirentur! Nam in Catalogo Reicherspergensi accurate scripto non comparent. Expositio in Psalmos exstat in monasterio Reicherspergensi, exceptis duobus tomis, qui amissi.

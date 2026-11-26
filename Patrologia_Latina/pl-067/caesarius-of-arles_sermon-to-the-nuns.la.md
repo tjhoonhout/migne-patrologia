@@ -1,17 +1,17 @@
 ---
-id: pl.067.3416
-sigla: pl.67.sermon-to-the-nuns
+id: pl.067.3416.la
+work: pl.067.3416
 title: "Sermon to the Nuns"
-work: "Sermon to the Nuns"
 creator: "Caesarius of Arles"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 67"
+authority-type: father
+edition: "PL 67"
 columns: "67"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3416.xml)"
 status: current
-anchors: "sigla.reference — {#pl.67.colN}"
+anchors: "migne-column — {#pl.67.colN}"
 ---
 
 # Sermon to the Nuns
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.67.colN}"
 **Author**: Caesarius of Arles  
 **Series**: PL 67  
 **Columns**: 67  
-
 [67] {#pl.67.67}
 Sermo ad sanctimoniales
 SERMO S. CAESARII AD SANCTIMONIALES.

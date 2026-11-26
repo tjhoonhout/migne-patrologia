@@ -1,17 +1,17 @@
 ---
-id: pl.040.1002
-sigla: pl.40.on-the-mystery-of-baptism
+id: pl.040.1002.la
+work: pl.040.1002
 title: "On the Mystery of Baptism"
-work: "On the Mystery of Baptism"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 40"
+authority-type: father
+edition: "PL 40"
 columns: "40"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1002.xml)"
 status: current
-anchors: "sigla.reference — {#pl.40.colN}"
+anchors: "migne-column — {#pl.40.colN}"
 ---
 
 # On the Mystery of Baptism
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.40.colN}"
 **Author**: Uncertain author  
 **Series**: PL 40  
 **Columns**: 40  
-
 [40] {#pl.40.40}
 De mysterio baptismatis
 SERMO DE MYSTERIO BAPTISMATIS.
@@ -37,5 +36,5 @@ In hoc enim Christianorum spes tota consistit, ut hujus, non alterius corporis r
 Haec sunt autem quae huc usque diximus. 3 Postquam vos credere promisistis, tertio capita vestra in sacro fonte demersimus. Qui ordo Baptismatis duplici mysterii significatione celebratur. Recte enim tertio mersi estis, qui accepistis Baptismum in nomine Trinitatis. Recte tertio mersi estis, qui accepistis Baptismum in nomine Jesu Christi, qui tertio die resurrexit a mortuis. Illa enim tertio repetita demersio typum dominicae exprimit sepulturae; per quam Christo consepulti estis in Baptismo, et cum Christo resurrexistis in fide, ut peccatis abluti in sanctitate virtutum Christum imitando vivatis. Unde beatus Apostolus ait, An ignoratis quoniam quicumque baptizati sumus in Christo Jesu, in morte ipsius baptizati sumus? Consepulti enim sumus cum illo per Baptismum in mortem, ut quomodo surrexit Christus ex mortuis per gloriam Patris, ita et nos in novitate vitae ambulemus. Si enim complantati facti sumus similitudini mortis ejus, simul et resurrectionis erimus; hoc scientes quia vetus homo noster simul crucifixus est, ut destruamus corpus peccati, ut ultra non serviamus peccato (Rom. VI, 3-6) . Considerate, fratres charissimi, qua conditione Apostolus esse dixerit baptizatos. Ut ultra, inquit, non serviamus peccato. Quae enim tanta est non dico negligentia, sed amentia, cum per Baptismum acceperis remissionem peccatorum, obligari velle peccatis; ut qui factus fueras ex peccatore sanctus, rursus ex sancto velis esse peccator; et post sacrum illum fontem, quem non nisi semel ablui licet, iterum ad vitiorum sordes reverti? Attendite ergo, dilectissimi, ut quod accepistis, quod jam ulterius a vobis accipi non potest, usque ad finem integrum immaculatumque servetis; et semel effecti absque peccato, in perpetuo a peccatis omnibus recedatis. Christus enim, qui vos pollutos a diabolica suasione sordidatos sua miseratione mundavit, non vult mundatos iterum sordidari. Huic gloria et honor cum Patre et Spiritu sancto in saecula saeculorum. Amen.
 
 
-[40] {#pl.40.40}
+[40] {#pl.40.40.2}
 Ms. Remigianus et Ivo, de Baptismo, cap. 194, addunt, et secunda. Ivo de Baptismo, cap. 194. Ivo de Baptismo, cap. 194.

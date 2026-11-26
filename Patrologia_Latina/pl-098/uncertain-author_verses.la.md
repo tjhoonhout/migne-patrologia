@@ -1,17 +1,17 @@
 ---
-id: pl.098.1974
-sigla: pl.98.verses
+id: pl.098.1974.la
+work: pl.098.1974
 title: "Verses"
-work: "Verses"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 98"
+authority-type: father
+edition: "PL 98"
 columns: "98"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1974.xml)"
 status: current
-anchors: "sigla.reference — {#pl.98.colN}"
+anchors: "migne-column — {#pl.98.colN}"
 ---
 
 # Verses
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.98.colN}"
 **Author**: Uncertain author  
 **Series**: PL 98  
 **Columns**: 98  
-
 [98] {#pl.98.98}
 Versus
 VERSUS DE CAROLO MAGNO.(Ex Martene, amplissima Collect.)
@@ -38,5 +37,5 @@ Versus Caroli imperatoris. Charta, Christo comite per telluris spatium Ad Caesar
 Versus Caroli imperatoris. Laudibus eximiis celebrantur tempora prisca, Omneque praeteritum gratificare solet. Cum moveat praesens famosis ora loquelis, Aggravat et plebis corda molesta dies, Credere quae sese incertis successibus ultro, Aut etiam nimia speque futura capit. Hoc homines inter passim contingit haberi, Rumori veterum cedere fama nova. Nobis e contra ordo est commutatus et usus, Priscis quique exstant tempora praeferimus. In queis Romuleum summa virtute gubernat Imperium dominus pacificus Carolus, Cui cedunt proceres, et gloria celsa priorum, Solis obumbrantur sidera ceu radiis, Flumina ceu Nilo, colles vincuntur olympo, Argento obryzum plus nitet Arabeum. Sic, Auguste, tibi cedit jam maxime regum Fama, vigor, virtus, gloria, nomen, honor. Singula nam reliquis virtutum dona redundant, In te cuncta videt quisque, notando probat. Sunt quos forma decens alios ventosa loquela, Nobilis aut sanguis, dextrave marte potens.
 
 
-[98] {#pl.98.98}
+[98] {#pl.98.98.2}
 Forte, Hesperiae. Multa hic desunt. Id est trino in una natura.

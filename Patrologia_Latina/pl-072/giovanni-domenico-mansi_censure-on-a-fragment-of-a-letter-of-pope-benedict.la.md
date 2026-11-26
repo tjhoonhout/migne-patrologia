@@ -1,17 +1,17 @@
 ---
-id: pl.072.6640
-sigla: pl.72.censure-on-a-fragment-of-a-letter-of-pope-benedict
+id: pl.072.6640.la
+work: pl.072.6640
 title: "Censure on a Fragment of a Letter of Pope Benedict"
-work: "Censure on a Fragment of a Letter of Pope Benedict"
 creator: "Giovanni Domenico Mansi"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 72"
+authority-type: father
+edition: "PL 72"
 columns: "72"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6640.xml)"
 status: current
-anchors: "sigla.reference — {#pl.72.colN}"
+anchors: "migne-column — {#pl.72.colN}"
 ---
 
 # Censure on a Fragment of a Letter of Pope Benedict
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.72.colN}"
 **Author**: Giovanni Domenico Mansi  
 **Series**: PL 72  
 **Columns**: 72  
-
 [72] {#pl.72.72}
 Censura
 JOANNIS DOMINICI MANSI IN FRAGMENTUM EPISTOLAE BENEDICTI CENSURA.

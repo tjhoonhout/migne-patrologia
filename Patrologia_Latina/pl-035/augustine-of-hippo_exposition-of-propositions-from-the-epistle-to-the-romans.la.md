@@ -1,17 +1,17 @@
 ---
-id: pl.035.2820
-sigla: pl.35.exposition-of-propositions-from-the-epistle-to-the-romans
+id: pl.035.2820.la
+work: pl.035.2820
 title: "Exposition of Propositions from the Epistle to the Romans"
-work: "Exposition of Propositions from the Epistle to the Romans"
 creator: "Augustine of Hippo"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 35"
+authority-type: father
+edition: "PL 35"
 columns: "35"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2820.xml)"
 status: current
-anchors: "sigla.reference — {#pl.35.colN}"
+anchors: "migne-column — {#pl.35.colN}"
 ---
 
 # Exposition of Propositions from the Epistle to the Romans
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.35.colN}"
 **Author**: Augustine of Hippo  
 **Series**: PL 35  
 **Columns**: 35  
-
 [35] {#pl.35.35}
 Expositio propositionum ex Epistola ad Romanos
 S. AURELII AUGUSTINI HIPPONENSIS EPISCOPI EXPOSITIO QUARUMDAM PROPOSITIONUM EX EPISTOLA AD ROMANOS.
@@ -386,5 +385,5 @@ LXXXIV. [Ib. XVI, 17, 18.]
 Quod autem ait, Obsecro vos, fratres, ut intendatis in eos qui dissensiones et scandala, praeter doctrinam quam vos didicistis, faciunt, de his intelligitur dicere, de quibus et ad Timotheum scripsit, dicens: « Sicut rogavi te, ut sustineres Ephesi, cum irem in Macedoniam, ut denuntiares quibusdam ne aliter docerent, neque intenderent fabulis et genealogiis interminatis, quae quaestiones magis praestant quam aedificationem Dei, quae est in fide » (I Tim. I, 3, 4) ; et ad Titum, « Sunt enim multi non subditi, vaniloqui et mentis seductores, qui maxime ex circumcisione sunt; quos oportet refelli; qui universas domos subvertunt, docentes quae non oportet, turpis lucri gratia: dixit quidam ex ipsis proprius eorum propheta, Cretenses semper mendaces, malae bestiae, ventres pigri » (Tit. I, 10-12) . Ad hoc enim refertur quod et hic ait, Hi enim Christo Domino non serviunt, sed suo ventri: de quibus alio loco dicit, Quorum Deus venter est (Philipp. III, 19) .
 
 
-[35] {#pl.35.35}
+[35] {#pl.35.35.2}
 Vide librum 1, cap. 23, Retractationum, col. 620, a verbis, Cum presbyter adhuc essem, n. 1, usque ad col. 622, n. 4, verbis, in Epistola Pauli ad Romanos. Collata est (praesens Expositio) ad Mss. Victorinos duos, ad unum Vaticanum, ad Thuaneum, Corbeiensem, Germanensem, Colbertinum, Jolyensem, Navarricum, et unum Bernardinorum Parisiensis collegii; ad variantes lectiones Lov. ex tribus Belgicis codicibus; ad editiones Am. Er. et Lov. Quibus in editionibus observamus propositionum distinctionem haud esse idoneam, una videlicet atque eadem propositione in duas pluresve passim dissecta: nunc porro alia induci distinctio cum numericarum notarum mutatione non potuit, ne pareret confusionem. Comparavimus praeterea omnes editiones initio Retr. et Confess. t. 1. memoratas. M. Scriptus circiter Christi an. 394: scilicet Augustino adhuc presbytero, ex lib. 1 Retract., cap. 23, n. 1. Editi: non inviti fecerunt. Nam cum ad mala. At omnes Mss., non inviti, sed cum, etc., excepto uno Victorino qui habet, non inviti fecerunt, sed cum. Editi: illa quae non fecerunt. Abest, non, ab octo Mss. Editi, jam peccatis dicit. Quod autem ait, Propterea. At Mss. carent istis verbis, Quod autem ait; quae in editis initium sunt Propositionis octavae. Sed contra in Mss. verba sequentia ad Propositionem septimam pertinent. Manichaei. Am. et Er., pax erit quam in quarto gradu constituimus. Ad isthaec verba, in similitudinem praevaricationis Adae, apud Am. et Er. omittuntur versus circiter quadraginta, et lacuna his tribus impletur verbis, hic minus habet, quae haud dubie e margine irrepserunt in textum. Atque inde contigit ut cum Propositione vigesima nona confunderetur altera quae incipiebat ab istis verbis: Quod autem ait, sed non sicut delictum, etc. Sic Mss. juxta graecum, di' henòs hamartêsantos. At editi per unum peccatum. Supra, Prop. 13. Mss., ut praevaricata peccata dimitterentur. Forte, et legem viri quasi legem quae. Editi, peccator peccans. Mss. vero, peccator aut peccatum. Sic alibi Augustinus quod forte in, graeco legeretur ê hamartia. I Retract. cap. 23, n. 1. Ibid. Editi, in timore. At Mss., in timorem; juxta graecum eis phobon, cui consentit Vulgata in antiquis Corbeiensibus Bibliis. Editi, Vanitas vanitatum. At Mss., Vanitas vanitantium; sicuti se aliquando legisse testatur Augustinus in lib. I Retractationum, cap. 7. Apud Am. et Er. omittitur, id est etiam ipsa quae tantummodo, etc. usque ad illud, id est ut et ipsa perveniat. Vid. Prop. 13. Quatuor Mss., sed interno homine invitat. Am. et Er., sed interno volumine invitat. Germanensis Ms., sed intra hominem invitat. In B., quod erant futura praesciebat. Er. Lugd. Ven Lov. secuti sumus. [M.] I Retract. cap. 23, n. 2, et lib. 1 de Praedest. SS., c. 3, dicit se hic errasse. Editi, ut vocatio peccatoris prorogetur. Melius Mss., peccatori praerogetur. Ibid., n. 3. De hoc et superioribus locis vid. Retract. lib. 1, cap. 23, nn. 3, 4. Nostri omnes Mss., et ad cultum suum pietatemque revocando perducere. I Retract. cap. 23, n. 4. In editis additur, est, quod a Mss. et a graeco abest: at Vaticanus Ms. ejus loco habet, venit. Isthaec sententia, Item si quis . . . . in majorem errorem labitur, quam Mss. omnes exhibent, omissa est apud Am. et Er. Am. Er. et sex Mss. hic et infra, necessitate. Omnes nostri Mss., evacuandam. Editi, diligit proximum. At Mss., alterum; juxta graec., ton eteron. Vaticanus codex, superfeceritis. Caeteri Mss., perfeceritis. Omnes Mss., infirmi ex se fuerint. Hic desinit opusculum in editis Am. et Er. omissa Propositione octogesima quarta, quae postrema est apud Lov. et apud omnes Mss.

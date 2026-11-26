@@ -1,17 +1,17 @@
 ---
-id: pl.158.465
-sigla: pl.158.verses-on-lanfranc
+id: pl.158.465.la
+work: pl.158.465
 title: "Verses on Lanfranc"
-work: "Verses on Lanfranc"
 creator: "Anselm of Canterbury"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 158"
+authority-type: father
+edition: "PL 158"
 columns: "158"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/465.xml)"
 status: current
-anchors: "sigla.reference — {#pl.158.colN}"
+anchors: "migne-column — {#pl.158.colN}"
 ---
 
 # Verses on Lanfranc
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.158.colN}"
 **Author**: Anselm of Canterbury  
 **Series**: PL 158  
 **Columns**: 158  
-
 [158] {#pl.158.158}
 Versus de Lanfranco
 S. ANSELMI VERSUS DE PRAEDECESSORE SUO LANFRANCO.

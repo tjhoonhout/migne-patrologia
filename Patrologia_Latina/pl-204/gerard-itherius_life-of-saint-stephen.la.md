@@ -1,17 +1,17 @@
 ---
-id: pl.204.5107
-sigla: pl.204.life-of-saint-stephen
+id: pl.204.5107.la
+work: pl.204.5107
 title: "Life of Saint Stephen"
-work: "Life of Saint Stephen"
 creator: "Gerard Itherius"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 204"
+authority-type: father
+edition: "PL 204"
 columns: "204"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5107.xml)"
 status: current
-anchors: "sigla.reference — {#pl.204.colN}"
+anchors: "migne-column — {#pl.204.colN}"
 ---
 
 # Life of Saint Stephen
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.204.colN}"
 **Author**: Gerard Itherius  
 **Series**: PL 204  
 **Columns**: 204  
-
 [204] {#pl.204.204}
 Vita S. Stephani
 VITA S. STEPHANI AUCTORE GERARDO PRIORE GRANDIMONTENSI SEPTIMO.(MARTEN. Ampl. Collect. VI 1043, ex duobus vetustis mss. Grandimontis, et tertio, recentiori, Majoris-Monasterii.)
@@ -585,5 +584,5 @@ LXXIV. De visione quam vidit domnus Hugo de Lacerta apud Muretum
 Quadam igitur die dum B. Hugo discipulus B. Stephani confessoris, a Grandimonte quo causa visitandi pastorem suum Stephanum de Liciaco venerat, cum socio suo Guidone de Miliaco iter arripiens descenderet, et versus domum nostram de Castenato tenderet, accidit ut campana ecclesiae Muretensis loci ad missam a fratribus pulsaretur. Qua audita, praedictus Hugo socio suo Guidoni dixit: « Frater, ingrediamur domum Mureti, ut missarum solemniis, Deo volente, interesse possimus. » Qui respondens: « Praesto sum, » ait. Divertentes vero ad locum illum, ingressi sunt cum omni festinatione domum orationis, et locum visionis divinae. Presbyter autem cellae illius solus cum solo ministro praeparabat se ad officium missae. Praedictus etenim Hugo cum surrexisset ab oratione, et oculos suos ad altare et ministros altaris intentus sublevasset, repente vidit sanctum Stephanum leviticis ornamentis indutum ac refulgentem, velut diaconum altari et sacerdoti cum omni devotione honorifice ministrantem, et etiam, ut sibi videbatur, audiebat eum evangelium pronuntiantem, deinde, ut moris est diacono, illum sacerdoti oblationem praestantem. Quo viso, vir Dei jam saepedictus Hugo alacris efficitur, lacrymis perfunditur, et a superno lumine illustratur, ac tanta visione laetatur, cujus tam celeberrimae visionis ac gloriosae visitationis ut certissimos testes haberet, vocavit unum de fratribus qui in ecclesia erant, quaerens ab eo quot vel quanti essent ministri altaris. Qui respondens, ait: « Domine, non sunt nisi duo, solus videlicet sacerdos cum solo ministro. » Revertente autem fratre illo in locum suum, vocavit et alium idem B. Hugo, quaerens iterum et iterum ab eo praedictum verbum. Cui et dixit frater ille: « Certe, domine mi, neminem ibi video praeter solum presbyterum cum suo socio. » Hoc autem totum faciebat, quatenus sibi melius crederetur, cum postmodum ab ipso alicui haec tam celebris visio manifestaretur. Scriptum est enim in lege divina: In ore duorum vel trium testium constat omne verbum (Deut. XIX) . His itaque peractis, et sacris missarum solemniis rite ac venerabiliter pertractatis, sanctus Stephanus confessor egregius ac Grandimontensis ordinis pastor et Pater primus, noluit discipulum suum quem valde dilexerat, et quem tanta ac tali visione vel visitatione coelitus illustraverat, insalutatum dimittere, sed conversus ad eum alacri vultu et laeta facie ei subridens, palmas suas extendit, et statim disparuit. Credimus siquidem quod vir Dei Stephanus tali extensione manuum convocaret discipulum suum ad coeleste regnum; nam eodem tempore fidelissimus Hugo fideliter migravit ad Christum. Cum autem egressus esset a loco illo, et cum socio supradicto laetus et laetabundus, vel de tanta consolatione ac visione consolatus, secum cogitando, viam carperet, invasit eum frater Guido tali modo, dicens ei: « Dic quaeso, mi Pater, cui multa manifestare consuevisti, et qui me indignum multa familiaritate multoque amore jamdudum amplecti dignatus es, quid est hoc quod hodie vidisti? Certe credo quod aliquid tibi Dominus revelare dignatus est. Vide ergo, Pater amantissime, ne mihi indigno peccatori tua benignitas tantam satagat abscondere visionem. » Cui ille: « Certe nescis quid petas, aut quid requiras a me, perge velociter et ambulemus simul. Desine ab hac stultitia, et noli quaerere, nec altum sapere quod non oportet. » Iterum frater ille adjecit: « Precor, Pater, nec moram facias, sed indica mihi visionem hanc quam vidisti: animadverti etenim, dum tecum essem in ecclesia, te plus solito sollicitum esse circa altaris officium. Cur enim cupis abscondere Dei donum et gratiam? Indica mihi pro Dei amore, quae et qualis fuit illa visio quam vidisti. » Cumque Pater ille amantissimus haec et horum similia a fratre illo audisset, protestatus est eum dicens: « In virtute Spiritus sancti et sub periculo animae tuae inhibeo fraternitati tuae, ne cui, dum vixero, manifestare praesumas hanc visionem quam a me petis tibi enucleari. » Cui ille respondit: « Promitto tibi per salutem animae meae, quod nemini pandam, dum vixeris. » Postmodum ille sanctissimus Pater indicavit ei per ordinem fideliter visionem quam viderat, et adjecit: « Scio me in proximo egressurum de ergastulo corporis mei, et ingressurum viam universae carnis, quia vocavit me magister meus ad nuptias Agni immaculati, ut inhabitem in domo Domini omnibus diebus vitae meae, et satier ab uberibus consolationis ejus. » Post transitum autem praedicti domni Hugonis, frater Guido hanc visionem fratribus revelare curavit.
 
 
-[204] {#pl.204.204}
+[204] {#pl.204.204.2}
 Veram peregrinationis Stephani vicecomitis Tiernensis causam ignorasse videtur Gerardus hujus Vitae auctor: nam constans est omnium auctorum sententia corpus S. Nicolai Barium translatum fuisse anno 1087, ac proinde aliquibus post annis quam peregrinationem suscepisset. Hic cespitat auctor non parum in his quae de Stephani apud Milonem archiepiscopum Beneventanum per annos XII commoratione narrat, cum constet Milonem vix duobus annis sedem Beneventanam occupasse. Id certe patet et ex brevi Chronico Beneventano apud nos ms. ubi ad annum 1074 Milonis ordinatio consignatur, ejus vero obitus anno sequenti, Roffredi vero ejus successoris electio anno 1076. Et ex instrumento ipsius Milonis apud Ughellum relato, in quo Milo primum sui praesulatus annum cum anno Christi 1075 componit. Mabillonius existimat Milonem superstitem fuisse anno 1078, quo per auctoritatem papae Gregorii septimi et per testimonium Milonis archiepiscopi, qui prius decanus Parisiensis, ab apostolico ordinatus est archiepiscopus Beneventanus, quem de hac re intercessorem apud papam habuit. Joannes quidam construxit cellam S. Florentii prope Dolum in Armorica. Verum aliquot ante annis intercedere potuit Milo quam cella illa construeretur, et certe invictissimis Ughellus probat argumentis Roffredum Milonis successorem sedisse anno 1076. De hac parentum visitatione silet Vita a Bollando edita. Si quatuor continuos annos post Milonis mortem moram fecit cum quodam cardinali S. Stephanus, ordinis sui fundamenta jacere non potuit ante annum 1080. Guillelmus de Dandina in Vita Hugonis de Lacerta, ait sanctum Stephanum quadragesimo et sexto conversionis suae anno fere ad coelum migrasse. Gallice Ambezac, vico media a Mureto leuca distante, ubi erat cella seu prioratus a monasterio S. Augustini Lemovicensis dependens. S. Gauchero. Una duntaxat leuca distat Grandismons a Mureta. In dioecesi Pictaviensi annexae prioratui de Quarta

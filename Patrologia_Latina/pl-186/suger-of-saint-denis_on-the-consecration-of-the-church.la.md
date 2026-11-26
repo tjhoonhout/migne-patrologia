@@ -1,17 +1,17 @@
 ---
-id: pl.186.8448
-sigla: pl.186.on-the-consecration-of-the-church
+id: pl.186.8448.la
+work: pl.186.8448
 title: "On the Consecration of the Church"
-work: "On the Consecration of the Church"
 creator: "Suger of Saint-Denis"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 186"
+authority-type: father
+edition: "PL 186"
 columns: "186"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/8448.xml)"
 status: current
-anchors: "sigla.reference — {#pl.186.colN}"
+anchors: "migne-column — {#pl.186.colN}"
 ---
 
 # On the Consecration of the Church
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.186.colN}"
 **Author**: Suger of Saint-Denis  
 **Series**: PL 186  
 **Columns**: 186  
-
 [186] {#pl.186.186}
 De consecratione Ecclesiae
 SUGERII ABBATIS S. DIONYSII LIBELLUS DE CONSECRATIONE ECCLESIAE A SE AEDIFICATAE ET TRANSLATIONE CORPORUM S. DIONYSII AC SOCIORUM EJUS Facta anno MCXL.(Dom FÉLIBIEN, Histoire de l' abbaye royale de Saint-Denis en France, Paris, 1796, in-fol. Preuv., p. CLXXXVII.)
@@ -90,5 +89,5 @@ Ut autem pactis ordinarie sanctae consecrationis mysteriis ventum est ad sanctar
 Revertentes igitur ad ecclesiam, et per gradus ad altare superius quieti sanctorum destinatum ascendentes, super antiquum altare pignoribus Sanctorum repositis, de nova ante novam eorum sepulturam consecranda agebatur principali ara quam domino Remensi archiepiscopo Samsoni imposuimus consecrandam. Agebatur etiam de aliis tam gloriose quam solemniter aris viginti consecrandis: quarum illam quae in medio, Salvatori nostro, et sanctorum choro angelorum et sanctae cruci 1 assignatur, domino Cantuariensi archiepiscopo Theobaldo: beatae semperque virginis Dei Genitricis Mariae domino Hugoni Rothomagensi archiepiscopo; S. Peregrini domino Hugoni Autissiodorensi episcopo; S. Eustachii domino Werdoni Catalaunensi episcopo; sanctae Osmannae domino Petro Silvanectensi episcopo; Sancti Innocentii domino Simoni Noviomensi episcopo; Sancti Cucuphatis domino Alviso Atrebatensi episcopo; S. Eugenii domino Algaro Constantiarum episcopo; S. Hilari domino Rotroco Ebroicensi episcopo; S. Joannis Baptistae et S. Joannis evangelistae domino Nicolao Cameracensi episcopo sacrandam imposuimus. In crypta vero inferius majus altare in honore sanctae Dei Genetricis Mariae virginis domino Gaufredo Burdegalensi archiepiscopo; in dextra parte altare S. Christophori martyris domino Heliae Aurelianensi episcopo; S. Stephani protomartyris domino Gaufredo Carnotensi episcopo; S. Eadmundi regis Domino Werdoni Senonensi archiepiscopo; sancti Benedicti domino Josleno Suessionensi episcopo. In sinistra parte Sanctorum Sixti, Felicissimi et Agapiti domino Miloni Tarvanensi episcopo; Sancti Barnabae apostoli domino Manassae Meldensi episcopo; item et S. Georgii martyris et Gauburgis virginis eidem episcopo; Sancti Lucae evangelistae Domino Odoni Belvacensi episcopo consecrandam assignavimus. Qui omnes tam festive, tam solemniter, tam diversi, tam concorditer, tam propinqui, tam hilariter ipsam altarium consecratione missarum solemnem celebrationem superius inferiusque peragebant, ut ex ipsa sui consonantia et cohaerente harmoniae grata melodia potius angelicus quam humanus concentus aestimaretur, et ab omnibus corde et ore acclamaretur: Benedicta gloria Domini de loco suo; benedictum et laudabile et superexaltatum nomen tuum, Domine Jesu Christe, quem summum Pontificem unxit Deus Pater oleo exsultationis prae participibus tuis. Quae sacramentali sanctissimi chrismatis delibutione et sacratissimae eucharistiae susceptione materialia immaterialibus, corporalia spiritualibus, humana divinis uniformiter concopulas, sacramentaliter reformas ad suum puriores principium. His et hujusmodi benedictionibus visibilibus invisibiliter restauras, etiam praesentem in regnum coeleste mirabiliter transformas, ut cum tradideris regnum Deo et Patri, nos et angelicam creaturam, coelum et terram, unam rempublicam potenter et misericorditer efficias; qui vivis et regnas Deus per omnia saecula saeculorum. Amen.
 
 
-[186] {#pl.186.186}
+[186] {#pl.186.186.2}
 Hic desinit ms. Chesnianus; reliqua suppeditavit codex S. Victoris Parisiensis

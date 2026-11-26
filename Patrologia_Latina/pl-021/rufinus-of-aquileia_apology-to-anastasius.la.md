@@ -1,17 +1,17 @@
 ---
-id: pl.021.8060
-sigla: pl.21.apology-to-anastasius
+id: pl.021.8060.la
+work: pl.021.8060
 title: "Apology to Anastasius"
-work: "Apology to Anastasius"
 creator: "Rufinus of Aquileia"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 21"
+authority-type: father
+edition: "PL 21"
 columns: "21"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/8060.xml)"
 status: current
-anchors: "sigla.reference — {#pl.21.colN}"
+anchors: "migne-column — {#pl.21.colN}"
 ---
 
 # Apology to Anastasius
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.21.colN}"
 **Author**: Rufinus of Aquileia  
 **Series**: PL 21  
 **Columns**: 21  
-
 [21] {#pl.21.21}
 Apologia ad Anastasium
 APOLOGIA QUAM PRO SE MISIT RUFINUS PRESBYTER AD ANASTASIUM ROMANAE URBIS EPISCOPUM.
@@ -27,30 +26,30 @@ Rufinus, ob interpretationem librorum Origenis περὶ Ἀρχῶν in crimen 
 403 I. Audivi quosdam, cum apud Beatitudinem tuam controversias, sive de fide, sive de aliis nescio quibus quaestionibus commoverent, etiam mei nominis fecisse mentionem. Et tua quidem Sanctitas velut ab ipsis incunabulis per Ecclesiasticae traditionis regulas instituta, de absente sibique bene et in fide, et in caritate Dei cognito, calumniantibus non accommodavit auditum. Ad me tamen quoniam appetitae existimationis meae fama pervenit, aequum putavi, ut (quoniam ipse post triginta fere annos 2 parentibus redditus sum, et durum satis atque inhumanum erat, si tam cito desererem eos, quos tam tarde reviseram: simul et quia 3 tam longi itineris labor fragiliorem me reddit ad iterandos labores) literis meis satisfacerem Beatitudini tuae, non ut de sancta mente tua, quae velut quoddam Dei sacrarium aliquid iniquum non recipit [Al., recepit] , maculam suspicionis abstergerem, sed ut aemulis 404 adversum me forte oblatrantibus, baculum quemdam tibi confessionis meae, quo abigerentur, offerrem.
 
 
-[0624B] {#pl.21.0624b}
+[624B] {#pl.21.624b}
 II. Quamvis igitur fides nostra persecutionis haereticorum tempore, quum in sancta Alexandrina Ecclesia degeremus, in carceribus, et exiliis, quae 4 pro fide inferebantur, probata sit: 5 tamen et nunc si quis est, qui vel tentare fidem nostram cupit, vel audire, vel discere: sciat quod 6 de Trinitate ita credimus, quod unius naturae sit, unius Deitatis, unius ejusdemque virtutis, atque substantiae: nec inter Patrem et Filium et Spiritum Sanctum sit prorsus ulla diversitas, nisi quod ille Pater est, et hic Filius, et ille Spiritus Sanctus. Trinitas in subsistentibus personis, unitas in natura atque substantia.
 
 
-[0625A] {#pl.21.0625a}
+[625A] {#pl.21.625a}
 III. Filium quoque Dei in novissimis diebus natum esse confitemur ex Virgine et Spiritu Sancto: carnem naturae humanae, atque animam suscepisse, in qua et passus est, et sepultus, et resurrexit a mortuis: in 405 eadem ipsa carne resurgens, 7 quae deposita fuerat in sepulcro: cum qua carne simul, atque anima post resurrectionem ascendit in caelos: unde et venturus exspectatur ad judicium 8 vivorum ac mortuorum.
 IV. Sed et carnis 9 nostrae resurrectionem fatemur integre, et perfecte futuram: hujus ipsius carnis nostrae, in qua nunc vivimus. Non, ut quidam calumniantur, alteram pro hac resurrecturam dicimus; sed hanc ipsam, nullo omnino ejus [Al. ei] membro amputato, vel aliqua corporis parte desecta, sed cui nihil omnino ex omni natura sua desit, nisi sola corruptio. Hoc enim promittit sanctus Apostolus, quod seminetur corpus in corruptione, et resurgat in incorruptione: et seminetur in infirmitate, surgat [Al. resurgat] in virtute: seminetur in ignominia, surgat in gloria; et quia [Al. quod] seminetur corpus animale, resurgat [Al. surgat] corpus spiritale (1. Cor. 15.) . Haec nobis de resurrectione tradita sunt ab his, a quibus sanctum baptisma in Aquilejensi Ecclesia consequuti sumus: quae puto ipsa esse, quae etiam Apostolica 10 sedes tradere, et docere consuevit.
 
 
-[0625B] {#pl.21.0625b}
+[625B] {#pl.21.625b}
 V. Dicimus quoque et judicium futurum, in quo judicio unusquisque recipiat propria corporis, prout gessit, sive bona, sive mala. Quod si homines recepturi sunt pro operibus suis: quanto magis et diabolus, qui omnibus existit [Al. exstitit] caussa peccati? De quo illud sentimus, quod scriptum est in Evangelio: quia et [Al. tac. et] ipse diabolus, et omnes angeli ejus, cum his qui opera ejus faciunt, id est, qui criminantur fratres, cum ipso pariter aeterni 406 ignis 11 haereditate potientur (Matth. 25.) . Si quis ergo negat diabolum aeternis ignibus mancipandum, partem cum ipso aeterni ignis accipiat, ut [Al. et] sentiat quod negavit.
 
 
-[0626A] {#pl.21.0626a}
+[626A] {#pl.21.626a}
 VI. Audio, et de anima quaestiones esse commotas [Al. multas esse] . De qua re utrum recipi debeat querimonia, aut abjici, vos probate. Si autem et de me quid sentiam quaeritur, fateor me de hac quaestione apud quamplurimos Tractatorum diversa legisse. Legi quosdam dicentes, quod pariter cum corpore per humani seminis traducem etiam anima 12 diffundatur: et hoc quibus poterant assertionibus confirmabant. Quod puto inter Latinos Tertullianum sensisse, vel Lactantium, fortassis et alios nonnullos. Alii asserunt, quod formatis in utero corporibus, Deus quotidie faciat animas et infundat: alii quod 13 factas jam olim, idest, tunc cum omnia Deus creavit ex nihilo, nunc eas judicio suo dispenset in corpore. Hoc sentit et Origenes, et nonnulli alii Graecorum. Ego vero cum haec singula legerim, Deo teste, dico, quia usque ad praesens certi, et definiti aliquid de hac quaestione non teneo, sed Deo relinquo scire, quid sit in vero, et si cui ipse revelare dignabitur. Ego tamen haec singula et legisse me non nego, et adhuc ignorare confiteor, praeter hoc, quod manifeste tradit Ecclesia, Deum esse animarum et corporum 14 creatorem.
 
 
-[0626B] {#pl.21.0626b}
+[626B] {#pl.21.626b}
 VII. Sane quia audio inde etiam esse disputatum, quod quaedam Origenis rogatus a fratribus de Graeco in Latinum transtuli, puto quod omnes intelligant, haec [Al. hoc] pro solo livore culpari. 407 Si enim aliquid est, quod displiceat in auctore, quare id ad interpretem detorquetur? Sicut 15 in Graecis habetur, rogatus sum ut Latinis ostenderem. Graecis sensibus verba dedi Latina tantummodo. Sive ergo in illis sensibus laus inest aliqua, non est mea: sive culpa, similiter non est mea. Quinimo etiam illud adjeci, sicut in Praefatiuncula mea designavi, ut in quantum possem, aliquanta deciderem: illa tamen, quae mihi 16 ad suspicionem veniebant, quod non ab ipso Origene ita dicta, sed ab aliis viderentur inserta, propter hoc, quod de eisdem rebus in aliis locis ejusdem auctoris catholice dictum legeram. Nemo ergo mihi ex hoc, quaeso te, sancte ac venerabilis et beate Pater, conflet invidiam: nemo factionibus utatur et calumniis, quod in Ecclesia Dei fieri non licet. Ubi enim 408 simplicitas tuta erit et innocentia, si 17 hic non erit? Origenis ego neque defensor sum, neque assertor, neque primus interpres. Alii ante me hoc idem opus fecerant, feci et ego postremus rogatus a fratribus. Si jubetur ne fiat, jussio observari 18 solet in posterum. Si culpantur, qui ante jussionem fecerunt, culpa a primis incipiat.
 
 
-[0628A] {#pl.21.0628a}
+[628A] {#pl.21.628a}
 VIII. Ego autem [Al. enim] praeter hanc fidem, quam supra exposui, idest, quam Ecclesia Romana, et Alexandrina, et Aquilejensis nostra tenet, quaeque Jerosolymis praedicatur, aliam nec habui 19 unquam, quam, nec habeo in Christi nomine, nec habebo. Et si quis aliter credit, quisquis ille est, anathema sit. Reddent autem in die judicii rationem hi, qui offendicula, et dissensiones et scandala fratribus propter invidiam solam generant et livorem.
 
 
-[21] {#pl.21.21}
+[21] {#pl.21.21.2}
 Ita in duobus mss. Coisliniano, et Navar., teste P. Coustantio, inscribitur. In uno Corbeiensi brevius, Apologia Rufini ad Anastasium Papam. In Guarneriano Apologia ejusdem Rufini, quam pro se misit ad Athanasium (leg. Anastasium) Romae Episcopum. Haec est quam Hieronymus toto libro II. adversus Rufinum sibi confutandam proposuit. Confer Hieron. lib. laudato num. 2. Guarnerian. ms. tacet triginta. Guarnerian., simulque; tum juncto et Coisliniano ms., tam longinqui, al. jam longi. Scimus hanc Rufino laudem abs Hieronymo libro laudato imminui, ac fere prorsus invideri. Praestat tamen Nostro hac in re fidem adhibere, eadem de se testanti etiam lib. II. Histor. Eccl. cap. 4. Eorum, ait, gesta refero, quorum in passionibus SOCIUS esse promerui. Recole quae nos ibi, et Vitam lib. I. cap. 2. In Guarnerian. ms., probata sit, et ut si quis est, qui nunc tentare, etc. Quae hinc subsequuntur de fide Trinitatis, deque carnis resurrectione ad finem usque quarti numeri, Bachiarius in suo de fide Libello, quem Cl. Muratorius Tom. II. Anecdotorum vulgavit, totidem ferme verbis descripsit: quod haec Rufini scriptio quanti jam tunc fieret, indicio est. Hanc tacet Guarnerianus verborum pericopam, quae deposita fuerat in sepulcro. Ex hoc autem loco et subsequenti, ubi carnis HUJUS resurrectio dicitur, contendit V. C. Bachiarii nuperus illustrator, Rufino adscribendum esse opusculum quoque illud, sive libellum relatum in codice Canonum Ecclesiae Romanae Cap. 39. tom. II. Operum S. Leonis edit. Quesnellianae pag. 74. et ei quidem adscribendum, non ut S. Gregorii Nazianzeni Interpreti, sed ut primigenio auctori: aut certe quidem alicui e Latinis, qui Rufini scripta de corporum Resurrectione expilaverit, Apologiam hanc scilicet, et Invectivam, ut vocat, primam cap. 3. et 4. Quesnellius Dissert. XIV. cap. 7. opusculum illud Gregorio Baetico Eliberitano Episcopo adtribuit: Monachi Benedictini in Historia Literaria Galliarum tom. I. part. II. Phoebadii Agenensis esse suspicantur. Omnino alterius (quisquis ille fuerit) magis quam Rufini stilum atque ingenium refert. Addunt judex et vulgati antea libri et Guarnerianus ms. tam heic loci, quam in Apologiae adversus Hieronymum lib. I. num. 4. ubi verba haec eadem recurrunt. Castigatiores autem mss. ignorant. Tacet Guarnerian. pronomen nostrae, non heic modo, sed et tertio ab hoc versu, ubi denuo occurrit: quo quidem loco illud et mss. alii et plerique editi libri reticent. Nos olim existimavimus additum ἐμφατικῶς a Rufino, ut omnem Origenianae sententiae suspicionem ab se longius removeret. In Guarneriano, quae Ecclesia Apostolici Dei (rescribendum videtur Domni) sedes, etc. Navar. ms. fides pro sedes legit. Pergit porro noster, tradere solent et docere absque addito consuevit, quemadmodum et duo, quos laudat P. Coustantius, mss. habent. Idem ms. patres; tum, aeterni ignis accipiat haereditate potietur, pro quo scilicet postremo verbo potietur, glossator non nemo ad libri oram accipiat scripsit, quod postmodum librarius imprudens una in textum intrusit. Notum quantopere hanc loquendi formulam, aeterni ignis haereditate potiri, Hieronymus exagitarit, atque irriserit. Quis, ait, unquam audivit potiri ignibus, et frui suppliciis? Eum videsis lib. II. cap. 6. et seq. Ex his porro constat, lectum lectum vitiose olim apud Nostrum haereditalem patientur. Mox in Guarneriano ergo adverbium desideratur. Iterum Guarnerian. infundatur. Tum antea editi, et hi quibus poterat, etc. Consulendus S. Hieronymus libro dudum laudato num. 8. et seq. Voculam quod idem ms. tacet. Denuo idem ms. conditorem praefert: subsequenti versu esse verbum omittit. Plus habet Guarnerian. ms. sicut enim in Graecis habetur, sic rogatus, etc. Item altero ab hoc versu est, habet pro inest. Paulo elegantius, falso tamen legebatur in suspicionem. Hieronymus barbariem sermonis ad suspicionem venire, et quod praecedit, quin imo etiam, Presbytero Aquilejensi exprobrat. Coustantius maluit hoc, suppletque quod ego feci. Quae quidem vitia sermonis atque incohaerentias, nec peccavit Rufinus nec peccat. Nempe hic loci adverbium alteri ubi respondet, sensusque perspicuus est, non licere in Ecclesia calumniari; ubi enim tuta erit innocentia, si hic sive in Ecclesia non erit? Mox cod. Guarnerian. enim pro ego legit. Vulgati antea et cod. ipse Guarnerian., debet, renitentibus mss. plerisque aliis. Consule Hieronymi censuram. Guarnerian., non habui unquam in me, nec habeo in Christo hominem, pro in isto homine, quod olim editi, tametsi vitiose, cohaerentius tamen praeferebant. Impressam lectionem P. Coustantius e mss. restituit.

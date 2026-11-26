@@ -1,25 +1,24 @@
 ---
-id: pl.004.3758
-sigla: pl.4.on-zeal-and-envy
+id: pl.004.3758.la
+work: pl.004.3758
 title: "On Zeal and Envy"
-work: "On Zeal and Envy"
 creator: "Cyprian of Carthage"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 4"
-columns: "4–0652B"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 4"
+columns: "4–652B"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3758.xml)"
 status: current
-anchors: "sigla.reference — {#pl.4.colN}"
+anchors: "migne-column — {#pl.4.colN}"
 ---
 
 # On Zeal and Envy
 
 **Author**: Cyprian of Carthage  
 **Series**: PL 4  
-**Columns**: 4–0652B  
-
+**Columns**: 4–652B  
 [4] {#pl.4.4}
 De zelo et livore
 LIBER DE ZELO ET LIVORE.
@@ -29,168 +28,168 @@ ARGUMENTUM.
 Paucis libri hujus argumentum reddit in haec verba D. Pontius in vita Cypriani: « Quis, inquit, livorem de venenata invidiae malignitate venientem, dulcedine remedii salutaris inhiberet? » Principio igitur, postquam eo gravius crimen esse zelum seu livorem, quo occultius est malum, et originem ejus diabolo ascribendam docuit: propositis etiam obiter invidiae exemplis e Veteri Testamento, radicem malorum omnium invidiam esse, per singula vitiorum genera deducit; atque adeo recte et a Christo et ab Apostolis, non uno in loco, interdictum fraternum odium, Postremo ubi Dei exemplo ad dilectionem inimicorum eos adhortatus est, praemiorum coronis propositis ab hoc malo deterret.
 
 
-[0638D] {#pl.4.0638d}
+[638D] {#pl.4.638d}
 2 I. ZELARE quod bonum 3 videas et invidere melioribus leve apud quosdam et modicum crimen videtur, fratres dilectissimi; dumque existimatur leve esse et modicum, non timetur; dum non timetur, contemnitur; dum contemnitur, non facile vitatur, et fit caeca et occulta pernicies: quae, dum minus perspicitur ut caveri a providentibus 4 possit, improvidas mentes latenter affligit. Porro autem Dominus prudentes esse nos jussit, et cauta sollicitudine vigilare praecepit, ne adversarius vigilans semper 5 et semper insidians, ubi in pectus obrepserit 6 , de scintillis conflet incendia, de parvis maxima exaggeret, et, dum remissis et incautis leniore aura et flatu molliore blanditur, procellis ac turbinibus excitatis, ruinas fidei et salutis ac vitae naufragia moliatur. Excubandum est itaque, fratres dilectissimi, atque omnibus viribus elaborandum ut inimico saevienti et jacula sua in omnes corporis partes 7 quibus percuti et vulnerari possumus, dirigenti sollicita et plena vigilantia repugnemus 256, secundum quod Petrus apostolus in Epistola sua praemonet et docet dicens: Sobrii estote et vigilate, quia adversarius vester diabolus tamquam leo rugiens circuit, aliquem devorare quaerens 8 (I Pet. V, 8) .
 
 
-[0639B] {#pl.4.0639b}
+[639B] {#pl.4.639b}
 9 II. Circuit ille nos singulos, et tamquam hostis clausos obsidens, muros explorat, et tentat an sit pars aliqua murorum minus stabilis et minus fida, cujus aditu ad interiora penetretur. Offert oculis formas illices 10 et faciles voluptates 11 , ut visu destruat castitatem. Aures per canora musica 12 tentat, ut soni dulcioris auditu solvat et molliat christianum vigorem. Linguam convicio provocat, manum injuriis lacessentibus ad petulantiam caedis instigat; ut fraudatorem faciat, lucra opponit injusta; ut animam pecunia capiat 13 , ingerit perniciosa compendia; honores terrenos promittit, ut coelestes adimat; ostentat falsa, ut vera subripiat: et cum latenter non potest fallere, exerte atque aperte 14 minatur, terrorem turbidae persecutionis intentans, ad debellandos Dei servos inquietus semper et semper infestus, in pace subdolus, in persecutione violentus.
 
 
-[0640A] {#pl.4.0640a}
+[640A] {#pl.4.640a}
 15 III. Quamobrem, fratres dilectissimi, contra omnes diaboli fallaces insidias vel apertas minas stare debet instructus animus et armatus, tam paratus 16 semper ad repugnandum quam est ad impugnandum semper paratus inimicus. Et, quoniam frequentiora sunt tela ejus quae latenter obrepunt, magisque occulta et clandestina jaculatio quo minus perspicitur, hoc et gravius et crebrius in vulnera nostra grassatur, ad haec quoque intelligenda et depellenda vigilemus ex quibus est zeli et livoris malum. Quod si quis penitus inspiciat, inveniet nihil magis Christiano cavendum, nihil cautius providendum quam ne quis invidia et livore capiatur; ne quis fallentis inimici 17 caecis laqueis implicatus, dum zelo frater in fratris odia convertitur, gladio suo nescius ipse perimatur. Quod ut colligere plenius et manifestius perspicere possimus, ad caput ejus atque originem recurramus. Videamus unde zelus, et quando et quomodo coeperit. Facilius enim a nobis malum tam perniciosum vitabitur, si ejusdem mali et origo et magnitudo noscatur.
 
 
-[0640B] {#pl.4.0640b}
+[640B] {#pl.4.640b}
 18 IV. Hinc diabolus inter initia statim mundi et periit primus et perdidit. Ille angelica majestate subnixus 19 , ille Deo acceptus et charus, postquam hominem ad imaginem Dei factum conspexit, in zelum malivolo livore prorupit, non prius alterum dejiciens instinctu zeli quam ipse zelo ante dejectus, captivus antequam capiens, perditus antequam perdens, dum, stimulante livore 20 , homini gratiam datae immortalitatis eripit 21 , ipse quoque id quod prius fuerat amisit. Quale malum est, fratres dilectissimi, quo angelus cecidit, quo circumveniri et subverti alta illa et praeclara sublimitas potuit, quo deceptus est ipse qui decepit! Exinde invidia grassatur in terris, dum livore periturus magistro perditionis obsequitur, dum diabolum qui zelat imitatur, sicut scriptum est: Invidia autem diaboli mors introivit in orbem terrarum (Sap. II, 24) . Imitantur ergo illum qui sunt ex parte ejus.
 
 
-[0641A] {#pl.4.0641a}
+[641A] {#pl.4.641a}
 22 V. Hinc denique novae fraternitatis prima odia, hinc parricidia nefanda coeperunt (Gen. IV) , dum Abel justum Cain zelat injustus, dum bonum malus invidia et livore persequitur. Tantum valuit ad consummationem facinoris aemulationis furor, ut nec charitas fratris, nec sceleris immanitas, nec timor Dei, nec poena delicti cogitaretur. Injuste oppressus est qui justitiam primus ostenderat, odia perpessus est qui odisse non noverat, occisus est impie qui moriens non repugnabat. Et quod Esau fratri suo Jacob inimicus exstitit, zelus fuit (Gen. XXVII) . Nam, quia ille benedictionem patris acceperat, hic in odium257 persecutionis facibus livoris exarsit. Et quod Joseph fratres sui vendiderunt, causa vendendi de aemulatione descendit (Gen. XXXVII) . Postquam id quod sibi in visionibus prosperum fuerat ostensum, simpliciter ut fratribus frater exposuit, in invidiam malivolus animus erupit. Saul quoque rex ut David odisset, ut persecutionibus saepe repetitis innocentem, misericordem, mitem, 23 lenitate patientem necare cuperet, quid aliud quam zeli stimulus provocavit (I Reg. XVIII) ? Quia, Goliath interfecto, et ope ac dignatione divina tanto hoste deleto 24 , populus admirans in laudes David praedicationis suffragio 25 prosiliit (III Reg. XVII) , Saul 26 simultatis atque insectationis furias de livore concepit. Et ne longum faciam singulos recensendo 27 , pereuntis semel 28 populi attendamus interitum. Judaei nonne inde perferunt dum Christo malunt invidere quam credere? Obtrectantes magnalibus quae ille faciebat, zelo excaecante decepti sunt, nec ad divina noscenda cordis oculos aperire potuerunt.
 
 
-[0642A] {#pl.4.0642a}
+[642A] {#pl.4.642a}
 29 VI. Quae nos considerantes 30 , fratres dilectissimi, contra tantam mali perniciem vigilanter et fortiter dicata Deo pectora muniamus. Aliorum mors proficiat ad nostram salutem, imprudentium poena providentibus conferat sanitatem. Non est autem quod aliquis existimet malum istud una specie contineri aut brevibus terminis et angusto fine concludi. Late patet zeli multiplex et foecunda pernicies. Radix est 31 malorum omnium, fons cladium, seminarium delictorum, materia culparum. Inde odium surgit, animositas inde procedit. Avaritiam zelus inflammat, dum quis suo non potest esse contentus, videns alterum ditiorem. Ambitionem zelus excitat, dum cernit quis alium in honoribus altiorem 32 . Zelo excaecante sensus nostros atque in ditionem suam mentis arcana redigente, Dei timor spernitur, magisterium Christi negligitur, judicii dies non providetur. Inflat superbia, exacerbat saevitia, perfidia praevaricatur, impatientia concutit, furit discordia, ira fervescit; nec se jam potest cohibere vel regere qui factus est potestatis alienae. Hinc Dominicae pacis vinculum rumpitur, hinc charitas fraterna violatur, hinc adulteratur veritas, unitas scinditur, ad haereses atque ad schismata prosilitur, dum obtrectatur sacerdotibus, dum episcopis invidetur, dum quis aut queritur non se potius ordinatum 33 , aut dedignatur alterum ferre praepositum. Hinc recalcitrat, hinc rebellat de zelo superbus, de aemulatione perversus, animositate et livore non hominis, sed honoris inimicus.
 
 
-[0643A] {#pl.4.0643a}
+[643A] {#pl.4.643a}
 34 VII. Qualis vero est 35 animae tinea, quae cogitationum tabes, pectoris quanta rubigo, zelare in altero vel virtutem ejus vel felicitatem, id est odisse in eo vel merita propria vel beneficia divina, in malum proprium bona aliena convertere, illustrium prosperitate torqueri, aliorum gloriam facere suam poenam, et velut quosdam pectori suo admovere carnifices, cogitationibus et sensibus suis adhibere tortores, qui se intestinis cruciatibus lacerent, qui cordis secreta malivolentiae ungulis pulsent! Non cibus talibus laetus, non potus potest esse jucundus. Suspiratur semper et ingemiscitur et doletur; dumque ab invidis numquam livor exponitur, diebus ac noctibus pectus obsessum sine intermissione laniatur. Mala caetera habent terminum 36 , et quodcumque delinquitur, delicti consummatione finitur. In adultero cessat facinus perpetrato stupro, in latrone conquiescit scelus homicidio admisso, et praedoni rapacitatem 37 statuit praeda possessa, et falsario modum ponit impleta fallacia. Zelus terminum non habet, permanens jugiter malum et sine fine peccatum; quantoque ille cui 258 invidetur successu meliore profecerit, tanto invidus in majus incendium livoris ignibus inardescit.
 
 
-[0644A] {#pl.4.0644a}
+[644A] {#pl.4.644a}
 38 VIII. Hinc vultus minax, torvus aspectus, pallor in facie, in labiis tremor, stridor in dentibus, verba rabida, effraenata convicia, manus ad caedis violentiam prompta, etiamsi a gladio interim vacua, odio tamen furiatae mentis 39 armata. Et idcirco Spiritus sanctus dicit in Psalmis: Noli zelare 40 bene ambulantem in via sua. Et iterum: Observabit peccator justum, et stridebit 41 ad eum dentibus suis 42 . Deus autem irridebit eum, quoniam providet quia veniet dies ejus 43 (Psal. XXXVI, 7, 12, 13) . Hos beatus apostolus Paulus designat et denotat dicens: Venenum aspidum sub labiis eorum, et os eorum maledictione 44 et amaritudine plenum est. Veloces 45 ad effundendum sanguinem pedes eorum. contritio 46 et calamitas in viis eorum qui viam pacis 47 non agnoverunt, nec est timor Dei ante oculos eorum (Rom. III, 13 18) .
 
 
-[0644B] {#pl.4.0644b}
+[644B] {#pl.4.644b}
 48 IX. Multo malum levius et periculum minus est cum membra gladio vulnerantur. Facilis cura est ubi plaga perspicua est, et cito ad sanitatem medela subveniente perducitur 49 quod videtur. Zeli vulnera abstrusa sunt et occulta; nec remedium curae medentis admittunt quae se intra conscientiae latebras caeco dolore clauserunt. Quicumque es invidus et malignus, videris quam sis eis quos odisti insidiosus, perniciosus, infestus. Nullius magis quam tuae salutis inimicus es. Quisquis ille est quem zelo persequeris, subterfugere et vitare te poterit; tu te non potes fugere 50 : ubicumque fueris, adversarius tuus tecum est, hostis semper in pectore tuo est 51 , pernicies intus inclusa est, ineluctabili catenarum nexu ligatus et vinctus es, zelo dominante captivus es, nec solatia tibi ulla subveniunt. Perseverans malum est hominem persequi ad Dei gratiam pertinentem. Calamitas sine remedio est odisse felicem.
 
 
-[0645A] {#pl.4.0645a}
+[645A] {#pl.4.645a}
 52 X. Et idcirco, fratres dilectissimi, huic periculo consulens Dominus, ne quis zelo fratris in laqueum mortis incurreret, cum eum discipuli interrogarent quis inter illos 53 major esset: Qui fuerit, inquit, minimus in omnibus vobis, hic erit magnus (Luc. IX, 48) . Amputavit omnem aemulationem responso suo, omnem causam et materiam mordacis invidiae eruit et abscidit. Discipulo Christi 54 zelare non licet 55 , non licet invidere. Exaltationis apud nos non potest esse contentio: de humilitate ad summa crescimus 56 , didicimus unde placeamus. Denique et apostolus Paulus instruens et monens ut qui, illuminati Christi lumine tenebras nocturnae conversationis evasimus, in factis atque in operibus luminis ambulemus, scribit et dicit: Nox transivit, dies autem appropinquavit. Abjiciamus ergo opera tenebrarum, et induamus 57 arma lucis. Tamquam in die decenter 58 ambulemus, non in comessationibus et ebrietatibus, non in concupiscentiis et impudicitiis, non in certaminibus et zelo (Rom. XIII, 12, 13) . Si recesserunt de pectore tuo tenebrae, si nox inde discussa est, si caligo detersa est, si illuminavit sensus tuos splendor diei, si homo lucis esse coepisti, quae sunt Christi gere, quia lux et dies 59 Christus est.
 
 
-[0645C] {#pl.4.0645c}
+[645C] {#pl.4.645c}
 60 XI. Quid in zeli tenebras ruis? quid te nubilo livoris involvis? quid invidiae caecitate omne pacis et charitatis lumen extinguis? quid ad diabolum cui renuntiaveras redis? quid Cain similis existis? Homicidii namque facinore constringi eum qui zelaverit et edio habuerit fratrem suum, declarat Joannes apostolus in Epistola sua dicens: Qui fratrem suum odit, homicida est; et scitis quia omnis homicida non habet in se vitam manentem (I Joan. III, 15) . Et iterum: Qui dicit se in luce esse, et fratrem suum odit, in tenebris est usque adhuc, et in tenebris ambulat, et non scit quo eat 61 ; quoniam tenebrae excaecaverunt oculus ejus (Ibid. II, 9-11) . Qui odit, inquit, fratrem suum, in tenebris ambulat, et non scit quo eat. It enim 259 nescius in gehennam, ignarus et caecus praecipitatur in poenam, recedens scilicet a Christi lumine monentis et dicentis: Ego sum lumen mundi. Qui me secutus fuerit non ambulabit in tenebris, sed habebit lumen vitae (Joan. VIII, 12) . Sequitur autem Christum qui praeceptis ejus insistit, qui per magisterii ejus viam graditur, qui vestigia ejus atque itinera sectatur, qui id quod Christus et docuit et fecit imitatur, secundum quod Petrus 62 quoque hortatur et monet dicens: Christus passus est pro nobis 63 , relinquens vobis exemplum ut sequamini vestigia ejus (I Pet. II, 21) .
 
 
-[0646B] {#pl.4.0646b}
+[646B] {#pl.4.646b}
 XII. Meminisse debemus quo vocabulo plebem suam Christus appellet, quo titulo gregem suum nuncupet. Oves nominat, ut innocentia christiana ovibus aequetur (Joan. X, 2; Matth. X, 16) ; agnos vocat, ut agnorum naturam simplicem simplicitas mentis imitetur. Quid sub vestitu ovium lupus latitat? quid gregem Christi qui se christianum mentitur infamat? Christi nomen induere et non per Christi viam pergere, quid aliud quam praevaricatio est divini nominis, quam desertio itineris salutaris? quando ipse doceat et dicat eum ad vitam venire qui mandata 64 servaverit, et eum esse sapientem qui verba ejus audierit et fecerit, doctorem quoque eum maximum in regno coelorum vocari qui fecerit et sic docuerit (Matth. V, 19) ; tunc praedicanti profuturum quod bene atque utiliter praedicatum fuerit, si id quod ore promitur factis sequentibus impleatur. Quid vero insinuavit crebrius discipulis suis Dominus, quid inter salutaria monita et praecepta caelestia custodiendum magis servandumque mandavit, quam ut eadem dilectione qua discipulos ipse dilexit, nos quoque invicem 65 diligamus (Joan. XIII, 34) ? Quomodo autem vel pacem Domini vel charitatem tenet qui, intercedente zelo, nec pacificus potest esse nec charus?
 
 
-[0646C] {#pl.4.0646c}
+[646C] {#pl.4.646c}
 66 XIII. Ideo et apostolus Paulus, cum pacis et charitatis merita depromeret, cumque asseveraret firmiter et doceret nec fidem sibi, nec eleemosynas, nec passionem quoque ipsam confessoris et martyris 67 profuturam, nisi charitatis foedera integra atque inviolata servasset, adjecit et dixit: Charitas magnanima est, charitas benigna est, charitas non zelat (I Cor. XIII, 4) ; docens scilicet et ostendens eum posse charitatem tenere quisquis magnanimus fuerit et benignus et zeli ac livoris alienus. Item alio loco, cum moneret ut homo jam sancto Spiritu plenus et nativitate coelesti Dei filius factus non nisi spiritalia et divina sectetur, ponit et dicit: Et ego quidem, fratres, non potui vobis loqui quasi spiritalibus, sed quasi carnalibus, tamquam infantibus in Christo. Lacte vos potavi 68 , non cibo, nondum enim poteratis, sed neque nunc potestis 69 . Adhuc enim estis carnales. Ubi enim in vobis 70 zelus et contentio et dissensiones sunt, nonne carnales estis et secundum hominem ambulatis (I Cor. III, 1-3) ?
 
 
-[0647A] {#pl.4.0647a}
+[647A] {#pl.4.647a}
 XIV. Obterenda sunt, fratres dilectissimi, vitia et peccata carnalia, et terreni corporis infesta labes spiritali vigore calcanda, ne, dum iterum ad veteris hominis conversationem revolvimur, lethalibus laqueis implicemur, Apostolo hoc idem providenter 71 et salubriter praemonente: Itaque, inquit, fratres, non secundum carnem vivamus: si enim secundum carnem vixeritis 72 , incipietis mori: si autem spiritu opera carnis mortificaveritis 73 , vivetis. Quotquot enim Spiritu Dei aguntur, hi filii Dei sunt (Rom. VIII, 12-14) . Si filii Dei sumus, si templa ejus esse jam coepimus, si, accepto Spiritu sancto, sancte et spiritaliter vivimus, si de terris oculos ad coelum sustulimus, si ad superna et divina plenum Deo et Christo pectus ereximus, non nisi quae sunt Deo et Christo digna faciamus, sicut et Apostolus excitat et hortatur: Si consurrexistis 74 , inquit, cum Christo, quae sursum sunt quaerite, ubi Christus est in dextera Dei sedens; quae sursum sunt sapite, 260 non quae super terram 75 . Mortui enim estis, et vita vestra abscondita est cum Christo in Deo. Cum autem Christus apparuerit vita vestra, tunc et vos apparetitis cum ipso in gloria (Coloss. III, 1-4) . Qui ergo in Baptismo secundum hominis antiqui peccata carnalia et mortui 76 et sepulti sumus, qui regeneratione coelesti Christo consurreximus, quae sunt Christi et cogitemus pariter et geramus, sicut idem Apostolus docet rursus et monet dicens: Primus homo de terrae limo, secundus homo de coelo. Qualis ille de limo, tales et qui de limo; et qualis coelestis, tales et coelestes. Quomodo portavimus imaginem ejus qui de limo est, portemus et imaginem ejus qui de coelo est (I Cor. XV, 47-49) . Imaginem autem coelestem portare non possumus, nisi in eo quod esse jam coepimus 77 , Christi similitudinem praebeamus.
 
 
-[0648A] {#pl.4.0648a}
+[648A] {#pl.4.648a}
 78 XV. Hoc est enim mutasse quod fueras et coepisse esse quod non eras, ut in te divina nativitas luceat, ut ad Patrem Deum deifica disciplina respondeat, ut honore et laude vivendi Deus in homine clarescat, ipso exhortante et monente et eis qui se clarificant vicem mutuam pollicente: Eos, inquit, qui clarificant me clarificabo; et qui spernit me spernetur (I Reg. II, 30) . Ad quam clarificationem 79 formans nos ac praeparans Dominus et Filius Dei similitudinem Dei Patris insinuans in Evangelio suo dicit: Audistis quia dictum est: Diliges proximum tibi 80 , et odio habebis 81 inimicum tibi. Ego autem dico vobis: Diligite inimicos vestros, et orate pro his qui vos persequuntur, ut sitis filii Patris vestri 82 qui in coelis est, qui solem suum oriri facit super bonos et malos, et pluit super justos et injustos (Levit. XIX; Matth. V, 43-45) . Si hominibus laetum est et gloriosum filios habere consimiles, et tunc magis generasse delectat si ad patrem lineamentis paribus soboles subsiciva 83 respondeat, quanto major in Deo Patre laetitia est cum quis sic spiritaliter nascitur, ut in actibus ejus et laudibus divina generositas 84 praedicetur? Quae justitiae palma est, quae corona, esse se talem 85 de quo Deus non dicat: Filios generavi 86 et exaltavi, ipsi autem spreverunt me. (Isa. I, 2) . Collaudet te potius 87 Christus et invitet ad praemium dicens: Venite, benedicti Patris mei, percipite regnum quod vobis paratum est ab origine mundi (Matth. XXV, 34) .
 
 
-[0649A] {#pl.4.0649a}
+[649A] {#pl.4.649a}
 88 XVI. His meditationibus corroborandus est animus, fratres dilectissimi, ejusmodi exercitationibus contra omnia diaboli jacula firmandus. Sit in manibus divina lectio, in sensibus Dominica cogitatio: oratio jugis omnino non cesset: salutaris operatio perseveret. Spiritalibus semper actibus occupemur, ut quotiescumque inimicus accesserit, quoties adire tentaverit, et clausum adversum se pectus inveniat et armatum. Non enim christiani hominis corona una est quae tempore persecutionis accipitur: habet et pax coronas suas, quibus de varia et multiplici congressione victores, prostrato et subacto adversario, coronantur. Libidinem subegisse continentiae palma est. Contra iram, contra injuriam repugnasse corona patientiae est. De avaritia triumphus est pecuniam spernere. Laus est fidei fiducia futurorum 89 mundi adversa tolerare. Et qui superbus in prosperis non est, gloriam de humilitate consequitur. Et qui ad pauperum fovendorum misericordiam pronus est, retributionem thesauri coelestis adipiscitur. Et qui zelare non novit, quique, unanimis et mitis, fratres suos diligit, dilectionis et pacis praemio honoratur. In hoc virtutum stadio quotidie currimus, ad has justitiae palmas et coronas sine intermissione temporis pervenimus.
 
 
-[0650A] {#pl.4.0650a}
+[650A] {#pl.4.650a}
 90 XVII. Ad quas ut pervenire tu etiam possis, qui fueras zelo et livore possessus, omnem illam malitiam qua prius tenebaris abjice 91 , ad viam vitae aeternae vestigiis salutaribus reformare. 261 Evelle de pectore tuo spinas et tribulos, ut te Dominicum semen fertili 92 fruge locupletet, ut divina et spiritalis seges in copiam foecundae messis exuberet. Venena fellis evome, discordiarum virus exclude, purgetur mens quam serpentinus livor infecerat, amaritudo omnis quae intus insederat Christi dulcedine leniatur. Si de sacramento crucis et cibum sumis et potum, lignum quod apud merrham 93 profecit in imagine, ad saporis dulcedinem tibi in veritate proficiat ad mulcendi pectoris lenitatem, nec ad medelam prosperandae valitudinis laborabis. Unde vulneratus fueras, inde curare. Ama eos quos ante oderas, dilige illos quibus injustis obtrectationibus invidebas. Bonos imitare, si sectari potes 94 . Si autem eos sectari non potes, collaetare certe et congratulare 95 melioribus. Fac te illis adunata dilectione participem, fac te consortio charitatis et fraternitatis vinculo cohaerentem. Dimittentur tibi debita quando et ipse dimiseris; accipientur sacrificia tua cum pacificus ad Deum veneris: sensus atque actus tui divinitus dirigentur quando ea quae divina et justa sunt cogitaveris, sicut scriptum est: Cor viri cogitet justa, ut a Domino dirigantur gressus ejus (Prov. XVI, 9) .
 
 
-[0651A] {#pl.4.0651a}
+[651A] {#pl.4.651a}
 96 XVIII. Habes autem multa quae cogites. Paradisum cogita, quo Cain non ingreditur, qui zelo fratrem peremit (Gen., IV) . Cogita coeleste regnum, ad quod non nisi concordes atque unanimes 97 Dominus admittit. Cogita quod filii Dei hi soli possint vocari qui sint pacifici, qui nativitate coelesti et lege divina 98 ad similitudinem Dei Patris et Christi respondeant adunati. Cogita sub oculis Dei nos stare, spectante ac judicante ipso conversationis ac vitae nostrae curricula decurrere, pervenire nos tunc demum posse ut eum videre contingat, si ipsum nunc videntem delectemus actibus nostris, si nos dignos gratia ejus et indulgentia praebeamus, si, placituri semper in regno, in hoc mundo ante placeamus.
 
 
-[0637D] {#pl.4.0637d}
+[637D] {#pl.4.637d}
 589 DE ZELO ET LIVORE. Cum sanctus Augustinus initium et quaedam alia hujus libri loca retulisset in l. IV, de Baptismo contra Donatistas, c. 8, postea ait: Haec verba Cypriani in Epistola, populis nota, quam vera, quam fortia sint recognoscimus. Vere decuit Cyprianum de Zelo et Livore et arguere graviter et monere, a quo tam mortifero malo cor ejus penitus alienum tanta charitatis abundantia comprobavit. Idem in caput V Epistolae ad Galatas: Scripsit et beatus Cyprianus librum de Zelo et Livore optimum, quem qui legerit, non dubitaverit annumerare operibus carnis invidiam. Vide Hincmarum in libro LV Capitulorum, cap. 47, pag. 566.
 
 
-[0639C] {#pl.4.0639c}
+[639C] {#pl.4.639c}
 I.-- Non facile vitatur. Consultationes Zachaei et Apollonii, cap. 29, in tomo X Spicilegii Dacheriani, pag. 36: Et quod est saevius, sub specie innocentiae malum non cavetur, dum vitari posse non creditur.
 Ubi in pectus obrepit. Decem libri veteres obrepserit. Ita etiam veteres editiones. Editio Morellii, quando in pectus obrepat.
 Murorum. Antea legebatur membrorum. Veram lectionem invenimus in duobus vetustis exemplaribus, in Victorino nimirum vetere et in Tornacensi. In Victorino scriptum est membrorum et supra lineam vel murorum; in Tornacensi vero murorum, et supra lineam vel membrorum. Bonos Lin. A praevidentibus Voss. 1. Prudentibus Pem. Voss. 2. Semper ipse Ben. Voss. 2. Latenter obrepit Pem. Voss. 2. obrepsit. Ar. Bod. 2, 4. Ver. Thu. Foss. obrepent Vict. Partes mittenti Bod. 3. Aliquid devorare Bod. 1, 2. Ver. Thu.
 
 
-[0639D] {#pl.4.0639d}
+[639D] {#pl.4.639d}
 II.-- Circuit ille. Auctor Epistolae ad Demetriadem inter opera Hieronymi: Invidere non cessat auctor invidiae, et qui semel a Deo ipse projectus est, tanto majori livore torquetur, quanto aliquem apud eum viderit clariorem. Et mox: More dolosi hostis universa perlustrans explorat omnes aditus animae suae, an sit aliquid infirmum et minus tutum per quod possit irrepere.
 Canora musica. Hanc lectionem, quam praeferunt antiquae editiones, etiam Morelliana, retinere placuit, quia illam exhibent septemdecim libri veteres, nisi quod in eorum uno scriptum est sonora pro canora, et quia musicam dici posse dubitabatur aevo Quintiliani, ut ipse ait lib. VIII, cap. 3. Et tamen quidam alii libri veteres et editio Anglicana praeferunt canoram musicam; codex Moyssiacensis et Rigaltius, canorem musicam. Sed hic error est; canor enim est masculini generis. Ovidius, lib. V Metamorphoseon: Non tamen ille canor mulcendas natus ad aures. Sunt etiam alia exempla.
 
 
-[0640D] {#pl.4.0640d}
+[640D] {#pl.4.640d}
 Ostentat falsa. Citat hunc locum auctor Praedestinati editus a Sirmondo in Prologo libri tertii: Finitus est liber inimicus hominum, contra Fidem Catholicam confictus, circumdatus fallaciis, adulter integrae diffinitionis, quique, ut sanctus Cyprianus ait, falsa ostentat ut vera surripiat. Formas muliebres Bod. 3. Voluntates Lam. Ebor. Voss. 1, 2. NC. 1. Pem. Bod. 2, 4. Vict. Voss. Canora musica Ben. Thu. Foss. Capiat, ostendit Bod. 1. Atque manifeste Bod. 1.
 III.-- Tela quae latenter. Supra in initio libri de Unitate Ecclesiae, pag. 193: Facilior cautio est ubi manifesta formido est. Hieronymus in Dialogo adversus Luciferianos: Sagitta quae contento nervo dirigitur difficile vitatur. Antea enim ad eum ad quem jacta est pervenit quam obice clypei frustretur. Sit tam paratus Pem. Voss. 2. Ne quis inimici Pem. Voss. 1.
 IV.-- Hinc diabolus. Refert et illustrat hunc locum sanctus Augustinus lib. IV. de Baptismo contra Donatistas cap. 9. Vide Sirmondum in librum Rufini Palaestini de Fide, pag. 91.
 Ex parte ejus. Postea sequitur in codice Pithoeano: Justorum animae in manu Dei sunt. Sed istud additamentum non reperi alibi. Ille angelica Bod. 1, 2. 3, 4. Lam. Ebor. Lin. NC. 1, Voss. 1, 2. Potestate Bod. 3. Ille dudum Oxon. Et dum stimulante NC. 1. Lam. Ebor. Bod. 2. Sic, Lam. Ebor. Lin. Voss. 1. Bod. 1, 2, 3, 4. eripit, qui quoque Imp.
 
 
-[0641D] {#pl.4.0641d}
+[641D] {#pl.4.641d}
 V.-- Novae fraternitatis. Vox novae deest in duobus libris veteribus. Certe videtur superflua. Non delevi tamen, quia exstat in multis exemplaribus manuscriptis.
 Livore persequitur. Postea sequitur in tribus antiquis codicibus, dum diabolum qui zelat imitatur. Sed haec videntur repetita a quodam studioso ex his quae paulo ante dicta sunt. Novatianus in libro de Trinitate, non de maligno invidiae livore descendit.
 Abel justum Cain zelat. Quem ideo Prosper lib. II de Promissionibus et Praedictionibus Dei, cap. 6, vocat auctorem invidiae. Irenaeus lib. I. loquens de generatione Cain ait: ita ut et dum fratrem suum Abel occideret, primus zelum et mortem ostenderit.
 
 
-[0642D] {#pl.4.0642d}
+[642D] {#pl.4.642d}
 590 Semel. In uno libro meo vetere scriptum est semel et supra lineam vel simul. Hinc ergo, uti jam non semel diximus, orta est discrepantia quae istic reperitur in codicibus manuscriptis, quorum nonnulli habent semel, alii simul. Miti venitate Routh, ex suis codd. Hoste dejecto, Pem. Voss. 2. Praedicationis officio Bod. 1. Saul rex, Pem. Voss. 2. Recensendo Lam. Ebor. Lin. NC. 1. Voss. 1. Bod. 1, 2, 3, 4. Accensendo Oxon. Simul populi Pem. Ebor. Routh, ex uno cod. Sibi Tew.
 VI.-- Inde odium surgit. Prudentius in Hamartigenia: Arsit enim scintilla odii de fomite zeli.
 Altiorem. Ita veteres editiones et sexdecim libri veteres. Manutius posuit auctiorem. Postea Morellius revocavit veterem lectionem. Pamelius reposuit Manutianam, quam ego inveni in decem libris antiquis, Sed major numerus vincit. Et certe vetus editio multo melior est.
 Ira fervescit. Quam Cassianus lib. VIII, cap. 1 vocat mortiferum virus. Sic Thu. Foss. NC. 2. Quae nunc Oxon. Radix est enim, Lin. Pem. Voss. 2. Bod. 3. 4. Sic Lam. NC. 1. Bod. 2, 3. In honoribus auctiorem Oxon. Potius honoratum Bod. 3.
 
 
-[0643C] {#pl.4.0643c}
+[643C] {#pl.4.643c}
 VII.-- Admovere carnifices. Tacitus l. VI Annalium: Neque frustra praestantissimus sapientiae firmare solitus est, si recludantur tyrannorum mentes, postea aspici laniatus et ictus. Seneca Hercule Oetaeo: O si pateant pectora divitum, Quantos intus sublimis agit Fortuna motus! Latinus Pacatus in Panegyrico Theodosii: Habet nescio quos internos meus scelerata carnifices. Boetius lib. IV de Consolatione Philosophiae: Quos vides sedere celso Solii culmine reges, Detrahit si quis superbis Vani tegmina cultus, Jam videbit intus arctas Dominos ferre catenas. Hinc enim libido vexat Avidis corda venenis. Hinc enim libido vexat Avidis corda venenis. Hinc flagellat ira mentem Fluctus turbida tollens, Moeror aut captos fatigat, Aut spes lubrica torquet. Contra apud Senecam Epist. CXV: Si nobis animum boni viri liceret inspicere, o quam pulchram faciem, quam sanctam, quam ex magnifico placitoque fulgentem videremus, illinc fortitudine, hinc temperantia prudentiaque lucentibus!
 
 
-[0643D] {#pl.4.0643d}
+[643D] {#pl.4.643d}
 Laniatur. Codex sancti Arnulphi et Gratianopolitanus, laceratur. Sic Lam. Ebor. Bod. 1, 2, 3, 4. Qualis vero animae Oxon. Terminum suum Lam. Ebor. Bod. 2. Praedonis rapacitatem Ar. Lam. Ebor. Lin. Bod. 1, 2, 3, 4. Thu. Vict. Satiat Vat.
 VIII.-- Hinc vultus minax. In uno veteri libro scriptum est: Hinc vultus est contumax.
 In labiis tremor. His verbis tamquam suis usus est Robertus Gervasii episcopus Senecensis, describens vitia Bartholomaei archiepiscopi Barensis, qui se nominabat Urbanum VI in initio miserabilis illius schismatis quod Ecclesiam distraxit post Gregorii papae XI excessum, uti videre est in pagina 1271 Notarum nostrarum ad Vitas Paparum Avenionensium. Labiorum tremorem antiqui posuerunt inter indicia malae mentis. Lactantius enim in libro de Ira Dei, cap. V, enumerans vitia animi perturbati, inter ea ponit oris, id est labiorum, tremorem. Hieronymus in caput 1 Epistolae Pauli ad Titum: Ille e diverso torvo vultu, trementibus labiis, rugata fronte, effraenatis conviciis, facie inter pallorem ruboremque variata, clamore perstrepat. Item in Epistola de vitando suspecto Contubernio: Quid vultum infamiae rubore suffundis et trementibus labiis impatientiam pectoris confiteris? Item in Epistola ad Pammachium contra Joannem Hierosolymitanum: Resupina cervice ac trementibus labiis conticuisti. Item in Epistola ad Oceanum de unius uxoris viro: Sudare tamen frons, pallere genae, tremere labia, linguae saliva siccari, et plus aetate quam timore contrahi. Sulpitius Severus Dial. III, c. 20, loquens de Briccio nondum sanae mentis: Trementibus labiis incertoque vultu. Fragmentum Petronii apud Diomedem lib. III: Anus recocta vino, trementibus labellis. Seneca in initio libri de Ira inter signa irae ponit quod labia quatiuntur. Alibi est indicium timoris, ut apud Hieronymum in Epistola ad Nepotianum de Vita Clericorum: Pavent ad introitum medici, trementibusque labiis an commodius habeant sciscitantur. Silius Italicus lib. VIII: Volvens vix murmur anhelum Inter singultus labrisque trementibus Anna. Seneca Epist. XCVII: Proprium autem est nocentium trepidare. Vide supra pag. 439. Furiosae mentis Pem. Voss. 2. Noli te zelare Bod. 4. Stridet Lam. Bod. 1, 2, 3, 4. Thu. Ver. Dentes Bod. 1, 2, 3, 4. Ben. Venient dies Bod. 4. Venit Bod. 3. Maledicto Bod. 2. 4. Thu. Ver. Et veloces Bod. 3. Contribulatio Ar. NC. 1. Voss. 2. Bod. 1, 2, 3, 4. Ver. Infelicitas Bod. 3. Quia viam Bod. 1.
 
 
-[0644D] {#pl.4.0644d}
+[644D] {#pl.4.644d}
 IX.--591 Perducitur quod videtur. Ita vetustiores tiones et XXVI vetera exemplaria. Erasmus addidit vocem vulnus hoc modo: perducitur vulnus quod videtur, quam lectionem ego quoque inveni in quinque manuscriptis codicibus. Sustuli tamen eam, propter auctoritatem tot veterum exemplarium, et quia sine ea optime constat sensus.
 
 
-[0645D] {#pl.4.0645d}
+[645D] {#pl.4.645d}
 Adversarius tuus tecum est. Hieronymus in Epistola ad Eustochium de Custodia Virginitatis: Facile aliis caremus vitiis. Hic hostis nobis inclusus est. Quocumque pergimus, nobiscum portamus inimicum. Sic Ar. Lam. Ebor. Thu. Foss. Lin. Bod. 1, 2, 3, 4. Vulnus quod videtur Oxon. Potes vitare nec fugere Ar. Voss. 2. Fugere ubicumque fugeres Foss. In pectore est Lam. Ebor. Thu. Bod. 1, 2.
 
 
-[0646D] {#pl.4.0646d}
+[646D] {#pl.4.646d}
 X.-- Nox transivit. Vide Erasmi Annotationes in hunc locum Pauli. Quis eorum Lin. Discipulum Christi Lam. Lin. Bod. 2. Non decet Bod. 2. Crescimus unde placeamus Pem. Voss. 2. Induamur Ver. Vet. innom. Honeste Lin. Et lux et dies Bod. 1.
 XI.-- Fratrem suum odit. Vide sanctum Augustinum Tractatu V in Epistolam sancti Joannis, et Cassianum, lib. I, cap. 20. Vide etiam Hincmarum, tom. I, pag. 72.
 Carnalibus, tamquam. In Apostoli ῥήσει voces carnalibus, tamquam, quae a textu Baluziano forte exciderant, restitui. [ROUTH.] Nescit quo eat Bod. 2. Petrus apostolus Bod. 3. Passus est pro vobis Lam. Bod. 1, 2. Thu. Foss. vid. l. III ad Quir. cap. 39. Mandata ejus Ver. Bod. 2. Nos invicem Ar. Bod. 2. Thu. Foss.
 
 
-[0647D] {#pl.4.0647d}
+[647D] {#pl.4.647d}
 XIII.-- Confessoris et martyris. Ita scribendum esse existimavi, pro eo quod antea legebatur, confessionis et martyrii, quia ita scriptum vidi in septemdecim libris nostris et in quatuor Anglicanis. Sic etiam legisse se in Camberonensi testatur Pamelius. In editione quae dicitur Gravii legitur confessori et martyri. Quae lectio valde accedit ad eam quam ego substitui. Octo vetera exemplaria habent eam quam rejeci.
 Infantibus. Tria vetera exemplaria habent parvulis. In libro III Testimoniorum scriptum est infantibus.
 Lacte vos potavi. Antea legebatur. Lac vobis potum dedi, non cibum. Quamvis ea lectio bona sit, eam tamen praeferri debere arbitratus sum quam exhibent viginti libri nostri et octo Anglicani, tum etiam Camberonensis a Pamelio laudatus, et excerpta Flori. Aliam habent aliquot libri veteres et editiones. In libro III Testimoniorum, cap. 3, legitur: Lac vobis potum dedi, non escam. Sic Bod. 1, 2, 3, 4. Thu. Confessionis aut martyrii Oxon. Sic Ar. Lam. Ebor. Lin. Bod. 1, 2, 3. 4. Thu. Lacte vos cibavi Bod. 1. Escam l. III ad Quir. c. 3. Potestis cibum ferre Voss. 1. Etenim inter vos NC. 1. Lam. Bod. 2. Providente Ar. Bod. 2. Vivitis Bod. 3, 4. voss. 1. Ver. Ben. Moriemini Bod. 3. Voss. 1. Mortificatis Ver. Consurrexistis, inquit, Christo Ver. Consurreximus Thu. Non quae terrena Ar. Bod. 1, 2, 3, 4. Ver. Ben. Emortui Ar. Coepimus perseveremus Voss. 1.
 
 
-[0648D] {#pl.4.0648d}
+[648D] {#pl.4.648d}
 XV.-- Subsiciva. Rigaltius malebat successiva. Quam lectionem ego deprehendi in aliquot vetustis exemplaribus. In codice Beccensi scriptum est succidua.
 Generavi. Quamvis lectio quae habet genuit bona sit, istam tamen reducere placuit, quia exstat in omnibus editionibus quae Pamelianam antecesserunt, in XXIII libris nostris, et in tribus Anglicanis. Aliam non inveni nisi in tribus.
 Sic spiritaliter nascitur. Reliqua hujus libri desunt in codice sancti Arnulphi. Clarificationem conformans Voss. 1. Proximum tuum Ar. Et odies Pem. Voss. 1. Bod. 1. 3. Similes Patri Ar. Lin. NC. Bod. 2. 1. 3, 4. Patri vestro Thu. Succisiva, Bod. 3. Succidiva Vict. Generatio Ar. Bod. 2. Esse talem Ar. Bod. 2. Tetalem NC. 1. Drur. 1. 2. Meerm. Sic Bod. 1. 3, 4. Genui Oxon. Me; collaudet te potius Ar. Bod. 1, 2, 3, 4.
 
 
-[0649C] {#pl.4.0649c}
+[649C] {#pl.4.649c}
 XVI.-- Sit in manibus. Miror hanc lectionem, quam praeferunt omnes veteres editiones et omnes libri veteres, rejectam fuisse a Pamelio, qui cum putaret hunc locum esse mutilum, eum supplevit ex quatuor manuscriptis et posuit: Sit ante oculos divina lectio, in manibus bona operatio, in sensibus Dominica cogitatio. Ego reposui veterem lectionem.
 Habet et pax. Supra Epist. VIII, pag. 18: In coelestibus castris pax et acies habent flores suos. Hilarius episcopus Arelatensis in Sermone de sancto Honorato: Habet et pax martyres suos. Hieronymus in Epistola ad Demetriadem de Virginitate servanda: Habet et pudicitia servata martyrium suum. Vide Homiliam sancti Joannis Chrysostomi in laudationem sanctae protomartyris et apostolae Theclae. Commodianus, Instruct. LXII: Bellum abest, in pace martyres ibant.
 Victores prostrato. Codex Gratianopolitanus, congressione prostrato et subacto adversario, victores coronantur.
 Libidinem. Quam Fulgentius Placiades lib. II Mythol. vocat honestatis novercam. Futurorum bonorum Bod. 2, 3.
 
 
-[0649D] {#pl.4.0649d}
+[649D] {#pl.4.649d}
 XVII.-- Merrham. Ita habent quatuor libri veteres optimi, etiam Veronensis. Sic etiam scriptum est in versione LXX Interpretum, apud Origenem homilia VII in Exodum; apud sanctum Cyrillum Alexandrinum lib. V de Adoratione in spiritu et veritate; apud sanctum Ambrosium cap. 5 de Institutione Virginis, et apud sanctum Augustinum lib. II, Quaest. 55 in Exodum. Et sic omnino scribendum recte ostendit Cotelerius ad librum VI, cap. 19, Constitutionum Apostolicarum. Vide etiam notas Frontonis Ducaei ad poema XVII sancti Paulini. Rufinus in Psal. XLIV: Myrrha est species valde amara, de qua ungitur corpus mortui, ut non putrescat, et pellit vermes.
 Bonos imitare. Notum illud: Tu vivendo bonos, scribendo sequare peritos. Ambrosius lib. II Officior. cap. 20: Plurimum itaque prodest unicuique bonis jungi. Adolescentibus quoque utile ut claros et sapientes viros sequantur. Gregorius Nazianzenus in carmine ad Nicobulum ait prudentis et cordati viri esse magna mensura vitam suam metiri, atque ad excellentium virorum imitationem sese componere. Quintilianus lib. I, cap. 6: Ergo consuetudinem sermonis vocabo consensum eruditorum, sicut vivendi consensum bonorum. 592 Lactantius l. I, c. 1: Quoniam bene dicere ad paucos pertinet, bene autem vivere ad omnes. Ruricius lib. II, Epist. IV: Sicut vivere commune est omnium, bene vero vivere et bene descendere de hac vita paucorum est. Seneca Epist. VII: Cum his versare qui te meliorem facturi sunt. Symmachus lib. V, Epist. LXIV: Maximum lucrum est quaerere familiaritatem bonorum. Hieronymus in Epistola ad Rusticum: Inter clericos sectare meliores. Fecit Cyprianus quod suadebat. Bonos semper imitabatur. Sic enim scribit Pontius diaconus in Vita ejus: Et sic per bonorum omnium documenta decurrens, dum meliores semper imitatur, etiam ipse se fecit imitandum. Ennodius lib. V, Epist. XX: Totum te studia honesta suscipiant. Festina ut ad messem patriam venias, linguam lectionis sarculo, mores bonorum imitatione purgando. Horatius lib. I, Epist. XVIII: Inter multa leges et percunctabere doctos, Qua ratione queas traducere leniter aevum. Tacitus laudat Agricolam quod studeret discere a peritis, sequi optimos.
 
 
-[0650D] {#pl.4.0650d}
+[650D] {#pl.4.650d}
 Cohaerentem. Haec emendatio, quam inveni in tribus antiquis codicibus et in antiquis editionibus, mihi videtur certa. Et tamen omnes fere libri veteres praeferunt cohaeredem. Haec discrepantia orta hinc est quod in quodam veteri libro, ut in Victorino, scriptum erat cohaerentem et supra lineam vel cohaeredem. Id saepe evenisse in exemplaribus antiquis Operum sancti Cypriani jam observatum a nobis est. Tenebraris abige Bod. 2. Semen feraci Bod. 1. Apud marram Ver. Mara Oxon. Si sectari non potes Bod. 1, 2, 3. 4. Ver. Gratulare Voss. 1. Congratulare Imp.
 
 
-[0651B] {#pl.4.0651b}
+[651B] {#pl.4.651b}
 XVIII.-- Cain non ingreditur. Hanc lectionem, quam habent tres libri veteres, puto esse optimam; aliam vero, quae habet redit, falsam. Cain enim, qui natus est postquam parentes ejus ejecti fuerant e paradiso, non potest dici non rediisse in paradisum, cum in illo numquam fuerit. Itaque non dubitavi quin lectio horum trium librorum praeferenda sit.
 
 
-[0652B] {#pl.4.0652b}
+[652B] {#pl.4.652b}
 Gratia ejus. Ita multi libri veteres. Alii habent gratiae ejus et indulgentiae. Nisi unanimes Lin. Nativitate et lege Ar. Lam. Ebor. NC. 1. Voss 1, 2. Bod. 1, 2, 3. 4.

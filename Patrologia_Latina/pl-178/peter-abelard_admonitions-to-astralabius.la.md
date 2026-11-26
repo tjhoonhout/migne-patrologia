@@ -1,17 +1,17 @@
 ---
-id: pl.178.7467
-sigla: pl.178.admonitions-to-astralabius
+id: pl.178.7467.la
+work: pl.178.7467
 title: "Admonitions to Astralabius"
-work: "Admonitions to Astralabius"
 creator: "Peter Abelard"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 178"
+authority-type: father
+edition: "PL 178"
 columns: "178–1761"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7467.xml)"
 status: current
-anchors: "sigla.reference — {#pl.178.colN}"
+anchors: "migne-column — {#pl.178.colN}"
 ---
 
 # Admonitions to Astralabius
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.178.colN}"
 **Author**: Peter Abelard  
 **Series**: PL 178  
 **Columns**: 178–1761  
-
 [178] {#pl.178.178}
 Monita ad Astralabium
 MONITA AD ASTRALABIUM.(Ex codd. mss. Musei Britannici, Burney, n. 216, fol. 100 vo, et Cotton. Vitell. C. VIII, fol. 18 ro ediderunt Thomas WRIGHT et James Orchard HALLIWEL in libro cui titulus: Reliquiae antiquae, Scraps from ancient manuscripts, illustrating chiefly early english literature and the english language; London, 1841, 2 vol. in-8o;--tom. l, pag. 15.)

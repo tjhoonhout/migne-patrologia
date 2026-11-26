@@ -1,17 +1,17 @@
 ---
-id: pl.207.5448
-sigla: pl.207.dedication-letter
+id: pl.207.5448.la
+work: pl.207.5448
 title: "Dedication Letter"
-work: "Dedication Letter"
 creator: "Pierre de Gussanville"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 207"
+authority-type: father
+edition: "PL 207"
 columns: "207"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5448.xml)"
 status: current
-anchors: "sigla.reference — {#pl.207.colN}"
+anchors: "migne-column — {#pl.207.colN}"
 ---
 
 # Dedication Letter
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.207.colN}"
 **Author**: Pierre de Gussanville  
 **Series**: PL 207  
 **Columns**: 207  
-
 [207] {#pl.207.207}
 Epistola dedicatoria
 EPISTOLA DEDICATORIA Illustrissimo ac reverendissimo D. D. Ludovico BASSUMPETRAEO, Santonum episcopo, Petrus DE GUSSANVILLA, presbyter Carnotensis, S.

@@ -1,17 +1,17 @@
 ---
-id: pl.160.7170
-sigla: pl.160.exposition-on-the-canon-of-the-mass
+id: pl.160.7170.la
+work: pl.160.7170
 title: "Exposition on the Canon of the Mass"
-work: "Exposition on the Canon of the Mass"
 creator: "Odo of Cambrai"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 160"
+authority-type: father
+edition: "PL 160"
 columns: "160"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7170.xml)"
 status: current
-anchors: "sigla.reference — {#pl.160.colN}"
+anchors: "migne-column — {#pl.160.colN}"
 ---
 
 # Exposition on the Canon of the Mass
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.160.colN}"
 **Author**: Odo of Cambrai  
 **Series**: PL 160  
 **Columns**: 160  
-
 [160] {#pl.160.160}
 Expositio in canonem missae
 EXPOSITIO IN CANONEM MISSAE
@@ -273,5 +272,5 @@ CONCLUSIO.
 Sanctissimi canonis textu studiosissime inquisito, obsecro te, quicunque transcribis, ut distinctiones diligenter observans, singulorum capitulorum principia grandiusculis litteris praenotes, et periodos in quibus totum quaternarius concludit opusculum capitalibus litteris illumines, appositis titulis quibus et periodorum diversitas prima fronte praeclare affulgeat, et singulorum capitulorum principia primo visu se offerant, et immutata cola, et commata, confusis distinctionibus sententias non conturbent.
 
 
-[160] {#pl.160.160}
+[160] {#pl.160.160.2}
 Non enim panis transubstantiatur in corpus Christi, nisi virtute illorum verborum: Hoc est corpus meum, nec ante est corpus per ullam benedictionem, quam proferantur illa verba, quae sane sunt efficaciter operatoria transubstantiationis. Vide S. Thom., III p. q. 78, a. 4. Quod ait Odo, hostiam eucharistiae non esse carnalem aut corporalem, sed spiritualem, non negat vere et realiter adesse in illa veram Christi carnem, sed intelligit non esse corporalem, hoc est non solo corporali et externo ritu immolari ut reliquas carnales hostias, sed inesse illi vim spiritualem et divinam nec sacrificari corpus Christi externa specie carnis, etc. Caute lege, nam Deipara ante suam nativitatem adepta est adhuc in utero existens eam sanctificationem, ut nunquam actualiter peccaret, tametsi incarnatione Verbi consecuta fuerit uberiorem gratiae redundantiam. Vide S. Thom. III, p. q. 27, art. 4, 5 ad 2.

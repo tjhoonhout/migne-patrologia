@@ -1,17 +1,17 @@
 ---
-id: pl.055.6350
-sigla: pl.55.on-the-pelagian-heresy
+id: pl.055.6350.la
+work: pl.055.6350
 title: "On the Pelagian Heresy"
-work: "On the Pelagian Heresy"
 creator: "Leo I"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 55"
+authority-type: father
+edition: "PL 55"
 columns: "55"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6350.xml)"
 status: current
-anchors: "sigla.reference — {#pl.55.colN}"
+anchors: "migne-column — {#pl.55.colN}"
 ---
 
 # On the Pelagian Heresy
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.55.colN}"
 **Author**: Leo I  
 **Series**: PL 55  
 **Columns**: 55  
-
 [55] {#pl.55.55}
 De haeresi Pelagiana
 DE PELAGIANA HAERESI, S. LEONIS MAGNI AEVO GLISCENTE, LIBER UNICUS.
@@ -289,5 +288,5 @@ CAPUT VIII. Divi Leonis epistola 14, ad Januarium Aquileiensem, ad examen revoca
 12. Potius interim nos gratulari oportet tam divinum S. Leonis Magni studium in Pelagianis evertendis, horumque errores abolendos, optatum finem obtinuisse. De qua re, ut certiores essemus, nisi sumus omnia antiquitatis monumenta percurrere; eorum videlicet, qui quinto et sexto Ecclesiae saeculo floruerunt, nec alicubi de Pelagiana haeresi, veluti tum gliscente, mentionem fieri offendimus. Hanc autem nostram conjecturam confirmat, nostramque simul gratulationem adauget, epistola prima Joannis papae IV ad episcopos et presbyteros Scotiae directa, quam refert etiam Beda lib. II Historiae Anglorum cap. 19. In ea enim summus pontifex cum Rom. clero duas discutit quaestiones, quas ei Scotiae clerus proposuerat: altera de Paschate, altera de Pelagianis eo in regno reviviscentibus. De his namque ita Rom. pontifex Joannes IV scribit: Exposita autem ratione Paschalis observantiae, ita de Pelagianis in eadem epistola subdunt; et hoc quoque cognovimus, quod virus Pelagianae haereseos apud vos denuo reviviscit, quod omnino hortamur, ut a vestris mentibus hujusmodi venenatum superstitionis facinus auferatur. Nam qualiter ipsa quoque exsecranda haeresis damnata est, latere vos non debet, quia non solum per istos ducentos annos abolita, sed et quotidie a nobis perpetuo anathemate sepulta 38 . His autem verbis si quis insistere voluerit, nostram conjecturam robur accipere haud inficiabitur. Nam Joannes papa IV, septimo Ecclesiae currente saeculo, anno videlicet sexcentesimo quadragesimo, supremum catholicae societatis clavum obtinuit, Severino summo pontifice jam vita functo. A quo anno si bis centum annos subducamus, quemadmodum Joannis papae testimonium praesefert, jam superest quadringentesimus quadragesimus Christi annus, in quo S. Leo Magnus Romanae Ecclesiae pontifex renuntiatus est, ut ex Romanorum pontificum tabulis intelligitur. Eo autem anno, sexcentesimo nimirum quadragesimo, Joannem papam IV ad Scotorum quaesita respondisse, sine ulla prorsus animi haesitatione affirmandum est. Nam quamvis laudata epistola temporaria careat nota, tale tamen praesefert exordium, ut inde conjiciamus quod, vix assumpto ad Romanum pontificatum Joanne, Scotorum votis S. P. annuere voluerit, qui jam ad Severinum praedecessorem suas consultationes et quaesita direxerant, quorum perlatores Urbem non attigerunt, nisi 315 post ejusdem Severini interitum. Id plane produnt ea verba quibus Joannes suam epistolam orsus est: Scripta quae perlatores ad san. mem. Severinum papam adduxerunt, eo de hac luce migrante, reciproca responsa ad ea quae postulata fuerant . . . Jam vero tandem has similesque alias conjecturas praetermittentes, manum de praesenti tabula tollere deliberamus, alia quamplurima majoris momenti in sequentibus praestaturi, cum tandem pro nostrarum Exercitationum coronide, de Eutychetis rebus verba statim faciendi consilium habeamus.
 
 
-[55] {#pl.55.55}
+[55] {#pl.55.55.2}
 Dionysius Petav., part. I Rat. Temp., lib. VI, c. 15. Coelestinus papa, in epist. ad episcopos Galliarum, tom. III Conciliorum. Auctor lib. Promiss. Dei dimid. temp., cap. 6. Photius, in sua Biblioth., cod. 54, pag. 20. Veneti litter. rei scriptores, anno 1742. Prosperi ad August. epist., cap. 7. Coelestini papae epist. ad Galliae episc. cap. 2. Prooemium auctoritatum seu capitulorum apostolicae sedis. Card. Peronius, in Resp. ad Angliae regem, lib. V, cap. 20, pag. 13. In Operibus Sanctorum Prosperi Aquitani et Honorati Massiliensis notis observationibusque, Romae anno 1732, illustratis. Martinus Steyaert laudatus a cl. P. Joan. Antonio Salinas canonico regulari in Operibus S. Prosperi Romae adornatis. Serm. 1 in anniversario suae assumptionis cap. 2. Serm. 2 cap. 1. Serm. 11 de jejunio decimi mensis, et collectis 1, c. 1. Serm. 17 cap. 1. Serm. 1 in Natali Domini cap. 1. Similia habet serm. 2 in Natali Domini cap. 5; et serm. 3 cap. 5. Sibi concinit serm. 6 de Nativ. seq. cap. 3 et cap. 6. Serm. 6 de Epiphania cap. 4. Epistola 12, ad Anastasium Thessalonicensem, cap. 4. Tom. II Operum S. Leonis, in notis et observationibus ad epist. 13, pag. 443. Epist. 6, cap. 2. Quesnellus, tom II Operum S. Leonis, pag. 431, col. 1. Exstat tom III Conc. p. 470, eamque variis et eruditis notis Sirmondus adornavit. Quesnellus, tom. II Operum S. Leonis, ad epist. 6, pag. 430, colum. 11. Epist. 6, ad Januarium. S. Leo, epist. 7, cap. 1. Quesnellus, tom. II, pag. 432. Ibid., pag. 437, col. 1. Gradense concilium, tom. VI Conc., p. 651. Pelagii epist., tom. VI Conc., pag. 652. Tom. II Operum S. Leonis, pag. 432, colum. 2, num. 3. S. Leo, epist. 12, cap. 11. Eusebius, lib. I Hist. Eccles., cap. 32. Epist. Rom. conc. ad Gratianum et Valentinianum, tom. II Conc., pag. 1187 anno 378 exarata. Tom. VIII Concil. pag. 1325. Epist. 129 ad Nicetam Aquileiensem. Exstat tom. VI Concil. pag. 1509.

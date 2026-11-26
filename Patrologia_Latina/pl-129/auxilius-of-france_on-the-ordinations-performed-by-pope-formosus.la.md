@@ -1,17 +1,17 @@
 ---
-id: pl.129.2890
-sigla: pl.129.on-the-ordinations-performed-by-pope-formosus
+id: pl.129.2890.la
+work: pl.129.2890
 title: "On the Ordinations Performed by Pope Formosus"
-work: "On the Ordinations Performed by Pope Formosus"
 creator: "Auxilius of France"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 129"
+authority-type: father
+edition: "PL 129"
 columns: "129"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2890.xml)"
 status: current
-anchors: "sigla.reference — {#pl.129.colN}"
+anchors: "migne-column — {#pl.129.colN}"
 ---
 
 # On the Ordinations Performed by Pope Formosus
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.129.colN}"
 **Author**: Auxilius of France  
 **Series**: PL 129  
 **Columns**: 129  
-
 [129] {#pl.129.129}
 De ordinationibus factis a Formoso papa
 AUXILII DE ORDINATIONIBUS A FORMOSO PAPA FACTIS. LIBRI DUO.
@@ -351,5 +350,5 @@ CAP. XL.-- De universali Concilio expectando.
 Haec igitur scripturarum collatio, fortassis supervacua quibusdam videtur, eo quod ad praesens tempus non sit, qui aequitatis depromat judicium. Neque enim justitiae palmam apud eos obtinere possumus, qui contra nos, ipsi sibi sunt judices et testes, pariterque causidici. Attamen juxta beati Hieronymi sententiam, canimus nobis et nostris, scilicet, ut bono animo simus, et bonam nos causam habere, non nobis sed sanctis Patribus credamus, observantes quod scriptum est: « Si Spiritus potestatem habentis ascenderit super te, locum tuum ne demiseris (Eccle. X) : » Et illud, Tene quod habes, ne alius accipiat coronam tuam (Apoc. III) . Ideoque in sacro ordine quo consecrati sumus permanentes, praestolamur, universalis concilii aequissimum examen, auctore illo ad quem clamantes dicimus, Exsurge, Domine, et judica causam tuam (Psal. LXXIII) : cui est honor et gloria per infinita saecula saeculorum.
 
 
-[129] {#pl.129.129}
+[129] {#pl.129.129.2}
 Confer hoc caput et sequentia cum cap. 35, lib. VII Hist. Socrat.

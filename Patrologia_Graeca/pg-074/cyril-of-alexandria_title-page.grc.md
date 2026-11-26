@@ -1,17 +1,17 @@
 ---
-id: pg.074.1713
-sigla: pg.74.title-page
+id: pg.074.1713.grc
+work: pg.074.1713
 title: "Title Page"
-work: "Title Page"
 creator: "Cyril of Alexandria"
 language: grc
 original-language: yes
-authority-type: patristic
-volume: "PG 74"
+authority-type: father
+edition: "PG 74"
 columns: "5"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Graeca (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pg/1713.xml)"
 status: current
-anchors: "sigla.reference — {#pg.74.colN}"
+anchors: "migne-column — {#pg.74.colN}"
 ---
 
 # Title Page
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pg.74.colN}"
 **Author**: Cyril of Alexandria  
 **Series**: PG 74  
 **Columns**: 5  
-
 [5] {#pg.74.5}
 
 ### ΤΟΥ ΕΝ ΑΓΙΟΙΣ ΠΑΤΡΟΣ ΗΜΩΝ ΚΥΡΙΛΛΟΥ ΑΡΧΙΕΠΙΣΚΟΠΟΥ ΑΛΕΞΑΝΔΡΕΙΑΣ ΤΑ ΕΥΡΙΣΚΟΜΕΝΑ ΠΑΝΤΑ.

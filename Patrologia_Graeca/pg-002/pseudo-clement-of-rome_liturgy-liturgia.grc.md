@@ -1,17 +1,17 @@
 ---
-id: pg.002.19
-sigla: pg.2.liturgy-liturgia
+id: pg.002.19.grc
+work: pg.002.19
 title: "Liturgy (Liturgia)"
-work: "Liturgy (Liturgia)"
 creator: "Pseudo-Clement of Rome"
 language: grc
 original-language: yes
-authority-type: patristic
-volume: "PG 2"
+authority-type: father
+edition: "PG 2"
 columns: "603–615"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Graeca (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pg/19.xml)"
 status: current
-anchors: "sigla.reference — {#pg.2.colN}"
+anchors: "migne-column — {#pg.2.colN}"
 ---
 
 # Liturgy (Liturgia)
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pg.2.colN}"
 **Author**: Pseudo-Clement of Rome  
 **Series**: PG 2  
 **Columns**: 603–615  
-
 [603] {#pg.2.603}
 θηρὸς ἐπεφήμιζον, μᾶλλον δὲ οὗ μηδὲ λείψανον εὑρεῖν προσεδόκουν, τοῦτον μεθ' ἑαυτῶν βαδίζοντα ἔχοντες, καὶ συλλαλοῦντα ὁρῶντες, ἄφατόν τι χρῆμα πατράσιν εἰς ἡδονὴν, καὶ ἀπόῤῥητον γλυκύτητα τοῖς ἐκείνων σπλάγχνοις ἐναποστάζον 78.
 CLXXIX. Οὕτω τιμᾷν οἶδεν ὁ κοινὸς ἁπάντων Δεσπότης Χριστὸς τοὺς δι' αὐτὸν παθόντας τῶν οἰκετῶν, καὶ τοσοῦτον κίνδυνον ἀναδεξαμένους, τοιαύτῃ θαυμάτων ὑπερβολῇ, τοιαύταις λαμπρότησιν· ὧν γένοιτο καὶ ἡμᾶς ἐπιτυχεῖν, χάριτι καὶ φιλανθρωπίᾳ τοῦ Κυρίου ἡμῶν Ἰησοῦ Χριστοῦ, μεθ' οὗ τῷ Πατρὶ δόξα ἅμα τῷ ἁγίῳ Πνεύματι, εἰς τοὺς αἰῶνας τῶν αἰώνων. Ἀμήν 79.

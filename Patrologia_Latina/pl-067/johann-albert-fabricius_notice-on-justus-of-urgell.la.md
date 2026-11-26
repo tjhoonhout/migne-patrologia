@@ -1,17 +1,17 @@
 ---
-id: pl.067.4624
-sigla: pl.67.notice-on-justus-of-urgell
+id: pl.067.4624.la
+work: pl.067.4624
 title: "Notice on Justus of Urgell"
-work: "Notice on Justus of Urgell"
 creator: "Johann Albert Fabricius"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 67"
+authority-type: father
+edition: "PL 67"
 columns: "67"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4624.xml)"
 status: current
-anchors: "sigla.reference — {#pl.67.colN}"
+anchors: "migne-column — {#pl.67.colN}"
 ---
 
 # Notice on Justus of Urgell
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.67.colN}"
 **Author**: Johann Albert Fabricius  
 **Series**: PL 67  
 **Columns**: 67  
-
 [67] {#pl.67.67}
 Notitia
 NOTITIA (ex Fabricio).

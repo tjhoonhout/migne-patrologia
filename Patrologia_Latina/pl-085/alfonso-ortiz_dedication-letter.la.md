@@ -1,17 +1,17 @@
 ---
-id: pl.085.7227
-sigla: pl.85.dedication-letter
+id: pl.085.7227.la
+work: pl.085.7227
 title: "Dedication Letter"
-work: "Dedication Letter"
 creator: "Alfonso Ortiz"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 85"
+authority-type: father
+edition: "PL 85"
 columns: "85"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7227.xml)"
 status: current
-anchors: "sigla.reference — {#pl.85.colN}"
+anchors: "migne-column — {#pl.85.colN}"
 ---
 
 # Dedication Letter
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.85.colN}"
 **Author**: Alfonso Ortiz  
 **Series**: PL 85  
 **Columns**: 85  
-
 [85] {#pl.85.85}
 Epistola dedicatoria
 EPISTOLA DEDICATORIA EDITIONI TOLETANAE PRAEMISSA.

@@ -1,17 +1,17 @@
 ---
-id: pl.155.2552
-sigla: pl.155.letters-to-louis-of-the-franks
+id: pl.155.2552.la
+work: pl.155.2552
 title: "Letters to Louis of the Franks"
-work: "Letters to Louis of the Franks"
 creator: "Various authors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 155"
+authority-type: father
+edition: "PL 155"
 columns: "155–1281A"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2552.xml)"
 status: current
-anchors: "sigla.reference — {#pl.155.colN}"
+anchors: "migne-column — {#pl.155.colN}"
 ---
 
 # Letters to Louis of the Franks
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.155.colN}"
 **Author**: Various authors  
 **Series**: PL 155  
 **Columns**: 155–1281A  
-
 [155] {#pl.155.155}
 Epistolae ad Ludovicum Francorum
 REGUM JERUSALEM, PRINCIPUM, PRAELATORUM EPISTOLAE VIGINTI SEX AD LUDOVICUM FRANCORUM REGEM, HUJUS NOMINIS SEPTIMUM, COGNOMINE JUNIOREM. (BONGARS, Gesta Dei per Francos, I, p. 1172.)

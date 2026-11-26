@@ -1,17 +1,17 @@
 ---
-id: pl.062.1394
-sigla: pl.62.indices-of-things-and-memorable-words
+id: pl.062.1394.la
+work: pl.062.1394
 title: "Indices of things and memorable words"
-work: "Indices of things and memorable words"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 62"
+authority-type: father
+edition: "PL 62"
 columns: "62"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1394.xml)"
 status: current
-anchors: "sigla.reference — {#pl.62.colN}"
+anchors: "migne-column — {#pl.62.colN}"
 ---
 
 # Indices of things and memorable words
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.62.colN}"
 **Author**: Uncertain author  
 **Series**: PL 62  
 **Columns**: 62  
-
 [62] {#pl.62.62}
 Indices rerum ac vocum memorabilem
 INDICES RERUM AC VOCUM MEMORABILIUM IN DUOBUS EUGYPPII TOMIS CONTENTARUM.
@@ -111,7 +110,7 @@ Z Vulnera peccati in jocum quando vertuntur, 72. Zachariae visio de Jesu sacerdo
 INDEX TOMI POSTERIORIS.
 
 
-[1121] {#pl.62.1121}
+[1121] {#pl.62.1121.2}
 A Affectionum genera duo in singulis Abba Pater quare clamamus, 83. Abel Ecclesia peperit, 17. Abraham Ecclesia peperit, 17. Abrahae quod promissum effectum quem sortitus sit, 10. Abstinentia foris praecepta, 1. Abundantia cibi superbiam generat, 1. Abusio quid, 41. Abusus quid, 41. Archilles depictus, 76. Actione reus homo, 70. Actiones casibus subjugare, 6. Actiones propheticae figuratae sensum exercent, 4. Acriores poenas sceleratiores sentient, 19. Aculeus scorpionis retro timendus, 1. Acus compunctio cordis, 5. Adam a quatuor orbis plagis dictus, 58. Adam e paradiso quare missus, 102. Adam non implorat medicinam, sed se superbe excusat, 25. Adam per Christi sanguinem liberatus, 102. Adam etymologia, 58. Adam (per) nascuntur qui in condemnationem nascuntur, 75. Adam (ab) usque ad Moysen utrumque Testamentum occultatum fuit, 17. Adamas, 46. Adhaeret Trinitas sibi invicem ut una persona nominata et altera quoque intelligi possit, 33. Adjutorium quid, 67. Adjutorium duplex, 67. Adjutores legis non justificabuntur, 3. Adjuvamus nonnullos, 43. Adjuvamur a nonnullis, 43. Adulatores, 59. Adulatorum lucri cupiditas, 59. Adventus Domini causa, 9. Aedificatio templi Salomonis, 58. Aedificationis templi numerus, 47. Aegyptus, 56. Aegyptiorum divitiae jussu Dei ablatae, 50. Aegyptiorum sapientia Moyses Dei famulus instructus, 51. Aemulatio unde, 21. Aeneae et Palinuri figmentum, 78. Aenigmata veritati conducibilia, 9. Aequalis aut minor Filius Patri quomodo intelligendum, 30. Aequalis Patri Filius, 28. Aeque diligendi omnes, 43. Aere verberato, transeunt verba, 45. Aerumna mortalis premit hominem, 1. Aesopi fabulae, 3. Aestimator rerum integer sanctus, 43. Aestivi menses, 47. Aeternum adeptum ardentius diligitur, 44. Aeternum omnium rerum praestantissimum, 105. Aeternum proprie quid, 93. Aeternum quid efficiat, 105. Aeterna in tabernacula nos recipient qui, 1. Aeternorum et temporalium differentia, 44. Aeternitas certa sedes, 44. Affectio bona cura sepulcri, 77. hominum generibus, 2. Affectus animalis quomodo cognoscatur, 45. Africanum concilium rebaptizavit ab haereticis baptizatos, 17. Agabus propheta, 12. Ager Dei Ecclesia, 2. Agere debemus et nos, 63. Αἴνιγμα, 55. Ἀλληγορια, 55. Allegoriae enodatio ad quid, 9. Alimenta tantum non faciunt ut homo vivat, 67. Alimentis absque non possimus vivere, 67. Altaris sacrificia mortuis an prosint, 80. Alte non sapiendum, 21 Alterum falsi genus, 50 Altitudo quae, 22. Altitudo et profundum et excelsum significat, 22. Altitudinis significationes duae, 22. Amatos conservat Deus, 30. Amatum laudare opus electorum perpetuum, 22. Amandus Deus quomodo, 11. Ambigua Scripturae quando adeunda, 51. Ambiguitas Scripturae in quibus, 51. Amicitia nullius repudianda, 62. Amicitia tantum aliquis cognoscitur, 62. Amicitiae diremptorem calcatum lapidem quidam credunt, 48. Amicus ad quem venitur, media nocte ut accommodet tres panes, pro similitudine ponitur, secundum quam quis Deum rogat, 1. Amicus comparandus quomodo, 62. Amicus e via veniens quid, 1. Amicus quando suscipiendus, 62. Amicus quomodo probatur, 61. Amicum receptum quem dicere possimus, 62. Amico (ab) objurgari bonum, 59. Amici qui eligendi, 9. Amicorum mala quomodo firmius sustinemus, 62. Amicos vocat Christus suos discipulos, 30. Amor in homine quid, cur, et cujus, 38. Amor sui, 6. Amor turpis cupiditas, 104. Amorem (ad) invitatio, 9. Angeli et mortuorum et vivorum internuntii, 79. Angeli martyrum personam quandoque suscipiunt, 80. Angelorum nullus bonorum diabolus fiet, 7. Angelos aliquando comedisse, 89. Angelos Deo dicit assistere Sosthenes, 21. Angelis quod nunc inest olim et hominibus inerit, 68. Angustiae magnae in homine quando, 1. Anima an aliud sit quam spiritus, 7. Anima animat corpus, 8. Anima concupiscentia carnali delectatur, 7. Anima discedente moritur corpus, 7. Anima excepto spiritu proprie nominatur anima, 7. Anima ex flatu Dei originem habet, 8. Anima fide sit contenta, 26. Anima humana ad imaginem Dei facta, 26. Anima in omni loquitur Deus, 83. Anima munda ubi, 60. Anima opus Dei, 102. Anima sensu sine esse non potuit, 8. Animae actiones duplices, 8. Animae (de) creatione multa et varia, 109, et 101. Animae fornicatio, 48. Animae mors, 52. Animae nomen a spiritu quare, 8. Animae servitus miserabilis, 52. Animam ipso peccato mori, 86. Animam suam unusquisque conservare debet, 54. Animae mortuae, 16. Animae mortuae dictae quare, 26. Animarum tenebrae peccata, 15. Animas omnes ex Adam originale peccatum trahere, 102. Animus fugax, 43. Animi motus quomodo prodatur, 45. Animi nostri bona, 26. Animi sanitas quid corpori praebeat, 43. Animi submissione amicus comparatur, 62. Animi subvenientis peccatum levius, 6. Animale ob quid in nobis prius, 16, 17. Animali in puteum praecipitato hydropicus quare assimilatus, 1. Animalia multa ex terra sine parentibus procreari, 88. Animalia quare dicta irrationabilia, 8. Ansulae indigitis, 48. Antiochiam cogitare possumus incognitam, 25. Ἀντίφρας, 55. Antistites Ecclesiae manus imponunt, 13. Apparitiones nocturnae, 78. Aperta quae discimus renovantur in nobis, 4. Apocrypho in libro decem virginum expositio, 59. Apollinis in templum novem musarum simulacra fabrefacta, 47. Apollo et plantat et rigat, 2. Apophthegma Catonis, 48. Apostolos aqua dicere non baptizatos error, 24. Apostoli an baptizati, 24. Apostoli quando baptizati, 24. Apostolos Ecclesia peperit, 17. Apostolos etiam tentavit Satan, 76. Appetitus rationi debet obtemperare, 1. Appetitus renovatur quando, 1. Appetere vitioso animo inest, 43. Aqua forinsecus administrat gratiam, 23. Aqua in vinum facta, 79. Aqua Spiritus sanctus viva, 36. Aqua eadem in arca alii servati, alii extra perditi, 19. Aquae diversa significatio, 54. Aquarum nomine populum fidelium intelligi, 86. Aquilo diabolum significat, et quare, 22. Arbitrii liberi voluntas in praeceptis, 63. Arbitrio libero intelligimus, 64. Arbitrio libero nil liberius, 67. Arca in aquis per Noe gubernata, 2.
 
 
@@ -185,5 +184,5 @@ V Utile si mendacium, etiam iniquitas utilis, 44. Utilitas beneficentiae procedi
 Z Voto in Ecclesia bene loquitur, 9. Vox articulata a vivacitate intelligentiae differt, 9. Vox auribus Dei grata, 9. Vocis obsequium a Deo, 41. Voce fit sonus, 47. Vulnus nostrum carnalis delectatio, 58. Vulneratus de emplastris se inaniter jactat. 1. Vulpeculae et muris apud Horatium fictio, 3. Vultus signum, 45. Zachariae sacrificanti angelus astitit, 20. Zachaei exemplum, 1. Zelus Cypriani, 20. Zelo Dei plenus Cyprianus, 20. Zizania exteriora, 18. Zizania interiora, 18. Zizania mali homines, 18. Zizaniis et frumento pluvia communis, 18. Zizaniam Ecclesiae miscere diabolus potest in hac carnis mortalitate, 18. Zizaniam quidam volunt evellere ante tempus, 11.
 
 
-[62] {#pl.62.62}
+[62] {#pl.62.62.2}
 In this index, Arabic numbers refer to column numbers printed in the text in bold type.

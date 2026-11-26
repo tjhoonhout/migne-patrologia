@@ -1,25 +1,24 @@
 ---
-id: pl.219.4153
-sigla: pl.219.index-of-parables
+id: pl.219.4153.la
+work: pl.219.4153
 title: "Index of Parables"
-work: "Index of Parables"
 creator: "The Editors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 219"
-columns: "219–0274"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 219"
+columns: "219–274"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4153.xml)"
 status: current
-anchors: "sigla.reference — {#pl.219.colN}"
+anchors: "migne-column — {#pl.219.colN}"
 ---
 
 # Index of Parables
 
 **Author**: The Editors  
 **Series**: PL 219  
-**Columns**: 219–0274  
-
+**Columns**: 219–274  
 [219] {#pl.219.219}
 Index parabolarum
 L. INDEX EXEGETICUS PARABOLARUM NOVI TESTAMENTI PRAECIPUARUM, ORDINE RERUM ALPHABETICO SIMUL ET PATRUM CHRONOLOGICO DISPOSITUS, QUO SCILICET EXHIBENTUR VARIAE ILLARUM EXPLANATIONES QUAE IN PATROLOGIA LATINA REPERIUNTUR.
@@ -41,7 +40,7 @@ Dives ille qui induebatur purpura et bysso, significat Judaeorum superbiam, flor
 ### PARABOLA III.--DIVES SIBI GRATULANS DE DIVITIIS MULTIS. Luc. XII, 16.
 
 
-[0264] {#pl.219.0264}
+[264] {#pl.219.264}
 PARABOLA III.--DIVES SIBI GRATULANS DE DIVITIIS MULTIS. Luc. XII, 16 .
 Dives ille cujus ager uberes fructus attulit, significat hominem luxuriis deditum, et abundantem peccatis quem immoderate plus amplius peccare desiderantem arguit Dominus dicens: Stulte, hac nocte auferunt animam tuam abs te; quae parasti, cujus erunt? Tertullianus, I, 1161; II, 432 .--S. Cyprianus, IV, 533 .--Eusebius Vercellens., XII, 611, 612.--S. Hieronymus, XXV, 679; XXIX, 632 , 633.--S. Petrus Chrysolog., LII, 490 .--Victor Capuan., LXVIII, 307 .--S. Gregorius Magnus, LXXIX, 1020 .--Alulphus, LXXIX, 1214 , 1215 .--S. Isidorus Hispal., LXXXIII, 125 .--Ven. Beda, XCII, 491 , 492 .--Rupertus abbas, CLXVIII, 1518; CLXX, 323 .--Ven. Hildebertus, CLXXI, 574 .--Hervaeus monac., CLXXXI, 76 .--Petrus Comestor, CXCVIII, 1799 .--Petrus Cantor, CCV, 338 .
 
@@ -56,7 +55,7 @@ Mulier, divina sapientia; decem drachmae, novem ordines angelorum, cum adjunctio
 ### PARABOLA VI--FERMENTUM IN FARINAE SATIS TRIBUS MISSUM. Matth. XIII, 33; Luc. XIII, 21.
 
 
-[0265] {#pl.219.0265}
+[265] {#pl.219.265}
 PARABOLA VI--FERMENTUM IN FARINAE SATIS TRIBUS MISSUM. Matth. XIII, 33 ; Luc. XIII, 21 .
 Mulier ista quae fermentum accepit, et abscondit illud in salis tribus farinae, donec fermentaretur totum, vel praedicatio est evangelica, vel Ecclesia quae e diversis gentibus congregata est; haec tulit fermentum, notitiam scilicet et intelligentiam Scripturarum, et abscondit illud in farinae satis tribus, ut spiritus et anima et corpus in unum redacta, non discrepent inter se, sed cum duobus vel tribus convenerit, impetrarent a Patre quodcunque postulaverint.
 Mulierem istam multi Ecclesiam interpretantur, quae fidem hominis cum farinae satis tribus commiscuerit, credulitati Patris et Filii et Spiritus sancti, cumque in unum fuerit fermentatum, non nos ad triplicem Deum, sed ad unius divinitatis perducunt notitiam. Farinae quoque sata, dum non est in singulis diversa natura, ad unitatem trahunt substantiae. S. Sixtus papa, V, 87.--S Hilarius, IX, 994 .--Eusebius Vercell., XII, 227.--S. Ambrosius, XV, 1749 , 1750 ; XVII, 628 - 630 .--Juvencus Aquil., XIX, 214 .--S. Hieronymus, XXVI, 91 , 92 ; XXIX, 559, 635 ; XXX, 552 .--S. Augustinus, XXXV, 1326 ; XXXVIII, 641 .--S. Petrus Chrysologus, LII, 477 , 479 .--S. Maximus Taurin., LVII, 514 .--Victor Capuan., LXVIII, 287 .--S. Isidorus Hispal., LXXXIII, 120 .--Ven. Beda, XCII, 67 , 507 .--Rabanus Maurus, CVII, 948 , 949 , 950 ; CXI, 76 .--Walafridus Strab., CXIV, 133 .--S. Paschasius Radbertus, CXX, 498 .--S. Bruno Astens., CLXV, 191 , 250 .--Hugo de S. Victore, CLXXV, 794 .--Zacharias Chrysopol., CLXXXVI, 228 - 231 .
@@ -76,7 +75,7 @@ Homo quidam, id est, Deus Pater. Duos filios, Judaeos et gentes, quia Judaeis pr
 ### PARABOLA X.--JUDEX INIQUUS ET VIDUA. Luc. XVIII, 2.
 
 
-[0266] {#pl.219.0266}
+[266] {#pl.219.266}
 PARABOLA X.--JUDEX INIQUUS ET VIDUA. Luc. XVIII, 2.
 Judex ille iniquus, qui Dominum non timebat, assidue tamen deprecantem viduam exaudivit, similitudo est qua demonstratur quantam spem habere debeat qui Dominum indesinenter exposcit, cum etiam apud aures iniqui judicis valuerit frequens instantia viduae deprecantis. Ipsa autem vidua significare potest Ecclesiam, perseverantia sua petentem ultionem de inimicis suis, id est, diabolo vel haereticis, S. Hieronymus, XXIX, 640 , 641.--S. Augustinus, XXXV, 1358 .--Victor Capuanus, LXVIII, 316 .--S. Isidorus Hispal., LXXXIII, 127 .--Ven. Beda. XCII, 550 ; XCIV, 314 .--Rabanus Maurus, CXI, 81 .--Haymo, CXVIII, 696 - 698 .--Zacharias Chrysopol., CLXXXVI, 383 .
 
@@ -91,7 +90,7 @@ Servus qui mnam unam accipiens decem acquisivit, significat doctores qui, accept
 ### PARABOLA XIII.--NUPTIAE FILII REGIS, AD QUAS INVITATI VENIRE NEGLEXERUNT. Matth. XXII, 2; Luc. XIV, 16.
 
 
-[0267] {#pl.219.0267}
+[267] {#pl.219.267}
 PARABOLA XIII.--NUPTIAE FILII REGIS, AD QUAS INVITATI VENIRE NEGLEXERUNT. Matth. XXII, 2; Luc. XIV, 16 .
 Rex qui fecit nuptias filio suo, Deus Pater intelligitur, qui copulavit ex Virgine carnem virginem Christo. Servi vero qui missi sunt vocare invitatos, apostoli sunt atque prophetae, qui Judaeos per legem et Evangelium vocaverunt; sed illi modo voluptatibus terrenis, modo carnis et legis onere pressi, solemnitatem adventus Domini contempserunt; ex quo se indignos existimaverunt vita aeterna; gentes autem introisse manifestantur. Rex iratus qui misit exercitus suos et perdidit interfectores illos et civitatem illorum succendit, Deus Pater est, qui suscitavit Vespasianum Caesarem Romanorum, qui et populum gladio vastavit, et civitatem Jerusalem funditus cum suis universis evertit, ita ut ulterius belligerare non possit. Homo autem non habens vestem nuptialem in accubitu, qui loquente rege obmutuit; quem jubet servis ablatum mitti in tenebras exteriores, ille est qui in fide quidem cum caeteris requiescit, sed si inventus fuerit in die judicii vestem carnis operibus pollutam habere, confestim jubetur ab angelis tolli et mergi ingehennam ignis aeterni. S. Hilarius, IX, 1044 .--Eusebius Vercell., XII, 291 -294.--Luciferus Calarit., XIII, 914.--S. Hieronymus, XXVI, 160 ; XXIX, 570 , 636; XXX, 557 .--S. Augustinus, XXXV, 1329 , 1343 ; XXXVIII, 559 , 643 .--Victor Capuan., LXVIII, 318 .--S. Gregorius Magnus, LXXVI, 1265 , 1286 .--S Isidorus Hispal., 122, 123.--Ven. Beda, XCII, 95 , 514 ; XCIV, 272 .--Paulus diacon., XCV, 1363 , 1438 .--Smaragdus abbas, CII, 355 , 487 .--Druthmarus Christian., CVI, 1438 .--Rabanus Maurus, CVII, 1054 ; CX, 305 : CXI, 78 .--Amulo Lugdun., CXVI, 174 .--Haymo, CXVII, 1135 ; CXVIII, 601 - 608 , 717 - 726 .--Hincmarus, CXXV, 362 .--Radulphus Ardens, CLV, 1969 , 2095 .--S. Anselmus, CLVIII, 651 .--S. Bruno Astens, CLXV, 250 , 821 , 835 .--Godefridus abbas, CLXXIV, 415 , 611 .--Hugo de S. Victore, CLXXV, 798 , 819 .
 
@@ -106,7 +105,7 @@ Homo habens centum oves, et relictis nonaginta novem perditam ovem quaerens, ac 
 ### PARABOLA XVI.--PASTOR BONUS, MERCENARII ET OVES, Joan., X, 2.
 
 
-[0268] {#pl.219.0268}
+[268] {#pl.219.268}
 PARABOLA XVI.--PASTOR BONUS, MERCENARII ET OVES, Joan., X, 2.
 Pastor bonus qui animam suam dat pro ovibus suis ipse Christus est, qui pro hominibus homo factus mortuus est in cruce. Oves, homines sunt tum gentiles tum Judaei quos omnes in unum ovile congregare vult Christus. Mercenarii, pastores mali qui lucrum animarum non quaerunt, sed terrenis commodis inhiant, honore praelationis gaudent, et temporalibus lucris laetantur. Lupus, spiritus est malignus, scilicet diabolus, qui mentes fidelium in tentatione dilaniat, cum alium ad luxuriam pertrahit, alium in avaritiam accendit, alium in superbia erigit, alium per iracundiam dividit, hunc invidia stimulat, illum in fallacia supplantat, etc. S. Cyprianus, IV, 225 .--Eusebius Vercellens., XII, 425 , 426 :--Auctor incertus, XIII, 668.--Luciferus Calarit., XIII, 958.--S. Hieronymus, XXIX, 669.--S. Augustinus, XXXV, 1727 - 1730 ; XXXVIII, 754 - 756 .--S. Gregorius Magnus, LXXVI, 1127 - 1130 .--Ven. Beda, XCII, 762 .--Paulus diacon. XCV, 1341 .--Alcuinus, C, 882 .--Smaragdus, CII, 285 .--Rabanus Maurus, CX, 187 , 188 .--Haymo, CXVIII, 504 - 506 .--S. Remigius Lugdun., CXXI, 1011 .--Anastasius Bibliothec., CXXIX, 686 .--Ratherius Veron., CXXXVI, 490 .--Radulphus Ardens, CLV, 1873 .--S. Anselmus, CLVIII, 670 .--S. Bruno Astens., CLXV, 536, 810 .--Rupertus abbas, CLXVII, 328 .--Hildebertus, CLXXI, 758 .--Godefridus abbas, CLXXIV, 318 - 326 .--S. Bernardus, CLXXXIII, 945 .--Petrus Cantor, CCV, 116 .--Innocentius III, CCXVII, 405 - 410 .
 
@@ -121,7 +120,7 @@ Pharisaeus orans in templo, Judaeorum est populus, qui ex justificationibus legi
 ### PARABOLA XIX.--PORTA COELI ANGUSTA, VIA SALUTIS ARCTA. Luc. XIII, 24.
 
 
-[0269] {#pl.219.0269}
+[269] {#pl.219.269}
 PARABOLA XIX.--PORTA COELI ANGUSTA, VIA SALUTIS ARCTA. Luc. XIII, 24.
 Per angustam portam aula salutis intratur, quia per labores necesse est ac jejunia ut fallentis saeculi illecebra vincatur. Non ideo dicitur angusta porta et arcta via, quia jugum Christi asperum sit et sarcina gravis, sed quia labores finire pauci volunt. Lata via est saeculi ad voluptates, quas appetunt homines; angusta quae per labores et jejunia panditur. Per latam multi ambulant, angustam pauci inveniunt. Latam non quaerimus, nec inventione opus est, et sponte se offert, et errantium via est. Angustam vero nec omnes inveniunt, nec qui invenerunt statim ingrediuntur per eam: siquidem multi, inventa veritatis via, capti saeculi voluptatibus, de medio itineris revertuntur. Eusebius Vercellens, XII, 625.--Luciferus Calaritan., XIII, 900.--S. Hieronymus, XXIX, 635 .--S. Augustinus, XXXIV, 973 - 989 .--S. Paterius, LXXIX, 1053 .--Alulfus, LXXIX, 1216 .--Ven. Beda, XCII, 507 .--Rabanus Maurus, CVII, 840 - 845 ; CX, 456 .--Walafridus Strab., CXIV, 110 .--S. Bruno Astensis, CLXV, 129.--Zacharias Chrysopolit., CLXXXVI, 153 , 154 .
 
@@ -140,7 +139,7 @@ Homo descendens ab Jerusalem in Jericho, ipse Adam intelligitur in genere humano
 ### PARABOLA XXIII.--SEMINANS CUJUS SEMEN CECIDIT ALIUD SECUS VIAM, ALIUD IN PETROSA, ALIUD IN SPINAS, ALIUD IN TERRAM BONAM FECITQUE FRUCTUM CENTESIMUM, SEXAGESIMUM TRIGESIMUM. Matth. XIII, 4.
 
 
-[0270] {#pl.219.0270}
+[270] {#pl.219.270}
 PARABOLA XXIII.--SEMINANS CUJUS SEMEN CECIDIT ALIUD SECUS VIAM, ALIUD IN PETROSA, ALIUD IN SPINAS, ALIUD IN TERRAM BONAM FECITQUE FRUCTUM CENTESIMUM, SEXAGESIMUM TRIGESIMUM. Matth. XIII, 4.
 Semen est verbum Dei; seminans, Christus Deus; exiit ad seminandum, de sinu Patris exiens venit in mundum, et verbum veritatis vel per se, vel per eos quos instituit, seminavit; quod cecidit secus viam, et conculcatum a transeuntibus, et a volucribus, id est a daemonibus raptum; quod cecidit in petrosa, id est in praecordia quae nullis disciplinae studiis erudita, nullis tentationum probationibus emollita, dulcedines tantum audiunt sermonis ac promissis coelestibus ad horam delectantur, sed in tempore tentationis recedunt; quod in spinas, sollicitudo saeculi suffocat; quod autem in bonam terram, hoc est fidelis electorum conscientia quae fructificat et fructum affert. Tertullianus, II, 145.--S. Hilarius, IX, 993 .--Eusebius Vercell., XII, 221 .--S. Hieronymus, XXVI, 86 ; XXIX, 557 , 587 , 625 ; XXX, 551 , 602 .--S. Augustinus, XXXV, 1396 ; XXXVIII, 470 , 558 .--Victor Capuan. LXVIII, 286 .--S. Gregorius Magnus, LXXVI, 1131 .--Alulfus, LXXIX, 1181 .--Ven. Beda, XCII, 65 , 167 , 429 , XCIV, 345 .--Paulus diacon., XCV, 1208 .--Smaragdu. abbas, CII, 109 .--Druthmarus Christian., CVI, 1371 .--Rabanus Maurus, CVII, 939 .--Walafridus Strab., CXIV, 130 .--Haymo, CXVIII, 163 , 172 .--S. Bruno, CLXV, 190 .--Rupertus abbas, CLXVII, 1564 .--Godefridus abbas, CLXXIV, 153 .--Hugo de S. Victore, CLXXV, 791 --Zacharias Chrysopolit., CLXXXVI, 224 .--Isaac de Stella, CXCIV, 1749 , 1756 , 1774 , 1777 .--Petrus Blesensis, CCVII, 848 .--S. Martinus Legion., CCVIII, 905 .
 
@@ -159,7 +158,7 @@ Regnum coelorum praedicatio Evangelii est et notitia Scripturarum quae ducit ad 
 ### PARABOLA XXVII.--TALENTA IN SERVOS DISTRIBUTA, QUORUM UNI QUINQUE, ALTERI DUO, TERTIO UNUM DATUM. Matth. XXV, 14.
 
 
-[0271] {#pl.219.0271}
+[271] {#pl.219.271}
 PARABOLA XXVII.--TALENTA IN SERVOS DISTRIBUTA, QUORUM UNI QUINQUE, ALTERI DUO, TERTIO UNUM DATUM. Matth. XXV, 14.
 Homo peregre proficiscens, qui tradidit bona sua servis suis, Christus est, qui post resurrectionem suam ad coelos regrediens, tradidit evangelicam gratiam evangelicis negotiatoribus foenerandam. Sed primus servus in quinque talentis sibi datis, quinque libros legis accepit, quos doctrina vel opere decem praeceptorum ampliavit. Alter in duobus talentis, duo Testamenta promeruit, eaque morali ac mystico sensu pie dispensando duplicavit. Tertius sub figura unius talenti gratiae donum acceptum in terrenis voluptatibus obscuravit, ideoque projectus est in infernum, quia nullum inde operatus est fructum. Alii in primo servo quinque sensus cordis et corporis acceptos, in secundo intelligentiam et opus, in uno, rationem intellexerunt. S. Hilarius, IX, 1061 , 1062 .--Eusebius Vercell., XII, 317.--Luciferus Calarit., XIII, 974.--Juvencus Aquil, XIX, 300 .--S. Hieronymus, XXII, 828 ; XXVI, 155 , 186 ; XXIX, 569, 576; XXX, 559 .--S. Augustinus, XXXVIII, 580 , 581 .--S. Prosperus Aquit., LI, 693.--Victor Capuan., LXVIII, 304 , 336 --S. Gregorius Magnus, LXXVI, 1106 .--S. Isidorus Hispalens., LXXXIII, 124 , 127 .--Ven. Beda, XCII, 108 .--Paulus diacon., XCV, 1442 , 1551 .--Smaragdus, CII, 497 - 500 .--Druthmarus Christian., CVI, 1465 , 1512 .--Rabanus Maurus, CVII, 1089 ; CXI, 79 , 82 .--Radulphus Ardens, CLV, 1573 , 1786, 2107 .--S. Anselmus, CLVIII, 602 .--S. Bruno Astens., CLXV, 279 , 284 , 829 , 1062 .--Rupertus abbas, CLXVII, 1565 .--Hildebertus, CLXXI, 779 - 783 .--Godefridus abbas, CLXXIV, 929 , 933 .--Hugo de S. Victore, CLXXV, 800 .--Zacharias Chrysopol., CLXXXVI, 480 .
 
@@ -170,7 +169,7 @@ Thesaurus, coeleste est desiderium. Ager vero in quo thesaurus absconditur, disc
 ### PARABOLA XXIX.--VILLICUS INIQUUS, FACIENS SIBI AMICOS DE MAMMONA INIQUITATIS UT OFFICIO PRIVATUS, AB EIS RECIPIATUR. Luc. XVI, 1.
 
 
-[0272] {#pl.219.0272}
+[272] {#pl.219.272}
 PARABOLA XXIX.--VILLICUS INIQUUS, FACIENS SIBI AMICOS DE MAMMONA INIQUITATIS UT OFFICIO PRIVATUS, AB EIS RECIPIATUR. Luc. XVI, 1.
 Dispensator prodigus quem dominus suus a villicatu amoveri praecipit, et fraudem faciens domino suo relaxavit debitoribus suis partem, ut haberet unde in posterum viveret, ad exemplum nostri proponitur. Nam si ille a domino suo laudari promeruit, qui fraudem ei faciens in posterum sibi de alienis rebus providit, quanto magis Christo placere possumus, si ex rebus nostris misericordiam indigentibus faciamus, a quibus recipi in tabernacula aeterna possimus. Aliter: Homo dives, Christus; villicus, quilibet homo; dissipare bona, malus rationis usus; vocavit illum, mors; ratio villicationis, judicium; fodere non valeo, sincera confessio; mendicare erubesco, peccatoris confusio, etc. Eusebius Vercell., XII, 641 .--S. Ambrosius, XV, 1764 .--S. Gaudentius, XX, 973 .--S. Hieronymus, XXIX, 638 . S. Augustinus, XXXIV, 990 ; XXXV, 1348 ; XXXVIII, 649 .--S. Petrus Chrysolog, LII, 546 .--Victor Capuan., LXVIII, 309 .--Alulfus, LXXIX, 1218 .--S. Isidorus Hispal., LXXXIII, 126 .--Ven. Beda, XCII, 529 ; XCIV, 284 --Paulus Winfridus, XCV, 1370 .--Smaragdus, CII, 417 .--Rabanus Maurus, CX, 396 ; CXI, 81 .--Haymo, CXVIII, 646 , 653 .--Radulphus Ardens, CLV, 2017 .--S. Anselmus, CLVIII, 655 .--S. Odo, CLX, 1121 , 1127 , 1131 .--S. Bruno Astens., CLXV, 420 , 826 .--Godefridus abbas, CLXXIV, 524 , 536 .--Hugo de S. Victore, CLXXV, 821 .--S. Ogerius, CLXXXIV, 1021 -1031.--Zacharias Chrysopol., CLXXXVI, 340 .--Innocentius III, CCXVII, 427 .
 
@@ -185,10 +184,10 @@ Quinque virgines sapientes, omnes animae sanctae intelliguntur, quae quoniam per
 ### PARABOLA XXXII.--ZIZANIA QUAE SEMINI SUPERSEMINAVIT INIMICUS. Matth. XIII, 24.
 
 
-[0273] {#pl.219.0273}
+[273] {#pl.219.273}
 PARABOLA XXXII.--ZIZANIA QUAE SEMINI SUPERSEMINAVIT INIMICUS. Matth. XIII, 24.
 Homo sator est Christus; ager, mundus; bonum semen, filii lucis; zizania, filii iniquitatis; homines dormientes, praelati negligenter agentes; inimicus, diabolus; herba nascens, ad meliora proficiens fructus ejus, bonum opus illius: messis, consummatio saeculi; messores, angeli; alligatio zizaniorum in fasciculos innuit unius criminis consortes, unius poenae futuros esse participes; triticum, sancti; horreum, mansio coelestis. Praeterea, in hac parabola zizaniorum, Christus docet bonam voluntatem, et cautelam, et patientiam, et discretionem, et longanimitatem, et justitiam, etc. S. Hilarius, IX, 993 .--Eusebius Vercell., XII, 225.--Juvencus Aquil., XIX, 212 - 215 .--S. Hieronymus, XXVI, 85 - 89 ; 93 , 94 ; XXIX, 558 , 587 , 625 ; XXX, 552 .--S. Augustinus, XXXV, 1326 , 1367 ; XXXVIII, 470 .--S. Petrus Chrysolog., LII, 471 .--Victor Capuan., LXVIII, 286 - 288 .--S. Gregorius Magnus, LXXVI, 1161 ; LXXVII, 381 .--Ven. Beda, XCII, 65 , 172 .--Druthmarus Christian., CVI, 1374 .--Rabanus Maurus, CVII, 947 ; CXII, 950 .--Walafridus Strab., CXIV, 132 .--S. Bruno Astens., CLXV, 831 , 1664.--Rupertus abbas, CLXVII, 1564 --Hugo de S. Victore, CLXXV, 792 .--Zacharias Chrysopol, CLXXXVI, 226 - 233 .--Innocentius III, CCXVII, 1002 .
 
 
-[0274] {#pl.219.0274}
+[274] {#pl.219.274}
 Plures aliae in Novo Testamento exstant parabolae; quas a Patribus explanatas si lector desideraverit, adeat Indicem tum homiliarunt, tum sermonum de Scripturis.

@@ -1,25 +1,24 @@
 ---
-id: pl.149.6829
-sigla: pl.149.privileges
+id: pl.149.6829.la
+work: pl.149.6829
 title: "Privileges"
-work: "Privileges"
 creator: "Mathilda comitissa"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 149"
-columns: "149–0631B"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 149"
+columns: "149–631B"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6829.xml)"
 status: current
-anchors: "sigla.reference — {#pl.149.colN}"
+anchors: "migne-column — {#pl.149.colN}"
 ---
 
 # Privileges
 
 **Author**: Mathilda comitissa  
 **Series**: PL 149  
-**Columns**: 149–0631B  
-
+**Columns**: 149–631B  
 [149] {#pl.149.149}
 Privilegia
 APPENDIX TERTIA. PRIVILEGIA Ecclesiae Lucensi tempore S. Anselmi a Mathilde comitissa concessa. (UGHELLI, Italia sacra, I, 814.)
@@ -28,17 +27,17 @@ APPENDIX TERTIA. PRIVILEGIA Ecclesiae Lucensi tempore S. Anselmi a Mathilde comi
 I.
 
 
-[0629B] {#pl.149.0629b}
+[629B] {#pl.149.629b}
 In nomine Domini nostri Jesu Christi Dei aeterni. Anno ab Incarn. ejus 1078, VI Kal. Octobris, ind. II.
 Constat me Mathilda Dei gratia inclita comitissa Tusciae ex genere Longobardorum relicta bonae mem. Gottifredi ducis, et filia bo. me. Bonifacii magni ducis et marchionis Tusciae. Quia ego ex parte supradicti viri mei, qui fuit Salicus lege videor vivere Salica in atramentario pennam, et pergamenam manibus meis de terra levavit, et Rustichi notarii D. imperatoris ad scribendum tradidi per vuasonem terrae . . . . . et fisticum nodatum seu ramo arborum, ad quae per Coltellum, et guantone, simulque andilagine sic per hanc chartulam juxta Saligorum consuetudinem pro animae meae remedium, et remedium animarum supradicti Bonifacii, qui fuit genitor meus, et gloriosae Beatricis comitissae genitricis meae offero tibi Deo, et episcopatui S. Martini, qui esse videtur aedificato infra Lucensem civitatem, id est meam portionem ex integra de monte, et pojo, seu castello illo qui dicitur Decimo de monte, et pojo, seu castello vero ipso cum curia, et turre, et casis infra se, et super se habentes in circuitu suo, et cum fundamento, et omni aedificio suo competi exinde mihi quartam portionem ipsam vero et integram meam portionem, et quantum mihi exinde, per quantumque ordinem est pertinentes, et cum inferioribus, et superioribus suis, seu cum accessionibus, et ingressuras suas tibi Deo, et suprascripta ecclesia S. Martini offerre praevideor tali ordine, ut ab hodierna die in ipsius Eccl. et episcopatu S. Martini, et de illo episcopo qui ibi pro tempore ordinatus et electus fuerit, in ejus sint potestate suprascriptam meam portionem praedictas res, quas in ipsius ecclesia, et episcopatu S. Martini offerimus eas habendi, tenendi, possidendi, et imperandi, laborare faciendi, et usufructuandi, et, si opportunum fuerit, licentiam et potestatem habeant praedictus episcopus causas exinde agendi, queremonias faciendi, responsum reddendi, finem ponendi modis omnibus ad pars ipsius ecclesiae, et episcopatu S. Martini defensandi cum chartula ista offersionis qualiter juxta legem melius potuerit pro animae meae remedium, et per remedium praedictorum Bonifacii, qui fuit genitor meus, et gloriosae Beatricis comitissae genitricis meae stabilem permaneat semper, et si aliquo tempore ego qui supra Mathilda Dei gratia inclita comitissa, vel meos haeredes tibi Deo, et ipsius ecclesia, et episcopatui S. Martini, ut ad illud episcopus, qui ibi pro tempore ordinatus et electus fuerit, suprascriptam portionem de praedictas res quas in ipsius ecclesiae, et episcopatum offerri aliquando tempore in aliquid exinde intentionaverimus, aut retolli, vel subtrahi quaesierimus nos, vel ille homo cui nos eas dedissemus, et dederimus pro colibet ingenium, et eam ad partem praedicti episcopatus ab omni homine defendere non potuerimus, et non defensaverimus, tunc feramus ad partem supradicti episcopatus mulctam, quod est auri optimi uncias 20 et argenti pondera 40, et hoc quod supradictae ecclesiae obtuli in duplum infer quidem loco sub existimatione quale tunc fuerit, et nec sic valeamus, nec possamus disrumpere, vel infringere, sed praesens haec chartula offersionis meae diuturnis temporibus firma et stabilis persistat perpetualiter inconvulsa constipulatione subnixa, sic tamen si nos exinde authores nec defensores quaerere, nec dare volueritis licentiam habeatis absque nostra persona si vestra fuerit voluntas exinde causas agendi, responsum reddendi, finem ponendi modis omnibus pars supradictae ecclesiae episcopatus S. Martini defensandi cum chartula ista oblationis et traditionis meae qualiter juxta legem melius potueritis, et ita in hoc ordine hanc chartulam ego Matilda tibi Rusticus notarius ad scribendum tradidi et scribere rogavi. Actum in loco ubi dicitur S. Cipriano prope Perusiam. Ego Matilda Dei gratia dux in hac chartula a me facta SS. Flacopertus judex, et missus D. imperatoris. Ubertus judex Domini imperatoris. Gerardus judex sacri palatii SS. et + Signum manus Roberti filius bon. mem. Rolandi rogatus interfui. Signum manus Rolandi fili bon. mem. Alilardi rogatus interfui. Rusticus notarius D. imperatoris post traditam complevi et dedi.
 
 ### II.
 
 
-[0631A] {#pl.149.0631a}
+[631A] {#pl.149.631a}
 II.
 In nomine D. N. Jesu Christi Dei eterni. Anno ab incarnatione ejus 1079, XV Kal. Octobris, ind. III. Manifesta sum ego Matilda marchionissa et ducatrix relicta bon. mem. Gottifredi, qui fuit dux, et filia bon. mem. Bonifacii, qui fuit similiter dux et marchio.
 
 
-[0631B] {#pl.149.0631b}
+[631B] {#pl.149.631b}
 Quia ego qui supra Matilda marchionissa professa sum ex natione mea legem vivere videor Longobardorum, sed nunc modo pro parte supradicti Gottifredi, qui fuit viro meo, legem vivere videor Saligam. Quia ego qui supra Matilda marchionissa ac ducatrix secundum legem meam Saligam cum atramentario pinnam, et pergamenam manibus meis de terra levavit, et Cunradi notarii D. imperatoris ad scribendum tradidi per vuasonem terrae, et fistucum nodatum, seu ramo arborum, atque per cultellum, et vuantonettonem, seu andilaginem sic per hanc chartulam justa legem meam Saligam dono, trado, cedo, atque offero tibi Deo, et ecclesia, et episcopatui S. Martini, quae est constructa, et levata infra civitatem Lucae prope muro ejusdem civitatis, id est casa, et curte, seu monte, et pojo, atque castello illo qui dicitur Castallione Besardescos, qui est positum infra Comitatum, et territorio Volterranense una cum ecclesia illa, cui vocabulum est beati sancti . . . . . ibi consistente una cum omnibus fossis, et carbonariis, et muris, et turre qui infra praed. monte, et pojo, seu castello esse videntur una cum omnibus casis, et cassinis, seu casalinis, simulque terris, et rebus illis, qui ad jam dicta casa, et curte, seu monte, et pojo atque ecclesia sunt pertinentes tam de muro pro dicto castello, quam et de foris casis, et cassinis, seu casalinis, simulque terris, et rebus vero ipsis tam donnicatis, quam et massaritiis cum fundamentis, et omnem edificiis, vel universis fabricis suarum, seu curtis, ortis, terris, vineis, olivetis, castanietis, quercietis, silicis virgareis, pratis, pascuis, cultis rebus, vel incultis omnia, et in omnibus rebus, tam donnicatis, quam et massaritiis quantas ubique in qualibet locis, vel vocabulis ad suprascripta casa, et curte seu monte, et pojo, atque castello, sive ecclesia sunt, pertinentibus, ut dictum est omnia in integrum, et cum inferioribus, et superioribus suarum, seu cum accessionibus, et ingressorias earum tibi Deo, et jam dicta ecclesia episcopatui S. Martini donare, et tradere, atque offerre provideor tali ordine, ut ab hodierna die in ipsius Ecclesia, et episcopatu S. Martini, et ad illo episcopo, qui in jam dicta ecclesia episcopatuo, et pro tempore ordinato fuerit, in ejus sint potestate eas habendi, tenendi, gubernandi, laborare faciendi, et usum fructuandi, et, si opportunum fuerit, licentiam, et potestatem habeatis, causas exinde agendi, querimoniam faciendi, responsum reddendi, finem ponendi modis omnibus vobis eam defensandi, cum chartula ista offersionis a pars jam dictae ecclesiae, et episcopatuo S. Martini qualiter juxta legem melius potueritis pro animae meae remedium stabilem permanet semper, et si aliquando tempore ego qui supra Matilda marchionissa, vel in eos haeredes supradicta casa, et curte, seu monte, et pojo, atque castello sive Ecclesia qui in praedicto castello de Castilione esse videantur, cum sua pertinentia, et jacentia tibi Deo, et jam dicta ecclesia, et episcopatuo S. Martini, et ab illo episcopus, qui ibi pro tempore ordinati fuerint in aliquod exinde intentionaverimus, aut rotelli, vel subtragi quesierimus. Nos, vel ille homo, cui nos eas dedissemus, aut dederimus per quodlibet ingenium, et casu a pars jam dictae ecclesiae, et episcopatuo S. Martini ab omnis homines defendere non potuerimus, et non defensaverimus, spondimus nos vobis comprare supradicta casa, et curte, seu monte, et pojo, atque castello, sive ecclesia, et terris, et rebus, quas in ipsius ecclesia, et episcopatuo S. Martini offerruit in duplum inser quidem loco sub existimatione quales sunt fuerit, et super poenam auri optimi uncias 50, et argenti optimi pondera 100. Nec si valeamus, neque possamus disruppi, nec infringi, set praesens hanc cartula offersionis meae diuturnis temporibus firma et stabilem persistat perpetualiter inconvulsa cum stipulatione submissa. Sic tamen si nos exinde authores, nec defensores querere nec dare volueritis, licentiam habeatis absque nostra persona, si vestra fuerit voluntas, exinde causas agendi, responsum reddendi, finem ponendi modis omnibus vobis eas defensandi cum cartula ista offersionis qualiter juxta legem melius potueritis, et mihi qui supra Matilda marchionissa foras exinde werpivit, et exitum fecit, jam dicta ecclesia, et episcopatuo S. Martini ad suam proprietatem intromisit, et ad habendum tradidit, et hanc cartulam offersionis Cunradus notarius Domini imperatoris scribere rogavi. Actum Burgo qui dicitur Bricole.Signum manus Pagani filio bon. mem. Rotandi, Ego Matilda Dei gratia id quod sum in hac chartula a me facta SS. Ubertus judex domini imperatoris. Ego Ardericus judex rogatus testis. Signum manus Federighi comitis legem viventem Saligam, filius quondam Lodoici, qui fuit dux, et Enrichi filius quondam Eurardi, qui fuit similigem Saligam rogatus interfui. Signum manus Anselmi legem viventem Saligam filio bon. mem. Gerbotta, qui fuit similiter Saligo rogatus intefui. et Idelbrandi filio suprascripti Pagani rog. interfui. Signum manus Enrighi filio bon. mem. Sigifridi rogatus interfui. Cunradus notarius domini imperatoris post traditam complevi, et dedi

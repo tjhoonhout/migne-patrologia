@@ -1,17 +1,17 @@
 ---
-id: pl.096.414
-sigla: pl.96.collection-of-canons
+id: pl.096.414.la
+work: pl.096.414
 title: "Collection of canons"
-work: "Collection of canons"
 creator: "Angelram of Metz"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 96"
+authority-type: father
+edition: "PL 96"
 columns: "96"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/414.xml)"
 status: current
-anchors: "sigla.reference — {#pl.96.colN}"
+anchors: "migne-column — {#pl.96.colN}"
 ---
 
 # Collection of canons
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.96.colN}"
 **Author**: Angelram of Metz  
 **Series**: PL 96  
 **Columns**: 96  
-
 [96] {#pl.96.96}
 Collectio canonum
 COLLECTIO CANONUM AB ANGELRAMNO METENSI EPISCOPO ADUNATA ET ADRIANO SUMMO PONTIFICI OBLATA.(Ex Mansi, Conciliorum ampl. Collect.)

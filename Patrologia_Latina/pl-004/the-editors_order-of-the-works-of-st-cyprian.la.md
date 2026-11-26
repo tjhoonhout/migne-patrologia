@@ -1,25 +1,24 @@
 ---
-id: pl.004.4249
-sigla: pl.4.order-of-the-works-of-st-cyprian
+id: pl.004.4249.la
+work: pl.004.4249
 title: "Order of the works of St. Cyprian"
-work: "Order of the works of St. Cyprian"
 creator: "The Editors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 4"
-columns: "4–0188"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 4"
+columns: "4–188"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4249.xml)"
 status: current
-anchors: "sigla.reference — {#pl.4.colN}"
+anchors: "migne-column — {#pl.4.colN}"
 ---
 
 # Order of the works of St. Cyprian
 
 **Author**: The Editors  
 **Series**: PL 4  
-**Columns**: 4–0188  
-
+**Columns**: 4–188  
 [4] {#pl.4.4}
 Ordo operum S. Cypriani
 ORDO OPERUM S. CYPRIANI.
@@ -31,14 +30,14 @@ OXON.PAMEL.BALUZED. BAL.NOV. ED. IExpuncta a Baluzio. » » II1Ad Donatum.Pag. 1
 ### TRACTATUS.
 
 
-[0187] {#pl.4.0187}
+[187] {#pl.4.187}
 TRACTATUS.
 ED. BAL. NOV. ED. Liber de Habitu virginum. Pag. 173 439 Liber de Lapsis. 181 463 Liber de Unitate Ecclesiae. 193 493 Liber de Oratione Dominica. 204 519 Liber ad Demetrianum. 216 545 Liber de Idolorum Vanitate. 225 565 Liber de Mortalitate. 229 583 Liber de Opere et Eleemosyna. 237 601 Liber de Bono Patientiae. 247 621 Liber de Zelo et Livore. 255 637 Epistola ad Fortunatum, de Exhortatione martyrii. 261 651 Testimoniorum libri tres adversus Judaeos.Pag. 274678 Liber primus.276679 Liber secundus.283695 Liber tertius.298723 Concilium Carthaginense Sententiae episcop. LXXXVII, de haereticis baptizandis.329t. III. Liber de Spectaculis.339779 Liber de laude Martyrii.343787 Anonymi liber de Rebaptismate.353t. III
 
 ### OPUSCULA VULGO ADSCRIPTA SANCTO CYPRIANO, EX EDITIONIBUS OXONIANA ET BALUZIANA.
 
 
-[0188] {#pl.4.0188}
+[188] {#pl.4.188}
 OPUSCULA VULGO ADSCRIPTA SANCTO CYPRIANO, EX EDITIONIBUS OXONIANA ET BALUZIANA.
 ED. BAL. Pag. ij vij xvij xxiij xxxj xxxiij xxxvij xxj clix cliij clvij De disciplina et bono Pudicitiae.Pag. clix Ad Novatianum haereticum, quod lapsis spes veniae non est deneganda.clxj De Aleatoribus.cxcvij De montibus Sina et Sion.ccxxxij Oratio Cypriani Antiocheni pro martyribus.ccxlj Oratio Cypriani Antiocheni quam sub die passionis suae dixit.ccxlvij Arnoldi abbatis Bonae-Vallis tractatus de novissimis verbis Domini in cruce.ccliij De ejusdem cardinalibus operibus Christi.cclxxv Carmen, Genesis.cclxxvij Carmen, Sodoma.ccxcv
 

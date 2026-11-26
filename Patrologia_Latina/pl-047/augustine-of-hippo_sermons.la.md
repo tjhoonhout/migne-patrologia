@@ -1,17 +1,17 @@
 ---
-id: pl.047.2848
-sigla: pl.47.sermons
+id: pl.047.2848.la
+work: pl.047.2848
 title: "Sermons"
-work: "Sermons"
 creator: "Augustine of Hippo"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 47"
+authority-type: father
+edition: "PL 47"
 columns: "47"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2848.xml)"
 status: current
-anchors: "sigla.reference — {#pl.47.colN}"
+anchors: "migne-column — {#pl.47.colN}"
 ---
 
 # Sermons
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.47.colN}"
 **Author**: Augustine of Hippo  
 **Series**: PL 47  
 **Columns**: 47  
-
 [47] {#pl.47.47}
 Sermones
 SANCTI AUGUSTINI SERMONES QUATUOR NUNC PRIMUM AB ILLUSTRISSIMO CARDINALI MAIO EDITI.( Spicileg. Rom. tom. VIII.)
@@ -117,5 +116,5 @@ Condemnat nos pigritia nostra, fratres mei. Currit matutinus ad synogogam Judaeu
 Sed dicturus es mihi forsitan: dives sum, et facultatibus cunctis abundo, nihil indigeo, quid petere possum? Ergo ex te dives es? aut cum divitiis natus es? qui magis quantum dives es, tantum ad eum, cujus sunt divitiae, manicare debes: quia meum est, inquit, aurum et argentum, et cui voluero dabo illud. Habes quod non accepisti? Si ergo accepisti, quid gloriaris quasi non acceperis? Certe si accepisti, nihil habuisti, quia nudus ex utero matris tuae in hoc saeculum devenisti, pannis obsitus, extrema egestate confectus, et jam sicut natus moriturus. Habes testem beatum Job dicentem: nudus exivi de ventre matris meae, nudum me oportet ire in terram. Curris ad domum foeneratoris, adulatoria verba componis, et non curris ad domum Dei gratuito largitoris? Quae est in vobis tanta pigritia, fratres mei, ut ad domum Dei minime vigiletis? Tibi dico, quisquis es, rustice piger: pigritaris ad domum Dei venire, et non pigritaris terram tuam excolere? Et nisi desuper tibi dederit pluviam, non poteris rumpere terram. Nihil tibi de suo praestare poterit, nisi desuper acceperit. Scriptum est enim: Desursum descendit a patre luminum, aput quem non est transmutatio nec vicissitudinis obumbratio. Sicut et in Evangelio scriptum est: Verum quaerite regnum Dei primo et justitiam, et haec omnia adponentur vobis. Ergo, fratres mei, ad ecclesiam Dei vigilare debetis. Hoc expectat Deus, ut illi tantummodo fatearis, et non sunt morae ut saneris, nisi confessionem tuam solummodo quaesiturus. Explicit.
 
 
-[47] {#pl.47.47}
+[47] {#pl.47.47.2}
 Adnotent vocabulum lexicographi. Sic autem dicitur ob velocitatem. Confer Cangium voc. Monopedae. Ita videbatur in cod. Intellige autem subsiliens; nisi mavis agitatum, aut quidlibet aliud. Nempe abstulit. Cod., volitare. Num pro stramento? Ita cod., facinus facineris, ut pignus pigneris. Cod., subutem. Expectare pro spectare, in aliis quoque vidi interdum codicibus. Nisi forte praestat scribere expectare a cruce. Ita cod. Ita cod. botruo. Et quidem aliquoties, sed non constanter, botruus et botruum in hoc sermone, nec non alibi apud Augustinum. Contra fati doctrinam saepe scripsit Augustinus. Animadverte pulchrum vocabulum. Nota rursus vocabulum, nisi est pro variegata. Num. XIII, 24. Et quidem palanga, vel phalanga, dicebant praesertim Afri pro fuste, teste Plinio apud Forcell. Sic videbatur in codice, cujus mihi nunc re visendi copia non est. Id est molestiam per suum zelum creare. Prisca orthographia est, ut infra illut, aliut. Sic videbatur in codice.

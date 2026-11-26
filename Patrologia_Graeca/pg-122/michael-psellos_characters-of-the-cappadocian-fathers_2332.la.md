@@ -1,0 +1,38 @@
+---
+id: pg.122.2332.la
+work: pg.122.2332
+title: "Characters of the Cappadocian Fathers"
+creator: "Michael Psellos"
+language: la
+original-language: no
+translation-of: pg.122.2332.grc
+authority-type: father
+edition: "PG 122"
+columns: "902–906"
+source: "Patrologiae Cursus Completus, Series Graeca (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pg/2332.xml)"
+status: current
+anchors: "migne-column — {#pg.122.colN}"
+---
+
+# Characters of the Cappadocian Fathers
+
+**Author**: Michael Psellos  
+**Series**: PG 122  
+**Columns**: 902–906  
+[902] {#pg.122.902}
+
+### EJUSDEM CHARACTERES GREGORII THEOLOGI, BASILII MAGNI, S. JOANNIS CHRYSOSTOMI ET GREGORII NYSSENI.
+1. Interrogastis me, o doctissime frater, quinam et quot inter nostros sapientes ad regulam artis suas orationes poliverint, et num digni sint qui Lysiæ et Demostheni conferantur tum studioso apparatu et moralibus affectibus, tum nominum delectu et compositione, tum etiam addito ornatu et concinnis formis.
+2. Ad ea quæ me interrogas respondeo multum esse nostrorum circulum qui eloquentia præstiterunt; quatuor autem hujus chori coryphæos statuo: theologiæ tubam Gregorium et amicum ejus magnum Basilium, et eum qui ex eodem sanguine ortus est Gregorium et auream Spiritus lyram. Eorum quisque sustinet conferri cuicunque voles ex Græcis sapientibus; non quod unusquisque omnes omnibus superat, sed quod quibusdam partibus singulos eorum qui famam adepti sunt æmuletur, nonnunquam post veniens (oportet enim verum dicere), sed sæpius transgrediens. Non enim agam ut ii qui utriusque partis judices effecti, propriæ suæ voluntati obsequentes, non pro singulorum merito suffragia tulerunt; sed prout doctrinæ erant infensi, ita et Græcorum orationibus, se illis adversarios gesserunt, et propriis addicti oratoribus, ut extraneos illos rejecerunt. Non hoc ego faciam; non ita cæcutio; sed concedens eos vim in orationibus habere et multum sive arti, sive ultra artem orationis potentiæ contulisse, ita discrimen instituens et alia aliis opponens, suffragia feram, addens Gregorium theologum apud nostros esse quod Demosthenes in altera parte. Cum autem sint tria eloquentiæ genera, in judiciali quidem celeberrimus Demosthenes, et in consiliis omnium aliorum peritissimus est, ad panegyricas autem orationes delectus, et sibi et aliis inferior est; illi autem oppositus Gregorius, eo laudationum genere non tantum Demosthenicam eloquentiam vincit, sed neque, si quæ sit tuba cœlestis, quoad hanc saltem
+
+
+[904] {#pg.122.904}
+partem, ei sono comparari valet; in judicialibus autem certaminibus et in iis orationibus in quibus consilia disponit, valet cum illo decertare. Quo in genere Demosthenis eloquentia nunc ingenti incursus flumine effervet, nunc quasi leniter spirare videtur, et minore flatu utitur. Gregorio autem in certamine procedenti viget oratio, et ictuum ejus finis quasi cataclysmus est quo defertur; variat autem judicialem orationem hypallagis et metaphoris, alia periodis concludens, alia spiritu pandens. Et ad omnem Atticam musam propriam orationem polivit; magis autem Aristidem refert, et eum omnium maxime imitatus esse videtur, nisi tamen quod Aristidis quidem eloquentia tonat, fulgura vero non emittit; miscet enim aures omnes suis argumentis non minus quam Pericles Græciam, sed eorumdem argumentorum elaborationibus auditores satiat, et unusquisque vellet oratoris linguam inhibere; Gregorii autem facundia nunquam fatigat, undique feriens. Nominum enim venustas et distributa sermonis compositio et figurarum ornatus nulli auri non voluptatem præbent. In multis autem orationum partibus Lysiaca eloquentia referta sunt ejus scripta, et præsertim ea in quibus simpliciter exordiri mavult; non quod orationis magnitudinem consulto recidit, sed quod ea est cura et natura, ut ita dicam. Plerumque nescimus eum et Thucydidis phrasim imitatum esse. Citius autem dialogos permutat, et postquam orationis ordini breviter vim intulit et aures perturbavit, rursum in se regreditur. Quando autem solemnem phrasim curat, ex Isocratis fonte haurit. Inde autem ideæ fluenta accipiens, non eodem ore illa profundit, sed convolvit, et tanquam canali premit, ut ipse loquitur, nunquam sinens orationis flumen luxum effundi. Herodoti vero musas non ut ille minutis ornatibus circumdat, sed eas dignas et augustas efficit. Nec quemadmodum ex multis oratoribus concinnatur, sic ad singulas orationis partes distribuit; sed quemadmodum misti colores aliam quamdam imaginem efficiunt, et ea non eadem est ac illi, sed illis pulchrior, sic et Gregorii orationum color ex sexcentis coloribus efformatur, et alius est ac illi et multo pulchrior. Extrema enim non semper mediis meliora sunt; sed accidit ut ea illis præstent, cum utriusque extrema participent. Ego enim non diversorum et dissimilium collectionem ejus orationem dico, sed uniformem naturam, quemadmodum rosa ex terræ visceribus exit cum suo naturali colore, multiformem vero, si quis ut colorum mistionem per diversos colores posset separare. Si igitur ut simiam videmus ad imitationem paratam non minorum tantum, sed et majorum, ita et leo terribile supercilium servans deinde ad mores et habitus aliarum ferarum se componeret, idipsum esset ille divinus vir. Oratione enim leoni similis est, dignitate plenus, terribilis, supercilium attollens, inaccessus plerisque vel difficilem accessum
+
+
+[906] {#pg.122.906}
+præbens; deinde et omnium ferarum vocem imitatur, et se ad unumquemque componit imagine, moribus, habitu. Unicuique dialecto suum proprium innectit mugitum; Græcorum vero oratorum quisque se ad unam orationis formam accommodans sive excelsam sive mediam sive leviorem, ad eam solam confringitur. Talis erat Gregorio oratio; omnesque æmulatur oratores: qui enim præter illos exstiterunt, si post illos quidem, ab illis mutuati sunt, si ante illos, pulchriores imagines sunt quam exempla.
+3. Magnus autem Basilius, ut omnia humana despicit, ita et videtur, adjectos artis ornatus despicere, et vult ipsum quasi orationis artem fieri; sed non secundum artem ejus scripta finguntur. Cum oratoribus universis conversatus, vim quidem inde scribendi bausit, et multum eos in hac parte superavit; nocere autem cum suis orationibus nollet, plerumque non imitatur methodicam eorum peritiam: et ejus quidem oratio non curam redolet, tonat autem quasi ex nube, et omnem extrahit vocem. Orationis ejus spiritus Demosthenicus est, quantum potest conjici; nulla autem comparatio statuenda est, si quis orationes orationibus vellet comparare. Argumentorum autem ejus forma ex Aristidis orationibus apprime insigniretur. Si utrique autem quis præberet, ab illo quidem oratore obtunderetur et aliam transferretur vocem, orationum autem Basilii tonitribus suavius disponeretur et ad eorum sonum saltaret. τῶν λόγων βροντὰς ἡδύτερον ἂν διατεθείη καὶ συνεξορχήσαιτο περὶ τὴν ἠχώ.
+Talis et ipse fuit ejus frater Gregorius. Nullum quidem ex omnibus oratoribus magis altiloquum novi quam illos duos viros. Quod autem et aliis oratoribus est Nyssenus, hoc illi magnus Basilius. Dum enim aliquis Basilii eloquentiam tubæ conferret, fratris vocem tibiæ assimilaret; sed Demostheni et Aristidi comparatum tubam hunc virum nominaret. Sed in laudationibus Basilio multo inferior est; cum autem divina oracula revelare intendit et quæcunque antiqua absconduntur, prope illum stat intrepidus, et si quis ambo in hac parte conferre velit, non omnia pro Basilio dabit suffragia.
+5. Joannes autem Chrysostomus, si virtute divinus est et nulli comparabilis, non quemadmodum alia, et verba despexit; sed est quasi artis ornamentum. Omnibus enim formis concinnatur et politicæ eloquentiæ ardens æmulator est et unumquodque ex rhetoricæ generibus artificiose tra-

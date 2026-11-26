@@ -1,17 +1,17 @@
 ---
-id: pl.199.8132
-sigla: pl.199.notice-on-guichard-archbishop-of-lyon
+id: pl.199.8132.la
+work: pl.199.8132
 title: "Notice on Guichard, Archbishop of Lyon"
-work: "Notice on Guichard, Archbishop of Lyon"
 creator: "Denis de Sainte-Marthe"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 199"
+authority-type: father
+edition: "PL 199"
 columns: "199"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/8132.xml)"
 status: current
-anchors: "sigla.reference — {#pl.199.colN}"
+anchors: "migne-column — {#pl.199.colN}"
 ---
 
 # Notice on Guichard, Archbishop of Lyon
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.199.colN}"
 **Author**: Denis de Sainte-Marthe  
 **Series**: PL 199  
 **Columns**: 199  
-
 [199] {#pl.199.199}
 Notitia
 NOTITIA( Gallia Christiana, nov. edit., tom. IV, col. 126)
@@ -46,5 +45,5 @@ Praesens fuit ecclesiae Claraevallensis dedicationi anno 1174. Interfuit Albigen
 Chrysostomus Henriquez in Fasciculo sanctorum ordinis Cisterciensis refert Henricum Albanensem sedis apostolicae legatum « duos archiepiscopos, Lugdunensem scilicet et Narbonensem, quia inutiles et reprehensibiles esse videbantur in spiritu vehementi velociter deposuisse anno 1181. » Quod difficillimum est cum earumdem Ecclesiarum historiis conciliare; siquidem nec Guichardo, nec Joanni a Bellis-manibus convenire potest, qui soli tamen pedum illis temporibus tenuisse memorantur. Conjicit Manriquez in Annal. Cisterc., ad an. 1182, cap. 2, n. 5, Guichardum inter et Joannem mediasse alium in sede Lugd. qui ab Henrico legato depositus fuerit, quique et quod indignus, et quod brevis temporis pontifex, nequaquam inter alios memoretur, et in depositi locum subrogatum fuisse Joannem. Baluzius vero in schedis quae Lugdun. praesules spectant, putat eum qui primus id asseruit, ad Henrici legati tempora transtulisse historiam superioris saeculi, et quae per errorem de Lugdunensi archiepiscopo dixit, referenda esse ad Arelatensem; porro constare Arelatensem et Narbonensem archiepiscopos excommunicatos et depositos fuisse an. 1080, in synodo quam Avenione celebrarunt Hugo Diensis et Amatus Oleronensis, sedis apostolicae legati. Erant porro illi praesules Petrus Narbonensis et Achardus Arelatensis. Fiteriensis in suis ad Exordium magnum notis, lib. II, cap. 31, hoc Henrici factum refert ad annum 1188, quo a Clemente papa III missus est in Gallias. Quod si verum est, non de alio quam de Joanne qui sequitur intelligi potest, qui cum eodem anno et Narbonensis et Lugdunensis antistes fuerit electus, conjectari posset non duos ab Henrico, sed unum tantum de sede dejectum, qui quod utrique Ecclesiae praefuisset, ex utraque etiam cognominatus fuerit. Verum haec ad libitum efficta nullo fundamento nituntur, et variis argumentis iisque invictis confutantur.
 
 
-[199] {#pl.199.199}
+[199] {#pl.199.199.2}
 Hist. Franc., t. IV, p. 666. Rud. Insulae Barbarae, pag. 111. Perard, pag. 399. Bibl. Sebus. pag. 350. Instrum. pag. 451.

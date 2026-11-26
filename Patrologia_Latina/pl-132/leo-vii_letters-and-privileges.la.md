@@ -1,17 +1,17 @@
 ---
-id: pl.132.6378
-sigla: pl.132.letters-and-privileges
+id: pl.132.6378.la
+work: pl.132.6378
 title: "Letters and privileges"
-work: "Letters and privileges"
 creator: "Leo VII"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 132"
+authority-type: father
+edition: "PL 132"
 columns: "132"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6378.xml)"
 status: current
-anchors: "sigla.reference — {#pl.132.colN}"
+anchors: "migne-column — {#pl.132.colN}"
 ---
 
 # Letters and privileges
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.132.colN}"
 **Author**: Leo VII  
 **Series**: PL 132  
 **Columns**: 132  
-
 [132] {#pl.132.132}
 Epistolae et privilegia
 LEONIS PAPAE VII EPISTOLAE ET PRIVILEGIA.
@@ -220,5 +219,5 @@ His vero omnibus praelibatis, fraternitatem vestram monemus, per hanc nostram ap
 Praeter haec Eberardo duci Bavariorum nostra auctoritate injungimus ut praefato Gerardo archiepiscopo in omnibus auxilium praestet, ut suae Ecclesiae status et rectitudo ac proprius vigor ad integrum culmen et priscum decorem suo juvamine valeat pervenire, si Dei indulgentia, et sancti Petri etiam, suorum delictorum a nobis vult accipere remissionem.
 
 
-[132] {#pl.132.132}
+[132] {#pl.132.132.2}
 Confer epistolam Joannis XII ad Dunstanum Cantuar. archiepisc. infra suo loco. [HARD.] Verba Ludovico Francorum rege haud dubie aliena sunt.

@@ -1,17 +1,17 @@
 ---
-id: pl.095.3561
-sigla: pl.95.catalogue
+id: pl.095.3561.la
+work: pl.095.3561
 title: "Catalogue"
-work: "Catalogue"
 creator: "Chaussier"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 95"
+authority-type: father
+edition: "PL 95"
 columns: "95"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3561.xml)"
 status: current
-anchors: "sigla.reference — {#pl.95.colN}"
+anchors: "migne-column — {#pl.95.colN}"
 ---
 
 # Catalogue
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.95.colN}"
 **Author**: Chaussier  
 **Series**: PL 95  
 **Columns**: 95  
-
 [95] {#pl.95.95}
 Catalogus
 CATALOGUE DES ÉVÊQUES DE METZ.(Chaussier, supérieur du petit séminaire.)

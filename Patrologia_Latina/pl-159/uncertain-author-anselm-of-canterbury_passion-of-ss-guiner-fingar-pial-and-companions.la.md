@@ -1,17 +1,17 @@
 ---
-id: pl.159.2083
-sigla: pl.159.passion-of-ss-guiner-fingar-pial-and-companions
+id: pl.159.2083.la
+work: pl.159.2083
 title: "Passion of SS. Guiner, Fingar, Pial, and companions"
-work: "Passion of SS. Guiner, Fingar, Pial, and companions"
 creator: "Uncertain author (Anselm of Canterbury?)"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 159"
+authority-type: father
+edition: "PL 159"
 columns: "159"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2083.xml)"
 status: current
-anchors: "sigla.reference — {#pl.159.colN}"
+anchors: "migne-column — {#pl.159.colN}"
 ---
 
 # Passion of SS. Guiner, Fingar, Pial, and companions
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.159.colN}"
 **Author**: Uncertain author (Anselm of Canterbury?)  
 **Series**: PL 159  
 **Columns**: 159  
-
 [159] {#pl.159.159}
 Passio SS. Guineri, Fingaris, Pialae, et sociorum
 PASSIO SS. GUINERI, FINGARIS, PIALAE, ET SOCIORUM
@@ -28,56 +27,56 @@ Poscis fideliter satis, charissime, martyris sacri Guineri sociorumque ejus admi
 ### CAPUT I. Sancti Patricii praedicatio in Hibernia, et Fingaris principis conversio.
 
 
-[0325C] {#pl.159.0325c}
+[325C] {#pl.159.325c}
 CAPUT I. Sancti Patricii praedicatio in Hibernia, et Fingaris principis conversio.
 Gloriosus equidem et praedicandus ubique Domini confessor Patricius, cum in Cornubiae partibus sanctis actibus moraretur intentus, admonitus est voce angelica ut Hiberniae insulam, fidem Christi in ea praedicaturus, adiret. Tunc fidelis servus et prudens, Domini visione comperta, sine mora surrexit, et locum sibi praesignatum a Deo, in nullo barbarae et incredulae gentis expavescens feritatem, expetiit. Cujus adventu, fama vulgante, praecognito, septem nominatae jam insulae reges cum pontificibus idolorum, cum satrapis ejusdemque gentis non minima multitudine in sancti convenere occursum. Hos sanctus Domini fide integer et devotione plenus aggrediens, coepit eis Evangelium Christi cum fiducia praedicare, et in Jesu evangelizare salutem. Verum quia vas plenum absinthio, nisi prius amaritudine pulsa, alterius liquoris non admittit dulcedinem, illi adhuc pleni spiritu superbo doctrinam salutis recipere noluerunt. Sed cernentes humilitatem, et vilitatem habitus attendentes, non thesaurum latentem interius, sanctum et vere apostolicum virum penitus contempserunt. Fuit inter jam dictos reges nobilior unus ac potentior omnibus, nomine Clito. Huic erat filius adolescens bonae indolis, vocabulo Fingar. electione divina praecognitus et sancti Spiritus jam gratia perfusus. Hic ex universis solus sancto assurgens Patricio, quo potuit honore, virum Dei suscipiens cessit, et in loco quo sederat ipse, eum sedere fecit.
 
 ### CAPUT II. Fingaris ac sociorum pro fide exsilium.
 
 
-[0326C] {#pl.159.0326c}
+[326C] {#pl.159.326c}
 CAPUT II. Fingaris ac sociorum pro fide exsilium.
 Iratus pater severus, et indignatione grandi succensus in filium, dicens quod deorum suorum intenderet evacuare culturam, et novam Christianorum per sanctum Patricium introducere legem, regno expulit, et solo fecit exhaeredem paterno. Cui plures ex nobilibus Hiberniae procreati adolescentes, dulcissimo amore conjuncti, pariter profecti coexsules, terra marique minorem in Britanniam pervenerunt. Quo audito, judex Britanniae in terram suam novos accolas adventasse, eos sibi exhiberi praecepit 2 , et diligenter inquirens qui essent, ad quid vel 3 unde venissent, responderunt se de Hibernia pulsos; serioque proscriptionis suae ratione exposita, petierunt ut in provincia 4 sua locum habitandi atque 5 licentiam eis concederet pro sua clementia. Ingenuitate vero adolescentum comperta, simulque exsilii causam dux agnoscens, summa eorum petitioni liberalitate assentiens, tantum eis terrae ad habitandum concessit, quantum unus equitando posset currere per diem; praecepitque venerationi habendos, et maxime Fingarem censuit excolendum. Domini igitur gratiam in omnibus consecuti diliguntur ab omnibus, ab omnibus honorantur, et cum indigenis de caetero novi hospites familiariter habitare coeperunt.
 
 ### CAPUT III. Occasio secessus Fingaris a saeculo.
 
 
-[0327A] {#pl.159.0327a}
+[327A] {#pl.159.327a}
 CAPUT III. Occasio secessus Fingaris a saeculo.
 Sed cum jam providentia summi Dei tironem suum Fingarem suis arctius vellet applicare obsequiis, tali eum arte discrevit. Die quadam cum suis consortibus ad venandum egressus, repertum canes coeperunt agere cervum, qui cum canibus importune infestantibus ea qua illud animal solet fieri velocitate aufugeret, solus Fingar cum canibus, relictis sociis, prosecutus est fugientem. Quid plura? cervum retinuit, occidit; et detracta pelle frustatim 6 concidens per artus equo imposuit, quasi reversurus ad socios, qui eum nebula obducente perdiderant. Sed cum respersam sanguine vestem ac cruentatas manus vellet abluere, huc illucque circumspiciens non inveniebat aquam, et labari cuspide in terra defixa, improvisi fontis gratissima manans vena defluxit. Laticis novi miratu fluenta, et illius virtuti factum deputavit, qui antiquum populum silice percusso potavit. Comparetur, si placet, factum antiquo 7 S. Clementis miraculo, nisi quod ille 8 pede agni fontis cognovit thesaurum, iste acumine teli bullientem venam invenit. Denique cum lavandus se ad fontem disponeret, inclinans se in aquam, per umbram formosi vultus sui pulchritudinem attendens, erat enim speciosus valde et decorus aspectu, coepit laudare Deum et benedicere, qui tantam ei contulerat gratiam. Et ex illa hora se ei serviturum tota devotione spondens, soluto de capite equi freno, liberum quo vellet ire permisit; ipse vero inter saxa sub quodam specu latitans, quercuum glande aliquanto tempore vixit. Socii autem ejus per loca diffusi tota intentione quaerebant eum, et cum non invenissent, anxii valde et dolentes reversi sunt ad habitaculum suum. Dominus autem Britanniae cum audisset illum deesse, evocatis ad se sociis ejus, requirebat ab eis 9 quo devenisset, vel quid de eo factum fuisset, et alligatos in custodia tradens, comminabatur jurans se occisurum omnes, nisi ei veritatem indicarent: arbitrans ab eis in contentione vel litigio interruptum. Sed cur hominem occidissent, pro cujus amore natale solum reliquerant, laboresque sustinuerant infinitos, terrae margisque discrimina toleraverant multa? Denique tristitia, qua afficiebantur pro eo, non homicidas, sed veros monstrabat amicos, et tales quibus credi non de odio, sed de amicitia debuisset. Exposito tamen qualiter inventione cervi decessisset ab eis, ad eum iterum inquirendum se offerunt, loca se monstraturos ubi socium perdidissent, si viros, qui eum sagacius scirent inquirere, destinaret. Itum est, et multo labore inventus ad praesentiam ducis cum honore adducitur 10 ; et cum dux, de ejus inventione laetus, facti benigne causam inquireret, respondit se omnino divinis mancipatum obsequiis, nec ulla unquam ratione ad saeculi deinceps posse redire officia; si tamen ei locum in quo constructo oratorio Deo quietius posset servire, pro sua vellet benignitate concedere, libenter susciperet. Dux vero benignus ejus voluntati favere consentiens, locum assignavit, et totam insuper terram, quam ei et sociis ejus prius ad habitandum concesserat, liberam ab omni tributo perpetuam delegavit in dotem. Ingreditur igitur electus Domini Fingar locum ducis clementia consignatum, praediis ac possessionibus dotatum amplissime atque ditatum, ac mente tota ac devotione in coelestis solii habitationem intentus habitaculum sanctificationis, in quo Deus perpetuo laudaretur, instituit. Accingit se deinceps servus Dei fortius ad opera fortiora, carnem domat, roborat spiritum, et prosequendo seipsum, seipsum perficiebat in Domino.
 
 ### CAPUT IV. Regressus Fingaris in patriam, et regni recusatio.
 
 
-[0328B] {#pl.159.0328b}
+[328B] {#pl.159.328b}
 CAPUT IV. Regressus Fingaris in patriam, et regni recusatio.
 Post tempus aliquod ad locum nativitatis admonitus hortatu angelico redire jubetur. Quo cum Domini in omnibus praesidio fultus rediisset, Hiberniam Christi legibus subditam, in confessione Christiani nominis gloriantem, et totam lavacro sancto perfusam invenit. Gaudent servi se dominum accepisse, Christiani fideles, consortem patronum; rogant eum, Clitone patre defuncto, suscipere regnum, cupientes defensorem talem habere cujus providentia gubernaretur regnum et nova adhuc Christianitas tueretur. Tibi, inquiunt, excepto quod fidei Christianae te cupimus habere fautorem, ex genere regius 11 honor debetur, ad te haereditas pertinet, tibi haereditario jure cedit possessio, Tum ipse: Parcite, inquit, charissimi; semel dedicatus sum Christo, illi soli me serviturum devovi, ad officia saeculi deinceps reverti non possum, quoniam nemo mittens manum ad aratrum, et respiciens retro, aptus est regno Dei (Luc. IX, 62). Nemo militans Deo, implicat se negotiis saecularibus, ut placeat ei cui se devovit (II Tim. II, 4). Et cum rogantes pia importunitate instarent: In vanum, ait, fratres, tantis precibus laboratis; ego enim vobiscum diutius detineri non possum. Sed si vultis agere secundum meum consilium, eligite virum industrium ac fidelem, unum ex nobilibus patriae, cujus providentia moderetur regnum, et Christianae fidei tueatur religio; et illi germanam meam Pialam, in uxorem simu cum regno tradite. Fuerat autem clarissima virgo Piala, nobilissimi regis Clitonis filia, soror S. Guigneri, jam lavacro 12 purificationis regenerata in Christo. Sancti igitur instructi consilio virginem sacram alloquuntur de sponso. Quibus illa, tota in amore Christi fundata, respondit: Sponsus meus Christus est, qui me per suam gratiam regni sui elegit consortem. Huic fidem promisi quam violare non debeo; et ideo alium sponsum, praeter ipsum, non possum suscipere. Regni hujus gloriam contemno, quae non debet dici gloria, quia non potest carere miseria; et ad regnum, quod promittit Dominus Jesus Christus, suspiro, ubi non est dolor, vel tristitia, sed perpetua jucunditas, et laetitia sempiterna. Cernens autem sanctus virginis intentionem in Christi solidatam amore, ita ut nulla posset ratione ad consensum conjugii flecti, ait: Sinite eam, fratres, nolite contra Dei beneplacitum niti; ipse sic voluit, et sic futurum providit. Regnum istud Dei providentiae committamus; ipse secundum suam voluntatem providebit tutorem ac defensorem. Et omnibus vale dicens parabat profectionem.
 
 ### CAPUT V. Rursus Fingar solum patrium deserit cum insigni comitatu.
 
 
-[0329B] {#pl.159.0329b}
+[329B] {#pl.159.329b}
 CAPUT V. Rursus Fingar solum patrium deserit cum insigni comitatu.
 Secuti sunt eum septingenti septuaginta viri, et septem episcopi, quos sanctus Patricius per aquam incorruptionis Christo genuerat, pleni Deo, et divina lege instructi, cupientes beatae peregrinationis ejus esse consortes in Domino, inter quos fuit supradicta virgo Piala, soror beati Guigneri. Sancto igitur consortio omnes adunati in Domino, simul cum patrono ad littus usque procedunt, repertoque pro voto navigio, navem omnes una conscendunt. Paululum jam altius navigando a terra discesserant, cum ecce virgo quaedam, nomine Hya, nobili sanguine procreata, pervenit ad littus, felici sanctorum cupiens adunari collegio, cernensque procul a littore jam remotos, nimio anxiebatur dolore, et fixis in terra genibus, manus et oculos ad sublimia erigens, mente consilium e coelo efflagitabat devota. Et modicum inferius relaxans obtutum, contemplatur super aquas folium parvum, et protensa virga, quam manu gestabat, tangens illud volebat probare an mergeretur; et ecce sub oculis ejus coepit crescere et dilatari, ita ut dubitare non posset a Deo sibi illud obsequium missum. Et fide fortis, folium audacter conscendens, mirabiliter Dei virtute perlata 13 alterum socios praevenit ad littus. Haesitandum non est de operibus Dei: nam qui transituro populo mare Rubrum potenter divisit, et Eliae Jordanem aperuit, et Petrum supra aquas currere fecit, ipse quomodo voluit, virginem suam transvexit.
 
 ### CAPUT VI. Appulsus in Cornubiam.
 
 
-[0330A] {#pl.159.0330a}
+[330A] {#pl.159.330a}
 CAPUT VI. Appulsus in Cornubiam.
 Socii vero datis velis aequoreos fluctus secantes, prospero cursu applicuere Cornubiam, ad portum qui vocatur Heul, ubi jam praevenerat eos sacra virgo Hya potentia Dei transvecta, et descendentes de navi quoddam habitaculum non longe a littore invenerunt, in quo virgo quaedam sancta manebat inclusa, et nolens sanctus Guignerus eam inquietare, salutata virgine, ad alium locum transiere pransuri, ubi cum aquam deesse cerneret sanctus, plena de Jesu Christo fiducia praesumens, oratione praemissa baculum in terra fixit, et confestim limpidissima aqua sanctorum prosilivit in haustum. Post cibum vero proficiscentes inde, ad villam quamdam, quae vocatur Conetconia, pervenerunt, ubi quaedam mulier fidelis et timens Dominum, nomine Coruria, non modicam eis exhibuit benignitatem. Nam cum omnes habitacula ejus capere non possent nec, habere stramen in quo omnes possent pausare, detectis domibus, culmum, quo operiebantur, in sanctorum accubitum commodavit, vaccam unam eis mulier charitate plena in cibum dedit; qua occisa, et ejus carnibus, prout oportuit, diligenter paratis, pariter comederunt. Denique, coena in gratiarum actione completa, jubet sanctus Fingar nudata carnibus ossa omnia congregari in unum, et desuper ejusdem vaccae pellem deponi. Tum confessores Christi omnes, qui cum eo erant, ad orationem invitat, dicens: Oremus, fratres, ut Deus pro cujus amore mulier officiosissime nobis istam servivit vaccam, ei restituat. Et oratione completa sub omnium oculis stans pulchrior quam ante fuerat, vacca apparuit. Deinde de lacte ejus sibi offerri mandavit; quo hausto, simpliciter deprecatus est Deum ut vena lactis uberior quam in aliis vaccis triplicaretur in illa; quod non solum in ea, sed in omnibus 14 , quae ex ea processerunt, factum esse narratur. Mane autem facto, cum jam iter agere vellent, respicientes viderunt omnia habitacula retecta et reparata ita ac si nunquam discooperta fuissent. Tunc fideles, qui praevio S. Guignero Christi vestigia sequebantur, per singula loca cernentes multiplicari mirabilia Dei, magis magisque confortabantur, et in fide et amore Christi confirmabantur. Et bene Christus debuit talibus consolationibus suos confirmare testes et consolari, quos per palmam martyrii in proximo disposuerat coronare. Mane autem facto, pergentes gradiebantur per loca quaedam silvestria.
 
 ### CAPUT VII. Martyrium Fingaris et sociorum.
 
 
-[0330D] {#pl.159.0330d}
+[330D] {#pl.159.330d}
 CAPUT VII. Martyrium Fingaris et sociorum.
 Sonuerat jam, pervulgante fama, in auribus Theodorici regis Cornubiae, in terra scilicet sua Christianam multitudinem advenisse; et timens odibilis Deo tyrannus ne populum suum ad fidem Christi vellent convertere, conglobatis militibus ad locum ubi sanctos esse cognovit, truculentior fera cucurrit. Non exspectat causam, rationem non quaerit, non vult audire sermonem, sed veniens improvisus a tergo, subito oves Christi leo cruentus aggrediens, perimit, trucidat atque prosternit. Caeduntur sancti, truncantur, dilaniantur, et alii amputatis capitibus, alii confossi gladiis inhumane, alii trucidati, omnes una die Christi martyres effecti, sacrae mortis compendio, perennis vitae bravium perceperunt. Paululum S. Fingar tunc forte separatus a suis in valle quadam resedens operiebatur sequentes. Ubi cum solo baculum, quem manu gestabat, fixisset, mox ut ad se cambucam 15 retraxit, fons e terra fecundus erupit; qui utrinque duplici saxo decenter inclusus, usque in hodiernum diem copiosa vena fluitare non cessat. Et subito audiens murmur in comitatu exsurgere, miratus quid esset, festinans ad sanctos regreditur; cernensque passim immolari hostias Christi, et hostilem gladium confuse per 16 sanctorum membra discurrere, paucis qui cum eo erant ait: Ecce, fratres, hic est locus pausationis nostrae, hic providit Deus finem dare nostris laboribus. Venite ergo, fratres, et libenter immolemur pro eo qui animam suam dedit redemptionem pro multis (Matth. XX, 28). Non timeamus eos qui corpus occidunt, sed illum potius, qui potestatem habet et corpus et animam mittere in gehennam (Luc. XII, 3; Matth. X, 28). Et occurrens tyranno: Facis 17 , inquit, fili diaboli, opera patris tui. Et tyrannus ad eum: Tu, inquit, manus meas non evades, non effugies gladium. Tunc sanctus in hilaritate offerens acceptabile sacrificium Deo, baculo, quem manu gestabat, ex latere fixo cervicem praetendit intrepidus ut 18 ictum reciperet ferientis. Immanissimus vero tyrannus, arrepto 19 mucrone, fortiter nudam cervicem percutiens, amputato capite, Christi martyrem fecit. Et confestim sacri corporis truncus, caput machaera lectoris propria de cervice truncatum de terra collegit, et in montem, qui non longe distat a loco, propriis manibus poplite firmo incedens portavit. Erat villa quaedam, in ejusdem latere montis sita, in qua cum mulieres litigantes audiret, litem loco imprecatur aeternam, ut inibi habitantes inter se litigare nunquam desisterent. Unde, ut fertur, terra, licet fructifera, manet tamen inhabitabilis, in uno fecunditatis gratiam retinet, in altero sancti maledictioni subjecta. Sanctus igitur martyr nolens, pro tumultu, in loco repausare, resumpto iterum capite, alium vectitavit ad locum, ubi ipsum deponens, caput cruentatum diligenter lavit; in quo loco gratissimus fons jugi rivo usque hodie emanare non cessat; lavatumque diligenter resumens, portavit iterum illud in alium locum. Qui locus ab eo, in quo sancti martyres passi fuerant, interjecto parvo spatio cujusdam saltus aliquantulum disparatur 20 . Locus, qui de corpore sancti venam sanguinis defluentem 21 suscepit, apertus continuo fontem edidit fecundum, qui usque hodie monstratur cernentibus. Unus autem ex militibus cum sancti martyris baculum ab eo loco, in quo eum proximus passioni defixerat, rapere vellet, cernit bifurco ramo duplicem jam erupuisse in frondem, et tanto tremefactus miraculo, non est ausus eum contingere. Cernitur usque hodie in testimonium sancti excelsa (ut dicitur) arbor ex baculo, virtute Dei exaucta; sed cujus sit generis ignoratur.
 
 ### CAPUT VIII. Sepultura sanctorum martyrum.
 
 
-[0332B] {#pl.159.0332b}
+[332B] {#pl.159.332b}
 CAPUT VIII. Sepultura sanctorum martyrum.
 Sanctorum adhuc corpora per campum inhumata jacebant, et ecce nocte quadam testis Christi eodem schemate, quo super montem in ulnis proprium caput detulerat, cuidam viro, nomine Gur, tertio in visu apparens, ut se sepeliret monebat. Expergefactus homo uxori visionem per ordinem narrabat, quomodo videlicet de sepultura esset persuasus a sancto. Mulier autem dissuadebat fieri, ne forte regis iram incurreret, et ob hoc mortis sententiam mereretur. In crastinum vero cum canibus in campum venaturus egrediens, cervum reperit, qui canum pernicitate insectatus fugiens, ad S. martyris glebam procumbit, tanquam ejus flagitaturus sanctitatis praesidium. Desinunt canes latrare, ac persequi cervum, et omni feritate laxata, pariter cum cervo quasi sanctum venerantes decumbunt. Contemplatur homo grande spectaculum, et repercussa mente in se reversus, quae viderat noctu recogitans, divino illuc nutu se reputavit adductum. Et accipiens corpus sanctissimi martyris, veneratione qua potuit, tumulavit. Deinde sanctorum martyrum corpora studiose per campum requirens, sicuti jacebant, in campo sepelivit.
 
@@ -91,14 +90,14 @@ Post tempus aliquantulum, cum jam vinea Domini Sabaoth, id est Ecclesia, Cornubi
 ### CAPUT X. Illata coelitus supplicia in sacrilegos.
 
 
-[0333C] {#pl.159.0333c}
+[333C] {#pl.159.333c}
 CAPUT X. Illata coelitus supplicia in sacrilegos.
 Sed quoniam sancti exorsus sum enarrare virtutes, illud inserendum credidi lectioni, quod et incredulis metum incutit et universos de sanctorum reverentia monet. Cum super saxum quoddam, quod fuerat anchora navis ejus, in contemptum sancti martyris, duo milites insultando urinarent, utrumque confestim divina ultio percussit. Ambo enim arrepti a daemone, alter eorum linguam frustatim concisam dentibus masticavit, alterius viscera per postrema diffusa sunt omnia, sic uterque exitu exspiravit horrendo. Ecce ex hoc potest satis perpendi quanta sanctos vult Deus reverentia honorari, quorum contemptum tam districto disponit examine expiari. Super sarcophagum venerabilis cujusdam episcopi, qui de contubernalibus fuerat regis Clitonis, corruptor quidam gremia cujusdam mulieris incestare praesumpsit, qui more canum in ipso opere turpitudinis inseparabiliter copulati, nulla poterant ratione ab invicem separari. Adducuntur tandem ad memoriam martyris gloriosi Guigneri, ubi merito testis Christi, et intercessione fidelium liberantur. Habebat praeterea aedituus 26 martyris sacri vaccam; quam cum scelerati homines quidam furati fuissent, ducentes, super cornua ejus subito duo luminaria ardentia conspexerunt, et tanto tremefacti spectaculo, redeuntes in crastinum, vaccam sacristae propriam reddiderunt, et aliam pro satisfactione commissi simul et pro indulgentia, supplicantes dederunt. Terra, cum fide et devotione, sancti de tumulo sumpta, per meritum martyris pellit languores, et perficit sanitates.
 
 
-[0334B] {#pl.159.0334b}
+[334B] {#pl.159.334b}
 Haec ego servus Christi Jesu Anselmus de passione sanctorum et virtutibus martyris pretiosi Guigneri, juxta fidem narrantium, brevi stylo digessi, ut habeant fideles, qui ejus speciali 27 titulo gloriantur, quibus se lectionibus occupent, et patroni proprii fortia gesta cognoscant, et ob hoc nomen meum in fine subjunxi, ut per meritum martyris, et orationem fidelium, misericordiam merear Redemptoris Jesu Christi Domini nostri, qui cum Patre et Spiritu sancto vivit et regnat Deus, per omnia saecula saeculorum.
 
 
-[159] {#pl.159.159}
+[159] {#pl.159.159.2}
 Collata est cum ms Victorin. M M M. 18 in quo non est distinctio capitulorum Exhiberi percepit ms exhiberi praecepit Ad quod vel ms ad quid vel Ut si provincia ms ut in provincia Sua locum atque ms sua locum habitandi atque Frustratim ms frustatim Cum antiquo ms omit. cum Nam qui ille ms nisi quod ille Requirebat eis ms requirebat ab eis Ducis adducitur ms Ducis cum honore adducitur Regis ms Regius Lavacro ms jam lavacro Prolata ms. perlata Sed omnibus ms sed in omnibus Ad se sambucam ms ut ad se cambucam Gladium per ms gladium confuse per Gehennam. Facis ms gehennam. Et occurrens Tyranno, facis Praetendit, ut ms praetendit intrepidus, ut Erepto ms. arrepto Saltus disparatur ms. saltus aliquantulum disparatur Refluentem ms defluentem Sanctus eorum ms. Sanctus suorum Ductum eis ms ductum Mactabatur ms mactatur Nullae de ms nullum de Aditus ms aedituus Spiritali ms speciali

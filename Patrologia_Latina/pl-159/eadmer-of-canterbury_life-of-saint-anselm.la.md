@@ -1,17 +1,17 @@
 ---
-id: pl.159.3874
-sigla: pl.159.life-of-saint-anselm
+id: pl.159.3874.la
+work: pl.159.3874
 title: "Life of Saint Anselm"
-work: "Life of Saint Anselm"
 creator: "Eadmer of Canterbury"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 159"
+authority-type: father
+edition: "PL 159"
 columns: "159"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3874.xml)"
 status: current
-anchors: "sigla.reference — {#pl.159.colN}"
+anchors: "migne-column — {#pl.159.colN}"
 ---
 
 # Life of Saint Anselm
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.159.colN}"
 **Author**: Eadmer of Canterbury  
 **Series**: PL 159  
 **Columns**: 159  
-
 [159] {#pl.159.159}
 Vita S. Anselmi
 EADMERI VITA SANCTI ANSELMI

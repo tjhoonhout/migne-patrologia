@@ -1,25 +1,24 @@
 ---
-id: pl.030.2288
-sigla: pl.30.rule-of-monks
+id: pl.030.2288.la
+work: pl.030.2288
 title: "Rule of Monks"
-work: "Rule of Monks"
 creator: "Uncertain author (Jerome of Stridon?)"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 30"
-columns: "30–0424D"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 30"
+columns: "30–424D"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2288.xml)"
 status: current
-anchors: "sigla.reference — {#pl.30.colN}"
+anchors: "migne-column — {#pl.30.colN}"
 ---
 
 # Rule of Monks
 
 **Author**: Uncertain author (Jerome of Stridon?)  
 **Series**: PL 30  
-**Columns**: 30–0424D  
-
+**Columns**: 30–424D  
 [30] {#pl.30.30}
 Regula monachorum
 REGULA MONACHARUM. Indigna prorsus, quae Hieronymo affigeretur, doctis probisque hominibus visa est. Sane neque est, in quo consarcinatoris diligentiam laudes.
@@ -29,31 +28,31 @@ PROOEMIUM.
 Tepescens in membris proclivum corpus ad terram ex qua exiit, jamque rugosa fronte senem et naturae pene portentum: vester, praedilectae in Domino filiae, et Dominae Christi virgines sacratissimae, Eustochium et reliquae, ad Agni novas nuptias, sub obedientiae, pudicitiae, paupertatis, et religionis in domo Domini adunatae proposito, nimium sollicitat piae devotionis in charitatis affectu, ut tremulenta manus suae parumper vetustatis oblita, Deo vivendi, non mundo: spiritui, non carni: et quod arduum est, non sibi ipsi, normam et regulam, ex Christi et apostolorum vita collectam: ex sanctorum etiam patrum anachoretarum, quos per septem annos eremorum antra circumiens, non sine admiratione et informatione reperi, observationis et imitationis digno commendandam praeconio, in praesenti libello edoceat officio calami, paratas mentes ad bonum, veluti lingua jamdudum solebat voce non mortua. O felix affectio, o desiderium in Domino commendandum: ut quae deficiente, per senium et communem aetatis finem lingua doctoris, de casu timetis, qui promptus est, praesumptuose et non timide ambulantibus in via Dei; in qua tot latent adversa, quot momenta sunt temporum! Exposcit vestra pietas, ut depicta sibi pericula, et fomenta remedii proclivus semper ad malum a primordio juventutis rationalis et animalis animus cernens gradiatur per tuta. O prudens consilium, ut pro voce scripturam: et pro faciliter transeunti, diu mansurum commutet! O justa et sancta exhortatio, et perdigna exauditionis beneficio!
 
 
-[0392C] {#pl.30.0392c}
+[392C] {#pl.30.392c}
 Sed, praedilectae filiae, et si justum et sanctum est, quod petitis a patre: patris tamen negat aetas, prohibet insufficientia, licet ingerat charitas. Stupent oculi palpitantes in tenebris, horret naturae phrenesi inconstans manus peragere juvenilia. Hortatur tamen semper charitatis ardor, ne parcatur labori, unde tantus colligitur fructus: quem non putarem in vobis carpere, quae Scripturis de Domini voluntate melius estis edoctae, ut blandimenti aliquid fatear, licet veritatis, nisi ad alias succedentes per tempora informandum traheretur tantus hic labor. Vincat igitur duellum hoc charitas: quae ipsum invincibilem vicit, ut immortalis moreretur pro nobis. Verum frustra haec speratur victoria in tanta impossibilitate naturae, nisi devotae orationes filiarum adsint: quibus Deus paruit in tantum ab antiquo, ut etiam eum poeniteret eorum quae primitus minando spoponderat, quamvis poenitere non possit.
 
 ### CAPUT PRIMUM. De Charitate et Unitate servanda.
 
 
-[0393A] {#pl.30.0393a}
+[393A] {#pl.30.393a}
 CAPUT PRIMUM. De Charitate et Unitate servanda.
 Quis autem in monasterio constitutis sororibus primus sit arripiendus modus Deo vivendi et regula, ipse solus Christus hujus propositi inceptor et doctor, in unius responsione instruit universos: Si vis, inquit idem magister haec petenti, ad vitam ingredi, serva mandata. Quod si forte quaeratur quae sint, illico sic percunctanti exposuit: Diliges Dominum Deum tuum ex toto corde, mente, et viribus tuis, et plus quam teipsum: et proximum tuum sicut teipsum (Matth. V, 43) . In his duobus praeceptis pendet quidquid est legis, quidquid etiam prophetae et sancti viri perscrutati sunt.
 
 
-[0393B] {#pl.30.0393b}
+[393B] {#pl.30.393b}
 Et attendite sollicite, quaeso, charissimae, quae ingredi non solum totis affectibus cupitis ad vitam, quae vere vita est (nam viventibus in mundo vita non est, sed mors), sed jam Dei auxilio estis iter ingressae, quod sine praeceptis charitatis non ingreditur quisquam ad Deo vivendum. Propter hoc enim apostolus Paulus non gloriatur in linguis angelorum et hominum, non in cognitione mysteriorum Dei, non in spiritu prophetiae, non in asperitatibus carnis, non etiam in eleemosynarum operibus, quamquam ad omnia pietas valeat, dummodo charitas non desit.
 
 
-[0393C] {#pl.30.0393c}
+[393C] {#pl.30.393c}
 Haec itaque sola reddit hominem Deo viventem, haec religiosos, haec monachos facit: sine hac monasteria sunt tartara, habitatores sunt daemones. Cum hac vero sunt paradisus in terris: et in eis degentes sunt angeli. Ideoque, mihi dilectae filiae, licet longa vos macerent jejunia, abjecta et nigra vestis deformet, longa officiorum et operum texatur series: si intus desit charitas, ad infimum nondum religionis gradum perventum est. Propterea, charissimae, hic incipiendum est iter, ad apostolicae perfectionis apicem.
 Si vero relativa est charitas, et ad unum non potest proprie dilectio fraterna dici: idcirco est necesse quod plures sint, qui se mutuo ex charitate diligant, ut dicatur juxta prophetam: Bonum et jucundum est habitare fratres in unum (Psal. CXXXII, 1) . Quod satis approbat Sapientia dicens: Frater qui simul juvatur a fratre, quasi civitas firma (Prov. XVIII, 19) . Et iterum: Si fuerint duo simul, fovebunt se mutuo: sed si unus gradiatur et cadat, vae soli, quoniam sublevantem non habet (Eccles. IV, 10) . Propterea solitariorum vita quam satis expertus sum, periculosissima est et ardua: et si bona et quampluries Deo vicina, non tamen aeque secura est, ut simul habitantium in vinculo dilectionis et charitatis affectu. Qui sibi invicem per tentamenta deficientibus auxiliantur, sibi invicem administrant pietatis et charitatis obsequia. Sed certe si fratres aut sorores simul in unum non habitent: non jam bonum, sed malum est. Nihil bonum divisum.
 
 
-[0394A] {#pl.30.0394a}
+[394A] {#pl.30.394a}
 Omne etiam secundum philosophos in tantum habet bonitatis, in quantum unitatis attinens suae naturae. Quod si singulum unum in tota mundi machina per se creatum est bonum: non tamen est optimum, nisi caeteris nexum. Propterea in exordio mundi vidit Deus, quod cuncta quae fecerat, erant valde bona. Idcirco, charissimae, in apostolica vita vobis de saeculo adunatis per corpora, sit cor unum, et anima una in Domino, velut de apostolis et de ipsis apostolicis viris in Actibus eorum legitur: Multitudinis enim credentium erat cor unum et anima una in Domino. Nulla vita pro certo est deterior, quam simul degere corpore et non mente. Et vere infelices sunt, quibus non inest una, sed diversa voluntas.
 
 
-[0394B] {#pl.30.0394b}
+[394B] {#pl.30.394b}
 Sit itaque vobis semper unus affectus, una voluntas, una fraternitas, una proportio morum, una jucunditas, una tristitia: ne quod alterae placet, displiceat alterae: quo gaudet altera, tristetur et altera. Et sic habere poteritis religionis propositum, si unanimes in domo Dei habitetis. Haec vera vita Dei, non diaboli: vere monasterium, non infernus: vere vita religiosa, non diabolica.
 
 ### CAPUT II. De non habendo aliquid proprium.
@@ -61,515 +60,515 @@ CAPUT II. De non habendo aliquid proprium.
 Ante mentis vestrae oculos semper evangelicum illud appareat stolidissimi viri illius exemplum: qui aedificium suum quod summopere fecerat, ingruentibus fluminibus, flantibus ventis, et imbribus inundantibus pluviarum, totum amisit in casura: quoniam aedificatum erat in sabulo. Nec mirum, charissimae; firmum enim quid aut stabile, in mobili diu manere non potest. Aedificat fatuus ille in sabulo, qui in vita apostolica et religionis proposito appetit temporales divitias. Hic attendite, filiae, diligenter: hic periculum omne est, hic interitus, hic mors aeterna.
 
 
-[0394C] {#pl.30.0394c}
+[394C] {#pl.30.394c}
 Qui jam renuntiaverunt omnibus quae possident: qui, relictis omnibus quae habebant in saeculo, ad Christum imitandum pauperculum, qui ubi caput reclinet, non habet, concurrentes ex voto, sub juramenti pollicitatione promiserunt, nihil temporale, nihil terrenum praeter Christum solum, non solum possidere, sed nec etiam appetere, quae jam dimiserunt, tenere vel quaerere debent. Hinc Christus apostolis non portare sacculum, neque peram, neque aes in zonis mandat: ut ex hoc intelligant eorum vitae sectatores, quod nihil proprium in monasteriis licet habere. Certe non tunicam, nisi quae ex necessitate portatur: non caligam, nec aliud minimum quodque.
 
 
-[0394D] {#pl.30.0394d}
+[394D] {#pl.30.394d}
 Verum et si Christus et apostoli aliqua quae sibi dabuntur, propter necessitatem tenebant, nulli singulorum licebat aliquid ex his contingere tamquam suum: sed pessimus ille proditor atque latro, ferens loculos, omnia portabat in eis veluti totius congregationis communia: et minister communis, singulorum necessitatibus providebat. Et ex hoc edocti apostoli et fideles post Christi ascensionem nihil omnino suum esse dicebant: sed erant illis omnia communia: et singulis dividebatur prout unicuique opus erat. Sic et vos, charissimae filiae, et si liceat habere aliquid temporale, ut victum et tegumentum; quae duo plene sufficiunt Christiano: nihil horum alicujus sit vestrum, sed commune quodcumque etiam minimis puellulis quibusque distribuatur ut decet.
 
 ### CAPUT III. De eligendo sorores ad recipiendum et administrandum bona monasterii.
 
 
-[0395A] {#pl.30.0395a}
+[395A] {#pl.30.395a}
 CAPUT III. De eligendo sorores ad recipiendum et administrandum bona monasterii.
 Itaque obtestor vos omnes et singulas coram Deo et Christo Jesu, qui judicaturus est omnes, ut aurum et argentum, atque cito transiens pecunia, nulla cor vestrum ratione seducat: ut nitatur aliqua vestrum cum Anania et Sapphira mentiri Spiritui sancto, quem nihil latet: retinendo apud se aliquid quantumcumque minimum temporale, ultra ea quae ex necessitate portantur: nec tamen hoc, nisi de licentia abbatissae.
 
 
-[0395B] {#pl.30.0395b}
+[395B] {#pl.30.395b}
 Semper eorum mortis judicium terribile vos terreat. Nam legitur quod ex eorum morte, factus est timor magnus in universa Ecclesia: et omnes qui audierunt, timuerunt. Nudus Jesus nudas quaerit amicas et sponsas. Quod si ipsum sequi temporale aliquid appetens seu desiderans forte volueris, onerata gravedine nudum sequi non poteris. Hinc beati pauperes dicuntur spiritu: ut ex hoc sciatur quod non sufficit cuncta temporalia in mundo relinquendo ad monasterii paupertatem accedere, si mens misera appetit quae reliquit. Magis enim contemplantur oculi Domini affectum quam censum. Melius est enim in saeculo cum caeteris divitibus, divitiis insistere, quam in monasterio pauper ipsas appetere.
 
 
-[0395C] {#pl.30.0395c}
+[395C] {#pl.30.395c}
 Propter quod volo, hortor, et moneo vos, charissimae, ut haec perpetuo in vestro monasterio observatio maneat: quod nulla scilicet omnino tangere, aut aliqualiter retinere audeat per horam censum, aut obolum, aut aliquid quantumcumque minimum, quamquam a matre aut sorore mittatur. Eligantur aut juxta apostolorum ritum communi voto abbatissae et caeterarum singulis annis: aut si decens videbitur et utile, confirmentur duae aut plures ex sororibus, boni testimonii, plenae Spiritu sancto et sapientia: quibus injungatur hoc opus, ut quoscumque proventus tam domus quam singularum sororum recipiant, et ex his sororibus necessaria fideliter administrent.
 
 
-[0395D] {#pl.30.0395d}
+[395D] {#pl.30.395d}
 Caveant quoque ne aut ex parcitate murmur, aut ex abundantia tumor in sororibus habeat locum: sed juxta apostolorum vitam, non plus cuiquam aut minus tribuatur: juxta quod exigit necessitas, non voluntas, tribuatur: ut non jam altera sit egens, altera abundans: sed unaquaeque ex provisione condecenti moveatur ad Dei laudem. Provideant insuper sic, quibus hic pietatis injunctus est labor, ut singulis mensibus, aut hebdomadis sive diebus paratae sint, tam de his quae proveniunt, quam de his quae expenduntur in capitulo coram abbatissa et conventu sororum sigillatim reddere rationem. Quod fiat saltem semel in mense, ne et ipsae apud sorores furti sint suspectae: et eis ex negligentia, male exsequendi materia detur.
 
 ### CAPUT IV. De Communitate et Humanitate servanda.
 
 
-[0396A] {#pl.30.0396a}
+[396A] {#pl.30.396a}
 CAPUT IV. De Communitate et Humanitate servanda.
 Sic, sic, Dei sponsae, sponsum Jesum astringite mentibus mundis a terrenorum contagione: quoniam secum in habitatione nihil patitur esse terrenum. Sic, sic, apostolicae feminae, projicite peras et sacculos: ut neque marsupia ex latere pendeant, neque opus sit clavibus: ut jam ex ipsis monstretur exteriorum indiciis, quod nihil habetur intrinsecum praeter Jesum: quod nihil est clausum, quod est deditum usibus omnium. Vestimenta duplicia sunt ex Evangelio prohibita vobis: ut discatis ea solum habere, quae naturae tantum subveniant: et non quae nutriant tineas. Si qua vero supersunt, uno claudantur in loco: ut ex his quaecumque soror eget, indui possit.
 
 
-[0396B] {#pl.30.0396b}
+[396B] {#pl.30.396b}
 Nulla umquam in vestibus pretiositas, nulla melioritas, alteram dominam, alteram ancillam ostentet: sed in omnibus aequalitas existat, quae uni sponso nuptae, communi voto professae sunt. Non quaerat, obsecro, filia regis filiae militis praeeminere pompis terrenis, in Christi et apostolorum consortio. Non enim Petro vili piscatori Bartholomaeus nobilis anteponitur a Christo: immo piscatori totius mundi monarchiae traditur principatus. Dignitatibus carnis spiritualis vita non eget: et carnis arrhas Christus in suo non quaerit conjugio. In saeculo nubant paribus filiae regum, filiae militum praeeminentias quaerant et honores. In monasterio vero oblitae populi sui et domus suae, in Domino solum gloriam quaerant: et exsultent, quod de majori praecipitio montis sunt ad vitam apostolicam sumptae.
 
 
-[0396C] {#pl.30.0396c}
+[396C] {#pl.30.396c}
 Propter quod admoneo vos, filiae, ut quaecumque officia vobis domus a matre monasterii imposita, libenti animo expleatis: Hilarem enim datorem diligit Deus (II Cor. IX, 7) . Nec verecundentur in vilibus nobiles, nec illa recusent, sed audiant sapientem: Quanto major es, humilia te in omnibus. Audiant et Christum quid apostolis de hujusmodi pompis in ultima coena humana mente disceptantibus definiverit: Reges gentium dominantur eorum: et qui potestatem habent super eos, benefici vocantur. Vos autem non sic: sed qui major est in vobis, fiat sicut minor: et qui praecessor est, sicut ministrator (Luc. XXII, 25) . Verum ne doctoris doctrina, ex contraria operatione vilescat: statim subinfert ex similitudine quadam eum interrogatione concludens: Nam quis major est: qui recumbit, an qui ministrat? Nonne qui recumbit? Ego autem in medio vestri sum, sicut qui ministrat (Ibid., 27) . Erubescat siquidem stercus vilissimum, et vapor ad modicum parens, humana mens se extollere: et domus officia abnuens, a caeteris sororibus sibi velle serviri. Nam Christus, cujus generationem quis enarrare non potest, non venit ministrari, sed ministrare. Et in ultima coena discipulorum abluens pedes, hoc suis reliquit humilitatis exemplum.
 
 ### CAPUT V. De Simonia vitanda in recipiendo sorores.
 
 
-[0397A] {#pl.30.0397a}
+[397A] {#pl.30.397a}
 CAPUT V. De Simonia vitanda in recipiendo sorores.
 Detestabilem haeresim simoniae, quam communi pravitate diaboli moniales assuetae committunt, etiam in auditu horreat vestra societas. Hiezi poena, et Simonis vos terreat pravitas. Vox Petri Christi vicarii ad Simonem, numquam de vestris exeat auribus: Pecunia tua tecum sit in perditionem. Existimas enim donum Dei haberi pecunia: Donum Dei est Spiritus sanctus (Actor. VIII, 20) . Communis mercatorum habet usus, ut venditio commutetur in melius. Asserit quippe simoniacus, pecuniam esse praestantiorem dono Dei, cum idem in ipsam commutat. Ad vos venientes sorores, ad sanctas Christi suscipite nuptias gratis: praeponatur sanctitas pecuniae: exquiratur bonitas vitae: non generositas carnis, non utilitas mundi. Nulla omnino pactio, nulla opinio, quae mentis puritatem perturbat, praeveniat. Beatum sapientia clamat, qui excutit manum ab omni munere: et qui post aurum non abiit, nec sperat in pecunia, quae subvertit judicium.
 
 
-[0397B] {#pl.30.0397b}
+[397B] {#pl.30.397b}
 Si qua sororum inopiam ex sua abundantia supplere desiderat, juxta apostolicum ritum, omnia quae habet in saeculo ante sororum pedes ponat; et cunctis quae habebat in saeculo, renuntians intratura, fiat sicut una ex minimis: et sublato dominio cum affectu, omnia quae portantur, electis administratricibus domus praebeantur, ut ex his tribuant prout unicuique opus est. Nec murmuret quidem, quae sua monasterio tradidit, si sibi non majori sumptu administretur quam caeteris, quae ex paupertate venerunt. Nec extollatur, et cervice erecta more femineo improperet caeteris, se tantum ex suis facultatibus attulisse: plus enim attulit soror paupercula, si ingrediens affectum habendi dimisit, quam quae multa afferens dona, superbiam tulit. Glorietur autem potius, quoniam divitiae quae solitae sunt possessores praecipitare in mortem, non praevaluerunt adversus eam: et quae communi usu sunt malae, ex subventione sororum sibi factae sunt bonae. Alioquin melius fuisset sibi cum parva poena, cum suis divitiis in mundo permanendo damnari, quam ipsas relinquendo monasterio, exorta superbia, ad infernum cum majori poena deduci.
 
 
-[0397D] {#pl.30.0397d}
+[397D] {#pl.30.397d}
 Humilientur etiam pauperes: quae ex paupertate nihil subventioni domus potuerunt contribuere, sicut et illae. Et gratias Deo in humilitate retribuant: quod quae prius in mundo vivere non poterant, ex alienis laboribus habent quae sibi sufficiunt, sicut et divites. Mirum quidem de infelici conditione plurium hominum. Sunt enim nonnulli viles et abjecti in saeculo, qui quotidianis laboribus se ultra vires affligentes pro victu captando vilissimo, et vix raris fabis et rapis cum rudi et hordeaceo pane saturantur. Cum vero ad Christi mensam accedunt, et militiam Christi suscipiunt, suae egestatis obliti, lautiora quaerunt quam milites, qui sunt assueti magnificis.
 
 
-[0398A] {#pl.30.0398a}
+[398A] {#pl.30.398a}
 Haec igitur omnia in Christi et apostolica vita locum non habeant. Omnes ex ministerio sint contentae, ne ex murmuratione pereant. Si abundanter sibi tribuant administrantes: recipiant siquidem naturae necessaria: necessitatum limites non excedant. Si vero modicum, discat cum Apostolo servire Domino in fame et in siti, et in egestate nuditatis et frigoris: ita ut accepta cruce gradiatur post Christum abnegans semetipsam.
 
 ### CAPUT VI. De Obedientia exhibenda praelatis.
 CAPUT VI. De Obedientia exhibenda praelatis.
 
 
-[0398B] {#pl.30.0398b}
+[398B] {#pl.30.398b}
 Volo autem vos mortuas saeculo, vitiis et concupiscentiis, carnem crucifigere cum Christo: et quae jam coeperunt proprio sese voto castrare sub perpetuae virginitatis et castitatis proposito: in monasterio velut in duritia lapidis, fore cum Christo sepultas: atque juxta decretum summi post Christum pontificis Petri, qui ligandi solvendique tenet principatum a Domino, resuscitandarum in gloria cum Christo sic devotione firmetur vestrum propositum, ut fides et spes sit tota in Deo. Castigent animas in obedientia charitatis et fraternitatis, amore simplici et corde invicem se diligentes attentius.
 Nihil, ut puto, stultius, nihil intolerabilius, quam peregrinos et advenas praecipere civibus: et in loco non solito se ostendere directorem itineris, et de semitis, et de securitate itineris, et de brevitate tramitis, juxta voluntatis libitum velle docere. Monstraretur quippe portentum navigatoribus: et pro certo numquam veniretur ad portum, si de directione et gubernatione navigii, quicumque remigator ordinaret ad votum. Non civitas, non regnum, non minima domuncula diu maneret in rure: si cujus voluntati pareretur, deesset.
 
 
-[0398C] {#pl.30.0398c}
+[398C] {#pl.30.398c}
 Propter quod ipse papa Petrus, qui religionis apostolicae vitam volebat instruere, sicut a magistro didicerat: ut magis intelligatur qualiter anima castigetur in obedientia charitatis et fraternitatis amore, exponit apertius: Omnes, inquit, honorificate, fraternitatem diligite, Deum timete, regem honorificate (I Petr. II, 17) . Et ne excusationis arripiatur scutum: sub particulari nomine praeeminentis dignitatis, generaliter infert omnibus: Servi, subditi, inquit, estote in omni timore dominis (Ibid., 18) . Et ne praelati in medium perducatur pravitas, quae plerumque subditis praestat causam magni casus: Non tantum, inquit, bonis et modestis, sed etiam dyscolis. Verum ne forte videatur grave humanae voluntati se abnegare, et crucem tollere: obedientiae proponit meritum, quo omnis labor dulcescat etiam gravis. Haec, inquit, est gratia. O felix et abundans gratia! In obedientia summa virtutum clausa est. Nam simplici gressu hominem ducit ad Christum: et non solum mens excusatur ad reddendam Deo rationem de subditis: sed nec etiam obligatur reddere de se ipsa. O summa libertas, qua obtenta vix possit homo peccare.
 
 ### CAPUT VII. De regimine Abbatissae.
 
 
-[0399A] {#pl.30.0399a}
+[399A] {#pl.30.399a}
 CAPUT VII. De regimine Abbatissae.
 Attende diligenter, mi domina charissima Eustochium, quam gravis imponitur sarcina humeris tuis: quae de subditarum animabus, de corpore, de verbis, de moribus obligaris apud divinum examen reddere rationem. Cave, quaeso, ne de te etiam levis suspicio in malo possit oriri: ne dispergas, quas conaris educere. Sic ordinata, sic rationi conformia mandata sororibus proferas, ut etiam depravatae superbaeque mentes animentur ad obedientiae semitas. Sic dulcis, sic mitis sit sermo, ut duritiae furorem non suscitet, sed frangat exortum. Sic erga inobedientes, virilis et constans sit animus: ut omnis muliebris mollities discedat e medio.
 
 
-[0399B] {#pl.30.0399b}
+[399B] {#pl.30.399b}
 Excidantur in ortus primordio vepres, ne nimium excrescentes, germina seminum suffocent. Nihil quippe in rectore periculosius est, quam vana humilitas ad correctionem erga superbos protervosque subditos. Singularum sororum voluntates in re difficili pertractanda semper avide audias: nec tamen cujuscumque voluntati innitaris. Verumtamen si quidquam utile prodatur: non attendatur persona quae protulit. Elegit enim Deus infirma mundi: ut fortia quaeque confundat (I Cor. I, 27) . Tuam vero in rebus gerendis communibus non tantum voluntatem exquiras et teneas: nisi major pars discretarum filiarum id communi voto collaudet. Superbarum insensatarumque mentium est, suo tantum uti consilio. Non audiatur cujusquam voluntas sub verborum murmure et loco abscondito: sed palam cunctis praesentibus cum omni charitate liceat dicere et audire.
 
 
-[0399C] {#pl.30.0399c}
+[399C] {#pl.30.399c}
 Si conceptui proprio major pars sororum dissidet: non velis sola omnibus contraire. In exercendis furor, odium, invidia, seu derisio sic penitus discedat, ut non nisi pax, charitas, amor, et alterutrum supportatio cognoscatur: quatenus fiendorum solus Spiritus sanctus auctor meliora inspiret. Non sit inter vos quas charitas simul unit, feminalis quaedam abusio: ut undique cachinnis et vocibus aer resonet, et audientium aures prae strepitu terreantur: sed cum omni modestia stantes, una loquente, caeterae sileant. Nec altera alteram ex aviditate loquendi interrumpat, et praebeat impedimenta dicenti.
 
 ### CAPUT VIII. De reverentia et subjectione erga abbatissam.
 
 
-[0399D] {#pl.30.0399d}
+[399D] {#pl.30.399d}
 CAPUT VIII. De reverentia et subjectione erga abbatissam.
 Propter quod hortor, moneo et oro vos, charissimae et dilectissimae filiae, quae jam mortuae estis et sepultae cum Christo: quae jam carne contempta cum ejus gloria, cognito quod omnis caro fenum, et ejus gloria flos feni (Isai. XL, 9) , ad novitatem vitae spiritus estis renatae: non ex corruptibili semine, sed incorruptibili, per verbum Dei viventis et permanentis in aeternum: ut tamquam peregrinae et advenae abstineatis vos ab omnibus desideriis carnalibus, quae militant adversus animam: subjicientes vos in omni obedientia et timore, et reverentia praepositae matri vestrae: ut jam omnino nihil aliud velle vel nolle alicui liceat, nisi quae abbatissa domus mandaverit facienda: nihil grave, nihil importabile videatur, si jussu propriae non concordet voluntati. Vere obediens, et qui pro Christo caret omni arbitrio voluntatis, nihil novit difficile, nihil injustum.
 
 
-[0400A] {#pl.30.0400a}
+[400A] {#pl.30.400a}
 Mementote, charissimae, quoniam Christo in vestrae religionis ingressu, dimisistis omnem volendi et nolendi licentiam, nisi quae ejus vices gerentes ordinarent de vobis. Obeditis enim Christo firmissime, cum praepositae matri vobis parere studetis. Tunc enim sponso Christo, cui desponsatae fidem totam vovistis: praeter quem nullum ultra amatorem admittere in disponsatione jurastis: magis placentes estis, citiusque meremini duci ad thalamum, ut cum omni jucunditate dulcibus amplexibus astringamini: cum ejus studueritis in vicaria parere mandatis. Vicarii enim honor redundat in Deum. Sic jubet lex conjugii, ut sponsa sub lege sit sponsi. Aemulamini semper inter vos hac Dei aemulatione: certatim adinvicem altera conetur excedere alteram in obedientia. Non igitur est monasterium, non religiosi, non monachi, ubi subditis obedientia deest erga praelatum. Destructioni est corpus expositum, cum membra discordant a capite.
 
 ### CAPUT IX. De correctione facienda et generali accusatione criminum in sexta feria.
 
 
-[0400B] {#pl.30.0400b}
+[400B] {#pl.30.400b}
 CAPUT IX. De correctione facienda et generali accusatione criminum in sexta feria.
 
 
-[0400C] {#pl.30.0400c}
+[400C] {#pl.30.400c}
 Contumax, praesumptuosa ac superba mulier, in sancto vestro consortio, quae dedignatur esse subjecta, ac suis litibus et jurgiis scandalum praebet quieti sororum, et eis inobedientiae demonstrat exemplum, arduis crebrisque jejuniis castigetur, cum resistit mandatis impositis. Si jejunia non castigant superbiam, edometur verberibus, contumeliis et gravibus disciplinis: ut jam discat cum Petro, quod nisi praelato, immo Christo in eo obediat, partem cum Christo in regno Christi et Dei non habebit: quamquam imposita videantur extranea, nec consona rationi. Sed si nec indomita superbia studuerit obedire, cum apostatis angelis expellatur: quae partem non habebit in regno.
 
 
-[0400D] {#pl.30.0400d}
+[400D] {#pl.30.400d}
 O infelix superbia vitae, ut pro implendis voluptatibus carnis, renuntiet haereditati coeli, quam fuerat assecutura per Christum. Nondum Deo vivit: nondum religionis semitam Christique nuptias attigit, quae non efficitur ita simplex et pura, ut quidquid sibi mandatum fuerit per praepositam matrem, angelico putet ore transmissum. Tunc unaquaeque caeteris se beatiorem existimet, cum in laboribus praeponitur reliquis.
 Non pudeat singulis hebdomadis sexta feria, quo die Salvator opprobria et mortem pro homine ab homine pertulit, unamquamque sororum, suam vitam coram omni coetu sororum discutere, et de commissis contra praecepta et regulam, se proprio ore criminari ac disciplinam subire: quatenus stipulata mens cogitationis, stimulo accusationis ac verborum, caveat accusanda pudendaque committere. Nec tamen propter hoc occulta cogitamina cordium prodantur, nec occulta peccata, quae solis debent sacerdotibus confiteri: sed solum quae praeceptis obviant publicis: et exempla peccandi sororibus praebent. Si vero vel tumore vel verecundia seipsam accusare neglexerit, liceat unicuique propalare tale crimen alterius: ut nullatenus radices inobedientia et superbia in sancto hortulo vestro arripiant non evellendas de facili. Verum si quippiam juxta feminarum modum, quae nihil retinere norunt absconditum, immo ante garrulando manifestant, quam sciant, aliquid de his extra coenobii limites prodiderit, subeat gravissimam poenam: ut doctrina tacendi doceatur in poena.
 
 ### CAPUT X. De vita mirifica sanctorum Patrum, quos in eremo reperit.
 
 
-[0401B] {#pl.30.0401b}
+[401B] {#pl.30.401b}
 CAPUT X. De vita mirifica sanctorum Patrum, quos in eremo reperit.
 Referam vobis quaedam non minus imitanda per opera, quam audienda de aliquibus sanctissimis viris, ut bonorum exempla, obedientiae humilitatem: qua carente, in aedificii spiritualis structura, fundamento virtutum quidquid aedificatur, est vanum: vestras mentes doceant, et crebra memoria sanctorum gestorum vitae religionem instruant et virtutem. Dum igitur per eremorum antra septem annis sanctos Patres degentes, ibidem in terris velut in coelis angelos assistentes assiduo labore itineris, arduisque vivendi incommodis, caeterisque innumeris calamitatibus peragrando visitarem: de quorum vita moribusque mirificis, quae luculenter ipse perspexi, libellum compegi, qui vobis sit ut lucerna in candelabro ad meditationem religionis et vitae. Nihil ita carum, ita studiosum appetebatur a monachis, quam quod in eis qui juberet, posset inveniri.
 
 
-[0401C] {#pl.30.0401c}
+[401C] {#pl.30.401c}
 Profecto non taceam tantam charitatem, tantamque humilitatem, quam sanctae illae mentes habebant: ut haec cernens, omnis laboris et gravedinis oblitus itineris, eremos humanae naturae tam detestabiles et ingratas, in paradisos putarem pene conversas. Mirum auditu, sed felix obtentu: sic sanctorum hominum corda charitas transformaverat in creaturas deificas, ut caro pene esset nescia carnis. Licet per Joannem dicatur: quod quidquid est in mundo, aut est concupiscentia oculorum, aut concupiscentia carnis, aut superbia vitae. Nam sic simplicia et humilia corda, obedientiae et humilitatis innitebantur vestigiis, ut quasi quorumdam philosophorum videretur in eis verificari opinio: qui unam ponunt in hominibus universis animam solam. Nam abbates et patres nihil omnino velle sciebant, nisi illud quod subditi: et subditi antea conabantur jussa implere, quam forent emissa: quibusdam quodammodo indiciis nitebantur prophetare de voluntate mandantis.
 
 ### CAPUT XI. De vanitate scientiae mundialis.
 
 
-[0401D] {#pl.30.0401d}
+[401D] {#pl.30.401d}
 CAPUT XI. De vanitate scientiae mundialis.
 
 
-[0402A] {#pl.30.0402a}
+[402A] {#pl.30.402a}
 O sancta fatuitas, quae natos ad labores homines in mundo, mereris transvehere ad gloriam ereptos de poenis! Non hanc fatuitatem doctissimam Athenis Plato didicit, non Aristoteles, non Anaxagoras, non caeterorum stultorum mundi sapientium turba percepit. Non certe miser ego Hieronymus fatuorum sapientium imitator, antequam sancta verbera luerem. Quamquam ut meas miserias detegam, me antequam vicesimum annum aetatis attingerem, urbs Roma in summum praeelegerat magistrum in omnibus pene liberalibus artibus. Nondum sancti Spiritus scholas intraveram: nondum caecutiens pervenire ad sanctae veritatis poteram disciplinam. Non Academiae, non certe Romae hujus doctae fatuitatis resonavere gymnasia, quae sancta retinet eremus.
 
 
-[0402B] {#pl.30.0402b}
+[402B] {#pl.30.402b}
 Verum non sine labore didicisti tuam sapientiam fatuam, Plato: quem mundus retinere non poterat, mundi sapientiam insequentem, per diversarum nationum, et gentium, regionumque partes, infinitis aerumnis innumerisque peragrando laboribus. Nec tamen fatuissimae sapientiae finem, qui est summum bonum, ad quod te naturae movebat intentio, in orbe universo reperire scivisti: quem sancti hi rustici hanc fugientes invenerunt in eremis latitantes. Attende et tu, fatuorum sapientium princeps, Aristoteles: etsi fueris, absque dubitatione, prodigium grandeque miraculum in tota natura: cui pene videtur infusum, quidquid naturaliter est capax humanum genus: quoniam sapientia mundi, stultitia est apud Deum (I Cor. III) , si charitas non informat: si intellectus non captivatur ad fidem: si cor ad Christi servitutem non inclinatur, qui Judaeis est scandalum, paganis stultitia: nobis vero credentibus honor et gloria: in quo solum gloriatur Apostolus: Qui gloriatur, inquiens, in Domino glorietur (I Cor. I) .
 
 ### CAPUT XII. De promptitudine adimplendi mandata.
 
 
-[0402C] {#pl.30.0402c}
+[402C] {#pl.30.402c}
 CAPUT XII. De promptitudine adimplendi mandata.
 Nihil honorabilius, nihilve gloriosius, charissimae, quam servitus Christi. Haec sane praeferenda imperatorum fastigio, haec dignitati regiae, haec cuicumque saeculi gloriae. Hujus servitutis Christi, quidam inter caeteros quos vidi in eremo doctus ex monachis, ex jussu patris senioris, suae charitatis et humilitatis fructum cupiens augere, et obediendi aliis juvenibus tradere normam, pergrandem lapidem humeris hominum procul dubio gravem, bis quolibet die per tria milliaria gestabat in scapulis: nulla alia necessitate coactus, quod jam per octo annos effecerat. Sed si forte quaerebatur quid in ejus mente volvebatur: ex hoc quod forte nostrae superbae menti, quae nondum ad hujus sanctae fatuitatis perfectionem advenit, videtur extraneum puerorumque ludus, et otiositatis opus.
 
 
-[0402D] {#pl.30.0402d}
+[402D] {#pl.30.402d}
 Testor Deum quod mihi ab eo sollicite percunctanti, tanta simplicitas et humilitas est reperta, quod ex tunc incepi ducere monasticam vitam. Nam sic devote, sic affectanter, sic hilariter continuis diebus explebat tam insolitum opus, ut sibi videretur post expletionem captare omnem gloriam. Quinimmo in hujus operis fatigatione, minime contentus, pene molestabat patrem: ut medio tempore novos induceret labores, et opera perficienda per eum. Quid ego vagor per singula? non est opus exponere, quidquid in similibus continue exercetur a monachis. Hoc unum apud omnes observationis praecipuum est, et celebre per Aegyptum, ut nullum nisi obedientem et humilem ad omnes labores perficiendos et opera suscipiant. Quatenus domita caro ex gravedine, cogitationibus vanis et voluptatibus non vacet ex otio. Teneatis firmissime, quod omnis concupiscentiae et immunditiae atque peccati mater est otiositas.
 
 ### CAPUT XIII. De sororum operibus faciendis.
 
 
-[0403A] {#pl.30.0403a}
+[403A] {#pl.30.403a}
 CAPUT XIII. De sororum operibus faciendis.
 
 
-[0403B] {#pl.30.0403b}
+[403B] {#pl.30.403b}
 Hanc sanctam stultitiam stultamque sapientiam, quotidie in monasteriis discite, filiae, quam sancti in eremo vos docent rustici. Subtilia et alta nolite sapere: sed superbis et tumidis saeculi ea relinquite, ut post peractum incipiant noscere quod littera occidit, spiritus vivificat: et quod Deus elegit abjecta et infirma. Hanc saepe scholam intrate: quocumque die et quacumque nocte ex his novam discite lectionem. Non otium, non torpor, et ignavia vos ad Dei servitia tepidas et frigidas reddat. Semper aut officiis, aut orationibus, aut manuum operibus sanctis, caeterisque laboribus fatigatum corpus, requiem et refocillationem, non voluptatem exquirat. Sed cavete potissime ne quid operis vanitatis vestris versetur in manibus: immundus reputatur, qui immundum quidquam tetigerit, vel morticinum. Non deaurata marsupia, non cingulos, non etiam chirothecas, quae omnia lascivae et superbae mentes exoptant. Horreat Deo dicatum cor talia scire: sed aut sacri codices, vel legendo, vel scribendo genua premant: aut hortulorum cultus exerceatur, aut aliud sanctum opus et utile: ut ex relaxatione quadam refocillatus spiritus, ad divinum ardorem fortius accendatur.
 
 
-[0403C] {#pl.30.0403c}
+[403C] {#pl.30.403c}
 Sanctorum gesta quae legitis vestro accommoda proposito imitemini: velitis imitari quod laudatis, et sequi quod cupitis. Vestram inter gentes conversationem bonam habeatis, ut ex odore famae vestrae sanctitatis, etiam malorum corda ad sancta desideria moveantur. Et in eo quod depravatae gentes detrectant de vobis tamquam de malefactricibus, ex operibus vestris bonis glorificent Deum. Haec est enim Dei voluntas, ut imprudentium hominum ignorantiam obmutescere faciatis.
 
 ### CAPUT XIV. De officio et potestate Abbatissae.
 
 
-[0403D] {#pl.30.0403d}
+[403D] {#pl.30.403d}
 CAPUT XIV. De officio et potestate Abbatissae.
 Cave, quaeso, quaecumque sis illa quae praeemines, ne ex officio regendi eleveris in altum, ut imperes illicita, et quae sunt importuna vel importabilia, et inquieta subjectis: ne tibi ille propheticus sermo conveniat: Quid est, Israel, quod in terra inimicorum es? inveterasti in terra aliena: coinquinata es cum mortuis: deputata es cum his qui in inferno sunt? Dereliquisti fontem sapientiae: nam si in via Dei ambulasses, habitasses utique in pace super terram (Baruc. III) . Non enim ambulant in via Dei, qui in administratione regiminis, honores et utilitates proprias exposcunt. Revolve saepius in mentis arcano, et stylo ferreo scribe in silice cordis, quid Dominus, cujus vices geris ad subditas, contendentes apostolos quis major esset eorum instruxerit, sequenti die recessurus ab eis: et si in superioribus dictum, tamen iterum narratum fortius teneatur in corde: Reges gentium dominantur eorum: et qui potestatem habent super illos, benefici vocantur. Vos autem non sic, sed fiat sicut minor qui est major in vobis: et sit praecessor sicut ministrator (Luc. XXII) .
 
 
-[0404B] {#pl.30.0404b}
+[404B] {#pl.30.404b}
 Disce igitur a magistro officium quod tibi injungitur, ne tuo vicariatu, potestatis traditae limites excedas. Non efficieris certe domina, sed ministra: unus est enim Dominus. Et si tibi reliquae sorores ut Christi administratici et vicariae obediunt: propterea non est tradita tibi potestas, ut inter sorores et filias hanc eleves, hanc vero deprimas sicut velis. Sed quid tibi injungatur ab institutore regiminis, diligenter investiga. Rerum enim omnium monasterii, et sororum sollicitudo in administratione et providentia tibi traditur: ut jam caeteris dormientibus, te doceat noctes crebras insomnes ducere: et senem junioris animum sumere, pro utilibus et necessariis domui providendis. Itaque non tantum tibi honor, quantum onus imponitur. Et si sic feceris sicut decet, praemium multo majus consequeris.
 
 ### CAPUT XV. De periculo praeeminentiae et dignitatis.
 
 
-[0404C] {#pl.30.0404c}
+[404C] {#pl.30.404c}
 CAPUT XV. De periculo praeeminentiae et dignitatis.
 Non tibi, obsecro, blandiaris de Domini pietate, qui tam diu peccatores misericorditer sustinet in peccatis. Et si diuturna est exspectatio, non minus formidanda est vindicta, quae tanto durior est, quanto longius tempus in sustinendo praecessit. Propterea si secus quam debes egeris, periculum expavescas: nec ideo minus, si statim divinum non incurras judicium. Dominus enim tuus qui suis te ovibus administratricem, et in sua te posuit vinea, a te vult de singulis etiam occultis exigere rationem. Et si quid eum defraudaveris, tunc diabolo venundatam in carcere exterioris inferni poni te jubet: ubi fletus est aeternus, et stridor dentium: ut exprimatur in his quidquid doloris et poenae excogitari potest, quousque debitum universum reddideris. Sed si forte de restituendo debitum confidis, o te fatuam! Nam pro minimo quoque delicto non habent unde restituant simul homines universi, nisi ipse idem velit remittere, cui facienda est restitutio. Felices itaque magisque securae quae subsunt, illis quae supersunt: et quibus potius ministratur, quam quae ministrant. Sed tamen superba mens hominum improvida periculi, semper majorum dignitatum ascensum expetit: nec nisi post factum ex descensu terretur: quia quanto altior est ascensus, tanto durior est descensus. Sed forte descensum rarum aestimas. Sed firmissime doctus experientiis, et non paucis dicam. Raro per gradus dignitatis ascendit homo, quin multo gravius non descendat. Verum et si a proposito digrediar, nolo opusculum hoc pertransire exemplum quoddam, quod, sancto quodam mihi referente sene in eremo, ex veritate didici.
 
 
-[0405A] {#pl.30.0405a}
+[405A] {#pl.30.405a}
 Cum juvenis quidam sancto proposito et vita electus foret ad Episcopale fastigium, quo gravius periculosiusve nequit aliud cogitari: patruum suum quemdam, virum utique sanctum, et prophetiae plenum, eremi in cella ut eum ex hoc consuleret, adiit non incautus. Audita itaque narratione nepotis, vir sanctus non verbis, sed signis potius percunctanti respondit. Et ne contra Apostolum, qui desiderantem episcopatum in bono opere laudat, contrairet dissuadendo: et juvenem periculo exponeret suadendo. Jussit itaque senex quadratum discum a terra vehementer pedibus elevatum ascendere juvenem, et quater per quatuor disci latera supinum revolvere semetipsum usque ad horam casus: sicque casu imminente, si altera succederet revolutio, mandavit ut extra summitatem disci, adhuc se volveret iterato. Cui cum nepos se non posse ex timore casus responderet, illico eum fecit descendere: et per quamdam latam planitiem diutius volutare. Cumque ex multitudine volutationum utrisque fastidium eveniret: Surge, inquit senex, et perge quo vis: facito quod tibi securius cernitur. Dedignatus namque juvenis, abscessit: et alteri sancto seni, patrui deliramentum putans, factum retulit; a quo de periculo praeeminentiae edoctus, electioni renuntiavit, ut teneret quod est tutum. Qui post modicum, felici obitu ex saeculo exiens, hilaris et jucundus apparuit patruo. Gratias, inquit, pater, tibi refero ex dissuasione episcopatus. Nam scito quia nunc essem de numero damnatorum, si fuissem de numero episcoporum.
 
 ### CAPUT XVI. De ordine in operibus Abbatissae.
 
 
-[0405C] {#pl.30.0405c}
+[405C] {#pl.30.405c}
 CAPUT XVI. De ordine in operibus Abbatissae.
 Haec idcirco, mea domina Eustochium, dixerim, ut advertas quanto sis exposita periculo, et quanta te oporteat in via Dei prudentia ambulare; ne derelictis semitis justitiae capiaris ab inimicis, quibus plena sunt omnia; et in terram alienam deducta, coinquinata cum mortuis, miserabiliter deputeris cum his qui sunt in inferno. Volo autem te discere, ubi sit sapientia, ubi virtus, ubi sit prudentia, ubi sit longiturnitas vitae et victus, ubi sit lumen oculorum et pax: ut intelligas viam disciplinae, et deducas subjectas tibi per viam pacis et disciplinae. Te morientem filiae plangant, non gaudeant: tibi justa et sancta praecipienti, omnes aequanimiter obedire laetentur. Non propinquae, non affines, sic exaltentur quod caeterae invideant. Non carnalis dilectio in multis nociva, in sanctis mentibus habenda est. Omnes itaque amato aequali charitate, et spirituali dilectione ut filias. Cum tempus exigit correptionem, universas simili modo velut ignotas, in omissis corrigas.
 
 
-[0406A] {#pl.30.0406a}
+[406A] {#pl.30.406a}
 Verum semper in ira misericordiae memor esto: ut nulla movearis ratione ad crudelitatem ex furore vel odio. Nec tamen habeas manus remissas ad puniendum scelera; ne ex impunitate, peccandi licentia sororibus concedatur. Non sis ad pertractandum ardua monasterii et sororum, praeceps pro libito: sed sororum plurium et meliorum voluntas semper accedat: ne rea et dissipatrix bonorum coenobii crimineris. Non omnibus qui loquuntur, sis facilis ad credendum. Levitas enim in credendo levem denotat mentem. Nequaquam effrenis lingua reperiaris, non impudica oculis, non crapulosa, non ebria. Sic te exornes virtutibus, sic muniaris moribus, ut universas opere et exemplo sanctitatis et vitae, prompta sis ad docendum: ut jam ab omnibus in exemplum virtutum ducaris: ut secura ex dispensatione ministerii tibi traditi, occurrere valeas Domino, et ei reddere rationem de singulis.
 
 ### CAPUT XVII. De jurisdictione Episcopi in sorores.
 
 
-[0406B] {#pl.30.0406b}
+[406B] {#pl.30.406b}
 CAPUT XVII. De jurisdictione Episcopi in sorores.
 Debilis est nimium sexus quem geritis, ac fragilis, ac mobilis, si suo relinquatur arbitrio: et si virtuosus sit animus, tamen nisi regatur, nisi dirigatur continue, cito dejicitur a sancto proposito. Hoc in Eva scitis expertae: quae suggerenti diabolo, quam facile assensum praebuerit contra divinum praeceptum, et tristitia partus, et conditionis vilitas ipsa perhibent testimonium. Profecto nihil in vobis foret virtutum durabile, nihil sine gravi periculo, si de vobis ipsis vos ipsae haberetis curam.
 
 
-[0406C] {#pl.30.0406c}
+[406C] {#pl.30.406c}
 Propterea episcopus vester, cui Ecclesiae commissum est regimen; quem Deus speculatorem posuit in vinea sua, pastorem ovium, directorem gregis, ac ductorem plebis et populi, civitatis et parochiae in qua degitis, vos custodia singulari foveat, sanctae doctrinae vos pabulo nutriat: et coram Deo animarum vestrarum curam gerat specialem, cui commissa est civitas universa: huic aequanimiter sicut Deo omnes devote obediant: hunc patrem, hunc zelatorem virtutum, tam Praeposita veneretur, quam subditae. Lex ipsa servetur, quam posuerit vobis in via Dei. Si qua sororum effrenis est, et disciplinae praevaricatrix, et incorrigibilis a Praeposita, emendetur, castigetur, et puniatur per ipsum.
 
 
-[0406D] {#pl.30.0406d}
+[406D] {#pl.30.406d}
 Hunc directionis baculum, et virgam disciplinae, cum a semitis justitiae deviat, ipsam et etiam Abbatissa cognoscat cum caeteris. Reddatur eidem bis aut pluries singulis annis patens ratio, de bonis monasterii, de statu sororum, de vita, de moribus, ne jam valeat oves ignorare quas regendas suscepit. Nihil arduum vendendi, emendi, seu perpetrandi in coenobio sine ejus voluntate liceat. Abbatissa vero domus moriente, quam communis sororum voluntas in matrem elegerit, et Abbatissam monasterii, ipse benedicendo, anulo vice Christi subarrhet in vero conjugio, si ad officium reperiatur idonea. Sororum vero recipiendarum modus, introitus et conditio, omnino nullatenus eum pertranseat. Si quid dubitandum in fide, si quid obscurum, si quid periculosum occurrerit in via Dei, ipse declaret: ipse vos instruat in omni pudicitia et Spiritus sancti virtute.
 
 ### CAPUT XVIII. De ordine servando inter Episcopum et sorores.
 
 
-[0407A] {#pl.30.0407a}
+[407A] {#pl.30.407a}
 CAPUT XVIII. De ordine servando inter Episcopum et sorores.
 Non nimium sit stricta familiaritas, non suspecta colloquia: etsi spiritualis pater, quamvis episcopus sanctus sit, tamen homo est debile animal. Tam cito perditur, nisi fortiter custodiatur, quod charum habetur et utile. In sancto commercio diabolus minime quidquam inveniat: ne unde regimen, unde ducatus, inde sentiatur interitus. Omnes aequaliter pertractentur: nulla carnalis, sed spiritualis dilectio interveniat, nec stricta sit nimium. Principium enim spiritualis operis, si non sit matura provisio, solet subsequi quoddam carnale. Vere non taceam: ut in pluribus solet contingere, conditionis muliebris infelicem miseriam, sub fervore spiritus, sub charitate nimium stricta, nisi custodia gravitatis ori ponatur, ut nemo delinquat in lingua: si utatur loquendi vivendique copia, statim libido, actu turpissimum, dictu infelicissimum, de spiritu et charitate nascitur.
 
 
-[0407B] {#pl.30.0407b}
+[407B] {#pl.30.407b}
 Propterea, charissimae, hoc hortor, hoc moneo, hoc mando vobis: ut quae Christi desponsatae estis conjugio, cui omnem castitatis vestrae fidem vovistis: cui nullum praeter ipsum amatorem cognoscere sub jurejurando estis pollicitae: viri cujuscumque etiam si eum sanctitas exornet, etiam si Baptistae aequaretur in meritis, quaeratis effugere faciem: nec liceat secum dilectione ferventi astringi per diem. Credatis experto: nihil est periculosius viro, quam mulier: et mulieri, quam vir. Uterque palea, uterque ignis. Dicam audacter, proh dolor! Dei templa, Spiritus sancti vasa, et Deo dicata aedificia, nisi diligenti serventur custodia, prostibula fiunt. Et aufertur tam nobile depositum, tam pretiosus thesaurus, irrecuperabile decus castitatis: si tenui cujusvis dilectionis ineptae rimula continuus insidiator diabolus intuitum valeat infigere. Ideo omni custodia cor servetur. Super muros Jerusalem ponantur custodes tota die, et nocte non dormiant, ne fur introcat: ne spolia auferat, quae penitus recuperari non possunt.
 
 ### CAPUT XIX. De praeposito presbytero post Episcopum sororibus adhibendo.
 
 
-[0407D] {#pl.30.0407d}
+[407D] {#pl.30.407d}
 CAPUT XIX. De praeposito presbytero post Episcopum sororibus adhibendo.
 Animus diffusus ad plurima, circa singula non potest attendere. Curam omnium gerit episcopus: homo est, nec locis singulis potest adesse, nec diversorum simul habere scientiam. Ne igitur ex absentia securitas sit in vitio, sacerdotem sanctum, quem sanctitas praedicat, quem subornat scientia, quem talem reddit aetas et vita, quod etiam apud improbos lubricosque sinistra opinio non possit haberi, post episcopum habeatis praepositum. Hic episcopi in vobis teneat vicem, hic praedicet, hic corrigat universas, huic soli occulta domus pateant, hujus consilio innitatur ab omnibus. Non diversarum opiniones in conventu sororum, diversas sectas ponant, non diversos ritus, ut quidquid altera vituperat, altera consulat: sic divisae domus pax, quies et charitas ipsa discedit.
 
 
-[0408A] {#pl.30.0408a}
+[408A] {#pl.30.408a}
 Credite mihi, sacerdotum ac religiosorum circumvenientium turma, ex mulierum consortio omnem sanctitatem expellunt. Intimetur episcopo, qui circa multa divisus, uni soli in omnibus continue non potest adesse: quidquid pro utilitate agendum, quidquid sanctum evenerit ordinandum. Confiteantur singulae singulis mensibus his aut pluries crimina occulta, aut episcopo, aut praeposito soli presbytero, vel cui commiserit: et sacra dominici corporis communione munitae, pugnaturae viriliter daemonum castra subintrent. In hac vita mortalibus nihil est validius: non est quidquam salubrius, quam ut statim, peracto delicto, confessionis non differatur medela. Testantur et medici, uniuscujusque aegritudinis morbos auferri ex corpore, si exorientibus subveniatur in principio.
 
 
-[0408B] {#pl.30.0408b}
+[408B] {#pl.30.408b}
 Quod si memor conditionis humanae, levi etiam opinione ipse etiam sacerdos erga aliquam sororum inepta familiaritate videretur astringi: non sinatur oriri, quod non sine malo, non sine scandalo removeri potest exortum. Emendetur, si opus est, ab episcopo: si vero emendatus minime vult inceptis finem imponere, removeatur: etiam si utilissimus, si necessarius existeret loco. Nulla praevaleat utilitas, ex qua formidatur animarum periculum. Adhibeatur vero sanctus successor, quem castitas longa commendet et vita.
 
 ### CAPUT XX. De ordine servando per sorores erga mares, et specialiter in loquendo.
 
 
-[0408C] {#pl.30.0408c}
+[408C] {#pl.30.408c}
 CAPUT XX. De ordine servando per sorores erga mares, et specialiter in loquendo.
 Impudici pedes cujusvis numquam monasterii limina terant, inordinati animi nuntia voce immunditiae aures vestrae numquam sordescant. Vox omnis mulieris, ignita sagitta diaboli est, et contrario. Propterea congemens Psalmista exorat animam suam liberari a labiis iniquis, et a lingua dolosa. Nam subdens postmodum, quare sic affectanter liberari postulet: Sagittae potentis acutae, cum carbonibus, inquit, desolatoriis. Labia viri venena praebent mulieri: si non sit astuta fallaciis linguae dolosae, quam potens diabolus miserum vulnerat cor sagittis tentationum cum ardore libidinis. Hae fenestrae sunt mortis: quae nisi claudantur, statim mors dira subintrat.
 
 
-[0408D] {#pl.30.0408d}
+[408D] {#pl.30.408d}
 Vir cujuscumque conditionis existat, aut numquam appareat, aut visus visum terreat vestrum, velut horridum monstrum. Propterea volo, charissimae, ut si cum viro ex necessitate loqui oporteat, velum in fenestrula tractum, alterutram faciem tegat: ne liceat videri, quod concupisci non licet. Excusationem nullam sibi arripiat sanctitas. Sanctus David in videndo capitur. Dina ut videret egressa, visa corrumpitur. Sic infinita forent exempla, quae saepius ruminanda vobis relinquo. Quid per multa vagor? Pene sacrae Scripturae clamant syllabae singulae: pene instruimur corporis proprii singulis motibus, quod victoria non speratur in hoc certamine, nisi ex fuga. Nemo ex fortitudine audeat resistere viribus: quoniam nisi fugiat, cito succumbet. In communi etenim vita nec verbum sit proprium: secreta verbula non carent suspicione.
 
 
-[0409A] {#pl.30.0409a}
+[409A] {#pl.30.409a}
 Ideoque praecipio, ut nulla soror alicui exteriorum sine plurium sanctarum sororum et abbatissae, seu alterius praepositae domus potissime praesentia loqui audeat: his dumtaxat exceptis, quae sacerdoti in confessione dicuntur. Solent profecto talia verba semina multa mala proferre. Inter vos de viro nequaquam, si fieri potest, habeatur mentio. Ultra quam creditur, exsultat diabolus ut in corde virgineo virorum memoria vigeat. Nullum venenum nocivius feminae, quam affectio erga virum, quacumque de causa procedat. Proh dolor! infelix conditio sexus vestri. Sanctior mulier ultra quam dici liceat, si viro adhaereat quantumcumque spirituali, instinctu naturali inclinatur tandem ad nefas, si in viro virtus deficiat. Piget quae novi cuncta narrare. Etiam argumenta sunt diaboli, et mortis aeternae indicia, filiationes et maternitates, quibus vocabulis sub velamine spiritus inter se utuntur mares et feminae.
 
 
-[0409B] {#pl.30.0409b}
+[409B] {#pl.30.409b}
 Munuscula omnia, et suspectas litterulas, haec cuncta luxuriae nuntia, vobis interdico sub anathemate et aeternae mortis poena. Adhibeatur summa diligentia, ut extra coenobii limites littera qualiscumque non exeat: nisi abbatissae et sororum accesserint vota. Et si opus est, et gravitas ita rei exigat, adsit episcopalis licentia, seu sacerdotis consilium. Gravissimae poenae subjaceat, quaecumque hujus reperta fuerit rea.
 
 ### CAPUT XXI. De fictitiis et nocivis sermonibus evitandis.
 
 
-[0409C] {#pl.30.0409c}
+[409C] {#pl.30.409c}
 CAPUT XXI. De fictitiis et nocivis sermonibus evitandis.
 Servis Dei frequentiam populi, sancti omnes Patres praedicant inter caetera summe nocivam. In multiloquio nequaquam peccatum deesse potest. Lingua hominum ad judicia praeceps, absentium vitam ut plurimum non cessat hinc corrodere. Pessimum quorumdam spiritualium genus, non attendentes, quod Deus filio suo dedit omne judicium, de universorum hominum vita ac de moribus: et quod plus est, de conscientia, cujus occulta scire, solius est divinae scientiae, judicare sibi licere putant, proferentes in medium, quod spiritualis homo dijudicat omnia. Heu immundo spiritu pleni, quid conamini de oculo fratris festucam extrahere, qui fertis continue in vestro trabem? Hypocritae tristes exterminant facies suas, ut appareant hominibus jejunantes: et barba prolixa, crine cinere asperso, fracta undique ac rudi et deformi veste, colloquio blando, verbis fictitiis, se sanctos ostendunt: et dealbati parietes inter mulierculas seminant sectas errorum.
 
 
-[0409D] {#pl.30.0409d}
+[409D] {#pl.30.409d}
 Denique loquentes cujuscumque vitam simul cum fama denigrant: instrumenta diaboli haec sunt omnia. Infortunatissimum mulierum genus, hamo capiuntur ut pisces: ad macellum ducuntur ut bestiae. Protervae nimium feminae, semper ficta cupiunt: semper subornata verba deposcunt: exquirunt mendacia, fabulas novas numquam fastidiunt, auguriis, veneficiis, et incantationibus daemonum delectantur. Si qui talia proferant, hi praedilecti filii, hi spirituales patres et fratres, hi profecto, ut verius liceat dici, concubinarii, et corruptores mentis et ventris nutriuntur; exquisitis ferculis et delicatis escis, vina pretiosa non desunt. Ex furtivis saepe virorum laboribus, et inter crapulas et ebrietates ructantes fauces, spiritus dulcedinem praedicant. Proponitur iterum atque iterum illud Apostoli: Quod omnia munda mundis. De talibus loqui nefas est, et proh pudor! Sed cupio Dei servitricibus detegere omnes artes diaboli, ut nihil desit quod caveri possit.
 
 ### CAPUT XXII. De silentio, et diebus et horis debitis observandis.
 
 
-[0410A] {#pl.30.0410a}
+[410A] {#pl.30.410a}
 CAPUT XXII. De silentio, et diebus et horis debitis observandis.
 
 
-[0410B] {#pl.30.0410b}
+[410B] {#pl.30.410b}
 Haec itaque omnia, sponsae Dei dilectae, procul expellite: in his diabolum cognoscite principantem. Inter vos numquam de vita disputetur alterius. Maneat divino examini omne judicium. Peccata vestra cognoscite: delicta vestra plorate. Omnium vobis vita, sanctitatis exemplum appareat. Vos universis aestimate pejores: sic puritas mentibus vestris inhaereat, ut cogitare sit indecens, et credere nefas, aliquem propter vos posse peccare.
 Si quem alicui detrahentem audieritis, procul fugientes, dimittite ut serpentem: ut verecundia victus, discat de factis aliorum silere. Muliercularum quarumdam solet esse moris, ut plurimum aut semper garrulae, nihil secretum habeant quod audiunt: immo potius quod saepe nesciunt, dicunt, nihilque scandali seminarium norunt tacitum tenere: hinc inde aut proferentes verba nociva, aut seminantes discordiam, aut audientes alios ad detractionem incitant: aut maledicta confirmant, ut duplicis delicti reae habeantur. In hoc conventu ancillarum Dei, muliebris omnis expellatur infirmitas. Illud Jacobi verbum in corde vestro multoties repetatur in die: Si quis putat se religiosum esse, non refrenans linguam suam, sed seducens cor suum: hujus vana est religio. Religio igitur sancta non potest esse in loquacibus, quae nullo possunt tempore silere, nec abstinere ab inutilibus verbis. Ex hoc enim in eremo sancti patres edocti, summa cum diligentia observant sancta silentia, tamquam sanctae contemplationis causam.
 
 
-[0410C] {#pl.30.0410c}
+[410C] {#pl.30.410c}
 Plures me reperisse non ambigo, qui per septenium nullum prorsus verbum homini alteri emiserant: scientes quod non in commotione Dominus potest haberi. Propterea volo, charissimae, ut in conventu vestro, ter aut pluries in hebdomada, exceptis festivitatibus, loqui omnino, nisi urgente causa perutili et necessaria, nullatenus liceat, nec simul, nec cum aliis extra. Diebus vero omnibus, quibus et pro remedio, et pro salute loqui conceditur: non singulis horis vacandum est verbis, quae vix proferri sine peccato possunt: sed haec inviolabilis observatio vigeat, quod singulis noctibus post peractam horam Completorii, usque post Missam, et a Tertiis usque ad Nonam, sacra observentur silentia: quatenus et linguae Deum laudandi concedatur opportunitas, et inutilia verba penitus abscindantur. In choro vero Ecclesiae ad divinas laudes parato, dormitorio, coenaculo, claustro, ac capitulo, omni tempore loqui non deceat: nisi ea ad quae ordinata sunt loca in laudibus Dei: ut jam et tempus et locus religionis vestrae praedicent sanctitatem, et loquacibus compunctionem ingerant, et intrandi ad societatem vestram, sancta desideria incitent, et affectus ad coelestia moveantur.
 
 ### CAPUT XXIII. De refrenatione linguae in loquendo.
 
 
-[0411A] {#pl.30.0411a}
+[411A] {#pl.30.411a}
 CAPUT XXIII. De refrenatione linguae in loquendo.
 Nequaquam, charissimae, Jacobus apostolus experientiam poneret religionis in refrenatione linguae, nisi certo sciret indicio, quod mors et vita est in manibus linguae. Nam, ut innuit, cum ipsa benedicimus et maledicimus Deum. Propterea post multa, quae de lingua pronuntiaverat, quamdam ex omnibus dictis generalem conclusionem infert: Quicumque, inquit, refrenat linguam suam, hic beatus in facto suo erit. Ecce quod in refrenatione linguae beatitudo ponitur: ut detur intelligi quod in multiloquio Deus, qui est beatitudo nostra, haberi et contemplari non potest. Refrenatio linguae est, cum linguae quae ex sui vitio semper prona est ad mendacia (unde et mendaces appellantur homines, et vani filii hominum) aut silentium imponitur, ne in displicentiam Dei prorumpere audeat: aut ad bonum exerceatur, ut divinas laudes exsolvat.
 
 
-[0411B] {#pl.30.0411b}
+[411B] {#pl.30.411b}
 Sic igitur, charissimae et dilectissimae filiae, temporibus quibus praestatur opportunitas, ut beatae esse possitis, linguas domate, ne convertantur ad lites, ne jurgia, contentiones, rixas, et scandala resonent: ne juramenta, ne blasphemias, ne opprobria, et aliorum displicentiam prodant. Quod si ex instinctu diaboli, qui semper discordias seminat, inter sorores levis etiam dissensio exorta fuerit, penitus statim per abbatissam, aut per episcopum, sive praepositum domus, nequitia elidatur in semine, ita ut occasus solis in domo Dei non inveniat iracundiam, et ira convertatur in odium, et domus pacis jam ebriosorum efficiatur taberna. Mendacia vero tamquam infernum expellite. Semper autem divina officia, aut sacrorum codicum verba, tam inter sorores, quam etiam inter advenientes deducantur in medium.
 
 
-[0411D] {#pl.30.0411d}
+[411D] {#pl.30.411d}
 Si quando mulierculae de viris propriis, de filiis, de vestibus, de mundi vanitatibus, garrulando loquacitentur, ut moris est: eis mox verba frangantur, mox otiosum verbum et nocivum divino cedat sermoni. Si divinum introduci non poterit tali colloquio: in detestationem criminis fenestra claudatur in faciem: et velox fuga testetur sanctitatem intrinsecam. Nihil itaque per exteriora corporis intrans, mentem cogitationibus molestet, cum divinae contemplationi exponitur. Raro cogitatur in mente, quod exteriores sensus non mittunt. Hae sunt fenestrae, haec sunt ostia, quae si clausa non fuerint, morti patet introitus: et non nisi funeste ingreditur.
 
 ### CAPUT XXIV. De consortio marium fugiendo.
 CAPUT XXIV. De consortio marium fugiendo.
 
 
-[0412A] {#pl.30.0412a}
+[412A] {#pl.30.412a}
 Credite, charissimae, credite seni pene omnia experto: non possunt claudi sensus vestri extrinseci in tumultibus hominum. Si color opponatur oculo, nequaquam potest non videre oculus: sic et auris non audire sonos non potest: ideoque in silentio et quiete, cogitationes perversae vitantur, quae separant nos a Deo. Propterea hortor vos et moneo, ut non nisi sanctarum mentium audire verba velitis: non nisi pudicas et honestas facies quas macerant sancta jejunia, liceat intueri. Sic rarus vir appareat: sic rara de viro mentio habeatur, ut puellulae vestrae pene virilem sexum ignorent. Non animal certe masculum coenobii limites transeat, ut omnis cesset occasio loquendi de maribus. Sic pudica, sic casta verba in omni colloquio sancta personent ora, ut generationis modus et ortus juvencularum lateat corda. Haec profecto catena diaboli est, quam si abstuleritis de medio vestri, non extendendo digitum ad inquirendum omnia per curiositatem: et desieritis loqui quod non prodest: et per longa silentia non inveniatur vestra voluntas, ut loquamini sermones inutiles: tunc orietur in tenebris lux vestra, et erunt tenebrae sicut meridies: et erit vobis a Domino requies, qualem mundus iste non novit. Et implebitur splendoribus anima vestra: quos obtenebratae mentes caligine saeculi apprehendere nequeunt.
 
 
-[0412B] {#pl.30.0412b}
+[412B] {#pl.30.412b}
 Felix itaque anima quae, spreto turbine saeculi, pertransiens corporis claustra, illius summae et incomprehensibilis lucis potest aliquali illustrari radio. Sic dulce, sic jucundum est solatium, quod despiciant protinus cuncta terrena. Mors formidabilis universis animantibus terrae optatur pro gloria, ut limpidius liceat intueri: quod modica hora visum, tam delectabile et jucundum sentitur. Sic itaque agite, charissimae, adimplete quae estis professae: gaudete, quia potestis. Non vos viri, non filiorum, non supellectilis cura, non caeterum maritale onus molestat. Hominum consortia sic fugite: sic saecularia omnia expellite, ut nequaquam perveniat ad vos quidquid agitur in saeculo. Solus sponsus vester Christus, strictis vestris fruatur amplexibus. Solae cum solo sponso, aut lectionibus sacris, aut sanctis meditationibus secum confabulemini, et ipse vobiscum.
 
 ### CAPUT XXV. De obsequiis servitricum quaerentium victum et necessaria sororibus.
 
 
-[0412C] {#pl.30.0412c}
+[412C] {#pl.30.412c}
 CAPUT XXV. De obsequiis servitricum quaerentium victum et necessaria sororibus.
 
 
-[0412D] {#pl.30.0412d}
+[412D] {#pl.30.412d}
 Zelotypus nimium est sponsus vester, charissimae, nullatenus patitur sponsas proferri in publicum: ne concupiscantur ab amatoribus saeculi. Semper vult solus ludere, semper solus cum solis sponsis morari desiderat: neminem vult admittere ad solatium: de cunctis dubitat: de nullo confidit. Sic arrogans, sic superbus est sponsus, quod si alium quaeritis amatorem, protinus recedit: sic protervus, quod protinus dissolvit omne conjugium. Idcirco, dominae meae, quia sponsae Domini mei estis, vos ipsas omni custodia sibi servate, ne sponsus tam dulcis separetur a vobis. Semper Dina egressa videre filias regionis illius, vos cautas faciat de periculo illius. In monasterio vestro velut in thalamo maneatis cum sponso.
 
 
-[0413A] {#pl.30.0413a}
+[413A] {#pl.30.413a}
 Extra monasterii limites nulli omnino vestrum fas sit pertransire. Haec lex, haec norma, haec summa professio omnibus vobis: ut quae semel intraverit ex sororibus, numquam, si fieri potest, exire permittatur. Non etiam mulieres illae quae religionis habitum gestant, et voto obligatae noscuntur coenobio, per civitatem et vicos, victus et necessaria quaerant. Hae siquidem extra manentes in aliqua parte locelli, cum omni sanctitate et modestia administrent quae opus sunt vobis, recepturae cum Martha sortem mercedis. Has autem volo tales servitrices adesse, quod ex conversatione vitae et habitu, interior sanctitas monasterii praedicetur. Quod si ob necessaria domus captanda exeunt, non circumeant vicos in fabulis, non matronarum domos in potibus: sed omne opus bonum exerceant, ut non vituperetur ministerium suum. Cum his non liceat sororibus intra degentibus, secretis colloqui fabulationibus, ne aliquid possit intrare extrinsecus, quod possit obesse. Harum omnium abbatissa domus curam gerat assiduam: ne et ipsae operentur quod non deceat sanctitatem. Hae observantiarum et jejuniorum sint astrictae legibus: et praevaricatrices, disciplinae subjaceant ferulae. Quae si emendari ex pravitate contempserint, in sanctitatis consortio pravitas locum non habeat: et membrum putridum de sancto corpore excidatur.
 
 ### CAPUT XXVI. De dulcedine contemplationis erga divina.
 
 
-[0413C] {#pl.30.0413c}
+[413C] {#pl.30.413c}
 CAPUT XXVI. De dulcedine contemplationis erga divina.
 Solae idcirco filiae et dominae meae, sponsae Domini mei intus manentes nihil sentiant, nisi pium Jesum: hunc paradisum solae possideant, ubi dulci et jucunda quiete ineffabilem Trinitatem intueantur in sacris litteris: choris intersint angelicis: dulcibus eorum melodiis misceantur, divina in Ecclesia concinendo mysteria. Informet mentem sanctorum patriarcharum et patrum antiquorum obedientia. Prophetarum oracula dulci meditatione cor accendant ad promissa felicia. Apostolica documenta fidei cuncta detegant sacramenta.
 Evangeliorumque codex semper ut speculum teneatur in manibus. Martyres sancti, cuncta saeculi adversa, et tempestates hujus maris procellosi cum omnibus diabolicis versutiis, et infestationes daemonum doceant conculcare. Confessorum pretiosa devotio, ad divinorum contemplationem assiduam affectus astringat. Regularem vitam instruat sanctorum monachorum mira conversatio. Frangere omnem sexus mollitiem et sanctae virginitatis servare propositum, pretiosissima Virgo virginum cum caeteris virginibus sacris semper edoceat.
 
 
-[0413D] {#pl.30.0413d}
+[413D] {#pl.30.413d}
 O felix societas! o felices vos! si talis ac tanti muneris non sitis ingratae. Felicissimae nimirum si dignitatem vestram ipsae cognoscitis: quae omnium regi et Domino, reginae speciosae matrimonio copulatae, ipsum, dummodo velitis, habere meremini: quem angelici spiritus videre concupiscunt. O ineffabilis gloria! In fragili siquidem corpore Deum intueri potestis. Hic, quaeso, mens vestra vigeat. Haec dies diei eructet verbum: et scientiam hanc nox indicet nocti. Angelicis choris, sanctorum societatibus, hic studeatis interesse: ut postmodum in corporis exitu, vobis gaudentes et laeti tamquam notis occurrant. Si sic feceritis, nihil vobis dulcius: nihil jucundius quam his interesse conviviis, his pabulis saturari: quibus semel degustatis, terrena omnia amara cernuntur. Vere tunc clausura coenobii, cujus taedet mentes vagabundas et devias, vobis pro summa deputabitur gloria: et reputabitur exire limites monasterii esse necesse potius mori.
 
 
-[0414B] {#pl.30.0414b}
+[414B] {#pl.30.414b}
 Experto itaque seni devote consulenti credite, filiae. Si semel gustastis quam dulcis est Dominus: ad quem accedentes poteritis ab eo illud audire: Venite, et ostendam vobis omne bonum: et tunc ostendet vobis talia qualia non nisi mentes assuetae norunt. Scio quid loquor, charissimae. Nam ut meam insipientiam loquar, ego homunculus sic abjectus, sic vilis in domo Domini, adhuc vivens in corpore angelorum saepe choris interfui: de corporeis per hebdomadas nihil sentiens, divinae visionis intuitu, post multorum forte dierum spatia, praescius futurorum, redditus corpori flebam. Quid ibi manens felicitatis habebam? quid inenarrabilis delectationis sentiebam? testis est ipsa Trinitas quam cernebam, nescio quo intuitu. Testes sunt et ipsi beati spiritus, qui aderant. Testis est enim conscientia mea: qui tantis bonis ipse fruebar, quot et qualia nescit proferre mollities corporis mei.
 
 ### CAPUT XXVII. De clausura domus
 
 
-[0414C] {#pl.30.0414c}
+[414C] {#pl.30.414c}
 CAPUT XXVII. De clausura domus
 Non potest ad tantae contemplationis dulcedinem cor saecularibus plenum negotiis aspirare: sed oportet ut saeculo moriatur, et soli Deo per tantas meditationes et desideria superius inhaereat. Unde granum frumenti cadens in terram, nisi mortuum fuerit, semper, sic solum manet ut cecidit: quod si moriatur, fructum plurimum affert. Sic et, charissimae, domum paternam et saeculares vestes relinquere, et monachi nomen assumere, modicum prodest homini, si mens ipsa misera quae in mundo habentur, affectibus optet: et quae reliquerat, desideriis repetat. Exeunti etenim Lot cum filiabus et uxore de Sodomis mandatur ab angelis ne retrospiciant quae jam perambulando reliquerant. Cujus uxor more feminarum, quae semper petunt contraria, obvians mandato, statim est conversa in statuam salis.
 
 
-[0414D] {#pl.30.0414d}
+[414D] {#pl.30.414d}
 Haec itaque vos doceat, qua poena sunt puniendae, quae mundi vanitates affectant in monasteriis. Nam efficiuntur insensibiles statuae salis, ut jam nihil de supernae contemplationis dulcedine sentire valeant: sed maneant in amaritudine saeculi, quae saeculo vivunt. Propterea, charissimae, monasterium vestrum vobis sepulcrum eligite: ubi mortuae cum Christo ibidem maneatis sepultae, quousque resurgentes cum eo apparebitis in gloria ejus. Demum timendum est plurimum, ne quis ingrediatur nocte ad furandum pretiosum thesaurum, qui latet in tumulo. Hinc inde fures fodiunt, ut furentur infinitis astutiis, quod intus habetur. Custodiatur ergo sepulcrum per episcopum: quem Deus in vinea sua primum custodem praeposuit. Custodiatur et per praepositum presbyterum, qui vicem ejus tenet in loco: ne quis incaute introeat: ne quis ad minuendum pergat.
 
 
-[0415A] {#pl.30.0415a}
+[415A] {#pl.30.415a}
 Murorum munitionibus sic undique circumcingatur locellus, quod vix avibus praebeatur aditus. Sic tendantur muri in altum, quod non solum non liceat pedibus; sed nec oculis, quae intus geruntur agnoscere. Ostia serentur fortiter clavibus. Claves vero disponat episcopus: ne quis nisi habens vestes nuptiales introeat vel exeat sine ejus consensu. Sit autem una vel plures fenestrulae juxta dispositionem episcopi: sic ferreis virgis arctatae undique, ut vix digito pateat aditus. Per has horis debitis, aut necessitatis, aut aedificationis, sive recreationis causa, sanctis sermonibus cum sanctis viduis, et aliis mulieribus, quas vestium habitus et facies tenues et pudicae reddunt venerabiles, sororibus liceat simul loqui. Prohibitis et suspectis horis fenestrulae clausae maneant. Et claves abbatissa domus, vel sancta alia soror custodiat: ne corvus egrediatur per fenestram ex arca. Credite, hic timendum est thesauro a timore nocturno. A sagitta volante in die, a negotio perambulante in tenebris: ab incursu et daemonio meridiano. Semper horae hae suspectae sint mentibus castis.
 
 ### CAPUT XXVIII. De detestatione pretiosarum vestium.
 
 
-[0415C] {#pl.30.0415c}
+[415C] {#pl.30.415c}
 CAPUT XXVIII. De detestatione pretiosarum vestium.
 Propheticus ille sermo nequaquam proferatur de vobis: Filiae eorum compositae, circumornatae ut similitudo templi: et dealbatae ab extra ut monumenta, quae extra auro relucent: intus autem sunt turpissima et immunda, plena cadaveribus mortuorum: hujusmodi non filiae regis Christi, sed Tyri. Hae semper in muneribus, hae vultus impudicitia per divites plebis capiuntur et capiunt. Imperfectissimus mulierum affectus. Semper in vestibus, semper in auro, lapidibus pretiosis et ornamentis extrinsecis, gloriam ponunt. Non sufficit eis libido innata naturae: sed occasiones quaerunt explendae libidinis. Affectant proculdubio, ut oculi virorum aurum contemplantes et gemmas, tandem figantur in faciem: ut oculorum suorum nutibus facilius incitent ad libidinosum incendium. Quid, meretrix communis, gloriaris in margaritis et gemmis? Quid ad te attinet argentum et aurum? Quid exaltaris in pulchritudine panni? Nonne est omnis caro cinis et fenum, et ut verius dicam, massa putredinis, cibus vermium et fetidissimum stercus? Quid in te mirandum, quid laudandum puerorum spectaculum? Nonne et si laudetur gemmarum et metallorum pretiositas, quam sibi natura tradidit: semper tamen cognosceris cinis, fenum, et stercus immundum ex immundo productum semine? O si te velles intueri, vilissima mulierum: quam verecundareris de corpore, quod tanto cultu excolis? Ipsa etenim jumento et bestiis terrae, aut es aequalis aut deterior: intus est unde glorieris, non extra. In vase isto tam turpi thesaurum tenes, quem summa cum diligentia colere debes et servare summa custodia. Nihil ad te de vase fictili, si turpis forma sit extra: dummodo intus sit nobile, intus sit pulchrum quod latet, intus sit integrum quod servatur.
 
 ### CAPUT XXIX. De periculo ambitionis vestium.
 
 
-[0416A] {#pl.30.0416a}
+[416A] {#pl.30.416a}
 CAPUT XXIX. De periculo ambitionis vestium.
 Propterea vos, charissimae, quae estis sponsae et filiae regis aeterni: cujus regnum non corrumpetur, nec auferetur ab eo: sit ab intus omnis gloria vestra. Sedete ad dexteram sponsi in vestitu non exteriori, sed interiori: deaurato auro charitatis in fimbriis aureis, id est, charitatis praeceptis: sit undique vestis circumdata varietatibus: ut jam nihil in ornamentis de virtutibus desit. Sint myrrha, gutta et casia a vestimentis: ut in odorem virtutum et vitae, caeterae ad sanctitatem vestram adolescentulae currant de saeculo. In hoc honore vestro delectemini, filiae regis aeterni. Hunc vestrum decorem concupiscet rex vester et sponsus. Sic secum manebitis in thalamo in laetitia et exsultatione. Tunc nascentur ex vobis filii, qui non jam terram, sed coelum replebunt: quos Pater constituet principes super omnem terram.
 
 
-[0416C] {#pl.30.0416c}
+[416C] {#pl.30.416c}
 Quod si vos exteriorum vestium delectaret ambitio, si egressae de saeculi pompa, de domo diaboli, et de congregatione malorum, populi vestri et domus patris non essetis oblitae totaliter, extollentes vos aut de parentum dignitatibus, aut de carnis prosapia, sive de hujusmodi vanitatibus caducissimis, terrae vaporibus, uti solitum est incolis terrae: protinus assurgens rex potentissimus accinctus super femur suum gladio bis acuto, expellet vos undique vulneratas dextera sua de tabernaculo suo. Tunc acutissimae ejus sagittae perforabunt corda vestra in amaritudine: quoniam virga directionis virga regni sui. Et postmodum abjectas de domo Domini vestri, omnes deridebunt vos; et dicent de singulis vestrum: Filia Babylonis misera: quae non posuisti Deum adjutorem tibi, sed sperasti in vanitate tua: sede jam super flumina Babylonis: plange et suspende in salicibus organa, dum recordaris unde expulsa es. Nam quae solebas cantare canticum laudis et laetitiae: modo ploras ad terram alienam deducta.
 
 ### CAPUT XXX. De consideratione extremi diei judicii.
 
 
-[0416D] {#pl.30.0416d}
+[416D] {#pl.30.416d}
 CAPUT XXX. De consideratione extremi diei judicii.
 Itaque, charissimae dominae, cum Apostolo arbitremini vos in hoc saeculo stercora, et mundi purgamenta: ut sponso vestro placere possitis. Nihil ad vos de pompis saeculi attinet: quae abrenuntiavistis in baptismate mundo, diabolo, et pompis eorum: quod et postmodum confirmastis sub pollicitatione juramenti, in vestrae religionis ingressu. Nullus umquam inter vos sermo habeatur de nobilitatibus generis, de prosapia carnis. Sit aequalis in Dei obsequio, filia regis, sive rustici. Omnes simul nobilitatem, et dignitatem unam habetis ex sponso. Exeatis continue extra castra cum Christo: ut cum Christo crucifigamini mundo et vitiis, portantes cum ipso improperia: et amore ejus, officiorum domus labor dulcis appareat.
 
 
-[0417A] {#pl.30.0417a}
+[417A] {#pl.30.417a}
 Non disputetur de majoritate officiorum, sed de devotione et affectu implorandorum. Numquam murmur, numquam verborum turpium, numquam litium sonitus, inter mortuas saeculi sonent. Sepulta cadavera numquam inter se jurgia peragunt in sepulcris, numquam blasphemant, numquam contendunt: sic et vos, charissimae, sopitae somno quietis et pacis exspectetis sponsum et judicem vestrum: exspectetis magnum et terribilem diem judicii, diem videlicet irae, diem calamitatis: ubi coelum simul cum terra pavebit, coelorum omnes movebuntur virtutes, trementes erunt angeli simul cum sanctis omnibus: tunc singulorum vitae discutientur discrimina, et merita apparebunt. Semper tuba illa terribilis vestris perstrepat auribus: Surgite, mortui, venite ad judicium. Ecce rex in manu potenti venit: a cunctis vult exigere rationem, certe de cogitationibus minimis, certe de levibus et otiosis verbis. Si reddere de singulis rationem paratae non eritis, projiciemini in carcerem exteriorem: audietis a judice: Ite, maledictae, in ignem aeternum paratum diabolo et angelis ejus.
 
 ### CAPUT XXXI. De abjectione exquirenda in vestibus.
 
 
-[0417C] {#pl.30.0417c}
+[417C] {#pl.30.417c}
 CAPUT XXXI. De abjectione exquirenda in vestibus.
 Heu cor infelicissimum, mens infortunatissima, quae diem judicii tam horrendam non meditatur quotidie: et si meditatur, fatuissimum, si appetit quidquam de saeculo et pompis ejus. Nullo vos die, nulla vos hora transeant haec omnia. Quilibet paries domus, quilibet angulus, vestris demonstretur in oculis, ista die depictus. Si haec non praetermittatur lectio: tunc abjectio vestium, cujus taedet mulierculas fatuas, vos delectabit. Tunc rusticanus et abjectus pannus, purpurae praeponetur et bysso. Tunc crassa et rudis velamina capitis aestimabuntur ex sericis. Certe tanta erit deformitas in melotis, tanta grossities in cucullis, caputia tam rudi artificio praeparata, quod si hic forent saecularium, indumenta, artificum panni brevi tempore periret omnis industria.
 
 
-[0417D] {#pl.30.0417d}
+[417D] {#pl.30.417d}
 Ista, charissimae, decent monachas: non strictis manicis, pretiosis et compositis pannis, subtili velamine velatis superciliis, cor meretricum non tam praetendere quam habere. Non tales existimo monachas, sed pessimas meretrices, et scortum vilissimum. Non est enim opus cadaveribus mortuorum pretiosis et compositis ornamentis in sepulcris. Monumenta non indigent talibus, monasterii lapides non appetunt gloriam vestium, quae sine peccato grandi minime possunt haberi. Histrionibus et lusoribus regum et principum saeculi, mollia sunt relinquenda. Joannis de pilis camelorum interest vestiri. Pudeat igitur religionis nomen habere, et se cultu vestium histrionem ostendere. Ideoque, charissimae, volo vos mortuas saeculo, quae totaliter mundum calcastis, procedere sic deformi et incomposita veste: quod si impudicis oculis liceret intueri vos, risus potius provocaretur quam cogitatio mala. Fateor quidem illos mentiri, qui gloriantur se servare castitatem: et in vestibus lubricitatem sectantur. Pannus itaque vester, et si albus et candidus, tamen grossus et vilis sit: ut et color candorem castitatis intrinsecum, et unitas contemptum terrenorum exhibeant. Haec gloria monacharum: hoc studium religiosarum mentium: hoc indicium sponsarum Dei aeterni: hoc signum mortuarum saeculo et sepultarum cum Christo.
 
 ### CAPUT XXXII. De austeritate exquirenda in stratu.
 
 
-[0418B] {#pl.30.0418b}
+[418B] {#pl.30.418b}
 CAPUT XXXII. De austeritate exquirenda in stratu.
 Conjugatae et viduae quae manent in saeculo, circa plurima, circa laboriosa sollicitae sint: quotidie circa frequens ministerium occupatae cum Martha salventur per opera pietatis, Jesu ministrantes in paupere, frangant esurientibus panem suum: egenos et vagos domum inducant: cooperiant nudos, insistant misericordiarum operibus: proculdubio tam fructuosis et bonis, quod impossibile est quod Deum non placent iratum. Colligationes impietatis dissolvant: et fasciculos dissolventes, et omne onus dirumpant.
 
 
-[0418C] {#pl.30.0418c}
+[418C] {#pl.30.418c}
 Vos autem, charissimae, quae meliorem partem, immo optimam elegistis cum Maria, sedete continue secus pedes Jesu, sacrarum Scripturarum volumina sacris revolvendo lectionibus. Lavate ejus pedes assiduis compunctionis et gaudii, charitatis ac devotionis lacrymis, contemplationis intentae dulcedini. Capillis extergatis, terrenorum omnium superfluitatem per eam expellentes de corde. Audiatis de ore Jesu verbum quasi gladium anceps pertransiens corda: scindens compagem membrorum usque ad divisionem spiritus. Hoc verbum dulce erit faucibus vestris super mel et favum. Hoc verbum per quod facta sunt omnia: hoc verbum quod centurionis poscebat devotio, ut sanaretur puer ejus. Hujus verbi dulcedinem solum norunt, qui audiunt. Hoc verbum audire non possunt somnolenti et ignaviae dediti.
 
 
-[0418D] {#pl.30.0418d}
+[418D] {#pl.30.418d}
 Quapropter, charissimae, volo vos singulis noctibus brevi et duro stratu jacere in cellulis vestris: non in plumis et mollibus, sed aut in paleis aut straminibus, sive in ligneis potius capsis quam lectulis: ut et membra domata, potius stratum horreant quam affectent: potius somni imminentis quietem magis compellat necessitas quam voluntas. Sic ob duritiem brevis et levis occupet sopor, quod non sit fas solitis illusionibus noctium, mentem sopitam torqueri.
 
 ### CAPUT XXXIII. De matutino et modo dicendi divinum officium.
 CAPUT XXXIII. De matutino et modo dicendi divinum officium.
 
 
-[0419A] {#pl.30.0419a}
+[419A] {#pl.30.419a}
 Ad matutinas excubias media nox vos praeparet. Nullam ex vobis dormientem reperiat campanilis sonitus. Non ignoretur an fuerit ob soporem: sed potius ob contemplationis extasim. De cellulis oratione praemissa, mediae noctis summa quiete ad ecclesiam singulae sorores advenientes, sponsum dilectum matutinis excitent laudibus, ut exsurgat in earum auxilium. Sic distincte alternatim psalmi lectionesque sacrae proferantur, ut ob collisiones et hiatus ac barbarismos, ad risum non provocentur angelici spiritus. Sic semper moderatus, attentus, quietus, et suavis sonus in vocibus, ut nulla pompa, nullaque carnalis delectatio habeat locum in divinis praeconiis: summa devotio, crebra suspiria et lacrymas fundat.
 
 
-[0419B] {#pl.30.0419b}
+[419B] {#pl.30.419b}
 Sic morositas, sic velocitas teneatur in modo: quod nec fastidium, nec impeditio linguae possit oriri. Nulla umquam verba quantumcumque utilissima proferantur inter psallentes: sed illud in mentis arcano, summa cum diligentia ruminetur intrinsecus, quod pertractatur extrinsecus. Nullius est meriti orare divina officia verbositate: et misera mente quae extrinsecus imminent, vagando circumire. Expletis vero laudibus matutinalibus, nec tunc somnus arripiat: ne differatur quid sponsus petitionibus sponsarum respondeat. In capitulo mox attentis et devotis sororibus, sanctorum librorum devota lectio de voluntate Domini sui pandat quidquid agendum sit. Et sic cedant illusiones: et daemonum phantasmata, quae dormientes illuderent. Illico lectioni alia succedat brevissima lectio, de his quae ad apostolicae vitae instructionem pertinent, qualicumque stylo praesenti opusculo pertractato: ut sic singulis diebus quasi quodam bolo pia mens depasta, dulcedinem appetat: nec retardetur fastidio, et de modicis eximia cogitet. Sequantur lectiones, confessiones criminum in regularibus disciplinis coram abbatissa domus et caeteris sororibus.
 
 
-[0419C] {#pl.30.0419c}
+[419C] {#pl.30.419c}
 Prodantur in publicum quaecumque gesta sunt contra regulares observantias et obedientias, ut jam nullatenus quidquam inemendatum et impune pertranseat, nec lateat matrem et sorores uniuscujusque conditio: quatenus et verecundia et disciplina quam mater imponit circa futurum tempus unaquaeque reddatur astuta. Extra vero capitulum aliquid de his umquam qualicumque verbo vel nutu proferre, sit anathema. Hoc itaque fine nox sancta clausa discedat.
 
 ### CAPUT XXXIV. De ordine dicendarum horarum primae, tertiae, extae et nonae.
 
 
-[0419D] {#pl.30.0419d}
+[419D] {#pl.30.419d}
 CAPUT XXXIV. De ordine dicendarum horarum primae, tertiae, extae et nonae.
 Cum laudibus Primae dies salutaris incipiat: quibus expletis, sacrae Missae mysteria ob sponsi praesentiam, sponsarum corda laetificent, charitatis inebrient populo, devotionis et fidei satient pabulo in convivio salutari. Sit postmodum unicuique commodum, aut orandi, aut legendi sacra volumina, sive aliter operandi quae sancta sunt. Deinde doctae puellulas novitias de evangelica vita, de sanctis moribus, de officiis domus, de regularibus disciplinis usque ad refectionis horam instruant. Praeparentur et interim cibi, quibus corpora refocillentur ad poenitentiae jugum.
 
 
-[0420A] {#pl.30.0420a}
+[420A] {#pl.30.420a}
 Nullo umquam detur otio animus, ne quando cogitationes et motus, mentibus titillent illicita: quod si aliqualiter insurgere inceperint, statim elidantur in semine, ne crescant zizania cum tritico: aut laboribus aut operibus manuum quidquid male concipitur, evanescat. Adeat sanctam sororem ut locutionibus sacris projiciatur immundum. Tutissimum valde est fidelem et justum habere amicum: cui quidquid arcano cordis sinu latet, protinus reseretur. Non enim in suis saepe potest homo negotiis rectum habere judicium.
 
 
-[0420B] {#pl.30.0420b}
+[420B] {#pl.30.420b}
 Adveniente vero refectionis hora, qua reddere corpori debitum natura compellit: diebus communibus laudes Tertiae et Sextae horarum prius Deo devote solvantur. Postmodum cum omni modestia, benedictione ab abbatissa praemissa, cibum sumant, parsque ministret. Postquam vero caeterae comederint, et ipsae quae ministraverant, comedant, et sibi ministretur ab aliis. Cum vero jejunii tempus refectionem tardiorem effecerit, sacra mysteria Missae, Tertia et Sexta et Nona praeveniantur: caeteris diebus post refectionem Nona dicatur hora statuta, cum jam sol in medio gyro diem exhibet medium.
 
 ### CAPUT XXXV. De cibis et ordine comedendi.
 CAPUT XXXV. De cibis et ordine comedendi.
 
 
-[0420C] {#pl.30.0420c}
+[420C] {#pl.30.420c}
 Quando enim vos ad refectionem hora debita adunaverit, in cibis vestris minime refulgeat cocorum industria. Non ciborum nobilitas appetitum moveat, sed fames: non apponantur incitativa libidinum, sed quae possint famem exstinguere: aut legumina, aut olera condiantur in oleo. Carnes vero solum sint ex licentia abbatissae indultae debilibus et infirmis: alioquin cujus sint saporis, ignoret coenobium. Ova et lactentia post jejunia debilitatis sororibus et praecipuis festivitatibus permittantur ex gratia.
 Raro sciantur quae in aquis oriantur et vivant, nisi parvi pisciculi. Gulae horridum scelus, genitrix luxuriae, et castitatis carnifex, cum Dei ancillis nullam habeat sortem. Ideoque tanta sit in sumendo sobrietas, tanta talisque parcitas: ut venter potius conqueratur quam gaudeat. Non egeat in digerendo stomachus medicinis: ructus potius vacuatio quam nimia repletio inducat. Nec cinguli ampliatione sit opus: ut et sic mens a Dei meditationibus minime retardetur per crapulam, et corpus non egeat medicinis. Sit semper ordinata et composita in suo modo comestio. Non sit in sumendo ferculo talis velocitas faucium, et tam velox masticatio boli, quod merito de ingluvie aliqua possit oriri suspicio. Non tam in comestione cibus, quam turpis modus reprehendendus est. Saepe etenim in fabis et panibus hordeaceis nimia aviditas grande peccatum causat. Nequaquam avidi et vagabundi oculi per discumbentes huc illucque vagando, hanc vel illam magis vel minus denotent comedentem. Non prandentium numerus animum occupet uniuscujusque.
 
 ### CAPUT XXXVI. De sobrietate et jejunio.
 
 
-[0421A] {#pl.30.0421a}
+[421A] {#pl.30.421a}
 CAPUT XXXVI. De sobrietate et jejunio.
 Vinum quoque, in quo est luxuria, sponsis Christi tamquam venenum suspectum sit. Potius stomachi languor, et afflictae naturae debilitas consulat, quam delectatio aut ingluvies. Quod si sumere cogit pene ipsa necessitas: tunc aut sic debile vinum, aut sic aqua permixtum praebeatur in potum, quod nequaquam ex fumositatibus repletum caput, ridiculosa aut puerilia verba depromat. Sacrilegium reputatur ebrietas, in femina praecipue, sed infinito plus in Domini sponsa. Noe denudatio verendorum, et Lot incestus ob ebrietatem, vos cautas instituat, vos semper reddat timidas semperque suspectas. Vere credatis quod ignem portat in gremio, qui assiduo utitur vino.
 
 
-[0421B] {#pl.30.0421b}
+[421B] {#pl.30.421b}
 Nequaquam, quaeso, inter mortuas corpori, quae omnibus voluptatibus se abdicarunt pro Christo, de gulae horrendo facinore, et ebrietatis immunditia sermo etiam minimus habeatur. Ventris ingluvies et ebrietas, tam animae infirmitatis, quam corporis, causam et materiam tribuunt. Ideoque medicinale jejunium omnem auferat languorem, omnem tribuat virtutem et gratiam. Hoc vos legislator edoceat: cui lex non datur priusquam jejunium quadragesimale perficitur. Elias in fortitudine subcinericii panis, jejunus per quadraginta dies perrexit ad montem Dei Oreb. Quid vero virtutis contineat sacrum jejunium, a vestro investigemini sponso: qui quadragenario peracto jejunio, tentationem diaboli vicit. Viri Ninivitae non sileant, qui jejuniis commune evaserunt exitium, et irrevocabilem Dei mutaverunt sententiam. Haec vos, charissimae, imitamini: sed assequamini sapienter, ne dicatur a Domino: Non est hoc jejunium quod elegi.
 
 
-[0421C] {#pl.30.0421c}
+[421C] {#pl.30.421c}
 Castigate membra vestra, sed nolite interficere. Non causet jejunium verecundiam, ut scandalum sit caeteris: non dolore capitis et debilitate corporis sacrae omittantur lectiones, nec orationes deficiant, ne necesse sit contemplationes deserere. Unaquaeque suae salutis per jejunium sibi medelam adhibeat. Frangatur corpus jejuniis; castigetur in cella verberibus. Si quidquam concupiscit illicitum, multiplicentur abstinentiae, adhibeantur gravissimae disciplinae; donec sic humile, sic benignum fiat, quod nihil sibi vendicet noxium, nihil exigat quod non vultis. Erigatur domina, principetur in omnibus: subjiciatur, suppeditetur et conculcetur ancilla. Quod si iterum atque iterum erigit se contra dominam, ejiciatur ancilla, denudetur, fatigetur et humilietur ad votum. Si vero quietum corpus ultra vires, ultra condecentiam velitis exasperare, indignatum vos in foveam dejiciet indiscretas. Nil quippe potest habere virtutis, quod indiscretio facit, quod imprudentia injiciat, et improvisio doceat.
 
 ### CAPUT XXXVII. De lectionibus ad mensam.
 
 
-[0422A] {#pl.30.0422a}
+[422A] {#pl.30.422a}
 CAPUT XXXVII. De lectionibus ad mensam.
 Sic dulcia sano palato eloquia Domini sunt, quod numquam degustata fastidiunt. Semper novos generant prae suavitate et dulcedine appetitus. Vos semper ea degustare decet. Nullo umquam tempore vobis est ab oratione cessandum. Semper vos orare Apostolus instruit, quae non pro carnis illecebris vacare ad tempus obligamini velut conjugatae. Ideoque semper pro posse oretis: ut dum corpus saginatur cibo, saturetur anima lectione. Non est fas etiam saecularibus simul cibum terere, et inania verba ructare.
 
 
-[0422B] {#pl.30.0422b}
+[422B] {#pl.30.422b}
 Sacram de veteri Testamento, et de novo, sanctorum gestis et dictis, singulis hebdomadibus deputata soror comedentibus lectionem legat. Tunc uniuscujusque mens sobria intenta sit dulcedini verbi Dei, suspiret anxia, cum propheticus aut historicus sermo Dei saevitiam monstrat in pravos. Gaudio repleatur immenso, cum benignitas Dei annuntiatur in bonos. Respiret spes, cum erga poenitentes indulgentiam posse exhiberi monstratur promisso vel facto. Erigatur fides, cum in promissis Deus fidelis ostenditur. Charitas accendatur, cum tot privilegiis et muneribus ex Christi nativitate, et ejus vita et passione ac resurrectione, nostra dotatur humanitas, atque nostra vilitas sublimatur. Non resonent verba, sed gemitus: non risus et cachinnus, sed lacrymae. Non occupentur manus incisionibus inutilibus: sed ex recordatione criminum tundantur pectora. His enim frenis agitata saeva gulae rapacitas sobrietatis non excedit limites: foribus ventris non aderit crapula: demum aestuans libido non nocebit quidquam.
 
 ### CAPUT XXXVIII. De operibus sororum post prandium.
 
 
-[0422C] {#pl.30.0422c}
+[422C] {#pl.30.422c}
 CAPUT XXXVIII. De operibus sororum post prandium.
 Sumpto denique cibo, nec tunc adeundum est fabulas, sed Christi exemplo, cum Dei laudibus ad gratiarum actiones consurgant, Deoque in ecclesia hymnos persolvant. Deinde cum omni silentio, ut sacra lectio lecta proficiat, ut menti inscribantur narrata: unaquaeque sigillatim relegat et confirmet, aut in ecclesia de his quae didicit meditetur: quousque simul diebus communibus, post prandium horae Nonae, in Ecclesia celebraverint dignas laudes: aut si forte prandium praevenerit hora Nona diebus jejuniorum, quousque campanella in claustro pulsabitur: interim si brevitas noctium et temporum conditio et naturae necessitas exegerit: post aliquam horulam in qua legendum est post prandium, vel orandum, liceat paulisper volentibus quiete potius quam somno corpus refocillare, ut fortius reddatur laboribus.
 
 
-[0422D] {#pl.30.0422d}
+[422D] {#pl.30.422d}
 Post quietem quidem hora Nona decursa vel pulsata campanella, nec quidquam otiosum possit diabolus invenire; ne vanis desideriis pateat cordis aditus: altera sororum libros scribat, ut et manus labore, et mens divino repleatur pabulo. Suat altera cucullas sororum, et tunicas et melotas. Plantas olerum plantet altera in hortulo, ut crescentes vobis praebeant escas. Altera semina jactet. Irrigentur areolae, ut seminibus aptae fiant. Inserantur fructiferae arbores infructuosis; ut ars vim repellat naturae. Ex his resurgat mens propter visibilium horum inspectionem ad meditandum de invisibilibus Dei: oriatur admiratio divinae potentiae in semine, quod ex sic parvo, sic arido, tantae magnitudinis et viriditatis, et pulchritudinis creatura formetur. Ex admiratione crescat devotio, ex devotione elevatio mentis: ita ut jam ipse hortulus fiat oratorium, et creaturae insensibiles creatoris magnitudinem praedicent. Sed cavendum est potissime, ne manus vestrae quidquam contingere audeant, quod vanis usibus possit aptari.
 
 ### CAPUT XXXIX. De horis vespertinis, et Completorio.
 
 
-[0423B] {#pl.30.0423b}
+[423B] {#pl.30.423b}
 CAPUT XXXIX. De horis vespertinis, et Completorio.
 Serpens morum, omnis otiosus sermo expellatur de medio vestri. Numquam risus, numquam cachinnus cor vanum pronuntiet. Sic sancti, sic pudici sint actus corporis cuncti, ut mentis sanctitatem exponant. Homo nempe exterior, interioris index est. Sancto vos in labore, sancto vos in opere debellantes diabolum, vespertina hora reperiat; qua in Ecclesia sanctis Deus laudetur officiis.
 Si festivitatis celebritas, si nimia debilitas communem coenulam brevemque refocillationem corporis potius quam ad delectationem paratam indulserit: vespertinae laudes Deo tempestivius persolvantur quam caeteris jejuniorum diebus: ut nec etiam debitae laudes in ultima hora diei, vel omittantur, vel in aliquo detruncentur ob coenam. Post peractam coenam, vel si omittitur post aliquam horulam, juxta exigentiam temporis ad ecclesiam sorores campanella vocet: ubi vel de sanctorum gestis vel de aliis mirabilibus Dei lectio devota dicatur. Cui succedant Completorii laudes: ut ex his roboratae mentes divino pabulo, nocturnis phantasiis occultisque fallaciis diaboli occurrere non formident, nec timeant dimicare: et sic a divinis obsequiis exortus dies, divinis finiatur in laudibus.
 
 
-[0423C] {#pl.30.0423c}
+[423C] {#pl.30.423c}
 Post Completorium vero nihil aliud quam silentium sentiatur, ut sorores quietae semotae totaliter corporeis sensibus quae in praeterito tempore divinis audierunt lectionis, ruminent mente, et restringant in corde. Haec meditans unaquaeque suam cellulam adeat, benedictione matris suscepta, et religionis habitum gestans, ut si natura exegerit se in stratu ad quiescendum componat. Si vero dormientem daemon insequi coeperit quam vigilantem metuerat, si illusiones immiserit, si turpia cogitatui opposuerit, mox ut Dei sponsa persenserit, exsurgat, cedatque ignaviae et sopori velox excubitus. Inde protinus horrendum et tremendum diabolo signum crucis opponat, sponsi dilecti invocet auxilium, et sponsus zelotypus, qui nimio zelo sponsam custodit, exsurget protinus in auxilium sponsae suae. Scuto circumdabit eam, ne jam timeat a timore nocturno. Et cadent statim a latere ejus mille, et decem millia a dextris ejus: nec appropinquabunt ad eam. Postremo angelis suis mandabit, ut custodiant eam in omnibus viis ejus, ne forte offendat ad lapidem pedem suum.
 
 ### CAPUT XL. De charitate servanda erga infirmas sorores.
 
 
-[0424A] {#pl.30.0424a}
+[424A] {#pl.30.424a}
 CAPUT XL. De charitate servanda erga infirmas sorores.
 Balnearum mollitiem, caro sponsae Dei non suscipiat. Harum usus castis corporibus non competit. Satis nos ipsi experti quotidie quantus in membris nostris libidinis ignis exurat, sentimus, etiam si ignis fomenta auferantur pro posse. Nimis est demens et fatuus, qui materiam praeparans igni ad incendium, non vult ut ardeat. Ista decent miserrimas mulierculas, cum periclitantur naufragio partus. Tamen si extrema necessitas infirmanti consuluerit, servato omnis pudicitiae honore, cum omni modestia fiat. Alias in servis Dei talia cogitare sit nefas. Summopere servetur in vobis, ut erga infirmantes sorores, cum omni sollicitudine, omnis exhibeatur cura hospitalitatis, et praebeantur integrae et totius pietatis obsequia. Si periculum exegerit, medicum sobrium et pudicum, et omni suspicione carentem, protinus consulant: et quae mandaverit sanitati congrua, omni domus necessitate postposita, benigne fiant. Si vero desunt necessaria: vendantur quae monasterii sunt, ne temporale aliquod misericordiarum impediat opera.
 
 
-[0424B] {#pl.30.0424b}
+[424B] {#pl.30.424b}
 Nulla lex escae, vel potus aut stratus astringat infirmam vel debilem. Tamen sollicite cavendum est ne ingluvies gulositatis sub infirmitatis velamine, sua commoda quaerat, et ne infirmitas sub specie sanctitatis, corpus abstinentiis conterat ultra vires, ne corpus duplici fractum stimulo, apud justum judicem deficiens, impium criminetur coenobium et homicidam. Deputentur custodes infirmantibus discretae et sanctae sorores, quae sollicitae praecaveant pericula, quae imminere possunt infirmis: ne quid aliqualiter contingat adversi. Onera, quaeso, non aggravent servitrices. Semper Christum cogitent in infirma sorore latentem: semper se cogitent posse in futurum talibus indigere. Semper lex illa naturae astricta teneatur sinu mentis, hominem debere aliis id exhibere, quod ab ipsis ipse deposceret. Non inficiat, quaeso, hospitalitatis opera murmur, sed quod fieri decet, cum omni mansuetudine fiat, juxta Apostolum dicentem: Hospitalitatem sectantes, invicem in charitate sine murmuratione.
 
 ### CAPUT XLI. De auctoritate Episcopi et praepositi, circa observationes ordinis.
 
 
-[0424D] {#pl.30.0424d}
+[424D] {#pl.30.424d}
 CAPUT XLI. De auctoritate Episcopi et praepositi, circa observationes ordinis.
 Ecce vobis, mea domina Eustochium, et caeterae dilectissimae filiae Christi, apostolicam vitam rudi et crasso stylo his chartulis scriptam, senex pater et propinquus jam morti, utpote centenarius in aetate, devoto affectu transmisit. Hoc speculum aeternum, per hoc aenigmate in praesenti vita, felicitatis viam unaquaeque filiarum, assidua meditatione cernat. Non causet grossities corticis, medullam requirendi contemptum. Non imperitus et rusticanus sermo fastidium generet. Talia decent poeticas fabulas. Non est opus pietatis et totius veritatis legi rhetorum pompis. Haec omnia juvenum intersunt. Ex hac singulis diebus velut ex delectabili ferculo, singulorum vobis sumite bolum. Hunc non transglutiendo, sed magna morositate masticando, hinc inde transferte per ora, ut sentire valeatis dulcedinem. Fateor enim vobis quod ex his quae scribuntur, si sedula sit meditatio, exsurgent vobis talia, qualia lingua humana non novit, quamquam et hoc imperfectum sit opus. Nulla enim tam sancta, tam justa, et diu provisa est constitutio, quae in futurum plurimos non patiatur defectus, quae aliquando correctione non egeat. Propterea si quid in hac normula apostolicae vitae et religionis, dispensatione, correctione, vel immutatione indiget, episcopo vestro, aut praeposito vestro presbytero sancto committo, ut secundum plenitudinem Spiritus sancti dispenset, mutet et corrigat. Sic itaque, charissimae filiae, sanctos vivite dies. Sic Christo nuptiali foedere copulatae, ut non vacua lampade paratas vos semper media in nocte cum venerit sponsus vocaturus ad nuptias inveniat, nequaquam vobis per exteriora quaerentibus oleum, ne tamquam fatuis ex tarditate, thalami negetur introitus. Senectutem vestri devoti Hieronymi sanctis vestris juvate orationibus.

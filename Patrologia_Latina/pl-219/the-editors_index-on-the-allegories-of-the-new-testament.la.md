@@ -1,25 +1,24 @@
 ---
-id: pl.219.3990
-sigla: pl.219.index-on-the-allegories-of-the-new-testament
+id: pl.219.3990.la
+work: pl.219.3990
 title: "Index on the allegories of the New Testament"
-work: "Index on the allegories of the New Testament"
 creator: "The Editors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 219"
-columns: "219–0242"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 219"
+columns: "219–242"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3990.xml)"
 status: current
-anchors: "sigla.reference — {#pl.219.colN}"
+anchors: "migne-column — {#pl.219.colN}"
 ---
 
 # Index on the allegories of the New Testament
 
 **Author**: The Editors  
 **Series**: PL 219  
-**Columns**: 219–0242  
-
+**Columns**: 219–242  
 [219] {#pl.219.219}
 Index de allegoriis Novi Testamenti
 XLVII. INDEX DE ALLEGORIIS NOVI TESTAMENTI ORDINE DIGESTUS ANALOGICO ET IN ANALOGIA ORDINEM SERVANS ALPHABETICUM VARIASQUE SS. PATRUM REFERENS EXPLANATIONES.
@@ -41,7 +40,7 @@ OLEUM designat Spiritum sanctum: S. Pasch. Radb., CXX, 841.
 PEDES Dei stabilitatem aeternam significant: B. Lanf., CLI, 378 .
 
 
-[0228] {#pl.219.0228}
+[228] {#pl.219.228}
 SEDENS. Persona Patris per sedentem in throno Filii autem per dexteram sedentis significatur: Alcuin., C, 1120.
 SEPTEM. Septiformis operatio Spiritus sancti per numerum septem designatur: Alcuin., C, 1097.
 STELLAE. Septem stellae Spiritus septiformis dona sunt, ibid., 1109.
@@ -61,11 +60,11 @@ CALIX Passionem Domini indicat: Ven. Godefrid., CLXXIV, 948 .
 CANTICUM. Christus cantavit canticum novum: B. Alcuin., C, 1122.
 
 
-[0229] {#pl.219.0229}
+[229] {#pl.219.229}
 CHRISTUS dicitur acervus viginti modiorum: Rupert. abb., CLXVIII, 1363 .--Aetas plena in qua omnes resurgent: S. Bruno Carthus., CLIII, 337 .--Agnus: B. Alcuin., C, 1121; Richard. de S. Victore, CXCVI, 756 .--Agnus Dei: S. Maxim. Taurin., LVII, 650 .--Agnus masculus: Rupert. abb., CLXIX, 259.--Agricola: S. Augustin., XXXV, 1839 .--Alpha et omega: B. Alcuin., C, 1095.--Altare: S. Augustin., XXXV, 1329 .--Altare Dei: B. Alcuin., C, 1126; Richard. de S. Victore, CXCVI, 768 .--Altare Ecclesiae: Rupert. abb., CLXIX, 1017 .--Angelus: Rupert. abb., CLXIX, 976; Ven. Hildebert., Cenoman., CLXXI, 394 .--Angelus ascendens ab ortu solis: B. Alcuin., C, 1129 .--Angelus de coelo descendens: Rupert., CLXIX, 1148 .--Angelus fortis de coelo descendens in nube: B. Alcuin., C, 1143.--Angelus lapidem in mare mittens: Rupert. abb., CLXIX, 1156 .--Angelus magnus, ibid., 975 .--Angelus magni consilii, ibid., 959 .--Apostolus: S. Agobard., CIV, 56 .--Ara templi: Rupert. abb., CLXIX, 973 .--Barachias, benedictus Domini, ibid., 950.--Calculus candidus: S. Paschas. Radbert., CXX, 283, 284 .--Caput Ecclesiae: S. Agobard., CIV, 62 ; Petr. Lombard., CXCII, 178 .--Caput nostrum: Ven. Hildebert. Cenoman., CLXXI, 434 .--Corona martyrum, ibid., 707 .--Filius David: S. Hilar., IX, 1004 , 1047 .--Desideratus cunctis saeculis: Ven. Godefrid., CLXXIV, 35 .--Dies: S. Ambros., XV, 1759 .--Dominus dominantium: Rupert. abb., CLXIX, 1169 .--Dominicus homo: Ven. Hildebert. Cenoman., CLXXI, 582 .--Emmanuel: S. Paschas. Radbert., CXX, 117, 118 .--Episcopus episcoporum: S. Agobard., CIV, 196 .--Flos virginum: Vener. Hildebert. Cenoman., CLXXI, 707 .--Fons vitae: S. Augustin., XXXV, 1654 , 1113.--Fortis in humilitate: Ven. Godefrid. abb., CLXXIV, 43 .--Granum tritici et granum sinapis: S. Ambros., XV, 1747 .--Granum mortificandum et multiplicandum: S. Augustin., XXXV, 1766 ; XXXVI, 720 .--Granum morte multiplicatum, id., XXXVIII, 1397 .--Gratia continentium: Vener. Hildebert. Cenoman., CLXXI, 707 .--Homo peregre profectus: S. Gregor. Mag., LXXVI, 1106 .--Imago Dei: S. Bruno Carthus., CLIII, 235 .--Impeccabilis: Vener. Godefrid., CLXXIV, 412 .--Incomprehensibilis: S. Bruno Carthus., CLIII, 332 .--Janua: S. Augustin., XXXVIII, 780 , 1647.--Justus et justificans: Ven. Hildebert. Cenoman., CLXXI, 558 .--Jaspis: Richard., a S. Victore, CXCVI, 865 .--Lapis mundus et candidus: Ven. Rupert., CLXIX, 1130 .--Lapis positus in fundamentum: S. Paschas. Radbert., CXX, 733.--Lapis sub capite Jacob: Richard. de S. Victore, CXCVI, 865 .--Leo, ibid., 756 .--Leo quia diabolum vicit: B. Alcuin., C, 1121 .--Leo de tribu Juda, ibid., 1121 .--Liber: S. Bruno Carthus., CLIII, 544 .--Lignum vitae: Rupert. abb., CLXIX, 870 .--Lucerna, ibid., 854 .--Lumen, ibid. --Lumen illuminans: S. Augustin., XXXV, 1782 .--Lumen vitae, ibid., 1654 .--Lux mundi, ibid., 1652 ; Rupert. abb., CLXIX, 1148 .--Lux inexstinguibilis: S. Augustin., XXXV, 1375 .--Manna absconditum: B. Alcuin., C, 1105.--Margarita pro qua omnia vendenda sunt: S. Augustin., XXXV, 1371 .--Margarita evangelica bonorum omnium profusioni comparanda: S. Paulin. Nolan., LXI, 276 .--Mediator: S. Paschas. Radbert., CXX, 283, 284 ; S. Bruno Carthus., CLIII, 437 ; Rupert. abb., CLXIX, 975 , 976.--Mediator Dei et hominum: S. Hilarius, IX, 989 .--Solus mediator inter Deum et homines: S. Agobard., CIV, 202 .--Mediator noster: Petr. Lombard., CXCII, 127 .--Summe misericors: Ven. Godefrid., CLXXIV, 499 .--Mitis erga nos, durus in seipsum, ibid., 240 .--Mons: S. Paschas. Radbert., CXX, 215 .--Mons magnus et altus: Rupert. abb., CLXIX, 1194 .--Solus mons a quo nobis auxilium: Vener. Hildebert. Cenoman., CLXXI, 622 .--Solus mundus a peccato: Ven. Godefrid., CLXXIV, 253 .--Murus adversus insidias inimici: S. Augustin., XXXV, 1440 .--Os Patris: Ven. Hildebert. Cenoman., CLXXI, 590 .--Ostiarius: S. Augustin., XXXV, 1728 .--Ostium, ibid. --S. Paschas. Radbert., CXX, 319 ; Petr. Cantor, CCV, 121 .--Ostium apertum credentibus: B. Alcuin., C, 884 , 1111, 1116.--Ostium quod clavis aperit, ibid., 1111.--Ovis: S. Augustin., XXXV, 1728 , 1735 .--Panis: S. Augustin., XXXV, 1612 ; XXXVIII, 265 , 325 , 1463 ; S. Paschas. Radbert., CXX, 320 .--Panis verus: S. Augustin., 1602, 1607 .--Panis angelorum: B. Alcuin., C, 1105 .--Panis coelestis manna adumbratus: S. Augustin., XXXVIII, 45 , 1551.--Panis coelestis quem manducaverunt veri Israelitae, ibid., 1551.--Panis qui de coelo descendit: S. Maximus Taurin., LVII, 563 .--Paracletus: S. Augustin., XXXV, 1828 .--Pastor, ibid., 1728 , 1734 ; XXXVIII, 308 , 1647.--Pastor bonus: Rupert. abb., CLXVII, 328 ; Vener. Hildebert. Cenoman., CLXXI, 829 .--Pastor pastorum: S. Agobard., CIV, 196 .--Summus Pastor, ibid., 197 .--Paterfamilias: Gregor. Mag., LXXVI, 1154 .--Pax: S. Augustin., XXXVIII, 170 .--Petra, id., XXXV, 1729 , 1736 ; XXXVIII, 45 , 1238 , 1348 .--Pontifex: S. Bruno Carthus., CLIII, 501 .--Potus: S. August., XXXV, 1612 .--Praemium: Vener. Hildebert. Cenoman., CLXXI, 539 .--Pretium, ibid. --Pretium nostrum: S. Augustin., XXXVIII, 1591.--Principium, ibid., 24.--Radix David: B. Alcuin., C, 1121 ; Rupert. abb., CLXVII, 928 .--Refectio nostra: Ven. Godefrid. abb., CLXXIV, 495 .--Rex regum: Rupert. abb., CLXIX, 1166.--Sacerdos secundum ordinem Melchisedech: Rupert. abb., CLXIX, 487 .--Securis ad radicem posita: S. Gregor. Mag., LXXVI, 1164 .--Sol: B. Alcuin., C, 1126 ; Vener. Hildebert. Cenoman., CLXXI, 1214 .--Sol justitiae et veritatis: Petr. Lombard., CXCII, 206.--Sponsus Ecclesiae: S. Agobard., CIV, 189 .--Stella matutina: Rupert., abb., CLXIX, 890 .--Templum: S. Augustin., XXXV, 1329 ; Rupert. abb., CLXIX, 973 .--Veritas: S. Agobard., CIV, 113 .--Veritas in promisso: Vener. Hildebert. Cenoman., CLXXI, 404 .--Via: S. Paschas. Radbert., CXX, 244 .--Via in exemplo: Vener. Hildebert. Cenoman., CLXXI, 404 .--Vir: Rupert. abb., CLXIX, 259; Vener. Godefrid., abb., CLXXIV, 401 .--Vir noster, ibid., 434 .--Virga: B. Alcuin., C, 1109 .--Vita aeterna: S. Augustin., XXXV, 1610 , 1818 ; Vener. Hildebert. Cenoman., CLXXI, 404 .--Vita sacramentorum: S August., XXXVIII, 92 .--Vitis. S. Augustin., XXXV, 1839 , 1841 ; S. Paschas. Radbert, CXX, 323 .
 
 
-[0230] {#pl.219.0230}
+[230] {#pl.219.230}
 Christus comparatur asinae et pullo ejus: Vener. Godefrid., CLXXIV, 33 .--Furi: B. Alcuin., C, 1110 .--Gallinae: S. Augustin., XXXV, 1330 ; XXXVI, 526 ; S. Paschas. Radbert., CXX, 791.--Grano frumenti: Vener. Godefrid., CLXXIV, 950 .--Grano sinapis: Rupert. abb., CLXVIII, 1084 .--Lucernae: Vener. Godefrid., CLXXIV 428 .--Ramo caeso ex arbore, ibid., 24 .--Vermiculo ligni, ibid., 500 .
 Christus dicitur ovem humeris suis ad ovile reportans: S. Paulin. Nolan., LXI, 194 . Christus nascens est puer sanctus, propheta et angelus: Vener. Hildebert. Cenoman., CLXXI, 394 . Christus est via in exemplo, veritas in promisso, vita in praemio, ibid., 404 . Christus in Maria, lumen in cera, ibid., 611 . Christi caro dicitur arca, tabernaculum, nubes, diadema, ibid., 636 . Christus in cruce est rex et sacerdos, ibid., 696. Christus reliquit matrem relinquendo Synagogam Judaeorum de qua secundum carnem natus est et inhaerendo Ecclesiae, quam ex omnibus gentibus congregavit: S. Prosper Aquitan., LI, 620 .
 CIBUS. Christi cibus virtus est, Christi cibus fortitudo est: S. Ambros., XV, 1687 .
@@ -85,7 +84,7 @@ LEO de tribu Juda est Christus de semine David, ibid., 1121. Resurrectio in leon
 LUCERNA typus est humanitatis Christi: Vener. Godefrid., CLXXIV, 924 .
 
 
-[0231] {#pl.219.0231}
+[231] {#pl.219.231}
 MAGI. Magorum munera designant aurum regem, thus Deum, myrrha hominem: S. Hilar., IX, 923 ; S. Ambros., XVI, 244 , 535 ; Juvencus, XIX, 98 ; Sedulius, ibid., 605 ; S. Petrus Chrysologus, LII, 620 ; S. Maximus Taurin., LVII, 264 , 272 ; S. Gregor. Mag., LXXVI, 1112 ; S. Fulgent., LXV, 716 .--In muneribus quae Regi nato Magi obtulere pretiosa continentur dona quae ipse Salvator cum Deo Patre et Spiritu sancto in coelis regnans a gentibus obtinuit: S Maximus Taurin., LVII, 261 .--Magi Christum thure Deum, auro regem, myrrha hominem agnoscunt: S. Bernard., CLXXXIII, 147 .
 MANUS angeli fortis est operatio salutis nostrae: B. Alcuin., C, 1144.
 MEDIATOR Dei et hominum est angelus thuribulum aureum in manu tenens, seu Christus, ibid., C, 1135.
@@ -120,7 +119,7 @@ ANGELI quatuor stantes super quatuor angulos terrae corpus antiqui hostis signif
 DIABOLUS dicitur angelus abyssi: Rupert. abb., CLXIX, 992.--Criminator: B. Alcuin., C, 1020.--Draco: S. Augustin., XXXV, 1467 .--Draco magnus: S. Brun, Astensis, CLXV, 670 ; Rupert. abb., CLXIX, 860 .--Equus rufus: Rupert. abb., CLXIX, 943 .--Exterminaus: B. Alcuin., C, 1141 .--Homicida, ibid., 872.--Infernus: Rupert. abb., CLXIX, 947 .--Leo: S. Augustin., XXXV, 1731 .--Lupus, ibid. --Lupus in Ecclesia: B. Alcuin., C, 887.--Mendax et mendacii pater, ibid., 906.--Mons magnus: Rupert. abb., CLXIX, 780 .--Mors, ibid., 943 .--Pater Judaeorum, ibid., 562.--Princeps hujus mundi: B. Alcuin., C, 940 ; Rupert. abb., CLXIX, 562.--Satanas: S. Bruno Astens., CLXV, 670 .--Seminis seminator nocturnus: S. Fulgentius, LXV, 560 .--Serpens antiquus: S. Bruno Astens., CLXV, 670 ; Rupert., abb., CLXIX, 800 .
 
 
-[0232] {#pl.219.0232}
+[232] {#pl.219.232}
 EQUUS rufus antiqui hostis est corpus: B. Alcuin., C, 1124.
 GLADIUS magnus qui datur sedenti super equum rufum diaboli potestatem figurat, ibid.
 PHARAO, id est diabolus, aquis necatur, baptizato populo, ipse cum exercitu suo obrutus: S. Hilar., IX, 762 .
@@ -150,7 +149,7 @@ DOMUS septem columnis firmata typus Ecclesiae: S. Paschas. Radbert., CXX, 41.--D
 ECCLESIA est vel dicitur Ager Domini: S. Augustin., XL, 685 .--Ager Dei primum spinosus, ibid., 688 .--Ager Christi benedictus: Vener. Godefrid., CLXXIV, 274 .--Ager sanguinis: Rupert. abb., CLXVIII, 1573.--Bilibris peccata hominum, ponderans et remittens: B. Alcuin., C, 1125 .--Castellum supra montem positum: S. Bruno Astensis, CLXV, 390 .--Civitas: B. Alcuin., C, 906; Vener. Hildebert. Cenoman, CLXXI, 733 .--Civitas Dei: S. Anselm. Cantuar., CLVIII, 588 --Civitas Domini: Rupert. abb., CLVIII, 1474.--Civitas inexpugnabilis: Vener. Hildebert., CLXXI, 495 .--Civitas supra montem posita: S. Chromatius, XX, 340 - 341 ; Raban. Maur, CVII, 802 .--Coelum: S. Paulin. Nolan., LXXVI, 1282 ; Richard. de S. Victore, CXCVI, 744 .--Columba: Rupert. abb., CLXIX, 258.--Columna veritatis: B. Lanfranc., CLI, 353 .--Corpus, ibid., 195 , 197 .--Creatura Dei, ibid., 72 .--Domus: Ven. Hildebert. Cenoman, CLXXI, 733 .--Domus Jacob et domus Joseph, ibid., 401 .--Domus Judae: S. Hieronym., XXII, 817 .--Domus obedientiae: B. Alcuin., C, 906 .--Familia Christi: Vener. Hildebert, CLXXI, 834.--Fulgur: S. Augustin., XXXV, 1330 .--Jerusalem: Vener. Hildebert. Cenoman, CLXXI, 733 .--Mater: S. Paulin. Nolan., LXI, 264 ; B. Lanfranc., CLI, 625 .--Mulier amicta sole et luna: Rupert. abb., CLXIX, 1039 ; CLXX, 36 .--Mulier quae parit: id., CLXIX, 743 .--Mulier in tristitia pariens: B. Alcuin., C, 955.--Ovile Christi: S. Augustin, XXXV, 1721 .--Proprium ovile fidelium: B. Alcuin., C, 304.--Ovile ovium: Raban. Maur., CXI, 203 .--Unum ovile et unus pastor: Vener. Hildebert. Cenoman., CLXXI, 793 .--Regnum Christi aeternum: Vener. Godefrid., CLXXIV, 308 .--Regnum Dei: Vener. Hildebert. Cenoman., CLXXI, 733 ; Petr. Lombard., CXCI, 1680 .--Regnum coelorum: S. Gregor. Mag., LXXVI, 1118 , 1154 .--Sagena, ibid., 1116 .--Sedes majestatis Christi: S. Anselmus, CLVIII, 602 .--Sedes in coelo Christi: Rupert. abb., CLXIX, 906 .--Sion: Vener. Hildebert. Cenoman., CLXXI, 733 .--Socrus Christi: Ven. Godefrid., CLXXIV, 373 .--Sponsa: B. Alcuin., C, 786 .--Sponsa Christi: S. Paulin. Nolan., LXI, 264 .--S. Paschas. Radbert., CXX, 741; Petr. Lombard., CXCII. 70.--Coelestis stabilitas: S. Augustin., XL, 259 .--Templum Dei: B. Alcuin, C. 1112 , 1119 .--Templum sanctum: Adam. Scot., CXCVIII, 368 .--Templum tabernaculi: Rupert. abb., CLXIX, 1111 .--Christi uxor: Vener. Godefrid., CLXXIV, 300 .--Vestis dealbata super nivem: Petr. Lombard., CXCII, 214 .--Vinea Domini: Vener. Godefrid., CLXXIV, 132 .--Virgo: B. Alcuin., C, 786 ; B. Lanfranc, CLI, 625 .
 
 
-[0233] {#pl.219.0233}
+[233] {#pl.219.233}
 Ecclesia comparatur agro: Adam. Scot., CXCVIII, 738 .--Arcae Noe: Rupert. abb., CLXIX, 819 .--Candelabro: Richard. de S. Victore, CXCVI, 705 .--Nubi: B. Alcuin., C, 1117 .--Tunicae inconsutili: S. Bernard., CLXXXII, 538 .--Viti: Hugo de S. Victore, CLXXVII, 694 .--Ecclesia per coelum et sedem designatur: B. Alcuin., C, 1116 .--Ecclesia throno, animalibus et senioribus circumstantibus significatur, ibid., 1121 , 1133 .--Ecclesia dicitur pulchra ut luna, electa ut sol: S. Paschas. Radbert., CXX, 185.--Ecclesia cum Christo est una caro: Petr. Lombard., CXCII, 214 .--Ecclesia electorum designata est per descriptum orbem ab Augusto cujus cardines sunt praelati: Adam. Scot., CXCVIII, 236 .
 JERUSALEM. Ecclesia per Jerusalem signatur: Adam. Scot., CXCVIII, 135 .
 LAPIS. Ecclesia parvus lapis qui abscissus de monte sine manibus occupavit universam faciem orbis terrae: S. Victorinus Afer, V, 87.
@@ -168,7 +167,7 @@ PATHMOS. Angustiae Ecclesiae per insulam Pathmos figurantur: B. Alcuin., C, 1095
 PEDES Christi carnem specialiter, generaliter vero omnem Ecclesiam figurant: B. Alcuin., C, 1097.
 
 
-[0234] {#pl.219.0234}
+[234] {#pl.219.234}
 PETRA. Ecclesia supra petram fundata: S. Paschas. Radbert., CXX, 560 , 561 , 562 .
 PISCATIO. Ecclesia figuratur in piscatione ante et post passionem Christi: S. Augustin., XXXVIII, 1158 , 1161 , 1164 , 1167 ; XLIII, 196 , 397 , 632 .
 SAMARITANA mulier, Ecclesiae typus: S. Paschas. Radbert., CXX, 66.--Meretrix Samaritana Ecclesia est de gentibus congregata: S. Petr. Chrysolog., LII, 481 .
@@ -203,7 +202,7 @@ ARTICULUS VII. Allegoriae quae ad apostolos et justos spectant.
 ANGELUS ascendens a solis ortu Ibeliam prophetam designat qui anticipaturus est tempora Antichristi ad restituendas Ecclesias: S. Victorin., V, 350.--Angeli Ecclesiae sunt praedicatores et per septem stellas designantur: B. Alcuin., C, 1099.--Angeli designant apostolos, Rupert. abb., CLXIX, 804 .--Evangelistas, ibid., 1096.--Angeli portarum Hierusalem doctores Ecclesiae, ibid., 853.--Angeli septem sunt praedicatores, ibid., 1111 .
 
 
-[0235] {#pl.219.0235}
+[235] {#pl.219.235}
 ANIMALIA. Viginti quatuor animalia sunt viginti quatuor Patres, duodecim apostoli et duodecim patriarchae: S. Victorin., V, 324, 325.--Per quatuor animalia Ezechielis quatuor Evangelistae intelliguntur: S. Augustin., XXXV, 1046, 1665 ; B. Alcuin., C, 1118, 1119; S. Bruno Astens., CLXV, 969; Rupert. abb., CLXIX, 1152.--Animalia in circuitu sedis Dei sunt catholici doctores: Rupert. abb., CLXIX, 314 .
 ANTIPAS, testis fidelis, omnes martyres figurat: B. Alcuin., C, 1104.
 AQUILA. Joannes aquila praenotatur: S. Augustin., XXXV, 1665 ; S. Eucher., L. 796; B. Alcuin., C. 1118; S. Paschas. Radbert, CXX, 335; Richard de S. Victore, CXCVI, 750 ; Adam Scot., CXCVIII, 301 .--Aquilae dicuntur discipuli Christi: S. Paschas. Radbert., CXX, 814 , 815.--Animae justorum aquilis comparantur: S. Ambros., XV, 1781 .
@@ -235,7 +234,7 @@ LEGATI pacis dicuntur Christi apostoli, id., CLXIX, 810 .
 LEO. Marcus leonis specie praefiguratur: S. Augustin., XXXV, 1665 ; S. Eucher., L, 796; B. Alcuin., C, 1118; S. Paschas. Radbert., CXX, 335; Richard. de S. Victore, CXCVI, 750 .
 
 
-[0236] {#pl.219.0236}
+[236] {#pl.219.236}
 LOCUSTAE cibus sunt prophetarum: S. Ambros., XV, 1578 .
 LUCERNAE. Prophetae lucernae sunt in populo Dei: S. August., XXXV, 1583 .
 LUX. Apostoli dicti sunt lux mundi: S. Paschas. Radbert, CXX, 232 , 233 , 234 ; Rupert. abb., CLXIX, 753 .
@@ -275,7 +274,7 @@ ARCHISYNAGOGI filia populum significat Judaeorum S. Augustinus. XXXVIII, 485 , 4
 ASINA seu pullus asinae genus humanum significat: Rupert. abb., CLXX, 57.--Asinae nomine gentilitas designata est: S. Ambros., XV, 1759 ; S. Paschas. Radbert., CXX, 607.--Asinae pullum Dominus in figura populi gentilis ascendit: S. Ambrosius, XVI, 1257 .--Asina et pullus ejus ad Christum adducti figura Judaeorum et gentilium: S. Paschas. Radbert., CXX, 700, 701; S. Petrus Damian., CXLIV, 544 .
 
 
-[0237] {#pl.219.0237}
+[237] {#pl.219.237}
 ASINUS, gentilium figura: S. Paschas. Radbert, CXX, 453 .--Asinorum nomine in sacris Litteris saepe videmus gentes designari: S. Hilar., IX, 1019 .
 ATRIUM quod foris est templum Judaeos et gentiles ab Ecclesia expellendos indicat: B. Alcuin., C, 1146.
 BESTIA dicitur multitudo populorum: Rupertus abb., CLXIX, 1132 .
@@ -311,7 +310,7 @@ SAMARITANUS. Gentilis populus per Samaritanum figuratur: Ven. Godefrid., CLXXIV,
 SCORPIONES terrae dicuntur hostes Israel: Rupertus abb., CLXIX, 987 .
 
 
-[0238] {#pl.219.0238}
+[238] {#pl.219.238}
 STELLAE duodecim sunt duodecim tribus Israel, ibid., 1011.
 TAURI significant gentiles, id., CLXVIII, 1574.
 UTRES veteres, Judaei: utres novi, Christiani: S. Petr. Chrysolog., LII, 289 .
@@ -351,7 +350,7 @@ PANES occulti sunt haereticorum errores: Petr. Lomb. CXCII, 377 .
 PARALYTICUS mystice homo dissolutus, absque operibus bonis: Rupert. abb., CLXIX, 327.--Paralyticus signat spiritualem tepescentem: Ven. Godefrid., CLXXIV, 116 .--Spiritum peccatis debilitatum, ibid., 609 .--Genus humanum, ibid., 604 .
 
 
-[0239] {#pl.219.0239}
+[239] {#pl.219.239}
 PASTORES alieni sunt haeretici: Rupert. abb., CLXVIII, 607.
 PERDIX. Haeretici perdici comparantur: Petr. Lomb., CXCII, 376 .
 PLANTARIA mortis sunt haeretici: Rupertus abb., CLXVIII, 716.
@@ -396,7 +395,7 @@ HUMERUS laborem indicat: Ven. Godefrid., CLXXIV, 657 , 662 , 664 .
 HYDRIA. Fides est veluti hydria ad hauriendam gratiam: S. Bernard., CLXXXII, 577.
 
 
-[0240] {#pl.219.0240}
+[240] {#pl.219.240}
 JORDANIS typus est humilitatis: S. Paschas. Radbert., CXX, 396; Adam. Scot., CXCVIII, 397 .
 LECTUS audaciam et securitatem designat: B. Alcuin., C, 1107.
 LEPROSI decem signant sensus nostros internos et externos: Ven. Godefrid., CLXXIV, 575 .
@@ -442,7 +441,7 @@ FAECES operationem peccati denotant: Ven. Godefrid., CLXXIV, 791 .
 LATERNA peccaminosum consensum designat, ibid., 791.
 
 
-[0241] {#pl.219.0241}
+[241] {#pl.219.241}
 LECTUS dicitur tribulatio magna: B Alcuinus, C, 1108.
 LEPRA corporis, luxuriae imago: Adam. Scot., CXCVIII, 411 .
 MARE praesens saeculum designat: B. Alcuinus, C, 819, 995.
@@ -474,7 +473,7 @@ VINEA Domini dicitur coelestis paradisus Ven. Godefrid., CLXXIV, 140 .
 ARTICULUS XII. Allegoriae quae ad Scripturam sacram spectant.
 
 
-[0242] {#pl.219.0242}
+[242] {#pl.219.242}
 ALAE quatuor animalium eloquia duorum Testamentorum figurant: B. Alcuinus, C, 1118.--Scriptura sacra per tres alas exprimitur: Rupert. abb., CLXIX, 918 .
 ANIMALIA quatuor sunt quatuor Evangelia: S. Victor., V, 324; S. Ambros., XV, 1253 .--Viginti quatuor animalia sunt viginti quatuor libri prophetarum: S. Victorinus, V, 324.
 AQUA. Scriptura sacra aquis et tonitruis comparatur: Rupert. abb., CLIX, 1090.

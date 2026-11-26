@@ -1,17 +1,17 @@
 ---
-id: pl.089.3765
-sigla: pl.89.hymn-for-st-benedict
+id: pl.089.3765.la
+work: pl.089.3765
 title: "Hymn for St. Benedict"
-work: "Hymn for St. Benedict"
 creator: "Cyprian of Monte Cassino"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 89"
+authority-type: father
+edition: "PL 89"
 columns: "89"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3765.xml)"
 status: current
-anchors: "sigla.reference — {#pl.89.colN}"
+anchors: "migne-column — {#pl.89.colN}"
 ---
 
 # Hymn for St. Benedict
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.89.colN}"
 **Author**: Cyprian of Monte Cassino  
 **Series**: PL 89  
 **Columns**: 89  
-
 [89] {#pl.89.89}
 Hymnus de S. Benedicto
 HYMNUS DE S. BENEDICTO.(Ex Prospero Martinengio et Italiae sacrae tom. II.)
@@ -70,5 +69,5 @@ Meta coelestis pretiosa Regis Te facit veris celebrem tropaeis. Unde nos semper 
 Doxa sublimi maneat Parenti, Ejus et sacro diadema Nato, Et tibi, virtus utriusque compar, Spiritus alme. Amen.
 
 
-[89] {#pl.89.89}
+[89] {#pl.89.89.2}
 Lyris, alio nomine Carnellus, fluvius est Campaniae, agrum Cassinatem à meridionali parte alluens. Consule Notas Angeli de Nuce in cap. 5 lib. I Chronici Cassin.

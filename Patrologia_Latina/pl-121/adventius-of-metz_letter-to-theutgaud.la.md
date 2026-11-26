@@ -1,17 +1,17 @@
 ---
-id: pl.121.108
-sigla: pl.121.letter-to-theutgaud
+id: pl.121.108.la
+work: pl.121.108
 title: "Letter to Theutgaud"
-work: "Letter to Theutgaud"
 creator: "Adventius of Metz"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 121"
+authority-type: father
+edition: "PL 121"
 columns: "121–1143D"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/108.xml)"
 status: current
-anchors: "sigla.reference — {#pl.121.colN}"
+anchors: "migne-column — {#pl.121.colN}"
 ---
 
 # Letter to Theutgaud
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.121.colN}"
 **Author**: Adventius of Metz  
 **Series**: PL 121  
 **Columns**: 121–1143D  
-
 [121] {#pl.121.121}
 Epistola ad Theutgaudum
 EPISTOLA ADVENTII AD THEUTGAUDUM COLONIENSEM EPISCOPUM. Certiorem secreto facit de synodo apud Metas mox congreganda. (Baron., ibid.)

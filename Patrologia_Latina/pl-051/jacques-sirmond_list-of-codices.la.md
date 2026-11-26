@@ -1,25 +1,24 @@
 ---
-id: pl.051.8374
-sigla: pl.51.list-of-codices
+id: pl.051.8374.la
+work: pl.051.8374
 title: "List of Codices"
-work: "List of Codices"
 creator: "Jacques Sirmond"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 51"
-columns: "51–0868C"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 51"
+columns: "51–868C"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/8374.xml)"
 status: current
-anchors: "sigla.reference — {#pl.51.colN}"
+anchors: "migne-column — {#pl.51.colN}"
 ---
 
 # List of Codices
 
 **Author**: Jacques Sirmond  
 **Series**: PL 51  
-**Columns**: 51–0868C  
-
+**Columns**: 51–868C  
 [51] {#pl.51.51}
 Syllabus codicum
 SYLLABUS CODICUM TAM EDITORUM QUAM MANUSCRIPTORUM. Ad quos de novo recognita et emendata fuerunt Opera sancti Prosperi Aquitani, tam certa quam dubia, aut eidem hactenus supposita.
@@ -28,7 +27,7 @@ SYLLABUS CODICUM TAM EDITORUM QUAM MANUSCRIPTORUM. Ad quos de novo recognita et 
 Epistola S. Prosperi ad S. Augustinum de reliquiis Pelagianae haereseos in Gallia subolescentibus, deque hujusmodi hominum querelis adversus praedestinationis et gratiae doctrinam, Augustini opusculis, praesertim libro de Correptione et Gratia explicatam.
 
 
-[0865B] {#pl.51.0865b}
+[865B] {#pl.51.865b}
 Recognita et emendata est hac nova editione ad editiones Lov. sen Lovan., id est, Lovaniensem anni 1565, opera Joannis Sotelli Lovamensis procuratam;--Duac., id est, Duacensem, curis Joannis Olivarii auctam et castigatam anno 1577;--Col. sen Colon., id est, Coloniensem, scilicet, Coloniae Agrippinae iterum excusam ad instar Duacensis editionis anno 1630.
 Consuluimus etiam editionem Parisiensem Operum S. Augustini a RR. PP. Monachis ordinis sancti Benedicti e Congregatione S. Mauri, ab anno 1679 ad annum 1690 procuratam: ubi eadem epistola exhibetur, tam in tomo secundo quam in decimo.
 Item mss. duos bibliothecae regis Christianissimi, et alterum ms. bibliothecae Colbertinae
@@ -36,7 +35,7 @@ Item mss. duos bibliothecae regis Christianissimi, et alterum ms. bibliothecae C
 ### S. Prosperi Epistola ad Rufinum de Gratia et Libero Arbitrio.
 
 
-[0865C] {#pl.51.0865c}
+[865C] {#pl.51.865c}
 S. Prosperi Epistola ad Rufinum de Gratia et Libero Arbitrio.
 Emendata est ad editionem Ven. seu Venet., id est, Venetiis factam anno 1538, aliquot S. Prosperi opusculorum de gratia et libero arbitrio.
 Item ad editionem Lugd. seu Lugdun., id est, Lugdunensem, omnium quae integrae prodierunt Prosperi editionum antiquissimam, typis et cura Sebastiani Gryphii typographi Lugdunensis anno 1539.
@@ -47,7 +46,7 @@ Item ad ms. Jol. seu Joliens., id est, qui alias fuerat viri clarissimi et erudi
 ### S. Prosperi de Ingratis carmen cum praefatione ejusdem.
 
 
-[0866B] {#pl.51.0866b}
+[866B] {#pl.51.866b}
 S. Prosperi de Ingratis carmen cum praefatione ejusdem.
 Castigatum, quantum fieri potuit, ad supra recensitas editiones Lugdunensem, Lovaniensem, Duacensem et Coloniensem.
 Ad eam quoque qua Parisiis anno 1646 idem Carmen prodiit in linguam Gallicanam, tam versibus quam oratione soluta translatum.
@@ -61,7 +60,7 @@ Ad eosdem libros recensuimus, ad quos supradictum Carmen de Ingratis.
 S. Prosperi pro Augustino responsiones ad capitula objectionum Gallorum calumniantium.
 
 
-[0866C] {#pl.51.0866c}
+[866C] {#pl.51.866c}
 His castigandis, praeter editiones Lugdunensem, Lovaniensem, Duacensem, et Coloniensem, ac editionem appendicis tomi decimi Operum S. Augustini novae editionis, consuluimus ms. Regium unum, ms. Joliensem, et ms. Remigiano-Remensis variantes lectiones.
 
 ### S. Prosperi pro Augustini doctrina responsiones ad capitula objectionum Vincentianarum.
@@ -75,12 +74,12 @@ Contulimus cum editione Veneta anni 1538, quorumdam S. Prosperi opusculorum, Lug
 ### Praeteritorum sedis apostolicae episcoporum auctoritates de gratia Dei et libero voluntatis arbitrio.
 
 
-[0866D] {#pl.51.0866d}
+[866D] {#pl.51.866d}
 Praeteritorum sedis apostolicae episcoporum auctoritates de gratia Dei et libero voluntatis arbitrio.
 Recensuimus juxta supradictas editiones Venetam Lovaniensem, Duacensem, Coloniensem et Moguntinam anni 1524.
 
 
-[0867A] {#pl.51.0867a}
+[867A] {#pl.51.867a}
 Item juxta appendicem tomi decimi Operum eorumdem S. Augustini novae editionis. Ac novissimam Operum S. Leonis a Quesnellio emendatorum et illustratorum Parisiis anno 1675.
 
 ### De Gratia Dei et Libero Arbitrio liber contra Collatorem.
@@ -94,7 +93,7 @@ Psalmorum a centesimo ad CL expositio.
 Emendata est, quatenus licuit, ex fide codicum Lugdunensis, Lovaniensis, Duacensis et Coloniensis.
 
 
-[0867B] {#pl.51.0867b}
+[867B] {#pl.51.867b}
 Deficientibus nos manuscriptis, conjecturas aliquot in locis, ex ipso S. Augustini opere, quod prae oculis habuerat Auctor noster, exposuimus.
 
 ### Sententiarum ex operibus S. Augustini delibatarum liber unus.
@@ -107,7 +106,7 @@ Ex sententiis S. Augustini Epigrammatum liber unus.
 A nobis collatus est cum editionibus Veneta quorumdam opusculorum S. Prosperi anni 1538. Omnium Operum ejusdem Lugdunensi, Lovaniensi, Duacensi, et Coloniensi anni 1630.
 
 
-[0867C] {#pl.51.0867c}
+[867C] {#pl.51.867c}
 Consuluimus pariter ms. Regium unum; ms. Colbertinos tres: ms. Joliensem, et ms. Theodoricensis (sic notati Theodor. seu Theodoric.), id est, monasterii S. Theodorici prope Remos, lectiones variantes, hinc ad nos missas beneficio unius ex ejusdem coenobii monachis, et cum editione Duacensi anni 1577, ab eodem collati.
 
 ### S. Prosperi Chronicum integrum, in duas partes distributum.
@@ -115,7 +114,7 @@ S. Prosperi Chronicum integrum, in duas partes distributum.
 Edidimus ex tomo primo Bibliothecae novae mss. R. P. Philippi Labbei Soc. Jesu. Collato cum eodem ut habetur in tomo VIII bibliothecae SS. Patrum Lugdunensi anni 1677, ac editione Chronicorum Eusebii, Hieronymi et Prosperi ab illustrissimo Arnaldo Pontaco episcopo Vasatensi emendata et notis illustrata anno 1604.
 
 
-[0868A] {#pl.51.0868a}
+[868A] {#pl.51.868a}
 Necnon cum mss. quinque bibliothecae Colbertinae: in quorum duobus, Chronicis Eusebii et Hieronymi subtexitur Chronicum verum S. Prosperi, quale edidimus in hoc opere; in tribus aliis annectitur iisdem Chronicum adulterinum, quod sub Pseudo-Chronici titulo damus in appendice.
 
 ### Confessio quae dicitur Prosperi Aquitani.
@@ -133,7 +132,7 @@ Huic recensendo adjumentum praebuerunt, mss. deficientibus, editiones Lugdunensi
 ### De Vocatione omnium Gentium ignoti auctoris libri duo.
 
 
-[0868B] {#pl.51.0868b}
+[868B] {#pl.51.868b}
 De Vocatione omnium Gentium ignoti auctoris libri duo.
 Emendati ope editionum Lovaniensis, Duacensis et Coloniensis Prosperi Operum, ac novae editionis Operum S. Leonis papae, quae cura P. Quesnellii prodiit.
 Additus est ms. Joliensis, non neglectis omnino variantibus lectionibus quas in margine apposuerunt editores Duacenses, et qui hos secuti sunt, atque Quesnellius in Leone, ex ms. Camberonensi et Thuaneo.
@@ -149,7 +148,7 @@ Emendati fuere juxta editiones Lugdunensem, Lovaniensem, Duacensem et Coloniense
 ### Chronicum alterum, quod et Pseudochronicon nuncupatur.
 
 
-[0868C] {#pl.51.0868c}
+[868C] {#pl.51.868c}
 Chronicum alterum, quod et Pseudochronicon nuncupatur.
 Exhibetur quale habetur in editione Pithoeana tomo VIII bibliothecae Patrum Lugdunensi 1677, et apud Labbeum tomo I Bibliothecae novae mss. p. 56 et sequentibus.
 Nec negleximus consulere ms. Victorinum, unde hauserat Pithoeus, et ms. Joliensem.

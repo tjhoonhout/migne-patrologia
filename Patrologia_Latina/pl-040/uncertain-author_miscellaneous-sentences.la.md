@@ -1,17 +1,17 @@
 ---
-id: pl.040.1905
-sigla: pl.40.miscellaneous-sentences
+id: pl.040.1905.la
+work: pl.040.1905
 title: "Miscellaneous Sentences"
-work: "Miscellaneous Sentences"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 40"
+authority-type: father
+edition: "PL 40"
 columns: "40"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1905.xml)"
 status: current
-anchors: "sigla.reference — {#pl.40.colN}"
+anchors: "migne-column — {#pl.40.colN}"
 ---
 
 # Miscellaneous Sentences
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.40.colN}"
 **Author**: Uncertain author  
 **Series**: PL 40  
 **Columns**: 40  
-
 [40] {#pl.40.40}
 Sententiae miscellaneae
 MISCELLANEAE SENTENTIAE, INCERTI AUCTORIS.
@@ -63,5 +62,5 @@ Naturale est, ut omnes artifices suae artis loquantur exemplis, et unusquisque i
 Pestilente flagellato, non solum sapiens, sed etiam stultus prudentior fiet (Prov. XIX, 25; XXI, 11) .
 
 
-[40] {#pl.40.40}
+[40] {#pl.40.40.2}
 Locus corruptus Aliquid hic deesse vel superesse videtur. Quid enim commune est adulteram mulierem inter et turrem eburneam quam sibi rex Achab fecisse dicitur? [M.] Forte, jure dicendo.

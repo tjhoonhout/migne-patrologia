@@ -1,17 +1,17 @@
 ---
-id: pl.171.5743
-sigla: pl.171.lamentation-of-the-sinful-soul
+id: pl.171.5743.la
+work: pl.171.5743
 title: "Lamentation of the Sinful Soul"
-work: "Lamentation of the Sinful Soul"
 creator: "Hildebert of Le Mans"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 171"
+authority-type: father
+edition: "PL 171"
 columns: "171–1344"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5743.xml)"
 status: current
-anchors: "sigla.reference — {#pl.171.colN}"
+anchors: "migne-column — {#pl.171.colN}"
 ---
 
 # Lamentation of the Sinful Soul
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.171.colN}"
 **Author**: Hildebert of Le Mans  
 **Series**: PL 171  
 **Columns**: 171–1344  
-
 [171] {#pl.171.171}
 Lamentatio peccatricis animae
 1276* VEN. HILDEBERTI CENOMANENSIS EPISCOPI LAMENTATIO PECCATRICIS ANIMAE.(E. cod. Turon. biblioth. n. 656 nov. et 222 antiq., primum edit. a J.-J. BOURASSÉ canonico Turon.)

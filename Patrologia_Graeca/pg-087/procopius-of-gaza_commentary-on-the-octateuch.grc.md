@@ -1,17 +1,17 @@
 ---
-id: pg.087.2979
-sigla: pg.87.commentary-on-the-octateuch
+id: pg.087.2979.grc
+work: pg.087.2979
 title: "Commentary on the Octateuch"
-work: "Commentary on the Octateuch"
 creator: "Procopius of Gaza"
 language: grc
 original-language: yes
-authority-type: patristic
-volume: "PG 87"
+authority-type: father
+edition: "PG 87"
 columns: "19–21"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Graeca (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pg/2979.xml)"
 status: current
-anchors: "sigla.reference — {#pg.87.colN}"
+anchors: "migne-column — {#pg.87.colN}"
 ---
 
 # Commentary on the Octateuch
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pg.87.colN}"
 **Author**: Procopius of Gaza  
 **Series**: PG 87  
 **Columns**: 19–21  
-
 [19] {#pg.87.19}
 
 

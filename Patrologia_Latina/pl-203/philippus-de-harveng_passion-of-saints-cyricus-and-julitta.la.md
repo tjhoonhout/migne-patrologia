@@ -1,17 +1,17 @@
 ---
-id: pl.203.7677
-sigla: pl.203.passion-of-saints-cyricus-and-julitta
+id: pl.203.7677.la
+work: pl.203.7677
 title: "Passion of Saints Cyricus and Julitta"
-work: "Passion of Saints Cyricus and Julitta"
 creator: "Philippus de Harveng"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 203"
+authority-type: father
+edition: "PL 203"
 columns: "203–1311A"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7677.xml)"
 status: current
-anchors: "sigla.reference — {#pl.203.colN}"
+anchors: "migne-column — {#pl.203.colN}"
 ---
 
 # Passion of Saints Cyricus and Julitta
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.203.colN}"
 **Author**: Philippus de Harveng  
 **Series**: PL 203  
 **Columns**: 203–1311A  
-
 [203] {#pl.203.203}
 Passio SS. Cyrici et Julitae
 PASSIO SS. CYRICI ET JULITAE.

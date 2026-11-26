@@ -1,25 +1,24 @@
 ---
-id: pl.078.5280
-sigla: pl.78.hymns
+id: pl.078.5280.la
+work: pl.078.5280
 title: "Hymns"
-work: "Hymns"
 creator: "Pope Gregory I"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 78"
-columns: "78–0852"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 78"
+columns: "78–852"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5280.xml)"
 status: current
-anchors: "sigla.reference — {#pl.78.colN}"
+anchors: "migne-column — {#pl.78.colN}"
 ---
 
 # Hymns
 
 **Author**: Pope Gregory I  
 **Series**: PL 78  
-**Columns**: 78–0852  
-
+**Columns**: 78–852  
 [78] {#pl.78.78}
 Hymni
 HYMNI A BEATO GREGORIO PAPA CONSCRIPTI.
@@ -30,7 +29,7 @@ DIE DOMINICO.
 ### AD NOCTURNUM.
 
 
-[0849] {#pl.78.0849}
+[849] {#pl.78.849}
 AD NOCTURNUM.
 1. Primo dierum omnium Quo mundus exstat conditus, Vel quo resurgens conditor Nos, morte victa, liberat.
 2. Pulsis procul torporibus, Surgamus omnes ocius, Et nocte quaeramus pium Sicut prophetam novimus.
@@ -77,7 +76,7 @@ AD VESPERAS.
 2. Scrutator alme cordium, Infirma tu scis virium; Ad te reversis exhibe Remissionis gratiam.
 
 
-[0850] {#pl.78.0850}
+[850] {#pl.78.850}
 3. Multum quidem peccavimus: Sed parce confitentibus; Ad nominis laudem tui Confer medelam languidis.
 4. Sic corpus extra conteri Dona per abstinentiam, Jejunet ut mens sobria A labe prorsus criminum.
 5. Praesta, beata Trinitas, Concede, simplex Unitas, Ut fructuosa sint tuis Jejuniorum munera. Amen.
@@ -98,11 +97,11 @@ IN PASSIONE DOMINI.
 2. Cujus benigna gratia Crucis per alma vulnera, Virtute solvit ardua Primi parentis vincula.
 
 
-[0851] {#pl.78.0851}
+[851] {#pl.78.851}
 3. Qui es creator siderum, Tegmen subisti carneum, Dignatus hanc vitissimam Pati doloris formulam.
 4. Ligatus es ut solveres Mundi ruentis complices, Per probra tergens crimina, Quae mundus auxit plurima.
 5. Cruci, Redemptor, figeris, Terram sed omnem concutis, Tradis potentem spiritum, Nigrescit atque saeculum.
 
 
-[0852] {#pl.78.0852}
+[852] {#pl.78.852}
 6. Mox in paternae gloriae Victor resplendens culmine, Cum Spiritus munimine Defende nos, Rex optime. Amen.

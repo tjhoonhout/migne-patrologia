@@ -1,17 +1,17 @@
 ---
-id: pl.141.3821
-sigla: pl.141.letter-to-peter-of-antioch
+id: pl.141.3821.la
+work: pl.141.3821
 title: "Letter to Peter of Antioch"
-work: "Letter to Peter of Antioch"
 creator: "Dominic of Grado and Aquileia"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 141"
+authority-type: father
+edition: "PL 141"
 columns: "141–1456D"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3821.xml)"
 status: current
-anchors: "sigla.reference — {#pl.141.colN}"
+anchors: "migne-column — {#pl.141.colN}"
 ---
 
 # Letter to Peter of Antioch
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.141.colN}"
 **Author**: Dominic of Grado and Aquileia  
 **Series**: PL 141  
 **Columns**: 141–1456D  
-
 [141] {#pl.141.141}
 Epistola ad Petrum Antiochenum
 DOMINICI EPISTOLA AD PETRUM PATRIARCHAM ANTIOCHENUM.(Edidit COTELERIUS, Ecclesiae Graecae Monum., II, 108.)

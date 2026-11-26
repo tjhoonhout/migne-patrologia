@@ -1,25 +1,24 @@
 ---
-id: pl.080.3312
-sigla: pl.80.admonition-on-the-life-of-st-augustine-of-canterbury
+id: pl.080.3312.la
+work: pl.080.3312
 title: "Admonition on the Life of St. Augustine of Canterbury"
-work: "Admonition on the Life of St. Augustine of Canterbury"
 creator: "Jean Bolland"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 80"
-columns: "80–0043"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 80"
+columns: "80–43"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3312.xml)"
 status: current
-anchors: "sigla.reference — {#pl.80.colN}"
+anchors: "migne-column — {#pl.80.colN}"
 ---
 
 # Admonition on the Life of St. Augustine of Canterbury
 
 **Author**: Jean Bolland  
 **Series**: PL 80  
-**Columns**: 80–0043  
-
+**Columns**: 80–43  
 [80] {#pl.80.80}
 Admonitio
 IN VITAM SANCTI AUGUSTINI ADMONITIO.( Bolland. Act. sanct., Maii t. VI.)
@@ -28,6 +27,6 @@ IN VITAM SANCTI AUGUSTINI ADMONITIO.( Bolland. Act. sanct., Maii t. VI.)
 4. Wilhelmus Thom. Augustiniensis monachus, in Chronico monasterii sui, ab adventu Augustini usque ad annum 1397 perducto, cap. VIII, § 3, quae ad translationem Sancti pertinent sic paucis complectitur, nulla habita aliorum antea vel simul translatorum ratione. Anno Domini 109, Wydo, hanc Ecclesiam dignitate pastorali gubernans, Ecclesiam suam, quam praedecessor suus Scotlandus, morte prohibente ad summum perficere non potuit, feliciter consummavit, et de transferendis sanctis efficaciter elaboravit. Igitur anno quo supra, 8 Idus Septembris, transtulit corpus beati Augustini, de loco ubi per quingentos annos jacuerat, et posuit omnia ossa majora ipsius sancti et caput in quadam saxea tumba, ferro et plumbo peroptime sigillata, cujus tuperscripitio talis erat: Inclytus Anglorum praesul, pius et decus altum, Hic Augustinus requiescit corpore sanctus.
 
 
-[0043] {#pl.80.0043}
+[43] {#pl.80.43}
 Pergit deinde narrare, quomodo metu barbarorum, saepe in partes Cantiae irrumpentium, idem abbas sequenti nocte pleraque ossa sacri corporis, tumbae exempta, in vicino loco abdiderit: quae ibidem latuerunt usque ad annum 1221. quo rursum inventa translataque sunt, pro ut plenius explicat cap. II, § 2. Quae omnia Gocelinus partim ignoraverit, quia habebantur arcana; partim scire non potuerit, quia necdum facta; ponentur autem infra per modum appendicis ad calcem libri primi. Hic ex cap. IX, § 3, tanquam ad festum translationis pertinens, noto, quod rex Wilhelmus II anno 1092 concessit monasterio habere feriam in translatione sancti Augustini, ita quod duraret per quinque dies, scilicet per duos dies ante festum, et duos dies post: et quod Ecclesia sancti Augustini habeat medio tempore omnes consuetudines, quas rex habet per civitatem Cantuariensem. Istam feriam monachi tenuerunt usque ad tempora Edwardi filii regis Henrici, quo tempore illam feriam omnino dimiserunt, propter jurgia et lites et etiam pugnas, quae in caemeterio eorum frequenter fiebant.
 5. Amplius est, quod anno 1356 Innocentius Papa VI sicut idem Wilhelmus Thorn scribit, inter caetera privilegia monasterio concessa, archiepiscopo (ut reor Cantuariensi) mandavit, ut festivitatem S. Augustini dupliciter celebrari faceret, hujusmodi verbis: Decens et congruum reputamus, ut gloriosus confessor beatus Augustinus, qui olim missus per sedem apostolicam ad gentes Anglorum, nondum tunc baptismatis unda renatas, eas de infidelitatis tenebris ad lucem catholicae fidei per praedicationis mysterium evocavit, primusque in Anglia erexit ecclesiam, specialiter in illis partibus honoretur: ex hoc namque ibidem populorum crescet devotio; ac ille qui glorificatur in sanctorum concilio, benignus preces respiciet devotorum. Ut igitur ipsius confessoris festivitas in dictis partibus, quibus, sicut accepimus, vix aut minus in regno Angliae celebriter colitur solemnius et devotius veneretur; fraternitati vestrae, de qua specialem in Domino fiduciam gerimus, per apostolica scripta committimus et mandamus, quatenus festivitatem confessoris ejusdem, in omnibus Ecclesiis dicti regni exemptis, facias auctoritate nostra perpetuis futuris temporibus sub duplici officio solemniter celebrari; et nihilominus in dicta festivitate cessari a mechanicis et aliis operibus, interdictis in festis duplicibus, de more, consuetudine seu observantia ecclesiarum earumdem.

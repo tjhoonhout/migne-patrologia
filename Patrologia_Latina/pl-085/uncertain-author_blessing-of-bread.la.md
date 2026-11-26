@@ -1,17 +1,17 @@
 ---
-id: pl.085.821
-sigla: pl.85.blessing-of-bread
+id: pl.085.821.la
+work: pl.085.821
 title: "Blessing of bread"
-work: "Blessing of bread"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 85"
+authority-type: father
+edition: "PL 85"
 columns: "85–1036D"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/821.xml)"
 status: current
-anchors: "sigla.reference — {#pl.85.colN}"
+anchors: "migne-column — {#pl.85.colN}"
 ---
 
 # Blessing of bread
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.85.colN}"
 **Author**: Uncertain author  
 **Series**: PL 85  
 **Columns**: 85–1036D  
-
 [85] {#pl.85.85}
 Benedictio panis
 BENEDICTIO PANIS.

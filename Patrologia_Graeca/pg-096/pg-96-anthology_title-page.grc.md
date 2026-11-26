@@ -1,17 +1,17 @@
 ---
-id: pg.096.1987
-sigla: pg.96.title-page
+id: pg.096.1987.grc
+work: pg.096.1987
 title: "Title Page"
-work: "Title Page"
 creator: "PG 96 (anthology)"
 language: grc
 original-language: yes
-authority-type: patristic
-volume: "PG 96"
+authority-type: father
+edition: "PG 96"
 columns: "5"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Graeca (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pg/1987.xml)"
 status: current
-anchors: "sigla.reference — {#pg.96.colN}"
+anchors: "migne-column — {#pg.96.colN}"
 ---
 
 # Title Page
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pg.96.colN}"
 **Author**: PG 96 (anthology)  
 **Series**: PG 96  
 **Columns**: 5  
-
 [5] {#pg.96.5}
 
 ### ΤΟΥ ΕΝ ΑΓΙΟΙΣ ΠΑΤΡΟΣ ΗΜΩΝ ΙΩΑΝΝΟΥ, ΤΟΥ ΔΑΜΑΣΚΗΝΟΥ, ΜΟΝΑΧΟΥ ΚΑΙ ΠΡΕΣΒΥΤΕΡΟΥ ΙΕΡΟΣΟΛΥΜΩΝ, ΤΑ ΕΥΡΙΣΚΟΜΕΝΑ ΠΑΝΤΑ.

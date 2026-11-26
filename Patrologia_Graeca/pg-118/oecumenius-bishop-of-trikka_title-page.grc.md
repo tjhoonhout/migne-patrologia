@@ -1,17 +1,17 @@
 ---
-id: pg.118.2253
-sigla: pg.118.title-page
+id: pg.118.2253.grc
+work: pg.118.2253
 title: "Title Page"
-work: "Title Page"
 creator: "Oecumenius, Bishop of Trikka"
 language: grc
 original-language: yes
-authority-type: patristic
-volume: "PG 118"
+authority-type: father
+edition: "PG 118"
 columns: "5–7"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Graeca (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pg/2253.xml)"
 status: current
-anchors: "sigla.reference — {#pg.118.colN}"
+anchors: "migne-column — {#pg.118.colN}"
 ---
 
 # Title Page
@@ -19,12 +19,9 @@ anchors: "sigla.reference — {#pg.118.colN}"
 **Author**: Oecumenius, Bishop of Trikka  
 **Series**: PG 118  
 **Columns**: 5–7  
-
 [5] {#pg.118.5}
 
-### ΟΙΚΟΥΜΕΝΙΟΥ,
-ΕΠΙΣΚΟΠΟΥ ΤΡΙΚΚΗΣ,
-ΤΑ ΕΥΡΙΣΚΟΜΕΝΑ ΠΑΝΤΑ.
+### ΟΙΚΟΥΜΕΝΙΟΥ, ΕΠΙΣΚΟΠΟΥ ΤΡΙΚΚΗΣ, ΤΑ ΕΥΡΙΣΚΟΜΕΝΑ ΠΑΝΤΑ.
 
 
 [7] {#pg.118.7}

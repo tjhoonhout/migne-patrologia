@@ -1,17 +1,17 @@
 ---
-id: pl.172.7872
-sigla: pl.172.letters
+id: pl.172.7872.la
+work: pl.172.7872
 title: "Letters"
-work: "Letters"
 creator: "Rainald II of Reims"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 172"
+authority-type: father
+edition: "PL 172"
 columns: "172–1344A"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7872.xml)"
 status: current
-anchors: "sigla.reference — {#pl.172.colN}"
+anchors: "migne-column — {#pl.172.colN}"
 ---
 
 # Letters
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.172.colN}"
 **Author**: Rainald II of Reims  
 **Series**: PL 172  
 **Columns**: 172–1344A  
-
 [172] {#pl.172.172}
 Epistolae
 RAINALDI II ARCHIEPISCOPI REMENSIS EPISTOLAE.

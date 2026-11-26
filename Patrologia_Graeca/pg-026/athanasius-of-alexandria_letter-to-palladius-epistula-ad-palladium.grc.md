@@ -1,17 +1,17 @@
 ---
-id: pg.026.3470
-sigla: pg.26.letter-to-palladius-epistula-ad-palladium
+id: pg.026.3470.grc
+work: pg.026.3470
 title: "Letter to Palladius (Epistula ad Palladium)"
-work: "Letter to Palladius (Epistula ad Palladium)"
 creator: "Athanasius of Alexandria"
 language: grc
 original-language: yes
-authority-type: patristic
-volume: "PG 26"
+authority-type: father
+edition: "PG 26"
 columns: "1165–1169"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Graeca (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pg/3470.xml)"
 status: current
-anchors: "sigla.reference — {#pg.26.colN}"
+anchors: "migne-column — {#pg.26.colN}"
 ---
 
 # Letter to Palladius (Epistula ad Palladium)
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pg.26.colN}"
 **Author**: Athanasius of Alexandria  
 **Series**: PG 26  
 **Columns**: 1165–1169  
-
 [1165] {#pg.26.1165}
 
 ### Τοῦ ἐν ἁγίοις Πατρὸς ἡμῶν ΑΘΑΝΑΣΙΟΥ, ἀρχιεπισκόπου Ἀλεξανδρείας, ἐπιστολὴ πρὸς ΙΩΑΝΝΗΝ καὶ ΑΝΤΙΟΧΟΝ τοὺς πρεσβυτέρους (49).

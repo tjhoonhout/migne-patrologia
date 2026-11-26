@@ -1,17 +1,17 @@
 ---
-id: pl.149.8892
-sigla: pl.149.laws
+id: pl.149.8892.la
+work: pl.149.8892
 title: "Laws"
-work: "Laws"
 creator: "Willelmus Conquestor"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 149"
+authority-type: father
+edition: "PL 149"
 columns: "149–1323C"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/8892.xml)"
 status: current
-anchors: "sigla.reference — {#pl.149.colN}"
+anchors: "migne-column — {#pl.149.colN}"
 ---
 
 # Laws
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.149.colN}"
 **Author**: Willelmus Conquestor  
 **Series**: PL 149  
 **Columns**: 149–1323C  
-
 [149] {#pl.149.149}
 Leges
 WILLELMI CONQUESTORIS LEGES
@@ -281,14 +280,14 @@ Hae sunt Leges et Consuetudines quas Willelmus Rex concessit universo Populo Ang
 ### I. De Asylorum Jure et Immunitate Ecclesiastica
 
 
-[1293] {#pl.149.1293}
+[1293] {#pl.149.1293.2}
 I. De Asylorum Jure et Immunitate Ecclesiastica
 Scilicet, Pax sanctae Ecclesiae cujuscunque forisfacturae quis reus sit hoc tempore, et venire potest ad sanctam Ecclesiam: pacem habeat vitae et membri. Et si quis injecerit manum in id quod Mater Ecclesia postulaverit, sive sit Abbatia, sive Ecclesia Religionis, reddat id quod abstulerit, et centum solidos nomine Forisfacturae. Et de Matrice Ecclesia Parochiali xx. solidos. Et de Capella x. solidos. Et secundum pacem Regis in Legibus Merciorum centum solidis emendet: similiter de Heinfare, et de insidiis praecogitatis.
 
 ### II. De Hominum Regis privilegio.
 
 
-[1295] {#pl.149.1295}
+[1295] {#pl.149.1295.2}
 II. De Hominum Regis privilegio.
 Haec placita spectant ad Coronam Regis. Et si qui male fecerint hominibus illius Ballivae et de hoc sit attinctus per Justitiam Regis, Forisfactura sit dupla illius quam alius quispiam Forisfecerit.
 
@@ -303,7 +302,7 @@ Haec est consuetudo in Merciorum lege; si quis appellatus fuerit de latrocinio, 
 ### V. De Latronis prehensione.
 
 
-[1297] {#pl.149.1297}
+[1297] {#pl.149.1297.2}
 V. De Latronis prehensione.
 Si quis prehenderit Latronem absque secta et absque clamore, atque eum ei cui damnum factum est dimiserit, et venerit postea, rationi conveniens est ut det ille X. solidos pro Hengwite, et finem faciat Justitiae a la primereine devise absque licentia Justitiae, Forisfactura est XL. solidi.
 
@@ -319,7 +318,7 @@ Similiter de Averio Endirez et alia re inventa. Ostendatur tribus partibus Vicin
 VIII. De Homicidio et Capitis aestimatione seu Wera.
 
 
-[1299] {#pl.149.1299}
+[1299] {#pl.149.1299.2}
 Si quis alium occiderit, et sic reus confitens, et emendare negaverit, det de suo manbote Domino pro libero homine X. solidos, et pro servo XX. solidos. Wera Thani XX. librae in Merciorum Lege, et in Vvest-Saxonum. Et Wera Villani C. solidi in Merciorum lege, atque etiam in Vvest-Saxonum.
 
 ### IX. Quibus Capitis aestimatio seu Wera solvenda.
@@ -345,7 +344,7 @@ Si acciderit ut quis pugnum cujuspiam absciderit aut pedem, reddat ei medietatem
 ### XIV. De Adulterio.
 
 
-[1301] {#pl.149.1301}
+[1301] {#pl.149.1301.2}
 XIV. De Adulterio.
 Qui desponsatam alteri vitiaverit forisfaciat Weram suam Domino suo.
 
@@ -364,7 +363,7 @@ Et si quis appellatus fuerit de fractione Monasterii aut Cubiculi, neque fuerit 
 ### XVIII. De Denariis sancti Petri, seu Vectigali Romano.
 
 
-[1303] {#pl.149.1303}
+[1303] {#pl.149.1303.2}
 XVIII. De Denariis sancti Petri, seu Vectigali Romano.
 Liber homo qui habuerit averia campestria XXX denariis aestimanda, dabit denarium sancti Petri. Pro IV. denariis quos donaverit Dominus, quieti erunt Bordarii ejus et ejus Boner, et ejus Servientes. Burgensis qui de propriis Catallis habet id quod dimidia Marca aestimandum est, det denarium sancti Petri. Qui in Lege Danorum est liber homo, et habet averia campestria quae dimidia marca in argento aestimantur, debet dare denarium sancto Petro. Et per denarium quem donaverit Dominus, erunt quieti ii qui resident in suo Dominico.
 
@@ -387,7 +386,7 @@ De Relevio Comitis, quod ad Regem pertinet VIII. equi cum sellis et fraenis, IV.
 ### XXIII. De Relevio Baronis.
 
 
-[1305] {#pl.149.1305}
+[1305] {#pl.149.1305.2}
 XXIII. De Relevio Baronis.
 De Relevio Baronis, IV. Equi cum sellis et fraenis ornati, et Loricae II. et II. Hammes et Scuta II. et II. Hastae et II. Enses, et les altres II. un chaceur et unus Palfredus cum fraeno et capistro.
 
@@ -403,7 +402,7 @@ De eivers deins aver Kil velit calumniare, emblet, et ille vult dare vadios et i
 ### XXVI. De ceturia mulcta, ubi reus homicidii judicio non sistitur.
 
 
-[1307] {#pl.149.1307}
+[1307] {#pl.149.1307.2}
 XXVI. De ceturia mulcta, ubi reus homicidii judicio non sistitur.
 De Murdre freceis occist, et homines hundredi non prehendunt et minant ad Justitiam infra VIII. dies ut ostendat ob quam causam fecerit, reddant le murdre XLVII. Marcas.
 
@@ -427,7 +426,7 @@ De tribus viis, videlicet, Vvatlingstrete et Ermingstrete et Fosse. Qui in aliqu
 XXXI. De Latrone, cum latrocinio seu ἐπαυτοφόρω prehenso.
 
 
-[1309] {#pl.149.1309}
+[1309] {#pl.149.1309.2}
 Si latrocinium sit inventum in cujuscunque terra sit et latro simul, Dominus terrae et uxor ejus habebunt medietatem bonorum Latronis, et les chalieurs lor chatel se ille trouvent et labor merted, si repertum sit intra Sache et Soche perdat Uxor, et Dominus habebit.
 
 ### XXXII. De . . . . . .
@@ -450,7 +449,7 @@ Si morti damnata si aut membrorum mutilationi foemina in utero gestans, de ea no
 XXXVI. De Intestatorum bonis
 
 
-[1311] {#pl.149.1311}
+[1311] {#pl.149.1311.2}
 Si quis intestatus obierit, liberi ejus haereditatem aequaliter dividant.
 
 ### XXXVII. De adultera a patre deprehensa.
@@ -476,7 +475,7 @@ Caute prospiciant ii quibus cura incumbit judicia facere, ut judicent uti petunt
 ### XLII. De Pignore, quod Namium vocant, capiendo.
 
 
-[1313] {#pl.149.1313}
+[1313] {#pl.149.1313.2}
 XLII. De Pignore, quod Namium vocant, capiendo.
 Non capiat quis Namium aliquod in Comitatu nec per vim usque dum ter rectum petierit in Hundredo aut in Comitatu, et si ad tertiam vicem rectum non potest habere, eat ad Comitatum et Comitatus praefigat ei diem quartum et si cili de fait de ki il se claime dunt prenge conge ut possit Namium capere pur le son lum et pref.
 
@@ -491,7 +490,7 @@ Praeterea Rationi consonum non videtur ut quis face pruvance sur testimonie ki c
 ### XLV. De Vadimonio deserto
 
 
-[1315] {#pl.149.1315}
+[1315] {#pl.149.1315.2}
 XLV. De Vadimonio deserto
 E-al qui est redte e testimoniet deleaute et le plait trezfoiz vicibus eschui, et ad quartam vicem ostendat summonitor de tribus defaltis, nihilominus le mande lum ut plegium inveniat et veniat ad jus, et si nolit, si non viderit hominem vivum aut mortuum, capiat quantum habet et reddat petenti catallum suum et Dominus habeat medietatem residui, et Hundredum medietatem. Et si nemo parent nami ceste justise deforcent seint forfeit envers le Rei de vj. lib. et quergent le larun nen ki poeste il seit trove, neit Vvarant de sa vie, ne per defensed plait nait mes recovrer.
 
@@ -518,7 +517,7 @@ Si quis intra Hundredum incusatus fuerit et IV. homines, le retent, se duodecima
 ### Has Regis Willelmi Leges Latine sic reddidit vir Clar. Carolus du Frêne Dom. du Cange, Quaestor Regius.
 
 
-[1317] {#pl.149.1317}
+[1317] {#pl.149.1317.2}
 Has Regis Willelmi Leges Latine sic reddidit vir Clar. Carolus du Frêne Dom. du Cange, Quaestor Regius.
 
 ### I.
@@ -765,7 +764,7 @@ Si is qui accusatur absconsus est, et ad Hundredum a iv. hominibus rectatur, duo
 SELDENUS LECTORI.
 
 
-[1317] {#pl.149.1317}
+[1317] {#pl.149.1317.3}
 Neque praeter Ingulphum quis leges hasce tradidit; neque praeter hasce, aliquem omnino quae illius aevi idiomate Gallico seu Normannico conscribitur, exstare puto; cum interim memoriae sit traditum, Willelmum idioma illud, utpote vernaculum, nascentique imperio velut magis fidele, in Anglia propagari et populare fieri impense desiderasse, idque sancito jussisse. Missis quae historici de ea re habent, Robertum Holkotium, virum, ut aevum suum tulit, doctissimum, testem adhibeo. Narrant historiae (ita scribit ille ad librum Sapientiae, cap. XI) quod cum Willelmus dux Normannorum regnum Angliae conquisivisset, deliberavit quomodo linguam Saxonicam posset destruere et Angliam et Normanniam in idiomate concordare, et ideo ordinavit quod nullus in curia regis placitaret nisi in Gallico, et iterum quod puer quilibet ponendus ad litteras, addisceret Gallicum, et per Gallicum Latinum; quae duo usque hodie, inquit, observantur. Floruit autem Robertus iste sub Edwardo III, cujus regni anno vicesimo quarto, saeviente peste abreptus est. Vide Stat. 36, Ed. 3, cap. 15. Atqui complures aliae, vetustis schedis Willelmo regi tributae (praeter eas Edwardo regi accepto, latas) reperiuntur, quarum hasce subjungere etiam visum est tam quod apud Rogerum Howedenum ex mutilo nimium exemplari obtrusae sint, aut librariorum injuria decurtatae, tum quod Willelmi Lambardi codicem de priscis Anglorum legibus (ubi editae quidem sunt, nec tamen undequaque exemplari quo utor consonae) etiam studiosis rarissime occurrere certo sciam.
 WILLELMUS, Dei gratia, rex Anglorum, dux Normannorum, omnibus hominibus suis Franciae et Angliae, salutem.
 
@@ -1292,11 +1291,11 @@ I. De pace sanctae Ecclesiae, et asyli jure eidem concesso. II. De eo qui monast
 ### PRAEFATIO.
 
 
-[1338A] {#pl.149.1338a}
+[1338A] {#pl.149.1338a.2}
 PRAEFATIO. 12
 
 
-[1337] {#pl.149.1337}
+[1337] {#pl.149.1337.2}
 Ces sont les leis et les custumes que le reis William grauntat à tut le puple de Engleterre, apres le conquest de la terre: iceles meismes que le reis Edoward son cosin tint devant lui.
 
 
@@ -1312,11 +1311,11 @@ LEGES ECCLESIASTICAE.
 ### I.
 
 
-[1337] {#pl.149.1337}
+[1337] {#pl.149.1337.3}
 I.
 
 
-[1337B] {#pl.149.1337b}
+[1337B] {#pl.149.1337b.2}
 Ceo est a saveir: Pais à saint Yglise, de quel forfait que home ont fait on cel tems, et il pout venir à saint Yglise out pais de vie et de membre. E se alquons meist main en celui qui la mere Yglise requireit, se ceo fust u evesques, u abbeie, u Yglise de religion, rendist ceo que il iavereit pris, e cent sols de forfait, e de mer Yglise de paroisse XX. solz. e de chappele X solz; e que enfraiant la pais le rei in Merchenelae, cent solz les amendes, altresi de heinfare, e de aweit purpensed.
 
 ### II.
@@ -1348,7 +1347,7 @@ Si home mort sans devise, si departent les enfans l' erite entre sei per uwel.
 I.
 
 
-[1338B] {#pl.149.1338b}
+[1338B] {#pl.149.1338b.2}
 Intelligendum est: Pax sanctae ecclesiae de quocunque reatu quis hoc tempore sit culpabilis, et venire potest ad sanctam ecclesiam, pacem habeat vitae et membri. Et si quis manum ei injecerit, qui matrem ecclesiam quaesierit, sive episcopi fuerit ecclesia, sive abbatiae, sive ecclesia religionis, restituat quod abstulerit, et mulctae nomine centum solidos, matrici etiam ecclesiae parochiali viginti solidos, et capellae decem solidos. Et qui pacem regiam violaverit, centum solidis emendet lege Merciorum, similiter de heinfare, et de insidiis praecogitatis.
 
 ### II.
@@ -1578,7 +1577,7 @@ CAP. XXV. De transcriptis recordorum in parliamento.
 Clerici parliamenti non negabunt cuiquam transcriptum processus sui, sed liberabunt illud cuilibet qui illud petierit; et capient semper pro decem lineis unum denarium, nisi forte facta fide de impotentia, in quo casu nihil capient. Rotuli de parliamento continebunt in latitudine decem pollices. Parliamentum tenebitur in quo loco regni regi placuerit.
 
 
-[149] {#pl.149.149}
+[149] {#pl.149.149.2}
 The following three versions of the text are printed in parallel in Migne. V. Gl. Somueri ad Histor Anglic. V. LL. Hen. I. c. 14. LL. Henr. I. 1, 31, 48. Ll. Vill. Latine c. 65. al. v. V. LL Edv. Conf. c. 27. V. LL. Kanuti, part. II, c. 126, et LL. Henr. 1, cap. 12 V. LL. Edw. confess. c. 6, 7. infra.
 
 

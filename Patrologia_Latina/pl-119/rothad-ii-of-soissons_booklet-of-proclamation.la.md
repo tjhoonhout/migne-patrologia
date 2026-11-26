@@ -1,17 +1,17 @@
 ---
-id: pl.119.8055
-sigla: pl.119.booklet-of-proclamation
+id: pl.119.8055.la
+work: pl.119.8055
 title: "Booklet of Proclamation"
-work: "Booklet of Proclamation"
 creator: "Rothad II of Soissons"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 119"
+authority-type: father
+edition: "PL 119"
 columns: "119"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/8055.xml)"
 status: current
-anchors: "sigla.reference — {#pl.119.colN}"
+anchors: "migne-column — {#pl.119.colN}"
 ---
 
 # Booklet of Proclamation
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.119.colN}"
 **Author**: Rothad II of Soissons  
 **Series**: PL 119  
 **Columns**: 119  
-
 [119] {#pl.119.119}
 Libellus proclamationis
 ROTHADI EPISCOPI LIBELLUS PROCLAMATIONIS QUEM Nicolao papae obtulit cum Romae sextum jam mensem exspectasset.(Conc. Gen., tom. VIII, col. 785.)

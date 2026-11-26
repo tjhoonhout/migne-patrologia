@@ -1,17 +1,17 @@
 ---
-id: pl.119.1628
-sigla: pl.119.historical-notice-on-rothad-of-soissons
+id: pl.119.1628.la
+work: pl.119.1628
 title: "Historical notice on Rothad of Soissons"
-work: "Historical notice on Rothad of Soissons"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 119"
+authority-type: father
+edition: "PL 119"
 columns: "119"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1628.xml)"
 status: current
-anchors: "sigla.reference — {#pl.119.colN}"
+anchors: "migne-column — {#pl.119.colN}"
 ---
 
 # Historical notice on Rothad of Soissons
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.119.colN}"
 **Author**: Uncertain author  
 **Series**: PL 119  
 **Columns**: 119  
-
 [119] {#pl.119.119}
 Notitia historica
 NOTITIA HISTORICA IN ROTHADUM.(Ex Gallia Christiana, tom. IX.)

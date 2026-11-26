@@ -1,17 +1,17 @@
 ---
-id: pl.151.3452
-sigla: pl.151.letter-to-the-nobles-of-the-english
+id: pl.151.3452.la
+work: pl.151.3452
 title: "Letter to the nobles of the English"
-work: "Letter to the nobles of the English"
 creator: "Canutus rex"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 151"
+authority-type: father
+edition: "PL 151"
 columns: "151"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3452.xml)"
 status: current
-anchors: "sigla.reference — {#pl.151.colN}"
+anchors: "migne-column — {#pl.151.colN}"
 ---
 
 # Letter to the nobles of the English
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.151.colN}"
 **Author**: Canutus rex  
 **Series**: PL 151  
 **Columns**: 151  
-
 [151] {#pl.151.151}
 Epistola ad proceres Anglorum
 CANUTI REGIS EPISTOLA AD ANGLORUM PROCERES MISSA ROMA ANNO REGNI EJUS XV, DOMINI 1031.
@@ -47,5 +46,5 @@ Nunc itaque sit notum quia ipsi Deo supplex devovi vitam meam amodo in omnibus j
 Hanc autem epistolam jam praemisi, ut de mea prosperitate omnis populus regni mei laetificetur; quia, ut vos ipsi scitis, nunquam memetipsum, nec meum laborem abstinui, nec adhuc abstinebo impendere pro omnis populi mei necessaria utilitate. Nunc igitur obtestor omnes episcopos meos, et regni mei praepositos, per fidem quam mihi debetis et Deo, quatenus faciatis ut, antequam in Angliam veniam, omnium debita, quae secundum legem antiquam debemus, sint persoluta, scilicet eleemosyna pro aratris, et decimae animalium ipso anno procreatorum, et denarii, quos Romam ad sanctum Petrum debetis, sive ex urbibus, sive ex villis, et mediante Augusto decimae frugum, et in festivitate sancti Martini primitiae seminum, ad ecclesiam sub cujus parochia quisque degit, quae Anglice Curescet [ al., Chireseth] nominatur. Haec et alia si cum venero non erunt persoluta, regia exactione secundum leges, in quem culpa cadit, districte absque venia comparabit.
 
 
-[151] {#pl.151.151}
+[151] {#pl.151.151.2}
 Malm. Gest. reg. lib. II, cap. 11.

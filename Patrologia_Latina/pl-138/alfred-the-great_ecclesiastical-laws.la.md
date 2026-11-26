@@ -1,25 +1,24 @@
 ---
-id: pl.138.283
-sigla: pl.138.ecclesiastical-laws
+id: pl.138.283.la
+work: pl.138.283
 title: "Ecclesiastical Laws"
-work: "Ecclesiastical Laws"
 creator: "Alfred the Great"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 138"
-columns: "138–0456A"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 138"
+columns: "138–456A"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/283.xml)"
 status: current
-anchors: "sigla.reference — {#pl.138.colN}"
+anchors: "migne-column — {#pl.138.colN}"
 ---
 
 # Ecclesiastical Laws
 
 **Author**: Alfred the Great  
 **Series**: PL 138  
-**Columns**: 138–0456A  
-
+**Columns**: 138–456A  
 [138] {#pl.138.138}
 Leges ecclesiasticae
 LEGES ECCLESIASTICAE ALFREDI MAGNI REGIS ANGLORUM, E civilibus suis aliis decerptae.
@@ -28,20 +27,20 @@ LEGES ECCLESIASTICAE ALFREDI MAGNI REGIS ANGLORUM, E civilibus suis aliis decerp
 I. De juramentis et vadiis.
 
 
-[0451D] {#pl.138.0451d}
+[451D] {#pl.138.451d}
 In primis docemus, quod maxime necessarium est, ut quilibet homo juramentum suum et pactum suum caute observet. Si quis in contrarium hujus coactus sit per errorem vel ad proditionem Domini, vel ad aliqua injusta auxilia, tunc rectius est hoc ementiri quam implere. Si autem paciscatur id quod ei justum est praestandi, et illud transgrediatur, de humiliter arma sua et possessionem suam amicis suis tenenda, et sit quadraginta dies in carcere in regis urbe, ubi passurus sicuti episcopus ei imposuerit, et cognati ejus nutriant ipsum, si ipse victum non habeat; si cognatos non habeat, vel tunc cibum non habeat, regis praepositus eum nutriat. Si ad id cogi oporteat, et aliter nolit, si vinciatur, perdat arma sua et haereditatem suam. Si occidatur, jaceat inultus. Si aufugiat ante terminum, et apprehendatur, sit quadraginta dies in carcere, ut ante debuerat. Si autem evaserit, sit exsul et excommunicatus ab omnibus Christi ecclesiis. Si tunc alterius hominis fidejussor sit, emendet violatam fidem, sicuti ei justum visum erit, et pacti fractionem, sicuti confessor ejus ei indicaverit.
 
 ### II. De refugiis ad templa (LL. Sax. c. 2) .
 
 
-[0453A] {#pl.138.0453a}
+[453A] {#pl.138.453a}
 II. De refugiis ad templa (LL. Sax. c. 2) .
 Si quis ad ecclesiae mansionem pro qualicunque culpa confugerit, quae ad regis firmam vel aliam liberam familiam honoratam non pertinet, habeat trium dierum terminum se ibi abscondendi, nisi reconciliari voluerit. Si quis ipsum in hoc termino infirmaverit verberibus, vel vinculis, vel vulneribus, emendet quodlibet eorum secundum jus patriae, tam capitis aestimatione quam poena; et ecclesiae ministris centum viginti solidos pro infractione pacis ecclesiasticae compenset, et bona ejus apprehendantur.
 
 ### III. De violatione vadimonii (LL. Sax. c. 3) .
 
 
-[0453B] {#pl.138.0453b}
+[453B] {#pl.138.453b}
 III. De violatione vadimonii (LL. Sax. c. 3) .
 Si quis fidejussionem regi factam violaverit, compenset injuriam hanc, sicut ei [ scil. regi] rectum videbitur, et violationem fidejussionis quinque libris bonae monetae. Violationem fidei archiepiscopo factam, vel pacis violationem emendet [ille] III libris. Alterius episcopi, vel senatoris fidem. vel pacem violatam emendet II libris.
 
@@ -52,21 +51,21 @@ Ordinamus etiam cuilibet ecclesiae ab episcopo consecratae pacem hanc. Si quis f
 ### V. De sacrilegio (LL. Sax. c. 6) .
 
 
-[0453C] {#pl.138.0453c}
+[453C] {#pl.138.453c}
 V. De sacrilegio (LL. Sax. c. 6) .
 Si quis in templo aliquid furetur, solvat valorem, et multam quae ad valorem pertinere potest, et manus ei abscindatur, qua cum hoc commisit. Si manum redimere velit, et hoc ei permittatur, solvat id quod ad capitis ejus aestimationem pertinet. Si quis furetur die Dominico vel festo nativitatis Christi, vel Paschate, vel festo Ascensionis Domini, vel diebus lustrationis, volumus ut eodem modo duplum solvat, ac festis Quadragesimae.
 
 ### VI. De eo qui monialem e templo eduxerit (LL. Sax. c. 8) .
 
 
-[0453D] {#pl.138.0453d}
+[453D] {#pl.138.453d}
 VI. De eo qui monialem e templo eduxerit (LL. Sax. c. 8) .
 Si quis monialem e templo educit absque venia regis vel episcopi, solvat centum viginti solidos: dimidium regi, dimidium episcopo, ac praeposito templi, qui monialem habet. Si ipsa diutius vivat quam ille qui ipsam eduxit, nihil ea de haereditate ejus habeat. Si infantem procreaverit, non habeat plus de haereditate ipsius quam mater ejus. Si infans illius occidatur, solvatur regi pars poenae quae maternae cognationi debetur, patris parentibus pars detur altera.
 
 ### VII. De fornicatoribus (LL. Sax. c. 10) .
 
 
-[0454A] {#pl.138.0454a}
+[454A] {#pl.138.454a}
 VII. De fornicatoribus (LL. Sax. c. 10) .
 Si quis rem habeat cum duodecies centum solidorum hominis uxore, centum viginti solidos solvat pro aestimatione capitis. Sexcentum solidorum hominis centum solidis emendet. Coloni quadraginta solidis. Et hoc in viventi possessione pecunia componatur, et nullus homo propterea vendatur.
 
@@ -74,7 +73,7 @@ Si quis rem habeat cum duodecies centum solidorum hominis uxore, centum viginti 
 VIII.
 
 
-[0454B] {#pl.138.0454b}
+[454B] {#pl.138.454b}
 Si quis coloni uxoris mamillas attrectaverit, quinque solidis ei emendetur. Si prosternat eam, nec rem cum illa habeat, decem solidis emendet. Si rem cum illa habeat, sexaginta solidis compenset. Si alius vir cum ipsa prius coivit, dimidium hujus sit emendatio. Si quis illum accuset, excuset hoc sexaginta hydis, vel perdat dimidium emendationis. Si illustris familiae marito hoc accidat, emendatio pro capitis aestimatione crescat.
 
 ### IX. De pugnis (LL. Sax. c. 15) .
@@ -85,7 +84,7 @@ Si quis coram archiepiscopo pugnet, vel arma stringat, centum quinquaginta solid
 X. De contrectatione monialis (LL. Sax. c. 18) .
 
 
-[0454C] {#pl.138.0454c}
+[454C] {#pl.138.454c}
 Si quis monialem fornicationis causa, vel vestem ejus, vel ubera ejus, absque ipsius licentia contrectaverit, duplum compenset, sicut antea de laicis injunximus.
 
 ### XI. De eo qui monachis nummum concredit (LL. Sax. c. 20) .
@@ -99,7 +98,7 @@ Si sacerdos aliquem occidat, capiatur omne quo mansionem sibi emit, et episcopus
 ### XIII. De stupro (LL. Sax. c. 25) .
 
 
-[0454D] {#pl.138.0454d}
+[454D] {#pl.138.454d}
 XIII. De stupro (LL. Sax. c. 25) .
 Si quis coloni mancipium ad stuprum comminetur, quinque solidis colono emendet, et sexaginta solidis multae loco. Si servus servam ad stuprum coegerit, compenset hoc virga sua virili. Si quis puellam tenerae aetatis ad illicitum concubitum comminetur, eodem modo puniatur quo ille qui adultae servae hoc fecerit.
 
@@ -110,7 +109,7 @@ Si quis fidejussionis Deo pro altero praestandae accusatus fuerit, et compellare
 ### XV. De pugna coram senatore (LL. Sax. c. 34) .
 
 
-[0455A] {#pl.138.0455a}
+[455A] {#pl.138.455a}
 XV. De pugna coram senatore (LL. Sax. c. 34) .
 Si quis coram regis senatore in concursu plebis pugnet, compenset capitis aestimationem et poenam, prouti justum est, et in primis senatori CXX solidos poenae loco. Si quis concursum populi extractione armorum concitaverit, solvat senatori CXX solidos poenae loco. Si hoc coram regii senatoris substituto, vel regis presbytero accidat, sit poena XXX solidi.
 
@@ -121,7 +120,7 @@ Violatae pacis in urbe regia [compensatio] sit CXX solidorum; in archiepiscopali
 ### XVII. De terra haereditaria (LL. Sax. c. 37) .
 
 
-[0456A] {#pl.138.0456a}
+[456A] {#pl.138.456a}
 XVII. De terra haereditaria (LL. Sax. c. 37) .
 Si quis terram haereditariam habeat, quam parentes ejus ipsi reliquerunt, tunc statuimus ut eam non vendat a cognatis haeredibus suis, si adsit scriptura vel testis, quod illi viro prohibitum sit, qui eam ab initio acquisivit, et illi qui eam vendidit, ut ita facere nequeat; et hoc tunc in regis vel in episcopi testimonio recitetur coram cognatis suis.
 

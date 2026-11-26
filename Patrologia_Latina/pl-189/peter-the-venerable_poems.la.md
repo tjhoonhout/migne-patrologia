@@ -1,17 +1,17 @@
 ---
-id: pl.189.7514
-sigla: pl.189.poems
+id: pl.189.7514.la
+work: pl.189.7514
 title: "Poems"
-work: "Poems"
 creator: "Peter the Venerable"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 189"
+authority-type: father
+edition: "PL 189"
 columns: "189–1022D"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7514.xml)"
 status: current
-anchors: "sigla.reference — {#pl.189.colN}"
+anchors: "migne-column — {#pl.189.colN}"
 ---
 
 # Poems
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.189.colN}"
 **Author**: Peter the Venerable  
 **Series**: PL 189  
 **Columns**: 189–1022D  
-
 [189] {#pl.189.189}
 Carmina
 PETRI VENERABILIS ABBATIS CLUNIACENSIS NONI RHYTHMI, PROSAE, VERSUS ET HYMNI.

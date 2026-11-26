@@ -1,17 +1,17 @@
 ---
-id: pl.154.1140
-sigla: pl.154.from-the-life-of-st-agritius
+id: pl.154.1140.la
+work: pl.154.1140
 title: "From the Life of St. Agritius"
-work: "From the Life of St. Agritius"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 154"
+authority-type: father
+edition: "PL 154"
 columns: "154"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1140.xml)"
 status: current
-anchors: "sigla.reference — {#pl.154.colN}"
+anchors: "migne-column — {#pl.154.colN}"
 ---
 
 # From the Life of St. Agritius
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.154.colN}"
 **Author**: Uncertain author  
 **Series**: PL 154  
 **Columns**: 154  
-
 [154] {#pl.154.154}
 Ex vita S. Agritii
 EX VITA SANCTI AGRITII.
@@ -38,5 +37,5 @@ Unum tamen quod dedit idem clavus Domini suae pretiositatis insigne silentio nol
 Illud etiam festivitatis praecelsae praeconium de hoc verissimo infirmitatis nostrae remedio, quamvis a teste nequissimo salutis nostrae hoste per os mulieris ab ipso possessae suscepimus, silendum esse non putamus. Nam mulier quaedam nomine Winiberga de civitate oriunda quae vulgo Reginsburch vocatur . . . . .
 
 
-[154] {#pl.154.154}
+[154] {#pl.154.154.2}
 De diplomate a Silvestro papa, ut dicebatur, dato loquitur; vid. supra. Brunonem non episcopatum quidem Treverensem tenuisse, sed summa in toto Lotharingiae regno praeditum fuisse potestate, satis constat. Similem narrationem alii de Theoderico Metensi tradunt; v. supra Gest. addit. c. 5.

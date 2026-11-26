@@ -1,17 +1,17 @@
 ---
-id: pl.177.1913
-sigla: pl.177.sermon-on-the-assumption-of-the-blessed-virgin
+id: pl.177.1913.la
+work: pl.177.1913
 title: "Sermon on the Assumption of the Blessed Virgin"
-work: "Sermon on the Assumption of the Blessed Virgin"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 177"
+authority-type: father
+edition: "PL 177"
 columns: "177–1222B"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1913.xml)"
 status: current
-anchors: "sigla.reference — {#pl.177.colN}"
+anchors: "migne-column — {#pl.177.colN}"
 ---
 
 # Sermon on the Assumption of the Blessed Virgin
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.177.colN}"
 **Author**: Uncertain author  
 **Series**: PL 177  
 **Columns**: 177–1222B  
-
 [177] {#pl.177.177}
 Sermo de assumptione B. Virginis
 DE ASSUMPTIONE BEATAE MARIAE SERMO In quo fere exponuntur quae ex Canticis canticorum deprompta, in ejusdem Assumptionis decantari solent officio.

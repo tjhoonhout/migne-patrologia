@@ -1,25 +1,24 @@
 ---
-id: pl.007.6324
-sigla: pl.7.dissertation-on-the-book-on-the-deaths-of-the-persecutors
+id: pl.007.6324.la
+work: pl.007.6324
 title: "Dissertation on the Book on the Deaths of the Persecutors"
-work: "Dissertation on the Book on the Deaths of the Persecutors"
 creator: "Le Nourry, Nicolas"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 7"
-columns: "7–0853D"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 7"
+columns: "7–853D"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6324.xml)"
 status: current
-anchors: "sigla.reference — {#pl.7.colN}"
+anchors: "migne-column — {#pl.7.colN}"
 ---
 
 # Dissertation on the Book on the Deaths of the Persecutors
 
 **Author**: Le Nourry, Nicolas  
 **Series**: PL 7  
-**Columns**: 7–0853D  
-
+**Columns**: 7–853D  
 [7] {#pl.7.7}
 Dissertatio in Librum de mortibus persecutorum
 DISSERTATIO IN LUCII CECILII LIBRUM DE MORTIBUS PERSECUTORUM AD DONATUM CONFESSOREM, LUCIO CAECILIO FIRMIANO LACTANTIO HACTENUS ADSCRIPTUM. (AUCTORE DOM LE NOURRY.)
@@ -28,17 +27,17 @@ DISSERTATIO IN LUCII CECILII LIBRUM DE MORTIBUS PERSECUTORUM AD DONATUM CONFESSO
 ADMONITIO.
 
 
-[0839B] {#pl.7.0839b}
+[839B] {#pl.7.839b}
 Duabus potissimum, nec minimi quidem momenti, rationibus ad hanc dissertationem novis curis edendam inducti sumus. Primum enim in toto hoc secundo apparatus nostri tomo, et in superioris parte haud exigua expendimus quibus, et quam invicti plane roboris argumentis antiquissimi christianae religionis vindices illius veritatem adversus ethnicos demonstraverint. Unum itaque probandum superesse videbatur, quis tantorum certaminum fuerit exitus, et quae victoria. Cecilius autem illud, in hoc de Persecutorum Mortibus libro, manifestum omnibus fecit. Totus namque in eo est, ut patefaciat quales quantasque christiani nominis hostes poenas omnipotenti Deo et scelerum ultori dederint, ac quam admirabilem vera nostra religio de impiis gentilium superstitionibus triumphum egerit. Superioribus igitur dissertationibus nostris hanc, tamquam illarum complementum, subjungendam censuimus; ut qui in illis praelia eruditotorum pugilum spectarunt, in hac victorias et triumphum videant et mirentur.
 
 
-[0839C] {#pl.7.0839c}
+[839C] {#pl.7.839c}
 Deinde vero clarissimi plures viri, quorum votis ob eximiam eorum eruditionem, et singularem in nos benevolentiam, non satisfacere nefas ducimus, et dictis et scriptis ad hanc dissertationem recudendam nos impulerunt. Non satis enim esse putant, quod aliqui coacti sint palam fateri duo Firmiani Lactantii nomina audacius contra unici, quod superest, manuscripti codicis fidem addita fuisse hujus libri titulo. Neque sufficere adhuc arbitrantur quod pluribus visum sit ea argumenta, quibus hunc librum Lactantio suppositum fuisse demonstratur, aliis praeponderare quae contrariae opinionis defensores protulerunt. Quin etiam addunt nec satis etiam esse, quod nonnulli publicis scriptis nostrae subscripserint sententiae. Sed a nobis praeterea efflagitarunt, ut cuidam respondeamus scriptori, qui argumentorum nostrorum vim suo potius arbitrio, quam validis rationibus infirmare conatus est. Horum itaque voluntati vel potius imperio amplius resistere non potuimus. Quapropter quae a docto illo scriptore nobis objecta sunt, haec suis in hac dissertatione locis sic excutiemus ac confutabimus, ut nihil tamen velimus debito illius honori detractum. Ab eo autem et ab aliis, qui praeconceptam semel opinionem deponere numquam volunt, hoc unum petimus, ut si quando et argumenta nostra rursus examinanda, vel refellenda aggrediantur, vim illorum non minuant, sed dignentur ea exponere, quemadmodum, a nobis proponuntur. Tum vero illa si recte refellant, suaque aliis majoris ponderis et momenti rationibus stabiliant ac confirment, cito et lubenter cedemus. Palam enim professi sumus, et adhuc profitemur non aliam scribendo esse nostram mentem, nec alium scopum, quam ut veritas, si fieri possit, ab omnibus perspiciatur.
 
 ### CAPUT PRIMUM.
 
 
-[0840C] {#pl.7.0840c}
+[840C] {#pl.7.840c}
 CAPUT PRIMUM.
 Analysis hujus libri, et de illius unico codice manuscripto, titulo, atque argumento, et cur ac quo tempore a Lucio Cecilio editus fuerit.
 
@@ -48,107 +47,107 @@ Analysis hujus libri.
 Quamvis hic liber ea compositus sit sermonis brevitate, qua ab omnibus cito perlegi possit: quia tamen plurima in eo loca foede corrupta, lacunis hiulca, et casu excisa, alia vero obscura, atque intellectu difficillima occurrunt; idcirco exhibendam esse censuimus illius analysim; ut lectores minus periti facilius intelligant, quae ab ejus auctore non sine magna ambiguitate, variisque verborum ambagibus pertractata sunt.
 
 
-[0841A] {#pl.7.0841a}
+[841A] {#pl.7.841a}
 1. Ab ipso autem hujusce libri exordio Cecilius Donatum alloquitur, asseritque illius et aliorum confessorum preces exauditas fuisse a Deo, qui reddita christianae Ecclesiae pace, pristinum illi splendorem restituerat. Qui vero in eam saevierant, hi, inquit, a principibus divinitus excitatis prostrati, digna scelerum suorum morte poenas aequissimo scelerum judici ac vindici Deo dederunt. Quod quidem se hoc in libro demonstraturum pollicetur.
 2. A Nerone autem antequam ordiatur, breviter ille explicat quomodo extremis Tiberii Caesaris temporibus, Christus duobus Geminis consulibus mortuus, ac die tertio ad vitam revocatus, discipulos suos divinis praeceptis imbuerit, ac postea raptus sit in coelum. Tum deinde undecim ejus discipuli, assumptis Matthia et Paulo, in omnibus provinciis et civitatibus per annos viginti quinque fundamenta Ecclesiae jecerunt. Ad postquam Petrus, editis quibusdam miraculis, multos ab erroribus gentilium ad veram Christi fidem traduxisset, hunc Nero cruci affigi, et Paulum interfici praecepit. Sed crudelis ille tyrannus tantum ob crimen de medio repente sublatus est, nec inventus umquam sepulturae ejus locus. Inde vero deliri quidam homines finxerunt illum reservatum; ut in fine mundi sit Antichristi praecursor.
 
 
-[0841B] {#pl.7.0841b}
+[841B] {#pl.7.841b}
 3. Interjectis dehinc aliquot annis, Domitianus diu tutoque regnavit. Ast ubi christianos coepit vexare, statim domi interfectus est. Post illius vero caedem, rescissa sunt a senatu acta illius, excisae imagines, eversi honorum tituli, ac postea Ecclesia Christi longo pacis tempore sub bonis principibus floridius enituit.
 
 
-[0841C] {#pl.7.0841c}
+[841C] {#pl.7.841c}
 4. Pacem hanc post annos plurimos Decius fregit quidem, sed non impune. Nam commisso cum Carpis praelio, et fusa majori exercitus sui parte, ipse occisus est; atque insepultum ejus corpus feris ac volucribus pastui fuit et pabulo.
 5. Posthaec autem Valerianus multum quidem, tametsi brevi tempore, fudit christiani sanguinis: sed tantae inhumanitatis poenas summo cum dedecore diu persolvit. Persarum enimvero rex Sapor, a quo bello captus fuerat, numquam equum conscendebat aut currum, nisi imposito, non sine conviciis, supra dorsum ejus pede. Quin etiam ipsi, turpissima hac in servitute mortuo, detracta pellis, quae in barbarorum templo ad sempiternam tantae ignominiae memoriam appensa est.
 
 
-[0841D] {#pl.7.0841d}
+[841D] {#pl.7.841d}
 6. Aurelianus tamen hoc exemplo minime permotus, cruentas adversus christianos tulit leges. Sed vix eae ad ulteriores provincias pervenerant, cum ille Coenofrurio in Thracia mortuus jacuit.
 7. His leviter perstrictis, Cecilius venit ad Diocletianum, et multo fusius de illo aliisque ad Constantinum usque Magnum, ac Licinium, Imperatoribus disputat. Scelerum autem, inquit, inventor, et machinator malorum Diocletianus, avaritia et timiditate corrupit omnia. Tres enim Romani imperii, in quatuor partes divisi, fecit participes, qui quidem, ut magnos cogerent alerentque exercitus, immensis exactionibus, tributis, atque vectigalibus provincias omnes, in frusta concisas, sanctioribus etiam legibus conculcatis, penitus obruerunt. Majore tamen et insatiabili avaritia Diocletianus thesauros suos nolebat imminui, et alias opes innumeris exactionibus, ac capitalibus poenis congregabat. His porro opibus iniquissime extortis, circos, basilicas, domos, palatia, monetam, et arma fabricandi infinitae vix satisfecit cupiditati. Ea autem erat, ut Nicomediam Romae coaequare voluerit.
 
 
-[0842A] {#pl.7.0842a}
+[842A] {#pl.7.842a}
 8. Neque illi plane absimilis fuit Maximianus Herculius, nisi quod de custodiendis opibus non adeo sollicitus erat. Verum impotenti libidine labefactavit ac pervertit mores, primorumque filias atque alias, quacumque iter faciebat, virgines a parentum conspectu avulsas constupravit.
 
 
-[0842B] {#pl.7.0842b}
+[842B] {#pl.7.842b}
 9. Tametsi porro Cecilius plura hoc in libro de Constantio narraverit, nos tamen ibi admonet eum nunc a se ideo praetermitti; quia caeteris omnino dissimilis, dignus fuit, qui totius imperii Romani fraena moderaretur. Transit itaque ad Maximianum Galerium Diocletiani generum, aliis omnibus pejorem. Is autem matre Transdanuviana natus, ingenita barbarie, horrendaque corporis mole formidabilis, aspectu, verbis, actibus terrorem unicuique incutiebat. Ab eo igitur omnia metuebat Diocletianus, ac potissimum postquam ille insignem reportavit de Narseo Persarum rege victoriam. Tunc enim insolentior factus, detrectabat Caesaris nomen, volebatque se Marte genitum videri.
 
 
-[0842C] {#pl.7.0842c}
+[842C] {#pl.7.842c}
 10. Nec plura ibi Cecilius de nefariis illius actis, ne temporis ordinem perturbet, ac persecutionis a Diocletiano, qui prius Diocles vocabatur, in christianos excitatae causam sic exponit: Cum in Oriente pecudes falsis diis ille immolaret, facto a quibusdam adstantibus signo crucis, fugati sunt daemones, turbata sacra, et hostiarum mactationes frustra repetitae. Aruspicum vero magister tantam confusionem perturbationemque sacrorum rejecit in adstantes christianos. Quamobrem ira furens Diocletianus, primum jussit universos palatinos, atque etiam milites ad sacrificandum compelli.
 11-12. Venit deinde Nicomediam, quo accurrit Maximianus Galerius, qui matris suae, mirum plane in modum superstitiosae, querelis et instigationibus expugnatus, eumdem Diocletianum ad tollendos penitus christianos acerrime incitavit. Verum ei diu ille restitit, donec habito ea de re per totam hyemem cum amicis, ac judicibus, aliisque consilio, tunc tantummodo cessit, postquam acceptum est Apollinis Milesii responsum. Noluit tamen ullum christianum mortis puniri supplicio.
 
 
-[0842D] {#pl.7.0842d}
+[842D] {#pl.7.842d}
 13. At die septimo kalendas Martii, quo Terminalia celebrabantur, profectus cum ducibus et tribunis perrexit ad ecclesiam, cujus revulsis foribus, ac frustra quaesito Dei simulacro, sacrae Scripturae crematae sunt, ac tota ecclesia solo adaequata. Postridie vero promulgatur adversus christianos edictum, quod a quodam scinditur, qui idcirco post varia tormenta exustus est.
 
 
-[0843A] {#pl.7.0843a}
+[843A] {#pl.7.843a}
 14-15. Galerius tamen neutiquam contentus hujus edicti legibus, ut Diocletianum adversus christianos magis irritaret, curavit eos incendii, palatio a suis subjecti, ac laesae majestatis accusari. Quapropter Diocletianus, ut tanti sceleris rei agnosci possent, praecepit innocentes plurimos, tam se praesente quam absente, cruciari, excarnificari, ac igne torqueri. Galerius vero ira adhuc incensus, aliud quindecim post diebus molitus est incendium. Sed cum cito extinctum fuisset, media hyeme abiit, ne vivus, inquiebat, exureretur.
 16. Diocletianus ergo immani tunc furore in omnes bacchatus, Priscam conjugem suam, et Valeriam filiam, praefecti vero ejus alios coegerunt nefandis sacrificiis pollui. Renuentes autem cujuslibet sexus et aetatis homines vario mortis et tormentorum, hactenus inauditorum, genere interemerunt. Datae sunt interim ad Herculium et Constantium litterae; ut eadem ubique facerent. Paruit quidem mandato adeo crudeli Herculius: sed Constantius passus tantum est conventicula dirui, hominesque incolumes servavit. Tum itaque christiani per universam terram, exceptis Galliis, tot tantisque excruciati sunt suppliciis; ut a nemine umquam describi queant. Donatus vero varios sub Flaccino praefecto, et praesidibus Hierocle ac Priscilliano, acerbissimos verberum, ungularum, ignis, ac ferri cruciatus mirabili plane invictaque patientia perpessus est.
 
 
-[0843C] {#pl.7.0843c}
+[843C] {#pl.7.843c}
 17. Verum Diocletianus tanta ob scelera meritis calamitatibus affligi coepit. Enimvero paucis post acta Romae duodecimo kalendas Decembris vicennalia sua, elapsis diebus, Ravennam venit; ut nonum ea in urbe consulatum susciperet. Tunc autem imbre et frigore saevientibus, per illud iter levi quodam morbo correptus fuit. Ibi itaque aestate transacta, Nicomediam per circuitum ripae strigae contendit; ut Circum ibi dedicaret. At eo adhuc in itinere sic recruduit ejus morbus, ut paulo post suum in hanc urbem ingressum mortuus crederetur. Neque porro mortis suae suspicionem prius amoliri potuit, quam cum se idibus Decembris omnibus videndum praebuit, ita tamen ut a nemine potuerit amplius cognosci. Quamvis autem melius se haberet; certis nihilominus horis insaniebat.
 
 
-[0843D] {#pl.7.0843d}
+[843D] {#pl.7.843d}
 18-19. Paucos vero post dies Galerius, qui Herculium, injecto armorum civilium metu, jam terruerat, illuc advolavit. Longo autem, quod Cecilius integrum repraesentat, ipsum inter et Diocletianum colloquio huic tandem, sed aegre persuasit; ut novis Caesaribus creatis, imperio cederet. Miserabilis itaque Diocletianus kalendis Maii Severum et Maximinum Daiam, rejecto Constantino, Caesares non sine lacrymis et gemitibus renuntiavit, ac purpuram, qua se exuerat, induit Maximinum. Ea porro sic deposita, factus iterum Diocles, remigravit in patriam.
 20. At Galerius summum principatum adeptus, Constantium ob valetudinis infirmitatem aspernabatur. Jam vero suum in animum induxerat post illius mortem, quam brevi futuram sperabat, Licinium imperatorem, et novennem filium suum Caesarem creare, ac post celebrata vicennalia sua, Severo et Licinio Augustis, Maximino et Candidiano Caesaribus relictis, securam ac tranquillam, deposito imperio, degere senectutem.
 
 
-[0844A] {#pl.7.0844a}
+[844A] {#pl.7.844a}
 21-23. Interea intento ad vexandum orbem animo, meditabatur quidem Romanos Persarum instar sibi in servitutem addicere. Verum quia id palam non audebat, nobilium virorum honores in primis ademit, jussitque primores civitatum torqueri, ingenuas ac nobiles matresfamilias rapi in gynaeceum, alios coram se, et oblectationis causa ferocissimis, quos habebat, ursis objici. Denique immanissimus ille tyrannus non sine humano cruore effuso coenare consueverat. Christiani vero in exilium, datis ab eo legibus, primo quidem acti; sed postea lentis ignibus membratim combusti sunt, atque eorum corpora, in favillas et cineres redacta, in mare et flumina projiciebantur. Nulla insuper levis apud eum non modo in christianos, sed in cunctos etiam gentiles poena fuit. Eloquentia etiam et litterae ab illo extinctae, sublati causidici, relegati aut necati jurisconsulti, ac pessumdatae leges universae. Tantis praeterea vectigalibus, ac capitationibus, pro iis etiam qui mortui erant, exigendis, omnes cujuslibet aetatis et conditionis homines opprimebat; ut plurimi fame perierint. Soli itaque supererant mendici, qui cum solvendo non essent, hos simul congregatos, et naviculis impositos, in mare mergi mandavit.
 
 
-[0844C] {#pl.7.0844c}
+[844C] {#pl.7.844c}
 24. Interim Constantius graviter aegrotans, Constantinum filium ab hoc Galerio, qui saepius vitam ei eripere tentaverat, datis litteris petit sibi remitti. Postulanti annuere se simulat tyrannus, datque Constantino, quem retinere volebat, sigillum, ut postridie proficiscatur. Sed statim post coenam hic elapsus, sese itineris commisit periculo, ac publicis equis per singulas mansiones, ne quis illum insequeretur, sublatis, ad patrem evolavit. Per illius vero jam jam morituri manus accepit imperium, confestimque primam pro christiana religione dedit legem.
 25, 26. Laureatam autem ejus imaginem Galerius sibi paulo post, ac de more allatam, aegerrime suscepit, Severumque imperatorem creavit, eumdemque Constantinum Caesarem. At milites qui sublata ab ipso Galerio castra praetoriana, et Romani qui diros censitores ad describendam plebem missos impatientissime ferebant, Maxentium purpura induunt. Quamobrem Galerius Severum cum Herculii patris sui exercitu Romam mittit adversus novum Caesarem. Verum hic cum ad Urbis muros propius accessisset, a suis desertus est, fugitque Ravennam. Veritus autem ne traderetur Herculio, qui oblatam a Galerio Augusti purpuram, lubentissime resumpserat, suam ille deposuit, ac venis incisis, vitam cum imperio amisit.
 
 
-[0844D] {#pl.7.0844d}
+[844D] {#pl.7.844d}
 27. At Herculius Galerium vicissim metuens, venit in Galliam, ut Constantinum suae minoris filiae nuptiis sibi conciliaret. Ipse vero Galerius Romam, a se nondum visam, invadere frustra nititur. Nam legionibus tantum scelus detestantibus, timuit Severi exitum, ac fuga capta, ad sedes suas se recepit, postquam Italiam militibus crudelissime vastandam reliquisset.
 
 
-[0845A] {#pl.7.0845a}
+[845A] {#pl.7.845a}
 28-29. Dehinc Herculius ex Galliis Romam revertit, ubi commune imperium habebat cum Maxentio. Sed quia ab ejus humeris purpuram publica in concione diripuerat, ex hac urbe tamquam Tarquinius Superbus ejectus est. Inde itaque per Gallias ad Galerium profectus, illum reconciliationis specie occidere, et spoliare regno meditabatur. Ast ubi cognovit Licinium, Diocle praesente, factum ab eodem Galerio imperatorem, tunc rursus confugit ad Constantinum. Quem quidem ut facilius deciperet, deponit purpuram, illique adhuc juveni persuadet, ut ad barbaros debellandos paucis cum militibus proficiscatur. Nec multo post proditor nefarius, resumpta purpura, expilatisque Constantini thesauris aufugit, occupavitque Massiliam. Verum Constantinus mira celeritate regressus, urbem hanc obsidet, ac pace frustra oblata, eum capit, et detracta rebelli imperatoria veste, noluit illum vita privare.
 
 
-[0845B] {#pl.7.0845b}
+[845B] {#pl.7.845b}
 30-32. Melior nihilo propterea factus, alias struxit Constantino insidias. Sed iis a Fausta detectis, spadonem pro Constantino obtruncat. Quapropter tanti sceleris poenas suspendio solvere cogitur. Galerius interim ut magnos in vicennalium suorum celebratione sumptus facere posset, omnes intolerandis obruit vectigalibus. Maximini porro, qui se Caesarem tertio loco nominari molestissime ferebat, victus contumacia, tollit Caesarum nomen, seque, et Licinium Augustos nuncupat, et Maxentium atque Constantinum Augustorum filios. At Maximinus ei rescripsit se in campo Martio imperatorem fuisse salutatum.
 
 
-[0845C] {#pl.7.0845c}
+[845C] {#pl.7.845c}
 33-35. Agebat tunc Galerius decimum octavum imperii sui annum, cum horrenda plane et insanabili in inferiori genitalium parte plaga percutitur. Morbum hunc Cecilius noster, et remedia per annum integrum inutiliter adhibita, fuse describit. Ibi vero edictum exhibet, quod ab eodem Galerio, jam jam deficiente, in christianae religionis gratiam, et ut Deum placaret, datum est. Eo autem Nicomediae promulgato, Donatus cum aliis christianis confessoribus e carcere eductus est. Galerius vero conjuge sua et filio in Licinii manum traditis, horribili tabe consumptus moritur.
 
 
-[0845D] {#pl.7.0845d}
+[845D] {#pl.7.845d}
 36-37. Tum Maximinus accepto mortis ejus nuntio, ut provincias omnes ad fretum usque Chalcedonicum facilius sub ditionem suam subjungeret, censum tollit, atque in Bithyniam ingreditur. Oborta exinde ipsum inter ac Licinium discordia, ire ad arma jam parati erant: sed pacem in hoc ipso freto certis conditionibus fecere. Rebus ita compositis, Maximinus securior inde regressus, animum ad cruciandos christianos appulit. Jussit itaque eis effodi oculos, et manus amputari, statimque novos in provinciis instituit deorum suorum pontifices, qui eosdem Christi discipulos ad impia sacrificia facienda cogerent. Ab ea tamen christianorum persecutione litteris Constantini deterritus, dissimulavit quidem, sed sinebat illos occulte maris undis submergi. Ad haec vero, ut eos necaret fame, aut prohibitis escis contaminaret, primus omnium praecepit cuncta animalia, quibus vescimur, ad deorum aras immolari, et omnia ad victum necessaria delibari, aut sacrificari, aut perfundi mero. Denique tantis tributis non modo christianos, sed caeteros omnes oppressit; ut inde exorta fame, et omnibus, quae Diocles et Herculius reliquerant, abrasis, solum vitae usum, more latronum, hominibus pro magno dederit beneficio.
 
 
-[0846A] {#pl.7.0846a}
+[846A] {#pl.7.846a}
 38-42. Ea autem tamque effrenata erat, descripta a Cecilio, illius libido; ut nullius ingenuae foeminae, aut virginis, nisi ob deformitatem, tuta esse potuerit integritas. Nuptiarum praeterea omnium ille praegustator, corruptas a se virgines servis, atque violatas ab aliis primarias mulieres, in matrimonium cuivis petenti concedebat. Recusantibus vero vis allata ab stipatoribus suis, plerisque omnibus Gothis, quorum opera Romanos et orientem ludibrio habuit. Quin etiam improbus vir Augustam, nuptias ejus deprecantem, huc illucque cum matre sua projecit in exilium. Ejus autem amicas falso condemnavit adulterii. At tres potissimum ex iis nobiles foeminas recenset Cecilius, quae a quodam Judaeo hujus criminis immerito accusatae, ad supplicium inter cuneos armatorum deductae sunt. Impudens vero calumniator Judaeus postea patibulo affixus, earum innocentiam palam quidem declaravit, sed tardius. Maximinus porro Diocletiano, Augustam in Syriae solitudines relegatam, variis legationibus sibi remitti postulanti, semper denegavit. Eodem porro tempore imagines et statuae Herculii et Diocletiani adhuc viventis, jubente Constantino, evertuntur. Quamobrem Diocletianus intolerabili dolore inde percitus, vitamque exosus, mortem sibi et fame conscivit, et angore.
 
 
-[0846C] {#pl.7.0846c}
+[846C] {#pl.7.846c}
 43-44. Ex omnibus itaque Dei adversariis solus supererat Maximinus, qui cum Licinii sororisque Constantini sponsalia suspecta omnino haberet, legatis Romam missis, foedus cum Maxentio, nihil magis in votis habente pepigit. Romae autem tunc hic morabatur, et bellum eidem Constantino indixerat. Verum ubi cum hoste praelio decertandum fuit, tunc quodam territus oraculo, pedem extra Urbem ferre minime ausus est. Duces itaque misit, qui majoribus, quam Constantinus, copiis instructi, primo impetu praevaluerunt. Confirmato tamen Constantinus animo, milites propius ad Urbem e regione pontis Mulvii admovit, ac viso coelesti crucis signo, atque in scutis notato, in certamen descendit, quo paribus animis pugnatum. Nuntiatur id Romae, fitque seditio; increpatur Maxentius, et in Circensibus ludis Constantinum vinci non posse conclamatur. His clamoribus permotus Tyrannus, et responso ex libris Sibyllinis accepto, procedit in aciem, pugna recrudescit, terretur ille, et fugatur, ac dum elabi connititur, e ponte deturbatur in Tiberim. Victor autem Constantinus in urbe Roma cum summa laetitia exceptus, titulo primi nominis a Senatu decoratur. At Maximinus, his etsi summo non sine dolore auditis, non potuit a conviciis jocisque plane intempestivis abstinere.
 
 
-[0847A] {#pl.7.0847a}
+[847A] {#pl.7.847a}
 45-47. Constantinus autem res in Urbe composuit, venitque Mediolanum. Ibi dum sororis suae cum Licinio nuptiae conficerentur, Maximinus exercitum suum ex Syria in Bithyniam, saeviente hyeme, deduxit, sed prorsus debilitato agmine. Fretum nihilominus trajecit, et redegit in ditionem Byzantium post undecim obsidionis dies, ac paulo post Heracleam. Accurrit autem Licinius, et Adrianopolim praetergressus, obviam illi venit, imparibus tamen copiis. Itaque futurum, prope diem, praelium cum cerneret Maximinus, votum de christianis, si victor esset, exstinguendis Jovi suo vovit. Licinius vero proxima ante pugnam nocte quiescens, ab Angelo didicit precem, qua facta, hostes vinceret. Tum Maximinus castra movit, ac Licinium, cum quo collocutus erat, aspernatus, ad pacem ferri numquam potuit. Pridie igitur kalendas Maii ad manus venerunt, ac milites Liciniani primo impetu invadunt in hostes. Nec minor ab eis in ipsummet Maximinum, precibus ac donis illos sollicitantem, fit impetus, isque ad suos refugere cogitur. Interim acies ejus caeditur impune, ac pars una exercitus prostrata, atque altera in fugam versa est. Victus itaque Maximinus, abjecit regalem purpuram, ac sumpta servili veste, Nicomediam citissime confugit. Inde uxore liberisque suis raptim abductis, cum paucis comitibus venit in Orientem, ac collectis ex fuga militibus, substitit in Cappadocia, ubi resumpsit purpuram.
 
 
-[0847C] {#pl.7.0847c}
+[847C] {#pl.7.847c}
 48. Paucis autem post hanc pugnam diebus Licinius exercitum suum trajecerat in Bithyniam. Ipse vero Nicomediam ingressus, gratias primum Deo, cujus ope vicerat, retulit, ac deinde idibus Junii solemne edictum pro instauranda religione christiana proposuit, quemadmodum hic a Cecilio nostro exhibetur. Hortatus est insuper ut christianorum conventicula pristinum restituerentur in statum. Atque ita pax christianae Ecclesiae post decem persecutionis annos, et menses aliquot reddita fuit.
 49. Post haec vero Licinius Maximinum ex Tauri montis facibus expellit, ac Tarsum, quo confugerat, terra marique obsidet. Territus Maximinus, ac refugio saluteque sua desperatis, hausit venenum. Sed cibo et vino cum prius sese ingurgitasset, per dies quatuor maximis praecordiorum doloribus ad rabiem usque percitus, ac Christo frustra invocato, nocentem spiritum detestabili mortis genere efflavit.
 
 
-[0847D] {#pl.7.0847d}
+[847D] {#pl.7.847d}
 50-51. Hunc ergo, inquit auctor noster, in modum exstincti sunt universi christianae religionis persecutores, quorum nulla prorsus nec stirps, nec radix remansit. Licinius quippe Valerium, et Candidianum a Valeria adoptatum, Severianum Severi filium, atque octennem Maximini filium, filiamque ejus septennem, Candidiano desponsam, jussit interfici. Valeria vero, quae Candidianum secuta, post necem ejus fugerat, Thessalonicae tandem comprehensa, capite cum matre sua ob pudicitiam et conditionem plexa est.
 
 
-[0848A] {#pl.7.0848a}
+[848A] {#pl.7.848a}
 52. Porro autem Cecilius profitetur se ea omnia, sicuti gesta sunt, mandasse litteris, ne interiret eorum memoria, aut ab aliis deinceps Scriptoribus veritas corrumperetur. Tum omnes, ac nominatim Donatum adhortatur, ut aeternas, propter exstirpatos christianorum persecutores, et redditam Ecclesiae pacem, agant Deo gratias, eumque precentur, ut florentes Ecclesias perpetua quiete custodiat.
 
 ### ARTICULUS II.
@@ -156,88 +155,88 @@ ARTICULUS II.
 De hujus libri manuscripto codice, quam imperfectus sit, et quam foede a librario latinae linguae penitus ignaro corruptus.
 
 
-[0848B] {#pl.7.0848b}
+[848B] {#pl.7.848b}
 Iniqua plane fuit hujus libelli, sicuti et aliorum quam plurimorum fortuna. Per plurima enim saecula in bibliothecarum angulis sepultus, neminique cognitus, cum blattis et tineis luctatus est. Sed anno tandem 1678 vir clarissimus D. Foucault, tum in Aquitania regius quaestor, nunc vero Comes Consistorianus, manuscriptum illius codicem invenit in Moissiacensi olim ordinis sancti Benedicti monasterio, seu Abbatia mille monachorum, quae jam a pluribus annis a canonicis, ut aiunt, saecularibus incolitur. Nulla vero, vir eximius interposita mora, illum aliosque complures ibi repertos, transmisit ad illustrissimum virum Joannem Colbertum regni administrum, qui pro summo suo in litteras studio hunc cum aliis undique conquisitis jussit in sua bibliotheca reponi. Paruit itaque nobilissimi viri mandatis Stephanus Baluzius, qui tum ditissimae illi bibliothecae praeerat, atque anno subsequente 1679, hunc de mortibus persecutorum librum ex illo unico codice typis edi curavit.
 
 
-[0848C] {#pl.7.0848c}
+[848C] {#pl.7.848c}
 Monitos autem nos ille fecit huncce ipsum codicem esse quidem integrum, sed mendis infectum pluribus, eumque ab annis circiter octingentis ab imperita manuscriptum videri. Sed quia plures novis illius editionibus postea praepositi; conquesti sunt negatam sibi fuisse ejusdem codicis, vel semel quidem inspiciendi facultatem, nos idcirco breve illius specimen, quo ab omnibus cujus formae et aetatis sit, agnoscatur, hujusce dissertationis initio exhibendum esse censuimus. Nobis autem illius, jubente illustrissimo abbate Colberto, copiam fecet D. Carolus Duchesne, Colbertinae bibliothecae nunc praefectus, vir omnibus utique non minus pietate quam doctrina commendandus.
 
 
-[0848D] {#pl.7.0848d}
+[848D] {#pl.7.848d}
 In illo autem Colbertini codicis specimine jussimus accuratissime excudi integram pene primam illius paginam, iisdem omnino expressam litteris et characteribus, quibus totus ipse a scriba exaratus est. Quae vero in secunda et tertia linea cernes omissa, haec glutinoso quodam corpore superinducto deleta legi non possunt. Breviores vero ejusdem paginae hiatus facti sunt putredine et tabo, quibus discissae sunt extremae illarum partes. In aliis quoque nonnullis hujusce libri locis aliae lacunae, his plane similes, eamdemque ob causam reperiuntur. At haec semel saltem observanda esse idcirco duximus, quia secundae et aliis deinceps hujus libri editionibus praepositi, cum harumce lacunarum spatium scire non potuerint, in eo conjecturis suis replendo inutilem fere semper posuerunt operam.
 
 
-[0849A] {#pl.7.0849a}
+[849A] {#pl.7.849a}
 Praeterea ex hoc specimine animadvertere poteris haec verba; Serius quidem, sed graviter, ac digne, in omnibus ad nostram usque editionibus omissa fuisse. Nulla autem hujus praetermissionis mentio ullibi facta est. Sed animum satis non attenderunt unicum in eo subesse librarii errorem, quod seruit, pro serius, ultima littera s in t mutata, scripserit. Nemo autem non videt quantum haec verba Cecilii instituto necessaria sint, et subsequentibus connectantur.
 
 
-[0849B] {#pl.7.0849b}
+[849B] {#pl.7.849b}
 Paulo post in editis legitur: Et eumdem mortem digna ultione superbis et impiis ac persecutoribus inrogare. Sed haec gratis ficta sunt. In manuscripto enim codice nihil aliud scriptum videtur, nisi et eumdem judicem digna judice (aut digno judicio), supplicia impiis ac persecutoribus inrogare. Nihil quippe aliud in codice scriptum videtur, et haec sane verba ad auctoris propositum satis aperte conducunt.
 Quaedam vero, sed pauca quidem in hoc libro occurrunt, quae librarius adjecit, nisi aliqua iis a Cecilio praeposita omisisse dicatur. Talia profecto sunt haec verba: Ab hoc capite suos persequi (Cap. 26) , quae nullam cum antecedentibus aut subsequentibus habent connexionem. Caetera porro in eo codice quaecumque aut dempta, aut addita, aut transposita fuerunt, haec ne eadem repetamus, suo loco annotabuntur.
 
 
-[0849C] {#pl.7.0849c}
+[849C] {#pl.7.849c}
 At longe plurima toto passim in eodem codice ostendemus loca, quae non solum librarii, ut adsolet, aut oscitatione ac negligentia, aut nimia scribendi festinatione, sed magna etiam linguae latinae ignoratione depravata sunt, penitusque corrupta. Visne quibusdam saltem exemplis id tibi nunc probari? Animum, quaeso, ad haec verba adverte, quibus Cecilius de nobilibus foeminis, etsi innocentibus, ad supplicium tamen ductis sic loquitur: « Ne impetu populi de carnificum manibus raperentur, promoti militari modo instruc tibile mens essagitari persequuntur (cap. 40) . » Quis autem primis latinae linguae elementis imbutus, ita umquam scribere potuit? Nec magis sanus est alius Cecilii nostri locus, ubi de inhumanis Maximini imperatoris exactionibus sic disputat: « Armentorum, ac pecorum greges ex agris rapiebantur ad sacrificia cotidiana, quibus eos adeo corruperat, ut aspernarentur annonam, et effundebant passim sine delictu, sine modo culites universos, quorum numerus ingens erat, pretiosis vestibus nummis expungerent (cap. 37) . »
 
 
-[0849D] {#pl.7.0849d}
+[849D] {#pl.7.849d}
 Tertium, si lubet, exemplum addemus, inde desumptum, ubi de Herculio, Galerii filii sui insaniam timente, haec scribuntur: « Urbe munita, et rebus ceptis inimicis diligenter instructis proficiscitur in Galliam (cap. 27) . » Summam denique librarii imperitiam evidentissime probant alia verba ab illo in hunc modum transcripta: « Cessere Phillides, cirona, metonius melamphius (cap. 33) . » Ibi enim Cecilius citat illud Virgilii carmen: thrfore; Cessere magistri Phillyrides Chiron, Amythaoniusque Melampus. (Lib. III Georgic., in fin.)
 
 
-[0850A] {#pl.7.0850a}
+[850A] {#pl.7.850a}
 Cum igitur unicus ille Ceciliani libri codex, tot tantisque mendis infectus, hactenus repertus fuerit, nonne ingenue fatendum est huncce librum, tam imperita manu descriptum, ad nos nec incorruptum, nec plane integrum pervenisse? Scimus quidem non parum laboris a doctis quibusdam viris insumptum, ut his omnibus vulneribus mederentur. Sed nihil aliud saepius protulerunt, nisi meras conjecturas, easque sic incertas, et a se invicem discrepantes, ut nullus asserere audeat utrum aliquis, aut quis ex illis veram invenerit auctoris nostri lectionem. Aliis igitur codicibus, Colbertino emendatioribus, aut uno saltem alio iisdem mendis carente opus est; ut hic Cecilii nostri liber pristinae et integrae sanitati restituatur.
 
 ### ARTICULUS III.
 
 
-[0850B] {#pl.7.0850b}
+[850B] {#pl.7.850b}
 ARTICULUS III.
 De vero genuinoque hujus libri titulo et argumento.
 Quis sit hujus libri titulus non aliunde profecto certius cognoscere possumus, quam ex eo, qui solus, uti diximus, superest, Colbertino codice. At in eo inscribitur Lycii Cecilii liber de mortibus persecutorum. Qui autem publicandis illius editionibus praefuerunt, persuasum utique habentes hunc ipsum esse librum, quem Hieronymus (Catalog. Script. Eccles., p. 121) a Firmiano Lactantio de persecutione compositum testificatur, huic titulo addiderunt utrumque Firmiani Lactantii nomen. Nec defuit etiam, qui pari auctoritate duplicem illam inscriptionem, et in manuscripto codice, et ab Hieronymo notatam de mortibus persecutorum, aut de persecutione suis in hunc librum commentariis conjunxerit. Sed nulli unquam licuit libri, a se non compositi, titulum mutare; nisi ipso Sole meridiano clarius ostendat eum ab infidelibus corruptum fuisse librariis. At quia nemo hactenus, ut infra dicetur, demonstravit an depravatus sit libri, quo de agitur, titulus, is talis procul dubio debuit retineri, qualis in illo Colbertino codice exhibetur.
 
 
-[0850C] {#pl.7.0850c}
+[850C] {#pl.7.850c}
 Porro autem si libri hujus argumentum hacce illius, uti debuit, inscriptione explicatur, inde colligi potest toto hoc in libro de tyrannorum, qui primis Ecclesiae saeculis christianos crudeliter persecuti sunt, mortibus disputari. Non satis tamen distincte et enucleate intelligitur, quinam sint illi, an omnes, an aliqui tantum Ecclesiae christianae persecutores. Decem quippe illius persecutiones ab Eusebiani chronici auctore, Paulo Orosio, Sulpicio Severo, et aliis enumerari solent. Eas vero Augustinus non tam sua, quam caeterorum omnium aetatis suae Scriptorum, opinione sic recenset: « Primam persecutionem computant, a Nerone quae facta est; secundam a Domitiano, a Trajano tertiam, quartam ab Antonino, a Severo quintam, sextam a Maximino, a Decio septimam, octavam a Valeriano ab Aureliano nonam, decimam a Diocletiano et Maximiano. » At Cecilius quatuor ex his decem persecutionibus penitus omisit, eas videlicet, quas Augustinus et alii a Domitiano usque ad Decium motas fuisse testificantur. Cur autem tam altum ejus fuerit de illis silentium, si postules, hanc tibi ipsiusmet verbis reddemus rationem: « Nullos inimicorum impetus passa tunc Ecclesia, manus suas in orientem occidentemque porrexit. » Jam vero non quaerimus an id verum sit: sed inde certo planeque colligitur Cecilii propositum in hoc libro non fuisse de omnium omnino Ecclesiae persecutorum, sed plurium dumtaxat mortibus disserere, de iis videlicet, qui sua propter scelera, sicut ille in hujus libri et fine et initio declarat, ac propter immanissimam in christianos saevitiam, poenas miserabili exitu dederunt.
 
 
-[0851B] {#pl.7.0851b}
+[851B] {#pl.7.851b}
 Neque etiam constituerat eodem prorsus modo de iis ipsis disputare, quorum mortem describit. De primis si quidem a Nerone usque ad Diocletianum tanta brevitate, quinque post libri sui exordium capitulis disserit; ut eos levissime dumtaxat attingere voluisse videatur. Maximam enim vero libri partem consumit in ultimorum Ecclesiae persecutorum Diocletiani, Herculii, Galerii, Severi, Maxentii, et Maximini horrenda tam in christianos, quam gentiles crudelitate, aliisque eorum sceleribus explicandis, propter quae meruerunt miserrima morte puniri.
 Non alius itaque in hocce libro conficiendo Cecilii scopus fuit, quam praemissa persecutionis a primis illis imperatoribus in christianos commotae, illorumque interitus brevissima enarratione, fusius explicare posteriorum in eosdem christianos immanem saevitiam, nefanda ipsorum crimina, mortem funestam, ac quomodo iis tandem divina ultione exstinctis, Ecclesia Christi mirabilem plane egerit triumphum. At certe nemo est, nullis praejudiciis praeoccupatus homo, qui non fateatur verum genuinumque videri hujus libri titulum de mortibus persecutorum, cui nihil addi unquam debuit.
 
 ### ARTICULUS IV.
 
 
-[0851C] {#pl.7.0851c}
+[851C] {#pl.7.851c}
 ARTICULUS IV.
 Quibus rationibus ad hunc librum scribendum Cecilius impulsus fuerit, ac quo tempore illum in lucem protulerit.
 
 
-[0851D] {#pl.7.0851d}
+[851D] {#pl.7.851d}
 Duas Cecilius profert rationes, quibus ad hunc librum scribendum impulsus fuit (cap. 52) . Prima est, ne memoria tantarum rerum interiret, id est, poenarum et interitus, quibus tyranni, et christianae religionis persecutores, miserabiliter vitam finierunt, ac quomodo iis, uti mox dicebamus, aequissimo Dei judicio de medio sublatis, triumphans Christi Ecclesia pacem majoremque, quam antea, splendorem recuperavit.
 Secunda ratio est, ut si quis horumce tyrannorum historiam scribere deinceps voluisset, ab eo veritas non corrumperetur, vel peccata illorum, uti ipsemet Cecilius ait, adversum Deum, vel justitiam Dei adversus illos reticendo. Ex utraque autem illa ratione colligi potest pro certo Cecilium habuisse hujusmodi historiam, a nullo saltem christiano scriptore ad sua usque tempora aut compositam, aut juris factam fuisse publici.
 
 
-[0852A] {#pl.7.0852a}
+[852A] {#pl.7.852a}
 Quid ergo, inquies, nonne multi acta Martyrum, et christianae religionis apologias in vulgus antea, nec semel emiserant? At certe haec scribi ab illis non potuerunt; quin enarraverint tyrannorum flagitia, scelera, feritatem, immanitatem, et poenas gravissimas, quas tantis criminibus debitas, funesta morte vindici Deo dederunt. Numquid igitur Cecilius id ignorabat? Minime quidem: sed negat tantummodo editam hactenus fuisse peculiarem quamdam de persecutorum praecipue ultimorum crudelitate, sceleribus, et morte historiam, aut eam suas venisse in manus. Nec mirum sane; quandoquidem hunc ille librum paulo post Maximini imperatoris necem se composuisse significat. Sed hujus scriptionis tempus accuratius investigandum est.
 
 
-[0852B] {#pl.7.0852b}
+[852B] {#pl.7.852b}
 Primum itaque constat nunc Cecilii librum nuncupari Donato Confessori, qui sub initio persecutionis, a Diocletiano excitatae, detrusus in carcerem, plurimaque per sex annos tormenta propter christianae religionis professionem perpessus, inde tandem, ac post datum a Galerio moriente in ejusdem religionis gratiam edictum anno 311 liberatus esse perhibetur.
 Deinde vero auctor noster (cap. 43 et 50) adseverat Maximinum imperatorem tyrannorum omnium, qui christianos vexaverunt, postremum fuisse. Nec minus perspicue ab illo traditur hunc, aliosque omnes christianae Ecclesiae inimicos et persecutores sic fuisse debellatos, et divina ultione profligatos: ut nulla eorum aut stirps, aut radix, vel sicut Eusebius loquitur: μὴ γένος, μὴ σπέρμα, μηδέτι λείψανον, nec genus, nec soboles, nec ullum nominis eorum vestigium (Euseb. Orat. de laudib. Constant. c. 9, p. 629) , in terra amplius remanserit. Ad haec vero, in hujusce libri exordio et fine non sine summa grati animi testificatione palam praedicat redditam christianis pacem, Christique Ecclesiam in pristinum restitutam esse statum atque splendorem. Atqui Maximinus anno Christi 313, aut ad summum 314, mortuus est. Praeterea Cecilius de Licinio loquitur et Constantino, adhuc foedere et amicitia conjunctis, ac nullam obortarum inter utrumque simultatum vel minimam ullibi fecit mentionem. Denique nullibi Licinium in persecutorum Ecclesiae numero posuit: immo vero haud obscure significat ipsum favisse christianis, et integrum refert edictum, quod in eorum gratiam mense januario anno 313, ab illo datum esse memoratur. Post hunc igitur annum, et priusquam idem Licinius in christianos saevire coepisset, hic liber a Cecilio, nisi nos ipse fallat, editus est. Verumenimvero si Eusebiani chronici auctori et aliis, quos alibi citavimus (Dissertat. in Lactant., cap. 4, art. 1) , Scriptoribus fides habenda sit, Licinius christianos ex palatio suo anno 319, aut 320 ejecit, atque inde eruditiores critici ducunt persecutionis ab eo excitatae initium. Cecilius itaque intra hujus 313 et 320 anni spatium, hunc librum composuit.
 
 
-[0853A] {#pl.7.0853a}
+[853A] {#pl.7.853a}
 Quo autem praecise anno manum ultimam ei imposuerit, dictu sane difficilius. Scriptum namque Sozomenus (Lib. I Histor. Eccles., cap. 7, p. 408) , reliquit Licinium post Cibalensem pugnam, qua anno 314 mense octobri a Constantino, illius tunc hoste, victus est, mutato prorsus animo, christianos eorumque sacerdotes ideo variis poenis afflixisse; ut eidem Constantino ipsorum fautori crearet molestiam. Tunc ergo coepit in illos grassari. Quin etiam Eusebius (Lib. I de Vita Constant., cap. 5, p. 446) nobis exhibet orationem a Licinio ante Cibalense illud praelium habitam, qua militibus edixit deos, quos hactenus coluerant, si victoriam darent, ab omnibus fore semper honorandos; secus vero, colendum Constantini Deum. Verum inde non conficitur tunc motam ab illo fuisse publicam in christianos persecutionem, sed potius eum ancipiti adhuc haesisse animo quam religionem aut rejiceret, aut tueretur. Quid vero, quod haec privata Licinii facta Cecilio, qui longius aberat, latere potuerunt?
 
 
-[0853B] {#pl.7.0853b}
+[853B] {#pl.7.853b}
 At certe ille ipse aperte declarat post supra memoratum Licinii edictum anno 313, pro christiana religione datum, subsecutam esse mense augusto vel septembri, Maximini et Candidiani mortem. Tum deinde narrat, illo mortuo, Valeriam Diocletiani filiam, cum matre sua Prisca per varias provincias, plebeio cultu, quindecim mensibus vagantem errasse, et utramque postea capitis damnatam (C. 48, et seqq.) . Mortuae itaque sunt circa finem anni 314, ut infra fusius explicabitur. Nondum ergo hic liber in lucem tunc prodierat. At cum ibi finiatur, nonne inde haud immerito concludi potest illum a Cecilio hoc ipso tempore profectum, cum nihil adhuc, nec de Cibalensi praelio, nec de excitata a Licinio in christianos persecutione quidquam comperti habuisset. Ab eo itaque hic liber circa finem anni 314, aut paulo post scriptus videtur.
 
 ### CAPUT II.
 
 
-[0853C] {#pl.7.0853c}
+[853C] {#pl.7.853c}
 CAPUT II.
 De libri hujus auctore, et Donato Confessore, cui nuncupatur, ac de tribus judicibus, quorum jussu variis ille propter Christi confessionem suppliciis affectus est.
 
@@ -245,199 +244,199 @@ De libri hujus auctore, et Donato Confessore, cui nuncupatur, ac de tribus judic
 ARTICULUS PRIMUS.
 
 
-[0853D] {#pl.7.0853d}
+[853D] {#pl.7.853d}
 Proponuntur argumenta, quibus plurimi hunc librum Firmiano Lactantio vindicari posse putaverunt.
 Libri hujus titulus, a nobis qualis in unico codice Colbertino describitur, talis omnino repraesentatus, apertissime prodit Lycium, sive Lucium, littera y pro u, sicut adsolet, posita, Lucium inquam Cecilium ipsius revera esse auctorem 1 . At quis ille sit, in dubium haud immerito vocari potest. Nemini etenim, veterum historiis vel mediocriter imbuto, incompertum est clarissimam olim apud Romanos fuisse Caeciliorum gentem, ex qua omnes, quotquot orti essent, nomen accipiebant Caecilii, addito, ut a se invicem distinguerentur, agnomine aliquo, et aliquando etiam cognomine. Pluribus quoque post stabilitam religionem christianam commune fuit Caecilii nomen. Palam siquidem fecimus quemdam in Minucii Felicis Octavio introduci Caecilium, qui rejectis ethnicorum religionibus, quas defendere frustra conatus fuerat, christianam lubentissime suscepit (Dissertat. in Minuc. cap. 1, art. 3) . Alium adhuc Hieronymus (Catal. Script. Eccles. cap. 67, pag. 119) , memorat Caecilium Africanae ecclesiae presbyterum, a quo Cyprianus, Carthaginensis Episcopus, ad christianam fidem adductus, sumpsit ipsum idem Caecilii cognomentum. Denique in pluribus ejusdem Cypriani epistolis nomen Caecilii inscriptum legimus (Cyprian. Epist. 7, 57, 63, 67, 70) .
 
 
-[0854B] {#pl.7.0854b}
+[854B] {#pl.7.854b}
 A quamvis hi aliique bene multi, doctrina et pietate insignes, nomen illud sortiti sint; Baluzius tamen, quem alii plerique omnes sequuntur, sibi visus est certo et perspicue deprehendisse Lucium Caelium, seu Caecilium Firmianum Lactantium hujus libri, non secus atque aliorum, de quibus disputavimus, esse auctorem ac parentem. Persuasum autem id ita habuit; ut ullo absque scrupulo in prima libri hujus editione, et alii in subsequentibus, quatuor illa Lucii Caecilii Firmiani Lactantii nomina praefixerint. Neque eum vel minimum quidem morata sunt omissa in veteri et unico codice Colbertino duo posteriora vocabula, quibus Lactantius a caeteris omnibus, Caecilii, sive Caelii nomine appellatis, proprio quasi quodam charactere discernitur. Nam ea, inquit, ab oscitante librario, sicuti Sirmondus ad Sidonium in simili causa annotavit, praetermissa sunt.
 
 
-[0854C] {#pl.7.0854c}
+[854C] {#pl.7.854c}
 Tribus autem argumentis ad hunc librum Lactantio vindicandum, et illius nomini haud dubitanter inscribendum se inductum fuisse significat. Primo etenim, ubi Hieronymus genuina Firmiani Lactantii opera enumerat, in eorum numero ponit, de persecutione librum unum. At is ipse est, ait Baluzius, de quo agitur (Baluz. Not. in hujus lib. titul. Hieronym. Catal. Script. Eccles. cap. 80, pag. 121) .
 Secundum vero argumentum ille duxit ex hujusce libri stylo, qui ipsi omnino Lactantianus visus est. Et id quidem confirmat Virgilii versibus, qui huicce libro, quemadmodum genuinis Lactantii operibus, interseruntur.
 
 
-[0854D] {#pl.7.0854d}
+[854D] {#pl.7.854d}
 Tertium denique rationis nomentum ab eo petitur ex variis loquendi modis, qui in hoc, sicut in aliis Lactantii libris ad verbum leguntur.
 Tantis porro tamque manifestis, ut ille opinatur, rationibus illud dumtaxat opponi posse putavit, quod Lactantius in vulgatis librorum suorum editionibus non Cecilius, sed Caelius vocatur. Sed respondet tam levis momenti esse hanc difficultatem, ut neminem prorsus movere debeat. In Colbertino enimvero 507, variorum Lactantii librorum codice nuncupatur Cecilius, in aliis vero duobus 1003 et 1495, nec non in vetustissimo Oxoniensi illud aliudque praenomen omittitur, et simpliciter appellatur Firmianus Lactantius. Verumtamen duabus postea hujusce de persecutorum mortibus libri editionibus Oxoniensi et Cantabrigiensi praefecti, hac Baluzii responsione minime permoti, illius titulo nomen Caelii, non Cecilii praeponi voluerunt.
 
 
-[0855A] {#pl.7.0855a}
+[855A] {#pl.7.855a}
 Haec porro omnia, nec plura sunt rationum momenta, quibus Baluzius, aliique eruditi homines, hunc librum Firmiano Lactantio tribuere hactenus conati sunt. Ea autem sic retulimus, ut nihil plane eorum viribus detractum, sed aliquid potius auctum fuerit. At tametsi illa Baluzio aliisque ferre omnibus validissima videantur; aliter tamen Baudrio visum fuit (Baudr. not. in cap. 1 et 2) , sed cur, quave ratione, ille non explicavit. Quo autem sumus animi candore et ingenuitate, dissimulare non possumus plura, et longe majoris, quam superiora, roboris nobis suppetere argumenta, quae non minimum dubitandi locum praebeant utrum hic liber a Firmiano Lactantio sit revera compositus. Candido autem ac simplici more nostro ea proponemus; quo omnes, depositis omnibus praejudiciis, facilius intelligant quid de hujus libri auctore certius statuendum sit.
 
 ### ARTICULUS II.
 
 
-[0855B] {#pl.7.0855b}
+[855B] {#pl.7.855b}
 ARTICULUS II.
 Proferuntur argumenta ex hujus libri titulo desumpta, quibus confici posse videtur Firmianum Lactantium non esse illius auctorem.
 Primam dubitandi rationem an hic liber Lactantio Firmiano tribui debeat, ipsiusmet titulus nobis suppeditavit. Duae enim sunt illius partes, quarum prima auctoris nomen, secunda ejusdem libri argumentum nobis exhibent. Atqui utraque pars demonstrat Firmianum Lactantium non esse ejus auctorem. Non aliud quippe in eo nomen, nisi Lucii Cecilii inscribitur. Lactantius vero quatuor his nominibus Lucius Caelius, sive Caecilius Firmianus Lactantius appellatus est. At clarissimus vir Christophorus Matthaeus Pfaffius nos admonuit in vetustissimis codicibus operum ejusdem Lactantii Bobiensi et Oxoniensi, in octo Taurinensibus, in Ambrosiano, Mutinensi, et duobus Florentinis utrumque Lucii Caelii, sive Caecilii praenomen penitus omitti. Ad Gallicanos autem codices quod spectat, in regio codice olim Puteano, ab annis 700, aut 800 scripto hic divinarum Institutionum titulus est: Firmiani Lactantii de falsa religione. Postea: Incipit liber secundus Lactantii Firmiani. Et in fine: Caeli Firmiani Institutionum . . . explicit. Ad calcem vero libri de Ira Dei legitur: Caecili Firmiani de ira . . . explicit; et libri de Opificio Dei: Caecili Firmiani . . . explicit. In altero regio codice, quondam Floriacensi ab annis circiter 900 exarato: Incipit liber Firmiani Institutionum, etc., atque in margine eadem manu: Caelii Firmiani de religione; et in fine, L. Caeli Firmiani, eodemque modo ad libri tertii, quarti et quinti calcem. Plures adhuc sunt in Colbertina bibliotheca codices, sed longe recentiores, uti in nostra de librorum Lactantii dissertatione exposuimus. At unus tantum haec quatuor Lucii Caecilii Firmiani Lactantii nomina exhibet.
 
 
-[0856A] {#pl.7.0856a}
+[856A] {#pl.7.856a}
 Videsne integrum Caecilii nomen in solo Colbertino codice scriptum? In Puteano enim legitur Caeli et Caelii, et duobus aliis in locis Cecili: sed librarius in his nominibus scribendis alicubi certe erravit. Quis autem dixerit unius codicis aut titubante, aut errante librarii manu exarati, et recentissimi alterius auctoritatem caeteris longe pluribus et vetustioribus et melioribus esse anteponendam? Nonne ergo inde concludi recte potest in dubium saltem jure merito vocari utrum Caecilii aut Cecilii nomen unum ex his quatuor sit, quibus Lactantius vocatur. Atqui si id incertum est, hinc plane conficitur in libri de mortibus persecutorum titulo unum dumtaxat ex illis quatuor, nimirum Lucius, certo inveniri. Nam secundum, videlicet Cecilius, anceps saltem, uti diximus et dubium est. Duo autem posteriora, scilicet Firmianus Lactantius, plane absunt. Qua ergo ratione hic liber tanta securitate in ejus editionibus potuit quatuor Lactantii nominibus inscribi?
 
 
-[0856B] {#pl.7.0856b}
+[856B] {#pl.7.856b}
 Sed agedum, et dic, quaeso, quid prohibet quominus stemus codicis nostri titulo, ac credamus Lucium aliquem Cecilium esse illius libri auctorem? Nonne satis perspicue ostendimus plures sane, nec ignobiles quidem fuisse viros, qui eodem Cecilii nomine sunt appellati, et eadem qua auctor noster aetate vixerunt? Nulla autem certa ratio proferri potest, cur hic liber ab uno ex illis compositus non fuerit. Non magna igitur sine temeritate asseri potuit illum editum fuisse a Firmiano Lactantio, cujus haec duo nomina in libri hujus titulo inscripta non sunt, et tertium dubium saltem esse debet.
 
 
-[0856C] {#pl.7.0856c}
+[856C] {#pl.7.856c}
 At quis est, inquiunt, iste Lucius Cecilius? Sed ab his, qui id postulant, vicissim petimus quinam sint plurimorum, quorum unicum superest exemplar, librorum auctores, qui solo nomine eis praefixo nobis cogniti sunt. Numquid eis idcirco abjudicandae erunt genuinae commentationes, et adscribendae alteri, qui ex pluribus illorum nominibus unicum praetulerit?
 Ea itaque levissima profecto postulatione omissa, Baluzius aliique contendunt ab oscitante librario praetermissa fuisse in libri de mortibus persecutorum titulo duo Lactantii Firmiani nomina. Sed id nec ulla penitus ratione firmatur, nec quomodo fieri potuerit videmus. Nam is titulus minio et litteris, uti aiunt, majusculis exaratus est. Quis autem nescit majorem a librariis diligentiam in hisce titulis, et auctorum nominibus, quam in caeteris omnibus describendis adhiberi? Lento siquidem ac peculiari modo hasce litteras singillatim, nec calamo currente effingunt. Huc accedit, quod hic liber ab eo librario scriptus est, qui multa verba, a se primum depravata correxit. At certe titulum libri, si quid ipsi defuisset longe potiori jure emendare debebat.
 
 
-[0856D] {#pl.7.0856d}
+[856D] {#pl.7.856d}
 Fac tamen, si Deo placet, utrumque Lactantii Firmiani nomen a librario oscitante, et aliud cogitante, quod fieri vix aut ne vix quidem potuit, fuisse omissum. Numquid ille, ne libri hujus haud dubie venalis pretium perderet, titulum ejus numquam postea relegit? Numquid etiam ab alio aliquo numquam lectus est, qui illum omissorum nominum admonuit? Tunc enimvero illa, sicut in alio Lactantii codice factum vidimus, saltem in margine descripsisset.
 
 
-[0857A] {#pl.7.0857a}
+[857A] {#pl.7.857a}
 Sed similem, inquit Baluzius, praetermissionem Sirmondus in suis ad Sidonii libros animadversionibus annotavit. Sed quae illa sit non indicat. Numquid autem ea est a Sirmondo edita in hunc titulum: C. Solli Apollinaris Sidonii epistolarum liber primus. Ibi namque doctus ille vir observat, in quibusdam, non in cunctis codicibus, Modesti nomen additum. Sed ibidem continuo nos admonet nullam hujus posterioris nominis ullibi apud Sidonium fieri mentionem, nisi eo forsitan alludere videatur, ubi ad Oresium scribit, malle se Modestum, quam facetum existimari. Quis autem non videt hanc praetermissionem ab illa multum discrepare, quae in Ceciliani libri titulo fingitur? Modesti siquidem appellatio quintum erat, nec proprium Sidonii nomen, quod illi rarissime, et in quibusdam tantum manuscriptis codicibus attributum fuit. Quaerendus ergo alius libri alicujus titulus, in quo propria ac peculiaria auctoris nomina omittantur.
 
 
-[0857B] {#pl.7.0857b}
+[857B] {#pl.7.857b}
 Verum insurget fortasse aliquis, et urgebit ab eodem Sirmondo (Praefat. in Sidon. de propr. nomin.) insuper observari nobiliores, stante Romana republica, viros pluribus nuncupatos fuisse nominibus, quorum proprium illud erat, quod primum. Post reipublicae vero eversionem mos, inquit, inductus est; quo proprium cujusque nomen postposuerunt caeteris, aut aliunde pro arbitrio, ac saepius a propinquis affectibus deductum imposuerunt. Fatetur autem vir ille doctissimus in quibusdam librorum titulis a posteriore hoc more aberratum. Nam rei rusticae, verbi gratia, scriptor quatuor vocabatur his nominibus; Palladius, Rutilius, Taurus, Aemilianus. At quamvis hoc ultimo nomine tamquam proprio illum Isidorus (Init. lib. XVII Origin.) citaverit, a pluribus tamen Palladius tantum vocatur. Quatuor quoque erant Cassiodori nomina: sed nonnulli nomine Senator, quod epithetum esse arbitrabantur, plane rejecto, Cassiodorum simpliciter nuncupaverunt. Sed librariorum, pergit Sirmondus, brevitati studentium, negligentia proprium dumtaxat quorumdam auctorum nomen, quod quidem ultimum erat, illorum libris inscriptum fuit.
 
 
-[0857C] {#pl.7.0857c}
+[857C] {#pl.7.857c}
 Sed quid contra nos facit haec scita Sirmondi observatio? nos enim ibi monuit a festinantibus librariis omissa fuisse prima Auctorum nomina, ac scriptum tantummodo ultimum. At nunc non de primis agitur Scriptoris nominibus, sed de ultimis, quae a librario praetermissa jure vel injuria contendunt. Huc accedit quod Lactantius in nullo umquam librorum titulo, nec ab ullo umquam auctore Lucius, aut Lucius Cecilius tantum appellatus est. Quacumque igitur festinatione liber de mortibus persecutorum exaratus fingatur, illius titulo nomina Firmiani Lactantii potius quam Lucii Cecilii, scribi debuerant.
 
 
-[0857D] {#pl.7.0857d}
+[857D] {#pl.7.857d}
 Praeterea Sirmondus aperte declarat paucorum librariorum fuisse hunc ab eo notatum errorem. Atqui si paucorum est, numquid hinc ulli inferre licet eamdem fuisse oscitationem illius nominatim librarii, qui librum de mortibus persecutorum transcripsit? Sed dic, quaeso, cur ille potius, quam tot alii librarii, a quibus omnes aut aliquae separatim Lactantii commentationes descriptae sunt, duo praecipua ejus nomina omisit, et ex duobus aliis unum scripsit quod quidem, ut diximus, valde dubium est? Donec igitur id plane ostendas, nonne multo verisimilius, ne dicamus, certius est auctorem libri de mortibus persecutorum duobus tantummodo Lucii Cecilii nuncupatum nominibus, longe a Firmiano Lactantio diversum fuisse?
 
 
-[0858A] {#pl.7.0858a}
+[858A] {#pl.7.858a}
 Alios porro non magis audiendos putamus, qui instabunt Lactantium solo aut Firmiani, aut Lactantii, aut utroque hoc nomine saepius vocari. Nam cum utrumque illud nomen ei proprium fuerit, utroque, aut uno ex iis tantum a caeteris omnibus scriptoribus satis discernitur.
 
 
-[0858B] {#pl.7.0858b}
+[858B] {#pl.7.858b}
 Ad secundam vero tituli, quo hujusce libri argumentum continetur, partem si veniamus, inde sane rursus confici potest illum Firmiano Lactantio jure haud prorsus merito adjudicari. Nam his verbis de mortibus persecutorum, nec pluribus repraesentatur. Atqui nemo umquam aut ostendit, aut dixit compositum fuisse a Lactantio librum, quem de mortibus persecutorum inscripserit.
 Contra tamen Baluzius aliique contendunt hanc inscriptionem eamdem penitus esse, ac libri illius, quem Hieronymus (Catal. Script. Eccles. cap. 80, pag. 121) ab ipsomet Lactantio, non alio, quam simplici de persecutione titulo editum fuisse testificatur. Sed quo, amabo te, argumento id Baluzius, tanta, uti omnes norunt, eruditione praeditus, vel alii deinceps probavere? Nullo plane. Cur ergo? Numquid arbitrati sunt ita unum eumdemque esse de persecutione et de mortibus persecutorum librum; ut ad id demonstrandum nullo, ne minimo quidem, argumento opus sit? Sed quis eis illud asserentibus fidem statim habebit? Nobis certe videtur his titulis diversum omnino argumentum designari, quod quidem vario penitus modo tractari debuit. Qui enim de persecutione, christianorum videlicet, conficit librum, is procul dubio in illo explicare debet quae, et quanta ii pro religionis suae professione tormenta ac supplicia pertulerint, ac quomodo illam ad extremum usque spiritum, et crudelissimam internecionem fuerint tutati. Atqui haec describi potuerunt, tametsi nulla aut levissima de ullius persecutoris morte, aut publicis gentilium rebus fiat mentio. Contra vero Cecilius noster in libro de persecutorum mortibus simili plane modo de gentilium ac de christianorum vexationibus sermonem instituit. Deinde vero ab hujus libri exordio aperte declarat illum a se ideo editum, ut palam omnibus faceret, quibus poenis in eos christianorum persecutores coelestis judicis severitas vindicaverit, ac quomodo illi serius quidem, sed graviter ac digne debitas sceleribus suis poenas supremo persolverint Deo, qui in illis exstinguendis et delendis virtutem majestatemque suam ostendit. Ad illud autem argumentum toto in libro collineat, nec ab illo ad aliud digreditur. Diversum est igitur utriusque libri de mortibus persecutorum, et de persecutione argumentum.
 
 
-[0859A] {#pl.7.0859a}
+[859A] {#pl.7.859a}
 Neque dixeris Hieronymum ex iis unum esse, qui in citandis memoriter librorum titulis saepius erraverunt. Non enim hunc solum Lactantii librum, sed alios plures citavit. Qua ergo ratione dici potest in hoc solo recensendo memoria lapsus? Deinde vero si memoria illum ibi defecit, cur illius falsa auctoritate ad hunc librum Lactantio adjudicandum abutuntur.
 Praeterea quomodo tanta confidentia asseverari potest unam eamdemque esse illam de persecutione, et de mortibus persecutorum commentationem? Scimus enim quid hic Cecilii de mortibus persecutorum liber complectatur: quid vero in Lactantii libro de persecutione scriptum fuerit, plane penitusque ignoramus. Nam jacturam illius jam a longissimo tempore fecimus, ac solus illius titulus ab Hieronymo designatus superest. Tacuit enimvero eximius ille doctor quae in illo a Lactantio disputata sunt, nec ulli alteri haec scire hactenus licuit. Donec ergo hic liber inveniatur, aut aliquis nobis certo ostendat quae in hoc, a se lecto, contineantur, nemo plane homo affirmare jure merito potest illum eumdem esse, atque Cecilii nostri librum. Sed ad alia non minoris ponderis rationum momenta gradum, si lubet, faciamus.
 
 ### ARTICULUS III.
 
 
-[0859B] {#pl.7.0859b}
+[859B] {#pl.7.859b}
 ARTICULUS III.
 
 
-[0859C] {#pl.7.0859c}
+[859C] {#pl.7.859c}
 Exponuntur alia argumenta, quibus demonstrari potest hunc librum a Firmiano Lactantio non esse profectum, et iis opposita diluuntur.
 Nullum certe, quo hic liber Lactantio adjudicetur, argumentum minoris momenti et ponderis esse videtur, quam illud, quod plurimi hactenus ex auctoris illius stylo et scribendi ratione erui posse existimant. Nam inde manifeste demonstrari potest eum ab illo Firmiano Lactantio scriptum numquam fuisse. Quod quidem ut clarius faciliusque percipiatur, observandum est longe certius ex styli orationisque differentia, quam similitudine, judicium ferri posse, an diversi libri ab uno eodemque auctore profecti fuerint. Plures enimvero potuerunt alterius stylum scribendique modum aut assequi, aut saltem imitari. At nullus in conscribendis pluribus libris omnino dissimili penitusque diverso loquendi modo usus est. Atqui ea dictionis, sermonisque discrepantia in Cecilii et Lactantii libris passim deprehenditur.
 
 
-[0859D] {#pl.7.0859d}
+[859D] {#pl.7.859d}
 Qui enim hunc Cecilii nostri librum majori cura pervolutarunt, suisque illustrare connisi sunt notis et observationibus, hi fateri coguntur Cecilii breviloquentiam, ejusque sermonis brevitatem vitiosam esse, ac plane obscuram. Et certe pluribus in locis tanta obscuritate est involuta; ut ii qui tenebricosos ejusmodi locos aut suis animadversionibus, aut Gallicis Anglicisque interpretationibus explicare voluerunt, a se invicem omnino dissentiant. Nihil autem necesse est horumce obscuriorum locorum, et variarum in his explanandis opinionum omnia hic congerere exempla. Nam saepius occurrunt, et plura a nobis postea annotabuntur. Quis autem nobiscum non fatebitur eruditos illos homines debuisse aut vitiose hujus brevitatis accusare Lactantium, aut ipsi hunc librum abjudicare? Atqui nullus adhuc illud sermonis vitium in genuinis Lactantii operibus deprehendit. Quid autem inde sequitur, quis non videat?
 
 
-[0860A] {#pl.7.0860a}
+[860A] {#pl.7.860a}
 Sed agedum, planeque demonstremus quantum non solum obscura sit Cecilii nostri breviloquentia, sed quantum etiam illius dicendi genus et stylus a Lactantiano discrepent. Primum itaque Cecilius (cap. 2) de primis Christi discipulis sic loquitur: Per omnes provincias et civitates Ecclesiae fundamenta miserunt. Quis autem bonae latinitatis auctor hoc, quod Lactantianum esse venditant, umquam dixit mittere fundamenta? Is certe non est Lactantius, qui melius scripsit fundamenta Ecclesiae ubique jecerunt (Lactant. lib. IV Inst. cap. 21) . Numquid autem dices ibi errasse imperitum librarium, qui pro verbo jecerunt, scripsit miserunt? Sed id primo quidem gratis fingitur. Deinde vero si omnia barbara verba, et impropriae dictiones, quae in hoc libro occurrunt, librarii imperitiae tribuenda esse censeas, qua ratione asseverare potes Lactantianum loquendi genus in hoc ipso libro facile agnosci, quod in unico, hactenus superstite, exemplari foede corruptum fateris?
 
 
-[0860B] {#pl.7.0860b}
+[860B] {#pl.7.860b}
 Paulo post vero Cecilius (cap. 3) de secundi Ecclesiae persecutoris morte disputat. Sed Domitiani, a quo excitata est, nomen nullibi, ne semel quidem ab eo expressum invenies. Siccine ergo Lactantius suspensos suis in libris retinuit legentium animos; ut eis, de quo loquatur, relinquat non facile divinandum?
 
 
-[0860C] {#pl.7.0860c}
+[860C] {#pl.7.860c}
 Tum deinde Cecilius: « Rex, inquit, Persarum Sapores, qui eum, Valerianum imperatorem, ceperat, si quando libuerit aut vehiculum ascendere, aut equum, inclinare sibi Romanum jubebat, ac terga praebere, et imposito pede super dorsum ejus, illud verum esse dicebat, exprobrans ei cum risu, non quod in tabulis, aut parietibus Romani pingerent. » Quis umquam, amabo te, phrasim huic similem in veris Lactantii libris animadvertit? Eam proferat, si libet, ac cedimus. At certe Baudrius fatetur primo nulla hujus commatis, imposito pede super dorsum ejus, sibi occurrisse exempla, nisi in vulgata sacrae Scripturae interpretatione, quam quidem Lactantiano stylo similem esse nemo umquam dixerit. Deinde vero idem Baudrius declarat se horum verborum, illud verum esse dicebat, vix ac ne vix quidem assequi potuisse sensum. Numquid ergo illum facilius percipient alii, minus docti, aut qui animo non ita attento hunc librum legerunt? At quidam auctores deprehendisse sibi videntur particulam non ibi praepostere a librario additam, qua sublata sensus auctoris obscurus non erit. Sed quid inde? Non quaerimus utrum sublata ea particula, sensus sit clarior: sed utrum tota haec phrasis profecta sit a Lactantio, qui Cicero christianus habetur. Nescio sane utrum aliquis, qui elegantiae Ciceronianae gustum habeat, id umquam dixerit.
 
 
-[0861A] {#pl.7.0861a}
+[861A] {#pl.7.861a}
 Numquid etiam Lactantii stylum magis redolent haec de Galerio imperatore Cecilii (Cap. 9) verba: « Sed differo de factis ejus dicere, ne confundam tempora. Postea enim quam nomen imperatoris accepit, exuto socero, tum demum furere coepit, et contemnere omnia; Diocles enim ante imperium vocabatur. » Quaenam autem, obsecro, est horum verborum connexio, tametsi copula enim conjungantur? Quid ibi facit mutatum aut Dioclis nomen, aut hujus mutationis commemoratio? Nonnulli quidem suspicantur in textu aliquid esse hiulcum, aut depravatum. Ita sane et hic et alibi corruptionis ea insimulant, et loca, et dicta, quae excusare non possunt. Nam foede etiam corrupta arbitrabantur non magis clara, et explicatu facilia Cecilii verba, quibus Diocletianum inter et Herculium quid fuerit discriminis, sic exponit: « Hoc solum, inquit (Cap. 8) , differebat, quod avaritia minori altero fuit plus, majori vero minus, sed plus timiditatis, plus vero animi, non ad bene faciendum, sed male. » Neque minus etiam suspecta, propter similem obscuritatem, illis videtur integritas horum de Galerii matre verborum: « Mulier admodum superstitiosa quae cum esset, dapibus sacrificabat pene quotidie, ac vicariis suis epulis exhibebat (Cap. 11) . » Verumtamen iis omnibus in locis nec ulla prorsus in manuscripto codice corruptionis nota, nec ullum plane vestigium. Esto tamen. Haec et alia, si velis, passim omnibus obvia, quae brevitatis ergo praetermittimus, tenebricosa, ambigua, atque explicatu difficillima hujus libri loca, a librario foedata, corrupta, adulterata, detruncata, transposita fuerint: quid inde, quaeso, conficies; nisi certo affirmari non posse Lactantium esse hujus libri auctorem, donec alius codex plane integer et incorruptus inveniatur?
 
 
-[0861C] {#pl.7.0861c}
+[861C] {#pl.7.861c}
 Quid vero, quod plures loci, pari caligine conspersi, nequeunt ullius corruptionis notari. Post citata etenim ultima verba, Cecilius narrare pergit conceptum a Galerii matre in christianos odium, quod in filium transtulit. Tum autem continenter adjicit: Ergo habito inter se per totam hyemem consilio . . . . diu senex furori ejus repugnavit. Dic, quaeso, ad quos, putas, referuntur prima Cecilii verba? Numquid ad Galerii matrem, de qua proxime locutus est? Minime (Cap. 10) . Nam de illa ibi non loquitur, sed de Galerio et Diocletiano, de quo factum longe antea sermonem omnino interruperat.
 
 
-[0861D] {#pl.7.0861d}
+[861D] {#pl.7.861d}
 De eodem insuper Galerio postea dixit (Cap. 14) : Tunc Caesar medio hyemis profectione parata prorupit. At quis non credat his verbis significari illum Caesarem medio hyemis Nicomedia, ubi constiterat, repente aufugisse? Certe hunc Cecilii esse sensum varii ejus interpretes arbitrati sunt. Sed perperam. Nam prius ab eo dictum videmus: Habito inter se, et Diocletianum, per totam hyemem consilio. Verus itaque illorum verborum sensus est Galerium ea omnia medio hyemis praeparasse, quae ad profectionem suam necessaria erant. Ubinam autem Lactantius ita umquam locutus est?
 
 
-[0862A] {#pl.7.0862a}
+[862A] {#pl.7.862a}
 Visne et alia obscurioris orationis exempla? Lege, si placet, quid de horrendis ejusdem Galerii exactionibus Cecilius tradiderit (Cap. 24) : « Censitores alii, inquit, super alios mittebantur, tanquam plura inventuri. Et duplicabatur semper illis non invenientibus, sed ut libuit addentibus. » Numquid ullus similem, et tam obscurum scribendi modum in genuinis Lactantii libris hactenus animadvertit? Alibi vero haec Cecilius totidemque de nobilibus feminis, adulterii falso accusatis, et ductis ad supplicium, habet verba (Cap. 40) : « Invenitur quidam Judaeus . . . . . qui adversus insontes mentiatur. Judex aequus et diligens extra civitatem cum praesidio, ne lapidibus obruatur, protulit. » De quonam, putas, id dictum, ne lapidibus obruatur? An de Judaeo accusatore, aut de iniquo judice? Tam obscura profecto et ambigua sunt haec verba; ut ea alii de primo, alii de secundo intelligenda esse censuerint. At uno addito vocabulo, vel ipse, vel ille, aut aliquo simili, affectatae ab Auctore brevitati minime opposito, tolli poterat omnis obscuritas, et amphibologia.
 
 
-[0862B] {#pl.7.0862b}
+[862B] {#pl.7.862b}
 Perge adhuc, obsecro, et lege quomodo Cecilius narrat eversas fuisse a Constantino Diocletiani et Maximiani Herculii statuas atque imagines. « Eodemque, inquit, tempore senis Maximiani statuae Constantini jussu revellebantur, et imagines cum quo pictus erat. Et quia senes ambo simul picti erant, et imagines simul deponebantur amborum. » Nonne Cecilius longe clarius et brevius, omissis his verbis: cum quo pictus erat, scribere poterat: « Eodem tempore Diocletiani, et senis Maximiani statuae et imagines simul pictae, » etc. Haec utique clara et perspicua forent, et ab omnibus facile intelligerentur. Quid autem id ipsi propositae brevitati officiebat?
 
 
-[0862C] {#pl.7.0862c}
+[862C] {#pl.7.862c}
 Finem certe dicendi non faceremus, si omnia transcribenda essent paris ambiguitatis, et obscuritatis exempla. Neque id magnae profecto est necessitatis. Quis enim ex his, quae retulimus, aperte non videat Cecilii stylum a Lactantiano plano, perspicuo, dilucido, esse prorsus alienum?
 Verum quia difficillimum est ex plurium animis gratam de singulari eruditissimi et antiquissimi, uti ipsis videbatur, Scriptoris Opere, quod per tot saecula deperditum fuit, a se tandem invento, evellere opinionem, aliud exemplum subjiciemus, quod vel unicum omnibus aequis rerum aestimatoribus persuadere poterit hunc librum, ea scribendi ratione esse compositum, ut aperte clamet alium omnino, quam Lactantium, se habuisse parentem. Ab eo autem argumentum illud ducimus colloquio, quo Galerius Diocletianum ad purpuram et imperatoris dignitatem deponendam coegit. Primo itaque Cecilius mitiora quaedam refert Galerii verba, responsaque Diocletiani contra reclamantis. Tum deinde sic auctor noster prosequitur (Cap. 18) : « His auditis senex languidus, qui jam Maximiani litteras acceperat, scribentis quaecumque locutus fuisset. » Quis, oro te, hic Maximianus, et quae locutus erat? Non intelliges sane, nisi animum ad ea reflectas, quae antea dicta fuerant, Galerium prius conflixisse cum Maximiano Herculio, quem injecto armorum civilium metu terruerat. Pergit deinde Cecilius: « Et didicerat augeri ab eo exercitum, lacrymabundus: Fiat, inquit, si hoc placet. Supererat ut communi consilio omnium Caesares legerentur. » Quorum omnium? Nam de solo Maximiano Herculio jamdudum mentionem fecerat. At ambiguis his vocibus Cecilius designavit Diocletianum, utrumque Maximianum, Herculium, et Galerium, ac Constantium, de quo jam a longo tempore tacuerat.
 
 
-[0863A] {#pl.7.0863a}
+[863A] {#pl.7.863a}
 Sed Auctorem nostrum sequamur, qui ad institutum dialogum continenter huncque rediit in modum: Quid opus est consilio, cum sit necesse illis duobus, qui nec ibi nominantur, placere quidquid nos fecerimus. Ita plane. Nam illorum filios nuncupari necesse est. Cujusnam haec sunt verba? An unius tantum? Neutiquam. Priora enim sunt Galerii, et posteriora Diocletiani, qui ei respondet; Ita plane. Tum ibi interrupto adhuc colloquio, nullaque rursus colloquentis facta mentione, Cecilius sic prosequitur: « Quid ergo fiet? G. Ille, inquit, dignus non est. Qui enim me privatus contempsit, quid faciet, cum imperium acceperit? D. Hic vero et amabilis est, et ita imperaturus; ut patre suo melior et clementior judicetur. G. Ita fiet, ut ego non possim facere, quae velim. Eos igitur oportet nominari, qui sint in mea potestate, qui timeant, qui nihil faciant, nisi meo jussu. D. Quos ergo faciemus? G. Severum, inquit. D. Illumne saltatorem, temulentum, ebriosum, cui nox pro die, et dies pro nocte? G. Dignus, inquit, quoniam militibus fideliter praebuit, et eum misi ad Maximianum, ut ab eo induatur. D. Esto. Alterum quem dabis? G. Hunc, inquit, ostendens Daiam . . . . . fidem summa religione praestabat. D. Quis est hic, quem mihi offers? G. Meus, inquit, affinis. D. At ille gemebundus: Non, inquit, eos homines mihi das, quibus tutela reipublicae committi possit. G. Probavi eos, inquit. D. Tu videris, qui regimen imperii suscepturus es. » Perge adhuc, si velis, et in verbis, hoc colloquium subsequentibus, in idem adhuc obscurioris sermonis vitium offendes. Quis autem, nisi maxima animi contentione singula quaeque dialogi hujus verba ponderaverit, facile agnoscet, quae a Diocletiano, aut Galerio dicta sint? Et certe hoc ita difficile plurimis visum fuit; ut quidam in editionibus, quibus praefuerunt, alii in suis animadversionibus primas, uti vides, nominis cujusque imperatoris loquentis litteras, ejus verbis praefigendas esse censuerint. At quorsum, quaeso, harum additio litterarum, et totius illius dialogi in notis descriptio? Non alia procul dubio causa proferri potest, nisi quia eruditi viri probe intellexerunt quanta sit in discernendis colloquentium imperatorum verbis difficultas. Quid tamen ad eam penitus tollendam facilius erat, quam identidem, et ubi maxime opus erat, loquentis imperatoris nomen adjicere? Quid hoc contra sermonis brevitatem, quantumvis exquisitam faciebat? Sed tale procul dubio erat Cecilii ingenium, quod ab ipso, sicut ab aliis, scribendo proditur. Non male igitur quidam nos admonuit nostrum auctorem in illud orationis vitium incidisse, quod notatur hoc Horatii carmine: Brevis esse laboro, Obscurus fio. (Horat., de Arte poet., v. 25.) At quis umquam in scriptis Lactantii illud tam obscurae et ambiguae brevitatis vitium umquam deprehendit? Nihil profecto eloquentiae et perspicuitati, in ejus libris ab omnibus, uti alibi ostendimus, agnitae magis oppositum (Dissert. in Lact. cap. I, art. 2) .
 
 
-[0864B] {#pl.7.0864b}
+[864B] {#pl.7.864b}
 Quid ergo recentiori cuidam scriptori facias, qui dum illud lectoris indagini relinquit, ipse tamen profitetur se nihil toto hoc in loco deprehendisse, Lactantio indignum? Cur enim lectoris judicio id statuendum relinquit, quod ille suo praeoccupat? Nonne potius debebat sinceram exspectare lectoris sententiam, ad quam nos provocat, ac nos vicissim eum provocamus. A quolibet autem, cui per otium licebit, hoc unice petimus, ut hunc librum, quantum vis brevem, cum nuper edita a doctissimo Pffafio Lactantianorum operum breviori Epitome aequo animo componere velit, ac nisi nobiscum agnoscat valde dissimilem esse utriusque stylum, tum illi lubenter subscribemus.
 Scimus quidem ab uno eodemque scriptore pro argumentorum et lucubrationum diversitate suum variari dicendi genus, atque aliud esse in scribendis historiis, aliud in epistolis, aliud in orationibus, aliud in polemicis disputationibus. Sed nullus scriptor, qui sicut Lactantius eloquentia, et clare ac perspicue dicendi gratia polleat, in ulla sua lucubratione, in qua etiam aliud, quam in aliis, argumentum quantumlibet diversum pertractavit, ab eleganti, plano, et aperto ubique scribendi genere ad tantum obscuritatis vitium umquam dilapsus est.
 
 
-[0864C] {#pl.7.0864c}
+[864C] {#pl.7.864c}
 Quosdam tamen audire nobis videmur contra reclamantes plura, quam quae retulimus, in hoc Cecilii libro inveniri loca, ubi ille clare et perspicue, nec minori, quam Firmianus Lactantius sermonis elegantia loquitur. Esto sane. At negari etiam non potest in his, quae a nobis transcripta sunt, et aliis bene multis, tantam esse difficilis et incultae locutionis obscuritatem; ut illa ad abjudicandum a Lactantio hunc librum plane sufficiat.
 
 
-[0864D] {#pl.7.0864d}
+[864D] {#pl.7.864d}
 Et certe quo minus, uti jam diximus, ex quadam styli similitudine, duobus in libris deprehensa, confici potest hosce libros ab eodem auctore fuisse compositos, eo magis ex styli discrepantia ac dissimilitudine certo evidenterque probatur diversos esse illorum auctores. Quis enim nescit haud semel contigisse, ut scriptor aliquis alium ita imitatus sit; ut eodem plane modo latine scripsisse videatur? Nonne aliqui, ac praecipue ejusdem aetatis scriptores latinam linguam, quod quidem infinitae non est operae, ita callebant; ut vix discernas a quo scripti sint eorum libri? Non tanti igitur momenti et ponderis est sermonis similitudo, ut ex ea sola variae commentationes uni eidemque Scriptori adjudicentur. Contra vero ex styli dissimilitudine ac differentia longe certius et efficacius demonstratur quasdam commentationes a diversis scriptoribus esse profectas. Atqui diversam esse Lucii Cecilii, et Firmiani Lactantii scribendi rationem inde colligimus, quod varios iste edidit libros, in quibus, etsi varia pluraque difficilia tractavit argumenta, in iis tamen omnibus idem stylus, idemque elegans et politus dicendi modus ubique deprehenditur. Unicum vero habemus Cecilii opusculum, in quo de historicis tantummodo rebus disputat. In eo autem aliquando clare et nitide, ac si vis etiam eleganter, sed saepius ambigue, confuse, et obscurissime loquitur. At ea in una nec longa lucubratione, tam diversa scribendi ratio, non aliunde oritur, nisi quia Cecilius aut mediocri ingenio erat, aut nondum satis in libris componendis exercitato. Is ergo Lactantius dici non potest.
 
 
-[0865B] {#pl.7.0865b}
+[865B] {#pl.7.865b}
 Nobis itaque Baluzius aliique frustra objiciunt in hoc de persecutorum Mortibus libro, ac genuinis ipsiusmet Lactantii commentationibus locutiones plane similes saepius inveniri. Nam pares apud mediae et infimae etiam latinitatis scriptores, atque apud Ciceronem loquendi modi reperiuntur. Numquid ergo inde concludi potest genuinos libros Ciceronis ab illis fuisse compositos? Nemo certe sani capitis homo id umquam dixerit. Ut aliqua igitur verisimili ratione probetur hunc librum eodem, quo vera Lactantii opera, scriptum esse stylo, notandae procul dubio erant dictiones et locutiones ita eidem Lactantio propriae; ut ab ipso solo, non autem ab aliis usurpatae fuerint. At quis hactenus hoc demonstravit? Quamvis etiam id demonstraretur, tunc dici posset illud casu aliquo evenisse, aut illa ex iisdem hausta esse fontibus. Denique ex paucissimis, immo vero pluribus, si velis, similibus Lactantii et Cecilii dictionibus colligi numquam poterit librum de Mortibus persecutorum breviloquentia, ambigua, difficili, planeque obscura, passim circumfusum, illius ejusdemque esse Lactantii, qui omnibus aliis suis in libris, eleganter, enucleate, et perspicue locutus est.
 
 
-[0865C] {#pl.7.0865c}
+[865C] {#pl.7.865c}
 Neque magis etiam ii audiendi sunt, qui urgent hunc Cecilii librum Lactantio idcirco tribuendum, quia Virgilii versus, in eo, sicut in Lactantii libris inseruntur. In aliorum quippe tam sacrorum, quam prophanorum auctorum libris versus Virgilii similiter citati sunt. Nemini autem mirum videri debet, si duo, aut plurimi etiam scriptores Virgilii carmina, quae inter omnium manus versabantur, suis in scriptis pariter citaverint.
 
 ### ARTICULUS IV.
 
 
-[0865D] {#pl.7.0865d}
+[865D] {#pl.7.865d}
 ARTICULUS IV.
 Exponuntur alia argumenta, ex variis Cecilii opinionibus petita, quibus ostenditur hunc librum a Firmiano Lactantio non esse scriptum.
 Satis sane mirari non possumus qua docti quidam viri ratione in mentem suam induxerunt eum, cui hoc de persecutorum Mortibus opusculum inscribitur, eumdem esse Donatum, cui Lactantius suum de Ira Dei librum nuncupavit. Duo quippe illi Donati ita sibi dissimiles sunt; ut praeter nomen nihil prorsus commune habere videantur. Quod quidem ex utriusque libri aetate, et rebus ab uno et altero Donato gestis evidenter probari potest. Nam liber de Mortibus persecutorum, uti supra ostendimus, absolutus est aut circa finem anni 313, aut certe antequam Licinius christianos vexare coepisset. Donatus autem ille, de quo Cecilius ibi loquitur, cum aliis Confessoribus, anno Christi 305, in carcerem conjectus, per sex postea annos, usque ad annum 311 plurima propter Christi confessionem tormenta pertulerat. Donatus autem cui Lactantius librum suum de Ira Dei dicavit, nondum in doctrina christiana satis obfirmatus fuerat. Timebat enim Lactantius (Lib. de Ira Dei, cap. 1, et cap. 22) , ne ille auctoritate hominum, qui se putabant sapientes, deceptus, in eorum laberetur errorem, qui Deum ita faciebant immobilem, ut non posset aut ira excitari, aut tangi gratia. Quin etiam hunc Lactantius de Ira Dei librum ad illum scripsit, quo posset discere, quemadmodum hosce impios homines refelleret. Nondum igitur hoc documento, in quo, ut ait Lactantius, religionis ac pietatis summa et cardo versatur, satis imbutus erat. At quis in animum sibi facile inducat Donatum, martyrem sanctissimum, qui varia verborum, ungularum, ferri, et ignis pro christianae religionis confessione tormenta constantissime perpessus, novies de tyranno triumphaverat, ignorasse utrum Deus ira in improbos, et in pios homines gratia commoveatur.
 
 
-[0866C] {#pl.7.0866c}
+[866C] {#pl.7.866c}
 Neque respondeas hunc de Ira Dei librum a Lactantio compositum, quando nihil adhuc Donatus pro Christi confessione passus fuerat, aut dubitabat, aut satis compertum non habebat quid de ira et gratia Dei statuendum sit. Etenim praeterquam quod probatu id difficillimum est, dicendum foret hunc de Ira Dei librum a Lactantio divulgatum fuisse ante aut circa annum 305, quo Donatus inclusus in carcere, et quae sit ira Dei, vel ignarus, vel incertus, eam minus, quam inflictas sibi a tyrannis quaslibet plagas timere debebat. Atqui in superiori dissertatione ostendimus hunc de Ira Dei librum longe postea, et anno circiter 321 publicam prodiisse in lucem. Donatus itaque eximius Christi confessor, quem Cecilius maximis laudibus exornat, alius omnino esse debet ab eo, cui Lactantius librum de Ira Dei obtulit. Falluntur ergo, qui unum et eumdem Donatum esse putant, et inde perperam inferunt Lactantium duorum horumce librorum fuisse verum auctorem. At hoc argumentum si eis eripitur, nonne potiori jure confici potest, sicuti diversi professione et tempore sunt Donati, ita duos et diversos esse horum librorum parentes Cecilium videlicet et Lactantium. Quis porro fuerit Donatus ille martyr in sequenti articulo fusius explicabimus.
 
 
-[0866D] {#pl.7.0866d}
+[866D] {#pl.7.866d}
 Praeterea hic ipse Cecilii liber plura alia nobis subministrat rationum momenta, quibus adhuc demonstratur eum ab alio, quam Firmiano Lactantio fuisse compositum. Primo enim hic solet suis, ut annotavimus, in libris alios citare, quos aut jam ediderat, aut deinceps elucubrare meditabatur. Atqui nec hic de Mortibus persecutorum liber in veris Lactantii Operibus, vicissimque in hoc Cecilii libro nulla plane ejusdem Lactantii commentatio ullibi citatur. Plures tamen occurrerunt occasiones, ubi hic liber à Lactantio, vel Lactantii libri a Cecilio, si unus idemque illorum auctor sit, poterant, debebantque revera citari. Nam ut plura omittamus, nonne opportunissimam, ne dicamus necessariam; hunc librum, aut in eo alios de divinis institutionibus libros citandi occasio sese obtulit, ubi uterque de immanissima tyrannorum crudelitate, dirissimisque martyrum suppliciis, invictissima ad mortem usque patientia toleratis disseruit? Cur ergo Lactantius contra morem suum ab uno libro ad alium nos non misit, nisi quia hic de Mortibus persecutorum liber neutiquam ab ipso, sed ab alio scriptore confectus est?
 
 
-[0867B] {#pl.7.0867b}
+[867B] {#pl.7.867b}
 Neque est quod quis causetur inde inferri posse falsa et adulterina esse omnia scriptorum opera, quae in aliis non citantur eorum libris. De his quippe scriptoribus agimus, qui solent alios suos libros citare, eosque citandi opportunam et necessariam, quemadmodum Lactantius, occasionem nacti, non praetermittunt.
 Sed acrius urgere possumus non pauca in hoc de Mortibus persecutorum libro tamquam certa narrari quae Lactantii opinionibus adversantur, aut ab illo dici nequaquam potuerunt. Talia procul dubio ea sunt, quae Cecilius tradidit de anno, quo Christus cruci affixus fuit, de millenario illius regno, de Sibyllis, et de pace Ecclesiae, quam asserit nullos a Domitiani imperatoris morte usque ad Decium passam esse gentilium inimicorum impetus.
 
 
-[0867C] {#pl.7.0867c}
+[867C] {#pl.7.867c}
 Deinde vero nullus plane dubitandi locus est, quin Lactantius, sicuti suo loco diximus, Nicomediam ab imperatore Diocletiano accitus, ibi rhetoricam docuerit. In ea autem urbe adhuc consistebat, quando ecclesia Nicomediensis jussu ejusdem imperatoris incensa est. Posthaec tandem et sua extrema in senectute in Gallias a Constantino Magno accersitus, Crispum Caesarem illius filium latinis litteris imbuit. Cum autem haec omnia, quemadmodum vidimus, certa sint, Lactantio Nicomediae adhuc commoranti latere non potuit, quae a Diocletiano, Galerio, et Constantino Magno in hac urbe acta sunt, ac quomodo Diocletianus et purpuram, et imperatoris deposuit dignitatem.
 
 
-[0867D] {#pl.7.0867d}
+[867D] {#pl.7.867d}
 Atqui Cecilius multa in libro suo de hac celeberrima abdicatione scripsit tam parum verisimilia, et scriptoribus fide magis dignis adeo contraria; ut haec a Lactantio, qui ea quae facta fuerant, ignorare non poterat, tradita fuisse nemo certe dixerit. Qua enim, quaeso, ratione tanquam verum describere potuisset memoratum a nobis Diocletiani Galeriique colloquium, in quo exaggerantur ejusdem Diocletiani vix in foeminis toleranda animi imbecillitas, timiditas, ignavia, lacrymae, et gemitus? Cui etiam facile persuadebitur Lactantium dixisse Constantinum, qui colloquentibus imperatoribus erat praesens, illos eo usque fuisse comitatum, ubi noverat, aut certe non minimum dubitandi locum habebat, fore ut a Caesarea dignitate indignissime repelleretur? Quis tandem in animum haud aegre inducet Lactantium asseruisse Diocletianum, Galerii minis ac comminationibus coactum, cessisse imperio, quod plerique omnes etiam coaevi scriptores sponte ab eo depositum asseverant?
 
 
-[0868A] {#pl.7.0868a}
+[868A] {#pl.7.868a}
 Contra tamen Cecilius, arguet aliquis, Lactantio coaevus esse conceditur. Ergo tam ille ea scire potuit, quae Nicomediae agebantur, quam Lactantius. Quid autem mirum si non eadem atque alii ejusdem aetatis Scriptores tradiderit, cum illi saepe saepius a se invicem dissentiant? Verum quamvis utrumque Lactantium et Cecilium eadem aetate vixisse concedatur; non ita tamen certum est utrum uterque Nicomediae habitaverit, cum Diocletianus ibi deposuit imperium. Constat quidem tunc ibi mansisse Lactantium, sicuti a nobis alibi satis probatum est. At nullus umquam ostendit Cecilium illuc venisse, aut ibi adfuisse sub imperii Diocletiani finem: immo vero hinc illum longe remotum fuisse satis haec ipsa probant, quae ab illo, sicuti diximus, narrantur de modo, quo Diocletianus imperiali dignitate sese in eadem urbe abdicavit. Ea quippe non solum a coaevorum scriptorum sententiis, sed ab omni etiam verisimilitudine sic aliena sunt; ut credi non possint ab aliquo scriptis tradita, qui tum in eadem ac Diocletianus, urbe commorabatur. Sed haec et alia similia infra a nobis, et opportuniori loco fusius explicabuntur.
 
 
-[0868C] {#pl.7.0868c}
+[868C] {#pl.7.868c}
 Quanti autem ponderis ac momenti sint illa omnia, quae hactenus protulimus argumenta, et utrum iis recte conficiatur Firmianum Lactantium libri de Mortibus persecutorum non esse auctorem, eorum omnium, qui semotis praejudiciis, veritati sincere student, judicio definiendum libenter permittimus. At iis certe, nisi nos mens nostra fallat, evidenter demonstratum est maximam profecto esse dubitandi rationem utrum Cecilius hujusce libri auctor idem sit atque Firmianus Lactantius. At si res ita se habeat, illius titulo addendum procul dubio non erat utrumque Firmiani Lactantii nomen; sed talis relinquendus, qualis in unico manuscripto codice Colbertino exhibetur. Quamobrem nos tota hac in dissertatione hunc scriptorem non alio, quam Lucii Cecilii, aut brevitatis causa, solo Cecilii nomine appellandum esse duximus.
 
 
-[0868D] {#pl.7.0868d}
+[868D] {#pl.7.868d}
 Caeterum quidquid de hoc auctore pronuntietur, fatendum semper erit nos iis plurimum debere, qui hunc librum ex densissimis, in quibus per tot saecula jacuit, tenebris erutum, publicam in lucem emiserunt. Ab antiquo siquidem scriptore, sicuti dictum est, exaratus videtur, et plura in illo occurrunt, aut ab aliis praetermissa, aut quibus eorum opiniones possunt confirmari.
 
 ### ARTICULUS V.
@@ -445,86 +444,86 @@ ARTICULUS V.
 De Donato, cui hic liber nuncupatur, ac tribus judicibus, Flaccino, Hierocle, et Priscilliano, quorum jussu variis ille propter Christi confessionem suppliciis affectus est.
 
 
-[0869A] {#pl.7.0869a}
+[869A] {#pl.7.869a}
 Palam in superiori articulo, nisi plane decipiamur, omnibus fecimus duos diversosque esse Donatos, quorum uni memoratus Lactantii de Ira Dei liber, et alteri hic Cecilii nostri de Mortibus persecutorum inscribitur. Quis autem posterior iste Donatus fuerit, qui te doceat, vix alium, praeter Cecilium ipsum, invenies scriptorem. At ille ubi de persecutione, a Diocletiano in christianos commota, disserit, sic eumdem Donatum alloquitur: « Quid opus est illa narrare, praecipue tibi, Donate charissime, qui praeter caeteros tempestatem turbidae persecutionis expertus es? Nam cum incidisses in Flaccinum praefectum, non pusillum homicidam, deinde in Hieroclem ex vicario praesidem, qui auctor et consiliarius ad faciendam persecutionem fuit, postremo in Priscillianum successorem ejus, documentum omnibus invictae fortitudinis praebuisti. Novies enim tormentis cruciatibusque variis subjectus, novies adversarium gloriosa confessione vicisti. Novem praeliis Zabulum cum satellitibus suis debellasti; novem victoriis saeculum cum suis terroribus triumphasti . . . Nihil adversus te verbera, nihil ungulae, nihil ignis, nihil ferrum, nihil varia tormentorum genera valuerunt . . . Denique post illas novem gloriosissimas pugnas, quibus a te Zabulus victus est, non est ausus ulterius congredi tecum, quem tot praeliis expertus est non posse superari. Et cum tibi parata esset victrix corona, desiit amplius provocare, ne jam sumeres. Quam licet non acceperis in praesenti, manet tamen integra tibi pro virtutibus tuis, et meritis in regno Dei reservatur. » Audisti sane quae, et quanta, ac quamdiu Donatus ob Christi confessionem tormenta, ac quorum iniquo judicio, quamque constanti fortitudine perpessus sit.
 
 
-[0869C] {#pl.7.0869c}
+[869C] {#pl.7.869c}
 Tum deinde Cecilius narrat datum fuisse a Galerio Imperatore, morti jam proximo, in christianorum gratiam edictum; atque postea Donatum his verbis iterum compellat: Tunc apertis carceribus, Donate charissime, cum caeteris confessoribus a custodia liberatus es, cum tibi carcer sex annis pro domicilio fuerit. Ibi porro adjecit propositum fuisse illud edictum Nicomediae pridie kalendas maias, ipso Galerio octies, et Maximino iterum consulibus, id est, anno Christi 311, ut infra ostendemus. Donatus itaque sex antea, uti dictum est, annis, hoc est, anno Christi 305 detrusus in carcerem, tot tamque variis cruciatibus tortus fuerat.
 
 
-[0869D] {#pl.7.0869d}
+[869D] {#pl.7.869d}
 Eam autem ob causam illum, aliosque similibus tormentis excruciatos, Cecilius appellat glorioso confessorum nomine. At Cyprianus, quemadmodum nonnulli observarunt, hoc nomen, quo saepe saepius in epistolis suis utitur, iis tribuit, qui ab ethnicis judicibus interrogati, Christum citra ullas poenas verum Deum esse constanter profitebantur. Jure ergo longe potiori Cecilius tanti honoris nomen et titulum Donato aliisque dedit, qui ob eamdem Christi confessionem variis dirisque tormentis tamdiu discruciati sunt.
 Quod vero spectat ad memoratos a Cecilio judices, quorum inhumana prorsus crudelitate Donatus in carcerem conjectus, totque suppliciis excarnificatus est, quidam opinantur Flaccinum Bithyniae tunc praefuisse. Quamvis autem nullam opinionis suae afferant rationem; in eam tamen abiisse videntur, quod existimaverint Donatum in hac provincia, et Nicomediae quidem, aut non ita procul ab hac urbe poenis, paulo ante memoratis, fuisse affectum. Alii vero putant hunc Flaccinum praefectum fuisse Praetorio, et jure forsitan meliori. Nam is distinguitur a duobus aliis judicibus, qui praesides vocantur. At provinciarum urbiumque praesides solebant quidem praefecti nuncupari, sed addito provinciae, vel urbis, cui praeerant, aut alio insuper nomine. Flaccinus autem simpliciter, et quasi per antonomasiam praefectus vocatur. Cui autem melius, quam praefecto Praetorio hoc nomen convenire potest?
 
 
-[0870B] {#pl.7.0870b}
+[870B] {#pl.7.870b}
 Duo porro alii Hierocles, et Priscillianus, ejus successor, a Cecilio dicuntur praesides, sive rectores et gubernatores illius haud dubie provinciae, ubi Donatus iniquo eorum furori restitit. In Bithynia autem, uti jam monuimus, id factum arbitrantur. Ab Epiphanio autem scripto traditum legimus Hieroclem tunc Alexandriae praefectum fuisse, cum Diocletianus et Maximianus in christianos saeviebant. Ad haec vero, Eusebius narrat Aedesium martyrem, jubente Alexandriae praeside, cujus nomen tacuit, in mare fuisse praecipitatum. In Graecorum etiam Menaeo Hierocles Aegypti praeses dicitur. Verum ille non in Bithynia tantum, sed in Aegypto quoque, vario tempore praesidis dignitatem obtinere potuit. Denique hunc esse tradunt, qui cum christianam religionem scriptis publicis infamare molitus temere fuisset, Lactantio, ut alibi annotavimus, occasionem dedit libros suos de divinis Institutionibus conscribendi. Tota autem haec opinio quibusdam nititur conjecturis, quibus et si res ipsa certo non demonstretur, eae tamen aut vero satis similes videntur, aut nihil habere, quod veritati omnino repugnet.
 
 
-[0870C] {#pl.7.0870c}
+[870C] {#pl.7.870c}
 Tertius demum judex ab Cecilio Priscillianus cognominatur. At in martyrologio Romano legimus Nicaeae in Bithynia Antoninam in Diocletiani persecutione a Priscilliano praeside jussam fustibus caedi, suspendi in equuleo, lateribus laniari, et flammis incendi, ac demum gladio necari. An autem is ipse sit, cujus meminit Cecilius, expendant peritiores critici ac pronuntient.
 
 
-[0870D] {#pl.7.0870d}
+[870D] {#pl.7.870d}
 Impio itaque horum judicum jussu Donatus iis, quae memoravimus, suppliciis ob Christi confessionem excruciatus est. Cecilius autem (Cecil. cap. 1, 35 et 52) , illum charissimi nomine saepius compellat. Arctissimo igitur amicitiae vinculo conjunctus erat cum illo sanctissimo confessore, cujus mirabilem in tot cruciatibus patientiam, quis alius praeter Cecilium praedicaverit, scriptorem nullum hactenus habere potuimus.
 Caeterum auctor noster adjecit jucundum fuisse Deo spectaculum cum victorem Donatum cerneret, non candidos equos, aut immanes elephantos, sed ipsos potissimum triumphatores currui suo subjugantem. Ad eum autem Romanorum imperatorum morem his verbis alludit, qui triumphantes currui suo equos albos, aut elephantos jungebant, vel etiam subjungebant. Quamobrem quidam suspicatur in textu Cecilii legendum subjungentem, non subjugantem, sed id aliqua alterius, aut manuscripti, aut scriptoris auctoritate probandum erat. Plura autem imperatorum equis albis et elephantis trimphantium exempla protulit Bulengerus, confirmatque Onuphrius Panuinus, ejusque interpres Johannes Maderus, quorum libros consulere quilibet facile poterit.
 
 ### CAPUT III.
 
 
-[0871A] {#pl.7.0871a}
+[871A] {#pl.7.871a}
 CAPUT III.
 De variis hujus libri editionibus, variorumque in illum observationibus, et notis.
 
 ### ARTICULUS PRIMUS.
 
 
-[0871B] {#pl.7.0871b}
+[871B] {#pl.7.871b}
 ARTICULUS PRIMUS.
 De variis hujus libri editionibus.
 Primam hujus libri uti, jam diximus, editionem debemus clarissimo viro Stephano Baluzio, qui eum Parisiis anno 1679, initio tomi secundi suorum Miscellaneorum, ex illo unico, qui in Colbertina bibliotheca asservatur, manuscripto codice publici juris fecit. Quia vero textus auctoris in manuscripto hoc libro magna scribae latinae, uti jam observatum, nescientis imperitia saepe saepius corruptus est, Baluzius candide et ingenue profitetur, se ea correxisse, quorum emendatio facilis et obvia erat: sed alia reliquisse intacta, in quibus, sicut ille ait, corrigendi audacia non vacabat periculo. Utrum autem promissis steterit, ex iis judica, quae de omissis quibusdam verbis et aliis annotavimus.
 
 
-[0871C] {#pl.7.0871c}
+[871C] {#pl.7.871c}
 Cum autem prima haec libri singularis, ac tam longo a tempore deperditi, editio magno omnium applausu excepta fuisset, plures certatim in variis Europae partibus illum postea recudi curaverunt. Secunda itaque Oxonii prodivit anno 1680. Nos autem Paulus Baudrius monitos esse voluit praefationis, huic editioni praefixae, acutorem fuisse Joannem Felles Oxoniensem episcopum. In ea autem clarissimus ille vir declarat hunc librum male mulctatum, et lacunis saepe hiantem, a se subinde fuisse restitutum, partim suis, partim doctissimorum virorum Asaphensis episcopi, et Isaaci Vossii conjecturis.
 Tertia deinde hujusce libri editio in eadem urbe curis Thomae Spark, ad omnium Lactantii operum calcem anno 1684, in vulgus prodiit. Sed ab eo in praefatione admonemur sive sua sive typographorum incuria contigisse; ut edendus hic liber per triennium sub praelo sudaverit. Eodem autem anno Joannes Columbus hunc librum Aboae in Finlandia typis Joannis Winter excusum publicavit.
 
 
-[0871D] {#pl.7.0871d}
+[871D] {#pl.7.871d}
 Anno subsequenti hic ipse liber ex Cantabrigiae typographia cum omnibus Firmiani Lactanii operibus iterum publicam emissus est in lucem. Nihil autem in eo, ibi edito, novi accessit, nisi una aut altera adnotatiuncula, ab illo haud dubie profecta, qui praefuit huic editioni, sed nomen reticuit suum.
 
 
-[0872A] {#pl.7.0872a}
+[872A] {#pl.7.872a}
 Postea vero Paulus Baudri librum hunc rursus edi curavit Trajecti ad Rhenum anno 1692, cum aliorum omnium notis et animadversionibus, quae hactenus editae, aut nondum editae, atque ab ipso conscriptae, vel ab amicis traditae missaeque fuerant.
 Denique nos Parisiis anno 1710, novam hujus libri editionem ideo adornavimus, ut aequissimis satisfaceremus eorum votis, qui optarunt eum talem omnino excudi, qualis exaratus est, in unico codice, quem nullus praeter Baluzium recognoverat. Non immerito enim judicaverunt illius lacunas et hiatus tunc posse certius compleri, ac corrupta et obscura loca facilius corrigi et explicari.
 
 
-[0872B] {#pl.7.0872b}
+[872B] {#pl.7.872b}
 Neque alii etiam defuerunt, qui hunc librum, in vernaculam linguam conversum, juris voluerint esse publici. Maucroixius enim Abbas a sancto Hilario, et cathedralis Ecclesiae Remensis canonicus illum gallice redditum Parisiis anno 1680, divulgavit.
 Anglicana quoque lingua illum postea interpretatus est Burnetus, Sarisberiensis episcopus, ac paulo post ex hac ipsa interpretatione alius, qui noluit nomen suum nobis esse cognitum, alteram gallico idiomate composuit, quae typis Francisci Halma Ultrajecti anno 1687, vulgata est. Praecipuus autem, aut forte non alius hujus Gallici interpretis scopus fuit, quam ut perduellionis venenum, a Burneto in sua praefatione Anglis protestantibus oblatum, Gallis propinaret. Nostri autem non est instituti heterodoxos hosce duos homines non minus a veritate, quam a proposito nostro aberrantes persequi. Fas enimvero nobis non esse putamus lectores in iis retinere, quae ad argumentum nostrum non spectant, et quae olim a Domno Dionysio Sammarthano, nunc regiae nostrae Sangermanensis abbatiae priore, aliisque doctissimis hominibus satis superque confutata, ac funditus eversa sunt. Et certe quis sani capitis homo eos intolerandae prorsus temeritatis non condemnet, qui ausi sunt christianissimum Regem nostrum, propterea quod extortam armis civilibus haeresim publice profitendi potestatem abstulerit, cum Diocletiano, Galerio, Maximino, aliisque componere tyrannis, qui sanctissimos christianae fidei ipsomet Christi Domini, et discipulorum ejus sanguine, ac mirandis divinisque operibus fundatae, defensores crudelissime trucidaverunt?
 
 ### ARTICULUS II.
 
 
-[0872D] {#pl.7.0872d}
+[872D] {#pl.7.872d}
 ARTICULUS II.
 De variorum in hunc librum notis et observationibus.
 Paucissimi plane sunt libri, in quos tot, pro parva mole sua, scriptae sint notae et animadversiones. Ex his enim ingens volumen composuit Baudrius, in quo eas omnes tam editas, quam necdum editas, suis locis adjecit. Ex editis vero aliae cum Cecilii libro, aliae seorsim typis excusae fuerunt. Quidam etiam in litteris ad amicos datis, alii in libris alia de re compositis, alii peculiari quadam in dissertatione conati sunt obscura quaedam hujusce libri loca pro virili parte explicare et interpretari.
 
 
-[0873A] {#pl.7.0873a}
+[873A] {#pl.7.873a}
 Breviores autem notas in hunc librum scripserunt Thomas Spark, Georgius Graevius, Elias Boherellus, Thomas Gale, Petrus Alix, Paulus Colmesius, Vossius, Maucroixius, Burnetus, Antonius Pagi in sua in Baronii Annales critica, ac Dodwellus in Cyprianicis dissertationibus: sed his iste nondum contentus, peculiarem de ripa striga, ab auctore nostro memorata, dissertationem edidit.
 Longiores vero conscriptae sunt a Stephano Baluzio, Gisberto Cupero, Joanne Columbo, Nicolao Toinardo, Jacobo Tollio, et Paulo Baudrio. Quibusdam porro in litteris Valesius, Diazius, Stephanus Baluzius, et Gisbertus Cuperus nonnulla Cecilii nostri loca emendare aut illustrare tentaverunt.
 
 
-[0873B] {#pl.7.0873b}
+[873B] {#pl.7.873b}
 De illarum autem omnium pretio et utilitate ii omnes, in quorum manus devenerint, facile judicabunt. Nihil ergo necesse est ut nostrum, quod vix umquam sine alicujus offensione ferri potest, interponamus judicium. Neminem vero esse putamus, qui non agnoscat quae quantaque fuerint illorum in locis auctoris nostri obscurioribus explicandis, aut corruptis emendandis eruditio, sagacitas, et ingenium. At nullus etiam diffitebitur quasdam ex his notis minoris esse momenti, atque grammaticam longe magis, quam par erat, spectantes; alias vero prolixiores, in quibus earum auctores ab Cecilii proposito longius digrediuntur, aut extra aleam penitus excurrentes, aliud omnino agunt, quam quod ad auctoris sui institutum, vel explicationem possit tantillum conducere. Nullus porro audacior fuit Tollio, qui passim auctorem nostrum erroris temere arguit, atque idcirco a Baudrio, tametsi ejusdem sectae, melioris tamen fidei viro, saepe ac jure quidem merito vapulat. Eo autem magis improbanda est Tollii temeritas, quo magis ingenue declarat notas suas opera esse tumultuaria, raptim, et asbque libris in gratiam bibliopolae breviter conscripta.
 
 ### CAPUT IV.
 
 
-[0873C] {#pl.7.0873c}
+[873C] {#pl.7.873c}
 CAPUT IV.
 Novae in hunc librum notae et animadversiones, ac primum de Christo Domino ejusque discipulis.
 
@@ -532,138 +531,138 @@ Novae in hunc librum notae et animadversiones, ac primum de Christo Domino ejusq
 ARTICULUS PRIMUS.
 
 
-[0873D] {#pl.7.0873d}
+[873D] {#pl.7.873d}
 Expenduntur ea, quae Cecilius tradidit de tempore et anno quibus Christus Dominus mortuus est, et utrum illius eadem ac Lactantii ea de re fuerit sententia.
 Totus hic liber cum historicus sit, ejus auctor ordinem temporum in eo se sequi haud semel profitetur (cap. 9) . Aliquando tamen, quod et aliis historiarum scriptoribus usu venire solet, ab eo discedit (cap. 9 et 11) , sed uno tantum in loco suae nos admonet digressionis (cap. 17) . Nostris itaque in notis insistemus in ipsius vestigiis; ita tamen, ut quae ille variis in locis de Christianis, et de unoquoque imperatore intellectu minus facilia, aut observatione magis digna memoriae prodidit, haec simul, nec separatim, ne confusio aliqua oboriatur, pro modulo nostro examinare, enodare, aut confirmare connitamur.
 
 
-[0874A] {#pl.7.0874a}
+[874A] {#pl.7.874a}
 Historiam autem suam Cecilius (cap. 2) a Christi Servatoris nostri morte sic orditur: « Extremis temporibus Tiberii Caesaris, ut scriptum legimus, Dominus noster Jesus Christus a Judaeis cruciatus est, post diem decimum kalendarum Aprilis: » In manuscripto codice, post diem 10 kal. Apr. duobus Geminis consulibus. At Firmianus Lactantius in genuinis suis divinarum Institutionum libris paulo aliter dixit (Lactant., lib. IV div. Inst., cap. 10) : « Herodes fuit sub imperio Tiberii Caesaris, cujus anno quinto decimo, id est, duobus Geminis consulibus, ante diem septimam kalendarum Aprilium » (in duobus mss. regiis antiquioribus, et aliis quibusdam codicibus: Ante diem 10 kal. April. ) « Judaei Christum cruci affixerunt. » Baluzius vero et alii in partes sese vertunt omnes, ut utrumque hunc locum concilient, et ab uno eodemque auctore scriptum fuisse ostendant.
 
 
-[0874B] {#pl.7.0874b}
+[874B] {#pl.7.874b}
 Certum quidem est ac plane manifestum eumdem a Lactantio et Cecilio nostro designari mortis Christi annum sub duobus Geminis, id est, L. Fusio Gemino, et L. Rubellio Gemino consulibus. Sed haec non singularis fuit Lactantii et Cecilii opinio, verum etiam Tertulliani, ut supra demonstravimus, et aliorum plurium antiquiorum Ecclesiae Patrum, sicuti omnes fatentur.
 
 
-[0874C] {#pl.7.0874c}
+[874C] {#pl.7.874c}
 Verum a Lactantii aut locutione, aut opinione prorsus aliena sunt haec Cecilii verba: Extremis temporibus Tiberii Caesaris. Si enim haec ille de 22 et amplius annis imperii ejus, et cum Lactantio de anno regni ipsius decimo quinto dixerit, minus recte et contra Lactantii morem loquitur. Tunc enim Tiberius, qui septem aut octo annos postea regnavit, secundam tantum imperii sui partem expleverat. Haec ergo dici non possunt extrema illius tempora. Si vero Cecilius illis verbis annum imperantis Tiberii decimum octavum designet, paulo quidem aptius loquetur, sed ab Lactantii opinione, a nobis alibi explicata, plane recedit.
 Praeterea eidem Lactantio adversari adhuc videntur subsequentia Cecilii verba: Post diem decimum kalendas Aprilis. Lactantius enim scripsit: Ante diem septimum, vel juxta quosdam codices a nobis citatos decimum kalendas Aprilis. At Baluzius tamen contendit utroque loquendi modo idem significari. Nam Romani, inquit ille, non solebant dicendo post kalendas, eos dies appellare, qui illas subsequebantur, sed qui antecedebant. Deinde utroque illo scribendi genere ante et post kalendas unum idemque designari, putat probari posse his Pauli Jurisconsulti verbis: « Anniculus extremo anni die moritur: et consuetudo loquendi id ita esse declarat. Ante diem decimum: Post diem decimum kalendarum. Neque utro enim sermone undecim dies significantur. » Verum si non omnino sana et integra sint, ut ipse Baluzius aliique fatentur, haec Pauli verba, quid ex iis certi confici poterit?
 
 
-[0875A] {#pl.7.0875a}
+[875A] {#pl.7.875a}
 Respondet nihilominus idem Baluzius, si quae in illis sit difficultas, eam tolli auctoritate Lactantii, qui uno eodemque sensu in divinarum Institutionum libris, et in hoc libro de Mortibus persecutorum dixit; Ante et post diem decimum kalendarum. Verum jam ostendimus certum omne non esse utrum hic posterior liber a Lactantio sit compositus. Neque magis constat utrum in utroque libro, quisquis posterioris auctor sit, verba haec uno eodemque sensu revera adhibeantur.
 Sed fac, si velis, illa eodem accipi significatu, tunc horum verborum: Post diem decimum kalendarum, ille erit sensus: Post diem decimum, quem kalendae subsequentur. At quis umquam ita locutus est, an Paulus, an aliquis antiquus scriptor? Nobis hunc proferant, et lubenter cedimus.
 
 
-[0875B] {#pl.7.0875b}
+[875B] {#pl.7.875b}
 Quamobrem persuasum illud non fuit pluribus, qui malunt veterem libri de Mortibus persecutorum librarium erroris, vel imperitiae accusare, suspicanturque a Cecilio nostro scriptum: Ante, non vero, post diem decimum kalendarum. Recte quidem, si id stabiliatur codicis alicujus satis firma auctoritate. Sciri enim saepe potest quid scriptor aliquis dicere debuerit, quid autem reapse scripserit, an bene, aut male, an clare, aut obscure, quis contra unici codicis fidem, sine certo aliorum testimonio, definire audeat?
 Denique Cecilius tradidit Christum affixum fuisse cruci extremis Tiberii Caesaris temporibus, sicut scriptum legimus. Ubinam, quaeso, id legitur scriptum? Num in sacris Novi Testamenti, vel veterum auctorum ecclesiasticorum libris? At in Lucae tantum Evangelio (cap. III, v. 1, 21) , scriptum est plures Judaeos, et Christum Dominum quinto decimo imperii Tiberii Caesaris anno fuisse Jordanis aquis ablutos. Ad haec autem verba non respexit Cecilius, nisi cum Lactantio, Clemente Alexandrino, et aliis, a nobis alibi citatis, crediderit Christum eodem anno mortuum esse, quo a Joanne baptizatus est. Sed etiamsi ad illa evangelistae dicta collineaverit, non inde tamen recte, uti jam diximus, concludi potest Christum mortem obiisse extremis Tiberii temporibus. Porro autem si Cecilius ad Lucae Evangelium animum non advertit, quos ille alios laudaverit scriptores, et utrum exstent eorum opera, ab aliis lubentissime audiemus.
 
 ### ARTICULUS II.
 
 
-[0875D] {#pl.7.0875d}
+[875D] {#pl.7.875d}
 ARTICULUS II.
 De iis, quae Cecilius a Christo Domino ad vitam revocato, ad suum usque in coelos ascensum, acta fuisse commemorat.
 Inchoatum de Christo Domino sermonem sic Cecilius prosequitur (cap. 2) : Cum resurrexisset Christus, die post mortem tertio, congregavit discipulos, nimirum in Galilaeam; ut ibi, sicut ait Matthaeus, ipsum redivivum viderent (Matth., cap. XXVIII, 10 et 16) : Et diebus quadraginta, pergit auctor noster, cum eis commoratus est, sive ut in Actibus Apostolorum (cap. I, 3) legimus: Praebuit se ipsum vivum post passionem suam in multis argumentis, per dies quadraginta apparens eis, et loquens de regno Dei.
 
 
-[0876A] {#pl.7.0876a}
+[876A] {#pl.7.876a}
 Tunc autem, uti loquitur Cecilius: « Aperuit Christus corda eorum, et Scripturas interpretatus est, quae usque ad id tempus obscurae atque involutae fuerant. » Ipse autem Lactantius (lib. IV Inst., cap. 15) : « Christi, inquit, nativitas et passio patefecit arcana, sicut etiam voces prophetarum, quae cum per annos mille et quingentos et eo amplius lectae fuissent a populo Judaeorum, nec tamen intellectae, nisi postquam illas Christus et verbo et operibus interpretatus est. » Quod si hae ad completas prophetarum de eodem Christo Domino praedictiones referenda esse contendas, non repugnabimus quidem. At certe idem Lactantius postea Cecilii nostri dicta hisce verbis expressius confirmat (ibid., cap. 20) : « Discipulis post mortem Christi, inquit, iterum congregatis Scripturae sacrae litteras, id est, prophetarum arcana patefecit, quae antequam pateretur, perspici nullo modo poterant, quia ipsum passionemque ejus annuntiabant. » Scimus quidem qua temeritate Gallaeus in suis notis Lactantium ibi erroris arguere ausus sit. Sed vanos temerarii hominis conatus in nostra de ejusdem Lactantii libris dissertatione repressimus ac coercuimus.
 
 
-[0876B] {#pl.7.0876b}
+[876B] {#pl.7.876b}
 Auctor vero noster institutum sermonem sic prosequitur (Cecil., cap. 2) : Christus ad vitam revocatus, « ordinavit » et instruxit discipulos suos « ad praedicationem dogmatis ac doctrinae suae, disponens Testamenti novi solemnem disciplinam. Quo officio expleto, circumvolvit eum procella nubis, et subtractum oculis hominum, rapuit in coelum. » Ita quidem ille, qui quamvis hoc in libro mirae prorsus, uti supra notavimus, breviloquentiae studeat; longior tamen est Lactantio, qui brevius dixit (Lactant., lib. IV Inst., cap. 21) : « Ordinata vero discipulis suis evangelica ac nominis sui praedicatione, circumfudit se repente nubes, eumque sustulit in coelum. »
 
 
-[0876C] {#pl.7.0876c}
+[876C] {#pl.7.876c}
 Dubium autem esse non potest quin uterque prioribus verbis illud significare voluerit, quod evangelistae Matthaeus et Marcus a Christo, in coelum mox conscensuro, traditum discipulis suis memorant; et Matthaeus quidem (Matth., cap. XXVIII, 19) : Euntes ergo docete omnes gentes, baptizantes eos in nomine Patris, et Filii, et Spiritus sancti, docentes eos servare omnia, quaecumque mandavi vobis. Marcus vero (Marc., cap. XVI, 15) : Euntes in mundum universum, praedicate Evangelium omni creaturae. Qui crediderit, et baptizatus fuerit, salvus erit. Haec est itaque doctrina, ad cujus praedicationem Christus, uti Cecilius aiebat, discipulos suos ordinavit, sive constituit, atque instruxit: vel, sicut loquitur Lactantius, quae a Christo discipulis suis ordinata et disposita est.
 
 
-[0876D] {#pl.7.0876d}
+[876D] {#pl.7.876d}
 Putant autem nonnulli Cecilium his subsequentibus verbis (Cecil., cap. 2) : Disponens Testamenti novi solemnem disciplinam, ad ea collineasse, quae ex Matthaeo et Marco citavimus, ac sacrum designasse baptisma, quod primis Ecclesiae temporibus solebat sacro paschae et pentecostes die solemniter administrari. Cur non et ad alia omnia, quae ad ipsam christianae religionis doctrinam spectabant? Christus enimvero, ut ex allatis utriusque evangelistae verbis colligitur, non solum discipulis praecepit, ut gentes omnes solemni baptismate tingerent, sed etiam ut praedicarent Evangelium, cunctosque docerent ea servare, quaecumque ipsis prius mandaverat. Et hunc esse Cecilii sensum confici haud obscure potest iis, quae de iisdem Christi discipulis ibidem adjecit: Dispersi sunt per omnem terram ad Evangelium praedicandum, sicut illis Magister Dominus imperaverat.
 
 
-[0877B] {#pl.7.0877b}
+[877B] {#pl.7.877b}
 Denique quidam arbitrantur a Cecilio dictum paulo liberius: Circumvolvit eum procella nubis. A sacro etenim, inquiunt, Lucae textu non erat recedendum, ubi legitur νεφέλη ὑπέλαβεν αὐτόν, nubes suscepit eum (Act. Apost. cap. I, 9) ; et apud Marcum ἀνελήφθη, assumptus est (Marc. cap. XVI, 19) ; atque apud Lucamἀνεφέρετο, ferebatur (Luc. cap. XXIV, 51) . Quae loquendi ratio, uti aiunt, procellam penitus excludit. Quamobrem melius Cyprianus (Cyprian. de idolor. Vanitat., sub. fin.) : In coelum, inquit, circumfusa nube sublatus est. Et Lactantius paulo ante citatus (Lactan. lib. IV Institut., cap. 21) : Circumfudit se repente nubes, eumque in coelum sustulit. Verum quia sacri scriptores non omnino aperte dixerunt quomodo Christus nube sublatus in coelum fuerit, an placide et lente, an velociter et quodam cum impetu, id Cecilius suis verbis explicare voluit. Utrum autem, et quantum hac interpretatione ab vero evangelistarum sensu recesserit, ab eis demonstrandum est, qui tam audacter illum redarguunt.
 
 
-[0877C] {#pl.7.0877c}
+[877C] {#pl.7.877c}
 At rursus ille ab Toinardo corripitur, quod ibidem paulo injuriosus scripserit ab undecim Christi discipulis assumptos in locum Judae Matthiam, et Paulum. Nam prior in Actibus Apostolorum sorte electus traditur (Act. Apost. cap. I, 25 et seqq.; cap. IX, 15 et seqq.; cap. XIII, 2) , et posterior a Christo selectus. Verum auctor noster ita brevitatis causa locutus, non aliud significare videtur, nisi Matthiam et Paulum suo quemque tempore ab aliis apostolis post funestam Judae proditoris mortem, ad Apostolicam dignitatem aggregatos. Sed nemo haud dubie diffitebitur illum, sicut brevius, ita obscurius loqui. Enimvero Paulus tam a Matthia, quam ab aliis undecim Apostolis, in sacrum eorum collegium cooptatus est.
 
 ### ARTICULUS III.
 
 
-[0877D] {#pl.7.0877d}
+[877D] {#pl.7.877d}
 ARTICULUS III.
 Utrum Cecilius recte dixerit Evangelium Christi, ineunte Neronis, sive Decii imperio, per omnes orbis terrae partes fuisse disseminatum.
 Postquam Christus in coelum conscendit, discipuli ejus, inquit Cecilius (cap. 2) , dispersi sunt per omnem terram, ut praedicarent Evangelium, quemadmodum idem ipsemet Christus, uti diximus, praeceperat. Per annos autem viginti quinque, ab Christi videlicet in coelos ascensu, usque ad Neroniani imperii principium per omnes provincias et civitates, vel sicut scripsit Lactantius (Lactant. lib. IV Inst., cap. 21) , a nobis supra citatus, ubique fundamenta Ecclesiae posuerunt. At jacta fuisse ab apostolis ecclesiarum fundamenta nemo est qui nesciat, ultroque non fateatur.
 
 
-[0878A] {#pl.7.0878a}
+[878A] {#pl.7.878a}
 Verum rogabit aliquis quid sibi voluerit Cecilius, cum ibi tam affirmate pronuntiat apostolos initio Neroniani imperii Evangelium disseminasse per totam terram, et christianae Ecclesiae per omnes provincias ac civitates jecisse fundamenta? Numquid per omnem omnino terram, et omnes etiam remotissimos illius recessus? Minime quidem, nec ea Cecilii verba ita ad vivum resecanda sunt. Nam ille postea non minus aperte asseverat ab ipsa Domitiani, qui longo post Neronem tempore regnavit, nece usque ad Deciani imperii primordia, extitisse bonos imperatores Romanos, sub quorum imperio Ecclesia in Orientem et Occidentem sic propagata est (Cecil. cap. 3) : Ut jam nullus esset terrarum angulus tam remotus, quo non religio Dei penetrasset, nulla denique natio, tam feris moribus vivens; ut non suscepto Dei cultu, ad justitiae opera mitesceret. Neronis ergo tempore christiana religio in illos omnes locos nondum penetraverat.
 
 
-[0878B] {#pl.7.0878b}
+[878B] {#pl.7.878b}
 Sed insurgunt aliqui, et haec etiam posteriora Cecilii verba plane penitusque falsa esse contendunt. Nesciebat enim, inquiunt, Americam esse quartam terrae partem, ac tam ille, quam Lactantius, sicut alibi observavimus, antipodas negaverunt. Quomodo ergo, nisi ὑπερβολικῶς asserere poterat nullum, Decio imperante, tam remotum esse terrarum angulum, in quo christiana religio disseminata non fuerit? At miramur sane haec ab eruditis viris serio nobis objici. Nam quicumque ex antiquis Ecclesiae Patribus antipodas esse inficiabantur, et quibus America incomperta erat, cum scriptis tradiderunt christianam religionem fuisse ubique terrarum propagatam, non alias terrae partes designarunt, nisi eas quas credebant ab hominibus habitari.
 
 
-[0878C] {#pl.7.0878c}
+[878C] {#pl.7.878c}
 Nec potiori procul dubio jure nobis objici potest Origenes (Origen. Homil. 29, in Matth.) , qui alicubi testificatur a pluribus non solum barbaris, sed aliis etiam gentibus nullum ad sua usque tempora auditum fuisse christianitatis verbum. Nam Eusebius (Euseb. lib. III histor. Eccles., cap. 1) ex alio illius libro demonstrat apostolos, discipulosque Christi per universum mundum fuisse dispersos; ut illius Evangelium omnibus hominibus annuntiarent.
 
 
-[0878D] {#pl.7.0878d}
+[878D] {#pl.7.878d}
 At quantumvis, arguet aliquis, dubia videatur Origenis ea de re opinio, Augustinus (Augustin. epist. 199) tamen Hesychio objicienti mundum sua aetate Evangelio fuisse repletum, haud dubitanter respondit innumerabiles, ut ipse certo certius compererat, esse in Africa gentes, quibus Evangelium Christi nondum praedicatum fuerat. Quamobrem quod ab apostolis dictum fuit (Act. cap. I, 8) : Eritis mihi testes usque in extremum terrae, id ille putat non ipsis tantummodo promissum, sed universae Ecclesiae, quae usque in consummationem saeculi futura est. Ea itaque Pauli verba (Epist. ad Roman., cap. X, 18) , ex psalmographo desumpta: In omnem terram exivit sonus eorum, et in fines orbis terrae verba eorum, sic intelligenda esse censet; ut quamvis praeteriti sint temporis; iis tamen, sicut similibus aliis prophetarum locutionibus, futurum denotetur.
 
 
-[0879A] {#pl.7.0879a}
+[879A] {#pl.7.879a}
 At non defuerunt etiam, qui existimaverint Evangelium ipsa Cecilii aetate, atque etiam antea, in omnibus terrae partibus fuisse disseminatum. Quid enim, amabo te, clarius et evidentius his Tertulliani verbis (Tertull. lib. adv. Jud. cap. 7) : « In quem alium universae gentes crediderunt, nisi in Christum, qui jam venit? Cui enim et aliae gentes crediderunt, Parthi, Medi, Elamitae, et qui inhabitant Mesopotamiam, Armeniam, Phrygiam, Cappadociam, et incolentes Pontum, et Asiam, et Pamphiliam, immorantes Aegyptum, et regionem Africae, quae est trans Cyrenem, inhabitantes; Romani et incolae, tunc et in Hierusalem Judaei, et caeterae gentes; ut jam Getulorum varietates, et Maurorum multi fines, Hispaniarum omnes termini, et Galliarum diversae nationes, et Britannorum inaccessa Romanis loca, Christo vero subdita, et Sarmatarum, et Dacorum, et Germanorum, et Scytharum, et abditarum multarum gentium, et provinciarum, et insularum multarum nobis ignotarum, et quae enumerare minus possumus; in quibus omnibus locis Christi nomen, qui jam venit, regnat . . . in quibus omnibus locis populus nominis Christi inhabitat. » Et paulo post: « Christi regnum et nomen ubique porrigitur, ubique creditur, ab omnibus gentibus supra enumeratis colitur, ubique regnat, ubique adoratur, omnibus ubique tribuitur aequaliter. » Nec minus perspicue, etsi paulo brevius a Lactantio (Lactant. lib. IV Inst., cap. 26) litteris mandatum legimus: Nulla gens tam inhumana est, nulla regio tam remota, cui passio ejus, Christi, aut sublimitas majestatis ignota sit. Alibi vero: Ab ortu, inquit (Idem lib. V, cap. 23) , solis usque ad occasum, lex divina suscepta est, et omnis sexus, omnis aetas et gens, et regio unitis ac paribus animis Deo serviunt. Sed plura de hoc scriptore, et quomodo inde ad asserendam christianae religionis veritatem argumentetur, planius suo loco ostendimus.
 
 
-[0879D] {#pl.7.0879d}
+[879D] {#pl.7.879d}
 Huc accedat etiam Eusebius (Euseb. lib. IV Histor. Eccles., cap. 7) , qui diserte attestatur, Hadriano imperante, Ecclesiam floruisse per universum orbem, clarissimorum instar siderum, ac per omnes nationes viguisse veram in Christum Dominum fidem.
 Quid vero, quod Chrysostomus de eodem Christi Evangelio ubique propagato, interpretatur haec Pauli ad Colossenses (cap. I, 23) verba: Quod praedicatum est in universa terra. Ibi enim ille animadvertit ab Apostolo scriptum non esse, quod praedicatur, sed quod praedicatum est. Neque porro is ipse solus, sed alii tam antiqui, quam recentiores, existimant verba Apostoli eo proprio et naturali intelligenda esse sensu. Neque tamen dissimulabimus visum pluribus aliis quamdam esse in illis hyperbolen, sive potius synecdochen, qua pars maxima pro toto accipitur. Sed negari etiam non potest Cecilio nostro non defuisse opinionis suae patronos et adstipulatores, qui persuasum utique habuerunt christianam religionem tempore Decii imperatoris per omnes dispersam fuisse orbis terrae partes. Sed hoc loquendi modo, eas tantum comprehenderunt, quas ab hominibus, uti diximus, revera incoli arbitrabantur.
 
 ### ARTICULUS IV.
 
 
-[0880A] {#pl.7.0880a}
+[880A] {#pl.7.880a}
 ARTICULUS IV.
 Quid Cecilius senserit de Petri Romam adventu, de tempore, quo eadem in urbe supremum pontificatum tenuit, de miraculis ibidem ab illo editis, ejusque et Pauli Apostoli interitu.
 
 
-[0880B] {#pl.7.0880b}
+[880B] {#pl.7.880b}
 Jam a nobis demonstratum est vix quidquam in tota Ecclesiastica historia certius stabilitum reperiri, quam ipse, qui a Cecilio nostro recte asseritur, Petri Romam in urbem adventus. Mirum itaque inveniri adhuc aliquem, qui cum illum penitus negare non ausus sit, nunc asserat quemdam adhuc esse de eo dubitandi locum. Quibusnam enim, obsecro te, dubitandi locus esse potest? Non aliis profecto hominibus, quam iis, qui invicta penitus obstinatione excaecati, certissimae veterum, et recentiorum Scriptorum, atque ipsorummet etiam, ut alibi ostendemus, novis heterodoxorum sectis pertinaciter addictorum, auctoritati cedere numquam voluerunt.
 Contra vero plures, ac potissimum iidem heterodoxi homines, ambabus ulnis illud exceperunt, quod Cecilius noster ibidem adjecit: Cum jam Nero imperaret, Petrus Romam advenit. Ab inveterato enim, aiunt illi, de Romano Petri per 25 annos pontificatu errore his tandem aliquando verbis liberamur. Sed haec vetus sententia, quam nunc errorem appellant, paulo enodatius exponenda est.
 
 
-[0880C] {#pl.7.0880c}
+[880C] {#pl.7.880c}
 Testatum autem Eusebius (Euseb. lib. II Eccles. Histor., cap. 15) facit Petrum Claudii Augusti temporibus Romam venisse, ut Simonem Magum expugnaret. Hieronymus vero scribit (Hieronym. Catal. Script. Eccles. cap. 1) id contigisse secundo ejusdem imperatoris anno, Christi autem 43 (Euseb. Chron. ad ann., 43) , vel sicut aliis placet, 42, aut 44, atque ibi Petrum per viginti quinque annos sacerdotalem tenuisse cathedram. Neque tamen opinantur apostolorum principem per totum illud tempus Romae mansisse; sed eum postea rediisse Hierosolymam, atque inde anno Christi 68, aut 69, Romam reversum, ubi cum Paulo apostolo Neronis jussu occisus fuit.
 
 
-[0880D] {#pl.7.0880d}
+[880D] {#pl.7.880d}
 At plura ab eruditis observata sunt, quae contra hanc opinionem repugnare et resistere videntur. Anno quippe Christi 44, uti Eusebius innuit (Euseb. lib. II Hist. Eccles., cap. 10) , Herodes Agrippa, paulo antequam ex hac vita migraret, Petrum apostolum, quemadmodum in Actis Apostolorum legimus (Act. cap. XII, 4) , misit in carcerem. Eodem quoque anno, uti in Eusebiano chronico legitur (Euseb. Chron. ad ann. 45) , oborta est fames, ab Agabo in Apostolorum quoque Actibus praedicta (Act. cap. XI, 28) , eaque post ejusdem Herodis obitum, sicuti ex Josepho colligere est (Josephi lib. XIX Antiq. Judaic., cap. 7, et lib. XX, c. 3) , adhuc perseverabat. Atqui tunc Paulus, sicuti adhuc ex Actibus Apostolorum colligitur (Act. c. II, 30; et cap. XII, 25) eleemosynas, a discipulis collectas, Hierosolymam attulit. Praeterea idem Josephus hanc famem et Herodis mortem anno 4 Claudii Augusti contigisse testificatur. Denique Apollonius apud Eusebium (Euseb. lib. II Hist. Eccles., cap. 18) ex veterum traditione retulit Christum Apostolis suis praecepisse, ne intra duodecim post suum in coelos ascensum annos Hierosolymis excederent. Verum alii ab omnibus hisce difficultatibus sese expedivisse opinantur variis Petri Hierosolyma Romam, et Roma Hierosolymam designatis itineribus.
 
 
-[0881B] {#pl.7.0881b}
+[881B] {#pl.7.881b}
 At recentiores quidam statim atque liber Cecilii nostri divulgatus est, illius testimonium Hieronymi aliorumque omnium auctoritati praeponi voluerunt, palamque asseveraverunt tam fictitia esse illa Petri ante Neronis imperium itinera, quam parum verisimilis est illius per annos viginti quinque Romanus pontificatus. Neque tamen id putant quidquam officere Romanae Ecclesiae primatui, qui non certo quodam numero annorum, quibus eidem Ecclesiae Petrus praefuit, sed fundata ibi Episcopali sede, ac fuso sanguine suo confirmata, institutus, stabilitusque est. Quapropter Papebrochius palam aperteque docuit (Papebr. Conat. Chron. hist.) quinquagesimo tantum Christi anno, et Claudii imperatoris decimo collocatam a Petro Romani et summi pontificii cathedram. Sed hoc ille aliunde, quam Cecilii nostri auctoritate probare conatur.
 
 
-[0881C] {#pl.7.0881c}
+[881C] {#pl.7.881c}
 Utrum vero is ipse auctor noster secundae huic opinioni, quae Romano Petri apostoli per 25 annos pontificatui adversatur, reipsa faveat, jam si lubet, examinemus. Primum itaque asserit apostolos, ab ipso Christi in coelos ascensu usque ad Neroniani imperii principium, in varias provincias per viginti quinque annorum spatium dispersos, Ecclesiae posuisse fundamenta. Secundo Petrum advenisse Romam, cum jam ibi Nero imperaret. At ibi ille non dixit an tum primum, nec antea umquam illuc venerit. Cum autem passim ubique, atque hoc potissimum loco, summae brevitati studeat, nullus dubitandi locus esse videtur, quin Petrum aliis apostolis annumeret, qui diversis in provinciis Evangelium praedicarunt. Atqui si id subaudiri voluit, cur non aliquod etiam ab eodem Petro peregrinante habitum antea in urbem Romam iter? Nonne dici potest priorem illius hanc in urbem accessum idcirco ab Cecilio praetermitti; quia necem jussu Neronis illi illatam, ac quas, tantum ob scelus, nefarius ille imperator poenas luerit, annuntiare properabat? Caeterum tametsi apertissime dixisset Petrum semel tantum, nec ante Neronis imperium Romam adventasse, numquid illius testimonium, si solus ille, nec verus sit Lactantius, Eusebii, Hieronymi, et aliorum veterum scriptorum auctoritati tanta acclamatione anteponi debuit?
 
 
-[0882A] {#pl.7.0882a}
+[882A] {#pl.7.882a}
 Caeterum quam vera certaque est Petri in urbe Roma commoratio, tam ratum fixumque illud esse debet, quod Cecilius noster addidit (Cecil., cap. 2) quaedam divina virtute ab eo edita fuisse miracula. Sed haec ille, nec plura de hisce Petri miraculis verba fecit. At nonnulli suis in hunc locum longioribus notis inquirunt an Cecilius de veris, aut factitiis quibusdam Petri miraculis loquatur. Quodnam ergo insanabile notas scribendi cacoethes adeo transversos egit horum animos? Nonne Cecilius ibidem declarat de his miraculis se loqui, quae Petrus data sibi ab eo, id est, Deo, potestate faciebat? Nonne ea miracula aperte designat, quibus Petrus convertit multos ad justitiam, Deoque templum fidele ac stabile collocavit, id est, Romanam Ecclesiam, his collectam hominibus, quos ad christianam religionem converterat? Quis autem in dubium umquam vocare potuit utrum vera sint ea miracula, quae divina potestate fiunt, et quibus multi convertuntur ad justitiam? Numquid Christi Ecclesia potest aliis miraculis, nisi veris, et divina virtute editis, fundari, ac stabiliri?
 
 
-[0882B] {#pl.7.0882b}
+[882B] {#pl.7.882b}
 Denique Nero, pergit Cecilius (cap. 2) , Petrum cruci affixit, et Paulum interfecit. Baudrius autem ibi ante verbum interfecit in textu additum vellet gladio, idque variis rationibus probare nititur. Sed hujusmodi additamenta sine codicis alicujus auctoritate fieri non debent. Origenes enim apud Eusebium (Euseb. lib. III Hist. Eccles., cap. 1) , simpliciter quoque de Paulo dixit: ἐν τῆ Ρώμη ἐπὶ Νέρωνος μεμαρτυρηκότος, Romae sub Nerone martyrio, perfunctus est. Prius tamen Petrum cruci ibidem affixum fuisse dixerat (Idem lib. II, cap. 25) . At porro eum crucis supplicio et Paulum gladio necatos idem Eusebius, Tertullianus (Tertul lib. de Praescrip., cap. 36; Apologet. cap. 5; et Scorp. cap. 15) , aliique complures haud obscure testificati sunt.
 
 ### CAPUT V.
 
 
-[0882C] {#pl.7.0882c}
+[882C] {#pl.7.882c}
 CAPUT V.
 Examinantur ea quae Cecilius de christianorum moribus, et quibusdam eorum dogmatibus tradidit.
 
@@ -672,139 +671,139 @@ ARTICULUS PRIMUS.
 Quantum christiani, ab iis, quae gentilium diis immolata erant, abhorrerent; utrum Maximinus Imperator omnium primus jusserit cibos venales diis antea libari quam mensis apponerentur, et de nobilissimo martyre, qui vivus ob conscissum Diocletiani edictum exustus est.
 
 
-[0882D] {#pl.7.0882d}
+[882D] {#pl.7.882d}
 Christianis nihil antiquius magisque cordi fuit, quam ut susceptae verae religionis suae praecepta summo studio observarent. Quamobrem maximopere cavebant ne ullo gentilium ritu, vel minima idololatriae umbra contaminarentur. Nos enimvero Cecilius (Cecil., cap. 11) , admonet cum Galerii imperatoris mater dapibus, id est, escis falso alicui deo sacrificatis, quotidie epularetur, tum christianos, iis omnino abstinentes, institisse jejuniis et orationibus. Noverant enim apostolico divinoque mandato, de quo nos alibi, omnibus idolothytis, sive iis, quae falso alicui deo immolata erant, sibi plane penitusque interdici.
 Itaque Maximinus ut eos ad perfringendam hanc legem compelleret, ac plurimi aut his inquinarentur nefandis dapibus, aut fame enecarentur: Primus invenerat, Cecilii haec verba sunt (Cecil. cap. 37) , ut animalia omnia, quibus vescebatur, non a coquis, sed a sacerdotibus ad aras immolarentur, nihilque prorsus mensae apponeretur, nisi aut delibatum, aut sacrificatum, aut perfusum mero; ut quisquis ad coenam vocatus esset, inquinatus inde, atque impurus exiret. Ita in manuscripto codice Colbertino, nihilque ibi, quidquid aliqui dixerint, redundat, aut supervacuum est. Quid autem delibatum perfusumque mero appelletur, nos alibi explicavimus.
 
 
-[0883A] {#pl.7.0883a}
+[883A] {#pl.7.883a}
 Dubium autem aliquibus videtur utrum Cecilius recte dixerit illud a Maximino omnium primo constitutum, ac de quibuslibet generatim intelligendus sit animalibus aut de iis tantum, quae ejusdem Maximini mensae apponebantur. Nam Eusebius narrat (Euseb. de Martyrib. Palaest. cap. 9) , illum publico edicto imperasse; ut cuncti tam viri quam mulieres, tam servi quam infantes cogerentur immolatis hostiarum carnibus vesci, cuncta venalia foedari sacrificiorum libatione, atque ante publicas balneas, quasi in insidiis, collocari custodes, qui lavantes illic homines exsecrandis sacrificiis polluerent. Verumtamen arbitrantur nonnulli ex quibusdam martyrum actis colligi posse illud antea a Decio fuisse imperatum. Quocirca sensum hunc Cecilii esse putant: Maximinum omnium primum invenisse, sive praecepisse, ut Palatini tantum, non vero caeteri omnes ea dumtaxat animalium carne, iisque escis vescerentur, quae diis prius immolatae fuissent. Et certe eo tendere videntur haec Cecilii verba: Animalia omnia quibus vescebatur, nimirum ipse Maximinus cum iis, qui mensae ejus accumbere consueverant. Verumtamen quia subjungit: Nihilque prorsus mensae apponeretur, generalis forsitan videbitur hic loquendi modus, et omnium mensas complecti. Sed ibi post nomen mensae, si subaudiendum est suae, Cecilii verba de iis intelligenda sunt, qui in Maximini palatio versabantur, quotidianisque ejus epulis accumbebant. Nos tamen veremur ne magis subtilis, quam vera sit haec exceptio. Si Decius enim prius jusserat nihil nisi diis delibatum mensis apponi, tam suam procul dubio quam aliorum mensas hoc edicto complectebatur. Quo autem immanior hujus, et Maximini, caeterorumque tyrannorum feritas, eo certe major erat christianorum in fame aliisque horrendis cruciatibus invicto plane animo toleratis constantia et fortitudo. Quid vero ea timuissent, qui solebant pro Christi fide mortem ultro lubenterque obire?
 
 
-[0883D] {#pl.7.0883d}
+[883D] {#pl.7.883d}
 Quamvis autem illud ex iis, quae in superioribus dissertationibus saepe observavimus, et inferius observanda sunt, evidentissime demonstretur; praetermittere tamen non possumus memoratum ab auctore nostro exemplum nobilissimi cujusdam martyris, qui Diocletiani et Galerii adversus christianos edictum, publico in loco appensum, « etsi non recte » ait Cecilius « magno tamen animo diripuit, et conscidit. Cum irridens diceret victorias Gothorum et Sarmatarum praepositas: statimque productus, non modo extortus, sed etiam legitime coctus, cum admirabili patientia postremo exustus est. » Eadem vero historia sic ab Eusebio (Euseb. lib. VIII Histor., cap. 5) , etiam descripta fuit: « Primum quidem simul ac edictum contra Ecclesias propositum est Nicomediae, vir quidam minime obscurus, sed saecularium honorum praerogativa in primis conspicuus, zelo quodam divino commotus, et ardore fidei incitatus, edictum illud, Diocletiani et Galerii, in publico et illustri urbis loco affixum detraxit, et tamquam impium et scelestum manibus suis discerpsit: idque duobus Imperatoribus, in eadem urbe commorantibus, quorum alter senior, Augustus, Diocletianus primum inter omnes imperii gradum, alter vero, Galerius, quartum obtinebat. Hic igitur cum primus omnium in ea civitate hujusmodi facinore inclaruisset, statim ea supplicia perpessus, quae post tantam audaciam ei infligenda esse credibile erat, laetitiam, ac tranquillitatem animi usque ad ultimum spiritum conservavit. » Atque ita Valesius latina fecit graeca Eusebii verba, quae quidem satis dilucide explicata, et omnibus obvia, hic transcribere tam longum quam inutile foret.
 
 
-[0884B] {#pl.7.0884b}
+[884B] {#pl.7.884b}
 Vides autem longiorem sane, sed clariorem esse Eusebii, quam Cecilii nostri narrationem. Enim vero intellectu facile non est quid ipse Cecilius his verbis significat conscissum esse a martyre edictum: Cum illudens diceret victorias Gothorum et Sarmatarum praepositas. Quapropter obscurum huncce locum varii diverso plane modo interpretantur. Aliqui enim putant ibi derideri usurpata ab imperatoribus Gothicorum et Sarmaticorum nomina: alii vanam de illorum in Gothos et Sarmatas victoriis ostentationem; alii parem eorum barbariem, ac devictorum ab ipsis Gothorum, et Sarmatarum; alii denique aliquid majus graviusque in textu Cecilii latere, quod sine alio codice manuscripto divinari nequeat. Nonne autem dici posset memoratum martyrem hac amara irrisione palam exprobrasse decretum illud tam crudele non esse revera Romanorum piorumque Imperatorum edictum, sed scriptum aliquod, quo cruentae, et sanguinolentae quaedam Gothorum et Sarmatarum, vel fictae et imaginariae Romanorum de profligatis a se Gothis et Sarmatis victoriae proponebantur?
 
 
-[0884C] {#pl.7.0884c}
+[884C] {#pl.7.884c}
 Caeterum cum ironia sit, tanti haud dubie non est momenti scire quid auctor noster ea significare voluerit, quam haec duo illius de eodem martyre verba, legitime coctus. Varia autem tormentorum genera recenset, quibus sanctissimus hic martyr discruciatus est. In judicium enimvero productus, primumque extortus, id est, de hoc facto, quod tamen non negabat, quaestionem magnis cruciatibus habuit. Sic quippe infra Cecilius dixit: Extorti parentes, et mariti, ut filias, ut conjuges, ut opes suas proderent. Seneca vero (Senec. epist. 66) : Per longam nervorum contradictionem extortos minutatim. Secundo martyr legitime coctus dicitur, hoc est, inquit gallicus hujus libri interpres, craticulae impositus, quod alii rejiciunt. Sed Prudentius (Prudent., hymn. de S. Laurent, vers. 409, et seqq.) de divo Laurentio craticulae imposito haec cecinit: Praefectus inverti jubet: Tunc ille: Coctum est, devora, Et experimentum cape Sit crudum an assum suavius. Verum dici tamen potest non omne quod coctum est, craticulae fuisse impositum. Aliqui vero existimant haec verba, legitime coctus, idem sonare ac secundum latas ab Imperatoribus leges coctus, id est, combustus. Et certe adverbium legitime apud jurisconsultos significat id, quod ratione legum observatur, vel ordinarie fit. Eo enim sensu dicuntur legitimi gladiatores et feriae legitimae. Verum quia hic martyr initio persecutionis a Diocletiano excitatae necatus fuisse traditur, probandum utique erat datam tunc esse legem, qua christiani lento igne cremarentur. Noster siquidem Cecilius (Cecil. cap. 21) , hanc a Galerio postea latam memorat. Quis autem antea potuit praefato sensu recte scribere martyrem data a solo tantum quodam judice sententia coctum legitime? Quamobrem quidam legendum suspicantur lentissime, sed contra manuscripti codicis fidem. Donec igitur alius emendatior inveniatur, expende, quaeso, an una, et quae ex his duabus interpretationibus tibi magis arrideat. Quidquid autem pronuntietur, Cecilius haec longe clarius de illo invictissimo martyre dixit: Cum admirabili patientia postremo exustus est.
 
 
-[0885B] {#pl.7.0885b}
+[885B] {#pl.7.885b}
 Quis porro fuerit illustrissimus ille christianus athleta si roges, tibi respondebimus nihil de eo certius suppetere, quam quod ex Cecilio nostro et Eusebio retulimus. At Eusebius diserte asserit hunc virum fuisse saecularium honorum praerogativa in primis conspicuum. Sed ibi a doctissimo Baluzio erroris arguitur. Cur ergo? Quia tunc, inquit Baluzius, Nicomediae commorabatur Firmianus Lactantius, hujus libri, de quo agimus, auctor. Martyris igitur nomen ignorare non poterat. At reipublicae christianae intererat, ut illud omnibus patefaceret, si tantis honorum praerogativis fuisset conspicuus. Sed paucis morabor te, vir eruditissime. Nobis, obsecro, edissere utrum Lactantio, quem nunc tibi hujus libri auctorem esse dabimus, minus fas fuerit hujus martyris nomen reticere ob saeculares dignitates, quam propter tam insigne martyrium? Firmianus, inquis, Lactantius ignoravit illius nomen; quia homo erat obscurus. Sed illud, inquibo, ignorare non potuit; quia celeberrimus fuit martyr, qui in urbe, ubi imperatores, et ipse Lactantius, uti ais, degebant, tam gloriosa non ipsi soli, sed christianis omnibus, morte vitam finivit. Reipublicae ergo christianae multum intererat ut Lactantius invictissimi illius martyris, quamvis alias obscurissimi hominis, nomen caeteris omnibus tam christianis, quam gentilibus manifestum faceret; ut confunderentur hi, et illi, ad religionis suae defensionem magis accenderentur. At Eusebius forsitan et Cecilius ejus nomen praetermiserunt, quia tunc omnibus satis erat compertum.
 
 
-[0885D] {#pl.7.0885d}
+[885D] {#pl.7.885d}
 In antiquis autem martyrologiis, ab nono saeculo scriptis, hunc martyrem Johannis nomine appellatum legimus. Sed certa plane non est illorum fides, atque in eis citatur Rufinus (Rufin. lib. VIII Histor. Eccles. cap. 5) qui in sua Eusebianae historiae interpretatione nullius nomen indicavit. Nec certior est Papebrochii opinio, qui arbitratur hunc esse Georgium, celeberrimum martyrem. Quibusdam enimvero dumtaxat conjecturis illam confirmare nititur, quae aliis levioris videntur momenti, atque ad eam probandam minime sufficiunt. Satis est igitur ingenue fateri tam incognitum esse hujus martyris nomen, quam gloriosum fuit illius pro Christi fide certamen, et illustris victoria.
 
 ### ARTICULUS II.
 
 
-[0886A] {#pl.7.0886a}
+[886A] {#pl.7.886a}
 ARTICULUS II.
 De summa christianorum potestate in daemones, quos in sacrificiis, a Diocletiano factis, signo crucis Dominicae fugaverunt, ac utrum, et quomodo fas eis fuerit his ethnicorum sacrificiis interesse.
 
 
-[0886B] {#pl.7.0886b}
+[886B] {#pl.7.886b}
 Maxima sane erat christianorum in daemones potestas, mirumque in eos exercebant imperium. Ab illis etenim solo crucis signo fugabantur. Nostrae autem admirationis dignum profecto tantae potestatis exemplum nobis Cecilius (Cecil. cap. 10) suppeditat. Cum Diocletianus, inquit, « in partibus Orientis, Nicomediae videlicet, immolabat pecudes, tum quidam ministrorum, scientes Dominum, cum assisterent immolanti, imposuerunt frontibus suis immortale signum; quo facto, fugatis daemonibus, sacra turbata sunt. Trepidabant aruspices, nec solitas in extis notas videbant, et quasi non litassent, saepius immolabant. Verum identidem mactatae hostiae nihil ostendebant, donec magister ille aruspicum Tagis, seu suspicione, seu visu, ait idcirco non respondere sacra, quod rebus divinis profani homines interessent. » Alia vero in dissertatione ostendimus eadem a Lactantio in genuinis divinarum Institutionum libris memoriae mandari.
 
 
-[0886C] {#pl.7.0886c}
+[886C] {#pl.7.886c}
 Quod autem aliqui argumentum inde erui posse putant, quo hic de Mortibus persecutorum liber eidem asseratur Lactantio, illud aliis non magni ponderis videbitur. Haec namque historia satis celebris, et ubique divulgata fuit: ut ab diversis ejusdem ac diversae aetatis scriptoribus memoriae traderetur. Deinde vero Lactantius (Lactant. lib. IV Instit., cap. 27) non eodem plane modo eam descripsit, atque Cecilius. Neque etiam ille, quemadmodum hic auctor noster, dixit et saepius et frustra repetitas ab ethnicis sacerdotibus pecudum immolationes.
 
 
-[0886D] {#pl.7.0886d}
+[886D] {#pl.7.886d}
 Denique longe obscurior videtur Cecilii quam Lactantii narratio. Enimvero hunc Cecilius loquitur in modum: Quidam ministrorum, scientes Dominum, cum assisterent. Sed quinam, obsecro te, sunt illi ministri, an Christi, vel Diocletiani, aut sacrificiorum? Totidem enim modis ambigua illa verba possunt utique explicari. At eam obscuritatem plane sustulit Lactantius, cum scripsit: Quidam ministrorum nostrorum. Forte tamen Cecilius in Lactantii textu legerat, quod in duobus illius manuscriptis regiis antiquioribus scriptum est: Quidam ministrorum e cultoribus Dei, idque his verbis expressit, scientes Dominum. Sed quamquam res ita sit, numquid idcirco sic loqui debebat; ut vix ab ullo intelligi posset?
 
 
-[0887A] {#pl.7.0887a}
+[887A] {#pl.7.887a}
 Verum alia inde suboritur difficultas: quomodo christiani, et quod gravius est, christianorum ministri, ausi fuerint ethnicorum sacrificiis interesse. Sed illius nodum his Tertullianus (Tertull. lib. de Idolol., cap. 16) solvit verbis, quae prius corrupta, sic ex manuscripto codice Agobardi a Rigaltio emendata sunt: « His (nuptiis) accommodantur sacrificia. Sim vocatus, nec adsacrificii (id est, sacrificio associati) sit titulus officii, et operae meae expunctio (hoc est, persolutio), quantum sibi libet. Utinam quantum sibi quidem; nec videre possemus, quae facere nobis nefas est. Sed quoniam ita Malus circumdedit saeculum idololatria, licebit adesse in quibusdam, quae nos homini, non idolo officiosos habent. Plane ad sacerdotium, et sacrificium vocatus, non ibo; proprium enim idoli officium est: sed neque consilio, neque sumptu, aliave opera in ejusmodi fungar. Si propter sacrificium vocatus assistam, ero particeps idololatriae; si me alia causa conjungit sacrificanti, ero tantum spectator sacrificii. » Docet itaque Tertullianus optandum sane ut nullus christianus adsit gentilium sacrificiis, quae quidem umquam facere fas ipsi non erat. Sed quia christiani, cum gentilibus permixti, illos sua propter officia, aut servitutem ad deorum templa et sacrificia sequi cogebantur, tum iis adesse licebat, si ad sacrificium minime vocati, debita quibusdam officia, non idolo, sed homini tantum, verbi gratia, domino suo persolverent. Tunc quippe non participes erant sacrificii, sed dumtaxat spectatores. Quamobrem alio ille in libro docet (Idem lib. de Spectac. cap. 9) nullam de locis esse praescriptionem: « Nam templa, inquit, ipsa sine periculo disciplinae adire servus potest, urgente causa simplici dumtaxat, quae non pertinet ad proprium ejus loci negotium, vel officium. » Verum haec procul dubio indulgentia videbatur urgentem propter necessitatem infirmioribus concessa, quam alii fortiores magno animo respuebant.
 
 
-[0887C] {#pl.7.0887c}
+[887C] {#pl.7.887c}
 Christiani vero, qui Diocletianum diis suis sacrificantem comitabantur, hi imposuerunt frontibus suis immortale crucis Christi signum. Lactantius quoque illud similiter appellat signum immortale (Lactant. lib. IV Inst., cap. 27) quo tanquam muro inexpugnabili christiani frontem suam muniebant. De antiquissimo autem christianorum more signum crucis frontibus imponendi, et de admirabili illius ad fugandos daemonas potentia, nos in alia nostra de genuinis Lactantii libris dissertatione disputavimus.
 
 
-[0887D] {#pl.7.0887d}
+[887D] {#pl.7.887d}
 Illud porro crucis signum tam a Cecilio nostro, quam a Lactantio idcirco immortale vocatur; non solum quia daemonibus est inexpugnabile, et ab iis vinci numquam potuit, sed etiam quia, ut ait Lactantius, (lib. IV. Inst., cap. 26) saluti est omnibus, qui signum sanguinis, id est, crucis, qua sanguinem fudit, in sua fronte conscripserint. Audisne cur ille crucis signum immortale vocet, et unde insuperabilem ejus virtutem repetat, ex ipso videlicet Christi sanguine, quem ei affixus, pro hominum salute effudit? Quis autem nisi heterodoxus homo, falsis sectae suae erroribus plane circumventus, negare potest sanam omnino et veram esse hanc doctrinam?
 
 ### ARTICULUS III.
 
 
-[0888A] {#pl.7.0888a}
+[888A] {#pl.7.888a}
 ARTICULUS III.
 De crucis Dominicae signo, quod Constantino Magno apparuit, et cujus virtute insignem de Maxentio reportavit victoriam, ubi et de sacris imaginibus.
 Crucis signum a Cecilio non modo immortale appellatur, sed etiam coeleste, cujus tanta est virtus; ut exercitus Constantini Magni eo armatus, insignem de Maxentio tyranno victoriam mirandum in modum retulerit. Quale autem illud crucis signum, quomodo, et quo jubente, expressum fuerit, his paucis verbis exposuit Cecilius (Cecil. cap. 44) : « Commonitus est in quiete Constantinus, ut coeleste signum Dei notaret in scutis, atque ita praelium committeret. Fecit ut jussus est, et transversa X littera summo capite circumflexo Christo in scutis notat. » It aquidem ille paulo, uti assolet, brevius et obscurius. Sed id Eusebius (Euseb. lib de Vita Constant., cap. 28 et 29, pag. 422) longe clarius huncque descripsit in modum: « Horis diei meridianis, inquit, sole in occasum vergente, crucis tropaeum ex luce conflatum σταυροῦ τρόπαιον ἐκ φώτος συνιστάμενον, soli superpositum, ipsis oculis se vidisse affirmavit, cum hujusmodi inscriptione,Τούτω νίκα, Hoc vince; eo viso, et se ipsum, et milites, qui ipsum, nescio quo iter facientem, sequebantur, et qui spectatores fuerant, vehementer obstupefactos. Interim ipse, ut aiebat, addubitare coepit quidnam hoc spectrum sibi vellet. Cogitanti ipsi, et diu multumque apud se reputanti, nox tandem supervenit. Tum vero Christus Dei dormienti apparuit cum signo illo, quod in coelo ostensum fuerat, praecepitque ut militari signo, ad similitudinem ejus, quod in coelo vidisset, fabricato, eo tamquam salutari praesidio in praeliis uteretur. » Ibi autem Eusebius certo palamque asseverat se id ex ipsomet accepisse Constantino: qui quidem ne quis de facto tam mirabili signo dubitaret, sacramenti religione confirmavit. Post Eusebium vero haec eadem rursus a Socrate et Sozomeno litteris consignata legimus.
 
 
-[0888D] {#pl.7.0888d}
+[888D] {#pl.7.888d}
 Nec movere quemquam debet, quod Cecilius dicat crucis signum Constantino semel in quiete, Eusebius vero bis, ipsique primum vigilanti, ac militibus, sole lucente, ac postea illi soli dormienti nocte divinitus ostensum. Auctor etenim noster, qui sermonis, uti diximus, brevitatem passim ubique sectabatur, satis esse putavit unam dumtaxat retulisse Constantini visionem, quae ei adhuc ancipiti omnem prorsus scrupulum et dubitationem sustulit.
 Pari profecto breviloquentia, sed tanta obscuritate Cecilius depinxit illud crucis signum, ut in verbis ejus explicandis tot sint fere sensus, quot capita. Nec desunt etiam, qui corruptum illius textum suspicantur. At huic tenebricoso loco lucem forsitan aliquam affert jam laudatus a nobis Eusebius (Euseb. lib. I de Vita. Constant., cap. 31) , qui illud signum quomodo a Constantino effingi jussum est, sic descripsit: Hasta, inquit, longior, auro contexta, transversam, instar crucis, antennam habebat. In ipsa autem hastae summitate corona gemmis et auro contexta, posita erat, in qua nomen Christi duabus tantum primis ejus litteris graecis, Χ videlicet et Ρ designabatur,Χιαζομένου, inquit Eusebius, τοῦ Ρ κατὰ τὸ μεσαίτατον, littera Ρ maxime in medio decussata. Purpureum autem velum auro gemmisque fulgens, antennae affixum dependebat, atque ad ipsius summitatem, et sub ipso crucis signo erat aurea Constantini et liberorum ejus effigies, pectore tenus depicta. At ibi Eusebius non modo crucem describit a Constantino visam, sed ornamenta etiam aurea et gemmea, quibus ab eo deinceps decorata fuit. Narrat enim nihil ipsi primum apparuisse, nisi signum crucis in coelo ex luce conflatum. Caetera vero posthaec ab illo adjecta sunt, excepto haud dubie Christi monogrammate, sive duabus primis litteris graecis, quibus totum nomen ejus significatur. Cecilius autem has duas nominis Christi priores litteras inter se connexas designare videtur his verbis: Transversa X littera summo capite illius circumflexo. Sed ibi littera P, quae secunda est nominis Christi, a librario fortassis omissa est; quia graecam majusculam esse nesciebat, et priorem putabat esse latinam. Crucis porro signum cum nominis Christi monogrammate tale Cecilius designavit, quale in nummis, aliisque monumentis antiquissimis saepissime repraesentatur.
 
 
-[0889C] {#pl.7.0889c}
+[889C] {#pl.7.889c}
 Quis itaque animo adeo patienti esse potest, ut ullo absque motu heterodoxorum quorumdam hominum ferat pervicacem audaciam, qui cum hanc crucis Christi, aliasque omnes sacras imagines proscribant, ac detestentur, temere asserunt illo signo nullam crucis effigiem, sed solum Christi nomen fuisse repraesentatum? Quid enim magis temerarium et falsum fingi poterat? Quid evidentius et certius testimonio Eusebii, qui quidem quale esset illud signum suismet oculis viderat: Ὃ δὴ καὶ ἡμᾶς ὀφθαλμοῖς ποτὲ συνέβη παραλαβεῖν. Atqui ipse expresse affirmat illud esse σταυροῦ τροπαιον, crucis tropaeum, et σήμειον, signum. At non crux, inquiunt, sed Christus mundi Salvator est. Quid inde? Numquid idcirco contra Eusebii et aliorum omnium auctoritatem confici potest illud, quo de agimus, non fuisse revera crucis Christi signum, ejusque effigiem?
 
 
-[0889D] {#pl.7.0889d}
+[889D] {#pl.7.889d}
 Multo sane minus ferri debet vix sane credibilis Tollii impudentia, qui ausus est palam asseverare hanc ostensae Constantino crucis Christi imaginem esse stratagema, ad militares veterum Imperatorum fraudes referendum. Sed impudentissimus ille homo a sodali suo Baudrio recte castigatur. Qua enimvero putas ratione id ab eodem Tollio ibi probatum? Nulla penitus. Et certe quid afferre poterat contra illud crucis signum, quod non solus Constantinus, sed omnes etiam, qui illum comitabantur milites tam perspicue viderunt; ut, eo viso, vehementer, sicut ait Eusebius (Euseb., ibid., cap. 28) , obstupefacti fuerint? Sed de eo adhuc postea.
 
 
-[0890A] {#pl.7.0890a}
+[890A] {#pl.7.890a}
 At dubium profecto tibi videbitur an quidam Tollii sodales ipsius non vicerint temeritatem. Non hoc enim factum ille penitus negare ausus est, sed absurdissime interpretatur. Alii vero ut illud aut falsum, aut saltem incertum esse ostendant, nobis objiciunt nullam ab Eusebio hujus signi in Ecclesiastica historia sua fieri mentionem. Sed quid, amabo te, ea argumentatione magis futile, magisque imbecillum? Nonne ad asserendam rei alicujus veritatem sufficit, ut testis omni fide dignus semel atque asseveranter affirmet nihil esse ea certius et verius? Numquid illius in uno libro silentium disertae et expressae ejus in alia commentatione assertioni praeferendum est?
 
 
-[0890B] {#pl.7.0890b}
+[890B] {#pl.7.890b}
 At quis opus erat, inquiunt, ut Constantinus jurejurando firmaret se vidisse crucis Dominicae signum, si tam mirabilis prodigii innumerabiles propemodum fuerint spectatores? Sed quandonam, quaeso, juravit hoc jusjurandum? Num praesentibus iisdem militibus? Minime quidem: sed longo, ait Eusebius, post tempore, atque idcirco coram aliis quibusdam, qui hoc signum coeleste non viderant, aut certe dubitabant utrum vera Constantinus narraret.
 Instat tamen recentior quidam heterodoxus signum illud naturale fuisse phaenomenum, quod Constantinum, Astrologiae scientia parum haud dubie imbutum, ita in sui rapuit admirationem, ut divinum falso existimaverit. Numquid omnes etiam milites, atque alii etiam, qui tanto numero eum comitabantur, eadem ignoratione decepti sunt? Numquid etiam naturalis fuit horum verborum τούτω νίκα, hoc vince, et primarum nominis Christi litterarum inscriptio, aut ea fortuito casu accidit? Nemini certe sani capitis homini id umquam veniet in mentem. Atqui Eusebius, quidquid scriptor ille frustra reclamet, palam diserteque asserit visa lectaque fuisse a Constantino Magno et haec verba, et illas quoque litteras. Quis autem Eusebio, tunc viventi, potius quam temerario nostri temporis scriptori, nulla auctoritate fulto, fidem non habeat?
 
 
-[0890C] {#pl.7.0890c}
+[890C] {#pl.7.890c}
 Non amplius itaque hic vel alii audiendi sunt, qui nobis adhuc perperam objectant hanc historiam paulo aliter a Sozomeno, Philostorgio, ac quibusdam aliis recentioribus, quam ab Eusebio nostroque Cecilio describi. Quis namque nescit facta quaedam et eventa a nonnullis scriptoribus fusius enarrari, ab aliis vero brevius? Numquid ergo ullus ea idcirco falsitatis arguere umquam audebit? Ad haec vero citati Scriptores nullibi negant visum a Constantino Magno Dominicae crucis signum: immo vero illud potius stabiliunt et confirmant.
 
 
-[0890D] {#pl.7.0890d}
+[890D] {#pl.7.890d}
 Denique nonnulli gratis fingunt Christi nomen in eo admirabili signo repraesentatum non fuisse. Nam hi non modo vetustissimorum Scriptorum, sed sociorum etiam suorum mox citatorum testimonio revincuntur. Sed quid mirum si homines errore ducti sibi invicem contradicant? Alios quoque nihil juvat dixisse signum illud antea in militaribus praefixum fuisse signis, ac vexillis. Quamvis enim hoc ab eis meridiana luce clarius demonstraretur, non inde tamen umquam conficietur nec a Constantino, nec ab ejus exercitu visum revera fuisse crucis Christi tropaeum, conflatum luce, ac soli superpositum.
 
 
-[0891A] {#pl.7.0891a}
+[891A] {#pl.7.891a}
 Sed pudet his futilibus heterodoxorum hominum, omnes sacras crucis Christi, aliasque imagines quoquo tandem modo evertere conantium, confutandis argutiis immorari. At quantovis insano furore in eas abripiantur, neque hi neque ullus alius mentis suae compos, umquam negabit, illud verum esse, quod subjungit Eusebius (l. I de Vita Constant., c. 31) : Hoc quidem salutari signo, τούτω μὲν τῶ σοτηρίω σημείω, tamquam munimento adversus oppositas quorumvis hostium copias imperator, Constantinus, semper est usus, aliaque ad ejus similitudinem expressa signa cunctis exercitibus praeferri voluit. Palam itaque Eusebius declarat signum crucis Christi salutare cunctis esse, illudque a christianis omnibus magno in honore et pro munimento habitum. Quis autem fidem illi derogabit ea enarranti, quae publice agebantur, et quorum ipse oculatus testis erat? quamobrem hujus salutiferi signi osoribus et inimicis objicere possumus, quod olim Prudentius gentili Symmacho dixerat: Agnoscas Regina (id est Roma ) libens mea signa necesse est, In quibus effigies crucis, aut gemmata refulget, Aut longis solido ex auro praefertur in hastis. Hoc signo invictus, transmissis Alpibus, ultor, Servitium solvit miserabile Constantinus. (Prudent., lib. II contra Symmach., §18 et 19.)
 
 
-[0891C] {#pl.7.0891c}
+[891C] {#pl.7.891c}
 Urgent tamen Iconomachi, ac contra aliarum sacrarum imaginum usum rursus objectant nullum prorsus, teste Cecilio nostro (Cecil. cap. 12) , in Nicomediensi Ecclesia ab ethnicis, dum eam subverterent, inventum Dei simulacrum, tametsi illud diligentisme quaesierint. Sed in animis gentilium ea falsa, ut alibi animadvertimus, insederat opinio caput asini a christianis revera adorari. Quid ergo mirum, si ethnici Deum christianorum Onochoitem, sicuti a Tertulliano dictum annotavimus, in ea Ecclesia sedulo quaesitum, non invenerint? Deinde vero tametsi christiani tunc nullam Dei, ut pote invisibilis, imaginem habuerint, numquid inde recte colligitur, rejectas ab eis omnes alias Christi caeterorumque, qui vitam sanctissimam egerant, sacras imagines? At certe a nobis jam satis perspicue demonstratum est christianos retinuisse crucis Christi effigiem, quam pio sane cultu prosequentes castris suis praeviam perferre consueverant. De sacrarum porro imaginum religioso cultu in superioribus nostris dissertationibus disputavimus.
 
 ### ARTICULUS IV.
 
 
-[0891D] {#pl.7.0891d}
+[891D] {#pl.7.891d}
 ARTICULUS IV.
 De templis antiquorum christianorum, eorumque bonis et possessionibus, de operum bonorum meritis, et utrum Cecilius aliquid de Christi millenario in terris regno tradiderit.
 Certo sane certius est magna amplaque ante Diocletiani imperium constructa fuisse a christianis templa. Paulo enim ante vidimus, quod postea clarius explicabitur, editissimum non solum a Cecilio nostro; sed etiam a Lactantio (Lactant. lib. IV Inst. cap. 27) memorari Nicomediense templum, quod initio persecutionis, ab eodem Diocletiano commotae, solo adaequatum est. Testatum vero Eusebius (Euseb. lib. VIII histor. Eccles. cap. 1) , facit neminem esse, qui possit cumulate describere innumerabilem hominum tunc quotidie ad fidem Christi confugientium turbam, magnumque ecclesiarum in singulis urbibus numerum, ac frequentissimos populorum in eas concursus.
 
 
-[0892A] {#pl.7.0892a}
+[892A] {#pl.7.892a}
 Neque sua tantummodo christianis erant templa, sive ecclesiae, sed alia quoque bona et possessiones, quae ad eorum corpus, sive civilem ipsorum communitatem ac societatem pertinebant. In Licinii namque et Constantini Magni edicto, quod auctor noster (Cecil. cap. 47) integrum retulit, haec leguntur: « Et quoniam iidem christiani non in ea loca tantum, ad quae convenire consueverunt, sed alia etiam habuisse noscuntur, ad jus corporis eorum, id est, Ecclesiarum, non hominum singulorum pertinentia, ea omnia lege, qua superius, comprehendimus, citra ullam prorsus ambiguitatem, vel controversiam usque iisdem christianis, id est, corpori et conventiculis eorum reddi jubebis. » Eusebius vero (Euseb. lib. VII histor. Eccles. cap. 30) , narrat Aurelianum imperatorem, a christianis interpellatum, jussisse, ut Paulus Samosatenus haereticus pelleretur domo Ecclesiaeτῆς ἐκκλησίας οἴκου, et haec domus iis traderetur, quibus Italici christianae religionis antistites, et Romanus episcopus scriberent. Alibi autem memoriae prodidit (Idem, lib. II de Vita Constant., cap. 39) . Constantinum Magnum praecepisse similiter, ut omnia quae ad Ecclesias recte visa fuerint pertinere, sive domus, sive possessiones, sive agri, sive horti, sive quaecumque alia, nullo tamen jure, quod ad dominium pertinebat, imminuto, restituerentur.
 
 
-[0892C] {#pl.7.0892c}
+[892C] {#pl.7.892c}
 Operae praeterea pretium est illa hic animadvertere, quae de bonorum operum meritis a Cecilio nostro tradita legimus. De Donato enim aliisque Christi confessoribus, qui pro tuenda illius fide varios cruciatus mira invictaque patientia pertulerant haec ille (Cecil. cap. 1) scribit: Gloriosa confessione sempiternam coronam pro fidei suae meritis quaesierunt. Vides sane quam diserte fidei meritum praedicet, asseratque eo sempiternam coronam comparari. Sed Columbus respondet verbum mereri saepe accipi pro nancisci, adipisci, et sortiri, ita ut eventum potius quam jus, et dignitatem, vel eventum etiam, non solum jus et dignitatem significet. Esto sane, hoc verbum aliquando eo sensu a bonis auctoribus accipiatur. Non de iis quaeritur, sed quo sensu Cecilius illud adhibuerit. At certe ab eo non sumitur pro fidei eventu. Quo enim sensu vir sana mente praeditus dicere potuit confessores Christi pro fidei suae non jure et merito, sed eventu coronam sempiternam quaesierunt? Numquid id solo casu fortuitoque eventu accidit? Ad haec vero quamquam Columbo daremus meritum ibi significare eventum, quid inde proficiet? Quisnam esse potuit ille fidei eventus, nisi ipsummet illius meritum, quo confessores Christi sempiternam coronam quaesierunt? Magis ergo laudanda Baudrii, etsi ejusdem, atque Columbus, sectae scriptoris sincera confessio, qua ingenue declarat haec Cecilii nostri aliaque aliquot veterum Ecclesiae Patrum verba de bonorum operum mercede et meritis esse intelligenda.
 
 
-[0893A] {#pl.7.0893a}
+[893A] {#pl.7.893a}
 Neque porro ibi tantum id asseruit Cecilius, sed alibi postquam varia retulit tormenta, quae idem Donatus pro asserta Christi fide perpessus fuerat: Corona integra tibi, inquit (Idem, cap. 16) pro virtutibus et meritis in regno Dei reservatur. Nonne ibi Cecilius apertissime causam rationemque profert, nempe virtutes et merita, propter quae corona illi in regno Dei reservabatur? Sana igitur et orthodoxa de bonorum operum meritis doctrina clarius asseri explicarique non poterat. Citatus autem Baudrius nobis hic promiserat se eam in singulari dissertatione enodaturum, sed morte praeventus promissis non stetit. Nos autem in superioribus nostris dissertationibus, pro ut se se dedit occasio, illam pro virili parte nostra exposuimus.
 
 
-[0893B] {#pl.7.0893b}
+[893B] {#pl.7.893b}
 Denique observabimus quosdam opinari ab auctore nostro designari millenarium Christi regnum, ubi ait (Cecil. cap. 2) in fine mundi fore initium Christi sanctum et sempiternum, cum descendere coeperit. Sed e contrario aliis multo potiori jure videtur his verbis illud idem millenarium Christi in terris regnum destrui evertique funditus. Millenarium quippe sempiternum esse non potest. At si haec vera sit Cecilii opinio, is profecto Lactantius esse non potest, qui totis viribus falsum illud Christi regnum, ut alibi vidimus, asserere frustra conatus est. Scimus quidem mutilum et hiantem esse hunc Cecilii locum: sed vacua ibi spatia brevissima sunt, nulloque modo videntur potuisse quidquam comprehendere, quo illud millenarium Christi regnum denotetur.
 
 ### CAPUT VI.
 
 
-[0893C] {#pl.7.0893c}
+[893C] {#pl.7.893c}
 CAPUT VI.
 De primis ecclesiae christianae persecutoribus eorumque interitu.
 
@@ -813,123 +812,123 @@ ARTICULUS PRIMUS.
 Quam recte Cecilius asserat primam in christianos persecutionem a Nerone Augusto fuisse excitatam; quam inepte a Tollio mendacii propterea accusetur, quod hujus persecutionis causam in Petri apostoli praedicationem refundat, asseratque Neronis corpus caruisse sepultura; quo jure Cecilius eos delirationis arguat, qui eumdem Neronem Antichristi praecursorem fore finxerunt.
 
 
-[0893D] {#pl.7.0893d}
+[893D] {#pl.7.893d}
 Primum Cecilius (Cecilii cap. 2) ante omnes Ecclesiae christianae persecutores locum Neroni assignavit: Primus omnium, inquit ille, persecutus est Dei servos. At nonne antea, uti aliqui post Augustinum (August. lib. XVIII de Civit. cap. 52) observant, Stephano a Judaeis occiso, facta est persecutio magna, sicut in Actis Apostolorum legitur (Act. cap. VIII, 1) , in Ecclesia, quae erat Hierosolymis? Nonne ante Neronem Herodes Jacobum fratrem Joannis occidit gladio, et Petrum misit in carcerem? (Ibid. XII, 1 et seq.) Nonne etiam christiani cum Judaeis a Claudio imperatore Roma expulsi sunt? Recte quidem. Sed nos quoque ibidem Augustinus admonet christianos scriptores, qui decem Ecclesiae persecutiones computare consueverant, primam ab Neronis tempore ordiri. Nec mirum sane. Nam illae persecutiones, Neronianam antegressae, non fuerunt generales, sed in Judaea tantum commotae, aut pauci quidem earum aestu abrepti sunt.
 
 
-[0894A] {#pl.7.0894a}
+[894A] {#pl.7.894a}
 Communem itaque Cecilius noster illorum sequitur opinionem, qui generalium persecutionum initium a Nerone repetebant. Quod quidem cum nemini incompertum esse queat, Tertullianum (Tertullian. Apologet., cap. 5) dumtaxat, et qui verba ejus retulit, Eusebium (Euseb. lib. II Histor. Eccles., c. 25) nunc citabimus. Ipsosmet autem gentiles his Africanus ille scriptor compellat verbis: « Consulite commentarios vestros, illic reperietis primum Neronem in hanc sectam, tum maxime Romae orientem, Caesariano gladio ferocisse, sad tali dedicatore damnationis nostrae etiam gloriamur. » Alio quoque in libro (Tertullian. Scorpiac., cap. 15) , ubi et Stephani et Jacobi caedem memorat, ibidem continuo addidit: « Vitas Caesarum legimus: orientem fidem Romae primus Nero cruentavit. » At utroque in loco gentiles mittit ad Scriptorum suorum commentarios, videlicet Cornelii Taciti libros, quemadmodum multis visum est. Cur non, ut suo loco vidimus, nec minori profecto jure, ad vitas Caesarum a Suetonio conscriptas, aut acta publica? In his autem sive aliis gentilium libris Tertullianus traditum esse asserit Neronem in christianos gladio Caesariano, primum ferocisse, omnium videlicet imperatorum Romanorum, qui in christianos Caesariano gladio saevierunt. Nihil autem prohibet, quominus dicamus ita intelligendum esse Cecilium, qui hoc in libro de funestis, sicut diximus, persecutorum mortibus disputat. Nonnulli etiam opinati sunt Neronis persecutionem ideo primam dici; quia prior post Ecclesiam Romae, aliisque in mundi partibus constitutam excitata est. Sed altera explicatio, si ab hac penitus discrepet, ad auctoris nostri mentem et scopum propius accedere videtur.
 
 
-[0894C] {#pl.7.0894c}
+[894C] {#pl.7.894c}
 Nero itaque tum in christianos bacchari coepit, cum animadvertisset Petri, inquit Cecilius (Cecil., cap. 2) , praedicatione magnam hominum multitudinem quotidie a cultu idolorum ad christianam transire religionem. Verum Tollius ibi Cecilium et falsitatis et malae fidei audacter accusat. Sed bona, quaeso, verba, mi Tolli. Nonne Cecilius in libri sui fine (c. 52) palam profitetur se in illo omnia scripsisse secundum scientium fidem? At tempora, inquis, non congruunt, atque a Nerone idcirco excitata est haec persecutio; ut incensae urbis invidia in christianos derivaretur. Sed dic, quaeso, iterum, mi Tolli, cur tempora non congruunt? Satis, nisi fallimur, probatum a nobis fuit Petrum Neronis jussu Romae cruci affixum. Quam autem ob causam, nisi quia hic apostolorum princeps et praedicationibus et miraculis multos ad Christi religionem adduxit? Nonne in Eusebii libris (Euseb. lib. II Histor. Eccles. cap. 25; et Chron. ad ann. 69) , ac Chronico, et ab aliis scriptoribus Petri caedes, et Neronianae persecutionis initium conjunguntur.
 
 
-[0895A] {#pl.7.0895a}
+[895A] {#pl.7.895a}
 At Cornelius Tacitus (Tacit. lib. XV Annal.) , ac postea Sulpitius Severus (Sulp. Sever. lib. II sacr. Histor. post med.) diserte, inquiet aliquis, asserunt Neronem ut rumorem Urbis a se incensae aboleret, subdidisse reos, et quaesitissimis poenis adfecisse, quos per flagitia invisos, ita gentilis Tacitus loquitur, vulgus christianos appellat. Sed cur, oro te, christiani vulgo ethnicorum invisi erant, nisi suam ob religionem, quam ab apostolo Petro, Romae praedicante, acceperant? Deinde vero, numquid sola chritsianos persequendi causa Neroni fuit, ut in eos incensae Urbis crimen transferret? Quin immo Suetonius (Sueton. in Vita Neron., § 16) in vita Neronis primum narrat excarnificatos suppliciis christianos, quod ethnici putarent illos genus esse hominum superstitionis novae et maleficae. Longe vero postea describit quomodo Roma Neronis jussu incensa fuerit. At nulla secundo hoc in loco aut christianorum, aut invidiae primum in eos propter illud incendium derivatae fit mentio. Quid vero, si Cecilius Suetonium secutus, animum ad Taciti verba non adverterit? Nemo sane idcirco illum malae fidei jure merito insimulabit. Quid porro, quod ipsemet Tacitus ibidem adjecit: « Indicio eorum multitudo ingens, haud perinde in crimine incendii, quam odio humani generis convicti sunt? » Magis ergo odio generis humani, quam incendii crimine eos excruciatos fuisse declarat. Ubi ergo mala fides, ubi error Cecilii, qui quos sequeretur habuit auctores, et quem alii postea secuti sunt?
 
 
-[0895C] {#pl.7.0895c}
+[895C] {#pl.7.895c}
 Verum non ibi tantum Tollius Cecilium malae fidei, et erroris, sed alibi adhuc illum et alios veteres christianos scriptores corripit, tamquam splendide, ita ille ait, mentiri solitos. Ferri posset, si aliquos, ut pote infirmitati humanae obnoxios, erroris alicujus redargueret. At quis patienter audiat tot tantosque viros nulla allata ratione accusari splendidi mendacii, quo publicis in scriptis aliquid contra conscientiam et persuasionem suam asseruerint? Ast ut alios, de quibus hic non agitur, missos faciamus, ubinam est illud splendidum Cecilii mendacium? Respondet Tollius ibi deprehendi, ubi ille de poenis a Nerone ob iniquissimam populi christiani vexationem Deo justissimo datis scripsit: « Dejectus fastigio imperii, ac devolutus a summo tyrannus impotens. » Et paulo ante: « Execrabilis et nocens, » quo ultimo adjectivo alibi nefarium, crudelem et impium significat, nusquam repente comparuit; ut ne sepulturae quidem locus in terra tam malae bestiae inveniretur. Numquid ergo haec non ab alio homine, quam impudenter mentiente, dici potuerunt? Nonne postquam Nero violentas manus sibi intulit, varii de morte ejus sparsi sunt rumores? Nonne plures fictam ejus mortem, et eum adhuc postea vixisse crediderunt? Certe id a Cornelio Tacito (Tacit. lib. II Hist. post init.) litteris mandatum legimus: « Sub idem tempus, Galba post Neronem imperante, Achaia atque Asia falso exterritae, velut Nero adventaret, vario super exitu ejus rumore, eoque pluribus vivere eum fingentibus credentibusque. » Tum subjecit libertinum quemdam, Neroni similem, venditasse se verum esse Neronem. Suetonius vero: « Cum post viginti, inquit, annos, adolescente me, extitisset conditionis incertae, qui se Neronem esse jactaret, tam favorabile nomen ejus apud Parthos fuit; ut vehementer adjutus, et vix redditus sit » (Sueton. in fin. vitae Neron.) . Ex utroque autem illo Taciti et Suetonii loco colligit Casaubonus tres fuisse falsos Nerones. Huc accedit, quod Augustinus et Sulpicius Severus, infra citandi, memoriae prodiderunt plures existimasse Neronem non reapse occisum, sed reservatum; ut in hunc mundum sub ejus finem revertatur.
 
 
-[0896B] {#pl.7.0896b}
+[896B] {#pl.7.896b}
 Urgebis Suetonium et alios tam aperte ac certo affirmavisse Neronem sibi necem conscivisse, ac postea funeratum; ut id a nemine sanae mentis homine in dubium possit revocari. Esto sane. At non inde Cecilium, aut alios malae fidei aut splendidi mendacii accusare poteris, sed erroris tantum, quo incauti falsis aut rumoribus, aut aliorum, quemadmodum Sibyllae, ab eodem Cecilio nostro laudatae, testimoniis decepti sint.
 Post haec enim sic ille (Cecil. cap. 2) sermonem suum prosequitur: « Unde illum quidam deliri » (ms. codex deleri, sed ultima littera e inquinata et correcta videtur), « credunt esse translatum, ac vivum reservatum, Sibylla dicente matricidam profugum a finibus esse venturum; ut quia primus persecutus est, idem etiam novissimus persequatur, et Antichristi praecedat adventum. » Nec pauci quidem, si Hieronymo (Hieron. Comment. in Daniel. cap. XI, 27) , paulo tamen aliter, quam Cecilius noster, loquenti credimus; sed: « Multi nostrorum, inquit, putant ob saevitiae et turpitudinis magnitudinem Domitianum Neronem Antichristum fore. » Augustinus vero: Nonnulli ipsum Neronem resurrecturum, et futurum Antichristum suspicantur. Alii vero nec occisum putant, et vivum occultari, in vigore ipsius aetatis, in qua fuit, cum crederetur extinctus, donec suo tempore reveletur, et restituatur in regnum. Sed multum mihi mira est tanta praesumptio. » (August. lib. XX de Civit. cap. 19.)
 
 
-[0896D] {#pl.7.0896d}
+[896D] {#pl.7.896d}
 Quamvis autem haec opinio ita ab Augustino explodatur, Sulpicius tamen Severus testificatur Martinum, episcopum Turonensem, animo eam imbibisse. Cum enim tam ab ipsomet Sulpicio, quam ab aliis ejus discipulis de fine mundi interrogaretur, respondebat, ut ait idem Sulpicius (Sulpic. lib. II Dialog. cap. ult.) , « Neronem et antichristum prius esse venturos, Neronem in occidentali plaga, regibus subactis decem, imperaturum, persecutionem autem ab eo habemus exercendam, ut idola gentium coli cogat . . . ipsum denique Neronem ab Antichristo esse perimendum. » Rursum vero idem Sulpicius alibi (lib. II sacr. Hist. de Christo) scripsit opinione multorum Neronem fore Antichristum. Tum deinde quibusdam interjectis: « Incertum, inquit, an ipse Nero sibi mortem consciverit. Certe corpus illius interemptum. Unde creditur, etiam si se gladio ipse transfixerit, curato vulnere ejus, servatus, secundum illud, quod de eo scriptum est: Et plaga mortis ejus curata est, sub saeculi fine mittendus; ut mysterium iniquitatis exerceat. » Eamdem in rem Cuperus (Cuper. in cit. Cecil. loc.) retulit plures Commodiani versus, ex ejus libro, quem rarum putat, transcriptos: sed is liber in ultimo bibliothecae Patrum, Lugduni editae, tomo iterum excusus est.
 
 
-[0897A] {#pl.7.0897a}
+[897A] {#pl.7.897a}
 Porro autem Cecilius monitos nos esse voluit antiquos illos scriptores in hanc falsam abiisse opinionem: Sibylla, uti jam annotavimus, dicente matricidam profugum a finibus esse venturum. At inter editos Sibyllarum versus, hos legimus: Ἤξει δ ἐκ περάτων γαίης μητροκτόνος ἀνὴρ Φεύγων ἢδε νόον, ὀξὺ στόμα μερμηρίζων, Ος πᾶσαν γαῖαν καθελεῖ, καὶ πάντα κρατήσει. Matris et occisor quaedam de finibus orbis Vir fugiens veniet, spirans immane fremensque Omnes qui terras vastabit, et omnia vincet. (Sibyll. Orac. lib. V, vers. 364 et seqq.)
 
 
-[0897B] {#pl.7.0897b}
+[897B] {#pl.7.897b}
 Et alio in libro: . . . . . Ἵν ὅταν γ ἐπανέλθη Ἐκ περατων γαίης ὁ φυγὰς μητροκτόνος ἐλθὼν, Ταῦθ ἅπασι διδοὺς πλοῦτον μέγαν Ασσίδι θήση. Ut quando redibit Extremo caesor matris fugitivus ab orbe, Omnibus has ( opes ) donans, Asiam locupletet abunde. Verum haec opinio non minus gravi censoriae severitatis nota ab Cecilio nostro, quam ab Augustino inuritur. Non eam enim tantummodo auctor noster refellit, sed illius etiam fautores, uti diximus, deliros appellat. Fatetur tamen hos scriptores ideo tam falsae opinioni subscripsisse; quia eam Sibyllae auctoritate fultam arbitrabantur. Cecilius itaque persuasum habuit non minus Sibyllam hac in re quam ejus asseclas delirasse.
 
 
-[0897C] {#pl.7.0897c}
+[897C] {#pl.7.897c}
 At rogabit fortasse aliquis utrum is ipse sit Lactantius, qui plurimis, ut suo loco vidimus, Sibyllarum versibus ea confirmat, quae in mundi fine credidit esse haud dubitanter ventura. Numquid enim tanti fecisset illarum auctoritatem, si eas delirasse putasset, qui ipsarum non plane obscuris de Nerone testimoniis utuntur? Sed supra ostendimus carmina Sibyllarum ideo a Lactantio contra ethnicos citari; quia persuasum illis erat ea divinae utique esse auctoritatis. Utrum tamen verus Lactantius hoc ad hominem, ut aiunt, argumentum ea delirationis accusatione penitus infirmare umquam voluerit, aliorum esto judicium.
 
 ### ARTICULUS II.
 
 
-[0897D] {#pl.7.0897d}
+[897D] {#pl.7.897d}
 ARTICULUS II.
 De Domitiano, secundo Ecclesiae persecutore, ejusque interitu, atque eversis imaginibus et honorum titulis.
 Transit Cecilius (Cecil. cap. 3) a prima Ecclesiae christianae persecutione ad secundam, quae a Domitiano commota est. Sed in tota hac narratione ne semel quidem illum, ut supra animadvertimus, proprio suo nomine appellavit. Primo autem narrat illum exortum esse, interjectis aliquot, id est, viginti post Neronem annis, illumque eodem Nerone non minorem fuisse tyrannum. Tertullianus vero (Tertul. Apologet. cap. 5) postquam de Nerone, uti superius annotatum est, verba fecit, haec citata ab Eusebio (Euseb. lib. III Histor. Eccles., cap. 20) , et graece reddita, confestim adjecit verba: « Tentaverat et Domitianus, portio Neronis, de crudelitate. » Et alio in libro (Tertull. lib. de Pallio, cap. 4) : « Tacendum impuriorem Physione, et molliorem Sardanapalo Caesarem designare, et quidem Subneronem. Quin etiam idem Domitianus, teste adhuc Eusebio (Euseb. ibid. cap. 17) , jactitabat se ipsum Neronianae impietatis, bellique et odii adversus Deum fuisse successorem. Petilianus autem apud Augustinum (August. lib. II contr. Lit. Petil., tom. IX) vocat illum Neronis maximam partem. Nec christiani tantum Scriptores, sed poetae etiam ethnici illum Neronem alterum nuncuparunt. Audi, quaeso, Juvenalem (Satir. 5, vs. 37 et seqq.) : Cum jam semianimum laceraret Flavius orbem Ultimus, et calvo serviret Roma Neroni. Hunc secutus est Ausonius his versibus: Et Titus imperii felix brevitate, secutus Frater, quem calvum dixit sua Roma Neronem. Crudelis tamen ille imperator, pergit Cecilius (Cecil. cap. 3) , quam diutissime, tutusque regnavit, donec impias manus adversus Dominum tenderet. Qua autem ratione, inquies, regnasse diutissime dicitur, qui annis tantum quindecim, ut ait Eusebius (Euseb. lib. III Histor. Eccles. cap. 20) , et aliquot, sicut aliqui putant, insuper mensibus imperavit? Num quia superioribus aliis imperatoribus, si Augustum, Tiberiumque excipias, et diutius regnavit, et securius? An vero quia saevissimi tyranni imperium, per annos quindecim exactum, longissimum est? Quanti ponderis sint hae rationes, aut utrum Cecilius erraverit, doceas, velim, et pronunties.
 
 
-[0898C] {#pl.7.0898c}
+[898C] {#pl.7.898c}
 Ast ubi intolerandus ille tyrannus instinctu daemonum ad vexandos christianos animum sub vitae finem appulit, tunc, inquit Auctor noster (Cecil. ibid.) , traditus in manus inimicorum, luit poenas. Nam quarto decimo, ait Hieronymus (Hieronym. Catal. Script. Eccles. § 9) , imperii sui anno, secundam post Neronem Domitianus ille persecutionem movit, quemadmodum ab Eusebiani Chronici (Euseb. Chron. ad ann. Christ. 95) auctore id confirmatur. Ipsemet autem Eusebius (Euseb. lib. III Histor. Eccles., cap. 17) scribit illum post multa crudelitatis suae specimina, ad extremum secundam concitavisse adversus christianos persecutionem. Multorum etiam opinio est illam his designari Juvenalis versibus, Satir. IV, vs. ult.: Sed periit postquam cerdonibus esse timendus Coeperat, hoc nocuit Lamiarum caede madenti. Arbitrantur enim cerdonum nomine ibi christianos, tamquam tenuis fortunae, et infimae plebis homines, a satirico poeta notari. Scimus quidem hanc persecutionem Scriptoribus nonnullis antea excitatam videri: sed eorum argumentum tam levis, quam ea, quae retulimus, gravis sunt momenti.
 
 
-[0899A] {#pl.7.0899a}
+[899A] {#pl.7.899a}
 Deo autem scelerum ejus vindici debitas nefandus iste tyrannus solvit poenas, cum domi, sicut ait Cecilius, interfectus fuit. Etenim haec ipsa Suetonii (Sueton. in Vita Domit., § 16) de illius morte verba legimus; Summotis omnibus, in cubiculum se recepit, atque ibi occisus est. Quomodo autem, et a quibus necatus fuerit, si scire aveas, ab ipso postea narrante, discere haud difficiliter poteris. Ita enim ille prosequitur. « Stephanus Domitillae procurator . . . sinisteriore brachio, velut aegro, lanis fasciisque per aliquot dies ad avertendam suspicionem obvoluto, ad ipsam horam dolum interjecit, professusque conspirationis indicium, et ob hoc admissus, legenti traditum a se libellum, et attonito suffodit inguina. Saucium ac repugnantem adorti Clodianus Cornicularius, et Maximus Parthenii libertus, et Saturius Decurio Cubiculariorum, et quidam e gladiatorio ludo vulneribus septem contrucidaverunt. » Eadem quoque traduntur in Dionis Epitome, atque ut Philostratum, (Philostrat. in Vita Apollon., cap. 10) qui rem paulo aliter retulit, et alios omittamus, certe Eutropius (Eutrop. Hist. Rom. lib. VII, in fin.) narrat illum interfectum fuisse in palatio. Denique Plinius (Plin. Paneg. Trajan. circ. med., § 49) postquam illius, quem immanissimam belluam appellat, horrendam crudelitatem atque ferocitatem ante omnium posuit oculos, haec de morte ejus subjungit: « Ille tamen quibus sibi parietibus et muris salutem suam tueri videbatur, dolum secum, et insidias, et ultorem scelerum Deum inclusit. Dimovit perfregitque custodias poena, angustosque per aditus et obstructos, non secus ac per apertas fores, et invitantia limina irrupit, longeque tunc illi divinitas sua, longe arcana illa cubilia, saevique secessus, in quos timore, et superbia, et odio hominum agebatur. »
 
 
-[0899C] {#pl.7.0899c}
+[899C] {#pl.7.899c}
 Neque porro haec dira crudelissimi imperatoris caedes satis ad scelerum ejus ultionem fuit: Cum multa enim vero mirabilia, inquit Cecilius (Cecil. cap. 3) opera, quae a Suetonio (Sueton. in Vit. Domit. § 5) , et in Eusebii Chronico (Euseb. ad ann. Christ. 90) enumerantur, atque etiam Capitolium, teste adhuc Plutarcho (Plutarch. in Vit. Public.) fabricasset, Romanus senatus nomen ejus ita persecutus est; ut nulla vel imaginum, vel titulorum illius vestigia reliquerit. Et vero memoriae Suetonius (Sueton. in Vit. Domit., § 23) commendavit senatum Domitiani nece adeo laetatum: « Ut repleta certatim curia non temperaret, quin mortuum contumeliosissimo atque acerbissimo acclamationum genere laceraret, scalas etiam inferri, clypeosque et imagines ejus coram detrahi, et ibidem solo affligi juberet, novissime eradendos ubique titulos, abolendamque omnem memoriam decerneret. » Vel, sicut ait Eusebius (Euseb. lib. III Histor. Eccles., cap. 20) , καθαιρεθῆναι τὰς Δομιτιανοῦ τιμάς. Omnes honorum Domitiani titulos abrogari; sive, ut scribit Macrobius (Macrob. lib. I Saturnal. cap. 12) , infaustum ejus vocabulum ex omni aere, vel saxo eradi, ac deinde sublatas, ut aiebat Dion, (Dion Epit. de Nerva) statuas illius aureas et argenteas ex quibus grandis pecunia redacta est.
 
 ### ARTICULUS III.
 
 
-[0900A] {#pl.7.0900a}
+[900A] {#pl.7.900a}
 ARTICULUS III.
 Utrum Cecilius recte dixerit Romanos Imperatores a Domitiano usque ad Decium fuisse bonos principes, et tunc christianorum Ecclesiam nullos passam esse inimicorum impetus, ac inde colligi possit Lactantium non esse hujus libri auctorem.
 Post Domitiani mortem, Multi, inquit Cecilius, ac boni principes Romani imperii clavum regimenque tenuerunt (Cecil. cap. 3) , tuncque Ecclesia, in pristinum statum restituta, nullos inimicorum impetus passa est. Duae ibi sunt, uti patet, Cecilii nostri propositiones. Prima quidem, qua asserit a Domitiani caede usque ad Decii imperium bonos extitisse principes, qui Romanis imperavere. Sed Tollius solita audacia Cecilium ibidem adhuc turpis, quo rem, quam falsam noverat, pro vera affirmavit, mendacii redarguere non veretur.
 
 
-[0900B] {#pl.7.0900b}
+[900B] {#pl.7.900b}
 Verum Tollius ipse aut revera mentitus est, aut non legerat haec Zozimi verba (Zozim. lib. I Histor. post init.) quibus, postea quam dixit Domitianum a Stephano liberto fuisse occisum, sic prosequitur:Ἄνδρες ἀγαθοὶ τὴν ἡγεμονίαν παραλαβόντες Νερούας τε, καὶ Τραιανὸς, καὶ μετὰ τοῦτον Ἀδριανὸς, ὅ τε εὐσεβὴς Αντωνῖνος, καὶ ἡ τῶν ἀδελφῶν συνωρὶς Βῆρος, καὶ Λούκιος πολλὰ τῶν λελωβημένων ἢξίωσαν διορθώσεως· Viri boni principatum adepti Nerva, Trajanus, et post eum Hadrianus, et Antonius Pius, et par illud fratrum Verus atque Lucius, multa vitiata correxerunt. Nam hi ipsi sunt principes, qui post Domitianum regnaverunt. At Zozimus, quemadmodum Cecilius noster eos bonos diserte appellat viros. Quae autem, obsecro, ille vitiata ab eis emendata asseverat, nisi crudelia ejusdem Domitiani in gentiles et christianos edicta? Eusebius (Euseb. lib. III Hist. Eccles. cap. 20) enimvero palam testatur ab hujusce temporis scriptoribus consignatum litteris fuisse eos a Nerva revocatos, iisque bona restituta, quos Domitianus miserat in exilium. Tum deinde idem Eusebius (Ibid. lib. IV, cap. 9) . Hadriani nobis exhibet edictum, quo cavebat, ne christiani indicta causa punirentur. Denique ab illo laudatur summa Imperatorum ante Diocletiani aetatem benignitas, qua christianis, sublato omni sacrificandi metu, non solum regendas provincias committebant, sed sinebant etiam eos in palatiis suis versari, suam profiteri religionem, ac aedificare ecclesias, ubi sacris suis operam tuto et secure dare poterant. Videsne quam falso et temere Cecilius mendacii a Tollio ideo coarguatur, quod hos bonos principes dixerit?
 
 
-[0900D] {#pl.7.0900d}
+[900D] {#pl.7.900d}
 At is ipse Cecilius, pergit Tollius, ideo mentitus est, ut eo mendacio omnes ecclesiae persecutores tristi funestaque morte obiisse ostenderet. Sed si hunc Tollius illius librum attente leget, caveat profecto, ne ipse rursus, non autem Cecilius mendacii convincatur. Nam idem ille Cecilius (Cecil. cap. 5) paulo post citata a nobis verba apertissime asseverat imperatorem Valerianum novo ac singulari poenarum mortisque genere extinctum: Ut esset posteris, inquit, documentum adversarios Dei saepe dignam scelere suo recipere mercedem. Ibi autem, sicut alibi, hoc adversariorum Dei nomine persecutores Ecclesiae designat. Palam ergo fatetur illos non semper, sed saepe dignam sceleribus recepisse mercedem. Probandum itaque non susceperat omnibus omnino christianae Ecclesiae persecutoribus tristem, ut loquitur Tollius, obtigisse mortem.
 
 
-[0901A] {#pl.7.0901a}
+[901A] {#pl.7.901a}
 Manifestum praeterea fecimus Cecilii hoc in libro propositum non fuisse omnium Ecclesiae nostrae persecutorum historiam scribere, aut enarrare interitum, sed plurium dumtaxat, atque in primis posteriorum, Diocletiani videlicet, et aliorum, qui ad Licinii usque tempus christianos iniquissime vexaverunt. Addere porro nobis liceat, quod scriptum a Cypriano (Cyprian. ad Demetr.) legimus: Nec umquam impiorum scelere in nostrum nomen exsurgitur, ut non statim divinitus vindicta comitetur. Visne aliquid adhuc expressius? Ecce ipsamet Hieronymi verba: Nos autem, inquit, dicemus omnes (audiat Tollius omnes ), non aliquos tantum, persecutores, qui afflixerunt Ecclesiam Domini, ut taceamus de futuris cruciatibus, etiam in praesenti saeculo recepisse quae fecerint (Hieronym. Comment. in Zachar. cap. XIV, v. 18) . Si haec dixisset Cecilius, quantas, Deus bone, excitasset Tollius tragoedias! Sed id ille non dixit, ac immerito mendacii ab eodem Tollio insimulatur.
 
 
-[0901C] {#pl.7.0901c}
+[901C] {#pl.7.901c}
 Major itaque difficultas occurrit in secunda ejusdem Cecilii propositione, qua haud dubitanter affirmat sub imperatoribus Romanis, qui a Domitiano ad Decii usque tempora clavum regimenque Romani imperii tenuerunt, Ecclesiam christianam nullos passam esse inimicorum, id est, gentilium impetus. Opinatur quidem Dodwellus eam tunc nulla generali persecutione, edictis imperatorum decreta, fuisse exagitatam. Sed in hoc acerrimum, praeter caeteros, adversarium expertus est nostrum Theodoricum Ruinartum.
 Quidquid autem de generalibus Ecclesiae persecutionibus statuatur, is ipse Dodwellus, aliique omnes fateri coguntur christianos his temporibus crudelissime excruciatos fuisse variis persecutionibus, quas illi locales appellant. Atqui tunc infiniti propemodum martyres, uti ab Ruinarto, aliisque demonstratum est, sanguinem suum pro Christi fide profuderunt. Quid vero, quod Eusebius, et antea Tertullianus, (Tertullian. Apologet., cap. 2) ut suo loco vidimus, narrat Trajanum imperatorem consulenti Plinio secundo quid faciendum esset christianis, respondisse non eos quidem inquirendos, sed oblatos puniri oportere? Statuta est igitur hoc responso in christianos, saltem oblatos, persecutio. At quis dubitabit plures ex illis ab infensissimis eorum inimicis gentilibus revera oblatos fuisse judicibus, qui eos morte damnarunt? Praeterea Plinius non aliam, teste eodem Eusebio, (Euseb. lib. III Histor. Eccles., cap. 33) ob causam Trajanum ea de re consuluit, nisi quia magna martyrum, qui obtruncabantur, multitudine commotus fuerat. Sed quid opus est hos aliosque appellare testes et scriptores? Unus ipsemet sufficit Plinius, (Plin. lib. X, epist. 101) qui ad hunc Trajanum haec scripsit in verba: « Visa est mihi res digna consultatione, maxime propter periclitantium numerum. Multi enim omnis aetatis, omnis ordinis, utriusque sexus etiam vocantur in periculum, et vocabuntur. Neque enim civitates tantum, sed vicos etiam, atque agros, superstitionis istius contagio pervagata est, quae videtur sisti et corrigi posse. »
 
 
-[0902A] {#pl.7.0902a}
+[902A] {#pl.7.902a}
 Quis autem in dubium merito vocare potest plurimos in hoc periculum venisse, ac pro Christi fide dirissime tortos et interfectos? Nobis quidem illud non est incompertum, quod Tertullianus, uti alibi observavimus, litteris mandavit Marcum Aurelium adjecisse poenam, et quidem tetriorem, aut, ut ait Eusebius (Euseb. lib. V Histor. Eccles., cap. 5) , capitis iis comminatum, qui christianos accusabant. Sed huic ipsi imperatori Melito, et Apollinaris, sicuti idem Eusebius (Idem lib. IV, cap. 13) , atque etiam Hieronymus (Hieronym. Catalog. Script. Eccles. cap. 24 et 26) , testificantur, Apologeticos libros obtulerunt, quibus christianos impune ab ethnicis cruciari et excarnificari palam conquesti sunt. Quid vero, quod antea, et hancce ipsam ob causam eadem quoque Justini martyris, Athenagorae, ut alibi vidimus, apud M. Antoninum Pium, Quadrati apostolorum discipuli atque Aristidis apud Hadrianum, ut narrat Hieronymus (Hieronym. Catal. Script. Eccles. cap. 19 et 20) , fuerat expostulatio hac querimonia? Nonne illud adhuc demonstratur ex Theophili Antiocheni et Tatiani, de quibus nos alibi disseruimus, libris in christianae religionis defensionem publicatis? Denique praeter alios adhuc bene multos, haud incerto Justini martyris, atque Clementis Alexandrini testimonio manifeste ostendimus, quam magna fuerit, Antonino ac Severo imperantibus, martyrum multitudo.
 
 
-[0902C] {#pl.7.0902c}
+[902C] {#pl.7.902c}
 Finem certe dicendi non faceremus, si ea omnia describenda forent, quibus id evidentissime comprobatur. Quamobrem illud tantum adjiciemus non solum, Marco Aurelio regnante, ortam, ut plures, aut saltem, ut alii volunt, efferbuisse in christianos persecutionem: sed etiam Σεβῆρος διωγμὸν, verba sunt Eusebii (Euseb., lib. VI Histor. Eccles., cap. 1) ,κατὰ τῶν ἐκκλησιῶν ἐκίνει. Severus persecutionem, adversus Ecclesias concitabat. Tum vero per omnes ubique locorum Ecclesias, pergit idem Eusebius, ab athletis, pro pietate certantibus, illustria confecta sunt martyria. Nonne ergo tota plane via erravit Cecilius, qui tot tantaeque auctoritatis, tam coaevis, quam aliis scriptoribus plane penitusque refragatur?
 
 
-[0902D] {#pl.7.0902d}
+[902D] {#pl.7.902d}
 Respondebit fortasse aliquis suos etiam illum habuisse, quos sequeretur, patronos et adstipulatores. Nam Melito Sardiensis in citata ab Eusebio (Idem, lib. IV, cap. 26) , uti annotavimus, Apologia, palam testatus est solos Neronem et Domitianum connisos fuisse religionem nostram criminari et a suis idcirco emendatos objurgatosque successoribus. Tertullianus vero (Tertullian. Apologet., cap. 5) , sicuti suo loco animadvertimus, postquam excitatae in christianos ab iisdem imperatoribus persecutionis, et legum adversus eosdem christianos datarum mentionem fecit, tunc continenter ab ethnicis postulat, ut aliquem exinde proferant christianorum debellatorem. Alios dehinc recenset Neroni et Domitiano subrogatos imperatores, Trajanum, Hadrianum, Vespasianum, M. Aurelium, Antoninum Pium, et Verum, qui correxerunt impia illorum edicta, nullasque adversus Christi discipulos leges promulgaverunt.
 
 
-[0903A] {#pl.7.0903a}
+[903A] {#pl.7.903a}
 Verum si Cecilius noster animum ad haec Melitonis et Tertulliani scripta advertit, eorum profecto mentem sensumque non est assecutus. Nam uterque, ac potissimum Tertullianus ibi contra gentiles disputat, qui quidem quam in christianos exercebant carnificinam, ut excusarent, palam clamabant se suis teneri legibus, quibus praecipiebatur illos, inaudita etiam causa, torqueri et trucidari. Tertullianus igitur et Melito eos recte refellunt; quia alii post Neronem ac Domitianum imperatores iniquissimas eorum leges emendaverant. Neuter vero dicit hasce leges penitus ab illis fuisse rescissas.
 
 
-[0903B] {#pl.7.0903b}
+[903B] {#pl.7.903b}
 Deinde vero M. Aurelius non palam, uti loquitur Tertullianus (Tertullian., loc. cit.) , ab hujus modi hominibus, id est christianis, poenam dimovit, sed tantum dispersit. Quamvis ergo neque hic M. Aurelius, neque alii memorati a Tertulliano Caesares et Augusti, ullas adversus christianos dederint leges, hoc tamen non impedivit quominus plurimi christiani variis in terrae partibus cruciati necatique fuerint. Persuasum siquidem ethnici habebant vigere adhuc communes et antiquas leges, quibus omnis religio nova prohibita erat. Sola igitur earum auctoritate fas sibi esse putabant saevire in christianos, ac revera in eos, uti diximus, immanem horrendumque in modum saevierunt.
 
 
-[0903C] {#pl.7.0903c}
+[903C] {#pl.7.903c}
 Quidquid porro de horum imperatorum legibus statuatur, certo certius est plurimos martyres christianos post Domitiani, et ante Decii imperium variis trucidatos fuisse suppliciis atque cruciatibus. Non potuit ergo Cecilius ex Melitonis, Tertulliani, aliorumque dictis, nisi falso, concludere christianam Ecclesiam sub principibus Domitiani successoribus, nullos passam esse inimicorum impetus.
 
 
-[0903D] {#pl.7.0903d}
+[903D] {#pl.7.903d}
 Porro autem si id falsum est, non deerunt fortasse aliqui, qui arbitrabuntur inde confici posse hunc Caecilii librum perperam Firmiano Lactantio adscribi. Vero etenim similius illis haud dubie videbitur eum ab alio posterioris aevi profectum auctore, qui male intellectis Melitonis, et Tertulliani, sive alterius scriptoris verbis, in hunc impegit erroris scopulum. Potuit tamen Cecilius aut librorum penuria, aut memoriae lapsu, aut falsis rumoribus decipi. At si revera erravit, qua, quaeso, ratione dici poterit hunc ipsummet esse Firmianum, quem omnes fatentur jam ab ipso Diocletiani imperatoris tempore magna scientiae eruditionisque fama fuisse illustrem, nec mediocriter tam profanae, quam Ecclesiasticae sui temporis historiae doctrina imbutum?
 
 ### CAPUT VII.
 
 
-[0904A] {#pl.7.0904a}
+[904A] {#pl.7.904a}
 CAPUT VII.
 De aliis christianae Ecclesiae persecutoribus.
 
@@ -939,421 +938,421 @@ De Ecclesiae persecutione excitata ab imperatore Decio, ejusque funesta morte.
 Cecilius omissis bonis illis, de quibus dictum est, imperatoribus, a Domitiano venit ad Decium. De illo autem nihil aliud memorat, nisi eum protinus cecidisse, cum ab imperii sui exordio contra Christi Ecclesiam furere et bacchari coepisset: Post annos enim plurimos, inquit auctor noster, id est, centum quinquaginta, ac paulo amplius, extitit exsecrabile animal Decius. Eo autem adeo infami nomine illum notavit ob summam in christianos crudelitatem, de qua, praeter alios, Prudentius (Prudent., lib. II contra Symmach.) Romam inducit sic canentem: Primus Nero, matre perempta, Sanguinem Apostolicum bibit, ac me strage piorum, Polluit, et proprium facinus mihi saevus inussit. Post hunc et Decius jugulis bacchatus apertis, Insanam pavit rabiem.
 
 
-[0904B] {#pl.7.0904b}
+[904B] {#pl.7.904b}
 Hilarius (Hilar., lib. contr. Constant., § 4 et 7, ac lib. contr. Auxen., § 3) quoque Decianam persecutionem cum Neroniana praesertim comparavit. Sed nostri nunc non est instituti id fusius prosequi, quod auctor noster putavit esse praetereundum.
 
 
-[0904C] {#pl.7.0904c}
+[904C] {#pl.7.904c}
 Dixit porro Cecilius Decium, post motam ab regni sui initio adversus christianos persecutionem, protinus cecidisse; quia interfectus est, inquit Eusebius (Euseb., lib. VI Histor. Eccles., cap. 39) , cum secundum imperii sui annum, necdum explevisset. Verumtamen nos Aurelius Victor (Victor in Epitom.) admonet illum triginta imperavisse mensibus. At peritiores aetatis nostrae critici initium imperii illius consignandum censent ante mensem Octobrem anni 249, illius vero finem anno 251, mense ipso Novembri, post incoeptum tertium sui imperii annum. Suam vero sententiam firmari posse putant quibusdam inscriptionibus, a Goltzio, Grutero, et Pagio exhibitis.
 Quomodo autem et a quibus imperator ille occisus sit, his Cecilius noster (Cecil., cap. 4) describit verbis: « Profectus adversus Carpos, qui tum Daciam Moesiamque occupaverant, statimque circumventus a barbaris, et cum magna exercitus parte deletus, nec sepultura quidem meruit honorari, sed exutus et nudus, pabulum feris ac volucribus jacuit. » At Constantinus Magnus, apud Eusebium (Euseb., Orat. Constant., cap. 24) diserte declarat illum in campis Scythicis prostratum, Orosius (Oros., lib. VII, cap. 21) in medio Barbarorum sinu interfectum, Zozimus (Zozimus, lib. I Histor.) defixum in paludis luto, Aurelius Victor (Aurel. Victor, in Epitom.) in gurgite paludis submersum, Zonaras (Zonar., lib. XII Annal.) in palude obrutum coeno; ita ut illius cadaver, quemadmodum hi duo posteriores tradidere, non potuerit inveniri. Denique in Eusebiano Chronico (Euseb. Chron., ad ann. Christ. 252) dicitur occisus in Abrito, sive, ut ait Jornandes (Jornand., de reb. Get., cap. 18) , ad Abritum, Moesiae civitatem. Vides sane quorum vestigia premat Cecilius noster, et cur addiderit Decii corpus jacuisse feris et volucribus pabulum.
 
 ### ARTICULUS SECUNDUS.
 
 
-[0905A] {#pl.7.0905a}
+[905A] {#pl.7.905a}
 ARTICULUS SECUNDUS.
 De Valeriani Imperatoris persecutione, ejusque ignominiosa servitute, ac pelle post mortem detracta.
 Non multo post Decii interitum, ait Cecilius (Cecil., cap. 5) , id est, anno Christi 253 circa mensem Augustum Valerianus creatur imperator, ac simili in christianos furore correptus, multum quamvis brevi tempore, justi, id est, christiani, sanguinis fudit. Plura autem dc hac persecutione narrat Eusebius (Euseb., lib. VII Histor. Eccles., cap. 10 et 11) ex Dionysii ad Hermammonem epistola, in qua quidem scripserat nullum superiorum principum tanta humanitate et benevolentia christianos complexum, quantam Valerianus sui principatus initio in eos habuit. Quinetiam tota, ait ille, familia ejus sic piis hominibus abundabat; ut Dei videretur esse Ecclesia.
 
 
-[0905B] {#pl.7.0905b}
+[905B] {#pl.7.905b}
 Verum postea cujusdam magorum in Aegypto magistri, et archisynagogi persuasionibus ad eosdem christianos dirissime excruciandos animum convertit. Tum vero impleta est, ait idem Eusebius, haec Joannis in Apocalypsi praedictio: Et datum est illi os loquens magna et impia, et data est illi potestas facere menses quadraginta duos (Apocalyps., cap. 13 v. 5) , id est, annos duos, et menses sex, per quos summam in christianos adhibuit crudelitatem. Et certe Optatus (Optat., lib. II de Schism. Donat., § 8) aiebat Ecclesiae persecutionem sub Decio et Valeriano instar fuisse leonis, qui una erat ex quatuor bestiis, quas Daniel de mari ascendentes conspexerat (Daniel, cap. VII, v. 4) .
 
 
-[0905C] {#pl.7.0905c}
+[905C] {#pl.7.905c}
 At Valerianus tantae tamque iniquae inhumanitatis singulare prorsus, et hactenus inauditum luit poenae suppliciique genus. Enimvero captus a Persis, inquit auctor noster (Cecil., cap. 5) , turpissima vixit in servitute, vel quemadmodum Eutropius (Eutr., Brev. hist. Rom., lib. IX) et Aurelius Victor (Aurel. Vict., Epit. de Valer.) narrant, ignobili servitute consenuit; in Eusebii autem et Cassiodori Chronico: (Euseb. Chronic. ad an Christ., 258; Cassio. Chron.) Servitute miserabili consenescit. Nam Persarum rex, Sapores cum eo, inquit Trebellius Pollio (Pollio, de Valer.) , ut vili et abjecto mancipio loquebatur. Postremo,ἐν αἰχμαλώτου τάξει καταστὰς, verba sunt Zozimi (Zozim., lib. I Histor.) , παρὰ Πέρσαις τὸν βίον ἀπέλιπε, μεγίστην αἰσχύνην ἐν τοῖς μετὰ ταῦτα τῶ Ῥωμαίων ὀνόματι καταλελοιπώς. Ad mancipii fortunam redactus, in eadem conditione apud Persas vivendi finem fecit, maximo dedecore romani nominis apud posteros relicto.
 
 
-[0905D] {#pl.7.0905d}
+[905D] {#pl.7.905d}
 Ad servitutis porro ignominiam illud accessit, quod, teste Constantino Magno, vinculis onustus, cum chlamyde purpurea et reliquo imperiali cultu circumduceretur. Praeterea Sapori terga praebere cogebatur, ut imposito, inquiebat Cecilius, pede supra dorsum ejus, aut equum, aut vehiculum conscenderet. Alium vero tantae contumeliae testem si petieris, en Aurelius Victor (Aurel. Vict., Epit. de Valer.) , ipsaque ejus verba: « Quamdiu vixit, Sapores, Rex ejusdem provinciae, incurvato eo, pedem cervicibus ejus imponens, equum ascendere solebat. » Addamus, si lubet, et Orosium (Oros., lib. VII Hist., cap. 22) , id sic enarrantem. « Imperator populi Romani ignominiosissima apud Persas servitute consenuit, hoc infamis officii continua, donec vixit, damnatione sortitus, ut ipse acclinis, regem semper ascensurum in equum non manu sua, sed dorso, attolleret. »
 
 
-[0906A] {#pl.7.0906a}
+[906A] {#pl.7.906a}
 Ne autem tanto dedecori convicium aliquod deesset, superbus Sapor miserum imperatorem sic conculcando, cum risu illi exprobrabat illud esse verum, ita adhuc Cecilius noster loquitur (Cecil., cap. 5) , non quod in tabulis, aut parietibus Romani pingerent. Obscuris autem his verbis significat Saporem dixisse fictas aut longe minores esse victorias, quas Romani, uti Gregorius Nazianzenus observat (Greg. Naz., Orat. 3 in Julian. circa med.) , in tabulis aut parietibus depingebant; suam autem de Romanis veram, aut majorem victoriam toties evidentissime probari, quoties equum aut vehiculum ascensurus, pedem in Valeriani dorsum imponebat.
 
 
-[0906B] {#pl.7.0906b}
+[906B] {#pl.7.906b}
 Quamvis autem longum fuerit probrosae illius captivitatis tempus, miserabilis tamen ille imperator nullum, ait Cecilius (Cecil., ibid.) , tantae injuriae ultorem invenit, nec ab ullo uqnuam, ne proprio quidem filio suo Galieno, repetitus est. At de hoc Galieno scripsit Trebellius Pollio (Poll. de Valerian.) eum, comperta patris sui indignissima captivitate, de qua plerique aut murmurabant, aut dolebant, gavisum quibusdam respondisse: Sciebam patrem meum esse mortalem. Sed ibidem Pollio, contra Cecilii nostri opinionem, tres nobis repraesentat epistolas, quibus Betsoldus, Baserus et Artabasdes reges libertatem Valeriani a Sapore postulaverunt. Quamobrem hae epistolae Cecilio incompertae omnino videntur, nisi probaveris nihil aliud ejus verbis significari, quam psum a nullo homine Romano, aut Romanis subdito, fuisse repetitum.
 
 
-[0906C] {#pl.7.0906c}
+[906C] {#pl.7.906c}
 Porro autem ne infamiae tantae nota romano nomini et viventi imperatori inusta, aliquando deleretur, jussit Sapor, uti ait auctor noster, detrahi mortuo Valeriano cutem, eamque rubro colore intinctam, in templo barbarorum appendi. Quapropter Constantinus Magnus in sua ad sanctorum coetum oratione Valerianum his, quae Eusebius refert (Euseb., Constant. Orat. ad sanct. coet., c. 24) , verbis alloquitur: « A Sapore, Persarum rege, detracta sibi cute, condiri jussus, sempiternum calamitatis tuae tropoeum spectandum praebuisti. » ὑπὸ Σαπώρου Περσῶν βασιλέως, ἐκδαρῆναι κελευσθεὶς, καὶ ταριχευθεὶς τρόπαῖον τῆς σαυτοῦ δυστυχίας ἔστησας αἰώνιον. Eadem habet Petrus Patricius (Petr. Patr. Except. Legat.) , quamvis Agathias (Agath., l. IV, de Reb. gest. Justin.) significare videatur Valeriano adhuc vivo pellem revulsam.
 
 ### ARTICULUS III.
 
 
-[0907A] {#pl.7.0907a}
+[907A] {#pl.7.907a}
 ARTICULUS III.
 De persecutione in christianos ab Aureliano imperatore commota, ejusque interitu.
 Aurelianus tanto tamque infami Valeriani supplicio non territus, aut scelerum illius et poenarum immemor, iram Dei, ait Cecilius (Cec., c. 6) , crudelibus, haud dubie in christianos, factis lacessivit. Sed subito eumdem Deum, quem jam graviter offenderat, criminum suorum vindicem expertus est. Nondum enim cruenta ejus scripta, id est, crudelia adversus christianos edicta, ad ulteriores provincias pervenerant, et jam Caenophrurio, inquit Cecilius, qui locus est Thraciae, cruentus ipse humi jacebat. Eusebius vero narrat (Euseb., orat. ad sanct. Coet., c. 24) illum, dum furore percitus Thraciam percurreret, in medio viae publicae caesum, complevisse impio sanguine ἀσεβοὺς αἵματος, publici aggeris sulcos. Romanis autem ille imperavit, juxta eumdem Eusebium (Euseb., l. VII, Hist. eccles., c. 30) , sex annis, sed inde sex menses detrahit Orosius (Oros. l. VII hist., c. 23) , et recentiores quidam annum integrum.
 
 
-[0907B] {#pl.7.0907b}
+[907B] {#pl.7.907b}
 Sub illius itaque vitae finem, quemadmodum Cecilius, et citati a nobis auctores tradunt, coepit in christianos saevire cruentis scriptis, aut, ut ait Eusebius,τοῖς καθ ἡμῶν γράμμασι, compositis contra nos edictis. Ast eum, pergit Eusebius, hasce leges, ut ita dicamus, subscribentem ulta est divina justitia, atque etiam anteaquam ad ulteriores, sicut auctor noster loquitur, provincias pervenirent.
 Brevissima itaque fuit haec ab Aureliano commota persecutio. Sed mirum tamen cur aliqui haud dubitanter asseverent nullos tunc factos esse martyres. Cum enim Cecilius scripserit Aureliani edicta ad ulteriores provincias non pervenisse, satis clare et aperte indicat illa publicata fuisse in vicinioribus. At nullus sane dubitandi videtur locus, quin ethnici, ac praecipue deorum antistites ac sacrificuli his, simul atque divulgatae fuerunt, legibus abusi, plures christianos solitis suppliciis excruciatos interemerint. Quin etiam ex Eusebio (Euseb., l. VII, His. eccles., c. 30) discimus Aurelianum ad excitandam adversum christianos persecutionem quorumdam consiliis impulsum, eoque adhuc vivente, sparsum ubique hac de rumorem. Quis autem facile sibi non persuadebit gentiles, data hac suum in christianos odium saturandi occasione, illorum tum non pepercisse sanguini?
 
 
-[0907D] {#pl.7.0907d}
+[907D] {#pl.7.907d}
 Coenophrurium porro, cujus meminit Cecilius, vulgo Castel-Novo, pagus est Thraciae, in quo revera Aurelianus, uti mox dictum, interfectus est. In Eusebii (Euseb., Chron. ad ann. Christ. 276) namque Chronico legimus: « Cum adversum nos (Aurelianus), persecutionem movisset, fulmen juxta eum (ita etiam Orosius) (Oros., l. VII, Histor., c. 23) , comitesque ejus ruit, ac non multo post inter Constantinopolim et Heracleam in Coenophrurio viae veteris occiditur. » Vopiscus (Vopisc., de Aurel.) vero: « Cum iter (inquit) faceret apud Coenophrurium mansionem, quae est inter Heracleam et Bizantium, malitia notarii sui, » vel sicuti Eutropius (Eutrop., l. IX, Breviar.) scripsit, « domestici dolo interemptus est. » Addit Vopiscus huic notario nomen fuisse Mnestheo, qui minas domini sui veritus, simulato ejus charactere, et suum et quorumdam illius amicorum nomina descripsit, tamquam eos Aurelianus perimere decrevisset. Itaque hi ab servo improbo decepti, ipsum Aurelianum, Macaporis, ut ait adhuc Vopiscus (Vopisc., loc. cit.) , manu occiderunt. Nonne autem illud est, quod Cecilius noster (Cecil., c. 6) his obscurioribus verbis significavit: « Falsa quadam suspicione ab amicis suis interemptus? »
 
 ### CAPUT VIII.
 
 
-[0908A] {#pl.7.0908a}
+[908A] {#pl.7.908a}
 CAPUT VIII.
 De ultimis Ecclesiae Christianae persecutoribus, ac primum de Diocletiano.
 
 ### ARTICULUS PRIMUS.
 
 
-[0908B] {#pl.7.0908b}
+[908B] {#pl.7.908b}
 ARTICULUS PRIMUS.
 De triplici Diocletiani, Dioclis et Jovii nomine, ejusque patria, avaritia et timiditate; de alio imperatore et duobus Caesaribus ab eo ob timiditatem creatis: utrum Hispaniam Constantio dederit regendam, quantis exactionibus et tributis omnes oppresserit: de illius, donec christianos vexare coeperit, maxima felicitate: et utrum caeteris principibus melior utiliorque reipublicae fuerit.
 Antequam Diocletianus ad supremam imperatoris dignitatem evectus fuisset, Diocles, ait Cecilius (Cecil., c. 9 et 19) , vocabatur. Jam autem observavimus hunc locum pluribus mutilum et hiulcum nec immerito forsitan videri. Nam ibi ut sensus et aliqua verborum connexio esset, legendum utique videbatur: « Diocletianus autem, qui ante imperium Diocles vocabatur, cum rempublicam » (Cec., c. 9) , etc. Sed quis sine alio codice manuscripto affirmare audeat haec esse vera genuinaque Cecilii nostri verba?
 
 
-[0908C] {#pl.7.0908c}
+[908C] {#pl.7.908c}
 Quidquid sit, Diocletianus deposita cum imperio purpura, Diocles, inquit auctor noster, iterum factus est, id est, talis factus est, qualis ante imperium, homo videlicet privatus. Neque enim verisimile est tunc ab eo resumptum Dioclis nomen. Et certe quamvis postea Cecilius eum semel et iterum hoc priori nomine nuncupaverit, alicubi tamen illum Diocletianum adhuc appellat.
 Dioclis autem nomen ipsi primitus impositum fuisse his disces Aurelii Victoris in Epitome (Aurel. Vict., Epit. de Dioclet.) verbis: « Diocletianus Dalmata, Anulini Senatoris libertinus, matre pariter atque oppido Dioclea, quorum vocabulis, donec imperium sumeret, Diocles appellatus, ubi orbis romani potentiam cepit, graium nomen in Romanum convertit. » Et id quidem a Paulo diacono mox citando plane confirmatur. Quamobrem nonnulli in Vopisci textu (Vopisc., de Numer.) , ubi druidis ad Diocletianum, priusquam imperator renuntiatus esset, retulit verba: « Diocletiane, nimis avarus es, ibi pro Diocletiane, legendum censent Diocles. Sed id aliqua saltem auctoritate fulciri debuit. Alii vero existimant quibusdam Libanii verbis (Liban., orat. 12 ad Theod.) probari posse Diocletiano, postquam sese imperio abdicavit, redditum Dioclis nomen. Non male quidem, si Libanium ibi de Diocletiano revera sermonem fecisse ostendissent. Utcumque autem res se habeat, quando Cecilius noster dixit illum, deposita imperiali dignitate, rursus factum Dioclem, ibi potius illius ad privatam vitam reditum denotare, quam ad pristinum nomen ei restitutum alludere videtur.
 
 
-[0909A] {#pl.7.0909a}
+[909A] {#pl.7.909a}
 Praeterea Diocletianus Jovii quoque, teste Cecilio (Cecil., c. 52) , quemadmodum senior Maximianus Herculii, cognomen assumpsit; ut ille a Jove, hic ab Hercule ortus crederetur. De utroque autem illo cognomine haec Aurelius Victor ( Aurel. Vict., de Caesar. ubi de Dioclet. ) memoriae mandavit: « Maximiano cultu numinis Herculei cognomentum accessit, uti Valerio, » id est Diocletiano, « Jovii. Unde etiam militaribus auxiliis, longe in exercitu praestantibus, nomen impositum. » Verum id adhuc clarius proditur non solum a veterum panegyricorum scriptoribus, sed etiam pluribus nummis, in quibus inscripta sunt haec nomina, et uterque imperator Jovis et Herculis insignibus ornatus repraesentatur. Varios autem ejusmodi nummos eruditus, Domnus Anselmus Bandurius, nobis non minus amicitia, quam sodalitate conjunctissimus, in suo de Nummis imperatorum opere exhibet.
 
 
-[0909B] {#pl.7.0909b}
+[909B] {#pl.7.909b}
 Aurelius autem Victor, a nobis paulo ante laudatus, ibidem subjunxit Diocletianum patria fuisse Dalmatam. At quam magnus est ea de re scriptorum consensus, tam variae sunt eorum opiniones, quo in loco natus sit. Nam haec sunt, de illo, ut diximus, Aurelii Victoris ( Aurel. Vict., Epitom. ubi de Dioclet. ) verba: « Diocletianus Dalmata, matre pariter atque oppido nomine Dioclea. » Quibus verbis putant significari eum Diocleae, sive Dioclea oriundum. Sed quidam Pauli Diaconi (Paul. Diac., l. X, Hist. de Dioclet.) testimonio freti, hunc ibi de matre ejus loqui opinantur. Nam post haec verba: « Matre oppido pariter, atque nomine Dioclea, » continenter adjecit: « Quorum vocabulis, donec imperium sumeret, Diocles est appellatus. » Verum etenim horum verborum sensum esse arbitrantur, matrem Diocletiani oppido pariter ac nomine fuisse Diocleam ac Diocletiano datum utrumque illud nomen. Sed viderint alii utrum Paulus, qui Victoris verba transcripsit, aut clarius, aut verius loquatur.
 
 
-[0909D] {#pl.7.0909d}
+[909D] {#pl.7.909d}
 At certe Cecilius, non secus ac alii plurimi, asserit eumdem Diocletianum, abjecta purpura rediisse in patriam. Atqui ille, uti ait Eusebiani Chronici auctor (Eus., Chronic. ad ann. Christi 317) , « In villa Salonis proxima vixit privatus, ibique praeclaro otio consenuit. » Eadem pene Eutropii (Eutrop., l. IX, in fin.) verba sunt. Socrates (Socrat., l. I Histor. eccl., c. 2) vero ἐν Σαλῶνι τῆς Δαμαλτίας ἐτελεύτα· « Salonae, quae civitas est Dalmatiae, e vivis excessit. » Jam autem citatus a nobis Aurelius Victor ( Aurel. Vict., Epitom. ubi de Dioclet. ) narrat illum Herculio et Galerio, ad resumendum imperium adhortantibus respondisse: « Utinam Salonae possetis visere olera, nostris manibus instituta! » Quamobrem plures Diocletianum Salonis natum existimant; quae quidem civitas, quia non longe a Dioclea distabat, hinc forsitan variae de ejus patria opiniones ortae sunt.
 
 
-[0910A] {#pl.7.0910a}
+[910A] {#pl.7.910a}
 Diocletianus autem a Cecilio (Cecil., c. 7) dicitur « scelerum inventor, et malorum machinator, » eorum scilicet, quibus non solum in christianos, sed gentiles etiam grassatus, omnia disperdidit. Si ab eodem Cecilio quaeras quomodo, confestim respondet: Avaritia et timiditate subvertit orbem terrae, qui scilicet sub Romanorum, atque idcirco illius dominatione erat.
 At jam audivimus Druidem, qui ei exprobravit avaritiae vitium. Neque huic oppositam dixeris infinitam, ut ipsemet Cecilius paulo post observat, aedificandi cupiditatem, summamque illius munificentiam, qua jussit fabricari palatia, basilicas, circos, arma et domos, ubi moneta cuderetur, ac tandem voluit Nicomediam Romae coaequari. Nam immensas opes horrendis, ut mox dicetur, exactionibus congerebat, atque insatiabili, inquit adhuc Cecilius, avaritia nolebat eas umquam imminui, quas in aerario recondiderat.
 
 
-[0910B] {#pl.7.0910b}
+[910B] {#pl.7.910b}
 Avaritiae autem ejus comes, ut assolet, erat timiditas. In omni enim tumultu, sicuti ait auctor noster (Ibid., c. 9) fuit plane meticulosus. Ab Aurelio autem Victore ( Aurel. Vict., de Caes. ubi de Dioclet. ) scriptum leges: « Valerio, » id est, Diocletiano, parum honesta in amicos fides erat, discordiarum sane metu, dum enuntiationibus posse agitari quietem consortii putat. » Sed Diocletianus timiditatis, de qua fusius infra agendum, inde a Cecilio nostro redarguitur; quia tres regni sui participes fecit, videlicet Maximianum Herculium, Constantium Chlorum, et Maximianum Galerium. Tunc enim ad imperii consortium eos adscivit, cum ipsi magis esset timendum. Per omnem quippe terrarum orbem, sicut ait Eutropius (Eutrop., l. IX Breviar.) , res erant turbatae, aut uti adnotat Aurelius Victor (Aurel. Vict., ibid.) bellorum moles urgebat. Non eodem tamen tempore illos regni socios consortesque sibi adjunxit. Nam Herculium uti plures perhibent, anno 286 nuncupavit Augustum, et anno 292 Constantium ac Galerium Caesares. Qua de re infra disseremus.
 
 
-[0910D] {#pl.7.0910d}
+[910D] {#pl.7.910d}
 Eis autem ad regni societatem convocatis, orbem sic divisit; ut parte illius unicuique data, quartam sibi reservaverit: « Cuneta enim, » ait Victor (Aurel. Vict., loc. cit.) , « quae trans Alpes Galliae sunt, Constantio commissa; Africa, Italiaque Herculio; Illyricique orae usque ad Ponti fretum Galerio; caetera Valerius Diocletianus retentavit. » Verumtamen si auctori nostro fides habenda, Maximianus Herculius praeter Italiam, in qua imperii sui sedem tenebat, subjectas sibi habuit opulentissimas provincias, vel Africam, vel Hispaniam. Julianus vero (Julian., orat. 2) apostata Hispaniam, sive τοὺς Ἑσπερίους Ἴβηρας Constantio datas esse significat. Non minima igitur inter Cecilium nostrum, hosque duos scriptores videtur esse dissensio. Neque enim Aurelium, neque Julianum fugere utique poterat sub cujus ditionem Hispania cesserit. Numquid itaque ad solvendum hujus difficultatis nodum responderi potest Cecilium uti particula vel, non quidem copulativa, sed disjunctiva; quia tunc Hispania bellis vastata, atque divisi imperii initio nemini nominatim attributa fuit? Sed utrum res ita se habeat, aut quis ex his scriptoribus erraverit, aliis decernendum relinquimus.
 
 
-[0911A] {#pl.7.0911a}
+[911A] {#pl.7.911a}
 Romano autem imperio in quatuor partes sic diviso, tam Augusti duo, quam duo Caesares majorem ex subjectis sibi populis, quam priores principes, exercitum conficere certatim contenderunt. Ad milites itaque, sicut ait Cecilius (Cecil. cap. 7) exhibendos, id est, ad praestanda eis stipendia, et alimenta, immensis exactionibus expilatae sunt provinciae, atque indictionum seu tributorum enormitate ita consumptae colonorum vires, ut agri inculti desererentur.
 
 
-[0911B] {#pl.7.0911b}
+[911B] {#pl.7.911b}
 Aurelius quoque Victor ( Aurel. Vict. de Caesar. ubi de Dioclet. ) post explicatum illam Romani imperii partitionem: « Hinc, inquit, parti Italiae invectum tributorum ingens malum. Nam cum omnis eadem functione moderataque ageret, quo exercitus atque imperator, qui semper aut maxima parte aderant, ali possent, pensionibus inducta lex nova. »
 Praeterea ut majorem Diocletianus pecuniae opumque copiam extorqueret, provincias in frusta et partes varias divisit, ac multiplicavit aerario praefectos et tributorum exactores. Auctus est etiam ab eo numerus praesidum, inquit Cecilius (Cecil. cap. 7) sive uniuscujusque provinciae rectorum, et officiorum, seu officialium, et eorum, qui officiis fungebantur, item rationalium, sive procuratorum fisci qui sacri aerarii causis praesidebant, atque etiam Magistrorum, de quibus, sicuti et de aliis, ibi a Cecilio memoratis, videsis Constantini Magni legem, et Gothofredi in eam notas, illiusque, et Panciroli observationes in Notitiam dignitatum. Tanta porro fuit pecuniae et vectigalium exactio, ut multi, teste adhuc Cecilio (Cecil. cap. 7) , opum possessionumque gratia perierint; quia videlicet ab illis cum vita rapiebantur.
 
 
-[0911C] {#pl.7.0911c}
+[911C] {#pl.7.911c}
 Verumenimvero quia Diocletianus Nicomediam, uti jam diximus, volebat pari, ac Romam, magnificentia exornare, idcirco quibuslibet aut agri cultioris, aut ornatioris aedificii in illa urbe dominis parata erat calumnia, ac poena plectebantur capitali. Cives itaque Nicomedienses immensis illis tributis penitus oppressi, inde discessere, atque ita magna pars civitatis exceditur, ut in Ceciliani libri codice manuscripto legimus, id est, pars magna eorumdem civium ex hac urbe, quasi ab hostibus capta, cogitur exire, nisi scriptum sit a Cecilio excedit, sive egreditur.
 
 
-[0911D] {#pl.7.0911d}
+[911D] {#pl.7.911d}
 Quae autem hactenus exposuimus, ea omnia non magis ad christianos, quam ad gentiles aliosque omnes sub Diocletiani ditione positos spectabant. At cum rempublicam talibus consiliis, ait Cecilius. (Ibid. cap. 9) et talibus sociis everteret, cum pro sceleribus suis nihil non mereretur; tamdiu tamen summa felicitate regnavit, quamdiu manus suas justorum, id est christianorum, sanguine non inquinaret. Omnes vero haud inviti fatentur illum summa felicitate regnasse, donec christianos persequeretur. Sed negat Tollius eversam fuisse ejus consiliis rempublicam, atque in hoc auctorem nostrum falsitatis accusat: Vix enim, inquit ille, melior, reipublicaeve utilior ac prudentior, et majoris animi princeps Diocletiano fuit. Esto, prudentior aliis fuerit. Sed prava utique et mala erat ejus prudentia. Etenim ea, sicuti notat Cecilius, (Ibid., cap. X.) fuit ejus malitia, ut bonum sua sola voluntare faceret, et malum consilio aliorum, quibus tota operis pravitas ascriberetur. Et re quidem ipsa ab Eutropio (Eutrop. lib. IX Breviar. hist. Rom.) dicitur sagax, subtilis ingenio, et probe moratus, qui tamen volebat suam aliorum invidia explere malitiam.
 
 
-[0912B] {#pl.7.0912b}
+[912B] {#pl.7.912b}
 Quomodo autem ille aliis imperatoribus melior dici potest, qui insatiabili avaritia, quemadmodum vidimus, et crudelissimis exactionibus omnes agros, civitates, provincias depopulatus, divitibus et opulentissimis hominibus opes et vitam simul eripuit.
 Deinde vero narrat Eutropius Diocletianum, victo Achilleo, nimirum antequam in christianos saeviret, ea victoria acerbe usum, ac totam Aegyptum gravibus proscriptionibus et caedibus foedasse. Suffragatus est Eutropio Orosius (Oros. lib. VII histor. cap. 25) atque insuper adjecit: « Immoderate victoria usus, Alexandriam direptioni dedit, Aegyptum totam proscriptionibus caedibusque foedavit. » Addit Eutropius (Eutrop. loc. cit.) Herculium, nativae suae feritati indulgentem, Diocletiano in omnibus obsecutum esse severioribus consiliis. Falsus est igitur Tollius, aut ostendere debebat vix ullum principem fuisse meliorem Diocletiano, aut reipublicae utiliorem. Quomodo autem statim atque incoepit christianos vexare, felix esse desierit, nunc enucleandum est.
 
 ### ARTICULUS II.
 
 
-[0912C] {#pl.7.0912c}
+[912C] {#pl.7.912c}
 ARTICULUS II.
 De persecutionis a Diocletiano in christianos commotae praeludiis et exordio, quam ob causam, quibusve consiliis ad eos vexandos impulsus fuerit.
 Quam Diocletianus ob causam in christianos concitatus sit, hunc Cecilius noster (Cecil. cap. 10.) exposuit in modum: Pecudes ille diis suis immolabat in partibus Orientis, id est, Alexandriae, sive in Aegypto, ut quidam opinantur, sive ut alii, Antiochiae, ubi quaedam leges ab eo tunc datae memorantur. Prae timore autem, de quo antea dictum est, scrutator rerum futurarum, aut, ut ait Aurelius Victor ( Aurel. Vict. de Caesar. ubi de Dioclet.) imminentium, in earumdem pecudum jecoribus futura inquirebat. Sed immortali crucis signo, ab assistentibus quibusdam fronti imposito, fugati sunt daemones; turbatisque sacris ac frustra repetitis, nullum illi prorsus responsum reddiderunt. Hujus autem silentii non aliam, nisi profanos, hoc est, christianos homines, qui ibi aderant, causam esse dixit magister aruspicum Tagis, quo quidem nomine is a Cecilio nostro (Cecil. cap. 10) vocatur, qui inspiciendis pecorum extis praeerat. A Tage enimvero aruspicinae ut in alia dissertatione animadvertimus, inventore cum derivatum sit hoc nomen, eo magister aruspicum postea appellatus est. Quod autem de daemonum silentio responsum a Tage seu aruspicum magistro Cecilius noster, illud Lactantius (Lactant., lib. IV Inst., c. 27) non ab eo tantum, sed ab aruspicibus datum esse perhibet. Nonnulli vero arbitrati sunt hanc sive unius, sive plurium aruspicum responsionem ipsam esse, qua Apollo, ut narrat Eusebius (Euseb. lib. II de Vita Constant. cap. 50) . non ex hominis ore, sed ex tenebroso quodam specu dixisse ferebatur se a justis hominibus praepediri, quominus oracula vera proferret. Sed in dubium vocari potest utrum una et eadem sit, quae a Cecilio et Eusebio narratur historia. Nobis vero haud aegre persuadebitur illam esse duplicem. Nam Cecilius de Apollinis responso sermonem postea facere videtur, uti mox videbimus.
 
 
-[0913B] {#pl.7.0913b}
+[913B] {#pl.7.913b}
 Caeterum tam Eusebius, quam Cecilius asseverant illud silentium, quod christiani daemonibus imposuerant, veram fuisse causam cur Diocletianus in illos furere et bacchari coeperit. Enimvero statim sanguinolenta, inquit Eusebius, edicta cruentis, ut ita dixerim, mucronibus scripsit, διατάγματα λύθρων μιαιφόνοις, ὡς εἰπεῖν, ἀκωκαῖς συνέταττε (Euseb. ibid. cap. 51) . Judicibus autem praecepit ut ad excogitanda acerbiora suppliciorum genera animum intenderent. Cecilius (Cecil., c. 10) itaque ait illum ira furentem, jussisse primum, ut milites et omnes qui in palatio erant, ad nefanda, datis eam in rem litteris, sacrificia cogerentur. Et certe Eusebius (Euseb. lib. VIII histor. Eccles. cap. 1) tradit persecutionem incoepisse a christianis, qui militabant. Verum ibi Auctor noster significare potius videtur illud fuisse persecutionis dumtaxat praeludium. Addit quippe hoc quidem tunc, sed nihil amplius contra Dei religionem a Diocletiano factum. In Eusebiano autem Chronico (Euseb. Chron. ad. ann. 302) haec annotantur. « Veturius, magister militiae, christianos milites persequitur, paulatim ex illo jam tempore persecutione adversus nos incipiente, » Porro autem nos Cecilius admonet id contigisse aliquanto tempore, antequam Diocletianus in Bithyniam hyematum venisset. At quidam putant haec acta esse anno 398, quatuor videlicet annis priusquam generalis persecutio anno 302, ut notatur in Eusebii Chronico, incoepta sit. Sed veremur ne hanc explicationem pati non possint citata Cecilii verba, atque ideo maxime quod dixerit Diocletianum ab illo tempore ex summa felicitate cecidisse, quo christianos vexare aggressus est. Nam his ille verbis significare videtur tunc depositam a Diocletiano imperatoris dignitatem, uti ex postea dicendis manifestius patebit.
 
 
-[0913D] {#pl.7.0913d}
+[913D] {#pl.7.913d}
 Dehinc narrat (Cecil., c. 11) Diocletianum, elapso aliquanto tempore, Nicomediam, quae Bithyniae urbs erat, venisse, quo Galerius accurrit. Ibi vero hic superstitiosae matris suae querelis stimulatus, eumdem Diocletianum ad tollendos christianos acerrime excitabat, sed non tam facile flexit illius animum. Nam Diocletianus consilio cum eodem soloque Galerio per totam hyemem habito, conatus est deflectere, ita in manuscripto codice, praecipitis hujus hominis insaniam. Satis enimvero ille esse aiebat Palatinos, id est, eos, uti paulo ante dictum est, qui in palatio degebant, et milites a christiana religione prohiberi. Quoniam autem Galerius eum urgebat, in consilium, inquit Cecilius, admissi sunt judices pauci, et pauci militares, qui contra christianos sententiam tulerunt. At cur ibi, inquies, pauci dicuntur, quandoquidem proxime Cecilius dixerat solitum esse Diocletianum multos simili in causa ad consilium vocare? Quidam itaque pro multos legendum putant alios, sed contra apertam manuscripti codicis reclamationem. At nihil in textu mutandum, bonamque esse illius lectionem inde confici potest, quod pauci ex uno, et pauci ex alio ordine judices assumpti multos efficiant. Fatendum tamen est Cecilium loqui de re singulari, quae secreta adhuc erat, nec tum patiebatur tam magnum arbitrorum numerum in consilium admitti.
 
 
-[0914B] {#pl.7.0914b}
+[914B] {#pl.7.914b}
 Porro autem Diocletianus nondum in Galerii et judicum de torquendis christianis sententia acquievit. Aruspicem etenim misit ad Apollinem Milesium, qui respondit, ut divinae, inquit Cecilius, religionis inimicus. Atque haec ille, nec plura de illo Apollinis responso. At vide, quaeso, an illud sit, paulo antea a nobis ex Eusebio transcriptum (Euseb. lib. II. de vita Constant., cap. 50) quo Apollo edixit sua oracula ab hominibus justis impediri.
 Omnibus porro his consiliis, et Apollinis responso Diocletianus reluctari amplius non potuit. Itaque permisit christianos divexari; ita tamen ut nullius sanguis funderetur. Contra vero Galerius volebat eos omnes vivos cremari.
 
 ### ARTICULUS III.
 
 
-[0914C] {#pl.7.0914c}
+[914C] {#pl.7.914c}
 ARTICULUS III.
 Quo anno, mense et die Diocletianus christianos torquere ac persequi adorsus sit.
 Diocletianus octavum (Cecil. cap. 12) et Maximianus Herculius septimum gerebant consulatum, quando christianos et christianam religionem, penitus tolli funditusque everti ab eodem Diocletiano decretum est. Decimum autem et nonum imperii sui annum ipsemet Diocletianus tunc agebat. Auctor siquidem noster (Ibid. cap. 17) postea tradidit, sicuti videbimus, illum Romam perrexisse, ut illic 12 kalendas decembris vicennalium suorum diem celebraret. Tum continenter adjecit ipsum ex urbe prorupisse, impendentibus kalendis januariis, quibus ei nonus consulatus deferebatur. Atqui anno 284 die, uti peritioribus criticis videtur, decima septima septembris creatus est imperator. Ergo vicesimus imperii illius annus incidit in annum Christi 304, quo ille nonum consulatum suscepit. Octavum itaque consulatum et nonum decimum imperii annum coepit agere anno Christi 303, quo aggressus est christianos dirius excruciare atque insectari.
 
 
-[0914D] {#pl.7.0914d}
+[914D] {#pl.7.914d}
 Praeterea Cecilius (Cecil., cap. 48) diserte declarat hanc Diocletiani persecutionem durasse annos decem, et menses plus minus quatuor, ab eversa nimirum Nicomediensi ecclesia usque ad divulgatum Licinii de illa restituenda edictum. Atqui anno Christi 313 die 13 junii refecta fuit haec ecclesia. Diruta est igitur anno 303, die 23 februarii, ut paulo post explicabitur. Eo itaque anno et mense persecutio christianorum incoepit.
 
 
-[0915A] {#pl.7.0915a}
+[915A] {#pl.7.915a}
 Quamvis autem haec clara et manifesta multis videantur; nonnulli tamen opinantur hanc persecutionem anno superiori 303 fuisse inchoatam. Nam memoriae Augustinus prodidit (August., lib. III contr. Crescon. Donatist., cap. 27) concilium Cirtense coactum fuisse, Diocletiano octies, et Maximiano septies consulibus, quarto nonas martii. Alibi vero ille ipse dixit mense februario et tredecim mensibus ante illud concilium quosdam martyrio coronatos. Sed audi, quaeso, ipsamet illius hoc secundo in loco verba: « Gesta martyrum, quibus ostendebatur tempus persecutionis, consulibus facta sunt Diocletiano novies, et Maximiano octies, pridie idus februarias, gesta autem episcopalia decreti Cirtensis post eorumdem consulatum, tertio nonas martias, ac per hoc tredecim menses interesse inveniuntur, plures utique quam undecim, quos prius catholici minus diligenter computando responderant: sed officium ut falleretur, et mensem interesse responderet, eumdem consulatum putavit, post consulatum autem non advertit ubi annus jam alius agebatur. » Ibi itaque fatetur errasse officium, sive officialem, nec satis advertisse alium annum tunc actum, qui post nonum Diocletiani consulatum exactus est. Is ergo annus Christi 305 esse debebat. In his porro duobus Augustini locis cum aperta sit repugnantia, nemo certe negabit in uno ex illis errasse aut librarium, aut officialem, qui tamen in priori facilius, quam in posteriori labi potuit. Nihil itaque penitus certi ex his duobus Augustini locis confici potest, nisi in quo erratum sit, evidenter demonstretur.
 
 
-[0915C] {#pl.7.0915c}
+[915C] {#pl.7.915c}
 Ad haec vero, martyres ab Augustino memorati, pro Christi confessione mortem obiisse dicuntur tredecim mensibus ante concilium Cirtense, quod celebratum est, Diocletiano octies consule, et quarto nonas martias. Primum vero Diocletiani edictum Nicomediae anno Christi 303, die 24 februarii, datum est. Quid autem inde sequitur, nisi illos martyres ex hac vita migrasse ante illud edictum? At Donatistae tamen ex eorum actis tempus persecutionis illius colligebant. Tam igitur infirma est ex his Augustini locis deducta argumentatio, quam certum videtur ab anno Christi 303 exortam fuisse Diocletianeam persecutionem.
 
 
-[0915D] {#pl.7.0915d}
+[915D] {#pl.7.915d}
 Hujus autem anni diem, ejusdemque persecutionis primum assignat Cecilius (Cecil., cap. 12) Terminalia festa, quae 7 kalendas martii, sive die 23 februarii celebrari solebant. Nam « Romani » , ait Macrobius (Macrob., lib. I Saturnal., cap. 13) , « non confecto februario, sed post vigesimum tertium diem intercalabant, Terminalibus scilicet jam peractis; deinde reliquos februarii mensis dies, qui erant quinque, post intercalationem subjungebant. » De iis autem praeter antiqua kalendaria Romana, videsis Varronem (Varr., lib. V de Ling. lat.) et Augustinum (August., lib. VII de Civit., cap. 7) . Nos vero aliquid de illis alibi perstrinximus.
 
 
-[0916A] {#pl.7.0916a}
+[916A] {#pl.7.916a}
 Verumtamen contra hanc Cecilii nostri opinionem objici potest Eusebius (Euseb., lib. VIII Histor., cap. 2) , qui hujusce persecutionis a Diocletiano excitatae, initium consignat anno 19 imperii illius, mense Dystro quem Romani martium vocant, appetente, vel sicut interpretatur Rufinus (Ruf., lib. VIII Histor., cap. 2) , imminente die festo Dominicae passionis. In Chronico autem Eusebiano et Alexandrino ( Ad ann. Christi 384), atque in Ecclesiastica Theodoreti (Theodoret., lib. V Hist. Eccles., cap. 39) historia notatur ipse Paschae, aut salutaris passionis dies. Sed alii respondent diem Paschae anno Diocletiani 19 non incidisse in martii 25, sed aprilis 18 diem. Putant itaque hos scriptores intelligendos de primo Diocletiani in christianos edicto, prout suis in provinciis aut citius, aut tardius promulgatum est. Sed de hoc edicto paulo post dicendum.
 
 ### ARTICULUS IV.
 
 
-[0916B] {#pl.7.0916b}
+[916B] {#pl.7.916b}
 ARTICULUS IV.
 De ecclesia Nicomediensi persecutionis initio et jussu Diocletiani eversa, deque hujusce imperatoris edicto in Christianos protinus promulgato, de uno et altero regii palatii incendio, quis illius auctor, ac quomodo inde Galerius Diocletianum ad Christianos crudelius vexandos accendere conatus sit.
 
 
-[0916C] {#pl.7.0916c}
+[916C] {#pl.7.916c}
 Ubi notatus a Cecilio (Cecil., cap. 12) primus, uti proxime dictum est, persecutionis dies illuxisset, seu potius illucescere coepisset: Ille dies primus lethi primusque malorum Causa fuit. Virg. lib. IV, Aeneid., V, 169. sicuti Virgilius, ab eodem auctore nostro, sed tacito nomine, citatus cecinit. Enimvero repente, inquit, adhuc dubia luce, id est ante exortum solem, ad ecclesiam profectus cum ducibus et tribunis, et rationalibus venit. In manuscripto codice habetur quidem pfectus, id est, profectus, sed nullo sensu, nisi aliquid aut additum fuerit, aut subaudiatur. Non enim ibi subaudiri potest Diocletianus, qui postea in palatio suo remansisse perhibetur. Pro nomine igitur profectus legendum potius videtur pfectus, id est, praefectus forte praetorio, aut saltem unus ex his praefectis, qui Diocletianum, tunc Nicomediae degentem, more solito comitabantur. Is itaque quisquis fuerit praefectus cum aliis supra memoratis ad ecclesiam venit, ac revulsis foribus, simulacrum Dei quaesitum, ut supra animadvertimus, non invenerunt. Ab iis autem repertae, sacrae veteris haud dubie et novi Testamenti, Scripturae incenduntur, quas videlicet in ecclesiis asservari tunc mos erat.
 
 
-[0916D] {#pl.7.0916d}
+[916D] {#pl.7.916d}
 Addit continenter Cecilius: Datur omnibus praeda. At combustis sacris Scripturis, quaenam, amabo te, praeda in illis Christianorum ecclesiis superesse poterat, ab ethnicis diripienda? Num vasa sacra, ornamenta, scamna, scabella, cathedra? Non inutilis prorsus fuisset operae, si haec Cecilius noster breviter saltem perstringere voluisset. Alicujus siquidem pretii haec esse debebant, quae auctor noster ab iisdem ethnicis rapta fuisse declarat. Si quis nihilominus perspicue ostenderit captam illam praedam aliud non esse, quam sacrae Scripturae codices, quos ethnici, uti Eusebius mox citandus explicat, medio in foro cremaverunt, non omnino reluctabimur. At nemo tamen inficiabitur obscurum omnino esse Cecilii sermonem.
 
 
-[0917A] {#pl.7.0917a}
+[917A] {#pl.7.917a}
 Interea dum haec in ecclesia Nicomediensi agerentur, ipsi in speculis, id est, Diocletianus et Galerius, ecclesiam ex suo palatio videntes, diu secum concertarunt utrum ignis ei supponeretur. Sed prohibuit Diocletianus, ne incendio illo arderent vicinae domus, ac deinde pars aliqua civitatis. Quamobrem praetoriani milites paucis horis editissimum illud templum solo adaequaverunt.
 
 
-[0917B] {#pl.7.0917b}
+[917B] {#pl.7.917b}
 Lactantius vero genuinis suis in operibus manifeste, quemadmodum alibi ostendimus, testificatur se tunc in Bithynia, videlicet Nicomediae, oratorias litteras docuisse, cum illud templum eversum est. Cur ergo Cecilius, si vere Lactantius fuit (Lactan., lib. V div. Inst. cap. 2) , nunc etiam non dixerit se hujus eversionis oculatum fuisse testem, aliis examinandum relinquimus. At Eusebius id profecto non tacuit, scripsitque: « Haec omnia nostris temporibus completa sunt, tunc cum aedes sacras solo aequari, ac funditus subverti sacros divinarum Scripturarum libros in medio foro concremari oculis nostris vidimus » : αὐτοῖς ἐπείδομεν ὀφθαλμοῖς, In sua nihilominus de laudibus Constantini oratione nullam amplius praesentiae suae fecit mentionem, idque brevius simpliciusque hunc enarrat in modum. « Hi nuper πρὸ μικροῦ, oratoria ab ipsis culminibus ad solum usque disturbantes, ac fundamenta ipsa eruentes, captae urbis imaginem spectantibus praebuerant. » (Euseb., orat de laud. Constant. cap. 9.)
 
 
-[0917C] {#pl.7.0917c}
+[917C] {#pl.7.917c}
 Sed Cecilium nostrum (Cecil., cap. 13) , si Iubet, sequamur. Postridie, inquit, quam Ecclesia Nicomediensis funditus destructa est, Diocletianus edicto publico sanxit ut Christiani omni honore ac dignitate privarentur, omnesque, ulla absque exceptione, subjecti essent tormentis, atque adversus omnes actio caleret, ipsi non de injuria, non de adulterio, non de rebus ablatis possent agere, nec libertatem ullam aut vocem haberent. At Eusebius (Euseb., lib. VIII Histor. Eccl., cap. 2) paulo aliter retulit hoc edicto constitutum fuisse primo ut ecclesiae ad solum usque everterentur, exurerenturque sacrae Scripturae: secundo autem καὶ τοὺς μὲν τιμῆς ἐπειλημμένους ἀτίμους, τοὺς δὲ ἐν οἴκετίαις, εἰ ἐπιμένοιεν ἐν τῆ χριστιανισμοῦ προθέσει, ἐλευθερίας στερεῖσθαι προαγορεύοντα, Quae sic latine vertit Rufinus: « Si quis inter nostros alicujus honoris praerogativa muniretur, sublata hac, maneret infamis: si quis servorum permansisset christianus, libertatem consequi non posset. » Valesius vero: « Ut honorati quidem infamia notarentur; plebeii vero libertate spoliarentur, si in christianae fidei proposito permansissent. « Utramque hanc diversam Rufini et Valesii interpretationem exhibemus, quia quidam eruditi viri pro una stant, alii pro altera. In his autem verbis τοὺς δὲ ἐν οἰκετίαις explicandis tota versatur difficultas. Nonnulli enim putant iis servos significari non posse; quandoquidem hi, qua carent, libertate spoliari non possunt. Sed contendunt alii Rufinum, aetati Eusebii proximum, et graecae linguae peritum, intellexisse verborum Eusebii vim, et quid illius tempore actum sit. Huc accedit, quod alias illo edicto nulla poena adversus christianos servos constituta designaretur. At certe quamvis servi libertate spoliari nequeant, eam tamen possunt aliquando consequi. Quid ergo prohibet quominus haec potestas illis edicto Diocletiani ablata sit, et omnes omnino christiani aut infamia notati, aut perpetuae servituti mancipati fuerint?
 
 
-[0918B] {#pl.7.0918b}
+[918B] {#pl.7.918b}
 Quidquid autem de Eusebii mente sit, certe Caecilius noster manifeste significat Christianis omnibus hoc edicto ademptam libertatem; ita ut in judiciis de injuria sibi facta, aut de adulterio, aut de rebus ablatis, conquerendi iis facultas omnis sublata sit, tametsi adversus eos omnes (in manuscripto codice omnis) actio judicis caleret, hoc est, maxima cum diligentia exerceretur. Nam et Cicero (Cicer., lib. IV, epist. 16 ad Attic.) scripsit: Judicia calent. Quid vero, si legatur valeret, et hic sensus Caecilii sit, sublatam Christianis omnibus, in judicium vocatis, quamlibet sese coram judicibus defendendi facultatem, quamvis omnis ethnicorum in illos actio, delatio, et accusatio valeret atque admitteretur.
 
 
-[0918C] {#pl.7.0918c}
+[918C] {#pl.7.918c}
 Porro autem illud Diocletiani edictum, quod quidem nec a Caecilio nostro (Cecil., cap. 14) , nec ab Eusebio integrum exhibetur, Galerio non placuit, mitiusque visum est. Itaque ut illius animum ad Christianos crudelius excarnificandos inflammaret, incendium occultis quibusdam ministris palatio subjecit, curavitque Christianos hujus incendii pari invidia atque calumnia accusari. Eusebius vero narrat (Euseb., lib. VIII Histor. Eccl. cap. 6) illud incendium nescio quo casu excitatum; sed Christianos publico falsoque rumore dictos proclamatosque ejus auctores. Alio tamen ejusdem ipsius Eusebii (Idem, Constant. Orat. ad sanct. coet., cap. 25) in libro Constantinus Magnus testificatur Christianos hujusce incendii revera insimulatos, quamvis ipse cum aliis Nicomediae tunc commorantibus, vidisset suis oculis fulmine ac coelesti quodam igne palatium fuisse incensum, quemadmodum a viris harumce rerum gnaris praedictum fuerat. At vero si Cecilius noster tum Nicomediae, sicuti Constantinus, commorabatur, id ipsi compertissimum esse debuit. Cur ergo illud tanto adhuc silentio ab eo praetermissum est? Num quia ubi palatium fulmine ardere coepit, tum illico Galerius occultos misit ministros, qui ignem illum magis accenderent? Numquid Cecilius, utpote brevitatis scrupulosus sectator, unam incendii hujus causam proferre, alteram praeterire potuit? Sed quomodo ardentissimus ille divinae ultionis praeco tam insigne coelestis ignis, hostes Christianorum punientis, exemplum penitus omiserit, nobis alii edisserent.
 
 
-[0919A] {#pl.7.0919a}
+[919A] {#pl.7.919a}
 Quaecumque autem fuerit silentii hujus causa, testatum Eusebius (Cecil., cap. 14) facit Christianos tunc ferro et flammis, aliisque suppliciis necatos. Scriptis vero Caecilius prodidit Diocletianum ira inflammatum, cum non posset, sive simularet se non posse suspicari Christianos illius incendii fuisse reos, praecepisse omnes suos, palatinos videlicet et domesticos torqueri; ut tanti sceleris quicumque rei convinci possent, meritis poenis afficerentur. Sed irritus omnino fuit ejus conatus; quia Caesaris, id est, Galerii familiam, cui incendiarii illi et nefandi homines adscripti erant, intactam penitus reliquerat.
 Verum ipse Galerius, qui non patiebatur Diocletiani iram deflagrare, hoc est, defervescere, et imminui, molitus est aliud incendium. Illius tamen, qui praeter Cecilium meminerit, scriptorem nullum invenimus. Nec mirum, inquiet aliquis. Nam, ut notat Cecilius, illud citissime extinctum est. Tunc autem ipse Galerius simulans se metuere, ne vivus arderet, Nicomedia prorupit, medio hyemis, ait auctor noster, profectione parata. Quid ergo sibi vult his verbis medio hyemis, qui prius dixerat eumdem Galerium cum Diocletiano habuisse per totam hyemem consilium? Sensus itaque, ut superius observavimus, illius est, Galerium medio hyemis tempore clam paravisse omnia ad eam, quam tunc meditabatur, fugam necessaria.
 
 ### ARTICULUS V.
 
 
-[0919B] {#pl.7.0919b}
+[919B] {#pl.7.919b}
 ARTICULUS V.
 
 
-[0919C] {#pl.7.0919c}
+[919C] {#pl.7.919c}
 Quomodo Diocletianus saevierit in Priscam et Valeriam, in eunuchos potentissimos, et qui isti fuerint, item in presbyteros ac ministros cum omnibus suis, atque in omnis sexus et aetatis homines, nec non in domesticos, ac qua ille aliique judices saevitia universos ad sacrificia falsis diis facienda cogere conati sint.
 Persuasum Galerius nec falso quidem habuit fore ut Diocletianus, post repentinam fugam suam, ad excruciandos omnes christianos acrius excitaretur. Et re quidem vera ille non solum in domesticos, inquit Cecilius (Cecil. cap. 15) , sed in omnes etiam tanta iracundia efferbuit, ut primam omnium filiam suam Valeriam, conjugemque Priscam, de quibus postea agendum, coegerit sacrificio pollui.
 
 
-[0919D] {#pl.7.0919d}
+[919D] {#pl.7.919d}
 Deinde vero potentissimi ipsa sunt auctoris nostri verba (Ibid.) , quondam ms. codex eda eunuchi necatio per quos palatium, et ipse, scilicet Diocletianus, ante constabat. Ibi pro verbo eda non minus mendose, at nonnulli opinantur, quam breviter scripto, legendum volunt, quidam eunuchi, quorum maxima erat in Diocletiani palatio potestas, et per quos ipse Diocletianus ante constabat. Sed hi non satis attendisse videntur quam variae sint adverbii quondam significationes. Non enim a bonis scriptoribus usurpatur tantummodo ad praeteritum tempus denotandum, verum etiam accipitur pro aliquando et semper, uti Servius annotat in hoc Virgilii carmen, lib. II Aeneid. vers. 678: . . . . . Conjux quondam tua dicta relinquor. Unde et ille alibi: Quondam, inquit, tria tenet tempora sicut olim. Sensus itaque Cecilii esse potest potentissimos tum fuisse eunuchos, utpote qui Diocletiano summo essent in amore, ac proinde per eos et idem imperator, et palatium constabat.
 
 
-[0920A] {#pl.7.0920a}
+[920A] {#pl.7.920a}
 Qui autem hi fuerint, si roges, tibi respondebimus nullum plerisque omnibus videri dubitandi locum, quin christianae religioni nomen dederint. Baluzius autem existimat unum ex iis fuisse Petrum, cujus celeberrimum martyrium ab Eusebio (Euseb. l. VIII histor. Eccl., cap. 6) describitur. Quidni etiam illis annumerabuntur Dorotheus, Gorgonius et alii, quorum idem historiographus ibidem meminit, quique eos vocat τοὺς Βασιλικοὺς παῖδας, id est, ut Rufinus interpretatur, Regis cubicularios, et Valesius cubicularios pueros? Quis enimvero nescit hos Regum, seu Imperatorum cubicularios fere omnes eunuchos fuisse? Quamobrem eruditiores critici censent Cecilium de hisce loqui cubiculariis, de quibus idem Eusebius scripsit Οἱ καὶ τῆς ἀνωτάτω τιμῆς παρὰ τοῖς δεσπόταις ἢξιωμένοι, γνησίων τε αὐτοῖς διαθέσει τέκνων οὐ λειπόμενοι. « Qui quidem summi honoris praerogativa ab Imperatoribus ornati, non minus, quam filii, ab iisdem diligebantur. » Quibus sane verbis confirmatur, quod paulo ante dicebamus eos hanc ob causam a Cecilio (Cecil. cap. 15) vocari potentissimos, per quos palatium et ipse Imperator constabat.
 
 
-[0920B] {#pl.7.0920b}
+[920B] {#pl.7.920b}
 Prosequitur Cecilius: Comprehensi presbyteri, ac ministri, et sine ulla probatione ad confessionem damnati. In codice autem Colbertino legimus ad confessione, sed emendandum haud dubie ac confessione, si revera propter memoratum prius palatii incendium damnati sint. At si pro fidei christianae confessione, uti verisimilius est, condemnati fuerint, ibi scriptum fortasse erat ob confessionem, videlicet solam christianae religionis, ita ut ulla absque alia probatione sint condemnati. Et cum omnibus suis, addit Auctor noster, id est, aliis inferioribus Ecclesiae ministris, aut domesticis deducebantnr, supple ad supplicium.
 
 
-[0920C] {#pl.7.0920c}
+[920C] {#pl.7.920c}
 Ad haec vero, « omnis sexus et aetatis homines, » pergit Cecilius, « gregatim circumdato igne combusti, domestici alligatis ad collum molaribus mari mergebantur. » Dictu autem non facile est quid ibi domesticorum nomine significetur, an omnis sexus et aetatis hominum, an presbyterorum et ministrorum domestici, aut potius, scholae domesticorum adscripti, quorum alii in foro habebant magistratum, alii militiae sacramento obligati, ex quibus aliqui imperatorem semper comitabantur. De his vero omnibus plura Gothofredus et Valesius. Quae autem verior sit obscurae dictionis Cecilianae explicatio judicent aequi rerum aestimatores.
 
 
-[0920D] {#pl.7.0920d}
+[920D] {#pl.7.920d}
 Quid plura? Judices, pergit ille (Cecil. c. 15) , per omnia templa dispersi, universos ad sacrificia cogebant. Quosnam universos? Numquid gentiles? Nam paulo ante vidimus Priscam et Valeriam coactas fuisse ad haec facienda sacrificia. Certum enim non est, ut infra dicetur, an christianae revera fuerint. At si Cecilius ethnicos designet, negari profecto non potest, quin universos dicendo, eo nomine cujuslibet quoque conditionis et sexus christianos comprehendat.
 
 
-[0921A] {#pl.7.0921a}
+[921A] {#pl.7.921a}
 Neque tamen id nobis omnino probari potest, quod inde doctissimus vir quidam infert hos tunc, salva Christi fide, templa ethnicorum frequentasse; ut falsis diis exhibito cultu et honore aliquo, poenas necemque haud incertam evitarent. Jam enim Tertulliani testimonio ostendimus christianis, templa gentilium adeuntibus, fas tantum fuisse spectare facta ab iis sacrificia, sed nullo penitus modo illorum esse participes, aut ullum omnino ementitis numinibus exhibere honorem. Quis autem hasce leges a christianis pro nihilo habitas certissimis sine rationibus asserere audeat? Deinde vero Cecilius noster aperte declarat judices christianis vim intulisse, ut in templis sacrificia diis factitarent: sed non dicit, immo potius plane inficiari videtur eos ullo sacrificii, aut impii cultus quovis genere fuisse contaminatos.
 
 
-[0921B] {#pl.7.0921b}
+[921B] {#pl.7.921b}
 Instat tamen vir eruditus. Nonne mox sequitur: Pleni carceres erant, tormentorum genera inaudita excogitabantur (Cecil. c. 15) . Quibus autem, inquit, pleni erant carceres, et adversus quos excogitata sunt inaudita tormentorum genera, nisi adversus christianos, quos ethnici deprehenderant aliquem diis reddidisse honorem, ut atrocissima supplicia effugerent? Sed cuinam facile persuadebitur hisce falsis et mendacibus christianis plenos tunc fuisse carceres? Quis potius non fateatur iis dici repletos, qui in ethnicorum templis, et aliis in locis, falsos eorum deos colere, illisque sacrificare palam audacterque detrectabant? Si quis tamen his rationibus nondum velit cedere, is audiat Eusebium, testem procul dubio ea de re fide dignissimum: Μυρίου πλήθους ἐν παντὶ τόπω καθειργνυμένου· καὶ τὰ πανταχῆ δεσμωτήρια ἀνδροφόνοις, καὶ τυμβωρύχοις πάλαι πρότερον ἐπεσκευασμένα, τότε πληρούντων ἐπισκόπων, καὶ πρεσβυτέρων καὶ διακόνων, ἀναγνωστῶν τε καὶ ἐπορκιστῶν· ὡς μη δὲ χώραν ἔτι τοῖς ἐπὶ κακουργίαις κατακρίτοις αὐτόθι καταλείπεσθαι (Euseb. lib. VIII hist. Eccles., cap. 6) . « Innumerabilis ubique hominum multitudo custodiae mancipabatur, et carceres olim homicidis, et sepulcrorum expilatoribus deputati, tunc Episcopis, Presbyteris, Diaconis, Lectoribus, atque Exorcistis complebantur, adeo ut iis, qui ob crimina condemnati fuerant, nullus jam locus superesset. » Cui autem probabile fiet hos omnes atque alios etiam, si ita velis, poenarum socios; aut plerosque ex illis, in carcerem propterea fuisse conjectos, quod deos aut vere aut ficte tantum et simulate coluissent aut eis sacrificassent?
 
 
-[0921D] {#pl.7.0921d}
+[921D] {#pl.7.921d}
 Denique Cecilius narrat (Cec. c. 15) in secretariis, hoc est, in praetoriis, et locis, in quibus judices sedere solebant, positas fuisse aras; ut litigatores, sacrificio prius facto, causas suas orarent: Ne cui, ait idem Cecilius noster, temere jus diceretur, id est, ne alicui christiano, qui nulla prorsus ratione, nisi sacrificio diis prius facto, audiendus erat; jus temere diceretur. Rem quippe omnino temerariam esse censebant; si quis umquam christianus aliter ad causam suam dicendam ab ullo judice admitteretur. Eum igitur horrendum plane in modum christiani in provinciis, sub Diocletiani ditione positis, excruciabantur. Quod quidem ex Eusebio mox citato assertum traditumque videbis. In aliis autem provinciis quid actum sit, jam, si lubet, attendamus.
 
 ### ARTICULUS VI.
 
 
-[0922A] {#pl.7.0922a}
+[922A] {#pl.7.922a}
 ARTICULUS VI.
 Quanta Diocletiani jussu fuerit in provinciis, Galerio et Herculio subjectis, Christianorum carnificina; contra vero quomodo Constantius ecclesias dirui passus, Christianos in Galliis incolumes, persecutionisque immunes servaverit.
 Cum Galerius imperator persecutionis, in christianos a Diocletiano commotae, uti diximus, auctor impulsorque perquam acerrimus fuerit, nullus plane dubitandi locus est, quin christianos suis in provinciis majori, quam alii imperatores, crudelitate torserit, necaveritque. Sed id infra suo loco clarius explicabitur. Verum ut christiana religio cum suis sectatoribus ubique terrarum funditus everteretur, Diocletianus, datis ad Maximianum Herculium, et Constantium Chlorum litteris, jussit ut illi in christianos eodem, quo ipse, modo saevirent. At Herculius, non admodum clemens, inquit Cecilius, sed crudelissimus homo, libens paruit per Italiam. Numquid solam? Nonne et per Africam, quam ipsi attributam supra animadvertimus? Nemo sane umquam, uti putamus, id diffitebitur. Testatum siquidem Optatus Milevitanus (Optat., lib. I, § 13) facit Africam, cui et alias provincias Eusebius adjungit (Euseb. de Martyrib. Palaest. cap. 13) , hac dirissimae persecutionis tempestate concussam fuisse, ac crudelissime exagitatam. Cecilius itaque solam nominavit Italiam, vel quia praecipua Herculii Augusti sedes erat, vel quia ibi tunc commoratus, ibidem coepit christianos persequi.
 
 
-[0922C] {#pl.7.0922c}
+[922C] {#pl.7.922c}
 Sub his igitur principibus Diocletiano, Herculio, et Galerio, quos Cecilius tres appellat acerbissimas bestias, vexabatur, inquit, universa terra, ea videlicet tota quae eorum imperio et legibus parebat. Porro autem ii tanta saevitia et inhumanitate christianos vexabant; ut Cecilius (Cecil. cap. 16) illud verissimum esse asserat, quod cecinit Virgilius, lib. VI Aeneid., v. 620 et seqq. Non mihi si linguae centum sint, oraque centum, . . . . . . . . . . . . . . . . . Omnia poenarum percurrere nomina possim. Et vero Eusebius (Euseb., lib. 8 hist. Eccles., c. 6) ingenue fatetur tantam tunc fuisse christianorum carnificinam; ut omnem prorsus dicendi copiam superet. Sed haec sane ex iis, quae alibi ex vero Lactantio in medium protulimus, clariora adhuc fiunt, omnibusque magis perspicua.
 
 
-[0922D] {#pl.7.0922d}
+[922D] {#pl.7.922d}
 Ad Constantium autem quod spectat, is acceptis Diocletiani litteris, conventicula, id est, parietes, ait Cecilius, sive christianorum ecclesias et templa, quae restitui poterant, dirui passus est, ne, addit ibidem Cecilius, dissentire a majorum praeceptis videretur. At, quorum, amabo te, majorum? Non Herculii, cui pariter Diocletianus scripserat. Non Galerii, qui utpote adhuc Caesar, eo major dici utique non poterat. Quid ergo si legeretur, majoris? Omnia profecto se bene haberent. Si tamen pertinacius contendas retinendam esse lectionem majorum, tibi id recte probanti nos statim ultroque assentiemur. At inde haud immerito inferri poterit non solum Diocletiani, sed alterius adhuc Imperatoris nomen latae adversus Christianos legi fuisse inscriptum. Tunc enim Cecilius eos Constantio majores potuit appellare. Sed quid in re adeo obscura facias, ubi unus tantummodo manuscriptus liber, et is quidem mendis passim infectus superest?
 
 
-[0923A] {#pl.7.0923a}
+[923A] {#pl.7.923a}
 Quidquid sit, Constantius horum majorum praeceptis obtemperare parum curavit. Nam si passus est, nec jussit ecclesias destrui; christianos tamen qui verum, ut ait adhuc Cecilius, templum Dei sunt, omnino servavit incolumes. Neque enim ullam, teste Optato Milevitano (Optat., lib. I, § 22) , in christianos exercuit persecutionem, neque belli, quemadmodum Eusebius loquitur (Euseb., lib. VIII Hist. Eccles., cap. 13) adversus nos concitati, particeps unquam fuit. Quin immo felicissimum, inquit, vitae exitum pius imperator consecutus est, Τοὺς ὑπ αὐτὸν θεοσεβεῖς ἀβλαβεῖς, καὶ ἀνηπηρεάστους φυλάξας, καὶ μήτε τῶν ἐκκλησιῶν τοὺς οἴκους καθελὼν, μηδ ἕτερόν τι καθ ἡμῶν καινουργήσας. « Cum veri Dei cultores, qui sub imperio suo degebant, immunes ab omni noxa et calumnia servasset, nec aut ecclesiarum aedes subvertisset, aut quidquam adversus nostros esset molitus. » Nec semel id dixisse contentus, iterum et tertio repetit.
 
 
-[0923C] {#pl.7.0923c}
+[923C] {#pl.7.923c}
 Quid ergo, arguet aliquis, nonne ibi Eusebius contra Cecilii nostri opinionem diserte affirmat nullam a Constantio eversam fuisse ecclesiam? Sed is, quaeso, animum advertat quid ibi dixerit Cecilius ecclesias christianorum non Constantii quidem aut jussu, aut nutu dirutas fuisse, sed eum passum esse eas destrui, seu non impedivisse quominus ethnici illas destruxerint. Coacta itaque fuit illius tolerantia, ne Diocletiani, sive majorum praeceptis, uti dictum est, prorsus refragari videretur. Eo itaque sensu non immerito prorsus jure Eusebius dicere potuit ab illo eversas non fuisse Christianarum ecclesiarum aedes.
 
 
-[0923D] {#pl.7.0923d}
+[923D] {#pl.7.923d}
 Porro autem Cecilius scribit (Cecil., cap. 16) divexatam fuisse ab aliis tribus principibus universam terram, praeter Gallias, quae quidem quia sub ejusdem Constantii, sicut diximus, imperium ceciderant, hae nulla persecutionis procella jactatae quassataeque fuerunt. Jam enim Optatum et Eusebium audivimus, qui testificantur eum vexationis adversus nos concitatae nullo modo fuisse participem. Sed id adhuc evidentius demonstratur hac, quae a nobis non praetermittenda est, eximia comparatione, quam idem Eusebius (Euseb., lib. I de Vita Constant., cap. 13) , inter eumdem Constantium, et tres alios superius nominatos imperatores, hisce verbis instituit; Illi ecclesias Dei expugnare adorti, solo aequarant, et oratoria una cum ipsis fundamentis aboleverant. Hic vero a nefaria illorum impietate puras manus atque integras servavit, nec se ullatenus eorum similem praestitit. Et illi quidem Dei cultorum, tam virorum, quam mulierum caedibus, tanquam civili quodam bello, provincias sibi subjectas polluerant. Hic vero animum ab hujusmodi scelere purum atque inviolatum semper servavit. Illi coacervatis impiissimae superstitionis malis, se ipsos primum, ac deinde subditos omnes nequissimorum daemonum fraudibus manciparunt. Hic profundissimae pacis intra imperii sui fines auctor ac signifer, subditis suis permisit; ut absque ulla molestia divino cultui inservirent. » Atque haec ex interpretatione Valesii, apud quem paulo longiora graeca Eusebii verba, si animus est, legere facile poteris.
 
 
-[0924B] {#pl.7.0924b}
+[924B] {#pl.7.924b}
 Qua ergo, inquiet aliquis, ratione idem ipse Eusebius alibi asseruit (Euseb. de Martyrib. Palaest., c. 3,) provincias Occidentis, ac nominatim Galliam, Γαλλίαν, Vix duobus primis persecutionis annis integris furorem belli expertas fuisse: Ὁσα . . . οὐδ ὅλοις ἔτεσι δυσὶ τοῖς πρώτοις τοῦ διωγμοῦ τὸν πόλεμον ὑπομείναντα. Nonne ibi aperte fatetur Galliam hujusce initio persecutionis vix integris duobus illis annis expertam fuisse gentilium furorem? Numquid ergo haec scribendo humani aliquid passus est, sibique ipsi et Cecilio nostro aperte contradixit? Dicine potest illi, quando hunc librum conficiebat, incompertum fuisse quid actum sit in Gallia? Respondent aliqui eo tempore in Constantii, bello adversus Barbaros gerendo occupati, potestate positum non fuisse, ut omnem comprimeret ethnicorum impetum, quo in christianos ea in provincia habitantes dirissime grassabantur. Et id quidem confirmari potest quibusdam, si vera et sincera sint, martyrum Actis, in quibus gloriosas illorum ob Christi confessionem caedes descriptas legimus. Aliorum autem opinio est Eusebii verbis nihil aliud significari, nisi persecutionem in Galliis post biennium fuisse sedatam, sed tunc tamen quosdam martyrii palmam consecutos.
 
 
-[0924C] {#pl.7.0924c}
+[924C] {#pl.7.924c}
 Quid vero si dicatur Constantium in ipso persecutionis exordio non ideo quidem, quia bello occupatus, sed quia Caesar tantum, et idcirco Diocletiano et Maximiano Herculio minor erat, tunc non potuisse ethnicorum in christianos saevientium refraenare insaniam et furorem? Cum enim tunc cruentis imperatorum edictis armati essent, Constantius cohibere non potuit quominus illi quasdam subverterent ecclesias christianorum, atque ex his plures variis dirisque suppliciis trucidarent. At eo certe pacto Eusebius et sibi et Cecilio nostro reconciliari poterit. Nam si praeter Constantii voluntatem insano gentiles furore quasdam christianorum ecclesias diruerunt, si plures interfecerunt christianos, haec illo invito facta sunt. Quin immo haec quantum in se erat, impedivit, ac proinde eosdem christianos servavit incolumes, nec persecutionis in eos concitatae particeps fuit.
 
 
-[0924D] {#pl.7.0924d}
+[924D] {#pl.7.924d}
 Neque ullus etiam locus alicui dabitur nobis adhuc objiciendi diversa martyrum Acta, quibus magnus illorum, pro Christi fide occisorum, numerus recensetur. Etenim quantumvis certo certius demonstres magnam fuisse illorum in Gallia multitudinem, tibi semper respondebimus eos omnes contra Constantii voluntatem, eoque reluctante, excruciatos fuisse atque interfectos. Huc accedit quod peritiores aetatis nostrae critici de plurimorum horumce actorum fide ac sinceritate jure haud prorsus immerito expostulant, ac martyrum numerum in eis auctum esse criminantur.
 
 ### ARTICULUS VII.
 
 
-[0925A] {#pl.7.0925a}
+[925A] {#pl.7.925a}
 ARTICULUS VII.
 De Diocletiani vicennalibus, ac quando Romae celebrata fuerint, cur ille inde festinanter exierit, Ravennamque veniens, ac levi morbo correptus, nonum ibi susceperit consulatum, quo sensu inde Nicomediam per ripam strigam contendisse, ibique morti sopitus, in dementiam incidisse dicatur.
 
 
-[0925B] {#pl.7.0925b}
+[925B] {#pl.7.925b}
 Post accensum immanissimae persecutionis ignem, Christianos in omnibus pene, sicut dictum est, Romani imperii provinciis depascentem, Diocletianus Romam se contulit; ut ibi 12 kalendas decembris, id est, die 20 Novembris, anno 303, vicennalia, sive vicesimum imperii sui annum cum Maximiano Herculio, de quo postea agendum, celebraret. At Eusebius scribit (Euseb. de Mart. Palaest., cap. 1 et 2) hunc festum diem vicennaliorum die 17 Novembris celebratum fuisse Antiochiae. Neutro tamen die completa erant Diocletiani vicennalia; quia die 17 Sept. anno 384, uti jam annotavimus, creatus est imperator. Plures itaque eruditi homines Cecilii nostri auctoritatem caeteris omnibus anteponunt, putantque Diocletianum, aliorum exempla secutum, atque ut sumptibus parceret, illud festum in vigesimum Novembris diem distulisse; ut sua celebraret una cum Maximiano Herculio vicennalia, simulque publicum cum eo de Narseo Persarum rege victo triumphum ageret. Non desunt, nihilominus, qui suspicentur Ceciliani libri scriptorem errasse in numero describendo atque ibi pro XII. KL. DCB. legendum 15 kal., id est, die 17 Novembris. Sed quis hoc audeat certo affirmare, nisi accedat melioris alterius codicis testimonium?
 
 
-[0925C] {#pl.7.0925c}
+[925C] {#pl.7.925c}
 Ut ut sit: Diocletianus, uti ait Cecilius (Cecil., cap. 17) , ferre non potuit populi Romani libertatem, id est, haud dubie probra, contumelias, convicia, quibus ab eo ob superbiam, et divini honoris ambitum publice vexabatur. Quamobrem festinanter et jam impendentibus kalendis Januariis prorupit ex urbe Roma, nec in ea tredecim adhuc dies remanere potuit. Inde autem venit Ravennam. Sed per omne iter, uti Cecilius noster loquitur, tametsi lectica plurimum vectus, saevientibus frigore et imbribus, in levem incidit perpetuamque aegritudinem. Kalendis porro Januariis, anno 304, nonum consulatum Ravennae inivit. At ibi levi illo morbo semper laborans, post transactam aestatem hinc egressus est, Nicomediamque se contulit per circuitum, inquit Cecilius, ripae strigae.
 
 
-[0925D] {#pl.7.0925d}
+[925D] {#pl.7.925d}
 At mirum profecto quantum haec duo posteriora verba ingenium eruditorum nostrae aetatis virorum exercuerint. Dodwellus enim peculiarem et integram de iis scripsit dissertationem, quae ad calcem hujus Ceciliani libri in quibusdam illius editionibus adjecta est. In ea autem probare conatur strigam vocem esse agrimensorum, a castrametatione ad coloniarum agros distribuendos traductam, eaque agrorum, et antea castrorum metam ac limites significari. Tum deinde similiter nititur demonstrare Danubium Romani imperii fuisse limitem. Atque ex his ille concludit ripae strigae nomine designari Danubii ripam. Itaque opinatur ex duobus illis Cecilii verbis colligi posse Diocletianum Ravenna usque ad Danubii ripam lectica, ac deinde navi delatum per Danubium, huc et illuc se flectentem, et Pontum Euxinum venisse Nicomediam.
 
 
-[0926B] {#pl.7.0926b}
+[926B] {#pl.7.926b}
 Sed quamvis Dodwellus luce clarius ostendisset strigae nomine Danubium potius, quam alium fluvium designari, ac vocem ripae ideo additam, quia huc et illuc fluvius ille se flectit, Romanique imperii meta erat; pluribus tamen non persuasit Diocletianum aegrotantem longa et periculosa navigatione per cataractas Danubii et Ponti Euxini procellas Nicomediam transvectum fuisse.
 Alii igitur censent illum Ravenna Nicomediam deportatum pedestri itinere, non via quidem breviori, quae difficilior erat, sed longiori atque faciliori, per Danubii videlicet ripam. Tota itaque difficultas in nomine strigae versatur. Eam autem in codice manuscripto corruptam putant: sed quomodo corrigenda sit, diversae prorsus sunt illorum opiniones. Quidam enim reponendum suspicantur Strigoniae, alii Phrygiae, alii Histriae, vel Histricae, alii denique Istricae, id est, Danubianae. Nam Danubius alio nomine, uti omnes norunt, Ister vocatur. Si autem Diocletianus Danubii ripam peragravit, haec posterior opinio aliis certe videtur verisimilior. Danubius quippe ibi nomen Ister sortitur ubi versus ostia vergit, atque inde Diocletianus Nicomediam deferri potuit.
 
 
-[0926C] {#pl.7.0926c}
+[926C] {#pl.7.926c}
 Per totum autem illud iter Diocletiani morbus sic recruduit, eoque Nicomediae ita oppressus est, ut idibus Decembris pro mortuo habitus fuerit. Tunc tamen: Morte sopitus, inquit auctor noster, animam receperat. Sed quid haec verba morte sopitus, inquiunt aliqui, significant, nisi mortuum? Quia ergo Diocletianus adhuc vivebat, legendum potius existimant, pro mortuo, aut morti sopitus. Quid vero, si Cecilius minus proprie locutus, significare voluerit maximum animi deliquium, quo Diocletianus omni sensu vitali aliquandiu privatus est, atque adeo tamquam morte, sive morti sopitus? Et certe ille sic prosequitur: Animam receperat; nec tamen totam. Demens enim factus est; ita ut certis horis insaniret, certis resipisceret.
 
 
-[0926D] {#pl.7.0926d}
+[926D] {#pl.7.926d}
 Visne hanc Diocletiani dementiam tibi alterius Scriptoris testimonio comprobari? En adest Eusebius (Euseb., lib. VIII Eccles. histor., cap. 13) , qui memoriae mandavit illum, vix expleto secundo persecutionis anno, in difficilem quemdam morbum incidisse:Ὑφ ἧς δὴ καὶ τὰ τῆς διανοίας εἰς ἔκστασιν αὐτῶ παρήγετο, cujus vi de mentis suae statu dimotus est. Constantinus (Constant. Magn. Orat. ad Sanct. Coet., cap. 25) vero Magnus testificatur illum post cruentae persecutionis saevitiam, suamet sententia damnatum, διὰ τὴν τῆς ἀφροσύνης βλάβην, ob insaniae vitium, et vili quodam domicilio inclusum, scelerum suorum dedisse poenas. Nec desunt, qui opinantur eumdem Diocletianum, tacito tamen nomine, a Chrysostomo designari (Chrysost., lib. contr. Gent. et de Babyl.) , ubi de variis tyrannorum suppliciis disserendo, litteris tradidit unum ex iis mortuum esse μανέντα ad insaniam redactum.
 
 
-[0927A] {#pl.7.0927a}
+[927A] {#pl.7.927a}
 At Diocletianus, ut mortis suae suspicionem tolleret, prodivit in publicum, kalendis martii, anno videlicet 305. Sed quia toto fere anno aegritudine contabuerat, vix a quoquam agnosci potuit.
 
 ### ARTICULUS VIII.
 
 
-[0927B] {#pl.7.0927b}
+[927B] {#pl.7.927b}
 ARTICULUS VIII.
 De colloquio, quo Galerius Diocletianum imperio cedere coegit; utrum recte illi proposuerit Nervae imperatoris exemplum; quanta in hoc colloquio insolentia Galerii et Diocletiani timiditas; an recte Cecilius asserat Constantinum ibi fuisse praesentem, ac Diocletianum a Galerio impulsum et coactum sese abdicavisse imperio.
 Non multis post memoratas martii kalendas diebus, Maximianus Galerius ad Diocletianum gravissime aegrotantem advolavit; ut eum ad cedendum imperio compelleret. Cecilius vero quamvis summam brevitatem ubique, uti saepe diximus, sectetur; longum nihilominus utriusque colloquium transcripsit, quo Diocletianus tandem, sed aegerrime ad deponendam imperatoris dignitatem adactus est. Galerius itaque id primum illi, uti narrat auctor noster, molliter et amice persuadere aggressus, objecit senescentis aetatis et corporis morbo pene confecti infirmas vires, exemplumque Nervae, qui imperium Trajano tradiderat. Sed respondit Diocletianus Nervae facile fuisse, post unum imperii annum, ad privatam redire vitam, in qua quidem consenuerat: sibi vero, qui tamdiu imperaverat, illud nec decens esse, nec ob conflata plurimorum odia satis tutum.
 
 
-[0927C] {#pl.7.0927c}
+[927C] {#pl.7.927c}
 At quomodo tanta, inquies, confidentia asserit Cecilius depositam fuisse a Nerva imperatoris dignitatem? Nonne Eutropius (Eutrop. hist. Rom. lib. IX) palam declarat Diocletianum omnium, post conditum Romanum imperium, esse solum, qui ex tanto fastigio ad privatam vitam remeaverit? Nonne Plinius (Plin. Paneg. Trajan. § 9 et 10) qui eo tempore floruit, Trajano idcirco gratulatur, quod quamdiu Nerva vixit, illius imperii ita fuerit socius et particeps; ut sibi ipsi privatus videretur.
 
 
-[0927D] {#pl.7.0927d}
+[927D] {#pl.7.927d}
 Verum alii opinantur verba haec Plinii neutiquam de imperio, sed de vita Nervae intelligenda. Nam ibidem continenter adjecit: « Audita sunt vota tua » nimirum Trajani, « sed in quantum optimo illi et sanctissimo seni utile fuit, quem dii coelo vindicaverunt, ne quid post illud divinum immortale factum, mortale faceret. » Sed contendunt quidam haec a Plinio dicta, et perorata fuisse, quoniam Trajanus tres menses cum Nerva imperavit. Contra vero alii urgent eumdem Plinium Tacito scripsisse se ab eodem Nerva, qui jam privatus erat, ideo laudatum, quod in Baebii Messae a Domitiano in exilium pulsi causa aliquid antiquis simile fecisset. At respondent alii hanc quidem epistolam a Plinio scriptam, cum Trajanus revera imperabat, sed eum loqui de hac Baebii Messae causa, quae prius acta fuerat anno Christi 93, quo Domitianus erat imperator, Nerva vero privatus.
 
 
-[0928A] {#pl.7.0928a}
+[928A] {#pl.7.928a}
 Porro autem quantum obscura videri possunt Plinii, tantum aperta et clara sunt haec Aurelii Victoris verba: « Cum Nerva extrema aetate imperium arbitrio legionum cepisset, ubi prospexit, nisi a superioribus robustioribusque corpore animoque geri non posse, mense sexto ac decimo semet eo abdicavit. » (Aurel. Vict. de Caesar. ubi de Nerva.) Atqui inde colligi potest aut sparsum rumorem, aut quosdam credidisse Nervam, morti jam proximum, cessisse imperio, vitamque aliquamdiu, licet brevissimo tempore, ut Dio Cassius aliique testantur, privatam egisse (Dion. Epit.) .
 
 
-[0928B] {#pl.7.0928b}
+[928B] {#pl.7.928b}
 Galerius ergo impotenti imperandi cupidine inflammatus, ad senem valde aegrotantem decipiendum satis sibi esse putavit, si illud Nervae exemplum illi proponeret. Fieri autem facile potuit, ut Diocletianus re non satis accurate expensa, ac Galerii sermone turbatus, responderit Nervam sese abdicasse imperio, postquam illius fraena uno tantum anno moderatus fuisset. Nam in hoc saltem ipse Diocletianus videtur errasse, quod Galerio respondit Nervam uno dumtaxat anno regnasse, quem Aurelius Victor, mox laudatus, sex insuper, vel sicut alii a nobis alibi citati aiunt, quatuor praeterea menses imperasse testificantur.
 
 
-[0928C] {#pl.7.0928c}
+[928C] {#pl.7.928c}
 Post haec Cecilius narrat quomodo uterque Galerius et Diocletianus colloquium suum prosecuti fuerint, atque ille transierit ad comminationes, quibus Diocletianus perterrefactus, ad deponendum imperium, atque Severum et Maximinum Caesares, rejecto Constantino, creandos tandem coactus est. Maximam porro hujusce colloquii partem sic superius exhibuimus; ut necesse amplius non sit illud iterum describi.
 
 
-[0928D] {#pl.7.0928d}
+[928D] {#pl.7.928d}
 Sed quaedam tamen sine aliqua observatione nunc praetermittere non possumus, ac primo quidem tantam in hoc dialogo animadverti insolentiam feritatemque Galerii, quantam Diocletiani senis imbecillitatem ac timiditatem. Eo enim impudentiae processit Galerius; ut praeter caetera dixerit jam missum a se, sed Diocletiano, cum quo loquebatur, inconsulto, Herculium, qui Severum Caesarem nuncuparet. Diocletianus vero, etsi ei superior, id patientissime tulisse, nec mussitasse quidem perhibetur. Verum responderi forsitan potest prius insolentiae vitium Galerio, barbaro utique ac ferocissimo homini, qui jam totum, sicuti ait Cecilius, orbem inhiaveverat (Cecil. cap. 18) , et posterius imbecillitatis Diocletiano seni, ex gravissimo corporis animique morbo vix convalescenti, haud plane immerito attribuendum.
 
 
-[0929A] {#pl.7.0929a}
+[929A] {#pl.7.929a}
 Difficilius fortasse illud videbitur, quod ibidem de Constantino Magno Cecilius noster memorat: Eratque, cum Diocletianus et Galerius inter se colloquebantur, tunc praesens. Ubinam enim, obsecro, tunc praesens erat? An in Diocletiani palatio, ut quibusdam placet; an in ipso cubiculo, ubi ille cum Galerio loquebatur, quemadmodum aliis visum est? In hujusce autem secundae opinionis confirmationem illud proferri potest, quod paulo post Galerius fertur Diocletiano ostendisse Maximinum Daiam, Caesarem mox nuncupandum. Eorum enim in cubiculo si hic aderat, cur ergo non ipse etiam Constantinus, qui ibi praesens fuisse asseritur? Atqui si in hoc cubiculo revera stetisset, imperatorum aut verbis, aut signis deprehendere procul dubio potuisset se a Caesaris dignitate rejiciendum. Sed his plura ac subsequentia ipsiusmet Cecilii verba repugnare omnino videntur, quemadmodum infra ostendemus.
 
 
-[0929B] {#pl.7.0929b}
+[929B] {#pl.7.929b}
 Porro autem quocumque modo te ab hac difficultate expedieris, in aliam non minorem confestim incides. Nam si Diocletianus lacrymabundus, ut ait Cecilius (Cecil. cap. 18) , gemebundus atque omnino infirmus et reluctans imperiali purpura et dignitate sese ipsum exuit, qua, quaeso, ratione Aurelius Victor scripsit depositum a Diocletiano imperium, non quidem impulsu Galerii, sed discordiarum metu; non ob infirmam valetudinem, sed cum valentior erat et animo et corpore? « Namque imminentium, inquit, scrutator, ubi fato intestinas clades, et quasi fragorem quemdam impendere comperit status Romani, celebrato regni vigesimo anno, valentior curam P. R. abjecit, cum in sententiam Herculium aegerrime traduxisset. » (Aurel. Vict. de Caesar., ubi de Diocl.) Sed ibidem adjecit aliam quidem aliorum, sed falsam esse opinionem, veram autem eam sibi videri, qua Diocletianus excellenti natura praeditus ad communem vitam, spreto ambitu, descendisse tradebatur. Nec ille igitur, nec alii hujusce opinionis assertores, existimaverunt violentam aut coactam fuisse Diocletiani abdicationem, sive propter infirmitatem, sive propter Galerii metum.
 
 
-[0929C] {#pl.7.0929c}
+[929C] {#pl.7.929c}
 Eutropius vero narrat (Eut. Brev. hist. Rom. lib. IX) Diocletianum imperio, cui regendo sentiebat se imparem, cessisse una cum Herculio, cui id antea, sed aegre persuaserat. Vides igitur quam aperte testetur depositam sponte et ultro a Diocletiano imperialem purpuram.
 
 
-[0929D] {#pl.7.0929d}
+[929D] {#pl.7.929d}
 Eumenium tamen (Eum. Paneg. Constant., § 15) si velis, audies longe clarius loquentem: « At enim divinum, » inquit, « illum virum, » Diocletianum, « qui primus imperium et participavit et posuit, consilii et facti sui non poenitet, nec amisisse se putat, quod sponte transcripsit. » Quin etiam ille ibidem innuit eumdem imperatorem prius cum Herculio in Jovis Capitolini templo jurasse fore ut simul imperio sese abdicarent.
 
 
-[0930A] {#pl.7.0930a}
+[930A] {#pl.7.930a}
 Aliumne adhuc testem desideras? tibi dabimus Constantinum Magnum, qui Diocletianum, si fides Cecilio nostro habenda sit, purpura imperiali sese exuentem viderat. Ab illo quippe in ipsa sua ad Sanctorum coetum oratione idem Diocletianus dicitur postea vixisse privatus, atque, αὐτὸς ἑαυτοῦ καταψηφισάμενος, suamet ipse damnatus sententia (Apud Eus. Orat. ad sanct. coet.,cap. 25) . Numquid autem illud scriptum traditumve legitur de imperatore, qui Galerii ferocia et minis ad abjiciendam supremam imperii dignitatem adactus est? Quis autem dixerit minorem esse Constantini Magni et aliorum a nobis laudatorum, quam Lucii Cecilii auctoritatem?
 Contra vero plures, inquiet aliquis, asserunt depositum ab illo imperium, vel ob senectutis inertiam et imbecillitatem, uti Eutropius paulo ante citatus: vel ob insanientis animi vitium, sicut Constantinus Magnus, a nobis etiam mox citatus, vel tandem, ut ait auctor incertus Panegyrici, cum graviores anni, aut valetudo deficiens, eum receptui canere coegissent. Nonne igitur inde colligi potest id ab eo sponte factum; quamvis senio et infirmitate ad hanc abdicationem faciendam impulsus fuerit? Recte forsitan, si Galerius, nullo terrore injecto, illum ad exuendam purpuram adduxisset.
 
 
-[0930B] {#pl.7.0930b}
+[930B] {#pl.7.930b}
 Instabis tamen: Quid obstitit quominus Diocletianus non tam Galerii comminationibus, quam amicis illius verbis tandem convictus, nuntium imperio volens lubensque remiserit? Sed quid etiam impedivit, arguet alius, quominus alii scriptores descripserint insolens illud Galerii cum Diocletiano colloquium, aut illius aliquam saltem mentionem fecerint? Verum non de rebus quae fieri potuerunt, sed de iis, quae reipsa actae sunt, quaestio habetur. At plerique omnes diserte affirmant Diocletianum, et alii quidem senio et corporis infirmitate debilitatum, alii vero integris adhuc viribus, ac valentiorem, ultro ac sponte sua, nulloque alio cogente, deposuisse imperium. At haec opinio plane penitusque adversatur Cecilii verbis, quibus apertissime declarat Diocletianum post Galerii minas, lacrymabundum, ac gemebundum ab imperatoris dignitate cessisse. Quoquo enim modo gemitus et lacrymas effudisse dicatur, quis sibi facile persuadebit ea fuisse hominis non coacte, sed ultro libenterque cedentis indicia? Porro autem sinceris veritatis indagatoribus decernendum relinquimus utrum Lactantius, qui tum Nicomediae commorabatur, tam alto, ac Cecilius, voluntariam Diocletiani abdicationem silentio praetermisisset.
 
 ### ARTICULUS IX.
 
 
-[0930D] {#pl.7.0930d}
+[930D] {#pl.7.930d}
 ARTICULUS IX.
 Ubi et quomodo Diocletianus Maximinum induerit purpura, eumque, ac Severum, repulso Constantino, Caesares renuntiaverit; utrum vera sit ea de re Cecilii opinio, quem in locum Diocletianus, deposito imperio, sese receperit, et ubi Licinius, eo praesente, factus sit imperator.
 Post memoratum superiori articulo colloquium, quo Diocletianus, impellente Galerio, imperium, ut ait Cecilius, deponere tandem decreverat, uterque imperator, et Constantinus, iis qui tum Nicomediae hyemabant, militibus eorumque primoribus stipati, ex hac urbe kalendis maii, anno Christi 305, ad quemdam locum venerunt, tribus fere millibus inde distantem. Is autem locus, inquit auctor noster, (Cecil. cap. 19) altus erat, et in eo erecta columna cum Jovis signo, hoc est, statua et simulacro, atque ibi Herculius, de quo infra, purpuram sumpsisse memorabatur.
 
 
-[0931A] {#pl.7.0931a}
+[931A] {#pl.7.931a}
 Diocletianus autem hoc in loco milites e tribunali allocutus, Severum et Maximinum Daiam, repente pronuntiavit Caesares. Tum Galerius, repulso inde Constantino, protraxit a tergo Maximinum, exutumque veste privata, in medium constituit. Nec mora ulla, Diocletianus eum illa induit purpura, qua seipsum exuerat. Mirabantur vero omnes et stupebant id ita, tamque ex inopinato factum; tum quia quis, aut unde esset Maximinus, ignorabant; tum quia arbitrabantur Constantinum Caesarem futurum.
 
 
-[0931B] {#pl.7.0931b}
+[931B] {#pl.7.931b}
 Sed jam ille rejectus fuerat ab imperatoribus in eo celebri colloquio, cui quidem, si Cecilio credimus, erat tunc praesens. At si huic colloquio revera interfuit, qua ille fronte, inquiet aliquis, in illum excelsum locum cum imperatoribus conscendere ausus est, ubi se non summa sine ignominia repellendum esse certo sciebat? Nonne igitur tota via erravit Cecilius, aut falsis rumoribus aures facilius praebuit? Nam Anonymus Valesianus expresse tradidit Severum et Maximinum Caesares factos, Constantino nihil tale noscente. Sed postea, locoque opportuniore investigabimus si quae sit ratio, qua sublatis hisce difficultatibus, opinio Cecilii defendi stabilirive possit.
 
 
-[0931C] {#pl.7.0931c}
+[931C] {#pl.7.931c}
 Pergamus interim, atque expendamus utrum illud verius sit, quod Cecilius noster de duobus Caesaribus a Diocletiano creatis narrat. Nam Anonymus Valesianus haud dubitanter affirmat eos non ab illo, sed a Galerio renuntiatos fuisse Caesares: Hos, inquit, Severum videlicet et Maximinum, Galerius Caesares fecit. Et haec quidem sententia liquido confirmatur hisce Eutropii verbis: Caesares duos creavit Galerius Maximianum, seu Maximinum, quem Orienti praefecit, et Severum, cui Italiam dedit (Eutr. Brev. Rom. hist. lib. X, init.) . Atque inde lux aliqua affertur Socrati, similiter dicenti: Δύο καθιστησιν Καίσαρας, Μαξιμῖνον μὲν ἐν τοῖς κατά τὴν ἐωαν, Σεβῆρον δὲ ἐν τοῖς κατὰ τὴν Ι ταλίαν (Socrat., lib. I histor. cap. 2) . Duos Caesares, Maximinum in Oriente, Severum in Italia constituit, non eo certe sensu, quod Galerius eodem tempore unum in Oriente, alterum in Italia, inde tam remota, creaverit Caesarem, sed unum ipsemet in Oriente, alium in Italia alicujus ministerio nuncupaverit; vel potius utrumque his Romani imperii praefecerit provinciis. Eam autem haud dubie ob causam auctor noster adjecit (Cecil. c. 19) Maximinum accepisse Orientem calcandum et conterendum. In Eusebiano denique Chronico habetur: Maximinus et Severus a Galerio Maximiano Caesares facti. In quibusdam vero hujus Chronici codicibus manu exaratis, et in editionibus erratum est, ubi haec Caesarum nuncupatio in alterum post Diocletiani et Herculii repudiationem annum, contra aliorum codicum fidem rejicitur.
 
 
-[0932A] {#pl.7.0932a}
+[932A] {#pl.7.932a}
 Quid ergo, inquiet aliquis, nonne haec pugnant cum Cecilii sententia? Nam ille expresse asserit Maximinum a Diocletiano indutum fuisse purpura, renuntiatumque Caesarem coram Galerio, qui Herculium antea miserat, ut ab eo Severus in Italia Caesar similiter nuncuparetur. At quia auctor noster non minus manifeste asseverat factam esse utramque illam inaugurationem, Galerio instigante atque impellente, numquid dici potest eam idcirco, hancque ipsam ob rationem soli Galerio ab Eutropio, Eusebiani Chronici auctore, et Socrate (Socrat., lib. I hist. Eccles. cap. 2) , atque aliis etiam, si velis, ascribi?
 
 
-[0932B] {#pl.7.0932b}
+[932B] {#pl.7.932b}
 Diocletianus porro, sic deposita purpura, factus est iterum Diocles, quemadmodum auctor noster loquitur, id est, Diocletianus rediit ad privatam vitam, quam ante assumptum imperium dum agebat, Diocles, uti supra diximus, vocabatur.
 Maximino autem Caesare creato, ille protinus e tribunali et excelso, de quo paulo ante dictum, loco descendit, rhedaque per civitatem, ait Cecilius (Cecil. cap. 19) , hoc est, Nicomediam, in patriam exportatur. Sed de illius patria supra disputavimus, quam alii Diocleam, sive Docleam, alii Salonas esse opinantur.
 Non ibi tamen semper commoratus est. Quando enim Herculius ad Galerium venit, Aderat ibi Diocles, inquit Cecilius (Cecil., cap. 19) , a genero, Galerio, nuper accitus, ut quod ante non fecerat, praesente illo, imperium Licinio daret. Sed quemnam in locum Herculius Galerium convenerit, auctor noster penitus tacuit, et aliis reliquit divinandum. Anonymus autem Valesianus clarius procul dubio dixit: Galerius in Illyrico Licinium Caesarem fecit. Si quaeras qua in urbe, disces ex Eusebii Chonico: Licinius a Galerio Carnunti Imperator factus. Pannoniae autem ea urbs est, ad Danubii ripas sita, quae a Zozimo (Zozim, lib. II histor.) male cum Carnute, Galliae Celticae urbe, confunditur. Porro autem Galerius Licinium non praesente tantum, sed adscito etiam, sicuti loquitur Aurelius Victor (Aurel. Vict. de Constan. et Armen.) , in consilium Jovio, id est, Diocletiano, Augustum creavit. At Herculius, qui illuc venerat, huic Licinii inaugurationi aut praebuit assensum, aut eum negare non ausus est.
@@ -1361,142 +1360,142 @@ Non ibi tamen semper commoratus est. Quando enim Herculius ad Galerium venit, Ad
 ### ARTICULUS X.
 
 
-[0932D] {#pl.7.0932d}
+[932D] {#pl.7.932d}
 ARTICULUS X.
 Utrum ea vera sint, quae Cecilius narrat de privata Diocletiani vita, atque utrum ob negatum ipsi filiae suae Valeriae exulantis reditum, et eversas statuas maerore et fame consumptus interierit.
 Diocletianus Carnunte reversus Salonas, ibi praeclaro, si Eutropio credimus (Eutrop., lib. IX Brev. in fin. et lib. X) , otio consenuit, nec unquam, ut idem Eutropius, Aurelius Victor (Aurel. Vict. in Epitom. de Dioclet.) , et Zozimus (Zozim., lib. II hist.) testificantur, adduci potuit: ut oblatam sibi ab aliis Imperatoribus purpuram resumeret. Quod quidem Eumenius (Eumen. Panegyric. Constant., § 15) his: quorum nonnulla jam retulimus, praedicat verbis. « At enim divinum illum virum, qui primus imperium et participavit, et posuit, consilii et facti sui non poenitet, nec amisisse se putat, quod sponte transcripsit. Felix beatusque vere, quem vestra tantorum principum colunt obsequia privatum. Sed et ille multijugo fultus imperio, et vestro tegitur laetus umbraculo, quos scit ex sua stirpe crevisse, et glorias vestras sibi juste vindicat. »
 
 
-[0933A] {#pl.7.0933a}
+[933A] {#pl.7.933a}
 Verumtamen illo in otio, quantumvis praeclaro, multa, si Cecilio fidem habeas (Cecil. cap. 41) , expertus est adversa. Primum enim nec missis saepius legatis, nec repetitis precibus, obtinere a Maximino umquam potuit, ut filiam suam Valeriam Augustam, in desertas, ut paulo post dicetur, Syriae solitudines cum matre sua relegatam, sibi remitteret.
 
 
-[0933B] {#pl.7.0933b}
+[933B] {#pl.7.933b}
 Praeterea ille adhuc vivus, uti Cecilius loquitur, vidit suas, suique collegae Maximiani Herculii statuas et imagines jussu Constantini Magni eversas atque destructas: Quod nulli umquam, sicuti ipse ibidem adjecit, Imperatorum acciderat. At nobis occurret aliquis, et objectabit, quo ergo jure Eumenius, a nobis proxime citatus, publica in oratione, ac ipsomet Constantino Magno praesente et audiente, tantis laudibus praedicavit summam illius erga Diocletianum venerationem, si illo ipsomet Constantino jubente, statuae et imagines ejusdem Diocletiani deturbatae sint? Nonne ergo Cecilius ibi adhuc erravit? Non inepta quidem erit ea redargutio, si recte probetur hanc orationem ab Eumenio peroratam fuisse post Diocletiani interitum. Nam Cecilius scribit, ut mox videbitur, illum obiisse paulo post statuarum suarum eversionem. Verum panegyricus ille sermo anno 310 habitus esse, et Diocletianus tribus postea annis ex hac vita migrasse perhibetur. Et certe ipsemet Eumenius videtur Diocletiani, quasi vitam adhuc agentis, facere mentionem. Denique Cecilius nobis manifeste satis insinuat non solius quidem Diocletiani, sed conjunctas illius Maximianique Herculii statuas, atque imagines, in hujus praesertim odium revulsas et depositas fuisse. Audias, velim, ipsa auctoris nostri verba. « Senis Maximiani statuae Constantini jussu revellebantur, et imagines cum quo pictus erat, detrahebantur. Et quia senes ambo simul plerumque picti erant, et imagines simul deponebantur amborum. » Jussisse igitur videtur Constantinus non alias, quam Herculii imagines destrui. At has revera dirutas fuisse suo loco ostendemus. Quia vero vix aut potius nullo modo fieri potest, ut Constantinus nescierit hujus et Diocletiani imagines simul esse pictas, eas omnes procul dubio everti praecepit. Quo igitur modo id cum maxima, quam Eumenius in eodem Constantino adeo laudavit, Diocletiani veneratione stare queat, alii fortasse nos docebunt.
 
 
-[0933D] {#pl.7.0933d}
+[933D] {#pl.7.933d}
 Sed alius quispiam insurget adhuc in Cecilium nostrum, nobisque objiciet falsum esse, quod ille asserit Diocletianum primum esse omnium, qui vivus imagines suas excisas viderit. Nam Tacitus (Tacit., lib. III histor. sub fin.) diserte asseverat Vitellium imperatorem, antequam occideretur, vidisse cadentes statuas suas. Numquid autem in Cecilii favorem dici potest has statuas ab illo aliter visas esse cadentes, quam a Diocletiano? Vitellii enim statuae in magno vulgi tumultu, ut scribit ibidem Tacitus, eversae sunt. Diocletianus vero imagines quidem suas deturbatas conspexit jussu Constantini imperatoris, sed sine ulla populi seditione.
 
 
-[0934A] {#pl.7.0934a}
+[934A] {#pl.7.934a}
 Caeterum quamvis Diocletianus non tam in sui, quam in Maximiani Herculii invidiam, imagines suas dejectas viderit; non potuit tamen, si Cecilio credas, tantam contumeliam patienti ferre animo. Tunc enimvero moriendum, uti ille aiebat, sibi esse decrevit. Sed quodnam, putas, elegit voluntariae mortis genus? Audi, obsecro, ipsummet adhuc Cecilium nostrum: Proculcatus injuriis, atque in odium vitae dejectus, postremo fame atque angore, id est, moerore et tristitia confectus est. Sed non alias ille injurias memorat, nisi eversas eo, quo diximus, modo ejus imagines, et ipsi negatum a Maximino filiae suae exulantis reditum. Ac certe tantae non videntur hae contumeliae, ut propterea Diocletianus, qui in praeclaro, ut diximus, otio consenescebat, in tam immane vitae odium venire debuerit.
 
 
-[0934B] {#pl.7.0934b}
+[934B] {#pl.7.934b}
 Quid vero, quod aliae sunt, et valde diversae de illius morte aliorum Scriptorum opiniones. Etenim ab Eusebio dicitur (Euseb., lib. VIII Append.) Μακρᾶ καί ἐπιλυποτάτη τῆ τοῦ σώματος ἀσθενεία διεργασθείς, diuturno ac molestissimo morbo confectus. Tacet autem quis ille morbus fuerit, vel utrum in illum inciderit moerore, aut desperatione, aut senectutis infirmitate. Hieronymus vero (Hieronym. Comment. lib. III in Zachar., cap. 14, v. 18) eum in tyrannorum numero ponit, qui propterea quod Christi Ecclesiam afflixerint, crudeli morte mulctati sunt. Sed quid ibi speciatim de illo dixerit, intelligi non potest. In Aurelii autem Victoris Epitome illius interitus his verbis describitur. « Vixit annos 68, ex quibus communi habitu prope novem egit: morte consumptus est, ut satis patuit, per formidinem voluntaria. Quippe cum a Constantino atque Licinio vocatus ad festa nuptiarum, per senectam quominus interesse valeret, excusavisset, rescriptis minacibus acceptis, quibus increpabatur Maxentio favisse, ac Maximiano favere, suspectans necem dedecorosam, venenum dicitur hausisse. » Numquid ergo hunc timorem auxit triste dirutarum statuarum imaginumque suarum spectaculum? Numquid etiam dici potest eum, veneno sumpto, noluisse postea ullum cibum sumere? Porro autem Aurelius Victor id, quod ex ejus libro retulimus, non asseveranter affirmat, sed nos ipse admonuit, illud fama tantummodo aliorumque testimonio fuisse traditum.
 
 
-[0934D] {#pl.7.0934d}
+[934D] {#pl.7.934d}
 Ad recentiores vero gradum si faciamus, Alexandrini Chronici auctor nobis cito occurret, qui scripto haec prodidit: Galerius Maximianus, legendum Diocletianus, aqua intercute ὕδρωπι δεινῶ, graviter laborans, Salonis; Suidas vero de eodem Diocletiano et Maximiano ejus genero: ( Suidas ad v. Διοκλητιανός) Καὶ ὁ μὲν ἐσφάγη ὑπὸ τῆς συγκλήτου, ὁ δὲ ἀπὴγξατο, Nam alter quidem a Senatu jugulatus fuit: alter vero se ipse strangulavit. Sed unde haec ille delibaverit, cum penitus sileat, dictu sane difficillimum est. Utrum autem Cecilius noster propius ad verum, quam alii accesserit, aliorum esto judicium. Nos interim ad ea, quae ille de Prisca ejusdem Diocletiani uxore, et Valeria ejus filia narrat, enucleanda transibimus.
 
 ### CAPUT IX.
 
 
-[0935A] {#pl.7.0935a}
+[935A] {#pl.7.935a}
 CAPUT IX.
 De Diocletiani uxore Prisca, et filia ejus Valeria.
 
 ### ARTICULUS PRIMUS.
 
 
-[0935B] {#pl.7.0935b}
+[935B] {#pl.7.935b}
 ARTICULUS PRIMUS.
 Quam rara Priscae, et frequens Valeriae apud antiquos auctores mentio; utrum ambae christianam religionem professae sint.
 Quam saepe ab antiquis auctoribus Valeriae, Diocletiani filiae, tam raro uxoris ejus Priscae mentio facta est. Scimus quidem hujus imperatoris conjugem in quibusdam sanctorum Actis Serenam, in aliis Alexandram vocari. Sed haec Acta nec vera jure sane merito videntur, nec sincera. In gestis praeterea pontificalibus, ab Anastasio editis, appellatur Eleutheria, et in vetustissimo eorum codice Leutheres. At id solo horumce gestorum scriptoris testimonio nititur. Prisca porro a Cecilio nostro cognominatur: sed utrum potiori jure, eaque pluribus nominibus nuncupata sit, ab aliis eruditioribus libenter audiemus.
 
 
-[0935C] {#pl.7.0935c}
+[935C] {#pl.7.935c}
 Caeterum Diocletianus ex uxore sua filiam suscepit Valeriam, quam in matrimonium, ut infra ostendemus, collocavit Maximiano Galerio, cum ipsum Caesarem, imperiique sui socium fecit. Hic vero caesis, ut scribit Aurelius Victor (Aurel. Vict. de Caesar. ubi de Arment.) , immanibus sylvis, ac Peltonae, apud Pannonios lucu in Danubium immisso, provinciam nomine uxoris suae Valeriam voluit nuncupare. Suffragatur huic opinioni Ammianus Marcellinus (Ammian. Marcell., lib. XIX, cap. 11) , qui litteris mandavit eam provinciam sic fuisse cognominatam in Valeriae Diocletiani filiae honorem. Exstat porro in gazophylacio regio istud ex aere secundi moduli numisma, quod acceptum referimus amantissimo sodali nostro Anselmo Bandurio, qui illud aliaque plura non sine eruditis observationibus publicam in lucem brevi emissurus est.
 
 
-[0935D] {#pl.7.0935d}
+[935D] {#pl.7.935d}
 Cum primum autem Diocletianus in Christianos immani, sicuti vidimus, crudelitate saevire coepit: Primam omnium, ait Cecilius (Cec. c. 15) , filiam Valeriam, conjugemque Priscam sacrificio pollui coegit. Cur ergo eas coegit ad diis sacrificandum? An quia christianae erant, aut ut illas, gentilium superstitionibus addictas, ad praebendum aliis haec impia sacrificia faciendi exemplum cogeret? Diversae profecto sunt eruditorum virorum ea de re opiniones. Quidam enim eas christianae religioni nomen revera dedisse arbitrantur. Opinionem autem suam stabiliri posse existimant his Eusebii, tametsi, uti plures fatentur, obscurioribus verbis:Τί δεῖ περὶ τῶν κατὰ τοὺς βασιλικοὺς λέγειν οἴκους, καὶ τῶν πᾶσιν ἀρχόντων, οἳ τοῖς οἰκείοις εἰς πρόσωπον ἐπὶ τῶ θεὶω παῤῥησιαζομένοις λόγω τε καὶ βίω σηνεχώρουν, γαμεταῖς, καὶ παισὶ, καὶ οἰκέταις, μονονουχὶ καὶ ἐγκαυχᾶσθαι ἐπὶ τῆ παῤῥησία τῆς πίστεως ἐπιτρέποντες. οὗς ἐξόχως καὶ μᾶλλον τῶν σηνθεραπόντων ἀποδέκτους ἡγοῦντο. Quae sic interpretatur Valesius: « Quid opus est dicere de iis, qui in Imperatorum palatiis versabantur, quid de Imperatoribus ipsis? Qui domesticis suis, eorumque uxoribus, liberis, ac servis ea, quae religionis suae erant, tam verbis quam factis libere exsequendi coram semetipsis potestatem dederunt; ipsis ob hanc fidei suae libertatem gloriari ac se ostentare quodammodo permittentes, eosque prae caeteris omnibus ministris praecipuo quodam amore complectentes. » Suis autem in animadversionibus Valesius Christophorsonum arguit, qui graecum nomen γαμεταῖς de imperatorum uxoribus interpretatus est. Subsequentia siquidem Eusebii verba huic sensui penitus repugnare ipsi videntur.
 
 
-[0936B] {#pl.7.0936b}
+[936B] {#pl.7.936b}
 Sed utraque et Valesii et Christophorsoni interpretatio Toinardo liberior visa est, graecaque Eusebii verba sic latine reddenda esse opinatur: « Quid opus de iis dicere, qui in Imperatorum erant domibus, et iis, qui omnibus imperabant? Qui suis coram circa rem divinam et sermone et vivendi ratione libere sese gerere sinebant, uxoribus et liberis, et famulis tantum non, et gloriari super libera professione fidei permittentes, quos eximie, et prae caeteris eorum conservis acceptos habebant. » Contendit autem vocabulumοἰκείοις ibi esse, quasi genericum, quod γαμετὰς, παῖδας, et οἰκέτας, uxores, liberos et famulos imperatorum complectitur. Inde igitur concludit Priscam et Valeriam fuisse christianas. Confirmari autem potest haec interpretatio auctoritate Rufini, graeca illa Eusebii verba sic latine explicantis: « Aliquanti ex principibus Romanis, conjugibus, ac ministris, atque universae domui suae, non solum credere in Dominum nostrum Jesum Christum, verum et cum omni fiducia ac libertate in fide agere sinebant. » (Rufin., lib. VIII, cap. 1.)
 
 
-[0936D] {#pl.7.0936d}
+[936D] {#pl.7.936d}
 At Cuperus putat his Eusebii verbis: ἐπί πᾶσιν ἀρχόντω, non imperatores, aut eos, qui omnibus praefecti sunt, designari, sed praefectos praetorio, vel potius praefectos cubiculi, aliosque similes, qui caeteris omnibus in palatio versantibus praeerant. Nam paulo post Eusebius aperte significat unum ex iis fuisse Dorotheum, alterum vero Gorgonium, qui domesticis et uxoribus suis permiserant christianam religionem libere profiteri.
 Sed Eusebius ibi de illa tantummodo agere videtur libera facultate, quam imperatores, non vero alii eorum praefecti Christianis concesserant religionem suam publice palamque exercendi. Praeterea hi praefecti, in imperatorum palatio commorantes, hanc potestatem uxoribus domesticisque suis non fecerunt; nisi ipsimet imperatores annuerint, aut prius suis uxoribus eamdem dederint facultatem. Quis enim nesciat solitum esse curialium et palatinorum morem, ut nihil fere aliud publice agant, quam quod regibus placeat? Verisimilius est igitur illis Eusebii verbis significari, ante concitatam a Diocletiano in christianos persecutionem, imperatores domesticorum suorum conjugibus, multoque magis suismet uxoribus licentiam dedisse suam colendi religionem.
 
 
-[0937A] {#pl.7.0937a}
+[937A] {#pl.7.937a}
 At tametsi res ita se haberet, in controversiam adhuc vocari potest utrum Prisca et Valeria, priusquam Diocletianus christianos vexare coeperit, christianam religionem revera amplexatae sint. Et id Baluzius quidem penitus inficiatur, quia Cecilius haud obscure testificatus est Priscam et Valeriam ausas non fuisse impio Diocletiani decreto refragari. Atqui si christianam fidem revera profitebantur, cur aliis christianis mulierculis et pueris, qui tanta fortitudine fidem suam ad dirissimam usque internecionem confessi sunt, timidiores sese nefandis ethnicorum sacrificiis tam facile coinquinaverunt? Huc accedit, quod postea in hoc Cecilii libro earum saepius fit mentio; nullibi tamen ullum prorsus religionis christianae, ab eis susceptae, vestigium exstat. Quin immo non propter hanc religionem, sed conditionem et pudicitiam, uti mox dicemus, interemptae dicuntur.
 
 
-[0937B] {#pl.7.0937b}
+[937B] {#pl.7.937b}
 Alii tamen eas aut christianas fuisse, aut saltem christianis favisse inde arguunt; quia ad gentilium diis sacrificandum coactae fuerint. Gentiles enimvero non invito et ingratis, sed sponte et ultro diis sacrificabant. Quid vero, si post hoc sacrificium peccati eas non poenituerit, aut prae timore celaverint poenitentiam?
 
 
-[0937C] {#pl.7.0937c}
+[937C] {#pl.7.937c}
 Neque objicias Cecilium paulo post (cap. 15) addidisse: Judices per omnia templa universos ad sacrificia cogebant. Nam haec non minori quam pleraque alia ejus verba obscuritate involuta sunt. Si universorum etenim nomine tam gentiles, quam christianos comprehendit, inde confici non potest Valeriam et Priscam fuisse christianas. Si vero nomen illud sensu accommodato accipiatur pro omnibus christianis, et ad eos referatur, hinc recte inferetur illas christianae religioni suum reipsa dedisse nomen. Fatendum est igitur valde ambiguam esse auctoris nostri elocutionem, ex qua vix certi aliquid possit concludi. Verumtamen ita fortasse locutus est; quia tunc omnibus tam exploratum fuit, quam nunc incompertum est utrum Prisca et Valeria christianae fuerint: sed illud profecto Cecilius posteris clarius explicare debebat.
 
 ### ARTICULUS II.
 
 
-[0937D] {#pl.7.0937d}
+[937D] {#pl.7.937d}
 ARTICULUS II.
 De Valeria et Candidiano ab ea ob sterilitatem adoptato, cur illa post Galerii viri sui mortem, Licinio relicto, confugerit ad Maximinum, ejusque nuptias rejecerit. De nigris viduarum luctus sui tempore vestibus; ac utrum nulla imperatoris uxor secundo marito antea umquam nupserit.
 Nullos propter sterilitatem liberos Valeria ex viro suo Galerio imperatore susceperat. Quapropter Candidianum illius ex concubina filium sibi adoptavit. Galerius vero moriens, et hunc et Valeriam Licinio commendavit, illiusque tradidit in manus. Et haec quidem ex Cecilio nostro accepimus. Sed explicatu illud difficilius, quod ab ipso rursus de eadem Valeria, Candidiano, ac Severiano, Severi imperatoris filio narratur: « Licinium, » inquit, « jam pridem quasi malum metuentes, cum Maximino esse maluerant, prae Valeria, quae volens Licinio in omnes Maximiani Galerii haereditates jure suo cedere, idem Maximino negaverat. » Nonne enim haec verba significant Valeriam, post mariti sui Galerii mortem, cum Licinio remansisse? Verumtamen prius dixerat: « Venerat post obitum Maximini Galerii ad eum, Maximinum, Valeria, cum se putaret in partibus ejus tutius moraturam; eo maxime, quod habebat uxorem. » Numquid responderi potest brevissimam fuisse ejus apud Licinium moram, ac protinus confugisse ad Maximinum, apud quem se tutiorem fore sperabat? At si res ita sit, cur omnibus Galerii bonis voluit Licinio cedere? Nonnulli itaque in textu Cecilii nolens, non autem volens legendum suspicantur. Verum in Colbertino codice scriptum est: Volenti Licinio: Vide autem utrum inde hic sensus elici umquam possit, Licinium voluisse in omnes invadere Galerii haereditates, atque idcirco Valeriam confestim ab eo fugisse; ut ad Maximinum, qui uxorem habebat, sese tutius reciperet. Sed quis ibi Lactantii stylum agnoscet?
 
 
-[0938B] {#pl.7.0938b}
+[938B] {#pl.7.938b}
 Valeria porro non eam, quam optabat, a Maximino impetravit securitatem. Enimvero vir ille libidinosissimus hanc ipsam, rejecta uxore sua, in matrimonio habere voluit, quam nuper appellaverat matrem. Cur autem matrem appellabat, nisi honoris causa, et quia conjux fuerat Galerii Augusti, qui propterea quod Maximinum, ut diximus, fecerat Caesarem, ab eo pater, atque idcirco uxor ejus mater vocatur. Ipsamet vero Valeria legatis, qui eam Maximini nomine in matrimonium petebant, respondit tepidis adhuc mariti sui cineribus, et in ferali viduae habitu, fas sibi non fuisse de secundis nuptiis cogitare. Numae enim Pompilii legem Plutarchus retulit (Plutarch. in Vit. Numae, t. I) , qua vetitum erat, ne ulla umquam vidua ante exactos post mariti sui mortem decem circiter menses alteri nuberet. Ovidius autem non solum hujusce decreti reddidit rationem, sed meminit etiam feralis, uti loquitur auctor noster, et lugubris habitus, quo per id tempus vidua indui debebat: Quod satis est utero matris, dum prodeat infans, Hoc anno statuit temporis esse satis, Per totidem menses a funere conjugis, uxor Sustinet in vidua tristia signa domo. (Ovid., lib. I Fastor., v. 33 et seqq.)
 
 
-[0938D] {#pl.7.0938d}
+[938D] {#pl.7.938d}
 Per hos itaque menses illi idcirco in viduitate erat permanendum; quia moriente viro, praegnans esse poterat. Si plura desideres, consulere praeterea poteris Brissonium et Gothofredum (Brisson. lib. de jure Connub. in fin.; Gothof. not. in leg. I de sec. nupt. t. I Cod. Theod. p. 281 et seqq.) .
 Constat autem nigras fuisse virorum in mortuarum uxorum luctu vestes. Nam praeter infinitum testium numerum, Propertius cecinit: Denique quis nostro curvum te funere vidit? Atram quis lacrymis incaluisse togam? (Propert., lib. IV, Eleg. 6, ad Cynth., v. 27) De viduis itaque mulieribus major potest esse difficultas. Nam Lipsius in suis ad Cornelii Taciti libros commentariis varios citat auctores, quorum aliqui has pulla nigraque, alii alba et candida, vel purpurea, aureisque ornamentis intertexta veste luctus sui tempus transegisse prodiderunt. Eos autem sic conciliandos esse censet; ut Romanae mulieres, stante republica, atram vestem, et sub imperatoribus candidam induerint. Si quis vero hujusce mutationis causam requirat, illi Lipsius respondet, non aliam esse praeter Romanarum matronarum luxum, quo coloris albi vestes, utpote minus pretiosas, aspernabantur. Neque multum movetur auctoritate Apuleii, qui matronam flebilem viduam fusca veste contectam memorat. Ad antiquum enimvero morem ibi eum respexisse Lipsius opinatur, aut ad illum, qui adhuc in provinciis solebat observari.
 
 
-[0939B] {#pl.7.0939b}
+[939B] {#pl.7.939b}
 Sed huic conjecturae penitus adversatur Cecilii nostri testimonium (Cecil. cap. 39) . Nam is palam aperteque asseverat Valeriam imperatricem luctus sui tempore in atris fuisse vestibus. Numquid ergo dicendum Romanas mulieres viduas aut albis, aut nigris, aut purpureis, majoris minorisve pretii vestibus usas, prout majorem vel minorem de virorum suorum morte luctum ostentare volebant? Sed lege adhuc, si velis, Ferrarii de atris in luctu vestibus observationes (Ferrar. lib. I de re vestiar. cap. 23) .
 
 
-[0939C] {#pl.7.0939c}
+[939C] {#pl.7.939c}
 Secunda Valeriae ratio, cur Maximini imperatoris nuptias rejecit, ea est, quia nefas ducebat sine more, sine exemplo, maritum alterum experiri. Sed haec verba non minus difficiles, quam superiora, habent explicatus. Nam generalis haec propositio significat nullam hactenus imperatricem secundis nuptiis fuisse illigatam. At Cuperus, Toinardus, aliique exempla proferunt imperatricum, quae mortuo marito, alteri nupserunt. Quamobrem nonnullis suboluit in textu Cecilii scriptum fuisse: maritum ex filiis alterum; sed huic conjecturae, profecto levissimae, diffisi, fateri coguntur se non videre ubi pedem secure figant.
 Nos quidem non praeterit citari a nonnullis Tertullianum (Tertull. lib. de Praescript. haeret. c. 40, et Exhortat. ad castit. cap. 13) , qui docet fas summo ethnicorum pontifici non fuisse secundam ducere uxorem. Atqui imperatores erant pontifices summi. Verum alii arbitrantur Tertullianum loqui de Flamine Diali, cui, sicut Gellius et Plutarchus testantur (Gell. lib. X Noct. Attic. cap. 15; Plutarch. Quaest. Roman. quaest. 50) , interdictum secundis nuptiis fuerat. At praeterea ex hac interdictione non sequitur illud fuisse sine more et exemplo. Adjiciamus, si lubet, Cecilium nostrum non de imperatoribus agere, sed de illorum uxoribus, quarum alius poterat esse usus, nec eadem ratio.
 
 
-[0939D] {#pl.7.0939d}
+[939D] {#pl.7.939d}
 Quidam igitur ad angustias redacti, non aliter hujus difficultatis nodum solvi posse autumant, nisi ignorantia Valeriae, quae nullas noverat secundas imperatricum nuptias. Quid vero, si putaverit eas aut invitis imperatricibus, aut contra morem antiquum, ac sine exemplo utique laudando, sed pravo plane se perverso celebratas? Nihil tamen certo affirmare audemus, sed haec aliorum permittimus judicio.
 
 ### ARTICULUS III.
 
 
-[0940A] {#pl.7.0940a}
+[940A] {#pl.7.940a}
 ARTICULUS III.
 De Priscae et Valeriae exilio, ac trium nobilium foeminarum, hujus amicarum, et Judaei cujusdam, qui eas adulterii falso accusaverat, atque earumdem Priscae et Valeriae supplicio et interitu.
 Valeria ob spretas, sicut paulo ante dicebamus, Maximini nuptias, in exilium huc et illuc, ait Cecilius (Cecil. cap. 39) , cum matre sua Prisca mittitur, rapiuntur ejus bona, auferuntur comites, et spadones in tormentis necantur. Sic etiam, ut id obiter annotemus: Cicero scripsit: « Accepimus Zenonem Eleatem in tormentis necatum. » (Cicer. lib. III de Natur. deor.)
 
 
-[0940B] {#pl.7.0940b}
+[940B] {#pl.7.940b}
 Maximini vero furorem similiter expertae sunt tres foeminae nobiles, quas Valeria singulari amicitia complectebatur. Prima erat clarissima foemina, cui jam ex juvenibus filiis nepotes erant. Quia vero haec a Valeria tamquam mater diligebatur, suspicatus est Maximinus hujus consilio spretas rejectasque ab illa fuisse nuptias, quas ei proposuit.
 Altera vero aeque nobilis, Vestalem famulam virginem, ait Cecilius, Romae reliquerat, furtive tunc Valeriae familiaris. Sed cujusnam, obsecro, famula erat? An Vestae deae, an illius foeminae nobilis? Vestales enimvero deae Vestae, et famulae et ancillae, Apuleio et Augustino testibus (Apulei. lib. VI, August. lib. IV de Civit. cap. 10) , vocabantur. Verum quia parum ad rem conducebat hujusce vestalis commemoratio, quidam idcirco opinati sunt hanc nobilis illius foemina fuisse famulam, alii filiam. Atque horum opinio probabilior forsitan videri posset, si ratione saltem aliqua fulciretur. Sed quidquid pronunties, fatearis necesse est Firmiani Lactantii sermonem solitumque loquendi modum tanta obscuritate non involvi.
 
 
-[0940C] {#pl.7.0940c}
+[940C] {#pl.7.940c}
 Tertia mulier virum habuit senatorem, Cecilii verba sunt, non nimis Augustae proxima. Atque ita in codice Colbertino legitur, non nimis: quod certe quibusdam in editionibus mutandum non erat. Nam secunda mulier dicitur Valeriae furtive familiaris; haec itaque dici potuit, non nimis proxima, sicut antea de Galerio nec tamen nimium territus. Deinde vero utraque mulier non tam propter Valeriae amicitiam, quam ob eximiam pulchritudinem corporis, inquit auctor noster, ac pudicitiam necabatur. Sensus ergo Cecilii esse videtur ambas illas mulieres non tam arcto, ac prior matrona, amicitiae et necessitudinis vinculo Valeriae fuisse conjunctas; sed captatam ex hac qualicumque amicitia occasionem, ut eae propter pulchritudinem et pudicitiam infami morte occiderentur.
 
 
-[0940D] {#pl.7.0940d}
+[940D] {#pl.7.940d}
 Caeterum quia tres illae nobiles foeminae nullius criminis consciae erant, impurum sceleratumque quemdam Judaeum, falsum testem, promissa criminum venia, subornarunt, qui eas Nicaea in urbe apud Eratineum praesidem adulterii accusavit. Iniquissimus vero judex hunc protulit extra civitatem cum praesidio, uti Cecilius loquitur, ne lapidibus obruatur. At haec ultima verba alii ad judicem ipsum, alii ad Judaeum potiori, uti videtur, ratione referunt. Tum irrogantur tormenta Judaeo, sic pergit Cecilius, dum quae jussus . . . . . . loquerentur, pugnis a tortoribus coercentur. In spatio vacuo duo aut tria, ut plurimum verba initio paginae abscissa sunt, ac deinde scriptum oquerentur. Unde conjici potest legendum, dum Judaeus, quae jussus fuit, declarat, tum mulieres, ne loquerentur, pugnis a tortoribus coercentur. Testatum siquidem Eusebius facit (Euseb. lib. VIII histor. Eccles. cap. 3 et de Martyr. Palaest. cap. 1) plurimos martyres pugnis in os caesos ac contusos, ne accusatoribus et judicibus responderent.
 
 
-[0941B] {#pl.7.0941b}
+[941B] {#pl.7.941b}
 Capitis porro condemnatae mulieres illae, ad supplicium inter armatorum cuneos ductae sunt, ne populi, et tanta injustitia, et unius ex illis mariti fletibus commoti, impetu ex carnificum manibus eriperentur. Denique promissa impunitas negatur ipsimet falso testi Judaeo adultero, id est, ut quidam suspicantur, qui cum hisce mulieribus adulterium se perpetrasse mentitus fuerat. At si res ita se habeat, non solum propter illud fictum adulterium, sed alia etiam, ut paulo ante dictum est, propter scelera, patibulo affixus est. Dum scelestam vero animam ibi ageret, innocentiam nobilium illarum foeminarum palam, sed tardius patefecit.
 
 
-[0941C] {#pl.7.0941c}
+[941C] {#pl.7.941c}
 Valeria autem ex desertis Syriae solitudinibus, in quas amandata fuerat, patrem suum Diocletianum calamitatis suae fecit certiorem. At ille nullis, sicut diximus, precibus potuit umquam reditum illius a Maximino obtinere. Post ejusdem vero Maximini interitum Valeria, mutato habitu, Nicomediam venit, ut Candidiani fortunam specularetur. Ast ubi audivit eum jussu Licinii interfectum, fugit protinus. Utrum vero Priscam matrem fugae itinerisque comitem habuerit, tacet omnino Cecilius. Paulo tamen postea scriptis prodidit illam quindecim mensibus huc illucque plebeio cultu pervagatam, demum Thessalonicae sua cum matre comprehensam fuisse, ac utrique tandem caput amputatum. Caeterum dubium esse potest utrum auctor noster quindecim hos menses ab eo computet tempore, quo Valeria anno 312, in exilium a Maximino projecta est, vel quo post victum a Licinio eumdem Maximinum, et Candidianum hujus jussu interfectum, fugam arripuit. Sed ab hoc postremo haud dubie tempore initium horum quindecim mensium repetendum est. Tunc enim tantum, nec prius Valeria coacta fuit regias vestes, cum plebeio habitu mutare, ac fuga suae consulere saluti. Atqui Maximinus a Licinio superatus, obiit anno 313, circa mensem Augustum. Valeria igitur, materque ejus Prisca crudeli ejusdem Licinii, ad summum imperii fastigium jam evecti, mandato circa finem anni subsequentis necatae, et illarum corpora, si auctori nostro credas, in mare projecta fuerunt.
 
 ### CAPUT X.
 
 
-[0942A] {#pl.7.0942a}
+[942A] {#pl.7.942a}
 CAPUT X.
 De Maximiano Herculio imperatore.
 
@@ -1506,81 +1505,81 @@ Quando et ubi Maximianus Herculius factus sit imperator; quae ejus cum Diocletia
 Maximianus senior dictus est Herculius, uti Cecilius (cap. 8 et 52) aliique omnes ultro confitentur. Cognomen autem illud sibi ipse vindicaverat, in Herculis, ut superius a nobis observatum est, honorem, vel potius, ut ab eo ortus crederetur. Ad imperii vero societatem a Diocletiano adscitus est anno Christi 385, sicuti putant aliqui, aut certe, ut aliis placet, hoc ipso anno renuntiatus fuit Caesar tantum, ac subsequenti 386, imperator et Augustus. Ubi autem regali purpura indutus fuerit, si a Cecilio nostro perconteris, hoc accipies ab illo responsum: « Erat locus altus extra civitatem » Nicomediam, « ad tria fere millia, in cujus summo Maximianus ipse purpuram sumpserat. » Sed non minima tamen inter aetatis nostrae scriptores contentione disceptatur quonam ille de Maximiano, an Herculio, vel Galerio ibi loquatur. Quidam enim haec de priore, alii plures de posteriore intelligenda esse arbitrantur. Verumtamen ii omnes consensu satis unanimi fatentur eumdem Herculium, sicut in Chronico Alexandrino habetur, Nicomediae creatum fuisse imperatorem. Post haec porro frater ejus Diocletianus ab Cecilio nostro dicitur. Solebant enim imperatores, tametsi minime consanguinei, sese invicem fratrum nomine appellare.
 
 
-[0942C] {#pl.7.0942c}
+[942C] {#pl.7.942c}
 At quamvis Herculius consanguinitate non esset Diocletiano conjunctus, ipsi nihilominus similis fuit. Nam in utroque, inquit auctor noster, mens una, eadem cogitatio, par voluntas, aequa sententia. Magno enim voluntatum sententiarumque consensu regnaverunt. Communem autem singularemque illorum concordiam Mammertinus plurimum extollit (Mammert. Panegyric. Maxim. § 41, et Genethl. § 7) . At certe Herculius Diocletiano, tamquam minor majori, in vexandis christianis, omnibusque, ut testatur Eutropius (Eutrop. Brev. Rom. histor.) , severioribus consiliis, ac sui usque ad imperii abdicationem obsecutus est.
 
 
-[0942D] {#pl.7.0942d}
+[942D] {#pl.7.942d}
 Itaque hoc solum, pergit Cecilius, differebant, quod avaritiae minori altero fuit plus, majori vero minus, sed plus timiditatis. Majorem autem dixit Herculii avaritiam; quia etiamsi in custodiendis opibus non esset tam diligens ac Diocletianus; eas tamen summa iniquitate ac crudelitate congerebat. Quando namque hae ipsi deerant, tunc illas rapiebat ex locupletissimis senatoribus, quos nefaria seductione testium jubebat plecti capite. Nec difficile ei erat infinitas divitias malis illis artibus tempore brevissimo cogere; quandoquidem subjectas ditioni suae habebat opulentissimas provincias, Italiam, vel Africam, vel Hispaniam, quomodo supra a nobis explicatum est.
 
 
-[0943A] {#pl.7.0943a}
+[943A] {#pl.7.943a}
 Neque avarus tantum a Cecilio nostro dicitur (Cecil. cap. 15) , sed homo non adeo clemens. Quantum enim a clementia alienus fuerit, nemo est qui ex mox dictis non videat. Si quis tamen id jam sibi adhuc probari velit, hic audiat Eutropium (Eutrop. loc. cit.) , de illo sic loquentem: « Herculius manifestissime et propalam crudelis, a moderatione et societate alienus, aspectu ac vultus horrore asperitatem prae se ferebat. » (Idem, lib. X, pag. 229; Zozim. pag. 673.) Aliis vero verbis id postea repetit, atque infidelitatis praeterea eum, sicuti Zozimus, insimulat.
 Non minori porro libidinis, quam avaritiae crudelitatisque aestu Herculius urebatur. Satis quippe pestifero homini non erat, mores, ita quidem in manuscripto codice legitur, contra omne jus et fas corrumpere, sed primorum etiam filias, et avulsas ab parentum conspectu virgines violabat. Uno verbo eam putabat imperii sui esse felicitatem, si libidini nihil denegaret. Cecilio autem haec dicenti si non credas, aliumque desideres testem, tibi dabimus Aurelium Victorem, a quo effroenata ipsius libido, aliaque ejus vitia his verbis in Epitome notantur: « Aurelius Maximianus cognomento Herculius, ferus natura, ardens libidine, consiliis stolidus, ortu agresti. » In suo autem de Caesaribus libro: « Libidine, inquit, tanta agebatur, ut ne ab obsidum corporibus quidem animi labem comprimeret. » Si autem inde inferas in textu Cecilii legendum mares, non mores, uti quibusdam placuit, ages procul dubio contra manuscripti codicis fidem, et contra gradationem, quam Cecilius a generali morum ad specialem virginum corruptelam fecit. Ipsius enimvero haec totidemque sunt verba: « Jam libido in homine pestifero non modo ad corrumpendos mores, quod est odiosum, ac detestabile, verum etiam ad violandas primorum filias. » Miramur itaque quomodo illa fictitia Ceciliani textus emendatio, vel potius depravatio, in eorum, quorum mores penitus corrupti non sunt, mentem venire potuerit.
 
 
-[0943C] {#pl.7.0943c}
+[943C] {#pl.7.943c}
 Nulli porro mirum videbitur, si hic imperator libidine, impudicitia, totque aliis vitiis depravatus, Diocletiano, cui similis erat, morem semper gerendum duxit, ac tum maxime cum ei scripsit, ut Christianos, sicuti ipse, persequeretur. Et certe acceptis illius litteris, libens, uti auctor noster loquitur (cap. 15) , paruit per Italiam, homo non adeo clemens. Quis autem, nobis plane silentibus, non facillime perspiciat quot quantisque tormentis christiani plurimi in illis, quibus praeerat, provinciis excarnificati sint, suumque pro invicta religionis suae confessione fuderint sanguinem? Si tamen Cecilium nostrum audire adhuc cupias, ille his, quae supra retulimus, citatis Virgilii carminibus tibi dicet hunc, et Diocletianum, ac Galerium tres fuisse acerbissimas bestias, quae ab oriente in occasum tanto furore in Christianos saeviebant; ut id nullis verbis possit ab ullo explicari. Nemini ergo dubium esse potest quin Herculius, homo minime clemens, ingenitae feritati tunc laxaverit habenas, nec umquam sanguini pepercerit Christianorum.
 
 
-[0944A] {#pl.7.0944a}
+[944A] {#pl.7.944a}
 Quantumvis autem ille Diocletiano, uti diximus, fuerit audacior, Galerius tamen ut eum ad supremam imperatoris dignitatem deponendam cogeret, terruit armorum civilium metu. Datis itaque Herculius ad Diocletianum litteris, illum et consiliorum Galerii commonefecit, et aucti revera ab illo post comminationes exercitus. At ex Cecilio nostro discimus quidem redditas fuisse Diocletiano hasce illius litteras, quid autem ipse Diocletianus ei responderit, alto Cecilius praetermisit silentio. Nobis tamen haud obscure significat eumdem Herculium, accepto illius responso, sese exuisse purpura, qua Severum, quemadmodum Diocletianus, uti dictum est, Maximinum sua induit. Ubi vero ac quando hoc factum sit, his praeter alios Eusebiani Chronici auctor verbis explicat: « Secundo anno persecutionis Diocletianus Nicomediae, Maximianus Mediolani purpuram deposuerunt. » Sed de hac abdicatione supra egimus, de Severo autem et Maximino infra disputandum.
 
 ### ARTICULUS II.
 
 
-[0944B] {#pl.7.0944b}
+[944B] {#pl.7.944b}
 ARTICULUS II.
 Quomodo Maximianus Herculius, resumpta purpura, Romam obsidione liberaverit et venerit ad Constantinum, quem, collocata ei in matrimonium minore filia, decipere conatus est: de secundo illius Romam reditu, ubi Maxentium imperio privare frustra conatus, inde ignominiose ejectus fuit.
 Suprema imperatoris et Augusti dignitate sese Herculius abdicavit non lubenti quidem, si Cecilio credas, animo, sed omnino invitus, vel sicut jam ex Eutropio annotavimus, postquam Diocletianus id illi aegre persuasisset. Quapropter eum, teste Eumenio, puduit eximiam ejusdem Diocletiani, qui ad vitam privatam tam gloriose descenderat, imitari moderationem. Nec mirum profecto. Rerum enimvero novarum, uti Cecilius loquitur, cupidus, et φύσει ὢν, Zozimi verba sunt, φιλοπράγμων, καὶ ἄπιστος, Natura inquietus, sive libenter aliis negotia facessens, et infidus erat. Post depositum itaque imperium, cum in Campania moraretur, missam sibi a Maxentio filio, Severum metuente, purpuram rursus tamque laeto animo arripuit, quam invito antea eam exuerat.
 
 
-[0944D] {#pl.7.0944d}
+[944D] {#pl.7.944d}
 Tum deinde Severo Romam obsidenti occurrit, vel e Lucania, ut loquitur Eutropius, illuc advolavit, et in Urbem obsidione liberatam ingressus est. Sed timuit ne Galerio, ob Severi necem irato, et ad se fortasse cum Maximino duplicatis copiis venienti, resistere non posset. Quamobrem Urbe munita et rebus coeptis inimicis diligenter instructis, proficiscitur in Galliam. Ita in manuscripto codice haec scripta sunt, sed mendosissime nulloque sensu. Singuli itaque pro suo quisque ingenio hunc locum emendare tentarunt. Quae autem vera sit lectio, quis sine altero meliori codice asseverare audeat? Sensus tamen Cecilii esse videtur: Herculium, relicta Urbe munita, et rebus, quae ex inimicis captae erant, diligenter instructa, profectum esse in Galliam.
 
 
-[0945A] {#pl.7.0945a}
+[945A] {#pl.7.945a}
 An Constantinum igitur ibi degentem venit; ut eum partibus suis conciliaret suae minoris filiae nuptiis, in manuscripto nostro codice, sic minoris familiae nuptiis, simili procul dubio, atque antea, librarii errore. Narrat autem Zozimus Herculium post mortem Severi venisse ad Diocletianum (Zozim., lib. II histor.) . Sed cum illum, inquit, ad purpuram resumendam frustra excitasset, ad Constantinum, superatis Alpibus, contendit. Ei autem filiam hoc dolo malo collocavit, quo ad persequendum Galerium compelleret. Faustae porro nomen huic Constantini Magni conjugi fuisse non solum Zozimus, sed Eutropius aliique omnes fatentur (Eutrop. lib. X Breviar. hist. Rom.) . Cur vero Cecilius eam Herculii filiam minorem appellaverit, valde incertum est, nisi forte majorem ejus filiam esse putaverit Theodoram privignam, ex Eutropia uxore sua genitam, et Constantii patris Constantini conjugem. De illo enim Aurelius in Epitome: « Genuit ex Eutropia Syra, » inquit, « muliere Maxentium et Faustam conjugem Constantini, cujus patri Constantio tradiderat Theodoram privignam. » Magnis porro laudibus Julianus imperator hanc Faustam exornat (Julian, orat. 1) , ex qua Constantinus Magnus suum prae caeteris filium Constantium suscepisse perhibetur.
 
 
-[0945B] {#pl.7.0945b}
+[945B] {#pl.7.945b}
 Herculium autem improba decipiendi Constantini spes plane frustrata est. Quamobrem Romam confestim se contulit ad Maxentium suum, ut mox dictum est filium. Ibi vero commune quidem cum eo imperium habebat, sed Maxentii major erat potestas. Invidia ergo impius ille pater laceratus, publica in concione purpuram ab filii humeris detraxit. Verum milites tantam perfidiam detestati, excipiunt filium, ac patrem tamquam Superbum, id est, Tarquinium Roma ejiciunt. Testes alios tam indigni facinoris habemus, ac primum quidem incertum panegyrici, Constantino Magno dicti, auctorem, qui illud sic enarrat: « Ipse » Herculius, qui pater « illius, » Maxentii, « credebatur, discissam ab humeris purpuram detrahere conatus, senserat in illud dedecus sua fata transisse. » Secundus vero testis erit Eutropius (Eutrop., lib. I Breviar.) , cujus haec sunt verba: « Herculius Maxentii pater in medio exercitu concionatus, filiumque suum imperio depellere conatus, seditionem et multa militium convicia tulit. » Zonaras tamen nos docet (Zonar., lib. XI Annal. § 33) id paulo aliter ab aliis quibusdam narrari; sed eos nominatim non appellavit. Secus adhuc Socrates (Socrat., lib. I, cap. 2) , qui litteris mandavit Herculium, cum filium suum interficere niteretur, a militibus fuisse prohibitum. Sed illud in animum ii facile induxerunt, qui eum a filio purpuram diripere videbant.
 
 ### ARTICULUS III.
 
 
-[0945D] {#pl.7.0945d}
+[945D] {#pl.7.945d}
 ARTICULUS III.
 Qua ratione Maximianus Herculius, ad Constantinum regressus, sese rursus purpura exuit, atque decepto Constantino, eam tertio sumpserit, posteaque occupaverit Massiliam, ex qua ab illo expulsus est; ac quibus tandem dolis illum interficere molitus, poenas laqueo dederit, et de eversis ejus statuis.
 
 
-[0946A] {#pl.7.0946a}
+[946A] {#pl.7.946a}
 Tanto cum dedecore tantaque ignominia Herculius Roma pulsus, rediit in Gallias, praetexuitque cum filio suo Maxentio discordiam, perinde ac si ab illo, sicut narrat Eutropius (Eutrop. lib. X Breviar.) , regno ejectus fuisset. At Cecilius noster negat plane id ab eo fictum, ut sibi ac filio totius, uti ille ait, orbis imperium vindicaret. Ipsius namque propositum erat; ut tam ipse quam Diocletianus in regnum restituerentur. Ad quam vero Galliae partem, et utrum usque ad Constantinum pervenerit, magno Cecilius noster premit silentio. Perpendas autem velim utrum is a scopo penitus aberraverit, qui inde colliget Herculium post brevissimam in primis Galliae provinciis moram, cum clausos nec satis tutos vidisset ad Constantinum aditus, noluisse coeptum iter peragere.
 
 
-[0946B] {#pl.7.0946b}
+[946B] {#pl.7.946b}
 Ut ut sit, in Galliis ille aliquantulum, inquit Cecilius, moratus est, ac mutato consilio, ad Galerium, tunc Carnunti in Pannonia cum Diocletiano commorantem, eo animo perrexit; ut falsae reconciliationis, ac componendi reipublicae status specie, regno vitaque eumdem Galerium privaret. Sed quocumque iter faciendo, perrexisset, ait Cecilius, exclusus est a suo, id est, ab oppidis et urbibus sub ditione sua positis. Anxius itaque ac perturbatus, revertit ad Constantinum, generum, uti inquit Cecilius, suum et generi filium. Nam Constantinus, quemadmodum paulo antea memorabamus, tunc Faustam ejusdem Herculii filiam, et Constantius Constantini pater Theodoram illius privignam duxerant. Sed sceleratus ille socer, ut Constantinum facilius deciperet, regiam deposuit vestem ac dignitatem. Simulata enimvero hacce abdicatione illi, nihil fraudis amplius suspicanti, persuasit ad debellandos barbaros sufficere minores copias. Constantinus igitur paucis cum militibus fines barbarorum vix ingressus fuerat, cum ille resumpsit purpuram, summaque perfidia expilavit thesauros ejus, et Gallias transgressus, Massiliam, sibi munimento futuram, occupavit. At mirabili celeritate advolat Constantinus, ad quem milites redeunt. Tum obsidione cingit Massiliam, benigneque alloquitur Herculium, qui maledictis conviciisque ei respondet. Urbs interim capitur, atque Herculio detrahitur imperatoris purpura; vita tamen ei increpito donatur. Atque ita quidem noster Cecilius.
 
 
-[0946D] {#pl.7.0946d}
+[946D] {#pl.7.946d}
 Sed haec fusius ab Eumenio oratore narrantur (Eumen. Panegyr. Constant., § 14 et seqq.) . Constantinus, inquit, Herculium Urbe pulsum, ab Italia fugatum, ex Illyrico ejectum, suis provinciis, copiis, et palatio receperat. Verum homo ingratissimus, qui imperium bis depositum, tertio usurpaverat, fide militum tentata, primum venerat Arelatem, et inde Massiliam. At Constantinus cum fidissimo exercitu eum insecutus, a Rheno fluvio ad Ararim, et Cabilonem, indeque Rhodano vectus, Arelatem ab Herculio jam relictam, deinde Massiliam, ubi se ille incluserat, velocitate pene incredibili accurrit, eamque cinxit obsidione. Jam vero milites hanc in urbem irrumpere parati erant, cum ille receptui cecinit, deditque Herculio et aliis veniam. Et hunc sane in modum Eumenius coram ipsomet Constantino perorabat. Neque certe ab Cecilio multum discrepare videtur, nisi quod ille uberius, hic brevius ista retulit.
 
 
-[0947A] {#pl.7.0947a}
+[947A] {#pl.7.947a}
 Ea autem, uti prosequitur auctor noster, fuit Herculii, tantorum beneficiorum penitus immemoris, perfidia; ut filiam suam Faustam, Constantini uxorem, ad novas marito struendas insidias sollicitaverit. Morem vero se ei gerere ipsa tum quidem simulavit, sed maritum interim de his fecit certiorem. Itaque Herculius nocte intempesta in ejusdem Constantini cubiculum clam introductus, spadonem pro illo obtruncat. At ei, de tanto scelere gestienti, occurrit cum armatorum globo Constantinus, concessitque liberae potestatem mortis, quam quidem ille laqueo obire selegit. Tam funestae catastrophes locum expresse quidem non denotat Cecilius, sed eam Massiliae actam esse insinuare satis videtur. Plures vero alii id aperte asseverant.
 
 
-[0947B] {#pl.7.0947b}
+[947B] {#pl.7.947b}
 Verum enimvero Eutropius (Eutrop. lib. X Breviar.) , omissis variis Herculii proditionibus, narrat eum postquam Maxentium, uti dictum est, regno spoliare frustra machinatus fuisset, venisse in Gallias ad Constantinum; ut paratis, data occasione, insidiis eum interficeret. Sed iis a Fausta refectis, pergit Eutropius, fugit Massiliam, ubi oppressus, tanti sceleris poenas justissimo exitu persolvit. Eusebius vero ἀγχόνη, inquit, τὴν ζωὴν ἀποῤῥήξας (Euseb. lib. VIII Supplem., idem, lib. VIII, cap. 13) laqueo vitam abrupit, quod ille alibi foedissimum mortis genus appellat. In Chronico autem suo: « Herculius, » inquit, « Maximianus, a filia Fausta detectus, quod dolum Constantino viro pararet, Massiliae fugiens occiditur. » (Euseb. Chron. ad ann. Christ. 310.) Eadem adhuc retulit Orosius (Oros. lib. VII, cap. 28) . Aurelius autem Victor, qui alicubi eum digna sceleribus morte interiisse memorat, alibi longe clarius dixit: « A Constantino apud Massiliam obsessus, deinde captus, poenas mortis genere postremo, fractis laqueo cervicibus, luit. » Vides quibus testibus Cecicilii opinio firmetur. Errat itaque Eutropius, qui memoriae prodidit eumdem Herculium Tarsis, post refectas a Fausta ejus filia insidias, morbo exstinctum, illumque ibi cum Maximino male confundit. Denique Cecilius adjecit miserum hunc imperatorem tam ignominiosa morte vitam detestabilem finivisse post celebrata viginti annorum vota, id est, festa vicennalia, sive vicesimum imperii sui annum. Unde jam laudatus Aurelius Victor: « Aetate, » inquit, « interiit sexagenarius, anno 20 imperator. »
 
 
-[0947D] {#pl.7.0947d}
+[947D] {#pl.7.947d}
 Caeterum narrat auctor noster statuas illius et imagines, jubente Constantino, sic fuisse destructas, ut Diocletiani quoque imagines, eis adjunctae, simul deturbatae fuerint. En auctoris nostri verba: Senis Maximiani statuae Constantini jussu revellebantur, et imagines eius, Diocletiani, ut supra vidimus, cum quo pictus esset, detrahebantur (Cecil. cap. 42) . De harum autem Maximiani Herculii statuarum imaginumque eversione Eusebius haec litteris consignavit: πρώτου δὲ τούτου τὰς ἐπὶ τιμῆ γράφας, ἀνδριάντας δὴ, καὶ ὅσα τοιαῦτα ἐπ ἀναθέσει νενόμισται, ὡς ἀνοσίοῦ καὶ δυσσεβεστάτου καθήρουν (Euseb. lib. VIII histor. Eccles. c. 13, et lib. I de Vita Constant. cap. 47) . Alibi vero eadem repetit, nisi quod ibi scriptum est πρὸ δὲ τούτου· « Primusque hic fuit, cujus, utpote impii et sceleratissimi hominis, imagines omnes et statuae, caeteraque id genus monumenta, quae in honorem imperatorum erigi solent, dejecta atque abolita sunt. » At, Christophorsonus pro primusque vertit: Ante mortem; haud dubie quia graece scriptum legeratπρὸ δὲ τούτου. Rufinus e contrario latine dixit: « Ita ut post interitum statuae ejus, atque imagines auferrentur. » Rufini vero opinionem sequi videtur Cecilius noster, qui longe antea illius Maximiani Herculii mortem descripserat. De solo itaque Diocletiano tradidit, visas ab illo, adhuc vivente, excisas, deletasque suas imagines. Sed de his nos supra egimus.
 
 ### CAPUT XI.
 
 
-[0948B] {#pl.7.0948b}
+[948B] {#pl.7.948b}
 CAPUT XI.
 De Maxentio imperatore.
 
@@ -1589,35 +1588,35 @@ ARTICULUS PRIMUS.
 De Maxentii imperatoris parentibus, ac quae et quanta illius vitia, quomodo, ubi et a quibus factus sit imperator, quo sensu ille, et Constantinus Magnus filii Augustorum appellentur, quae fuerit Regis salutatio, et quid nomen privatus significet.
 
 
-[0948C] {#pl.7.0948c}
+[948C] {#pl.7.948c}
 Varios in superioribus articulis citavimus scriptores, qui Maxentium Maximiani Herculii filium fuisse tradiderunt. Ab Eusebio etiam et Zozimo appellatur (Euseb. lib. VIII histor. Eccles. cap. 14; Zozim. lib. II histor.) , τοῦ Ἑρκουλίου παῖς, Herculii filius. Aurelius autem Victor dixit quidem eum ab Herculio ex Eutropia Syra muliere genitum: sed ibidem adjecit: « Maxentium suppositum ferunt arte muliebri, tenere mariti animum laborantis auspicio pravissimi coepti a puero. » Et vero de hujus origine, inquit anonymus Valesianus, cum quaesitum esset, « mater ejus Syro quodam genitum esse confessa respondit. » Quod etiam incertus panegyrici auctor mox laudandus certius asseruit. At idem anonymus ibidem, non secus atque Aurelius Victor, et Cecilius noster, aperte declarat hunc Maxentium Maximiani Galerii generum fuisse. In eo itaque nummo, quem Baronius exhibet (Baron. ad ann. Christ. 306, § 23, tom. III) , idem Maxentius recte profecto Maximiani, non quidem Herculii, ut quidam putaverunt, sed Galerii gener renuntiatur.
 
 
-[0948D] {#pl.7.0948d}
+[948D] {#pl.7.948d}
 Quis vero ille Maxentius fuerit, si scire aveas, audi Cecilium (cap. 18) : Homo perniciosae, inquit, ac malae mentis, adeo superbus et contumax; ut neque patrem Herculium, neque socerum, Galerium, solitus sit adorare, id est, salutare genuflexo, aut deosculando, uti patet ex variis codicis Theodosiani legibus, et Gothofredi in eas notis, atque Panciroli etiam in dignitatum imperii Romani notitiam animadversionibus. Aurelius autem Victor memoriae praeterea prodidit hunc Maxentium ferum fuisse, inhumanum, pavidum, imbellem, ac libidine multo tetriorem. Sed Eusebius, et postea Socrates, ac Suidas indomitam illius libidinem, immanem saevitiam, aliaque vitia longe vehementius insectantur (Euseb. lib. VIII histor. Eccles. c. 14, ac libr. I de Vita Constant. cap. 33 et seqq., Socrat. lib. I, c. 2 et seqq., Suidas ad verb. Μαξέντιος) . At praetermittere non possumus ipsius cum Constantino Magno comparationem, ab incerto panegyrici, huic dicti, auctore institutam, qua tam hujus virtutes, quam illius vitia graphice describuntur. Maxentius inquit, « erat Maximiani, » Herculii, « suppositus; tu Constantii pii filius. Ille despectissimae pravitatis, detortis solutisque membris, nomine ipso, » haud dubie Maximiani, « abusiva appellatione mutilato; te paterna pietas sequebatur. Illum ut falso generi non invideamus, impietas; te clementia. Illum crudelitas, te pudicitia soli dicata conjugio. Illum libido stupris omnibus contaminata, te divina praecepta. Illum superstitiosa flagitia, illum denique spoliatorum templorum, trucidati senatus, plebis Romanae fame enectae piacula; te abolitarum calumniarum, te prohibitarum delationum, te conservatio, atque homicidarii sanguinis gratulatio. » Non mirum itaque si idem Maxentius ab Aurelio Victore dicatur nulli charus umquam fuisse, nec patri, aut socero quidem Galerio.
 
 
-[0949B] {#pl.7.0949b}
+[949B] {#pl.7.949b}
 Nec magis certe mirandum, si idem Galerius illum a Diocletiano, quemadmodum Cecilius perhibet, noluerit Caesarem nuncupari. At hanc ille recusationis suae rationem reddidit. Qui me privatus contempsit, quid faciet, cum imperium acceperit? Contemptum procul dubio se Galerius queritur; quia Maxentius illum, quemadmodum paulo ante observatum est, adorare renuebat. De privati autem nomine plura pro sua eruditione annotat Cuperus: sed quis non videat illud opponi Caesaris et imperatoris nomini, quemadmodum in hoc Plauti carmine (in Captiv. act. I, sc. 3, v. 63) : Hic qualis imperator, nunc privatus est. Verum milites praetoriani Galerium, qui castra eorum sustulerat, populo Romano ob nimias exactiones invisum odiosumque esse animadvertentes, Maxentium Romae fecerunt imperatorem. Aurelii autem Victoris, anonymi Valesiani, et auctoris Eusebiani Chronici testimoniis id plane stabilitur. Ipsemet tamen Eusebius litteris mandavit arreptam ab eo τὴν ἐπὶ Ρώμης τυραννίδα (Euseb. Chronic. ad ann. Christ. 208) , Romae tyrannidem, sed a praetorianis ipsi procul dubio delatam. Et certe narrat Zozimus (Zozim. lib. II histor.) eum collocatum fuisse in regio solio, εἰς τὸν βασίλειον θρόνον, ab his, quos πραιτωριανοὺς καλοῦσι, praetorianos vocant. Verumtamen si Eutropio fidem habueris (Eutrop. lib. X Breviar. Rom. hist.) , ille non Romae ab iisdem praetorianis salutatus est imperator, sed haud procul ab hac urbe Roma, in agro videlicet, in quo morabatur.
 
 
-[0950A] {#pl.7.0950a}
+[950A] {#pl.7.950a}
 Sed disputant eruditi quidam viri utrum Maxentius tunc imperator factus sit, an Caesar tantum. Eorum autem dissidium ex his oritur Cecilii nostri de Galerio imperatore verbis: « Victus contumacia tollit Caesarum nomen, et se, Liciniumque Augustos appellat, Maxentium et Constantinum filios Augustorum. » Quidam enim arbitrati sunt ibi Cecilium loqui de Maximino, qui victus contumacia, id est, vi contumaciae suae abreptus, se ipsum, ut ait Eusebius (Euseb. lib. VIII hist. Eccles. cap. 13) , ac Licinium renuntiavit imperatorem: Maxentium vero et Constantinum, qui natura Augustorum filii erant, voluit ea denominatione honorifica appellari: atque ita ab his tribus sustulit Caesarum nomen. At plures alii contendunt Cecilii verbis designari Maximianum Galerium, uti tota sermonis illius series aperte indicat. De Maximino etenim paulo post loquitur, et ab ipso, qui nondum imperator erat, Caesarum nomen tolli non potuit.
 
 
-[0950B] {#pl.7.0950b}
+[950B] {#pl.7.950b}
 Aliis vero suspectum ibi videtur Maxentii nomen. Quorsum enim, inquiunt, mentio ejus ibi facta est? Cur non, inquient alii, si eum, Galerius tunc Augustum, aut Augusti filium nuncupaverit? Nonnulli itaque putant retinendum Maxentii, et addendum Maximini nomen. Verum hi forsitan animum non satis adverterunt nullam a Cecilio nostro, hanc Augustorum nuncupationem enarrante, factam ejusdem Maximini mentionem; quia Galerius tunc eum ab hac dignitate jure haud immerito exclusit. Tantorum enimvero beneficiorum, a se acceptorum, illum penitus immemorem sibi summa audacia repugnare cernebat.
 
 
-[0950C] {#pl.7.0950c}
+[950C] {#pl.7.950c}
 Nihil itaque mutandum videtur in textu Cecilii, (Cecil. cap. 26) , si ibi Maxentius, vel ortu, vel si velis adoptione Augusti filius, tum a Galerio Augustus et imperator appellatus esse asseratur. A praetorianis quippe in regio throno, uti diximus, jam collocatus fuerat. Deinde vero auctor noster antea plane edixerat missam ab illo purpuram patri suo Maximiano Herculio, quem bis, inquit, Augustum nominat. Quo autem modo bis eum Augustum nominavit, nisi et ipse jam fuisset Augustus et imperator? Huc porro accedit, quod scriptum ab Eutropio legimus non illum solum, sed etiam Constantinum Augusti similiter filium, tunc revera Augustos fuisse atque imperatores. Nam haec ipsa sunt, quae audias velim, ipsius verba: « Deinceps respublica tum ab quatuor imperatoribus tenebatur Constantino, et Maxentio filiis Augustorum, Licinio et Maximiano, » lege Maximino. Nonne ergo ibi ille de his tamquam veris imperatoribus sermonem fecit? Nulla enim penes eos, qui honorifica tantum filiorum Augusti denominatione vocabantur, erat regendae reipublicae potestas.
 
 
-[0950D] {#pl.7.0950d}
+[950D] {#pl.7.950d}
 Ex hactenus porro dictis elici potest duplex Cecilii nostri sensus. Et primus quidem hic erit: Galerius se ipsum Liciniumque Augustos appellat, Maxentium vero et Constantinum, non quidem imperatores, sed Augustorum dumtaxat filios. Verum quia hi duo posteriores, uti diximus, longe antea et natura sua Augustorum filii erant, alter verborum Cecilii sensus sic potest explicari: Galerius se ipsum et Licinium, atque Augustorum filios Maxentium et Constantinum voluit esse imperatores. Quae autem verior ex his duabus sit mentis verborumque auctoris nostri interpretatio, expende, quaeso, ac pronuntia. Caeterum illud clarius esse videtur, quod ab illo subjungitur tunc sublatum a Galerio Caesarum nomen. Sed quomodo, obsecro te, sublatum? Numquid ut nulli postea Augusti et imperatoris filio hoc nomen in certam imperii spem daretur? Caesaris etenim dignitatem reliquit Maximino, sed non aliam procul dubio ob rationem, nisi quia illam auferre ei non poterat.
 
 
-[0951B] {#pl.7.0951b}
+[951B] {#pl.7.951b}
 Post haec vero cum Maxentius ab exercitu salutatus fuisset imperator, tum Galerius, uti ibidem Cecilius refert (cap. 32) , universos quatuor imperatores jubet numerari, haud dubie praeter se ipsum, qui omnium erat primus. Sic itaque Galerius Maxentium, sicuti et Maximinum, jam nuncupatos ab militibus imperatores, ipse quoque renuntiavit, seu eorum probavit electionem. Nihil ergo mirum ulli esse debet, si auctor noster scriptum reliquerit plures non semel, sed bis terque factos fuisse imperatores.
 
 ### ARTICULUS II.
@@ -1625,46 +1624,46 @@ ARTICULUS II.
 An et cur Maxentius, structis sibi a patre suo Herculio insidiis liberatus, bellum Constantino indixerit, de illius cum Maximino foedere, de maxima exercitus ejus multitudine, illiusque superstitione, ac primo adversus Constantinum praelio.
 
 
-[0951C] {#pl.7.0951c}
+[951C] {#pl.7.951c}
 Manifestum antea fecimus quanta perfidia, quantoque ingratissimi animi vitio Maximianus Herculius incassum molitus sit Maxentium filium suum purpura regia exuere, qua tamen eum rursus, nec jam a longo tempore induerat. Ab his itaque iniquissimi patris insidiis liberatus Maxentius, bellum post ejus mortem Constantino Magno indixit, finxitque se ejusdem patris sui velle necem ulcisci. Ita sane non solum Cecilius noster (cap. 43) , sed Zozimus etiam sentiunt (Zozim. lib. II histor.) . Contra vero Adrianus Valesius opinatur (Vales. lib. I Rer. Franc.) Constantinum Maxentio bellum propterea intulisse; quia ejus statuas Romae positas everterat. Sed haec opinio funditus destruitur a Nazario (Nazar. Panegyr. § 6, 8, et 13) , alioque incerti panegyrici auctore, atque Eusebio (Euseb. lib. IX hist. Eccles. cap. 9, et lib. I de Vita Constant. cap. 26) , qui asseveranter affirmant hoc bellum a Constantino, plane invito, neque ante oblata remedia molliora susceptum, neque aliam profecto ob causam, nisi ut Romam ab Maxentii tyrannide liberaret. Pacem itaque cum eo facere volebat, quam ille non modo penitus rejecit, sed ipsummet praeterea Constantinum lacessivit, venerandis ejus imaginibus excisis et conculcatis. Verumtamen praestantissimus ille imperator neglexit factam sibi contumeliam, ac Romanorum tantum libertatem vindicare decreverat.
 
 
-[0951D] {#pl.7.0951d}
+[951D] {#pl.7.951d}
 Sororem interim suam imperatori Licinio despondet. Sed suspecta fuit Maximino ea affinitas, qua eos adversus se conjunctos ominabatur. Is itaque ad Maxentium misit imaginem suam et legatos, hisque dedit litteras, quibus foedus cum eo inire postulabat. Ea autem omnia Maxentius libentissime suscepit, ac tamquam divinitus missum sibi contra Constantinum hostem auxilium. In pacti autem foederis signum acceptam a Maximino cum sua collocat imaginem. Mos enim erat Caesarum et imperatorum, ut post inaugurationem suas sibi invicem mitterent imagines, quas quidem si electionem approbarent suis adjungi curabant. Testatum quippe Herodianus facit (Herodian. V histor. cap. 567) missam Romanis ab Eliogabalo imperatore suam imaginem, locandam media in curia; ut periculum faceret quo animo a senatu Romano reciperetur. Atque inde nonnulli repetendam putant originem hujus moris, quo postea novus imperator suam imaginem aliis mittere consuevit. Sed de illo more plura Cangius, nosque adhuc infra.
 
 
-[0952B] {#pl.7.0952b}
+[952B] {#pl.7.952b}
 Motis porro armis civilibus, Constantinus contra Maxentium pugnaturus, castra sua in campis Romae vicinis posuerat. Major autem erat, inquit Cecilius, Maxentii quam Constantini Magni exercitus. Et id quidem ab auctore panegyrici, in ejusdem Constantini laudem perorati, confirmatur. Zozimus vero diserte asserit (Zozim. lib. II histor.) hujus exercitum nonaginta millibus peditum et equitum octo millibus, Maxentii vero centum et septuaginta peditum millibus et decem atque octo millibus equitum constitisse. Brevius Eusebius (Euseb. lib. IX histor. Eccles. cap. 9, et lib. I de Vita Constant. cap. 37) nec semel scripsit, sicut et incertus panegyrici auctor, innumerabilem fuisse in Maxentii exercitu armatorum multitudinem.
 
 
-[0952C] {#pl.7.0952c}
+[952C] {#pl.7.952c}
 At is quamvis tanto adeoque majori, quam Constantinus, copiarum numero instructus, sese tamen Romae continebat, responso ab artis magicae peritis accepto se periturum, si extra illius portas exiret. Nefandas quippe illas artes, et praestigias, teste Eusebio (Euseb. lib. VIII histor. Eccles. cap. 14, lib. IX, cap. 9; lib. I de Vita Const. cap. 27 et 36) , studiose vir improbus consectabatur, atque iis magis, quam subditorum benevolentia confisus, non audebat pedem extra urbis portas ferre. Incertus vero panegyrici auctor, a nobis proxime citatus: « Stultum, inquit, et nequam animal nusquam extra parietes egredi audebat. Ita enim aut prodigiis, aut metus sui praesagiis monebatur. » At expresse Zozimus (Zozim. lib. II histor.) tradidit hostias ab eo diis immolatas, ac de belli eventu consultos aruspices Sibyllarumque libros, quorum fallaci responso deceptus est.
 
 
-[0952D] {#pl.7.0952d}
+[952D] {#pl.7.952d}
 Jam vero laudati a nobis Eusebius incertusque ille panegyrici auctor, ac Nazarius plura commemorant Maxentii cum Constantino praelia, in variis commissa Italiae regionibus. Sed Cecilius noster (cap. 44) , his praetermissis, ad illud venit, quo in praefatis campis, Romae vicinis, ambo imperatores collatis signis dimicaverunt. In eo autem certamine, inquit, « Maxentiani milites praevalebant, donec postea confirmato animo Constantinus, et ad utrumque paratus, copias ad Urbem propius admovit, et e regione pontis Milvii, ms. codex Milvi, concedit. » Pons autem Milvius, sive Molvius, nunc vulgo ponte Mole appellatus, in via Flaminea duobus circiter ub urbe Roma millibus extructus est. Verum prioris hujus pugnae mentionem qui fecerint, vix alium scriptorem invenias praeter Cecilium nostrum et auctorem Politiae sanctorum Patrum Metrophanis et Alexandri. Ipsamet autem hujusce scriptoris de Constantino, qui persuadere Maxentio non poterat ut ab impiis operibus abstineret, verba apud Photium sic graece leguntur: Ἅπτεται πολέμου καὶ συμπλακεὶς μάχη, τὰ πρῶτα μὲν ἐγγὺς γίνεται τοῦ λαβεῖν τὸ ἧττον. (Phot. Biblioth. cod. 216) « Bello tentavit, pugnaque congressus, primo non procul abfuit quin succumberet. Sed haec levis tantum videtur velitatio, qua, si quid Maxentiani milites praevaluerunt, his tamen minime impeditus Constantinus, omnes copias propius ad Urbem e regione pontis Milvii admovit.
 
 ### ARTICULUS III.
 
 
-[0953B] {#pl.7.0953b}
+[953B] {#pl.7.953b}
 ARTICULUS III.
 Utrum ea vera sint, quae Cecilius tradidit de praelio quo Maxentius a Constantino Magno victus est; quo ille ex ponte in Tiberim dejectus, ac quo anno interierit, an absolutis quinquennalibus.
 Post memoratam a nobis in superiore articulo pugnam; Imminebat, inquit Cecilius (cap. 44) dies quo Maxentius imperium ceperat, qui est ad sextum kalendas novembris, id est 27 octobris, et quinquennalia terminabantur. Nocte vero subsequente Constantinus coeleste, de quo superius disputavimus, vidit crucis signum, quo exercitum suum voluit armari ac muniri. Tunc autem ipsi occurrit hostis, qui Milvium pontem transgreditur. Ad manus veniunt, et utraque ex parte pugnatur summa vi, sed incerto penitus exitu. Fit idcirco in urbe seditio, et populus in circo Maxentium ludos natali die suo edentem increpat. Inde consternatus, jubet inspici Sibyllinos libros, et in eis repertum est, uti Zozimus jam citatus testatur hostem Romanorum periturum. Sibi autem Maxentius persuaderi sinit eo responso Constantinum designari. In aciem itaque venit, transitque pontem, qui a tergo ejus interscinditur. Eo viso, recruduit pugna, ac versus in fugam, et multitudine fugientium oppressus, ex ponte dejicitur in Tiberim, et submergitur. Atque ita Cecilius describit hanc pugnam, Maxentii mortem, et Constantini Magni victoriam.
 
 
-[0953D] {#pl.7.0953d}
+[953D] {#pl.7.953d}
 At in hac narratione illud pluribus parum forsitan vero videbitur simile, quod Cecilius (cap. 44) memorat Maxentium eo die, quo tam acriter ad Romae pene muros pugnabatur, publicos, se praesente, ludos in circo edidisse. Cui enim credibile fiet imperatorem populumque Romanum his ludis et oblectationibus fuisse occupatum, cum hostis formidandus ad portas Urbis sic praeliabatur? Sed hic Cecilii locus mutilus et corruptus est, et sine alterius codicis auxilio, quid ille ibi revera dixerit, scire non possumus.
 Ad haec vero, quod in ea Cecilius narratione de ponte Milvio tradidit, hoc ab aliis scriptoribus paulo aliter traditum videtur. Narrat enim Eusebius (Euseb. lib. IX histor. Eccles. cap. 9, et lib. I de Vita Constant. cap. 38) pontem scaphis firmissime quidem a Maxentio constructum, ita tamen ut interscindi, ac transiens Constantinus in fluvium facile dejici posset. Contra vero accidit. Nam victus Maxentius per hunc pontem aufugit, sed soluta sub ejus pedibus machina, cum pluribus in amnem cecidit, ac submersus est. Eadem quoque Zozimus (Zozim. lib. II histor.) , Libanius (Liban. orat. 3, tom. II) , Protagoras (Protagor. apud Phot. cod. 62) , et Politiae SS. Patrum Metrophanis et Alexandri scriptor litteris commendaverunt. Sed Aurelius Victor perhibet Maxentium « insidiis, quas hostis, » forsitan « hosti, apud pontem Milvium locaverat, in transgressu Tiberis interceptum » fuisse. Sed aliquanto clarius in epitome: « Paulo, » inquit, « superius a ponte Milvio, in pontem navigiis compositum ab latere ingredi festinans, lapsu equi in profundum demersus est. » Vides itaque duos pontes distingui ab hoc scriptore, Milvium videlicet, et alium, qui scaphis et navigiis aedificatus fuerat. Maxentius autem dicitur ex hoc secundo ponte, quem ipse in Constantini perniciem construxerat, in Tiberim praecipitatus. An autem duo hi pontes ob memoratam in citata Aurelii Victoris Epitome vicinitatem ab aliis distincti non fuerint; ut certius pronuntiare queas, audi adhuc Eutropium, qui brevissime dixit Maxentium victum fuisse ad pontem, qui Molvius vocatur. Prudentius quoque eumdem pontem his versibus designavit: Testis christicolae ducis adventantis in Urbem Molvius, exceptum Tiberina in stagna tyrannum Praecipitans. (Prudent., lib. contra Symmach.)
 
 
-[0954C] {#pl.7.0954c}
+[954C] {#pl.7.954c}
 At nullius pontis mentionem fecit Nazarius (Nazarii Panegyr. § 30) , neque etiam anonymus Valesianus, cujus de Maxentii a Constantino victi interitu haec sunt verba: « Egressus ex Urbe Maxentius, campum supra Tiberim, in quo dimicaret, legit. Ubi victus, fugatis omnibus suis, inter angustias arcentis populi, equo praecipitatus in fluvium. » Incertus denique panegyrici Constantino dicti auctor memoriae prodidit Maxentium, pontis Milvii exclusum angustiis, frustra conatum per abrupta ripae ulterioris evadere, et Tiberis gurgite devoratum. Audisti sane varias scriptorum opiniones de Maxentii casu, lapsu in Tiberim, et ponte, ex quo in hunc fluvium cecidit. Quamcumque porro veriorem esse pronuntiaveris, fatendum profecto erit, ex iis omnibus plane confici hunc tyrannum, a Constantino superatum, ac Tiberis submersum undis, revera periisse. Cecilius autem, sicut et Bucherius, asserit illum, uti animadvertimus, ibi mortuum 28 Octobris, anni videlicet 312, quo die quinquennalia ejus, inquit, terminabantur. At tyrannidis anno sexto, ait Aurelius Victor, non eo quidem tantum inchoato, sed consumpto per desidias senio, seu sexennio, si incerto panegyrici scriptori, paulo ante laudato, fidem habeas, « Ut ipsum, » inquit, « diem natalis sui ultima caede signaret, ne septenarium illum numerum, sacrum et religiosum inchoando violaret. » Quod quidem ab illo paulo post, nec quidem semel, atque a Nazario repetitum legitur. Nonne autem inde haud inepte prorsus colligi potest intelligendum esse Cecilium nostrum de expletis Maxentii quinquennalibus; quamvis ea festa celebrarentur aut anno imperii sexto ineunte, aut exeunte, atque aliquando transferrentur in alium diem? Sed de iis plura Dufresnius, Cardinalis Norisius, et qui eos citavit Pagius, quos adire poteris.
 
 ### CAPUT XII.
 
 
-[0955A] {#pl.7.0955a}
+[955A] {#pl.7.955a}
 CAPUT XII.
 De Maximiano Galerio imperatore.
 
@@ -1673,223 +1672,223 @@ ARTICULUS PRIMUS.
 De Maximiani Galerii patria, parentibus, uxore, fera barbarie, immani corporis mole; de Romulae matris ejus superstitione, ac difficili ea de re Cecilii loco, de victoria, quam Galerius reportavit a Narseo, ac Caesaris nomine, quod insolenter detrectavit.
 
 
-[0955B] {#pl.7.0955b}
+[955B] {#pl.7.955b}
 Maximianus Galerius ex Dacia oriundus erat, uti Cecilius (Cecil. cap. 9, 23 et 27) haud semel significat, sive ut ait Eutropius (Eutrop. lib. IX Breviar.) , Maximianus, qui Galerius vocatus est, ex Dacia haud longe a Sardica genus duxit, et sicuti in Aurelii Victoris Epitome legimus, ex Dacia Ripensi, et in ejus libris in Illyrico. Quamobrem conatus est quondam nomen imperii Romani mutare, quemadmodum auctor noster alicubi narrat, ut Dacicum appellaretur.
 Suam autem originem duxit ex parentibus, ut ait Aurelius Victor, agrariis, et ipse pastor armentorum fuit. Eam procul dubio ob causam Armentarius primum cognominabatur. Sed ipsi jam Diocletianus, uti ait Cecilius, nomen ex parte mutaverat hominis causa: quia Maximianus fidem summa religione praestabat, id est, Diocletianus voluit Galerium, rejecto Armentarii nomine, appellari Maximianum in honorem Maximiani Herculii, quia ipsi fidem summa religione praestiterat. Sed quidam corrigendum esse putant Cecilii nostri locum, et pro his verbis: Jam . . . hominis, legendum nam . . . ominis. Verum id alicujus saltem codicis auctoritate confirmandum est. Etenim hic Cecilii locus solita obscuritate involvitur.
 
 
-[0955C] {#pl.7.0955c}
+[955C] {#pl.7.955c}
 Clariora procul dubio sunt haec illius de Galerii matre verba: « Mater ejus Transdanuviana, infestantibus Carpis, in Daciam novam, transjecto amne, confugerat. » Nomen autem huic, uti auctor noster adhuc, et Aurelius Victor aiunt, erat Romulae, atque idcirco Galerius, sicuti ab illo annotatur, locum ubi in lucem editus est, voluit Romulianum vocari. Sed ea tamen fuit ingratissimi filii impietas, ut matrem suam stupro, pergit auctor noster, infamaverit, quo diis oriundus videretur. Nam « insolenter affirmare ausus est, » verba sunt ejusdem Aurelii Victoris, « Romulam matrem, more Olympiadis, Alexandri Magni creatricis, compressam dracone, semet concepisse. » Alexander autem stulte id jactitabat, ut Jovis Hammonis, inquit praeter alios Julianus (Julian. imperat. orat. 1) ; Galerius vero, ut Martis crederetur filius.
 
 
-[0956A] {#pl.7.0956a}
+[956A] {#pl.7.956a}
 Non mirum itaque si huic homini, ex agrestibus hisce parentibus procreato, aut ut loquitur Cecilius (cap. 9) , « huic bestiae inerat naturalis barbaries efferitas, a Romano sanguine aliena. » In Colbertino codice manuscripto ita quidem legimus barbaries efferitas: sed quidam scriptum suspicantur barbaries et feritas; nec inepta prorsus videtur haec emendatio. Quae autem esset illa saevissimorum Barbarorum innata Galerio feritas, et quam horrenda corporis moles, hisce auctor noster enarrat verbis. « Erat corpus moribus congruens, statu celsus, » ita manuscriptus codex, « caro ingens et in horrendam magnitudinem diffusa et inflata; denique et verbis, et actibus, et aspectu terrori omnibus ac formidini fuit. » Et certe memoriae Eusebius (Euseb. lib. VIII histor. Eccles. cap. 16, et lib. I de Vita Constant. cap. 57) prodidit totam corporis illius molem, ob nimiam alimenti copiam, excrevisse in immensam quamdam pinguedinem. Ab Aurelio nihilominus Victore dicitur pulcher corpore, licet inculta agrestique justitia, satis laudabilis, et ab Eutropio, vir probe moratus. Sed haec dubio procul de juvenili ejus aetate, et antequam Caesar esset, intelligenda sunt, aut adulationi ascribenda. Nam idem Aurelius Victor fatetur illum non secus ac collegam ejus parum habuisse humanitatis.
 
 
-[0956B] {#pl.7.0956b}
+[956B] {#pl.7.956b}
 Eum autem Diocletianus generum, inquit Cecilius (cap. 9) sibi adscivit. Quando enim ab eo, ut supra vidimus, renuntiatus est Caesar, tunc illi filiam suam Valeriam, de qua nos antea diximus, collocavit in matrimonium, compulitque primam uxorem repudiare. At eadem ab Eutropio et Aurelio Victore litteris consignata sunt.
 
 
-[0956C] {#pl.7.0956c}
+[956C] {#pl.7.956c}
 Romula vero ipsius Galerii, sicuti dictum est, mater impio gentilium cultui addictissima erat et cultrix deorum montium, id est, montibus praepositorum, aut quibus montes consecrati, aut qui in eis habitare ferebantur, quemadmodum Cybele, et alii, de quibus Ovidius cecinit lib. III Fastor., vers. 315 et seq.: Dii sumus agrestes, et qui dominamur in altis Montibus: arbitrium est in sua tecta Jovi. De iis autem nos alibi disputabimus. Mulier itaque haec valde superstitiosa cum esset, inquit Cecilius, dapibus sacrificabat pene quotidie, ac vicariis suis epulis exhibebat. Christiani abstinebant. Ita plane in ms. codice Colbertino; sed fatentur omnes corruptum esse hunc locum. Plurimi autem medicam manum ei adhibere connisi sunt, sed frustra. Daps vero, juxta Festum, « apud antiquos dicebatur res divina, quae fiebat aut hyberna semente, aut verna. Quod vocabulum ex graeco deducitur, apud quos id genus epularumδαὶς dicitur. » Livius vero narrat sacrum olim factum bove eximia, capta de grege, adhibitis ad ministerium dapemque Potitiis et Pinariis, ac forte evenisse ut Pinarii extis adesis, ad caeteram venirent dapem. At Servius bis terque observat dapes deorum esse, epulas vero hominum.
 
 
-[0957A] {#pl.7.0957a}
+[957A] {#pl.7.957a}
 Vide ergo quis inde elici possit Cecilii sensus, et an hic sit: Erat mater Galerii deorum montium cultrix; quae mulier admodum superstitiosa cum esset, sacrificabat pene quotidie dapibus, quae diis montium offerebantur, ac vicariis suis, hoc est, iis qui vices ejus gerebant, aut vicanis suis, hoc est, his qui inhabitabant in vico, ubi sacrificabat, ex iisdem dapibus exhibebat epulas, quibus abstinebant Christiani. Verum quaecumque sit vera hujus textus lectio, ibi Cecilius perspicue declarat Christianos abstinuisse his Romulae epulis; ne dapibus falso numini libatis polluerentur. Tales itaque erant Galerii parentes, ex quibus hausit agrestem barbariem, quemadmodum ex impia matre vanam deorum superstitionem cum lacte suxerat.
 
 
-[0957B] {#pl.7.0957b}
+[957B] {#pl.7.957b}
 Quamquam autem ab Aurelio Victore appelletur eximius et felix bellator, atque ab Eusebio bellica experientia praeditus, a Narseo tamen Persarum rege primum victus est, sicuti uterque Eutropius et Aurelius Victor, Ammianus Marcellinus (Ammian. lib. XIV cap. 11, et lib. II) , Chronici Eusebiani auctor (Euseb. in Chron. ad ann. Christ. 301 et 303) , Orosius, Zonaras (Zonar. lib. XII Annal.) aliique memoriae tradiderunt. Sed redintegrato certamine, insignem de illo victoriam reportavit. Ad Diocletianum igitur, a quo primum ignominiosissime exceptus fuerat, inde cum praeda et manubiis reversus, timorem ei incussit, ac deinceps nomen Caesaris insolentissime detrectavit et aspernatus est.
 
 ### ARTICULUS II.
 
 
-[0957C] {#pl.7.0957c}
+[957C] {#pl.7.957c}
 ARTICULUS II.
 Quomodo Galerius Diocletianum in Christianos saevire, et imperio cedere coegerit; quid ei tunc exprobraverit; quanta iniquitate libertatem omnibus auferre conatus sit, ac contra leges jusserit torqueri decuriones, primores civitatum, egregios et perfectissimos, item matres familias nobiles rapi in gynaeceum, domesticos et administratores lancea emendari, et verberandos distendi ad palum in stabulo.
 Satis aperte, nisi fallimur, a nobis explanatum est quibus, et quam malis artibus Galerius ad vexandos ac crudelissime occidendos Christianos Diocletianum impulerit. Nec minus clare ostendimus quomodo illum, si Cecilio nostro fides, coegerit cedere imperio, ac Severum et Maximinum creare Caesares. Tum vero ille ipse Galerius eidem Diocletiano acriter exprobrabat, eo nihil curante, « jam fluxisse annos quindecim in Illyrico, vel ad ripam Danuvii relegatus, cum gentibus barbaris luctaret. » Totidem sunt Cecilii in editis et in manuscripto codice verba his tamen exceptis, in Illyricum, id est, ad ripam Danuvii . . . . . luctaretur, quae in eodem codice sic exarata legimus. At ibi quaedam omissa, et alia textui adjecta videntur. Nam post annos quindecim, praetermissum est ex quo, vel ex quibus, aut quid simile. Si vero legas sicut in codice, id est, ad ripam Danuvii, haec fortassis explicationis causa, a Cecilio ipsis, quae refert, Galerii verbis subjecta sunt. At Baluzius et alii deinceps scriptum maluerunt, vel ad ripam; ita ut Galerius significare voluerit relegatum se fuisse, vel in varias Illyrici regiones, vel ad Danubii ripam, qua videlicet Illyricum ab aliis provinciis disterminabatur. De illius autem finibus, si plura scire aveas, Cellarium adire poteris.
 
 
-[0958A] {#pl.7.0958a}
+[958A] {#pl.7.958a}
 Postea vero quam Diocletianus atque Maximianus Herculius supremam eo, quo vidimus, modo imperii dignitatem deposuerunt, Galerius summa rerum se potiri arbitratus est. Constantium enim, qui solus poterat ei adversari, plane contemnebat, tum propter lenitatem et mansuetudinem, tum propter valetudinem corporis infirmam; qua in spem haud incertam adducebatur fore ut ille, de quo nos postea agemus, brevi moreretur, aut saltem purpura et imperio posset facile privari. Nihil itaque ipsi tunc magis cordi fuit, quam ut crudelem in omnes haberet dominationem, ac celebratis vicennalibus, sive vigesimo imperii sui anno, ac nuncupatis imperatoribus novisque Caesaribus, securam degeret ac tranquillam senectutem.
 
 
-[0958B] {#pl.7.0958b}
+[958B] {#pl.7.958b}
 Animum igitur sensusque omnes ad cunctos tam Christianos, quam gentiles vexandos intendit. Ac primo quidem voluit eum introducere apud Romanos morem, quo Persae sese regibus in servitutem addicunt, et reges populo, inquit Cecilius, tamquam familia (ms. male milia ) utuntur. Unde autem ille, rogabit aliquis, acceperat hunc fuisse Persarum morem, de quo nihil in tam multis ad hunc ipsius librum notis animadversum est? Expendat is velim utrum de hoc more intelligenda sint illa, ab Herodoto citata (Herodot. libr. I, § 210) , Hystaspis patris Darii ad Cyrum verba: « Absit Rex, ut quispiam vir genere Perses tibi moliatur insidias . . . . . Tu enim Persas ex servis liberos, ex subditis aliorum hominum dominos effecisti. » Ὃς ἀντὶ μὲν δούλων ἐποίησας ἐλευθέρους Πέρσας εἶναι, ἀντὶ δὲ ἄρχεσθαι ὑπ ἄλλων, ἄρχειν ἁπάντων. Non audemus tamen certo asseverare ex his verbis plane colligi Persas antea fuisse regum suorum servos. Sed quia in Galerii potestate positum non erat Romanos sub jugum mittere servitutis, conatus est eis adimere libertatem.
 
 
-[0958C] {#pl.7.0958c}
+[958C] {#pl.7.958c}
 Ab illo praeterea, Torquebantur non modo decuriones, sed primores etiam civitatum, egregii, ac perfectissimi. Decuriones autem erant praefecti et principes cujuslibet ordinis, qui decuria vocabatur. At sicut varia illorum fuerunt genera, sic etiam munera et officia, quae a Gothofredo et aliis descripta invenies. Constantini autem lege, anno 317 data, hi atque etiam egregii et perfectissimi simul comprehenduntur. « Eos qui in palatio militarunt, et eos quibus provinciae commissae sunt, quippe merito amplissimarum administrationum honores perfectissimatus vel egregiatus adepti sunt: nec non et illos qui decuriones vel principales constituti, cuncta suae patriae munera impleverunt, frui oportet dignitate indulta. Si vero decurio, suffragio comparato, perfectissimatus, vel ducenae, vel centenae, vel egregiatus meruerit dignitatem, declinare suam curiam cupiens, codicillis amissis, suae conditioni reddatur; ut omnium honorum et munerum discussione perfunctus, juxta legem municipalem aliquam praerogativam obtineat. » Perfectissimatus ergo et egregiatus dignitates iis tantum conferri poterant, qui militaverant in palatio, vel functi fuerant amplissimis provinciarum administrationibus. Potiebantur autem pluribus praerogativis, inter quas haec erat; ut poenarum corporalium, tormentorum et quaestionum haberent immunitatem. Sed de his plura Gothofredus in suis ad codicem Theodosianum annotationibus, ac de perfectissimatu Valesius in suis notis ad Ammianum Marcellinum, nosque alibi de utraque dignitate. Galerius porro his aliisque legibus pessumdatis, jubebat decuriones, egregios, perfectissimos, ac civitatum primores, sive primates, et optimates, atque in civitatibus primos, si morte digni essent, crucibus affigi, sin minus, torqueri ac teneri in compedibus.
 
 
-[0959B] {#pl.7.0959b}
+[959B] {#pl.7.959b}
 Ad haec vero matresfamilias ingenuae ac nobiles rapiebantur in gynaeceum, quod conclave erat, et locus in domibus secretior, ubi mulieres opera textoria ac muliebria conficiebant. Hunc itaque in locum Galerius praecipit ingenuas nobilesque mulieres ad ignominiae infamiaeque notam amandari. Sed Constantinus Magnus eas omnes foeminas libertate donavit, quotquot gynaeceis mancipatae fuerant. De gynaeceariis porro variae exstant in codice Theodosiano leges, in quas videre poteris Gothofredi commentaria.
 Domestici vero et administratores, pergit Cecilius, lancea emendabantur, id est, interficiebantur. Domestici autem erant, qui varias in scholas divisi, intra palatium familiarius militabant, ita tamen ut aliqui nonnumquam mitterentur in provincias. At de iis adhuc variae occurrunt in codice Theodosiano leges, in quas Gothofredus itidem multa observat. Plura quoque ille de memoratis ibidem a Cecilio administratoribus sive administrantibus, qui triplicis erant generis, primo altiores, sive judices, secundo mediae dignitatis, iique spectabiles; tertio minimi, et hi clarissimi appellabantur. Vides autem qua poena Galerius in eos et domesticos animadverti voluerit, nimirum lancea, qua percussi necabantur.
 
 
-[0959C] {#pl.7.0959c}
+[959C] {#pl.7.959c}
 Si quis insuper esset verberandus, defixi, ait Cecilius, in stabulo pali quatuor stabant, ad quos nullus umquam servus distendi solebat. At criticus aliquis voci in stabulo praefert in sabulo, sed nulla data ratione. Is autem forsitan arbitrabatur stabulum ibi accipi pro loco, ubi armenta et pecora stabulant atque habitant. Sumitur tamen aliquando pro diversorio et hospitio, uti apud Cyprianum (Cyprian., epist. 68) ; aliquando etiam pro quacumque statione seu loco, ubi quis habitare et stare consuevit. Quod nonnulli probant hoc Virgilii carmine lib. VII Aeneid., v. 512: Ardua tecta petit, stabuli et de culmine summo Pastorale canit signum. At hoc significatu si stabulum a Cecilio nostro usurpatum sit, locus haud dubie publicus aliquis designatur, ubi verberandi ad palos alligati caedebantur; et ad quos, uti ille loquitur, nullus umquam servus distendi solebat. Quidam vero ante servus addi volunt nisi, sed nulla prorsus auctoritate. Nonne autem sine hac aliave textus immutatione satis planus est iste auctoris nostri sensus? Neminem unquam, ne quidem servum, ad eos palos consuevisse antea distendi. Ita sane Cecilius Galerii crudelitatem expressius denotare videbitur.
 
 ### ARTICULUS III.
 
 
-[0960A] {#pl.7.0960a}
+[960A] {#pl.7.960a}
 ARTICULUS III.
 Quantis Galerius, et quam horrendis cruciatibus Christianos, aliosque enecaverit, ac quomodo tentaverit omnes litteras et litteratos exterminare, judicesque instituere militares.
 Nemini haud dubie mirum videbitur, si Galerius adeo ferox ac superstitiosus in Christianos longe crudelius, quam in alios omnes saevierit. Sed mirabuntur omnes, nec sine horrore audient quantis eos excarnificaverit tormentis ac suppliciis. De iis enim vero hunc Cecilius noster locutus est in modum: « Dignitatem non habentibus poena ignis fuit: et exilii primo adversus Christianos permiserat, datis legibus, ut post tormenta damnati, lentis ignibus urerentur. » Sed locum hunc pene omnes corruptum depravatumque esse haud dubitanter asseverant: quando quidem nullam perspiciunt rationem, cur ibi exilii mentio facta fuerit. Verum in eo textu sanando vix credibile est quantum σχολίων scriptores desudaverint. Nonnulli namque pro exilii scribendum suspicantur exitii, alii exilium quod, quidam exemplum, alii illum, alii ex illis. Quidam vero pro permiserat legendum putant permissa, alii promserat. Denique nonnulli opinantur mutandam dumtaxat interpunctionem, ac punctum ante vocem primo collocandum. Nobis tamen facilius persuadebitur retinendam antiqui codicis, donec alius emendatior inveniatur, lectionem, ex qua hic auctoris nostri brevitati, uti diximus, nimium consulentis, sensus elici potest: Dignitatem non habentibus poena ignis fuit: et exilii poenam Galerius primo adversus christianos permiserat, sed datis postea legibus, jussit, ut post tormenta damnati, lentis ignibus urerentur. Quoniam enim inhumanissimus ille tyrannus impetrare a Diocletiano antea non potuerat, ut Christiani vivi cremarentur, coactus est initio morem ei gerere, qui nolebat Christianorum fundi sanguinem. Aliquamdiu ergo Galerius, exemplum Diocletiani secutus, exilii poenam, ut ait Cecilius, adversus Christianos haud dubie permiserat.
 
 
-[0960D] {#pl.7.0960d}
+[960D] {#pl.7.960d}
 Ast ubi supremum, sicut diximus, dominatum consecutus est, tunc saevitiae innatae furorique suo, quae invitus hactenus compresserat, fraena laxavit. Christianos igitur omnes, datis legibus, praecepit lentis post tormenta ignibus exuri. Quam autem horrenda et immani crudelitate id factum sit, narrantem Cecilium quis sine animi commotione audire poterit? Lenis flamma, inquit, subdebatur pedibus, donec callum solorum contractum igni ab ossibus revelleretur. Anacharsis quoque apud Ciceronem dixerat, callum solorum, eoque nomine crassior plantae, sive pedum pars inferior significatur. Cecilius igitur dicit cum Galerii jussu Christiani torquerentur, callum solorum, sive infimam pedum partem igne lento fuisse ab ossibus revulsam. Dehinc incensae et exstinctae faces admovebantur singulis membris, et omnibus ulla absque exceptione corporis partibus. Ne vero christianus martyr sic tortus, arescentibus nimio ardore et siccitate faucibus, citius moreretur, os ejus et facies aqua frigida suffnndebatur. Denique post crudelissima haec tormenta animam christianus ille martyr, ut ait Cecilius, exhalabat, cum per multum diem decocta omni cute, vis ignis ad ima viscera penetrasset. Neque tamen satiata adhuc fuit horribili illo cruciatu saevior belluis dirissimi tyranni rabies: sed imperavit adhuc cremata corpora post mortem cremari iterum, atque in cineres redacta, in mare et flumen projici. Sed de his aliisque similibus christianorum martyrum suppliciis, quae diabolico potius, quam humano furore excogitari potuerant, in alia dissertatione fusius disputavimus.
 
 
-[0961B] {#pl.7.0961b}
+[961B] {#pl.7.961b}
 Christianis itaque sic torquendis necandisque assuefactus, omni diritate et immanitate teter homo, caeteros quoque eadem saevitia excruciavit. Nulla enim amplius poena levi ullum discruciabat: sed ignis, inquit Cecilius, crux, ferae in illo erant quotidiana et facilia. At totus hic locus magna profecto ignoratione a librario depravatus est. Sic quippe in Colbertino codice haec scripta legimus: Nulla poenis eum levis, non insola, non in carceris, non metella; sed ignis, crux fere in illa erant cotidiano . . . et facilia. Spatium vero punctis notatum ibi vacuum est, sed ubi nihil scriptum fuisse videtur. Locum autem hunc tam foede corruptum unusquisque pro suo sensu corrigere enisus est, nemo tamen quidquam attulit certi penitus atque explorati. Sensus vero nostri auctoris is esse videtur, nullam a Galerio poenam levem adhibitam, qualis est exilium, atque in insulam deportatio, conjectio in carcerem, vel ad metalla effodienda damnatio: sed ignis, crucisque supplicia illi erant quotidiana et facilia, id est, si tamen ita in textu legendum, ab illo sicut quotidie et saepissime, ita facillime in omnes constitui et adhiberi solebant.
 
 
-[0961D] {#pl.7.0961d}
+[961D] {#pl.7.961d}
 Tum in eodem codice scribitur: In ca poena capitis et animadversio gladii admodum paucis, quasi beneficii deferebatur, qui ob merita vetera impetraverant bona morte. Librarii autem incuria in postremis duobus verbis praetermissa est lineola ultimis duabus litteris pro duplici M imponenda. In editis vero nomen poena, atque cunjunctio et omissa sunt. Quid vero si solum nomen poena sit transpositum, ac legatur: In causa capitis, poena et animadversio gladii, etc., nonne tunc satis clara erit elocutio auctoris nostri, eademque ac verbis illis omissis significatio, idemque sensus? Nam ipsius verbis non obscure omnino significatur in causa capitis sive illorum, qui quolibet modo capite morteque damnati erant, poenam animadversionemque gladii, quasi beneficii, paucis admodum, atque his tantummodo concessam, qui ob merita impetraverant bonam mortem, id est, leniorem, mitiorem, minusque crudelem. Hoc quippe sensu eadem verba ab illo inferius accipiuntur.
 
 
-[0962A] {#pl.7.0962a}
+[962A] {#pl.7.962a}
 Maxima itaque saevissimi tyranni, qui omnem prorsus humanitatem exuerat, haec fuit indulgentia. Enimvero horrenda ejus crudelitas eo usque processerat, ut quoties lubebat delectari, toties juberet unum nominatim ex his, quos alebat, ursum adduci, cui homines devorandi objiciebantur. Audisne quam exsecranda, atque inaudita hactenus fuerit inhumanissimi hujus tyranni delectatio, qui hominum sanguine sic ludebat? Nos quidem non latet imperatorem Valentinianum Seniorem duas, teste Ammiano Marcellino (Ammian. Marcell. libr. XXIX, cap. 3) habuisse ursas, fidas corporis sui custodes, sed hominum ambestrices, quarum uni Micae aureae, et alteri Innocentiae nomen imposuerat. Verum ibi Ammianus Marcellinus non dixit homines oblectationis causa a Valentiniano his ursis quemadmodum a Galerio objectos.
 
 
-[0962B] {#pl.7.0962b}
+[962B] {#pl.7.962b}
 Eruditi autem quidam viri secum disceptarunt utrum Cecilius noster significare voluerit Galerium jussisse non solum Christianos, sed etiam gentiles his omnibus, quae hactenus memorata sunt, tormentorum suppliciorumque generibus excarnificatos necari. Nobis vero, cuncta illius verba, et ea quae antecedunt ac subsequuntur, accurate examinantibus, videtur Cecilium ibi loqui de omnibus qui in ejusdem Galerii venerant ditionem, tam gentilibus quam Christianis, in quos immanissimam quidem exercuit crudelitatem, sed satiare numquam potuit. Neque tamen cum aliquibus, a vero longe aberrantibus, inferas inde martyrum numerum imminui. Vidimus enim quanto Galerius furore, ac quanta rabie in Christianos bacchatus fuerit. Minus itaque ab horum ob spretum falsorum deorum cultum sanguine temperavit, quam gentilium; ac majorem procul dubio illorum, quam istorum numerum his, quae enarravimus, suppliciis trucidavit.
 
 
-[0962C] {#pl.7.0962c}
+[962C] {#pl.7.962c}
 Neque homines tantum intolerandus ille tyrannus, sed litteras etiam, omnesque litteratos implacabili odio prosequebatur. Ab eo quippe extincta est eloquentia, ait Cecilius, ea videlicet, quae publicis docebatur in scholis. Nam de forensi continenter addidit: Causidici sublati, quibus profecto verbis, ut ex sequentibus patet, patroni omnes, qui aliorum causas in foro dicebant, ab eo comprehenduntur. Tum ita ille pergit: Jureconsulti, sive jurisconsulti aut relegati, aut necati. Si quis autem a nobis inquirat quisnam jurisconsultus vere nominetur, illi respondebimus his Ciceronis verbis: « Eum dicerem, qui legum et consuetudinis ejus, qua privati in civitate uterentur, et ad respondendum, et ad agendum, et ad cavendum peritus esset. »
 
 
-[0962D] {#pl.7.0962d}
+[962D] {#pl.7.962d}
 Ad haec vero Galerius non illos tantum, sed omnes simul et litteratos et litteras exterminare machinabatur. Nam litterae, ait auctor noster, inter malas artes habitoe, et qui eas noverant, pro inimicis hostibusque protriti et exsecrati. Litterarum autem nomine ille philosophiam aliasque liberales disciplinas designat, quas Galerius proscripsit tamquam malas artes, id est, magicas, uti Cuperus interpretatur: cur non etiam veneficas? Verius fortassis tamquam noxias et reipublicae perniciosas. Nemini autem admirationem ullam movere debet, quod imperator ille pro ingenita sibi, uti dictum est, feritate ac barbarie, omnes omnino litteras et litteratos tollere penitus voluerit.
 
 
-[0963A] {#pl.7.0963a}
+[963A] {#pl.7.963a}
 Expulsis igitur jurisconsultis et legum peritis, in provincias misit judices militares, humanitatis litterarum rudes, sive ut loquitur Cicero communium litterarum et politioris humanitatis expertes (Cicer., lib. II de Orat.) , eosque sine assessoribus seu consiliariis mittebat; ut soli contra jus et fas ferrent judicium. Ex his autem quae de assessoribus Suetonius (Sueton. in Vita Tiber. § 33, et Galb. § 14) et Lampridius ( Lamprid. in Vit. Alex. Sever. post med. ) tradidere, lux aliqua huic Cecilii loco afferri potest. At plures de iis exstant leges in codice Theodosiano, atque illa in primis qua Constantinus imperator adversus audax et iniquissimum hujuscemodi facinus haec statuisse perhibetur: « Definitum est provinciarum rectores in civilibus causis litigia terminare, etsi militantes exceperint jurgia vel moverint. » In hanc autem aliasque leges, a nobis hic citatas, videsis Gothofredi annotationes.
 
 
-[0963C] {#pl.7.0963c}
+[963C] {#pl.7.963c}
 At quidquid dixeris de his militaribus judicibus, a Galerio missis, quidam certe Cecilium nostrum ibi redarguunt erroris, in quem Lactantius earum, quae tunc agebantur, rerum minime ignarus incidere non poterat. Cum Cecilio siquidem non asseverasset litteratos, ac praesertim jurisconsultos ab eodem Galerio sublatos fuisse. Nam Diocletianus eos tutatus est, variaque in eorum gratiam suo Galeriique nomine condidit edicta, quae ab isto ante aut post ejusdem Diocletiani interitum rescissa nemo procul dubio memoriae hactenus prodidit. Nutat ergo, inquiunt, Cecilii fides, et ipse falsi arguitur, nisi alium preferas illius opinionis vadem ac patronum. Utrum autem in ejus defensionem sufficiat crudelissimi imperatoris barbariem ac saevitiam notasse, aliis decernendum relinquimus. Non deerunt fortasse aliqui, qui suspicabuntur Galerium cum Licinio, de quo infra agemus, ab auctore nostro praepostere confundi. Sed numquid etiam Lactantius eos confudisset?
 
 ### ARTICULUS IV.
 
 
-[0963D] {#pl.7.0963d}
+[963D] {#pl.7.963d}
 ARTICULUS IV.
 De immensis penitusque intolerandis exactionibus, censibus, capitationibus et tributis, quibus Galerius omnes subditos suos obruit, et ad extremam paupertatem redegit, ac de mendicis, quos in mare jussit submergi.
 Satis Maximiano Galerio non erat in omnes Christianos et gentiles tam horrenda carnificina furere et bacchari: sed quoslibet etiam sibi subjectos immensis exactionibus ac tributis ad extremam redegit paupertatem. Census quippe per omnes provincias et civitates semel, ita in codice manuscripto, ut significetur irrevocabiliter, missus. Censitores vero, quorum intererat tributa tantum imponere ac percipere, et de quibus plura in codice Theodosiano, omnia deplorandum plane in modum vastabant ac depopulabantur. Agri enim vero glebatim, non glebati, nec glebatii, nec senatorum tantummodo, uti quidam opinantur, sed hominum omnium, secundum cujusque glebam et portionem metiebantur. Quin etiam vites et arbores dinumerabant; ut majorem inde censum scelerati homines extorquerent. Ad haec vero animalia omnis generis ab iis numerabantur publicisque scribebantur in tabulis, atque exigebatur pro singulis tributum. Notabantur etiam hominum capita, ut pro singulorum capitibus ac personis pecuniae penderentur. Scimus quidem quosdam opinatos esse capitali hac descriptione significari non modo unumquodque hominum caput, sive personam; sed uniuscujusque etiam praedia, possessiones, aliaque bona et facultates. At ea procul dubio omnia auctor noster singillatim recenset, atque idcirco a se invicem distinguit.
 
 
-[0964B] {#pl.7.0964b}
+[964B] {#pl.7.964b}
 Numquid vero, inquiet aliquis, hac agrorum, capitum et aliarum rerum descriptione, quidpiam novi a Galerio introductum est? Nonne Ulpianus observat descriptionem illam fuisse longe antiquiorem? Recte quidem. Sed praeterquam quod illa diu intermissa a Galerio revocata est, immensum plane in modum auctus fuit census ille, et iis qui hactenus immunes fuerant, aliisque qui non erant solvendo, summa cum inhumanitate impositus et extortus. Ex jam laudato quippe Ulpiano discimus pueros ante decimum quartum, et puellas ante duodecimum, omnesque post sexagesimum aetatis suae annum nullo tributo obligatos. At contra Galerius nullam prorsus dari voluit aut aetatis aut valetudinis veniam. Ne vero omnem omnino humanitatis speciem erga pueros, senesque invalidos abjecisse videretur, atque ii tamen concessa non gauderent tributi immunitate, censitores senibus detrahebant annos, quos junioribus adjiciebant. At alia forsitan erat adhuc causa, cur pueris adderentur anni, nimirum ut possent de parentibus suis, rapiendisque eorum bonis dicere testimonium. Non enim pueri ante indicatam a nobis aetatem ad illud dandum habiles erant, quemadmodum de Agnete virgine et martyre scribit Ambrosius: Stupere universi, quod jam divinitatis testis exsisteret, quae adhuc arbitra sui per aetatem esse non posset. Quem in locum vide si vacat, et libet, nostras observationes.
 
 
-[0964D] {#pl.7.0964d}
+[964D] {#pl.7.964d}
 Neque Galerius Romanos minus, quam alios, his immensis exactionibus oneravit et oppressit. Ad eos etenim describendos misit quoque censitores, atque illis eumdem imposuit censum, quem Trajanus parentibus ejus Dacis assidue rebellantibus poenae gratia victor indixerat. Quis autem hujus census mentionem fecerit, non alius sane praeter Cecilium nostrum scriptor hactenus citatus est. At certe Galerius eo censu imposito, ausus est facere adversus Romanos, quae veteres, ita in Colbertino codice, adversus victos jure belli fecerant. Ibi autem non veteres, sed victores legendum plures existimant; quia Cecilius de Trajano victore loquitur. Verum etiamsi veteres, sicut in citato manuscripto codice legamus, semper subintelligendum erit victores; quandoquidem continenter subjungitur adversus victos jure belli. Nihil itaque in textu mutandum videtur. Sensus autem auctoris nostri is esse apparet, Galerium a Romanis eum exegisse censum, quem non modo veteres, jure belli post victoriam partam, sed Trajanus etiam Dacis in assiduae rebellionis defectionisque poenam imposuerat.
 
 
-[0965B] {#pl.7.0965b}
+[965B] {#pl.7.965b}
 Censitores porro, quibus nihil charius erat, quam incredibili Galerii avaritiae et crudelitati satisfacere, ut majorem pecuniam cogerent, omnes liberos et servos, cives et rusticanos, filios et parentes, viros et uxores tormentis, verberibus, equuleo torquebant; ut sua omnes vicissim bona patefacerent. Post eorum vero declarationem plura singulis ascribebantur, quam revera possidebant, atque hac crudeli fraude census augebatur. Novi praeterea censitores alii super alios mittebantur, qui quidem ut majores adhuc pecunias exprimerent, etiam pro mortuis tributa exigebant, sive quia eos mortuos esse dicentibus nolebant fidem haberi: sive quia productos a se testes cogebant confiteri illos, etsi jam mortuos, esse adhuc in vivis.
 
 
-[0965C] {#pl.7.0965c}
+[965C] {#pl.7.965c}
 Denique, Merces, ait Cecilius, pro vita dabatur. Ita in codice manuscripto. Sed Baudrius corrigendum censet dabantur, ut sit Cecilii sensus: Tanta erat capitatio, ut ad eam solvendam, exhausta pecunia, merces, seu quaelibet res venales darentur pro vita, id est, pro victu et cibo. Quid tamen, si servata veteris codicis lectione, dicatur significari pecuniam capitationis mercedem fuisse, quae pro vita dabatur, hoc est, ut vivere liceret, nec vita eriperetur? Non mirum itaque, si Constantinus Magnus, cujus tanta erat munificentia et pietas, quanta Galerii crudelitas et avaritia, hanc prorsus intolerabilem capitationem, lege data, sustulerit. Hac autem ipsa lege confirmari utique ea possunt, quae Cecilius noster de immensis illis et execrandis Galerii exactionibus tam certo asseverat.
 
 
-[0965D] {#pl.7.0965d}
+[965D] {#pl.7.965d}
 Omnium vero bonis et facultatibus tanta inhumanitate ablatis, soli utique supererant mendici, quos ab omni, ait Cecilius, genere injuriae aetatis, sic in codice manuscripto, miseria et infelicitas fecerat. At fatentur omnes depravatum esse verbum aetatis. Baluzius itaque pro eo et superiori injuriae scripserat injurietatis, sed re diligentius expensa, cum aliis corrigi voluit: omni genere injuriae tutos; et optimo quidem sensu, nec aliud amplius desiderandum, nisi ut firmetur alterius codicis melioris auctoritate. Caeterum dirissimus ille imperator hanc summae calamitatis securitatem miserrimis hominibus invidit. Enim vero contra omnia prorsus humanitatis jura, jussit eos naviculis exportatos maris fluctibus submergi. Neque Cecilii nostri sectatores sibi objici patientur tam atrox horrendumque facinus ab aliis scriptoribus fuisse praetermissum. Nemo quippe, inquient, negare potest, plura ab illis omissa, quae brevitatis ergo tacenda putaverunt. Tacuit vero ipsemet Cecilius quo tempore haec facta sint. At ille manifestissime declarat eumdem Galerium sub vitae suae finem novis inauditisque exactionibus cunctos obruisse, ut necessarios ad celebranda vicennalia sua sumptus faceret.
 
 
-[0966A] {#pl.7.0966a}
+[966A] {#pl.7.966a}
 Neque porro ibi adhuc stetit crudelissimi tyranni, omnia rapientis, insatiabilis cupiditas. Nemo enim, ait Cecilius, enarrare potest quam immanis tunc fuerit praesertim rei annonariae exactio. Et vero singulis adhaerebant milites vel potius carnifices, uti ille ait, officiorum, id est, officialium, qui judicum et magistratuum munere fungebantur. Omnia autem teterrimi illi sicarii et grassatores depopulabantur, nihilque ad victum relinquebant laborantibus. Quin etiam nihil amplius habentibus nullam dabant veniam, ac variis tormentis conabantur eis eripere quod non erat. Atque is quidem videtur esse sensus auctoris nostri (Cecil. cap. 31) , quamvis illius textus in codice manuscripto plane corruptus sit.
 
 
-[0966B] {#pl.7.0966b}
+[966B] {#pl.7.966b}
 Pergit vero ille, aitque haec, quantumvis intolerabilia, potuisse tamen quomodocumque sustentari spe fructuum, altero anno futurorum. Sed haec etiam, quae sola miseris supererat, a scelestissimis Galerii satellitibus prorsus adimebatur. Vestes siquidem omnis generis, aurum, et argentum exigebant, quae venditis fructibus necesse erat comparari. Atque ita Galerius omnium bona, opes, facultates, ipsasque segetes corrosit sub vana vicennaliorum specie, quae reipsa non erat celebraturus. Jam enim res ejus et fortuna dilabi coeperant, uti postea explicabimus.
 
 ### ARTICULUS V.
 
 
-[0966C] {#pl.7.0966c}
+[966C] {#pl.7.966c}
 ARTICULUS V.
 Quas Galerius Constantino Magno struxerit insidias; quid sit sigillum, quo hic accepto, ad patrem rediit; qua Galerius tristitia didicerit hunc et Maxentium imperatores factos, et laureatam Constantini imaginem acceperit; quomodo Romam obsidere conatus sit; qua confusione inde discedens, permiserit Italiam a militibus vastari, ac quomodo Licinium et Maximinum imperatores nuncupaverit.
 
 
-[0966D] {#pl.7.0966d}
+[966D] {#pl.7.966d}
 Quemadmodum Galerius Constantium imperatorem, uti diximus, aspernabatur, ita filium ejus Constantinum metuebat. Quamobrem eum adhuc juvenem occultis insidiis, sicut ait Cecilius, atque Eusebius (Euseb. lib. I de Vita Constant., cap. 20) confirmat, saepe appetiverat. Nam illum, pergit auctor noster, sub obtentu exercitii ac lusus objecerat feris, sive ut clarius Praxagoras apud Photium dixit, fero immanique leoni, aliisque quomodo anonymus etiam Valesianus testatum nobis fecit, pluribus periculis. Sed haec omnia a nobis infra singulatim fusiusque enucleanda et exponenda sunt.
 Tum vero intolerandus ille tyrannus eumdem Constantinum, ut infra etiam planius explicabitur, Romae, si Aurelio Victori fides, vel potius Nicomediae, ut ait jam laudatus Praxagoras, tanquam obsidem retinebat. Interim vero Constantini pater Constantius, lethali morbo correptus, plures ad ipsum Galerium scripsit litteras, quibus postulabat, sicut Valesianus etiam anonymus testificatur, illum sibi remitti. At inexorabilis Galerius obtusas aures tamdiu habuit, donec importunis patris gravissime aegrotantis precibus fatigatus, ei filium non potuerit amplius negare. Tunc enim Constantino dedit sigillum, inclinante jam die, praecepitque ut postridie, acceptis mandatis, proficisceretur. Quid sit autem illud sigillum si quis sciscitetur, huic Baluzius, Ducangii auctoritate fretus, respondet epistolam esse dimissoriam munitamque sigillo. Sed ibi Ducangius auctores infimae latinitatis citat. Nobis vero facilius probabitur eo nomine significari evectionem, cujus frequens in codicis Theodosiani legibus fit mentio, et qua designatur diploma, sive licentia scripto sigilloque confirmata publici cursus accipiendi, et qui ab illo, quemadmodum postea probabitur, revera acceptus est. Sigilli enim vero nomine eam indicari probant ipsamet auctoris nostri verba, quibus illud sigillum distinguitur a Galerii mandatis, id est, haud dubie litteris, quibus Constantium de remisso a se filio ejus Constantino, aliisque de rebus faceret certiorem.
 
 
-[0967B] {#pl.7.0967b}
+[967B] {#pl.7.967b}
 Porro autem Galerius arbitrabatur Constantinum haec mandata sua postridie, uti jusserat, expectaturum. Quapropter finxit se ad medium usque diem dormire; quo illum quavis occasione retentaret. At Constantinus, accepto pridie sigillo, statim post coenam summa celeritate, et occisis, ut infra dicetur, per mansiones multas publicis equis, ad patrem suum convolavit. Ubi vero Galerius id rescivit, tanto inde dolore affectus est; ut vix lacrymas tenuerit. Sed plurimum sane aucta est ejus moestitia, quando cognovit illum a Constantio patre suo factum esse imperatorem. Parum itaque abfuit quin protinus illum, qui laureatam ejus imaginem de more attulerat, vivum comburi jusserit. Amicorum tamen consilio instigatus, suscepit Constantini imaginem, eique misit purpuram, quemadmodum postea explicabimus.
 
 
-[0967C] {#pl.7.0967c}
+[967C] {#pl.7.967c}
 Sed rursus eum terruit nuntius, qui retulit Maxentium factum fuisse imperatorem quadam factione praetorianorum militum, quorum castra, sicuti superius animadvertimus, pene omnia sustulerat. Non inde tamen omnino perterrefactus, Romam misit Severum, ut eam urbem, et commorantem ibi Maxentium expugnaret. Verum Severo victo et mortuo, Galerius in Italiam invadit Romamque, et in ea Maxentium obsidere molitus est. Sed quia illam, sicuti ait Cecilius, nondum viderat, minorem quam par erat, secum duxit copiarum numerum, quibus urbem multo, quam putabat, majorem obsidione cingere non potuit. Spem itaque omnem abjecit in eam irrumpendi.
 
 
-[0967D] {#pl.7.0967d}
+[967D] {#pl.7.967d}
 Sed aliquem audire nobis videmur, qui nos ex hac Romae urbis obsidione ad alia properantes, retardabit, objicietque falsum esse Cecilium, qui Romam a Galerio hactenus visam, aut cognitum ejus ambitum plane penitusque inficiatur. Quis enim, inquiet ille, nescit Aurelium Victorem, aut eum saltem qui historiam illius in compendium redegit, aperte, ut paulo ante dicebamus, asseverare Constantinum adhuc juvenculum, ac proinde ante haec tempora a Galerio obsidem in urbe Roma religionis specie retentum? Ast ubi illum nisi apud se in hac ipsa urbe obsidem retinuit? Nonne ipsi, uti ex jam dictis patet, nimium suspectus erat, quam ut illum Romae solum relinqueret? Huc accedit, quod idem Constantinus adhuc juvenis, in Asia, teste eodem Valesiano anonymo, apud Galerium obses, fortiter militavit. Quidni et Romae? Tum deinde acrius ille urgebit; atque esto, inquiet, idque si velis, penitus sit falsum. At quomodo fieri potuit, ut Galerius imperator qui aliquamdiu saltem in Italia remanserat, Romam tunc numquam viderit ac ne semel quidem? Sed quamvis eam ab ipso numquam visam fuisse certo certius demonstres; nemini tamen facile probabis persuasum Galerio fuisse hanc, ut narrat Cecilius, urbem non multo esse majorem, quam quas noverat civitates. Quis enim umquam, nisi insanissimus imperator, ad urbem aliquam obsidendam aggressus est, nisi compertum omnino habuerit, quanta esset illius latitudo et longitudo, quibus praesidiis et propugnaculis munita; ac quo copiarum numero, et quibus machinis potuerit expugnari? Si ea tamen omnia Galerio, quamvis cognitu facillima, prorsus incognita fuisse ostendas, neque tibi, neque Cecilio repugnabimus. Ad ea porro animum, quaeso, advertas, quae mox citandus a nobis anonymus Valesianus memoriae prodidit Galerium cum ingentibus copiis Romam venisse, quas nihilominus auctor noster ad circumsedenda ejus moenia non satis fuisse asseverat. Vide ergo utrum inter eos nulla sit dissensio.
 
 
-[0968C] {#pl.7.0968c}
+[968C] {#pl.7.968c}
 Caeterum legiones quaedam indignum Galerii, Romam et in ea Maxentium, generum suum, oppugnantis, scelus detestantes, ab illo defecerunt. Reliqui vero milites jam nutabant. Metu ergo fractus, provolvit se ad illorum pedes, promissisque ingentibus flexit eorum animos, et fuga saluti suae consuluit. Neque solus Cecilius hanc Galerii expeditionem litteris consignavit, sed alii plures, quemadmodum anonymous Valesianus, cujus haec ipsa sunt verba: « Galerius cum ingentibus copiis Romam venit, minatus civitatis interitum, et castra Interamnae ad Tiberim posuit. Tunc legatos ad Urbem misit Licinium et Probum, per colloquium petens, ut gener apud socerum, id est, Maxentius apud Galerium precibus magis, quam armis optata mercaretur Qui contemptus, agnovit promissis virorum Maxentii partes suas deseruisse, quibus perturbatus, retro versus est. » Similiter Aurelius Victor, sed brevius, edixit obsessam quidem a Galerio Romam: sed cum metueret ne a suis deseretur, ex Italia discessit: vel sicut alius scriptor loquitur, propere refugit. Scriptis quoque Zozimus prodidit eum, cum sensisset parum fidos erga se militum animos, in Orientem, nullo commisso praelio, rediisse ad suas nimirum, ut ait Cecilius, sedes.
 
 
-[0969A] {#pl.7.0969a}
+[969A] {#pl.7.969a}
 Ne vero turpi in fuga ab hostibus interciperetur, aut ii utensilia, inquit idem auctor noster, id est, res ad victum et usus necessarias haberent, militibus suis Italiam, quacumque iter faciebat, vastandi potestatem dedit, sive ut militi suo, ait anonymus, praedam quamcumque conferret. Hi autem rapinis et sceleribus omnia praedati et depopulati sunt.
 Postea vero venit Carnuntum, quae urbs Illyrici erat, ibique Diocletiano atque Maximiano Herculio praesentibus, uti jam superius annotavimus, dedit Licinio imperium. Sic autem uno tempore, inquit Cecilius, sex fuerunt, quibus imperium datum est, videlicet Maximianus Herculius, Maximianus ipse Galerius, Maxentius, Constantinus, Licinius et Maximinus. In Cecilii itaque textu si nullum sit mendum, ibi ille, imperii nomine, tam Caesaris, quam Imperatoris et Augusti dignitatem designavit. Maximinus quippe tum Caesar tantum erat. Ab auctore siquidem nostro scriptum postea legimus: Nuncupato Licinio imperatore, Maximinus, in manuscripto codice Maximianus, iratus, nec Caesarem se, nec tertio loco nominari volebat. Cecilio autem nostro suffragatur Eusebius (lib. VIII histor. eccles. cap. 3) , qui aperte declarat Licinium communi Imperatorum, haud dubie Diocletiani, Galerii et Herculii, consilio renuntiatum fuisse Augustum et imperatorem: « Quod quidem, « pergit ille, » Maximinus aegre admodum tulit, qui hactenus Caesar dumtaxat ab omnibus appellabaturi, » μόνον Καίσαρα παρὰ πάντων εἰσέτι τότε χρηματίζοντα. Nullis porro Galerius nec precibus, nec legatis saepius missis, potuit hujus ingrati, ignobilisque hominis, quem fecerat Caesarem, aut animum lenire, aut frangere iracundiam. Victus ergo ejus contumacia, sustulit, ut antea dictum est, Caesarum nomen, illumque, tametsi invitus et dolens, tresque alios nuncupavit imperatores.
 
 ### ARTICULUS VI.
 
 
-[0969C] {#pl.7.0969c}
+[969C] {#pl.7.969c}
 ARTICULUS VI.
 De extremo ac pudendo Galerii morbo et edicto, quod jamjam moriturus in christianorum gratiam publicavit.
 Decimum et octavum imperii sui annum agebat Galerius, cogitabatque de celebrandis suis vicennalibus, quando illum Deus, aequissimus scelerum vindex, pudenda plane plaga percussit. Fistulosum siquidem ulcus erat, in inferiori, inquit Cecilius noster, parte genitalium, quod postea crevit, serpsitque latius. Varia autem ab illo deinde describuntur remedia a medicis et chirurgis casso irritoque conatu adhibita, atque hanc in rem citat istos Virgilii versus, sed tacito ejus nomine: Cessere magistri Phillyrides Chiron, Amithaoniusque Melampus. (Virgil., lib. III Georgic., in fin.) Nos autem jam ostendimus quanta librarii imperitia haec verba corrupta fuerint. Porro autem auctor noster significat medicos recessisse, de Galerii salute desperantes.
 
 
-[0969D] {#pl.7.0969d}
+[969D] {#pl.7.969d}
 Alii tamen nobiles, pergit ille, undique trahuntur, non male quidem dixit trahuntur, id est, nolentes et inviti. Sed cum nihil hi, sicut alii, promoverent, ad falsorum deorum idola, atque ad Aesculapium et Apollinem haud feliciori exitu miser imperator confugit. Dat Apollo, inquit Cecilius, id est, hujus falsi dei sacerdotes, curam, assignatis proculdubio ad sanandum illius ulcus medicamentis: sed haec sicut et alia, quae alii rursus medici suggesserunt, fuere omnino inutilia. Nam cancer, ait Cecilius, id est, gangraena interim serpit, augetur malum, creantur vermes, et in putredinem caro solvitur. Tum vero odoritatem non modo per palatium, verba sunt Auctoris nostri, sed totam civitatem pervadit. Nemo sane non videt vitiatum esse hunc locum: sed ad eum emendandum, tot plane sunt sensus, quot capita. A vero autem forsitan propius absunt, qui scribendum putant Odor autem. Et certe si odorem, ut notat Plinius (lib. IX Hist. natur. cap. 7) , non aliud, quam infectum aera, intelligi possit, nonne facilius intelligi poterit cur Cecilius dicat odorem hunc teterrimum, seu aerem infectum, non modo per palatium, sed per totam pervasisse civitatem. Sed quo, inquies, modo per totam, nec parvam, profecto civitatem pervasit? Nos itaque iis prorsus non refragabimur, qui probaverint in his Cecilii verbis non minimam esse hyperbolem, qua signifiantius exprimeret, quam male olens esset teterrimus ille odor, qui ex Galerii ulcere afflabatur. Acutissimis porro doloribus percitus: Clamores simul horrendos ad sidera tollit, Quales mugitus fugit cum saucius aras Taurus. (Virgil., lib. II Aeneid., v. 222.) Et hi adhuc Virgilii versus sunt, quos Cecilius, nec integros, nec auctore nominato citavit.
 
 
-[0970C] {#pl.7.0970c}
+[970C] {#pl.7.970c}
 Postremo apponebantur ulceri cocta quaedam et calida animalia, fasciis involuta; ut calor vermes eliceret. Sed inde longe adhuc major vermium copia generabatur. Putredine itaque viscera ejus omnesque corporis partes macie contabuerunt, et pars illius inferior in utrium modum inflata fuit, pedesque ejus amiserunt suam formam ac speciem.
 Alii autem scriptores aut brevius, aut fusius hunc Galerii morbum descripserunt. Aurelius enim Victor narrat illum vulnere pestilenti, et in Epitome genitalibus consumptis, Eutropius insanabili vulnere, anonymus Valesianus morbo ingenti distabuisse, atque aperto tandem et putrescente viscere, vel sicut innuit Hieronymus, computrescentibus carnibus, mortuum. Chrysostomus vero litteris mandavit corrupta ejusdem Galerii verenda generasse vermiculos, atque a medicis ad curandum hoc ulcus pingues et peregrinas aves putrefactis membris admotas, quibus vermes extrahere cum frustra conati fuissent, multis ille post diebus animam exhalavit. Prius autem Eusebius memoriae prodiderat natum repente, uti medici loquuntur, abscessum circa media occultiorum corporis partium, ac deinceps ulcus purulentum ac fistulosum, unde incredibilis vermium multitudo scaturiebat. Hi autem intima viscera sic depasti sunt; ut magna corporis moles in tabem soluta horrendum adstantibus spectaculum praeberet. Adhibiti autem sunt, addit ille, plures medici, sed quia aut nimium foetorem ferre, aut nullum remedium afferre poterant, crudeliter necati sunt. At Rufinus, et postea Paulus Orosius insuper adjiciunt unum ex his medicis audacter dixisse illum insanabili hoc morbo ideo absumi, quia christianos tanta crudelitate, quanta injustitia excruciaverat.
 
 
-[0971A] {#pl.7.0971a}
+[971A] {#pl.7.971a}
 Verum ille minus hujus medici hortationibus, quam morbi, qui per annum integrum duravit, violentia ac doloribus coactus est tandem Deum vindicem confiteri. Ad extremas quippe angustias redactus, promisit se restituturum illius veri Dei templum, satisque facturum pro scelere, vel sicut Eusebius (lib. VIII Histor. eccles., cap. 17) paulo clarius significat, se christianorum ecclesias reaedificaturum, impositurumque illorum vexationibus finem. Et quidem edictum in eorumdem christianorum gratiam confestim conscripsit, quod in singulis provinciis voluit promulgari. Nobis autem integrum hoc edictum exhibet Cecilius, atque etiam Eusebius, qui illud ex latina lingua in graecam, et Rufinus, qui ex graeca in latinam se transtulisse testificantur. Porro autem si illorum omnium graeca latinaque verba secum conferas, facile animadvertes eumdem esse ipsorum sensum, eamdemque significationem. Quocirca nonnulli opinantur acceptum referri Cecilio debere, quod nunc latine hoc edictum habeamus. Verumtamen omissam ab eodem Cecilio hujusce edicti cum Imperatorum nominibus inscriptionem nobis Eusebius repraesentat, tametsi non omnino integram et perfectam, ut quibusdam videtur.
 
 
-[0971C] {#pl.7.0971c}
+[971C] {#pl.7.971c}
 Observant praeterea alii edictum illud christianis prorsus esse injuriosum ac contumeliosum. At in ejus tamen fine Galerius praecipit, ut pro sua reique publicae salute christiani Deum suum orent ac precentur. Sed quid mirum, si Galerius, ejusque ministri, gentilium erroribus penitus obcaecati, sibi ipsis uno eodemque in edicto inepte contradixerint? Nicomediae autem illud, ait Cecilius (cap. 35) proponitur pridie kalendas maias, ipso, Galerio, octies, et Maximino iterum consulibus. Notat etiam Eusebius octavum hunc Galerii consulatum, et alii quidam eum solum consulem, alii vero tam antiqui, quam recentiores, illius collegam non Maximinum, sed Licinium fuisse suspicantur. Nec desunt, qui autumant hunc Maximino esse subrogatum. Verum nullus adhuc certo demonstravit edicta quaedam, quae inscripta sint subrogati alicujus consulis nomine. Deinde vero Cecilius Maximinum non secus ac Galerium ordinarios hujus anni consules satis aperte denuntiat. Quamobrem eruditis aliquibus nostrae aetatis scriptoribus verisimilior videtur ejusdem Cecilii nostri sententia. Adi, si lubet, cardinalem Norisium, Pagium ac Tillemontium.
 
 ### ARTICULUS VII.
 
 
-[0971D] {#pl.7.0971d}
+[971D] {#pl.7.971d}
 ARTICULUS VII.
 Ubi et quando Galerius, postquam uxorem suam et filiam Licinio commendasset, mortuus est, ac de filio ejus Candidiano.
 Quamquam Galerius edictum in christianae religionis gratiam eo, quo diximus, modo dederit; non sincera tamen, sicuti ex hoc etiam ipsomet edicto liquet, fuit ejus poenitentia. Non mirum itaque, si a justissimo Deo non potuerit impetrare corporis sanitatem, quam Innocentius quidam, qui simili morbo in extremum vitae periculum adductus, suis, ut ait Augustinus, et episcopi, atque aliorum Ecclesiae ministrorum lacrymis ac precibus obtinuit.
 
 
-[0972A] {#pl.7.0972a}
+[972A] {#pl.7.972a}
 Sceleratus igitur, nec poenitens ille imperator, paucis post memorati edicti publicationem elapsis diebus, ac commendatis Licinio, ait Cecilius (cap. 35) , conjuge sua et filio, atque ei de manu, ut aiunt, in manum traditis, horrenda tabe consumptus est. Tum ille continenter sermonem suum sic prosequitur: idque cognitum Nicomediae msis quidem, cum futura essent vicennalia, kl mar impendentibus. Ita, sane in codice manuscripto legimus, ubi librarii incuria mensis a Cecilio memorati dies omissus fuit.
 
 
-[0972B] {#pl.7.0972b}
+[972B] {#pl.7.972b}
 At ex iis Cecilii verbis colligimus primo Galerium mortuum esse non quidem Nicomediae, sed posteaquam ad Serdicam, si anonymo Valesiano credideris, reversus fuisset. Secundo Licinium imperatorem ibi morienti Galerio astitisse, quippe qui illi ibidem commendatam uxorem et filium, inquit auctor noster (Cecil. cap. 35 et 36) , in manu tradidit. Tertio Galerium ex hac vita migravisse mense maio, cum novemdecim jam ab annis ac duobus insuper mensibus aut Caesar fuisset, aut Augustus et imperator. Nam Cecilius designat kalendis martiis anni haud dubie subsequentis futura illius vicennalia. Et certe in allata ab Eusebio (lib. VIII Histor. eccles., cap. 17) edicti ab eo, sicut paulo antea dicebamus, dati inscriptione haec legimus: Imperator XIX, Αὐτοκράτωρ ἐννέα καὶ δέκατον, id est, anno imperii decimo nono haud dubie inchoato. Ubi autem scriptum ab anonymo Valesiano legimus: Imperavit annos XVIII, ibi haud immerito jure subaudiendum plenos atque perfectos. Nec alia quoque videtur esse Aurelii Victoris sententia, ubi annos, quibus vel Caesaris, vel Augusti dignitate potitus est, sic distinxit: Huic quinquennii imperium, Constantino annuum fuit; cum sane uterque potentiam Caesarum annos tredecim gessissent. Quinque autem et tredecim anni decem et octo conficiunt. In Eusebii tamen Chronico scriptum legimus: Galerius Maximianus vicesimo primo imperii sui anno moritur. Sed fortasse librarius erravit numeros describendo, aut auctor Chronici primum et ultimum annum, quamvis plane imperfectum numeravit. At clarius sane in eodem Chronico funesta Galerii mors anno Christi 311, et a peritioribus chronographis anno superiore 310 consignatur.
 
 
-[0972D] {#pl.7.0972d}
+[972D] {#pl.7.972d}
 Filium porro ex concubina Galerius susceperat, qui Candidianus nuncupatus est. Valeria autem, ejusdem Galerii uxor, de qua nos plura diximus, cum sterilitatis morbo laboraret, eum postea adoptavit. Jam vero is nonum aetatis suae annum attigerat, cum Diocletianus anno 305 deposuit imperium. Tunc autem pater ejus decreverat illum, post acta imperii sui vicennalia, in locum suum substituere, ac creare imperatorem. Verum hoc ipso tempore ille miserabili, sicuti mox enarravimus, morte interiit. Animam itaque agens, cum nihil amplius facere posset, hunc Candidianum, uti dictum est, commendavit Licinio, et in manus tradidit.
 
 
-[0973A] {#pl.7.0973a}
+[973A] {#pl.7.973a}
 Post haec Candidianus venit Nicomediam, ubi ab eodem Licinio in honore haberi videbatur, sibique tunc despondit septennem Maximini filiam. Verumtamen simulato Licinii favori nimium confisus, ab eo, cum nihil tale metueret, occisus est. Caeterum qui hujus Candidiani mentionem fecerit, vix sane alium, praeter Cecilium nostrum, reperias scriptorem. Penes igitur hunc solum fides erit, donec alius horum testis aut sponsor proferatur.
 
 ### CAPUT XIII.
@@ -1899,243 +1898,243 @@ De Severo et Maximino imperatoribus.
 ### ARTICULUS PRIMUS.
 
 
-[0973B] {#pl.7.0973b}
+[973B] {#pl.7.973b}
 ARTICULUS PRIMUS.
 Quae fuerint Severi patria et vitia: a quo et quomodo Caesar ac deinde Imperator creatus sit, quove mortis genere, post obsessam Romam a suis desertus, vitam finierit, et de Severiano ejus filio.
 Observatum a nobis fuit quomodo Galerius Severum Illyriciorum, ut ait Aurelius Victor, indigenam, Diocletiano Caesarem creandum proposuerit. Verum is ipsemet Diocletianus illum primo quidem rejecit, utpote saltatorem, inquit Cecilius, temulentum, ebriosum, cui nox pro die, et dies pro nocte. Nec immerito sane. Nam is, teste Anonymo Valesiano, erat ignobilis et moribus et natalibus, ebriosus, et hoc Galerio amicus. Nemo itaque mirabitur si Galerius vir, uti vidimus, improbissimus, hunc sibi simillimum et amicum habere et Caesarem creari voluerit.
 
 
-[0973C] {#pl.7.0973c}
+[973C] {#pl.7.973c}
 Qualemcumque tamen Diocletiano rationem attulit, ut nuncupationi ejus assentiretur. Palam enim et asseveranter dixit illum imperio esse dignum; quoniam militibus fideliter praebuit, id est, ut quidam arbitrantur, fideliter praebuit argentum et stipendia, aut alia, quae Galerius ipse militibus distribuenda illi tradiderat. Sed ubi, quaeso, hoc verbum praebuit, ita solum invenies. Nonnulli igitur rescribendum volunt praefuit, faciliori quidem, ac meliori sensu, sed sine auctoritate. Quidquid sit, Galerius, huic rationi plane diffisus, continenter adjecit se eumdem Severum ad Maximianum Herculium jam misisse, ut ab illo purpura Caesaris indueretur. Quod quidem Mediolani factum est. Quapropter cum Diocletianus hoc impedire amplius non posset, purpuram, uti diximus, et imperium Nicomediae deposuit, ac Severum illum atque Maximinum fecit Caesares. Narrat autem Eutropius (lib. X Brev.) , sicut et alii, tunc Galerium Italiam Severo regendam dedisse; hisque suffragatus est Socrates (lib. I Histor. eccles. cap. 2) , qui tamen in hoc ab Eutropio discrepat, quod hic dixerit Galerium in Italiam abiisse, Eutropius vero eum remansisse in Illyrico.
 
 
-[0973D] {#pl.7.0973d}
+[973D] {#pl.7.973d}
 At Galerius postquam Diocletianum, si auctori nostro (Cecil. cap. 20) fides habeatur, et Maximianum Herculium imperio cedere coegit, in mente tum habuerat, exactis vicennalibus suis, sive post vicesimum imperii sui annum, Severum pro se substituere imperatorem. Sed ubi laureata, uti diximus, Constantini, cui pater moriens imperium tradiderat, imago allata fuit, tunc serio cogitavit eumdem Severum imperatorem Augustumque renuntiare, atque cum anteponere Constantino, utpote aetate minori. At ei haec in animo habenti nuntiatum est Maxentium praetorianorum militum, sicuti vidimus, factione appellatum fuisse imperatorem. Quamobrem Severo, confestim accersito, suis cohortationibus persuadet, ut recipiat imperium, et ad Maxentium, Romae commorantem, expugnandum proficiscatur.
 
 
-[0974A] {#pl.7.0974a}
+[974A] {#pl.7.974a}
 Galerii itaque voluntati Severus sine mora paruit, et cum exercitu accessit ad urbis illius muros. Sed ibi a militibus suis, uti Cecilius noster et incertus etiam panegyrici Constantino dicti auctor testificantur, desertus est, atque Herculio adveniente, sese dedit in fugam, ac cum paucis Ravennae inclusit. Veritus tamen ne eidem Herculio traderetur, vestemque et purpuram, inquit Cecilius (c. 26) (vel sicut in codice manuscripto habetur, vestemque purpuream) eidem, a quo acceperat, remisit, Herculio videlicet, qui illum, ut paulo ante dictum est, hac Caesaris purpura revera induerat. Verum turpi illa abdicatione nihil potuit aliud impetrare, nisi ut, venis incisis, leniter moreretur. Atque hunc Cecilius in modum perhibet Severum vitam cum imperio amisisse. Quid vero ea de re alii scriptum reliquerint, nunc, si placet, videamus.
 
 
-[0974B] {#pl.7.0974b}
+[974B] {#pl.7.974b}
 Primum ergo Eutropius narrat Severum Caesarem a Galerio missum, ut Romam et ibi Maxentium obsideret, sed suorum scelere desertum, Ravennam confugisse, ubi interfectus est. At Zozimus nulla Romanae obsidionis mentione facta, scribit eumdem Severum Caesarem a Galerio missum, ut Maxentio bellum inferret. Mediolano itaque, uti ille ait, cum Maurorum ordinibus profectus est. Sed eum accedentem Maxentius, qui majorem militum partem pecunia corruperat, cum facile vicisset, Ravennam bene munitam et magna alimentorum copia abundantem aufugit. Illuc vero cito accurrit Herculius, qui ubi cognovit inde Severum vi non posse ejici, illi sacramentis circumvento persuasit, ut inde Romam migraret. Sed in itinere, eoque in loco, quem Tres Tabernas vocant, positis a Maxentio insidiis captum, βρόχω τὸν τράχηλον ἀρτήσας, ἀνεῖλεν, inserta laqueo cervice necavit.
 
 
-[0974D] {#pl.7.0974d}
+[974D] {#pl.7.974d}
 Neque multum ab hac opinione recedit anonymus Valesianus, qui suam hisce verbis exposuit: Cum Severus adversus Maxentium jussu Galerii duxisset exercitum, « desertus a suis, fugit Ravennam. Pro Maxentio filio evocatus illuc venit Herculius, qui per perjurium Severum deceptum custodiae tradidit, et captivi habitu in Urbem perduxit, et in villa publica Appiae viae, tricesimo milliario, ad Tres videlicet Tabernas, custodiri fecit. Postea cum Galerius Italiam peteret, ille jugulatus est. » Videsne quantum isti a Cecilio, dissentiant?
 Magis itaque ipsi favere videtur Aurelius Victor, qui ait Galerium Armentarium, statim atque rescivit Maxentium factum esse Imperatorem, Severo Caesari, qui casu ad Urbem erat, praecepisse, ut in illum arma propere ferret. Verum « circum muros, » inquit, « cum (ille) ageret, desertus a suis, quos praemiorum illecebris » Maxentius « traduxerat, fugiens obsessusque Ravennae obiit. » In ipsius tamen Epitome scripto traditum legimus: « Severus ab Herculio Maximiano Romae ad Tres Tabernas extinguitur, funusque ejus Galieni sepulcro infertur, quod ab Urbe abest per viam Appiam millibus novem. » At qua, inquies, ratione Aurelius Victor eum Ravennae obiisse asserit, qui in ejusdem Epitome dicitur ad Tres Tabernas, tricesimo ab urbe milliario dissitas, occisus? Numquid hujus Epitomes scriptor ipsummet Aurelium, auctorem suum, corrigendum esse censuit? Nemini forsitan illud a vero prorsus abhorrere videbitur. Non enim semel ejusmodi compendiorum scriptores ea emendare conati sunt, in quibus auctores suos errasse existimabant.
 
 
-[0975B] {#pl.7.0975b}
+[975B] {#pl.7.975b}
 Variae porro hae opiniones inde forsitan exortae videntur, quod Severus, ab Herculio dolose ac perjurio Ravenna excitus, clam et mutato habitu ad Tres Tabernas, ubi paratae erant insidiae, perductus est. Atque id quidem quia paucis cognitum fuerat, alii eum Ravennae, alii alibi interfectum putaverunt. Neque alio fortassis ex fonte manavit altera scriptorum de mortis illius genere dissensio.
 Caeterum Severus filium reliquit, cui Severiano nomen fuisse perhibetur. Aetate vero jam robusta et adulta erat, cum Licinius Maximinum, eo, quod infra enarrabimus, praelio vicit ac profligavit. Severianus tamen hunc ex acie fugientem secutus est. At victor Licinius illum post ejusdem Maximini mortem capite damnavit, tamquam de sumenda, inquit Cecilius, purpura cogitasset, Licinii itaque mandato sistitur judicibus publicis, et lata ab eis sententia, illi tamquam laesae majestatis affectataeque purpurae convicto, caput abscissum est. Sed pergratum nobis facient, qui alios, praeter Cecilium, hujusce historiae confirmatores protulerint.
 
 ### ARTICULUS II.
 
 
-[0975C] {#pl.7.0975c}
+[975C] {#pl.7.975c}
 ARTICULUS II.
 De Maximini patria, vario nomine, parentibus, professione, ebrietate: quomodo scutarius, protector, tribunus, Caesar et imperator factus fuerit, ac quid sit campus Martius.
 
 
-[0975D] {#pl.7.0975d}
+[975D] {#pl.7.975d}
 Maximinus, quemadmodum Severus, Illyricorum, uti Aurelius Victor ait, indigena erat. Auctor vero noster diserte asseverat illum primo quidem nomine appellatum Daiam, sive potius Dazam, suaque professione fuisse pecuarium et Galerio affinem. Nec minus perspicue in Epitome Aurelii Victoris scriptum est: « Galerius Maximinus, sorore Armentarii progenitus, veroque nomine ante imperium Daza dictus . . . ortu quidem atque instituto pastorali. » ( Aurel. Vict. Epitom. ubi de Maxim. ) Non longo autem antequam Caesar fieret tempore mutatum fuerat illius nomen. Cecilius namque de illo Caesare nuncupando ibi adjecit: Quem recens Maximianus Galerius jusserat Maximinum vocari de suo nomine. In manuscripto autem codice Colbertino fere ubique habetur Maximianus, non Maximinus: sed aperto, inquit Baluzius, errore. Verumtamen in Eutropii Breviario et aliorum infra citandorum libris, scriptum est: Maximianus. Non solius itaque librarii error videtur, et eum ab aliquibus Maximianum, ipso Galerii praenomine, nuncupatum aliquando fuisse fatendum est.
 
 
-[0976A] {#pl.7.0976a}
+[976A] {#pl.7.976a}
 Ad ejus vero originem et professionem quod spectat, Aurelius Victor paulo ante laudatus, testatur illum ex sorore, uti dictum est, Armentarii progenitum, sed ortu etiam atque instituto fuisse pastorali, eodem videlicet atque ipse Galerius Armentarius. Cecilii autem nostri verbis mox citandis id stabilitur confirmaturque.
 
 
-[0976B] {#pl.7.0976b}
+[976B] {#pl.7.976b}
 Addit idem Victor illum fuisse vini avidiorem, quo ebrius ea imperabat quae postridie sobrius jubebat emendari. Scriptum quoque ab anonymo Valesiano legimus: « Igitur Galerius, » lege, aut subaudi Maximinus, « sic ebriosus fuit, ut juberet temulentus ea quae facienda non essent; a praefecto admonitus, constituerit ne jussa ejus aliquis post prandium faceret. » Eadem quoque refert Eusebius, qui caetera describit illius vitia, de quibus postea nos fusius agemus.
 Superius autem demonstravimus quomodo, quando et quo in loco Diocletianus, a Galerio, si Cecilio fides coactus, hunc Maximinum Caesarem creaverit. Tunc ergo « sublatus nuper a pecoribus et sylvis, » inquit Cecilius, « statim scutarius, continuo protector, mox tribunus, postridie Caesar, accepit Orientem calcandum et conterendum. Dicitur autem sublatus nuper a pecoribus et sylvis, » quia pecuarius, sicut jam animadvertimus, et rusticanus erat. Statim vero factus est scutarius. At scutarii erant milites, qui, ut narrat Zozimus, imperatorem stipare consueverant. De iis plura Ammianus Marcellinus, Gothofredus et Pancirolus, qui varias eorum scholas recensent.
 
 
-[0976C] {#pl.7.0976c}
+[976C] {#pl.7.976c}
 Exinde Maximinus continuo protector. Quinam autem protectores essent, his Honorius imperator explicat verbis: « Qui armatam militiam subeuntes, non solum defendendi corporis sui, verum etiam protegendi lateris nostri sollicitudinem patiuntur, unde etiam protectorum nomen sortiti sunt. » Vide, si lubet, Gothofredi in hanc legem commentaria, Valesii in Ammianum Marcellinum observationes, et Pancirolum a nobis jam laudatum.
 
 
-[0976D] {#pl.7.0976d}
+[976D] {#pl.7.976d}
 Statim vero atque Maximinus protector factus fuit, mox tribunus, uti ait Cecilius, renuntiatus est. Nemini autem latet varia fuisse tribunorum genera, nec dubium esse potest quin auctor noster Maximinum militum tribunum esse dixerit. At multa quidem de tribunis eorumque officiis, jam laudati a nobis Gothofredus et Pancirolus observarunt. Vopiscus autem nobis exhibuit exemplar epistolae Valeriani imperatoris, qua ad Mulvium Gallicanum, praefectum praetorio, haec scripsit in verba: « Miraris fortassis, quod ego imberbem Tribunum fecerim contra constitutum divi Adriani, sed non multum miraberis, si Probum cogitas, adolescentem vere probum. » Contra vero Galerius aut, si velis, impulsus ab illo Diocletianus fecit Maximinum tribunum adolescentem quemdam, sicut ait Cecilius (cap. 18) , semibarbarum, atque ita in manuscripto codice. Baudrius tamen legi mallet semibarbatum, quia Cicero juvenes vocat barbatulos. Recte quidem barbatulos, sed non semibarbatos. At Cecilius videtur Maximinum idcirco appellasse semibarbarum; quia nuper sublatus fuerat a pecoribus et sylvis, qui neque militiam, pergit ille, neque rempublicam sciret, jam non pecorum, sed militum pastor.
 
 
-[0977A] {#pl.7.0977a}
+[977A] {#pl.7.977a}
 Quamvis autem plane indignus esset, qui contra morem et instituta majorum ad hosce dignitatum gradus repente eveheretur; factus est nihilominus postridie Caesar, ait Cecilius, atque accepit Orientem calcandum et conterendum. Galerius quippe illum, uti Eutropius et Socrates narrant, praefecit Orienti, quem postea Gothis barbaris stipatus, quemadmodum Cecilius loquitur, ludibrio pessime in manuscripto codice indibria habuit.
 
 
-[0977B] {#pl.7.0977b}
+[977B] {#pl.7.977b}
 Praeterea Galerius huic semibarbaro homini, tantis dignitatibus contra statas leges aucto, primum, et Constantino Magno secundum Caesaris locum dedit. Verumtamen Licinio imperatore nuncupato, tanta superbus ille Maximinus exarsit iracundia, ut se Caesarem, et tertio loco nuncupari aspernatus, ad saniorem mentem nec legatis, nec precibus ejusdem Galerii potuerit umquam revocari. Tunc itaque Galerium poenituit illum fecisse Caesarem, sed frustra. Nam Maximinus illi postmodum rescripsit se in campo Martio, proxime celebrato, nuncupatum fuisse Augustum. Si alium hujusce nuncupationis testem desideres, tibi facile dabitur Eusebius, qui haec litteris mandavit: Postquam Licinius Augustus declaratus est: Ταῦτα Μαξιμῖνον δεινῶς ἐλύπει, μόνον Καίσαρα παρὰ πάντων εἰσέτι τότε χρηματίζοντα, ὃς δὲ οὖν τὰ μάλιστα τυραννικὸς ὢν. παραρπάσας ἑαυτῶ τὴν ἀξίαν, σεβαστὸς ἦν αὐτὸς ὑφ ἑαυτοῦ γεγονώς (Euseb. lib. VIII Histor. eccles., cap. 13) . « Quod quidem Maximinus aegre admodum tulit, qui hactenus Caesar dumtaxat ab omnibus appellabatur. Hic ergo prae caeteris tyrannico ingenio praeditus, Augustus a semetipso renuntiatus est. »
 
 
-[0977C] {#pl.7.0977c}
+[977C] {#pl.7.977c}
 Sed ibi locum non designat, in quo supremam hanc Augusti potestatem sibi arrogavit. Cecilius veronoster (cap. 32) diserte dixit: In campo Martio, proxime celebrato. Quis autem sit ille campus Martius, non minima inter eruditos contentione certatur. Existimant enim nonnulli eum sic appellari a multitudine hominum qui illuc aut muneris, aut venationis, aut ludorum causa confluebant. Alii phrasim esse illius temporis, qua significabatur dies solemnis, aut comitia, quibus creabantur consules. Quidam vero opinantur indicari diem solemnem, quo milites, sive exercitii, sive alterius rei causa in unum congregabantur. Alii tandem haec interpretantur de militaribus comitiis, quibus milites atque exercitus lustrabantur, quotiescumque imperator jubebat. Nobis vero si his omnibus nostras quoque conjecturas adjicere liceat, dicemus his verbis significari Equiria, quae festa erant sic cognominata ab equorum, ut ait Varro (Varr. lib. V de Ling. lat.) cursu. Eo enim, pergit ille, die currunt equi in campo Martio. Festus vero observat ludos esse quos Romulus Marti instituit per equorum cursum, qui in campo Martio exercebantur. (Fest. lib. de verb. Signif ad v. Equiria) . Prius autem Ovidius cecinit (lib. II Fastor. in fin.) : Jamque duae restant noctes de mense secundo, Marsque citos junctis curribus urget equos. Ex vero positum permansit Equiria nomen, Quae deus in campo prospicit ipse suo. Hi igitur ludi, quia Marti dicati erant, in campo Martio celebrabantur, exeunte Februario mense, uti non solum ab Ovidio, sed in antiquis etiam Kalendariis Romanis (Kalend. Roman. tom. VIII Antiquit. Roman.) notatum legimus. Nonne autem vero satis simile est Cecilii nostri verbis designari hunc Equiriorum diem, quo equi in campo Martio, cujus frequens apud Scriptores mentio, cursu exerceri solebant. Nobis porro his subjungere liceat Gregorii Turonensis (Gregor. Turon. lib. II histor. de Franc., § 29) tempore nomen campi Martii adhuc fuisse in usu. Hac igitur die Maximinus in campo Martio, qui in Aegypto, vel Syria, uti ex sequentibus Cecilii nostri (cap. 32, 33 et 36) verbis colligitur, situs erat, factus est imperator. Si quaeras quo anno, respondebimus anno 310, quia tunc Galerius decimum, uti ibidem scripsit Cecilius, et octavum imperii sui annum agebat. Anno autem subsequente 311, ille Sardicae, quemadmodum diximus, mortuus est.
 
 ### ARTICULUS III.
 
 
-[0978B] {#pl.7.0978b}
+[978B] {#pl.7.978b}
 ARTICULUS III.
 
 
-[0978C] {#pl.7.0978c}
+[978C] {#pl.7.978c}
 Quomodo Maximinus post Galerii mortem in provincias invadere molitus, pacem cum Licinio fecerit, ac sustulerit indulgentiam Christianis communi tutelo datam, cur sacerdotes maximos, candidis chlamydibus ornatos, ubique constituerit jusseritque Christianorum mutilari membra, et venalia omnia animalia a sacerdotibus ethnicis immolari.
 Ubi primum de Galerii morte nuntius Maximino allatus est, tum ille protinus advolavit, ut provincias et omnia ad fretum usque Chalcedonicum sibi vindicaret. Ingressus itaque in Bithyniam, ad captandam populi benevolentiam, censum illico sustulit. Tum deinde cum oborta esset inter illum et Licinium discordia, pene ad arma ivere. Sed certis conditionibus foedus et pax in eodem freto Chalcedonico, seu Thracio aut Bosphoro cum utroque pacta est. Hujus autem pacis, quae postea rupta fuit, Eusebius meminit (lib. IX histor. eccles. cap. 10) .
 
 
-[0978D] {#pl.7.0978d}
+[978D] {#pl.7.978d}
 Securior inde factus Maximinus, reversusque in Orientem: In primis, ait Cecilius, indulgentiam christianis communi tutelo datam tollit, id est, sustulit facultatem quam Galerius, sicut paulo antea observabamus, jam moriturus christianis dederat aedificandi ecclesias, et suam profitendi religionem. Testatum vero Eusebius (lib. IX Histor. Eccles., cap. 1) facit Maximinum ausum quidem non fuisse huic edicto, quod tamen ipsi displicebat, palam refragari. Quapropter nulla deinceps hujus edicti habita mentione, judicibus ac praesidibus voce tantum prohibuit, ne Christianos vexarent amplius, idemque aliis faciendum significarent. Ibi autem ipse Eusebius nobis repraesentat epistolae hanc in rem a Sabino scriptae exemplar.
 
 
-[0979A] {#pl.7.0979a}
+[979A] {#pl.7.979a}
 At in Cecilii nostri textu corruptum putant nomen tutelo, et Baudrius illud et superius communi sic corrigendum arbitratur cum muri tutela, id est, potestate ecclesias intra urbium muros construendi. Quod quidem ille magno, sed casso et inutili labore probare contendit. Christianis quippe hoc ipso Galerii edicto facultas non solum ecclesias intra urbium muros aedificandi, sed suam quoque religionem ubicumque locorum palam ac publice colendi conceditur. Ad haec vero jubetur, ut nulla inde illis crearetur molestia, et in carceres conjecti ex iis emitterentur. Alii itaque legendum suspicantur communi titulo; quia auctor noster respicere videtur ad paulo ante memoratam imperatorum constitutionem, eorum nominibus, id est, communi titulo inscriptam. Nonnulli tandem scriptum a Cecilio putant communi tutela. Nec omnino forsitan inepte. Nam in manuscripto codice littera ultima, o pro a, quasi ex scribentis manu elapsa, priori litterae L, subjicitur. Huc accedit, quod in quibusdam codicis Theodosiani legibus scribitur, tutela publica, vel juris publicis tutela. Nonne autem inde colligi potest hoc nomen, a jurisconsultis aliisque usurpatum, a Cecilio nostro, qui de imperatoris lege Ioquitur, potuisse adhiberi. Expende, quaeso, et pronuntia quae ex his conjecturis vero tibi videatur similior.
 
 
-[0979C] {#pl.7.0979c}
+[979C] {#pl.7.979c}
 Porro autem Maximinus, ut hanc indulgentiam et pacem christianis indultam, ulla absque imperatorum invidia auferret, civitatum, ut ait Cecilius (c. 36) , subornavit legationes, quibus petebant ne intra civitates christianis conventicula sive ecclesias exstruere liceret: Ut quasi coactus, inquit auctor noster, sive ut in manuscripto codice habetur, ut suasu coactus et impulsus facere videretur, quod erat facturus. Et vero Eusebius (l. IX Hist. eccles., c. 2, 4, 7 et 9) , qui hanc christianorum pacem ab hoc tyranno, honestatis et bonorum omnium inimico, per sex tantum menses ferri non potuisse testatur, harumce postulationum mentionem haud semel fecit. Duas insuper epistolas transcripsit quibus ipsemet Maximinus eisdem postulationibus annuit, praecepitque christianos torqueri et excruciari.
 
 
-[0979D] {#pl.7.0979d}
+[979D] {#pl.7.979d}
 Praeterea vero ille « novo, inquit Cecilius (c. 36) , more sacerdotes maximos per singulas civitates et provincias singulos ex primoribus fecit, qui et sacrificia per omnes deos suos, » id est, omnia, ut alibi animadvertimus, illorum templa, quotidie facerent, darentque operam ne christiani fabricarent, supple ecclesias, nec publice aut privatim colerent, subaudi Deum suum, sed eos falsis diis sacrificare cogerent, aut offerent judicibus. Sed audias, velim, Eusebium ista sic enarrantem: Ἱερέας τε εἰδώλων κατὰ πάντα τόπον καὶ πόλιν, καὶ ἐπὶ τούτων ἑκάστης ἐπαρχίας ἀρχιερέα, τῶν ἐν πολιτείαις, ἕνα γέ τινα τὸν μάλιστα ἐμφανῶς διὰ πάσης ἐμπρέψαντα λειτουργίας μετὰ στρατιωτικοῦ στίφους, καὶ δορυφορίας ἐκτάσσων (Euseb., l. VIII Hist. Eccl., c. 14) . « Sacerdotes in singulis locis atque urbibus constituit, et archisacerdotem cujusque provinciae praefecit, eum qui cunctis muneribus egregie perfunctus esset, addito ei militari satellitio. » Postea vero fere eadem repetit: Ἱερεῖς δῆτα κατὰ πόλιν τῶν ξοάνων, καὶ ἐπὶ τούτοις ἀρχιερεῖς πρὸς αὐτοῦ Μαξιμίνου, οἱ μάλιστα ταῖς πολιτείαις διαπρέψαντες καὶ διὰ πασῶν ἔνδοξοι γενόμενοι καθίσταντο (Eusebius, lib. IX Histor. ecclesiast., cap. 4) . « Sacerdotes itaque simulacrorum in singulis urbibus, ac praeterea sacerdotes maximi ab ipso Maximino constituti sunt, ii maxime, qui in publicis functionibus obeundis summam gloriam prae omnibus retulissent. » Nonne autem ex his verbis haud jure immerito confici potest singulis sicut locis et urbibus, ita et provinciis constitutum a Maximino unum sacerdotem primarium, sive archisacerdotem, qui christianos ad impia falsis diis sacrificia facienda compelleret?
 
 
-[0980B] {#pl.7.0980b}
+[980B] {#pl.7.980b}
 Tum post haec Cecilius: Et eos utrosque, id est, archisacerdotes, tam provinciis, quam aliis locis et civitatibus praepositos, candidis chlamydibus ornatos jussit incedere. Nam ii purpureis, saltem ad sacrificandum, usos fuisse nobis Servius videtur insinuare suis in hoc Virgilii carmen observationibus: . . . . . Tyrioque ardebat murice laena. (Serv., in lib. IV Aeneid., v. 262.) Alibi vero annotat trabeam, seu togam, quae auguribus, ac Diali, vel Martiali sacerdoti communis erat, de cocco factam esse et purpura. Plura, si velis, lege quae ab Alberto Rubenio observata sunt.
 
 
-[0980C] {#pl.7.0980c}
+[980C] {#pl.7.980c}
 Maximinus itaque his sacerdotibus, qui alios ad diis sacrificandum cogerent, duas praerogativas et duo privilegia concessit, primo ut caeteris ubique praeessent, secundo ut incederent chlamydibus ornati candidis, quibus ab aliis omnibus distinguerentur. De aliis porro sacerdotibus videsis Gothofredi in codicem Theodosianum commentaria.
 Ne vero nimia in christianos saevitia alios imperatores irritaret, quamdam vir improbus affectavit clementiae speciem. Vetuit enim christianos occidi, sed eos debilitari jussit. Quocirca effodiebantur, inquit Cecilius, eorum oculi, amputabantur manus et pedes, naresque et auriculae desecabantur. Eadem quoque retulit Eusebius (l. I de Vita Constant., c. 58, et lib. VIII Hist. eccl., c. 12) , scriptisque mandavit excogitatum a Maximino novum hoc supplicii genus, quod alibi falsae tyrannorum humanitati ascribit. Cum primum vero data lege praecepit christianorum membra mutilari, tum statim innumeris propemodum viris, mulieribus et pueris effossus est dexter oculus, ac poplites ferro et cauterio debilitati sunt. In eorum autem numero centum et triginta idem Eusebius (de Martyrib. Palaest., c. 8) posuit his membris in Aegypto mutilatos. Plures postea Nicaeno concilio interfuerunt, qui haec Jesu Christi stigmata, ut loquitur Theodoretus, corpori suo impressa circumferebant. Paphnutius etiam unus fuit « ex illis, ait Rufinus, quos Maximinus, dexteris oculis effossis, et sinistro poplite succiso, per metalla damnaverat. » Eadem narrat apud Photium auctor Politiae SS. Patrum Metrophanis et Alexandri: sed in utriusque scriptis Maximianus legitur, non Maximinus.
 
 
-[0981A] {#pl.7.0981a}
+[981A] {#pl.7.981a}
 Interim tamen ab ea vexatione litteris Constantini Magni ille deterritus, ac dissimulare coactus, quotidiana in palatio suo sacrificia intermisit. Verum si quis christianus alicubi occurrisset, in mari occulte mergebatur. Eusebius vero alicubi declarat (l. VIII Hist. eccles., c. 8) Maximinum post indultam christianis pacem ostendisse animi sui perfidiam ac versutiam, nec Constantini et Licinii epistolis flecti potuisse, nisi postquam divina justitia eum persecuta est.
 
 
-[0981B] {#pl.7.0981b}
+[981B] {#pl.7.981b}
 Denique nequissimus ille homo, ut christiani nefandis gentilium superstitionibus polluerentur, primus voluit « ut animalia omnia, inquit Cecilius, (c. 37) , quibus vescebatur, non a coquis, sed a sacerdotibus ad aras immolarentur, nihilque prorsus mensae apponeretur, nisi aut delibatum, » id est, cujus particula diis oblata esset, « aut sacrificatum, aut perfusum mero. » Quae quidem jam a nobis superius enucleata explanataque sunt. At ibi praeterea manifestum Eusebii auctoritate fecimus missa fuisse a Maximino per singulas provincias edicta, quibus jubebat non solum ante publicas balneas collocari custodes, qui lavantes exsecrandis sacrificiis macularent, sed omnia etiam in foro venalia impiis libationibus inquinari, ut cuncti immolatis falso numini carnibus vescerentur.
 
 ### ARTICULUS IV.
 
 
-[0981C] {#pl.7.0981c}
+[981C] {#pl.7.981c}
 ARTICULUS IV.
 De immensis exactionibus ac tributis, quibus Maximinus omnes, tam gentiles quam christianos, penitus oppressit.
 Non in christianos tantum caeco furore inflammatus est Maximinus, sed in omnes etiam gentiles quos in ditione sua ac potestate tenebat. Cunctos enimvero novis planeque intolerandis oppressit exactionibus et tributis: « In caeteris quoque, » sicut Cecilius ait (c. 37) , « magistri sui similis. Nam si quid reliqui, vel Diocles, vel Maximianus, » videlicet Galerius, « reliquerunt, hic abrasit, sine ullo pudore auferens omnia. » Ibi forsitan legendum magistris suis, nimirum Diocletiano et Galerio, qui ibi nominantur. Nonnumquam enim librarii ultimam vocis alicujus litteram omittunt, tum praesertim cum alia sequitur ipsi similis. Nomen autem reliqui propter subsequens verbum reliquerunt, superfluere videtur. Jam vero ostendimus quanta Diocletianus et Galerius tributa exegerint. At Maximinus majore adhuc saevitia ea omnia abstulit, quae ab illis relicta fuerant.
 
 
-[0981D] {#pl.7.0981d}
+[981D] {#pl.7.981d}
 Debita quippe in futuros annos solvere cogebat, atque idcirco Horrea privatorum claudebantur, verba sunt Cecilii (c. 37) , apothecae obsignabantur, id est, cellae, in quibus non solum vina, uti hoc verbo saepius significatur, sed etiam fruges reservari solebant, claudebantur, muniebanturque sigillis, ne quis ex iis aliquid nisi pro imperatore auferret. Atque hinc fames, pergit Cecilius, agris ferentibus. Ita in manuscripto codice, ac bono quidem hoc sensu: quamvis agri multos fructus ferrent, homines tamen fame necabantur; quia Maximini satellites et vina cuncta, et fruges omnes, immani crudelitate auferebant, ut ea in fisci publici gratiam aliis in regionibus venumdarentur. Nonnulli tamen in textu Cecilii addiderunt particulam non, uncinis tamen inclusam, ante verbum ferentibus; ut sit haud dubie iste verborum Cecilii sensus: Nihil agricolis factum reliqui, quod serere ac metere deinceps possent, ac proinde agros nihil attulisse. Sed nihil sane sine certa auctoritate addendum textui, si alius, sicuti vidimus, bonus ex eo sensus possit exprimi. Caeterum narrat Eusebius (lib. IX Histor. eccles., cap. 8) post divulgatum ab eodem Maximino adversus christianos edictum insperatam contigisse famem, quam pestis subsecuta est. Sed eam tribuit imbribus et pluviis quae solito more per hybernum tempus non ceciderant.
 
 
-[0982B] {#pl.7.0982b}
+[982B] {#pl.7.982b}
 Prosequitur deinde Cecilius: « Armentorum ac pecorum greges ex agris rapiebantur ad sacrificia quotidiana, quibus eos adeo corruperat ut aspernarentur annonam, et effundebant passim sine delectu, sine modo, cum lites universos, quorum numerus ingens erat, pretiosis vestibus et aureis nummis expungerent omnia, gregariis et tyronibus argentum daret, barbaros omni genere largitionis honoraret. » Et haec quidem omnia transcripsimus, quandoquidem varii ibi animadvertuntur scribae errores; tametsi in manuscripto sic scripta sint, nisi quod legitur largitionibus pro largitionis, et quidem pessime. Quidam itaque restituendum suspicantur suos pro eos: deinde vero effunderent pro effundebant, aliqui aes effundebant. Tum postea pro lites quidam milites, alii satellites, nonnulli comites, alii divites. Denique pro expungerent unus expungeret; alter expleret, alius excoleret, nec deest qui emendari velit expungeret. Ex hoc autem vel solo exemplo disce quam foecunda sint hominum ingenia, cum tentant excogitare veram corrupti alicujus textus lectionem. Neque tamen certo affirmari potest utrum aliquis ex iis scopum adhuc attigerit. Quamlibet enim ex his emendationibus elegeris, vix inde clarum certumque sensum efficies. Quaerendus est igitur alius codex, ut omnia recte, si fieri potest, restituantur. Interim ut percipi possit Cecilii mens et sententia, animadvertendum est quatruplex ab eo distingui hominum genus. Primum eorum, quos Maximinus raptos ad quotidiana, uti dictum est, sacrificia, immolatis falso numini cibis sic corrumpebat et saturabat ut aspernarentur et effunderent annonam. Secundum genus erat praecipuorum militum, vel familiarium ejus, vel, si velis, assentatorum, quibus vestes pretiosas et aureos nummos erogabat. Tertium gregariorum et tyronum militum, quibus argentum largiebatur. Quartum denique genus barbarorum, quos idem Maximinus honorabat omni largitionis genere. Ex his autem ita observatis colligi potest hunc esse Cecilii nostri sensum. Maximinus largiebatur hisce omnibus singillatim hominibus ea omnia quae a nobis memorata sunt, et quae ille maximis immensisque tributis et exactionibus extorqueri praeceperat.
 
 
-[0983A] {#pl.7.0983a}
+[983A] {#pl.7.983a}
 Neque in animum, quaeso, inducas hanc a nobis gratis fingi interpretationem verborum Cecilii, quae certe nihil minus quam Lactantiana sunt. Nam illa haud prorsus inepte firmari stabilirique potest hisce Eusebii de eodem Maximino verbis: « Posthaec non unam dumtaxat urbem, aut regionem, sed universas provincias, imperio suo subjectas, auri, argentique, et pecuniarum exactionibus et indictionibus gravissimis, variisque subinde condemnationibus vexavit atque oppressit. Sed et locupletissimum quemque paternis avitisque spolians bonis, ingentes opes ac nummorum acervos, assentatoribus suis, τοῖς ἀμφ αὐτὸν κόλαξι (Rufinus) familiaribus suis ac satellitibus donabat . . . . . Ac milites quidem lascivia ac mollitie diffluere permisit. Praesides vero ac duces, perinde ac tyrannidis suae consortes, omni rapacitate atque avaritia grassari adversus provinciales praecepit. » Porro autem his omnibus, quae ab auctore nostro et Eusebio dicta sunt, enucleandis lucem aliquam praetulerunt, quae retulimus de Galerio, quem quidem, sicut et Diocletianum Maximinus, ut antea observatum est, imitatus ea omnia corrasit, quae uterque reliquerat. Postremo Cecilius addidit (cap. 37) omnia viventium bona ab hoc crudeli tyranno direpta fuisse, more clementium latronum qui videlicet tunc clementes videntur, quando aliorum bona, opes, et pecuniam, salva et incolumi eorum vita, diripiunt.
 
 ### ARTICULUS V.
 
 
-[0983C] {#pl.7.0983c}
+[983C] {#pl.7.983c}
 ARTICULUS V.
 De effraenata ac perdita Maximini libidine.
 Omnia, tametsi maxima, Maximini scelera superabat nequissima ac perdita libido. Quanta autem fuerit, si quaeras, respondet Cecilius (cap. 38) : Vincit officium linguae sceleris magnitudo. Quae quidem totidem sunt Lactantii in genuinis ejus operibus verba (Lactan. lib. VI div. Inst., cap. 23) . Non inde tamen inferas hunc librum ab eodem Lactantio fuisse compositum. Etenim non adeo insolitus et extraordinarius est hic loquendi modus, quin illum duo scriptores adhibere, vel unus ab altero desumere potuerit. Huc accedit, quod ab Lactantii stylo prorsus aliena sunt haec proxime antecedentia Cecilii nostri verba: « Et tamen his verbis exprimere pro indignatione sua non potest. Nam etiamsi ibi, ut quidam autumant, legeretur exprimi, non idcirco tamen Lactantianam dictionem efficient Quid enim significat pro indignatione, id est, stomacho et ira? Melius forsitan pro indignitate. Sed quis asserere audebit hanc esse veram Cecilii lectionem?
 
 
-[0983D] {#pl.7.0983d}
+[983D] {#pl.7.983d}
 Dicit autem ille effraenatam plane atque indomitam Maximini libidinem nullis posse verbis explicari. Cuilibet enimvero nobili feminae, aut virgini, cujus facies erat liberalior, pudicitiam eripuit. Patribus vero et maritis secedendum erat, ne raptum filiarum et uxorum suarum impedire crederentur. Verum feminae omnes prius per singulos artus inspiciebantur, Ne qua pars corporis, ait Cecilius (cap. 38) , regio cubili esset indigna. Suetonius autem narrat Antonium exprobrasse Octavio Augusto « conditiones quaesitas, id est stupra quaesita per amicos, qui matresfamilias, et adultas aetate denudarent, atque perspicerent tamquam Throanio mangone vendente. » (Sueton., lib. II de Octav. Caes., cap. 69) . Tum ergo raptae omnes feminae revera spoliatae sunt, atque inspecta earum membra, antequam raperentur. Vide, si lubet et vacat, scriptas in hunc Suetonii locum observationes. Si qua vero mulier Maximino sistenda, denudari detrectasset, in aqua mergebatur, quasi rea majestatis. Variis autem poenis crimen laesae majestatis olim vindicatum est, ac postea gladio, et bonis omnibus fisco addictis. Sed Maximinus pudicas illas mulieres submergi maluit.
 
 
-[0984B] {#pl.7.0984b}
+[984B] {#pl.7.984b}
 Turpissimum insuper ille morem induxerat, ut nemo sine ejus permissu duceret uxorem, et ipse unamquamque nupturam delibaret. At si Herodoto fidem tribuamus, idem mos apud Andyrmachidas, Africae populos, invaluerat. Quid multa? Maximinus ingenuas virgines imminutas servis suis donabat uxores. In manuscripto codice, quidquid aliqui causentur, scriptum reipsa est imminutas, id est, corruptas, nec amplius integras et intactas. Nam et Plautus cecinit: Neque pudicitiam meam mihi alius quisquam imminuit. Atque hoc verbum eodem sensu a Firmiano Lactantio accipitur.
 Sceleratissimi porro Imperatoris exemplum secuti sunt non solum ejus comites, qui suorum (ibi in manuscripto deest unum nomen, initio paginae amputatum, fortasse collegarum, aut aliquod simile) cubilia impune violabant; sed quilibet etiam pro libito rapiebat mediocrium filias. Parentibus vero recusantibus aut pereundum erat, aut si salvi esse vellent, cogebantur filias suas in matrimonium collocare barbaris, ejusdem Maximini stipatoribus, qui ei sese tradiderant. At si quaeras qui fuerint illi barbari homines, respondebimus scriptis quidem a Jornande proditum Gothorum auxilio Quinquegentianos ab Herculio, Parthos a Maximiano, et Narseum Persarum regem a Galerio, uti diximus, victos fuisse ac profligatos; verum auctor noster de Gothis haud dubie loquitur, quia ibidem subjunxit illos ex horum gente assumptos ab eodem Maximino stipatores suos, satellites et protectores. Denique vidimus quanta crudelitate nefarius ille homo Valeriam, Galerii imperatoris paulo antea viduam, propterea occidi jusserit, quia illicitas ejus nuptias constanter recusaverat.
 
 ### ARTICULUS VI.
 
 
-[0984D] {#pl.7.0984d}
+[984D] {#pl.7.984d}
 ARTICULUS VI.
 Cur et quomodo Maximinus bellum Licinio indixerit, victusque sit; quo etiam modo in Tauri montis angustias fugerit, ac deinde conatus fuerit sese Tarsi in Cilicia defendere ac tueri.
 
 
-[0985A] {#pl.7.0985a}
+[985A] {#pl.7.985a}
 Pacem cum Licinio Maximinus eo, quem superius exposuimus, modo fecerat. Verum ubi cognovit sororem Constantini, cui jam bellum indixerat, illi desponsatam fuisse, affinitatem hanc suspectam inde magis habuit, quod Galerii, uti prius diximus, impulsu Diocletianus eumdem Licinium, ipso postposito, creaverat imperatorem. Quamobrem foedus occulte, quemadmodum antea quoque observatum est, pepigit cum Maxentio in omnibus, sicut ait Eusebius, ipsi simillimo. Cum autem postea rescivisset eum victum fuisse a Constantino, huicque victori datum a senatu primi imperatoris titulum, tanto exarsit dolore, ut inimicitias palam profiteretur. Et certe idem Eusebius memoriae prodidit illum tunc publica negotia indecore tractantem, atque singulari in imperii consortes insolentia inflatum, sibi in titulis et honoribus vindicasse primum inter eos locum, ac deinde desperatione insanientem, ictum cum Licinio foedus violasse, suscepto bello plane implacabili.
 
 
-[0985B] {#pl.7.0985b}
+[985B] {#pl.7.985b}
 Ubi itaque certior factus est nuptias Licinii cum Constantini Magni sorore celebrari, ac utrumque iis conficiendis esse occupatum, tum cito exercitum movit e Syria, festinatisque itineribus, primum in Bithyniam, ac trajecto dehinc freto Thracico, ad portas Bizantii venit. Verum saevientibus hyemis frigore, nivibus, et imbribus, exercitus ejus plurimum debilitatus est. Licinii autem milites promissis atque muneribus corrumpere frustra tentavit. Sed hi tamen auxilio destituti, ac paucitate sua diffisi, Byzantium, post undecim obsidionis dies, ei dediderunt. Tum dehinc Heracleam, quae primum Perinthus vocabatur, redegit in ditionem suam. Jam vero inde ad mansionem, ait Cecilius, millia decem et octo processerat, cum Licinius Adrianopolim, et inde ad secundam mansionem, totidem ab Heraclea millibus distantem, ivit illi obviam. Quia vero Maximinus septuaginta militum millia, et ipse triginta tantum millia habebat, eum potius morari, quam dimicare decreverat. At propiores sibi erant exercitus, nec praelium idcirco potuit amplius ab utroque declinari. Maximinus igitur tunc votum Jovi vovit ut, si victoriam cepisset (hac impropria locutione utitur Cecilius), statim extingueret Christianorum nomen. Contra vero Licinius, ut inferius dicetur, verum Deum precibus sibi ab angelo dictatis invocari jussit.
 
 
-[0985D] {#pl.7.0985d}
+[985D] {#pl.7.985d}
 Pridie autem kalendas Maii Maximinus castra movit, sibique invicem adversa fronte illius Liciniique exercitus obviam sic processerunt, ut solo quem Serenum vocant, sterili campo separarentur. Tunc de pace secum collocuti imperatores, eam Maximinus penitus rejecit. Ad manus igitur ventum est, atque Liciniani in hostes tanto impetu irruerunt, ut his ad internecionem caesis, ipse Maximinus, sumpta servili veste, fugere adactus fuerit. Atque ita hoc praelium a Cecilio nostro describitur. Zozimus vero narrat (Zozim. lib. II histor.) acriter utrimque pugnatum ἐν Ιλλυριοῖς, in Illyricis, ac primo quidem fractos superatosque apparuisse Licinii milites; sed redintegrata pugna, victum fugatumque Maximinum. Eusebius autem scribit (lib. IX Hist. eccl., cap. 10, et lib. III de vita Constant., cap. 58) eum daemonum auxilio militumque suorum multitudine confidentem, in certamen descendisse. Sed quia Dei ope ac subsidio plane destitutus erat, fusam deletamque fuisse majorem exercitus ejus partem, alteram vero se ad victorem contulisse. Saluti igitur suae consulere coactus Maximinus, sumpsit servilem habitum, ac, per agros et vicos sese occultando, vix tandem ex manibus hostium effugit.
 
 
-[0986A] {#pl.7.0986a}
+[986A] {#pl.7.986a}
 Vides itaque Zozimum in hoc ab Eusebio et auctore nostro discrepare, quod tradiderit Licinium primo conflictu visum fuisse a Maximino superari, alii vero caesos impune hujus milites, qui vix sese defendere ausi fuerant. Verumtamen Zozimus non id reapse factum asseverat, sed dumtaxat visum esse fortasse aliquibus tantum falso rumore deceptis. Quod autem adjecit praelium illud commissum esse in Illyricis, a quibus campus Serenus distare videtur, in hoc quidam illum erroris accusant. Sed hi fortassis animum non satis adverterunt varios assignari Illyrici limites; de quibus Strabonem et Appianum a nobis jam citatos adire poteris. (Strab., lib. VII Geograph., Appian. de Bel. Illyric.)
 
 
-[0986B] {#pl.7.0986b}
+[986B] {#pl.7.986b}
 Porro autem Maximinus fuga elapsus, una nocte, ait Cecilius (cap. 47) , et una die Nicomediam alia nocte, id est, intra quatuor circiter et viginti horarum spatium pervenit, cum locus praelio, hoc est, campus Serenus, abesset millia centum sexaginta, sive tres ut minus supra quinquaginta leucas, si tria millia unam leucam conficiant. Si geographis autem credamus, illud iter adhuc longius est. At certo asseri nequit quae fuerit Cecilii leucas et millia computandi ratio, vel utrum librarius in numeris, tametsi integris, describendis non erraverit. Utut sit, Cecilius plane significat summam fuisse Maximini fugientis festinationem, ac longissimum profecto iter ab illo paucis horis peractum. Neque est tamen quod id prorsus mireris; nam timor, ut aiunt, alas fugienti addiderat.
 
 
-[0986C] {#pl.7.0986c}
+[986C] {#pl.7.986c}
 Nicomediae vero ille uxorem, filios, paucosque ex palatio comites raptim secum duxit, atque in Cappadocia collectis militibus, resumpsit imperatoris vestem. Ibi autem Cecilius innuere videtur Maximinum fugisse usque ad Cappadociae fines, ubi scilicet ea Tauro monte a Cilicia disterminatur. Posthaec enim narrat quomodo Licinio adventante, Maximinus qui aliquamdiu in Cappadocia remanserat, hinc rursus fugerit in ejusdem Tauri montis angustias. Munimentis autem et turribus ibi fabricatis, iter Licinio obstruere quidem connisus est: Verum inde dextrorsum, verba sunt Cecilii, in manuscripto autem codice detorsum, forte detrusus, aut depulsus, postremo confugit Tarsum, Ciliciae videlicet urbem, in quam per Tauri montis fauces aufugerat.
 
 ### ARTICULUS VII.
 
 
-[0986D] {#pl.7.0986d}
+[986D] {#pl.7.986d}
 ARTICULUS VII.
 
 
-[0987A] {#pl.7.0987a}
+[987A] {#pl.7.987a}
 De funesta Maximini morte, ac quamdiu regnaverit, quove anno mortuus sit.
 Nihil sane Maximino profuit Tarsum confugisse. Nam ibi a Licinio terra marique obsessus, rebusque omnibus desperatis, hausit venenum. Sed antea vir, ut jam diximus, plane ebriosus, capite damnatorum exemplum, quod Zenodotus et Suidas ab Erasmo citati memorant, secutus, cibo se et vino ingurgitavit, quo primum vis veneni repercussa est. Verum ubi illud in praecordia ejus penetravit, tantis doloribus fuit excruciatus, ut per dies quatuor insana rabie percitus, terram manibus effossam devoraverit. Parietibus vero caput impegit tanto impetu, ut oculi de loco suo exsilierint. Amisso autem visu, Deum tandem videre coepit, candidatis ministris, ait Cecilius (cap. 49) , de se judicantem. Aliqui ibi subaudiri volunt verbum circumdatum, alii particulam cum, hisque verbis, candidatis ministris, angelos significari. Nonne vero Cecilius potius collineavit ad candidatorum ordinem, qui senatorius erat, et ex quo candidati quaestores et praetores eligebantur. Unde sensus Cecilii erit, tunc visum a Maximino Deum, qui per suos ministros albis, sicut candidatorum ordo, vestibus indutos, sententiam in eum ferebat. De illo autem candidatorum ordine in variis codicis Theodosiani legibus mentio fit, in quas videndae Gothofredi observationes, et Panciroli in dignitatum notitiam. Quidquid porro de hisce candidatis statuatur, certe Maximinus frustra imploravit veri Dei Christique Domini clementiam. Eo quippe detestabili genere mortis nocentem, ita loquitur nec semel quidem Cecilius noster, id est, nefarium et execrandum spiritum efflavit.
 
 
-[0987C] {#pl.7.0987c}
+[987C] {#pl.7.987c}
 Si quis vero requirat quid alii scriptores de ejusdem Maximini morte litteris prodiderint, ex Eutropio primum discet illum, res novas molientem, Licinio bellum in Orientis partibus intulisse, et vicinum exitum repentina morte praevenisse Tarsi in Cilicia. Zozimus vero scribit illum a Licinio, sicuti diximus, victum per Orientem venisse in Aegyptum (quod quidem creditu difficile) et tandem obiisse Tarsi, ἐν Ταρσῶ τελευτᾶ. Brevius Aurelius Victor dixit eum apud Tarsum periisse, et in Epitome adjecit morte simplici. At Hieronymus (Hieronym. in cap. XIV Zachar., vers. 12) , ubi de persecutorum mortibus disputat, ex iis quosdam fuisse testatur, quorum oculi contabuerint. Quem autem his verbis alium clarius designabat, quam huncce crudelissimum Maximinum? Nam praeter auctorem nostrum Chrysostomus ( lib. de S. Babyl., cont. gent. ) hunc ipsum nominatim appellando, unum ex iisdem tyrannis esse tradit qui miserabili morte interierunt, et cujus pupillae suo exsilierunt ex loco. Eadem quoque Epiphanius memorat (lib. de Pond. et Mens., § 20) , sed in textu ejus, sicut et Zozimi, Maximianus pro Maximinus legitur.
 
 
-[0987D] {#pl.7.0987d}
+[987D] {#pl.7.987d}
 Verum haec fusius ab Eusebio descripta sunt (lib. IX Hist. eccles. cap. 9; et lib. II de Vita Const., cap. 58) . Manifestum siquidem ille facit eumdem Maximinum, postquam praelio fusus in fugam sese dedisset, legem, quam ille integram retulit, pro Christianis sancivisse, ac magna quidem, sed mitiore, quam merebatur, poena mulctatum. In secundo namque praelio, haud dubie prope Tarsum, domi se occultavit, et plaga coelitus percussus, tantis totius corporis arsit doloribus, ut pronus humi volutaretur. Fame autem et occulto quodam igne divinitus immisso adeo contabuit, ut nudatis macie ossibus pristinam plane amiserit formam et speciem. Demum scelera sua confessus, mortemque advocans, exhalavit animam. Atque ita quidem Eusebius hunc extremum Maximini morbum, funestamque illius mortem describit, qui nullam tamen veneni, quod Cecilius ab illo haustum asseverat, fecit mentionem. Expende autem, quaeso, utrum dici possit hoc ab eo idcirco praetermissum; quia ipsi incompertum fuerat, aut si cognoverit, persuasum forsitan habebat Maximinum, potato veneno, tamquam occulto igne divinitus immisso, extinctum et necatum.
 
 
-[0988B] {#pl.7.0988b}
+[988B] {#pl.7.988b}
 Caeterum citatus a nobis Aurelius Victor asseverat miserum hunc imperatorem periisse post biennii Augustum imperium: in Epitome vero: « Caesar quadriennio, dehinc per Orientem Augustus triennio fuit. » In alterutro, uti vides, loco erratum est. At Cecilius noster perspicue edixit primum Maximini cum Licinio praelium commissum fuisse, cum ille kalendis maii octavum imperii sui annum impleret. Postea vero Tarsum, uti dictum est, fugit. Aliquot igitur inde elapsis mensibus, forte circa mensem Augustum ibidem mortuus est, anno Christi, ut quidam putant, 312, alii 314, alii tandem, sicuti verisimilius videtur, anno 313. Nos vero jam animadvertimus illum a Diocletiano purpura Caesaris indutum kalendis maii anno 305, et anno 310 Augustum imperatorem in campo Martio nuncupatum, si tamen Cecilio nostro, uti supra diximus (Hoc cap., art. 2) , fides habenda sit. Nam recentiores existimant illum ab anno 307, alii vero 308, renuntiatum fuisse imperatorem; quam quidem supremam dignitatem per annos quinque et amplius ad mortem usque obtinuit.
 
 ### ARTICULUS VIII.
 
 
-[0988C] {#pl.7.0988c}
+[988C] {#pl.7.988c}
 ARTICULUS VIII.
 De Maximini uxore et liberis, ac funesta eorum morte.
 
 
-[0988D] {#pl.7.0988d}
+[988D] {#pl.7.988d}
 Observatum a nobis jam fuit Maximinum e praelio fugientem venisse Nicomediam, unde uxorem ac liberos, ibi antea relictos, secum adduxit, habuitque fugae suae comites. Planum quoque fecimus quonam modo nefarius ille imperator hanc ipsam uxorem suam, ut Valeriam post Galerii viri sui mortem duceret, repudiare voluerit. Mentionem autem Eusebius facit (lib. I Hist. eccles., cap. II) plurium Maximini liberorum quos imperii titulorum et imaginum participes fecerat. Sed eo, quemadmodum enarravimus, mortuo, Licinius, a quo victus est, jussit illos omnes interfici. Addit autem iis ita extinctis, tam ipsorum quam impii eorum parentis imagines fuisse confractas et obliteratas. Atque haec quidem nec plura de iis Eusebius memoriae mandavit.
 
 
-[0989A] {#pl.7.0989a}
+[989A] {#pl.7.989a}
 Verum auctor noster, longius progressus, plures quidem alicubi memorat Maximini filios, alibi vero: « Ipsius, » inquit (cap. 47) , « Maximini filium suum maximum, agentem in annis octo, et filiam septennem extinxit » Licinius. « Sed prius mater eorum in Orientem praecipitata est. » Quaedam autem in hoc textu menda esse opinantur. Etenim nonnulli putant sublatam ibi vocem suum, alii legendum filium natu maximum, vel filium tum maxime, alii denique filium in Cilicia. Veremur tamen ne citata ipsiusmet Cecilii nostri atque etiam Eusebii verba non satis attenderint. Plures enimvero uterque notat Maximini liberos, quos Eusebius imperii, uti mox dicebamus, ab eo, dum viveret, consortes factos testificatur. At Cecilius noster (Cecil. cap. 47 et 50) , etsi priori loco plures etiam Maximini liberos memoret, secundo tamen loco unum tantummodo nominat, eumque octennem, ac septennem filiam, ambosque Licinii jussu occisos. At ubique ille penitus siluit utrum hic Maximini filius a patre suo aut imperator, aut saltem Caesar nuncupatus fuerit. Si autem octennis caeteris ejus filiis major natu dicatur, cui credibile fiet alios aetate longe minores vel imperatores, vel Caesares ab illo, sicut ait Eusebius, creatos fuisse?
 
 
-[0989B] {#pl.7.0989b}
+[989B] {#pl.7.989b}
 Numquid autem responderi potest hunc Maximini filium ab auctore nostro appellari Maximum non suam propter aetatem, sed quia proprium erat illius nomen? Sed fac, si velis, haec omnia esse vera. At quam, amabo te, ob causam nunc Cecilius (cap. 50) hujus tantum meminit, non vero aliorum Maximini filiorum quos Eusebius Licinii mandato interfectos esse denuntiat? Nonne Cecilii nostri in hoc libro, uti animadvertimus, propositum fuit palam omnibus facere tyrannos, qui Christi Ecclesiam tanto furore vastaverunt, debitas aequissimo Dei judicio poenas ita pependisse, ut nulla eorum stirps aut radix remanserit? Cur ego unius tantum facit mentionem, atque alios omittit quos Eusebius Licinii mandato necatos fuisse asseverat?
 
 
-[0989C] {#pl.7.0989c}
+[989C] {#pl.7.989c}
 Neque dixeris plures Maximini liberos a Cecilio memorari, videlicet illius filium ac filiam, qui eodem Licinio jubente trucidati sunt. Nam Eusebius de iis Maximini liberis loquitur, quos ille fecerat imperii sui participes. Sed id de illius septenni filia dici nequaquam potest. Perpendas igitur velim quomodo Cecilius secum, et cum Eusebio reconciliari queat. Quod si errorem hunc in illius, qui librum ejus transcripsit, imperitiam aut negligentiam rejiciendum contendas, doce nos, quaeso, quo tandem modo hic error corrigendus sit.
 
 
-[0989D] {#pl.7.0989d}
+[989D] {#pl.7.989d}
 Quod autem ad uxorem Maximini imperatoris spectat, illa in Orientem, sicuti ait noster Cecilius, in quo plures feminas ille mergi jusserat, praecipitata est. At quidam arbitrati sunt ibi in illius textu legendum non quidem Orientem, sed Orontem. Magnus siquidem Syriae fluvius est, qui saepe apud geographos aliosque scriptores Orontis nomine nuncupatur. Sed haec emendatio aliis inutilis fortasse videbitur. Ab Hegesippo enim (lib. III de Excid. Hierosol. cap. 13) et Isidoro ejus sequace (lib. XIII Origin. cap. 21) de hoc ipso flumine scriptum legimus: De originis suae tractu Orientem huncce fluvium appellaverunt.
 
 ### CAPUT XIV.
 
 
-[0990A] {#pl.7.0990a}
+[990A] {#pl.7.990a}
 CAPUT XIV.
 De Licinio imperatore.
 
@@ -2144,27 +2143,27 @@ ARTICULUS PRIMUS.
 De Licinii patria, parentibus, vitiis, ejusque cum Galerio familiaritate; utrum ab eo Caesar simul et imperator factus sit, ac Galerius moriens ei conjugem suam et filium in manus tradiderit.
 
 
-[0990B] {#pl.7.0990b}
+[990B] {#pl.7.990b}
 Licinius Dacia, teste Eutropio, atque etiam Socrate, eaque nova, ut Anonymus Valesianus ait, oriundus erat: sed vilioris, sicut ille ibidem addidit, originis. Et certe Aurelius Victor memoriae prodidit illum ortum esse ex genere agrariorum et rusticantium. Narrat autem Cecilius noster hunc Galerii imperatoris fuisse « veteris contubernii amicum, et a prima militia familiarem, cujus consiliis ad omnia regenda utebatur, » vel sicut Zozimus et Socrates aiunt (Zozim. lib. II Histor.; Socrat. loc. cit.) , veterem amicum, familiarem, et contubernalem, ac tandem, sicut memorat Eutropius, notum ei, et antiqua consuetudine, et strenuis in bello, quod adversus Narsen gesserat, laboribus atque officiis acceptum. Eam itaque ob causam Galerius volebat quidem illum ad supremum imperii fastigium provehere; sed noluit primo eum Caesarem facere, verba sunt Cecilii, ne filium nominaret; ut postea in Constantii, quem brevi moriturum sperabat, locum nuncuparet Augustum et fratrem. Mos enim erat, ut Caesares ab imperatoribus et Augustis filii, quemadmodum imperatores ab iisdem imperatoribus fratres vocarentur.
 
 
-[0990C] {#pl.7.0990c}
+[990C] {#pl.7.990c}
 Pauca ac fere nihil de Licinii vitiis auctor noster litteris mandavit, sive quia ea non noverat, sive potius quia tacenda esse duxit. Nam hujus non secus ac Constantini Magni, uti ille tradidit, studio, opera et pietate religio christiana in pristinum statum restituta, de tyrannis mirabilem plane egit triumphum. Huc accedit quod huic libro Cecilius finem imposuit post datum ab eodem Licinio in christianorum gratiam edictum, et antequam eos persequi ac vexare coepisset. Nonne igitur vero satis simile est eum noluisse debitam eidem Licinio, quem praecipuum Ecclesiae liberatorem agnovit, tam praeclarum ob factum, commemoratis ejus vitiis, gloriam minuere?
 
 
-[0990D] {#pl.7.0990d}
+[990D] {#pl.7.990d}
 Verumtamen ille, uti mox diximus, fatetur hunc ipsum fuisse sceleratissimi Galerii amicum, familiarem et consiliarium. At haec amicitia, familiaritas, et consuetudo illi non magnae procul dubio laudi esse poterat. Alibi vero ab eodem Cecilio nostro dicitur in largiendo tenax. Sed hoc mitiori loquendi modo aliquid de avaritiae ejus vitio imminuere potius quam illud, prout par erat, arguere videtur. Nam et hoc et alia ejus vitia alii scriptores longe acrius insectantur. Audias velim anonymum Valesianum: « Scelere, inquit, avaritia, crudelitate, libidine saeviebat, occisis ob divitias pluribus, uxoribus eorum corruptis. » Testatum quoque Eusebius facit praeter nefariam hanc illius libidinem, nullum modum habuisse sordidam ejus parcimoniam, nec satiari potuisse habendi cupiditatem. Tantalico enim, inquit, quodam morbo laborans, tametsi immensa auri, argenti, et opum copia thesauros implevisset, ingemiscens adhuc de sua paupertate querebatur. Quin etiam scriptis Aurelius Victor tradidit ejus parcimoniam fuisse agrestem, et leviores ipsi visos insontium et nobiliorum philosophorum servili more cruciatus. At in sua Epitome his illum coloribus depinxit: « Avaritiae cupidine omnium pessimus, neque alienus a luxu venereo, asper admodum, haud mediocriter impatiens, infestus litteris, quas per inscitiam immodicam virus, ac pestem publicam nominabat, praecipue forensem industriam. »
 
 
-[0991B] {#pl.7.0991b}
+[991B] {#pl.7.991b}
 Ubi autem Galerius imperator cognovit Constantium, jamjam moriturum, Constantino filio suo imperium dedisse, tum summam imperatoris dignitatem eidem Licinio, tam arctis amicitiae vinculis sibi conjuncto tribuit. Jam vero superius patefecimus quomodo, qua in urbe, ac quibus praesentibus illum fecerit imperatorem. At in dubitationem eruditi homines adducunt utrum ille tunc Caesar tantum, an Caesar simul et imperator inauguratus fuerit. Nam Valesius olim arbitratus est eum anno 308 Caesarem, et anno 311 creatum imperatorem. Ea autem ad id asserendum ratione potissimum ducebatur, quod Galerius in edicto, paulo ante mortem suam conscripto, nullum ejusdem Licinii habuerit sermonem. Re tamen accuratius examinata, agnovit cum ex codicibus manuscriptis, tum ex Nicephoro nomen illius huic edicto revera fuisse inscriptum.
 
 
-[0991C] {#pl.7.0991c}
+[991C] {#pl.7.991c}
 Alii igitur opinantur ipsum aliquo saltem tempore renuntiatum Caesarem, priusquam Augustus crearetur. Alii vero arbitrantur ex Cecilio nostro colligi posse eum appellatum dumtaxat imperatorem. Diserte etenim ille asserit Galerium, sicuti paulo ante diximus, noluisse Caesarem illum renuntiare, ne filium appellaret. Sed quid impedit quominus Caesar et Augustus una et eadem, aut una et altera die factus fuerit? Enimvero jam observavimus Maximinum una die scutarium, protectorem, et tribunum; altera vero creatum fuisse Caesarem. Timendum itaque Galerio non erat ne ipsum tunc filium vocaret. Denique ea ratione Aurelius Victor et anonymus Valesianus, qui eum Caesarem factum dicunt, cum aliis facile conciliabuntur. Neque huic opinioni repugnant varia Maximiani Herculii, qui huic inaugurationi interfuit, itinera. Quamvis enim illa moram aliquam postulare videantur, vir tamen iste, imperandi avidissimus, summa diligentia et festinatione ea conficere potuit.
 
 
-[0992A] {#pl.7.0992a}
+[992A] {#pl.7.992a}
 Quidquid porro ea de re sit, fatentur peritiores critici Licinium anno 307, die 2 Novembris, imperatorem non sine maxima Caesaris Maximini invidia fuisse salutatum. Postea vero ille adfuit Galerio Sardicae, quemadmodum superius enarravimus, morienti, qui illi tunc conjugem suam et filium commendavit ac tradidit in manus.
 
 ### ARTICULUS II.
@@ -2172,90 +2171,90 @@ ARTICULUS II.
 De Licinii et Maximini discordia, et pace facta; de ejusdem Licinii cum Constantia Constantini Magni sorore sponsalibus et nuptiis, de rupta dehinc eum inter et Maximinum pace, de illorum praelio, et precibus ab Angelo, quidquid Tollius dixerit, Licinio dictatis et insigni illius victoria.
 
 
-[0992B] {#pl.7.0992b}
+[992B] {#pl.7.992b}
 Post Galerii mortem orta est Licinium inter et Maximinum tanta discordia, ut ad arma pene venerint. Sed pacem certis conditionibus, uti animadvertimus, in freto Thracico pepigerunt, ad breve nihilominus exiguumque tempus duraturam. Maximinus siquidem, qui ferre non poterat illum ita sibi fuisse praelatum, ubi intellexit Constantiam, Constantini Magni sororem, ei desponsam esse, in animum induxit illos hac affinitate contrase devinciri. Suspicionem porro auxerunt nuptiae, anno, uti putant, 313, celebratae Mediolani, quam in urbem Licinius a Constantino arcessitus fuerat. Scriptum quippe in Aurelii Victoris Epitome legimus: « Constantinus sororem suam Constantiam Licinio Mediolanum accito conjungit. » Nec immerito prorsus jure Maximinus hanc affinitatem suspectam habuit. Nam Constantinus, uti narrat Zozimus, Μεταπεμψάμενος, Λικίνιον ἐν τῶ Μεδιολάνω, κατεγγυᾶ τὴν ἀδελφὴν τούτω Κωνσταντίαν, ἣν καὶ πρότερον αὐτῶ δώσειν ὑπέσχετο, τῆς πρὸς Μαξέντιον δυσμενείας κοινωνὸν ἔχειν βουλόμενος. (Zozim. lib. II Histor.) « Licinio Mediolanum accersito sororem Constantiam in matrimonium tradidit, quam et antea se daturum promiserat, cum eum sibi socium contra Maxentium hostem adjungere vellet. » Si quem vero alium praeterea testem desideres, anonymum Valesianum protinus tibi dabimus, cujus haec de iisdem nuptiis et foedere sunt verba. « Cum recepisset Italiam Constantinus, hoc Licinium foedere sibi fecit adjungi, ut Licinius Constantiam, sororem Constantini, apud Mediolanum duxisset uxorem. »
 
 
-[0992D] {#pl.7.0992d}
+[992D] {#pl.7.992d}
 Itaque Maximinus, cujus occultum cum Maxentio foedus jam annotavimus, statim atque certior factus est illos ambos imperatores nuptiarum solemnibus detineri, exercitum ex Syria, ut supra etiam retulimus, duxit in Bithyniam, et Byzantium, ac deinde Heracleam in deditionem redegit. Sed obviam ei venit Licinius, contractis, quantum poterat, copiis. Imminente autem praelio, Angelus ipsi, nocte quiescenti, precationem dictavit, qua recitata, victoriam obtineret. Discusso somno, eam jussit a notariis, quemadmodum ab auctore nostro exhibetur, integram describi, illiusque exemplar singulis dari militibus. Inde hi alacriores facti, antequam praelium in campo Sereno inirent, ter post imperatorem transcriptas preces fuderunt. Tum postea, cum Maximinus ad pacem ferri non potuisset, hostes tanto impetu adoriuntur, ut iis, sicuti diximus, ad internecionem deletis, Maximinus vix fuga elabi potuerit.
 
 
-[0993A] {#pl.7.0993a}
+[993A] {#pl.7.993a}
 Verum ibi nos medias veluti inter acies moratur Tollius. Audacter enim pronuntiat has preces, quemadmodum visam in somnio a Constantino crucem, nihil esse aliud quam stratagema, quo milites ad pugnam acrius accenderentur. Sed audacioris hominis impudens temeritas a Baudrio, ejusdem sectae viro, jure merito retunditur; nullam enim illius vanae conjecturae, et temerariae assertionis protulit rationem. Ad haec vero, quis nescit hujusmodi somnia non solum Josepho patriarchae aliisque piis hominibus, verum etiam ethnicis divinitus immissa in sacris Scripturis memorari? Fatendum tamen est altum esse scriptorum aliorum de hac precatione silentium. Sed idcirco tanquam dolus et stratagema temere explodi non debuit; et certe nemo negare potest non sine divini numinis auxilio reportatam fuisse a Licinio hanc de impiissimo tyranno Maximino tam insignem victoriam. Sed de his visis adhuc aliquid infra dicetur.
 
 ### ARTICULUS III.
 
 
-[0993B] {#pl.7.0993b}
+[993B] {#pl.7.993b}
 ARTICULUS III.
 De edicto quod Licinius pro restituenda christianae Ecclesiae pace publicavit.
 Licinius post victum eo, quo vidimus, modo Maximinum, magnam exercitus illius partem, quae ad eum confugerat, distribuit, Bosphorum transiit, venitque Nicomediam. Ibi autem primum immortales pro parta victoria Deo gratias egit. Tum deinde Litteras, ait Cecilius, sive edictum de restituenda christianae Ecclesiae pace jussit promulgari. Idibus autem Junii, id est, 13 hujusce mensis, tertioque tam ipsius, quam Constantini consulatu, hoc est anno Christi 313, illud datum fuit. Ab auctore autem nostro exhibetur, sicuti et ab Eusebio (Euseb. lib. X Histor. eccles., cap. 5) , qui illud ex Romana lingua in Graecam a se conversum fuisse declarat. At ibi praefixum illi breve exordium transcripsit, a Cecilio omissum. Nam iste ejus initium ab his tantummodo orsus est verbis quibus Constantinus et Licinius significant se Mediolanum convenisse, ibique plura, vel sicut apud Eusebium,πάντα ὅσα, quaecumque ad reipublicae bonum spectantia sollicite inquirendo, id in primis duxisse statuendum, ut unicuique potestas libera esset, quam vellet, religionem consectandi: « Quod quidem divinitas, » ait Cecilius (c. 48) , « in sede coelesti nobis atque omnibus, qui sub potestate nostra sunt constituti, placatum ac propitium possit existere. » At nemo non videt corrupta esse haec verba, nullumque iis sensum posse confici. Ex Eusebio itaque sic videntur corrigenda: « quod quidquid est divinitatis ac coelestis numinis, nobis . . . propitium possit existere: » Ὅπως, ὅ τι ποτέ ἐστι θειότης καὶ οὐρανίου πράγματος ἡμῖν εὐμενὲς εἶναι δυνηθῆ.
 
 
-[0993D] {#pl.7.0993d}
+[993D] {#pl.7.993d}
 Jubet ergo imperator ut nulli, quam voluerit, religionem amplectendi facultas denegetur: « ut possit summa Divinitas, » Imperatoris haec adhuc verba sunt, a Cecilio transcripta, ( « cujus religioni liberis mentibus obsequimur) in omnibus solitum favorem suum benevolentiamque praestare. » Quae autem uncinis inclusimus, in Eusebii textu non inveniuntur. Ab eo vero scriptum legitur τὸ θεῖον, divinum numen, pro quo Cecilius dixit, summa Divinitas, hisque verbis non Jupiter, ut quidam putant, sed is significatur, cujus summa est divinitas, id est, haud dubie verus supremusque Deus. Et id quidem ex allatis superioribus verbis colligi facile potest.
 
 
-[0994A] {#pl.7.0994a}
+[994A] {#pl.7.994a}
 Pergit Imperator: « Quare scire dicationem tuam convenit placuisse nobis, ut, amotis omnibus omnino conditionibus, quae prius scriptis ad officium tuum datis, super christianorum nomine videbantur, » ulla absque molestia hi religionem observent suam. Quidam vero ibi dignationem, non dicationem scribendum suspicantur, sed fustra. Nomen enim dicatio est titulus honoris, qui praesidibus et proconsulibus dabatur, uti patet non solum ex relatione Anulini apud Augustinum (Augustin. Epist. 88) , sed variis etiam Constantini Magni legibus, hoc circiter tempore promulgatis. Quae autem conditiones a Cecilio, hae αἱρέσεις haereses ab Eusebio vocantur. At fatetur Valesius obscuram esse hanc dictionem, qua tamen opinatur designari Judaeos, Samaritanos, Marcionistas, aliosque haereticos, quibus hac lege fidem suam sectari permittitur. Sed in quadam codicis Theodosiani lege scriptum vidimus, navalem haeresim, et in subsequente navalem functionem. At ibi haeresis nomen, non sectam aliquam a vera fide deficientem, sed functionem et munus significat. Quidquid porro de haeresis nomine, quo Eusebius graece reddidit latinam vocem conditiones statuatur, hoc ipso imperatoris edicto, conditiones sumi videntur suo naturali sensu pro dispositionibus et pactionibus, ad Christianos aliosque spectantibus, quae quidem in aliis rescriptis ad praesidem datis propositae antea fuerant, hocque edicto amoventur et abrogantur.
 
 
-[0994C] {#pl.7.0994c}
+[994C] {#pl.7.994c}
 Nonnulli praeterea existimant sequentia verba, nunc cavere . . . . . contendant, esse adhuc depravata, ac pro iis legendum, quae nugae, ac severae, alii, prorsus laevae, et a nostra clementia alienae videbantur. Emendationem autem hanc inde confirmare nituntur, quia graece ab Eusebio scriptum est: Ά τινα πάνυ σκαιὰ, καὶ τῆς ἡμετέρας πραότητος ἀλλότρια εἶναι ἐδόκει, quae prorsus sinistra, et a nostra mansuetudine aliena videbantur. Sed is qui hoc edictum e latino idiomate, uti dictum est, in graecum vertit, quaedam ibi explicationis causa, et παραφραστικῶς potuit adjicere. Dictu itaque difficile est quaenam vera sit Cecilii lectio, quando quidem ibi, sicuti et paulo post, aliquid videtur librarii oscitatione praetermissum. Itaque, donec alius codex emendatior inveniatur, id satis esse putamus, quod integer hujus edicti sensus ex Eusebio possit cognosci.
 
 
-[0994D] {#pl.7.0994d}
+[994D] {#pl.7.994d}
 Neque etiam promptum est indicare quaenam sint ea scripta, quae ibidem ad praesidem prius missa memorantur. Nonnullorum quidem opinio est designari legem a Maximino latam, postquam a Licinio victus fugatusque fuit, et quam Eusebius integram descripsit. Verum lex illa, post ejus fugam sancita, hoc Licinii edicto videtur posterior. Aliam igitur, ac fortasse deperditam ille Imperator denotavit. Quibusdam insuper visum est adverbium quantocius, ibidem usurpatum, non bonae esse latinitatis. Alii vero nos admonent illud a septimi Ecclesiae saeculi Scriptoribus adhiberi. Verum illos forsitan fugit eamdem dictionem in aliqua etiam inveniri Honorii imperatoris lege, quam eruditi anno Christi 395 latam esse annotarunt.
 
 
-[0995A] {#pl.7.0995a}
+[995A] {#pl.7.995a}
 Ad haec vero quidam suspicantur non solum corrupta, sed intellectu etiam difficilia esse ea verba, quae adverbium illud ita subsequuntur: « Quantocius reddant etiam vel qui dono erunt consecuti, si putaverint de nostra benevolentia aliquid, Vicarium postulent, quo et ipsis per nostram clementiam consulatur. » Aliqui enim ominantur pro etiam emendandum et jam, alii et ita; ac pro dono erunt, quidam dono fuerunt, alii dono erant; item pro putaverint, aliqui optaverint, alii addi volunt poscendum putaverint. Denique vicarii nomine quidam res restituendas, vel sicut jurisconsulti loquuntur, indemnitatem significari arbitrantur. Alii vero virum aliquem, qui judicis vel praefecti gerat vices, et damnum resarciendum definiat. Verum Eusebius haec clarius sic graece reddidit:Ε ἴ τινες κατὰ δῶρον τυγχάνωσιν εἰληφότες τοὺς αὐτοὺς τόπους, ὅπως εἰ τοῖς αὐτοῖς χριστιανοῖς τὴν ταχίστην ἀποκαταστήσωσιν οὕτως, ἢ οἱ ἢγορακότες τοὺς αὐτοὺς τόπους, ἢ οἱ κατὰ δωρεὰν εἰληφότες αἰτῶσί τι παρὰ τῆς ἡμετέρας καλοκαγαθίας, προσέλθωσι τῶ ἐπὶ τόπων ἐπάρχω δικάζοντι, ὅπως καὶ αὐτῶν διὰ τῆς ἡμετέρας χρηστότητος πρόνοια γένηται (Euseb. lib. X Histor. eccles., cap. 5) . « Si qui eadem loca dono acceperint, ut ea protinus christianis reddant. Quod si qui ea loca emerunt, aut donata acceperunt, aliquid a nostra clementia petere velint, ii praefectum, qui in illa provincia jus dicit, adeant, ut a nostra serenitate ratio ipsorum habeatur. » Si quis tamen contendat non satis a Graeco Eusebio perspectam fuisse latinorum verborum significationem, huic certe nisi id recte probaverit, potius exspectanda est Ceciliani textus ex alio codice emendatio, quam vanis aliquibus conjecturis indulgendum.
 
 
-[0995D] {#pl.7.0995d}
+[995D] {#pl.7.995d}
 In sanctionis hujus fine Imperator, quemadmodum ait Cecilius, praecipit insuper ut illa proferatur programmate praesidis, eoque munita in omnium notitiam veniat. Nulla tamen apud Eusebium hujus programmatis expressa mentio, sed ejusdem tantum legis ubique publicandae. Programmatis autem nomine indicatur tabula publice proposita, in qua describi debuit illud Licinii sive praesidis edictum, quo hic mandata imperatoris, in epistolis ad se missis tradita, debebant publicari. Denique Cecilius addidit: His litteris propositis, etiam verbo hortatus est, nimirum Licinius, ut conventicula, id est, christianorum, ut saepius diximus, ecclesiae, in statum pristinum redderentur. Quemnam autem hortatus est Licinius, nisi praesidem ad quem Cecilius has litteras directas fuisse antea dixerat? Ipsi itaque huic praesidi, Nicomediae tunc degenti, Licinius eas in manum dedit aut mitti praecepit.
 
 
-[0996A] {#pl.7.0996a}
+[996A] {#pl.7.996a}
 Caeterum auctor noster nos ibidem monitos esse voluit eo edicto finem impositum fuisse crudelissimae persecutioni, quam Diocletianus in christianos excitaverat. Totum vero, quo illa duravit, tempus ita ab ipso designatur: « Sic ab eversa ecclesia, usque ad restitutam, fuerunt anni decem, menses plus minus quatuor. » At quae, amabo te, ecclesia ibi memoratur, nisi Nicomediensis, quae Diocletianeae persecutionis initio eversa, post illud Licinii edictum restituta est? Nonne enim ille, uti vidimus, persecutionis illius initium orditur ab hujusce ecclesiae destructione? Inde igitur, hoc est, a septimo mensis Februarii die anni 303 quo diruta fuit haec ecclesia, ac Diocletianus ad christianos persequendos aggressus est, usque ad hoc Licinii edictum, anno 313, die 13 Junii datum, computantur anni decem, menses tres ac dies novemdecim. Sed Cecilius dicere maluit menses plus minus quatuor, minorisque momenti esse censuit dierum, supra tertium mensem elapsorum, numerum indicare.
 
 ### ARTICULUS IV.
 
 
-[0996B] {#pl.7.0996b}
+[996B] {#pl.7.996b}
 ARTICULUS IV.
 Quomodo Licinius Maximinum insecutus, ad necem sibi Tarsi in Cilicia consciscendam compulerit, ac summa rerum potitus, omnem superiorum tyrannorum stirpem, omnesque eorum liberos exstirpaverit, ubi in primis de Valerio.
 
 
-[0996C] {#pl.7.0996c}
+[996C] {#pl.7.996c}
 Nicomediae Licinius per aliquot dies, ac post latum superius edictum, commoratus, itineri sese postea cum exercitu suo ad insequendum Maximinum commisit. In Tauri autem montis faucibus, sicuti exposuimus, hic se validis propugnaculis ac turribus munierat. Sed inde a Licinio depulsus, Tarsum tandem confugit. Neque tamen ibi tutior fuit. Nam terra marique ab ejusdem Licinii exercitu obsessus, eam, de qua nos supra disseruimus, necem sibi inferre coactus est.
 Licinius itaque, summam rerum adeptus, reliquam tyrannorum, qui tanta inhumanitate in christianos saevierant, stirpem ac progeniem radicitus evulsit. Etenim in primis, inquit Cecilius, « Valerium, quem Maximinus iratus, nec post fugam quidem, cum sibi videret esse pereundum, fuerat ausus occidere . . . . necari jussit. » Ita plane in codice nostro manuscripto, et in prima hujus libri editione. Verum recentiores critici maxima profecto contentione secum de isto Valerio decertant. Quidam enim nullum tunc fuisse Valerium existimantes, opinati sunt depravatum fuisse ibi a librario Auctoris nostri textum, ac scribi debuisse, Valeriam quam, minime autem Valerium quem. Suspicantur autem hanc Valeriam esse Galerii imperatoris uxorem, quae post viri sui mortem oblatum sibi, uti diximus, Maximini imperatoris conjugium recusavit, atque idcirco ab illo in exilium, sublatis omnibus bonis, sociis, et famulis, missa per Syriae solitudines huc atque illuc erravit. Tam enimvero certum est, inquiunt, huic Valeriae iratum fuisse Maximinum, quam incompertum cui alteri irasci potuerit.
 
 
-[0997A] {#pl.7.0997a}
+[997A] {#pl.7.997a}
 Quod si objeceris mortem Valeriae a Cecilio postea describi, tibi respondebunt eam ibi quidem ab ipso attingi leviter, sed postea describi longe fusius, et magis enucleate. Nec absimili, sicuti aiunt, modo ibidem de Candidiani morte sermonem facit, de quo tamen adhuc vivo deinceps loquitur. Plures igitur his rationibus impulsi, aut quia eis, quis fuerit Valerius, ignotum erat, in textu Caecilii Valeriam quam ulla absque haesitatione scribi curaverunt.
 Alii contra magnis animis insurgunt, contenduntque retinendum esse Valerii nomen, nihilque in Caecilii textu mutandum. Persuasum quippe habent hunc esse Valerium Valentem, qui quodam in numismate graeco apud Goltzium appellatur, ΑΥΤ. Κ. ΠΟΥ. ΟΥΑΛΕ Ρ. OYALENC. CEB. E. A. Imperator Caesar Publius Valerius Valens Augustus, anno primo. Neque etiam dubitandi locum esse putant, quin is sit ipse de quo Aurelius Victor in Epitome scripsit. « Dehinc Licinius Augustus efficitur, parique modo Alexander apud Carthaginem imperator fit, similique modo Valens imperator creatur, quorum exitus iste fuit. » Tum namque continenter narrat Severi, Maximiani Galerii, Maximiani Herculii, Alexandri, et Maxentii exitum, sicque prosequitur: Valens a Licinio morte mulctatur. At ibi, inquiunt, Aurelius Victor mortem Valentis, quemadmodum Cecilius noster, cum Maximini interitu conjungit. Atque inde inferunt hunc Valentem eumdem esse ac illum qui in praefato numismate Valerius Valens nuncupatur. Primum enimvero nomen Valerius, utpote ex Diocletiani familia ortus, et alterum Valens, pro cognomine suo acceperat. Posito autem hoc fundamento, haud dubitanter asseverant eum imperatorem et Augustum esse factum, quando Maximinus anno 313 a Licinio debellatus profligatusque fuit.
 
 
-[0997C] {#pl.7.0997c}
+[997C] {#pl.7.997c}
 Praeterea sedulo observant hunc Valentem Valerium praepostere confundi cum altero Valente, cujus numisma a Mediobarbo exhibetur, et cum tertio Valente, quem Licinius, postquam Cibalensi pugna a Constantino superatus est, creavit Caesarem. Prior enim Valens, Galerio imperante, tyrannidem usurpavit, isque ab Ammiano Marcellino Thessalonicus vocatur. Nam haec ipsa sunt illius de Galieno verba: Ille perduellionum crebris verisque appetitus insidiis, Aureoli, et Posthumi, et Ingenui, et Valentis cognomento Thessalonici, aliorumque plurium mortem factura crimina aliquoties lenius vindicabat (Ammian. Marcell. libr. XXI, cap. 16) . At Valens Goltzii repraesentatus numismate, non appellatur Thessalonicus. Posterior autem Valens non Augustus et imperator, sed Caesar tantum a Valesiano Anonymo, et a Zozimo dicitur, suaque spoliatus dignitate, et ad privatam conditionem paulo post redactus. In textu siquidem Zozimi verbum ἀναιρεθῆναι legitur, quo non solum necari et occidi, sed deponi etiam, et auctoritate privari significat. Restat igitur, inquiunt illi, ut hic Valens, cujus Aurelius Victor, et Cecilius noster meminere, is sit, qui jubente Licinio occisus, in memorato Goltzii numismate Valerius Valens vocatur. Nec objici sibi patiuntur nullam illius alibi umquam fieri mentionem. Neque enim ulla pariter mentio facta est Juliani, Diocletiano regnante, tyranni, nisi apud Libanium, neque Perpennae Licinii, alterius etiam tyranni, nisi in unico numismate.
 
 
-[0998A] {#pl.7.0998a}
+[998A] {#pl.7.998a}
 Verum tota haec opinio non alio nititur fundamento, quam auctoritate Aurelii Victoris, qui obitum Valentis cum Maximini morte conjungit, et unius nummi a Goltzio, uti dictum est, repraesentati. Sed haec aliis non magni forsitan videbuntur ponderis, qui animadvertent plura ibi ab eodem Aurelio Victore confundi, atque hujus Valentis et aliorum, sicut diximus, principum mortem simul conjunctimque ita enarrari, ut temporis ordinem nullo penitus modo sequatur. Nam Galerium Herculio praeposuit, quamvis Galerius anno 311, et Herculius anno 310 mortuus esse dicatur. Deinde vero tametsi Maximini mortem conjungat cum Valentis morte, ibi nihilominus tacet quantum temporis inter utramque intercesserit. Neque etiam in Goltzii numismate disignatur quo tempore regnaverit ille Valerius Valens, aut ex hac vita migraverit. Denique Cecilius aperte declarat hunc, de quo agitur, Valerium, ex eorum imperatorum tyrannorumque stirpe esse generatum, qui, Licinio regnante, Christianos persecuti sunt. Atqui illum Valerium Valentem ab uno ex illis procreatum nemo hactenus nobis demonstravit. Neque dixeris nomen Valerius iis fuisse proprium, qui ex Diocletiani familia suam ducebant originem. Nam demonstrandum adhuc tibi erit hoc nomen non aliis umquam datum, quam hujusce gentis hominibus, aut Valerium Valentem Diocletiani sanguine revera fuisse progenitum. Nutant igitur hujus opinionis fundamenta, nec satis firmis stabilita sunt rationum momentis, ut inde confici possit Valerium Valentem eum esse quem Licinius ante Cibalensem pugnam jussit interfici.
 
 
-[0998C] {#pl.7.0998c}
+[998C] {#pl.7.998c}
 Quamobrem, si in Cecilii nostri textu nomen Valerii reipsa, uti videtur, scriptum fuerit, nec ipsemet Cecilius, aut antiquarius librum ejus scribendo erraverit, extra dubium esse debet hunc originem traxisse ab uno ex his, quos hactenus memoravimus, Ecclesiae christianae persecutoribus. Ex quo autem ortus, et utrum Valerius Valens revera appellatus sit, si a nobis postules, ingenue respondebimus hoc nobis esse incompertum, eumque in illorum habendum numero, quorum mentio semel tantum, quemadmodum superioris sententiae defensores fatentur, in alicujus auctoris scripto, vel quodam numismate occurrit. Nihil ergo certi de illo statuere possumus, nisi inconcussa Cecilii auctoritas prius stabiliatur.
 
 
-[0998D] {#pl.7.0998d}
+[998D] {#pl.7.998d}
 Neque porro Licinius hunc solum Valerium, sed Candidianum etiam, et Priscam atque Valeriam, Diocletiani hanc filiam, illam vero conjugem, ac praeterea Maximini uxorem, filiumque octennem et septennem filiam, tandemque Severianum Severi filium necari praecepit. Sed de his omnibus suo loco egimus.
 
 ### CAPUT XV.
 
 
-[0999A] {#pl.7.0999a}
+[999A] {#pl.7.999a}
 CAPUT XV.
 De Constantio Chloro, et Constantino Magno imperatoribus.
 
@@ -2265,7 +2264,7 @@ Quam eximiae fuerint Constantii Chlori virtutes, quando Caesar factus, et Maximi
 Nostrum de Constantio Chloro imperatore sermonem hactenus distulimus, ne ea quae de illo et filio ejus Constantino Magno dicenda sunt, longius a se invicem distraherentur. Noster vero Cecilius ubi Diocletiani, Herculii et Galerii vitia patefecit, sic ibidem (cap. 8) prosequitur: Constantium praetereo; quoniam dissimilis caeterorum tyrannorum et Ecclesiae persecutorum fuit, dignusque qui solus orbem teneret, sive toti terrarum orbi imperaret. At haec quo brevior, eo certe major est tanti viri commendatio, ac maximum utique praeconium. Quamvis autem Cecilius noster eam ob causam ibi illum haud plane immerito praeterierit; multa tamen de eo, oblata deinceps occasione, intermiscuit, quae a nobis enucleanda illustrandaque sunt. Alicubi itaque ab eodem auctore nostro (cap. 20) appellatur vir natura mitis. Ab Eutropio autem, cujus hac in re testimonium dubiae fidei esse profecto non debet, vocatur homo egregius et civilitatis praestantissimae, Gallis non modo amabilis, verum etiam venerabilis, qui fisci non affectabat commoda, sed provincialium ac privatorum divitiis studebat. Postea vero Cecilius illum Maximiani Herculii generum nuncupat, ac merito quidem jure. Nam quando Diocletianus eum anno 292, ut supra annotavimus, creavit Caesarem, tunc ille priorem conjugem, ut scribit idem Eutropius, repudiare coactus, Theodoram, ejusdem Herculii privignam, duxit in matrimonium.
 
 
-[0999C] {#pl.7.0999c}
+[999C] {#pl.7.999c}
 Narrat adhuc auctor noster (Cecil. cap. 15) Diocletianum statim atque immani, sicut diximus, crudelitate in christianos bacchari coepisset, litteras ad eumdem Constantium dedisse, quibus illi jubebat ut eadem, quae ipse, faceret. Verum acceptis his litteris, « ne dissentire, » ait Cecilius, « a majorum praeceptis videretur, conventicula, id est, parietes (ecclesiarum), qui restitui poterant, dirui passus est, verum autem Dei templum, quod est in hominibus (Christianis), » incolume servavit. Ibi quidem in hoc auctoris nostri textu legitur majorum; sed jam animadvertimus ibi fortasse legendum majoris, id est, Diocletiani qui eum fecerat Caesarem, et illo idcirco major erat. Praeterea ibidem expendimus quo jure auctor noster dixerit Constantium, ne a majorum praeceptis dissentire videretur, passum fuisse dirui christianorum conventiculorum, sive ecclesiarum parietes, nec propterea Eusebio plane adversetur.
 
 
@@ -2425,5 +2424,5 @@ Ibi autem promissam Licinio Constantiam sororem suam connubio sociavit. Zozimus 
 Atque haec quidem omnia Cecilius noster, nec plura de Constantino Magno memoriae prodidit. Institutum nihilominus sermonem ibi prosecutus, planum omnibus, uti ostendimus, ac manifestum facit, quomodo Licinius postea oppresserit Maximinum, aliosque omnes, ex tyrannorum, crudelissimorumque Ecclesiae persecutorum gente oriundos; ita ut nulla eorum stirps aut radix superstes fuerit. Sed hujusce libri sui initio palam aperteque praedicat Imperatores, sive ut ille loquitur, principes, Constantinum videlicet Magnum, ac Licinium a Deo Optimo et Maximo fuisse excitatos, qui rescissis cruentis tyrannorum, et dirissimorum christianae Ecclesiae persecutorum edictis, per totum orbem, imperio suo subditum, summam tamdiuque optatam pacem atque tranquillitatem christianis dederunt. Tum enim exstincta sunt non solum impia illorum in christianos edicta, sed magnifica etiam ac ridicula Joviorum, uti ipse auctor noster ait, et Herculiorum cognomina, quae Diocletianus et Maximianus Herculius, uti superius observatum est, insolenter usurpasse perhibentur. Postremo idem ipse Cecilius nihil sibi magis in votis esse significat, quam ut tunc florescentes Ecclesiae concessam sibi a Licinio et Constantino Magno quietem in perpetuum custodiant.
 
 
-[0853D] {#pl.7.0853d}
+[853D] {#pl.7.853d.2}
 Confer disquisitionem ipsi libro de Mortibus persecutorum praemissam, in qua huic Nurrianae opinioni validissimis argumentis contradicitur.

@@ -1,17 +1,17 @@
 ---
-id: pl.083.6034
-sigla: pl.83.on-illustrious-men
+id: pl.083.6034.la
+work: pl.083.6034
 title: "On Illustrious Men"
-work: "On Illustrious Men"
 creator: "Isidore of Seville"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 83"
+authority-type: father
+edition: "PL 83"
 columns: "83–1106C"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6034.xml)"
 status: current
-anchors: "sigla.reference — {#pl.83.colN}"
+anchors: "migne-column — {#pl.83.colN}"
 ---
 
 # On Illustrious Men
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.83.colN}"
 **Author**: Isidore of Seville  
 **Series**: PL 83  
 **Columns**: 83–1106C  
-
 [83] {#pl.83.83}
 De viris illustribus
 138 SANCTI ISIDORI HISPALENSIS EPISCOPI DE VIRIS ILLUSTRIBUS. LIBER.
@@ -381,7 +380,7 @@ CAPUT XLVI.
 Ibid. In Isidorianis caput 80 sic inscripsi: Liber Isidori de Viris illustribus. Editiones hujus libri, mss. exemplaria. Praefatio Zaccariae. Harduini deliria contra pleraque veterum scripta perstringuntur. Notas Joannis Baptistae Perez, expresso ejus nomine, proferam. Aliarum notarum summam colligam, laudatis nominibus auctorum, Miraei, Schotti, Fabricii, Aguirrii, Florezii, Editoris operum Patrum Toletanorum, et Zaccariae; qui postremus, ut in Isidorianis observavi, hunc solum librum ex omnibus Isidori operibus notationibus illustraverat, quia bibliothecam ecclesiasticam Fabricii, in qua liber hic Isidori continetur, excudere festinabat, quamvis ne id quidem perfecerit. In indice virorum illustrium quem Perezius praemisit, num. 17, notabatur: Paulinus praesbyter Mediolanensis, postea episcopus Nolanus. Hoc postremum praetermisi. Confer notam ad cap. 17, num. 21. Quod Isidorus ait, quamvis superius, recte Perezius explicuit de libris ejusdem argumenti a Hieronymo et Gennadio conscriptis. Nihilominus Miraeus, qui hanc praefatiunculam appendici de duodecim scriptoribus ecclesiasticis praefixam videbat, haec duodecim capita non esse Isidori ex ea colligebat. Zaccariae etiam nonnullus scrupulus restabat, quia scilicet Honorius Augustodunensis exemplar Isidorianum nactus fuerat, cujus initium esset ab Osio. Verum de hac diversitate exemplarium dixi jam in Isidorianis, loc. cit. Etsi autem Isidorus ait se eorum scriptorum memoriam facere, quorum lectionem recolebat se attigisse, tamen id non ita intelligendum est, ut omnes, quos nominat, scriptores legerit; sed satis est quod plerosque aut aliqua singulorum opera evolverit.[AREV.]
 
 
-[1084C] {#pl.83.1084c}
+[1084C] {#pl.83.1084c.2}
 2. Xystus. Vel primus anno Christi 117, vel secundus anno 257. Hic, et qui sequuntur tredecim, usque ad Marcellinum, ex unico exemplari Fontis sancti, apud Galistaeum Cauriensis dioecesis descripti sunt. In reliquis libris desiderabantur, qui ab Osio incipiebant, et ex ipso et Marcellino unum fecerant caput. [PEREZ.]
 
 
@@ -410,7 +409,7 @@ Ibid. Judicium Grialii de controversia trium capitulorum ab Isidoro narrata habe
 Ibid. Florezius, tom. X Hisp. sacr. tract. 33, cap. 5, probat Osium non Cordubae, sed in Oriente decessisse anno 357. De Osio accuratissime scripsit Michael Josephus Maceda in opere sic inscripto: Osius vere Osius, hoc est, Osius vere innocens, vere sanctus. Dissertationes duae. I. De commentitio Osii lapsu. II. De sanctitate et cultu legitimo ejusdem. Bononiae 1790, in-4o. In codice Theodosii, itemque Justiniani exstat ad Osium lex Constantini de iis qui in Ecclesia manumittuntur. Epistola Osii ad Constantium Augustum inserta est in Biblioth. Patrum, Galland. t. V, p. 81. Epistola de laude virginitatis non exstat. [AREV.]
 
 
-[1087B] {#pl.83.1087b}
+[1087B] {#pl.83.1087b.2}
 7. Cujus quidem, etc. Vide infra in Marcellino. [PEREZ.]
 Ibid. Miraeus, in favorem Osii, praeter Baronium, allegat Alderetum, lib. I, cap. 3, de Antiquit. Hisp.[AREV.]
 8. Meminit Gennadius. Vide Gelas., dist. 15. [PEREZ.]
@@ -428,7 +427,7 @@ Ibid. Adversus Marcionistas. Vide Augustin., de Haeres. lib. I, cap. 21. et Iren
 Ibid. Libelli duo recensiti Victorini editi fuerunt a Sirmondo Lutetiae, 1630. Alia ejus opera exstant in bibliotheca Patrum; quae omnia Miraeus putat esse Victorini rhetoris Afri. Neque hunc Hieronymus episcopum dicit. Victorinus Aquitanus fuit calculator. Miraeus putat libellos qui hic recensentur esse Victorini Afri rhetoris. Eos edidit Sirmondus; post alii. De Victorinis consulendus Gallandius in prolegomenis tom. IV Bibliothecae Patrum, ubi exhibet, pag. 49 et seqq., Victorini episcopi Petavionensis et martyris tractatum de fabrica mundi, et scholia in Apocalypsin; item, t. VIII, ubi, pag. 133 et seqq. recenset Fab. Mar. Victorini Afri opera, quae exstant, omnia, notisque illustrat; inter quae est liber unus contra Manichaeos, sed prosa, non versibus conscriptus.[AREV.]
 
 
-[1088B] {#pl.83.1088b}
+[1088B] {#pl.83.1088b.2}
 11. Anno Christi 481. Idacios, sive Itacios, duos ponit Isidorus, quos quia falso in unum multi etiam nostrates confundunt, facturus rem gratam videbor, si Idacios omnes distinguam. Reperio enim quinque hoc nomine Hispanos, qui ad tres redigi posse videntur. (Vide scholion de Idaciis tribus.) Primus est Itacius (sic enim hic scribitur in vetustis omnibus Codicibus) cognomento Clarus, episcopus Ossonobensis, relegatus ob caedem Priscilliani cum Ursacio, anno fere Christi 390, de quo Sulpicius Severus in Historia Ecclesiastica, Hieronymus, et Isidorus. Is scripsit contra Priscillianum, ut ait Isidorus, sed non exstat. Secundus Idacius episcopus Emeritensis iisdem temporibus cum superiore, persecutor quoque Priscilliani, ex eodem Sulpicio Severo. Uterque vero subscribit in synodo Caesaraugustana. Tertius Idacius, sive Itacius (nam utroque modo scriptum reperio) episcopus Lamecensis in Gallaecia, auctor Chronici nondum editi, quod manu scriptum habeo. Is se conversum ait anno Christi 417, scripsisse vero usque ad octavum annum Leonis, ait Isidorus, nempe annum 481. Sigebertus ait usque ad annum 490. Trithemius primum cum tertio confundit. Poterat et videri quartus Idacius Clarus, cujus opus exstat adversus Varidamum Arianum. Sed is, ut puto, idem est cum primo Ossonobensi exsule. Potuit enim dum peregrinatur, opus Varidami videre Neapoli urbe Campaniae, quod de se ipse narrat. Quartum (quintum) etiam adderet aliquis illum Idacium episcopum, qui cum Turibio Asturicensi concilium celebravit adversus Priscillianistas, jussu Leonis papae anno 447, ut est in epistola Leonis ad Turibium, et in altera epistola ipsius Turibii ad Idacium et Ceponium, quam habeo manuscriptam. Sed hic Idacius ex comparatione temporis, et Gallaeciae provinciae potuit esse idem cum tertio illo Lamecensi chronographo. [PEREZ.]
 
 
@@ -436,7 +435,7 @@ Ibid. Libelli duo recensiti Victorini editi fuerunt a Sirmondo Lutetiae, 1630. A
 Ibid. Idacii Chronicon emendatissimum edidit Florezius, tom. IV Hisp. sacr., qui de Idaciis plura disputat, et contra communem opinionem probat auctorem Chronici non esse Idacium episcopum Lamecensem, ac videri potius eum fuisse episcopum Aquiflaviensem, in Gallaecia. Quod Idacius, accusator Priscilliani, fuerit episcopus Lamecensis, asseruit quidem Quesnellius, sed hoc etiam incertum esse, idem Florezius ostendit. Idacii Chronicon et Fastos habes in cit. Bibl. Galland., tom. X, p. 323. [AREV.]
 
 
-[1089C] {#pl.83.1089c}
+[1089C] {#pl.83.1089c.2}
 12. In coetu, etc. Actione 3 Concil. Chalced.-- Ibid. Ephesina. Anno Christi 448.-- Ibid. Chalaedonensi. Anno 451. [PEREZ.]
 Ibid. De Eusebio Dorilaei episcopo, et de sancto Flaviano Baronius fuse agit in Annalibus, et in not. ad Martyrologium Rom., die 18 februarii. In editione Grialii, mendose, Borolitanae urbis. [AREV.]
 
@@ -459,7 +458,7 @@ Ibid. Marcellini Historia de Osii Cordubensis morte iisdem verbis, sed paulo fus
 Ibid. Homousion. Al., homousii. De sancto Gregorio Eliberitano Martyrologium Rom., die 24 Aprilis. In Editione Patrum Toletan. ad hunc locum erudita nota subjicitur, qua ostenditur commentitia esse quae Marcellinus narrat de fine Osii; quo in argumento Natalis Alexander, Florezius, aliique versati sunt[AREV.]
 
 
-[1091C] {#pl.83.1091c}
+[1091C] {#pl.83.1091c.2}
 18. Vindicantium. Vindicat martyres apud Optatum, lib. I. [PEREZ.]
 19. Priscilliani. Vide Epiphan., lib. I, cap. 34, et Iren., lib. I, cap. 8 et 9.-- Ibid. De Mane Cyrillus, cateches. 60, et Epiphan., lib. II, cap. 661. [PEREZ.]
 Ibid. Marcum istum e Gallia in Hispaniam concessisse, ubi feminam nobilem Agapen, et Helpidium rhetorem seduxit, ostendit Florezius tom. XV. Hisp. sacr. pag. 13, ex Sulpicio, et S. Hieronymo. Inde nata est Priscilliani haeresis. Idem Florezius de Itacio agit tom. XIII, pag. 150, et tom. XIV, pag. 215. [AREV.]
@@ -471,7 +470,7 @@ Ibid. Schottus monet legendum Siricius, non Siricus. Zaccaria miram dissensionem
 21. Anno 410 fuit episcopus Nolanus. Paulinus hic, de quo multa mentio apud Hieronymum, Augustinum, Ambrosium, Gregorium, et Gennadium. Frustra enim multi nostra aetate Honorium Augustodunensem secuti, Paulinos duos faciunt, unum Nolanum episcopum, alterum presbyterum Mediolanensem, auctorem Vitae sancti Ambrosii, cum ipse Paulinus, in epistola ad Alypium, scribat se, licet in Hispania ordinatus fuerit presbyter, a Lampio episcopo Barcinonensi, tamen beneficio sancti Ambrosii assecutum esse ut ubicunque terrarum degeret, Ambrosii presbyter diceretur. Porro hujusmodi Vitae, quae ab Isidoro commemorantur, nempe Ambrosii Mediolanensis, Germani Antisiodorensis, et Paulini Nolani, episcoporum, editae a Paulino Constantio et Oranio, exstant in vetustissimo exemplari Ecclesiae Toletanae, et feruntur impressae apud Laurentium Surium. [PEREZ.]
 
 
-[1092C] {#pl.83.1092c}
+[1092C] {#pl.83.1092c.2}
 Ibid. Fallitur Perezius cum multis aliis, quod Paulinum ab Isidoro laudatum crediderit fuisse episcopum Nolanum, ut jam notarunt Miraeus et editor operum Patrum Toletanorum, qui observat dubitari posse an Paulinus, sancti Ambrosii diaconus, unquam ad presbyteratus ordinem ascenderit, cum solum id apud Isidorum legatur. Zaccaria addit Paulinum presbyterum Mediolanensem, scriptorem Vitae sancti Ambrosii, distinguendum etiam esse a Paulino Bitterensi, etsi duos hos Paulinos Dupinius confuderit. Putarant Caveus et Oudinus Isidorum per oscitantiam Rufini opus de eodem argumento, de quo supra, num. 8, Paulino affinxisse; sed opus Paulini diversum est, cujus fragmentum Martianaeus edidit inter Hieronymiana, et integrum libellum Mingarellius, in Anecdotis veterum Patrum Latinorum, Bononiae, 1751. Putat Mingarellius Isidorum scripsisse duplici intelligentiae genere, quia id magis operi congruit. Constantium, quem episcopum Isidorus nominat, Zaccaria vult esse presbyterum a Sidonio celebratum, de quo Oudinus; et ita opportunior est comparatio inter Constantium et Oranium presbyteros, et Paulinum etiam presbyterum. Schottus putabat Oranium esse cognomen Fortunati poetae, qui post Severum Sulpicium de Pontio Paulino, fortasse eo qui fuit Nolanus episcopus, concripsit versibus. Gallandius, tom. VIII Biblioth., pag. 211, edidit Paulini Nolani episcopi carmina quaedam auctiora et emendatiora, ex Mingarellii recensione; et tom. IX, pag. 23, Paulini Mediolanensis tria opuscula, scilicet Vitam sancti Ambrosii, Libellum adversus Coelestium, et alium de Benedictionibus patriarcharum, et in prolegomenis ad hunc tomum IX contra Tillemontium et Fontaninum cum Fabricio et laudato Mingarellio caput hoc Isidori tuetur. Inter opera Paulini Nolani exstat ejus Vita ab Uranio, sive Oranio conscripta. [AREV.]
 
 
@@ -510,7 +509,7 @@ Ibid. Epistola Proterii de paschate edita fuit ab Aegidio Bucherio, cap. 2 comme
 Ibid. Notas Editionis Grialii hoc quoque loco confusas in ordinem redegi. Paschasinus; al., Paschasius. Pro Meltinas, al., Miltinas; al., Mentina; et pro discedit; al., minus bene, descendit. Quod refert sanctus Gregorius Turonensis simile miraculum in Hispania accidisse, mirum, inquit Schottus, id ab Isidoro non recenseri, neque hoc loco, neque in libris Etymologiarum, ubi de cereo paschali agit. Alia miracula huic affinia narrat Joannes Moschus, in Prato spirituali, cap. 214 et 215, alia alii, ut videri potest in not. ad librum sancti Ildefonsi, de Cognitione baptismi, tom. II Patrum Toletanorum, cap. 105, pag. 210, ubi eruditissimus auctor ostendere conatur simile miraculum, quod Ildefonsus commemorat, esse illud ipsum quod Gregorius Turonensis Hispaniae ascripsit, quamvis Ildefonsus locum miraculi non expresserit. Semper tamen mirum videri debet quod neque Isidorus, neque Ildefonsus in Hispania hujusmodi miraculum contigisse indicaverint. Epistola Paschasini a Miraeo scripta dicitur anno 443. Quod Perezius ait, Contigit anno 417, ad miraculum referri videtur. [AREV.]
 
 
-[1096C] {#pl.83.1096c}
+[1096C] {#pl.83.1096c.2}
 31. Julianus. Anno 450. [PEREZ.]
 Ibid. Gallus. Maurum ait fuisse Gennadius. Falso ergo confundunt quidam Pomerium cum Juliano episcopo Toletano, qui obiit anno 690. [PEREZ.]
 
@@ -558,7 +557,7 @@ Ibid. Justinianus hic videtur ille ipse qui Valentino concilio temporibus Theudi
 Ibid. Pro Urgellitanae, alii Orgilitanae, vel Orgellitanae. Postea, pro quibus, etc., alii de quibus, quia nobis incogniti sunt, magis reticendum fatemur. Vera lectio est quam apposui, quamvis vitiosa fortasse videatur. Ea exstat etiam apud Loaisam et Grialium, nisi quod apud hos legitur e quibus, pro quibus. Atque ita fere explicat Nic. Antonius, lib. V Biblioth. vet. Hisp., cap. 5, n. 235. Sensus est quae quia non cognoscimus. Vide not. ad epistolam 3 Isidori, num. 1. In Spicilegio Dacherii, tom. III, inter epistolas miscellaneas, pag. 119, epistola secunda est Justi episcopi Orgelitani ad Sirgam papam: Sciens te, etc. Desinit, in Domino fove. Offert tractatum libri in Cantica canticorum. [AREV.]
 
 
-[1100C] {#pl.83.1100c}
+[1100C] {#pl.83.1100c.2}
 45. Martinus, episcopus Dumiensis, natione Pannonius fuit, ut ex Gregorii Turonensis Historia constat, et ex ipsius Martini epitaphio a se composito, quod ex vetusto libro descriptum habemus. Ejus hoc est initium: Pannoniis genitus transcendens aequora vasta Galleciae in gremium divinis nutibus actus.
 Fundavit monasterium Dumiense in Gallaecia, ut dicitur in decimo concil. Tolet.; itaque subscribit Martinus episcopus in concil. primo Bracar., anno Christi 561. Inde factus archiepiscopus Bracarens., subscribit in secundo concil. Bracar., anno 562. Praefuit vero his ecclesiis annos triginta ex Gregorio Turonens., in Chron., et lib. primo de Miraculis Martini Turonensis, cap. 11, et Almoino, lib. III, cap. 39. Ejus aliqua opuscula feruntur impressa, plura nos habemus nondum edita. [PEREZ.]
 
@@ -613,7 +612,7 @@ Ibid. Claruit. Circa ann. 590. [PEREZ.]
 Ibid. In Vulgata legitur: Justus autem si morte praeoccupatus fuerit, in refrigerio erit. Sanctus Eulogius Cordubensis in Apologetico, paragrapho Quid enim, legit eodem modo ac sanctus Isidorus. Sanctus Ambrosius, de Obitu Valent., exhibet pariter quacunque morte. Quod attinet ad epistolas quas de coelo cecidisse Vincentius Ebusitanus episcopus credebat, de quibus Perezius in nota, observandum, etiam Lucam Tudensem contra Albigens., lib. III, cap. 18, mentionem facere de quibusdam epistolis, quas Albigenses spargebant, fingentes, a Filio Dei fuisse scriptas, et per angelorum manus hominibus transmissas.[AREV.]
 
 
-[1105B] {#pl.83.1105b}
+[1105B] {#pl.83.1105b.2}
 61. De Vincentio Isidorus, lib. de Gothis in Leovigildo.[PEREZ.]
 Ibid. Claruit. Anno 590. [PEREZ.]
 Ibid. Collega et socius. Scilicet, in aliquo monasterio. Vide Florezium, tom. XII, pag. 303. Severus fuit episcopus Malacitanus ab anno 578 ad 601, circiter. Pro ex catholico, al., ex catholica; al., ex catholica fide. Pro annulus, Schottus, ex vestigiis veteris scripturae, colligebat legi posse aureolus. [AREV.]
@@ -625,7 +624,7 @@ Ibid. Collega et socius. Scilicet, in aliquo monasterio. Vide Florezium, tom. XI
 Ibid. Scribere. Alii, scripsisse, quod notandum; nam ex verbo scribere colligunt multi Joannem Biclarensem adhuc in vivis fuisse, cum Isidorus haec scriberet. Joannem hunc ex Orientali ecclesia nonnullos ritus in liturgiam Gothicam invexisse Pinius in dissert. de liturg. Goth., cap. 2, § 3, colligit, et cum Nic. Antonio apud Isidorum, n. 62, legit post decem et septem annos, pro septimo demum anno, quod Bignaeus edidit. Sed apud hunc corrigi potest septimo decimo anno. [AREV.]
 
 
-[1106B] {#pl.83.1106b}
+[1106B] {#pl.83.1106b.2}
 64. Penes Eutropium abbatem Servitanum et Leandrum episcopum fuit summa concilii tertii Tolet., ait Joann. Biclar., anno 589. De monasterio Servitano Ildefonsus in Donato. Ircavicensem. Forte Ereavicense. [PEREZ.]
 
 

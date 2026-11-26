@@ -1,25 +1,24 @@
 ---
-id: pl.181.7655
-sigla: pl.181.notice-on-herveus-of-bourg-dieu
+id: pl.181.7655.la
+work: pl.181.7655
 title: "Notice on Herveus of Bourg-Dieu"
-work: "Notice on Herveus of Bourg-Dieu"
 creator: "Bernhard Pez"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 181"
-columns: "181–0013"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 181"
+columns: "181–13"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7655.xml)"
 status: current
-anchors: "sigla.reference — {#pl.181.colN}"
+anchors: "migne-column — {#pl.181.colN}"
 ---
 
 # Notice on Herveus of Bourg-Dieu
 
 **Author**: Bernhard Pez  
 **Series**: PL 181  
-**Columns**: 181–0013  
-
+**Columns**: 181–13  
 [181] {#pl.181.181}
 Notitia
 NOTITIA(R. P. Bernardus PEZIUS, Dissertatio isagogica in tom. III Thesauri Anecdot., p. IV).
@@ -32,7 +31,7 @@ Herveus, quem Joannes Mabillonius Annalium Benedictinorum tomo III, pag. 357, su
 « Praeterea Apostoli et Pauli Epistolas cum tanta sapientiae affluentia exposuit, ut qui eas legerunt, asserant nunquam se illis comparabiles cognovisse, et vix aut nunquam tanta expositas diligentia posse alicubi reperire.
 
 
-[0011] {#pl.181.0011}
+[11] {#pl.181.11}
 « Ad ultimum cum fama doctrinae ejus circumquaque spargeretur, et jam nullus ei, sicut attestantur, qui eum veraciter cognoverunt, canonicarum Scripturarum scientia primus haberetur, Librum duodecim Prophetarum et librum Genesis ex integro tam mirabili sensu exposuit, ut expositionem super illos necdum potuerimus invenire, quae suae aequiparari possit.
 « Inter haec quippe fecit plurimas Expositiones de lectionibus sanctorum Evangeliorum, Canticorum etiam, quae in Ecclesia leguntur.
 « Libellum quoque de connexione quarumdam lectionum, ostendens aliter in quibusdam Ecclesiis legi quam in sacra historia continentur: de quibus unum quod subditur exemplum, sufficiat. Legitur in Quadragesima lectio quaedam de libro Esther, et ita in quibusdam Lectionariis incipit lectio libri Esther: oravit Esther ad Dominum dicens: Domine Deus rex omnipotens, in ditione tua cuncta sunt posita. Quam orationem ipse illic ex auctore sacrae historiae probat non fecisse Esther, sed fecisse Mardochaeum, et ideo non esse legendum: oravit Esther, sed legendum esse: oravit Mardochaeus. Et multa similia ibidem asserit.
@@ -43,6 +42,6 @@ Herveus, quem Joannes Mabillonius Annalium Benedictinorum tomo III, pag. 357, su
 Hactenus epistola funebris monachorum Dolensium de vita, moribus et doctrina Hervei. Juvat nunc in catalogum operum, ab iisdem, ut vidimus, contextum, nonnulla observare. Porro ex omnibus hic recensitis Hervei operibus nullum adhuc prelo subjectum fuit, nisi commentarius in Epistolas Pauli, quem tanquam γνήσιον S. Anselmi Cantuariensis archiepiscopi, sanctissimi pariter ac eruditissimi viri opus venerandus et generosus dominus Renatus Castenus a situ et squalore vindicavit et primus in folio edidit Coloniae ex officina Eucharii Cervicorni, anno 1533, cum praefatione Godefridi Hittorpii Coloniensis civis. Eumdem deinde diligentius et auctius in lucem dedit sub ejusdem S. Anselmi nomine Joannes Picardus, canonicus regularis Sancti Victoris Parisiensis, tomo II Operum S. Anselmi, quae Coloniae ex officina Cholin. anno 1612, in folio, emerserunt. Sed eum non Anselmi, sed Hervei Dolensis genuinum esse fetum nunc viri eruditi omnes agnoscunt. Vide de hoc plura apud Labbeum tom. I Dissert. ad Script. eccles.; Bellar., Casimirum Oudinum in Supplem., pag. 395; Guillielmum Cave in Hist. litter. ad annum 1130, aliosque recentiores bibliothecarios passim. Atque haec ipsa causa est quod hi Commentarii in novissima et accuratissima Operum S. Anselmi editione, quam eruditissimus Gabriel Gerberon e congregatione S. Mauri Lutetiae Parisiorum anno 1675 procuravit, praetermissa, et ne quidem inter spuria Cantuariensis archiepiscopi opera recusa fuerint.
 
 
-[0013] {#pl.181.0013}
+[13] {#pl.181.13}
 Alterum opus Hervei, quod deinceps editis accensebitur, est amplissimus Commentarius in Isaiam, in libros octo divisus, qui totam primam hujus nostri voluminis partem absumit. Ad eum accurate ac emendate edendum duobus codicibus mss. membraneis in folio bonae notae usi sumus. Primum nobis suppeditavit bibliotheca celeberrimi Austriae monasterii S. Crucis ord. Cisterc., studia nostra strenue ibidem curante A. R. et cl. Daniele, viro praestante, cui etiam brevi plura debebunt eruditi. Is codex sexcentorum annorum est. Alterum nobis e bibliotheca inclyti monasterii Garstensis prope Stiram, nobilem superioris Austriae urbem, ordinis nostri, misit A. R. P. Petrus Oberhueber, ibidem subprior, amicus, et nostrorum studiorum fautor acerrimus. Nec hic aetate multum Sancto Crucensi cedit. Ex utroque textum restituimus, variantibus lectionibus, etsi perpaucis, in marginem conjectis. Exstat et tertium quoddam manu exaratum hujus operis exemplum in bibliothecae Campililiensis codice membraneo in folio, quingentorum annorum, quod sine dubio illud ipsum est quod in catalogo quodam a quadringentis annis Campililii confecto sub nomine Curveii super Isaiam laudatur. Postremo ideo Hervei opus ad Joannem abbatem Dolensem in bibliotheca Claromontana Parisiis ms. asservari ex Labbeo fidem facit Caveus, cui addendus Oudinus, qui id etiam in Bibliotheca Longipontis ord. Cisterciensis in episcopatu Suessionensi haberi affirmat. Caeterum luculenti et Hervei charactere ac ingenio, quod Dolenses monachi supra depinxerunt, plenissimi hujus commentarii editionem respublica litteraria acceptam referat R. P. Godefrido Depischio, sodali et contubernali nostro, qui pertinaci sane ac improbo labore id integrum ex laudatis codicibus exscripsit et singulari quadam industria et diligentia prelo paravit. Nec is defugeret laborem etiam reliqua Herveana opera eruendi, modo codices quibus ea contineri viri docti scribunt, ad nos mitterentur.
 Oudinus in Supplem., pag. 395, testatur vidisse se Hervei Postillas breves in Deuteronomium ms. apud S. Germanum Parisiensem. Clarissimus S. Edmundus Martene in Itinere suo Litterario, Gallice edito, part. I, pag. 57, scribit, in Monasterio S. Mariani Antissiodorensis, ord. Praemonstratensis, reperisse se Commentaria Hervei in minores prophetas. Sed ab his locis majori intervallo disjuncti sumus, quam ut inde quidquam exspectemus. Caetera autem Hervei opera, an et ubi hodieque supersint, hactenus ne fama quidem comperimus.

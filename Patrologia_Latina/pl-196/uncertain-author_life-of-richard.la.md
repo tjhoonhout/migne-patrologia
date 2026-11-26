@@ -1,17 +1,17 @@
 ---
-id: pl.196.2006
-sigla: pl.196.life-of-richard
+id: pl.196.2006.la
+work: pl.196.2006
 title: "Life of Richard"
-work: "Life of Richard"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 196"
+authority-type: father
+edition: "PL 196"
 columns: "196"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2006.xml)"
 status: current
-anchors: "sigla.reference — {#pl.196.colN}"
+anchors: "migne-column — {#pl.196.colN}"
 ---
 
 # Life of Richard
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.196.colN}"
 **Author**: Uncertain author  
 **Series**: PL 196  
 **Columns**: 196  
-
 [196] {#pl.196.196}
 Vita Richardi
 VITAEx libro V Antiquitatum ejusdem Ecclesiae, cap. 55 (Edit. Opp. anni 1650, Rothomagi, in-fol.)
@@ -46,5 +45,5 @@ Meminere Richardi de Sancto Victore Robertus Montensis in Appendice ad Sigebertu
 ( Haec ex scriniis chartarum et manuscriptis codicibus depromebat F. Joannes a Tolosa, canonicus Sancti Victoris Paris. )
 
 
-[196] {#pl.196.196}
+[196] {#pl.196.196.2}
 Patrologiae tom. CC.

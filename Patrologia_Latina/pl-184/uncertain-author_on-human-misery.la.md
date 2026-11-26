@@ -1,17 +1,17 @@
 ---
-id: pl.184.995
-sigla: pl.184.on-human-misery
+id: pl.184.995.la
+work: pl.184.995
 title: "On Human Misery"
-work: "On Human Misery"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 184"
+authority-type: father
+edition: "PL 184"
 columns: "184–1114A"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/995.xml)"
 status: current
-anchors: "sigla.reference — {#pl.184.colN}"
+anchors: "migne-column — {#pl.184.colN}"
 ---
 
 # On Human Misery
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.184.colN}"
 **Author**: Uncertain author  
 **Series**: PL 184  
 **Columns**: 184–1114A  
-
 [184] {#pl.184.184}
 De miseria humana
 SERMO DE MISERIA HUMANA.

@@ -1,17 +1,17 @@
 ---
-id: pl.174.4648
-sigla: pl.174.notice-on-hariulf-of-saint-riquier
+id: pl.174.4648.la
+work: pl.174.4648
 title: "Notice on Hariulf of Saint-Riquier"
-work: "Notice on Hariulf of Saint-Riquier"
 creator: "Johann Albert Fabricius"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 174"
+authority-type: father
+edition: "PL 174"
 columns: "174"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4648.xml)"
 status: current
-anchors: "sigla.reference — {#pl.174.colN}"
+anchors: "migne-column — {#pl.174.colN}"
 ---
 
 # Notice on Hariulf of Saint-Riquier
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.174.colN}"
 **Author**: Johann Albert Fabricius  
 **Series**: PL 174  
 **Columns**: 174  
-
 [174] {#pl.174.174}
 Notitia
 NOTITIA HISTORICO-LITTERARIA(FABRIC. Biblioth. med. et inf. lat., tom. III, p. 191)

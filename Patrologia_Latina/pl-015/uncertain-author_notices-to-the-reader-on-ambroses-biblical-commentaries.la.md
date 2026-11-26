@@ -1,17 +1,17 @@
 ---
-id: pl.015.1652
-sigla: pl.15.notices-to-the-reader-on-ambroses-biblical-commentaries
+id: pl.015.1652.la
+work: pl.015.1652
 title: "Notices to the reader on Ambrose's biblical commentaries"
-work: "Notices to the reader on Ambrose's biblical commentaries"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 15"
+authority-type: father
+edition: "PL 15"
 columns: "15"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1652.xml)"
 status: current
-anchors: "sigla.reference — {#pl.15.colN}"
+anchors: "migne-column — {#pl.15.colN}"
 ---
 
 # Notices to the reader on Ambrose's biblical commentaries
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.15.colN}"
 **Author**: Uncertain author  
 **Series**: PL 15  
 **Columns**: 15  
-
 [15] {#pl.15.15}
 Notitiae ad lectorem
 LECTORI.

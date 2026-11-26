@@ -1,17 +1,17 @@
 ---
-id: pl.083.884
-sigla: pl.83.chronicle-of-the-visigothic-kings
+id: pl.083.884.la
+work: pl.083.884
 title: "Chronicle of the Visigothic Kings"
-work: "Chronicle of the Visigothic Kings"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 83"
+authority-type: father
+edition: "PL 83"
 columns: "83–1116B"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/884.xml)"
 status: current
-anchors: "sigla.reference — {#pl.83.colN}"
+anchors: "migne-column — {#pl.83.colN}"
 ---
 
 # Chronicle of the Visigothic Kings
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.83.colN}"
 **Author**: Uncertain author  
 **Series**: PL 83  
 **Columns**: 83–1116B  
-
 [83] {#pl.83.83}
 Chronica regum Visigothorum
 APPENDIX IV. CHRONICA REGUM VISIGOTHORUM.
@@ -85,7 +84,7 @@ Amalaricus ( E. H. 561; A. C. 523) regnavit annos V.
 28 34. Unctus est autem Witiza ( E. H. 739; A. C. 701) in regno die quo fuit XVII Kal. Decembris, era 738.
 
 
-[1113C] {#pl.83.1113c}
+[1113C] {#pl.83.1113c.2}
 APPEND. IV. N. 1. Apud sanctum Isidorum era designatur 407. Pro an. 13 Athanarici, in Editione PP. Toletanorum conjectura est ann. 12. Numeri erae Hispanicae, et anni Christi intra parentheses notati sunt ex Editione Grialii, in qua post Chronicon Gothorum attexitur catalogus regum Gothorum in Hispania ex Isidoro, ex conciliis vetustis Hispaniae, et ex hac Chronica collectus. Vide Isidoriana, cap. 79, n. 9 et 10.
 
 
@@ -100,7 +99,7 @@ APPEND. IV. N. 1. Apud sanctum Isidorum era designatur 407. Pro an. 13 Athanaric
 11. Gisaleicus; al., Geselicus, vel Gesaleicus, vel Gesaericus. Lindenbrogius post annum I, addit: Alibi XV. Cujus rei ratio non intelligitur. nisi fortasse uniatur hujus regnum cum regno Theuderici, qui annis XI fuit in Hispania. Vide sanctum Isidorum.
 
 
-[1114C] {#pl.83.1114c}
+[1114C] {#pl.83.1114c.2}
 12. Theudericus; al., Item Theudoricus. Alium ejusdem nominis praecessisse item indicat, ut infra in Livua, et in Recaredo, n. 20 et 24. Falsi sunt numeri annorum XLI. Regnavit annos XV, per consortium. Alii exhibent annos XI, quia totidem in Hispania commoratus est. Masdeus, tom. X Hist. Hisp., p. 311, chronicam regum Visigothorum describit, et observat, Amalarico tribui annos quinque, quia quatuor primi anni numerantur in Theuderico. Pro anno Christi 523, alii 526. Pro Amalaricus, alii Amalericus.
 
 
@@ -116,7 +115,7 @@ APPEND. IV. N. 1. Apud sanctum Isidorum era designatur 407. Pro an. 13 Athanaric
 22. Dies XIV. Al., XIII, Al., IX.
 
 
-[1115B] {#pl.83.1115b}
+[1115B] {#pl.83.1115b.2}
 23. Dies XVI; male alii, dies VI.
 24. Menses III. Al., menses IV. Male, annos III, apud alios.
 26. Annos IV. Al., annos III. Masdeus asserit annos IV esse contra concilia Toletana. Pro dies XIV Lindenbrogius dies XVI.
@@ -128,7 +127,7 @@ APPEND. IV. N. 1. Apud sanctum Isidorum era designatur 407. Pro an. 13 Athanaric
 30. Reccesuinthus. Al., Reccesuindus. Pro regnavit, alii solus regnavit, sed delendum est solus. Pro menses VII, alii menses III, alii VI, pro dies XI, Aguirrius dies XII, alii dies II. Lindenbrogius, corrupte, annos XIII. Omnino retinendi numeri textus, etiam in anno Incarnationis 672, pro quo Lindenbrogius posuit 662.
 
 
-[1116B] {#pl.83.1116b}
+[1116B] {#pl.83.1116b.2}
 31. Domnus: Al., gloriosus dominus. Pro diem XIII, alii, male diem XIV.
 32. Autem. Al., statim. Ibid., noster; al. omittunt. Pro XII Kal., male Aguirrius XIV Kal. Post diebus XXV, Masdeus supplet usque ad V Idus Novembris; et altera die explicat alia die, quin necesse sit esse diem proximum. Pro Decembris, male Aguirrius Septembris. Lindenbrogius, et Aguirrius desinunt in luna 22, era quae supra. Reliqua Maiansius et Florezius addiderunt.
 34. Die quo. Fortasse, die quae, vel, ut num. 32, die quod. In Editione Patrum Toletanorum notatur recte Florezium legere XVIII Kal. Masdeus contendit legendum XII Kal. Decemb. era 739, hoc est, anno 701. Alii assignant annum 702. In Catalogo regum Visigothorum Editionis Grialii additur Witizam regnasse ann. X, Rodericum ann. I, et, juxta alios, III. Haec omnia cum chronologia sequenti conferri possunt, ut mutuam sibi opem ferant.

@@ -1,17 +1,17 @@
 ---
-id: pl.040.2761
-sigla: pl.40.on-christian-discipline
+id: pl.040.2761.la
+work: pl.040.2761
 title: "On Christian Discipline"
-work: "On Christian Discipline"
 creator: "Augustine of Hippo"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 40"
+authority-type: father
+edition: "PL 40"
 columns: "40"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2761.xml)"
 status: current
-anchors: "sigla.reference — {#pl.40.colN}"
+anchors: "migne-column — {#pl.40.colN}"
 ---
 
 # On Christian Discipline
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.40.colN}"
 **Author**: Augustine of Hippo  
 **Series**: PL 40  
 **Columns**: 40  
-
 [40] {#pl.40.40}
 De disciplina Christiana
 S. AURELII AUGUSTINI HIPPONENSIS EPISCOPI SERMO DE DISCIPLINA CHRISTIANA.
@@ -35,14 +34,14 @@ CAPUT II.
 ### CAPUT III.
 
 
-[0670] {#pl.40.0670}
+[670] {#pl.40.670}
 CAPUT III.
 3. Mandatum diligendi Deum et proximum. Proximus quis. Quod est ergo verbum consummans et brevians? Diliges Dominum Deum tuum ex toto corde tuo, et ex tota anima tua, et ex tota mente tua; et diliges proximum tuum sicut te ipsum. In his duobus praeceptis tota Lex pendet et Prophetae (Id. XXII, 37-40) . Ecce quod discitur in domo disciplinae: Diligere Deum, diligere proximum; Deum tanquam Deum, proximum tanquam te. Non enim invenis parem Deo, ut possit tibi dici, Dilige Deum sicut diligis illum. De proximo inventa est tibi regula, quia inventus es proximo tuo par tu ipse. Quaeris quomodo diligas proximum? Attende te ipsum; et quomodo te diligis, sic dilige proximum. Non est ubi erres. Volo jam ergo et tibi committere proximum tuum, ut diligas eum tanquam te ipsum: volo, sed adhuc timeo. Volo tibi dicere, Dilige proximum tuum sicut diligis te ipsum; et timeo: adhuc enim discutere volo quomodo diligas te ipsum. Noli ergo aegre ferre. Non es tu ipse facile dimittendus, cui est proximus committendus: non transitorie tecum agendum est. Tu unus homo es, proximi tui multi sunt. Non enim primo sic debes intelligere proximum, vel fratrem, vel cognatum, vel affinem. Proximus enim est omni homini omnis homo. Proximi sibi dicuntur pater et filius, socer et gener. Nihil tam proximum, quam homo et homo. Sed si putamus non esse proximos, nisi qui de iisdem parentibus nascuntur; Adam et Evam attendamus; et omnes fratres sumus. Et quidem fratres secundum quod homines sumus, quanto magis secundum quod christiani sumus? At id quod homo es, unus pater fuit Adam, una mater Eva: ad id quod christianus es, unus pater est Deus, una mater Ecclesia.
 
 ### CAPUT IV.
 
 
-[0671] {#pl.40.0671}
+[671] {#pl.40.671}
 CAPUT IV.
 4. Quomodo diligere se debeat, cui jubetur diligere proximum tanquam se. Videte ergo quantos proximos habeat unus homo. Omnes homines in quos incurrerit, quibus jungi potuerit, proximi ejus sunt. Quomodo ergo discutiendus est utrum diligat se, cui committendi sunt tot proximi, ut sic eos diligat tanquam se? Non ergo irascatur unusquisque, si discutio quomodo se diligat. Certe ego discutio, ipse se inveniat. Utquid enim discutio? quia ego inventurus sum? Ideo discutio, ut ipse se interroget, ipse sibi appareat, ipse se non lateat, ipse sibi se non abscondat, ipse sibi se ante oculos suos, non post dorsum ponat. Me loquente faciat hoc, me nesciente faciat hoc. Quomodo te diligis? Quisquis me audis, imo quisquis Deum per me audis, in hac domo disciplinae, attende te, quomodo te diligis. Profecto enim si te interrogem utrum diligas te, respondes quia diligis. Quis enim se odit? Hoc dicturus es: Quis enim se odit? Ergo non diligis iniquitatem, si te diligis. Nam si diligis iniquitatem, non ego dico, Psalmum audi, Qui diligit iniquitatem, odit animam suam (Psal. X, 6) . Ergo si diligis iniquitatem, audi veritatem; veritatem non te palpantem, sed aperte tibi dicentem, Odis te. Quanto magis dicis quia amas te, odis te: Qui enim diligit iniquitatem, odit animam suam. Quid dicam de carne, quae pars vilior est hominis? Si animam odit, carnem quomodo diligit? Denique qui amant iniquitatem, et oderunt animam suam, omnem turpitudinem exercent de carne sua. Jam ergo, qui diligis iniquitatem, quomodo tibi volebas committi proximum, ut diligeres eum tanquam te? Homo, quid perdis te? Si enim tu ipse sic te diligis ut perdas te; sic profecto perditurus es et eum quem diligis sicut te. Nolo ergo quemquam diligas: vel solus peri. Aut corrige dilectionem, aut respue societatem.
 
@@ -53,7 +52,7 @@ CAPUT V.
 ### CAPUT VI.
 
 
-[0672] {#pl.40.0672}
+[672] {#pl.40.672}
 CAPUT VI.
 Deus homini, ut beatus sit, diligendus. Pecunia non sic amanda, ut non sis paratus dividere cum proximo. Videte quomodo plus breviatum est, et adhuc pigri sumus. Ecce quae duo erant, unum factum est. Prorsus proximum dilige, et sufficit. Sed dilige quomodo te ipsum diligis, non quomodo te ipsum odisti. Dilige proximum tuum tanquam te ipsum: sed prius est ut diligas te ipsum.
 6. Quaerere habes quomodo diligas te ipsum; et audire habes, Diliges Dominum Deum tuum ex toto corde tuo, et ex tota anima tua, et ex tota mente tua. Homo enim quomodo a se fieri non potuit, sic nec beatus fieri a se potest. Alia res eum fecit hominem, quod non est ipse homo: alia res eum factura est beatum, quod non est ipse homo. Denique errans videt ipse, quia per se non potest beatus esse, et amat aliud unde sit beatus. Unde se fieri putat beatum, hoc amat. Quid, putamus, amat, unde putat se fieri beatum? Pecuniam, aurum, argentum, possessiones: breviter dico, pecuniam. Totum enim quidquid homines possident in terra, omnia quorum domini sunt, pecunia vocatur. Servus sit, vas, ager, arbor, pecus; quidquid horum est, pecunia dicitur. Et unde est primum vocata pecunia. Ideo pecunia, quia antiqui totum quod habebant, in pecoribus habebant. A pecore pecunia vocatur. Legimus antiquos patres fuisse divites pastores. Ergo pecuniam diligis, o homo: unde putas te fieri beatum, pecunia est, et multum eam diligis. Volebas diligere proximum tanquam te ipsum, divide cum illo pecuniam tuam. Quid esses discutiebam: inventus es; apparuisti tibi, vidisti te, considerasti te. Non es paratus dividere cum proximo pecuniam tuam. Sed quid mihi respondet benigna avaritia? Quid mihi respondet? Si divisero cum illo, minus erit et mihi et illi: minuetur quod amo, nec totum habebit ille, nec totum habebo ego. Sed quia diligo eum tanquam me ipsum, opto illi ut tantum habeat; ut nec meum minuatur, et ipse mihi coaequetur.
@@ -61,7 +60,7 @@ Deus homini, ut beatus sit, diligendus. Pecunia non sic amanda, ut non sis parat
 ### CAPUT VII.
 
 
-[0673] {#pl.40.0673}
+[673] {#pl.40.673}
 CAPUT VII.
 7. Invidentia vitium diabolicum veniens ex superbia. Bene optantes egenti, nec tamen aliquid dantes. Optas unde nihil perdas: atque utinam hoc verum dicas, vel optes. Timeo enim ne invideas. Quomodo enim socialis erit felicitas tua, quam torquet felicitas aliena? Nonne cum coeperit ditescere vicinus tuus, et incipere quasi surgere, et ire post te, times ne sequatur te, times ne transeat te? Certe diligis proximum tanquam te ipsum. Sed non loquor de indivis 6 . Avertat enim Deus hanc pestem ab animis omnium hominum, nedum Christianorum; vitium diabolicum, quo solus diabolus reus est, et inexpiabiliter reus. Non enim dicitur diabolo ut damnetur, Adulterium commisisti, furtum fecisti, villam alienam rapuisti: sed, Homini stanti lapsus invidisti. Invidentia diabolicum vitium est: sed habet matrem suam. Superbia vocatur mater invidentiae. Superbia invidos facit. Suffoca matrem, et non erit filia. Ideo humilitatem docuit Christus. Non ergo loquor invidis, bene optantibus loquor. Illis loquor qui optant bene amicis, ut habeant tantum quantum habent et ipsi. Optant bene egentibus, ut habeant quantum et ipsi: sed nolunt illis dare ex eo quod habent. Inde te jactas, homo christiane, quia optas bene? Melior te est mendicus, qui plura tibi optat, et nihil habet. Bene vis optare nihil a te accipienti: da aliquid bene optanti. Si bonum est bene optare, redde mercedem. Optat tibi bene pauper, quid trepidas? Addo aliquid: In domo disciplinae es. Addo aliquid his quae dixi 7 , Da bene optanti; Christus est. Ipse a te petit qui tibi dedit. Erubesce. Ille dives pauper esse voluit, ut haberes pauperes quibus dares. Da aliquid fratri tuo, da aliquid proximo tuo, da aliquid comiti tuo. Tu dives es, ille pauper est. Vita ista via est, simul ambulatis.
 
@@ -70,7 +69,7 @@ CAPUT VIII.
 8. Sarcina divitiarum minuenda, largiendo pauperi. Excusatio crudelis avarorum pietatis nomine velata. Sed forte dicis: Ego dives, ille pauper est. Simul ambulatis, annon? Quid est quod dicis, Ego dives, ille pauper; nisi, Ego oneratus, ille levis? Ego dives, ille pauper. Sarcinam tuam commemoras, pondus tuum laudas. Et quod gravius est, constrinxisti ad te sarcinam tuam: ideo non potes porrigere manum. Onerate, ligate, quid te jactas? quid te laudas? Solve vincula tua, minue de sarcina tua. Da comiti, et illum adjuvas, et te relevas. Inter has voces tuas laudantes sarcinam tuam, adhuc Christus petit, et non accipit: et obtendis nomen pietatis crudelibus vocibus, et dicis, Et quid servo filiis meis? Christum illi oppono, filios suos mihi reponit. Ista vero magna justitia, ut habeat unde luxurietur filius tuus, egeat Dominus tuus? Cum enim uni ex minimis meis fecistis, mihi fecistis. Non legisti, non advertisti? Cum uni ex minimis meis non fecistis, nec mihi fecistis (Matth. XXV, 40, 45) . Non legisti, non timuisti? Ecce quis eget, et filios tuos numeras? Postremo numera filios tuos, adde unum inter illos, Dominum tuum. Unum habes, sit ille secundus; duos habes, sit ille tertius; tres habes, sit ille quartus: nihil horum vis. Ecce quomodo diligis proximum tuum, quem tibi facias socium ad istam perditionem.
 
 
-[0674] {#pl.40.0674}
+[674] {#pl.40.674}
 9. Quid tibi dicturus sum, Diligis proximum tuum? Quid illi in aures insusurrabis, homo avare; nisi, Fili, aut frater, aut pater, bonum est nobis ut cum hic vivimus, bene sit nobis? Quantum habebis, tantus eris. Frange lunam, et fac fortunam. Ista susurrabis proximo tuo, quae non didicisti in domo disciplinae, nec audisti hic.
 
 ### CAPUT IX.
@@ -83,7 +82,7 @@ CAPUT X.
 Acute in caecos quosdam avaros. Quomodo praecipitur Deus amari tanquam pecunia. Tundens pectus, nec se corrigens, solidat peccata, non tollit. Et sic tamen horrenda profunditas avaritiae non patet oculis, et scatet animis 8 . Vidimus et caecos avaros: dicatur mihi unde avari sunt caeci, qui non vident. Quod habet nec habet, et tamen avarus est caecus. Quare? Quia credit se habere, avarus est. Fides eum facit divitem: credendo dives est, non videndo. Quanto melius fidem convertit ad Deum 9 ? Non vides quod possides, et Deum tibi sic praedico. Nondum vides: ama, et videbis. Amas pecuniam, o caece, quam nunquam videbis. Caecus possides, caecus moriturus es, quod possides hic relicturus es. Non tenebas et quando vivebas 10 ; quia non videbas quod habebas.
 
 
-[0675] {#pl.40.0675}
+[675] {#pl.40.675}
 11. De Deo quid tibi dicitur? Ecce hoc tibi dicit ipsa Sapientia: Ama illum tanquam pecuniam (Prov. II, 4) . Indignum est, injuriosum est, ut sapientia pecuniae comparetur: sed amor amori comparatur. Video enim hic vos sic amare pecuniam, ut jubente amore pecuniae labores suscipiatis, jejunia toleretis, mare transeatis, ventis et fluctibus vos committatis. Habeo unde eligam quod ametis, sed non habeo quod addam ad amorem quo amatis. Sic me amate, plus nolo me amari, ait Deus. Improbis loquor, avaris loquor: Pecuniam diligitis, tantum me diligite. Certe melior sum incomparabiliter: nolo a vobis ampliorem amorem; quantum diligitis pecuniam, tantum me amate. Erubescamus saltem, confiteamur, et pectora tundamus, non ut super peccata nostra pavimentum solidemus. Nam qui tundit pectus et non corrigitur, solidat peccata, non tollit. Tundamus pectus, et caedamus nos, et corrigamur a nobis, ne ille postea nos caedat, qui magister est. Diximus enim quid hic discatur: jam quare discatur 11 .
 
 ### CAPUT XI.
@@ -93,25 +92,25 @@ CAPUT XI.
 ### CAPUT XII.
 
 
-[0676] {#pl.40.0676}
+[676] {#pl.40.676}
 CAPUT XII.
 13. Mors bona, si vita bona praecessit. Illud potius time, quod si nolis, non erit. Quid? Peccare. Peccare time, quia si amaveris peccata, in aliam mortem irrues; quo posses non venire, si non amares peccata. Modo autem perversus plus amas mortem quam vitam. Absit, inquis. Quis est hominum qui plus amet mortem quam vitam? Forte convinco te, quia plus amas mortem quam vitam. Ecce unde te convinco. Amas tunicam tuam, bonam eam vis: amas villam tuam, bonam eam vis: amas filium tuum, bonum eum vis: amas amicum tuum, bonum eum vis: amas domum tuam, bonam eam vis. Quid est quod etiam bonam vis habere mortem? Quotidie enim rogas, ut quoniam mors ventura est, bonam mortem tibi Deus det; et dicis, Deus avertat a me malam mortem. Plus ergo amas mortem tuam, quam vitam tuam. Mori male times, male vivere non times. Corrige male vivere, time male mori. Sed noli timere: non potest male mori, qui bene vixerit. Prorsus confirmo, audeo dicere, Credidi, propter quod locutus sum: non potest male mori, qui bene vixerit. Jam tu dicis tibi: Non 14 multi justi naufragio perierunt? Certe non potest male mori, qui bene vixerit. Non multos justos gladius peremit hostilis? Certe non potest male mori, qui bene vixerit. Non multos justos latrones occiderunt? Non multos justos bestiae laniaverunt? Certe non potest male mori, qui bene vixerit. Et ego respondeo: Haec tibi enim videtur mala mors? naufragio perire, gladio percuti, a bestiis laniari, mors mala tibi videtur? Nonne istas mortes martyres subierunt, quorum natalitia celebramus? Quod genus mortis non subierunt? Et tamen si christiani sumus, si in domo disciplinae nos esse meminimus, vel cum hic sumus, vel cum hic audimus, si exeuntes hinc non obliviscimur, si meminimus quod hic audimus, nonne martyres beatificamus? Quaere mortes Martyrum; oculos carnis interroga: male mortui sunt. Oculos fidei interroga: Pretiosa in conspectu Domini, mors sanctorum ejus (Psal. CXV, 10, 15) . Quidquid ergo est quod exhorres in morte, omnino non exhorreas, si eos imitaris. Id age, ut bonam vitam habeas; et quaecumque occasio fuerit ut exeas de hoc corpore, exis ad requiem, exis ad beatitudinem, quae non habet timorem nec finem. Nam quasi bona mors divitis in purpura et bysso: sed mala mors sitientis et inter tormenta guttam aquae desiderantis. Quasi mala mors jacentis pauperis ante januam divitis, inter linguas canum, in fame et siti micas de mensa desiderantis: mala mors, aversanda mors. Finem respice: christianus es, fidei oculum intende. Contigit mori inopem illum, et efferri ab Angelis in sinum Abrahae. Quid proderat diviti sepulcrum marmoreum sitienti apud inferos? Quid oberant pauperi panni cum sanie ulcerum ejus, requiescenti in sinu Abrahae? Longe vidit eum requiescentem, quem contempserat jacentem (Luc. XVI, 19-24) . Modo elige mortem: dic mihi, quis bene mortuus est, quis male? Puto quia melius ille pauper, quam ille dives. An vis aromatibus sepeliri, et apud inferos sitire? Respondes: Absit a me. Puto quod hoc dices. Disces ergo bene mori, si didiceris bene vivere. Merces enim bonae vitae, aeterna est.
 
 ### CAPUT XIII.
 
 
-[0677] {#pl.40.0677}
+[677] {#pl.40.677}
 CAPUT XIII.
 14. Auditores verbi alii discentes, alii male excipientes. Qui discunt, christiani sunt: qui audiunt et non discunt, quid ad seminantem? Seminantis manum non terret via, non terrent lapides, non spinae: jactat ille quod suum est. Qui timuerit ne cadat in terram malam, non pervenit ad terram bonam. Et nos dicimus, jactamus semina, spargimus semina. Sunt qui contemnunt, sunt qui reprehendunt, sunt qui irrident. Istos si nos timuerimus, nihil habemus seminare, et in messe habemus esurire. Ergo veniat semen ad terram bonam. Scio quia qui audit et bene audit, deficit, et proficit: deficit iniquitati, proficit veritati: deficit saeculo, proficit Deo.
 
 ### CAPUT XIV.
 
 
-[0678] {#pl.40.0678}
+[678] {#pl.40.678}
 CAPUT XIV.
 15. Quis sit verus magister. Quis est enim magister qui docet? Non qualiscumque homo, sed Apostolus. Plane apostolus, et tamen non apostolus. An vultis, inquit, experimentum ejus accipere, qui in me loquitur Christus (II Cor. XIII, 3) ? Christus est qui docet; cathedram in coelo habet, ut paulo ante dixi. Schola ipsius in terra est, et schola ipsius corpus ipsius est. Caput docet membra sua, lingua loquitur pedibus suis. Christus est qui docet: audiamus, timeamus, faciamus. Et ne contemnas et ipsum Christum, qui propter te in carne natus est, pannis mortalitatis circumdatus; propter te esurivit et sitivit, propter te lassatus ad puteum sedit; propter te fatigatus in navi dormivit, propter te contumelias indignas audivit; propter te a facie sua sputa hominum non abegit; propter te alapas in faciem accepit; propter te in ligno pependit; propter te animam effudit; propter te in sepulcro positus est. Haec omnia forte contemnis in Christo? Vis nosse quis sit? Recole Evangelium quod audisti: Ego et Pater unum sumus (Joan. X, 30) .
 16. Conversi ad Dominum, ipsum deprecemur pro nobis, et pro omni plebe sua astante nobiscum in atriis domus suae: quam custodire protegereque dignetur; per Jesum Christum Filium suum, Dominum nostrum, qui cum eo vivit et regnat in saecula saeculorum. Amen.
 
 
-[40] {#pl.40.40}
+[40] {#pl.40.40.2}
 In Mss. plerisque appellatur Liber, aut Libellus Augustini de Disciplina Christiana, sive de Disciplina Christianorum. In editis Er. et Lov. additur, vel de Dono Disciplinae. Sermo de Disciplina Christiana castigatus est ad Corbeiensem codicem ante annos circiter 800 scriptum, ad Germanensem, Gemmeticensem, Bigotianum, ad Fossatensem abbatiae S. Mauri, ad Cistercienses duos, et ad editiones Er. et Lov. Comparavimus praeterea eas omnes editiones initio Retr. et Confess., t. 1, memoratas M. Aliquot Mss., dignetur. Plerique Mss., et quo vis, securus ambula. Juxta Er Lugd. Ven.: Sed non loquar de invidis. [M.] Juxta Er. Lugd. Ven.: Addo aliud quod dixi. [M.] Mss., non patet oculus, et scatet animus. Cisterciensis Ms.: Quanto melius fides convertit ad Deum? Hic editi addunt, quanto magis perdis; quod abest a Mss. Er. Lugd. Ven.: Diximus enim jam quid hic discatur, quare discatur. Apud Lov. desunt ultima verba, quare discatur. [M.] Juxta Er. Lugd. et Ven., non legistis? non tractastis? [M.] Sic juxta Er. Lugd. Ven. Lov. PP. Benedictini non habent in textu vocem, possitis; nota vero marginalis indicat eam supplendam esse. [M.] Er. Lugd. Ven. Lov. hic et inferius legunt ter, num, pro, non. [M.]

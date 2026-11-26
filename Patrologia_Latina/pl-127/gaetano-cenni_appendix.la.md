@@ -1,17 +1,17 @@
 ---
-id: pl.127.3540
-sigla: pl.127.appendix
+id: pl.127.3540.la
+work: pl.127.3540
 title: "Appendix"
-work: "Appendix"
 creator: "Gaetano Cenni"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 127"
+authority-type: father
+edition: "PL 127"
 columns: "127"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3540.xml)"
 status: current
-anchors: "sigla.reference — {#pl.127.colN}"
+anchors: "migne-column — {#pl.127.colN}"
 ---
 
 # Appendix
@@ -19,95 +19,94 @@ anchors: "sigla.reference — {#pl.127.colN}"
 **Author**: Gaetano Cenni  
 **Series**: PL 127  
 **Columns**: 127  
-
 [127] {#pl.127.127}
 Appendix
 APPENDIX AD CHRONOLOGIAM.
 Exhibenda nunc sunt, quod ante promiseram, unum aut alterum specimen documentorum quae nobis oblata sunt genuina, et maxime illustria ad seriem et notas temporum comprobandas, praesertim in lectissimo museo lapidario saepe a nobis producto et producendo, eminentissimi principis Alexandri cardinalis Albam: quod si appellavero Capitolium alterum ad fastos consulares a Christo nato reddendos ex synchronis monimentis, citra invidiam verbi, dicto constabit veritas. Perinde enim contigit et Romano Capitolio, ut fastos suos veteres et archetypos in foro proximo effossos recuperaret munificentia ac studio alterius principis Alexandri cardinalis e serenissima gente Farnesia: cujus beneficentiae, liberalitati et curae acceptum referunt aetates omnes decus praecipuum Romanae historiae, tum sacrae, tum profanae.
 
 
-[0925A] {#pl.127.0925a}
+[925A] {#pl.127.925a}
 Speciminis igitur gratia duos ex ingenti numero seligam lapides, Latinum unum, alterum Graecum: illum repertum ante annos septem in littore Antiati, impensa et sollicitudine memorati cardinalis Albani, non sine sanctissimi patris laetitia et adhortatione haec solida historiae firmamenta conquirentis; hunc vero jam pridem notum, et ante annos centenos et vicenos, et quod excurrit, editum a Grutero ex Pighii transmissa scheda, desumpta ex libris Antiquitatum Bernardini cardinalis Maffaei; in qua tamen descriptor ita vitiose reddiderat nonnullos versus, ut penitus occultaverit pretiosissimum documentum aerae Tyriorum, in illo marmore compositum cum consulatu Galli et Flacci, adeoque cum caeteris omnibus epochis Orientalium et Occidentalium populorum orbis Romani: quod modo integrum et custoditum in archetypo Romam perlato in museum Albanum, nitidissime sculptum cernimus, et opportune producimus ad aeras universas hoc duplici specimine illustrandas, et stabiliendas in nostris tabulis chronologicis, et antiquitatum genuinarum auctoritate per annos singulos confirmatis.
 
 
-[0925B] {#pl.127.0925b}
+[925B] {#pl.127.925b}
 Marmor igitur primum Latinis litteris insculptum, et in veteris Antii ruderibus repertum, est fragmentum tabulae amplioris, in qua dispositum continebatur Kalendarium Julianum, in columnas duodecim distributum per totidem anni menses, et instructum dietim iisdem plane litteris indicantibus dies fastos, nefastos, et comitiales, necnon aetatem lunae per cyclum octagrammum, quae leguntur in Farnesiano, per alios et per nos edito et explicato in libro de Kalendario et Cyclo Caesaris.
 Praeter festa praecipua Romanorum et indicia ludorum, leguntur in hoc Antiati propriis diebus ascripta gesta praecipua principum familiae Juliae, et in eamdem ascitorum, natales, funera, a Julio Caesare dictatore ad aetatem Claudii; inter quae illud observare non pigeat quod die 20 Augusti consignatur nempe: INFERIAE L. CAESARIS. Diem emortualem Lucii Caesaris nunc primum ex hoc Antiati Kalendario certam, ita proxime definiverat card. Norisius in Cenot. Pis., pag. 265, ut demonstraverit obitum illius principis deberi alicui ex diebus interceptis inter 16 et 21 Augusti, contra Salianum et Ricciolium, protrahentes ad Decembrem. Norisiani computi veritas et felicitas hoc marmore comprobata tanti non esset, ad chronologiam ut ipsemet scribit, si res ejusdem principis tantum attingeret. Quod inde consequitur, hoc ducimus multo pluris habendum. Consequitur autem augmentum fiduciae industriam nostram excitans ad pontificum nostrorum epochas stabiliendas. Perinde enim possunt ex tabulis depositionum SS. martyrum et pontificum, annuo ritu ab Ecclesia memoratarum, dies earumdem firmari, selecta si adjungantur monumenta et comparentur; ac potuit ex marmore Antiatum recognosci, illo nondum conspecto, diem tamen obitus L. Caesaris optime fuisse deductum aequalibus ex documentis lapidum et nummorum per Norisium mature consideratis; quod praestitum similiter cognoscimus in circumscribenda die pugnae Pharsalicae, licet nunc primum declarata sit hoc in eodem fragmento Kalendarii ad diem V Idus Augusti, cum non ignoraretur.
 
 
-[0925D] {#pl.127.0925d}
+[925D] {#pl.127.925d}
 Doluimus reperiri tantummodo potuisse partem hujusce marmoris, quae continet sex menses anni Juliani posteriores a Julio ad Decembrem, eosque non integros cum tabula sequioribus aetatibus in partes secta aut confracta decadem dierum postremam amiserit in singulis mensibus.
 Auget pretium hujus monumenti, licet confracti, pars illa tabulae quae supra Kalendarium extenditur, licet illa quoque mutilata fuerit superius. Exhibet enim genus quoddam fastorum persimile municipalibus, veluti Casinensi, edito in notis nostris ad S. Clementem infra, aliisque apud Gruterum et Fabrottum aliosque antiquarios videndis. Quemadmodum enim in coloniis et in municipiis solemne erat ut, exemplo populi Romani Quiritum, inciderentur quotannis nomina consulum ordinariorum Romae ineuntium magistratum Kal. Januarii, a quibus anni nomenclatura petebatur, deinde recenserentur nomina vel duum virum in coloniis, vel quatuor virum juri dicendo in municipiis, aut quinquennalium, (quod conspicimus in Casinati); ita hoc in lapide ex ruinis Antii effosso signati sunt Romani consules ordinarii serie continuata, cujus fragmentum superstes inchoat a consulatu Cn. Acerronii Proculi, et C. Pontii Nigrini, emortuali Tiberii, aerae autem Christianae 36, et pertingit ad consulatum quintum Tiberii Claudii, collega Orphito, aerae Christi 51. Singulis vero sub collegiis consulum leguntur incisa nomina sex magistrorum, vel pro magistrorum, qui quotannis eligebantur ad curam vel ad impensam ludorum e corporatis vernis, sive libertis domus Augustae in Antiati secessu degentibus (quem a Tiberii aetate ad Adrianum principem frequentatum ab Augustis ostendi in epistola de lapide Antiati ex testimonio veterum scriptorum) et addictis peculiari officio, et opificio sigillatim, ut videtur, in domo Augusta. Clare admodum conspicitur VERNARUM DIES FESTUS ita signatus in illo marmore die 6 Octobris; et inter magistros sub consulatu Tib. Claudii Caesaris et Vitellii II (aerae Christianae 43) legitur LYSIMACHUS AEDITUUS Dei sui VERNANI: quem scilicet genium suum tutelarem et patronum elegerant corporati isti vernae et die festo peculiari celebrabant. Opificia et professiones propriae libertorum et vernarum domus Augustae observantur passim adjunctae nominibus singulorum: sunt autem illae PISTOR, JUSCULARIUS, MENSOR, TEGULARIUS, TOPIARIUS, PAVIMENTARIUS, DISPENSATOR, SUBUILICUS, A SUPELLECTILE, A CORINTHIIS, etc.; aliae quoque nobiliores occurrunt PICTOR, ATRIENSIS, MEDICUS, A BIBLIOTHECA. Verum haec expendenda reservamus explicationi peculiari hujusce monumenti, suo loco edendae.
 
 
-[0926C] {#pl.127.0926c}
+[926C] {#pl.127.926c}
 Chronologiae utilitates hic tantummodo sunt attingendae. Epocha pugnae et VICTORIAE PHARSALICAE ibi adnotata legitur ad diem nonam mensis Augusti DIVUS JUL. PHARSALIAE VICIT. Haec nullis monumentis certa hactenus reddebatur, licet felicissimum ingenium em. cardinalis Norisii ex collatis auctoritatibus veterum scriptorum quam proxime ad illam accesserit in Epocha Syromacedonum, dissert. 3, cap. 5. Praestat attamen omnibus documentis temporum hoc in lapide consignatis series illa consulum, quae plus quam viginti paria incisa fuisse ostendit huic marmori supra hoc semestre spatium extensum a Julio ad Decembrem. Totidem cum referret praecedens semestre deperditum a mense Januario ad Junium, consequitur ut anni continui plus quam quadraginta ac totidem paria consulum nobis ostenderentur e primo Christi saeculo per unicum hunc lapidem, integer si ad nos pervenisset: quibus cum addi possent ex marmore Casinati novem illa consulum collegia ex Capitone et Rufo (Christi 67) ad Vespasiani VI et Titi V (Christi 75) feliciter praeservata et inferius impressa in notis ad S. Clementem, videremus fastos consulares plus quam dimidii saeculi in aera Christiana principis duobus marmoribus musei Albani comprobatos. Supersunt attamen ex illo numero complures in Antiati, ut aenea tabula demonstrat, fideliter expressa ex archetypo, et hic inserenda speciminis gratia ex collectione marmorum Latinorum ad chronologiam pertinentium.
 
 
-[0926D] {#pl.127.0926d}
+[926D] {#pl.127.926d}
 Produco, e lapidibus Graecis ejusdem musei eminentissimi Alexandri card. Albani, alterum documentum et firmamentum chronologiae, conjungens epocham Tyriorum cum aera consulari; quibus connexis, omnes reliquae Orientis et Occidentis orbi Romano cognitae redduntur, non minus certae.
 
 
-[0927] {#pl.127.0927}
+[927] {#pl.127.927}
 Fragmentum inscriptionis superstes in marmorea tabula, reperta in ruinis veteris Antii, studio, et impensis em. ac rev. principis Alexandri S. R. E. cardin. Albani: cujus in celebri musaeo lapidario Romae custoditur.
 Graeca haec tabula exhibet epistolam Tyriorum apud Puteolos degentium, scriptam X Kalendas Augusti, Gallo et Flacco consulibus (id est anno aerae Christi 174) ad magistratum praecipuum, senatum et populum patriae suae, Tyriae scilicet civitatis, quam honestant omnibus titulis ejus dignitatis, Sacrae et inviolatae ac suis legibus utentis, Metropoleos Phoeniciae et plurium civitatum atque Navarchidos, seu classicae. Eosdem titulos Tyro attributos produxerat hoc ipso ex marmore card. Norisius inter epochas Syromaced. de illa agens diss. 4, cap. 3, ubi feliciter, ut solet, assecutus initium aerae Tyriorum, illud perspicue demonstrat ex Actis conciliorum. Ex Gruteri editione mutuatur tantummodo titulorum attributionem. Cordate id quidem; nam schedae Pighianae, a quibus Gruterus excepit, obliteraverant insigne documentum aerae Tyriorum, quod in recenti Gruteriani operis editione perinde latet, licet complures auctores ibi producantur, qui ejusdem lapidis meminerunt. Nemini ex his datum fuit archetypum conferre cum schedis Pighianis. Vidissent profecto integrum et manifestum documentum aerae Tyriorum CCC ex autumno respondere consulibus Tusco et Gallo (in aera Christi 174). Hoc ipsum apertum reddere par est, postquam cardinalis Albani beneficio in Urbem perlatum marmor illustre reddit testimonium epochae Tyri, optime pariatae a cardinali Norisio, ex Actis conciliorum, cum aera Christiana et cum Fastis consularibus Romanorum, unde commensus tutissimus colligitur cum caeteris omnibus chronologiae cardinibus apud Orientales et Occidentales. In marmore igitur Puteolano haec observantur.
 
 
-[0929B] {#pl.127.0929b}
+[929B] {#pl.127.929b}
 Inscriptionis exordium est titulus epistolae, scriptae die decimo Kal. Augusti, Tusco et Gallo consulibus a Tyriis apud Puteolos stationem habentibus, ad senatum et ad populares suos, et quidem incisum litteris amplioribus, licet Gruteri prior et postrema editio minutis characteribus titulum exprimat, perinde ac si essent notae potius quam pars inscriptionis. Ita enim exprimuntur litterae tituli:
 
 
-[0929C] {#pl.127.0929c}
+[929C] {#pl.127.929c}
 Ε ΠΙΤΟΛΗ ΓΡΑΦΕ ΙΑ ΤΗ ΠΟΛΕ Ι, etc.
 Epistola scripta civitati, etc.
 Post hanc epistolam incidi curarunt Tyrii stationem habentes Puteolis Acta senatus Tyriorum ea de re coacti post receptam epistolam, die 21 mensis Dii (qui secundus erat in anno Syromacedonum et Tyriorum, ut laudatus card. Norisius ostendit, diagramma producens anni et mensium Tyriorum, unde cognoscitur diem 21 mensis Dii pariari cum 8 Decembris anni Juliani Romanorum); anno trecentesimo (inchoato) aerae Tyriorum, ex die 19 mensis Octobris Romani, de more annum inchoantis. Hanc aeram ex Actis senatus expressam proxime a receptis litteris, datis X Kal. Augusti Tusco et Gallo consulibus, ita incisam exhibet marmor:
 
 
-[0929D] {#pl.127.0929d}
+[929D] {#pl.127.929d}
 ΑΠΟΙΚΙΩΝ ΒΟΥΛΗ Σ ΑΧΘΕ ΙΣΗ Σ. ΚΑ. ΔΙΟΤ. ΤΟΥ. Ε ΤΟΥ. Τ., etc.
 quae Latine ita reddendae sunt: Colonorum convocato senatu, die 21 mensis Dii, anni tercentesimi, etc.
 
 
-[0930A] {#pl.127.0930a}
+[930A] {#pl.127.930a}
 Pro his autem verbis nitidissime atque integerrime in marmore praeservatis obtrusit imprudens ille descriptor, qui hanc inscriptionem oscitanter exceptam retulerat in libros Antiquitatum Bibliothecae card. Maffaei verba quae sequuntur, nihil de Tyriorum aera indicantia: απολλων του λησαχθεισης δι ου ετους.
 Mirum propterea videri minime debet, si advenae descriptores chronologiae pontificum Romanorum aetatis barbarae, qui ex tribus basilicis patriarchalibus annos, menses ac dies transcribebant sedis singulorum ibi depictos, et elongatos palmis plus quam sexagenis ab oculis inspectantium, tot mendis numerorum insperserunt suos Catalogos raptim transcriptos ex pariete parum illustrato per fenestras angustiores; cum antiquarii aetatis nostrae cultissimae, ac superioris saeculi, dum haec studia florebant et florent, integras dictiones perverterint, et contextum verborum permutaverint, atque ita inemendata iterum excuderint inconsulto archetypo, quod poterant, ut nunc possumus, non modo oculis admovere, sed etiam manibus contrectare. Unum hoc specimen satis docet causam erroris in Catalogis festinanter descriptis, praesertim per hospites regionum ab Urbe elongatarum: et utilitatem ac necessitatem consulendi monumenta cum archetypo, etiam post editiones iteratas aetatis nostrae, hanc laudem professae in antiquitatibus emendate ac fideliter exhibendis. Sed ad inscriptionis Puteolanae epocham redeat sermo.
 
 
-[0930B] {#pl.127.0930b}
+[930B] {#pl.127.930b}
 Annus aerae Christianae communis 174, signatus consulibus Gallo et Flacco, cum initium afferat anni tercentesimi aerae Tyriorum, expressi in Actis senatus rogati ad diem 21 mensis Dii, sive ad 8 Decembris Juliani, ut responsum daret epistolae a popularibus suis ad ipsum datae Puteolis eodem anno, die X Kalendas Augusti, manifestat initium aerae Tyriorum cadere in autumnum anni ante aeram Christi 126. Ex Actis concilii Tyri, recitatis in synodo oecumenica apud Chalcedonem, actione 9, idem initium optime collegerat cardinalis Norisius. Confirmat igitur aerae istius character luculento hoc testimonio comprobatus Acta concilii, et mirifice illustrat commensum epocharum Orientalium cum Occidentalibus.
 
 
-[0930C] {#pl.127.0930c}
+[930C] {#pl.127.930c}
 Gruteri autem editio, etiamsi e schedis mendosis hausta, nec a quoquam posterioribus curis emendata, nobis plurimo adjumento est ad integritatem hujus inscriptionis ad posteros transmittendam. Cum enim intra hoc saeculum, a Gruteri prima editione absolutum, Graeco huic marmori Puteolano fragmenta nonnulla temere fuerint abscissa, nisi Gruteriana illa editio praecessisset, integram dare inscriptionem ex archetypo non possemus. Integram vero dabimus, indicantes characteribus quadratis, seu capitalibus, quos majusculos vocant, litteras in marmore praeservatas; et caeteras in frustis nunc deperditis, quae fuerant aetate cardinalis Maffaei ex archetypo tunc integro transcriptae, et a Pighio transmissae ad Gruterum, exhibebimus minusculis characteribus non capitalibus.
 
 
-[0930D] {#pl.127.0930d}
+[930D] {#pl.127.930d}
 Ε ΠΙΤΟΛΗ ΓΡΑφεισα τη πΟΛΕ Ι
 
 
-[0929] {#pl.127.0929}
+[929] {#pl.127.929}
 ΤΥΡΙΩΝ ΤΗ ΙΕ ΡΑ ΚΑΙ ΑΥΛΟΥ ΚΑΙ ΑΥΤΟΝΟΜΟΥ ΜΗ ΤΡΟΠολεως φοινικη ΚΑΙ ΑΛΛΩΝ ΠΟΛΕ ΩΝ ΚΑΙ ΝΑΥΑΡΚΙΔΟ ΑΡΧΟΥΙ ΒΟΥΛΗ ΔΗ ΜΩ ΚΑΙ ΤΗ κυριας πατριδος ΟΙ Ε Ν ΠΟΤΙΟΛΟΙ ΚΑΤΟΙΚΟΥΝΤΕ ΧΑΙΡΕ ΙΝ ΔΙΑ ΘΕ ΟΥ ΤΟΥ ΚΑΙ ΤΗ Ν ΤΟΥΚΥΡΙΟΥ Η ΜΩΝ ΑΥΤΟΚΡΑΤορος τυχην Ε Ι ΚΑΙ ΤΙ ΑΛΑΗ ΤΑΤΙ ΩΝ Ε ΤΙΝ Ε Ν ΠΟΤΙΟΛΟΙ ΟΟΙ ΠΛΕ ΙΟΥ ΥΜΩΝ ΙΑΙ ΚΑΙ Η ΜΕ ΤΕ ΡΑ Ε ΤΙ ΚΑΙ ΚΟΜΩ ΚΑΙ ΜΕ ΓΕ ΘΕ Ι ΤΩΝ ΑΛΛΩΝ ΔΙΑΦΕ ΡΟΥΑ ΤΑΥΤΗ ΠΑΛΑΙ ΜΕ Ν Ε ΠΕ ΜΕ ΛΟΥΝΤΟ ΟΙ Ε Ν ΠΟΤΙΟΛΟΙ ΚΑΤΟΙΚΟΥΝΤΕ ΤΥΡΙΟΙ ΟΙ ΠΟΛΛΟΙ ΟΝΤΕ ΚΑΙ ΠΛΟΥΙΟΙ ΝΥΝ ΔΕ ΟΛΙΓΟΥ Η ΜΑ ΠΕ ΡΙΕ ΤΗ ΤΟΝ ΑΡΙΘΜΟΝ ΚΑΙ ΑΝΑΛΙΚΟΝΤΕ Σ Ε ΙΤΕ ΘΥΙΑ ΚΑΙ ΘΡΕ ΚΕ ΙΑ ΤΩΝ ΠΑΤΡΙΩΝ Η ΜΩΝ ΘΕ ΩΝ Ε Ν ΘΑ ΔΕ ΛΦΩΙΩΜΕ ΝΩΝ Ε Ν ΝΑΟΙ ΟΥΚ Ε ΥΤΟΝΟΥΜΕ Ν ΤΟΝ ΜΙΘΟΝ ΤΗ ΤΑΤΙΩΝΟ ΠΑΡΕ ΧΕ ΙΝ ΚΑΤΕ ΤΟ Χ Ν· ΜΑΛΙΤΑ Η ΚΑΙ ΤΑ ΑΝΑΛΩΜΑΤΑ Ε Ι ΤΟΝ ΑΓΩΝΑ ΤΟΝ Ε Ν ΠΟΤΙΟΛΟΙ ΤΠ ΒΟΥΘΟΥΙΑ Η ΜΕ ΙΝ ΠΡΟΣ Ε ΤΕ ΘΗ ΔΕ ΟΜΕ ΘΑ ΟΥΝ ΠΡΟΝΟΗ ΑΙ ΥΜΑ ΤΟΥ ΔΙΑΜΕ ΝΕ ΙΝ ΑΕ Ι ΤΗ Ν ΤΑΤΙΩΝΑ ΔΙΑΜΕ ΝΕ Ι ΔΕ Ε ΑΝ ΠΡΟΝΟΙΑΝΤΩΝ ΚΑΤΕ ΤΟ ΔΙΔΟΜΕ ΝΩΝ Ε Ι ΤΗ Ν ΜΙΘΩΙΝ Χ Ν ΠΟΙΗ ΑΘΕ ΤΑ ΓΑΡ Ε ΥΕ ΡΑ ΑΝΑΛΩΜΑΤΑ ΚΑΙ ΤΑ ΓΕ ΙΝΟΜΕ ΝΑ Ε Ι Ε ΠΙΚΕ ΤΗ Ν ΤΗ ΤΑΤΙΩΝΟ Ε Ι ΤΑ ΙΕ ΡΑ ΠΜΕ ΡΑ ΤΟΥ ΚΥΡΙΟΥ ΑΥΤΟΚΡΑΤΟΡΟ ΥΜΠΕ ΟΥΗ Ε ΑΥΤΟΙ Ε ΛΟΓΙΑΜΕ ΘΑ ΙΝΑ ΜΗ την ΠΟΛΙΝ ΒΑΡΩΜΕ Ν ΥΠΟΜΙΜΝΗ ΚΟΜΕ Ν ΔΕ ΥΜΑ ΟΤΙ ΟΥΔΕ ΜΙΑ ΠΡΟΟΔΟ ΓΕ ΙΝΕ ΤΑΙ ΟΥΤΕ ΠΑΡΑ ΝΑΥΚΛΗ ΡΩΝ ΟΥΤΕ ΠΑΡΑ Ε ΜΠΟΡΩΝ ΤΗ Ε ΝΘΑΔΕ ΤΑΤΙΩΝΙ ΩΕ Ν ΤΗ 1 ΒΑΙΔΙ ΒΑΙΛΙΔΙ ΡΩΜΗ παρακαλουμεν ΟΥΝ ΚΛΙ ΔΕ ΟΜΕ ΘΑ ΥΜΩΝ ΤΗ ΤΥΧΗ ΦΡΟΝΤΙΑΤΕ ΤΟΥ ΠΡΑΓΜΑΤΟ Ε γραφθη Ε Ν ΠΟΤΙ ΟΛΟΙ . ΠΡΟ . Ι . ΚΑΛΑΝΔΩΝ . ΑΥΓΟΥΤΩΝ ΓΑΛΛΩ ΚΑΙ ΦΛΑΚΚΩΚορνηλιανω υπατοιν ΑΠΟ * ΑΚΙΟΝ ΒΟΥΛΗ ΑΧΘΕ ΙΗ . ΚΙ . ΔΙΟΥ ΤΟΥ Ε ΤΟΥ. Τ . Ε ΦΗ ΜΕ ροντος ΚΑΛΛΙΚΡΑΤΟΥ ΠΑΥΑΝΙΟΥ ΠΡΟΕ ΔΡΟΥ ΑΝΕ ΓΝΩΘΗ Ε ΠΙΤΟΛΗ ΤΥΡΙΩΝ ΤΑΤΙΝΩΝΑΡΙΩΝ ΑΝΑΔΟΘΕ ΙΑ υπο λαχητος Ε ΝΟ ΑΥΤΩΝ Ε Ν Η Η ΧΙΟΙΝ ΠΡΟΝΟΙΑΝ ΠΟΙΗ ΑΘΑΙ ΑΥΤΟΙ Χ Ν ειστε θυσιας ΚΑΙ ΘΡΗ ΚΕ ΙΑ ΤΩΝ ΠΑΤΡΙΩΝ Η ΜΩΝ ΘΕ ΩΝ Ε ΚΕ Ι ΑΦΩΙΜΕ ΝΩΝ εν ναοις ΚΑΙ ΜΗ Ε ΥΤΟΝΕ ΙΝ ΤΟΝ ΜΙΘΟΝ ΤΗ ΤΑΤΙΩΝΟ ΠΑΡΕ ΧΕ ΙΝ ΚΑΤΕ ΤΟ . . . . ΚΑΙ ΤΑ ΑΝΑΛΩΜΑΤΑ Ε Ι ΤΟΝ ΑΓΩΝΑ ΓΩΝΑΤΟΝ Ε Ν ΠΟΤΙΩΛΟΙ ΤΗ ΒΟΥΘΟΥΙας αυ ΤΟΙ ΠΡΟΤΕ ΘΗ ΝΑΙ ΤΩΝ ΓΑΡ Ε ΤΕ ΡΩΝ ΑΝΑΛΩΜΑ ΤΩΝ ΓΕ ΙΝΟΜΕ ΝΩΝ Ε Ι Ε ΠΙΚΕ ΥΗ Ν. ΤΗ ΤΑΤΙΩΝΟ Ε Ι ΤΑ ΙΕ ΡΑ Η ΜΕ ΡΑ ΤΟΥ Κυριου αυτοκρατορος . . ΠΕ ΟΥΗ ΑΥΤΟΙ Ε ΛΟΓΙΑΝΤΟ . Ι ΝΑ ΜΗ ΤΗ Ν ΠΟΛΙΝ ΒΑΡΩ ΙΝ ΚΑΙ ΥΠΕ ΜΙΜΝΗ ΚΟΝ ΟΤΙ ΟΥΔΕ ΜΙΑ ΠΡΟΟΔΟ ΓΕ ΙΝΕ ΤΑΙ ΑΥΤΟΙ ΟΥΤΕ ΠΑΡΑ ΝΑΥΚΛΗ ΡΩΝ ΟΥΤΕ ΠΑΡΑ Ε ΜΠΟΡΩΝ . Ω Ε Ν ΤΗ ΒΑΙΛΙΔΙ ΡΩΜΠ ΜΕ ΘΗ Ν ΑΝΑΓΝΟΙΝ ΦΙΛΟΚΛΗ ΔΙΟΔΟΡΟΥ Ε ΙΠΕ Ν . ΟΙ Ε Ν ΡΩΜΗ ΤΑΤΙΩΝΑΡΙΟΙ Ε ΘΟ Ε ΙΧΟΝ ΑΕ Ι Ποτε εξ ων αυτοι λαμΒΑΝΟΥΙΝ ΠΑΡΕ ΧΕ ΙΝ ΤΟΙΣ Ε Ν ΠΟΤΙΟΛΟΙ Χ Ν . ΑΧΙΟΙ και νυν οι εν ποτιολοις ΤΑΤΙΩΝΑΡΙΟΙ ΑΥΤΑ ΤΑΥΤΑ ΑΥΤΟΙ ΤΗ ΡΠΙΘΑΙ Η Ε Ι ΜΠ Βουλονται οι εν ρωμη αυΤΟΙΣ ΠΑΡΕ ΧΕ ΙΝ ΑΥΤΟΙ ΑΝΑΔΕ ΧΟΝΤΑΙ ΤΑ ΔΥΩ ΤΑΤΙΟ Νας επι τη αυτη αιρεσι ΠΕ ΦΩΝΗ ΑΝ ΚΑΛΩ Ε ΙΠΕ Ν ΦΙΛΟΚΛΗ ΔΙΚΑΙΑ ΑΧΙΩουσι οι εν ποτιολοις αει ΟΥΤΩ Ε ΓΕ ΙΝΕ ΤΟ ΚΑΙ ΝΥΝ ΟΥΤΩ ΓΕ ΙΝΕ ΘΟ ΤΟΥΤΟ ΤΗ πολει συμφερει φιλακθη ΤΟ Η ΥΝΕ ΘΕ ΙΑ ΑΝΕ ΓΝΩΘΗ ΠΙΤΤΑΚΙΟΝ ΔΟΘΕ Ν ΥΠΟ λαχητο πριμογεΝΕ ΙΑ ΚΑΙ ΑΓΑΘΟΠΟΛΟ ΥΙΟΥ ΑΥΤΟΥ ΤΥΡΙΩΝ ΤΑΤΙΩ Ναριων στατιωνος τυρια ΚΗ ΤΗ Ε Ν ΚΟΛΩΝΙΑ Ε ΒΑΤΗ ΠΟΤΙΟΛΟΙ Ε ΝΩ Ε ΔΗ ΛΟΥΝ παρεχειν την ημετεραν ΠΑΤΡΙΔΑ ΤΙ . . . . . . . . ΙΑ ΔΥΤΗ Ν ΜΕ Ν . . . . . . . . . . . . . ΑΙΡΩΝ
 
 
-[0931] {#pl.127.0931}
+[931] {#pl.127.931}
 Tertium specimen si lector desideret confirmatae chronologiae annorum maxime illustrium ex genuinis documentis lapidum hoc in museo card. Albani praeservatorum, illud habebit initio notarum, ubi reperiet exemplum ex archetypo desumptum consulatus apud nos Christianos omnium celeberrimi, duorum scilicet Geminorum, quod hic non repetam.
 
 
-[0931A] {#pl.127.0931a}
+[931A] {#pl.127.931a}
 Ex his autem speciminibus colligi possunt complura, perquam opportuna tum ad probandam chronologiam, tum ad illustrandam historiam. Nam ex Antiate Kalendario ad firmamentum historiae ac temporum ab excessu Tiberii ad quintum consulatum Claudii quot corollaria repeti valeant, paulo ante satis indicatum fuit. Puteolani vero lapidis, et epistolae Tyriorum stationem ibidem habentium, necnon responsi senatus, ac decreti suae metropoleos documenta nos erudiunt inter caetera tum de usu illarum vocum stationis et stationariorum, alibi adhibito ad rem militarem, hic vero ad coetum, seu collegium, sive ad universitatem popularium illius nationis in colonia Puteolana degentium cum jure sacrorum patrio ritu exercendorum, nec non de communicatoriis litteris eorumdem cum sua metropoli, et de loco Stationis aptando εἰς ἐπισκέυην τῆς στατιῶνος, ad Sacrificia, et ad munera religionis εἴστε θυσίας καὶ θρεσκεῖας, per dies sacros εἴς τὰς ἵερας ἡμέρας. Haec omnia quantum valeant ad explicandam vim vocabuli translati ad consuetudinem et ritum significandum stationis Christianorum nostrorum, ab aetate nascentis Ecclesiae ad nos derivatum, facile intelligimus ex idea eidem vocabulo alligata in hac inscriptione; cujus explicandae et ad nostram rem applicandae locus non deerit ubi de stationibus sermo occurret. Demum ex tertio specimine lapidis consignati celebri nota Consulatus duorum Geminorum, reputet unusquisque apud se quantum firmamenti inde accedat nostris diptychis Ecclesiae, in quas ab initio ejusdem fundationis relatos fuisse dicimus ope ministrorum ad id muneris electorum dies depositionis fidelium, praecipue vero sanctorum martyrum et pontificum summorum. Manifestum enim fit per illius lapidis conspectum, ipso anno Redemptionis nostrae in Hierosolyma completae apud Romanos etiam ethnicos suorum funera ita diligenter fuisse procurata, et in necrologii tabulas digesta adeo accurate, ut non modo referrentur scripto in commentarios familiarum, sed etiam inciderentur marmori nomina singulorum qui inferebantur certo sub consulatu, mense ac die, cum indicatione parietis et columbarii, ubi singulorum cineres conditi asservabantur. Hujusmodi lapide conspecto teste synchrono ejusdem consuetudinis Romae vigentis, quis audeat fidem derogare tabulis nostrorum fidelium Romanorum, eodem saeculo in Urbe conditis per notarios a Clemente papa constitutos, per presbyteros, diaconos, subdiaconos, clericos, fossores, martyrum Actis colligendis, eorumque ministerio addictos etiam a successoribus, et ad ipsorum corpora et reliquias curandas et recondendas adhibitos, atque celebraturos annuis sacris illorum in memoriam Deo oblatis (ut Cypriani epistola, et mos ac ritus Ecclesiae universae demonstrat ubique gentium); quis, inquam, audeat fidem derogare tabulis depositionis episcoporum, diptychis et catalogis martyrum, unde historiae pontificiae origo prima petenda est, cum videat usum Romanis omnibus eadem aetate familiarem exprimendi diem, mensem et annum per laterculos consulares, quo quisque vita functus inferretur? Agnati, amici, haeredes, posteri ad haec pietatis officia civili consuetudine propensi, ubi Christianam fidem edocebantur, et charitatis divinae officiis elevabant eam pietatem naturae erga confratres, qui Christo secum nomen dederant, ad fidem resurrectionis, consecrabant multo perennius praxim Romanam. Haec autem, et similia corollaria ex speciminibus deducenda viam muniunt notis et observationibus in Vitas singulorum pontificum.
 
 ### ADMONITIO BLANCHINI IN SEQUENTES TABULAS.
 
 
-[0932C] {#pl.127.0932c}
+[932C] {#pl.127.932c}
 ADMONITIO BLANCHINI IN SEQUENTES TABULAS.
 
 
-[0931] {#pl.127.0931}
+[931] {#pl.127.931.2}
 Duo brevia additamenta exhibeo, quae videntur opportune nobis oblata ad chronologiae et historiae confirmationem: primum ex his additamentis constat tribus vetustis inscriptionibus aetate Gallieni incisis in totidem aeneis, tabulis, quae venales oblatae sunt hoc anno 2728, eminentissimo ac reverendissimo principi Alexandro card. Albano, ejusque permissu a me descriptae ex autographis eruditorum commodo proferuntur. Plura poterunt inde peti ad chronologiae et historiae confirmationem. Chronologia ibi inveniet Fastorum Consularium comprobationem ad annos aerae Christi communis 260 et 261, in quibus destituebatur genuinis documentis aequalibus ejusdem temporis, unde uterque laterculus impleretur. Habebit lector duplex monimentum consulatus P. Cornelii Saecularis II et C. Junii Donati II, qui pertinet ad annum 260, sequentis vero anni 261 consules Imp. Gallienum IV et Volusianum tertia tabula demonstrabit.
 
 
-[0933] {#pl.127.0933}
+[933] {#pl.127.933}
 Nec destituetur historia peculiari fructu ex iisdem tabulis, siquidem observabit barbariem orthographiae jam tum irrepsisse etiam in ditione Italiae suburbicaria, licet stylus orationis acta publica nondum deformasset. Quod mihi prae caeteris attendendum videtur, est in secunda tabula, versu decimo tertio nomen et usus Diplomatis, nempe cooptatio Patroni per Duplomum: cujus rei et nominis vetustius exemplum aeri aut marmori consignatum non reperi. Rei diplomaticae illustratores invenient quod inde colligant. Geographi quoque in municipiis Ostrensi et Sentino hisce in tabulis memoratis non destituentur aliquo fructu suae exspectationis. Antiquarii vero suas areolas ex hoc fonte irrigabunt, sive formulas cooptandi patronos considerent, sive ritum honorificum offerendi per legatos tabellam aeream post diplomatis auctoramentum jam pridem decreto publico praestitum. Operi nostro Anastasiano commode cadit observatio barbarae deformationis vocum ac litterarum sub Gallieno jam irrepentis in publica documenta; ut mirum minime sit quod sequior corruptela sit consecuta scribendi, pronuntiandi ac dictandi, quam intulere proxima a Gallieno saecula in publicas tabulas, veluti in chartam Cornutianam, donationes et concessiones Gothorum et Langobardorum, et in hujusmodi scripta, quibus historiam pontificiam illustrare conati sumus. En igitur epigraphen trium laminarum quas indicavi.
 Prima alta est palmos Rom. duos, lata palm. 1, uncias 9; altitudini additur tympanus triangularis elevatus uncias 9.
 P. CORNELIO SAECVLARE II. ET IVNIo DONATo II. COS KAL IVLIS
@@ -120,7 +119,7 @@ OSTRE IN MVNICIPIO COLL. CENTON CVM. SCOLA SVA FREQVENTES. SCRIBVNDO AD FVISSENT
 AD ANASTASIUM PROLEGOMENA EDIT. ROM. -VATIC.
 
 
-[0935] {#pl.127.0935}
+[935] {#pl.127.935}
 NE MANIFESTETVR IGITVR SI CVNCTIS VIDETVR TABVLAM AEREAM CONTINENTEM TESTIMONIVM CIRCA EVM NOSTR*E ADFECTIONIS IDEOQVE. Q. RQFRDEA*EAR. V. I CENSERVNT PLACERE CORETIO VICTORINO PATRONO NN TABVL AEREAM CONTINENTEM VERBA DECRETI NOSTRI OFFERRI PER VESSIDIVM FORTVNA TVM CORNELIVM TERTIVM QQ PVBLILIVM MAXIMINVM AVRELIVM VRSINVM. VACERIVM ISTVM COCCEIVM MERCVRIALEM ANTISTIVM MAXIMVM OCTAVIVM CLEMENTEM PETRONIVM FELICEM VESSIDIVM FILOQVIRIVM OCTAVIVM TAVRVM SATRENV* SVPERVM VESSIDIVM VERECVNDV STATIVM FAUSTVM LEGATOS
 Tertia lata palm 2, uncias 3, alta palmos duos et semis cum elevatione tympani perpendiculari unius palmi.
 ( Ubi astericus collocatus est indicat in autographo ita deformatum et barbare sculptum esse contextum orationis. )
@@ -128,5 +127,5 @@ IMP GALLIENO AVG. IIII, ET VOLVSIANO COS XV KAL. SEPTEMBRES
 SENTINI IN TRICLIN*I DOMVS CC. NVMERVM HABENTIBUS SEQUELL*A EIVSDEM COLLEGI IBI REFERENTIBVS CASIDIO SEVERO PATRE N. N. ET HELDIO PEREGRINO PARENTE CVM SIT O*PORTVNVM CREBRIS BENEFICIIS ET ADFECTIONEM AMORIS erg A N. N. EX*IBENTIBVS ADSISTERE ET MUNIFICENTIA meo RVM SICVT O*PORTVNITAS TESTIMONIVM PERHIBERET reMVNERARE IGITVR SI CVNCTIS VIDETUR CORETIVM FUSCVM SPLENDIDVM DECVRIONEM PATRIAE N SED ET PATRONum TRIVM COLL. PRINCIPALIVM ET VESIA MARTINAM CONIVGEM EIVS PATRONAM SED ET CORETIV* SADINVM FILIVM EORVM IAMPRIDEM PATRONOS PER DVPLOMVM A NVMERO N COOPTATOS NVNC TABVLAM AEREAM PATRONATVS EIS OFFERRI VT MERITO HONORE PRO MERITIS INNOTESCAT Q. F. P. D. E. R. I. CC QVOD IN PRAETERITVM CORETI FVSCI PATRONI VPSIAESIAE MARTIN*E PATRON*E ET CORETI SABINI FILI EORVM ERGA AMOR*E BENEFICIA PRAESTITA SVSCEPERIMVS NVNC ETIAM IN FVTVRVM NON DISSIMILIA QVAE NVNC SENTIMVS PERPETVO EX DOMV*M EORVM PROCESSVRA PARI ADFECTIONE*M SPERAMVS ATQVE IDEO CONSENTIRE RELATIONI. BB. VV. CASIDI SEVERI PATRIS N. N. ET HELBI PEREGRINI PARENTIS ET AD REMVNERANDAM EORVM BENEVOLENTI*A QVO LAVTIVS ADQVE PVLCHRIVS DIGNE HONOREM SIBI OBLATVM SVSCIPERE DIGNENTVR DECRETVM ET IN TABVLA AEREA PERSCRIPTVM EISQVE ET A NOBIS PROFECTVM EST LEGATOSQVE FIERI PLACVITQVE HANC TABVLAM DIGNE PR*CSEQVI SATRIVS ACILIVS SATRIVS CLEMENS V' OESIDENVS MEGELLINVS VASSIDENVS VERINVS CASIDIVS SEVERVS AELDIVS PRIMVS HELDIVS PEREGRINVS BRITTIVS MAXIMVS AELIVS HONORATVS PROLVIVS HILARINVS AETRIVS TERMINALIS GAVIVS FELICISSIMVS SATRIVS JANVARIUS CASIDIVS ROMVLVS AETRIVS VERNA SATRIVS VPSUS
 
 
-[127] {#pl.127.127}
+[127] {#pl.127.127.2}
 Ita legitur in marmore, errore forsan quadratarii, nam legendum videtur: ΑΠΟΙΚΙΩΝ ΒΟΥΛΗ ΑΚΘΕ ΙΗ ; Colonorum convocato senatu, etc.

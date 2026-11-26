@@ -1,17 +1,17 @@
 ---
-id: pl.121.5441
-sigla: pl.121.retraction
+id: pl.121.5441.la
+work: pl.121.5441
 title: "Retraction"
-work: "Retraction"
 creator: "Gunther of Cologne"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 121"
+authority-type: father
+edition: "PL 121"
 columns: "121"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5441.xml)"
 status: current
-anchors: "sigla.reference — {#pl.121.colN}"
+anchors: "migne-column — {#pl.121.colN}"
 ---
 
 # Retraction
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.121.colN}"
 **Author**: Gunther of Cologne  
 **Series**: PL 121  
 **Columns**: 121  
-
 [121] {#pl.121.121}
 Retractio
 RETRACTATIO GUNTHARII ADRIANO II DATA.

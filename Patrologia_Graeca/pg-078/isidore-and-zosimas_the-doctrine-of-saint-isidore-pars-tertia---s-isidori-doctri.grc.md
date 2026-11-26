@@ -1,17 +1,17 @@
 ---
-id: pg.078.1797
-sigla: pg.78.the-doctrine-of-saint-isidore-pars-tertia---s-isidori-doctri
+id: pg.078.1797.grc
+work: pg.078.1797
 title: "The Doctrine of Saint Isidore (Pars Tertia - S. Isidori doctrina)"
-work: "The Doctrine of Saint Isidore (Pars Tertia - S. Isidori doctrina)"
 creator: "Isidore and Zosimas"
 language: grc
 original-language: yes
-authority-type: patristic
-volume: "PG 78"
+authority-type: father
+edition: "PG 78"
 columns: "61–179"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Graeca (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pg/1797.xml)"
 status: current
-anchors: "sigla.reference — {#pg.78.colN}"
+anchors: "migne-column — {#pg.78.colN}"
 ---
 
 # The Doctrine of Saint Isidore (Pars Tertia - S. Isidori doctrina)
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pg.78.colN}"
 **Author**: Isidore and Zosimas  
 **Series**: PG 78  
 **Columns**: 61–179  
-
 [61] {#pg.78.61}
 
 

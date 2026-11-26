@@ -1,17 +1,17 @@
 ---
-id: pl.149.5396
-sigla: pl.149.historical-poem-on-the-affairs-of-the-normans
+id: pl.149.5396.la
+work: pl.149.5396
 title: "Historical Poem on the Affairs of the Normans"
-work: "Historical Poem on the Affairs of the Normans"
 creator: "William of Apulia"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 149"
+authority-type: father
+edition: "PL 149"
 columns: "149–1051D"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5396.xml)"
 status: current
-anchors: "sigla.reference — {#pl.149.colN}"
+anchors: "migne-column — {#pl.149.colN}"
 ---
 
 # Historical Poem on the Affairs of the Normans
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.149.colN}"
 **Author**: William of Apulia  
 **Series**: PL 149  
 **Columns**: 149–1051D  
-
 [149] {#pl.149.149}
 Historicum poema de rebus Normannorum
 GUILLELMI APULI HISTORICUM POEMA DE REBUS NORMANNORUM IN SICILIA, APULIA ET CALABRIA GESTIS. Usque ad mortem Roberti Guiscardi ducis, scriptum ad filium Rogerium.
@@ -81,7 +80,7 @@ Explicit liber quintus. Nostra, Rogere, tibi cognoscis carmina scribi Mente tibi
 Finis.
 
 
-[149] {#pl.149.149}
+[149] {#pl.149.149.2}
 Urbanus II papa vixit (juxta Joannem Tiremaeum ) electus (juxta Leibnitium ) anno salutis 1088. Iisdemque temporibus regnabat Rogerius Roberti Guiscardi Apuliae ducis filius. Garganus mons in Apulia ad mare Adriaticum.[LEIBNITIUS.] Volaterranus lib. III Geog. scribit Robertum Guisc. expulisse Sicilia Sarracenos, qui anno sal. 914 Apuliam, Calabriam, Neapolim, et Garganum montem occupaverant. [LEIB.] Meles legitur apud Th. Fazell. posterioris Decad. lib. VI, cap. 1. [LEIB.] Anno salutis 1018; ita [TIREMAEUS.]--Circa 1011, motus in Calabria et Apulia excitarat. [LEIB.] Scribebatur in margine Graecis; quae lectio forte verior est. [TIREM.] Anno 1017, vel paulo ante; ita [LEIB.] An Tumitius, vel Tomitius, usitatum Graecis nomen. Leo Tomitius 1046 a militibus imperator salutatus. [LEIB.] Basilius, et Constantinus filii Romani Junioris.[LEIB.] Leo Pacianus. [LEIB.] Arena fluvius est in meridionali Siciliae latere, ita dictus, quod ad fauces circumjacentes albas teneat arenas. Th. Fazell., lib. VI, c. 4 decad. prioris.[LEIB.] -- At hic Arenulae locus in Apulia est investigandus; quippe Normanni nondum in Siciliam transfretaverant. Basilius Constantinopolitanus imper. regna recepit anno salutis 977. [LEIB.]--Haec nihil ad rem. Et nomine et tempore erravit Leibnitius, de Basilio decimo saeculo regnante notam hic attexens, quae Basilium Graecorum exercitui undecimo saeculo praepositum respicere debuerat. [EDIT. PATROL.] Sigonius hunc Bubaganum vocat, qui Basilii imper. Catapanus erat. [LEIB.] Catapan apud Graecos generalis totius exercitus praefectus. [LEIB.] Aufidus fluvius in Apulia. Italis l' Ofanto. [TIREM.] 1019, ut creditur. [LEIB.] Henricus I rex et imper. 39. [TIREM.]--Henricus, cognomento Sanctus. [LEIB.] In Vita S. Henrici, l. XXII, memoratur Ismaelem (corruptum, puto, et nomen notum, pro Mele ignoto positum) ab imperatore Apuliae praefectum in Babeberg obiisse, et in capitulo Majoris Monasterii tumulatum esse. [LEIB.] Ranulfus Romanorum dux primus. [LEIB.] Pandulpho quarto. [LEIB.] Aversa urbs inter Neapolim et Capuam posita.[LEIB.] Consul pro comite. [LEIB.] Consentit Wilhelmus Gemmeticensis, lib. VII, c. 43. Sed Leo Ostiensis lib. II, c. 67, narrat Ascilittinum Normannum duxisse sororem Ranulfi, eique in comitatu Aversano successisse, et filium Richardum, patrem Jordani, avum Richardi II genuisse. Ranulfum Pandulfus Capuae princeps Aversae comitem fecerat. Richardus I postea Capuae principatum occupavit 1053. Vid. Leon. Ostiens., l. III, c. 16. [LEIB.] Hardoinus Longobardus Normannos ducit; qui cum in expeditione Saracenum quemdam prostravisset, ejus equo, quem sibi pugnando quaesiverat, spoliatus, injuriae ulciscendae cupidus consilium eripiendae Graecis Apuliae cepit. [TIREM.] Qui vulgo Paphlago, imperator factus 1034, obiit 1041. [LEIB.] Regina urbs, cujus olim ingens fuit potentia; et ob hanc causam plurimi nomen civitatis factum esse autumant, quasi regia urbs foret. [TIREM.]
 
 

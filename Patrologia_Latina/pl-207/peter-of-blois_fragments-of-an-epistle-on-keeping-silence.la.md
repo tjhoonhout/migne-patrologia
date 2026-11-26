@@ -1,17 +1,17 @@
 ---
-id: pl.207.7491
-sigla: pl.207.fragments-of-an-epistle-on-keeping-silence
+id: pl.207.7491.la
+work: pl.207.7491
 title: "Fragments of an Epistle on Keeping Silence"
-work: "Fragments of an Epistle on Keeping Silence"
 creator: "Peter of Blois"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 207"
+authority-type: father
+edition: "PL 207"
 columns: "207"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7491.xml)"
 status: current
-anchors: "sigla.reference — {#pl.207.colN}"
+anchors: "migne-column — {#pl.207.colN}"
 ---
 
 # Fragments of an Epistle on Keeping Silence
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.207.colN}"
 **Author**: Peter of Blois  
 **Series**: PL 207  
 **Columns**: 207  
-
 [207] {#pl.207.207}
 Fragmenta epistolae de silentio servando
 FRAGMENTUM EPISTOLAE DE SILENTIO SERVANDO.

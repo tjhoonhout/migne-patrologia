@@ -1,17 +1,17 @@
 ---
-id: pl.009.4165
-sigla: pl.9.index-of-things
+id: pl.009.4165.la
+work: pl.009.4165
 title: "Index of things"
-work: "Index of things"
 creator: "The Editors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 9"
+authority-type: father
+edition: "PL 9"
 columns: "9–1080"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4165.xml)"
 status: current
-anchors: "sigla.reference — {#pl.9.colN}"
+anchors: "migne-column — {#pl.9.colN}"
 ---
 
 # Index of things
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.9.colN}"
 **Author**: The Editors  
 **Series**: PL 9  
 **Columns**: 9–1080  
-
 [9] {#pl.9.9}
 Index rerum
 INDEX RERUM QUAE IN HOC TOMO CONTINENTUR.

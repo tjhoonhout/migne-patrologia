@@ -1,17 +1,17 @@
 ---
-id: pl.171.5735
-sigla: pl.171.on-the-four-virtues-of-an-honest-life
+id: pl.171.5735.la
+work: pl.171.5735
 title: "On the Four Virtues of an Honest Life"
-work: "On the Four Virtues of an Honest Life"
 creator: "Hildebert of Le Mans"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 171"
+authority-type: father
+edition: "PL 171"
 columns: "171"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5735.xml)"
 status: current
-anchors: "sigla.reference — {#pl.171.colN}"
+anchors: "migne-column — {#pl.171.colN}"
 ---
 
 # On the Four Virtues of an Honest Life
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.171.colN}"
 **Author**: Hildebert of Le Mans  
 **Series**: PL 171  
 **Columns**: 171  
-
 [171] {#pl.171.171}
 De quattuor virtutibus vitae honestae
 VEN. HILDEBERTI LIBELLUS DE QUATUOR VIRTUTIBUS VITAE HONESTAE.( E ms. Colbertino, n. 6327. Nondum editus. )
@@ -83,5 +82,5 @@ DE JUSTITIA.
 Justitiae virtus vitiis obsessa duobus, Inter mollitiem saevitiamque sedet. Cura sit ergo vigil, ne vel ferus esse timendo, Indulgens nimium prava licere sinas. Vel dum ferventi studio delicta recidis, Nulli curantem parcere nullus amet. Sed tunc justitiae censura videbitur apta, Et tali fiet regula recta modo. Si disciplinam nec lenta remissio vilem, Nec ferus invisam fecerit esse rigor. Qui vult ergo suam digne componere vitam. Ut sibi vel multis utilis esse queat, Haec praescriptarum virtutum formula cordi Adsit discreta lege tenenda sibi. Ut cum personis causas, loca, tempora pensans, Curet ad haec aptis se variare modis.
 
 
-[171] {#pl.171.171}
+[171] {#pl.171.171.2}
 Forte, lenta perficienda manu. Forte desaeviet. Sic in tractatu praecedenti de honesto et utili: Nec domo Dominus, sed Domino domus debet honestari, cap. De temperantia. Forte admiscenda, vel admittenda. Forte mentis signa superbae. Forte loquendi. Forte leg. Caute accipe et sic neque. Forte magnamini.

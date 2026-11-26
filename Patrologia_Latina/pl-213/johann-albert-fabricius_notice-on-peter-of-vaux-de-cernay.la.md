@@ -1,25 +1,24 @@
 ---
-id: pl.213.4674
-sigla: pl.213.notice-on-peter-of-vaux-de-cernay
+id: pl.213.4674.la
+work: pl.213.4674
 title: "Notice on Peter of Vaux-de-Cernay"
-work: "Notice on Peter of Vaux-de-Cernay"
 creator: "Johann Albert Fabricius"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 213"
-columns: "213–0541"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 213"
+columns: "213–541"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4674.xml)"
 status: current
-anchors: "sigla.reference — {#pl.213.colN}"
+anchors: "migne-column — {#pl.213.colN}"
 ---
 
 # Notice on Peter of Vaux-de-Cernay
 
 **Author**: Johann Albert Fabricius  
 **Series**: PL 213  
-**Columns**: 213–0541  
-
+**Columns**: 213–541  
 [213] {#pl.213.213}
 Notitia
 NOTITIA(FABRIC., Bibliotheca med. et infim. Lat., tom. V, pag. 280)
@@ -27,7 +26,7 @@ Petrus Sarnensis, sive Vallis Sarnaii seu Cernaii ( des Vaux de Cernay ) monachu
 Sammarthani tom. IV, pag. 901. Cum hoc titulo: Historia Albigensium et sacri belli in eos anno 1209 suscepti, duce et principe Simone a Monte-Forti, dein Tolosano comite, rebus strenue gestis, auctore clarissimo Petro coenobii Vallis-Sarnensis ord. Cisterciensis monacho, cruceatae hujus militiae teste oculato.
 
 
-[0541] {#pl.213.0541}
+[541] {#pl.213.541}
 De versionibus Gallicis libri Petri Vallis-Cernaii haec adnotat D. Petit Radel in Histoire littéraire de la France (t. XVII, p. 251) :
 « On connaissait trois traductions françaises de cette histoire, dont une seule a été publiée, et qui est due à Arnaud Sorbin. Elle parut à Paris en 1569, plus de quarante ans avant la première publication de l' original latin. Les deux autres, restées manuscrites, sont attribuées à Guillaume Pellicier, évêque de Montpellier, par le P. Lelong (Bibl. hist. de la France, tom. I, p. 376, no 5743) ; mais c' est une erreur que nous devons ici relever.
 « L' un des deux manuscrits qui contient vraiment la version de Guillaume Pellicier, existe à la bibliothèque de Sainte-Geneviève, et forme un volume in-folio de 249 feuillets: il est intitulé ainsi: Histoire des prouesses et vaillantises de noble seigneur messire Simon comte de Montfort, faites par luy pour la foi catholique en l' église de Dieu, contre les Albigeois hérétiques, depuis l' an de gráce 1206 jusqu à 1218; premièrement composée en latin, par frère Pierre . . . . . ; puis traduicte en françois l' an du Sauveur 1565, par messire Guillaume Pellicier, évêque de Montpellier. Ce manuscrit commence par la traduction de trois lettres d' Innocent III, que Pierre de Vaux-Cernay nous a conservées et qu' il a placées comme preuves à la suite de son histoire.

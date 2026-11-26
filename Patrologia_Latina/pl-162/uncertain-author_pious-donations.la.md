@@ -1,17 +1,17 @@
 ---
-id: pl.162.1085
-sigla: pl.162.pious-donations
+id: pl.162.1085.la
+work: pl.162.1085
 title: "Pious donations"
-work: "Pious donations"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 162"
+authority-type: father
+edition: "PL 162"
 columns: "162"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1085.xml)"
 status: current
-anchors: "sigla.reference — {#pl.162.colN}"
+anchors: "migne-column — {#pl.162.colN}"
 ---
 
 # Pious donations
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.162.colN}"
 **Author**: Uncertain author  
 **Series**: PL 162  
 **Columns**: 162  
-
 [162] {#pl.162.162}
 Donationes piae
 DIVERSORUM DONATIONES PIAE ABBATIAE FONTIS EBRALDI SUB REGIMINE B. ROBERTI DE ARBRISSELLO FACTAE
@@ -544,5 +543,5 @@ Ego F. Joannes Dolensis abbas et conventus fratrum mihi a Domino commissorum pro
 Actum hoc Dolis in capitulo, praesente D. Leodegario archiepiscopo et eodem Roberto et clericis suis.
 
 
-[162] {#pl.162.162}
+[162] {#pl.162.162.2}
 Id est Turonensis. Hic mentio fit archiepiscopi Candatensis; Candatensis vero dioecesis epistola tertia Sulpitii Severi ad Bassulam socrum suam: « Martinus igitur obitum suum longe ante praescivit. Interea causa exstitit, qua Candatensem dioecesim visitaret. »

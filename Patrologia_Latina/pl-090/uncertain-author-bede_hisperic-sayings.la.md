@@ -1,17 +1,17 @@
 ---
-id: pl.090.2179
-sigla: pl.90.hisperic-sayings
+id: pl.090.2179.la
+work: pl.090.2179
 title: "Hisperic Sayings"
-work: "Hisperic Sayings"
 creator: "Uncertain author (Bede?)"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 90"
+authority-type: father
+edition: "PL 90"
 columns: "90"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2179.xml)"
 status: current
-anchors: "sigla.reference — {#pl.90.colN}"
+anchors: "migne-column — {#pl.90.colN}"
 ---
 
 # Hisperic Sayings
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.90.colN}"
 **Author**: Uncertain author (Bede?)  
 **Series**: PL 90  
 **Columns**: 90  
-
 [90] {#pl.90.90}
 Hisperica famina
 HISPERICA FAMINA.
@@ -147,5 +146,5 @@ DE GESTA RE.
 23. Lapsis olim annosae voraginis stadiis rutilante Phoebei orientis aurora, quidam furibundus armatorum latrunculus externas inimicosae telluris adiit metas. Tum glaucicomantes 34 cellium concito tramite lustrantes inter jubas setigerum porcinae indolis notat inter nemora coetum. Hinc quidam robustus ferali dolone tyrannus hirta crassi terebravit latera apri. Jamque roscidum purpureo cruore cadaver lato sollerti tractu torsit cervici, vastamque mancipatores trucidant spathis amarcam, ac ferreo cudunt silicem metallo, apricisque stemicant rogum sarmentis, flammivomusque laris frondeam fumigat clibanus silvam. Hinc quadrigona inserta veribus statuitur craticula, setosasque roseis torrent toles flammeis, ac arboreis crudas insuunt sudibus pernas: ostrea sanguinei licuminis decidunt inter faces stillicidia, assataque carnei ponderis gustant armatores frusta, suillem sorbent faucibus pastum. Hinc progeni istius telluris acculae extremas natalis soli obvallabant assidue oras, ne inimicale paternis polleret discrimen sulcis. Jamque solitis finalis globi lustrantes anfractibus, edictum silvestrea prospectant latrunculum inter robora. Tum frondens irruente caterva frangoricat saltus, ac protervus clamat ilico coetus, quod ex crudeli strage non evaderent de agmine superstites, nusquam atroces alitum veherent in aethera ungues. Hinc strictam furibundi densant aciem tyranni, ac armitera ferunt incidones rostra. Alboreum aereo spargitur chimentum sulco: truces reciproco libramine penetrant dolones, degestaque carneis terebrant spicula toles, ac carnifera purpurei serpunt per latera rivi. Inermes ruunt in obello gigantes, ac assiles solvunt ensibus gigras, dum toxicus irruentem certandi robore frangit latrunculus phalangem, mortifera spoliant vestium strue cadavera, horrendoque jubilant crudeli tumultu. Hinc reduci tramite paternum remeantes in solum, fabulosam exprimunt accolae 35 soriam.
 
 
-[90] {#pl.90.90}
+[90] {#pl.90.90.2}
 De hoc arcanae seu mysticae vel inusitatae Latinitatis genere non semel loquitur Virgilius grammaticus; ejusque brevia exempla ex variis auctoribus profert II. epistolis atque in epitomis. Mihi vero Virgilii doctrinam hoc amplo ejusmodi Latinitatis specimine cumulare placet; quod conferre proderit cum Attonis Vercellensis Polyptico paris ferme generis a me in sexto volumine Vaticanae Scriptorum veterum collectionis edito. Porro Latinae elegantiae amatores hoc sane scriptum diris suo jure omnibus devovebunt: qui tamen Latinae linguae historiam eruditius scrutantur, editori mihi gratiam habebunt. Georgio certe Walchio Latinitatis historiographo disputandi nova occasio hinc orta fuisset, si rem novisset. Cod., amatorum. Id est, accolas. Glossa, id est, manu. A Graeco πάντα, ut infra cognoscitur. Cod., vixerit. Te encliticum, ceu Graecum τε, ut ait Virgilius grammaticus, in epistola de conjunctione, p. 85, qui tamen scribit ce. En duodecim genera Latinitatis, de quibus loquitur Virgilius grammaticus in Epitome v. Ex his duodecim generibus, duo deterrima esse ait, quae aurum Ausonici seu Latini sermonis praecipue inficiunt, barbaricum, videlicet, genus sermonis, et Hispericum, quod postremum hujus opusculi materia est. Glossa, vel carectes. Legem diei intelligit auctor rationem exigendae diei. Glossa, lunae. Cod., aes suum. Graecum, πάντες. Superscribitur ro pro re. Oche, jucunditas, apud Attonem, Polypt. p. 44. Callhas? Dicit, ut puto, auctor se Latina severitate non cohiberi. Jam quod addit Scottigenum eulogium, seu eloquium, id haud scio an auctoris patriam demonstret. Et quidem vocabulum Scottigenum infra recurrit. Cod., contentum. Οὐρανόν. Vaporibus? Devellant gramina? Cod., promerium. Glossa, coelum. Glossa, pisces. Graecum, πάντες. Accolae. Graecum, μικρόν. Calthis? Colles? Ita Cod., 2 manu. At 1, arvis. Cod., palligonis. Vates intelliguntur episcopi in inscriptionibus Christianis a me editis. Hic intelligo sacerdotes. Aestuosum? Collium? Glossa, congeriem.

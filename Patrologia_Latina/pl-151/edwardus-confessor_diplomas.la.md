@@ -1,17 +1,17 @@
 ---
-id: pl.151.4473
-sigla: pl.151.diplomas
+id: pl.151.4473.la
+work: pl.151.4473
 title: "Diplomas"
-work: "Diplomas"
 creator: "Edwardus Confessor"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 151"
+authority-type: father
+edition: "PL 151"
 columns: "151"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4473.xml)"
 status: current
-anchors: "sigla.reference — {#pl.151.colN}"
+anchors: "migne-column — {#pl.151.colN}"
 ---
 
 # Diplomas
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.151.colN}"
 **Author**: Edwardus Confessor  
 **Series**: PL 151  
 **Columns**: 151  
-
 [151] {#pl.151.151}
 Diplomata
 S. EDWARDI REGIS DIPLOMATA.
@@ -114,5 +113,5 @@ Omnes consentientes suscripsimus stabilita apud Westmonasterium, quinto Kal. Jan
 Ego Alfgeatus notarius, ad vicem Reynbaldi regiae dignitatis cancellarii, hoc privilegium scripsi et subscripsi. In Dei nomine feliciter. Amen.
 
 
-[151] {#pl.151.151}
+[151] {#pl.151.151.2}
 Pagius vult legendum anno XXIV.

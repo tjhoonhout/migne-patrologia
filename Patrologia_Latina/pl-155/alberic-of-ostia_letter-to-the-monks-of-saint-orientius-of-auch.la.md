@@ -1,17 +1,17 @@
 ---
-id: pl.155.217
-sigla: pl.155.letter-to-the-monks-of-saint-orientius-of-auch
+id: pl.155.217.la
+work: pl.155.217
 title: "Letter to the monks of Saint-Orientius of Auch"
-work: "Letter to the monks of Saint-Orientius of Auch"
 creator: "Alberic of Ostia"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 155"
+authority-type: father
+edition: "PL 155"
 columns: "155"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/217.xml)"
 status: current
-anchors: "sigla.reference — {#pl.155.colN}"
+anchors: "migne-column — {#pl.155.colN}"
 ---
 
 # Letter to the monks of Saint-Orientius of Auch
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.155.colN}"
 **Author**: Alberic of Ostia  
 **Series**: PL 155  
 **Columns**: 155  
-
 [155] {#pl.155.155}
 Epistola ad monachos S. Orientii Auxitanensis
 EPISTOLA Ad monachos monasterii S. Orientii Auxitanensis, de concordia inter archiepiscopum Auxitanensis Ecclesiae et S. Orientii monasterium.(De BRUGELLES, Chron. de l' Eglise d' Auch, Preuves, IIe partie, p. 49.)

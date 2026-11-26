@@ -1,25 +1,24 @@
 ---
-id: pl.221.4207
-sigla: pl.221.index-of-zoology
+id: pl.221.4207.la
+work: pl.221.4207
 title: "Index of zoology"
-work: "Index of zoology"
 creator: "The Editors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 221"
-columns: "221–0570"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 221"
+columns: "221–570"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4207.xml)"
 status: current
-anchors: "sigla.reference — {#pl.221.colN}"
+anchors: "migne-column — {#pl.221.colN}"
 ---
 
 # Index of zoology
 
 **Author**: The Editors  
 **Series**: PL 221  
-**Columns**: 221–0570  
-
+**Columns**: 221–570  
 [221] {#pl.221.221}
 Index zoologiae
 CCXXII. INDEX ZOOLOGIAE, ORDINE RERUM ALPHABETICO REFERENS QUIDQUID DIXERE PATRES DE BESTIIS VEL ANIMANTIBUS.
@@ -37,7 +36,7 @@ Priusquam ordinem rerum alphabeticum aggrediamur, operae pretium est auctores qu
 INDEX ALPHABETICUS.
 
 
-[0553] {#pl.221.0553}
+[553] {#pl.221.553}
 Accipiter.--De accipitre, S. Isidorus, LXXXII, 466 ; Hugo a S. Victore, CLXXVII, 135 .--Accipiter avis animo plus armata quam ungulis, virtutem majorem in minori corpore gestans; avis avibus rapiendis avida, Rabanus Maurus, CXI, 252 .--Accipiter quomodo plumescat, expandens alas suas ad austrum, Hugo de S. Victore, CLXXVII, 20 .--De duabus accipitrum speciebus, ibid., 21 .--De domesticorum accipitrum curatione, ibid., 22 .--De accipitris in laeva gestatione, ibid. --De pertica super quam stat aut sedet accipiter, ibid. --De accipitrum pedicis seu compedibus, ibid., 22 .--De corrigio et ligamine accipitris, ibid., 23 .--Accipitres neutiquam inclementiae accusandos, S. Ambrosius, XIV, 231 .--De accipitribus, Wernerius abbas, CLVII, 1147 .
 Admoditae (genus serpentum), Rabanus Maurus, XI, 234 .
 Agnus. --De Agno, S. Isidorus, LXXXII, 426 ; Hugo de S. Victore, CLXXVII, 89 , 135 .
@@ -48,7 +47,7 @@ Alites. --De alitibus, S. Isidorus, LXXXII, 459 , 469 ; Rabanus Maurus, CXI, 241
 Alkreya (avis), S. Hildegardis, CXCVII, 1299 .
 
 
-[0554] {#pl.221.0554}
+[554] {#pl.221.554}
 Alroppa (gadus lota), S. Hildegardis, CXCVII, 1284 .
 Amera (avis), S. Hildegardis, CXCVII, 1306 .
 Ammodites S. Isidorus, LXXXII, 446 .
@@ -62,7 +61,7 @@ Anguis.--De angui, S. Isidorus, LXXXII, 442 .--Anguis vocabulum serpentum genus,
 Animantia. De animalibus, S. Isidorus, LXXXII, 423 .--Cur animalia sic dicta, LXXXII, 425 .--Animalia sic dicta quod animentur vita et moveantur spiritu, Rabanus Maurus, CXI, 199 .--Cur jumenta sive terrae animantia operis diei sextae, cum homine deputentur, Rupertus abbas, CLXVII, 244 .--Animantibus indita Dei verbo generationis lex ut in specierum successionibus perseverent, S. Ambrosius, XIV, 245 .--De mira indole nonnullorum animalium in vitandis sibi noxiis atque utilibus prosequendis, ibid., 247 .--De animalium in genere nominibus et speciebus et proprietatibus, Hugo de S. Victore, CLXXII, 88 .--Belluis, robustissimis minutissima animalia terrori sunt atque exitio, S. Ambrosius, XIV, 253 .
 
 
-[0555] {#pl.221.0555}
+[555] {#pl.221.555}
 Anser. --De ansere, S. Isidorus, LXXXII, 466 ; S. Hildegardis, CXCVII, 1293 .--De anseris natura moraliter, Hugo de S. Victore, CLXXVII, 46 .--De anseribus silvestribus, ibid., 136 .--Anser ab assiduitate natandi aptum sumpsit nomen, Rabanus Maurus, CXI, 218 .--Anseris nomen aner dedit per derivationem, ibid. --De fida anserum custodia, S. Ambrosius, XIV, 224 .--Anseres vigiles, Eustathius, LIII, 953.--(Anseres Capitolini), Rabanus Maurus, CXI, 248.
 Antula. --De antula, seu anto seu antelope animali, Hugo de S. Victore, CLXXVII, 57 .
 Aper. --De apro, S. Isidorus, LXXXII, 428 ; Hugo de S. Victore, CLXXVII, 89 .--Aper sic dictus quod in locis asperis commoratur, Rabanus Maurus, CXI, 207 .
@@ -80,7 +79,7 @@ Aspis. --De aspide, S. Isidorus, LXXXII, 443 ; Hugo de S. Victore, CLXXVII, 66 ,
 Aspidochelo, bellua aquatica, habens partem figurae aspidis, partem testudinis, Hugo a S. Victore, CLXXVII, 82 .
 
 
-[0556] {#pl.221.0556}
+[556] {#pl.221.556}
 Astaci (écrevisses de mer ), Eustathius, LIII, 937 .
 Augures. --De auguribus, S. Isidorus, LXXXII, 469 .
 Australis piscis, S. Isidorus, LXXXII, 454 .
@@ -107,7 +106,7 @@ Bradypus (avis), S. Isidorus, LXXXII, 466 .
 Bresma (sparus paegrus), S. Hildegardis, CXCVII, 1278 .
 
 
-[0557] {#pl.221.0557}
+[557] {#pl.221.557}
 Bruchus, Rabanus Maurus, CXI, 258 .
 Bubalus. --De bubalo, S. Isidorus, LXXXII, 428 .--Bubuli vocati per derivationem, quod sint similes boum, adeo indomiti ut pro feritate jugum cervicibus non recipiant; hos Africa procreat, Rabanus Maurus, CXI, 210 .--Bubali in Sueonia capiuntur, Adamus Bremens. can., CXLVI, 649.
 Bubo. --De bubone, S. Isidorus, LXXXII, 464 ; Hugo de S. Victore, CLXXVII, 139 .--De natura bubonis moraliter, ibid, 45 .--Bubo major est noctua, Rabanus Maurus, CXI, 247 .--Avis feralis, onusta quidem plumis, sed gravis semper detenta pigritia in sepulcris die noctuque versatur et semper commorans in cavernis, ibid, 247 .
@@ -130,7 +129,7 @@ Castor. --De castoris natura, Hugo de S. Victore, CLXXVII, 61 .--Castoris a cast
 Celidros serpens, Rabanus Maurus, CXI, 233 .
 
 
-[0558] {#pl.221.0558}
+[558] {#pl.221.558}
 Cenchris serpens inflexuosus, S. Isidorus, LXXXII, 445 .
 Centupeda, S. Isidorus, LXXXII, 446 .
 Cerastes serpens dictus co quod in capite cornua habeat (κέρατα), S. Isidorus, LXXXII, 444 ; Rabanus Maurus, CXI, 228 .--De ceraste, Hugo de S. Victore, CLXXVII, 100 .
@@ -156,7 +155,7 @@ Copprea (piscis), S. Hildegardis, CXCVII, 1275 .
 Coredulus, genus volatile, quasi cor edens, S. Isidorus, LXXXII, 463 ; Rabanus Maurus. CXI, 246 .
 
 
-[0559] {#pl.221.0559}
+[559] {#pl.221.559}
 Cornix, annosa avis apud Latinos Graeco nomine appellatur, S. Isidorus, LXXXII, 466 .--De cornice, Rabanus Maurus, CXI, 252 ; Hugo de S. Victore, CLXXVII, 96 .--S. Hildegardis, CXCVII, 1298 .--Laudatur conricum hospitalitas, S. Ambrosius, XIV, 228 .--Amorem in filios homines a cornicibus edocentur, ibid., XIV, 230 .--Quo modo ciconiae a cornicibus educantur et defendantur, S. Ambrosius, XIV, 228 .--De cornice, Wernerus, abbas, CLVII, 1147 .
 Corvus sive Corax nomen a sono gutturis habet quod voce coracinet, S. Isidorus, LXXXII, 465 ; Rabanus Maurus, CXI, 252 .--Primum in cadaveribus oculum petit, S. Isidorus LXXXII, 465 .--De corvo, Hugo de S. Victore, CLXXVII, 31 , 32 , 33 , 96 , 143 ; S. Hildegardis, CXCVII, 1298 , corvus caryocatacles (hera), S. Hildegardis, CXCVII, 1299 ,
 Costi (vermes), S. Isidorus, LXXXII, 449 .
@@ -184,7 +183,7 @@ Draco (δράκων), major cunctorum serpentium sive animantium super terram, S
 Draco marinus aculeos in branchiis habet ad caudam, spectantes, S. Isidorus, LXXXII, 455 ; Rabanus Maurus, CXI, 238.
 
 
-[0560] {#pl.221.0560}
+[560] {#pl.221.560}
 Dromeda seu Dromedarius, (δρόμος) genus camelorum est minoris quidem staturae, sed velocioris unde nomen habet . . . Quod animal ruminat, S. Isidorus, LXXII, 429 ; Rabanus Maurus, CXI, 211 .--De Dromeda, S. Hildegardis, CXCVII, 1338 .--Hugo de S. Victore, CLXXVII, 91 .
 Drosela (avis), S. Hildegardis, CXCVII, 1304 .
 Ealis bestia cujus corpus equi, maxilla apri, cauda elephantis, cubitalia cornua habens, quarum unum post tergum reflectit, cum altero pugnans. In aqua et in terra aequaliter valet, Honorius Augustodun., CLXXII, 124 .--De eale, Hugo de S. Victore, CLXXII, 86 .
@@ -209,7 +208,7 @@ Fucus (frelon), est major ope, scabrone minor; dictus autem fucus quod alienas l
 Fulica dicta quod caro ejus leporinam sapiat, S. Isidorus, LXXXII, 466 .--Mansueta avis et nigra, anati quidem minor sed compositione corporis consimilis, Rabanus Maurus, CXI, 248.--Avis stagnensis, S. Isidorus, LXXXII. 466 ; Rabanus Maurus, CXI, 248.--Fulica quae abdicatum aquilae pullum nutrit commendanda, S. Ambrosius, XIV, 231 .--De fulica, Hugo de S. Victore, CLXXVII, 56 .--Wernerus abbas, CLVII, 1148 .
 
 
-[0561] {#pl.221.0561}
+[561] {#pl.221.561}
 Furfurio (farfario).--Avis sic dictus quod prius farre in farinam redacto pasceretur, S. Isidorus, LXXXII, 469 .
 Furo a furvo dictus unde et fur quia occultos cuniculos effodit, S. Isidorus, LXXXII, 440 .
 Gallina. --De gallina, Hugo de S. Victore, CLXXVII, 147 .--Domestica gallina, Eustathius, LIII, 949 .--De gallina, S. Hildegardis, CXCVII, 1295 .--Rabanus Maurus, CXI, 248.
@@ -243,7 +242,7 @@ Hippopotamus, vocatus quod sit equo similis; die in aquis commoratur, nocte sege
 Hircus sic dictus quod hirqui sint oculorum anguli, animal lascivum et petulcum, Solus hujus cruor lapidem adamantem dissolvere valet, S. Isidorus, LXXXII, 426 ; Rabanus Maurus, CXI, 203 .--De hirco, Hugo de S. Victore, CLXXVII, 89 , 149 ; S. Hildegard., CXCVII, 1325 .
 
 
-[0562] {#pl.221.0562}
+[562] {#pl.221.562}
 Hirundo dicta quod cibos non sumat residens, sed in aere capiat escas; garrula avis; nunquam praeda est; maria transvolat, ibique hieme commoratur, S. Isidorus, LXXXII, 468 ; Rabanus Maurus, CXI, 251.--De hirundinis utilitate, industria et pietate in filios, S. Ambrosius, XIV, 230 .--De hirundine, Hugo de S. Victore, CLXXVII, 42 , 149 ; S. Hildegardis, CXCVII, 1307 ; Wernerus abbas, CLVII, 1146 .
 Hamocentaurus, Hildebertus Cenoman., CLXXI, 1222 .
 Huso, S. Hildegardis, CLXXVII, 1272.
@@ -276,7 +275,7 @@ Leuerocuta Hugo de S. Victore, CLXXVII; 85.
 Lunax vermis limi dictus quod in limo, vel de limo nascatur, S. Isidorus, LXXXII, 449 ; Rabanus Maurus, CXI, 235 .
 
 
-[0563] {#pl.221.0563}
+[563] {#pl.221.563}
 Lira, S. Hildegardis, CXCVII, 1336 .
 Locusta quod pedibus est longis, S. Isidorus, LXXXII, 471 ; Rabanus Maurus, CXI, 256 .--Da locustae ministerio ad ultimam divinam exsequendam, S Ambrosius, XIV, 237 .--De locusta, Hugo de S. Victore, CLXXVII, 151 ; S. Hildegardis, CXCVII, 1310 .--Locusta terrestris et maritima, S. Isidorus, LXXXII, 471 ; Rabanus Maurus, CXI, 256 .
 Lulligo, S. Isidorus, LXXXII, 456 .
@@ -310,7 +309,7 @@ Mugya (avis) S. Hildegardis, CXCVII, 1310 .
 Mullus (surmulet ) vocatus quod mollis sit atque tenerrimus; mullus in vino necatus iis qui inde biberint taedium affert, S. Isidorus, LXXXII, 453 ; Rabanus Maurus, CXI, 238.--De mullo, Hugo de S. Victore, CLXXVII, 106 .
 
 
-[0564] {#pl.221.0564}
+[564] {#pl.221.564}
 Multipes vermis terrenus, ex multitudine pedum vocatus, S. Isidorus, LXXXII, 449 ; Rabanus Maurus, CXI, 235 .--De multipede, Hugo a S. Victore, CLXXVII, 104 .
 Mulus a Graeco dictus quod tardas mulendo in gyrum ducat malas, S. Isidorus, LXXXII, 432 , 433 ; Rabanus Maurus, CXI, 215 .
 Muraena (μύραινα) eo quod complicet se in circulos, S. Isidorus, LXXXII, 455 ; Rabanus Maurus, CXI, 238.--Muraenae catulos pariunt, Eustathius, LIII, 937 .--De muraena, Hugo de S. Victore, CLXXVII, 108 ; Wernerus abbas, CLVII, 893 .
@@ -342,7 +341,7 @@ Ossifragus (orfraie) vulgo appellatur avis quae ossa ab alto dimittit et frangit
 Ostrea (huitres) dicta est a testa (ὅστραξ), quibus mollities interior carnis munitur, S. Isidorus, LXXXII, 457 ; Rabanus Maurus, CXI, 239.--Ostrea, Eustathius, LIII, 937 , 939.--Musculi sunt ostreae masculi, Rabanus Maurus, CXI, 239.
 
 
-[0565] {#pl.221.0565}
+[565] {#pl.221.565}
 Otther (lutrae species), S. Hildegardis, CXCVII, 1329 .
 Ovifici (pisces), Eustathius, LIII, 937 .
 Ovis, molle pecus lanis, corpore inerme, ab ablatione dictum, S. Isidorus, LXXXII, 425 .--De ove, Hugo de S. Victore, CLXXVII, 88 ; S. Hildegardis, CXCVII, 1326 .--Oves silvestres fecundiores, Eustathius, LIII, 961 .
@@ -372,7 +371,7 @@ Picus a Pico Saturni filio nomen sumpsit, eo quod eo in auspiciis utebantur, S. 
 Pisces cur sic dicti, Rabanus Maurus, CXI, 237 .--Pisces a pascendo, S. Isidorus, LXXXII, 450 .--Cur reptilia dicta suut quidam pisces, Ambrosius, XIV, 203 ; S. Isidorus, LXXXII, 450 ; Rabanus Maurus, CXI, 237 .--De generatione piscium, Rabanus Maurus, CXI, 239.--Multiplex piscibus ratio generandi et singularis in prolem pietatis sensus, S. Ambrosius, XIV, 208 .--Pisces cur tum bene dentati; hi sibi invicem in escam cedunt, ibid., 210 .--Cuique piscium generi praescripta sunt sua domicilia.--Quidam pisces ad sobolem loca mutant, ibid., 217 .--De piscibus atlantici maris, ibid., 220 .--Sunt pisces aequorei, littorei, altivagi, petrei, gregales, belluini, immanes, minutique, Eustathius, LIII, 937 .--Est propria sors piscibus propriaque natura et cibus differens certaque vivendi conditio, ibid., 937 .--Alterius generis sunt qui dicuntur testicales et alterius ea quae mullitestia nominantur, ibid., 937 .--Alios pisces noverunt, hi qui in mare piscantur Indiacum et alios qui pelagus rimantur Aegyptium, ibid., 938 .--Magna est piscibus vivendi diversitas, nimia etiam in cujusque generis successione discretio, ibid., 938 .--Multi piscium non incubant suis ovis, sed aqua suscipiens ovum facit animal, ibid., 938 .--Nullus piscium ex parte dimidia dentibus est armatus, sicut oves et boves: cuncti vero pisces acutissima dentium acie condensantur, ibid., 938 .--Migrationes piscium, ibid., 940 , 941.--De piscibus vagantibus, Rabanus Maurus, CXI, 239--Comparatio piscium et avium, S. Ambrosius, XIV, 225 ; Eustathius, LIII, 947.--De piscium diversorum naturis, ibid., 935; Hugo de S. Victore, CLXXVII, 105 , 106 , 107 , 157 ; S. Hildegardis, CXCVII, 1365 , 1266 - 1269 .
 
 
-[0566] {#pl.221.0566}
+[566] {#pl.221.566}
 Polypus id est multipes, S. Isidorus, LXXXII, 455 .--De astutia polypi, S. Ambrosius, XIV, 215 ; S. Isidorus, LXXXII, 455 .--De polypo, Hugo de S. Victore, CLXXVII, 108 ; Wernerus abbas, CLVII, 893 .
 Polypodes, Eustathius, LIII, 937 .
 Porcus quasi spurcus, ingurgitat enim se coeno, S Isidorus, LXXXII, 428 ; Rabanus Maurus, CXI, 206 .--De porco CLXXVII, 137 ; S. Hildegardis, CXCVII, 1325 .
@@ -391,7 +390,7 @@ Ricinus vermis canis, vocatus eo quod haeret in auribus canum, S. Isidorus, LXXX
 Rotega (piscis), S. Hildegardis, CXCVII, 1279 .
 
 
-[0567] {#pl.221.0567}
+[567] {#pl.221.567}
 Rulheulet (piscis), S. Hildegardis, CXCVII, 1282
 Sagena, Hugo de S. Victore, S. Isidorus, CLXXVII, 159 .
 Salamandra vocata quod contra incendia valeat, cujus inter omnia venena vis maxima est, S. Isidorus, LXXXII, 446 ; Rabanus Maurus, CXI, 233 .--De salamandra, Hugo de S. Victore, CLXXVII, 65 .
@@ -420,7 +419,7 @@ Snepha (avis), S. Hildegardis, CXCVII, 1302 .
 Solpunga serpens est quae non videtur, S. Isidorus, LXXXII, 446 .
 
 
-[0568] {#pl.221.0568}
+[568] {#pl.221.568}
 Sorex Latinum est eo quod rodat et in modum serrae praecidat, S. Isidorus, LXXXII, 440 ; Rabanus Maurus, CXI, 226 .--De sorice, Hugo de S. Victore, CLXXVII, 93 .--Sorex araneus (spiezmo), S. Hildegardis, CXCVII, 1336 .
 Sparus (a spargendo ) piscis a lancea missili traxit nomen quod ejusdem figurae sit, S. Isidorus, LXXXII, 454 .
 Sperwere (avis), S. Hildegardis, CXCVII, 1297 .
@@ -451,7 +450,7 @@ Tinea vestimentorum vermis quod teneat et eo usque insideat, quoad erodat, S. Is
 Torpedo vocata eo quod corpus torpescere faciat si eam quisquam viventem tangat, S. Isidorus, LXXXII, 455 , 456 .--De torpedine, Eustathius, LIII, 937 ; Hugo de S. Victore, CLXXVII, 108 .
 
 
-[0569] {#pl.221.0569}
+[569] {#pl.221.569}
 Tragelaphi a Graecis nominati, qui dum eadem specie sint ac cervi, villosos tamen habent armos ut hirci, qui non alibi sunt quam circa Phasidem, S. Isidorus, LXXXII, 427 ; Rabanus Maurus, CXI, 204 .
 Tuci quos Hispani cuculos vocant, a propria voce nominati; horum salivae cicadas gignunt, S. Isidorus, LXXXII, 468 .--De tuco (cuculo), S. Hildegardis, CXCVII, 1302 .
 Turdi a tarditate dicti, hiemis enim confinio se referunt, S. Isidorus, LXXXII, 468 .
@@ -471,7 +470,7 @@ Vacca dicta quasi boacca; est enim ex qualitate mobilium nominum, S. Isidorus, L
 Vermis est animal quod plerumque de carne vel de ligno et sine ullo concubitu gignitur; sunt autem vermes, aut terrae, aut aquae, aut aeris, aut carnium, aut frendium, etc., S. Isidorus, LXXXII, 448 .--Vermis non ut serpens, apertis passibus graditur, sed in directum corpusculi sui partes gradatim porrigendo contractas, contrahendo porrectas motum explicat, S. Isidorus, LXXXII, 449 .--Quid sit vermis, Hugo de S. Victore, LXXVII, 103.--De vermibus, Rabanus Maurus, CXI, 235 ; Hugo de S. Victore, CLXXVII, 105 , 163 .--De vermibus carnium, ibid., 104 .--Vermes carnium hemicraneus, lumbricus, ascaridae, costi, pediculi, pulices, leudes, tarinus, ricinus, usia, cimex, S. Isidorus, LXXXII, 449 ; Rabanus Maurus, CXI, 236.
 
 
-[0570] {#pl.221.0570}
+[570] {#pl.221.570}
 Vermis Indicus, S. Ambrosius, XIV, 237 .
 Verres eo quod grandes habeat vires, S. Isidorus, LXXXII, 428 ; Rabanus Maurus, CXI, 206 .
 Vervex (mouton), vel a viribus dictus, quod caeteris ovibus sit fortior, vel quod sit vir, id est masculus, vel quod vermem in capite habeat, S. Isidorus, LXXXII, 425 , 426 ; Hugo de S. Victore, CLXXVII, 89 .

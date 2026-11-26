@@ -1,17 +1,17 @@
 ---
-id: pl.170.8623
-sigla: pl.170.on-the-controversies-between-hermann-and-eginon
+id: pl.170.8623.la
+work: pl.170.8623
 title: "On the Controversies between Hermann and Eginon"
-work: "On the Controversies between Hermann and Eginon"
 creator: "Udascalcus of St. Ulrich in Augsburg"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 170"
+authority-type: father
+edition: "PL 170"
 columns: "170"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/8623.xml)"
 status: current
-anchors: "sigla.reference — {#pl.170.colN}"
+anchors: "migne-column — {#pl.170.colN}"
 ---
 
 # On the Controversies between Hermann and Eginon
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.170.colN}"
 **Author**: Udascalcus of St. Ulrich in Augsburg  
 **Series**: PL 170  
 **Columns**: 170  
-
 [170] {#pl.170.170}
 De controversiis inter Hermannum et Eginonem
 UDASCALCI NARRATIO DE CONTROVERSIIS INTER HERMANNUM ET EGINONEM.(CANISIUS, Antiq. lect. edit. Basnage, t. III, p. II, p. 3.)
@@ -36,73 +35,73 @@ III. De tempore quo scripsit. --De tempore quo Narrationem scripsit, vix dubium 
 PROOEMIUM SEQUENTIUM.
 
 
-[0837] {#pl.170.0837}
+[837] {#pl.170.837}
 Sub venerabili abbate Eginone pro Christi positis in dispersione sancti Oudalrici et S. Afrae coenobitis Oudalscalcus, servus eorum, utinam non inutilis, bravio donari aeternae beatitudinis.
 
 
-[0837A] {#pl.170.0837a}
+[837A] {#pl.170.837a}
 Gratia Solis justitiae (Malach. XLII) illustrati nationis pravae atque perversae renuntiastis caecitati, ac per hoc in persecutione propter justitiam tribulati (Philip. II) , evangelica attestatione meruistis esse beati (Matth. V) . Patrem enim vestrum spiritualem carni et sanguini praeposuistis, immundum tangere noluistis, dum ipso docente Augustensem dictum episcopum in interdictis sacramentis, minime recepistis. Quapropter vestrae quasi in praemium conceditur sanctitati, ut si qui ex vobis ab eo sunt ordinati, nulli per hoc canonum subjaceant severitati, sed in ejusdem Patris vestri pendeat potestate, ab hujusmodi contagio apostolica vos absolvere auctoritate, maxime illos qui post factam sibi pontificalis officii suspensionem, ullam ab eo percepere consecrationem
 
 
-[0839A] {#pl.170.0839a}
+[839A] {#pl.170.839a}
 Ut autem Pater idem magis ac magis honoretur vel ametur, qualiter sit abbas constitutus litteris commendetur, tum pro cavenda oblatrantium falsitate, tum pro tenenda rei hujus veritate. Dein quomodo dictus episcopus investiatur, ut totum gratiae tribuendum esse doceatur, quidquid in eo vel sub eo ab Ecclesia recipiatur. Quantis etiam miraculorum beneficiis locus vester sub tali abbate declaratur, ad laudem Dei, memoriae non subtrahatur. Postremo tyrannide impiorum praevalente, quomodo locum ipsum Ecclesia reliqueritis praecipiente, calamo non dissimuletur, ut ad tantum justitiae fervorem exaequandum posteritas provocetur.
 
 ### NARRATIO DE CONTROVERSIIS INTER HERMANNUM ET EGINONEM.
 
 
-[0840A] {#pl.170.0840a}
+[840A] {#pl.170.840a}
 NARRATIO DE CONTROVERSIIS INTER HERMANNUM ET EGINONEM.
 
 ### I.
 
 
-[0839] {#pl.170.0839}
+[839] {#pl.170.839}
 I.
 
 
-[0839B] {#pl.170.0839b}
+[839B] {#pl.170.839b}
 Egino abbas; Henricus imperator Neronem agit. --Anno Dominicae incarnationis millesimo centesimo nono, Augustensi coenobio in honore sancti Udalrici et S. Afrae 1 constructo, dominus Egino abbas inthronizatur, qui in eodem loco regulari educandus disciplina, puer a parentibus Deo, sub venerabili ejusdem monasterii abbate Diemaro, oblatus, per incrementa temporum apprime sacris est litteris imbutus. Puerili autem flore ad juventutis maturitatem perducto, honestioris vitae pollebat studio. Sed quia schisma vigebat ibi tunc temporis illud, cujus erat caput Henricus rex, causa Wibertus, consilio meliore locum mutavit eumdem: praesertim cum praedicto Patre sanctissimo jam dudum orbatus fuisset, et alii in eodem schismate constituto subdi noluisset. Perveniens ergo ad S. Blasii cellam, Nigra in silva sitam, benigne ab omnibus suscipitur, ibique tam diu prudens tyro conversatur, quousque in bonae memoriae Gebehardi Constantiensis episcopi, de sede jam expulsi, ministerium assumeretur. Tanta siquidem persecutionis rabie praefatus tyrannus in catholicam exarsit Ecclesiam, ut Neronem mysterium iniquitatis operantem ab inferis emersisse timeres, nisi quod ille Petro occiso nullum sedi apostolicae, ut iste haeresiarcham Wibertum intruserit, cui etiam cunctis catholicis episcopis proturbatis, sedes eorum per superpositos subdiderit (II Thess. II) . Illi, inquam, reverendo praesuli pater iste adeo necessarius, adeo fuit acceptus, ut saepius legatione ejus ad domnum papam fungeretur, deposito interdum ex obedientia habitu monachico, ut hostis per simulatam saecularium speciem falleretur. Quid plura? totius laboris et angustiae ejus comes permansit individuus, donec pace Ecclesiae reddita, sede receptus est propria. Per idem tempus praedictum Augustense coenobium Patre carebat; domnus autem Egino, jam ut emeritus miles quietem monasterii velut in praemium receperat. Ad quod Augustenses fratres, nuntios mittentes, confratrem suum revocabant et animo concordi in abbatem sibi eligebant, quem ille renuens ut puta onus, honorem penitus abdicasset, si non ex supra memorati praesulis jussione, nec non multarum spiritualium vel catholicarum personarum persuasione subire acquievisset, maxime cum Augustensis episcopus, a quo erat investiendus, communionem Ecclesiae jam recepisset, insuper et abjurationem omnis haereseos in praesentia apostolicae sedis legati fecisset. Nullus enim eorum, qui Wiberti et Henrici consenserant haeresi, ab apostolica sede recipiebatur, qui non prius eadem peste cum capitibus suis abjurata, catholicam Ecclesiam publice profitebatur.
 
 
-[0840C] {#pl.170.0840c}
+[840C] {#pl.170.840c}
 Hoc in loco minus praetermittendum videtur, quod quidam veritatis subversores quasi ratiocinando calumniantur dicentes huic patri sedem non vacasse; dum tres eo superveniente fateantur inibi sedisse. O linguam mendosam, o labia dolosa: ideo posuerunt in coelum os suum, ut lingua eorum transeat in terram (Psal. LXXII) . Tres, inquiunt, ibi sederunt. Si tres fuerunt, aut omnes, aut duo ex illis superpositi exstiterunt; si omnes, nullus eorum abbas; si autem duo, Pater iste non tribus, sed uni est superpositus. Ergo sive illud sit, sive illud, falsum est quod dictum. Verum ut fidelibus, ne offendant, rei hujus veritas patefiat, transcursis obturata aure Scyllaeis canibus, his dictis intendatur.
 
 ### II.
 
 
-[0840D] {#pl.170.0840d}
+[840D] {#pl.170.840d}
 II.
 Hartmannus abbas Augustensis. Egino eligitur abbas. --Defuncto igitur ejusdem Augustensis loci abbate nomine Sigahardo, domnus Hartmannus Gotwigensis abbas eidem praeficitur coenobio. Quod quia intolerabile visum est Ecclesiae (talem scilicet personam a schismatico episcopo nomen regiminis accepisse) quod incaute fecit, in sua rediens correxit. Deinde non multo evoluto tempore quidam nomine Beringarius, Vuldensis professus, Augustensibus vero incognitus, pro fratris sui munere obsequii, locum ipsum suscepit regendum. Qui, etsi idiota fuisset, tamen quia contra statuta canonum, non a fratribus electus, ut puta ignotus, illo advenisset, intellexit, intelligens et ipse discedendo correxit. Haec tamen omnia in schismate et a schismatico praesule sunt facta. Tandem illa generali absolutionis dispensatione per apostolicae sedis legatos, videlicet Richardum Albanum et Gebehardum Constantiensem episcopos in Teutonici regni diffusa latitudine etiam Augustensis episcopus amicitia non excludebatur: qui, ut praedictum est, per haereseos abjurationem et unicae Ecclesiae professionem, reconciliabatur. Tamen quia tempus miserendi (Psal. CI) nondum advenit, etsi religiosus alterius iterum loci, videlicet Wezzinesbrunnensis abbas et huic Augustensi supervenit. Hic quanto prudentior, altiora se quaerendo (Eccli. III) , cecidit tanto celerior, fratribus quoque suis idipsum exigentibus, sua repetendo, surrexit.
 
 
-[0841B] {#pl.170.0841b}
+[841B] {#pl.170.841b}
 Tandem, rebus, ut dictum est, ecclesiasticis tranquille dispositis, non neophytus, non alienus, vel alio ovili occupatus, sed loci ab infantia professus, Pater Egino, nullo praesidente, eligitur abbas; canonice electus ordinatur. Et unde vel cui superpositus? Ecclesia in schismate positum deposuit; alienigena oves, ut puta non proprias, deseruit; pastorem suum grex derelictus recepit. Sic nimirum sic tribus constitutis, imo destitutis abbatibus quartus, ut fertur, Pater iste est superpositus. Sed ut oblatrantibus breviter concludamus, aut iste statuatur, ut illi deponantur; aut illi tres approbentur, ut iste reprobetur. Ex his duobus parum laborantes, unum scilicet probabile imo necessarium, alterum illis semper laboraturis probandum dimittimus. Necdum stylus retrahi poterit, dum qualiter inimicus proprio confodiatur mucrone, occurrit.
 
 ### III.
 
 
-[0841C] {#pl.170.0841c}
+[841C] {#pl.170.841c}
 III.
 
 
-[0841D] {#pl.170.0841d}
+[841D] {#pl.170.841d}
 Hartmannus abdicat. --Causa exstitit, qua praelibatus Gotwigensis abbas, Augustam veniens, huic Patris nostri investiturae interfuit. Tum vero grande cerneres spectaculum, quomodo scilicet abbas electum nostrum veluti robustior agonotheta debellaret exspectantium. Sic se habet popularis concursus, litibus nimirum oblectari et seditionibus, ut hinc partem plausibus attollat, inde parti illudat. Verum hic pugna non praeveniente, spes illam affectantium delusa est, nullo vincente, nullo ruente. Si quidem abbas, quod ante non fecerat, curam vel nomen hujus regiminis publice abdicarat, fratribus obedientiae voto indulso, familiae etiam sacramento quo sibi erat obligata resoluto. Ingens tamen clamor populi, Deum super his collaudantis attollitur, ut et tali acclamatione insidiatori adulterans suspicio tollatur. Vides adhuc aemule primum et maximum de illis tribus abbatibus, dextras nobis dedisse. Videbis et ultimum, non tamen minimum (Gal. XXI) , eadem postea fecisse, nisi tibimet contrarius, nobiscum fatearis, neutrum eorum necessarium exstitisse. Etenim extra legem usurpans potestatem, sicut ei cui jure debetur, intromittendo, non nocet; sic non ejus, sed propriae tantum saluti, ab illicitis cessando prospiciet. Dominus quippe facit judicium patientibus injuriam (Psal. CXLV) , non irrogantibus.
 
 
-[0842A] {#pl.170.0842a}
+[842A] {#pl.170.842a}
 Hoc ergo ordine pater iste intronizatus, ut alter Jeremias (Jerem. I) , vitiorum spinas quae inibi ultra modum succreverant, omni coepit annisu evellere, atque virtutum germina quoslibet viros convocando religiosos studuit excolere. Unde contigit ut locus ex incolentium pravitate jam diu abjectus ac despicabilis, per hujus bonae conversationis odorem vitae, acceptus haberetur et honorabilis, adeo ut in brevi numerus Deo fideliter servientium augeretur, praediis quoque vel Ecclesiae thesauris copiosius ditaretur. Sancti etiam, quorum ibi venerantur patrocinia, majori signorum vel miraculorum clarificantur gloria. Ex quibus, multis praetermissis, pauca subnotentur, quae specialius ad ejusdem Patris nostri consolationem pertinere videntur.
 
 ### IV.
 
 
-[0842B] {#pl.170.0842b}
+[842B] {#pl.170.842b}
 IV.
 Bruno daemoniacus sanatus. --Quidam ex laico conversus, Bruno vocatus, ab eo monachus ordinatur, aliquandiu sanus et incolumis commoratur. Credo tirocinii fervore tepefacto, vis daemoniaca, quae ad tempus recesserat, jam septempliciter aucta redibat. Frenesi namque arripiebatur graviter, et sicut se habet hoc genus, vix a multis captus tenebatur (Matth. XII) . Nobis vero mirantibus super his atque stupentibus, etiam domnus abbas accurrit festinantius. Stridet miser dentibus, ligno duriori, ne linguam masticando consumat, fit gargarismus. Videres pectus, utpote ubi minus premebatur, in cumulum succrescere, faciem pallescere, totum vero corpus tremere, quaelibet contigua velle carpere ac secum discerpere. At ubi benedictionem Patris nostri promeruit, paulatim quasi de somno gravi evigilans resedit, sicque ut nunquam daemoniacus languor rediret, convaluit.
 
 ### V-IV.
 
 
-[0842D] {#pl.170.0842d}
+[842D] {#pl.170.842d}
 V-IV.
 Epileptici sanati ad S. Afram. --Alii quoque duo ex eodem monasterio fratres, quorum unus Adalgoz, alter Hecil vocabatur, eadem epilepsia, diverso tempore, non diverse corripiebantur. Quibus ut ab ipso Patre quaedam sancta praecantabantur, nobis astantibus, in momento et illi sanabantur.
 Turbis aliquando ad festum patroni nostri sancti Udalrici undique versum confluentibus, quidam homo novem jam annis et dimidio ita contractus, ut plantis pedum natibus velut innatis videretur, asello vectus advenit. Cujus etiam asini dorso digiti pedum sessoris impressi cernebantur; ut quantum vitium naturae dominaretur humanae, et ex animalis vulnere, contra naturam scilicet inflicto, colligatur. Hic nobis missarum solemnia ad altare sancti Udalrici celebrantibus, manibus reptans et genibus, ad sepulcrum beatae Afrae pervenit, ibique spe aliquantula sanitatis, ut postmodum ipse retulit, orationem fudit. Interim animo occurrit, artus jam diu contractos velle distendere, maxime cum gravius quam solebant coepissent dolere. Tota ergo nitens virtute, plantas vix modicum e carnium cavernis potuit removere. Nervi vero se paulatim extendentes crepitare audiebantur, ita vero ut cremium aridissimum confringi putaretur. Tum ipso prae dolore nimium vociferante, a populo irruente sustollitur, et ad tumbam sancti Udalrici defertur; ubi cum diutius sine voce et motu jacuisset, subito pectus coepit intumescere, ita ut cuncta corporis interioria ibi timerentur erumpere. Quapropter cunctis astantibus, animae egressum praestolantibus, saepe dictus Pater monasterii, salviae folio muti linguae supposito interrogat quomodo valeat. Bene, inquit, domine, bene; si tantum curam habebitis de me. Exinde Pater accepit eum in sua. Nondum septem diebus completis, clero et populo convenientibus, crucem iste tam diu vermis et non homo, per medium civitatis portabat, cunctisque Deum magno cum tripudio glorificantibus, quia perfectae sanitati redditus esset, saltibus laetitiae demonstrabat.
@@ -110,41 +109,41 @@ Turbis aliquando ad festum patroni nostri sancti Udalrici undique versum conflue
 ### VII.
 
 
-[0843B] {#pl.170.0843b}
+[843B] {#pl.170.843b}
 VII.
 Puella clauda incedit. --Puella quoque septennis, ex utero matris clauda, parentibus comitantibus ad eumdem perducitur locum; de quo etsi plura mira, et huic aetati insolita idoneis attestantibus personis cognovissemus, nos tamen ea tantum quae vidimus subnotare curavimus. Cum esset, ut dictum est, debilis et imbecillo corpusculo, austeriori maxime vescebatur cibo, pro magnis deputans deliciis, si quando reficiebatur ovorum edulio vel lactis. Jesu nomen in ore jugiter volvebat, angelico potius quam humano vultu resplendebat. Ultra omne desiderium quotidie Dominicum delectabatur percipere sacramentum; cui et quanta reverentia seu lacrymarum compunctione approximabat? inspicientium crebrius conscientiam judicabat: personas hominum juxta vitae meritum pensabat, dum quosdam libenter aspiciebat, a quibusdam obtutum, tanquam nequitia reverberatum, avertebat. Nobis vero cur hoc faceret percontantibus, ac Domini cum publicanis et peccatoribus manducantis (Matth. IX) exemplum proponentibus: Ipsum, inquit, Deum testor, non causa despectionis me hoc agere, sed timoris; quod etiam rivus iste mei prodit sudoris; si quidem, ut unum ex plurimis dicamus, duos forte supervenientes aspiciens clericos, unum alloquitur, alterum abominatur. A circumstantibus rogatur, ut et alterum intueatur. Ecce, inquit, annuo vestrae precationi; sed vos amabo, huic meae parcite afflictioni. Facies enim pallebat, sudor per totum corpusculum decurrebat. Nos quasi poenitentia ducti tristabamur quidem in doloris compassione, sed laetabamur in dubiae rei comprobatione. Vigilantius autem de clericorum sciscitantes conversatione veraciter didicimus, eumdem quem puella detestabatur, monachum fuisse, sed habitum clerici, potiori abjecto, induisse.
 
 
-[0844A] {#pl.170.0844a}
+[844A] {#pl.170.844a}
 Sed ne aliquis objiciat hanc illos prius cognovisse, ideoque in utriusque pensatione nihil miraculi exstitisse, exceptis veris, ut ostensum est, indiciis, quae fidem dare poterant dictis, plurimorum occultiora detegebat peccata, quae nonnunquam per confitentes vere sibi probavimus revelata. Haec dum in Ecclesia noctes ac dies pene, orationum instantia continuaret, quadam die vespertina hora reptando circa memoriam beati Udalrici ad altare usque provolvitur; cujus pallam cum geniculans tetigisset, repente locus quo haerebat movetur, ita ut puella acrius laberetur. Ad cujus erectionem circumstantes accurrunt, claudam ex more sessum componunt. Tum illa: Statuite, inquit, me super pedes meos, quia Dominus direxit gressus meos (Psal. XXXIX) . Illis hoc non sine admiratione facientibus, et ne caderet, adhuc retinentibus, relictis omnibus progreditur, et quasi alienis pedibus nutando primum abutitur, sed in brevi tota natura restituitur. Nec mora, in turbas rapitur et, sicut est humana curiositas, hilarior cujus hanc domus promeretur; comitatur epulas lascivia, hauriuntur innocentis auribus vaniloquia, attrahitur scurrilitate pueritia, minuitur boni specie gratia; Deo tamen propitio, dolore corripitur acerrimo, attenuatoque diuturna castigatione corpusculo, in Domini confessione a praesenti nequam eripitur saeculo.
 
 ### VIII-XI.
 
 
-[0844B] {#pl.170.0844b}
+[844B] {#pl.170.844b}
 VIII-XI.
 
 
-[0844C] {#pl.170.0844c}
+[844C] {#pl.170.844c}
 Caeca videt. --Mulier quaedam Augustensis non ignota civis, nebula obducitur caecitatis, octo eo et amplius visu privatur annis. Quae dum solito ad beati Udalrici sepulcrum quodam die humili prosterneretur supplicatione, subito totam replevit clamore basilicam, invitans omnes ad redditam sibi lucis gratiam. Fama universam convocat civitatem Domini laudantem super tam evidenti miraculo pietatem.
 Pater idem cui noster servit stylus, testatur se quemdam mutum vidisse ad saepe dicti sancti Udalrici mausoleum consedisse, cui repente solutis linguae vinculis, loquendi sit restituta facultas, per indicium currentis ex ore sanguinis.
 Quid referam de energumenis? quos ibi fere toties vidimus liberari quoties vexari. Contigit enim quadam femina meritis beatae Afrae curata et crucem, sicuti moris est, confluenti turbae per medium urbis praeferente, aliam arrepticiam in ecclesia sanctae Dei Genetricis liberatam cum sibi juncta multitudine occurrisse, sicque unitis duobus semper vincentis Jesu vexillis duplici exsultantem Dei populum triumpho, hinc inde cum laudibus in sua redisse.
 
 
-[0844D] {#pl.170.0844d}
+[844D] {#pl.170.844d}
 In hujus nostri templi dedicatione, praefato Patre verbum vitae ad populum aliquando faciente, quidam daemonio vexatus, magnis coepit strepere vocibus, ita ut magis ad eum compescendum, quam ad verbum audiendum occuparetur vulgus.. Tum subito hostis humani generis: Quid, inquit, tantopere me sedatis, cum post paululum quam utili circumferar negotio videatis? Haec nobis audientibus, cunctosque pro viribus ab eo qui mendax ab initio (Joan. VIII) fuerat avertentibus, ecce cruentatum militem quasi ex acie fugientem per medium populi cernimus discurrentem, atque urbem ab hostibus captam terribili clamore nuntiantem; flebilis omnium vociferatio, nulla fugientium exspectatio, domus Dei asylum fieri posse desperatur, dum et inerme vulgus egreditur, a suburbanis arma rapiuntur, ad locum certaminis properatur, in se quaeque ruunt, nec hostem quem feriant inveniunt. Tandem in se reversi, Satanae insidias cognoscunt, mendosum militem requirunt, sed reperire, ut puta evanescente phantasmatis transfiguratione, nequeunt, quae illusio quamquam ex cujus acciderit peccato nescitur, tamen quoties ad audiendum verbum divinum congregamur, ne aliorsum intendamus, in commune per hoc factum exhortamur.
 
 ### XII.
 
 
-[0845B] {#pl.170.0845b}
+[845B] {#pl.170.845b}
 XII.
 Fur per visionem detegitur. --Presbyter quidam nomine Luipoldus ejusdem ecclesiae aedituus, jam senio confectus moritur. Per cujus sepulturam alius e vicino sacerdos defunctum sibi videre videtur per somnum, quasi catenam evomentem quinque cubitorum. Quam narrans visionem consilium fuit, omnem mortui perscrutandam fore suppellectilem, ne quid forte de rebus Ecclesiae ibidem contigisset latitare. Domo ergo eversa, zona ex optima reperitur purpura, quae ex somnii conjectura mensurata tantae exstitit longitudinis, quantae catena visionis, a fratribus confestim recognoscitur, in vestiario reponitur.
 
 ### XIII.
 
 
-[0845C] {#pl.170.0845c}
+[845C] {#pl.170.845c}
 XIII.
 Evanescit mulier. --Duos calices argenteos cum patenis quaedam furatur paupercula, sed fores Ecclesiae non valens egredi, nota proditur sacrilegii; capitur miserrima, reddito furto trahitur ad supplicia. Sed quae onerata crimine, etsi occulto, non potuit effugere; exonerata manus evasit tortorum Deo parcente. Omnibus quippe ad hoc crudele currentibus spectaculum, quae puniatur quaeritur, sed diu quaesita non invenitur.
 
@@ -155,30 +154,30 @@ Variae reliquiae. --Gloria, inquam, majori signorum vel miraculorum sancti nostr
 ### XV.
 
 
-[0846A] {#pl.170.0846a}
+[846A] {#pl.170.846a}
 XV.
 Lites abbatis cum episcopo. --Sed totius bonitatis adversarius, veluti Job (cap. I) , Patrem istum, non gratis Deum colere ratus, quippe qui prosperis rebus vel honoribus sit circumvallatus, ac pro nihilo ducens exterioribus eum privari, quasi carnem ejus et ossa desiderat flagellari, dum se cum fratribus suis, tanquam carnem ossibus per cordis vel animae unitatem adhaerentibus, ab ipso loco machinatur proturbare, quibusdam ex ipsis longius a se passibus vitae remotis, sicuti in convivio voluptatis igne consumptis. Ergo hic qui nomen pastoris, super ovile ejusdem tenet civitatis, adversus eum concitavit, adeo ut qui defendere gregem a morsibus luporum debuit, non ut mercenarius fugeret, sed ipse lupus effectus, oves raperet, laniaret atque dispergeret. Cujus tamen persecutionis causa ipsi episcopo interdictum ab apostolica sede pontificale exstitit officium; quo illo abutente abbas noster tantae noluit praesumptioni communicare. Ut autem finis hujus rei lucidius subsequatur, initium quoque stylo cautius digerente proponatur.
 
 ### XVI.
 
 
-[0846B] {#pl.170.0846b}
+[846B] {#pl.170.846b}
 XVI.
 Episcopi Augustensis electio. --Beatae memoriae Urbano papa Romae praesidente, sedes Augustensis vacabat Ecclesiae. Praefato autem tyranno Henrico imperatore apud Veronam tunc temporis morante, quippe dona 4 Mathilde prohibente Longobardiam non valens ingredi nec Italiam obstantibus Teutonicis principibus egredi; quidam comes nomine Oudalricus tyrannidi suae consentaneus, videns eum hinc inde magnis jactari angustiis. acceptis mutuo quingentis a Veronensibus talentis pro episcopatu Augustensi fratri suo dando sibi obtulit. Insuper et comitatum Teutonicas adeundi partes promisit, quod etiam persolvit. Hoc pacto luscus frater comitis adducitur, nec ante ab excommunicata laica manu investitur, quam memoratum pondus argenti Veronensibus persolvere juramento constringitur. Sic militum manu copiosa comes stipatus fratrem non dico electum, sed nec facie notum invexit Augustensibus. Cogente tamen armatae manus timore, ut episcopus excipitur, diligentius ut agnoscatur inspicitur, paulatim caecum se excepisse Augusta miratur. In hoc completam esse Prophetae maledictionem in commune lamentatur: Obscurentur, inquit, oculi eorum, ne videant, et dorsum eorum semper incurva (Psal. LXVIII) . Quem enim pro oculo sibi ad salutem prospicientem susceperunt (Rom. II) , hunc exteriore et interiore caecitate natum, ex dorsi incurvatione, id est, ex suimet fortitudine quantocius intellexerunt. Caecus namque si caeco ducatum praebeat, ambo in foveam cadunt Matth. XV) . Talis ergo electus, contra statuta canonum gradu promovetur presbyteratus; ordinationem pontificatus non incongruo accessu amodo subiturus. Si quidem ab episcopo Aquileiensi, qui abusive patriarcha vocatur, sub pallio Wiberti haeresiarchae, praemissis duobus juramentis ordinatur. Cum enim ordinandus se licentram magistri sui Mogontiensis archiepiscopi hujusmodi consecrationis accepisse fateretur, nec nudis verbis ab ordinatore, etsi a duobus apostolicis excommunicato, Urbano scilicet atque Gregorio, crederetur; ministerialis ex potiori familia beatae Mariae, qui hoc sacramento probaret, inquiritur. Quo non invento, tributarius quidam ex eadem familia, Bero dictus, optimis induitur vestibus, et primo se ministerialem militem, ut puta qui erat grandis staturae, juramento confinxit, secundo dominum suum licentiam archiepiscopi, consecrationem accipiendi habere, sicuti ipse ad conversionem postmodum veniens nobis retulit, coactus fefellit.
 
 ### XVII.
 
 
-[0847B] {#pl.170.0847b}
+[847B] {#pl.170.847b}
 XVII.
 Episcopus Augustensem Ecclesiam spoliat. -- Hoc itaque exsecratus ordine consequenti visitatur omine, novus etenim pontifex sancta sanctorum ingreditur, Deum non placaturus, sed irritaturus. Missae officio, ut videbatur ad hoc peracto, diaconus populum ad episcopi benedictionem humiliandum exhortaturus, non mente, ut putabatur, alienatus, hoc utitur praeconio: Inclinate, inquit, capita vestra Deo. Ab omnibus exhortatio pontificalis benedictionis suggeritur; a levita, ut populus Deo capita inclinet, iterum atque iterum repetitur. Talia perstabat memorans, fixusque manebat. VIRG. Aeneid. II. 649.)
 
 
-[0847C] {#pl.170.0847c}
+[847C] {#pl.170.847c}
 Percontatus post a familiaribus utrum ex industria hoc fecerit, idem diaconus testabatur Deum se non sponte, sed quasi in extasi praecinuisse. Denique mendacio compositus Augustam regreditur episcopus, clerum et populum jam libera tyrannide oppressurus. Siquidem divites ac pauperes depraedatur, ecclesia sanctae Dei Genitricis infinito per eum thesauro privatur, canonicorum praedia vel oblationes in beneficia laicis accommodantur, horae canonicae seu Missae non celebrantur, dum pro laudibus Dei querelae ob victus penuriam frequentantur. Temporibus illis praefatus Romanae sedis legatus Richardus Albanus episcopus in Teutonicas directus partes Mogontiam devenit. Ubi cum apud Ingelenheim Heinricum Imperatorem regalibus privasset insignibus, capite nimirum haereseos abscisso, communioneque omnibus reddita, singula in unum Ecclesiae pacificantur membra. Hic, inquam, hic dictus episcopus in generali absolutione non excipitur, sed per Wibertinae haereseos abjurationem, nec dum ventilata sui causa, inter caeteros recipitur. Legato quoque Augustam veniente, cleri ac populi exponuntur querimoniae; dictum videlicet episcopum absque canonica electione seu consecratione sedem illam invasisse. Diligentius res audita discutitur. Si aliquis canonicorum se huic subtrahat accusationi, perquiritur; omnes unum dicentes, idem sapientes, nominatim subscribuntur; cuncta in domni apostolici praesentia finienda differuntur, Synodus colligitur Warstallensis, adsunt cum suo Episcopo nuntii Ecclesiae Augustensis, refert legatus quae audierit, qualiterve audita distulerit, idonea iteratur accusatio; nulla praetenditur excusatio, facile ab omnibus concordatur ut talis episcopus deponatur. Quod et factum fuisset, si non Gebehardus Constantiensis in Ecclesia Augustensi hoc faciendum persuasisset. Eo namque tempore domnus papa Teutonicum adire proposuerat regnum, quod in ruinam perficere nequivit multorum. A pontificali tamen suspensus officio semiepiscopus regreditur. Terminus huic rei finiendae constituitur. Augusta sui liberationem dolens praestolatur, dum in spe apostolici adventus defraudatur, infraque scilicet terminum idem episcopus, pro interdicti restitutione officii, apostolicum adivit, sed litteras ab eo hunc in modum se continentes accepit.
 
 
-[0848B] {#pl.170.0848b}
+[848B] {#pl.170.848b}
 >XVIII.
 Paschalis epistola. -- « PASCHALIS episcopus, servus servorum Dei, Augustensis Ecclesiae canonicis et caeteris parochianis salutem et apostolicam benedictionem.
 « Venit ad nos non vocatus frater noster Herimannus, vestrae civitatis episcopus, causam suam postulans certiori fine concludi, etc. Vide in Paschali II ad an. 1118 . . . . Volumus enim ut tam ipse quam Ecclesia quae sub eo est, usque ad praefinitum tempus pacem et tranquillitatem, Domino largiente, obtineat. Data X Kal. Decembris. »
@@ -186,19 +185,19 @@ Paschalis epistola. -- « PASCHALIS episcopus, servus servorum Dei, Augustensis 
 ### XIX.
 
 
-[0848C] {#pl.170.0848c}
+[848C] {#pl.170.848c}
 XIX.
 Alia Paschalis epistola. --Has litteras vix Venetium asportavit, initoque consilio cunctos earumdem conscios, ut unius anni spatio non detegerentur, jurare compulit; sicque fictis pro libitu mendaciis, domum rediit. Excogitata vero graviori adhuc nequitia, unum de accusatoribus suis, qui praestantior caeteris videbatur, pretio corrupit, et litteras quasi ex Augustensium persona occulte per eum apostolico direxit: qui falsitatis nuntius benigne susceptus, dum auditur, magna contra eum papa indignatione invehitur, corde et corde loqui ab omnibus deprehenditur. Curiensi tamen episcopo atque Gotwigensi abbate pro ipso supplicantibus, datis veluti Augustensium respondentibus litteris, abire permittitur, vera cum falsis relaturus: Vera hoc modo.
 
 
-[0848D] {#pl.170.0848d}
+[848D] {#pl.170.848d}
 « PASCHALIS episcopus, servus servorum Dei, dilectis filiis Augustensis Ecclesiae clericis, salutem et apostolicam benedictionem.
 « Post impetitionem quam super episcopo vestro fecistis, dilectionis vestrae litteras suscepimus. In quibus quia pacem et concordiam cum eodem episcopo vos habere nobis significastis, laetati sumus, si eamdem concordiam gratis factam fuisse constiterit. Nos tamen constitutum terminum exspectamus, ut quidquid aequitas dictaverit, auxiliante Domino exsequamur. Data VIII Idus Februarii. »
 
 ### XX.
 
 
-[0849A] {#pl.170.0849a}
+[849A] {#pl.170.849a}
 XX.
 Hermannus agnoscitur episc. Augustensis. Hermannus adulter. --Quibus litteris clam episcopo lectis, contra nuntium infremuit, non aequa pretio sibi referri mandata objicit, patre iterum mendacii suggerente, interminatur, ne tam adversa prodantur, sed prospera fingantur. Egreditur in publicum, arriguntur aures exspectantium; Parturiunt montes, nascetur ridiculus mus. [HORAT., De Art. poet. 139.)
 Dum falso benedictione apostolica salutatur episcopus, eademque gratia participatur populus. Nec longum evolvitur tempus, et cardinalis nomine Divitius a papa missus Teutonicas adiit partes. Quo Romam regresso, episcopo quasi per cardinalem restituto sub nullo tamen testimonio, pontificali abutitur officio. Jam utiliori Achitophel utens consilio (II Reg. XV, XVI, XVII) , quoslibet ex clericis vel laicis potentiores suo secretiori ascivit consortio, ut hoc modo, inferioribus suffocatis, nemo proditor falsitatis, nemo praeco esset veritatis. Pontifex ergo vix Melchisedech secundus praedicatur; cunctis retro dictis vel factis, oblivioni traditis, ut legitimus per omnia frequentatur. Sub hujus medio silentii noctisque caliginoso cursu, pater Egino, in verae lucis praeconem, Augustam ut praelibatum est, revocatur, honore abbatis sublimatur; assumitur et ipse in amicum, ut puta inter primos tenentes principatum, post modicum talem episcopum miratur, dum sui patris, videlicet praesulis Constantiensis, recordatur. Paulatim se ab ejus subtrahit familiaritate, non a communionis unitate; quia necdum quidquam certi de tantae praesumptionis cognovit immanitate. Sed Deus tantum virum hujusmodi nolens diutius ludificari figmentis, quo modo sanguis sanguinem tangat, hoc ordine revelat. Deprehensus jam crebrius in stupri foeditate dictus episcopus, post monialium seu aliarum meretricum scortum, perpetrasse in Ecclesia diffamatur adulterium. Cujus videlicet uxoris maritus, cum esset fortitudine ac bonitate conspicuus, facile totam civitatem in adulteri posset concitare necem. Sed malens gladio spirituali judicium sibi fieri quam materiali, sedem petivit apostolicam, de crimme facturus querimoniam. Augustensis vero Ecclesia tanto scelere, quasi de gravissimo erroris somno experrecta, ad eamdem sedem litteras dirigit, quid super tali episcopo sentire debeat inquirit. Quae infra positis informatur scriptis.
@@ -206,7 +205,7 @@ Dum falso benedictione apostolica salutatur episcopus, eademque gratia participa
 ### XXI.
 
 
-[0849D] {#pl.170.0849d}
+[849D] {#pl.170.849d}
 XXI.
 Paschalis epistola. -- « P. episcopus, servus servorum Dei, dilectis filiis Augustensis Ecclesiae clericis salutem et apostolicam benedictionem, etc. Vide in Paschali II ad an. 1118 . . . Latorem praesentium apostolicae sedis, auxilium postulantem, vestrae fraternitati commendamus, ut in querela quam adversus eum episcopum regit, vos ejus justitiam tueamini. Data IX Kal. Decembris. »
 
@@ -215,7 +214,7 @@ XXII.
 Paschalis epistola Moquntino episcopo.-- Moguntiensi quoque episcopo querelae expositae his litteris injungitur discussio.
 
 
-[0850A] {#pl.170.0850a}
+[850A] {#pl.170.850a}
 P. episcopus servus servorum Dei, ARNOLDO venerabili fratri Moguntino archiepiscopo salutem et apostolicam benedictionem, etc. Vide in Paschali II ad an. 1118 . . . . . Quod enim a vobis juste et rationabiliter auctore Deo statutum fuerit nos ratum habebimus. »
 
 ### XXIII.
@@ -224,20 +223,20 @@ Arnoldi Moguntini epistola. --Hoc accepto archiepiscopus mandato, Augustensium p
 « ARNOLDUS, Dei repropitiante clementia devotus in Christo gregis Moguntini famulus, reverendo abbati una cum charissimis filiis Augustensis Ecclesiae fratribus et dominis, consilium paternae affectionis in spiritu divinae consolationis.
 
 
-[0850B] {#pl.170.0850b}
+[850B] {#pl.170.850b}
 « Dilectioni vestrae, fratres amantissimi, insinuamus litteras nos a sede apostolica nuper accepisse, in quibus cum sit vestri episcopi nobis injuncta discussio, placuit summa diligentia id fieri, Ecclesiae nostrae et fratrum consilio, servato tenore canonico; ne vel actori causa pereat, vel summum pontificem indiligentiam nostram causari oporteat. Querimoniam universam, vobis notam cum habeamus a praedicta sede remissam, suo loco et tempore retractandam, illas domni papae bullatas transmittimus vobis exemplatas; earum commoniti auctoritate, aut dominum abbatem, aut quoslibet ex vobis idoneos praelatos vestros, tempore Werzeburgensis curiae, ad nos destinate; tunc quidquid nobis interim Ecclesiae nostrae et fratrum suggesserit Spiritus, per vestros vobis plenius intimabimus. Vale. »
 
 ### XXIV.
 
 
-[0850C] {#pl.170.0850c}
+[850C] {#pl.170.850c}
 XXIV.
 De Hermanno. Lites judicandae a pontifice. --Verum quia hisdem temporibus Longobardiae, in regia expeditione, infamatus morabatur episcopus, abbas noster quemdam e fratribus suis nomine Retpotonem cum apostolicis litteris Augustam delatis ad eum dirigit, ut papam adeat de officii restitutione, seu de objecti sacrilegii purgatione acturus, obnixius suggerit. At spreto episcopus salubriori consilio, ut criminis conscius, solito mendacii armatur praesidio. Litterae siquidem tanquam ex Augustensis Ecclesiae persona finguntur, per canonicum Conradum et dictum fratrem Ratpotonem apostolico diriguntur. Quarum fallacia ex hujusmodi deprehenditur rescripto.
 
 ### XXV.
 
 
-[0850D] {#pl.170.0850d}
+[850D] {#pl.170.850d}
 XXV.
 Paschalis epistola -- « P. episcopus, servus servorum Dei, dilectis filiis, D. decano et caeteris Augustensis Ecclesiae canonicis, salutem et apostolicam benedictionem.
 « Diu est quod frater noster Hermannus episcopus vester de tribus apud nos fuit capitulis impetitus, etc. Vide in Paschali ad. an. 1118 . . . . . Etsi episcopus vester de rerum Ecclesiasticarum, et de perversae conversationis emendationem fecit, et de aliis quae objecta sunt, tertia episcoporum vel quinta presbyterorum manu se purgaverit, restitutionem interdicti sibi officii consequatur. Data Beneventi Kal. Aprilis. »
@@ -249,25 +248,25 @@ Hermanno crimina imputata. Pontifex dormitat. --His litteris aliquantisper immor
 ### XXVII.
 
 
-[0851D] {#pl.170.0851d}
+[851D] {#pl.170.851d}
 XXVII.
 Epistola Arnoldi. --ARNOLDUS Dei gratia Moguntinae sedis archiepiscopus domno E. [Eginoni] abbati Augustensis coenobii cum caeteris fidelibus Ecclesiae catholicae membris, coalescere in corpus Christi in Spiritu unitatis.
 
 
-[0852A] {#pl.170.0852a}
+[852A] {#pl.170.852a}
 Jam dudum clamor ascendit in coelum (Exod. II.) , super eo qui vester dicitur episcopus; atque ab ipsa, ut nostis, apostolica sede querimoniae seriem et praeceptum discutiendi illum accepimus. Quia vero charitas nunquam excidit (I Cor. XIII) , et odientes etiam diligit, ex superabundati, si fieri potest, fugientem revocaremus, et magnis vulneribus magna medicamenta componeremus, si aegrotus vester se ipsum recognosceret, et medicum etiam vocantem non detrectaret. Nunc igitur quodammodo vos ista causa vocat; in quamcunque partem ceciderit, consilium videtur, quatenus ex nostra commonitione viva illum voce conveniatis ut resipiscat, ut saluti suae nunc saltem consulat, excommunicationis contagia deserat, et non usque in finem praevaricando excedat. Nostis, novit et ipse, quam horribili comminatione distractus, ab ipso beati Petri vicario sit, longo jam tempore officio suspensus; neque tamen adverterit, qualiter etiam excommunicatione se contaminaverit et nullam salutis viam exinde quaesierit. Proinde sicut nos quod nostrum est, ita et vos quod vestrum est, facite; Ecclesiastica correptione illi intimate quia vicinior erit illi via salutis, si se ipsum humiliaverit et veniam quaesierit, quam si audientiam synodalem exspectaverit, ubi judicem in neutram partem flecti oportebit. Quod si vestrae fraternitatis verba et nostra haec monita non attenderit, illi interim praeter jam vetitum officium, cleri populique obedientiam avertimus; quia ipsum irrevocabilem et inobedientem judicamus.
 
 ### XXVIII.
 
 
-[0852C] {#pl.170.0852c}
+[852C] {#pl.170.852c}
 XXVIII.
 Egino exsulat. --His litteris ab abbate receptis, totique Ecclesiae lectis, episcopus regreditur, non dubitans quin pro catholico suscipiatur. Ecclesiam ergo nostram ex more ingreditur; a nemine occurritur. Si quidem abbas interdictum abnuerat, suisque hinc cavendum indixerat. Quaeritur contemptus causa, referuntur universa. Tum vero nihil humanum in homine cerneres; bestiam ex fremitu vel discursu putares. Blasphemiis abbas minisque afficitur; ut publicus regni hostis proscribitur. Urbis tamen civibus tanti viri expulsionem non ferentibus, propinquorum amicorumque turba colligitur armata: nec sic quidem potest effectum habere voluntas pessime concepta. Interim archiepiscopus alias eo dirigit litteras in hunc modum:
 
 ### XXIX.
 
 
-[0852D] {#pl.170.0852d}
+[852D] {#pl.170.852d}
 XXIX.
 Hermannus excommunicatus ab Arnoldo. --Sanctae Augustensis Ecclesiae filiis et fratribus, cum E. [Eginone.] abbate sancti Udalrici, ARNOLDUS Mogontinae sedis minister indignus, fraternam dilectionem cum oratione.
 Quod proxime a domino Praenestino romanae sedis legato apostolica auctoritate denuntiatum fuit vobis, nos quoque eadem denuntiamus vobis. Sed quia haec neglexistis, nec vos nec ille quem dicitis episcopum vestrum, sancto concilio interfuistis; ipsum quidem, quia jam diu a domno papa episcopali et sacerdotali suspensus est officio, communione corporis et sanguinis Domini usque ad satisfactionem privatum esse sciatis; vos autem adhuc nostra intercessione dilatos, idem tamen subituros nisi sancto concilio Frideslariae V Kal. Augusti celebrando, abbates et praelatos Ecclesiae vestrae interesse faciatis. Quod quidem sicut in mandato accepimus, apostolica auctoritate et nostra praecipimus. Praeterea super querela illius vestri Adalberti nos eadem firmasse, quae apostolicam sedem fecisse cognovimus, fraternitati vestrae notificamus. Adulterum enim et adulteram et omnes consentientes excommunicavimus. In qua damnatione vester dictus episcopus non excipitur, quia non faciendo justitiam patienti injuriam, consensum crimini adhibere probatur
@@ -275,54 +274,54 @@ Quod proxime a domino Praenestino romanae sedis legato apostolica auctoritate de
 ### XXX.
 
 
-[0853A] {#pl.170.0853a}
+[853A] {#pl.170.853a}
 XXX.
 
 
-[0853B] {#pl.170.0853b}
+[853B] {#pl.170.853b}
 Populus recusat confirmationem ab Hermanno. --Quibus item a Patre nostro praedicatis, cunctisque jam ad episcopi facinus per regium timorem proclivis, totum pondus praelii solius abbatis imminebat capiti. Sabbatum sanctum Pentecostes supervenit, in quo non longe pro baptizanda cujusdam comitis filia a monasterio recessit; episcopus vero exploraturus si chrisma suum reciperemus, idem petiit monasterium. A priore loci, nomine Markwardo, baptismatis agitur officium; dum ad hoc venitur, episcopo jubente chrisma nostrum ab antistite, catholico acceptum ministro, aufertur, suumque baptistae offertur. Tum ille quasi alienum tangere formidat, notum sacramenti vasculum quaeritat. Hoc, inquit portitor exsecrati liquoris, accipere debetis, aliud non habebitis. Voce publica profitetur baptista, nolle se haeretico inquinari sacramento. Exsilit episcopus, vociferatur altius, fit in populo strepitus, discurrit clerus, divina et humana habentur promiscua. Quid ageret praecursoris Christi discipulus? tantum spiculatoris praestolabatur gladius; nisi quod Johannem Herodes in carcere (Matth. XIV) , istum juxta altare hostis trucidaret Ecclesiae, uterque tamen occumberet pro veritate. Tanto quippe furore praesul debacchatur, ut non sibi imperanti, sed populo non obtemperanti sacrilegii dilatio jure ascribatur. Tandem missarum solemnia inchoantur, sacerdos ad altare progreditur, vere dignam Deo hostiam immolaturus, ipse pene victima paulo superius psallentium ora blasphemiis obstruuntur, ab Ecclesia vi expelluntur, divina ex hoc officia fratribus interdicuntur. Hoc triumpho contentus pontifex contemptus, claustrum ingreditur; mensa pransuro apponitur. Saturatis omnibus exitur, Pater coenobii regreditur, series rei gestae retexitur. Vespertina synaxis abbate incipiente solemniter agitur, eoque magis insistendum divinae servituti Pater idem hortatur, quo ad Satanae injuriam fieri credatur. Ipse vero jam non in palam procedit, dum undique timor mortis occurrit. Audax namque pessimorum perquiritur contumacia, pro nece abbatis copiosa pecunia, seu alia promittuntur beneficia; episcopus hoc non pro sacrilegio, sed pro justo fieri indicit judicio. Processione tamen ordinata sanctae Dei Genitricis intratur ecclesia. Ubi dum totius civitatis conveniret populus, abbate jubente litterae superius positae recitantur, laicis quoque interpretantur. Haec est, inquit Pater, causa pro qua tam, ut nostis, patior adversa. Ecce ejicior cum pueris quos mihi dedit Deus, a facie vestra; sit omnium horum vestra testis conscientia. Quo facto litania incipitur, minitans cervici gladius, Deo protegente, sine laesione transitur.
 
 ### XXXI.
 
 
-[0854A] {#pl.170.0854a}
+[854A] {#pl.170.854a}
 XXXI.
 Novae turbae de electione abbatis. --Jam decimus ordinationis Patris hujus instabat annus, et quasi decimae bonorum fructuum offeruntur Deo, dum propter justitiam Pater cum filiis privatur domo. Eodem quippe monasterio hostili manu repleto, nulloque fratre qui Patrem sequi nollet invento, pax fugae obtinetur, egressus a novis viatoribus praeparatur. Nec defuit ultionis divinae praesagium, quo et superbi perterrerentur, et humiles consolarentur: ambitus enim monasterii terrae motu validissimo quassatur, ecclesia cum terra, campanis hinc inde percussis, ruinam minatur, sepulcrum beatae Afrae dissoluto metallo aperiri videtur, comitatus dominae hoc signo famulis dispergendis spondetur. Gratiarum actionibus Dei qui in sanctis suis est mirabilis (Psal. LXVII) , propensius peractis, pedestri turba peregrinum saeculi salum calcatur, ex utroque latere uda plangentium ora fixis in terram vultibus dissimulantur, Licus transitur, monasterium sancti Petri non longe positum aditur, fit multus occurentium apparatus, finitis Dei, quibus excipiebantur laudibus seu sacratissimae lectionis consolationibus, sub nostro pastore duplicati gregis adunatur ovile. Ubi dum vix septem moraremur diebus, Augusta, loci sui capitalis non ferens destructionem, episcopum ut alterum convenit Egeatem, in commune revocari postulamur, importune reddi exigimur, Parasceve per omnia simulatur dum altaria denudantur, signa non pulsantur, divina officia sub silentio lamentantur. Aptiores ergo eliguntur personae, pro nostri diriguntur revocatione, quidquid contrarii subierimus, litteris promittitur, non repetendum ulterius. Communicato virorum catholicorum consilio regredimur, clero ac populo in obviam ruente, cum laudibus excipimur. Sed Satana cribrari nos, ut triticum expetente (Luc. XXII) , Christus pro Petri intervenit fide, dum falsi fratres inter nos discernuntur, veri non subvertuntur. Novo itaque congredimur praelio, pestiferae suasionis delinimur blandimento, ut videlicet Patri nostro renuntiantes, alterum eligamus, cum illum, ut puta praesulis inimicum, habere nequeamus. Abbas ocius remanentibus inibi subjectis proturbatur, locus perpetrando sceleri datur. Nec sic dolore concepto ad iniquitatis parturitionem perducto (Psal. VII) ut abbas jam e medio tollatur, hoc modo excogitatur: impiorum turba colligitur, abbati locus justitiam defendendi promittitur, nihil quam ut in praesentiam veniat restare nuntiatur. Laetior Pater ad urbem properat, concludere paratus quidquid proposuerat. Verum ille, qui per angelum suum Joseph revelat, ut cum Jesu in Aegyptum Herodianam declinans persecutionem descendat (Matth. II) , ipse nihilominus, ut innocens hujus Patris sanguis non effundatur, praecavere dignatur. Maximam etenim itineris consumpserat partem; et ecce obvium habet nuntium, litteras a fratribus suis ferentem, quae intra et extra urbem insidias ei indicant paratas. Abbas convertitur, a cruenta disputatione tortorum eruitur.
 
 ### XXXII.
 
 
-[0855A] {#pl.170.0855a}
+[855A] {#pl.170.855a}
 XXXII.
 Eginonis epistola. --Interea rex jam secundo excommunicatus, Teutonicum ex Italia adiens regnum, Augustam cum duobus eadem excommunicatione damnatis ingreditur episcopis. Qui cum a fratribus praedictis accuratius susciperetur, pastor bonus dolens gregem sibi commissum, hac participationis contagione esse temeratum, hujusmodi dirigit ei mandatum:
 
 
-[0855B] {#pl.170.0855b}
+[855B] {#pl.170.855b}
 « Novit fraternitatis vestrae discretio, quomodo matri nostrae sanctae Ecclesiae condolentes, corpore et spiritu fugerimus illam persequentes; novit quibus pacis et veritatis promissionibus simus revocati, nec tamen a promittentibus consecuti. Mundus enim pacem promittere potest, dare non potest (Joan. XIV) . Ego autem pacem illam, quam Christus discipulis suis dedit, inquirens, Herodianam iterum persecutionem cum ipso Jesu in nocte tribulationis declinavi (Matth. II) , vobis tamen prius idipsum faciendum intimavi. Econtra Dominici timoris et paterni amoris obliti, alienum pastorem vos meae parvitatis grex, vos, inquam, filii mei, quos in Christo genui (I Cor IV) , illum Guntherum nostrae professionis inimicum, ad quaelibet estis secuti. Me etenim, qui locum defendendi justitiam in conspectu totius Ecclesiae desidero, violenter expulso, vobis potius congrueret nudipedalis lamentatio, quam regalis sine capite jubilatio. Haec vobis honesta occasio, haec meae expulsioni fraterna posset praetendi compassio. Huc accedit quod illum alterum Judam, traditorem meum dicam Ratpotonem, quem, meo spiritu et corpore vobiscum congregato, tradidi Satanae in interitum carnis (I Cor. V) , modis omnibus sequendo et amplectendo in communionem recepistis, partim illi communicantibus non restitistis, sicque hujusmodi contagione pene omnes polluti estis. In quibus omnibus, quia episcopi praeceptis obtemperastis, votum obedientiae, quod mihi coram Deo et sanctis ejus singillatim per nomina promisistis, eheu! violastis. Quid ultra faciam vobis? domnum priorem, magistrum vestrum, post me fugientem, me sequentem, per illum dictum raptorem Ratpotonem, quod dictu nefas est, despoliastis. Et si in hoc non omnes, ut credo, consensistis, in facientes tamen non digna ultione exarsistis. Quid dicam? Anathema in medio tui est Israel, non poteris stare contra hostes tuos (Josue, VII) . Senior noster domnus Engilboldus, non ut Mathathias (I Mach. II) in vobis princeps surrexit. Ipse videat quid fecerit Verumtamen quia ipse et alii perpauci obedientiae suae mihi, post haec omnia, mandaverunt obsequia, quod dixi praesens, praecipio et absens. Dixi enim vos locum non debere mutare, quandiu possetis a communione illius episcopi vos observare. Quod quia praevaricati estis, vel nunc saltem, qui Domini velit fieri, me non tardet sequi. Ego enim vos non longe vobis exspecto, si quos ex vobis recipere promeruero, gratias ago. Interim illum Heinricum dierum malorum inveteratum, communione corporis et sanguinis Domini sciatis esse privatum. »
 
 ### XXXIII.
 
 
-[0856A] {#pl.170.0856a}
+[856A] {#pl.170.856a}
 XXXIII.
 Monachorum fuga. --His auditis altius quidam ingemuere, quidam derisere. Presbyter vero, nomine Eberhardus, cum bonae indolis adolescente Odalrico monasterium egressus Licique torrentibus vix transcursis cum paludibus, lassos pedites missi a dicto Ratpotone insequuntur equites. Inermes ab armatis capiuntur, despoliati ut oves minantur; evasum utcunque gurgitis periculum intrare coguntur; in derisum vulgo per medium platearum nudipedales reducuntur. A quibusdam mitioribus impetratur ut praeda illis reddatur, sed a Ratpotone hanc in praemium recipiunt, vel si quid talibus perfugis auferre possent. Dimissi iterum eamdem viam arripiunt, Patris sequi praeceptum, etsi artubus, animis non deficiunt. O miseram rerum faciem! In vasti medio campi, jam defecti, prosternuntur; frigore undosa membra dissolvuntur, diei consolatio tollitur, noctis terror invehitur. Tandem respirante aliquantulum fortiore, per devia discurritur, si qua humana appareat conversatio, caecutiente visu palpatur. Villa ex improviso offenditur domus contiguae ostium pulsatur, quis intempesta nocte adsit percontatur. Ut pauperibus, causa Dei, aperiatur humiliter supplicatur. Quamvis tarde, intromittitur, focus accenditur, quod vere pauper sit cernitur. Pro socio in via derelicto interpellatur, precibus annuitur; plaustro impositus sacerdos, ut a Samaritano in stabulum ducitur (Luc. X) . Tepefactis artubus, apponitur jejunis cibus; matutini aguntur, ad locum sibi condictum proficiscuntur. Alii quoque fratres monachi habitu deposito, negotiatoribus junguntur, alii noctu effugientes Patrem nostrum sequuntur. Quidam vero ex ipsis subdola intentione obedientiam abbati suo demandant, nec tamen passibus corporis, sicut nec cordis appropinquant. Quibus istis respondetur litteris:
 
 ### XXXIV.
 
 
-[0856D] {#pl.170.0856d}
+[856D] {#pl.170.856d}
 XXXIV.
 Eginonis epistola. -- « EGINO Dei gratia, quod est, fratribus, diligentibus Deum omnia cooperari in bonum (Rom. VIII) . »
 « Litteras obedientiae vestrae fidelitatem insinuantes jam saepius accepi; sed quod eadem fides non sit in vobis universalis, testatur dissensio, imo contentio particularis. Partes autem discordantium non habet Ecclesia (I Cor. XI) . Ergo illi extra Ecclesiam tunc convincuntur, qui fidem quae est in Christo irritam fecisse concluduntur (I Tim. V) . Unde nollem vos quasi in commune eulogia obedientiae ad me direxisse, sed magis divisos a nobis corde et calamo divisisse. Qui enim legationi proxime vobis a me factae non timuerunt detrahere, eorum nomina ad verecundiam filiis iniquitatis non oportet latere. Rogo autem, quid eos ibi offenderit dicant. Puto filios regni regalem monitionem perturbasse. Ponam iterum eamdem monitionem ad eorum confusionem, vel, quod mallem, ad eorum correctionem (Matth. VIII) . Me, inquam, qui locum defendendi justitiam in conspectu totius Ecclesiae desidero, violenter expulso, vobis potius congrueret nudipedalis lamentatio, quam regalis sine capite jubilatio. Sine capite, inquam, hoc est, sine abbate, sine priore; iterum atque iterum dicam, sine capite. Abbas inquiunt, Guntherus tantum astabat. Quis iste locus defensionis? quomodo astabat? Pro capite, an pro cauda? Ipse non concedit pro cauda, et vos non conceditis pro capite illum astitisse. Ut esset amborum neutrum, et illius usurpatio, et vestra invalida probavit reluctatio. Me, inquam, violenter expulso. Nonne ipsi rationi vim facere videntur, qui hujusmodi dictis regi me injuriam irrogasse fatentur? An uno e duobus concesso alterum non conceditur? An cum musica in luctu excluditur, in gaudio non admittitur? Hoc modo filiis sponsi me qualicunque illis ablato, magis congrueret nudipedalis lamentatio, quam regalis sine capite jubilatio.
 
 
-[0857B] {#pl.170.0857b}
+[857B] {#pl.170.857b}
 « Quare ipsam litteram litterati non attendunt (Eccli. XXII) ? Nonne nudis pedibus incedere, est judicem ad misericordiam flectere? Ergo illi magis regem offenderunt, qui ficta laetitia ac per hoc duplici corde ipsi occurrerunt. Haec, inquam, vobis honesta occasio, non ut suspicantur regem non honorandi, sed non jubilandi; haec mei expulsioni fraterna posset praetendi compassio. Haec verba si exponimus, pueris ludum facimus, cum aperte confundant offendentes in superioribus. Caeterum ut coepistis, hostiam vociferationis non immoletis (Psal. XXVI) , videlicet ab officio missae abstinendo et horas canonicas sub silentio, vigilanter tamen persolvendo. » Ad ultimum vero sua monita vel praecepta hujusmodi concludit sententia:
 
 ### XXXV.
 
 
-[0857C] {#pl.170.0857c}
+[857C] {#pl.170.857c}
 XXXV.
 « EGINO Dei gratia quod est, electis in Christo, propter quos omnia sustineo, id ipsum sapere in alterutrum secundum Jesum Christum (Rom. XV) .
 « Quoniam vestrae fraternitati cuncta quae de instantibus periculis dicenda erant, tam absens quam praesens intimavi, restat ut obtemperantes nobis in Christo a facie iniquitatis in sinum matris Ecclesiae colligamus; apostatantes autem a Deo, ac per hoc a nostra obedientia, quia filios Dei conturbant, justae censura sententiae abscindamus. Praecipimus ergo in verbo Domini, ut quicunque in vobis se filios Ecclesiae recognoscunt, incontaminato per inobedientiam loco ulterius non remaneant, ne cum Dathan et Abiron inferno deglutiente pereant (Num. XVI) . His vero qui in hac qua coeperunt contra nos contumacia perdurare decreverunt, eumdem locum in virtute sancti Spiritus (Rom. XV) interdicimus, ne per illos diutius nomen Dei blasphemetur in gentibus (Rom. II) . Miro etenim modo localem facere obedientiam et conditionalem nituntur; cum non nisi in ambitu quatuor parietum claustri, et non irato contra abbatem episcopo monachis eam servandam esse fatentur. Ili quia Sarabattarum lasciviam sequuntur, a fortissimo genere coenobitarum excluduntur. Ut autem finem multimodis verbis faciamus, omnes voto sanctae obedientiae nobis in Christo obligatos, ad locum per nuntium, nostrum condictum invitamus, alienantes autem retrorsum ac nostrae fraternitatis fugientes consortium ab unitate corporis Ecclesiae gladio spiritus, quod est verbum Dei (Ephes. VI) amputamus. »
@@ -330,11 +329,11 @@ XXXV.
 ### XXXVI.
 
 
-[0858A] {#pl.170.0858a}
+[858A] {#pl.170.858a}
 XXXVI.
 
 
-[0858B] {#pl.170.0858b}
+[858B] {#pl.170.858b}
 Egino sese excusat. --Augustensibus de his omnibus abbatem incusantibus, suique destructorem loci inclamantibus, Pater idem scriptis excusatur talibus:
 « Sanctae Augustensis Ecclesiae filiis universis, EGINO, Dei gratia, quod est.
 « Novi beatitudo vestra qualiter apud vos hactenus conversatus sim, quomodo vi expulsus discesserim, et quomodo vocatus redierim. Hujus vocationis credidi promissis, maxime quia catholicis redundabat dietis, dum quidquid justum, quidquid canonicum, quidquid tam vestrae quam meae saluti esset necessarium, loqui inter vos sit mihi concessum, imo loquenti consilium et auxilium vestrum non sit negatum. Ex hoc nihil his contrarii, nihil novi, nihil locutus sum dubii, unde deberem, nec confessus, nec convictus, expelli. Jam profugus recessi, quid ultra patimini fugientem persequi? Fratres mei, sancta obedientia vocante, me sequuntur, quos inermes armati ex vobis insequuntur, et contumelia afficientes depraedantur. O prudentiam, o fortitudinem Augustensium ad hoc redactam, ut uni homini sancta illorum conculcanti resistere timeant, subjici non erubescant. Siquidem praecepto illius apostatae Ratpotonis, monachorum persecutoris, obtemperatur in vobis, dum qui nullius est apud Deum dignitatis. tantae sit apud vos potestatis, ut postquam qui nos lingua dolosa expellat, etiam gladio persequi praevaleat. Tandem, precor, redite ad cor, quia si tacti intrinsecus fueritis, me non nisi vera inter vos dixisse videbitis, ac per hoc a persecutione mea cessabitis 5 . . . . . »
@@ -342,22 +341,22 @@ Egino sese excusat. --Augustensibus de his omnibus abbatem incusantibus, suique 
 ### XXXVII.
 
 
-[0858D] {#pl.170.0858d}
+[858D] {#pl.170.858d}
 XXXVII.
 Eginonis apologia. -- « Reverendae paternitatis ac diligendae fraternitatis, cunctis utriusque sexus in Christo fidelibus, EGINO ille cujus incolatus est super terra prolongatus (Psal. CXIX) , coelestis patriae associari civibus.
 « Quoniam Deus charitas est, et qui manet in charitate in Deo manet, et Deus in eo (I Joan. IV) , omnis qui manet in Deo, imo in quo manet Deus, nimirum, spiritu charitatis est repletus. Ex tonte vero dilectionis rivulus emanat compassionis. Hoc igitur salubri fonte redundantibus necessarium duxi paucis absolvere, quibus subjacuerim casibus, praemissa causa quae tot provocavit adversa, ut virtus compassionis crescat ex causa justitiae et veritatis. Quamvis enim peccator indignus officio regiminis (I Cor. XVIII) , ut multi vestrum noverunt, coenobii fungebar Augustensis. Ubi quanta Deus nostris temporibus, non dico meritis fecerit, quod videlicet religiosos viros inibi coadunaverit, quamque virtutibus rebus quoque exterioribus locus idem in brevi succreverit, non modo vicinos et contiguos, sed etiam remotos latere minime potuit. Verum quia, juxta egregium praedicatorem, oportet haereses esse, ut qui probati sunt, manifesti fiant, expetente Satana ut cribraret nos sicut triticum (Luc. XXII) , quem defensorem ac propugnatorem sperabamus, ut puta gregis dominici pastorem, Augustensem episcopum, crudelem sensimus persecutorem. Qui cum a beatae memoriae papa Paschali pro diuturna inobedientia, in omni pontificali officio fuisset interdictus, atque a successore ejus Gelasio secundo, nec non a sancto adhuc superstite papa Calixto secundo, absque spe ejusdem recuperandi officii sit damnatus, ab ipsa apostolica sede hoc accepimus mandatum, hujusmodi vitare ut mortiferum (I Cor. XV) . Nos tamen ut minus perfecti non statim ad haec implenda convaluimus; cum Petro scilicet ad ancillae carnis vocem adhuc pertimuimus (Joan. XVIII) ; cum tam nefanda, potius humana sapientibus acquiescendo, quam divinis et apostolicis praeceptis obtemperando, dissimulavimus.
 
 
-[0859C] {#pl.170.0859c}
+[859C] {#pl.170.859c}
 « Denique ipso contra jus fasque omnibus modis grassante, adeo ut catholicum papam respueret, Burdinum reciperet, nomenque ejus in cerei paschalis benedictione recitari praeciperet, ac plebem sibi subjectam, tanti haeresiarchae litterarum salutatione pollueret, nos etiam in his omnibus secum contaminari cogeret: tandem ut arcus fortium superaretur (I Reg. II) , nos hactenus infirmi divino robore accingimur, in medium progredimur; cum apostolis, etsi longe impares, protestamur: Obedire oportet Deo magis quam hominibus (Act. V) . Hac voce non minori quam Scribae et Pharisaei pontifex iste commovetur furore; dum mox vincula et carcerem minatur et exsilium, nec unquam cessaverit quousque ego et fratres mei, qui cum duodecim Christum sequebantur (Joan. VI) , aliis retro abeuntibus a monasterii quiete proturbamur. Nec tamen huic praesuli post innumeras contumelias et injurias, nostri suffecit expulsio, quin in omnes terrae fines nos ejus pro posse sequeretur persecutio. Quamobrem cum archiepiscopum nostrum, nec non magnum episcoporum, abbatum seu principum catholicorum adirem colloquium, expositae querelae, in commune pro sceleris immanitate mirantur et lamentantur. Proinde communicato prudentiorum consilio ad Romanam dirigor sedem, tum pro speciali nostra necessitate, tum pro communi Ecclesiae utilitate. Quod iter cum arriperem, ex hostium insidiis periculosissimum, potius per devia quam regia via utcunque perveni Placentiam. Ubi dum puer meus, quem ab infantia nutrieram, cum omnibus rebus nostris, exceptis equitaturis, nocte aufugisset; qui in paucis saepius de itineris perfectione diffidebam, in nihili jam de ejus qui cuncta creavit ex nihilo, misericordia praesumebam. Quid plura? Per abrupta montium, per vastissimam eremum, per terram famis et sitis, ubi vestigium non inveniebatur hominis, transivimus. Sed quasi in pretium tanti laboris domnum apostolicum in maritimis locis, videlicet apud Rosellam civitatem invenimus; a quo hilarissimo ut est vultur recipimur. Romam una secum deducimur, relaturi terrae nostrae, ut ipsius verbis utamur, triumphum Ecclesiae. Jam enim quis illius terrae concursus? quantus omnis sexus et aetatis apparatus? militiae quoque Romanae, ultra trium dierum iter occurrentis, quam jucundus fuerit comitatus, Caesar, si superesset, indignans miraretur; Tullius forsitan attraheretur, dum vexillo crucis omnium consulum et imperatorum superari trophaea conspicaretur. Appropinquante vero summo pontifice ad Urbem, puerorum et infantium cum ramis omnigenarum arborum occurrentium excipitur laudibus, quos ne quis opprimeret vel abigeret, cum Jesu benedicens aiebat: Sinite parvulos venire ad me, talium enim est regnum coelorum (Matth. XIX) . Deinde coronatus ut regali sacerdotio Ecclesiam credas potiri, per medium deducitur civitatis, plateis auro, gemmis pretiosissimis, palliis undique adornatis. Nec defuere Graecorum et Latinorum concentibus confusi Judaeorum plausus, ut caeca gens vel invita confiteatur, unde magis puniatur. Vix hora decima cum esset III Non. Junii, a mane protracta rarescit processionum frequentia, quando et idem Pater universalis a Lateranensi exceptus sede in palatium, ut moris est, judicum legali perducitur carmine. Abhinc usque in Kal. Julii praesentia jugiter tantae sanctitatis perfruebar viri, hac instantia nesciente fastidium, quia semper in majus accendebatur desiderium. Siquidem hilaris vultus sub verborum pondere; jejuniorum seu vigiliarum discretio, absque eo quod intrinsecus latet (Cant. IV) , cunctis intuentibus in eodem Patre uno atque eodem spiritu operante mirabili effectu patet. Laus omnis inferior, dum vir iste revera apostolicus virtutibus et miraculorum signis comprobetur sublimior. Quae quia tota Francia, Longobardia, Tuscia, atque Apulia praedicat, hujus angustia chartulae supersedeat. Igitur percepta a sanctis ejus manibus Dominici sacramenti communione, et inter crebra oscula, largissima benedictione, iter rediturus arripui, navique per mare transiturus, apud Ostiam civitatem cum Aquensi episcopo intravi. Quae cum socium laboris nostri fratrem Udalscalcum prae hominum multitudine capere non posset, alteram, quae tamen cum nostra erat itura, ascendit. Sed mox pelago turbato naves in tantum sunt disjectae quod intra quatuordecim dies nec loqui invicem potuimus nec videre. Coepi ultra modum de amisso fratre contristari, ex tristitia infirmari, vixque Pisas valebam deportari. Ubi qualiter frater me invenerit, quidve postea de me factum sit, ipse fideliter referat, animamque, meam vestris rationibus commendet. »
 
 ### XXXVIII.
 
 
-[0861A] {#pl.170.0861a}
+[861A] {#pl.170.861a}
 XXXVIII.
 Eginonis mors. --Heu me! Pater amande, quid agam? orphanum et pupillum in exsilio derelinquis filium, et tu ad patriam pergis et ad Dominum. Paucissima ponam verba, quia magis tunc jubilabam dolore, quam garriebam ore. Igitur decimo quarto, ut dictum est die, post innumera maris, famis et sitis pericula, Pisas et ego perveni, sperans laboris et doloris mei finem, cum scilicet dominum meum et Patrem reperirem, sed tristitia super tristitiam, illo jam in extremis posito, mihi accumulabatur, nec ulla spes consolationis inveniebatur. Tum vero quantis Pater filium amplectitur suspiriis, quantis filius Patrem infundit lacrymis, pretiosa in conspectu Domini mors ejus (Psal. CXII) testatur, dum me qui perieram recepto, mox a praesenti saeculo nequam erui precatur. Fratribus ergo suis et amicis per me valedicens, et ut in Ecclesiae obedientia ad mortem usque permaneant exhortans, tanquam praesentia fastidiens, ad futura jam rapitur: usque ad ultimum enim spiritum nulla ex ore ejus nisi vox psalmodiae auditur. Psalmus autem hic erat quem saepius replicabat: Laudate, pueri, Dominum, laudate nomen Domini (Psal. CXV) . Cujus et extremus versiculus egredientem comitatur spiritum ejus; illud optabile his verbis praefigurans: Euge, quod erit in proximo auditurus, qui in pauca fidelis, super multa es constitutus (Luc. XVI) . Quos enim in Christo per Evangelium genuit (I Cor. IV) , hos digne in domo Domini ad gloriam, ut mater filios, laetus recipit. Itaque astante religiosissima Camaldulensis ordinis congregatione, post intimam peccatorum suorum confessionem, post olei sacrosancti unctionem, Dominicis munitus sacramentis, idibus Julii vita aeterna mortem saeculi commutavit praesentis. Depositus est autem in Beati Michaelis monasterio, juxta incomparabiles Pisanorum divitias optimo archiepiscoporum mausolio, ubi nesciuntur tenebrae, exclusae jugiter sole vel oleo. Nullus ergo ex simplicioribus hujusmodi tanquam fortuitis, etsi adversis, quantum ad humanum aspectum scandalizetur casibus, cum Abrahae patriarchae divinitus praecipiatur ut terram nativitatis suae egrediatur (Gen. XII) ; Moyses et Aaron non in terra repromissionis moriatur (Deut. XXXIV) ; apostoli quoque per omnes terrae fines dispergantur (Deut. XXXII) , quatenus et nos non in terra esse patriam, sed coelum (Psal. XXXVIII) , verbis et exemplis instruamur
 
 
-[170] {#pl.170.170}
+[170] {#pl.170.170.2}
 Ecclesia vero eorumdem sanctorum constructa fuit ab Henrico abbate tertio. post Udalscalcum in monasterii regimine successore, an. 1184, ut fert Chronicum Augustanum, l. I, c. 1, p. 790. [BASN.] Mirare hic undecim mille virgines celebrari.[BASN.] Zozimus erat frater Hilariae, matris Afrae, cujus nomen immutatum dum baptizaretur, et appellatus est Dionysius. Quot fabulae de iis narrantur? Dionysius enim et Afra Augustam nunquam venerunt.[BASN.] Pro domina, seu domna . . . . . Hiatum hunc resarciri posse jam quidem mihi nulla spes est; quod aliud exemplum, quantum ego scio, non exstet. Aliena quaedam inserta erant ab alia manu postea id factum, ne pagellae vacarent scilicet. [CAN.]

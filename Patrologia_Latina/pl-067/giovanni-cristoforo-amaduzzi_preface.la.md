@@ -1,17 +1,17 @@
 ---
-id: pl.067.304
-sigla: pl.67.preface
+id: pl.067.304.la
+work: pl.067.304
 title: "Preface"
-work: "Preface"
 creator: "Giovanni Cristoforo Amaduzzi"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 67"
+authority-type: father
+edition: "PL 67"
 columns: "67"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/304.xml)"
 status: current
-anchors: "sigla.reference — {#pl.67.colN}"
+anchors: "migne-column — {#pl.67.colN}"
 ---
 
 # Preface
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.67.colN}"
 **Author**: Giovanni Cristoforo Amaduzzi  
 **Series**: PL 67  
 **Columns**: 67  
-
 [67] {#pl.67.67}
 Praefatio
 JOANNIS CHRISTOPHORI AMADUTII AD CL. VIRUM ANGELUM M. BANDINIUM, CANONICUM BASILICAE LAURENTIANAE FLORENTIAE, ET PRAEFECTUM REGIAE BIBLIOTHECAE MEDICEO-LAURENTIANAE, IN SERMONEM SEQUENTEM PRAEFATIO.
@@ -30,5 +29,5 @@ Semper mecum ipse cogitavi, Bandini amicissime et eruditissime, sic ingenuo ac h
 Datis Roma nonis Januarii anno a Christo nato 1773.
 
 
-[67] {#pl.67.67}
+[67] {#pl.67.67.2}
 Cod. XX, Plut. XVI. Pag. 261 ad 265, n. 41, pag. 141. Part. I, cap. 2, pag. 49 et 50. Serm. 351 et 352, tom. V edit. PP. S. Mauri. Serm. 254 usque ad 262. I Tim. V, 5 et 6.

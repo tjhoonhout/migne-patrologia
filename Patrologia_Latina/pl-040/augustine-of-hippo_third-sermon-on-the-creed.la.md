@@ -1,17 +1,17 @@
 ---
-id: pl.040.2843
-sigla: pl.40.third-sermon-on-the-creed
+id: pl.040.2843.la
+work: pl.040.2843
 title: "Third Sermon on the Creed"
-work: "Third Sermon on the Creed"
 creator: "Augustine of Hippo"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 40"
+authority-type: father
+edition: "PL 40"
 columns: "40"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2843.xml)"
 status: current
-anchors: "sigla.reference — {#pl.40.colN}"
+anchors: "migne-column — {#pl.40.colN}"
 ---
 
 # Third Sermon on the Creed
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.40.colN}"
 **Author**: Augustine of Hippo  
 **Series**: PL 40  
 **Columns**: 40  
-
 [40] {#pl.40.40}
 Sermo III de symbolo
 DE SYMBOLO AD CATECHUMENOS SERMO ALIUS.
@@ -28,20 +27,20 @@ DE SYMBOLO AD CATECHUMENOS SERMO ALIUS.
 CAPUT PRIMUM.
 
 
-[0651] {#pl.40.0651}
+[651] {#pl.40.651}
 1. Pompae diaboli, quibus renuntiant baptizandi. Sacramentum Symboli quod accepistis, memoriaeque mandatum pro vestra salute retinetis, noveritis hoc esse fidei catholicae fundamentum, super quod aedificium surrexit Ecclesiae, constructum manibus Apostolorum et Prophetarum. Aedificium enim domus Dei, lapides sunt vivi: quod estis vos. Ita enim credentibus scribit Apostolus: Nescitis, inquit, quia templum Dei estis, et Spiritus sanctus habitat in vobis (I Cor. III, 16) ? Sed et apostolus Petrus alloquens fideles, Vos, inquit, tanquam lapides vivi aedificamini in domum spiritualem (I Petr. II, 5) . Quisquis huic aedificio conjungi desiderat, renuntiet diabolo, pompis et angelis ejus. Pompae diaboli sunt quaeque illicita desideria, quae turpant, non quae exornant animam; ut sunt desideria carnis, desideria oculorum, ambitiones saeculi. Ad concupiscentiam carnis pertinent illecebrae voluptatum: ad concupiscentiam oculorum, nugacitas spectaculorum: ad ambitionem saeculi, insana superbia; ubi est fumus inflatus, ut homo positus in aliqua potestate, hominem se esse non agnoscat, cum de homine judicat. Qui ergo vult mundum vincere, tria ista vincat quae sunt in mundo: et per haec illum vincit etiam, qui suadendo per superbiam decepit mundum.
 
 ### CAPUT II.
 
 
-[0653] {#pl.40.0653}
+[653] {#pl.40.653}
 CAPUT II.
 2. Cultus idolorum reprehenditur. Postquam autem homo renuntiando diabolo excludit pessimum invasorem, introducat optimum possessorem; credat in Deum Patrem omnipotentem, etc. Magnum donum gratiae, credere et intelligere Deum. Sed quid propheta dicit? Nisi credideritis, non intelligetis (Isai. VII, 9) . Credamus ergo, ut intelligamus, sed oremus, ut mereamur videre quod credimus. Peccata enim, et auctor peccati diabolus separavit animam a Deo: et dum creatura secuta est seductorem, suum deseruit salvatorem; facta est ruina magna: et erravit anima, ut pro vero Deo coleret idola, et adoraret ipsa quae fecit, deserendo illum a quo facta est. Adorando enim lapidem nullam habentem vitam, ipsa perit, deserendo Deum qui est ejus vera et aeterna vita. Hinc error omnis, et desertio bonorum: hinc cultus Paganorum, et perversitas haereticorum. Et erraverunt animae per diversas voluptates et perversas, ut alii colerent solem, alii lunam et stellas, alii montes, alii lapides et quaeque virgulta, ut sibi quisque credidit invenisse, non adjutorem Deum, sed deceptorem diabolum: atque ita per diversa anima erravit a Creatore suo, ut omne quod ei dederat Deus ad servitium, hoc illa coleret ut Deum. Nonne omnia propter hominem creata sunt? Legat quis Scripturas sanctas, et inveniet Deum dixisse homini, quem de limo terrae formavit: Crescite, et multiplicamini, et replete terram, et dominamini ejus; et habete potestatem piscium maris, et avium coeli, et pecorum terrae. Et paulo post: Ecce, inquit, dedi vobis omnia in usum et ad escam (Gen. I, 28, 29) . Eos autem qui Scripturas sanctas legere nolunt, ipsa rerum natura, ipseque mundus operibus famulatus sui incredulos sua quadam voce convincit, et animam perversam increpans dicit: Quid est, misera, quod erras in me, et degener facta oblita es a quo quanta creata sis, cui coelum et terra tam pulchra domus nullis meritis praecedentibus constructa est? Respondent et singula quaeque elementa clamantia, et ipsis suis operibus suum demonstrantia artificem. Clamat coelum: Non sum Deus: nam si Deus essem, nulla me nubilatio obumbrare potuisset, nec tenebrae succederent luci meae; sed lux integra, incorrupta, inviolataque mansisset, sicut manet lux illa vera quae istam lucem temporalem creavit in me propter te. Clamat et sol: Quid me, homo, colis ut Deum, quem vides ortu occasuque concludi? Deus nec ortum habet, nec occasum: sed tu illum deserendo magnum incurristi casum. Sed consideras magnum atque mirabilem esse me: ego autem agnosco habere super me, qui et me creavit et te. Cum autem opera et splendoris et caloris mei tibi deserviant, quomodo me pro Deo colendum ducis, nisi quia verum Deum colere nescis? Ita luna et stellae istam similem proferunt vocem: Non vides, inquiunt, o homo, spatium nos agere nocturnum, excludi luce, nec terminos transgredi constitutos, quos ad solatium quietis tuae omnipotens artifex terminavit? Non sumus Deus: convincimus falsitatem tuam serviendo tibi ad poenam tuam. Clamat mare, et omnia quae in eo sunt: Non sumus Deus. Praebeo enim, ut mihi jussum est, famulatum, pervium iter carinae suscipiens, motus congruos, flatus ventorum; dirigens gressus, ut ad portum desideratum etiam rapiente te avaritia, nulla interposita tarditate perducam. Animalia vero quae gignuntur ex me, tibi in escam donata esse cognoscis. Cum ergo per omnia agnoscam modulum meum, tu quare deseris ordinem tuum, deserendo omnium creatorem Deum? Clamat terra: Ergone, homo, deitatis mihi nomen adscribis? Ideo non agnoscis quid sim, quia oblitus es qui sis. Non agnoscis materiam tuam; non agnoscis quia limum meum es, ex me quidem formatum, sed, quod non sum ego, animatum. Non agnoscis quia inter omnia animalia quae ex me procreata sunt, tu solus sub Deo pene mundi dominus constitutus es. Merito non intelligis, quia cum esses in honore, non intellexisti: comparatus es jumentis insipientibus, et similatus es illis (Psal. XLVIII, 13) .
 
 ### CAPUT III.
 
 
-[0654] {#pl.40.0654}
+[654] {#pl.40.654}
 CAPUT III.
 3. Verus Deus abjectis diis falsis colendus. Nos autem, dilectissimi, quibus donatum est credere, nec solem credamus Deum vel regem coeli; nec mare, aut nescio quem regem ejus Neptunum, quem fingit vanitas, non veritas; nec terram et Plutonem: sed credamus in Deum Patrem omnipotentem, universorum creatorem, regem coelorum. Qui enim cuncta quia voluit de nihilo fecit, ipse regit quae fecit. Immortales isti qui a nobis superius commemorati sunt, ideo dii non sunt, quia et comprehendi et videri hic oculis possunt: caeteros autem, quos vani vane colunt, Jovem, Saturnum, Martem, Junonem, Minervam, Venerem, et caetera portenta, non numina bona, sed nomina mala 2 , homines mortales fuisse, etiam eorum litterae clamant, qui talibus erroribus delectantur. Nostrae autem sacrae Litterae qualem Deum praedicent, Paulum audite apostolum: Immortali, inquit, invisibili, incorruptibili, soli Deo honor et gloria (I Tim. I, 17) . Non videtur Deus noster oculis carnis, sed videtur oculis cordis; non videtur ad tempus, sed videtur in aeternum. Sed dicit paganus: Ostende mihi quem colis. Respondeo: Ego quidem habeo etiam modo quem tibi ostendam, sed tu non habes oculos unde videas. Beati enim, ait Salvator noster, mundo corde; quoniam ipsi Deum videbunt (Matth. V, 8) . Cor immundum et tenebris peccatorum obvolutum, Deum quaerit videre? Lux lucet in tenebris, sed tenebrae eam non comprehenderunt (Joan. I, 5) . Numquid quia caecus non videt, ideo lux non non lucet? Si nosses, o infidelis, dicere Deo vero, Illumina oculos meos (Psal. XII, 4) ; videres nobiscum nunc per speculum in aenigmate, ut possis videre facie ad faciem (I Cor. XIII, 12) . Si ex operibus intelligeres artificem, ex creatura conjiceres Creatorem. Si expavesceres in te, quia non totum capis te; agnosceres Deum qui fecit te. Non enim vides animam tuam, cum omnia videat anima tua per carnem tuam. Aut si vides animam tuam, dic mihi qualis vel quanta sit: utrum quadra, an rotunda; utrum lenis, an aspera; utrum calida, an frigida; utrum alicujus coloris, an omni colore carens. Video, deficis; ostendere animam tuam qualis sit, non potes. Ecce immortalis est anima tua, et vivificat mortalem carnem tuam. Immortalem dico animam tuam ad utrumque. Si credit, immortalis est ad vitam: si non credit, immortalis est ad poenam. Credimus ergo Deum immortalem et invisibilem; non illum quem vos infideles deum fingitis, simul et adulterantem et tonantem: sed Deum verum, totius mundi fabricatorem atque rectorem.
 
@@ -52,14 +51,14 @@ CAPUT IV.
 ### CAPUT V.
 
 
-[0656] {#pl.40.0656}
+[656] {#pl.40.656}
 CAPUT V.
 5. De Christi passione. Antidotum ex Christi sanguine. Crucifixum sub Pontio Pilato, et sepultum. Et hoc credimus, et ita credimus, ut inde gloriemur. Mihi enim, ait doctor Gentium, apostolus Paulus, absit gloriari, nisi in cruce Domini nostri Jesu Christi, per quem mihi mundus crucifixus est, et ego mundo (Galat. VI, 14) . Et nos in hoc gloriemur, in hunc speremus, illi haereamus. Simul enim vetus homo noster cum illo crucifixus est cruci (Rom. VI, 6) . Nisi enim crucifigeretur ille, mundus non redimeretur. Poena illa, salus est nostra. Quod Judaeus et Gentilis detestatur, Christianus inde salvatur. Sed quare Judaeus detestatur? Quia, sicut Apostolus dicit, illorum delicto salus est Gentibus (Id. XI, 11) . Quod delictum commiserunt Judaei? Christum tenuerunt, vinctum Pilato tradiderunt, clamaverunt: Crucifige, crucifige. Quare? quam ob causam? Quoniam suscitavit mortuum. Audit Pilatus, invenit innocentem, videt populum saevientem, excusat et dicit: Ego in isto non invenio causam; accipite eum vos, et crucifigite. Quando dicebat Pilatus, Ego in isto non invenio causam, accipite eum vos; quid aliud dicebat, quam hoc: Ad judicem quasi cum reo venistis, sed innocentem legibus tradidistis, in quem nullum crimen probare valuistis. Non ero justus, si secundum desiderium vestrum, innocentem occidero; ero ab hoc facto, a vestra seditione alienus, si vobis eum tradidero. Accipite eum, inquit, vos, et secundum legem vestram crucifigite. Et illi: Nos scimus, inquiunt, quia reus est mortis. Quid scit caecus corde, non corpore? Clamat quod nescit, et ut impleat quod saevit, dicit se scire quod nescit. Iterum Pilatus audit Jesum; et responsis ejus in metum missus, consilium invenit quomodo eum dimitteret. Egressus ad Judaeos dixit: Est consuetudo ut dimittam vobis unum in pascha; vultis ergo dimittam vobis regem Judaeorum? Clamaverunt et dixerunt: Noli ipsum dimittere, sed Barabbam (Joan. XVIII, 30, XIX, 15) . Fuit autem Barabbas, ut Evangelista narrat, insignis latro. O caecitas Judaeorum! o furia phreneticorum! Noli ipsum dimittere, sed Barabbam: quid fuit aliud dicere, quam, Occidatur Christus salvator, quia suscitavit mortuum; dimittatur latro, ut iterum perpetret homicidium? Sed clamate: quid clamatis nescientes? Occidatur a vobis Christus, et redimantur gentes. Medicus autem ille animarum qui vos videbat phrenesi laborare somnum salutis ingerebat: et ideo etiam ipse pro nobis dormire volebat. Tanquam diceret: Medicus sum, infirmi estis; infirmitas vestra magna refugit somnum salutis. Ecce dormio ego propter vos; ut me viso, dormire delectet et vos, et a poenali morte liberem vos. Sed illis et de illis hoc dicebat, quos credituros in se postmodum noverat; et pro quibus pendens Patrem rogabat, dicens: Pater, ignosce illis, quia nesciunt quid faciunt (Luc. XXIII, 34) . Inter eos erat et ille phreneticus, prius Saulus, postea Paulus; prius superbus, postea humilis: et ipse phrenesi laborabat, somnum salutis repudiabat. Sed quid ei fecit medicus? Prostravit saevientem, erexit credentem; prostravit persecutorem, erexit praedicatorem (Act. IX) . Prostratus ad terram dormivit phreneticus: surrexit, et factus est medicus. Coepit in aliis curare morbum quo ipse laborabat, et effectus discipulus coelestis archiatri, antidotum bibit confectum ex sanguine medici: prior ipse bibit, et bibendum amatoribus propinavit. Hoc antidotum ex sanguine crucifixi confectum, etiam ipsi reges terrae biberunt: et qui erant Ecclesiae persecutores, ejus facti sunt defensores.
 
 ### CAPUT VI.
 
 
-[0657] {#pl.40.0657}
+[657] {#pl.40.657}
 CAPUT VI.
 De sepultura ejus. Resurrectio quomodo tertia die. Sepulturam vero hujus crucifixi sanctum indicat Evangelium: quod susceptus sit a Joseph, obvolutusque linteaminibus, cum aromatibus positus sit in monumento novo. Homo enim novus sine ulla corruptione ex virgine procreatus, in monumento novo positus est, in quo nondum positus erat mortuus: ut sanctitas virginalis uteri in omnibus ornaretur ex convenientia inviolabilis sepulcri (Joan. XIX, 38-42) .
 6. Tertia die a mortuis resurrexit. Quamvis multi sancti multa hinc senserint atque dixerint. Nam quidam volentes tres dies et tres noctes usque in diem dominicum exprimere, a nocte praecedente sextae feriae, et ipsam sextam feriam concluserunt in unum diem, et noctem sabbati et sabbatum, et noctem dominici diei et ipsum diem resurrectionis. Alii autem ab ipsa sexta feria, et nocte quae media die facta est, voluerunt tres dies et tres noctes usque in diem dominicum exponere, propter illam sententiam Domini in Evangelio positam: Sicut enim Jonas fuit in ventre ceti tribus diebus et tribus noctibus, ita oportet esse Filium hominis in corde terrae tribus diebus et tribus noctibus (Matth. XII, 40) . Sed nos neutram eorum vacuantes sententiam, melius tamen, si placet, in his spiritualem requiramus intellectum, quomodo Filius hominis fuerit in corde terrae tribus diebus et tribus noctibus: tres dies tria tempora saeculi ponentes, ante Legem, sub Lege, sub Gratia; et tres noctes tres mortes, id est, tres mortuos quos suscitavit Dominus praesens in carne, filiam archisynagogi in domo (Id. IX, 18-25) , filium viduae foris portam 5 (Luc. VII, 12-15) , et Lazarum quadriduanum de sepulcro (Joan. XI, 14-44) . Unde enim mors, nisi per peccatum? et quid sunt peccata, nisi magnae tenebrae quae faciunt gravem noctem? Ita ergo sibi conveniunt, ut unus dies sit ante Legem, quando peccatum latebat: et huic accedit nox illa, quod puella mortua in domo jacebat, tanquam peccatum intra conscientiam latebat. Secundus dies sit sub Lege, quando dictum est homini, Non concupisces (Exod. XX, 17) ; et peccatum processit ad publicum: et huic accedit nox illa, quod filius viduae foris portam, tanquam peccatum animae quod intus latebat, processit ad publicum. Tertius dies sit sub Gratia, quando jam plus peccat anima, quia scit voluntatem Domini sui, et facit digna plagis (Luc. XII, 47) , et sub tanta plenitudine gratiae, merito peccatorum jam putet: et huic accedit nox illa mortis Lazari in sepulcro jacentis, tanquam animae peccatis obrutae et fetentis. In his tribus diebus et noctibus fuit Christus in corde terrae; hoc est, jacuit fides Christi in cordibus eorum qui habitant in terra. Habent ergo animae in his diebus et noctibus et praecepta legis et voces poenitentiae, ut resurgere possint cum Christo. Ad diem et noctem latentis peccati, lex illa est generalis, Quod tibi fieri non vis, alii ne feceris (Tob. IV, 16) . Et vox poenitentiae ejus est, Delicta juventutis et ignorantiae meae ne memor fueris (Psal. XXIV, 7) . Ad sequentem diem manifestati peccati, lex illa est, Non concupisces (Exod. XX, 17) . Et vox poenitentiae ejus est, Tibi soli peccavi, et malum coram te feci (Psal. L, 6) . Ad tertium diem et noctem jam sepultae animae consuetudine peccati, lex illa est, Ecce sanus factus es, jam noli peccare (Joan. V, 14) . Et vox poenitentiae ejus est, Domine, libera animam meam de morte (Psal. CXIV, 4) ; et, Eduxisti ab inferis animam meam (Psal. XXIX, 4) . Per tria ista tempora veluti per tres dies resurgunt animae cum Christo, quibus dicitur per prophetam, Resurgent mortui, et excitabuntur qui in monumentis sunt, et exsultabunt omnes qui sunt super terram (Isai. XXVI, 19) . Et quibus per Apostolum dicitur, Surge, qui dormis, et exsurge a mortuis, et illuminabit te Christus (Ephes. V, 14) . Et jam resurgentibus, hoc est, a peccatis liberatis dicit, Si surrexistis cum Christo, quae sursum sunt quaerite, ubi Christus est ad dexteram Dei sedens (Coloss. III, 1) : quia Dominus Jesus resurgens a mortuis, assumptus est in coelos et sedet ad dexteram Dei Patris.
@@ -67,7 +66,7 @@ De sepultura ejus. Resurrectio quomodo tertia die. Sepulturam vero hujus crucifi
 ### CAPUT VII.
 
 
-[0658] {#pl.40.0658}
+[658] {#pl.40.658}
 CAPUT VII.
 7. Christus ut homo, sedet ad dexteram Patris; ut Deus, ubique est. Quis est qui sedet ad dexteram Patris? Homo Christus. Nam in quantum Deus, semper cum Patre et ex Patre; et quando ad nos processit, a Patre non recessit. Hoc est enim esse Deum, ubique esse totum. Totus ergo Filius apud Patrem, totus in coelo, totus in terra, totus in utero virginis, totus in cruce, totus in inferno, totus in paradiso quo latronem introduxit. Non per diversa tempora vel loca dicimus ubique esse totum, ut modo ibi totus sit, et alio tempore alibi totus: sed ut semper ubique sit totus. Si enim Deus hoc praestitit huic luci quae videtur nostris aspectibus, ut simul tota ubique sit: neque enim quando hic est, in Oriente vel in aliis partibus terrarum non est; sed ubique tota est, et in omnibus tota est, et omnium oculos satiat, et ipsa integra perseverat: si hoc potest creatura, quanto amplius ipse Creator? Sed hoc quod Filius dicitur sedere ad dexteram Patris, demonstratur quod ipse homo quem suscepit Christus, potestatem acceperit judicantis.
 
@@ -82,7 +81,7 @@ CAPUT IX.
 ### CAPUT X.
 
 
-[0659] {#pl.40.0659}
+[659] {#pl.40.659}
 CAPUT X.
 10. Baptisma peccata omnia delet. Remissionem peccatorum. Omnia prorsus delicta delet sanctum Baptisma, et originalia et propria: dicta, facta, cogitata, cognita, incognita, omnia dimittuntur. Innovat hominem, qui fecit hominem; donat delicta, qui non quaerit merita: praevenit gratia etiam ipsam infantiam, ut sint liberi per Christum liberati, qui in Adam a diabolo tenebantur ante captivi.
 
@@ -93,11 +92,11 @@ CAPUT XI.
 ### CAPUT XII.
 
 
-[0660] {#pl.40.0660}
+[660] {#pl.40.660}
 CAPUT XII.
 12. Vitae aeternae felicitas verbis explicari non potest. Ecclesiae Dei inhaerendum. In vita aeterna. Bonum omne illud, quod resuscitabimur, quod a peccatis liberabimur, sempiternum erit, et ideo bonum sempiternum erit, quia in aeterna vita manebit. Quod sit autem illud bonum quod promittit Deus sanctis suis, quis explicet verbis suis? Facilius tamen possumus dicere in illa vita aeterna quid ibi non sit, quam quid ibi sit. Non est ibi mors, non est ibi luctus, non est ibi lassitudo, non est infirmitas, non est fames; nulla sitis, nullus aestus, nulla corruptio, nulla indigentia, nulla moestitia, nulla tristitia. Ecce diximus quid ibi non sit: quid autem ibi sit vultis nosse? Hoc est, Nec oculus vidit, nec auris audivit, nec in cor hominis ascendit, quae praeparavit Deus diligentibus se (I Cor. II, 9) . Si in cor hominis non ascendit, cor hominis illuc ascendat. Mundetur cor ab omni immunditia, ut possit portare Deum, qui est vera sempiternaque justitia. Manet enim Deus in corde credentis, et se diligentis: et manet homo in Deo, id est, in aeterna vita, quod est praemium Deum amantis.
 13. Nec amare, nec diligere quis potest, qui in Ecclesia ejus non est; quoniam omnis qui praeter illam est, nec cum Deo est, qui vita aeterna est. Ideo sacramenti hujus conclusio per Ecclesiam terminatur, quia ipsa est mater fecunda, integra et casta, ubique diffusa, quae filios Deo spiritualiter parit, quae parvulos lacte verborum ejus spiritualiter nutrit, quae pueros sapientiam docet, quae adolescentes a luxuria atque impudicitia sua sancta castitate custodit, quae juvenes robore virtutis contra diabolum armat, quae senes prudentiam docet, quae seniores aetate provectos venerabiles facit. Per hanc juvenes et virgines, seniores cum junioribus, aetas omnis et uterque sexus laudant nomen Domini (Psal. CXLVIII, 12) . Haec errantes filios revocat, mortuos graviter dolet, secum perseverantes indeficienter pascit. Hanc, dilectissimi, amemus omnes: tali matri sic amanti, sic prospicienti, sic consulenti inseparabiliter inhaereamus; ut simul cum illa et per illam Deo Patri perpetuo conjungi mereamur.
 
 
-[40] {#pl.40.40}
+[40] {#pl.40.40.2}
 In ante editis, tom. 9: Liber alius, seu tertius. Juxta Er., non nomina bona, sed nomina mala. Juxta Lugd. et Ven., non numina bona, sed numina mala. in B. additur ad marginem: « Pro, nomina, forte legendum, omina. » [M.] Juxta Er. Lug. et Ven., magnus efficeris crudelis. in B. notatur ad marginem: « Pro, magus, forte legendum, magis. » [M.] Suspicantur GG. forte hic legendum, vagitus, quae vox reipsa puerulis melius congruit. [M.] Juxta Er. Lugd. Ven. Lov., foris in porta. [M.] In B., quod est, ineffabile est, incomprehensibile est. Er. Lugd. Ven. Lov. secuti sumus. [M.]

@@ -1,17 +1,17 @@
 ---
-id: pl.058.5092
-sigla: pl.58.notice-on-cerealis-of-castellum
+id: pl.058.5092.la
+work: pl.058.5092
 title: "Notice on Cerealis of Castellum"
-work: "Notice on Cerealis of Castellum"
 creator: "Gennadius of Marseille"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 58"
+authority-type: father
+edition: "PL 58"
 columns: "58"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5092.xml)"
 status: current
-anchors: "sigla.reference — {#pl.58.colN}"
+anchors: "migne-column — {#pl.58.colN}"
 ---
 
 # Notice on Cerealis of Castellum
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.58.colN}"
 **Author**: Gennadius of Marseille  
 **Series**: PL 58  
 **Columns**: 58  
-
 [58] {#pl.58.58}
 Notitia
 NOTITIA EX GENNADIO.

@@ -1,17 +1,17 @@
 ---
-id: pl.028.5675
-sigla: pl.28.preface-to-the-books-of-solomon
+id: pl.028.5675.la
+work: pl.028.5675
 title: "Preface to the books of Solomon"
-work: "Preface to the books of Solomon"
 creator: "Jerome"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 28"
+authority-type: father
+edition: "PL 28"
 columns: "28"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5675.xml)"
 status: current
-anchors: "sigla.reference — {#pl.28.colN}"
+anchors: "migne-column — {#pl.28.colN}"
 ---
 
 # Preface to the books of Solomon
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.28.colN}"
 **Author**: Jerome  
 **Series**: PL 28  
 **Columns**: 28  
-
 [28] {#pl.28.28}
 Praefatio in libros Salomonis
 PRAEFATIO HIERONYMI IN LIBROS SALOMONIS.

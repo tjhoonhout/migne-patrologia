@@ -1,17 +1,17 @@
 ---
-id: pl.189.2515
-sigla: pl.189.diplomas-and-charters
+id: pl.189.2515.la
+work: pl.189.2515
 title: "Diplomas and charters"
-work: "Diplomas and charters"
 creator: "Various authors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 189"
+authority-type: father
+edition: "PL 189"
 columns: "189"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2515.xml)"
 status: current
-anchors: "sigla.reference — {#pl.189.colN}"
+anchors: "migne-column — {#pl.189.colN}"
 ---
 
 # Diplomas and charters
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.189.colN}"
 **Author**: Various authors  
 **Series**: PL 189  
 **Columns**: 189  
-
 [189] {#pl.189.189}
 Diplomata et chartae
 SUMMORUM PONTIFICUM REGUM, ARCHIEPISCOPORUM, EPISCOPORUM DUCUM ET ALIORUM DIPLOMATA ET CHARTAE, De quibusdam abbatiis, prioratibus, ecclesiis, etc., Cluniacensi coenobio concessis aut confirmatis tempore Petri Venerabilis, abbatis Cluniacensis noni.( Bibliotheca Cluniacensis, p. 1387.
@@ -281,5 +280,5 @@ XXIX. Alia charta super eadem Ecclesia.
 Universis Christi fidelibus ad quos praesens scriptum pervenerit magister RICHARDUS episcopus, et PHILIPPUS archidiaconus Constantiensis salutem in Domino. Ad universitatis vestrae notitiam volumus pervenire quod causa quae inter abbatem et monachos Montisburgi ex una parte, et priorem et monachos S. Cosmae ex altera vertebatur super Ecclesia de Morsalin. nobis a sede apostolica commissa fuit in haec verba: ADRIANUS episcopus, servus servorum Dei, dilectis filiis magistro Richardo episcopo, et Philippo archidiacono. Conquerentibus dilectis filiis nostris abbate et monachis Montisburgi ad audientiam nostram pervenit quod Willelmus prior et monachi S. Cosmae Constantiensis dioecesis jus suum in ecclesia Morsalinarum injuste detinent, et reddere contradicunt. Quocirca discretioni vestrae per apostolica scripta mandamus, quatenus partibus in praesentia vestra constitutis, quae hinc inde proposituri fuerint audiatis, et causam inter ipsos, appellatione remota fine canonico terminetis, facientes quod statueritis per censuram ecclesiasticam firmiter observari, etc. Datum Laterani X Kal. Maii, pontif. nostri an. IV. Hujus igitur auctoritate mandati partes ad praesentiam nostram convocavimus, et auditis hinc inde propositis, discordiam quae inter ipsos pro memorata Ecclesia Morsalinarum fuerat, in hunc modum ad pacem et concordiam reduximus. Monachi Montisburgi duas partes decimae frugum de omni terra quam habent monachi S. Cosmae in parrochia Morsalinarum libere et quiete in perpetuum possidebunt, et in recognitione X solidos Andeg. vel Rothom. priori et monachis S. Cosmae annuatim reddent. Ecclesia vero ejusdem villae et impositio clerici ad ea quae ad altare et coemeterium pertinent, cum tertia parte decimae frugum priori et monachis S. Cosmae, libere et quiete in perpetuum remanebunt. Facta est autem haec concordia assensu, et consensu Petri abbatis et fratrum Cluniacensium, et a partibus hinc inde in praesentia nostra sacramenti interpositione confirmata. Et ne super hoc in posterum querela denuo suscitetur, et quod canonice factum est recidivum patiatur, eamdem concordiam praesentis scripti auctoritate et sigillorum nostrorum appensione roboravimus. Test. Alveredo cantore, Rob. de Pererio canonico Constant., Petro capellano, Willelmo de Vernone, Richardo de Wallivilla, Roberto de S. Germano tunc vicecomite, Roberto venatore, Richardo de Saucerio, Willelmo de Han, Radulpho Gaam, et aliis multis.
 
 
-[189] {#pl.189.189}
+[189] {#pl.189.189.2}
 Cluniac. coenob. immediate dependentis. Confirmaverunt et hanc abbatiam Clun. coenobio Urbanus III, papa, anno Incar. 1185, pontificatus sui I, charta LXXIX. Clemens III, anno 1187. Pontif. sui I, charta XVIII; et Coelestinus III, anno 1191, pontif. sui I, charta LV.

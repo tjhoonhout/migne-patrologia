@@ -1,17 +1,17 @@
 ---
-id: pl.139.6550
-sigla: pl.139.notice-on-abbot-albert
+id: pl.139.6550.la
+work: pl.139.6550
 title: "Notice on Abbot Albert"
-work: "Notice on Abbot Albert"
 creator: "Jean Mabillon"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 139"
+authority-type: father
+edition: "PL 139"
 columns: "139"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6550.xml)"
 status: current
-anchors: "sigla.reference — {#pl.139.colN}"
+anchors: "migne-column — {#pl.139.colN}"
 ---
 
 # Notice on Abbot Albert
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.139.colN}"
 **Author**: Jean Mabillon  
 **Series**: PL 139  
 **Columns**: 139  
-
 [139] {#pl.139.139}
 Notitia
 NOTITIA.(MABILL. Analect. nov. edit., pag. 430.)

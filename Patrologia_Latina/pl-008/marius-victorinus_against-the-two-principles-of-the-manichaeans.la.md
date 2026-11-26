@@ -1,17 +1,17 @@
 ---
-id: pl.008.6757
-sigla: pl.8.against-the-two-principles-of-the-manichaeans
+id: pl.008.6757.la
+work: pl.008.6757
 title: "Against the Two Principles of the Manichaeans"
-work: "Against the Two Principles of the Manichaeans"
 creator: "Marius Victorinus"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 8"
+authority-type: father
+edition: "PL 8"
 columns: "8"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6757.xml)"
 status: current
-anchors: "sigla.reference — {#pl.8.colN}"
+anchors: "migne-column — {#pl.8.colN}"
 ---
 
 # Against the Two Principles of the Manichaeans
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.8.colN}"
 **Author**: Marius Victorinus  
 **Series**: PL 8  
 **Columns**: 8  
-
 [8] {#pl.8.8}
 Contra duo principia Manichaeorum
 MARII VICTORINI LIBER AD JUSTINUM MANICHAEUM CONTRA DUO PRINCIPIA MANICHAEORUM, ET DE VERA CARNE CHRISTI.
@@ -86,5 +85,5 @@ XV. Ne perturberis, ne anxius tam venerandi veri admiratione territus obstupesca
 XVI. Ne sane conteris mali impulsu esse qui in vitia ire praecipitet, quasi existentis alicujus, aut orti factive substantia. Anima est, quae in libertate consistens, dominationem sibi concessam liberi arbitrii licentia violavit. Cupiditate et concupiscentia curiosa potius decipitur quam superba. Deinde duarum substantiarum dominum nobis esse dominantem, aut geminae vel potius multiformis naturae humana regna innumeris gentibus dominantur. Ita enim delectaris exemplis, ut diligas aeterna perpetua per mortalia et caduca perspicere. Carnem negas in Christo, et hominem confiteris: natum non vis, et vixisse non abnuis: occisum a Judaeis clamas, et quod vulneratum est aestimas non fuisse. Ita mortua membra asseris damnatorum dextra laevaque cruciatorum, ut in ipsius Christi est impletus interitus: et verum hominem carne non vis, ubi veram invenis sepulturam. Ecce, Justine, quod vere est, non fuisse conaris asserere, et quod non est nec fuit, persistere niteris approbare. Sed te ipso commonitus praeceptore constanter eloquor: Mori aeterno possibile fuit; carnem non fuit habere possibile? Possibile ei et firmasse quod non erat; non fuit possibile duas naturas mundo concedere, lucis et tenebrarum? Dominus contrariorum origo virtute non esset, qui sibi ut esset ex se est? Cessa, Justine, cessa istius vanitatis barbariem diligenti cura captare, et Romanus vir a Persico vel Armenorium sacrilegio nitere removeri. Nequaquam enim convenit tenebris, aut diabolo auctoribus Mani in vitae aeternae gloria regnis verae lucis habitare. Et cassum nunc usque jugi inedia inimicae, ut ais, carnis membra tenuasti, censens ipse animae officere meritis ac naturae pasti corporis succos, ad pinguedinis distentae grassamina, atque ipsorum abdominum mole praegravari, si post hunc jejuniorum laborem ad creatorem tuum, quem ais aut diabolum, aut exteriores tenebras, reverteris. Melius arbitror ac plane pronuntio, Deum omnipotentem tuum conditorem esse fatearis, ut vere templum Dei sis, sicut Apostolus eloquitur Paulus dicens: Vos templum Dei estis, et spiritus Dei habitat in vobis (I Cor. III, 16) . Quod si hoc honore viduaris, ut neque templum Dei sis, neque spiritus ejus habitet in te, Christus non Salvator hominis venit, sed abactor: quod quidem dicere prohibet fas divinum, et majestatis ejus aeternitas non admittit. Si enim templum ejus non sumus, neque spiritus ejus in nobis est, quid ei et nobis est? Si enim ejus sumus, utroque ejus sumus, et anima et corpore, et est illud verum ac catholicum sancto ore prolatum Omnia in omnibus Deus (I Cor. XV, 28) : qui unus et solus principium est, omnipotens sine initio, et universi totum, infinitus per omnia. Cui est honor et gloria.
 
 
-[8] {#pl.8.8}
+[8] {#pl.8.8.2}
 (1) In hujus hominis Magi Magiaeque inventoris nomine efferendo multum fuisse variatum, pluribus docet Cotelerius ad Recognit. Clement. lib. IV, cap. 27.

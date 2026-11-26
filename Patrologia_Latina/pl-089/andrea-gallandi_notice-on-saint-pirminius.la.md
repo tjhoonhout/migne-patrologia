@@ -1,17 +1,17 @@
 ---
-id: pl.089.4994
-sigla: pl.89.notice-on-saint-pirminius
+id: pl.089.4994.la
+work: pl.089.4994
 title: "Notice on Saint Pirminius"
-work: "Notice on Saint Pirminius"
 creator: "Andrea Gallandi"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 89"
+authority-type: father
+edition: "PL 89"
 columns: "89"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4994.xml)"
 status: current
-anchors: "sigla.reference — {#pl.89.colN}"
+anchors: "migne-column — {#pl.89.colN}"
 ---
 
 # Notice on Saint Pirminius
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.89.colN}"
 **Author**: Andrea Gallandi  
 **Series**: PL 89  
 **Columns**: 89  
-
 [89] {#pl.89.89}
 Notitia
 NOTITIA IN S. PIRMINIUM ABBATEM.(Galland. Bibl. Patr. tom. XIII.)

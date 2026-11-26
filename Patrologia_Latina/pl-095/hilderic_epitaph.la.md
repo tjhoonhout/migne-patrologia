@@ -1,17 +1,17 @@
 ---
-id: pl.095.5776
-sigla: pl.95.epitaph
+id: pl.095.5776.la
+work: pl.095.5776
 title: "Epitaph"
-work: "Epitaph"
 creator: "Hilderic"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 95"
+authority-type: father
+edition: "PL 95"
 columns: "95"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5776.xml)"
 status: current
-anchors: "sigla.reference — {#pl.95.colN}"
+anchors: "migne-column — {#pl.95.colN}"
 ---
 
 # Epitaph
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.95.colN}"
 **Author**: Hilderic  
 **Series**: PL 95  
 **Columns**: 95  
-
 [95] {#pl.95.95}
 Epitaphium
 EPITAPHIUM PAULI DIACONI AB HILDERICO ABBATE ILLIUS DISCIPULO SCRIPTUM.

@@ -1,17 +1,17 @@
 ---
-id: pl.201.5190
-sigla: pl.201.preface
+id: pl.201.5190.la
+work: pl.201.5190
 title: "Preface"
-work: "Preface"
 creator: "Joannes Allen Gillesius"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 201"
+authority-type: father
+edition: "PL 201"
 columns: "201"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5190.xml)"
 status: current
-anchors: "sigla.reference — {#pl.201.colN}"
+anchors: "migne-column — {#pl.201.colN}"
 ---
 
 # Preface
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.201.colN}"
 **Author**: Joannes Allen Gillesius  
 **Series**: PL 201  
 **Columns**: 201  
-
 [201] {#pl.201.201}
 Praefatio
 J. A. GILES PRAEFATIO.

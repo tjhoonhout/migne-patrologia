@@ -1,17 +1,17 @@
 ---
-id: pl.028.4172
-sigla: pl.28.index-of-things
+id: pl.028.4172.la
+work: pl.028.4172
 title: "Index of things"
-work: "Index of things"
 creator: "The Editors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 28"
+authority-type: father
+edition: "PL 28"
 columns: "28–1456D"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4172.xml)"
 status: current
-anchors: "sigla.reference — {#pl.28.colN}"
+anchors: "migne-column — {#pl.28.colN}"
 ---
 
 # Index of things
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.28.colN}"
 **Author**: The Editors  
 **Series**: PL 28  
 **Columns**: 28–1456D  
-
 [28] {#pl.28.28}
 Index rerum
 INDEX RERUM QUAE IN HOC TOMO NONO CONTINEVTUR.

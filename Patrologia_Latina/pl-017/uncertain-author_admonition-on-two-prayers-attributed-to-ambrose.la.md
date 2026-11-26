@@ -1,17 +1,17 @@
 ---
-id: pl.017.1461
-sigla: pl.17.admonition-on-two-prayers-attributed-to-ambrose
+id: pl.017.1461.la
+work: pl.017.1461
 title: "Admonition on Two Prayers Attributed to Ambrose"
-work: "Admonition on Two Prayers Attributed to Ambrose"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 17"
+authority-type: father
+edition: "PL 17"
 columns: "17"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1461.xml)"
 status: current
-anchors: "sigla.reference — {#pl.17.colN}"
+anchors: "migne-column — {#pl.17.colN}"
 ---
 
 # Admonition on Two Prayers Attributed to Ambrose
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.17.colN}"
 **Author**: Uncertain author  
 **Series**: PL 17  
 **Columns**: 17  
-
 [17] {#pl.17.17}
 Monitum
 MONITUM.

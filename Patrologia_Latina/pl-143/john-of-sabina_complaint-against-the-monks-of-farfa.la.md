@@ -1,17 +1,17 @@
 ---
-id: pl.143.6147
-sigla: pl.143.complaint-against-the-monks-of-farfa
+id: pl.143.6147.la
+work: pl.143.6147
 title: "Complaint against the Monks of Farfa"
-work: "Complaint against the Monks of Farfa"
 creator: "John of Sabina"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 143"
+authority-type: father
+edition: "PL 143"
 columns: "143"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6147.xml)"
 status: current
-anchors: "sigla.reference — {#pl.143.colN}"
+anchors: "migne-column — {#pl.143.colN}"
 ---
 
 # Complaint against the Monks of Farfa
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.143.colN}"
 **Author**: John of Sabina  
 **Series**: PL 143  
 **Columns**: 143  
-
 [143] {#pl.143.143}
 Querimonia contra Farfenses
 QUERIMONIA JOANNIS SABINENSIS EPISCOPI Contra Farfenses monachos in synodo Romana anni 1051.(MANSI Concil. XIX, 797, ex Chronico Farfensi, Rer. Ital. Script., III, II, 581.)

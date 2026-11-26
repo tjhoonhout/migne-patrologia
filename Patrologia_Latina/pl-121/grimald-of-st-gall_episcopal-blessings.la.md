@@ -1,17 +1,17 @@
 ---
-id: pl.121.5329
-sigla: pl.121.episcopal-blessings
+id: pl.121.5329.la
+work: pl.121.5329
 title: "Episcopal blessings"
-work: "Episcopal blessings"
 creator: "Grimald of St. Gall"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 121"
+authority-type: father
+edition: "PL 121"
 columns: "121"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5329.xml)"
 status: current
-anchors: "sigla.reference — {#pl.121.colN}"
+anchors: "migne-column — {#pl.121.colN}"
 ---
 
 # Episcopal blessings
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.121.colN}"
 **Author**: Grimald of St. Gall  
 **Series**: PL 121  
 **Columns**: 121  
-
 [121] {#pl.121.121}
 Benedictiones episcopales
 BENEDICTIONES EPISCOPALES PER ANNI CIRCULUM.
@@ -31,11 +30,11 @@ JACOBI PAMELII MONITUM.
 ### BENEDICTIONES DE ADVENTU DOMINI.
 
 
-[0858C] {#pl.121.0858c}
+[858C] {#pl.121.858c}
 BENEDICTIONES DE ADVENTU DOMINI.
 
 
-[0857D] {#pl.121.0857d}
+[857D] {#pl.121.857d}
 Omnipotens Deus, cujus Unigeniti adventum et praeteritum creditis, et futurum exspectatis, ejusdem adventus vos illustratione sanctificet, et sua benedictione locupletet. Amen.
 In praesentis vitae stadio vos ab omni adversitate defendat, et se vobis in judicio placabilem ostendat. Amen.
 Quo a cunctis peccatorum contagiis liberati, illius tremendi examinis diem exspectetis interriti. Amen.
@@ -44,7 +43,7 @@ Benedictio Dei Patris + et Filii + et Spiritus sancti +, et pax Domini sit sempe
 Item alia.
 
 
-[0858D] {#pl.121.0858d}
+[858D] {#pl.121.858d}
 Omnipotens Deus vos placido vultu respiciat, et in vos suae benedictionis donum infundat. Amen.
 Et qui hos dies incarnatione Unigeniti sui fecit solemnes, a cunctis praesentis et futurae vitae adversitatibus vos reddat indemnes. Amen.
 Et qui de adventu Redemptoris nostri secundum carnem devota mente laetamini, in secundo, cum in majestate sua venerit, praemiis aeternae vitae ditemini. Amen.
@@ -55,7 +54,7 @@ Deus, cujus adventus incarnationis praeteritus creditur, et judicii venturus exs
 Prius in vobis diluat omne quod illa futura examinatione puniturus est, ut cum justus advenerit judex, non in vobis inveniat quod condemnet. Amen.
 
 
-[0859A] {#pl.121.0859a}
+[859A] {#pl.121.859a}
 Quo veniente, non incurratis supplicium aeternum, sed donis remuneremini sempiternis. Amen.
 Quod ipse praestare dignetur.
 Benedictio.
@@ -64,7 +63,7 @@ Deus, qui vos et prioris adventus gratia reparavit, et in secundo daturum se vob
 Vincula vestra dissolvat antequam veniat, ut liberati a vinculis peccatorum, interriti tremendum ejus exspectetis adventum. Amen.
 
 
-[0859B] {#pl.121.0859b}
+[859B] {#pl.121.859b}
 Et quem venisse in terris pro vestra salute creditis, venturumque ad judicium sustinetis, ejus adventus gloriam impavidi mereamini contueri.
 Quod ipse praestare dignetur.
 Benedictio.
@@ -75,7 +74,7 @@ Excita, Domine, potentiam tuam, et veni ad salvationem populi tui, quem acquisis
 Sit fortitudo dexterae tuae ad protectionem hujus familiae tuae, pro qua dignatus es hoc tempore carnem induere virginalem. Amen.
 
 
-[0859C] {#pl.121.0859c}
+[859C] {#pl.121.859c}
 Ut dum infirmitatem nostram tua clementia non ignoras, omnem hanc Ecclesiam tuam tuae divinitatis clypeo protegas. Amen.
 Quod ipse praestare.
 Benedictio.
@@ -87,7 +86,7 @@ Ut veterem deponentes Adam cum actibus suis illius conversatione vivatis, qui po
 Sicque ab eo hodie sanctificationem mereamini, quatenus nativitatem Salvatoris die crastina celebraturi, convenientibus illi obsequiis existatis accepti. Amen.
 
 
-[0859D] {#pl.121.0859d}
+[859D] {#pl.121.859d}
 Quod ipse praestare.
 Benedictio.
 
@@ -97,7 +96,7 @@ Omnipotens Deus, qui incarnatione Unigeniti sui mundi tenebras effugavit, et eju
 Quique ejus sacratissimae nativitatis gaudium magnum pastoribus ab angelo voluit nuntiari, ipse super vos benedictionis suae gratissimum imbrem infundat, atque ipso pastore vos ad aeternorum gaudiorum pascua aeterna perducat. Amen.
 
 
-[0860A] {#pl.121.0860a}
+[860A] {#pl.121.860a}
 Et qui per ejus incarnationem terrena coelestibus sociavit, aeternae pacis et bonae voluntatis nectare vos repleat, et coelestis militiae consortes efficiat. Amen.
 Quod ipse praestare
 Benedictio.
@@ -108,7 +107,7 @@ Omnipotens Deus, qui omne genus humanum tenebris infidelitatis obcaecatum, visit
 Ut pannosis tenebrarum operibus abjectis, lucidis justitiae vestimentis adornati, decenter incedatis, patrum videlicet exemplis calciati, castitate renes accincti, Christum induti, scuto fidei muniti, gladio sancti Spiritus armati, galea spei decorati, charitatis pallio cooperti. Amen.
 
 
-[0860B] {#pl.121.0860b}
+[860B] {#pl.121.860b}
 Quatenus hoc amictu per hostium cuneos illaesi transeuntes, et immunes, ad regem vestrum, quem in praesepio parvulum invenere pastores, in regnum coelorum perveniatis ovantes. Amen.
 Quod ipse praestare.
 Benedictio.
@@ -119,7 +118,7 @@ Benedicat vos omnipotens Deus, vestramque ad superna excitet intentionem, qui ha
 Et qui eum, qui panis est angelorum, in praesepi Ecclesiae cibum fecit esse fidelium animalium, ipse vos et in praesenti saeculo degustare faciat aeternorum dulcedinem gaudiorum, et in futuro perducat ad satietatem [ al., societatem] aeternorum praemiorum. Amen.
 
 
-[0860C] {#pl.121.0860c}
+[860C] {#pl.121.860c}
 Quique ejus infantiam vilibus voluit indui pannis, ipse vos coelestium vestimentorum inducat ornamentis. Amen.
 Quod ipse praestare dignetur, cujus regnum.
 
@@ -128,7 +127,7 @@ B. IN NATALI S. STEPHANI.
 Deus, qui B. Stephanum protomartyrem coronavit, et confessione fidei, et agone martyrii, mentes vestras circumdet in praesenti saeculo corona justitiae, et in futuro perducat vos ad coronam gloriae. Amen.
 
 
-[0860D] {#pl.121.0860d}
+[860D] {#pl.121.860d}
 Illius obtentu tribuat vobis Dei et proximi charitate semper exuberare, qui hanc studuit etiam inter lapidantium impetus obtinere. Amen.
 Quo ejus exemplo roborati, et intercessione muniti, ab eo quem ipse a dextris Dei vidit stantem, mereamini benedici. Amen.
 Quod ipse praestare dignetur, qui cum Patre.
@@ -139,7 +138,7 @@ Omnipotens Deus dignetur vobis per intercessionem B. Joannis apostoli et evangel
 Concedat vobis, ut quod ille Spiritus sancti munere afflatus vestris auribus infudit, ejusdem Spiritus dono capere mente valeatis. Amen.
 
 
-[0861A] {#pl.121.0861a}
+[861A] {#pl.121.861a}
 Quo, ejus documento de divinitate nostri Redemptoris edocti, et amando quod tradidit, et praedicando quod docuit, et exsequendo quod jussit, ad dona pervenire mereamini, quae idem Dominus noster Jesus Christus repromisit. Amen.
 Quod ipse praestare.
 
@@ -149,7 +148,7 @@ Omnipotens Deus, pro cujus Unigeniti veneranda infantia, infantum innocentum cat
 Et qui eis concessit ut unicum Filium ejus Dominum nostrum non loquendo, sed moriendo confiterentur, concedat vobis ut fidem veram, quam lingua vestra fatetur, etiam mores probi, et vita inculpabilis fateatur. Amen.
 
 
-[0861B] {#pl.121.0861b}
+[861B] {#pl.121.861b}
 Quique eos primitivum fructum sanctae suae suscepit Ecclesiae, cum fructu bonorum operum vos faciat pervenire ad gaudia aeternae patriae. Amen.
 Quod ipse praestare dignetur.
 
@@ -160,7 +159,7 @@ Iram, quae super infideles manet, a vobis amoveat, et ab ea vos in perpetuum lib
 Spiritum Filii sui vobis attribuat, ejusque donis vos affatim exuberare concedat. Amen.
 
 
-[0861C] {#pl.121.0861c}
+[861C] {#pl.121.861c}
 Quod ipse praestare dignetur.
 
 ### B. IN OCTAVA DOMINI.
@@ -170,7 +169,7 @@ Et qui legem per Moysen dedit, ut per mediatorem nostrum benedictionem daret, ex
 Quo sic in senarii numeri perfectione in hoc saeculo vivatis, et in septenario inter beatorum spirituum agmina requiescatis, quatenus in octavo resurrectione renovati, jubilaei remissione ditati, ad gaudia sine fine mansura perveniatis.
 
 
-[0861D] {#pl.121.0861d}
+[861D] {#pl.121.861d}
 Quod ipse praestare dignetur.
 
 ### B. IN THEOPHANIA.
@@ -180,7 +179,7 @@ Quo, exemplo magorum, mystica Domino Jesu Christo munera offerentes, spreto anti
 Detque vobis veram mentium innocentiam, qui super Unigenitum suum Spiritum sanctum demonstrari voluit per columbam; eaque virtute mentes vestrae exerceantur ad intelligenda divinae legis arcana, qua in Cana Galilaeae lympha in vinum conversa est. Amen.
 
 
-[0862A] {#pl.121.0862a}
+[862A] {#pl.121.862a}
 Quod ipse praestare dignetur.
 
 ### B. IN OCTAVA THEOPHANIAE.
@@ -189,7 +188,7 @@ Deum mirabilium et virtutum auctorem supplices exoramus, ut qui se tunc mundi lu
 Et qui dignatus est hodie ad Jordanis fontem, fons aquae vivae descendere, ut per lavacrum sancti corporis ipsas aquas dilueret, ipse vos interius et exterius ab omni crimine clementer expurget. Amen.
 
 
-[0862B] {#pl.121.0862b}
+[862B] {#pl.121.862b}
 Quique rursus hac eadem die, in Cana Galilaeae rogatus ad nuptiarum convivium, aquas viles praecipuum convertit in vinum, ipse vilitatem mortalium corporum vestrorum gloria resurrectionis absorberi faciat in aeternum. Amen.
 Quod ipse praestare, etc., cujus regnum.
 
@@ -199,7 +198,7 @@ Deus qui Filii sui temporalem pueritiam fecit esse mirabilem, spiritu prudentiae
 Quique illum parentibus temporaliter subdi voluit, ipse vos humilitatis et pietatis muneribus miseratus informet. Amen.
 
 
-[0862C] {#pl.121.0862c}
+[862C] {#pl.121.862c}
 Et qui eum sapientia, aetate et gratia proficere tribuit, spiritalium vobis profectuum incrementa propitius largiatur. Amen.
 Quod ipse praestare.
 
@@ -210,7 +209,7 @@ Et qui nuptiis interesse voluit, ut earum sua praesentia comprobaret bonum, ipse
 Ipse vobis sanctarum intelligentiam Scripturarum tribuat spiritalem qui aquas in vina vertendo, hoc ipsum voluit designare. Amen.
 
 
-[0862D] {#pl.121.0862d}
+[862D] {#pl.121.862d}
 Quod ipse praestare.
 
 ### B. DOMINICA III POST THEOPHANIAM.
@@ -224,7 +223,7 @@ Quod ipse.
 B. DOMINICA IV POST THEOPHANIAM.
 
 
-[0863A] {#pl.121.0863a}
+[863A] {#pl.121.863a}
 Tentationum omnium a vobis Dominus pericula removeat, et perturbationum procellas miseratus excludat. Amen..
 Tentatoris fraudes atque molimina dissolvat, et vos adversus eum cautos atque invincibiles faciat. Amen.
 Continuae pacis vobis munera tribuat, et vos in portum tranquillitatis ac securitatis propitiatus constituat. Amen.
@@ -236,7 +235,7 @@ Deus, qui bonum semen in sua Ecclesia serere consuevit, in vobis illud conservar
 Zizaniorum superseminatorem a vobis procul repellat, et sui verbi pabulo vos indesinenter reficiat. Amen.
 
 
-[0863B] {#pl.121.0863b}
+[863B] {#pl.121.863b}
 Quo, cum dies judicii advenerit, a reprobis separati, ad dexteram judicis sistamini, et in beatissimo ipsius regno collocemini. Amen.
 Quod ipse praestare.
 
@@ -251,7 +250,7 @@ Quod.
 B. IN PURIFICATIONE SANCTAE MARIAE.
 
 
-[0863C] {#pl.121.0863c}
+[863C] {#pl.121.863c}
 Omnipotens Deus, qui Unigenitum suum hodierna die in assumpta carne in templo voluit praesentari, benedictionis suae vos munere fultos, bonis operibus faciat exornari. Amen.
 Et qui eum, ut legem adimpleret, ministrum voluit effici legis, mentes vestras instruat legis suae spiritalibus documentis. Amen.
 Quo ei et pro turturibus, castitatis et charitatis munera offerre valeatis; et pro pullis columbarum, Spiritus sancti donis exuberetis. Amen.
@@ -262,7 +261,7 @@ B. IN SEPTUAGESIMA.
 Ipse vos in Ecclesia sua fructificare faciat qui ad excolendam vineam suam, mane, hora tertia, sexta, nona, et undecima operarios invitat. Amen.
 
 
-[0863D] {#pl.121.0863d}
+[863D] {#pl.121.863d}
 Quatenus inter primos operantes nec extremis invidentes, mercedem laborum vestrorum sine murmure et increpatione percipiatis. Amen.
 Ut cum his qui membris Christi minimis subvenire curarunt, in novissimo magni judicii die benedici atque in aeterna tabernacula introduci mereamini. Amen.
 Quod ipse praestare dignetur, cujus potestas nec initio, nec fine coangustatur, in saecula saeculorum. Amen.
@@ -272,7 +271,7 @@ B. IN SEXAGESIMA.
 Dator omnium bonorum Christus, bonum semen in cordibus vestris seminare, et ad maturitatem congruam dignetur perducere. Amen.
 
 
-[0864A] {#pl.121.0864a}
+[864A] {#pl.121.864a}
 Quo nec a daemonibus comestum, nec duritia cordis arefactum, nec spinis suffocatum, centenarium possit reddere fructum. Amen.
 Quatenus in ultimo discrimine, quando multi pro crimine, uti zizania igni comburenda, tradentur, vobis manipulas frugum vestrarum portantibus, horrea coelorum aperiantur. Amen.
 Quod summa Trinitas praestare dignetur, quae quibuslibet foris impendentibus ministerium, ipsa sola intrinsecus dare potest incrementum, in saecula saeculorum. Amen.
@@ -282,7 +281,7 @@ B. IN QUINQUAGESIMA.
 Lumen indeficiens Deus, qui ad illuminationem nostram lumen de se genitum in hunc mundum dirigere voluit incarnatum, ipse aperire dignetur oculos praecordiorum vestrorum. Amen.
 
 
-[0864B] {#pl.121.0864b}
+[864B] {#pl.121.864b}
 Quatenus ipsum sequentes, et alios ad laudem Dei accendatis et ipsi ad domum Dei aeternam in coelis perveniatis. Amen.
 In quam per ipsum et ostium et ostiarium introducti, divinis laudibus in saecula saeculorum permaneatis intenti. Amen.
 Quod ejus dignatione, fieri postulemus, qui quos ante saeculum praescivit et praedestinavit, et ante finem saeculi vocavit et justificavit, in fine saeculi glorificabit in saecula saeculorum. Amen.
@@ -292,12 +291,12 @@ B. DOMINICA I QUADRAGESIMAE.
 Benedicat vobis omnipotens Deus, qui quadragenarium numerum in Moysi et Eliae, nec non Mediatoris nostri jejunio consecravit, comcedatque vobis ita transigere praesentis vitae dispensationem, ut accepto a patrefamilias remunerationis denario, perveniatis ad peccatorum omnium remissionem, et ad gloriosam cum sanctis omnibus resurrectionem. Amen.
 
 
-[0864C] {#pl.121.0864c}
+[864C] {#pl.121.864c}
 Detque vobis spiritalium virtutum invictissima, [ al., invictricia] arma, quibus exemplo Domini devincere valeatis antiqui hostis sagacissima tentamenta. Amen.
 Quo non in solo pane, sed in omni verbo quod de ore ejus procedit, spiritalem sumentes alimoniam, per jejuniorum observationem, et caeterorum bonorum operum exhibitionem, percipere mereamini immarcescibilem gloriae coronam. Amen.
 
 
-[0864D] {#pl.121.0864d}
+[864D] {#pl.121.864d}
 Quod ipse.
 
 ### B. DOMINICA II QUADRAGESIMAE.
@@ -311,7 +310,7 @@ Quod ipse.
 B. DOMINICA III QUADRAGESIMAE.
 
 
-[0865A] {#pl.121.0865a}
+[865A] {#pl.121.865a}
 Omnipotens Deus jejuniorum vestrorum victimas clementer accipiat, et sua vos benedictione dignos efficiat. Amen.
 Mentes vestras ita parcimoniae bono contra vitia muniat, praeceptorum suorum doctrinis erudiat, charitatis dono repleat, ut vos in omnibus sibi placere concedat. Amen.
 Quatenus, praesentis Quadragesimae diebus devotissime celebratis, ad paschalia festa purificatis cordibus accedere valeatis. Amen.
@@ -322,7 +321,7 @@ B. DOMINICA IV QUADRAGESIMAE.
 Deus qui vos ad praesentium quadragesimalium dierum medietatem dignatus est perducere, ipse vos sua miseratione dignetur benedicere. Amen.
 
 
-[0865B] {#pl.121.0865b}
+[865B] {#pl.121.865b}
 Abstinentiam vestram praeteritam acceptet, futuram ita sibi placitam reddat, ut sicut ab illicitis cibis, ita vos etiam a vitiis omnibus abstinere concedat. Amen.
 Quatenus de praeteritis et de futuris spiritalium charismatum frugibus ei grates persolventes, ad sanctum Pascha pervenire possitis indemnes. Amen.
 Quod ipse.
@@ -333,7 +332,7 @@ Accendat in vobis Dominus vim sui amoris, et per jejuniorum observantiam, infund
 Sic ei parcimoniae victimas offeratis, ut illi contriti cordis, et humilitatis sacrificio placeatis. Amen.
 
 
-[0865C] {#pl.121.0865c}
+[865C] {#pl.121.865c}
 Quatenus oratio vestra, jejunii et eleemosynae alis subvecta, ita ad aures vestri conditoris ascendat, ut vos aeternae beatitudinis haeredes et supernorum civium consortes efficiat. Amen.
 Quod ipse.
 
@@ -344,7 +343,7 @@ Concedatque vobis, ut sicut ei cum ramis palmarum caeterarumve frondium praesent
 Quique unigeniti Filii ejus passionem puro corde creditis, mente devota venerari studetis, ad resurrectionis festa et vestrae remunerationis praemia, ipsius fulti munimine, veniatis. Amen.
 
 
-[0865D] {#pl.121.0865d}
+[865D] {#pl.121.865d}
 Quod ipse.
 
 ### B. IN COENA DOMINI.
@@ -354,7 +353,7 @@ Et qui ad celebrandam Redemptoris nostri coenam mente devota convenistis, aetern
 Ipsiusque opitulante clementia, mundemini a sordibus peccatorum, qui ad insinuandum humilitatis exemplum, pedes voluit lavare discipulorum. Amen.
 
 
-[0866A] {#pl.121.0866a}
+[866A] {#pl.121.866a}
 Quod ipse.
 
 ### B. DE PASSIONE DOMINI.
@@ -368,13 +367,13 @@ Quod ipse praestare.
 B. IN SABBATO SANCTO.
 
 
-[0866B] {#pl.121.0866b}
+[866B] {#pl.121.866b}
 Deus qui de Ecclesiae suae utero intemerato novos populos producens, eam, virginitate manente, nova semper prole fecundat, fidei, spei et charitatis vos munere repleat, et suae in vos benedictionis dona infundat. Amen.
 Et qui hanc sacratissimam noctem Redemptoris nostri resurrectione voluit illustrare, mentes vestras peccatorum tenebris mundatas, virtutum copiis faciat coruscare. Amen.
 Quo eorum qui modo renati sunt, innocentiam imitari certetis, et vascula mentium vestrarum, exemplo praesentium luminum illustretis, ut cum bonorum operum lampadibus, ad hujus sponsi thalamum, cujus resurrectionem celebratis, cum prudentibus virginibus intrare possitis. Amen.
 
 
-[0866C] {#pl.121.0866c}
+[866C] {#pl.121.866c}
 Quod ipse praestare.
 
 ### B. IN DIE SANCTO PASCHAE.
@@ -387,14 +386,14 @@ Quod ipse praestare dignetur, qui devicta morte, Patri sanctoque Spiritui coaequ
 ### B. IN OCTAVA PASCHAE.
 
 
-[0866D] {#pl.121.0866d}
+[866D] {#pl.121.866d}
 B. IN OCTAVA PASCHAE.
 Deus, cujus unigenitus hodierna die discipulis suis, januis clausis, dignatus est apparere, suae vos benedictionis donis locupletare et coelestis vobis regni januas dignetur aperire. Amen.
 Ut qui ab eorum pectoribus attactu sui corporis vulnus amputavit dubietatis, concedat ut per fidem, qua eum resurrexisse creditis, omnium delictorum maculis careatis. Amen.
 Et qui eum cum Thoma Deum et Dominum creditis, et cernuis vocibus invocatis, ab eo et in hoc saeculo a malis omnibus tueri, et in futuro sanctorum coetibus ascisci valeatis. Amen.
 
 
-[0867A] {#pl.121.0867a}
+[867A] {#pl.121.867a}
 Quod ipse.
 
 ### ITEM B. DE RESURRECTIONE DOMINI.
@@ -407,7 +406,7 @@ Alia.
 Deus, qui per resurrectionem Unigeniti sui vobis contulit et bonum redemptionis et decus adoptionis, suae vobis conferat praemia benedictionis. Amen.
 
 
-[0867B] {#pl.121.0867b}
+[867B] {#pl.121.867b}
 Et quo redimente percepistis donum perpetuae libertatis, eo largiente, consortes efficiamini aeternae haereditatis. Amen.
 Et qui consurrexistis in baptismate credendo, adjungi mereamini in coelesti regione bene vivendo. Amen.
 Quod ipse.
@@ -417,7 +416,7 @@ Et qui pendenti secum in cruce latroni remisit delictum, vos absolvat a cunctis 
 Ut per redemptionis vestrae mysterium et digne conversemini in opere, et locupletius aeterna perfruamini remuneratione. Amen.
 
 
-[0867C] {#pl.121.0867c}
+[867C] {#pl.121.867c}
 Quod ipse.
 Item alia.
 Deus qui vos lavit aqua sui lateris, et redemit effusione cruoris, ipse in vobis confirmet gratiam adeptae redemptionis. Amen.
@@ -428,7 +427,7 @@ Item alia.
 Dominus Deus noster vos perducat ad arborem vitae, qui eruit de lacu miseriae. Amen.
 
 
-[0867D] {#pl.121.0867d}
+[867D] {#pl.121.867d}
 Ipse vobis aperiat januam paradisi, qui confregit portas inferni. Amen.
 Ipse vos eruat a flagello, et in regnum suum perducat confidentes, qui pati dignatus est pro impiis innocens. Amen.
 Quod ipse, etc. qui cum Patre.
@@ -438,7 +437,7 @@ Ejus vos indeficiens repleat gratia, cujus ineffabilis plasmavit potentia. Amen.
 Ut qui vobis in hoc mundo praestitit conditionem nascendi, ipse in regno aeterno tribuat mansionem sine fine vivendi. Amen.
 
 
-[0868A] {#pl.121.0868a}
+[868A] {#pl.121.868a}
 Quod ipse, etc., qui cum Patre.
 Item alia.
 Deus qui, calcatis inferni legibus, captivitatem nostram, resoluta catenarum compage, dignatus est ad libertatis praemia revocare, ipse vobis praestet ita hanc vitam transigere, ut in illam perpetuam, ipso duce, possitis intrare. Amen.
@@ -449,7 +448,7 @@ Quod ipse, etc.
 ### B. DE SANCTA CRUCE.
 
 
-[0868B] {#pl.121.0868b}
+[868B] {#pl.121.868b}
 B. DE SANCTA CRUCE.
 Benedicat vos de coelis omnipotens Deus, qui per crucem et sanguinem passionis suae vos dignatus est redimere in terris. Amen.
 Ipse vos renovet a vetustate peccati, qui pro vobis dignatus est crucifigi; vosque ad coelestia suscitet, qui pro vobis inferos penetravit. Amen.
@@ -460,7 +459,7 @@ Benedicat vobis omnipotens Deus, qui per Unigeniti sui Jesu Christi Domini nostr
 Concedatque vobis ut cum omnibus sanctis quae sit ejusdem crucis longitudo, latitudo, sublimitas et profundum, mente devota comprehendere possitis. Amen.
 
 
-[0868C] {#pl.121.0868c}
+[868C] {#pl.121.868c}
 Quatenus vosmetipsos abnegando, crucemque gestando, ita in praesentis vitae stadio Redemptorem nostrum possitis sequi, ut ei inter choros angelorum post obitum mereamini ascisci. Amen.
 Quod ipse.
 
@@ -470,7 +469,7 @@ Benedicat vobis omnipotens Deus, cujus Unigenitus hodierna die coelorum alta pen
 Concedatque propitius ut sicut post resurrectionem suam discipulis visus est manifestus, ita vobis in judicium veniens videatur placatus. Amen.
 
 
-[0868D] {#pl.121.0868d}
+[868D] {#pl.121.868d}
 Et quem consedere Patri in sua majestate creditis, vobiscum manere usque in finem saeculi secundum suam promissionem sentiatis. Amen.
 Quod ipse.
 
@@ -481,7 +480,7 @@ Instar modo renatorum infantium talem innocentiam habeatis, ut templum sancti Sp
 Atque idem Spiritus veritatis ita vos hodie sua habitatione dignos efficiat, ut cras vestris mentibus se, vobiscum perpetim habitaturus, infundat; et peracto praesentis vitae curriculo, vos ad coelestia regna perducat. Amen.
 
 
-[0969A] {#pl.121.0969a}
+[969A] {#pl.121.969a}
 Quod ipse praestare dignetur, qui cum Patre et Filio unus Deus vivit et regnat per omnia saecula saeculorum. Amen.
 Item alia.
 Deus Pater omnipotens, qui, exaltato Christo Filio suo, discipulis ejus Spiritum paracletum, sicut promiserat, infudit, eodem vos purificari et consolari dignetur. Amen.
@@ -489,7 +488,7 @@ Ut in vobis in hoc saeculo manens, vos in futuro ad visionem suam perducat. Amen
 Ac ipsum Filium suum, quem impii in judicio in hominis visuri sunt forma, post judicium vobis in majestate sua conspicabilem reddat. Amen.
 
 
-[0969B] {#pl.121.0969b}
+[969B] {#pl.121.969b}
 Quod ipse.
 
 ### B. IN DIE SANCTO PENTECOSTES.
@@ -499,7 +498,7 @@ Ille ignis qui super discipulos apparuit, peccatorum vestrorum sordes expurget, 
 Quique dignatus est diversitatem linguarum in unius fidei confessione adunare, in eadem vos faciat fide perseverare, et per hanc ad speciem [ al., specie suae celsitudinis] pervenire. Amen.
 
 
-[0969C] {#pl.121.0969c}
+[969C] {#pl.121.969c}
 Quod ipse.
 Item alia.
 Deus, qui apostolos, Christi Filii sui recessu quasi orphanos factos, hodie adventu Spiritus sancti reddidit consolatos, ipso vos semper inhabitante, ab omni malitia faciat alienos. Amen.
@@ -512,7 +511,7 @@ B. IN OCTAVA PENTECOSTES.
 Effundat super vos Dominus spiritum gratiae et precum, spiritum agnitionis et dilectionis suae, et sanctae spei. Amen.
 
 
-[0969D] {#pl.121.0969d}
+[969D] {#pl.121.969d}
 Requiescat super vos spiritus sapientiae et intellectus, spiritus consilii et fortitudinis, spiritus scientiae et pietatis, repleatque vos spiritu timoris Domini. Amen.
 Spiritus ejus qui suscitavit Jesum a mortuis, habitet in vobis, ut immortalitatis ejus participatione per infinita saecula gaudeatis. Amen.
 Quod ipse.
@@ -521,7 +520,7 @@ Deus qui regeneravit vos ex aqua et Spiritu sancto, ipse vos in suo constituat r
 Ut invisibiliter eodem Spiritu instructi, Filii ejus fiatis adoptivi. Amen.
 
 
-[0870A] {#pl.121.0870a}
+[870A] {#pl.121.870a}
 Et a potestate tenebrarum recedentes, in conspectu ipsius perseveretis lucentes. Amen.
 Quod ipse.
 
@@ -536,7 +535,7 @@ Quod ipse.
 DOMINICA II.
 
 
-[0870B] {#pl.121.0870b}
+[870B] {#pl.121.870b}
 Deus Pater omnipotens, qui vos ad suam vocavit coenam, humiliter sibi obsequentes perducat ad illam. Amen.
 Ut infelicibus circa terrestria detentis, vos felices et expediti ad coelestia perveniatis. Amen.
 Nec in aliquo vestrum Deus inveniat quod expulsione sit dignum, sed quod praemium mereatur beatum. Amen.
@@ -548,7 +547,7 @@ Omnipotens Deus, qui Unigenitum suum ad ovem direxit erroneam, per ipsum vos ad 
 Et interim vos a leonum et luporum defendat insidiis, donec ad secura pascua conscendatis. Amen.
 
 
-[0870C] {#pl.121.0870c}
+[870C] {#pl.121.870c}
 Ut fiat de vobis gaudium in coelis, quod per fidem diabolum devicistis in terris. Amen.
 Quod ipse.
 
@@ -564,7 +563,7 @@ DOMINICA V.
 Obedientes vos Dominus praestet apostolicae doctrinae, ut haeredes fiatis benedictionis aeternae. Amen.
 
 
-[0870D] {#pl.121.0870d}
+[870D] {#pl.121.870d}
 Et eorum precibus de profundo hujus mundi liberati, cum eis possessores gaudeatis regni superni. Amen.
 Ut cum animadversionem judicis pavescent mala facientes, oculi Domini demulceant vos exsultantes. Amen.
 
@@ -575,7 +574,7 @@ Ut in ipso commortui peccatis, in novitate vitae semper ambuletis. Amen.
 Et omni temeritate mentis et linguae sive operis devitata, oblatio devotionis vestrae Deo Patri fiat accepta. Amen.
 
 
-[0871A] {#pl.121.0871a}
+[871A] {#pl.121.871a}
 Quod ipse p.
 
 ### DOMINICA VII.
@@ -590,7 +589,7 @@ DOMINICA VIII.
 Ita vos Dominus omnipotens tribuat facta carnis mortificare, ut digni fiatis cum ipso regnare. Amen.
 
 
-[0871B] {#pl.121.0871b}
+[871B] {#pl.121.871b}
 Et hic ejus Spiritu justificati, in futuro appareatis Filii Dei. Amen.
 Ut falsis et malis merito damnatis, vos gratia Dei, ut sol splendeatis. Amen.
 Quod ipse p.
@@ -606,7 +605,7 @@ Quod ipse p.
 DOMINICA X.
 
 
-[0871C] {#pl.121.0871c}
+[871C] {#pl.121.871c}
 A blasphematoribus Christi secernens vos Dominus, adnumeret suis fidelibus confessoribus. Amen.
 Ut multiplici sancti Spiritus dono ditati, in omnibus inveniamini bonis perfecti. Amen.
 Nec ejectionem de domo Dei mereamini aeterna, sed in saecula saeculorum habitetis in ea. Amen.
@@ -622,7 +621,7 @@ Quod ipse p.
 ### DOMINICA XII.
 
 
-[0871D] {#pl.121.0871d}
+[871D] {#pl.121.871d}
 DOMINICA XII.
 Idoneos sibi vos Dominus faciat ministros munere sui Spiritus instructos.
 Ut auribus et ore Christo devoti, ejus fiatis praeconio digni. Amen.
@@ -635,7 +634,7 @@ Ut qui in Adam de paradiso lugetis ejecti, per Christum gaudeatis reducti. Amen
 Et alios ipsius imitatione, vitae concilietis aeternae. Amen.
 
 
-[0872A] {#pl.121.0872a}
+[872A] {#pl.121.872a}
 Quod ipse p.
 
 ### DOMINICA XIV.
@@ -651,7 +650,7 @@ Praestet vos Dominus superare cenodoxiam, ut veram pertingatis ad gloriam. Amen.
 Et hic seminantes justitiam, in futuro vitam metatis aeternam. Amen.
 
 
-[0872B] {#pl.121.0872b}
+[872B] {#pl.121.872b}
 Et Creatori vestro devote servientes, cum ipso regnetis exsultantes. Amen.
 
 ### DOMINICA XVI.
@@ -667,7 +666,7 @@ In unitate spiritus faciat vos Dominus ambulare, ut cum illo mereamini regnare. 
 Et baptisma servantes, Patri qui est supra omnia, praesentemini laetantes. Amen.
 
 
-[0872C] {#pl.121.0872c}
+[872C] {#pl.121.872c}
 Et fictis debito rubore confusis, vos in aeterna gloria gaudeatis. Amen.
 Quod ipse p.
 
@@ -683,7 +682,7 @@ DOMINICA XVIII.
 Deus, qui ditavit vos in verbo et scientia, conservet vos in vita immaculata. Amen.
 
 
-[0872D] {#pl.121.0872d}
+[872D] {#pl.121.872d}
 Ut in adventu Filii ejus pareatis sine crimine, cujus estis emundati cruore. Amen.
 Et impiis scabelli vice sub pedibus ejus positis, vos cum ipso sublimati consideatis. Amen.
 Quod ipse p.
@@ -699,7 +698,7 @@ Quod ipse p
 DOMINICA XX.
 
 
-[0873A] {#pl.121.0873a}
+[873A] {#pl.121.873a}
 Concedat vobis omnipotens Dominus, ut hic caute ambulantes, ad regna coelorum perveniatis indemnes. Amen.
 Et sancti Spiritus pignore ditati, quondam appareatis corpus Filii Dei. Amen.
 Cum quo ad aeternas nuptias intrantes, sanctorum societate perfruamini gaudentes. Amen.
@@ -715,7 +714,7 @@ Quod ipse p.
 ### DOMINICA XXII.
 
 
-[0873B] {#pl.121.0873b}
+[873B] {#pl.121.873b}
 DOMINICA XXII.
 Auctor et incoeptor omnium bonorum, consortes efficiat vos felicium praemiorum. Amen.
 Et magis ac magis abundantes in sua scientia, in diem Christi perducat sine offensa. Amen.
@@ -729,7 +728,7 @@ Et hic crucis Christi amici perseverantes, coelestis regni fiatis participes. Am
 Quatenus imagine sua in vobis agnita, gaudia vobis tribuat infinita. Amen.
 
 
-[0873C] {#pl.121.0873c}
+[873C] {#pl.121.873c}
 Quod ipse p.
 
 ### DOMINICA XXIV.
@@ -744,7 +743,7 @@ Benedicat vobis Dominus nostri oris alloquio, et cor vestrum sinceri amoris copu
 Floreatis rerum praesentium copiis justitia acquisitis, gaudeatis perenniter fructibus sincerissimae charitatis. Amen.
 
 
-[0873D] {#pl.121.0873d}
+[873D] {#pl.121.873d}
 Tribuat vobis Dominus dona perennia, ut post tempora feliciter dilatata, percipiatis gaudia sempiterna. Amen.
 Quod ipse.
 
@@ -755,7 +754,7 @@ Vota vestra clementer intendat, et peccata omnia propitiatus indulgeat. Amen.
 Quae pie optatis, miseratus attribuat; et quae pavescitis, pius propugnator procul repellat. Amen.
 
 
-[0874A] {#pl.121.0874a}
+[874A] {#pl.121.874a}
 Quod ipse.
 
 ### B. DOMINICA III POST PENTECOSTEN.
@@ -771,7 +770,7 @@ Sanctificet vos Domini gratia, et ab omni malo custodiat. Amen.
 Arceat a vobis omne quod malum est, et spiritus vestros corporaque purificet. Amen.
 
 
-[0874B] {#pl.121.0874b}
+[874B] {#pl.121.874b}
 Alliget vos sibi vinculo charitatis, et pax ejus abundet in cordibus vestris. Amen.
 Quod ipse.
 
@@ -785,7 +784,7 @@ Quod ipse.
 ### B. DOMINICA VI POST PENTECOSTEN.
 
 
-[0874C] {#pl.121.0874c}
+[874C] {#pl.121.874c}
 B. DOMINICA VI POST PENTECOSTEN.
 Gratia sua vos Dominus locupletet, et coelesti benedictione multiplicet. Amen.
 Ab omni vos adversitate defendat, et pia semper miseratione custodiat. Amen.
@@ -799,7 +798,7 @@ Ipse vos sua benedictione salvificet, qui dignatus est plasmare potenter. Amen.
 Atque ita vos praestet feliciter vivere, ut coelestis beatitudinis efficiat cohaeredes. Amen.
 
 
-[0874D] {#pl.121.0874d}
+[874D] {#pl.121.874d}
 Quod ipse.
 
 ### B. DOMINICA VIII POST PENTECOSTEN.
@@ -813,7 +812,7 @@ Quod ipse.
 B. DOMINICA IX. POST PENTECOSTEN.
 
 
-[0875A] {#pl.121.0875a}
+[875A] {#pl.121.875a}
 Benedictionis Domini gratia vos semper protegat et ab omni malo defendat. Amen.
 Mundet vos ab omni crimine peccatorum, et sibimet placere faciat in aeternum. Amen.
 Ibique vobis Dominus placatus occurrat, et suae benedictionis opem dignanter attribuat. Amen.
@@ -826,7 +825,7 @@ Quidquid vobis pro salute animarum vestrarum os mortalitatis nostrae enarrat, ac
 Ut divinis sermonibus animati, cum eis qui pro vobis invigilant, ad aeternam beatitudinem mereamini pervenire illaesi. Amen.
 
 
-[0875B] {#pl.121.0875b}
+[875B] {#pl.121.875b}
 Quod ipse.
 
 ### B. DOMINICA XI POST PENTECOSTEN.
@@ -841,7 +840,7 @@ B. IN NATALI S. JOANNIS BAPTISTAE.
 Benedicat vobis omnipotens Deus B. Joannis Baptistae intercessione, cujus hodie natalitia celebratis, concedatque ut cujus solemnia colitis, patrocinia sentiatis. Amen.
 
 
-[0875C] {#pl.121.0875c}
+[875C] {#pl.121.875c}
 Illius obtentu ab omnibus adversis tueamini, et bonis omnibus perfruamini, qui adventum Redemptoris mundi necdum natus agnovit, matris sterilitatem nascendo abstulit, patris linguam natus absolvit. Amen.
 Quatenus ipsius Agni, quem ille digito ostendit, cujus immolatione estis redempti, ita virtutum lanis vestiri, et innocentiam valeatis imitari, ut ei in aeternae patriae felicitate possitis adjungi. Amen.
 Quod ipse.
@@ -851,7 +850,7 @@ B. IN NATALI APOSTOLORUM PETRI ET PAULI.
 Benedicat vobis omnipotens Deus, qui vos beati Petri saluberrima confessione in ecclesiasticae fidei fundavit soliditate. Amen.
 
 
-[0875D] {#pl.121.0875d}
+[875D] {#pl.121.875d}
 Et quos beati Pauli sanctissima instruxit praedicatione, sua tueatur gratissima defensione. Amen.
 Quatenus Petrus clave, Paulus sermone, utrique intercessione, ad illam vos certent patriam introducere, ad quam illi, alter cruce, alter gladio, hodierna die pervenere. Amen.
 Quod ipse.
@@ -861,7 +860,7 @@ B. IN FESTIVITATE S. MARIAE.
 Deus, qui per beatae Mariae virginis partum genus humanum dignatus es redimere, sua vos dignetur benedictione locupletare. Amen.
 
 
-[0876A] {#pl.121.0876a}
+[876A] {#pl.121.876a}
 Ejus semper et ubique patrocinia sentiatis, ex cujus intemerato utero auctorem vitae suscipere meruistis. Amen.
 Et qui ad ejus celebrandam festivitatem hodierna die devotis mentibus convenistis, spiritualium gaudiorum et aeternorum praemiorum vobiscum munera reportetis. Amen.
 Quod ipse.
@@ -872,7 +871,7 @@ Deus, qui vos B. Joannis Baptistae concedit solemnia frequentare, tribuat vobis 
 Et qui pro legis ejus praeconio carceralibus est retrusus in tenebris, intercessione sua a tenebrosorum operum vos liberet incentivis. Amen.
 
 
-[0876B] {#pl.121.0876b}
+[876B] {#pl.121.876b}
 Et qui pro veritate, quae Deus est, caput non est cunctatus amittere, suo interventu ad caput vestrum, quod Christus est, faciat pervenire. Amen.
 Quod ipse.
 
@@ -883,7 +882,7 @@ Quatenus quorum solemnia veneramini, fidem et actus devotius imitemini, ut praem
 Quod quia condigna passione nemo meretur, ille cujus miseratio nulla fine concluditur, multiplicatis vobis intercessoribus largiatur. Amen.
 
 
-[0876C] {#pl.121.0876c}
+[876C] {#pl.121.876c}
 Quod ipse praestare dignetur, qui cum Patre et Spiritu sancto vivit et regnat Deus, per omnia saecula saeculorum. Amen.
 Alia.
 Per intercessionem supernorum civium custodiat vos Dominus rector angelorum. Amen.
@@ -892,7 +891,7 @@ Qui per omnimoda certaminum genera, ejus ineffabili gratia pervenerunt ad coeles
 Quod ipse.
 
 
-[0876D] {#pl.121.0876d}
+[876D] {#pl.121.876d}
 Alia.
 Auctor et remunerator omnium bonorum, tribuat vobis societatem sanctorum suorum. Amen.
 Qui vel bene creati in ejus amore perstiterunt vel culpa sua prolapsi, illius inaestimabili pietate surrexerunt. Amen.
@@ -902,7 +901,7 @@ Alia.
 Benedictionis suae vos Dominus omnipotens jugiter rore perfundat, atque uberrimis gratiae suae donis locupletet. Amen.
 
 
-[0877A] {#pl.121.0877a}
+[877A] {#pl.121.877a}
 Faciat quoque vos omnium simul sanctorum suorum semper intentos doctrinis, et infixos exemplis, nec non et ipsorum continuis tutos esse suffragiis. Amen.
 Ut quorum hodie annua solemniter devotis mentibus festa celebratis in terris, eorumdem perpetuis mereamini collegiis inseparabiliter adunari in coelis Amen.
 Quod ipse.
@@ -911,7 +910,7 @@ Omnipotens Deus, qui omnia pariter complectitur, cursum vitae vestrae propitius 
 Ut ad beatorum spirituum stabilitatem per mandatorum ipsius perveniatis observationem. Amen.
 
 
-[0877B] {#pl.121.0877b}
+[877B] {#pl.121.877b}
 Quique sanctos suos martyrio fecit idoneos regno coelorum, vos paupertate spiritus faciat consortes eorum. Amen.
 Quod ipse.
 
@@ -925,7 +924,7 @@ Quod ipse.
 ### B. IN NATALI UNIUS MARTYRIS.
 
 
-[0877C] {#pl.121.0877c}
+[877C] {#pl.121.877c}
 B. IN NATALI UNIUS MARTYRIS.
 Beati martyris sui N. intercessione vos Dominus benedicat et ab omni malo defendat. Amen.
 Extendat in vos dexteram suae propitiationis, qui eum suscepit per supplicia passionis. Amen.
@@ -938,7 +937,7 @@ Benedicat vos Dominus beatorum martyrum suorum suffragiis, et liberet ab adversi
 Commendet vos intercessio gloriosa, quorum in conspectu ejus est mors pretiosa. Amen.
 
 
-[0877D] {#pl.121.0877d}
+[877D] {#pl.121.877d}
 Ut sicut illi per diversa genera tormentorum coelestis regni sunt sortiti haereditatem, ita vos eorum mereamini consortium per operum exhibitionem. Amen.
 Quod ipse.
 
@@ -949,7 +948,7 @@ Et qui illum fecit coruscare miraculis, vos exornet bonorum operum incrementis. 
 Quo ejus exemplis eruditi et intercessione muniti, cujus depositionis diem celebratis, illi possitis in coelesti regione adjungi. Amen.
 
 
-[0878A] {#pl.121.0878a}
+[878A] {#pl.121.878a}
 Quod ipse.
 
 ### B. IN NATALI PLURIMORUM CONFESSORUM.
@@ -964,7 +963,7 @@ B. IN NATALI UNIUS VIRGINIS.
 Benedicat vobis Dominus qui beatae virgini N. concessit et decorem virginitatis, et gloriam passionis. Amen.
 
 
-[0878B] {#pl.121.0878b}
+[878B] {#pl.121.878b}
 Et cujus opitulatione illa meruit et sexus fragilitatem, et persequentium rabiem devincere, vos possitis et vestrorum corporum illecebras, et antiqui hostis machinamenta superare. Amen.
 Quo sicut illa sexu fragili virile nisa est certamen adire, et post certamen de hostibus triumphare, ita vos in hac mortalitate viventes, valeatis et antiquum hostem devincere, et ad regna coelestia pervenire. Amen.
 Quod ipse.
@@ -974,7 +973,7 @@ B. IN NATALI PLURIMORUM VIRGINUM.
 Omnipotens Dominus, intercedentibus sanctis virginibus suis, vos dignetur benedicere, qui de antiquo hoste non solum per vivos, verum etiam per feminas voluit triumphare. Amen.
 
 
-[0878C] {#pl.121.0878c}
+[878C] {#pl.121.878c}
 Et qui illis voluit centesimi fructus donum decore virginatis et agone martyrii conferre, vos dignetur et vitiorum squaloribus expurgare, et virtutum lampadibus exornare. Amen.
 Quatenus virtutum oleo, ita pectorum vestrorum lampades possint repleri, ut cum eis coelestis sponsi thalamum valeatis ingredi. Amen.
 Quod ipse.
@@ -986,7 +985,7 @@ Deus, per quem sunt omnia, ingredi vos faciat per sua mandata. Amen.
 Deus, in quo sunt omnia, sanctificet vos tuitione sua. Amen.
 
 
-[0878D] {#pl.121.0878d}
+[878D] {#pl.121.878d}
 Quod ipse praestare dignetur, qui, trinus et unus, cuncta bona inchoat, perficit et conservat, et conservata sine fine remunerat in saecula saeculorum. Amen.
 Item alia.
 Benedicat vos Deus Pater, ex quo omnia; benedicat vos Deus Filius, per quem omnia; benedicat Deus Spiritus sanctus, in quo omnia. Amen.
@@ -994,7 +993,7 @@ Benedicat vos trinus et unus Deus omni benedictione coelesti, sanctosque et puro
 Superabundent in vos divitiae gloriae ejus, vosque verbo veritatis instruat, Evangelio salutis erudiat, omniumque sanctorum charitate locupletet. Amen.
 
 
-[0879A] {#pl.121.0879a}
+[879A] {#pl.121.879a}
 Quod ipse, etc., qui trinus.
 
 ### BENEDICTIONES QUOTIDIANIS DIEBUS DICENDAE.
@@ -1008,7 +1007,7 @@ Omnipotens Deus sua vos clementia benedicat, et sensum vobis sapientiae salutari
 Catholicae fidei vos documentis enutriat, et in sanctis operibus perseverabiles reddat. Amen.
 
 
-[0879B] {#pl.121.0879b}
+[879B] {#pl.121.879b}
 Gressus vestros ab errore convertat, et viam vobis pacis et charitatis ostendat. Amen.
 Quod ipse.
 Alia.
@@ -1020,7 +1019,7 @@ Alia.
 Devotionem vestram Dominus dignanter intendat, et suae vobis benedictionis donum concedat. Amen.
 
 
-[0879C] {#pl.121.0879c}
+[879C] {#pl.121.879c}
 Talique vos in praesenti saeculo subsidio muniat, ut paradisi vos in futuro habitatores efficiat. Amen.
 Sicque corda vestra sanctificando benedicat, et benedicendo sanctificet, ut vobiscum, imo in vobis, eum jugiter habitare delectet. Amen.
 Quod ipse.
@@ -1030,7 +1029,7 @@ Quatenus sic per viam salutis devota mente curratis ut subripientium delictorum 
 Sicque efficiamini in ejus supplicatione devoti, et in mutua dilectione sinceri, ut ad coeleste regnum pervenire possitis securi. Amen.
 
 
-[0879D] {#pl.121.0879d}
+[879D] {#pl.121.879d}
 Quod ipse.
 Alia.
 Concedat vobis Deus omnipotens munus suae benedictionis, qui vestrae est conscius infirmitatis. Amen.
@@ -1040,7 +1039,7 @@ Alia.
 Omnipotens Deus coelesti vos protectione circumdet, et suae benedictionis dono locupletet. Amen.
 
 
-[0880A] {#pl.121.0880a}
+[880A] {#pl.121.880a}
 Concedatque vobis ut qui in sola spe gratiae coelestis innitimini, coelesti etiam protectione muniamini. Amen.
 Quatenus et in praesenti saeculo mortalis vitae solatia capiatis, et sempiterna gaudia comprehendere valeatis. Amen.
 Quod ipse.
@@ -1050,7 +1049,7 @@ Ab omni vos pravitate defendat, et donis coelestibus exuberare concedat. Amen.
 Quo corpore mundati ac mente, talem ei exhibeatis servitutem, per quam suam consequi valeatis propitiationem. Amen.
 
 
-[0880B] {#pl.121.0880b}
+[880B] {#pl.121.880b}
 Quod ipse.
 Alia.
 Purificet omnipotens Deus vestrorum cordium arcana, et benedictionis suae vobis tribuat incrementa. Amen.
@@ -1061,7 +1060,7 @@ Alia.
 Omnipotens Deus universa a vobis adversa excludat, et suae super vos benedictionis dona propitiatus infundat. Amen.
 
 
-[0880C] {#pl.121.0880c}
+[880C] {#pl.121.880c}
 Corda vestra efficiat sacris intenta doctrinis, quo possint repleri beneficiis sempiternis. Amen.
 Quatenus exsequenda intelligentes, et intellecta exsequentes, et inter adversa mundi inveniamini indemnes, et beatorum spirituum efficiamini cohaeredes. Amen.
 Quod ipse.
@@ -1071,7 +1070,7 @@ Ab omnibus vos perturbationibus liberet, et mentes vestras in suae pacis tranqui
 Quatenus spei, fidei et charitatis gemmis ornati et praesentem vitam transigatis illaesi, et ad aeternam perveniatis securi. Amen.
 
 
-[0880D] {#pl.121.0880d}
+[880D] {#pl.121.880d}
 Quod ipse.
 
 ### B. IN SYNODO.
@@ -1083,7 +1082,7 @@ Quod ejus dignatione fieri postulemus, qui quos ante saeculum praescivit et prae
 Alia.
 
 
-[0881A] {#pl.121.0881a}
+[881A] {#pl.121.881a}
 Cautos vos Dominus faciat contra peccata, a vobis vel a fratribus vestris admissa. Amen.
 Ut illa non negligatis, sed studiose curare curetis. Amen.
 Quatenus de lucro fraterno exsultetis cum Patre sempiterno. Amen.
@@ -1094,7 +1093,7 @@ Et non solum vos custodiat, sed et ovium suarum idoneos custodes efficiat. Amen.
 Ut cum summo pastore Christo de gregum suorum pastione gaudeatis in coelo. Amen.
 
 
-[0881B] {#pl.121.0881b}
+[881B] {#pl.121.881b}
 Quod ipse, etc., qui cum Patre.
 
 ### B. SUPER REGEM TEMPORE SYNODI.
@@ -1104,7 +1103,7 @@ Clerum ac populum quem sua voluit opitulatione tua sanctione congregari, sua dis
 Quatenus divinis monitis parentes, adversitatibus omnibus carentes, bonis omnibus exuberantes, tuo ministerio fideli amore obsequentes, et in praesenti saeculo pacis tranquillitate fruantur, et tecum aeternorum civium consortio potiri mereantur. Amen.
 
 
-[0881C] {#pl.121.0881c}
+[881C] {#pl.121.881c}
 Quod ipse.
 Alia.
 Omnipotens Deus qui te populi sui voluit esse rectorem, ipse te coelesti benedictione sanctificans, aeterni regni faciat esse consortem. Amen.
@@ -1115,14 +1114,14 @@ Quod ipse.
 ### B. IN ORDINATIONE EPISCOPI.
 
 
-[0881D] {#pl.121.0881d}
+[881D] {#pl.121.881d}
 B. IN ORDINATIONE EPISCOPI.
 Omnipotens Deus, qui in populo suo ministerio utitur sacerdotum, conferat vobis suae propitiationis et benedictionis donum. Amen.
 Quique me indignum, nullis existentibus meritis, sed gratuita sua pietate huic Ecclesiae praeesse voluit, suffragiis sanctorum suorum me ab omnibus vinculis peccatorum absolvat, sanctisque suis altaribus strenuum dignumque ministrum efficiat. Amen.
 Quatenus per exempla sanctorum sacerdotum, qui in hac sede et in hoc ministerio ei placuerunt gradientes, gregemque commissum secundum suam voluntatem, eo opitulante, regentes, ab omnium pastorum pastore Christo Domino praemia sanctis promissa una cum subditis percipere, et in electorum numero mereamur adjungi. Amen.
 
 
-[0882A] {#pl.121.0882a}
+[882A] {#pl.121.882a}
 Quod ejus dignatione fieri postulemus.
 
 ### B. IN ANNIVERSARIO PONTIFICIS.
@@ -1131,7 +1130,7 @@ Deus qui populis suis indulgendo consulit, et amore dominatur, det spiritum sapi
 Et qui dierum nostrorum numerum temporumque mensuras majestatis suae potestate dispensat, propitius ad humilitatis nostrae respiciat servitutem, et pacis suae abundantiam temporibus nostris praetendat et conservet. Amen.
 
 
-[0882B] {#pl.121.0882b}
+[882B] {#pl.121.882b}
 Collatis quoque in me per gratiam suam propitietur muneribus, et quem fecit gradu episcopali sublimem, faciat operum perfectione sibi placabilem, atque in illum affectum dirigat cor plebis et praesulis, ut nec pastori obedientia gregis, nec gregi unquam desit cura pastoris. Amen.
 Quod summa Trinitas praestare dignetur.
 
@@ -1142,7 +1141,7 @@ Ducem vobis archangelum Raphaelem adhibeat, et omnem a vobis incommoditatem atqu
 Desideriorum vestrorum pia vota clementer impleat, ut et hic bona consequi, et ad aeternam beatitudinem pervenire feliciter mereamini. Amen.
 
 
-[0882C] {#pl.121.0882c}
+[882C] {#pl.121.882c}
 Quod ipse.
 
 ### B. IN DEDICATIONE ECCLESIAE.
@@ -1153,7 +1152,7 @@ Concedatque vobis fieri templum suum et habitaculum Spiritus sancti, qui propriu
 Quatenus mente et corpore purificati, habitatorem Deum in vobismetipsis semper habere possitis, et aeternae beatitudinis haereditatem cum sanctis et electis possidere valeatis. Amen.
 
 
-[0882D] {#pl.121.0882d}
+[882D] {#pl.121.882d}
 Quod ipse.
 
 ### B. IN DEDICATIONE VIOLATAE ECCLESIAE.
@@ -1163,7 +1162,7 @@ Concedatque propitius ut omnes qui ad dedicationem hujus basilicae devote conven
 Quatenus gratia Dei vos ipsi templum sancti Spiritus efficiamini, et in ipso Deo jugiter delectemini habitare. Amen.
 
 
-[0883A] {#pl.121.0883a}
+[883A] {#pl.121.883a}
 Quod ipse.
 
 ### B. IN ANNIVERSARIO DEDICATIONIS ECCLESIAE.
@@ -1177,19 +1176,19 @@ Quod ipse.
 B. IN TRIDUANO JEJUNIO.
 
 
-[0883B] {#pl.121.0883b}
+[883B] {#pl.121.883b}
 Die primo.
 Deus, qui operatur in sanctis suis et velle et perficere pro bona voluntate, devotionem vestram ad exsequendam salutaris abstinentiae medicinam sua excitet miseratione et corroboret benedictione. Amen.
 Quique castigat omnem filium quem recipit, non vos patiatur in flagellis quae meremur impatientiae vitio titubare, sed ad suam faciat pietatem humili supplicatione confugere. Amen.
 Et qui fragilitatem humanae mutabilitatis, utpote creator, agnoscit, auxilium suum bonis inchoationibus vestris accommodet, ut ipso duce, quo incitatore, quae ad veram salutem pertinent, peragatis. Amen.
 
 
-[0883C] {#pl.121.0883c}
+[883C] {#pl.121.883c}
 Quod ipse.
 Die secundo.
 
 
-[0884A] {#pl.121.0884a}
+[884A] {#pl.121.884a}
 Omnipotens Deus, qui Ninivitarum culpas ita ferire disposuit, ut potius eligeret misereri conversis, vos benedictione sua ditatos, digne faciat poenitere quod male gessistis, et largiatur praemia quae pie desideratis. Amen.
 Concedatque humilitati vestrae ut ita corpora, amplectendo parcimoniam, ab epularum deliciis abstineant, quatenus mentes vestrae esurientes et sitientes justitiam, ab illecebris male blandientium jejunent vitiorum. Amen.
 Accedant corda vestra timore casto et amore perfecto, ut evadatis mala reis timenda et adipiscamini bona perennia beatis speranda. Amen.
@@ -1197,15 +1196,15 @@ Quod ipse.
 Die tertio.
 
 
-[0884B] {#pl.121.0884b}
+[884B] {#pl.121.884b}
 Misericors et miserator Dominus, benignissimus humanae salutis amator, sua benedictione vos in bono confirmet, et ad aeternae beatitudinis perfectionem vota vestra perducat. Amen.
 Atque temporalium injurias afflictionum, quae pro excessibus vestris necessaria disciplinae emendationis provisione irrogat, ita modificet, ut et adversa per fortitudinem animi sufferre possitis, et prospera sine mentis enervatione in gratiarum actionem vertatis. Amen.
 Convertat luctum vestrum in gaudium spiritale, et ita vos in se credere, de se sperare, se amare concedat, ut specie acrae [ f. sacrae] atque aeternae visionis suae vos perfectione beatificet ac coronet. Amen.
 
 
-[0884C] {#pl.121.0884c}
+[884C] {#pl.121.884c}
 Quod ipse.
 
 
-[121] {#pl.121.121}
+[121] {#pl.121.121.2}
 Ex Ultrajectino codice aliae undecim priorum Dominicarum post Pentecosten Benedictiones. Huc usque Benedictiones Dominicales post Pentecosten habebat codex Ultrajectinus.

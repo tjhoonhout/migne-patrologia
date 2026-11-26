@@ -1,17 +1,17 @@
 ---
-id: pl.148.2062
-sigla: pl.148.life-and-deeds-of-saint-altmann
+id: pl.148.2062.la
+work: pl.148.2062
 title: "Life and deeds of Saint Altmann"
-work: "Life and deeds of Saint Altmann"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 148"
+authority-type: father
+edition: "PL 148"
 columns: "148"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2062.xml)"
 status: current
-anchors: "sigla.reference — {#pl.148.colN}"
+anchors: "migne-column — {#pl.148.colN}"
 ---
 
 # Life and deeds of Saint Altmann
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.148.colN}"
 **Author**: Uncertain author  
 **Series**: PL 148  
 **Columns**: 148  
-
 [148] {#pl.148.148}
 Vita et res gesta S. Altmanni
 VITA ET RES GESTAE SANCTI ALTMANNI EPISCOPI PASSAVIENSIS, IN QUIBUS Praeclara de GREGORIO VII pontifice maximo Lector inveniet, Nunc primum ex Manuscripto codice excriptae et in lucem prolatae.
@@ -33,310 +32,310 @@ Nomen auctoris qui hanc Vitam conscripsit non exprimitur. Aetatem ejus colligere
 INCIPIT PROLOGUS IN VITAM S. ALTMANNI EPISCOPI.
 
 
-[0867] {#pl.148.0867}
+[867] {#pl.148.867}
 Conditor ac gubernator rerum universarum, de quo Scriptura testatur quod praecipit soli, et non oritur, et claudit stellas quasi sub signaculo, ipse, ad temperandam hujus noctis caliginem quae nostris temporibus profundior inhorruit, ea luminaria quae posuit in firmamento ut luceant super terram, nonnunquam clarius effulgere, et quae dudum sibi tantum interluxerunt cum jucunditate, etiam hominibus clementer facit innotescere.
 
 
-[0869A] {#pl.148.0869a}
+[869A] {#pl.148.869a}
 Inter quae ego non immerito numerarim B. Altmannum Pataviensis Ecclesiae venerandum antistitem, qui post occasum hujus mortalis vitae inter sidera coeli collocatus, tam crebro nobis desuper novo micat splendore, videlicet in virtutibus et signis, quae per eum operatur mirabilis in sanctis suis Deus, ut non incongrue ad eum B. Job dixisse judicem: Cum te consumptum putaveris, orieris ut lucifer (Job XI) . Ad ejus enim merita declaranda fugiunt daemones, paralytici curantur, illuminantur caeci, contracti restituuntur, et variarum pelluntur damna incommoditatum. Erisne ergo praesens aetas adeo caeca, ut tanti luminis claritas, quo Deus illustrat et mirificat sanctum suum, ingratos oculos tuos non perstringat? non conterreat? Dixerit hucusque: O generatio prava et exasperans! (Psal. LXXVII) signa nostra non vidimus, jam non est Propheta (Psal. LXXIII) . En, qui facit nobiscum signum in bonum (Psal. LXXXV) , et consolatur nos per merita famuli sui, innovat signa, et immutat mirabilia usque ad diem hanc (Eccli. XXXVI) . Ergone dubitabis de viro hoc, o incredule, quod ipse non introierit in potentias Domini (Psal. LXX) , qui tam potenter adesse non tardat supplicibus suis? Non quidem audis vocem, umbram non vides; manum non sentis, ut quondam in apostolis aegri audiebant, videbant et sentiebant; et tamen sentis beneficia, et ad invocationem ejus pristina gaudes incolumitate.
 
 
-[0869C] {#pl.148.0869c}
+[869C] {#pl.148.869c}
 Crede igitur apud Deum vivere, et apud eum plurimum posse quem tibi tua sanitas probat etiam invisibiliter adfuisse. Proinde crede sanctum, praedica probatum, qui jam non se, sed quem Deus commendat (II Cor. X) ; qui jam non de se ipso testimonium dicit (Joan. VIII) , sed cui dant testimonium tres, qui sunt in coelo, Pater, et Filius, et Spiritus sanctus (I Joan. V) . Itaque si leprosi, qui habitabant in porta Samariae, semetipsos arguunt, si diem boni nuntii tacent civitati (IV Reg. VII) , multo magis nos arguendi, et incredulitatis atque ingratitudinis peccato erimus notandi, si Ecclesiae Dei tantas Dei laudes, tanta hujus sancti praeconia, tantum apud nos repositum thesaurum invideamus vel abscondamus.
 
 
-[0870A] {#pl.148.0870a}
+[870A] {#pl.148.870a}
 Conabor quamobrem, vestris victus et adjutus precibus, reverendi domini et fratres, scribere aliquid de vita et miraculis tanti pontificis, non in persuasibilibus humanae sapientiae verbis (I Cor. II) , quae mihi nulla est, et quam ego cum Apostolo stultitiam novi fore apud Deum; sed sermone simplici et pio proponam lectori quidquid ex antiquioribus quibusdam scriptis recentique memoria vos, filii veritatis, indicaveritis et astruxeritis. Scribere autem quae ad rem non pertinent, et amplificandi causa a narratione longius digredi, nec vos petitis, nec ego spondeo. Spondeo vero, si quid in his scriptis corrigendum, mutandum, aut tollendum aestimaveritis, id aequum mihi non turbare animum, quippe qui nec amicis, quorum oculi non sunt columbarum, sed aquilarum, haec carpenda nego; pro quibus nullam quaero gloriam, sed tantum vobis debitam exhibere obedientiam, et ejus, de quo scribimus, apud Deum intercessionem et misericordiam.
 
 
-[0870C] {#pl.148.0870c}
+[870C] {#pl.148.870c}
 Explicit prologus.
 
 ### INCIPIT VITA S. ALTMANNI PATAVIENSIS EPISCOPI.
 INCIPIT VITA S. ALTMANNI PATAVIENSIS EPISCOPI.
 
 
-[0869] {#pl.148.0869}
+[869] {#pl.148.869}
 Beatus igitur Altmannus de gente Saxonum oriundus; nihil tamen ferum aut saxeum ab illa didicerat natione, sed, tanquam gemma pretiosissima quae ex auro fulgentior nitet, sic ille claris parentibus in omni bonitate et honestate clarior effulsit. Qui liberalibus traditus studiis, eo intus aspirante et docente qui docet hominem scientiam (Psal. XCIII) , tam divinis quam philosophicis elegantissime institutus est disciplinis. Et licet nonnullos scientia haec inflet (I Cor. VIII) , hunc tamen virum illa non inflabat, sed ornabat, sed commendabat. Longe fuit et alter ab bis qui plus sapiunt quam oportet sapere (Rom. XII) , fastu scientiae suae spernunt simplices, et conculcant humiles. Alioquin, nisi humilibus assensisset, et nequaquam alta sapuisset (Ibid.) , quomodo intrasset in eum Spiritus sanctus? ille, qui sacrarum scientiarum Dominus est; cum non requiescat nisi super humilem et quietum, et trementem verba sua? (Isa. LXVI.) Unde etiam, secundum ejus sententiam qui dixit quod humilem spiritum sequitur (forte suscipiet) gloria, dignus habitus est exaltari, qui tam prudenter apud se didicerat humiliari.
 
 
-[0870D] {#pl.148.0870d}
+[870D] {#pl.148.870d}
 In Ecclesia quae dicitur Paderbrunne, non solum canonicus, verum etiam ad regimen scholarum delectus et multis annis astrictus est. Crescente vero tanti viri fama, consequenter crevit et gloria. Quare in illa nobili Ecclesia Aquisgrani, quae longe jam antiquitate, sede Teutonici decoratur regni, canonicorum praepositus meruit sublimari. Eo quoque in tempore in palatio Heinrici tertii imperatoris in rebus agendis fidelis et prudens inventus est. Puto quod tunc experiebatur Deus in famulo suo an dignus futurus esset cui quod majus erat crederetur, si, in eo quod minimum est, fidelem comprobasset. Defuncto itaque imperatore, in ipso tamen probata fidelitas defuncta non est, quam infatigabiliter servavit Agneti imperatrici inter turbines casuum diversorum, quibus tunc miserabiliter confundebatur regnum et sacerdotium.
 
 
-[0871A] {#pl.148.0871a}
+[871A] {#pl.148.871a}
 Ea tempestate nonnulli nobilium, amore ac desiderio Hierusalem coelestis quae sursum est et quae libera est (Gal. IV) et est mater nostra, hanc terrenam Hierusalem in qua Redemptor humani generis opus salutis nostrae, quod dedit ei Pater ut faceret (Joan. IV) , misericorditer consummavit (Matth. XXVIII) , aggressi sunt invisere 1 , et, exemplo sanctarum mulierum quae quondam venerunt cum aromatibus, etiam ipsi cum odoramentis votorum ac precum suarum, locum adire et videre in quo positus erat Dominus (Luc. XXIV) . Quis opinari audeat diversarum civitatum pontifices, viros prudentia ac nobilitate insignes, summos honores, patriam, cognatos, divitiasque contempsisse pro quadam vulgari opinione, quasi dies extremi instaret judicii; eo quod Pascha illo in anno celebrandum occurrisset VI Kal. April., quo videlicet inscribitur resurrectio Christi? Ego magis putaverim pia devotione permotos, aut crebrescentibus undique malis conturbatos laborem hujus peregrinationis arripuisse, et quod decebat sapientes et religiosos, dies malos potius insumere voluisse in reddendis votis Domino Deo suo, quam sine fructu omni in talium temporum periculo conversari. Fuerunt in hac multitudine viri praecipui: Sifridus Moguntiensis archiepiscopus, et Guntherus Babenbergensis episcopus, et cum eis viri nominati tam clerici quam laici 2 . His quoque S. Altmannus cum pluribus honoratis de palatio comes adjunctus est.
 
 
-[0871C] {#pl.148.0871c}
+[871C] {#pl.148.871c}
 Igitur ingressi iter propositum inciderunt in latrones. Inimici namque crucis Christi, eorum cooperatores et socii, de quibus David conqueritur: In via hac, qua ambulabam, absconderunt superbi laqueum mihi (Psal. CXXXIX) , insidiis eos circumvenientes complures eorum despoliaverunt, vulneraverunt et peremerunt 3 . Docemur certe hic non modo descendentes ab Hierusalem in Jericho pericula pati latronum, verum nihilominus ascendentes ab Jericho (Luc. X) , id est ab hoc mundo in Hierusalem, non solum invisibilium sed etiam visibilium insidias sustinere inimicorum. Utrorumque insidias et laqueos considerans, sanctus confitetur et dicit: Oculi mei semper ad Dominum, quoniam ipse evellet de laqueo pedes meos (Psal. XXIV) . Et iterum de Domino dicit: Ipse liberavit me de laqueo venantium, et a verbo aspero (Psal. XC) . At viri virtutis, quorum erat in timore Domini fiducia fortitudinis, rebus adversis fortiores, per damna et ludibria, atque verbera, quibus eos crudeliter et multipliciter affecit saeva barbaries, tandem Hierosolymam pervenerunt; ubi, reddentes Deo vota quae distinxerant labia sua (Psal. LXV) , et visitatis debita veneratione locis in quibus Dominus et Salvator noster in terra visus est, et cum hominibus conversatus est (Baruch: III) , et praecipue loco passionis ejus et resurrectionis, atque in coelos ascensionis, quia non habebant ibi manentem civitatem, sed futuram, inquirebant patriam (Hebr. XIII) quam liquerant revisere, et exinde ad patriam coelestem transmigrare communibus votis optaverunt. In Pannoniam vero pervenientes, cum in castro quod nostra lingua Wizzeburch appellatur (Albaregalis) demorarentur, Guntherus venerabilis episcopus de hoc saeculo migravit ad Dominum; auditurus, ut speramus, illud: Euge, serve bone (Luc. XIX) , qui pro apportato et multiplicato talento vocatur intus in gaudium Domini sui (Ibid.) . Defungitur eodem tempore etiam Egelbertus Pataviensis episcopus, illis admistus in coelis quorum dignitate adornatus est in terris.
 
 
-[0872B] {#pl.148.0872b}
+[872B] {#pl.148.872b}
 Post cujus excessum, collato invicem consilio, favente Agnete imperatrice, nec minus regni optimatibus, omnium pari conniventia beatus Altmannus in locum defuncti in Pataviensi sede episcopus denominatus est. Applaudit clerus, populus congaudet, et, nemine dissentiente, hunc pontificalibus infulis dignissimum approbant, quem decus generis, vitae sanctitas, sanitas doctrinae, et testimonium commendaret famae inviolatae. Mittuntur proinde in obviam viri honorati, qui virgam pastoralem et annulum pontificalem electo in Pannoniam deferant, ac talibus insignibus quid de eo superna ordinaverit dispositio fideliter attestentur.
 Vocatus ergo a Deo tanquam Aaron, non ipse sibi sumens honorem (Hebr. V) , nec instar multorum fugientem insequens, aut reclamantem obsequiis deliniens, ab ovibus sibi commendatis cum maximo tripudio exceptus; et post modicum a reverendo archiepiscopo Gebehardo [Salisburgensi] debita benedictione consecratus, a Spiritu, testimonium reddente spiritui nostro quia filii Dei sumus (Rom. VIII) , testimonium accepit quod vere sit ipse Filius cui S. Pater efficaciter imprecatus est, dicens: Qui maledixerit tibi, sit ille maledictus; et qui benedixerit tibi, benedictionibus repleatur (Gen. XXVII) . Directus est in eo ab illo die et deinceps Spiritus Domini. Jam exhinc totus succenditur in amorem Dei; et, illius refectus visione, minus de reliquo respexit in vanitates et insanias falsas (Psal. XXXIX) ; constans in jejuniis, in vigiliis perseverans; creber in orationibus laborabat, per singulas noctes in gemitu suo et lacrymis stratum suum rigabat (Psal. VI) . Abscondebat eleemosynas in sinu pauperum, ut ipsi orarent pro eo, cum ille orare minus potuisset. Et haec quidem agebat in abscondito, ut Pater suus, qui videt in abscondito, redderet ei (Matth. V) .
 
 
-[0872D] {#pl.148.0872d}
+[872D] {#pl.148.872d}
 Sed quoniam acceperat ab Apostolo providere se debere bona non solum coram Deo, verum etiam coram omnibus hominibus (Rom. XII) ; quod a primaeva aetate decretum sibi fuerat, optimis foris ornabatur moribus, quales idem docere videtur Apostolus, cum sive Timotheum sive Titum instruit dicens: Oportet autem episcopum irreprehensibilem esse, sobrium, prudentem, pudicum, hospitalem, benignum, modestum, et amplectentem eum, qui secundum sanam doctrinam est, fidelem sermonem (I Tim. III; Tit. I) . Et tamen in omnibus his ad exemplum B. Job, non vidit solem cum fulgeret desuper, nec lunam incedentem clare (Job XXXI) ; quia, ut B. Gregorii verbis utar, cum opus suum etiam aliis exemplorum lucem tribueret, ad praesumptionis gloriam vir sanctus illud non attendit; sed, dum pro eo extolli timuit, ab intuendo eo oculos mentis avertit. Nam, sicut luna illustrationem a radio solis accipit, ita fama a bono opere vires et favoris gratiam, quasi claritatem luminis aspergit. Sanctus ergo vir, quem nec opus manifestum nec fama laudabilis extulit, nec solem fulgentem desuper vel lunam incedentem clare vidit.
 
 
-[0873B] {#pl.148.0873b}
+[873B] {#pl.148.873b}
 Porro cum nemo accendat lucernam et ponat eam sub modio, sed super candelabrum, ut luceat omnibus qui in domo sunt (Matth. V) , placuit invisibili et soli Deo, qui lucem habitat inaccessibilem, lucernam hanc quam ipse Pater luminum accenderat, ut luceret coram hominibus, et viderent opera ejus bona, et glorificarent Deum (Ibid.) suo testimonio his qui tantum vident in facie et cor intueri nequeunt, amplius quam innotuerat innotescere et manifestare; manifestare autem sic:
 Erat in civitate Pataviensi femina quaedam, cujus filia unica plaga leprae percussa est. Cui saepius oranti et salutem filiae a Domino suppliciter postulanti revelatum est in somnis, si de ablutione manuum B. Altmanni post sacramenta missarum filiam perungeret, pristinae sanitari redderetur. Quod dum illa fideliter fecisset, sanata est filia ejus ex illa hora. Quid minus habere videtur sanctus iste ab illo magno propheta Eliseo, qui lepram Naaman Syri curandam docuit in Jordane? (IV Reg. V.) Ille septies sanandum jussit lavari; haec semel lota, secundo lavari non eguit, quia sanitatem illico sensit quam optavit.
 
 
-[0873C] {#pl.148.0873c}
+[873C] {#pl.148.873c}
 Nec hoc solo miraculo Dominus declaravit cujus apud eum meriti dilectus famulus suus fuerit; quin etiam per antecedentes prophetias jam dudum praesignaverat, quid post plures annos futurus erat. In annis enim adolescentiae constituto, cum simul essent ipse et Gebhardus, cujus supra meminimus, et 4 Albero [Adelbero] postmodum Wirzeburgensis episcopus, accidit ut super marginem fontis alicujus panem comesturi consedissent. Inter mutua colloquia, quibus pauperem mensam condiebant, meliora de se sperare, et quodam occulto ac praesago spiritu praedicere adorti sunt. Aitque Gebhardus: Ego in Salzpurgensi Ecclesia episcopus futurus sum. Albero vero: Et ego, inquit, in Wirzpurgensi cathedra praesidebo. At Altmannus: Et ego Pataviensem sedem episcopus gubernabo. Vaticinium hoc rerum probavit eventus; singuli namque in Ecclesiis, quas sibi delegerant, sublimati, ne infructuosae arbores ab ipso qui plantaverat eos in domo sua invenirentur, reddiderunt fructum temporibus suis; singula quippe monasteria in suis constituerunt episcopiis, et sepultura sua illustraverunt. Gebhardus namque in Admontensi, Albero vero in Lambacensi, Altmannus in Kotwicensi monasterio requiescit in Domino. Corpora quidem illorum illic in pace sepulta sunt, sed vivent nomina eorum in aeternum. (Eccli. XLIV.) Quomodo non viverent, quae in libro vitae ascripta tenentur; cum vere ex illis fuerint quibus Dominus repromittit: Et non delebo, inquiens, nomina eorum de libro vitae? (Apoc. III.) Sunt, qui vocant nomina sua in terris suis (Psal. XLVIII) , nec tamen cognoscuntur ex nomine (Exod. XXXIII) ; quia deleti sunt de libro viventium, et cum justis nequaquam conscribuntur. Unde et districtus Judex dicturus est eis in illa tremenda separatione bonorum et malorum: Discedite a me, maledicti, in ignem aeternum (Matth. XXV) , quia non novi vos. Horum secundum sanctum David perit memoria cum sonitu (Psal. IX) ; aut, si qua est, haec non in benedictione, sed in maledictione est. Nunquid enim parum erat illis, molestos esse hominibus; quia molesti erant et Deo, sicut de similibus eorum testatus est Isaias? (Isa. VII.) Et ideo longe est ab eis quod de dilecto Deo et hominibus dicitur, cujus memoria in benedictione est (Eccli. XLV) .
 
 
-[0874C] {#pl.148.0874c}
+[874C] {#pl.148.874c}
 Attendite, quaeso, pontifices saeculi nostri, quae vobis memoria succedat; non de constructione ecclesiarum, sed castellorum, quae vos in excelsis et praeruptis montibus pauperum sudore et viduarum minutis instauratis. Ad quid autem, nisi ut abinde pellantur homines; non daemones inibi vincti gemant in ergastulis, deficiant in suppliciis, ut ibi peccatores non convertantur, sed puniantur; puniantur non ad peccatorum veniam, sed ad vestrae injuriae vindictam. Vos sancti Domini, ministri Dei nostri, de quibus nobis sermo est, saniore consilio instruxistis monasteria de oblationibus fidelium et rebus ecclesiarum, unde abiguntur daemones, et ubi recipiuntur pauperes, convertuntur peccatores, et sanctae simplicitatis ac beatae paupertatis religio conservatur. Ubi die ac nocte non tacebunt laudare nomen Domini, quos a solis ortu et occasu, ab aquilone et mari, ex omnibus populis et linguis, ex omni aetate et conditione, sexu et natione congregavit ad glorificandum se; qui de servientibus sibi omnibus facit cor unum et animam unam (Act. IV) . Et vos licet somno vestro requiescatis, ut semper optastis, et requiescatis a laboribus vestris (Apoc. XIV) , haud tamen crediderim spiritus vestros deesse locis quae viventes tanta devotione construxistis et dilexistis. Credo vos adesse cunctis illic degentibus, astare videlicet orantibus, succurrere laborantibus, lapsos allevare, et vota singulorum in conspectu divinae majestatis promovere. Putaverim vos cum Domino de coelo prospicere, ut videatis si est intelligens aut requirens Deum (Psal. LII) ; et si quem inveneritis segnius agentem, et mentiri Deo in votis suis, et claudicare a semitis Domini; reor vos illico cum angelis pacis amare flere, et querelam gemitus coram facie Domini pro eo, vel contra eum, qui ejusmodi est, medullitus deponere.
 
 
-[0875A] {#pl.148.0875a}
+[875A] {#pl.148.875a}
 Attendendum quapropter est, fratres et domini, qua disciplina reverentiave vobis conversandum sit, inter quos, cum sanctis angelis isti Patres et patroni vestri adsunt, discurrunt et vestrae saluti indesinenter invigilant, ne quid irreligiosum, vel indecens, vel incorrectum reperiatur quod eos contristet aut elonget.
 
 
-[0875B] {#pl.148.0875b}
+[875B] {#pl.148.875b}
 Sed redeundum jam ad narrationem est. Non enim doctoris apud vos vicem gero, sed narratoris, earum tantum rerum quas vos scriptis docueratis aut voce viva.
 Itaque beatus Dei famulus, quotidie cum Propheta adjiciens ad laudem Domini opera Dei, non suis meritis, sed divinae attribuit misericordiae, dicens cum Psalmista: Non nobis Domine, non nobis, sed nomini tuo da gloriam (Psal. CXIII) . Et cum Apostolo: Gratia Dei sum id quod sum (I Cor. XV) . Ut autem non fallaciter subsequeretur, et gratia ejus in me vacua non fuit, aedificavit vir sanctus, in suburbio Pataviensi, in honore S. Nicolai ecclesiam super littus Oeni fluminis, pluribus eam ditans rebus et possessionibus. Praefecit autem illic Hartmannum praepositum, virum sapientia et facundia commendabilem, qui Rudolpho regi charissimus, etiam Urbano papae suisque successoribus notissimus fuit. Hic, ut religiosus erat, ipse sic religiosos clericos et laicos undecunque colligens, communem eos vitam ducere sub regula S. Augustini verbis et exemplis diligenter instituit.
 
 
-[0875C] {#pl.148.0875c}
+[875C] {#pl.148.875c}
 His ita peractis indefessus Christi minister manum suam misit ad fortiora, vere fortiora; quia longe plus affert difficultatis ac laboris radicatas et inveteratas evellere pravitates quam bonas a primordio inserere disciplinas. Ergo, quia nomen ipsum episcopi Ecclesiae Dei eum superintendere admonebat, consideravit agrum et vineam, quam sibi locaverat Dominus; et ecce totum repleverant urticae, et operuerant superficiem ejus spinae, et maceria lapidum destructa erat (Prov. XXIV) . Sed quas putas quidem ego dicam urticas et spinas? Utique, in corde negligentium prurientia terrena desideria et punctiones vitiorum. Et quam maceriam? certe disciplinam Patrum, quae in corde pravorum lapsa jacebat. Unde totum hoc? Quia dormiebant homines, et venit inimicus homo, et superseminavit zizania in agro (Matth. XIII) , quem Paterfamilias optimus optimo severat semine. Homines praelatos ecclesiarum accipe, quorum torpor et somnolentia inimico homini, id est diabolo, fiduciam praestat, et locum seminandi in agro Domini semen suum. Ager autem universalis est mundus. Sed ad eum non nobis est sermo. Agrum, vel vineam quodlibet intelligo monasterium; agros plures vel vineas, plura monasteria. In his vitia invalescentia laetam tunc temporis strangulabant frugem, sanctam dieo religionem. In his vitis vera conversa fuerat in amaritudinem, Ego sum, ait Christus, vitis vera (Joan. XV) . Iste dulcis et rectus Dominus nonne convertitur in amaritudinem ei qui horret quae sunt recta, quae sancta, quae pudica, quae bonae famae, quae virtutis, quae districtionis? (Philip. IV.) Nonne amarum judicat Christum qui renuit gustare et videre quam suavis sit ille? (Psal. XXXIII.)
 
 
-[0876A] {#pl.148.0876a}
+[876A] {#pl.148.876a}
 Sic se habente agro vel vinea Domini, non credes virum Domini ab imo pectore ingemuisse ad Dominum et dixisse: Ut quid operatur agricola? destruxisti maceriam ejus, et vindemiant eam omnes qui praetergrediuntur viam? Exterminavit eam aper de silva, et singularis ferus depastus est eam. Deus virtutum convertere; respice de coelo, et veni, et visita vineam istam (Psal. LXXIX) . Dicit vero inimicus tuus: Omnis plantatio, quam non plantavit Pater meus coelestis, eradicabitur (Matth. XV) ; en quanta subcreverunt quae tu non plantasti, o Pater? Num, quia constituisti me, ut evellam, et destruam, et dissipem, et disperdam? (Jer. I.) Aggrediar spinas istas se invicem complectentes. Una enim adhaeret uni, ut ne spiraculum transeat per eas (Job XLI) . An quia tu dicis nobis servis tuis, ut sinamus utraque crescere usque ad messem (Matth. XIII) : rem tam arduam tamque difficilem dissimulabo? Siquidem non ignoro, Ecclesiaste docente, quod qui transfert lapides, graves scilicet ac duros pravorum mores, affligetur in eis; et: Qui scindit ligna, id est, pertinacium corda, vulnerabitur ab eis (Eccle. X) . Ergo, si concedis, crescant utraque. Sed quid agemus, qui spinas crescere cernimus et tricicum suffocari? Sollicitus quidem es, ne forte colligentes zizania, eradicemus simul et triticum (Matth. XIII) . Sed non est labor in discernendo triticum sit, an zizania; manifesta sunt scandala haec. Non egent accusatore; etiam sine teste constant. Publica fama; imo, infamia clamat. Nonne hic clamor jam ascendit ad te? Ego tuus qualiscunque vicarius descendi ad eos, et video quod sic cuncta opere compleverunt. Non invenio illic saltem Decalogum praeceptorum tuorum, cujus respectu parcere debeam, qui parcere mallem. Tuo igitur fretus auxilio, et Apostoli tui consilio, auferam malum de domibus tuis, quas decet sanctitudo (I Cor. V, Psal. XCIII) . Et si quid ex hoc tristius occurrerit, verbis doctoris tui consolabor, qui ait: Infidelis si discedit, discedat (I Cor. VII) .
 
 
-[0876D] {#pl.148.0876d}
+[876D] {#pl.148.876d}
 Igitur pestilentes quosque et corruptos et abominabiles factos in studiis suis (Psal. XIII) , de sanctis locis undique proturbat; providens vice illorum religiosos tam praelatos, quam discipulos. Inde, jam reflorere religio; inde suave redolens redire sanctitatis opinio; inde reverentia exhiberi servis Christi. Hoc tam felici ausu solliciti cultoris, innovata sunt novalia coenobiorum, et seges fecundior surrexit, quoniam infructuosum fuisset serere super spinas. Hinc jam domus sancti Floriani martyris fructificavit suavitatem odoris, et flores ejus fructus honoris et honestatis (Eccli. XXIV) . Sic coenobium Sancti Hippolyti scholarum studiis usque nunc insigne; sic monasterium Sancti Agapiti martyris in Chremismunster; quia Dominus dedit benignitatem, dederunt et ipsa fructum suum (Psal. LXXXIV) .
 
 
-[0877A] {#pl.148.0877a}
+[877A] {#pl.148.877a}
 Quemadmodum vero de Abraham scriptum est quod erat vadens, et ultra progrediens ad meridiem (Gen. XII) : sic et in sancto hoc viro videre fuit, eo quod et ipse filius esset Abrahae. Non suffecit novum coenobium instituisse, instituta correxisse, adhuc progreditur ad opus excelsum, in monte excelso construere, videlicet basilicam magnificam sanctae Dei Genitrici ac semper Virgini Mariae. Nam cum quadam die in villa quae Moutarn dicitur, resideret, attendit eminus montem vicinis montibus non contiguum, quem vulgus Kotwich appellabat. Visus est mons ille amoenus et ad habitandum satis idoneus. Cujus qualitatem cum ab incolis didicisset, mulam suam repente sterni jubet, et multa turba comitatus, stricto quodam et praerupto calle montem ascendit, suo instruens ascensu, quod tantum per arduas et angustas semitas mandatorum Dei de terris itur ad astra. Lustrato itaque monte toto, dum cerneret spatiosum et ad construendum monasterium aptissimum, fixo statim tentorio, silvam quae condensa illic succreverat succidi, et oratorium praecepit inchoari. Cumque adhuc ambiguus penderet cui sanctorum potissimum attitularetur, pro diversis votis et affectu diversis diversa consulentibus, contigit supervenire nuntium a ducibus Boemiorum transmissum. Ferebat iste tabulam quamdam episcopo, quae pro munere digne offerretur tanto viro; in qua cernebatur imago beatae Virginis Mariae, Graeco opere mirabiliter expressa, merito in eadem ecclesia adhuc conservata et perpetuo conservanda. Hanc Deo amabilis pontifex pia veneratione deosculans, quasi divino commonitus oraculo, locum protinus assignavit eidem gloriosissimae Dei genitrici Mariae. Cumque opus basilicae prospere consummasset atque celebriter dedicasset, providit larga benevolentia possessiones inibi habitaturis. Providit quoque ornamenta divinis congrua ministeriis. Quibus rite peractis, collectis in unum viris religiosis, et praeposito eis viro prudente Outone, sub regula B. Augustini vitam eos ducere jussit spiritalem.
 
 
-[0877D] {#pl.148.0877d}
+[877D] {#pl.148.877d}
 Subit nunc animum quod cantatur in psalmo: Peccator videbit et irascetur, dentibus suis fremet et tabescet (Psal. CXI) . Quid viderat peccator hic, ut irasceretur, fremeret et tabesceret? Haud dubium quod dispergentis res suas in pauperes, justitia ejus manet in saeculum saeculi; et quod cornu ejus exaltabitur in gloria (Ibid.) . Sic nimirum in hoc Dei famulo malignus hostis vidit quod invidit. Vidit ejus apud Deum cumulari merita, vidit ejus occupata otia multorum proficere saluti et conversationi. Struit ergo insidias et opponit impedimenta, quibus irretitum ab istis oporteat desistere quae tantorum profectui dolet prodesse. Consuetis itaque utitur instrumentis, et per membra sua efficiendum non dubitat quod per se efficere minus sperat. Quo vero ordine, explicandum superest.
 
 
-[0878A] {#pl.148.0878a}
+[878A] {#pl.148.878a}
 Fuit eo tempore per universum fere regnum Teutonicum grave scandalum et communis querela de incontinentia sacerdotum. Neque enim occulta latebat; sed frons meretricis facta erat eis, et erubescere nolebant (Jer. III) . Delata est res ad aures Romani pontificis; visumque, ut decretalibus epistolis tantam enormitatem argueret et prohiberet. Annuunt et congratulantur episcopi et, pro posse, salutaribus mandatis cooperantur. Quamobrem B. Altmannus, collecto fratrum concilio in Pataviensi sede, litteras super hac re ad se directas recitari jubet, obsecrans et exhortans ne gravis judicetur pudicitia quae speciali apud Deum remuneratur corona. Quae, cum omnis fidelis animae insignis sit ornatus, eos tamen permaxime debet adornare qui sanctam et immaculatam hostiam corporis et sanguinis Christi pro universis nobis divinae offerre debent majestati. Quid plura? Pluribus verbis bonus Pater et prudens doctor tantae virtutis et tam amplectendae puritatis suadet amorem; sed non persuadet. Tuentur se illi antiquitate temporum et auctoritate antecessorum suorum, quorum neminem in hujusmodi severum tulerunt et violentum. Respondet servus Christi se quoque ab his velle quiescere, si mandatum domini papae indulgeat; nunc autem timere se sibi, timere illis pro eo quod scriptum sit non solum eos, qui faciunt, sed et qui consentiunt facientibus, dignos esse morte (Rom. I) . Nihil ergo proficiens, solvit consessum.
 
 
-[0878C] {#pl.148.0878c}
+[878C] {#pl.148.878c}
 Sapientioribus autem communicans consilium et secretum commendans, adveniente festo sancti Stephani protomartyris, quem illa Ecclesia patron um veneratur, cum plurimi de magnatibus ad diem solemnem convenissent, quia justus ut leo confidit (Prov. XXVIII) , coram omni frequentia cleri et populi ambonem conscendit, et quod apostolicae indicant litterae imperterritus enarrat. Deinde addit interminationem auctoritatis, ut, qui obsecrationibus noluerunt flecti, frangantur districtione. Illico clamor et furor ab omni parte perstrepit. Et forte in praesentiarum famulum Dei furibundis manibus discerpsissent, si non divina virtus, et optimatum praesentium probitas furentibus obstitisset.
 
 
-[0878D] {#pl.148.0878d}
+[878D] {#pl.148.878d}
 Regnabat his diebus Heinricus IV filius imperatoris Heinrici, qui cognominatus est Pius, admodum puer, et absque frenis disciplinae in voluptatibus enutritus. Completum est in eo dictum sapientis, quo vaticinatur dicens: Vae terrae [tibi terra], cujus rex puer est (Eccli. IV) . Quid ejus tempore passa sit Ecclesia, quid regnum, quanti pastores ab ovibus suis sint abacti, humanus sanguis quantus sit effusus, quae patratae luxuriae, incendia, rapinae, orbem non latet, et scriptores temporum non tacuerunt.
 
 
-[0879A] {#pl.148.0879a}
+[879A] {#pl.148.879a}
 Ad hunc religionis hostem castimoniaeque oppugnatorem, ob suam tyrannidem a papa GREGORIO IV excommunicatum confugiunt quibus exhorruit castitas. Apud talem judicem tales accusatores et tales testes merentur audientiam, et viro Dei crimina detestanti, affigunt [ forte affingunt] crimina, quibus eum pontificali honore credunt devestire.
 Poterat vir iste, si coram astitisset, abbreviato verbo respondisse pro se, quo etiam magister suus Christus respondit pro se: Opera, quae ego facio, testimonium perhibent de me (Joan. X) . Sed, in humilitate judicium ejus sublatum est (Act. VIII) ; affirmantibus adversariis, ut quondam de Salvatore Judaeis: Si non esset hic malefactor, non tibi tradidissemus eum (Joan. XVIII) . Et, si respondisset quod Christus respondit suis lapidatoribus: Multa bona opera operatus ostendi vobis ex Patre meo, propter quod eorum opus me lapidatis? (Joan. X.) Verum quidem, et apertum dedisset responsum; sed apud tales, non satis fuisset.
 
 
-[0879B] {#pl.148.0879b}
+[879B] {#pl.148.879b}
 Flexus ergo Heinricus, Pataviam hostiliter ingreditur, et, Herodis vice, confundens fasque nefasque, pro libito cuncta peragens, criminosos quosque ab episcopio pulsos, rebus et dignitatibus suis restituit. Quo recedente, cum facta crudelia fratres de S. Nicolao, qui in suburbio civitatis constituti religiosam vitam agebant, pariter detestarentur, a fautoribus Heinrici de monasterio violenter extracti, publice caesi et de finibus illis sunt ejecti; substantia eorum raptoribus cedit.
 
 
-[0879C] {#pl.148.0879c}
+[879C] {#pl.148.879c}
 Praevalente itaque iniquitate, B. Altmannus de sede sua propter justitiam ejectus, in Saxoniam patriam suam revertitur. Post haec, adiit limina apostolorum, et causam viae, et ordinem injuriae Gregorio papae seriatim exponit. Et quia sancti quique verentur omnia opera sua, episcopatum domno papae resignavit; hoc offensus scrupulo, quod ejus investituram a manu laica recepisset. Cumque aliquantisper papa lassus requiesceret, die quadam, oe in Ecclesia posito, et de S. Altmanni restitutione cum cardinalibus conferente, illo vero honorem tanti oneris humiliter recusante, columba quaedam cuncta basilicae loca oberrans, tandem ad pauperculum et humilem spiritu venit Altmannum, et quasi diceret: Haec requies mea in saeculum saeculi, hic habitabo, quoniam elegi eam (Psal. CXXXI) ; et quod sequitur: Viduam ejus, id est Pataviensem Ecclesiam legitimo sponso viduatam, benedicens benedicam, et pauperes ejus saturabo panibus (Ibid.) , capiti antistitis insedit. Cunctis videntibus et intelligentibus signum, papa nil cunctatus, mitram de capite suo tollens, ejus capiti imposuit, episcopumque ac Romanae sedis legatum constituens, auctumque benedictione remisit in propria, quasi diceret abeunti: Ecce ego mitto vos sicut oves inter lupos (Matth. X) ; manete in dilectione mea (Joan. XV) .
 
 
-[0879D] {#pl.148.0879d}
+[879D] {#pl.148.879d}
 Interea fautores Heinrici IV Moguntiae contrahunt concilium 5 . Quo praesidente, ipsi viderint. Ibi schismatici et ab Ecclesia praecisi, papam Gregorium virum catholicum et Patrem universalem, Patrem negant ejusque sequaces ipsi damnati damnant. Deliberat in his pastor Ecclesiae urbi et armis cedere, puto rememorans Salvatoris licentiam qua dixit discipulis suis: Si persecuti vos fuerint in una civitate, fugite in aliam (Matth. V) .
 
 
-[0880A] {#pl.148.0880a}
+[880A] {#pl.148.880a}
 Quo facto, Wichpertus quidam (Guibertus, pseudopapa), cujus laus non est in pontificum Catalogo, apostolicae sedi intruditur. Quid dico, intruditur? Propria ambitione invadit, anhelat et praeripit. Abhinc veri pastores ubique terrarum sedibus suis proturbantur; subrogantur vero schismatici vel Simoniaci. Horum etiam factione Altmannus a grege suo fugatur et Hermannus quidam frater ducis Luipoldi substituitur. In hoc maledictio in Judam prolata, id est, episcopatum ejus accipiat alter (Psal. CVIII) , citius completa est. Vix enim biennio oves alienas totondit et mulsit, et pastoris nomen, quod falso gerebat, cum vita finivit. Dicitur tamen in extremis poenituisse et episcopalia quaeque Altmanno episcopo reddidisse, et absolutionem anathematis ab eo suppliciter requisisse. Succedit huic, pecunia tamen impetrante, Timo canonicus Wirzpurgensis, et episcopatum usque ad Anesim [Anasum] 6 fluvium praedo violentus oppressit. Sanctus vero praesul, adnitente prio principe marchione Luipoldo, hujus Luipoldi, qui hodie principatur, avo, cujus nobilitas, pietas et fidelitas ditissima usque nunc constat haereditate, in orientali provincia clerum et populum strenue gubernavit, et inchoato operi in monte Kotwikcensi [Gotwicensi], a quo eum fraus inimici per supradicta impedimenta praepedire tentaverat, devotus invigilavit.
 
 
-[0880C] {#pl.148.0880c}
+[880C] {#pl.148.880c}
 In quo loco, dum aliquando missarum solemnia celebraret, et quidam diaconus adventitius et sinistrae famae Evangelium lecturus benedictionem peteret, episcopus diutius intuens benedicendum, stolam de collo ejus abstulit et alii legere praecepit. Unde patet quod aliquid de illo revelatione didicerat quod caeteri nesciebant. Confusus miser confusione quae adducit peccatum, non confusione, quae gloriam adducit, ad Heinricum pravorum refugium fidens confugit; et volens criminari episcopum et fratres, cum audientia judicaretur indignus, Deo ulciscente, pessima peccatorum morte multatus est.
 
 
-[0880D] {#pl.148.0880d}
+[880D] {#pl.148.880d}
 Et quia tempora instabant periculosa, et schisma grave increverat, quod prima capita imperii genuerant et ad incrementum quotidie fovebant, placuit Deo, qui consulere non cessat universis, ad confirmandam vacillantium fidem, decenti signo famulum honorare, et catholicum ministrum suum fidelibus quibusque commendare. Praeceperat quippe pincernae suo propter arctiorem et secretiorem abstinentiam aquam sibi in mensa apponere et, nesciri posset, spuma cerevisiae operire. Fecit ille quod sibi imperatum fuerat. Quam cum vir sanctus ori admovisset, sensit vinum et optimum illud vinum. Putans autem pincernam sibi illusisse, transgressorem valde indignans increpat. Verum ille horrendis juramentis quod sibi jussum fuerat apposuisse confirmat. Episcopus quidem rem celare cupit, sed pincerna sublatum de mensa poculum quid episcopus biberet gustu certius explorat. Et hic postmodum in Kotwikcensi [Gotwicensi] monasterio monachus factus rem ordine refert, ut ille benedicatur in omnibus qui ad gloriam sanctorum suorum et ad confirmationem et consolationem pusillanimorum facit mirabilia magna solus (Psal. LXXI) .
 
 
-[0881A] {#pl.148.0881a}
+[881A] {#pl.148.881a}
 Adhuc ad laudem Dei de famulo Dei aliquid non fastidientes accipite. Quis enim fastidiat signa tam insignia quae invisibilium adstruunt fidem et probant Dei non defecisse virtutem? Recede, o insipiens, qui dicis in corde tuo, Non est Deus (Psal. XIII) , et qui tanta perfidia insultas dicens: Ubi est Deus tuus? (Psal. CXIII.) Ecce in sancto habitat laus Israel (Psal. XXI) . In sancto suo quae vides operatur Deus. Si ille non adsit, quid faciet homo? Quid aget pulvis, qui dictum sibi novit a Domino: Sine me nihil potestis facere (Joan. XV) . Scito ergo esse, et adesse Deum qui operatur quae operari non potest homo. Quod si putas quod hoc operetur homo, vade, et tu fac similiter; impera daemonibus, et illorum experire obedientiam. Quid si restiterint? illum venerare illumque devotus amplectere in quo Deus, et per quem operatur talia. Quare Judaeis es deterior? Illi aiebant de Christo. Si non esset hic homo a Deo, non poterat facere quidquam (Joan. IX) . Sed tamen audi, et a tua incredulitate convertere. Quandoque astabat sancto altari episcopus venerandus missas celebraturus. Audit post se daemoniosum horribiliter in ecclesia vociferantem. Interrogat quidnam hoc sit. Indicant astantes hominem ibi atroci daemone vexari, et vix ligatum a multis teneri. Jubet praesul ad hospitium pauperum vere adduci pauperem, et cibum ei in nomine Domini apponi. A quo spiritus nequam confestim recessit, et homo sanus ad propria remeavit.
 
 
-[0881C] {#pl.148.0881c}
+[881C] {#pl.148.881c}
 Volo adhuc, o incredule, aliquid, quod convincat famulo Dei nec prophetiae spiritum defuisse, licet ingratum tibi, enarrare. Clericus quidam, daemone plenus, ad eum est adductus. Ille, continuata oratione acrius instans, daemonem fugavit, ac peccatum, cujus causa huic immundo spiritui permissus fuerat, interdixit. Praedixit, si peccatum iteret, quod iteretur in eum continuo peccati supplicium, praecipiens ut in claustro cum fratribus vitae se tradat meliori. Petunt post haec fratres episcopum ut eum promoveat in presbyterum. Ait praesul hoc illi non expedire. Victus tamen pietate fratrum, rogata indulget, sed sub contestatione quod terribile Dei non evaderet judicium, si non caveret interdictum sibi peccatum. Aliquot igitur annis devitat peccatum, et acceptum honeste complet officium. Negligens tandem episcopi comminationem, revertitur miser ad vomitum suum et eodem momento etiam daemonem patitur acerrimum. Rursus vir sanctus miserans miserum, hostem consuetis armis aggreditur atque triumphat et ab officio altaris liberatum removet, iterum et iterum de nefando opere sanatum commonens et promovens. Qui perterritus pro recenti flagello, aliquanto tempore abstinet a peccato. Sed, proh dolor! longa rursus victus consuetudine, post excessum episcopi, relabitur in peccatum. Ergo, secundum vocem Domini, malignus spiritus assumens alios septem spiritus nequiores se (Matth. XII) , intrant ad peccantem et crudeliter nocte ac die vexantes, quaeque turpia et nefaria ab eo gesta ore suo captivum fateri compellunt. Stringitur ejulans ille vinculis durioribus, conjectus in custodiam hominum, qui custodiam demeruerat angelorum. Tandem in annuntiatione Dominica, precibus fratrum a maligno spiritu vix ereptus, et post triduum oleo sacro inunctus et corpore Christi munitus, terribiliter flagellatus defungitur. Credimus quod traditi Satanae in interitum carnis, spiritus salvus fiat in die Domini (I Cor. V) .
 
 
-[0882B] {#pl.148.0882b}
+[882B] {#pl.148.882b}
 Alter etiam quidam clericus pessimo daemoni traditus, ita ut vix aliquis sanus insani manus evaderet, ab episcopo benedictus, et a daemone liberatus et pristinae sanitati est restitutus.
 Unus ex fratribus, prolixioribus orationibus et plurimis genuflexionibus instanter deditus, usque ad desperationem fluxum sanguinis incurrit. Hic missus ad episcopum, ejus meruit benedictionem, et cum benedictione continuo sospitatem.
 
 
-[0882C] {#pl.148.0882c}
+[882C] {#pl.148.882c}
 Alius item frater etiam precibus et genuflexionibus supra vires intentus, vitalium incidit rupturam. Quid similiter benedictione episcopi curatus, ad suos cum gaudio reversus est.
 Quantum periculum sit mentiri Spiritui sancto, primus pastor Ecclesiae satis declaravit, cum in Anania et Saphira peccatum hoc repentina morte castigavit (Act. V) . Quia ergo sanctus iste, verum se Spiritus sancti praebuerat habitaculum, merito in mentientes sibi Dominus ulciscitur, cui etiam Propheta dicit: Perdes omnes qui loquuntur mendacium (Psal. V) . Comes quidam partis Heinrici regis venit ad episcopum cum juramento promittens fidelitatem et famulatum. Conspexit ille forte agmen cornicum precatusque est sibi dicens, ut, quot cornices cerneret, tot daemones ejus animam possiderent, si fidem promissam non servaret. Sed non multo post poenitens promissi, ad Heinricum hostem Ecclesiae redit ipse hostis. Quem episcopus anathemate cauterizans, probro perfidiae suae insignitum, divinae permittit ultioni. Nec mora. Et illa ferit reum. Siquidem inopinate ab hostibus circumfusus, multisque sauciatus vulneribus, et truncatus pene femore, quia claudicaverat a promissione, in signum transgressionis suae ab eo die ac deinceps claudicavit pede. Miratur quis an illa in eo completa sit imprecatio, quam miser ille imprecatus est sibi. Ego plane non negaverim qui non ignoro in plerisque multo tempore daemonia latuisse muta, multosque deterius a daemonibus vexari intus quam si discerperentur foris.
 
 
-[0883A] {#pl.148.0883a}
+[883A] {#pl.148.883a}
 Quanta vero constantia strenuus pastor lupos hujus saeculi a direptione rerum ecclesiasticarum represserit, cum nullo parentum juvaretur auxilio, vel consilio, subjecto exemplo cognoscitur. Nec tamen erat solus, cui semper aderat Deus. Unde et vere dicebat: Qui me misit, mecum est, et non reliquit me solum; quia quae placita sunt ei facio semper (Joan. VIII) . Et illud in psalmo: Bonum est sperare in Domino quam sperare in principibus (Psal. CXVII) . Erat quidam praedives et nobilis vir, qui defuncti fratris sui beneficium, quod ab episcopo receperat, quasi haereditario jure, usurpavit; episcopus jure Provinciae contradicit. At ille cum injuria tentat tollere quod cum justitia non poterat. Sustinet servus Dei ad tempus hominem vesanum dans et optans ei locum poenitentiae. Illo in malitia perseverante, jaculo anathematis vindicavit. Cujus communionem, cum quique religiosi declinarent et qui primi erant orientalis provinciae, verecundia et cunctorum exprobratione cogente, in villa S. Hippolyti episcopum adiit, et in profunda nive ante pedes ejus prostratus et supplex diutissime, satisfecit. Nec tamen meruit reconciliationem, donec villam, quae Ratoldesdorf dicitur, tradidit in jus episcopii, et sic demum multorum nobilium precibus vix intervenientibus, a vinculo excommunicationis absolutus est. Acceptam autem episcopus villam delegavit super altare B. Mariae in Kotwigcensi [Gotwicensi] coenobio.
 
 
-[0883C] {#pl.148.0883c}
+[883C] {#pl.148.883c}
 Inter haec marchio Luipoldus, coadunatus primoribus suis in villa, quae Tulna dicitur, abhorrens tyrannidem Heinrici regis et schisma, cujus auctor factus fuerat, dominium ejus jurejurando abnegat, omnes fautores ejus de Provincia pellit, apostolicae vero sedi et ejus legato Altmannno obedientes totis viribus fovet et protegit. Quapropter rex ira succensus, marchiam ejusdem Luipoldi contradidit Duci Boemiorum. Nil ille distulit, sed collecto tam de sua quam de vicinis provinciis permaximo exercitu, ad fines marchionis advenit. Nec ille segnior cum omni populo suo in loco, qui Meurberch dicitur, hostibus occurrit. Sed proh dolor! ab adversariis inspirate circumventus, cum, turbato exercitu, in aciem se colligere nequaquam possent, fuso prius utrinque multo sanguine hostis praevaluit. Haec sunt judicia tua, Domine. Sic tu, Domine, taces, impio conculcante justiorem se. Nunquid victrix causa tibi placuit? Si placuit, non ad vincentium placuit salutem, sed ad damnationem. Sic enim perditorum perfici sinis perditionem, sic eos ruere facis in tuam severissimam districtionem. Victi autem causa haud dubium tibi placuit, quia meliore devotione circa Ecclesiam tuam et Romanum pontificem tam gravem hostem exacerbare non timuerunt. Et quia putabant, obsequium se praestare tibi, si hostes tuos repressissent, non pepercerunt animabus suis, sed in castris tuis victoribus fide fortiores devoti occubuerunt.
 
 
-[0884A] {#pl.148.0884a}
+[884A] {#pl.148.884a}
 Secuta est autem stragem istam fames maxima, ut fideles suos Dominus experiretur in operibus misericordiae, quos satis comprobaverat in fortitudine constantiae. Nihil sibi in hac necessitate Pater Altmannus retinuit, usque ad ipsum linteamen cunctam episcopii suppellectilem vendidit, et indigentibus distribuit. Unde quoque Pater pauperum dictus est. Praecipue tamen in monte Kotwigcensi plurima millia pauperum a famis periculo conservavit.
 Quam vero negotiosus fuerit in causa Ecclesiae, quae tempore suo tanto turbine confundebatur, indicant epistolae tam crebro ad eum a domino papa directae. In quibus inter alia etiam hoc consulere et significare papa videtur, ut quae in tam gravissima sanctae Ecclesiae perturbatione dissimulari ac tolerari aliquatenus possent, non sublata penitus, sed temperata districtione quiescant: cum autem, miserante Deo, victoria et pax Ecclesiae reddita fuerit, de redintegratione justitiae, quantum ipso auxiliante possibile fuerit, sollicite cogitare et totis viribus elaborare. Hinc capitulum illud de incontinentia sacerdotum a tam invicto propugnatore castitatis dissimulatum, non approbatum remansit.
 
 
-[0884B] {#pl.148.0884b}
+[884B] {#pl.148.884b}
 Porro quantum Ecclesia Pataviensis ejus praesulatus tempore in constructionibus et correctionibus monasteriorum et structuris et ornamentis ecclesiarum, et honestate ministrorum profecerit dicerem, si non contradiceret ex magna parte status, imo casus rerum praesentium. Et tamen ego vermiculus neminem in hac parte judico. Quis enim sum qui judicem alienum servum? suo Domino stat, aut cadit (Rom. XIV) . Ipse enim sanctus episcopus tempore Reginari, qui tertius post ipsum successit, permutationem melioris status in eumdem antistitem citius vindicandam, cuidam religioso fratri revelare dignatus est. Videbatur illi quod Romae esset in concilio, et B. Altmannum eximio cultu cum episcopis pluribus infulatum illic assidere. Qui consurgens, stansque in medio a domino papa petit advocatum causae suae. Quo accepto, querelam proponit de Reginaro episcopo, asserens eum Pataviensem episcopatum in coenobiis ac parochiis optime dispositum invenisse, ejus vero negligentia cunctam pene religionem in eo deperiisse. Stabat autem Reginarus retro a longe perterritus. Quaerit apostolicus super hac re ab episcopis sententiam, nec aliam quam damnationis accepit ab omnibus. Eodem ergo anno idem Reginarus infirmitatem incidit, in qua etiam usque ad mortem perduravit.
 
 
-[0884D] {#pl.148.0884d}
+[884D] {#pl.148.884d}
 Nunc ergo quem finem vitae, verius autem quod principium vitae sortitus sit beatus vir, explicemus. Sicut enim scriptum est: Cum consummaverit homo tunc incipit (Eccle. XVIII) . Transactis igitur in episcopatu XXVI annis, post multos labores et adversus bestias Ephesi pugnas, cum jam placeret Domino emeriti militis sudores remunerare, in villa, quae Zarzimuor dicitur, febre correptus est. Qua invalescente, intellexit nuntium mortis. Ad quem, etiamsi pro fragilitate humana inhorruit, pro conscientia tamen bona gavisus est, sciens quod hac porta intraret in gaudium Domini sui. Itaque, quia non dixerat sibi, pax et securitas (II Thess. V) , non repentinus ei supervenit interitus. Rememoraverat ille semper novissima sua, et ea jugiter desideraverat dicens quotidie in corde suo: Quando veniam, et apparebo ante faciem Dei? (Psal. XLI.)
 
 
-[0885A] {#pl.148.0885a}
+[885A] {#pl.148.885a}
 Quapropter sentiens imminere sibi dissolutionem corporis sui, in quo jam diu peregrinabatur a Domino, laetus orabat dicens: Educ de custodia animam meam ad confitendum nomini tuo (Psal. CXLI) . Et quia noverat et persaepe docuerat quod ad quantumlibet justorum emigrationem adversarii colliguntur spiritus, etiam contra hos pugnabat dicens: Salva me ex ore leonis, et a cornibus unicornium humilitatem meam (Psal. XXI) . Et cum ad illud districtum examen superni Judicis sollicitus intenderet, gemitu, quo poterat, et intimis suspiriis adorans et supplicans ait: Non intres in judicium cum servo tuo, Domine, quia non justificabitur in conspectu tuo omnis vivens (Psal. CXLII) . Advocans etiam sanctorum quemque quem amaverat, quem veneratus fuerat, et illam ante omnes beatam et gloriosam Dei genitricem Mariam, cui tam decorum constituerat habitaculum, ut ipsa eum in praeparatum sibi a Deo pia deduceret tabernaculum; nec non et illum Dei sanctissimum confessorem et pontificem Nicolaum, cujus quoque Ecclesiam summa devotione instituerat; illis se totum commendat; illos viae suae comites et duces praeparat. Illis nihilominus administratoriis spiritibus, quorum virtus et potestas contrarias arcet potestates, se totum circumvallat, ut merito inimici daemones dicere cogantur: En lectulum hujus antistitis ambiunt fortes ex fortissimis Israel: Omnes tenentes gladios, et ad bella doctissimi (Cant. III) . Quid hic astamus? Superant nos isti virtute et multitudine. Nonne ipse est, qui a corporibus aliorum tanta nos fugavit potestate? Praesertim cum plures sint cum illo quam nobiscum.
 
 
-[0885C] {#pl.148.0885c}
+[885C] {#pl.148.885c}
 Igitur non in castris, non in armis non in famulantium decore tunc temporis sanctus praesul spem repositam habuit, sed in Domino Deo suo, et conscientia bona, et fide non ficta (I Tim. I) ; unde et ait: Mihi autem adhaerere Deo bonum est; ponere in Domino Deo spem meam (Psal. LXXII) . Hac nostra aetate hoc idem vir nobilis et praedives Otto de Lengenbach sensit et confessus est. Qui cum in extremis ageret, raptus; sed quomodo, nescio, Deus scit, multaque, rediens ad se, narrans ostensa et intellecta; quorum relatu tunc plurimi mirati et compuncti sunt. Tandem singula, quae multa sibi fuerant, denominans castra: Quid nunc, inquit, opis ferunt castra mea, praepotentes domini mei, charissimi amici mei? Ex his de omnium desperans auxilio, religiosis quibusque multa se commendabat contritione. Intellexit namque tunc vere quam difficile dives intrat in regnum coelorum (Matth. XIX) . Unde ingemiscens clamabat: Heu miserum, quod plus unquam possedi divitiarum quam simplicem victum et vestitum!
 
 
-[0886A] {#pl.148.0886a}
+[886A] {#pl.148.886a}
 Agente itaque in extremis hujus mortalis vitae venerando antistite, non opus erat ut de providendo exitu suo quis eum commoneret. Ipse enim sibi providerat toto tempore vitae suae, et, quia bene vixerat, feliciter moriebatur. Alioquin si tunc primo commoneri eum necesse fuisset, recte respondisset quod venerabilis Chuono Ratisponensis Ecclesiae episcopus, ante vero Sigbergensis abbas, astantibus et tunc demum morituro consulentibus, fertur respondisse. Ait enim: Bene quidem me monetis, o filii, ut in hora hac metuenda meae prospiciam saluti. Nunquid hoc salutis proponebatis consilium, quando placuit vobis ut munera libenter acciperem, ut spiritualia Simoniace venderem, ut judicia perverterem, ut peccata subditorum dissimularem? Sero providerem modo, si hucusque minime providissem. Sic beatus Dei famulus mature sibi prospexerat, et ideo expeditius transmigrabat.
 
 
-[0886B] {#pl.148.0886b}
+[886B] {#pl.148.886b}
 Igitur a religiosis viris oleo sacro inunctus, et Dominicis sacramentis refectus, benedicens filiis suis, et eos coelesti Patri obnixius commendans, viam universae carnis laetus ingreditur anno ab Incarnatione Domini 1091, VI Idus Augusti, flentibus cunctis, et planctu miserabili lugentibus se tanto Patre orbatos, se tanto pontifice destitutos. Non quidem invidebant ejus gloriae, sed suae magnae dolebant miseriae. Illum gaudebant ab angelis suscipi, et in beatas mansiones electorum adduci. Pro se gemebant in hac lacrymarum valle sine consolatore misere conservari, et in hoc mari magno sine gubernatore conquassari. Ubinam enim his diebus, qui in filios suos patris gerant affectum, et patris exsequantur officium? More struthionum indurantur in filios, quasi non sint sui, et consuetudine mercenariorum, pro lucris temporalibus astant in prosperitate a quibus ipsi primi fugam petunt in adversitate. Longe fuit hoc ab hoc sancto Patre, in quo superabundabat et patris dilectio et pastoris sollicitudo, et vigilantia in prosperis et constantia in adversis.
 
 
-[0886C] {#pl.148.0886c}
+[886C] {#pl.148.886c}
 Confluit interea ab omni parte populus innumerabilis ad exsequias pontificis. Luget tota provincia, sublimium dignitas, aetas omnis, sexus uterque. Vix tandem a Christi sacerdotibus sustollitur corpus venerandum, ac multa nobilium turba comitante, cum infinita populi multitudine, magna quidem Dei gloria, sed gravi bajulantium moestitia in montem Kotwitgcensem [Gotwicensem] affertur. Quis jam enarret mugitum et ululatum fratrum illic habitantium quod mons totus increpuit? lugentibus cunctis Patrem charissimum, Patrem piissimum, Patrem sanctissimum. Advolat populus quotidie multus, divitum et pauperum, illum Deo, et se illi suppliciter commendare. Inter quos reverendae memoriae archiepiscopus Salzpurgensis Tiemo ab episcopo Altmanno, utpote a suffraganeo suo consecratus, qui etiam postea Hierosolymam petens, a paganis est illustri martyrio coronatus, anhelus occurrit. Et cum lacrymis uberrimis defunctum infudisset, obtulit pro eo sacrificium salutare, et corpus venerandum cum debito honore in ecclesia Sanctae Dei Genitricis commendat sepulturae, ubi, ad probanda tanti viri merita, crebro fiunt signa virtutum variarum in laudem Dei Patris omnipotentis, qui cum unigenito Filio suo et Spiritu sancto vivit et regnat Deus per immortalia saecula saeculorum. Amen.
 
 
-[0887A] {#pl.148.0887a}
+[887A] {#pl.148.887a}
 Quidam clericus saevo daemone correptus, vix multis ligantibus atque trahentibus ad ejus tumulum est perductus. Hic omnia horribili clamore ac diro fetore replebat. Pro quo cum fratres instantius orarent, repente corruit, et videntibus cunctis, nigerrimum scarabeum evomuit, qui etiam protinus nusquam comparuit. Laudabant universi Deum. Isque qui advenerat ligatus et insanus, sanus recessit et solutus a nexibus mentis et corporis.
 
 
-[0887B] {#pl.148.0887b}
+[887B] {#pl.148.887b}
 Item puella quaedam immundo spiritu pervasa, a parentibus est ad sepulcrum viri Dei adducta, et sine mora liberata, atque sanata.
 Alia itidem puella per plures annos lumine orbata, per merita ejusdem famuli Dei, lumen, quod amiserat, invenit.
 Mulier quaedam habens filium parvulum a nativitate mutum et claudum, ad sepulcrum episcopi miserandum deposuit; ipsaque miseranda cum fietu magno ab ecclesia exivit. Post modicum puer loquela et gressu restituto, matrem insecutus est ambulans et loquens recte.
 Quidem miles per sex annos mente captus, et sepulcrum ejus sine mente accessit, et mente recepta sanus recessit.
 
 
-[0887C] {#pl.148.0887c}
+[887C] {#pl.148.887c}
 Alter quidam homo totus contractus, et scabellulis quibusdam innixus, venit ad corpus S. episcopi rependo; sed incolumis factus exsiliit, et ambulabat, et laudabat Dominum.
 Item quidam toto corpore languidus, vix sustentante baculo, tumbam antistitis adiit; sed infirmitate per beatum virum pulsa, baculo jam non eguit; quia laetum et sanum se persensit.
 Quodam tempore, cum subita et saeva tempestas montes contereret, et tecta domorum et ecclesiarum ac turrium dirueret. Frater quidam mente captus, in oratorium S. Michaelis, quod admodum in alto situm est, conscendit, cunctis ignorantibus et interim nocturnales laudes psallentibus. Hic ab alto in pavimentum delapsus, vivus tamen sublatus est, licet non longe supervicturus. Eadem quippe die, post sacri olei unctionem, et vivifici corporis Christi communionem carne solutus est. Nemo dubitet hoc meritis beati viri ascribendum, cujus intercessio cadentem excepit, ne sanguine illius basilica respergeretur quam ipse regalem aulam Deo ac beatae semper Virgini Mariae devotus consecravit.
 
 
-[0887D] {#pl.148.0887d}
+[887D] {#pl.148.887d}
 His et aliis plurimis miraculorum signis, quae ad nostram non credimus pervenisse notitiam, magnificavit Dominus sacerdotem suum, qui in diebus suis placuit Deo, et inventus est justus (Eccli. XLIV) . Quanquam etsi ille signum fecisset nullum, nihil tamen ex hoc ejus derogaretur sanctitati, vel apud Deum, vel apud homines. Signa quippe sanctitatem non efficiunt, sed ostendunt. Siquidem de Joanne Baptista, quo inter natos mulierum, nemo major surrexit (Matth. XI) , Evangelium attestatur quod signum fecerit nullum. De ipso quoque Domino Salvatore scriptum est, quod non fecerit signa multa, propter incredulitatem quorumdam (Marc. VI) . Quid ergo mirum, si sanctus iste, obstante sibi praesentium temporum incredulitate, nihil operatus fuisset virtutum, nihil sanitatum? Verum gratia divina quae repromittit, quod ipsa glorificantes se glorificet, hunc dilectum suum, ut dilectus fieret nihilominus hominibus, et ut memoria ejus in benedictione constaret, etiam magnitudine signorum similem illum fecit in gloria sanctorum (Eccli. XLIV) .
 
 
-[0888B] {#pl.148.0888b}
+[888B] {#pl.148.888b}
 Mihi tamen hunc virum, vel quemlibet aliorum hujusmodi mira facientem diligentius intuenti, longe mirabilior videtur ipse qui facit, quam ea quae facit. Etenim si in rebus insensibilibus plus admirationis habet interius consideranti causalis ratio quae efficit, quam id quod efficitur, multo dignius atque religiosius admiranda est illa sanctitas, quae in conspectu divinae majestatis sic placet et acceptatur, ut ejus intuitu et interventu hominum pellantur incommoda, et optatae tam animarum quam corporum restituantur sospitates; multo, inquam, amplius admiranda est ipsa intus, quam quaecunque miranda facit foris. Mirentur ergo alii videre caecos, claudos ambulare; mirentur salutem paralyticorum, daemonum fugam; ego potius admirabor tanti antistitis merita, quae talia tam potenter operantur quam ipsa. Tu itaque praedica in laudem Dei, quae sanctus Dei meritis suis et fide supplicum operatur in aliis. Ego semper admirabor mirabilia quae fecit in vita sua. Mirabor humilitatem, castitatem, pietatem, charitatem, devotionem, sollicitudinem in agendis, prudentiam in disponendis, discretionem in imponendis, in tolerandis longanimitatem, et in adversis fortitudinem. Haec mirabilia vitae suae ego miranda judico, maxime quod nostris temporibus haec cernimus rariora, quam illa signa, quae tamen credentes omnes secutura Dominus pollicetur dicens: Signa eos, qui crediderint, haec sequentur: In nomine meo daemonia ejicient (Matth. XXVIII) , etc.
 
 
-[0888D] {#pl.148.0888d}
+[888D] {#pl.148.888d}
 An adhuc forte non assentis plus mirari vitam sancti viri quam signa? quae, occulta Dei permissione, nonnunquam faciunt etiam viri non sancti. Nosti quippe, quod quidam reprobi et reprobati dicturi sunt Domino: Nonne in nomine tuo prophetavimus, et in nomine tuo daemonia ejecimus, et signa multa fecimus? (Matth. VII.) Sed esto, tuo te permitto judicio. Mihi tamen semper mirabilius constabit pepulisse a corde avaritiam, superbiam, luxuriam; quam ab aliorum oculis, caecitatem, a membris aegritudinem, a corpore daemonem. Verum, quia non semper constat nobis, qui in facie videmus et non in corde, qui sit internus status sanctorum, quae virtus, quae libertas? secundum magnam misericordiam suam agit Dominus, ut per exteriora miracula agnoscatur, quam admirandi intus sint, per quos ipse foris tam mira operatur.
 
 
-[0889A] {#pl.148.0889a}
+[889A] {#pl.148.889a}
 Pensemus ergo, fratres charissimi, qua veneratione amplectendus sit hic famulus Dei, cujus merita probare, et commendare per tanta miracula dignatus est Dominus. Sit nostrae diffidentiae, si qua tamen est (absit autem ut ulla sit) invincibile argumentum, quod ille animarum nostrarum morbos et languores promptus et potens est curare, qui tam crebro, tamque pie infirmitates corporum non tardat allevare. Nec enim dubitari debet, plus illum prodesse velle animabus quam corporibus; quoniam quidem illarum salus aeterna est; illorum vero cum ipsis pariter post modicum defectura.
 
 
-[0889B] {#pl.148.0889b}
+[889B] {#pl.148.889b}
 Hucusque ex scriptis piorum S. Altmanni gesta narravimus. Quis hominum putet illos aliquid incertum, vel, quod sacrilegum esset, aliquid falsum ad posteros transmisisse, cum optime noverint Deum nullius egere mendacio? Sed et ea, quae quotidie sub oculis praesentium fiunt mirabilia, prioribus attestantur, priora confirmant et augent. Ad quae describenda, priusquam accedamus, explicabimus forsan non inutiliter quae causa, quo ordine monasterium Kotwigcense (Gotwicense), quod illum fundasse, et sacris ossibus suis illustrasse supra retulimus, a prima sua institutione canonicorum videlicet regularium in monachicam professionem, ut impraesentiarum cernere licet, demutatum sit.
 
 
-[0889C] {#pl.148.0889c}
+[889C] {#pl.148.889c}
 Tempore venerandi antistitis venit in montem Kotwich presbyter quidam natione Scotus, professione monachus, conversatione religiosus. Congruebat ei nomen quod habebat; dicebatur enim Joannes, quod sonat, gratia Dei. Dilexit hanc gratiam in illo antistes Altmannus; et, ut liberius ille secum habitaret, quodam arcto habitaculo, juxta ecclesiam beatae Mariae pro desiderio et petitione sua eum conclusit. Videbant homines opera illius bona, et glorificabant Patrem suum, qui in coelis est (Matth. V) . Verba quoque illius libenter audiebant; quoniam et ipsa gratiam sapiebant et aedificationem. Post obitum vero beati Altmanni, in cujus diebus agni illius monasterii pascebantur in ordine suo, nonnulli sub specie agnorum corda gerentes lupina (Matth. VII) , ex diversis locis pulsi et profugi illo confluxerunt. Qui post modicum vere lupi apparentes, atque in rabiem versi, et lupinis dentibus aliorum simplicitati venena suae malitiae infundentes, innocentiam et bonam famam, quae inibi sanctissime floruerat, et bonum odorem suum longe lateque diffuderat, corrumpere et inficere non timuerunt. Unde factum est ut locus ipse fieret contemptui, horrori et detestationi.
 
 
-[0889D] {#pl.148.0889d}
+[889D] {#pl.148.889d}
 Beatus igitur Altmannus, cujus oculos credimus esse super locum ipsum die ac nocte, per visum praedicto apparuit Joanni commonens, ut de coeno montem ipsum purgaret, et fetorem stercoris abstergeret. Intellexit vir Dei visionem, eamque praeposito fratrum referens, consuluit: turpes quosque exinde projici, et seductos ab eis poenitentia emundari. Quod tamen, cum infamiam cujus fetor longius processerat minus reprimeret, prolixiori taedio victi, loco cedere omnes decreverunt.
 
 
-[0890A] {#pl.148.0890a}
+[890A] {#pl.148.890a}
 Rursus ergo ante fatus Joannes divino inspiratus consilio consulit, ut professionem pariter mutarent et habitum, asserens et promittens, si mutarent et augerent votum, quod tunc prioris infamiae totum exuerent opprobrium. Placet consilium; placet etiam ut eligatur religio monachorum. Proinde consultum videtur ut res ipsa ad domnum papam referatur. Placet et illi mutatio dexterae excelsi (Psal. LXXVI) . Igitur Chuonradus praepositus, qui Outoni secundus successerat, et se hujus mutationis pium fautorem et auctorem praebuerat, consensum Romani pontificis Oudalrico Pataviensi episcopo, qui beato Altmanno successerat, citius indicat, et in hoc tanto negotio, suae quoque auctoritatis et discretionis postulat consilium. Itaque Oudalrico episcopo consulente et adnitente, Hartmannus, qui prioris officio fungebatur in monasterio S. Blasii, abbas eligitur. Et merito. Erat enim vir religiosus, in sacris litteris optime instructus, suavis sermone, et ad cunctorum hominum qualitatem informandam, seu fovendam, convenienter dispositus. Huic, ut ipse post fratribus narravit, S. Altmannus in somnis apparuit, cum adhuc in praedicto monasterio Sancti Blasii foret constitutus, virgamque pastoralem ei tradidit, et coenobium Kotwigcense regendum commendavit.
 
 
-[0890C] {#pl.148.0890c}
+[890C] {#pl.148.890c}
 Assumptis ergo viris religiosis electus abbas, cunctis flentibus, qui ejus pridem laetificabantur contubernio, proficiscitur, atque ad oves a Deo sibi commendatas perveniens, favorabiliter excipitur, et communibus omnium votis ab episcopo Pataviensi debita cum benedictione confirmatur. Exhinc inhabitantes ibi, sine mora et refragatione priorem mutant habitum; mutant et animum, mutant et studium. Exsultabat super hoc terra, magis autem coelum; ubi gaudium celebratur super uno peccatore poenitentiam agente (Luc. XV) , quanto amplius super tantorum salute et correctione? Ex tunc multi nobiles de saeculo ad Deum converti, et tanti viri se disciplinae tradere, suaque omnia in usum monasterii conferre coeperunt. Crevit per eum abinde fama et reverentia loci; surrexerunt aedificia, librorum copia crevit, et omnis ornatus mysteriorum divinorum.
 
 
-[0890D] {#pl.148.0890d}
+[890D] {#pl.148.890d}
 At nihil hoc fuerat, si scilicet profecissent parietes, et sub ruina mores mansissent. His potius instruendis vir sagax invigilavit; sciens quod non in manufactis habitat Deus (Act. XVII) , sed in rationabilibus sanctarum animarum templis, quae piis votis eriguntur, proficiunt religione, et consummantur perseverantia. Et quia gloria, ut quidam sapiens ait, etiam invitum sequitur, coepit vir iste magnus haberi ab his quibus erat nomen magnum, juxta nomen magnorum, qui sunt in terra: et ideo passim offerebantur ei dignitatum insulae et multorum regimen monasteriorum. Factumque est ut rex Heinricus V cum Campedonensi praeficeret abbatiae, nec minus episcopus civitatis Augustae eum monasterio S. Oudalrici praeponeret; duxque Carinthiae coenobium S. Lamberti ei gubernandum commendaret.
 
 
-[0891A] {#pl.148.0891a}
+[891A] {#pl.148.891a}
 Hujus diebus, quoniam gratus et acceptus erat curiae Romanae, privilegia impetrata sunt quibus locus ipse munitus et corroboratus est. Eo autem de hac luce submoto, successerunt ei viri prudentes, et religionis amatores; quorum industria et vigilantia monasterium eo usque profecit ut cunctis viventibus, indubitanter liqueat quod vere Dominus est in loco illo; nec est ibi aliud nisi domus Dei et porta coeli (Gen. XXVIII) . Benedictus in omnibus, qui omnia quaecunque voluerit facit in coelo et in terra, in mari et in omnibus abyssis (Psal. CXXXIV) : ipsi honor, laus et gloria, et gratiarum actio in saecula saeculorum. Amen.
 
 
-[0891B] {#pl.148.0891b}
+[891B] {#pl.148.891b}
 His ita explicitis, redeundum arbitror ad ea miracula memoriae hominum commendanda, quibus usque in hodiernum diem sub oculis nostris merita famuli sui Dominus attestatur, atque ad ejus conversationem imitandam praesules nostrorum dierum suscitat et invitat. Nam si fallax hujus mundi gloria ipsos delectat, longe plus illa eis petenda foret quam Dominus gloriae eorum aviditati communicaret, non cum umbra hujus mortalis vitae finiendam, sed, tam hic quam futurae beatitudinis in regno sine fine beata et inconcussa soliditate permansuram.
 
 
-[0891C] {#pl.148.0891c}
+[891C] {#pl.148.891c}
 Quodam tempore, in festo dedicationis ecclesiae puella quaedam, saevissimo correpta daemone, in conspectu fratrum divinas laudes psallentium ad tumbam S. Altmanni astans, miserabiliter torquebatur. Et ecce repente horrendis vocibus exclamans ut adjuvaretur postulabat. Sed quis hominum tanto horrori accedere praesumeret? Affuit tamen invisibiliter beatus antistes, et miseram illam in praesentia cunctorum a tormento salvam fecit atque daemonio. Illa, in se reversa, sacram Dominici corporis communionem sibi dari petiit, per quam a maligno spiritu ultra se tutandam non dubitavit.
 Unus ex famulis monasterii multo tempore lumine orbatus oculorum, cum loca sancta peragrasset, ubi meritis sanctorum sanitatis gratiam sperabat, nec invenisset, ad monasterium rediit, et in suis tenebris, ut prius, tristis mansit. Incidit aliquando menti ejus ut suum potissimum patronum prece indefessa pro restituendo sibi lumine imploraret. Cumque crebrius atque devotius oraret die quadam, cum ad valvas basilicae, puero regente gressus ejus, egressurus pervenisset, subito ait puero: Sine me, quatenus per me gradiar; video quippe. Et ab ea hora exivit ad opus suum, videns et gaudens, et laudans Deum.
 
 
-[0891D] {#pl.148.0891d}
+[891D] {#pl.148.891d}
 Puer quidam, cujus pes enormiter intumuerat adeo ut vix discerneretur an membrum illud pes fuerit, ad sepulcrum beati viri adductus cum parentes ejus pro eo fideliter oravissent, domi relatus, et illico noxio humore erumpente, sanitati restitutus est.
 
 
-[0892A] {#pl.148.0892a}
+[892A] {#pl.148.892a}
 Erat quidam de conventu fratrum ejusdem monasterii, qui diu gravissima infirmitate depressus, desperatione recuperandae incolumitatis non parum moestificabatur. Revelatur cuidam sorori ejusdem loci, eum pristinae sanitati restituendum, si ad memoriam beati Altmanni oblationes pro illo offerantur, et missa una pro fidelibus defunctis illic, aegroto praesente, celebretur. Advehitur ille in gestatorio quatuor portantibus, duobus aliis hinc inde nutabundum sustentantibus. Inter sacra mysteria viribus sensim accrescentibus, alieno sustentaculo se non egere astruebat. Missa vero completa ad domum infirmorum regreditur, suis jam utens pedibus, uno tantum fratre eum adjuvante. Integra vero sanitate post paucos dies recepta, impiger ad officia sua surgebat, egrediens et regrediens ad imperium abbatis sui.
 
 
-[0892B] {#pl.148.0892b}
+[892B] {#pl.148.892b}
 Puella quaedam de vicina villa, quae Murlingen appellatur, filia cujusdam honesti et noti militis, cui nomen erat Wolckerus, repentina paralysi a media parte corporis correpta est. Vocabatur autem illa, Pertha. Affuit illi medicorum ars, profuit vero nihil. Consulit medicus ipse, per merita S. Altmanni divinum potius implorandum auxilium. Adducitur illa ad sepulcrum viri Dei. Oravit. Oraverunt et parentes ejus; exauditaque est oratio fideliter supplicantium, et sanitas restituta exauditionis facta est signum. Mansit tamen, ad excitandam majorem sabatae devotionem, et evidentiorem divinae gratiae manifestationem aliquid infirmitatis in manu puellae. At illa in anniversaria depositionis die S. antistitis, ad pium et expertum recurrit medicum et inter orandum, quod petebat optatum accepit remedium.
 
 
-[0892C] {#pl.148.0892c}
+[892C] {#pl.148.892c}
 Mulier quaedam de villa, quae Hunteheim dicitur, diuturna et gravi aegritudine ad mortem usque fere adducta, et viribus omnibus destituta, gravi portantium labore ad tumulum famuli Dei adducta, pristinae sanitati est restituta.
 Item puella parvula, de villa, cui vocabulum est Panse, diu lumine privata, inibi est illuminata.
 Puer etiam quidam de villa alia dicta Marquartesdorff, utroque debilis et claudus pede, vespere illo advectus, et ab innumeris quid mali pateretur visus, cum pervigilem cum eo qui eum adduxerat duxisset noctem, primo mane reddita sibi incolumitate, curatus est.
 
 
-[0892D] {#pl.148.0892d}
+[892D] {#pl.148.892d}
 Ex eadem villa mulier quaedam caeca visum recepit.
 Matrona quaedam nobilis atque devota, de castro suo, quod Hosstein appellatur, adveniens, et puellam quamdam caecam secum afferens, cum ad sepulcrum sancti viri instantius orarent, quo diu caruerat, recuperato lumine, puella illa gavisa est. Ob cujus signi tripudium et testimonium, eadem matrona, praedictam puellam, ac filiam propriam assumpsit, et jugiter secum retinuit. Erat autem nomen puellae Truta.
 
 
-[0893A] {#pl.148.0893a}
+[893A] {#pl.148.893a}
 Eodem tempore alia mulier quaedam, de villa, quae dicta est Beheimkirchen, cum fuisset caeca, interveniente S. Altmanno vidit, et gavisa est.
 Altera item mulier de villa vocabulo Indernich, nomen habens Heilka, cum novem hebdomadibus, sicut juramento confirmabat, non vidisset lumen, ad tumulum S. viri Dei lumini restituta est.
 Heinricus quidam nomine, et ipse civis forensis villae quae dicitur Heinvelde, homo maturus et qui veritatis ab omnibus habet testimonium, cum oculum ramusculo quodam percussum irremediabiliter doleret ejusque visu penitus careret, cum ad sacra ossa hujus antistitis fideliter, et supplex oraret, pulso dolore, sanitatem et visum recepit.
 
 
-[0893B] {#pl.148.0893b}
+[893B] {#pl.148.893b}
 Quaedam mulier paupercula de partibus Bavariae, cum prole nuper genita venerat, et necessariorum causa in servitium cujusdam matronae in Chremesensi civitate se contulerat. In cujus servitio per aliquod tempus morata, dolore oculorum accedente, defectum visus passa fuit. Et heu quantis accidentibus misera subjacet! Jam quo putas dolore non cruciabatur, quam et caecitas urgebat, et grave onus paupertatis premebat! Nec enim sibimet, nec proli nuper genitae, pro qua magis sollicitabatur, prodesse poterat. Cumque a servitio praedictae matronae defectus visus illam cessare cogeret, et matrona ab administratione victualium cessavit. Haec nocte quadam, pro tanto suo defectu in lacrymas resoluta, divini luminis gratiam per merita B. praesulis medullitus implorabat. Et, qui desiderium pauperum exaudit, et hujus orationes audivit, et lacrymas vidit. Nam cum mane surrexisset ad omnium membrorum officia, visu regente, expedita fuit. Sed omnes singillatim eventus eorum, qui ad memoriam S. antistitis beneficia luminis meruerunt, propter fastidium lectoris describere omitto. Nam praeter eos qui infausta pertulerunt, rarus fuit oculos dolens qui remedium non consequeretur.
 
 
-[0893C] {#pl.148.0893c}
+[893C] {#pl.148.893c}
 Erat mulier quaedam daemonium habens tantae importunitatis et tanti furoris ut vix aliquis quiret habitare cum illa. Clamor et furor, ubicunque fuisset. Omnia enim membra spiritu furoris agitabantur. Interdum etiam idem daemon, quia sciens interpretatur, organum hominis obsessi ad proferendam litteraturam vovebat; quasi eadem mulier litteraturae scientiam, et modum urbanae pronuntiationis ab ipsis studiis consecuta fuisset. Et certe, quod quibusdam mirum videbatur, Symbolum per omnia ut fides catholica habet, pronuntiabat. Neque tamen id mirum, cum auctoritas [Scripturae] dicat daemones habere fidem, sed non opera. Haec, cum solemni processione plebis plebesanae parochiae, quae Tuln vocatur, ad memoriam beati viri ducta venisset, meritis sancti praesulis invasorem pessimum propellentibus, liberata fuit. Et videntes turbae manifesta ejus liberationis signa, eo magis Deum et praeconia dilecti sui Altmanni glorificaverunt, quia ipsam ad diversa sanctorum limina, sine effectu ullius virtutis adduxerant.
 
 
-[0894B] {#pl.148.0894b}
+[894B] {#pl.148.894b}
 Sed quia alternis uti est delectabile, aliud miraculum testimonio astantis Ecclesiae solemniter celebratum accipias; ut, quanta sit hujus sancti praesulis meritorum praerogativa plenius agnoscas. Quidam debilis eam corporis pertulit molestiam ut attenuato vitali sanguine venarum contractu erectus ire nequiret; sed, pro officio pedum, manibus reptando, se traheret. Is in longinquo positus in villa quae Lo dicitur, cum hujus gratiae mira opera comperisset, spe sanitatis tumbam salutarem beati viri oraculo quodam divino elegit expetendam. Ubi cum votis et precibus pro defectu corporis et molestia, ut puta potioribus medullitus insisteret; ecce, mirum dictu, nervi diu contracti, cum fragore se coeperunt extendere, et aridi meatus venarum vitali sanguine infundi. Itaque, accepto robore, contractus ille super pedes constitit, et curatori suo magnis vocibus benedixit. Gloria tibi Christe, qui per merita sanctorum tuorum usque modo operaris, et sic elisos erigis ut eorum qui tibi placuerunt mortalibus claritatem innotescas.
 
 
-[0894C] {#pl.148.0894c}
+[894C] {#pl.148.894c}
 Finis Vitae S. Altmanni episcopi Pataviensis.
 
 
-[148] {#pl.148.148}
+[148] {#pl.148.148.2}
 Instituta est haec peregrinatio anno 1064, duce Sigefrido archiepisc. Moguntino. Vide Baron. tom. XI, anno 1064. Ex 7 millibus vix duo millia redisse dicuntur. Vide Vitam S. Gebhardi, tom. II et VI Antiq. Lect. Anno 1080 vide Baron. hoc anno n. 17. Vide Hundii metrop. in Catalogo episcop. Passaviensium.

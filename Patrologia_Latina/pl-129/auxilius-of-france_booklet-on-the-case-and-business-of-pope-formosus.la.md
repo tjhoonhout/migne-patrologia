@@ -1,17 +1,17 @@
 ---
-id: pl.129.2892
-sigla: pl.129.booklet-on-the-case-and-business-of-pope-formosus
+id: pl.129.2892.la
+work: pl.129.2892
 title: "Booklet on the Case and Business of Pope Formosus"
-work: "Booklet on the Case and Business of Pope Formosus"
 creator: "Auxilius of France"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 129"
+authority-type: father
+edition: "PL 129"
 columns: "129–1112B"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2892.xml)"
 status: current
-anchors: "sigla.reference — {#pl.129.colN}"
+anchors: "migne-column — {#pl.129.colN}"
 ---
 
 # Booklet on the Case and Business of Pope Formosus
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.129.colN}"
 **Author**: Auxilius of France  
 **Series**: PL 129  
 **Columns**: 129–1112B  
-
 [129] {#pl.129.129}
 Libellus super causa et negotio Formosi papae
 INCIPIT LIBER CUJUSDAM REQUIRENTIS ET RESPONDENTIS, SEU AUXILII LIBELLUS Super causa et negotio Formosi papae. (Ex Analectis Mabill.)

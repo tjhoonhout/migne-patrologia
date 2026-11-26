@@ -1,17 +1,17 @@
 ---
-id: pl.221.3978
-sigla: pl.221.index-of-cosmogony
+id: pl.221.3978.la
+work: pl.221.3978
 title: "Index of cosmogony"
-work: "Index of cosmogony"
 creator: "The Editors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 221"
+authority-type: father
+edition: "PL 221"
 columns: "221"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3978.xml)"
 status: current
-anchors: "sigla.reference — {#pl.221.colN}"
+anchors: "migne-column — {#pl.221.colN}"
 ---
 
 # Index of cosmogony
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.221.colN}"
 **Author**: The Editors  
 **Series**: PL 221  
 **Columns**: 221  
-
 [221] {#pl.221.221}
 Index cosmogoniae
 CCXI. INDEX COSMOGONIAE, SERIE QUADRIPARTITA EXPONENS QUIDQUID SCRIPSERE PATRES DE AETERNITATE, DE TEMPORE, DE MUNDO PHYSICO, DE ELEMENTIS, ET IN UNAQUAQUE PARTE RERUM SERVANS ORDINEM ALPHABETICUM.
@@ -29,7 +28,7 @@ CCXI. INDEX COSMOGONIAE, SERIE QUADRIPARTITA EXPONENS QUIDQUID SCRIPSERE PATRES 
 Aeternitas.
 
 
-[0471] {#pl.221.0471}
+[471] {#pl.221.471}
 Tertull., II, 132, 201 , 203 , 207, 255 , 326 , 689.--S. Cyprianus, IV, 229 .--S. Hilarius, IX, 171 , 348 , 622 , 645 , 646 (C. N.); X, 4, 427 , 446 , 782 (G. N.).--S. Augustinus (Hic indicatur tomus non generalis Patrologiae, sed particularis S. Augustini). I, 814 ; III, 175, 511 , 608 , 680 , 1070 , 1588 , 2231, 2232; IV, 71 , 129 , 727 , 906 , 913 , 1147 , 1310, 1311, 1459, 1463, 1613, 1623, 1715, 1898; V, 666 ; VI, 15 , 991 ; VII, 311 , 320 , 321 , 359 , 751 ; VIII, 563 , 909 , 1182 .--S. Patricius, LIII, 832 , 855 .--S. Gregorius Magnus, LXXV, 595 , 604 ; LXXVI (C. N.), 127 , 133 , 236 , 321 , 391 , 521 , 666 , 857 , 1150 , 1508.--Joannes Sotus, CXXII, 1163.
 
 ### Tempora.
@@ -44,7 +43,7 @@ Hebdomadae.--Vener. Beda, XC, 281 , 326 , 333 , 338 , 582 .--Rabanus Maurus, CVI
 Dies et Noctes.--Tertullianus, I, 1192; II, 810 , 1192 .--Candidus Arianus, VIII, 1009 .--S. Ambrosius, XIV, 141 , 143 .--Juvencus, XIX, 910 .--S. Hieronymus, XXIV, 208 .--S. Augustinus, I, 821 ; II, 911 ; III, 159 , 183, 230 , 231 , 236 , 253 , 255 , 258 , 275 , 295 , 309 , 314 , 317 , 320 , 322 , 338 , 1325 ; IV, 202 , 419 , 1115 , 1192; V, 1089 ; VII, 322 , 455 ; 346 .--Eugyppius, abbas Africanus, LXII, 668 , 669 , 764 .--Gregorius Magnus, LXXV, LXXVI, diversae hominis aut mundi aetates (C. N.), 1510, 1511.--S. Isidorus, Hispalensis episc., LXXXIII, 963 , 967 .--Vener. Beda, XC, 279 , 280 , 308 , 317 , 322 , 431 , 437 , 445 , 580 , 582 .--Rabanus Maurus, CVII, 679 , 680 , 682 ; 286 , 287, 289 , 290 , 292 .--Joannes Scotus, CXXII, 1163.--Anonymus, CXXIX, 1296 , 1306 , 1307 .--Rupertus, abbas Tuitiensis, CLXVII, 215 .--Honorius Augustodun., CLXLII, 147, 149, 150.
 
 
-[0472] {#pl.221.0472}
+[472] {#pl.221.472}
 Mane et vespere.--S. Augustinus, III, 240 , 235 , 275 , 314 .
 Hora, minuta.--S. Cyprianus, IV, 214 , 215 .--S. Augustinus, I, 817 ; III, 1998.--Vener. Beda, XC, 579 .--Rabanus Maurus, CVII, 678 ; CXI, 286 .--Anonymus, CXXIX, 1316 , 1317 , 1318 .--Honorius Augustodun., CLXXII, 147 , 159 .
 
@@ -55,7 +54,7 @@ Quaestiones de mundo.--Tertullianus, I, 288, 324, 333, 334, 375, 589, 591; II, 6
 Mundus, mundi ordo.--S. Augustinus, I, 588, 954, 602; II, 65, 69 ; III, 288 , 326 , 338 , 370 , 1058 , 1305 , 2216, 2231, 2316, 2317, 2818; IV, 1887, 1892; V, 1137 , 2176; VI, 18 , 181 , 182 , 895 , 1011 , 1019 ; VII, 123 , 198 , 199 , 202 , 212 , 219 , 226 , 308 , 311 , 318 , 319 , 320 , 321 , 331 , 334 , 336 , 337 , 359 , 388 , 390 , 601 , 791 ; VIII, 26 , 41 , 44 , 45 , 113 , 334 , 337 , 375 , 538 , 553 , 586 , 595 , 605 , 606 , 610 , 666 , 667 , 668 , 671 , 674, 675, 877 , 932 , 1151 , 1177 ; 1325 .
 
 
-[0473] {#pl.221.0473}
+[473] {#pl.221.473}
 Mundi duratio.--S. Augustinus, III, 141 , 156 , 288 ; IV, 1182 ; V, 691 , 1197; VII, 199 , 331 , 335 , 376 , 696 , 759 , 791 , 804 ; VIII, 538 , 553 , 586 , 595 , 606 , 892 , 932 ;
 Mundi quot.--S. Augustinus, VII, 359 , 360 .
 Mundi finis.--S. Augustinus, VI, 667 ; VII, 679 , 682 , 683 , 697 .
@@ -67,10 +66,10 @@ Terra mare.--Firmicus Maternus, XII, 987 .--S. Ambrosius, XIV, 132 , 133, 137 , 
 ### Elementa, generatim.--Aqua, aer, ignis.
 
 
-[0474] {#pl.221.0474}
+[474] {#pl.221.474}
 Elementa, generatim.--Aqua, aer, ignis.
 S. Cyprianus, IV, 263 , 342 .--Lactantius, VI, 281 .--Hilarius, IX (C. N.), 197 , 259 .--Firmicus Maternus, XII, 983 .--Philastrius, ibid., 989 , 1208 .--S. Ambrosius, XIX, 153 , 161 , 163 .--S. Hieronymus, XXIII, 316 --S. Augustinus, I, 782, 865 , 1251 ; II, 443; III, 181 , 184, 233 , 234 , 237 , 238 , 239 , 250 , 255 , 256 , 263 , 264 , 265 , 269 , 274 , 275 , 279 , 280 , 281 , 282 , 283 , 284 , 285 , 286 , 328 , 563 , 1058 , 2181, 2182, 2190; IV, 1354; V, 67 ; VI, 292 , 729 , 741 , 1009 ; VII, 119 , 120 , 121 , 122 , 201 , 202 , 218 , 226 , 230 , 250 , 252 , 281 , 283 , 348 , 684 , 712 , 719 ; VIII, 45 , 612 , 1219 .--S. Gregorius Magnus, LXXV, LXXVI (C. N.), CC, 127 , 435 .--S. Isidorus, Hispal., LXXXII, 472 , 473 ; LXXXIII, 1241 .--Vener. Beda, XC, 195 , 244 , 1127 .--Rabanus Maurus, CVII, 677 .--In Chronico Aldebensi, CXXII, 1316.--Honorius Augustodun., CLXXII, 48 , 57 , 75 , 121 , 147 , 154 .--Hugo de S. Victore, CLXXVII, 567 .--S. Hildegardis, CXCVII, 1210, 1211, 1212, 1213, 1214.--Petrus Comestor, CXCVIII, 1055 .
 
 
-[221] {#pl.221.221}
+[221] {#pl.221.221.2}
 NOTA. Numerus primus Arabicus post cujusque Patris nomen indicat tempus, secundus Romanus, tomum, tertius Arabicus columnam, quandoque textus crassiores numeros; sed in hoc casu rariore, indicantur crassiores numeri hoc signo (C. N.).

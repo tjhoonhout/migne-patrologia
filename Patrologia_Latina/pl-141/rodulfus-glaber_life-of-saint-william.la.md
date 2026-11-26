@@ -1,17 +1,17 @@
 ---
-id: pl.141.5214
-sigla: pl.141.life-of-saint-william
+id: pl.141.5214.la
+work: pl.141.5214
 title: "Life of Saint William"
-work: "Life of Saint William"
 creator: "Rodulfus Glaber"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 141"
+authority-type: father
+edition: "PL 141"
 columns: "141"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5214.xml)"
 status: current
-anchors: "sigla.reference — {#pl.141.colN}"
+anchors: "migne-column — {#pl.141.colN}"
 ---
 
 # Life of Saint William
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.141.colN}"
 **Author**: Rodulfus Glaber  
 **Series**: PL 141  
 **Columns**: 141  
-
 [141] {#pl.141.141}
 Vita S. Guillelmi
 VITA SANCTI GUILLELMI AUCTORE GLABRO RODULFO

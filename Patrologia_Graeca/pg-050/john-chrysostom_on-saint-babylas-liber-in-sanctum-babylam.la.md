@@ -1,0 +1,35 @@
+---
+id: pg.050.3617.la
+work: pg.050.3617
+title: "On Saint Babylas (Liber in Sanctum Babylam)"
+creator: "John Chrysostom"
+language: la
+original-language: no
+translation-of: pg.050.3617.grc
+authority-type: father
+edition: "PG 50"
+columns: "570–572"
+source: "Patrologiae Cursus Completus, Series Graeca (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pg/3617.xml)"
+status: current
+anchors: "migne-column — {#pg.50.colN}"
+---
+
+# On Saint Babylas (Liber in Sanctum Babylam)
+
+**Author**: John Chrysostom  
+**Series**: PG 50  
+**Columns**: 570–572  
+[570] {#pg.50.570}
+batque, se post reditum nos omnes funditus deleturum esse. Hoc quippe bellum Persico sibi gravius videbatur, unde prius confecto minore, tunc majus hoc sibi suscipiendum esse putabat. Hæc porro nobis renuntiarunt ii, qui ipsi a consiliis erant. Contra nos igitur furore ardens, et quotidie ad majorem elatus insaniam, numquam in eadem sententia persistebat; sed priore consilio posito rursus nobis persequutionem minabatur. Cum vero Deus illum coercere, ardentemque comprimere vellet, hoc denuo signum induxit, igni in templum Daphnes immisso.
+23. Ille vero ne sic quidem furorem sedavit, imo potius cum rei nostræ devastandæ cupidine disrumperetur, ne quidem tempus, quod comminando sibi præstituerat, exspectavit; sed Euphratem trajecturus, de militibus experimentum sumebat: ac quibusdam numero paucis adulatione corruptis, repugnantes sibi nequaquam remisit, veritus ne si cæteros segregasset, debiliorem contra Persas exercitum redderet.
+
+### Julianus in Persico bello periit.
+Quis nobis quæ hinc consequuta sunt recenseat, longe terribiliora iis quæ in deserto, quæ in mari, quæ in Ægypto, quo tempore induratus ille Pharao plectebatur, omnesque alii submergebantur? Quemadmodum enim tunc, postquam nullis hujusmodi calamitatibus cedere, neque resipiscere voluit Ægyptius, tandem illum Deus cum reliquo exercitu perdidit: ita et nunc, postquam ad omnia Dei prodigia impudenter ille constitit, nihilque inde lucri percepit, sed sine emendatione mansit, extremis illum Deus malis involvit, ut, quandoquidem ille aliorum calamitatibus ad meliorem frugem reduci noluerat, ejus exitio cæteri emendarentur. Qui enim tot militum myriadas eduxerat, quot nullus antea Imperatorum, totamque Persidem incursu quodam et sine sudore se capturum sperabat, ita misere et infeliciter rem gessit, ac si mulierum vel parvulorum potius, quam virorum exercitum secum habuisset. Primum namque illos consilii inopia in tantam necessitatem adegit, ut equinis carnibus vescerentur, et alii fame, alii siti absumpti, perirent. Quasi enim in Persarum gratiam exercitum agere, ac non illos capere, sed suos prodere vellet, sic in angusta loca conclusit, ac tantum non vinctos hosti tradidit. Omnes porro quæ illic contigere calamitates, ne ex iis quidem, qui illam viderunt et experti sunt, possit quispiam recensere, ita omnem modum superarunt. Sed ut summatim dicam, illo turpiter ac misere mortuo: alii enim dicunt illum a calone quodam, de rerum statu indignante, percussum cecidisse; alii interfectorem non novisse, sed tantummodo percussum dicunt rogasse ut in Cilicia sepeliretur, ubi nunc jacet: cum itaque sic ille turpiter cecidisset, milites se in extremis constitutos esse cernentes, hostibus supplices accedunt, datisque juramentis, se omnium munitissimo præsidio cessuros, quod partium nostrarum ceu murus erat inexpugnabilis, humanosque nacti barbaros, sic evaserunt, ex multisque pauci remigrarunt, sed affectis corporibus, de inito fœdere pudefacti, per jusjurandum vero coacti paternis bonis cedere. Videreque erat quavis captivitate miserabilius spectaculum: nam urbis illius cives, a quibus gratiam exspectabant, quod instar propugnaculi positi eos omnes, qui intra hos limites essent, quasi in portu constituissent, pro omnibus semper ad omnia pericula objecti, ab iisdem hostilia passi sunt, et domibus cedentes et agris, et a paternis possessionibus avulsi, qua calamitate a suis affecti sunt. Hunc nos fructum ab egregio Imperatore percepimus. Hæc porro non temere dicta sunt, sed ut responderemus iis, qui quærerent, cur non ab initio de Imperatore Deus pœnas sumpserit. Illum enim rabie ductum sæpe voluit ab ulteriore impetu coercere, alienorumque malorum exemplo emendare: quia vero ille repugnavit, in extrema eum mala conjecit: veram quidem peccatorum ultionem in magnum illum diem reservans, præsenti vero pœna superiores excitans et ad meliorem frugem reducens. Tanta enim est Dei tolerantia, ut qui ea non recte utuntur, eos graviore tandem pœna afficiat: ac quemadmodum pœnitentibus utilis, ita pervicacibus et obstinatis majoris supplicii causa evadit. Quod si quis dicat: Quid igitur? annon præviderat Deus fore, ut tyrannus numquam emendaretur? huic respondebimus, prævidisse quidem, sed numquam propter malitiæ nostræ prævisionem cessaturum esse quæ ad se spectant facere. Verum etsi nos admonitionem non admittamus, ille nihilominus benignitatem suam demonstrat; sin etiam in majora impingamus mala, nihil hoc ad eum spectat, qui non ideo nos peccantes diu tulit ut periremus, sed ut salutem consequeremur; verum nostra culpa evenit, qui ineffabilem ejus tolerantiam despeximus. Atque ita immensa ejus benignitas declaratur. Cum enim nolumus magna ejus frui patientia, tunc eam ille in aliorum lucrum convertit, ubique simul benignitatem et solertiam suam prodens. Quod etiam tunc factum est. Et tyrannus quidem sic vitam clausit; ac tum insaniæ ejus, tum Babylæ virtutis monumenta exstant: templum, item et martyrium, illud quidem desertum, hoc eamdem quam prius virtutem retinens. Capsa autem non ultra refertur, Deo ita providente, ut adventantibus clarior Babylæ gestorum notitia evadat. Quisquis enim peregrinus locum adiens et martyrem quærens, cum illum abesse videt, statim causam sciscitatur, et sic totam edoctus historiam recedit, majus, quam prius, lucrum reportans; sic et Daphnen adventans, et inde recedens, maximam utilitatem percipit.
+
+### Martyrum tam vivorum, quam mortuorum virtus.
+Ea est martyrum virtus, viventium, mortuorum, præsentium locis, absentium. Etenim ab initio ad finem ejus facinora continua quasi serie copulata fuere. Si perpendas enim, violatas Dei leges ultus est, pro occiso debitas pœnas sumpsit, quanta sit sacerdotium inter et imperium differentia ostendit, mundi fastum omnem dissolvit, mundi pompam calcavit, Imperatores docuit, ne ultra mensuram sibi a Deo præscriptam potestatem extenderent, sacer
+
+
+[572] {#pg.50.572}
+dotes docuit, ut in hoc principatu præesse oporteat. Et hæc quidem hisque plura dum in carne esset: ubi autem hinc emigravit, dæmonis robur enervavit, gentilium fallaciam confutavit, vaticinii nugacitatem detexit, ejus larvam contrivit, histrionicam ejus omnem detexit artem, eum qui in ea præesse videretur obmutescere cogens, ac magna vehementia opprimens. Stant hodieque templi muri, dæmonis ignominiam omnibus prædicantes, risum item imbecillitatemque; martyris vero coronas, victoriam, virtutem. Tanta est sanctorum fortitudo, tam invicta et formidabilis, et Imperatoribus et dæmonibus, imo ipsi quoque dæmonum principi (1).

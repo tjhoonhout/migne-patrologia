@@ -1,25 +1,24 @@
 ---
-id: pl.017.671
-sigla: pl.17.admonition-on-the-sermons-spidly-ascribed-to-saint-ambrose
+id: pl.017.671.la
+work: pl.017.671
 title: "Admonition on the Sermons Spidly Ascribed to Saint Ambrose"
-work: "Admonition on the Sermons Spidly Ascribed to Saint Ambrose"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 17"
-columns: "17–0591"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 17"
+columns: "17–591"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/671.xml)"
 status: current
-anchors: "sigla.reference — {#pl.17.colN}"
+anchors: "migne-column — {#pl.17.colN}"
 ---
 
 # Admonition on the Sermons Spidly Ascribed to Saint Ambrose
 
 **Author**: Uncertain author  
 **Series**: PL 17  
-**Columns**: 17–0591  
-
+**Columns**: 17–591  
 [17] {#pl.17.17}
 Admonitio
 IN SERMONES HACTENUS SUB AMBROSII NOMINE EVULGATOS ADMONITIO.
@@ -31,7 +30,7 @@ Quae sunt a nobis hactenus dicta, planum faciunt solos sermones, ex quibus in li
 Quod porro ad eas conciones, quae in aliorum Patrum operibus circumferuntur, cum prae caeteris eo quoque praejudicio solae laborent, quod non magis Ambrosio, quam vel Maximo vel alicui alteri adjudicatae sunt, minus timide ipsas recidimus. Ne vero negotium cuipiam facessat illa mutatio, gemino indice providebitur. Quorum in primo sermones omissi collocabuntur tali ordine, ut non solum quam quisque sedem antea in editionibus Ambrosianis obtinuerit, verum etiam apud quem Patrum reperiatur, uno intuitu advertere sit. In secundo indice triplex series eorum sermonum, quos retinemus, ita contexetur, ut omnes Ambrosianae editiones, antiquae videlicet, Romana, et nova nostra e regione invicem sibi positae comparentur. Sed prius quaedam ad omissos sermones speciatim pertinentia annotanda sunt.
 
 
-[0587] {#pl.17.0587}
+[587] {#pl.17.587}
 Sermones de Tempore.--Priores duo, Romanae scilicet editionis primus ac tertius, in Gallensi codice Augustino attribuuntur, sed in Corbeiensi ac Germanensi, aliisque pluribus dantur Maximo, quem toti spirant. Idem etiam de sequenti dicere licet, cujus inscriptionem codex Lugdunensis veram hanc praefert: Dicendum ante natale Domini.
 Quartus omissorum, qui sextus est Romanae editionis, in Appendice Augustiniana Caesario addicitur. Huic opinioni haud reclamamus, admonuisse nempe contenti comparationes in eo esse, quae cum legantur in sermonibus supra memoratis, interpolationem videntur arguere. Sermonem pariter post hos omissum, id est, duodecimum dictae editionis eadem Appendix tribuit Caesario; Ambrosio sane eum qui legerit, nemo tribuet. Nec alio modo de subsequenti, quem in Appendice sermonum Augustini etiam reperias, disputabimus. Nam cum manuscriptorum quidam Ambrosio, quidam Augustino illum ascribant, nos cum Corbeiensi nemini astruimus.
 Qui hos excipit, in Appendice saepius citata solum incipit ab istis verbis: Dicit Dominus in Evangelio, etc. Eum similiter Gallensis codex ita dividit, ut novi sermonis eadem verba sint exordium. Quam vero inepta sit haec divisio, ex primo aspectu cognoscere est. Hunc porro sicut et sequentem, qui continuatio ejus esse videtur, optimo jure Maximo adjudicant: sed ille quoque quem Romana editio vigesimum quartum numerat, jam dudum eidem antistiti vindicatus est.
@@ -46,7 +45,7 @@ Sexagesimum primum praeter alia Maximo id etiam vindicat, quod nos ad sermonem q
 Sermo sexagesimus quartus nihil aliud est, quam Basilii homilia in dictum illud ex Evangelio secundum Lucam: Destruam horrea mea, etc. nonnullis tamen partim additis, partim recisis. Eadem homilia Basiliana Ambrosium in libro de Nabuthe usum vidimus; non tamen ex hoc inferre licet auctorem quoque hujus sermonis Ambrosium esse. Quin immo si contendantur cum hoc sermone quae in eodem libro ex illa homilia imitatus est sanctus Ambrosius, illico cognoscetur Doctorem nostrum Basilii sententias multo nobiliori ratione esse interpretatum, quam tralatorem hujus sermonis; quippe qui verba ex verbis serviliter reddens, tota elocutione, ac potissimum in iis laciniis, quas identidem de suo intexuit, ab Ambrosio abest quam longissime.
 
 
-[0589] {#pl.17.0589}
+[589] {#pl.17.589}
 Sexagesimum sextum, qui eodem numero in Appendice Augustinianorum sermonum exstat, opinatur Mabillonius ad undecimum, qui ab ipso tamquam Maximi editus fuit, referri posse. Verum tamen illius stylus, nostro quidem judicio, ab hujus Patris scribendi modo tantum discrepat, ut eumdem sermonem auctori cuipiam posteriori lubentius adjudicemus.
 Sermonibus de tempore subjectae fuerant in Romana editione conciones aliquot, quarum tres primae nempe de Basilicis, et in funere Valentiniani ac Theodosii imperatorum suo quamque loco exhibuimus: quartam autem soli Maximo, cujus et stylum sapit, et in Patrum Bibliotheca jam nomen praefert, relictum voluimus.
 Sermones de Sanctis.--Secundus sermonum, quos vocant De Sanctis, apud Augustinum atque Maximum editus fuit: sed huic uni non solum dictio, verum etiam cum quinquagesimo octavo affinitas illum asserit.
@@ -67,5 +66,5 @@ De sermone in caput I Isaiae non aliud quoque sentiendum est: sed nec etiam de s
 Prior sermonum in caput III et IV Jonae non est alterius nisi Maximi, cui editiones ejusdem Patris, sicut et Gennadius, illum astruunt: posterior vero in Museo Italico sub Maximi nomine a Mabillonio editus fuit. Quod vero illum nondum vulgatum existimavit, perturbationi editionis Romanae imputandum est.
 
 
-[0591] {#pl.17.0591}
+[591] {#pl.17.591}
 Postremo cum sermo in caput I Malachiae sermonis in caput VII Job, quem Maximi esse antea probavimus, continuatio sit, ad eumdem quoque auctorem pertinere manifestum est.

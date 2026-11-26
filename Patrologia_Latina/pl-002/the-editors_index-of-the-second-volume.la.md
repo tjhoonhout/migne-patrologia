@@ -1,17 +1,17 @@
 ---
-id: pl.002.4203
-sigla: pl.2.index-of-the-second-volume
+id: pl.002.4203.la
+work: pl.002.4203
 title: "Index of the second volume"
-work: "Index of the second volume"
 creator: "The Editors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 2"
+authority-type: father
+edition: "PL 2"
 columns: "2–1391"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4203.xml)"
 status: current
-anchors: "sigla.reference — {#pl.2.colN}"
+anchors: "migne-column — {#pl.2.colN}"
 ---
 
 # Index of the second volume
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.2.colN}"
 **Author**: The Editors  
 **Series**: PL 2  
 **Columns**: 2–1391  
-
 [2] {#pl.2.2}
 Index tomi secundi
 INDEX TOMI SECUNDI.

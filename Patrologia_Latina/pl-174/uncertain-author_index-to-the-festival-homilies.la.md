@@ -1,17 +1,17 @@
 ---
-id: pl.174.1309
-sigla: pl.174.index-to-the-festival-homilies
+id: pl.174.1309.la
+work: pl.174.1309
 title: "Index to the festival homilies"
-work: "Index to the festival homilies"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 174"
+authority-type: father
+edition: "PL 174"
 columns: "174"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1309.xml)"
 status: current
-anchors: "sigla.reference — {#pl.174.colN}"
+anchors: "migne-column — {#pl.174.colN}"
 ---
 
 # Index to the festival homilies
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.174.colN}"
 **Author**: Uncertain author  
 **Series**: PL 174  
 **Columns**: 174  
-
 [174] {#pl.174.174}
 Index in homilias festivales
 INDEX IN HOMILIAS FESTIVALES
@@ -61,11 +60,11 @@ Z Synagoga, congregatio, 331. Synai, mandatum, 370. Syon, specula, 16, 181, 503.
 II. INDEX RERUM ET EXPOSITIONUM MEMORABILIUM.
 
 
-[1653] {#pl.174.1653}
+[1653] {#pl.174.1653.2}
 A Anima fidelis denotatur per hortum, 228. Per B. V. Mariam, Abnegatio sui et saeculi perfecta majus opus est quam creatio mundi, 314. Abscondita hujus vitae primum revelantur in altera, 609. Abyssus angelos significare valet, 551. Accrescens Filius Domini Christus quomodo, 751, 755. Acedioso, etiam quae habet, auferentur, 214. Et ab eo elongatur benedictio, 339. Acetabulum argenteum corpus poenitentiae operibus attenuatum, 635. Achaz iniquus desperabunde de misericordia Dei sentit, 193. Adam in quanta perfectione, et ad quem finem fuerit a Deo creatus, 724. Propheta est, 664. Plus debet Deo quam Eva, 443. Comparatur fonti, 551. Et inobediens viti alienae, 290. Adolescens figura intelligi potest humanitatis Christi. 649, 653. Adoratio vera in quo consistat? 71. Consistit in humilitate, 451. Adulter coram Deo dici potest omnis peccator, 523. Adversa et prospera meritorie et aequanimiter ferimus per gratiam Dei, 219, 270. Et ad dexteram deducimus, 270. Coelo dignos nos reddunt, 453. Aetates quatuor hominis figurant quatuor propheticae bes iae Danielis, 713. Aeternorum consideratio patientiam in nobis obtinet et conservat, 743. Agatha (S.) pretiosae margaritae possessione dives, 133. Agnus poenitentiam innuit, 391. Item simplicitatem, mansuetudinem et patientiam, 392. Alae sex seraphim fidem, spem, et charitatem; item cogitationes, verba et opera denotant, 699. Altare angelos denotat, 664. Item corpus et animam hominis, 668. Et sensuum munditiam, 727. Amans animam quomodo perdat, et econtra custodiat, 464. Ambulare Christi juxta mare, est hominis redemptionem cum gaudio operari, 1 et 2. Et est suavi gressu incedere, 2 et 578. Amor supernaturalis est summum donum Dei, 47. Absque eo nulla virtus subsistit, 77. Succedit timori, 12, 85. Cui conjunctus esse debet, 183. Et nunquam amitti, 237. Veniam et misericordiam impetrat, 151. Et filialis in Deum coelum haereditat, 78. Timor Creatori, amor Redemptori debetur, 149. Hic in verbo Filius, ille in voce Puer proponitur, 36, 43. Sunt gladius utraque parte acutus. 236. Mundanus separat cor hominis a Deo, 630. Vide Charitas aut Dilectio. Amorem suum Deus monstrat peccatoribus, 216. Angeli sunt altaria Dei, 664. Virtutum praesides, 707. Vicini et cognati nostri, ac protectores, 383. Fratres nostri, 737. Et sorores, 20, 22. Pariunt nobis Jesum, 117. Cujus nativitatem celebrantibus assistunt, 20. Quique Gabrielem ad V. Mariam magno numero comitantur, 201, 547. Tristantur quodammodo de suorum numero in coelis non completo, 185. Hinc pugnant pro nobis in tentationibus, 207. Succurrunt moribundis, 548. Animas justorum in coelum deducunt, 117. Et in earum exaltatione exsultant, 383. Nec minus in poenitentia, 737. Impoenitentes vero exuunt donis supernis, 213. Apostatae superbia dejecti, 663. Sunt praesides vitiorum, 707. Angelus magni consilii Christus, et quomodo? 37, 44, 48.
 
 
-[1654] {#pl.174.1654}
+[1654] {#pl.174.1654.2}
 B 9. Per thronum, 715, 716. Dominans sensibus regina est, 520. Virtutibus ornata sedes Dei est, 601. Et habitatio, 620. In coelo majora videbit, quam speravit et credidit, 422. Ubi semper desiderat uniri corpori, 247. Ut probetur, ad tempus destituitur divina consolatione, 11. Desolatae ad Deum suspiria, 257. A Deo derelicta sordescit, 585. Quomodo perdenda et invenienda, 121. Annuntiationis et Incarnationis Dominicae fusior elucubratio, 171. Antichristus in Antiocho figuratus, 726. Antiquus dierum esse debet sensus hominis conversionem aspirantis, 714. Apostoli praevisi sunt a prophetis, 307. Vident quae prophetae desiderarunt, 317. Adventu sancti Spiritus redduntur Judaeis terribiles, 371. Praeceptum Domini lucidum faciunt, 191. Et passionem Christi praedicatione sua nobis salutarem, 303. Debellant verbo gentes, 304. Majora quam Christus signa faciunt, 313. Plus a Deo impetrant quam caeteri sancti, 315. In quos soli sunt principes, 317. Et post B. V. Mariam proximi Deo, 301, 315. Sunt dies saeculi, 694. Christi servi, 138. Janitores, 139. Imo et Patres, 756. Comparantur etiam acetabulo argenteo, 163. Scientia auro, 164. Et montibus, 367. Plura ipsorum praeconia, 305, etc. Eorum imitatores sunt homines spiritualis conversationis, 321. Aqua scientiam Scripturae aut compunctionis gratiam notat, 220. Item originale peccatum et concupiscentiam, 128. Et actualia peccata, 252. Aqua contradictionis Judaeos denotare valet, 320. Aquilae juventus quomodo renovetur, et quid moraliter significet? 394. Conversus viam ejus in coelo incedit, 685. Arcus erat Christus in passione intentus, 753. Arena maris populum ante legem infructuosum denotat, 694. Argento similes apostoli, 162. Omnes illi inhiant, 703. Aries Christum aut praelatos exemplo praeeuntes indicare valet, 637, 638. Arma innuunt defensionem peccati, 232. Aromata symbolum sunt virtutum, 240. Ascensio Christi in coelum peregrinatio est, 138. Est mystice nostra, 287. Fit charitate, 288. Diabolo est summo dolori, 353. Assari spiritualiter quomodo debeamus, 584. Avaritia denotatur in telonio, 580. Auditores verbi Dei potum dant praedicatori opere exercendo audita, 624. Augurari qualenam sit licitum, 352. Auricula symbolum appetitus humanae laudis, 236. Aurum cognitionis veritatis symbolum, 75. Aurum, thus et myrrha mystice et moraliter elucubrantur, 72. Auxilium Dei nobis semper est promptum, 261. Praesertim poenitere volentibus, 412. Et illud implorantibus, 674. Vide Gratia. Baptismus sanctificatur a Christo, 103. Per hunc fluimus ad Christum, et evadimus filii Ecclesiae, 451. Et Christi palmites, 292, 297. Uniti cum caeteris fidelibus, 484 Poenitentia hauritur ex sacra Scriptura, 533. Basilica S. Martini ab ipso Christo consecratur, 603. Beatitudo coelestis est imperium Christi, 36. Praemium sine fine, 38. Refertur a sanctis Christo in acceptis, 45. Vide Coelum.
 
 
@@ -123,5 +122,5 @@ U Modicum a nobis piis operibus impensum multum est coram Deo, 433. Tentationes 
 V Valedicentium ultima verba prodeunt ex sincero corde, 289. Velum templi denotat bonum pudoris, 727. Veniam a Domino impetramus exiguis impensis, 438. Verba Christi ultima maximi sunt momenti et mysterii, 289. Audire aure cordis est specialis gratia, 376. Verbum Dei non debet esse alligatum in corde per passionem praedicatoris, 525. Proferendum tempore opportuno pro conditione auditorum, 621, 622. Opere exercendum quod auditum est, 493, 608, 701. Ab ejus auditione, licet non sapiat, non desistendum, 376. Ei maxime adversatur concupiscentia et voluptas, 532, 533. Horrorem peccati ingerit, 526. Virtutibus ditat et ornat, 658. Persecutores praedicatorum quomodo punianiur mystice, 49, 50. Vestimenta sunt symbolum humani corporis, 219. Viae Domini mansuetudo, humilitas, doctrina et opera in humanitate Christi, 559. Misericordia et veritas, 559. Via aquilae, colubri, navis, et viri ab adolescentia scitu perquam difficilis, 685. Vino quodammodo ebrii sunt sancti in coelo, 80. Virgines sunt alii per continentiam, alii per poenitentiam, 595. Virginitas cognata est angelorum, 201. Hanc post Christi Incarnationem plures vovent, 498. Virgula fumi B. V. Mariae typus, 509. Viriles esse debent conspectum Domini subituri, 363. Virile genus constantem virtutem denotat, 383. Virtus similis est lilio, 606. Vide Theologicae, item Cardinales virtutes. Visio triplex, corporalis, spiritualis, et intellectualis, 529. Beatifica transformat nos in claritatem Dei, 295. Visitatio superna agnitionem Dei et nostri, et obedientiam nos docet, 3, 4. Adversa reddit levia, 243. Jacturam ejus aegre fert anima, 257. Tempus ejus incertum, 137, 141. Vita activa et contemplativa figuratur in Petro et Joanne, 55. In Jacob et Israel, 574, 736. In filiis Jacob, 733. Per filios et filias, 88. Per columbas et turtures, 113. Per duos servos evangelicos lucrum facientes, 208. Indigent prudentia, liberant a tentationibus internis, 262. Et perducunt ad coelum, 504. Transitum a vita saeculari et a peccato ad spiritualem operatur in nobis SS. Trinitas, 432, 705. Vita praesens nunquam perfecte Deo uniri nos permittit, 57, 722. Nunquam caret felle et amaritudine, 77. Similis est grano, 462. Vitia comparantur bestiis, 707, 719. Vitis fructificans est humilitas B. Virginis, 515. Fructus vitis charitas, 292. Symbolum est humilitatis et obedientiae, 290. Vitis aliena Adam, 290. Vitulus humanae in Christo naturae typus, 26. Vocis divinae multiplex efficacia, 107. Voluntas bona opera perfecta facit, 273. Suffulta per gratiam operatur salutem, 717. Conformata cum voluntate divina ducit nos in cognitionem nostri, 356. Comparatur lucernae, 424. Alae seraphini, 701. Facile in deterius mutatur, nisi gratia divina conservetur, 68. Mala voluntas cum desideriis relinquenda, 400. Absconditur in corde, ut aurum in arca, 703. Voluptas hominem ad peccatum rapit, 533. Est idolum Baal, 672. Et filia Herodiadis, 530. Vulnera Christi assimilantur luminaribus coeli, 484. Spiritualia in nobis sunt timor et amor, 202.
 
 
-[174] {#pl.174.174}
+[174] {#pl.174.174.2}
 In this index, Arabic numbers refer to column numbers printed in the text in bold type.

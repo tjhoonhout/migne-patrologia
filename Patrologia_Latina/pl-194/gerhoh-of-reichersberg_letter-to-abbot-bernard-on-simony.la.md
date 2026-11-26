@@ -1,17 +1,17 @@
 ---
-id: pl.194.5134
-sigla: pl.194.letter-to-abbot-bernard-on-simony
+id: pl.194.5134.la
+work: pl.194.5134
 title: "Letter to Abbot Bernard on Simony"
-work: "Letter to Abbot Bernard on Simony"
 creator: "Gerhoh of Reichersberg"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 194"
+authority-type: father
+edition: "PL 194"
 columns: "194"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5134.xml)"
 status: current
-anchors: "sigla.reference — {#pl.194.colN}"
+anchors: "migne-column — {#pl.194.colN}"
 ---
 
 # Letter to Abbot Bernard on Simony
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.194.colN}"
 **Author**: Gerhoh of Reichersberg  
 **Series**: PL 194  
 **Columns**: 194  
-
 [194] {#pl.194.194}
 Epistola ad Bernardum abbatem de simonia
 EPISTOLA FRATRIS GEROCH AD BERNARDUM ABBATEM, DE SIMONIA.
@@ -167,5 +166,5 @@ Sic nos dicere possumus, quo teneamus nodo Simoniam vulpeculam astutissimam, vul
 35. Dudum necessitate compulsus ad Dominum papam Innocentium, ipso vocante, veni; cui me scrutanti, cum peteret qua fide vivo, qua spe gaudeo, et qua erga Deum et sanctam Ecclesiam dilectione, Christo donante, moveor; tanquam si audisset ex ore meo, de viro cujus haec sunt concepi, benigne sui gratia me habuit, et per litteras suas domino meo Salzburgensi archiepiscopo meam parvitatem defensandam commendavit, quem ideo prae caeteris optavi mihi defensorem dari et fieri, quoniam et ipse non minus quam ego, imo pro suae auctoritatis majestate multo magis ipse insignis archiepiscopus, quam ego pusillus clericus, haec decertat obtinere, quod princeps mundi hujus non solum in se ipso, sed etiam in membris suis ab Ecclesia separatis jam ita sit judicatus, ut omnino contemni debeat, quamvis per sacramenta vacua inveniatur in angelum lucis transfiguratus. Unde aecensus zelo justitiae non patitur in sua parochia vel clericos conductitios vel manifestos incestuosos altari ministrare. Nam cum habeat latam parochiam et amplam per iter decem dierum vel amplius extensam, non posses infra tantum terminum invenire saltem unum conductitium, vel unum clericum aperte incestuosum. Irregulares etiam canonicos tanquam vere Chananaeos terra sancta indignos de claustris suis ejecit, et in locum eorum regulares canonicos tanquam veros Israelitas introduxit. Quod ejus factum licet nos approbemus, dum irregulares Chananaeis, regulares autem Israelitis conferimus, non tamen ignoramus inter irregulares aliquos esse salvandos, et inter regulares aliquos damnandos, quomodo in Babylonia quidam laudabiliter vixerunt, et in Jerusalem quidam perierunt; sed quia super flumina Babylonis non est tuta sessio, neque in littoribus eorumdem fluminum, utpote multum lutosis, est fida statio, nequaquam commendat ipsam Babylonem bonorum illic bene acta conversatio, sicut nec Jerosolymam damnat pravorum inhabitatio, quominus de harum duarum civitatum altera dicatur: Exite inde: de altera vero, illuc vero ascenderunt tribus, tribus Domini ad confitendum nomini Domini (Psal. CXXI, 4) , atque ideo non immerito gaudemus, ubicunque irregularem aliquam congregationem quasi Babyloniam destrui, et de ipsius quasi melioribus lapidibus Jerusalem in communis vitae reparationem videmus aedificari. Gaudemus, inquam, et petimus ut gaudium nostrum sit plenum per Christum Dominum nostrum. Amen.
 
 
-[194] {#pl.194.194}
+[194] {#pl.194.194.2}
 Lege Leon. IX. Deest hic aliquid verbum, forte sacramentum. Tria Romae sub Alexandro papa II celebrata sunt concilia: unum anno 1063, duo vero 1065. Ad primum, quod praesertim adversus Simoniacos congregatum est, spectare videntur tres isti canones, qui in editis desiderantur.

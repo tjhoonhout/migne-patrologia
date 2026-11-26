@@ -1,17 +1,17 @@
 ---
-id: pl.173.7254
-sigla: pl.173.letters-and-diplomas
+id: pl.173.7254.la
+work: pl.173.7254
 title: "Letters and diplomas"
-work: "Letters and diplomas"
 creator: "Otto of Bamberg"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 173"
+authority-type: father
+edition: "PL 173"
 columns: "173"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7254.xml)"
 status: current
-anchors: "sigla.reference — {#pl.173.colN}"
+anchors: "migne-column — {#pl.173.colN}"
 ---
 
 # Letters and diplomas
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.173.colN}"
 **Author**: Otto of Bamberg  
 **Series**: PL 173  
 **Columns**: 173  
-
 [173] {#pl.173.173}
 Epistolae et diplomata
 SANCTI OTTONIS BAMBERGENSIS EPISCOPI EPISTOLAE ET DIPLOMATA. INTERMISCENTUR VARIORUM AD IPSUM LITTERAE.( Episcopatus Bamberg. cod. prob. p. 55.)
@@ -732,5 +731,5 @@ Dum ergo principes in hoc essent, et consilium super his caperent, orta est mach
 Mane autem facto, quoscunque et quotquot voluit de obsessa ecclesia rex abstraxit, et ut taceamus de caeteris, ipsos et vulneratos et omnino desperatos in vinculis secum abduxit. Eadem vero die castra metatus est in campo juxta civitatem, regressusque tertia die cum armatis in urbem, munitiones omnes diruit urbis et confregit, omnibusque praeda et incendio consumptis, quarto destructionis nostrae et sexto adventus sui die laetus abiit. Archiepiscopi quidem et episcopi et abbates, qui aderant, satis ac satis regiam majestatem praemenuerant, quatenus regio more victis saltem parceret, et imitando Regem regum justos cum impiis non perderet. Sed iracundia regalis potentiae non prius mitigata est, donec omnis civitas nostra, sine judicio, sine justitia funditus destructa et inrecuperabiliter adnihilata est. Propterea nos cum universo clero et populo civitatis nostrae precamur per Christum et in Christo misericordiam venerandam paternitatis vestrae, ut doloribus nostris clementer condoleatis, et lamentabilem Ecclesiae nostrae ruinam consilio et auxilio infatigabiliter fulcientes, murum inexpugnabilem pro domo Israel nos ponere solito more vestro satagatis.
 
 
-[173] {#pl.173.173}
+[173] {#pl.173.173.2}
 Hermanno deposito non connumerato. Hic ab aliis omissus haud alius est ac Erlongus ab eo anno sequente in sedem Herbipolensem intrusus. Insigne aestimationis argumentum, quam Heinricus IV imp. erga S. Ottonem - gerebat, quo simul ejusdem intima sensa de ecclesiastico regimine declarantur. De hac expeditione et epistola diximus supra in Vita Ottonis, § XI. Sublato videlicet post mortem Henrici IV dissidio. Gebehardo. De captivitate sua in priore itinere loquitur. Recognitione a Bambergensi ecclesia pendenda. Ruthardus Moguntinus in Thuringia exsul. Eberhardus erat, ob litteram initialem E a scriptore confusus. Exstat in Paschali Patrologiae t. CLXIII, col. 285, sed minus integra. Prodit auctior ex apographo. Ergo tunc adhuc AE. Colon. erat archicancellarius. S. R. E. De his in Vita actum. In synodo Bellovacensi a. 1114. Consule de his Vitam supra. Ambigui haeremus, Henrico IV, an V, tribuenda sit haec epistola, cum utrique conveniat. Quoniam vero nulla hic filii rebellis, sed Romanae sedis mentio fit, posteriori et anno 1116 ascribimus, quo concordia iterum fuit tentata. Elucet saltem hinc augusti scriptoris insignis aestimatio de S. Ottonis prudentia. Ab ipso enim consecratus est. De Sulzbach, in pago Nordgove. Spectant haec ad notitiam geographicam superioris Palatinatus et veteris pagi Nordgoviae. Hic primo in nostris chartis nobiles a locis denominati occurrunt. More Bavarico. Leg. 1119, ut supra, vel mutanda indictio. Ruggeri scilicet a 1122. Wormatiae dein habito a. 1122. Exstant ex Frisio in Hist. Ep. Wirceb. prob. n. 29, vernacule, quas nunc ex libro Salico Trimpergensi in idiomate originali damus. Nota collectoris. Haec signa hodiedum conspiciuntur, et sunt arcus varii et pinnae, quae atrium antiquum ecclesiae et nunc coemeterium Uraugiense ex una parte cingunt. Supersunt etiam alia monumenta, lapides enormes, pelves, arcus cum liliis et aquilis, quorum plures accurate delineavimus; quae omnia ab antiquitatum gnaris tutissime ad saec. X referuntur. Ex archivo monast. Michelfeld. Sed apud Ludewig Script. Bamb., p. 427, mancae. De hac epistola et ejus epocha disseruimus in Ottonis Vita, § LXV. Conf. Ursperg. Chron. ad a. 1125 et supra in Vita. Otto tunc et Pomerania redux in monasterio Michelfeld substitit. Consule Vitam. Hic aliquam speciem capitulationis deprehendisse me arbitror. An. 1125, vid. Episcop. Wirceb. p. 60. Nulla alicubi hujus synodi, ut videtur, omissae mentio. Ibidem p. 307 legitur alia Ottonis nostri citatio ad synodum Mogunt. in causa Ottonis Halberstadensis episcopi, qui miserum suum statum Ottoni nostro per litteras suas exposuerat, ejus auxilium efflagitans; qui tamen impedire non potuit quominus iste ob Simoniam postea depositus fuerit, uti l. c. memoratur. Primam hujus monasterii originem alibi (Hist. Wirceb. p. 310.) ad annum 1058 revocavimus, ab Alberada comitissa jam vidua incoeptam et una cum altero marito Hermanno marchione Vohburgensi a. 1069 absolutam. Qui nostram Wirceburg. episcopatus historiam recensuit (len. litt. Zeit. a. 1795. B. III. p. 658.), Alberadam filiam dicit Ottonis marchionis de Schwinfurt, qui a. 1048 etiam dux Sueviae fuit; primum vero maritum ei tribuit Henricum de Landsberg ex Bavaria, qua fide, ipse silet. Vid. supra n. 40. Postea rex Lotharii successor. Falluntur, qui haec ad Henricum V imp. et a. 1119 referunt, qui licet ab episcopis fuerit a communione exclusus, neutiquam tamen regni invasor fuit, quod Conrado Hohenstauffensi competit, de quo praecedens epistola agit. Hanc depravatam in editis chartam ex diplomatario monasterii restituimus. Parenthesis a diplomatario abest. Edit. perperam 1127.

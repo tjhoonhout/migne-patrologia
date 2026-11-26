@@ -1,17 +1,17 @@
 ---
-id: pl.012.1740
-sigla: pl.12.censure-of-the-passages-of-philastrius
+id: pl.012.1740.la
+work: pl.012.1740
 title: "Censure of the passages of Philastrius"
-work: "Censure of the passages of Philastrius"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 12"
+authority-type: father
+edition: "PL 12"
 columns: "12"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1740.xml)"
 status: current
-anchors: "sigla.reference — {#pl.12.colN}"
+anchors: "migne-column — {#pl.12.colN}"
 ---
 
 # Censure of the passages of Philastrius
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.12.colN}"
 **Author**: Uncertain author  
 **Series**: PL 12  
 **Columns**: 12  
-
 [12] {#pl.12.12}
 Philastrii locorum censura
 NONNULLORUM PHILASTRII LOCORUM CENSURA
@@ -52,5 +51,5 @@ Haeres. 89.
 Tolle notam marg. III Reg. XI, uxorum et concubinarum Salomonis multitudinem numerosam mystice esse intelligendam; et repone: Non intelligit S. Philastrius de loco III Reg. XI, 3, quem historice accipiendum non est dubium, sed de loco Cantic. VI, 7, quem mystice plerique PP. interpretantur.
 
 
-[12] {#pl.12.12}
+[12] {#pl.12.12.2}
 Ne quid desideret lector quod ad Philastrium pertineat, subdimus F. J. M. Brasichellensis testimonium de Philastrio, una cum ejus censura, quae nonnulla Philastrii loca caute legenda esse admonet. Haec autem Brasichellensis censura refertur ad secundam editionem Parisiensem Bibliothecae Patrum anni 1589 per Margarinum de la Bigne, theologum Parisiensem procuratam, exstatque in Indice librorum expurg. pag. 115 seqq., Romae primo, deinde Bergomi typis Comini Venturae 1608, in-8o.

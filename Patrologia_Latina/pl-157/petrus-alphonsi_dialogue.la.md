@@ -1,25 +1,24 @@
 ---
-id: pl.157.7472
-sigla: pl.157.dialogue
+id: pl.157.7472.la
+work: pl.157.7472
 title: "Dialogue"
-work: "Dialogue"
 creator: "Petrus Alphonsi"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 157"
-columns: "157–0671A"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 157"
+columns: "157–671A"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7472.xml)"
 status: current
-anchors: "sigla.reference — {#pl.157.colN}"
+anchors: "migne-column — {#pl.157.colN}"
 ---
 
 # Dialogue
 
 **Author**: Petrus Alphonsi  
 **Series**: PL 157  
-**Columns**: 157–0671A  
-
+**Columns**: 157–671A  
 [157] {#pl.157.157}
 Dialogus
 PETRI ALPHONSI EX JUDAEO CHRISTIANI DIALOGI In quibus impiae Judaeorum opiniones evidentissimis cum naturalis, tum coelestis philosophiae argumentis confutantur, quaedamque prophetarum abstrusiora loca explicantur.( Biblioth. Patr. Lugdun., XXI, 172.)
@@ -29,29 +28,29 @@ PETRI ALPHONSI PRAEFATIO.
 Uni et aeterno primo, qui caret principio et qui caret termino, Omnipotenti, rerum omnium Creatori, omnia scienti, omnia quae vult facienti, qui hominem ratione et sapientia praeditum, omni praeposuit animali, quibus duabus virtutibus et quae justa sunt intelligens appeteret, et quae saluti contraria sunt effugeret, honor et gloria, sitque mirabile nomen ejus benedictum in saecula saeculorum. Amen.
 
 
-[0536D] {#pl.157.0536d}
+[536D] {#pl.157.536d}
 Dixit sequentis operis compositor: Omnipotens suo nos Spiritu inspiravit, et ad viae rectae semitam direxit, tenuem prius oculorum albuginem, et post grave corrupti animi velamentum removens. Tunc nobis prophetiarum claustra patuerunt, et earum arcana revelata sunt, et admovimus animum ad percipiendum verum earum intellectum, moratique sumus super ipsum explanandum. Unde perpendimus, et quod in eis intelligendum, et quod inde est credendum, videlicet quod unus sit Deus, in personarum Trinitate, quae nec ullo se praecedunt tempore, nec aliqua a se segregantur divisione, quas Christiani Patrem, et Filium, et Spiritum sanctum nominant, et quod beata Maria de Spiritu sancto concipiens, sine virili commistione Christum peperit, corpus generans animatum, quod incomprehensibilis deitatis esset habitaculum. Unus itaque Christus tribus perfectus substantiis, corpore scilicet anima et deitate, idem et Deus et homo est, et quod eum Judaei crucifixerunt, sua dispositione et voluntate, ut sicut erat creator, fieret et redemptor totius sanctae Ecclesiae, fidelium scilicet praecedentium et sequentium, mortuusque corpore et sepultus, et tertia die resurrexit a mortuis, ascendit etiam in coelum, et ibi simul est cum Patre, venturus in die judicii, judicare vivos et mortuos, sicut prophetae locuti sunt, et futurum praedixerunt. Cum itaque divinae miserationis instinctu ad tam excelsum hujus fidei gradum pervenissem, exui pallium falsitatis, et nudatus sum tunica iniquitatis, et baptizatus in sede Oscensis civitatis, in nomine Patris, et Filii, et Spiritus sancti, purificatus manibus Stephani gloriosi et legitimi ejusdem civitatis episcopi. Hora etiam baptismatis, praeter ea quae praemissa sunt, credidi beatos apostolos, et sanctam Ecclesiam catholicam. Hoc autem factum est anno a nativitate Domini millesimo centesimo sexto, aetatis meae anno quadragesimo quarto, mense Julio, die natalis apostolorum Petri et Pauli. Unde mihi ob venerationem et memoriam ejusdem apostoli, nomen quod est Petrus, imposui. Fuit autem pater meus spiritualis ALFUNSUS, gloriosus Hispaniae imperator, qui me de sacro fonte suscepit, quare nomen ejus praefato nomini meo apponens, Petrus Alfunsi mihi nomen imposui. Cumque notum esset Judaeis qui me antea noverant, et probaverant peritum in libris prophetarum et dictis doctorum, partem etiam non magnam habere omnium liberalium artium, quod legem et fidem accepissem Christianorum, et unus essem eorum, quidam eorum arbitrati sunt me hoc non fecisse, nisi quia adeo omnem abjeceram verecundiam, quod et Deum et legem contempseram. Alii vero propterea me fecisse dicebant, quod non ut decuerat prophetarum et legis verba intellexissem Alii autem vanae gloriae imputabant, et me hoc fecisse calumniabantur ob honorem saeculi, eo quod Christianorum gentem caeteris omnibus superesse conspicerem. Hunc igitur libellum composui, ut omnes et meam cognoscant intentionem, et audiant rationem, in quo omnium aliarum gentium credulitatis destructionem praeposui, post haec Christianam legem omnibus praestantiorem esse conclusi. Ad ultimum etiam omnes cujuslibet Christianae legis adversarii objectiones posui, positasque pro meo sapere cum ratione et auctoritate destruxi. Librum autem totum distinxi per dialogum, ut lectoris animus promptior fiat ad intelligendum. In tutandis etiam Christianorum rationibus, nomen quod modo Christianus habeo, posui: in rationibus vero adversarii confutandis, nomen quod ante baptismum habueram, id est Moysen. Librum etiam in titulos duodecim divisi, ut quod lector quisque desiderat, citius in illis inveniat.
 
 ### INCIPIT DIALOGUS PETRI COGNOMENTO ALPHONSI, EX JUDAEO CHRISTIANI ET MOYSI JUDAEI.
 
 
-[0538C] {#pl.157.0538c}
+[538C] {#pl.157.538c}
 INCIPIT DIALOGUS PETRI COGNOMENTO ALPHONSI, EX JUDAEO CHRISTIANI ET MOYSI JUDAEI.
 
 
-[0537D] {#pl.157.0537d}
+[537D] {#pl.157.537d}
 PETRUS. A tenera igitur pueritiae aetate quidam mihi perfectissimus adhaeserat amicus, nomine Moyses, qui a primaeva aetate meus consocius fuerat et condiscipulus. Ad hunc cum pervenisset sermo quod ego paterna lege relicta Christianam delegissem fidem, relicto suae stationis loco, ad me festinus pervenit, in ipso adventu quemdam vultum ferens hominis indignantis, et increpans salutavit me more non amici, sed quasi alieni, et sic exorsus est: Vah, Petre Alfunsi! Multum pertransivit temporis, ex quo ad te venire, te videre, tecum loqui et commorari sollicitus fui, sed meus affectus caruit effectu usque modo, cum te laeto Dei gratia video vultu. Nunc tuam mihi, quaeso, patefacias intentionem, et per quam vel antiquam deserueris, vel novam legem delegeris pandas rationem. Novi enim bene olim to valere in scriptis prophetarum, et verbis nostrorum doctorum a pueritia quoque super omnes coaequaevos tuos legis relatorem fuisse, et si quis adversarius esset, te illi defensionis clypeum opposuisse; Judaeis in synagogis ne a sua unquam fide recederent praedicasse, conscios docuisse, doctos in majus provexisse. Ecce autem nescio quo pacto video commutatum, et a semita rectitudinis alienatum, quod ut meo videtur animo, errore existimo factum. Cui ego: Plebeiorum et imperitorum mos est hominum, ut si quem quidquam contra suam agere viderint consuetudinem, licet id rectum et justissimum permaneat, illorum tamen aestimatione atque judicio, injustitiae et nomen et culpam subeat. Tu vero in philosophiae cunis enutritus, philosophiae uberibus lactatus, qua fronte me potes inculpare, donec ea quae fecerim, justa an injusta valeas probare?
 
 
-[0539A] {#pl.157.0539a}
+[539A] {#pl.157.539a}
 MOYSES. Quoniam duo contraria meo occurrunt animo: unum, quia aestimo te prudentem virum non potuisse recedere ab ea quam tenebas lege, nisi hanc quam suscepisti veraciter cognovisses meliorem; alterum, quia legem quam teneo ego, et tu reliquisti, pro meliori habeo, ideo et quod tu fecisti errorem aestimo, et cui potius parti acquiescam ignoro. Quamobrem peto a te ut hujus dubitationis scrupulum ab animo meo depellas, et uterque in alternae rationis campo discurramus, donec ad hujus rei indaginem perveniam, et an justum sit factum tuum, an injustum cognoscere valeam.
 
 
-[0539B] {#pl.157.0539b}
+[539B] {#pl.157.539b}
 PETRUS. Natura habet hoc humana, ut animo quoquo pacto conturbato, in vero falsoque discernendo discretionis careat oculo. Nunc itaque nisi omnem a pectore tuo perturbationem dimoveris, ut more sapientum et quae justa sunt collaudemus, et quae injusta sine contentione rejiciamus, nostro operi finem nullatenus imposituri, in vacuum verba jactabimus.
 
 
-[0539C] {#pl.157.0539c}
+[539C] {#pl.157.539c}
 MOYSES. Pactionem istam libens suscipio, et ut tu eamdem in te suscipias rogo.
 PETRUS. Ego certe laetus consentio.
 MOYSES. Hoc etiam si placet imploro. Quod si aliquam de Scripturis auctoritatem attuleris, secundum veritatem Hebraicam hoc facere velis. Quod si aliter facias, me non recepturum esse agnoscas. Sed et si ego aliquam, juxta quod apud nos est, tibi adducam, et ut eam volo recipias, et quod verum agnoveris, nullatenus contradicas.
@@ -59,14 +58,14 @@ PETRUS. Et hoc ego certe non abnego, tuo namque ipsius gladio occidere te multum
 MOYSES. Praeterea si quid interciderit aliquando, quod a legum alienum videatur proposito, non te pigeat quaeso, sed de caeteris artibus cum opportunus exigerit locus, interroganti respondere studeto, concedasque volo ut mutua ratione mihi aliquando interrogare, aliquando liceat respondere, aliquando etiam adversari, prout sermo dederit mihi.
 
 
-[0539D] {#pl.157.0539d}
+[539D] {#pl.157.539d}
 PETRUS. Concedo. Jam interrogare tibi liceat, de quacunque re vis sapere, et quavis intentione.
 MOYSES. Concedis tu Moysen filium Amram verum prophetam Israelitici populi, et vere a Deo missum fuisse (Exod. III) , et quidquid ex Dei nomine prophetaverit fideliter enuntiasse et dixisse?
 PETRUS. Concedo utique.
 MOYSES. Concedis quoque omnes post Moysen prophetas pro ejus lege confirmanda venisse; non in aliquo redarguenda?
 
 
-[0540A] {#pl.157.0540a}
+[540A] {#pl.157.540a}
 PETRUS. Et hoc etiam concedo.
 MOYSES. Nec negas legem, quam in praesenti Judaei tenent, et a Moyse scriptam asseverant, eamdem per omnia, sicut Moyses eam scripsit, permanere
 PETRUS. Quomodo, quaeso, negare potero, praecipue cum eadem lex eisdem Moysi verbis, a nostris olim, quibus fidem adhibemus, doctoribus translata, et apud nos scripta habeatur, praeter in quibusdam locis, ubi licet mutentur verba, eadem est tamen sententia?
@@ -74,114 +73,114 @@ MOYSES. Quomodo igitur te video eam esse transgressum, et ab ipsius semitis devi
 PETRUS. Non est ita, sed nunc completam ejus, prout debeo, fidem conservo, et per rectissimas ejus semitas recto gressu procedo.
 
 
-[0540B] {#pl.157.0540b}
+[540B] {#pl.157.540b}
 MOYSES. Ex verbis tuis datur intelligi, ex legis et prophetarum verbis te rectum sensum concipere, Judaeos autem, ejusdem legis cultores, ab ejus recta intentione alienos existere; unde et tuo judicio male videntur intelligere.
 PETRUS. Bene verborum meorum sensum penetrasti.
 MOYSES. Fac igitur me cognoscere in quo tibi videtur Judaeos errasse in legis explanatione, te vero melius intelligere.
 PETRUS. Quomodo video eos solam legis superficiem attendere, et litteram non spiritualiter, sed carnaliter exponere, unde maximo decepti sunt errore.
 
 
-[0540C] {#pl.157.0540c}
+[540C] {#pl.157.540c}
 MOYSES. Quid his verbis significes non satis perpendo, unde ut apertius loquaris exoro.
 PETRUS. Non reminisceris doctorum vestrorum, qui vestram doctrinam, cui lex vestra tota, secundum vos, annititur, scripserunt, quomodo asseverant Deum corpus et formam habere, et ejus ineffabili majestati talia applicant quae nec ulla constant ratione? Quin et de eo tales protulere sententias, quae non aliud nisi verba videntur jocantium in scholis puerorum, vel nentium in plateis mulierum. Item, secundum vestri intellectus capacitatem legem explanantes, vos captivitatem speratis evasuros eo modo quo fieri nequit. Item in captivitatis evasione speratis vos adeo inusitatum fieri miraculum, ut vestros suscitet mortuos, qui terras denuo ut prius incipiant inhabitare. Item vos in captivitate existentes, de omnibus legis praeceptis, etiam secundum vestram explanationem, nihil nisi minimum quid contueor agere. Idipsum autem quod agitis Deo placere, et acceptabile creditis, de eo quod praetermittitis, eum nequaquam vos culpaturum confiditis, omniaque complesse vobis videmini, quod evidenter obtinet maximum locum erroris. Sunt enim alii perplures errores, in quos vos conjecerunt non sanae legis explanationes.
 
 
-[0540D] {#pl.157.0540d}
+[540D] {#pl.157.540d}
 MOYSES. Nimis profunde in nostram inveheris infamiam, et vis opprimere gentem Judaicam. Et verba quidem sunt pauca et levia, sed est in eis multa et gravis sententia. Et si sub uno totam velimus concludere rationem judicio, multaque sub uno comprehendere titulo, cum singula elucidare debeamus, omnibus indiscrete commistis, obscuritatem inferimus. Unde si bonum tibi videtur, singulis rationis sententiis singulos ascribamus titulos, ut, unoquoque alterna sermonis ratione discusso, ad alium ordinatim accedamus, ut sic operi nostro congruum terminum imponamus.
 
 
-[0541A] {#pl.157.0541a}
+[541A] {#pl.157.541a}
 PETRUS. Quod a te bene dictum est perficiatur, et quod digne consulis compleatur. Singulis itaque sententiis titulis suis appositis, de quo prius volueris quaere, quoniam paratus sum respondere.
 
 ### TITULUS PRIMUS. Ostendit quod Judaei verba prophetarum carnaliter intelligunt, et ea falso exponunt.
 TITULUS PRIMUS. Ostendit quod Judaei verba prophetarum carnaliter intelligunt, et ea falso exponunt.
 
 
-[0541B] {#pl.157.0541b}
+[541B] {#pl.157.541b}
 MOYSES. Primum sic instituamus titulum, qui contineat rationes, quibus in nos et in nostros inveheris doctores, quod Deo scilicet corpus et formam ascribimus, et ejus naturae talia adnotamus, quae rationis veritas abhorret. Hanc igitur rem diligenter discutiamus, donec ad ejus indaginem ratione et argumento perveniamus.
 PETRUS. Dictum collaudo.
 MOYSES. In primis itaque mihi volo ostendas, ubi doctores nostri Deum corpus et formam habere dixerunt, et quomodo super hac re locuti fuerunt.
 PETRUS. Si nosse cupis ubi scriptum sit, in prima parte vestrae doctrinae, cujus vocabulum est benedictiones. Si igitur vis scire quomodo dixerunt Deum habere caput et brachia, et in caesarie pixidem gestare ligatam corrigia, ipsiusque corrigiae nodum a postera capitis parte sub cerebro firmatum, intra pixidem vero quatuor esse cartulas, Judaeorum laudes continentes, in summo autem sinistri brachii gestare aliam pixidem, simili modo corrigia ligatam, chartamque ibi esse continentem omnes laudes quae in praedictis quatuor scriptae dicuntur. Concedis haec omnia in eo quem dixi loco hoc modo scripta haberi?
 
 
-[0541C] {#pl.157.0541c}
+[541C] {#pl.157.541c}
 MOYSES. Negare quod est evidens nequeo.
 PETRUS. Quam super hac re, quaeso, habent auctoritatem?
 MOYSES. De pixide quam gestat in caesarie, et de nodo corrigiae, auctoritatem sibi attrahunt, ab eo loco ubi Dominus ait ad Moysen: Videbis posteriora mea, facies enim mea non videbitur (Exod. XXXIII) . Tunc enim Moyses nodum corrigiae vidit. Nodum autem ipsum alicujus pixidis esse necessarium est. De ea autem quam gestat in brachio auctoritatem, profertur ab Isaia dicente: Juravit Dominus in dextra sua, et in brachio fortitudinis suae (Isa. LXII) . Per brachium enim fortitudinis vult intelligi sinistram, in qua illa pixidis virtus continetur.
 
 
-[0541D] {#pl.157.0541d}
+[541D] {#pl.157.541d}
 PETRUS. Ad memoriam me reduxisti. Reminiscor enim me jam hunc perlegisse locum, sed auctoritas haec nullum tibi confert patrocinium. Cum enim lex perhibeat Deum Moysi dixisse: Posteriora mea videbis, et quoniam Deum mentiri non posse constat, ita postea factum, licet Scriptura tacente, non dubitemus, nusquam tamen lex meminit quod Moyses in ejus posterioribus aliquid viderit. Qualiter igitur eum corrigiae nodum, quod sine risu vix dici potest vidisse dicitis? Item, cum per posteriora non solum cervix, sed etiam quaelibet corporis pars convenientius intelligi possit, hoc quod vos cervicem eum vidisse asseritis, non ratione vel legis auctoritate, sed sola probatis voluntate.
 
 
-[0542A] {#pl.157.0542a}
+[542A] {#pl.157.542a}
 MOYSES. Nostri doctores per posteriora cervicem debere intelligi dicunt.
 PETRUS. Secundum vestrae stultae explanationis seriem, quae et Scripturae et rationis juvamine caret, progredi libet. Nam ut Deum cervicem, quod sapienti nefas et videtur, et est, habere concedam, potuit tamen fieri ut Moyses nihil in eo praeter cervicem viderit. Aut si quid aliud vidisse fingamus, potuit videre pileum sive corrigiae nodum, illius scilicet coronae quam vos dicitis angelum, nomine Mitraton, singulis diebus capiti Dei imponere.
 
 
-[0542B] {#pl.157.0542b}
+[542B] {#pl.157.542b}
 MOYSES. Doctores utique nostri, illud quod vidit corrigiae nodum contendunt fuisse: ideoque Deum Moysi cervicem astruunt ostendisse, ut illum videret nodum corrigiae.
 PETRUS. Ita esse ut asseris ad tui destructionem concedamus. Nam ut Moysen illum coronae nodum vidisse mentiamur, cum ejus faciem nullatenus viderit, unde Deum pixidem in anteriori capitis parte gestare probavit?
 
 
-[0542C] {#pl.157.0542c}
+[542C] {#pl.157.542c}
 MOYSES. Quomodo Moyses nodatam corrigiam vidit, pixidem quae illa ligaretur, in capite Dei fuisse doctores intellexerunt.
 PETRUS. Non omnino sanus est hic intellectus, ut Deum aliquid gestare dicamus; potuit tamen illa corrigia ligari cymbalum, aut tintinnabulum aliquod, aut gemma quaevis pretiosa, aut aliquid hujusmodi. Verumtamen ut omnia tibi fatuitatis tollam responsa, hoc ut vis et dicis esse concedam. Sed hoc concesso, unde, quaeso, Moyses intelligere chartas potuit intus contineri, nedum scisse eum dicas quid in eis scriptum haberetur? Sed et quod super haec omnia admiratione dignissimum est, quod in illa charta, ut creditis, nihil aliud scriptum est, nisi versus quos Moyses longe post moriens Israeliticum populum, docendo, ex semetipso eum laudans edidit, et post multa annorum curricula, Salomon Deum adorans composuit de eorum laude; nulla est ratio quare in Dei capite scriptum esse debeat credi.
 
 
-[0542D] {#pl.157.0542d}
+[542D] {#pl.157.542d}
 MOYSES. Quod oculis carneis Moyses non vidit, ex sancti Spiritus revelatione cognovit. De chartarum autem scripturis nulla, fateor, est mihi ratio.
 PETRUS. Gloria Deo. Jam paulisper stultitiae cares responso. Item si concedamus Moysen horum quaedam vidisse, quaedam sancto revelante Spiritu cognovisse, cum nec ipse Moyses usquam scriptum reliquerit, nec ullus post eum propheta prodidit, unde vestris doctoribus tam secretae rei arcanum patuit?
 
 
-[0543A] {#pl.157.0543a}
+[543A] {#pl.157.543a}
 MOYSES. Per veterum successores, ad nostrorum tandem doctorum pervenit notitiam.
 PETRUS. Cum ad tam irrationabilis conclusionis diffugium vestrum deviet argumentum, per antiquorum successiones omne tibi licebit firmare mendacium. Est tamen valde indigne ferendum, quia vestris doctoribus apponitis quod ipsi forsitan nolunt, cum ipsi hoc se non a veterum relatione per Moysen habuisse testentur, sed ipsi in versuum explanatione talia commententur.
 MOYSES. Respondi non ratione recti, sed occasione diffugii.
 PETRUS. Veritatem itaque tenentes vanitatem vitemus, quoniam in rationis exordio sic uterque statuimus.
 
 
-[0543B] {#pl.157.0543b}
+[543B] {#pl.157.543b}
 MOYSES. Dignum judico
 PETRUS. Dic, quaeso, nosti quanta ista narratio verificetur ratione, praeter hoc etiam quod jam dudum nulla constat auctoritate?
 MOYSES. Video quidem in utroque auctoritatis destructionem. Nunc autem a te exigo ut id ostendas per naturae rationem.
 PETRUS. Vos Deum caput, brachia et totam corporis formam habere contenditis. Quod si hoc est, igitur Deum longitudinis et altitudinis dimensionibus constare necesse est fateamini. Si vero his tribus dimensionibus clauditur, sex nempe corporis partibus terminatur, quod est inconveniens, ut suo ostendetur in loco. De corrigia autem quam eum in capite habere dicitis, duo tibi propono. Tua enim corrigia, aut est de ipso, aut aliunde. Si de ipso est, jam Deus a se divisus est; si vero aliunde est, aut Creator, aut creatura est. Si ergo Creator est, ergo duo sunt creatores; si creatura est, jam quaedam creatura major est quadam parte Creatoris, quod inconveniens est. Item, quaero: Hoc quod in capite vel brachio gestat, utrum necessitate aliqua, an sine necessitate illud gestet? Si necessitate gestat, jam Creator indiget creatura, quod aliud est inconveniens. Nunc itaque aperte potes cognoscere quod tibi ostendi ea qua postulabas ratione, scilicet quod de corrigia creditis, quam sit vile.
 
 
-[0543C] {#pl.157.0543c}
+[543C] {#pl.157.543c}
 MOYSES. Teneo.
 
 
-[0543D] {#pl.157.0543d}
+[543D] {#pl.157.543d}
 PETRUS. Iterum vestri doctores in doctrinarum libro asserunt quod Deus in occidente est tantum, auctoritate Esdrae illud confirmantes, dicentis: Exercitus coeli supplicat tibi (II Esdras IX) . Exponentes hoc quod, cum omnes stella in occidentem decidunt, tunc exercitus coeli supplicat Deo, et quoniam haec stellarum supplicatio fit in occidente, ideo Deum in occidente asserunt esse. Haec quam dico est eorum sententia. Qui quanquam a Dei sunt cognomine alieni, si mundi saltem figuram agnoscerent, non de Deo tam indigna sentirent.
 MOYSES. Volo mihi ostendi, si placet, quomodo ex hoc verbo possit perpendi, quod ipsi figuram mundi non agnoverint.
 PETRUS. Quoniam nos orientem non dicimus, nisi locum illum, ubi prius stella apparet, nec occidentem, nisi ubi nostro subtrahitur aspectui.
 
 
-[0544A] {#pl.157.0544a}
+[544A] {#pl.157.544a}
 MOYSES. Nunc obsecro ut orientis et occidentis mihi certum locum ostendas, et hujus rei notitiam subtiliter discutias.
 PETRUS. Quemadmodum rem istam tibi subtiliter monstrari rogasti, te quoque illud subtili decet oculo intueri. Quod hoc modo considera. In quocunque vis loco consiste, et ab eodem lineam rectam ad orientis dirige partem. Quae cum pervenerit ad locum ultra quem visum tendere nequis, locum ipsum tibi orientem esse cognosce. Eodem modo si ab eo in quo consistis loco lineam rectam in occidentem direxeris, cum ad talem pervenerit locum, qui visui tuo terminum ponat, tibi ipsum occidentis constitue locum.
 
 
-[0544B] {#pl.157.0544b}
+[544B] {#pl.157.544b}
 MOYSES. Nunc horam recti ortus, et horam recti occasus mihi monstrari desidero.
 PETRUS. Nascente stella praedictam lineam usque ad ipsum stellae locum protende, et in centro ipsius stellae lineam fige, ita ut media super terram appareat, et media adhuc lateat ipsamque horam ipsius stellae ortum dices. Cum ergo sol tali modo oriri coeperit super terram, illa hora apud astrologos est verus ortus diei. Eodem modo si occidente stella praefatam lineam usque ad eam occidentis partem dirigens summitatem lineae in stellae fixeris centro, ita ut media super terram, et media sub terra consistat, illam horam esse occasum dices. Cumque sol tali modo occiderit, illa hora apud astrologos verus est occasus diei, et initium noctis.
 
 
-[0544C] {#pl.157.0544c}
+[544C] {#pl.157.544c}
 MOYSES. Ex ratione tua talis procedit conclusio, quod cum pars orientalis orbis eadem sit omnibus, locus tamen orientis non idem est omnibus. Itidem quoque, cum occidentalis non idem est omnibus, nec eadem hora ortus, quae est nobis et caeteris gentibus, nec eadem hora occasus est nobis et caeteris gentibus, sed secundum varietatem locorum terrae in longitudine, variatur locus orientis et occidentis, et hora ortus et occasus.
 PETRUS. Laetor te rei capere veritatem.
 MOYSES. Adhuc, quaeso, apertius loquere, et per aliquam similitudinem rem tam subtilem ostende.
 PETRUS. Constituamus ergo solem in primo arietis gradu et in primo puncto gradus, et dicamus quia coepit modo oriri civitati Aren, quae sita est in primo septem climatum terrae, habens nonaginta gradus ad orientem, et totidem ad occidentem, habens etiam nonaginta gradus ad polum aquilonalem, totidemque ad australem. Cum huic, inquam, civitati sol coeperit oriri, quaenam hora erit illi civitati quae sexaginta gradibus distat ab occidente civitatis Aren?
 
 
-[0544D] {#pl.157.0544d}
+[544D] {#pl.157.544d}
 MOYSES. Secundum quod in astrologorum libris reperi scriptum, duae adhuc horae de praecedenti remanent nocte.
 PETRUS. Cum igitur civitati Aren sol occubuerit, quae hora praedictae erit civitati?
 MOYSES. Duae similiter remanent horae de die.
 
 
-[0545A] {#pl.157.0545a}
+[545A] {#pl.157.545a}
 PETRUS. Cum autem sol illi oriri coeperit urbi, quota jam hora est Aren civitati?
 MOYSES. Duabus transactis, tertia inchoat hora.
 PETRUS. Cumque illi urbi sol occubuerit, quota hora erit Aren civitati?
@@ -190,27 +189,27 @@ PETRUS. Si igitur filum rectum ab Aren pertrahas civitate, et perducas summitate
 MOYSES. Minime, sed quanto ab invicem ipsae distant civitates, tanto linearum in utraque parte distabunt summitates, triginta scilicet gradus.
 
 
-[0545B] {#pl.157.0545b}
+[545B] {#pl.157.545b}
 PETRUS. Nunc apertissime tibi patet quoniam loca orientis et occidentis, et horae ortus et occasus non eadem sunt omnibus, sed variantur pro variis terrae longitudinibus.
 MOYSES. Bene tandem intelligo.
 PETRUS. Item cum sol Aren oritur civitati, sic eadem hora apud alteram quam diximus civitatem ab ejusdem civitatis oriente in ejusdem occidentem lineam protendas, quae coeli puncta utriusque ejus summitatis cacumen continget?
 MOYSES. Illa quidem summitas quae vergit ad orientem, primum punctum primi gradus Piscium obtinebit, illa vero quae directa est ad occidentem, primum punctum primi gradus Virginis percutiet.
 
 
-[0545C] {#pl.157.0545c}
+[545C] {#pl.157.545c}
 PETRUS. Rursus si sole Aren civitati occumbente, apud alteram civitatem lineam eo quo diximus modo ad coelum usque utrinque tendamus, utraque summitas ejus quas coeli partes continget?
 MOYSES. Quae ad orientem tenditur, primo puncto primi gradus Virginis; quae vero ad occidentem primo puncto primi gradus Piscium occurrit.
 PETRUS. Iterum autem si sole urbi illi oriente lineas apud Aren civitatem ad ejusdem orientem, et occidentem tendentes usque ad ipsum coelum ducamus, utraque summitas quam coeli partem continget?
 MOYSES. Quae orientem continget, primam particulam primi gradus Tauri percutiet; quae vero occidentem primo puncto primi gradus Scorpionis occurret.
 
 
-[0545D] {#pl.157.0545d}
+[545D] {#pl.157.545d}
 PETRUS. Si autem sole urbi illi occumbente praedictam lineam Aren civitatis praedicto modo ad coeli cardines ducamus, quas ejusdem coeli partes summitas quaeque continget?
 MOYSES. Orientis summitas initium primi gradus Scorpionis, occidentis vero initium primi gradus Tauri continget.
 PETRUS. Nunc cognoscere potes, quia gradus signi qui est in oriente sole Aren civitati apparente, non est idem cum eo qui eadem hora alii civitati apparet. Similiter gradus qui est in occidente sole in Aren occumbente, non est idem cum eo qui eadem hora alii apparet civitati. Sicque omnibus contingit civitatibus, prout una distat ab alia in longitudine.
 
 
-[0546A] {#pl.157.0546a}
+[546A] {#pl.157.546a}
 MOYSES. Cuncta patenter intelligo.
 PETRUS. Nec illa coeli particula, quae hodie in ortu solis quovis terrarum loco in oriente apparet, est eadem quae cras eadem hora eodem terrae loco in eodem apparebit.
 MOYSES. Et hoc lucide patet.
@@ -219,223 +218,223 @@ MOYSES. Quod ratio ostendit negare non valeo.
 PETRUS. Quandoquidem ita esse, ut diximus necessaria constat ratione, et in totius terrae spatio non sunt loca orientis et occidentis aequalia, nec horae ortus et occasus eaedem. Unde necessario sequitur stellas quae quibusdam occidunt, aliis eadem hora oriri, nec in tota coeli sphaera certus est orientis et occidentis locus, sed quotidie variatur per varios gradus, multo minus credi debet orientis et occidentis mutationem coelestibus accidere creaturis, quibus nulla unquam intervenit obscuritas, sed sempiterna indeficientis luminis irradiat claritas, sicut David propheta dicit: Quia tenebrae non obscurabuntur a te, et nox sicut dies illuminabitur: sicut tenebrae ejus ita et lumen ejus (Psal. XXXVIII) ; et Daniel: Ipse, inquit, revelat profunda et abscondita, et novit in tenebris constituta, et lux cum eo semper erit (Dan. II) . Cum etiam nulla in coelo ascensus, vel descensus possit esse localis mutatio, apertissime igitur cuivis patet, quod in coelo nec oriens sit, nec occidens. Quo probato, fatuitas evidens est dicentium, quod Dei locus occidens est ubi stellae supplicant Deo.
 
 
-[0546C] {#pl.157.0546c}
+[546C] {#pl.157.546c}
 MOYSES. Licet manifestis refragari nequeam rationibus, volo tamen mihi, si placet, ostendi quomodo probari possint, vel cognosci longitudines distantium ab invicem civitatum, ut melius cognoscamus diversitates horarum eodem tempore super easdem apparentium.
 PETRUS. Constituamus ergo solem in primo Arietis puncto, et incipiat fieri eclipsis solis apud Aren civitatem, primo puncto septimae diei horae erit utique eadem hora primus Cancri gradus in ipsius Aren oriente. Quod si tunc nosse desideras quota hora fieri incipiat eadem eclipsis, apud aliam quam praediximus civitatem, si diligenter inspicias, primo quintae horae puncto invenies eam ibidem fieri incipere, eodemque momento apparebit primum Geminorum punctum in illius civitatis oriente, unde indubitanter patet triginta longitudinis gradus inter utramque esse civitatem. Et hoc quidem modo ab astrologis invenitur quanta inter duas civitates habeatur longitudo.
 
 
-[0546D] {#pl.157.0546d}
+[546D] {#pl.157.546d}
 MOYSES. Magnae caecitatis velamen de pectore meo educens, veritatis lucernam clarissime infudisti, quare digna a Deo compensetur retributio tibi. Sed quoniam superius dixisse te memini Aren civitatem in medio coeli hemisphaerio sitam, ita ut aequaliter ab omnibus partibus distet, et in primo septem climatum esse positam, volo ut hujus situs descriptionem lucidissime ostendens, ita me facias intelligere, ut videar mihi in eadem urbe consistere. Cum enim dicas Aren in medio terrae positam, significare videris ipsius terrae superficiem esse planam, ex ratione vero orientis et occidentis praemissa significaveras terram rotunditatem habere sphaericam. Omne autem rotundum principio caret ac fine, sed ubicunque principium quaeris vel terminum, ibidem procul dubio invenies et medium.
 
 
-[0547A] {#pl.157.0547a}
+[547A] {#pl.157.547a}
 PETRUS. Considera igitur Aren in tali loco sphaerae terrestris esse, ut et ab aquilonali et ab australi aequaliter polo distet utroque, et per medium ejus quotidie transeant duo prima puncta Arietis et Librae. Habebit igitur ad utrumque polum, nonaginta gradus, eritque ita Aren in prima parte primi climatis, quantum ad longitudinem.
 
 
-[0547B] {#pl.157.0547b}
+[547B] {#pl.157.547b}
 MOYSES. Ex verbis tuis colligitur quod tota pars terrae habitabilis in una tantum parte consistat. Volo itaque nosse quaenam sit illa.
 PETRUS. A medio terrae ad partem septentrionis.
 MOYSES. Geometrica figura hoc mihi monstrari visibiliter cupio quoniam de hac re diversas gentes ex librorum scriptis diversa sensisse non dubito. Quinque etiam zonarum partitione dividunt terram, quarum mediam solis calore perustam, et ideo inhabitabilem dicunt, duas quoque extremas a sole remotissimas prae frigoris immensitate similiter inhabitabiles probant, duas autem medias illius calore et illarum frigore temperatas, solas habitabiles perhibent esse.
 
 
-[0547C] {#pl.157.0547c}
+[547C] {#pl.157.547c}
 PETRUS. Opinio ista visus obstat effectui. Visu enim probamus Aren in medio terrae sitam, et initium Arietis et Librae super eam recta progredi linea, aeremque ibi temperatissimum esse, adeo ut veris, aestatis, autumni, et hiemis, semper ibi fere tempus sit aequale, ibi aromaticae species pulchri coloris et melliflui nascuntur saporis. Corpora quoque hominum non macilenta ibi sunt nimis aut pinguia, sed mediocris succi discretione decora. Temporis quoque temperies hominum corpora sibi consona reddit, et pecora, quia ineffabili pollent sapientia et naturali justitia. Quomodo igitur quisquam dicere praesumat locum super quem sol recta praeterit linea inhabitabilem esse? Potius totum terrae habitabile spatium existit continuum a praedicto loco usque ad septentrionalem globum, quod antiqui in septem diviserunt partes, quas septem climata vocaverunt, secundum numerum septem planetarum. Primum ex illis est in media linea, ubi Aren civitas est condita, septimum autem septentrionalis orbis tenet extremum, reliqua vero medium continent spacium. Nullus est inhabitabilis locus, nisi ubi vel multarum arenarum siccitas cum aqua modica, vel montium asperitas aratri non patitur onera. Haec omnia autem oculis subjecta figura demonstrat:
 
 
-[0548A] {#pl.157.0548a}
+[548A] {#pl.157.548a}
 Extremitas septentrionalis inhabitalis frigore ostendens, meo satisfecisti desiderio. Rogo itaque mihi ostendas, quare vel illa pars terrae quae est ultra Aren ad meridiem non incolatur, prout ista quae est citra ad septentrionem, ut ista Aren sit in medio habitabilis regionis, vel quare pars illa quae est ultra, non est habitabilis, et illa quae citra est versus aquilonem inhabitabilis.
 
 
-[0548B] {#pl.157.0548b}
+[548B] {#pl.157.548b}
 PETRUS. Quoniam centrum circuli solis est extra centrum circuli terrae a septentrionis parte, unde cum sol ad sex meridianae plagae signa, quae sunt a Libra ad Arietem descenderit, quia tunc terrae propior est, vicinitate caloris terram exurens, omnium rerum infecundam et omnino sterilem reddit, ideoque inhabitabilis existit. A primo igitur climate usque ad septentrionem habitabile remansit spatium climatibus septem distinctum. Quidquid autem a septimo climate, cum sol inde ad sex meridianae partis signa declinat, totius caloris expers remanet abundatque imbrium, nubium et frigoris superfluitate, unde et omnis animalis caret habitatione. Quomodo autem centrum circuli solis extra centrum circuli terrae sit, a parte septentrionis, oculis subjecta aperte demonstrat descriptio:
 
 
-[0549A] {#pl.157.0549a}
+[549A] {#pl.157.549a}
 MOYSES. Rem hactenus ignoratam brevi, sed luculenta mihi, gratias ago, demonstrasti ratione, satisque illis responsum esse video, qui aliter aliquatenus de terrae sentiunt divisione.
 PETRUS. Expleto Dei nutu praesenti sermone, ad propositum libet redire.
 MOYSES. Dignum censeo.
 PETRUS. Vestri doctores in doctrinae libro tertio, Deum in loco esse asserunt sex partibus terminato, affirmantes testimonio hoc Danielis qui ait: Cum egrederer ecce princeps Graecorum ingressus est (Dan. X) . Concipiunt enim ex hoc quia in loco tali est Deus, ubi introitus sit et exitus. Quod si ita est, patet ergo quia in loco consistat sex partibus terminato. Si vero terminato circumscribitur loco, tunc aliquis locus vacuus est a Deo. Quod si est, quomodo scit quid fit in alio loco ubi ipse non est, aut quomodo operatur in eo?
 
 
-[0549B] {#pl.157.0549b}
+[549B] {#pl.157.549b}
 MOYSES. Potest quippe sapientiam talem et voluntatem habere, ut quod alibi est et per sapientiam norit, et per voluntatem operetur.
 PETRUS. Volo igitur mihi respondeas, utrum illa sapientia atque voluntas sint in eo et cum ipso semper, an extra illum, et sic quoque sine ipso. Si enim dicas quod in eo sint, et non extra illum, idem de eis proveniet quod de ipso, quia non in omni erit loco. Quomodo ergo scire potest quid alibi sit aut operari? Si vero dicas extra illum esse et omnem locum implere, tunc ab illo sunt diversae. Sciunt enim aliquid quod nescit ipse, et operantur per se quod non operatur ipse. Igitur ipsae creatrices, et non indiget mundus Deo.
 
 
-[0549C] {#pl.157.0549c}
+[549C] {#pl.157.549c}
 MOYSES. Possunt quidem in eo esse, et in omnem locum sciendo et operando emicare, ut sol cum in uno consistat loco, radios tamen usquequaque calefaciendo diffundit, et illuminando.
 PETRUS. Si ita est, sequitur ergo quod illa sapientia atque voluntas non aequaliter ubique consistant. Quidquid enim ita diffunditur, non eamdem vim in ultimo quam in suo habet principio, quod minime convenit Deo. Quoniam quidem autem terminum Deo imponere audetis, utinam vel simplum crederetis et non corporea ei accidentia ascriberetis!
 MOYSES. Quomodo nos hoc credere dicis?
 
 
-[0549D] {#pl.157.0549d}
+[549D] {#pl.157.549d}
 PETRUS. Dicitis siquidem eum singulis diebus semel in die irasci, afferentes in medium testimonium David, dicentis: Fortis irascitur quotidie (Psal. VII) . Prima etiam hora diei eum irasci asseritis, causam hujus irae esse dicentes, quod in illa hora reges iniquitatis exsurgentes, diademata sibi imponunt, et solem adorant. Videsne quam absurdus sit sermo iste et quoniam fatui sint qui haec protulerunt, cum irae discretionem prorsus ignorent, quam si nossent, non hoc de Deo sentirent.
 MOYSES. Quid igitur iram censes esse?
 PETRUS. Ira est quando audito aliquo quod displiceat verbo colera rubea, id est, fel fervet, et super hepatem diffunditur, et sanguini commiscetur. Inde siquidem homo calescit, et in facie pallescit. Hoc autem nulli convenit rei, nisi quae ex quatuor componitur elementis. Deus autem talibus non subjacet lineamentis.
 
 
-[0550A] {#pl.157.0550a}
+[550A] {#pl.157.550a}
 MOYSES. Veritati contradicere nequeo.
 PETRUS. Non minus hoc etiam illud abhorrendum est quod dicunt eum de tali re irasci, de qua se non possit ulcisci. Quod si posset, ira profecto ejus quiesceret. Aiunt praeterea quod ipsius horae qua irascitur punctum nemo noverit unquam, nisi Balaam filius Beor. In hoc autem verbo vobis ipsis contrarii estis, cum ex una parte Moyses eum vocet ariolum (Num. XXII) , vos etiam vocetis iniquum, ex altera vero parte eum prudentiorem Moyse esse significetis, quia punctum horae noverit quod Moysen latuit. Licetque hoc magna dictum sit admiratione, vilescit tamen majoris fatuitatis comparatione, qua dicitis gallum irrationale animal ipsius horae punctum quotidie scire. Concedisne haec omnia eos ita dixisse?
 
 
-[0550B] {#pl.157.0550b}
+[550B] {#pl.157.550b}
 MOYSES. Etsi velim negare nequeo.
 PETRUS. Nec hoc sufficit eis de Deo dicere, sed eum etiam quotidie semel in die plorare, et ab ejus oculis duas prodeuntes lacrymas in magnum mare dicunt concidere, et has fulgorem esse affirmant illum qui tempore nocturno de stellis videtur cadere. Haec autem ratio, Deum ex quatuor elementis ostendit compositum esse. Neque enim fiunt lacrymae nisi ex humiditatis abundantia descendentis de capite. Si vero ita est, ergo elementa sunt Dei materia. Omnis autem materia prior est et simplicior forma. Ergo et haec priora et simplicioria Deo sunt, quod nefas est credere. Itaque si Deus talis est ut dicitis esse, cum nec cibo fruatur nec potu, et quotidie duas ex se emittat lacrymas, necesse est eum decrescere, nisi forte de aquis quae super coelo sunt jugiter bibat. Ex verbis quoque eorum colligitur quia ignorent quid ille sit fulgor.
 
 
-[0550C] {#pl.157.0550c}
+[550C] {#pl.157.550c}
 MOYSES. Quid tu de illo sentias fulgore desidero nosse.
 PETRUS. Fumosus quidam vapor de terra consurgit nimium siccus, unde et locum nubium transit, perveniens ad locum ubi non multus est calor, quoniam remotus est a motu firmamenti. Quo cum pervenerit, et jam multus in loco uno coierit, ipsius loci calore licet exiguo paulatim crematur, et crematus evanescit, et id est quod per aerem discursitare videmus.
 
 
-[0550D] {#pl.157.0550d}
+[550D] {#pl.157.550d}
 MOYSES. Quoniam per te non intermisse doctior fio, non immerito sine intermissione gratias ago.
 PETRUS. Fletus quoque ipsius quem Deo indigne ascribunt, Judaeorum captivitatem causam esse dicunt; quin etiam propter dolorem eum ter in die ut leonem rugire asserunt, et propter id coelum pulsare pedibus more calcantium in torculari, more etiam columbae quemdam susurri sonitum dare, et quaque vice caput movere, et dolentis dicere voce: Heu mihi, heu mihi! ut quid domum meam in desertum redegi, et templum meum cremavi, et filios meos in gentes transtuli? Heu patri qui transtulit filios suos! et heu filiis qui translati sunt de mensa patris sui! Dicunt etiam quod quidam doctorum vestrorum hanc audierit vocem in quodam loco rumoso. Praeterea quod tanquam parturientis invicem collidat pedes, et more dolentis manibus plaudat, et quia quotidie orat, ut misericordia ejus sit super iram ejus, et ut eat in populo suo in misericordia. Dic, o Moyses, cum Deus oret, quem, quaeso, adorat? Se ipsum an alium? Si alium, is quem adorat potentior est eo. Si seipsum adorat aut potens est ejus propter quod orat, aut impotens. Si impotens est, frustra se adorat, si vero potens, aut vult id pro quo orat, aut non vult. Si non vult, pro nihil orat. Si autem vult, non est necesse orare. Vides igitur, o Moyses, quam omnino sit gens haec aliena a cognitione divina? Si vero verum est Deum pro vobis plorare, ut leonem rugire, coelum pedibus pulsare, more columbae gemere, caput movere, et prae nimio dolore heu mihi clamare, ipsum praeterea prae dolore pedes collidere, manibus plaudere, et quotidie ut vestri misereatur orare, quid ergo vestram ne liberemini impedit captivitatem? An a vobis, an ab ipso procedit haec mora? Sic enim ab ipso eum ad complendam voluntatem suam minus esse potentem ostenditis cum aliquid volentem complere nec valentem, puerili more eum plorare astruitis. Si igitur nunc impotens est, dicite utrum in futuro potestatem habiturus sit an non? Si unquam habiturus est, igitur et vester et illius dolor fine carebit, vestraque oratio est vacua, et spes nulla. Si vero posse habiturus est, aut illud nondum habuit, sed in praefixo et certo habiturus est tempore quod, cum habebit, vos de captivitate liberabit, aut jam habuit, sed quorumdam interventu accidentium amisit, quibus iterum quandoque remotis, et illud recuperatus est, et de captivitate vos educet. Si vero habiturus est tempore certo, restat vobis dicere quid sit quod modo eum prohibet habere, scilicet utrum hoc paucitati imputetis annorum ejus, an debilitati membrorum, an obstaculo cujuslibet rei, a qua nequeat defendi. Hoc autem credere de Deo nefas est. Legimus enim in Scripturis sacris, quibus vos nobiscum fidem adhibetis, Deum antiquis temporibus majora miracula fecisse quam si vos de captivitate liberaret, veluti cum decem plagis Aegyptum percussit (Exod. VII, VIII) , et inde vos in manu valida eduxit, et Rubrum mare divisit, in quod Pharaonem cum exercitu suo demersit (Exod. XIV) , manna quoque et coturnicibus de coelo in deserto pavit (Psal LXXVII; Exod. XVI; Num. XI) , aquas etiam Jordanis in loco uno montis instar constituit (Josue III) , solem et lunam Josue precibus fixit (Josue X) , de exercitu Sennacherib centum octoginta quinque millia nocte una occidi fecit (IV Reg. XIX; Eccli. XLVIII) . In diebus Ezechiae solem gradibus quindecim reverti praecepit (IV Reg. XX) . Danielem de lacu leonum liberavit (Dan. XVI) . Ananiam, Misaelem et Azariam de igne (Dan. III) , et vos de Babylonis captivitate liberavit (I Esdrae VII) , et multa alia quae enumerare longum est miracula fecit. Non ergo dicere potestis quod antiquis diebus potens non fuerit. Si autem eum potentem quidem fuisse, ut aequum est, concedatis, sed aliorum interventu accidentium, eum impotentem factum dicatis, post quorum abscessum eum posse suum recuperaturum credatis, alterum horum necesse est fateamini; illa accidentia aut ex eo et in eo fuisse; ut infirmitas accidens homini, donec convalescat, ab effectu cohibet voluntatis; aut ei ab alio esse illata, ut captivitas cuilibet a rege illata suae voluntatis eum potestate privat, donec libertate succedente recedat. Quod si ex eo et in eo fuisse dicatis, Deum ergo corpus habere dicitis, quod contrariorum susceptibile sit, quod de Deo sentire non convenit. Si vero ei ab alio illata dicitis, illum qui intulit Deo potentiorem esse ostenditis, quod non minus est inconveniens. Si autem vos ipsos vestrae esse captivitatis causam dicatis, quasi melius modo in captivitate quam olim in libertate vos habeatis cuivis patet esse mendacium, quia nunquam captivitas libertati est comparabilis. Si vero non hac intentione vestram libertatem remoramini, sed eo volente vos liberare, vos per pertinaciam ejus voluntati obsistitis, scilicet ut quia ille vos in captivitatem conjecit, vos econtrario plus quam ipse velit in ipsa captivitate perduretis, deberet utique vestrae satisfacere voluntati, et non seipsum assidue tanto moerore deprimere, aut vos ei parcere deceret nec tantum facere contristari. Sed hoc stare nullatenus potest, cum eum quotidie ut vos de captivitate eripiat oretis. Oro itaque te, Moyses, ut tantae circuitionis ambages a pectore meo excludas.
 
 
-[0552C] {#pl.157.0552c}
+[552C] {#pl.157.552c}
 MOYSES. Nihil horum quae tu enumerasti nostram impedit captivitatem, sed Deum semper et omnipotentem fuisse et esse fatemur, nec nos captivitatem evadere velle negamus, sed Deum captivitati nostrae certum terminum praefixisse, et donec illud quod constituit, juravit et firmavit tempus adveniat, nos nullo modo liberari posse dicimus.
 PETRUS. In hoc verbo inscitiam Deo ascribitis cum eum tale statuisse dicatis atque jurasse, quod postea eum jurasse et firmasse poeniteat, cujus rei signum est quod tot modis jugiter pro vobis affligitur, quod si praescisset, non antea statuisset. Insipiens ergo secundum vos fuit. Quod cum apud vos constet, indulgere utique ei debetis, nec precibus eum inquietare assiduis, quanto enim frequentius oratis, tanto magis ejus dolorem innovatis, et quo magis ab oratione cessando eum non inquietaveritis, tanto magis eum consolari permittetis. Sed dic precor, o Moyses, dic, inquam, debet quisquam hujusmodi credere doctoribus, et fidem eorum accommodare tractatibus?
 
 
-[0552D] {#pl.157.0552d}
+[552D] {#pl.157.552d}
 MOYSES. Cum ipsi dicta sua prophetarum confirment auctoritate, quare tam graviter in eos inveheris, et in prophetas nihil dicis? An nescis prophetas dixisse Deum caput, oculos, nares, manus, brachia et universa corporis lineamenta habere? Ipsi etiam dixerunt singulis diebus irasci, et ut leonem rugire, et multa alia quae illorum probantur auctoritate.
 
 
-[0553A] {#pl.157.0553a}
+[553A] {#pl.157.553a}
 PETRUS. Obscura sunt prophetarum dicta, nec omnibus satis aperta. Ob hoc etiam cum in prophetis talia invenimus quae secundum litteram accipientes a rationis tramite exorbitemus, ea allegorice interpretamur, ut ad rectitudinis semitam reducamus. Necessitas enim cogit nos sic agere, eo quod aliter non potest litterae ratio stare. Vestri autem doctores non cognoverunt, ut oportuit, Deum, ideo dicta prophetarum superficie tenus exponentes in eum erraverunt. Ergo ego propter hoc et propter multa hujus similia dixi me superius dicta prophetarum, prout sanus exigit sensus, intelligere.
 
 
-[0553B] {#pl.157.0553b}
+[553B] {#pl.157.553b}
 MOYSES. Nunc mihi volo locum ostendi quem necesse sit nos allegorice intelligere, eo quod ad litteram expositus non possit stare, ut quod dicis verum pateat esse.
 PETRUS. Quod quaeris ostendam. Moyses enim ad Pharaonem: Locusta, inquit, operiet oculum omnis terrae (Exod. X) . Nunquid enim terra oculum habet? Item, idem de filiis Core: Aperiens, inquit, terra os suum, devoravit illos (Num. XVI) . Nunquid autem terra os habet? Item, in libro Judicum ait Gaal ad Zebul: Ecce populus de umbilico terrae descendit (Judic. IX) . Sed nunquid terra umbilicum habet? Iterum Isaias dicit: De ala terrae laudes audivimus (Isa. XXIV) . Nunquid terra alam habet? David quoque ait: Exsultabunt campi et omnia quae in eis sunt (Psal. XCV) . Item idem: Flumina plaudent manibus, montes exsultabunt (Psal. XCVII) . Nunquid autem campi gaudere, flumina manus habere, vel montes possunt exsultare? Salomon quoque ait: Aves coeli portabunt verbum tuum, et qui habet pennas annuntiabit sententiam (Eccle. X) . Nunquid vel avis verbum dicere, vel habens pennas aliquid potest nuntiare? Habacuc quoque propheta ait: Lapis de pariete clamabit, et lignum quod inter juncturas aedificiorum est respondebit (Habac. II) . Num vel lapis clamare, vel lignum potest respondere?
 
 
-[0553C] {#pl.157.0553c}
+[553C] {#pl.157.553c}
 MOYSES. Verum quidem quod dicis fateor esse, in plerisque locis sensum allegoricum necessarium esse, tamen quod de corporeis Dei lineamentis dixerunt prophetae, si secundum litteram exponatur, nescio quare absurdum dixeris esse.
 
 
-[0553D] {#pl.157.0553d}
+[553D] {#pl.157.553d}
 PETRUS. Corporea accidentia quae Deo ascribitis, non nisi corporeae substantiae et rei imaginariae congruunt. Deum autem hujusmodi esse, indecens est credere. Non igitur convenit quae de Deo tanquam corporeo dicta sunt ad litteram solam exponere. Si enim quis hoc sentiat, et Scripturae pariter et rationi contrarius exstat.
 MOYSES. Volo ostendas quare quis ita accipiens sit Scripturae contrarius.
 PETRUS. Quoniam Deum imaginem aut similitudinem ullam habere dicamus, multis prophetarum auctoritatibus contraimus. Moyses enim dicit filiis Israel: Custodite sollicite animas vestras. Non vidistis similitudinem aliquam in die qua locutus est vobis Dominus in Horeb de medio ignis, ne forte decepti faciatis vobis sculptam similitudinem aut imaginem viri vel feminae, similitudinem omnium jumentorum quae sunt super terram, vel avium sub coelo volantium, aut reptilium quae moventur in terra, sive piscium qui subter morantur in aquis (Deut. IV) . Cumque eis prohibuisset ne Deum compositis corporibus assimilarent, veritus etiam ne forte eum simplicibus corporibus conformarent, adjunxit: Ne forte elevatis oculis ad coelum, videas solem ac lunam, et omnia astra coeli, et errore deceptus adores ea, et colas quae creavit Dominus Deus cunctis gentibus quae sub coelo sunt (ibid.) . Nec reputes Moysen haec populo praecipientem metuisse quod praedictorum corporum figuras vel imagines adorarent, cum creaturas esse non dubitarent, sed hoc potius timuit, ne Deum imaginem alicujus horum habere crederent, et ideo pro eo hujusmodi factas similitudines adorarent.
 
 
-[0554B] {#pl.157.0554b}
+[554B] {#pl.157.554b}
 MOYSES. Subtilis admodum est ista sententia, nec sensu cujuslibet pervia, unde adhuc aliqua patentior est mihi necessaria.
 PETRUS. Isaias propheta ait: Cui assimilastis me, et aequastis, dicit Sanctus? (Isa. XL.) Et rursus: Cui similem fecistis Deum, aut quam imaginem ponetis ei? (Ibid.) Et iterum: Cui assimilastis et adaequastis et comparastis me, et fecistis similem? (Ibid.) David quoque verba Deum non esse localem comprobant, ut per hoc consequenter eumdem corporeum non esse innuant. Ait enim: Quo ibo a spiritu tuo, et quo a facie tua fugiam? Si ascendero in coelum tu illic es, si descendero in infernum, ades. Si sumpsero pennas meas diluculo, et habitavero in extremis maris, etenim illuc manus tua deducet me, et tenebit me dextera tua (Psal. CXXXVIII) . Salomon quoque idem sentiens dicit: Ergone putandum est quod vere Deus habitet super terram? Si enim coelum et coeli coelorum te capere non possunt, quanto minus domus haec quam aedificari? (II Par. II.) Et alibi: In omni loco oculi Domini contemplantur bonos et malos (II Par. XVI) . Et Jeremias: Si occultabitur vir in absconditis, et ego non videbo eum, dicit Dominus? Nunquid non coelum et terram ego impleo, dicit Dominus? (Jer. XXIII.) Nunc liquido advertere potes quoniam si Deum corpus et omnia corporis membra habere dicentes, Scripturas quarum hoc auctoritate volumus probare, superficie tenus exponamus, omnibus supradictis testimoniis contraimus.
 
 
-[0554D] {#pl.157.0554d}
+[554D] {#pl.157.554d}
 MOYSES. Quia sensus meus quantum Scripturis sit contrarius video, quantum et a ratione deviet, secundum promissum audire desidero.
 PETRUS. In magnae rationis palatio accubituri ipsius palatii solum quibusdam sententiarum floribus sternamus, ut post delectabilius in eo ratiocinaturi sedeamus. Illaeque sententiae erunt nobis quidam gradus ad comprobandum quod Deus sit, et ad cognoscendum quid sit. Prius enim debemus probare Deum esse, et post ostendere nihil illi simile esse. Quaedam enim pars hominum et Deum esse negant, et mundum ab aeterno ac sine Creatore fuisse confirmant. Quae nos necessitas cogit ut prius Deum esse qui mundum creavit monstremus.
 
 
-[0555A] {#pl.157.0555a}
+[555A] {#pl.157.555a}
 MOYSES. Quare hoc in praedictis de Scripturis loquens minime fecisti, ut prius Deum esse ostenderes?
 PETRUS. Qui Scripturis fidem accommodant, Deum esse non negant, ideoque non necesse fuit probare hoc Scripturae credentibus, sed tantummodo nulli scripto credentibus.
 MOYSES. Cum Deum esse per Scripturas nolis probare, ipseque nullo sensu corporeo sit comprehensibilis, multum audire me juvat qua ratione philosophica comprobari valeat.
 
 
-[0555B] {#pl.157.0555b}
+[555B] {#pl.157.555b}
 PETRUS. Si mundum cum omnibus quae in eo sunt creatum esse monstravero, tunc Deum qui interpretatur Creator necessario esse concludam.
 MOYSES. Et quomodo hoc probare poteris?
 PETRUS. Sapere tribus modis dicitur. Aliud enim est quod aliquod corporeo sensu percipitur, aliud quod necessaria ratione tantum cognoscitur, aliud quod per aliarum rerum similitudinem invenitur. Illud quod aliquo sensu percipitur, nullo alio argumento comprobari potest, ut aliquis a nativitate caecus nullo alio modo nisi solo auditu colorum varietates distinguere potest, auditusque non ex toto satisfacit animo ejus, et sic de caeteris sensibus corporeis. Quod vero necessaria cognoscitur ratione, tale est velut cum dicimus aliquod corpus eodem momento moveri, et stare non posse; aut est et non est de nulla re veraciter praedicare posse. Illud autem quod per similitudinem percipitur, tale est ut sicubi vocem audieris, ibi aliquid vocale esse intelligis, quamvis minime videas, vel cum ubilibet fumum conspexeris, illic ignem et si non videas esse cognoscis. Itidem si vas aliquod factum conspicimus, factorem ejus aliquem fuisse pro certo scimus (Rom. I) , etsi non videmus. Itaque mundum prius creatum esse debemus probare, ut ita constet aliquem ejus Creatorem fuisse. Cumque mundi Creatorem probaverimus, consequenter quod ipse Creator nullam habeat similitudinem ratione ostendemus.
 
 
-[0555D] {#pl.157.0555d}
+[555D] {#pl.157.555d}
 MOYSES. Dignum est me sermonibus tuis benedicere, a quibus tantum me credo fructum suscipere. Promissum igitur comple, jamque palatium quibus dixisti floribus sterne.
 PETRUS. In hoc vero philosophi omnes consentiunt quod principium rerum est perfecta sapientia, lumen praeclarum, substantia substantiarum, argumentum rerum universarum; post hoc est mundus animae universalis, post illum vero materia. Haec autem duo, universalis scilicet anima atque materia, simplicia sunt, et omnium creaturarum prima, totiusque rei compositae origo et causa, de quibus gradatim factum est firmamentum, cum omnibus quas possidet formis et imaginibus.
 MOYSES. Ex verbis tuis datur intelligi, firmamentum cum omnibus quae in eo sunt esse compositum. In plerisque autem locis reperi scriptum quidquid infra circulum lunae est esse compositum, quidquid autem supra simplum.
 
 
-[0556A] {#pl.157.0556a}
+[556A] {#pl.157.556a}
 PETRUS. Firmamentum quidem cum omnibus quae continet in rei veritate est compositum, sed respectu eorum quae circulo subjacent lunae dicitur simplum. Sic enim est in omnibus rebus, ut aliquid respectu ejus de quo factum est dicatur compositum, respectu vero ejus quod de eo fit, simplum. Eodem modo quidquid supra lunam est ad ea quae sub luna sunt simplum est, quod de eo facta sunt. Ad materiam vero compositum, quoniam de ea est factum.
 MOYSES. Apertius intelligere volo quomodo firmamentum, cum una sit substantia, dicatur compositum.
 
 
-[0556B] {#pl.157.0556b}
+[556B] {#pl.157.556b}
 PETRUS. Omne corpus est compositum, omne autem compositum aut est substantiale aut partitiale: substantiale, veluti cum una substantia alii jungitur; partitiale, cum unius substantiae partes conjunguntur. Substantia vero jungitur, ut caput ex ossibus, carne et venis insimul junctis componitur, velut janua ex ligno et ferro composita. Sic omne quod diversarum substantiarum conjunctione perficitur, substantiale compositum dicitur. Partitialis autem compositi subtilior est compositio. Quod patet per hoc quia omne corpus, quod longitudinem, latitudinem et altitudinem habens, diverso non jungitur corpori, solius suae substantiae componitur partibus, ut si argenti partes multae junguntur, donec aliquid ponderosum ac solidum reddant. Hoc autem compositum superiori simplicius est. Illud vero ex toto dicitur simplum, quod hujus utriusque compositionis est expers. Et quoniam firmamentum est corpus, tribus constans dimensionibus, vere quidem est compositum.
 
 
-[0556C] {#pl.157.0556c}
+[556C] {#pl.157.556c}
 MOYSES. Rationem nosse desidero, quomodo omne corpus longitudine, latitudine et altitudine constans compositum sit.
 PETRUS. Omne corpus cujus natura in aliquam partem est mobilis, non movetur in eamdem partem nisi per naturam suam. Notum est autem quod pars illa ad aliquam movetur per naturam, illa est ejus naturalis locus. Cumque ita sit, impossibile est ut ullam dimensionem habeat ad aliam partem, quae sit contraria naturali ejus loco. Quod si inventum fuerit ad aliam partem aliquam habere dimensionem, aliquid horum duorum est causa quare id faciat, scilicet vel quia extrinsecus est compositum, ut paries ex superpositione lapidum junctus, vel intrinsecus, ut arboris partes ab intimo prodeuntes, sese hac illacque diffundunt, et aliquam dimensionem recipiunt. His datur intelligi quod quidquid aliquam habet dimensionem, ad aliam partem, quae naturali sui motus parti contraria est, compositum esse. Ergo et firmamentum, quamvis una substantia sit, compositum est.
 
 
-[0556D] {#pl.157.0556d}
+[556D] {#pl.157.556d}
 MOYSES. Ratio jam firmamentum, cum omnibus quae possidet, perdocuit esse compositum. Quomodo autem in eo anima universalis et materia inveniri possit, quomodo ipsa sint simpla nescio.
 
 
-[0557A] {#pl.157.0557a}
+[557A] {#pl.157.557a}
 PETRUS. Quomodo firmamentum probatum est esse compositum, necessario concluditur aliquam esse materiam de qua compositum sit, ut lectus, cujus est materia lignum, vel cultellus, cujus est materia ferrum. Hanc autem materiam firmamento simpliorem esse necesse est, quemadmodum lignum lecto, et ferrum cultello simplius est. Et quoniam omnis materia ipso quod de ea factum est simplior est, nec habet in se formam vel imaginem sui compositi, patet firmamenti materiam nullam corpoream in se formam habere, et ideo omnino simplam esse. Quod si dicamus in ea aliquid compositum esse, aliam esse materiam de qua composita sit esse necesse est, quae et simplior sit. Sed et illam dicentes compositam, aliam fatebimur simpliorem habere materiam, et sic in infinitum. Quod ut vitemus, necesse est ut materiam illam simplam esse fateamur. Ecce probatum satis est in firmamento materiam, et ipsam simplam esse. Animam autem in eodem taliter inveniemus, quia scilicet formae illae quibus ipsa materia est informata, non propter solum corporis complementum factae sunt. Formae enim duobus modis dicuntur. Aliae enim solum corporis ostendunt terminum, ut triangulatio vel rotunditas, vel quaelibet alia figura; in lapide ad nihil aliud valent, nisi quod ipsius corporis figuram efficiunt. Aliae vero et corpus informant et ad quamdam utilitatem natura cogente habiles factae videntur, ut auris forma ad audiendum, oculi ad videndum, et singulae aliorum membrorum formae aptae sunt ad suum officium. Item forma cultelli ad incidendum, serrae ad serrandum, rastri quoque habilis est ad fodiendum. Et quoniam materia varias in se quas nunquam habuerat noviter formas suscepit, constat quia eas non ex se, sed alterius rei adjunctione quae et potior et simplior sit habuit, quae in se diversas et formas et imagines fecit, maxime cum nulla necessitas esset, ut tales in ea fierent formae vel imagines. Sed hoc magis ex desiderio factum est animae: quae voluit commisceri tali rei cui nunquam fuerat commista simul et conglutinata, ex nova commistione novis est materia formis informata. Quoniam igitur firmamentum cum omnibus quae possidet compositum secundum philosophos non dubitatur, necesse est ut principium habere credatur. Omne enim compositum aliquod habet principium. Hoc igitur modo patet mundum esse creatum. Omne autem compositum necesse est compositorem habere. Neque enim aliquid se ipsum potest componere, eodemque modo omne creatum creatorem habere necesse est. Nihil enim seipsum potest creare. Creatorem igitur mundi qui Deus dicitur esse necesse est.
 
 
-[0557D] {#pl.157.0557d}
+[557D] {#pl.157.557d}
 MOYSES. Adversarius igitur insistere poterit, dicens compositorem istum vim universalis animae esse, quae scilicet vis natura vocatur. Quae, inquam, anima materiae juncta, firmamentum et omnia quae sunt in eo composuit et nullus alius rerum compositor aut creator est.
 
 
-[0558A] {#pl.157.0558a}
+[558A] {#pl.157.558a}
 PETRUS. Quod dicis, stare non potest. Quoniam enim videmus formas quibus materia informata est, varias et ad varios usus habiles esse, naturam ipsam, cujus admistione et potentia factae sunt formae, constat non omnino laxum sed restrictum quodammodo posse habere. Sed hanc restrictam naturam restrictorem aliquem, qui tamen a nullo restringatur habere necesse est.
 MOYSES. Restrictorem istum animam ipsam esse respondeo, quae vim suam, prout libuit, sibi restrinxit.
 PETRUS. Opera talia esse animae non possunt, sed talis factoris, qui per se perfectus sit sapientia. Anima autem perfectam non Labet sapientiam.
 
 
-[0558B] {#pl.157.0558b}
+[558B] {#pl.157.558b}
 MOYSES. Qua ratione potes monstrare quod anima perfectam non habet sapientiam?
 PETRUS. Quia ex quo anima commista est materiae, et materia est animae incorporata, nunquam postea dolorum vicissitudine et voluptatum caruit anima. Nulla quippe voluptas oritur, nisi dolor praecesserit, ut nemo unquam delectatur bibendo, nisi prius doluerit sitiendo, nemo delectatur comestione, nisi praecesserit dolor in fame, aut etiam in requie, nisi ante doluerit ex labore. Sed et sic in cunctis affectibus. Ratio autem corporea se contagione denudans, et se ipsam puram considerans, perpendit illud quod nihil sentit melius et dignius esse eo quod tot diversarum passionum accidentibus non subjacet. Constat igitur animam non perfectam habere sapientiam. Alia item de eadem re potest dari ratio, quod scilicet anima, cum rationem exuit, statim luxuriam, furta, homicidia, et caetera diligit vitia, quae perfectae rationis exsecratur sapientia; unde iterum evidens est imperfectam esse animae sapientiam. Probatum igitur satis est illis qui Scripturis non credunt, alium esse factorem, cujus per se perfecta sit sapientia, sicut patet per rationem nobis ab eo attributam opera animae sine ipsa ratione esse vitiosa et quodammodo turpia. Consequitur ergo illum per quem rationem accepimus, non animam, sed alium esse, quoniam fieri nequit ut is qui rem aliquam abhorret, vel exsecratur, eam facere velit. Sequitur quoque ex hoc animam imperfectae, datorem vero rationis perfectae esse sapientiae. Cumque ratio operetur in anima, necessario dator rationis factor est animae. Quod cum sit, et anima, ut superius probatum est, in materia omnia composita formaverit, concludi indubitanter potest quod qui rationem dedit, et omnia fecit, et omnium causa existit. Et haec quidem de anima sententia, utique est philosophica. Dicunt enim philosophi quod rationalis anima procedit de universali. Judaei autem, ut nosti, omnes animas in mundi principio simul asserunt esse creatas, et in loco uno repositas, et quousque incorporentur omnes non esse diem venturum judicii, et ex quo incorporabuntur statim provenire finem mundi. Christiani vero astruunt novas quotidie animas procreari, formatisque novis in ventre corporibus infundi. Quidquid autem de anima credere eligas, procul dubio, ut dictum est, qui rationem dedit, omnia fecit et omnium causa existit. Oportet autem hunc Creatorem, qui perfectam habet sapientiam, aeternum existere, et nec creatum nec novum esse, quoniam, si hic aut creatus credatur aut novus, alium utique creatorem necesse est habeat aut novatorem. Nihil enim se unquam creare aut novare poterit, et sic creatorum aut novatorum numerus fine carebit. Factoribus autem fine carentibus, factura quoque nunquam ad certum terminum perveniet. Credendum ergo est primum factorem, nec creatum esse nec novatum, sed necessario aeternum. Praeterea non compositum, sed simplicem credere convenit eum. Omnis enim compositio motus est, et actus simplicis rei. Item, quod prius est, principium habere non potest. Compositio autem omnis aliquod habet principium. Creator ergo primus non est compositus, sed neque est corporeus. Omne enim corporeum, ut supra latius disseruimus, est compositum. Item, neque mobilis est. Omne enim quod movetur, partibus constat. Sed quidquid partibus constat, compositum est. Quod autem primum est omnium non est compositum. Igitur nec mobile est. Rursus omnis motio in corpore fit, sive sit recta motio, veluti cum quis unum deserens locum occupat alium, seu sit motio in gyrum, cum aliquid scilicet in eodem existens loco ut firmamentum versatur in orbem, sive sit motio partium alicujus rei ad invicem facta, vel ab extremis ad medium, vel a medio ad extrema, veluti fit in partibus aeris, seu sit motio rei in eodem quidem loco existentis, sed per quaedam quasi incrementa hac illacque spatiantis, quemadmodum in ramis arborum paulatim ad omnes partes crescentibus fit. Hae autem omnes motiones non nisi in corpore fieri possunt. Sed quod primum omnium est, corporeum non esse probatum est. Igitur nec variatur, nec corrumpitur. Iterum, nec crescit per se, nec augetur aliunde. Omne enim quod vel incrementum recipit, vel augmentum, procul dubio est et compositum. Sed quod primum est omnium, supra ostendimus non esse compositum. Igitur nec crescit nec augmentatur. Item, non decrescit. Quod enim decrescit corrumpitur. Sed quod omnium primum est non corrumpi probatum est: igitur nec decrescit. Rursus nullius creaturae in aliquo similitudinem habet. Similitudo enim qualitas est. Sed quod primum omnium est, nulli subjacet qualitati: ergo nec similitudini. Item, ponamus quod alicujus creaturae similitudinem habeat. Sed evidens est quod similitudo aliquorum duorum alium parificat alii, velut si dicantur in albedine similes, albedo alterius par esse debet albedini alterius; similiter de nigredine, et de omni re quae inter aliquos similitudinem facit. Quare si hoc esset, quod primum est omnium, primum simul esset atque novissimum; et quod novissimum, novissimum simul atque primum. Quod utrumque quantum inconveniens sit, neminem latet. Iterum cum materia quae creata est nullam in se habeat formam vel imaginem, multo minus Deus ipsius naturae, Creator, qui simplioris et subtilioris est naturae ullam putandus est habere similitudinem. Promissum ergo complentes, Deum nullam habere similitudinem, lucide, ut opinor, per rationem probavimus.
 
 
-[0560A] {#pl.157.0560a}
+[560A] {#pl.157.560a}
 MOYSES. Gratias Deo et tibi, quoniam omnium Creatorem nulli creaturae similem esse, nullum principium aut finem habere, sine ullo dubitationis cognovi obstaculo. Patuit etiam ex verbis tuis Deum Creatorem omnium rerum radicem et fundamentum principaliter esse; secundario vero, animam et materiam et quod Deus fecerit animam, et quod anima a Deo facta operetur in materia. Scrupulum autem unum qui adhuc mentem remordet, tua sagacitate expostulo enodari. Legi siquidem in libris philosophorum plerisque, quinque ante mundi constitutionem fuisse, Deum scilicet qui omnium rerum originem tenet, post eum vero animam et materiam, tempus et locum. Cum ergo de tribus praecedentibus disserueris, valde miror quare de ultimis duobus nullam feceris mentionem.
 
 
-[0560B] {#pl.157.0560b}
+[560B] {#pl.157.560b}
 PETRUS. Quia nihil ad praesentem pertinent tractatum, de eis loqui indicavi superfluum.
 MOYSES. Et si a tractatu videtur alienum, tamen quid tu de his sentias audire desidero, quia sapientes catholici ad quorum fidem tu conversus es, longe aliter de his senserunt quam antiquorum philosophorum libri loquantur. Nam catholici haec principium habuisse, philosophi autem veteres aeterna testantur esse.
 
 
-[0560C] {#pl.157.0560c}
+[560C] {#pl.157.560c}
 PETRUS. Illis procul dubio fidem adhibeo qui ea non cum mundo, sed ab antiquitate fuisse dixerunt.
 MOYSES. Qualiter hoc possit constare, per rationem desidero nosse.
 PETRUS. Locus duobus modis dicitur. Aliquando enim causa alterius rei, aliquando per se. Alterius causa dicitur, dum alicui loco res aliqua inseritur, et ipse dicitur esse locus illius rei, dum res illa in eo consistit, et locus dicitur partialis. Quod si res illa a loco ipso discesserit, locus unum quod prius habebat, scilicet relationem, amittit, quia jam illius locus esse non dicitur. Locus autem per se qui universalis dicitur, vacuitas quaevis vocatur, de quo non debemus existimare quod causa ejus rei quae est in eo existat, quoniam locus semper rem praecedere debet quae in eo futura est. De quo videlicet loco talis est Platonis syllogismus: Omne, ait, quod totum consistit per aliud totum, si corrumpatur pars quaelibet ejus, quod est causa consistendi, corrumpitur utique et pars ejus, quod illius causa consistit. Si vero ejus quod per aliud consistit pars corrumpatur, non tamen necesse est ejus quod causa est consistendi partem ullam corrumpi. Cum ergo locus sit causa existendi ei rei quae in eo est, necessario concluditur non ideo partem aliquam loci corrumpi, quia quaevis rei in eo consistentis pars corrumpatur. Quo concesso, consequitur et hoc quod locus non alterius causa consistit. Ad hujus rationis evidentiam talem inducamus similitudinem: Si montem aliquem de qualibet mundi parte ablatum dicamus, non ideo locus ille in quo consistebat, est imminutus. Nomen itaque pristinum perdidit, quia jam illius montis locus vocari non poterit, sed universalis loci ibidem et nomen et natura remansit. Rursus cujuslibet hominis servum mortuum dixeris. Nunquid quia servus est mortuus, ideo dominus suus esse jam desiit? Non, sed domini tantum nomen quod ejus respectu habebat amisit. Patet ergo quod dimota re quae in loco quolibet est, partialis utique loci nomen mutatur, sed loci substantia minime tollitur. De tempore etiam ait quia est substantia per se existens, et non accidens, quod alterius causa subsistat, verbi gratia, si ponamus vas cum aqua ad cognoscendum tempus singularum horarum, non aestimandum est vas illud causa existendi, sed tantum discernendi signum temporis esse. Neque enim aliter tempus eveniret et si vas illud non esset. Ad hunc quoque modum debemus intelligere firmamentum nequaquam causam, sed mensuram et signum tantummodo temporis esse, sed tempus scilicet simplum, sine signo et mensura, et ulla discretione esset, sicut et tempus horarum diei indiscretum maneret, si vas cum aqua signatum non esset. Nunc ita breviter omnia concludamus. Probatum est Deum omnium rerum esse factorem, quem sua nobis indicant opera, quia de perfecta prodeunt sapientia; animam autem et factam esse, et factricem, quia facit aliquid in materia, nec tamen corpoream, tempus etiam et locum per se existentia non corporea, sed tamen substantialia esse, materiam vero factam quidem, sed factricem non esse.
 
 
-[0561C] {#pl.157.0561c}
+[561C] {#pl.157.561c}
 MOYSES. Apertae rationi claritas de pectore meo totius dubitationis expulit tenebras. Cognovi siquidem mundum cum omnibus quae in eo sunt factum esse, non aeternum. Sed hoc tibi restat ad tui operis perfectionem, contra eos videlicet qui mundum ab aeterno dicunt fuisse, aliquam quae destruat dare rationem. Dicunt enim ita: Quid visum est Creatori summo, in tam subita et novella rerum creatione, cum eas jamdudum non creasset? Nefas enim est, inquiunt, credere de Deo quod aliquid vel recordatus fuerit, vel subito viderit, quod olim aut oblitus esset aut non vidisset. Contra hanc eorum quaestionem, nullam antehac inveni solutionem.
 
 
-[0561D] {#pl.157.0561d}
+[561D] {#pl.157.561d}
 PETRUS. Nosse debes omnium actionum tres esse radices. Actio enim alia est quae debet esse, alia quae non, alia simpliciter bona. Illa quae debet esse talis est, quam si facias, grates habebis; si vero non facias, culpaberis. Quae vero non debet esse, si facias gratus eris; si vero non facias, non tamen culpaberis. Haec ultima et mensura caret et tempore, velut si quis hodie eleemosynam faciat, non est inquirendus quare non fecerit heri. Similiter si unum dederit nummum, non est investigandus quare non dederit duos. Et quoniam totius mundi creatura est bona, teste etiam Scriptura quae ait: Vidit Deus cuncta quae fecerat et erant valde bona (Gen. I) , non est inquirendum cur haec non fecerit antea.
 
 
-[0562A] {#pl.157.0562a}
+[562A] {#pl.157.562a}
 MOYSES. Juste tibi a Deo opto magnum praemium dari, eo quod quaestionem non credentium mundi constitutionem contra credentes tam subtiliter persolvisti. Nunc quod supradixisti volo patefacias, quomodo omnia ex conjunctione animae cum materia gradatim sunt facta.
 PETRUS. Dicunt philosophi quia cum conjuncta et conglutinata materiei est anima primum omnium formatum est, et compositum firmamentum majus, in quo nulla sunt sidera, et quod circulos omnes facit moveri. Post illud autem formatus est signifer circulus in quo duodecim emicant signa. Tertio loco factus est circulus siderum, quae semper situm suum servantia, in suis locis perdurant fixa. Quarto loco, Saturni locatus est circulus. Quinto autem Jovis est orbis locatus. Sextum porro locum, Martis sibi vindicat ensis. Septimo autem Solis circulus lucet. Octavum, Veneris possidet globus. Nonum, a Mercurius sortitus est, dat lunae partes decimus locus inferiores. His vero circulis completis omnibus et cunctis quae in eis sunt, tunc coepit motus iste rotundus, qui dicitur simplex et perfectus, et genuit ille motus in materia calorem, qui effusus est per eam ipsaque eum receperit, et inde facta sunt quatuor elementa: ignis, aer, aqua et terra. Constat autem quia omnis motus qui de aliquo movente procedit, et omnis virtus cujuslibet virtuosi, quanto proximiora sunt his de quibus prodeunt, tanto majorem vim et fortitudinem obtinent, quantoque remotiora ab eis fuerint, tanto molliora atque debiliora redduntur. Quod quoniam ita est, patet quia calor ille qui de motu firmamenti processit, in locis vicinioribus multo plus incaluit, et concremans fuit, factusque ignis est videlicet siccae naturae et calidae. Quia vero paulisper calor ille longius a firmamento recessit, vim suam jam modicum amittens aliquantulum tepuit, et debilior fuit, sed et se hac illacque commovit, unde facta est natura aeris calida et humida. Omnis enim calor quandiu fortissimus est, desiccat et comburit. Ex quo vero tepescit, mollescere rem ac liquefieri facit. Quomodo autem adhuc longius a firmamento recessit, radice quasi procul existente vigorem amisit, et ideo natura frigida perstitit, et facta est liquida et ponderosa. Et quoniam longius adhuc quam erat a firmamento recessit, ipsa frigiditatis natura propter nimiam remotionem reddita est fortior, spissior, congelatior, et durior, factaque sicca et frigida, et ipsa est terra. Completa itaque hoc modo elementorum natura movit ea natura, et vis firmamenti, ad faciendam voluntatem et jussionem Dei. Cumque vis firmamenti sic ea ad invicem cuncta movisset, commista pariter et conjuncta inter se sunt, et ex ipsa eorum commistione genita sunt alia minora corpora, inanimata, animata et animalia. Inanimata quidem, ut lapides et metalla, aliaque quae intra terram continentur nec crescunt, ut vivum argentum, sulphur, et caetera; animata vero, ut arbores et herbae; animalia autem et irrationalia, ut bruta, et rationale, id est homo qui factus est post omnia. Omnis igitur creatura exordium coepit ab universali anima, et terminatur in homine gradatim ab uno in aliud migrans. Sunt igitur anima atque materia simplae, et omnium subjectorum ineffabili summi Creatoris disponente providentia factrices. Quidquid autem ab his inferius est, superni rectoris voluntati obtemperans, facti pariter et facientis tenet officium. Singulum enim eorum et fit a suo superiori, et facit suum inferius ita. Unde et de eisdem David propheta ita praecinit dicens: Benedicite Domino, omnia opera ejus, in omni loco dominationis ejus (Psal. CII) . Ea etiam omnia licet diversa, ita tamen divina restringit potentia, ut in nullo penitus sibi pugnantia videantur aut dissona. Quod item David alio loco sic testificatur dicens: Laudent nomen Domini, quia ipse dixit et facta sunt, ipse mandavit et creata sunt. Statuit ea in saeculum, et in saeculum saeculi, praeceptum posuit et non praeteribit (Psal. CXLVIII) . Sed unumquodque inferiorum superioris respectu simplum, inferioris vero dicitur compositum. Corpus autem humanum quod omnibus inferius est eo quod sub eo nihil est ad quod simplum dicatur, ex toto compositum non immerito dicitur, factusque est homo de simplici omnino creatura, idem anima et corpore omnino composito. Perfudit itaque eum et illustravit Deus suae celsitudinis sapientia, per quam cognosceret et discerneret omnia. Facta est igitur species hominis inter omnes species animalium melior, et elegantior, et in omnibus praestantior. Unde haud injuste minor mundus vocatur.
 
 
-[0563C] {#pl.157.0563c}
+[563C] {#pl.157.563c}
 MOYSES. Rem difficilem et multis obscuram atque ignotam, luculento et satis aperto sermone demonstrasti, jamque de tuis verbis istis, quid Moyses potuerit significare in principio libri Geneseos secundum philosophiam aperte intelligo. Ait enim: In principio creavit Deus coelum et terram (Gen. I) , idem animam universalem atque materiam. Gradatimque omnes enumeravit creaturas, donec pervenit ad hominem, qui per dierum successionem sexto tandem die est creatus. Sed in hoc alia quibusdam Deum mundi Creatorem esse minime credentibus, quaestio oritur, quae talis est: Si omnia, inquiunt, mundana non per se sunt creata, sed alius est Creator qui cuncta creaverit, cum ipse ut dicitis omnipotens sit, cur haec omnia non in uno, sed in tot dierum spatio paulisper operando complevit? Ad haec quid responderi debeat, conjicere nescio.
 
 
-[0563D] {#pl.157.0563d}
+[563D] {#pl.157.563d}
 PETRUS. Non patitur ratio ut, quoniam una creatura tardius est creata quam alia, ideo summus earum Creator minus potens credatur. Neque enim in hoc ejus fuit impotentia, sed quia ipsarum creaturarum altera mollior, altera durior fuit in suscipienda sua creatione et forma, veluti si accipias massam unam in qua ferrum, aes, et plumbum, stannum, pix, et cera simul sint posita, et hanc massam ex omnibus istis commistam, uno eodemque momento in ignem miseris totam, nunquid omnia uno eodemque temporis ictu liquefient? Non utique, sed prius cera, postea pix, dehinc stannum, deinceps plumbum, post aes, ad ultimum ferrum liquefiet. Imputas igitur hoc ignis virtuti, quod alia aliis citius liquefiant, an eorum variae ascribis debilitati?
 
 
-[0564A] {#pl.157.0564a}
+[564A] {#pl.157.564a}
 MOYSES. Virtutem ignis eamdem esse erga omnia nemo dubitat, sed eorum quae molliora sunt citius, quae vero duriora tardius liquefiunt.
 PETRUS. Eodem modo in creaturis mundi non alia de causa tot dierum transivit mora, nisi quia quaedam earum tardiores fuere in suscipienda forma.
 MOYSES. Dubitationis errore sublato jam veritatis lumen aspicio.
 PETRUS. Aperta satis et firma cuilibet est haec oratio, quam et argumentorum et rationis undique fulcit probatio. Sed vestri doctores, dum in quibusdam pertinaciter nobis obsistere conantur, ipsi etiam sibi contrarii inveniuntur.
 
 
-[0564B] {#pl.157.0564b}
+[564B] {#pl.157.564b}
 MOYSES. Mihi velim, si placet, ostendi quisnam error iste sit
 PETRUS. Dicunt enim quod Deus, cum firmamentum constituit, perficere penitus nolens cujusdam magni foraminis spatium in septentrionali parte imperfectum reliquit. Quod ob hoc videlicet eum fecisse asseverant, ut si quis aliquando exsurgens et ei aequalem se faciens Deum esse se diceret, ipse Deus illius spatii perfectionem ei opponeret dicens: « Si Deus es ut ego, locum illum claude si potes, quem apertum reliqui ego. » Hoc autem quam patens mendacium sit, nullius oculi aciem latet. Septentrionalis etenim poli axem altissimum semper super nos, nec unquam occultari conspicimus, ipsumque totum integrum perfectumque videmus. Perpendis igitur quam manifestus sit error iste?
 
 
-[0564C] {#pl.157.0564c}
+[564C] {#pl.157.564c}
 MOYSES. Perpendo quidem, et hunc sermonem omni rationis vigore destitutum cognosco.
 PETRUS. Nonne adhuc mendacium quod de Core clavibus confinxerunt, multo inhonestius et absurdius est?
 MOYSES. Quo pacto tibi mentiri videntur?
@@ -444,18 +443,18 @@ PETRUS. Dixerunt ut ipsemet nosti, quoniam Core, dum eremum cum Moyse et filiis 
 ### TITULUS II. De cognoscenda praesentis Judaeorum captivitatis causa tractat, et quam diu durare debeat.
 
 
-[0567D] {#pl.157.0567d}
+[567D] {#pl.157.567d}
 TITULUS II. De cognoscenda praesentis Judaeorum captivitatis causa tractat, et quam diu durare debeat.
 MOYSES. Quoniam quaecunque nostri doctores divinae majestati indigne applicant, tu omnia inexpugnabilium luce rationum, nec Scripturae auctoritate, nec cujuslibet rationis vigore consistere posse monstrasti, nunc ad secundam propositorum partem in qua de nostra es captivitate locutus veniamus, si placet. Dixisti enim (nisi menti excidit) nos tali modo sperare captivitatem evasuros esse, quo scilicet modo nequaquam possumus evadere. Nunc itaque propter hoc quaero utrum nos illo quo credimus, sed alio, an etiam nullo (quod absit) modo evadere concedas.
 
 
-[0568A] {#pl.157.0568a}
+[568A] {#pl.157.568a}
 PETRUS. Eo quidem modo quo ipsi aestimatis non credo, sed alio modo vos evasuros esse non abnego.
 MOYSES. Quare eo quo dicimus liberari nequaquam possimus modo, et quisnam sit liberationis modus audire desidero.
 PETRUS. Cum Christum Filium Dei esse, aut in mundum pro humani generis redemptione negaveritis venisse, et ejus praecepta nolueritis servare, liberari nequibitis a captivitate. Si vero eum et Dei Filium esse, et jam venisse credideritis, et mandata cujus custodieritis, statim de captivitate exibitis.
 
 
-[0568B] {#pl.157.0568b}
+[568B] {#pl.157.568b}
 MOYSES. Quam auctoritatem poteris afferre super hujusmodi sermone?
 PETRUS. Prius quae vestrae captivitatis fuerit causa videre debemus, ut sic etiam evadendi modum melius agnoscamus, more sapientis utentes medici, qui prius infirmitatem inspicit, ut qua opus sit medicina scire possit.
 MOYSES. Bene dictum collaudo.
@@ -464,411 +463,411 @@ MOYSES. Plurima peccata, quae longum est enumerare, prioris captivitatis causa f
 PETRUS. Ita quidem concedo esse, sed tamen ex illis aliqua volo a te ego audire.
 
 
-[0568C] {#pl.157.0568c}
+[568C] {#pl.157.568c}
 MOYSES. Pauca ex illis in medium deducam quae prophetica auctoritate probantur, scilicet usuram, vel munus pro iniquitate accipere, juramentum falsum jurare, in vendendo et emendo pecuniam falsam dare, falsa testimonia dicere, alterutrum detrahere, parentes, et loca sanctificationis et dies Sabbatorum inhonorare; matris, sororis, filiae, socrus, vel cujuslibet illicitae feminae turpitudinem revelare, homicidia perpetrare, idola adorare, stellis sacrificare, Deum negare, Deique prophetas, tanquam Uriam, Zachariam, Isaiamque necare, et alia multa, quae, ut superius dixi, longum est enumerare, quae in tantum creverunt, ut Deus ad Jeremiam diceret prophetam: Circuite vias Hierusalem, et aspicite et considerate, quaerite in plateis ejus an inveniatis virum facientem judicium et quaerentem fidem, propitius ero ei (Jer. V) . Item Ezechiel ait: Quaesivi de his virum qui interponeret sepem, et staret oppositus contra me, propterea ne dissiparem eam, et non inveni (Ezech. XXII) .
 
 
-[0568D] {#pl.157.0568d}
+[568D] {#pl.157.568d}
 PETRUS. Gaudeo et gratias ago, quia jam te aliquam veritatis scintillam videre cognosco. Dic ergo, si nosti, quaenam causa hujus tam longae tamque dirae fuerit captivitatis, quae jam mille quadraginta duravit annis.
 MOYSES. Haec eadem peccata et his similia.
 PETRUS. Hanc rationem nulla poteris auctoritate firmare quia a trecentis annis ante subversam Hierusalem nullus in Israel propheta exstitit, qui hoc praedixerit vel scripserit, maxime cum doctores vestri dicant hoc tantum fuisse causam subversionis Hierosolymorum, quod alter alteri sine re inimicaretur et invideret. Insuper etiam ad tuae rationis destructionem adjiciunt, quod, aedificato templo, Deus in manus eorum peccati principem tradiderit cui ligatis manibus et pedibus unum evulserunt oculum, et ab ea die non habet potestatem decipere posse in homicidio et idololatria, et consanguinearum turpitudine revelanda. Non ergo omnia ea quae fuerant prioris, secundae quoque causa fuerunt captivitatis. Dicunt etiam quod, templo existente, multi erant homines bonae vitae, qui prophetae debuerant esse, si tempus fuisset prophetiae. Multi etiam praeter usum faciebant nova miracula, veluti dicunt Joannem filium Zachai tantae sanctitatis fuisse quod, cum in cathedra sua ad legendum libros suos sederet, Deus ad ostendendam meritorum ejus virtutem, omnes aves super eum volitantes, concremari et in terram ruere fecit. De alio quoque, Hunni videlicet, tale aliud miraculum astruunt. Temporibus quidem ejus terram dicunt siccitatem pertulisse. Qui circulo de lapidibus fabricato ingressus est ipse in eum, et ait ad Deum: « Juro per nomen tuum, Deus, quod non hinc egrediar, nisi pluvia in terram descendat. » Coepit ergo minutim pluere, sed ipso majorem pluviam postulante, tantus imber descendit ut pene terras omnes vastaverit. Sed eodem mediocriter petente, pluvia temperata descendit, et terra bonis omnibus redundavit. Aiunt etiam de Annania filio Dosa quod vox quotidie de monte Horeb sanctitati ejus tale afferebat testimonium, dicens: « Propter bonitatem Annaniae filii Dosa totum mundum guberno, cui tamen parum quid satis de ipso sufficit mundo. » De quo et aliud tale miraculum astruunt. Cum enim ipse et uxor ejus ambo pro Deo vitam pauperrimam ducerent, omni die Veneris clibanum calefieri jubebat, ut proximi et vicini ejus eum cibis affluere, et bene crederent vivere. Quadam igitur die cum solito more clibanum succendi praecepisset, et quaedam vicinarum quare hoc fieret animadvertisset, ad clibanum subito venit, ut eorum facta revelans tam viro quam mulieri verecundiam inferret. Ut igitur ad clibanum venit et introspexit, plenum panibus vidit, quod velociter currens praefatae mulieri nuntiavit. Quae eam hoc non veritatis, sed improperii causa dicere aestimans, credere noluit, donec ipsamet probavit. Ivit igitur, aspexit, sicut vicina dixerat esse invenit, et ad virum laetabunda regressa, quomodo iniquae mulieris voluntatem Deus commutaverit in honorem, ei ex ordine retulit. Ille indignum judicans ut quod Deus ad miraculum fecerat in proprium suum sumeret usum, nihil ex eo se gustaturum esse respondit, sed totum dari pauperibus fecit. Aiunt praeterea eisdem temporibus Nicodemum Guirionis filium valde laudabilis vitae fuisse virum. Cujus diebus siccitas tanta terram pressit, ut euntes ad templum orationis causa, nihil quod biberent in via habere potuissent. Erat autem in itinere illic euntibus cisterna quaedam cujusdam principis gentilium. Ad hunc principem accedens Nicodemus ait: « Cisternam tuam mihi ad totius populi opus, si placet, concede, et usque in diem illum cisternam cum aqua, vel aeque valens pretium reddam. » Quid multa? Quod postulavit impetravit, et populi sitim compescuit. Sed cum statuto die creditor ille pretium quaesiturus adesset, et prae nimia siccitate nihil aquae cisterna haberet, Nicodemus, oratione ad Deum fusa, pluviam de coelo impetravit super totam terram, et cisternam, sicut acceperat, plenam domino suo restituit. Sed quia in hora qua eadem pluvia descendit, jam dies inclinata erat ad vesperum, ait princeps ad Nicodemum: « Aquam quidem oratione tua recipio, sed tamen quoniam constitutae diei tota transiit hora, pretium ex debito mihi solvere debes. » Ille igitur facta iterum oratione, solis cursum detinuit, et toto mundo ejus lumine illustrato debiti quaestionem evasit. De Achiba etiam scriptum habetis quod quodcunque postulasset a Deo impetrabat. De cujus sanctitatis magnitudine hoc legitur. Quod cum Moyses in montem pro suscipienda lege subisset, et omnia post eum futura tempora, et omnes saeculorum generationes Spiritu sancto dictante praenovisset, et inter homines Achiba humanam excedere vitam, et magnis meritis pollentem vidisset, ait ad Deum: « Cum tam probabilis vitae futurus sit homo, quare, Domine, per me et non magis per eum legem tuam populis placet ministrare? » Ad haec Deus: « Quoniam, inquit, lex in praesenti est mundo necessaria, Achiba autem post longa futurus est tempora. » In his datur intelligi quod Moyses illum de quo talia dicebat, longe se meliorem praevidebat. Hi et alii similes his erant vobis majores et judices, qui minoribus bona agere imperabant, et quorum monitis caeteri libenter obtemperabant. Quorum si vel unus similis in prioris captivitatis tempore fuisset, nequaquam, ut supra Deum dixisse per Jeremiam ostendimus (Jer. V) , captivitas facta fuisset. Et quod magis mirandum est, his diebus quibus meliores horum pollebant, iidem destructo templo captivati sunt Judaei. Dic ergo, o Moyses, quaenam hujus captivitatis fuerit causa, quia quam dixeras supra, nulla ratione stat firma.
 
 
-[0570C] {#pl.157.0570c}
+[570C] {#pl.157.570c}
 MOYSES. Quid aliud dicam non habeo, nisi quod longo tempore subsistente templo peccata multa paulatim succreverunt cum illo, quod nostri doctores dixerunt, sed multiplicato delicto.
 
 
-[0570D] {#pl.157.0570d}
+[570D] {#pl.157.570d}
 PETRUS. Quod dicis templum substitisse tempore longo, decem profecto tantum annorum curricula substitit, supra quod alterum scilicet Salomonis ante subsisterat. Quod autem dicis quia peccata sunt cumulata peccatis, ratio non recipit. In prima enim captivitate ideo peccata sunt addita peccatis, quia reges iniqui exemplum mali praestabant aliis, scilicet Deum postponebant, idola adorabant, et populum idem facere cogebant, velut fecit Ochozias, Achas, Manasses, Amon, Sedecias (IV Reg. I, XVI, XXI et XXIV) . Principes autem secundi temporis omnino contrarii erant, quia bonam agentes vitam etiam populum exemplo sui bene vivere cogebant. Qua ergo ratione ostendi potest tot peccata succrevisse, ut propterea sit captivitas facta? Quod autem dicis propter malevolentiam quam ad invicem habebant captivitatem illam factam fuisse, rectae rationis non innititur anchora. Hoc enim peccatum pars una fuit eorum quae in prima fecerant captivitate, nec propter illud tamen captivari deberent, nisi cum eo et alia majora eo succrevissent. Majorum enim et minorum criminum quantitatem nos nescimus discernere, nisi secundum modum ultionis a Deo indictae. Hujus autem vindicta, non est nisi quadraginta flagella. Alia sunt crimina, quorum est major vindicta, scilicet cum quis praecipitur vel capite plecti, vel laquei suspensione necari, vel lapidibus obrui, vel etiam igne cremari. Quomodo ergo verum esse potest malevolentiae crimen majoribus aequari debere? Rursum ratio refugit credere crimen hoc temporibus illis in tantum regnasse, cum Aggaei prophetae verba testentur constructo templo Deum dixisse: Magna erit gloria domus istius novissimae plus quam primae, dicit Dominus exercituum, et in loco isto dabo pacem (Agg. II) .
 
 
-[0571B] {#pl.157.0571b}
+[571B] {#pl.157.571b}
 MOYSES. Quoniam omnes mearum rationum sunt aditus obstrusi, tu mihi, quaeso, hujus quaestionis tuae solutionis clave januam solve.
 PETRUS. Cum captivitatis originem et causam ignores, quare eadem tam dura fuerit, tam crudelis et intolerabilis, respondere non potes. In prima etenim captivitate cum aliorum more captivorum in Babylonem ducti fuissent, nullam praeter servitutem poenam sustinuerunt. Colebant enim agros, plantabant vineas, aedificabant domos, cum uxoribus et filiis secure vivebant. In secunda autem tot et tanta eis opprobria, et tam inaudita intulerunt, quibus similia vel aequalia non sunt visa unquam nec audita. Occisi quidem sunt, sunt et cremati, et captivorum more venditi, adeoque crevit illa venditio, donec pro uno argenteo triginta darentur captivi, nec tamen inveniebatur qui emeret, sicut promisit Moyses dicens: Venderis inimicis tuis in servos et ancillas, et non erit qui emat (Deut. XXVIII) . Naves etiam ipsis impletae, sine ullo remige vel gubernaculo vagari per pelagus sunt dimissae, ad ipsorum dedecus et vilitatem. Praeterea postquam in hac captivitate dejecti estis, intolerabilia vobis dabantur mandata, ne legem videlicet legeretis, nec vestros eam filios doceretis. Quod si quis legens eam aut docens filios inventus fuisset, aut cremabatur, aut pectinibus ferreis acutissimis pectebatur. Praeterea nec Sabbatum nec Pascha celebrare permissi estis. Si vero quis hoc faciens inventus fuisset, acerrime puniebatur. Prohibiti super hoc estis vestros pristino more filios circumcidere, multumque transiit temporis, quo nemo nisi in occulto suum ausus est filium circumcidere. Circumcidens autem inventus quivis poenis afficiebatur gravissimis. Edictum praeterea durissimum vobis promulgatum est, ut si quis vestrum puellam virginem uxorem duceret, prius eam ad provinciae principem duceret, ut cum ea dormitaret, et sic demum ad Judaeum rediens nuberet. Qua de re adeo contriti estis, ut nemo virginem desponsare vellet. Sic per omnium successiones temporum diversa vobis indicebantur mandata malorum, ut ipsis vestrorum testimoniis probatur librorum.
 
 
-[0572A] {#pl.157.0572a}
+[572A] {#pl.157.572a}
 MOYSES. Omnia procul dubio malorum genera concedo, sed jam dudum inhianter tantae tribulationis causam audire desidero.
 PETRUS. Quia malorum causam ignoras, idcirco quare tam longa sit nescis. Ecce enim jam in ea mille quadraginta annos expletis, et adhuc quanto durare debeat tempore, nullo scripto certum habetis; forensis autem justitia exigit ut, punitis aut mortuis his qui facinus aliquod commisere, sequaces a captivitate liberi debeant esse, quemadmodum habetur scriptum in lege, quod exploratores qui ad considerandam repromissionis terram missi erant, cum Dei voluntati rebelles voluissent existere, ne peccatum eorum inultum existeret, quadraginta annis morati sunt in solitudine, et in eorum dierum spatio, omnes illi praevaricatores obiere (Num. XIII et XIV) . Quibus tali morte punitis, filii qui a patrum erant insontes crimine, terram patribus promissam introiere. In transmigratione quoque Babylonis septuaginta anni sunt demorati, donec defunctis omnibus quorum peccatis captivitas fuerat facta, filii qui nihil commeruerunt de jugo sunt liberati. In hac vero captivitate quae a Tito facta est, innumerabiles jam transierunt generationes, nec adhuc finem habet. Hoc autem factum est contrarium ei sermoni quem ait Dominus ad Moysen: Non occidentur patres pro filiis, nec filii pro patribus, sed unusquisque pro peccato suo morietur (Deut. XXIV) . Ezechiel quoque ait: Vivo ego, dicit Dominus Deus, si erit ultra parabola haec in proverbium in terra Juda. Ecce omnes animae meae, ut anima patris, ita et anima filii mea est. Anima quae peccaverit, ipsa morietur (Ezech. XVIII) .
 
 
-[0572C] {#pl.157.0572c}
+[572C] {#pl.157.572c}
 MOYSES. Et si his exemplis contraria est longaevitas nostrae captivitatis, sed tamen aliis legis concordat Scripturis. In Exodo enim dicit Dominus: Ego sum Dominus Deus tuus, fortis, zelotes, visitans iniquitatem patrum in filiis in tertiam et quartam generationem, in his qui oderunt me (Exod. XX) . Jeremiae quoque verba sunt haec: Patres nostri peccaverunt et non sunt, et nos iniquitates eorum portavimus (Thren. V) .
 
 
-[0572D] {#pl.157.0572d}
+[572D] {#pl.157.572d}
 PETRUS. Aliter res se habet quam dicis. Si enim ita essent verba prophetae, sibimet contraria essent. Sic autem utrumque dissolvitur. Quod enim dicitur, quia filii non portabunt iniquitatem patrum (Ezech. XVII) , ita intelligitur si filii non fecerint iniquitatem patrum. Quod autem dicitur, quia filii portant iniquitatem patrum (Exod. XX) , hoc modo dicuntur portare, si scelera fecerint patrum.
 MOYSES. Quod loqueris sapientibus rationabilem et justam parit intelligentiam. Hoc autem ex tuis verbis intelligi datur quod omnes sequacium generationes idcirco in patrum captivitate permanent, quod patrum suorum, in quantum possunt, opera exsequuntur. Quod si patrum opera dimitterent, et de captivitate exirent.
 
 
-[0573A] {#pl.157.0573a}
+[573A] {#pl.157.573a}
 PETRUS. Ita utique sentio.
 MOYSES. Jam si placet tanti reatus magnitudinem aperi.
 PETRUS. Quia Christum Dei Filium occidistis, dicentes eum magum, et de scorto natum, et quod totam gentem in errorem induxit. Majores vestri haec et his similia protestati sunt, donec totam plebem suae pravae voluntatis efficientes consortem, virum justum injuste in injustum valde judicium adduxerunt, crucifixerunt et occiderunt. Tanti igitur reatus magnitudo tam longinquae captivitatis causa existit. Dumque vos in paterna manseritis tam voluntate quam fide, in eadem procul dubio existetis damnationis tribulatione.
 
 
-[0573B] {#pl.157.0573b}
+[573B] {#pl.157.573b}
 MOYSES. Utrum ille homo Filius Dei fuerit, latius postea disputare oportebit, quia tantae quaestionis auctor validissimi argumenti vehiculo indiget. Nunc interim hoc modo ostendi volo quonam modo aut auctoritate coneris asserere quod is de quo loqueris homo nostrae tribulationis causa exstiterit.
 PETRUS. Quam, quaeso, a me super hoc exigis auctoritatem, cum jam superius mihi concesseris tam inauditae afflictionis inauditum omnino peccatum causam fuisse? Cumque illud tu nullo prorsus modo ostendere valeas, a me judicii aequitas jubet ut audias, nec unde comprobem quaerere debes, sed destruere quoquo pacto si potes, aut concedere quod denegare non vales. Verum licet non me judicii censura constringat, non unam, sed multas super hac re auctoritates inducam.
 
 
-[0573C] {#pl.157.0573c}
+[573C] {#pl.157.573c}
 MOYSES. Id est quod toto desidero animo.
 PETRUS. Nosse debes quia, quadraginta annis post Christi mortem expletis, Hierosolymorum a Tito civitas fuit destructa. Item quadraginta annis antequam destrueretur, portenta et signa in eadem sunt visa, liquido indicantia quod haec templi et urbis destructio esset futura, quemadmodum vestrae doctrinae libri testantur. Aiunt enim quod quadraginta annis antequam subverteretur, rubra lana quae haedi cornibus annectebatur, nequaquam more solito albescebat, candela quoque candelabri quae ad occidentem respiciebat, ante consuetum tempus exstinguebatur. Valvae praeterea templi, nullo tangente, cum magno strepitu sponte sua reserebantur. Quas cum quidam doctorum vestrorum, nomine Joannes, filius Zachai, sic aperiri saepe vidisset, valde commotus tandem clamavit: « Quiescite; » et adjecit: « Templum, templum, profecto cognovi quod novissima tua concrematio possidebit, sicut et propheta ait: Aperi, Libane, portas tuas, et comedat ignis cedros tuas (Zach. XI) . » Cum igitur ista prodigia quadraginta annis ante destructionem fuerint visa, et quadragesimo a Christi morte anno civitas fuerit destructa a Tito, liquido concluditur quod haec signa a tempore mortis Christi sint facta. Sed et hoc cum aliis doctoribus vestris Joannes intellexit, quod mors Christi captivitatis vobis causa exstitit. Non autem eam, sed malevolentiam hominum et invidiam causam, scilicet causae, captivitatis causam esse dixerunt, sed veram causam tacuerunt. Invidia quippe Judaeorum et malitia causa mortis Christi fuit, mors autem Christi, causa captivitatis.
 
 
-[0574A] {#pl.157.0574a}
+[574A] {#pl.157.574a}
 MOYSES. Si illum hominem talem, ut dicis, fuisse constaret, et ejus mortem nostrae tribulationis causam fuisse, nullus ex nobis dignus esset vivere. Tale enim peccatum majus est quam Deum negare. Qui enim Deum negat, fidem tantum quam acceperat a se alienat; qui vero Dei Filium necat, praeter hoc quod deitatem quae est invisibilis denegat, etiam illud superaddit peccatum, quod rem visibilem quam corporeis conspicit oculis, eam etiam ab animi fide sequestrat, cum id quod videtur majorem debeat menti credulitatem afferre quam quod non videtur. Praeterea autem eum nostri patres sputis illitum, colaphis caesum, multis et variis injuriis affectum, mortique innocenter addictum cruci affixerunt. Unde non immerito hoc scelus majus fuit eo quod commiserunt in eremo, cum vitulum scilicet aureum adorarent pro Deo. Tunc vero legimus Deum voluisse Israel omnino delere, nisi Moyses pro eis interveniens multo fletu et jejunio, et oratione, Domini iram avertisset, quadraginta diebus et quadraginta noctibus assidui jejunii maceratione se pro eodem peccato affligens (Exod. XXXII) , sicut lex perhibet dicens: Procidi ante Dominum sicut prius, quadraginta diebus panem non comedens et aquam non bibens, propter omnia peccata vestra quae gessistis contra Dominum, timui enim iram et indignationem illius, qua adversum vos concitatus, delere vos voluit (Deut. IX) . Nisi igitur Moysi oratio intervenisset, de toto populo nullus superesset. Cum autem hoc aliud facinus quod criminum quantitatem excedit, Dei scilicet Filium occidere praesumpsissent, nec ullus esset qui pro eis interveniret, nullus itaque debuit vivere. Vides autem quia ita non est, sed Deus nos et vivere permittit, et quotidie quantum amat ostendit, cum nobis in conspectu inimicorum nostrorum gratiam praestat, et opibus locupletat, et honoribus exaltat, sicut nobis per os Moysi prophetae pollicitus est dicens: Cum essent in terra hostili non penitus abjeci eos, neque sic despexi ut consumerentur, et irritum facerem pactum meum cum eis. Ego enim sum Dominus Deus eorum (Lev. XXVI) .
 
 
-[0574D] {#pl.157.0574d}
+[574D] {#pl.157.574d}
 PETRUS. Non rectam de hac re intelligentiam concipis. Neque enim Deus ideo reliquias de vestro vivere patitur populo, quod de eorum aliquid cogitet commodo, sed ideo tantum ut universis gentibus serviatis, et in omnium oculis improperium et fabula et maledictio sitis, sicut vobis promisit lator legis, dicens: Eris perditus in proverbium ac fabulam omnibus populis, ad quos te introduxerit Dominus (Deut. XVIII) , et ut sitis toti populo in parabolam, et proverbium quaerentibus omnibus ad invicem. Quid putas causae est propter quod Deus gentem hanc ubique terrarum dispersam perpetuae servituti subjecit, et tot malorum multatione damnavit? Respondebitque alter: Ob tale peccatum, quod Dei Filium invidiae tantum causa occiderunt, ideo in haec mala devenerunt. Quod si in ipso tempore quo peccatum a vobis est commissum, totam Judaicam progeniem funditus delevisset, multis temporum circulis transactis, culpa oblivione deleta, a nullo mortalium sciretur, sicque et infamiae opprobrium, et malorum evitaretis periculum, sicut et de multis contigit gentibus et regibus, quorum gesta temporum sunt vetustate deleta. Est et alia causa, propter quam Deus Judaicam noluit perdere gentem. Videbat enim quosdam de semine vestro quandoque in se credituros, atque salvandos, et ideo propter eos noluit omnino vestram disperdere stirpem, sicut dicit Isaias: Quomodo si inveniatur granum in botro, et dicatur: Ne dissipes illud, quoniam benedictio est; sic faciam propter servos meos, ut non disperdam totum (Isa. LXV) . Testimonium autem divinae circa vos pietatis quod Moysi promissum de legis libro protulistis, non ad praesentem, sed ad praeteritam respicit Babylonis captivitatem, quoniam de ea quandoque vos erat educturus.
 
 
-[0575B] {#pl.157.0575b}
+[575B] {#pl.157.575b}
 MOYSES. Qua comprobas auctoritate promissum illud ad solam Babyloniae captivitatem pertinere?
 PETRUS. Quoniam in loco ubi promissum hoc fecit Deus ad Moysen, si paulisper attendas superiora, eumdem Moysen praemisisse invenies: Tunc placebunt terrae sabbata sua, cunctis diebus solitudinis suae, quando eritis in terra hostili, sabbatizabit, et requiescet in Sabbatis (Lev. XXVI) . Hoc autem eis in Babylonem ductis completum esse Ezras in libro Temporum comprobat, dicens inter caetera: Ductus est Israel in Babylonem, et servivit regi et filiis ejus, donec celebraret terra Subbata sua. Cunctis enim diebus desolationis egit Sabbatum (II Par. XXXVI) . In his verbis liquido apparet quia de prima captivitate loquatur.
 
 
-[0575C] {#pl.157.0575c}
+[575C] {#pl.157.575c}
 MOYSES. Auctoritas ista meae non sufficit dubitationi, quia non monstrat nos propter hominem illum in hanc decidisse captivitatem.
 PETRUS. Quod evidentius testimonium quaeras vos propter Christi mortem hanc subisse captivitatem, quam id quod scriptum apud vos legitis, quia scilicet in ipso adhuc captivitatis exordio, quidam terrae vestrae princeps decem de melioribus totius Israelitici populi, Ananiam scilicet Terradionis filium, Simeonem Gamalielis filium, Ismael Elisei filium, et Achiba caeterosque captos in carcerem misit, sciscitans ut quid justum vendidissent. Lex enim, inquit, discernit ut quicunque Judaeum vendiderit, mortis muitetur sententia. Et vos igitur secundum judicium legis mori debetis. « Dicto decreto, vario dat corpora leto. » Non enim omnes una coercuit poena, sed singulis singula sunt genera mortis proposita. Alium videlicet ignis cremavit, alter ferrei pectinis unguibus laceratus exspiravit, alium vero mors quaevis diversa consumpsit, quemadmodum mortes illas vestrae doctrinae liber exposuit. Doctores autem vestri hujus justi pro quo illi ita puniti sunt nomen mutantes, in hoc facto de Christo prorsus conticuerunt. Dixerunt enim quia princeps ille justum nomine, Joseph filium Jacob, quem in Aegyptum vendiderant fratres (Gen. XXXVII) , intelligebat, ejusque sanguinem ab eis exigens, propter eum talibus illos affecit suppliciis. Absurdum autem rationi videtur, ut id ab eis exigeret quod ad minus ante mille quingentorum erat factum annorum curricula, maxime cum temporibus quibus Joseph venundatus fuit, nulla lex esset qua princeps ille eos mortis reos convincere posset.
 
 
-[0576A] {#pl.157.0576a}
+[576A] {#pl.157.576a}
 MOYSES. Rationes tuae non mihi sufficiunt, quoniam non aliqua eas auctoritate confirmas, sed proprio fingis arbitrio, nec inest eis ulla necessitas qua me ad credendum tibi cogere debeas. Volo autem, ut, si vales, aliquam de prophetis auctoritatem in medium deferas, qua captivitatem istam propter hominem illum, et eum Christum esse necessario monstres, nec nobis in hac tribulatione posse certum terminum esse.
 
 
-[0576B] {#pl.157.0576b}
+[576B] {#pl.157.576b}
 PETRUS. Isaias propheta ait: A finibus terrae laudes audivimus, gloriam justi (Isa. XXIV) . Haec verba, justi hujus laudes ubique terrarum fuisse ostendunt. Nullius autem hominis justi laudes tantas fuisse unquam audivimus, ut usque ad fines terrae pervenirent. Cui justo quia tribulationes quas sine causa passurus erat praevidebat, his compatitur verbis, dicens: Vae mihi: praevaricantes praevaricati sunt, praevaricatione transgressorum praevaricati sunt (Isa. (XXIV) . Praevidens enim propheta quas prophetis Dei adventum praenuntiantibus tribulationes illaturi essent, ait: Praevaricantes praevaricati sunt, intuitus autem, quia nec membris contenti, ipsum etiam caput invidia pleni quibuscunque possent modis essent oppressuri, et secundum corporis passibilitatem occisuri, praevaricationis nomen ingeminavit, ita subjiciens, praevaricatione transgressorum praevaricati sunt. Sed quia pro hoc peccato poena plectendi essent, dictante spiritu praesciens, illico subjungens ait: Fortitudo et fovea, et laqueus super te qui habitator es terrae (ibid.) . Inter caetera quoque de eadem gente ait: Gravabit enim iniquitas sua, et corruet, et non adjiciet ut resurgat (ibid.) , ubi videlicet certum vobis terminum evadendi captivitatem funditus depressit. His consona Dominus per eumdem prophetam in alio loco posuit dicens: Nunc ingressus scribe super buxum, et in libro diligenter exara illud, et erit in die novissimo in testimonium usque in aeternum: Populus enim ad iracundiam provocans est, et filii mendaces, filii nolentes audire legem Dei, qui dicunt videntibus: Nolite videre, et aspicientibus: Nolite aspicere nobis ea quae recta sunt. Auferte a me viam, declinate a me semitam, cesset a facie nostra sanctus Israel (Isa. XXX) . Buxus lignum durum est, et imputribile. Ideo autem in buxo scribi, et in libro diligenter praecepit exarari, ut in aeternum duraret, et usque in novissimum diem in testimonium incredulitatis suae et opprobrium permaneret. Per hoc etiam quod ait, erit in novissimo die, etc., innuit quia usque in novissimum diem perseveraret error Judaeorum. Quid autem et quare scribi debeat, utrumque in uno versu insinuat cum dicit: Populus enim ad iracundiam provocans est, et filii mendaces, filii nolentes audire legem Dei. De qua lege Dei dixit? Si enim de lege Dei quam per Moysen dederat dicere vellet propheta, nolentes audire legem Dei, cum jam illam frequenter audissent, utique non diceret hoc, sed nolentes implere. De lege ergo quam daturus erat Christus intelligebat, de qua quod eam audire nollent, propheta jam praesciebat. Quod autem intulit, qui dicunt videntibus: Nolite videre, et aspicientibus: Nolite aspicere nobis ea quae recta sunt. Auferte a me viam, declinate a me semitam, hoc quidem addidit propter Joannem filium Zachariae Christi praecursorem (Joan. I) , et caeteros qui Christum non solum venturum praedixerunt, sed etiam digito ostenderunt, quibus Judaeos non esse praenoscebat credituros, sed hujusmodi verba dicturos. Quod autem in sequentibus dicunt praetereundum non est. Dicunt enim: Cesset a facie nostra sanctus Israel. Quisnam est iste sanctus Israel? Nunquid Deus visibilis est, ut de eo dicerent, cesset a facie nostra, aut de re invisibili dici potest, quod ab humana facie cesset, cum ab ea videri non possit? Si ergo quaeras Deum qui possit videri, non invenies nisi Christum. Ipse enim et unus cum Patre est Deus (Joan. X,) , et tamen per humanitatem apparuit mundo visibilis (Tit. III) . Cum autem tot eorum praevaricationes praemisisset, vindictam ipsius peccati subintulit dicens: Pro eo quod reprobastis veebum hoc, et sperastis in calumniam et tumultum, et innisi estis super eo, propterea erit vobis iniquitas haec sicut interruptio cadens, et requisita in muro excelso, quoniam subito dum non speratur veniet contritio ejus, et comminuetur sicut conteritur lagena figuli contritione praevalida et non inveniebam de fragmentis ejus testam, in qua portetur igniculus de incendio, aut hauriatur parum aquae de fovea (Isa. XXX) . Verbum Dei Christus est (Joan. I) . Qui ergo reprobat Christum, utique reprobat et Verbum e converso. Puniti itaque, quia Dei reprobaverunt Verbum, puniti concluduntur quod reprobaverunt Christum, et confisi sunt in verbis doctorum suorum. Contritio autem pro isto eis eventura peccato, quam sit dura considera. Eveniet enim, inquit, eis interruptio subita, ideoque magis nociva, et de muro excelso, quia quodlibet tanto magis conteritur in imo, quanto de celsiori ceciderit loco. Comparatur etiam lagenae figuli comminutae contritio ista, tantaque ut dicitur erit, quod de ejus confractione nec testa remanebit. Omnis quippe vasis fractura, solidari, et in aliquod opus utile potest redigi, testulae autem vas si confringatur, contritione valida partes ejus ad nihil utiles esse possunt: et quo magis testa quassata durat, tanto semper augetur fractura. Cum itaque tali testae eorum contritio comparetur, quae nec ad ignem de incendio tollendum, nec ad aquam de fovea hauriendam valeat, aperte datur intelligi, quia vestra captivitas in tantam venit dejectionem, quod nunquam in pristinam redibit libertatem. Quod autem propter quosdam qui quandoque in Christum credituri sunt, ideoque salvandi. Deus vestrum servare voluit semen, ideo propheta sub descriptione gratiam benedicti subintulit dicens: Quomodo si inveniatur granum in botro, et dicatur: Ne dissipes illud quoniam benedictio est (Isa. LXV) , eodem modo se minime vos dispersurum promisit cum dicit: Sic faciam propter servos meos, ut non disperdam totum (ibid.) . Quare autem hoc promiserit illico aperit dicens: Educam, inquit, de Jacob semen, et de Juda possidentem montes meos, et haereditatem meam, electi mei et servi mei habitabunt ibi (ibid.) , montes videlicet apostolos appellans, qui ut montes excelsi toti mundo sunt conspecti, licet in sequentibus montem sanctum singulari numero prolatum intelligat Christum; electos autem et servos, sanctos quoslibet alios vocans, propter quorum futuram salvationem vos estis reservati. De his autem qui non sunt credituri, quam subjiciat sententiam audi: Vos, ait, qui dereliquistis Dominum, qui obliti estis montem sanctum meum, qui ponitis fortunae mensam, et libatis super eam, numerabo vos in gladio, et omnes in caede corruetis, pro eo quod vocavi et non respondistis, locutus sum et non audistis (Isa. LXV) . Increpata vero eorum iniquitate hoc modo condemnat eos et aliter scilicet laudando suos fideles, et increpando infideles his verbis: Propter hoc haec dicit Dominus Deus: Ecce servi mei comedent, et vos esurietis; ecce servi mei bibent, et vos sitietis; ecce servi mei laetabuntur, et vos confundemini; ecce servi mei laudabunt prae exsultatione cordis, et vos clamabitis prae dolore cordis, et prae contritione spiritus ululabitis, et dimittetis nomen vestrum in juramentum electis meis (ibid.) . Et quia omnibus his malis transactis aliqua adhuc spes evadendi captivitatem non posset esse residua, adjicit aliud quod eis totum fiduciae tollat solatium. Dicit enim: Interficiet te Dominus Deus tuus (ibid.) . Qui interficitur nequaquam ulterius quod fuerat reparatur. Qui igitur in infidelitate permanebunt, reparari non poterunt. Hoc de infidelibus dicto, de credituris subjicit ita: Et vocabit servos suos nomine alio (ibid.) . Cum enim servi fuerint Christi, a Christo dicentur Christiani (Act. XI) Quod autem sequitur, et dimittetis nomen vestrum in juramentum electis meis, tale est ac si diceret: Jurabunt electi mei in nomen vestrum, sicut hodie usque a Christianis jurando dicitur, cum aliquid quod nolunt facere rogantur: « Judaeus sim ego, si faciam. » Idem ipsum Amos propheta aperte comprobat dicens: Audite verbum istud quod ego levo super vos planctum, domus Israel. Cecidit, non adjiciet ut resurgat virgo Israel. Projecta est in terram suam, non est qui suscitet eam (Amos, V) . Item ipse alibi: Venit finis super populum meum Israel, non adjiciam ultra ut pertranseam eum (Amos, VIII) . Quod utrumque vobis spem evadendi captivitatem funditus tollit. Ipse etiam hoc malum vobis propter Christum evenisse confirmat, dicens: Haec dicit Dominus Deus: Super tribus sceleribus Israel, et super quatuor non convertam eum, pro eo quod vendiderit justum, et pauperem, pro calceamentis (Amos, II) . Hoc in loco quatuor pro quarto posuit, idemque fuit dixisse super quatuor, quam si dixisset super quarto. Huic simile Salomon perhibet. Ait enim, secundum quod Hebraeorum libri testantur: Tria sunt difficilia mihi, et quatuor, quae penitus ignoro (Prov. XXX) . Si tria hic per se, et quatuor per se intelligere velis, septem fient. Ipse autem non nisi quatuor numerat, quae se ignorasse insinuat. Ergo oportet ut quatuor pro quarto accipiamus. Sic et in hoc propheta est accipiendus. Hoc autem quartum scelus est, ut illico subdit, quia vendiderunt argento justum (Amos, II) . Quem scilicet justum, Christum intelligi convenit.
 
 
-[0579B] {#pl.157.0579b}
+[579B] {#pl.157.579b}
 MOYSES. Idonea et digna laude huc usque dixeras omnia, nisi hanc introduxisses auctoritatem, quae nulla consistit ratione, praecipue cum multa contra hoc objici possint adversa. Plures enim ante te veteres hunc eumdem versiculum contra Judaeos in testimonium protulere frequenter, sed nulla tutari potuerunt ratione. Sed te prudentem virum maxime miror tam vilem introduxisse rationem, quae nullius firmitatis fundamento insidat, praesertim cum omnia quae contra hoc dici valeant, ipse optime scias.
 PETRUS. Considerans omnes qui ante me hanc in Judaeos recte quidem induxisse auctoritatem, sed Judaicas objectiones non sufficienter nec aperte destruxisse dicuntur, ex industria in praesenti loco eamdem induxi, ut omnes quae fieri possunt objectiones ut melius poteris facias, et earum destructionem mutata vice suscipias.
 
 
-[0579C] {#pl.157.0579c}
+[579C] {#pl.157.579c}
 MOYSES. Hoc primum verbis recte objici potest, quia dicens propheta, super tribus sceleribus, statim subjunxit, ostendens quod Israel tria illa peccata commiserit, Christum autem quem vos intelligere vultis, non Israel, sed Juda occidit.
 PETRUS. Nullum tua objectio ingerit impedimentum mihi, cum omnia frequentissime testentur volumina pro Juda Israel poni.
 MOYSES. Ut asseris ita esse non ambigo. Sed cum peccatum Juda supra retulerit, et consequenter Israelis peccatum subjunxerit, satis innotescit quod peccatum Israel a peccato Juda aliud sit.
 
 
-[0579D] {#pl.157.0579d}
+[579D] {#pl.157.579d}
 PETRUS. Nec hoc meae obstat rationi. Peccatum enim quod tantummodo Juda fecerat, peccatum Juda appellat, quod autem Juda simul fecit et Israel, peccatum vocatur Israel.
 MOYSES. Cum Israelis populus totus per omnes terras divisus, Hierusalem terram nequaquam incoleret illis temporibus, quonam modo mortis Christi haberi potuit reus?
 PETRUS. Nunquidnam negas cum Juda magnam filiorum Benjamin et Levi partem tunc Hierosolymis fuisse?
 MOYSES. Quod certum omnibus est, negare quis audeat?
 
 
-[0580A] {#pl.157.0580a}
+[580A] {#pl.157.580a}
 PETRUS. Jure igitur pars totius debet suscipere nomen. Est et alia non inferior causa quia videlicet Israel populus licet tunc morti non corpore praesens adfuisset, audito tamen quod eorum fecerant socii, consortes culpae, laudatores et consentanei, et participes omnino facti sunt voluntatis. Voluntas itaque eis pro facto est reputanda.
 MOYSES. Et sicut dicis ita esse concedam, tamen quod liber ait quod pro justo vendito hoc eis acciderit, ad Israel posse pertinere non video. Ipsi enim Christum quem dicis, non vendidisse, sed tantum a Juda Iscariote leguntur emisse (Matth. XXVI; Luc. XXII; Marc. IV) .
 PETRUS. Objectio tua nulla rationis innititur anchora, quia qui ut Christus venderetur consensum auxiliumque adhibuerunt, non minus quam si ipsi vendidissent scelus incurrerunt (Rom. I) . Neque enim et Salomon idola fabricavit, sed quia uxoribus et concubinis fabricantibus assensum praebuit, eum fabricasse littera dicit (III Reg. XI) .
 
 
-[0580B] {#pl.157.0580b}
+[580B] {#pl.157.580b}
 MOYSES. Licet in supradictis verum fatear te dixisse, nulla tamen necessitas me cogit concedere hunc justum Christum intelligi oportere, cum Joseph sano intellectu debeat accipi, quem fratres sui triginta argenteis vendidere (Gen. XXXVII) .
 PETRUS. Si Joseph voluisset intelligi propheta, per justum, non quartum, sed potius primum dixisset peccatum. Illud enim prius commisere delictum, propter quod postea Pharaonis sunt passi durissimum jugum (Exod. XII) . Sed cum poenitentia peracta, jam sint liberati a poena, quare de indulto rursus criminentur peccato?
 
 
-[0580C] {#pl.157.0580c}
+[580C] {#pl.157.580c}
 MOYSES. Et si defendere nequeo de Joseph hoc dictum fuisse, attamen de alio quolibet justo dictum esse possum asserere.
 PETRUS. Indignum nec rationabile esse videtur, ut cum tantum crimen sit quod indulgentia nulla sequatur propter quod divina sententia in totum Israelis desaeviat, populum, illius celetur ac ignoretur persona in quem illud fuit admissum, insuper cum reatus iste in Hebraeo sermone tali describatur vocabulo, quale imponitur illi qui negaverit Deum. Venditio autem Judaei non aequatur negationi Dei. Sed ipsi talem ac tantum vendiderunt hominem Christum videlicet Filium Dei, quod in culpa sunt pares Deum negantes.
 
 
-[0580D] {#pl.157.0580d}
+[580D] {#pl.157.580d}
 MOYSES. Quatuor volo ostendas peccata, quae omnia pateant ad Deum negare esse aequalia.
 PETRUS. Quod liber tacuit ego nescio aperire, sed forsitan primum fuit peccatum, cum in eremo vitulum conflatilem pro Deo adorarunt (Exod. XXXII) , in quo facto satis verum Deum negaverunt, et quia hoc peccatum ab omnibus est perpetratum, ideo commune fuit omnium. Secundum est in quo et Deum similiter negaverunt, et omnes communiter peccaverunt, quando videlicet Jeroboam vitulos similes fabricavit, et ab omnibus adorari constituit (III Reg. XII) . Tertium autem cum Dei prophetas universi eadem voluntate occiderunt, et eorum dicta contempserunt (II Par. XXXVI) . Quartum vero, quod majus omnibus est et gravius, quod nec veniale dicitur esse, quando Christum Dei Filium et hominem ab omni peccati contagione alienum (Isa. LIII; I Petr. II) , inique vendiderunt, et injusta condemnaverunt nece. Ecce in hac auctoritate quam adversum te induxi, cuncta quae objicere potueris nullo stare vigore probavi, et Christo rationabiliter convenire conclusi. Hac igitur et omnibus supradictis auctoritatibus in inconvulsa firmitate fundatis, probatum indubitanter arbitror esse tam longaevam hanc captivitatem ob Christi mortem et malevolentiam evenisse. Concluso autem quod propter Christum sit captivitas facta, consequitur quod et vos de ea non exibitis, donec patrum vestrorum in vobis peccatum emendabitis, idem quod non crediderunt credetis. Mundata vero mente cujusquam a culpa, confestim eum consequetur pietas divina. Quod etiam quidam doctorum vestrorum subtilius et occultis voluit exprimi verbis, si vestrae illud penetrasset duritia mentis. Interrogatus enim quando filius David esset venturus, « hodie, ait, si verbis credideritis ejus. » His enim verbis intelligi dedit quod quicunque quavis hora mandatis Christi obediens et credulus fuerit, illico Dei Filius ad eum accedit. Manifeste etiam et liquido tibi credo patere quaecunque ego vestrorum librorum probavi testimonio. Mecum igitur, frater, ejusdem Christi misericordiam implora, ut totius falsitatis errore sublato tuae mentis oculis verae fidei et totius bonitatis splendorem pariter et amorem infundat, et rectam fidem in futuro digna mercede compenset, ut per eam de captivitate exeas. Amen.
 
 ### TITULUS III. De stulta Judaeorum confutanda credulitate super mortuorum suorum resurrectione, quos credunt et resurrecturos esse, et iterum terram incolere.
 
 
-[0581C] {#pl.157.0581c}
+[581C] {#pl.157.581c}
 TITULUS III. De stulta Judaeorum confutanda credulitate super mortuorum suorum resurrectione, quos credunt et resurrecturos esse, et iterum terram incolere.
 MOYSES. Quod ad praesentem pertinuit titulum, quae scilicet nostrae tam longae captivitatis fuerit causa, quove modo eam valeamus effugere, cuncta quae de ea oportuit duci, inexpugnabilibus et evidentissimis probasti rationibus, nec quid de ea ulterius aut dubitandum, aut quaerendum sit video, unde ut ad alia transeamus, prout superius sunt in ordine digesta exopto. Quod igitur in libri nos exordio errare dixisti, eo quod post captivitatis evasionem, inusitatum nobis miraculum, scilicet mortuos qui denuo terras inhabitarent resuscitari a Deo crederemus, quare in hac fide errare tibi videamur, precor, aperias.
 
 
-[0581D] {#pl.157.0581d}
+[581D] {#pl.157.581d}
 PETRUS. Hoc miraculum vosmet asseritis esse praeter usum. Quidquid autem praeter consuetudinem evenit, sine auctoritate aut ratione, antequam eveniat non debet credi. Errorem igitur judico credere, quod nulla potes auctoritate probare.
 MOYSES. Hoc sane multis auctoritatibus probare valemus. Moysi enim hoc probatur testimonio dicentis ad populum Israel: Videte quod ego sim solus, et non sit alius Deus praeter me. Ego occidam et ego vivere faciam, percutiam et ego sanabo (Deut. XXXII) . Cum ergo Deus se occisurum promittat, et vivificaturum, quare tibi fides nostra super hac re videtur abjicienda
 
 
-[0582A] {#pl.157.0582a}
+[582A] {#pl.157.582a}
 PETRUS. Auctoritas ista a rationis exorbitat semita. Hoc enim verbum ad ostendendam suam omnipotentiam dicit, non quod ipse vestros mortuos suscitaturus sit.
 MOYSES. A Die qua Deus hoc se facturum promisit, usque in praesentem diem, concedis eum aliquando haec fecisse miracula?
 PETRUS. Omnia utique fecit. Ipse enim Mariam sororem Moysi prophetae, Job, Ezechiam, Naaman, et alios quamplures cum voluit percussit, cum voluit sanavit (Num. XII; Job. XII; IV Reg. III; XX) . Item ipsae in una nocte omnia primogenita Aegypti interfecit (Exod. XII) , et sub unius noctis spatio in castris Sennacherib centum octoginta quinque millia occidit (IV Reg. XIX) . Sed idem e contrario in manu Eliae filium viduae (III Reg. XVII) , in manu autem Elisaei Sunamitis filium suscitavit (IV Reg. IV) .
 
 
-[0582B] {#pl.157.0582b}
+[582B] {#pl.157.582b}
 MOYSES. Quandoquidem eum jam fecisse haec credis miracula, quid te credere prohibet eum adhuc quandoque facturum eadem ipsa?
 PETRUS. Omnipotentem mortuos suscitare posse non nego (I Cor. XV) , quin omnes homines in die judicii ab eo resuscitandos (Joan. V; Matth. XXIV) , et confiteor et credo, sed quod adjicitis, quia scilicet denuo terras inhabitaturi sint, non credo.
 MOYSES. Nec hoc tibi contra fidem esse debet videri, cum ab Elia vel Elisaeo resuscitatus, postea longam vitam duxerit, uxorem habuerit, filios genuerit, et pristina humanae vitae cuncta officia impleverit.
 
 
-[0582C] {#pl.157.0582c}
+[582C] {#pl.157.582c}
 PETRUS. Verum est et bene potuit esse, vel per miraculum vel per precem sancti viri, quia corpus nondum erat dissolutum, quamvis etiam nequaquam crederemus, nisi testimonium super hoc propheticum haberemus. Verum ea quae contra usum contingere solent, fides hominum suscipere facile non solet, nisi talium confirmentur auctoritate prophetarum, quibus omnium favor applaudat auditorum, et ut ea ipsa apertissime loquantur prophetae. Hoc autem nullus aperte pronuntiavit propheta. Sed cum vestri hoc dixerint doctores, nemo tamen ex his qui ante Christum fuerunt istud praedixit. Sequaces autem errorem hunc invenere ut Judaeorum gens in sua persisteret infidelitate.
 
 
-[0582D] {#pl.157.0582d}
+[582D] {#pl.157.582d}
 MOYSES. Et si doctores nostros seducendi causa finxisse haec astruis, quid de prophetis idem facientibus respondebis? Ait enim Isaias: Vivent mortui tui: interfecti mei resurgent. Expergiscimini et laudate qui habitatis in pulvere (Isa. XXVI) .
 PETRUS. Verba haec nequaquam ostendunt mortuos vestros ad inhabitandam terram resuscitari, quoniam si diligenter quod dicitur attendamus nec mortuorum resurrectionem ibi patenter praesignatam inveniemus. Alioquin sibimet propheta contrarius esse videbitur, cum in superioribus dixerit: Morientes non vivent, gigantes non resurgent (ibid.) . Quod igitur et a naturae usu dissentit, et ipsi prophetae contrarietatem ingerit, nequaquam secundum libitum uniuscujusque ad sensum naturae contrarium debet exponi, cum aliter sano sensu possit intelligi, nisi necessaria ratio ita coegerit accipi.
 
 
-[0583A] {#pl.157.0583a}
+[583A] {#pl.157.583a}
 MOYSES. Audire delectat quonam alio modo versus hujus sententiae juste queat intelligi.
 PETRUS. Duobus modis verbum hoc intelligi potest, videlicet ut vel de extremi judicii suscitatione dictum credatur, vel resuscitationis nomine captivitatis evasionem significaverit. Hic autem sensus magis ad literam pertinere videtur, cum paulo superius propheta suae gentis captivitatem et afflictionem defleverit, statimque divinae promissionis et pietatis solatium intulit dicens: Vivent mortui, et reliqua. Nec hanc evasionem quolibet incerto tempore, sed post modicum tempus eventuram insinuat dicens: Vade, populus meus, intra cubicula tua, claude ostia tua super te, abscondere modicum ad momentum, donec pertranseat indignatio (ibid.) . Haec ad captivitatem congruenter referuntur.
 
 
-[0583B] {#pl.157.0583b}
+[583B] {#pl.157.583b}
 MOYSES. Nunquidnam aliquid tale in verbis Danielis objicere poteris? Ait enim: Multi de his qui dormiunt in terrae pulvere vigilabunt, alii in vitam aeternam, alii in opprobrium ut videant semper (Dan. XII) .
 PETRUS. Tanto longius auctoritas haec a tua discrepat intentione, quanto evidentius de ultimo judicio intelligitur dicta fuisse. In illa enim resurrectione, ibunt vel in vitam aeternam vel in aeternum opprobrium (Joan. V; Matth. XXV) .
 
 
-[0583C] {#pl.157.0583c}
+[583C] {#pl.157.583c}
 MOYSES. Inveniesne aliquid quod contra Ezechielem prophetam dicere possis? Qui cum plures mortuos divina suscitasset virtute, de futuris quoque his vaticinatus est verbis: Haec dicit Dominus Deus: Ecce ego aperiam tumulos vestros, et educam vos in terram Israel (Ezech. XXXVII) . Et post pauca: Et requiescere vos faciam super humum vestram (ibid.) . Ecce et mortuos suscitandos, et terras suas inhabitaturos apertissime propheta atque indubitanter ostendit.
 PETRUS. Hoc prius debemus discutere, ut scilicet quali eos suscitaverit modo valeamus agnoscere, videlicet utrum post suscitationem omnia humani corporis officia expleverint, necne. Nam et hoc plerisque in dubium venit.
 
 
-[0583D] {#pl.157.0583d}
+[583D] {#pl.157.583d}
 MOYSES. Ut nostri testantur doctores, non per somnium sed vigilans eos exsurgere fecit. Et ut hoc magis verum esse innotescat, ipsos omnes mortuos quos ipse suscitavit de Ephraim tribu perhibent fuisse, quos in egressione populi de Aegypto dicitur obiisse in Philisthinorum regione. Haec autem suscitatio signum fuit futurae, ut quemadmodum illi omnes sunt per eum suscitati, sic et reliqui universi quandoque credantur suscitandi.
 PETRUS. Quomodo illis veram et perfectam contulit resurrectionem, cum animam nequaquam illis reddiderit rationalem?
 MOYSES. Qualiter eos non rationalem recepisse animam contendis, cum idem propheta ex Dei praecepto ad spiritum vaticinetur talibus verbis? Haec dicit Dominus: A quatuor ventis veni, spiritus, et insuffla super interfectos istos et reviviscant. Et prophetavi sicut praeceperat Dominus, et ingressus est in ea spiritus, et vixerunt, steteruntque super pedes suos exercitus grandis nimis valde (ibid.) .
 
 
-[0584A] {#pl.157.0584a}
+[584A] {#pl.157.584a}
 PETRUS. Spiritus hic qui a quatuor venire ventis jubetur, nequaquam rationalis est anima, sed quae ex quatuor elementorum fit conjunctione.
 MOYSES. Ex verbis tuis intelligitur aliud esse spiritum corporalem, aliud animam rationalem: quod si ita est, tunc et eorum opera sunt diversa.
 PETRUS. Ita esse nemo sapiens dubitat.
 MOYSES. Utriusque differentiam audire desidero.
 
 
-[0584B] {#pl.157.0584b}
+[584B] {#pl.157.584b}
 PETRUS. Spiritus corporalis corpus quidem levissimum est et subtilissimum, quod in hominis corpore ex quatuor elementorum fit conjunctione, et ex eo loco in omnes spargitur venas, ipsique corpori tribuit vitam, et halitum, et arteriis assiduum pulsum, et naturalem hominis motum, hoc cum corpore quod vivificat simul corrumpitur. Est autem rationalis anima substantia per se subsistens incorporea voluntario motu moveri faciens corpus, ipsa tamen immobilis permanens, corpore quoque cui inhaeret corrupto, incorruptibilis existens, generi etiam adjuncta speciem hominis ipsa perficiens.
 MOYSES. Memini multos ante nos dixisse animam rationabilem ex quatuor elementorum conjunctione creari. Quae conjunctio, cum subtiliter fit, nihil densitatis habens in se, dixerunt animam subtilem esse; si vero obscuritatis aliquid habeat et spissitudinis, dixerunt animam segnem esse et obtusam tali illud argumento probantes. Ex adjunctione, inquiunt, quarumdam rerum talia gigni saepe videmus, colores scilicet, virtutes et opera quae de nulla illarum si disjunctae sigillatim accipiantur proveniunt. Similiter quoque igne et aere, aqua, terra pariter junctis, rationalis producitur anima, quae tamen si quaeratur in singulis, non invenitur manifesta.
 
 
-[0584C] {#pl.157.0584c}
+[584C] {#pl.157.584c}
 PETRUS. Si ex corpore quatuor elementorum conjunctione perfecto rationalis nascitur anima, debet ergo deficiente corporis robore animae virtus deficere. Si autem virtus animae, cum corporis deficit robore, sequitur ergo ut inchoante corporei vigoris dissolutione, pariter dissolvatur et virtus animae. Quod si concedatur corrupto corpore, anima etiam corrumpi concluditur.
 
 
-[0584D] {#pl.157.0584d}
+[584D] {#pl.157.584d}
 MOYSES. Rectus ordo consequentiae sic evenire demonstrat.
 PETRUS. Sed argumenti conclusio oculorum fidem impugnat. Saepe enim contingit, quanto magis corpus debilitatur et morti appropiat, ut tanto magis convalescat anima, veluti aliquoties multis infirmis solet accidere, ut quanto morti proximior est, tanto perspicaciori mentis acumine plus solito recordetur, et cuncta provideat, et in ipso quo melius anima vigeat, momento homo intereat. Cum autem tanta ut dixi perspicacia vigeat anima, tunc omnia languentis corporis plus decrescunt officia. Invenimus praeterea senes plerosque cum ad talem pervenerint senectutem, ut nulla sit in eis fortitudo corporea, tunc pollere consilio animam et omni sapientia. Hinc itaque evidens colligitur ratio, quod nequaquam de elementorum copula rationalis prodeat anima, sed sicut superius diximus, sit per se subsistens substantia. Quidquid enim unum numero existens et in sui natura immutabile permanens, contrariorum est susceptibile, substantia est utique per se subsistens. Quoniam igitur anima una est numero, veluti Platonis, Socratis, sive cujuslibet unius hominis anima, nec in sui natura ullatenus permutatur, sed boni malique est susceptibilis, restat necessario ut sit per se subsistens substantia. Hoc autem modo probatur quod non sit corporea. Omnis corporis qualitas humanis subjacet sensibus. Cujuscunque autem rei qualitates nulli corporeo subjacent sensui, nec corporea est ipsa dicenda. Qualitates autem animae bonum sunt et malum, quae nullo corporeo percipiuntur sensu. Anima igitur non est corporea. Item idem alio sic probatur argumento. Omne corpus aliquo corporeo percipitur sensu. Anima autem nulli subjacet corporis sensui. Non est ergo corporea. Haec etiam anima corrupto corpore non corrumpitur. Corporis namque corruptio tribus modis fit, vel cum quid marcessit et arescit, ut in arboribus videmus et herbis, vel cum detrimentum sui patitur, ut sal vel fenum cum de loco ad locum movetur, vel cum dissolvitur, ut domus cum destruitur, vel aliquod vas cum frangitur. Nulla autem harum fit nisi vel in corpore, vel in re quae corpori accidit. Sed anima nec corpus est, nec fundatur in corpore. Nullo itaque horum modo corrumpitur. Praeterea haec ipsa rationalis anima hominis speciem complet, quoniam ipsa rationalem efficit hominem.
 
 
-[0585C] {#pl.157.0585c}
+[585C] {#pl.157.585c}
 MOYSES. Quid Spiritus corporalis a rationali differat anima patenter agnovi. Sed quoniam philosophi dicunt in homines tres esse animas, postulo ut quaenam hae sint aperias.
 PETRUS. Tres illae quas dicunt animae, sunt anima vegetabilis, anima bestialis, anima rationalis.
 MOYSES. Harum singularum opera et officia ut dicas expostulo.
 
 
-[0585D] {#pl.157.0585d}
+[585D] {#pl.157.585d}
 PETRUS. Ab imis ad superiora gradatim ascendere libet. Vegetabilis animae duo sunt officia. Facit enim rerum incrementum, et corporibus ipsis praestat nutrimentum. Hoc autem utrumque non facit nisi per quatuor naturae virtutes, appetitivam scilicet, retentivam, digestivam et expulsivam. Et haec anima in omnibus invenitur virgultis de terra nascentibus, et universis animalium speciebus. Officia autem bestialis animae, vere sunt corporis sensus, motus etiam de loco ad locum. Haec autem in animalibus tantum reperitur, et haec anima cum spiritu corporali quasi quibusdam nexibus counitur. Rationalis autem animae haec sunt officia, meditari, meditata recordari, discernere, fixum aliquid ac certum firmare, memoriam habere, et velle rerum causas discutere, et discussis ad rei veritatem pervenire. Haec in nulla animalis specie, nisi in solo permanet homine.
 
 
-[0586A] {#pl.157.0586a}
+[586A] {#pl.157.586a}
 MOYSES. Quali modo istae tres animae in uno convenerint homine: duae vero in irrationalibus animalibus. Tertia autem sola in omnibus de terra nascentibus, et ignoro, et vehementer admiror.
 PETRUS. In quorumdam philosophorum libris legi, quod cum rerum placuit creatori animantium omnium atque virentium procreare corpora, quatuor in unum commiscuit elementa, et eorum qualitates aliam sua temperavit contraria, et ex illa commixtione procreata sunt corpora supradicta. Ex qualitatum vero temperantia quatuor provenerunt naturae, quas praediximus virtutes, appetitiva scilicet, retentiva, digestiva et expulsiva. Corporibus autem hujusmodi procreatis omnibus quidem vegetabilis adhaesit anima et sua in eis exercuit officia, crescendo scilicet, nutriendo et generando. Subtilioribus autem bestialis juncta est anima, ut sua in eis exhibere posset officia, praestando scilicet sensum et motum de loco ad locum. Quod autem ex eis omnium subtilissimum, levissimum fuit et temperatissimum, et ad suscipiendam rationem aptissimum illi se rationalis anima sociavit et illa sua quae praediximus officia ibi exhibuit. Hoc itaque modo juxta voluntatem Dei ac dispositionem, tres illae animae omnes convenerunt in homine, in animalibus irrationalibus solummodo duae. Tertia autem sola in arboribus et herbis quae nascuntur de tellure.
 
 
-[0586C] {#pl.157.0586c}
+[586C] {#pl.157.586c}
 MOYSES. Bene tui gratia quod ignorabam ostendisti, sed unum restat quod mihi postulo aperiri. Cum enim corpora omnia de quatuor sint elementis composita, vehementer admiror quare alia aliis existant leviora.
 PETRUS. Hoc contingit sive ex diversitate quantitatum elementorum, in corporum creatione inaequaliter adjunctorum, et ex diversitate temperantiae qualitatum eorum. Quod si largius nosse desideras, in libris invenies philosophorum, quia ad praesens de hujusmodi re explananda, nec tempus habemus, nec locum, ad vestrum potius est nos redire propositum.
 
 
-[0586D] {#pl.157.0586d}
+[586D] {#pl.157.586d}
 MOYSES. Huc usque satis philosophice tractasti, quae distantia sit inter spiritum corporalem et animam rationalem. Sed quoniam minus doctorum simplices mentes subtilium rationum profunda non penetrant, eamdem differentiam legis aut prophetarum quaeso, si vales, testimonio proba, ut quorum profundarum rationum gravitas non illustravit mentem, eis saltem auctoritas faciat fidem.
 PETRUS. In exordio libri Geneseos Moyses ait propheta: Formavit Deus hominem de limo terrae, et inspiravit in faciem ejus spiraculum vitae, et factus est homo in animam viventem (Gen. II) , per spiraculum scilicet vitae spiritum corporalem, per animam vero viventem, rationalem intelligens animam.
 
 
-[0587A] {#pl.157.0587a}
+[587A] {#pl.157.587a}
 MOYSES. Per spiraculum vitae rationalem animam nos intelligere possumus.
 PETRUS. Quod dicis stare non potest. In eodem enim lib. in sequentibus scriptum est: Consumpta est omnis caro quae movebatur super terram, volucrum, animantium, bestiarum atque reptilium quae reptant super terram, universi homines, et cuncta in quibus spiraculum vitae est, in terra mortua sunt (Gen. VII) . Ecce enumeratis volucribus, animantibus bestiarum atque reptilibus, sive hominibus, subito intulit, cuncta in quibus est spiraculum vitae mortua sunt. Si igitur per spiraculum vitae animam intelligi voluisset rationalem, jam cuncta rationalem animam habent. Sed cum nulla creatura praeter hominem rationalem habeat animam, constat quia per spiraculum vitae nequaquam rationalem significaverit animam. Salomon quoque sapientissimus idem sentiens ait: Quis novit si spiritus filiorum Adam ascendat sursum, et si spiritus jumentorum descendat deorsum? (Eccle. III.) Ecce spiritum hominis quoniam post corpus incorruptibilis permanet, sursum ascendere, spiritum vero jumentorum qui cum corpore simul corrumpitur et interit, deorsum descendere perhibet.
 
 
-[0587B] {#pl.157.0587b}
+[587B] {#pl.157.587b}
 MOYSES. Aliud rationalem animam, aliud spiritum corporalem esse ex omnibus partibus manifeste cognovi, ipsumque spiritum corporalem de quatuor elementorum conjunctione fieri. Spiritum ergo quem Ezechiel propheta a quatuor mundi partibus ex Dei jussu venire praecepit (Ezech. XXXVII) , spiritum corporalem intelligi debere cognosco, et de mortuis quos suscitavit quod rationalem animam receperunt, licet sic a multis credatur, nullam, confiteor, auctoritatem reperio. Ipsam tamen quoquo modo facta fuerit resurrectionem, signum futurae resurrectionis, et dico et credo fuisse, quod Deus scilicet nostros quandoque qui denuo terras inhabitent resuscitaturus sit mortuos, quemadmodum idem propheta superius ostendit dicens: Et scietis quia ego Dominus cum aperuero sepulcra vestra, et eduxero vos de tumulis vestris populus meus, et dedero spiritum meum in vobis, et vixeritis, et requiescere vos faciam super humum vestram (ibid.) .
 
 
-[0587C] {#pl.157.0587c}
+[587C] {#pl.157.587c}
 PETRUS. Hoc sane potuit dici de mortuorum resuscitatione in die judicii.
 
 
-[0587D] {#pl.157.0587d}
+[587D] {#pl.157.587d}
 MOYSES. Si de illo intelligi volebat judicio, non debuerat in sententiae fine dicere requiescere vos faciam super humum vestram. Tunc enim nemini super terram suam requiescere licitum erit.
 PETRUS. Requies ista hoc modo accipi potest, ut animam significet requiescere in corpore, quod non immerito terrae nomine de qua sumptum est exprimitur, teste insuper Scriptura, quae frequenter illud nomine terrae appellat. Ait enim Moyses: Formavit Deus hominem de limo terrae (Gen. II) . Ecce homo cum quatuor elementorum fit conjonctione perfectus, de terra tantum quae est unum elementum dicitur factus, sed non inconvenienter, quia terrae nomine significat corpus. Intelligere possumus ergo quod dicit, faciet eos requiescere super humum suam, quod anima redibit ad corpus, et judicabitur utrumque (I Cor. XIII; II Cor. III; I Thess. IV) . Hic autem sensus in illius prophetiae explanatione sano intellectu concipi potest, ita ut nec Scriptura aliqua vel ratio ulla eis videatur contraria. Quidquid autem in tenebrosis dictis prophetarum, multis accipi potest modis, ita ut quis eam exponens, nec a Scripturae testimonio, nec a rationis exorbitet semita, nihil est inconveniens si quis eam diverso, sed justo exposuerit sensu. Si cujus autem talis sit expositio, quae vel a Scriptura vel a ratione aut sit aut videatur extranea, ea justo judicio carere viribus est aestimanda. Quoniam ergo tua explanatio tam Scripturae quam rationi invenitur contraria, aequitatis judicio est repellenda.
 
 
-[0588B] {#pl.157.0588b}
+[588B] {#pl.157.588b}
 MOYSES. Quonam modo sententia mea sit Scripturae contraria, audire delectat.
 PETRUS. David propheta de mortuis taliter inquit: Sepulcra eorum domus illorum in aeternum; tabernacula eorum in progenie (Psal. XLVIII) . Item de eadem re: Introibit usque in progenies patrum suorum, et usque in aeternum non videbit lumen (ibid.) . Item alibi: Sicut vulnerati dormientes in sepulcris, quorum non es memor amplius, et ipsi de manu tua repulsi sunt (Psal. LXXXVII) . Job etiam idem sentiens dicit: Memento quia ventus est vita mea, et non revertetur oculus meus ut videat bona, nec aspiciet me visus hominis. Oculi tui in me, et non subsistam. Sicut consumitur nubes et pertransit, sic qui descendit ad inferos non ascendet, nec revertetur ultra in domum suam, nec cognoscet eum amplius locus ejus (Job VII) . Idem alibi: Vadam et non revertar ad terram tenebrosam (Job X) . Item idem: Homo cum dormierit non resurget (Job XIV) . Salomon etiam his consona sentit dicens: Viventes sciunt se esse morituros, mortui vero nihil norunt amplius, nec habent ultra mercedem, quia oblivioni tradita est memoria eorum. Amor quoque et odium et invidia simul peribunt, nec habent partem in hoc saeculo et in opere quod sub sole geritur (Eccle. IX) . Ecce Salomon sapientissimus, caeterorum auctoritatibus concors existit, quod mortui scilicet ad hoc ut terras inhabitent, resuscitandi non sint, et tamen quod quandoque resurgent perhibet dicens, quod non habent partem in his quae sub sole geruntur, id est in terrenis, per hoc videlicet innuens, quod in his partem sint habituri, quae supra solem fiunt, id est in coelestibus.
 
 
-[0588D] {#pl.157.0588d}
+[588D] {#pl.157.588d}
 MOYSES. Introductarum rationum aut auctoritatum medietas sapienti cuilibet satis sufficeret. Verumtamen quoniam expositionem nostram tam Scripturae quam rationi contrariam esse dixisti, restat ostendas in quo a ratione dissentiat.
 PETRUS. Nonne creditis quia, cum vestri resurrexint mortui adveniente uncto, Adam quoque et Seth, Mathusalem, Abraham, Isaac et Jacob, Moyses et Aaron, caeterique patriarchae et prophetae, et omnes justi qui ante adventum ejus obierunt, pariter cum eis sint resurrecturi, et omnia humani corporis officia agentes et patientes, pristinosque ritus recolentes, antiquo more terras denuo sint inhabitaturi, et Aaron ac filii ejus sacrificium ut olim oblaturi, et a Moyse sacerdotalibus vestimentis induendi sint?
 
 
-[0589A] {#pl.157.0589a}
+[589A] {#pl.157.589a}
 MOYSES. Ita nostros doctores cuncta dixisse negare non valeo.
 PETRUS. Quisnam rogo tunc maximus erit pontifex?
 MOYSES. Quis Aaron major esse poterit?
 PETRUS. Quid igitur de Eleazaro multisque aliis tunc fiet, qui olim omnes summi fuere pontifices? Eruntne simul uno tempore maximi, an illius ordinis dignitate privabuntur? Si dixeris vivente Aaron eos summo sacerdotio fungi non posse, quid ergo eis proderit resurrectio? Plus enim ad dedecus et incommodum, quam ad decus et utilitatem erit eis resurgere, meliusque eis fuisset in morte permanere, quam aerumnosam ducere vitam, licet et Moysi lex in hoc facto destruatur, qua praeceptum habetur, ne quis majori sublimatus ordine ulterius ad minorem reducatur. Si autem omnes in summi sacerdotii ordine aequales futuros esse concesseris, honorem suum Aaron adimis, quia nullus inter complures aequales, excellentem habere potest honorem. Praeterea multis pontificibus multa necessaria sunt templa. Ex hoc ergo aliud inconveniens itemque legis destructio sequitur, praecipientis, nec plus quam unum sacerdotem, nec plus quam unum existere templum.
 
 
-[0589B] {#pl.157.0589b}
+[589B] {#pl.157.589b}
 MOYSES. Argumentum quod tuae obstet rationi non habeo. Video enim aut novam nos legem habituros concedere: aut Moysi legem nequaquam totam consistere posse.
 
 
-[0589C] {#pl.157.0589c}
+[589C] {#pl.157.589c}
 PETRUS. Gaudeo quia veritatis lumen ex parte jam animo tuo illabitur. Dic ergo, nunquid plures reges babituri estis, an unum?
 MOYSES. Unum utique habere debemus, sicut propheta Ezechiel perhibet dicens: Unum pastorem omnes habebunt (Ezech. XXXVII) . Si enim fuerint plures, cum concordes esse non poterunt, regni pacem destituent.
 PETRUS. Sapienter respondere inchoasti. Sed quisnam ille rex erit potes edicere?
 MOYSES. Unctus, in cujus adventu captivitatem sumus evasuri, mortuique nostri sunt suscitandi, nostrique merito moderamen habere debet imperii.
 
 
-[0589D] {#pl.157.0589d}
+[589D] {#pl.157.589d}
 PETRUS. Bene quod dicis esse posset, si unctus ille homo et Deus esset. Si vero ut creditis homo tantum futurus sit, quid tunc Abraham, Isaac et Jacob sunt facturi, Moyses etiam caeterique prophetae? Nunquid ejus subjicientur ditioni?
 MOYSES. Non mirum videri debet, si ejus subjecti fuerint potestati. Sic enim et Samuel subjectus est Sauli, et Elias Achab regi, et Elisaeus Joram et alii multi prophetae regibus suis.
 PETRUS. Rerum praesentium similitudo non convenit. Nam, etsi prophetae, qui minime reges fuerunt, regibus subditi fuerint, non ideo convenit aut est necesse ut rex propheta cuiquam terreno regi subjiciatur, velut Abraham et David, et Josue, quorum quisque fuit rex atque propheta, Moyses etiam qui et rex, et propheta et legislator totius exstitit populi, cui legis liber tale testimonium perhibet dicens: Non surrexit propheta ultra in Israel, sicut Moyses, quem nosset Dominus facie ad faciem, in omnibus signis atque portentis quae misit super eum (Deut. XXXIV) . Nonne cum isti tanti talesque viri resuscitati illius uncti fuerint juri subjecti, nonne, quaeso, melius fuisset eis ne resuscitarentur? Praeterea duo inde inconvenientia proveniunt. Si enim minor eo est Moyses, Scriptura ergo mentitur; si autem major, tanto plus vilificatur.
 
 
-[0590A] {#pl.157.0590a}
+[590A] {#pl.157.590a}
 MOYSES. Ipsum ergo Moysen regem esse proponamus.
 
 
-[0590B] {#pl.157.0590b}
+[590B] {#pl.157.590b}
 PETRUS. Quid ergo unctus ille facturus est? Quid etiam Abraham, Isaac et Jacob sunt facturi, quos Moyses ipse dum viveret in tanto pretio habebat (Exod. XXXII) , quod cum aliquid a Deo implorabat, pro eorum amore se adepturum esse orabat? In magno si attendas discrimine estis. Sed volo ut dicas, si nosti, nunquidnam illi qui tunc suscitandi sunt mortui, naturam et potestatem habebunt filios generandi?
 MOYSES. Ut quid responsurus sis audiam, illos generaturos negabo.
 PETRUS. Volo prius respondeas, si generationis officium in eis natura negabit, aut legis jussum prohibebit.
 
 
-[0590C] {#pl.157.0590c}
+[590C] {#pl.157.590c}
 MOYSES. Legis praecepto eos constringendos respondeo.
 PETRUS. Cum igitur Moysi lex filios procreari praecipiat, novam vos legem habituros demonstras, quod est contra fidem vestram.
 MOYSES. Natura eis non lege generationem inhibitam esse mutata vice probabo.
 PETRUS. Stare quod dicis non potest. Auditus enim abhorret, et mens credere refugit, aliquod animal modo esse cui sit naturale generare non posse, nisi aliquo interveniente, vim generandi amittat. Quod si naturam ipsam esse dixeris novam, non debes dicere eos resuscitandos, sed novam creaturam futuram similem primae in forma tantum, non in natura tota, comedent quippe et bibent, sed non generabunt.
 
 
-[0590D] {#pl.157.0590d}
+[590D] {#pl.157.590d}
 MOYSES. Quidquid hactenus mutata altercatione locuti sumus, non tam ex veritatis defensione quam ex syllogismorum ambagibus diximus. Fides enim nostra est, quia quemadmodum caetera humanitatis officia, sic et generandi naturam habebunt, adeo ut mulierem quotidie concepturam, quotidie parituram credamus.
 PETRUS. Quod dicis vix humanae aures possunt audire. Ut enim quae dicis vera fatear esse, scilicet ut in unctum et credituri sunt omnes et resuscitandi: at cum quotidie filios procrearent, profecto, nec terra eos caperet etiam si dupliciter major esset, aut pontus etiam terra fieret et adeo loci coarctarentur angustia, quod non haberent quae colere possent arva, imo inde semper esset inter eos pro terrae angustia certamen et rixa. Cum item suscitentur omnes, redibit quisque vir ad uxorem suam quam habuit, aut aliam novam habebit?
 
 
-[0591A] {#pl.157.0591a}
+[591A] {#pl.157.591a}
 MOYSES. Quisque sane rehabebit suam. Haec namque erit laetitiae consummatio.
 PETRUS. Illa igitur mulier quae post tres aut plures habitos maritos est mortua, in resurrectione quem ex his est habitura? (Matth. XXII; Luc. XX; Marc. XII.) Nam, si primum habituram responderis, lex Moysi destruetur dicentis, quod post secundum non debeat ad primum redire maritum; si vero alium quam primum babituram responderis, in eo etiam est destructio legis, eadem namque jubente, primo viro vivente, nec eam repudiante, cuiquam non poterit nubere (Lev. XX) . Sed ecce cum tot suscitati, totque post eos fuerint nati, quilibet horum erunt quandoque morituri?
 
 
-[0591B] {#pl.157.0591b}
+[591B] {#pl.157.591b}
 MOYSES. Immortales exinde permanebunt.
 PETRUS. Ratio stare non posse quod dicis demonstrat. Cum enim homo comederit, biberit, generandi usum habuerit, necesse est quod ex quatuor elementis compositus sit. Quidquid autem taliter compositum est, id etiam corrumpi necesse est. Ergo et eos mortis corruptioni cum taliter compositi sint, subjacere necessitas concludit. Rursus, si immortales fuerint, jam nequaquam speciali, quae nunc est hominis, subjiciuntur diffinitioni. Diffinitio enim hominis est animal rationale, mortale. Sed de immortalibus hominibus diffinitio ista praedicari non potest. Quare nec specialis homo. Unde per hoc medium colligitur recte, ut quos homines vocas, homines non sint, quod est inconveniens. Iterum sicut superius diximus, multitudini eorum spatium totius terrae non sufficere posset, si ipsam maximam multitudinem immortalem asseramus, cum supra sine intermissione eos generaturos esse dixerimus, et si ad lapidum modum sibimet superponerentur, nullatenus in duplicato terrae spatio concluderentur.
 
 
-[0591C] {#pl.157.0591c}
+[591C] {#pl.157.591c}
 MOYSES. Cum immortales eos esse defendere nequeam, saltem mortales concedam.
 PETRUS. Cum morituros eos esse concedas, volo dicas, illa resurrectio utrum erit eis ad poenam an ad coronam.
 
 
-[0591D] {#pl.157.0591d}
+[591D] {#pl.157.591d}
 MOYSES. Ad gloriam et honorem illa erit resurrectio, ut uncti gloriam et regnum conspiciant, et perfectam corporis et cordis habeant laetitiam.
 PETRUS. De statu interim bonorum donec resurgant, audire volo quid sentias, scilicet utrum in poenis an in quiete usque ad resurrectionis tempus permaneant.
 MOYSES. Quietis eos beatitudine cum Deo perfrui certissimum est.
 PETRUS. Quandoquidem ut asseris ita est, resurrectio illa ad poenam potius quam ad coronam futura est. Cum enim nunc aeternae vitae munere glorientur, cur iterum in corporum ergastulis retrudentur, ubi fame, siti, vigiliis, et variis atque innumeris denuo cruciatibus agitentur? Quin insuper secundum tuam sententiam secundae mortis timorem et poenam sustinebunt. His omnibus satis cuilibet patet, resurrectionem illam magis illis ad dedecus quam honorem et gloriam fieri.
 
 
-[0592A] {#pl.157.0592a}
+[592A] {#pl.157.592a}
 MOYSES. Et si nunc in quiete et deliciis permanent, de quibus ad corporum sint redituri angustias, sed tamen tanta eis erit exsultatio unct praesentiam cernere, et ejus regno exsultare, Hierosolymis ut olim habitare, in templo veterum ritu sacrificare, ut et corporum poena sit eis nulla, et quam modo habent, requies habeatur postea pro minima.
 PETRUS. Quod dicis a veritatis exorbitat semita. Nullus enim praesentis mundi honor et gloria aeternae vitae deliciis et quieti comparatione convenit aliqua quia nec uno momento quisquam hujus mundi poterit sine labore et poena uti deliciis. Illius autem beatae vitae gloria, nulla intercedente molestia permanet perpes et continua, praecipue cum vestri testentur doctores, omnem hujus mundi honorem et gloriam idem esse ad illius vitae delicias, quod est unum ad sexaginta. Patet insuper cuilibet, nisi quis totius rationis sit expers, incomparabiliter majus esse gaudium cernere Deum, quam talem, qualem vos dicitis.
 
 
-[0592B] {#pl.157.0592b}
+[592B] {#pl.157.592b}
 MOYSES. Quaecunque hactenus locuti sumus, ratiocinandi et argumentandi causa diximus. Haec enim est nostrae fidei certitudo, quia resuscitandi sint, comedendi, et bibendi, sive generandi et naturam et usum sint habitaturi, et post mille annorum transacta curricula, in perpetuae beatitudinis et immortalitatis regnum sine aliqua morte transferendi.
 
 
-[0592C] {#pl.157.0592c}
+[592C] {#pl.157.592c}
 PETRUS. Si immortales concedis, ad pristinum inconveniens redis. Intra mille etenim annos, in tantum multitudo propagabitur eorum, ut nullo modo intra terrae concludi valeant ambitum. Multo minus igitur ad incolendos agros ullum supererit spatium. Insuper etiam illud quod supra diximus est in questione, quia patriarchae, prophetae et omnes justi, qui jam fulgebant in gloria, novis denuo poenis subduntur reducti ad corpora. Item aliud: Omne enim quod comedit, bibit et gignit, delectatur etiam ac tristatur, procul dubio ex quatuor elementis compositum non dubitatur. Quomodo autem quod ex eis componitur, et passionibus praedictis afficitur, cum eisdem affectibus sine mutatione in regnum illud transferetur? Sed ut omnia concedamus, quidnam de his qui adveniente uncto et post nascituri sunt es dicturus? Moriturosne esse asseris necne?
 
 
-[0592D] {#pl.157.0592d}
+[592D] {#pl.157.592d}
 MOYSES. Morientur sane in Christi regni fine.
 PETRUS. Quid igitur facient parentes eorum in morte ipsorum? Melius namque illis foret non resurgere, quam tantum dolorem ex eorum morte sustinere.
 MOYSES. Dicamus ergo eos non esse morituros.
 
 
-[0593A] {#pl.157.0593a}
+[593A] {#pl.157.593a}
 PETRUS. Tunc mentitur Scriptura quae dicit, David scilicet in psalmo: Quis est homo qui vivet et non videbit mortem? (Psal. LXXXVIII.) Undique igitur, si perpendas, sunt tibi semitae rationis et diffugii clausae, quod nullatenus eo quo dicis modo fieri possit mortuorum resurrectio, propter quod idem superius destruxeramus legis testimonio. Quomodo ergo, frater, anima tua hujusmodi fabulis auscultans potest indulgere? Mecum itaque Domini misericordiam precare, ut sicut me, sic te quoque ab hujus infidelitatis absolvat errore. Amen.
 
 ### TITULUS IV. Ad ostendendum Judaeos de tota lege Moysi, nisi parum observare, et illud parum Deo non placere.
 TITULUS IV. Ad ostendendum Judaeos de tota lege Moysi, nisi parum observare, et illud parum Deo non placere.
 
 
-[0593B] {#pl.157.0593b}
+[593B] {#pl.157.593b}
 MOYSES. Cordium Illuminatori non immerito gratias ago, qui tantae caecitatis tenebras, etsi sero, a nostro depulit animo. Tibi quoque non injuste maximas grates rependo, qui et apertissimarum et inexpugnabilium luce rationum, hujus a me infidelit tis errorem tulisti. Nunc si placet coeptum ex ordine prosequens, sequentem propositorum nostrorum aperi partem. Dixisti enim nos de praeceptis legis minimum quid agere, et id ipsum Deo non placere. Quod quare vel qua intentione dixeris, inhianter audire desidero.
 PETRUS. Quod dixi vos de legis mandatis minimum quid observare, nec auctoritatis, nec rationis, cum liquido pateat, indiget probatione, ut in ipsis sacrificiis probari potest, quae nequaquam celebratis. Nam nec agni victimam prout olim matutino et vespertino immolatis tempore, nec neomeniarum, Sabbatorum, caeremoniarumque holocausta celebratis, nec panis, vini et olei quae similiter postposuistis libamina (Num. XXVIII; Psal. LXXX) , aut quotidianum etiam apparatum mensae, in qua septimo semper die panes propositionis ministrare vestri patres consueverant (Exod. XXV) . Luminaria quoque matutino tempore praeparata, vespertino accendebant, eisdemque temporibus thymiama thuribulis impositum in templo cremari faciebant, ordinationes etiam atque unctiones sacerdotum, variasque vestimentorum mutationes (Exod. XXX) , nec multimodas in sumendis cibis varietates, ministeriorum quoque per singulas hebdomadas vicissitudines, secundum legis praecepta servabant (Lev. VIII) , Levitas etiam secundum legem electos ordinabant (Deut. XIV) , et musicis instrumentis prout Moyses instituerat psallere faciebant (Levit. III; Psal. LXXX) . Primogenitum autem hominis atque immundorum animalium pretio redimebant (Num. X) , primitivosque arborum fructus, in esum Domini offerebant altario (Exod. XIII) , qui in esum sacerdotibus credebant (Lev. XXIII) . Trium annorum fructus in arboribus permanens, nihil conferebant utilitatis. Quarto anno omnis fructus earum sanctificabatur laudabili Domino. Primitias quoque fructuum sacerdotibus offerebant (Num. XVIII; Exod. XXXVI) , et ex duabus decimis unam dabant Levitis, alteram Hierusalem in loco sancto comedendam deportabant. Levitae etiam decimam decimae quam accipiebant eisdem sacerdotibus persolvebant. Septimus autem annus Sabbatum erat terrae, quinquagesimus vero jubilaeus (Lev. XXV) . Lex etiam omnis leprae et leprae percussurae vestigium (Lev. XIII) , et domorum cicatricis, et erumpentium papularum lucentes maculae, et in varias species colorum mutatorum, ut posset sciri quo tempore mundum quid vel immundum esset sacerdotum erat judicio subdita. Lex quoque ejus qui fluxum seminis patiebatur et mulieris quae menstruis temporibus separabatur (Lev. XV) , sacrificiaque purificationis eorum, sacerdotum constituebantur arbitrio. Si quis hominis mortui tentorium introiret, aut cadaver occisi tetigisset, sive os illius aut sepulcrum tam ipse quam universa vasa tentorii, immunda erant, donec combustae vitulae cineribus aspersa mundarentur (Deut. XIV) . Praeterea alia quamplurima in lege praecepta sunt (Lev. IV) , quae a vobis jam dudum omnino praetermissa sunt.
 
 
-[0594B] {#pl.157.0594b}
+[594B] {#pl.157.594b}
 MOYSES. De legis praeceptis quae minime observamus nequaquam redarguendi sumus, cum et patria nostra exules simus, temploque et legitimis careamus.
 PETRUS. Excusationis causam invalidam protulisti. Nam si Deo vestra sacrificia accepta essent, non vos ita de terra ejecisset, ut haec quae jusserat minime possetis implere.
 MOYSES. Absit ut nos ideo de solo paterno expullisset, ne ejus praeceptis obsecundari valeremus quoniam non esset opus sapientis et justi aliquid jubere, quod idem postmodum fieri prohiberet. Et iterum cur ea non fecerimus, rationem habeat a nobis exigere, sed quia deliquimus in conspectu ejus, iratus adversus nos, ejecit de terra ubi ejus non possumus implere praecepta. Nostra itaque impossibilitas non erit inculpanda, donec tempus adveniat, quo ad terram habitationis nostrae revertamur, et tunc ea quae jussit nobis Dominus opere complebimus, eique sacrificium nostrum acceptabile erit, quemadmodum propheta testatur Malachias dicens: Et placebit Deo sacrificium Juda et Hierusalem sicut dies saeculi, et sicut anni antiqui (Malac. III) .
 
 
-[0594C] {#pl.157.0594c}
+[594C] {#pl.157.594c}
 PETRUS. Hujus prophetiae testimonium, nihil ad nostrum attinet propositum. Nam, si praecedentem et sequentem discusseris historiam, de sacrificiis templi quod Esdrae temporibus aedificatum est, dictum esse invenies (III Esdr. VIII) . De exilio autem vestro quod dixi idem confirmo, scilicet quod ideo vos de terra ejecit, ne sacrificia faceretis, neomenias, vel quaslibet festivitates coleretis pristino more, nec templi limina tereretis. Cum enim Deus per Moysen sacrificia fieri praecepit, ideo utique fecit, ut in eum recte credentes, et tota eum mente diligentes, legis suae praecepta cum quanta decebat sollicitudine et munditia custodirent, non quod furta, homicidia, rapinas, et caetera exercendo vitia, nec non idolis sacrificando, Dei legem indigne tractarent, et multis polluti contagiis, Deo vero sacrificaturi, sanctum ejus templum indigni ingrederentur, quemadmodum propheta Hieremias testatur dicens: Ecce vos confiditis vobis in verbis mendacii quae non proderunt vobis, furari, occidere, adulterari, jurare mendaciter, libare Baalim, et ire post deos alienos quos ignorastis, et venistis et stetistis coram me in domo hac, in qua invocatum est nomen meum, et dixistis: Liberati sumus, eo quod fecimus omnes abominationes istas (Jer. VII) . Abominatus est itaque Deus opera vestra, et victimas, cum canticis, expulitque vos de templo suo, et terra sicut Isaias propheta apertissime talibus verbis insinuat: Quo mihi multitudinem victimarum vestrarum, dicit Dominus? Plenus sum, holocausta arietum et adipem pinguium, et sanguinem vitulorum, et agnorum, et hircorum nolui. Cum veniretis ante conspectum meum, quis quaesivit haec de manibus vestris, ut ambularetis in atriis meis? Nec offeratis ultra sacrificium frustra. Incensum abominatio est mihi. Neomeniam, Sabbatum et festivitates alias non feram. Iniqui sunt coetus vestri. Kalendas vestras et solemnitates vestras odivit anima mea, facta sunt mihi molesta. Laboravi sustinens. Quod et Hieremias confirmat dicens: Ut quid mihi thus de Saba affertis, et calamum suave olentem de terra longinqua? Holocaustomata vestra non sunt accepta et victimae vestrae non placuerunt mihi (Jer. VI) . Item alibi: Cum jejunaverint non exaudiam preces eorum, et si obtulerint holocaustomata, et victimas, non suscipiam ea (Jer. XIV) . De hoc etiam Amos propheta ait: Odi et projeci festivitates vestras, et non capiam odorem coetuum vestrorum. Quod si attuleritis mihi holocaustomata, et munera vestra non suscipiam, et vota pinguium vestrorum non respiciam. Auferam tumultum carminum tuorum, et cantica lyrae tuae non audiam (Amos V). De hoc iterum Malachias ait: Non est mihi voluntas in vobis, dicit Dominus exercituum, et munus non suscipiam de manu vestra (Malac. I) . Et Psalmista: Sacrificium et oblationem noluisti, aures autem perfecisti mihi (Psal. XXXIX) . Per Osee quoque Prophetam sic ait: Cessare faciam omne gaudium ejus, solemnitatem ejus, neomeniam ejus, Sabbatum ejus, et omnia festa temporum ejus (Ose. II) , et multa alia; quae enumerare longum est. Haec sunt praecipua et majora legis vestrae praecepta, quae, sicut prophetica auctoritas et praesentium temporum indicat aetas, Deus nequaquam vult de manu suscipere vestra.
 
 
-[0595C] {#pl.157.0595c}
+[595C] {#pl.157.595c}
 MOYSES. Omnia, quae induxisti prophetarum verba, de Babyloniae captivitate et dicimus et credimus fuisse praedicta, et in eadem completa. Nam post ipsam et divinitas nos respexit, et sacrificia nostra suscepit.
 
 
-[0595D] {#pl.157.0595d}
+[595D] {#pl.157.595d}
 PETRUS. Explanationi tuae meus optime intellectus concordat. Cum enim Deus vos de captivitate eductos ad templum patriamque reduxit, patet quia prophetarum minas complevit, et culpis indultis victimas vestras acceptabiles habuit. Sed cum postea in pristina scelera redissetis, pristinis denuo poenis multati estis, et quanto secunda captivitas major graviorque fuit, quam prima, tanto majorem in hac quam in illa Dei super vos liquet indignationem fuisse.
 
 
-[0596A] {#pl.157.0596a}
+[596A] {#pl.157.596a}
 MOYSES. In hoc verbo tibi ipsi contrarius ostenderis, cum superius dixeris homines illius temporis religiosos et justos fuisse, et legis praecepta fideliter custodisse, nunc autem eorum opera Deo displicuisse confirmas.
 PETRUS. Secundum quod legislator Moyses a Deo legem acceperat, et eis proposuerat, eos digne servasse non denego. Sed postquam Christus advenit, qui prophetarum arcana revelavit, et legis sublato velamine, spiritualem qui latebat sensum aperuit (Luc. XXIV) , ex tunc non secundum litteram occidentem, sed secundum spiritum vivificantem (II Cor. III) legalia debuerunt instituta servare, quoniam qui legem dederat, melius eam quam prophetae qui auditores fuerant intelligebat. Quod quia facere neglexerunt, ideo eorum antiquas observationes Deus suscipere renuit, quemadmodum et veteres ritus quos ante susceptam per manum Moysi legem excolebant (Lev. XVIII) , post eamdem susceptam prohibuit exercere, duas videlicet sorores simul ducere uxores, vel amitam uxorem accipere, omnibus animalibus vesci (Deut. XIV) . Haec et similia ante legem agentes, rei non habebantur, sed postea nemo sine peccato facere potuit.
 
 
-[0596B] {#pl.157.0596b}
+[596B] {#pl.157.596b}
 MOYSES. Legem nostram prout Moyses dedit, et omnis patrum nostrorum generatio antiquitus coluit, et sic etiam a nobis per omnia servandam et credo et censeo.
 PETRUS. Si veteres legis observationes Domino acceptabiles fuissent, dum eas opere compleretis, nequaquam vos de templo et patria ejecisset. Sed ut tuis acquiescam sermonibus, tuo te redarguendum esse ostendam judicio, cum, sicut dixi, nihil nisi pauca de legis observetis praeceptis, et nec ipsa prout lex praecipit ex toto custodiatis, quandoquidem nec in Sabbatis, nec in solemnitatibus, aut jejuniis vestris, aut victimas aut alia quae necessaria sunt et praecepta habeatis. Orationes etiam quas loco sacrificiorum Domino funditis, non ut exaudiantur ad ejus aures ascendunt. Nec hoc malevolentiae meae potes aut audes ascribere, cum ipsimet vestri doctores testentur Deum ab illo tempore preces vestras non suscepisse, quo templum destructum est. Quod etiam Hieremiae prophetae firmant auctoritate dicentis: Cum clamavero et rogavero, exclusit orationem meam (Thren. III) . Et iterum: Opposuisti nubem tibi, ne transeat oratio (Thren. III) . Et Isaias: Et cum extenderitis manus vestras, avertam oculos meos a vobis et cum multiplicaveritis orationem, non exaudiam (Isa. I) . Praeterea omnes vos secundum Moysi legem immundi estis. Nullus enim in vobis est, qui mortuorum attactu pollutus non sit (Num. XIX) . Quae scilicet macula, nisi conspersione cineris vaccae rufae non deletur (Lev. XV) , quam cum ad praesens habere non possitis, ab immunditia liberari nequitis. Mulieres etiam vestrae omnes fluxu pollutae creduntur, cum pristini desint sacerdotes, quorum erat relictum judicio inter menstruam et sanguinis fluxus pollutam discernere, et filii de pollutione. Omnes quoque cibi vestri legis judicio polluti probantur. Cum igitur, o Moyses, tota gens vestra probetur polluta, mulieres omnes pollutae, et ideo omnes filii de pollutione sint pati, cibique vestri universi immundi, et eorum orationes nequaquam ad aures perveniant Dei, nec opera placeant ei. Quomodo, quaeso, ullam possunt securitatem habere, quod vel malorum finem sint habituri, vel apud Deum sint ullius pretii? Ipsa quia me de eorum liberavit errore debitas ago gratias, et ut te etiam liberet devotus exoro. Amen.
 
 ### TITULUS V. De Sarracenorum lege destruenda, et sententiarum suarum stultitia confutanda.
 
 
-[0597A] {#pl.157.0597a}
+[597A] {#pl.157.597a}
 TITULUS V. De Sarracenorum lege destruenda, et sententiarum suarum stultitia confutanda.
 MOYSES. Hactenus Judaicae gentis fides quam inanis et inconstans in omnibus esset, eorumque obsequium quam irrationabile Deo atque ingratum existeret, vel cur ab ejusdem fide recesseris, et evidentissimis edidisti probastique rationibus, et mihi in quanto permanserim hactenus monstrasti errore. Sed cum paternam reliqueris fidem, miror cur Christianorum et non potius Sarracenorum cum quibus semper conversatus atque nutritus es delegeris fidem. Libet enim mihi, quemadmodum in Hebraica ita et hac secta quaecunque potero inferre obstacula, ut sicut de nostra, sic et de hac rationem praetendas, qua destrui valeat. Semper enim ut dixi cum eis conversatus et enutritus es, libros legisti, linguam intelligis, ut enim in me eorum personam suscipiam, hanc utique prae caeteris debuisses eligere, quam constat reliquis honestiorem et habiliorem existere. Lex est si quidem larga, de praesentis vitae deliciis multa servans mandata, in quo ostenditur divina circa eos fuisse dilectio maxima, pariterque suis cultoribus gaudia repromittit ineffabilia. Cujus videlicet legis radicem si quaeras, invenies super inconvulsae fundamentum rationis fundatam. Cujus rei videlicet quod Deus eos dilexit, et multis praeceptis eos onerari noluit, sed pepercit, signum est quod quinquies tantum in die orare eos praecepit, quin etiam semper antequam orent, ut perfectam munditiam habeant, culum, veretrum, manus, brachia, faciem, os, nares, aures, oculos, capillos, decentissime, et ad ultimum pedes lavant. Hoc facto, publica voce praeconantur, unum confitentes Deum, qui nullum vel similem habeat vel aequalem, ejusque Mahometh esse prophetam. In anno quoque integrum mensem jejunant. Jejunantes autem nocturno comedunt tempore, diurno abstinent, ita ut ab ea diei hora qua nigrum ab albo distinguere per visum poterunt filum, usque ad solis occasum, nemo comedere, bibere, aut uxoris commistione se praesumat foedare. Post solis autem occasum, donec ad sequentis diei crepusculum, semper eis cibo et potu, propriisque uxoribus prout cuique libet, liceat uti. Si tamen aut infirmitate fuerit praegravatus aut in via erit, quandiu aut languoris aut itineris duraverit tempus, ei quibuscunque voluerit et vesci simul et uti, sic tamen ut quod vel aegritudinis vel viae necessitate minus implevit, postea emendet quando licuerit. Semel autem per singulos annos propter solam recognitionem praecipiuntur omnes ire ad Dei domum, quae est in Mecha videndam, et ibi adorare eamque inconsutilibus tegumentis induti circuire, et lapides prout lex praecipit, per media scilicet femora jacere retro pro lapidando diabolo. Hanc autem domum dicunt Adam cum de paradiso exsulasset, Domino exstruxisse, et omnibus filiis ejus donec ad Abraham advenit locum orationis fuisse. Abraham autem fidelis Dei servus, eam roboravit, et instauravit et in ea Domino vota vovit, et sacrificia obtulit, filioque suo nomine Ismaeli post mortem reliquit, eique et omnibus filiis ejus per multa annorum curricula, donec Mahometh natus est, orandi domus permansit; quo nato, eamdem Deus sibi, cunctisque suis generationibus, haereditariam ut ipsi perhibent, promisit. Adversarios praeterea Dei et eorum prophetae praedari, captivare, interficere, et omnibus modis persequi atque delere jubentur, nisi resipiscere et ad eorum fidem converti voluerint, aut servitutis indictum censum persolverint. Absoluta etiam eis est omnis caro, praeter porci carnem et sanguinem nec non morticinum ad vescendum. Respuunt etiam, quidquid in alicujus rei nisi Dei fuerit nomine consecratum. Licet praeter hoc eis eodem tempore quatuor legitimas habere uxores, et qualibet repudiata aliam semper accipere, ita tamen, ut nunquam quaternarium transeat numerum. In repudio quoque hoc observatur, ut usque tertio ei quamlibet repudiare et eamdem rursus recipere liceat. Emptitias vero atque captivas quotcunque voluerit habere licitum erit, sed et easdem vendendi denuoque emendi liberam potestatem habebit, sic tamen, ut, postquam semel gravidam fecerit, nequaquam se alterius servitutis jugo astringere possit. Conceditur insuper eis de propria cognatione habere uxores ut sanguinis proles accrescat, et fortius inter eos amicitiae vinculum vigeat. De possessionibus repetendis judicia talia sunt apud eos, qualia esse apud Hebraeos ipse optime nosti, ut petitor testibus comprobet, et negator juramento semel expurget. Testes autem nullos nisi valde idoneos probatasque personas suscipiunt et quibus sine juramento credere possint. In quibusdam etiam aliis Mosaicae legis morem custodiunt, ut qui hominis sanguinem fuderit, eadem poena plectatur (Gen. IX) , et quisquis in adulterio deprehensus fuerit, cum adultera pariter lapidetur (Lev. XX) . Qui autem cum qualibet alia fornicatus fuerit, LXXX flagellis subjacebit. Furti talis indicta est poena, ut prima et secunda vice octoginta flagella sustineat, tertia manum, quarta pedem amittat, et qui cuilibet homini membrum abstulerit, digno pretio redimet. Haec universa praecepta idcirco sunt a Deo proposita, ne si nimis larga quaelibet faciendi esset licentia, totius gentis fieret cito ruina. A vino semper abstinere jubentur, quoniam fomes est et seminarium omnis peccati. Haec sunt praecipua legis mandata, quoniam longum esset morari in singulis. Promisit itaque Deus sibi et Mahometh suo fideli prophetae credentibus, legisque ejus mandata complentibus, paradisum, id est, hortum deliciarum, praeterfluentibus aquis irriguum, in quo sedes habebunt perpetuas. Proteget eos arborum umbra, nec frigore affligentur, neque calore. Omnium fructuum, omnium ciborum vescentur generibus. Quidquid appetitus cuique suggeret, coram se confestim inveniet. Sericis induentur vestibus omnicoloribus. Accubabunt in deliciis, et angeli pincernarum ministerio inter eos cum vasis aureis et argenteis deambulabunt, in aureis lac, in argenteis vinum offerentes, et dicentes: Comedite et bibite in omni laetitia, et quod vobis Deus promisit ecce completum est. Jungentur virginibus, quas nec humanus, nec daemoniacus violavit contactus, hyacinthi coraliique splendore forma praestantioribus. Haec bona dabuntur credentibus, non credentibus vero Deo et prophetae ejus Mahometho, erit infernalis poena sine fine. Quantiscunque autem peccatis quisque obligatus fuerit et in die mortis suae Deo et Mahometho crediderit, in die judicii Maometho interveniente salvus erit. Haec et alia quamplurima, quae enumerare longum est, cum tu nihilominus a puero noveris scripta, et ab omni Sarracenorum gente maxima celebratione habita, cur potius Christianam quam Musalmiticam sectatus es religionem, et praesentis vitae melius et futurae pariter felicitate fruiturus?
 
 
-[0599B] {#pl.157.0599b}
+[599B] {#pl.157.599b}
 PETRUS. Quamvis orationis tuae contextus, plurimum decoris et dulcedinis habens, apud eos qui delicias corporis summum bonum putant, non minorem quam si ipse Mahometh adesset, captare benevolentiam valeat, de me tamen id sperare te mirum est, ut ad hoc persuadendum institeris, in quo me nullatenus falli posse credideris. Certus enim es mihi non incompertum esse quis Mahometh fuerit, quomodo callida simulatione prophetam se confinxerit, et ad hoc machinandum quis ejus consiliarius exstiterit. Unum, reor, tibi incertum manet, ipsam Mahomethi quam dicunt doctrinam quam inanem judicem. Dum igitur vitam moresque ejus mea narratione digesta audieris, tunc me scire de eo quod verum est aut nescire, facile internoscere poteris.
 
 
-[0599D] {#pl.157.0599d}
+[599D] {#pl.157.599d}
 MOYSES. Illud inhianter exspecto audire abs te.
 PETRUS. Mahometh igitur utroque parente orbatus, sub avunculi sui Panephi patrocinio, pueritiae annos agebat, idolorum tunc temporis cultui cum universa gente Arabum inserviens, quemadmodum ipse in Alcorano suo testatur, dicens Deum sibi dixisse: Orphanus fuisti, et te suscepi, in errore, et te direxi, pauper, et locupletavi. Post aliquantum vero annorum spatium, mercenarius apud nobilissimam quamdam viduam nomine Chadigiam, brevi ita dominae suae animum obtinuit, ut jure conjugii rebus omnibus et rerum pariter dominatrice potiretur. Cujus opibus de pauperrimo ditissimus effectus, in tantam prorupit mentis superbiam, quod regnum Arabum sibi sperandum polliceretur, nisi suos timeret contribules, quia eum pro rege non tenerent, cum sibi et aequales fuissent et majores. Viam tamen excogitans qua rex effici potuisset, voluit se prophetam confingere, ea videlicet fretus facetia eloquentiae, quam apud diversas nationes, dum negotiationi desudaret, ingenii susceperat levitate, et hoc etiam quod tunc temporis major pars milites erant atque agricolae, et ipsi fere omnes idololatrae, praeter quosdam qui Moysi legem secundum Samaritanos tenebant haeretice et alios Christianos qui Nestoriani erant et Jacobitae. Jacobitae autem sunt haeretici, a quodam Jacobo dicti, circumcisionem praedicantes, Christumque non Deum, sed hominem tantum justum de Spiritu sancto conceptum, ac de virgine natum, non crucifixum tamen neque mortuum credentes. Fuit etiam eo tempore, in regione Antiochiae, archidiaconus quidam amicus Mahometh, et hic Jacobita, unde ad concilium vocatus est, et damnatus. Cujus damnationis pudore contristatus, de regione aufugit, et ad Mahometh devenit. Hujus igitur nixus est consilio Mahometh, quod cogitabat et per se tamen adimplere non poterat, ad effectum perduxit. Fuerunt quoque duo Judaei ex illius Arabiae quos diximus haereticis, Abdias et Cahbalahabar dicti, et hi quidem Mahometho se adhibuerunt, et ad complendam stultitiam ejus auxilium praebuerunt. Et hi tres legem Mahomethi quisque secundum haeresim suam contemperaverunt, et talia eum ex parte Dei dicere monstraverunt, quae et haeretici Judaei et haeretici Christiani qui erant in Arabia vera esse crediderunt, qui vero sponte credere noluerunt vi tamen et gladii timore crediderunt. Et ejus quidem nec aliam prophetiam nec miracula ulla scimus sicut de Moyse, Josue, Samuele, Helia et Elyseo audivimus, quos multa fecisse miracula legimus.
 
 
-[0600C] {#pl.157.0600c}
+[600C] {#pl.157.600c}
 MOYSES. Plerosque prophetarum credimus, quorum nulla miracula legimus, ut Hieremiam, Abdiam, Amos, Osee, et alios.
 PETRUS. In illis ideo quaerenda miracula non sunt, quomodo neque novitatem aliquam legis induxerunt, neque Mosaicae doctrinae ullatenus contradixerunt, et quae praedixerunt ex parte completa cognoscimus.
 
 
-[0600D] {#pl.157.0600d}
+[600D] {#pl.157.600d}
 MOYSES. Noe et Abraham Patriarchae nova divinitus dedisse mandata dubium non est, sicut sacrificiorum, comedendarum carnium, circumcisionis, et aliorum rituum. Cur ergo eis absque miraculorum luce fides exhibita a posteris est?
 PETRUS. Ideo eis veraciter creditur, quoniam is eis propheta attestatur, de cujus testimonio a nemine dubitatur, Moyses videlicet. Mahomethus igitur qualiter inter prophetas recipiendus sit, qui nulli prophetarum aliqua probabilitate comparabilis est?
 MOYSES. Quare nulla probabilitate demonstratum prophetam dixeris, quem satis miraculis denotatum frequenter audieris? Nonne prophetam eum brutum animal bos videlicet Doregele nuncupavit? Nonne per utramque manicam ingressa luna de sinu redintegrata progrediens, prophetam eum mirificum designavit? Nunquid ad hoc innotescendum illius manu demulsa omni populo affluentem mamilla ovis haustum lactis praebuit? Mirum etiam fuit, quod cum ficum arborem ut ad se veniret vocavit, venit quidem arbor ad eum, et ipse de fructu ejus comedit, et brachium ovis quod invenenatum sibi erat in scutella appositum cum eo locutum est et dixit. Ne comedas, quia sum invenenatum.
 
 
-[0601A] {#pl.157.0601a}
+[601A] {#pl.157.601a}
 PETRUS. Frivola sunt quae prosequeris, neque omnium vestrorum judicio fide digna probantur, maxime cum ipse Mahometh in Alcorano suo nihil tale retulit, sed potius quidquid in Alcorano de eo scriptum non fuerat, omnino verum credi prohibuerit. De omnibus, inquit, multi multa mentiti sunt, quod ne mihi contingat, illud solum de me verum teneatur, quod Alcorani fultum auctoritate probatur. Qui cur miraculum non faceret ostendere volens, loquentem ad se Dominum introducit dicens: Dixit Dominus ad me: Ideo te facere miracula non permitto, quia, ne tibi sicut aliis prophetis in miraculis contradicatur timeo. Suo ergo testimonio nullum fecisse virtutis signum monstratur; quibus aliis indiciis verus propheta probatur? Indicia namque veri prophetae sunt probitas vitae, miraculorum exhibitio, dictorum omnium firma veritas. Bonitas vitae in Mahometho violentia erat, qua se prophetam Dei praedicari vi faciebat, furto et rapacitate gaudens, et igne libidinis in tantum fervens, ut et alienum thorum foedare adulterio tanquam Domino praecipiente non erubesceret, sicut de Zanab filia las uxore Zet legitur. Dominus, inquit, tibi Zet uxorem dimittere tuam praecipit. Quam dimissam ipse sibi continuo copulavit. Cujus evidentius prophetiam quam nulla sit Iassae uxoris ejus turpitudo patefecit, quando in adulterio deprehensam, eam multorum testimonio non deprehensam, eo quod nollet eam dimittere, falso Gabrielis nuntio confirmavit. De cujus vitii potentia, libidinis scilicet laudasse Deum legitur, eo quod in eo quadragies supra humanum modum abundaret, congratulans sibi, eo quod suavis odor et speciositas mulierum dante Deo plurimum eum oblectaret. De miraculis jam dictum est. De bellis autem quae Domino praecipiente et victoriam promittente se iniisse fatebatur, dentes ejus contriti in bello, faciesque collisa, multa etiam caedes et fuga suorum, veritatem testantur; quae si angelus Domini ut dicis eum custodiret, minime sibi acciderent, sicut de Elia et Eliseo legimus (III Reg. XIX) , quos ab inimicis suis semper eripuit Deus, quem etiam si talis esset ut dicit, semper victoria sequeretur, ut Moysen, Josue et David, quos divino jussu praelia committentes, semper victoria comitabatur (IV Reg. VI; Exod. XVII; Josue. I) . Si vero etiam propheta verus, ut ais, esset, praelia commissurus utrum sibi male eveniret sciret. Quomodo ergo mea lege dimissa illius me legem dicis potius quam Christianam insequi debere?
 
 
-[0602A] {#pl.157.0602a}
+[602A] {#pl.157.602a}
 MOYSES. Haec pro certo ratio, quam qui perspicue inspexerit vera videtur.
 PETRUS. Quod superius me libros legisse, linguam scire, nutritum fore semper inter Sarracenos dixisti, non idcirco convenit ut illorum assequar legem.
 MOYSES. Quoniam credebam eam bonam esse, ideo te eam debere recipere dixi.
@@ -877,22 +876,22 @@ MOYSES. Placet.
 PETRUS. Quod quinquies Mahumetum in die orandum praecipere dicis, ideo utique fecit, quia consilio doctorum suorum mediatricem Judaeorum et Christianorum legem effici voluit suam, non probitate sui, neque adjutorio Dei. Judaei enim secundum legem ter in die orant, Christiani vero septies, sed iste nec ter nec septies, sed quinquies orando terminum inter utramque posuit. Quod antequam orent illos manus et brachia et caetera corporis membra abluere laudas, non ad orationem pertinet. Ad orationem quidem pertinet mundari, intrinsecus non extrinsecus. Munditia autem de ablutione membrorum pertinebat cultoribus stellae Veneris, qui volentes eam orare, ad modum feminae se aptabant. Quia vero puncto stellae Veneris rex effectus est, ideo haec praecepit. Tempore orationis publica voce eos praeconari fateris, quod non convenit orationi, nisi quia aliud novum nequit imponere signum. Jejunare per mensem integrum eos, ut ais, quod restringant vitia carnis praecepit, quod est initium poenitentiae. Sed dic, quaeso, mihi, quid prodest diem jejunare, et nocte ter vel quater comedere, et bonis carnibus optimisque cibis frui, et mulieribus uti? Haec non debilitant, sed potius corroborant carnem. Quod semel in anno dicis eos ad domum Dei, quae est in Mecha, ire propter recognitionem, et ibi orare quam dicunt fuisse Adae et Abrahae, non ex auctoritate habent, sed quasi commentum aliquod fingunt. Antequam enim legem praedicasset, domus haec idolis plena erat. Sed si tu, o Moyses, scires qualis esset domus illa, et quod secretum ibi inesset, et cur illuc Mahomethus iret, et quae in lege inveniuntur jussit facere, valde mirareris inde.
 
 
-[0602D] {#pl.157.0602d}
+[602D] {#pl.157.602d}
 MOYSES. Istud rogo mihi quod dicis insinues. Licet enim hanc legem tibi praedicem, quare iter illud et caetera quae lex praecipit ibi facere jussit, nescio.
 PETRUS. Breviter quidem volebam tibi notificare, sed modo rogatus monstrabo aperte. Deo filii Lot Amon et Moab, hanc domum honorabant, et duo idola ab eisdem ibi colebantur, alterum ex albo, alterum ex nigro lapide paratum. Nomen quidem illius quod ex nigro erat lapide Mercurius, nomen vero alterius Chamos. Alterum quod ex nigro lapide est, in honore Saturni, alterum quod ex albo in honore Martis aedificatum est. Bis in anno cultores eorum ad ipsa ascendebant adoranda, ad Martem quidem quando sol in primum gradum arietis intrat, quia aries honor est Martis. In cujus discessione, prout mos erat, lapides jaciebantur. Ad Saturnum vero, quando sol in primum gradum librae intrat, quia libra honor est Saturni. Quod thurificabant nudi tonsisque capitibus, usque in hodiernum diem in India, ut dixi, celebratur. Arabes vero cum Amon et Moab idola adorabant. Mahomethus autem post longum tempus veniens, pristinam consuetudinem nequivit auferre, sed quasi quodammodo more mutato inconsutilibus tegumentis coopertos domum circuire permisit. Sed ne videretur idolis praecipere sacrificare, simulacrum Saturni construxit in pariete, in angulo domus, ne facies appareret, dorsum vero tantum exterius est positum. Alterum Martis scilicet idolum quia sculptum undique, erat subtus terram et lapidem suprapositum misit, hominibus vero qui ad adorandum ibi conveniunt, lapides istos osculari praecepit, et humiliatis tonsisque capitibus inter crura lapides retro jactare, qui humiliantes se dorsa denudant, quod est signum legis pristinae. Dic ergo, Moyses, qua intentione ista praecepit, nisi ea qua dico?
 
 
-[0603B] {#pl.157.0603b}
+[603B] {#pl.157.603b}
 MOYSES. Dixi tibi intentionem me nescire, quia nusquam reperi scriptum, unum tamen de lapidibus jaciendis scio, quia ad effugandum daemones ista se dicunt facere. In libris illorum scriptum vidi quia Bomar quidam ex decem sociis Mahomethi more solito lapides deosculans sic exorsus est. Vobis, inquit, lapidibus dico, quod nec adjuvare nec nocere potestis scio, sed, quia Mahomethus fecit, illius morem exsequor.
 
 
-[0603C] {#pl.157.0603c}
+[603C] {#pl.157.603c}
 PETRUS. Quod dixisti lapidibus jaciendis daemones effugare, non consequens ratio videtur esse, quia quod non aliquo percipitur sensu corporeo, effugare leviter nequaquam potest. Nomine vero divino effugantur daemones.
 MOYSES. Quoniam quosdam audivi dicentes daemonia vidisse et ea audisse, ac collocutos fuisse, miror te dicere sensu non corporali percipere.
 PETRUS. Licet angelus corporeo sensu non percipi possit, illis tamen qui secundum mandata Dei incedunt, visibiles fiunt. Similiter diabolus amicis suis visibilis apparet.
 
 
-[0603D] {#pl.157.0603d}
+[603D] {#pl.157.603d}
 MOYSES. Istud quidem vellem scire, quo magisterio, quave arte illos videre, vel colloqui possem.
 PETRUS. Quare quod ad te minime pertinet scire desideras?
 MOYSES. Non ut opera exercerem, sed scientiam tantum vellem.
@@ -901,313 +900,313 @@ MOYSES. Bene me Deo gratias correxisti, in verbis tuis sensum didici.
 PETRUS. Jam satis dictum est, ad inceptum redeamus. Quia Dei adversarios Mahomethus praedari, captivare et interficere jussit, donec vel credere, vel censum persolvere voluissent, non est hoc ex Dei operibus, neque prophetarum cuilibet jussit cogere aliquem credere, sed ipse hoc cupiditate praecepit pecuniae, et ut inimicos suos destrueret. Hoc autem ut nosti non debet fieri, imo si quis aliquem convertere velit, non per violentiam, sed diligenter et dulciter hoc facere debet, sicut ipse Mahometh in suo testatur Alcorano, sub persona Domini ita idipsum dicentis: Si vellet Dominus Deus tuus, totius saeculi gentes crederent. Cur ergo ut credant cogis? quia nullus nisi voluntate Dei credit. Et in alio loco, vobis, inquit, gentibus veritas Dei jam venit. Qui crediderit, pro semetipso fecerit, qui vero erraverit, pro semetipso fecerit, et ego non sum super vos bajulus. Sequere vero, Deus, inquit, quod revelatur tibi, et exspecta donec Deus judicet, qui super omnes judex est. Item in eodem, Dominus, inquit, Deus tuus sub una lege cunctos si vellet sine discordia poneret. Fingit item in alio loco tanquam sibi Deus loquatur. Non, inquit, violentia in lege debet esse, jam veritas et justitia apparet, qui voluerit sponte sua credat. Item in Alcorano, vos increduli non quod oratis oro, nec quem oro oratis, et quem adoratis non adoro, mihi lex, et vobis lex discors. Et in alio loco ait: Non altercetis cum alterius legis gentibus, nisi mollibus verbis. Quare ergo praedari, captivare, et gentes vi cogere ad credendum jussit, et haec omnia semitas Dei esse fatetur? Dic mihi, Moyses, legem quae secum dissidet, quare ergo credere jubes.
 
 
-[0604B] {#pl.157.0604b}
+[604B] {#pl.157.604b}
 MOYSES. Liber Alcorani talis est, quod et posterior primum destruit ordinem.
 
 
-[0604C] {#pl.157.0604c}
+[604C] {#pl.157.604c}
 PETRUS. Alcoranus non manu Mahometh scriptus est, si enim hoc faceret ordinatus esset. Post mortem vero ipsius, socii ejus qui secum morati fuerant, quisque, ut ita dicam, lectionem suam renuntians, Alcoranum composuerunt, unde nescimus quis prior quis posterior fuit ordo. Ideo autem Mahometh praedari, captivare, et gentes interficere jussit, quod Arabes qui Deum ignorantes in deserto manebant, in praedationibus delectarentur, et ut maxime illi crederent.
 MOYSES. Aestimo verum esse quod dicis.
 PETRUS. Quod dicis illis absolutam esse omnem carnem, praeter porci carnem et sanguinem, et morticinum ad vescendum, nobis quoque absoluta est omnis caro. In hoc tantum scilicet in porci carne discordamus. Hoc autem fecit Mahomethus, ut in eo a lege sua nos Christiani differremus. Quod de uxoribus dixisti licere quatuor accipere et qualibet repudiata aliam accipere, hoc nulla quidem praecipitur ratione, neque enim nisi causa filios procreandi, praeceptum est uxorem accipere (Lev. XVIII) . Quod autem emptitias et captivas quotlibet possunt habere, hoc quidem quantum ad nos adulterium est, quia multoties pater emit aliquam stupratam a filio, et contra filius vel frater a patre corruptam.
 
 
-[0604D] {#pl.157.0604d}
+[604D] {#pl.157.604d}
 MOYSES. In verbis tuis verum creditur. Ut vero talis dissensio inter haec praecepta erat, quare Mahomethus qui tam sapiens videtur fieri jussit.
 PETRUS. Mahomethus valde feminas diligebat, et pernimium luxuriosus erat, et sicuti ipsemet professus est, vis luxuriae quadraginta hominum in eo manebat. Et maxime quia Arabes valde luxuriosi erant, voluntati eorum ut crederent satisfecit. Quod de propria cognatione habere uxores dixeris, mos erat omnibus tunc temporis, ut inter eos amicitiae vinculum vigeret. De judiciis unde supra dixisti, in quibusdam sane Moysi consentiunt legi, in quibusdam vero dissentiunt, quod Mahometh fecit ut aliquantulum diversa esset lex sua a lege Moysi. A vino ideo semper abstinere jubentur, ne forte socii inebriati patefacerent ruinam populi. Quae de paradiso praedicasti praetermittenda sunt, quia ratione non possunt comprobari. Separata quippe anima a corpore et quatuor elementis a se invicem separatis, non utetur homo his rebus saecularibus, eo modo quo prius, quod supra damnavimus in titulo tertio, ubi locuti sumus de resurrectione mortuorum. Sapiens minime hujusmodi paradisum credit, nec talibus decipitur verbis. Homines autem temporis Mahomethi, sine lege, sine scriptura, totius boni inscii, praeter militiam et aratrum, appetentes luxuriam, deditique gulae, facile secundum voluntatem eorumdem praedicari poterant. Si enim aliter faceret, non ad legem suam eos impelleret.
 
 
-[0605B] {#pl.157.0605b}
+[605B] {#pl.157.605b}
 MOYSES. Absque Dei adjutorio talis namque magna gens non in eum crederet.
 PETRUS. Si cum Dei adjutorio cuncta peregisset, non multoties devictus fuisset, nec ut supra diximus, dentes illius in bello crepuissent, qui ut caeteri reges vincebatur, et vincebat aliquando. Sed post mortem ipsius omnes ab ejus lege discedere voluerunt. Ipse enim dixerat tertio die corpus suum deferendum esse ad coelum. Ut vero illum mendacem cognoverunt, et cadaver foetere viderunt, inhumato corpore maxima pars discessit. Alius autem Abitharii filius, quidam ex decem Mahomethi consociis, post mortem ipsius regnum adeptus est. Qui blande praedicavit, et callide admonuit ad credendum gentes, et dixit illos non bene intelligere Mahomethi sermonem. Mahomethus, inquit, non dixit, quod ante sepulturam vel videntibus hominibus sublevaretur ad coelum. Dixit quippe quod post sepulturam corporis, angeli eum nescientibus cunctis delaturi essent ad coelum, unde, quia statim non eum sepelierunt, idcirco foetere incepit, ut statim sepeliretur. Hac ergo causa gentem in errore pristino parumper detinuit. Duo fratres scriptores Mahomethi, nomine Hazan, et Hozain, jejuniis et vigiliis fortiter corpora macerantes, pene ad mortem devenerunt. Pater vero eorum saepe filios admonebat, ne per tam longam macerationem sua fatigarent corpora. Ipse autem videns illos stultos esse, et ad mortis ostium prae nimio labore jam devenisse, de Mahometho uti erat rem patefecit. Cognita autem nequitia illius a patre, coeperunt comedere, et vinum bibere, et sicut in sua lege fortiter antea perstabant, ita denique legem quamvis non ex toto dimittere coeperunt. Sed quaedam pars gentis istos in consuetudine insecuti sunt. Omnibus ergo modis, o Moyses, possumus agnoscere eum neque verum prophetam esse, neque dicta illius vora fore. Licet multa quae de eo dicere possumus praetermittamus, unum tamen quod nos et vos credimus intromittamus, Christum scilicet quem aequaliter credimus mortuum et crucifixum, ipse denegat. Ait enim ipse: Christum non occiderunt neque crucifixerunt, sed visum est illis. Non solum autem in hoc mendacem eum invenies, sed omnes libros et prophetarum dicta relege, et in cunctis quae de ipsis dixit, mentitum reperies. Quomodo ergo illum mendacem me credere hortaris, cum in omnibus fallacem inveneris? Dei omnipotentis deprecor pietatem, ut me ab illius errore liberet et quam coepi legem implere perficiat. Amen.
 
 ### TITULUS VI. De Trinitate.
 
 
-[0606B] {#pl.157.0606b}
+[606B] {#pl.157.606b}
 TITULUS VI. De Trinitate.
 MOYSES. Satis hucusque contra sectam nostram et sectam Sarracenorum disputatum est. Utramque enim, tum ex ratione, tum ex auctoritate confutasti. Nunc autem qualis sit tua fides expone, et modum tuae credulitatis sub capitulis distingue.
 PETRUS. In mei principio libri, meae jam modum credulitatis sub titulis tibi praedixi. Nunc autem quaere sub quolibet titulo in eodem disputando, et liceat tibi si potueris quae a me dicta fuerint destruere.
 MOYSES. Hoc desidero, si potero. Nunc itaque incipiam quaerere de prima tuae credulitatis parte, scilicet quomodo Deus est unus, et tres personae, ita ut nulla harum anterior naturaliter alia tempore sit, nec alia substantialiter separetur ab alia, quas videlicet Christiani Patrem et Filium et Spiritum sanctum dicunt. Deinde de aliis tuae partibus credulitatis disputabimus, donec omnes compleamus. Explana ergo quid sint hae tres personae, et hoc primum rationabiliter.
 
 
-[0606C] {#pl.157.0606c}
+[606C] {#pl.157.606c}
 PETRUS. Volo tres personas, substantiam, sapientiam, et voluntatem dicere. Ideo autem personam primam substantiam appello, quia in ipsa et de ipsa sunt sapientia et voluntas, et ipsa de nullo, quamvis tres personae omnes sint una substantia.
 MOYSES. Possuntne ratione inveniri haec tria?
 PETRUS. Possunt. Nam in prima parte mei libri de substantia quidem satis firmiterque, quia sit tractavimus, nec ultra de ea quaerere indigemus. Sed utrum sapientia et voluntas ipsi insint substantiae, restat explanandum.
 
 
-[0606D] {#pl.157.0606d}
+[606D] {#pl.157.606d}
 MOYSES. Hoc interrogo ego.
 PETRUS. Cum igitur constet vere substantiam esse, et ipsam creatricem omnium rerum, et initium initiatarum, et factricem facturarum, necesse est ut habeat sapientiam et voluntatem, ut scilicet sciat quid facere velit, antequam facere velit quia faciat, et ut etiam antequam opus in demonstratione prodeat, prius in animo imaginando formatur, et haec imaginatio est sapientia. Cum autem sic sapit, aut facit, aut non facit. Non autem facit, si non velit. Si vero facit, et vult, et haec est voluntas. Ergo apparet in nostro sermone, opus praeiri sapientia et voluntate. Mundi ergo Creator, creare aliquid nequivit, antequam in eo sapere esset et velle.
 
 
-[0607A] {#pl.157.0607a}
+[607A] {#pl.157.607a}
 MOYSES. Verum est.
 PETRUS. Ergo Deus est substantia, sapientia, et voluntas.
 MOYSES. Verum est. Sed adhuc probare habes, quia haec sapientia et voluntas, aeternaliter in Deo sunt, et ab eo sint inseparabiles, nec per tempus ipsis anterior est ut credis.
 PETRUS. Verificabo. Cum enim constet, quia Deus sapientiam habeat et voluntatem scire debemus, si haec sapientia et voluntas in eo existentes, et non separentur ab eo, aut extra eum, an aliquando cum eo sint, aliquando non.
 
 
-[0607B] {#pl.157.0607b}
+[607B] {#pl.157.607b}
 MOYSES. Verum est quia in eo sunt, et non separantur ab eo, quia nisi sic esset, tunc Deus esset non sapiens, postquam esset sapiens, et esset sine voluntate, postquam habuisset voluntatem, quia fieri non potest, ut postquam in eo sint separentur ab eo, nisi per accidens, et accidens non invenitur in eo.
 PETRUS. Benedicat te Deus, quia bene intellexisti veritatem et concessisti, et bonam fidem te habere monstrasti. Sed adhuc debes inquirere, utrum haec sapientia et voluntas sint aeternae, vel initium habuerint.
 MOYSES. Ponatur modo quia initium habuerint.
 PETRUS. Tunc verba tua sibi sunt repugnantia. Dixisti enim, quia Deus non potest esse non sapiens, postquam esset sapiens, nec sine voluntate, postquam habuisset voluntatem. Deinde, quia posuisti easdem habuisse principium, tunc aliquando in eo sunt, aliquando non.
 
 
-[0607C] {#pl.157.0607c}
+[607C] {#pl.157.607c}
 MOYSES. Hoc assertioni meae minime est contrarium. Dixi enim superius. Deum non posse sapientia et voluntate carere, postquam habuerit. Quia vero easdem principium habere concessi, nequaquam contradixi eum posse habere, quod non habuerit.
 PETRUS. Sane, si exordium habuerunt, aut Deus eas creavit, aut ipsae se.
 MOYSES. Procul dubio Deus eas creavit, quia nulla res seipsam creat.
 
 
-[0607D] {#pl.157.0607d}
+[607D] {#pl.157.607d}
 PETRUS. Ergo, si Deus eas creavit, cum initium habuerint, indiguit ipse Creator alia sapientia, et voluntate, quibus eas crearet, et, ut dictum est, necesse est operatori sapientiam habere et voluntatem, antequam quid operetur, et sic in infinitum. Necesse ergo est ut sapientia et voluntas aeternaliter in Deo sint, et ab eo inseparabiles, nec anterior illis sit tempore. Et hoc est quod cupimus explanare.
 MOYSES. Verum est, rectum enim est et utile veritati nos annuere.
 PETRUS. Sed restat dicendum, quae harum, scilicet sapientiae et voluntatis, dicatur Filius, et quae Spiritus sanctus.
 MOYSES. Cum ergo nulla earum anterior alia sit tempore, neque substantia anterior ipsis, potestne aliquod horum trium anterius esse aliquo locutionis ordine.
 
 
-[0608A] {#pl.157.0608a}
+[608A] {#pl.157.608a}
 PETRUS. Potest equidem, et est ordine nominum, non natura. In substantia enim sunt sapientia et voluntas, et ideo est prima. Sapientia vero ideo prior est voluntate, quia, priusquam creator aliquid velit, oportet eum sapere quid velit. Hac itaque nominum ordinata ratione, substantia, sapientia et voluntate anterior est, et sapientia anterior voluntate. Simili etiam modo in his nominibus, Pater scilicet, Filius et Spiritus sanctus. Ideo autem de hujusmodi re tecum egimus ita crasse, ut tu, qui subtiliora non percipis, isto saltem modo quidquam inde posses percipere. Quod si, cum aliquo inde loqueremur Christiano, multo inde subtilius cum eo disputare possemus.
 
 
-[0608B] {#pl.157.0608b}
+[608B] {#pl.157.608b}
 MOYSES. Cum igitur ratione ostenderis Deum sapientiam et voluntatem habere, potestne in alicujus authentici libri reperiri serie, Creatorem ipsum in mundi creatione, sapientia et voluntate usum fuisse.
 PETRUS. Etiam. De sapientia enim Salomon in Proverbiis ait: Dominus fundavit sapientia terram, stabilivit coelos prudentia (Prov. III) . De voluntate vero David in Psalmo: Omnia quaecunque voluit fecit (Psal. CIII) .
 MOYSES. Et quid est quod tu secundam Trinitatis vestrae personam nomine isto, quod est sapientia nuncuparis, cum verbum appelletur ab aliis.
 PETRUS. In hoc sane contrarietas est nulla. Verbum namque Dei perfecta ejus est sapientia: quod et Psalmista ostendit cum dicit: Verbo Domini coeli firmati sunt (Psal. XXXII) . Patet igitur quia sapientia Dei et verbum ejus, idem est.
 
 
-[0608C] {#pl.157.0608c}
+[608C] {#pl.157.608c}
 MOYSES. Hactenus de explanatione Trinitatis satis philosophice tractasti, sed vellem una saltem Scripturarum auctoritate approbari in Deo plures esse personas.
 PETRUS. Non una probabo sed pluribus, nec obtectis, sed apertis intelligentibus.
 MOYSES. Pande ergo.
 PETRUS. Quae est res apertior, et ad hoc comprobandum valentior, quam nominum Dei explanatio, ut Elohim et Adonai? Elohim enim pluralitatem demonstrat, cujus singulare est Eloha. Cum autem dico Elohai, tale est ac si dicerem Dei mei, pluralitatem deorum, et unam tantum dicentis personam, cum vero Elohemi dico, quasi dicerem Dii nostri, pluralitatem utrorumque signando, et deorum et ipsorum dicentium. Quod etsi Elohi dicatur, tale est ac si diceretur, Deus meus. Sed hoc in nulla Hebraica invenitur scriptura, quod aliquis homo Deum unquam Elohi appellaret, quamvis, secundum ipsius Hebraicae linguae regulas, dici possit.
 
 
-[0608D] {#pl.157.0608d}
+[608D] {#pl.157.608d}
 MOYSES. Nam in vestro invenitur Evangelio Christum in cruce Elohi appellasse (Marc. XV; Matth. XXVII) .
 PETRUS. Hoc quidem mihi nullum esse novi contrariom. Christus enim Deum Patrem invocabat una scilicet tantum de tribus personis, unam tantum alia. Simili modo in nomine quod est Adon, id est Dominus. Nam cum dicimus Adon, singularitatem demonstrat, cum Adonai, quasi dicam Domini mei, pluralitatem signando dominorum, et dicentes unitatem: cum autem dico Adonemi, quasi dicam Domini nostri, et plures Dominos, et plures signando dicentes: cum vero dico Adoni, quasi dicam Dominus meus, et Dominum unum, et dicentem notando unum. Hoc vero nomine homo tantum ab homine, sed Deus nusquam sic appellari invenitur. Cum itaque in Scripturis sacris reperiatur Deus appellari Eloha, et Adon, quod singulariter Deus vel Dominus interpretatur, ergo est unus. Et alias cum iterum reperiatur appellari Elohim, et Adonai, quod pluralitatem significat, plures demonstrantur dii. Quod videtur contrarium. Aut enim unus erit Deus, aut plures. In Deo autem non est hoc contrarium. Quod enim se singulari nomine appellavit, ad unam profecto respicit substantiam, quod vero plurali, ad plures personas. Est enim unus Deus in pluribus personis.
 
 
-[0609B] {#pl.157.0609b}
+[609B] {#pl.157.609b}
 MOYSES. Quod haec nomina Dei Elohim scilicet et Adonai pluralitatem significant, secundum regulas artis litteratoriae contingit. Quod vero Deus se ita appellavit, nullis coactus regulis, sed juxta placitum suum fecit, et placitum quidem suum nullis debet regulis subjacere.
 PETRUS. Verum quippe est nomina illa nullis debere regulis supponi, sed hoc, si propria sint, non appellativa. Sunt autem haec appellativa, et ideo regulis recte debent supponi, sicut superius explanavimus. Itaque, ubi singulariter proferuntur, singularitatem, ubi vero pluraliter, pluralitatem significant, quemadmodum invenimus in Genesi, Lot angelos appellasse Adonai (Gen. XIX) , hoc est Domini mei, quia angeli duo profecto erant. Et alias in eodem libro Laban increpans Jacob, ait: Cur furatus es Elohai (Gen. XXXI) , hoc est, deos meos? Et in Psalmis invenitur scriptum: Ego dixi Elohimatem (Psal. LXXXI) , id est, dii estis. Et ad Israeliticum populum Dominus per Moysen loquens, ait: Non habebis Elohim Mermi (Exod. XX) , hoc est, deos alienos. Similibus quoque testimoniis libri prophetarum satis abundabunt.
 
 
-[0609D] {#pl.157.0609d}
+[609D] {#pl.157.609d}
 MOYSES. Licet ostensum sit Elohim et Adonai pluralitatem significare, cum tamen de Deo dicuntur, significant singularitatem, quod per actum cui adjunguntur notatur, cum singulari voce dicatur. Dicit enim de Deo, fecit, dixit (Gen. I) , vel aliud aliquid tale, et non dicitur, fecerunt, sive dixerunt.
 PETRUS. Haec est mea auctoritas, quod nomen Dei pluraliter dicitur, et actus singulariter, ac per hoc patet, quia Deus unus est in pluribus personis. Et tamen ut omnes tuas objectiones praecidam, possum quidem demonstrare, et nomen Dei et ipsum etiam actum pluraliter proferri. Quod licet ita sit, cum jam superius multis ostensum sit rationibus unum tantummodo Deum esse, ad plures deos illud referre non possumus. Ad unum ergo Deum, et plures personas illud referri necesse est.
 
 
-[0610A] {#pl.157.0610a}
+[610A] {#pl.157.610a}
 MOYSES. Si hoc quidem ostenderis, jam optime quod proposuisti probatum erit.
 PETRUS. Quod si Deo opitulante hoc tibi ostendero, credes unum et plures personas?
 MOYSES. Nullum sane tecum super hac re feriam pactum, sed tantum attente vellem audire.
 PETRUS. Novi certe cordis tui duritiam, sed tamen jam illud tibi ostendam, per hoc enim forsitan boni alicujus memor eris. In lib. itaque Samuelis scriptum est, quia cum Philisthiim arcam Domini contra se venire viderent, dixerunt. Elehem Elohim (II Reg. IV) , id est, hi sunt dii qui percusserunt Aegyptum omni plaga in deserto. Hic enim et nomen Dei et actus pluraliter profertur.
 
 
-[0610B] {#pl.157.0610b}
+[610B] {#pl.157.610b}
 MOYSES. Ego sane per hoc quod proposueras te probasse non concedo. Haec enim dicebat gens non unum, sed plures deos credens, et opinabatur quia plures essent dii Israel, quemadmodum et sui erant.
 PETRUS. Quandoquidem hoc non concedis, jam tibi consimilem in prophetarum libris ostendam sermonem. Est enim scriptum in Genesi: Locutus est Dominus ad Jacob: Surge, et ascende Bethel, et habita ibi, facque altare Deo, qui apparuit tibi quando fugiebas fratrem tuum (Gen. XXXV) . Hic quippe et nomen Dei et actus, singulariter profertur. Deinde scriptum est in eodem libro praeceptum Domini Jacob implesse. Sequitur enim: Aedificavitque ibi altare, et appellavit nomen loci domus Dei. Ibi enim apparuit ei Deus, cum fugeret fratrem suum. Hic autem et Deus et apparuit, in Hebraico pluraliter profertur. Habetur quippe ibi Elohim et Niglu, quod pluraliter apparuerunt significat. Si enim singulariter apparuit dicere vellet, Nigla posuisset. Item etiam in libro Samuelis David laudans Deum, ait: Quae est autem, ut populus tuus Israel, gens in terra, propter quam ivit Deus, ut redimeret eam sibi in populum? (II Reg. VII.) Hic etiam similiter et Deus, et ivit, in Hebraico plurale est. Hic enim similiter habetur Elohim, et Halcu, quod est iverunt, cujus singulare est Halac. Redimeret autem, et sibi, singulare. Item in Hieremia legitur: Dominus autem Deus est verus, Deus vivens, et rex sempiternus (Jer. X) . Hic iterum et Deus, et vivens, in Hebraico pluraliter dicitur. Cum igitur in Scripturis Dei nomen et actus, quandoque singulariter, quandoque etiam pluraliter proferatur, utrumque patet, quia et Deus unus est, et plures personae.
 
 
-[0610D] {#pl.157.0610d}
+[610D] {#pl.157.610d}
 MOYSES. Cum ex nominibus Dei ostensum sit, unum esse Deum in pluribus personis, restat quaerendum cur tres tantum sint personae sicut credis, et non duae, vel quatuor vel plures.
 PETRUS. Illud sane jam superius ostendimus, tres scilicet esse personas, cum de hoc per rationem ageremus, quod si tu dissentias cum jam ex nominibus Dei plures esse personas concesseris, dic ergo quot personas numero credere volueris, et ego si possum rationes tuas debilitabo.
 
 
-[0611A] {#pl.157.0611a}
+[611A] {#pl.157.611a}
 MOYSES. Ego certe neque duas neque tres, nec ullum credo numerum personarum, hoc vero quaesivi, ut tuis rationibus contrairem.
 PETRUS. Trinitas quidem subtile quid est et ineffabile, et ad explanandum difficile, de qua prophetae non nisi occulte locuti sunt et sub velamine, quoadusque venit Christus, qui de tribus una personis, fidelium illam mentibus pro eorum revelavit capacitate. Si tamen attendas subtilius, et illud Dei nomen, quod in secretis secretorum explanatum invenitur, inspicias, , nomen inquam trium litterarum, quamvis quatuor figuris, una namque de illis geminata bis scribitur, si inquam illud inspicias, videbis quia idem nomen et unum sit et tria. Sed quod unum est, ad unitatem substantiae, quod vero tria, ad Trinitatem respicit personarum. Constat autem nomen illud his quatuor figuris, et et et : quarum si primam tantum conjunxeris et secundam, scilicet et , erit sane nomen unum. Item si secundam et tertiam, scilicet et , jam habebis alterum. Similiter, si tertiam tantum copulaveris atque quartam, scilicet et , invenies et tertium. Rursus si omnes simul in ordine connexueris, non erit nisi nomen unum, sicut in ista patet geometrali figura.
 
 
-[0611C] {#pl.157.0611c}
+[611C] {#pl.157.611c}
 Perpende itaque o Moyses quam secretum sit et subtile nomen istud et ineffabile, et quod non nisi perspicaci mentis intuitu, et profunda valeat agnosci indagatione, testante Moyse qui ait in Deuteronomio: Scito hodie et cogita tu in corde tuo, quod Dominus ipse est Deus, in coelo sursum, et in terra deorsum, et non sit alius (Deut. IV) . Ubi enim in Latino ponitur Dominus, in Hebraeo quidem praedictum nomen invenies, ubi vero Deus in Latino, in Hebraeo scribitur Elohim, quod pluralitatem significat. Ut autem patesceret eumdem esse Deum qui et singulari proprio et plurali appellativo nuncupatur vocabulo, sed et ne plures deos fore putarent, adjunxit, et non sit alius. Quod vero dixit Moyses, scito et cogita tu in corde tuo (Exod. XX) , revera insinuat quia nominis hujus arcana subtilitas, neque visu, neque auditu, neque de corporeis sensibus aliquo, nisi tantum mentis intellectu perspicuo, et miro possit perpendi ingenio. Potest etiam in multis aliis Trinitas denotari, sicut in fimbriis quas Dominus filios Israel in vestimentis suis per Moysen habere praecepit dicens: Loquere filiis Israel, et dices ad eos, ut faciant sibi fimbrias in angulis palliorum, ponentes in eis vittas hyacinthinas, quas cum viderint, recordentur omnium mandatorum Domini (Num. XIX) . Fimbriae quippe illae quatuor erant filorum, sed duplicatorum, in superiori quidem sui parte tres nodos habentes, in inferiori vero duos. Sed per fila quatuor, quatuor anni tempora designantur, per filorum vero duplicitatem dies et noctes, videlicet ut quatuor anni temporibus, iidem toto anno, nocte quoque et die, Dei mandatorum memores essent. Nam per tres nodos superiores, Trinitas personarum, per duos autem inferiores, duo insinuantur Testamenta, lex scilicet Moysis, et Evangelium. Notatur quoque Trinitas in tribus benedictionibus, quibus Aaron et filii ejus benedicebant filiis Israel ex praecepto Domini dicentis ad Moysen: Loquere Aaron et filiis ejus: Sic benedicetis filiis Israel, et dicetis eis: Benedicat tibi Dominus, et custodiat te, ostendat Dominus faciem suam tibi, et misereatur tui, convertat Dominus vultum suum ad te, et det tibi pacem (Num. VI) . His quippe benedictionibus sacerdos alicui benedicens, protensas ante vultum suum palmas utrasque tenebat. Cum vero dicebat Dominus quem Hebraice illo quod supra diximus trino et uno nomine exprimebat, tres digitos priores, pollicem videlicet, indicem, atque medium manus utriusque rectos altius erigebat, et dicto ita Domino, digitos ut prius remittebat. Sed dic mihi, o Moyses, quid trium digitorum elatione melius quam Trinitatis excellentia poterit allegorizari? Quod si quid aliud super his notare tu noris et valeas, mihi, quaeso edisseras.
 
 
-[0612C] {#pl.157.0612c}
+[612C] {#pl.157.612c}
 MOYSES. Sane neque illud quod dixistis, neque quidquam aliud super haec unquam notavimus. Sed nec doctores nostri quidpiam notandum esse dixerunt.
 PETRUS. Quid etiam nisi trinitas personarum in eo quod dicit Isaias propheta notari potest, trina videlicet angelorum voce laudantium Deum et dicentium: Sanctus, sanctus, sanctus, Dominus Deus Sabaoth? (Isa. VI.) Cur enim ter tantum sanctus dicunt magis quam semel, vel bis, vel decies, vel centies, vel alio numero aliquo? Cur si breviter laudare vellent semel sanctus non dicerent? Si vero multum, cur non centenam vel millenam, vel innumeram laudem exhiberent?
 
 
-[0612D] {#pl.157.0612d}
+[612D] {#pl.157.612d}
 MOYSES. Nos quidem in angelorum laude causam nullam vocis illius trinae, nisi placitum scimus ipsorum.
 PETRUS. Si ad singula quae proposuero nescimus responderis, quid aliud quam te victum et contraire nescientem fateris? Testatur sane et David personarum trinitatem cum dicit: Quaerite Dominum [et confirmamini, etc.] et virtutem ejus, et quaerite factem ejus semper (Psal. CIV) . Quid est enim quod dixit: quaerite Dominum et virtutem ejus, et quaerite faciem ejus, nisi quaerite Patrem, et Filium, et Spiritum? Qui namque per virtutem Domini nisi Filius ejus, qui vero per faciem, nisi Spiritus sanctus intelligitur? Quod si tu aliud intelligas, edissere. Haec itaque sanctarum testimonia Scripturarum de trinitate personarum, satis intelligentibus sufficere poterunt. Si enim cuncta quae possem super haec inducerem testimonia, liber ea magnus non caperet. De his igitur hactenus. Si quid autem aliud habes interrogare, ne moreris.
 
 ### TITULUS VII. Quomodo Virgo Maria, de Spiritu sancto concipiens sine viri commixtione peperit.
 
 
-[0613A] {#pl.157.0613a}
+[613A] {#pl.157.613a}
 TITULUS VII. Quomodo Virgo Maria, de Spiritu sancto concipiens sine viri commixtione peperit.
 
 
-[0613B] {#pl.157.0613b}
+[613B] {#pl.157.613b}
 MOYSES. Jam de Maria volo edisseras, qualiter eam sine viri copula peperisse (Luc. I; Matth. I) credas, et ego si potero contraibo.
 PETRUS. Credimus sane Spiritu sancto in eam superveniente, virtute Altissimi ipsam obumbrante, de ipsius membris, ut Deo placuit, vires in unum convenisse, et ita eam sine viri copula concepisse.
 MOYSES. Mira quidem res et ad intelligendum difficilis, quemadmodum de matre filius sine patre carnali gigni potuerit. Videmus enim in ista hominum consueta generatione, quia nisi duabus naturis convenientibus, viri quidem ac feminae, homo generari non possit.
 
 
-[0613C] {#pl.157.0613c}
+[613C] {#pl.157.613c}
 PETRUS. Cur ista generatio mira tibi videtur, et ineffabilis, cum jam consimilem audieris, quam credimus et nos et vos, Evam videlicet sine matre de patre, hoc est de carne Adam procreari? (Gen. II.)
 MOYSES. Potuit sane generatio illa sicut et ista per miraculum fieri, sed de ista quidem quod fuerit auctoritatem habemus, Moysi videlicet (Gen. II) , cui nullus contradicit legitimus, de illa vero nullam puto auctoritatem invenies, si tamen de libris prophetarum aliquam audieris profer.
 PETRUS. Non unam quidem super hujusmodi re dicam auctoritatem, sed multas, cum de futura Christi nativitate, multis in locis praelocuti sint prophetae
 
 
-[0613D] {#pl.157.0613d}
+[613D] {#pl.157.613d}
 MOYSES. Si quod dicis effeceris, tuam procul dubio fidem tutaberis.
 PETRUS. In primis igitur recordare quid per Isaiam ad Achaz dictum est, regem Juda: supervenientibus enim super eum hostibus suis, rege videlicet Armeniae, et rege Israel, sic ad eum locutus est Isaias: Ne timeas, inquit, o Achaz, quia non destruetur Hierusalem, et ne dubites. Pete tibi signum a domino Deo tuo in profondum inferni, sive in excelsum supra; et dixit Achaz: Non petam et non tentabo Dominum (Isa. VII) . Cum autem cognovisset Isaias, quia non bona fide dixisset Achaz, imo quia Deum non timeret, aut amaret, respondens: Audite, inquit, ergo domus David: nunquid parum vobis est molestos esse hominibus, quia molesti estis et Deo meo? Propter hoc dabit Dominus ipse vobis signum: Ecce virgo concipiet, et pariet filium, et vocabit nomen ejus Emmanuel (Luc. I; Matth. I) . Et haec quidam prophetia propter Christum dicta est, et ad beatam per angelum Mariam repetita.
 
 
-[0614A] {#pl.157.0614a}
+[614A] {#pl.157.614a}
 MOYSES. Et quomodo hoc stare poterit, quod haec quae ad Achaz nuntiavit Isaias, propter Christum ut asseris dicta sint et Mariam, cum ab Achaz usque ad Mariam multa, ut ipse nosti, annorum centena transierint?
 PETRUS. Si propter Christum et Mariam dicta esse non credis, propter quem ergo prolata fuisse arbitraris?
 MOYSES. Profecto propter uxorem Achaz, et filium ejus Ezechiam qui de ea natus est.
 
 
-[0614B] {#pl.157.0614b}
+[614B] {#pl.157.614b}
 PETRUS. Falsum est quod dicis, et hoc per imperitiam astruitis, vel quia Deo nec reverentiam nec honorem exhibetis, quin de eo mentiri et male sentire praesumatis. Eo namque tempore quod haec ad Achaz dicta sunt, jam erat rex ipse, sed et filius ejus Ezechias novem jam annos transierat. Die etenim prima regni Achaz erat ipse viginti annorum, et regnavit annis sexdecim. Ezechias autem filius suus, qui ei proximus in regno successit viginti quinque annos habebat, quando regnare coepit. Novem itaque annos habebat Ezechias, quando pater suus rex effectus est. Haec igitur de qua agimus prophetia, neque propter uxorem Achaz, neque propter filium suum Ezechiam dicta est.
 
 
-[0614C] {#pl.157.0614c}
+[614C] {#pl.157.614c}
 MOYSES. Volo igitur mihi ostendas et explanes qualiter propter Mariam, et ejus filium dicta sit ista prophetia.
 PETRUS. Multa certe in ipsis prophetiae verbis inveniam, quibus perfacillime convincam ipsam non propter Achaz vel filium ejus, imo propter Mariam et filium ejus Christum fuisse prolatam. Licet enim ad Achaz loqueretur propheta, non solum tamen ad eum, vel de suo tempore dicta est prophetia. Propter hoc enim dictum est (Isa. VII) : Audite, domus David, non, Audi, tu, Achaz. Item quod propheta: Dabit Dominus, inquit, ipse vobis signum, quia addidit, ipse, ac si diceret non alius, ex hoc potest intelligi ipsum Dominum signum esse futurum. Quod etiam pluraliter ait, vobis, et non tibi, innuitur non propter Achaz, vel ad ipsum solum hoc fuisse dictum. Sed et quod sequitur: Ecce virgo concipiet et pariet filium, et vocabit nomen ejus Emmanuel, patenter insinuat non de uxore Achaz, vel filio ejus dixisse prophetam. Nam neque mulierem maritatam virginem vocasset, nec miraculum aliquod esset sive signum, mulierem virum habentem concepturam, vel filium forte parituram. Quin et in hoc quod ibidem legitur, vocabit, duo sunt notanda, scilicet quod et Deus sic appellari Filium volebat, et quod sine carnali patre virgo foret puerum genitura. Propter hoc enim ait, vocabit, ac si diceret, ipsa tamen vocabit. et non pater. Novimus etiam quod neque aliquid Achaz filius neque quisquam alius homo temporis illius, hoc nomine quod est Emmanuel sit vocatus.
 
 
-[0615A] {#pl.157.0615a}
+[615A] {#pl.157.615a}
 MOYSES. Miror sane super te, viro linguae nostrae tam perito, quod ita verba confundis, et Scripturas pervertis. Neque enim, ut ipse nosti, posuit propheta nomen in Hebraico, quod virginem reddat in Latino. Quod si facere vellet, utique bethula posuisset. Posuit autem halma, quod puellam tantum significat.
 PETRUS. Injuste profecto, o Moyses, contradicis, nec linguae usum Hebraicae, vel naturam agnoscere videris. Mulier namque sive juvenis sive annosa; quandiu autem juvenis est, virgo, si autem corrupta, potest nuncupari nahra. Halma vero vocatur nulla, nisi sit et juvenis et intacta. Quod autem addidit propheta de puero dicens: Butyrum et mel comedet, ut sciat reprobare malum et eligere bonum, dic, quaeso, o Moyses, quid per mel illud intelligi voluit et butyrum? voluit ibi aliquam innuere allegoriam, vel mel simpliciter protulit et butyrum?
 
 
-[0615B] {#pl.157.0615b}
+[615B] {#pl.157.615b}
 MOYSES. Nos quippe illud nequaquam, nisi simpliciter intelligimus, scilicet quia sapiens erit, bonique et mali discretionem habebit, ideo, inquit, mel comedet et butyrum, quod dulce est atque bonum.
 PETRUS. Non ideo sane sapiens est reputandus, quod mel comedet et butyrum. Licet enim sint et dulcia, cum salubria non sint, nec sunt bona, et qui illud quod nec salubre nec bonum est comedit, quomodo sapiens erit? Quod si alio modo ut possibile est, verbum illud intelligas, scilicet, quod mel comedet et butyrum, propter hoc ut sciat reprobare malum et eligere bonum, id est, ut per mellis comestionem et butyri, boni habeat cognitionem et mali, id est, sapiens sit, si ita inquam intelligis, sapiens mihi non videris, ubi enim in rerum innuitur naturis, quod sapientiam conferat butyri comestio sive mellis? Sane nusquam. Restat igitur ut illud allegorice intelligamus.
 
 
-[0615C] {#pl.157.0615c}
+[615C] {#pl.157.615c}
 MOYSES. Et quam ibi potes intelligere allegoriam?
 
 
-[0615D] {#pl.157.0615d}
+[615D] {#pl.157.615d}
 PETRUS. Potest quippe per haec duo verba lex utraque intelligi, evangelium et lex Moysi. Multis siquidem in locis invenimus in prophetis verba Domini melli comparari et lacti (Psal. XVIII, CXVIII; Ezech. III) .
 MOYSES. Quid est igitur quod sequitur, antequam sciat puer reprobare malum et eligere bonum, derelinquetur terra, quam tu detestaris a facie duorum regum suorum (Isa. VII) . Quid inquam per hujusmodi verba voluit intelligi propheta? Innuunt enim verba ista puerum de quo est prophetia tempore illo fuisse natum.
 PETRUS. Vis quaeso, o Moyses, prophetarum verba ordine locutionis humanae consueto accipere? Nequaquam potest hoc esse. Sunt enim ut somnium verba eorum, et sicut verba hominum febri acuta laborantium, vel alio morbo delirantium, nullo ordine sunt connexa, sic et prophetarum verba nulla sunt continuatione prolata, nec quid prius dicant respiciunt, sive posterius, nisi sicut eis sanctus revelat Spiritus. Quare sic sunt verba haec connectenda: Butyrum et mel comedet, ut sciat reprobare malum, et eligere bonum, quia ante subauditur quam comedat, sciet reprobare malum et eligere bonum. Haec enim est hebraica veritas, et hic demum finitur illa quae propter incredulitatem Achaz, ad domum David dicta est prophetia. Nam, quod statim sequitur, terra derelinquetur, et caetera propter aliud dicitur, sicut et alibi invenimus. Legitur enim in Exodo: Dixit Moyses ad Dominum: Quis ego sum ut vadam ad Pharaonem, et educam filios Israel de Aegypto? Qui dixit ei: Ego ero tecum, et hoc habebis signum quod miserim te. Cum eduxeris populum meum de Aegypto immolabis Deo super montem istum. Cum eduxeris populum meum (Exod. III) , etc.; signum esse videtur illius quod ait quod miserim te, sed non est. Educto enim populo de Aegypto et Moyse super montem illum immolante, jam cognoscebant omnes Moysen, et prophetam, et a Domino missum esse. Aliud igitur more prophetae coepit ibi Moyses dicere quam quod prius dixisset. Quod si contradicas, et quod signum illud fuerit quaeras, scias esse signum illud quod ait: Ego ero tecum (Isa. VIII) .
 
 
-[0616B] {#pl.157.0616b}
+[616B] {#pl.157.616b}
 MOYSES. Si ita est, quid est quod in sequentibus legitur, antequam sciat puer vocare patrem suum et matrem suam, auferetur fortitudo Damasci, et spolia Samariae coram rege Assyriorum? Nonne enim de eodem puero dicta sunt haec omnia, illo scilicet qui et ante destructionem natus fuit?
 
 
-[0616C] {#pl.157.0616c}
+[616C] {#pl.157.616c}
 PETRUS. Non omnia sane de Christo intelligimus dicta esse. Potuerunt ista itaque dici non de eo, sed de puero illo qui eo tempore natus fuit, de quo Dominus ad prophetam: Voca inquit, nomen ejus, accelera spolia detrahere, festina praedari (Isa. VIII) , vel de alio aliquo.
 MOYSES. Illum certe puerum qui Emmanuel est vocat, ostendam ego tibi, quia illo sit tempore natus. Cum enim loqueretur propheta de adventu regis Assur super terram Juda, ait de eo: Et erit extensio alarum ejus, implens latitudinem terrae tuae, o Emmanuel (Isa. VIII) . Hic namque ostendit, tempore adventus ejus jam esse Emmanuel.
 
 
-[0616D] {#pl.157.0616d}
+[616D] {#pl.157.616d}
 PETRUS. Non sane per hoc convinces, Emmanuel tunc temporis natum fore. Neque enim fuit hoc ejus nomen secundum corpus, sed secundum deitatem, secundum quam et in eo tempore, et ante et post constat Emmanuel esse.
 MOYSES. Jam ex his tuis verbis intelligo tale quid, quod antea non dixisti, videris enim innuere, puerum de quo loqueris Deum et hominem fore.
 PETRUS. Ita procul dubio credo ego, quod et in meae fidei explanatione notavi et tibi ostendam, si quando illud quaesieris.
 
 
-[0617A] {#pl.157.0617a}
+[617A] {#pl.157.617a}
 MOYSES. De hoc non quaero ad praesens ego, imo prius volo respondeas, si quam adhuc auctoritatem habeas de propheta, quod puer ille, filius Mariae, de matre sit natus sine carnali patre.
 PETRUS. Habeo utique. Ait enim: Rorate, coeli, desuper, et nubes pluant justum; aperiatur terra et germinet Salvatorem, et justitia oriatur simul; et: Ego Dominus creavi eum (Isa. XLV) . Per hoc namque quod ait: Rorate, coeli, desuper, et nubes pluant justum, notavit Spiritum sanctum de coelo fore descensurum; per hoc autem quod sequitur: aperiatur terra et germinet Salvatorem, corpus Virginis accipimus, quae, superveniente Spiritu sancto, et conceptura et Salvatorem fuerat paritura. Sed et per hoc quod est: Ego Dominus creavi eum, innuitur, quod absque patris carnalis auxilio, Dominus eum progenuit (Psal. CIX) . Unde et contra illos qui hoc non credunt intulit in sequenti: Vae qui contradicit fictori suo, testa de Samiis terrae, et nunquid dicet lutum figulo suo: Quid facis, et opus tuum absque manibus est? et: Vae qui dicit patri: Quid generas; et matri: Quid parturis? (Isa. XLV.) Sic enim invehitur in illos, qui de hoc dubitant, et quaerunt quomodo Deus eum genuerit, et beatam causantur Mariam, quod absque viri commistione peperit. Iterum contra incredulos loquens propheta, ait: Nunquid ego, qui alios parere facio, ipse non pariam, dicit Dominus? Si ego, qui generationem aliis tribuo, sterilis ero, ait Dominus Deus tuus? (Isa. LXVI.) Sic namque ostenditur quod Deus eum sine carnali patre genuerit. Haec sane intelligentibus credo sufficere, quod de matre sine carnali patre natus fuerit puer ille.
 
 ### TITULUS VIII. Quomodo in corpore Christi incarnatum est Verbum Dei, et fuit Christus homo, simul et Deus.
 
 
-[0617C] {#pl.157.0617c}
+[617C] {#pl.157.617c}
 TITULUS VIII. Quomodo in corpore Christi incarnatum est Verbum Dei, et fuit Christus homo, simul et Deus.
 MOYSES. Satis hucusque per auctoritatem egisti de pueri generatione, et satis patitur ratio sic fieri potuisse, sed omnibus est mirabilius qualiter humano corpori quod est compositum, deitas quae simpla est adjungi potuerit et uniri. Precor ergo, ut promisisti, edissere qua id fieri potuit ratione.
 PETRUS. Nulla certe fieri debuit necessaria ratione, quod solo Dei nutu factum fuit atque bonitate (Tit. III) . Nisi enim ipse voluisset, humanae se naturae non uniret. Verumtamen nulla ratione perhibetur fieri debuisse. Sicut enim anima, quae simpla est, adjungitur corpori composito, et fiunt duo illa unus homo, et hoc absque rationis contradicto, ita nulla quoque obstante ratione, potuit Deus homini se unire.
 
 
-[0617D] {#pl.157.0617d}
+[617D] {#pl.157.617d}
 MOYSES. Aliud quoque abs te, si placet, volo audire. Cum enim Patrem et Filium et Spiritum sanctum dixeris et credas esse unum, dicas velim quonam modo Filium solum credas incarnatum, et non Patrem vel Spiritum sanctum.
 PETRUS. Tibi, puto, certe mirum est et impossibile, quod nos mirum non credimus esse. Licet enim ostendi nequeat hoc in Deitate, quia subtile quidem et spirituale, in rebus tamen corporeis simile possumus invenire, per quod et illud potes agnoscere, sicut in igne qui est substantia, semper inest claritas cum calore. Neque enim ignis substantiam absque claritate et calore, nec sine ignis substantia claritatem simul invenies cum calore. Venit autem ad nos aliquando calor sine claritate, aliquando etiam claritas sine calore.
 
 
-[0618A] {#pl.157.0618a}
+[618A] {#pl.157.618a}
 MOYSES. Verum est certe quod aliquando venit ad nos claritas sine calore. Nam hoc possumus ex candela percipere, cujus videmus claritatem, et non sentimus calorem. Sed non video de calore qualiter ad nos veniat sine claritate.
 PETRUS. Hoc facillime possum ostendere. Si enim de metallis aliquod acceperis, et illud sic calefeceris, ut inde aliud corpus calefacere possis, si eidem te adhibueris, calorem quidem senties, et claritatem non videbis.
 
 
-[0618B] {#pl.157.0618b}
+[618B] {#pl.157.618b}
 MOYSES. Jam ex verbis tuis videris credere, quod sicut quandoque claritas absque calore, et calor provenit absque claritate, et tamen non separantur ab igne, ita et Filius absque Patre et Spiritu sancto carnem suscepit, nec propter hoc tamen ab eis recessit.
 PETRUS. Utique sic credo ego, et tu bene inellexisti, si crederes. Dixit enim Veritas ipsa: Ego sum in Patre, et Pater in me est (Joan. XIV) ; et iterum: Ego et Pater unum sumus (Joan. X, XVII) .
 MOYSES. Concedo satis quod potuit homini Deitas se unire; verumtamen, cum sic fieri necesse non fuerit, cur credere debemus factum esse?
 
 
-[0618C] {#pl.157.0618c}
+[618C] {#pl.157.618c}
 PETRUS. Nos sane qui prophetas mentitos esse non credimus, cum ipsi Christum Deum et hominem futurum fore praedixerint, veraciter eos et hoc dixisse credere debemus.
 MOYSES. Vellem modo mihi ostenderes quo loco hoc prophetae perhibeant de illo. Nam ego certe super omnia illud abs te audire desidero.
 PETRUS. Legimus sane in Genesi Dominum dixisse: Faciamus hominem ad imaginem et similitudinem nostram, et alibi: Creavit Deus hominem ad imaginem et similitudinem suam (Gen. I) . Dic nunc mihi, quaeso, quae est Dei imago ista vel similitudo? In quo enim consimiles sunt imago Dei et imago hominis?
 
 
-[0618D] {#pl.157.0618d}
+[618D] {#pl.157.618d}
 MOYSES. Bonum est certe veritatem agnoscere, et ego veraciter dico in nullo illas consimiles esse. Nam et superius tum ratione, tum auctoritate ostensum est et nos concessimus Deum rei similitudinem habere nullius.
 PETRUS. Mentitur ergo Scriptura quae dicit, quod ad imaginem et similitudinem suam Deus hominem creavit.
 MOYSES. Nequaquam.
 PETRUS. Cui igitur duorum illorum credendum est prophetarum, an illi qui dixit Deum rei nullius habere similitudinem, an illi qui ait: Creavit Deus hominem? etc. Uter eorum veraciter est locutus?
 
 
-[0619A] {#pl.157.0619a}
+[619A] {#pl.157.619a}
 MOYSES. Neutrum sane eorum dicendum est esse mentitum.
 PETRUS. Et duo contraria quomodo possunt in eodem esse, Deum scilicet et habere imaginem, et non habere?
 MOYSES. Hoc certe volo ego mihi edisseras quonam modo ea ipse intelligas.
 PETRUS. Et hoc profecto verum est, Deum scilicet ut praediximus rei similitudinem habere nullius, et Moysen veraciter dixisse novimus, quod ad imaginem et similitudinem suam creaverit homines Deus. Veridicus enim fuit ipse in omnibus. Sed per imaginem Dei de qua Moyses est locutus, imaginem illam, id est, formam humanam necesse est intelligamus, quam assumpsit Dei Filius incarnatus.
 
 
-[0619B] {#pl.157.0619b}
+[619B] {#pl.157.619b}
 MOYSES. Et quomodo hoc stare poterit, cum eo tempore, quo factus est Adam, nondum imaginem illam, quam Deum creditis assumpsisse, ipse assumpserit?
 PETRUS. Et si imago illa nondum erat in opere, in ejus tamen providentia jam fuerat atque voluntate. Cum autem voluntas ejus non mutetur, quantum ad ipsum nil obstat, quin imago sua semper fuisse credatur. Et hoc quippe alibi invenimus in prophetis (Num. II, III; Mal. III) quod de futura re quasi praeterita sint locuti, sicut Isaias sub persona Domini, ait: Dies ultionis in corde meo, annus retributionis meae venit (Isa. LXIV) . Dies profecto vel annus non venerat, quae tamen quia in corde suo jam erat, jam venisse dicebat.
 
 
-[0619C] {#pl.157.0619c}
+[619C] {#pl.157.619c}
 MOYSES. Habes adhuc aliquam aliam auctoritatem, per quam apertius possis ostendere puerum illum esse Deum debuisse et hominem?
 PETRUS. Habeo utique multas. Ait enim de eo Isaias: Parvulus enim natus est nobis, et filius datus est nobis, et vocabitur nomen ejus Admirabilis, Consiliarius, Deus fortis, Pater futuri saeculi, Princeps pacis (Isa. IX) . Haec enim nomina omnia nonnisi Deitati conveniunt.
 MOYSES. Tu male Scripturam intelligis. Neque enim ita legendum est, quod dicatur puer ille Admirabilis vel Consiliarius, etc., imo ita: Ille qui est admirabilis, qui est consiliarius, qui est Deus fortis, qui est pater futuri saeculi; ille, inquam, vocabit eum principem pacis. Sin autem, de quo igitur dictum est vocabit?
 
 
-[0619D] {#pl.157.0619d}
+[619D] {#pl.157.619d}
 PETRUS. Hoc mihi sane nullum affert incommodum, quia Deus sic appellavit seipsum. Et hoc lingua bene patitur Hebraica, sicut in libro Numeri invenitur: Ista est lex consecrationis: Cum dies quos ex voto decreverat complebuntur, adducet eum ad ostium tabernaculi foederis (Num. VI) . De eodem namque dictum est, et adducet, et eum. Sed et quod in eodem loco ait propheta: Multiplicabitur ejus imperium, et pacis non erit finis: super solium David, et super regnum ejus sedebit, et, ut confirmet illud, et corroboret in judicio et justitia, a modo et usque in sempiternum (Isa. IX) ; hoc, inquam, totum ostendit puerum illum Deum et hominem debuisse esse futurum. Quidquid enim hominis est, finem est habiturum, Deus autem et quod hujus est, manet in aeternum (Psal. XVI) . Praeter haec etiam omnia injuste mihi contradicis de nominibus supradictis, vestri namque doctores, et Christum septem nomina habiturum esse dixerunt, et haec eadem posuerunt. Hoc autem in disputationis exordio pactum non firmaras, ut injuste aliquid contradicas.
 
 
-[0620A] {#pl.157.0620a}
+[620A] {#pl.157.620a}
 MOYSES. Recordor et verum est, ita nostros dixisse doctores.
 PETRUS. Adhuc et aliam dabo, si vis, auctoritatem, puerum illum Deum esse futurum et hominem. Ait enim de eo idem propheta: Egredietur virga de radice Jesse, et flos de radice ejus ascendet, et requiescet super eum Spiritus Domini, Spiritus sapientiae et intellectus, Spiritus consilii et fortitudinis, Spiritus scientiae et pietatis, et replebit eum Spiritu timoris Domini. Non secundum visionem oculorum judicabit, nec secundum auditum aurium arguet, sed judicabit in justitia pauperes et arguet in aequitate pro mansuetis terrae et percutiet terram virga oris sui, et spiritu labiorum suorum interficiet impium (Isa. XI) . Quod enim ait, non secundum visionem oculorum judicabit, et caetera quae sequuntur, procul dubio nulli conveniunt, nisi soli Deo. Homo enim nisi quod viderit, vel audierit, juste aliquid judicare non poterit.
 
 
-[0620C] {#pl.157.0620c}
+[620C] {#pl.157.620c}
 MOYSES. Pars sane hujus, quam tibi in auxilium adduxisti auctoritatis, ad hoc obstat ostendendum quod tu probare contendis. Legitur namque ibi: Et requiescet super eum Spiritus Domini, Spiritus sapientiae et intellectus, Spiritus consilii et fortitudinis, Spiritus scientiae et pietatis, et replebit eum Spiritu timoris Domini. Si enim Deus esset futurus, daturus utique esset haec et non accepturus.
 PETRUS. Nihil est quod opponis. Dixi namque tibi in primis in meae explanatione credulitatis, tres ipsum esse substantias Christum, corpus scilicet, animam, et Deum. Et secundum Deitatem septem illa sibi sunt attributa vocabula, secundum animam vero septem munera potuit suscipere supradicta. Haec quippe anima praeter quod erat Deitati adjuncta, per se quoque omnium fuit animarum dignissima.
 
 
-[0620D] {#pl.157.0620d}
+[620D] {#pl.157.620d}
 MOYSES. Cum itaque secundum Deitatem septem vocabula, et secundum animam septem illa susceperit munera, velim mihi certe aperias quid secundum corpus ei attribuas.
 PETRUS. Licet ridiculose hoc proferas, tamen, si vis, dicam quid secundum carnem ei attribuam. Dicit quippe idem Isaias: Dabo in solitudine cedrum, et sethim, et myrthum, et lignum olivae, et ponam in deserto abietem, pinum et buxum simul (Isa. XLI) . Per has sane arbores septem, corpus Christi designatur. De aliquo namque hoc deserto cur diceret, cum semper in deserto hujusmodi arbores commorentur? Per desertum ergo intelligitur mundus, qui, tempore Christi adventus, omni bono vacuus erat et desertus.
 
 
-[0621A] {#pl.157.0621a}
+[621A] {#pl.157.621a}
 MOYSES. Cum igitur corpus ejus per arbores designavit, cur arbores, quaeso, fructiferas et pretiosiores in ejus designatione non posuit?
 PETRUS. Magno satis intuitu et ratione hoc fecit. Sicut namque semper virent arbores illae, nec aliquando sua viduantur fronde, sic et corpus Christi semper vivum, semper totum manet et integrum. Habeo autem et aliud auctoritatis argumentum, ad comprobandum uniri potuisse hominem et Deum. Dicit namque Isaias: Et dicent in die illa: Ecce Dominus noster iste. Exspectavimus eum, et salvabit nos (Isa. XXV) . Hunc certe versum aliter non curamus explanare, quam doctores vestri illum dudum exposuere. Per eum namque venturum docuerunt fore tempus, quo et Deum mundus esset visurus, et digito sibi ad invicem populus ostensurus. Hoc vero fieri posset nullatenus, nisi corpus fieret quis et Deus. Hoc etiam quod ait propheta: Vox speculatorum tuorum; levaverunt vocem, simul laudabunt, quia oculo ad oculum videbunt cum converterit Dominus Sion (Isa. LIV) . Hunc, inquam, versum doctores vestri eodem modo quo diximus, exposuerunt, propter illud: Oculo ad oculum videbunt. Sed et aliud posuit propheta, per quod non minus comprobari possunt supradicta. Ait enim: Et revelabitur gloria Domini, et videbit omnis caro pariter quod os Domini locutum est (Isa. XL) . Potest quippe rei vox spiritualis audiri, sicut filii Israel vocem Domini audierunt in monte Sinai (Exod. XX) . Loquentem vero non videbis, nisi fuerit res carnalis. Item aliud quod ait Zacharias: In die illa proteget Dominus habitatores Hierusalem, et erit qui offenderit in die illa quasi David, et domus David quasi Dei, et angelus Dei in conspectu eorum (Zach. XII) . Per hoc namque quod ait, et domus David quasi Dei, voluit utique intelligi quod de domo David esset nasciturus, qui ab omnibus haberetur Deus. Quod etiam ait, quasi Dei, et non posuit simpliciter Deus, insinuat quod is qui de domo David erat oriturus, in aliquo minor esset, quam Deus (Joan. XIV) . Quod et David in Psalmo testatur cum dicit: Minuisti eum paulo minus a Deo [ab angelis ] (Psal. VIII) . Item Michaeas: Et tu, inquit, Bethlehem Ephrata, parvulus es in millibus Juda. Ex te mihi egredietur qui sit Dominator in Israel, et egressus ejus ab initio a diebus aeternitatis (Mich. V) . Hoc quippe, ex te mihi egredietur qui sit Dominator in Israel, secundum corpus dictum est, secundum quod princeps ille adventurus erat in tempore. Quod autem sequitur, et egressus ejus ab initio a diebus aeternitatis, perpetuitatem insinuat Deitatis. Hoc enim Deitati attribuit quod homini, puto, non convenit. Item David in Psalmo cum dicit: Sedes tua, Deus, in saeculum saeculi; virga directionis virga regni tui; et dilexisti justitiam et odisti iniquitatem, propterea unxit te Deus, Deus tuus, oleo laetitiae prae consortibus tuis (Psal. XLIV) ; cum hoc, inquam, dicit, eum ad quem loquitur Deum esse et hominem ostendit. Aiens enim: Sedes tua, Deus, in saeculum saeculi, virga directionis virga regni tui, nunquid non eum manifeste appellat Deum? Deinde cum dicit: Dilexisti justitiam. et odisti iniquitatem, propterea unxit te Deus, Deus tuus, oleo laetitiae prae consortibus tuis, ad hominem eum loqui percipimus. Neque enim vel Deum, vel consortes habet Deus. Item David alibi in Psalmo: Deus, judicium tuum regi da, et justitiam tuam filio regis (Psal. LXXI) , et quaecunque alia sunt in psalmo, dic nunc quis est iste regis filius? Salomon an Christus, qui de ipso David erat venturus, et filius ejus nuncupandus?
 
 
-[0622A] {#pl.157.0622a}
+[622A] {#pl.157.622a}
 MOYSES. Nolo sane te super hoc fatigare. De Christo enim dictum est, ut doctores nostri docuere.
 
 
-[0622B] {#pl.157.0622b}
+[622B] {#pl.157.622b}
 PETRUS. Cum igitur de Christo psalmum esse concesseris, videamus utrum ista quae in eodem leguntur: Et permanebit cum sole et ante lunam in generatione et generatione; et: Sit nomen ejus benedictum in saecula, ante solem permanet nomen ejus; et illud: Et adorabunt eum omnes reges, omnes gentes servient ei (Psal. LXXI) ; videamus, inquam, si de puro homine dicta sunt haec omnia, sed nequaquam, imo de Deo. Sequitur ergo, ut Christum et hominem dicamus esse et Deum. Quod etiam, quia David Spiritu sancto revelante cognovit, et miracula quae facturus erat praevidit, ideo hujusmodi finem psalmo fecit: Benedictus Dominus Deus Israel, qui facit mirabilia solus, et benedictum nomen majestatis ejus in aeternum et replebitur majestate ejus omnis terra. Item in libro Dabrejamin, id est Verba dierum, legitur [Paralipomenon], quia cogitante David domum Domino aedificare, ait ad eum Nathan propheta sub persona Domini in haec verba: Cum compleveris dies tuos ut vadas ad patres tuos, suscitabo semen tuum post te, quod erit de filiis tuis, et statuam regnum ejus. Ipse aedificabit mihi domum, et firmabo solium ejus in aeternum. Ego ero illi in patrem, et ipse erit mihi in filium, et misericordiam meam non auferam ab eo, sicut abstuli ab eo qui ante te fuit, et statuam eum in domo mea, et regno meo usque in sempiternum, et thronus ejus firmissimus in perpetuum (I Paral. XVIII) . Dic, inquam, o Moyses, ista de quo dicta est prophetia?
 
 
-[0622C] {#pl.157.0622c}
+[622C] {#pl.157.622c}
 MOYSES. De Salomone.
 PETRUS. Nequaquam potest hoc esse. Quod enim ait, cum compleveris dies tuos, ut vadas ad patres tuos, quod est, cum mortuus fueris, suscitabo semen tuum post te, patet quod dictum non est de Salomone: rex namque jam erat Salomon vivente adhuc patre suo. Quod si de Salomone vellet dicere, utique non dixisset, quod erit de filiis tuis, sed, quod erit de te. Quod etiam sequitur, et statuam eum in domo mea, et in regno meo usque in aeternum, et thronus ejus firmissimus in perpetuum, patenter agnoscitur non de Salomone esse dictum. Salomon namque nec in domo Dei sive regno est statutus, nec fuit in perpetuum firmissimus thronus ejus. Et cum hoc conveniat Deo soli, tunc ille de quo hic agitur, homo futurus atque Deus fuerat.
 
 
-[0623A] {#pl.157.0623a}
+[623A] {#pl.157.623a}
 MOYSES. Cum haec omnia, Petre, dicta esse intelligas propter Christum, qui est quod ait: Ipse aedificabit mihi domum? Quaenam fuerat illa domus, quam aedificaturus erat Christus?
 PETRUS. Sanctam sane Ecclesiam intelligimus per domum illam, quam aedificavit Christus supra firmam petram.
 MOYSES. Quid igitur respondit Nathan ad David, de domo quam aedificare se Domino velle dixit?
@@ -1216,145 +1215,145 @@ PETRUS. Sane hoc quod Salomonem filium suum loquens refert ipse David: Factus es
 ### TITULUS IX. Quod in eo tempore Christus venit, quo eum venturum fore a prophetis praedictum fuit, et quaecunque de eo praedicaverunt, in ipso et ejus operibus patuerunt.
 
 
-[0624A] {#pl.157.0624a}
+[624A] {#pl.157.624a}
 TITULUS IX. Quod in eo tempore Christus venit, quo eum venturum fore a prophetis praedictum fuit, et quaecunque de eo praedicaverunt, in ipso et ejus operibus patuerunt.
 MOYSES. Cum igitur multis auctoritatibus ostenderis illum quem dicitis Christum fore hominem, potuisse et Deum, qua, quaeso, auctoritate poteris ostendere eum, ut creditis, jam venisse? Fortasse enim non diu venit, sed venturo veniet in tempore.
 
 
-[0624B] {#pl.157.0624b}
+[624B] {#pl.157.624b}
 PETRUS. Plura sunt profecto, o Moyses, quae eum venisse patenter ostendunt. Nam et tempus in quo eum praedixerunt venturum esse prophetae quod et transactum est, et in eo ipsum novimus advenisse, et praeter id alia multa, quae in ipso et verbis ejus agnovimus, atque operibus, ut praedictum est a prophetis.
 MOYSES. In primis quaeso ostendas de tempore, ubi videlicet et qualiter inde locuti sint prophetae, et quomodo illud terminavere.
 PETRUS. Legimus sane quia Jacob, filiis suis loquens, et singulis ad se vocatis, benedicens ait: Non auferetur sceptrum de Juda, et dux de femore ejus, donec veniat qui mittendus est, et ad eum congregabuntur gentes (Gen. XLIX) . Hanc autem prophetiam aliter non exponam, quam exposuerint vestri doctores antiqui. Dixerunt namque et ipsi: Non auferetur sceptrum, id est virga, de regno Juda, et dux de femore, id est, de filiis filiorum ejus in saecula, donec veniat qui mittendus est, id est Christus, cujus est regnum, et ad ipsum congregabuntur gentes. Et nos quidem novimus, quia, postquam venit Christus, neque rex neque dux de Juda fuit ulterius. Credere itaque debemus quod hic tempus Christi adventus determinatum fuit, et quod is qui tempore illo venit, sine dubitationis scrupulo Christus exstitit. Item in libro Danielis de tempore Christi adventus sic est angelus cum Daniele locutus: Septuaginta hebdomades constitutae sunt super populum tuum, et super urbem sanctuarii tui, ut consummetur praevaricatio, et finem accipiat peccatum, et deleatur iniquitas, et adducatur justitia saeculorum, et impleatur visio, et prophetiae, et ungatur Sanctus sanctorum. Scito ergo et animadverte. Ab exitu sermonis, ut iterum aedificetur Hierusalem, usque ad Christum ducem, hebdomades septem. Et hebdomades sexaginta duae erunt, et rursum aedificabitur platea et muri in angustia temporum. Et post hebdomades sexaginta duas occidetur Christus, civitatem et sanctuarium dissipabit populus cum duce venturo, et finis ejus vastitas, et post finem belli statuta desolatio. Confirmabit autem pactum multis hebdomada una, et in dimidio hebdomadis deficiet hostia et sacrificium, et in templo erit abominatio desolationis, et usque ad consummationem et finem perseverabit desolatio (Dan. IX) . Prophetia sane ista, o Moyses, clausa est, et ad intelligendum difficilis, et sunt ibi termini multi designati, sed tamen omnes ad ostendendum Christi adventum sunt positi. In primis igitur sciendum est, quia hebdomades istae annorum sunt hebdomades. Cum igitur ait: Septuaginta hebdomades constitutae sunt super populum tuum, et super urbem sanctuarii tui, ut consummetur praevaricatio, et finem accipiat peccatum, et deleatur iniquitas, et adducatur justitia saeculorum, et impleatur visio, et prophetiae, et ungatur Sanctus sanctorum; cum illud, inquam, ait, adnotari voluit, quia septies septuaginta, id est, quadraginta et nonagintaanni erant constituti ab ejusdem anno prophetiae usque ad destructionem Hierusalem et templi, quae a Tito Romanorum imperatore fuit facta, cujus tempore destructionis jam Christus venerat, qui et justitia saeculorum et sanctorum Sanctus erat, per quem etiam peccatum omne et iniquitas est deleta, et prophetia omnis impleta. Caetera autem quae sequuntur omnia ad horum quadringentorum et nonaginta annorum divisionem et determinationem sunt posita. Per hoc ergo quod est ab exitu sermonis, ut iterum aedificetur Hierusalem, usque ad Christum ducem hebdomades septem, innuitur quod ab hujus die prophetiae usque ad Cyrum ducem Persarum qui ab ipso Deo per Isaiam Christus est appellatus (Isa. XLV) , fuerunt septem annorum hebdomades, id est quinquaginta et novem anni, cujus Cyri praecepto coepit Hierusalem reaedificari. In cujus reaedificatione et postquam consummatum est opus, usque ad adventum Titi super Hierusalem quadringenti triginta et quatuor anni fuerunt, et hoc est quod dicit: Hebdomades sexaginta duae, id est, quadringenti triginta et quatuor anni erunt, et rursum aedificabitur platea et muri in angustia temporum, et post habdomades septem occidetur Christus, quod est post hebdomades septuaginta, et postquam occidetur Christus. Civitatem et sanctuarium dissipabit populus scilicet Romanus, cum duce venturo, id est cum Tito, et finis ejus vastitas, et post finem belli statuta desolatio. Quod autem sequitur, confirmabit pactum multis hebdomada una, illa profecto hebdomada una septem sunt anni obsidionis. Septem enim annis obsessa est civitas ab exercitu Romanorum, et infra illos septem annos, adeo coacti fuerunt intus et afflicti, quod non haberent unde sacrificium facere possent, et hoc est quod ait: In dimidio hebdomadis, id est infra hebdomadem, deficiet hostia et sacrificium, et in templo erit abominatio desolationis. Quod etiam additur, usque ad consummationem et finem perseverabit desolatio, insinuat quod captivitas, et desolatio illa fine foret caritura. Septem ergo hebdomades usque ad Cyrum, et sexaginta duae hebdomades a Cyro usque ad Titum, et hebdomada obsidionis una, profecto septuaginta sunt hebdomades.
 
 
-[0626A] {#pl.157.0626a}
+[626A] {#pl.157.626a}
 MOYSES. Postquam de tempore adventus Christi ex prophetarum testimoniis asseruisti, de quo satis esse patuit ut dixisti, volo ut alia illa exsequaris, quae in ipso et operibus ejus patuerunt, atque verbis, quae et de ipso ut asseris praedicta sunt a prophetis.
 PETRUS. Legimus in Deuteronomio, quia Moyses morte sibi jam imminente sic ad populum Israel est locutus: Prophetam, inquit, de gente tua, et de fratribus tuis sicut me suscitabit tibi Dominus Deus tuus, ipsum audies, ut petisti a Domino Deo tuo in Oreb, quando concio congregata est atque dixisti: Ultra non audiam vocem Domini Dei mei, et ignem hunc maximum amplius non videbo, ne moriar. Et ait Dominus mihi: Bene omnia sunt locuti. Prophetam suscitabo eis de medio fratrum suorum similem tui, et ponam verba mea in ore ejus, loqueturque ad eos omnia quae praecepero illi. Qui autem verba ejus quae loquetur in nomine meo audire noluerit, ego ultor existam (Deut. XVIII) . Quis est autem, o Moyses, quis est ille quem dicit Dominus similem Moysi suscitandum, et ipsum esse praecipit audiendum?
 
 
-[0626B] {#pl.157.0626b}
+[626B] {#pl.157.626b}
 MOYSES. Utique de Josue filio Nun dici potuit, qui post Moysen et in ipsius loco surrexit.
 PETRUS. Profecto de Josue mullatenus potest esse. De eo quippe patenter Scriptura loquitur, sicut in lib. Numeri legitur: Respondit Moyses ad Dominum: Provideat Dominus Deus spirituum omnis carnis hominem, qui sit super multitudinem hanc, et possit exire et intrare ante eos, et educere illos vel introducere, ne sit populus Domini sicut oves absque pastore. Dixitque Dominus ad eum: Tolle Josue filium Nun virum in quo est Spiritus Dei, et pone manum tuam super eum. Qui stabit coram Eleazaro sacerdote, et omni multitudine, et dabis ei praecepta cunctis videntibus, et partem gloriae tuae, et audiat eum omnis synagoga filiorum Israel (Num. XXVII) . Cum vero tam aperte de Josue hic agatur, cur illa alia quae adeo clausa est prophetia, illa scilicet prophetia, suscitabit tibi Dominus Deus tuus, et caetera; cur inquam, illa de ipso dicta intelligatur? Sed et per hoc quod legitur: dabis ei partem gloriae tuae, ac si diceret non omnem gloriam tuam, per quod ostenditur quia similis Moysi non fuerit, et in fine Deuteron.: Non surrexit propheta ultra in Israel sicut Moyses (Deut. XXXIV) ; per haec, inquam, innuitur quia de Josue dictum non sit: Suscitabit tibi Dominus Deus tuus, etc., cum sequitur in eodem, similem tui. Sed et aliter differunt, prophetia illa quae est: Suscitabit tibi Dominus, etc., et ea quae de Josue sunt dicta. In illa namque habetur, qui verba ejus audire noluerit, ego ultor existam, de Josue vero legitur, qui contradixerit ori tuo, et non obedierit cunctis sermonibus quos praeceperis ei, morte moriatur. Patet igitur omnibus modis, quia prophetia illa de Josue non est prolata.
 
 
-[0626D] {#pl.157.0626d}
+[626D] {#pl.157.626d}
 MOYSES. De quo ergo?
 PETRUS. De Christo, qui Moysi similis fuit, quia sicut Moyses et ipse legem dedit.
 MOYSES. Nunc itaque singulas prophetiae partes ostende, quomodo universas ad ipsum possis applicare.
 
 
-[0627A] {#pl.157.0627a}
+[627A] {#pl.157.627a}
 PETRUS. Prophetia quidem ista petitioni filiorum Israel respondet. Petierant enim, sicut scriptum est (Exod. XX) , in monte Oreb, ne ultra vocem Domini visibiliter audirent, aut tantum ignem ne morerentur aspicerent. Contra quod dicit Dominus ad Moysen (Deut. XVIII) : Prophetam suscitabo eis de medio fratrum suorum similem tui, quasi diceret: Ille quem suscitabo, de ipsorum erit progenie Judaeorum, sed et tui similis erit, hoc est, sicut tu legem dedisti, ita et ipse dabit, quod etiam per hoc notatur, quod prophetam singulariter et per excellentiam posuit. Nisi enim et ipse legem daturus esset, prophetas sane, non prophetam suscitabo, dixisset. Prophetas quippe plures suscitavit Deus, qui annuntiaverunt verba ejus, sed nullus eorum legem dedit ad similitudinem Moysi, nisi Christus. Et ponam verba mea in ore ejus, quod est, quia vocis meae impetum nequeunt tolerare, per ipsum loquar eis sub carnis velamine. Loquetur ad eos omnia quae praecepero illi. Ac si aperte diceret: Praeter id quod volam et praecipiam, nihil omnino dicet: Qui autem verba ejus quae loquetur in nomine meo audire noluerit, ego ultor existam, id est, qui praeceptis ejus parere renuerit, non occidetur, nec alio modo carnaliter punietur, sed ego ipse juxta placitum meum misericorditer vindicabo in ipsum. Cum igitur Christus et de Judaeorum natus progenie, et tanquam Moyses legislator exstiterit et Verbum Dei sub ejus carnis velamine latuerit, nihilque aliud quam praecepit Deus Pater, ipse docuerit, ipso attestante in Evangelio et dicente: Sermonem quem audistis, non est meus, sed ejus qui misit me Patris (Joan. XII) , eum ipse nullum occidi vel corporaliter puniri voluerit, sed misericordiam per omnia praedicaverit, profecto nihil obstat quin tota de ipso prophetia dicta fuerit.
 
 
-[0627C] {#pl.157.0627c}
+[627C] {#pl.157.627c}
 MOYSES. Adhuc restat unum, de quo mihi volo respondeas. Cum enim Christus, ut credis, Deus simul et homo fuerit, quomodo eum prophetam appellavit?
 PETRUS. Aestimare videris quod propheta solummodo hominis nomen sit, sed nequaquam, imo propheta appellatur quisquis ea quae porro sunt ventura effatur. In Isaia quoque sic legitur: Ecce servus meus, suscepi eum, electus meus, complacuit sibi in illo anima mea. Dedi spiritum meum super eum, judicium gentibus proferet. Non clamabit, nec exaltabitur, aut audietur foris vox ejus. Calamum quassatum non conteret, et lichnum fumigans non exstinguet, in veritate judicium educet, non deficiet aut effugiet, donec ponat in terra judicium, et legem ejus insulae exspectabunt (Isa. XLII) . Sed et hanc, o Moyses, prophetiam ad quem melius quam ad Christum applicare possumus? Ipse namque et Dei servus, et electus fuit ejus, in quo complacuit sibi Deus. Et hoc quidem de eo dictum est secundum corpus. Quod autem sequitur, dedi spiritum meum super eum, secundum animam est prolatum. Judicium, id est legem, gentibus proferet. Christus quippe legem quae clausa erat et operta, et inter Judaeos tantum, protulit, id est enucleavit, patefecit, et medullam elicuit; ad hoc ut gentes illam possent accipere. Sequitur, non clamabit, nec exaltabitur, aut audietur foris vox ejus. Et nos scimus quia Christus non clamosus, non arrogans, non inanis gloriae appetitor fuit (Joan. XIII; Matth. II) , imo super omnia humilitatem dilexit. Calamum quassatum non conteret, et lichnum fumigans non exstinguet. Videmus sane quod calamus quassatus leviter potest perfringi: lichnum autem fumigans, id est linum combustum, sed tamen adhuc retinens fumi, id est ignis, perfacillime potest exstingui. Sed quid per calamum quassatum, vel lichnum pene exstinctum, melius quam peccatoris fragilitas, qui conquassatus et pene in peccato est exstinctus, potest intelligi? Calamum autem quassatum Christus non contrivit, et lichnum fumigans non exstinxit, quia peccatores pene mortuos in peccatis, occidi non praecepit, sed misericorditer toleravit (Matth. III) , et ad poenitentiam revocavit (Matth. XI) , quod et in consequentibus designavit propheta cum addidit: In veritate educet judicium. Veritas quippe et justitia, idem est. In lege vero Moysi judicium erat et praeceptum, peccatorem occidi. Christus autem ad veritatem et justitiam judicium adduxit, quando peccatores non occidi, sed quod justius est, donec poeniterent sustineri praecepit, cum dixit: Nolo mortem peccatoris, sed magis ut convertatur et vivat (Ezech. XXXIII) . Non deficiet aut effugiet, donec ponat in terra judicium. Mortem sane Christi voluit propheta notari per defectum, per effugium vero ascensum ejus in coelum. Ac si diceret: Non morietur aut de terra recedet, id est in coelum ascendet, donec mittat legem in terra. Et Christus quidem antequam secundum carnem obiret, aut ad Patrem in coelum ascenderet, judicium in terra posuit, quando legem, id est Evangelium, nobis dedit. Ideo autem nequaquam non morietur, sed non deficiet dixit, quia mors Christi non revera mors, sed quasi transitus quidam et defectus fuit. Qui enim moritur homo amplius jam non vivit. Christus autem die tertia resurrexit et jam in aeternum (Joan. XIII) vivit, et legem ejus insulae exspectabunt. Per insulas gentes accipimus. Legem autem Christi gentes exspectarunt, quia non ab ipso, sed a discipulis ejus, id est ab apostolis eam acceperunt. Neque enim ipse, imo apostoli, gentibus praedicarunt. Item in Isaia: Ego Dominus vocavi te in justitia, et apprehendi manum tuam, et servavi te, et dedi te in foedus populi, in lucem gentium, ut aperires oculos caecorum, et educeres de conclusione vinctum, de domo carceris sedentes in tenebris. Ego Dominus; hoc est nomen meum: gloriam meam alteri non dabo, et laudem meam sculptilibus (Isa. XLII) . Et hoc quoque de Christo protulit Isaias. Vocavit namque eum Dominus de utero Virginis in justitia, hoc est, sine peccato et carnis concupiscentia; de sanctae et justae Virginis natus est Christus carne munda (Luc. I; (Isa. VII) . Manum ejus apprehendit, quod signum est protectionis et patrocinii, et servavit eum, sicut de manu Herodis adhuc vagientem eripuit, in Aegyptum duxit ac reduxit (Matth. II) , de manibus Judaeorum eum lapidare et interficere volentium saepius liberavit (Luc. IV; Joan. VIII) , et in aliis adversitatibus suis multis, ejus custos et protector exstitit. Dedit eum Dominus in foedus populi Israelitici, scilicet, id est ad hoc dedit eum, ut populo Israel legis veritatem ostenderet. Et in lucem gentium (Joan. XVIII) dedit eum Dominus, quia gentes relicto errore, et expulsis tenebris incredulitatis suae, luce legis Christi sunt respersae. Et adhuc misit eum, ut aperiret oculos caecorum, et educeret de conclusione vinctum, et de domo carceris sedentes in tenebris. Et Christus oculos caecorum aperuit, cum infidelium corda patefecit, et depulsa umbra legis lumen ostendit. De conclusione vinctum eduxit, quia in se credentes de captivitate omni usque hodie liberat et emittit. Eduxit etiam de domo carceris sedentes in tenebris, quia eos qui in tenebroso carcere tenebantur inferni, descendens ad inferos ipse extraxit. Gloriam et laudem suam alteri quam Christo Dominus non dedit, quia deitatem suam nulli alii homini unquam counivit, aut laudem tantam attribuit. Item Isaias: Quaerite Dominum dum inveniri potest, invocate eum dum prope est. Derelinquat impius viam suam, et vir iniquus cogitationes suas, et revertatur ad Dominum et miserebitur ejus, et ad Deum nostrum, quoniam multus est ad ignoscendum. Non enim cogitationes meae cogitationes vestrae, neque viae meae viae vestrae, dicit Dominus, quia sicut exaltantur coeli a terra, sic exaltatae sunt viae meae a viis vestris, et cogitationes meae a cogitationibus vestris. Et quo modo descendit imber et nix de coelo, et illuc ultra non revertitur, sed inebriat terram, et infundit eam, et germinare eam facit, et dat semen serenti, et panem comedenti: sic erit verbum meum quod egredietur de ore meo. Non revertetur ad me vacuum, sed faciet quaecunque volui (Isa. LV) . Et dic, o Moyses, verbum istud totum qualiter exponis? Quando invenitur Dominus, et quando non invenitur? quando est prope, et quando longe?
 
 
-[0629C] {#pl.157.0629c}
+[629C] {#pl.157.629c}
 MOYSES. Deum quidem inveniri et prope esse, idem est. Prope autem est et invenitur ab illis qui ei fideliter famulantur.
 
 
-[0629D] {#pl.157.0629d}
+[629D] {#pl.157.629d}
 PETRUS. Propius sane vult esse Dominus, et magis offert se peccatoribus et eis qui longe esse videntur, quam justis et fidelibus ac prope, ut dicis, existentibus. Quod et alibi propheta testatur, ubi dicit: Pacem, pacem ei qui longe est, et qui prope est, dixit Dominus (Isa. LVII) . Quid namque per longe Deo existentem nisi peccatorem, et per eum qui prope est, nisi justum intelligimus? Et propheta prius qui longe est, et postea qui prope est dixit, et sic peccatori quam justo Deum propius esse, monstravit.
 MOYSES. Possumus etiam dicere prope Deum esse decem diebus illis, qui sunt a prima die mensis septimi usque ad diem expiationis, sic namque dictum est a doctoribus nostris.
 PETRUS. Et hoc quoque malum est. Si enim decem illis tantummodo diebus prope est Deus et invenitur, tunc, si alio tempore peccator converti volens Deum quaesierit, et eum quia longe existentem non invenerit, jam Dei et non peccatoris culpa erit, quod converti ad Deum non poterit.
 
 
-[0630A] {#pl.157.0630a}
+[630A] {#pl.157.630a}
 MOYSES. Dicunt etiam aliud doctores nostri, Deum scilicet prope fuisse et potuisse inveniri, quandiu stetit templum Domini, destructo autem templo se elongavit, et jam ultra se inveniri non voluit.
 PETRUS. Et in hoc quoque stulti fuerunt ipsi. Nam et contra hoc dicit Moyses ad filios Israel, quod si quando Deum ad iracundiam provocarent, ut eos inter gentes captivos dispergeret, si tamen novissimo etiam revertentes eum quaererent, procul dubio invenirent (Exod. XXXIV; Deut. XXXII) .
 
 
-[0630B] {#pl.157.0630b}
+[630B] {#pl.157.630b}
 MOYSES. Quandoquidem et hoc et illud contradicis, tu ergo quando et qualiter inveniri Deum vel prope esse asseris?
 PETRUS. Inventus est sane Dominus et prope, cum de sancta Virgine carnem assumpsit, et inter nos praesentialiter habitavit, et tunc quidem propheta quaeri eum et invocari praecepit, cum dixit, quaerite Dominum, etc. Nam et hoc Spiritu sancto revelante futurum esse praevidit, unde et in sequentibus addidit: Derelinquat impius viam suam, et vir iniquus cogitationes suas, et revertatur ad Dominum, videlicet ne de eo inique cogitarent, aut Deum esse eum propter assumptam carnem dubitarent, imo fideliter crederent, nam et fides in sola cogitatione est (Joan. XVII) . Et cogitatio hominis diversa quidem est a cogitatione Dei. Unde et sequitur: Non enim cogitationes meae cogitationes vestrae, neque viae meae viae vestrae, dicit Dominus, ac si diceret: Ne cogitetis quia quod videtis et auditis, Filium scilicet sine Patre carnali, contra usum esse sciatis, aliter namque ego, et vos aliter cogitatis. Vos enim non nisi corporaliter, ego vero spiritualiter. Aliter etiam incedo ego, et vos aliter inceditis. Vos namque viam nisi quae in usu est non novistis, ego vero quoque illam novi quae est contra usum, et quaecunque volo efficere possum. Et hoc est: Sicut exaltantur coeli a terra, etc. Quod autem sequitur: Quo modo descendit imber et nix de coelo, et illuc ultra non revertitur, sed inebriat terram, et infundit eam, et germinare eam facit, et dat semen serenti, et panem comedenti: sic erit verbum quod egredietur de ore meo, non revertetur ad me vacuum, sed faciet quaecunque volui, hoc utique addidit, ut per visibilium similitudinem rerum ostenderet, quod in deitatis subtilitate tam plane videri non posset, et dixit: Sicut pluvia cum de coelo descendit non revertitur rursus in coelum, priusquam terram molliat, fecundare et germinare faciat, sic et verbum meum quod egredietur de ore meo, id est Filius meus, quem in mundum ut carnem accipiat sum missurus, ad me vacuus non redibit, quin, priusquam redeat, quaecunque volam efficiat, hoc est, sicut disposui, carnem assumat, flagelletur, moriatur, de inferno suos eripiat. ac resurgat, et legem quae clausa est minus intelligentibus aperiat. Quod si de verbo suo, id est, de sermone suo, Deus se dixisse intelligi voluit, quod ait, verbum meum quod egredietur de ore meo, non utique addidisset, non revertetur ad me, etc. Neque enim verbum, id est sermo, postquam semel de ore egreditur, ad os ultra revertitur. Per hoc igitur aperte ostendit, quod de Filii persona verbum meum dixit.
 
 
-[0631A] {#pl.157.0631a}
+[631A] {#pl.157.631a}
 MOYSES. Jam ex verbis tuis innuitur quod nix et imber postquam de coelo emittitur, in coelum rursus revertitur.
 PETRUS. Verum est.
 MOYSES. Vellem modo mihi ostendi, qua id possit ratione comprobari.
 PETRUS. Scrutari sane prius debes unde nubes proveniant atque imbres, et sic facilius quod modo quaeris invenies.
 
 
-[0631B] {#pl.157.0631b}
+[631B] {#pl.157.631b}
 MOYSES. Illud precor mihi manifestes.
 PETRUS. Videndum itaque tibi est, o Moyses, quia sole super mare et super terram recta linea existente, de mari quidem vapor humidus, de terra vero consurgit siccus, sed et sursum conscendit per calorem solis, sicut et fumus aquae per fervorem ignis, qui vapores duo cum sursum veniunt, altero alteri misto, ex se nubes densas conficiunt. Nubes autem cum circiter milliaria sexdecim in altum crepserint, aerem ibi frigidum reperiunt, unde jam altius transire nequeunt, et sic rursus in terram decidunt, et ex illis imbres proveniunt. Fecit autem Deus montium concavitates, ut ibi quasi thesaurus quidam receptarentur imbres. Fecit et in ipsis montium extremitatibus imis foramina quaedam parva, per quae paulatim derivatur aqua, quae sicut in thesauro tenebatur abscondita, et hi sunt fontes, ex quibus universa proveniunt flumina. Quibus fluminibus universi nutriuntur pisces, prata et vineae irrigantur, et segetes hominum et animalium adaquantur greges, villulae praeterfluuntur et magnae urbes. Hujus autem argumentum rei est, quod deficiente pluvia, fontes siccantur et flumina, sicut in libro Regum tertio invenimus, dicente Elia: Post dies autem aliquantos siccatus est torrens, non enim pluerat super terram (III Reg. XVII) . Flumina vero postquam super terram diutius cucurrerint, ad pelagus tandem deveniunt ac marinis fluctibus se componunt, et sic vapor maris sursum ut supra diximus reascendit, et ex se iterum nubes conficit, et hujus ascensus vel descensus finis non est nec unquam fuit, ex quo mundum Deus composuit, sed nec erit, quandiu rerum Creatori placuerit, teste Salomone, qui dicit in Ecclesiaste: Omnia flumina intrant mare, et mare non redundat. Ad locum unde exeunt flumina revertuntur, ut iterum fluant (Eccle. I) .
 
 
-[0631D] {#pl.157.0631d}
+[631D] {#pl.157.631d}
 MOYSES. Auctoritates quidem ex libris prophetarum multas adduxisti, et eas secundum voluntatem tuam explanasti, sed vellem unam saltem mihi patentem ostendi, per quam quod intendis manifeste possit approbari.
 PETRUS. Non est profecto nova cordis tui et tui similium duritia. Neque enim etiam credebatis, cum manifeste et sine allegoria prophetae loquebantur vobis, quare mirum non est, si tibi surda videntur meae verba explanationis. Verumtamen ut omnes occasiones et objectiones tuas praecidam, jam de ipso Isaia auctoritatem unam patentissimam tibi dicam. Dicit enim ipse Isaias: Ecce intelliget servus meus, exaltabitur et elevabitur, et sublimis erit valde. Sicut obstupuerunt super te multi, sic inglorius erit inter viros aspectus ejus, et forma ejus inter filios hominum. Iste asperget gentes multas. Super eum continebunt reges os suum, quia quod non est narratum eis viderunt, et quod non audierunt contemplati sunt. Quis credidit auditui nostro (Rom. X) , et brachium Domini cui revelatum est? Et ascendet sicut virgultum coram eo, et sicut radix de terra sitienti. Non est species ei neque decor, et vidimus eum et non erat aspectus ejus, et desideravimus eum despectum, et novissimum virorum, virum dolorum et cognitum infirmitate, et quasi absconditus vultus ejus et despectus, unde et nec reputavimus eum. Vere languores nostros ipse tulit, et dolores nostros ipse portavit. Et nos putavimus eum quasi plagatum, et percussum a Deo, et humiliatum. Ipse autem vulneratus est propter iniquitates nostras, attritus est propter scelera nostra. Disciplina pacis nostrae super eum, et livore ejus sanati sumus. Omnes nos quasi oves erravimus, unusquisque in viam suam declinavit, et Dominus posuit in eo iniquitatem omnium nostrum. Coactus est et afflictus, non aperuit os suum. Sicut agnus ad occisionem ducetur, et quasi ovis coram tondente se obmutescet, et non aperiet os suum. De angustia et de judicio sublatus est. Generationem ejus quis enarrabit? (Jer. XI; Act. VIII) Quia divisus est de terra viventium. Propter scelus populi mei plagatus fuit, et dedit cum impiis sepulturam suam, et cum divitibus mortem suam, licet iniquitatem non fecerit, neque dolus fuit in ore ejus (I Pet. II) , et Dominus voluit conterere eum, et infirmari. Si posuerit pro peccato animam suam, videbit semen, et elongabitur tempus, et voluntas Domini in manu ejus dirigetur. Ex labore animae suae videbit et saturabitur. In scientia sua justificabit justum multis, et iniquitates eorum ipse portabit. Ideo eum participare faciam in plurimis, et cum fortibus dividet spolia, pro eo quod tradidit in mortem animam suam, et cum sceleratis computatus est, et ipse peccatum multorum tulit, et pro transgressoribus rogabit (Isa. LII; LIII) . Multum sane in ista, o Moyses, super omnes alias laboravi prophetia, ut juxta quod apud vos est, illam inducerem, in quo etiam beati Hieronymi licet veram deserui translationem. Hoc autem feci, ut occasiones tuas omnes auferrem. Quam quia Christo applicamus, et tu forsitan non concedis, velim dicas de quo illam dictam esse intelligis.
 
 
-[0632D] {#pl.157.0632d}
+[632D] {#pl.157.632d}
 MOYSES. Doctorum profecto quidam nostrorum eam de Jeremia dictam esse asserunt, quia flagellatus, verberatus, et incarceratus fuit (Jer. XI) , et multa alia quae enumerare longum est mala pertulit. Secundum alios vero de Josia rege intelligimus, qui, cum vir sanctus esset et justus, pro peccatis non suis, sed populi est interfectus (IV Reg. XXIII) .
 
 
-[0633A] {#pl.157.0633a}
+[633A] {#pl.157.633a}
 PETRUS. De neutro certe istorum potest esse. Neutri namque prophetiam totam poteris applicare. Nam si de Jeremia intelligis, Jeremias quidem flagella, carcerem, et multam afflictionem sustinuit, sed nec occisus fuit, nec flagellatus conticuit, nec peccata nostra tulit, nec caetera ipsi applicabis, de Josia vero nihil quod in prophetia habeatur potuisse dici invenies praeter id quod et sanctus, et pro populi scelere fuit interfectus.
 MOYSES. De quo ergo prophetiam dictam intelligis, cui partes ejus omnes applicare possis?
 PETRUS. De Christo. Quod enim dixit, ecce intelliget servus meus, exaltabitur et elevabitur, et sublimis erit valde, nos quidem novimus quia Christus et Dei servus et magni fuit intellectus, et super omnes servos Dei sublimis et exaltatus. Cujus et opera mira fuerunt ac stupenda, et nunquam gloriae fuit sibi cura. Et hoc est, sicut obstupuerunt super te multi, sic ingloriosus erit inter viros aspectus ejus, et forma ejus inter filios hominum. Sequitur: Iste asperget gentes multas. Et Dominus quidem Christus Israeliticae genti quasi pluviam magnam pluit, cum inter eos tanquam in propria venit (Joan. I) , et eis opera et magnalia sua ostendit. Alias autem gentes multas aspersit, quia eas non signorum praesentia, sed eorum auditu et fama quasi rore quodam de longe irrigavit, et omnes stupidos ac prae admiratione taciturnos reddidit. Unde est: Super ipsum continebunt reges os suum, quia quod non est narratum eis viderunt, et quod non audierunt contemplati sunt, sicut Judaeis narratum fuit de eo, et audierunt. Quod et ipse propheta admirans, ait: Quis credidit auditui nostro, et brachium Domini cui revelatum est? Ac si diceret: Adeo sunt miranda quae praedico esse ventura, quod vix erit qui judicet esse credenda, scilicet quod brachium Domini debeat revelari, id est Filius ejus debeat incarnari, et sic per assumptam carnem mundo visibiliter ostendi. Et ascendet, inquit, sicut virgultum coram eo, et sicut radix de terra sitienti. Videmus quidem quod de terra sitienti, id est de iterra arida, neque virga, neque radix sine humore possit procreari. Humor enim quasi mas est ipsius soli. Christus autem quasi radix aut virgultum de sicca terra coram Domino ascendit, cum de carne Virginis sine maris copula Deus Pater eum progenuit. Quod autem addidit, non est species ei neque decor, et vidimus eum et non erat aspectus, et desideravimus eum despectum, et novissimum virorum, ad ostendendam humilitatem suam addidit, et pompae mundanae contemptum. Eum, inquit, virum dolorum. Vir sane dolorum fuit ipse, quia nec in infantia, vel pueritia, nec in juventute, malevolorum insidiis caruit, ac labore, unde et majoris famae fuit, et majoris notitiae, quod est cognitum infirmitate. Hic namque per infirmitatem istam nil aliud propheta intelligi voluit, quam miserias et labores, quos secundum carnem in mundo Christus sustinuit. Sequitur: Quasi absconditus vultus ejus et despectus, unde nec reputavimus eum. Quasi absconditus Christi vultus fuit, quia, et sub ejus carne deitatis splendor delituit, et impetentibus se resistere cum posset noluit, quare despectus, et non reputatus, id est non appreciatus fuit. Et vere languores nostros ipse tulit, et dolores nostros ipse portavit, cum dolores atque supplicia quae nostris debebantur sceleribus, ipse sustinuit. Et nos putavimus eum quasi plagatum et percussum a Deo et humiliatum, quod est, putavimus quod plaga, id est flagellum illud et percussio, et depressio illa sibi contingeret ob seipsum, sed nequaquam. Et hoc est quod ait: Ipse autem vulneratus est propter iniquitates nostras, attritus est propter scelera nostra. Et disciplina pacis nostrae super eum, id est, disciplinam et correctionem quam ut pacem haberemus passuri eramus, pro nobis ipse sustinuit, ut misericors et benignus. Unde sequitur, quia livore ejus sanati sumus, livore scilicet flagellorum et vulnerum, quae pro nobis est perpessus. Item sequitur: Omnes nos quasi oves erravimus, et unusquisque in viam suam declinavit. Oves quippe simplicia et stolidissima sunt animalia et vaga. Et nos stulti quasi oves erravimus, quia ipsum quis vel qualis esset non novimus, unusquisque autem in viam suam declinavit, hoc est, doctrinae illius vix ullus credidit, sed suam veterem quisque retinuit. Et Dominus posuit in eo iniquitatem omnium nostrum, id est, originale peccatum, quo irretimur omnes, per eum, id est per baptismum quem ipse dedit Dominus, condonat et abluit. Coactus est et afflictus, et non aperuit os suum, et sicut agnus ad occisionem ducetur, et quasi ovis coram tondente se obmutescet, et non aperiet os suum. Hoc totum explanatione non indiget, imo omnibus est manifestum. Christus namque ante Pilatum adductus, falsoque accusatus, verberatus, etiam et colaphis caesus, conticuit, et ipsi Pilato pluribus eum interroganti, verbum vix aliquod respondit. Sed quod sequitur: De angustia et judicio sublatus est, per endiadim dicitur. De angustia enim inquit et judicio, pro de angusto judicio. Et nos quidem angustum judicium, judicium vocamus injustum. Christus vero de angusto judicio sublatus est, id est per angustum et injustum judicium, cum nihil deliquisset captus est. Generationem ejus quis enarrabit? Hoc utique de divina generatione quae inenarrabilis est et ineffabilis, protulit, et per hoc eum futurum fore Deum ostendit. Unde et sequitur: Divisus est de terra viventium. Propter scelus populi mei plagatus fuit, idem est quod superius dixit, ipse vulneratus est propter iniquitates nostras, attritus est propter scelera nostra. Et dedit cum impiis sepulturam suam, et cum divitibus mortem suam. Cum impiis et divitibus idem est. Divites quippe hujus mundi, pene omnes impii sunt (Matth. XIX; Luc. XVIII; I Tim. VI) . Apud Judaeos autem erat consuetudo, impios et pro aliquo scelere suo interfectos, extra communionem hominum sepeliri caeterorum. Et Christus cum impiis, id est cum latronibus est crucifixus, et mortuus, et extra communem sepulturam sepultus, licet iniquitatem non fecerit, nec dolus fuerit in ore ejus, sed ita voluit Dominus, sicut scriptum est in sequentibus: Et Dominus voluit eum conterere et infirmari, id est pati. Si posuerit pro peccato animam suam, videbit semen, etc. Scimus profecto quod antiquitus Scriptura sacrificium quod pro peccato fiebat, peccati nomine appellabat. Unde et hic propheta dicit: Si posueris, Domine, animam tuam, id est, animam Christi, pro peccato, id est, pro peccati sacrificio, hoc est, si pro peccato nostro sacrificabitur, semen videbit, id est, semen magnum, et haeredes multos habebit (II Cor. V) . Et Christus per sacrificium corporis sui, et mortem suam, semen magnum vidit, et haeredes permultos, et elongatum est tempus, et voluntas Domini in eo completa fuit: Ex labore animae suae videbit, et saturabitur. Ac si diceret: Adeo laborabit anima sua, quod cum videbit laborem illum quia tantus fuit, saturabitur, id est, nimius sibi videbitur, sicut hodie etiam dicitur, tantum pertuli mali et angustiae, quod satus effectus sum inde. Et Christus angustias et labores nimios sustinuit. In scientia sua justificabit justum multis, hoc est per scientiam suam eum qui est justus ostendet multis justum esse Dominus. Christus autem et justus fuit, et eum justum esse Dominus multis ostendit. Sed et quod sequitur, et iniquitates eorum ipse portabit, idem est quod superius dixit, vere languores nostros ipse tulit, et dolores nostros ipse portavit. Ideo, inquit Dominus, participare eum faciam in plurimis, et cum fortibus dividet spolia. Et Christus in plurimis participavit, quia de plurimis gentibus crediderunt in eum multi. Et cum fortibus spolia divisit, quia cum principibus inferni qui mundum istum spoliaverant, quasi praedam partitus, partem suam asportavit, quando eos qui ipsum venturum esse crediderant, inde eripuit. Sequitur: Pro eo quod tradidit in mortem animam suam. Causam sane repetit, quare in plurimis participavit, videlicet quia ex nimia pietate sua pro mundi redemptione mori sustinuit. Item sequitur. Et cum sceleratis computatus est. Et Christus, sicut praediximus, cum sceleratis est computatus, quia cum latronibus est suspensus. Et ipse peccatum multorum, non omnium tulit, quia non omnes, sed multos salvificavit. Item sequitur: Et pro transgressoribus rogabit. Christus autem pro transgressoribus rogavit, quando pro crucifigentibus se oravit dicens: Pater, dimitte eis, non enim sciunt quid faciunt (Luc. XXIII) . Quia igitur, o Moyses, et tempus et alia omnia quae de Christo prophetae praedicarunt, in eo quem ipsum fuisse credimus, sed et in verbis ejus operibusque patuerunt, patet revera eum jam venisse, nec debes jam inde ulterius dubitare.
 
 
-[0635D] {#pl.157.0635d}
+[635D] {#pl.157.635d}
 MOYSES. Satis intelligo quod dixisti. Sed si ita est, cur caetera omnia quae de Christo in prophetis sunt conscripta, in isto quem dicitis venisse homine, non sunt completa?
 
 
-[0636A] {#pl.157.0636a}
+[636A] {#pl.157.636a}
 PETRUS. Quae?
 MOYSES. Dicit quippe de Christo idem Isaias: Et judicabit gentes, et arguet populos multos, et conflabunt gladios suos in vomeres, et lanceas suas in falces: non levabit gens contra gentem gladium, nec exercebuntur ultra ad praelium (Isa. II) . Et haec quidem nondum completa sunt, quae post Christi adventum procul dubio complebuntur. Usque hodie enim gentes ad invicem praeliantur.
 PETRUS. Tu quod dicis quomodo dictum sit non respicis. Neque enim illud quod est, conflabunt gladios suos in vomeres, et lanceas suas in falces, et non levabit gens contra gentem gladium, nec exercebuntur ultra ad praelium, non, inquam, illud dixit propheta, quid facturae sunt gentes enarrando, sed quid praecepturus sit Christus ostendendo, quemadmodum et alibi Zacharias dicit de ipso: Et loquetur, inquit, pacem gentibus (Zach. IX) : Sicut enim hic de eo quod pacem sit praecepturus (Joan. XIV) , dictum esse intelligimus, ita et ibi: quam cum et ipse praeceperit, si completum non est, culpa ejus nulla fuit.
 
 
-[0636B] {#pl.157.0636b}
+[636B] {#pl.157.636b}
 MOYSES. Dicit enim Hieremias: In diebus illis, id est Christi, salvabitur Juda et Israel habitabit confidenter (Hier. XXIII) . Sed et hoc quoque nondum est completum, quod post hominis illius quem Christum dicitis, compleri debuit, si Christus esset, adventum. Juda namque et Israel, adhuc in miseria et captivitate est.
 
 
-[0636C] {#pl.157.0636c}
+[636C] {#pl.157.636c}
 PETRUS. Promissio sane ista, o Moyses, eis duntaxat est facta, qui de Israel credituri erant atque Juda, unde et in incredulis non est completa, quemadmodum populo Israel de Aegypto educto, quidam quia peccaverunt et a praeceptis Domini recesserunt terram promissionis non intraverunt (Psal. XCIV; Num. XIV) , quam promisit Dominus Moysi dicens: Descendi ut liberarem eum de manibus Aegyptiorum, et educerem de terra illa in terram bonam et speciosam (Exod. III) , imo omnes in deserto mortui sunt.
 MOYSES. Item aliud, quod nondum completum, quod in adventu Christi prophetavit Isaias esse futurum. Ait enim: Habitabit lupus cum agno, et pardus cum haedo accubabit; vitulus, et leo, et ovis, simul morabuntur, et puer parvulus minabit eos; vitulus et ursus pascentur, simul requiescent catuli eorum, et leo quasi bos comedet paleas (Isa. XI: LXV) .
 
 
-[0636D] {#pl.157.0636d}
+[636D] {#pl.157.636d}
 PETRUS. Stultissime omnium, o Moyses, intelligis tu istam simpliciter, ut posita est, prophetiam?
 MOYSES. Etiam.
 PETRUS. In eo nempe cordis tui patet inscitia. Si enim, ut dicis, lupus pacem non habeat nisi cum agno, nec pardus nisi cum haedo, nec leo nisi cum ove et vitulo, quid proderit talis confoederatio? Inquietabit namque et lupus haedum, et leo agnum, et pardus ovem ac vitulum.
 
 
-[0637A] {#pl.157.0637a}
+[637A] {#pl.157.637a}
 MOYSES. Quomodo ergo illam intelligis?
 PETRUS. Nos sane per bestias illas quae rapina et carne vivunt, impios homines intelligimus, et raptores; per reliquas vero pecudes, mansuetos ac simplices, et de illis dixit propheta quod Christus eos simul habitare ac pacem habere praeciperet. Quod autem hoc de hominibus intelligi voluerit, in sequentibus insinuat propheta, cum subjungit, quia repleta est terra scientia Domini (Isa. XI) . Neque enim hoc propter pecudes dixit quae cum nec animam habeant rationalem, nec Domini scientiam habere possunt, id est Domini cognitionem. Sed ad hujus vestrae super prophetam istam intelligentiae destructionem, dixerunt doctores vestri nullam inter tempus modernum et tempus Christi futuram esse distantiam, nisi quod ejus tempore captivitatem omnem exibitis atque miseriam.
 
 
-[0637B] {#pl.157.0637b}
+[637B] {#pl.157.637b}
 MOYSES. Ecce item aliud Isaiae quod nondum scimus completum esse; dicit siquidem et ipse: Et erit lux lunae sicut lux solis et lux solis erit septempliciter sicut lux septem dierum, in die qua alligaverit Dominus vulnus populi sui (Isa. XXX) .
 PETRUS. Non est gens in toto mundo stolidior vobis, qui putatis quod corpus vel lumen lunae Deus augeat sive solis: sol enim si quantus nunc est major tantum esset dupliciter, totum profecto mundum combureret, ne cum si septempliciter; quod si et lumen ejus septempliciter majus esset, oculos utique nostros nimio splendore obtunderet. Lunae etiam lumen si splendore solis par fieret, nemo jam ultra quiesceret, semper etenim dies esset. Per lunaris igitur lucis sive solaris augmentum, voluit propheta intelligi fidem et gloriam in Christum crediturorum. Ac si diceret: Fides illorum et gloria multipliciter major erit et perlucidior quam modernorum. Et quod non de luna vel sole isto visibili, sed de Christianorum credulitatis gloria et splendore propheta loquatur, in sequentibus testatur cum subjungit: Non erit tibi amplius sol ad lucendum per diem, nec splendor lunae illuminabit tibi, sed erit tibi Dominus in lucem sempiternam, et Deus tuus in gloriam tuam, et non occidet ultra sol tuus, et luna tua non minuetur, quia Dominus erit in lucem sempiternam (Isa. LX) . Nam si de sole vel luna proprie diceret, hoc quidem quod dicit, non erit tibi amplius sol ad lucendum per diem, nec splendor lunae illuminabit te, illi quod supra dixerat contrarium esset, erit scilicet lux sicut lux solis, et erit septempliciter. Patet igitur quia de splendore et gloria fidei sanctae Ecclesiae propheta hic loquitur, quod et ex consequentibus designatur, cum subditur, sed erit tibi Dominus in lucem sempiternam, et Deus tuus in gloriam tuam. Ac si diceret: Nequaquam ulterius luce crudelitatis vestrae hujus, quae similis est solis istius transitorii, vel lunae indigebitis fulgoribus, gloria quippe lucis suae vos aeternaliter illuminabit Dominus. Sed et quod sequitur, non occidet ultra sol tuus, et luna tua non minuetur: si hoc, inquam, ita simpliciter intelligeretur, scilicet ut solis splendor vel lunae foret continuus, non esset jam dies vel nox, mensis vel annus, quae omnia ex solis ac lunae proveniunt vicissitudinibus. Ergo non immerito de luce et gloria fidei nostrae quae neque minuetur nec occidet, spiritualiter dictum intelligimus.
 
 
-[0638A] {#pl.157.0638a}
+[638A] {#pl.157.638a}
 MOYSES. Quid est etiam quod adhuc dicit Isaias: Tunc videbis et afflues, et mirabitur et dilatabitur cor tuum, quando conversa fuerit ad te multitudo maris, fortitudo gentium venerit tibi, inundatio camelorum operiet te, Dromedarii Madian, et Effa, et omnes de Saba venient, aurum et thus deferentes, et laudem Domino annuntiantes? (Isa. LX.) Haec enim etiam nondum sunt consummata.
 
 
-[0638B] {#pl.157.0638b}
+[638B] {#pl.157.638b}
 PETRUS. Consummata sane fuerunt tempore templi secundi, quod fabricavit Ezra ex praecepto Cyri, teste Aggaeo propheta, qui ait: Haec dicit Dominus Deus exercituum: Adhuc modicum est, et ego commovebo coelum et terram, mare et aridam. Et movebo omnes gentes, et venient desiderata cunctarum gentium, et implebo domum istam gloria, dicit Dominus exercituum. Magna erit gloria domus istius novissimae plus quam primae, dicit Dominus exercituum. Et in loco isto dabo pacem, dicit Dominus exercituum (Agg. XI) . Et quippe quae ibi dixerat Isaias fore ventura, Aggaeus quidem in templo quod jam tempore suo reaedificari coeperat, innuit esse complenda.
 
 
-[0638C] {#pl.157.0638c}
+[638C] {#pl.157.638c}
 MOYSES. Potest equidem esse ut dicis.
 PETRUS. Sed dic, o Moyses, quid est quod ait Aggaeus, magna erit gloria domus istius novissimae plus quam primae? In quo enim domus novissimae major fuit quam primae gloria, cum in novissima non fuerint illa pretiosa insignia quae fuerunt in prima? Nam neque arca Domini fuit in secunda, nec rationali usi sunt in ea, nec venit ibi ignis de coelo qui combureret holocausta, nec fuit tunc temporis unctus aut propheta, et alia item quamplurima.
 MOYSES. De hoc utique nescimus, nisi quod a doctoribus nostris audivimus, sed et ipsi nihil aliud dixerunt, nisi quod domus secunda decem annis permansit diutius quam prima.
 PETRUS. Haec profecto nulla est gloria.
 
 
-[0638D] {#pl.157.0638d}
+[638D] {#pl.157.638d}
 MOYSES. Ergo Aggaeus procul dubio est mentitus.
 PETRUS. Absit. Sed in hoc fuit magna domus novissimae gloria quam primae, quod venit Christus adhuc ea stante, cujus adventus major fuit gloria quam illa supradicta omnia habuere. Sed et hoc, si placet, subtilius multo possumus intelligere, scilicet quod de eadem domo dictum sit, novissimae atque primae, de ejus videlicet principio et fine. Nam cum circa finem ejus Christus advenerit (Coloss. II) , per quem et in ipsa domo deitas habitavit, gloria utique ejus novissimo plusquam primo magna fuit. Cujus Christi adventu omnia quae et Isaias dicit et Aggaeus testatur, sunt completa. Ipso quippe adveniente, maris multitudo et terrae ad eum est conversa, coelum, tellus, et maria, sunt commota. Commota, inquam, sunt, id est coeli et terrae et habitatores exsultarunt, et undecunque Hierusalem oblationes varias ad laudem ipsius Christi attulerunt.
 
 
-[0639A] {#pl.157.0639a}
+[639A] {#pl.157.639a}
 MOYSES. Quare jam amplius tibi objicerem aliquid, cum tu auctoritates meas omnes ad tuam explanes voluntatem?
 PETRUS. Habet veritas robustas, quibus innitatur, columnas.
 
@@ -1363,77 +1362,77 @@ TITULUS X. Quod voluntate spontanea a Judaeis crucifixus est Christus et occisus
 MOYSES. Ad rem, Petre, volo nos redire et de aliis tuae credulitatis partibus mihi, quaeso, responde. Cum itaque Christum et hominem credas fuisse et Deum, cur se crucifigi passus est, nec se de manibus eripuit Judaeorum? Quomodo enim omnipotentiae imminutum est imperium?
 
 
-[0639B] {#pl.157.0639b}
+[639B] {#pl.157.639b}
 PETRUS. Bene quidem se tueri et servare si vellet potuit, sed hoc sponte sua ob suorum salutem pertulit, licet carni quae de mundo erat non placuit. Verbum enim Dei carnem ob aliud nequaquam caperet, nisi ut eos qui in se crediderant et credituros de diaboli captivitate liberaret (Joan. I) .
 MOYSES. Ex hoc sane tuo sermone quaestiones oriuntur multae: prima, quid sit diabolus; secunda, quare homo devenerit in potestatem illius; tertia, cur de manu ejus homines liberaverit Deus, quandoquidem ipsos in eam decidere sit passus; quarta, cur cum eos redimi voluit sua hoc potestate non fecit, imo incarnari ac pati maluit.
 
 
-[0639C] {#pl.157.0639c}
+[639C] {#pl.157.639c}
 PETRUS. Quoniam plura simul dixisti, et de pluribus simul plene non potest responderi, quaeras si placet de singulis volo, et quod inde sentio respondebo.
 MOYSES. In primis igitur de diabolo quid sit, audire desidero.
 PETRUS. Diabolus, o Moyses, subtilis quidem et spiritualis est res, et fuit olim unus de bonorum ordinibus angelorum. Cujus ordinis duo de principibus Huza et Hazazel in Hebraica, Haroth vero et Maroth in lingua appellantur Arabica. Et hic diabolus peccato et iniquitate sua aggravatus, et quasi aliquantulum ponderosior effectus, et sic de summo coelorum delapsus, paulo descendit inferius, et est hic infra firmamentum habitatio ejus.
 
 
-[0639D] {#pl.157.0639d}
+[639D] {#pl.157.639d}
 MOYSES. Scriptum profecto apud nos est esse diabolos, et de principibus eorum Huza et Hazazel esse appellatos, sed hoc vellem ego libenter audire qua philosophica ratione eos esse, vel quid sint, possis ostendere.
 PETRUS. In primis igitur debes scire, artis illius quae necromantica appellatur, novem particulas esse, quarum quatuor primae de quatuor tractant elementis, qualiter in eis operari possimus physice, quinque vero reliquae quemadmodum non nisi per invocationem malignorum operari quis possit spirituum. Illi autem maligni spiritus, diaboli ab hominibus appellantur.
 
 
-[0640A] {#pl.157.0640a}
+[640A] {#pl.157.640a}
 MOYSES. Verum hi forsan diaboli, nunquam boni ut dicis angeli, sed semper spiritus fuerunt impii.
 PETRUS. Non est utique hoc verum. Neque enim Deus quidquam fecit nisi bonum, cum in verissima legatur Scriptura, Vidit Deus cuncta quae fecerat, et erant valde bona (Gen. I) . Sed quia malum elegerunt, ideo maligni effecti sunt.
 MOYSES. Cum et argumento experimentali, et doctorum approbationibus diabolum esse noverimus, jam inde ulterius quin sint, dubitare non debemus, nec ultra super hujusmodi quaestione longo sermone indigemus. De hoc igitur dimittamus, et cur in ejus arbitrium homo devenerit inquiramus.
 
 
-[0640B] {#pl.157.0640b}
+[640B] {#pl.157.640b}
 PETRUS. Quoniam ergo Deus Adam ad imaginem suam conditum et similitudinem (ibid.) , ideoque inter creaturas excellentem, compositum creavit et simplicem: compositum quidem, ut mundum istum habitaret, ac super eum potestatem imperiumque haberet, dissolutionisque etiam susceptibilis esse posset; simplicem vero, ut quando Creatori placeret, ad coelestem angelorum patriam. sine carnis morte transiret: quoniam, inquam, eum talem Deus creavit, cum hoc vidisset diabolus, qui in hoc aere inferiori prope terram habitabat, invidit, et ejus damnationem prout potuit perquisivit, quin et ut Dei praeceptum transiret, et de fructu vetito comederet, cordi ejus inspiravit, propter hoc ut de dignitate sua concideret, quemadmodum et ipse concidit.
 
 
-[0640C] {#pl.157.0640c}
+[640C] {#pl.157.640c}
 MOYSES. Priusquam aliud dicas, mihi volo. Petre, respondeas, quid sit quod Adam factum simplicem dixeris atque compositum, videtur namque esse contrarium, et tu etiam cum de resurrectione disputabamus mortuorum, corpus aliquod negasti posse fore simplex atque compositum. Sed et aliud est contrarium, quod et mortis eum susceptibilem dixisti esse creatum, et talem, ut sine morte, ad patriam transire posset angelorum. Per alterum namque mortalis, per alterum vero esse ostenditur immortalis.
 PETRUS. Scias quia animalia omnia de quatuor elementis sunt composita. Quae etiam se variarunt pro ipsorum varietate elementorum, in eorum compositione secundum qualitates et quantitates suas impariter adjunctorum, inde etenim diversarum provenit dissimilitudo specierum. Quoniam vero ipsorum quibus componuntur elementorum, calor frigori, humiditas siccitati, inanitas soliditati, ponderositas levitati, et subtilitas obtusitati repugnat, omnesque reliquae quae in eis sunt qualitates sibi ad invicem contrariae sunt, ideo ex ipsis quoque composita semper mutantur, crescunt videlicet atque minuuntur, calescunt et infrigidantur, caeterisque accidentibus, vicissim, afficiuntur. His autem qualitatibus ita altera ad alterius expulsionem tendentibus, si alia paulo supercrescat, alia paulum deficiat, provenit aegritudo. Si vero una ultra modum abundante alia ita deficiat ut ei contra stare nec parum valeat, connexa dissolvuntur, adjuncta separantur, composita destruuntur, et dissolutio illa mors appellatur. Cum vero Adam Deus creavit, placuit sibi creare eum talem, qui et mori et non mori valeret. Fecit ergo eum de elementis subtilioribus, et omnino aequaliter de omnibus, et hoc, ut et ipsorum qualitates vim aliquam se ad invicem superandi aliquatenus non haberent. Taliter autem factus est, ut non mori ipse potuisset, et ego eum ideo simplicem appellavi, et immortalem. Hoc modo quippe fuerat immortalis, quemadmodum et caetera simplicia immortalia sunt omnia. Cujus rei manifestum quaedam animalia tribuunt argumentum, quae quia aequalius caeteris elementis condita sunt procul dubio diutius vivunt. Quia vero de quatuor factus est Adam elementis, et quidquid ex eis fit susceptibile est dissolutionis, ideo dixi eum mortalem atque compositum.
 
 
-[0641B] {#pl.157.0641b}
+[641B] {#pl.157.641b}
 MOYSES. Placet quod dicis. Sed cum ut asseris et mori et non potuerit, quare mortalitas immortalitatem superavit, ita quod usque hodie omnis homo mortalis sit?
 PETRUS. Hoc est quod explanare disposui, et haec est causa cur in potestatem diaboli Adam devenerit. Cum ergo Creatoris obedientiam transire cordi ejus immisit, super eo cogitavit; postquam vero cogitavit, elegit, postquam elegit, optavit; postquam optavit, et fecit, cum autem fecit, peccavit; postquam vero peccavit, qualitatem quam habebat et sic immortalitatem amisit, et omnino ut compositorum natura est mortalitatem suscepit, ita quod ulterius ab eo separari non potuit, unde et hujusmodi diffinitionem recepit, quod rationalis et mortalis dictus fuit, quin et omnis qui de ejus semine processit, naturam eamdem, et ipse habuit. Est quippe justum, ut si quid de alio prodeat, naturae ejus similitudinem recipiat. Anima vero Adam cum subtilioris esset naturae quam corpus, atque fortioris, quia peccato illi assensum praebuit, et cum posset non restitit, omnis anima quae corpori ex corruptione illa progenito se miscuit, ob culpam illam cum de corpore exiret, coeli summitatem quod suae erat naturae transcendere jam nequivit, imo in inferiori aere hic prope terram remansit. Quem in locum quia ipsa quasi advena devenit, civis autem erat diaboli, propter hoc diabolus super eam potestatem habuit et desiderium suum quod ipse desideraverat, completum fuit. Quia vero etiam Adae peccatum duplex fuit, spirituale scilicet et corporale: spirituale quidem, quia diabolo potius quam Deo credere, quod ad spiritum pertinet, et obedire elegit, corporale autem, quia se in vetiti fructus dulcedine, quod sui est corporis delectavit, ideo sane mortem carnis et mortem animae, poenam scilicet duplicem ipse sustinuit.
 
 
-[0641D] {#pl.157.0641d}
+[641D] {#pl.157.641d}
 MOYSES. Satis composite ut mihi videtur ordinateque egisti, qualiter Adam propter peccatum suum, et ita omnis homo in arbitrium venerit diaboli. Sed et hoc mihi, si nosti vellem aperiri, quale et quomodo secundum physicam propter praecepti transgressionem, eam, quam in sui compositione Adam habuerat, amiserit aequalitatem.
 
 
-[0642A] {#pl.157.0642a}
+[642A] {#pl.157.642a}
 PETRUS. Scias ergo quod Adam cum aequaliter de elementis omnibus factus esset, aequalem etiam affectuum temperiem habere debuisset, ut irae et moestitiae, comedendi atque bibendi, ac caeterarum quarum nulla in homine superabundat aut decrescit, nisi ex elementorum superabundantia vel diminutione qualitatum. Cum vero ei diabolus Domini sui praeceptum transgredi consuluit, ipse autem inde cogitavit, ita quod et facere elegit, nec anima ut posset prohibuit, jam extunc peccare et aequalitatem suam exire incoepit, quia temperiem illam amisit, et quo non indigebat, imo sibi vetitum fuerat, comedere exoptavit, et sic gradatim usque ad opus devenit et comedit, et tunc omnino aequalitatem suam perdidit. Quod si in primis ita super eo cogitaret, ut, bonumne ad malum esset, quod audiebat tantum inspiceret, non etiam eligeret, procul dubio nec peccaret nec aequalitatem amitteret, verbi gratia, quemadmodum cum quis nec nimium laetus est, nec nimium tristis, sed in utroque aequalis, si rumorem tunc talem audiat, quo et irasci et non, si velit, valeat, ipse vero super illo sic cogitaverit, ut etiam aegre ferat hoc quod audierit, cholera quidem rubea de qua procedit ira, ex hujuscemodi cogitatione in eo commovetur, et sic ille calescit atque irascitur, et quo magis calescit, magis et cholera movetur, donec omnino irascatur, et sic mediocritas et temperies illa moestitiae atque laetitiae quam prius habebat destruitur. Si vero de rumore illo ita quod eum non pigeat meditetur, nec cholera movetur, nec ipse homo calescit aut irascitur, nec ab eo temperies illa separatur.
 
 
-[0642C] {#pl.157.0642c}
+[642C] {#pl.157.642c}
 MOYSES. Hoc sane credimus nos, quod et consilio serpentis Adam peccaverit (Gen. III) , et ex ejus peccato omnis homo morti addictus sit. Doctores namque nostri multos fuisse viros attestantur, qui nisi serpentis consilio et Adae peccato nullatenus morerentur, de sanctorum autem animabus quod ad infernum post mortem descenderint non credimus. Quare si inde aliquam auctoritatem habeas, mihi precor illam ostendas.
 
 
-[0642D] {#pl.157.0642d}
+[642D] {#pl.157.642d}
 PETRUS. Breviter quidem tibi illud aperiam, sed tamen nonnullas inde auctoritates manifestas inducam. In Genesi namque de Jacob legitur, quod et filiabus suis ad consolandum eum super filio suo Joseph congregatis, noluit consolari dicens: Quia descendam ad filium meum lugens ad inferos (Gen. XXXVII) .
 MOYSES. Hoc sane Jacob secundum corpus dixit. Per inferos enim terram, in qua sepeliuntur omnes, intelligi voluit. Ac si diceret: Quousque moriar? et in terra cum filio meo sepeliar, quin et interitu ipso semper lugebo.
 
 
-[0643A] {#pl.157.0643a}
+[643A] {#pl.157.643a}
 PETRUS. Non est verum quod dicis. Sciebat enim quod filius suus in terra non erat sepultus, imo putabat quod ab aliqua bestia esset devoratus. Hoc ergo dixit secundum animam: Quia ad filium meum lugens ad inferos descendam. Ac si diceret: Quia mortuus est filius meus, moriar, et ad inferos ubi anima ejus est, et omnes animae mortuorum, lugens deveniam. Quin et hoc testatur David in Psalmo cum dicit: Quid est homo qui vivet et non videbit mortem, et eruet animam suam de manu inferi? (Psal. LXXXVIII.) Per hoc namque quo ait: Quis est homo qui vivet et non videbit mortem, innuit nullum esse qui non moriatur hominem, per hoc autem quod est, et eruet animam suam de manu inferi, insinuat nullam tempore suo animam de inferni manu potuisse servari. Ezechias quoque ut in Isaia legimus licet bonus homo et sanctus fuerit, sicut in oratione sua testatur ipse cum dicit: Obsecro, Domine, memento, quaeso, quomodo ambulaverim coram te in veritate et in corde perfecto, et quod bonum est in oculis tuis fecerim (IV Reg. XX) , licet, inquam, sanctus fuerit, ad infernum tamen se descensurum esse ostendit, cum in sequentibus dicit: Ego dixi, in dimidio dierum meorum vadam ad portas inferi (Isa. XXXVIII) .
 
 
-[0643B] {#pl.157.0643b}
+[643B] {#pl.157.643b}
 MOYSES. Si ita est ut asseris, tunc et patriarcharum animae et prophetarum, caeterorumque sanctorum omnium ante mortem illius, quem Christum dicitis, defunctorum, una cum animabus impiorum in loco uno demoratae sunt.
 
 
-[0643C] {#pl.157.0643c}
+[643C] {#pl.157.643c}
 PETRUS. Verum profecto est, quod in obscuritate omnes ac tenebris, sed non erant omnes in locis paenalibus, sive suppliciis, nam juxta merita sua retribuebatur singulis, verumtamen omnes in inferno et sub jure erant diaboli. Nullus enim mortuus ab Adam usque ad mortem Christi claustra devitavit inferni, et hoc percipimus ex verbis Moysi, qui cum filios Israel admoneret facere praecepta Domini, et eis praediceret quae inde praemia essent habituri, nihil unquam de beatitudine pollicitus est paradisi. Notum enim jam extunc fuerat omnibus neminem illuc esse intraturum ante mortem Christi.
 MOYSES. Non ob hoc opinor quod dixisti de paradiso loqui Moyses distulit, sed agnovit quia magis vel his visibilibus bonis quae summopere exoptabant, ad obediendum Dei praeceptis admonere, vel praesentibus malis laboribusque quos timebant, ab iniquitatibus suis posset absterrere; quam si de futuris suppliciis praediceret, aut coelesti quam nesciebant beatitudine.
 
 
-[0643D] {#pl.157.0643d}
+[643D] {#pl.157.643d}
 PETRUS. Prava est ista tua opinio. Nam si et de duplici praemio, et de duplici cum eis ageret supplicio, tanto magis et ad malum fugiendum, et ad bonum admoneret amplectendum. Praeterea autem si vis ostendam tibi secundum tuam ipsius credulitatem, sanctorum animas in inferno fuisse, et sub diaboli jure, ante Christi mortem
 
 
-[0644A] {#pl.157.0644a}
+[644A] {#pl.157.644a}
 MOYSES. Ego sane nihil desidero nisi veritatem.
 PETRUS. In primis itaque quaero a te quo in loco fuerint sanctorum animae, cum eas in inferno credas non fuisse.
 MOYSES. In coelo utique fuere.
@@ -1443,55 +1442,55 @@ PETRUS. Et potest illud aliquatenus transire?
 MOYSES. Mirum est quod quaeris, cum non solum a sapientibus, sed et a vetulis in proverbio dictum esse audieris, tantum habes in hoc, quantum habet diabolus in coelis.
 
 
-[0644B] {#pl.157.0644b}
+[644B] {#pl.157.644b}
 PETRUS. Nunc igitur volo dicas quemadmodum credas factum quod in libro legitur primo Regum (cap. XXVIII) , Samuelem scilicet per mulierem quae pythonem habebat suscitatum, verumne enim fuit sive fantasticum?
 MOYSES. Multis modis profecto verum ostenditur, uno quidem quod inde patenter loquitur, qualiter scilicet de terra ascenderit, qualis forma ejus, aetas, vestimentumque fuerit, et quomodo ex parte Dei omnia quae Saul quaesivit, veraciter ipse responderit, et quidquid dixit, falsum inde quidquam non fuit, alio vero, quod Saul in potestate mulieris esse sciret, quod Samuelem suscitare posset, utique eum suscitari non rogaret, tertio autem, quod doctores nostri Deum Sauli peccatum suum in morte sua asserunt condonasse, ex ipsius Samuelis ad Saulem sermone. Ex hoc enim quod dicit: Cras autem tu et filii tui mecum eritis (ibid.) , comprobant Saulem cum Samuele in locum devenisse quietis.
 
 
-[0644C] {#pl.157.0644c}
+[644C] {#pl.157.644c}
 PETRUS. Veramne an falsum fuerit, diutius disputare non placet. Sed si ita est, ut asseris, qualis per artem necromanticam potuit suscitari, si in coelo esset? Quod si in coelo non erat, procul dubio sub diaboli jure, et in inferno quiescebat.
 MOYSES. Bene mihi insidiatus es, et bene me vicisti, satisque huc usque ostensum est, qualiter devenerit homo in manum diaboli. Sequitur ergo ut explanes, cur inde eum Deus eduxerit, cum decidere perpessus sit.
 
 
-[0644D] {#pl.157.0644d}
+[644D] {#pl.157.644d}
 PETRUS. Damnato igitur genere humano ex serpentis consilio, et primi parentis Adae peccato, damnato, inquam, ac duplici, ut diximus, morte multato, quoniam fuerunt multi sancti viri, qui nullo commisso suo in laqueum deciderant diaboli, nisi illo veteri peccato ac quasi jam naturali, intuitus hoc generis Conditor humani, pietate motus ac misericordia, eos inde voluit liberari.
 MOYSES. Et cum, ut asseris, super eos fuerit pietate commotus, quare eos ibidem tandiu detineri est passus, videlicet ad illius quem Christum apellatis tempus.
 PETRUS. Non hoc sane justitia aliqua, sed sola fecit pietate sua, ac simplici bonitate, et simplex quidem bonitas, ut in nostrae collocutionis exordio diximus, nec mensuram nec terminum debet habere.
 
 
-[0645A] {#pl.157.0645a}
+[645A] {#pl.157.645a}
 MOYSES. Et quare, ut supra dixi, cum eos redimi voluit sub hoc potestate non fecit, imo Verbum suum incarnari ac pati maluit.
 PETRUS. Quod hoc modo eos eripuit, sapientia profecto perfectissima fuit, sicut in aliis suis invenitur operibus priscis. Cum enim quondam, ut ipse nosti, populum suum Israel de Aegyptiaca captivitate pararet educere, Aegyptiorumque primogenita maligno spiritu vellet occidere, suos incolumes servare, agnum vel haedum ipsos per domos singulas praecepit immolare, ostia domorum inficere (Exod. XII) , ut veniens malignus spiritus domum illo transiret infectam sanguine. Sed cum vellet eos ita custodire, nonne poterat absque hoc opere?
 
 
-[0645B] {#pl.157.0645b}
+[645B] {#pl.157.645b}
 MOYSES. Poterat utique.
 PETRUS. Quid ergo indiguit hujusmodi liberatione?
 MOYSES. Sapientia sane ejus est, causam aliquam rebus singulis attribuere, per quam eas ad effectum velit producere, sicut per agni vel haedi sacrificium ab illa morte voluit eos redimere, causas autem rerum illas non possumus omnes percipere.
 PETRUS. Arcana namque Dei adeo profunda sunt et inscrutabilia, quod ea nullus potest penetrare. Quare ergo quaerendo miraris cur Verbum suum incarnari Dominus ac mori pro redemptione miserit hominis?
 
 
-[0645C] {#pl.157.0645c}
+[645C] {#pl.157.645c}
 MOYSES. Et cur eos non redemit ab illo Adae peccato animalis cujuslibet immolatione, sicut in lege praeceptum est (Levit. IV; Num. V) , pro peccato sacrificari de aliqua pecude?
 PETRUS. Stultissime omnium, ubi tot pecudes posset invenire? Quot enim fuerunt homines ab ipsius mundi origine, et, et futuri erant usque in ipsius consummatione, tot utique pecudes immolari fuisset necesse. Praeter hoc etiam peccatum illud quod et corpus occuparat et animam, rationabiliter deleri non poterat, nisi per sacrificium quod et corpus haberet et animam.
 MOYSES. Cum igitur illud per sacrificium tale redimi voluit, quare illud sacrificium de propheta aliquo vel quolibet alio viro sancto fieri non potuit, quin potius Verbum suum carnem suscipere ac mortem subire promisit?
 
 
-[0645D] {#pl.157.0645d}
+[645D] {#pl.157.645d}
 PETRUS. Quia hominem illum qui pro tanto ac tali peccato redimendo occumberet, ab omni esse delicto immunem necesse fuisset. Si enim non peccata propria morte sua redimere indigeret, hoc vero in aliquo qui tantum esset homo reperiri non posset. Natura enim corporis a peccato sibi cavere non sustinet, testante Deo in Genesi, et dicente, quia insidet mens hominis diligenter ad nequitias a juventute (Gen. VIII) . Dicit quoque et Salomon in Ecclesiaste: Non est homo in terra qui faciat bonum, et non peccet (Eccle. VII) . Ratio igitur et Dei sapientia fuit, ut Verbum suum corpus humanum acciperet, quod totius contagionis et peccati expers servaret, quatenus ipsum ita mundum et ab omni vitio purum, illud generale delictum redimere posset, et ipsum ab eo qui rerum est principium assumptum, primum omnium peccatum deleret, quin et ut sine carnali patre progenitum, commissum ejus qui sine patre factus est auferret. Praeterea ut Deus eos qui cum morte filii sui a diaboli laqueo liberati essent, propria deinceps iniquitate in ipsum recidissent, in die judicii rationabiliter damnaret.
 
 
-[0646A] {#pl.157.0646a}
+[646A] {#pl.157.646a}
 MOYSES. Cum illum quem Christum dicitis pro redemptione humana voluntate spontanea occubuisse asseratis, cur ejus interfectores condemnatis, et cum tantum voluntatem ejus complessent, peccati reos astruitis?
 
 
-[0646B] {#pl.157.0646b}
+[646B] {#pl.157.646b}
 PETRUS. Si ea utique intentione fecissent, scilicet, ut voluntatem ejus complerent, et ipsius morte, de diaboli potestate exituros fore se crederent, nullum procul dubio peccatum incurrerent. Quia vero eum negaverunt, et ex invidia occiderunt, ideo et tanti hujus sceleris rei sunt, et nec in praesenti saeculo, nec in futuro, miseriam ac tribulationem exibunt, quandiu in hac sua nequitia permanebunt. Quod autem et rei et merito sint condemnati, per simile ostendam tibi, et tu etiam ipse rectum esse judicabis.
 MOYSES. Ego sane cum audiero, si rectum est, rectum judicabo.
 PETRUS. Habebat igitur homo quidam navim unam, et erat voluntas ejus comburere illam, ut et clavos seorsum haberet, et sibi de lignis carbonem faceret. Hoc autem eo cogitante, quidam inimicus ejus noctu ad navem venit, et nescius voluntatis hujus, odio eam combussit. Mane autem facto, homo praedictus ut volebat clavos quidem navis suae in parte una, in alia vero carbonem invenit. Item aliud: Erat domus quaedam lapidea viro cuidam, quam cum destruere vellet, ut de lapidibus aliud quoddam aedificium faceret, forte quidam hostis ejus ita die quadam dejecit, quod nec super lapidem lapis remansit, et hoc non pro illius quam nesciebat voluntate complenda, sed per odium fecit. Vir autem praedictus, cum ad domum suam die altera venisset, quod facere cogitabat et volebat, effectum reperit. Cum vero nec ille qui navim combussit, nec ille qui domum dejecit pro voluntate hostis sui complenda, sed ex odio invidiaque fecerit, quid de eis judicabis?
 
 
-[0646D] {#pl.157.0646d}
+[646D] {#pl.157.646d}
 MOYSES. Ego sane et eos reos esse judico, et puniendos.
 PETRUS. Eadem ergo ratione rei sunt atque judicandi, qui Christum non pro ejus voluntate complenda, sed odii occiderunt invidiaeque veneno.
 MOYSES. Procul dubio rei essent, si hoc modo quo dicis fecissent. Nequaquam vero sic fecerunt, imo usto eum judicio occiderunt.
@@ -1499,11 +1498,11 @@ PETRUS. Et quam ei culpam imputarunt, quia eum morti addixerunt.
 MOYSES. Quia et magus fuit, et per artem magicam filios Israel in errorem misit, et praeter hoc Filium Dei se vocavit.
 
 
-[0647A] {#pl.157.0647a}
+[647A] {#pl.157.647a}
 PETRUS. Non est mirum, si haec et alia de eo dixerunt mendacia, licet ad redimendum eos ipse advenerit. Hoc namque de eis Osee prophetavit: Vae eis quoniam recesserunt a me. Vastabuntur, quia praevaricati sunt in me. Et ego redemi eos, et ipsi locuti sunt contra me mendacia (Ose. VII) . Praeterea tamen ubi tantum artis magicae addiscere potuit, ut per eam in vinum aquam converterit (Joan. II) : de quinque panibus, hominum millia quinque refecerit (Joan. VI) , leprosos (Luc. XVIII) , hydropicosque sanaverit (Luc. XIV) , claudis gressum, surdis auditum, mutis verbum (Matth. IX) , caecis quoque visum reddiderit, et, quod majus omnibus est, mortuos suscitaverit (Marc. VII; Joan. XI; Luc. VII) , aliaque quae omnia enumerare longum est, miracula fecerit?
 
 
-[0647B] {#pl.157.0647b}
+[647B] {#pl.157.647b}
 MOYSES. Dicunt sane doctores nostri quod in Aegypto eam addidicit.
 PETRUS. Ex verbis igitur tuis in Aegypto tunc temporis fuisse comprobantur, qui opera eadem et ipsi operarentur.
 MOYSES. Potest esse.
@@ -1511,87 +1510,87 @@ PETRUS. Quare ergo opera eorum divulgata et audita non sunt, quemadmodum et ejus
 MOYSES. De hoc tibi certe nescio ego respondere. Neque enim de eis audivi, quod in eum unquam crediderint, nec quomodo, aut quando fecerint?
 
 
-[0647C] {#pl.157.0647c}
+[647C] {#pl.157.647c}
 PETRUS. De his modo dimittamus, et opera ejus singula inquiramus, ut an vel per artem magicam, vel per aliam physicam aliquam, an potius per virtutem Dei facta fuerint inquiramus.
 MOYSES. Bene dicis. Et ego etiam de minoribus inquirendis multum non curo. Si enim de majoribus ostendetis, quod per virtutem Dei facta sunt, de minoribus non dubitabo.
 PETRUS. Sapienter loqueris. Et ego, ut dicis, ita et concedo, quare de quolibet primum inquirito.
 MOYSES. Primum omnium mihi, de leprosis qualiter mundati sunt (Matth. VIII; Luc. XVII) , et de caecis qualiter illuminati (Luc. XVIII) , responderi volo.
 
 
-[0647D] {#pl.157.0647d}
+[647D] {#pl.157.647d}
 PETRUS. Scias, quia lepra ullatenus aliter quam vel per medicinam, vel per Dei virtutem curari non potest. Quod si per medicinam, vel per potiones interius, per unctiones purgatur exterius. Cum autem medicinam aliquam operari ab eo homo non viderit, sed eos verbo tantum et in momento curaverit, profecto quod per virtutem Dei factum sit.
 MOYSES. Nonne de Firmino mago legimus quod leprosum unum mundaverit?
 PETRUS. Falsum sane est quod eum curaverit; ipse vero per magicam artem suam oculos hominum decepit, et quod in re non erat videri effecit. Cujus rei argumentum est. quod aeger post aliquod tempus eamdem aegritudinem recepit, et licet exterius cutem suam, ut alii, mundam aspiceret, nunquam tamen, ut ipse dixit, infirmitatem interius non sensit. Praeterea autem nusquam in tota necromantica legitur quod per eam veraciter leprosus unquam curetur. De caecis autem, de eis qui caeci nascuntur, contradicit physica quod eos illuminare valeat medicina. Assitha vero magus testatur quod, per autem necromanticam, eis veraciter lumen non reddatur.
 
 
-[0648A] {#pl.157.0648a}
+[648A] {#pl.157.648a}
 MOYSES. Esse potest. Sed de mortuis quid dices, cum idem Assitha perhibeat quod eos suscitare et cum eis loqui homo possit, et in libro suo quo fieri valeat modum ostendit, et ex alia parte in libro Regum legatur, ut diximus, qualiter per mulierem pythonissam Samuel suscitatus sit? (I Reg. XXVIII.)
 
 
-[0648B] {#pl.157.0648b}
+[648B] {#pl.157.648b}
 PETRUS. Verum profecto est, quia, sicut dicis, Assitha testatur. Sed inter Dei opus et illud quod per artem magicam fit, in resuscitatione mortuorum, distantia ingens habetur. Mortui enim per magum aliquem suscitati, ultra quam longa est umbra sua ambulare non possunt, sed cum ad ejus finem venerint, in terram mortui recidunt, qui autem per Dei suscitantur virtutem, bibunt ac comedunt, quolibet et quantumlibet incedunt, et, quandiu Dei placitum est, ut caeteri homines vivunt, sicut illi quos et Eliseus et Elias suscitavit et Christus (III Reg. XVII; IV Reg. IV; Luc. VII) .
 MOYSES. Cum huc usque satis ostensum sit quod nihil per artem magicam, imo per Dei virtutem, ut prophetae alii, homo ille cuncta patraverit, dicas, volo, cur se non prophetam, sed Dei Filium vocare praesumpserit.
 
 
-[0648C] {#pl.157.0648c}
+[648C] {#pl.157.648c}
 PETRUS. Ideo sane fecit, quia veraciter Filius Dei fuit. Quod cum superius auctoritatibus multis ostenderimus, cum de ipso quod Deus et homo fuerit ageremus (Joan. I) , jam id ulterius probare non indigemus. Quod si etiam velis, in angustam inde disputationem veniamus, et ego tibi per rationem ostendam quod, cum se Dei Filium vocavit (Joan. XI) , veritatem locutus fuit.
 MOYSES. Placet.
 PETRUS. Qui itaque per virtutem operatur Dei, potestne quidquam absque ipsius Dei voluntate operari?
 
 
-[0648D] {#pl.157.0648d}
+[648D] {#pl.157.648d}
 MOYSES. Necesse est, mihi videtur, quod qui per virtutem Dei facit aliquid, nullatenus nisi voluntate ejusdem Dei illud operetur.
 PETRUS. Et qui per virtutem Dei, et ejus operatur voluntatem, nunquid non sequitur, quod Dei amicus, et fidelis ejus sit servus?
 MOYSES. Utique sequitur. Nam hoc legendo invenimus, quod sancti prophetae, qui miracula quondam fecerunt, Deo dilecti eique fideles fuerunt, sicut Moyses, Elias, et Eliseus, multique alii, qui in vita sua miracula plura patrarunt (Exod. II, III; III Reg. XVII et XVIII; Eccle. XLVIII; IV Reg. II, IV, V, VI) .
 PETRUS. Et qui amicus Dei et fidelis ejus est, de Deo vel ex parte Dei falso quidquam eum non dicere necesse est.
 
 
-[0649A] {#pl.157.0649a}
+[649A] {#pl.157.649a}
 MOYSES. Verum est.
 PETRUS. Cum igitur Christus, ut supra probatum est, et per Dei virtutem voluntatemque miracula fecerit, et ex hoc sequatur quod amicus ejus servusque fidelis exstiterit, procul dubio concluditur quod de Deo vel ex parte ejus falso nihil unquam locutus sit. Quod cum ita sit, veraciter ergo Filium Dei se vocavit (Joan. X) .
 MOYSES. Ratio est quod dixisti. Sed hoc cum stupore admiror ego vehementi quod cum tempore illo complures fuerint viri, intellectu magno ac sapientia praediti, nequaquam eum talem fuisse perceperint. Quod si agnoverunt, quare fidem ejus doctrinamque respuerunt, et eum crucifigendo, suarum damnationem animarum scienter incurrerunt?
 
 
-[0649B] {#pl.157.0649b}
+[649B] {#pl.157.649b}
 PETRUS. Sane, sicut praediximus, ex invidia hoc fecerunt, quia videlicet per eum dignitatem suam ac famam amittere timuerunt (Joan. XI) . Et huic simile invenimus tempore Jeroboam regis Israel factum esse. Mortuo quippe Salomone, in duo divisum est regnum ejus, Scriptura attestante, obtinuitque partem unam filius ejus Roboam, partem vero alteram servus ejus Jeroboam. Accepto autem Jeroboam cum optimatibus suis consilio, duos aureos fecit vitulos quos populus adoraret, ne, si Hierusalem ad orandum et sacrificandum, ut mos erat, saepius ascenderet, forsan aliquando ibidem remaneret, partique Boboam adhaereret, et ita dignitatem suam Jeroboam amitteret, sicut eadem Scriptura docet, dicens: Dixitque Jeroboam in corde suo: Nunc revertetur regnum ad domum David, si ascenderit populus iste ut faciat sacrificia in domo Domini in Hierusalem, et convertetur cor populi hujus ad Dominum suum Roboam regem Juda, interficientque me et revertentur ad eum. Et cogitato consilio, fecit duos vitulos aureos, et dixit eis: Nolite ultra ascendere Hierusalem. Ecce dii tui, Israel, qui eduxerunt te de terra Aegypti (III Reg. XII) . Cum autem et ipse Jeroboam, et proceres sui, sapientia multa essent praediti, tum per Salomonem qui praecesserat, qui omnium et praecedentium et sequentium se, teste Scriptura, sapientissimus fuerat (III Reg. IV) , tum per pacem ipsius tempore Salomonis magna exstiterat, quae ad discendum sapientiam, opportunitatem magna praestat, patet profecto, quia, sicut diximus, per invidiam et timorem regni sui admittendi hoc fecerint. Mirari igitur non debes, si legis doctores et Scribae invidiae veneno Christum occiderint, cum per eum gloriam et dignitatem suam amissuros se esse timuerunt.
 
 
-[0649D] {#pl.157.0649d}
+[649D] {#pl.157.649d}
 MOYSES. Verisimile est quod dicis. Verumtamen adhuc etiam miror vehementer, licet de eodem alibi quaesierim, miror, inquam, cum a Deo secundum quod dicis potens exstiterit, cur se statim non vindicaverit.
 PETRUS. Hoc nempe sua magna bonitate fecit et misericordia. Et hoc percepimus nos ex verbis ejus, dum in cruce penderet, dicentis: Pater, dimitte eis, non enim sciunt quid faciunt (Luc. XXIII) . Per quod ostenditur ipse eos admodum dilexisse, licet contra eum operarentur inique, ut propheta testatur Zacharias: Et dicetur, inquit, ei: Quid sunt plagae istae, in medio manuum tuarum? Et dicet: His plagatus sum in domo eorum quos diligebam (Zach. XIII) . Sed, o Moyses, si Deo placet, adhuc tempus veniet quo et nepotes patrum suorum nequitiam recognoscent, et eorum peccata condolendo plangent et dolebunt, et ad Dominum convertentur et redibunt, sicut dicit Zacharias propheta: Et effundam super domum David, et super habitatores Hierusalem spiritum gratiae et precum, et aspicient ad me quem confixerunt, et plangent eum planctu quasi unigenitum, et dolebunt super eum, ut doleri solet in morte primogeniti (Zach. XII) . Et det tibi, quaeso, omnipotens Deus, ut tu de illis qui convertentur, sis unus. Amen.
 
 ### TITULUS XI. De resurrectione et ascensu Christi in coelum
 
 
-[0650B] {#pl.157.0650b}
+[650B] {#pl.157.650b}
 TITULUS XI. De resurrectione et ascensu Christi in coelum
 MOYSES. Hucusque satis ostensum est de homine illo quod voluntate spontanea pro genere humano mortem susceperit redimendo. Nunc autem de eo tecum loqui volo, quod, sicut in tuae fidei expositione dixisti, die resurrexit tertio. Et bene quidem esse potuit, cum deitatis plenitudo, ut dicis, in ipso habitaverit (Col. II) , caeterosque mortuos vitae reddiderit, ut seipsum resuscitaverit. Sed hoc modo quaero a te si, postquam resurrexit, Deus et homo ut prius fuerit, necne?
 
 
-[0650C] {#pl.157.0650c}
+[650C] {#pl.157.650c}
 PETRUS. Credo procul dubio quia sic fuit. Cum enim ejus anima a corpore dissoluta ad inferos ut inde bonos eriperet descendit, nunquam ab ea divinitas ipsa recessit. Unde et cum ad corpus remeavit, semper cum ea permansit, quare et tunc et nunc et usque in aeternum et homo et Deus erit.
 MOYSES. Satis reor quia sic credas, sed restat adhuc unum de quo mihi volo respondeas. Cum enim non ob aliam causam quam ut filios Adam de diaboli jugo eriperet carnem susceperit, postquam, ut dicis, illud complevit, ut voluit, quare iterum corporis se gravitate impedivit?
 PETRUS. Corpus quidem Christi subtile fuit, et ab omni peccato mundissimum (Isai. LIII; I Petr. II) . Neque enim vel primi parentis Adae, vel ex seipso aliquod contraxit peccatum, et cum tale fuerit, nunquid mori debuit, cum et Adam, nonnisi propter peccatum obierit, et praeterea cum in eo deitas habitaverit?
 
 
-[0650D] {#pl.157.0650d}
+[650D] {#pl.157.650d}
 MOYSES. Non.
 PETRUS. Cum ergo nullam ob culpam, quam admisisset, imo pro salvandis suis solummodo mortem suscepit, nunquid non merito resuscitari debuit?
 MOYSES. Ordo sane rationis sic exigit. Sed cur adeo suscitari festinavit, et non quousque boni qui mortui sunt, alii suscitentur in fine mundi (I Cor. XV; Matth. XXV) , exspectavit?
 PETRUS. Alii namque mortui peccata in mundo isto plura commiserunt, quin et pro Adae delicto mortem, poenam scilicet peccati, susceperunt, ideoque quousque Deo placuerit suscitari non poterunt, ille autem nec Adae, nec aliud, ut diximus, peccatum habuit, imo sponte sua, et pro nostra redemptione, die quidem una occubuit, alia vero ad infernum, ut inde bonos educeret, ipse descendit. Cum ergo omnia propter quae venerat jam complesset, nec foret ulterius, ut ita dicam, quod facturus esset, merito die tertia resurrexit. Praeterea etiam Enoch et Elias, quia sancti viri ac digni fuerunt, sicut credimus et nos et vos, adhuc vivunt (Gen. V; IV Reg. II) , et licet in fine mundi morituri, statim tamen propter sanctitatem suam resurrecturi sunt. Quod cum ita sit, corpus Christi quod sanctissimum omnium et a peccato mundissimum fuit, statim ut voluit suscitari non debuit? Ideo etiam eum suscitari necesse fuit, ut sicut per mortem suam descendens ad inferos de jure diaboli mortuos liberavit, ita et per resurrectionem suam de ejusdem diaboli manu, venturos liberaret, quia cum eum resurrexisse audiunt, credunt, et de jugo ipsius ita exeunt.
 
 
-[0651B] {#pl.157.0651b}
+[651B] {#pl.157.651b}
 MOYSES. Ratio est quod dicis. Sed posses tu aliqua prophetarum auctoritate quod suscitari deberet ostendere?
 PETRUS. Possum utique. Dicit namque David in psalmo: Dies super dies regis adjicies, annos ejus usque in diem generationis et generationis (Psal. LX) . De quo etiam rege ista nisi de Christo dici potuit prophetia? Per dies quippe regis, definitum tempus quo ante passionem Christus in mundo vixit, notari Propheta voluit; per dies autem quos super dies regis adjiciendos esse dixit, quos et sine determinatione posuit, tempus post ejus resurrectionem intellexit, quod et fine cariturum esse signavit, cum addidit, annos ejus usque in diem generationis et generationis. In Isaia quoque legitur: Nunc consurgam, dicit Dominus, nunc exaltabor, nunc sublevabor (Isa. XXXIII) . Et hic tria Dominus intelligi voluit. Quod etiam ait: Nunc consurgam, de resurrectione sui corporis, de morte dixit, quod autem sequitur: Nunc exaltabor, de ascensu suo in coelum intulit, tertium vero, quod est: Nunc sublevabor, de exaltatione et gloria in se credentium addidit.
 
 
-[0651D] {#pl.157.0651d}
+[651D] {#pl.157.651d}
 MOYSES. Quandoquidem de ascensione mentionem fecisti, et ego jamdudum de hoc quaerere disposui, nunc de eo, si placet, qualiter factum credas mihi postulo responderi. Prohibet namque ratio ponderosam rem super levem vel ascendere vel sustineri.
 PETRUS. Fides profecto mea est quod in coelum ascenderit, credo etiam quia suae virtus omnipotentiae tanta sit quod quocunque modo factum fuerit, possibile fuit esse ut placuit. Quod si inde cum fideli aliquo agerem, aliud sane non responderem. Quia vero tu incredulus es, et nil nisi grossum quid, et quod quasi palpari possit intelligis, ideo aliquantulum grossius tibi respondebo, et quia per hoc boni aliquid crediturum te esse desidero.
 
 
-[0652A] {#pl.157.0652a}
+[652A] {#pl.157.652a}
 MOYSES. Ut sic facias expostulo.
 PETRUS. Nosti itaque quod anser et gallina, passer et alauda de quatuor elementis omnes facti sunt, et alas habent?
 MOYSES. Utique novi.
@@ -1600,99 +1599,99 @@ MOYSES. Quia et illi sunt parvi corporis, et ideo leviores, et isti majores, et 
 PETRUS. Si ex quantitate levitas provenit, quare vultur vel aquila cum omnibus his major sit, sublimius omnibus volando conscendit?
 
 
-[0652B] {#pl.157.0652b}
+[652B] {#pl.157.652b}
 MOYSES. Quia de elementis subtilius compositum est corpus.
 PETRUS. Et licet leve sit et subtile, quid est quod corpus illud sursum facit condescendere?
 MOYSES. Procul dubio spiritus, sine quo non solum non volare, sed nec moveri posset ullatenus.
 PETRUS. Cum igitur Christi corpus post resurrectionem levissimum et subtilissimum fuerit, quippe cum in morte omnem ponderositatem et spissitudinem amiserit, cujus rei argumentum est quod ulterius nec cibo nec potu indiguit; cum, inquam, tale fuerit, et spiritum, id est animam secum habuerit, et praeterea deitatem, quae omnibus carnis spiritibus Moyse attestante dominatur et praecellit, nunquid non in coelum, cum placuit, ascendere potuit? Item de Elia, cujus corpus nullam per mortem subtilitatem suscepit, et tamen coram discipulo suo Eliseo in altum ascendit, quomodo credis rationabiliter et secundum physicam factum fuit?
 
 
-[0652C] {#pl.157.0652c}
+[652C] {#pl.157.652c}
 MOYSES. Elias sane multum jejunavit, et parum comedit, unde et corpus suum levitatem et subtilitatem tantam accepit, quod usque in aerem conscendere potuit, ubi etiam et angeli eum acceperunt, et quo Deo placuit deportaverunt (IV Reg. II, IV) .
 PETRUS. Cum ergo corpus Christi et per mortem subtile factum sit, et per hoc quod post resurrectionem necessitate aliqua nec manducavit nec bibit, quin et deitatis plenitudinem, quae super angelos est in se habuerit, cur, sicut diximus, conscendere in coelum nequivit? Sed et ratio est quod ascenderit. Si enim locum, in quo Moyses stabat cum sibi in rubo apparuit Dominus propter vicinitatem suam horae unius sanctum Dominus appellat et propter ejus sanctitatem Moysi imperat, ut sua calceamenta solvat, dicens: Solve calceamentum de pedibus tuis; locus enim in quo stas terra sancta est (Exod. III) , corpus Christi in quo divinitatis plenitudo non momentaneo, sed perenniter habitavit, nunquid in sordibus mundi hujus post resurrectionem remanere debuit? Imo justa, ut diximus, ratione, eum deseruit, sursumque in coelum conscendit.
 
 
-[0652D] {#pl.157.0652d}
+[652D] {#pl.157.652d}
 MOYSES. Aperta quidem ratione hoc probasti, et bona similia induxisti. Sed poterit aliqua de ascensu ejus in prophetis auctoritas inveniri?
 
 
-[0653A] {#pl.157.0653a}
+[653A] {#pl.157.653a}
 PETRUS. Poterit utique. In Genesi namque legimus Dominum super hoc locutum fuisse ad Abraham, licet occulte. Scriptum enim est: Et produxit illum foras, et dixit illi: Aspice in coelum et numera stellas, si poteris dinumerare illas. Et dixit: Sic erit semen tuum. Et credidit Abraham Deo, et aestimatum est illi ad justitiam (Gen. XV) . Sed die, o Moyses, quid est quod ait, produxit illum foras? Quare enim hoc fecit? Nunquid intus ut foris Abraham non sciebat, quod stellas numerare non poterat? Vel nunquid Deus si vellet intus ei ut foris quod dixit dicere non valeret? Item, cum ait, sic erit semen tuum, quare non dixit, faciam semen tuum sicut stellas coeli, si potest quis dinumerare stellas coeli, et semen tuum dinumerabitur, quemadmodum et alibi dicit: Faciam semen tuum tanquam arenam maris, si potest quis dinumerare arenam maris, et semen tuum dinumerabitur?
 
 
-[0653B] {#pl.157.0653b}
+[653B] {#pl.157.653b}
 MOYSES. In hoc certe aliud nescio, nisi quia sic dicere placuit Deo.
 PETRUS. Sermonem quippe volo totum intelligas, et quod verbum aliquod temere Scriptura non posuit scias. Quod itaque scriptum est, produxit illum foras, duabus de causis a Domino factum est. Una quidem, ut ei coeli locum ostenderet, quod per hoc designatur, quod est aspice coelum (Gen. V) . Altera vero ut stellarum multitudinem, et hoc est quod dicit, numera stellas, si poteris dinumerare illas. Quod autem sequitur: sic erit semen tuum, in Hebraico quidem ponitur tale verbum quod in Latino et huc reddit et sic, eo scilicet quod et locum et similitudinem significat. Si enim tale ponere vellet, quod locum tantummodo significaret, , henna, utique diceret: si vero tale quod solum sic redderet, , cacha, posuisset. Per hoc igitur quod ibi , eo posuit, notari voluit et locum, in quo futurum erat Abrahae semen, Christus videlicet post suam ascensionem, et ipsius seminis multitudinem.
 
 
-[0653C] {#pl.157.0653c}
+[653C] {#pl.157.653c}
 MOYSES. Illud scio ego quod co Hebraice, Latine sic reddat, sed nusquam puto locum significat.
 PETRUS. Facit utique: In Exodo namque legitur de Moyse quod vidit virum Aegyptium percutientem quemdam de Hebraeis fratribus suis. Cumque circumspexisset huc atque illuc, nullumque adesse vidisset, percussum Aegyptium abscondit sabulo (Exod. II) . Ubi enim huc atque illuc ponitur, in Hebraico quidem invenies co et co. Sed ad hujus sententiae confirmationem sequitur in eodem: Credidit Abraham Deo, et aestimatum est illi ad justitiam (Gen. XV) . Quare enim in hac promissione credidit Abraham Deo plus quam in aliis promissionibus quae sibi factae sunt a Deo?
 
 
-[0653D] {#pl.157.0653d}
+[653D] {#pl.157.653d}
 MOYSES. In omnibus profecto credidit, qui incredulus nunquam fuit.
 PETRUS. Et quare in singulis promissionibus non dicit Scriptura quia credidit Deo, sicut hic; vel cum semper credulus fuerit, cur sicut in aliis super hoc tacuit, similiter non tacuit et hic?
 
 
-[0654A] {#pl.157.0654a}
+[654A] {#pl.157.654a}
 MOYSES. Nescio, sed sic dicit.
 PETRUS. Nunquid non supra diximus, quod verbum aliquod temere Scriptura non posuit?
 MOYSES. Dic ergo tu, quare hoc dixerit.
 PETRUS. Profecto quia contra usum erat et incredibilis illa promissio, de ascensu seminis sui in coelum, ideo additur ad ostendendam ejus sanctitatem: Credidit Abraham Deo. Quia vero, cum non foret mirum si dubitaret, non tamen dubitavit, sed credidit, ideo sequitur, et aestimatum est illi ad justitiam. Sed et David in psalmo de Christi ascensu loquitur, cum refert quod de semine suo a Domino promittitur: Semen, inquit, ejus in aeternum manebit, et thronus ejus sicut sol in conspectu meo, et sicut luna perfecta in aeternum, et testis in coelo fidelis semper (Psal. LXXXVIII) . Haec autem promissio fuitne facta propter aliquem de semine David praeter Christum, an de Christo solum?
 
 
-[0654B] {#pl.157.0654b}
+[654B] {#pl.157.654b}
 MOYSES. Cum mihi nullum surgat proficuum ex contradicendo, revera propter Christum factam fuisse non abnego. Inde enim argumentum est quod promissionem illam, quae David a Domino facta est, de semine suo alio quam de Christo comitatur semper conditio, sicut in libro Regum invenimus tertio, quod David, cum jam appropinquarent dies mortis suae, castigans Salomonem filium, inquit ad eum: Confortare et esto vir, etc., statimque causam cur eum castigaret, adjunxit, dicens: Si custodierint filii tui viam meam, et ambulaverint coram me in veritate in toto corde suo, et in omni anima sua, non auferetur tibi vir de solio Israel (III Reg. II) . Promissio autem illa, quae sibi de Christo est facta, etsi filii tui peccarent utique punirentur, sed tamen promittitur esse complenda, sicut in eodem legitur psalmo: Si autem dereliquerint filii ejus legem meam, et in judiciis meis non ambulaverint, si justitias meas profanaverint, et mandata mea non custodierint, visitabo in virga iniquitates eorum, et in verberibus peccata eorum; misericordiam autem meam non dispergam ab eo, et quae procedunt de labiis meis, non faciam irrita (Psal. LXXXVIII) .
 
 
-[0654C] {#pl.157.0654c}
+[654C] {#pl.157.654c}
 PETRUS. Bene dixisti, et bene Scripturas intelligere te demonstrasti, et contrarium nullum posuisti. Sed Christus quomodo in aeternum manebit, nisi Deus erit, et thronus ejus sicut sol vel luna in conspectu Domini erit, et ipse testis in coelo fidelis semper, nisi in coelo sit? Christum itaque Psalmista in coelum fore ascensurum designavit. Hoc autem facere quisquam ut credimus non posset, nisi et Deus et homo esset.
 
 
-[0654D] {#pl.157.0654d}
+[654D] {#pl.157.654d}
 MOYSES. Sermonis profecto mihi videtur sic exigit ordo.
 PETRUS. Item David alibi in psalmo de eodem: Exsurge, gloria mea, exsurge, psalterium et cithara, exsurgam diluculo. Exaltare super coelos, Deus, et super omnem terram gloria tua (Psal. LVI) . Hic quippe David et Christi resurrectionem insinuat, et ascensionem, et quaedam alia. Quod enim ait: Exsurge, gloria mea, Christi resurrectionem designat. Ac si diceret: Exsurget de morte Christus qui est gloria mea. Illud autem quod est: Exsurge, psalterium et cithara, propter gaudium intulit, et laetitiam quae ex Christi resurrectione fuerant proventura, quae bene per psalterium designantur, et citharam, cum tempore prosperitatis et laetitiae hujusmodi exerceantur instrumenta. Ac si diceret: Christo resurgente, omne cum eo gaudium exsurget atque laetitia. Per tertium vero quod est: Exsurgam diluculo, ubi supplendum est in diluculo, notatur quia ipse David de tenebris inferni eripiendus erat resurgente Christo. Sic namque hic per diluculum intelligimus lucem, sicut multis in locis per nomen quod est vesper, tenebras intelligere solemus et noctem. Ac si aperte diceret: Christo resurgente, exsurgam et ego de tenebris cum eo in gloria et magna luce. Quartum autem quod dixit: Exaltare super coelos, Deus, et super omnem terram gloria tua, de exaltatione et ascensu Christi in coelum addidit, de quo ascensu per totum sibi mundum provenire debebat gloria. Quasi diceret: Exaltaberis super coelos et ascendes, et inde tibi per totam terram accumulabitur gloria. Quod vero dixit, Deus, necessario de Christo intelligimus, qui et homo fuit et Deus. Purus enim Deus cum nec de loco ad locum moveatur, procul dubio nec descendit, nec ascendit aut exaltatur.
 
 
-[0655B] {#pl.157.0655b}
+[655B] {#pl.157.655b}
 MOYSES. Sufficit, fateor quod de ascensu dixisti. Sed in tuae fidei expositione adhuc unum tetigisti, videlicet quod vivos judicare et mortuos venturus sit in die judicii. Cujus rei nec argumentum nec rationem expostulo. Si enim, ut creditis, et Deus est et homo, satis eum judicem etiam mundi esse concedo. Sed habes tu aliquam de Scriptura auctoritatem super eo?
 
 
-[0655C] {#pl.157.0655c}
+[655C] {#pl.157.655c}
 PETRUS. Utique habeo. Sic namque legimus in Danielis libro: Aspiciebam donec throni positi sunt, et Antiquus dierum sedit (Dan. VII) . Et postea in eodem: Judicium sedit, et libri aperti sunt. Deinde etiam in eadem visione: Aspiciebam ergo, inquit, in visione noctis, et ecce cum nubibus coeli quasi Filius hominis veniebat, et usque ad Antiquum dierum pervenit, in conspectu ejus obtulerunt eum, et dedit ei potestatem, et honorem, et regnum, et omnes populi, tribus et linguae servient ei. Potestas ejus potestas aeterna quae non auferetur, et regnum ejus non corrumpetur (ibid.) . Antiquus quippe dierum qui sedit, Deus Pater est. Per hoc vero quod dixit: Judicium sedit, et libri aperti sunt, judicium designatur, quod in fine mundi est futurum, in quo quasi in libris scripta discutientur merita singulorum (Matth. XXV) . Qui autem cum nubibus coeli veniebat, Christus est, qui recte non Filius hominis absolute, sed quasi Filius hominis dicitur, quia non de patre carnali et matre, imo de virgine et Deo Patre natus est. Per hoc vero quod parato judicio, et apertis libris, Antiquus dierum ei potestatem, et honorem, et regnum dedit, et omnium populorum, tribuum ac linguarum servitutem ipsi promittit, patet profecto, quia judicium omnium in mundi consummatione sibi concessum sit. Per hoc etiam quod est, potestas ejus aeterna quae non auferetur, et regnum ejus quod non corrumpetur, quod tantum ad regnum divinum pertinet, et per illud quod praecedit, quasi Filius homines veniebat, procul dubio innuitur, quod ille cui judicium ac regnum tale dabatur, Christus est, qui et Deus, ut diximus, et homo futurus erat. Concedat autem tibi, amice, Dominus, ut tu in judicio illo eorum qui in parte dextera collocandi sunt (ibid.) , sit unus. Amen.
 
 ### TITULUS XII. Quod lex Christianorum legi Moysi non est contraria.
 
 
-[0656A] {#pl.157.0656a}
+[656A] {#pl.157.656a}
 TITULUS XII. Quod lex Christianorum legi Moysi non est contraria.
 
 
-[0656B] {#pl.157.0656b}
+[656B] {#pl.157.656b}
 MOYSES. Hactenus de singulis tuae crudelitatis partibus sufficienter disputatum est, sed in disputationis exordio unum adhuc dixisti, videlicet quod hora baptismatis tui apostolos credidisti de qua credulitate quid sit mihi postulo responderi, utrum scilicet eos bonos et sanctos credas tantummodo viros exstitisse, vel quod praedicarunt verum fuisse, et quod ipsi crediderunt te etiam credere.
 PETRUS. Utrumque profecto credo ego, et eos sanctos fuisse, et verum per omnia praedicasse, et quod praedicarunt, operor pro meo posse.
 MOYSES. Jam in laqueum decidisti, de quo non poteris expediri. Cum enim in principio de lege quaesissem Moysi, si eam ut ab ipso data est observares, quam transgressus esse videbaris mihi, tu quidem eam te complere, veraciter observare, et per rectissimas ejus semitas recto gressu incedere respondisti. Ille etiam quem Christum dicitis, eam per omnia conservavit, sicut testatur ipse cum dicit: Quia legem non solvere, sed adimplere veni (Matth. V) . Apostoli autem quos te asseris credidisse, eam dissolverunt, et praeceptis ejus alia contraria praeceperunt (Gal. IV) . Quare, cum eorum illud dicis, unum quid et ejus contrarium credere videris.
 
 
-[0656C] {#pl.157.0656c}
+[656C] {#pl.157.656c}
 PETRUS. Apostoli sane veri discipuli Christi fuerunt, et quidquid praedicarunt per Christum utique fecerunt, et legem Moysi non solverunt, sed adimplerunt
 MOYSES. Et quomodo scire poterimus quod per Christum illam praedicarunt, cum notum sit quod nullam nisi post mortem ejus praedicationem fecerunt?
 
 
-[0656D] {#pl.157.0656d}
+[656D] {#pl.157.656d}
 PETRUS. Quomodo autem inde possemus dubitare, cum sciamus eos nihil aliud quam Christum et praecepta ejus praedicasse? Quod enim et eum et ejus praecepta praedicarunt, argumentum est quod ipsi ut ejus fidem dilatarent, diversas et longinquas terras nudipedes petierunt, sitim, famem, nuditatem, frigus simul et calorem, angustiam et laborem, flagra et occisionem ob ejus confessionem fere omnes pertulerunt. Nam quomodo haec pro eo potuissent sustinere, et praeceptis ejus contrarii vel inobedientes existere?
 MOYSES. Si, ut dicis, nec a Christo dissenserunt apostoli, nec Christus in aliquo a lege Moysi, cur ergo Moysi contrarii fuerunt apostoli?
 
 
-[0657A] {#pl.157.0657a}
+[657A] {#pl.157.657a}
 PETRUS. Et in quo invenientur contrarii?
 MOYSES. In cunctis.
 PETRUS. Nimium dixisti. Ipsi enim jejunium, eleemosynam ac misericordiam praedicarunt, Deum super omnia et proximum ut se diligi praeceperunt, homicidia, fornicationes, furta, testimonia falsa, invidiam, et alia vitia quae ratio abhorret, et Moyses prohibet, ipsi etiam prohibuerunt (Ephes. V; Rom. VI) . Quomodo ergo dicis quia Moysi in cunctis contrarii fuerunt?
 MOYSES. Si in supradictis Moysi consenserunt, quare in quibusdam aliis ab eodem discordarunt?
 
 
-[0657B] {#pl.157.0657b}
+[657B] {#pl.157.657b}
 PETRUS. In quibus?
 MOYSES. Primum est quod circumcisionem, quam et Abrahae et Moysi Deus praecepit, et Christus etiam quem dicitis circumcisus fuit, apostoli postposuerunt, quin et fieri prohibuerunt (Gal. V) .
 PETRUS. Prius de hac circumcisione quare et ad quam utilitatem praecepta sit intueri debemus, et tunc justum an injustum sit quod apostoli fecerunt, melius agnoscemus.
@@ -1701,32 +1700,32 @@ PETRUS. Dic tu ergo, circumcisio illa quam utilitatem credis poterat afferre, ve
 MOYSES. De octava profecto die causam nullam nisi placitum Dei scio. Utilitatem autem afferebat, quia salvationis erat occasio.
 
 
-[0657C] {#pl.157.0657c}
+[657C] {#pl.157.657c}
 PETRUS. Ex verbis igitur tuis perpenditur quod quilibet quavis die circumcisus sit salvabitur, et ita incassum et absque proficuo die octava fieri jubetur. Sed et aliud quaerere placet. Circumcisio illa utrum alia re ad salvationem indiget, vel ipsa sola salvatione conferre valet?
 MOYSES. Alia utique indiget, quia ad salvationem perfectam, praeter circumcisionem, legem Moysi compleri oportet, et modum quo fiat potes audire, si placet. Si enim quis et circumcisus fuerit, et legem totam fideliter custodierit, procul dubio salvus erit. Si vero circumcisus erit, et legem in quibusdam non observare praesumpserit, supplicia quidem pro transgressione sustinebit, sed inde tamen ad salvationem transibit. Quod si totam legem servaverit, circumcisus autem non fuerit, per nulla, quae patiatur supplicia salvari ullatenus poterit.
 
 
-[0657D] {#pl.157.0657d}
+[657D] {#pl.157.657d}
 PETRUS. Unde vobis hujusmodi credulitas venit, cum nec Abrahae nec Moysi Deus illud unquam promiserit, nec propheta ullus hoc unquam dixerit?
 MOYSES. Nos illud quippe intelligimus ex verbis quae ad Abraham dicit Dominus: Masculus, inquit, qui non circumcidetur carne praeputii sui, disperiet anima illa de genere suo (Gen. XVII) . Per hoc enim innuitur quod qui circumcisus fuerit non peribit, imo salvabitur.
 PETRUS. Secundum hujus auctoritatis tuae explanationem, ille, qui decima septimi mensis die non jejunaverit, licet circumcisus sit, nullam tamen habebit salvationem. Sic enim scriptum est in Levitico: Omnis anima quae afflicta non fuerit die hoc, peribit de populis suis (Lev. XXIII) . Quod, si propter hoc peribit, circumcisio procul dubio non valebit
 
 
-[0658A] {#pl.157.0658a}
+[658A] {#pl.157.658a}
 MOYSES. Hoc certe videtur ratio.
 PETRUS. Quid ergo dicis de Adam, Seth, Enoch, Mathusale, Noe et filio ejus Sem, et aliis multis quos nequaquam circumcisos, et tamen fuisse credimus salvatos?
 MOYSES. Siquidem, antequam circumcisio praeciperetur, fuerunt, et ideo sine ea salvari potuerunt.
 PETRUS. Et quid dices de Job et sociis ejus, qui post circumcisionis praeceptum exstiterunt, et licet incircumcisi tamen salvi fuerunt?
 
 
-[0658B] {#pl.157.0658b}
+[658B] {#pl.157.658b}
 MOYSES. Quippe de gente illa non fuerunt, cui datum erat circumcisionis praeceptum.
 PETRUS. Quid itaque praedictos omnes fecit salvos?
 MOYSES. Nescio revera, sed puto quia bona fides sua, et quibus utebantur sacrificia.
 PETRUS. Quid igitur dicis de Ismael, cui praecepta est circumcisio, lex non, et cujus progenies usque hodie circumciditur? Nunquid enim per circumcisionem illam salvantur? Sed dices quia sic, tunc sola circumcisio confert salutem, absque legis Moysi complemento. Si vero dices non, tibiipsi contrarius eris, cum superius dixeris, circumcisionem causam esse salvationis.
 
 
-[0658C] {#pl.157.0658c}
+[658C] {#pl.157.658c}
 MOYSES. Ratio est quod dicis.
 PETRUS. Quid item judicabis de mulieribus Judaicis quae nequeunt circumcidi, et tamen creduntur salvari?
 MOYSES. Ideo quidem salvantur, quod de hominibus circumcisis nascuntur.
@@ -1734,61 +1733,61 @@ PETRUS. Quid ergo de Sara et Rebecca, Rachel et Lia, et uxore Moysi Sephora, qua
 MOYSES. De hoc sane tibi dare nescio ego responsum, quod mihi nunquam fuit ostensum. Tu autem mihi, si nosti, circumcisionis pande proficuum.
 
 
-[0658D] {#pl.157.0658d}
+[658D] {#pl.157.658d}
 PETRUS. Circumcisio profecto propter hoc data fuit, ut gens Domini ab aliis gentibus discerni posset et agnosci. Ad cujus etiam gentis majorem discretionem, praeceptum est et aliud, videlicet ne quis de alia tribu duceret uxorem (Num. XXXVI) . Et hoc quidem totum praeceptum est, quia de semine Abrahae et lege Moysi, et tribu Juda, Christus venturus erat, ut videlicet, cum veniret, posset agnosci, quia ipse esset, et ne de alia natione quis surgeret, qui Christum esse se diceret, et sic in errorem mundum dimitteret. Et quod ad gentis discretionem, mandata fuerit circumcisio, non, ut dixisti, ad salvationem duo sane habemus argumenta. Unum quidem quod praeceptum esset, fieri octava die, et non antea propter hoc quod nec ante octavam diem puer a matre separatur, nec formido ulla habetur, quod aliis commisceatur, die autem octava qua de illa pollutione mundari mulier ac lavari praecipitur, priusquam hoc faciat, puer circumciditur, ne remota matre cambiatur, seu alius commisceatur (Lev. XII) . Aliud vero quod quadraginta annis, quibus in deserto filii Israel morati sunt, omnes qui ibidem nati sunt circumcisi non fuerunt, ex quo autem ad terram habitabilem venerunt, ne aliis gentibus miscerentur, statim per Josue a Domino circumcidi jussi sunt, sicut inveniunt qui ipsius Josue librum legunt (Jos. V) . Quod autem circumcisionem, salvationis causam esse dixisti, utique circumcisio tantum causa non fuit ejus rei, imo etiam fides bona, sacrificia atque opera recta, et post datam circumcisionem, et antea, sicut patet in Adam, Seth, Enoch, Mathusale, Noe et Sem, Job et sociis ejus atque Judaicis mulieribus, qui omnes sine circumcisione, fide recta salvati sunt, ac bonis operibus. Quin etiam nullum praedictorum salvationis generum salutem conferebat, nisi eis tantum qui discretionem habentes, Christi credebant adventum, et se salvari posse non credebant, nisi per eum. Cum vero Christus salvator scilicet quem exspectabant advenit, ut Moysi legem compleret, circumcidi se voluit, et ut etiam per hoc patesceret quod de semine Abrahae, et lege Moysi, et tribu Juda, sicut praediximus, venire deberet. Completis ergo omnibus propter quae circumcisio data fuit, jam nemo ulterius circumcisione, quia nec generis aliqua discretione indiguit (Col. III) . Quisquis enim ad legem Christi se conferens, cujuscunque generis ac linguae sit, fidelis tantum esse velit, caeteris Christianis par existit. Praeterea, postquam baptismus venit, cum ipse generalis salvatio virorum ac mulierum sit, jam ultra circumcisio ad salvationem necessaria non fuit. Quoniam igitur modis omnibus ostensum est circumcisionem post Christi adventum necessariam non esse, ideo patenter agnoscere potes, cur eam apostoli nequaquam fieri praecepere.
 
 
-[0659C] {#pl.157.0659c}
+[659C] {#pl.157.659c}
 MOYSES. Et si eam non praeceperunt, quare etiam fieri prohibuerunt?
 PETRUS. Ideo utique fecere, ne reputarent homines ut baptismum ita et circumcisionem salvationem conferre, vel circumcisionem, salvationem una cum ipso baptismate, et ita in errorem deciderent, sicut Nestoriani et Jacobitae, qui nullum hominem salvari posse putant, nisi per utrumque, et sicut vosipsi quisquis hodie de externa progenie ad legem vestram voluerit converti, si vir sit primum circumcidi, et postea praecipitis baptizari, si vero femina, tantum baptizari.
 
 
-[0659D] {#pl.157.0659d}
+[659D] {#pl.157.659d}
 MOYSES. Ex istis tuis innuitur sermonibus quod nos non nisi post Christi adventum baptismum fecerimus, quasi ab ipso illum Christo addidicissemus.
 PETRUS. Si ab ipso non, a quo ergo addidicistis?
 
 
-[0660A] {#pl.157.0660a}
+[660A] {#pl.157.660a}
 MOYSES. A Moyse.
 PETRUS. Falsum est. Et inde duo habemus argumenta, unum, quod cum Dominus Moysi de extraneis praeceptum daret, dicens: Si quis peregrinorum in vestram voluerit transire coloniam, et facere Phase Domini, circumcidetur prius omne masculinum ejus, et tunc rite celebrabit, eritque sicut indigena terrae (Exod. XII) . Utique, si baptismus tunc necessarius esset, ipsum sicut et circumcisionem praeciperet, et cum nec hic ubi praecipue, si verum esset quod dicis, deberet, nec usquam alibi inde mentionem fecerit Moyses, vos illum ab eo addidicisse nullatenus approbare potes. Aliud vero argumentum est, quod doctores vestri, illi quidem qui ante Christum fuerunt nunquam de baptismo illo quidquam locuti sunt, per quod illum a Moyse vos non accepisse ostendunt. Qui vero post Christi adventum fuerunt, baptismum ab ipso didicerunt et ita eum circumcisioni commiscentes, in errorem populum dimiserunt.
 
 
-[0660B] {#pl.157.0660b}
+[660B] {#pl.157.660b}
 MOYSES. De circumcisione quod placet respondisti. Sed quid dices modo de die Sabbati, quem et multis in locis Dominus per Moysen praecepit observari, et per seipsum loquens ad filios Israel de monte Sinai, et cujus observationis praeceptum in tabulis lapideis fuit scriptum ita: Memento, inquit Deus, ut diem Sabbati sanctifices? (Exod. XX; Deut. V.) Et causam subdit in sequentibus, dicens: Sex enim diebus fecit Deus coelum et terram et mare, et omnia quae in eis sunt, et requievit in die septimo. Idcirco benedixit Dominus diem Sabbati, et sanctificavit eum (ibid.) , et praeterea lapidare praecepit, qui non observaverit illum (Num XV) . Apostoli autem eum respuerunt, et diem alium observari praeceperunt.
 
 
-[0660C] {#pl.157.0660c}
+[660C] {#pl.157.660c}
 PETRUS. Sane quod diem illum Dominus observari praecepit, in exordii mundi memoriam, sicut dixisti, et rei cujusdam alterius quae ventura erat signum fecit.
 MOYSES. Et quae erat res illa ventura.
 PETRUS. Adventus Christi, qui omnia opera sua quae in mundo vivens patravit, sexto die, id est die Veneris complevit, quando pro nobis mortem suscepit. Die autem septimo, id est die Sabbati requievit, quin et omnes qui ante mortem suam in se credentes obierant, secum ab inferni doloribus requiescere fecit. Completo autem illo cujus observatio Sabbati signum fuit, jam illud ultra observari necesse non fuit.
 
 
-[0660D] {#pl.157.0660d}
+[660D] {#pl.157.660d}
 MOYSES. Secundum verba tua, si observatio Sabbati, ejus quam dicis rei signum fuit, completa illa, multo magis observari debuit, tum ob memoriam mundi exordii, tum ob sanctorum requiem a doloribus inferni.
 PETRUS. Non est, utique res ut tu reris. Parentes enim vestri, qui ante adventum fuerunt Christi, diem observarunt Sabbati, et ob memoriam, ut dictum est, mundi exordii, et quia eadem die per Christum se requiescere debere credebant, a doloribus inferni. Post resurrectionem vero Christi, quae causa fuit Christianae credulitatis, et credulitas causa salvationis, quamvis ex morte Christi provenerit salvatio omnis, sed absque credulitate nihil contulit utilitatis; post resurrectionem, inquam, Christi jam omnibus in eum credentibus Sabbatum observare necessarium non fuit, imo diem Dominicam, diem scilicet resurrectionis, quae suae salvationis causa exstitit.
 
 
-[0661A] {#pl.157.0661a}
+[661A] {#pl.157.661a}
 MOYSES. Et quare non observaverunt utrumque Sabbatum, videlicet ob memoriam mundi originis, diem vero alteram ob memoriam suae salvationis?
 PETRUS. Quod ob memoriam originis mundi Sabbatum diximus observari, profecto observatum est, propter rerum creationem, quae tunc completa fuit, sicut scriptum est: Complevitque Deus die septimo opus suum quod fecerat, et requievit ab omni opere quod patrarat (Gen. I) . Quia vero eadem dies damnationis animarum prima exstitit, et hoc quidem per Adam, qui in praecedentis diei vespere hora, videlicet duodecima, peccavit, quare de gloria in damnationem decidit, postquam per Christi resurrectionem salvatio animarum venit, jam amplius damnationis dies celebrari non debuit, imo illa, quae salvationis exordium fuit. Et hoc per exemplum tibi si placet ostendere possum. Rex enim quidam civitatem quamdam fecit, in qua aedificia pretiosa fundavit, virgulta et vineas circumquaque plantavit, et per mediam illam hac illacque aquarum rivos deduxit, quin et omnium deliciarum fertilem redundantemque patravit, adversus quam rex gentis cujusdam coepit belligerari, unde quotiescunque aliquis de ea exibat paratus erat hostis ille, et insidians eum capiebat, et in tenebrosum carcerem detrudebat. Rex autem ille qui civitatem condiderat, ejus incolis venturum esse tempus promittebat, quo eos de hoste illo liberare decreverat. Nullum autem alium ab eis censum vel remunerationem exigebat, nisi ut diem illum celeberrimum colerent, quo civitas perfecta fuerat, et ob hoc etiam quod eadem die, de hoste praedicto eos liberaturus erat, qui eam diu celebrarunt, sicut rex eis praeceperat. Transacto autem nonnullo temporis spatio, super eos misericordiam atque pietatem habuit, et eos de illa captivatione praesentialiter liberare disposuit, filium igitur suum misit. Qui, devicto hoste, de ejus manu captivos emisit. Liberatis itaque de jugo inimici rex praedictus taliter urbem ordinavit, quod nequaquam amplius illius captivationem inimici formidare oportuit. Sed dic, o Moyses, utra dies potius debuit celebrari, vel illa qua civitas peracta est, sed plebs in manum decidit inimici, vel illa qua taliter ordinata est, quod amplius ab illo hoste non timuit captivari?
 
 
-[0661D] {#pl.157.0661d}
+[661D] {#pl.157.661d}
 MOYSES. Dies procul dubio illa, qua ordinata est ejusmodi.
 PETRUS. Eadem sane ratione diem Dominicam debemus nos celebrare, propter resurrectionem Christi, quae, sicut diximus, et credulitatis fuit causa, salvationis praecipuae, quia quicunque ante mortem Christi in ipsum credentes obiere, utique ipso moriente salvati sunt, sed inferni tenebras prius subiere. Qui vero post resurrectionem crediderunt, et per mortem ejus salvantur, et tamen tartara nescierunt. Haec igitur causa est, quare eam apostoli summopere observari praeceperunt, et Sabbatum non, licet Dominus noster Christus ipsum observaverit, sed hoc nequaquam nisi ut legem Moysi compleret, et quia nondum venerat dies resurrectionis quam servaret.
 
 
-[0662A] {#pl.157.0662a}
+[662A] {#pl.157.662a}
 MOYSES. Et quid de Phase dices festivitate, quam praecepit Dominus observare, et in ea agnum immolare, ipsumque cum pane azymo et amaris herbis comedere (Exod. XII) , quod totum apostoli dimisere, et aliud festum praeceperunt, et alio ordine cum Christus (quem dicitis), quoad vixit, nunquam illud, quoad apostoli praeceperunt, voluerit celebrare?
 
 
-[0662B] {#pl.157.0662b}
+[662B] {#pl.157.662b}
 PETRUS. In primis sane, o Moyses, diligenter debemus inspicere ritus, et causas rituum, quibus in Aegypto fieri praeceptum est Phase, et quare postea vice altera praeceptum est in solitudine (Lev. XXIII; Num. XVIII) . Quod cum fecerimus, profecto videbimus utrum post mortem Christi festivitatem Phase celebrare, vel non debeamus.
 MOYSES. Placet.
 PETRUS. Hi nempe ritus et religiones illius sunt. Decima die mensis est praeceptus agnus vel haedus tolli, et usque in quartam decimam diem servari. Quem etiam masculum esse praeceptum est ac juvenem, et absque infirmitate omni, et illum ab omni multitudine filiorum Israel quarta decima die inter duo vespera immolari, ac de ejus sanguine super utrumque postem et super liminaria domorum poni, et hoc in domibus tantum illis, in quibus debebat manducari, quin et carnes ejus non crudas vel aqua coctas, sed igni tantum assas comedi, integer etiam et totus cum capite et pedibus et intestinis jussus est igni coqui, noctuque et festinanter comedi, et os illius non confringi, et sic cum azymo pane et amaris herbis manducari (Exod. XII)
 
 
-[0662D] {#pl.157.0662d}
+[662D] {#pl.157.662d}
 MOYSES. Profecto ita est ut dixisti.
 PETRUS. Dic ergo quibus de causis praecepti sunt ritus isti.
 MOYSES. Nescio, sed sic voluit Dominus fieri. De sanguine autem scio, quod super utrumque domorum postem, et super liminaria ideo poni praeceptus est, ut veniens malignus angelus, domum illo infectam sanguine pertransiret.
@@ -1797,33 +1796,33 @@ MOYSES. Dic tu ergo. Quare observari jussi sunt ritus illi?
 PETRUS. Agnus nempe ille Aegypti, atque ritus sui figura et similitudo fuerunt Agni Dei, qui immolandus erat, id est Christi. Sicut enim per agnum illum de manu angeli qui corpora occidebat servati sunt fideles Domini, ita et per Christum credentes in se, de diabolo, qui animas damnabat erant redimendi, et fuit Agnus ille quasi annuntians illum qui venturus erat post se.
 
 
-[0663A] {#pl.157.0663a}
+[663A] {#pl.157.663a}
 MOYSES. De agno quidem quod placet respondisti, sed praedictos ritus agni quomodo poteris applicare ad Christum, quem vocas Agnum Dei?
 PETRUS. Nam, sicut agnus ille die mensis decima tolli praeceptus est, et usque in quartam decimam conservari (Exod. XII) , sic et die mensis decima, die scilicet lunae, de observando Christo consilium acceperunt doctores vestri (Joan. XI) . Die siquidem Dominica praecedenti Hierusalem, ut ibi Phase celebraret, Christus venit, quem cum laetitia et pompa magna et honore plebs tota suscepit, unde doctorum invidia ac malevolentia major crevit, et de ipso observando atque occidendo die crastina alter cum altero consilium coepit (Matth. XXI; Joan. XII; Marc. XI; Luc. XIX) . Illud autem consilium usque in quartam decimam diem tectum et celatum fuit. Et sicut agnus ille masculus esse, ac juvenis esse praeceptus est, ac sine infirmitate omni, ita Christus et masculus, et juvenis, et omni infirmitate, id est peccato carens fuit (I Petr. II) . Quod autem hostia illa de ove vel capra accipi praecepta est, et non de vacca, licet de animalibus illis vacca sit de quibus fieri sacrificium in lege praeceptum fuit, propter hoc factum est quod ovis vel capra cum capitur non repugnat sicut vacca facit. Et signum etiam fuit, quod Christus cum captus est non restitit, nec se ut posset defendit. Quod vero ab omni multitudine filiorum Israel jussus est immolari, cum singulariter de uno praeceptum sit, licet non omnes unum, sed unusquisque per domos et familias suum immolarit, designavit quod omnis Judaeorum multitudo Christum occidit. Licet enim non omnis adfuit, omnis tamen assensum praebuit. Quia vero die quarta decima, et inter duo vespera, videndum est quae sint duo diei vespera. Et unum quidem est, cum sol a medio coeli puncto descendere incipit, alterum vero, cum ante noctem ex toto occidit. Et Christus et die quarta decima et inter duo diei ejusdem vespera id est hora nona ut vosipsi creditis expiravit. Possunt autem et per duo vespera, duae vestrae captivitates intelligi, Babylonis videlicet atque Titi. Et Christus inter duo vespera obiit, quia et post Babylonicam, et ante captivitatem Titi. Nam et quod sanguis agni super utrumque postem et super liminaria domorum in signum, scilicet crucis poni praeceptus est, sanguinem designavit Christi qui super crucem effusus est. Et sicut sanguis illius agni, ut diximus, de morte corporis custodivit fideles Domini, ita et fideles suos de interitu animae, sanguis redemit Jesu Christi (Apoc. I) . Sicut etiam sanguis ille domum nullam, nisi illas in quibus comedebatur conservavit, unde et in illis tantum praeceptus est poni, ita et sanguis Christi qui super crucem effusus est nullum salvat, nisi in quo Agnus Dei comeditur, illum videlicet qui ejusdem corpus comedit Christi. Praeterea quemadmodum agnus nocte jussus est manducari, sic est Christus nocturno tempore captus fuit, ne a populo liberari posset aut defendi. Quemadmodum etiam nec crudus nec aqua coctus, sed assus igni, ita et Christus nec sine judicio, nec tamen justo judicio, sed injusto condemnatus fuit, sicut non omnino cruda, nec bene cocta est caro assa igni. Sed et ob eamdem causam festinanter et cum pane azymo praeceptus est manducari. Sicut enim panis azymus nequaquam donec fermentetur pasta exspectatur fieri, imo festinanter sit, ita et in Christo nullam rectitudinem exspectarunt judicii, imo festinanter condemnatus fuit. Per amaras vero herbas cum quibus praeceptus est agnus ille comedi, designatur quod ex illa damnatione injusta, calamitas et amaritudo venit. Quod autem et totus cum capite et pedibus et intestinis mandatus est coqui, et post comestionem os illius non confringi, insinuat quod nec in occisione membrum Christi aliquod caesum est, imo suspensus cum omnibus membris fuit, nec post occisionem os aliquod ejus computrivit, aut quamlibet aliam dissolutionem sustinuit, imo totus et integer resurrexit. Vides igitur quia sicut praedictum est agnus ille Aegypti, atque ritus sui, figura et similitudo agni Dei fuerunt, id est Christi. Quod si ritum aliquem praetermisimus non explanatum, si attente investiges, similiter poteris applicare ad Christum.
 
 
-[0664C] {#pl.157.0664c}
+[664C] {#pl.157.664c}
 MOYSES. Quoniam, Petre, Phase Aegypti, ut placuit, explanasti, volo dicas, si placet, quare vice altera Phase in deserto praeceptum est fieri (Lev. XXIII; Num. XXVIII) .
 PETRUS. Nulla sane de causa aut utilitate factum est, nisi ob memoriam Phase Aegyptiaci, et ad nuntiandum illud, quo immolandus erat Christus Agnus Dei. Sed et illud Phase semper, quoad vixit, Christus celebravit, tum ut legem compleret Moysi (Matth. V) , tum quia nondum completi essent ritus illi. Postquam vero per mortem suam totum completum est, jam illud Phase fieri necesse ulterius non est, imo Pascha illud quod ab apostolis nostris ordinatum nobis est. Rectum est enim ut diem salvationis animarum quae coli dignior est commutemus pro die salvationis corporum. Nam et veniente majore laetitia, minor recedit, et oriente sole, stellarum claritas aufugit. Sed et memoriam prioris debemus dimittere pro memoria sequentis, sicut et per Jeremiam prophetam Dominus promisit: Ecce dies venient, inquit, dicit Dominus, et non dicetur amplius: Vivit Dominus, qui eduxit filios Israel de terra Aegypti, sed: Vivit Dominus qui eduxit et adduxit filios Israel de terra aquilonis (Jer. XVI) .
 
 
-[0664D] {#pl.157.0664d}
+[664D] {#pl.157.664d}
 MOYSES. Promissio sane ista Christo adveniente complebitur.
 PETRUS. Verum est quod adveniente Christo compleri debuit. Sed cum jam venisse Christum probatum sit, tunc et completa est prophetia quando venit. Quae sic intelligenda est, quia amplius recordari non debemus, quod filios Israel de Aegypto eduxit Dominus, imo de terra aquilonis, id est de inferno, cum per aquilonem intelligatur diabolus, cujus terra et habitatio est infernus, sicut dicit Joel propheta: Et qui ab aquilone est procul faciam a vobis, et expellam eum in terram inviam et desertam, faciem ejus contra mare orientale, et extremum ejus ad mare novissimum, et ascendet fetor ejus, et ascendet putredo ejus, quia superbe egit (Joel. II) . Et ego quidem non curo explanare qualiter per aquilonem diabolum possimus intelligere, nam hoc vestri doctores satis exposuere. Praeterea autem quomodo vos Phase celebrare dicitis, cum nec sacrificium faciatis nec altare, nec sacerdotem, qui illud faciat habeatis? Putatis enim quod propter herbas tantum et azymos, quos manducatis Phase complere possitis? Quin etiam ipsum diem Paschae, quandoque commutatis, et usque in sequentem differtis, quia illud nec die Lunae, nec Mercurii, nec die Veneris unquam celebratis. Quod mihi volo edisseras quare facias.
 
 
-[0665B] {#pl.157.0665b}
+[665B] {#pl.157.665b}
 MOYSES. Nescio aliud, nisi quod nostri doctores sic ordinaverunt illud, et Gamaliel prae omnibus.
 PETRUS. Et nosti quare Gamaliel fecit istud?
 MOYSES. Non.
 PETRUS. Gamaliel quippe vir sanctus et fidelis fuit Christianus (Act. V) . Et quia novit quod die quidem Lunae consilium inierunt Judaei, quo Christus posset condemnari, die autem Mercurii datum fuit argumentum pro traditione Christi, die autem Veneris affixus est cruci, quia, inquam, hoc novit, et diebus illis gaudium aliquod exerceri non voluit, ideo in illis celebrari Phase prohibuit (Exod. XII) , et in sequentem diem differre praecepit. Hoc autem secretum omnibus revelare non voluit.
 
 
-[0665C] {#pl.157.0665c}
+[665C] {#pl.157.665c}
 MOYSES. Postquam Phase festivitatem damnasti, quae caeteras omnes praecedit ac praecellit, et de qua praecipitur, quod qui eam non fecerit peribit, de aliis minoribus frustra jam disputaremus, cum eas posses multo condemnare levius. De jejunio autem decimi diei mensis septimi (Lev. XXIII) mihi postulo responderi, quod ad nostrorum expiationem peccatorum in tantum Dominus praecepit observari, quod eum qui non observaret de generatione sua disperire dixit, et vestri illud postposuerunt apostoli.
 
 
-[0665D] {#pl.157.0665d}
+[665D] {#pl.157.665d}
 PETRUS. Prius volo ut de illo jejunio mihi dicas, utrum ipsum solum alicui ad peccatorum destructionem sufficiat, vel cum illo etiam poenitentia quis indigeat.
 MOYSES. Sane absque poenitentia non potest expiatio esse ulla.
 PETRUS. Item quaero a te vim illius expiationis in quo eam constare, vel in die jejunii, vel in poenitentia asseris?
@@ -1831,7 +1830,7 @@ MOYSES. In utroque.
 PETRUS. Item responde: si quis praetermisso jejunio poenituerit et ita obierit, alius vero jejunando sed non poenitendo mortuus similiter fuerit, uter eorum potius salvari debebit?
 
 
-[0666A] {#pl.157.0666a}
+[666A] {#pl.157.666a}
 MOYSES. Ille procul dubio, qui poenitentiam fecerit.
 PETRUS. Ergo possumus affirmare, vim expiationis illius in poenitentia non in jejunio constare, testante Isaia, et dicente: Nunquid hoc est magis jejunium quod elegi. Dissolve colligationes impietatis, solve fasciculos deprimentes (Isa. LVIII) .
 MOYSES. Quid igitur valet jejunium?
@@ -1841,53 +1840,53 @@ PETRUS. Verum est.
 MOYSES. Quare igitur Deus diem illius jejunii nominatim praecepit? (Lev. XXIII)
 
 
-[0666B] {#pl.157.0666b}
+[666B] {#pl.157.666b}
 PETRUS. Ut in die determinato omnes convenirent, et jejunantes poenitentiam agerent.
 MOYSES. Et quare apostoli vestri hoc totum dimiserunt?
 PETRUS. Quia Christus venit, et totam legem complevit, et quadraginta dies jejunavit (Matth. IV; Luc. IV; Marc. I) , ideo apostoli discipuli scilicet sui quadraginta dies in loco unius praeceperunt, quia magis valet jejunium quadraginta dierum quam unius, et poenitentia quadraginta dierum magis proficit quam unius.
 MOYSES. De jejunio, sicut placuit, respondisti. Sed quid dices de sacrificiis quae de bove, capra et ove Dominus praecepit fieri, quod apostoli vestri praetermiserunt, ac de pane tantum et vino sacrificium fieri praeceperunt.
 
 
-[0666C] {#pl.157.0666c}
+[666C] {#pl.157.666c}
 PETRUS. Omnia sacrificia quae in lege Moysi fieri praecepta et ordinata sunt, nihil nisi figura et significatio sacrificii praecipui quod venturum erat fuerunt, et ut gentes sacrificiis se assuefacerent et per illa agnosceretur quod, sicut ipsa consuetudinaria ista abluunt peccata, ita per maximum sacrificium maximum posset deleri peccatum. Ut autem Christus, Sanctus scilicet sanctorum (Dan. IX) , et praecipuum sacrificium venit, ac pro nostra redemptione immolatus fuit, jam illa antiqua fieri sacrificia necessarium non fuit. Postquam itaque ipse Christus venit, jam illo utimur sacrificio, pane scilicet et vino, quod nobis ordinarunt apostoli, imo Christus ipse dedit (Matth. XXVI; Marc. XIV; Luc. XXII; I Cor. XI) . Et hoc sacrificium simile est sacrificio illi quod in lege Moyses praecipiens, sacrificium toda, id est laudis appellavit (Exod. XXV; Lev. II, VII, XXIV; Num. XXVIII) , et quod de pane tantum et vino in hujus nostri figuram praecepit. Quod et David venturum esse praenoscens, et prae illo caetera omnia contemnens, inquit in psalmo: Nunquid manducabo carnes taurorum, aut sanguinem hircorum potabo. Immola Deo sacrificium laudis (Psal. XLIX) . Per hoc enim insinuavit caetera sacrificia omnia esse postponenda et illud sacrificium quod laudis vocabatur fore faciendum. Et hoc quidem sacrificium nostrum, laudis est. Illud enim faciendo. Deum laudamus de beneficio quod nobis fecit, per filium suum Jesum nos salvando.
 
 
-[0667A] {#pl.157.0667a}
+[667A] {#pl.157.667a}
 MOYSES. Et quid de carnibus illis, dices, quas et in lege Moyses manducari prohibuit (Lev. XI) , et Christus etiam vester non manducavit, apostoli autem non solum eas manducari non prohibuerunt, imo etiam ipsi comederunt?
 PETRUS. Cum omnia quae Deus fecit bona sint, testante Scriptura et dicente: Quia vidit Deus cuncta quae fecerat, et erant valde bona (Gen. I) . Et Noe ac filiis ejus dicat Deus: Omne quod movetur et vivit, erit vobis in cibum, quasi olera virentia tradidi vobis omnia (Gen. IX) , cum et Abraham et Isaac et reliqui patriarchae, omnia quae volebant comederint usque ad Moysen, et Moyses etiam antequam suscepisset legem, cur ergo in lege prohibitae sunt carnes manducari?
 
 
-[0667B] {#pl.157.0667b}
+[667B] {#pl.157.667b}
 MOYSES. Quoniam in mundi exordio quasi silvestres erant adhuc homines et bestiales, nullatenus tam cito possent admoneri ab obediendum praeceptis Dei. Quod Dei comperiens sapientia, nequaquam simul omnia eis voluit dare praecepta, imo paulatim unum dedit Adae, videlicet ne de fructu quem prohibuerat praesumeret comedere (Gen. II) , aliud vero Noe, scilicet carnem cum sanguine non manducare, et homicidium non perpetrare (Gen. IX) , sacrificia autem et circumcisionem praecepit Abrahae (Gen. XVII) . Cum autem Moyses venit, et Deus filios Israel secum adjungere, et ab aliis gentibus discernere voluit, praecepta eis sua praecepit, ut placuit, et carnes immundas ne inquinarentur in illis eis prohibuit, quin et eis inter mundas et immundas, signum discretionis dedit (Lev. XI) .
 
 
-[0667C] {#pl.157.0667c}
+[667C] {#pl.157.667c}
 PETRUS. Et haec immunditia quam de carnibus dixisti, est ipsa corpus, vel res quae accidat corpori?
 MOYSES. Neutrum, imo est res quaedam spiritualis, qua in corpus descendit, nec ei tamen incrementum, vel detrimentum attribuit, sed tale quid prohibet, quod ei nunquam antea prohibitum fuit, et hoc modis quatuor corpori se adjungit, uno quidem, quando corpori adhaeret, ab ipsius creatione, nec ab eo in aeternum secedit, veluti cum de patre et matre haereditarie provenit, ut in porco videmus et aliis carnibus prohibitis. Secundo, cum ei cum quo non fuerat adjungitur, sed postea non separatur, ut in mortuis ac leprosis videtur. Tertio, cum aliqua de causa superveniente corpori adhibetur, et postea alia operis causa sejungitur, sicut illi qui mortuum tangunt immundi sunt, donec cineris conspersione mundi fiant (Num. XIX) . Quarto autem, cum aliqua de causa corpori se adjungit, ac sine opere ullo recedit, ut illi qui morticinium aliquod contrectarint tota die sordidi, sole vero occidente absque purgatione aliqua mundi sunt (Lev. XI) , quia autem carnes illae immundae fuerunt, ideo et a Moyse prohibitae sunt, videlicet ne immundos facerent, qui ea comederent. Sed et ideo ut doctores vestri asserunt, prohibitae fuerunt ne duritiam cordibus inferrent, aut hebetudinem, ne intelligerent.
 
 
-[0668A] {#pl.157.0668a}
+[668A] {#pl.157.668a}
 PETRUS. Haec nempe duo vitia immunditia, scilicet atque duritia, olim corporibus et carnibus accidebant, quando ipsa adhuc generali peccato irretiti erant, et Spiritus sancti plenitudinem non habebant. Ut autem Christus venit, et per baptismum credentium corpora mundificavit, et Spiritus sancti plenitudinem infundit, jam carne aliqua nec sordidari corpus hominis, nec hebetari potuit. Et hoc testantur doctores vestri, qui dixerunt post adventum Christi de incomestibili in comestibilem debebat converti. Haec autem ratio de omnibus immunditiis potest dari. Sed et carnium absolutionem protestatur Moyses esse futuram post adventum Christi, loquens ad populum Israel verba hujusmodi: Quando dilataverit Dominus Deus terminos tuos, sicut locutus est tibi, et volueris vesci carnibus quas desiderat anima tua, locus autem quem elegerit Dominus Deus tuus, ut sit nomen ejus ibi, procul fuerit, occides de armentis et operibus, quae habueris sicut praecepit tibi, et comedes in oppidis tuis ut tibi placet. Sicut caprea comeditur et cervus, ita vesceris eis, et mundus et immundus in commune vescentur (Deut. XII) . Ante adventum quippe Christi termini Israel fuerunt angusti, quia nec totam etiam terram habuerunt, quam eis per Moysen Dominus promisit. Dilatavit autem Dominus terminos Israel post adventum Christi, quando legem per totum mundum praedicaverunt apostoli. Sed et locus quem Dominus elegerat ut esset nomen ejus ibi, jam procul est, quia destructum est antiquum illud templum Domini. Carne igitur omni, munda sit vel immunda, jam quilibet, prout sibi placet, sine ulla transgressione potest vesci. Quod autem, o Moyses, huc usque dixi, utique feci ut tuae satisfacerem voluntati. Si vero aliter me vellem defendere, profecto novam legem dicerem nos habere, et legi Moysi contrariam nullatenus esse. De praeceptis enim Domini contrarium non est alterum alteri, sed quando tempus praecepti unius est completum, aliud, ut sibi placet, dat praeceptum, quemadmodum de praecepto videmus, quod de carnibus comedendis Dominus Noe dedit (Gen. IX) , quia, postquam Moyses venit, et illud praecepti tempus completum fuit, Moysi ipsi jam aliud praeceptum de carnibus, videlicet prohibendis, donavit (Lev. XI) . Cujus iterum tempus, postquam Christo adveniente completum fuit, jam ecce iterum illud antiquum quod Noe datum fuerat praeceptum, de carnium videlicet absolutione, rediit. Et Dominus quidem prophetam esse suscitandum tanquam Moysen, id est Christum, qui novam legem videlicet daret, sicut Moyses, quemadmodum supra diximus, per Moysen ipsum promisit (Deut. XVIII) . Rursus de nova quam venturam esse praevidebat, lege hunc in modum Isaias praecinuit: Erit, inquit, in novissimis diebus praeparatus mons domus Domini, in vertice montium, et elevabitur super colles, et fluent ad eum omnes gentes, et ibunt populi multi et dicent: Venite, ascendamus ad montem Domini, et ad domum Dei Jacob, et docebit nos vias suas, et ambulabimus in semitis ejus, quia de Sion exibit lex, et verbum Domini de Hierusalem (Isa. XI) . Quis est enim, o Moyses, mons iste Domini? Si enim de monte Sion dicere volueris, in quo domus Domini templum videlicet fuit, ratio utique contradicit, quia nec in vertice montium situs est, cum etiam circa eum sint alii colles ipso celsiores, nec quod super colles aliquando elevetur, esse potest. Quid est etiam quod dicit: Ibunt populi multi et dicent: Venite, ascendamus, etc. et docebit nos vias suas et ambulabimus in semitis ejus, quia de Sion exibit lex, etc. Quae enim sunt viae illae Domini, et semitae ejus vel lex, quae de Sion erat egressura, et verbum quod de Hierusalem? Nam neque de lege Moysi, quae omnibus nota est, diceret, hoc docebit nos vias suas, nec lex illa vetus de Sion, imo de monte Horeb exivit, nec de Hierusalem, sed de Sina verbum Domini quod Moyses annuntiavit (Exod. XX; Deut. V) . Sic igitur intelligenda est prophetia. Sancta quidem Ecclesia procul dubio domus est Domini, montibus vero reges et collibus prophetae solent comparari. Mons autem, id est, Rex sanctae Ecclesiae, Christus videlicet, super quem fabricata est Ecclesia ipsa, et in vertice montium praeparatus et super colles est elevatus, quia et super omnes reges et super omnes prophetas sublimatus est et honoratus. Et merito de sancta Ecclesia et Christo dicit propheta: Fluent ad eum, id est ad Christum, omnes gentes, quia de omnibus gentibus crediderunt in eum complures, dicentes: Venite, ascendamus ad montem Domini, id est ad Christum, quem Dominus omnium regem constituit, et ad domum Dei Jacob, id est ad sanctam Ecclesiam, et docebit nos vias suas, id est doctrinam legis suae, et ambulabimus in semitis ejus, id est in observationibus legis ejus, quae nova est, sicut novas vias semitas appellamus. Quod autem sequitur: Quia de Sion exibit lex, et verbum Domini de Hierusalem, insinuat quod lex Christi de Sion, et verbum ejus de Hierusalem egressurum fuit. Nam in Sion super apostolos Spiritus sanctus venit, cujus adventus, legis fundamentum exstitit, atque ab ipso data, ac per ipsum praedicata fuit, et in Hierusalem priusquam alibi, et apostoli, et Christus ipse praedicavit, et inde per totum mundum praedicatio exivit. Patet itaque quia de nova haec lege Isaias prophetavit. Item de nova lege sic loquitur Jeremias: Ecce dies venient, dicit Dominus, et feriam domui Israel et domui Juda foedus novum, non secundum pactum quod pepigi cum patribus eorum, in die qua apprehendi manum eorum, ut educerem eos de terra Aegypti (Jer. XXXI) . Ubi enim in Latino habetur foedus novum, in Hebraico invenies , berith, hadasa, quod interpretatur lex nova, Moyse attestante, qui multis in locis praecepta legis suae berith, appellat. Ipse enim Jeremias quod de nova lege foedus novum dixerit, innuit cum ait: Non secundum pactum quod pepigi cum patribus eorum in die quo apprehendi manum eorum, ut educerem eos de terra Aegypti. Hic namque aperte loquitur de pacto, id est de lege illa quam dedit Dominus Moysi in deserto post egressum Aegypti.
 
 
-[0670A] {#pl.157.0670a}
+[670A] {#pl.157.670a}
 MOYSES. Satis diuque de lege nostra et vestra et alterna alternatione disputavimus, et objectiones meas omnes, prout placuit, persolvisti, et nihil contra te explicare potui. Sed unum quod adhuc quasi in thesauro tibi reservavi, quod cum opposuero te absque defensione confido posse superari, quia non invenies quod contra valeat responderi.
 PETRUS. Et quae est res haec tantae valentiae et vigoris, de qua tibi tantum praesumis, et mihi usque adeo minitaris?
 MOYSES. Tale quid profecto est quod vos contra Deum et omnes prophetas facitis, videlicet quod in nemore arborem quamdam conciditis, et postea artificem lignarium, qui illam secet, sculpat, et in hominis speciem formet, poliat et depingat exquiritis, et imaginem illam in vestris Ecclesiis in celsiori videlicet loco construitis, et adoratis. Unde etiam Isaias ad increpationem et opprobrium vestrum dicit his verbis: Artifex lignarius extendit normam, formavit illud in runcina, fecit imaginem viri quasi speciosum hominem habitantem in domo. Et postea in eadem: Non recogitant in mente sua neque cognoscunt, neque sentiunt ut dicant: Medietatem ejus combussi igni, et coxi super carbones ejus panes, coxi carnes et comedi et de reliquo ejus idolum faciam? Ante truncum ligni procidam? Pars ejus cinis est. Cor insipiens adorat illud et non liberabit animam suam, neque dicet. Forte mendacium est in dextera mea (Isa. XLIV) .
 
 
-[0670B] {#pl.157.0670b}
+[670B] {#pl.157.670b}
 PETRUS. Non est sane res ut putatis. Neque enim idola fabricamus, nec adoramus, imo crucem facimus et ei imaginem hominis superponimus, et per crucem quidem altare, per imaginem sacrificium quod super altare est designamus. Sicut tamen super altare animalia sacrificabant, ita et super crucem immolatus fuit Dei Agnus; et sicut de lapidum reliquiis quibus altare construebant, cura nulla erat quid fieret, ita et de reliquiis crucis vel supra impositae imaginis quid fiat non curamus. Sicut etiam Salomon et alii ante altare procidentes, nequaquam illud, imo Deum solum adorabant. Ita et nos ante crucem genua flectentes, nequaquam crucem illam aut imaginem superpositam, imo Deum Patrem et Filium suum Jesum Christum adoramus.
 
 
-[0670C] {#pl.157.0670c}
+[670C] {#pl.157.670c}
 MOYSES. Ratio utique esset quod dicis, si crucem illam super quam immolatus est Dei Agnus haberetis. Sed nunc adoratis crucem aliam, super quam nunquam fuit Agnus ille immolatus.
 
 
-[0670D] {#pl.157.0670d}
+[670D] {#pl.157.670d}
 PETRUS. Profecto crucem illam ubique habere non possumus, quare nec mirum nec malum est, si cruces alias ad ejus similitudinem faciamus, ut qui illam Christi crucem non viderunt, alias saltem quae ad illius similitudinem factae sunt videant, et sacrificium quod in illa factum est recordentur atque intelligant quemadmodum etiam filii. Sed et filii Ruben altare construxerant trans Jordanem ad similitudinem altaris illius Hiericho, ut filii sui et uxores, qui ascendere non potuerunt illud aspicerent, in testimonium tantum alterius et cognitionem, sicut in libro Josue scriptum poteris invenire (Jos. XXII) .
 
 
-[0671A] {#pl.157.0671a}
+[671A] {#pl.157.671a}
 MOYSES. Multum certe tibi dedit Deus sapientiae, et te plurima illustravit ratione, quod in te Scripturae intelligentia tanta sit, ut te superare nequeam, imo quod contradicam non habeam.
 PETRUS. Hoc procul dubio donum sancti Spiritus baptismi gratia contulit, quae corda nostra ita illuminat, ne falsi aliquid credere praesumamus. Quod si tu quod credimus, ipse etiam crederes, et baptizari te faceres, eamdem Spiritus sancti illuminationem haberes, ut et quae vera sunt agnosceres, et quae falsa respueres. Nunc autem, quoniam super te pietatem habeo, Dei misericordiam imploro, ut Spiritus sui plenitudine te illustret, et finem meliorem quam principium tibi praestet. Amen.

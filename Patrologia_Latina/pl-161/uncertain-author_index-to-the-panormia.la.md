@@ -1,17 +1,17 @@
 ---
-id: pl.161.1299
-sigla: pl.161.index-to-the-panormia
+id: pl.161.1299.la
+work: pl.161.1299
 title: "Index to the Panormia"
-work: "Index to the Panormia"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 161"
+authority-type: father
+edition: "PL 161"
 columns: "161"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1299.xml)"
 status: current
-anchors: "sigla.reference — {#pl.161.colN}"
+anchors: "migne-column — {#pl.161.colN}"
 ---
 
 # Index to the Panormia
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.161.colN}"
 **Author**: Uncertain author  
 **Series**: PL 161  
 **Columns**: 161  
-
 [161] {#pl.161.161}
 Index in Panormiam
 INDEX LOCUPLETISSIMUS IN PANORMIAM SECUNDUM ORDINEM CAPITULORUM ET LIBRORUM DIGESTUS.
@@ -1628,5 +1627,5 @@ Veritatem nonnulli habent in labiis, et in corde non habent, cap. 134, lib. VIII
 Verum loqui parum est nisi etiam in corde ita sit ibidem.
 
 
-[161] {#pl.161.161}
+[161] {#pl.161.161.2}
 This index refers only to the Panormia of Ivo Carnotensis on columns 1041 to 1344.

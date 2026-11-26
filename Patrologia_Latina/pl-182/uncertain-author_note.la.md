@@ -1,17 +1,17 @@
 ---
-id: pl.182.1528
-sigla: pl.182.note
+id: pl.182.1528.la
+work: pl.182.1528
 title: "Note"
-work: "Note"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 182"
+authority-type: father
+edition: "PL 182"
 columns: "182"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1528.xml)"
 status: current
-anchors: "sigla.reference — {#pl.182.colN}"
+anchors: "migne-column — {#pl.182.colN}"
 ---
 
 # Note
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.182.colN}"
 **Author**: Uncertain author  
 **Series**: PL 182  
 **Columns**: 182  
-
 [182] {#pl.182.182}
 Nota
 Additur in editione anni 1719.

@@ -1,17 +1,17 @@
 ---
-id: pl.159.7664
-sigla: pl.159.letters-and-diplomas
+id: pl.159.7664.la
+work: pl.159.7664
 title: "Letters and diplomas"
-work: "Letters and diplomas"
 creator: "Philippus I Franciae"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 159"
+authority-type: father
+edition: "PL 159"
 columns: "159"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7664.xml)"
 status: current
-anchors: "sigla.reference — {#pl.159.colN}"
+anchors: "migne-column — {#pl.159.colN}"
 ---
 
 # Letters and diplomas
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.159.colN}"
 **Author**: Philippus I Franciae  
 **Series**: PL 159  
 **Columns**: 159  
-
 [159] {#pl.159.159}
 Epistolae et diplomata
 PHILIPPI I REGIS EPISTOLAE ET DIPLOMATA.
@@ -32,25 +31,25 @@ Quamvis sanctitatem vestram in multis me exasperasse cognoverim, tamen volo vobi
 ### II. Philippi regis epistola ad eumdem.--Illi monasterium S. Maglorii Parisiensis committit in meliorem statum restituendum. (MABILL. ubi supra, p. 316.)
 
 
-[0839B] {#pl.159.0839b}
+[839B] {#pl.159.839b}
 II. Philippi regis epistola ad eumdem.--Illi monasterium S. Maglorii Parisiensis committit in meliorem statum restituendum. (MABILL. ubi supra, p. 316.)
 
 
-[0839C] {#pl.159.0839c}
+[839C] {#pl.159.839c}
 Notum sit omnibus habere nos capellam dominicam, in honore beati Bartholomaei apostoli et beati Maglorii confessoris constructam, sitam in Parisiorum civitate juxta aulam regiam, quae hactenus a propriis abbatibus non tam gubernata quam desolata videbatur, maxime tempore Haimonis abbatis, per cujus incuriam in tantum annihilata erat primo monastici ordinis religione, dein vero exteriorum depopulatione, ut pauci fratres, qui adhuc ibi remanserant, de rebus ecclesiae, prout monachos decet, sustentari non valerent, et jam pene ad saecularitatem redacti, unusquisque de proprio suo, prout poterat, cum magna necessitate et ordinis transgressione sibi procurabat. De hac ergo desolatione cum supra dicto abbate Haimone rationem ponentes, cum se excusare non posset, et per negligentiam suam omnia haec accidisse cognosceret, assensione ejusdem et supplicatione fratrum loci ipsius habitatorum, admonitione quoque optimatum nostrorum, et suggestione quorumdam religiosorum virorum, hoc consilium salubre reperimus, ut ecclesiam ipsam in manus ordinate et monastice viventium, abbatis, videlicet Bernardi et monachorum Sancti Martini Majoris Monasterii, ad restaurandum traderemus. quod et fecimus pro redemptione animae nostrae, etc.
 
 
-[0840B] {#pl.159.0840b}
+[840B] {#pl.159.840b}
 Actum est hoc Parisius publice in aula regia, coram subscriptis testibus, anno ab Inc. Domini 1093, indict. I, epacta XXVI, X Kal. Martii, regnante Philippo rege, anno ordinationis suae XXXVI.
 (His litteris apposita sunt signa ipsius Philippi regis, Ursionis Silvanectensis episcopi, Hugonis fratris Philippi regis, Widonis dapiferi regis, Adelelmi constabularii regis, Simonis de Nielfo, Goisl ini regis camberlarii, Gauterii camberlarii regis, Willelmi camberlarii reginae, et Harduini camberlarii reginae, et aliorum. Ex monachis huic sanctioni praesentes fuerunt Hilgodus, qui fuit Suessionum episcopus et Andreas frater ejus, Rotbertus Parisiensis prior supra dicti coenobii, et Rotbertus de Castella, qui fuit dapifer supra scripti regis Philippi. Hubertus cancellarius scripsit et subscripsit. )
 
 ### III. Philippi regis epistola ad S. Anselmum Lugduni exulantem--Ut Galliam visitare dignetur.
 
 
-[0840C] {#pl.159.0840c}
+[840C] {#pl.159.840c}
 III. Philippi regis epistola ad S. Anselmum Lugduni exulantem--Ut Galliam visitare dignetur.
 (Vide supra inter epistolas Anselmi, lib. IV, ep. 50, hujus tomi col. 230.)
 
 
-[159] {#pl.159.159}
+[159] {#pl.159.159.2}
 Vide Ivonis epistolam 70, ad Galterium Meldensem episcopum.

@@ -1,25 +1,24 @@
 ---
-id: pl.220.4008
-sigla: pl.220.index-on-the-cult-and-veneration-of-the-deceased
+id: pl.220.4008.la
+work: pl.220.4008
 title: "Index on the cult and veneration of the deceased"
-work: "Index on the cult and veneration of the deceased"
 creator: "The Editors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 220"
-columns: "220–0266"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 220"
+columns: "220–266"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4008.xml)"
 status: current
-anchors: "sigla.reference — {#pl.220.colN}"
+anchors: "migne-column — {#pl.220.colN}"
 ---
 
 # Index on the cult and veneration of the deceased
 
 **Author**: The Editors  
 **Series**: PL 220  
-**Columns**: 220–0266  
-
+**Columns**: 220–266  
 [220] {#pl.220.220}
 Index de cultu et veneratione erga defunctos
 CXXXI. INDEX DE CULTU ET VENER. ERGA DEFUNCTOS. EX HISTORIA, LITURGIA ET MONUMENTIS ECCLESIAE LATINAE TRADITIONEM DEMONSTRANS.
@@ -47,7 +46,7 @@ LITURGIA GALLICANA. --Mortui episcopi cadaver plures per dies venerationi exposi
 S. PAULINUS NOLANUS.--Animam demortui fratris Paulinus commendat precibus SS. Delphini et Amandi, epist., CCXIX, LXI, 220 .--Sepulcra variis S. Scripturae exemplis asserta, epist., LXVIII.--Juxta martyrum corpora sepeliebantur defuncti, Poemat., LXI, 686, 768 .--Sepeliendi mos in ecclesiis, epist. CCIII, LXI, 919 .--Sepulcrum S. Felicis quinque amplissimis basilicis ornatum, LXI, 431 .--Sepulcra SS. Apostolorum et Martyrum Romae quotannis visitat S. Paulinus, epist. XCIII, LXI, 97 , 199 .
 
 
-[0256] {#pl.220.0256}
+[256] {#pl.220.256}
 CASSIODORUS.--Sepulturae cura, LXIX, 31.--Arcae marmoreae in urbe Ravennate ad sepelienda mortuorum corpora, 46 .
 CONSTANTINUS imperator.--Ejus funus, VIII, 89 , 90 .--Missa in apostolorum martyrio celebrata in exsequiis Constantini, 91 .--Decretum ejus ut coemeteria ecclesiis reddantur, 267 .
 CASSIANUS.--Sepulturae ritus apud veteres, XLIX, 995 .
@@ -58,7 +57,7 @@ SYNODUS APUD CARTHAGINEM. --Corporibus defunctorum SS. Eucharistia non detur, et
 S. GREGORIUS MAGNUS.--Romani pontificis corpus quando offertur, nullo tegmine praecipit in concilio Romano, LXXVII, 44 .--Preces pro defunctis apud antiquos Patres possim occurrunt, 464 .--Sepulcrum sibi parandi pia consuetudo, 273 , 332 .--Sepulturae jus in ecclesiis quorum olim fuerit, LXXVII, 253 .--Mos lavandi corpora ante sepulturam, 927 .--Luminaria in sepulturis adhibita, ibid. --Veterum mos mortuos vestitos sepelire, 1290 .--Corpora Christianorum mortua aromatibus condita, LXXVIII, 485 .--Defunctorum corpora lavari solebant ex antiquo more Christianorum, 482 .--Ungebantur et linteo candido involvebantur, 482 , 484 .--Episcopi defuncti vestibus induebantur sacerdotalibus seu pontificalibus, 484 .--Ante Caroli Magni aetatem Missae pro defunctis erant in usu, 572.--Sacrificium pro defunctis offerendum asseritur ex traditione, 289 .--Sepulcrorum violatores quibus poenis leges civiles et canonicae afficiant, 472.--Mos erat olim thesauros mortuis consepeliendi, 484 .--Aetate S. Augustini liberum fuit Christianis infra septi ecclesiarum sepeliri, 486 .--Corpore in ecclesiam delato, antequam terrae mandetur, celebratum Missae sacrificium, juxta antiquum morem, 480 .
 
 
-[0257] {#pl.220.0257}
+[257] {#pl.220.257}
 S. AUGUSTINUS Anglorum apostol.--Ejus sepultura et exsequiae, LXXX, 86 .
 S. ELIGIUS episc.--Pompa funeris ejus, LXXXVII, 568 .
 S. LEODEGARIUS episc. martyr.--Ejus funus, XCVI, 365 .--Sepulturae locus coelitus illustratur, 366 .--Fidelium religio in sacrum corpus: in basilica nova sanctus ille sepelitur, 372 .
@@ -90,7 +89,7 @@ S. STEPHANUS Hungarorum rex.--Sepultura ejus, elevatio corporis et veneratio, CL
 S. BRUNO Carthusian. institutor.--Ejus obitus annuntiatio in epistola encyclica ipsius discipulorum solita pro illius anima suffragia postulantium, CLII, 553
 
 
-[0258] {#pl.220.0258}
+[258] {#pl.220.258}
 S. JOANNES GUALBERTUS.--Ejus sepultura gloriosa, CXLVI, 758 .
 DEODUINUS Leodiens. episc.--Eligit ecclesiam B. Mariae Haiensem pro sepultura, CXLVI, 1443.
 B. LANFRANCUS.--In dedicatione ecclesiae efferuntur corpora mortuorum, CL, 16 .--Mortuus abbas vestibus induitur, CL, a., 46 .--Ecclesiam foris civitatem composuit B. Lanfrancus in qua clericos posuit a quibus morientes et unde sepulturam sibi possent praeparare non habentes et absque pretio susciperentur, suscepti illuc differrentur, delati honeste sepelirentur, 100 .--Ejus epistola ad abbatem E. ut excommunicatam adulteram de coemeterio ejici praecipiat, 545 .
@@ -119,7 +118,7 @@ VENERABILIS GUIBERTUS.--Sepulcra non sunt aperienda nedum confringenda, CLVI, 35
 S. ANSELMUS Cantuar.--Sepultura martyrum in Hibernia, CLIX, 232.
 
 
-[0259] {#pl.220.0259}
+[259] {#pl.220.259}
 S. HILDEGARDIS monialis.--Ob sepulturam cujusdam olim excommunicati Sanctae Hildegardis ecclesia interdicto subjicitur, CXCVII, 61 .--Hujus sanctae sepultura et translatio, 1106 .
 VENERABILIS GERHOHUS.--Obitus et sepultura S. Wintonis, CXCIV, 1434 .
 GAUFRIDUS GROSSUS.--Obitus et sepultura B. Bernardi a Tironio, CLXXII, 1431 .
@@ -155,7 +154,7 @@ S. HIERONYMUS.--Epistol. ad Tyrasium, XXII, 278 .--Licet flere mortuos, 236.--Mo
 S. AUGUSTINUS.--Praeclarum dictum sanctae matris suae Monicae de abjicienda sepulcri sui cura. Preces pro ea et sacrificium Missae, XXXII, 152 .--Quae sit ratio sanctorum corpora sepeliendi, XLI, 27 .--Mortuorum fidelium animae ab Ecclesia non separantur, XL, 558 .--Eos qui de hac vita migrant non amittimus sed praemittimus ad vitam, XXXIV, 318 .--Mortuus sive bonus sive malus dormit, CXI, 1751.--Mortuos unde lugere licet, et hunc luctum quid debeat consolari, XXXVII, 936, 937, 939.--Lugentes consolentur fraterna obsequia, 937.--Mortuorum piorum memoria in communicatione corporis Christi, XXXIX, 674.--Mortuo sepulturae locus per se non prodest, et quatenus prosit, XXXVIII, 596 .--Dum de est sepultura Christianis nihil adimit, 594 .--Mortuos ex funeris pompa et sepulcri ornamentis nihil juvari, XXXVI, 552 , 560 .--Defunctorum animae pietate suorum viventium relevantur, XXXVIII, 283 .--Funeris pompae vivorum sunt qualiacunque solatia, non adjutoria mortuorum, XXXVII, 936.--Haec tamen, utpote in Scripturis inter bona opera deputata, quisque pro viribus praestet. Propter eos qui vivunt fiunt laudes funebres, XXXIV, 1174 .--Defuncti corporis sui redemptionem exspectant, XXXII, 606 .--Defuncti absentes potius dicendi quam mortui, XXXVI. 1897 .
 
 
-[0260] {#pl.220.0260}
+[260] {#pl.220.260}
 S. LEO MAGNUS.--Defunctis remedia vitae collata, LV, 134 .--Sacrificium satisfacit pro defunctis, 135 .--Oblatum ut in coelesti sede gloriosi exsultent, 137 .--Ut eorum animas lux aeterna possideat, 136 .--Et sanctorum societate laetentur, 138 .--Ipsis etiam prodest intercessio sanctorum, 137 .
 S. PETRUS CHRYSOLOGUS.--Cur Christus discipulo non permiserit sepelire mortuos, LII, 65 .--Sermo de filio viduae excitato a mortuis, 487 .--Mortui quomodo mortuos sepeliant, 34 .--Mortui plangendi, non cantandi, 19.
 CASSIODORUS.--Insatiabilis fletus est qui humandis non sinitur corporibus interesse, LXIX, 31.
@@ -178,7 +177,7 @@ B. ALCUINUS.--Pro defunctis fidelibus orare, jejunare, eleemosynas dare, missas 
 S. IVO Carnotens.--De sepultura pauperum et potentum, CLXII, 397 .
 
 
-[0261] {#pl.220.0261}
+[261] {#pl.220.261}
 PETRUS CANTOR.--Defunctorum sola comes est misericordia, CCV, 253 .
 BERNARDUS abbas Fontis Callidi.--Contra hoc quod dicunt Waldenses, defunctis fidelibus non prodesse vivorum eleemosynas, jejunia, missarum solemnia, aliasve orationes, CCIV, 833 .
 ECKBERTUS abbas.--Sermones contra Catharos, et alios haereticos de animabus et cultu mortuorum, CXCV, 55 .
@@ -205,7 +204,7 @@ CASSIANUS.--Pro mortuis oblationes. Collat., II, 5.--Mortuorum anniversarius die
 S. LEO MAGNUS.--Hostiae et oblationes defunctis prosunt, LV, 134 .--Missae pro defunctis, 135 .--Oblatum est sacrificium ut in coelesti sede gloriosi exsultent, 136 .--Cantus in exsequiis defunctorum, ibid. --Triplici lingua, Hebraica, Graeca et Latina, 355 , 368 .
 
 
-[0262] {#pl.220.0262}
+[262] {#pl.220.262}
 S. PAULINUS NOLANUS.--Sepeliendi mos in ecclesiis, LXI, Epist. CCIII, a. 919.--Juxta martyrum corpora, mortui sepeliebantur, Poem. 686, 768.
 PRUDENTIUS AURELIUS.--Defunctorum corpora quo more olim sepulta, LX, 133 .--Sepulcri honos, 354 .
 SYNODUS APUD CARTHAGINEM. --Corporibus defunctorum SS. Eucharistia non detur, et ne mortuos homines baptizari liceat, LXVII, 190 .
@@ -224,7 +223,7 @@ ISIDORUS MERCATOR.--Modus funerandi corpora defunctorum, CXXX, 110 .--Mortuorum 
 REGINO Prumiensis abbas.--Anniversarius dies defuncti, CXXXII, 25 , 107 , 653.--Exsequiae defunctorum quomodo sint agendae, 29 , 606 , 610, 614 .--Mortuorum corpora ad ecclesiam perferenda, 580 .--Mortui non sepeliantur in ecclesia, 79 et sequent.
 
 
-[0263] {#pl.220.0263}
+[263] {#pl.220.263}
 S. BRUNO Herbipolensis.--Lamenta fiunt in funere. Psalm. LXXVII, CXLIII, 69 .
 GERARDUS Camerac. episc.--De sepultura, CXLII, 1295 .
 S. PETRUS DAMIANUS.--Triginta Missarum solemnia pro defunctis, CXLV, 339 .--Mortuorum officium quotidie persolvens, in coeleste regnum introducitur, 604 .--Orationes et suffragia sunt alimenta defunctorum, 350 .--Orationes, oblationes et sacrificia pro defunctis rejicientes qui dicendi, CXLIV, 141 .
@@ -251,7 +250,7 @@ PETRUS PICTAVIENSIS.--De suffragiis mortuorum, CCXI, 1267 .
 GUIBERTUS Gemblacens. abbas.-- Epistol ad abbatem S. Eucharii. Petit ab eo, post obitum suum suffragiorum suorum participationem, CCXI, 1314 .
 
 
-[0264] {#pl.220.0264}
+[264] {#pl.220.264}
 AMALARIUS SYMPHOSIUS.--De exsequiis mortuorum, et de officiis mortuorum, CV, 1238 .--De ordine sepulturae cujuscunque Christiani, 1314 .
 ALANUS DE INSULIS.--Oratio quae fit ab Ecclesia prodest mortuis, CCX, 389 .
 HERICUS Antissiodorens, monach.--Pietas S. Germani erga defunctos, CXXIV, 1164 .
@@ -292,7 +291,7 @@ S. ADVENTIUS Metens. episc.--Ejus epitaphium, CXXI, 1151.
 S. ANSELMUS Cantuar. archiep.--Ejus sepulcrum gloriosum et epitaphium triplex, CLVIII, 141 .
 
 
-[0265] {#pl.220.0265}
+[265] {#pl.220.265}
 S BERNARDUS abbas.--Ejus sepultura, CLXXXV, 943 .--Appendix de sepultura et sepulcro glorioso S. Bernardi, 1663 .--Sépultures du choeur de l' église de Clairvaux, 1765 et seqq.
 SIGEBERTUS Gemblacens. abbas.--Epitaphium S. Anselmi, CLX, 647 .--Epitaphia S. Sigeberti, 650 .--Epitaphium Everardi, CXL, 720 ,
 PETRUS LOMBARDUS.--S. Adjutoris gloriosa sepultura, CXCII, 1352.
@@ -302,7 +301,7 @@ OSBERNUS monach.--Sepultura et sepulcrum gloriosum S. Elphegi, CXLIX, 391 .
 UDALRICUS Cluniacens. monach.--Epitaphium Ainardi abbatis Divensis, CXLIX, 1423.--Epitaphium Mabillae comitissae, ibid.
 
 
-[0266] {#pl.220.0266}
+[266] {#pl.220.266}
 ABAELARDUS (Petrus).--Ejus epitaphium, CLXXVIII, 103 .
 AGNELLUS abbas. Ravennat.--Sepultura et sepulcra quorumdam Pontificum, CVI, 475 .
 PETRUS CANTOR.--Sepulcra sumptuosa mortuis sunt potius in augmentum supplicii quam in remedium, CCV, 228 .

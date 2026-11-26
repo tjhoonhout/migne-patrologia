@@ -1,17 +1,17 @@
 ---
-id: pl.125.5811
-sigla: pl.125.profession-of-faith
+id: pl.125.5811.la
+work: pl.125.5811
 title: "Profession of Faith"
-work: "Profession of Faith"
 creator: "Hincmar of Reims"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 125"
+authority-type: father
+edition: "PL 125"
 columns: "125–1199D"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5811.xml)"
 status: current
-anchors: "sigla.reference — {#pl.125.colN}"
+anchors: "migne-column — {#pl.125.colN}"
 ---
 
 # Profession of Faith
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.125.colN}"
 **Author**: Hincmar of Reims  
 **Series**: PL 125  
 **Columns**: 125–1199D  
-
 [125] {#pl.125.125}
 Professio fidei
 XXIV. HINCMARI PROFESSIO FIDEI Ad pontificem Romanum missa. (Apud Marlot., Hist. metropol. Rhemens., p. 388.)

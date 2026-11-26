@@ -1,17 +1,17 @@
 ---
-id: pg.013.234
-sigla: pg.13.homilies-on-ezekiel
+id: pg.013.234.grc
+work: pg.013.234
 title: "Homilies on Ezekiel"
-work: "Homilies on Ezekiel"
 creator: "Origen"
 language: grc
 original-language: yes
-authority-type: patristic
-volume: "PG 13"
+authority-type: father
+edition: "PG 13"
 columns: "665–763"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Graeca (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pg/234.xml)"
 status: current
-anchors: "sigla.reference — {#pg.13.colN}"
+anchors: "migne-column — {#pg.13.colN}"
 ---
 
 # Homilies on Ezekiel
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pg.13.colN}"
 **Author**: Origen  
 **Series**: PG 13  
 **Columns**: 665–763  
-
 [665] {#pg.13.665}
 ποδῶν ὑμῶν ἔπινον. Ἀλλὰ καὶ μηδεπώποτε νομὴν προφητικὴν ἡμεῖς πατήσωμεν, μηδὲ ὕδωρ νομικὸν ταράξωμεν· ἁμαρτανόντων δέ τινων καὶ περὶ τὴν εὐαγγελικὴν νομὴν, καὶ τὸ ἀποστολικὸν ὕδωρ, ὥστε τῶν εὐαγγελικῶν τινα μὲν πατεῖν, τινὰ δὲ ὡς καλὴν νέμεσθαι νομὴν, καὶ τῶν ἀποστολικῶν ἢ πάντα ἀποκρίνειν ἢ τινα μὲν ἐγκρίνειν, τινὰ δὲ ἀποκρίνειν, ἡμεῖς καὶ τὰ ὅλα Εὐαγγέλια νεμηθῶμεν, καὶ μηδὲν αὐτῶν πατήσωμεν, καὶ πάντα τὰ ἀποστολικὰ πίνοντες, τὸ ὅσον ἐφ' ἡμῖν καθεστηκὸς ὕδωρ, αὐτὰ τηρήσωμεν καὶ μηδὲν τῶν ἐν αὐτοῖς ἀπιστίᾳ ταρασσούσῃ τοὺς οὐκ εἰδότας συνιέναι τῶν λεγομένων ταράξωμεν.
 

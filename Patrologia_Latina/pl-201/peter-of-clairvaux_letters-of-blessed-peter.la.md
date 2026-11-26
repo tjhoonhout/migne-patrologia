@@ -1,17 +1,17 @@
 ---
-id: pl.201.7509
-sigla: pl.201.letters-of-blessed-peter
+id: pl.201.7509.la
+work: pl.201.7509
 title: "Letters of Blessed Peter"
-work: "Letters of Blessed Peter"
 creator: "Peter of Clairvaux"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 201"
+authority-type: father
+edition: "PL 201"
 columns: "201"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7509.xml)"
 status: current
-anchors: "sigla.reference — {#pl.201.colN}"
+anchors: "migne-column — {#pl.201.colN}"
 ---
 
 # Letters of Blessed Peter
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.201.colN}"
 **Author**: Peter of Clairvaux  
 **Series**: PL 201  
 **Columns**: 201  
-
 [201] {#pl.201.201}
 Epistolae B. Petri
 B. PETRI EPISTOLAE.(Dom TISSIER. Bibliotheca Patrum Cisterc., tom. III, pag. 264.)
@@ -176,5 +175,5 @@ XIX. Ad Albanensem et Praenestinum episc.--Rogat, ut eorum malefactores coercean
 Cur eos disjungat vel apex unus in litteris, qui uno junguntur apice dignitatis: vel cur diversitas quaeratur in chartulis, ubi simplex viget unitas charitatis? Duobus ergo vobis scribimus, tanquam uni; quia dum in uno quolibet suscipimus alterum, singularem affectum colimus in pluralitate duorum. Domesticus vobis est Ecclesiae nostrae status, a quibus non peregrinatur affectus. Posita est, ut scitis, inter gentes indomitas, et Gallica fortitudine contumaces; quae dum sua per intemperantiam prodigunt, aliena per violentiam diripiunt et praedantur. Ideoque mediante sollicitudine vestra rescriptum nobis petimus sedis apostolicae prorogari: quo archiepiscopis et episcopis terrae nostrae generalis mandati statuatur auctoritas, ut de malefactoribus nostris plenam nobis justitiam faciant, nec in eos aliqua postmodum absolutio prodeat, si digna satisfactio non praecedat. Cessent a sacri participatione mysterii villae, oppida, civitates, quandiu ibi B. Remigii praeda constiterit; ut proveniat nobis rerum indemnitas amotarum, dum illis interdicitur solemnitas divinorum. Haec interim per vos, et quidem magna deposcimus; in quibus si nobis dilectio vestra responderit, fiet, ut cum oportuerit, majora poscamus.
 
 
-[201] {#pl.201.201}
+[201] {#pl.201.201.2}
 B. Gerardi Igniaci paulo ante occisi. Regem Angliae hic intellige. Henricus abbas tunc creatus est cardinalis. Regem Angliae intellige.

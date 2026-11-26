@@ -1,17 +1,17 @@
 ---
-id: pl.072.519
-sigla: pl.72.life-and-testament
+id: pl.072.519.la
+work: pl.072.519
 title: "Life and testament"
-work: "Life and testament"
 creator: "Aregius of Gap"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 72"
+authority-type: father
+edition: "PL 72"
 columns: "72"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/519.xml)"
 status: current
-anchors: "sigla.reference — {#pl.72.colN}"
+anchors: "migne-column — {#pl.72.colN}"
 ---
 
 # Life and testament
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.72.colN}"
 **Author**: Aregius of Gap  
 **Series**: PL 72  
 **Columns**: 72  
-
 [72] {#pl.72.72}
 Vita et testamentum
 VITA ET TESTAMENTUM.

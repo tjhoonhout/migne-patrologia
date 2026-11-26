@@ -1,17 +1,17 @@
 ---
-id: pl.129.8925
-sigla: pl.129.poem-on-saint-walpurga
+id: pl.129.8925.la
+work: pl.129.8925
 title: "Poem on Saint Walpurga"
-work: "Poem on Saint Walpurga"
 creator: "Wolfhard of Hasenried"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 129"
+authority-type: father
+edition: "PL 129"
 columns: "129"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/8925.xml)"
 status: current
-anchors: "sigla.reference — {#pl.129.colN}"
+anchors: "migne-column — {#pl.129.colN}"
 ---
 
 # Poem on Saint Walpurga
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.129.colN}"
 **Author**: Wolfhard of Hasenried  
 **Series**: PL 129  
 **Columns**: 129  
-
 [129] {#pl.129.129}
 Carmen de S. Walpurge
 CARMEN DE SANCTA WALPURGE AUCTORE WOLFHARDO, (Apud Canisium, Lectiones antiq., tom. II.)

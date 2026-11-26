@@ -1,17 +1,17 @@
 ---
-id: pl.160.406
-sigla: pl.160.miracles-of-benedict-from-the-history-by-andrew-the-monk
+id: pl.160.406.la
+work: pl.160.406
 title: "Miracles of Benedict from the History by Andrew the Monk"
-work: "Miracles of Benedict from the History by Andrew the Monk"
 creator: "Andreas Fontis Ebraldi"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 160"
+authority-type: father
+edition: "PL 160"
 columns: "160–1239"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/406.xml)"
 status: current
-anchors: "sigla.reference — {#pl.160.colN}"
+anchors: "migne-column — {#pl.160.colN}"
 ---
 
 # Miracles of Benedict from the History by Andrew the Monk
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.160.colN}"
 **Author**: Andreas Fontis Ebraldi  
 **Series**: PL 160  
 **Columns**: 160–1239  
-
 [160] {#pl.160.160}
 Miracula Benedicti ex Andreae monachi historia
 MIRACULA S. BENEDICTI EX ANDREAE MONACHI HISTORIA METRICE A RODULFO TORTARIO EDITA.(BOLLAND. Acta SS., Mart. die 21, ex ms. reginae Sueciae.)

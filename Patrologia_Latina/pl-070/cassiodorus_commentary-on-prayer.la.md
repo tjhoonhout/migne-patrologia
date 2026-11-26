@@ -1,17 +1,17 @@
 ---
-id: pl.070.3500
-sigla: pl.70.commentary-on-prayer
+id: pl.070.3500.la
+work: pl.070.3500
 title: "Commentary on Prayer"
-work: "Commentary on Prayer"
 creator: "Cassiodorus"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 70"
+authority-type: father
+edition: "PL 70"
 columns: "70–1240B"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3500.xml)"
 status: current
-anchors: "sigla.reference — {#pl.70.colN}"
+anchors: "migne-column — {#pl.70.colN}"
 ---
 
 # Commentary on Prayer
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.70.colN}"
 **Author**: Cassiodorus  
 **Series**: PL 70  
 **Columns**: 70–1240B  
-
 [70] {#pl.70.70}
 Commentarium de oratione
 COMMENTARIUM DE ORATIONE ET DE OCTO PARTIBUS ORATIONIS, M. AURELIO CASSIODORO ATTRIBUTUM

@@ -1,25 +1,24 @@
 ---
-id: pl.065.1542
-sigla: pl.65.notice-on-pope-boniface-ii
+id: pl.065.1542.la
+work: pl.065.1542
 title: "Notice on Pope Boniface II"
-work: "Notice on Pope Boniface II"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 65"
-columns: "65–0029C"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 65"
+columns: "65–29C"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1542.xml)"
 status: current
-anchors: "sigla.reference — {#pl.65.colN}"
+anchors: "migne-column — {#pl.65.colN}"
 ---
 
 # Notice on Pope Boniface II
 
 **Author**: Uncertain author  
 **Series**: PL 65  
-**Columns**: 65–0029C  
-
+**Columns**: 65–29C  
 [65] {#pl.65.65}
 Notitia
 NOTITIA.(Ex libro pontificali.)
@@ -27,9 +26,9 @@ NOTITIA.(Ex libro pontificali.)
 Vide not. * col. 9.
 
 
-[0029B] {#pl.65.0029b}
+[29B] {#pl.65.29b}
 Bonifacius ] Post interregnum triduanum in basilica Julii anno Domini 530 (529 melius), qui est quartus Justiniani, et secundus Athalarici regis Italiae, Bonifacius II genere Gothus, creatus est pontifex 15 die Octobris. Contra eum in schismate electus est in basilica Constantiniana Dioscorus ille quem Hormisda pontifex una cum Germano et Joanne episcopis, aliisve presbyteris et diaconis ad Justinianum imperatorem Constantinopolim ablegavit, quique de simoniae labe infamatus injusta sententia condemnatus fuit. Causam schismatis dedisse videtur rex Athalaricus, qui dum fortasse exemplo antecessoris sui pontificem designaret ac praesentaret, ex clero alios sibi suffragantes, alios adversantes habuit. Accidit autem singulari Dei beneficio, ut schismatico cita morte praevento schisma exstinctum fuerit.
 
 
-[0029C] {#pl.65.0029c}
+[29C] {#pl.65.29c}
 Initio pontificatus Bonifacii Belisarius dux militum imperialium cum exercitu suo a Persis in discrimen adductus est, cum quatuor annis feliciter contra eos pugnasset. Gentes maritimas, quarum subsidium contra Persas implorarat, ex idololatris Christianas reddidit. Procopius de Bello Pers. libro I. Theodorico Francorum regi Theodobertus filius Theodorici, et Clodovei nepos successit. Ex Procop. et Gregor. Turonensi. Baron anno 530, n. 49. De Bonifacio scribit Ado in martyrologio, quod ecclesiam S. Michaelis archangeli nomine constructam in summitate circi dicaverit.[SEV. BINIUS.] Sedit annos duos dies 26] Verius anno (Errat hic Binius) uno et duobus diebus. Nam cum fateatur hic ipsum 17 Octobris anno post consulatum Lampadii, qui est Christi 531, defunctum esse, constetque iis quae supra initio harum adnotationum dixi, et ipsum 15 Octobris, anno Domini 530, pontificem esse creatum, non nisi uno anno et duobus diebus pontificem fuisse oportuit. [SEV. BINIUS.] Ms. cod. Luc. 490, Justini. Idem cod., XXVIII. Ipsis diebus Bonifacius, etc.] Post obitum Dioscori, Bonifacius nimio zelo commotus eumdem Dioscorum, tanquam simoniae crimine pollutum, anathematis sententia condemnavit: et ad evitandum deinceps futuri schismatis periculum, convocata synodo, Vigilium diaconum successorem sibi designavit. Quae cum post semotos affectus sacris canonibus adversari cognovisset, secundo congregato concilio, res a se perperam gestas plane irritavit, factumque erroneum peracta poenitentia expiavit. Successores Bonifacii, Agapetus et Silverius, res in hac synodo gestas confirmarunt.[SEV. BINIUS.] Damnans Dioscorum ] Ob causam pecuniariam, Dioscorum velut simoniacum a Bonifacio condemnatum fuisse, aperte scribitur in epistola Justiniani imperatoris ad Joannem papam scripta, et ad Vigilium data, qua sic ait: Dioscorus, cum nihil in fidem peccasset, tamen solum propter ecclesiasticum ordinem, post mortem ab eadem Ecclesia Romana anathematizatus est. Si igitur nihil in fidem peccantes episcopi, propter solum ecclesiasticum ordinem, et propter causam pecuniariam anathemati et post mortem subjiciuntur, quanto magis Theodorum, etc. Dioscorum, injusta sententia condemnatum, Agapetus absolvit, ut patet apud Anastasium in Vita ejusdem Agapeti. [SEV. BINIUS.] Hic congregavit synodum ] Cum Gothorum reges impie sibi usurpassent Romani pontificis electionem, ad ejusmodi praesumptam et vi usurpatam licentiam ex Gothorum manibus extorquendam Bonifacius Ecclesiae consultum esse judicavit, ut nullo relicto sedis vacantis loco, successorem sibi eligeret. Quod licet speciem quamdam justitiae prae se ferret, postea tamen ab omnibus est reprobatum. [SEV. BINIUS.] Idem cod., fecit constitutum cum chyrographis sacerdotum, et jusjurandum ante confessionem apostoli Petri in diaconum Vigilium constituit Eodene tempore. Eodem tempore facta iterum synodo ] Secundam synodum Romanam intelligit, qua acta prioris concilii rescidit et irritavit. [SEV. BINIUS.] Eodem tempore venit relatio ] Praeerat his temporibus Carthaginensi Ecclesiae Reparatus episcopus. [SEV. BINIUS.] Idem cod., consulatu. Cessavit episcopatus menses 2 dies 15] Ex hoc mensium et dierum numero dicendum foret Joannem successorem Bonifacii creatum esse pontificem ipsis calendis Januarii, secundo anno post consulatum Lampadii et Orestis, quem primo anno post dictorum consulatum Bonifacio subrogatum fuisse non tantum ipse sibi contrarius fatetur Anastasius, sed etiam inscriptio in titulo Eudoxiae, quae est in ecclesia S. Petri ad Vincula, idem manifeste indicat. Vide Baron. an. 531, n. 8. [SEV. BINIUS.]

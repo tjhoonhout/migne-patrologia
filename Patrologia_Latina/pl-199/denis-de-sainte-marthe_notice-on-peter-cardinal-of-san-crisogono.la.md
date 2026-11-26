@@ -1,17 +1,17 @@
 ---
-id: pl.199.8133
-sigla: pl.199.notice-on-peter-cardinal-of-san-crisogono
+id: pl.199.8133.la
+work: pl.199.8133
 title: "Notice on Peter, Cardinal of San Crisogono"
-work: "Notice on Peter, Cardinal of San Crisogono"
 creator: "Denis de Sainte-Marthe"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 199"
+authority-type: father
+edition: "PL 199"
 columns: "199"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/8133.xml)"
 status: current
-anchors: "sigla.reference — {#pl.199.colN}"
+anchors: "migne-column — {#pl.199.colN}"
 ---
 
 # Notice on Peter, Cardinal of San Crisogono
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.199.colN}"
 **Author**: Denis de Sainte-Marthe  
 **Series**: PL 199  
 **Columns**: 199  
-
 [199] {#pl.199.199}
 Notitia
 NOTITIA EX GALLIA CHRISTIANA(Tom. VIII, col. 1616, in Episcopis Meldensibus)

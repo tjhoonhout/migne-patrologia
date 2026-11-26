@@ -1,17 +1,17 @@
 ---
-id: pg.067.1672
-sigla: pg.67.variant-readings-for-sozomen
+id: pg.067.1672.grc
+work: pg.067.1672
 title: "Variant Readings for Sozomen"
-work: "Variant Readings for Sozomen"
 creator: "Sozomen"
 language: grc
 original-language: yes
-authority-type: patristic
-volume: "PG 67"
+authority-type: father
+edition: "PG 67"
 columns: "1671–1675"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Graeca (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pg/1672.xml)"
 status: current
-anchors: "sigla.reference — {#pg.67.colN}"
+anchors: "migne-column — {#pg.67.colN}"
 ---
 
 # Variant Readings for Sozomen
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pg.67.colN}"
 **Author**: Sozomen  
 **Series**: PG 67  
 **Columns**: 1671–1675  
-
 [1671] {#pg.67.1671}
 
 ### VARIAE LECTIONES.

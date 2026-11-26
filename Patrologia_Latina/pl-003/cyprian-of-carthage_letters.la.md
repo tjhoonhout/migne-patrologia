@@ -1,114 +1,113 @@
 ---
-id: pl.003.3761
-sigla: pl.3.letters
+id: pl.003.3761.la
+work: pl.003.3761
 title: "Letters"
-work: "Letters"
 creator: "Cyprian of Carthage"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 3"
-columns: "3–0998A"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 3"
+columns: "3–998A"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3761.xml)"
 status: current
-anchors: "sigla.reference — {#pl.3.colN}"
+anchors: "migne-column — {#pl.3.colN}"
 ---
 
 # Letters
 
 **Author**: Cyprian of Carthage  
 **Series**: PL 3  
-**Columns**: 3–0998A  
-
+**Columns**: 3–998A  
 [3] {#pl.3.3}
 Epistolae
 EPISTOLAE QUAE AD S. STEPHANUM I PAPAM ATTINENT. EPISTOLA S. CYPRIANI CARTHAGINENSIS EPISCOPI AD STEPHANUM PAPAM.(Erasm., III, 13; Pamel. Rigalt. Baluz., LXVII; Paris., LXVI; Oxon. Lips., LXVIII; Coustant. Epist. Rom. Pontif., t. I, col. 211.)
 ARGUMENTUM.-- Ut litteris ad episcopos Galliarum missis curet, ne Marcianus Arelatensis episcopus, Novatiano addictus, necdum se abstentum esse amplius glorietur; simulque operam det, aliis litteris in Provinciam et ad plebem Arelatensem scriptis, alium episcopum ejus loco subrogari.
 
 
-[0990B] {#pl.3.0990b}
+[990B] {#pl.3.990b}
 CYPRIANUS STEPHANO FRATRI SALUTEM.
 2 I. Faustinus collega noster, Lugduni consistens, frater charissime, semel atque iterum mihi scripsit, significans ea, quae etiam 3 vobis scio utique nuntiata tam ab eo quam a caeteris coepiscopis nostris in eadem provincia constitutis, quod Marcianus Arelate consistens Novatiano se conjunxerit, et a catholicae Ecclesiae unitate atque a corporis nostri et sacerdotum consensione discesserit 4 , tenens haereticae praesumptionis durissimam pravitatem; ut servis Dei poenitentibus 5 et dolentibus, et Ecclesiam lacrymis et gemitu et dolore pulsantibus, divinae pietatis et lenitatis paternae solatia et subsidia claudantur, nec ad fovenda vulnera admittantur vulnerati, sed sine spe pacis et communicationis relicti, ad luporum rapinam et praedam diaboli projiciantur. Cui rei nostrum est consulere et subvenire, frater charissime, qui divinam clementiam cogitantes, et gubernandae Ecclesiae libram tenentes, sic censuram vigoris peccatoribus exhibemus, ut tamen lapsis erigendis, et curandis vulneratis, bonitatis et misericordiae divinae medicinam non denegemus.
 
 
-[0992A] {#pl.3.0992a}
+[992A] {#pl.3.992a}
 6 II. Quapropter facere te oportet plenissimas litteras ad coepiscopos nostros in Galliis 7 constitutos, ne ultra Marcianum pervicacem et superbum, et divinae pietatis ac fraternae salutis inimicum, collegio nostro insultare patiantur, quod necdum a nobis videatur abstentus, qui jam pridem jactat et praedicat 8 , quod Novatiano studens et ejus pervicaciam sequens, a communicatione se nostra 9 segregaverit: cum Novatianus ipse, quem sequitur, olim abstentus et hostis Ecclesiae judicatus sit; et cum ad nos in Africam legatos misisset, optans ad communionem nostram admitti, hinc a concilio plurimorum sacerdotum, qui praesentes cramus sententiam retulerit, se foris 10 esse coepisse, nec posse a quoquam nostrum sibi communicari, qui episcopo Cornelio in catholica Ecclesia de Dei judicio, et cleri ac plebis suffragio ordinato, profanum altare erigere, et adulteram cathedram collocare, et sacrilega contra verum sacerdotem sacrificia offerre tentaverit. Proinde si resipiscere, et ad sanae mentis consilium redire vellet, ageret poenitentiam, et ad Ecclesiam supplex rediret. Quam vanum est, frater charissime, ut Novatiano nuper retuso, et refutato, et per totum orbem a sacerdotibus Dei abstento, nunc adulatores adhuc nobis patiamur illudere et de majestate ac dignitate Ecclesiae judicare.
 
 
-[0994A] {#pl.3.0994a}
+[994A] {#pl.3.994a}
 11 III. Dirigantur in Provinciam et ad plebem Arelate consistentem a te litterae, quibus abstento Marciano alius in locum ejus substituatur, et grex Christi, qui in hodiernum ab illo dissipatus et vulneratus contemnitur, colligatur. Sufficiat, multos illic ex fratribus nostris annis istis superioribus, excessisse sine pace; vel caeteris subveniatur qui supersunt, et diebus 12 ac noctibus ingemiscunt, et divinam ac paternam misericordiam deprecantes, solatium nostrae opitulationis exposcunt. Idcirco enim, frater charissime, copiosum corpus est sacerdotum, concordiae mutuae glutino atque unitatis vinculo copulatum, ut si quis ex collegio nostro haeresim facere, et gregem Christi lacerare et vastare tentaverit, subveniant caeteri, et quasi pastores utiles 13 et misericordes, oves dominicas in gregem colligant. Quid enim si in mari portus aliquis, munitionibus suis ruptis infestus, et periculosus esse navibus 14 coeperit; nonne navigantes ad alios proximos portus naves suas dirigunt, ubi sit tutus et salutaris introitus et statio secura? aut si in via stabulum aliquod obsideri et teneri a latronibus coeperit, ut quisquis ingressus fuerit, insidiantium illic infestatione capiatur; nonne commeantes, hac opinione comperta, stabula alia in itinere appetunt tutiora, ubi sint fida hospitia et receptacula commeantibus tuta? Quod nunc esse apud nos debet, frater charissime, ut fratres nostros, qui vitatis Marciani scopulis petunt Ecclesiae portus salutares, suspiciamus ad nos prompta et benigna humanitate, et stabulum commeantibus praebeamus tale quale est in Evangelio, quo a latronibus sauciati et vulnerati suscipi et foveri et tutari ab stabulario possint (Lucae X) .
 
 
-[0995B] {#pl.3.0995b}
+[995B] {#pl.3.995b}
 15 IV. Quae est enim major aut melior cura praepositorum 16 , quam diligenti sollicitudine et medela salubri fovendis et conservandis ovibus providere? cum Dominus loquatur et dicat: Quod infirmatum est non confortastis, et quod male habuit non corroborastis, et quod contribulatum est non consolidastis, et quod erravit non revocastis, et quod periit non inquisistis: et dispersae sunt oves meae, eo quod non sint pastores; et factae sunt in comesturam omnibus bestiis agri et non fuit qui inquireret, neque qui revocaret. Propterea haec dicit Dominus: Ecce ego super pastores, et inquiram oves meas de manibus eorum et avertam eos ut non pascant oves meas: et jam non pascent eas, et extraham eas de ore eorum, et pascam eas cum judicio (Ezech. XXXIV, 4) . Cum ergo pastoribus talibus, per quos Dominicae oves negliguntur et pereunt, sic Dominus comminetur; quid nos aliud facere oportet, frater charissime, quam colligendis et refovendis Christi ovibus exhibere diligentiam plenam, et curandis lapsorum vulneribus paternae pietatis adhibere medicinam, quando Dominus in Evangelio moneat et dicat: Non est opus sanis medicus, sed male habentibus (Matth. IX, 12) ? Nam et si pastores multi sumus, unum tamen gregem pascimus, et oves universas, quas Christus sanguine suo et passione quaesivit, colligere et fovere debemus, nec pati supplices et dolentes fratres nostros crudeliter despici, et superba quorumdam praesumptione calcari, cum scriptum sit: Ille autem, qui contumax est, vir sui jactans, nihil omnino perficiet: qui dilatavit tamquam inferi animam suam (Habacuc II, V) : et ejusmodi homines Dominus in Evanglio suo culpet et damnet dicens: Vos estis qui justificatis vos in conspectu hominum. Deus autem dignoscit corda vestra: quoniam quod excelsum est in hominibus, execratio est in conspectu Dei (Lucae XVI, 15) . Execrabiles et detestabiles dicit esse qui sibi placeant, qui tumidi et inflati aliquid sibi arroganter assumant. Ex quibus cum Marcianus esse coeperit, et se Novatiano conjungens, adversarius misericordiae et pietatis exstiterit; sententiam non dicat, sed accipiat: nec sic agat quasi ipse judicaverit de collegio sacerdotum, quando ipse sit ab universis sacerdotibus judicatus.
 
 
-[0996C] {#pl.3.0996c}
+[996C] {#pl.3.996c}
 17 V. Servandus est enim antecessorum nostrorum beatorum martyrum Cornelii et Lucii honor gloriosus: quorum memoriam cum nos honoremus, multo magis tu, frater charissime, honorificare et servare gravitate et auctoritate tua debes, qui vicarius et successor eorum 18 factus es. Illi enim pleni Spiritu Dei, et in glorioso martyrio constituti, dandam esse lapsis pacem censuerunt, et Poenitentia acta fructum communicationis et pacis negandum non esse litteris suis signaverunt; quam rem omnes omnino ubique censuimus. Neque enim poterat esse apud nos sensus diversus, in quibus unus esset spiritus 19 : et ideo manifestum est eum Spiritus sancti veritatem cum caeteris non tenere, quem videmus diversa sentire. Significa plane nobis quis in locum Marciani Arelate fuerit substitutus, ut sciamus ad quem fratres nostros dirigere et cui scribere debeamus. Opto te, frater charissime, semper bene valere.
 
 
-[0989C] {#pl.3.0989c}
+[989C] {#pl.3.989c}
 EPISTOLA.--Clarissimus editor Oxoniensis, tametsi veteres Cypriani codices circiter viginti a se evolutos dicit, in nullum incidisse se fatetur, qui epistolam hanc contineret. Verum hoc etiam aliis, quarum fidem nemo in dubium vocavit, contigisse non tacet. Ipsius judicio Augustinum in lib. V (leg. VI) de Bapt. cont. Donat. c. 15, ubi epistolae Cypriani ad Stephanum meminit, omnino hanc respexisse dicendum est. Porro Augustinus loco citato Crescentis a Cirta sententiam profert, dicentis: In tanto coetu sanctissimorum consacerdotum lectis litteris Cypriani dilectissimi nostri ad Jubaianum, itemque ad Stephanum. Ac subinde subjicit: Aliquis forsitan quaerat, quid de hac B. Cypriani epistola ad Stephanum dixerit, cujus in hac sententia commemoratio facta est, cum in exordio concilii non sit commemorata, credo quia non putatum est necessarium. Cur vero necessarium non putet, mox ita explicat: Nam prorsus ad quaestionem praesentem non pertinet; et magis miror cur eam iste (Crescens a Cirta) commemorare voluerit, quam cur in exordio concilii commemoratio ejus praetermissa sit. Ac demum addit: Prorsus enim illa epistola de Baptismo apud haereticos vel schismaticos dato, unde nunc agimus, nihil habet. Quod sane in hanc epistolam prorsus convenit, non in sequentem, de qua Crescentem loqui Augustinus ne suspicabatur quidem: quia nihil antea de illa vel viderat quidquam, vel audierat. Et quidem cum duae tantum notae sint Cypriani ad Stephanum epistolae, ista nimirum, quae re ipsa de Baptismo apud haereticos vel schismaticos dato nihil prorsus habet, et sequens, quae tota de hac re est; consequens videtur, ut haec prima sola Augustino nota, sequens ignota fuerit. Si autem Cypriani de Baptismo haereticorum tam celebris epistola in Augustini libro tum deerat, quid mirum si tanto post tempore pluribus in codicibus haec desit. Nempe litterae quoddam est scripti genus, quod diversis temporibus varia in loca emissum vix in unum valeat colligi, et ob tenuitatem antiquariorum diligentiam facile fugiat. Unde rarum est veteres nancisci codices, qui omnes omnino scriptoris ejusdem epistolas exhibeant, et saepe accidit, ut nonnullae in perpaucis asserventur. Non sunt tamen pauci, qui hanc asservant. Exstat enim in Fossatensi, Corbeiensi, Fuxensi, nunc Colbertino, Veronensi, Turonensi, scil. S. Martini, S. Petri Monasteriensis, Victorino et Cambronensi. Praeterea stili ejus cum caeteris summa consensio, ut etiam Nic. Rigaltius atque Oxoniensis editor observarunt, et verborum ac sententiarum Cypriano familiarium usus de vero ejus parente dubitare nos non sinit. Hinc moveri nullus debet conjecturis, quibus Johannes Launoius epistolam tot momentis fultam Cypriano abjudicare nititur. Inde potius clarissimi hujus viri opinio, qua Trophimum Atelatensi ecclesiae Stephani temporibus praefuisse censet, corrigenda est. Certe anno 450, adeoque longe ante Gregorium Turonensem, cujus in primis auctoritate nititur Launoius, episcopi Provinciae ad Leonem papam scribentes, Trophimum a B. Petro Arelaten missum esse pro certo habebant; eorumque opinioni Zosimus papa epist. 1 et 5 favet. Ad tempus quod attinet, si ab initiis pontificatus Stephani ita removeatur haec epistola, ut ante exortam de Baptismo haereticorum controversiam ponatur, reliqua quae objiciuntur adversus illius sinceritatem, facile solventur. In mss. Corbeiensi et Colbertino inscribitur, De Marciano Arelatense, qui et haereticos recepit. Non displiceret, qui Novatiani haeresim suscepit. [COUSTANT.] -- Quae etiam vobis. Edit. Oxon. quae jam vobis: renitentibus mss. Corb. Colb. Veron., etc., necnon edit. Pamel. et Manut. Iis, qui malum aliquod sanari ardenti studio cupiunt, semper tarda videntur remedia; sed is cujus est mederi, saepe cogitur differre vel prae occupationum multitudine, vel ut tempus opportunum exspectet. Non temere igitur hic segnitiae arguendus Stephanus, quem forte etiam tempora minus pacata Marcianum e sede sua dejicere non sinebant. [COUSTANT.]-- Quae etiam. Non admonerem me istic posuisse etiam pro jam, quae est editio Rigaltii, nisi putassem occurendum esse criminationi quorumdam qui possent existimare me ita scripsisse prurigine contradicendi, a qua valde alienus sum. Feci ergo, quia mihi constat omnes libros veteres et omnes editiones Rigaltiana antiquiores praeferre hanc lectionem. Quare assequi non possum cur Angli, quibus illa veterum editionum consensio nota erat, qui sciebant praeterea codicem Veronensem eam lectionem habere, maluerint sequi errorem Rigaltianae editionis, qui potuit accidisse vitio typographi, quam bonam scripturam veterum editionum. [BALUZ.]
 
 
-[0991C] {#pl.3.0991c}
+[991C] {#pl.3.991c}
 I.-- In eadem provincia. Id est in eadem provincia in qua Faustinus erat episcopus, in Narbonensi nimirum solida, quae tum complectebatur etiam Lugdunensem et Viennensem. Ammianus Marcellinus, lib. XV: Regebantur autem Galliae omnes, potestate in partes divisa quatuor, quarum Narbonensis una Viennensem intra se continebat et Lugdunensem. Hinc quoque sumi conjectura potest Lugdunum pertinuisse ad provinciam Narbonensem quod cum ea civitas condita est, uti jusserat senatus Romanus, condita est pro iis qui Vienna ab Allobrogibus expulsi erant. Viennam porro Dio Cassius, lib. XLVI, scribit fuisse provinciae Narbonensis oppidum. Itaque urbs nova vicina Viennae contributa haud dubie est ei provinciae in qua sita erat Vienna, praesertim cum ea condita sit pro Viennensibus expulsis qui consederant eo loco ubi nunc Lugdunum est. Mirum itaque videri non debet Faustinum fuisse sollicitum de statu ecclesiae quae sita erat in ea provincia in qua ipse episcopus erat. Perseverasse diu hunc ordinem ut Lugdunum censeretur esse in provincia Narbonensi solida hinc quoque colligi posse videtur quod Eucherius episcopus Lugdunensis interfuit concilio quod Hilarius Arelatensis, qui tum duarum Narbonensium metropolitanus erat, ut fidem faciunt etiam epistolae papae Zosimi, celebravit apud Arausicam cum episcopis civitatum solidae Narbonensis, in quo concilio delegata cura est Hilario, utpote metropolitano eorum episcoporum qui ei conventui intererant, uti episcopos qui defuerant commoneret ne deinceps detrectarent adesse in synodis, ut patet ex canone 29, ejusdem concilii. Itaque male scripsi in notis ad Agobardum Marcianum non fuisse episcopum in eadem provincia in qua Faustinus erat episcopus. [BALUZ.]
 
 
-[0992B] {#pl.3.0992b}
+[992B] {#pl.3.992b}
 Marcianus. Vetus auctor altercationis Synagogae et Ecclesiae, c. 20, Marcianum quemdam memorat inter veteres haereticos. Sed non puto eum respexisse ad Arelatensem. Legendum esse Marcionem probant veteres editiones epistolae ad Jubaianum, in quibus scriptum est, maxime cum in eodem animadverterim etiam Marciani fieri mentionem. Pro quo certum est reponi debere Marcionis, ut habent posteriores editiones. Et tamen cujusdam Marciani veteris haeretici mentionem facit Eusebius l. VI, c. 12. [BALUZ.]
 Ecclesiae unitate. --Corb. ms. veritate; et mox, sacerdotis confessione, ubi in vulgatis, sacerdotii consensione. Magis placet cum Corb. sacerdotum consensione; maxime cum infra legamus: Copiosum corpus est sacerdotum; et inferius, de collegio sacerdotum, non sacerdotii. [COUSTANT.]
 
 
-[0992C] {#pl.3.0992c}
+[992C] {#pl.3.992c}
 Ecclesiae unitate. Hanc lectionem, quae bona est, non inveni nisi in editionibus Manutii et Morellii, in codice Fuxensi et in Carnotensi. Reliqui libri veteres et veteres editiones habent veritate. [BALUZ.] Oxon. editor habet eamdem lectionem, nulla varietate al.
 Discesserit. Ita idem liber Fuxensis et editio Manutii. Codex Corbeiensis, Remboltus, et Erasmus praeferunt disjunxerit. Deest autem utraque lectio in duobus antiquis exemplaribus et in editione Spirensi. In codice Turonensi legitur se diviserit. Ut vel hinc appareat non posse constitui certam lectionem. [BALUZ.]
 Haereticae praesumptionis durissimam pravitatem. Hic proprie stringit in Novatianos, qui lapsorum poenitentiam respuebant. Quae secta, sive disciplina, solam duritiem continebat. Proptereaque homines istos epistola proxime sequente durissimos dicet. Haec vero forma loquendi clarissime testatur ejusdem esse auctoris utramque epistolam. Sed et ista quae hic passim occurrunt, Marcianum pervicacem et superbum, fraternae salutis inimicum, et, fratres nostros crudeliter despici, et Marcianus pietatis et misericordiae adversarius, ab Cypriani manu et genio proculdubio sunt. Ipse Epist. LVII, sub finem, Novatiani disciplinam ait esse duritiam humanae crudelitatis.
 
 
-[0992D] {#pl.3.0992d}
+[992D] {#pl.3.992d}
 Poenitentibus. Hanc vocem non inveni nisi in editione Manutii et in libro Fuxensi. Puto autem illam non pertinere ad hunc locum. Melius, ut arbitror, reliqui codices, quamvis mendosi in hoc loco, servis Dei pro eo dolentibus. Quo etiam modo scriptum est ab Erasmo. In codice Corbeiensi et in Turonensi legitur facientibus pro dolentibus, manifesto errore, nisi legatur satisfacientibus. Sane versiculus positus sub hoc vocabulo in Corbeiensi indicare videtur esse delendum. [BALUZ.] Iterum edit. Oxon. cum eo consentientem neglexit. Baluz. [EDD.]
 Peccatoribus. Codex Fuxensis, peccatoribus increpandis exhibemus. Ubi puto vocem increpandis esse ex glossemate. [BALUZ.] Quae etiam Ver. Man. Disjunxerit Corb. Remb. Erasm. Se diviserit Tur. Dolentibus Ecclesiam lacrymis Ver. Man.
 
 
-[0993B] {#pl.3.0993b}
+[993B] {#pl.3.993b}
 II.-- Plenissimas litteras. Non quae rerum capita summatim perstringunt, et breves dicuntur; sed quae quaestionis totius de lapsis, statum accurate tractant. Ita in Honorii et Theod. lege de Naviculariis per Africam, opponuntur; per libellum aditio, et plenaria interpellatio. [COUSTANT.]
 Qui jampridem. Haec et sequentia usque ad hostis Ecclesiae judicatus non exstare in codice Corbeiensi notat Rigaltius. Ego miror ejus indiligentiam in hoc loco, cum certum sit ea omnia exstare in codice Corbeiensi. [BALUZ.]
 Legatos misisset. Maximum scilicet, Augendum, Longinum et Machaeum, quos primum Afri a communicatione sua cohibendos censuerunt, uti Epist. I, ad Cornelium n. I. testatur Cyprianus, quique paulo post, Cornelio, Epist. V, teste. Carthagine pulsi sunt. Unde concilium, quod hic memoratur, ante anni 251 exitum habitum fuisse colligimus. Primam illam Novatiani legationem ad Afros brevi altera secuta est, de qua Cornelius, Epist. V, Cyprianum monet. [COUSTANT.]
 
 
-[0993C] {#pl.3.0993c}
+[993C] {#pl.3.993c}
 A concilio plurimorum sacerdotum. De his Euseb. l. VI, c. 43, agit: synodum sexaginta Episcoporum fuisse scribens. Et ex Cornelii litteris ad Fabium Antiochenum postquam meminit τῆς Ρωμιαων συνοδου, illis subjungit, τὰ δόξαντα πᾶσι τοῖς κατὰ τὴν Ἰταλίαν καὶ Ἀφρικὴν καὶ τὰς αὐτόθε χώρας [FELL.]
 Adulteram cathedram. Novatianus supra ep. II ad Cornelium, n 1, adulterum et contrarium caput nuncupatur, quippe qui, ut loquitur Cyprianus sub finem ep. LII ad Antonianum, episcopo in Ecclesia a sexdecim episcopis facto, adulter atque extraneus episcopus fieri a desertoribus per ambitum nititur. [COUSTANT.]
 Novatiano nuper retuso. Ante triennium, quando missi in Africam, ut Epistola XLI, dicitur, a Novatiano Maximus presbyter, et Augendus diaconus, et Macheus quidam et Longinus. [FELL.]
 
 
-[0993D] {#pl.3.0993d}
+[993D] {#pl.3.993d}
 Per totum orbem. Istud maxime dicere licuit postquam contigit quod de totius Orientis ad unitatem regressi concordia Dionysius Alexandrinus in ep. III subsequente scribit. [FELL.]
 Adulatores. Fautores Novatiani, sequaces, asseclas, qualis erat Marcianus. [RIGALT.] In Gallia Ver. Jactat et praedicat, hostis Corb. Se sancta Ver. Se foras Baluz.
 III.-- Dirigantur in provinciam. Vere adnotatum est a Cicero e omnem conjecturam ingeniis hominum in contrarias partes saepe deduci. Liberae enim sunt, ut alibi ait idem Cicero, cogitationes nostrae, et quae volunt sic intuemur, ut ea cernimus quae videmus. Quod istic evenit. Pamelius enim hinc collegit licuisse jam olim episcopis Romanis episcopos justis de causis excommunicare, immo destituere, et novos in eorum loco substituere. Quam consequentiam secutus esse videtur cardinalis Perronius in pagina 99 suae replicae adversus regem magnae Britanniae. Baronius ista paulo magnificentius disseruit, aiens ex his Cypriani verbis cerni tum ab ipso Cypriano tum ab aliis episcopis cognitam fuisse Romani Pontificis autoritatem, dum in eo suam quinque et in communicatione caeteri omnes episcopi suam ipsorum potestatem limitibus coactatam intellexere, quandoquidem Gallicani episcopi haud tantum virum aut facultatis in se esse cognoscerent ut hominibus invisum haereticum hominem, quod adeo optarent, deponerent, et alium in ejus locum subrogarent, sed tum illi tum Cyprianus ad id peragendum Romani episcopi appellarent auctoritatem, qua Marcianus episcopus Novatianus deponeretur a sede et alius catholicus in ejus locum subrogaretur antistes. Contra adversarii nostri invenisse se putant in his Cypriani verbis quamdam aequalitatem inter episcopum Romanum et Carthaginensem, quia sicut Roma, sic et Carthago, sic tamen ut Roma pro sui magnitudine praecedere debeat Carthaginem, neque agnoscere Cyprianum in papa Stephano jus et auctoritatem deponendi Marcianum, sed tantum facultatem declarandi illum esse deponendum. Verum Marca ait hanc responsionem esse futilem, uti re vera est, conceptis enim verbis Cyprianum exigere a Stephano ut suis litteris Marcianum damnet atque adeo alium substituendum decernat. Atque ut videas, lector, quam diversa sint hominum judicia, quamque diversae sint eorum cogitationes et opiniones, cum Marca ex his Cypriani verbis collegisset magnum jam tum fuisse Romani pontificis auctoritatem, iis contra in perniciem suam abuti Romanenses eaque jugulum ipsorum petere censuit editionis Anglicanae auctor illustrissimus episcopus Oxoniensis, scribens ex iis contrario sensu elici posse Romanum episcopum fuisse subjectum Carthaginensi, quandoquidem is Stephanum papam jubet dirigere litteras in provinciam ut, abstento Marciano, alius in locum ejus substituatur, adeoque nihil fecisse censendus sit Stephanus quam quod jussus erat a Cypriano. Sic enim nos explicamus quae heic valde obscure et intricate scripta sunt nec vere ab episcopo protestante. Quamvis enim unus sit episcopatus cujus pars a singulis in solidum tenetur, quamvis caeteri episcopi subvenire debeant, si quis ex eorum collegio haeresim facere et gregem Christi lacerare et vastare tentaverit; ut ait in hac epistola Cyprianus, inde tamen non sequitur Romanum episcopum praecipuas partes ejusmodi rerum pro suo primatu non sustinuisse. Cur enim Stephanum rogat Cyprianus, ut Gallos episcopos plenissimis litteris ad deponendum Marcianum et alium ei substituendum excitet, nisi quia sciebat defensionem canonum Romano episcopo praecipue commissam esse? [BALUZ.]
 
 
-[0994D] {#pl.3.0994d}
+[994D] {#pl.3.994d}
 Annis istis superioribus. Haec loquendi ratio Marcianum non ab uno tantum anno Novatiani haeresi addictum fuisse indicat. Sed ut eum ante duos superiores hanc sectari coepisse sentiamus, nihil cogit. Cum autem Novatiani schisma mense Junio anni 251 nondum exortum ponatur, sequitur ut Marcianus Novatiani haeresi non longe post initia ejus adhaeserit. [COUSTANT.]
 
 
-[0995D] {#pl.3.0995d}
+[995D] {#pl.3.995d}
 Glutino. Quidam libri veteres et antiquae editiones habent glutine. Sic etiam legebat Venericus episcopus Vercellensis in libro de Unitate Ecclesiae. Utraque lectio bona est. Atque ob eam causam mutare noluimus.[BALUZ.]
 Obsideri et teneri. In vulgatis, si edit. Oxon. excipias, obtineri et teneri: mera tautologia. Ex ms. Corb. in edit. Oxon restitutum est obsideri et teneri. In Colb. legimus obtineri et obsideri. [COUSTANT.]
 Vitatis. Aliter Baluz. Jactati. Ita nos reposuimus pro eo quod Manutius et alii post eum ediderunt vitatis. Emendationem nostram confirmant veteres editiones et quatuor libri veteres. [BALUZ.] Supersuntque et diebus Oxon. Qua pastores utiles Ver. Navigantibus Ver.
 IV.-- Refovendis. Manut. reponendis. Pamel. revocandis: quod deinde retentum. Concinnius mss. Colb. Corb. etc. refovendis. Sic infra, Oves universas . . . colligere et fovere debemus. [COUSTANT.].-- Refovendis. Ita habent omnes editiones Pameliana antiquiores. Pamelius igitur mutavit et auctoritatem libri Camberonensis secutus scripsit revocandis, aiens se hanc lectionem praeferre excusis omnibus, in quibus ait legi reponendis. In quo lapsus haud dubie memoriae fuit in Pamelio. Nam omnes excusi veteres habent refovendis, eamque etiam lectionem exhibent sex exemplaria vetera. Ut minime dubitari possit quin haec sit vera lectio. Codex Fuxensis habet reformandis. Lectionem porro quam nos revocavimus confirmant ea quae mox sequuntur, oves universas quas Christus sanguine suo et passione quaesivit colligere et fovere. [BALUZ.]
 
 
-[0996D] {#pl.3.0996d}
+[996D] {#pl.3.996d}
 Perficiet. Codex Colb. cum Corb. proficiet. Supra tamen Ep. XI, ad Cornel. n. 3, exstat perficiet. [COUST.]
 Exsecratio. Idem codex Fuxensis, execrabile. Quam lectionem confirmare videntur sequentia, execrabiles et detestabiles dicit esse. [BALUZ.] Major pastorum Ver. Fux.
 V.-- Vicarius. Ita passim vocatur Romanus pontifex ab antiquis scriptoribus ecclesiasticis, et ipsi quoque Romani pontifices se vocarunt vicarios apostolorum Petri et Pauli et vicarios apostolicae Sedis. Vide notas nostras ad Agobardum, pag. 115, et ad Lupum Ferrariensem, pag. 425, et tom. II Capitularium, pag. 1283. [BALUZ.]
 
 
-[0997A] {#pl.3.0997a}
+[997A] {#pl.3.997a}
 Neque poterat sensus diversus. Et tamen postea diversus inter Cyprianum et Stephanum sensus fuit in causa Baptismi haereticorum. Hieronymus in Epistola ad Ctesiphontem adversus Pelagianos: Nec fieri potest ut diversus sit eorum exitus quorum est una sententia. Cicero in II Philippica: Te miror, Antoni, eorum exitum non pertimescere quorum facta imitere. [BALUZ.]
 
 
-[0998A] {#pl.3.0998a}
+[998A] {#pl.3.998a}
 Marciani. Hunc et communione privatum et a sede sua dejectum fuisse colligitur e veteribus Arelatensis ecclesiae diptychis a Mabillonio nostro Annal. tom. III, pag. 432, editis. In his certe nomen ejus, non secus atque Saturnini Arianorum antesignani, cujus fraude ac nequitia Hilarius Pictavensis episcopus in exilium actus est, minime comparet. [COUSTANT.] Successor eis Ver. Unus est Spiritus Ver.

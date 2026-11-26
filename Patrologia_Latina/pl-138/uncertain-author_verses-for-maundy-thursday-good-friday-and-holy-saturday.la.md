@@ -1,17 +1,17 @@
 ---
-id: pl.138.1976
-sigla: pl.138.verses-for-maundy-thursday-good-friday-and-holy-saturday
+id: pl.138.1976.la
+work: pl.138.1976
 title: "Verses for Maundy Thursday, Good Friday, and Holy Saturday"
-work: "Verses for Maundy Thursday, Good Friday, and Holy Saturday"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 138"
+authority-type: father
+edition: "PL 138"
 columns: "138–1078D"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1976.xml)"
 status: current
-anchors: "sigla.reference — {#pl.138.colN}"
+anchors: "migne-column — {#pl.138.colN}"
 ---
 
 # Verses for Maundy Thursday, Good Friday, and Holy Saturday
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.138.colN}"
 **Author**: Uncertain author  
 **Series**: PL 138  
 **Columns**: 138–1078D  
-
 [138] {#pl.138.138}
 Versus in coena Domini et Parasceve, et Sabbato Sancto
 VERSUS IN COENA DOMINI ET PARASCEVE, ET SABBATO SANCTO.(Ex cod. bibl. Vindob. th . 685, saec. X.)
@@ -188,7 +187,7 @@ Ant. Clementissime exaudi Domine populum tuum. Alleluia. Ps. Deus misereatur nos
 Ant. Cum esset desponsata mater Jesu Maria Joseph antequam convenirent inventa est in utero habens, quod enim in ea natum est de Spiritu sancto est. Alleluia.
 
 
-[138] {#pl.138.138}
+[138] {#pl.138.138.2}
 Versus sequentes itemque Flavii ad mandatum et proximi in Parasceve habentur cum notis musicis.
 
 

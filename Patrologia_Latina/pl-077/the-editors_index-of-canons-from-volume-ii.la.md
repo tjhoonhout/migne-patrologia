@@ -1,17 +1,17 @@
 ---
-id: pl.077.3969
-sigla: pl.77.index-of-canons-from-volume-ii
+id: pl.077.3969.la
+work: pl.077.3969
 title: "Index of canons from volume II"
-work: "Index of canons from volume II"
 creator: "The Editors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 77"
+authority-type: father
+edition: "PL 77"
 columns: "77–1464"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3969.xml)"
 status: current
-anchors: "sigla.reference — {#pl.77.colN}"
+anchors: "migne-column — {#pl.77.colN}"
 ---
 
 # Index of canons from volume II
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.77.colN}"
 **Author**: The Editors  
 **Series**: PL 77  
 **Columns**: 77–1464  
-
 [77] {#pl.77.77}
 Index canonum ex tomo II
 INDEX CANONUM Qui ex secundo tomo ( tertio hujus editionis ) Operum S. Gregorii desumpti sunt. Numeri hujus indicis respondent crassioribus textui praesentis LXXVII tomi insertis.

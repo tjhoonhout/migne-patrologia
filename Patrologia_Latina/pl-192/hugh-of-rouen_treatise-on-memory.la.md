@@ -1,17 +1,17 @@
 ---
-id: pl.192.5923
-sigla: pl.192.treatise-on-memory
+id: pl.192.5923.la
+work: pl.192.5923
 title: "Treatise on Memory"
-work: "Treatise on Memory"
 creator: "Hugh of Rouen"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 192"
+authority-type: father
+edition: "PL 192"
 columns: "192–1322D"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5923.xml)"
 status: current
-anchors: "sigla.reference — {#pl.192.colN}"
+anchors: "migne-column — {#pl.192.colN}"
 ---
 
 # Treatise on Memory
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.192.colN}"
 **Author**: Hugh of Rouen  
 **Series**: PL 192  
 **Columns**: 192–1322D  
-
 [192] {#pl.192.192}
 Tractatus de memoria
 HUGONIS ARCHIEPISCOPI ROTHOMAGENSIS TRACTATUS DE MEMORIA COMPLECTENS TRES LIBROS IN LAUDEM MEMORIAE.(Ex manuscripto codice reginae Sueciae eruit Mabillonius; edidit MARTEN. Ampl. collect. tom. IX, pag. 1186.)

@@ -1,17 +1,17 @@
 ---
-id: pl.204.5398
-sigla: pl.204.itinerary-of-the-grandmontine-brothers
+id: pl.204.5398.la
+work: pl.204.5398
 title: "Itinerary of the Grandmontine brothers"
-work: "Itinerary of the Grandmontine brothers"
 creator: "Guillelmus Dandina"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 204"
+authority-type: father
+edition: "PL 204"
 columns: "204–1233"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5398.xml)"
 status: current
-anchors: "sigla.reference — {#pl.204.colN}"
+anchors: "migne-column — {#pl.204.colN}"
 ---
 
 # Itinerary of the Grandmontine brothers
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.204.colN}"
 **Author**: Guillelmus Dandina  
 **Series**: PL 204  
 **Columns**: 204–1233  
-
 [204] {#pl.204.204}
 Itinerarium fratrum Grandimontensium
 ITINERARIUM FRATRUM GRANDIMONTENSIUM, Sive translatio reliquiarum sanctarum septem virginum sociarum sanctae Ursulae e dioecesi Coloniensi in ecclesiam Grandimontis.( Mémoires de la Société des Antiquaires de l' Ouest, t. XVIII, p. 547.)
@@ -106,7 +105,7 @@ PHILIPPUS, Dei gratia, sanctae Ecclesiae coloniae humilis minister, venerabilibu
 Fratres vestros latores praesentium cum litteris vestris libenter et cum cordis alacritate suscepimus tanquam in vobis et in ordine vestro spem firmam et fiduciam magnam ponentes; ut nos qui in hujus saeculi fluctibus navigamus facientes in hoc mari magno operationes multas, vestrarum suffragiis orationum, gubernatore Patre misericordiarum, ad portum salutis clementer perducamur; ut sic per Mariae vigilantiam Marthae administratio adjuvetur. In foedus autem et pactum firmae familiaritatis et dilectionis inter nos et vos ad invicem servandae, petitioni vestrae libentissime acquievimus, fraterne partientes vobis thesaurum Ecclesiae nostrae, et quod vix alicui imperatorum vel regum fecissemus, vestrae charitati cum prona voluntate impendimus, assignantes vobis reliquiarum sacratissimarum pulchram et honestam portionem: in remunerationem itaque nostrae devotionis rependatis nobis vestrarum orationum participationem, et in plenam fraternitatem vestram nos recipiatis, ut operum bonorum et orationum vestrarum consortes et participes fieri mereamur; et nos hoc a vestra dilectione pro gratissimo munere et super aurum et topazion pretiosum acceptabimus. 6
 
 
-[204] {#pl.204.204}
+[204] {#pl.204.204.2}
 Selon la conjecture de M. le baron de Roizin, il s' agirait ici de l' abbaye de Sieburg, fondation bénédictine du XIe siècle. Domnus Geraldus Itherii in speculo Grandimontensi.-- Mss. du f. de la Garde, 1590. Nota quod V Nonas Octobris debeat fieri in Grandimonte anniversarium pro fratribus nostris de Colonia in die Sancti Gerconis. Mss. du f. de la Garde. La rivière du Rinch (Rhin) Mss. du f. de la Garde. La Celle de Bronzeau, monastère de l' ordre de Grandmont, situé sur la paroisse de Saint-Léger-Magnareix (Haute-Vienne). [TEXIER.] Itinerarium superius transcriptum ex tribus manuscriptis codicibus bibliothecae Grandimontensis, collatum cum iis fuit per me infra scriptum, reverendissimi domini D. abbatis, ac totius ordinis Grandimontensis praepositi generalis secretarium, cum quibus concordat. In cujus rei fidem subscripsit ipse reverendissimus, Grandimonte die decima sexta Maii, anno Domini millesimo sexcentesimo secundo.
 
 

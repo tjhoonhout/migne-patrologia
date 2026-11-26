@@ -1,17 +1,17 @@
 ---
-id: pl.086.1897
-sigla: pl.86.proper-of-the-saints-sanctorale
+id: pl.086.1897.la
+work: pl.086.1897
 title: "Proper of the Saints (Sanctorale)"
-work: "Proper of the Saints (Sanctorale)"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 86"
+authority-type: father
+edition: "PL 86"
 columns: "86–1314D"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1897.xml)"
 status: current
-anchors: "sigla.reference — {#pl.86.colN}"
+anchors: "migne-column — {#pl.86.colN}"
 ---
 
 # Proper of the Saints (Sanctorale)
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.86.colN}"
 **Author**: Uncertain author  
 **Series**: PL 86  
 **Columns**: 86–1314D  
-
 [86] {#pl.86.86}
 Sanctorale
 INCIPIT SANCTORALE.

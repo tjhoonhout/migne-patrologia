@@ -1,17 +1,17 @@
 ---
-id: pl.061.8718
-sigla: pl.61.epistle
+id: pl.061.8718.la
+work: pl.061.8718
 title: "Epistle"
-work: "Epistle"
 creator: "Victorinus (sive Claudius Marius Victor)"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 61"
+authority-type: father
+edition: "PL 61"
 columns: "61"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/8718.xml)"
 status: current
-anchors: "sigla.reference — {#pl.61.colN}"
+anchors: "migne-column — {#pl.61.colN}"
 ---
 
 # Epistle
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.61.colN}"
 **Author**: Victorinus (sive Claudius Marius Victor)  
 **Series**: PL 61  
 **Columns**: 61  
-
 [61] {#pl.61.61}
 Epistola
 CLAUDII MARII VICTORIS DE PERVERSIS SUAE AETATIS MORIBUS EPISTOLA AD SALMONEM ABBATEM.

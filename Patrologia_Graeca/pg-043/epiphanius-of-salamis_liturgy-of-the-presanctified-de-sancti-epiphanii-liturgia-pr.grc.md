@@ -1,17 +1,17 @@
 ---
-id: pg.043.560
-sigla: pg.43.liturgy-of-the-presanctified-de-sancti-epiphanii-liturgia-pr
+id: pg.043.560.grc
+work: pg.043.560
 title: "Liturgy of the Presanctified (De Sancti Epiphanii Liturgia Praesanctificatorum)"
-work: "Liturgy of the Presanctified (De Sancti Epiphanii Liturgia Praesanctificatorum)"
 creator: "Epiphanius of Salamis"
 language: grc
 original-language: yes
-authority-type: patristic
-volume: "PG 43"
+authority-type: father
+edition: "PG 43"
 columns: "533–537"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Graeca (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pg/560.xml)"
 status: current
-anchors: "sigla.reference — {#pg.43.colN}"
+anchors: "migne-column — {#pg.43.colN}"
 ---
 
 # Liturgy of the Presanctified (De Sancti Epiphanii Liturgia Praesanctificatorum)
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pg.43.colN}"
 **Author**: Epiphanius of Salamis  
 **Series**: PG 43  
 **Columns**: 533–537  
-
 [533] {#pg.43.533}
 ἀνθρώπου εἰ ἔστιν εἰς θάνατον, ἀποστρέφει ἀπὸ τοῦ νοσοῦντος τὸ πρόσωπον αὐτοῦ ὁ χαράδριος· ἐὰν δὲ ἡ νόσος πρὸς ζωήν ἐστιν, ἀτενίζει τὸν νοσοῦντα ὁ χαράδριος, καὶ ὁ νοσῶν τὸν αὐτόν.
 
@@ -28,21 +27,17 @@ anchors: "sigla.reference — {#pg.43.colN}"
 ### Ἑρμηνεία.
 Οὕτως ὁ Κύριος ἡμῶν Χριστὸς ὁλόλευκός ἐστι, μηδεμίαν μελανίαν τοῦ κόσμου ἔχων, ὃς μὲν ἀπὸ τῶν ἀπολουμένων πρόσοψιν ἑαυτοῦ ἀποτρέπει, ὃς δὲ τῶν ἁγίων εἰς τὸ πρόσωπον βλέπει. Ἄγε, ἐρεῖς μοι, ὅτι χαράδριος ἀκάθαρτός ἐστι, καὶ πῶς φέρεται εἰς πρόσωπον τοῦ Χριστοῦ; Ἀκάθαρτος δέ ἐστι καὶ ὁ ὄφις, καὶ ἐμαρτύρησεν αὐτὸν ὁ Χριστὸς λέγων· Καθὼς ὕψωσε Μωσῆς τὸν ὄφιν ἐν τῇ ἐρήμῳ, οὕτως ὑψωθῆναι δεῖ τὸν Υἱὸν τοῦ ἀνθρώπου.
 
-### CAP. XXIV.
-De pico.
+### CAP. XXIV. De pico.
 
-### ΚΕΦ. ΚΔʹ.
-Περὶ τοῦ δενδροκόλοπος.
+### ΚΕΦ. ΚΔʹ. Περὶ τοῦ δενδροκόλοπος.
 Ὁ δενδροκόλωψ ὄρνεόν ἐστι ποικίλον, καθάπερ καὶ ὁ διάβολος ποικίλος ἐστί. Πορεύεται δὲ ὁ δενδροκόλωψ διὰ τῶν τοῦ δρυμοῦ ὑλῶν, καὶ τῷ προμυκτῆρι παίει, καὶ τοῖς ὠσὶν ἀκροᾶται· καὶ εἰ μὲν ἔστι κωφὸν καὶ ἀκάρδιον τὸ δένδρον, ἐκκόπτει καὶ ἐς αὐτὸ εἰσέρχεται· εἰ δὲ ὁλοκάρδιόν ἐστιν, ἐκφεύγει, ἐκεῖθεν ἀπερχόμενος εἰς ἕτερον δένδρον.
 
 ### Ἑρμηνεία.
 Οὕτως ὅτε διάβολος διὰ δρυμοῦ πορεύεται, τουτέστι, διὰ τῆς τῶν ἀνθρώπων φύσεως, καὶ ἐπὶ τοῖς δένδροις καθέζεται, ἤγουν τοῖς ἀνθρώποις, μεταβάλλων τὰς καρδίας αὐτῶν εἰς τὴν ἀκαθαρσίαν, παίει καὶ τῷ ὠτὶ ἀκούει. Καὶ ἢν μὲν ὁ ἄνθρωπος κωφός τε καὶ ἀκάρδιός ἐστιν, ἐν αὐτῷ εἰσερχόμενος νεοσσεύει· ἢν δὲ ὁλοκάρδιος, ταχέως ἐκφεύγει, καὶ εἰς ἑτέρους ἐπανακάμπτει.
 
-### CAP. XXV.
-De ciconia.
+### CAP. XXV. De ciconia.
 
-### ΚΕΦ. ΚΕʹ.
-Περὶ τοῦ πελαργοῦ.
+### ΚΕΦ. ΚΕʹ. Περὶ τοῦ πελαργοῦ.
 Ἔστι δὲ ὁ πελαργὸς ἁγνότατον ὄρνεον· οὔτε γὰρ ὁ ἄῤῥην τὴν θήλειαν θεληγύτροις πρὸς τὴν ὀχείαν ἐκκαλεῖ, οὐδὲ βίᾳ συνάπτεται. Τὸ γὰρ ὄρνεον τοῦτο τὸν πατέρα καὶ τὴν μητέρα αὐτοῦ εὐσεβείᾳ θαυμασίᾳ γηροβοσκεῖ.
 
 ### Ἑρμηνεία.

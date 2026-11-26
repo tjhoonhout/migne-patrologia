@@ -1,17 +1,17 @@
 ---
-id: pl.139.8297
-sigla: pl.139.letters-and-diplomas
+id: pl.139.8297.la
+work: pl.139.8297
 title: "Letters and diplomas"
-work: "Letters and diplomas"
 creator: "Sergius IV"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 139"
+authority-type: father
+edition: "PL 139"
 columns: "139–1528D"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/8297.xml)"
 status: current
-anchors: "sigla.reference — {#pl.139.colN}"
+anchors: "migne-column — {#pl.139.colN}"
 ---
 
 # Letters and diplomas
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.139.colN}"
 **Author**: Sergius IV  
 **Series**: PL 139  
 **Columns**: 139–1528D  
-
 [139] {#pl.139.139}
 Epistolae et diplomata
 SERGII IV PAPAE EPISTOLAE ET DIPLOMATA.

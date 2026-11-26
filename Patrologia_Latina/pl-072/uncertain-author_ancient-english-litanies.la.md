@@ -1,25 +1,24 @@
 ---
-id: pl.072.1978
-sigla: pl.72.ancient-english-litanies
+id: pl.072.1978.la
+work: pl.072.1978
 title: "Ancient English Litanies"
-work: "Ancient English Litanies"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 72"
-columns: "72–0629"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 72"
+columns: "72–629"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1978.xml)"
 status: current
-anchors: "sigla.reference — {#pl.72.colN}"
+anchors: "migne-column — {#pl.72.colN}"
 ---
 
 # Ancient English Litanies
 
 **Author**: Uncertain author  
 **Series**: PL 72  
-**Columns**: 72–0629  
-
+**Columns**: 72–629  
 [72] {#pl.72.72}
 Veteres litaniae Anglicanae
 VETERES LITANIAE ANGLICANAE.
@@ -29,11 +28,11 @@ MABILONII MONITUM IN SEQUENTES LITANIAS.
 Veteres hasce Litanias, quae una cum libro Psalmorum in membraneo Codice Remigianae apud Rhemos Bibliothecae continentur, Anglicanas dicere non vereor, non solum ob veteris Codicis characteres semisaxonicos, et nomina sanctorum plurimum Britannica seu Anglicana: sed maxime propter aliam obsecrationem, quae adhibetur sub finem litaniarum: Ut Deus clerum et plebem Anglorum conservare dignetur.
 
 
-[0623] {#pl.72.0623}
+[623] {#pl.72.623}
 Earum antiquitatem probat in primis vetustas Remigiani Codicis ab annis prope nongentis exarati. Deinde sanctorum aetas, quorum suffragia postulantur; ex quibus nullus est medio saeculo VII inferior. Ad haec, quod multi sancti apud Anglos, sub finem saeculi VII et initium saeculi VIII maxime celebres, in ipsis Litaniis omittuntur, scilicet Cuthbertus, Wilfridus, Aidanus, Aldhelmus, Ethildrita, ut taceam Mellitum, Laurentium, Paulinum, Columbanum, Biscopum, Ceolfridum, Theodorum, Hadrianum, Bedam et alios. Ex quibus infero litanias istas labente saeculo VII in Anglicana Ecclesia usitatas fuisse. Unum huic sententiae objici potest, nimirum Augustinum proximo post Gregorium loco nominari. Quod videtur emanasse ex decreto concilii Cloveshoviensis, anno 747 celebrati, in cujus capitulo 17 constitutum est, ut dies depositionis sancti Augustini archiepiscopi, qui ad gentem Anglorum a Gregorio praedicationis gratia missus est, ab ecclesiasticis et monasterialibus feriatus haberetur; ejus nomen in litaniae decantatione post sancti Gregorii vocationem semper diceretur. Ego vero concedo sanctum Augustinum, qui in praedictis litaniis memoratur, non esse magnum illum Ecclesiae doctorem, sed alium cognominem, Gregorii Magni discipulum, et Anglorum apostolum, quem in litaniis Anglicanis omissum fuisse nequaquam verisimile est. At nihil vetat Augustinum hunc saeculo VII in publicis litaniis apud plerasque Anglorum Ecclesias invocatum fuisse, tametsi nullum ejus rei decretum praecessisset. Sic enim in Ecclesiae ritibus usu venire solet, ut quod prius in quibusdam Ecclesiis usurpatum est, communi dein episcoporum decreto confirmetur, totique uni provinciae sive regno approbetur. Denique etiam permisso hunc Augustino locum in praemissis litaniis tributum fuisse ob decretum concilii Cloveshoviensis, repono id nihil detrahere earumdem litaniarum antiquitati, prout a me superius asserta est. Cum enim scriptor amanuensis veteres litanias saeculo VII usitatas paulo post concilium Cloveshoviense describeret, nil mirum si Augustinum post Gregorium inseruerit, concilii statuto hac in re obsecutus. Neque par est ratio de Cuthberto, aliisque celebrioribus sanctis superius laudatis: qui etsi publico tum cultu honorarentur, nulla tamen Anglicanae Ecclesiae lex exscriptorem adegit ut vetustis ac pridem receptis litaniis recentiores sanctos pro arbitrio suo ascriberet.
 
 
-[0625] {#pl.72.0625}
+[625] {#pl.72.625}
 Ex his porro validissimum argumentum pro Benedictinae regulae in Anglia propagatione, quae invictis aliunde testimoniis demonstrata est, deduco. Siquidem in publicis Anglicanae Ecclesiae litaniis unus ex omnibus manasticae vitae institutoribus sanctis laudatur Benedictus, non Antonius, non Pachomius, non Basilius, non Augustinus, non Caesarius, non Aequitius, non Aurelianus, non denique Columbanus. Unde consequens est, saeculo VII desinente vitae monasticae fundatorem apud Anglos unum audiisse Benedictum, cujus nempe regulam Augustinus in eam insulam invexerat. Accedit quod in dictis litaniis sancti Benedicti nomen bis repeti praescribitur, magna sane singularis honoris ac venerationis praerogativa, quae nulli alii sancto, praeterquam sancto Stephano et beatae Mariae virgini usque tertio laudatae concessa est. Hic vero tam singularis sancti Benedicti apud Anglos cultus sine dubio processit ex commendatione tam Gregorii, quam Augustini, qui ambo sanctum Benedictum praeceptorem ac institutorem suum venerantes, eumdem sibi subditis affectum inspirarunt.
 Neque dici potest Augustinum alia quam sancti Benedicti regula in Andreano Gregorii coenobio informatum fuisse, sed tamen et ad Anglos in Britanniam abeunti Gregorium praescripsisse ut sancti Benedicti regulam in monasteriis institueret. Nam praeterquam quod hoc gratis et sine fundamento adduceretur, ac naturali consecutione legitime inferri debeat Augustinum non secundum aliam quam quae ab ipso in Anglia propagata est regulam in coenobio Gregoriano vixisse, illud praeterea hoc argumento validissime revincitur, quod si alium a sancto Benedicto vitae religiosae institutorem Romae habuisset Augustinus, ejusdem (ut fit) cultum ac vene rationem etiam apud Anglos non neglexisset. Quod, puto, facile concedent aequi rerum aestimatores. Cum ergo inter vitae monastieae auctores unius sancti Benedicti cultum Anglicanis Ecclesiis praescripserit, uti et regulam monasteriis, nullus jam dubitationi locus relinquitur eum sub eadem Benedicti regula Romae duce Gregorio militasse. Haec dixerim, non animo revocandi controversiam jam satis fuse agitatam, sed illustrandi argumentum quod ex his litaniis strictius ac brevius in dissertatione mea exposui.
 De aliis sanctis, qui in his litaniis memorantur, plerisque fere ignotis, plura hic observare non vacat. Illud tantum adverto, Columcillum eum esse, qui Columba Hiiensium abbas fuit, et sanctam Margaretam, cujus in his partibus non adeo antiqua memoria videbatur, in praemissis litaniis locum habere.
@@ -79,7 +78,7 @@ S. Timothaeu, Ora.
 S. Tite, Ora.
 
 
-[0626] {#pl.72.0626}
+[626] {#pl.72.626}
 S. Philimon, Ora.
 S. Clemens, Ora.
 S. Syxte, Ora.
@@ -103,7 +102,7 @@ S. Agustine, Ora.
 S. Cosma, Ora.
 
 
-[0627] {#pl.72.0627}
+[627] {#pl.72.627}
 S. Damiane, Ora.
 S. Romane, Ora.
 S. Caesari, Ora.
@@ -242,7 +241,7 @@ Ut per vestras orationes adipiscamur sine fine regnum caelorum Domino volente, p
 Propitius esto, parce nobis, Domine.
 
 
-[0628] {#pl.72.0628}
+[628] {#pl.72.628}
 Propitius esto, libera nos, Domine.
 Ab omni malo, Libera.
 Ab omni immundia cordis et corporis, libera nos, Domine.
@@ -289,5 +288,5 @@ Christe, eleison ( ter ). Oremus, Pater noster.
 Haec oratio post litaniam canitur.
 
 
-[0629] {#pl.72.0629}
+[629] {#pl.72.629}
 Magnificis mirificisque orationibus atque meritis recensitorum patriarcharum, prophetarum atque apostolorum, plurimorumque martyrum, vel electorum, atque confessorum omnium, petimus et oramus, ut quemadmodum eorum nomina vel memoriam in hoc saeculo memorare et recitare frequentamus, ita atque ipsi pro nobis in regnis coelestibus affectuales ac privatas preces Tundere dignetur, ut a Deo veniam et indulgentiam impetrare atque obtinere, et eorum desiderandam et aspiciendam speciem et gloriam in regno Dei videre, et congaudere mereamur, praestante Domino nostro Jesu Christo, cui est honor, et potestas, et imperium una cum Patre atque Spiritu sancto in saecula saeculorum. Amen.

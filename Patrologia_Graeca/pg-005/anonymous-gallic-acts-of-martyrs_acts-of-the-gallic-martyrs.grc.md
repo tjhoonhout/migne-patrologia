@@ -1,17 +1,17 @@
 ---
-id: pg.005.100
-sigla: pg.5.acts-of-the-gallic-martyrs
+id: pg.005.100.grc
+work: pg.005.100
 title: "Acts of the Gallic Martyrs"
-work: "Acts of the Gallic Martyrs"
 creator: "Anonymous (Gallic Acts of Martyrs)"
 language: grc
 original-language: yes
-authority-type: patristic
-volume: "PG 5"
+authority-type: father
+edition: "PG 5"
 columns: "1451–1483"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Graeca (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pg/100.xml)"
 status: current
-anchors: "sigla.reference — {#pg.5.colN}"
+anchors: "migne-column — {#pg.5.colN}"
 ---
 
 # Acts of the Gallic Martyrs
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pg.5.colN}"
 **Author**: Anonymous (Gallic Acts of Martyrs)  
 **Series**: PG 5  
 **Columns**: 1451–1483  
-
 [1451] {#pg.5.1451}
 παρεγγυήσαντες (79), μετ' εἰρήνης ἐχώρησαν πρὸς Θεόν· μὴ καταλιπόντες πόνον τῇ μητρὶ, μηδὲ στάσιν καὶ πόλεμον τοῖς ἀδελφοῖς, ἀλλὰ χαρὰν καὶ εἰρήνην καὶ ὁμόνοιαν καὶ ἀγάπην (80).
 

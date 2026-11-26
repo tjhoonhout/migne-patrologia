@@ -1,17 +1,17 @@
 ---
-id: pl.013.2560
-sigla: pl.13.letters-and-decrees
+id: pl.013.2560.la
+work: pl.013.2560
 title: "Letters and decrees"
-work: "Letters and decrees"
 creator: "Various authors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 13"
+authority-type: father
+edition: "PL 13"
 columns: "13"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2560.xml)"
 status: current
-anchors: "sigla.reference — {#pl.13.colN}"
+anchors: "migne-column — {#pl.13.colN}"
 ---
 
 # Letters and decrees
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.13.colN}"
 **Author**: Various authors  
 **Series**: PL 13  
 **Columns**: 13  
-
 [13] {#pl.13.13}
 Epistolae et decreta
 EPISTOLAE ET DECRETA.
@@ -28,180 +27,180 @@ EPISTOLAE ET DECRETA.
 EPISTOLA PRIMA CONSTANTII AD ATHANASIUM 1 . 2
 
 
-[0557] {#pl.13.0557}
+[557] {#pl.13.557}
 Constantius Victor Augustus Athanasio.
 
 
-[0557D] {#pl.13.0557d}
+[557D] {#pl.13.557d}
 Diu te jactari vexarique immanibus undarum procellis nostrae clamentiae humanitas non permisit: nudatum siquidem paternis sedibus bonisque tuis spoliatum, et in inviis feralibusque locis errabundum nostra indefatigabilis pietas non deseruit. Nam tametsi jampridem supersedi mentis meae propositum ad te scribere, eo quod te ultro adventurum exspectarem, et postulaturum malorum tuorum remedium, tamen, quia fortasse voluntatem propositi tui metus impedivit, ideo litteras munificentiae nostrae plenissimas ad tuam constantiam misimus, ut secure conspectui nostro quamprimum tuam praesentiam offeras, ut voti particeps, nostramque humanitatem expertus, tuis restituaris. Hac enim de causa dominum meum et fratrem Constantem victorem augustum pro te adhortationibus conveni, ut tibi veniendi facultatem daret, quo utriusque nostrum nutu patriae restituaris, et hoc pro pignore nostrae gratiae habeas.
 
 
-[0559A] {#pl.13.0559a}
+[559A] {#pl.13.559a}
 Κωνστάντιος νικητής Αὔγουστος Ἀθανασίω ἐπισκόπohgr;·
 
 
-[0558D] {#pl.13.0558d}
+[558D] {#pl.13.558d}
 Ἐπὶ πολύ σε κλυδωνίζεσθαι, καὶ χειμάζεσθαι τοῖς τῆς θαλάσσης ὁμοίως κύμασιν ἀγρίοις, οὐκ ἀφῆκεν ἡ τῆς ἡμετήρας ἡμερότητος φιλανθρωπία· γυμνωθέντα σε τῆς πατρώας ἑστίας, καὶ στερηθέντα τῶν ἰδίων, καὶ πλανώμενον ἢν θηριώδεσιν ἀνοδίαις, οὐ παρεῖδεν ἡ ἀκάματος ἡμῶν εὐσέβεια· εἰ καὶ τὰμάλιστα ἐπιπολὺ ὑπερεθέμην γραψαι τῆν πρόθεσιν τῆς ἐμῆς διανοίας προσδοκῶν αὐθαίρετόν σε παραγενέσθαι πρὸς ἡμᾶς, καὶ τῶν καμάτων αἰτεῖν θεραπείαν· ὅμως ἐπειδὴ ἴσως ὁ φόβος, τὴν προαίρεσιν τῆς σῆς προθέσεως ἐνεπόδισε, διὰ τοῦτο δωρεᾶς πληρέστατα γράμματα πρὸς τὴν σὴν στεῤῥότητα διεπεμψάμεθα· ἵνα ἀφόβως ταῖς ἡμετέραις προσόψεσι ταχεῖαν τὴν σαυτοῦ παρουσίαν παρασχεῖν σπουδάσης, ὑπὲρ τοῦ τῆς σαυτοῦ ἐπιθυμίας ἀπολαύσας καὶ περασθεὶς ἡμῶν τῆς φιλανθρωπίας, τοῖς ἰδίοις ἀποκατασθῆς· τούτου γὰρ ἕνεκα καὶ τὸν δεσπότην καὶ ἀδελφόν μου Κώνσταντα, τὸν νικητὴν Αὔγουστον, ὑπὲρ σοῦ παρεκάλεσα, ἵνα τοῦ ἐλθεῖν ἐξουσίαν σοι δῶ, ἐπὶ τῶ ἀμφωτέρων ἡμῶν ἐπινευσάντων, τῆ πατρίδι ἀποκατασταθῆς, ἔχων τοῦτο τῆς ἡμῶν χάριτος ἐνέχυρον.
 
 ### EPISTOLA SECUNDA CONSTANTII IMPERATORIS AD ATHANASIUM.
 
 
-[0560A] {#pl.13.0560a}
+[560A] {#pl.13.560a}
 EPISTOLA SECUNDA CONSTANTII IMPERATORIS AD ATHANASIUM. 3
 
 
-[0559] {#pl.13.0559}
+[559] {#pl.13.559}
 Et si superioribus litteris significavimus, ut secure ad nostrum comitatum accederes, eo quod maxime cupiamus te ad tuos remittere, tamen etiam has litteras nunc ad tuam soliditatem misimus, quibus adhortamur, ut sine omni diffidentia aut metu publica vehicula ascendas, et properes ad nos, ut, quae concupiscis, assequare.
 
 
-[0559B] {#pl.13.0559b}
+[559B] {#pl.13.559b}
 Ε ἰ καὶ μάλιστα διὰ προτέρων γραμμάτων ἐδηλώσαμεν, ὅπως ἀμερίμνως, εἰς τὸ ἡμέτερον κομιτάτον παραγένη, διά τὸ μάλιστα βουλεύεσθαι ἡμᾶς ἀποστεῖλαί σε εἰς τὰ ἴδια, ὅμως καὶ νῦν ταῦτα τὰ γράμματα, πρὸς τὴν σὴν στεῤῥότητα δεδηλώκαμεν· διὸ, προτρεπόμεθα χωρίς τινος ἀπιστίας καὶ φόβου, ἐπιβῆναί σε δημοσίοις ὀχήμασι καὶ σπουδάσαι πρὸς ἡμᾶς, ἵνα ὧν ἐπιθυμεῖς, ἀπολαῦσαι δυνηθῆς.
 
 ### EPISTOLA TERTIA CONSTANTII IMPERATORIS AD ATHANASIUM.
 
 
-[0560B] {#pl.13.0560b}
+[560B] {#pl.13.560b}
 EPISTOLA TERTIA CONSTANTII IMPERATORIS AD ATHANASIUM.
 
 
-[0559] {#pl.13.0559}
+[559] {#pl.13.559.2}
 Cum Edessae commoraremur, praesentibus tuis presbyteris, placuit ut misso ad te presbytero, festinares ad nostrum comitatum venire: ut ubi nostrum vidisses conspectum, statim Alexandriam transires. Sed quia plurimum temporis intercessit, ex quo litteris nostris acceptis non venisti, ideo te nunc denuo admonitum volumus, ut vel nunc saltem quam celerrime ad nos te conferas, quo tu ita patriae tuae restituaris, et nos tuis precibus frui possimus. Ad pleniorem autem cognitionem Achitam diaconum ad te misimus, a quo discere licebit et mentis nostrae voluntatem, et te assequi posse quae votis optas.
 
 ### EPISTOLA PRIMA CONSTANTII AD CLEROS ALEXANDRINOS.
 
 
-[0560C] {#pl.13.0560c}
+[560C] {#pl.13.560c}
 EPISTOLA PRIMA CONSTANTII AD CLEROS ALEXANDRINOS. 4
 
 
-[0559] {#pl.13.0559}
+[559] {#pl.13.559.3}
 Victor Constantius, Maximus, Augustus, episcopis et presbyteris catholicae Ecclesiae, salutem.
 
 
-[0559C] {#pl.13.0559c}
+[559C] {#pl.13.559c}
 Non est derelictus a Dei gratia reverendissimus Athanasius, tametsi ad breve tempus humanae probationi subjectus fuerit: justum enim debitumque jam ab omnia ferente et sustinente Providentia calculum retulit, eo quod et voluntate Optimi, et judicio nostro, patriam et ecclesiam, quam antea divino nutu possedit, recipiat: ad quem congruentia enim a nostra humanitate perferri oportet: adeo ut omnia, quae antea contra eos, qui cum eo communionem celebrarunt, decreta fuere, oblivioni tradi velim; omnisque deinceps suspicio contra aboleatur; et immunitas, quam olim habuere ipsius clerici, firma illis et rata (prout decet) conservetur. Quin et hoc quoque ejus gratia adjici, aequum arbitrati sumus, ut apud universos sacri ordinis viros promulgetur, cunctis qui Athanasio adhaesere datam esse securitatem, sive episcopi, sive clerici sint. Abunde enim argumenti erit, unumquemque eorum probi animi esse, vel eo solo quod Athanasio consociati fuere. Quicumque enim meliori et judicio et factione hujus communionem elegerunt, hos omnes jussimus ad exemplar superioris Providentiae, et secundum nostram voluntatem, ut gratia ab optimo Deo tributa securiter perfruantur. Deus vos servet.
 
 
-[0559D] {#pl.13.0559d}
+[559D] {#pl.13.559d}
 Νικητὴς Κωνστάντιος, μέγιστος, σεβαστὸς, ἐπισκόποις καὶ πρεσβυτέροις τῆς καθολικῆς ἐκκλησίας.
 
 
-[0560C] {#pl.13.0560c}
+[560C] {#pl.13.560c.2}
 Οὐκ ἀπελείφθη τῆς τοῦ Χριστοῦ χάριτος ὁ αἰδεσιμώτατος ἐπίσκοπος Ἀθανάσιος· ἀλλὰ εἰ καὶ ἐν βραχεῖ χρόνω τῆ κατ ἀνθρώπους δοκιμασία ὑπεβλήθη, ὅμως τὴν ὀφειλομένην παρὰ τῆς παντοφόρου προνοίας ὑπηνενεγκατο ψῆφον, ἀπολαβὼν βουλήσει τοῦ Κρείττονος, καὶ κρίσει τῆ ἡμετέρα τὴν πατρίδα ὁμοῦ καὶ τὴν ἐκκλησίαν, ἧν θείω νεύματι προστάτης ἐτύγχανε, τούτω τὰ ἀκόλουθα ἔδει παρὰ τῆς ἡμετέρας ὑπᾶρξαι πραότητος· ὥστε πάντα τὰ πρὸ τούτου κατὰ τῶν αὐτῶν κεκοινωνηκότων ὡρισμένα νῦν, ἀμνηστία παραδοθήσεται, πᾶσάν τε ὑποψίαν τοῦ κατ αὐτοῦ χολάσαι τοῦ λοιποῦ τήν τε ἀτελείαν ἧς ἔτυχον πάλαι οἱ ἅμα αὐτῶ κληρικοὶ, τούτοις δὲ βεβαιωθῆναι προσηκόντως· ἀλλὰ μὴν καὶ τοῦτο τῆ εἰς αὐτὸν χάριτι προστεθῆναι ἐδικαιώσαμεν ὥστε πάντας τοὺς τοῦ ἱεροῦ καταλόγου γινώσκειν ἐκδεδόσθαι τὸ ἄφοβον πᾶσι τοῖς αὐτῶ προστεθεμένοις, εἴτε ἐπισκόποις, εἴτε κληρίκοις· ἱκανον δὲ γνώρισμα τῆς ἑκάστου ὀρθῆς προαιρέσεως, ἔσται ἡ πρὸς τοῦτον ἕνωσις· ὅσοι γὰρ ἂν τῆς καλλίονος ὁμοῦ κρίσεώς τε καὶ μοίρας γενόμενοι τὴν τούτου ἕλωνται κοινωνίαν, τούτους πάντας ἐκελεύσαμεν καθ ὁμοιότητα τῆς φθανούσης προνοίας, καὶ νῦν τῆ ὑφ ὑμῶν βουλήσει, τοῦ Κρείττονος παρασχεθείσης χάριτος ἀπολαύειν.
 
 ### EPISTOLA SECUNDA EJUSDEM AD EOSDEM.
 
 
-[0560D] {#pl.13.0560d}
+[560D] {#pl.13.560d}
 EPISTOLA SECUNDA EJUSDEM AD EOSDEM. 5
 
 
-[0561] {#pl.13.0561}
+[561] {#pl.13.561}
 Victor Constantius, Maximus, Augustus, populo Alexandriae catholicae ecclesiae, salutem.
 
 
-[0561A] {#pl.13.0561a}
+[561A] {#pl.13.561a}
 Cum ante oculos habeamus vestram in omnibus disciplinam, et nequaquam inscii simus vos jam pridem episcopali providentia destitutos, decrevimus Athanasium episcopum, virum apud omnes rectitudine morumque probitate clarum, ad vos remittere. Hunc igitur si libenter et decenter receperitis, eumque ad Deum fusis precibus opitulatorem adhibueritis, concordiam et vobis decoram et nobis gratissimam simul pacemque perpetuam et ecclesiae legem conservabitis. Absurdum enim est discordiam aut seditionem inter vos agitari, et alienum hoc ipsum est a nostrorum temporum integritate. Volumus igitur et hoc vitium prorsus a vobis abesse, et vos in vestris precibus perpetim illo (ut dixi), praeside et opitulatore apud Deum uti, et in eo studio solito more perseverari; ut tali proposito, vestro omnium ore celebrato, Gentiles, qui etiamnum idolorum erroribus inhaerent, ad sacrae religionis cognitionem promptissime decurrant.
 
 
-[0561B] {#pl.13.0561b}
+[561B] {#pl.13.561b}
 Rogat suscipi Athanasium. --Quapropter denuo vos admonemus, ut superioribus dictis acquiescentes, episcopum suffragio Optimi, et nostra voluntate, huc remissum, libenter suscipiatis, eumque ab animis sententiisque vestris indissolubilem putetis: id enim vos decet, et nostrae mansuetudini congruum est. Ad omnem siquidem conturbationis et seditionis materiam exstirpandam, qua cupidi malorum libenter utuntur, nostris apud vos judicibus per litteras injunximus, ut, quotquot seditiosos invenerint, poenis suppliciisque legum coerceant. Omnia igitur ista prae oculis habentes, et nostram cum optimo Deo conjunctam sententiam, curamque vestram simul et concordiae, poenamque in immodestos constitutam, congrua decentiaque sacrae religionis legibus servantes, praedictum Athanasium cum omni reverentia et honore colite, vestrasque preces cum eo et pro nostra et pro cujusque vitae sanctitate Deo omnium parenti offerte.
 
 
-[0561C] {#pl.13.0561c}
+[561C] {#pl.13.561c}
 Νικητὴς Κωνστάντιος, μέγιστος, σεβαστὸς, τῶ λαῶ τῆς κατ Ἀλεξάνδρειαν καθολικῆς ἐκκλησίας·
 
 
-[0562A] {#pl.13.0562a}
+[562A] {#pl.13.562a}
 Σκόπον ποιούμενοι τὴν ὑμετέραν ἐν ἅπασιν εὐνομίαν, εἰδότες τε ὡς ἐπιπολὺ τῆς τοῦ ἐπισκοποῦντος προνοίας ἐστερῆσθαι, Ἀθανάσιον τὸν ἐπίσκοπον, ἄνδρα τοῖς πᾶσι, διά τε τὴν προσοῦσαν ὀρθότητα, καὶ διὰ τὴν οἰκείαν εὐτροπίαν γνώριμον, πάλιν πρὸς ὑμᾶς ἀποστεῖλαι ἐδικαιώσαμεν· τοῦτον συνήθως καὶ προσηκόντως ὑποδεξάμενοι, καὶ ταῖς πρὸς τὸν Θεὸν εὐχαῖς βοηθὸν προστησάμενοι, τὴν ὑμῖν τε πρέπουσαν καὶ ἡμῖν ἀρεστὴν ὁμόνοιαν καὶ εἰρήνην κατὰ τὸν τῆς ἐκκλησίας θεσμὸν δίαρκῆ φυλαττέον σπουδάσατε. οὐδὲ γὰρ εὔλογόν ἐστι διχόνοιάν τινα ἢ στάσιν ἐν ὑμῖν κινηθῆναι, ὑπεναντίαν τῆς τῶν ἡμετέρων καίρων εὐμοιρίας· καὶ τοῦτο μὲν ἀπεῖναι ἀφ ὑμῶν παντελῶς βουλόμεθα· τὸ δέ γε ταῖς εὐχαῖς ὑμᾶς διαρκῶς αὐτῶ, ὡς προείρηται, προστάτη καὶ ἐπικούρω χρωμένοις, πρὸς τὸ θεῖον ἐμμένειν συνὴθως παραινοῦμεν ὡς ἂν τῆς τοιαύτης ὐμῶν προσθέσεως εἰς τὰς ἁπάντων εὐχὰς διαβαινούσης, καὶ ἐκ τῶν ἐθνῶν, οἲ τῆ τῶν εἰδώλων πλανῆ ἔτι καὶ νῦν προανέχοντες, ἐπὶ τὴν τῆς ἱερᾶς θρησκείας ἐπίγνωσιν, προθυμότατα σπούδοιεν, Ἀλεξανδρεῖς προσφιλέστατοι.
 
 
-[0562B] {#pl.13.0562b}
+[562B] {#pl.13.562b}
 Καὶ αὖθις οὖν παραινοῦμεν, τοῖς προειρημένοις ἐμμένειν, τὸν δὲ ἐπίσκοπον, ψήφω τοῦ Κρείττονος, καὶ ἡμετέρἀ γνώμη ἀπεσταλμένον, ἡδέως δέξασθε, πάσης ψυχῆς γνώμη ἀσπαστὸν ἡγήσασθε· τοῦτο γὰρ καὶ ὑμῖν πρέπει, καὶ τῆ ἡμετέρα πραότητι προσήκειν συνέστηκεν· ὑπὲρ γὰρ τοῦ πᾶσαν ἀνασκεύην, καὶ στάσεως πρόφασιν περιαιρεσθῆναι τῶν ἐθελοκακία χρωμένων, τοῖς παρ ὑμῖν δικασταῖς διὰ γραμμάτων προσετάξαμεν ἅπαντας, οὓς ἂν στασιώδεις καταμάθοιεν τῆ τῶν νόμων ὑποβάλλειν ἐκδικία. ἀμφότερα τοίνυν συνορῶντες, καὶ τὴν ἡμετέραν μετὰ τοῦ Κρείττονος γνώμην, καὶ τῶν ὑπὲρ ὑμῶν καὶ τῆς ὁμονοίας λόγον, καὶ τὴν κατὰ τῶν ἀτάκτων τιμωρίαν, τὰ πρέποντα καὶ ἁρμόζοντα τῶ τῆς ἱερᾶς θρησκείας θεσμῶ διαφυλάττοντες, καὶ τὸν προειρημένον διὰ πάσης αἰδοῦς καὶ τίμης ἄγοντες, τὰς εὐχὰς ἅμα αὐτῶ ὑπέρ τε ἑαυτῶν καὶ τῆς τοῦ βίου εὐνοίας τῶν ὅλων Θεῶ πατρὶ ἀναπέμπειν σπουδάζετε.
 
 ### EPISTOLA EJUSDEM AD NESTORIUM.
 
 
-[0562C] {#pl.13.0562c}
+[562C] {#pl.13.562c}
 EPISTOLA EJUSDEM AD NESTORIUM.
 
 
-[0561] {#pl.13.0561}
+[561] {#pl.13.561.2}
 Victor Constantius Augustus Nestorio, et eadem forma Augustamnicae, Thebaidis, et Africae praefectis.
 
 
-[0561D] {#pl.13.0561d}
+[561D] {#pl.13.561d}
 Si quid unquam ad noxam contumeliamve eorum, qui Athanasio communicarunt, decretum invenitur, id omnino deleri volumus. Nam et officium quod antea habuerunt ejus clerici, iterum eosdem habere volumus. Hoc enim decretum observari jubemus, ut restituto Athanasio suae ecclesiae, communicatores illius idem habeant officium quod antea possederunt, quo et ipsi se gaudeant prorsus restitutos esse.
 Νικητὴς Κωνστάντιος Ἀὔγουστος Νεστορίω, τῶ δὲ αὐτῶ τύπω καὶ τοῖς ἐν Ἀυγουσταμνίκη, καὶ Θηβαΐδι, καὶ Λιβύη ἡγεμόσιν.
 
 
-[0562D] {#pl.13.0562d}
+[562D] {#pl.13.562d}
 Ε ἴ τί ποτε πρὸ τούτου, ἐπὶ βλάβη καὶ ὕβρει τῶν κοινωνούντων Ἀθανασίω τῶ ἐπισκόπω πραχθὲν εὑρίσκεται, τοῦτο νῦν ἀπολειφθῆναι βουλόμεθα, καὶ γὰρ τὴν ἀλειτουργησίαν ἣν οἱ αὐτοῦ κληρικοὶ εἶχον, τὴν αὐτὴν πάλιν θέλομεν ἔχειν· ταύτην δὲ τὴν ἡμετέραν πρόσταξιν φυλαχθῆναι βουλόμεθα, ὥστε ἀποδοθέντος Ἀθανασίου τοῦ ἐπισκόπου τῆ ἐκκλησία, τοὺς κοινωνοῦντας αὐτῶ ἔχειν ἀλειτουργησίαν ἣν ἀεὶ ἔσχον ἣν καὶ οἱ λοιποὶ κληρικοὶ ἔχουσιν, ἵνα οὕτως ἔχοντες καὶ αὐτοὶ χαίρωσιν.
 
 ### EPISTOLA QUARTA EJUSDEM AD ATHANASIUM.
 EPISTOLA QUARTA EJUSDEM AD ATHANASIUM. 6
 
 
-[0561] {#pl.13.0561}
+[561] {#pl.13.561.3}
 Victor Constantius Augustus Athanasio salutem.
 
 
-[0561D] {#pl.13.0561d}
+[561D] {#pl.13.561d.2}
 Votum meum fuisse ut omnia ex sententia fratri meo Constanti procederent, neque vel tuam conscientiam latet. In quanto autem moerore fuerim, cum didicissem eum a quibusdam impiis sublatum esse, facile iterum tua prudentia divinaverit. Caeterum quia nonnulli sunt in hoc luctuoso tempore, qui te terrere satagunt, ideo has litteras tuae firmitudini porrigendas censuimus, quibus tibi auctor sum, ut, quemadmodum episcopum decet, ea quae ad sacram religionem pertinent, populos doceas, tuisque consuetis precibus vaces, neque vanum rumorem ferentibus credas, quicumque etiam fuerint. In nostro autem animo fixum est, ut secundum nostram voluntatem perpetuo in sede tua episcopus maneas. Divina providentia te plurimis annis conservet, parens charissime.
 
 
-[0563A] {#pl.13.0563a}
+[563A] {#pl.13.563a}
 Νικητὴς Κωνστάντιος Αὔγουστος, Ἀθανασίω.
 
 
-[0562D] {#pl.13.0562d}
+[562D] {#pl.13.562d.2}
 Ε ὐχὴν ἀεί μοι ταύτην γεγενῆσθαι, ὥστε πάντα καταθυμίως ἀποβαίνειν τῶ ποτέ μου ἀδελφῶ Κώνσταντι, οὐδὲ τὴν σὴν σύνεσιν ἔλαθεν, ἐν ὅση τε λύπη διετέθην, μαθὼν τοῦτον ἀνηρηθῆναι παρά τινων ἀνοσιωτάτων, στοχάζεσθαι πάλιν δύναται ἡ σὴ φρόνησις. ἐπεὶ οὖν τινές εἰσιν οἱ ἐν τῶ παρόντι καιρῶ, τῶ οὕτως πενθικῶ, πειρώμενοί σε ἐκφοβεῖν, διὰ τοῦτο ταῦτα πρὸς τὴν σὴν στεῤῥότητα, δοθῆναι τὰ γράμματα ἐδικαίωσα, προτρεπόμενός σε, ἵνα, ὡς πρέπει ἐπίσκοπον, τοὺς λαοὺς τὰ ὀφειλόμενα τῆ θεία θρησκεία διδάσκης, καὶ μετ αὐτῶν συνήθως εὐχαῖς σχολάζης, καὶ μὴ ματαίοις θρύλλοις, οἵ τινες ἂν γένοιντο, πιστεύσης, ἡμῖν γὰρ τοῦτο ἐν ψυχῆ πέπηγεν, ὥστε σε ἀκολούθως τῆ ἡμετέρα προαιρέσει, διὰ πάντος ἐν τῶ τόπω σου θέλειν ἐπίσκοπον εἶναι· ἡ θεία πρόνοια πολλοῖς ἔτεσί σε διατηροίη, γονεῦ προσφιλέστατε.
 
 ### ANNO DOMINI CCCXXXVII. EPISTOLA IMPERATORIS CONSTANTINI JUNIORIS AD ALEXANDRINOS.
 
 
-[0564A] {#pl.13.0564a}
+[564A] {#pl.13.564a}
 ANNO DOMINI CCCXXXVII. EPISTOLA IMPERATORIS CONSTANTINI JUNIORIS AD ALEXANDRINOS. 7
 Constantinus Caesar populo catholicae ecclesiae Alexandrinae salutem.
 
 
-[0563B] {#pl.13.0563b}
+[563B] {#pl.13.563b}
 Neque vestram sacram mentem latere arbitror, ideo Athanasium adorandae legis interpretem in Gallias missum esse, ne quo tempore sanguinolentorum hostium feritas sacro ejus capiti quam maxime immineret, implicitusque malorum collimitio, aliquid intolerandum, et cui remedium nullum esset, pateretur. Ad hanc igitur feritatem eludendam, tot faucibus inhiantium subtractus, ut sub me ageret jussus est. Atque ita in hac urbe commoratus est, ut omnibus rebus necessariis abundaret, tametsi ejus reverenda virtus, divina ope fretus, onera asperioris fortunae vilipenderet. Jam cum imprimis vestrae in Deum pietati, suisque sedibus hunc episcopum dominus noster et pater Constantinus restituere vellet, et humana sorte praeventus, antequam hoc votum impleret, requieverit; ego mihi convenire puto, ut, suscepta voluntate sacrae memoriae imperatoris, id ipsum adimpleam quod ille non potuit. Cum igitur Athanasius ad vestrum conspectum penetraverit, tunc demum intelligetis quantae apud nos reverentiae fuerit. Neque id mirum videri debet, si quid hujusmodi in ejus gratiam fecerim; ad hoc enim faciendum meam mentem et vestri desiderii imago, et species tanti viri instigavit. Divina providentia vos servet, dilecti fratres. Datum Treveris XV calendas Julias.
 
 
-[0563C] {#pl.13.0563c}
+[563C] {#pl.13.563c}
 Κωνσταντῖνος Καῖσαρ τῶ λαῶ τῆς καθολικῆς ἐκκλησίας πόλεως Ἀλεξανδρείας.
 
 
-[0564B] {#pl.13.0564b}
+[564B] {#pl.13.564b}
 Οὐδὲ τὴν τῆς ὑμετέρας ἱερᾶς ἐννοίας ἀποπεφευγέναι γνῶσιν οἶμαι, διά τοῦτο Ἀθανάσιον τὸν τοῦ προσκυνητοῦ νόμου ὑποφήτην πρὸς καιρὸν εἰς τὰς Γαλλίας ἀπεστάλθαι, ἵν ἐπειδὴ ἡ ἀγριότης τῶν αἱμοβόρων αὐτοῦ καὶ πολεμίων ἐχθρῶν εἰς κίνδυνον τῆς ἱερᾶς αὐτοῦ κεφαλῆς ἐπέμεινε, μὴ ἄρα διὰ τῆς τῶν φαύλων διαστροφῆς ἀνήκεστα ὑποστῆ· πρὸς τὸ διαπαῖξαι τοίνυν ταύτην ἀφαιρεθεὶς τῶν φαρύγγων τῶν ἐπικειμένων αὐτῶ ἀνδρῶν, ὑπ ἐμοὶ διάγειν κεκέλευσται· οὕτως ὡς ἐν ταύτη τῆ πόλει ἐν ἧ δίετριβε, πᾶσι τοῖς ἀναγκαίοις ἐμπλεονάζειν, εἰ καὶ τὰ μάλιστα αὐτοῦ ἡ ἀοίδιμος ἀρετὴ ταῖς θείαις πεποιθυῖα βοηθείαις, καὶ τὰ τῆς τραχυτέρας τύχης ἄχθη ἐξουθενεῖ. τοιγαροῦν εἰ καὶ τὰ μάλιστα πρὸς τὴν προσφιλεστάτην ὑμῶν θεοσέβειαν, ὁ δεσπότης ἡμῶν Κωνσταντῖνος ὁ σεβαστὸς, ὁ ἐμὸς πατὴρ, τὸν αὐτὸν ἐπίσκοπον τῶ ἰδίω τόπω παρασχεῖν προήρητο, ὅμως ἀνθρωπίνω κλήρω προληφθεὶς πρὸ τοῦ τὴν εὐχὴν πληρῶσαι ἀνεπαύσατο, ἀκόλουθον ἡγησάμην τὴν προαίρεσιν τοῦ τῆς θείας μνήμης βασιλέως διαδεξάμενος πληρῶσαι· ὅστις ἐπειδὰν τῆς ὑμετέρας τύχοι προσόψεως, ὅσης αἰδοῦς τετύχηκε γνώσεσθε· οὐ γὰρ θαυμαστὸν εἴ τι δ ἂν ὑπὲρ αὐτοῦ πεποίηκα, καὶ γὰρ τὴν ἐμὴν ψυχὴν ἥτε τοῦ ὑμετέρου πόθου εἰκὼν, καὶ τὸ τοῦ τηλικούτου ἀνδρὸς σχῆμα, εἰς τοῦτο ἐκίνει καὶ προέτρεπεν. ἡ θεία πρόνοια ὑμᾶς διαφυλάξαι, ἀγαπητοὶ ἀδελφοὶ. ἐδόθη πρὸ δεκαπέντε καλανδῶν Ἰουλίων ἐν Τριβέροις.
 
 ### ANNO DOMINI CCCXLIX. EPISTOLA URSACII ET VALENTIS AD ATHANASIUM.
 
 
-[0564C] {#pl.13.0564c}
+[564C] {#pl.13.564c}
 ANNO DOMINI CCCXLIX. 8 EPISTOLA URSACII ET VALENTIS AD ATHANASIUM.
 
 
-[0563D] {#pl.13.0563d}
+[563D] {#pl.13.563d}
 Domino et fratri Athanasio episcopo Ursacius et Valens episcopi salutem.
 Nacti occasionem per fratrem et compresbyterum nostrum Museum istuc ad tuam dilectionem euntem, chare frater, ejus opera admodum te ex Aquileia salutatum voluimus, optamusque te salvum nostras epistolas perlegere: cujus rei fiduciam nobis daturus es, si tu quoque in scribendo vices observaris. Scire enim te volumus, pacem tibi nobiscum esse, et communionem ecclesiasticam intercedere: cujus rei fidem esse volumus nostram istis litteris inscriptam salutationem. Divina providentia te conservet, dilecte frater.
 
 ### ANNO DOMINI CCCLV. EPISTOLA CONSTANTII AD EUSEBIUM.
 
 
-[0564D] {#pl.13.0564d}
+[564D] {#pl.13.564d}
 ANNO DOMINI CCCLV. 9 EPISTOLA CONSTANTII AD EUSEBIUM.
 
 
-[0564] {#pl.13.0564}
+[564] {#pl.13.564}
 Constantius victor ac triumphator semper Augustus Eusebio episcopo.
 Metiri facile posse, rei magnitudine commonente, gravitatem tuam, omnibus ad meam diligentiam pertinentibus praeferre me coram religione superna, quod praecellit, et in meo animo praeeminere confido, tamen id prudentiae tuae, documentis etiam frequenter emissis, compertum, cum perspicias, id me agere noctibus ac diebus, quod ad venerabilem cultum proficere posse confido. Quid enim mihi gratius esse aut utilius, quam Deo animum devovisse: usque adeo, ut hujus modi studio facilitatem omnem sentiam esse obnoxiam? Itaque ecclesias venerabiles ex intimo mentis affectu semper intueor, earumque unitatem omnibus salutarem cupio recuperare ac firmiter obtinere: ob quam causam conventum sanctorum episcoporum in Mediolanensi placuit fieri civitate, eos vel maxime qui alibi gesta possint facile revelare, (revellere); in diversis quippe provinciis episcoporum sunt coacta concilia, sed quid per singulos concordi unanimitate decreverunt prudentissimi episcopi, in synodo Mediolanensi perspicue declaratum est. Denique venientes pauci de provinciis singulis voluntate communi unanimes protulerunt, et juxta venerationem legi debitam firmaverunt. Quod ergo religioni (religiosis) fuerat consentaneum, eorumdem placito corroboratum est; ut ad sanctitatem tuam quatuor de consortio suo censuerint esse mittendos, pariter commonentes se id sequi gravitatem tuam, quod ad utilitatem Ecclesiae non abhorret. Nos certe qui esse Dei famulos gloriamur, hortamur pariter ac monemus, ut consensui fratrum tuorum adhaerere non differas. Confidimus quippe, cum hoc fuerit factum, unitate firmissima posse ecclesias gratulari. Deus te semper tueatur multos annos, frater charissime atque amantissime.
 
 ### ANNO DOMINI CCCLIX VEL CCCLX. EPISTOLA CONSTANTII AD SYNODUM ARIMINENSEM. Constantius monuit ne quid de orientalibus, qui seorsim convenirent Selouciae, definire praesumerent.
 
 
-[0565B] {#pl.13.0565b}
+[565B] {#pl.13.565b}
 ANNO DOMINI CCCLIX VEL CCCLX. EPISTOLA CONSTANTII AD SYNODUM ARIMINENSEM. Constantius monuit ne quid de orientalibus, qui seorsim convenirent Selouciae, definire praesumerent.
 Victor Constantinus ( Constantius ) Maximus triumphator semper Augustus episcopis.
 Continent priora instituta, venerabiles, sanctimoniam legis rebus ecclesiasticis niti: satis superque perspeximus litteris ad nostram ( f. vestram) prudentiam datis, iisdem oportere operam dare: cum profecto et episcoporum id officio congruat, et salus omnium longe lateque populorum hoc fundamine roboretur. Sed res admonuit instituta rursus exsistere ( al. insistere ). Non enim aliquis definita geminari superfluum judicabit, cum (crebra) rebus consueverit admonitio augere cumulum diligentiae. His ita se habentibus, de fide atque unitate tractari debere cognoscat sinceritas vestra, et operam dari ut ecclesiasticis rebus ordo competens praebeatur. Discurret namque cunctorum posteritas ubique populorum, et concordia fida servabitur, cum penitus amputatis nec hujusmodi quaestionibus cunctis sectando commoverit, res ista non debet ita intentionem animi (longius) propagare. Non enim de orientalibus episcopis in concilio vestro patitur ratio aliquid definiri. Proinde super his tantum quae ad vos pertinere cognoscit gravitas vestra, tractare debebitis, et completis celeriter universis, consentiente consensu, decem mittere ad comitatum meum, ut prudentiae vestrae prioribus litteris intimavimus. Praedicti enim poterunt omnibus, quae eisdem orientalibus proposuerint, respondere, vel tractare de fide, ut exitu competenti omnis quaestio terminetur, et ambiguitas sopiatur. Quae cum ita sint, adversus orientales nihil statuere vos oportet, aut si aliquid volueritis contra eosdem praedictis absentibus definire, id quod fuerit usurpatum irrito evanescet effectu. Non enim illa vires habere poterit definitio, cui nostra statuta testantur jam nunc robur et cupiam ( al. copiam) denegari. Quae cum ita sint, moderatione religionis venerabilibus antistitibus consentanea debetis veneranda perficere, ut id quod religio postulat, explicetur, et quod audiri prohibet ratio, nullus usurpet. Divinitas vos servet per multos annos, parentes charissimi. Dat. VI kal. Junias, Eusebio et Hypatio coss.
@@ -209,306 +208,306 @@ Continent priora instituta, venerabiles, sanctimoniam legis rebus ecclesiasticis
 ### EPISTOLA PRIMA ARIMINENSIS SYNODI AD CONSTANTIUM.
 
 
-[0566C] {#pl.13.0566c}
+[566C] {#pl.13.566c}
 10 EPISTOLA PRIMA ARIMINENSIS SYNODI AD CONSTANTIUM. 11
 
 
-[0565] {#pl.13.0565}
+[565] {#pl.13.565}
 Dei jussui, tuoque pio edicto parentes quae olim dogmatibus tradita ita esse, ut tradita sunt, nostris suffragiis stabilienda judicavimus. Nam Ariminum ex omnibus ad occidentem positis civitatibus in unum convenimus, ut fides catholicae Ecclesiae cognosceretur, et qui alterius opinionis essent, manifesti fierent. Ibique post longam deliberationem optima visa est ea fides, quae hactenus usque a priscis temporibus perduravit, quam et prophetae, et evangelistae, et apostoli per Dominum nostrum Jesum Christum praedicarunt, qui est tui imperii custos, et tuae valetudinis defensor. Statutum est igitur, ut eam retinentes coleremus, et colentes usque ad finem conservaremus. Indecens enim et nefarium, aliquid ex recte et juste decretis, et ex Nicaeae publice cum illustrissimo principe Constantino patre tuo per accuratam deliberationem constitutis immutare velle, in quibus tanta doctrina est et prudentia, ut ea ubique depraedicata ad omnium aures animosque pervenerit, quae sola hostis et interfectrix Arianae haereseos, et per quam non illa sola, sed reliquae haereses sublatae sunt: in qua certe et addere aliquid, temerarium est; et auferre, periculosum: quorum si alterutrum fiat, erit hostibus quidlibet agendi libera facultas.
 
 
-[0567A] {#pl.13.0567a}
+[567A] {#pl.13.567a}
 De damnatione Ursacii et Valentis. --Atque ea de causa Ursacius et Valens, jampridem socii et astipulatores Ariani dogmatis, a nostra communione, sententia data, segregati fuere: quam ut denuo recuperarent, de peccatis suis, in quibus se conscios agnoscebant, poenitentiam veniamque postularunt ut eorum syngraphae testantur: et ob id illis venia gratiaque delictorum facta est. Haec autem per id temporis facta sunt, cum Mediolani synodus in consessum ibat, praesentibus ibidem Romanae Ecclesiae presbyteris: fuitque proinde nobis persuasissimum, iniquum esse, cum imperator Constans ab obitu suo dignus omni memoria hanc fidem omni cura et diligentia conscriptam promulgarit, tum demum ex quo ille baptizatus, ex hominibus in requiem sibi debitam translatus est, aliquid novi in ea fide moliri velle, et tot sanctos confessores et martyres hujus placiti scriptores auctoresque contemnere, qui pro veteri lege, rituque Ecclesiae, in ea sententia permansere: quorum fidem Deus per Dominum Jesum Christum in tempora tui imperii contulit: per quem ita late regnas, ut etiam nostro orbi imperes.
 
 
-[0567B] {#pl.13.0567b}
+[567B] {#pl.13.567b}
 De inconstantia Ursacii et Valentis. --Verum denuo miseri isti deplorati animi, nefario ausu, impiae sententiae sese praecones ostendunt, et omnia veritatis decreta convellere nituntur. Eo enim tempore, quo pro tuo edicto synodus cogebatur, ipsi fraudis suae consilia denudarunt: conati enim sunt per vafriciem et tumultum, cum sociis istius factionis, Germinio, Auxentio, Caio, contentiones discordiasque seminantibus, novas res facere. Quorum doctrina una eademque omne genus blasphemiarum superat. Ubi autem viderent, non esse ibi homines ejusdem studii, neque illorum pravis sententiis astipularentur, in nostrum consilium se transtulerunt, ut viderentur aliud quippiam scribere: sed ipsi non ita diu postea animum suum ostenderunt. Ne igitur res ecclesiasticae in easdem molestias cadant, neve turbatio et tumultus denuo omnia involvat et confundat; constanter visum est, olim decreta pro legitimis inconcusse servanda, et istos a nostra communione submovendos esse.
 
 
-[0567D] {#pl.13.0567d}
+[567D] {#pl.13.567d}
 De legatione ad Constantium missa. --Atque ideo legatos nostros ad tuam aequitatem misimus, qui tibi sententiam synodi ex epistola ostenderent: idque legatis nostris ante omnia mandatum est, ut veritatem priscis et justis rerum allegationibus probarent, et tuae sanctitati ostenderent, quod non, quemadmodum Ursacius et Valens inquiunt, pax futura sit, si aliqua ex rebus justis subvertantur. Nam quomodo pacifice agere poterunt, qui pacem tollunt? sed potius inde contentionem turbationemque tum reliquis civitatibus, tum Romanae urbi oborituras esse. Quapropter supplicamus tuae humanitati, ut benignis auribus et sereno vultu nostros legatos intuearis, neque ad contumeliam mortuorum aliquid novi induci permittas, sed nos sinas in institutis decretisque majorum permanere, quos magno ingenio, prudentia, et Spiritu sancto omnia fecisse asseveravimus. Certe res novae quas isti moliuntur, credentibus incredulitatem, incredulis credulitatem inducunt.
 
 
-[0569A] {#pl.13.0569a}
+[569A] {#pl.13.569a}
 Episcopi petunt missionem. --Iterum te nostris supplicationibus convenimus, ut jubeas episcopos peregre commorantes, quos et gravitas aetatis et paupertas affligit, quam facillime in patriam deduci; ne ecclesiae, absentibus episcopis, desertae relinquantur. Id quoque nostris precibus addimus, quo nihil desit rerum priscarum, nihilque exuberet, sed omnia firma maneant, usque a temporibus beati patris tui in hodiernum diem observata; ne nos posthac vexari, et a nostris dioecesibus segregari permittas; sed ut episcopi cum suis populis pacem ad preces cultusque divinos et otium habeant, orantes pro tuo imperio, salute, et pace, quam tibi in perpetuum divinitas largiatur. Nostri porro legati subscriptiones, salutationesque episcoporum afferunt, qui tuam sanctitatem de hac causa ex ipsis sacris litteris edocebunt.
 
 
-[0569B] {#pl.13.0569b}
+[569B] {#pl.13.569b}
 Ἐκ τε τῆς τοῦ Θεοῦ κελεύσεως, καὶ τῆς σῆς εὐσεβείας προστάγματος, τὰ πάγαι δογματισθέντα γεγενῆσθαι πιστεύομεν· εἰς γὰρ Ἀρίμινον ἐκ πασῶν τῶν πρὸς δύσιν πόλεων, εἰς τὸ αὐτὸ πάντες ἐπίσκοποι συνήλθομεν, ἵνα καὶ ἡ πίστις τῆς καθολικῆς ἐκκλησίας γνωρισθῆ, καὶ οἱ τὰ ναντία φρονοῦντες ἔκδηλοι γένωνται· ὡς γὰρ ἐπὶ πλεῖστον διασκοποῦντες εὑρήκαμεν, ἀρεστὸν ἐφάνη τὴν πίστιν τὴν ἔκπαλαι διαμένουσαν, ἣν καὶ οἱ προφῆται καὶ τὰ εὐαγγέλια, καὶ οἱ ἀπόστολοι διὰ τοῦ Κυρίου ἡμῶν Ἰησοῦ Χριστοῦ ἐκήρυξαν, τοῦ καὶ τῆς βασιλείας φρουροῦ, καὶ τῆς σῆς ῥώσεως προστάτου, ἵνα ταύτην κατασχόντες φυλάξωμεν, καὶ φυλάττοντες μέχρι τέλους διατηρήσωμεν. ἄτοπον γὰρ καὶ ἀθέμιστον ἐφάνη τῶν ὀρθῶς καὶ δικαίως ὡρισμένων τι μεταλλάσσειν, καὶ τῶν ἐν Νικαία κοινῆ μετὰ τοῦ ἐνδοξοτάτου σου πατρὸς καὶ βασιλέως Κωνσταντίνου ἐσκεμμένων, ὧν ἡ διδασκαλία τε καὶ τὸ φρόνημα διῆλθε καὶ ἐκηρύχθη εἰς πάσας ἀνθρώπων ἀκοάς τε καὶ διανοίας· ἥτις ἀντίπαλος μονή καὶ ὀλετὴρ τῆς Ἀρείου αἱρέσεως ὑπῆρξε· δι ἧς οὐ μόνον αὐτὴ, ἀλλὰ καὶ αἱ λοιπαὶ αἱρέσεις καθηρέθησαν· ἐν ἧ ὄντως καὶ τὸ προσθεῖναί τι σφαλερὸν, καὶ τὸ σφαλέσθαι ἐπικίνδυνον ὑπάρχει. ὡς εἴπερ καὶ θάτερον γένοιτο, ἔσται τοῖς ἐχθροῖς ἄδεια τοῦ ποιεῖν ἅπερ βούλοιντο· ὅθεν Οὐρσάκιός τε καὶ Οὐάλης ἐπειδὴ ἔκπαλαι μέτοχοί τε καὶ σύμφρονες τοῦ ἀρειανικοῦ δόγματος ἦσαν καθεστηκότες, καὶ τῆς ἡμετέρας κοινωνίας χωρισθέντες ἀπεφάνθησαν. ἧς ἵνα μετάσχωσιν, ἐφ οἷς ἑαυτοῖς συνεγνώκεισαν πλημμελήσαντες, μετανοίας τε καὶ συγγνώμης ἢξίουν τυχεῖν, ὡς καὶ τὰ ἔγγραφα τὰ ὑπ ἐκείνων γεγενημένα μαρτυρεῖ, δι ὧν ἁπάντων φειδὼ γεγένηται, καὶ τῶν ἐγκλημάτων συγγνώμη. ἧν δἐ ὁ καιρὸς καθ ὃν ταῦτα ἐπράττετο, ὅτε ἐν Μεδιολάνω τὸ συνέδριον τῆς συνόδου συνεκροτεῖτο· συμπαρόντων δὲ καὶ τῶν πρεσβυτέρων τῆς Ῥωμαίων ἐκκλησίας. ἐγνωκότες δὲ ἅμα καὶ τὸν μετὰ τὴν τελευτὴν ἄξιον μνήμης Κωνσταντῖνον, μετὰ πάσης ἀκριβείας, καὶ ἐξετάσεως τὴν συγγραφεῖσαν πίστιν ἐκτεθεικότα· ἐπειδὴ δὲ ὡς ἐξ ἀνθρώπων ἐγένετο βαπτισθεὶς, καὶ πρὸς τὴν ὀφειλομένην εἰρήνην ἀνεχώρησεν, ἄτοπον ἐνομίσαμεν εἶναι μετ ἐκεῖνόν τι καινοτομεῖν, καὶ τοσούτους ἁγίους ὁμολογητὰς καὶ μάρτυρας, τοὺς καὶ τοῦδε τοῦ δόγματος συγγραφεῖς τε καὶ εὑρετὰς ὑπεριδεῖν· οἵ τινες κατὰ τὸν παλαιὸν τῆς καθολικῆς ἐκκλησίας θεσμὸν, ἅπαντα φρονοῦντες διαμεμενήκασιν· ὧν ὁ Θεὸς τὴν πίστιν καὶ εἰς τοὺς σοὺς χρόνους τῆς βασιλείας μετέδωκε, διὰ τοῦ Κυρίου ἡμῶν Ἰησοῦ Χριστοῦ, δι οὗ σοι καὶ τὸ βασιλεύειν οὕτως ὑπῆρξεν, ὡς καὶ τῆς καθ ἡμᾶς οἰκουμένης κρατεῖν· πάλιν γοῦν οἱ ἀλεεινοὶ καὶ οἰκτροὶ τῶ φρονήματι, ἀθεμίστω φρονήματι τῆς δυσσεβοῦς φρονήσεως, κήρυκας ἑαυτοὺς ἀνήγγειλαν, καὶ ἐπιχειροῦσιν ἀνατρέπειν πᾶν τὸ τῆς ἀληθείας σύνταγμα· ὡς γὰρ κατὰ τὸ σὸν πρόσταγμα τὸ συνέδριον τῆς συνόδου συνεκροτεῖτο, κἀκεῖνον τῆς ἰδίας ἀπάτης ἐγύμνουν τὴν σκέψιν· ἐπειρῶντο γὰρ πανουργία τινὶ καὶ ταραχῆ προσφέροντές τι καινοτομεῖν τῆς τοιαύτης ἑτεροίας τοὺς συναλισκομένους, εὑρόντες, Γερμήνιον, Αὐξέντιον καὶ Γάϊον, τοὺς τὴν ἔριν, καὶ διχοστασίαν ἐμποιοῦν τας. ὧν ἡ διδασκαλία μία μὲν οὖσα, πᾶν πλῆθος βλασφημιῶν ὑπερβέβηκεν· ὡς δὲ συνεῖδον οὐχὶ τῆς αὐτῆς προαιρέσεως ὄντας, οὔτε ὁμογνωμονοῦντας ἐφ οἷς κακῶς ἐφρόνουν, εἰς τὸ συμβούλιον ἡμῶν μετήγαγον ἑαυτοὺς, ὡς δοκεῖν ἕτερον γράφειν· ἦν δὲ ὁ καιρὸς βραχὺς, ὁ καὶ τὰς γνώμας αὐτῶν ἐξελέγχων· ἵνα μὴ οὖν μὴ τοῖς αὐτοῖς ἀεὶ τὰ τῆς ἐκκλησίας περιπίπτη, καὶ ταραχὴ καὶ θόρυβος κυλινδούμενος ἅπαντα συγχέη, βέβαιον ἐφάνη τὰ πάλαι ὡρισμένα, ἔμμονα καὶ ἀμετακίνητα διαφυλάττειν· τοὺς δὲ προειρημένους, ἀπὸ τῆς ἡμετέρας κοινωνίας ἀποκεχωρίσθαι. δι ἣν αἰτίαν, τοὺς ἀναδιδάξαντας πρέσβεις πρὸς τὴν σὴν ἐπιείκειαν ἀπεστάλκαμεν, τὴν γνώμην τοῦ συνεδρίου διὰ τῆς ἐπιστολῆς μηνύσοντας· τοῖς γε πρεσβεύουσι, πρό γε πάντων τοῦτο παρακελευόμεθα τὸ τὴν ἀλήθειαν πιστώσασθαι, ἐκ τῶν πάλαι ἀρχαίων καὶ δικαίων ὁρμωμένους, οἱ καὶ τὴν σὴν ἀναδείξουσιν ὁσιότητα, ὅτι οὐχ ὥσπερ ἔφησαν Οὐρσάκιός τε καὶ Οὐάλης, ἔσται εἰρήνη, εἴπερ τι τῶν δικαίων ἀνατραπείη· πῶς γὰρ εἰρήνην οἷόν τε ἄγειν, τοὺς τὴν εἰρήνην καταλύοντας; μᾶλλον γὰρ ἔρις καὶ ταραχὴ ἐκ τούτων σὺν ταῖς λοιπαῖς πόλεσι, καὶ τῆ Ῥωμαίων ἐκκλησία γενήσεται· διὸ δὲ καὶ ἱκετεύομεν τὴν σὴν ἐπιείκειαν, ἴνα προσηνέσιν ἀκοαῖς καὶ γαληναίω βλέμματι τὰ τῆς ἡμετέρας πρεσβείας ἀθρήσειας, μὴ τε πρὸς ὕβριν τῶν τετελευτηκότων καινόν τι μεταλλάττειν ἐπιτρέψειας, ἀλλ ἐάσεις ἡμᾶς ἐμμένειν τοῖς παρὰ τῶν προγόνων ὁρισθεῖσί τε, καὶ νενομοθετημένοις, οὓς ἅπαντα μετὰ ἀγχινοίας τε καὶ φρονήσεως, καὶ Πνεύματος ἁγίου πεποιηκέναι ἐφήσαμεν ἄν. τὰ γὰρ νῦν παρ ἐκείνων καινοτοκούμενα, τοῖς μὲν πιστεύσασιν ἀπιστίαν ἐμποιεῖ, τοῖς δὲ ἀπιστήσασιν ὠμότητα· ἱκετεύομεν δὲ ἔτι ἵνα κελεύσης τοὺς ἐπισκόπους, τοὺς ἐν ταῖς ἀλλοδαπαῖς διατρίβοντας, οὓς καὶ τὸ τῆς ἡλικίας ἐπίπονον, καὶ τὸ τῆς πενίας ἐνδεὲς τρύει, τὴν εἰς τὴν οἰκίαν ἀνακομιδὴν ποιήσασθαι ῥαδίαν, ἵνα μὴ ἔρημοι τῶν ἐπισκόπων ἀφωρισμένων αἱ ἐκκλησίαι διαμένωσιν· ἔτι δὲ πρὸς ἅπασι καὶ τοῦτο δεόμεθα, ἵνα μὴ τε ἐλλείπα τι τῶν προϋπαρξάντων, μὴ τε πλεονάζη, ἀλλὰ πάντα ἄῤῥηκτα διαμένη ἐκ τῆς τοῦ σοῦ πατρὸς εὐσεβείας, καὶ εἰς τὸν νῦν χρόνον διαφυλαττόμενα· μήτε λοιπὸν ἡμᾶς μοχθεῖν, καὶ ἐκτὸς τῶν ἰδίων παροικιῶν ἀλλοτρίους ἐπιτρέψειας γενέσθαι, ἀλλ ἵνα οἱ ἐπίσκοποι συν τοῖς ἰδίοις λαοῖς μετ εἰρήνης εἰς εὐχάς τε καὶ λατρείας σχολὴν ἄγοιεν ἱκετεύοντες ὑπὲρ τῆς σῆς σωτηρίας καὶ βασιλείας καὶ εἰρήνης, ἣν ἡ θειότης σοι εἰς τὸ διηνεκὲς χαριεῖται· οἱ δὲ ἡμέτεροι πρέσβεις τὰς ὑπογραφὰς, καὶ τὰς τῶν ἐπισκόπων προσηγορίας κομίζουσιν, οἵ τινες καὶ ἐξ αὐτῶν τῶν θείων γραφῶν, τὴν σὴν ἀναδιδάξουσι θειότητα.
 
 ### EPISTOLA CONSTANTII AD EAMDEM SYNODUM. Episcopos Arimini suum ab expeditione barbarica reditum exspectare jubet imperator.
 
 
-[0570B] {#pl.13.0570b}
+[570B] {#pl.13.570b}
 12 EPISTOLA CONSTANTII AD EAMDEM SYNODUM. Episcopos Arimini suum ab expeditione barbarica reditum exspectare jubet imperator. 13
 
 
-[0569] {#pl.13.0569}
+[569] {#pl.13.569}
 Constantius victor et triumphator Augustus, omnibus episcopis, qui sunt Arimini coacti, salutem.
 
 
-[0569C] {#pl.13.0569c}
+[569C] {#pl.13.569c}
 Quamquam vestrae sanctitati minime obscurum est, nos maximam curam divinae et venerandae religionis Christi semper habuisse: tamen viginti episcopos, quos vestra prudentia ad legationem vestram obeundam misistis, hoc tempore ad nostrum conspectum admittendi, otium non erat; nam expeditio, quam contra barbaros in praesentia suscipimus, nos districtos tenet: et par est (uti nostis) ut ei, qui sit sacrosanctae religionis negotia tractaturus, animus ab omni cura et perturbatione liber sit. Proinde episcopis mandavimus, ut Hadrianopoli nostrum reditum exspectent: uti, cum ea quae ad rempublicam pertinent, rite procurata fuerint; illa deinceps, quae sint nobis proposituri, diligenter audire expendereque possimus. Vestrae autem gravitati interea ne molestum sit eorum reversionem exspectare; ut cum redierint, nostraque retulerint ad vos responsa, illa quae sint ex usu Ecclesiae catholicae futura, possitis ad exitum perducere.
 
 
-[0569D] {#pl.13.0569d}
+[569D] {#pl.13.569d}
 Κωνστάντιος, νικητὴς καὶ θριαμβευτὴς, Αὔγουστος, πᾶσι τοῖς ἐν Ἀριμίνω ἐπισκόποις συνελθοῦσιν.
 
 
-[0570C] {#pl.13.0570c}
+[570C] {#pl.13.570c}
 Ἀεὶ προηγουμένην ἔχειν ἡμᾶς φροντίδα, περὶ τοῦ θείου καὶ προσκυνητοῦ νόμου οὐδὲ ἡ ὑμετέρα χρηστότης ἀγνοεῖ· ἀλλὰ νῦν τοὺς ἀπὸ τῆς συνέσεως ἡμῶν ἀποσταλέντας εἴκοσι ἐπισκόπους ἀναδεξαμένους τὴν παρ ἡμῶν πρεσβείαν, τέως οὐκ ἢδυνήθημεν ἰδεῖν· ἀναγκαία γὰρ ἡμῖν ἡ πρὸς τοὺς βαρβάρους ὁδός· καὶ ὡς οἴδατε, πρέπει τὴν ψυχὴν καθαρὰν οὖσαν ἀπὸ πάσης φροντίδος, τὰ περὶ τοῦ θείου νόμου γυμνάζειν. τοιγαροῦν τοὺς ἐπισκόπους ἐκελεύσαμεν ἐν τῆ Ἀδριάνου πόλει, ἐκδέξασθαι τὴν ἡμετέραν ἐπάνοδον· ἵν ἐπειδὰν πάντα καλῶς διατεθῆ τὰ δημόσια, τότε λοιπὸν ὅπερ ὑποβάλλουσιν ἀκοῦσαι, καὶ δοκιμάσαι δυνηθῶμεν· τῆ μέντοι στεῤῥότητι ὑμῶν μὴ βαρὺ φανέσθω, ὥστε ἐκδέξασθαι τὴν αὐτῶν ἐπάνοδον· ἵν ἐπειδὰν ἐπανέλθωσι κωμίζοντες ὑμῖν τὰς ἡμετέρας ἀποκρίσεις, δυνηθῆτε εἰς πέρας ἀγαγεῖν τὰ πρὸς τὴν λυσιτέλειαν ἀνήκοντα τῆ καθολικῆ ἐκκλησία.
 
 ### EPISTOLA SECUNDA SYNODI ARIMINENSIS AD CONSTANTIUM. Petit synodus veniam Arimino discedendi ante hiemis asperitatem.
 
 
-[0570D] {#pl.13.0570d}
+[570D] {#pl.13.570d}
 EPISTOLA SECUNDA SYNODI ARIMINENSIS AD CONSTANTIUM. Petit synodus veniam Arimino discedendi ante hiemis asperitatem. 14
 
 
-[0569] {#pl.13.0569}
+[569] {#pl.13.569.2}
 Tuae clementiae litteras accepimus, imperator sanctissime, ex quibus didicimus, tibi, propter necessaria reipublicae negotia, eo tempore non satis suppetivisse otii legatos nostros in conspectum tuum admittendi, nobisque in mandatis dare, ut illorum reditum usque eo exspectemus, quoad tua prudentia intellexerit ea, quae sint a nobis convenienter majorum nostrorum institutis decisa decretaque. Caeterum jam per hasce litteras confitemur, tibique confirmamus, nos a nostro proposito et sententia nequaquam discessuros: legatis etiam nostris idem imperavimus. Quamobrem rogamus te, ut placido vultu litteras hasce, a nostra modestia ad te perscriptas, legendas cures: quin etiam ea, quae nostris legatis obeunda imposuimus, aequi bonique consulas. Illud praeterea tua benignitas ista nobiscum intelligit, quam tristis et acerba res sit, tot ecclesias, in tuis istis beatissimis temporibus, episcopis suis destitutas esse: et propterea tuam clementiam iterum obtestamur, imperator augustissime, ut ante hiemis asperitatem (modo tuae pietati ita visum fuerit) nobis ad nostras Ecclesias revertendi facias potestatem, quo possimus Deo Patri omnipotenti, et Domino ac Salvatori nostro Christo Filio ejus unigenito, pro tuo regno consuetas preces cum populo fundere, sicut et ante semper fecimus, et adhuc facere non desistimus.
 
 
-[0571B] {#pl.13.0571b}
+[571B] {#pl.13.571b}
 Τὰ γράμματα τῆς σῆς φιλανθρωπίας ἐδεξάμεθα, κύριε θεοφιλέστατε βασιλεῦ, τὰ περιέχοντα διὰ τὴν τῶν δημοσίων ἀνάγκην, τέως μὴ δεδυνῆσθαί σε τοὺς ἡμετέροὺς πρέσβεις θεωρῆσαι· ἡμᾶς δὲ κελεύεις ἐκδέξασθαι τὴν αὐτῶν ἐπάνοδον ἕως ἂν τὰ παρ ἡμῶν ὁρισθέντα ἀκολούθως τοῖς προγόνοις ἡμῶν ἐπιγνῶ παρ αὐτῶν ἡ σὴ εὐλάβεια· ἀλλὰ καὶ νῦν διὰ τούτων τῶν γραμμάτων ὁμολογοῦμεν καὶ διαβεβαιούμεθα, μηδαμῶς ἡμᾶς ἀναχωρεῖν τῆς ἡμετέρας προθέσεως· τοῦτο γὰρ καὶ τοῖς πρέσβεσιν ἡμῶν ἐνετειλάμεθα· ἀξιοῦμεν τοίνυν ὅπως γαληναία τῆ προσόψει, τάτε νῦν γράμματα τῆς ἡμετέρας μετριότητος κελεύσεις ἀναγνωσθῆναι· ἀλλὰ γὰρ κἀκεῖνα ἃ διὰ τῶν πρέσβεων ἡμῶν ἐνετειλάμεθα ἡδέως ὑπόδεξαι· ἐκεῖνο μέντοι συνορᾶ μεθ ἡμῶν καὶ ἡ σὴ ἡμερότης, ὅση νῦν ἐστι λύπη καὶ κατήφεια, ὅτι ἐν τοῖς μακαριωτάτοις καιροῖς τοσαῦται ἐκκλησίαι χωρὶς ἐπισκόπων εἰσι· καὶ διὰ τοῦτο πάλιν τὴν σὴν φιλανθρωπίαν ἀξιοῦμεν, κύριε θεοφιλέστατε βασιλεῦ, ὅπως πρὸ τῆς τραχύτητος τῶν χειμώνων, εἴπερ ἀρέσειε τῆ σῆ εὐσεβεία, κελεύσεις ἡμᾶς εἰς τὰς ἡμετέρας ἐκκλησίας ἐπανελθεῖν, ὑπὲρ τοῦ δύνασθαι ἡμᾶς τῶ παντοκράτορι Θεῶ καὶ τῶ δεσπότη καὶ σωτῆρι ἡμῶν Χριστῶ, τῶ υἱῶ αὐτοῦ τῶ μονογενεῖ, ὑπὲρ τῆς σῆς βασιλείας, τὰς ἐθίμους εὐχὰς μετὰ τῶν λαῶν ἀποπληροῦν, καθὼς καὶ ἀεὶ ἐπετελέσαμεν καὶ νῦν ἐχόμενοι.
 
 ### ANNO DOMINI CCCLXV. EPISTOLA EPISCOPORUM ITALIAE ILLYRICIS DE FIDE NICAENA SUSCEPTA GRATULANTIUM.
 
 
-[0572B] {#pl.13.0572b}
+[572B] {#pl.13.572b}
 ANNO DOMINI CCCLXV. 15 EPISTOLA EPISCOPORUM ITALIAE ILLYRICIS DE FIDE NICAENA SUSCEPTA GRATULANTIUM.
 
 
-[0571] {#pl.13.0571}
+[571] {#pl.13.571}
 Dilectissimis fratribus per Illyricum fidem paternam retinentibus, episcopi Italiae, in Domino aeternam salutem.
 
 
-[0571B] {#pl.13.0571b}
+[571B] {#pl.13.571b.2}
 Divini muneris gratia est, ut secundum apostolum omnes unum sapere, omnes unum confiteri coeperimus: et quantum ad Italiam pertinet, cum 16 fidei paternae, hoc est apud Nicaeam scriptae se reddidit, fraudem quam passa est apud Ariminum recognoscens, Illyricum etiam Deum clementi nutu respexisse gaudemus, et consortio infidelitatis, quo gravabatur, abjecto, ea quae sunt rectae sententiae probare coepisse, gratulamur. Nostram igitur, dilectissimi fratres, unam eamdemque accipite firmam subscriptione sententiam. Nicaeni tractatus adversus Arium, Sabelliumque, cujus Photinus partiaria haereditate damnatur, decreta servamus. Ariminensis concilii statuta quorumdam tergiversatione corrupta, consensu omnium provinciarum jure rescindimus; quorum etiam exemplaria transmittenda censuimus, ut nec in fide retinenda, nec in confutando Ariminensi concilio aliqua videretur 17 condescensio.
 
 
-[0572B] {#pl.13.0572b}
+[572B] {#pl.13.572b.2}
 Quicumque igitur nostrae unanimitatis optat habere consortium, quicumque individuam pacem nobiscum habere desiderat, quae sunt nostrae sententiae, comprobare festinet, et fidei nobis memoratae subscriptionem, et rescissionem Ariminensis concilii sine ambiguitate mittendo. Id certe petimus, quod complurium harum provinciarum porrigimus ipsi consensum. Auctores autem haeresis Arianae vel Aetianae Valentem et Ursacium, caeterosque eorumdem consortes, non nunc esse quod manifestari apud Illyricum coeperunt, sed olim condemnasse, manifestum est.
 
 ### EPISTOLA SYNODI SINGEDUNENSIS AD GERMINIUM SEMIARIANUM.
 
 
-[0572C] {#pl.13.0572c}
+[572C] {#pl.13.572c}
 18 EPISTOLA SYNODI SINGEDUNENSIS AD GERMINIUM SEMIARIANUM.
 
 
-[0571] {#pl.13.0571}
+[571] {#pl.13.571.2}
 Domino religiosissimo fratri Germinio, Valens, Ursacius, Gaius et Paulus, salutem.
 
 
-[0571D] {#pl.13.0571d}
+[571D] {#pl.13.571d}
 Cum de spe et salute sollicitudo incumbit, magis laudandi esse debent qui solliciti sunt, quam reprehensionem aliquam sustinere. Salus autem ac spes principaliter in fide catholica consistit: et ideo 19 quamvis conventione ad omnes nostros fratres et coepiscopos nostros Valente et Paulo admonita noluerit, ad id quod rumor 20 latitat de te respondere, domine religiosissime, tamen quia litteris tuis testificatus es, te in eadem charitate perseverare, et paratum esse illibatam dilectionem habere erga nos ostendere; propterea in unum apud 21 Singedimum congregati, iterum his commonefacimus sanctitatem tuam, ut omni occasione ambigui exclusa, digneris rursus rescribere nobis, si a fide catholica, quae Arimini a sancto concilio exposita confirmataque est, cui etiam universi Orientis episcopi consenserunt, sicut jam professus es te non recessurum, apertus 22 quaeritur significes. Est autem hoc, sicut in ea cautum est: Similem dicimus Filium Patri secundum Scripturas, non secundum substantiam, aut per omnia, sed absolute. Si enim haec expositio immutata fuerit, manifeste quondam Basilii perfida assertio, propter quam synodus facta est, qua etiam merito damnata est, reparabitur. Dignare igitur hoc quod quaeritur, evidenter litteris tuis declarare: non dixisse, aut dicere, vel dicturum, similem esse per omnia Filium Patri, excepta innativitate, ne quod perlatores litterarum Jovianus diaconus et Martyrius subdiaconus verbo deprecationis suae, ante praedictos dominos meos fratres, et coepiscopos nostros Valentem et Paulum asserebant, magis credibile esse videatur, quia per omnia similem esse Filium Patri profitearis. Si enim sic te, sicut optavimus, sentire scriptis tuis manifestaveris, querelam pro injuria a quibusdam clericis tuis Palladio et Gaio fratribus et coepiscopis nostris factam, licet nolueris, sicut prima conventione admonitus es, exquirere, ad 23 aestimationem tuam pertinet, illis scilicet praestantibus pro sua temeritate rationem. Haec per Secundianum presbyterum, Pullentium lectorem, et Candidianum exorcistam transmisimus charitati tuae, decimo quinto Calendas januarii, Gratiano nobilissimo P. et Dagalaifo consulibus, exemplum penes nos retinentes.
 
 ### EPISTOLA GERMINII SEMIARIANI ADVERSUS ARIANOS.
 
 
-[0574A] {#pl.13.0574a}
+[574A] {#pl.13.574a}
 24 EPISTOLA GERMINII SEMIARIANI ADVERSUS ARIANOS.
 
 
-[0573] {#pl.13.0573}
+[573] {#pl.13.573}
 Dominis fratribus religiosissimis Rufiano, Palladio, Severino, Nichae, Heliodoro, Romulo, Muciano, et Stercorio, Germinius in Domino salutem.
 
 
-[0573B] {#pl.13.0573b}
+[573B] {#pl.13.573b}
 Vitalis nunc militantis in officio sublimis praefecturae relatione comperimus, desiderare sanctitatem vestram significari vobis aperte, quid est quod de fide nostra Valenti, Ursacio, Gaio et Paulo displiceat. Necessarium duxi his litteris patefaciendum sanctitati vestrae, et id quod in 25 vobis ipsis ab initio esse confido, dicere, nos hoc quod a patribus traditum accepimus, et divinis scripturis, quod semel didicimus et quotidie docemus, Christum Dei Filium Dominum nostrum per omnia Patri similem, excepta innativitate, Deum de Deo, lumen de lumine, virtutem de virtute, integrum de integro, perfectum de perfecto, ante saecula et ante universa, quae intelligi vel dici possunt, genitum, cujus nativitatem nemo scit nisi solus Pater, ipso Filio asserente: Quia nemo novit Filium nisi Pater, neque Patrem quis novit nisi Filius, et cui voluerit Filius revelare (Matth. XI) : per quem facta sunt omnia, sine quo factum est nihil (Joan. I) , secundum divinas voces ipsius Salvatoris nostri Filii dicentis: Pater meus usque modo operatur, et ego operor (Joan. V) . Et iterum: Quaecumque enim Pater facit, haec et similiter Filius facit (Ibidem) . Et iterum: Ego et Pater unum sumus. Et iterum: Qui me vidit, vidit et Patrem. Et iterum: Quo modo Pater vitam habet a semetipso, ita dedit et Filio vitam habere in semetipso (Joan. XIV) . Et iterum: Sicut Pater suscitat mortuos et vivificat, ita et Filius 26 quod vult, vivificat. Et iterum: Creditis in Deum, et in me credite (Joan. V) . Et iterum: Neque enim Pater judicat quemquam; sed omne judicium dedit Filio, ut omnes honorificent Filium, sicut honorificant Patrem. Et iterum cui Pater dixit: Faciamus hominem ad imaginem et similitudinem nostram (Gen. I) : nec dixit, ad imaginem tuam, vel ad imaginem meam, ne aliquam dissimilitudinem in Filii sui divinitate demonstraret, sed propterea conjunxit ad imaginem et similitudinem nostram, ut Filium suum sibi similem per omnia Deum manifestaret. Iterum Evangelista: Vidimus gloriam ejus, gloriam quasi unigeniti a Patre, plenum gratia et veritate (Joan. I) . Et Apostolus ad Corinthios: In quibus Deus hujus saeculi excaecavit mentes infidelium, ut non refulgerent illuminatione evangelii gloriae Christi, quae est imago Dei (II Cor. IV) . Et iterum idem Apostolus: Et transtulit nos in regno Filii charitatis 27 , in quo habemus redemptionem et remissionem peccatorum, qui est imago Dei invisibilis, primogenitus omnis creaturae (I Thess. I) . Et iterum idem Apostolus: Hoc enim sentite in vobis quod et in Christo Jesu, qui cum in forma Dei esset, non rapinam arbitratus est, se esse aequalem Deo, sed semetipsum exinanivit, formam servi accipiens, in similitudinem hominum factus (Philip. IV) . Quis non intelligat, quia quemadmodum secundum servi formam vera fuit caro nostra in Christo, ita et in Dei forma vera sit divinitas Patris in Filio? Et iterum: Videte ne quis vos seducat per philosophiam et inanem fallaciam, secundum traditionem hominum, secundum elementa hujus mundi, et non secundum Christum, quia in ipso habitat omnis plenitudo divinitatis corporaliter (II Coloss. II, 8) . Si ergo omnis plenitudo divinitatis inhabitat in Christo, jam non ex parte similis, et ex parte dissimilis, sicut nunc asserunt, qui propter contentionem suae libidinis retrorsum abeuntes, semetipsos a nobis 28 avertunt.
 
 
-[0574C] {#pl.13.0574c}
+[574C] {#pl.13.574c}
 Nam quod putant se pro magno de divinis scripturis proferre, ut dicant, Christum facturam et creaturam: e contrario nos secundum scripturas dicimus, et viam, et januam, et lapidem offensionis, et petram scandali, et fundamentum, et brachium, et manum, et sapientiam, et verbum, et agnum, et ovem, et pastorem, et sacerdotem, et vitam, et diem, et alia. Sed haec omnia sic intelligimus et dicimus, ut virtutes et operationes Filii Dei intelligamus, non ut divinam ejus ex Patre nativitatem hujuscemodi nominibus comparemus, quia ex nihilo omnia per Filium facta sunt, Filius autem non ex nihilo, sed ex Deo Patre est genitus.
 
 
-[0574D] {#pl.13.0574d}
+[574D] {#pl.13.574d}
 Valentis vafricies notata. -- Miror autem praedictum Valentem aut oblitum esse, aut certe subdole dissimulare, quid in praeteritum gestum definitumque sit. Nam sub bonae memoriae Constantio imperatore quando inter quosdam coeperat esse de fide dissensio, in conspectu ejusdem imperatoris praesentibus Georgio episcopo Alexandrinae ecclesiae, Pelusinorum, Basilio episcopo tunc Anquiritano, praesente etiam ipso Valente et Ursacio, et 29 in ea pravitate, post habitam usque in noctem de fide disputationem, et ad certam regulam perductam, Marcum ab omnibus nobis 30 ejectum fidem dictasse, in qua fide sic conscriptum est: Filium similem Patri per omnia, ut sanctae dicunt, et docent scripturae: cujus integrae professioni consensimus omnes, et manu nostra subscripsimus. Si autem nunc aliquid spiritus hujus mundi suggerit, ex aperto adhuc scire non possumus. Nam, ut nos professi sumus de scripturis, per omnia similem Filium Patri excepta innativitate, exponant et illi de scripturis, quemadmodum parte similis sit, parte dissimilis. Et ideo, fratres dilectissimi, haec intrepidanter et sine mora vestrae dilectionis ad conscientiam, per Cyriacum officialem, cujus prima inventa occasio est post Carinium diaconum, quem ad vos misi, professionem destinavi, ut per vestram quoque vigilantissimam devotionem apud Deum, universae fraternitati intimetur, ne quis 31 fallacia diaboli laqueis ignorans implicetur. Jam vestrae est unanimitatis rescribere mihi, quid vobis sanctus Spiritus suggerat. Sane intimo charitati vestrae, me huic epistolae, propterea quod manus dolerem, subscribere non potuisse: subscribendum autem mandasse fratribus et compresbyteris nostris Innocentio, Octavio, et Catulo.
 
 ### ANNO DOMINI CCCLXX. CONSTITUTIO VALENTINIANI IMPERATORIS AD DAMASUM PAPAM.( Ex Coust. pag. 473.)
 
 
-[0576A] {#pl.13.0576a}
+[576A] {#pl.13.576a}
 ANNO DOMINI CCCLXX. CONSTITUTIO VALENTINIANI IMPERATORIS AD DAMASUM PAPAM.( Ex Coust. pag. 473.)
 
 
-[0575] {#pl.13.0575}
+[575] {#pl.13.575}
 Ut ecclesiastici et continentes de viduarum bonis nihil vel testamento, vel donatione valeant percipere.
 
 
-[0575B] {#pl.13.0575b}
+[575B] {#pl.13.575b}
 Imperatores Valentinianus, 32 Valens et Gratianus augusti ad Damasum episcopum urbis Romae. Ecclesiastici aut ex ecclesiasticis, vel qui 33 continentium se volunt nomine nuncupari, viduarum ac pupillorum domos non adeant; sed publicis 34 exterminentur judiciis, si posthac eos affines eorum vel propinqui putaverint deferendos. Censemus etiam, ut memorati nihil de ejus mulieris, cui se privatim sub praetextu religionis adjunxerint, liberalitate quacumque vel 35 extremo judicio possint adipisci: et omne in tantum inefficax sit, quod aliqui horum ab his fuerit derelictum, ut neque per subjectam 36 personam valeant aliquid vel donatione vel testamento percipere. Quin etiam si forte post admonitionem legis nostrae, aliquid iisdem eae feminae vel donatione vel extremo judicio putaverint relinquendum, id fiscus usurpet. Caeterum si 37 earum qui voluntate percipiunt, ad quarum successionem vel bona jure civili vel edicti beneficiis adjuvantur, capiant ut propinqui. 38 Lecta in ecclesiis romanis IV Kalendas Augusti Valentiniano et Valente tertio Augustis consulibus.
 
 ### ANNO DOMINI CCCLXXVIII VEL CCCLXXXI. EPISTOLA ROMANI CONCILII SUB DAMASO HABITI AD GRATIANUM ET VALENTINIANUM IMPERATORES.( Coust. p. 523.)
 
 
-[0576B] {#pl.13.0576b}
+[576B] {#pl.13.576b}
 ANNO DOMINI CCCLXXVIII VEL CCCLXXXI. EPISTOLA ROMANI 39 CONCILII SUB DAMASO HABITI AD GRATIANUM ET VALENTINIANUM IMPERATORES.( Coust. p. 523.)
 
 
-[0575] {#pl.13.0575}
+[575] {#pl.13.575.2}
 Ut exsecutioni prospiciant legis, qua sanxerant, ut de religione religionis pontifex cum consortibus judicaret, et ut sacerdos nulli usquam profani judicis sententiae facile subjaceret.
 
 
-[0575D] {#pl.13.0575d}
+[575D] {#pl.13.575d}
 1. Ut quod imperatores jam sponte concesserant, effectu non careat. --Et hoc gloriae vestrae, clementissimi principes, pietatisque est illustre documentum, quod innumeri fere ex diffusis Italiae partibus ad sublime sedis apostolicae sacrarium congregati, cum quaereremus quid pro ecclesiarum statu poscendum esset a vobis, nihil melius potuimus reperire, quam quod spontanea vestri providentia contulistis. Videmus quod nec rogandi jam pudor esse debeat, nec 41 impetranda beneficia jam vestra sint, et imperialium series decretorum pro nobis ambiat. Nam quod ad aequitatem petitionis attinet, jam dudum meruimus impetrare quae poscimus: quod vero ad necessitatem spectat orandi, ita impetratorum caremus effectu, ut iterum impetrare cupiamus. Quod quidem, clementissimi principes, hominum perditorum exponit amentiam, vestrae autem justitiae munus accumulat, ut in Ecclesia vestra beneficia saepius conferantur.
 
 
-[0577A] {#pl.13.0577a}
+[577A] {#pl.13.577a}
 2. Lex de causa religionis judicandi potestatem Rom. pontifici tribuens. -- Namque a principio, divino repleti spiritu, et sanctorum Apostolorum, quorum habetis in vestro honore suffragium, servantes in dominica religione praeceptum, statuistis ad redintegrandum corpus Ecclesiae, quod furor Ursini, qui honorem arripere est conatus indebitum, diversas secuerat in partes, ut auctore 42 damnato, caeterisque, quos ad turbarum sibi incentiva sociaverat, sicut oportebat, a perditi conjunctione divulsis, de reliquis ecclesiarum sacerdotibus episcopus Romanus haberet examen: ut et de religione religionis pontifex cum consortibus judicaret, nec ulla fieri videretur injuria sacerdotio, si sacerdos nulli usquam profani judicis, quod plerumque contingere poterat, arbitrio facile subjaceret.
 
 
-[0578A] {#pl.13.0578a}
+[578A] {#pl.13.578a}
 3. Legis hujus laus. -- Praeclara ista plane et religiosis principibus digna sententia, quae divino ministerio plurimum deferat, nec pateat errori. Quid enim dignius, quam ut is demum judicet de sacerdotis errato, qui vel internae conscientiae favorem sine periculo suo parere se non posse cognoscat; seque reatu implicet, si absolvat indignum, vel si damnet innoxium; qui postremo dum injuriam religionis ulciscitur, non eam in lateribus 43 innocentium, sed accusati quaerat in moribus? Quam multos etenim saepe patuit, quos absolverint judicia, ab episcopis esse damnatos, et quos judicia damnaverint, absolutos? ut melior eorum sit causa, qui non saecularia judicia, sed divina pensantes, abstulerunt supplicium suum, ne vexarentur innoxii, quam qui vitam suam tormentis innocentium probaverunt. Compluria texeremus, tranquillissimi principes, nisi esset injuria asseri magis decreta imperialia, quam teneri.
 
 
-[0578B] {#pl.13.0578b}
+[578B] {#pl.13.578b}
 4. Ut eadem lex firmetur. Ursinus motus occulte ciet. -- Sed quoniam, licet jamdudum vestrae clementiae judicio 44 relegatus Ursinus, per eos quos illicite sacrilegus ordinavit, vilissimum quemque, occulte licet, sollicitare conatur, eoque exemplo nonnulli episcopi, qui male ecclesiis incubant, usu temeritatis suae et profani conspiratione contemptus, ne adquiescant Romani sacerdotis judicio, lacessunt; ita ut etiam qui se intelligunt pro meritorum suorum ratione damnandos, vel damnatos esse viderunt, redempta vulgi multitudine, judices suos terrore mortis exagitent, contemptisque cognitoribus vel fugatis, illicitum obtineant sacerdotium: idcirco statuti imperialis non novitatem, sed firmitudinem postulamus. Indignum quippe est, ut conventus quisque adhibita manu eo sit munitior, quo flagitiosior fuerit.
 
 
-[0579A] {#pl.13.0579a}
+[579A] {#pl.13.579a}
 5. Episcopi depositi ecclesias retinent. --Sicut 45 Parmensis episcopus, dejectus judicio nostro, ecclesiam tamen retinet impudenter. Damnatus aeque Florentius Puteolanus, postea quam dejectus est, cum aures tranquillitatis vestrae inquietasset, atque hujuscemodi rescriptum 46 meruisset, ut si judicio sacerdotum in urbe Roma fuisset depositus, ne vocem quidem in judiciis proferre deberet, post sextum annum repsit ad civitatem, tenuit ecclesiam, multas in oppido Puteolano, de quo dejectus fuerat, seditiones insolentia concitavit.
 
 
-[0579B] {#pl.13.0579b}
+[579B] {#pl.13.579b}
 6. Restitutus causam dicere jussus praeceptum eludit. --Per Africam quoque Restitutum nomine causam dicere apud episcopos jussit vestra clementia. Debuit adquiescere: sed idem saeva et insolentium manu a causae dicendae necessitate diffugit.
 
 
-[0580A] {#pl.13.0580a}
+[580A] {#pl.13.580a}
 7. Claudianus pseudoepiscopus Donatista Romae nefanda audet. --Per Africam rursum sacrilegos rebaptizatores nutu Dei praecepistis 47 expelli: sed ab expulsis Claudianus est ordinatus, et ad perturbandam urbem Romam quasi 48 episcopus destinatur. Qui contra Scripturae praecepta divinae, contra jura evangelica, vacuos omnes mysteriorum, atque, ut ejus verbum exprimamus, paganos 49 fuisse vel praeteriti temporis dicat episcopos, vel praesentis. Quem quidem jussit tranquillitas vestra Roma pulsum patriam repetere propriam. Sed contemptis judiciis, et quidem saepe constrictus, residet tamen, sollicitans pretio frequenter pauperiores, et redemptos rebaptizare non veretur. Spoliat magis eo quod fuerant consecuti, quam tribuit quod manifestum est bis non posse conferri.
 
 
-[0580B] {#pl.13.0580b}
+[580B] {#pl.13.580b}
 8. Ursinus Isaacum subornat Damasi accusatorem. -- Sic denique factio profecit Ursini, ut Isaac 50 Judaeo subornato, qui facto ad synagogam recursu coelestia mysteria profanavit, sancti fratris nostri Damasi peteretur caput, sanguis innocentium funderetur, componerentur doli, quibus divino plane instinctu providentia vestrae pietatis occurrit, spoliaretur prope ecclesia omnibus ministeriis, ea fraude videlicet, ut dum causam dicit qui in omnes judex fuerat constitutus, nemo esset qui de lapsis, vel certe de factiosis posset episcopatus invasoribus judicare.
 9. Damasus insons probatur: Isaac calumniae poenas luit. Judicio ecclesiastico resistens quo pacto coercendus. -- Quia igitur vestrae judicio tranquillitatis probata est innocentia memorati fratris nostri Damasi, integritas praedicata est, Isaac quoque ipse, ubi ea quae detulit probare non potuit, meritorum suorum sortem 51 tulit: quaesumus clementiam vestram, ne rursus in plurimis causis videamur onerosi, ut jubere pietas vestra dignetur, quicumque vel ejus, vel nostro judicio, qui catholici sumus, fuerit condemnatus, atque injuste voluerit ecclesiam retinere, vel vocatus 52 a sacerdotali judicio per contumaciam non adesse, seu ab illustribus viris praefectis praetorio Italiae vestrae, sive a Vicario accitus ad urbem Romam veniat: aut si in longinquioribus partibus hujusmodi emerserit quaestio, ad metropolitani per locorum judicia deducatur examen: vel si ipse metropolitanus est, Romam necessario, vel ad eos quos Romanus episcopus judices dederit, contendere sine dilatione jubeatur: ita ut qui depositi fuerint, ab ejus tantum civitatis finibus segregentur, in qua gesserint sacerdotium, ne rursus impudenter usurpent quod jure sublatum sit. Certe si vel metropolitani, vel cujusce alterius sacerdotis suspecta gratia vel iniquitas fuerit, vel ad Romanum episcopum, vel ad concilium certe quindecim 53 episcoporum finitimorum ei liceat provocare. Quicumque vero ita meruerit excludi, sileat et quiescat; et si Dei judicium non veretur, minus tamen peccare vel necessitate cogatur: ut saltem de caetero pacifici atque concordes serenitati vestrae congruas apud Dominum nostrum referre gratias possimus.
 
 
-[0582A] {#pl.13.0582a}
+[582A] {#pl.13.582a}
 10. Damaso uti licuisse jure, quo sacerdotum causa judiciis sacerdotum attribuitur. --Memoratus frater noster Damasus, quoniam in sua causa vestri tenet insigne judicii, non fiat inferior his, quibus etsi aequalis est munere, praerogativa tamen apostolicae sedis excellit, ut judiciis publicis 54 videantur esse subjecti, quibus sacerdotale caput lex vestra summovit. In quo post sententiam non videtur declinare judicium, sed delatam a vobis honorificentiam flagitare. Nam quod ad leges publicas pertinet, quae potest esse vita munitior, quam vestra clementia qua innititur 55 judicata? Quod vero ad praedicandam episcopi conscientiam 56 , severioribus se dedit ipse judiciis sacerdotum, a quibus non nominis, sed etiam morum ratio pensatur, ne quis iterum calumniator exsistens, dum memoratum conatur appetere, virum quidem ipsum non queat laedere, quem innocentia sua munit; religioni tamen fiat injuria in vexationibus ministrorum.
 
 
-[0582B] {#pl.13.0582b}
+[582B] {#pl.13.582b}
 11. Ut episcopus Romanus aut apud suum aut apud imperiale concilium se defendat. Judici facta inquirere, non de iis sententiam ferre liceat. A tormentis abhorret sacerdotis religio. -- Accipite aliud quoque, quod vir sanctus vestrae magis conferre pietati, quam sibi praestare desiderat, nec derogare cuiquam, sed principibus arrogare; quoniam non novum aliquid petit, sed sequitur exempla majorum: ut episcopus Romanus, si concilio ejus causa non creditur, apud concilium se Imperiale defendat. Nam et Silvester papa a sacrilegis accusatus, apud parentem vestrum Constantinum causam propriam prosecutus est. Et de Scripturis similia exempla 57 suppeditant: quod cum a praeside sanctus apostolus vim pateretur, Caesarem appellavit, et ad Caesarem missus est (Act. XXV, 11 et 12) . Certe prius examinet causam vestra clementia, et si emerserit quaestio, interroganda distinguat: ut quemadmodum dudum estis censere dignati, factorum a judice ratio quaeratur, non arbitrium sententiae vindicetur. Ita enim fiet, ut nulli perdito vel infami aut accusandi summi sacerdotis, aut testificandi in eum facultas pateat illicita: si quidem non modo in episcopum, sed ne in presbyterum quidem, accusationem facile suscipiendam, nisi idoneis testibus, lectio sancta praescribat (I Tim. V, 19) . Neque enim vel inimico, vel calumniatori, vel istiusmodi viris, quales nuper insimulatores patuit exstitisse, tribuenda misericordia est, quorum vita non mereatur fidem, tormenta abhorreat religio sacerdotis.
 
 ### ANNO DOMINI CCCLXXX. RESCRIPTUM GRATIANI AUGUSTI AD AQUILINUM VICARIUM URBIS, Quo id omne prope conceditur, quod superiori epistola petitum est. ( Coust. p. 530.)
 
 
-[0584A] {#pl.13.0584a}
+[584A] {#pl.13.584a}
 ANNO DOMINI CCCLXXX. 58 RESCRIPTUM GRATIANI AUGUSTI AD AQUILINUM VICARIUM URBIS, Quo id omne prope conceditur, quod superiori epistola petitum est. ( Coust. p. 530.)
 
 
-[0583] {#pl.13.0583}
+[583] {#pl.13.583}
 Gratianus et Valentinianus Augusti Aquilino vicario.
 
 
-[0583B] {#pl.13.0583b}
+[583B] {#pl.13.583b}
 1. De neglectis praeceptis Gratianus queritur. Edicta adversus Ursinum jam ad Simplicium data. -- Ordinariorum sententiae judicum, aut quae temporum limes, aut contumaciae pronuntiatio, aut habitum coram 59 patribus sanxit examen, nec a mediocri auctoritate labefactari atque convelli, nec a potentioribus, nec impudentibus pertimescunt. Nostra praecepta, per vestram negligentiam destituta, quae tandem poterit firmare sententia? quam quidem, dum despicitis, non excitetis ut longae tolerantiae in desperatos sumat effectum, et officium metus cogat agnosci. At nonne absurdius est quod Ursini jussit amentia, quam quod serenitas nostra mitibus persuasit 60 edictis, ut omnes qui impios coetus profanata religione tentarent, vel ad centesimum Urbis milliare pellerentur, ubi pertinax furor ab obsequentibus destitutus in ejus tantum perniciem rueret, qui solus erraret; et ut condemnati judicio recte sentientium sacerdotum, reditum postea vel ad ecclesias quas contaminaverant non haberent, vel redintegrationem judicii frustra a nobis impudenti pervicacia precarentur? Repetat laudanda et spectata tua sinceritas, quales ad virum clarissimum Simplicium quondam vicarium 61 litteras clementia nostra transmiserit, et desinat iterationem sperare mandati: quia pigendus mansuetudinis nostrae pudor est instaurare praeceptum.
 
 
-[0584B] {#pl.13.0584b}
+[584B] {#pl.13.584b}
 2. Ecclesiam turbant, Ursinus, Parmensis episcopus, Florentius Puteolanus. -- Ursinum quidem Gallia coercet, et ne motus aliquos inquietos exerceat cohibet 62 Agrippina secessio: quem tamen ipsum per occursantes 63 obtundentem saepius, quam monentem, ad hoc ut sequentes abjiceret, audivimus. Isaacem remotus Hispaniae angulus titulo damnationis inclusit, non bene capiti 64 consultum, si quid turbarum vesanus agitaverit. Parmensis episcopus eo perniciosior, quod inclytae urbi 65 magis proximus, et imperitorum multitudinem magis exagitat, et Ecclesiam, de qua judicio sanctorum praesulum dejectus est, inquietat, inanem videlicet gloriam sententiae gravioris exspectans. Quem, si quid decessor tuus devoti vigoris habuisset, protinus ultra fines debuisset extrudere. Et Florentius Puteolanus, post damnationem quam recto judicio convictus accepit, mansuetudinem nostram inquietare conatus, dignum tulit in progressione responsum. Post 66 quintum decimum annum Ecclesiam, de qua extrusus fuerat, rursus contaminare conatur: congressiones illicitas facere molitur, egentemque consilii multitudinem, perditi animi persuasione depravat. Nostrorum videlicet judicum socordia fretus, qui privatae gratiae imperialia praecepta condonant, et religionem, quam nos jure veneramur, quam fortasse ipsi negligunt, inquietari patienter accipiunt.
 
 
-[0585B] {#pl.13.0585b}
+[585B] {#pl.13.585b}
 3. Claudianus Donatista. --Claudianus etiam ab his, qui contra divina praecepta 67 vitia religionis instaurant, ab his, inquam, quos expelli jusseramus, accitus, quasi parum facinoris aggressus esset, si in Africa perstitisset, Romae sese dicitur 68 intimasse: falsusque praeceptor vel expertes 69 adhuc devio profanare mysterio, vel jam initiatos ex integro nititur flagitio majore corrumpere: cum religionis sanctissimae disciplinam non cumulet iteratio, sed evertat. Quem nos Claudianum dissimili poena ac meruit prosequentes, repetere tantummodo patriam hactenus, remota severitate, praecepimus. Sed residere etiam nunc dicitur imperitos sollicitans, et cassam omnino mercedem requirens, perdit animas corporum redemptorum.
 
 
-[0585C] {#pl.13.0585c}
+[585C] {#pl.13.585c}
 4. Damasi innocentia Valentiniano I probata. -- Hinc illi insectatores sanctissimae sedis, non solum Dei numine, quod satis erat, sed etiam judiciorum examine exploratum mentis sanctissimae virum, ut etiam divo patri Valentiniano est comprobatum, turpissimis calumniis episcopum Damasum inquietare non veriti, postquam desperaverunt posse percelli, populum pro quo ille divinitati obses est inquietant. Sed hactenus stertit iners dissimulatio judicantium, nec est admonere necesse, quo possit sanctio contempta procedere: hactenus, inquam, stertit apparitorum supina desidia.
 
 
-[0586A] {#pl.13.0586a}
+[586A] {#pl.13.586a}
 5. Turbarum auctores ult. C. millia ab Urbe pellendi. -- Post haec nisi omnes, ut nominatim jussionis nostrae summa complectitur, vel quos turbas istiusmodi molientes sanctorum episcoporum concilia consensu ostenderint, ultra centesimum milliarium ab Urbe depuleris, atque earum civitatum finibus extorres esse praeceperis, quarum plebem vel ecclesias, vel per se, vel per simile sui vulgus exercent, praeter aestimationis injuriam, cujus apud bonos non levis jactura est, piaculum neglectae sanctionis incurres.
 
 
-[0586B] {#pl.13.0586b}
+[586B] {#pl.13.586b}
 6. Judiciorum ecclesiasticorum ordo, quo contumaces reprimantur. -- Volumus autem, ut quicumque judicio Damasi, quod ille cum consilio quinque vel septem habuerit episcoporum, vel eorum, qui catholici sunt, judicio vel concilio condemnatus fuerit, si 70 injuste voluerit ecclesiam retentare, ut qui evocatus ad sacerdotale judicium per contumaciam non ivisset; 71 aut ab illustribus viris praefectis praetorio Galliae atque Italiae, sive a proconsulibus, vel vicariis, auctoritate adhibita, ad episcopale judicium remittatur, vel ad urbem Romam sub prosecutione perveniat: aut si in longinquioribus partibus alicujus ferocitas talis emerserit, omnis ejus causae dictio ad metropolitae in eadem provincia episcopi deducatur examen; vel si ipse metropolitanus est, Romam necessario, vel ad eos quos Romanus episcopus judices dederit, sine dilatione contendat; ita tamen ut quicumque 72 dejecti sunt, ab ejus tantum urbis finibus segregentur, in quibus fuerint sacerdotes. Minus enim graviter meritos coercemus, et sacrilegam pertinaciam lenius quam meretur ulciscimur. Quod si vel metropolitani episcopi vel cujuscumque sacerdotis iniquitas est suspecta, aut gratia: ad Romanum episcopum vel ad concilium quindecim episcoporum finitimorum accersitum liceat provocare: modo ne post examen habitum quod definitum fuerit integretur.
 
 
-[0587A] {#pl.13.0587a}
+[587A] {#pl.13.587a}
 7. Qui adversus episcopum non facile audiendi. -- Jam vero illud, quod in negotiis quoque rerum minorum et in levibus causae dictionibus animis nostris justitia naturalis inseruit, multo diligentius in causis justissimis volumus convalescere: ne facile sit cuiquam praedito notabili pravitate morum, aut infami 73 calumnia notato, personam criminatoris assumere, aut testimonii dictionem in accusationem episcopi profiteri 74 .
 
 ### ANNO DOMINI 381. EPISTOLA AQUILEIENSIS CONCILII AD GRATIANUM IMPERATOREM.(D. Coust. col. 551.)
 
 
-[0588A] {#pl.13.0588a}
+[588A] {#pl.13.588a}
 ANNO DOMINI 381. EPISTOLA 75 AQUILEIENSIS CONCILII AD GRATIANUM IMPERATOREM.(D. Coust. col. 551.)
 
 
-[0587] {#pl.13.0587}
+[587] {#pl.13.587}
 Ne Ursinum sibi patiatur obrepere, sed importunissimi hominis abjectione paci Ecclesiae prospiciat.
 
 
-[0587B] {#pl.13.0587b}
+[587B] {#pl.13.587b}
 Imperatoribus clementissimis et principibus Christianis, gloriosissimis ac beatissimis Gratiano, Valentiniano, et Theodosio sanctum concilium quod convenit 76 Aquileiae.
 I. Imperiali decreto Ariana lues compressa. -- Provisum est quidem, clementissimi principes, vestrae tranquillitatis 77 statutis, ne Arianorum perfidia ulterius possit latere vel serpere. Etenim effectum concilii decretis putamus minime defuturum. 78 Nam quantum ad partes spectat Occidentis, duo tantum 79 reperti sunt, qui auderent profanis et impiis vocibus obviare concilio, 80 vix angulum Ripensis Daciae turbare consueti.
 
 
-[0587C] {#pl.13.0587c}
+[587C] {#pl.13.587c}
 II. Ne sinat imperator Ursinum sibi obrepere. -- Aliud est quo magis angimur, de quo, quoniam convenimus, fuit 81 rite tractandum, ne totum corpus posset Ecclesiae toto orbe diffusum et universa turbare. Nam licet frequenter 82 compererimus Ursinum non potuisse obrepere pietati vestrae, quamvis quietum nihil esse patiatur, et inter tot bellicas necessitates obreptio importuna tentetur: tamen ne sancta mens vestra animique tranquillitas, quae omnibus consulere gestit, importuni hominis simulata adulatione flectatur, deprecandos vos et obsecrandos, si dignanter ducitis, aestimamus: non solum praecaventes futura, sed etiam praeterita, quae jam ipsius temeritate gesta sunt, perhorrescentes. Nam si aliquam viam nactus fuerit audaciae, quid non ille confundat? Sed si unius 83 miseratio inflectere potest; multo magis vos precatio omnium moveat sacerdotum. Quis enim nostrum ei communionis societate jungetur, cum indebitum sibi gradum usurpare conatus sit, nec jure ad eum potuerit pervenire; et quem importune affectavit, importunissime repetere moliatur?
 
 
-[0588C] {#pl.13.0588c}
+[588C] {#pl.13.588c}
 III. Ursinus Arianis copulatus. --Turbarum toties damnatus, 84 incedit adhuc quasi praeteritis non perhorrescendus exemplis. 85 Quid quod, plerique sicut in hoc concilio cognovimus et vidimus, cum Arianis copulatus atque conjunctus erat eo tempore, quo turbare Mediolanensem Ecclesiam coetu detestabili moliebantur, cum 86 Valente nunc ante synagogae fores, nunc in Arianorum domibus, miscens occulta consilia, et suos eis jungens; et, quoniam ipse aperte in eorum congregatione prodire non poterat, instruens et informans quemadmodum pax Ecclesiae turbaretur? 87 Quo furore sperabat, quod eorum posset fautores et socios emereri.
 
 
-[0589A] {#pl.13.0589a}
+[589A] {#pl.13.589a}
 IV. Devitandus est. --Cum igitur scriptum sit, Haereticum post unam correptionem devita (Tit. III, 11) ; cum et alius vir sancto locutus Spiritu dixerit, declinandas hujuscemodi bestias (II Joan., 10) , nec salutatione recipiendas atque congressu: quomodo fieri potest, ut eum quem societati eorum insertum vidimus, non etiam assertorem perfidiae judicemus? Quod etiamsi deforet, tamen totius orbis Romani caput Romanam Ecclesiam, atque illam sacrosanctam fidem Apostolorum ne turbari sineret, obsecranda fuit clementia vestra; inde enim et in omnes venerandae 88 communionis jura dimanant. Et ideo petimus et rogamus, ut 89 obripiendi ei adimere dignemini facultatem.
 
 
-[0590A] {#pl.13.0590a}
+[590A] {#pl.13.590a}
 V. Ut importunissimi hominis abjectione paci Ecclesiae consulatur. -- Scimus clementiae vestrae sanctum pudorem. Ne auditu vestro indigna ingerat, non aliena ab officio et nomine sacerdotis interstrepat, non inverecunda vobis loquatur, quem cum habere oportuerit testimonium etiam ab iis qui foris sunt, (I Tim. III, 7) , quali testimonio et cives proprii prosecuti sint, clementia vestra meminisse dignetur. Pudet enim dicere, inverecundum est recensere, quam 90 turpis fama eum convicio sauciaverit. Quo saltem pudore perstrictus conticescere debuisset: et si haberet aliquam conscientiam sacerdotis, pacem Ecclesiae concordiamque ambitioni suae et studio praeoptaret. Verum longe alienus ab omni verecundia, per abscisum hominem Paschasium signiferum furoris sui missis litteris, ferit turbas, gentiles quosque ac perditos homines concitare conatur. Oramus ergo, ut jam et populo Romano, qui post relationem praefecti Urbis 91 pendet incertus, et nobis sacerdotibus securitatem interdictam importunissimi hominis abjectione tribuatis: quo impetrato, apud Deum omnipotentem Patrem, et Christum 92 Dominum ejus filium, gratias jugi continuatione celebremus.
 
 ### ANNO DOMINI 385. EPISTOLA MAXIMI IMPERATORIS AD SIRICIUM PAPAM.(D. Coust., col. 640.)
 
 
-[0590B] {#pl.13.0590b}
+[590B] {#pl.13.590b}
 ANNO DOMINI 385. 93 EPISTOLA MAXIMI IMPERATORIS AD SIRICIUM PAPAM.(D. Coust., col. 640.)
 
 
-[0589] {#pl.13.0589}
+[589] {#pl.13.589}
 Maximus catholicae fidei curam pollicetur. Spondet et Agricii, quem Siricius ad presbyterii gradum indebite provectum scripserat, causam in synodo examinandam esse. Suum denuo profitetur pro catholica fide studium: ac mittit gesta, quibus recens prodita sunt Manichaeorum seu Priscillianistarum scelera.
 
 
-[0591A] {#pl.13.0591a}
+[591A] {#pl.13.591a}
 Victor Maximus perpetuus triumphator Augustus domino vere sancto 94 apostolico viro Siricio episcopo salutem.
 I. Siricii litterae ipsius dignitati congruae. --Accepimus litteras Sanctitatis tuae, quae nobis fuere gratissimae, quaeque plane et nomini sacerdotis, et dignitati Urbis splendidissimae convenirent. Fidei vero catholicae, de qua clementiam nostram consulere voluisti, quo majus circa me et speciale judicium divinitatis experior, hoc me confiteor curam habere majorem; qui videlicet ad imperium ab ipso statim salutari fonte conscenderim, et cui in omnibus semper conatibus atque successibus Deus fautor adfuerit, cujusque hodie et, ut spero, perpetuo protector et custos esse dignetur, pater charissime.
 
 
-[0591B] {#pl.13.0591b}
+[591B] {#pl.13.591b}
 II. Agricii causa in Gallicano conventu dijudicanda. -- Caeterum de Agricio, quem indebite ad presbyterii gradum conscendisse commemoras, quid religioni nostrae catholicae possum praestare reverentius, quam ut de hoc ipso, cujusmodi esse videatur, catholici judicent sacerdotes? Quorum conventum ex opportunitate omnium vel qui intra Gallias, vel qui intra quinque provincias 95 commorantur, in qua elegerint urbe constituam, ut iisdem residentibus et cognoscentibus, quid habeat consuetudo, quid legis sit, judicetur. Haec enim, quae libris sunt asserenda et majorum nostrorum religiosissimis constitutis, ipsi possunt melius adstruere qui norunt.
 
 
-[0592A] {#pl.13.0592a}
+[592A] {#pl.13.592a}
 III. Caeterum id nobis animi et voluntatis esse profitemur, at fides catholica, procul omni dissensione submota, concordantibus universis sacerdotibus et unanimiter Deo servientibus, illaesa et inviolabilis perseveret. Nam noster adventus ita inquinata aliqua et sceleratorum labe polluta deprehendit et reperit, ut nisi nostra provisio atque medicina, quae ex Dei summi timore veniebat, his opem celeriter attulisset, ingens profecto divulsio atque perditio fuisset exorta, et vix sananda postea vitia concrevissent.
 
 
-[0592B] {#pl.13.0592b}
+[592B] {#pl.13.592b}
 IV. Manichaeorum infanda scelera. -- Caeterum quid adhuc proxime proditum sit Manichaeos 96 sceleris admittere, non argumentis, neque suspicionibus dubiis vel incertis, sed ipsorum confessione inter judicia prolatis, malo quod ex gestis ipsis tua sanctitas, quam ex nostro ore cognoscat; quia hujuscemodi non modo facta turpia, verum etiam foeda dictu, proloqui sine rubore non possumus. Manu Imperatoris, Divinitas te servet per multos annos.
 
 ### EPISTOLA MAXIMI IMPERATORIS AD VALENTINIANUM AUGUSTUM.(Labb. Concil. tom. II. col. 1031.)
 EPISTOLA MAXIMI IMPERATORIS AD VALENTINIANUM AUGUSTUM.(Labb. Concil. tom. II. col. 1031.)
 
 
-[0591] {#pl.13.0591}
+[591] {#pl.13.591}
 Valentinianus junior Augustus, Justina matre, quae Arianae haeresi erat addicta, instigante, Mediolani S. Ambrosium, et caeteros Catholicos acriter insectabatur: qua re cognita, Maximus Valentinianum hortatur, ut paternam imitatus religionem, a vi ecclesiis et sacerdotibus inferenda abstineat.
 
 
-[0591C] {#pl.13.0591c}
+[591C] {#pl.13.591c}
 Nisi clementiae nostrae circa serenitatem tuam fides simplex esset, et gratia plena concordiae, confido etiam, quod commoda rationibus meis esse possent haec, quae nunc agi dicuntur in partibus tranquillitatis tuae, catholicae legis turbatio atque convulsio. Quid enim tam optandum possit esse ei, si quis esset inimicus, quam adversus ecclesias Dei, hoc est, adversus Deum ipsum, et aliqua moliri, et ubi error excusabilis non est, ibi velle peccare? Sed quoniam serenitati nostrae et in Deum religio major, quam violari etiam ab inimicissimo quoque non optabile nobis arbitramur, et circa serenissimam juventutem tuam tam arcta nostri cura, tam sedula est, ut recte facta magis nos sua, quam errata delectent; idcirco perennitatem tuam credidimus commonendam, ut introspecta ratione nominis summi, et majestatis ipsius considerata potentia, quid agere debeas, solida mente perpendas. Audivi enim (nam fama non patitur occultari, praesertim quod agatur in populos) novis clementiae tuae edictis ecclesiis catholicis vim illatam fuisse, obsideri in basilicis sacerdotes, mulctam esse propositam, poenam capitis adjectam, et legem sanctissimam sub nomine nescio cujus legis everti. Hoc quam grave sit, poteris intueri, si Dei magnitudinem volueris cogitare. Erubesco, si quam crediderit serenitas tua adstruere vellem rationem, et Dei agere causam. Quid enim si hoc solum esset? Si enim jam per tot saecula coalita et confirmata mutare, parvamne excitare discordiam videretis? ipsis humanis legibus in hac mortalitate habet nostra reverentiam consuetudo, et in re jam vetusta atque usitata aliquid novum fecisse, reprehensio est. Italia omnis atque Africa hoc sacramento credunt, hac fide gloriantur Gallia, Aquitania, omnis Hispania, Roma ipsa venerabilis, cujus etiam in hac parte principatus est, quod Deum sicut sequi voluit, agnovit. Confitebor ipse quod non sine moerore dictum est, solum dissentiebat Illyricum; utinam quod errasset, non exstaret exemplum! Utinam illud incolume Arianae legis Mursinense oppidum permaneret, et non ad judicium quondam erroris miseri concidissent, quia ipsos erudisset auctores, ne praecipua irati numinis ultione procumberent: periculose, mihi crede, divina tentantur. Venerabilis memoriae D. Valentinianus pater clementiae tuae, hac fide fideliter imperavit. Nihil ille attingere voluit, quod bene constitutum videbat. Hi certe sub eodem episcopi jam fuerunt. Quae tanta mutatio, ut qui antea sacerdotes, nunc sacrilegi judicentur? Iisdem certe praeceptis, iisdem sacramentis dicati, eadem fide credunt, qui ante crediderunt. An putat venerabilis mihi serenitas tua conceptam semel in animis hominum religionem, quam Deus ipse constituit, posse convelli? quantae ex hoc discordiae excitabuntur! quantae contentiones oborientur! quam crebrae ac pestiferae seditiones! quanta et quae pervenientia ad Deum vota justorum! cum inter christianos (quod dictu nefas sit) quaedam persecutionis imago nascatur. Videris in quam partem hanc sedulitatem nostram interpreteris. Nullo certe majori genere curam meam circa clementiam tuam probare tibi possem, quam si te horter, ut desinas. Puto enim recognosces, quod nemo hoc suaderet inimicus. Haec amabiliter a nobis dicta esse opto ut intelligas, spero quod credas: unde aequum admodum est, ne sancto numini dicata convellas. Italiam omnem, et venerabilem Romam, caeterasque provincias suis ecclesiis, suis sacerdotibus reddas, neque te medium interseras, cum fas sit justius eos, qui a catholica Ecclesia Arianorum interpretatione discesserint, errorem suum vera religione mutare, quam recte sentientibus suam immittere pravitatem.
 
 ### EPISTOLA VALENTINIANI IMPERATORIS AD PINIANUM.(D. Coust. Ep. Pont., col. 639.) Qua Sirici Romanii antistitis electionem approbat.
 
 
-[0594B] {#pl.13.0594b}
+[594B] {#pl.13.594b}
 97 EPISTOLA VALENTINIANI IMPERATORIS AD PINIANUM.(D. Coust. Ep. Pont., col. 639.) Qua Sirici Romanii antistitis electionem approbat.
 
 
-[0593B] {#pl.13.0593b}
+[593B] {#pl.13.593b}
 98 Abe, Piniane charissime nobis.
 Populum Urbis aeternae gaudere concordia, et optimum eligere sacerdotem, populi Romani esse credimus instituti, et nostris gratulamur advenire temporibus. Proinde quoniam religiosum Siricium antistitem sanctitatis sic praeesse sacerdotio voluerunt, ut Ursinum improbum acclamationibus 99 violarent; nostro cum gaudio memoratus episcopus ipse permaneat, Piniane charissime ac jucundissime: si quidem magnum innocentiae et probitatis exemplum est, in una acclamatione et ipsum eligi, et caeteros improbari. Data 100 VII Kalendas Martii.
 
 
-[13] {#pl.13.13}
+[13] {#pl.13.13.2}
 Haec et seqq. epp. usque ad Constit. Valent., col. 575, ex Labb. desumptae sunt, tom. II, col. 519-541. The Latin and Greek versions of the following letter are printed in parallel in Migne. The Latin and Greek versions of the following letter are printed in parallel in Migne. The Latin and Greek versions of the following letter are printed in parallel in Migne. The Latin and Greek versions of the following letter are printed in parallel in Migne. The Latin and Greek versions of the following letter are printed in parallel in Migne. The Latin and Greek versions of the following letter are printed in parallel in Migne. Exstat apud Athan. apol. II; Baron. an. 350, no22. Habetur in actis Eusebii. Exstat apud Athanas., de synod. The Latin and Greek versions of the following letter are printed in parallel in Migne. Exstat apud Socr. lib. II, cap. 29. The Latin and Greek versions of the following letter are printed in parallel in Migne. The Latin and Greek versions of the following letter are printed in parallel in Migne. Exstat apud Hilar., frag. lib. I, pag. 38. Baron., anno 365, num. 26 et 27. Olim. Esse. Lib. I frag. S. Hilarii p. 40. Baron. ann. 366, num. 26. Quavis contentione a dominis nostris fratribus et coepiscopis Valente, et. Jactitat. Singedunum. Apertius. Existimationem tuam non pertinent, illi scilicet. Lib. 1 fragm. sancti Hilarii p. 41. Baron., ibid., num. 27. Nobis. Quos. Suae. Averterunt. Mea parvitate. Electum. Fallacis. In ms. Coislin. desideratur Valens. Continentium nomine monachos hic intelligit Hieronymus epist. 2 ad Nepotian. ubi ait: sacerdotes idolorum, mimi et aurigae et scorta haereditates capiunt: solis clericis ac monachis hac lege prohibentur. hoc est saecularibus judiciis, ut liquet ex codice can. eccl. Afric.; tum, cap. 15., quo secundum concilium Carthaginense III, cap. 9 praecipitur, ut quisquis episcoporum, presbyterorum, diaconorum seu clericorum, cum in ecclesia ei fuerit crimen institutum, vel civilis causa fuerit commota, si relicto ecclesiastico judicio, publicis judiciis purgari voluerit, etiamsi pro ipso fuerit prolata sententia, locum suum amittat; tum cap. 104 ubi sancitur: Placuit ut quicumque ab imperatore cognitionem judiciorum publicorum petierit, honore proprio privetur; si autem episcopale judicium ab imperatore postularit, nihil ei obsit. Nihil hic et infra vel extremo judicio sonare aliud videtur, quam quod mox vel testamento quod quidem dicitur extremum judicium, quia nonnisi extrema voluntate ac morte intercedente valet. Hic prohibentur fideicommissa, quibus Hieronymus huic legi etiam postea illusum fuisse queritur, ut supra observatum. Hoc est si qui (seu si aliqui) earum. Tum hic, tum in reliqua constitutione ab unarum viduarum donatione percipienda clerici et continentes prohibentur. Hinc quod Ambrosius et Hieronymus locis laudatis generatim de qualibet donatione cujusvis testamento relicta dixisse videbantur, de unarum viduarum donatione intelligendum est. Hoc et ipse Ambrosius in citata epistola clarius significat his verbis: Quod sacerdotibus fani legaverit christiana vidua, valet; quod ministris Dei, non valet. Imo etiam Baronius ecclesiasticis tantum personis, non item ecclesiis hac lege interdictum esse existimat, ne viduarum legata caperent; eique suffragatur illud Hieronymi epist. 2 ad Nepotianum: Sit haeres, sed mater filiorum, id est gregis sui ecclesia, quae illos genuit, nutrivit et pavit, quid nos inserimus inter matrem et liberos? In ms. Coislin. lecta in ecclesia Rom. III kal., etc. Haec sunt Labbei verba: « Concilium Romanum a quo data fuit praecedens epistola anno 281 docuerant Baronius, Sirmondus aliique. Verum eos hisce argumentis refellit: Primum ex titulo illius epistolae sumitur; cum enim nec Valentis nec Theodosii mentionem ullam habeat, post illius deflagrationem ante hujus ad imperium erectionem scriptam fuisse palam est. Periit Valens an. 378, die 9 Augusti; die vero 19 januarii proxime sequentis Theodosius salutatus est Augustus. Unde arguitur vel extremo anno 378, vel ineunte 379, epistolam illam fuisse scriptam. Secundum, anno 381 Ursicinum Mediolani Arianis copulatum cum Valente Murcensi eorum signifero consilia miscuisse docent Patres Aquileiensis concilii epistola prima mox edita, col. 998, E. At quo tempore Romana synodus ad imperatores scripsit, eumdem Ursicinum Galliae coercebat et cohibebat Agrippina secessio longe a Mediolanensi urbe dissita, prout ex ipso imperatorum ad Aquilinum vicarium Urbis rescripto constat supra, col. 1004. Tertium, anno 381 vicarium Urbis administrarunt Antidius, ad quem lex C. Theod., lib. IX, tit. 38, c. 7, Julii 21 data, et Potens, ad quem C. Theod., lib. IV, tit. 22, c. 2, Octobris 14 directa, non vero Aquilinus, quem mendose Baronius vocavit vicarium ordinariorum, cum fuerit vicarius Urbis, ut scite pro more annotavit Sirmondus. Quartum, quia fundamentum sententiae contrariae sponte sua corruit; neque enim Florentius Puteolanus damnatus fuit anno Domini 367, sed anno 372; neque in rescripto imperatorum legendum est supra col. 1004, Post quintum decimum annum, ut habebat ms. cod. quo Baronius et Sirmondus usi sunt, sed, Post quintum demum annum. Hic quippe anno illo 372 synodi judicio damnatus, anno seq. 373 imperatoris jussu Puteolis extrusus, anno 378 exeunte qui post synodi sententiam sextus (sup. col. ead. in ep. concilii Romani) , post extrusionem quintus turbas denuo ciere coepit. Adde quod annus Christi 381, ab Ursicini damnatione decimus quintus iniens, non post decimum quintum dicendus, ut idem annotavit Blondellus. » Jac. Sirmondi opera in appendice Cod. Theod. pag. 78, prodiit haec epistola. Ideo, ut videtur, concilii Romani, non Damasi nomine inscripta est, quia licet huic concilio interfuerit, in eo tamen non sedit ut judex, sed ut innocentiam suam imperatoris sententia jam testatam, etiam sacerdotum judiciis probaret. Ejus nihilominus praecipuus auctor jure censeatur. Nemo certe negaverit, quidquid ea petitur, illius saltem instinctu atque consensu postulatum. Merito itaque inter epistolas Damasi locus huic tribuatur. Illam alii ad annum 381, alii ad exitum anni 378 referunt. Argumenta, quae primae opinioni adversentur, quaeque postremae faveant, Labbeus, tom. II conc., pag. 1005, paucis perstringit 40 . Horum palmare ac praecipuum est, quod in epistolae hujus titulo, sicut in inscriptione rescripti sequentis, una Gratiani et Valentiniani, non Valentis aut Theodosii nomina annotentur. Unde et epistolam hanc intra illud tempus, quo Valens exstinctus, et Theodosius imperator salutatus est, hoc est intra nonum Augusti anni 378 diem et decimum nonum Januarii anni 379 dictatam esse colligunt. Hoc est, nec jam nobis opus est impetrare. Baronius diversa refert Imperatorum in causa Ursini rescripta: primum ad annum 368, quo Ursinus cum sociis ac ministris ab Urbe pellitur, facultate eis relicta, ut ubicumque voluerint absque religionis injuria, ut peregrinari potius quam exsulare videantur, proprio liceat jure versari: alterum ad eumdem annum, quo idem imperator Valentinianus Ursino ac sociis indulget, ut qui expulsi fuerant, in Urbem revocentur; severius tamen puniendi, si quid deinceps motus cierent: tertium ad annum 369, quo eorum extramuraneis conventibus, unde frequens strepitus excitabatur, prohibitis, sancitur ut ab his, quos juvat turbulenta sejunctio, nullus intra vigesimum lapidem conventus habeatur. Praeterea quartum ante annum 371, prodiit, a Baronio quidem tacitum, sed ex eo quod postremo loco refert, satis notum, quo Ursinus ejusque consortes, Gaudentius videlicet, Ursus, Rufus, Auxano, Auxanius, Adiedus et Rufus, uno in loco intra Gallias commorari jussi sunt. Quintum demum refert laudatus Cardinalis ad annum 371, quo antecedens praeceptum ita mitigatur, ut iisdem e Gallia discedendi copia fiat ea conditione, ne ad urbem Romam vel regiones suburbicarias valeant commanere. Verum in nullo ex his praeceptis ab Ursino divellebantur consortes ejus, aut cum ipso commanere prohibebantur. In singulis et auctori et sociis seu communis poena, seu communis decernitur indulgentia. At edictum Simplicio datum, quod sub initium epistolae sequentis memoratur, quodque hic notari prope certum est, a sociis Ursinum divellit, dum hunc in Gallia cohibet Agrippina secessio, caeteri vero ad centesimum Urbis milliare dumtaxat pelluntur. Simplicius autem anni 374 initio vicarii Urbis munus gerebat. Ad tormenta respiciunt, quibus accusati aut aliorum latera vexari mos erat: a quo more ecclesiastica judicia abhorrere extremis hujus epistolae verbis dicitur. Jam ab anno saltem 370, ut ex edictis proxime recensitis liquet, Ursinus in Gallias relegatus fuerat. Hic Portuensis legendum esse Tillemontius conjectat, hac praesertim ratione, quod Gratianus in rescripto sequenti Simplicium alloquens, quem Romae praefectum fuisse pro certo habet, Florentium decessoris ejus negligentia Parmensem ecclesiam retinere conqueritur. Atqui, inquit, Parma Aemiliae civitas erat: Aemilia autem Italiae, non Romae praefecto subjacebat. Addit, et in eodem rescripto Florentium eo perniciosiorem dici, quo urbi inclytae magis proximus sit; cum id ipsum de Puteolano episcopo, qui longe vicinior erat, minime dicatur. At quominus eruditi viri conjecturae concedamus, id maxime prohibet, quod cum epistolam istam sequensque rescriptum e diversis codicibus prodiisse constet, utrobique tamen Parmensis legatur. Vix enim fieri potest, ut in uno nomine efferendo librarii diversi diversis in scriptis sic eadem ratione peccent. Ad haec, observamus Florentium non simpliciter urbi inclytae proximum, sed magis proximum dici, comparate scilicet ad Ursinum et Isaacum; qui quidem cum eorum alter in Gallia, alter in Hispania detineretur, ambo ab Urbe remotiores Florentio erant. Ipso Florentio vicinior quidem erat Puteolanus episcopus: sed idcirco forsan non censebatur perniciosior, quia intra Puteolos se continebat. Forte etiam ad Simplicium haec pertinuit cura, ut Romani concilii judicium violari non pateretur, ut Florentium in suburbicariis regionibus motus cientem extra earum fines extruderet, ut eumdem Ursino addictum, poena, quam Imperatores in Ursini socios decreverant, plecteret. Si hic ipsummet recolitur, quod in epistola sequenti, n. 1, rescriptum Simplicio datum, cum hunc Simplicium initio anni 374 Urbis vicarium exstitisse constet, inde non levis erit conjectura, Florentium circa annum 373 ab ecclesia sua dejectum, circa anni 378 exi tum in eamdem repere coepisse. Exstat Gratiani lex Cod. Th., lib. XVI, tit. VI, l. 11, mense Octobri anni 377, ad Vicarium Africae data, qua qui Christiani nominis sacramenta sortitos alio rursus baptismate non purificant, sed incestant, jubentur absistere ecclesiis, quas contra fidem retinent, restitutis Catholicae. Tum in ipsius serie constitutionis Gratianus parentum, nominatimque Valentiniani, decreta sequi se testatur, ac statim adjungit: Sed plerique expulsi de ecclesiis, occulto tamen furore grassantur. Quocirca vel hoc ipsum Gratiani, vel alterum Valentiniani praeceptum hic memorati commode intelligatur. Hujus Claudiani, et eorum quibus successerat, Optatus aliquanto post initium libri II, mentionem facit. Ille Romae Donatistis praeerat, cum idem Optatus opus suum lucubraret. Ab eo dicti videntur Claudianistae, ab Augustino, tum in libro IV contra Cresconium, c. 9, tum in concione 2 in psal. XXXVI, n. 20, memorati. Is non unius Claudiani, sed caeterorum etiam ejusdem sectae mos erat, ut alibi quam apud se baptizatos, paganos vocarent. Eos generatim Optatus, lib. III, post med. sic alloquitur: Jam illud quale est, quod hominibus Christianis etiam clericis dicitis: Estole Christiani; et cum admiraculo quodam unicuique dicere: Cai Sei, aut Caia Seia, adhuc paganus es aut pagana? . . . Si aliquid Christianus, quod absit, unusquisque deliquerit, peccator dici potest, paganus iterum esse non potest. Non alius putatur iste Isaac ab eo, qui a Gennadio inter ecclesiasticos scriptores, c. 26, est recensitus, et cujus librum de Trinitate et Incarnatione Jac. Sirmondus anno 1630, in lucem emisit. In remotum scilicet Hispaniae angulum, ut Gratianus in epistola sequenti, n. 2, loquitur, deportatus vi legum illarum, quas a parentibus latas, Gratianus anno 385, data constitutione, quae Cod. Th., lib. IX, tit. XXXIX, leg. 2, habetur, confirmavit his verbis: Nostris et parentum nostrorum constitutionibus comprehensum est, etc. Ideo calumniosissimum caput et personam judicio irritae delationis infamem deportatio sequatur, quo posthac singuli universique cognoscant, non licere in eo principum animos commovere, quod non possit ostendi. Sequens epistola, n. 6, hunc confirmans locum, ita illum repetit: qui evocatus ad sacerdotale judicium per contumaciam non ivisset. Ex quo etiam hic ad sacerdotale judicium legendum esse conjectura est: nisi quis, sublata praepositione a, malit sacerdotali judicio in dandi casu, quod ad verbum adesse referatur. Carthaginensis II concilii canon 10, Codici can. Eccl. Afric. c. 12, insertus, etiam ad primam causae cujuslibet episcopi cognitionem decernit secundum statuta veterum conciliorum, ut si quis episcopus in reatum aliquem incurrerit, et fuerit ei nimia necessitas non posse plurimos congregari, ne in crimine remaneat, a duodecim episcopis audiatur. Quem morem etiam ab Ecclesia Romana teneri consuevisse Nicolaus I, epist. ad Salomonem regem, prolatis decessorum suorum Leonis II et Benedicti III testimoniis confirmat. His Gregorium I, lib. V, Ind. 13, epist. 53, et alios adjicere potuisset. Mallemus, videatur esse subjectus. Ambrosius, epist. 21 ad Valentinianum juniorem, n. 2, Valentiniani senioris laudat legem, qua iste imperator sanxit, in causa fidei vel ecclesiastici alicujus ordinis eum judicare debere, qui nec munere impar sit, nec jure dissimilis (haec enim verba rescripti sunt), hoc est, sacerdotes de sacerdotibus voluit judicare. Quin etiam si alias quisque argueretur episcopus, et morum esset examinanda causa, etiam haec voluit ad episcopale judicium pertinere. Quam legem a concilio Romano hic indicari eo probabilius videatur, quod ipsius legis verbis, nec munere impar sit, nec jure dissimilis, quodam modo respondeant ista concilii, aequalis est munere, praerogativa tamen sedis apostolicae excellit. Nec repugnat quod Ambrosius legem laudet quam Valentiniano adscribit, concilium vero legem hic indicet quam tribuit Gratiano. Nihil enim vetat, quominus eadem lex, quae utriusque nomen prae se ferebat, et Valentiniano seorsim ab Ambrosio dum ipsius filium alloquebatur, et seorsim Gratiano a concilio in precibus quas ei offerebat, tribueretur. Quamquam et in collectaneis, quae Coislinus codex nono saeculo exaratus asservat, aliam ea de re legem nactus sum in hunc modum laudatam: Gratianus, Valentinianus et Theodosius constituerunt, ne quis audeat apud judices publicos episcopum accusare, sed in episcoporum audientiam perferre non differat quidquid sibi pro qualitate negotii putat posse competere, ut in episcoporum aliorum judicio quae adserit contra episcopum debeant definiri. Si autem hanc legem nunc a Romano concilio commemorari judicaretur, eorum, qui epistolam hanc ante quam Theodosius imperium iniisset scriptam putant, fundamentum rueret. Porro de lege mox laudata Valentinianus III, Novella anno 452 data, tit. 12, derogavit. Hoc est, quam vita ejus, qui ab ipso imperatore judicatus et absolutus fuit. Nihil enim in eam post hujusmodi judicium possunt publici judices. Idem verbum pertinet in illis, quod ad leges publicas pertinet, expressum, in istis, quod vero ad praedicandam episcopi conscientiam, subauditur. Idcirco et interpunctionem prius vulgatam, qua concilii sententia prorsus confundebatur, mutamus. Concilium illud si ejus hoc in loco verba probe assequimur, Damasum quidem Gratiani sententia absolutum causae ejusdem cognitionem ecclesiastico judicio permisisse non diffitetur: sed ne hac agendi ratione de imperatoris auctoritate nonnihil derogasse videatur, ipsius factum nunc imperatori excusat. Id est, suppetunt. Hoc rescriptum Baronius in Vaticano codice inventum, ac deinde cum altero exemplari collatum, ecclesiasticis annalibus ad annum 381 inseruit. Huic superior concilii Romani epistola occasionem dedit. An ad ipsummet concilium rescripserit Gratianus, ignoratur. Idem argumentum ex inscriptione petitum, in qua nec Valentis nec Theodosii nomen comparet, unde proximam synodi epistolam intra mensem Augustum anni 378 et Januarium anni 379 scriptam esse eruditi colligunt, etiam hic valet, quo rescriptum istud eodem intervallo datum conjiciamus. F. partibus. Edicta illa, ac forte hoc ipsum rescriptum, ab Honorio Cod. Th., lib. XVI, tit. II, leg. 33, laudantur in hunc modum: Quicumque residentibus sacerdotibus fuerit episcopali loco detrusus et nomine, si aliquid vel contra custodiam vel contra quietem publicam moliri fuerit deprehensus, rursusque sacerdotium petere a quo videtur expulsus, procul ab ea urbe, quam infecit, secundum legem divae memoriae Gratiani, centum millibus vitam agat; sit ab eorum coetibus separatus, a quorum est societate discretus, sitque hujusmodi personis tenore hujus legis illicitum, sacra nostra adire secreta, et impetrare rescripta. Nec assentiendum videtur Godefrido, qui hic legem ab Honorio memorari putat, quam Gratianus post Caesaraugustanum concilium in causa Priscillianistarum edixerit. Gratiani enim legem eorum causa latam, de quibus superior synodus Romana conqueritur, ab Honorio laudari, longe est probabilius. Quod ut manifestius fiat, hic adjicienda sunt quae Honorius apud Sirmondum app. Cod. Theod., pag. 6, ubi ejus constitutio amplior legitur, verbis proxime relatis praemittit in hunc modum: Suggerentibus episcopis didicimus, quosdam sacerdotes Christianae legis, quorum delicta coetu episcopali et deprehensa fuerint, et eorum sententia vindicata, in sinu earum urbium, in quibus talia commissa sunt, permanere, et quaerere turbas populi convocare, turbatores quietis exsistere, tumultus popularis auctores innocentes se post judicium dicere, plebem colligere, et velut adhuc episcopos salutari, comitatum sacrum petere, mereri mendaciis oracula et furtiva rescripta. Sane cum iis quae concilium Romanum in superiori epistola exponit, nihil potest hac praefatione convenientius cogitari. Porro id certum occasione Ursini et sociorum, Gratianum praecepisse, ut episcopi sacerdotali judicio dejecti, procul ab urbe quam infecissent, centum millibus vitam agere cogerentur. Eum mense Martio anni 374, hoc munere functum esse liquet ex Cod. Th., lib. IX, tit. XXIX, leg. 1. Jam vero ab anno 376 capitis poenas dederat. Labbeus ad marginem notat id factum anno 378, hoc est eo ipso anno, quo rescriptum istud datum censet. At ex verbis superioris epistolae, tum num. 2, ubi Ursinus damnatus et ab iis quos sibi sociaverat divulsus dicitur, tum num. 4, ubi etsi jamdudum relegatus, id nihilo minus per suos conari denuntiatur, ut turbas cieat, colligere est eam hic potius memorari relegationem, qua Ursinus anno 374, litteris ad Simplicium datis mulctatus sit. Mallemus obtendentem seu obtinentem saepius quam moventem: adeo ut imperatores inquietas notent Ursini molitiones, de quibus admoniti fuerant his superioris epistolae n. 4, verbis: Relegatus, per eos quos illicite sacrilegus ordinavit, vilissimum quemque, occulte licet, sollicitare conatur. Forte consulturum. Num et Mediolanum, ob sedem quam imperatores Occidentis habere in ea solebant, inclytae urbis nomine intelligere licet? Sed si vult usus ut hoc de Roma interpretemur, huic urbi, ut jam observavimus, Florentius Isaace et Ursino magis proximus erat. Mox sententiae gravioris vocabulis imperiale judicium, vel sententiam judicum ab imperatoribus datorum, intelligenda esse suadent haec num. 1: ut condemnati judicio recte sentientium sacerdotum . . . . . . redintegrationem judicii frustra a nobis impudenti pervicacia precarentur. In epistola superiori n. 5, legimus: Post sextum annum repsit ad civitatem. Unde hic, post quintum decimum annum, restituendum esse Blondellus merito observavit: adeo ut quod in superiore epistola nonnihil, ut saepe fit in hujusmodi causis, exaggeratum fuerit, nunc imperatores corrigant et accuratius enuntient. Nihil prope ambigimus, quin hic legendum sit mysteria religionis, quae scilicet in baptismi praesertim collatione peraguntur. Unde Romanum concilium in proxima epistola num. 7, cum Claudiano ipso expostulat, quod episcopos catholicos vacuos omnes mysteriorum dicat. Is igitur notatur accitus a Donatistis, qui baptismum renovare atque iterare non timent. Forte insinuasse. Supple baptismi. Apud Baron. si juste: male, ut ex epistola superiori, n. 9, liquet. Mox pro ut qui, magis placeret, vel qui. Apud eumdem, ut ab, et mox, vel vicariis ut ad urbem Romam sub prosecutione perveniat. Sirm. et Lab. ut apud Baron. detecti, et mox solus Lab. orbis finibus. Istud epistolae superioris num. 9: ut qui depositi fuerint, ab ejus tantum civitatis finibus segregentur, dubitare non sinit, quin restituendum fuerit dejecti; adeo ut dejecti hic idem sit, quod illic depositi; nec minus certo evincit, deinde vocem orbis, loco urbis, mendose apud Lab. irrepsisse. Hoc est, cui infamis nota calumniatoris inusta est. Quippe calumniatorem Gratianus Cod. Th. lib. IX, tit. XXXIX, leg. 2, infamem declarat. Rescriptum hoc integrum non esse jure suspicemur. Nam quidquid petierat concilium Romanum, eo ordine quo postulatum fuerat, imperatores recensent atque confirmant. Ubi vero venitur ad causam Damasi, in cujus maxime gratiam concilium ad ipsos scripserat, repente silent. Ea sane, quae tam religiose concedunt, non permittunt ut episcopos in hac una re repulsam passos esse, aut imperatores tam pios nullam hujus repulsae causam indicasse credamus. In appendice cod. Th. quam Jac. Sirmondus anno 1631 edidit, exstat, non ab eo tamen primum, ut Labbeus existimavit, vulgata, cum antea in Romana operum S. Ambrosii editione lucem vidisset. Non indignam putamus, quae inter epistolas Damasi locum obtineat, cum in gratiam ipsius contra Ursinum scripta sit. Ex Ambrosii et Sirmondi editionibus simul collatis castigatior prodit. Scilicet III nonas Septembris, Syagrio et Eucherio consulibus, hoc est III die mensis Septembris anni 381, ut in fronte Gestorum apud Ambrosium legitur, et quidem auctoritate rescripti imperialis, quod iisdem actis praemittitur, convenerat. Hoc edictum eorumdem imperatorum nominibus praenotatum, ac die 27 mensis Februarii anni 380, datum Cod. Th. lib. XVI, tit. 1, leg. 2, habemus: Cunctos populos, quos clementiae nostrae regit temperamentum, in tali volumus religione versari, quam divinum Petrum apostolum tradidisse Romanis religio usque nunc ab ipso insinuata declarat, quamque pontificem Damasum sequi claret, et Petrum Alexandriae episcopum, etc. Altera ibid. tit. V, leg. 6, eorumdem imperatorum refertur constitutio nono Januarii die anni 381, consignata, qua praecepitur, ut nullus haereticis mysteriorum locus, nulla ad exercendam animi obstinatioris dementiam pateat occasio, et ut cunctis orthodoxis episcopis, qui Nicaenam fidem tenent, catholicae ecclesiae reddantur. Hinc concilii hujus Aquileiensis Patres apud Ambrosium epist. XII, n. 1, imperatoribus gratias agunt, quod omnes Ecclesiae Dei, maxime quae per Orientem, Catholicis restitutae sint. In prisca Ambrosii editione Rom. hic additur, nec id temere: quod regii ms. auctoritate in novissima expunctum. Apud Sirmondum vero pro, Nam quantum, habetur, Sed tamen quantum. Hos idem concilium apud Ambros. epist. X, ad Gratianum, n. 2, appellat, ac de iis sic scribit: Nec ulli de haereticis episcopi sunt reperti, nisi Palladius et Secundanus, nomina vetustae perfidiae. Et ii quidem, ut apud Ambros. epist. IX, n. 2, narratur, debitam praesentes excepere sententiam, super impietate convicti. Sirm. juxta angulum. Concinnius edit. Ambros. vix angulum. In epistola ad Theodosium inter Ambrosianas XII, n. 1, legere est: In Occidentalibus partibus XVI duo haeretici, qui obviare possint sancto concilio, sint reperti; et n. 3: Equidem per Occidentales partes duobus in angulis tantum, hoc est in latere Daciae Ripensis ac Moesiae, fidei obstrepi videbatur. Particula rite apud Sirm. desideratur. Apud Ambros. convenerimus. Magis placet cum Sirm. compererimus. Id vero compertum illis erat tum variis exsiliis, quibu Ursinus punitus fuerat, in Gallias tandem intra Agrippinam relegatus, ut alibi in Rescripto praecedenti legimus, tum ipsius Gratiani judicio, quo Damasi innocentia et integritate probata, accusatorem ejus Isaacem in Hispaniam amandavit, uti epist. rom. conc. ad Grat. et Valent., n. 8, et in Rescripto cit., n. 2, docemur. Ursini videlicet, cujus precibus ne imperatorum miseratio commoveatur timent, experti eum identidem ab illis exsilii relaxationem seu remissionem quamdam impetrasse. Sirm. incessit tamen quasi. In edit. Ambros. Qui plerumque sicut, et infra moliebatur, pro moliebantur. Quae hic narrantur, quo tempore contigerint, unis conjecturis assequi licet. Baronius ad annum 371 Valentiniani rescriptum refert, quo Ursini in Gallias ita mitigatur exsilium, ut quocumque abscedendi potestas ei fiat, modo ne ad urbem Romam vel certe suburbicarias regiones pedem inferat, neque nequitiae suae contagionem conetur infundere. Anno autem 374, ut in epist. cit. Rom. Conc., n. 2, not. b, observavimus, Ursinus Gratiani rescripto in Gallias Agrippinam amandatus est. Unde conjectura est, eo intervallo quod inter utrumque rescriptum excurrit, maximeque post excessum Valentiniani, Ursinum sese Mediolanum recepisse, ac tunc temporis, ea quae modo narrantur contigisse. Quod si ita est, Valens Petavionensis episcopus ab anno 375 Italiam turbare coeperit, nec nisi hoc anno 381 destiterit oportet. Certe Aquileiense concilium apud Ambrosium epist. X, n. 10, a Gratiano petit ut pseudoepiscopus ille domum repetat suam, non contaminet florentissimae Italiae civitates, qui nunc illicitis ordinationibus consimiles sui sociat sibi, et seminarium quaerit suae impietatis atque perfidiae per quosque perditos derelinquere, qui episcopus esse nec coepit. Si etiam his Hieronymi verbis supra epist. X, n. 4: Cum Ambrosio societur Auxentius, junior intelligatur Auxentius, hunc adulterinum episcopum ab eodem Valente ordinatum fuisse merito conjectemus. Apud Ambrosium epist. X, n. 9, haereticus iste Julianus Valens nuncupatur, diciturque n. 10, primo Petavione superpositus sancto viro Marco, sed dejectus a plebe Mediolanum inequitasse. Ibi et de perditis ejus moribus plura videsis. In edit. Ambros. quorum furore respirabat quod. Sirm. commonitionis. Rectius Ambros. edit. communionis. Hoc dicitur eo sensu, quo Cyprianus edit. Pamel. epist. LV, post med., Romanam Ecclesiam vocat Ecclesiam principalem, unde unitas sacerdotalis exorta est: observatque lib. de Unitate Eccl. Christum, ut unitatem manifestaret, unam cathedram constituisse et unitatis ejusdem originem ab uno (Petro) incipientem constituisse. Quocirca ecclesiasticae unitatis centrum et catholicae communionis fons et origo semper Ecclesia Romana credita est. Al. obrependi. Magis placeret turpi, scilicet convicio. Anno 381 praefectus Urbis Valerianus annotatur Cod. Th. lib. VI, tit. 10, leg. 2, et tit. 26, leg. 2. Ambros. Edit. Dominum Deum gratias. Primum Romae inter pontificias epistolas e vetusto Vaticanae bibliothecae codice edita est, atque inde a Baronio ad exitum anni 387 relata. Eam potius ad annum 385 attinere Tillemontius arbitratur. Et ea quidem rescripsisse videtur Maximus litteris, quibus Siricius paulo post initum Ecclesiae regimen Maximum ad catholicae fidei defensionem cohortatus esset. Deinde quod Maximus de concilio omnium episcoporum ex Galliis seu ex quinque provinciis congregando eloquitur, indicio est nihildum eum de bello, quod sibi a Theodosio immineret, et in quo anni 388 Augusto mense victus atque interemptus est, quidquam suspicatum esse. Ipse Baronius id, quod num. 4 de Manichaeis proxime proditum dicitur, de Priscillianistis interpretandum esse notat, ejusque interpretationi nemo merito refragetur. Atqui Priscillianus ac socii anno 385 convicti punitique sunt. Ad eumdem igitur annum referri jure potest scriptum in quo Maximus quid de illis proxime proditum sit, nuntiat, et quid hac occasione sit gestum, velut recens ac nondum Romae notum, significat. Hoc est, apostoli Petri successori, cujus sedes apostolica, et successores apostolici dici meruerunt. Narbonenses scilicet, ut Tillemontius interpretatur. Hoc est, uti jam secundum Baronium observavimus, Priscillianistas, ideo quidem sic appellatos, quia insana Manichaei commenta instaurabant. Nil videtur incommodi, si quod Maximus et superius de sceleratorum quorumdam sordibus, quibus opem ferre festinavit, et nunc de Manichaeorum sceleribus adhuc proxime detectis eloquitur, de iisdem Priscillianistis interpretemur, primo quidem Burdigalae in concilio, quod hujus imperatoris jussu circa annum 384 celebratum est, ac deinde Treviris ab ipsomet Maximo, quem appellaverant, condemnatis. Nempe particula adhuc aliquid novi sceleris Treviris proditum indicat, praeter ea quae jam Burdigalae detecta probataque fuerant. Rescriptum hoc e Vaticano codice erutum Baronius ad annum 385, n. 6, in lucem emisit. Pinianus, cui inscribitur, Augustini epistolis 124, 125, et 126 celeberrimus est. Hunc anni 386 mense Julio, et anni 387 mense Junio Urbi praefectum fuisse constitutiones imperiales fidem faciunt. Sed eumdem ante mensem Julium praedicti anni 386 hac dignitate decoratum non fuisse, leges Salustio praefecto Urbis datae, quae mense Junio anni 386 consignantur, argumento sunt. Quamobrem Tillemontius t. X, pag. 788, Pinianum vicarii potius, quam praefecti, vel alio affini munere tum functum fuisse conjectat, cum hoc ei rescriptum Valentinianus dedit. Nec deest idonea ratio, cur alteri a praefecto negotium illud commissum fuerit, maxime si Symmachus praefecti munus, quod anno 384 ab eo gestum esse constat, necdum posuerat. Manifestum quippe est Valentinianum, ubi primum Siricii electionem rescivit, calculo suo illam approbare festinasse, adeoque rescriptum istud ad mensem Februarium anni 385 esse referendum. Hujusmodi autem opus imperator Symmacho praefecto demandare prudens noluit; quia et Gentilis erat, et eo quod Christianis infestus esset, ut in Notitia epistolarum nomine, Damasi § 19 exposuimus, novissime ad imperatores delatus fuerat. Iteratae Ursini molitiones, rescripti hujus exigendi necessitatem imposuerunt, quo novi schismatis semina citius opprimerentur. Ave. Forte noluerint. Februarii 23 die.

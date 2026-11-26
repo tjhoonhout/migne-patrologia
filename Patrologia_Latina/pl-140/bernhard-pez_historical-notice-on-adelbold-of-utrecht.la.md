@@ -1,17 +1,17 @@
 ---
-id: pl.140.7657
-sigla: pl.140.historical-notice-on-adelbold-of-utrecht
+id: pl.140.7657.la
+work: pl.140.7657
 title: "Historical notice on Adelbold of Utrecht"
-work: "Historical notice on Adelbold of Utrecht"
 creator: "Bernhard Pez"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 140"
+authority-type: father
+edition: "PL 140"
 columns: "140"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7657.xml)"
 status: current
-anchors: "sigla.reference — {#pl.140.colN}"
+anchors: "migne-column — {#pl.140.colN}"
 ---
 
 # Historical notice on Adelbold of Utrecht
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.140.colN}"
 **Author**: Bernhard Pez  
 **Series**: PL 140  
 **Columns**: 140  
-
 [140] {#pl.140.140}
 Notitia historica
 NOTITIA HISTORICA IN ADELBOLDUM.(Apud R. P. Bernard. Pezium, Dissertatio isagogica in tom. III Thesauri Anecd. noviss., pag. III.)

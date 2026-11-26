@@ -1,17 +1,17 @@
 ---
-id: pl.003.3730
-sigla: pl.3.dissertation
+id: pl.003.3730.la
+work: pl.003.3730
 title: "Dissertation"
-work: "Dissertation"
 creator: "Pierre Coustant"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 3"
+authority-type: father
+edition: "PL 3"
 columns: "3–1273B"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3730.xml)"
 status: current
-anchors: "sigla.reference — {#pl.3.colN}"
+anchors: "migne-column — {#pl.3.colN}"
 ---
 
 # Dissertation
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.3.colN}"
 **Author**: Pierre Coustant  
 **Series**: PL 3  
 **Columns**: 3–1273B  
-
 [3] {#pl.3.3}
 Dissertatio
 DISSERTATIO QUA VERA STEPHANI CIRCA RECEPTIONEM HAERETICORUM SENTENTIA EXPLICATUR.

@@ -1,17 +1,17 @@
 ---
-id: pl.005.2628
-sigla: pl.5.supplement-of-annotations
+id: pl.005.2628.la
+work: pl.005.2628
 title: "Supplement of Annotations"
-work: "Supplement of Annotations"
 creator: "Various authors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 5"
+authority-type: father
+edition: "PL 5"
 columns: "5–1372A"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2628.xml)"
 status: current
-anchors: "sigla.reference — {#pl.5.colN}"
+anchors: "migne-column — {#pl.5.colN}"
 ---
 
 # Supplement of Annotations
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.5.colN}"
 **Author**: Various authors  
 **Series**: PL 5  
 **Columns**: 5–1372A  
-
 [5] {#pl.5.5}
 Supplementum adnotationum
 SUPPLEMENTUM ADNOTATIONUM IN ARNOBII AFRI LIBROS VII ADVERSUS GENTES.

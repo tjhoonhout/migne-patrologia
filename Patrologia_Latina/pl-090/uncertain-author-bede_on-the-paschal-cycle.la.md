@@ -1,25 +1,24 @@
 ---
-id: pl.090.2150
-sigla: pl.90.on-the-paschal-cycle
+id: pl.090.2150.la
+work: pl.090.2150
 title: "On the Paschal Cycle"
-work: "On the Paschal Cycle"
 creator: "Uncertain author (Bede?)"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 90"
-columns: "90–0877"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 90"
+columns: "90–877"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2150.xml)"
 status: current
-anchors: "sigla.reference — {#pl.90.colN}"
+anchors: "migne-column — {#pl.90.colN}"
 ---
 
 # On the Paschal Cycle
 
 **Author**: Uncertain author (Bede?)  
 **Series**: PL 90  
-**Columns**: 90–0877  
-
+**Columns**: 90–877  
 [90] {#pl.90.90}
 De cyclo Paschali
 DE CYCLO PASCHALI.
@@ -31,7 +30,7 @@ Cyclus idem paschalis octo est lineis communitus. Primus ordo continet annos ab 
 ### CARMEN DE EADEM RE.
 
 
-[0860A] {#pl.90.0860a}
+[860A] {#pl.90.860a}
 CARMEN DE EADEM RE.
 Linea Christe tuos prima est, quae cominet annos, Atque secunda tenet cycli quae indictio constat. Servabit numeros epactis tertia certos. Quarta dies numerat septem bissextilis anni. Quinta tibi cyclos lunaris computat anni. Jam quartas decimas designat sextaque lunas. Septima nam Paschae ostendit tempusque diemque Aetatem lunae monstrat novissimus ordo.
 
@@ -41,7 +40,7 @@ BEDAE PRESBYTERI CIRCULI AD DEPREHENDENDAS CUJUSQUE ANNI LUNAS PASCHALES, AB ANN
 ### Decemnovennalis primus.
 
 
-[0859] {#pl.90.0859}
+[859] {#pl.90.859}
 Decemnovennalis primus.
 Bissext. anni.Anni Domini.Indictiones.Anni Domini.Indictiones.Anni Domini.Indictiones.Epactae.Concurrentes.Cycli lunares.Luna Paschae dec. quarta.Dominicus dies Paschae.Luna b0353210106420417Nonae AprilisIII idus Apr.20Hendecas. 14533111065311518VIII kal. Apr.VI kal. Apr.16Hendecas. 25534121066422619Idus AprilisXVI kal. Maii17Hendecas. 365351310675371IV nonarum AprilisVI idus Apr.20Hendecas. b4753614106861422XI kal. Apr.X kal. Apr.15Hendecas. 5853715106972533IV idus Apr.II idus Apr.15Hendecas. 69538110708644III kal. Apr.II nonarum Aprilis19Hendecas. 7105392107191755XIV kal. MaiiVIII kal. Maii20Hendecas. b81154031072102876VII idus Apr.VI idus Apr.15Hendecas. 9125414107311917VI kal. Apr.II kal. Apr.18Hendecas. 101354251074122028XVII kal. MaiiXII kal. Maii19Hendecas. 11145436107513139II nonarum AprilisNonae Aprilis15Ogdoas. b1215544710761412510IX kal. Apr.VI kal. Apr.17Ogdoas. 131545810771523611II idus Apr.XVI kal. Maii18Ogdoas. 1425469107814712Kalend. Aprilis.VI idus Apr.21Ogdoas. 153547101079215113XII kal. Apr.IX kal. Apr.17Ogdoas. b164548111080326314V idus Apr.II idus Apr.17Ogdoas. 17554912108147415IV kal. Apr.II non. Apr.20Ogdoas. 186550131082518516XV kal. MaiiVIII kal. Maii21Ogdoas.
 
@@ -56,7 +55,7 @@ Bissext. anni.Anni Domini.Indictiones.Anni Domini.Indictiones.Anni Domini.Indict
 ### Decemnovennalis quartus.
 
 
-[0861] {#pl.90.0861}
+[861] {#pl.90.861}
 Decemnovennalis quartus.
 Bissext. anni.Anni Domini.Indictiones.Anni Domini.Indictiones.Anni Domini.Indictiones.Epactae.Concurrentes.Cycli lunares.Luna Paschae dec. quarta.Dominicus dies Paschae.Luna. 571558971121140517Nonae AprilisIV idus Apr.19Hendecas. 581590811221511618VIII kal. Apr.VII kal. Apr.15Hendecas. 59259191123122719Idus AprilisXVII kal. Maii16Hendecas. b6035921011242321IV non. Apr.VIII idus Apr.18Hendecas. 61459311112531432XI kal. Apr.IV kal. Apr.21Hendecas. 62559412112642543IV idus Apr.III idus Apr.15Hendecas. 6365951311275654III kal. Apr.III non. Apr.18Hendecas. b64759614112861775XIV kal. MaiiX kal. Maii18Hendecas. 65859715112972816VII idus Apr.XVIII kal. Maii21Hendecas. 669598111308927VI kal. Apr.III kal. Apr.17Hendecas. 67105992113192038XVII kal. MaiiXIII kal. Maii18Hendecas. b68116003113210159II non. Apr.IV idus Apr.20Ogdoas. 6912601411331112610IX kal. Apr.VII kal. Apr.16Ogdoas. 7013602511341223711II idus Apr.XVII kal. Maii16Ogdoas. 711460361135134112Kal. AprilisVII idus Apr.20Ogdoas. b7215604711361415313XII kal. Apr.XI kal. Apr.15Ogdoas. 731605811371526414V idus Apr.III idus Apr.17Ogdoas. 7426069113817515IV kal. Apr.III non. Apr.19Ogdoas. 753607101139218616XV kal. MaiiIX kal. Maii20Ogdoas.
 
@@ -71,7 +70,7 @@ Bissext. anni.Anni Domini.Indictiones.Anni Domini.Indictiones.Anni Domini.Indict
 ### Decemnovennalis septimus.
 
 
-[0863] {#pl.90.0863}
+[863] {#pl.90.863}
 Decemnovennalis septimus.
 Bissext. anni.Anni Domini.Indictiones.Anni Domini.Indictiones.Anni Domini.Indictiones.Epactae.Concurrentes.Cycli lunares.Luna Paschae dec. quarta.Dominicus dies Paschae.Luna. b1141264641178110617Nonae AprilisV idus Apr.18Hendecas. 11513647511791211718VIII kal. Apr.Kal. Aprilis28Hendecas. 11614648611801322219Idus Aprilis.XII kal. Maii21Hendecas. 117156497118114331IV non Apr.Nonae Aprilis17Hendecas. b118165081182151442XI kal. Apr.V kal. Apr.20Hendecas. 11926519118312553IV idus Apr.XV kal. Maii21Hendecas. 12036521011842674III kal. Apr.Kal. Aprilis16Hendecas. 121465311118531715XIV kal. MaiiXI kal. Maii17Hendecas. b122565412118642826VII idus Apr.Idus Aprilis20Hendecas. 12366551311875937VI kal. Apr.IV kal. Apr.16Hendecas. 124765614118862058XVII kal. MaiiXV kal. Maii16Hendecas. 12586571511897169II non. Apr.V idus Apr.19Ogdoas. b126965811190812710IX kal. Apr.VIII kal. Apr.15Ogdoas. 1271065921191923111II idus Apr.XVIII kal. Maii16Ogdoas. 1281166031192104312Kal. AprilisNonae Aprilis18Ogdoas. 12912661411931115413XII kal. Apr.V kal. Apr.21Ogdoas. b13013662511941226514V idus Apr.IV idus Apr.15Ogdoas. 1311466361195137615IV kal. Apr.IV non. Apr.18Ogdoas. 13215664711961418116XV kal. MaiiXI kal. Maii18Ogdoas.
 
@@ -86,7 +85,7 @@ Bissext. anni.Anni Domini.Indictiones.Anni Domini.Indictiones.Anni Domini.Indict
 ### Decemnovennalis decimus.
 
 
-[0865] {#pl.90.0865}
+[865] {#pl.90.865}
 Decemnovennalis decimus.
 Bissext. anni.Anni Domini.Indictiones.Anni Domini.Indictiones.Anni Domini.Indictiones.Epactae.Concurrentes.Cycli lunares.Luna Paschae dec. quarta.Dominicus dies Paschae.Luna ipsius. 17197031123580717Nonae AprilisVI idus Apr.16Ogdoas. b1721070421236911218VIII kal. Apr.III kalend. Apr.19Ogdoas. 17311705312371022319Idus AprilisXII kal. Maii20Ogdoas. 174127064123811341IV non. Apr.II non. Apr.16Ogdoas. 1751370751239121452XI kal. Apr.VI kal. Apr.29Ogdoas. b1761470861240132573IV idus Apr.XVII kal. Maii19Ogdoas. 177157097124114614III kal. Apr.II kal. Apr.15Ogdoas. 178171081242151725XIV kal. MaiiXII kal. Maii15Ogdoas. 17927119124312836VII idus Apr.II idus Apr.19Hendecas. b18037121012442957VI kal. Apr.III non. Apr.21Hendecas. 181471311124532068XVII kal. MaiiXVI kal. Maii15Hendecas. 18257141212464179II non. Apr.VI idus Apr.18Hendecas. 1836715131247512110IX kal. Apr.II kal. Apr.21Hendecas. b1847716141248623311II idus Apr.XIII kal. Maii21Hendecas. 185871715124974412Kal. AprilisII non. Apr.17Hendecas. 186971811250815513XII kal. Apr.VI kal. Apr.20Hendecas. 1871071921251926614V idus Apr.XVI kal. Maii21Hendecas. b1881172031252107115IV kal. Apr.II kal. Apr.16Hendecas. 18912721412531118216XV kal. MaiiXII kal. Maii16Hendecas.
 
@@ -101,7 +100,7 @@ Bissext. anni.Anni Domini.Indictiones.Anni Domini.Indictiones.Anni Domini.Indict
 ### Decemnovennalis decimus tertius.
 
 
-[0867] {#pl.90.0867}
+[867] {#pl.90.867}
 Decemnovennalis decimus tertius.
 Bissext. anni.Anni Domini.Indictiones.Anni Domini.Indictiones.Anni Domini.Indictiones.Epactae.Concurrentes.Cycli lunares.Luna Paschae dec. quarta.Dominicus dies Paschae.Luna ipsius. b228666013129250217Nonae AprilisVIII idus Apr.15Ogdoas. 2297661141293611318VIII kalend. Apr.IV kal. Apr.18Ogdoas. 2308662151294722419Idus AprilisXIV kal. Maii19Ogdoas. 2319663112958351IV non. Apr.III non. Apr.15Ogdoas. b232106642129691472XI kal. Apr.VIII kal. Apr.17Ogdoas. 2331166531297102513IV idus Apr.XVIII kal. Maii18Ogdoas. 234126664129811624III kal. Apr.VIII idus Apr.21Ogdoas. 2351366751299121735XIV kal. MaiiXIII kal. Maii15Ogdoas. b2361466861300132856VII idus Apr.IV idus Apr.17Hendecas 237156697130114967VI kal. Apr.IV non. Apr.20Hendecas 238167081302152078XVII kal. MaiiX kal. Maii21Hendecas 2392671913031119II non. Apr.VII idus Apr.18Hendecas b2403672101304212310IX kal. Apr.IV kal. Apr.19Hendecas. 2414673111305323411II idus Apr.XIV kal. Maii20Hendecas 242567412130644512Kal. AprilisIII non. Apr.16Hendecas 2436675131307515613XII kal. Apr.VII kal. Apr.19Hendecas b2447676141308626114V idus Apr.XVIII kal. Maii19Hendecas 245867715130977215IV kal. Apr.III kal. Apr.15Hendecas 246967811310818316XV kal. MaiiXIII kal. Maii16Hendecas
 
@@ -116,7 +115,7 @@ Bissext. anni.Anni Domini.Indictiones.Anni Domini.Indictiones.Anni Domini.Indict
 ### Decemnovennalis decimus sextus.
 
 
-[0869] {#pl.90.0869}
+[869] {#pl.90.869}
 Decemnovennalis decimus sextus.
 Bissext. anni.Anni Domini.Indictiones.Anni Domini.Indictiones.Anni Domini.Indictiones.Epactae.Concurrentes.Cycli lunares.Luna Paschae dec. quarta.Dominicus dies Paschae.Luna ipsius. 285381710134920317Nonae AprilisII idus Apr.17Ogdoas. 2864818111350311418VIII kal. Apr.V kal. Apr.20Ogdoas. 2875819121351422519Idus AprilisXV kal. Maii20Ogdoas. b28868201313525371IV non. Apr.VI idus Apr.16Ogdoas. 289782114135361412XI kal. Apr.IX kal. Apr.19Ogdoas. 290882215135472523IV idus Apr.Idus Aprilis20Ogdoas. 2919823113558634III kal. Apr.Nonae Aprilis15Ogdoas. b292108242135691755XIV kal. MaiiVIII kal. Maii16Ogdoas. 2931182531357102866VII idus Apr.V idus Apr.19Hendecas. 294128264135811977VI kal. Apr.Kal. Aprilis15Hendecas. 2951382751359122018XVII kal. MaiiXI kal. Maii15Hendecas. b296148286136013139II non. Apr.Nonae Aprilis18Hendecas. 29715829713611412410IX kal. Apr.V kal. Apr.21Hendecas. 2981830813621523511II idus Apr.XV kal. Maii15Hendecas. 29928319136314612Kal. AprilisIV non. Apr.17Hendecas. b3003832101364215113XII kal. Apr.IX kal. Apr.20Hendecas. 3014833111365326214V idus Apr.Idus Aprilis21Hendecas. 302583412136647315IV kal. Apr.Nonae Aprilis17Hendecas. 3036835131367518416XV kal. MaiiXIV kal. Maii17Hendecas.
 
@@ -131,7 +130,7 @@ Bissext. anni.Anni Domini.Indictiones.Anni Domini.Indictiones.Anni Domini.Indict
 ### Decemnovennalis decimus nonus.
 
 
-[0871] {#pl.90.0871}
+[871] {#pl.90.871}
 Decemnovennalis decimus nonus.
 Bissext. anni.Anni Domini.Indictiones.Anni Domini.Indictiones.Anni Domini.Indictiones.Epactae.Concurrentes.Cycli lunares.Luna Paschae dec. quarta.Dominicus dies Paschae.Luna ipsius. 3421587471406140417Nonae AprilisIII idus Apr.20Ogdoas. 3431875814071511518VIII kal. Apr.VI kal. Apr.16Ogdoas. b344287691408122719Idus AprilisXVII kal. Maii16Ogdoas. 34538771014092311IV non. Apr.VII idus Apr.19Ogdoas. 346487811141031422XI kal. Apr.X kal. Apr.15Ogdoas. 347587912141142533IV idus Apr.II idus Apr.16Ogdoas. b34868801314125654III kal. Apr.III non Apr.18Ogdoas. 349788114141361765XIV kal. MaiiIX kal. Maii19Ogdoas. 350888215141471876VII kal. Apr.VI idus Apr.15Hendecas. 3519883114158917VI kal. Apr.II kal. Apr.18Hendecas. b352108842141692038XVII kal. MaiiXIII kal. Maii18Hendecas. 353118853141710149II non. Apr.III idus Apr.21Hendecas. 35412886414181112510IX kal. Apr.VI kal. Apr.17Hendecas. 35513887514191223611II kal. Apr.XVI kal. Maii19Hendecas. b3561488861420134112Kalend. AprilisVII idus Apr.20Hendecas. 35715889714211415213XII kal. Apr.X kal. Apr.16Hendecas. 3581890814221526314V idus Apr.II idus Apr.17Hendecas. 35928919142317415IV kal. Apr.II non. Apr.20Hendecas. b3603892101424218616XV kal. MaiiIX kal. Maii20Hendecas.
 
@@ -146,7 +145,7 @@ Bissext. anni.Anni Domini.Indictiones.Anni Domini.Indictiones.Anni Domini.Indict
 ### Decemnovennalis vigesimus secundus.
 
 
-[0873] {#pl.90.0873}
+[873] {#pl.90.873}
 Decemnovennalis vigesimus secundus.
 Bissext. anni.Anni Domini.Indictiones.Anni Domini.Indictiones.Anni Domini.Indictiones.Epactae.Concurrentes.Cycli lunares.Luna Paschae dec. quarta.Dominicus dies Paschae.Luna ipsius. 3991293141463110517Nonae AprilisIV idus Apr.19Ogdoas. b40013932514641211718VIII kal. Apr.Kal. Aprilis21Ogdoas. 40114933614651322119Idus AprilisXVIII kal. Maii15Ogdoas. 402159347146614321IV non. Apr.VIII idus Apr.18Ogdoas. 403193581467151432XI kal. Apr.IV kal. Apr.21Ogdoas. b40429369146812553IV idus Apr.XV kal. Maii21Ogdoas. 40539371014692664III kal. Apr.IV non. Apr.17Ogdoas. 406493811147031775XIV kal. MaiiX kal. Maii18Ogdoas. 407593912147142816VII idus Apr.XVIII kal. Maii21Hendecas. b40869401314725937VI kal. Apr.IV kal. Apr.16Hendecas. 409794114147362048XVII kal. MaiiXIV kal. Maii17Hendecas. 41089421514747159II non. Apr.IV idus Apr.20Hendecas. 411994311475812610IX kal. Apr.VII kal. Apr.16Hendecas. b4121094421476923111II idus Apr.XVIII kal. Maii16Hendecas. 4131194531477104212Kal. AprilisVIII idus Apr.18Hendecas. 41412946414781115313XII kal. Apr.XI kal. Apr.15Hendecas. 41513947514791226414V idus Apr.III idus Apr.16Hendecas. b4161494861480137615IV kal. Apr.IV non. Apr.17Hendecas. 41715949714811418716XV kal. MaiiX kal. Maii19Hendecas.
 
@@ -161,7 +160,7 @@ Bissext. anni.Anni Domini.Indictiones.Anni Domini.Indictiones.Anni Domini.Indict
 ### Decemnovennalis vigesimus quintus
 
 
-[0875] {#pl.90.0875}
+[875] {#pl.90.875}
 Decemnovennalis vigesimus quintus
 Bissext. anni.Anni Domini.Indictiones.Anni Domini.Indictiones.Anni Domini.Indictiones.Epactae.Concurrentes.Cycli lunares.Luna Paschae dec. quarta.Dies Dominicus Paschae.Luna ipsius. b45699881152080717Nonae AprilisVI idus Apr.16Ogdoas. 4571098921521911118VIII kal. Apr.II kal. Apr.21Ogdoas. 45811990315221022219Idus Apr.XII kal. Maii21Ogdoas. 459129914152311331IV non. Apr.Nonae Aprilis17Ogdoas. b4601399251524121452XI kal. Apr.VI kal. Apr.19Ogdoas. 4611499361525132563IV idus Apr.XVI kal. Maii20Ogdoas. 462159947152614674III kal. Apr.Kal. Aprilis16Ogdoas. 463199581527151715XIV kal. MaiiXI kal. Maii17Ogdoas. b46429969152812836VII idus Apr.II idus Apr.19Hendecas. 46539971015292947VI kal. Apr.V kal. Apr.15Hendecas. 466499811153032058XVII kal. MaiiXV kal. Maii16Hendecas. 46759991215314169II non. Apr.V idus Apr.19Hendecas. b46861000131532512110IX kal. Apr.II kal. Apr.21Hendecas. 46971001141533623211II idus Apr.Idus Aprilis15Hendecas. 4708100215153474312Kal. AprilisNonae Aprilis18Hendecas. 4719100311535815413XII kal. AprV kal. Apr.21Hendecas. b47210100421536926614V idus Apr.XVI kal. Maii21Hendecas. 47311100531537107715IV kal. Apr.Kal. Aprilis17Hendecas. 474121006415381118116XV kal. MaiiXI kal. Maii18Hendecas.
 
@@ -176,7 +175,7 @@ Bissext. anni.Anni Domini.Indictiones.Anni Domini.Indictiones.Anni Domini.Indict
 ### Decemnovennalis vigesimus octavus.
 
 
-[0877] {#pl.90.0877}
+[877] {#pl.90.877}
 Decemnovennalis vigesimus octavus.
 Bissext. anni.Anni Domini.Indictiones.Anni Domini.Indictiones.Anni Domini.Indictiones.Epactae.Concurrentes.Cycli lunares.Luna Paschae dec. quarta.Dominicus dies Paschae.Luna ipsius. 5136104513157750117Nonae AprilisVII idus Apr.16Ogdoas. 51471046141578611218VIII kalend. Apr.III kal. Apr.19Ogdoas. 51581047151579722319Idus AprilisXIII kal. Maii20Ogdoas. b51691048115808351IV non Apr.III non. Apr.15Ogdoas. 5171010492158191462XI kal. Apr.VII kal. Apr.18Ogdoas. 51811105031582102573IV idus Apr.XVII kal. Maii19Ogdoas. 5191210514158311614III kal. Apr.II kal. Apr.15Ogdoas. b52013105251584121735XIV kal MaiiXIII kal. Maii15Ogdoas. 52114105361585132846VII idus Apr.III idus Apr.18Hendecas. 5221510547158614957VI kal. Apr.III non. Apr.21Hendecas. 5231105581587152068XVII kal. MaiiXVI kal. Maii15Hendecas. b52421056915881119II non. Apr.VII idus Apr16Hendecas. 52531057101589212210IX kal. Apr.III kal. Apr.20Hendecas. 52641058111590323311II idus Apr.XIII kal. Maii21Hendecas. 5275105912159144412Kal. AprilisII non. Apr.17Hendecas. b52861060131592515613XII kal. Apr.VII kal. Apr.19Hendecas. 52971061141593626714V idus Apr.XVII kal. Maii20Hendecas. 5308106215159477115IV kal. Apr.II kal. Apr.16Hendecas. 5319106311595818216XV kal. MaiiXII kal. Maii18Hendecas.
 FINIS.

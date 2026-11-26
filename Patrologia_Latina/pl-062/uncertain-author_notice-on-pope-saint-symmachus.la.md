@@ -1,17 +1,17 @@
 ---
-id: pl.062.1538
-sigla: pl.62.notice-on-pope-saint-symmachus
+id: pl.062.1538.la
+work: pl.062.1538
 title: "Notice on Pope Saint Symmachus"
-work: "Notice on Pope Saint Symmachus"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 62"
+authority-type: father
+edition: "PL 62"
 columns: "62"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1538.xml)"
 status: current
-anchors: "sigla.reference — {#pl.62.colN}"
+anchors: "migne-column — {#pl.62.colN}"
 ---
 
 # Notice on Pope Saint Symmachus
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.62.colN}"
 **Author**: Uncertain author  
 **Series**: PL 62  
 **Columns**: 62  
-
 [62] {#pl.62.62}
 Notitia
 NOTITIA.(Ex libro Pontificali.)
@@ -27,14 +26,14 @@ NOTITIA.(Ex libro Pontificali.)
 ### I.
 
 
-[0039C] {#pl.62.0039c}
+[39C] {#pl.62.39c}
 I.
 I. 1 Symmachus, natione * Romanus, ex patre Fortunato, sedit annos 15, menses octo, dies 26. Hic fuit temporibus Theodorici regis, et Anastasii Augusti a die X calendarum Decembriarum, usque in diem XIV calendarum Augustarum. Hic sub contentione ordinatus est uno die cum Laurentio. Symmachus in basilica Constantiniana, Laurentius vero in basilica beatae Mariae. Ex qua causa separatus est clerus *, et divisus est et senatus. Alii cum Symmacho, alii vero cum Laurentio. Et facta contentione hoc * constituerunt, * partes, ut ambo ad Ravennam pergerent, ad judicium regis Theodorici, qui dum ambo introissent in Ravennam, hoc judicium aequitatis invenerunt: Ut qui primo ordinatus fuisset, vel ubi pars maxima cognosceretur, ipse sederet in sede apostolica. Quod tandem aequitas in Symmacho invenit, * cognitionem veritatis. Et factus est praesul Symmachus.
 
 ### NOTAE MARGINALES.
 
 
-[0040C] {#pl.62.0040c}
+[40C] {#pl.62.40c}
 NOTAE MARGINALES.
 * C, B, Sardus.-- B, m. 8. minus d. 4, a Coss. Paulini et Scythae, ad M. Aur. Cassiodorum Coss. --* Vide Baron. ad an. Domini 498.--* C, construxerunt. * ut ambae partes.--* C, et cognitio.
 
@@ -45,14 +44,14 @@ Num. I, lin. 1, B Sardus. Lin. 2 A mens. 7. B d. 27. Lin. 13, consilium aequitat
 ### EX COD. REG. MAZ. ET THU.
 
 
-[0040D] {#pl.62.0040d}
+[40D] {#pl.62.40d}
 EX COD. REG. MAZ. ET THU.
 Lin. 1, S. nat. Sardus. Lin. 2, mens. 6, d. 27. Lin. 3, Theoderici (M. Theodor.) lin. 4, 5, cal. Decembris (M. Decembrium) usque in d. X cal. Augusti. Lin. 8, 9. ex qua causa divisus est senatus et clerus. Lin. 11, constit. ut ambae partes ad Rav. Lin. 12, Theoderici (M. Theodor.) . Qui cum essent Ravennam ingressi, hoc jud. aeq. invenit. Lin. 16, 17, Quae aequit. invenit in Symmach. cognitionem veritatis.
 
 ### EX COD. THUAN. ALTERO.
 
 
-[0041A] {#pl.62.0041a}
+[41A] {#pl.62.41a}
 EX COD. THUAN. ALTERO.
 Lin. 1, natione Sardus. Lin. 2, mens. 7, d. 27. Lin. 4, 5, Augusti a die cal. Augusti. Hic sub intentione, ut lin. 13, introissent Ravenn. Lin. 16, 17, quod tamen aequit in Symmachum invenit cognitio ver.
 
@@ -63,7 +62,7 @@ Symmachus natione * Romanus, ex patre Fortunato, sedit annos 15 menses * 8, dies
 ### NOTAE MARGINALES.
 
 
-[0041B] {#pl.62.0041b}
+[41B] {#pl.62.41b}
 NOTAE MARGINALES.
 Codices Cass. Flor. Romualdus, Deusdedit legunt * Sardus. --* Menses VII Flor. Cas. Vat.--* Flor. et Vat., invenit. --* Flor. addit favere. --* Idem, tamen.
 
@@ -74,7 +73,7 @@ II. Eodem tempore papa Symmachus congregavit synodum, et constituit Laurentium i
 ### NOTAE MARGINALES.
 
 
-[0041D] {#pl.62.0041d}
+[41D] {#pl.62.41d}
 NOTAE MARGINALES.
 Vide Baron. ad ann. Domini 499.--* C. in Nucerina civitate.-- Vide Baron. ad ann. Domini 502.--* D, Altinae, Symmachus in synodo purgatus, * Altinensis.--* C, redintegratur.
 
@@ -89,7 +88,7 @@ Lin. 3, 4, post annum vero quartum. Lin. 4, 5, 6, et aliqui ex senatu m. F. et P
 ### EX COD. THUAN. ALT.
 
 
-[0042A] {#pl.62.0042a}
+[42A] {#pl.62.42a}
 EX COD. THUAN. ALT.
 Lin. 2, 3, in Nucerinam civit. Lin. 13, sedi apost. Lin. 14, Altinae. Lin. 19, quare vivo episc. Lin. 22, redint.
 
@@ -100,7 +99,7 @@ Eodem tempore papa Symmachus congregavit synodum, et constituit Laurentium in Nu
 ### NOTA MARGINALIS.
 
 
-[0042B] {#pl.62.0042b}
+[42B] {#pl.62.42b}
 NOTA MARGINALIS.
 * Flor., Altinae.
 
@@ -111,7 +110,7 @@ III. Eodem tempore Festus caput senatus exconsul, et Probinus exconsul coeperunt
 ### NOTAE MARGINALES.
 
 
-[0042D] {#pl.62.0042d}
+[42D] {#pl.62.42d}
 NOTAE MARGINALES.
 * Inter quos Gordianum presbyterum dignissimum ad vincula.--* Quem fustibus et gladio interfecerunt.-- Vide Baron. ad ann. Domini 503 in fin. Manichaeorum codices exusti.
 
@@ -122,7 +121,7 @@ Num. III, l n. 4-6, ex invidia exercere. Qui vera commun. Symmacho privatim, et 
 ### EX COD. THUAN. ALT.
 
 
-[0043A] {#pl.62.0043a}
+[43A] {#pl.62.43a}
 EX COD. THUAN. ALT.
 Lin. 11, in media civitate. Lin. 16, 17 ut nulla e. s. d. u. n. clero in c. a.
 
@@ -133,7 +132,7 @@ Eodem tempore Festus caput senatus exconsul, et Probinus exconsul coeperunt intr
 ### NOTAE MARGINALES.
 
 
-[0043C] {#pl.62.0043c}
+[43C] {#pl.62.43c}
 NOTAE MARGINALES.
 * Ad hunc Faustum exstat epistola Aviti Viennensis pro Symmacho papa tom. I Concil. Galliae.--* Flor., et dignissimum Cordianum presbyterum.
 
@@ -148,7 +147,7 @@ IV. Hic fecit Basilicam sancti Andreae apostoli apud beatum Petrum apostolum, ub
 ### NOTAE MARGINALES.
 
 
-[0044B] {#pl.62.0044b}
+[44B] {#pl.62.44b}
 NOTAE MARGINALES.
 * C, B, ciborium.--* C, B, et confessionem.--* C, Sossi.--* Et cubicula pos.--* Fecit.--* C, in fundo Lardario.
 
@@ -156,7 +155,7 @@ NOTAE MARGINALES.
 V. L. FABROTTI EX COD. FREH. A ET B.
 
 
-[0044C] {#pl.62.0044c}
+[44C] {#pl.62.44c}
 Num. IV, lin. 2, A, B, tugurium. Lin. 3, 4, B, 190. Lin. 4, A, B, 20. Lin. 7, A, B, 20. Lin. 13, B, S. Sossi. Lin. 30, B, in campo posuit. Lin. 34, B, in fundo Lardario. Lin. 41, 42, B, matoneum.
 
 ### EX COD. REG. MAZ. ET THU.
@@ -166,7 +165,7 @@ Lin. 2, Petrum, ubi fecit ciborium. Lin. 5-7, pens. lib. 60. Orat. S. Thomae apo
 ### EX COD. THUANO ALTERO.
 
 
-[0044D] {#pl.62.0044d}
+[44D] {#pl.62.44d}
 EX COD. THUANO ALTERO.
 Lin. 2, ad B. P. ubi f. ciburium. Lin. 12, 13, cum arcu, pens. lib. 30. Orat. S. Sossi. Lin. 30, fores in campo p.
 
@@ -174,13 +173,13 @@ Lin. 2, ad B. P. ubi f. ciburium. Lin. 12, 13, cum arcu, pens. lib. 30. Orat. S.
 V. L. HOLSTENII ET SCHELESTR.
 
 
-[0045A] {#pl.62.0045a}
+[45A] {#pl.62.45a}
 Hic fecit basilicam sancti Andreae apostoli apud beatum Petrum apostolum, ubi fecit tugurium ex argento, et confessionem, pensantem libras centum et viginti. Arcos argenteos tres, pensantes sing. libras 60. Oratorium sancti Thomae apostoli ex argento, pens. lib. 300 [in confessione lib. viginti] . Arcum argenteum, pens. lib. 16. Confessionem sancti Cassiani, et sanctorum Prothi et Hyacinthi ex argento, pens. libras 20. Arcum argenteum, pens. libr. 12. Oratorium sancti Apollinaris ex argento, et confessionem cum arcu ex argento, pens. lib. 30. Oratorium sancti Sossii ex argento in confessione, pensan. lib. 20. Item ad fontem in basilica beati Petri apostoli oratorium sanctae crucis ex argento, confessionem, et crucem ex auro cum gemmis, ubi inclusit lignum Dominicum. Ipsa crux aurea pensan. lib. 10. Fecit autem oratoria duo sancti Joannis Baptistae et sancti Joannis evangelistae. In quorum confessione arcus argenteos posuit pensan. lib. 30. Quae cubicula omnia a fundamento perfecta construxit. Basilicam vero beati * Petri marmoribus ornavit, et cantharum beati Petri cum quadriporticum marmoribus ornavit, et ex musivo agnos, et cruces, et palmas ornavit. Ipsum vero atrium omne compaginavit, gradus vero ante fores basilicae beati Petri ampliavit, et alios gradus construxit sub tigno dextera, laevaque. Item in eodem loco episcopia dextra, laevaque fecit. Item sub gradus in atrio alium cantharum fori, etc. Hic fecit basilicam sanctae martyris Agathae via Aurelia in * fundum Laudarum, et a fundamento cum fonte construxit, ubi posuit arcus argenteos duos. Eodem tempore fecit basilicam sancti Pancratii, ubi et fecit arcum argenteum, etc.
 
 ### NOTAE MARGINALES.
 
 
-[0045B] {#pl.62.0045b}
+[45B] {#pl.62.45b}
 NOTAE MARGINALES.
 Loco verborum his signis [] inclusorum habet cod. Flor. et confessionem. --* Dele marmoribus ornavit, quia redundat.--* Flor. et alii, in fundo Laudario.
 
@@ -188,7 +187,7 @@ Loco verborum his signis [] inclusorum habet cod. Flor. et confessionem. --* Del
 L. V. PENIAE EX COD. CAVENSI.
 
 
-[0045C] {#pl.62.0045c}
+[45C] {#pl.62.45c}
 Lin. 11-13, Oratorio sancti Apollinaris ex argento in confessione pens. lib. XXX. Oratorio S. Sosii ex arg. Lin. 15. Oratorio S. Crucis. Lin. 23, 24, cum quadriporticum ex opere marmoribus orn. Lin. 29, sub gradus in ara ( fortasse legendum in arca ).
 
 ### V.
@@ -198,11 +197,11 @@ V. Intra civitatem Romanam basilicam sanctorum Silvestri et Martini a fundamento
 ### NOTAE MARGINALES.
 
 
-[0045D] {#pl.62.0045d}
+[45D] {#pl.62.45d}
 NOTAE MARGINALES.
 
 
-[0046A] {#pl.62.0046a}
+[46A] {#pl.62.46a}
 * Ciborium C,--* C, Albino et Glaphyra praepositis.--* Cui ruina imminebat.
 
 ### V. L. FABROTTI EX COD. FREII. A ET B.
@@ -216,7 +215,7 @@ Lin. 1, intra civitatem etiam Rom. Lin. 3, 4, ciborium f. arg. pens. Lin. 4, 5, 
 ### EX COD. THUAN. ALT.
 
 
-[0046B] {#pl.62.0046b}
+[46B] {#pl.62.46b}
 EX COD. THUAN. ALT.
 Lin. 3, tugurium. Lin. 12, 13, Albino. Lin. 19, et arcus argenteos 22.
 
@@ -231,7 +230,7 @@ NOTAE MARGINALES.
 ### V. L. PENIAE EX COD. CAVENSI.
 
 
-[0046C] {#pl.62.0046c}
+[46C] {#pl.62.46c}
 V. L. PENIAE EX COD. CAVENSI.
 Lin. 22, 23, beatae Agnae, quae in ruina imm.
 VI. Hic constituit ut omni die dominico, vel natalitiis martyrum hymnus diceretur angelicus, id est Gloria in excelsis Deo. Hic fecit coemeterium Jordanorum in melius propter corpus sancti Alexandri. Hic omni anno per Africam vel Sardiniam ad episcopos, qui in exsilio erant retrusi, pecuniam et vestes ministrabat. Hic captivos per Liguriam, et per Mediolanum, et per diversas provincias * pecunia redemit, et dona multiplicavit, et dimisit. Hic fecit ordinationes quatuor in urbe Roma per menses Decembrem et Februarium, presbyteros nonaginta duos, diaconos sexdecim, episcopos per diversa loca centum * et septem. Qui etiam sepultus est in basilica beati Petri apostoli, et cessavit episcopatus dies septem, qui etiam in pace confessor quievit.
@@ -239,7 +238,7 @@ VI. Hic constituit ut omni die dominico, vel natalitiis martyrum hymnus diceretu
 ### NOTAE MARGINALES.
 
 
-[0046D] {#pl.62.0046d}
+[46D] {#pl.62.46d}
 NOTAE MARGINALES.
 * Pecuniis.--* C, B, 17.
 
@@ -255,7 +254,7 @@ Lin. 1, 3, ut omni dominica die, vel n. m. hymno Gloria in excelsis Deo dic. Lin
 EX COD. THUAN. ALTERO.
 
 
-[0047A] {#pl.62.0047a}
+[47A] {#pl.62.47a}
 Lin. 8, pecuniis. Lin. 13, 117. Lin. 14, 15, Apostoli XIV. cal. Aug. et cess. episc. d. 7, q. e. i. p. e. q. depositus sub die 19 mensis Julii.
 
 ### V. L. HOLSTEN. ET SCHELESTR.
@@ -265,7 +264,7 @@ Hic constituit, ut omni die dominico, vel natalitiis martyrum hymnus diceretur a
 ### NOTAE MARGINALES.
 
 
-[0047B] {#pl.62.0047b}
+[47B] {#pl.62.47b}
 NOTAE MARGINALES.
 * Ms. Codd., 22.--* Flor., Episcopos 127.--* Addit Flor. XIV. kal. Augusti.
 
@@ -274,5 +273,5 @@ V. L. PENIAE EX COD. CAVENSI.
 Lin. 12 et 13, episcopos per diversa loca CXVII.
 
 
-[62] {#pl.62.62}
+[62] {#pl.62.62.2}
 In notis marginalibus Fabrotti * indicat codicem Velseri collatum cum Vaticano; B, lectiones ex cod. card. Baronii: B. ex ejusdem card. sententia; C, ex conciliis editis per Surium.

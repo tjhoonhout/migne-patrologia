@@ -1,43 +1,42 @@
 ---
-id: pl.054.2633
-sigla: pl.54.testimonies
+id: pl.054.2633.la
+work: pl.054.2633
 title: "Testimonies"
-work: "Testimonies"
 creator: "Various authors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 54"
-columns: "54–0118B"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 54"
+columns: "54–118B"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2633.xml)"
 status: current
-anchors: "sigla.reference — {#pl.54.colN}"
+anchors: "migne-column — {#pl.54.colN}"
 ---
 
 # Testimonies
 
 **Author**: Various authors  
 **Series**: PL 54  
-**Columns**: 54–0118B  
-
+**Columns**: 54–118B  
 [54] {#pl.54.54}
 Testimonia
 VETERUM PATRUM TESTIMONIA DE S. LEONE.
 Epistola Joannis Cassiani presbyteri librorum suorum de Incarnatione Christi contra Nestorium Nuncupatoria.
 
 
-[0115A] {#pl.54.0115a}
+[115A] {#pl.54.115a}
 Absolutis dudum Collationum spiritalium libellis sensu magis quam sermone insignibus (quia alto sanctorum virorum sensui sermo nostrae imperitiae impar fuit), cogitaram, et propemodum constitueram post illum proditae inscitiae pudorem, ita me in portu silentii collocare, ut excusarem, quantum in me esset, per taciturnitatis verecundiam, loquacitatis audaciam. Sed vicisti propositum ac sententiam meam laudabili studio et imperiosissimo affectu tuo, mi Leo, veneranda [Al. mi Leo venerande] ac suspicienda charitas mea, Romanae Ecclesiae ac divini ministerii decus, producens me ex illo praemeditati silentii recessu in publicum formidandumque judicium; et nova subire cogis adhuc de praeteritis erubescentem: cumque etiam minoribus impar fuerim, par majoribus a te esse compellor. Ego enim ne in illis quidem opusculis quibus per ingenioli nostri oblatiunculam Domino sacrificavimus, moliri aliquid aut usurpare tentassem, nisi episcopali tractus imperio. Crevit itaque per te oris nostri et styli dignitas. Nam qui jussi antea de Dominicis studiis locuti sumus, nunc id exigis ut de ipsa Incarnatione Domini ac majestate dicamus: ita qui prius in sancta templi velut per sacerdotalem manum introducti sumus, nunc ductu tuo atque subsidio quasi in sanctorum sancta penetramus. Magnus honor, sed periculosa progressio [Al. professio] ; quia obtineri sacrorum penetralium ac divini praemii palma non potest, nisi hoste superato. Exigis itaque ac jubes adversum recentem haeresim ac novum fidei hostem conserere imbecilles manus, et contra pestiferi serpentis graves hiatus aperto, ut aiunt, ore consistere: scilicet ut insurgentem in Ecclesias Dei sinuosis tractibus draconem vis prophetica et sermonis evangelici divina virtus, me quasi incantatore, irrumpat. Pareo obsecrationi tuae, pareo jussioni; malo enim de me ipso tibi, quam mihi credere, maxime quia id tecum amor Jesu Christi Domini mei praecipit, qui hoc ipsum etiam in te jubet. Superest ut effectum imperati negotii ab ipso postules per quem imperasti. Tua enim jam hic magis causa quam mea vertitur, tuum magis judicium quam meum officium periclitatur. Me enim, sive par sim tuo imperio, sive non sim, ipsa aliquatenus obedientiae ratio atque humilitatis excusat; nisi quod hoc plus meriti est in obsequio meo, si minus est in possibilitate. Facile enim cujuslibet jussioni ex abundantia satisfacimus: illius officium grande est et mirabile, qui etiam idem in voto habet quod in viribus non habet. Tua ergo haec res, tuum negotium, tui pudoris opus est: ora et obsecra ne imperitia mea periclitetur electio tua; et opinioni tantae nobis non respondentibus, etiamsi ego per obedientiae veniam bene pareo, tu tamen per inconsiderantiam judicii male imperasse videaris.
 
 
-[0116A] {#pl.54.0116a}
+[116A] {#pl.54.116a}
 Theodoretus, episcopus Cyrensis, in epistola ad Abundium episcopum, apud Baronium an. 450, n. 33.
 Legimus quae (S. Leo) ad sanctae et beatae memoriae Flavianum scripsit; et gratias egimus Domino nostro humanissimo Deo, quod advocatum et propugnatorem veritatis invenimus. His et ego litteris consensi . . . . cui etiam subscripsi; et ex hoc probavi quod regulas apostolicas, hoc est vera dogmata, sequor.
 In concilio Chalcedonensi act 2, post recitatam Leonis epistolam 2, ad Flavianum, Patres clamaverunt.
 Petrus per Leonem ita locutus est . . . . Pie et vere Leo docuit.
 
 
-[0116B] {#pl.54.0116b}
+[116B] {#pl.54.116b}
 Idem concilium in relatione ad Pulcheriam edita tom. IV Concil. Ven. edit. pag. 1354.
 Ipsi naves suas in cursu repetiere rectores, Christo ad intelligentiam prospere dirigente, qui ostendit in Leone mirabili veritatem; qui sicut sapiente Petro, ita et isto utitur assertore.
 Idem concilium in allocutione ad Marcianum imperatorem, tom. IV Concil. pag. 1758.
@@ -45,7 +44,7 @@ Nobis impenetrabilem omni errore propugnatorem Deus providit, et Romanae Ecclesi
 Leontius episcopus Arelatensis in epistola ad Hilarum papam Leonis successorem tom. V Concil. p. 63.
 
 
-[0116D] {#pl.54.0116d}
+[116D] {#pl.54.116d}
 Quod Leonem sanctissimum praedecessorem tuum mors abstulerit, contra haereses invigilantem, et lolium in agro Domini, heu! nimis fructificans eradicantem, dolemus.
 Simplicius papa in epistola ad Leonem imperatorem, tom. V p. 98.
 Leo papa ita plene atque dilucide sacramentum Dominicae incarnationis exposuit. ut non modo catholicus, sed ne Christianus quidem valeat nuncupari, quisquis illic ( id est in Leonis epistolis) et redemptionis suae causas non evidenter agnoscat.
@@ -55,7 +54,7 @@ Orientales episcopi in epistola ad Symmachum papam, tom. V p. 436.
 Qui praecessit beatitudinem tuam, inter sanctos constitutus, Leo archiepiscopus, ad Attilam tunc erronem barbarum per se currere non duxit indignum, ut captivitatem corrigeret corporalem. Et infra p. 437., Vera rectae fidei confessio tradita nobis a papa Leone, inter sanctos constituto.
 
 
-[0117A] {#pl.54.0117a}
+[117A] {#pl.54.117a}
 Cassiodorius in Expositione psalmi LXV.
 Leo papa ad Flavianum scribens, Doctor apostolicus, dicit, etc.
 Facundus Hermianensis, lib. XII c. 2.
@@ -64,7 +63,7 @@ Vigilius papa in Constituto diei VII kal. Martiarum anni 554, tom. VI Concil. Ve
 Tam praeclari pontificis atque doctoris, id est beati Leonis, epistolam aperte pia dogmata continentem, etc.
 
 
-[0117B] {#pl.54.0117b}
+[117B] {#pl.54.117b}
 S. Gregorius papa in epist. 52 libri IX.
 Sanctissimae Orientis Ecclesiae uno sensu, una doctrina, fidem ejusdem sanctae memoriae Leonis tenent.
 S. Maximus Graecorum theologus in spiritali ac dogmatico tomo contra Heraclii imperatoris Ecthesin.
@@ -73,7 +72,7 @@ Hadrianus I ad episcopos per universam Spaniam, epist. 97 codicis Carolini.
 Sed et beatus Leo egregius papa atque praecipuus doctor ex sermone sanctae Epiphaniae ita nos docuit, etc.
 
 
-[0118A] {#pl.54.0118a}
+[118A] {#pl.54.118a}
 Nicolaus I papa in epist. ad Michaelem imperatorem.
 In Ephesino latrocinio cunctis praesulibus et ipsis quoque patriarchis prolabentibus, nisi Magnus Leo, imitator scilicet Leonis illius de quo scriptum est, Vicit Leo de tribu Juda, divinitus excitatus, os aperiens, totum orbem et Augustos ipsos concuteret, et ad pietatem commoveret; religio Christiana penitus corruisset.
 Photius CP. in epist. ad Michaelem Bulgariae principem.
@@ -81,7 +80,7 @@ Leonis sanctissimi papae Romani gloria magna magnusque pietatis ac religionis ze
 Menologium Graecorum Basilii imperatoris jussu digestum.
 
 
-[0118B] {#pl.54.0118b}
+[118B] {#pl.54.118b}
 Leo admirabili virtute animi, sapientia et sanctitate praeditus, Romanae Ecclesiae pontifex, praeclarissimis monumentis virtutem suam, praecipue autem rectam fidem testatam reliquit.
 Ado episcopus Viennensis in Chronico.
 Leo urbis Romae beatissimus episcopus doctrina fidei clarus habetur.

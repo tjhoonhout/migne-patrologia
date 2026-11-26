@@ -1,17 +1,17 @@
 ---
-id: pl.121.111
-sigla: pl.121.orations
+id: pl.121.111.la
+work: pl.121.111
 title: "Orations"
-work: "Orations"
 creator: "Adventius of Metz"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 121"
+authority-type: father
+edition: "PL 121"
 columns: "121–1150B"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/111.xml)"
 status: current
-anchors: "sigla.reference — {#pl.121.colN}"
+anchors: "migne-column — {#pl.121.colN}"
 ---
 
 # Orations
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.121.colN}"
 **Author**: Adventius of Metz  
 **Series**: PL 121  
 **Columns**: 121–1150B  
-
 [121] {#pl.121.121}
 Orationes
 ORATIONES IN SYNODO METIS COADUNATA IN ECCLESIA S. STEPHANI HABITAE.

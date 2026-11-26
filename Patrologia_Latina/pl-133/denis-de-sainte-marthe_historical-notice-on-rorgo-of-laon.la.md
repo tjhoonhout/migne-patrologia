@@ -1,17 +1,17 @@
 ---
-id: pl.133.8175
-sigla: pl.133.historical-notice-on-rorgo-of-laon
+id: pl.133.8175.la
+work: pl.133.8175
 title: "Historical notice on Rorgo of Laon"
-work: "Historical notice on Rorgo of Laon"
 creator: "Denis de Sainte-Marthe"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 133"
+authority-type: father
+edition: "PL 133"
 columns: "133"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/8175.xml)"
 status: current
-anchors: "sigla.reference — {#pl.133.colN}"
+anchors: "migne-column — {#pl.133.colN}"
 ---
 
 # Historical notice on Rorgo of Laon
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.133.colN}"
 **Author**: Denis de Sainte-Marthe  
 **Series**: PL 133  
 **Columns**: 133  
-
 [133] {#pl.133.133}
 Notitia historica
 NOTITIA HISTORICA.(Ex Gallia Christiana, tom. IX, pag. 520.)

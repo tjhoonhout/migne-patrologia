@@ -1,17 +1,17 @@
 ---
-id: pl.196.7186
-sigla: pl.196.letters-of-odo
+id: pl.196.7186.la
+work: pl.196.7186
 title: "Letters of Odo"
-work: "Letters of Odo"
 creator: "Odo of Saint-Victor"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 196"
+authority-type: father
+edition: "PL 196"
 columns: "196–1418A"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7186.xml)"
 status: current
-anchors: "sigla.reference — {#pl.196.colN}"
+anchors: "migne-column — {#pl.196.colN}"
 ---
 
 # Letters of Odo
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.196.colN}"
 **Author**: Odo of Saint-Victor  
 **Series**: PL 196  
 **Columns**: 196–1418A  
-
 [196] {#pl.196.196}
 Epistolae Odonis
 ODONIS EPISTOLAE. DE OBSERVANTIA CANONICAE PROFESSIONIS RECTE PRAESTANDA.(Ex domni Lucae d' ACHERY Spicilegio, edit. nov. tom. III, p. 529.)

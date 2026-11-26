@@ -1,17 +1,17 @@
 ---
-id: pl.115.7773
-sigla: pl.115.breviary-of-the-psalter
+id: pl.115.7773.la
+work: pl.115.7773
 title: "Breviary of the Psalter"
-work: "Breviary of the Psalter"
 creator: "Prudentius of Troyes"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 115"
+authority-type: father
+edition: "PL 115"
 columns: "115"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7773.xml)"
 status: current
-anchors: "sigla.reference — {#pl.115.colN}"
+anchors: "migne-column — {#pl.115.colN}"
 ---
 
 # Breviary of the Psalter
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.115.colN}"
 **Author**: Prudentius of Troyes  
 **Series**: PL 115  
 **Columns**: 115  
-
 [115] {#pl.115.115}
 Breviarium psalterii
 SANCTI PRUDENTII TRECENSIS EPISCOPI BREVIARIUM PSALTERII.
@@ -86,5 +85,5 @@ EX LONGIORE ORATIONE SANCTI AMBROSII EPISCOPI.
 Te amatorem Ecclesiae tuae deprecor, Deus, pro sacerdotibus ejus, ut verbis simul et meritis vitae populum sibi creditum ad coelestem patriam invitent. Pro regibus, ducibus, et iis qui in sublimitate positi sunt, ut patres orphanorum, et judices viduarum semetipsos exhibeant: miseriis inopum et gemitibus pauperum doleant: nil nisi quod justum est in judicio quaerant; sicque administrent praesentia, ne amittant bona futura. Pro virginibus, continentibus, ac mundo renuntiantibus, ut praesentia despiciant, futura requirant: ne se negotiis saecularibus implicent, ut tibi militantes placeant cui se probaverunt. Pro conjugatis, ut sic sibi invicem carnis debitum solvant, ne a desiderio patriae coelestis exorbitent. Sed quid ago, Domine? Quasi oblitus peccatorum meorum pro aliis orare praesumo? O quam in multis offendi atque offendo! Sed non subrepit desperatio, cum publicanum in templo justificatum attendo; cum latronem in cruce confitentem et de cruce ad paradisum transeuntem aspicio; cum Mariam post multas criminum culpas fonte pietatis ablutam, cum Petrum post negationem apostolatus gratiam recuperasse intueor. Sed rogo, ineffabilis pietas, ut cui de tantis exemplis praesumere donasti, gemitus publicani, confessionem latronis, lacrymas meretricis fletusque negantis apostoli concedas. O Domine, si flagello temporali scelera mea vindicanda provideris, lacrymosus imploro ut dum contra haec iratus desaevis, semper in ira misericordiae recorderis. Quem enim diligis, corripis; flagellas autem omnem filium quem recipis. Quibus nimirum verbis, etsi virga percussionis minatur, paternus tamen pietatis affectus monstratur. Da ergo inter flagella tolerantiam, ne murmurationis notas, ut malus servus, incurram: sed magis, quasi bonus filius, gratiarum actiones rependam. Illud etiam magnopere peto ut diem obitus, diem extremi judicii, damnationem aeterni supplicii, beatitudinemque regni futuri, semper meminerim. Quod nemo indesinenter potest, nisi qui ad vitam praeordinatus est aeternum. Et ut efficax haec mea sit deprecatio, beatae Mariae virginis suffragia peto. Quam tanti meriti esse fecisti, ut prima inter mulieres novum munus offerret, et nulla praeter ipsam tam novum acciperet. Novum scilicet munus prima offerret, ut puerpera virgo perseveraret; nulla praeter ipsam tam novum acciperet, et post partum virgo maneret. Apostolorum intercessionem imploro, qui beatissimam Mediatoris paupertatem ejusque passiones vestigia insequentes, ad tantum celsitudinis culmen pervenerunt, ut quaecunque ligarent super terram essent ligata et in coelis, atque solverent super terram essent soluta et in coelis; atque in extremis sederent super duodecim thronos, judicantes duodecim tribus Israel. Martyrum preces deposco, qui pro Veritate non dubitarunt sanguinem fundere, nec dilexerunt animas suas usque ad mortem, ut mortis superarent auctorem. Confessorum orationes expostulo, qui bella tentantis inimici, dum pie viverent in catholica pace, vel etiam haereticorum conflictationem diuturno certamine protulerunt, atque, ut verum dicam, longioris occultique martyrii palmas acceperunt. Talium, Domine Deus, preces nunquam spernis, si ut pro me exorent, ipse inspiraveris: qui in aeternitate perenni vivis et regnas cuncta per saecula et in omnibus saeculis. Amen.
 
 
-[115] {#pl.115.115}
+[115] {#pl.115.115.2}
 Ex codice Vaticano vetere sumpsi hunc prologum Prudentii episcopi Trecensis, qui saeculo IX in Gallia claruit: ipsos tamen psalmorum flores, sive ipsum quod consequitur opusculum, exscribendum non judicavi; cum nihil fere praeter Davidica verba ibi occurrat. MAI.--At hos psalmorum flores ex Psalterio Thomasii excepimus. [EDIT. PATROL.]

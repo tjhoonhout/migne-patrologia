@@ -1,17 +1,17 @@
 ---
-id: pl.094.916
-sigla: pl.94.computation
+id: pl.094.916.la
+work: pl.094.916
 title: "Computation"
-work: "Computation"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 94"
+authority-type: father
+edition: "PL 94"
 columns: "94"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/916.xml)"
 status: current
-anchors: "sigla.reference — {#pl.94.colN}"
+anchors: "migne-column — {#pl.94.colN}"
 ---
 
 # Computation
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.94.colN}"
 **Author**: Uncertain author  
 **Series**: PL 94  
 **Columns**: 94  
-
 [94] {#pl.94.94}
 Computatio
 COMPUTATIO AB ANONYMO.

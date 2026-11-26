@@ -1,17 +1,17 @@
 ---
-id: pl.186.8451
-sigla: pl.186.readings-for-the-anniversary-of-king-louis
+id: pl.186.8451.la
+work: pl.186.8451
 title: "Readings for the Anniversary of King Louis"
-work: "Readings for the Anniversary of King Louis"
 creator: "Suger of Saint-Denis"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 186"
+authority-type: father
+edition: "PL 186"
 columns: "186–1344C"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/8451.xml)"
 status: current
-anchors: "sigla.reference — {#pl.186.colN}"
+anchors: "migne-column — {#pl.186.colN}"
 ---
 
 # Readings for the Anniversary of King Louis
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.186.colN}"
 **Author**: Suger of Saint-Denis  
 **Series**: PL 186  
 **Columns**: 186–1344C  
-
 [186] {#pl.186.186}
 Lectiones in anniversario Ludovici regis
 INCIPIUNT LECTIONES IN ANNIVERSARIO LUDOVICI REGIS(MARTENE, praef. ad tom. IV Ampl. collect. p. XXXVI.--Hanc Legendam Sugerio vindicant auctores Benedictini Galliae litterariae. Vide supra col. 1186.)

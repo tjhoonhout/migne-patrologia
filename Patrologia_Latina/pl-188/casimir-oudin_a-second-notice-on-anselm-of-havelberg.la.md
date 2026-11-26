@@ -1,17 +1,17 @@
 ---
-id: pl.188.7283
-sigla: pl.188.a-second-notice-on-anselm-of-havelberg
+id: pl.188.7283.la
+work: pl.188.7283
 title: "A second notice on Anselm of Havelberg"
-work: "A second notice on Anselm of Havelberg"
 creator: "Casimir Oudin"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 188"
+authority-type: father
+edition: "PL 188"
 columns: "188–1090D"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7283.xml)"
 status: current
-anchors: "sigla.reference — {#pl.188.colN}"
+anchors: "migne-column — {#pl.188.colN}"
 ---
 
 # A second notice on Anselm of Havelberg
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.188.colN}"
 **Author**: Casimir Oudin  
 **Series**: PL 188  
 **Columns**: 188–1090D  
-
 [188] {#pl.188.188}
 Notitia altera
 NOTITIA ALTERA(OUDIN., Comment. de Script. eccles., II, 1429.)

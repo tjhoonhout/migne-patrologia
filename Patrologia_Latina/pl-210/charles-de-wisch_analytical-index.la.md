@@ -1,17 +1,17 @@
 ---
-id: pl.210.8959
-sigla: pl.210.analytical-index
+id: pl.210.8959.la
+work: pl.210.8959
 title: "Analytical index"
-work: "Analytical index"
 creator: "Charles de Wisch"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 210"
+authority-type: father
+edition: "PL 210"
 columns: "210"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/8959.xml)"
 status: current
-anchors: "sigla.reference — {#pl.210.colN}"
+anchors: "migne-column — {#pl.210.colN}"
 ---
 
 # Analytical index
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.210.colN}"
 **Author**: Charles de Wisch  
 **Series**: PL 210  
 **Columns**: 210  
-
 [210] {#pl.210.210}
 Index analyticus
 INDEX ANALYTICUS RERUM ET VERBORUM QUAE IN OPERIBUS ALANI DE INSULIS CONTINENTUR. Revocatur Lector ad numeros crassiores textui insertos.

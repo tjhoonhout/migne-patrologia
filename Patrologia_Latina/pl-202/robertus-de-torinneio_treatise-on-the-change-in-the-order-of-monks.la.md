@@ -1,17 +1,17 @@
 ---
-id: pl.202.8022
-sigla: pl.202.treatise-on-the-change-in-the-order-of-monks
+id: pl.202.8022.la
+work: pl.202.8022
 title: "Treatise on the Change in the Order of Monks"
-work: "Treatise on the Change in the Order of Monks"
 creator: "Robertus de Torinneio"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 202"
+authority-type: father
+edition: "PL 202"
 columns: "202"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/8022.xml)"
 status: current
-anchors: "sigla.reference — {#pl.202.colN}"
+anchors: "migne-column — {#pl.202.colN}"
 ---
 
 # Treatise on the Change in the Order of Monks
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.202.colN}"
 **Author**: Robertus de Torinneio  
 **Series**: PL 202  
 **Columns**: 202  
-
 [202] {#pl.202.202}
 Tractatus de immutatione ordinis monachorum
 ROBERTI DE TORINNEIO TRACTATUS DE IMMUTATIONE ORDINIS MONACHORUM.(Opp. Guiberti Novig., p. 811.)
@@ -300,5 +299,5 @@ CAP. XXXIV. De Lonleiensi 35 monasterio.
 Monasterium Sanctae Mariae Lonlei primus Willelmus Talevatius, qui castrum domni Frontonis in monte, exciso nemore, erexit, aedificavit: qui locus licet sit in episcopatu Cenomanensi, ad ducatum tamen Normanniae pertinet. Primus abbas ibi fuit Willelmus monachus Sancti Benedicti Floriaci, secundus Hugo monachus ipsius monasterii, tertius Garinus monachus Ebronis, quartus Ranulfus monachus Cadomi, quintus Lamfredus monachus ejusdem monasterii, sextus Joannes monachus Sancti Launomari Blesis; quo deposito, successit septimus Bermo monachus Sancti Martini Majoris Monasterii.
 
 
-[202] {#pl.202.202}
+[202] {#pl.202.202.2}
 Molesme. Citeaux. Chezalbenoist. Fontevrault. Savigni. Jumiéges. Fescan. Saint-Ouen. Le Mont Saint-Michel Saint-Vandrille. Bernay. Saint-Taurin. Villiers. Le Bec. Cerisy. Saint-Etienne, et la Trinité de Caen. Saint-Evroult. La Croix Saint-Leufroy Conches. Lyre, Cormel. Préaux. Saint-Vigor. Sais. Tourne. Almenèche. Saint-Pierre sur Dive. Saint-Pierre de Lisieux. Tréport. Saint-Victor en Caux. Saint-Sauveur d' Evreux. Grestain. L' Essay. Montebourg. Yury Lonlay.

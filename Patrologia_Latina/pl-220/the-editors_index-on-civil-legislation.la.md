@@ -1,25 +1,24 @@
 ---
-id: pl.220.4028
-sigla: pl.220.index-on-civil-legislation
+id: pl.220.4028.la
+work: pl.220.4028
 title: "Index on civil legislation"
-work: "Index on civil legislation"
 creator: "The Editors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 220"
-columns: "220–0060"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 220"
+columns: "220–60"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4028.xml)"
 status: current
-anchors: "sigla.reference — {#pl.220.colN}"
+anchors: "migne-column — {#pl.220.colN}"
 ---
 
 # Index on civil legislation
 
 **Author**: The Editors  
 **Series**: PL 220  
-**Columns**: 220–0060  
-
+**Columns**: 220–60  
 [220] {#pl.220.220}
 Index de legislatione civili
 CXXIII. INDEX DE LEGISLATIONE CIVILI, ORDINE RERUM ALPHABETICO DISPOSITUS, LEGES VARIAS ET DECRETA REFERENS IN EO QUOD AD RELIGIONEM ATTINENT.
@@ -36,7 +35,7 @@ ACCUSATORES examinandi, S. Ivo Carnot., CLXI, 509 .--Qui accusatores excludendi,
 ACCUSATUS non debet criminare accusatorem priusquam se objecto crimine purgaverit, S. Ivo, CLXI, 408 .--De duobus accusatis de adulterio, ibid., 895 , 896 .
 
 
-[0010] {#pl.220.0010}
+[10] {#pl.220.10}
 ACQUISITIO. De acquirenda et requirenda possessione, Const., VIII, 117 .--Sine censu fundum comparari non posse; VIII, 165 .
 ACTIONARII. S. Greg. Magn., LXXVII, 569 , 570 , 571 , 625 , 1150 , 1221 .
 ACTORES. S. Greg. Magn., LXXVII, 569 , 570 , 571 , 625 , 639 , 1150 , 1221 .--Ut annuali synodo actores fisci praesentes sint, S. Isidor. Hisp., LXXXIV, 355.--De actoribus rei privatae, Const. Magn., VIII, 95 .
@@ -52,7 +51,7 @@ ADULTERATOR. De adulteratoribus monetae, Carol. Magn. Codex diplom., XCVII, 409 
 ADULTERIUM. De adulterio, S. Isidor. Hisp., LXXXIV. 75 , 77 ; Caroli Magn. Opera, XCVII, 756 ; Nicolaus papa I, app., CXIX, 1185 ; Isaac Lingon. episcop, CXXIV, 1087 Regino Prumiens. abb., CXXXII, 303 seq, 307 ; Willelmi Conquestoris leges, CXLIX, 1301 .--Contra adulterium ratione societatis et familiae perturbationis, S. Ambros. ( 387 ), XIV, 428 , 442 ; In codice canonum, LVI, 441.--Contra adulteria, Apud S. Caesarium, LXVII, 1085 ; In constitutione Henrici III, imperat. ( 1099 ), CLI, 1180 .--Adulterium quomodo probandum vel purgandum, S. Ivo, CLXII, 254 .--De poena adulterii, Canones Hibernenses, XCVI, 1322 seqq.
 
 
-[0011] {#pl.220.0011}
+[11] {#pl.220.11}
 ADVENTITIUS. De adventitiis, Caroli Magni Opera, XCVII, 306 , 585.
 ADVERSARIUS in judiciis admonendus ut ad audiendos testes veniat, S. Greg. Magn., LXXVII, 1255 .
 ADVOCATUS. S. Greg. Magn., LXXVII, 357 .--De advocato fisci, Constant. Magn., VIII, 116 , 378 .--De advocatis, Caroli Magni Opera, XCVII, 286 , 553, 557, 560, 655 .--Advocati quales esse debeant, Codex diplomat., ibid., 560.--Advocati pravi auferantur, Caroli Magni Opera, ibid., 778 .--De advocatorum erroribus, Const. Magn., VIII, 200 .--Qui a professione advocatorum arcentur, Gratian., CLXXXVII, 691 , 692 .--Contra advocatos, Petrus Cantor., CCV, 159 .
@@ -86,7 +85,7 @@ ANNATA. De annatis, Innocent. III, CCXIV, 189 .
 ANNONA (de), Const. Magn., VIII, 99 , 391 .--De erogatione militaris annonae, ibid., 294 .--De annonis in hoste raptis vel furatis, Caroli Magni Opera, XCVII, 561.
 
 
-[0012] {#pl.220.0012}
+[12] {#pl.220.12}
 ANTIA LEX, Tertul., I, 298.
 ANTONINI lex de aldulteris, S. Aug., XL, 474 ; Hincmar., CXXV, 1024 .--De repudiis, ibid., 737.
 ANTRUSTIO. De antrustione regis, Marculf., LXXXVII, 711 .
@@ -119,7 +118,7 @@ BANNIRE. Regino Prumiens., CXXXII, 265 , 439 .--De illis qui ad placitum banniri
 BANNUM episcopi aut presbyteri, Regino Prumiens. abb., CXXXII, 286 , 341 , 363 .--De banno, Caroli Magni Opera, XCVII, 904 .--De banno persolvendo, ibid., 895 .--De observatione banni, ibid., 231 .
 
 
-[0013] {#pl.220.0013}
+[13] {#pl.220.13}
 BANNUS regius, Regino Prumiens., CXXXII, 199 , 291 , 321 , 336 , 337 , 542 , 374 .--Bannus dominicus, ibid., 201 , 236 , 364 , 416 , 448 .--De banno dominico, Carol. Magn., XCVII, 125 .--De proprio in bannum misso, ibid., 406 , 574.
 BARONES De baronibus qui suas habent curias et consuetudines, Willelmi Conquestoris leges, CXLIX, 1336 ; Edwardi III leges, CLI, 1194 .--De baronibus portuum, Willelmi Conq. leges, CXLIX, 1340 .
 BASTAGARII. De bastagariis, Const. Magn., VIII, 148 .
@@ -146,7 +145,7 @@ CANES. Reparatio damni a canibus illati, Abedoc et Aethelvolfus, XCVI, 1305 .
 CANONES Hibernenses, XCVI, 1311 - 1326 .--Ne quid adversus leges et canones attentetur, Innocent. I. I, CCXV, 1227
 
 
-[0014] {#pl.220.0014}
+[14] {#pl.220.14}
 CANUTI regis leges ecclesiasticae, CLI, 1171 - 1188 .
 CAPITULA. Capitula excerpta, Carol. Magn., XCVII, 237 .--Capitula Caroli missis suis tradita. Francorum regum capitularia, CXXXVIII, 676 .--Capitula ab omnibus conservanda, ibid., 671 .--Capitula comitibus proposita ab Hludovico II imperatore, ibid., 572 .--Capitula Longobardica, Carol. Magn., XCVII, 365 .--Capitula quae addita sunt ad legem Longobardorum, ibid., 211 .--Capitula in Attiniaco constituta, S. Agobard., CIV, 227 .--Capitula quae de partibus Saxoniae constituta sunt, Carol. Magn., XCVII, 145 .--Capitula quae Carolus fecit apud Carisiacum palatium. Monumenta diplomatica, CXXXVIII, 643 .--Capitula Wormatiensia, Carol. Magn., XCVII, 631 .--Capitula quae pro lege habenda sunt, ibid., 636 .--Capitula missis data, ibid., 269 , 639 .--Capitula a missis dominicis edita, ibid., 269 .--Lex de diversis capitulis ecclesiasticis, Justinian., LXXII, 1019 , 1039 .--De capitulis a Carolo legibus insertis, S. Ivo Carnot., CLXI, 304 .--De capitulis a Lothario Augusto legibus additis. S. Ivo Carnot., CLXI, 305
 CAPITULARE Pippini regis, XCVI, 1516 .--Capitulare generale Aquense, Carol. Magn., XCVII, 245 .--Capitulare Aquitanicum Pippini regis, XCVI, 1519 .--Capitulare Attiniacense, Carol. Magn., XCVII, 445.--Caroli Magni capitulare missorum Aquitanorum, ibid., 671 .--Capitulare Bajoaricum, Carol. Magn., XCVII, 277 .--Capitulare Bononiense, ibid., 335 .--Capitulare Francofortense, ibid., 191 .--Capitulare Ingelheimense, ibid., 309 .--Carolomanni principis Capitulare Liftinense, ibid., 1503.--Capitulare quod Pippinus rex instituit cum suis judicibus in Papia, ibid., 189 .--Capitulare Saxonicum, ibid., 199 .--Pippini regis capitulare Suessionense, id., XCVI, 1504 .--Capitulare Ticinense, id., XCVII, 211 .--Pippini regis capitulare Vermeriense, id., XCVI, 1506 .--Pippini regis capitulare Vernense duplex, ibid., 1508 .--Capitulare Lamberti imperatoris, Monumenta diplomatica, CXXXVIII, 812 .--Capitulare de exercitalibus, Carol. Magn., XCVII, 333 .--Capitulare de exercitu promovendo, ibid., 265 .--Capitulare de latronibus, ibid., 279 .--Capitulare missorum, ibid., 473.
@@ -166,7 +165,7 @@ CAUPO. De cauponibus, Erkembald., CXXXVII, 597 .
 CAUSA. De qualibet causa inter homines habita, Capitulare Ticinense, XCVII, 214 .--Causa inter personam publicam et homines Ecclesiae a praepositis Ecclesiarum et judice publico audienda. Synod Parisiens., LXXX, 452 .--De causa ebrii hominis, Carol. Magn., XCVII, 557.--Lex de causa religionis judicandi potestatem Romano pontifici tribuens, Theod. XIII, 577 seqq. --De eo qui causam judicatam repetere praesumat. Carol, Magn., XCVII, 259 .--De liberali causa, Const., VIII, 235 , 237 , 246 , 369 .--Charta de suspensa causa, Marculf., LXXXVII, 713 , 815 .--De causarum terminis, Carol. Magn., XCVII, 562.--Causae majores apud Judaeos quomodo finirentur., S. Gregor. Magn., LXXVII, 785 .--Causae ibi finiendae ubi natae, nisi suspecti sint judices aut causae ipsae majores sint, ibid., 813 , 814 .--Causae fiscales vel divinae domus, Constant. Magn., VIII, 153 .--Ecclesiastici non suscipiant causas saeculares, S. Isidor., LXXXIV, 166, 182 , 191 .--Ut causas auctorum assumendi suorum aliquis licentiam habeat; Marculf., LXXXVIII, 721 , 810 .--De causis, S. Isid, LXXXII; 203 .--De causis commendatis, Formulae veteres incerti auctoris, LXXXVII, 798 .--De causis alterius recipiendis, Marculf., LXXXVII, 712 .--Certis de causis concessa est mulieribus publica accusatio, Gratian. CLXXXVII, 977 .
 
 
-[0015] {#pl.220.0015}
+[15] {#pl.220.15}
 CAUSEDICI. Ut causedici qui acquiescere noluerint recludantur, Carol. Magn., XCVII, 778 .
 CAUSIDICUS. Erkembald., CXXXVII, 585 .--De causidicis, Ratherius Veronens. episcop., CXXXVI, 161 .
 CAUTIO. Formulae veteres incerti auctoris, LXXXVII, 764 , 784 .--Cautiones diverso modo factae, Marculf., LXXXVII, 744 .--Cautio de clavibus, Formulae veteres incerti auctoris, LXXXVII, 803 .--Cautio de homine, Formulae Andegavenses, LXXXVII, 849 .--Cautio de infracturis, Formulae veteres, LXXXVII, 806 .--Cautio de vinea, ibid., 776 , 832 , 844 .--Cautio juratoria, S. Greg. Magn., LXXVII, 725 .--Cautio juratoria scripto exarata et suscripta in trium capitulorum damnationem usurpata, ibid., 669 .
@@ -184,7 +183,7 @@ CHARTA. Per chartam ingenuus, si ad servitium interpellatus fuerit, Carol. Magn.
 CHARTA agnationis, Formulae veteres, LXXXVII, 765 .--Charta de causa suspensa, Marculf., ibid., 713 .--Charta qua rex concedit Ecclesiae curtum seu fiscum juris proprii et regalis. Formulae Baluzianae, ibid., 880 .--Charta de ducatu, patriciatu vel comitatu, Marculf., ibid., 705 .--Charta libertatis, Regino Prumiens., CXXXII, 190 , 457. Charta de Mundeburge regis et principis, Marculf., LXXXII, 815 .--Charta paricia, Marculf., ibid., 723 .--Charta in puellam facta ab eo qui illam invitam traxerit, Formulae veteres, ibid., 785 .--Charta sacramentalis, ibid., 757 .--Charta tracturia, ibid., 803.--Chartae regales sive parensales, ibid., 797 .--De chartis regalibus, Marculf., LXXXVII. 697 seqq.
 
 
-[0016] {#pl.220.0016}
+[16] {#pl.220.16}
 CHARTOPHYLACIUM Justiniani tempore S. Gregorii Magni incensum, LXXXVII, 1056.
 CHILDEBERTI III placitum quo locum abbati S. Dionysii asserit, LXXXVIII, 1091 .--Diploma quo immunitates concedit, ibid., 1092 .--Diploma quo sylvam concedit, ibid., 1095 .--Diploma quo villam monasterio concedit, ibid., 1089 .--Childeberti III diplomata, ibid., 1095 -1107.
 CHILDERICI II diplomata, LXXXVII, 1285 - 1300 .
@@ -214,7 +213,7 @@ CINCIAE leges, Arnob. V, 917.
 CIRCULUS. Si quis circulum solidi exteriorem inciderit vel adulteratum in vendendo subjecerit, Const. VIII, 149 .
 
 
-[0017] {#pl.220.0017}
+[17] {#pl.220.17}
 CIRCUMCISIO vetita civibus Romanis, Regino Prumiens., CXXXII, 301 .--De his qui circumciduntur. ibid.
 CITATIO. Formula citationis, Marculf., LXXXVII, 829 .
 CIVES. De civibus, Willelmi Conquestoris leges, CXLIX, 1341 .
@@ -243,7 +242,7 @@ COMPLACITATIO. Anamod., CXXIX, 904 , 907 , 909 , 914 , 934 , 959 , 960 .
 COMPOSITIO, Carol. Magn., XCVII, 583.--Compositio inter Burgredum regem Merciorum et Wulfadum. Append. ad Bedam, XCV, 375 .--Compositio facta inter Hugonem episcopum et Willelmum comitem Antissiodorensem, S. Bernard., CLXXXII, 717 .--De compositione Wirgildi, Carol. Magn., XCVII, 731 .--De compositionibus quae ad palatium pertinent, Capitulare Francorum, ibid., 141 ; Capitulare Longobard., ibid., 142 .
 
 
-[0018] {#pl.220.0018}
+[18] {#pl.220.18}
 CONCAMBIUM. Ludovici pii diplomata ecclesiastica, CIV, 1300; S. Henrici imperatoris diplomata, CXL, 325 .--Concambium de villis, Marculf., LXXXVII, 743 .--Concambium de terra aut vinea, ibid. --Charta de concambio, Formulae veteres, CLI, 1439 .
 CONCAMIATURA inter duos abbates, Formulae veteres, LXXXVII, 803 .
 CONCAMIUS, Formulae Andegav., LXXXVII, 841 .--De concamio, Ludovici diplomata, CIV, 1265.
@@ -269,7 +268,7 @@ CONSANGUINEI adversus extraneos testimonium non dicant, Gratian., CLXXXVII, 677 
 CONSANGUINITAS. Lex Romana de consanguinitate, S. Ivo, CLXI, 669 .--De consanguinitate, Coll. S. Anselmi, CXLIX, 523.--Ne consanguinei conjungantur, Con. Rem, CLXXIX, 682 ; Gratian., CLXXXVIII, 1663 .--De nuptiis consanguineorum, Raban. Maur., CX, 1087.--Quomodo computandi sint gradus consanguinitatis, Alexander II papa, CXLVI, 1379 ; Gratian, CLXXXVII, 1676 ; Willel. abb. CCIX. 645--Quota generatione conjugia copulari debeant, Raban. Maur., CX, 1083 ; CXII, 1573 , 1574 .--Post alicujus, nullus de ejus consanguinitate sponsam accipiat, Gratian., CLXXXVIII, 1396 .--Frater sponsam fratris post ejus mortem non ducat, ibid., 1393 --Usque ad septimam generationem, nullus de sua cognatione ducat uxorem, ibid., 1666 .
 
 
-[0019] {#pl.220.0019}
+[19] {#pl.220.19}
 CONSCII criminum susceptoresque latrocinantium pari judiciorum poena legibus constricti, S. Leo, LVI, 637,--De his qui per malum ingenium alium auxiliaverint, Carol. Magn., XCVII, 257 .--De his qui cum furibus conscii fuerunt, ibid., 767 .--Conscii furum ut fures reputandi, S. Ivo Carnot., CLXI, 946 .
 CONSENSUS matrimonium facit, S. Ivo, CLXI, 587 , 616 .
 CONSILIARII. De consiliariis, Rather., CXXXVI, 173 .
@@ -289,7 +288,7 @@ CONTUMAX. De contumacibus, Carol. Magn., XCVII, 767 .
 CONTURBATOR. De conturbatoribus Ecclesiae opprimendis, Carol. Magn., XCVII, 804 .
 
 
-[0020] {#pl.220.0020}
+[20] {#pl.220.20}
 CONVENTUS Moguntinus, Henrici IV Constitut., CLI, 1128 .--Conventus Oppenheimensis, ibid., 1125 .--Conventus Ratisponensis, ibid., 1140 .--Conventus Ticinensis, ibid., 1126 .
 CONVOCATIO. De convocatione episcoporum ad collationem, S. Optat., XI, 818 .
 CORNELIA lex testamentaria, Gratian., CLXXXVII, 978 .--Ad legem Corneliam de falso, Constant., VIII, 133 , 304 .
@@ -321,7 +320,7 @@ DEBILITATIO. De debilitatione membrorum gladio, S. Stephani leges, CLI, 1253 .
 DEBITOR. Debitoribus variae a legibus et imperatoribus poenae inflictae, S. Greg., LXXXVII, 656 .--Debitoribus olim clericatus et honor quivis interdictus, ibid., 663 .--Quid debeat facere debitor non habens quid debita persolvat, S. Ivo Carnot., CLXI, 927 .--Quid patiatur debitor qui tempore redditionis voluerit frustrare creditorem, ibid., 928 --Ne quis debitorem aegrotantem molestet, ibid., 930 .--Quomodo judicandae tergiversationes debitorum, ibid., 933 .--De debitoribus, ibid., 908 , 962 .
 
 
-[0021] {#pl.220.0021}
+[21] {#pl.220.21}
 DEBITUM promittens ad solutionem tenetur, S. Ivo Carnot., CLXI, 962 .--De debitis regalibus qualiter solvi debeant. Carol. Magn., XCVII, 259 , 557.--De debitis solvendis, de creditis rebus et compensatione, S. Ivo, CLXI, 947 .--Petitio debiti per jusjurandum, ibid., 899 .
 DECIMATIO. De decimatione thaynorum, Aethelredi II monumenta diplomat, CLI, 1166 ; S. Stephani leges, CLI, 1253 .
 DECIMAE. De decimis, S. Maxim. Taurin., LVII, 901 ; Abedoc et Aethelvolfus, XCVI, 1319 , 1320 ; Carol. Magn., XCVII, 127 , 128 , 411 , 451, 577, 579, 844 , 875 , 905 , 908 ; Regino Pruniens., CXXXII, 190 , 197 , 201 , 202 , 257 , 259 , 417 , 418 ; S. Ivo Carnot., CLXI, 1093 , 1096 ; Innocent. III, CCXIV, 189 ; CCXVI, 1205 .--De apibus et aliis multis minimis decimis, Willelmi Conq. leges, CXLIX, 1334 ; CLI, 1192 .--De decimis ac censu ecclesiastico, Carol. Magn., XCVII, 725 .--Opera adespotica, id., CXXXVIII, 480 .--De obligatione praestandarum decimarum, id., XCVII, 127 .--De decimis praestandis, ibid., 146 , 196 .--De decimis Ecclesiae reddendis de ovibus et parcellis, Willelmi Conq. leges, CXLIX, 1334 ; Edwardi III leges, CLI, 1192 .--De decimis reddendis, paupere alendo et eleemosyna e regiis praediis annuatim eroganda, Ethelstani leges, CXXXVIII, 461 , 465 .--De decimis exquirendis, Francorum regum capitul, CXXXVIII, 582 .--De decimis reddendis, Canuti monumenta diplom., CLI, 1174 .--De decimis solvendis, Innocent. III, CCXVI, 163 , 302 .--De decimis ad Ecclesiam Tehani pertinentibus, Canut. monumenta diplomatica, CLI, 1174 .--De decimis Templariorum, Monumenta de bello sacro, CLV, 1237.
@@ -340,7 +339,7 @@ DEPOSITUM. De deposito, S. Isidor., LXXXII, 207 , 208 ; Carol. Magn., XCVII, 756
 DESERTORES. De desertoribus, Capitulare Ticinense, XCVII, 213 .
 
 
-[0022] {#pl.220.0022}
+[22] {#pl.220.22}
 DESPONSATIO. De desponsatione impuberum, Innocent. III, CCXIV, 290 , 539 , 791 .
 DIACONISSA (de), Carol. Magn., XCVII, 881 .
 DIGESTUM. Digestorum codex sive Pandectae, Paul. Warnefrid., XCV, 468 .
@@ -364,7 +363,7 @@ DONARE. De facultate donandi pro homine libero, Carol. Magn., XCVII, 572.--De po
 DONATIO. S. Isidor. Hispal., LXXXII, 206 ; Anamod., CXXIX, 905 .--Praeceptum donationis, Marculf., LXXXVII, 707 .--Praeceptum de Loesiverpo, per manum regis, ibid., 708 .--Donatio ad casam Dei, Formulae veteres, ibid., 772 , 804 ; (Marculf.?) ibid., 811 , 812 .--Donatio ad casam Dei pro missis canendis, ibid., 857 .--Donatio Ecclesiae, ibid., 779 .--Cessio ad Ecclesiam, ibid., 767 .--Cessio a die praesente ad Ecclesiam, ibid., 731 , 810 .--Donatio de parva re ad Ecclesiam, ibid., 732 , 810 .--Donatio ad Ecclesiam post obitum, ibid., 793 .--Si aliqui rem Ecclesiae ad usum habeant et de sua proprietate aliquid donent, ibid., 750 .--Ut omnis homo liber potestatem habeat, ubicunque voluerit, res suas dare pro salute animae suae, Carol. Magn., XCVII, 404 .--De clerico qui in monasterio tonsuratur et rem suam ad ipsum locum donat., Marculf., LXXXVII, 729 .--Charta donationis monasterio in precaria, ibid., 875 .--Donatio a die praesente, ibid., 862 .--Cessio a die praesente, ibid., 794 .--Alia cessio, ibid., 810 .--Cessio ad laicos, ibid., 816 --Qui de grandi causa fecit donationem, ibid., 728 .--Charta donationis inter virum et feminam de eorum rebus, ibid., 733 .--Item alia sine aliqua minutione, ibid. --Donatio inter virum et uxorem, tamen gestis sit alligata, ibid., 785 .--Donatio in sponsam facta, ibid., 785 .--Donatio ad sponsam, ibid., 799 .--Donatio ad filios, Formulae veteres, ibid., 777 .--Donatio quam pater facit filio suo, ibid., 801 , 802 , 817 .--Alia donatio de eadem re, ibid., 817 .--Donatio ad filios naturales, ibid., 819 .--Donatio quam homo donat ad parentem suum, ibid., 804 .--Si quis servo suo, gasindo suo aliquid concedere voluerit, ibid., 749 .--Donatio scripto firmanda, S. Gregor. Magn., LXXVII, 618 .--Epistola donationis, Marculf., LXXXVII, 810 .
 
 
-[0023] {#pl.220.0023}
+[23] {#pl.220.23}
 DONATIONES. Codex Carolinus, XCVIII, 565 .--Donationes ac testamenta, LXXXVIII, 1155 -1518.--Qualiter donationes vel testamenta legantur, Marculf., LXXXVII, 749 .--De donationibus, Constant. Magn., VIII, 135 , 140 , 176 , 232 , 371 ; Carol. Magn, XCVII, 840 .--Donationum chartae, Codex diplomat., ibid., 212 .--Chartula comitissae Mathildae, seu donatio S. Sedi semel et iterum facta, XCVIII, 659 , in epistola papae Leonis ad Carolum imperatorem.
 DONATISTAE. De indulgentia et arbitrii libertate Donatistis concessa a Constantino, VIII, 775 .--Leges imperatorum in Donatistas, S. Optat., XI, 805 .--Leges Constantini in Donatistas, ibid., 794 .--Honorii leges in Donatistas, ibid., 817 , 1194 , 1212 , 1216 , 1420 , 1424 , 1428 , 1430 .--Lex Theodosii Junioris in Donatistas, ibid., 823 .--Lex Theodosii multae decem librarum auri in haereticos, in Donatistas extensa, S. Aug., XXXII, 804 .--Donatistarum plurimi per leges imperatorum correcti, id., XXXIII, 796 , 806 .--Donatistae possessiones amittere jussi sunt secundum leges regum terrenorum, ibid., 345 .--Legum imperialium adversus Donatistas utilitas, ibid., 796 , 798 , 802 , 806 ; XLIII, 315 , 425 , 733 .--Leges in Donatistas latas negligi queritur S. Gregorius papa, LXXVII, 848 .
 DOS. Cessio in dotem, Formulae Andegav., LXXXVII, 849 .--Constitutio dotis, Marculf., ibid., 823 , 876 .--Formula solemnis de dote, S. Greg. Turon. episc., LXXI, 1160 app.; Formulae Andegav., LXXXVII, 839 .--Libellus dotis, Marculf., id., 738; Auctor incertus, id., 771; (Marculf?) id., 822, 823 ; Formulae Andegav., id, 848; Formulae veteres, CLI, 1436 , 1437 .
@@ -379,7 +378,7 @@ EBRIETAS. Vitium ebrietatis a lege prohibetur, Carol. Magn., XCVII, 187 .
 ECCLESIA. Leges imperatorum Romanorum servat Ecclesia, S. Ivo, CLXII, 279 .--De Ecclesiis, Const. Magn., VIII, 101 , 180 ; Theodos., XIII, 531 .--De honore Ecclesiarum, Codex diplomat., XCVII, 414 , 570, 579, 746 .--De irruptione in Ecclesiam, Aethelstani leges, CXXXVIII, 463 , 466 .--De restauratione et aedificatione ecclesiarum, Constant., VIII, 491 .--De reparatione ecclesiarum, S. Isidor., LXXXIV, 539.--De restauratione ecclesiarum, Codex diplomat., XCVII, 541; Regino Prumiens., CXXXII, 199 , 417 .--De Ecclesiarum restauratione in fabricis vel dedicatione, quid sit observandum, S Isidor., LXXXIV, 832 .
 
 
-[0024] {#pl.220.0024}
+[24] {#pl.220.24}
 ECQUINI episcopi charta, Append. ad Bedam, XCV, 371 .
 EDGARI regis leges ecclesiasticae CXXXVIII, 485 - 498 .
 EDICTIO. Formulae Baluzianae, LXXXVII, 860 .
@@ -402,7 +401,7 @@ EPISCOPATUS. Praeceptum de episcopatu, Marculf, LXXXVII, 704 .--Concessio civium
 EPISCOPUS. De episcopis, Constant., VIII, 101 , 232 , 314 , 344 ; Theodos., XIII, 531 .--Quod non oporteat principes eligere episcopum, Ex concilio VII generali, CXXIX, 480 .--Indiculus regis ad episcopum ut alium benedicat. Marculf., LXXXVII, 704 .
 
 
-[0025] {#pl.220.0025}
+[25] {#pl.220.25}
 EPISTOLA. Formulae Andegav., LXXXVII, 848 .--Epistola Childeberti regis data per Ecclesias sacerdotum vel omni populo, S. Gregor. Turon., LXXI, 1159 .--Epistola si aliqui rem ecclesiae ad usum habeant et de sua proprietate aliquid donent, Marculf., LXXXVII, 750 .--Epistola quam pater et mater faciunt in filio, Formulae Andeg., LXXXVII, 848 .
 ERCISCUNDAE familiae, Marculf., LXXXVII, 712 . Vid. HERCISCUNDAE.
 ERROR quomodo dirimit matrimonium, S. Ivo., CLXI, 164 , 595 .
@@ -437,7 +436,7 @@ FENUS. Regino Prumiens. CXXXII, 244 .--Contra feneratores, Petrus Cantor., CCV, 
 FERVENS. Ferventis aquae judicium in. Ecclesia fieri prohibetur, Gratian., CLXXXVII, 612 .
 
 
-[0026] {#pl.220.0026}
+[26] {#pl.220.26}
 FESTUS DIES. De operibus festi diei, CXXXVIII, 461 .
 FEUDUM. Caroli Magni Codex, XCVIII, 718 .--Feudum presbyterale, Regino Prumiens., CXXXII, 416 .--De feudorum jure, Willelmi Conq. leges, CXLIX, 1318 .--De feudis alienandis vel non, Innocent. III, CCXV, 1474 .
 FIDEI COMMISSUM. S. Isidor., LXXXII, 205 .
@@ -474,7 +473,7 @@ FORUM. Quod omnibus qui lite pulsati sunt, non alibi quam in proprio foro jurgan
 FRACTIO. De fractione pacis Ecclesiae, Willelmi Conquest. leges, CXLIX, 1334 ; Edwardi III leges, CLI. 1192 .
 
 
-[0027] {#pl.220.0027}
+[27] {#pl.220.27}
 FRANCI sua lege vivebant, Regino Prumiens., CXXXII, 416 .--Lex Francorum; Agobard., CIV, 117 , 126.--De legibus Francorum, S. Greg. Turon., LXXI, 1163 . app. --De Francigenae caede, Willelmi Conq. leges, CXLIX, 1818.
 FRANCIAE res. Rerum Francicarum status, Adrevaldus abb., CXXIV, 913 .--Regni et Ecclesiae status sub Ludovico Pio, ibid., 922 .--Post partitionem regni a filiis Ludovici rerum facies, ibid., 936 .
 FRATRICIDA. De fratricidis, Caroli Magni Cod. diplomat, XCVII, 231 ; Regino Prumiens., CXXXII, 290 , 291 , 296 , 300 .
@@ -497,7 +496,7 @@ GESTA. Formulae veteres incerti auctoris, LXXXVII, 781 .
 GLADIATORES. De gladiatoribus, Const., VIII, 293 .--Lex de gladiatoribus abolitis, Euseb. Pamph., VIII, 75 .
 
 
-[0028] {#pl.220.0028}
+[28] {#pl.220.28}
 GLADIUS. De his qui hominem gladio occiderunt, S. Stephani leges, CLI, 1253 .
 GLEBA. De glebae ascriptitiis, Willelmi Conq, leges, CXLIX, 1039 .
 GLYCERII imperatoris edictum contra ordinationes Simoniacas, S. Leo, LVI. 896 .
@@ -517,7 +516,7 @@ HEBRAEI. Novella de Hebraeis, Justinian, LXXII, 1051 .
 HENRICI comitis, filii Davidis I regis Scotorum, chartae, Appendix ad Bedam, XCV, 368 .
 
 
-[0029] {#pl.220.0029}
+[29] {#pl.220.29}
 HENRICI (S.) leges et constitutiones, CXL, 223 , 253 .--S. Henrici leges Papienses, ibid., 225 .--S. Henrici constitutio Ariminensis, ibid., 229 .
 HENRICI I Francorum regis diplomata, CLI, 1025 -1040.
 HENRICI IV imperatoris constitutiones, CLI, 1125 -1165.
@@ -537,7 +536,7 @@ HOMICIDA, Innocent. III, CCXIV, 364 .--De homicidis, S. Isidor. Hispal., LXXXIV,
 HOMICIDIUM. De homicidio, Formulae veteres, LXXXVII, 800 , 852 ; Carol. Magn., XCVII, 230 , 234 , 587 ; Opera adespotica. CXXXVIII 428 ; Gratian., CLXXXVIII, 256, 257 , 275 ; Innocent. III, CCXIV, 289 ; S. Isidor., LXXXIV, 108 ; LXXXVIII, 428; Burchard., CXL, 763 ; S. Ivo, CLXI, 803 , 1303 ; Balduini leges, CCIX, 915 --De homicidiis patratis a servis, Carol. Magn., XCVII, 146 .--Contra homicidia, ibid., 230 .--Judicium de homicidio, Formulae Andegav., LXXXVII, 852 .--Decreta de homicidiis, Burchard., CXL, 763 .--De homicidio involuntario, S. Isidor., LXXXIV, 77 ; Regino Prumiens., CXXXII, 288 , 289 ; Nicolaus papa I, CXIX, 992 ; Innocent. III, CCXIV, 169 ; CCXVI, 30 .--De homicidio voluntario, S. Isidor, LXXXIV, 77 ; Alfredi leges, CXXXVIII, 449 ; S Stephani leges, CLI, 1248 ; S. Ivo, CLXI, 689 et seqq. --De homicidiis infra patriam factis, Carol. Mar., XCVII, 566.--De homicidio seu capitis aestimatione seu Wera, CXLIX, 1299 .--De compensatione homicidii, Abedoc et Ethelvolfus, XCVI, 1320 , 1321 .--De homicidiis infantium, Carol. Magn., XCVII, 819 ; Isaac Lingon. episc., CXXIV, 1087 .--De homicidiis clericorum, Carol. Magn., XCVII, 255 , 555.--De homicidio sacerdotis, Isaac Lingonens, episcop., CXXIV, 1084 .--De homicidii clericorum compensatione, Carol. Magn., XCVII, 255 .--De homicidio hominis poenitentiam agentis, ibid., 572.--De homicidio in ecclesia, Regino Prumiens., CXXXII, 291 .--De homicidio in atrio ecclesiae, ibid., 293 .--De homicidiis in ecclesiis vel in atriis eorum perpetratis, Carol. Magn., XCVII, 729 ; Isaac Lingonens., CXXIV, 1084 .--Non est homicidii reus qui furantem occidit, S. Ivo, CLXI, 945 , 966 .--De homicidiis prohibendis, Carol Magn., XLVII, 404 , 573, 730 ; Isaac Lingonen., CXXLV, 1085.
 
 
-[0030] {#pl.220.0030}
+[30] {#pl.220.30}
 HONORARIUS. De codicillis honorariis, Const., VIII, 906 .
 HONORIUS. Honorii lex in invasores ecclesiarum, S. Optat, XI, 810 , 1192 .--Lex Honorii qua abrogat edictum quo haereticis concessa fuerat libertas, ibid., 1222 .
 HOSPES De hospitibus. Willelmi Conquestoris leges, CXLIX, 1315 .--De recipiendis hospitibus, S. Stephani leges, CLI, 1249 .
@@ -559,7 +558,7 @@ INCENDIUM. De incendio, Carol. Magn., XCVII, 895 .--De incendiis mansionum, S. S
 INCESTUOSUS, INCESTUS. De incestis, Carol. Magn., XCVII, 758 , 762 , 799 , 845 , 884 ; Isaac Lingonens. episc., CXXIV, 1090 , 1091 , 1092 , 1093 ; Regino Prum., CXXXII, 327 , 328 .--De incestuosis, Carol., XCVII, 548, 731 , 882 , 905 ; Nicolaus papa I, CXIX, 992 ; Isaac Lingonens., CXXIV, 1090 .--De incesta copulatione, S. Ivo, CLXI, 655 .--De incestis conjunctionibus, Carol. Magn., XCVII, 855 .--De incestis conjugiis, S. Isidor., LXXXIV, 76 .--Sacramentum Sacramentum de incestuoso conjugio, S. Ivo. CLXI, 670 .--Incestum matrimonium quo supplicio plectendum, ibid., 928 .
 
 
-[0031] {#pl.220.0031}
+[31] {#pl.220.31}
 INCESTUS. De incestu, Carol. Magn., XCVII, 230 .--De incestibus, id., CXXXVIII, 461 .--Decreta de incestu, Burchard., CXL, 779 .
 INDICULUS. Formulae Baluzianae, LXXXVII, 858 , 859 .--Indiculi varii, Marculf., ibid., 755 , 756 ; Formulae veteres incerti auctoris, ibid., 769 ; Formulae Baluzianae, ibid., 858 , 859 , 860 , 861 .--Indiculus commonitorius ad episcopum, Marculf., LXXXVII, 715 .--Indiculus episcopi qui ad alium in resurrectione Domini eulogias dirigit, ibid., 752 .--Indiculus regalis, Formulae veteres incerti auctoris, ibid., 769 , 771 , 774 ; (Marculf.?) ibid., 810 , 836 , 857 ; Formulae Baluzianae,. ibid., 857 ; Formulae veteres, CLI, 1438 .--Indiculus ad regem, ibid., 1442 .--Indiculus ad episcopum, ibid., 1445 .--Indiculus precatorius ad episcopum, Formulae veteres, LXXXVII, 806 .--Indiculus quem episcopus transmittit ad abbatem, ibid., 807 .--Indiculus quem praepositus transmittit ad abbatem, ibid., 806 .--Indiculus quem abbas transmittit ad hominem pagensem, ibid., 806 .--Indiculus ad laicum, Marculf, ibid., 716 .--Indiculus ad majorem domum, Formulae ineditae, ibid., 896 .--Indiculus de servis fugacibus, Formulae Baluzianae, ibid., 857 .--Indiculus si quis in praesentia regis auctor fuerit (Marculf.?) LXXXVII, 835 .--Indiculus generalis ad omnes homines, ibid., 755 .--Indiculus commendatitius ad viros illustres laicos, ibid. --Indiculus ad homines potentes palatinos, maxime ad cognitos sibi, ibid., 755 .--Indiculus regis de privilegio, ibid., 810 .
 INDISSOLUBILITAS. Quae sit mundana lex indissolubilitati matrimonii contraria, S. Gregor. Magn., LXXVII, 1160 , 1169 .
@@ -581,7 +580,7 @@ INSCRIPTIO. De accusationibus et inscriptionibus, Const., VIII, 143 .--De inscri
 INSIGNIA, Formulae tradendi insignia imperialia, Codex Carol., XCVIII, 678 , 682 , 684 .
 
 
-[0032] {#pl.220.0032}
+[32] {#pl.220.32}
 INSTITUTIO. Institutiones juris civilis ad lites civium sopiendas compositae, Lactant., VI, 116 .--Vetusta Romanarum provinciarum institutio, S. Leo, LV, 890 .--De institutione regia. Hincmar, CXXV, 986 .--Pro institutione Carolomanni et de ordine palatii, ibid., 993 .--De institutione judiciorum et gubernaculis rerum, S. Isidor., LXXXIV, 51 .--Charta institutionis monasterii a rege sub ejus et episcopi jurisdictione, Formulae Baluzianae, LXXXVIII, 881 .--Quatuor institutionum libri, Paul. Diacon., XCV, 468 .
 INSTRUMENTUM de Castro Nympharum tradito domino papae, Innocentio III, CCXVII.--Praeceptum quorum ab hostibus vel alio modo fuerint instrumenta incensa, Marculf., LXXXVII, 719 .--De instrumentis legalibus, S. Isidor., LXXXII, 203 .
 INTESTATUS. De successione intestati, Chlotharii, LXXX, 452 .--De intestatorum bonis, Willelmi Conq. leges, CXLIX, 1311 , 1339 .
@@ -600,7 +599,7 @@ JUDAEUS, JUDAEI. De Judaeis., Constant., VIII, 130 , 232 , 350 , 365 , 384 ; The
 JUDEX. Unde dicitur judex, S. Ivo, CLXI, 688 .--De judicibus, S. Gregor. Magn., LXXVII, 844 , 910 ; Carol. Magn., XCVII, 139 , 140 , 514, 829 , 883 ; Alcuin., CI, 628 ; Nicolaus papa I, CXIX, 1184 ; Rather., CXXXVI, 161 ; Erkembald. CXXXVII, 586 ; Hincmar., CXXV, 997 ; S. Anselm., CXLIX, 564 ; S. Ivo, CLXI, 723 , 724 , 726 , 727 ; Alexander III, CC, 617 ; Innocent. III, CCXIV, 218 .--De judicibus et eorum sententiis, S. Ivo, CLXI, 1205 - 1208 .--De judicibus deputatis, Coelestinus III, CCVI, 1260 .--Judices videlicet duces et comites in Gallia, Codex Carolin., XCVIII, 313 .--De numero judicum, S. Isidor., LXXXIV, 55 .--De judicibus quales sint, Carol: Magn., XCVII, 560.--De personis judicum, Bonifacius Magn. episc, LXXXIX, 829 --De judicibus pigris, Carol. Magn., XCVII, 131 .--Ut judices non sint venales, ibid., 218 --Qualiter judices judicare debeant, id., XCVII, 515.--In judicandis reis, qua aequitate, quo animo se gerere debeant judices, S. Aug., XXXIII, 652 .--Ut rebus humanis consulant judices, verae virtutes eis necessariae, ibid., 666 .--De judicum officio, Const., VIII, 132 , 365 , 378 ; S. Aug., XXXVIII, 1110 ; Halidhae leges, CXXXVIII, 473 , Aethelredi II leges, CLI, 1168 .--De officio judicis delegati, Innocent. III, CCXVI, 1236 .--De judicum electione, S. Isidor., LXXXIV, 55 .--Judices et accusatores esse debent qui careant omni suspicione, S. Felix papa, II, 23 .--Tres sunt homines quorum nullus potest esse per legem judex dignus, Halidhae leges, CXXXVIII, 476 .--Qui inimici sunt judices esse non possunt, Gratian., CLXXXVII, 681 .--De judicibus ad testimonium non admittendis, Carol. Magn., XCVII, 882 .--Ut annuali synodo judices praesentes sint, S. Isidor., LXXXIV, 355.--Judici omnia patienter audienda quae proponentur priusquam sententiam ferat, Angelram, XCVI, 1061 .--Ut judex non ante reum condemnat quam ipse confiteatur aut per testes revincatur, ibid., 1065 .--Olim judices ecclesiastici et laici de eodem negotio simul cognoscebant et ultione digna vindicabant, S. Greg. Magn., LXXVII, 603 .--Judices quomodo cum iis qui in rebus publicis fraudem fecerunt agere debeant, S. Greg. Magn., LXXVII. 1106 , 1109 .--Judex non spernendus, S. Ivo, CLXI, 930 .--Judici non conviciandum, ibid., 952 .--De judice corrupto, Willelmi Conq. leges, CXLIX, 1301 .--Judices non debent esse praecipites ad explenda jussa principis, S. Ivo, CLXI, 951 .--Judices sententiam scriptis proferre debent, ibid., 932 .--Ne quis sit judex in re propria, S. Ivo, CLXI, 957 .--Iniquus judex carceri mancipandus, ibid., 961 ; et puniendus, ibid., 964 .
 
 
-[0033] {#pl.220.0033}
+[33] {#pl.220.33}
 JUDICATA. De re judicata, Constant., VIII, 186 .--Non est flagitandum judicium de causa judicata, S. Ivo, CLXI, 963 .
 JUDICIARIUS vigor gratis omnibus adhibendus, Innocent. III, CCXVI, 1241 .
 JUDICIUM. De judiciis, Const., VIII, 203 , 235 , 292 , 391 ; S. Greg. Magn., LXXVII, 455 , 456 , 605 , 844 , 914 , 915 , 917 , 958 , 963 , 1024 , 1089 , 1094 , 1105 , 1126 , 1221 ; S. Isidor., LXXXIV, 55 , 56 ; (Marculf.?) LXXXVII, 835 ; Formulae Andegav., LXXXVII, 842 , 845 , 846 ; Willelm. Conq. leges, CXLIX, 1311 .--De judicii exordiis, S. Isidor., LXXXIV, 56 .--De judiciorum ordine, Const., VIII, 391 .--De judiciis episcoporum et presbyterorum, Hincmar., CXXVI, 230 .--Judicium evindicati (Marculf.?) LXXXVII, 835 .--Judicium evindicatum, Formulae veteres incerti auctoris, LXXXVII, 793 .--Judicium evindicatum de colono, ibid., 759 .--Judicium evinditale, Marculf., ibid., 722 .--Judicium juxta quod causa obtinet, Formulae veteres, ibid., 796 .--De judicio in socium absentem, Willelm. Conq. leges, CXLIX, 1311 .--De purgatione forensi in judiciis publicis, ibid., 1320 .--Judicium olim arbitris quos partes eligere poterant permissum, S. Greg. Magn., LXXVII, 946, 947 , 957, 958 , 1304 , 1305 .--Nullum servetur judicium nisi rationabiliter habitum, S. Ivo, CLXI, 1200 .--De his qui ad judicium venire aliqua necessitate impediuntur, ibid., 936 .--Vel qui legitime vocati recusant venire, ibid., 952 .--De homine cui post judicium vita concessa est, Carol. Magn., XCVII, 559.--De judiciis et judicibus, Ex collectione canonum, S. Anselmi, CXLIX, 564 .--De accusatione et judicio clericorum, Constant., VIII, 839 .
@@ -611,7 +610,7 @@ JULIANI imperatoris rescriptum in gratiam Donatistarum, S. Optat., XI, 1179 .
 JURAMENTUM. De juramento, Carol. Magn., XCVII, 285 , 289 , 552, 778 ; Codex Carol., XCVIII, 502 , 505 , 510 , 512 , 514 , 515 , 525, 552 , 598 , 601 , 676 , 680 , 681 , 743 , 769 , 784 , 858 , 859 , 866 ; S. Nicolaus papa I, CXIX, 1185 ; Isaac Lingonensis episcopus, CXXIV, 1101 ; Alfredi leges, CXXXVIII, 451 ; Eduardi leges, CXXXVIII, 461 ; Innocent. III, CCXIV, 175 ; CCXV, 159 .--De licitis et illicitis juramentis, S. Ivo, CLXI, 1325 ; Innocent. III, CCXVII, 1225.--De observatione juramenti, id., CCXIV, 584 .--De juramento solvendo, Abedoc et Ethelvolfus, XCVI, 1293 .--Extortum et inhonestum juramentum non servandum, Innocent. III, CCXIV, 392 , 509 .--De irritando juramento pro satisfactione illicite extorto, Innocent. III, CCXV, 249 .--De his qui juramenti profanatores exstiterint, S. Isidor., LXXXIV, 544.--Forma juramenti baronum civitatum aliorumque locorum domino Papae danda, Innocent. III, CCXVI, 127 - 138 .--Juramentum comitis Hildebrandini, id., CCXIV, 529 .--De juramento comitis Tolosani, id., CCXVI, 845 .--Juramentum de reconciliatione conjugatorum, Regino Prumiens., CXXXII, 330 .--Juramentum consulum Tolosae, Innocent. III, CCXVI, 846 .--A juramento quod Ecclesiae jura defendere quis velit, per appellationem non liberatur, id., CCXIV, 368 .--Juramentum fidelitatis, Innocent. III, CCXVII, 286 .--Juramentum fidelitatis, Innocentio III praestitum a Petro praefecto urbis, id., CCXIV, 529 .--De juramento fidelitatis quod praelati debent imperatori, id, CCXV, 1363 .--Juramentum Ottonis regis in Romanorum imperatorem electi, Innocent. III, CCXVI, 1082 .--Juramentum pacis Dei, Henrici IV Constitutiones, CLI, 1126 .--Juramentum Romanorum in electione Lamberti, CXXXVIII, 809 .--Constitutio de juramento calumniae, CLI, 1081 .
 
 
-[0034] {#pl.220.0034}
+[34] {#pl.220.34}
 JURISDICTIO. De jurisdictione omnium judicum, Const., VIII, 365 .
 JUS. Jus dictum quia justum, S. Isidor., LXXXII, 199 .--Jus et usus aliquando separantur, S. Greg. Magn., LXXVII, 485.--Jus et vis opponuntur, ibid., 682 .--Jus civile, S. Isidor., LXXXVII, 199 ; Gratian, CLXXXVII, 31 .--Aliud est jus civile quod pro moribus variatur, aliud est vero justitia quam uniformem omnibus proposuit Deus, Lact., VI, 663 .--Jus civile est aequitas constituta his qui ejusdem civitatis sunt ad res suas obtinendas, Boetius, LXIV, 1058 .--Utilis juris civilis scientia, ibid., 1059.--Jus colonarium, S. Greg. Magn., LXXVII, 690 , 691 .--Jus gentium, S. Isidor., LXXXII, 199 ; Gratian., CLXXXVII, 32 .--Jus liberorum, LXXXVII, 849 .--Jus militare, S. Isidor., LXXXII, 200 ; Gratian., CLXXXVII, 32 .--Jus naturale, S. Jud., LXXXII, 199 ; Gratian., CLXXXVII, 31 .--Humanum genus naturali jure et moribus geritur, ibid., 29 .--Jus publicum, S. Isidor., LXXXII, 200 ; Gratian., CLXXXVII, 32 .--Jus Quiritum, Gratian, CLXXXVII, 32 .--De juribus ac privilegiis imperatorum in imperio Romano, Eutropius CXXIX, 961- 968 .--De jure urbium pagorumque no ae melioris, Willelmi Conq. leges, CXLIX, 1319 .
 JUSJURANDUM. De jurejurando, S. Greg., LXXVII, 1084 ; Op. ad., CXXXVIII, 428 ; Clem. III, CCIV, 1495 .
@@ -622,7 +621,7 @@ KARLOMANNI capitula apud Vernis palatium, CXXXVIII, 792 .
 KAROLI II conventus in villa Colonia, CXXXVIII, 527 .--Karoli II conventus in villa Sparnaco, ibid., 545 .--Karoli II synodus apud Verneriam, ibid., 595 .--Karoli II conventus Attiniacensis, ibid., 605 .--Karoli II capitula ad Francos et Aquitanos missa, ibid., 631 , 636 , 637 .--Karoli II et Hlotharii conventus apud sanctum Quintinum, ibid., 649 .--Karoli II conventus Carisiacensis, CXXXVIII, 651 .--Karoli II et Hlotharii II synodus Mettensis, ibid., 653 --Karoli II et Hlotharii II, atque Karoli fratrum, conventus apud Saponarias, ibid., 657 .--Karoli II edictum Carisiacense, ibid., 681 .--Karoli II synodus Pistensis, ibid., 683 .--Karoli II edictum Pistense. ibid., 699 .--Karoli capitula missis data, ibid., 720 .--Karoli II conventus apud Pictas, ibid., 731 .--Karoli II coronatio in regno Hlotharii, ibid., 737 .--Karoli II conventus apud Gundulfi villam, ibid., 745 .--Karoli II capitulare Carisiacense, ibid., 745 .--Karoli II conventus Attiniacensis, ibid., 751 .--Karoli II imperatoris edictum de tributo Northmannico, ibid., 761 .--Karoli II conventus Ticinensis, ibid., 761 .--Karoli II imperatoris conventus Carisiacensis, ibid., 773 .
 
 
-[0035] {#pl.220.0035}
+[35] {#pl.220.35}
 LAESAE MAJESTATIS accusatio, Gratian, CLXXXVII, 978 .--De crimine laesae majestatis. id., XCVII, 209 .
 LAICI. De laicis, Carol. Magn., XCVII, 777 ; Willelmi Conq. leges, CXLIX, 1339 .--Laici decimas a clericis exigere non possunt, Innocent. III, CCXIV, 433 .
 LATRO. De latronibus, S. Bonif., LXXXIX, 829 ; Carol. Magn., XCVII, 127 , 129 , 130 , 132 , 133 , 136 , 147 , 213 , 288 , 305 , 312 , 327 , 328 , 341 , 555, 585, 654 , 724 , 738 , 776 , 780 , 781 , 841 , 906 , 907 ; Nicolaus I papa, CXIX, 1010 .--Capitulare de latronibus, Carol. Magn., XCVII, 279 .--De nimium blasphemis latronibus, ibid., 561.--De latronibus deprehensis, Regino Prumiens., CXXXII, 302 .--Latro captus in praeda, ibid., 474 .--De latronis prehensione, Willelmi Conq. leges, CXLIX. 1297 .--De latronibus transfugis, Carol. Magn., XCVII, 147 .--De latrone cum latrocinio prehenso, Willelmi Conq. leges, CXLIX, 1309 .--Nullum damnum pati debet qui latronem comprehenderit, S. Ivo, CLXI, 948 .--De latrone forbannito a libero homine suscepto, Carol. Magn., XCVII, 559.--De comite mittente latronem in forbannum, ibid. --De latronibus coercendis, ibid., 731 .--De latronibus ad placitum comitis exhibendis, ibid., 905 .--De latronibus bis per membra et tertio per vitam puniendis, ibid., 725 .
@@ -640,13 +639,13 @@ LEUDI. Ut leudis sacramentum promittatur regi, Marculf., LXXXVII, 724 .
 LEX. De legibus, S. Ivo, CLXI, 1115 .--Legis nomine quid intelligatur, Gratian., CLXXXVII, 667 .--Lex a legendo seu eligendo dicta est, S. Aug., XXXIV, 681 .--Lex (a legendo ) est constitutio scripta, S. Isidor, LXXXII, 199 , 200 .--Lex generaliter et specialiter accipitur, S. Aug., XXXV, 2087 , 2088 .--Quid sit lex honesta, S. Ivo Carnot., CLXI, 303 .--Lex quare facta, S. Isidor., LXXXII, 202 ; Gratian., CLXXXVII, 35 .--Lex quid possit, S. Isidor., LXXXII, 202 .--Lex qualis fieri debeat., ibid., 203 ; S. Ivo Carnot., CLXI, 1116 ; Gratian., CLXXXVII, 35 .--Lex supponit liberum arbitrium, Tertullian., II, 289 , 290 .--Lex hominem a pecude discernit, ibid.
 
 
-[0036] {#pl.220.0036}
+[36] {#pl.220.36}
 Legis utilitas, S. Aug., XXXIII, 676 .--Lex homines cum Deo devincit, Tertull, II, 289 .--Leges in intentione latae ut proficiant non ut noceant, Lact. VII, 308 (n.).--Non fieri contra legem praejudicatur quod bene fit, Tertull., I, 285 .--Leges omnes beatitudinem appetunt, S. Aug., XXXIII, 393 .--Leges muniunt et defendunt, Juvencus, XIX, 171 .--De legibus divinis et humanis, S. Greg. Magn., LXXVII, 198.--Divinae leges natura, humanae moribus constant, Gratian., CLXXXVII, 29 .--De legibus mundanis, Carol. Magn., XCVII, 233 .--Lex ab hominibus tradita, bonus clypeus., S. Bernard., CLXXXIV, 137 .--Veterum optimae leges de divina lege mutuatae, Tertull., I. 499 --Lex est constitutio scripta, Gratian., CLXXXVII, 30 .--Lex est constitutio populi, ibid., 31 .--Lex divina sanctio imperatoris dicta, Marius Mercator, XLVIII, .--Quidquid imperator per epistolam constituit vel cognocens decrevit vel edicto, lex est, S. Ivo, CLXI, 304 , 305 .--Lex humana praefecti edictum dicitur, Marius Mercator, XLVIII, 409 .--Quid differant inter se jus, leges et mores, S. Isidor. LXXXII, 199 .--De lege et consuetudine, Carol. Magn., XCVII, 804 .--Diuturni mores legem imitantur, S. Ivo, CLXI, 940 .--Ea quae ad perpetuam utilitatem sunt instituta inconvulsa permanere debent, ibid., 961 .--Consuetudines in leges transeunt, ibid., 308 . Non vincunt tamen leges, ibid., 309 .--Bonae leges et consuetudines non facile mutandae, ibid., 309 , 311 .--Malae autem sunt evellendae, ibid., 309 , 311 , 949 .
 Legem sola aequitas commendat, Tertull., I, 288, 289.--Lex quae justa non est, non est lex, S. Aug., XXXII, 1231 .--Lex injusta nullum exigit honorem vel obsequium, Tertull., I, 286 , 566 .--Nulla lex sibi soli conscientiam justitiae suae debet, sed eis a quibus obsequium exspectat, ibid., 289 , 566 .--Suspecta lex quae probari se non vult, improba si non probata dominetur, ibid. --Si lex errat, ex hominibus non de coelo venit, ibid., 285 .--Leges humanae imperfectae, quare, ibid., 289 , 499 .--Leges non justitia sed utilitas reperit, Lactant, VI, 662 .--Unaquaeque gens id sibi sanxit quod putavit suis rebus utile, ibid. --Leges humanae saepe sunt noxiae vel inutiles, Tertull., I, 285 .--Leges iniquae, stultae, ibid., 289 .--Legum humanarum iniqua impunitate decepti, justitiam veram non noscunt, S. Zeno, XI, 297.--Per humanam legem nonnulla permittuntur quae per divinam vetantur et puniuntur, S. Aug., XXXII, 1232 .--Leges a principe justo vindicandae, Hincmar., CXXV, 851 .--Legibus suis reges teneantur, S. Ivo, CLXI, 914 .--Lex humana necessario multiplex et variabilis. lex divina una et sempiterna, Lactant., VI, 661 .--Lex positiva maxime mobilis est, Petrus Cantor, CCV, 164 .--Lex temporalis potest mutari, ibid., 449 .--Consensu publico leges mitigatae, Tertull., I, 287 .--Leges emendatae et antiquatae, ibid., 566; Arnob. V, 914 et seqq. --Lex necessitate soluta, Lactant. VII, 205 .--Legum humanarum auctoritas, Tertull., I, 499.--Leges humanae cum divina connexae obligant, S. Greg. Magn., LXXVII, 1346.--Subditur legibus qui non amat leges, S. Aug, XXXII, 1188.--Legis auctoritate dissolvitur quod contra eam fit, Hincmar., CXXVI, 655 ; Gratian., CLXXXVII, 55 .--Leges sine die et consule non valent, Regino Prum., CXXXII, 271 .--Illa in legibus praevalent quae concordant cum ratione juris et legum, S. Ivo, CLXI, 308 .--Leges multae argumentum morum corruptorum, Lactant, VI, 574 .--Nulla lex prohibet inquirere, Tertull., I, 566 .--Nulla lex vetat discuti quod prohibet admitti, ibid., 289 .--Nulla lex hominem nisi criminis convictum aut illud confitentem damnare debet, ibid., 566 , 702 .--Leges legibus impugnant quidem per eloquentiam injustitiae faventem, S. Zeno, XI, 284 .--Legum circonscriptionibus agere contra justitiam est omni violentia deterius, ibid., 286 .--Leges saeculares juraque ex inveterala malitia venduntur et corrumpuntur, S. Maxim. Taurin., LVII, 520.--Legum diversitas obsistit unitati Christianae, S. Agobard., CIV, 116 et seqq. --Lex in praeteritum indulgens, in futurum vetat, S. Ivo, CLXI, 941 .
 Leges humanae addiscendae, S. Aug., XXXIV, 62 .--Leges nescire nulli liceat, Valentinian., Theodos. et Arcadius; Hincmar., CXXV, 1106 .--De servandis legibus S. Ivo, CLXI, 307 .--Custodia legum civilitatis est indicium, Cassiod., LXIX, 630 .--Leges temporales postquam sunt institutae sunt servandae, S. Ivo Carnot. episc, CLXI, 304 , 307 , 949 .--Serventur ab omnibus principibus Romanis leges, ibid., 1118 .--Supplicium acquirit qui justis imperatorum legibus non obtemperat, ibid. --Leges imperatorum custodiri oportet, Gratian., CLXXXVII, 55 , 56 .--Leges principum nulli contemnendae, S. Ivo, CLXI, 306 ; Gratian., CLXXXVII, 56 .--Legum infractores et contemptores puniendi, S. Ivo, CLXI, 306 .--Leges principum naturali juri praevalere, Gratianus, CLXXXVII, 47 .--Leges imperiales in ecclesiastico judicio servandae, S. Greg. Magn., LXXVII, 1296 .--Leges principum recte aliquando in subsidium canonum adducuntur, ibid., 1298 .--Lex imperatorum non est supra legem Dei, Carol. Magn., XCVII, 870 .--Leges principum subditae esse debent legi Dei, S. Ivo, CLXI, 287 , 307 .--Leges Dei praelatis plus curandae quam Justiniani, S. Bernard., CLXXXII, 719 .--Leges Christianorum a Deo et Christo latae caeteris omnibus praestantiores, Tertull., I, 489 .--Leges Christianorum regum ab Ecclesiis recipiendae, S. Ivo, CLXI, 305 .--Ex bonis et malis imperatorum legibus Ecclesia proficit, S. Aug., XXXIII, 399 , 796 .--De legibus consularibus et tribunitiis, S. Isidor., LXXXII, 201 .--Leges tyrannorum quid sint, Rupert. abb., CLVIII, 561 .--Leges in Christianos a quibus imperatoribus latae, Tertull., I, 292 et seqq. --Lex de novis diis instituendis, ibid., 290.--Quid de legibus ab imperatoribus contra Donatistas petendis decretum sit in concilio Carthaginiensi, S. Aug. XXXIII. 805 .--Lex de gladiatoribus abolitis et de sacerdotibus Nilli, Eusebius Pamphil., VIII, 75 .--Leges in haereticos. Vid. HAERETICI.--Lex in confirmatione concilii Toletani XIV, S. Isidor., LXXXIV, 503.--Lex in confirmatione concilii Toletani, XVI, ibid., 547.--Lex in confirmatione concilii Toletani XVII, ibid., 561.--Lex de causa religionis judicandi potestatem Romano pontifici tribuens, Theodos., XIII, 577 et seqq. --Lex contra Judaeos, Samaritanos et haereticos, Justinian, LXXII, 986 .--Secundum leges terminandae leges et causae, S. Ivo, CLXI, 308 , 933 .--Leges diversae contractum matrimonium non solvunt, S. Ivo, CLXI, 628 .--De legibus urbium quid Agellius scripserit, Petrus Cantor, CCV, 164 .
 
 
-[0037] {#pl.220.0037}
+[37] {#pl.220.37}
 Lex Aehasancta, Boetius, LXIV, 1062 .--Lex Antia, Tertull, I, 298.--Lex Antonini contra adulteros, S. Aug., XL, 474 ; Hincmar., CXXV, 1024 .--Lex Antonini de repudiis, ibid., 737.--Leges Atticae, Sidonius Apollin., LVIII, 534 .--Leges Aunariae, Atnob., V, 916 --Leges Cinciae, ibid., 917 .--Lex Constantini de pietate in Deum et de Christiana religione, Constant., VIII, 253 et seqq. --De legibus quas Constantinus pro Christianis posuit, Cassiodor., LXIX, 891 .--Lex Cornelia de falso, Constant., VIII, 133 , 304 .--Lex Cornelia testamentaria, Gratian., CLXXXVII, 978 .--Leges ex Draconis et Solonis libris Atheniensibus ab Hadriano scriptae, Cass., LXIX, 1232.
 Leges ecclesiasticae Alfredi regis Anglorum, CXXXVIII, 447 ( 999 ).--Edwardi senioris Anglorum regis, ibid.; et Guthurni, regis Danorum, ib., 459 .--Athelstani, Anglorum regis, ib., 461 .--Haelidhae principis totius Walliae, ibid., 471 .--Edmundi, regis Anglorum, ibid., 480 .--Edgari, Anglorum regis, ibid., 496 .--Conventus et leges Lotharii I, ibid., 525 ; Ludovici II et Caroli II, ibid., 527 ; Lotharii I, Ludovici, II Caroli II, ibid., 533 ; Ludovici II, ibid., 546 .--Trium Ottonum constitutiones et leges ecclesiasticae, ibid., 821 .--Leges S. Edwardi regis quas in Anglia tenuit, quas Willelmus haeres et cognatus ejus confirmavit, CXLIX, 1331 ( 1083 , 1087 ).--Leges aliae Edwardi regis Northmannico idiomate conscriptae, ibid., 1334 .--Statuta antiqua in quibus Angliae totius regni comitia ordinantur, ibid., 1339 .--Leges Stephani, Hungarorum regis I, CL, 1243 .--Leges Bracilai, ducis Bohemiae, ibid., 1257 .
 Lex Aemilia, Tertulli n., I, 298.
@@ -658,7 +657,7 @@ Leges ab imperatore Hludovico II promulgatae, CXXXVIII, 573 , 614 .
 Lex Julia, Tertullian., I, 286; S. Aug., XL, 475.--Lex Julia de adulteriis, Constant., VIII, 298 , 307 ; Theodos., XIII, 526 ; S. Eugyppius abb., LXII, 732 ; Gratian, CLXXXVII, 977 .--Lex Julia de adulteriis concubinas ac meretrices permittens periniqua, S. Zeno, XI, 297.--Lex Julia de appellationibus ad Caesarem, B. Alcuin., C. 413 .--Lex Julia de conjugio juniorum a Severo abrogata, Tertull., I, 286 .--Lex Julia majestatis, Constant., VIII. 109 , 145 .--Lex Julia vel de vi publica et privata, ibid., 146 , 174 .
 
 
-[0038] {#pl.220.0038}
+[38] {#pl.220.38}
 Leges Juliani contra Christianos, Cassiodor., LXIX, 1040 .
 Leges Justiniani, S. Ivo, CLXI, 1116 , 1117 .--Leges Justinianeae in Italia viguerunt, S. Leo, LVI, 316 et seqq. (not. ).
 Leges selectae Justiniani imperatoris quibus Ecclesiae res tractavit vel suam in Deum pietatem testatus est, LXXII, 1053 et seqq
@@ -682,7 +681,7 @@ LIBERTATES Ecclesiae. Edictum pro religionis libertate, Const., VIII, 105 .--Pro
 LIBERTUS. De libertis et eorum liberis, Constant., VIII, 187 , 368 --De libertis Ecclesiae, S. Isidor., LXXXIV, 381, 382, 383.--Liberti non promoveantur ad clerum, viventibus patronis, ibid., 310 .--Quod liberti ex familia Ecclesiae pro compensatione acquisitae rei, possunt fieri a sacerdotibus, ibid., 382.--De professione libertorum Ecclesiae, ibid. --De libertis Ecclesiae ejusdem patrocinium relinquentibus, ibid. --De libertis patrocinio Ecclesiae commendatis, ibid. --De professionibus et obedientia libertorum Ecclesiae, ibid., 398.--De progenie libertorum Ecclesiae, ne eis vel pro nutritione ab Ecclesia liceat evagare, ibid., 399.--Ut ex libertis Ecclesiae et ex personis ingenuis geniti ab obsequiis Ecclesiae non recedant, ibid., 438.--De obsequio et disciplina libertorum Ecclesiae, ibid. --Quod liberti Ecclesiae nihil de rebus suis, in alienum liceat transferre dominium, ibid., 439.--Qualiter libertos episcopi faciant vel qualiter liberti a patrocinio Ecclesiae nunquam discedant, ibid., 623.--Ut liberti non sint testes, LXXXIX, 828 .--In libertate Ecclesia tueatur libertos, Gratian., CLXXXVII, 416 .--A sacerdotibus defendantur liberti ne in servitutem revocentur, ibid. --Liberti qui dicuntur ingenui et qui testamentum possint condere vel non, S. Ivo, CLXI, 1225 .--Liberti ingrati patronos accusantes puniendi, ibid., 918 , 923 , 932 , 933 .--Inter patronum et libertam constat esse matrimonium legitimum, Gratian., CLXXXVII, 1433 .
 
 
-[0039] {#pl.220.0039}
+[39] {#pl.220.39}
 LICITUM videtur quod publicum est, id est quod vulgo fit, S. Agobard., CIV, 187 .
 LIGER. De aggeribus juxta Ligerim faciendis, Carol. Magn., XCVII, 570.
 LIS. De litium terminis, Carol. Magn., XCVII, 562.--Qualiter omnes lites componi debeant, S. Ivo, CLXI, 933 .--Omnes lites secundum leges breviari debent, ibid., 308 .
@@ -708,7 +707,7 @@ MALLUM. De mallo publico, Carol. Magn., XCVII, 660 ; Regino Prumiens., CXXXII, 2
 MANCIPIA. De mancipiis, Formulae veteres incerti auctoris, LXXXVII, 800 ; Carol. Magn., XCVII, 131 , 653 , 906 .--De mancipiis palatii et Ecclesiarum, ibid., 143 , 144 .--Edictum de mancipiis Ecclesiarum, S. Stephani leges, CLI, 1039 .--De agricolis et mancipiis dominicis vel fiscalibus rei publicae et privatae, Constant, VIII, 398 .--De mancipiis a fisco regali occupatis, Carol. Magn., XCVII, 567.--De mancipiis et colonis patrimonialium, saltuensium et emphyteuticorum fundorum, Constant., VIII, 187 .--De mancipiis vendendis, ibid., 725 .--Praeceptum de commutando mancipio. Liber diurnus Pontif., Roman., CV, 100 .--De mancipiis in villas dominicas confugientibus, Carol. Magn., XCVII, 411 , 577.--Mancipia cur olim in praesentia ecclesiasticorum vel judicum venderentur, S. Gregor. Magn., LXXVII, 1037 .--Quindecim solidorum pretio mancipium redimitur, ibid., 676 .--Causa fidei mancipia invitis dominis, in libertatem asserebantur, nullo dato pretio, ibid., 675 .--Haec facultas non ubique viguit, ibid., 675 , 676 , 683 .--Mancipio ea lege manumisso ut monachus fieret, monasterium deserere non licebat, ibid., 971 .--Mancipia et arma extra regnum vendere prohibitum, Carol. Magn., XCVII, 135 .--Mancipium Christianum non potest habere paganus, Judaeus vel haereticus, ibid., 635 , 680 , 876 , 877 .--Pagana mancipia a Judaeis circumcidi leges vetant, ibid., 823 , 824 .--Si pagana mancipia circumciderint Samaraeri, illa in libertatem vindicent, ibid., 824 ; Isaac Lingonens. episc., CXXIV, 1109 .
 
 
-[0040] {#pl.220.0040}
+[40] {#pl.220.40}
 MANDATORES caedis, Regino Prumiens., CXXXII, 301 .
 MANDATUM ( manum dare ), S. Isidor., LXXXII, 205 .--Mandatum, Marculf., LXXXVII, 747 , 761 , 767 , 778 , 781 , 836 , 893 , 898 .--Textus mandati, ibid., 750 , 822 .--Mandatum qualiter maritus negotium uxoris prosequatur, Formulae veteres incerti auctoris, ibid., 787 .--Mandatum de Saxonibus obsidibus imperatori Moguntiae praesentandis, XCVII. 221 .--Mandatum episcopis factum, Innocent. III, CCXVI, 97 .
 MANDATUS, S. Greg. Turon., LXXI, 1160 app.; Formulae Andegavens., LXXXVII, 839 , 851 , 852 .
@@ -732,7 +731,7 @@ MATRICULA. Quod pro loco matriculae nihil a quoquam requiri, vel accipi debeat, 
 MATRIMONIUM. De matrimonio, Nicolaus papa I, CXIX, 1197 ; Opera adespotica, CXXXVIII, 428 ; S. Ivo, CLXI. 583 , 585 , 1213 ; Innocent. III, CCXIV, 340 ; CCXVI, 1262 .--Lex terrena de matrimonio, S. Gregor. Magn., LXXVII, 1187 , 1188 , 1189 , 1190 .--Leges veteres de matrimonio, Hincmar., CXXV, 1023 , 1024 .--De matrimonio sanctimonialium virginum vel viduarum, Theodos., XIII, 527 .--De impedimentis matrimonii, S. Isidor., LXXXIV, 109 ; Innocent. III, CCXVI, 973 .--Quando irritum fit matrimonium, S. Ivo, CLXI, 596 , 929 .--De dissolvendo matrimonio, Clemens III, CCIV, 1485 ; Innocent III, CCXVI, 29 .--Matrimonium sine dote fieri non debet. S. Ivo. CLXI, 616 .--Circa matrimonium dispositio, in fragmentis Julii papae, VIII, 969 .--Circa matrimonium canones, S. Siricii papae, XIII, 1189 , 1191 .--Circa matrimonium, S. Leo papa, LIV, 1135 ; S. Gregor. Magn., LXXVII, 1183 ; S. Isidor., LXXXIV, 73 .--Ex concilio Herudfordiae, XCIX, 954 .--Capitula circa matrimonium, CCXII, 62 .--Contra matrimonium catholicorum cum haereticis, S. Gregor. Magn., LXXVII, 130, 273 .--De matrimoniis prohibitis, Carol. Magn., XCVII, 147 , 148 .--De separatione conjugum, S. Ivo, CLXI, 1279 .--Nullus, uxore velata superstite, aliam ducat, Joann. archiepisc. Rothomag., CXLVII, 271 .--Ne absentis viri uxor, alteri nubat. priusquam de viri morte compertum habeat, ibid. --Uxore mortua, licet viro aliam ducere, sed non repudiatam vel desponsatam, Gratian., CLXXXVII, 1396 --De matrimonio servorum, Formulae Andegav., LXXXVII, 830 , S. Egbert. Eborac. archiepisc., LXXXIX, 393 .--Licet servo matrimonium contrahere, S. Ivo, CLXI, 1251 ; Gratian., CLXXXVII, 1433 .--Legitima servorum conjugia sua auctoritate domini non dirimant, Gratian., CLXXXVII, 1436 .--Inter patronum et libertam constat esse matrimonium legitimum, ibid., 1433 .--Epistola Honorii II de matrimonio Guillelmi de Dampetra cum Margareta, sorore comitissae Flandrensis. Flandrensis, Innocent. III, CCXVI, 533 .
 
 
-[0041] {#pl.220.0041}
+[41] {#pl.220.41}
 MEDICIS (de). Constant., VIII, 225 , 310 , 373 ; Rath., CXXXVI, 151 .
 MEMBRUM. De membro truncato post diem tertium subveniendo, Eduardi leges, CXXXVIII, 462 .--Membrorum praecisorum aestimatio, Willelmi Conq. leges, CXLIX, 1299 .
 MENDACIO (de). S. Ivo, CLXI, 779 .
@@ -758,7 +757,7 @@ MINISTERIO (de) regali, Carol. Magn., XCVII, 869 .
 MISSI De missis, Codex diplomat, XCVII, 758 , 775 ; Codex Carol., XCVIII, 540 ; Carol. Calvus, CXXIV, 863 , 864 ; Hincmar., CXXV, 1078 , 1079 .--Capitula missis data, Francorum regum capitul., 621 .--Capitula missorum, ibid., 593, 616, 618 --Capitulare de instructione missorum, Carol. Magn., XCVII, 327 .--De missorum potestate, ibid., 656 .--Missi imperiales, Codex diplomat., XCVIII, 132 , 168 , 203 , 207 , 399 , 405 .
 
 
-[0042] {#pl.220.0042}
+[42] {#pl.220.42}
 De missis dominicis, Codex diplomat., XCVII, 557, 581, 582 774 .--Capitula missorum dominicorum, ibid., 291 .--De cura missorum dominicorum, ibid., 554.--De missorum dominicorum observatione, ibid., 580.--De nominibus locorum in quibus missi dominici legatione funguntur, ibid., 542.
 Missi regii principum Francorum, Codex diplomat., XCVIII, 106 , 114 , 120 , 145 , 147 , 156 , 162 , 165 , 170 , 174 , 175 , 178 , 197 , 205 , 213 , 218 , 220 , 225 , 226 , 245 , 248 , 249 , 250 , 252 , 292 , 298 , 302 , 324 , 332 , 334, 353 , 354 , 360 , 366 , 390 , 398 , 400 , 402 , 416 , 423 , 428, 434 .
 Missi pontificum Romanorum, Codex diplomat., XCVIII, 55 , 66 , 107 , 110 , 114 , 120 , 132 , 147 , 150 , 161 , 171 , 172 , 182 , 185 , 199 , 206 , 209 , 217 , 238 , 239 , 242 , 259 , 281 , 285 , 292 , 300 , 306 , 308 , 312 , 330 , 332 , 414 .
@@ -779,7 +778,7 @@ MUNITIONE (de) prolis atque conjugis regiae, S. Isidor., LXXXIV, 558.
 MUNUS. Munera civilia indicantur, Constant., VIII, 316 , 393 .--In muneribus leges, Arnob. V, 917 .--Edictum contra eos qui munera regis collata ecclesiis subripuerunt, Cassiodorus., LXIX, 864 .
 
 
-[0043] {#pl.220.0043}
+[43] {#pl.220.43}
 MUTUS potest matrimonium contrahere, Innocent. III, CCXIV, 304 .
 MUTUUM. De mutuo, S. Isidor., LXXXII, 207 ; Capitulare ecclesiast., XCVII, 164 .
 NAMIUM. De pignore quod namium vocant capiendo, Willelmi Conq. leges, CXLIX, 1313 .
@@ -817,7 +816,7 @@ OPPRESSIO. De oppressione infantium, Regino Prumiens., CXXXII, 297 .--De oppress
 OPTIMATIBUS (de) palatii atque gardingis, sub qua eos justitiae cautela examinari conveniat, S. Isid r., LXXXIV, 490.
 
 
-[0044] {#pl.220.0044}
+[44] {#pl.220.44}
 OPUS. De operibus publicis, Constant., VIII, 190 , 214 , 315 , 337 .--De operibus servilibus quae diebus dominicis non sunt agenda, Codex diplomat., XCVII, 519.
 ORBUS. Correctio legis adversus orbos, Eusebius VIII, 76 .
 ORDALIUM. De ordalio, Eduardi leges, CXXXVIII, 461 ; Aethelstani leges, id., 464, 467 .
@@ -846,7 +845,7 @@ PATRIMONIUM ecclesiae in Gallia in possessionibus maxime constabat, S. Greg. Mag
 PATROCINIUM. Regis patrocinii violatio, Ethelbert. LXXX, 348 --Plebeii patrocinii violatio, ibid., 349 .
 
 
-[0045] {#pl.220.0045}
+[45] {#pl.220.45}
 PAUPERIBUS (de). Carol. Magn., XCVII, 404 , 414 , 571, 579, 730 .--De oppressione pauperum, ibid., 528.
 PAX. De religione et pace publica, Willelmi conq. leges, CXLIX, 1317 .--De pace ecclesiastica, Eduardi senioris leges, CXXXVIII, 459 ; Alfredi regis leges, ibid., 453 .--De pace sanctae Ecclesiae et asyli jure eidem concesso, Willelmi Conq. leges, CXLIX, 1337 .--De pace Dei, regis et ecclesiarum, Canut. I regis Diplomat, CLI, 1171 .--De multimoda pace regis, Willelmi Conq. leges, CXLIX, 1393 ; Eduard. III, 1894.--De temporibus et diebus pacis regis, Willelmi Conq. leges, CXLIX, 1332 ; Eduardi III, CLI, 1191 .--De pacis publicae violatoribus, Willelmi Conq. leges, CXLIX, 1295 .--Constitutio pacis generalis, Henrici IV, Constitut., CLI, 1137 .--Constitutio pacis provincialis, ibid.
 PECULIUM, S. Isidorus, LXXXII, 207 .--De castrensi omnium palatinorum peculio, Constant., VIII, 203 .
@@ -878,7 +877,7 @@ PLEBISCITUM, S. Isidor., LXXXII, 200 .--Quid sit, Gratian., CLXXXVII, 31 .
 POENA. De poenis, Constant., VIII, 102 , 119 , 172 --Poena violati quadragesimalis jejunii, mors, Capitulare. Saxon, XCVII, 145 .--De poenis in lege constitutis, S. Isidor., LXXXII, 211 .--De poena illius qui in judicem apostolicum manus violentas injecit, Innocent. III, CCXLV, 804.
 
 
-[0046] {#pl.220.0046}
+[46] {#pl.220.46}
 POLITICUM regimen, Liber de comparatione regiminis ecclesiastici et politici, S. Agobard, CIV. 292 .--De distributione officiorum ex politica constitutione veterum, Joannes Saresb., CXCIX, 390 .
 POLYGAMIA (de), Nicol. pap. I, CXIX. 999 .
 PONDERATORIBUS (de) et auri illatione, Constant., VIII, 291 .
@@ -901,7 +900,7 @@ PRAEPOSITIS (de) et arcariis, Constant., VIII, 210 .--De praepositis ab imperato
 PRAESCRIPTIO. De praescriptione, S. Ivo, CLXI, 1095 - 1098 ; Gratian., CLXXXVII, 1027 - 1038 .--Praescriptio una est exceptionum quae ex lapsu temporis sumitur, S. Greg. Magn., LXXVII, 455 .--Temporalis praescriptio ubi currit ubi incumbit furor hostilitatis, Gratian., CLXXXVII, 1033 .--Quae humanitatis intuitu aliquibus praestantur praescribi non possunt, ibid., 1032 .--De longi temporis praescriptione, Constant., VIII, 132 .--De longi temporis praescriptione quae pro libertate et non adversus libertatem opponitur, ibid., 117 .
 
 
-[0047] {#pl.220.0047}
+[47] {#pl.220.47}
 De diversis praescriptionibus, Rogerus, CXLVI, 1485 - 1498 --An praescriptio centenaria soli Romanae Ecclesiae sit reservata, S. Greg. Magn., CLXXVII, 455 .--Centenaria praescriptio contra Ecclesiam Romanam non admittenda, Innocent III, CCXVI, 959 .
 Praescriptio L annorum de quibus et inter quos valeat vel non, Abedoc et Aethelvolf., XCVI, 1293 , 1294 , 1299 --Praescriptio XL, S. Greg. Magn., LXXVII, 897 ; Carol. Magn., XCVII, 752 ; Rogerius, CXLVI, 1491 --Praescriptio XL annorum sola domibus religiosis opponi potest, Carol. Magn, XCVII, 367 .--De praescriptione XL annorum servanda etiam contra S. Romanam Ecclesiam, ibid., 455, 456.--Disceptatio de agrorum finibus quadraginta annorum praescriptione componatur, ibid., 455.
 Praescriptio tricennalis, S. Isidor., LXXXIV, 806 ; Regino Prumiens. abb. CXXXII, 196 ; Rogerius, CXLVI, 1491 .--Repeti non possunt quae XXX annis quiete possidentur, Gelasius pap, LXX, 137 ; Gratian., CLXXXVIII, 1031 .--Rusticanae parochiae apud episcopos, qui eas possident XXX annis sine violentia, permaneant immobiles, ibid., 1027 .
@@ -919,7 +918,7 @@ PRIMITIIS (de) seminum, Canuti Monumenta diplom., CLI, 1174 .
 PRINCEPS De principibus, Constant., VIII, 120 .--De his qui principibus maledicere praesumunt, S. Isidor, LXXXIV, 391.--Principes tenentur et ipsi legibus suis, Gratian., CLXXXVII, 49 .--In libro de morte persecutorum, Lactantius probat principes, qui contra veram religionem reluctantur, et suam infelicitatem, et populorum ruinam procurant, VII, 189 ( 308 , 328 ), apud Lactantium.--In Vita Constantini Eusebius Pamphilus demonstrat pium imperatorem, providere felicitati subjectorum, VIII, 9 ( 312 , 566 ), apud Eusebium Pamphilum.--De reverentia erga principes, LXXXIV, 79 ( 636 ), in Excerptis canonum, Apud S. Isidorum.--De commonitione plebis, ne in principes delinquant; de electione principum; de commonitione principum qualiter judicent, ibid., 383.--De custodia salutis regum et defensione prolis praesentium principum, ibid., 389.--De incolumitate et adhibenda delectione, regiae prolis, ibid., 400.--De his qui rege superstite aut sibi, aut aliis ad futurum provident regnum, et de personis quae prohibentur ad regnum accedere, ibid., 401.--De custodia vitae principum et defensione praecedentium regum a sequentibus adhibenda, ibid. --De honore palatii primatii, ibid., 399.--De remuneratione collata fidelibus regum, ibid. --Ut principes humilitatem cordis habeant, ibid., 838 , in Epistola Gregorii papae.--Si aliquis contra regis voluntatem egerit, securitas qui eum persequi jusserit, LXXXVII, 718 ( 646 , 680 ), in Formulis Marculfi monachi.--De principibus christianis; officia et gloria eorum, CIII 293 ( 820 , 821), in libro de rectoribus christianis Sedulii Scoti.--De saecularium principum officio et obedientia episcopis praestanda, CXXXII, 947 ( 942 , 963 ), apud Odonem. Cantuariensem episc.--Principes tenentur et ipsi vivere legibus suis, CLXXXVII, 49 ( 1152 , 1153 ), in 1a parte Decreti Gratiani.--De differentia principis et tyranni, et quid sit princeps, CXCIX, 513 (1180, 1182), in Polycrat. Joannis Saresberiensis, Carnotensis episc.--Quod princeps, licet sit legis nexibus absolutus, legis tamen servus est et aequitatis, geritque personam publicam, et innocenter sanguinem fundit, ibid., 514 .--Quod princeps, minister est sacerdotum, et minor eis; et quid sit ministerium principatus fideliter gerere, ibid., 516 .--Quod divinae legis auctoritate constat principem legi justitiae esse subjectum, ibid., 518 .--Quod principem castum esse oporteat, et avaritiam declinare, ibid., 520 .--Quod debet legem Dei habere praemente et oculis semper, et peritus esse in litteris, et litteratorum agi consiliis, ibid., 522 .--Quod timorem Dei doceri debet, et humilis esse, et sic servare humilitatem, quod auctoritas publica non minuatur, et quod praeceptorum alia immobilia, alia mobilia, ibid., 526 .--De moderatione justitiae et clementiae principis quae debent in eo ad utilitatem reipublicae contemperare, ibid., 529 .--Quid sit declinare ad dextram, vel sinistram, quod principi prohibetur, ibid., 531 .--Quid utilitatis de cultu justitiae principes consequantur, ibid., 532 .--Quae sit alia merces principum, ibid., 533 .--Ex quibus causis transferuntur principatus et regna, ibid., 537 .--Principes tenentur et ipsi vivere legibus suis, ibid., 49 .--Generalia quaedam praecepta de officio principis et brevis epilogus quanta sit reverentia ei exhibenda, ibid., 628 --Quod pro merito principis formatur populus, et ex merito populi formatur principatus, ibid., 633 .
 
 
-[0048] {#pl.220.0048}
+[48] {#pl.220.48}
 PRISCILLIANISTAE Rescriptum Maximi imperatoris in causa Priscillianistarum, S. Damas. pap., XIII, 260 ( not ).
 PRIVATA lex communem legem facere non potest, Placid. episc., CLXIII, 664 .
 PRIVILEGIUM Theodorici regis, Folquin., CXXXVI, 1192 .--De privilegiis eorum qui in sacro palatio militarunt, Constant., VIII, 115 , 159 , 172 , 210 , 311 .--De privilegiis imperatorum in imperio Romano, Eutropius, CXXIX, 961- 968 .
@@ -940,7 +939,7 @@ PUERPERIUM non formatum lex noluit esse homicidium, S. Ivo, CLXI, 706 .
 PUGNA. De pugna coram senatore. Alfredi leges, CXXXVIII 554 --De pugnis, Alfredi leges, ibid., 434
 
 
-[0049] {#pl.220.0049}
+[49] {#pl.220.49}
 PUPILLIS (de), Cod. diplom., XCVII, 404 , 414 , 571, 579, 730 .--Epistola qualiter pupilli recipiantur, Formulae veteres incerti auctoris, LXXXVII, 788 .--De cura pupillorum et pauperum, S. Isid., LXXXIV, 375.--Pupilli a comitibus protegendi, XCVII, 185 .
 PURGATIO. De purgatione ordinatorum, Canut. Monument. diplom, CLI, 1172 .--De purgatione illius qui furti reus est, Willelmi Conq. leges, CXLIX, 1301 .
 PURGATORIBUS (de) gladiorum, Erkembald, CXXXVII, 596 .
@@ -971,7 +970,7 @@ RELATUM quod dicitur apennis, Formulae veteres, LXXXVII, 773 .
 RELEVIUM. De relevio comitis, Willelmi Conq. leges, CXLIX, 1303 .--De relevio baronis, ibid., 1305 .--De relevio colonorum, ibid., 1307
 
 
-[0050] {#pl.220.0050}
+[50] {#pl.220.50}
 RENUNTIATIO. Litterae Reginae Cypride renuntiatione comitatuum Campaniae et Briae. Innocent. III, CCXVI, 988 --Litterae Ludovici regis de renuntiatione reginae Cypri, ibid., 991 .
 REPARATIONIBUS (de) denuntiationum, Constant., VIII, 141 .
 REPROBATIONE (de) personarum quae prohibentur adipisci regnum, S. Isidor., LXXXIV, 390.
@@ -993,7 +992,7 @@ RIGOR legum quando temperandus, S. Ivo, CLXII, 256.
 RITUS coronationis Germaniae regm, Codex Carol., XCVIII, 674 .
 
 
-[0051] {#pl.220.0051}
+[51] {#pl.220.51}
 RIXANTIBUS (de) si alteruter fuerit percussus, S. Ivo, CLXI, 965 .
 ROBORIA (de) Monum. diplom. Aethelred. II, CLI, 1168 .
 ROCCIS (de). Cod. diplom., XCVII, 311 .
@@ -1030,7 +1029,7 @@ SECURALES leges, S. Aug., XXXIII, 106
 SECURITAS. Formulae veteres, LXXXVII, 766 , 777 ; (Marculf.?) ibid., 830 ; Formulae Andeg., ibid., 841 , 845 , 849 , 850 ; Formulae ineditae, ibid., 894 , 898 ; Liber Diurnus Pont. Rom., CV, 102 , 103 .--Securitas de homicidio, Marculf. LXXXVII, 741 ; Formulae veteres incerti auctoris, ibid., 795 , 1801.--Securitas de rapto, Formulae Andegav., LXXXVII, 850 .--Securitas de supersallicione, ibid., 841 .--Si quis contra regis voluntatem egerit, securitas cui eum persequi jusserit, Marculf., LXXXVII, 718 .
 
 
-[0052] {#pl.220.0052}
+[52] {#pl.220.52}
 SEDITIONARII. Contra seditionarios, S. Isidor., LXXXIV, 273.
 SELLARIIS (de). Erkembald, CXXXVII, 595 .
 SENATORES. Ubi senatores vel clarissimi civiliter vel criminaliter conveniuntur, Constant., VIII, 151 .
@@ -1053,7 +1052,7 @@ SOCIETAS nullius momenti, dolo ac fraude composita, S Ivo, CLXI, 938 .
 SODOMITIS (de). S. Isidor., LXXXIV, 538.
 
 
-[0053] {#pl.220.0053}
+[53] {#pl.220.53}
 SOLEMNITATE (de) diei festi, Alfredi leges, CXXXVIII, 456 .
 SOLSADIA (de). S. Gregor. Turon., LXXI, 1162 , app.; Formulae Andegav., LXXXVII, 843 .
 SOLUTIO. De solutionibus, Cod. diplomat., XCVII, 583; S. Ivo, CLXI, 937 .
@@ -1093,7 +1092,7 @@ TEMPLIS (de) paganorum, Constant., VIII, 202 .
 TEMPORIBUS (de) justitiae, Canuti Monum, CLI, 1176 .
 
 
-[0054] {#pl.220.0054}
+[54] {#pl.220.54}
 TENENTES. De universis tenentibus de Ecclesia, Willelmi conq. leges, CXLIX, 1333 ; Edwardi III legos CLI, 1192 .
 TERMINIS (de) minime transferendis, S. Isidor., LXXXIV, 655 .
 TERRA. De terra censali, Cod. diplom., XCVII, 410 , 577, 739 ; S. Ivo, CLXI, 956 ; S. Bernard., CLXXXVI, 718 .--De terra tributaria. Codex diplom., XCVII, 410 , 577, 739 ; S. Ivo, CLXI, 956 .--De terra eo si dicata, Formulae veteres, LXXXVII, 759 .--De terra haereditaria, Alfredi leges, CXXXVIII, 456 .
@@ -1107,7 +1106,7 @@ TESTIMONIALI (de) ex tribunis et protectioribus, Constant., VIII, 99 .
 TESTIMONIUM. De testimoniis, Coelestin. III, CCVI. 1260 .--De eo qui in testimonium assumitur, qualis esse debeat, Carol. Magn., XCVII, 260 .--Unius testimonium haudquaquam recipiendum, S. Ivo, CLXI, 945 .--Qui ad testimonium non admittendi sint, Dionys. Exig., LXVII, 223 ; Abedoc Aethelvof, XCVI, 1286 .--Homicidae, malefici, fures, sacrilegi, raptores, venefici, adulteri, falsi testes nullatenus ad testimonium admittendi, Angelram, XCVI, 1066 .--Testimonium ferre non possunt criminum socii, S. Greg. Magn., LXXVII, 634.--Viles personas ad testimonium non facile judices admittant, S. Ivo, CLXI, 1217 .--Nullius recipiatur testimonium nisi ejus quem bona opinio vel dignitas commendat, ibid. --De recepto testimonio personarum quae per legem de promotione exercitus testificandi licentiam perdiderunt, S. Isidor., LXXXIV, 476.--De non recipiendis servis in testimoniis adversus dominos, S. Stephani leges, CLI, 1248 .--De testimonio servorum curiae praepositorum, ibid., 1253 .--Servorum testimonium non recipiendum, S. Ivo, CLI, 947 , 924 , 947 ; Invalidum, ibid., 934 .--In causis criminalibus mulierum testimonium non recipitur, S. Greg. Magn., LXXVII, 633 , 634.--Jure canonico et gallico admitiuntur mulieres ad ferendum testimonium, ibid. --Mulieres in iudicio testimonium dicendi jus habent, Gratian., CLXXXVII, 977 .--Testimonium clerici adversus laicum nemo recipiat, Constant., VIII, 839 .--Testimonium non valet sine juramento, S. Ivo, CLXI, 1218 .--De falso testimonio, Regino Prumiens., LXXXII, 284 .
 
 
-[0055] {#pl.220.0055}
+[55] {#pl.220.55}
 TESTIS De testibus, S. Greg. Magn., LXXVII, 1296 , 1299 , 1300 ; S. Isidor., LXXXII, 203 ; Cod diplom., XCVII, 214 , 738 , 753 , 785 , 821 , 829 ; Isaac. Lingon., CXXIV, 1108 ; S. Ivo, CLXI, 930 , 941 ; Gratianus, CLXXXVII, 616 , 617 ; Innocent. III, CCXV, 95 .--De testibus publicis, Coelest. III, CCVI, 1260 .--De numero testium, Haelidhae leges, CXXXVIII, 476 .--Decreta de testibus, Burchard., CXI, 909.--De reprobatione testium, S. Isidor., LXXXIV, 54 .--Testes sacramentales, S. Greg. Magn, LXXVII, 872 .--De juramento testium, S. Ivo, CLXI, 670 , 943 .--Juratorum testium formula, id., CLXII, 322 .--Non debent produci testes nisi praesentibus adversariis, S. Ivo, CLXI, 934 .--De testibus ante litis contestationem productis, Innocent. III, CCXVI, 1234 .--Testes non dicant testimonium nisi de his quae praesentialiter et veraciter noverunt, Gratiam, CLXXXVII, 701 .--De testibus eligendis, Cod. diplom., XCVII, 362 .--Examinandis, S. Isidor, LXXXIV, 54 .--Innocent. III, CCXVI, 33 .--Testes quales esse debeant, S. Greg. Magn., LXXVII, 1299 , 1300 ; S. Stephani leges, CLI, 1246 ; S. Ivo, CLXI, 411 , 522 , 933 , 934 ,--De testibus ad testimonium dicendum qualiter adhibeantur, Cod. diplom., XCVII, 560.--De testibus in accusatione recipiendis, S. Ivo, CLXI, 1199 - 1202 .--Debet esse probabilis vitae testis, ibid., 933 .
 Qui sint testes cogendi vel non, S. Ivo, CLXI, 939 .--Qui non possunt esse accusatores vel testes, Gratian, CLXXXVII, 677 , 678 , 680 .--Inimicus testis non audiendas, S. Ivo; CLXI, 934 .--Servi non accipiantur testes contra dominos, ibid., 1218 , 1220 .
 De teste mediatore partium, S. Ivo, CLXI, 931 ,--De diversitate testium pro personarum diversitate, ibid., 930 .--Contra extraneos parentes aut propinqui testes esse non debent, ibid., 967 .--Plures ex una domo testes alieno possunt negotio adhiberi, ibid., 941 .
@@ -1133,7 +1132,7 @@ TRADERE. Quod homo tradit contra victum et vestitum, Append. ad saecul. X, CLI, 
 TRADITIO, Anamod., CXXIX, 901 , 915 , 920 , 921 , 922 , 924 , 927 , 929 , 931 , 932 , 933 , 939 , 940 , 947 ; S. Henrici imperat. diplomata, CXL, 294 , 295 , 296 .--Traditiones (Marculf?), LXXXVII, 837 .--Traditio cuicunque tradere voluerit, ibid., 833 .--Traditio ad sponsam, auct. incert., ibid., 785 .--Confirmatio traditionis ad monasterium, Formul. Baluzianae., ibid., 865 .--Charta traditionis, Formulae veteres, CLI, 1439 .--Charta traditionis quam vir et uxor ejus faciunt de amborum rebus suis sine aliquo censu, App. ad saec. X, ibid., 1411 .--Charta traditionis quam vir et uxor ejus faciunt de omnibus rebus suis et cum censu persolvendo omnibus diebus vitae suae, ibid., 1414 .--Charta traditionis quam vir facit de rebus suis et vult ut uxor ejus habeat post se et vice versa, ibid., 1417 .--Charta traditionis quam facit homo et vult ut infantes ejus habeant post se cum censu, ibid., 1418 .
 
 
-[0056] {#pl.220.0056}
+[56] {#pl.220.56}
 TRADITORIA (de), Aust. incert., LXXXVII, 780 .--Traditoria de terra, ibid., 768 , 773 .--Traditoria de venditione, ibid., 766 .
 TRANSACTIONIBUS (de), Const., VIII, 161 ; S. Greg., Magn., LXXVII, 994 .
 TREUGA. Innocent, III, CCXIV, 509 , 510 ; CCXVI, 54 , 61 .--De treugis, id., CCXIV, 553 , 554 .--De treuga inter reges Angliae et Franciae ineunda, id., CCXVII, 227.--Monumenta de treuga Domini, Anonym., CLI, 737 -752.
@@ -1157,7 +1156,7 @@ USUS, S. Isidor. LXXXII, 208 --Non potest usus legem et rationem vincere, S. Ivo
 UXOR. Lex Longobardorum valde favorabilis erat uxoribus, S. Agobard., CIV, 317 .--Uxor post mortem mariti possidere dotem suam debet nec ad haeredes defuncti haec pertinet, Ivo, CLXI, 950 .--De uxoribus defunctorum quam partem conlaborationis post obitum maritorum accipere debeant. Cod. diplom., XCVII, 570. Puniendum facinus quo ablata est cujusdam uxor et alteri venundata, S. Greg Magn., LXXVII. 681 .--De his qui suas occidunt uxores, S. Stephani leges, CLI, 1247 .--Qui extra regnum a suis aufugiunt uxoribus, ibid., 1250 .--De uxore a viro dimissa, Cod. diplom., XCVII, 513.--De uxoribus captivorum. id., LXXXIV, 773 , 774 .
 
 
-[0057] {#pl.220.0057}
+[57] {#pl.220.57}
 VACUATURIA, Formul, Andeg., LXXXVII, 843 , 844 .
 VADIMONIUM. De violatione vadimonii. Alfredi leges, CXXXVIII, 453 .--De vadimonio deserto, Willelm. conq. leges, CXLIX, 1315 .
 VADIUNO. De juramentis et vadiis, Alfredi leges, CXXXVIII, 451 .--De homine libero qui se loco vadii tradit, id., XCVII, 556.
@@ -1173,7 +1172,7 @@ VENEFICIS (de), Cod. diplomat., XCVII, 821 .--Venefici capite plectendi, S. Ivo,
 VENIA. De his qui veniam aetatis impetrarunt, Constant., VIII, 210 .
 
 
-[0058] {#pl.220.0058}
+[58] {#pl.220.58}
 VERBERA. Compensatio pro verberibus, XCVI, 1321 et seqq.
 VETERANIS (de), Const., VIII, 151 , 192 , 201 , 288 .
 VIA. De viis publicis, Will. conq. leges, CXLIX, 1307 --De via convicinali, LXXXIX, 829 .
@@ -1202,7 +1201,7 @@ XENODOCHIUM. Xenodochiorum administratio ex veteri more fuit penes episcop., S. 
 APPENDIX ORDINE CHRONOLOGICO EXHIBENS OPERA DE LEGISLATIONE CIVILI TRACTANTIA.
 
 
-[0057] {#pl.220.0057}
+[57] {#pl.220.57.2}
 (Ann. 269.) S. Felicis papae et martyris Epistola (dubia), de judiciis et accusationibus et defensionibus sacrorum ordinum, V, 145-148.
 (Ann. 312) Constantini magni Decreta et Constitutiones, VIII. 93 - 400 .
 (Ann. 355-358) S. Felicis II papae Decreta et Epistolae, XIII, 11 -28.
@@ -1214,14 +1213,14 @@ Glycerii imperatoris Edictum contra ordinationes simoniacas, LVI, 896
 (Ann. 616.) Ethelberti Anglorum regis Donationes ad diversas ecclesias, LXXX, 341 - 346 .--Decretum de rebus Dei et Ecclesiae non abstrahendis, LXXX, 345 354 .
 
 
-[0058] {#pl.220.0058}
+[58] {#pl.220.58.2}
 (Ann. 595.) Chlotarii II, Francorum regis ecclesiasticae praeceptiones, LXXX, 449 - 461 .--Decretio de servis et asylis, ibid., 452 .
 (Ann 638.) Dagoberti I Francorum regis ecclesiasticae praeceptiones, LXXX, 499 - 564 .
 (Ann. 636.) S. Isidorus Hispalensis, Etymologiarum liber X, de Legibus, LXXXII, 197 - 214 .--Collectio canonum S. Isidoro Hispal. ascripta, LXXXIV, 23 -914.
 (Ann. 646-648) Marculfi monachi Formularum libri duo, LXXXVII, 697 756 .--Formulae veteres incerti auctoris, ibid., 757 - 780 .--Formulae Sirmondicae, ibid., 779 - 808 .--Formulae Lindenbrogii, ibid., 807 - 838 --Formulae Andegavenses, ibid., 839 - 856 --Formulae Baluzianae, ibid., 855 - 876 .--Formulae Alsaticae, ibid., 873 -892--Formulae ineditae, ibid., 891 - 900 .--Forumlae antiquae promotionum, ibid., 901 - 930 .--Formulae veteres exorcismorum et excommunicationum, ibid., 920-954.
 
 
-[0059] {#pl.220.0059}
+[59] {#pl.220.59}
 Dissertatio de judiciis Dei sive experimentis veterum ad scrutandum hominum crimen et innocentiam, LXXXVII 953-968.
 (Ann. 660-700.) Francorum regum IV primae stirpis de rebus ecclesiasticis diplomata et piae donationes, LXXXVII, 1277 - 1348 .
 (Ann. 686-769.) Regum Longobardorum Diplomata ecclesiastica selecta, LXXXVII, 1347 - 1442 .
@@ -1250,7 +1249,7 @@ Dissertatio de Rudolphi regis Romanorum diplomate, XCVIII, 843 -874.
 (Ann. 915.) Regino Prumiens, abbas. De ecclesiasticis disciplinis et religione christiana libri duo, CXXXII, 185 - 456 .
 
 
-[0060] {#pl.220.0060}
+[60] {#pl.220.60}
 Appendix actorum veterum, CXXXII, 455 - 484 .
 (Ann. 942.) Sancti Odonis archiepiscopi Cantuariensis Constitutiones, CXXXIII, 945 - 950 .
 (Ann. 991.) Leges municipales quas Argentinensi civitati dedit Erkembaldus, CXXXVII, 583 - 598 .

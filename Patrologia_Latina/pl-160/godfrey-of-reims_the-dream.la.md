@@ -1,17 +1,17 @@
 ---
-id: pl.160.5231
-sigla: pl.160.the-dream
+id: pl.160.5231.la
+work: pl.160.5231
 title: "The Dream"
-work: "The Dream"
 creator: "Godfrey of Reims"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 160"
+authority-type: father
+edition: "PL 160"
 columns: "160–1160C"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5231.xml)"
 status: current
-anchors: "sigla.reference — {#pl.160.colN}"
+anchors: "migne-column — {#pl.160.colN}"
 ---
 
 # The Dream
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.160.colN}"
 **Author**: Godfrey of Reims  
 **Series**: PL 160  
 **Columns**: 160–1160C  
-
 [160] {#pl.160.160}
 Somnium
 APPENDIX AD B. ODONEM EXCERPTAEx libro Godefridi, Remensis magistri, cui titulus: Somnium de Odone Aurelianensi. (MABILL., Annal., V, App. p. 651.)

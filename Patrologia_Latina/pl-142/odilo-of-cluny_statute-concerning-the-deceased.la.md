@@ -1,17 +1,17 @@
 ---
-id: pl.142.7158
-sigla: pl.142.statute-concerning-the-deceased
+id: pl.142.7158.la
+work: pl.142.7158
 title: "Statute concerning the deceased"
-work: "Statute concerning the deceased"
 creator: "Odilo of Cluny"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 142"
+authority-type: father
+edition: "PL 142"
 columns: "142"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7158.xml)"
 status: current
-anchors: "sigla.reference — {#pl.142.colN}"
+anchors: "migne-column — {#pl.142.colN}"
 ---
 
 # Statute concerning the deceased
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.142.colN}"
 **Author**: Odilo of Cluny  
 **Series**: PL 142  
 **Columns**: 142  
-
 [142] {#pl.142.142}
 Statutum de defunctis
 STATUTUM S. ODILONIS DE DEFUNCTIS.( Biblioth. Cluniac., p. 338.)

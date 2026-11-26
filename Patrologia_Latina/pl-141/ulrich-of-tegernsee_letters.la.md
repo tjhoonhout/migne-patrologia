@@ -1,17 +1,17 @@
 ---
-id: pl.141.8621
-sigla: pl.141.letters
+id: pl.141.8621.la
+work: pl.141.8621
 title: "Letters"
-work: "Letters"
 creator: "Ulrich of Tegernsee"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 141"
+authority-type: father
+edition: "PL 141"
 columns: "141–1324B"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/8621.xml)"
 status: current
-anchors: "sigla.reference — {#pl.141.colN}"
+anchors: "migne-column — {#pl.141.colN}"
 ---
 
 # Letters
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.141.colN}"
 **Author**: Ulrich of Tegernsee  
 **Series**: PL 141  
 **Columns**: 141–1324B  
-
 [141] {#pl.141.141}
 Epistolae
 UDALRICI EPISTOLAE.(Edidit R. P. Bernardus PEZIUS Thesauri Anecdot. nov. V, I, 228.)

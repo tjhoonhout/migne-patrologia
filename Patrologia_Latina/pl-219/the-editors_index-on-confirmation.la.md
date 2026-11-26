@@ -1,25 +1,24 @@
 ---
-id: pl.219.4003
-sigla: pl.219.index-on-confirmation
+id: pl.219.4003.la
+work: pl.219.4003
 title: "Index on confirmation"
-work: "Index on confirmation"
 creator: "The Editors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 219"
-columns: "219–0850"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 219"
+columns: "219–850"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4003.xml)"
 status: current
-anchors: "sigla.reference — {#pl.219.colN}"
+anchors: "migne-column — {#pl.219.colN}"
 ---
 
 # Index on confirmation
 
 **Author**: The Editors  
 **Series**: PL 219  
-**Columns**: 219–0850  
-
+**Columns**: 219–850  
 [219] {#pl.219.219}
 Index de confirmatione
 XCVII. INDEX DE CONFIRMATIONE EXPONENS HUJUS SACRAMENTI EXCELLENTIAM ET NECESSITATEM, DISPOSITIONES AD ILLUD RECIPIENDUM ET EJUS EFFECTUS, LIBROS DE ILLO TRACTANTES.
@@ -39,14 +38,14 @@ Confirmatio Spiritu sancto vestit, Tertull., II, 50 . In ea manus impositione ca
 ### De ministro hujus sacramenti
 
 
-[0848] {#pl.219.0848}
+[848] {#pl.219.848}
 De ministro hujus sacramenti
 Confirmatio a solis episcopis datur, Tertull., III, 1197 . Baptizati in Ecclesia praepositis Ecclesiae offeruntur, ut signaculo Dominico consummentur, ibid., 1115 . Confirmatio a pontifice dabatur olim statim post baptismum, S. Gregor. Magn., LXXVIII, 385 . Hujus sacramenti minister est episcopus, ibid., 349 . An liceat presbyteris baptizatos chrismate ungere, Theodull. Aurelian., CV, 235 . Confirmationis sacramentum a presbyteris conferri posse contendunt Graeci, refelluntur, Ratramnus Corbeiens., CXXI, 332 . De consignandis vero infantibus manifestum est ab alio fieri quam ab episcopo non licere, Isidor. Mercator., CXXX, 695 . Solus episcopus tanti mysterii exsecutor, S. Petr. Damian., CXLIV, 808 . Infantes baptizati ad confirmationem episcopis praesententur, Ivo Carnot., CLXI, 120 . Non ab aliis quam ab episcopis manus impositionis sacramentum perfici potest, Gratian., CLXXXVII, 1857 ; Ivo Carnot., CLXI, 1069 ; Sicard. Cremon., CCXIII, 333; Hugo de S. Victore, CLXXVI, 459 .
 
 ### De dispositionibus ad illud recipiendum.
 
 
-[0849] {#pl.219.0849}
+[849] {#pl.219.849}
 De dispositionibus ad illud recipiendum.
 Ut jejuni ad confirmationem veniant perfectae aetatis, Herard. Turon., CXXI, 769 ; Burchard., CXL, 739 ; Ivo Carnot., CLXI, 121 , 1071 . Praeparatio ad hujus sacramenti susceptionem, confessio requisita ante confirmationem, Odo de Soliaco Paris., CCXII, 59 .
 
@@ -57,6 +56,6 @@ Chrismate unguntur fideles, Tertullian., I, 1206; III, 1040 . Chrismatis sacrame
 ### Libri tractantes de confirmatione.
 
 
-[0850] {#pl.219.0850}
+[850] {#pl.219.850}
 Libri tractantes de confirmatione.
 De manuum impositione, vel confirmatione, S. Isidor. Hispal., LXXXIII, 824 . De sacramento confirmationis, Ivo Carnot., CLXI, 1070 ; S. Bruno Signiens., CLXV, 1102 ; Honorius Augustod., CLXXII, 673 ; Hugo de S. Victore, CLXXVI, 137 , 459 ; Petrus Lombardus, CXCII, 855 .

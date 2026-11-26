@@ -1,17 +1,17 @@
 ---
-id: pl.133.4748
-sigla: pl.133.historical-notice-on-cappidus-of-stavoren
+id: pl.133.4748.la
+work: pl.133.4748
 title: "Historical notice on Cappidus of Stavoren"
-work: "Historical notice on Cappidus of Stavoren"
 creator: "Johann Albert Fabricius"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 133"
+authority-type: father
+edition: "PL 133"
 columns: "133"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4748.xml)"
 status: current
-anchors: "sigla.reference — {#pl.133.colN}"
+anchors: "migne-column — {#pl.133.colN}"
 ---
 
 # Historical notice on Cappidus of Stavoren
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.133.colN}"
 **Author**: Johann Albert Fabricius  
 **Series**: PL 133  
 **Columns**: 133  
-
 [133] {#pl.133.133}
 Notitia historica
 NOTITIA HISTORICA IN CAPPIDUM.(Apud Fabric., Bibl, med. et inf. Lat.)

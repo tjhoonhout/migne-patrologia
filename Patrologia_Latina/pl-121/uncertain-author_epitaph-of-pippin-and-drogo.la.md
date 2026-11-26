@@ -1,17 +1,17 @@
 ---
-id: pl.121.1132
-sigla: pl.121.epitaph-of-pippin-and-drogo
+id: pl.121.1132.la
+work: pl.121.1132
 title: "Epitaph of Pippin and Drogo"
-work: "Epitaph of Pippin and Drogo"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 121"
+authority-type: father
+edition: "PL 121"
 columns: "121"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1132.xml)"
 status: current
-anchors: "sigla.reference — {#pl.121.colN}"
+anchors: "migne-column — {#pl.121.colN}"
 ---
 
 # Epitaph of Pippin and Drogo
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.121.colN}"
 **Author**: Uncertain author  
 **Series**: PL 121  
 **Columns**: 121  
-
 [121] {#pl.121.121}
 Epitaphium Pippini et Drogonis
 EPITAPHIUM PIPPINI ET DROGONIS Caroli Calvi filiorum, qui, Miloni ad erudiendum commissi, ipso pueritiae tempore diem clauserunt. (Apud Mabill. Acta SS. ord. Bened., sect. IV.)

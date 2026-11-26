@@ -1,17 +1,17 @@
 ---
-id: pl.219.4085
-sigla: pl.219.index-of-decrees-etc-by-emperors-kings-etc
+id: pl.219.4085.la
+work: pl.219.4085
 title: "Index of decrees etc. by emperors, kings etc."
-work: "Index of decrees etc. by emperors, kings etc."
 creator: "The Editors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 219"
+authority-type: father
+edition: "PL 219"
 columns: "219–1320"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4085.xml)"
 status: current
-anchors: "sigla.reference — {#pl.219.colN}"
+anchors: "migne-column — {#pl.219.colN}"
 ---
 
 # Index of decrees etc. by emperors, kings etc.
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.219.colN}"
 **Author**: The Editors  
 **Series**: PL 219  
 **Columns**: 219–1320  
-
 [219] {#pl.219.219}
 Index decretorum etc. ab imperatoribus, regibus etc.
 CXVIII, INDEX DECRETORUM, DECISIONUM, CONSTITUTIONUM, PRAECEPTORUM MORALIUM, EPISTOLARUM EVANGELICAE DOCTRINAE INTERPRETUM, ETC., QUAE AB IMPERATORIBUS, REGIBUS, ETC., IN BONUM REIPUBLICAE DICTATA, PRO LEGE INTER CHRISTIANOS VALUERUNT, ORDINE AUCTORUM ALPHABETICO DISPOSITUS, ET BREVITER EXPONENS UNIUSCUJUSQUE PROPOSITUM.

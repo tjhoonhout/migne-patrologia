@@ -1,17 +1,17 @@
 ---
-id: pl.116.387
-sigla: pl.116.minor-works-on-foreknowledge-and-predestination
+id: pl.116.387.la
+work: pl.116.387
 title: "Minor Works on Foreknowledge and Predestination"
-work: "Minor Works on Foreknowledge and Predestination"
 creator: "Amulo of Lyon"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 116"
+authority-type: father
+edition: "PL 116"
 columns: "116"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/387.xml)"
 status: current
-anchors: "sigla.reference — {#pl.116.colN}"
+anchors: "migne-column — {#pl.116.colN}"
 ---
 
 # Minor Works on Foreknowledge and Predestination
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.116.colN}"
 **Author**: Amulo of Lyon  
 **Series**: PL 116  
 **Columns**: 116  
-
 [116] {#pl.116.116}
 Opuscula de praescientia et praedestinatione
 AMULONIS OPUSCULA DUO EJUSDEM ARGUMENTI, Amulonis ad Gothescalcum epistolae adjuncta in codice Trevirensi.
@@ -31,30 +30,30 @@ Omnipotens Deus, quia verissime verus et solus Deus est, omnino in sua aeterna e
 ### OPUSCULUM II. De gratia et praescientia Dei, deque praedestinatione et libero arbitrio, de spe item ac fiducia salutis, et de sententia sancti Augustini. (Opusculum hoc in veteri codice Amulonis Epistolam subsequitur, sine titulo, et, ut apparet, sine principio.)
 
 
-[0100D] {#pl.116.0100d}
+[100D] {#pl.116.100d}
 OPUSCULUM II. De gratia et praescientia Dei, deque praedestinatione et libero arbitrio, de spe item ac fiducia salutis, et de sententia sancti Augustini. (Opusculum hoc in veteri codice Amulonis Epistolam subsequitur, sine titulo, et, ut apparet, sine principio.)
 Gratiam itaque Dei credere debemus, qua humanum genus, nullis suis bonis meritis praecedentibus, sola Dei gratuita bonitate et misericordia salvatur per unum mediatorem Dei et hominum Jesum Christum. Quam gratiam commendat ipse Dominus in Evangelio dicens: « Venit enim Filius hominis quaerere et salvum facere quod perierat. » Hanc et Apostolus praedicat dicens: « Ut gratia Dei pro omnibus gustaret mortem. » Et alibi: « Deus autem, qui dives est in misericordia, propter nimiam charitatem suam, qua dilexit nos, et cum essemus mortui peccatis, convivificavit nos Christo. » Hanc significat gratiam, ubi dicit fidelibus: « Gratia salvi facti estis per fidem, et hoc non ex vobis. Dei enim donum est. » Id est, utrumque, et quod salvi facti estis, et quod per fidem salvati: et salus vestra, et fides vestra. Per hanc gratiam, id est, gratuitum donum suum, trahit Deus Pater quos vult ad Filium suum. Trahit autem, non necessitate, sed delectabili voluntate et amore: sicut ipse Filius dixit: « Nemo potest venire ad me, nisi Pater, qui misit me, traxerit eum. » Trahit eosdem et ipse Filius ad se, sicut ipse dicit: « Et ego si exaltatus fuero a terra, omnia traham ad meipsum. » Hanc accipiunt in baptismo regenerati parvuli et majores, et quotidie fideles in omni cogitatu, et opere, et sermone bono. Exhortatur videlicet, quod bonum est inspirando: confirmat vero, quod inspiraverit conservando. Nullum est enim hominis bonum, quod non sit Dei donum. Per hanc gratiam nobis, etiam quotidiana peccata humiliter confitentibus et supplicantibus remittuntur, testante beato Joanne apostolo, et dicente: « Si confiteamur peccata nostra, fidelis est et justus, ut remittat nobis peccata, et emundet nos ab omni iniquitate. »
 
 
-[0101C] {#pl.116.0101c}
+[101C] {#pl.116.101c}
 Praescientiam quoque Dei credere debemus, qua omnia in aeterna scientia sua praescivit, et praecognita ei sunt quaecunque futura sunt: non solum bona quae ipse facit et remunerat in suis, sed etiam mala quae ipse non facit, sed tantum judicat et damnat in alienis. Unde et Scriptura dicit: « Qui nosti omnia antequam fiant. » Ita namque in illa aeterna praescientia, ei aeternaliter et incommutabiliter omnia praecognita sunt, sicut omnino futura sunt. Et quia verissime et certissime praescivit, omnino ita erunt, sicut ea praescivit. De qua praescientia ejus Apostolus dicit: « Nam quos praescivit et praedestinavit conformes fieri imaginis Filii sui. » Praescivit credituros et non credituros; praescivit in fide perseveraturos, et non perseveraturos; praescivit in vita aeterna futuros, et in igne aeterno arsuros. Praescivit ergo et certum numerum sanctorum suorum. Unde mystice in Psalmo canitur: « Qui numerat multitudinem stellarum, et omnibus eis nomina vocat. » Et Apostolus: « Novit Dominus qui sunt ejus. »
 
 
-[0102A] {#pl.116.0102a}
+[102A] {#pl.116.102a}
 Debemus etiam credere praedestinationem et electionem sanctorum: quia eos, quos praescivit sua gratia salvandos et liberandos, praedestinavit, id est, praeordinavit, et elegit, id est, a massa perditionis et societate reproborum discrevit, ut ejus gratia fierent vasa misericordiae, quae praeparavit in gloriam. Non itaque idcirco eos praedestinavit et elegit, quia praescivit eos ex semetipsis justos futuros: sed potius ad hoc eos praescivit et praedestinavit, ut eos gratis sua gratia justificaret. Quod totum ita Apostolus testatur dicens: « Nam quos praescivit et praedestinavit, » etc. Hoc itaque eis praestitit praescientia et praedestinatio Dei, ut fierent quod non erant, id est, ut fierent conformes imaginis Filii sui, et vocarentur vocatione non solius vocis exterius, sed et gratiae inspirantis et adjuvantis interius. Haec praedestinatio Dei appellatur nonnunquam propositum Dei, sicut ait Apostolus: « Scimus enim, quoniam diligentibus Deum omnia cooperantur in bonum his, qui secundum propositum vocati sunt sancti. » De hoc proposito et gratia, ante mundi constitutionem, ante tempora aeterna sanctis promissa et donata, iterum dicit: « In spem vitae aeternae, quam promisit qui non mentitur Deus ante tempora saecularia, manifestavit autem temporibus suis verbum suum. » Et alibi: « Secundum virtutem Dei, qui nos liberavit, et vocavit vocatione sua sancta, non secundum opera nostra, sed secundum propositum suum et gratiam, quae data est nobis in Christo Jesu, ante tempora saecularia, manifestata est autem nunc, per illuminationem Salvatoris nostri Jesu Christi. » De qua vocatione dictum est: « Sine poenitentia enim sunt, » id est, sine mutatione, « dona et vocatio Dei. » Oportet itaque ut credamus, ipsum bonum perseverantiae sanctorum, non solum donum, sed etiam magnum et praecipue necessarium Dei donum. Quid enim prodest in his bonis esse coepisse, et ea ante finem vitae vel in finem perdidisse?
 
 
-[0102C] {#pl.116.0102c}
+[102C] {#pl.116.102c}
 Oportet etiam ut credamus, liberum et rectum voluntatis arbitrium, ab initio homini a Deo naturaliter insitum, ita primae praevaricationis merito esse vitiatum, infirmatum et depravatum, ut ad amorem veritatis et justitiae assurgere non possit, nisi per donum Christi fuerit excitatum, sanatum, ac vegetatum, et a suae pravitatis vitio liberatum. Hinc enim Scriptura dicit: « Creavit Deus hominem rectum et ipse se infinitis miscuit quaestionibus. » Et post hunc humanae depravationis lapsum quid subjectum sit, eadem Scriptura sic dicit: « Sensus enim et cogitatio humani cordis prona est ad malum. » Hunc itaque liberi arbitrii languorem, quo sensus hominis et cogitatio ex vitio damnatae originis, prona et intenta est ad malum, et ipsum liberum arbitrium tenetur captivum, solus ille sanat medicus, solus ille liberat, et reddit liberum liberator, qui de seipso ait: « Non est opus sanis medicus, sed male habentibus. » Et iterum: « Si vos Filius liberaverit, tunc vere liberi eritis. » Ipse liberum arbitrium reddit sua gratia liberatum: ut sicut erat pronum et promptum ad malum, multo attentius et delectabilius efficiatur pronum et promptum ad bonum. De qua libertate Apostolus ait: « Ubi autem spiritus Domini, ibi libertas. »
 
 
-[0103B] {#pl.116.0103b}
+[103B] {#pl.116.103b}
 Haec igitur gratia, et praescientia, et praedestinatio, et electio, et vocatio, sed et liberi arbitrii dejectio et instauratio, tam clare annuntiata in Scripturis, fidelissime et firmissime debent teneri a nobis. Quae non ad hoc annuntiantur, ut hominem fidelem ab spe et fiducia salutis dejiciant, aut frangant: sed ut humiliata omni humana superbia, et omni de suis viribus praesumptione deposita, subjiciat se unusquisque et commendet fideliter Deo regendum, et ejus virtute protegendum, ejus bonitate juvandum, ejus gratia conservandum et perficiendum, quae nulla est alia, nisi misericordia et benignitas Redemptoris, cujus morte vivificamur, cujus sanguine Redimimur, cujus justitia absolvimur, cujus cruce salvamur, ut fiat in nobis, non ad desperationem, sed ad salutem, quod Apostolus ait dicens: « Sed ipsi in nobis ipsis responsum mortis habuimus, ut non simus fidentes in nobis, sed in Deo, qui vivificat mortuos. » Et alio loco: « Ex ipso autem vos estis in Christo Jesu, qui factus est sapientia nobis a Deo, et justitia, et sanctificatio, et redemptio. » Quatenus totum ipse nobis sit, et nos toti ejus simus, non ex parte de nobis, et ex parte de illo fidentes, et unusquisque nostrum dicat ei fideliter cum Psalmista: « Tuus sum ego, salvum me fac. » Quid est enim, quod ita se quodammodo familiarius Deo commendandum putavit, ut diceret, « Tuus sum ego? » nisi intelligi volens, quod malo suo suus esse voluerit, quod est inobedientiae primum et maximum malum. Ideo tanquam dicens, Meus esse volui, et perditum me feci, « Tuus sum, » inquit, « salvum me fac. » Constanter utique fidelis quisque Christo crede, eique te totum committe, quantum potes. Noli velle esse quasi proprius, et in tua potestate, sed ejus clementissimi et utilissimi Domini te servum esse profitere. Ita enim te ad se sublevare non desinet, nihilque tibi evenire permittet, nisi quod tibi prosit, etiamsi nescias. Ipsa est namque Dei sapientia, quae loquitur et admonet dicens (Eccli. XXIV, 24 et seqq.) : « Ego mater pulchrae dilectionis et timoris, et agnitionis et sanctae spei: in me gratia omnis viae et veritatis, in me omnis spes vitae et virtutis. Transite ad me, omnes qui concupiscitis me, et a generationibus meis implemini. Spiritus enim meus super mel dulcis, et haereditas mea super mel et favum. Qui audit me non confundetur, et qui operantur in me non peccabunt. » Pro hac vir sapiens orat dicens (Sap. IX, 10) : « Mitte illam de sanctis coelis tuis, et a sede magnitudinis tuae, ut mecum sit, et mecum laboret et sciam quid acceptum sit apud te. »
 
 
-[0104A] {#pl.116.0104a}
+[104A] {#pl.116.104a}
 Neque contrarium putari debet, quod in dictis sancti Augustini, forsitan et aliorum catholicorum doctorum, aliquoties inveniri solet, impios quoque ad aeternam damnationem, sive ad aeternum interitum praedestinatos. Quia omnipotens Deus, quos in peccato suo, sive originali, sive etiam actuali, atque in impietate praevidit esse perituros, non eos sua divina potestate, quasi praejudicando, praedestinavit ad malum, ut eos velut ipsa praedestinatione cogeret malos esse, atque ad aeterna mala toleranda pervenire: sed quos vel ex juste in Adam damnata origine, vel etiam propria impietate, perpetuae damnationis reos futuros esse praescivit, justo eos judicio, tanquam omnium praescius, ad aeternum interitum praeordinavit, et praeordinando utique praedestinavit. Sed jam audiamus beatum Augustinum, quomodo et ipse, post Apostolum praecipuus praedestinationis et gratiae praedicator, hortetur fideles ad studia pietatis, et instantiam orationis, ut mereantur accipere praemium vocationis. « 1 O si cor esset, inquit, qualitercunque suspirans in illam ineffabilem gloriam! o si peregrinationem nostram in gemitu sentiremus, et saeculum non amaremus, et ad eum qui nos vocavit pia mente perpetuo pulsaremus! Desiderium sinus cordis est: capiemus, si desiderium quantum possumus extendamus. Hoc nobiscum ait et Scriptura divina, hoc congregatio populorum, hoc celebratio sacramentorum, hoc baptismus sanctus, hoc cantica laudis Dei, hoc ista nostra disputatio, ut hoc desiderium non solum seminetur et germinet, verum etiam in modum tantae capacitatis augeatur, ut idoneum sit sumere, quod oculus non vidit, nec auris audivit, nec in cor hominis ascendit. Sed amate mecum. Non multum amat nummum qui amat Deum. Et ego palpavi infirmitatem. Non sum ausus dicere, non amat nummum, sed non multum amat nummum: quasi amandus sit nummus, sed non multum. » O si Deum digne amemus! nummos omnino non amabimus. « Erit tibi nummus instrumentum peregrinationis, non irritamentum cupiditatis: quo utaris ad necessitatem: non quo fruaris ad delectationem. Deum ama, si aliquid in te egit quod audis et laudas. Utere mundo, non te capiat mundus. Quod intrasti, iter agis. Exiturus venisti, non remansurus. Iter agis, stabulum est haec vita. Utere nummo, quomodo viator in stabulo utitur mensa, calice, urceo, lectulo, dimissurus non permansurus. Si tales fueritis, erigite cor qui potestis, et audite me. Si tales fueritis, ad ejus promissa venietis. Non enim multum est ad vos, quia magna est manus ejus qui vos vocavit. Vocavit, invocetur. Dicatur illi: Vocasti nos, invocamus te. Ecce audivimus vocantem: audi invocantes. Perduc quo promisisti, perfice quod inchoasti. Noli deserere munera tua, noli deserere agrum tuum. Germina tua intrent in horreum. Abundant tentationes in mundo, sed major est qui fecit mundum. Abundant tentationes, sed non deficit, qui illo spem ponit in quo defectus nullus est. »
 
 
-[116] {#pl.116.116}
+[116] {#pl.116.116.2}
 Tract. XL in Joan. in fine.

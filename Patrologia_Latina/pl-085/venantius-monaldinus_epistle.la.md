@@ -1,17 +1,17 @@
 ---
-id: pl.085.7061
-sigla: pl.85.epistle
+id: pl.085.7061.la
+work: pl.085.7061
 title: "Epistle"
-work: "Epistle"
 creator: "Venantius Monaldinus"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 85"
+authority-type: father
+edition: "PL 85"
 columns: "85"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7061.xml)"
 status: current
-anchors: "sigla.reference — {#pl.85.colN}"
+anchors: "migne-column — {#pl.85.colN}"
 ---
 
 # Epistle
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.85.colN}"
 **Author**: Venantius Monaldinus  
 **Series**: PL 85  
 **Columns**: 85  
-
 [85] {#pl.85.85}
 Epistola
 SSMO DOMINO NOSTRO BENEDICTO XIV, PONTIFICI MAXIMO VENANTIUS MONALDINUS BIBLIOPOLA ROMANUS FELICITATEM.

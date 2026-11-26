@@ -1,17 +1,17 @@
 ---
-id: pg.043.568
-sigla: pg.43.exercises-on-the-paraphrase-of-nonnus-danielis-heinsii-ad-no
+id: pg.043.568.grc
+work: pg.043.568
 title: "Exercises on the Paraphrase of Nonnus (Danielis Heinsii ad Nonni Paraphrasin Exercitationes)"
-work: "Exercises on the Paraphrase of Nonnus (Danielis Heinsii ad Nonni Paraphrasin Exercitationes)"
 creator: "Daniel Heinsius"
 language: grc
 original-language: yes
-authority-type: patristic
-volume: "PG 43"
+authority-type: father
+edition: "PG 43"
 columns: "941–1227"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Graeca (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pg/568.xml)"
 status: current
-anchors: "sigla.reference — {#pg.43.colN}"
+anchors: "migne-column — {#pg.43.colN}"
 ---
 
 # Exercises on the Paraphrase of Nonnus (Danielis Heinsii ad Nonni Paraphrasin Exercitationes)
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pg.43.colN}"
 **Author**: Daniel Heinsius  
 **Series**: PG 43  
 **Columns**: 941–1227  
-
 [941] {#pg.43.941}
 
 
@@ -126,10 +125,10 @@ anchors: "sigla.reference — {#pg.43.colN}"
 
 
 [1011] {#pg.43.1011}
-Et deinde, paulo post :  Ἄσμενος ἑσμὸς ἔδεκτο φιλοστέργων Γαλιλαίων. Quasi nusquam magis aut addictos sibi aut benevolos habuerit Dominus. De quibus tamen ipsa Veritas : Prophetam nullum affici honore in patria, pronuntiavit. Item, Væ tibi, Chorazin; væ tibi, Bethsaida, etc. Item, Et tu, Capernaum, quæ nunc ad cœlum usque elata es, ad inferos usque deprimeris. Cæterum antiqui admodum ursisse hoc videntur, quod Matth. xxvi, 32; Marci xiv, 28, Christo dicitur, Προάγω ὑμᾶς εἰς τὴν Γαλιλαίαν. Lactant. lib. iv, cap. 20: Profectus ergo in Galilæam (noluit enim se Judæis ostendere, ne adduceret eos in pœnitentiam, atque impios reservaret), discipulis iterum congregatis, Scripturæ sanctæ litteras, id est, prophetarum arcana, patefecit, quæ, ante quam pateretur, perspici nullo modo poterant ; quia ipsum passionemque ejus nuntiabant. Theophy-  lactus : Δεικνὺς ἐντεῦθεν ὄτι τὴν μὲν Ἱερουσαλὴμ ἐγκαταλείψει · εἰς δὲ τὴὴ ἔθνη ἀπελεύσεται · τὴν γὰρ Γαλιλαίαν ἐθνικοὶ κατῴκουν. Unde et totum tempus a Pascha ad Ascensionem, quod in Galilæa Dominus transegerat, Galilæam esse dictam docti notarunt : inter quos et vir clarissimus Joannes Meursius. Quæ aut fallor tamen, aut habere locum hic vix possunt.
+Et deinde, paulo post : Ἄσμενος ἑσμὸς ἔδεκτο φιλοστέργων Γαλιλαίων. Quasi nusquam magis aut addictos sibi aut benevolos habuerit Dominus. De quibus tamen ipsa Veritas : Prophetam nullum affici honore in patria, pronuntiavit. Item, Væ tibi, Chorazin; væ tibi, Bethsaida, etc. Item, Et tu, Capernaum, quæ nunc ad cœlum usque elata es, ad inferos usque deprimeris. Cæterum antiqui admodum ursisse hoc videntur, quod Matth. xxvi, 32; Marci xiv, 28, Christo dicitur, Προάγω ὑμᾶς εἰς τὴν Γαλιλαίαν. Lactant. lib. iv, cap. 20: Profectus ergo in Galilæam (noluit enim se Judæis ostendere, ne adduceret eos in pœnitentiam, atque impios reservaret), discipulis iterum congregatis, Scripturæ sanctæ litteras, id est, prophetarum arcana, patefecit, quæ, ante quam pateretur, perspici nullo modo poterant ; quia ipsum passionemque ejus nuntiabant. Theophy- lactus : Δεικνὺς ἐντεῦθεν ὄτι τὴν μὲν Ἱερουσαλὴμ ἐγκαταλείψει · εἰς δὲ τὴὴ ἔθνη ἀπελεύσεται · τὴν γὰρ Γαλιλαίαν ἐθνικοὶ κατῴκουν. Unde et totum tempus a Pascha ad Ascensionem, quod in Galilæa Dominus transegerat, Galilæam esse dictam docti notarunt : inter quos et vir clarissimus Joannes Meursius. Quæ aut fallor tamen, aut habere locum hic vix possunt.
 
 ### CAPUT VI.
-Non ita multo post historiam Samaritanæ quarto capite, com. 46, ita legitur, Ἦλθεν οὖν ὁ Ἰησοῦς pálin εἰς τὴν Κανᾶ τῆς Γαλιλαίας, ὅπου ἐποίησε τὸ ὕδωρ οἶνον. Quem locum ita noster reddit : Ἰησοῦς μὲν ἵκανε, καὶ ἔκεεν αὐτόθι μίμνων, Ἦχι πέδον Καναναῖον · ὅπη πάρος ἐς χύσιν [οἴνου, Ξανθὸν ὕδωρ ποίησε, φύσιν χιονωτὸν ἀμείψας. Ut omittam, excusandum minime esse, quod, ut supra, ita hic, urbem Cana, πέδον Καναναῖον dicat :  quod in Palæstina, sive, ipsa Palæstina, erat. Cananæi enim Palæstinæ incolæ fuerunt. A Cana certe non Cananæus, sed Canæus fiet : quod Caninius vir maximus quoque observavit. Itaque Canæum fuerat dicendum. Neque Cana usquam absolute in sacris ista dicitur, sed Cana Galilææ. Porro nihil est tam usitatum, quam ut ipsa rerum, qua id sunt, quod sunt, essentia, καὶ τὸ, ut philosophi loquuntur, εἶναι, φύσις nuncupetur. Ita φύσιν ὕδατος, aut φύσιν πυρός, non semel veteres, et ipse rex philosophorum, dixit. Et in suis disputationibus τὴν φύσιν καὶ τὴν ὄψιν theologi opponunt, ut cum disputant, utrum igneus, quo protoplastæ ejecti sunt, gladius, φύσις πυρὸς fuerit, an ὄψις. Theodorelus, Quæst. in Gen. : Οὔτε οὖν ἡ φλογίνη ῥομφαία, φύσις ἦν πυρὸς, ἀλλ’ ὄψις τοιαύτη · οὔτε τὰ χερουβεὶμ ζῶα, ἀλλ’ ὄψις τοιαύτη. Noster vero quid volebat, cum naturam aquæ, quæ revera non in speciem, hoc est, πρὸς δόκησιν καὶ φαντασίαν, sed simpliciter ac vere, ab
+Non ita multo post historiam Samaritanæ quarto capite, com. 46, ita legitur, Ἦλθεν οὖν ὁ Ἰησοῦς pálin εἰς τὴν Κανᾶ τῆς Γαλιλαίας, ὅπου ἐποίησε τὸ ὕδωρ οἶνον. Quem locum ita noster reddit : Ἰησοῦς μὲν ἵκανε, καὶ ἔκεεν αὐτόθι μίμνων, Ἦχι πέδον Καναναῖον · ὅπη πάρος ἐς χύσιν [οἴνου, Ξανθὸν ὕδωρ ποίησε, φύσιν χιονωτὸν ἀμείψας. Ut omittam, excusandum minime esse, quod, ut supra, ita hic, urbem Cana, πέδον Καναναῖον dicat : quod in Palæstina, sive, ipsa Palæstina, erat. Cananæi enim Palæstinæ incolæ fuerunt. A Cana certe non Cananæus, sed Canæus fiet : quod Caninius vir maximus quoque observavit. Itaque Canæum fuerat dicendum. Neque Cana usquam absolute in sacris ista dicitur, sed Cana Galilææ. Porro nihil est tam usitatum, quam ut ipsa rerum, qua id sunt, quod sunt, essentia, καὶ τὸ, ut philosophi loquuntur, εἶναι, φύσις nuncupetur. Ita φύσιν ὕδατος, aut φύσιν πυρός, non semel veteres, et ipse rex philosophorum, dixit. Et in suis disputationibus τὴν φύσιν καὶ τὴν ὄψιν theologi opponunt, ut cum disputant, utrum igneus, quo protoplastæ ejecti sunt, gladius, φύσις πυρὸς fuerit, an ὄψις. Theodorelus, Quæst. in Gen. : Οὔτε οὖν ἡ φλογίνη ῥομφαία, φύσις ἦν πυρὸς, ἀλλ’ ὄψις τοιαύτη · οὔτε τὰ χερουβεὶμ ζῶα, ἀλλ’ ὄψις τοιαύτη. Noster vero quid volebat, cum naturam aquæ, quæ revera non in speciem, hoc est, πρὸς δόκησιν καὶ φαντασίαν, sed simpliciter ac vere, ab
 
 
 [1013] {#pg.43.1013}
@@ -264,88 +263,8 @@ Non ita multo post historiam Samaritanæ quarto capite, com. 46, ita legitur, �
 [1099] {#pg.43.1099}
 
 ### 342 SECUNDUM CAPUT SANCTI JOANNIS.
-Ἀλλ’ ὅτε δὴ τρίτον ἦμαρ ἀνήγαγε θέσκελος ἠὼς,
-Ἐν Κανᾷ, ἐν Γαλιλαίᾳ, ἔην γάμος· αὐτὰρ ἐκείνῳ
-Παρθενικῆς μετέεσκε Θεητόκος· ἦν δὲ καὶ αὐτὸς
-Ἰησοῦς κείνοισι συνέστιος, ἠδὲ μαθηταί.
-Οἴνου δ’ ἐλλείποντος (ἀμύμονι γὰρ γλυκὺ δεῖπνον
-Εὐφροσύνῃ κεκέραστο), θεηγόρος ἔννεπε μήτηρ,
-Μήτηρ παρθένος εἶπεν, ἑὸν γόνον εἰσορόωσα·
-Οἶνος τῇδε λέλοιπε, φίλον τέκος, ἐσθλὸς ἑταῖρος
-Δαιτὸς θελξιγάμοιο. Πάλιν δ’ ἠμείβετο κεῖνος·
-Μῆτερ ἐμὴ, τί ξυνὸν ἐμοὶ πέλεν, ἠδὲ σοὶ αὐτῇ;
-Οὔπω μοι θείοιο προσήλυθε θαύματος ὥρη.
-Μήτηρ δὲ δμώεσσιν ἐκέκλετο, πάντα τελέσσαι
-Κεῖνος ἅπερ λέξειε, καὶ οἷ πείθεσθαι ἅπαντας.
-Ἓξ δ’ ἐκεῖ ἀλλήλοισιν ὁμοῖοι ἀμφιφορῆες,
-Μετρητὰς δ’ ἔχαδον τρεῖς ἢ δύο, ὕδατος ἁγνοῦ,
-Τῷ ποτ’ ἀπὸ λύμας λυμαίνετο λαὸς Ἰούδα.
-Αὐτίκα δὲ δμώεσσιν ὁμοῤῥοφίοισι κελεύει·
-Ἀμφορέας πλήσατε μοὶ ὕδατος. Οἱ δὲ μάλ’ ὦκα
-Αὐτοὺς μὲν πλήσαντο, καὶ ὕδατος, ὡς ἐκέλευε,
-Πάντας ἐπεστέψαντο. Πάλιν δ’ αὖ Χριστὸς ἔειπε·
-Σπεύσατε νῦν, φίλα τέκνα, καὶ ἀντλήσαιτε τόδ’ ὕδωρ
-Αὐτοὶ ὅπερ χεύσασθε, καὶ οἴσετε μοὶ τόδ’ ἔενδον,
-Ἀνέρι δ’ οἰνοπτῆρι παρέσχετε. Τοὶ δ’ ἄρ’ Ἄνακτι
-Πάντες μὲν πείθοντο, καὶ οἰνόπτη τόδ’ ἔνεγκαν.
-Αὐτὰρ ὅγ’ οἰνόπτης ὡς γεύσατο νάματος ἄκρου,
-Τὴν πρὶν ἀμειβομένοιο φύσιν καὶ ἀληθέα μορφὴν
-(Οὔπω γὰρ πόθεν ἦεν ἐπίστατο, τοὶ δὲ μάλ’ αὐτὸ
-Ἔγνων οἵ μιν ἔνεγκαν ὑποδρηστῆρες ἀγαυοὶ),
-Νυμφίον ὣς σφε καλέσσας, ἓᾠ προσφθέγξατο μύθῳ·
-Πᾶς μὲν ἀνὴρ ὑμέναιον ἑνὶ μεγάροισιν ἀείδων,
-343 Πρῶτα μὲν αἰὲν ἄριστον ἐὔχροον οἶνον ἀφύσσει·
-Αὐτὰρ ἐπεὶ μέθυ λαῤὸν ἕδυ φρένας ἀνδρὸς ἑκάστου
-Δαιτυμόνων, πάλιν ἄλλον ἐλάσσονα τοῦδε παρίσχει.
-Ἀλλὰ σὺ μὲν, φίλε, τόνδε τὸν ἡδύτατον καὶ ἀμείνω,
-Εὐφροσύνης γενετῆρα, πανυστάτιόν μοι ἀφύσσεις.
-Πρῶτον μὲν τόδε θαῦμα Θεοῦ γόνος ἠὺς ὕφηνε
-Ἐν Κανᾷ, ἐν Γαλιλαίᾳ, ἑὴν δ’ ἀνεδείξατο δόξην.
-Πίστευσαν δ’ ᾧ ἄνακτι καὶ ἡγεμονῆϊ μαθηταί.
-Αὐτὸς δ’ αὖ μετὰ ταῦτα, καὶ ἡ Θεοείκελος αὐτοῦ
-Μήτηρ, σὺν δὲ γνωτοὶ, ἀγακλειτοί τε μαθηταὶ,
-Ἄστυ Καπερναοὺμ μετεκίαθον ἀγχιάλοιο·
-Παῦρα μὲν ἤματα κεῖθι μετ’ ἀλλήλοισιν ἐόντες·
-Καὶ γὰρ Ἰουδαίοισι θεοστυγέεσσιν ἑορτὴ,
-Πάσχα τόπερ καλέουσιν, ἐπήλυθε· τοῦ χάριν αὐτὸς
-Ἰησοῦς Σολύμων ἱερῶν πόλιν εἰσαφίκανε.
-Νηῷ δ’ ἐν θυόεντι φιλέμπορον εὕρατο λαὸν,
-Πωλούντων ἕλικάς τε βόας, καὶ πώεα μήλων,
-Μῆλα, τρήρωνάς τε πελειάδας· εὗρε δὲ πολλοὺς
-Κερμοτόκους, πλούτοιο μεμηλότας, ἀνέρας ἄλλους.
-Τοὺς δ’ ἄρ’ ἰδὼν χερσὶ στιβαρὴν ποίησεν ἱμάσθλην,
-Πάντας δ’ ἐξελάασκε θυώδεος ἔκτοθι νηοῦ,
-Σὺν δ’ ἕλικάς τε βόας καὶ πώεα, σὺν δὲ καὶ αὐτὰς
-Ἐξέχεε λαοῖο φιλοπλούτοιο τραπέζας.
-Εἶπε δὲ πιπρήσκοντι πελειάδας· Ἄρατε ταῦτα,
-Ταῦτά μοι ἄρατε πάντα, μὴ ἀφραδίῃσιν ἔῇσιν
-Οἶκόν μου Γενετῆρος ὀλυμπίου, οἶκον ἄοικον
-Ἐμπορίης τελέσηθε, φιλαργυρίης τε δοχεῖον.
-Τοῦτό νυν εἰσορόωντες ἀνεμνήσαντο μαθηταὶ
-Δέλτοις που ζαθέαισι πάλαι κεχαραγμένον ἔμμεν,
-Ὅττι τεοῦ ζῆλός με κατήσθιεν ἔνδοθεν οἴκου.
-Αὐτὰρ Ἰουδαίων κεχολωμένος ἔννεπε λαός·
-Σήμασιν οἵν ποίοισι καὶ ἔργμασιν ἄμμιν ἔδειξας,
-Ὅττι σὺ κεῖνος ἔησθα, Πατὴρ δέ σοι ἄμβροτός ἐστι;
-344 Ὃς δ’ ἀπαμειβόμενος πάλιν ἔννεπε· Λύσατε νηὸν,
-Τόνδε μοι, εἴκε θέλητε, καὶ εἰ φίλον ὕμμιν ἔῃσι·
-Κἀγώ μιν τρισσοῖσιν ἐν ἤμασι δεύτερον αὖθις
-Ἐκτελέσω. Τοὶ δ’ εἶπον ἀμοιβαδὶς ἄλλοθεν ἄλλος·
-Ἓξ καὶ τεσσαράκοντα περιπλομένοις ἐνιαυτοῖς
-Νὴν μόλις ἐξετέλεσσαν ἀγακλυτοὶ υἱοὶ Ἰούδα,
-Καὶ σὺ πάλιν τρισσοῖσιν ἐν ἤμασιν αὐτὸν ἐγείρεις;
-Αὐτὰρ ὁ Κοίρανος εἶπεν ἑὸν δέμας· οἳ δὲ μαθηταὶ
-Τοῦτο σαφῶς ἐνόησαν, ὅτε τρίτατον μετὰ φέγγος
-Χριστὸς ἀπὸ νεκύων παλινόστιμος ἐς φάος ἦλθε.
-Καὶ τότε θεσπεσίαισιν ἐπίστευσαν σελίδεσσι
-Τῷ τε λόγῳ, τὸν ἔειπε Θεοῦ μεγαλώνυμος Υἱός.
-Αὐτοῦ δ’ ἱερὸν ἄστυ διερχομένου καθ’ ἑαυτὸν
- Πολλοὶ ἐὸν πίστευσαν ἐς οὔνομα, πολλὰ μὲν ἄντα
-Ὄμμασι δερκιῶντες ὑπέρτερα θαύματος ἔργα.
-Αὐτὸς δ’ οὐδενὸς ἀνδρὸς ἐκεῖ πίστευσε μενοινῇ·
-Πάντας ἐπεὶ γίνωσκε, καὶ οὐκ ἐπιδεύετο πάμπαν
-Μαρτυρίης ἑτέρου, βρότεον νόον ὄφρα δαείη·
-Μοῦνος γὰρ σάφα οἶδεν, ὅτις φρεσὶν ᾖσι μενοινᾷ.
+Ἀλλ’ ὅτε δὴ τρίτον ἦμαρ ἀνήγαγε θέσκελος ἠὼς, Ἐν Κανᾷ, ἐν Γαλιλαίᾳ, ἔην γάμος· αὐτὰρ ἐκείνῳ Παρθενικῆς μετέεσκε Θεητόκος· ἦν δὲ καὶ αὐτὸς Ἰησοῦς κείνοισι συνέστιος, ἠδὲ μαθηταί. Οἴνου δ’ ἐλλείποντος (ἀμύμονι γὰρ γλυκὺ δεῖπνον Εὐφροσύνῃ κεκέραστο), θεηγόρος ἔννεπε μήτηρ, Μήτηρ παρθένος εἶπεν, ἑὸν γόνον εἰσορόωσα· Οἶνος τῇδε λέλοιπε, φίλον τέκος, ἐσθλὸς ἑταῖρος Δαιτὸς θελξιγάμοιο. Πάλιν δ’ ἠμείβετο κεῖνος· Μῆτερ ἐμὴ, τί ξυνὸν ἐμοὶ πέλεν, ἠδὲ σοὶ αὐτῇ; Οὔπω μοι θείοιο προσήλυθε θαύματος ὥρη. Μήτηρ δὲ δμώεσσιν ἐκέκλετο, πάντα τελέσσαι Κεῖνος ἅπερ λέξειε, καὶ οἷ πείθεσθαι ἅπαντας. Ἓξ δ’ ἐκεῖ ἀλλήλοισιν ὁμοῖοι ἀμφιφορῆες, Μετρητὰς δ’ ἔχαδον τρεῖς ἢ δύο, ὕδατος ἁγνοῦ, Τῷ ποτ’ ἀπὸ λύμας λυμαίνετο λαὸς Ἰούδα. Αὐτίκα δὲ δμώεσσιν ὁμοῤῥοφίοισι κελεύει· Ἀμφορέας πλήσατε μοὶ ὕδατος. Οἱ δὲ μάλ’ ὦκα Αὐτοὺς μὲν πλήσαντο, καὶ ὕδατος, ὡς ἐκέλευε, Πάντας ἐπεστέψαντο. Πάλιν δ’ αὖ Χριστὸς ἔειπε· Σπεύσατε νῦν, φίλα τέκνα, καὶ ἀντλήσαιτε τόδ’ ὕδωρ Αὐτοὶ ὅπερ χεύσασθε, καὶ οἴσετε μοὶ τόδ’ ἔενδον, Ἀνέρι δ’ οἰνοπτῆρι παρέσχετε. Τοὶ δ’ ἄρ’ Ἄνακτι Πάντες μὲν πείθοντο, καὶ οἰνόπτη τόδ’ ἔνεγκαν. Αὐτὰρ ὅγ’ οἰνόπτης ὡς γεύσατο νάματος ἄκρου, Τὴν πρὶν ἀμειβομένοιο φύσιν καὶ ἀληθέα μορφὴν (Οὔπω γὰρ πόθεν ἦεν ἐπίστατο, τοὶ δὲ μάλ’ αὐτὸ Ἔγνων οἵ μιν ἔνεγκαν ὑποδρηστῆρες ἀγαυοὶ), Νυμφίον ὣς σφε καλέσσας, ἓᾠ προσφθέγξατο μύθῳ· Πᾶς μὲν ἀνὴρ ὑμέναιον ἑνὶ μεγάροισιν ἀείδων, 343 Πρῶτα μὲν αἰὲν ἄριστον ἐὔχροον οἶνον ἀφύσσει· Αὐτὰρ ἐπεὶ μέθυ λαῤὸν ἕδυ φρένας ἀνδρὸς ἑκάστου Δαιτυμόνων, πάλιν ἄλλον ἐλάσσονα τοῦδε παρίσχει. Ἀλλὰ σὺ μὲν, φίλε, τόνδε τὸν ἡδύτατον καὶ ἀμείνω, Εὐφροσύνης γενετῆρα, πανυστάτιόν μοι ἀφύσσεις. Πρῶτον μὲν τόδε θαῦμα Θεοῦ γόνος ἠὺς ὕφηνε Ἐν Κανᾷ, ἐν Γαλιλαίᾳ, ἑὴν δ’ ἀνεδείξατο δόξην. Πίστευσαν δ’ ᾧ ἄνακτι καὶ ἡγεμονῆϊ μαθηταί. Αὐτὸς δ’ αὖ μετὰ ταῦτα, καὶ ἡ Θεοείκελος αὐτοῦ Μήτηρ, σὺν δὲ γνωτοὶ, ἀγακλειτοί τε μαθηταὶ, Ἄστυ Καπερναοὺμ μετεκίαθον ἀγχιάλοιο· Παῦρα μὲν ἤματα κεῖθι μετ’ ἀλλήλοισιν ἐόντες· Καὶ γὰρ Ἰουδαίοισι θεοστυγέεσσιν ἑορτὴ, Πάσχα τόπερ καλέουσιν, ἐπήλυθε· τοῦ χάριν αὐτὸς Ἰησοῦς Σολύμων ἱερῶν πόλιν εἰσαφίκανε. Νηῷ δ’ ἐν θυόεντι φιλέμπορον εὕρατο λαὸν, Πωλούντων ἕλικάς τε βόας, καὶ πώεα μήλων, Μῆλα, τρήρωνάς τε πελειάδας· εὗρε δὲ πολλοὺς Κερμοτόκους, πλούτοιο μεμηλότας, ἀνέρας ἄλλους. Τοὺς δ’ ἄρ’ ἰδὼν χερσὶ στιβαρὴν ποίησεν ἱμάσθλην, Πάντας δ’ ἐξελάασκε θυώδεος ἔκτοθι νηοῦ, Σὺν δ’ ἕλικάς τε βόας καὶ πώεα, σὺν δὲ καὶ αὐτὰς Ἐξέχεε λαοῖο φιλοπλούτοιο τραπέζας. Εἶπε δὲ πιπρήσκοντι πελειάδας· Ἄρατε ταῦτα, Ταῦτά μοι ἄρατε πάντα, μὴ ἀφραδίῃσιν ἔῇσιν Οἶκόν μου Γενετῆρος ὀλυμπίου, οἶκον ἄοικον Ἐμπορίης τελέσηθε, φιλαργυρίης τε δοχεῖον.
+Τοῦτό νυν εἰσορόωντες ἀνεμνήσαντο μαθηταὶ Δέλτοις που ζαθέαισι πάλαι κεχαραγμένον ἔμμεν, Ὅττι τεοῦ ζῆλός με κατήσθιεν ἔνδοθεν οἴκου. Αὐτὰρ Ἰουδαίων κεχολωμένος ἔννεπε λαός· Σήμασιν οἵν ποίοισι καὶ ἔργμασιν ἄμμιν ἔδειξας, Ὅττι σὺ κεῖνος ἔησθα, Πατὴρ δέ σοι ἄμβροτός ἐστι; 344 Ὃς δ’ ἀπαμειβόμενος πάλιν ἔννεπε· Λύσατε νηὸν, Τόνδε μοι, εἴκε θέλητε, καὶ εἰ φίλον ὕμμιν ἔῃσι· Κἀγώ μιν τρισσοῖσιν ἐν ἤμασι δεύτερον αὖθις Ἐκτελέσω. Τοὶ δ’ εἶπον ἀμοιβαδὶς ἄλλοθεν ἄλλος· Ἓξ καὶ τεσσαράκοντα περιπλομένοις ἐνιαυτοῖς Νὴν μόλις ἐξετέλεσσαν ἀγακλυτοὶ υἱοὶ Ἰούδα, Καὶ σὺ πάλιν τρισσοῖσιν ἐν ἤμασιν αὐτὸν ἐγείρεις; Αὐτὰρ ὁ Κοίρανος εἶπεν ἑὸν δέμας· οἳ δὲ μαθηταὶ Τοῦτο σαφῶς ἐνόησαν, ὅτε τρίτατον μετὰ φέγγος Χριστὸς ἀπὸ νεκύων παλινόστιμος ἐς φάος ἦλθε. Καὶ τότε θεσπεσίαισιν ἐπίστευσαν σελίδεσσι Τῷ τε λόγῳ, τὸν ἔειπε Θεοῦ μεγαλώνυμος Υἱός. Αὐτοῦ δ’ ἱερὸν ἄστυ διερχομένου καθ’ ἑαυτὸν Πολλοὶ ἐὸν πίστευσαν ἐς οὔνομα, πολλὰ μὲν ἄντα Ὄμμασι δερκιῶντες ὑπέρτερα θαύματος ἔργα. Αὐτὸς δ’ οὐδενὸς ἀνδρὸς ἐκεῖ πίστευσε μενοινῇ· Πάντας ἐπεὶ γίνωσκε, καὶ οὐκ ἐπιδεύετο πάμπαν Μαρτυρίης ἑτέρου, βρότεον νόον ὄφρα δαείη· Μοῦνος γὰρ σάφα οἶδεν, ὅτις φρεσὶν ᾖσι μενοινᾷ.
 
 
 [1101] {#pg.43.1101}

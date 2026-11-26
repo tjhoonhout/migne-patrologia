@@ -1,17 +1,17 @@
 ---
-id: pg.012.211
-sigla: pg.12.homilies-on-leviticus
+id: pg.012.211.grc
+work: pg.012.211
 title: "Homilies on Leviticus"
-work: "Homilies on Leviticus"
 creator: "Origen"
 language: grc
 original-language: yes
-authority-type: patristic
-volume: "PG 12"
+authority-type: father
+edition: "PG 12"
 columns: "405–571"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Graeca (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pg/211.xml)"
 status: current
-anchors: "sigla.reference — {#pg.12.colN}"
+anchors: "migne-column — {#pg.12.colN}"
 ---
 
 # Homilies on Leviticus
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pg.12.colN}"
 **Author**: Origen  
 **Series**: PG 12  
 **Columns**: 405–571  
-
 [405] {#pg.12.405}
 
 

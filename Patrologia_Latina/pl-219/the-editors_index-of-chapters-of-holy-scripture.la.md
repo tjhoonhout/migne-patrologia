@@ -1,25 +1,24 @@
 ---
-id: pl.219.3973
-sigla: pl.219.index-of-chapters-of-holy-scripture
+id: pl.219.3973.la
+work: pl.219.3973
 title: "Index of chapters of Holy Scripture"
-work: "Index of chapters of Holy Scripture"
 creator: "The Editors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 219"
-columns: "219–0122"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 219"
+columns: "219–122"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3973.xml)"
 status: current
-anchors: "sigla.reference — {#pl.219.colN}"
+anchors: "migne-column — {#pl.219.colN}"
 ---
 
 # Index of chapters of Holy Scripture
 
 **Author**: The Editors  
 **Series**: PL 219  
-**Columns**: 219–0122  
-
+**Columns**: 219–122  
 [219] {#pl.219.219}
 Index capitum Sacrae Scripturae
 XLIV. INDEX SACRAE SCRIPTURAE CAPITUM ET LOCORUM NOTABILIUM QUAE COMMENTARIIS ET EXPLANATIONIBUS SS. PATRES ELUCIDARUNT, ORDINE LIBRORUM CANONICO SIMUL AC INTERPRETUM CHRONOLOGICO DISPOSITUS.
@@ -31,14 +30,14 @@ CAP. I.--Victorinus, VIII, 999 .--S. Ambrosius, XIV, 123 .--S. Augustinus, XXXII
 ### EXODUS.
 
 
-[0114] {#pl.219.0114}
+[114] {#pl.219.114}
 EXODUS.
 CAP. I-XV.--Zeno Veron., XI, 509 . CAP. III.--S. Augustinus, XXXVIII, 59 . CAP. VI--S. Augustinus, XXXIX, 1781 . CAP. VII.--S. Augustinus, XXXVIII, 67 . CAP. XII.--S. Gaudentius, XX, 843 , 912 .--Radulphus Ardens, CLV, 1842 . CAP. XV.--S. Augustinus, XXXIX, 1634 --Godefridus abbas, CLXXIV, 258 .--Gerhohus, CXCIV, 1017 .--Petrus Cellensis, CCII, 1047 . CAP. XVI.--Godefridus abbas, CLXXIV, 645 . CAP. XXV.--Ven. Beda, XCI, 393 .
 
 ### LEVITICUS.
 
 
-[0115] {#pl.219.0115}
+[115] {#pl.219.115}
 LEVITICUS.
 CAP. IV.--Berengosus abbas, CLX, 1023 .
 
@@ -85,7 +84,7 @@ CAP. III.--Godefridus abbas, CLXXIV, 758 . CAP. IV.--Godefridus abbas, CLXXIV, 3
 ### LIBER ECCLESIASTICI.
 
 
-[0116] {#pl.219.0116}
+[116] {#pl.219.116}
 LIBER ECCLESIASTICI.
 CAP. XXI.--Godefridus abbas, CLXXIV, 979 . CAP. XXIV.--Haymo, CXVIII, 765 .--Radulphus Ardens, CLV, 1421 .--Anselmus Cantuar., CLIX, 585 .
 
@@ -128,7 +127,7 @@ CAP. IV.--Maximus Taurin., LVII, 561 .--S. Gregorius Magnus, LXXVI, 1092 , 1134 
 ### EVANGELIUM SECUNDUM MARCUM.
 
 
-[0118] {#pl.219.0118}
+[118] {#pl.219.118}
 EVANGELIUM SECUNDUM MARCUM.
 CAP. I.--Radulphus Ardens, CLV, 1671 .--Wernerus abbas, CLVII, 729 . CAP. III. V.--S. Petrus Chrysolog., LII, 289 , 292 . CAP. VI.--Radulphus Ardens, CLV, 1435 .--S. Bruno Astens., CLXV, 780 .--Godefridus abbas, CLXXIV, 993 . CAP. VII.--Ven. Beda, XCIV, 234 , 290 .--Haymo, CXVIII, 664 .--Radulphus Ardens, CLV 2036 .--Wernerus abbas, CLVII, 1107 . CAP. VIII.--S. Augustinus, XXXVIII, 581 .--S. Petrus Chrysolog., LII, 663 .--Haymo, CXVIII, 634 .--Wernerus abbas, CLVII, 1061 .--S Bruno Astens., CLXV, 824 .--Godefridus abbas, CLXXIV, 494 . CAP. IX.--S. Petrus Chrysolog., LII, 342 , 344 .--Haymo, CXVIII, 693 . CAP. XIII.--Godefridus abbas, CLXXIV, 724 . CAP. XIV.--Ven. Beda, XCIV, 22 , 389 .--Smaragdus, CII, 169 .--Haymo, CXVIII, 392 . CAP. XV.--Ernaldus abbas, CLXXXIX, 1681 . CAP. XVI.--S. Gregorius Magnus, LXXVI, 1169 , 1213 .--Ven. Beda, XCIV, 429 .--Haymo, CXVIII, 445 , 542 .--Radulphus Ardens, CLV, 1852 , 1922 .--Wernerus abbas, CLVII, 915 , 969 .--Godefridus abbas, CLXXIV, 795 , 864 .
 
@@ -139,14 +138,14 @@ CAP. V.--S. Ambrosius, XVI, 297 .--Maximus Taurin., CAP. I.--S. Augustinus, XXXV
 ### EVANGELIUM SECUNDUM JOANNEM.
 
 
-[0120] {#pl.219.0120}
+[120] {#pl.219.120}
 EVANGELIUM SECUNDUM JOANNEM.
 CAP. XIII.--Ven. Beda, XCIV, 130 .--Smaragdus, CAP. I.--S. Ambrosius, XVI, 821 .--S. Augustinus, XXXVIII, 24, 661 - 680 ; XLII, 559 , 1114.--S. Paulinus Nolan., LXI, 250 .--S. Gregorius Magnus, LXXVI, 1099 .--Ven. Beda, XCIV, 26 , 38 , 89 , 256 , 261 .--Smaragdus, CII, 31 .--Haymo, CXVIII, 41 , 54 , 115 .--Joannes Scotus, CXXII, 283 .--Radulphus Ardens, CLV, 1707 .--Wernerus abbas, CLVII, 757 .--S. Bruno Astens., CLXV, 841 .--S. Martinus Legion., CCVIII, 83 .--Innocentius III, CCXVII, 451 . CAP. II.--S. Augustinus, XLVII, 1144 .--Ven. Beda, XCIV, 68 , 114 , 512 .--Paulus Winfridus, XCV, 1282 .--Smaragdus, CII, 84 , 155 .--Haymo, CXVIII, 126 , 294 .--Wernerus abbas, CLVII, 819 .--Godefridus abbas, CLXXIV, 108 --S. Bernardus, CLXXXIII, 1153 .--Isaacus de Stella. CXCIV, 1723 .--Innocentius III, CCXVII, 333 . CAP. III.--Ven. Beda. XCIV, 197 .--Smaragdus, CII, 339 .--Haymo, CXVIII, 578 .--Radulphus Ardens, CLV, 1949 .--Wernerus abbas, CLVII, 989 , 993 .--Godefridus abbas, CLXXIV, 379 . CAP. IV.--S. Gregorius Magnus, LXXVI, 1210 .--Paulus Winfridus, XCV, 1272 , 1438 .--Smaragdus, CII, 141 .--Haymo, CXVIII, 273 , 726 .--Radulphus Ardens, CLV, 2102 .--Wernerus abbas, CLVII, 1197 .--Anselmus Cantuar., CLIX, 664 --S. Bruno Astens., CLXV, 835 .--Godefridus abbas, CLXXIV, 82 , 224 , 617 . CAP. V.--S. Augustinus, XXXVIII, 686 - 725 .--Ven. Beda, XCIV, 83 .--Paulus Winfridus, XCV, 1228 .--Haymo, CXVIII, 217 , 240 , 309 .--Radulphus Ardens, CLV, 1486 .--Godefridus abbas, CLXXIV, 182 .--S. Bernardus, CLXXXIII, 291 . CAP. VI.--S. Augustinus, XXXVIII, 729 , 734 .--Ven. Beda, XCIV, 154 .--Paulus Vinfridus, XCV, 1453 .--Smaragdus, CII, 151 . Haymo, CXVIII, 284 , 348 , 569 .--Radulphus Ardens, CLV, 1691 , 1815 .--Wernerus abbas, XCLVII, 887, 1213 .--Godefridus abbas, CLXXIV, 235 , 625 . CAP. VII.--Paulus Winfridus, XCV, 1241 , 1287 , 1311 .--Haymo, CXVIII, 211 , 299 , 336 .--Radulphus Ardens, CLV, 1911 . CAP. VIII.--S. Gregorius Magnus, LXXVI, 1149 .--Ven. Beda, XCIV, 106 --Paulus Winfridus, XCV, 1223 , 1279 .--Smaragdus, CII, 167 .--Haymo, CXVIII, 232 , 282 , 322 , 327 .--Wernerus abbas, CLVII, 895 .--Godefridus abbas, CLXXIV, 244 .--S. Bernardus, CLXXXIII, 392 . CAP. IX.--S Augustinus, XXXVIII, 746 , 750 .--Paulus Winfridus, XCV, 1293 .--Smaragdus, CII, 159 .--Haymo, CXVIII, 305 . CAP. X.--S. Augustinus, XXXVIII, 750 , 763 , 769 .--S. Gregorius Magnus, LXXVI, 1127 .--Ven. Beda, XCIV, 243 --Paulus Winfridus, XCV, 1314 .--Haymo, CXVIII, 342 , 499 , 546 .--Wernerus abbas, CLVII, 939 , 991 .--Anselmus Cantuar., CLIX, 670 .--S. Bruno Astens., CLXV, 810 .--Godefridus abbas, CLXXIV, 318 .--Innocentius III, CCXVII, 405 CAP. XI.--S. Augustinus, XXXIX. 1927 , 1929 .--Paulus Winfridus, XCV, 1299 , 1317 .--Smaragdus, CII, 161 .--Haymo, CXVIII, 315 . CAP. XII.--Ven. Beda, XCIV, 125 .--Haymo, CXVIII, 381 .--Radulphus Ardens, CLV, 1447 , 1526 .--Wernerus, CLVII, 907 .--S. Bruno Astens., CLXV, 838 .--Godefridus abbas, CLXXIV, 950 , 1030 . CII, 202 .--Haymo, 420 .--Radulphus Ardens, CLV, 1838 .--Godefridus abbas, CLXXIV, 352 , 780 .--Ogerius, CLXXXIV, 879 . CAP. XIV.--S. Gregorius Magnus, LXXVI, 1220 .--V. Beda, XCIV, 189 .--Haymo, CXVIII, 556 .--Radulphus Ardens, CLV, 1364 , 1940 .--Wernerus abbas, CLVII, 979 .--Godefridus abbas, CLXXIV, 891 . CAP. XV.--S. Gregorius Magnus, LXXVI, 1204 --Ven. Beda, XCIV, 181 .--Paulus Winfridus, XCV, 1358 .--Haymo, CXVIII, 550 .--Radulphus Ardens, CLV, 1494 , 1501 , 1888 , 1932 .--Wernerus abbas, CLVII, 975 .--Godefridus abbas, CLXXIV, 364 , 830 . CAP. XVI.--S. Augustinus, XXXVIII, 784 - 790 .--Ven. Beda, XCIV, 158 .--Haymo, CXVIII, 508 , 522 .--Radulphus Ardens, CLV, 1880 , 1894 .--Wernerus abbas, CLVII, 945 , 947 , 955 .--Godefridus abbas, CLXXIV, 327 , 355 CAP. XVII.--Haymo, CXVIII, 536 .--Godefridus abbas, CLXXIV, 861 . CAP. XVIII.--Ven. Beda, XCIV, 389 .--Haymo, CXVIII, 426 .--Godefridus abbas, CLXXIV, 788 . CAP. XX.--S. Augustinus, XXXVIII, 1143 , 1147 - 1156 .--S. Gregorius Magnus, LXXVI, 1174 , 1188 , 1197 .--Paulus Winfridus, XCV, 1322 .--Haymo, CXVIII, 478 , 484 , 489 .--Radulphus Ardens, CLV, 1864 , 1873 .--Wernerus abbas, CLVII, 933 .--Godefridus abbas, CLXXIV, 308 , 823 . CAP. XXI.--S. Augustinus, XXXVIII, 1158 - 1179 .--S. Gregorius Magnus, LXXVI, 1183 .--Ven. Beda. XCIV, 44 , 214 .--Smaragdus, CII, 242 , 279 .--Haymo, CXVIII, 70 , 473 .--S. Bruno Astens., CLXV, 761 .--Godefridus abbas, CLXXIV, 670 , 815 , 902 .--Innocentius III, CCXVII, 642 .
 
 ### ACTUS APOSTOLORUM.
 
 
-[0121] {#pl.219.0121}
+[121] {#pl.219.121}
 ACTUS APOSTOLORUM.
 CAP. I.--Smaragdus, CII, 307 . CAP. II.--Radulphus Ardens, CLV, 1935 . CAP. VI.--Radulphus Ardens, CLV, 1308 . CAP. VII.--Adamus Praemonstrat, CXCVIII, 273 . CAP. VIII.--Smaragdus, CII, 250 . CAP. IX.--Smaragdus, CII, 395 . CAP. X.--S. Augustinus, XXXVIII, 800 . CAP. XII.--Smaragdus, CII, 389 . CAP. XVII.--S. Augustinus, XXXVIII, 807 . CAP. XIX.--Godefridus abbas, CLXXIV, 876 .
 
@@ -165,7 +164,7 @@ CAPP. II, III.--Radulphus Ardens, CLV, 1765 , 2033 . CAP. VI.--Radulphus Ardens,
 ### EPISTOLA AD GALATAS.
 
 
-[0122] {#pl.219.0122}
+[122] {#pl.219.122}
 EPISTOLA AD GALATAS.
 CAP. I.--Smaragdus, CII, 392 .--Radulphus Ardens, CLV, 1392 . CAP. III.--Radulphus Ardens, CLV, 2039 . CAP. IV.--Radulphus Ardens, CLV, 1811 . CAP. V.--Cassianus, XLIX, 591 .--Radulphus Ardens, CLV, 1369 , 2046 , 2056 . CAP. VII.--S. Augustinus, XLVI, 983 .
 

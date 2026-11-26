@@ -1,17 +1,17 @@
 ---
-id: pl.137.5860
-sigla: pl.137.poem-on-the-origins-of-the-abbey-of-gandersheim
+id: pl.137.5860.la
+work: pl.137.5860
 title: "Poem on the Origins of the Abbey of Gandersheim"
-work: "Poem on the Origins of the Abbey of Gandersheim"
 creator: "Hrotsvitha of Gandersheim"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 137"
+authority-type: father
+edition: "PL 137"
 columns: "137"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5860.xml)"
 status: current
-anchors: "sigla.reference — {#pl.137.colN}"
+anchors: "migne-column — {#pl.137.colN}"
 ---
 
 # Poem on the Origins of the Abbey of Gandersheim
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.137.colN}"
 **Author**: Hrotsvitha of Gandersheim  
 **Series**: PL 137  
 **Columns**: 137  
-
 [137] {#pl.137.137}
 Carmen de primordiis coenobii Gardersheimensis
 CARMEN DE PRIMORDIIS COENOBII GARDERSEIMES S.

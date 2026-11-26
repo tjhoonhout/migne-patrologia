@@ -1,17 +1,17 @@
 ---
-id: pl.127.398
-sigla: pl.127.history-of-the-lives-of-the-roman-pontiffs
+id: pl.127.398.la
+work: pl.127.398
 title: "History of the Lives of the Roman Pontiffs"
-work: "History of the Lives of the Roman Pontiffs"
 creator: "Anastasius the Librarian"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 127"
+authority-type: father
+edition: "PL 127"
 columns: "127–1525"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/398.xml)"
 status: current
-anchors: "sigla.reference — {#pl.127.colN}"
+anchors: "migne-column — {#pl.127.colN}"
 ---
 
 # History of the Lives of the Roman Pontiffs
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.127.colN}"
 **Author**: Anastasius the Librarian  
 **Series**: PL 127  
 **Columns**: 127–1525  
-
 [127] {#pl.127.127}
 Historia de vitis pontificum Romanorum
 ANASTASII ABBATIS ET ECCLESIAE ROMANAE PRESBYTERI ET BIBLIOTHECARII HISTORIA DE VITIS ROMANORUM PONTIFICUM. ( Auctor hujus Libri Pontificalis fere omnia sua mutuatur ab auctore secundi Catalogi (Reginae Suev. et Colb.) quod indicamus in textu charactere Italico; illa vero quae charactere Romano excusa sunt, aliunde auctor desumpsit; ut quae habet de martyrio apostolorum anno 38 post Christi mortem et de ordinationibus a Petro et Lino peractis. (EDIT. PATROL. ex notis a Schelestr. )(In notulis ex margine editionis Fabrotti collectis, * indicat codicem Velseri collatum cum Vaticano; B, lectiones ex codd. card. Baronii; B, ex ejusdem cardinalis sententia; C, ex Conciliis editis per Surium.)

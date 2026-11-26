@@ -1,17 +1,17 @@
 ---
-id: pl.158.848
-sigla: pl.158.poem-in-praise-of-st-anselm
+id: pl.158.848.la
+work: pl.158.848
 title: "Poem in Praise of St. Anselm"
-work: "Poem in Praise of St. Anselm"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 158"
+authority-type: father
+edition: "PL 158"
 columns: "158"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/848.xml)"
 status: current
-anchors: "sigla.reference — {#pl.158.colN}"
+anchors: "migne-column — {#pl.158.colN}"
 ---
 
 # Poem in Praise of St. Anselm
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.158.colN}"
 **Author**: Uncertain author  
 **Series**: PL 158  
 **Columns**: 158  
-
 [158] {#pl.158.158}
 Carmen in laudem S. Anselmi
 CARMEN IN LAUDEM S. ANSELMI.

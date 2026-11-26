@@ -1,17 +1,17 @@
 ---
-id: pl.090.2144
-sigla: pl.90.on-arithmetic-propositions
+id: pl.090.2144.la
+work: pl.090.2144
 title: "On Arithmetic Propositions"
-work: "On Arithmetic Propositions"
 creator: "Uncertain author (Bede?)"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 90"
+authority-type: father
+edition: "PL 90"
 columns: "90"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2144.xml)"
 status: current
-anchors: "sigla.reference — {#pl.90.colN}"
+anchors: "migne-column — {#pl.90.colN}"
 ---
 
 # On Arithmetic Propositions
@@ -19,52 +19,51 @@ anchors: "sigla.reference — {#pl.90.colN}"
 **Author**: Uncertain author (Bede?)  
 **Series**: PL 90  
 **Columns**: 90  
-
 [90] {#pl.90.90}
 De arithmeticis propositionibus
 DE ARITHMETICIS PROPOSITIONIBUS.
 Divinatio numeri ab aliquo in animo concepti.
 
 
-[0665A] {#pl.90.0665a}
+[665A] {#pl.90.665a}
 Quomodo numerus a quolibet animo conceptus, quis sit, possit agnosci. Assumatur numerus quilibet ac triplicetur. Triplicatus, dividatur in duas partes, et si ambae aequales exstiterint, qualem volueris absque ulla differentia iterum triplicabis. Quod si inaequales fuerint, quae major fuerit triplicetur. Quotiesque in ea postquam triplicata fuerit 9 inveniri possint, considerentur. Quia quoties 9 habuerit, toties 2 sumendi sunt. Observandum est autem ut possint postquam numerus triplicatur et divisus est, iterumque medietas fuerit triplicata, et de novenario fuerit interrogatum, hoc etiam adjungatur, si aliquid supra unum vel duos vel quot fuerint novenarius remansisset. Quia si aliquid remansisset, septem fuerunt; et de his unus sumendus est, hisque in summam redactis pronuntiandus numerus, qui primus fuerat mente conceptus: verbi gratia, si duo fuerint animo concepti, cum triplicabuntur, 6 faciunt; 6 divisi in 3 et 3 resolvuntur, 3 vero triplicati, 9 tantum efficiunt, nec remanet aliquid. Ergo 2 fuerunt qui primi mente comprehensi sunt. Et ideo in omni hujus supputationis ratione, novenarius duos semper significat, et senarius unum. Sciendumque quod omnis impar numerus qui assumptus fuerit et ordine quo praedictum est triplicatus atque divisus, in senarium terminatur. Par vero numerus in novenarium, quia unitas secundum supradictum modum triplicata atque divisa, senarium procreat. Binarius vero numerus simili modo triplicatus atque divisus, novenarium. Quia hi duo numeri idem unus et duo, paritatis et imparitatis dicuntur esse principia.
 
 
-[0665B] {#pl.90.0665b}
+[665B] {#pl.90.665b}
 Item aliter.
 
 
-[0665C] {#pl.90.0665c}
+[665C] {#pl.90.665c}
 Assumitur numerus quilibet ac triplicatur: triplicetur, dividatur in duas partes, et tunc ille qui numerum mente concepit, interrogetur si ipsius numeri sit aequa divisio; quod si pares ambas esse partes responderit, nihil sumatur; si autem impares esse dixerit, unum sumatur in hac prima divisione ad memoriam divinantis. Atque iterum una pars divisionis quando ambae aequales fuerint, absque differentia triplicetur. Si vero impares fuerint, major pars triplicanda est, atque dividenda, sicut superius, in duas partes. Iterumque interrogandum si aequalis aut inaequalis sit facta divisio. Et si aequalis quidem facta est, nihil sumendum est. Si autem inaequalis, duo sumendi sunt in secunda divisione. Et si in medietate divisionis aequalis fuit, absque ulla partium differentia, qui novenarii contineantur, interrogandum. Quod si inaequalis fuit, in majori parte quaerendum est; quotquot novenarii in ea inveniuntur, tot quaternos divinator sumere debet, ut, verbi gratia, si sex fuerint mente concepti, cum triplicati fuerint, 18 faciunt; 18 divisi in 9 et 9 partiuntur. Et quia aequalis est divisio, nihil ibi sumendum est. Novem iterum quae est medietas hujus divisionis, triplicati faciunt 27; 27 divisi in 13 et 14 resolvuntur; et quia ista est secunda divisio et inaequa, duo sumendi sunt, cum in majori parte ipsius divisionis, hoc est in 14, quaerendum est quoties 9 possint inveniri, 14 semel 9 sunt, de his 9 4 a divinante colligendi sunt, qui duobus qui in secunda divisione collecti sunt adjuncti, 6 faciunt: senarius ergo numerus primus mente comprehensus est. Et hoc in hac oratione notandum est, quod si ambae divisiones paritati responderint, nihil ex his sumendum est; si secunda, duo sumendi sunt, novenarius vero quaternarii significationem continet. Quod ideo in hac supputatione aliter quam in superiori accidere videtur: haec bis triplicatur et bis dividitur, illa vero bis triplicatur et semel dividitur; quapropter in hac novenarius quaternarium, nulla vero binarium significat.
 
 
-[0666A] {#pl.90.0666a}
+[666A] {#pl.90.666a}
 Item aliter.
 Quomodo divinandum sit qua feria septimanae quilibet homo quamlibet rem fecisset. Quicunque numerum cujusque feriae nomen continentem animo conceperit, primo debet duplicare, deinde illi numero duplicato quinque adjungere, ipsamque summam quae de his collecta est quinquies multiplicare, deinde totum decies ducere, postea ex toto 250 tollere, et hoc quod remanet pro feriae numero tenere: ut, verbi gratia, si de prima feria ratio habeatur, unum duplicetur, fiunt 2; his 5 adjungantur, fiunt 7; qui 7 quinquies multiplicati fiunt 35; qui 35 decies ducti fiunt 350; de quibus si 250 de totius summae collectione auferantur, et quot centenarii remanserunt diligenter consideretur, quia, sicut praedictum est, semel centeni primam feriam significant: bis centeni, secundam; ter centeni, tertiam; quater centeni, quartam; quinquies centeni, quintam: sexies centeni, sextam; septies centeni, septimam. Item si de secunda feria ratio habeatur, 2 duplicentur, fiunt 4. His 5 adjungantur, fiunt 9. Qui 9 quinquies multiplicati, 45; decies ducti, fiunt 450; de his tolle 250, remanent 200, qui secundam feriam significant. Si de tertia feria ratio habeatur, 3 duplicentur, fiunt 6; his 5 adjungantur, fiunt 11; qui 11 quinquies multiplicati, 55; qui 55 decies ducti, fiunt 550; de his tolle 250, remanent 300, qui tertiam feriam significant. Si de quarta feria ratio quaeritur, 4 duplicentur, fiunt 8; his 7 adjungantur, fiunt 15, qui 15 quinquies multiplicati fiunt 75, qui 75 decies ducti fiunt 750; de his tolle 250, remanent 500, qui quintam feriam significant. Si de sexta feria ratio inquiritur, 6 duplicentur, fiunt 12; his 5 adjungantur, fiunt 17; qui 17 quinquies multiplicati fiunt 85; qui 85 decies ducti fiunt 850, de his tolle 250, remanent 600, qui sextam feriam significent. Si de septima feria ratio inquiritur, 7 duplicentur, fiunt 14; his 5 adjungantur, fiunt 19: qui 19 quinquies multiplicati fiunt 95, qui 95 decies ducti fiunt 950; de his tolle 250, remanent 700, qui septimam feriam significant. Si huic numero animum tuum diligenter commendaveris, omnes ferias absque errore explorare poteris.
 
 
-[0666C] {#pl.90.0666c}
+[666C] {#pl.90.666c}
 Item aliud argumentum.
 Verum cum vero facit verum. Minus cum vero facit verum. Verum cum minus facit minus. Minus cum minus facit minus. Verum essentiam minus nihil significat. Pone summam numeri, quam volueris, in veri, hoc est essentiae nomine, et pone aliam summam cujus volueris numeri ad adverbium quod minus dicitur, nomine quod nihilum significare dixi, et confer illas duas summas. Quae major fuerit, vincit minorem, et consumit eam juxta magnitudinem quantitatis suae: ut, verbi gratia, si jungantur duae summae numerorum, unaque veri nomine, id est essentiae appellata sit, ut sunt 7, alia quae minus adverbii nomine vocetur, ut sunt 3; hae duae summae numero sibi collatae, hoc est essentis et non essentis, quia major est summa veri quam illius quae dicitur minus: sicut plus sunt 7 quam 3 minus, si non majori parte quam vincere potest hoc 4, valet enim 3 minus, et 7 remanent 4, similiter si jungantur 3 veri nomine, et 7 minus, quia major est nihili quam essentiae summa, vincit septenarius non existens ternarium subsistentem, et consumit eum sua non essentia, et remanent de ipso sibi 4 numeri non existentes; et hoc est quod dicitur, junge 3 et 7 minus, faciunt 4 minus. Si autem 3 non existentes simul et 7 similiter non existentes numeri, ut sunt 7 et 3 veri, id est existentem numerum efficiunt, hoc est denarium. Sic duo non existentes numerorum summae denominatae, ut sunt 3 minus et 7 minus, 10 minus faciunt, valet enim verum efficere, et minus non efficere; junge 3 minus et 7, fiunt 10; iterum junge 3 minus et 7, fiunt 4; junge 3 et 7 minus, junge 3 minus et 7 minus, fiunt 10 minus.
 
 ### INCIPIUNT ALIAE PROPOSITIONES AD ACUENDOS JUVENES.
 
 
-[0668A] {#pl.90.0668a}
+[668A] {#pl.90.668a}
 INCIPIUNT ALIAE PROPOSITIONES AD ACUENDOS JUVENES.
 
 
-[0667] {#pl.90.0667}
+[667] {#pl.90.667}
 Et primo de limace.
 
 
-[0667A] {#pl.90.0667a}
+[667A] {#pl.90.667a}
 Limax fuit ab hirundine invitatus ad prandium infra leucam unam, in die autem non potuit plus quam unam unciam pedis ambulare. Dicat qui velit in quot annos vel dies ad idem prandium ipse limax perambulavit.
 De homine et aliis hominibus in via sibi obviantibus.
 Quidam vir ambulans per viam, vidit sibi alios homines obviantes, et dixit eis: Utinam fuissetis alii tantum quanti estis, et medietas medietatis, et rursus de medietate medietas, tunc una mecum centum fuissetis. Dicat qui vult quot primis ab illo visi fuerunt.
 
 
-[0667B] {#pl.90.0667b}
+[667B] {#pl.90.667b}
 De duobus proficiscentibus visis ciconiis.
 Duo viri ambulantes per viam videntes ciconias, dixerunt inter se: Quot sunt? Qui conferentes numerum dixerunt, Si essent aliae tantae et etiam tantae et medietas tertii, adjectis duabus, centum fuissent. Dicat qui potest quantae fuerunt quae primis ab illis visae sunt.
 De homine et equis in campo pascentibus.
@@ -73,12 +72,12 @@ De emptore in denariis centum.
 Dixit quidam mercator: Volo de centum denariis centum porcos emere, sic tamen ut verres 10 denariis ematur, scrofa autem 5, duo vero porcelli 1 denario. Dicat qui intelligit quot verres, quot scrofae, quotve porcelli esse debeant, ut in neutris nec superabundet numerus, nec minuatur.
 
 
-[0667C] {#pl.90.0667c}
+[667C] {#pl.90.667c}
 De duobus habentibus negotiationem C sol. communes.
 Fuerunt duo negotiatores habentes centum solidos communes, quibus emerent porcos; emerunt autem in solidis 2 porcos 5, volentes eos saginare, atque iterum venundare, et in solidis lucrum facere. Cumque vidissent tempus non esse ad saginandos porcos, et ipsi eos non valuissent tempore hiemali pascere, tentavere venundando si potuissent lucrum facere, sed non potuerunt, quia non valebant eos amplius venundare, nisi ut empti fuerant, id est ut de 5 porcis 2 solidos acciperent; cum hoc conspexissent, dixerunt ad invicem: Dividamus eos; dividentes autem et vendentes sicut emerant, fecerunt lucrum. Dicat qui valet, in primis quot porci fuerunt et dividat ac vendat, et lucrum faciat, quod facere de simul venditis non valuit libras 30.
 
 
-[0667D] {#pl.90.0667d}
+[667D] {#pl.90.667d}
 De disco.
 Est discus qui pensat libras 30, sive solidos 600, habens in se aurum, argentum, aurichalcum et stannum: quantum habet auri, ter tantum habet argenti: quantum habet argenti, ter tantum aurichalci: quantum aurichalci, ter tantum stanni. Dicat qui potest quantum unaquaeque species penset.
 De cupa.
@@ -86,13 +85,13 @@ Est cupa una quae centum metretas impletur capientibus singulis modia tria, habe
 De sago.
 
 
-[0668A] {#pl.90.0668a}
+[668A] {#pl.90.668a.2}
 Habeo sagum habentem in longitudine cubitos 100 et in longitudine 80; volo exinde per portiones sagulos facere, ita ut unaquaeque portio habeat in longitudine cubitos 5 et in latitudine cubitos 4. Dic ergo, sapiens, quot saguli exinde fieri possint.
 De linteamine.
 Habeo linteamen unum, longum cubitorum 60, latum cubitorum 60, volo exinde portiones facere, ita ut unaquaeque portio habeat in longitudine cubitos senos et in latitudine quaternos, ut sufficiat ad tunicam consuendam. Dicat qui vult quot tunicae exinde fieri possint.
 
 
-[0668B] {#pl.90.0668b}
+[668B] {#pl.90.668b}
 De duobus hominibus alter alterius sororem accipientibus.
 Si duo homines adinvicem alter alterius sororem in conjugium sumpserit, dic (rogo) qua propinquitate filii eorum sibi pertineant?
 De duobus hominibus alter alterius matrem accipientibus.
@@ -101,7 +100,7 @@ De patre et filio matrem et ejus filiam accipientibus.
 Si relictam vel viduam et filiam illius in conjugium ducant pater et filius, sic tamen ut filius accipiat matrem, et pater filiam; filii qui ex his fuerint procreati, dic (quaeso) quali cognatione subjungantur?
 
 
-[0668C] {#pl.90.0668c}
+[668C] {#pl.90.668c}
 De patrefamilias et tribus filiis ejus.
 Quidam paterfamilias moriens divisit in haereditate tribus filiis suis triginta ampullas vitreas, quarum decem fuerunt plenae oleo, aliae decem, dimidiae, tertiae decem, vacuae. Dividat qui potest oleum et ampullas, ut unicuique eorum de tribus filiis aequaliter obveniat, tam de vitreo quam de oleo.
 De rege et ejus exercitu in triginta villis collecto.
@@ -110,7 +109,7 @@ De bove.
 Bos qui tota die aratur, quot vestigia faciat in ultima riga?
 
 
-[0668D] {#pl.90.0668d}
+[668D] {#pl.90.668d}
 De homine.
 Quaero a te ut dicas mihi quot rigas homo factas habeat in agro suo, quando de utroque capite campi tres versuras factas habuerit.
 De duobus hominibus boves ducentibus.
@@ -119,7 +118,7 @@ De duobus fratribus singulas sorores habentibus.
 Tres igitur fratres erant, qui singulas sorores habebant, et fluvium transire debebant, erat enim unicuique illorum concupiscentia in sorore proximi sui; qui venientes ad fluvium, non invenerunt nisi parvam naviculam, in qua non poterant amplius nisi duo ex illis transire. Dicat qui potest qualiter fluvium transierunt, ut ne una quidem earum ex ipsis maculata sit.
 
 
-[0669A] {#pl.90.0669a}
+[669A] {#pl.90.669a}
 De lupo et capra et fasciculo cauli.
 Homo quidam debebat ultra fluvium transire lupum et fasciculum cauli et capram, et non potuit aliam navem invenire nisi quae duos tantum ex ipsis ferre valebat; praeceptum itaque ei fuerat ut omnia haec ultra omnino illaesa transiret. Dicat qui potest quomodo eos illaesos ultra transiret.
 De viro et muliere ponderantibus plaustri pondus onusti.
@@ -127,7 +126,7 @@ De viro et muliere, quorum uterque pondus habebat plaustri onusti, duos habentes
 De hiricis.
 
 
-[0669B] {#pl.90.0669b}
+[669B] {#pl.90.669b}
 De hiricis masculo et femina, habentibus duos natos, libram ponderantibus, fluvium transire volentibus.
 De campo et ovibus in eo locandis.
 Est campus qui habet in longitudine pedes ducentos, et in latitudine pedes centum: volo ibidem mittere oves, sic tamen ut unaquaeque ovis habeat in longitudine pedes quinque, et in lato quatuor. Dicat (rogo) qui valet quod omnes ibidem locari possint.
@@ -137,7 +136,7 @@ De campo quadrangulo.
 Est campus quadrangulus qui habet in uno latere perticas triginta, et in alio perticas triginta duas, et in fronte perticas triginta quatuor, et in altera fronte perticas triginta duas. Dicat qui potest quot aripenni in eo concludi debent.
 
 
-[0669C] {#pl.90.0669c}
+[669C] {#pl.90.669c}
 De campo triangulo.
 Est campus triangulus qui habet in uno latere perticas triginta, et in alio perticas triginta, et in fronte perticas novemdecim. Dicat qui potest quot aripennos concludere debet.
 De campo rotundo.
@@ -146,14 +145,14 @@ De campo et cane ac fuga leporis.
 Est campus qui habet in longitudine pedes centum quinquaginta; in uno capite stabat canis, et in altero lepus: promovit namque canis ille post leporem currere; ast ubi canis faciebat in uno saltu pedes novem, lepus transmittebat septem. Dicat qui velit quot pedes, quotve saltus vel canis persequendo vel lepus fugiendo, quoadusque comprehensus est, confecerint.
 
 
-[0669D] {#pl.90.0669d}
+[669D] {#pl.90.669d}
 De civitate quadrangula.
 Est civitas quadrangula quae habet in uno latere pedes mille centum, et in alio latere pedes mille, et in fronte pedes sexcentos, et in altera pedes sexcentos: volo ibidem tecta domorum ponere, sic ut habeat unaquaeque casa in longitudine pedes quadraginta, et in latitudine pedes triginta. Dicat qui velit quot casas capere valet.
 De civitate triangula.
 Est civitas triangula quae habet in uno latere pedes centum, et in alio centum, et in fronte pedes nonaginta: volo ut fiat ibi domorum constructio, sic tamen ut unaquaeque domus habeat in longitudine pedes viginti, et in latitudine pedes decem. Dicat quot domus capi debent.
 
 
-[0670A] {#pl.90.0670a}
+[670A] {#pl.90.670a}
 De civitate rotunda.
 Est civitas rotunda quae habet in circuitu pedum octo millia. Dicat qui potest quot domos capere debet, ita ut unaquaeque domus habeat in longitudine pedes triginta, et in latitudine pedes viginti.
 De basilica.
@@ -162,7 +161,7 @@ De cavana.
 Est cavana quae habet in longitudine pedes centum, et in latitudine pedes 64. Dicat qui velit quot cupas capere debet, ita tamen ut unaquaeque cupa habeat in longitudine pedes 7 et in lato pedes 4, et pervius unus habeat pedes 4, et unaquaeque cupa habeat pedes 7.
 
 
-[0670B] {#pl.90.0670b}
+[670B] {#pl.90.670b}
 De quodam patrefamilias.
 Quidam paterfamilias habuit familias 20, et jussit eis dare de annona modios 20; sic jussit ut viri accipiant modios ternos, et mulieres binos, et infantes singula semodia. Dicat qui potest quot viri, quot mulieres, quotve infantes fuerunt.
 Alia.
@@ -171,14 +170,14 @@ De obitu cujusdam patrisfamilias.
 Quidam paterfamilias moriens reliquit infantes, et in facultate sua solidorum 860, et uxorem praegnantem, qui jussit ut si ei masculus nasceretur, acciperet de omni massa uncias novem, et mater ipsius acciperet uncias tres; si autem filia nasceretur, acciperet quinque uncias, et mater ipsius acciperet etiam quinque uncias. Contigit autem ut geminos parturiret, id est puerum et puellam. Solvat ergo qui potest quantum accipit mater, vel quantum filius, quantumve filia.
 
 
-[0670C] {#pl.90.0670c}
+[670C] {#pl.90.670c}
 Alia.
 Quidam paterfamilias habuit familias 30; sic vero jussit ut viri acciperent modios ternos et mulieres binos, et infantes singula semodia. Solvat qui potest quot viri, quot mulieres, quotve infantes fuerunt.
 De salutatione cujusdam senis ad puerum.
 Quidam senior salutavit puerum, cui dixit: Vivas, fili, vivas (inquit) quantum vixisti, et aliud tantum, et ter tantum, addatque tibi Deus unum de annis meis, et impleas annos centum. Solvat qui potest quot annorum tunc tempore ipse puer erat.
 
 
-[0670D] {#pl.90.0670d}
+[670D] {#pl.90.670d}
 Alia.
 Quidam paterfamilias habuit familias 100, quibus praecepit dare de annona modios 100; eo vero tenore, ut viri acciperent modios ternos, et mulieres binos, et infantes singula semodia. Dicat ergo qui valet quot viri, quot mulieres, aut quot infantes fuerunt.
 De quodam aedificante domum.
@@ -186,7 +185,7 @@ Homo quidam volens aedificare domum, locavit artifices 6, ex quibus 5 magistri e
 1 De animalibus emptis.
 
 
-[0671A] {#pl.90.0671a}
+[671A] {#pl.90.671a}
 Voluit quidam emere animalia promiscua 100 de solidis 100, ita ut equus 3 solidis emeretur, bos vero in solidum 1, et 33 oves in solido 1. Dicat qui valet quot caballi, vel quot boves, quotve fuerunt oves.
 Alia.
 Quidam homo voluit de 100 solidis animalia promiscua emere 100 in Oriente; qui jussit famulo suo ut camelum in 5 solidos acciperet, asinum in solido 1 et 20 oves in solido 1 compararet. Dicat qui vult quot cameli, vel asini, sive oves, in negotio 100 solidorum fuerunt.
@@ -194,7 +193,7 @@ De homine et ovibus pascentibus.
 Quidam homo vidit de monte oves pascentes, et dixit: Utinam haberem tantum, et aliud tantum, et medietatem de medietate, et de hac medietate aliam idcirco medietatem, ego centesimus una cum ipsis meam ingrederer domum. Solvat qui potest quot oves vidit ibi pascentes.
 
 
-[0671B] {#pl.90.0671b}
+[671B] {#pl.90.671b}
 De sode et scrofa.
 Quidam paterfamilias stabilivit curtem novam quadrangulam, in qua posuit scrofam quae peperit porcellos 7 in media sode; quia una cum matre, quae octava est: pepererunt igitur unusquisque in omni angulo 7, et ipsa iterum in media sode cum omnibus generaliter peperit 7. Dicat qui vult cum matribus quot porci fuerunt.
 De scala cum centum gradibus.
@@ -203,7 +202,7 @@ De porcis.
 Homo quidam habuit 300 porcos, et jussit ut tot porci numero impari in tres dies, tres occiderentur. Similis est de 30 sententia. Dicat modo qui potest quot porci impares, sive de 300, sive de 30, in tres dies occidendi sunt: haec ratio indissolubilis ad increpandum composita est.
 
 
-[0671C] {#pl.90.0671c}
+[671C] {#pl.90.671c}
 De salutatione pueri ad patrem.
 Quidam puer salutavit patrem. Ave (inquit) pater. Cui pater, Valeas, fili, vivas quantum vixisti; quos annos geminatos triplicabis, et sume unum de annis meis, et habebis annos centum. Dicat qui valet quot annorum tunc ipse puer erat.
 De columba.
@@ -212,14 +211,14 @@ De sacculo.
 Quidam homo ambulans per viam invenit sacculum cum talentis duobus. Hoc quoque alii videntes dixerunt ei: Frater, da nobis portionem inventionis tuae; qui renuens noluit dare: ipsi vero irruentes diripuerunt sacculum, et tulit sibi quisque solidos 50. Dicat qui vult quot homines fuerunt.
 
 
-[0672A] {#pl.90.0672a}
+[672A] {#pl.90.672a}
 De episcopo.
 Quidam episcopus jussit panes 12 in clero dividi Praecepit enim sic ut singuli presbyteri binos acciperent panes, diaconi dimidium, lector quartam partem, ita tamen fiat ut clericorum et panum unus sit numerus. Dicat qui valet quot presbyteri, vel quot diaconi, quotve lectores esse debeant.
 De homine scholasticis obviante.
 Quidam homo obviavit scholariis, et dixit eis: Quanti estis in schola? Unus autem ex eis respondit dicens: Nolo hoc tibi dicere, tu numera nos bis, multiplica ter, tunc divide in quatuor partes, quarta pars nostrum, si me addis cum ipsis, centenarium explet numerum. Dicat qui vult quanti fuerunt qui pridem obviaverunt ambulanti per viam.
 
 
-[0672B] {#pl.90.0672b}
+[672B] {#pl.90.672b}
 De carpentariis.
 Septem carpentarii septenas rotas fecerunt. Dicat qui vult quot carra fecerunt.
 De vino in vasculis.
@@ -229,7 +228,7 @@ Quidam paterfamilias moriens divisit quatuor filiis suis quatuor vascula vini; i
 De camelo.
 
 
-[0672C] {#pl.90.0672c}
+[672C] {#pl.90.672c}
 Quidam paterfamilias habebat de una domo sua ad alteram domum leucas 30, et habens camelum qui debebat in tribus subjectionibus ex una domo sua ad alteram de annona fere modia 90, et in unaquaque leuca isdem camelus comedebat semper modium unum. Dicat qui valet quot modia residua fuerint.
 De dispensatore in monasterio.
 Quidam pater monasterii habuit 12 monachos, qui convocans dispensatorem domus suae dedit illi ova 204, jussitque ut singulis aequalem daret ex eis omnibus portionem; sic tamen jussit, ut inter 5 presbyteros daret ova 85, et inter 4 diaconos 68, et inter tres 51. Dicat, rogo, qui valet quot ova unicuique ipsorum in portione evenerunt, ita ut in nullo nec superabundet numerus, nec minuatur, sed omnes, ut supra diximus, aequalem in omnibus accipiant portionem.
@@ -238,37 +237,37 @@ Quidam pater monasterii habuit 12 monachos, qui convocans dispensatorem domus su
 PROPOSITIONUM SOLUTIONES
 
 
-[0671] {#pl.90.0671}
+[671] {#pl.90.671}
 De limace solutio.
 
 
-[0671C] {#pl.90.0671c}
+[671C] {#pl.90.671c.2}
 In leuca una sunt 1500 passus, 7500 pedes, 90 unciae; quot unciae, tot dies fuerunt, qui faciunt annos 246 et dies 210.
 
 
-[0671D] {#pl.90.0671d}
+[671D] {#pl.90.671d}
 De ciconiis.
 Qui primis ab illo visi sunt fuerunt 36, et hujus medietas medietatis sunt 18, et hujus numeri medietas sunt 9. Dic ergo sic, 72 et 18 fiunt 90; adde 9, fiunt 99; adde loquentem, et habebis 100.-- Alia, 28 et 28, et tertio sic, fiunt 84, et medietas tertiae fiunt 14; sunt in totum 98: adjectis duabus, 100 apparent.
 De equis.
 
 
-[0672C] {#pl.90.0672c}
+[672C] {#pl.90.672c.2}
 40 equi erant qui pascebantur, alii tantum fiunt 80; medietas hujus medietatis, id est 20, si addatur, fiunt 100.
 
 
-[0672D] {#pl.90.0672d}
+[672D] {#pl.90.672d}
 De centum denariis.
 Fac 9 scrofas et 1 verrem in 55 denariis, et 80 porcellos in 40, ecce porci 90; in 5 residuis denariis fac porcellos 10, et habebis centenarium in utrisque numerum.
 De communi negotio.
 In primis 250 porci erant, qui 100 solidis comparati (sicut supra dictum est) in 2 solidis, 5 porcos; quia sive quinquagies quines, sive quinquies 50 dixeris, 250 numerabis: quibus divisis, unus tulit 125, alter similiter 125; unus vendidit deteriores 3 semper in solido; alter vero meliores duos in solido. Sic evenit ut is qui deteriores vendidit, de 120 porcis 40 solidos est adeptus; qui vero meliores, 60 solidos est consecutus: quia de inferioribus 30 semper in 10 solidis, de melioribus autem 20 in 10 solidis sunt venundati; et remanserunt utrisque 5 porci, ex quibus ad lucrum 4 solidorum et 2 denarios facere potuerunt.
 
 
-[0673A] {#pl.90.0673a}
+[673A] {#pl.90.673a}
 De disco.
 Aurum pensat uncias 9, argentum pensat ter 9 uncias, id est libras 2 et uncias 3; aurichalcum pensat ter libras 2 et ter 3 uncias, id est libras 6 et uncias 9; stannum pensat ter libras 6 et ter 9 uncias, hoc est libras 20 et uncias 3. Et 9 unciae et 2 librae cum 3 unciis, et 6 librae cum 9 unciis, et 20 librae cum 3 unciis adunatae, 30 libras efficiunt. Item aliter ad solidum: aurum pensat solidos argenteos 15, argentum ter 15, id est 45; aurichalcum ter 45, id est 135; stannum ter 135, hoc est 405; junge 405, 135, et 45, et 15, et invenies solidos 600, quod sunt librae 30.
 
 
-[0673B] {#pl.90.0673b}
+[673B] {#pl.90.673b}
 De cuppa.
 Per primam fistulam 3600 sextarii cucurrerunt; per secundam, 1400; per tertiam, 1200.
 De sago.
@@ -277,15 +276,15 @@ De ampullis relictis.
 Tres igitur sunt filii et 30 ampullae, ampullarum autem quaedam 10 sunt plenae, et 10 mediae, et 10 vacuae. Duc ter decies, fiunt 30; unicuique filio veniunt 10 ampullae in portionem; divide autem per tertiam partem, hoc est da primo filio 10 semis ampullas; ac deinde da secundo 5 plenas et 5 vacuas; similiterque dabis tertio, et erit trium aequa germanorum divisio, tam in oleo quam et in vitro.
 
 
-[0673C] {#pl.90.0673c}
+[673C] {#pl.90.673c}
 De exercitu in 30 villis collecto. 2 4 8 16 32 64 128 256 512 1024 2048 In villa 1 fuerunt collecti milites4096 In villa 2 fuerunt collecti milites8192 In villa 3 fuerunt collecti milites16384 In villa 4 fuerunt collecti milites32768 In villa 5 fuerunt collecti milites65536 In villa 6 fuerunt collecti milites131072 In villa 7 fuerunt collecti milites262144 In villa 8 fuerunt collecti milites524288 In villa 9 fuerunt collecti milites1048576 In villa 10 fuerunt collecti milites2097152 In villa 11 fuerunt collecti milites4194214 In villa 12 fuerunt collecti milites8388428 In villa 13 fuerunt collecti milites16776856 In villa 14 fuerunt collecti milites33553712 In villa 15 fuerunt collecti milites67107424 In villa 16 fuerunt collecti milites134214848 In villa 17 fuerunt collecti milites268429696 In villa 18 fuerunt collecti milites536859392 In villa 19 fuerunt collecti milites1073718184
 
 
-[0673D] {#pl.90.0673d}
+[673D] {#pl.90.673d}
 De vestigiis boum.
 
 
-[0674A] {#pl.90.0674a}
+[674A] {#pl.90.674a}
 Nullum omnino bos vestigium in ultima riga facit, eo quod ipse praecedit aratrum, et hunc aratrum sequitur; quotquot enim hic praecedendo in exculta terra vestigia facit, tot ille subsequens excolendo resolvitur. Propterea illius omnino nullum reperitur, id est in ultima riga vestigium.
 De rigis quas facit homo.
 Ex uno capite campi tres, et ex altero, quae faciunt rigas versuras septem.
@@ -294,76 +293,76 @@ Prior qui dari sibi duos rogavit boves, habebat 4, at vero qui rogabatur habebat
 De sororibus.
 
 
-[0674B] {#pl.90.0674b}
+[674B] {#pl.90.674b}
 Primo omnium ego et soror mea introissemus in navim et transfretassemus ultra, transfretatoque fluvio dimisissem sororem de navi et reduxissem navim ad ripam: tunc vero introissent sorores duorum virorum, illorum videlicet qui ad littus remanserant; illis itaque feminis navi egressis, soror mea quae prima transierat, intraret ad me, navimque reduceret: illa egrediente foras, duo in navi fratres intrassent, ultraque venissent; tunc unus ex illis una cum sorore sua navim ingressus, ad nos transfretasset; ego et ille qui navigaverat, sorore mea remanente foris, ultra venissemus; nosque ad littora vectos, una ex illis duabus quaelibet mulieribus, ultra navim reduceret, soror aeque mea secum recepta, pariter ad nos ultra venissent: et ille cujus soror ultra remanserat navim ingressus, eam secum ultra reduceret. Tali igitur sicque sollicitante studio facta est navigatio, nullo fufcante inquinationis contagio.
 De lupo et capra.
 
 
-[0674C] {#pl.90.0674c}
+[674C] {#pl.90.674c}
 Simili namque tenore ducerem prius capram et dimitterem foris lupum et caulum; tunc deinde venirem, lupumque ultra transirem, lupoque foris misso, rursusque capram navi receptam ultra reducerem, capramque foras missam, caulum transveherem ultra, atque iterum remigassem, capramque assumptam ultra duxissem. Sicque faciente, facta erit remigatio salubris absque voragine lacerationis.
 De pondere plaustri.
 Eodem quoque ordine, ut superius, prius intrassent duo infantes, et transissent, unusque ex illis reduceret navim; tunc mater navim ingressa transisset, deinde filius ejus reduceret navim, qua transvecta, frater illius navim ingressus, ambo ultra transirent, rursumque filius qui ante transierat ingressus navim, eamque ad fratrem reduceret, jamque reductam ingrediantur ambo, et transeant: tali subremigante ingenio erit expleta navigatio, forsitan sine naufragio.
 
 
-[0674D] {#pl.90.0674d}
+[674D] {#pl.90.674d}
 Aliud.
 Similiter ut superius transissent prius duo infantes, et unus ex illis navim reduceret, in qua pater ingressus, ultra transisset. Et ille infans unus, qui prius cum fratre transierat, navim ad ripam educeret, in qua frater illius rursus ingressus, ambo ultra venissent; unusque ex illis foras egressus, et alter ad matrem reduceret navim, in qua videlicet navi mater ingressa ultra venissent; qua egrediente foras, filius ejus qui ante cum fratre transierat, navim rursus ingressus, eam ad fratrem ultra reduceret, in qua ambo ingressi ultra venissent, et fieret expleta salubris transvectio, nullo formidante mortis naufragio.
 De campo et ovibus.
 Ipse campus habet in longitudine pedes ducentos, et in latitudine pedes centum: duc bis quinquennos de ducentis, fiunt 40; ac deinde 100 divide per 4, quarta pars centenarii 25 sunt: sive ergo 40 vicies quinquies, sive 25 quadragies duxeris, millenarium implent numerum; tot ergo oves ibidem collocari possunt.
 
 
-[0675A] {#pl.90.0675a}
+[675A] {#pl.90.675a}
 De campo fastigioso.
 Longitudo hujus campi 100 perticis, et utriusque frontis latitudo 50, medietas vero 60 includitur; junge utriusque frontis numerum cum medietate, et fiunt 160. Ex ipsis assume 3 partem, id est 53, et multiplica centies, fiunt 5300; deinde in 12 aequas partes, et inveniuntur 351; item eosdem divide in 12 partes et reperiuntur 37; tot sunt in hujus aripenni numero.
 Aliud.
 Duae ejusdem campi longitudines faciunt 62; duc mediam de 62, fiunt 31; atque duae ejusdem campi latitudines junctae fiunt 66; duc vero mediam de 66, fiunt 33; duc namque trecies semel 33, fiunt 1020; divide per 12 partem bis, sicut superius, hoc est de 1020 duc 12, fiunt 85; rursusque 85 divide per 12, fiunt 7: sunt ergo in hoc aripenni numero 7.
 
 
-[0675B] {#pl.90.0675b}
+[675B] {#pl.90.675b}
 Aliud.
 Junge duas latitudines istius campi, fiunt 60, et duc mediam de 60, fiunt 30; et quia in fronte pedes 18 habet, duc mediam de 18, fiunt 9: duc vero novies 30, fiunt 270: fac exinde bis 12, id est divide 270 per 12 partem, fiunt 22 et semis; atque iterum 22 et semis per 12 partem divide, et fiunt 2, et remanent 4, quae est 3 pars 12. Sunt ergo aripenni in hoc numero 2 et 3 pars de aripenno 3; fit aripennis 1, et perticae 10 et dimidia.
 Aliud.
 Quarta quidem pars hujus campi, qui 400 includitur perticis, in 100 consistit; hos si per semetipsos multiplicaveris, id est si centies duxeris, fiunt 10000; hos in 12 partes dividere debes; et enim de 10000 duodecima est 833; quam cum item in 12 partitus fueris, invenies 69: tot enim aripennos hujusmodi campus includit.
 
 
-[0675C] {#pl.90.0675c}
+[675C] {#pl.90.675c}
 De campo, cane et lepore.
 Longitudo hujus campi habet pedes 150; duc mediam de 150, fiunt 75 canis vero faciebat in uno saltu pedes 9: quippe 75 novies ducti fiunt 675, tot pedes leporem persequendo canis cucurrit, quoadusque eum comprehendit dente tenaci: at vero quia lepus 7 pedes in uno faciebat saltu, duc ipsos 75 septies, fiunt 526: tot pedes lepus fugiendo peregit, donec consecutus fuit.
 De civitate quadrangula.
 Si fuerunt duae hujus civitatis longitudines junctae, faciunt 2100; similiter duae si fuerunt latitudines junctae, fiunt 1200: ergo duc mediam de 1200, fiunt 600; rursusque duc mediam de 2100, fiunt 1050, et quia unaquaeque domus habet in longo pedes 40 et in lato pedes 30, duc 40 partem de 1050, fiunt 26; atque iterum assume 30 de 600, fiunt 20: vicies ergo 26 ducti, fiunt 520; tot domus capiendae sunt. Duo igitur hujus civitatis latera juncta fiunt 200; atque duc mediam de 200; fiunt 100; sed quia in fronte habet pedes 90, duc mediam de 90, fiunt 45; et quia longitudo uniuscujusque domus habet pedes 20, latitudo ipsarum habet pedes 10, duc 20 partem de 100, fiunt 5, et pars 10 quadragenarii 4 sunt; duc igitur quinquies 4, fiunt 20: tot domos hujusmodi capienda est civitas.
 
 
-[0675D] {#pl.90.0675d}
+[675D] {#pl.90.675d}
 Aliud.
 In hujus civitatis ambitu 8000 pedum numerantur, qui sesquialtera proportione dividuntur in 4800 et in 3200 in illis autem longitudo domorum, in istis latitudo versatur; subtrahe itaque de utraque summa medietatem, et remanent de majori 2400, de minore vero 1600: hos igitur 1600 divide in vicenos, et invenies octoagies 20; rursumque major summa, id est 2400 in 30 partiti, octoagies triginta dinumerantur; duc octoagies 80, et fiunt 6400: tot in hujusmodi civitate domus secundum propositionem suprascriptam constitui possunt.
 
 
-[0676A] {#pl.90.0676a}
+[676A] {#pl.90.676a}
 De basilica.
 140 pedes longitudinis implent 126 laterculi, et 120 pedes latitudinis, 120 laterculi, quia unusquisque laterculus in latitudines pedis mensuram habet, multiplica itaque 120 vicies 126 in 1512 summa concrescit. Tot igitur in hujusmodi basilica laterculi pavimentum contingere possunt.
 De cavana.
 In 100 autem quaterdecies 7 numerantur, in 64 vero sedecies quaterni continentur; ex quibus 4 ad pervium deputantur, quod in longitudinem ipsius cavanae dicitur. Quia ergo in 60 quindecies quaterni sunt, et in 100 quaterdecies 7, duc quindecies 10, fiunt 210: tot cupae, juxta suprascriptam magnitudinem, in hujusmodi cavana contineri possunt.
 
 
-[0676B] {#pl.90.0676b}
+[676B] {#pl.90.676b}
 De patrefamilias.
 Duc semel ternos, fiunt 3, hoc est unus vir 3 modios accepit; similiter et quinquies bini fiunt 10, hoc est 5 mulieres acceperunt modios 10; duc vero septies binos, fiunt 14, hoc est 14 infantes acceperunt modios 7; junge ergo 1, et 5, et 14, fiunt 20; haec sunt familiae 20; ac deinde junge 3, et 7, et 10, fiunt 20, haec sunt modia 20: sunt ergo simul familiae 20 et modii 20.
 Aliud.
 Si duxeris ternos 3, fiunt 9, et si duxeris quinquies binos, fiunt 10; ac deinde duc vicies bis semis, fiunt 11, hoc est 3 viri acceperunt modios 9, et 5 mulieres acceperunt 10, et 22 infantes acceperunt modios 11; quod simul juncti 3, et 5, et 22, faciunt familiae 30; rursusque 9, et 11, et 10, simul juncti, faciunt modios 30; quot sunt simul familiae 30, et modii 30, tantum 36.
 
 
-[0676C] {#pl.90.0676c}
+[676C] {#pl.90.676c}
 Aliud.
 Duc sexies 3, fiunt 18, et duc vicies binos, fiunt 40; duc vero sexagies quaternos semis, fiunt 32, id est 6 viri acceperunt modios 18, et 20 mulieres acceperunt modios 40, et 64 infantes acceperunt modios 32, quod simul juncti, id est 6, et 20, et 64, familias 90 efficiunt; iterumque junge 18, et 60, et 32, fiunt 90, qui faciunt modios 90; quod simul juncti faciunt familias 90, et modios 90, tantum 37.
 Aliud.
 Undecim terni fiunt 33, et 15 bis ducti fiunt 30; duc vero octogies quatuor semis, fiunt 37, id est 11 viri acceperunt 17, quod simul juncti, id est 11, et 15, et 74, fiunt 100, quae sunt familiae 100; similiter junge 33, et 30, et 37, fiunt 100, qui sunt modii 100: his ergo simul junctis, habes familias 100 et modios 100.
 
 
-[0676D] {#pl.90.0676d}
+[676D] {#pl.90.676d}
 De animalibus emptis.
 Junge ergo 9 et 3, fiunt 12, 12 namque unciae libram faciunt; prorsus junge simul 7 et 5, faciunt iterum 12; ideoque bis 12 faciunt 24, 24 autem unciae faciunt 2 libras, id est solidos 40; deinde duc, quia fac, etc.
 Reliquae solutiones desiderantur: potest autem quisque ratione arithmetica propositiones illas solvere: ita ad exercendum ingenium omissa valebunt.
 
 
-[90] {#pl.90.90}
+[90] {#pl.90.90.2}
 This note is printed at the foot of column 671 but its callout letter, a, does not appear in the text. 2 Hic solvitur problema secundum de homine et aliis, etc. [EDIT.]

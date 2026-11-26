@@ -1,25 +1,24 @@
 ---
-id: pl.051.8349
-sigla: pl.51.admonition-on-the-chronicle-of-st-prosper
+id: pl.051.8349.la
+work: pl.051.8349
 title: "Admonition on the Chronicle of St. Prosper"
-work: "Admonition on the Chronicle of St. Prosper"
 creator: "Jacques Sirmond"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 51"
-columns: "51–0535"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 51"
+columns: "51–535"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/8349.xml)"
 status: current
-anchors: "sigla.reference — {#pl.51.colN}"
+anchors: "migne-column — {#pl.51.colN}"
 ---
 
 # Admonition on the Chronicle of St. Prosper
 
 **Author**: Jacques Sirmond  
 **Series**: PL 51  
-**Columns**: 51–0535  
-
+**Columns**: 51–535  
 [51] {#pl.51.51}
 Admonitio
 ADMONITIO IN CHRONICUM S. PROSPERI.
@@ -28,7 +27,7 @@ Paucorum illorum ex viris doctis quibus hoc opus alii quam Aquitano nostro assig
 Primus ordine temporis occurrit, eo attentius auscultandus, quod vel ex nomine Aquitani nostri popularem et conterraneum, ex studio et professione chronographum, seu temporum calculatorem, ex aevo coaetaneum se prodit; et ex gestis tandem ac necessitudinibus cum S. Prospero consuetudine ac familiaritate probabilissime conjunctum. Is est Victorius, vel Victorinus, qui ex Leonis pontificis jussione, cui erat a consiliis et epistolis Prosper, procurante Hilaro R. E. tum diacono, postea pontifice, Cyclum Paschalem indagatione cautissima concinnavit. Iste autem in praefatione ad Hilarum ita loquitur. Recensitis fidelibus historiis veterum, beati scilicet Eusebii Caesariensis . . . Chronicis, prologoque, ac proinde his quae a sanctae memoriae Hieronymo hisdem Chronicis sunt adjecta presbytero, per quem in Latinum quoque probantur translata sermonem; hisque etiam QUAE A SANCTO ET VENERABILI VIRO PROSPERO, usque ad consulatum Valentiniani Augusti VIII et Anthemii, constat fuisse suppleta, reperi a mundi principio ad diluvium . . . A cujus ( Nini ) tempore gestarum rerum publici scriptores esse coeperunt. Quapropter vir venerabilis praedictus Eusebius Chronicorum ab hinc exorsus est historiam, volens industriae suae fidem mundanorum quoque Annalium coaetaneo relatu perpendi, et professae veritatis etiam gentilium litteras testes sciscitari, contentus praeterita saecula sacris voluminibus explicari, aetates tantum summatim retro generationum ex prologi textii patefaciens, et operis plenitudine sub annorum recapitulatione pariter comprehendens. Cujus tenorem VIR VENERABILIS PROSPER secutus, hisdem Chronicis, haec eadem egregia brevitate composuit, ut eorum initium a mundi inchoaretur exordio. Haec Victorius Aquitanus, qui hoc in arduo opere non alios secutus esse declarat duces quam Eusebium, Hieronymum ac Prosperum, quem sanctum ac venerabilem, tum venerabilem virum appellat, qua vel simili nuncupatione designatur Aquitanus noster apud antiquos: ne quis alium a populari suo indigitare voluisse Victorium suspicetur . . .
 
 
-[0533] {#pl.51.0533}
+[533] {#pl.51.533}
 Victorio Aquitano Gennadium Massiliensem subjicimus, cujus assertioni quemadmodum auctoritatem confert aetate superior ille, ita et istius testimonium alter, post annos circiter quadraginta, virorum illustrium Catalogum curiose recensens robur conciliat: dum expresse Chronicorum auctorem Prosperum Aquitanum et Massiliensium adversarium determinat. Quod ne et ei fortuito elapsum esse dubitaretur, illud ipsum in duobus insignibus locis retractat. Namque non satis habens dum de Prospero loquitur cap. 84 eidem pro primo ingenii partu Chronicorum opus his verbis ascripsisse: Composuisse multa dicitur ex quibus ego CHRONICA nomine illius praetitulata legi, continentia a primi hominis conditione, juxta divinarum Scripturarum fidem, usque ad obitum Valentiniani Augusti, et captivitatem urbis Romae a Genserico Vandalorum rege factam: quasi, inquam, haec tradere, non satis illi fuisset, et posterorum dubitationes auguratus, eas antevertere sategisset, post duo capita, de Victorio jam laudato sermonem habens, haec ad illius mentem profert: Composuit Paschalem cursum indagatione cautissima, post quatuor priores qui composuerant; id est Hippolytum, Eusebium, Hieronymum ET PROSPERUM. Sed nec sic ista praetermittenda sunt. Dum enim audimus Gennadium asserentem Prosperi Chronica legisse continentia a primi hominis conditione, juxta divinarum Scripturarum fidem, et ea usque ad Valentiniani obitum perduxisse, in memoriam revocandum, fidem jam fecisse Victorium, quod Prosper Eusebii, pariter a mundi principio historiam suam, seu chronologicos calculos auspicantis, etc., tenorem secutus, hisdem Chronicis haec eadem egregia brevitate composuit, ut eorum initium a mundi inchoaretur exordio . . . et insuper ad Valentiniani Aug. consulatum haec continuavit. Quibus quidem ita mire invicem coeuntibus, nunc id nobis certum exploratumque est, Gennadio alia non fuisse suppeditata Chronica, quam ea quibus usus est ipse Victorius, eaque tandem verum, non ementitum auctorem praetulisse: quandoquidem illius operis, penes utrumque diligentissimum scriptorem par invenitur et una delineatio.
 Calculatori et historico succedat scriptor utroque studio commendandus, Cassiodorus senator: qui etsi solus per se tantam forte, quantam alii sibi non praerogaret auctoritatem; iis tamen ducibus ac fidejussoribus prae aliis posterioribus audiri debet: quod ipse Prosperi subpar, Gennadii lucubrationum peritus, et Chronici alterius concinnator, istius lucubrationes saepe saepius non tractare, resumereque non potuerit; ut etiam ex hac necessitate ejus partus internoscendi major illi potiorque facultas debuerit accedere. Is autem cap. 17 lib. de Inst. divin. litter. habet: Sanctus quoque Prosper CHRONICA ab Adam ad Genserici tempora et Romae depraedationem perduxit.
 Atque in istorum trium testimoniis sistere proponentibus, conspectui nostro quartus se exhibet; et ille tam nobilis ac reverendus, ut ejus assertionem, nec citra illius injuriam, nec citra jurium Prosperi nostrorumque imminutionem, praeteriri posse videatur. Et hic quidem alter est insignis calculator et historicus, Isidorus videlicet Hispalensis, in Boetica post Leandrum germanum sexto exeunte saeculo, episcopus; cujus hanc lib. VI Origin. c. 17 assertionem legimus: Paschalem cyclum Hippolytus episcopus temporibus Alexandri imperatoris primus conscripsit. Post quem probatissimi auctores Eusebius Caesariensis, Theophilus Alexandrinus, PROSPER quoque natione Aquitanus, atque Victorius; amplificatis ejusdem festivitatis rationibus, multiplices circulos ediderunt. Haec accuratus scriptor, qui sua aevique sui fide, eam quae praecedenti saeculo his Chronicis habebatur ultro adhibuit ac confirmavit: quin de aliis posterioribus in medium proferendis amplius solliciti simus. Nam et huic etiam praecedentes omisimus Victorem Tunnonensem in Africa episcopum, qui a consulatu XVIII Theodosii Junioris historiam persequi testatur, ubi Prosper reliquit (quod utique postremum ejus exemplar auctius non habuerit). Quem et Victorem Joannes abbas Biclariensis continuans a Justino juniore, ubi desierat alter, qui praeierant Eusebium, Hieronymum, nec non et PROSPERUM virum religiosum, atque victorem Tunnonensem initio operae laudare non omittit. Quae non persequimur.
@@ -38,5 +37,5 @@ Dum porro supra asserimus Prosperum Chronicum suum a mundi exordio duxisse, non 
 Chronicum S. Prosperi decem annis auctius ediderat primo doctissimus Duchesnius tom. I Histor. Franc. Hoc idem deinde integrum edidit R. P. Labbaeus. S. J. tomo primo Bibliothecae novae Munuscriptorum. Hujus editionem ut ampliorem caeteris nos hic secuti sumus: non omissis tamen aliarum editionum differentiis, ubi opus visum est.
 
 
-[0535] {#pl.51.0535}
+[535] {#pl.51.535}
 Denique observatum legimus a viro rerum ecclesiasticarum peritissimo, S. Prosperum ter Chronicum suum ad incudem, ut aiunt, revocasse, terque, si sic loqui fas sit, illud in lucem edidisse: scilicet anno 433, iterum anno 445, demum anno 455. Et illud ex eo conjicitur, quod in pluribus libris legitur quoddam totius chronologiae compendium ad annum 433. Scaligeriana tamen editione id exhibente ad annum 445, quo finem ponit toti Chronico, cum omnibus aliis qui Duchesnii editionem antecesserunt. Immo Victor Tunnunensis, qui supplevit illud Prosperi Chronicum, illud anno 444 desiisse observat. At vero in his mss. quorum ope usi sunt tum Duchesnius, tum Labbaeus, opus protenditur usque ad Romanum excidium per Gensericum, consulibus Valentiniano VIII et Anthemio, ad annum scilicet 455. Revera enim Victorius biennio post Gennadium scribens, Cassiodorus quoque huc usque extendi illud affirmarunt. Immo et Marius Abricensis sive Lausannensis episcopus, cum Prosperi opus supplere aggrederetur, idem et ipse testatus est. Unde conjicias anno demum 455 assignandos Chronici Prosperiani limites.

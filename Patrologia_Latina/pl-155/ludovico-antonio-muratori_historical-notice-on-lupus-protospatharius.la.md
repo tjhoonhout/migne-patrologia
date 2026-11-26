@@ -1,17 +1,17 @@
 ---
-id: pl.155.7078
-sigla: pl.155.historical-notice-on-lupus-protospatharius
+id: pl.155.7078.la
+work: pl.155.7078
 title: "Historical notice on Lupus Protospatharius"
-work: "Historical notice on Lupus Protospatharius"
 creator: "Ludovico Antonio Muratori"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 155"
+authority-type: father
+edition: "PL 155"
 columns: "155"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7078.xml)"
 status: current
-anchors: "sigla.reference — {#pl.155.colN}"
+anchors: "migne-column — {#pl.155.colN}"
 ---
 
 # Historical notice on Lupus Protospatharius
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.155.colN}"
 **Author**: Ludovico Antonio Muratori  
 **Series**: PL 155  
 **Columns**: 155  
-
 [155] {#pl.155.155}
 Notitia historica
 NOTITIA HISTORICA(MURATORI, Rerum Ital. Script., t. V, p. 36, Prooem. ad Lupum Protospatarium.)

@@ -1,17 +1,17 @@
 ---
-id: pl.003.4210
-sigla: pl.3.admonition-on-the-inclusion-of-council-acts
+id: pl.003.4210.la
+work: pl.003.4210
 title: "Admonition on the Inclusion of Council Acts"
-work: "Admonition on the Inclusion of Council Acts"
 creator: "The Editors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 3"
+authority-type: father
+edition: "PL 3"
 columns: "3"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4210.xml)"
 status: current
-anchors: "sigla.reference — {#pl.3.colN}"
+anchors: "migne-column — {#pl.3.colN}"
 ---
 
 # Admonition on the Inclusion of Council Acts
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.3.colN}"
 **Author**: The Editors  
 **Series**: PL 3  
 **Columns**: 3  
-
 [3] {#pl.3.3}
 Monitum
 MONITUM.

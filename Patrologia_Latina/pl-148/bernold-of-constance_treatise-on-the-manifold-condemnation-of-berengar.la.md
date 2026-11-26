@@ -1,17 +1,17 @@
 ---
-id: pl.148.3115
-sigla: pl.148.treatise-on-the-manifold-condemnation-of-berengar
+id: pl.148.3115.la
+work: pl.148.3115
 title: "Treatise on the Manifold Condemnation of Berengar"
-work: "Treatise on the Manifold Condemnation of Berengar"
 creator: "Bernold of Constance"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 148"
+authority-type: father
+edition: "PL 148"
 columns: "148–1453C"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3115.xml)"
 status: current
-anchors: "sigla.reference — {#pl.148.colN}"
+anchors: "migne-column — {#pl.148.colN}"
 ---
 
 # Treatise on the Manifold Condemnation of Berengar
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.148.colN}"
 **Author**: Bernold of Constance  
 **Series**: PL 148  
 **Columns**: 148–1453C  
-
 [148] {#pl.148.148}
 Tractatus de Berengarii damnatione multiplici
 DE BERENGARII HAERESIARCHAE DAMNATIONE MULTIPLICI BERNALDI TRACTATUS.( Germania sacra, t. II, p. 427, ex edit. P. F. CHIFFLETII.)
@@ -105,7 +104,7 @@ XI. Et nos quoque hujusmodi simplicibus in hac schedula satisfacere proposuimus,
 XII. Haec autem in fide schedulae simplicioribus fratribus, nostri inquam similibus 29 fraterna praemonitione suggerimus, ut diligentissime praevideant ne uspiam haereticae persuasioni contra catholicam et apostolicam fidem assentiant; nam juxta Apostolum facientes et consentientes par poena complectitur, et juxta B. Gelasium omnes complices, sectatores et communicatores damnatae semel pravitatis pari sorte censentur; et juxta S. Ambrosium et alios SS. Patres quemlibet haereticum esse constat, quicunque in fidei doctrina sancta Romana Ecclesia discordat. Est autem in superiori juramento quod apostolica et synodalis auctoritas firmavit, et Beringerio ad satisfaciendum proposuit, satis breviter et distincte comprehensum vel in quo ipse erraverit, vel quid sancta Romana et universalis Ecclesia credendum statuerit. Hoc ergo diligenter notare, et notatum diligenter observare debemus, ut et nos damnemus quod ipsa damnavit, et recipiamus quod ipsa recipit; ne nos ipsi jure damnemur si vel haeresi assentire, vel a sancta Romana Ecclesia quoquo modo dissentire detegimur.
 
 
-[148] {#pl.148.148}
+[148] {#pl.148.148.2}
 Bernoldus in Chronico obitum hujus ad annum 1083 memorat. In editis ita legitur: Quot miseros quondam adolescens primae aetatis calore secta, etc. Hildeberti Cenomanensis primum episcopi, postea archiepiscopi Turonensis opera Parisiis a. 1708 in-fol. edidit P. Anton. Beaugendre Maurianus, una cum praevia ejus vitae historia, ubi illum ab impacto hic gemino crimine egregie defendit, uti et Natalis Alexander Hist. eccles. sec. XI, c. 6, art. 7. Idem argumentum passim tractat in praecedentibus quoque opusculis. Vid. monitum. Qua vero ratione codex iste ad S. Eugendi seu S. Claudii Jurense coenobium tantopere a S. Blasii monasterio dissitum pervenire potuerit si quaeras, haec habeto. Fundaverat circa ann. 1090 Cuno ab Hasenburg Lausannensis episcopus Herilacense seu Erlacense coenobium in insula S. Joannis, lacui Bielensi adjacente, in Helveticae Burgundiae Raurica plaga, nunc in ditione Bernensi. Fundationem autem perfecit Burchardus ab Hasenburg, frater Cunonis, et ab anno 1072 episcopus Basileensis, qui e D. Blasii monasterio, cujus tunc advocatiam tenebat, primam illuc monachorum coloniam cum Ekehardo abbate direxit (Hist. Silvae Nig. t. I, pag. 248) . Hi igitur, uti et de caeteris ad Murense et Gottwicense coenobia missis colonis alibi jam diximus, codices in S. Blasio scriptos secum detulere, et maxime recens compositos, quos inter haud dubie erant Bernaldi auctoris opuscula, praesens praeprimis, eum in finem scriptum, ut monachi a Berengarii haeresi praeservarentur. Quae facile esse causa potuit, ut ex Erlacensi monasterio ejusdem exemplar ad haud adeo remotum S. Claudii coenobium mitteretur. Florentem hunc monasterii sui statum haud uno loco memorat Bernoldus in Chronico ad ann. 1083, 1094, etc., licet de primis Patribus nihil ibi referat. Illa tantum concilia recenset Bernaldus a summis pontificibus contra Berengarium celebrata. Caetera particularia in Francia praecipue habita enumerat Natalis Alexander Hist. eccl. saec. XI, dissert. 1, ubi cuncta haec curatius examinantur. Legendus hic est Mabillonius in observationibus suis De multiplici Berengarii damnatione (Vet. analect. nov. ed., p. 513) , ubi non sine scrupulo utrumque hoc concilium ad annum 1050 collocat, motus praecipue auctoritate Hermanni Contracti, coaevi, qui pariter utrique eumdem annum in chronico suo assignat. Sibi ipsi tamen haud satis constat Mabillonius, dum Saec. V. Bened., p. 895, eamdem synodum Romanam, in qua simul Gerardus Tullensis episcopus sanctis ascriptus est, ad annum 1049 collocat ex eo quod ista praecedere debuerit solemnem corporis ejusdem sancti elevationem Tullis ab ipso papa circa finem Octobris factam: quod ipsum quoque sentit P. Bouquet in sua collectione t. XI, p. 474. Ast utrumque ann. 1050 fuisse factum patet ex litteris canonizationis, in quibus synodus ista circa Nonas Maii celebrata dicitur, cum illa anni 1049, die 11 Aprilis, habita fuerit. Vid. Natalis Alexander l. c. Lib. De corpore et sanguine Domini, c. 4; et Guitmundus initio libri I. Vid. Nat. Alex. Igitur si nemo alius hujus synodi meminit, Bernaldus hic is ipse est Bertholdus Constantiensis, qui in suo Chronico ad ann. 1078 haec eadem habet: In synodo ista Romana autumnali Berengarius Andegavensis canonicus, ut ab haeresi sua resipisceret, synodaliter convenitur, eique induciae usque ad proxime futuram synodum dantur. Vid. Mabillon. l. c., p. 515, et Natalis Alexander l. c. Bennonem hunc pseudocardinalem, si tamen unquam exstitit, caeteris scriptoribus usque ad saeculum XIII ignotus, inter veritatis Ecclesiae suae testes connumerat Flaccius Illyricus, cujus etiam librum De vita et gestis Hildebrandi operi suo p. 220 inseruit, aliique postea egregium hunc testem avide adoptarunt: qui vero falsi in plerisque convictus a Baronio, utroque Pagio, Natali Alexandro, ac ipso Fleurio, nonnisi impudentissimus calumniator fuisse manifeste comprobatur. Item Baronius ad h. a. num. 18. seq.
 
 

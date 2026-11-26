@@ -1,17 +1,17 @@
 ---
-id: pl.178.1908
-sigla: pl.178.series-of-abbesses
+id: pl.178.1908.la
+work: pl.178.1908
 title: "Series of Abbesses"
-work: "Series of Abbesses"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 178"
+authority-type: father
+edition: "PL 178"
 columns: "178–1852B"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1908.xml)"
 status: current
-anchors: "sigla.reference — {#pl.178.colN}"
+anchors: "migne-column — {#pl.178.colN}"
 ---
 
 # Series of Abbesses
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.178.colN}"
 **Author**: Uncertain author  
 **Series**: PL 178  
 **Columns**: 178–1852B  
-
 [178] {#pl.178.178}
 Series abbatisarum
 SERIES ABBATISSARUM PARTHENONIS S. SPIRITUS PARACLITENSIS.( Gall. Christ. nov., t. XII, 572.)

@@ -1,17 +1,17 @@
 ---
-id: pl.141.7418
-sigla: pl.141.letters
+id: pl.141.7418.la
+work: pl.141.7418
 title: "Letters"
-work: "Letters"
 creator: "Peringer of Tegernsee"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 141"
+authority-type: father
+edition: "PL 141"
 columns: "141–1317A"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7418.xml)"
 status: current
-anchors: "sigla.reference — {#pl.141.colN}"
+anchors: "migne-column — {#pl.141.colN}"
 ---
 
 # Letters
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.141.colN}"
 **Author**: Peringer of Tegernsee  
 **Series**: PL 141  
 **Columns**: 141–1317A  
-
 [141] {#pl.141.141}
 Epistolae
 PERINGERI EPISTOLAE.(Edidit R. P. Bernardus PEZIUS, Thesaurus Anecdot. nov., V, I, 141, ex codice Tegernsensi.)

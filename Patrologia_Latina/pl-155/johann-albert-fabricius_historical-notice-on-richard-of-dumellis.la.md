@@ -1,17 +1,17 @@
 ---
-id: pl.155.4777
-sigla: pl.155.historical-notice-on-richard-of-dumellis
+id: pl.155.4777.la
+work: pl.155.4777
 title: "Historical notice on Richard of Dumellis"
-work: "Historical notice on Richard of Dumellis"
 creator: "Johann Albert Fabricius"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 155"
+authority-type: father
+edition: "PL 155"
 columns: "155"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4777.xml)"
 status: current
-anchors: "sigla.reference — {#pl.155.colN}"
+anchors: "migne-column — {#pl.155.colN}"
 ---
 
 # Historical notice on Richard of Dumellis
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.155.colN}"
 **Author**: Johann Albert Fabricius  
 **Series**: PL 155  
 **Columns**: 155  
-
 [155] {#pl.155.155}
 Notitia historica
 NOTITIA HISTORICA(FABRIC. Bibliotheca med. et inf. Lat., tom. VI, p. 77)

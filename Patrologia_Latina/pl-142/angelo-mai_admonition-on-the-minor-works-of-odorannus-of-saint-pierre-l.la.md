@@ -1,17 +1,17 @@
 ---
-id: pl.142.6621
-sigla: pl.142.admonition-on-the-minor-works-of-odorannus-of-saint-pierre-l
+id: pl.142.6621.la
+work: pl.142.6621
 title: "Admonition on the Minor Works of Odorannus of Saint-Pierre-le-Vif"
-work: "Admonition on the Minor Works of Odorannus of Saint-Pierre-le-Vif"
 creator: "Angelo Mai"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 142"
+authority-type: father
+edition: "PL 142"
 columns: "142"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6621.xml)"
 status: current
-anchors: "sigla.reference — {#pl.142.colN}"
+anchors: "migne-column — {#pl.142.colN}"
 ---
 
 # Admonition on the Minor Works of Odorannus of Saint-Pierre-le-Vif
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.142.colN}"
 **Author**: Angelo Mai  
 **Series**: PL 142  
 **Columns**: 142  
-
 [142] {#pl.142.142}
 Monitum
 IN OPUSCULA SEQUENTIA MAI MONITUM.( Spicileg. Rom., tom. IX, praef. pag. XIV.)

@@ -1,17 +1,17 @@
 ---
-id: pl.074.1312
-sigla: pl.74.index-to-the-prolegomena-preludes-and-annotations
+id: pl.074.1312.la
+work: pl.074.1312
 title: "Index to the prolegomena, preludes, and annotations"
-work: "Index to the prolegomena, preludes, and annotations"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 74"
+authority-type: father
+edition: "PL 74"
 columns: "74"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1312.xml)"
 status: current
-anchors: "sigla.reference — {#pl.74.colN}"
+anchors: "migne-column — {#pl.74.colN}"
 ---
 
 # Index to the prolegomena, preludes, and annotations
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.74.colN}"
 **Author**: Uncertain author  
 **Series**: PL 74  
 **Columns**: 74  
-
 [74] {#pl.74.74}
 Index in prolegomena, praeludia, notationes
 INDEX IN PROLEGOMENA, PRAELUDIA, NOTATIONES. Plura alia hic non notata, invenies in Onomastico.
@@ -91,5 +90,5 @@ X
 Z Volentes, pro volebant, 209. Volumina, id est, tholi, 1008. Volusianus patruus Melaniae junioris; 699. Praefectus Romanae civitatis creatus, legatus mittitur Constantinopolim, ibid. Vocat Melaniam ad se Jerosolymis Constantinopolim, ibid. Christianus ex hac vita discessit, ibid. Vulcanus, 70. Vultus virginis tectus, 860. Xenia quid, 67. Xerolitha, lapides sine luto, 859. Xysti Pythagoraei liber a Ruffino editus nomine Sixti pontificis, XXVI. Zaberna pro sacco, 1009. Zacharias propter incredulitatem mutus, 936. Zananus, 87. Zebinas monachus, 231 Zema quid, 209. Zeno quidam diversus ab eo qui Majumanam rexit ecclesiam, 859: Zippulae, 642. Zosimus papa Romae, sub quo secundo Palladius Romam venit, 692.
 
 
-[74] {#pl.74.74}
+[74] {#pl.74.74.2}
 In this index, Arabic numbers refer to column numbers printed in the text in bold type.

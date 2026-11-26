@@ -1,17 +1,17 @@
 ---
-id: pl.190.5191
-sigla: pl.190.preface-to-volume-i
+id: pl.190.5191.la
+work: pl.190.5191
 title: "Preface to volume I"
-work: "Preface to volume I"
 creator: "Joannes Allen Gillesius"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 190"
+authority-type: father
+edition: "PL 190"
 columns: "190"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5191.xml)"
 status: current
-anchors: "sigla.reference — {#pl.190.colN}"
+anchors: "migne-column — {#pl.190.colN}"
 ---
 
 # Preface to volume I
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.190.colN}"
 **Author**: Joannes Allen Gillesius  
 **Series**: PL 190  
 **Columns**: 190  
-
 [190] {#pl.190.190}
 Praefatio in tomum I
 J. A. GILLES PRAEFATIO IN TOM. I Vitam S. Thomae complectentem.
@@ -35,5 +34,5 @@ Quod si codex alius, redacto a nobis in primitivam quasi seu formam opere illo, 
 Pax ergo Manibus Herberti de Bosham! Pax animae ejus! Et si unquam illi datum est in hasce versari cogitationes, per quas ultimos deguerit vitae suae annos, tunc consoletur et exsultet! Ecce enim hoc opus, suum inquam, quod ipse ne dissiparetur, cum fletu contestatus est, ecce reparatur, confirmatur et vivet, ut spero, in perpetuum.
 
 
-[190] {#pl.190.190}
+[190] {#pl.190.190.2}
 Praefationi tomi I quae ad tom. II praefatus est D. Giles, subjecimus. [EDIT.]

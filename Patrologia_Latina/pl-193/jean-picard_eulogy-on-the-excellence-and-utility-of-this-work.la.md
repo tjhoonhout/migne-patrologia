@@ -1,17 +1,17 @@
 ---
-id: pl.193.7696
-sigla: pl.193.eulogy-on-the-excellence-and-utility-of-this-work
+id: pl.193.7696.la
+work: pl.193.7696
 title: "Eulogy on the excellence and utility of this work"
-work: "Eulogy on the excellence and utility of this work"
 creator: "Jean Picard"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 193"
+authority-type: father
+edition: "PL 193"
 columns: "193"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7696.xml)"
 status: current
-anchors: "sigla.reference — {#pl.193.colN}"
+anchors: "migne-column — {#pl.193.colN}"
 ---
 
 # Eulogy on the excellence and utility of this work
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.193.colN}"
 **Author**: Jean Picard  
 **Series**: PL 193  
 **Columns**: 193  
-
 [193] {#pl.193.193}
 Elogium de praestantia et utilitate hujus operis
 ELOGIUM DE HUJUS OPERIS PRAESTANTIA ET UTILITATE.Ex libro quarto Bibliothecae sanctae Sixti Senensis.

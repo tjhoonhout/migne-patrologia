@@ -1,17 +1,17 @@
 ---
-id: pl.020.5059
-sigla: pl.20.poem
+id: pl.020.5059.la
+work: pl.020.5059
 title: "Poem"
-work: "Poem"
 creator: "Gaudentius of Brescia"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 20"
+authority-type: father
+edition: "PL 20"
 columns: "20"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5059.xml)"
 status: current
-anchors: "sigla.reference — {#pl.20.colN}"
+anchors: "migne-column — {#pl.20.colN}"
 ---
 
 # Poem
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.20.colN}"
 **Author**: Gaudentius of Brescia  
 **Series**: PL 20  
 **Columns**: 20  
-
 [20] {#pl.20.20}
 Carmen
 AD LAUDEM BEATI FILASTRII EPISCOPI CARMEN SAPHICUM PENTAMETRUM.

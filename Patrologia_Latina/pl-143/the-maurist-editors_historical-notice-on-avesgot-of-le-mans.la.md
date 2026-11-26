@@ -1,17 +1,17 @@
 ---
-id: pl.143.6946
-sigla: pl.143.historical-notice-on-avesgot-of-le-mans
+id: pl.143.6946.la
+work: pl.143.6946
 title: "Historical notice on Avesgot of Le Mans"
-work: "Historical notice on Avesgot of Le Mans"
 creator: "The Maurist Editors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 143"
+authority-type: father
+edition: "PL 143"
 columns: "143"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6946.xml)"
 status: current
-anchors: "sigla.reference — {#pl.143.colN}"
+anchors: "migne-column — {#pl.143.colN}"
 ---
 
 # Historical notice on Avesgot of Le Mans
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.143.colN}"
 **Author**: The Maurist Editors  
 **Series**: PL 143  
 **Columns**: 143  
-
 [143] {#pl.143.143}
 Notitia historica
 NOTITIA HISTORICA.( Histoire littéraire de la France, tom. VIII, pag. 76.)

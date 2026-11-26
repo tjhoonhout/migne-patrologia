@@ -1,17 +1,17 @@
 ---
-id: pl.076.1310
-sigla: pl.76.index-to-the-books-of-moralia-and-homilies
+id: pl.076.1310.la
+work: pl.076.1310
 title: "Index to the books of Moralia and Homilies"
-work: "Index to the books of Moralia and Homilies"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 76"
+authority-type: father
+edition: "PL 76"
 columns: "76"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1310.xml)"
 status: current
-anchors: "sigla.reference — {#pl.76.colN}"
+anchors: "migne-column — {#pl.76.colN}"
 ---
 
 # Index to the books of Moralia and Homilies
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.76.colN}"
 **Author**: Uncertain author  
 **Series**: PL 76  
 **Columns**: 76  
-
 [76] {#pl.76.76}
 Index in libros Moralium et Homilias
 INDEX IN LIBROS MORALIUM ET HOMILIAS S. GREGORII. Numeri hujus indicis respondent numeris in textu supradictorum operum, id est a col. 509 praecedentis usque ad col. 1314 hujusce tomi, insertis.
@@ -107,5 +106,5 @@ V Perversos unitas corroborat, dum concorbat, ibid. Sit unitas in fide, ut etiam
 Z Vulnere uno qui non prosternitur, bis terque percutitur, ut usque ad intima feriatur, 48. Vulnera clausa plus cruciant, 240. Sine causa vulnera quomodo multiplicentur, 303. Homo de medicamento vulnus facit, Deus de vulnere medicamentum, 1092. Vulpes, quid designent, 603. Vultum suum qua ratione operiant impii, 529. Vulvae nomine, quid designetur, 910. Quid sit de vulva procedere, 913. Wisigothi qui sint, et quomodo ab Ostrogothis differant, 2. Zachaeus sycomorum ascendens, ut Dominum videat, quos significet, 890. Zachaeo regnum Dei valuit dimidium substantiae, 1451. Nobis posuit Deus Zachaeum poenitentiae exemplum, 1551. Zelus per ignem significatur, 18. Unde fiat ut plebs zeli igne pereat, 58. Zelus rectitudinis excitatus, a rectitudine ne aberret, sed pareat rationi, 178. Zelus sanctorum principes increpantium ex humilitate, non ex elatione procedit, 237. Zelus suis contineatur limitibus, 341, 1195, 1207. Zelus mansuetudini et justitiae conjungendus, 341. Excessus zeli in correptione venialis, 344. Haeretici zelum Ecclesiae furorem et insaniam vocant, 437. Zelari, quid sit, 666. Propter infirmorum casum fortes zeli sui igne aduruntur, 674. Quis et quantus Pastori zelus adversus delinquentes necessarius, 816. Zelus est sartago ferrea, ibid., 1304. Qua discretione exercendus, 817. Non ex occulto odio prodeat, ibid. Zelus ita saeviat rectitudinis, ut non expleat rabiem furoris, 848, 1501. Zelus sanctorum pro Ecclesia, 1005. Idolum zeli, quid sit, ibid. Zelum charitatis erga proximum exstinguere, quibus dolis conetur diabolus, 1069. Legendo Scripturam sacram zeli fervor excitatur, 1228. Zelus praedicatori, etsi cruciet, quantum necessarius, 1304. Zelus animarum gratius Deo sacrificium, ibid. Zelus fortis est frixura cordis, ibid. Mens justi zeli ardore cremata significatur per similam oleo conspersam et sartagine frixam, ibid., 1305. Si zelus amorem non habet, simila calore caret, ibid. Anima justi zelo cremata, sacrificium et holocaustum fit Domino, ibid. Zeli fortis actus, ibid. Deo non placent, aut simplicitas sine zelo, aut sine simplicitate zelus, 1578. Zonam auream circa mamillas habere, quid sit, 1128.
 
 
-[76] {#pl.76.76}
+[76] {#pl.76.76.2}
 In this index, Arabic numbers refer to column numbers printed in the text in bold type from PL 75, column 509 to PL 76, column 1314.

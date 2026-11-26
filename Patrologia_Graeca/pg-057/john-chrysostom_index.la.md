@@ -1,0 +1,30 @@
+---
+id: pg.057.1426.la
+work: pg.057.1426
+title: "Index"
+creator: "John Chrysostom"
+language: la
+original-language: yes
+authority-type: father
+edition: "PG 57"
+columns: "8"
+source: "Patrologiae Cursus Completus, Series Graeca (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pg/1426.xml)"
+status: current
+anchors: "migne-column — {#pg.57.colN}"
+---
+
+# Index
+
+**Author**: John Chrysostom  
+**Series**: PG 57  
+**Columns**: 8  
+[8] {#pg.57.8}
+tingebant, prætereaque tot viris, ægris, mutilis, mendicis, peregrinis victum et vestitum suppeditare. Quodque magis stupendum videatur, illi admodum divites, qui numero decimam urbis partem constituebant, ita opibus circumfluebant, ut si cuique eorum unus ex mediocris fortunæ viris adjungeretur, possent ambo tantum, quantum Ecclesia ipsa, onus sustinere. Opulentam certe civitatem, et cui par vix reperiatur : ubi decima pars civium possent singuli, adjuncto sibi mediocris facultatis viro, quatuor millibus circiter egenis quotidianum victum et vestitum subministrare.
+Anomœorum impietatem sæpe oppugnat et insectatur Chrysostomus per totas in Matthæum homilias, in iis præcipue Evangelii locis, quæ Anomœi ad suam tuendam hæresim usurpabant. Sed, quod fortasse miretur quispiam, sæpius in Manichæos invehitur, qui dicebant duo esse rerum principia, duosque deos, alterum bonum, alterumque malum; Vetusque Testamentum, quasi a malo illo deo editum repudiabant. Licet enim hæc hæresis non tantas turbas daret, quantas haud ita pridem dederant Anomœi, attamen magno illi numero erant, malumque serpebat in dies latius, ita ut illa pestis ubique sensim diffunderetur, et aliquot postea sæculis imperium Constantinopolitanum in discrimen deduceret. Cum Manichæis autem aliquando etiam Marcionistas aggreditur, qui parem de duobus principiis impietatem propugnabant; Valentinianos quoque, sed rarius, carpit. Alios item non semel aggreditur, qui putabant casu et fato quopiam ferri omnia, quos etiam in aliis operibus suis identidem aggreditur.
+
+### § IV. — De Manuscriptis deque Editionibus Saviliana, Commeliniana et Morelliana.
+Homiliarum Chrysostomi in Matthæum manuscripti Codices bene multi exstant in bibliothecis Galliæ, Italiæ, cæterarumque Europæ partium, quorum si varias lectiones omnes, si amanuensium errata omnia recensere voluissemus, mirum quantum notas in ima pagina positas auxissemus; sed nullo fructu, imo cum dispendio suscepti operis. Quapropter cum delectu lectiones adhibuimus. Multaque loca in prius Editis vitiata laceraque sarsimus. Prius Editis quoque usi sumus, Savilii nempe Editione, atque illa quæ paucis postea annis ex officina Commeliniana prodiit, ac demum Morelliana, quæ ad fidem Commelinianæ concinnata fuit. De quibus Editis quædam nobis incumbunt prælibanda atque tractanda.
+Savilii Editio anno 1612 emissa Græca solum sine Latina interpretatione complectitur, estque accurate omnino concinnata, Græca exhibet pura et emaculata, ita ut mendæ paucissimæ in illa occurrant, et ad accurationem interpretationis latinæ non parum contulerit. Præter notas vero, quas in margine exhibet Savilius, alias quoque notas in fine octavi Tomi adjicit, tum suas, tum Boisii et aliorum quorumdam. Inter illas vero notas, ut jam alias animadvertimus, Savilianæ sunt aliis sagaciores.
+Anno 1617 altera prodiit Editio Græco-Latina Homiliarum Chrysostomi in Matthæum atque in Joannem ex officina Commeliniana Heidelbergæ. Qui autem illam publicandam Editionem curarunt (a), Savilianam jam quinque ante annis emissam ne novisse quidem videntur; illa certe non usi sunt, nec ejus uspiam meminerunt; Græca ex Mss., ut credere est, Palatinis eruerunt: neque enim monuerunt unde desumpserint. In serie Græca vitia multa deprehenduntur. Interpretationem Latinam e regione Græcorum posuerunt illam quæ in Editis Chrysostomi Latinis jamdiu posita fuerat; nempe ad octo priores homilias versionem Aniani, veteris interpretis Chrysostomo supparis, ad reliquas omnes interpretationem Latinam Georgii Trapezuntii, quæ jam in Editis, ut dixi, Latinis prioribus adhibita fuerat. Editio autem isthæc Parisina Morelli nonnihil emendatior habetur, et jure quidem; nam ad illius fidem Morelliana Editio, saltem quod ad Græca pertinet, concinnata fuit, ut mox dicetur.
+Editio Parisina Claudii Morelli, anno 1636 data, Saviliana et Commeliniana inferior est, etsi ipse typographus admodum illam commendet in Monito suo. Exemplaria, inquit, quibus in præsenti Editione usi sumus, fuere: authenticum illud Anglicanæ Editionis, nunquam satis laudatum, cui religiose adhæsimus in corrigendo textu Græco, notatis prius suo quibusque loco mendis, quæ in calce ejusdem Editionis accurate et fideliter habentur; alterum fuit Editio postrema Parisiensis Latine tantum, a R. P. Frontone Ducæo, Societat. Jesu Theologo, recensita, et ad idem Anglicanæ Editionis exemplar recognita, suppleta et correcta; nisi quod in Homiliis super Epistolas Pauli, maxime vero postremas ad Timotheum, ad Titum, ad Philemonem, et eam quæ est ad Hebræos, quam plurima in versione Latina locis pene innumeris deerant, quæ ex fide ejusdem exemplaris Græci supplevimus. Atqui quod ait ille se Anglicano exemplari, sive Saviliano, religiose adhæsisse, mirum quantum a vero aberrat: nam ab illo sæpissime ita dissonat, maxime vero quibusdan in locis et quidem sat frequentibus, ut planum sit illum a labore hæc duo exemplaria conferendi vel omnino, vel saltem plerumque abstinuisse. Prorsus autem consonanti Græca Morelli cum Græcis Commelinianis, ita ut etiam voces omnes, quæ uncinis includuntur in Commeliniana Editione, id quod passim occurrit, uncinis similiter includantur in Morelliana. Ad hæc vero Homilia 19 in duas dividitur in Morelliana Editione, ita ut secunda pars ejusdem vigesimam constituat contra

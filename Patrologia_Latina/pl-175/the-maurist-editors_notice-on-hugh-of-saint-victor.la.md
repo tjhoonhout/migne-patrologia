@@ -1,17 +1,17 @@
 ---
-id: pl.175.6917
-sigla: pl.175.notice-on-hugh-of-saint-victor
+id: pl.175.6917.la
+work: pl.175.6917
 title: "Notice on Hugh of Saint-Victor"
-work: "Notice on Hugh of Saint-Victor"
 creator: "The Maurist Editors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 175"
+authority-type: father
+edition: "PL 175"
 columns: "175"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6917.xml)"
 status: current
-anchors: "sigla.reference — {#pl.175.colN}"
+anchors: "migne-column — {#pl.175.colN}"
 ---
 
 # Notice on Hugh of Saint-Victor
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.175.colN}"
 **Author**: The Maurist Editors  
 **Series**: PL 175  
 **Columns**: 175  
-
 [175] {#pl.175.175}
 Notice sur Hugues de Saint-Victor
 NOTICE SUR HUGUES DE SAINT-VICTOR PAR DES RELIGIEUX BÉNÉDICTINS DE LA CONGREGATION DE SAINT-MAUR.( Histoire littéraire de la France, t. XII, p. 1.)
@@ -231,5 +230,5 @@ A l' égard des langues savantes, il n' est pas douteux qu' il n' eùt une bonne
 N' oublions pas, au reste, que la carrière de Hugues finit au terme où quantité d' auteurs célèbres ont à peine commencé de donner au public les premiers fruits de leurs études. Dans un cercle d' années aussi étroit, laborieux comme il était, s' il avait moins écrit, il aurait sans doute mieux écrit. Mais que ne faisait-il pas espérer, si l' âge eût mûri les merveilleuses dispositions qu' il avait pour les lettres!
 
 
-[175] {#pl.175.175}
+[175] {#pl.175.175.2}
 Nous ne donnons de cette notice que la partie historique et bibliographique. La partie critique est suppléée par l' étude donnée plus haut, dans laquelle l' auteur a mis à profit le travail des Bénédictins et les publications plus récentes. [EDIT.] De abb., c. 5. Mabil. Annal. t. I, p. 327. Anonym. Gemmet. p. 301. Chron. ad ann. 1130, p. 264. Voyage litt., p. 92. Opp. Eruditionis didascalicae lib. III, cap. 20, t. II. Rerum German. t. III, p. 432. « Anno ab Incarnatione Domini 1141 obiit dominus Hugo, canonicus Sancti Victoris, tertio Idus Februarii, qui Yprensi territorio ortus, a puero exsulavit. » C' est ce qu' on lit à la fin de ce manuscrit, qui contient plusieurs ouvrages de Hugues. Hugonis vita. Op. t. I; t. II, Eruditionis didascalicae lib. VI, cap. 3. Dom Rivet met la mort de Thomas en 1130, mais il est certain qu' elle arriva l' an 1133. Vide Mabil. not. in ep. Bern. 158. Joan. Saresb. Metalogic. Script. eccl. c. 363, Chron. Maurin., p. 385. Vita Hug., init. Opp. Bibl. Carthus. Lig. Bibl. S. Vict. Fabr. Bibl. Lat. l. VIII, p. 882. Simler, Bibl. p. 307. Bibl., fol. 340 vo. Bibl. Reg. Bibl. Victor. Bibl. S. Vinc. Cenom. Bibl. Mazar. Bibl. Victor. Fabr. Bibl. Lat. l. VIII, p. 884. Ibid. Bibl. Mazar. Bibl. Mazar. Bibl. Mazar. Bibl. San-Genov. Bibl. Font. Ebr. Fabr. Bibl. Lat. l. VIII, p. 887. Eadem ampulla major est nuce parvula, et adhuc est in monasterio Beati Remigii extra muros civitatis, et semper plena nunquam evacuatur. Reges Francorum, cum primo coronantur, illo unguento inunguntur. In Remensi tamen civitate in eisdem indumentis per septimanam morantur. Monachi Sancti Remigii deferunt ampullam cum magna processione ad sedem archiepiscopalem, et cum armata multitudine; et facta unctione statim redeunt cum eadem. Insunt privilegiati reges Francorum, quia soli coelesti unguento unguntur. Archiepiscopus ea die facit regi omnes expensas, et quandoque expendit DCC vel DCCC marcas et plus. Postea potest coronari ubi vult, de more apud Sanctum-Dionysium, vel alibi, cum expedit. Montf. Bib. ms. p. 73 A. Sander. Bibl. mss. Belg. part. I, p. 112. Sander. Bibl. mss. Belg. part. I, p. 112. Ibid. p. 26. Ibid. part. II, p. 66. Bern. Op. p. 625. Ces oeuvres avaient déjà été traduites au IXe siècle par Jean Scot, dit Erigène. Hugues paraît s' être beaucoup aidè de cette traduction; mais il ne l' a point servilement copiée.

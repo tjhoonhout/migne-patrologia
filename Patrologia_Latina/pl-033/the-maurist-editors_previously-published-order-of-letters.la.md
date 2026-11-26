@@ -1,17 +1,17 @@
 ---
-id: pl.033.6911
-sigla: pl.33.previously-published-order-of-letters
+id: pl.033.6911.la
+work: pl.033.6911
 title: "Previously published order of letters"
-work: "Previously published order of letters"
 creator: "The Maurist Editors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 33"
+authority-type: father
+edition: "PL 33"
 columns: "33"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6911.xml)"
 status: current
-anchors: "sigla.reference — {#pl.33.colN}"
+anchors: "migne-column — {#pl.33.colN}"
 ---
 
 # Previously published order of letters
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.33.colN}"
 **Author**: The Maurist Editors  
 **Series**: PL 33  
 **Columns**: 33  
-
 [33] {#pl.33.33}
 Epistolarum ordo antea vulgatus
 S. AUGUSTINI EPISCOPI EPISTOL. ORDO ANTEA VULGATUS AD NOVUM REDUCTUS.

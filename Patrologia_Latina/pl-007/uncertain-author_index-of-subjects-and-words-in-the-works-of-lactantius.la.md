@@ -1,17 +1,17 @@
 ---
-id: pl.007.1379
-sigla: pl.7.index-of-subjects-and-words-in-the-works-of-lactantius
+id: pl.007.1379.la
+work: pl.007.1379
 title: "Index of subjects and words in the works of Lactantius"
-work: "Index of subjects and words in the works of Lactantius"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 7"
+authority-type: father
+edition: "PL 7"
 columns: "7"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1379.xml)"
 status: current
-anchors: "sigla.reference — {#pl.7.colN}"
+anchors: "migne-column — {#pl.7.colN}"
 ---
 
 # Index of subjects and words in the works of Lactantius
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.7.colN}"
 **Author**: Uncertain author  
 **Series**: PL 7  
 **Columns**: 7  
-
 [7] {#pl.7.7}
 Index rerum verborumque in operibus Lactantii
 INDEX RERUM VERBORUMQUE NOTABILIUM QUAE IN OPERIBUS LACTANTII CONTINENTUR.
@@ -111,5 +110,5 @@ Z non item, 767, 768. --Illam quare tam pauci amplectantur. 885 VIRTUS. Unde app
 FINIS INDICIS VERBORUM ET RERUM.
 
 
-[7] {#pl.7.7}
+[7] {#pl.7.7.2}
 In this index, Roman numerals I and II refer to PL 6 and 7. Arabic numbers refer to Migne' s columns.

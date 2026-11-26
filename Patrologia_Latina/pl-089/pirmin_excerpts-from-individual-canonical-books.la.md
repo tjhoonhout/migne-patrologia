@@ -1,17 +1,17 @@
 ---
-id: pl.089.7702
-sigla: pl.89.excerpts-from-individual-canonical-books
+id: pl.089.7702.la
+work: pl.089.7702
 title: "Excerpts from Individual Canonical Books"
-work: "Excerpts from Individual Canonical Books"
 creator: "Pirmin"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 89"
+authority-type: father
+edition: "PL 89"
 columns: "89"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7702.xml)"
 status: current
-anchors: "sigla.reference — {#pl.89.colN}"
+anchors: "migne-column — {#pl.89.colN}"
 ---
 
 # Excerpts from Individual Canonical Books
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.89.colN}"
 **Author**: Pirmin  
 **Series**: PL 89  
 **Columns**: 89  
-
 [89] {#pl.89.89}
 Scarapsus de singulis libris canonicis
 SANCTI PIRMINII ABBATIS DE SINGULIS LIBRIS CANONICIS SCARAPSUS.(Galland. Bibl. Patr. tom. XIII.)
@@ -170,5 +169,5 @@ Nemo se circumveniat, fratres, quia omnis homo qui post baptismum mortalia crimi
 Ideo, fratres, festinemus jam emendare vitam nostram, ut quidquid male contra Dei praeceptum fecimus, defleamus et emendemus, et ulterius non peccemus, et conservemus nos in bona voluntate et cogitatione recta cum verbis et operibus sanctis, auxiliante et gubernante Domino nostro Jesu Christo, qui cum Patre et Spiritu sancto vivit et regnat Deus per omnia saecula saeculorum, amen.
 
 
-[89] {#pl.89.89}
+[89] {#pl.89.89.2}
 Hoc est, collectio. Scaro enim barbarae Latinitati sonat milites cogere. Haec cum congrua distinctione accipienda. Quo nempe sensu dicimus ante Christum coelorum januas clausas fuisse propter Adae peccatum. Vide, infra, § Post haec. Forte hic expungendum cadit legendumque in commate proxime sequenti: et si in his NON cadit homo. [EDIT.] Confer Bernardum, ad can. 7, 12, 13 et 21, c. 35, q. 2. Confer ad haec Epistolam Evantii. Hic et in sequentibus confer Berardum, c. 26, q. 7.

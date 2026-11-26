@@ -1,17 +1,17 @@
 ---
-id: pl.080.487
-sigla: pl.80.to-a-foreigner-who-loves-spanish-affairs
+id: pl.080.487.la
+work: pl.080.487
 title: "To a Foreigner Who Loves Spanish Affairs"
-work: "To a Foreigner Who Loves Spanish Affairs"
 creator: "Nicolaus Anthony"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 80"
+authority-type: father
+edition: "PL 80"
 columns: "80"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/487.xml)"
 status: current
-anchors: "sigla.reference — {#pl.80.colN}"
+anchors: "migne-column — {#pl.80.colN}"
 ---
 
 # To a Foreigner Who Loves Spanish Affairs
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.80.colN}"
 **Author**: Nicolaus Anthony  
 **Series**: PL 80  
 **Columns**: 80  
-
 [80] {#pl.80.80}
 Ad exterum res Hispanas amantem
 AD EXTERUM RES HISPANAS AMANTEM.

@@ -1,17 +1,17 @@
 ---
-id: pg.086.2938
-sigla: pg.86.saint-gregentius-of-taphar-s-gregentius-tapharensis-episcopu
+id: pg.086.2938.grc
+work: pg.086.2938
 title: "Saint Gregentius of Taphar (S. Gregentius, Tapharensis Episcopus)"
-work: "Saint Gregentius of Taphar (S. Gregentius, Tapharensis Episcopus)"
 creator: "Gregentius of Taphar"
 language: grc
 original-language: yes
-authority-type: patristic
-volume: "PG 86"
+authority-type: father
+edition: "PG 86"
 columns: "563–567"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Graeca (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pg/2938.xml)"
 status: current
-anchors: "sigla.reference — {#pg.86.colN}"
+anchors: "migne-column — {#pg.86.colN}"
 ---
 
 # Saint Gregentius of Taphar (S. Gregentius, Tapharensis Episcopus)
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pg.86.colN}"
 **Author**: Gregentius of Taphar  
 **Series**: PG 86  
 **Columns**: 563–567  
-
 [563] {#pg.86.563}
 
 

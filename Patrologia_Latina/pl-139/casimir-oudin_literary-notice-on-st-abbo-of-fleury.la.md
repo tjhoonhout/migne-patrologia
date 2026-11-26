@@ -1,17 +1,17 @@
 ---
-id: pl.139.7304
-sigla: pl.139.literary-notice-on-st-abbo-of-fleury
+id: pl.139.7304.la
+work: pl.139.7304
 title: "Literary notice on St. Abbo of Fleury"
-work: "Literary notice on St. Abbo of Fleury"
 creator: "Casimir Oudin"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 139"
+authority-type: father
+edition: "PL 139"
 columns: "139"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7304.xml)"
 status: current
-anchors: "sigla.reference — {#pl.139.colN}"
+anchors: "migne-column — {#pl.139.colN}"
 ---
 
 # Literary notice on St. Abbo of Fleury
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.139.colN}"
 **Author**: Casimir Oudin  
 **Series**: PL 139  
 **Columns**: 139  
-
 [139] {#pl.139.139}
 Notitia litteraria in S. Abbonem
 NOTITIA LITTERARIA IN S. ABBONEM.(Apud Oudinum., Script. eccles., tom. II, pag. 509.)

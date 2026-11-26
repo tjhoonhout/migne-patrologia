@@ -1,17 +1,17 @@
 ---
-id: pl.101.6530
-sigla: pl.101.inquiry
+id: pl.101.6530.la
+work: pl.101.6530
 title: "Inquiry"
-work: "Inquiry"
 creator: "Jean Mabillon"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 101"
+authority-type: father
+edition: "PL 101"
 columns: "101"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6530.xml)"
 status: current
-anchors: "sigla.reference — {#pl.101.colN}"
+anchors: "migne-column — {#pl.101.colN}"
 ---
 
 # Inquiry
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.101.colN}"
 **Author**: Jean Mabillon  
 **Series**: PL 101  
 **Columns**: 101  
-
 [101] {#pl.101.101}
 Disquisitio
 DE CONFESSIONE FIDEI, ID EST DE EJUS ANTIQUITATE ET AUCTORE Joan. Mabillonii Disquisitio.
@@ -327,5 +326,5 @@ Ejusdem farinae est crisis laudati D. Basnagii, quam adnexuit epistolae 87 edit.
 Manent igitur argumenta Mabillonii pro antiquitate Confessionis Chiffletianae immota; quod primarium punctum constituit vir celeberrimus suae Disquisitionis. Manet quoque firma, summa probabilitas de auctore praedicti operis, nimirum Alcuino; quod nobis sufficiat, ut praefatae Confessioni locum demus inter opera Alcuini dubia.
 
 
-[101] {#pl.101.101}
+[101] {#pl.101.101.2}
 The notes of Frobenius to this Disquisitio have been printed by Migne as a separate document at columns 1025 to 1027. Each letter in this text of the Disquisitio refers to the letter of the note in this separate document. His adnotationum signis revocatur lector ad Animadversionem Frobenii adversus Censuras Basnagii, quam ad calcem hujus Disquisitionis exhibemus.[EDIT.] Vid. part. III, n. 32, quae sane Pelagiana vel Semipelagiana non sunt.

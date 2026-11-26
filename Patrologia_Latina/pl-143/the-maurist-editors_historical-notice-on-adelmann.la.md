@@ -1,17 +1,17 @@
 ---
-id: pl.143.6959
-sigla: pl.143.historical-notice-on-adelmann
+id: pl.143.6959.la
+work: pl.143.6959
 title: "Historical notice on Adelmann"
-work: "Historical notice on Adelmann"
 creator: "The Maurist Editors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 143"
+authority-type: father
+edition: "PL 143"
 columns: "143"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/6959.xml)"
 status: current
-anchors: "sigla.reference — {#pl.143.colN}"
+anchors: "migne-column — {#pl.143.colN}"
 ---
 
 # Historical notice on Adelmann
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.143.colN}"
 **Author**: The Maurist Editors  
 **Series**: PL 143  
 **Columns**: 143  
-
 [143] {#pl.143.143}
 Notitia historica in Adelmannum
 NOTITIA HISTORICA IN ADELMANNUM.( Histoire littéraire de la France, tom. VII, pag. 542.)
@@ -131,5 +130,5 @@ Enfin M. l' abbé Galeardi a publié de nouveau ces mêmes rhythmes (Jour. des S
 4o Trithème, qui ne parle point de ces rhythmes, ajoute en général à ce qu' il dit de leur auteur qu' Adelmanne avait composé, tant en prose qu' en vers, plusieurs autres écrits, outre sa lettre à Bérenger. Mais ou ils sont encore cachés dans les bibliothèques ou perdus sans ressource. Il semble qu' ils ne l' étaient pas encore tous au temps du même Trithème, qui donne à entendre (Chr. Hir., t. I, p. 180) qu' il avait lu un de ces écrits, dans lequel Adelmanne donnait de grands éloges à Lambert, l' un de ses disciples, moine de Saint-Laurent de Liége, dont il fut ensuite abbé. Il est à la vérité parlé d' un Lambert dans les rhythmes alphabétiques, mais celui-ci était un professeur qui avait enseigné à Paris, et qui n' était plus au monde lorsqu' Adelmanne le louait; au lieu que Lambert de Saint-Laurent lui survécut. Ainsi l' écrit désigné par Trithème est différent des rhythmes.
 
 
-[143] {#pl.143.143}
+[143] {#pl.143.143.2}
 Quoique alors diocésain de Liége, Adelmanne pouvait être né ailleurs. Valère André (Bib. Belg., p. 5) assure qu' il était Français de langue et de naissance. Haeresiarcha Calvinus, cum illius argumentorum nexibus se mordicus teneri sensisset, honestioremque exitum desperaret, conversus ad injurias, Adelmannum imperitum, barbarum sophistamque appellat. [UGHELLI] in episc, Brixiens., t. IV, p. 540.

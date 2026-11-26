@@ -1,17 +1,17 @@
 ---
-id: pl.131.7135
-sigla: pl.131.sequences
+id: pl.131.7135.la
+work: pl.131.7135
 title: "Sequences"
-work: "Sequences"
 creator: "Notker the Stammerer"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 131"
+authority-type: father
+edition: "PL 131"
 columns: "131–1026C"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7135.xml)"
 status: current
-anchors: "sigla.reference — {#pl.131.colN}"
+anchors: "migne-column — {#pl.131.colN}"
 ---
 
 # Sequences
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.131.colN}"
 **Author**: Notker the Stammerer  
 **Series**: PL 131  
 **Columns**: 131–1026C  
-
 [131] {#pl.131.131}
 Sequentiae
 B. NOTKERI BALBULI SANCTI GALLI MONACHI LIBER SEQUENTIARUM.(Apud Pezium, Thesaurus Anecd. nov., tom. I, part. I.)

@@ -1,17 +1,17 @@
 ---
-id: pg.095.4068
-sigla: pg.95.paschal-canon
+id: pg.095.4068.grc
+work: pg.095.4068
 title: "Paschal Canon"
-work: "Paschal Canon"
 creator: "John of Damascus"
 language: grc
 original-language: yes
-authority-type: patristic
-volume: "PG 95"
+authority-type: father
+edition: "PG 95"
 columns: "239–243"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Graeca (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pg/4068.xml)"
 status: current
-anchors: "sigla.reference — {#pg.95.colN}"
+anchors: "migne-column — {#pg.95.colN}"
 ---
 
 # Paschal Canon
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pg.95.colN}"
 **Author**: John of Damascus  
 **Series**: PG 95  
 **Columns**: 239–243  
-
 [239] {#pg.95.239}
 
 ### 580 ΠΑΣΧΑΛΙΟΝ ΤΟΥ ΑΓΙΟΥ ΙΩΑΝΝΟΥ ΤΟΥ ΔΑΜΑΣΚΗΝΟΥ.

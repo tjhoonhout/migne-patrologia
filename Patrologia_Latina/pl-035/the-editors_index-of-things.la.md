@@ -1,17 +1,17 @@
 ---
-id: pl.035.4174
-sigla: pl.35.index-of-things
+id: pl.035.4174.la
+work: pl.035.4174
 title: "Index of things"
-work: "Index of things"
 creator: "The Editors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 35"
+authority-type: father
+edition: "PL 35"
 columns: "35–2480"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4174.xml)"
 status: current
-anchors: "sigla.reference — {#pl.35.colN}"
+anchors: "migne-column — {#pl.35.colN}"
 ---
 
 # Index of things
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.35.colN}"
 **Author**: The Editors  
 **Series**: PL 35  
 **Columns**: 35–2480  
-
 [35] {#pl.35.35}
 Index rerum
 INDEX RERUM QUAE IN HOC TERTIO VOLUMINE CONTINENTUR.

@@ -1,25 +1,24 @@
 ---
-id: pl.140.623
-sigla: pl.140.addition-to-the-life-of-st-cunigunde
+id: pl.140.623.la
+work: pl.140.623
 title: "Addition to the Life of St. Cunigunde"
-work: "Addition to the Life of St. Cunigunde"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 140"
-columns: "140–0224B"
-source: "The Faith Received (TEI / Migne Patrologia)"
+authority-type: father
+edition: "PL 140"
+columns: "140–224B"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/623.xml)"
 status: current
-anchors: "sigla.reference — {#pl.140.colN}"
+anchors: "migne-column — {#pl.140.colN}"
 ---
 
 # Addition to the Life of St. Cunigunde
 
 **Author**: Uncertain author  
 **Series**: PL 140  
-**Columns**: 140–0224B  
-
+**Columns**: 140–224B  
 [140] {#pl.140.140}
 Additamentum ad vitam S. Cunegundis
 AD VITAM SANCTAE CUNEGUNDIS ADDITAMENTUM.
@@ -27,7 +26,7 @@ Monumenta Germaniae historica, Script. tom. IV, pag. 791.-- « In codice Monacen
 XVI Kal. Martii ordinatio Heinrici imperatoris et Chunigundis imperatricis.
 
 
-[0223A] {#pl.140.0223a}
+[223A] {#pl.140.223a}
 XV Kal. Martii Gisila imperatrix, mater sancti Heinrici imperatoris, obiit.
 VI Kal. Martii adventus sanctae crucis in Confungen.
 III Kal. Martii Heinricus dux, frater Chunigundis imperatricis, obiit.
@@ -37,12 +36,12 @@ VI Nonas Maii Ermindrut abbatissa, soror ejus, obiit.
 XV Kal. Junii Gisilbertus. frater Chunigundis imperatricis, Papiae occisus obiit.
 
 
-[0223B] {#pl.140.0223b}
+[223B] {#pl.140.223b}
 II Nonas Julii Chuonradus imperator Augustus, pater Heinrici imperatoris, obiit.
 III Idus Maii liukart comitissa, soror Chunigundis imperatricis, obiit.
 
 
-[0224A] {#pl.140.0224a}
+[224A] {#pl.140.224a}
 Anno Dominicae incarnationis 1024, indictione septima, III Idus Julii, transitus ad translationem sancti Heinrici imperatoris. Eodem die dedicatio Confungensis ecclesiae, quando velata est domina Chunigundis imperatrix Augusta.
 IV Kal. Aprilis Dietmarus, pater abbatissae Uotae, obiit.
 XIII Kal. Octobris abbatissa Uota, filia sororis Chunigundis imperatricis, obiit.
@@ -51,5 +50,5 @@ V Kal. Novembris Sigefridus Kunuz comes, pater Chunigundis imperatricis, obiit.
 Idus Decembris domina Hedwich comitissa, mater Chunigundis imperatricis, obiit.
 
 
-[0224B] {#pl.140.0224b}
+[224B] {#pl.140.224b}
 Eodem die Agnes imperatrix, ejus consanguinea, obiit.

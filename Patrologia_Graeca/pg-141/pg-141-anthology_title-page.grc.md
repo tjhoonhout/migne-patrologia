@@ -1,17 +1,17 @@
 ---
-id: pg.141.2570
-sigla: pg.141.title-page
+id: pg.141.2570.grc
+work: pg.141.2570
 title: "Title Page"
-work: "Title Page"
 creator: "PG 141 (anthology)"
 language: grc
 original-language: yes
-authority-type: patristic
-volume: "PG 141"
+authority-type: father
+edition: "PG 141"
 columns: "3–7"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Graeca (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pg/2570.xml)"
 status: current
-anchors: "sigla.reference — {#pg.141.colN}"
+anchors: "migne-column — {#pg.141.colN}"
 ---
 
 # Title Page
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pg.141.colN}"
 **Author**: PG 141 (anthology)  
 **Series**: PG 141  
 **Columns**: 3–7  
-
 [3] {#pg.141.3}
 
 

@@ -1,17 +1,17 @@
 ---
-id: pl.137.5868
-sigla: pl.137.the-fall-and-conversion-of-theophilus-the-vicedominus
+id: pl.137.5868.la
+work: pl.137.5868
 title: "The Fall and Conversion of Theophilus the Vicedominus"
-work: "The Fall and Conversion of Theophilus the Vicedominus"
 creator: "Hrotsvitha of Gandersheim"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 137"
+authority-type: father
+edition: "PL 137"
 columns: "137"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5868.xml)"
 status: current
-anchors: "sigla.reference — {#pl.137.colN}"
+anchors: "migne-column — {#pl.137.colN}"
 ---
 
 # The Fall and Conversion of Theophilus the Vicedominus
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.137.colN}"
 **Author**: Hrotsvitha of Gandersheim  
 **Series**: PL 137  
 **Columns**: 137  
-
 [137] {#pl.137.137}
 Lapsus et conversio Theophili Vicedomini
 LAPSUS ET CONVERSIO THEOPHILI VICEDOMINI.

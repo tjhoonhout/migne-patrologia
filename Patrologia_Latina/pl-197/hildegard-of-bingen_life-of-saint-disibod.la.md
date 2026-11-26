@@ -1,17 +1,17 @@
 ---
-id: pl.197.5772
-sigla: pl.197.life-of-saint-disibod
+id: pl.197.5772.la
+work: pl.197.5772
 title: "Life of Saint Disibod"
-work: "Life of Saint Disibod"
 creator: "Hildegard of Bingen"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 197"
+authority-type: father
+edition: "PL 197"
 columns: "197"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5772.xml)"
 status: current
-anchors: "sigla.reference — {#pl.197.colN}"
+anchors: "migne-column — {#pl.197.colN}"
 ---
 
 # Life of Saint Disibod
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.197.colN}"
 **Author**: Hildegard of Bingen  
 **Series**: PL 197  
 **Columns**: 197  
-
 [197] {#pl.197.197}
 Vita S. Disibodi
 VITA SANCTI DISIBODI EPISCOPI ET CONFESSORIS IN DYSEMBERG, TERRITORII MOGUNTINI IN GERMANIA, A SANCTA HILDEGARDE SCRIPTA.( Acta Sanctorum Bolland. Julii tom. II, die 8, p. 581, ex ms. S. Maximi Trevirensis.)
@@ -267,5 +266,5 @@ CAPUT IV. Monachorum dispersio, reditus: sacri corporis per S. Bonifacium transl
 54. Sic Deus et hic fecit, quoniam vacillantem opinionem abstulit, et veritatem fiducialiter incedentem prodire jussit. Idem itaque Deus istos, qui in praedicto loco manebant et manent, ut praedictum est, saepius purgavit, sicut et alios quamplurimos saepius castigavit, ita tamen quod ex toto non deseruit, quemadmodum Israel fecit, qui cum bonum incepissent, propter multas vanitates, quas deinde perpetrabant, plurimas persecutiones passi sunt, et qui etiam in malitioso tempore requirentur, et sic per omnia non peribunt. Nunc autem laus Deo sit, qui contra antiquum serpentem semper praeliatur, ita quod omnem rugam peccati usque ad consummationem saeculi purgavit, ubi et omnis constitutio fidelium suorum pleniter apparebit, in eam primum ordinavit: et tunc antiquus hostis ad plenum confundetur, quia nec sibi, nec aliis prodesse, nec gloriam ulli dare poterit. Verba itaque haec vera sapientia protulit: Ego autem paupercula, in lecto aegritudinis meae jacendo, haec omnia vidi et audivi, et scribere coepi et finivi; sed Deus potestatem habet, me a lecto erigere, si sibi placuerit. Amen.
 
 
-[197] {#pl.197.197}
+[197] {#pl.197.197.2}
 De hac legenda, ex « mystica visione » seu revelatione scripta actum est in admonitione praevia. Mentem suam non satis clare explicat auctor, sed nihil mutare voluimus: videri potest editio Surii, magis expolita. Diximus etiam supra, loco citato, nonnullas sacrae Scripturae sententias, singulari commentatione a S. Hildegarde expositas, quas scrupulosius expendere, fori nostri non est. An vero istiusmodi interpretationes ad veras revelationes pertineant, aliorum esto judicium. Obscura omnia sunt, quae hic de sancti genere, parentum fuga, etc., memorantur: hoc vero plane mirum, eos ad flumen consedisse, « quod de mari funderetur, » nisi sinum aliquem, aut fluvii ostium indicet, in quod maris aestus, statis temporibus undas repelleret. Caetera, ut semel dicam, et hic et in sequentibus, ad locos communes reducenda sunt. De his et aliis omnibus sacrarum litterarum moralibus interpretationibus plura non addam. Divinarunt aliqui, per « istius regionis partes, » designari Dublinium, ubi nempe per ea tempora episcopus fuerit S. Disibodus, idque Wilsonus et Sirinus adoptari posse censuerunt. Sed hujusmodi anachronismos supra rejecimus. Quid hic intelligas in tanta rerum confusione? Ansam inde accepit Sirinus disquirendi utrum Pelagiana haeresis eo tempore in Hibernia repullulasset: at si id indicare voluisset auctor, paulo distinctius locuta fuisset. Vides, totum hoc caput, tot verbis amplificatum, ad haec paucula historica contrahi posse: S. Disibodus, in Hibernia nobili genere ortus, pie educatus et in litteris eruditus, anno aetatis trigesimo sacerdos consecratur; inde ad episcopatum, nescio quem, evectus, post multas insidias et persecutiones ab impiis toleratas, ab iisdem demum expulsus est. En alterum decennium « regionibus peragrandis » impensum; ast quo terrarum perrexerit, ubi moram aliquam fecerit, nusquam declarat Vitae auctor. Si tot regiones peragraverit sanctus, haud dubium quin et alibi « S. Benedicti famam » audire potuerit. Norunt Germani Stauden, pro frutetis, unde formari debuisset Staudernheim; forte melius nomen loci expressit Trithemius, ubi scribit Sobernheim: verum in appendice miraculorum rursus legitur Studernheim. Ex his patet, nec monachum ord. S. Benedicti, nec abbatem fuisse S. Disibodum, quod supra etiam non semel monuimus. Hinc mirum videri non debet, si Rabanus ignoraverit episcopum fuisse. Horum verborum sensum sic retulit jam dicta tabella aeri incisa: « In humili loco oratorii, ubi Deo solitarius servivi, sepelite me. » Ista autem sic reddita sunt: « O Pater! quid erit, cum te pastorem perdemus? » Vult dicere, opinor, tam frequentia fuisse miracula, ut iis insolentius exsultarent homines, eaque sensim vilipenderent, ut ex sequentibus satis colligitur. Quo vergat, aut quo huc adductum fuerit longum istud parergum, fallor, si quis satis perspiciat. De hac prima monachorum e monte suo migratione hic confuse descripta atque item de secutis aliis casibus, in primo Commentarii paragrapho satis dictum est. Item de elevatione sacri corporis per S. Bonifacium, aliisque translationibus, ut hic frustra sit plures adnotationes congerere. Expresse hic notat S. Hildegardis duplicem festivitatem; at quod mirere, ne quidem diem signat, quo prima ista elevatio facta, ejusque memoria celebrata fuerit.

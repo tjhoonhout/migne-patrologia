@@ -1,17 +1,17 @@
 ---
-id: pl.108.7810
-sigla: pl.108.commentary-on-the-book-of-ruth
+id: pl.108.7810.la
+work: pl.108.7810
 title: "Commentary on the Book of Ruth"
-work: "Commentary on the Book of Ruth"
 creator: "Rabanus Maurus"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 108"
+authority-type: father
+edition: "PL 108"
 columns: "108–1222D"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7810.xml)"
 status: current
-anchors: "sigla.reference — {#pl.108.colN}"
+anchors: "migne-column — {#pl.108.colN}"
 ---
 
 # Commentary on the Book of Ruth
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.108.colN}"
 **Author**: Rabanus Maurus  
 **Series**: PL 108  
 **Columns**: 108–1222D  
-
 [108] {#pl.108.108}
 Commentarium in librum Ruth
 INCIPIT COMMENTARIUM IN LIBRUM RUTH.

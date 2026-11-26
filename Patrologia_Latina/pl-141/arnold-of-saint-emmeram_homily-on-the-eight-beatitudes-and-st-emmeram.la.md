@@ -1,17 +1,17 @@
 ---
-id: pl.141.556
-sigla: pl.141.homily-on-the-eight-beatitudes-and-st-emmeram
+id: pl.141.556.la
+work: pl.141.556
 title: "Homily on the Eight Beatitudes and St. Emmeram"
-work: "Homily on the Eight Beatitudes and St. Emmeram"
 creator: "Arnold of Saint Emmeram"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 141"
+authority-type: father
+edition: "PL 141"
 columns: "141"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/556.xml)"
 status: current
-anchors: "sigla.reference — {#pl.141.colN}"
+anchors: "migne-column — {#pl.141.colN}"
 ---
 
 # Homily on the Eight Beatitudes and St. Emmeram
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.141.colN}"
 **Author**: Arnold of Saint Emmeram  
 **Series**: PL 141  
 **Columns**: 141  
-
 [141] {#pl.141.141}
 Homilia de octo beatitudinibus et S. Emmerammo.
 ARNOLDI EX COMITE VOHBURGENSI MONACHI ET DECANI EMMERAMMENSIS ORD. S. BENED. HOMILIA DF OCTO BEATITUDINIBUS ET SANCTO EMMERAMMO.(Apud P. R. PEZ, Thes. Anecd., tom. IV, p. II, p. 29, ex ms. cod. bibliothecae Emmeramm.)
@@ -81,5 +80,5 @@ Harum octo beatudinum, nec non et nonae, quae solis, ut diximus, martyribus conv
 Cumque summis polleret virtutibus, in apice summo illud evangelicum dictum volvere coeperat animo: Cui plus committitur, plus ab eo exigitur; timens ne talentum sibi creditum sine lucro reportaret ad Christum, cum decoro comitatu clericorum futurum se praedicatorem destinaverat ad gentem Hunnorum; quae tunc temporis, lumine veritatis obcaecata, diversis idolorum cultibus se submittebat devota. Cumque ab hac nutu divino prohibitus, per triennium fidei semina in Norico spargeret, et multos ad lucem, quae Christus est, in ea converteret, cum palma martyrii, permirabiliter consummati, migravit ad Dominum: cui laus est et gloria per infinita saecula saeculorum. Amen. Arnolt Abba logon tractat, quem dixerat oon. Mercedem gratis monadem dans octo beatis.
 
 
-[141] {#pl.141.141}
+[141] {#pl.141.141.2}
 Id est Y,

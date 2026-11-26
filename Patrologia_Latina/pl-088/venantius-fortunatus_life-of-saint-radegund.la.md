@@ -1,17 +1,17 @@
 ---
-id: pl.088.8702
-sigla: pl.88.life-of-saint-radegund
+id: pl.088.8702.la
+work: pl.088.8702
 title: "Life of Saint Radegund"
-work: "Life of Saint Radegund"
 creator: "Venantius Fortunatus"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 88"
+authority-type: father
+edition: "PL 88"
 columns: "88"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/8702.xml)"
 status: current
-anchors: "sigla.reference — {#pl.88.colN}"
+anchors: "migne-column — {#pl.88.colN}"
 ---
 
 # Life of Saint Radegund
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.88.colN}"
 **Author**: Venantius Fortunatus  
 **Series**: PL 88  
 **Columns**: 88  
-
 [88] {#pl.88.88}
 Vita S. Radegundis
 VITA S. RADEGUNDIS REGINAE.
@@ -28,155 +27,155 @@ VITA S. RADEGUNDIS REGINAE.
 PROLOGUS.
 
 
-[0497C] {#pl.88.0497c}
+[497C] {#pl.88.497c}
 1. Redemptoris nostri tantum dives est largitas, ut in sexu muliebri celebret fortes victorias, et corpore fragiliores ipsas reddat feminas virtute mentis inclytae gloriosas. Quas habentes nascendo mollitiem, facit Christus robustas ex fide; ut quae videntur imbecilles, dum coronantur ex meritis, a quo efficiuntur fortes, laudem sui cumulent Creatoris, habendo in vasis fictilibus thesauros coeli reconditos: in quarum visceribus cum suis divitiis ipse rex habitator est Christus. Quae mortificantes se saeculo, despecto terrae consortio, defaecato [ Al., deserto] mundi contagio, non confidentes in lubrico, non stantes in lapsu, quaerentes vivere Deo, ad gloriam Redemptoris sunt copulatae paradiso. In quo est pariter numero, cujus vitae praesentis cursum, licet sermone privato, ferre tentavimus in publicum, ut cujus est vita cum Christo in gloria, memoria relata celebretur in mundo.
 
 ### VITA INCIPIT.
 
 
-[0498C] {#pl.88.0498c}
+[498C] {#pl.88.498c}
 VITA INCIPIT.
 2. Beatissima igitur 1 Radegundis, natione barbara, de regione Thoringa, avo rege Bassino, patruo Hermenfrido, patre rege Berethario, in quantum altitudo saeculi tangit, regio de germine orta, celsa licet origine, multo celsior actione. Quae cum summis suis parentibus brevi mansisset tempore, tempestate barbarica, 2 Francorum victoria regione vastata, vice Israelitica exit et migrat de patria. Tunc inter ipsos 3 victores, cujus esset in praeda regalis puella, fit contentio de captiva. Et nisi reddita fuisset, transacto certamine, in se reges arma movissent. Quae veniens in sortem praecelsi regis Chlotarii, in Veromandensem ducta 4 Attejas, in villa regia nutriendi causa custodibus est deputata. Quae puella inter alia opera quae sexui ejus congruebant, litteris est erudita: frequenter loquens cum parvulis, si conferret sors temporis, martyr fieri cupiens. Indicabat adolescens jam tunc merita senectutis, obtinens pro parte quae petiit. Denique dum esset in pace florens Ecclesia, ipsa est a domesticis persecutionem perpessa. Jam tunc id agens infantula quidquid sibi remansisset in mensa, collectis parvulis, lavans capita singulis, compositis sellulis, porrigens aquam manibus, ipsa cibos inferebat, ipsa miscebat infantulis. Hoc etiam praemeditans cum Samuele 5 parvulo clerico gerebat: facta cruce lignea praecedente, subsequentes psallendo ad oratorium cum gravitate matura simul parvuli properabant. Et ipsa tamen cum sua veste nitidans pavimentum. Circa altare vero cum 6 facitergio jacentem pulverem colligens, foris cum reverentia recondebat potius quam 7 vergebat. Quam cum praeparatis expensis 8 Victuriaci voluisset rex praedictus accipere, per 9 Beralcham ab Attejas nocte cum paucis elapsa est. Deinde Suessionis cum eam direxisset, ut reginam erigeret, 10 evitans pompam regalem, ne saeculo cresceret, sed cui debebatur et humana gloria, non mutatur.
 
 
-[0499B] {#pl.88.0499b}
+[499B] {#pl.88.499b}
 3. Nubit ergo terreno principi, nec tamen separata a coelesti. Ac dum sibi accessisset saecularis potestas, magis quam permitteret dignitas, se plus inclinavit voluntas. Subdita semper Deo, sectans monita sacerdotum, plus participata Christo quam sociata conjugio. Illo vero sub tempore tentamus patefacere de multis pauca quae gesserit. Ideo juncta principi, timens ne Deo degradasset cum mundi gradu proficeret, se sua cum facultate eleemosynae dedicavit. Nam cum sibi aliquid de tributis accideret, ex omnibus quae venissent ad eam, ante dedit decimas quam recepit. Deinde quod supererat monasteriis dispensabat; et quo ire pede non poterat, transmisso munere circuibat. A cujus munificentia nec ipse se abscondere potuit eremita; et sicuti ne premeretur a sarcina, quod acceperat erogabat. Apud quam egeni vox non inaniter sonuit, nec ipsa eam surda praeteriit: saepe donans indumenta, credens sub inopis veste Christi membra se tegere, hoc se reputans perdere quidquid pauperibus non dedisset.
 
 
-[0499D] {#pl.88.0499d}
+[499D] {#pl.88.499d}
 4. Adhuc animum tendens ad opus misericordiae, Attejas domum instruit, ubi lectis culte compositis, congregatis egenis feminis, ipsa eas lavans in thermis, morborumque curans putredines, virorum capita diluens, ministerium faciens, quos ante lavarat eisdem sua manu miscebat, ut fessos de sudore sumpta potio recrearet. Sic devota femina nata et nupta regina, palatii domina, pauperibus serviebat ancilla. In mensa vero subocculte, ne forte cognosceretur ab aliquo, ante se posito cum legumine ferculo, inter epulas regum, more trium puerorum, fava [faba] vel lenticula delectabiliter vescebatur. 11 De cursu vero decantando, etsi sederet in prandio, excusans se regi aliquo casu, ut Deo redderet debitum, se subducebat convivio. Quae egressa Domino psallebat, et curiose requirebat quali cibo foris pauperes refecissent.
 
 
-[0500B] {#pl.88.0500b}
+[500B] {#pl.88.500b}
 5. Item nocturno tempore, cum reclinaret cum principe, rogans se pro humana necessitate consurgere, levans egressa cubiculo, tandiu ante secretum orationi incumbebat, jactato cilicio, ut solo calens spiritu jaceret gelu penetrata, tota carne praemortua: non curans corporis tormenta, mens intenta paradiso, leve reputans quod ferret, tantum ne Christo vilesceret. Inde regressa cubiculum, vix tepefieri poterat vel foco vel lectulo. De qua regi dicebatur habere se potius jugalem monacham quam reginam. Unde et ipse irritatus pro bonis erat asperrimus. Sed illa pro parte leniens, pro parte tolerabat modeste rixas illatas a conjuge.
 6. Diebus vero Quadragesimae satis est scire qualiter se retexit inter vestes regias singulariter poenitens. Igitur appropinquante jejunii tempore mittens ad religiosam monacham, nomine Piam, in sancto proposito, illa dirigebat veneranter in linteo sigillatum cilicium; quod sancta induens ad corpus, per totam Quadragesimam subter veste regia, dulci portabat in sarcina. Transactis diebus similiter sigillatim retransmittebat cilicium. Sin autem rex deesset, quis credat qualiter se orationi diffunderet, qualiter se tanquam praesentis Christi pedibus alligaret; et quasi repleta deliciis, sic longo jejunio satiaret in lacrymis? Cui, despecto ventris edulio, Christus tota refectio et tota fames erat in Christo.
 
 
-[0500C] {#pl.88.0500c}
+[500C] {#pl.88.500c}
 7. Illud qua pietate peragebat sollicita, ut quae per oratoria, vel loca venerabilia, tota nocte perlucerent, candelas suis manibus factas jugiter ministrabat? Unde hora serotina dum ei nuntiaretur tarde quod eam ad mensam rex quaereret, circa res Dei dum satagebat, rixas habebat a conjuge, ita ut vicibus multis princeps per munera satisfaceret quod ei per linguam peccasset.
 
 
-[0501A] {#pl.88.0501a}
+[501A] {#pl.88.501a}
 8. Ad cujus opinionem si quis servorum Dei visus fuisset vel per se, vel 12 vocatus occurrere, videres illam coelestem habere laetitiam, et hora noctis recursa cum paucis pergens et intimis per nivem, lutum, vel pulverem, aqua calida parata, ipsa lavabat et tergebat venerandi vestigia; nec resistente servo Dei, et propinabat in patera. Sequenti die curam domus committens 13 creditariis, ipsa se totam occupabat circa viri justi verba; circa salutis instituta, et circa adipiscenda vitae coelestis commercia retentabatur per dies. Et si venisset pontifex, in aspectu ejus laetificabatur, et remuneratum relaxabat ipsa tristis ad propria.
 
 
-[0501B] {#pl.88.0501b}
+[501B] {#pl.88.501b}
 9. Illud quoque quam prudenter totum pro sua salute providebat impendere: quoties quasi 14 mafortem novum, lineum sabanum, auro vel gemmis ornatum more vestiebat de barbaro, a circumstantibus puellis si laudaretur pulcherrimum, indignam se adjudicans tali componi linteolo, mox exuens se vestimento, dirigebat loco sancto, quisquis esset in proximo, et pro palla ponebatur divinum super altare.
 10. Qualiter vero si quis pro culpa criminali, ut assolet, a rege deputabatur interfici, sanctissima regina moriebatur cruciatu, ne designatus reus moreretur in gladio! Qualiter concursabat per domesticos fideles servientes et proceres, quorum blandimentis mulcebat animum principis, donec in ipsa ira regis, unde processerat sors mortis, inde curreret vox salutis!
 
 
-[0501C] {#pl.88.0501c}
+[501C] {#pl.88.501c}
 11. His igitur beatis actibus occupatam intantum provexit divina clementia, ut etiam adhuc in palatio laica, domino largiente, declararentur per eam miracula. Denique in 15 Perunna villa post prandium dum ambularet per hortum sanctissima, rei retrusi pro crimine succurri sibi clamabant, vociferantes de carcere. Ipsa quid esset interrogat. Mentiuntur ministri quod mendicorum turba quaereret eleemosynam. Credens hoc illa, transmittit quo indigebat inopia. Interea a judice compelluntur tacere qui tenebantur in compede. Cum vero 16 nox supervenisset, dum sibi cursum diceret, fractis vinculis soluti occurrunt sanctae de carcere. Quo cognito reos se viderunt qui beatae mentiti sunt, dum qui rei fuerant de catenis soluti sunt.
 
 
-[0502A] {#pl.88.0502a}
+[502A] {#pl.88.502a}
 12. Et quoniam frequenter aliqua occasione, Divinitate prosperante, casus cedit ad salutem; ut haec religiosius viveret, frater 17 interficitur innocenter [ Al., innocens]. Directa igitur a rege veniens ad beatum Medardum Noviomago, supplicat instanter ut ipsam mutata veste Domino consecraret. Sed memor dicentis Apostoli (I Cor. VII) : Si qua ligata sit conjugi, non quaerat dissolvi, differebat reginam ne veste tegeret monacham. Adhuc beatum virum perturbabant proceres, et per basilicam graviter ab altari retrahebant, ne velaret regi conjunctam, ne videretur sacerdoti ut praesumeret principi subducere reginam, non publicanam, sed 18 publicam; quo sanctissima cognito, intrans in sacrarium, monachica veste induitur, procedit ad altare, beatissimum Medardum his verbis alloquitur dicens: Si me consecrare distuleris, et plus hominem quam Deum timueris, de manu tua a pastore ovis anima requiratur. Quo ille contestationis concussus tonitruo, manu superposita, consecravit 19 diaconam.
 
 
-[0502C] {#pl.88.0502c}
+[502C] {#pl.88.502c}
 13. Mox indumentum nobile, quo celeberrima die solebat pompa comitante regina procedere, exuta ponit in altare, 20 blattas [ Al., blattis] gemmataque ornamenta: mensam divinae gloriae tot donis onerat per honorem. Cingulum auri ponderatum fractum dat in opus pauperum. Similiter accedens ad cellam sancti 21 Jumeris die uno quo se ornabat felix regina, composito sermone ut loquar barbaro, 22 stapionem, camisas, manicas, 23 cofeas, fibulas, cuncta auro, quaedam gemmis exornata, per circulum sibi profutura, sancto tradit altari. Inde procedens ad cellam venerabilis 24 Datdonis, die qua debuit ornari praestanter in saeculo, quidquid indui poterat, censu divite femina, abbate remunerato, totum dedit coenobio. Aequiter [ Al., similiter] sancti 25 Gundulfi, post facti 26 Mettis episcopi, progressa receptaculo, non minore laboratu nobilitavit 27 Synergium.
 
 
-[0503A] {#pl.88.0503a}
+[503A] {#pl.88.503a}
 14. Hinc felici navigio Turonis appulsa, quae suppleat eloquentia, quantum officiosam, quantumque se monstravit munificam? Quid egerit circa sancti Martini atria, templa, basilicam, flens, lacrymis insatiata, singula jacens per limina, ubi missa 28 revocata, vestibus et ornamento, quo se clariori cultu solebat ferre in palatio, sacrum componit altare. Hinc cum in vicum 29 Condatensem, ubi gloriosus vir Martinus et Christi satis intimus senator migravit de saeculo, ancilla Domini pervenisset, dedit non inferiora, Domini crescens in gratia.
 
 
-[0503B] {#pl.88.0503b}
+[503B] {#pl.88.503b}
 15. Hinc cum in villa 30 Suaedas, Pictavo territorio, juxta praedictum vicum decenter accederet, itinere prosperante, qualiter se gessit per singula, quis enumeret infinita? Quae in mensa sub 31 fladone segalatium [ Al., siligineum] panem absconsum, et hordeaceum manducabat occulte, sic ut nemo perciperet. Nam ex illo tempore quo beato Medardo consecrante velata est, usque ad infirmitatem, praeter legumen ex olera, non pomum, piscem, vel ovum, nec quid aliud edit; potum vero praeter aquam mulsam, atque 32 piratium non bibit; 33 vini vero puritatem, aut 34 medi decoctionem, cervisiaeque turbidinem non contigit.
 
 
-[0504A] {#pl.88.0504a}
+[504A] {#pl.88.504a}
 16. Tum more sancti Germani [ Antissiodorensis ] jubet sibi molam secretissime deferri, ad quam tota Quadragesima tantum laboravit, quantum quatriduana refectio postulavit. Oblationes etiam suis manibus faciens, locis venerabilibus incessabiliter dispensavit. Ergo apud sanctam non minus usus misericordiae, quam erat concursus de plebe, ut nec deesset qui peteret, nec deficeret quod donaretur. Mirandum ut omnibus satisfaceret, unde thesauri tot exsuli, unde tot divitiae peregrinae.
 
 
-[0504B] {#pl.88.0504b}
+[504B] {#pl.88.504b}
 17. Quantum expendebat diurna redemptio, sola sciebat quae petentibus deportabat. Nam praeter quotidianam mensam, qua refovebat 35 matriculam, duodus semper diebus sabbati, quinta et sabbato, vicibus balneo parato ipsa succincta de 36 sabano [ Al., linteo] capita lavans egenorum, defricans, quidquid erat, crustam, scabiem, tineam nec purulentam fastidiens, interdum et vermes extrahens, purgans cutis putredines, sigillatim capita pectebat ipsa quae laverat. Ulcera vero cicatricum, quae cutis laxa detexerat, aut ungues exasperaverant, more evangelico, oleo superfuso, mulcebat morbi contagium. Mulierum vero descendentium in tinam, ipsa cum sapone a capite usque ad plantam membra singula diluebat. Egredientibus exinde si cui veterata indumenta conspiceret, tollens rasa, nova reddens: ante pannosos, faciebat venire cultos ad prandium; quibus congregatis, ministerio parato, ipsa aquam sive mappam singulis porrigebat, et invalidis ipsa pariter os et manus tergebat. Hinc tribus ferculis illatis, farcitis deliciis, stans ante prandentes jejuna, praesens convivis, ipsa incidebat panem, carnem, vel quidquid apponeret. Languidis autem et caecis non cessabat ipsa cibos cum cochleari porrigere, hoc praesentibus duabus, sed se sola serviente, ut nova Martha satageret, donec potulenti [ Al., purulenti] fratres laeti fierent conviviis. Tunc illa removens se loco, ut ablueret manus, jam bene culto convivio tota gratificabatur. Si quid 37 audiret de fremitu, jubebat tamen ut sederent, donec vellent assurgere.
 
 
-[0505B] {#pl.88.0505b}
+[505B] {#pl.88.505b}
 18. Venerabili vero omni Dominico die hoc habebat in canone, vel aestate vel hieme, ut pauperibus collectis primo merum sua manu de potu dulci porrigeret, puellae postea committens, ut omnibus illa propinaret: quia ipsa festinabat orationi occurrere, quo et cursum consummaret, et sacerdotibus ad mensam invitatis occurreret, quos adhuc regali more, ad propria cum redirent, sine munere non laxaret.
 
 
-[0505C] {#pl.88.0505c}
+[505C] {#pl.88.505c}
 19. Hanc quoque rem intremiscendam qua peragebat dulcedine! Cum leprosi venientes signo facto se proderent, jubebat adminiculae ut unde vel quanti essent pia cura requireret. Qua sibi renuntiante, parata mensa, 38 missorium, cochleares, cultellos, 39 cannas, potum et calices sola subsequente intromittebatur furtim, quo se nemo perciperet 40 . Ipsa tum mulieres variis leprae maculis perfusas comprehendens in amplexu, osculabatur et vultum, toto diligens animo. Deinde posita mensa ferens aquam calidam, facies lavabat, manus, ungues et ulcera, et rursus administrabat ipsa pascens per singula. Recedentibus praebebat aurum, vel vestimenta, vix una teste munifica. Ministra tamen praesumebat eam blandimentis sic appellare: Sanctissima domina, quis te osculetur, quae sic leprosos amplecteris? Illa respondit benevole: Vere si me non osculeris, hinc mihi cura nec ulla est.
 
 
-[0506A] {#pl.88.0506a}
+[506A] {#pl.88.506a}
 20. Quae tamen, praestante Deo, diverso fulsit miraculo. Denique si quis pustulae desperaret de vulnere, offerebat ministra sanctae folium pampini, mentiens sibi opus hoc esse. Sicque vix obtento signaculo portans ad desperatum, vulneri superposito mox occurrebat remedium. Itidem frigoriticus qui venisset, aut languidus, dicens in somnis se vidisse ut pro sua salute feminae sanctae occurreret, offerens [ Bolland., offerebat] candelam alicui ex ministris, qua accensa per noctem morbus accipiebat mortem, morbidus sanitatem. Quoties autem cum cognovisset decubantem in lectulo, portans poma peregrina, dulce simul et calidum, reficiebat aegrotum: et qui nec decimo jam die quid percepisset, cibaria ipsa mox administrante, languidus accipiebat cibum pariter et salutem? quod tamen ipsa imperabat, ne quis 41 proferret in fabula.
 
 
-[0506B] {#pl.88.0506b}
+[506B] {#pl.88.506b}
 21. Quanta vero congressio popularis exstitit die qua se sancta deliberavit recludere, ut quos plateae non caperent ascendentes tecta complerent! Quid autem sanctissima jejunii, obsequii, humilitatis, charitatis, laboris et cruciatus ferventer indepta sit, si quis cuncta percurreret, ipsam praedicaret tam confessorem quam martyrem. Ergo venerabilem praeter diem Dominicum fuit sacratissimae omnis dies [ Al., omnibus diebus] jejunium: lenticulae vel oleris prope jejuna refectio; non avem, piscem, vel pomum, vel ovum habens edulium. Panis vero deliciarum segalatium fuit aut hordaceum, quem absconsum sub fladone sumebat, ne quis perciperet. Haec fuit etiam potio aqua mulsa, piracium, sed modice libata sitibunda potatio.
 
 
-[0506C] {#pl.88.0506c}
+[506C] {#pl.88.506c}
 22. Prima quoque Quadragesima, qua se reclusit in cellula, donec fuisset transacta, panis non sumpsit cibaria, nisi die Dominica, sed tantum radices herbarum, aut olera de malvis sine olei gutta, sine sale composita. Verum aquae toto jejunio nec sumens duo sextaria, hinc tanta siti laborabat, ut faucibus desiccatis, vix psalmum diceret arida. Cilicium etiam habens ad corpus pro linteo jugiter; cursum decantans peragebat vigilias: ante se cinerem stratum superjecto cilicio, hoc utebatur pro lectulo: ipsa requies fatigabat, cui parum videbatur hoc sustinere corpusculum 42 .
 
 
-[0506D] {#pl.88.0506d}
+[506D] {#pl.88.506d}
 23. Adhuc monachabus omnibus soporantibus calciamenta tergens et ungens, retransmittebat per singulas. Aliis Quadragesimis 43 aliquid relaxatius [ Al., relaxans] quinta feria sumebat, deinde Dominica. Nam et reliquo tempore praeter dies Paschales ac summae festivitatis, donec infirmitas permisit, in cinere et cilicio semper vitam duxit austeram. Prius se levans ut psalleret quam congregatio surrexisset. Nam de officiis monasterialibus nihil sibi placuit, nisi prima serviret, et ipsa se castigabat, si bonum post alteram ageret. Ergo suis vicibus scopans monasterii plateas simul et angulos, quidquid erat foedum purgans, et sarcinas quas alii horrent videre non abhorrebat evehere. Secretum etiam purgare opus non tardans, sed occupans [ Al., scopans]; ferens fetores stercoris, credebat se minorem sibi, si se non nobilitaret vilitate servitii. Ligna supportans brachiis, focum flatibus, et forcipibus admovens, calens, nec laesa se retrahens, extra suam hebdomadam infirmantibus serviens. Ipsa cibos decoquens, aegrotis facies abluens, ipsa calidum porrigens visitabat quos fovebat, jejuna rediens cellulam.
 
 
-[0507B] {#pl.88.0507b}
+[507B] {#pl.88.507b}
 24. Illud quoque quis explicet quanto fervore excitata ad coquinam concursitabat, suam faciens septimanam? Denique nulla monacharum nisi ipsa de 44 posticio, quantum ligni opus erat, sola ferebat in sarcina. Aquam de puteo trahebat et dispensabat per vascula. Olus purgans, legumen lavans, flatu focum vivificans; et ut decoqueret escas, satagebat exaestuans. Vasa de foco ipsa levans, discos lavans et inferens. Hinc consummatis conviviis ipsa vascula diluens, purgans nitide coquinam, quidquid erat lutulentum ferebat foras in locum designatum [ Al., in ima purgamina]. Inde per aegrotantes inferens necessaria, ibat non tepida, et priusquam exciperet 45 Arelatensem regulam, hebdomada sub transacta sufficienter 46 ad omnes calidam faciebat. Humilitate sanctissima pedes lavans et osculans, et adhuc omnes prostrata deprecabatur veniam negligentia pro commissa.
 
 
-[0507C] {#pl.88.0507c}
+[507C] {#pl.88.507c}
 25. Itaque post tot labores, quas sibi poenas 47 intulerit, et ipsa quae voce refert, perhorrescit. Quadam vice dum sibi latos tres circulos ferreos, diebus Quadragesimae, collo vel brachiis nexuit, et tres catenas inserens circa suum corpus dum alligasset astricte, inclusit durum ferrum caro tenera supercrescens. Et transacto jejunio cum voluisset catenas sub cute clausas extrahere nec valeret, caro per dorsum atque pectus super ferrum catenarum est incisa per circulum, ut sanguis fusus ad extremum exinaniret corpusculum.
 
 
-[0508A] {#pl.88.0508a}
+[508A] {#pl.88.508a}
 26. Inde vice sub altera, jussit fieri laminam in signo Christi aurichalcam, quam accensam in cellula locis duobus corporis altius sibi impressit, tota carne decocta. Sic spiritu flammante membra faciebat ardere. Adhuc aliquid gravius in se ipsa tortrix excogitans, una Quadragesimarum super austerum jejunium et sitis torridae cruciatum, adhuc lima cilicii membra tenera setis asperis dissipante, jubet portari 48 aquamanile ardentibus plenum carbonibus. Hinc discedentibus reliquis, membris trepidantibus, animus armatur ad poenam, tractans, quia non essent persecutionis tempora, a se ut fieret martyr. Inter haec ut refrigeraret tam ferventem animum, incendere corpus deliberat; apponit aera candentia, stridunt membra cremantia, consumitur cutis, et intima, quo attigit ardor, fit fossa; tacens tegit foramina, sed computrescens sanguis manifestabat quod vox non prodebat in poena. Sic femina pro Christi dulcedine tot amara libenter excepit! Hinc actum est ut quod ipsa abdiderit, hoc miracula non tacerent.
 
 
-[0508B] {#pl.88.0508b}
+[508B] {#pl.88.508b}
 27. Itaque matrona Gislaadis proceris, nomine 49 Bella, sed longa caecitate miserrima, rogavit se de Francia Pictavis ad sanctae duci devote praesentiam. Quam licet tarde exorata, sibi fecit occurri per tetrae noctis silentia. Prostrata cujus ad genua ut dignaretur oculos ejus signare, vix impetrat. Quae mox ut in nomine Christi signum crucis impressit, caecitas fugit, lux rediit, et nocturno sub tempore orbae diu dies inluxit; ita ut tracta cum venisset, nullo ducente recederet.
 
 
-[0508C] {#pl.88.0508c}
+[508C] {#pl.88.508c}
 28. Item puella Fraifledis, inimico instigante, dum torqueretur tam nequiter, sacras inter manus sanctae, nec data dilatione, curari promeruit. Nec illud praetereatur tempus beatae, quod praestitit. Femina quaedam Leubilis, dum vexaretur in rure ab adversario graviter, sequenti die sancta orante, nova Christi curatione in scapula, crepante cute et verme foras exeunte, sana est reddita publice; et ipsum vermem calcans pede liberata se retulit.
 
 
-[0509A] {#pl.88.0509a}
+[509A] {#pl.88.509a}
 29. Illud quod gessit in secreto proferatur in populum. Monacha quaedam toto anno in die gelata frigore, per noctem cremata igni, sex mensibus nec gressum movens, cum jaceret exanimis, sanctae de ejus infirmitate soror altera nuntiavit. Et quia perinanis esset, tepidam fieri praecepit, ipsam aegrotam ad se facit in cellula deportari, et in tepida deponi. Hinc jubet omnes removeri, remanente tantum sola simul aegrota cum medica fere per horas duas. Quantum est corporis forma a capite usque ad plantam, infirma membra combajulat. Dehinc quo manus attingebat, fugiebat dolor de languida; et quam duae deposuerant, exiit salubris de tepida. Quae vinum nec odorabat, accepit, bibit, et refecta est. Quid plura? sequenti die cum jam speraretur [ pro crederetur] migrare de saeculo, salva processit in publicum.
 
 
-[0509B] {#pl.88.0509b}
+[509B] {#pl.88.509b}
 30. Adjiciatur laudi quod non deperit merito. Mulier quaedam dum inimici invasione graviter laboraret, et vix ad sanctam potuissent hostem rebellem adducere, imperat adversario ut se suo cum timore pavimento prosterneret. Mox ad beatae sermonem in terram se dejiciens, qui timebatur extimuit. Cui sancta plena fide cum calcasset in cervice, fluxu ventris egressus est. Est et in rebus minimis magna gloria Creatoris. Ergo casu cum glomus, quem sancta filaverat, perpenderet de camera, veniens sorex ut tangeret, antequam filum incideret, mortuus in morsu pependit.
 
 
-[0509C] {#pl.88.0509c}
+[509C] {#pl.88.509c}
 31. Inseratur operi res tam digna miraculo. Florejus quidam nomine, homo ejusdem sanctae, pro piscatione dum in mare satageret, oborto ventorum turbine, fluctuum surgente mole, 50 nec tam nauta sentinante [sentinam ejiciente] quam unda supervergente, cum navis plena submergeretur, in extremitate clamat: Sancta Radegundis, dum tibi obedimus, non subsidamus naufragio; sed obtine apud Deum ut liberemur de pelago. Quo dicto, mox fugata nube, reddita serenitate, unda cadente, prora surrexit.
 32. Goda, puella saecularis, post Deo monacha serviens, dum longo sub tempore lecto flebilis decubaret, et impenso multo medicamine plus langueret, facta candela ad mensuram suae staturae, Domino miserante in nomine sanctae feminae, qua hora frigus speraret, lumen ascendit et tenuit, cujus beneficio ante fugata sunt frigora quam esset candela consumpta.
 
 
-[0509D] {#pl.88.0509d}
+[509D] {#pl.88.509d}
 33. Si propter brevitatem multa praetermittimus, plus peccamus. Igitur purgatis velociter reliquis, dilato remedio, carpentarii cujusdam uxor, 51 dum plurimis diebus energumeno torqueretur, venerabilis ejus abbatissa 52 joculariter dicit ad sanctam: Crede, mater, excommunico te, si intra hoc triduum mulier haec ab hoste purgata non redditur. Dixit plane, sed fecit sanctam mulierem occulte reficiendi tempore poenitentem. Quod ne moremur quid actum sit, altera die, sancta precante adversarius rugiens per aurem egrediens, invasum vasculum deserit, mulier cum marito sospes redit hospitium. Nec illud praetereatur quod est actum simillimum. Rogat beatissima de loco suo evelli arborem validam lauri, et ad suam cellulam pro jocunditate transferri. Quo facto transplantata non adhaerente radice, fit tota foliis arida. Cui abbatissa joculariter imputat, nisi exoraret ut arbor terrae adhaereret, se de cibo suspenderet. Quod non inaniter dictum est: Nam sancta intercedente, foliis, ramis, radice, laurus siccata reviruit.
 
 
-[0510B] {#pl.88.0510b}
+[510B] {#pl.88.510b}
 34. De monachabus quaedam sibi familiarior, cujus ex humore sanguis contexerat oculum, apprehensa herba absinthio, quam sancta circa pectus ut refrigeraret habuerat, cum super oculum posuit, dolor et cruor mox effugit, et de viriditate herbae puritas lucis emicuit. Revocetur memoria quod tacitum pene praeteriit. Anderedus, 53 agens ejusdem beatissimae, cum sibi filii nascerentur quos ut videret, mox perderet, et cogitaret sepelire mater tristis dum pareret, exanimem infantulum lacrymosi parentes jactant in sanctae cilicium. Qui ut saluberrimam vestem mox panni nobilis attigit, ad officium vitale redit infans de funere, et rubens levat de pallio pallor vicinus ad tumulum.
 
 
-[0510C] {#pl.88.0510c}
+[510C] {#pl.88.510c}
 35. Quis numeret mirabilia quae Christi misericors operatur clementia? Animia monacha, dum tantum hydropis morbo tumefacta tenderetur, ut salus esset in ultimo, et deputatae sorores spectarent quo momento exhalaret spiritum, visa est illi per soporem cum veneranda abbatissa beata Radegundis in balneo sine liquore nudam jubere descendere. Deinde manu beatae visa est oleum aegrotae super caput effundere, et nova veste contegere. Quo peracto mysterio, evigilanti de sopore, de morbo nihil apparuit, ita ut nec subsudasset, et intus aqua consumpta sit. Quo novo sub miraculo non reliquit in utero nec morbi vestigium. Nam quae credebatur deferri praeceps ad tumulum, levat ad cursum de lectulo, ut olei testimonium, odor inesset capitis et ventris nulla pernicies.
 
 
-[0510D] {#pl.88.0510d}
+[510D] {#pl.88.510d}
 36. Proferatur in medio quo gratuletur regio. Quadam vice obumbrante jam noctis crepusculo, inter 54 choraulas et citharas, dum circa monasterium a saecularibus multo fremitu cantaretur, et sancta duabus testibus perorasset diutius, dicit quaedam monacha sermone joculari: Domina, recognovi unam de meis canticis a saltantibus praedicari. Cui respondit: Grande est, si te delectat conjunctam religioni audire odorem saeculi. Adhuc soror pronuntiat: Vere, Domina, duas et tres hic modo meas canticas audivi, quas tenui. Sancta respondit: Teste Deo [ Al., testor Deum] me nihil audisse modo saeculari de cantico. Unde manifestum est ut carne licet in saeculo, mente tamen esset in coelo.
 
 
-[0511A] {#pl.88.0511a}
+[511A] {#pl.88.511a}
 37. Praedicetur in laude Christi, 55 more beati Martini, tempore praesenti, antiqui norma miraculi. Cum beatissima femina reclusa esset in cellula, audivit fletum de monacha, et signi tactu venientem quid illud esset interrogat. Quae mortuam sororem nuntiavit infantulam, et frigidam, qua lavaretur, paratam, esse jam calidam. Condolens sancta tunc imperat ut cadaver ipsius suam deferret in cellulam. Quo sibi deportato, excepit manu propria, reclausa post se mox janua, jubens longe discedere, ne quis sentiret quid ageret; sed quod occulte gessit, celari diu non potuit. Inter haec dum defunctae exsequiae praeparantur, fere per horas septem mortuae tractat corpusculum. Sed Christo vidente fidem, cui negare non potuit, reddita prorsus salute, surgit haec ab oratione, resurgit illa de funere, et se tunc sublevat vetula, cum revixisset infantula. Quam tactu iterum signi, laetificata reddit vivam quam flens acceperat mortuam.
 
 
-[0511B] {#pl.88.0511b}
+[511B] {#pl.88.511b}
 38. Commemoretur et illud nobile factum per somnium. Tribunus fisci, cognomento Domolenus, die qua sanctissima migravit de saeculo, dum graviter suffocationis languore totus deficeret, videbatur ipse quod sancta in vicum ejus dignabiliter accessisset. Currit, salutat, interrogat quid beata requireret? Tunc ipsa dicit quod ad eum illic videndum pervenerit. Et quia votum plebis erat ut B. Martini oratorium conderent, apprehendit tribuni manum beatissima dicens: Hoc loco sint confessoris venerandae reliquiae; per hoc aedificate templum quod sibi ducat dignissimum. Quale Dei mysterium! fundamentum et pavimentum repertum est, quo basilica facta est. Adhuc in ipso sopore manum trahit per fauces ejus, et gulam diu deliniens, insuper et hoc dicens: Veni ut tibi melior a Deo sanitas conferatur. Et videbatur sic rogare: Per meam vitam ut propter me relaxes illos quos habes in carcere. Evigilans tribanus refert quod viderat conjugi, dicens: Vere credo quod hac hora exiit sancta de saeculo. Dirigit ad civitatem ut per hoc vera cognosceret, transmittit ad carcerem, qui septem reos ibi detentos admonitus relaxaret; redeunte transmisso refert ea hora migrasse justam de saeculo, et triplici mysterio carcere relaxato, tribuno sano reddito, aedificato templo, sanctae probavit oraculum.
 
 
-[0512B] {#pl.88.0512b}
+[512B] {#pl.88.512b}
 39. Sed de beatae virtutibus sufficiat exiguitas, ne fastidiatur ubertas; nec reputetur brevissimum, ubi de paucis agnoscitur in miraculis amplitudo. Qua pietate, parcitate, dilectione, dulcedine, humilitate, honestate, fide, fervore sic vixerit, ut et ipsam post obitum gloriosi transitus, mirabilia prosequantur, humanae eloquentiae modus admirando attonitus viribus explicare minime valet. Sit tamen illi qui dedit gloria, laus et imperium, in saecula saeculorum. Amen.
 
 
-[88] {#pl.88.88}
+[88] {#pl.88.88.2}
 S. Radegundes, de qua plura scripsimus in Vita Fortunati, et de qua passim in notis ad opera ejusdem sumus locuti, obiit an. 587, cujus funus se curasse narrat Gregorius Turon. in libro de Gl. Conf., cap. 106; quo proinde anno circiter haec ejus Vita a Fortunato elucubrata esse credenda est. De hac Francorum adversus Thoringos expeditione, legesis Greg. Tur. lib. III Hist. Franc., cap. 7, et Fortunatum in libro singulari de Toringiae excidio. Hi reges erant Theodoricus et Clotarius, fratres, ut ibidem narrat Gregor. Turon. Atteja, Athiés, in Veromanduis ad Suminam flumen, erat ex eorum vicorum numero quos, quia fisci erant, vulgo villas publicas aut regias appellabant, uti Hadrianus Valesius in Hist. lib. XXI observavit.[MABILL.] Haec periodus sic legitur apud Boll.: Hoc etiam sanctissima cum Samuele parvulo clerico gerebat: facta cruce lignea praecedente, dum subsequendo psallentes ad oratorium gravitate matura simul parvuli properabant, ipsa tamen cum sua veste pavimentum nitidans; circa altare vero cum facitergio, etc. Facitergium pro sudario, quod faciei sordes tergat.[MABILL.] Boll., verrebat pro vergebat. Alii Victoriae, vernacule Vitry, in Belgio duabus leucis a Duaco; ubi Sigibertus rex instinctu Fredegundis occisus est. Aliud est ejusdem nominis oppidum in Campania, sed tunc Clotario non parebat.[MABILL.] Sunt qui pro Beralcham barcam, vel barcham legendum putent, ut adnotant Boll. in notis ad hunc locum. Bolland., sed illa evitabat. Decursus sive cursus pro officiis divinis a Gregorio Turonensi et Fortunato non raro usurpari, dictum est in Vita S. Germani ep. Paris. ad n. 75. Decantare hic et alibi passim pro recitare sumitur.[MABILL.] Surius addit per alium. Creditarii iidem erant ac consiliarii vel camerarii, quibus secreta committebantur, Graece πιστικοί. Lege Dufr. in Gloss. ad hanc vocem. Maforte, muliebre capitis tegumentum; Lineum sabanum (a voce Theotisca Saban, quae linteum significat) hic sumi videtur pro vestimento ex lino confecto, cui aurum et gemmae assutae erant. [MABIL.] Perunna pro Peronna usurpatur: est vero Peronna urbs munita Galliae ad Suminam in Picardia, de qua apud Valesium in Notitia Galliarum pag. 442 plura videri possunt. Haec fere Bolland. Ib. adnotant ex Mabillonio de Re dipl., l. IV, Peronnae celebrem Radegundis cultum fuisse, cujus nomini suburbana pridem ecclesia dicata est. In apographo Bodecensi, quo usi sunt Boll., hic locus, ab amanuensi liberius explicatus, legitur hoc modo: Cum vero nox supervenisset, et illa cursum (id est officium) decantando preces ad Dominum funderet, vinculati illi divina virtute catenis absoluti occurrerunt S. reginae de carcere. Fortunatus in carmine De excidio Thoringiae, Supplem. lib. I, inducit Radegundem fratris necem patheticῶs deflentem. [MABIL.]--Porro de divortio Radegundis a rege Clotario plura apud Mabill. lib. V An. Bened., cap. 22, et Boll. in praenot. ad Vitam S. Radeg. ( Primae curae nota. )--An nota plurimum allaborasse cl. Mab., ac Bollandistas, quo nodum illum exsolverent de divortio B. Radegundis a conjuge suo Clotario inconsulto, et, uti videtur, invito: ac Mabil. quidem multa proponere, nihil tamen certi affirmare: Bollandistas vero, eo propendere, ut existiment, illius temporis episcopos Galliae, minus scientes sive peritos legum ecclesiasticarum fuisse. Verum non hoc videtur de B. Medardo affirmari posse, qui Radegundi petenti ut velum sibi imponeret, continuo rejecit illud Ap. praecipientis, ut quae ligata est viro, non quaerat dissolvi. Quocirca mallem B. Medardum, cui bene perspecta erat egregia pietas, ac sanctitas B. Radegundis, nihil dubitasse, quin ex voluntate Dei, ac nutu, qui nuptiarum ut auctor, ita Dominus, et arbiter est, quaereret eadem solvi a nuptiarum vinculo, ut magis Deo ipsi placeret. Quocirca non ante ille acquievit, quam B. Radegundes dixisset: Si me consecrare distuleris, et plus hominem quam Deum timueris, de manu tua a Pastore ovis anima requiretur. Quibus verbis permotus S. Pontifex videtur credidisse, non tam se solvere, quam Deum separare, quod conjunxerat. Ex hujusmodi tamen singularibus exemplis nihil praejudicii firmitati nuptiarum afferri potest. ( Secundae curae nota. ) Id est, publice seu solemniter nuptam. Et tamen paulo ante conc. Aurelianense II anno Christi 533 celebratum sic statuit canone 18: Placuit etiam ut nulli postmodum feminae diaconalis benedictio pro conditionis hujus fragilitate credatur; qui licet ex antiquorum canonum praescripto annorum quadraginta probationem revocare duntaxat videatur Joanni Morino, Exercit. 10, de Sacr. Ordinat., cap. 3, neque sic tamen in Radegunde locum habuit. Diaconissas omnino desiisse ante saeculum X apparet ex Attonis episc. Vercellensis epistola ad Ambrosium sacerdotem in tom. VIII Spicilegii Vet. Script., pag. 123. [MAB.] Plura de hac re Coint. ad an. 544, n. 96. Bolland. sic legunt hunc locum et ablatis gemmis, ornamentis mensam divinae gloriae onerat venerabilis; aliud ms. et Surius habent oblatis, ut ibidem adnotant Bolland. Nomen hujusce sancti legitur diversimode; nam hic apud Mabil., et in ms. Vallislucentis, quo usi sunt Boll., legitur Cella sancti Jumeris. Surius legit, Cellam S. Nimeris, vel Eumeris; et in quodam ms. Divionensi occurrit Vimerus. In eod. S. Germanensi legitur stapione, in sexto casu. Scribendum videtur, Scapionem, ad regium diadema designandum. Nam Germanis hodieque Scappel vitta seu capitis redimiculum dicitur. Si vero quis stapionem retinendum velit, vox ista de pedum ornamentis interpretanda erit, qualia Isaias in c. III commemorat. Nam stapia, equestre suppedaneum. [MABIL.] Cofea, sive Cufia, aut Coffia, erat capitis redimiculum, aut tegumentum, quo totum ambiebatur. De hoc vocabulo plura apud Dufr. in Gloss. Chron. Vosiense cap. 74., illic relatum, habet: Mitras in capite gestabant juvenes utriusque sexus, quas vocabant Bonetos, post Capellos de lino, vel Coffias, etc. Claudius Castellanus (ut referunt Boll.) in suo Martyrologio inter sanctos ahemeros collocat venerabilem Dadonem: qui primus fuerit abbas monasterii Conchensis (vernacule Conques ) apud Rhutenos in Gallia. Sed ejus incerta aetas. Ita mss. Codd. Et tamen nullus Gundulfi nomine legitur Mettensis episcopus usque ad Ludovici Pii aetatem. An forte pro Gundulfi legendum Goscelini, qui saeculo VI sedi Mettensi praefuit? [MABIL.] An forte pro Mettis Noviomagi legendum est? Nam revera in illa sede post beatum Medardum, et Faustinum, qui illum excepit, sedit Gundulfus; quem hunc Radegundes, antequam crearetur episcopus Noviomensis, degentem in monasterio, convenerit. Nisi forte pro Gundulfo Aigulfus legendus, qui Mettensem sedem conscendit an. 578, ut habet Cointius ad hunc annum. Synergium, locus in quo plures simul operantur, hic usurpari videtur pro monasterio, quod eadem ratione nonnunquam asceterium appellatur. [MABIL.] Sic legendum probant veteres membranae, non vero misso revocato, vel missore vocato, ut apud Surium; codex D. d' Herouval ex amanuensis interpretatione habet: missa celebrata, sed perperam, ut constare videtur ex adnotatis in Vitam S. Germani episc. Paris., n. 60. [MABIL.] At legunt Boll. missa celebrata. Aliquando vocatur Condate Turonum, ut ab alio ejusdem nominis loco distinguatur. [BOLLAND] Sais, inter Turones et Pictones. Eadem voce iterum utitur Fortunatus infra n. 21, quo in loco Codex Conchensis scribit, sub placentis; cum in aliis habeatur, sub Fladone. Ex quo intelligas Fladones esse placentas, quas vernacule Flaons nostrates appellant. Apud Bollandum tom. II Febr., pag. 105, in scripto Henrici abbatis Centulensis: Sunt ibi clibana tredecim, quae reddunt unumquodque per annum decem solidos, et panes trecentos, Flatones in Litaniis unumquodque triginta. Ubi vir doctissimus Flatones, placentas interpretatur. Udalricus in lib. II Consuetud. Cluniac., c. 4, Pro signo Fladonum, inquit, praemisso generali panis et casei de una manu omnes digitos inflecte, et ita manum cava, et in superficiem alterius pone. [MABIL.] Pyratium, seu pyraticum, erat succus expressus e pyris, qui pro vino adhibebatur. S. Hieron., lib. II contra Jovin. Paulus, inquit, Timotheo dolenti stomachum, vinum suadet bibere, non piratium. Exstat apud Fortunatum in l. XI, carm. 3, ad Radegundem, quo eam ad bibendum vinum hortatur. Idem auctor in lib. VIII, carm. 7, ac 11 de mundi contemptu et reclusione B. reginae gratulatur. [MABIL.] Potio ex melle. Matricula sumitur tum pro libello, cui pauperes, Ecclesiae sumptibus alendi, inscribebantur, cum pro ipsis egenis, ut hoc loco. Vide Gregorium Turon., lib. II Mir. S. Mart., c. 22. [MABILL.] De hac voce Sabanum plura lege apud Dufres. Lexic. Graecum mss. Reg. cod. 930, περίψημα, inquit,τὸ σάβανον τοὺς ἱδρώτας τοῦ κάμνοντος ἀποψῆχον, id est, sabanum est quod sudores aegri detergit. Si quid audiret de fremitu surgentium, uti videtur, de mensa, ut abeuntem, obsequii causa, prosequerentur. Bolland. revera legunt: si qui vero causa honoris, sibi assurgerent, jubebat, etc. Missorium nonnunquam designat donarium a principe missum, alias concham modicam, in qua aliquid liquoris reponitur. Quo sensu hic usurpari videtur. [MABILL.] Cannae sunt fiscellae seu vasa viminea. [MABILL.] Bolland., qua sibi renuntiante parata mensa, missis cochlearibus, scutellis, scamnis, potu et calicibus, sola subsequens intromittebatur furtim quo se nemo perciperet. Id est, ne divulgaret. Fabulam pro sermone ipso vel re narrata solere usurpari a Fortunato potest intelligi ex l. II Vitae S. Martini, ubi de ipso ait: Jam quoque Martini quae fabula fluxerit or Boll. legit in fabulam. Apud Surium ista adduntur: Non illam aliquando mollis pluma fulcivit, neque linteaminis nitor instruxit. Manicam, qua brachium indueret, non habebat, nisi quod de caliga sua sibi duas fecit manicas. Sed ita se tractabat, ut haec nec abbatissa sentiret; quae desunt, in Codd. mss. et ex lib. II, num. 8, desumuntur.[MABILL.] Alias Quadragesimas de Quadragesima Adventus Domini aliisque explicarunt qui Surium recensuere; at de aliis Quadragesimis, quas ante Pascha post primam in claustro exegit Radegundis, hunc locum esse interpretandum textus consecutio docet. [MABILL.] Posticium, inquit Papias in Vocabul., est latens ostium, dictum quod remotum sit a publico. Saepius in posteriore aedium parte locatum. Posticiaria est quae curam habet recipiendi ea quae in monasterium deportantur, et transmittendi quae transmittuntur, vulgo la tourière, ut Menardus noster probat in Concord. Regul., cap. 61, § 14. [MABILL.] Quid veniat nomine Arelatensis regulae, disce ex iis quae diximus in Vita Fortunati, n. 82. Bolland. sic legit: ad omnes faciebat humanitatem sanctissima, pedes lavas, etc. Bolland., intulerit ipsa, qui voce refert, perhorrescit. Hic mihi indicari videtur sanctimonialis aliqua, a qua haec relata audiebat Fortunatus. Quid sit Aquamanile discimus ex Ordine Romano, ubi agit qualiter celebrandum sit officium missae: Aquamanile, hoc est vas manuale, pelvis nimirum aptus excipiendis aquis ex manuum lotione. Isidorus lib. II Offic., cap. 10: Ab archidiacono scyphum aquae cum aquamanili et manutergium accipimus. Male ergo aquamanile cum urceolo a nonnullis confunditur.[MABILL.] De Bella item caeca, sanata ad sepulcrum S. Martini narrat Greg. Turon. lib. I de Mirac. S. Martini, cap, 19, eaque fuisse dicitur de territorio Turonico. Haec alia fuisse dicenda est atque illa de qua hic Fortunatus. Bolland. nec tam nauta, hauriente quam unda super vergente. Bolland. legit: dum pluribus diebus maligno torqueretur spiritu. Surius pro energumeno habet energumena; quod seq. Non ergo Radegundis, ut quidam asserunt, sed Agnes abbatissa erat, quod etiam ex Fortunato in lib. VIII, carm. 8, de Virginitate manifeste apparet, tum etiam ex lib. II Vitae, infra num. 5. Lege rursus Fortunatum in lib. VIII, carm. 4, qui carmine 3 de Agnetis Natalitio Radegundi gratulatur. [MABILL.] Surius vitiose (ut animadvertit Boll.) edidit anus de rebus agens. Ipse Boll. pro agente legit cliens. Choraules, symphoniaci; etsi Vossius de Vitiis Serm. hanc vocem non pro symphoniacis, sed pro iis qui tibiam inflant ac choro praeeunt, usurpari probat hoc proverbio, Malus choraules, bonus symphoniacus. [MABILL.] More B. Martini; id est, tale miraculum editum a Radegunde est cujusmodi ante editum fuerat a B. Martino pontifice Turonensi, uti narrat Sulpitius in lib. de Vita ejusdem, cap. 5.

@@ -1,17 +1,17 @@
 ---
-id: pl.030.686
-sigla: pl.30.admonition-on-the-rule-of-lupus-de-olmeto
+id: pl.030.686.la
+work: pl.030.686
 title: "Admonition on the Rule of Lupus de Olmeto"
-work: "Admonition on the Rule of Lupus de Olmeto"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 30"
+authority-type: father
+edition: "PL 30"
 columns: "30"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/686.xml)"
 status: current
-anchors: "sigla.reference — {#pl.30.colN}"
+anchors: "migne-column — {#pl.30.colN}"
 ---
 
 # Admonition on the Rule of Lupus de Olmeto
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.30.colN}"
 **Author**: Uncertain author  
 **Series**: PL 30  
 **Columns**: 30  
-
 [30] {#pl.30.30}
 Admonitio
 ADMONITIO DE SUBSEQUENTE REGULA.

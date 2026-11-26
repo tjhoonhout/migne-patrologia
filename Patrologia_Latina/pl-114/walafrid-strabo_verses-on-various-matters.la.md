@@ -1,17 +1,17 @@
 ---
-id: pl.114.8834
-sigla: pl.114.verses-on-various-matters
+id: pl.114.8834.la
+work: pl.114.8834
 title: "Verses on Various Matters"
-work: "Verses on Various Matters"
 creator: "Walafrid Strabo"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 114"
+authority-type: father
+edition: "PL 114"
 columns: "114"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/8834.xml)"
 status: current
-anchors: "sigla.reference — {#pl.114.colN}"
+anchors: "migne-column — {#pl.114.colN}"
 ---
 
 # Verses on Various Matters
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.114.colN}"
 **Author**: Walafrid Strabo  
 **Series**: PL 114  
 **Columns**: 114  
-
 [114] {#pl.114.114}
 Versus de rebus diversis
 WALAFRIDI STRABI VERSUS Quos post annum aetatis quintum decimum edidit de rebus diversis.
@@ -200,5 +199,5 @@ IN BASILICA SANCTI PETRI ET PAULI.
 Hic Petrus et Paulus, quadrati luminaria mundi, Absidam gemino tutantur numine lautam, Necnon Andreas, qui quondam funera laetus Passus et in patibulo sancta cum carne pependit. Hoc templum Buggae pulchro molimine structum Nobilis erexit Cenuvium filia regis, Qui prius imperium Saxonum jure regebat, Donec praesentis contemnens culmina regni, Divitias mundi rerumque reliquit habenas, Plurima basilicis impendis rura novellis, Qua nunc Christicolae servant monastica jura. Exin sacratam perrexit quaerere vitam, Dum proprium liquit Christi pro nomine regnum. Qui tamen ante tribus gessit certamina pugnis, Et ternis pariter confecit bella triumphis Post hunc successit, in bello famosus et armis, Rex Caejivunalla 8 potens, regnique possessor et haeres. Sed mox imperium mundi sceptrumque relinquens Alta supernorum conquirens regna polorum, Clarum stelligeri conscindens culmen olympi, Sed his principibus coelum penetrantibus altum, Quorum descripsi jam bina vocabula dudum, Tertius accepit sceptrum regnator opimum, Quem clamant Ini certo cognomine gentis, Qui nunc imperium Saxonum jure gubernat. Quo regnante novum praecelsa mole sacellum Buggae construxit supplex vernacula Christi. Praesentem ergo diem cuncti celebremus ovantes, Et reciproca Deo modulemur carmina Christo. Sic rexit regnum plures feliciter annis, Donec conversus cellam migravit in almam. Inde petit superas meritis splendentibus arces, Angelicis turmis ad coeli culmina ductus, Coelicolis junctus laetatur sorte superna. Turgida cum ratibus sulcabat caerula curvis, Et maris aequoreos lustrabat remige campos. Algida ventosis crepitabant carbasa flabris, Donec barca rudi pulsabat littora rostro. Exin nimbosas transcendit passibus Alpes Aggeribus niveis et montis vertice septas; Cujus in adventu gaudet clementia Romae, Dum mergi meruit baptismi gurgite felix. Post albas 9 igitur morbo correptus egrescit, Donec mortalis clausit spiracula vitae
 
 
-[114] {#pl.114.114}
+[114] {#pl.114.114.2}
 Fuit ille vir celebris, Theganus alias dictus, qui Ludovici Pii gesta scripsit dum in vivis esset imperator. Desiit anno 837. [BASN.] Sic Auson.: Quis non et virides vulgi solatia tincas Novit, etc. [HANCK.,] not. ms. Locus corruptus. Sphaeram, correpta prima, more hujus saeculi. Sequitur morem illius saeculi, quo nomina regum et virorum doctorum mutabantur. Fulgentius dicebatur Gotescalchus, eo quod cum illo de grati et praedestinatione sentiret. [BASN.] Videntur hic aliquae pagellae ex cod. ms. excisae, nescio cujus fraude. [CAN.] Μαθητής, discipulus. Cendualla. Obiit Romae post acceptum baptismum anno 689 XII Kal. Maias. De eo vide Alfordum, Annal. eccles. Anglo-Sax., ad ann. 688 et 689. Nimirum post baptismum

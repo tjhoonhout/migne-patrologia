@@ -1,17 +1,17 @@
 ---
-id: pl.197.5766
-sigla: pl.197.explanation-of-the-rule-of-saint-benedict
+id: pl.197.5766.la
+work: pl.197.5766
 title: "Explanation of the Rule of Saint Benedict"
-work: "Explanation of the Rule of Saint Benedict"
 creator: "Hildegard of Bingen"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 197"
+authority-type: father
+edition: "PL 197"
 columns: "197–1064D"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5766.xml)"
 status: current
-anchors: "sigla.reference — {#pl.197.colN}"
+anchors: "migne-column — {#pl.197.colN}"
 ---
 
 # Explanation of the Rule of Saint Benedict
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.197.colN}"
 **Author**: Hildegard of Bingen  
 **Series**: PL 197  
 **Columns**: 197–1064D  
-
 [197] {#pl.197.197}
 Explanatio regulae S. Benedicti
 REGULAE S. BENEDICTI EXPLANATIO.( Bibl. Patr. ed. Lugd., XXIII, 590.)

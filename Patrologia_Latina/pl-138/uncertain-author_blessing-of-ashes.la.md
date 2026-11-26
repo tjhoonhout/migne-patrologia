@@ -1,17 +1,17 @@
 ---
-id: pl.138.815
-sigla: pl.138.blessing-of-ashes
+id: pl.138.815.la
+work: pl.138.815
 title: "Blessing of ashes"
-work: "Blessing of ashes"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 138"
+authority-type: father
+edition: "PL 138"
 columns: "138–1057D"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/815.xml)"
 status: current
-anchors: "sigla.reference — {#pl.138.colN}"
+anchors: "migne-column — {#pl.138.colN}"
 ---
 
 # Blessing of ashes
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.138.colN}"
 **Author**: Uncertain author  
 **Series**: PL 138  
 **Columns**: 138–1057D  
-
 [138] {#pl.138.138}
 Benedictio cinerum
 BENEDICTIO CINERUM.
@@ -30,7 +29,7 @@ Dominus vobiscum. Oremus.
 Deus, qui humilitate flecteris, et satisfactione placaris; aurem tuae pietatis inclina precibus nostris, et capitibus servorum tuorum norum cinerum aspersione ac tactis 1 effunde propitius gratiam tuae bene+dictionis: ut eos et spiritu compunctionis repleas; et quae juste postulaverint, efficaciter tribuas, et concessa perpetua stabilitate manere intacta decernas. Per 2 .
 
 
-[138] {#pl.138.138}
+[138] {#pl.138.138.2}
 leg. attactis.
 
 

@@ -1,17 +1,17 @@
 ---
-id: pl.047.2822
-sigla: pl.47.homily-for-the-second-sunday-of-advent
+id: pl.047.2822.la
+work: pl.047.2822
 title: "Homily for the Second Sunday of Advent"
-work: "Homily for the Second Sunday of Advent"
 creator: "Augustine of Hippo"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 47"
+authority-type: father
+edition: "PL 47"
 columns: "47"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2822.xml)"
 status: current
-anchors: "sigla.reference — {#pl.47.colN}"
+anchors: "migne-column — {#pl.47.colN}"
 ---
 
 # Homily for the Second Sunday of Advent
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.47.colN}"
 **Author**: Augustine of Hippo  
 **Series**: PL 47  
 **Columns**: 47  
-
 [47] {#pl.47.47}
 Homilia in Dominica II Adventus
 OPUSCULUM TERTIUM SIVE HOMILIA IN DOMINICA II ADVENTUS.

@@ -1,17 +1,17 @@
 ---
-id: pl.064.3291
-sigla: pl.64.how-substances-are-good
+id: pl.064.3291.la
+work: pl.064.3291
 title: "How Substances are Good"
-work: "How Substances are Good"
 creator: "Boethius"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 64"
+authority-type: father
+edition: "PL 64"
 columns: "64"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3291.xml)"
 status: current
-anchors: "sigla.reference — {#pl.64.colN}"
+anchors: "migne-column — {#pl.64.colN}"
 ---
 
 # How Substances are Good
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.64.colN}"
 **Author**: Boethius  
 **Series**: PL 64  
 **Columns**: 64  
-
 [64] {#pl.64.64}
 Quomodo substantiae bonae sint
 QUOMODO SUBSTANTIAE IN EO QUOD SINT, BONAE SINT, CUM NON SINT SUBSTANTIALIA BONA, LIBER, AD JOANNEM DIACONUM ECCLESIAE ROMANAE.
@@ -42,5 +41,5 @@ Huic quaestioni talis poterit adhiberi solutio. Multa sunt quae cum separari act
 Qua in re soluta quaestio est: idcirco enim licet in eo quod sunt, bona sunt, non sunt tamen similia primo bono: quoniam non quoquo modo sint res, ipsum esse earum bonum est; sed quoniam non potest esse ipsum esse rerum, nisi a primo esse defluxerit, id est a bono: idcirco ipsum esse bonum est, neque est simile ei a quo est. Illud enim, quoquo modo sit, bonum est, in eo quod est; non enim aliud est praeterquam bonum; hoc autem, nisi ab illo esset, bonum fortasse esse posset; sed bonum, in eo quod est, esse non posset. Tunc enim participaret forsitan bono; ipsum vero esse quod non haberent a bono, bonum habere non possent. Igitur sublato ab his primo bono mente et cogitatione, ista licet essent bona, tamen, in eo quod essent, bona esse non possent; et quoniam actu non potuere existere, nisi illud ea quod vere bonum est, produxisset, idcirco et esse eorum bonum est, et non est simile substantiali bono id quod ab eo fluxit: et nisi ab eo fluxissent, licet essent bona, tamen in eo quod sunt, bona esse non possent; quoniam et praeter bonum et non ex bono essent, cum illud ipsum bonum primum et ipsum esse sit, et ipsum bonum, et ipsum esse bonum. At nonne etiam alba, in eo quod sunt, alba esse oportebit ea quae alba sunt, quoniam ex voluntate Dei fluxerunt, ut essent alba? minime. Aliud est enim esse, et aliud alba esse: hoc ideo, quoniam qui ea ut essent effecit, bonus quidem est, minime vero albus. Voluntatem igitur boni comitata sunt, ut essent bona, in eo quod sunt; voluntatem vero non albi non sunt comitata, ut talis ejus esset proprietas, ut esset album in eo quod est; neque enim ex albi voluntate defluxerunt. Itaque quia voluit esse ea alba, qui non erat albus, sunt alba tantum; quia vero voluit ea esse bona, qui erat bonus, sunt bona, in eo quod sunt. Secundum hanc igitur rationem, cuncta oportet esse justa, quoniam ipse justus est, qui ea esse voluit. Ne hoc quidem, nam bonum esse, essentiam, justum vero esse, actum respicit: idem autem est in eo esse, quod agere; idem igitur bonum esse quod justum. Nobis vero non est idem esse quod agere, non enim simplices sumus: non est igitur nobis idem bonis esse, quod justis; sed idem nobis est, esse omnibus bonis, in eo quod sumus. Bona igitur omnia sunt, non etiam justa: amplius bonum quidem generale est, justum vero speciale, nec species descendit in omnia. Idcirco alia quidem justa, alia aliud: omnia vero bona.
 
 
-[64] {#pl.64.64}
+[64] {#pl.64.64.2}
 Nimirum partiturus erat breviores has scriptiones suas per hebdomadas, sicut Titus Livius divinum opus suum per decades, Sabellicus per enneades.

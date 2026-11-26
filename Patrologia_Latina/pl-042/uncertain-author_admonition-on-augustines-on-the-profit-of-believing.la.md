@@ -1,17 +1,17 @@
 ---
-id: pl.042.688
-sigla: pl.42.admonition-on-augustines-on-the-profit-of-believing
+id: pl.042.688.la
+work: pl.042.688
 title: "Admonition on Augustine's On the Profit of Believing"
-work: "Admonition on Augustine's On the Profit of Believing"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 42"
+authority-type: father
+edition: "PL 42"
 columns: "42"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/688.xml)"
 status: current
-anchors: "sigla.reference — {#pl.42.colN}"
+anchors: "migne-column — {#pl.42.colN}"
 ---
 
 # Admonition on Augustine's On the Profit of Believing
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.42.colN}"
 **Author**: Uncertain author  
 **Series**: PL 42  
 **Columns**: 42  
-
 [42] {#pl.42.42}
 Admonitio
 ADMONITIO IN OPUSCULUM SUBSEQUENS.

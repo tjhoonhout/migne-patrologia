@@ -1,17 +1,17 @@
 ---
-id: pl.003.4463
-sigla: pl.3.table-of-contents
+id: pl.003.4463.la
+work: pl.003.4463
 title: "Table of contents"
-work: "Table of contents"
 creator: "The Editors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 3"
+authority-type: father
+edition: "PL 3"
 columns: "3–1612A"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4463.xml)"
 status: current
-anchors: "sigla.reference — {#pl.3.colN}"
+anchors: "migne-column — {#pl.3.colN}"
 ---
 
 # Table of contents
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.3.colN}"
 **Author**: The Editors  
 **Series**: PL 3  
 **Columns**: 3–1612A  
-
 [3] {#pl.3.3}
 Syllabus rerum
 SYLLABUS RERUM QUAE IN HOC VOLUMINE INCLUDUNTUR.

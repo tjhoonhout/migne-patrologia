@@ -1,17 +1,17 @@
 ---
-id: pl.040.1005
-sigla: pl.40.on-obedience-and-humility
+id: pl.040.1005.la
+work: pl.040.1005
 title: "On Obedience and Humility"
-work: "On Obedience and Humility"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 40"
+authority-type: father
+edition: "PL 40"
 columns: "40"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1005.xml)"
 status: current
-anchors: "sigla.reference — {#pl.40.colN}"
+anchors: "migne-column — {#pl.40.colN}"
 ---
 
 # On Obedience and Humility
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.40.colN}"
 **Author**: Uncertain author  
 **Series**: PL 40  
 **Columns**: 40  
-
 [40] {#pl.40.40}
 De obedientia et humilitate
 SERMO DE OBEDIENTIA ET HUMILITATE. Fragmentum est auctoris incerti, sed antiqui ad vetustissimum codicem Colbertinum et alios Mss. recognitum.
@@ -46,5 +45,5 @@ Haec quare dixerim, et vos ipsi intelligitis, et aliorum ruinae nostra debent es
 Deus itaque omnipotens omnia quae locuti sumus, orationibus sanctorum nos quoque implere faciat. Nihil enim grande est dicere, sed facere. Sed quod ego facere non possum et loquor, ideo loquor ut qui potest facere, faciat; qui habet aures audiendi audiat, in Christo Jesu Domino nostro, cui est honor, virtus et potestas in saecula saeculorum. Amen.
 
 
-[40] {#pl.40.40}
+[40] {#pl.40.40.2}
 Vetus codex Colbertinus hic addit, itaque. Editi hic addunt, visus. Editi, quod sibi hoc facere liceat, aut quod se excusare debeat. Alias, non, Ioco, modicum. Hic praefigitur in Ms. Colb. a secunda manu, Sed quomodo? Ms. Colbertinus, declinaret; omisso prius, quia.

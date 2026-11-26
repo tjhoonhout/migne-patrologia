@@ -1,17 +1,17 @@
 ---
-id: pl.132.3636
-sigla: pl.132.historical-notice-on-pope-stephen-viii
+id: pl.132.3636.la
+work: pl.132.3636
 title: "Historical notice on Pope Stephen VIII"
-work: "Historical notice on Pope Stephen VIII"
 creator: "Charles Cocquelinus"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 132"
+authority-type: father
+edition: "PL 132"
 columns: "132"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3636.xml)"
 status: current
-anchors: "sigla.reference — {#pl.132.colN}"
+anchors: "migne-column — {#pl.132.colN}"
 ---
 
 # Historical notice on Pope Stephen VIII
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.132.colN}"
 **Author**: Charles Cocquelinus  
 **Series**: PL 132  
 **Columns**: 132  
-
 [132] {#pl.132.132}
 Notitia historica
 NOTITIA HISTORICA.(Apud Cocquelines, Bullarum, Privileg. Rom. pont. ampl. Collect.)

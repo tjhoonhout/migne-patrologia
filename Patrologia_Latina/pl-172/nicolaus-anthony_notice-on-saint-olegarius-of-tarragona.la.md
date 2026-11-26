@@ -1,17 +1,17 @@
 ---
-id: pl.172.491
-sigla: pl.172.notice-on-saint-olegarius-of-tarragona
+id: pl.172.491.la
+work: pl.172.491
 title: "Notice on Saint Olegarius of Tarragona"
-work: "Notice on Saint Olegarius of Tarragona"
 creator: "Nicolaus Anthony"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 172"
+authority-type: father
+edition: "PL 172"
 columns: "172"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/491.xml)"
 status: current
-anchors: "sigla.reference — {#pl.172.colN}"
+anchors: "migne-column — {#pl.172.colN}"
 ---
 
 # Notice on Saint Olegarius of Tarragona
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.172.colN}"
 **Author**: Nicolaus Anthony  
 **Series**: PL 172  
 **Columns**: 172  
-
 [172] {#pl.172.172}
 Notitia
 NOTITIA(ANTONIO, Bibliotheca Hispana vetus, t. II, p. 20)
@@ -34,5 +33,5 @@ Vitam resque ab eo gestas descripsit Antonius Joannes Garsia Caralps, canonicus 
 [Duas hujus sanctissimi praesulis epistolas edidimus nos tom. II Collect. Max. Conc. Hisp., alteram Raymundo Ausonensi episcopo 3 , alteram Innocentio II papae directam. Quarum posterior a nobis primum luce donata. Consulit in ea Innocentium circa consecrationem episcopi Barbastrensis a canonicis electi. CARDINALIS DE AGUIRRE.]
 
 
-[172] {#pl.172.172}
+[172] {#pl.172.172.2}
 Oldegarii Vitam anno 1760 edidit Cl. Matthaeus Aymerichus, amicus olim noster, Barcinone apud Joannem Nadal in Nominib. et Actis episcopor. Barcinon., a pag. 318, ignoscendus sub initium pag. 325, quo loco pro Innocentii II, uti scriptum oportuit, Callixti II, qui septennio ante obierat, nomen parum advertenti excidit. Binas item alias, atque ex iis posteriorem hactenus ineditam, vulgavit cl. Florezius t. XXIX posthumo, pag. 472 et 492. Vid. card. Aguirrius t. III Concil. Hisp. pag. 342 vet. edit. Apud Martenium t. I vet. Scriptor. et monum. col. 717, exstat: Oldegarii Tarraconensis charta per quam dat pauperibus lectos et pannos clericorum defunctorum VII Kal. April. ann. XXV regis Ludovici (Christi 1132). Barcin. edita 1617 in-8o. Consuluerat Oldegarium Raymundus de juvene, qui puer cum esset puerum ludens colludentem impegerat ad casum ex quo vulneratus fuit; post dies autem non multos, cum jam e vulnere convaluisset, in languorem recidens defunctus est: utrum irregularis censendus esset? Respondet autem: Quoniam beati Augustini et aliorum doctorum consilia nos edocent, talia incerta in meliorem partem interpretari debere: de confidentia Dei, cujus misericordia melior est super vitas, praesumentes: hunc bonae indolis juvenem laudamus in Ecclesia Dei ad minores ordines posse provehi; ac deinde ad sacros gradus, si laudabilis ejusdem vita et honesta morum conversatio cum aetate proficiens ipsum canonico tempore acceptabilem commendaverit: paucis his sese in Scriptura et Patribus, atque in utroque etiam jure non vulgariter versatum exhibens. Videndum dubium non dissimile apud J. C. Paulum l. XXX, § 4, ff. ad legem Aqui

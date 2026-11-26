@@ -1,17 +1,17 @@
 ---
-id: pl.131.7133
-sigla: pl.131.formulas
+id: pl.131.7133.la
+work: pl.131.7133
 title: "Formulas"
-work: "Formulas"
 creator: "Notker the Stammerer"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 131"
+authority-type: father
+edition: "PL 131"
 columns: "131"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7133.xml)"
 status: current
-anchors: "sigla.reference — {#pl.131.colN}"
+anchors: "migne-column — {#pl.131.colN}"
 ---
 
 # Formulas
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.131.colN}"
 **Author**: Notker the Stammerer  
 **Series**: PL 131  
 **Columns**: 131  
-
 [131] {#pl.131.131}
 Formulae
 B. NOTKERI BALBULI S. GALLI MONACHI FORMULAE(Apud Neugart., Codex diplomaticus Alemanniae, tom. I, passim. )
@@ -94,5 +93,5 @@ IX. TRADITIO NANDOLFI. ( Anno 909.)
 In Dei omnipotentis nomine. Ego Nandolf trado ad monasterium S. Galli, ubi modo venerabilis Salomon abba praeesse dignoscitur, quidquid proprietatis in Cozzosowarro marcho, in villa Adelineswilare 45 hodierna die visus sum possidere. Actum in Herinesowa. Signum ipsius Nandolfi, qui hanc traditionem manu sua fecit. Signa et aliorum testium, Thiotpert, Puoto, Wolfhart, Winerat, Adalram, Waldo, item Wolfhart, Wito, Thietrich, Waldram, Albgoz. Ego Notker indignus monachus ad vicem praepositi Cozolti, qui hanc traditionem manu sua suscepit, praesente advocato suo Amalungo, scripsi et subscripsi. Notavi diem, III fer. XV Kal. August. 46 , anno XVII 47 regis, sub Adalberto comite.
 
 
-[131] {#pl.131.131}
+[131] {#pl.131.131.2}
 Zell, quo nomine plures appellantur vici in Argengovia. Fischen, unum in cap. rur. Lindav., alterum in Stiefenhof. Litt. Dom. F vel GF, atque adeo epocha an. 835 aut 40. Argengoviae. Berefridi chartam traditionis exhibet Goldastus n. 52; precariam vero integram n. 72. Forte Büelhof, cujus nomine tres villae exstant in comit. Kyburg. Hod. Bartstock, ut puto, in dynastia Grüningensi dit. Turic. Hermikon ad Glattam fl. Lit. Dom. B. Ap. Gold. vitiose Karotus: praefuit Keroltus Zurichgoviae. Hausen, vicus cum parochia in dynastia Knonau, dit. Turic. Turbenthal vicus insignis in comit. Kyburg. Rickenbach prope oppidum Wyl dit. S. G. Epocha an. 835, litt. Dom. BA. Landelohum P. Heregott, n. 70, dynastis ac nobilibus ascribit. Pluribus vero de eodem agit Proleg. IV, n. 8, 9, ad Geneal. diplom. Gentis Habsburg. Ekkehardus jun. De Cas. S. G., c. 1, Landelohum Treverensem archiepiscopum, cognominis vero auctor, Minimus simul dictus, in Vita Notkeri Balbuli c. 12, Darviensem episcopum fuisse narrat. Hoeng horae spatio infra Turicum. Daellicken in praefectura Regenstorf dit. Turic. Lindemagus, die Limmat, fl. qui Turicum in majorem minoremque civitatem dividit. Würenlos parochia in comitatu Badensi, inter Turicum et Badenam. Wurmspach ad dextrum littus lacus Turic. supra Rapperswilam, ubi nunc parthenon ord. Cist. Burg in dynastia Uznach in iisdem confiniis, vel in parochia Durnten praefecturae Gruning. dit. Turic. Wagen parochiae Ionen prope Rapperswilam. Engstlingen, Engstringen, Eystringen inter Hoeng et Weiningen. Affeltrangen parochiae Hinnweil praef. Gruning, vel Affoltern parochiae Regenstorf. Prius ex etymologia, posterius ex situ facilius intelligitur. Regenstorf infra Turicum. Ep. an. 840. Lit. Dom. A. Rudolfus com. Zurichgoviae. Hartmotus S. Galli decanus, et abbatis vices gerens usque ad 13 Junii a. 872. « Grimaldus abbas, inquit Ratpertus De Cas. S. G., c. 9, omnia monasterii negotia Hartmoto commendans, ipse securus regali se frequentabat exhibere praesentiae. » Uzweil in comit. Toggenburg. Hospitarius solus inter monachos S. Galli chartam signavit, quod redditus legati ad ipsius curam unice spectabant. Annus XXXIII Ludovici Germanici ab anno 840 productus currebat adhuc mense Maio an. 873, lit. Dom. D. Eschicken villa in comit. Kyburg. Lindau vicus, ad cujus parochiam hodieque spectat Eschicken, non confundendus cum Lindavia urbe imperiali in lacu Brigantino, quam hic intelligendam existimavit Vadianus l. c. et post illum Ern. Tentzelius, disputationis fervore eo abreptus, ut Lindaviensem urbem Turgoviae ascribere minime vereretur (Hist. Vindic. p. 216) . Cf. ib. p. 264. Sed nec patronis diplomatis Lindaviensis favere hanc chartam, ex situ locorum et nomine Adalberti comitis mihi persuasum habeo. Elig in comit. Kyburg. Zell ib. ad dextram Tosae. Carolum Crassum secundum appellat scriptor, quod Carolo Calvo ejus patruo nihil juris fuerit in Alemanniam. Hujus nominis locum in Rhingovia circa Rhenum supra Brigantium non invenio. Exstat vero Farwangen in antiqua Argovia et ditione Bernatum prope lacum Hallwilensem. Utzweil. I. e. Liubmanneswilare, ut sequitur; hod. Lemenschweil, seu Loemenschweil. Roggweil. Berg. Steinach. Singula in Turgovia. Hennau in comit. Toggenburg. Leg. XIII Kal. Octob., quae erat feria IV an. 904, Ludovici infantis quinto, lit. Dom. AG. In finibus Gossaviae nullum locum reperi qui nostro similis sit, nisi Anweil seu Andwyl. Lit. Dom. A Leg. X vel XIII

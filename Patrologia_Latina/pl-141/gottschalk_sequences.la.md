@@ -1,17 +1,17 @@
 ---
-id: pl.141.5235
-sigla: pl.141.sequences
+id: pl.141.5235.la
+work: pl.141.5235
 title: "Sequences"
-work: "Sequences"
 creator: "Gottschalk"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 141"
+authority-type: father
+edition: "PL 141"
 columns: "141–1332D"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/5235.xml)"
 status: current
-anchors: "sigla.reference — {#pl.141.colN}"
+anchors: "migne-column — {#pl.141.colN}"
 ---
 
 # Sequences
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.141.colN}"
 **Author**: Gottschalk  
 **Series**: PL 141  
 **Columns**: 141–1332D  
-
 [141] {#pl.141.141}
 Sequentiae
 SEQUENTIAE.
@@ -202,7 +201,7 @@ V. De una virgine. 5
 15. Hujus intercessione nos tuere.
 
 
-[1323D] {#pl.141.1323d}
+[1323D] {#pl.141.1323d.2}
 1. Ille primus versus ad verbum habetur ps. LXVII, 23, quod vaticinium in conversione S. Pauli impletum dicitur. Ad.: Deus Pater praedixit per prophetam David: Ego convertam Paulum ex Basan, i. e. de fide sua mala (nam B. erat regio gentilium et interpretatur siccitas, sterilitas), convertam, inquam, eum ad profundum maris, i. e. ad cognitionem verae fidei.--Aliter etiam sic intelligitur: Convertam Paulum in profunditatem secretorum Dei, quoniam ipse raptus est in tertium coelum, etc. De quibus lege tractatum Marsilii Ficini epistolis suis insertum. De ipso enim canit Ecclesia. Qui in terra positus Secreta coelorum petisti; Quae non licent homini Loqui, perspexisti. Utcunque est, sane allexit Godeschalkum vox convertendi, quam velut primariam carminis materiam et, ut ita dicam, totius texturae subtegmen persaepe sequentibus inserit.--2. August.: Voce Christi de coelo prostratus--cecidit in faciem suam, prius prosternendus, postea erigendus. Dicitur mutatum fuisse nomen Pauli anniversario conversionis suae; celebratur igitur die XXV Jan., una cum conversione festum ejus onomasticum. Sed turpiter homines medii aevi in nomine Apostoli secundo lapsi sunt. Minime enim cogitabant de verbo sed sudarunt in voce « Sicut vulpes decipit alia animalia, sic sanctus sumpsit litteras a regibus, ut posset persequi Christianos. » --3. M. 11. Hoc Verbum. --4. M. 10. P. impugnans. 5.--Nobiscum faciunt codd. M. 10, 11. In Missalibus ubique: Ego sum Jesus, ut Act. IX, 5. E. s. I. Durum est tibi contra stimulum calcitrare. --6. Ps. XVII, 8. 9. Commota est et contremuit terra,--ascendit ignis a facie ejus. Opinatus est Godeschalkus terrae motum factum esse dum lux illa coelestis Apostolum circumfulserit.--7. Pr. Ad. Torr. Saulus Pr. Nb. Md. Torr. Lud. conchristianos, --8. Al. hinc. Ps. LXVII, 24: lingua canum tuorum ex inimicis ab ipso. Canes alias significant homines spurcos atque insolentes, sed canes Dei sunt hoc loco sacerdotes (cf. Str. 12) quorum est latrare praedicando adversus infideles et arcere lupos ab ovibus Christi. Ex his canibus Paulus est longe disertissimus.--9. Lud. cum, Cf. Act. IX, 22.--11. M. 11. testis est. --12.-14. M. 11. Nb. hic. M. 11. Pr. canum. M. 11. in his contritos. Pr. Nb. Lud. corrasit. Sensum stropharum fingas tibi hunc: Habebat ille canis divinus dentes molares duos, Legem et Evangelium: utrumque enim in praedicationibus et epistolis suis docet atque inculcat. Hic dentibus contrivit species medicinarum, neque alienus crat a more canum, quos lingendo vulnera sanare vel refovere nemo non ignorat.--16,-17. In singulis libris stropharum ordo turbatus est; apud Ludecum omittuntur. Pr. Md. Torr. Ad. conversum ad nos. Nb. conv. conversos. Vas electum, Act. IX, 15, H. XC, 11. 18. Ps. CXIV, 3. Mare vidit et fugit, Jordanes conversus est retrorsum. Lud.: Per mare ethnici, per Jordanem autem Judaei ἀλληγορικῶς intelliguntur, quorum multi per Paulum conversi sunt. --17. Ita in codicibus, in Missalibus: relicto v. p. Og hoc loco acccipiatur pro diabolo, qui gentes ex vitiorum profundo redemptas opprimere et morari conatur, sicuti Og Israelitas in deserto; similiter August. de Trin. IV, 15: Sicut Amalek restitit filiis Israel, ne intrarent in terram promissionis, sic nobis diabolus; sed vincitur quando manus in crucis modum extendit Moses, i. e. Christus in cruce.
 
 

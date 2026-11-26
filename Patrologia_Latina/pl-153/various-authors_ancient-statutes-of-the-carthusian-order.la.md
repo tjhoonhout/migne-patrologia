@@ -1,17 +1,17 @@
 ---
-id: pl.153.2625
-sigla: pl.153.ancient-statutes-of-the-carthusian-order
+id: pl.153.2625.la
+work: pl.153.2625
 title: "Ancient statutes of the Carthusian order"
-work: "Ancient statutes of the Carthusian order"
 creator: "Various authors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 153"
+authority-type: father
+edition: "PL 153"
 columns: "153"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2625.xml)"
 status: current
-anchors: "sigla.reference — {#pl.153.colN}"
+anchors: "migne-column — {#pl.153.colN}"
 ---
 
 # Ancient statutes of the Carthusian order
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.153.colN}"
 **Author**: Various authors  
 **Series**: PL 153  
 **Columns**: 153  
-
 [153] {#pl.153.153}
 Statuta antiqua ordinis Carthusiani
 STATUTA ANTIQUA ORDINIS CARTHUSIANI.(Dom. MABILLON., Annal. Bened. VI, App. p. 685.)
@@ -103,7 +102,7 @@ II. ITEM CAPITULA ALTERIUS CONVENTUS.(Ex eodem ms.)
 III. ALIA STATUTA.(Ex eodem ms.)
 
 
-[1127] {#pl.153.1127}
+[1127] {#pl.153.1127.2}
 1. Statutum in Carthusiensi capitulo, ut in claustro post nonam secundum arbitrium prioris pro sermone solito lectio habeatur.
 
 
@@ -245,7 +244,7 @@ V. STATUTA CAPITULI GENERALIS ORDINIS CARTHUSIENSIS EDITA ANNO 1261.(Ex ms. Colb
 1. Anno Domini 1261, statutum est quod prior et procurator possunt dicere Placebo et Dirige post nonam, quando sunt extra conventum, et infirmi similiter.
 
 
-[1133C] {#pl.153.1133c}
+[1133C] {#pl.153.1133c.2}
 2. Item, quod domus Vallis Viridis possit scribere domino papae pro sibi necessariis.
 
 
@@ -256,7 +255,7 @@ V. STATUTA CAPITULI GENERALIS ORDINIS CARTHUSIENSIS EDITA ANNO 1261.(Ex ms. Colb
 6. Beneficia anniversariorum privatorum non fiant diebus secundum antiquam consuetudinem abstinentiae deputatis; possunt tamen fieri in quibuslibet festis capituli, cujuslibet domus consuetudine non obstante. Illud etiam quod dabitur feria III, vel Sabbato possit pro beneficio anniversarii computari, quidquid sit illud.
 
 
-[1134C] {#pl.153.1134c}
+[1134C] {#pl.153.1134c.2}
 7. Statutum de facienda coquina per monachos semel in mense revocatur.
 
 
@@ -504,7 +503,7 @@ VII. STATUTA EDITA ANNO 1290.
 1. Anno Domini 1290 statutum de duobus clericis habendis approbatur, et de comedendo in refectorio cum monachis.
 
 
-[1143A] {#pl.153.1143a}
+[1143A] {#pl.153.1143a.2}
 2. Item, si cathedra S. Petri accidit in quadragesima, missa ejus dicetur in mane, nisi acciderit in Sabbato vel Dominica.
 
 
@@ -520,7 +519,7 @@ VII. STATUTA EDITA ANNO 1290.
 VIII. STATUTA ANNI 1291.
 
 
-[1143] {#pl.153.1143}
+[1143] {#pl.153.1143.2}
 1. Anno Domini 1291 concessa sunt auctoritate capituli generalis per diffinitores datos ab eodem super litem quae erat in ordine, pro littera a domino Gregorio papa X impetrata, domno priori Carthusiae qui nunc est, et illis omnibus qui pro tempore fuerint, haec quae sequuntur, videlicet omnimoda potestas in foro poenitentiali audiendi confessiones priorum, et absolvendi eosdem qui ei voluerint confiteri. Item, quod possit facere misericordiam prioribus super annum eam petentibus, si ex juxta causa vel utili eam viderit faciendam. Item, quod ubicunque in tractatibus ordinis duplicem vocem habeat ad rigorem ordinis observandum. Item, quod quilibet prior Carthusiae semel in toto tempore suo tantum possit mittere duos ex monachis suis ad alias domos ipsius ordinis, cum pace tamen ipsorum et conventus dictae domus, si contingeret quod aliqua bona persona veniret ad dictam domum Carthusiae, nec posset ibi recipi propter multitudinem monachorum.
 
 ### IX. STATUTA NOVA CAPITULI GENERALIS.
@@ -530,7 +529,7 @@ VIII. STATUTA ANNI 1291.
 IX. STATUTA NOVA CAPITULI GENERALIS.
 
 
-[1143] {#pl.153.1143}
+[1143] {#pl.153.1143.3}
 1. Professio non sit a novitiis, nisi priore praesente.
 
 
@@ -674,7 +673,7 @@ X. STATUTA ANNI 1332.
 1. Anno 1332. Qui non fecerint carcerem in domibus suis infra primorum visitatorum adventum, in futuro capitulo generali clament culpas suas.
 
 
-[1149A] {#pl.153.1149a}
+[1149A] {#pl.153.1149a.2}
 2. Festa apostolorum Petri et Pauli, Joannis, Jacobi utriusque, Andreae, Philippi, Thomae, Bartholomaei, Matthaei, Simonis et Judae, et Mathiae, quatuor evangelistarum, quatuorque doctorum, semel in anno cum capitulo celebrentur, nec ob hoc amplius solito cessent a negotiis, vel ascendant superius in operibus occupati.
 3. Priores ordinis portent ubique fissos sotulares, cappas totaliter nigras; inter duo linteamina non jaceant, neque duo ministrent hospitibus, nec unquam dent ad mensam nisi duo fercula ad plus post coquinam.
 
@@ -683,7 +682,7 @@ X. STATUTA ANNI 1332.
 4. Monachus a confirmatoribus eligatur, qui vadat ad requirendum priorem electum exterius.
 
 
-[1150A] {#pl.153.1150a}
+[1150A] {#pl.153.1150a.2}
 5. Quicunque indisciplinati vel contentiosa verba in colloquiis proferre fuerint assueti, ad priorum suorum arbitrium a colloquiis excludantur.
 6. Nunquam vadat monachus deinceps ad generale capitulum cum priore.
 7. Priores et vicarii dominarum legendam sibi procurent, quae legitur in Carthusia in Octobri et per octavam Eucharistiae.
@@ -695,5 +694,5 @@ X. STATUTA ANNI 1332.
 10. Litterae de vocandis monachis aliisve personis ordinis, ultra triennium nihil valent
 
 
-[153] {#pl.153.153}
+[153] {#pl.153.153.2}
 Agenda est officium defunctorum. Id est illusionem nocturnam, pro qua veteres monachi solebant a celebratione abstinere. Grenones seu graniones sunt ea barbae pars quae infra nares est.

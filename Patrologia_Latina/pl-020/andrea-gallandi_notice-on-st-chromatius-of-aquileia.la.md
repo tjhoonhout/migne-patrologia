@@ -1,17 +1,17 @@
 ---
-id: pl.020.4975
-sigla: pl.20.notice-on-st-chromatius-of-aquileia
+id: pl.020.4975.la
+work: pl.020.4975
 title: "Notice on St. Chromatius of Aquileia"
-work: "Notice on St. Chromatius of Aquileia"
 creator: "Andrea Gallandi"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 20"
+authority-type: father
+edition: "PL 20"
 columns: "20"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4975.xml)"
 status: current
-anchors: "sigla.reference — {#pl.20.colN}"
+anchors: "migne-column — {#pl.20.colN}"
 ---
 
 # Notice on St. Chromatius of Aquileia
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.20.colN}"
 **Author**: Andrea Gallandi  
 **Series**: PL 20  
 **Columns**: 20  
-
 [20] {#pl.20.20}
 Notitia
 LXXXV DE S. CHROMATIO ANDREAS GALLANDIUS In Prolegomenis ad tomum VIII Bibliothecae Veterum Patrum Antiquorumque Scriptorum Ecclesiasticorum, capite XV, pag. XXVIII.
@@ -27,21 +26,21 @@ LXXXV DE S. CHROMATIO ANDREAS GALLANDIUS In Prolegomenis ad tomum VIII Bibliothe
 1. Chromatius, inter Occidentis episcopos sanctitate ac doctrina insignis, in sede Aquileiensi Valeriano successit, qui e vivis excesserat anno 388 1 . Ejus ordinationem peractam fuisse a sancto Ambrosio episcopo Mediolanensi, quem eo tempore Aquileiae constitutum tradit Paulinus 2 , conjecit magnus Baronius 3 . Cujus quidem sententiam Fontanino haud probatam 4 , viro docto assertam comperimus 5 . Inter novi Praesulis laudes illud praecipue attendendum, quod ipsi amicitiae necessitudines cum summis illius tempestatis viris intercesserint, Ambrosio, Hieronymo, Joanne Chrysostomo, Heliodoro, atque Rufino. Et ab Ambrosio quidem Chromatius, cum maximo sacrarum litterarum studio flagraret, primum petiit, ut sibi aliquid e divinis codicibus excerptum explanatumque dirigeret; cui morem gerens Mediolanensis antistes, prophetiam Balaam enarratam epistolari schediasmate perferendam curavit 6 anno circiter 390. Quid porro Hieronymus? Is videlicet eodem anno, Chromatii et Heliodori Altinatis episcopi, qui cum Aquileiensi sacris litteris excolendis operam dabat, precibus exoratus, libri Tobiae latinam versionem e Chaldaeo sermone adornavit 7 : tum utroque praesule hortante, insequente anno 391 interpretationem Proverbiorum, Ecclesiastae, et Cantici Canticorum ad eos transmisit; Commentariorum scilicet loco in Osee, Amos, Zachariam, et Malachiam, quos ab iisdem postulatos scripsisset, si licuisset prae valetudine, ut ipsemet testatur 8 . Ad haec anno 392 libros duos Commentariorum in prophetam Habacuc uni Chromatio nuncupavit, qui hujus prophetae historicum et litteralem sensum ab eo expetierat 9 . Denique ab ipso Aquileiensi episcopo impulsus Hieronymus, ut Hebraea volumina [LXXXVI] Latino sermone transferret 10 , ad eum anno 397 τῶν Paralipomenωn versionem direxit. « Haec sunt nimirum, ut viri clarissimi verbis utar 11 , doctrinae qua florebat Chromatius praeclara testimonia: ipsumque discimus praecipuum auctorem Hieronymo fuisse, ut eximium Latinae versionis voluminum Hebraeorum aggrederetur opus, eidemque jam coepto manum ultimam imponeret. »
 
 
-[0321A] {#pl.20.0321a}
+[321A] {#pl.20.321a}
 II. Jam vero, ut reliqua praecipua Chromatii gesta prosequamur, anno 404 sede Constantinopolitana depulso et in exsilium detruso Joanne Chrysostomo, inter Occidentis episcopos qui pro ejus restitutione maxime allaborarunt, eminuit noster praesul Aquileiensis, qui et litteras dedit ad ipsum Chrysostomum, ut refert Palladius Helenopolitanus 12 , et ab eodem Constantinopolitano episcopo epistolam vicissim recepit 13 anno 406, in qua pro sua causa et contra suos adversarios tuba clarius ipsum declamasse profitetur, simulque gratias agens pro sedulo sibi impenso officio, illius, conspectu truise peroptare declarat. Neque illud hic in primis omittendum, Honorium scilicet imperatorem Arcadio fratri Occidentalium praesulum sententiam hac de re significaturum, duas prae caeteris sibi scriptas epistolas ad eum direxisse, alteram Innocentii Romani Pontificis, alteram Chromatii episcopi Aquileiensis. Honorianam epistolam recitat laudatus Palladius his verbis 14 : « Tertio jam scribo ad mansuetudinem tuam, rogans ut quae ex compacto contra Joannem episcopum gesta sunt, emendentur . . . . Quaenam enim sit Occidentalium de Joanne episcopo sententia ex omnibus epistolis quae ad me scriptae sunt, duas subjunxi, ejusdem cum caeteris sententiae, unam Romani, alteram Aquileiensis episcopi. » Τίνα γάρ ἐστιν ἁ φρονοῦσι περὶ τοῦ ἐπισκόπου Ἰωάννου οἱ δυτικοὶ, ἐκ πασῶν τῶν ἐπιστολῶν πρὸς μὲ γραφεισῶν ὑπέταξα δύο, ἰσοδυναμούσας ταῖς πάσαις, τὴν ἐπιστολὴν τοῦ Ῥώμης καὶ τοῦ Ἀκυληΐας. Haec scribebat Augustus anno 405. Quod quidem summum Chromatii studium pro sua defensione intelligens vir ille sanctissimus, ex suo exsilio insequente anno 406 epistolam ad eum misit, cujus modo meminimus.
 
 
-[0321C] {#pl.20.0321c}
+[321C] {#pl.20.321c}
 III. Praeterea Rufinum habuit coluitque Chromatius inter charos Aquileiensis Ecclesiae presbyteros, ut pluribus ostendit adversus Norisium [LXXXVII] vir eruditissimus subinde laudatus 15 . Eapropter orto dissidio inter ipsum Rufinum et sanctum Hieronymum, tantos viros amicitia tot annis antea conjunctos in Christianam concordiam pro virili redigere studuit; eoque consilio Rufini mentem et calamum alio convertere satagens, eidem injunxit ut Eusebii Graecam Historiam Latinis auribus redderet. Quam quidem ille duobus libris proprio marte compositis auctam Chromatio inscripsit anno 400, eique postmodum quoque Origenis Homilias XXVI in librum Josue, quas ipsius hortatu latinitate donaverat, nuncupavit. His aliisque praeclare gestis sanctus noster Antistes, postquam Aquileiensem Ecclesiam annis XVIII provide strenueque rexisset, anno circiter 408 supremum diem obiisse existimatur. Quae est viri clarissimi pluribus enucleata sententia 16 : qui tamen deinceps mutata mente 17 , annum Chromatii emortualem statuit 406. Neque aliter Fontaninus 18 . Medius autem inter utramque sententiam incedens Tillemontius, annum 407 definivit 19 . Porro sancti Chromatii memoria tum in Tabulis ecclesiasticis, tum in Fastis Aquileiensibus die 2 Decembris recolitur.
 
 
-[0322A] {#pl.20.0322a}
+[322A] {#pl.20.322a}
 IV. Chromatius, quem sacrarum litterarum studio maxime delectatum, viros doctissimos propterea consuluisse, Ambrosium, inquam, et Hieronymum, atque ab eis sive enarrationes sive interpretationes Divinorum eloquiorum expetiisse, superius vidimus: ipse quoque iisdem sanctis Scripturis sedulo excolendis explanandisque operam impendisse comperitur. Exstant ejus nomine inscriptae Homiliae XVIII, quae Commentarii, sive Commentariorum fragmenta videntur esse in Evangelium Sancti Matthaei. Eas primus edidit ex vetustissimo codice Joannes Sichardus Basileae anno 1528, quae deinceps a Martino Lipsio ad alia vetera exemplaria mss. exactae, variisque in locis repetitae, Patrum demum Bibliothecis fuere intextae. Constat autem librariorum seu exscriptorum ignavia junctim compactas tot homilias, in tria tantum Opuscula fuisse hactenus discretas: facile namque distinguendae fuerant ex frequenter repetita δοξολογία, verbis istis, aut his similibus conclusa, per Christum Dominum nostrum qui est benedictus in saecula; cujus proinde ductu octodecim esse agnoscuntur. Haec autem animadversio Tillemontio debetur 20 . Et hunc quidem numerum in exemplari nostro hisce homiliis restituendum esse duximus, ordine insuper habito qui hucusque in [LXXXVIII] praecedentibus editis invaluit, praepostero scilicet atque ab auctoris mente prorsus alieno. Ad haec tractatus nomen iisdem homiliis praefiximus: « Ea enim appellatio, ut cum viris eruditis loquar 21 , antiquae ecclesiasticae locutionis propria, ac frequentius usurpata invenitur. Etsi enim tractatus olim vocarentur episcoporum collocutiones de aliquo Ecclesiae negotio, ut liquet ex Cypriano 22 : tamen sicuti tractare (quod est episcoporum, ut Optatus testatur 23 ) a Cypriano primum 24 , ac dein ab aliis frequenter accipitur pro concionem habere in publicis Ecclesiae coetibus; ita tractatus vox pro Episcopali concione ad populum solemni formula invaluit: eodemque sensu passim quamplurium antiquorum Patrum concionibus praefigitur, ut ex sanctorum Gaudentii, Augustini, Leonis Magni, etc., codicibus, et nonnullis etiam exactis ad fidem codicum editionibus discimus. » Neque aliter inscribendas Chromatii homilias antea existimarat Fontaninus 25 . Eas porro non solum pro instituti nostri ratione in varias sectiones distinximus, sed et contulimus cum excerptis Combefisianis 26 ; qua ex collatione cum mendosas aliorum exemplarium lectiones correximus, tum unum alterumve hiatum complevimus, subjectis interim alicubi notulis, quibus aliquot dubia loca restituenda conjecimus.
 
 
-[0323A] {#pl.20.0323a}
+[323A] {#pl.20.323a}
 V. Neque illud hic praetereundum, has homilias, seu si mavis tractatus, in prima Sichardi editione unde reliquae manarunt, hujusmodi titulo inscribi, Chromatii Romani episcopi. Quam ob rem isthaec Opuscula eruditorum plerique Chromatio Aquileiensi abjudicanda censuere. Verum quo demum sensu titulus ille, Sancto Patri nostro tributus, sit accipiendus, duumviri docti accurate satis demonstrarunt 27 . Caeterum easdem homilias sincerum integrumque fetum esse Chromatii, pluribus astruit quem subinde laudavimus eruditus Fontaninus 28 : qui praeterea et illarum pretium ostendit, et eas a Magdeburgensium calumniis vindicat, et auctoris stylum ac scopum illustrat; neque scripta Chromatio supposita indicare omittit: dignus proinde quem lector adeat: hanc enim spartam qui eo melius adornarit, novimus neminem.
 
 
-[20] {#pl.20.20}
+[20] {#pl.20.20.2}
 Bernard. M. de Rubeis, Monum. Eccles. Aquil. capp. 7 et 10, pag. 64. 89. Paulin. Vita Ambrosii, § 21. Baronius, ad an. 388, § 84. Fontanin., Hist. litterar. Aquil. lib. III, cap. 3, § 2, pag. 125. Bernard M. de Rubeis, Monum. Eccles. Aquil. cap. 10, § 1, pag. 90. Ambrosius, epist. 50, Opp. tom. II, pag. 993 et seq. Hieronymus, Praefat. ad Vers. Tobiae. Idem. Praefat. ad Vers. Proverb., etc. Idem, Prologo ad lib. I Commentar. in Habacuc. Idem, Praefat. ad Paralip. Bernard. M. de Rubeis, Monum. Eccles. Aquil. cap. 1, § 3, pag. 92. Palladius, Dial. de Vita Jo. Chrysostomi cap. 2, Joan. Chrysost., epist. 155; Opp. to. III, pag. 689, edit. [BB.] Palladius, loc. cit., cap. 3. Bernard. M. De Rubeis. Monum. Eccles. Aquil. cap. 12, § 2, pag. 106. Idem, ibid. cap. 13, §§ 1, 3, pag. 111 et 115. Idem, Dissert. de Rufino, cap. 19, § 3, pag. 144, 147. Fontanin., Hist. Litterar. Aquil. lib. III, cap. 3, § 9, pag. 132. Tillem., Mem. Eccl. to. XI, pag. 538. Idem, ibid. pag. 653, not. 2, sur S. Chromace. Ballerin., Praefat. ad S. Zenon. Serm. § 16, pag XVIII. Cyprian., Epist. 51 et 52. Optatus., lib. VII in Parmen. Cyprian., Epist. 56. Fontanin., Hist. litterar. Aquil. lib. III, cap. 4, § 1; pag. 133. Combefis., Biblioth. Conc. to. II, pag. 22, 94; to. V, pag. 202, 424; to. VIII, pag. 344, 346, et al. Fontanin., loc. cit. § 2, pag. 134 et 138; Bernard. M. De Rubeis, Monum. Eccles. Aquil. cap. 10, § 2, pag. 90 et seq. Fontanin., loc. cit. §§ 3 et 8, pag. 138 et seqq.

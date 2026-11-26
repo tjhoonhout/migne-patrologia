@@ -1,17 +1,17 @@
 ---
-id: pl.077.3459
-sigla: pl.77.index-of-titles
+id: pl.077.3459.la
+work: pl.077.3459
 title: "Index of titles"
-work: "Index of titles"
 creator: "Antonio Carafa"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 77"
+authority-type: father
+edition: "PL 77"
 columns: "77"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3459.xml)"
 status: current
-anchors: "sigla.reference — {#pl.77.colN}"
+anchors: "migne-column — {#pl.77.colN}"
 ---
 
 # Index of titles
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.77.colN}"
 **Author**: Antonio Carafa  
 **Series**: PL 77  
 **Columns**: 77  
-
 [77] {#pl.77.77}
 Index titulorum
 INDEX TITULORUM, EX REGISTRO EPISTOLARUM S. GREGORII MAGNI EXCERPTUS.
@@ -214,5 +213,5 @@ De Religiosis domibus.
 De Sepulturis. permisit: ita tamen, ut coram defensore id perageretur, et propter exonerationem episcopi, et ne praeter quantitatem necessariam indeb te distraherentur, VII, 13 , 38 ; IX, ind. II, 17 . Episcopo qui quaedam abstulerat a monasterio xenit nomine, sic ait: Pariter questi sunt fraternitatem tuam, quaedam de monasterio sub xenii quasi specie abstulisse: necesse est, ut si quid te indecenter recolis accepisse, sine dilatione restituas, ne avaritiae graviter te culpa redarguat, quem largum erga monasteria sacerdotalis magis debuerat munificentia demonstrare, VIII, ind. I, 34. De bonis Ecclesiae, quae episcopo et clero carebat, curam habuit, ut apud defensorem deponerentur, IX, ind. II, 31 , 32 . Jussit defensori, ut non pateretur aliquid juris Ecclesiastici super quibusdam praediis subripi, pro quorum tuitione privilegia imperatoris transmisit, X, 53 . Bona Ecclesiae per episcopum dilapidata ex bonis ipsius episcopi, quae ante Episcopatum possederat, restitui voluit, XII, 29 . Agellum servis Dei in monasterio constitutis ob gravissimam necessitatem donavit, XII, 44 . Permutatio in evidentem utilitatem, XIV, 3. Hortum S. R. E. monasterio ancillarum Dei dari voluit, II, 4. In rebus Ecclesiae retinendis, sive recuperandis, districtio non est servanda, dum ex pravae rei cessione nec Ecclesia gravatur, et pauperi misericorditer sub enitur, IX, ind. II, 26 , notabiliter. In dubiis melius est districtionem non exsequi, sed potius ad benignas partes inflecti, ibid. Possessionem juris ecclesiastici sub specie libellorum concedere noluit. Et propter malos scribones nec probo viro possessionem juris ecclesiastici voluit committere, X, 64. Massam apud aquas Salvias cum omnibus fundis suis pro luminaribus ecclesiae sancti Pauli donavit, XIV, 14 . Archidiaconi ecclesiarum resistebant episcopis dilapidantibus et distrahentibus bona ecclesiarum, de Honorato archidiacono contra Natalem episcopum Salonitanum, II, ind. X, 19 , 20 . Xenodochiorum curam, correctionem, redituum rationes episcopum diligenter curare hortatur, IV, 27 . Curam de quibuslibet religiosis domibus cum primis habebat, unde debitam annonam diaconiae Neapolitanae per praetorem restitui jussit, X, 21 . Hospitalitatem servanti possessionem S. I. E. reddi jussit, quam prius habebat, sine aliqua pensione, vita ipsius durante, ut etiam ipse in bono laudandoque opere illius concurreret, XI, 21 . Exprimuntur immunitates concessae xenodochio a Regina Galliarum et episcopo Augustodun. constructo, XIII, 8. Ad se inquit spectare curam venerabilium locorum, et de illorum utilitate cogitare, IV, 19 . Xenodochiis neglectis ob senectutem episcopi, oeconomum praefecit, ut illorum curam haberet, XIII, 47 . Gerontocomio succurrit, XI, 1. Is qui magis utilitatibus in xenodochio, quam mercedibus studuit, de levitate reprehenditur, II, 32 . Pecuniam legatam in eleemosynas pauperum permisit converti in emendis bonis stabilibus pro diaconia, V, 28 . Translationem civium cum episcopo faciendam super expensis hospitibus dandis, X, 28 . Romani pontificis corpus quando effertur, nullo tegmine velari praecipit in concilio Romano. Olim IV, 44, nunc in app., inter dec. S. Gregorii. Pro sepulturis nihil accipiendum, VIII, ind. I, 3. Nisi id quod parentes vel proximi vel haeredes pro luminaribus sponte offerre voluerint, IX, ind. II, 37 .
 
 
-[77] {#pl.77.77}
+[77] {#pl.77.77.2}
 Romanus numerus librum indicat, epistolam arabicus.[Edit.]

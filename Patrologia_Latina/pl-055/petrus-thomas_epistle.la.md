@@ -1,17 +1,17 @@
 ---
-id: pl.055.8586
-sigla: pl.55.epistle
+id: pl.055.8586.la
+work: pl.055.8586
 title: "Epistle"
-work: "Epistle"
 creator: "Petrus Thomas"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 55"
+authority-type: father
+edition: "PL 55"
 columns: "55"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/8586.xml)"
 status: current
-anchors: "sigla.reference — {#pl.55.colN}"
+anchors: "migne-column — {#pl.55.colN}"
 ---
 
 # Epistle
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.55.colN}"
 **Author**: Petrus Thomas  
 **Series**: PL 55  
 **Columns**: 55  
-
 [55] {#pl.55.55}
 Epistola
 SANCTISSIMO DOMINO NOSTRO BENEDICTO XIV, PONTIFICI OPTIMO MAXIMO, FRATER PETRUS THOMAS CACCIARI CARMELITA FELICITATEM.

@@ -1,17 +1,17 @@
 ---
-id: pl.150.3801
-sigla: pl.150.preface-to-the-collection-of-canons
+id: pl.150.3801.la
+work: pl.150.3801
 title: "Preface to the collection of canons"
-work: "Preface to the collection of canons"
 creator: "Cardinal Deusdedit"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 150"
+authority-type: father
+edition: "PL 150"
 columns: "150–1568A"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/3801.xml)"
 status: current
-anchors: "sigla.reference — {#pl.150.colN}"
+anchors: "migne-column — {#pl.150.colN}"
 ---
 
 # Preface to the collection of canons
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.150.colN}"
 **Author**: Cardinal Deusdedit  
 **Series**: PL 150  
 **Columns**: 150–1568A  
-
 [150] {#pl.150.150}
 Praefatio in canonum collectionem
 CARDINALIS DEUSDEDIT PRAEFATIO IN SUAM CANONUM COLLECTIONEM.

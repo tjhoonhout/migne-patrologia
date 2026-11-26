@@ -1,17 +1,17 @@
 ---
-id: pl.120.7337
-sigla: pl.120.on-the-passion-of-the-holy-martyrs-rufinus-and-valerius
+id: pl.120.7337.la
+work: pl.120.7337
 title: "On the Passion of the Holy Martyrs Rufinus and Valerius"
-work: "On the Passion of the Holy Martyrs Rufinus and Valerius"
 creator: "Paschasius Radbertus"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 120"
+authority-type: father
+edition: "PL 120"
 columns: "120"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/7337.xml)"
 status: current
-anchors: "sigla.reference — {#pl.120.colN}"
+anchors: "migne-column — {#pl.120.colN}"
 ---
 
 # On the Passion of the Holy Martyrs Rufinus and Valerius
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.120.colN}"
 **Author**: Paschasius Radbertus  
 **Series**: PL 120  
 **Columns**: 120  
-
 [120] {#pl.120.120}
 De passione SS. Rufini et Valerii
 S. PASCHASII RADBERTI CORBEIENSIS ABBATIS DE PASSIONE SS. RUFINI ET VALERII.(Juxta editionem Sirmondi, Opp. Paschasii Radberti.)
@@ -65,5 +64,5 @@ Ad haec indignatus praefectus, jussit eos equuleis extendi, et plumbatis caedi. 
 Mane vero facto, jussit praefectus eos sibi praesentari. Qui cum fuissent adducti, vidit facies eorum in similitudine rosarum, ruboris pulchritudine perfusas, ac totius corporis cutem liliorum candore fulgentem. Nec mirum: coelestis namque minister ornamentorum insignibus capita martyrum decorare jussus, secreta mentium exornavit, et in futurae gloriae testimonium exteriores etiam corporis artus irradiavit. Simile quoque de protomartyre Stephano gesta testantur, quod stans in concilio plenus Spiritu sancto angelico refulgebat aspectu. Ille siquidem deitatis fulgor horum pectora illuminabat, qui Moysem olim tanta majestate repleverat, ut in ejus faciem respicere plebs Israelitica non auderet (Exod. XXX) . Sed priora tempora solum legislatorem tanta gratia coruscantem meruerunt habere, at vero nostra saecula multos. Non enim nunc ministeriorum formas coelestium per figuras atque umbras inspicimus, sed revelata facie gloriam Domini speculamur, in eamdem imaginem per sancti Spiritus gratiam transformati. Majoris ergo gloriae pondus non unum, sed plurimos illustrat, ut deprehendatur in universorum communionem per novitatem Spiritus esse diffusum, quod ante numerosa paucitas propter veteris hominis carnalitatem suscipiebat. Videns itaque praefectus admirabili sanctorum vultus majestate coruscare, non divinae virtutis gratiam veneratur, sed nequitia repletus magos et maleficos criminatur, et propterea illata sibi tormenta vincere, atque diis honorem non exhibere. O miserabilis humanae caecitas mentis, quae de ipsa luce semper obscuratur, et medelam salutis in perniciem vulneris convertit. Hinc est illud Apostoli: Aliis enim sumus odor mortis in mortem, aliis odor vitae in vitam (II Cor. II, 16) . Eadem quippe causa pro varietate diversae qualitatis, huic salutem, alteri exitium praestat, non quod periculi materies una sit, sed quod dissimilis qui suscepere conditionis existant. Sic solis radius sanis corporibus conveniens probatur, aegris vero contrarius. Quae ratio in praesenti facto praebet exemplum, dum tyrannus coelesti miraculo non informatur ad salutem, sed ad deterioris cumulum provocatur, et inde caliginem coacervat perfidiae, unde percipere fidei lumen debuerat. Impietatis itaque circumfusus umbra, innocentes et pios, sceleratos et impios conclamat, multos fore qui multis magnisque suppliciis puniti, crudeli morte tollantur, ne per eos amplius Christiana religio convalescat, et cultura deorum depereat. Tunc officio suo praecepit, ut vinctis pos tergum manibus, eos abire secum faceret, quoniam inde properabat ut convenienti loco ad terrorem necarentur. Ducti sunt autem ab eo loco quasi septem millium quingentorum passuum spatio, quo cum perventum est, juxta pervium publicum super ripam fluminis Vuindolae capite caesi sunt; sicque roseo sanguinis sui cruore perfusi, terrae corpora reddentes, beatas coelo animas intulerunt. Non longo vero post tempore, persecutione cessante, ad proprium locum digno cum honore psallentium sublati, magna populorum frequentia deportati sunt. Ubi sepulturae pia cum veneratione traditi, congesta desuper mole muniuntur, sive propterea ne possint postea moveri, sive propter insigne memoriae posterioribus saeculis relinquendum, ut quod prior aetas tumulorum titulos fabricando clarissimis viris exhibebat, hoc sanctis martyribus novi saeculi plebs devota praestaret. Nec tamen sine divina dispositione locus ille sanctorum promeruit sepulturam, ut ubi Christi gregem verbi dapibus paverant viventes, ubi pluribus vitae januam reserarant, ibi quoque post mortem quiescant; ut quos ante doctrina imbuerant, virtutibus informaverant, eos nunc precibus muniant, suffragiis defendant. Passi sunt autem octavo decimo Kalendas Julias.
 
 
-[120] {#pl.120.120}
+[120] {#pl.120.120.2}
 XVIII. Kal. Jul.

@@ -1,17 +1,17 @@
 ---
-id: pg.001.1
-sigla: pg.1.title-page
+id: pg.001.1.grc
+work: pg.001.1
 title: "Title Page"
-work: "Title Page"
 creator: "Clement of Rome"
 language: grc
 original-language: yes
-authority-type: patristic
-volume: "PG 1"
+authority-type: father
+edition: "PG 1"
 columns: "5"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Graeca (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pg/1.xml)"
 status: current
-anchors: "sigla.reference — {#pg.1.colN}"
+anchors: "migne-column — {#pg.1.colN}"
 ---
 
 # Title Page
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pg.1.colN}"
 **Author**: Clement of Rome  
 **Series**: PG 1  
 **Columns**: 5  
-
 [5] {#pg.1.5}
 
 ### ΤΟΥ ΕΝ ΑΓΙΟΙΣ ΠΑΤΡΟΣ ΗΜΩΝ ΚΛΗΜΕΝΤΟΣ ΠΑΠΑ ΡΩΜΗΣ ΤΑ ΕΥΡΙΣΚΟΜΕΝΑ ΠΑΝΤΑ

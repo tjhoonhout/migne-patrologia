@@ -1,17 +1,17 @@
 ---
-id: pl.150.540
-sigla: pl.150.music
+id: pl.150.540.la
+work: pl.150.540
 title: "Music"
-work: "Music"
 creator: "Aribo the Scholastic"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 150"
+authority-type: father
+edition: "PL 150"
 columns: "150"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/540.xml)"
 status: current
-anchors: "sigla.reference — {#pl.150.colN}"
+anchors: "migne-column — {#pl.150.colN}"
 ---
 
 # Music
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.150.colN}"
 **Author**: Aribo the Scholastic  
 **Series**: PL 150  
 **Columns**: 150  
-
 [150] {#pl.150.150}
 Musica
 MUSICA ARIBONIS(Dom GERBERT, Scriptores ecclesiastici De musica, II, 197.)
@@ -785,5 +784,5 @@ Quamvis cantus sit autenticus, tamen plures ejus neumae et soni versantur in V. 
 Explicit Musica Aribonis.
 
 
-[150] {#pl.150.150}
+[150] {#pl.150.150.2}
 Addendum videtur: secunda gravium, et secunda finalium secundae speciei diatessaron. F. Majoris semitonii. Melius: tonum et semitonium. San-Emer. Ambulent. Forte legendum: in quam desinum et hae, (nimirum species diatessaron et diapente) quae sunt sui nominis. Forte auctoritatem supplendum. Em. plana. Microl. [GUIDONIS] Aret. c. 16. Vel . . divisiones desunt in Em. Emer. Interdum vero ut in modum currentis equi rariusque voces. Emer. Saepissime autem vel rarenter. Quod. . . dare desunt in Emer. Em. Arctius autem est scribenda et neumanda. Hic desinit San-Emeram, et quae hic sequuntur, cum praeteritis non cohaerent. Hirsauque scilicet cujus musicam supra dedimus; in dua tamen nihil de hac fistularum mensura. Ipsius videlicet Aribonis. Vide Patrologiae tom. CXLI Haec cum notulis antiquis, sequentia sunt antiphonarum initia. Vid. ubi supra. Sequentia omnia abrupta, nec cum praecedentibus cohaerent. Vide tabellam in Guidone.

@@ -1,17 +1,17 @@
 ---
-id: pg.070.3506
-sigla: pg.70.fragment-on-the-book-of-baruch
+id: pg.070.3506.grc
+work: pg.070.3506
 title: "Fragment on the Book of Baruch"
-work: "Fragment on the Book of Baruch"
 creator: "Cyril of Alexandria"
 language: grc
 original-language: yes
-authority-type: patristic
-volume: "PG 70"
+authority-type: father
+edition: "PG 70"
 columns: "1457"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Graeca (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pg/3506.xml)"
 status: current
-anchors: "sigla.reference — {#pg.70.colN}"
+anchors: "migne-column — {#pg.70.colN}"
 ---
 
 # Fragment on the Book of Baruch
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pg.70.colN}"
 **Author**: Cyril of Alexandria  
 **Series**: PG 70  
 **Columns**: 1457  
-
 [1457] {#pg.70.1457}
 
 ### IN LIBRUM BARUCH.
@@ -42,4 +41,4 @@ anchors: "sigla.reference — {#pg.70.colN}"
 ### XIV, 14. Et si fuerint in medio ejus tres viri, Noe, Daniel et Job.
 
 ### Καὶ ἐὰν ὦσιν οἱ τρεῖς ἄνδρες οὗτοι ἐν μέσῳ αὐτῆς, Νῶε, καὶ Δανιὴλ, καὶ Ἰώβ.
-(Cat. f. 205. b.) Ἐπειδὴ οἶμαι δεῖν οὐκ ἀβασανίστους ἐᾷν τὰς τοῦ προφήτου φωνὰς, φέρε λέγωμεν  τί δήποτε, Νῶε καὶ Ἰὼβ καὶ Δανιὴλ τεθνεώτων ἤδη,
+(Cat. f. 205. b.) Ἐπειδὴ οἶμαι δεῖν οὐκ ἀβασανίστους ἐᾷν τὰς τοῦ προφήτου φωνὰς, φέρε λέγωμεν τί δήποτε, Νῶε καὶ Ἰὼβ καὶ Δανιὴλ τεθνεώτων ἤδη,

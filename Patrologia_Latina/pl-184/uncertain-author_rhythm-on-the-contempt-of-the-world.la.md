@@ -1,17 +1,17 @@
 ---
-id: pl.184.1888
-sigla: pl.184.rhythm-on-the-contempt-of-the-world
+id: pl.184.1888.la
+work: pl.184.1888
 title: "Rhythm on the contempt of the world"
-work: "Rhythm on the contempt of the world"
 creator: "Uncertain author"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 184"
+authority-type: father
+edition: "PL 184"
 columns: "184–1316A"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/1888.xml)"
 status: current
-anchors: "sigla.reference — {#pl.184.colN}"
+anchors: "migne-column — {#pl.184.colN}"
 ---
 
 # Rhythm on the contempt of the world
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.184.colN}"
 **Author**: Uncertain author  
 **Series**: PL 184  
 **Columns**: 184–1316A  
-
 [184] {#pl.184.184}
 Rhythmus de contemptu mundi
 RHYTHMUS DE CONTEMPTU MUNDI.

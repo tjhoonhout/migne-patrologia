@@ -1,17 +1,17 @@
 ---
-id: pl.155.312
-sigla: pl.155.synod-of-bordeaux
+id: pl.155.312.la
+work: pl.155.312
 title: "Synod of Bordeaux"
-work: "Synod of Bordeaux"
 creator: "Amatus of Bordeaux"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 155"
+authority-type: father
+edition: "PL 155"
 columns: "155–1646C"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/312.xml)"
 status: current
-anchors: "sigla.reference — {#pl.155.colN}"
+anchors: "migne-column — {#pl.155.colN}"
 ---
 
 # Synod of Bordeaux
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.155.colN}"
 **Author**: Amatus of Bordeaux  
 **Series**: PL 155  
 **Columns**: 155–1646C  
-
 [155] {#pl.155.155}
 Synodus Burdegalensis
 SYNODUS BURDEGALENSIS Amato apostolicae sedis legato praeside anno 1080 habitum

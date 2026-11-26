@@ -1,17 +1,17 @@
 ---
-id: pl.143.8658
-sigla: pl.143.onomastic-index-of-persons-and-places
+id: pl.143.8658.la
+work: pl.143.8658
 title: "Onomastic Index of Persons and Places"
-work: "Onomastic Index of Persons and Places"
 creator: "Emilian Ussermann"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 143"
+authority-type: father
+edition: "PL 143"
 columns: "143"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/8658.xml)"
 status: current
-anchors: "sigla.reference — {#pl.143.colN}"
+anchors: "migne-column — {#pl.143.colN}"
 ---
 
 # Onomastic Index of Persons and Places
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.143.colN}"
 **Author**: Emilian Ussermann  
 **Series**: PL 143  
 **Columns**: 143  
-
 [143] {#pl.143.143}
 Index onomasticus personarum et locorum
 INDEX ONOMASTICUS PERSONARUM ET LOCORUM IN CHRONICON HERMANNI CONTRACTI ET CHRONICON PERTHUSIANUM. Revocatur Lector ad ciffras crassiores textui intermistas.
@@ -133,11 +132,11 @@ HOLLANDIAE COMITES. Welfo 202-207. Irmingarda uxor 287. Vid. Bavariae duces. Mar
 II. ELENCHUS ONOMASTICUS LOCALIS GERMANIAE.
 
 
-[1593] {#pl.143.1593}
+[1593] {#pl.143.1593.2}
 I PROVINCIAE POPULI.
 II. PAGI GERMANIAE.
 III. URBES, CASTRA, LOCA INSIGNIORA. Abotritae seu Obotritae 132, 144, 151, 168, 179. Alemannia, Alemanni 2130, 57, 89, 115-180. Alsatia 89, 140, 177-180, 181. Bajoria 115. 142, 153, 159-164, 172-184, 210, 234. Bohemia 132, 146, 148, 153, 155-161, 172, 179, 193, 209, 210. Burgundia, Burgundiones 35, 40, 45, 77, 92, 117, 145, 170, 180, 205, 210. Carentani, Carinthia 103. Daleminoii in Misnia 148, 161. Francia, Franconia 29, 50, 127, 132, 141, 158, 175, 178, 180, 184. Frisones 110, 133, 141, 145, 156, 159. Gallia 12, 21, 23, 39, 40, 44. Germania 2, 7, 13, 21, 31, 114, 159. Linones in Brandenburgico 132, 133, 160. Liutici vel Luticii in Pomerania 206, 214, 254. Lotharingia 160, 161, 180, 181. Marahenses, Moravi 145. Vide Duces. Rhaetia 143, 286, 329. Saxones 33, 71, 72, 95, 109, 118 seqq., 158, 175, 181, 336, 340 seqq. Siusli 153, 156, 160. Smeldingi 132. Sorabi 132, 135, 147, 153-161, 179. Suevi 39, 40, 50, 77, 340, 341. Thuringia 50-63, 71, 95, 136 142, 161-175. Westphalia 127. Wilzi 127, 133. Albegove 166. Argengewe 174, 268 seqq. Aventicus 89. Eichgewe 174, 306 Ereggou 306. Goldinishundere 386, 314. Hasbanicus 162. Hegovia 306. Hargove 184, 280, 318. Linzgovia 268 seqq., 329, 368. Lebodunensis 166. Nibelgovia 328. Niddigowe seu Nitensis 158. Ostphalia 328, 360. Para 306, 167, 321. Rhaetiensis 177. Ripuarius 154, 159, 162. Turgovia 269, 325. Westphalia 127. Wormatiensis 178. Altheim 177. Antwerpia 141. Aquileia 18-29, 36, 49. Aquisgranum 134, 139, 162, 159. Argentina, Argentarium 30, 143, 195, 221. Augusta Vindelicorum 140, 183, 184, 203, 224, 231, etc. Babenberg 174, 175, 197, 200, 219. Basilea 177. Bonne 162. Brigantium 89, 90, 264-299. Ejus comites 264 seqq. Brisach 181. Buchorn 281. Cameracum 162. Colonia 90, 149, 154, 162, 222, 225, 257. Confluentia 150. Constantia 169, 211, 230, 368, 388. Curia 188. Dilinga 189. Eresburg 124. Forcheim 169, 335 seq. Francofurtum 128, 156, 159. Frisinga 221. Friteslaria 125. Geneva 205. Gosslar 211, 215, 224, 226, 252, 258 Ingelheim 142, 182, 189, 212. Kiburg 203, 287 seqq. Lintova 263. Lustenova 263, 392. Maguntia 18, 128, 134, 142-149, 202, 223, 234, 251. Martala castrum 184. Martiana seu Nigra Silva 203 seq. Merseburg 232, 338. Mirmidona 182. Mons Piligardi 213. Murtena 205. Nidinga 167. Noviomagum 140, 141, 162, 206. Ochsenfurt 339. Otinga palatium 162, 234. Paderbrunna 253. Potamum 142, 263, 298. Praga 214. Reganesburg, Ratispona 128, 150, 153, 165, 169, 172, 173, 175, 203, 221, 234, 254. Rottsee 360, 379 seqq. Sigmaringin 336. Solodorum 85, 208, 214, 220, 229. Spira 209, 211, 217 seqq., 225, 228, 254, 256. Tharisia arx 175. Theodonis villa 141. Trajectum 162, 209, 215, 223, 257. Treviris 35, 163, 212, 219. Triburia 170, 206, 214, 233. Tullum 90. Turegum 220, 229, 234, 253. Veringen 239 seq. Viridunum 220. Ulma 166, 169, 203, 220, 221, 227, 230, 388. Urania 118. Wintertur, Vitodurum 178, 287 seqq. Wormatia 127, 139, 142, 155, 165, 179, 230, 257. Wurtzburg 147, 148, 340 seqq.
 
 
-[143] {#pl.143.143}
+[143] {#pl.143.143.2}
 This index refers only to the Chronicles found between columns 0055 and 0380.

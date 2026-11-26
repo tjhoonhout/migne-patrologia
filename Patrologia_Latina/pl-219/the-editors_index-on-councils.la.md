@@ -1,17 +1,17 @@
 ---
-id: pl.219.4002
-sigla: pl.219.index-on-councils
+id: pl.219.4002.la
+work: pl.219.4002
 title: "Index on councils"
-work: "Index on councils"
 creator: "The Editors"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 219"
+authority-type: father
+edition: "PL 219"
 columns: "219–1098"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/4002.xml)"
 status: current
-anchors: "sigla.reference — {#pl.219.colN}"
+anchors: "migne-column — {#pl.219.colN}"
 ---
 
 # Index on councils
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.219.colN}"
 **Author**: The Editors  
 **Series**: PL 219  
 **Columns**: 219–1098  
-
 [219] {#pl.219.219}
 Index de conciliis
 CXV, INDEX DE CONCILIIS QUORUM MENTIO FIT IN PATROLOGIA, ALPHABETICE REFERENS HISTORIAM ET VARIAS ILLORUM ACTIONES, SERIEMQUE EORUMDEM CHRONOLOGICAM.

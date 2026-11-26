@@ -1,17 +1,17 @@
 ---
-id: pl.140.2371
-sigla: pl.140.fragment-of-an-exposition-of-psalm-68
+id: pl.140.2371.la
+work: pl.140.2371
 title: "Fragment of an exposition of Psalm 68"
-work: "Fragment of an exposition of Psalm 68"
 creator: "Uncertain author (Romuald of Camaldoli?)"
 language: la
 original-language: yes
-authority-type: patristic
-volume: "PL 140"
+authority-type: father
+edition: "PL 140"
 columns: "140–1128D"
-source: "The Faith Received (TEI / Migne Patrologia)"
+source: "Patrologiae Cursus Completus, Series Latina (ed. J.-P. Migne)"
+derived-from: "The Faith Received TEI XML (pl/2371.xml)"
 status: current
-anchors: "sigla.reference — {#pl.140.colN}"
+anchors: "migne-column — {#pl.140.colN}"
 ---
 
 # Fragment of an exposition of Psalm 68
@@ -19,7 +19,6 @@ anchors: "sigla.reference — {#pl.140.colN}"
 **Author**: Uncertain author (Romuald of Camaldoli?)  
 **Series**: PL 140  
 **Columns**: 140–1128D  
-
 [140] {#pl.140.140}
 Fragmentum expositionis Psalmi LXVIII
 FRAGMENTUM EXPOSITIONIS PSALMI LXVIII QUAE TRIBUITUR DIVO ROMUALDO.( Annal. Camaldul. I, 237, ex membrana saeculi XI monasterii Sancti Michaelis de Muriano.)
